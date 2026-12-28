@@ -584,7 +584,7 @@ La DILCRAH intervient régulièrement au niveau international. La DILCRAH faisai
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p024-t273 pages=24 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -615,7 +615,7 @@ Le baromètre social des services du Premier ministre, dont le marché a été c
 ### PROGRAMME P308 – Protection des droits et libertés
 
 <!-- tableau id=p025-t529 pages=25 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -841,7 +841,7 @@ Des actions de formation sont prévues pour tous les agents :
 ### PROGRAMME P624 – Pilotage et ressources humaines
 
 <!-- tableau id=p031-t649 pages=31 -->
-Mission : Publications officielles et information administrative Responsable du programme : Anne DUCLOS-GRISIER, Directrice de l'information légale et administrative
+- **Titre** : Mission : Publications officielles et information administrative Responsable du programme : Anne DUCLOS-GRISIER, Directrice de l'information légale et administrative
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -921,7 +921,7 @@ L’axe ici présenté détaille l’ensemble des programmes, éducatifs et mém
 ### PROGRAMME P180 – Presse et médias
 
 <!-- tableau id=p036-t273 pages=36 -->
-Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -946,7 +946,7 @@ En 2023, ce sont 240 radios associatives qui ont bénéficié d’une aide au ti
 ### PROGRAMME P175 – Patrimoines
 
 <!-- tableau id=p037-t190 pages=37 -->
-Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
+- **Titre** : Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,7 +1010,7 @@ Le rôle des musées, lieux citoyens, est éminent : cette responsabilité a par
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p039-t372 pages=39 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1047,7 +1047,7 @@ Cette volonté politique forte s’est accompagnée d’une dotation spécifique
 ### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- tableau id=p040-t471 pages=40 -->
-Mission : Anciens combattants, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
+- **Titre** : Mission : Anciens combattants, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1074,7 +1074,7 @@ Les actions réalisées par les Armées et coordonnées par la Direction du serv
 ### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p041-t347 pages=41 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,7 +1170,7 @@ La lutte contre le racisme et l’antisémitisme est une thématique prioritaire
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p045-t203 pages=45 -->
-Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1240,7 +1240,7 @@ Enfin, le Ministère de l’Europe et des affaires étrangères participe à la 
 | ›› IBUKA | 30 000,00 € | 30 000,00 € | 30 000,00 € |
 | TOTAL | 155 000,00 € | 147 500,00 € | 80 000,00 € |
 
-* Les subventions sont décidées dans le cadre de 3 comités. La programmation 2024 n’est donc pas achevée et, hors engagements pluriannuels, les montants pour 2025 sont encore inconnus.
+- **Note** : * Les subventions sont décidées dans le cadre de 3 comités. La programmation 2024 n’est donc pas achevée et, hors engagements pluriannuels, les montants pour 2025 sont encore inconnus.
 <!-- /tableau -->
 
 <!-- p. 49 -->
@@ -1398,7 +1398,7 @@ Les programmes présentés dans cet axe apportent des réponses à ces lacunes e
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p057-t273 pages=57 -->
-Mission : Sécurités Responsable du programme : Général de corps d'armée André PETILLOT, Major général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général de corps d'armée André PETILLOT, Major général de la gendarmerie nationale
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1446,7 +1446,7 @@ L’observatoire est présidé par un conseiller d’État, et son comité exéc
 ### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p059-t190 pages=59 -->
-Mission : Transformation et fonction publiques Responsable du programme : NATHALIE COLIN, Directrice générale de l'administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : NATHALIE COLIN, Directrice générale de l'administration et de la fonction publique
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1500,7 +1500,7 @@ L’édition 2022 du rapport annuel sur l’état de la fonction publique offre 
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p061-t190 pages=61 -->
-Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1528,10 +1528,8 @@ Sur le décompte par type de contentieux, seules les discriminations sont en hau
 <!-- p. 62 -->
 <!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Tableau 1 : Évolution du nombre des personnes mises en cause dans les affaires à caractère raciste orientées par les parquets selon le contentieux
-
 <!-- tableau id=p062-t153 pages=62 -->
-Tableau 1 : Évolution du nombre des personnes mises en cause dans les affaires à caractère raciste orientées par les parquets selon le contentieux
+- **Titre** : Tableau 1 : Évolution du nombre des personnes mises en cause dans les affaires à caractère raciste orientées par les parquets selon le contentieux
 
 | Contentieux | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Évolution 2022-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1541,9 +1539,9 @@ Tableau 1 : Évolution du nombre des personnes mises en cause dans les affaires 
 | Injures, diffamations, provocation à la haine | 2 942 | 2 539 | 2 934 | 3 087 | 3 260 | 3 803 | 3 022 | 2 754 | -9 % |
 | Autres infractions* | 18 | 15 | 29 | 29 | 24 | 39 | 39 | 32 | -18 % |
 | Ensemble | 7 307 | 5 933 | 6 348 | 6 664 | 6 972 | 8 010 | 6 782 | 6 558 | -3 % |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive, entraves à l’exercice du culte et atteintes aux lieux de culte
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive, entraves à l’exercice du culte et atteintes aux lieux de culte
+<!-- /tableau -->
 
 En 2023, 67 % des réponses pénales se sont traduites par une poursuite devant les juridictions pénales (hausse de +12 points par rapport à 2022, 55 %, tableau 2), et 33 % d’entre elles par une procédure alternative aux poursuites.
 
@@ -1566,9 +1564,9 @@ L’observation des orientations par type de contentieux permet de constater que
 |  | Ensemble | 2 880 | 656 | 236 | 2 754 | 32 | 6 558 |
 |  | Taux de réponse pénale | 88 % | 68 % | 82 % | 86 % | 100 % | 86 % |
 |  | Part des poursuites dans la réponse pénale | 78 % | 34 % | 69 % | 55 % | 75 % | 67 % |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive, entraves à l’exercice du culte et atteintes aux lieux de culte
 
@@ -1585,10 +1583,8 @@ Les atteintes aux biens augmentent en 2023 avec 30 condamnations, soit 2 % des i
 
 Moins de 5 infractions ont été condamnées pour des atteintes au respect dû aux morts en 2023.
 
-#### Tableau 3 : Infractions délictuelles et contraventionnelles de 5e classe à caractère raciste sanctionnées, par type d’infraction
-
 <!-- tableau id=p063-t413 pages=63 -->
-Tableau 3 : Infractions délictuelles et contraventionnelles de 5e classe à caractère raciste sanctionnées, par type d’infraction
+- **Titre** : Tableau 3 : Infractions délictuelles et contraventionnelles de 5e classe à caractère raciste sanctionnées, par type d’infraction
 
 | Contentieux | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Part en 2023 (%) | Évolution 2022-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1603,9 +1599,9 @@ Tableau 3 : Infractions délictuelles et contraventionnelles de 5e classe à car
 | Entraves à l’exercice du culte et atteintes aux lieux de culte | 24 | 35 | 29 | 45 | 34 | 42 | 40 | 25 | 2 % | -38 % |
 | Autres infractions* | 22 | 12 | 14 | 14 | 11 | 22 | 9 | 13 | 1 % | 44 % |
 | Ensemble | 746 | 670 | 664 | 913 | 982 | 1 416 | 1 282 | 1 589 | 100 % | 24 % |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP *Autres infractions : contestations de crimes contre l’humanité, introduction d’objet rappelant une idéologie raciste ou xénophobe dans une enceinte sportive
+<!-- /tableau -->
 
 En raison du principe du secret statistique, les données inférieures à 5 unités ne peuvent pas être communiquées
 
@@ -1626,10 +1622,8 @@ Pour les autres contentieux, est observée une hausse de l’emprisonnement ferm
 
 - Les atteintes aux biens ont un taux d’emprisonnement ferme de 45 % (22 % en 2021 et un taux d’emprisonnement de 82 %).
 
-#### Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement ferme des infractions délictuelles
-
 <!-- tableau id=p064-t350 pages=64 -->
-Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement ferme des infractions délictuelles
+- **Titre** : Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement ferme des infractions délictuelles
 
 | Infractions délictuelles | Année | Condamnation (infraction principale) | Taux de prononcé d’une peine privative de liberté | Taux de prononcé d’une peine privative de liberté ferme |
 | --- | --- | --- | --- | --- |
@@ -1662,9 +1656,9 @@ Tableau 4 : Taux de prononcé de l’emprisonnement et de l’emprisonnement fer
 | Autres infractions* | 2021 | 6 | 17 % | 17 % |
 | + | 2022 | <5 | NC | NC |
 | + | 2023 | <5 | NC | NC |
-<!-- /tableau -->
 
-Source : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SSER SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
@@ -1676,7 +1670,7 @@ NC : non communiqué En raison du principe du secret statistique, les données i
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p065-t270 pages=65 -->
-Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1711,7 +1705,7 @@ La compilation des analyses de ces deux sources de données permet de mesurer le
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p066-t360 pages=66 -->
-Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1744,7 +1738,7 @@ Le nombre de violences en lien avec le racisme, l’antisémitisme et les discri
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p067-t563 pages=67 -->
-Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1777,7 +1771,7 @@ Coût de 47 000 € TTC.
 ### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p068-t424 pages=68 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1817,7 +1811,7 @@ Les incidents à caractère raciste, xénophobe ou antisémite s’inscrivent po
 <!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p070-t154 pages=70 -->
-Tableau 1 : Incidents graves dans les écoles publiques et les établissements du second degré
+- **Titre** : Tableau 1 : Incidents graves dans les écoles publiques et les établissements du second degré
 
 |  |  |  | 2020-2021 | 2021-2022 | 2022-2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1836,7 +1830,7 @@ Tableau 1 : Incidents graves dans les écoles publiques et les établissements d
 - Champ : France, écoles publiques et établissements publics et privés sous contrat du second degré. NB : Les résultats de l’enquête Sivis pour l’année scolaire 2020-2021 et 2021-2022, réalisées dans les périodes d’application de protocoles sanitaires pour lutter contre l’épidémie de Covid-19, rend difficile l’interprétation de l’évolution de la violence scolaire entre ces deux années scolaires.
 
 <!-- tableau id=p070-t519 pages=70 -->
-Tableau 2 : Nombre et proportion d’incidents à caractère discriminatoire par type d’établissement
+- **Titre** : Tableau 2 : Nombre et proportion d’incidents à caractère discriminatoire par type d’établissement
 
 |  |  | 2020-2021 | 2021-2022 | 2022-2023 |
 | --- | --- | --- | --- | --- |
@@ -1980,7 +1974,7 @@ Environ 60 structures privées ont également obtenu cette labellisation. Au tot
 ### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p078-t273 pages=78 -->
-Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
+- **Titre** : Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2089,7 +2083,7 @@ La gendarmerie nationale a également créée une application accessible en mobi
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p083-t190 pages=83 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2138,7 +2132,7 @@ Les éléments relatifs à la programmation 2024 sont en cours d’exécution.
 ### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p084-t591 pages=84 -->
-Mission : Transformation et fonction publiques Responsable du programme : NATHALIE COLIN, Directrice générale de l'administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : NATHALIE COLIN, Directrice générale de l'administration et de la fonction publique
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2212,7 +2206,7 @@ Ce marché de formation est composé de 4 lots dont l’un est dédié aux forma
 ### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p086-t541 pages=86 -->
-Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2238,10 +2232,8 @@ En 2023, la DGCL a entrepris 689 actions en lien avec des acteurs locaux du mond
 | Action de prévention et de lutte contre le racisme et le sexisme | 2 994 614 | 442 |
 <!-- /tableau -->
 
-#### Ces actions sont menées dans plusieurs parties du territoire :
-
 <!-- tableau id=p087-t344 pages=87 -->
-Ces actions sont menées dans plusieurs parties du territoire :
+- **Titre** : Ces actions sont menées dans plusieurs parties du territoire :
 
 | Territoires | Montant engagé | Nombre d’actions |
 | --- | --- | --- |
@@ -2272,7 +2264,7 @@ Ces actions sont menées dans plusieurs parties du territoire :
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p088-t190 pages=88 -->
-Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2326,7 +2318,7 @@ Le département international de l’ENM organise, dans le cadre du projet europ
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p090-t244 pages=90 -->
-Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2396,7 +2388,7 @@ L’éducation des jeunes à la lutte contre le racisme, l’antisémitisme et l
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p092-t515 pages=92 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2419,7 +2411,7 @@ Un plan de formation d’une durée de quatre ans, lancé en 2021, prévoit que 
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p093-t366 pages=93 -->
-Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2548,7 +2540,7 @@ L’animation et les frais de fonctionnement de ces réseaux sont estimés pour 
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p098-t190 pages=98 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2579,7 +2571,7 @@ Ce guide permet une approche transversale des discriminations et apporte des sol
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p099-t190 pages=99 -->
-Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2604,7 +2596,7 @@ Il comprend de nombreuses mesures concrètes pour prévenir, sanctionner et comb
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p100-t190 pages=100 -->
-Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2686,7 +2678,7 @@ D’autres actions en faveur de la diversité et à l’égalité professionnell
 ### PROGRAMME P163 – Jeunesse et vie associative
 
 <!-- tableau id=p102-t557 pages=102 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Thibaut de SAINT POL, Directeur de la jeunesse, de l’éducation populaire et de la vie associative
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Thibaut de SAINT POL, Directeur de la jeunesse, de l’éducation populaire et de la vie associative
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2817,7 +2809,7 @@ Il est impossible d’isoler le coût de cet investissement en formation ainsi q
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p107-t190 pages=107 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2856,7 +2848,7 @@ Concernant l’objectif opérationnel #4 de l’objectif stratégique 3.2, le mi
 ### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p108-t526 pages=108 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2927,7 +2919,7 @@ Des documents d’accompagnement de formation sont en cours d’élaboration pou
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p111-t185 pages=111 -->
-Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3033,7 +3025,7 @@ S’agissant des infractions criminelles, le taux d’emprisonnement est de 100 
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p117-t273 pages=117 -->
-Mission : Sécurités Responsable du programme : Général de corps d'armée André PETILLOT, Major général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général de corps d'armée André PETILLOT, Major général de la gendarmerie nationale
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3056,7 +3048,7 @@ En tant que chef de file au sein du MIOM pour les enquêtes sur les infractions 
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p118-t190 pages=118 -->
-Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3097,7 +3089,7 @@ Des années 2018 à 2023 sont dénombrés entre 30 et 50 stages de citoyenneté 
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p119-t642 pages=119 -->
-Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3126,7 +3118,7 @@ Toutefois, il convient de relever que dans le cadre du dispositif Allodiscrim, i
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p120-t596 pages=120 -->
-Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3182,7 +3174,7 @@ La dépêche direction des affaires criminelles et des grâces (DACG)-DPJJ du 15
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p122-t511 pages=122 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3209,7 +3201,7 @@ Le programme porte également l’ensemble des crédits de personnel du ministè
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p123-t446 pages=123 -->
-Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3255,7 +3247,7 @@ Ce plan de lutte contre le harcèlement et le cyberharcèlement va permettre, à
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p125-t190 pages=125 -->
-Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3280,7 +3272,7 @@ Le ministère a l’ambition d’être reconnu comme un service public exemplair
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p126-t190 pages=126 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3374,7 +3366,7 @@ Les associations et organisations syndicales de salariés jouent également un r
 ### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p131-t273 pages=131 -->
-Mission : Transformation et fonction publiques Responsable du programme : NATHALIE COLIN, Directrice générale de l'administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : NATHALIE COLIN, Directrice générale de l'administration et de la fonction publique
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3407,7 +3399,7 @@ Les dispositifs de signalement mis en place dans les administrations en vertu de
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p132-t190 pages=132 -->
-Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3436,7 +3428,7 @@ En cohérence avec les objectifs du PRADO 2023-2026, et notamment le 13e objecti
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p133-t190 pages=133 -->
-Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3463,7 +3455,7 @@ Le futur accord diversité prévoira des mesures d’accompagnement des victimes
 ### PROGRAMME P101 – Accès au droit et à la justice
 
 <!-- tableau id=p134-t190 pages=134 -->
-Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3519,7 +3511,7 @@ L’action 02 est mise en œuvre au niveau déconcentré par les cours d’appel
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p136-t190 pages=136 -->
-Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3560,7 +3552,7 @@ Le programme « Conduite et pilotage des politiques économiques et financières
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p137-t422 pages=137 -->
-Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
 
 | Numéro et intitulé du programme | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3583,7 +3575,7 @@ La police travaille également en étroite collaboration avec la LICRA (conventi
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p138-t190 pages=138 -->
-Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |

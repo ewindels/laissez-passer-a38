@@ -218,10 +218,8 @@ Conformément au second axe prioritaire de l’Ambition 2030 portée par la LPM,
 
 Entretien programmé des matériels (soit le maintien en condition opérationnelle - MCO) représentent ainsi 78,68 % des crédits supplémentaires, contre 61 % en 2019 (voir tableau ci-après).
 
-##### Tableau n° 1 : Décomposition de l’augmentation des crédits de paiement de la mission Défense entre LFI 2019 et LFI 2020
-
 <!-- tableau id=p014-t257 pages=14 -->
-Tableau n° 1 : Décomposition de l’augmentation des crédits de paiement de la mission Défense entre LFI 2019 et LFI 2020
+- **Titre** : Tableau n° 1 : Décomposition de l’augmentation des crédits de paiement de la mission Défense entre LFI 2019 et LFI 2020
 
 | Opérations stratégiques, tous programmes confondus | Augmentation LFI 2019-LFI 2020 (CP, en M€) |
 | --- | --- |
@@ -233,9 +231,9 @@ Tableau n° 1 : Décomposition de l’augmentation des crédits de paiement de l
 | Dépenses de personnel (CAS Pensions inclus) | 107* |
 | Fonctionnement | 23 |
 | TOTAL | 1721 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées
+- **Source** : Cour des comptes à partir de données du ministère des armées
+<!-- /tableau -->
 
 *- 8,6 M€ hors CAS Pensions
 
@@ -267,10 +265,8 @@ En 2020, les surcoûts OPEX-MISSINT s’élèvent à 1,44Md€, dont 1,28 Md€ 
 
 Les dépenses rattachées à l’opération Résilience et imputées au BOP OPEX-MISSINT se décomposent comme suit :
 
-##### Tableau n° 1 : Décomposition des dépenses de la MISSINT Résilience
-
 <!-- tableau id=p016-t333 pages=16 -->
-Tableau n° 1 : Décomposition des dépenses de la MISSINT Résilience
+- **Titre** : Tableau n° 1 : Décomposition des dépenses de la MISSINT Résilience
 
 |  | Poste de dépense | CP, en M€ |
 | --- | --- | --- |
@@ -283,9 +279,9 @@ Tableau n° 1 : Décomposition des dépenses de la MISSINT Résilience
 | › Autres |  | 1,3 |
 | Titre 2 |  | 6,2 |
 | Total |  | 26,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées
+- **Source** : Cour des comptes à partir de données du ministère des armées
+<!-- /tableau -->
 
 Après trois années de progression, 2020 est la première année où la dotation est à son maximum, soit 1,1 Md€, auxquels s’ajoutent 100 M€ de titre 2 MISSINT. Ce niveau de dotation, proche de la moyenne des surcoûts constatés entre 2014 et 2019 (1,34 Md€), a permis une couverture des surcoûts OPEX-MISSINT à partir des seuls crédits de la mission
 
@@ -370,10 +366,8 @@ Sur les années précédentes, le ministère avait rencontré des difficultés p
 <!-- p. 21 -->
 <!-- entete-page: MISSION DÉFENSE 21 -->
 
-##### Tableau n° 2 : Exécution de l’OS Infra
-
 <!-- tableau id=p021-t192 pages=21 -->
-Tableau n° 2 : Exécution de l’OS Infra
+- **Titre** : Tableau n° 2 : Exécution de l’OS Infra
 
 | OS Infra, en M€ de CP | LFI 2020 | Exécution | Taux d’exécution |
 | --- | --- | --- | --- |
@@ -381,9 +375,9 @@ Tableau n° 2 : Exécution de l’OS Infra
 | P178 | 623,92 | 643,19 | 103 % |
 | P212 | 391,29 | 343,53 | 88 % |
 | Total | 1327,16 | 1289,04 | 97 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées
+- **Source** : Cour des comptes à partir de données du ministère des armées
+<!-- /tableau -->
 
 Ce niveau d’exécution n’est toutefois pas exclusivement dû à la nouvelle répartition des crédits d’infrastructure. En effet, les nouveaux responsables de BOP (RBOP) ont entamé la gestion 2020 avec des plans de charge mûrs et un volume important d’engagements à payer26. Les décaissements réalisés en 2020 étaient donc pour partie dus à des projets antérieurs. Le bilan des conséquences de la NAB Infrastructures en termes de consommation des CP ne pourra être véritablement tiré qu’à partir de 2021.
 
@@ -427,10 +421,8 @@ Dans le même temps, l’arrêt de certaines activités de préparation opérati
 <!-- p. 23 -->
 <!-- entete-page: MISSION DÉFENSE 23 -->
 
-##### Tableau n° 3 : Moindres dépenses et dépenses supplémentaires par programme
-
 <!-- tableau id=p023-t303 pages=23 -->
-Tableau n° 3 : Moindres dépenses et dépenses supplémentaires par programme
+- **Titre** : Tableau n° 3 : Moindres dépenses et dépenses supplémentaires par programme
 
 | CP, en M€ | Moindres dépenses (ressource) | Dépenses supplémentaires | Solde |
 | --- | --- | --- | --- |
@@ -440,9 +432,9 @@ Tableau n° 3 : Moindres dépenses et dépenses supplémentaires par programme
 | P212 HT2 | 65 | 23 | 42 |
 | P212 T2 | 46 | 29 | 17 |
 | Total Mission | 1141 | 1094 | 48 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées
+- **Source** : Cour des comptes à partir de données du ministère des armées
+<!-- /tableau -->
 
 En définitive, l’impact de la crise sanitaire a été limité pour la mission Défense, pour trois raisons :
 
@@ -493,10 +485,8 @@ Pour prendre en compte ces changements, la trajectoire a été révisée, avec u
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### Tableau n° 4 : Trajectoire de restes à payer P146, initiale et actualisée
-
 <!-- tableau id=p026-t267 pages=26 -->
-Tableau n° 4 : Trajectoire de restes à payer P146, initiale et actualisée
+- **Titre** : Tableau n° 4 : Trajectoire de restes à payer P146, initiale et actualisée
 
 |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,9 +495,9 @@ Tableau n° 4 : Trajectoire de restes à payer P146, initiale et actualisée
 | Trajectoire | En Md€ | 42 | 43 | 54 | 55 | 61 | 59 | 72 |
 | révisée | En années de ressources futures | 3,1 | 2,9 | 3,3 | 3,2 | 3,3 | 3,1 | 3,8 |
 | RAP constatés | En Md€ | 41 | 43 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées
+- **Source** : Cour des comptes à partir de données du ministère des armées
+<!-- /tableau -->
 
 S’agissant du P178, le programme doit compter avec un report d’AE de 4,08 Mds€ en fin de gestion qui, si elles avaient été consommées, auraient porté le reste à payer à 21,2 Mds€ soit un niveau supérieur à la prévision fixée à 17,8 Mds€. La trajectoire de restes à payer du programme n’a toutefois pas été communiquée à la Cour dans le cadre de l’instruction.
 
@@ -559,10 +549,8 @@ Le CBCM analyse donc avec attention cet indicateur dont la maîtrise permet d’
 
 Au 31 décembre 2020, le ministère est parvenu, malgré le contexte de la crise sanitaire, à atteindre un niveau de report de charges inférieur à cette cible, comme l’illustre le tableau ci-après.
 
-##### Tableau n° 5 : Report de charges de la mission Défense hors titre 2
-
 <!-- tableau id=p028-t417 pages=28 -->
-Tableau n° 5 : Report de charges de la mission Défense hors titre 2
+- **Titre** : Tableau n° 5 : Report de charges de la mission Défense hors titre 2
 
 | En M€ | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -571,9 +559,9 @@ Tableau n° 5 : Report de charges de la mission Défense hors titre 2
 | Total du report de charges | 3 404,1 | 3 828 | 3764,4 |
 | En % de la mission Défense HT235 | 15,3 % | 16 % | 14,5 % |
 | Objectif de la LPM |  | 16 % | 15 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir de données du ministère des armées
+- **Source** : Cour des comptes, à partir de données du ministère des armées
+<!-- /tableau -->
 
 [^32]: 32 Les dettes fournisseurs ont, par exemple, augmenté en 2014 de 559 M€ du fait d’une annulation équivalente de CP du programme 146 (Cour des comptes, Note d’exécution budgétaire de la mission Défense 2014). 33 Voir NEB Défense 2018 et 2019. 34 In Annexe à la LPM 2019-2025, 4.3 Des mécanismes assurant une exécution conforme de la LPM, pp. 61-62 35 Soit 25 889,2 M€ pour 2020, après 24 299,5 M€ en 2019.
 
@@ -716,10 +704,8 @@ De plus, le programme 146 a été fortement sollicité pour participer aux mesur
 
 Les mesures de rebond ont consisté en des accélérations de paiement de fournisseurs pour aider les entreprises du secteur de l’armement à surmonter la crise. Ces mesures ont mobilisé 600 M€ de crédits (voir tableau ci-après) concernant principalement les programmes Rafale, Scorpion, A 400 M, M51, Environnement missile balistique stratégique (MSBS), rénovation à mi-vie de frégates légères furtives (RMV FLF).
 
-##### Tableau n° 6 : Mesures de rebond et de relance (programme 146)
-
 <!-- tableau id=p034-t352 pages=34 -->
-Tableau n° 6 : Mesures de rebond et de relance (programme 146)
+- **Titre** : Tableau n° 6 : Mesures de rebond et de relance (programme 146)
 
 | Programmes | Mesures de relance › AE | Mesures de relance › CP | Mesures de rebond › AE40 | Mesures de rebond › CP |
 | --- | --- | --- | --- | --- |
@@ -732,9 +718,9 @@ Tableau n° 6 : Mesures de rebond et de relance (programme 146)
 | RMV FLF |  |  |  | 33 |
 | Autres programmes (FOMEDEC, ASN 4G, CUGE, Syracuse IV, CONTACT, MUSIS, MMP) |  |  |  | 189 |
 | Total | 217 | 155 | 0 | 600 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées
+- **Source** : Cour des comptes à partir de données du ministère des armées
+<!-- /tableau -->
 
 40Une partie des mesures de rebond a donné lieu à des anticipations d’engagements prévus initialement en 2021. Ces AE avaient fait l’objet d’une affectation sur tranche fonctionnelle avant la crise sanitaire et n’ont donc pas eu d’impact sur les AE de 2020.
 
@@ -747,17 +733,15 @@ Les mesures de relance ont, quant à elles, pris la forme d’une participation 
 
 A contrario, la crise sanitaire a engendré des moindres dépenses à hauteur de 755 M€, principalement du fait de décalages de production de programmes à effet majeur42 et de dépenses de dissuasion. Ces moindres dépenses sont reportées selon l’échéancier récapitulé dans le tableau ci-après.
 
-##### Tableau n° 7 : Échéancier de report des moindres dépenses liées à la crise sanitaire (P146, en M€)
-
 <!-- tableau id=p035-t530 pages=35 -->
-Tableau n° 7 : Échéancier de report des moindres dépenses liées à la crise sanitaire (P146, en M€)
+- **Titre** : Tableau n° 7 : Échéancier de report des moindres dépenses liées à la crise sanitaire (P146, en M€)
 
 | Annuité | 2020 | 2021 | 2022 | 2023 | Ult. |
 | --- | --- | --- | --- | --- | --- |
 | Paiements | - 755 | \+ 315 | \+ 164 | \+ 160 | \+ 116 |
-<!-- /tableau -->
 
-Source : Direction Générale de l’Armement
+- **Source** : Direction Générale de l’Armement
+<!-- /tableau -->
 
 L’exécution du P146 est en outre caractérisée par une proportion importante d’AE affectées (sans être engagées) à des tranches dites fonctionnelles de programmes d’armement et représentant  11,65 Mds€ sur 25,48 Mds€ d’AE ouvertes en LFI, les 13,83 Mds€ d’AE restantes ayant été engagées. Cette situation s’explique à hauteur de 8,2 Mds€ par le décalage au premier trimestre 2021 de plusieurs programmes d’armement (hélicoptères Tigres standard 3, drone MALE européen, achat de Rafale neufs pour compenser les 12 Rafale d’occasion vendus à la Grèce, SNLE de nouvelle génération), notamment du fait de négociations prolongées avec les partenaires européens ou de retards pris par ces derniers, sans lien avec la crise sanitaire.
 
@@ -775,10 +759,8 @@ Les disponibilités dégagées en gestion, y compris pour les autres programmes 
 <!-- p. 37 -->
 <!-- entete-page: MISSION DÉFENSE 37 -->
 
-##### Tableau n° 8 : Niveau de trésorerie française à l’OCCAr
-
 <!-- tableau id=p037-t192 pages=37 -->
-Tableau n° 8 : Niveau de trésorerie française à l’OCCAr
+- **Titre** : Tableau n° 8 : Niveau de trésorerie française à l’OCCAr
 
 | Trésorerie OCCAr en M€ | Balance au 1er janvier | Contribution s et autres encaissement s | Décais-sements | Balance au 31 décembre |
 | --- | --- | --- | --- | --- |
@@ -791,9 +773,9 @@ Tableau n° 8 : Niveau de trésorerie française à l’OCCAr
 | 2018 | 830 | 790 | 916 | 704 |
 | 2019* | 704 | 1 107 | 1 303 | 508 |
 | 2020 | 508* | 1020* | 1059* | 469* |
-<!-- /tableau -->
 
-Source : ministère des armées *Chiffres provisoires, dans l'attente des états financiers audités
+- **Source** : ministère des armées *Chiffres provisoires, dans l'attente des états financiers audités
+<!-- /tableau -->
 
 Dans la mesure où les appels de fonds auprès de l’OCCAr sont trimestriels, l’objectif du ministère des armées reste de disposer d’une trésorerie correspondant à un trimestre de décaissements vers les industriels.
 
@@ -907,10 +889,8 @@ Le P178 a par ailleurs supporté la majorité des dépenses opérationnelles eng
 
 Le service le plus affecté a naturellement été le service de santé des armées, dont les dépenses supplémentaires se sont réparties comme suit (voir tableau ci-après) :
 
-##### Tableau n° 9 : Dépenses supplémentaires du SSA en raison de la crise sanitaire
-
 <!-- tableau id=p041-t255 pages=41 -->
-Tableau n° 9 : Dépenses supplémentaires du SSA en raison de la crise sanitaire
+- **Titre** : Tableau n° 9 : Dépenses supplémentaires du SSA en raison de la crise sanitaire
 
 |  | Dépenses supplémentaires du SSA | CP (en M€) |
 | --- | --- | --- |
@@ -921,9 +901,9 @@ Tableau n° 9 : Dépenses supplémentaires du SSA en raison de la crise sanitair
 | Titre 2 (P212) |  | 10,6 |
 | TOTAL |  | 62,2 |
 | Dont P178 |  | 51 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées
+- **Source** : Cour des comptes à partir de données du ministère des armées
+<!-- /tableau -->
 
 Sur ces 62,2 M€, seule la partie relative à l’hôpital de campagne de Mulhouse et aux transferts de patients, soit 1,3 M€, a été comptabilisée dans la mission intérieure Résilience et imputée au BOP MISSINT. Le reste a été financé par redéploiements de crédits rendus disponibles par la réduction des entraînements et l’annulation de certains exercices internationaux (63 M€ sur l’OS Activités opérationnelles). Selon l’EMA, la réduction des entraînements crée une dette organique qui ne sera pas intégralement rattrapable : à titre d’exemple, les heures de vol non effectuées en 2020 ne pourront pas être rattrapées48.
 
@@ -1025,19 +1005,17 @@ L’arrêt des recrutements pendant le confinement de printemps avait conduit le
 
 Les embauches ont toutefois repris dès la réouverture des centres d’information et de recrutement des forces armées (CIRFA) le 27 avril 2020. La réactivité de la chaîne de recrutement a été à la hauteur des ambitions puisque l’exécution s’établit in fine à +416 ETP, soit un effectif supérieur à la cible d’entrée de gestion (voir tableau ci-après).
 
-##### Tableau n° 10 : Cibles de schéma d’emploi, prévision d’exécution et réalisé, 2020
-
 <!-- tableau id=p046-t280 pages=46 -->
-Tableau n° 10 : Cibles de schéma d’emploi, prévision d’exécution et réalisé, 2020
+- **Titre** : Tableau n° 10 : Cibles de schéma d’emploi, prévision d’exécution et réalisé, 2020
 
 | En ETP | LPM | Cible CRG1 | Prévision d'exécution CRG1 (mai) | Exécution | Delta cible-exécution |
 | --- | --- | --- | --- | --- | --- |
 | Personnel militaire | 186 | 549 | -436 | 104 | -445 |
 | Personnel civil | 114 | -200 | 230 | 312 | 512 |
 | Total | 300 | 349 | -206 | 416 | 67 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées. Périmètre : ministère des armées hors Service Industriel de l’Aéronautique (SIAé), service militaire volontaire et apprentis
+- **Source** : Cour des comptes à partir de données du ministère des armées. Périmètre : ministère des armées hors Service Industriel de l’Aéronautique (SIAé), service militaire volontaire et apprentis
+<!-- /tableau -->
 
 En dépit des circonstances, 2020 est donc la deuxième année consécutive où son schéma d’emploi positif est atteint par le ministère des armées. Ces résultats, conjugués au mécanisme prévu à l’article 11 de la LPM, contribuent à réduire l’écart entre plafond d’emploi voté et exécuté (voir graphique ci-après).
 
@@ -1470,10 +1448,8 @@ T2 : titre 2
 
 64 COUR DES COMPTES
 
-#### Annexe n° 2 : Liste des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p064-t218 pages=64 -->
-Annexe n° 2 : Liste des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Liste des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° 2019 › 1* | Recommandation formulée au sein de la note d’exécution budgétaire 2019 › Poursuivre l’amélioration de la programmation des surcoûts OPEX-MISSINT, en incluant le titre 2-Missions intérieures à la provision prévue à l’article 4 de la loi de programmation militaire, à l’occasion de son actualisation en 2021. | Réponse de l’administration › Conformément à son article 4, la loi de programmation militaire doit faire l’objet d’une actualisation avant fin 2021. Cette actualisation pourrait être l’occasion d’étudier l’opportunité d’intégrer dans la provision OPEX-MISSINT des crédits de titre 2 dédiés aux MISSINT. | Analyse de la Cour › La Cour considère comme mise en œuvre la recommandation visant à améliorer la programmation des surcoûts OPEX-MISSINT, du fait de l’augmentation de la provision en LPM. La question de l’inclusion du titre 2 MISSINT dans cette dotation est en train d’être examinée par le ministère des armées. | Appréciation par la Cour du degré de mise en œuvre › 1ère partie de la recommandation : Mise en œuvre complète, 2ème partie : mise en œuvre partielle |
 | --- | --- | --- | --- | --- |
@@ -1483,7 +1459,7 @@ Annexe n° 2 : Liste des recommandations formulées au titre de l’exécution b
 <!-- p. 65 -->
 
 <!-- tableau id=p065-t175 pages=65 -->
-MISSION DÉFENSE 65
+- **Titre** : MISSION DÉFENSE 65
 
 |  | programmes en cours de l’organisation. | industriels demeure la cible à atteindre ; les appels de fonds sont en effet trimestriels. La crise sanitaire a toutefois conduit au report de certains jalons sur des programmes, entraînant temporairement des excédents de trésorerie dont le niveau reste à consolider. | paiements en cours. Il se rapproche du plancher qui correspond aux seuls paiements en cours, soit 300M€. La Cour considère dons sa recommandation comme mise en œuvre. |  |
 | --- | --- | --- | --- | --- |
@@ -1521,7 +1497,7 @@ disposer d’une cible permettant de rallier les effectifs prévus en programmat
 <!-- p. 70 -->
 
 <!-- tableau id=p070-t175 pages=70 -->
-70 COUR DES COMPTES
+- **Titre** : 70 COUR DES COMPTES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |

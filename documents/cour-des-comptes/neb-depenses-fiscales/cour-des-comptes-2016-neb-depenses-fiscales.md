@@ -34,18 +34,16 @@ errata: []
 
 ## Les dépenses fiscales
 
-###### Évaluation du coût des dépenses fiscales pour l’année 2016 (Md€)
-
 <!-- tableau id=p002-t258 pages=2 -->
-Évaluation du coût des dépenses fiscales pour l’année 2016 (Md€)
+- **Titre** : Évaluation du coût des dépenses fiscales pour l’année 2016 (Md€)
 
 |  | Évaluation du PLF 2016 | Évaluation révisée du PLF 2017 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 83,37 | 85,76 | \+ 2,39 |
 | dont CICE | 13,01 | 12,61 | - 0,4 |
-<!-- /tableau -->
 
-Source : annexes Voies et moyens (tome II) des PLF 2016 et 2017
+- **Source** : annexes Voies et moyens (tome II) des PLF 2016 et 2017
+<!-- /tableau -->
 
 ###### Révision du coût des dépenses fiscales en 2016 du PLF 2016 au PLF 2017 (Md€)
 
@@ -172,17 +170,15 @@ Cette réévaluation est cependant sous-estimée, faute d’avoir été opérée
 
 2016 ne sont plus chiffrées dans le PLF pour 2017, ni comptabilisées dans le coût total des dépenses fiscales3.
 
-###### Tableau n° 1 : Évaluation du coût des dépenses fiscales pour 2016
-
 <!-- tableau id=p009-t233 pages=9 -->
-Tableau n° 1 : Évaluation du coût des dépenses fiscales pour 2016
+- **Titre** : Tableau n° 1 : Évaluation du coût des dépenses fiscales pour 2016
 
 | en Md€ | Évaluation PLF 2016 | Évaluation révisée PLF 2017 | Écart |
 | --- | --- | --- | --- |
 | Total | 83,37 | 85,76 | \+ 2,39 |
-<!-- /tableau -->
 
-Source : PLF 2016 et 2017
+- **Source** : PLF 2016 et 2017
+<!-- /tableau -->
 
 Le coût des dépenses fiscales de 2015 dans le PLF pour 2016 avait été évalué à 84,36 Md€, montant supérieur de 2,42 Md€ à celui publié dans le PLF pour 2015 (81,93 Md€). La hausse provenait d’une révision sensible du coût du CICE entre les deux évaluations successives (+ 2,5 Md€)4.
 
@@ -283,17 +279,15 @@ Le coût de certaines mesures de réduction de TVA liées aux travaux dans le se
 
 À l’inverse, la principale révision à la baisse entre le PLF pour 2016 et le PLF pour 2017 concerne le coût du CICE. Contrairement à  2015, la prévision d’évolution du coût du dispositif pour 2016 a été réduite d’environ 0,4 Md€, compte tenu d’une moindre créance fiscale des entreprises19. Le chiffrage a été revu à 12,6 Md€ dans le PLF pour 2017, contre 13 Md€ estimés dans le PLF pour 2016.
 
-###### Tableau n° 2 : Coût du CICE (Md€)
-
 <!-- tableau id=p014-t430 pages=14 -->
-Tableau n° 2 : Coût du CICE (Md€)
+- **Titre** : Tableau n° 2 : Coût du CICE (Md€)
 
 | Année | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
 | Coût du CICE | 6,43 | 12,41 | 12,61 | 15,77 |
-<!-- /tableau -->
 
-Source : PLF pour 2017, PLF pour 2016 s’agissant les montants 2014
+- **Source** : PLF pour 2017, PLF pour 2016 s’agissant les montants 2014
+<!-- /tableau -->
 
 Les écarts à la baisse les plus conséquents résultent également de l’évolution spontanée des exonérations et réductions d’impôt sur le revenu liées aux produits attachés aux bons et aux contrats de capitalisation et d'assurance-vie, qui passent d’un coût estimé à 1,73 Md€ dans le PLF pour 2016, à 1,54 Md€ dans le PLF pour 2017, soit une diminution de 0,19 Md€20.
 
@@ -339,17 +333,15 @@ Les dépenses fiscales qui diminuent le plus entre 2015 et 2016 concernent princ
 
 Le coût des dépenses fiscales était de 72,7 Md€ en 2010, soit inférieur de 23,7 % en valeur nominale et de 16,9 % en valeur réelle à celui de 2016.
 
-###### Tableau n° 3 : Évolution du coût des dépenses fiscales depuis 2010
-
 <!-- tableau id=p016-t540 pages=16 -->
-Tableau n° 3 :  Évolution du coût des dépenses fiscales depuis 2010
+- **Titre** : Tableau n° 3 :  Évolution du coût des dépenses fiscales depuis 2010
 
 | Année | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016* | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,7 | 72 | 72,2 | 72,1 | 78,3 | 85,1 | 85,8 | 89,9 |
-<!-- /tableau -->
 
-Source : chiffrage PLF n+2, * chiffrage PLF pour 2017
+- **Source** : chiffrage PLF n+2, * chiffrage PLF pour 2017
+<!-- /tableau -->
 
 Cette hausse est liée au déploiement du CICE. Hors CICE, les dépenses fiscales sont stables sur la période : 73,15 Md€ en 2016 soit, hors effets éventuels de périmètre ou d’absence de chiffrage, une hausse de
 
@@ -371,18 +363,16 @@ Source : PLF 2009 à 2017, estimation PLF n+2, retraitement Cour des comptes *Do
 
 Le nombre de dépenses fiscales qui ont eu un impact budgétaire en 2016 est estimé à 44026 par l’administration.
 
-###### Tableau n° 4 : Évolution du nombre de dépenses fiscales recensées
-
 <!-- tableau id=p017-t520 pages=17 -->
-Tableau n° 4 :  Évolution du nombre de dépenses fiscales recensées
+- **Titre** : Tableau n° 4 :  Évolution du nombre de dépenses fiscales recensées
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 491 | 464 | 460 | 453 | 449 | 451 |
 | avec impact budgétaire | 447 | 433 | 427 | 431 | 440 | 439 |
-<!-- /tableau -->
 
-Source : DLF
+- **Source** : DLF
+<!-- /tableau -->
 
 En outre, 179 dépenses fiscales recensées dans le tome II de l’annexe Voies et moyens du PLF pour 2017 ont été créées avant 1996.
 
@@ -404,10 +394,8 @@ En 2016, 22 dépenses fiscales sur les 451 recensées étaient d’un montant su
 <!-- p. 19 -->
 <!-- entete-page: LES DÉPENSES FISCALES 19 -->
 
-###### Tableau n° 5 : Les 15 principales dépenses fiscales en 2016 (M€)
-
 <!-- tableau id=p019-t194 pages=19 -->
-Tableau n° 5 : Les 15 principales dépenses fiscales en 2016 (M€)
+- **Titre** : Tableau n° 5 : Les 15 principales dépenses fiscales en 2016 (M€)
 
 | N° DF | Impôt | Dispositif | PLF 2016 | PLF 2017 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -427,9 +415,9 @@ Tableau n° 5 : Les 15 principales dépenses fiscales en 2016 (M€)
 | 110214 | IR | Réduction au titre de l'emploi d'un salarié à domicile […] | 1510 | 1495 | -15 |
 | 120108 | IR | Exonération au titre des plans d'épargne salariale [ …] | 1260 | 1470 | 210 |
 | Total (en M€) |  |  | 45 107 | 45 778 | 671 |
-<!-- /tableau -->
 
-Source : PLF 2017
+- **Source** : PLF 2017
+<!-- /tableau -->
 
 À l’inverse, plus de 50 dépenses fiscales ont un coût inférieur à 1 M€ : la concentration du coût des dépenses fiscales ne doit pas occulter la multitude de petits dispositifs, dont l’efficacité, la pertinence ou l’impact ne sont pas établis.
 
@@ -454,10 +442,8 @@ L’essentiel des dépenses fiscales se concentre sur quelques missions à forts
 <!-- p. 21 -->
 <!-- entete-page: LES DÉPENSES FISCALES 21 -->
 
-###### Tableau n° 6 : Missions pour lesquelles le coût des dépenses fiscales est supérieur à 1 Md€ (PLF 2017)
-
 <!-- tableau id=p021-t206 pages=21 -->
-Tableau n° 6 :  Missions pour lesquelles le coût des dépenses fiscales est supérieur à 1 Md€ (PLF 2017)
+- **Titre** : Tableau n° 6 :  Missions pour lesquelles le coût des dépenses fiscales est supérieur à 1 Md€ (PLF 2017)
 
 | Mission | Coût (M€) | Nombre |
 | --- | --- | --- |
@@ -472,9 +458,9 @@ Tableau n° 6 :  Missions pour lesquelles le coût des dépenses fiscales est su
 | Solidarité, insertion et égalité des chances | 13 928 | 29 |
 | Sport, jeunesse et vie associative | 2 669 | 17 |
 | Travail et emploi | 7 021 | 25 |
-<!-- /tableau -->
 
-Source : PLF pour 2017
+- **Source** : PLF pour 2017
+<!-- /tableau -->
 
 Certaines missions comportent un nombre élevé de dépenses fiscales, mais pour un coût limité. La mission Culture dénombre ainsi 22 dépenses fiscales, pour une dépense chiffrée à 0,29 Md€ en PLF pour 2017. De même, la mission Politique des territoires en comporte 34, pour un coût estimé à 0,87 Md€.
 
@@ -544,10 +530,8 @@ permettre son remplacement, à compter du 1er janvier 2016, par un nouveau dispo
 <!-- p. 25 -->
 <!-- entete-page: LES DÉPENSES FISCALES 25 -->
 
-###### Tableau n° 7 : Évolution des dépenses fiscales au regard des plafonds établis dans la LPFP 2014 - 2019
-
 <!-- tableau id=p025-t206 pages=25 -->
-Tableau n° 7 : Évolution des dépenses fiscales au regard des plafonds établis dans la LPFP 2014 - 2019
+- **Titre** : Tableau n° 7 : Évolution des dépenses fiscales au regard des plafonds établis dans la LPFP 2014 - 2019
 
 | En Md€ | 2015 | 2016 | Estimation 2017 |
 | --- | --- | --- | --- |
@@ -556,18 +540,16 @@ Tableau n° 7 : Évolution des dépenses fiscales au regard des plafonds établi
 | Coût des dépenses fiscales à méthode PLF 2013, PPE prise en compte | 83,3 | 85,3 | 89,3 |
 | Dépassement en intégrant la PPE | \+ 2,7 | \+ 3,5 | \+ 3,3 |
 | Écart en intégrant la PPE | \+3,4 % | \+ 4,3 % | \+ 3,8 % |
-<!-- /tableau -->
 
-Source : DLF, retraitement Cour des comptes
+- **Source** : DLF, retraitement Cour des comptes
+<!-- /tableau -->
 
 Le coût prévisionnel des crédits d'impôt, compris dans le plafond global des dépenses fiscales, a été chiffré à 25,7 Md€ en PLF pour 2016. Il a été révisé à 25,5 Md€ en PLF pour 2017. Cette correction s’explique principalement par la baisse de l’estimation des coûts du CICE (- 0,4 Md€) et du coût du crédit d’impôt en faveur de l’apprentissage (- 0,13 Md€), non intégralement compensées par la révision à la hausse du chiffrage du coût du CITE (+ 0,27 Md€, cf. supra).
 
 Comme pour les dépenses fiscales, ce coût doit cependant être corrigé de l’impact de la suppression de la PPE.
 
-###### Tableau n° 8 : Évolution des crédits d’impôt au regard des plafonds établis dans la LPFP 2014 - 2019
-
 <!-- tableau id=p025-t534 pages=25 -->
-Tableau n° 8 : Évolution des crédits d’impôt au regard des plafonds établis dans la LPFP 2014 - 2019
+- **Titre** : Tableau n° 8 : Évolution des crédits d’impôt au regard des plafonds établis dans la LPFP 2014 - 2019
 
 | En Md€ | 2015 | 2016 | Estimation 2017 |
 | --- | --- | --- | --- |
@@ -576,9 +558,9 @@ Tableau n° 8 : Évolution des crédits d’impôt au regard des plafonds établ
 | Coût des crédits d’impôt à méthode PLF 2013, PPE prise en compte | 26,7 | 27,6 | 30,6 |
 | Dépassement en intégrant la PPE | \+ 2,0 | \+ 1,7 | \+ 0,5 |
 | Écart en % en intégrant la PPE | \+ 8,1 % | \+ 6,5 % | \+ 1,7 % |
-<!-- /tableau -->
 
-Source : DLF, retraitement Cour des comptes
+- **Source** : DLF, retraitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -810,10 +792,8 @@ Recommandation n°3 : à l’image de la charte de budgétisation qui s’appliq
 
 ##### Annexe n° 1 : Principales évolutions du coût des dépenses fiscales du PLF pour 2016 au PLF pour 2017 (en M€)
 
-###### Mesures nouvelles
-
 <!-- tableau id=p039-t234 pages=39 -->
-Mesures nouvelles
+- **Titre** : Mesures nouvelles
 
 | Dépense | Impôt | Dispositif | Écart |
 | --- | --- | --- | --- |
@@ -827,20 +807,16 @@ Mesures nouvelles
 | n° 800404 | TICPE | gazole utilisé par certains véhicules routiers | 45 |
 <!-- /tableau -->
 
-###### Méthode de chiffrage
-
 <!-- tableau id=p039-t490 pages=39 -->
-Méthode de chiffrage
+- **Titre** : Méthode de chiffrage
 
 | Dépense n° 130201 n° 300210 | Impôt › IR › IS | Dispositif › Déduction réparations / amélioration › Exonération SPPICAV | Écart › 600 (610*) › 321 (323*) |
 | --- | --- | --- | --- |
 | n° 980101 à n° 980105 | TTF | désormais non chiffré | 535 |
 <!-- /tableau -->
 
-###### Évolution spontanée
-
 <!-- tableau id=p039-t620 pages=39 -->
-Évolution spontanée
+- **Titre** : Évolution spontanée
 
 | Dépense | Impôt | Dispositif | Écart |
 | --- | --- | --- | --- |
@@ -861,7 +837,7 @@ Méthode de chiffrage
 |  |  | Taux réduit au profit des |  |
 | n° 800211 | TICPE | installations intensives en énergie / exposée à un risque important de fuite carbone | - 95 |
 
-* impact final à la hausse ou à la baisse de la mesure après compensation par d’autres facteurs
+- **Note** : * impact final à la hausse ou à la baisse de la mesure après compensation par d’autres facteurs
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -890,10 +866,8 @@ Les dépenses fiscales dont la méthode de chiffrage est considérée comme bonn
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Nombre de dépenses fiscales par niveau de fiabilité
-
 <!-- tableau id=p042-t194 pages=42 -->
-Tableau n° 9 : Nombre de dépenses fiscales par niveau de fiabilité
+- **Titre** : Tableau n° 9 : Nombre de dépenses fiscales par niveau de fiabilité
 
 | Fiabilité | PLF 2013 | PLF 2014 | PLF 2015 | PLF 2016 | PLF 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -902,6 +876,6 @@ Tableau n° 9 : Nombre de dépenses fiscales par niveau de fiabilité
 | Ordre de grandeur | 196 | 185 | 182 | 182 | 178 |
 | Non chiffrable | 41 | 48 | 56 | 51 | 57 |
 | Total | 464 | 460 | 453 | 449 | 451 |
-<!-- /tableau -->
 
-Source : annexe Voies et moyens (tome II) des PLF
+- **Source** : annexe Voies et moyens (tome II) des PLF
+<!-- /tableau -->

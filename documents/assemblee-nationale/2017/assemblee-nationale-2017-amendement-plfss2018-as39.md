@@ -46,7 +46,7 @@ Rédiger ainsi cet article :
 « b) Le II est ainsi rédigé :
 
 <!-- tableau id=p001-t500 pages=1 -->
-« II. – Le tarif de la contribution mentionnée au I est le suivant :
+- **Titre** : « II. – Le tarif de la contribution mentionnée au I est le suivant :
 
 | Quantité de sucre (en kg de sucres ajoutés par hl de boisson) | Tarif applicable (en euros par hl de boisson) |
 | --- | --- |

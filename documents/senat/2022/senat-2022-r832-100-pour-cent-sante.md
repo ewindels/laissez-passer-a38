@@ -630,10 +630,8 @@ Quant au renoncement aux soins avant la réforme, il variait aussi beaucoup selo
 
 Le renoncement aux soins était bien plus fréquent chez les personnes n’ayant pas de complémentaire santé. Or, elles ne bénéficient pas de la réforme. L’enquête EHIS réalisée en 2019 montre en effet une inégale répartition du renoncement dans la population selon le type de couverture d’assurance santé9 (cf. tableau n°2). Parmi les personnes ayant eu besoin d’un soin de santé, les personnes sans complémentaire santé ont renoncé 1,7 fois plus aux soins dentaires que les personnes bénéficiant de la CMU-C et 2,7 fois plus que les personnes bénéficiant d’une complémentaire santé privée ; 2,2 fois plus aux soins optiques que les personnes bénéficiant de la CMU-C et 5,1 fois plus que les personnes bénéficiant d’une complémentaire santé privée ; 5,5 fois plus aux aides auditives que les bénéficiaires de la CMU-C et 2,7 fois plus que les personnes bénéficiant d’une complémentaire santé privée.
 
-###### Tableau n° 1 : taux de besoins non satisfaits pour raison financière (« Avoir eu besoin d'un soin de santé qu'on n'a pas pu se payer ») (EHIS 2019), en %
-
 <!-- tableau id=p046-t283 pages=46 -->
-Tableau n° 1 : taux de besoins non satisfaits pour raison financière (« Avoir eu besoin d'un soin de santé qu'on n'a pas pu se payer ») (EHIS 2019), en %
+- **Titre** : Tableau n° 1 : taux de besoins non satisfaits pour raison financière (« Avoir eu besoin d'un soin de santé qu'on n'a pas pu se payer ») (EHIS 2019), en %
 
 |  | Type de couverture | Dentaire | Optique | Audioprothèse |
 | --- | --- | --- | --- | --- |
@@ -648,16 +646,14 @@ Tableau n° 1 : taux de besoins non satisfaits pour raison financière (« Avoir
 |  | Couverture santé * | 6 | 3 | 2,9 |
 | › Plus de 65 ans | Sans couverture | 21,9 | 18,8 | 10,5 |
 |  | Ensemble | 6,6 | 3,6 | 3,2 |
-<!-- /tableau -->
 
-Source : EHIS 2019 Champ : personnes de 15 ans ou plus vivant en ménage ordinaire, France métropolitaine. (*) compte tenu de leur effectif très réduit, les personnes de plus de 65 ans ayant déclaré bénéficier de la CMU-C sont regroupées avec celles bénéficiant d’une complémentaire privée.
+- **Source** : EHIS 2019 Champ : personnes de 15 ans ou plus vivant en ménage ordinaire, France métropolitaine. (*) compte tenu de leur effectif très réduit, les personnes de plus de 65 ans ayant déclaré bénéficier de la CMU-C sont regroupées avec celles bénéficiant d’une complémentaire privée.
+<!-- /tableau -->
 
 ###### Tableau n° 2 : taux de besoins non satisfaits pour raison financière (« Avoir eu besoin d'un soin de santé qu'on n'a pas pu se payer ») (EHIS 2019)
 
-###### parmi les personnes ayant un besoin de soins, en %
-
 <!-- tableau id=p046-t524 pages=46 -->
-parmi les personnes ayant un besoin de soins, en %
+- **Titre** : parmi les personnes ayant un besoin de soins, en %
 
 |  | Type de couverture | Dentaire | Optique | Audioprothèse |
 | --- | --- | --- | --- | --- |
@@ -672,9 +668,9 @@ parmi les personnes ayant un besoin de soins, en %
 |  | Couverture santé * | 8,7 | 4,5 | 12,6 |
 | › Plus de 65 ans | Sans couverture | 36,8 | 30,5 | 42,2 |
 |  | Ensemble | 9,6 | 8,3 | 13,8 |
-<!-- /tableau -->
 
-Lecture : Parmi les personnes ayant eu un besoin de soins dentaires, 11,2 % des personnes bénéficiant d'une complémentaire santé privée déclarent ne pas avoir pu se payer les soins dont elles avaient besoin. Champ : personnes de 15 ans ou plus vivant en ménage ordinaire ayant eu un besoin de soin pour le poste de soin étudié, France métropolitaine. Source : EHIS 2019, calculs Drees.
+- **Lecture** : Parmi les personnes ayant eu un besoin de soins dentaires, 11,2 % des personnes bénéficiant d'une complémentaire santé privée déclarent ne pas avoir pu se payer les soins dont elles avaient besoin. Champ : personnes de 15 ans ou plus vivant en ménage ordinaire ayant eu un besoin de soin pour le poste de soin étudié, France métropolitaine. Source : EHIS 2019, calculs Drees.
+<!-- /tableau -->
 
 [^9]: 9 Les valeurs des taux présentées ne sont pas comparables avec celles de l’enquête 2014, présentées plus haut, du fait d’un changement dans la formulation de la question, occasionnant une rupture de série.
 
@@ -789,10 +785,8 @@ Le panier sans reste à charge et le panier modéré représentent une part trè
 <!-- p. 54 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 3 : part des trois paniers dans le volume total des actes prothétiques
-
 <!-- tableau id=p054-t137 pages=54 -->
-Tableau n° 3 : part des trois paniers dans le volume total des actes prothétiques
+- **Titre** : Tableau n° 3 : part des trois paniers dans le volume total des actes prothétiques
 
 |  | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -805,25 +799,23 @@ Tableau n° 3 : part des trois paniers dans le volume total des actes prothétiq
 | Part des actes du panier libre | 53 % | 27 % | 24 % |
 | › dont bénéficiaires de la CSS | 27 % | 2 % | 2 % |
 | › hors bénéficiaires de la CSS | 59 % | 30 % | 26 % |
-<!-- /tableau -->
 
-Source : SNDS, calcul de la Cnam.
+- **Source** : SNDS, calcul de la Cnam.
+<!-- /tableau -->
 
 ###### 2 - Une diminution des restes à charge des ménages
 
 La Drees présente dans les comptes de la santé les restes à charge des ménages par secteur. En matière dentaire, tous soins confondus (y compris soins conservateurs, implantologie, orthodontie), la part de la dépense financée par les ménages, est en baisse depuis 2010. Cette baisse s’accentue en 2020, la part des ménages passant de 21 % en 2019 à 18,3 % en 2020. Il est toutefois délicat de savoir si cette tendance est liée à la réforme du 100 % santé ou à la spécificité de l’année 2020, pendant laquelle les cabinets dentaires ont connu des périodes de fermeture en raison de la crise sanitaire, de sorte que la structure des soins consommés a pu être modifiée.
 
-###### Tableau n° 4 : part de la dépense de soins dentaires financée par les ménages
-
 <!-- tableau id=p054-t494 pages=54 -->
-Tableau n° 4 : part de la dépense de soins dentaires financée par les ménages
+- **Titre** : Tableau n° 4 : part de la dépense de soins dentaires financée par les ménages
 
 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26,4 % | 26,3 % | 25,6 % | 25,5 % | 24,8 % | 22,9 % | 22,5 % | 22,0 % | 20,2 % | 21,1 % |
-<!-- /tableau -->
 
-Source : Drees, comptes de la santé.
+- **Source** : Drees, comptes de la santé.
+<!-- /tableau -->
 
 La Drees publie par ailleurs depuis 2020, dans le cadre du suivi de la réforme du 100 % santé, la consommation de soins prothétiques par panier, et la répartition de leur prise en charge entre les différents financeurs. Les ménages finançaient ainsi 25 % de la dépense en prothèses dentaires en 2020. Faute de connaissance de cette proportion avant la réforme, il n’est pas possible d’en inférer un effet de cette dernière. La publication des chiffres portant sur la dépense en prothèses dentaires en 2021 prévue en septembre 2022 dans les comptes de la santé 2021, devrait permettre d’en savoir davantage.
 
@@ -858,10 +850,8 @@ Hors bénéficiaires de la CSS, la classe 1 représente 35 % des aides auditives
 <!-- p. 56 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 5 : part du panier « 100 % santé » dans le volume total des aides auditives
-
 <!-- tableau id=p056-t137 pages=56 -->
-Tableau n° 5 : part du panier « 100 % santé » dans le volume total des aides auditives
+- **Titre** : Tableau n° 5 : part du panier « 100 % santé » dans le volume total des aides auditives
 
 |  | 2019 | 2020 | Janvier-août 2021 |
 | --- | --- | --- | --- |
@@ -869,9 +859,9 @@ Tableau n° 5 : part du panier « 100 % santé » dans le volume total des aides
 | › Adulte hors CSS | 10 % | 9 % | 37 % |
 | › Adulte CSS | 73 % | 79 % | 83 % |
 | › Enfant | 11 % | 11 % | non communiqué |
-<!-- /tableau -->
 
-Source : DSS.
+- **Source** : DSS.
+<!-- /tableau -->
 
 ###### 2 - Des restes à charge en baisse
 
@@ -920,10 +910,8 @@ L’année 2021 a vu 330 000 personnes de plus qu’en 2018 être équipées, le
 <!-- p. 58 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 6 : nombre de patients ayant eu recours à une aide auditive, en milliers
-
 <!-- tableau id=p058-t138 pages=58 -->
-Tableau n° 6 : nombre de patients ayant eu recours à une aide auditive, en milliers
+- **Titre** : Tableau n° 6 : nombre de patients ayant eu recours à une aide auditive, en milliers
 
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -936,9 +924,9 @@ Tableau n° 6 : nombre de patients ayant eu recours à une aide auditive, en mil
 | Personnes non bénéficiaires de la CSS | 431 | 432 | 425 | 725 |
 | › Personnes âgées de vingt ans et moins | 15 | 12 | 11 | 12 |
 | › Personnes âgées de plus de 20 ans | 416 | 421 | 414 | 714 |
-<!-- /tableau -->
 
-Source : SNDS.
+- **Source** : SNDS.
+<!-- /tableau -->
 
 c) La hausse du recours entraîne des risques de dérives
 
@@ -954,19 +942,17 @@ UNE AMÉLIORATION DE LA COUVERTURE DES BESOINS INÉGALE SELON LES SECTEURS
 
 En effet, dans le secteur des audioprothèses, les patients acquièrent non seulement leur prothèse, mais bénéficient également d’une prestation de suivi, qui doit permettre de s’assurer du caractère adapté de l'aide auditive45 et qui doit être déclarée par les professionnels dans les systèmes d’information de l’assurance maladie. Cette prestation n’est pas tarifée séparément : elle est incluse dans le prix de vente de l’appareil, ce qui n’incite pas les professionnels à déclarer sa réalisation. Jusqu’à la réforme, les statistiques apparaissaient très limitées, ce qui a conduit le ministère des solidarités et de la santé à opérer un rappel à l’ordre de la profession. Depuis lors, le nombre de déclarations a très fortement augmenté, près de 50 % des audioprothésistes indiquant avoir réalisé au moins une prestation de suivi dans l’année. La Cnam prévoit aussi d’organiser une communication sur ce sujet auprès des assurés.
 
-###### Tableau n° 7 : évolution du nombre de prestations de suivi
-
 <!-- tableau id=p059-t287 pages=59 -->
-Tableau n° 7 : évolution du nombre de prestations de suivi
+- **Titre** : Tableau n° 7 : évolution du nombre de prestations de suivi
 
 | Année | Nombre de professionnels ayant déclaré au moins une prestation déclaré au moins une prestation | Nombre de prestations | Nombre de patients | Nombre d'audioprothésistes | Taux |
 | --- | --- | --- | --- | --- | --- |
 | 2019 | 209 | 8 622 | 13 009 | 4 641 | 4,5 % |
 | 2020 | 268 | 13 172 | 19 797 | 4 778 | 5,6 % |
 | 2021 | 2 501 | 271 249 | 369 430 | 5 128 | 48,8 % |
-<!-- /tableau -->
 
-Source : Cnam
+- **Source** : Cnam
+<!-- /tableau -->
 
 Toutefois, faute de contrôle, il n’est pas possible de savoir si cette évolution traduit un changement effectif de pratique ou une simple amélioration des remontées d’information, ni de s’assurer de la réalité des suivis qui ont été transmis par la profession. Surtout, les patients nouvellement appareillés ayant bénéficié d’une prestation de suivi codée par leur audioprothésiste restent minoritaires : 87 % des patients appareillés en 2020 n’ont eu aucune consultation de suivi codée en 2020 et 2021 ; 88 % des patients appareillés en 2021 n’ont eu aucune consultation codée en 2021 alors que quatre visites sont recommandées au cours de la première année d’appareillage dans la nomenclature. En l’absence d’évolution, il appartiendra au ministère des solidarités et de la santé de définir un tarif spécifique pour la prestation de suivi afin d’en prévoir le remboursement par les professionnels n’y recourant pas, comme le recommande l’Igas dans son rapport précité d’évaluation de la filière auditive.
 
@@ -985,10 +971,8 @@ Si la part des équipements d’optique comportant au moins un élément (verres
 
 Aucune enquête ne permet aujourd’hui de rendre compte des motivations des patients, mais ce faible succès hors bénéficiaires de la CSS pourrait s’expliquer par la préexistence d’offres sans reste à charge dans les équipements du panier libre46, ainsi que par la prépondérance de critères esthétiques dans le choix des montures. Le comportement des opticiens pourrait aussi être invoqué (cf. partie 4).
 
-###### Tableau n° 8 : part du panier A dans les équipements d’optique
-
 <!-- tableau id=p060-t330 pages=60 -->
-Tableau n° 8 : part du panier A dans les équipements d’optique
+- **Titre** : Tableau n° 8 : part du panier A dans les équipements d’optique
 
 |  | 2020 | 2021 |
 | --- | --- | --- |
@@ -1004,9 +988,9 @@ Tableau n° 8 : part du panier A dans les équipements d’optique
 | › dont équipement complet panier A | 11 % | 12 % |
 | ›› bénéficiaires de la CSS | 87 % | 89 % |
 | ›› hors bénéficiaires de la CSS | 4 % | 4 % |
-<!-- /tableau -->
 
-Source : SNDS pour les parts de montures et verres issus du panier A ; DSS pour l’indicateur du Gouvernement. * L’indicateur du gouvernement pour 2021 est calculé sur les données de janvier à novembre.
+- **Source** : SNDS pour les parts de montures et verres issus du panier A ; DSS pour l’indicateur du Gouvernement. * L’indicateur du gouvernement pour 2021 est calculé sur les données de janvier à novembre.
+<!-- /tableau -->
 
 ###### 2 - Une absence d’augmentation du recours aux soins
 
@@ -1024,17 +1008,15 @@ UNE AMÉLIORATION DE LA COUVERTURE DES BESOINS INÉGALE SELON LES SECTEURS
 
 La part de la dépense d’optique financée par les ménages était en forte baisse avant la réforme, passant de 35 % à 23 % entre 2010 et 2019. En 2020, si les restes à charge sont nuls sur le panier « 100 % santé », ils ont en revanche augmenté pour atteindre 29 % sur le panier libre, soit un taux de 27 % sur l’ensemble des dépenses.
 
-###### Tableau n° 9 : part de la dépense d’optique financée par les ménages
-
 <!-- tableau id=p061-t231 pages=61 -->
-Tableau n° 9 : part de la dépense d’optique financée par les ménages
+- **Titre** : Tableau n° 9 : part de la dépense d’optique financée par les ménages
 
 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 › 100 % santé | 2020 › Panier libre | 2020 › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 35 % | 33 % | 30 % | 26 % | 27 % | 24 % | 22 % | 23 % | 21 % | 23 % | 0 % | 35 % | 33 % |
-<!-- /tableau -->
 
-Source: Drees, comptes de la santé 2021 pour les années 2016 à 2020 ; comptes de la santé 2019 pour les années 2010 à 2015.
+- **Source** : Drees, comptes de la santé 2021 pour les années 2016 à 2020 ; comptes de la santé 2019 pour les années 2010 à 2015.
+<!-- /tableau -->
 
 Concernant l’année 2021, l’Unocam47 estime que le reste à charge des dépenses d’optique des personnes assurées par un organisme complémentaire a augmenté de 13 % entre 2019 et 2021, passant de 126 € (29 % de la dépense totale) par bénéficiaire consommant à 144 € (34 % de la dépense totale).
 
@@ -1079,18 +1061,16 @@ UNE AMÉLIORATION DE LA COUVERTURE DES BESOINS INÉGALE SELON LES SECTEURS
 
 La communication réalisée par les professionnels est également perfectible.
 
-###### Tableau n° 10 : présentation par les professionnels de la réforme à leurs patients
-
 <!-- tableau id=p063-t187 pages=63 -->
-Tableau n° 10 : présentation par les professionnels de la réforme à leurs patients
+- **Titre** : Tableau n° 10 : présentation par les professionnels de la réforme à leurs patients
 
 |  | Audioprothèse | Dentaire | Optique |
 | --- | --- | --- | --- |
 | Absence d'information | 40 % | 54 % | 64 % |
 | › Présentation en termes défavorables | 25 % | 23 % | 11 % |
-<!-- /tableau -->
 
-Source : enquête d’UFC-Que choisir de mars 2021
+- **Source** : enquête d’UFC-Que choisir de mars 2021
+<!-- /tableau -->
 
 La direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) a mené des contrôles à partir du quatrième trimestre 2020 et tout au long de l’année 2021, chez les opticiens et les audioprothésistes52.
 
@@ -1166,10 +1146,8 @@ Afin d’accompagner la réforme du 100 % santé et, selon les députés à l’
 
 Cette obligation est entrée en vigueur le 1er janvier 2022. Les dernières données disponibles datent du quatrième trimestre 2021, soit avant l’entrée en vigueur de l’obligation. Elles montrent le chemin qui reste à parcourir, particulièrement pour les patients non bénéficiaires de la complémentaire santé solidaire. Pour les bénéficiaires de la CSS, il existe une obligation, ancienne, de tiers-payant.
 
-###### Tableau n° 11 : taux de tiers payant intégral par panier et par secteur (4e trimestre 2021)
-
 <!-- tableau id=p066-t332 pages=66 -->
-Tableau n° 11 : taux de tiers payant intégral par panier et par secteur (4e trimestre 2021)
+- **Titre** : Tableau n° 11 : taux de tiers payant intégral par panier et par secteur (4e trimestre 2021)
 
 | Panier | Audioprothèse › Tous patients | Audioprothèse › Hors CSS | Dentaire › Tous patients | Dentaire › Hors CSS | Optique › Tous patients | Optique › Hors CSS |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,9 +1155,9 @@ Tableau n° 11 : taux de tiers payant intégral par panier et par secteur (4e tr
 | Maîtrisé | SO | SO | 23 % | 8 % | SO | SO |
 | Libre | 40 % | 40 % | 6 % | 5 % | 34 % | 34 % |
 | Total | 45 % | 42 % | 22 % | 10 % | 41 % | 34 % |
-<!-- /tableau -->
 
-Source : Cnam NB : SO : sans objet ; hors CSS : patients non bénéficiaires de la complémentaire santé solidaire
+- **Source** : Cnam NB : SO : sans objet ; hors CSS : patients non bénéficiaires de la complémentaire santé solidaire
+<!-- /tableau -->
 
 Les raisons du déploiement limité du tiers-payant intégral sont anciennes et ne sont d’ailleurs pas propres aux actes et biens des paniers 100 % santé. Dans son évaluation de la généralisation du tiers-payant70, l’Igas en rappelait les nombreuses difficultés. Celles-ci sont d’abord de nature technique71. Elles résultent également de la multiplicité des organismes complémentaires72. Elles sont, en outre, organisationnelles, liées au rôle des réseaux de soins, dont un des apports pour les professionnels affiliés est justement la mise à disposition du tiers-payant par les organismes complémentaires73. Elles sont enfin liées à la nature des données transmises, sensibles car portant sur la santé et aux habitudes et pratiques des professionnels74.
 
@@ -1220,10 +1198,8 @@ Ainsi, pour tenter d’évaluer le coût de la réforme pour les audioprothèses
 
 ###### Tableau n° 12 : cibles prévisionnelles du poids des paniers 100 % santé pour l’optique
 
-###### et l’audioprothèse
-
 <!-- tableau id=p070-t151 pages=70 -->
-et l’audioprothèse
+- **Titre** : et l’audioprothèse
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1236,9 +1212,9 @@ et l’audioprothèse
 |  | Panier sans reste à charge | Panier à prix maîtrisé | Panier libre |
 | --- | --- | --- | --- |
 | Dentaire (2019-2023) | 46 % | 25 % | 29 % |
-<!-- /tableau -->
 
-Source : DSS et convention dentaire.
+- **Source** : DSS et convention dentaire.
+<!-- /tableau -->
 
 À cette base, un effet volume lié à la réduction des renoncements aux soins a été appliqué pour les audioprothèses, sans que les modalités précises de calcul aient pu être explicitées (+15 % en 2019, +22 % en 2020 et +18 % en 2021 – cf. annexe n° 9 – hausse nettement supérieure à l’évolution observée au cours des années antérieures, de l’ordre de 7 %).
 
@@ -1260,10 +1236,8 @@ UN COÛT INCERTAIN ET DIFFICILEMENT MAÎTRISABLE
 
 41
 
-###### Tableau n° 13 : estimation prévisionnelle du coût de la réforme (M€, en évolution annuelle)
-
 <!-- tableau id=p071-t137 pages=71 -->
-Tableau n° 13 : estimation prévisionnelle du coût de la réforme (M€, en évolution annuelle)
+- **Titre** : Tableau n° 13 : estimation prévisionnelle du coût de la réforme (M€, en évolution annuelle)
 
 | Financeurs | Secteurs | 2019 | 2020 | 2021 | 2022 | 2023 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1278,9 +1252,9 @@ Tableau n° 13 : estimation prévisionnelle du coût de la réforme (M€, en é
 | AMC | Audioprothèse | 70 | 130 | 210 | 15 | -150 | 275 |
 | AMC | Total | 70 | -160 | 310 | 10 | -150 | 80 |
 | Coût total |  | 71 | -123 | 386 | 35 | -202 | 167 |
-<!-- /tableau -->
 
-Source : DSS NB : AMO = assurance maladie obligatoire ; AMC = assurance maladie complémentaire
+- **Source** : DSS NB : AMO = assurance maladie obligatoire ; AMC = assurance maladie complémentaire
+<!-- /tableau -->
 
 Pour l’audioprothèse, les hausses attendues s’expliquent par l’augmentation des volumes d’équipements vendus induite par la réforme et par les augmentations successives du niveau de remboursement de l’assurance maladie obligatoire et des assurance complémentaires tenues de solder le reste à charge des biens du panier 100 % santé.
 
@@ -1333,10 +1307,8 @@ Le ministère assure un suivi des dépenses totales pour les trois secteurs conc
 
 ###### Tableau n° 14 : dépenses pour l’assurance maladie sur le champ de la réforme
 
-###### pour les années 2019 à 2021 (M€)
-
 <!-- tableau id=p073-t337 pages=73 -->
-pour les années 2019 à 2021 (M€)
+- **Titre** : pour les années 2019 à 2021 (M€)
 
 |  |  | 2019 | 2020 | 2021 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1347,9 +1319,9 @@ pour les années 2019 à 2021 (M€)
 | Dentaire | Dépense annuelle | - 57 | - 7 | 226 | 162 |
 | Dentaire | Dépense cumulée | - 57 | - 64 | 162 | 41 |
 | Total (dépenses cumulées) |  |  |  |  | 127 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Cnam.
+- **Source** : Cour des comptes d’après données Cnam.
+<!-- /tableau -->
 
 Les dépenses de l’assurance maladie se révèlent plus faibles qu’anticipé. En cumulé, entre 2019 et 2021, les dépenses devaient avoir augmenté de 150 M€ (+ 320 M€ pour les audioprothèses, - 90 M€ en dentaire et - 80 M€ en optique) (cf. tableau n° 13). Elles ont augmenté de 127 M€ seulement (+ 394 M€ pour les audioprothèses, + 41 M€ en dentaire et - 308 M€ en optique, cf. tableau n°14). De ce point de vue, l’assurance maladie obligatoire parviendrait presque à compenser le surcoût de l’audioprothèse, très dynamique du fait de la réforme, par des économies supérieures à celles anticipées sur l’optique, ces dernières résultant d’une moindre consommation due à la crise et de l’échec du 100 % santé sur ce champ84. S’agissant du dentaire, le surcoût lié à la hausse non-anticipée du nombre d’actes en 2021, serait limité, grâce notamment à la forte réduction de l’activité liée aux confinements en 202085.
 
@@ -1384,10 +1356,8 @@ UN COÛT INCERTAIN ET DIFFICILEMENT MAÎTRISABLE
 
 ###### Tableau n° 15 : coût prévisionnel annuel de la réforme après montée en charge selon
 
-###### la FNMF, pour les seules complémentaires santé (montant consolidé en M€)
-
 <!-- tableau id=p075-t151 pages=75 -->
-la FNMF, pour les seules complémentaires santé (montant consolidé en M€)
+- **Titre** : la FNMF, pour les seules complémentaires santé (montant consolidé en M€)
 
 |  | Estimation réalisée avant réforme | Estimation actualisée en 2021 | Écart |
 | --- | --- | --- | --- |
@@ -1397,9 +1367,9 @@ la FNMF, pour les seules complémentaires santé (montant consolidé en M€)
 | Dont verres | - 280 | - 94 | \+ 186 |
 | Audioprothèses | 269 | 249 | - 20 (89) |
 | Total | 144 | 338 | \+ 194 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données FNMF. Champ : les trois familles de complémentaires (mutuelles, assurances et prévoyance).
+- **Source** : Cour des comptes d’après données FNMF. Champ : les trois familles de complémentaires (mutuelles, assurances et prévoyance).
+<!-- /tableau -->
 
 Au final, du fait de prévisions très optimistes s’agissant de l’optique, un surcoût pourrait apparaître pour les complémentaires santé (différentiel d’estimation prévisionnelle entre le ministère et la FNMF de 70 M€90 et surcoût de 195 M€ soit 265 M€ de moindres économies).
 
@@ -1409,18 +1379,16 @@ pour les contrats d’entrée de gamme
 
 Les primes des organismes complémentaires évoluent chaque année à la hausse, l’année 2020 faisant exception du fait de la crise sanitaire. Selon la direction de la sécurité sociale, les fédérations du secteur évaluent l’augmentation à 2,6 % en 2021 et à 3,4 % en 2022.
 
-###### Tableau n° 16 : évolution des primes et charges des organismes complémentaires entre 2017 et 2020
-
 <!-- tableau id=p075-t460 pages=75 -->
-Tableau n° 16 : évolution des primes et charges des organismes complémentaires entre 2017 et 2020
+- **Titre** : Tableau n° 16 : évolution des primes et charges des organismes complémentaires entre 2017 et 2020
 
 | Taux d’évolution | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
 | Primes | 2,7 % | 2,0 % | 1,9 % | - 0,3 % |
 | › Charges | 1,5 % | 2,0 % | 1,9 % | - 0,8 % |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 S’il est difficile d’indiquer dans quelle mesure ces hausses, supérieures à celles des années précédentes, relèvent d’un effet de rattrapage ou d’un effet de la réforme du 100 % santé et des économies inférieures aux attentes qu’elle générerait, il est certain que les dépenses supplémentaires induites par la réforme doivent être prises en compte par les organismes complémentaires dans l’équilibre de leur résultat technique. Selon les organismes complémentaires interrogés par la Cour, en l’absence d’économies réalisées par ailleurs, des hausses de cotisations sont probables, sauf pour elles à réduire leurs garanties sur les paniers maîtrisé et libre. Ces augmentations des primes, si elles venaient à se confirmer, pourraient mettre en difficulté les populations les plus fragiles financièrement et qui ne peuvent, du fait des effets de seuil, bénéficier de la CSS. La répartition du financement entre assurances maladie obligatoire et complémentaires complique de plus la mise en place d’une véritable gestion du risque par ces dernières à des fins de limitation du coût de la réforme.
 
@@ -1437,10 +1405,8 @@ Les hausses individuelles dépendront, in fine, de la situation financière des 
 
 ###### Tableau n° 17 : résultat technique des grandes familles d’organismes complémentaires
 
-###### (2020) en M€
-
 <!-- tableau id=p076-t298 pages=76 -->
-(2020) en M€
+- **Titre** : (2020) en M€
 
 |  | Assurances | Institutions de Prévoyance | Mutuelles |
 | --- | --- | --- | --- |
@@ -1449,9 +1415,9 @@ Les hausses individuelles dépendront, in fine, de la situation financière des 
 | Résultat | 239 | - 197 | 685 |
 | Dt contrats individuels | 488 | 100 | 814 |
 | Dt contrats collectifs | - 249 | - 297 | - 129 |
-<!-- /tableau -->
 
-Source : Drees – Rapport 2021 sur la situation financière des organismes complémentaires assurant une couverture santé
+- **Source** : Drees – Rapport 2021 sur la situation financière des organismes complémentaires assurant une couverture santé
+<!-- /tableau -->
 
 Les garanties des contrats pourraient également être amenées à évoluer, afin de réduire les coûts de prise en charge des paniers libres. À cet égard, il est regrettable qu’aucune information consolidée, y compris par grande catégorie de contrats sur le modèle utilisé par la Drees93, et actualisée, ne soit fournie par celles-ci de manière à s’assurer que la réforme ne produit pas de tels effets.
 
@@ -1473,10 +1439,8 @@ UN COÛT INCERTAIN ET DIFFICILEMENT MAÎTRISABLE
 
 En 2020, les dépenses d’audioprothèses sont financées à 23,2 % (35,6 % pour les prothèses du panier 100 % santé et 22,4 % pour les prothèses du panier libre) par les complémentaires santé et à 17,8 % par l’assurance maladie, les chiffres n’étant pas disponibles pour les années précédentes.
 
-###### Tableau n° 18 : décomposition des dépenses en 2020 par financeur et par panier (%)
-
 <!-- tableau id=p077-t191 pages=77 -->
-Tableau n° 18 : décomposition des dépenses en 2020 par financeur et par panier (%)
+- **Titre** : Tableau n° 18 : décomposition des dépenses en 2020 par financeur et par panier (%)
 
 |  | Panier « 100 % santé » › Dentaire | Panier « 100 % santé » › Audio. | Panier « 100 % santé » › Optique | Panier à tarif libre › Dentaire | Panier à tarif libre › Audio. | Panier à tarif libre › Optique | Tous paniers confondus › Dentaire | Tous paniers confondus › Audio. | Tous paniers confondus › Optique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1484,9 +1448,9 @@ Tableau n° 18 : décomposition des dépenses en 2020 par financeur et par panie
 | Fonds CSS | 8,2 % | 12,5 % | 24,5 % | 0,4 % | 0,2 % | 0,5 % | 5,2 % | 0,9 % | 1,6 % |
 | Complémentaires | 51,7 % | 35,6 % | 55,7 % | 65,7 % | 22,4 % | 70,3 % | 51,6 % | 23,2 % | 69,7 % |
 | Ménages | 18,9 % | 14,9 % | 0,0 % | 20,5 % | 60,8 % | 28,8 % | 25,2 % | 58,1 % | 27,4 % |
-<!-- /tableau -->
 
-Source : Drees - les comptes de la santé 2020 NB : pour le dentaire, il existe également un panier à prix modérés dont la répartition est la suivante : 18,4 % pour la sécurité sociale, 6 % pour le Fonds CSS, 36,3 % pour les complémentaires santé et 39,3 % pour les ménages. Les données datent de 2020, la réforme du 100 % santé n'était pas encore totalement mise en œuvre, ce qui explique pourquoi il demeure un reste à charge pour les ménages sur le panier 100 % santé.
+- **Source** : Drees - les comptes de la santé 2020 NB : pour le dentaire, il existe également un panier à prix modérés dont la répartition est la suivante : 18,4 % pour la sécurité sociale, 6 % pour le Fonds CSS, 36,3 % pour les complémentaires santé et 39,3 % pour les ménages. Les données datent de 2020, la réforme du 100 % santé n'était pas encore totalement mise en œuvre, ce qui explique pourquoi il demeure un reste à charge pour les ménages sur le panier 100 % santé.
+<!-- /tableau -->
 
 L’Unocam96 fait état d’une augmentation de la part des dépenses des complémentaires santé de six points entre 2019 et 2021 en audiologie, optique et soins prothétiques dentaires, passant de 55 % à 61 % du total97. Ces chiffres ne portent toutefois que sur les dépenses des assurés couverts par une complémentaire ; or, la part de l’assurance maladie a augmenté pour les dépenses des assurés non couverts par une complémentaire, en particulier du fait de l’augmentation de la base de remboursement des audioprothèses et celle des équipements optiques du panier 100 % santé, très largement utilisés par les bénéficiaires de la CSS. Les données disponibles ne permettent donc pas de dresser un constat sur l’évolution des parts respectives de l’AMO et de l’AMC dans l’ensemble des dépenses des trois secteurs.
 
@@ -1705,10 +1669,8 @@ Groupement des Industriels et Fabricants de l'Optique (GIFO)
 <!-- p. 91 -->
 <!-- entete-page: 61 COUR DES COMPTES -->
 
-##### Annexe n° 3 : évolution des plafonds de remboursement des prothèses dentaires dans le cadre du panier sans reste à charge et du panier à tarifs maîtrisés
-
 <!-- tableau id=p091-t177 pages=91 -->
-Annexe n° 3 : évolution des plafonds de remboursement des prothèses dentaires dans le cadre du panier sans reste à charge et du panier à tarifs maîtrisés
+- **Titre** : Annexe n° 3 : évolution des plafonds de remboursement des prothèses dentaires dans le cadre du panier sans reste à charge et du panier à tarifs maîtrisés
 
 | Acte | Panier | 1er avril 2019 | 1er janvier 2020 | 1er janvier 2021 |
 | --- | --- | --- | --- | --- |
@@ -1718,9 +1680,9 @@ Annexe n° 3 : évolution des plafonds de remboursement des prothèses dentaires
 | Couronne céramo-métallique (2èmes prémolaires) | Rac modéré | Pas de plafond | 550 | 550 |
 | Prothèse amovible complète bi-maxillaire à base résine (dentier) | Rac 0 | Pas de plafond | Pas de plafond | 2 300 |
 | Inlay/Onlay composite | Rac modéré | Pas de plafond | Pas de plafond | 350 |
-<!-- /tableau -->
 
-Source : Dossier de presse sur la convention 2018, Ameli.fr
+- **Source** : Dossier de presse sur la convention 2018, Ameli.fr
+<!-- /tableau -->
 
 ###### Schéma n° 2 : répartition du panier 100 % santé selon le positionnement des dents
 
@@ -1736,10 +1698,8 @@ ANNEXES
 
 ##### par l’assurance-maladie obligatoire
 
-###### Tableau n° 19 : avant réforme
-
 <!-- tableau id=p092-t190 pages=92 -->
-Tableau n° 19 : avant réforme
+- **Titre** : Tableau n° 19 : avant réforme
 
 | Base de remboursement de l’assurance maladie | Base de remboursement de l’assurance maladie | Base de remboursement de l’assurance maladie |
 | --- | --- | --- |
@@ -1794,10 +1754,8 @@ ANNEXES
 
 68
 
-##### Annexe n° 6 : prix de vente maximaux des paniers 100 % santé et CSS
-
 <!-- tableau id=p098-t145 pages=98 -->
-Annexe n° 6 : prix de vente maximaux des paniers 100 % santé et CSS
+- **Titre** : Annexe n° 6 : prix de vente maximaux des paniers 100 % santé et CSS
 
 | Acte prothétique | Panier 100 % | Panier CSS | Différence |
 | --- | --- | --- | --- |
@@ -1809,17 +1767,15 @@ Annexe n° 6 : prix de vente maximaux des paniers 100 % santé et CSS
 | ›› Pose d'une couronne dentaire transitoire pour couronne dentoportée « sans reste à charge ». Non facturable pour une couronne définitive réalisée en extemporané, facturable une seule fois par couronne définitive. | 60 € | 40 € | - 20 € |
 | › Pose d'une prothèse plurale [bridge] comportant 2 piliers d'ancrage céramométalliques et 1 élément intermédiaire céramométallique pour le remplacement d'une incisive | 1 465 € | 1 235,76 € | - 229,24 € |
 | › Pose d'une prothèse plurale [bridge] comportant 2 piliers d'ancrage métalliques et 1 élément intermédiaire métallique | 870 € | 750,23 € | - 119,77 € |
-<!-- /tableau -->
 
-Source : Cour des Comptes d’après données de la Cnam
+- **Source** : Cour des Comptes d’après données de la Cnam
+<!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: 69 COUR DES COMPTES -->
 
-##### Annexe n° 7 : essai de simulation du nombre de patients supplémentaires dans le secteur des audioprothèses
-
 <!-- tableau id=p099-t161 pages=99 -->
-Annexe n° 7 : essai de simulation du nombre de patients supplémentaires dans le secteur des audioprothèses
+- **Titre** : Annexe n° 7 : essai de simulation du nombre de patients supplémentaires dans le secteur des audioprothèses
 
 |  | Réalisé › Ventes | Réalisé › Nombre de patients | Simulé avec application du taux de croissance des ventes 2010-2018 et du nombre d'aides auditives par patient de 2018 › Ventes | Simulé avec application du taux de croissance des ventes 2010-2018 et du nombre d'aides auditives par patient de 2018 › Nombre de patients |
 | --- | --- | --- | --- | --- |
@@ -1828,9 +1784,9 @@ Annexe n° 7 : essai de simulation du nombre de patients supplémentaires dans l
 | 2020 | 845 431 | 447 714 | 929 228 | 510 939 |
 | 2021 | 1 500 132 | 772 647 | 996 557 | 547 960 |
 | Total 2019-2021 | 3 173 626 | 1 667 069 | 2 792 234 | 1 535 319 |
-<!-- /tableau -->
 
-Source : les chiffres réalisés sont issus du SNDS (calculs Cnam) ; les chiffres simulés sont issus d’un calcul de la Cour à partir des données réalisées fournies par la Cnam.
+- **Source** : les chiffres réalisés sont issus du SNDS (calculs Cnam) ; les chiffres simulés sont issus d’un calcul de la Cour à partir des données réalisées fournies par la Cnam.
+<!-- /tableau -->
 
 Le marché des aides auditives était déjà en forte croissance avant la réforme, de 7,2 % par an en moyenne entre 2010 et 2018. Les années 2019 et 2020 ont connu un ralentissement des ventes, du fait de la crise sanitaire et d’un probable attentisme lié l’annonce de l’entrée en vigueur du remboursement intégral à compter de 2021. On peut estimer grossièrement l’effet de la réforme sur les volumes en faisant l’hypothèse que la croissance des ventes aurait été de 7,2 % sans la crise sanitaire et sans la réforme du 100 % santé107 ; le nombre d’aides vendues sur la période de 2019-2021 ainsi simulé est de 2,8 millions, contre 3,2 millions de ventes effectivement réalisées, soit 14 % supplémentaires (382 000).
 
@@ -1859,10 +1815,8 @@ L’année 2022 voit le lancement d’une offre destinée aux chirurgiens-dentis
 
 ##### Annexe n° 9 : écarts de pénétration du panier 100 % santé et de volume de biens par rapport aux prévisions initiales
 
-###### Tableau n° 22 : écart de pénétration du panier 100 % santé par rapport aux prévisions
-
 <!-- tableau id=p101-t189 pages=101 -->
-Tableau n° 22 : écart de pénétration du panier 100 % santé par rapport aux prévisions
+- **Titre** : Tableau n° 22 : écart de pénétration du panier 100 % santé par rapport aux prévisions
 
 | Secteur |  | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -1878,14 +1832,12 @@ Tableau n° 22 : écart de pénétration du panier 100 % santé par rapport aux 
 | Dentaire | Prévision | SO | 45 % | 45 % |
 | Dentaire | Réalisation | SO | 52 % | 55 % |
 | Dentaire | Écart | SO | \+ 7 pt | \+ 10 pt |
+
+- **Source** : Cour des comptes d’après données DSS
 <!-- /tableau -->
 
-Source : Cour des comptes d’après données DSS
-
-###### Tableau n° 23 : écart de volumes des biens des paniers des trois secteurs
-
 <!-- tableau id=p101-t441 pages=101 -->
-Tableau n° 23 : écart de volumes des biens des paniers des trois secteurs
+- **Titre** : Tableau n° 23 : écart de volumes des biens des paniers des trois secteurs
 
 | Secteur |  | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -1901,9 +1853,9 @@ Tableau n° 23 : écart de volumes des biens des paniers des trois secteurs
 | Dentaire | Prévision | ND | ND | ND |
 | Dentaire | Réalisation | ND | ND | ND |
 | Dentaire | Écart | ND | ND | ND |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DSS, sauf pour les audioprothèses (données SNDS, en date de soins, de la Cnam, celles-ci disposant de données pour l’année 2021)
+- **Source** : Cour des comptes d’après données DSS, sauf pour les audioprothèses (données SNDS, en date de soins, de la Cnam, celles-ci disposant de données pour l’année 2021)
+<!-- /tableau -->
 
 [^108]: 108 Cette hausse peut s’expliquer par des achats anticipés afin d’éviter la baisse annoncée du plafond de remboursement des montures pour 2020.
 
@@ -1927,10 +1879,8 @@ Si on fait l’hypothèse (cf. annexe n°7), d’une hausse des volumes d’audi
 
 ###### Tableau n° 24 : estimation du coût effectif de la réforme pour l’AMO
 
-###### pour les audioprothèses
-
 <!-- tableau id=p102-t553 pages=102 -->
-pour les audioprothèses
+- **Titre** : pour les audioprothèses
 
 |  |  |
 | --- | --- |

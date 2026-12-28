@@ -230,17 +230,15 @@ Comme demandé par le CBCM dans son avis sur la programmation initiale du PITE, 
 
 L’évolution tendancielle de la dépense est également fortement liée aux engagements antérieurs et aux restes à payer. Elle peut être appréhendée à partir des échéanciers déterminant, dispositif par dispositif ou action par action, les crédits de paiement à décaisser chaque année, en fonction des engagements nouveaux et à couvrir. S’agissant de l’action 04 (PEI Corse) du PITE, l’évolution tendancielle est ainsi estimée à partir des montants issus des négociations de la convention triennale 2015-2017. En ce qui concerne les CPER, il est possible de s’appuyer sur la maquette financière prévue pour la nouvelle génération 2015-2020. Ce mode d’appréciation de l’évolution tendancielle des crédits paraît adapté à ce type de dépenses, même si les échéanciers prévus initialement ne prennent par nature pas en compte des aléas conduisant à des retards ou un « taux de chute » sur leur exécution – et qu’elle conduit donc à surestimer l’évolution tendancielle de la dépense.
 
-###### Tableau n° 1 : de la LFI 2015 à la LFI 2016
-
 <!-- tableau id=p015-t504 pages=15 -->
-Tableau n° 1 : de la LFI 2015 à la LFI 2016
+- **Titre** : Tableau n° 1 : de la LFI 2015 à la LFI 2016
 
 | en M€ | LFI 2015 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Total mission | 746 | 2 | -88 | 45 | 705 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### 1.2 La gestion des crédits
 
@@ -249,10 +247,8 @@ Les différents mouvements de crédit intervenus en cours d'année ont réduit a
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 2 : mouvements de crédit
-
 <!-- tableau id=p016-t194 pages=16 -->
-Tableau n° 2 : mouvements de crédit
+- **Titre** : Tableau n° 2 : mouvements de crédit
 
 | En M€ LFI | Programme AE 210,00 | 112 CP 249,14 | Programme AE 428,71 | 147 CP 429,59 | Programme AE 22,08 | 162 CP 25,91 | Total AE 660,79 | mission CP 704,64 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,9 +266,9 @@ Tableau n° 2 : mouvements de crédit
 | Réserve en fin de gestion | 0,11 | 0,11 | 0,00 | 0,00 | 1,54 | 3,07 | 1,65 | 3,18 |
 | Crédits disponibles | 196,77 | 226,38 | 395,24 | 396,05 | 59,25 | 58,84 | 651,26 | 681,27 |
 | Crédits consommés | 193,49 | 222,99 | 392,14 | 390,70 | 38,64 | 36,34 | 624,27 | 650,03 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et responsables de programme. Les AE sont retraitées des retraits d’AE des années antérieures non recyclées.
+- **Source** : Cour des comptes, d’après Chorus et responsables de programme. Les AE sont retraitées des retraits d’AE des années antérieures non recyclées.
+<!-- /tableau -->
 
 ##### 1.2.1 Un dégel de la réserve de précaution sur la réserve initiale du programme 147
 
@@ -339,9 +335,9 @@ Réserve en fin de
 | › Réserve initiale 51,74 | Dégels en gestion |
 | › | 39,37 |
 | Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1.2.3 Un bon niveau d’exécution des crédits disponibles, sauf sur les fonds de concours du PITE
 
@@ -386,10 +382,8 @@ Sur le programme 162, une diminution des dépenses exécutées est également ob
 
 ##### 1.3.2 Des économies réalisées par rapport à la norme
 
-###### Tableau n° 3 : écart par rapport à la norme
-
 <!-- tableau id=p023-t286 pages=23 -->
-Tableau n° 3 : écart par rapport à la norme
+- **Titre** : Tableau n° 3 : écart par rapport à la norme
 
 | En CP (M€) | 2016 |
 | --- | --- |
@@ -401,9 +395,9 @@ Tableau n° 3 : écart par rapport à la norme
 | Contribution de la mission au CAS pensions (e) | 2,36 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 622,24 |
 | Ecart Exécution-LPFP (III=I-II) | 74,72 |
-<!-- /tableau -->
 
-Source : Cour des comptes. (d) fonds de concours rattachés en 2016 - les fonds de concours consommés sont inférieurs d’environ 10 M€.
+- **Source** : Cour des comptes. (d) fonds de concours rattachés en 2016 - les fonds de concours consommés sont inférieurs d’environ 10 M€.
+<!-- /tableau -->
 
 Par rapport à la norme de dépense 2016 prévue dans la LPFP (700 M€), les économies réalisées s’élèvent à environ 75 M€.
 
@@ -420,10 +414,8 @@ En outre, en plus des sommes supportées par le programme 112, les nouvelles « 
 
 La mission ne présente pas de risque majeur de soutenabilité, ni à court ni à moyen terme, même si les restes à payer demeurent importants et que l’État présente une dette vis-à-vis de l’ACOSS non réglée, dont le montant définitif ne sera connu qu’en avril 2017.
 
-###### Tableau n° 4 : évolution des restes à payer de la mission
-
 <!-- tableau id=p024-t324 pages=24 -->
-Tableau n° 4 : évolution des restes à payer de la mission
+- **Titre** : Tableau n° 4 : évolution des restes à payer de la mission
 
 | En M€ | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
@@ -433,9 +425,9 @@ Tableau n° 4 : évolution des restes à payer de la mission
 | Programme 162 | 235,89 | 209,11 | 209,66 |
 | dont PEI Corse | 217,10 | 201,37 | 200 |
 | Total mission | 791,83 | 676,46 | 623,87 |
-<!-- /tableau -->
 
-Source : RAP 2014 et 2015, CGET et DMAT pour 2016
+- **Source** : RAP 2014 et 2015, CGET et DMAT pour 2016
+<!-- /tableau -->
 
 ##### 1.4.1 Des restes à payer importants sur les programmes 112 et 162, des reports toujours élevés sur le PITE
 
@@ -476,19 +468,17 @@ Pour essayer d’améliorer la qualité de sa programmation budgétaire, le CGET
 
 Les dépenses de la mission demeurent en 2016 principalement des dépenses d’intervention (titre 6)18.
 
-###### Tableau n° 5 : décomposition de la dépense par titre en 2016 (CP)
-
 <!-- tableau id=p027-t281 pages=27 -->
-Tableau n° 5 : décomposition de la dépense par titre en 2016 (CP)
+- **Titre** : Tableau n° 5 : décomposition de la dépense par titre en 2016 (CP)
 
 | en M€ | Programme 112 | Programme 112 | Programme 147 | Programme 147 | Programme 162 | Programme 162 | Mission | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 19,54 | 9% | 1,42 | 0% | - | - | 20,96 | 3% |
 | Titre 3 | 23,12 | 10% | 29,07 | 7% | 2,39 | 7% | 54,57 | 8% |
 | Titre 6 | 180,22 | 81% | 360,00 | 92% | 33,96 | 93% | 574,18 | 88% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus. Hors dépenses de titre 5, négligeables.
+- **Source** : Cour des comptes d’après Chorus. Hors dépenses de titre 5, négligeables.
+<!-- /tableau -->
 
 ### 2.1 Une légère sous-exécution des emplois et des dépenses de personnel en baisse
 
@@ -496,10 +486,8 @@ Seuls les programmes 112 et 147 comportent des emplois et des dépenses de titre
 
 ##### 2.1.1 Le personnel du CGET
 
-###### Tableau n° 6 : évolution et exécution du plafond d’emplois – programme 112
-
 <!-- tableau id=p027-t564 pages=27 -->
-Tableau n° 6 : évolution et exécution du plafond d’emplois – programme 112
+- **Titre** : Tableau n° 6 : évolution et exécution du plafond d’emplois – programme 112
 
 | en ETPT | 2014 2015 2016 |
 | --- | --- |
@@ -507,9 +495,9 @@ Tableau n° 6 : évolution et exécution du plafond d’emplois – programme 11
 | Transferts prévus en gestion | -24 0 0 |
 | Exécution | 205 289 276 |
 | Écart entre plafond et exécution | -13 -5 -3 |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 [^18]: 18 Les dépenses d’investissement de la mission sont d’un montant très limité et ne font pas l’objet d’un développement spécifique. En 2016, elles se sont élevées à 0,15 M€ AE et 0,32 M€ CP.
 
@@ -520,10 +508,8 @@ Le plafond d’emplois 2016 résultait de plusieurs mouvements, et notamment de 
 
 Ce plafond d’emplois a été légèrement sous-exécuté (276,5 ETPT), malgré l’existence de « sureffectifs » (cf. infra). Compte tenu des « corrections techniques » prévues en LFI 2017, ce plafond augmente pourtant en 2017.
 
-###### Tableau n° 7 : schéma d’emploi (programme 112)
-
 <!-- tableau id=p028-t383 pages=28 -->
-Tableau n° 7 : schéma d’emploi (programme 112)
+- **Titre** : Tableau n° 7 : schéma d’emploi (programme 112)
 
 | en ETP | 2014 | 2015 | LFI 2016 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -531,23 +517,21 @@ Tableau n° 7 : schéma d’emploi (programme 112)
 | Dont sorties pour retraite | 1 | 10 | 6 | 14 |
 | Entrées | 47 | 56 | 6 | 65 |
 | Variation des ETP (entrées moins sorties totales) | -4 | -4 | -9 | -11 |
-<!-- /tableau -->
 
-Source : CGET. L’écart entre les entrées et sorties réalisées et la LFI s’explique notamment par les débuts et fins de contrats courts.
+- **Source** : CGET. L’écart entre les entrées et sorties réalisées et la LFI s’explique notamment par les débuts et fins de contrats courts.
+<!-- /tableau -->
 
 Le schéma d’emploi était fixé à - 9. Toutefois, les transferts sortants prévus en LFI ne se sont pas tous accompagnés d’un transfert physique des agents au 1er janvier 2016 (6 ETP en « sureffectif »). Début 2016, le CGET prévoyait de résorber ce sureffectif sur plusieurs années, avec 2 départs en 2016, ce qui explique le schéma d’emploi exécuté fixé à - 11. Le CGET n’aura pas à réaliser les autres départs, les 4 ETP demeurant en sureffectif ayant fait l’objet de « corrections techniques » en LFI 2017 (augmentation du plafond d’emploi).
 
-###### Tableau n° 8 : dépenses de personnel du programme 112 (en M€)
-
 <!-- tableau id=p028-t636 pages=28 -->
-Tableau n° 8 : dépenses de personnel du programme 112 (en M€)
+- **Titre** : Tableau n° 8 : dépenses de personnel du programme 112 (en M€)
 
 | LFI 2015 | Exécution 2015 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- |
 | 23,33 | 20,76 | 22,95 | 19,54 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 29 -->
@@ -573,19 +557,17 @@ Les agents occupant les fonctions de délégués du préfet demeurent payés par
 
 Les dépenses de fonctionnement de la mission se sont élevées, en 2016, à 51,30 M€, stables par rapport à 2015. Elles sont portées essentiellement sur les programmes 112 et 147 : les dépenses de fonctionnement « courant » (catégorie 31), sont concentrées sur le programme 112 qui porte le fonctionnement du CGET ; les subventions pour charges de service public (catégorie 32) sont versées principalement par le programme 147.
 
-###### Tableau n° 9 : dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p030-t471 pages=30 -->
-Tableau n° 9 : dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 9 : dépenses de fonctionnement (en M€)
 
 |  | 2014 | 2015 | LFI 2016 | 2016 |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel (catégorie 31) | 14,03 | 14,90 | 19,47 | 17,36 |
 | Subventions pour charges de service public (catégorie 32) | 42,39 | 37,12 | 29,40 | 33,94 |
 | Total | 56,42 | 52,03 | 48,87 | 51,30 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 Les dépenses de fonctionnement courant du programme 112 s’élèvent à 12,45 M€ en 2016, soit un montant inférieur à la LFI (12,97 M€) mais en hausse de 10 % par rapport à l’exécution 2015.
 
@@ -594,10 +576,8 @@ Les dépenses de fonctionnement courant du programme 112 s’élèvent à 12,45 
 <!-- p. 31 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 31 -->
 
-###### Tableau n° 10 : dépenses catégorie 31 – programme 112
-
 <!-- tableau id=p031-t194 pages=31 -->
-Tableau n° 10 : dépenses catégorie 31 – programme 112
+- **Titre** : Tableau n° 10 : dépenses catégorie 31 – programme 112
 
 | en M€ | 2014 | 2015 | 2016 | 2016/2015 |
 | --- | --- | --- | --- | --- |
@@ -607,9 +587,9 @@ Tableau n° 10 : dépenses catégorie 31 – programme 112
 | Soutien | 3,17 | 3,60 | 3,42 | -5% |
 | Dont expertises, études, assistance technique, autre | 3,13 | 3,95 | 4,90 | 24% |
 | Périmètre constant (2016) | 13,66 | 11,35 | 12,45 | 10% |
-<!-- /tableau -->
 
-Source : Chorus et CGET. Pour 2016, le total est inférieur à la somme des autres lignes, car ont été retraitées 0,08 M€ d’erreurs d’imputation signalées par le CGET, non ventilées.
+- **Source** : Chorus et CGET. Pour 2016, le total est inférieur à la somme des autres lignes, car ont été retraitées 0,08 M€ d’erreurs d’imputation signalées par le CGET, non ventilées.
+<!-- /tableau -->
 
 Ces crédits sont constitués d’abord des dépenses de fonctionnement du CGET et, à titre marginal, des commissariats de massif, qui sont en hausse par rapport à 2015 (à périmètre constant, une baisse était observée depuis 2014 et la création du CGET). Toutefois, l’augmentation 2016 s’explique essentiellement par le fait qu’en 2015, le CGET avait bénéficié d’une franchise d’un trimestre de loyer (représentant 0,33 M€) – hors cet effet, les dépenses de fonctionnement sont stables. Au stade de la programmation initiale, une hausse était pourtant prévue pour 2016 (le CGET, interrogé sur les raisons de cette hausse, n’a pas répondu).
 
@@ -624,10 +604,8 @@ Les dépenses de titre 3 du programme 147 ne représentent que 29,07 M€ de CP 
 
 ### 2.3 Des dépenses d’intervention, majoritairement discrétionnaires, en baisse
 
-###### Tableau n° 11 : évolution des dépenses d’intervention (en M€)
-
 <!-- tableau id=p032-t367 pages=32 -->
-Tableau n° 11 : évolution des dépenses d’intervention (en M€)
+- **Titre** : Tableau n° 11 : évolution des dépenses d’intervention (en M€)
 
 | En M€ | Exéc. 2014 | Exéc. 2015 | Exéc. 2016 |
 | --- | --- | --- | --- |
@@ -635,9 +613,9 @@ Tableau n° 11 : évolution des dépenses d’intervention (en M€)
 | Dotations réglementées | 70,6 | 59,2 | 41,8 |
 | Dépenses discrétionnaires | 514,6 | 503,3 | 494,2 |
 | Total des dépenses d’intervention | 677,6 | 631,6 | 578,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Mission au format 2016. Corrigé d’erreurs d’imputation sur le programme 112.
+- **Source** : Cour des comptes. Mission au format 2016. Corrigé d’erreurs d’imputation sur le programme 112.
+<!-- /tableau -->
 
 ##### 2.3.1 Des dépenses majoritairement discrétionnaires
 
@@ -678,10 +656,8 @@ La diminution des CP sur le programme s’explique aux trois quarts par l’exti
 <!-- p. 35 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 35 -->
 
-###### Tableau n° 12 : dépenses d’intervention du programme 112
-
 <!-- tableau id=p035-t194 pages=35 -->
-Tableau n° 12 : dépenses d’intervention du programme 112
+- **Titre** : Tableau n° 12 : dépenses d’intervention du programme 112
 
 | en M€ | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -692,9 +668,9 @@ Tableau n° 12 : dépenses d’intervention du programme 112
 | Autres dispositifs d'intervention | 38,6 | 56,1 | 35,4 | 53,1 | 32,3 | 46,6 | 30,1 | 36,5 |
 | Subventions réseau et partenaires CGET, évaluations, études et assistance technique | 9,1 | 9,1 | 6,8 | 6,2 | 12,4 | 10,9 | 5,7 | 7,3 |
 | Total | 261,1 | 218,8 | 195,4 | 221,4 | 159,8 | 209,5 | 159,09 | 184,1 |
-<!-- /tableau -->
 
-Source : CGET (données Chorus corrigée des retraits d’AE et des erreurs d’imputation)
+- **Source** : CGET (données Chorus corrigée des retraits d’AE et des erreurs d’imputation)
+<!-- /tableau -->
 
 Deux « dossiers sensibles » étaient mentionnés par le CBCM dans son avis sur la programmation initiale : les maisons de service au public (MSAP), cofinancées par l’État et les opérateurs signataires d’une convention-cadre en 2015, et le système d’information Synergie. L’avancement de l’objectif de 1 000 MSAP de 2017 à 2016 a conduit à une forte accélération des dépenses sur ce dispositif, le programme 112 prenant en charge 25 % du coût de fonctionnement de la moitié de ces MSAP via des crédits budgétaires, un complément étant apporté par fonds de concours. Les rattachements de fonds de concours en provenance des opérateurs ont été tardifs et inférieurs à ce qui était nécessaire (en raison notamment de l’avancement de l’objectif de 1 000 MSAP), ce qui a conduit à un versement au titre de leur part inférieur à ce qui était prévu. En ce qui concerne le projet Synergie, au sujet duquel la NEB 2015 constatait une forte augmentation des dépenses, une convention cadre relative à la participation du CGET et de la DGOM au Système d’information État régions pour la gestion interfonds européens (SYNERGIE) et PRESAGE conclue fin 2016 fixe le budget prévisionnel total des projets à 71,944 M€. Aux 8,75 M€ dépensés en 2014 et 2015 par le CGET, devaient s’ajouter 8,117 M€ sur la période 2016 à 2022.
 
@@ -705,10 +681,8 @@ Les dépenses d’intervention portées par le programme 162 prennent essentiell
 
 Les actions 02, 06 et 08 se trouvent dans la première phase d’une nouvelle période de programmation (mesures agro-environnementales quinquennales pour les actions 02 et 06, 3ème plan d’actions 2014-2020 pour l’action 08), ce qui implique un nombre important de demandes d’aides déposés dans l’année (tendance accentuée par le contexte économique sensible, incitant parfois les agriculteurs à se tourner davantage vers les dispositifs d’aides). L’augmentation s’explique également par une absence de conventionnement avec l’ASP en 2015 qui s’était traduite par un moindre taux d’engagement. À l’inverse, l’évolution des dépenses exécutées sur l’action 04, en forte baisse en 2016 pour les raisons exposées supra, surcompense la hausse des dépenses sur les trois autres actions : au final, les dépenses d’intervention exécutées sur le PITE, d’un montant de 33,95 M€, sont en baisse de 10 % par rapport à 2015.
 
-###### Tableau n° 13 : dépenses d’intervention du programme 162
-
 <!-- tableau id=p036-t400 pages=36 -->
-Tableau n° 13 : dépenses d’intervention du programme 162
+- **Titre** : Tableau n° 13 : dépenses d’intervention du programme 162
 
 | en M€ | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -717,9 +691,9 @@ Tableau n° 13 : dépenses d’intervention du programme 162
 | Action 6 - Marais Poitevin | 4,41 | 4,04 | 1,39 | 3,22 | 3,42 | 1,68 |
 | Action 8 - Chlordécone | 0,94 | 1,23 | 3,82 | 3,10 | 0,77 | 1,07 |
 | Total | 32,88 | 52,64 | 55,02 | 41,68 | 38,56 | 33,95 |
-<!-- /tableau -->
 
-Source : DMAT. Les montants des dépenses de titre 6 des actions 2 et 8 sont probablement à majorer de dépenses imputées par erreur sur la catégorie 32.
+- **Source** : DMAT. Les montants des dépenses de titre 6 des actions 2 et 8 sont probablement à majorer de dépenses imputées par erreur sur la catégorie 32.
+<!-- /tableau -->
 
 ### 2.4 Le financement des opérateurs
 
@@ -745,10 +719,8 @@ Enfin, cette réintégration sous CHORUS a eu pour contrepartie de rendre moins 
 
 Les ressources allouées à l’ANRU ont progressé par rapport à l’exercice 2015, principalement en raison de la hausse de la contribution d’Action Logement (910 M€, contre 850 M€ en 2015). La contribution de la CGLLS est quant à elle stable à 30M€, comme celle de la Caisse des Dépôts et Consignations (1,4 M€). Les crédits « budgétaires » alloués à l’ANRU sont modestes : 880 000 € du programme 147 pour financer le programme collèges dégradés25 et 649 000 € en provenance d’autres programmes pour financer une part de la masse salariale portée en 2016 par l’ANRU au titre du PIA, ainsi que 5 M€ de crédits européens, autrefois versés à l’ACSé, pour couvrir les dépenses du programme URBACT, dont l’ANRU assure désormais la gestion financière (sur ces 5 M€, seuls 2,46 M€ ont été exécutés). Pour rappel, l’ANRU ne dispose ni de subvention pour charge de service public, ni d’impôt ou taxe affectée.
 
-###### Tableau n° 14 : recettes de l’ANRU en 2016 en M€
-
 <!-- tableau id=p038-t384 pages=38 -->
-Tableau n° 14 : recettes de l’ANRU en 2016 en M€
+- **Titre** : Tableau n° 14 : recettes de l’ANRU en 2016 en M€
 
 |  | 2016 |
 | --- | --- |
@@ -760,9 +732,9 @@ Tableau n° 14 : recettes de l’ANRU en 2016 en M€
 | Crédits PIA (masse salariale) | 0,65 |
 | Crédits européens (Urbact) | 2,46 |
 | Total (arrondi) | 948 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données CGET.
+- **Source** : Cour des comptes à partir des données CGET.
+<!-- /tableau -->
 
 Le financement de l’ANRU est donc majoritairement assuré par des ressources extra-budgétaires. La hausse de la contribution d’Action Logement à l’ANRU (passage de 850 M€ à 910 M€) a été actée par avenant du 20 juin 2016, modifiant la convention tripartite signée en 2015 entre l’Etat, l’ANRU et Action Logement. Ce financement supplémentaire a été justifié par un besoin de décaissement plus important des CP dus au titre du PNRU.
 
@@ -790,19 +762,17 @@ l’Agence. Le cadre juridique d’intervention de l’Agence étant dorénavant
 
 L’agence Business France, dont la mission est de « favoriser le développement international des entreprises implantées en France et de promouvoir l'attractivité du territoire national et les exportations françaises », est le seul opérateur rattaché au programme 112. Elle est principalement financée par le programme 134 – Développement des entreprises et du tourisme (101,35 M€ AE=CP de subventions pour charges de service public prévus en LFI 2016, contre 6,33 M€ AE=CP pour le programme 112), qui porte les emplois de l’opérateur. L’agence est sous la triple tutelle des ministres chargés de l'économie (représenté par la direction générale du Trésor), des affaires étrangères et de l’aménagement du territoire (représenté par le CGET).
 
-###### Tableau n° 15 : subvention pour charges de service public versées à l’AFII puis à Business France à partir du programme 112 (en M€)
-
 <!-- tableau id=p040-t423 pages=40 -->
-Tableau n° 15 : subvention pour charges de service public versées à l’AFII puis à Business France à partir du programme 112 (en M€)
+- **Titre** : Tableau n° 15 : subvention pour charges de service public versées à l’AFII puis à Business France à partir du programme 112 (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | LFI 2016 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE |  |  |  | 7,27 |  | 6,12 |
 |  | 6,79 | 6,50 | 6,41 |  | 6,33 |  |
 | CP |  |  |  | 6,61 |  | 6,78 |
-<!-- /tableau -->
 
-Source : NEB 2015, RAP 2015 et Chorus
+- **Source** : NEB 2015, RAP 2015 et Chorus
+<!-- /tableau -->
 
 Les sommes versées en 2016 sont la somme de deux composantes :
 
@@ -854,10 +824,8 @@ Le PAP du PLF 2017 dénombre une vingtaine de dépenses fiscales rattachées au 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 16 : principales dépenses fiscales du programme 112 (en M€)
-
 <!-- tableau id=p044-t206 pages=44 -->
-Tableau n° 16 : principales dépenses fiscales du programme 112 (en M€)
+- **Titre** : Tableau n° 16 : principales dépenses fiscales du programme 112 (en M€)
 
 | Numéro | Dépense fiscale | Chiffrage 2015 | Chiffrage 2016 | Chiffrage 2017 |
 | --- | --- | --- | --- | --- |
@@ -866,9 +834,9 @@ Tableau n° 16 : principales dépenses fiscales du programme 112 (en M€)
 | 210305 | Crédit d’impôt pour investissement en Corse | 54 | 54 | 54 |
 | 220104 | Exonération d'impôt sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises entre le 1er janvier 2011 et le 31 décembre 2020 | 28 | 33 | 38 |
 | 520112 | Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse | 20 | 20 | 21 |
-<!-- /tableau -->
 
-Source : PAP 2017
+- **Source** : PAP 2017
+<!-- /tableau -->
 
 L’ensemble des dépenses fiscales du programme représentent 422 M€ en 2016, soit plus du double des crédits budgétaires ouverts en LFI. Il est également en augmentation nette par rapport à 2015 (+ 12 M€).
 

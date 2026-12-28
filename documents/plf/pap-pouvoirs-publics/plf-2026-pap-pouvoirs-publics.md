@@ -355,10 +355,8 @@ Le surcoût brut effectif de la dissolution a été définitivement évalué, au
 
 Source : Commission commune des crédits, données Assemblée nationale.
 
-### Surcoûts et moindres dépenses liés à la dissolution de 2024
-
 <!-- tableau id=p019-t392 pages=19 -->
-Surcoûts et moindres dépenses liés à la dissolution de 2024
+- **Titre** : Surcoûts et moindres dépenses liés à la dissolution de 2024
 
 |  | Estimation définitive au 31/12/2024 |
 | --- | --- |
@@ -420,10 +418,8 @@ Le gel de la dotation demandée à l’État Pour 2025, le montant de dotation d
 
 Par conséquent, le déficit budgétaire anticipé s’établit désormais à 33,4 M€ pour 2025. Un prélèvement sur les disponibilités financières de l’Assemblée pourrait donc s’avérer nécessaire à hauteur du même montant, dans l’hypothèse où l’intégralité des crédits budgétés serait consommée. Il est toutefois rappelé que, ces quatre dernières années, les montants des déficits exécutés ont été systématiquement inférieurs aux prévisions (cf. tableau infra), avec même un léger excédent budgétaire de 0,43 M€ en 2024, notamment en raison des incertitudes qui avaient prévalu lors de la révision de la prévision budgétaire à la suite de la dissolution.
 
-### Résultat budgétaire projeté et effectivement exécuté 2021-2025 (en M€)
-
 <!-- tableau id=p022-t218 pages=22 -->
-Résultat budgétaire projeté et effectivement exécuté 2021-2025 (en M€)
+- **Titre** : Résultat budgétaire projeté et effectivement exécuté 2021-2025 (en M€)
 
 |  | 2021 | 2022 | 2023 | 2024 (a) | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -448,10 +444,8 @@ Le budget prévisionnel de l’Assemblée nationale pour 2026 prévoit un total 
 <!-- p. 23 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
-### Budget 2026 de l’Assemblée nationale (synthèse)
-
 <!-- tableau id=p023-t142 pages=23 -->
-Budget 2026 de l’Assemblée nationale (synthèse)
+- **Titre** : Budget 2026 de l’Assemblée nationale (synthèse)
 
 |  |  | Budget › 2025 | Budget › 2026 | Var. 2026/2025 › Δ absolu | Var. 2026/2025 › Δ % |
 | --- | --- | --- | --- | --- | --- |
@@ -478,9 +472,9 @@ Budget 2026 de l’Assemblée nationale (synthèse)
 | D – RECETTES BUDGÉTAIRES PROPRES |  | 2 132 800 | 2 228 000 | 95 200 | 4,5 % |
 | E– DOTATION DE L’ÉTAT |  | 607 647 569 | 607 647 569 | 0 | 0,0 % |
 | F – SOLDE BUDGÉTAIRE (D+E– C) |  | – 33 404 831 | – 34 135 148 | – 730 317 | 2,2 % |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat.
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat.
+<!-- /tableau -->
 
 Compte tenu de ressources budgétaires propres estimées à 2,23 M€ pour 2026 et de la demande d’une reconduction de la dotation de l’État à son montant de 2025, non revalorisé (607,65 M€), le solde budgétaire anticipé serait de – 34,14 M€, soit – 0,73 M€ par rapport au budget 2025. Ce déficit résulterait principalement des dépenses au titre de projets d’investissement structurants, notamment l’opération de rénovation de l’accueil du public et de création d’espaces de médiation, d’un coût de 15,8 M€, ainsi que des hausses de charges de personnel (+3,76 M€) et de services extérieurs (+1,80 M€), malgré un repli notable des charges parlementaires (– 4,21 M€). Le graphique ci-après présente l’évolution pluriannuelle des dépenses de l’Assemblée nationale depuis 2012, illustrant cette dynamique budgétaire.
 
@@ -559,19 +553,17 @@ Le coût des personnels contractuels affectés au cabinet de la Présidence deme
 
 En termes d’effectifs physiques globaux, il est anticipé un total de 1 407 agents à la fin de l’exercice 2026, contre 1 389 fin 2025, avec une augmentation nette de 11 agents contractuels et de 7 fonctionnaires sur la période.
 
-### Personnel de droit public employé à l’Assemblée nationale au 31/12
-
 <!-- tableau id=p026-t668 pages=26 -->
-Personnel de droit public employé à l’Assemblée nationale au 31/12
+- **Titre** : Personnel de droit public employé à l’Assemblée nationale au 31/12
 
 | En effectif physique au 31/12 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (est.) | 2026 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agents contractuels (présidence et services) | 268 | 354 | 402 | 498 | 586 | 585 | 596 |
 | Fonctionnaires | 945 | 913 | 864 | 841 | 833 | 804 | 811 |
 | TOTAL | 1 213 | 1 267 | 1 266 | 1 339 | 1 419 | 1 389 | 1 407 |
-<!-- /tableau -->
 
-Source : Assemblée nationale ; chiffres au 31/12. Les charges sociales et diverses, qui incluent notamment la subvention et les contributions de l’Assemblée au fonds de sécurité sociale du personnel, à la Caisse de retraites du personnel, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que les charges relatives au recrutement et à la formation professionnelle du personnel, s’élèveraient à 77,85 M€ en 2026, en hausse de 4,5 % par rapport au budget révisé pour 2025 (74,47 M€).
+- **Source** : Assemblée nationale ; chiffres au 31/12. Les charges sociales et diverses, qui incluent notamment la subvention et les contributions de l’Assemblée au fonds de sécurité sociale du personnel, à la Caisse de retraites du personnel, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que les charges relatives au recrutement et à la formation professionnelle du personnel, s’élèveraient à 77,85 M€ en 2026, en hausse de 4,5 % par rapport au budget révisé pour 2025 (74,47 M€).
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
@@ -654,10 +646,8 @@ Enfin, la provision pour dépenses imprévues d’investissement, destinée à f
 
 La principale ressource budgétaire de l’Assemblée nationale est la dotation demandée à l’État, dont l’évolution est retracée dans le tableau ci-dessous.
 
-### Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2021-2026
-
 <!-- tableau id=p029-t571 pages=29 -->
-Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2021-2026
+- **Titre** : Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2021-2026
 
 |  | Budget (M€) | Réalisé (M€) | Dotation de l’État (M€) | Évolution de la dotation de l’État (M€) | Évolution de la dotation de l’État (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -1106,7 +1096,7 @@ La dotation budgétaire à prévoir pour 2026 est de 20 millions d’euros.
 L’augmentation de la dotation par rapport à celle attribuée en 2024 et 2025 (17,930 millions d’euros) doit permettre au Conseil de financer des investissements (cybersécurité, plan de développement durable), d’entamer les travaux nécessaires au bon déroulement de l’élection présidentielle de 2027 (mise en place du plan de continuité informatique) et de reconstituer la réserve de précaution du Conseil tombée en 2024-2025 à un niveau critique qui ne permettrait pas de faire face à d’éventuels imprévus.
 
 <!-- tableau id=p051-t341 pages=51 -->
-Les dépenses de personnel seraient réduites et les dépenses et de fonctionnement courant seraient stabilisées. Le tableau ci-dessous détaille les dépenses 2024, 2025 et 2026
+- **Titre** : Les dépenses de personnel seraient réduites et les dépenses et de fonctionnement courant seraient stabilisées. Le tableau ci-dessous détaille les dépenses 2024, 2025 et 2026
 
 | 2026 | Réalisation au 31/12/2024 | Estimation 2025 Total | PLF 2026 |
 | --- | --- | --- | --- |
@@ -1118,10 +1108,8 @@ Les dépenses de personnel seraient réduites et les dépenses et de fonctionnem
 | Total propositions | 19 054 179 | 17 193 265 | 19 967 827 |
 <!-- /tableau -->
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2026 ENTRE LES 4 ACTIONS REPARTITION DU BUDGET 2026 ENTRE LES 4 ACTIONS :
-
 <!-- tableau id=p051-t552 pages=51 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2026 ENTRE LES 4 ACTIONS REPARTITION DU BUDGET 2026 ENTRE LES 4 ACTIONS :
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2026 ENTRE LES 4 ACTIONS REPARTITION DU BUDGET 2026 ENTRE LES 4 ACTIONS :
 
 |  | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1146,7 +1134,7 @@ PROJET DE BUDGET POUR 2026
 Les prévisions budgétaires pour l’année 2026 sont inférieures aux sommes allouées pour l’exercice 2025.
 
 <!-- tableau id=p052-t292 pages=52 -->
-La somme demandée est inférieure de 8,5 % rapport à celle sollicitée en 2025 soit 900 000 €
+- **Titre** : La somme demandée est inférieure de 8,5 % rapport à celle sollicitée en 2025 soit 900 000 €
 
 | Dotation demandée (en €) | PLF 2025 | PLF 2026 |
 | --- | --- | --- |

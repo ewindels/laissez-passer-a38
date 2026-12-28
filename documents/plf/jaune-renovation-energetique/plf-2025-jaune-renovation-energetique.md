@@ -29,7 +29,6 @@ errata: []
 # 2025
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Note préliminaire
 
@@ -44,7 +43,6 @@ L’introduction présente des données générales concernant la rénovation é
 -L'ensemble des dépenses du budget de l'État et des autres ressources publiques, y compris les dépenses fiscales présentées dans le projet de loi de finances de l'année ainsi que la participation des employeurs à l'effort de construction, contribuant au financement d'opérations de rénovation énergétique. Le rapport précise notamment leur répartition entre les parcs résidentiels privés et sociaux ainsi qu'entre les parcs tertiaires privés et publics ; - Un récapitulatif des financements en faveur de la rénovation énergétique des bâtiments obtenus grâce au dispositif des Certificats d’économie d’énergie (CEE) pour l'année précédente et pour l'année en cours ainsi qu'une estimation des financements envisagés pour l'année à venir ; - Pour chaque type de financement, le rapport présente la répartition des opérations de rénovation énergétique par typologie de bâtiment ainsi que les réductions d'émissions de gaz à effet de serre et les économies d'énergie réalisées ou estimées.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 #### Table des matières
 
@@ -79,7 +77,6 @@ L’introduction présente des données générales concernant la rénovation é
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 <!-- sommaire -->
   - 1.5. La Participation des employeurs à l'effort de construction (PEEC) — p. 29
@@ -114,7 +111,6 @@ L’introduction présente des données générales concernant la rénovation é
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 <!-- sommaire -->
   - 3.2.2. Concernant le parc social — p. 48
@@ -122,7 +118,6 @@ L’introduction présente des données générales concernant la rénovation é
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 # INTRODUCTION
 
@@ -147,7 +142,6 @@ Les travaux menés dans le cadre de la planification écologique ont permis de p
 [^5]: 5 https://www.ecologie.gouv.fr/concertation-decarbonation-des-batiments
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 Décomposition indicative des différents leviers pour les émissions directes, sur la base des scenarios de la stratégie
 
@@ -162,7 +156,6 @@ En 2025 comme en 2024, les aides MaPrimeRénov’ continueront de financer ces d
 Le parcours est aussi davantage sécurisé avec d’une part une poursuite du développement du service public de la rénovation de l’habitat France Rénov’ – qui s’appuie sur des guichets physiques cofinancés par l’État et les collectivités territoriales et qui assure l’information, le conseil et l’orientation des ménages dans leur projet – et d’autre part la mise en place d’un accompagnement obligatoire des ménages par un tiers agréé par l’État, Mon accompagnateur Rénov’.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Le secteur du logement social remplira également sa part de l’effort, en tenant compte des caractéristiques qui lui sont propres. En effet, même si le parc social est sensiblement moins énergivore que le parc privé (9,5 % de logements qualifiés de passoires à comparer aux 18,8 % du parc locatif privé6), il a la particularité d’être caractérisé par une part accrue de logements chauffés au gaz (62 % contre 41 % pour l’ensemble des résidences principales). L’effort du secteur se traduira dans des plans de « décarbonation » déclinés par tous les bailleurs et groupes, et mis en œuvre grâce aux outils soutenus par l’État et les principaux financeurs du secteur. En particulier, l’État et la Caisse des dépôts et consignations alimenteront l’enveloppe d’éco-prêt logement social (éco-PLS), dotée de 6 Md€ sur 2023-2027, et soutiendront les changements de vecteurs énergétiques par un produit équivalent et bonifié par l’ADEME.
 
@@ -183,7 +176,6 @@ L’État et les collectivités agissent également en tant que maîtres d’ouv
 [^7]: 7 https://www.ecologie.gouv.fr/eco-energie-tertiaire-eet 8 8 https://www.i4ce.org/economie-du-climat-en-chiffres/
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Dans le logement social, les bailleurs et leurs financeurs (la Caisse des dépôts et consignations ; Action Logement et l’État et les collectivités territoriales) sont les principaux acteurs de la transition écologique et énergétique des bâtiments.
 
@@ -192,7 +184,6 @@ Les obligés au dispositif des certificats d’économies d’énergie (CEE) son
 Enfin, le secteur bancaire joue un rôle déterminant pour la distribution des prêts réglementés par l’État (éco prêt à taux zéro et prêt avance rénovation) et la couverture du reste à charge des ménages. La mobilisation des établissements bancaires est déterminante pour mobiliser les capitaux privés afin de soutenir la trajectoire ambitieuse de rénovation énergétique des bâtiments dans les années futures.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 # Le périmètre et la méthodologie retenus pour recenser l’effort financier de l’État en faveur de la rénovation énergétique
 
@@ -225,7 +216,6 @@ Ce rapport est le premier travail de recensement public des différentes sources
 - Le programme 363 « Compétitivité » supporte les crédits du plan de relance qui visent au renforcement de la compétitivité et de la résilience économique et technologique de la France, en soutenant les entreprises et l’innovation.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 NB : à compte du 1er janvier 2025, les financements de la rénovation énergétique issus du programme 174 migrent vers le programme 135. L’ensemble de l’aide MaPrimeRénov’ sera donc entièrement financée via le programme 135.
 
@@ -260,7 +250,6 @@ NB : À compter du PLF 2024, et par convention, les montants indiqués dans le V
 [^9]: 9 Pour les années précédant 2022, les données relatives aux opérations standardisées correspondent aux CEE délivrés par année d’engagement. Pour les années 2022 et 2023, les données correspondent aux volumes de CEE attendus relatifs aux opérations standardisées engagées, déclarés par les demandeurs de CEE via Emmy. Pour déterminer les CEE à engager en 2024, l’hypothèse est faite que les CEE engagés en année N seront délivrés en année N+1 et que la somme de l’état des comptes Emmy à début 2024 et des engagements sur 2024 devra permettre d’atteindre l’obligation de 3100 TWhc (hypothèse de hausse linéaire des délivrances sur 2023-2025).
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Le principal choix méthodologique opéré est de recenser les moyens consacrés à la rénovation énergétique sur la base des crédits de paiement, et non des engagements, à l’exception des moyens consacrés au plan d’investissement volontaire. En effet les différentes formes de soutiens financiers à destination de la rénovation énergétique ne permettent pas d’établir un suivi homogène en autorisations d’engagement :
 
@@ -287,7 +276,7 @@ Le principal choix méthodologique opéré est de recenser les moyens consacrés
 0
 
 <!-- tableau id=p013-t539 pages=13 -->
-2018 2019 2020 2021 2022 2023 2024 (prév) 2025 (PLF)
+- **Titre** : 2018 2019 2020 2021 2022 2023 2024 (prév) 2025 (PLF)
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (prév) | 2025 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -309,7 +298,6 @@ Ces moyens croissants en faveur de la rénovation énergétique traduisent la mo
 Pour l’estimation des montants d’aide CEE, les prix suivants ont été utilisés : 2013 à 2017 : 4 €/MWhc ; 2018 : 5,5 €/MWhc ; à compter de 2019 : 7 €/MWhc.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 politique publique, autour des principaux jalons suivants :
 
@@ -342,12 +330,10 @@ Le dispositif fiscal « seconde vie » facilitera les opérations de rénovation
 [^10]: 10 3% du parc public devra être rénové annuellement au niveau dit « nearly zero energy building » (NZEB, soit des bâtiments à énergie presque nulle) et la consommation énergétique globale du secteur public, réduite de 1,9%.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Enfin, en application de la directive (UE) 2024/1275 du Parlement européen et du Conseil du 24 avril 2024 sur la performance énergétique des bâtiments et dans un objectif de décarbonation, les dernières incitations financières à l’installation d’équipements fossiles seront supprimées.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 # 1. Les contributions à la rénovation énergétique du parc résidentiel
 
@@ -365,7 +351,7 @@ Le nombre de bénéficiaires ou de logements concernés pour chacun des principa
 | Total MPR ANAH** (logements) | 53 211 | 48 531 | 193 111 | 701 190 | 669 890 | 569 243 | 350 000 |
 | Eco-PTZ (logements) | 21 731 | 37 789 | 43 994 | 63 146 | 83 707 | 110 187 | 116 700 |
 
-* Les données sur les CEE correspondant aux années 2022 et 2023 sont encore en cours de consolidation. ** total des dossiers MPR, MPRS, MPR Parcours Accompagné, MPR Copropriétés et LocAvantages avec travaux
+- **Note** : * Les données sur les CEE correspondant aux années 2022 et 2023 sont encore en cours de consolidation. ** total des dossiers MPR, MPRS, MPR Parcours Accompagné, MPR Copropriétés et LocAvantages avec travaux
 <!-- /tableau -->
 
 ### 1.1.2. Dans le parc social
@@ -381,7 +367,6 @@ La cible de 40 000 logements locatifs sociaux à réhabiliter fixée à la Franc
 Le volume de crédits budgétaires affectés à la rénovation énergétique du parc résidentiel privé a augmenté de 110 M€ en 2018 à 1,9 Md€ en 2024 pour l’ensemble des programmes. Cette dynamique importante s’explique par la massification progressive des chantiers de rénovation énergétique depuis 2018, la transformation du CITE en subvention budgétaire à travers la création de la MaPrimeRénov’ en 2020 et le soutien massif apporté dans le cadre du plan national de relance puis de résilience.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Avec l’entrée en vigueur au 1er janvier 2024 de la réforme des aides à la rénovation énergétique, MaPrimeRénov’ a connu une forte revalorisation du soutien à la rénovation d’ampleur au travers de la création du parcours accompagné.
 
@@ -408,7 +393,6 @@ MaPrimeRénov’ a été lancée en janvier 2020 pour se substituer au CITE ains
 11 Hors propriétaires bailleurs personnes morales et personnes physiques bailleurs rénovant plus de trois logements en moins de cinq ans.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 appartements). Ce dispositif a davantage bénéficié aux catégories de ressources modestes et très modestes qui représentent 67 % des bénéficiaires (contre 31 % des ménages aux ressources intermédiaires, et 2 % de ménages aux ressources supérieures). La transformation du CITE en MPR à partir de 2020 a permis de réorienter les financements vers les ménages les plus modestes et les travaux les plus efficaces. La majorité des dossiers sont des dossiers « mono-gestes », mais la part de dossiers multi-gestes a augmenté depuis le lancement de MaPrimeRénov’, et atteint 28 % en 2023. Les principaux travaux demandés en 2023 ont porté sur le système de chauffage et/ou d’eau chaude (66 %), notamment l’installation de pompe à chaleur air-eau (19 %) et de poêle à granulés (13 %). Concernant les travaux d’isolation, 7 % de l’ensemble des travaux ont concerné l’isolation thermique des murs par l’extérieur. En 2023, ce sont 505 126 logements qui ont fait l’objet d’une prime attribuée, représentant un montant total de prime de 1,95Md€. La prime de transition énergétique intégrait aussi en 2023 le forfait « rénovation globale » à destination des ménages aux ressources intermédiaires et supérieures. En 2024, le forfait « Rénovation Globale » et l’aide MaPrimeRénov’ « Sérénité » ont été remplacés par l’aide MaPrimeRénov’ « Parcours Accompagné ». Seul le volet concernant les ménages aux ressources intermédiaires et supérieures du « Parcours Accompagné » est intégré dans la prime de transition énergétique gérée nationalement.
 
@@ -433,7 +417,7 @@ appartements). Ce dispositif a davantage bénéficié aux catégories de ressour
 0
 
 <!-- tableau id=p018-t571 pages=18 -->
-2020 2021 2022 2023 2024 (prev) 2025 (PLF)
+- **Titre** : 2020 2021 2022 2023 2024 (prev) 2025 (PLF)
 
 | En M€ | 2020 | 2021 | 2022 | 2023 | 2024 (LFI post décret d’annulation*) | 2025 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -449,7 +433,6 @@ NB : * décret n°2024-124 du 21 février 2024 portant annulation de crédits. A
 ### Les aides de l’agence nationale de l’habitat (MaPrimeRénov’ Sérénité, MaPrimeRénov’ Copropriétés, Loc’Avantages avec travaux)
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 En dehors du dispositif MaprimeRénov’ précité, distribué par un guichet national, l'Agence nationale de l'habitat (Anah) accorde historiquement des aides financières pour la réalisation de travaux d'amélioration de l'habitat (rénovation énergétique, adaptation à la perte d'autonomie...) instruites à l’échelle locale par les services déconcentrés ou les délégataires des aides à la pierre, à destination des ménages modestes et très modestes.
 
@@ -462,7 +445,6 @@ L’aide MaPrimeRénov’ Sérénité réformée depuis 2024, en « parcours acc
 En janvier 2021, l’aide MaPrimeRénov’ Copropriétés (anciennement Habiter Mieux Copropriétés) a été ouverte à tous les syndicats de copropriétaires, pour les copropriétés de plus de 15 ans et comportant au minimum 75 % de lots d’habitation occupés en résidence principale. En 2023, cette aide finançait les travaux de rénovation globale permettant un gain énergétique d’au moins 35 %, à hauteur de 25 % du montant des travaux subventionnables dans la limite de25 000 € par logement. Elle était cumulable avec une prime de 3 000 € par logement pour les copropriétés fragiles et en difficulté (les autres copropriétés pouvant cumuler l’aide avec le dispositif des CEE), deux primes de 500 € par logement chacune en cas de sortie de passoire énergétique ou d’atteinte du niveau BBC, ainsi qu’une aide individuelle complémentaire pour les propriétaires occupants modestes (1 500 €) et très modestes (3 000 €). L’aide socle était cumulable avec ces bonifications qui étaient également cumulables entre elles. Cette aide a connu une forte montée en charge : en 2021, 11 891 logements appartenant à 204 copropriétés, ont fait l’objet d’une prime attribuée, pour un montant total de prime de 83 M€. En 2022, 25 938 logements appartenant à 523 copropriétés ont fait l’objet d’une prime attribuée pour un montant total de prime de 190M€, et en 2023 ce sont 30 167 logements appartenant à 579 copropriétés, qui ont fait l’objet d’une prime attribuée pour un montant total de 236,5M€. MPR Copropriété n’a cessé de monter en puissance depuis son extension à l’ensemble des copropriétés en 2021, avec un quasi triplement du nombre de bénéficiaires entre 2021 et 2023. Loc’Avantages avec travaux
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Enfin, il existe également une aide de l’Anah pour les travaux de rénovation énergétique à destination des propriétaires bailleurs sans conditions de ressources, uniquement pour les logements dont le montant du loyer est conventionné avec l’Anah (via le dispositif Loc’Avantages). Cette aide finance à hauteur de 25 % les travaux de rénovation globale permettant d’atteindre un gain énergétique d’au moins 35 % et au moins la classe D du DPE. En 2023, 3 784 logements ont fait l’objet d’une aide attribuée aux propriétaires bailleurs, représentant un montant total d’aide de 82.4 M€, en légère baisse par rapport à 2022 (4 161 logements pour 89M€).
 
@@ -497,7 +479,7 @@ Enfin, il existe également une aide de l’Anah pour les travaux de rénovation
 0
 
 <!-- tableau id=p020-t447 pages=20 -->
-2018 2019 2020 2021 2022 2023 2024 (prev) 2025 (prev)
+- **Titre** : 2018 2019 2020 2021 2022 2023 2024 (prev) 2025 (prev)
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (LFI post décret d’annulation*) | 2025 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -516,7 +498,6 @@ N.B : * décret n°2024-124 du 21 février 2024 portant annulation de crédits. 
 Dans le cadre du Plan de relance, une enveloppe de 500 M€ pour la période 2021-2022 a été programmée pour la réhabilitation du parc locatif social, dont 445 M€ consacrés au financement d’opérations de restructuration, réhabilitation et rénovation thermique et 40 M€ pour soutenir la rénovation énergétique massive faisant appel à des solutions industrielles (appel à projets « MassiRéno »). Un budget de 15 M€ a par ailleurs été orienté en faveur du parc locatif social des régions et départements d’outre-mer dans le cadre d’un dispositif spécifique. Les subventions sont octroyées par les préfets de département ou les délégataires des aides à la pierre, dans le respect des articles D. 323-1 et suivants du code de la construction et de l’habitation relatifs à la réhabilitation des logements locatifs sociaux.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 La cible de 40 000 logements locatifs sociaux à réhabiliter a été largement atteinte avec plus de 53 000 logements financés pour 490 M€ (données de bilan au 31/01/2023) (cf. partie 1.1.2) Dans la continuité du Plan de relance, le conseil d’administration du Fonds national des aides à la pierre (FNAP) a voté le 2 mars 2023 la création d’un budget de 200 M€ dédié à la rénovation énergétique du parc social pour 2023. Les cahiers des charges adoptés par le FNAP distinguaient les rénovations et restructurations lourdes des rénovations énergétiques seules, avec des montants moyens de subventions fixés respectivement à 8 000 € et 4000 €, et visaient les passoires énergétiques (F et G avant travaux, ouverture aux E en fin d’année de gestion) atteignant au minimum une étiquette énergétique C après travaux. Le taux de réalisation est nettement plus élevé en rénovation lourde. Sur l’objectif territorialisé (hors seconde vie) de 36 377 logements rénovés fixé, 82 % ont été financés, soit 29 869 logements. Au sein de l’enveloppe dédiée à la rénovation, 15 M€ étaient également réservés à l’expérimentation « seconde vie ». Cette expérimentation devait permettre la rénovation très ambitieuse de 900 logements sociaux achevés depuis au moins 40 ans. Le comité de sélection de l’expérimentation avait retenu 25 opérations pour un total de 946 logements. Au final, 21 opérations ont été engagées pour un total de 839 logements rénovés. Ces logements doivent atteindre une DPE étiquette A ou B après travaux. Cela correspond au total à la consommation de 170 M€ d’AE. En 2024, les crédits du programme 135 ont également permis de financer un fonds pour la rénovation énergétique du parc social (FREPS), par l’inscription en loi de finances initiale 2024 de 400 M€ d’AE et de 40 M€ de CP. Ce soutien s’est fait via l’octroi de subventions visant à renforcer l’accompagnement des bailleurs sociaux ayant les plus forts enjeux de rénovation énergétique sur leur parc et à encourager ceux disposant d’une stratégie de rénovation globale cohérente permettant notamment d’en apprécier la soutenabilité. La prévision pour l’année 2024 s’élève à 8 M€ en CP. En 2025, il est prévu 50,5 M€ de CP au titre des paiements relatifs à cette enveloppe.
 
@@ -550,7 +531,6 @@ La cible de 40 000 logements locatifs sociaux à réhabiliter a été largement 
 ###### Plan de relance P362 20 74 93 144,4 118 Enveloppe 2023 FNAP - - 0 5,7 70,2
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 ###### FREPS P135 - - - 8 50,5
 
@@ -569,7 +549,6 @@ Différents dispositifs fiscaux encouragent la rénovation énergétique des log
 L’article 278-0 bis A du CGI prévoit l’application d’un taux réduit de TVA de 5,5 % aux travaux d’amélioration de la qualité énergétique des logements achevés depuis plus de deux ans, ainsi qu’aux travaux induits qui leur sont indissociablement liés. Jusqu’à l’entrée en vigueur de l’article 65 de la loi de finances initiale pour 2023, cet avantage fiscal était réservé aux travaux portant sur la pose, l’installation et l’entretien des matériaux et équipements éligibles au CITE. Devenu obsolète en raison de la suppression du CITE et de l’évolution récente d’autres dispositifs en faveur de la transition énergétique (tels que l’éco-PTZ et MaPrimeRénov’), ce périmètre a été révisé et recouvre désormais les prestations portant sur la pose, l’installation, l’adaptation et l’entretien de matériaux, d’équipements, d’appareils ou de systèmes ayant pour objet d’économiser l’énergie ou de recourir à de l’énergie produite à partir de sources renouvelables (par l’amélioration de l’isolation thermique, du chauffage et de la ventilation ou de la production d’eau chaude sanitaire). La nature et le contenu des prestations éligibles, les caractéristiques et les niveaux de performance des matériaux, équipements, appareils et systèmes concernés doivent être précisés par voie règlementaire d’ici la fin de l’année. Ce dispositif correspond à la dépense fiscale n°730223, dont l’évolution est retracée dans le tableau ci-dessous.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 ## Dépense fiscale nette liée au taux réduit de TVA à 5,5% (en M€)
 
@@ -600,7 +579,6 @@ En M€ 2018 2019 2020 2021 2022 2023 2024 (prév)
 Depuis l’adoption de la loi de finances pour 2009 et conformément aux articles 244 quater U et 199 ter S du CGI, la distribution de l’éco-prêt à taux zéro (éco-PTZ), qui sert à financer l’amélioration de la performance énergétique globale des logements achevés depuis plus de deux ans, utilisés en tant que résidence principale ou destinés à l’être, ouvre droit à un crédit d’impôt. Celui-ci peut être versé aux établissements de crédit, aux sociétés de financement ainsi qu’aux sociétés de tiers-financement. Les travaux qui ouvrent droit à l’éco-PTZ peuvent être constitués d’un seul geste, de bouquet de gestes ou de travaux de rénovation énergétique globale. Les travaux de réhabilitation d’assainissement non collectif sont aussi éligibles. Le bénéfice de cet avantage fiscal est conditionné au respect d’un plafond de financement et d’une durée maximale de remboursement qui doivent correspondre aux caractéristiques de la catégorie d’éco-PTZ mobilisée. La loi de finances pour 2022 a permis de revaloriser l’éco-PTZ « Performance énergétique globale » avec un plafond de 50 000 € et une durée maximale de remboursement portée à 20 ans. En parallèle, une nouvelle catégorie couplée au bénéfice des subventions MaPrimeRénov’ en faveur de la rénovation énergétique (« éco-PTZ PrimeRénov ») a été créée et permet de simplifier considérablement le parcours usager pour le financement du reste à charge. Par la suite, la loi de finances pour 2024 a prolongé le dispositif jusqu’au 31 décembre 2027 et a permis d’étendre les possibilités de couplage aux syndicats de copropriétaires tout en revalorisant les offres « éco-PTZ PrimeRénov’ » dont le plafond de financement est désormais de 50 000 € avec une durée maximale de remboursement de 20 ans. Ce dispositif est associé à la dépense fiscale n°210321, dont le montant, de même que le nombre de prêts émis, est évalué ci-dessous :
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 ## Evolution de la dépense fiscale liée à l'éco-PTZ (M€)
 
@@ -649,7 +627,6 @@ La dynamique de production d’éco-PTZ a très fortement augmenté, passant de 
 Supprimé pour les dépenses effectuées depuis le 1er janvier 2021, le crédit d’impôt sur le revenu codifié à l’article 200 quater du CGI s’appliquait au titre des dépenses de travaux destinés à améliorer la performance énergétique des résidences principales achevées depuis plus de deux ans. Plafonné selon la situation personnelle du contribuable, l’avantage fiscal s’appliquait pour le calcul de l’impôt dû au titre de l’année du paiement de la dépense y ouvrant droit. Il bénéficiait aux contribuables dont les ressources, sans être inférieures à un plancher fixé selon la composition du ménage, n’excédaient pas un plafond dépendant du quotient familial. Il a été remplacé par MaPrimeRénov’ pour les dépenses engagées à partir du 1er janvier 2020, et maintenu pour les dépenses engagées avant. Ce dispositif est associé à la dépense fiscale n° 110222, dont le montant, de même que le nombre de bénéficiaires, est évalué ci-dessous (fin d’incidence budgétaire en 2022) :
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 <!-- tableau id=p025-t082 pages=25 -->
 | Dépense fiscale liée au crédit d'impot pour la transition énergétique (CITE) (en M€) 2500 2000 1500 1000 500 0 2018 2019 2020 2021 2022 | Dépense fiscale liée au crédit d'impot pour la transition énergétique (CITE) (en M€) 2500 2000 1500 1000 500 0 2018 2019 2020 2021 2022 › 2018 | Dépense fiscale liée au crédit d'impot pour la transition énergétique (CITE) (en M€) 2500 2000 1500 1000 500 0 2018 2019 2020 2021 2022 › 2019 | Dépense fiscale liée au crédit d'impot pour la transition énergétique (CITE) (en M€) 2500 2000 1500 1000 500 0 2018 2019 2020 2021 2022 › 2020 |  | Dépense fiscale liée au crédit d'impot pour la transition énergétique (CITE) (en M€) 2500 2000 1500 1000 500 0 2018 2019 2020 2021 2022 › 2021 | Dépense fiscale liée au crédit d'impot pour la transition énergétique (CITE) (en M€) 2500 2000 1500 1000 500 0 2018 2019 2020 2021 2022 › 2022 |  |
@@ -665,7 +642,6 @@ Avant le lancement de MaPrimeRénov’, le CITE bénéficiait majoritairement au
 Dans une logique d’entretien et de valorisation de leur patrimoine immobilier, les bailleurs sont amenés à effectuer périodiquement des travaux de grosses réparations et d’amélioration de leur logement. Ces travaux peuvent notamment concerner la rénovation énergétique, dont la quote-part est estimée à 15% du montant de la dépense totale du dispositif. Ce dispositif correspond à la dépense fiscale n°130201, dont l’évolution est retracée dans le tableau ci-dessous (pour 15% du montant total)
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ## Quote-part du déficit foncier dédié à la rénovation énergétique (en M€)
 
@@ -708,7 +684,6 @@ La fiscalité favorable à la rénovation énergétique est aménagée pour perm
 Dans le parc social, la rénovation énergétique est encouragée par le dégrèvement que prévoit l’article 1391 E du CGI sur la cotisation de taxe foncière sur les propriétés bâties (TFPB). Cet avantage fiscal s’applique aux travaux réalisés sur les logements appartenant aux organismes d’habitation à loyer modéré, aux sociétés d’économie mixte (SEM) chargées de la réalisation ou de la gestion de logements sociaux et aux organismes qui concourent aux objectifs de la politique d’aide au logement.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 Il est égal au quart des dépenses de travaux de rénovation, déduction faite des subventions perçues afférentes à ces dépenses, payées au cours de l’année précédant celle au titre de laquelle l’imposition est due. À compter des impositions établies au titre de l’année 2019, le périmètre de ce dégrèvement recouvre les travaux de rénovation énergétique qui ouvraient droit, avant l’entrée en vigueur de la loi de finances initiale pour 2018, au taux réduit de TVA de 5,5 % alors prévu à l’article 278 sexies du CGI. L’article 1391 E de ce même code s’applique ainsi aux travaux ayant pour objet de concourir directement à la réalisation d'économies d'énergie et de fluides, sous réserve qu’ils portent sur les éléments, équipements et systèmes qu’il énumère. Ce dispositif est associé à la dépense fiscale n° 050204, dont le montant ainsi que le nombre de bénéficiaires sont évalués ci-dessous :
 
@@ -735,7 +710,7 @@ Il est égal au quart des dépenses de travaux de rénovation, déduction faite 
 0
 
 <!-- tableau id=p027-t470 pages=27 -->
-2018 2019 2020 2021 2022 2023 2024 (prev) 2025 (prev)
+- **Titre** : 2018 2019 2020 2021 2022 2023 2024 (prev) 2025 (prev)
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (prév) | 2025 (prév) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -751,7 +726,6 @@ Il est égal au quart des dépenses de travaux de rénovation, déduction faite 
 La directive 2003/87/CE du 13 octobre 2003 relative au système européen d’échange de quotas d’émission de gaz à effet de serre dispose qu’un pourcentage minimal de 50 % des recettes tirées de la mise aux enchères des quotas, ou l’équivalent en valeur financière de ces recettes, soit utilisé pour lutter contre le réchauffement climatique, au travers notamment de mesures destinées à améliorer l’efficacité énergétique. Une partie substantielle des ressources propres de l’Anah provient de la vente aux enchères des quotas carbone. Ce produit s’est élevé à 481 M€ en 2022 et à 700 M€ en 2023. L’estimation retenue au budget initial de 2024 de l’agence est de 700 M€, plafond arrêté par la loi de finances pour 2024. Le PLF pour 2025 prévoit de maintenir constant ce plafond pour 2025.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 ## Recettes des quotas carbonne (M€)
 
@@ -786,7 +760,6 @@ L'éco-prêt logement social (éco-PLS) est un dispositif issu des travaux du Gr
 En 2023, environ 810 M€ d’Eco-PLS ont été distribués par la Caisse des dépôts et consignations, pour un équivalent-subventions estimé à 101 M€.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 ## Equivalent subvention lié à l'éco-PLS (en M€)
 
@@ -807,7 +780,7 @@ En 2023, environ 810 M€ d’Eco-PLS ont été distribués par la Caisse des d�
 0
 
 <!-- tableau id=p029-t298 pages=29 -->
-2018 2019 2020 2021 2022 2023 2024 (prev) 2025 (prev)
+- **Titre** : 2018 2019 2020 2021 2022 2023 2024 (prev) 2025 (prev)
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (prev) | 2025 (prev) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -824,7 +797,6 @@ En 2023, environ 810 M€ d’Eco-PLS ont été distribués par la Caisse des d�
 En 2019, le Gouvernement et les partenaires sociaux ont demandé au groupe Action Logement de mobiliser ses ressources financières pour permettre le déploiement d’un Plan d’investissement Volontaire (PIV). Ce plan, financé par la réorientation d’une part des emplois prévus, la mobilisation des réserves du groupe et une levée de dette sur les marchés financiers, totalise un montant de 9 Md€ d’investissement sur la période 2019-2022. Les emplois du PIV actés par la convention du 25 avril 2019 ont permis de consacrer 1,25 Md€ de subventions à destination des propriétaires dans l’objectif de financer jusqu’à 100 % des travaux de rénovation énergétique de leur logement. Ces aides ont connu un fort succès à partir du dernier trimestre de l’année 2020, ce qui a conduit à la saturation rapide de l’enveloppe et à la fermeture du dépôt des demandes.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 ## Engagement des subventions du Plan d'investissement volontaire (en M€)
 
@@ -865,7 +837,6 @@ Sur les exercices 2020-2024, la PEEC est le principal financeur du Fonds nationa
 La convention 2023-2027, signée le 16 juin 2023 entre l’État et les partenaires sociaux du groupe Action Logement, prévoit 1,7 Md€ en fonds propres et plus de 2,2Md€ en prêts pour accompagner les bailleurs sociaux dans la production de logements sociaux et intermédiaires, qui pourront pour partie être mobilisés en faveur de l’effort de rénovation énergétique et de réhabilitation de leur parc, sur la période 2023-2027. A ces deux enveloppes s’ajoutent 780M€ de prêts à destination de la construction et la réhabilitation de logements en outre-mer.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 1.6. La contribution du dispositif des Certificats d’économie d’énergie (CEE) Le dispositif des CEE repose sur une obligation de réalisation d’économies d’énergie imposée aux vendeurs d’énergie (électricité, gaz, chaleur, froid, fioul domestique, GPL, GPL carburant et carburants automobiles). Les énergéticiens doivent inciter à la réalisation d’économies d’énergie (notamment via des aides à la rénovation énergétique) pour justifier auprès de l’État de la réalisation de leur obligation d'économies d'énergie. Le dispositif contribue ainsi de manière significative à la politique de rénovation énergétique : en 2023, il représente de l'ordre de 2,5 Md€ d'aide par an pour la rénovation du parc résidentiel de logements via la réalisation d’opérations standardisées et spécifiques (opérations d’installation de chauffage performant, d’isolation des logements, y compris de personnes en situation de précarité énergétique). Le dispositif de suivi des CEE ne permet pas de différencier le soutien apporté par le dispositif pour le parc privé et le parc social.
 
@@ -916,7 +887,7 @@ La convention 2023-2027, signée le 16 juin 2023 entre l’État et les partenai
 ##### Op. stand. Classique Op. stand. Précarité Montant estimé (M€)
 
 <!-- tableau id=p031-t583 pages=31 -->
-Note : Les CEE engagés correspondent à la signature des devis par les ménages.
+- **Titre** : Note : Les CEE engagés correspondent à la signature des devis par les ménages.
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (prev) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,12 +899,9 @@ Note : Les CEE engagés correspondent à la signature des devis par les ménages
 L’année 2022 présente un creux en termes de CEE attendus et de montant d’aides associé, reflet d’une production de CEE très importante en fin de 4ème période (en 2021), qui a conduit à un surstock de CEE et à une moindre « production » de CEE en début de 5ème période et à une baisse du prix des CEE. Suite à l’augmentation des obligations CEE de 400 térawattheures cumulées (TWhc) pour l’obligation précarité et de 200 TWhc pour l’obligation classique pour les années 2023 à 2025, il est observé un rebond en termes d’opérations engagées en 2023 par rapport à 2022, tendance qui se poursuit en 2024.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
-
-##### Les programmes dans le secteur du bâtiment sont les suivants :
 
 <!-- tableau id=p032-t092 pages=32-33 -->
-Les programmes dans le secteur du bâtiment sont les suivants :
+- **Titre** : Les programmes dans le secteur du bâtiment sont les suivants :
 
 | Numéro | Thème | Nom du programme | Objet | Volume (GWhc) | Budget (en M€) | Date de début | Date de fin | Délivranc e 2023 (TWhc) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -971,14 +939,12 @@ Les programmes dans le secteur du bâtiment sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 ### Le fonds de garantie pour la rénovation (FGR)
 
 Ce fonds permet de garantir les éco-prêts sous conditions de ressources pour favoriser leur diffusion aux ménages modestes. Il favorise également la diffusion des prêts à la rénovation énergétique aux copropriétés, en mettant en place une contre-garantie. Son champ a aussi été élargi aux prêts avance rénovation (PAR et PAR+) afin de garantir une partie de la valeur de l’hypothèque. Le FGR est exclusivement financé par EDF. Le programme PRO-FGRE, porté par la SGFGAS, dans le cadre du dispositif des certificats d’économies d’énergie (CEE) a été institué en application des articles L. 221-1 et de l’article L. 221-7 du code de l’énergie, et par arrêté du 17 avril 2018. Le compartiment des éco-prêts individuels est doté de 13,7 millions d’euros disponibles, le compartiment des prêts avance rénovation est doté de 3 millions d’euros et le compartiment des prêts collectifs est doté de 1,9 millions d’euros.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 # 2. Les contributions à la rénovation énergétique du parc tertiaire
 
@@ -991,7 +957,6 @@ Le dispositif structurant pour atteindre les objectifs de performance énergéti
 -actions d’efficacité et de sobriété énergétique, avec en particulier l’installation d’équipements de contrôle et de gestion automatisée des bâtiments ; - investissements dans la rénovation et la décarbonation des vecteurs de chauffage. Les premiers objectifs fixés par le décret « éco-énergie tertiaire » ne nécessitent pas de lourds travaux de rénovation et les premiers leviers sont mobilisables sans investissements et/ou avec un retour sur investissement rapide. En conséquence, les aides apportées par l’État se concentrent sur les acteurs nécessitant un soutien pour améliorer l’équilibre financier de leurs opérations. Cela concerne les collectivités locales, propriétaires de près d’un tiers du parc immobilier tertiaire au niveau national (280 millions de m²), à travers les dotations de l’État (DSIL, DSID, DPV et DETR – cf. partie 2.1.2) et, depuis 2023, le Fonds Vert. Cela concerne également les TPE et PME du secteur privé, dont les investissements dans la rénovation énergétique sont soutenus à l’aide d’un crédit d’impôt dédié.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 ## 2.1. Les dépenses budgétaires affectées à la rénovation énergétique des bâtiments
 
@@ -1024,7 +989,6 @@ Rénovation énergétique des TPE/PME 95 M€ d’autorisations d’engagement o
 ###### En M€ 2021 2022 2023 Aide de l’Etat 32 20 25
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 ### 2.1.2. Dans le secteur public
 
@@ -1075,7 +1039,6 @@ Cette première mesure est en voie de finalisation.
 En 2020, dans le contexte de la relance de l’économie, le Gouvernement a souhaité réserver un montant de 2,7 Md€ pour le soutien aux travaux de rénovation énergétique des bâtiments publics de l’État et de ses établissements publics / opérateurs. Il s’agissait également de répondre aux objectifs traditionnels de la politique immobilière de l’État, notamment en améliorant les conditions de travail des agents et l’accueil des usagers.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 4 214 projets de rénovation énergétique bâtimentaire (dont la moitié consacrée à l’enseignement supérieur et à la recherche) ont été sélectionnés par le Premier ministre lors de la conférence nationale de l’immobilier public du 14 décembre 2020 pour un montant de 2,7 Md€. Les projets ont été retenus selon deux critères :
 
@@ -1096,7 +1059,6 @@ En 2024, outre les crédits permettant la poursuite du programme de rénovation 
 Ces crédits seront essentiellement consacrés au cofinancement i/ de travaux « à gains énergétiques rapides » et ii/ d’opérations lourdes de rénovation énergétique, permettant une forte réduction de la consommation énergétique ; ces dernières incluront également des travaux de densification des espaces occupés, afin de faciliter l’atteinte de la cible de 16 m² de surface utile brute par résident définie dans la circulaire de la Première ministre du 8 février 2023 relative à la nouvelle doctrine d’occupation des immeubles tertiaires de l’État. Cet effort d’investissement permettra ainsi de diminuer tant les émissions de gaz à effet de serre du parc immobilier de l’État que sa contribution à l’artificialisation des sols, tout en réduisant les dépenses de fonctionnement correspondantes.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 Les bâtiments des collectivités locales Programme 119 - Concours financiers aux collectivités territoriales et à leurs groupements Le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements » poursuit deux objectifs : D’une part, il vise à soutenir les projets d’investissement des territoires via les dotations d’investissement :
 
@@ -1111,7 +1073,6 @@ Le programme 119 contribue à la rénovation thermique des bâtiments à travers
 Les crédits du plan de relance ont été largement mobilisés pour soutenir les projets de rénovation thermique des collectivités en 2020 et en 2021. La troisième loi de finances rectificative pour 2020 a doté la DSIL de 950 M€ en autorisation d’engagement supplémentaires (DSIL « exceptionnelle), qui ont permis de financer 667 projets de rénovation thermique (dont 322 concernent des bâtiments scolaires et 209 des mairies), pour un montant total de subventions de 76,3 M€.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 <!-- tableau id=p039-t117 pages=39 -->
 | En M€ (AE) | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
@@ -1140,14 +1101,12 @@ Les crédits destinés à cette mesure portée par le Ministère des sports et d
 Annoncé à l’été 2022 et effectif depuis début 2023, le fonds vert est un dispositif inédit pour accélérer la transition écologique dans les territoires. Doté de 2 milliards d’euros de crédits en 2023 et 2024 (2,5Md€ votés pour 2024 et 2Mds€ après l’annulation de crédits du plan d’économies nationales12), il est destiné à financer des projets présentés par les collectivités territoriales et leurs partenaires dans les domaines de la performance environnementale, de l’adaptation du territoire au changement climatique et de l’amélioration du cadre de vie. Sa gestion est déconcentrée au niveau des préfets de région et de département et ses enveloppes financières sont fongibles entre les différentes mesures proposées, dont une porte sur la rénovation énergétique des bâtiments publics locaux. La pérennisation du fonds vert jusqu’en 2027 a été annoncée en avril 2023. La rénovation énergétique et la renaturation des établissements scolaires des écoles constituent une priorité en 2024 avec une enveloppe dédiée de 500 millions d’euros. La mesure de rénovation énergétique des bâtiments publics locaux du Fonds vert s’inscrit dans le prolongement des crédits affectés à la rénovation énergétique des bâtiments publics dans le cadre du plan de relance (DSIL et DSID RT). Via cette mesure, le fonds vert vise une diminution des consommations d’énergie des bâtiments rénovés d’au moins 40% en moyenne en 2023 et 45% en 2024, ainsi qu’une baisse significative des émissions de gaz à effet de serre. Une étude thermique, transmise lors du dépôt du dossier de candidature, permet d’estimer les taux d’économies d’énergie attendues par la réalisation des travaux aidés. En 2023, le nombre de projets bénéficiaires s’élève à 3 354, pour un montant total de subventions attribuées s’élevant à 764 M€ et un montant total de dépenses de 3,1 Md€. Les données déclarées par les porteurs de projet dans les formulaires de demande et remontées au niveau national permettent de donner les éléments de bilan suivants :
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 -Les projets soutenus en 2023 concernent 11 700 bâtiments pour 6,7 millions de m² ; - Sur l’ensemble des projets, les économies d’énergie attendues atteignent 51%, ce qui représente un gain estimé de 350GWhEF/an (après réalisation des projets financés et sur la durée de vie des investissements) ; - Plus du tiers des projets soutenus concernent un bâtiment scolaire (1 204 dossiers) ; - Les trois-quarts des projets incluent l’isolation des murs, planchers ou toiture ; - Plus de 6 projets sur 10 incluent un changement de système de chauffage, dont 1 119 projets permettant une sortie des énergies fossiles (551 projets avec remplacement d’une chaudière fioul et 568 avec remplacement d’une chaudière gaz). Le nombre de dossiers acceptés s’élève début juillet 2024 à 1 300 pour un montant total d’investissements de 1Md€ et un montant d’aide attribuée de 183M€ (AE consommés). La mesure de rénovation énergétique des bâtiments publics locaux est toujours très sollicitée en 2024 avec près de 4 250 dossiers déposés sur les 6 premiers mois de l’année.
 
 12 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 ## Crédits de paiement consacrés au financement de la rénovation énergétique des bâtiments des collectivités (M€)
 
@@ -1168,7 +1127,7 @@ Annoncé à l’été 2022 et effectif depuis début 2023, le fonds vert est un 
 2018 2019 2020 2021 2022 2023 2024 (prev) 2025 (prev)
 
 <!-- tableau id=p041-t328 pages=41 -->
-P119 (DETR, DSIL, DSID, DPV) P362 (DSIL RT, DSID RT) P362 (DRI) P380 (Fonds Vert)
+- **Titre** : P119 (DETR, DSIL, DSID, DPV) P362 (DSIL RT, DSID RT) P362 (DRI) P380 (Fonds Vert)
 
 | En M€ (CP) | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (prév) | 2025 (prév) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1191,7 +1150,6 @@ collectivités
 Instauré initialement dans le cadre du plan de relance pour les dépenses engagées entre le 1er octobre 2020 et le 31 décembre 2021, le crédit d’impôt pour la rénovation énergétique des TPE/PME a été reconduit par la loi de finance 2023 pour les années 2023 et 2024 (dépenses engagées entre le 1er janvier 2023 et le 31 décembre 2024). Peuvent en bénéficier les TPE et PME de tous les secteurs d’activité, soumises à l'impôt sur le revenu ou l'impôt sur les sociétés, pour les dépenses au titre de la rénovation énergétique des bâtiments ou parties de bâtiments à usage tertiaire dont elles sont propriétaires ou locataires et qu'elles affectent à l'exercice de leur activité. La construction du bâtiment concerné doit être achevée depuis plus de deux ans à la date d'exécution des travaux. Le montant de ce crédit d’impôt est de 30 % des dépenses éligibles, dans la limite de 25 000€ par entreprise. Les travaux éligibles concernent : l'isolation, les systèmes de chauffage (biomasse et pompe à chaleur) et de production d'eau chaude sanitaire (solaire), les systèmes de ventilation, les systèmes de régulation du chauffage et de la ventilation, le raccordement à un réseau de chaleur ou de froid. La liste des dépenses éligibles au crédit d'impôt est fixée à l'article 27 de la loi de finances pour 2021. Au total, la dépense budgétaire pour ce crédit d’impôt s’est élevée à 19 M€ en 2021, au titre des dépenses réalisées en 2020 (5 700 entreprises bénéficiaires) et 5 M€ en 2022 (820 entreprises bénéficiaires). La baisse significative du nombre de bénéficiaires au titre de l’impôt sur le revenu s'explique par la mise en place d'un contrôle afin que ce crédit d'impôt ne puisse pas bénéficier aux usagers non professionnels. Pour l'année 2023 (données provisoires) 459 entreprises ont bénéficié de ce crédit d'impôt pour un montant de 3,2 M€ (209 entreprises pour un montant de crédit d'impôt agrégé de 1,9 M€ au titre de l'impôt sur les sociétés et 250 entreprises pour un crédit d'impôt agrégé de 1,3 M€ au titre de l'impôt sur le revenu). Ce dispositif correspond à la dépense fiscale n°210328, dont l’évolution est retracée dans le tableau ci-dessous. Le coût prévisionnel pour 2024 et 2025 est de 5 M€.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 ## Crédit d'impôt au titre des dépenses engagées par les PME pour la rénovation énergétique (en M€)
 
@@ -1232,7 +1190,6 @@ Le grand plan d’investissement (GPI), qui couvre la période 2018-2022, et le 
 13 Action 2-3 du GPI : Mise en place d’une enveloppe de prêts et fonds propres de la CDC pour la rénovation énergétique des bâtiments des collectivités territoriales. Les données reportées dans le tableau prennent en compte à la fois les ressources prêts (GPI AMBRE) et les ressources en fonds propres de la CDC.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 par la CDC pour un montant sur l’année de 100 M€ (prêts et investissements). L’année 2021 a notamment été marquée par :
 
@@ -1259,7 +1216,6 @@ par la CDC pour un montant sur l’année de 100 M€ (prêts et investissements
 14 L’Intracting est un dispositif financier innovant qui consiste à réaliser des travaux de performance énergétique générant des économies d’énergie avec un temps de retour de l’ordre de 13 ans. Ces économies sont affectées au remboursement des avances consenties par la Banque des Territoires, voire au financement de nouveaux projets.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 ## CEE engagés ou attendus et montants d'aide CEE en secteur tertiaire
 
@@ -1308,7 +1264,7 @@ par la CDC pour un montant sur l’année de 100 M€ (prêts et investissements
 ##### Op. stand. Classique Montant estimé (M€)
 
 <!-- tableau id=p044-t349 pages=44 -->
-Note : Les CEE engagés correspondent à la signature des devis.
+- **Titre** : Note : Les CEE engagés correspondent à la signature des devis.
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (prev) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,7 +1277,7 @@ L’année 2022 est quasiment stable en termes de CEE attendus pour le secteur t
 #### Programmes CEE spécifiques au tertiaire
 
 <!-- tableau id=p044-t562 pages=44 -->
-Les CEE contribuent également à la rénovation énergétique des bâtiments via les programmes CEE (L221-7 du code de l’énergie).
+- **Titre** : Les CEE contribuent également à la rénovation énergétique des bâtiments via les programmes CEE (L221-7 du code de l’énergie).
 
 | Nom du programme | Volume (GWhc) | Budget (en M€) | Statut (en cours/terminé / en projet) | Durée (ans) | Année début | Année fin | Délivrance en 4e période CEE (TWhc) | Délivrance 2022 (TWhc) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,7 +1288,6 @@ Les CEE contribuent également à la rénovation énergétique des bâtiments vi
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 # 3. Impact des financements apportés aux bénéficiaires finaux sur la politique publique de rénovation énergétique des bâtiments
 
@@ -1370,7 +1325,6 @@ période 2018-2023. Périmètre des dossiers engagés. Sources : ONRE, calculs D
 [^15]: 15 Les estimations des économies d’énergie associées à chaque dispositif sont résumées dans le tableau, en économies d’énergie totales et en économies d’énergie moyenne par logement. La plupart des données proviennent de l’ONRE, hormis celles en italique qui sont des estimations de la Direction de l’habitat, de l’urbanisme et des paysages, réalisées à partir d’économies d’énergie moyennes. À noter qu’il s’agit d’estimations conventionnelles, c’est-à-dire théoriques. Les économies d’énergie réelles peuvent varier des estimations conventionnelles pour plusieurs raisons : effet rebond, qualité des travaux, caractéristiques des logements, etc.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 ### 3.1.2. Concernant le parc social
 
@@ -1385,10 +1339,9 @@ En outre :
 Dans le cas des subventions de l’appel à projets spécifique pour la massification de la rénovation exemplaire du parc social « MassiRéno », la consommation énergétique du logement après travaux, évaluée selon la méthode Th-C-E ex, doit être inférieure à 80 kWh/m².an pour les cinq usages réglementés de l’énergie (chauffage, refroidissement, eau chaude sanitaire, ventilation et auxiliaires), modulée par les coefficients tenant compte de la zone climatique et de l’altitude tels que définis au a du 2° de l’article 2 de l’arrêté du 29 septembre 2009. Le respect de ces critères permet de s’assurer que ces opérations, financées en partie par le Plan de relance européen, permettent d’atteindre une baisse de la consommation d’énergie primaire d’au moins 30 % en moyenne, hors dispositif spécifique à l’Outre-mer, conformément aux exigences fixées par la Commission européenne. Concernant 2023 et le budget du FNAP, le cahier des charges du 24 février 2023 relatif aux critères d’éligibilité des opérations de rénovation ou restructuration lourde de droit commun « Palulos » prévoit de financer la réhabilitation des logements fortement consommateurs d’énergie, de classe DPE F et G avant travaux. Le niveau de performance des logements après travaux doit correspondre au minimum à la classe C du diagnostic de performance énergétique. Le cahier des charges du 2 mars 2023 relatif aux critères d’éligibilité des opérations relatives à l’expérimentation « seconde vie des logements locatifs sociaux » prévoit de financer la réhabilitation de logements fortement consommateurs d’énergie, de classe DPE F et G avant travaux avec l’atteinte a minima de la classe B du DPE, évaluée selon la méthode 3CL DPE 2021 soit une consommation inférieure à 110 kWhEP/m²/an et des émissions de gaz à effet de serre inférieures à 11kgéqCO2/m²/an. Enfin, pour l’année 2024, le cahier des charges du fonds de rénovation énergétique du parc social vise i) pour la rénovation énergétique, les logements sociaux de plus de 15 ans étiquetés E, F et G (et à titre dérogatoire, D) avant travaux faisant l’objet d’une rénovation leur permettant d’atteindre a minima la classe C du DPE et un gain énergétique de 40% et ii) pour l’aide au changement de vecteurs,  les logements de plus de 15 ans étiquetés G à C avant travaux, avec une étiquette énergie entre E et C. Ce paramétrage doit permettre de cibler l’aide sur les logements dont la performance est principalement dégradée par les émissions de GES. Le dispositif fiscal Seconde vie, adopté par la loi de finance initiale 2024 vise quant à lui les logements sociaux de plus de quarante ans avec une étiquette DPE E, F ou G avant travaux et atteignant une étiquette DPE A ou B après travaux.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 <!-- tableau id=p047-t096 pages=47 -->
-Estimations des économies annuelles d’énergie pour les logements financés sur la période 2021-2023 :
+- **Titre** : Estimations des économies annuelles d’énergie pour les logements financés sur la période 2021-2023 :
 
 | Nb de logements avant travaux |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -1410,7 +1363,6 @@ Les estimations sont calculées de la manière suivante :
 [^16]: 16 Le calcul réalisé pour les DPE établis après le 1er juillet 2021 est basé sur des hypothèses fortes et ne reflète pas le gain réel mais simplement une estimation. En effet, dans le cadre du nouveau DPE, l'appartenance à une classe DPE dépend désormais de deux variables : la consommation conventionnelle en énergie primaire, mais aussi les émissions induites de gaz à effet de serre. Un logement chauffé au fioul peut ainsi se retrouver classé en F alors que sa consommation conventionnelle en énergie primaire correspond à celle de la classe D, puisque l'étiquette du nouveau DPE reprend désormais l'étiquette la plus défavorable. Ainsi, un logement classé F peut présenter une consommation conventionnelle en énergie primaire très éloignée de la médiane énergétique de la classe F.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 ## 3.2. La réduction des gaz à effet de serre générés par le parc résidentiel
 
@@ -1448,14 +1400,11 @@ période 2018-2023. Sources : ONRE, calculs DHUP.
 Les dispositifs pour la rénovation du parc social entre les années 2021 et 2023 sont décrits ci-dessus, paragraphe 3.1.2. Ces dispositifs visaient la réduction de la consommation énergétique, de sorte qu’aucune exigence n’a été formulée pour la réduction des émissions de GES, sinon l’exigence de non-dégradation des émissions de GES.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 Si la réduction des émissions est attendue par truchement des rénovations énergétiques, aucune donnée n’est disponible pour l’instant permettant d’estimer la réduction attendue. Les champs « émission de GES » avant et après travaux ont été intégrés dans le SIAP pour l’année 2024. Ils devraient permettre un suivi de cette donnée à l’avenir.
 
-## 3.3. Objectifs concernant le parc tertiaire Objectifs de réduction des consommations d’énergie
-
 <!-- tableau id=p049-t216 pages=49 -->
-3.3. Objectifs concernant le parc tertiaire Objectifs de réduction des consommations d’énergie
+- **Titre** : 3.3. Objectifs concernant le parc tertiaire Objectifs de réduction des consommations d’énergie
 
 | Mesures | BOP | Gain énergétique attendu à livraison (GWh/an) |
 | --- | --- | --- |
@@ -1463,6 +1412,6 @@ Si la réduction des émissions est attendue par truchement des rénovations én
 | France relance | 362 | 400 GWh |
 | Résilience I | 723 | 122 GWh |
 | Résilience II | 348 | 200 GWh |
-<!-- /tableau -->
 
-Source : Dossiers de labellisation, indicateurs de performance Des données pourront à l’avenir être extraites de l’observatoire de la Performance Énergétique, de la Rénovation et des Actions du Tertiaire (base OPERAT). Cette plateforme permet aux propriétaires et occupants assujettis au dispositif Eco Energie de déclarer leurs consommations d’énergie et ainsi vérifier qu’ils se conforment aux dispositions réglementaires. Cette base est opérationnelle depuis le 30 septembre 2022. Le recul sur les déclarations réalisées n’est néanmoins pas encore suffisant pour produire des analyses fiables et pertinentes. La DGALN et l’ADEME travaillent actuellement au renforcement de la qualité des données de la plateforme ainsi qu'à la détermination et à l'augmentation du taux de remplissage (actions de relances mails ou courriers). Il est également prévu un suivi renforcé de la mise en place du dispositif dans le cadre de groupes de travail avec les acteurs des filières. Ces groupes de travail devraient permettre de partager un retour d'expérience et de publier des indicateurs de suivi renforcés du dispositif.
+- **Source** : Dossiers de labellisation, indicateurs de performance Des données pourront à l’avenir être extraites de l’observatoire de la Performance Énergétique, de la Rénovation et des Actions du Tertiaire (base OPERAT). Cette plateforme permet aux propriétaires et occupants assujettis au dispositif Eco Energie de déclarer leurs consommations d’énergie et ainsi vérifier qu’ils se conforment aux dispositions réglementaires. Cette base est opérationnelle depuis le 30 septembre 2022. Le recul sur les déclarations réalisées n’est néanmoins pas encore suffisant pour produire des analyses fiables et pertinentes. La DGALN et l’ADEME travaillent actuellement au renforcement de la qualité des données de la plateforme ainsi qu'à la détermination et à l'augmentation du taux de remplissage (actions de relances mails ou courriers). Il est également prévu un suivi renforcé de la mise en place du dispositif dans le cadre de groupes de travail avec les acteurs des filières. Ces groupes de travail devraient permettre de partager un retour d'expérience et de publier des indicateurs de suivi renforcés du dispositif.
+<!-- /tableau -->

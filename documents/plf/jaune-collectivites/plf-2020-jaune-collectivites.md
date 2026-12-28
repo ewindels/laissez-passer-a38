@@ -764,7 +764,7 @@ Mesures de périmètres
 PLF 2020 (périmètre courant)
 
 <!-- tableau id=p037-t385 pages=37 -->
-du PLF 2020
+- **Titre** : du PLF 2020
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -857,7 +857,7 @@ Source : LFI pour 2011 à 2019 et PLF pour 2020
 <!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 41 -->
 
 <!-- tableau id=p041-t146 pages=41 -->
-AE=CP ; en M€ 2011 2012 2013 2014 2015 2016 2017 2018
+- **Titre** : AE=CP ; en M€ 2011 2012 2013 2014 2015 2016 2017 2018
 
 | Dotation globale de fonctionnement (DGF) 41 380 Dotation spéciale pour le logement des instituteurs (DSI) 27 Compensation des pertes de CET, de redevances des mines, et de pertes de bases de TP aux communes et EPCI 32 Fonds de compensation pour la TVA (FCTVA) 5 387 Compensation d'exonérations relatives à la ficalité locale 1 874 Dotation élu local (DEL) 65 Amendes forfaitaires de la police de la circulation (1) 590 Reversement de TIPP aux départements et à la CT de Corse 37 Fonds de mobilisation départementale pour l'insertion (FMDI) 500 Dotation départementale d’équipement des collèges (DDEC) 326 Dotations régionale d’équipement scolaire (DRES) 661 Dotation globale d'équipement scolaire (DGCES) 3 Dotation de compensation de la réforme de la taxe professionnelle (DCRTP) Dotation pour transferts de compensations d'exonérations de fiscalité directe locale (« dot. carrée ») Dotation de compensation de la TP (DUCSTP) 379 Compensation d’exonérations au titre de la réduction de la fraction de recettes prise en compte dans les bases de TP 176 Dotation relais de compensation de la réforme de la taxe professionnelle 206 2 69 3 Dotation de compensation de la réforme de la taxe sur les logements vacants 3 3 3 3 3 3 Dotation de compensation liée au processus de départementalisation de Mayotte 83 83 83 83 99 Fonds de compensation des nuisances aéroportuaires 7 7 7 7 Dotation de garantie des reversements des fonds départementaux de péréquation de la taxe professionnelle (FDPTP) 463 364 408 505 425 423 389 333 Fonds de solidarité en faveur des collectivités territoriales touchées par des catastrophes naturelles 0 3 4 Dotation de compensation de la réforme de la taxe professionnelle (corrections années antérieures) 22 Dotation de compensation des produits syndicaux fiscalisés 1 PSR au titre de la compensation des pertes de recettes liées au relèvement du seuil d'assujettissement des entreprises au versement transport PSR Guyane |  | 41 394 41 503 › 24 21 › 4 22 › 5 532 5 575 › 1 917 1 862 | 40 117 36 645 33 305 30 877 26 974 21 17 13 12 9 20 76 62 44 20 5 911 5 615 5 216 5 009 5 519 1 789 1 894 1 636 1 981 2 061 65 65 65 65 65 | 40 117 36 645 33 305 30 877 26 974 21 17 13 12 9 20 76 62 44 20 5 911 5 615 5 216 5 009 5 519 1 789 1 894 1 636 1 981 2 061 65 65 65 65 65 |
 | --- | --- | --- | --- | --- |
@@ -1202,10 +1202,8 @@ Source : Données d’exécution de la DGFiP
 
 par l’État, dont le montant en PLF 2020 est supérieur de 400 M€ à l’ancienne DGF. Conformément à l’article 149 de la LFI pour 2017, une fraction du produit net de la taxe sur la valeur ajoutée (TVA) est affectée, depuis le 1er janvier 2018, aux régions, au Département de Mayotte et aux collectivités territoriales de Corse, de Martinique et de Guyane. Cette nouvelle recette est versée en substitution de la DGF perçue par les collectivités du bloc régional ainsi que de la dotation générale de décentralisation (DGD) perçue par la collectivité territoriale de Corse (hors dotation de continuité territoriale). Chaque année, les régions se voient ainsi attribuer environ 2,5 % des recettes nationales de TVA. Il s’agit d’une évolution majeure dans les transferts financiers de l’État aux collectivités territoriales, qui permet aux régions de bénéficier du dynamisme de cette recette fiscale. La progression entre 2019 et 2020 est estimée à + 128 M€. La prévision fait ainsi apparaître un gain de 404 M€ par rapport à la DGF perçue par les régions en 2017.
 
-###### En M€ 2017 2018 2019 (LFI) 2020 (PLF)
-
 <!-- tableau id=p058-t343 pages=58 -->
-En M€ 2017 2018 2019 (LFI) 2020 (PLF)
+- **Titre** : En M€ 2017 2018 2019 (LFI) 2020 (PLF)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1233,7 +1231,7 @@ Les dégrèvements et les admissions en non-valeur sont des prises en charge par
 <!-- entete-page: 62 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 <!-- tableau id=p062-t158 pages=62 -->
-Règles Contribuables Collectivités État
+- **Titre** : Règles Contribuables Collectivités État
 
 | Les dégrèvements n'affectent pas le produit de l'impôt versé aux collectivités. Les hausses de taux sont répercutées sur le montant des dégrèvements | Diminution partielle ou totale de la cotisation | Sans incidence. Perception de l'intégralité des produits attendus. Ces produits attendus sont déterminés lors du vote des taux par les collectivités après communication des bases taxables par les services de la DGFIP | Prise en charge du paiement de l'impôt dû par les contribuables afin de garantir aux collectivités les produits attendus |
 | --- | --- | --- | --- |
@@ -1320,7 +1318,7 @@ Par ailleurs, la dotation pour transferts de compensations d’exonérations de 
 Figure 36 : Part de la fiscalité locale prise en charge par l’État par catégorie de collectivités de 2009 à 2018
 
 <!-- tableau id=p066-t471 pages=66 -->
-Source : Données d’exécution (DGFiP), calculs direction du budget
+- **Titre** : Source : Données d’exécution (DGFiP), calculs direction du budget
 
 | Catégories de collectivités | Communes | EPCI | Départements | Régions | Autres |
 | --- | --- | --- | --- | --- | --- |
@@ -1497,7 +1495,7 @@ Source : Direction du budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p073-t212 pages=73 -->
-Compensations versées au titre de l'exonération
+- **Titre** : Compensations versées au titre de l'exonération
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1521,7 +1519,7 @@ Source : Direction du budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p073-t579 pages=73 -->
-Compensations versées au titre de l'exonération
+- **Titre** : Compensations versées au titre de l'exonération
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1543,7 +1541,7 @@ Source : Direction du budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p074-t146 pages=74 -->
-Compensations versées au titre de l'exonération
+- **Titre** : Compensations versées au titre de l'exonération
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1589,7 +1587,7 @@ générations Taux 2005 pour 3ème génération
 EPCI
 
 <!-- tableau id=p074-t254 pages=74 -->
-2014.
+- **Titre** : 2014.
 
 |  |
 | --- |
@@ -1633,7 +1631,7 @@ les communes Communes
 et sur les courses d’automobile et les spectacles de tir aux
 
 <!-- tableau id=p075-t192 pages=75 -->
-pigeons
+- **Titre** : pigeons
 
 |  |
 | --- |
@@ -1671,7 +1669,7 @@ DEGREVEMENTS
 Allègements fiscaux
 
 <!-- tableau id=p076-t198 pages=76 -->
-Bénéficiaires Dispositifs
+- **Titre** : Bénéficiaires Dispositifs
 
 | Taxe professionnelle / Contribution économique territoriale | Plafonnement en fonction de la Valeur Ajoutée (PVA) | Art 1647 B sexies du Code Général des Impôts | Personnes physiques et morales | Le Plafonnement en fonction de la Valeur Ajoutée de la Contribution Economique Territoriale se substitue au PVA de la Taxe Professionnelle à/c de 2010. L'esprit du dispositif reste identique (seuil de plafonnement à 3% de la valeur ajoutée) et vise à adapter le montant de la contribution aux capacités contributives des contribuables. |
 | --- | --- | --- | --- | --- |
@@ -1694,7 +1692,7 @@ DEGREVEMENTS
 Allègements fiscaux
 
 <!-- tableau id=p077-t174 pages=77 -->
-Bénéficiaires Dispositifs
+- **Titre** : Bénéficiaires Dispositifs
 
 | Taxes foncières | Dégrèvement partiel de la taxe foncière sur les propriétés non bâties pour les pertes de recoltes | Art 1398 du Code Général des Impôts | Propriétaires fonciers | Dégrèvement accordé sur réclamation, en cas de pertes de récoltes ou de pertes de betails. |
 | --- | --- | --- | --- | --- |
@@ -1784,10 +1782,8 @@ CP exécutés) Source : Direction du budget
 <!-- p. 85 -->
 <!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 85 -->
 
-### 1. La mission « Travail et emploi » PLF 2020 : 1,4 Md€ en AE et 1,1 Md€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p085-t177 pages=85 -->
-\1. La mission « Travail et emploi » PLF 2020 : 1,4 Md€ en AE et  1,1 Md€ en CP destinés aux collectivités territoriales.
+- **Titre** : 1. La mission « Travail et emploi » PLF 2020 : 1,4 Md€ en AE et  1,1 Md€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1813,10 +1809,8 @@ Le programme 102 contribue au financement des contrats aidés dans le secteur no
 <!-- p. 86 -->
 <!-- entete-page: 86 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
-### 2. La mission « Enseignement scolaire » PLF 2020 : 137,6 M€ en AE et en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p086-t176 pages=86 -->
-\2. La mission « Enseignement scolaire » PLF 2020 : 137,6 M€ en AE et en CP destinés aux collectivités territoriales.
+- **Titre** : 2. La mission « Enseignement scolaire » PLF 2020 : 137,6 M€ en AE et en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1855,10 +1849,8 @@ Les crédits relevant du programme 230 versés aux collectivités demeurent prin
 <!-- p. 88 -->
 <!-- entete-page: 88 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
-### 3. La mission « Outre-mer » PLF 2020 : 546,5 M€ d’AE et 424,8 M€ de CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p088-t175 pages=88 -->
-\3. La mission « Outre-mer » PLF 2020 : 546,5 M€ d’AE et 424,8 M€ de CP destinés aux collectivités territoriales.
+- **Titre** : 3. La mission « Outre-mer » PLF 2020 : 546,5 M€ d’AE et 424,8 M€ de CP destinés aux collectivités territoriales.
 
 | Objet de la mission Récapitulatif des crédits en exécution 2018 | Objet de la mission Récapitulatif des crédits en exécution 2018 | Objet de la mission Récapitulatif des crédits en exécution 2018 | Objet de la mission Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- |
@@ -1889,10 +1881,8 @@ enveloppe complétée par une ligne d'assistance à maîtrise d'ouvrage constitu
 <!-- p. 90 -->
 <!-- entete-page: 90 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
-### 4. La mission « Cohésion des territoires » PLF 2020 : 359,4 M€ en AE et 387,8 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p090-t175 pages=90 -->
-\4. La mission « Cohésion des territoires » PLF 2020 : 359,4 M€ en AE et 387,8 M€ en CP destinés aux collectivités.
+- **Titre** : 4. La mission « Cohésion des territoires » PLF 2020 : 359,4 M€ en AE et 387,8 M€ en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1949,10 +1939,8 @@ vulnérables » En 2018, 56,7 M€ en AE et en CP ont été versés aux collecti
 <!-- p. 93 -->
 <!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 93 -->
 
-### 5. La mission « Financement des aides aux collectivités pour l'électrification rurale » PLF 2020 : 359,7 M€ en AE et en CP destinés aux collectivités.
-
 <!-- tableau id=p093-t190 pages=93 -->
-\5. La mission « Financement des aides aux collectivités pour l'électrification rurale » PLF 2020 : 359,7 M€ en AE et en CP destinés aux collectivités.
+- **Titre** : 5. La mission « Financement des aides aux collectivités pour l'électrification rurale » PLF 2020 : 359,7 M€ en AE et en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1983,10 +1971,8 @@ Il offre la possibilité d’encourager diverses autres actions dont l’opportu
 <!-- p. 95 -->
 <!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 95 -->
 
-### 6. La mission « Culture » PLF 2020 : 315,0 M€ en AE et 300,1 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p095-t175 pages=95 -->
-\6. La mission « Culture » PLF 2020 : 315,0 M€ en AE et  300,1 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 6. La mission « Culture » PLF 2020 : 315,0 M€ en AE et  300,1 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,10 +2043,8 @@ Pour le programme 137 « Egalité entre les femmes et les hommes », 126 500 €
 <!-- p. 99 -->
 <!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 99 -->
 
-### 8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2020 : 155,4 M€ en AE et 156,4 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p099-t176 pages=99 -->
-\8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2020 : 155,4 M€ en AE et 156,4 M€ en CP destinés aux collectivités.
+- **Titre** : 8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2020 : 155,4 M€ en AE et 156,4 M€ en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2092,10 +2076,8 @@ Sur les autres programmes de la mission, les montants alloués aux collectivité
 <!-- p. 101 -->
 <!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 101 -->
 
-### 9. La mission « Sécurités » PLF 2020 : 121,5 M€ en AE et 130,9 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p101-t176 pages=101 -->
-\9. La mission « Sécurités » PLF 2020 : 121,5 M€ en AE et 130,9 M€ en CP destinés aux collectivités.
+- **Titre** : 9. La mission « Sécurités » PLF 2020 : 121,5 M€ en AE et 130,9 M€ en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2142,10 +2124,8 @@ En 2018, les collectivités ont reçu 0,6 M€ d’AE et de CP au titre du progr
 <!-- p. 103 -->
 <!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 103 -->
 
-### 10. La mission « Écologie, développement et mobilité durables » PLF 2020 : 132,6 M€ en AE et 174,7 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p103-t175 pages=103 -->
-\10. La mission « Écologie, développement et mobilité durables » PLF 2020 : 132,6 M€ en AE et 174,7 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 10. La mission « Écologie, développement et mobilité durables » PLF 2020 : 132,6 M€ en AE et 174,7 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 | Récapitulatif des crédits en exécution 2018 |
 | --- | --- | --- | --- | --- |
@@ -2380,7 +2360,7 @@ Source : Direction du budget Chaque année, le Gouvernement remet au Parlement u
 | › Pour 2016 | 70,0% | 72,9% | 64,3% |
 | › Pour 2017 | 71,4% | 73,9% | 64,7% |
 
-* Y compris la Métropole de Lyon pour 2015
+- **Note** : * Y compris la Métropole de Lyon pour 2015
 <!-- /tableau -->
 
 Tableau 36 : Evolution du ratio d’autonomie financière depuis 2003
@@ -2529,7 +2509,7 @@ Source : Direction du budget
 <!-- entete-page: 120 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2020 -->
 
 <!-- tableau id=p120-t156 pages=120 -->
-Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
+- **Titre** : Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
 
 | Evolution de la fiscalité transférée en exécution | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2798,7 +2778,7 @@ L’État garantit aux collectivités territoriales le montant intégral des imp
 Impôts
 
 <!-- tableau id=p134-t519 pages=134 -->
-Mise en recouvrement Majoration
+- **Titre** : Mise en recouvrement Majoration
 
 | Taxes foncières 31 août 15 octobre | Taxes foncières 31 août 15 octobre | Taxes foncières 31 août 15 octobre |
 | --- | --- | --- |
@@ -2915,10 +2895,8 @@ Les relations financières entre l’État et les collectivités territoriales r
 
 ## Annexe 2. Les dotations de l’État aux collectivités territoriales
 
-### 1. Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
-
 <!-- tableau id=p140-t205 pages=140 -->
-\1. Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
+- **Titre** : 1. Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
 
 | Dotation globale de fonctionnement (DGF) |
 | --- |
@@ -3017,7 +2995,7 @@ Objet Compenser les pertes de recettes résultant des exonérations et allègeme
 Modalités d'évolution Évaluation chaque année en loi de finances selon l'évaluation des différentes mesures d'exonération ou d'allègement de fiscalité locale. Principales évolutions proposées dans le PLF pour 2020
 
 <!-- tableau id=p142-t359 pages=142-143 -->
-Aucune évolution proposée.
+- **Titre** : Aucune évolution proposée.
 
 | Dotation élu local | Dotation élu local |
 | --- | --- |
@@ -3143,7 +3121,7 @@ Principales évolutions proposées dans le PLF pour 2020 Aucune évolution propo
 <!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 145 -->
 
 <!-- tableau id=p145-t132 pages=145 -->
-Dotation de compensation de la réforme de la taxe professionnelle (DCRTP)
+- **Titre** : Dotation de compensation de la réforme de la taxe professionnelle (DCRTP)
 
 | Montant PLF 2020 › Montant LFI 2019 | 2,9 Md€ dont 1,1 Md€ pour le bloc communal, 1,3 Md€ pour les départements et 514 M€ pour les régions (en AE=CP) › 3 Md€ dont 1,2 Md€ pour le bloc communal, 1,3 Md€ pour les départements et 549 M€ pour les régions (en AE=CP) |
 | --- | --- |
@@ -3201,10 +3179,8 @@ Critères d'éligibilité
 
 Principales évolutions proposées dans le PLF pour 2020 Aucune évolution proposée.
 
-#### Dotation de compensation liée au processus de départementalisation de Mayotte
-
 <!-- tableau id=p146-t383 pages=146 -->
-Dotation de compensation liée au processus de départementalisation de Mayotte
+- **Titre** : Dotation de compensation liée au processus de départementalisation de Mayotte
 
 | Montant PLF 2020 107 M€ (en AE=CP) |
 | --- |
@@ -3356,10 +3332,8 @@ Dotation de compensation liée au processus de départementalisation de Mayotte
 <!-- p. 150 -->
 <!-- entete-page: 150 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
-### 2. La mission « Relations avec les collectivités territoriales »
-
 <!-- tableau id=p150-t166 pages=150 -->
-\2. La mission « Relations avec les collectivités territoriales »
+- **Titre** : 2. La mission « Relations avec les collectivités territoriales »
 
 |  | Dotation d’équipement des territoires ruraux (DETR) |
 | --- | --- |

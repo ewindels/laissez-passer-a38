@@ -77,7 +77,6 @@ MARIE-CHRISTINE LEPETIT Inspectrice générale des finances
 
 <!-- p. 5 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 1 - -->
 
 ## SYNTHÈSE
 
@@ -97,7 +96,6 @@ En conséquence de ces évolutions, la dépense nationale1 pour la formation pro
 
 <!-- p. 6 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 2 - -->
 
 En méthode, la mission s’est fondée sur une analyse des performances des dispositifs étudiés en matière d’amélioration de la situation de l’emploi, d’insertion professionnelle pour les bénéficiaires et d’adaptation aux besoins du marché du travail, et a cherché à ne pas contrevenir aux objectifs du gouvernement en matière d’emploi. Elle privilégie donc les pistes limitant les impacts sur la dynamique des entrées en apprentissage et respectant la plus grande liberté donnée aux individus d’organiser leurs parcours de formation et leurs orientations professionnelles ainsi que la confiance placée dans les acteurs économiques pour développer un appareil de formation adapté aux compétences recherchées.
 
@@ -121,7 +119,6 @@ Le principe historique d’un financement de l’apprentissage par les contribut
 
 <!-- p. 7 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 3 - -->
 
 Côté employeurs, au-delà de la possible augmentation des restes à charge payés par les entreprises pour les contrats d’apprentissage dans les formations de niveau 6 et 7 et des effets d’une éventuelle réforme systémique des NPEC dont l’enjeu pourrait représenter entre 220 M€ et 620 M€, la mission se joint à la proposition de rationalisation des dérogations de la taxe d’apprentissage formulée par la mission Igas-IGF de juillet 2023 pour un montant de 310 M€. La mission envisage également une redynamisation de la contribution supplémentaire à l’apprentissage (CSA) de nature à accroître l’incitation à recruter des apprentis avec des gains supplémentaires de l’ordre de 46 M€ à 93 M€.
 
@@ -141,7 +138,6 @@ Compte tenu de ses objectifs, le PTP pourrait être ciblé davantage, selon deux
 
 <!-- p. 8 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 4 - -->
 
 Le FNE-Formation, dispositif à la main des entreprises pour accompagner les mutations numérique, écologique et alimentaire, pourrait être réservé aux entreprises de moins de 250 salariés, les plus exposées aux grandes transitions et les moins accompagnées par les opérateurs de compétences (Opco) depuis la réforme de 2018 (gain estimé à 51 M€).
 
@@ -159,7 +155,6 @@ Des mesures d’efficience peuvent être envisagées de manière ciblée pour li
 
 <!-- p. 9 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 5 - -->
 
 <!-- tableau id=p009-t071 pages=9-10 -->
 | N° | Proposition | Chiffrage | Autorité responsable | Vecteur | Échéance |
@@ -181,7 +176,6 @@ Des mesures d’efficience peuvent être envisagées de manière ciblée pour li
 
 <!-- p. 10 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 6 - -->
 
 <!-- p. 11 -->
 
@@ -232,7 +226,6 @@ LA MISSION PRÉCONISE UN SCÉNARIO DE 1,5 MD€ D’ÉCONOMIES ET DE 421 M€
 
 <!-- p. 13 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 1 - -->
 
 ## INTRODUCTION
 
@@ -260,7 +253,6 @@ Le rapport de synthèse présente le contexte de cette revue de dépenses (1), p
 
 <!-- p. 14 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 2 - -->
 
 ### 1. La loi de 2018 et ses réformes ultérieures ont permis d’élargir l’accès à l’apprentissage et à la formation professionnelle, conduisant à une forte augmentation de la dépense publique
 
@@ -282,7 +274,6 @@ La loi de 2018 a aussi modifié le paysage de la formation professionnelle en la
 
 <!-- p. 15 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 3 - -->
 
 S’agissant des demandeurs d’emploi inscrits, France travail5 agit comme prescripteur ou en validation des formations, en mobilisant leur CPF ou non. L’opérateur peut aussi acheter des formations en lien avec les conseils régionaux.
 
@@ -302,7 +293,6 @@ Enfin, l’apprentissage a joué un rôle déterminant, bien que difficilement q
 
 <!-- p. 16 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 4 - -->
 
 Graphique 1 : Dynamique des entrées en apprentissage selon le niveau de diplôme entre 2017
 
@@ -348,7 +338,6 @@ Enfin, le congé individuel de formation a été éteint avec la création du Pr
 
 <!-- p. 17 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 5 - -->
 
 #### 1.3. La dépense nationale, dont l’État est le principal contributeur, a augmenté sans corrélation avec les ressources versées par les entreprises
 
@@ -406,7 +395,6 @@ Alors que la réforme de 2018 de l’alternance et de la formation professionnel
 
 <!-- p. 18 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 6 - -->
 
 #### 1.4. Le soutien public à l’apprentissage est particulièrement important en France comparativement avec ses voisins européens, qui partagent davantage ces coûts entre employeurs, État et ménages
 
@@ -422,7 +410,6 @@ Enfin, les régimes socio-fiscaux conduisent à ce que les apprentis cotisent et
 
 <!-- p. 19 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 7 - -->
 
 ### 2. Représentant un coût de près de 14 Md€ en 2022, les dispositifs de soutien à l’apprentissage pourraient être optimisés pour en réduire et mieux partager la charge
 
@@ -450,7 +437,6 @@ De nombreuses études9 soulignent, en effet, que si l’apprentissage a des effe
 
 <!-- p. 20 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 8 - -->
 
 ##### 2.1.2. L’effet ciseaux entre les contributions légales consacrées à l’apprentissage et les dépenses est comblé par une accumulation de dispositifs de soutien public, conduisant à un transfert de charges vers l’État
 
@@ -504,7 +490,6 @@ Ainsi, la mission a étudié dans le cadre de la revue de dépenses plusieurs sc
 
 <!-- p. 21 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 9 - -->
 
 #### 2.2. La dépense d’apprentissage devrait être mieux régulée
 
@@ -523,7 +508,7 @@ Le versement des primes à l’embauche, d’un montant unitaire de 6 000 €13,
 Tableau 1 : Nombre d’entrées en apprentissage et évolution du stock d’apprentis entre 2018
 
 <!-- tableau id=p021-t487 pages=21 -->
-et 2023
+- **Titre** : et 2023
 
 | Nombre d’entrées en apprentissage | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -543,7 +528,6 @@ Source : Direction de l'animation de la recherche, des études et des statistiqu
 
 <!-- p. 22 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 10 - -->
 
 Du côté des employeurs d’apprentis, les primes à l’embauche ont pu induire des effets d’aubaine. Les restes à charge de l’employeur pour l’embauche d’un apprenti sont faibles, quel que soit son niveau de qualification et ce, avant même de considérer la valeur produite par leur travail. D’après les données de la délégation générale à l'emploi et à la formation professionnelle (DGEFP), les restes à charge mensuels employeur vont de 351 € pour un diplôme de niveau 3 (CAP/BEP) à 733 € pour un diplôme de niveau 7 (master) lors de la première année d’apprentissage.
 
@@ -571,10 +555,9 @@ Dans cet objectif, la mission a modélisé plusieurs scénarios :
 
 <!-- p. 23 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 11 - -->
 
 <!-- tableau id=p023-t089 pages=23 -->
-Tableau 2 : Scénarios d’adaptation des primes à l’embauche d’apprentis en 2025
+- **Titre** : Tableau 2 : Scénarios d’adaptation des primes à l’embauche d’apprentis en 2025
 
 | Scénarios étudiés | Effectif entrant en 2022 | pondéré16 de Montant unitaire l’aide à l’embauche (en €) | Économie théorique totale en 2025 (en M€) |
 | --- | --- | --- | --- |
@@ -604,7 +587,6 @@ Depuis la réforme entrée en vigueur en 2018, il revient aux branches professio
 
 <!-- p. 24 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 12 - -->
 
 En 2022, le financement des NPEC a représenté 9,8 Md€. Selon les chiffres de la direction du budget, avec un coût de 12 540 € lié à la prise en charge du contrat d’apprentissage par contrat sur une durée moyenne de 18 mois, la prise en charge via les NPEC représente 53 % du coût complet unitaire de 23 830 €17 d’un apprenti.
 
@@ -634,7 +616,6 @@ Dans ce contexte, deux baisses successives des NPEC ont eu lieu en 2022 et 2023.
 
 <!-- p. 25 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 13 - -->
 
 Toutes choses égales par ailleurs, le résultat net dégagé par les CFA en 2022 pourrait, en théorie, être quasi intégralement absorbé par les deux baisses de NPEC d’ici la fin d’année 2024, à l’échelle macroéconomique. Au niveau microéconomique, la situation pourrait demeurer inégale avec des CFA toujours bénéficiaires mais aussi des CFA fragilisés par les baisses.
 
@@ -653,15 +634,15 @@ Un alignement des NPEC supérieurs de plus de 50 % aux coûts observés en 2022 
 La mission a également évalué le niveau d’enjeu financier que revêtirait la poursuite de la baisse engagée en 2023 en suivant les mêmes principes méthodologiques, à savoir une baisse des NPEC supérieurs aux coûts constatés actualisés (valeurs de référence). Le niveau d’économies projeté demeure de l’ordre de 150 M€, avec une baisse du NPEC moyen pondéré par les effectifs de -1,7 % (cf. tableau 3). Il convient de noter que le NPEC moyen pondéré nouvellement fixé passerait sous la valeur de référence : il serait 6,2 % à 7,3 % inférieur à la valeur de référence.
 
 <!-- tableau id=p025-t511 pages=25 -->
-Tableau 3 : Estimations relatives à la poursuite de la baisse de NPEC engagée en 2023
+- **Titre** : Tableau 3 : Estimations relatives à la poursuite de la baisse de NPEC engagée en 2023
 
 | Valeur de référence | Part de NPEC qui serait en baisse | Part de contrats dont le NPEC serait en baisse | Baisse du NPEC moyen pondéré | Gain de la poursuite de la baisse | Écart entre le nouveau NPEC moyen pondéré et la valeur de référence |
 | --- | --- | --- | --- | --- | --- |
 | Valeur observée 2021 augmentée de 10 % puis de 5 % | 30 % | 50 % | -1,7 % | Environ 150 M€ | -6,2 % |
 | › Valeur observée 2022 augmentée de 10 % | 34 % | 41 % | -1,7 % | Environ 150 M€ | -7,3 % |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 [^23]: 23 En lien avec le constat de la précédente mission Igas-IGF de juillet 2023 de la nécessité d’encadrer, par exemple, les clés de répartition des charges indirectes entre activités, considérant qu’une partie des CFA développe d'autres activités que l'apprentissage avec la possibilité, non identifiable via la comptabilité analytique, d'opérer de la péréquation entre activités.
 
@@ -669,7 +650,6 @@ Source : Mission.
 
 <!-- p. 26 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 14 - -->
 
 ##### Proposition n° 2 : Sous réserve de la situation financière 2023 des CFA, envisager une nouvelle réduction des niveaux de prise en charge en 2024, dans la limite de 150 M€.
 
@@ -693,12 +673,11 @@ Dans le cadre d’une prise en charge par l’État à 90 % des coûts contrat d
 
 <!-- p. 27 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 15 - -->
 
 Tableau 4 : Estimations relatives à la modulation de la prise en charge des NPEC sur
 
 <!-- tableau id=p027-t101 pages=27 -->
-l’enseignement supérieur
+- **Titre** : l’enseignement supérieur
 
 | Scénario de modulation | Part de NPEC qui seraient en baisse | Part de contrats dont le NPEC serait en baisse | Gain de la modulation de la prise en charge › Niveau 6 | Gain de la modulation de la prise en charge › Niveau 7 | Gain de la modulation de la prise en charge › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -707,9 +686,9 @@ l’enseignement supérieur
 | Financement socle à hauteur |  |  |  |  |  |
 | › de 80 % du NPEC pour les diplômes de niveau 7 et de 90 % | 71 % | 35 % | 180 M€ | 440 M€ |  |
 | › pour les diplômes de niveau 6 |  |  |  |  | 620 M€ |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Sous réserve des conclusions de la mission Igas lancée au premier trimestre 2024, le calibrage du socle pris en charge pourrait être déterminé en fonction de la soutenabilité attendue pour l’État du système de financement de l’apprentissage. Une révision du modèle de financement des CFA pourra aussi être l’occasion d’intégrer les enjeux de qualité de la formation et de résultats en matière d’insertion.
 
@@ -729,7 +708,6 @@ En ce sens, cette exonération comporte un effet anti-redistributif : l’appren
 
 <!-- p. 28 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 16 - -->
 
 Difficile à évaluer avec précision, faute de données sur le taux de rattachement des apprentis au foyer fiscal parental, la dépense fiscale associée à l’exonération d’impôt sur le revenu des apprentis pourrait toutefois atteindre, d’après les travaux de la mission, 459 M€, soit 0,6 % du produit total de l’impôt sur le revenu et 2,8 % de la dépense publique d’apprentissage. En effet, l’essor de l’apprentissage (le stock d’apprentis a augmenté de 109 % entre 2018 et 2022) et l’écart croissant de leur niveau de rémunération27 avec le SMIC (cf. annexe 3) ont mécaniquement contribué à l’augmentation de cette dépense fiscale.
 
@@ -759,7 +737,6 @@ Le montant total des exonérations de cotisations sociales liées à l’apprent
 
 <!-- p. 29 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 17 - -->
 
 S’agissant des cotisations sociales salariales, la mission souligne que les apprentis font l’acquisition de droits sociaux contributifs. Ces derniers représentent une masse financière croissante avec l’essor de l’apprentissage, ce qui augmente la part de jeunes ayant suffisamment cotisé à l’assurance chômage pour ouvrir des droits. En 2021, l’indemnisation chômage des sortants d’apprentissage représentait 1 % de la dépense d’indemnisation totale (375 M€ en 2021). Les trimestres passés en apprentissage sont également pris en compte pour le calcul de l’assurance retraite.
 
@@ -770,16 +747,16 @@ La proposition de la mission associe un abaissement à 0,5 SMIC du seuil d’exo
 La mission a étudié les effets d’un abaissement du seuil d’exonération de cotisations. Seuls 5 % de la masse salariale des apprentis excèdent le seuil de 0,79 SMIC, alors que près d’un quart de la masse totale excède le seuil de 0,50 SMIC en raison de la concentration des apprentis autour de 0,56 SMIC. Ainsi, un abaissement du plafond d’exonération à 0,50 SMIC ferait passer 19 % supplémentaires de la masse salariale hors exonération, soit 2,5 Md€. La recette ainsi générée s’élèverait à 277,5 M€.
 
 <!-- tableau id=p029-t351 pages=29 -->
-Tableau 5 : Gains portant sur les exonérations sociales
+- **Titre** : Tableau 5 : Gains portant sur les exonérations sociales
 
 | Propositions | Gain généré, en millions d’euros |
 | --- | --- |
 | Abaissement à 0,5 SMIC du seuil d’exonération de cotisations sociales salariales | 277 |
 | Suppression de l’exonération de CRDS | 65 |
 | Total | 342 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Toutefois, il est nécessaire de considérer les effets de ces aménagements sur le revenu des futurs apprentis. Pour un futur apprenti percevant le revenu mensuel moyen (1 042 €), son revenu serait inférieur de 19 € en raison d’un abaissement du seuil d’exonération des cotisations sociales salariales, tandis que la baisse induite par une suppression de l’exonération de CRDS s’élèverait à 5 €.
 
@@ -789,7 +766,6 @@ La mission a étudié d’une part les exonérations fiscales et d’autre part,
 
 <!-- p. 30 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 18 - -->
 
 ##### 2.3.2. La divergence entre la dynamique des contributions légales à l’apprentissage et celle des dépenses afférentes conduit l’État à porter l’essentiel de l’effort financier depuis 2020
 
@@ -813,7 +789,6 @@ Ce constat pourrait légitimer une redynamisation de cette contribution pour mai
 
 <!-- p. 31 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 19 - -->
 
 Graphique 4 : Évolution de la CSA (en M€) et de la part de la CSA dans les contributions légales
 
@@ -883,7 +858,6 @@ Une autre manière de rendre la CSA plus incitative consisterait à repousser le
 
 <!-- p. 32 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 20 - -->
 
 ### 3. La dépense de formation professionnelle devrait être recentrée sur les objectifs prioritaires de la politique de l’emploi et davantage partagée avec les ménages et entreprises bénéficiaires
 
@@ -901,7 +875,6 @@ Conformément à la commande, la mission n’a pas examiné en détail plusieurs
 
 <!-- p. 33 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 21 - -->
 
 #### 3.2. Les dispositifs à la main des salariés, le compte personnel de formation (CPF) et le projet de transition professionnel (PTP), peuvent être mieux orientés vers les formations les plus qualifiantes et intégrer un meilleur partage du coût
 
@@ -961,7 +934,6 @@ Source : Caisse des dépôts et consignations. *Y compris dossiers annulés apr�
 
 <!-- p. 34 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 22 - -->
 
 Les formations certifiantes35 représentent 62 % des entrées en formation et 69 % des montants engagés en 2023. Les formations non certifiantes36 concernent 38 % des entrées en formation et 31 % des montants engagées en 2023.
 
@@ -989,7 +961,6 @@ La Caisse des dépôts estime que cette hausse est largement imputable à la non
 
 <!-- p. 35 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 23 - -->
 
 Graphique 6 : Évolution moyenne du prix facturé (en €) et de la durée d’une formation (en
 
@@ -1065,18 +1036,17 @@ Toutefois, il apparait pertinent de moduler le montant du ticket modérateur sel
 
 <!-- p. 36 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 24 - -->
 
 <!-- tableau id=p036-t089 pages=36 -->
-Tableau 6 : Scénarios de modulation du ticket modérateur du CPF
+- **Titre** : Tableau 6 : Scénarios de modulation du ticket modérateur du CPF
 
 | Scénarios | + | Économie projetée |
 | --- | --- | --- |
 | 50 € Ticket modérateur universel à | Ticket modérateur de 50 € pour un taux de chute de 10 %, les demandeurs d’emplois (DE) étant exonérés | 192 M€ |
 | › type de formation Ticket modérateur selon le | Ticket modérateur de 30€ sur les formations RS/RNCP et de 80€ sur les autres formations (taux de chute à 10 %), avec exonérations des DE | 193 M€ |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ##### Proposition n° 8 : Mettre en place un ticket modérateur modulé selon le type de formation éligible au CPF, en conservant une exonération pour les demandeurs d’emplois.
 
@@ -1100,7 +1070,6 @@ Si le dispositif apparait bien adapté dans sa mise en œuvre, le nombre de doss
 
 <!-- p. 37 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 25 - -->
 
 ##### Proposition n° 9 : Modifier les règles de financement des PTP en baissant l’enveloppe à due concurrence, selon deux hypothèses alternatives :
 
@@ -1126,7 +1095,6 @@ Les entreprises de toutes tailles peuvent bénéficier du FNE-Formation, même s
 
 <!-- p. 38 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 26 - -->
 
 Graphique 7 : Entreprises bénéficiaires par nombre de salariés en 2023
 
@@ -1158,7 +1126,6 @@ Enfin, le contrat de sécurisation professionnelle n’est plus cofinancé par l
 
 <!-- p. 39 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 27 - -->
 
 #### 3.4. Malgré un doublement des dépenses de formation des demandeurs d’emploi, les mesures d’économies envisageables sont circonscrites car les besoins restent orientés à la hausse
 
@@ -1250,7 +1217,6 @@ Source : France travail, données en open data, mission.
 
 <!-- p. 40 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 28 - -->
 
 Les coûts pédagogiques sont passés de 497,2 M€ en 2018 à 1 021,8 M€ en 2022 en raison principalement d’un triplement des dépenses pour les formations collectives (actions de formation conventionnées, AFC) et pour les adaptations au poste dites « préparation opérationnelle à l’emploi individuelle » (POEI) et « action de formation préalable au recrutement » (AFPR).
 
@@ -1308,7 +1274,6 @@ Les formations collectives achetées par les Conseils régionaux ou les actions 
 
 <!-- p. 41 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 29 - -->
 
 Les dépenses pour les formations conventionnées (AFC), réalisées sur autorisation des régions, s’établissent à 573,5 M€ en 2022 (+108 % par rapport à 2018). Le coût unitaire d’une AFC44 s’établit à 4 561 € en 2022, soit une hausse de 68 % par rapport à 2018 qui résulte de plusieurs facteurs : un effet volume (+90 % d’entrées), un allongement des durées de formation (+30 %) et une hausse de 26 % des coûts horaires. Cette hausse des coûts horaires provient à la fois du choix de proposer des sessions en taille réduite avec des tarifs modulaires, mais également du rattrapage des coûts sur les marchés passés, intervenu en 2019. Les AFC ont vu leurs coûts pédagogiques multipliés par 2,8 entre 2018 et 2022.
 
@@ -1336,7 +1301,6 @@ La mission estime que cette extension du rôle des Opco invite à requestionner 
 
 <!-- p. 42 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 30 - -->
 
 Le rapport Guilluy recommandait par ailleurs que cette montée en puissance des POEI et AFPR fusionnées s’accompagne, à terme, de la suppression des préparations opérationnelles à l’emploi collectives (POEC) pour réduire les coûts de coordination et limiter les redondances entre dispositifs. Depuis 2014 et la mise en place des préparations opérationnelles à l’emploi, les opérateurs de compétences (Opco, anciennement via les Opca) mettent en place des préparations à caractère collectif financées par l’État, les POEC, à partir des besoins exprimés par les branches, France travail se chargeant de trouver des candidats. Pour limiter les doublons, les projets POEC des Opco doivent être examinés avec France travail et les conseils régionaux, mais France travail confirme que les pratiques demeurent hétérogènes selon les régions.
 
@@ -1362,7 +1326,6 @@ Bien que 43 % des DE utilisent leur CPF pour accéder à la formation, les abond
 
 <!-- p. 43 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 31 - -->
 
 ##### 3.4.2.4. Les dépenses de formation des demandeurs d’emploi sont orientées à la hausse et nécessitent une approche prudente
 
@@ -1388,7 +1351,6 @@ Dans ce contexte et au regard des objectifs fixés à la revue de dépenses, plu
 
 <!-- p. 44 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 32 - -->
 
 ### 4. La mission préconise un scénario de 1,5 Md€ d’économies et de 421 M€ de recettes supplémentaires
 
@@ -1405,7 +1367,7 @@ En y associant les recettes supplémentaires générées par les propositions re
 Tableau 7 : Décomposition du scénario préconisé entre économies et recettes selon le type de
 
 <!-- tableau id=p044-t279 pages=44 -->
-dispositif
+- **Titre** : dispositif
 
 |  | Économie (en M€) | Recettes (en M€) | Part de recettes |
 | --- | --- | --- | --- |
@@ -1413,9 +1375,9 @@ dispositif
 | Formation professionnelle | 396 | - | 0 % |
 | Sous-total | 1 500 | 421 | 22 % |
 | TOTAL | 1 921 |  |  |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: Rapport -->
@@ -1489,7 +1451,6 @@ Source : Mission.
 
 <!-- p. 46 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 34 - -->
 
 À Paris, le 17 mars 2024 Les membres de la mission,
 
@@ -1554,7 +1515,6 @@ ANNEXE I : LES AIDES A L’EMBAUCHE D’APPRENTIS ANNEXE II : LES NIVEAUX DE PRI
 
 <!-- p. 55 -->
 <!-- entete-page: Annexe I 1 -->
-<!-- pied-page: - 1 - -->
 
 ### 1. Les aides à l’embauche d’apprentis ont atteint 4,8 Md€ en 2022 (dont 3,8 Md €1 pour les apprentis), en particulier sous l’effet de la prolongation de mesures issues du plan de relance, contribuant à un essor du nombre d’entrées en apprentissage
 
@@ -1565,7 +1525,7 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel 
 Dans un contexte législatif et règlementaire mouvant, les aides à l’embauche d’alternants (contrats d’apprentissage mais aussi contrats de professionnalisation) ont recouvert, entre 2018 et 2022, quatre dispositifs (cf. tableau 1) : l’aide unique à l’embauche d’apprentis (AUEA) instaurée en 20182, l’aide exceptionnelle aux contrats d’apprentissage lancée en juillet 2020 dans le cadre du dispositif 1jeune1solution3, l’aide exceptionnelle aux contrats de professionnalisation, et l’aide aux employeurs d’apprentis, en vigueur depuis 2023, et ayant remplacé l’aide exceptionnelle.
 
 <!-- tableau id=p055-t417 pages=55 -->
-Tableau 1 : Dispositifs d’aide à l’embauche d’alternants et apprentis
+- **Titre** : Tableau 1 : Dispositifs d’aide à l’embauche d’alternants et apprentis
 
 | Nature du dispositif | Date de signature du contrat | Niveau de diplôme | Bénéficiaires de l’aide | Montants |
 | --- | --- | --- | --- | --- |
@@ -1587,16 +1547,15 @@ Tableau 1 : Dispositifs d’aide à l’embauche d’alternants et apprentis
 
 <!-- p. 56 -->
 <!-- entete-page: 2 Annexe I -->
-<!-- pied-page: - 2 - -->
 
 <!-- tableau id=p056-t071 pages=56 -->
 | dispositif | du contrat | diplôme | l’aide | Montants |
 | --- | --- | --- | --- | --- |
 | Aide exceptionnelle aux contrats de professionnalisation | Du 1er juillet 2020 au 31 décembre 2022 | Diplôme ou titre allant jusqu’au master, ou un certificat de qualification professionnelle (CQP). | industriel et commercial, sans condition pour les entreprises de moins de 250 salariés et à condition | 5 000 € pour un apprenti mineur, 8000 € pour un apprenti majeur, la première année de contrat. |
 | › Aide aux employeurs d’apprentis | Du 1er janvier au 31 décembre 20249 | Diplôme ou titre allant jusqu’au master, ou un certificat de qualification professionnelle (CQP). | d’atteindre un seuil de contrats d’alternance ou assimilés7 pour les entreprises de plus de 250 salariés8. | 6000 € pour la première année de contrat. |
-<!-- /tableau -->
 
-Source : Guide pratique à destination des employeurs et organismes de formation, aides aux contrats en alternance, décembre 2022.
+- **Source** : Guide pratique à destination des employeurs et organismes de formation, aides aux contrats en alternance, décembre 2022.
+<!-- /tableau -->
 
 Les contrats de professionnalisation, modalité de formation continue (cf. encadré 1), ne s’adressent pas exactement au même public cible que les contrats d’apprentissage, même s’il existe un recoupement partiel ayant alimenté un effet de substitution détaillé infra.
 
@@ -1614,20 +1573,19 @@ Source : SIES, Les étudiants en apprentissage dans l’enseignement supérieur 
 
 <!-- p. 57 -->
 <!-- entete-page: Annexe I 3 -->
-<!-- pied-page: - 3 - -->
 
 L’encadrement législatif et règlementaire du soutien public à l’apprentissage a été modifié par les mesures du plan de relance de 2020. La loi n° 2020-935 de finances rectificative pour 2020 du 30 juillet 202010 étend, par son article 76, le bénéfice de l’aide à l’embauche d’apprentis à tous les niveaux de diplôme et aux entreprises de plus de 250 salariés, sous conditions11. L’aide exceptionnelle consistait en une aide pour la première année de contrat d’apprentissage uniquement, en distinguant les apprentis mineurs (5 000 €) et majeurs (8 000 €). L’ajout d’une conditionnalité pour les entreprises de plus de 250 salariés (atteindre de 5 % de contrats favorisant l’insertion professionnelle au 31 décembre 2024, ou au moins de 3 % d’alternants avec une progression d’au moins 10 % d’alternants sur l’année) n’a pas freiné l’augmentation du montant de primes versées, d’environ 65 % entre 2020 et 202212 (cf. tableau 2).
 
 <!-- tableau id=p057-t230 pages=57 -->
-Tableau 2 : Évolution du nombre de dossiers d’aide à l’embauche et du montant total versé
+- **Titre** : Tableau 2 : Évolution du nombre de dossiers d’aide à l’embauche et du montant total versé
 
 | Montants | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | Nombre de dossiers validés par l’agence des services paiement | 460 756 | 661 763 | 760 963 |
 | Montants versés en millions d’euros | 2 856 | 3 975 | 4 449 |
-<!-- /tableau -->
 
-Source : Agence des services de paiement (ASP).
+- **Source** : Agence des services de paiement (ASP).
+<!-- /tableau -->
 
 Le décret du 24 août 202013 ajuste par ailleurs le montant de la prime à l’embauche des contrats de professionnalisation sur celui des contrats d’apprentissage.
 
@@ -1647,14 +1605,13 @@ L’aide exceptionnelle a été reconduite jusqu’au 31 décembre 202214. En 20
 
 <!-- p. 58 -->
 <!-- entete-page: 4 Annexe I -->
-<!-- pied-page: - 4 - -->
 
 #### 1.2. Les aides à l’embauche représentent 29 % de la dépense publique consacrée à l’alternance et 19 % du coût moyen d’un contrat d’apprentissage
 
 Le versement des primes à l’embauche constitue une modalité d’intervention directe de l’État via le programme 103 « accompagnement des mutations économiques et développement de l’emploi » dans le financement de l’alternance. En 2022, la dépense publique d’alternance16 s’est élevée à 16,7 Md€, dont 4,8 Md € d’aides à l’embauche, soit près d’un tiers de la dépense (cf. tableau 3).
 
 <!-- tableau id=p058-t220 pages=58 -->
-Tableau 3 : Structure de la dépense d’alternance en 2022
+- **Titre** : Tableau 3 : Structure de la dépense d’alternance en 2022
 
 | Dispositif | Montants, en M € | Part en pourcentage |
 | --- | --- | --- |
@@ -1667,7 +1624,7 @@ L’examen du coût-contrat moyen fait apparaître une aide à l’embauche pond
 Source : Direction du budget.
 
 <!-- tableau id=p058-t361 pages=58 -->
-Tableau 4 : Coût moyen par contrat d’apprentissage en 2022
+- **Titre** : Tableau 4 : Coût moyen par contrat d’apprentissage en 2022
 
 | Dispositif | Montants en € | Pourcentage |
 | --- | --- | --- |
@@ -1676,9 +1633,9 @@ Tableau 4 : Coût moyen par contrat d’apprentissage en 2022
 | Exonérations fiscales et sociales | 4 130 | 17,4 % |
 | Autres (frais annexes, dépenses d’investissement des centres de formation des apprentis, frais de gestion des opérateurs de compétences, etc.) | 2 660 | 11,2 % |
 | Total | 23 800 | 100 % |
-<!-- /tableau -->
 
-Source : Direction du budget.
+- **Source** : Direction du budget.
+<!-- /tableau -->
 
 [^16]: 16 Celle-ci inclut l’apprentissage (852 000 entrées en 2023) mais aussi les contrats de professionnalisation (120 000).
 
@@ -1686,7 +1643,6 @@ Source : Direction du budget.
 
 <!-- p. 59 -->
 <!-- entete-page: Annexe I 5 -->
-<!-- pied-page: - 5 - -->
 
 #### 1.3. L’extension des aides à l’embauche a été à l’origine d’une augmentation de 161 % du nombre d’apprentis entre 2018 et 2022, et d’une part significative des créations d’emploi constatées
 
@@ -1697,15 +1653,15 @@ Entre 2018 et 2022, le nombre d’entrées en apprentissage est passé de 321 00
 Tableau 5 : Nombre d’entrées en apprentissage et évolution du stock d’apprentis entre 2018
 
 <!-- tableau id=p059-t332 pages=59 -->
-et 2023
+- **Titre** : et 2023
 
 | Nombre d’entrées en apprentissage | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectifs entrants | 321 038 | 367 274 | 531 790 | 736 473 | 837 029 | 852 000 |
 | Stock d’apprentis | 321 038 487 078 | 367 274 661 603 | 531 790 856 791 | 736 473 973 326 | 837 029 1 017 455 | 852 000 1 020 000 |
-<!-- /tableau -->
 
-Source : DARES.
+- **Source** : DARES.
+<!-- /tableau -->
 
 ##### Plusieurs travaux ont tenté d’estimer l’élasticité du recrutement d’apprentis en réaction aux montants des primes à l’embauche :
 
@@ -1723,7 +1679,6 @@ Source : DARES.
 
 <!-- p. 60 -->
 <!-- entete-page: 6 Annexe I -->
-<!-- pied-page: - 6 - -->
 
 ##### 1.3.2. L’apprentissage a joué un rôle déterminant bien que difficilement quantifiable dans les créations d’emploi constatées entre 2018 et 2022
 
@@ -1809,7 +1764,6 @@ Différentes estimations ont été conduites pour tenter de déterminer la part 
 
 <!-- p. 61 -->
 <!-- entete-page: Annexe I 7 -->
-<!-- pied-page: - 7 - -->
 
 Graphique 2 : Entrées en apprentissage et en contrat de professionnalisation de 2018 à 2022
 
@@ -1859,7 +1813,7 @@ Une hypothèse plus basse des créations d’emplois attribuables à l’apprent
 <!-- entete-page: 8 Annexe I -->
 
 <!-- tableau id=p062-t078 pages=62-64 -->
-Tableau 6 : Comparaison des caractéristiques des contrats d’apprentissage et de contrat de professionnalisation
+- **Titre** : Tableau 6 : Comparaison des caractéristiques des contrats d’apprentissage et de contrat de professionnalisation
 
 | Caractéristiques | Contrat d’apprentissage | Contrat de professionnalisation |
 | --- | --- | --- |
@@ -1874,7 +1828,7 @@ Tableau 6 : Comparaison des caractéristiques des contrats d’apprentissage et 
 | Aides pour l’entreprise | Bénéfice de l’aide unique de l’État sur la période 2023-2024 à hauteur de 6 000 € pour la seule première année du contrat dans les conditions suivantes :<br>- préparation d’un diplôme de niveau 7 ou inférieur ;<br>- conditionné pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; o ou l’atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.37 | Bénéfice d’une aide à l’embauche sur la période 2023-204 dans les conditions suivantes :<br>- 2 000 € pour un demandeur d’emploi de 26 ans et plus (aide France Travail pour les demandeurs d’emploi de moins de 45 ans ou aide d’État sinon) ;<br>- 5 000 € pour une personne handicapée ;<br>- 6 000 € pour la seule première année du contrat pour un jeune salarié de moins de 30 ans conditionnée, pour les entreprises de plus de 250 salariés à : o l’atteinte du seuil de 5 % de contrats favorisant l’insertion professionnelle ; o ou atteinte du seuil de 3 % d’alternants avec une hausse de 10 % en 2024 par rapport à 2023.38 |
 | Exonérations pour l’entreprise | Bénéfice de la réduction générale des cotisations et contributions patronales39. | Bénéfice de la réduction générale des cotisations et contributions patronales39. |
 
-Source : Mission d’après le code du travail, le code de la sécurité sociale et le code général des impôts.
+- **Source** : Mission d’après le code du travail, le code de la sécurité sociale et le code général des impôts.
 
 25 Article L. 6222-7 du code du travail.
 
@@ -1914,7 +1868,6 @@ Source : Mission d’après le code du travail, le code de la sécurité sociale
 
 <!-- p. 65 -->
 <!-- entete-page: Annexe I 11 -->
-<!-- pied-page: - 11 - -->
 
 ### 2. Les conditions d’éligibilité aux aides à l’embauche d’alternants contribuent à un niveau de dépense élevé (4,8 Md €), particulièrement dans l’enseignement supérieur où la plus-value de l’apprentissage en matière d’insertion professionnelle est plus faible
 
@@ -1927,7 +1880,7 @@ Source : Mission d’après le code du travail, le code de la sécurité sociale
 Si la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a opéré une fusion des aides préexistantes au sein de l’aide unique en assortissant celle-ci de critères restrictifs, les dispositions du plan de relance de 2020 ont créé une aide accessible à presque tous les apprentis (cf. tableau 7), ainsi qu’aux entreprises de plus de 250 salariés sous conditions (cf. supra).
 
 <!-- tableau id=p065-t437 pages=65 -->
-Tableau 7 : Niveaux de diplômes éligibles aux primes à l’embauche d’apprentis
+- **Titre** : Tableau 7 : Niveaux de diplômes éligibles aux primes à l’embauche d’apprentis
 
 | Niveau de diplôme | Diplômes associés | Niveau par rapport au baccalauréat |
 | --- | --- | --- |
@@ -1937,9 +1890,9 @@ Tableau 7 : Niveaux de diplômes éligibles aux primes à l’embauche d’appre
 | ››› Niveau 6 | Licence générale ou professionnelle | Baccalauréat +3 |
 | ››› Niveau 7 | Master, diplôme d’ingénieur | Baccalauréat +5 |
 | ›› Niveau 8 | Doctorat, habilitation à diriger des recherches | Baccalauréat +8 |
-<!-- /tableau -->
 
-Source : DGEFP.
+- **Source** : DGEFP.
+<!-- /tableau -->
 
 Initialement centrée sur la gestion des conséquences de la crise sanitaire sur l’insertion professionnelle, de surcroît dans un contexte de taux de chômage élevé des jeunes (17,7 %), l’aide exceptionnelle a cependant été reconduite (cf. 1.1.). Or, l’augmentation exponentielle du nombre d’apprentis depuis 2020 est essentiellement attribuable à l’enseignement supérieur, qui accueille 647 374 apprentis en 2023, contre 370 081 pour le secondaire (cf. tableau 8)40.
 
@@ -1947,7 +1900,6 @@ Initialement centrée sur la gestion des conséquences de la crise sanitaire sur
 
 <!-- p. 66 -->
 <!-- entete-page: 12 Tableau 8 : Évolution des effectifs d’apprentis du secondaire et du supérieur de 2019 à 2023 (stock) Annexe I -->
-<!-- pied-page: - 12 - -->
 
 <!-- tableau id=p066-t101 pages=66 -->
 | Effectifs d’apprentis | 2019 | 2020 | 2021 | 2022 | 2023 | Taux d’évolution de 2019 à 2023 en pourcentage |
@@ -1955,9 +1907,9 @@ Initialement centrée sur la gestion des conséquences de la crise sanitaire sur
 | Secondaire | 2019 266 230 220 848 487 078 | 2020 299 512 362 091 661 603 | 2021 345 072 511 719 856 791 | 2022 369 553 603 773 973 326 | 2023 370 081 647 374 017 455 | \+39 % |
 | Supérieur | 266 230 220 848 487 078 | 299 512 362 091 661 603 | 345 072 511 719 856 791 | 369 553 603 773 973 326 | 370 081 647 374 017 455 | \+193 % |
 | Total | 266 230 220 848 487 078 | 299 512 362 091 661 603 | 345 072 511 719 856 791 | 369 553 603 773 973 326 | 370 081 647 374 1 017 455 | \+109 % |
-<!-- /tableau -->
 
-Source : DARES.
+- **Source** : DARES.
+<!-- /tableau -->
 
 ##### En 2020, la dynamique des entrées en apprentissage s’est inversée nettement au profit des apprentis préparant un diplôme ou titre de niveau supérieur au baccalauréat : ils représentent 62 % des entrants en 2022 (cf. graphique 3).
 
@@ -2003,7 +1955,6 @@ L’effet est aussi visible sur le stock d’apprentis : en 2019, le nombre d’
 
 <!-- p. 67 -->
 <!-- entete-page: Graphique 4 : Évolution des effectifs d’apprentis du supérieur et du secondaire entre 2019 et 2022 (stock) Annexe I 13 -->
-<!-- pied-page: - 13 - -->
 
 1 200 000
 
@@ -2050,7 +2001,7 @@ Mécaniquement, le développement de l’apprentissage dans l’enseignement sup
 Tableau 9 : Répartition des dossiers traités par l’agence des services de paiement par niveau de
 
 <!-- tableau id=p067-t464 pages=67 -->
-diplôme de 2020 à 2023, et estimation du montant d’aide versé
+- **Titre** : diplôme de 2020 à 2023, et estimation du montant d’aide versé
 
 | Niveau de diplôme | Nombre de dossiers traités par l’agence des services paiement | Prime à l’embauche pondérée en euros | Montant total estimé en millions d’euros |
 | --- | --- | --- | --- |
@@ -2061,13 +2012,12 @@ diplôme de 2020 à 2023, et estimation du montant d’aide versé
 | Niveau 6 | 448 039 |  | 2 016 |
 | Niveau 7 | 448 607 |  | 2 019 |
 | Total niveaux 5 à 7 | 1 447 629 |  | 6 514 |
-<!-- /tableau -->
 
-Source : Mission avec données ASP.
+- **Source** : Mission avec données ASP.
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 14 Annexe I -->
-<!-- pied-page: - 14 - -->
 
 ##### 2.1.2. Au sein de l’enseignement supérieur, les niveaux 6 et 7 et l’offre de formation privée connaissent la plus forte croissance
 
@@ -2131,7 +2081,6 @@ Source : DARES.
 
 <!-- p. 69 -->
 <!-- entete-page: Graphique 6 : Évolution du nombre d’entrants en apprentissage par niveau de diplôme préparé Annexe I 15 -->
-<!-- pied-page: - 15 - -->
 
 700 000
 
@@ -2168,7 +2117,7 @@ Source : DARES.
 La croissance de l’apprentissage dans le supérieur est avant tout portée par les écoles de commerce ou autres formations privées (cf. tableau 10). En 2022, 27 % des étudiants des écoles de commerce étaient en apprentissage, contre 16 % en 202044.
 
 <!-- tableau id=p069-t452 pages=69 -->
-Tableau 10 : Nombre d’apprentis selon le type de diplôme
+- **Titre** : Tableau 10 : Nombre d’apprentis selon le type de diplôme
 
 | Diplôme préparé | 2020 | 2021 | 2022 | Taux d’évolution 2020-2022 |
 | --- | --- | --- | --- | --- |
@@ -2179,15 +2128,14 @@ Tableau 10 : Nombre d’apprentis selon le type de diplôme
 | Diplôme d’ingénieur | 27 200 | 30 000 | 32 800 | \+21 % |
 | École de commerce | 44 200 | 73 300 | 93 900 | \+112 % |
 | Autres formations privées | 70 300 | 126 600 | 169 300 | \+141 % |
-<!-- /tableau -->
 
-Source : service d’information de l’enseignement supérieur (SIES).
+- **Source** : service d’information de l’enseignement supérieur (SIES).
+<!-- /tableau -->
 
 [^44]: 44 Note flash du SIES, L’apprentissage dans l’enseignement supérieur en 2022, septembre 2023.
 
 <!-- p. 70 -->
 <!-- entete-page: 16 Annexe I -->
-<!-- pied-page: - 16 - -->
 
 #### 2.2. Le soutien public à l’apprentissage dans l’enseignement supérieur (6,5 Md € versés depuis 2020) apparaît disproportionné au regard de ses effets sur l’insertion dans l’emploi, certes positifs mais décroissants avec le niveau de qualification
 
@@ -2204,7 +2152,7 @@ Les données issues de l’enquête Génération 2017, portant sur la classe sor
 Tableau 11 : Part du temps moyen passé en emploi au cours des trois premières années de vie
 
 <!-- tableau id=p070-t460 pages=70 -->
-active en octobre 2020, en pourcentage
+- **Titre** : active en octobre 2020, en pourcentage
 
 | Niveau de diplôme | Sortants d’apprentissage | Sortants de voie scolaire |
 | --- | --- | --- |
@@ -2216,9 +2164,9 @@ active en octobre 2020, en pourcentage
 | › Dont Master | 77 % | 70 % |
 | › Dont écoles de commerce et d’ingénieur | 77 % | 77 % |
 | › Ensemble | 72 % | 63 % |
-<!-- /tableau -->
 
-Source : Enquête Génération 2017, Céreq.
+- **Source** : Enquête Génération 2017, Céreq.
+<!-- /tableau -->
 
 Le Centre d’études et de recherches sur les qualifications (Céreq) souligne dans ses travaux47 que les effets positifs de l’apprentissage sur l’insertion professionnelle des jeunes seraient le résultat d’un « double effet de proximité » : d’une part entre l’apprenti et son employeur, et d’autre part, entre la spécialité de formation et le métier exercé.
 
@@ -2230,7 +2178,6 @@ Le Centre d’études et de recherches sur les qualifications (Céreq) souligne 
 
 <!-- p. 71 -->
 <!-- entete-page: Annexe I 17 -->
-<!-- pied-page: - 17 - -->
 
 Or, cet effet est particulièrement discriminant pour les plus bas niveaux de qualification qui rencontrent davantage de difficultés d’insertion. Notamment, en 2021, la probabilité d’occuper un emploi ciblé par la formation au sein de l’entreprise connue en formation48 est augmenté de dix points pour les apprentis du niveau CAP (par rapport aux scolaires), et de neuf points pour le niveau baccalauréat professionnel.
 
@@ -2245,7 +2192,7 @@ De la même manière, la part de temps passé au chômage ou en inactivité au c
 Tableau 12 : Part du temps moyen passé en inactivité ou au chômage au cours des trois
 
 <!-- tableau id=p071-t444 pages=71 -->
-premières années de vie active en octobre 2020, en pourcentage
+- **Titre** : premières années de vie active en octobre 2020, en pourcentage
 
 | Niveau de diplôme | Sortants d’apprentissage | Sortants de voie scolaire |
 | --- | --- | --- |
@@ -2257,9 +2204,9 @@ premières années de vie active en octobre 2020, en pourcentage
 | › Dont Master | 11 % | 18 % |
 | › Dont écoles de commerce et d’ingénieur | 12 % | 11 % |
 | › Ensemble | 18 % | 26 % |
-<!-- /tableau -->
 
-Source : enquête Génération 2017, Céreq.
+- **Source** : enquête Génération 2017, Céreq.
+<!-- /tableau -->
 
 50DEPP, Le Rhun, Insertion professionnelle des apprentis et des lycéens, 2017.
 
@@ -2273,7 +2220,6 @@ Source : enquête Génération 2017, Céreq.
 
 <!-- p. 72 -->
 <!-- entete-page: 18 Annexe I -->
-<!-- pied-page: - 18 - -->
 
 Une part de temps moins importante passée en chômage ou en inactivité sur les trois années suivant la sortie de formation initiale suggère une insertion plus rapide sur le marché du travail. Notamment, les sortants d’apprentissage de niveaux 3 et 4 trouvent plus rapidement un emploi que les étudiants de même niveau : ainsi, l’écart constaté en matière de taux d’emploi à six mois persiste mais se réduit nettement deux ans après la sortie d’apprentissage. L’apprentissage a donc pour ces niveaux de qualification un impact significatif sur la rapidité de l’embauche à la sortie de formation initiale.
 
@@ -2284,15 +2230,15 @@ Une part de temps moins importante passée en chômage ou en inactivité sur les
 L’apprentissage existe dans l’enseignement supérieur depuis 198753 et la loi quinquennale de 199354. L’évolution de la composition du public des apprentis en faveur de l’enseignement supérieur doit être mise en lien avec l’augmentation continue de la part des diplômés au sein de la population active (entre 1994 et 2019, la part des actifs non-diplômés est passée de 38 % à 15 %)55. Toutefois, les conditions d’octroi des aides à l’embauche depuis 2020, non-pondérées en fonction du niveau de diplôme, sont de nature à créer une incitation au développement massif de l’apprentissage dans le supérieur. Comme indiqué supra, les effets positifs de l’apprentissage sur l’insertion professionnelle sont significatifs pour les filières professionnelles courtes (jusqu’à bac +2). Pour les diplômés de l’enseignement supérieur au-delà de bac +2, un différentiel de taux d’insertion est observable, mais de façon limitée par rapport aux autres niveaux de diplôme. Les données du SIES s’agissant des taux d’insertion à 30 mois des diplômés de 2018 mettent en évidence un différentiel de cinq (master) à six points (licence professionnelle) de taux d’insertion (cf. tableau 13). Toutefois, l’ensemble des diplômés de niveau master présente des taux d’emploi à 30 mois élevés : en 2020, 94 % des apprentis diplômés de niveau master étaient en emploi contre 89 % des étudiants scolaires.
 
 <!-- tableau id=p072-t541 pages=72 -->
-Tableau 13 : Taux d’insertion à 30 mois des diplômés de 2018
+- **Titre** : Tableau 13 : Taux d’insertion à 30 mois des diplômés de 2018
 
 | Niveaux de diplôme | Apprentissage | Statut étudiant | Contrat de professionnalisation |
 | --- | --- | --- | --- |
 | Licence professionnelle | 94 % | 88 % | 95 % |
 | › Master | 94 % | 89 % | 95 % |
-<!-- /tableau -->
 
-Source : SIES.
+- **Source** : SIES.
+<!-- /tableau -->
 
 [^53]: 53 Loi n° 87-423 du 19 juin 1987 d’aménagement du temps de travail.
 
@@ -2302,14 +2248,13 @@ Source : SIES.
 
 <!-- p. 73 -->
 <!-- entete-page: Annexe I 19 -->
-<!-- pied-page: - 19 - -->
 
 Les données de l’enquête Génération 201756 mobilisées supra mettent en évidence une part de temps passé en emploi à trois ans de la sortie de formation initiale supérieure de sept points pour les sortants d’apprentissage, suggérant que les apprentis du supérieur, tout comme ceux des niveaux 3 et 4 ont occupé un emploi plus rapidement à leur sortie que les diplômés de la voie scolaire (cf. tableau 13), ou ont occupé un plus souvent un emploi stable et connu de ce fait moins de temps d’inactivité ou chômage (cf. tableau 15).
 
 Tableau 14 : Part du temps moyen passé en emploi au cours des trois premières années de vie
 
 <!-- tableau id=p073-t190 pages=73 -->
-active en octobre 2020, en pourcentage
+- **Titre** : active en octobre 2020, en pourcentage
 
 | Niveau de diplôme | Sortants d’apprentissage | Sortants de voie scolaire |
 | --- | --- | --- |
@@ -2318,14 +2263,14 @@ active en octobre 2020, en pourcentage
 | › Dont Master | 77 % | 70 % |
 | › Dont écoles de commerce et d’ingénieur | 77 % | 77 % |
 | › Niveaux 3 à 7 confondus | 72 % | 63 % |
-<!-- /tableau -->
 
-Source : Enquête Génération 2017, Céreq.
+- **Source** : Enquête Génération 2017, Céreq.
+<!-- /tableau -->
 
 Tableau 15 : Part du temps moyen passé en inactivité ou au chômage au cours des trois
 
 <!-- tableau id=p073-t332 pages=73 -->
-premières années de vie active en octobre 2020, en pourcentage
+- **Titre** : premières années de vie active en octobre 2020, en pourcentage
 
 | Niveau de diplôme | Sortants d’apprentissage | Sortants de voie scolaire |
 | --- | --- | --- |
@@ -2334,9 +2279,9 @@ premières années de vie active en octobre 2020, en pourcentage
 | › Dont Master | 11 % | 18 % |
 | › Dont écoles de commerce et d’ingénieur | 12 % | 11 % |
 | › Niveaux 3 à 7 confondus | 18 % | 26 % |
-<!-- /tableau -->
 
-Source : enquête Génération 2017, Céreq.
+- **Source** : enquête Génération 2017, Céreq.
+<!-- /tableau -->
 
 ##### 2.2.2.2. L’apprentissage offre aux apprentis du supérieur des emplois plus stables et mieux rémunérés, au prix d’une dépense publique par apprenti élevée au regard du bénéfice retiré
 
@@ -2348,43 +2293,42 @@ Pour les diplômés du supérieur, les bénéfices de l’apprentissage se tradu
 
 <!-- p. 74 -->
 <!-- entete-page: 20 Tableau 16 : Taux d’emploi stable à 30 mois des diplômés de 2018 Annexe I -->
-<!-- pied-page: - 20 - -->
 
 <!-- tableau id=p074-t089 pages=74 -->
 | Taux d’emploi stable en pourcentage | Apprentissage | Statut étudiant | Contrat de professionnalisation |
 | --- | --- | --- | --- |
 | Licence professionnelle | 88 % | 76 % | 90 % |
 | › Master | 86 % | 73 % | 98 % |
+
+- **Source** : SIES.
 <!-- /tableau -->
 
-Source : SIES.
-
 <!-- tableau id=p074-t182 pages=74 -->
-Tableau 17 : Taux d’emploi à temps plein à 30 mois des diplômés de 2018
+- **Titre** : Tableau 17 : Taux d’emploi à temps plein à 30 mois des diplômés de 2018
 
 | Taux d’emploi à temps plein en pourcentage | Apprentissage | Statut étudiant | Contrat de professionnalisation |
 | --- | --- | --- | --- |
 | Licence professionnelle | 98 % | 94 % | 98 % |
 | › Master | 99 % | 93 % | 98 % |
-<!-- /tableau -->
 
-Source : SIES.
+- **Source** : SIES.
+<!-- /tableau -->
 
 Tableau 18 : Taux d’emploi de catégorie cadre ou profession intermédiaire à 30 mois des
 
 <!-- tableau id=p074-t287 pages=74 -->
-diplômés de 2018
+- **Titre** : diplômés de 2018
 
 | Taux d’emploi dans en un emploi de cadre ou profession intermédiaire en pourcentage | Apprentissage | Statut étudiant | Contrat de professionnalisation |
 | --- | --- | --- | --- |
 | Licence professionnelle | 80 % | 70 % | 81 % |
 | › Master | 94 % | 88 % | 94 % |
+
+- **Source** : SIES.
 <!-- /tableau -->
 
-Source : SIES.
-
 <!-- tableau id=p074-t415 pages=74 -->
-Tableau 19 : Estimation DGEFP de salaires bruts à trois ans, en euros
+- **Titre** : Tableau 19 : Estimation DGEFP de salaires bruts à trois ans, en euros
 
 | Niveau de diplôme | Apprenti | Scolaire ou étudiant |
 | --- | --- | --- |
@@ -2394,9 +2338,9 @@ Tableau 19 : Estimation DGEFP de salaires bruts à trois ans, en euros
 | Niveau 6 | 2 554 | 2 293 |
 | Niveau 7 - master | 3 340 | 2 892 |
 | Niveau 7 – école de commerce ou d’ingénieur | 3 714 | 3 502 |
-<!-- /tableau -->
 
-Source : DGEFP.
+- **Source** : DGEFP.
+<!-- /tableau -->
 
 Cette situation est à l’origine d’un coût comparativement élevé au regard des effets limités de l’apprentissage sur l’insertion dans l’emploi des diplômés de l’enseignement supérieur. Le subventionnement à la même hauteur de l’ensemble des niveaux de qualification pose la question de la pertinence de cette dépense pour les niveaux de qualification connaissant déjà un taux élevé d’insertion dans l’emploi.
 
@@ -2408,7 +2352,6 @@ La mission s’est interrogée de façon récurrente sur le rôle de l’apprent
 
 <!-- p. 75 -->
 <!-- entete-page: Annexe I 21 -->
-<!-- pied-page: - 21 - -->
 
 Plusieurs interlocuteurs rencontrés par la mission58 estiment cependant que l’apprentissage joue un rôle « d’ascenseur social » en permettant l’accès aux études supérieures sous un format moins scolaire et assorti d’une rémunération. Ils s’appuient toutefois souvent sur une enquête réalisée par la conférence des présidents d’université en 2021, selon laquelle trois apprentis sur dix estiment que l’apprentissage a conditionné leur poursuite d’études59. Certaines données soutiennent cette hypothèse60, tandis que d’autres travaux tendent à l’infirmer ou en minorer l’importance. À titre d’exemple, la Cour des comptes61 a estimé que seulement 9 % des fonds du plan 1jeune1solution bénéficiaient à des jeunes issus de quartiers prioritaires, c’est-à-dire une part inférieure à leur part dans la population, soulignant : « le soutien public à l'apprentissage semble avoir porté ses fruits en volume mais l'absence de ciblage effectif sur les jeunes issus de milieux modestes crée un risque de captation des fonds publics au profit de populations de jeunes de milieux plus aisés pour lesquels ces aides semblent moins conditionner l'accès et la réussite aux études supérieures, et in fine l'insertion dans l'emploi ». Toutefois, par rapport aux autres étudiants en formation initiale, les apprentis sont plus souvent issus de baccalauréats technologiques et professionnels (cf. tableau 20). Le différentiel avec les étudiants de la voie scolaire varie cependant selon la filière : en master, 13,7 % des apprentis sont issus d’un baccalauréat professionnel contre seulement 6,7 % des étudiants. De la même manière, en école de commerce, 22,2 % des apprentis sont issus d’un baccalauréat technologique contre 10,4 % des étudiants. S’agissant des baccalauréats professionnels, leur part est inférieure à 5 % des effectifs pour l’ensemble des filières au-delà au niveau 5, sauf pour les écoles de commerce (7,2 %).
 
@@ -2469,7 +2412,6 @@ Source : SIES
 
 <!-- p. 77 -->
 <!-- entete-page: Annexe I 23 -->
-<!-- pied-page: - 23 - -->
 
 #### 2.3. Les aides à l’embauche dans leur format actuel peuvent induire des effets d’aubaine pour les employeurs d’apprentis et inciter à un recours illimité aux dispositifs de soutien public
 
@@ -2482,7 +2424,7 @@ Le tableau 22 présente les restes à charge employeurs par niveau de diplôme e
 Tableau 22 : Restes à charge des employeurs d’apprentis bénéficiaires de l’aide à l’embauche la
 
 <!-- tableau id=p077-t415 pages=77 -->
-première année
+- **Titre** : première année
 
 | Niveau de diplôme | Taille d’entreprise | Montant mensuel du reste à charge, la première année, en euros |
 | --- | --- | --- |
@@ -2496,15 +2438,14 @@ première année
 |  | Plus de 250 salariés | 553 |
 | › Niveau 7 | Moins de 250 salariés | 680 |
 |  | Plus de 250 salariés | 733 |
-<!-- /tableau -->
 
-Source : DGEFP.
+- **Source** : DGEFP.
+<!-- /tableau -->
 
 [^62]: 62 Les exonérations sociales patronales applicables aux contrats d’apprentissage ont été remplacées par les allègements généraux de cotisations sociales des entreprises. Pour rappel, ceux-ci sont maximaux au niveau du SMIC puis dégressifs jusqu’à 1,6 SMIC.
 
 <!-- p. 78 -->
 <!-- entete-page: 24 Annexe I -->
-<!-- pied-page: - 24 - -->
 
 L’économiste Bruno Coquet63 a quant à lui estimé dans ses travaux que l’aide exceptionnelle64 couvrait 100 % du salaire d’un apprenti de moins de 21 ans, 80 % entre 21 et 25 ans révolus et près de 45 % à partir de 26 ans. Il note : « un tel niveau de subvention est inédit. Rien d’équivalent n’a jamais été alloué à des contrats aidés », qualifiant la politique d’apprentissage de « profondément addictive » en raison « d’incitations très biaisées ». La Cour des comptes souligne également : « il s’agit davantage d’aides aux entreprises que d’aides à l’insertion professionnelle des jeunes »65. Un premier parangonnage international réalisé en janvier 2024 par la direction générale du trésor auprès des services économiques régionaux à la demande de la mission permet de constater que dans des pays voisins européens, notamment en Allemagne, ce sont les entreprises employeuses qui supportent la quasi-intégralité des coûts de l’apprentissage66.
 
@@ -2530,7 +2471,6 @@ Si l’ensemble des niveaux de qualification a connu une augmentation du nombre 
 
 <!-- p. 79 -->
 <!-- entete-page: Graphique 7 : Entrées en apprentissage dans les entreprises de moins de 250 salariés, par Annexe I 25 -->
-<!-- pied-page: - 25 - -->
 
 700 000
 
@@ -2620,7 +2560,6 @@ Source : DGEFP.
 
 <!-- p. 80 -->
 <!-- entete-page: 26 Annexe I -->
-<!-- pied-page: - 26 - -->
 
 ##### 2.3.2.2. Le recentrage des primes à l’embauche sur la première année du contrat d’apprentissage a pu contribuer à un raccourcissement de la durée moyenne des contrats d’apprentissage
 
@@ -2630,7 +2569,6 @@ Ce niveau de subventionnement sur la première année de contrat n’est par ail
 
 <!-- p. 81 -->
 <!-- entete-page: Annexe I 27 -->
-<!-- pied-page: - 27 - -->
 
 ### 3. Une dépense publique plus pertinente en matière d’aides à l’embauche d’apprentis pourrait reposer sur une modulation du niveau d’aide en fonction des niveaux de qualification et tailles d’entreprises
 
@@ -2641,30 +2579,30 @@ Ce niveau de subventionnement sur la première année de contrat n’est par ail
 En 2022, si l’ensemble des apprentis entrants avaient bénéficié de l’aide à l’embauche, en tenant compte de la ventilation entre mineurs et majeurs en raison de la prime différenciée alors en vigueur, la dépense totale se serait élevée à 6,2 Md€ (cf. tableau 23). Le niveau réel d’aide à l’embauche distribué en 2022 s’est élevé à 4,8 Md € (non-recours, ruptures de contrats, contrats inférieurs à un an), soit un différentiel de 29 %.
 
 <!-- tableau id=p081-t339 pages=81 -->
-Tableau 23 : Coût 2022 théorique des primes à l’embauche pour apprentis mineurs et majeurs
+- **Titre** : Tableau 23 : Coût 2022 théorique des primes à l’embauche pour apprentis mineurs et majeurs
 
 | Age des apprentis | Effectifs d’apprentis 2022 | Montant unitaire de l’aide à l’embauche | Coût total théorique prime à l’embauche, en M€ |
 | --- | --- | --- | --- |
 | Mineurs | 158 198 | 5 000 € | 790 |
 | Majeurs | 678 830 | 8 000 € | 5 430 |
 | Total | 837 029 | Non applicable | 6 220 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Toutefois, le montant unitaire de l’aide à l’embauche a été unifié entre mineurs et majeurs à compter du 1er janvier 2023, à 6 000 € la première année. Ainsi, la prise en compte du taux de chute constaté sur les aides versées conduit à estimer le montant unitaire de l’aide à l’embauche à 4 500 € pour la première année70.
 
 La prise en compte de ce taux de chute (-25 %) conduit à estimer la dépense 2023 à 3,8 Md € pour les apprentis uniquement (hors contrat de professionnalisation ; cf. tableau 24).
 
 <!-- tableau id=p081-t564 pages=81 -->
-Tableau 24 : Estimation du coût 2023 des aides à l’embauche
+- **Titre** : Tableau 24 : Estimation du coût 2023 des aides à l’embauche
 
 | Entrées en apprentissage 2023 | Montant unitaire pondéré de la prime à l’embauche en euros | Coût total estimé en M € |
 | --- | --- | --- |
 | 852 000 | 4 500 | 3 834 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Avec application de ce taux de chute aux effectifs d’apprentis entrants du supérieur et du secondaire en 2022, le coût des aides à l’embauche représente 2,3 Md € pour les apprentis préparant un diplôme du supérieur et 1,4 Md€ pour les entrants en apprentissage du secondaire (cf. tableau 25).
 
@@ -2672,7 +2610,6 @@ Avec application de ce taux de chute aux effectifs d’apprentis entrants du sup
 
 <!-- p. 82 -->
 <!-- entete-page: 28 Tableau 25 : Coût théorique total des aides à l’embauche d’apprentis du secondaire et du supérieur Annexe I -->
-<!-- pied-page: - 28 - -->
 
 <!-- tableau id=p082-t101 pages=82 -->
 | Entrées en apprentissage | 2022 | Montant unitaire pondéré de la prime à l’embauche en euros | Coût théorique total des primes à l’embauche, en M € |
@@ -2680,9 +2617,9 @@ Avec application de ce taux de chute aux effectifs d’apprentis entrants du sup
 | Secondaire | 322 767 | 4 500 | 1 452 |
 | Supérieur | 513 365 | 4 500 | 2 310 |
 | Total | 837 132 | 4 500 | 3 762 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ##### 3.1.2. Une modulation du niveau d’aide en fonction du niveau de diplôme préparé pourrait circonscrire les aides à l’embauche au secondaire et aux filières universitaires courtes
 
@@ -2697,14 +2634,14 @@ Un recalcul par la mission de l’économie générée par cette mesure, prenant
 Tableau 26 : Coût des primes à l’embauche en 2022 pour les apprentis préparant un niveau de
 
 <!-- tableau id=p082-t619 pages=82 -->
-diplôme supérieur au niveau 5 dans les entreprises de plus de 250 salariés
+- **Titre** : diplôme supérieur au niveau 5 dans les entreprises de plus de 250 salariés
 
 | Montant unitaire de l’aide à l’embauche, en euros | Nombre d’entrants des niveaux 6 et 7 dans les entreprises de plus de 250 salariés | Coût total en millions d’euros |
 | --- | --- | --- |
 | 4 500 | 116 187 | 522 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 [^71]: 71 Cour des comptes, note thématique, Recentrer le soutien public à la formation professionnelle et à l’apprentissage, juillet 2023.
 
@@ -2714,21 +2651,20 @@ Source : Mission.
 
 <!-- p. 83 -->
 <!-- entete-page: Annexe I 29 -->
-<!-- pied-page: - 29 - -->
 
 L’économie permise en 2025 par l’exclusion complète du dispositif d’aide des niveaux de qualification les plus élevés s’échelonne de 809 M€ (exclusion du seul niveau 7) à 2,5 Md€ pour un cantonnement des aides à l’embauche au secondaire (exclusion des niveaux 5, 6 et 7, cf. tableau 27).
 
 <!-- tableau id=p083-t153 pages=83 -->
-Tableau 27 : Scenarii de modulation en fonction du niveau de diplôme et de qualification
+- **Titre** : Tableau 27 : Scenarii de modulation en fonction du niveau de diplôme et de qualification
 
 | Scenario d’économie étudié | Nombre d’entrants 2022 | Coût unitaire pondéré de l’aide à l’embauche | Économie potentielle, (en M€) |
 | --- | --- | --- | --- |
 | Exclusion des niveaux 7 | 169 688 | 4 500 € | 809 |
 | Exclusion des niveaux 6 et 7 | 329 311 | 4 500 € | 1 571 |
 | Exclusion des niveaux 5, 6 et 7 | 513 257 | 4 500 € | 2 448 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Une exclusion du niveau 5 reviendrait cependant à exclure des filières universitaires courtes (bac +2) alors que l’apprentissage y a démontré son utilité pour améliorer l’insertion dans l’emploi.
 
@@ -2746,7 +2682,6 @@ Cependant, la proportion d’apprentis accueillis dans les entreprises de plus d
 
 <!-- p. 84 -->
 <!-- entete-page: 30 Graphique 9 : Répartition des entrées en apprentissage par tailles d’entreprises Annexe I -->
-<!-- pied-page: - 30 - -->
 
 900 000
 
@@ -2800,7 +2735,6 @@ Au sein des entreprises de plus de 250 salariés, l’augmentation des entrées 
 
 <!-- p. 85 -->
 <!-- entete-page: Graphique 10 : Évolution des effectifs d’apprentis par taille d’entreprise de 2018 à 2022 Annexe I 31 -->
-<!-- pied-page: - 31 - -->
 
 200 000
 
@@ -2868,16 +2802,15 @@ Une simulation de l’exclusion du champ des aides à l’embauche des seules en
 
 <!-- p. 86 -->
 <!-- entete-page: 32 Tableau 28 : Scenarii de modulation des aides à l’embauche selon la taille de l’entreprise Annexe I -->
-<!-- pied-page: - 32 - -->
 
 <!-- tableau id=p086-t089 pages=86 -->
 | Scenarii étudiés | Effectif entrant en 2022 | Montant unitaire pondéré de l’aide à l’embauche | Économie théorique en 202576 totale en M€ |
 | --- | --- | --- | --- |
 | Suppression des aides à l’embauche pour les apprentis recrutés dans une entreprise de plus de 250 salariés | 178 428 | 4 500 € | 851 |
 | Suppression des aides à l’embauche pour les entreprises de plus de 1000 salariés | 111 586 | 4 500 € | 532 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 #### 3.3. Une analyse croisée entre niveaux de qualification et tailles d’entreprises permet de proposer des scenarii de modulation préservant les bas niveaux de qualification et les PME
 
@@ -2886,7 +2819,7 @@ Source : Mission.
 Une analyse recoupant les niveaux de qualification et les tailles d’entreprise permet d’évaluer des économies potentielles allant de 209 M€ (exclusion des entrées en apprentissage préparant un diplôme de niveau 7 dans les entreprises de plus de 1 000 salariés) à 72 M€ en réservant les primes à l’embauche aux niveaux 3 et 4 dans les entreprises de moins de 250 salariés (cf. tableau 29).
 
 <!-- tableau id=p086-t463 pages=86 -->
-Tableau 29 : Scenarii d’adaptation des primes à l’embauche d’apprentis en 2025
+- **Titre** : Tableau 29 : Scenarii d’adaptation des primes à l’embauche d’apprentis en 2025
 
 | Scenarii étudiés | Effectif entrant en 2022 | Montant unitaire pondéré de l’aide à l’embauche, en € | Économie théorique 202577 (+6%) totale en M€ en |
 | --- | --- | --- | --- |
@@ -2894,9 +2827,9 @@ Tableau 29 : Scenarii d’adaptation des primes à l’embauche d’apprentis en
 | Exclusion des niveaux 6 et 7 dans les entreprises de plus de 250 salariés | 116 187 | 4 500 | 554 |
 | Exclusion des niveaux 7 dans les entreprises de plus de 250 salariés | 70 951 | 4 500 | 322 |
 | Exclusion des niveaux 7 dans les entreprises de plus de 1 000 salariés | 45 917 | 4 500 | 209 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 effet, à horizon 2025, ces prévisions sont de 913 733 entrées en apprentissage, soit une augmentation de 6 % par rapport à 2023.
 
@@ -2904,7 +2837,6 @@ effet, à horizon 2025, ces prévisions sont de 913 733 entrées en apprentissag
 
 <!-- p. 87 -->
 <!-- entete-page: Annexe I 33 -->
-<!-- pied-page: - 33 - -->
 
 Afin de préserver les niveaux inférieurs au baccalauréat et les filières universitaires courtes, pour lesquelles une plus-value en matière d’insertion professionnelle est démontrée (cf. supra), la mission pourrait recommander de conserver les aides à l’embauche d’un montant de 6 000 € pour ces niveaux, quelle que soit la taille d’entreprise, et de réserver la prime aux niveaux 6 et 7 aux entreprises de moins de 250 salariés. Une telle mesure, qui nécessiterait l’adoption d’un nouveau décret fixant les montants de primes applicables par niveau de diplôme et taille d’entreprise, pourrait générer au maximum 554 M€ d’économie en 2025, sous réserve de la réalisation de la trajectoire prévisionnelle d’entrées en apprentissage.
 
@@ -2932,7 +2864,6 @@ Toutefois, plusieurs évaluations81 ont conclu que l’inadéquation des compét
 
 <!-- p. 88 -->
 <!-- entete-page: 34 Annexe I -->
-<!-- pied-page: - 34 - -->
 
 Dès lors, l’effort d’adaptation de l’offre de formation n’apporterait que des résultats timides en matière de taux d’emploi. À ce titre, le rapport précité sur les tensions sur les effectifs et compétences dans l’industrie et dispositifs de formation associés83 souligne l’existence d’un taux de déperdition à l’issue de la formation professionnelle. En effet, un effort de formation dans un domaine ne se traduit pas par des embauches à la même hauteur dans ledit domaine. En ce sens, la mission recommandait de privilégier, au sein de l’effort de formation professionnelle, les dispositifs engageant les entreprises tels que l’apprentissage, en ciblant les niveaux baccalauréat et BTS.
 
@@ -2987,7 +2918,6 @@ Dès lors, l’effort d’adaptation de l’offre de formation n’apporterait q
 
 <!-- p. 93 -->
 <!-- entete-page: Annexe II 1 -->
-<!-- pied-page: - 1 - -->
 
 ### 1. La loi du 5 septembre 2018 a instauré le principe d’une fixation des niveaux de prise en charge des contrats d’apprentissage par les branches professionnelles et a confié à France compétences un objectif de régulation
 
@@ -3015,7 +2945,6 @@ Il revient aux branches professionnelles de définir les NPEC, en prenant en com
 
 <!-- p. 94 -->
 <!-- entete-page: 2 Annexe II -->
-<!-- pied-page: - 2 - -->
 
 En cas de non-prise en compte de ces recommandations ou de carence de la branche professionnelle à fixer les NPEC, ces derniers sont alors fixés par décret du ministre chargé de la formation professionnelle. Les dernières valeurs de carence sont définies par le décret n° 2023-858 du 6 septembre 2023 tandis que le décret n° 2023-945 du 13 octobre 2023 fixe les NPEC applicables aux contrats conclus à compter du 15 octobre 2023 pour leur durée restante.
 
@@ -3041,7 +2970,6 @@ La méthode de révision des NPEC de 2023 s’est appuyée plus fortement sur le
 
 <!-- p. 95 -->
 <!-- entete-page: Annexe II 3 -->
-<!-- pied-page: - 3 - -->
 
 #### 1.3. L’ambivalence des objectifs des NPEC entre émission d’un signal prix et financement d’un juste coût aboutit au maintien d’une hétérogénéité des NPEC pour de mêmes formations
 
@@ -3071,7 +2999,6 @@ Début 2022, les NPEC d’une même formation étaient identiques pour 506 forma
 
 <!-- p. 96 -->
 <!-- entete-page: 4 Graphique 1 : Répartition des coefficients de variation entre branches des NPEC 2022-2024 par formation Annexe II -->
-<!-- pied-page: - 4 - -->
 
 25,0%
 
@@ -3093,7 +3020,6 @@ Source : Mission d’après les référentiels de NPEC 2022-2024 de France comp�
 
 <!-- p. 97 -->
 <!-- entete-page: Annexe II 5 -->
-<!-- pied-page: - 5 - -->
 
 ### 2. Si une convergence des coûts a été engagée depuis 2022, le modèle de de prise en charge des contrats d’apprentissage n’a pas trouvé, en l’état, de traduction soutenable
 
@@ -3114,7 +3040,7 @@ En 2022, avec un coût de 12 540 € par contrat d’apprentissage, la prise en 
 de 18 mois7
 
 <!-- tableau id=p097-t535 pages=97 -->
-Tableau 1 : Coût moyen par contrat d’apprentissage en 2022 pour une durée moyenne
+- **Titre** : Tableau 1 : Coût moyen par contrat d’apprentissage en 2022 pour une durée moyenne
 
 | Décomposition du coût-moyen par contrat | Coût en 2022 en euros |
 | --- | --- |
@@ -3123,9 +3049,9 @@ Tableau 1 : Coût moyen par contrat d’apprentissage en 2022 pour une durée mo
 | Exonérations sociales et fiscales | 4 130 |
 | Autres (frais de gestion des OPCO et ASP, frais annexes, aide au permis de conduire, investissement des CFA incorporable au NPEC9) | 2 660 |
 | Total | 23 830 |
-<!-- /tableau -->
 
-Source : Direction du budget.
+- **Source** : Direction du budget.
+<!-- /tableau -->
 
 [^6]: 6 En 2022, la Cufpa s’est élevé à 9,8 Md€ dont 3,6 Md€ pour la part principale de la taxe d’apprentissage et 6,2 Md€ au titre de la contribution pour la formation professionnelle.
 
@@ -3137,7 +3063,6 @@ Source : Direction du budget.
 
 <!-- p. 98 -->
 <!-- entete-page: 6 Annexe II -->
-<!-- pied-page: - 6 - -->
 
 Le coût d’un contrat d’apprentissage est, par ailleurs, très supérieur à celui d’un contrat de professionnalisation (coût contrat moyen de 10 518 € et durée moyenne de 11,7 mois10), l’effet de substitution observé depuis 2019 pesant ainsi sur la dépense nationale pour l’alternance (cf. graphique 2).
 
@@ -3203,7 +3128,6 @@ Par ailleurs, l’arrêté du 21 juillet 2020 fixant les règles de mise en œuv
 
 <!-- p. 99 -->
 <!-- entete-page: Annexe II 7 -->
-<!-- pied-page: - 7 - -->
 
 À l’inverse, les NPEC en comprennent pas13 :
 
@@ -3237,7 +3161,6 @@ Alors qu’en 2022, le coût moyen global observé par NPEC s’élevait à 7 26
 
 <!-- p. 100 -->
 <!-- entete-page: 8 Graphique 3 : Distribution des écarts entre NPEC et coûts moyens des contrats en 2022 Annexe II -->
-<!-- pied-page: - 8 - -->
 
 Source : Pôle sciences des données (PSD) de l’IGF d’après les données de France compétences.
 
@@ -3255,7 +3178,6 @@ Compte tenu de l’insuffisance de la part des contributions légales des entrep
 
 <!-- p. 101 -->
 <!-- entete-page: Annexe II 9 -->
-<!-- pied-page: - 9 - -->
 
 #### 2.3. Les deux baisses de NPEC opérées en 2022 et 2023 ne suffiront pas à équilibrer le modèle de financement de l’apprentissage
 
@@ -3282,7 +3204,6 @@ En complément, pour assurer la soutenabilité du financement de l’apprentissa
 
 <!-- p. 102 -->
 <!-- entete-page: 10 Annexe II -->
-<!-- pied-page: - 10 - -->
 
 ### 3. La libéralisation de l’offre de formation et son développement dans l’enseignement supérieur ont contribué à l’alourdissement de son coût pour les financeurs
 
@@ -3301,7 +3222,7 @@ Ce coût est composé à plus de 50 % de charges pédagogiques, en hausse de 3,0
 - +10,1 % pour les charges exceptionnelles et provisions en lien avec les formations qui s’établissent à 109 M€.
 
 <!-- tableau id=p102-t500 pages=102 -->
-Tableau 2 : Évolution du coût de revient d’un apprenti
+- **Titre** : Tableau 2 : Évolution du coût de revient d’un apprenti
 
 | Coût de revient par apprenti | 2021 (en €) | 2022 (en €) | Part de l’ensemble en 2022 (en %) | Évolution 2021-2022 (en %) |
 | --- | --- | --- | --- | --- |
@@ -3314,15 +3235,14 @@ Tableau 2 : Évolution du coût de revient d’un apprenti
 | Charges exceptionnelles et provisions en lien avec les formations | 99 | 109 | 1,4 % | \+10,1 % |
 | Charges non-incorporables | 180 | 217 | 2,7 % | \+20,6 % |
 | Coût de revient total par apprenti | 7 602 | 7 954 | 100,0 % | \+4,6 % |
-<!-- /tableau -->
 
-Source : France compétences.
+- **Source** : France compétences.
+<!-- /tableau -->
 
 [^17]: 17 France compétences, Rapport sur l’usage des fonds 2022, janvier 2023.
 
 <!-- p. 103 -->
 <!-- entete-page: Annexe II 11 -->
-<!-- pied-page: - 11 - -->
 
 #### 3.2. Les NPEC étant croissants avec le niveau de certification, l’essor de l’apprentissage dans l’enseignement supérieur a alimenté la hausse des dépenses d’apprentissage
 
@@ -3388,7 +3308,6 @@ Le coût de revient d’un apprenti, par an, varie également en fonction du niv
 
 <!-- p. 104 -->
 <!-- entete-page: 12 Graphique 6 : Coût de revient d’un apprenti selon le niveau de certification en 2022 (en €) Annexe II -->
-<!-- pied-page: - 12 - -->
 
 10 000
 
@@ -3427,7 +3346,7 @@ Ainsi, qu’ils soient pondérés ou non par les effectifs, les NPEC moyens sont
 Tableau 3 : NPEC moyens et NPEC moyens pondérés par les effectifs, par niveau de
 
 <!-- tableau id=p104-t493 pages=104 -->
-diplôme (en €)
+- **Titre** : diplôme (en €)
 
 | Niveau de diplôme | NPEC du référentiel d’août 2023 › Moyen | NPEC du référentiel d’août 2023 › Moyen pondéré | NPEC en vigueur › Moyen | NPEC en vigueur › Moyen pondéré |
 | --- | --- | --- | --- | --- |
@@ -3437,9 +3356,9 @@ diplôme (en €)
 | Niveau 6 | 8 019 | 8 057 | 7 740 | 7 751 |
 | Niveau 7 | 8 828 | 8 761 | 8 532 | 8 428 |
 | Moyenne | 8 429 | 8 098 | 8 109 | 7 655 |
-<!-- /tableau -->
 
-Source : Mission d’après les référentiels 20232024 de France compétences.
+- **Source** : Mission d’après les référentiels 20232024 de France compétences.
+<!-- /tableau -->
 
 En revanche, il convient de rappeler que la marge dégagée par les CFA sur les niveaux supérieurs est moindre que pour les formations de niveau 3 à 5. La mission Igas-IGF de juillet 2023 a, en effet, mesuré les marges moyennes suivantes en 2021 :
 
@@ -3455,7 +3374,6 @@ En revanche, il convient de rappeler que la marge dégagée par les CFA sur les 
 
 <!-- p. 105 -->
 <!-- entete-page: Annexe II 13 -->
-<!-- pied-page: - 13 - -->
 
 #### 3.3. Avant que les baisses de NPEC ne produisent leurs impacts, la libéralisation de l’apprentissage s’est accompagnée d’une progression de la rentabilité des organismes de formation en 2021-2022 avec des marges toutefois inégales
 
@@ -3481,7 +3399,6 @@ La situation globalement excédentaire de l’année 2022, dernière année de c
 
 <!-- p. 106 -->
 <!-- entete-page: 14 Graphique 7 : Taux de marge moyen 2022 des CFA selon leurs caractéristiques Annexe II -->
-<!-- pied-page: - 14 - -->
 
 CFA de très grande taille
 
@@ -3553,7 +3470,6 @@ Source : France compétences.
 
 <!-- p. 107 -->
 <!-- entete-page: Annexe II 15 -->
-<!-- pied-page: - 15 - -->
 
 \4. Si de nouvelles économies induites par une diminution paramétrique de certains NPEC ne sont pas à exclure d’ici fin 2024, le rééquilibrage du financement de l’apprentissage passe par un plus grand partage de la responsabilité financière entre État et branches
 
@@ -3583,7 +3499,6 @@ Les dernières données de comptabilité analytique des CFA disponibles à la da
 
 <!-- p. 108 -->
 <!-- entete-page: 16 Annexe II -->
-<!-- pied-page: - 16 - -->
 
 Cette extrapolation simple est toutefois soumise à de multiples réserves liées à :
 
@@ -3600,7 +3515,7 @@ En ciblant les NPEC 2024 supérieurs de plus de 50 % à la valeur observée en 2
 Tableau 4 : Estimations de gains ciblés sur les NPEC supérieurs de plus de 50 % à une valeur de
 
 <!-- tableau id=p108-t356 pages=108 -->
-référence 2022
+- **Titre** : référence 2022
 
 | Valeur de référence | Part des NPEC supérieurs à 50 % de la valeur de référence | Part des contrats dont le NPEC est supérieur à 50 % de la valeur de référence | Gain d’un alignement sur la valeur de référence |
 | --- | --- | --- | --- |
@@ -3615,21 +3530,20 @@ Source : France compétences.
 Tableau 5 : Estimations de réévaluation ciblée sur les NPEC inférieurs de plus de 50 % à une
 
 <!-- tableau id=p108-t585 pages=108 -->
-valeur de référence 2022
+- **Titre** : valeur de référence 2022
 
 | Valeur de référence | Part des NPEC inférieurs à 50 % de la valeur de référence | Part des contrats dont le NPEC est inférieur à 50 % de la valeur de référence | Coût d’un alignement sur la valeur de référence |
 | --- | --- | --- | --- |
 | Valeur observée 2022 | 4 % | 2 % | 95 M€ |
 | › Valeur observée 2022 +10 % | 7 % | 7 % | 165 M€ |
-<!-- /tableau -->
 
-Source : France compétences.
+- **Source** : France compétences.
+<!-- /tableau -->
 
 [^21]: 21 En lien avec le constat de la précédente mission Igas-IGF de la nécessité d’encadrer, par exemple, les clés de répartition des charges indirectes entre activités.
 
 <!-- p. 109 -->
 <!-- entete-page: Annexe II 17 -->
-<!-- pied-page: - 17 - -->
 
 La mission a également évalué le niveau d’enjeu financier que revêtirait la poursuite de la baisse engagée en 2023 en suivant les mêmes principes méthodologiques (cf. encadré 4) :
 
@@ -3644,33 +3558,32 @@ Que ce soit en prenant, comme valeur de référence, la valeur observée 2021 au
 Il convient de noter que le NPEC moyen pondéré nouvellement fixé passerait sous la valeur de référence : il serait 6,2 % à 7,3 % inférieur à la valeur de référence, signalant un taux de marge théorique projeté négatif pour les CFA.
 
 <!-- tableau id=p109-t318 pages=109 -->
-Tableau 6 : Estimations relatives à la poursuite de la baisse de NPEC engagée en 2023
+- **Titre** : Tableau 6 : Estimations relatives à la poursuite de la baisse de NPEC engagée en 2023
 
 | Valeur de référence | Part de NPEC qui seraient en baisse | Part de contrats dont le NPEC serait en baisse | Baisse du NPEC moyen pondérée | Gain de la poursuite de la baisse | Ecart entre le nouveau NPEC moyen pondéré et la valeur de référence |
 | --- | --- | --- | --- | --- | --- |
 | Valeur observée 2021 augmentée de 10 % puis de 5 % | 30 % | 50 % | -1,7 % | Environ 150 M€ | -6,2 % |
 | › Valeur observée 2022 augmentée de 10 % | 34 % | 41 % | -1,7 % | Environ 150 M€ | -7,3 % |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Des résultats similaires sont obtenus en retenant une méthode ciblant, formation par formation, les NPEC supérieurs à la moyenne des NPEC fixés par les branches et en les alignant sur cette moyenne (cf. tableau 7).
 
 <!-- tableau id=p109-t544 pages=109 -->
-Tableau 7 : Estimations relatives à la poursuite de la baisse de NPEC engagée en 2023
+- **Titre** : Tableau 7 : Estimations relatives à la poursuite de la baisse de NPEC engagée en 2023
 
 | Hypothèse | Part de NPEC qui seraient en baisse | Part de contrats dont le NPEC serait en baisse | Baisse du NPEC moyen pondérée | Gain d’un alignement sur la moyenne | Ecart entre le nouveau NPEC moyen pondéré et la valeur de référence |
 | --- | --- | --- | --- | --- | --- |
 | Alignement des NPEC supérieurs à la moyenne des NPEC fixés par les branches par formation | 38 % | 36 % | -1,7 % | Environ 150 M€ | -6,1 % |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Sous réserve de la situation financière 2023 des CFA, le montant de toute nouvelle réduction des NPEC qui serait envisagée en 2024 ne semble pas pouvoir dépasser 150 M€, sans risque de création d’un déficit global de l’activité d’apprentissage pour les CFA.
 
 <!-- p. 110 -->
 <!-- entete-page: 18 Annexe II -->
-<!-- pied-page: - 18 - -->
 
 #### 4.2. Seule une réforme allant vers une plus grande responsabilisation financière des branches serait de nature à produire des économies significatives pour l’État et à rééquilibrer le système de financement de l’apprentissage
 
@@ -3702,7 +3615,6 @@ Comme l’a signalé la précédente mission Igas-IGF, le calibrage du socle pri
 
 <!-- p. 111 -->
 <!-- entete-page: Tableau 8 : Estimations relatives à la modulation de la prise en charge des NPEC sur l’enseignement supérieur Annexe II 19 -->
-<!-- pied-page: - 19 - -->
 
 <!-- tableau id=p111-t101 pages=111 -->
 | Scénario de modulation | Part de NPEC qui seraient en baisse | Part de contrats dont le NPEC serait en baisse | Gain de la modulation de la prise en charge › Niveau 6 | Gain de la modulation de la prise en charge › Niveau 7 | Gain de la modulation de la prise en charge › Total |
@@ -3710,9 +3622,9 @@ Comme l’a signalé la précédente mission Igas-IGF, le calibrage du socle pri
 | Financement socle à hauteur de 90 % du NPEC pour les diplômes de niveau 7 | 40 % | 18 % | - | 220 M€ | 220 M€ |
 | › Financement socle à hauteur de 90 % du NPEC pour les diplômes de niveau 6 et 7 | 71 % | 35 % | 180 M€ | 220 M€ | 400 M€ |
 | › Financement socle à hauteur de 80 % du NPEC pour les diplômes de niveau 7 et de 90 % pour les diplômes de niveau 6 | 71 % | 35 % | 180 M€ | 440 M€ | 620 M€ |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 #### 4.3. Une révision du modèle de financement des CFA peut être l’occasion d’intégrer les enjeux de qualité de la formation et de résultats en matière d’insertion
 
@@ -3732,7 +3644,6 @@ Ce module aboutit à deux principaux constats :
 
 <!-- p. 112 -->
 <!-- entete-page: 20 Annexe II -->
-<!-- pied-page: - 20 - -->
 
 Dans cette analyse, France compétences a catégorisé les CFA en trois groupes selon leurs résultats :
 
@@ -3756,21 +3667,20 @@ Ces premiers éléments exploratoires pourraient être creusés plus avant, par 
 
 <!-- p. 113 -->
 <!-- entete-page: Annexe II 21 -->
-<!-- pied-page: - 21 - -->
 
 ### 5. Synthèse des propositions
 
 Dans la continuité des conclusions de la précédente mission Igas-IGF, la mission formule trois propositions pour un potentiel d’économies estimé de 220 M€ à 770 M€ avec un impact marginal en 2024 en cas de réduction paramétrique des NPEC et une montée en charge des économies en 2025 (cf. tableau 9). Les deux dernières propositions portant sur une révision plus structurelle du mode de calibrage des NPEC, elles s’entendent sous réserve de la mission Igas lancée au premier trimestre 2024.
 
 <!-- tableau id=p113-t224 pages=113 -->
-Tableau 9 : Récapitulatif des propositions de la mission concernant les NPEC
+- **Titre** : Tableau 9 : Récapitulatif des propositions de la mission concernant les NPEC
 
 | Proposition › Envisager une nouvelle réduction paramétrique de NPEC › Réviser le mode de financement des contrats en cadrant le niveau de financement État et en renforçant la participation des branches | Vecteur › Règlementaire (décret ad hoc de fixation des NPEC) › Législatif23 | Échéance › 2024-2025 › 2025 | Rendement › 0 M€ à 150 M€ › 220 M€ à 620 M€ | Type de mesure › Économies › Oui (O) › O | Type de mesure › Recettes › Non (N) › N |
 | --- | --- | --- | --- | --- | --- |
 | Prendre en compte la qualité des formations et les résultats atteints dans le financement des contrats | Législatif ou règlementaire selon le mode et la maille de modulation24 | 2025-2026 | - | - | - |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 [^23]: 23 Considérant que les articles L. 6331-35 et suivants du code du travail et que l’article 1609 sexvicies du code général des impôts ne permettent de contribution conventionnelle pour l’apprentissage que dans les secteurs du bâtiment et des travaux publics et de l’automobile.
 
@@ -3818,7 +3728,6 @@ Source : Mission.
 
 <!-- p. 119 -->
 <!-- entete-page: Annexe III 1 -->
-<!-- pied-page: - 1 - -->
 
 ### 1. Les revenus des apprentis font l’objet d’une exonération d’impôt sur le revenu aux effets anti-redistributifs
 
@@ -3829,7 +3738,7 @@ Source : Mission.
 Les rémunérations des apprentis représentaient en 2022 un montant estimé à 8 Md€ par la direction de la législation fiscale (DLF). Toutefois, cette estimation se basait sur l’hypothèse que les apprentis étaient rémunérés strictement sur la base de l’article L. 6222-27 du code du travail. Celui-ci dispose que l’apprenti ne peut percevoir un salaire inférieur à un montant exprimé en pourcentage du salaire minimum interprofessionnel de croissance (SMIC) et variant selon l’âge de l’apprenti et l’année d’exécution du contrat d’apprentissage (cf. tableau 1).
 
 <!-- tableau id=p119-t352 pages=119 -->
-Tableau 1 : Montants réglementaires encadrant la rémunération des apprentis
+- **Titre** : Tableau 1 : Montants réglementaires encadrant la rémunération des apprentis
 
 | Année de contrat d’apprentissage | Age de l’apprenti | Pourcentage du SMIC | Montant en euros |
 | --- | --- | --- | --- |
@@ -3845,25 +3754,24 @@ Tableau 1 : Montants réglementaires encadrant la rémunération des apprentis
 | › | 18 à 20 ans | 67 % | 1 183,20 € |
 | ›› 3ème année | 21 à 25 ans | 78 % du SMIC ou du salaire minimum conventionnel correspondant à l’emploi occupé | 1 378,20 € |
 |  | 26 ans et plus | 100 % du SMIC ou salaire minimum conventionnel correspondant à l’emploi occupé | 1 766,92 € |
-<!-- /tableau -->
 
-Source : www.service-public.fr
+- **Source** : www.service-public.fr
+<!-- /tableau -->
 
 <!-- p. 120 -->
 <!-- entete-page: 2 Annexe III -->
-<!-- pied-page: - 2 - -->
 
 L’article L. 6222-27 du code du travail ouvre la possibilité de rémunérer les apprentis selon des « dispositions contractuelles et conventionnelles plus favorables ». Or, une extraction du système d’information DECA1 étendue au stock d’apprentis conduit la mission à estimer le montant total des rémunérations des apprentis autour 12,9 Md€ en 2023 (cf. tableau 2).
 
 <!-- tableau id=p120-t165 pages=120 -->
-Tableau 2 : Estimation de la masse salariale totale des apprentis en 2023
+- **Titre** : Tableau 2 : Estimation de la masse salariale totale des apprentis en 2023
 
 | Masse salariale moyenne annuelle par apprenti en euros | Stock d’apprentis | Masse salariale totale en euros |
 | --- | --- | --- |
 | 12 630 | 1 023 202 | 12 923 084 524 |
-<!-- /tableau -->
 
-Source : Mission avec données DECA et DARES.
+- **Source** : Mission avec données DECA et DARES.
+<!-- /tableau -->
 
 ##### 1.1.2. Les rémunérations des apprentis, qui s’élèvent en moyenne à 1 042 euros par mois, varient selon l’âge, la taille d’entreprise et le niveau de diplôme
 
@@ -3933,7 +3841,7 @@ De fait, un examen des rémunérations servies aux apprentis permet de constater
 <!-- entete-page: Annexe III 3 -->
 
 <!-- tableau id=p121-t109 pages=121 -->
-Tableau 3 : Rémunérations des apprentis par âge et taille d’entreprises en 2023, en euros
+- **Titre** : Tableau 3 : Rémunérations des apprentis par âge et taille d’entreprises en 2023, en euros
 
 | Age de l’apprenti | Moins de 11 salariés | De 11 à 50 salariés | De 51 à 250 salariés | De 251 à 1000 salariés | De 1001 à 2000 salariés | De 2001 à 5000 salariés | 5001 salariés et plus | Moyenne en euros | Moyenne en % du SMIC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3954,14 +3862,13 @@ Tableau 3 : Rémunérations des apprentis par âge et taille d’entreprises en 
 | 29 ans | 1 765 | 1 789 | 1 805 € | 1 844 | 1 867 | 1 885 | 1 882 | 1 808 | 106 % |
 | 30 ans | 1 768 | 1 804 | 1 793 € | 1 839 | 1 901 | 1 889 | 1 928 | 1 810 | 106 % |
 
-Source : Données DECA, extraction DGEFP.
+- **Source** : Données DECA, extraction DGEFP.
 <!-- /tableau -->
 
 - 3 -
 
 <!-- p. 122 -->
 <!-- entete-page: 4 Annexe III -->
-<!-- pied-page: - 4 - -->
 
 L’examen de la distribution du nombre d’apprentis par tranches du SMIC fait apparaître un pic autour de 0,6 SMIC (cf. graphique 2).
 
@@ -4069,12 +3976,11 @@ Source : DGEFP.
 
 <!-- p. 123 -->
 <!-- entete-page: Annexe III 5 -->
-<!-- pied-page: - 5 - -->
 
 Le niveau de diplôme est également un déterminant de la rémunération de l’apprenti, même si ce facteur ne peut pas être totalement dissocié de l’âge (cf. tableau 4).
 
 <!-- tableau id=p123-t138 pages=123 -->
-Tableau 4 : Rémunérations versées aux apprentis en 2023 par niveau de diplôme et taille d’entreprise
+- **Titre** : Tableau 4 : Rémunérations versées aux apprentis en 2023 par niveau de diplôme et taille d’entreprise
 
 | Niveaux de diplôme | Moins de 11 salariés | De 11 à 50 salariés | De 51 à 250 salariés | De 251 à 1000 salariés | De 1001 à 2000 salariés | De 2001 à 5000 salariés | 5001 salariés et plus | Moyenne en euros | Moyenne en % du SMIC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4084,7 +3990,7 @@ Tableau 4 : Rémunérations versées aux apprentis en 2023 par niveau de diplôm
 | Niveau 6 | 1 113 | 1 171 | 1 216 | 1 255 | 1 300 | 1 337 | 1 336 | 1 196 | 70 % |
 | Niveau 7 | 1 210 | 1 265 | 1 311 | 1 396 | 1 448 | 1 486 | 1 525 | 1 347 | 79 % |
 
-Source : DGEFP.
+- **Source** : DGEFP.
 <!-- /tableau -->
 
 ##### 1.1.3. Environ 100 000 apprentis, dont la rémunération dépasse 78 % du SMIC net, peuvent bénéficier de la prime d’activité pour soutenir leur insertion professionnelle
@@ -4109,7 +4015,6 @@ En 2016, les apprentis représentaient 1 % des bénéficiaires de la prime d’a
 
 <!-- p. 124 -->
 <!-- entete-page: 6 Annexe III -->
-<!-- pied-page: - 6 - -->
 
 #### 1.2. L’exonération d’impôt sur le revenu pourrait être interrogée en veillant aux effets sur certaines prestations sociales
 
@@ -4131,7 +4036,6 @@ L’ensemble des hypothèses est présenté en tableau 5.
 
 <!-- p. 125 -->
 <!-- entete-page: Tableau 5 : Évaluation de la dépense fiscale liée à l’exonération d’impôt sur le revenu des apprentis par la direction de la législation fiscale (DLF) Annexe III 7 -->
-<!-- pied-page: - 7 - -->
 
 <!-- tableau id=p125-t101 pages=125 -->
 | Age de l’apprenti | Hypothèse retenue | Rémunération en % du SMIC | Rémunération en % du SMIC | Taux moyen d’imposition appliqué par la DLF | Nombre concerné | Masse salariale en millions | Dépense fiscale évaluée en millions |
@@ -4150,9 +4054,9 @@ L’ensemble des hypothèses est présenté en tableau 5.
 |  |  | 2ème année |  |  |  |  |  |
 |  |  | 3ème année |  |  |  |  |  |
 | Total | N.A. | N.A. |  | N.A. | 837 029 | 8 000 | 283,7 |
-<!-- /tableau -->
 
-Source : DLF.
+- **Source** : DLF.
+<!-- /tableau -->
 
 ##### 1.2.2. La mission estime que l’exonération d’impôt sur le revenu des apprentis pourrait représenter 459 M€, soit 2,8 % de la dépense totale d’alternance7
 
@@ -4162,7 +4066,6 @@ La direction du budget a estimé que l’exonération d’impôt sur le revenu r
 
 <!-- p. 126 -->
 <!-- entete-page: 8 Tableau 6 : Coût-moyen par contrat d’apprentissage en 2022 Annexe III -->
-<!-- pied-page: - 8 - -->
 
 <!-- tableau id=p126-t089 pages=126 -->
 | Décomposition coûts | Montant en € | Poids en % |
@@ -4174,9 +4077,9 @@ La direction du budget a estimé que l’exonération d’impôt sur le revenu r
 | Dont impôt sur le revenu | 453 | 2 % |
 | Dont exonérations de cotisations sociales salariales | 3 681 | 15 % |
 | Total | 23 800 | 100 % |
-<!-- /tableau -->
 
-Source : Direction du budget.
+- **Source** : Direction du budget.
+<!-- /tableau -->
 
 L’estimation de la DLF d’une dépense fiscale induite par l’exonération d’impôt sur le revenu des apprentis à 283,7 M€ pour 8 Md€ de rémunérations, équivaut à une dépense fiscale représentant 3,55 % de l’assiette.
 
@@ -4185,7 +4088,7 @@ En réévaluant à la hausse l’estimation du montant total des revenu d’appr
 La suppression de cette dépense fiscale est susceptible de générer une économie d’un montant maximal de 459 M€.
 
 <!-- tableau id=p126-t396 pages=126 -->
-Tableau 7 : Estimation de dépense fiscale par la mission
+- **Titre** : Tableau 7 : Estimation de dépense fiscale par la mission
 
 | Estimations de masse salariale totale en millions d’euros | Estimation de taux de rattachement au foyer fiscal parental | Taux moyens d’impositions (TMI) utilisés | Taux moyens d’impositions (TMI) utilisés | Estimation de la dépense fiscale en millions d’euros |
 | --- | --- | --- | --- | --- |
@@ -4198,15 +4101,14 @@ Tableau 7 : Estimation de dépense fiscale par la mission
 | 12 900 |  |  |  | 458,8 |
 | › |  | Contribuables ayant des enfants majeurs rattachés et non-scolarisés en lycée |  |  |
 |  |  | Apprentis entre 26 et 29 ans |  |  |
-<!-- /tableau -->
 
-Source : Mission avec données DECA et DLF.
+- **Source** : Mission avec données DECA et DLF.
+<!-- /tableau -->
 
 [^8]: 8 En 2022, le produit total de l’impôt sur les revenus 2021 s’est élevé à 78,7 Md€.
 
 <!-- p. 127 -->
 <!-- entete-page: Annexe III 9 -->
-<!-- pied-page: - 9 - -->
 
 ##### 1.2.3. L’exonération d’impôt sur le revenu des apprentis bénéficie surtout aux foyers fiscaux redevables de l’impôt sur le revenu, auxquels un apprenti est rattaché
 
@@ -4217,7 +4119,7 @@ Or, en raison de la progressivité du barème d’impôt sur le revenu par tranc
 ##### En ce sens, cette exonération comporte un net effet anti-redistributif : l’apprenti détaché du foyer fiscal parental ou celui rattaché à un foyer fiscal des cinq premiers déciles de revenus n’en tire aucun avantage.
 
 <!-- tableau id=p127-t280 pages=127 -->
-Tableau 8 : Montants moyens d’impôt sur le revenu par décile de revenus 2021
+- **Titre** : Tableau 8 : Montants moyens d’impôt sur le revenu par décile de revenus 2021
 
 | Décile de revenu fiscal de référence | Montant moyen de l’impôt en euros |
 | --- | --- |
@@ -4231,14 +4133,14 @@ Tableau 8 : Montants moyens d’impôt sur le revenu par décile de revenus 2021
 | 8 | 1 400 |
 | 9 | 3 000 |
 | 10 | 15 100 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 De plus, la distribution des foyers par quotient familial (cf. tableau 9) fait apparaître que 82 % des foyers fiscaux se situent dans les quotients familiaux inférieurs à 27 794 € par part, dont l’ensemble représente moins de 10 Md€ d’impôt sur le revenu. Les foyers dont le quotient est supérieur à 27 764 € par part ne représentent que 18 % des foyers, mais 87,3 % du produit de l’impôt sur le revenu.
 
 <!-- tableau id=p127-t535 pages=127 -->
-Tableau 9 : Répartition de l’impôt sur le revenu selon le quotient familial
+- **Titre** : Tableau 9 : Répartition de l’impôt sur le revenu selon le quotient familial
 
 | Quotient familial par part | Taux marginal d’imposition | Nombre de foyers en millions | Répartition en pourcentage | Montant total de l’impôt en millions d’euros | Répartition en pourcentage |
 | --- | --- | --- | --- | --- | --- |
@@ -4248,18 +4150,17 @@ Tableau 9 : Répartition de l’impôt sur le revenu selon le quotient familial
 | De 74 517 € à 157 806 € | 41 % | 0,5 | 1,1 % | 16 681 | 20,7 % |
 | Supérieur à 157 806 € | 45 % | 0,07 | 0,2 % | 12 152 | 15,1 % |
 | Total | N.A. | 40,1 | 100 % | 80 482 | 100 % |
-<!-- /tableau -->
 
-Source : DGFIP.
+- **Source** : DGFIP.
+<!-- /tableau -->
 
 <!-- p. 128 -->
 <!-- entete-page: 10 Annexe III -->
-<!-- pied-page: - 10 - -->
 
 Eu égard au barème de d’impôt sur le revenu (cf. tableau 10), la suppression de l’exonération d’impôt sur le revenu des apprentis ne pénaliserait pas les rémunérations d’apprentis inférieures à 941,2 € nets mensuels, en cas de détachement du foyer fiscal parental.
 
 <!-- tableau id=p128-t140 pages=128 -->
-Tableau 10 : Barème progressif d’imposition (revenus 2023)
+- **Titre** : Tableau 10 : Barème progressif d’imposition (revenus 2023)
 
 | Tranches de revenus en euros | Taux d’imposition en pourcentage |
 | --- | --- |
@@ -4268,9 +4169,9 @@ Tableau 10 : Barème progressif d’imposition (revenus 2023)
 | › De 28 798 à 82 341 | 30 % |
 | › De 82 342 à 177 106 | 41 % |
 | › Plus de 177 109 | 45 % |
-<!-- /tableau -->
 
-Source : www.service-public.fr
+- **Source** : www.service-public.fr
+<!-- /tableau -->
 
 La suppression de l’exonération d’impôt sur le revenu des apprentis n’induirait pas de produit nouveau significatif issu de l’impôt sur le revenu des apprentis en raison de l’application de la décote prévue par l’article 197 du code général des impôts.9 Dès lors, la suppression de l’exonération serait en moyenne sans effet sur le revenu disponible des apprentis.
 
@@ -4292,7 +4193,6 @@ Afin de concilier une suppression de la dépense fiscale que constitue l’exon�
 
 <!-- p. 129 -->
 <!-- entete-page: Annexe III 11 -->
-<!-- pied-page: - 11 - -->
 
 ##### 1.2.5. Si les conditions d’octroi de la prime d’activité aux apprentis peuvent être réinterrogées, ces réflexions doivent s’inscrire dans un cadre plus large que celui de l’apprentissage
 
@@ -4301,7 +4201,7 @@ Le montant de la prime d’activité est égal à la différence entre, d’une 
 Une bonification individuelle est attribuée à chaque membre du foyer ayant des revenus d’activité et s’élève à un maximum de 29,101 % du montant forfaitaire de base soit 173,22 € par mois. Elle croit linéairement entre deux seuils : d’un montant nul pour des revenus mensuels nets inférieurs ou égaux à 59 fois le SMIC horaire brut (664,93 € sur la base du SMIC en vigueur au 1er avril 2023) jusqu’à son montant maximal pour des revenus supérieurs à 120 fois le SMIC horaire brut (1 352,40 €)12.
 
 <!-- tableau id=p129-t287 pages=129 -->
-Tableau 11 : Barème des montants mensuels forfaitaires de la prime d’activité au 1er avril 2023
+- **Titre** : Tableau 11 : Barème des montants mensuels forfaitaires de la prime d’activité au 1er avril 2023
 
 | Nombre d’enfants | Allocataire seul | majoration13 Allocataire seul avec | Allocataire en couple |
 | --- | --- | --- | --- |
@@ -4309,9 +4209,9 @@ Tableau 11 : Barème des montants mensuels forfaitaires de la prime d’activit�
 | Un enfant | 892,88 | 1 019,16 | 1 071,45 |
 | Deux enfants | 1 071,45 | 1 273,95 | 1 250,03 |
 | Par enfant supplémentaire | 238,10 | 254,79 | 238,10 |
-<!-- /tableau -->
 
-Sources : Article D. 843-1 du code de la sécurité sociale et décret n° 2023-343 du 4 mai 2023 portant revalorisation du montant forfaitaire de la prime d'activité.
+- **Source** : Article D. 843-1 du code de la sécurité sociale et décret n° 2023-343 du 4 mai 2023 portant revalorisation du montant forfaitaire de la prime d'activité.
+<!-- /tableau -->
 
 Un forfait logement14 est, par ailleurs, ajouté aux ressources du foyer prises en compte pour le calcul de la prime d’activité, si le foyer est logé gratuitement, s’il est propriétaire sans remboursement d’emprunt ou s’il reçoit une aide au logement.
 
@@ -4333,7 +4233,6 @@ Deux situations d’apprentissage soulèvent des enjeux similaires pour des publ
 
 <!-- p. 130 -->
 <!-- entete-page: 12 Annexe III -->
-<!-- pied-page: - 12 - -->
 
 ### 2. Les rémunérations des apprentis sont exonérées de cotisations sociales salariales jusqu’à 79 % du SMIC et de CSG-CRDS, tandis que les cotisations sociales patronales bénéficient des allègements généraux
 
@@ -4344,7 +4243,7 @@ Deux situations d’apprentissage soulèvent des enjeux similaires pour des publ
 Le projet de loi de financement de la sécurité sociale pour 2024 prévoyait un poids des exonérations sociales liées à l’apprentissage d’environ 1 Md€ (cf. Tableau 12) en 2023, soit 16 % du montant total d’exonérations compensées à la sécurité sociale.
 
 <!-- tableau id=p130-t328 pages=130 -->
-Tableau 12 : Poids de l’apprentissage dans les exonérations ciblées de cotisations sociales
+- **Titre** : Tableau 12 : Poids de l’apprentissage dans les exonérations ciblées de cotisations sociales
 
 | Montant en millions d’euros | 2022 | 2023 (prévision) | 2024 (prévision) |
 | --- | --- | --- | --- |
@@ -4353,14 +4252,14 @@ Tableau 12 : Poids de l’apprentissage dans les exonérations ciblées de cotis
 | Exonérations apprentissage | 845 | 1 004 | 1 129 |
 | Dont exonérations salariales du secteur privé | 682 | 803 | 912 |
 | Dont exonérations salariales et patronales du secteur public | 125 | 159 | 173 |
-<!-- /tableau -->
 
-Source : PLFSS 2024.
+- **Source** : PLFSS 2024.
+<!-- /tableau -->
 
 Le montant total des exonérations de cotisations sociales salariales liées à l’apprentissage s’élèverait in fine à 1,5 Md€ selon la prévision 2023 du groupe de suivi des exonérations16 (cf. tableau 13). Au sein de ce montant total, les cotisations de sécurité sociale et de retraite sont concernées au premier plan : 988 M€ pour le périmètre ROBSS et 501 M€ pour l’association générale des institutions de retraite des cadres et l’association pour les régimes de retraite complémentaire des salariés (Agirc-Arrco).
 
 <!-- tableau id=p130-t605 pages=130 -->
-Tableau 13 : Exonérations de cotisations sociales en 2023
+- **Titre** : Tableau 13 : Exonérations de cotisations sociales en 2023
 
 | Organisme compensé par la mission travail-emploi | Prévision d’exécution 2023 en matière d’exonérations de cotisations sociales salariales liées à l’apprentissage, en millions d’euros |
 | --- | --- |
@@ -4369,15 +4268,14 @@ Tableau 13 : Exonérations de cotisations sociales en 2023
 | Agric-Arrco | 500,7 |
 | Ircantec | 9,4 |
 | Total | 1 507,2 |
-<!-- /tableau -->
 
-Source : Direction du budget, groupe de suivi des exonérations de cotisations sociales.
+- **Source** : Direction du budget, groupe de suivi des exonérations de cotisations sociales.
+<!-- /tableau -->
 
 [^16]: 16 Le groupe de suivi des exonérations de cotisations sociales, qui se réunit trimestriellement, réunit des représentants de l’ACOSS, de la DGEFP, de la DARES, de la DB, de CCMSA, de l’Agirc-Arrco et de la DSS.
 
 <!-- p. 131 -->
 <!-- entete-page: Annexe III 13 -->
-<!-- pied-page: - 13 - -->
 
 2.1.2. Le périmètre des exonérations de cotisations sociales attribuables à l’apprentissage a été modifié en 2019 par la suppression de l’exonération de cotisations patronales, au profit d’une intégration au régime des allègements généraux
 
@@ -4406,16 +4304,16 @@ Le montant de cotisations sociales exonérées, suivi par l’agence centrale de
 L’évolution du montant total d’exonérations liées à l’apprentissage pour le régime général a connu une chute de 64 % entre 2018 (822 M€) et 2019 (301 M€) en lien avec la suppression de l’exonération spécifique de cotisations sociales patronales sur l’apprentissage (cf. tableau 14). Il connait ensuite une augmentation de 167 % entre 2019 et 2023 en lien avec la forte augmentation de l’assiette (+178 %).
 
 <!-- tableau id=p131-t574 pages=131 -->
-Tableau 14 : Évolution des cotisations exonérées du régime général de 2018 à 2023
+- **Titre** : Tableau 14 : Évolution des cotisations exonérées du régime général de 2018 à 2023
 
 | Montants en millions d’euros | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Assiette | 2 386 | 3 963 | 4 499 | 7 129 | 9 356 | 11 028 |
 | Cotisations exonérées | 822 | 301 | 328 | 520 | 682 | 804 |
 | Taux d’exonération en pourcentage | 0,3 % | 0,1 % | 0,1 % | 0,1 % | 0,2 % | 0,2 % |
-<!-- /tableau -->
 
-Source : ACOSS.
+- **Source** : ACOSS.
+<!-- /tableau -->
 
 [^17]: 17 Lois n° 77-704 du 5 juillet 1977 et n° 78-698 du 6 juillet 1978.
 
@@ -4429,7 +4327,6 @@ Source : ACOSS.
 
 <!-- p. 132 -->
 <!-- entete-page: 14 Annexe III -->
-<!-- pied-page: - 14 - -->
 
 Cette modification de périmètre d’exonération est aussi visible dans la modification du rapport entre l’assiette considérée et le montant de cotisations exonérées comme exposée par le graphique 4.
 
@@ -4481,28 +4378,27 @@ Comme exposé supra, l’intégration des rémunérations des apprentis au régi
 
 <!-- p. 133 -->
 <!-- entete-page: Annexe III 15 -->
-<!-- pied-page: - 15 - -->
 
 En 2022, les allègements généraux de cotisations sociales représentaient 73,2 Md€22, en hausse de 13,1 % par rapport à 202123 sous l’effet de la dynamique des bas salaires induite par les revalorisations successives du SMIC24. Ainsi, le nombre de salaires situés sous le seuil de 1,6 SMIC a augmenté de 15 % tandis que le SMIC s’établit en 2023 à montant supérieur de 8 % à son niveau de fin 2020. Dans ce contexte, le taux d’exonération25 atteint 10,9 % (contre 10,5 % en 2021 et 5,1 % en 2012, cf. tableau 15), passant d’un montant de 25,5 Md€ en 2012 à 73,2 Md€ en 2022.
 
 À cette augmentation du taux d’exonération s’ajoute une augmentation de l’assiette salariale sur laquelle s’applique le taux d’exonération, tirée par la hausse des salaires, et donc une augmentation du montant des exonérations.
 
 <!-- tableau id=p133-t236 pages=133 -->
-Tableau 15 : Évolution des exonérations de cotisations sociales du secteur privé
+- **Titre** : Tableau 15 : Évolution des exonérations de cotisations sociales du secteur privé
 
 | Montant en millions d’euros | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Masse salariale totale du secteur privé | 577,8 | 595,5 | 561,2 | 612,0 | 665,0 |
 | Allègement du coût du travail | 53,4 | 61,3 | 59,6 | 65,1 | 73,2 |
 | Taux d’exonération en pourcentage | 9,1 % | 10,2 % | 10,5 % | 10,5 % | 10,9 % |
-<!-- /tableau -->
 
-Source : URSSAF.
+- **Source** : URSSAF.
+<!-- /tableau -->
 
 Comme pour l’ensemble des exonérations (cf. supra), les montants d’allègements généraux portent à 83 % sur les cotisations de sécurité sociale et de maladie (cf. tableau 16).
 
 <!-- tableau id=p133-t449 pages=133 -->
-Tableau 16 : Allègements généraux par dispositif
+- **Titre** : Tableau 16 : Allègements généraux par dispositif
 
 | Allègements généraux par dispositif, en millions d’euros | 2022 | 2023 (prévisionnel) | 2024 (prévisionnel) |
 | --- | --- | --- | --- |
@@ -4513,9 +4409,9 @@ Tableau 16 : Allègements généraux par dispositif
 | Baisse du taux de cotisation maladie des travailleurs indépendants | 899 | 1 346 | 1 182 |
 | Baisse du taux de cotisation maladie pour les régimes spéciaux | 286 | 294 | 296 |
 | Total | 58 477 | 64 254 | 66 860 |
-<!-- /tableau -->
 
-Source : PLFSS 2024.
+- **Source** : PLFSS 2024.
+<!-- /tableau -->
 
 [^22]: 22 Pour les employeurs du régime général.
 
@@ -4527,7 +4423,6 @@ Source : PLFSS 2024.
 
 <!-- p. 134 -->
 <!-- entete-page: 16 Annexe III -->
-<!-- pied-page: - 16 - -->
 
 Ce niveau d’exonération se traduit par exemple par une augmentation de 31,1 M€ du montant des exonérations de cotisations de sécurité sociale dues aux URSAFF par les employeurs (cf. graphique 5).
 
@@ -4570,7 +4465,7 @@ Source : Direction de la sécurité sociale.
 Le taux d’exonération varie également avec la taille d’entreprise, s’établissant à 16,2 % dans les entreprises de moins de 10 salariés et à 7,7 % dans les entreprises de 500 à 1 999 salariés (cf. tableau 17). Le taux d’exonération est décroissant avec la taille d’entreprise.
 
 <!-- tableau id=p134-t436 pages=134 -->
-Tableau 17 : Cotisations exonérées par taille d’entreprise en 2022 secteur privé
+- **Titre** : Tableau 17 : Cotisations exonérées par taille d’entreprise en 2022 secteur privé
 
 | Taille d’entreprise | Montant en millions d’euros | Part en pourcentage | Taux d’exonération |
 | --- | --- | --- | --- |
@@ -4583,13 +4478,12 @@ Tableau 17 : Cotisations exonérées par taille d’entreprise en 2022 secteur p
 | 500 à 1 999 salariés | 7,5 | 10,4 % | 7,7 % |
 | 2000 salariés et plus | 11,4 | 15,7 % | 8,0 % |
 | Total | 72,7 | 100 % | N.A. |
-<!-- /tableau -->
 
-Source : URSSAF.
+- **Source** : URSSAF.
+<!-- /tableau -->
 
 <!-- p. 135 -->
 <!-- entete-page: Annexe III 17 -->
-<!-- pied-page: - 17 - -->
 
 #### 2.2. Les rémunérations des apprentis sont exonérées de charges sociales salariales jusqu’à 79 % du SMIC, et intégralement exonérées de contribution sociale généralisée (CSG)-contribution à la réduction de la dette sociale (CRDS)
 
@@ -4598,15 +4492,15 @@ Source : URSSAF.
 La loi n°79-13 du 3 janvier 1979 relative à l’apprentissage avait instauré la prise en charge par l’État des cotisations sociales salariales des apprentis. Toutefois, depuis 2019, la rémunération des apprentis est soumise à cotisation au-delà de 79 % du SMIC26 (soit 1 396 €), au taux de 11,31 % (cf. tableau 18).
 
 <!-- tableau id=p135-t284 pages=135 -->
-Tableau 18 : Taux de cotisations sociales salariales en 2022
+- **Titre** : Tableau 18 : Taux de cotisations sociales salariales en 2022
 
 | Cotisations sociales salariales › CSG-CRDS | Taux en pourcentage › 9,7 %27 |
 | --- | --- |
 | Autres cotisations sociales salariales | 11,3 % |
 | Total | 21 % |
-<!-- /tableau -->
 
-Source : PLFSS 2022.
+- **Source** : PLFSS 2022.
+<!-- /tableau -->
 
 Le salaire d’un apprenti est également exonéré complètement de contribution sociale généralisée (CSG)28- contribution au remboursement de la dette sociale (CRDS)29.
 
@@ -4628,12 +4522,11 @@ Les exonérations de cotisations sociales des apprentis n’ont pas d’effet su
 
 <!-- p. 136 -->
 <!-- entete-page: 18 Annexe III -->
-<!-- pied-page: - 18 - -->
 
 Or, le coût agrégé des allègements généraux et des exonérations ciblées porte de façon très importante sur les branches maladie, vieillesse et famille de la sécurité sociale (cf. tableau 19).
 
 <!-- tableau id=p136-t139 pages=136 -->
-Tableau 19 : Coûts des allègements généraux et exonérations ciblées, par branche
+- **Titre** : Tableau 19 : Coûts des allègements généraux et exonérations ciblées, par branche
 
 | Montants en millions d’euros | 2022 | 2023 (prévisionnel) | 2024 (prévisionnel |
 | --- | --- | --- | --- |
@@ -4643,9 +4536,9 @@ Tableau 19 : Coûts des allègements généraux et exonérations ciblées, par b
 | Famille | 14 345 | 15 346 | 15 917 |
 | Autonomie | 392 | 430 | 451 |
 | Total | 67 171 | 73 210 | 76 210 |
-<!-- /tableau -->
 
-Source : PLFSS 2024.
+- **Source** : PLFSS 2024.
+<!-- /tableau -->
 
 ##### 2.2.2.2. Les sortants d’apprentissage occupent 1 % de la dépense d’indemnisation au chômage
 
@@ -4667,7 +4560,6 @@ Les sortants d’apprentissage percevaient une indemnité moyenne de 640 € par
 
 <!-- p. 137 -->
 <!-- entete-page: Annexe III 19 -->
-<!-- pied-page: - 19 - -->
 
 ##### 2.2.3. Un abaissement du plafond d’exonération à 50 % du SMIC générerait une économie estimée à 278 M€, tandis que la suppression de l’exonération de CRDS dégagerait 65 M€ de ressources
 
@@ -4676,7 +4568,7 @@ Les sortants d’apprentissage percevaient une indemnité moyenne de 640 € par
 Seuls 5 % de la masse salariale des apprentis excède le seuil de 0,79 SMIC, alors que près d’un quart de la masse totale excède le seuil de 0,50 SMIC (cf. tableau 20). Ainsi, un abaissement du plafond d’exonération à 0,50 SMIC ferait passer 19 % supplémentaire de la masse salariale hors exonération, soit 2,5 Md€.
 
 <!-- tableau id=p137-t266 pages=137 -->
-Tableau 20 : Ventilation de la masse salariale totale par rapport au seuil d’exonération
+- **Titre** : Tableau 20 : Ventilation de la masse salariale totale par rapport au seuil d’exonération
 
 | Ventilation de la masse salariale | Masse salariale totale en millions d’euros | Part en pourcentage |
 | --- | --- | --- |
@@ -4703,15 +4595,14 @@ Tableau 20 : Ventilation de la masse salariale totale par rapport au seuil d’e
 |  |  | 19 % |
 | sociales salariales et |  |  |
 | supérieure à 0,50 SMIC (b-a) |  |  |
-<!-- /tableau -->
 
-Source : Mission avec données DECA et DARES.
+- **Source** : Mission avec données DECA et DARES.
+<!-- /tableau -->
 
 L’économie totale générée par un abaissement du plafond d’exonération à 0,50 SMIC se traduirait par 277,5 M€ de cotisations sociales salariales supplémentaires (cf. tableau 21), tandis qu’un abaissement à 0,70 SMIC générerait 58 M€ d’économies, et un abaissement à 0,60 SMIC, une économie de 146 M€.
 
 <!-- p. 138 -->
 <!-- entete-page: 20 Tableau 21 : Simulation d’un abaissement du seuil d’exonération de cotisations sociales Annexe III -->
-<!-- pied-page: - 20 - -->
 
 <!-- tableau id=p138-t089 pages=138 -->
 | Scenarii | Masse salariale passant hors exonération avec un abaissement du seuil d’exonération (en M€) | Taux de cotisations sociales applicable | Economie générée (en M€) |
@@ -4719,9 +4610,9 @@ L’économie totale générée par un abaissement du plafond d’exonération �
 | Abaissement du seuil d’exonération à 0,50 SMIC | 2 455 |  | 277,5 |
 | Abaissement du seuil d’exonération à 0,60 SMIC | 1 292 | 11,31 % | 146,0 |
 | Abaissement du seuil d’exonération à 0,70 SMIC | 1 163 |  | 58,4 |
-<!-- /tableau -->
 
-Source : Mission avec données DECA et DARES.
+- **Source** : Mission avec données DECA et DARES.
+<!-- /tableau -->
 
 ##### 2.2.3.2. L’exonération de CSG-CRDS sur les rémunérations d’apprentis fait figure d’exception parmi les revenus du travail
 
@@ -4732,7 +4623,7 @@ L’exonération de CSG-CRDS des salaires d’apprentis fait figure d’exceptio
 Le montant total de CSG exonéré sur les rémunérations des apprentis est estimé par la mission à 1,2 Md€, tandis que l’exonération de CRDS représente 64,6 M€ (cf. tableau 22).
 
 <!-- tableau id=p138-t466 pages=138 -->
-Tableau 22 : Montants CSG-CRDS exonérés sur les rémunérations d’apprentis en 2023
+- **Titre** : Tableau 22 : Montants CSG-CRDS exonérés sur les rémunérations d’apprentis en 2023
 
 | Masse salariale totale (en M€) | Taux de CSG | Montant en M€ | Taux de CRDS | Montant en M€ |
 | --- | --- | --- | --- | --- |
@@ -4753,14 +4644,13 @@ Les exonérations de cotisations salariales ont pour conséquence d’augmenter 
 
 <!-- p. 139 -->
 <!-- entete-page: Annexe III 21 -->
-<!-- pied-page: - 21 - -->
 
 La direction du budget a réalisé des simulations des effets d’une modulation du niveau d’exonération de cotisations du salaire des apprentis sur le niveau de revenu perçu par l’apprenti (cf. tableau 23).
 
 Tableau 23 : Estimation de l’impact d’une modulation du taux d’exonération des rémunérations
 
 <!-- tableau id=p139-t151 pages=139 -->
-d’apprentis de cotisations sociales, sur le revenu perçu par les apprentis (en euros)
+- **Titre** : d’apprentis de cotisations sociales, sur le revenu perçu par les apprentis (en euros)
 
 | Année de contrat | Age | Montant en euros perçu par l’apprenti avec exonération à 79 % du SMIC | Montant en euros perçu par l’apprenti avec exonération à 50 % du SMIC | Perte induite pour l’apprenti en euros | Surcoût brut pour l’employeur en cas de compensation de la perte apprenti, en euros |
 | --- | --- | --- | --- | --- | --- |
@@ -4776,9 +4666,9 @@ d’apprentis de cotisations sociales, sur le revenu perçu par les apprentis (e
 |  | 6 ans et plus 16 à 17 ans 18 à 20 ans 21 à 25 ans 6 ans et plus | 1 170,62 | 1 137,03 | 33,59 | 37,39 |
 | › 3ème année | 16 à 17 ans 18 à 20 ans 21 à 25 ans 6 ans et plus get | 1 362,82 | 1 307,49 | 55,33 | 61,59 |
 |  | 26 ans et plus | 1 705,70 | 1648,40 | 57,31 | 63,79 |
-<!-- /tableau -->
 
-Source : Direction du budget.
+- **Source** : Direction du budget.
+<!-- /tableau -->
 
 Cette simulation met en évidence des pertes de revenus pour les apprentis variant de 0 € par mois et par individu (pour les 16 à 20 ans la première année, notamment) à 57,31 € (pour les plus de 26 ans quelle que soit l’année du contrat d’apprentissage). Le surcoût pour l’employeur d’une éventuelle compensation de cette perte de revenu de l’apprenti varie de 0 € à 63,79 € pour les apprentis âgés de 26 ans et plus.
 
@@ -4790,7 +4680,6 @@ L’exonération de CSG-CRDS est maintenue dans cette simulation qui met en évi
 
 <!-- p. 140 -->
 <!-- entete-page: 22 Tableau 24 : Simulation d’un abaissement du plafond d’exonération de cotisations sociales salariales sur le revenu d’un apprenti payé 56 % du SMIC Annexe III -->
-<!-- pied-page: - 22 - -->
 
 <!-- tableau id=p140-t101 pages=140 -->
 | Décomposition de la rémunération mensuelle de l’apprenti | Situation actuelle (plafond d’exonération de CS salariales à 79 % du SMIC) | Simulation d’un abaissement du plafond d’exonération à 50 % du SMIC | Simulation d’un abaissement du plafond d’exonération à 50 % du SMIC + réforme de la grille salariale applicable (57 % du SMIC) |
@@ -4805,9 +4694,9 @@ L’exonération de CSG-CRDS est maintenue dans cette simulation qui met en évi
 | ›› Allègements généraux de cotisations patronales | -312 € | -312 € | -318 € |
 | ›› Prime à l’embauche36 | -500 € | -500 € | -500 € |
 | › Coût mensuel employeur | 509 € | 509 € | 527 € |
-<!-- /tableau -->
 
-Source : Direction du budget.
+- **Source** : Direction du budget.
+<!-- /tableau -->
 
 Pour un apprenti rémunéré au salaire moyen constaté en 2023 (1 042 € par mois), la perte de revenu mensuelle provoquée par un abaissement du seuil d’exonérations de cotisations sociales à 0.50 SMIC s’élèverait à 19 € (cf. tableau 25).
 
@@ -4817,7 +4706,6 @@ Pour un apprenti rémunéré au salaire moyen constaté en 2023 (1 042 € par m
 
 <!-- p. 141 -->
 <!-- entete-page: Tableau 25 : Simulation d’un abaissement du plafond d’exonération de cotisations sociales salariales sur le revenu d’un apprenti payé 1 042 € Annexe III 23 -->
-<!-- pied-page: - 23 - -->
 
 <!-- tableau id=p141-t101 pages=141 -->
 | Décomposition de la rémunération mensuelle de l’apprenti | Situation actuelle (plafond d’exonération de CS salariales à 79 % du SMIC) | Simulation d’un abaissement du plafond d’exonération à 50 % du SMIC | Simulation d’un abaissement du plafond d’exonération à 50 % du SMIC + réforme de la grille salariale applicable (57 % du SMIC) |
@@ -4832,9 +4720,9 @@ Pour un apprenti rémunéré au salaire moyen constaté en 2023 (1 042 € par m
 | ›› Allègements généraux de cotisations patronales d’une entreprise de moins de 11 salariés | - 333 € | -333 € | -333 € |
 | ›› Prime à l’embauche37 | -500 € | -500 € | -500 € |
 | › Coût mensuel employeur | 574 € | 574 € | 574 € |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 [^37]: 37 Impact de l’aide aux employeurs d’apprentis (6 000 €) la première année, lissée sur un an soit 6 000 / 12.
 
@@ -5132,7 +5020,7 @@ Depuis le 1er janvier 2019 et l’entrée en vigueur de la loi n°2018-771 du 5 
 Tableau 1 : Évolution des taux de contributions à l’apprentissage depuis 1972 (en % de la
 
 <!-- tableau id=p152-t480 pages=152 -->
-masse salariale)
+- **Titre** : masse salariale)
 
 | Date d’effet | Taux de la taxe d’apprentissage › Métropole et Outre-mer | Taux de la taxe d’apprentissage › Alsace-Moselle | Taux de la contribution au développement de l’apprentissage (CDA) |
 | --- | --- | --- | --- |
@@ -5146,9 +5034,9 @@ masse salariale)
 | 2006 | 0,50 | 0,20 | 0,18 |
 | 2007 | 0,50 | 0,26 | 0,18 |
 | 2014 | 0,68 | 0,44 | - |
-<!-- /tableau -->
 
-Sources : Code général des impôts et code du travail sur la période 1972-2024.
+- **Source** : Code général des impôts et code du travail sur la période 1972-2024.
+<!-- /tableau -->
 
 Le taux de la CSA, due par les structures assujetties à la taxe d’apprentissage dont l’effectif annuel moyen est supérieur à 250 salariés et qui n’atteignent pas 5 % de leur effectif annuel moyen en contrats favorisant l’insertion professionnelle, varie de 0,05 % à 0,60 % selon la proportion d’alternants au sein des effectifs de l’entreprise, dans une logique incitative. Les taux applicables sont, par ailleurs, réduits de 52 % par rapport au taux national en Alsace-Moselle (cf. tableau 2 et tableau 3). L'entreprise peut être exonérée de la CSA si elle a au moins 3 % de contrats favorisant l’insertion dans son effectif et a augmenté d'au moins10 % le nombre de ces contrats par rapport à l'année précédente.
 
@@ -5160,7 +5048,7 @@ Le taux de la CSA, due par les structures assujetties à la taxe d’apprentissa
 Tableau 2 : Évolution des taux de contributions à l’apprentissage depuis 1972 (en % de la
 
 <!-- tableau id=p153-t101 pages=153 -->
-masse salariale)
+- **Titre** : masse salariale)
 
 | Date d’effet | Taux de la cotisation supplémentaire | Taux maximal de la contribution supplémentaire à l'apprentissage (CSA) hors Alsace-Moselle › Entreprises de 250 à moins de 2000 salariés | Taux maximal de la contribution supplémentaire à l'apprentissage (CSA) hors Alsace-Moselle › Entreprises de 2 000 salariés et plus |
 | --- | --- | --- | --- |
@@ -5173,12 +5061,12 @@ masse salariale)
 | 2012 | - | 0,25 | 0,40 |
 | 2013 | - | 0,30 | 0,50 |
 | 2014 | - | 0,40 | 0,60 |
+
+- **Source** : Code général des impôts et code du travail sur la période 1972-2024.
 <!-- /tableau -->
 
-Sources : Code général des impôts et code du travail sur la période 1972-2024.
-
 <!-- tableau id=p153-t317 pages=153 -->
-Tableau 3 : Taux de CSA appliqué aux entreprises au régime général en fonction du nombre d’alternants par rapport à leur effectif moyen annuel depuis 2014 (en % de la masse salariale)
+- **Titre** : Tableau 3 : Taux de CSA appliqué aux entreprises au régime général en fonction du nombre d’alternants par rapport à leur effectif moyen annuel depuis 2014 (en % de la masse salariale)
 
 | Pourcentage d’alternants | Taux de la CSA hors › Alsace-Moselle › Entreprises de 250 à moins de 2000 salariés | Taux de la CSA hors › Alsace-Moselle › Entreprises de 2 000 salariés et | Taux de la CSA en Alsace-Moselle › Entreprises de 250 à moins de 2000 salariés | Taux de la CSA en Alsace-Moselle › Entreprises de 2 000 salariés et plus |
 | --- | --- | --- | --- | --- |
@@ -5188,9 +5076,9 @@ Tableau 3 : Taux de CSA appliqué aux entreprises au régime général en foncti
 | Entre 2 % et moins de 3 % |  | 0,10 |  | 0,052 |
 | Entre 3 % et moins de 5 % |  | 0,05 |  | 0,026 |
 | Plus de 5 % |  | 0,00 |  | 0,000 |
-<!-- /tableau -->
 
-Source : Code du travail.
+- **Source** : Code du travail.
+<!-- /tableau -->
 
 ##### 1.2.2. Alors que les contributions légales des entreprises pour l’alternance couvraient 50 % des dépenses d’alternance en 2015, elles n’en couvrent plus que 29 % en 2022
 
@@ -5250,7 +5138,7 @@ Sources : Jaunes budgétaires des projets de loi de finances 2015-2024 ; retrait
 Au-delà du coefficient multiplicateur d’environ 2,6 induit par la croissance du nombre d’entrées en apprentissage sur les coûts complets de l’apprentissage (cf. tableau 4) depuis 2018, la hausse des dépenses a été portée par un effet prix.
 
 <!-- tableau id=p154-t447 pages=154 -->
-Tableau 4 : Évolution du nombre d’entrées en apprentissage depuis 2017
+- **Titre** : Tableau 4 : Évolution du nombre d’entrées en apprentissage depuis 2017
 
 | Année | Nombre d’entrées en apprentissage |
 | --- | --- |
@@ -5261,9 +5149,9 @@ Tableau 4 : Évolution du nombre d’entrées en apprentissage depuis 2017
 | 2021 | 736 000 |
 | 2022 (p) | 837 000 |
 | 2023 (p) | 860 000 |
-<!-- /tableau -->
 
-Source : DARES et Insee. (p) provisoire.
+- **Source** : DARES et Insee. (p) provisoire.
+<!-- /tableau -->
 
 Selon l’approche en coût complet8 de l’Observatoire français des conjonctures économiques (OFCE)9, le coût complet total du dispositif d’apprentissage a été multiplié par 3,4 entre 2018 et 2022, passant de 6,0 Md€ à 19,9 Md€, confirmant l’existence d’un effet prix depuis 2018. L’OFCE indique ainsi que le coût complet moyen unitaire par an d’un apprenti est passé de 14 403 € en 2018 à 22 736 € en 2022, soit une hausse de 58 %, sous l’effet notamment des allègements généraux de cotisations et de la mise en œuvre de l’aide unique du plan de relance.
 
@@ -5281,7 +5169,7 @@ Cet effet prix tend toutefois à se stabiliser d’après les dernières donnée
 La part consacrée aux aides aux entreprises a baissé de 8 % : cette baisse s’expliquerait par une moindre mobilisation en 2022 des aides à l’embauche par rapport aux nombres d’entrants en apprentissage. Le reste à charge de l’apprenti, bien qu’en augmentation, reste très limité, s’élevant en 2022 à 70 € mais s’ajoute à une réduction des aides aux bénéficiaires évaluée à 10 %. Enfin, les coûts pédagogiques ont augmenté de 2 % passant de 42 % à 44 % du total (cf. tableau 5).
 
 <!-- tableau id=p155-t223 pages=155 -->
-Tableau 5 : Décomposition du coût unitaire engagé par contrat d’apprentissage (en M€)
+- **Titre** : Tableau 5 : Décomposition du coût unitaire engagé par contrat d’apprentissage (en M€)
 
 | Coûts par nature | 2021 | 2022 | Évolution en pourcentage |
 | --- | --- | --- | --- |
@@ -5293,9 +5181,9 @@ Tableau 5 : Décomposition du coût unitaire engagé par contrat d’apprentissa
 | Mise en œuvre (frais de gestion) | 627 | 630 | \+1 % |
 | Autres coûts | 623 | 571 | -8 % |
 | Coût unitaire total | 23 218 | 22 435 | -3 % |
-<!-- /tableau -->
 
-Source : France compétences.
+- **Source** : France compétences.
+<!-- /tableau -->
 
 ##### 1.2.4. Le niveau des taux de contributions légales des entreprises pour la formation professionnelle est stable depuis 2015
 
@@ -5321,7 +5209,7 @@ Au cours de l’année 2005, la loi n° 2004-391 du 4 mai 2004 relative à la fo
 Plus récemment, la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014 a revu à 1,00 % le taux pour les entreprises de dix salariés et plus avant que la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 ne repositionne, pour la détermination du taux à appliquer (0,55 % ou 1,00 %) le seuil de dix à onze salariés (cf. tableau 6).
 
 <!-- tableau id=p156-t287 pages=156 -->
-Tableau 6 : Évolution des taux de contributions à la formation professionnelle depuis 1972
+- **Titre** : Tableau 6 : Évolution des taux de contributions à la formation professionnelle depuis 1972
 
 | Date d’effet | Taux de contribution à la formation professionnelle (en % de la masse salariale) › Moins de › 10 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › Moins de › 11 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › De 10 à 19 salariés | Taux de contribution à la formation professionnelle (en % de la masse salariale) › 20 salariés et plus | Taux de contribution à la formation professionnelle (en % de la masse salariale) › 11 salariés et plus | Taux de contribution spécifique sur les CDD (en % de la masse salariale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5336,9 +5224,9 @@ Tableau 6 : Évolution des taux de contributions à la formation professionnelle
 | 2005 | 0,55 | - | 1,05 | 1,60 | - | 1,00 |
 | 2015 | 0,55 | - | 1,00 | 1,00 | - | 1,00 |
 | 2016 | - | 0,55 | - | - | 1,00 | 1,00 |
-<!-- /tableau -->
 
-Sources : Code du travail sur la période 1972-2024.
+- **Source** : Code du travail sur la période 1972-2024.
+<!-- /tableau -->
 
 ##### 1.2.5. Les contributions légales des entreprises pour la formation professionnelle couvrent 41 % des dépenses associées en 2022, en hausse de 6 points depuis 2015
 
@@ -5493,7 +5381,7 @@ Sur la base de données Urssaf, la mission Igas-IGF a démontré que les catégo
 Tableau 7 : Récapitulatif des pertes de recettes de taxe d’apprentissage par dispositif
 
 <!-- tableau id=p161-t101 pages=161 -->
-dérogatoire en 2022 (en M€)
+- **Titre** : dérogatoire en 2022 (en M€)
 
 | Exemption / exonération | Montant de la perte de recette |
 | --- | --- |
@@ -5503,9 +5391,9 @@ dérogatoire en 2022 (en M€)
 | Exemption de rémunération des apprentis pour les employeurs comptant moins de 11 salariés | 24 |
 | Secteur agricole | 15 |
 | TOTAL | 373 |
-<!-- /tableau -->
 
-Source : Mission Igas-IGF de juillet 2023 sur le financement des CFA d’après les données Urssaf et MSA.
+- **Source** : Mission Igas-IGF de juillet 2023 sur le financement des CFA d’après les données Urssaf et MSA.
+<!-- /tableau -->
 
 En juillet 2023, la mission Igas-IGF a proposé de recentrer les dispositifs dérogatoires de la taxe d’apprentissage sur les exemptions applicables au salaire des apprentis pour les rendre systématiquement incitatives au recrutement d’apprentis et à supprimer la réduction du taux pour l’Alsace-Moselle. Cette proposition n’ayant pas été mise en œuvre à ce jour, il demeure un potentiel de ressources supplémentaires de 310 M€ (cf. tableau 8).
 
@@ -5514,7 +5402,7 @@ Tableau 8 : Récapitulatif du chiffrage des ressources supplémentaires induites
 proposition de rationalisation des dérogations de la taxe d’apprentissage
 
 <!-- tableau id=p161-t366 pages=161 -->
-en juillet 2023 (en M€)
+- **Titre** : en juillet 2023 (en M€)
 
 | Exemption / exonération | Montant de la perte de recette |
 | --- | --- |
@@ -5523,9 +5411,9 @@ en juillet 2023 (en M€)
 | Exemption pour les employeurs d’au moins un apprenti dont la masse salariale globale ne dépasse pas 6 SMIC mensuels | 10 |
 | Secteur agricole | 14 |
 | TOTAL | 310 |
-<!-- /tableau -->
 
-Source : Mission Igas-IGF de juillet 2023 sur le financement des CFA d’après les données Urssaf et MSA.
+- **Source** : Mission Igas-IGF de juillet 2023 sur le financement des CFA d’après les données Urssaf et MSA.
+<!-- /tableau -->
 
 #### 2.3. Son rendement ayant baissé de 31,3 % depuis 2017, une redynamisation de la CSA semble à privilégier à toute autre évolution sur les taux pour soutenir la dynamique d’apprentissage et pourrait apporter 46 M€ à 93 M€ de ressources supplémentaires
 
@@ -5582,42 +5470,42 @@ Les articles 11 et 12 de la loi n° 2019-486 du 22 mai 2019 relative à la crois
 Tableau 9 : Évolution des taux de CFP en cas de franchissement de seuil pour une entreprise
 
 <!-- tableau id=p163-t190 pages=163 -->
-dépassant le seuil de 11 salariés en année N
+- **Titre** : dépassant le seuil de 11 salariés en année N
 
 | Période | Année N | Année N+1 | Année N+2 | Année N+3 | Année N+4 | Année N+5 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Avant 2020 | 0,55 % | 0,55 % | 0,55 % | 0,70 % | 0,90 % | 1,00 % |
 | › Depuis 2020 | 0,55 % | 0,55 % | 0,55 % | 0,55 % | 0,55 % | 1,00 % |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 L’étude d’impact du projet de loi précise les objectifs poursuivis par cette harmonisation : il s’agit de « définir des règles stables et prévisibles favorisant le développement des entreprises » et « lever les freins à l’embauche et à la croissance que les seuils d’effectifs peuvent générer ». Cette étude ne recense les impacts budgétaires du dispositif d’atténuation du passage de seuils que sur les trois contributions sociales les plus significatives13 dont ne fait pas partie la CFP qui n’était pas ciblée dans le projet de loi initial.
 
 La mission a approché l’ordre de grandeur du gain sur la CFP que représenterait un retour aux conditions de franchissement de seuil ante 2020. Elle a ainsi projeté l’augmentation annuelle moyenne de 2,2 % du nombre de PME et du nombre de salariés sur la période 2015-2021 (cf. tableau 10) sur la quote-part de CFP recouvrée auprès des entreprises de 11 à 19 salariés en 2022 soit 334 M€14 en appliquant la différence de taux des années N+3 et N+4.
 
 <!-- tableau id=p163-t444 pages=163 -->
-Tableau 10 : Évolution du nombre de PME et du nombre de salariés en PME
+- **Titre** : Tableau 10 : Évolution du nombre de PME et du nombre de salariés en PME
 
 | Indicateur | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de PME | 139 454 | 134 600 | 147 767 | 148 078 | 152826 | 146 381 | 158 566 |
 | Nombre de salariés (en milliers d’ETP) | 3 775 | 3 670 | 3 883 | 3 849 | 3 931 | 3 900 | 4 286 |
-<!-- /tableau -->
 
-Source : Insee.
+- **Source** : Insee.
+<!-- /tableau -->
 
 Tableau 11 : Évaluation du gain lié à un retour aux conditions de franchissement de seuil
 
 <!-- tableau id=p163-t549 pages=163 -->
-ante 2020 sur la CFP
+- **Titre** : ante 2020 sur la CFP
 
 | Indicateur | Année N | Année N+1 | Année N+2 | Année N+3 | Année N+4 | Année N+5 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Gain (en M€) | 0 | 0 | 0 | 2 | 7 | 7 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Il apparaît qu’un retour aux modalités antérieures de franchissement de seuil pour la CFP ne produirait qu’un gain limité en année pleine de l’ordre de 7 M€ (cf. tableau 11) et ce, uniquement quatre années après la révision de ces modalités. Il en est de même pour une évolution des modalités des seuils sur la CSA, compte tenu du rendement plus faible de la CSA (185 M€).
 
@@ -5717,7 +5605,7 @@ Une autre manière de rendre la CSA plus incitative consisterait à augmenter le
 <!-- entete-page: 20 Annexe IV -->
 
 <!-- tableau id=p166-t072 pages=166 -->
-Tableau 12 : Scénarios d’évolution du paramétrage de la CSA (en %)
+- **Titre** : Tableau 12 : Scénarios d’évolution du paramétrage de la CSA (en %)
 
 | Pourcentage d’alternants | Taux actuel de la CSA › Entreprises de 250 à moins de 2000 salariés | Taux actuel de la CSA › Entreprises de 2 000 salariés et plus | Taux projeté pour le scénario bas › Entreprises de 250 à moins de 2000 salariés | Taux projeté pour le scénario bas › Entreprises de 2 000 salariés et plus | Taux projeté pour le scénario moyen › Entreprises de 250 à moins de 2000 salariés | Taux projeté pour le scénario moyen › Entreprises de 2 000 salariés et plus | Taux projeté pour le scénario haut › Entreprises de 250 à moins de 2000 salariés | Taux projeté pour le scénario haut › Entreprises de 2 000 salariés et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5727,7 +5615,7 @@ Tableau 12 : Scénarios d’évolution du paramétrage de la CSA (en %)
 | Entre 3 % et moins de 5 % | 0,05 |  | 0,06 |  | 0,07 |  | 0,08 |  |
 | Plus de 5 % | 0,00 |  | 0,00 |  | 0,00 |  | 0,00 |  |
 
-Source : Mission.
+- **Source** : Mission.
 <!-- /tableau -->
 
 - 20 -
@@ -5742,15 +5630,15 @@ En matière de contributions légales des entreprises, la mission formule deux p
 Tableau 13 : Récapitulatif des propositions de la mission concernant les contributions légales
 
 <!-- tableau id=p167-t204 pages=167 -->
-des entreprises
+- **Titre** : des entreprises
 
 | Proposition | Vecteur | Échéance | Rendement | Type de mesure › Économies | Type de mesure › Recettes |
 | --- | --- | --- | --- | --- | --- |
 | Rationaliser les exemptions et dérogations de la taxe d’apprentissage | Législatif (articles L. 6241-1 et L. 6241-1-1 du code du travail) | 2025 | 310 M€ | Non (N) | Oui (O) |
 | Redynamiser la CSA pour conforter la logique incitative à l’apprentissage | Législatif (article L. 6242-1 du code du travail) | 2025 | 46 M€ à 94 M€ | N | O |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 - 21 -
 
@@ -5808,7 +5696,6 @@ Source : Mission.
 
 <!-- p. 173 -->
 <!-- entete-page: Annexe V 1 -->
-<!-- pied-page: - 1 - -->
 
 Afin de pouvoir caractériser le système d’apprentissage français et ses dernières évolutions, la mission a sollicité les services économiques régionaux (SER) de la direction générale du Trésor (DG Trésor) implantés dans quatre pays européens : Allemagne, Pays-Bas, Danemark et Suisse.
 
@@ -5832,7 +5719,6 @@ Par ailleurs, les jeunes sans solution d’apprentissage, en particulier ceux qu
 
 <!-- p. 174 -->
 <!-- entete-page: 2 Graphique 1 : Système scolaire allemand Annexe V -->
-<!-- pied-page: - 2 - -->
 
 Source : https://eurorekruter.com/fr/systeme-educatif-allemand consulté le 15 mars 2024.
 
@@ -5842,7 +5728,6 @@ En Suisse, l’apprentissage est la voie majoritairement suivie à l’issue de 
 
 <!-- p. 175 -->
 <!-- entete-page: Annexe V 3 -->
-<!-- pied-page: - 3 - -->
 
 L’apprentissage mène :
 
@@ -5876,7 +5761,6 @@ La centaine de filières existantes en apprentissage concerne principalement des
 
 <!-- p. 176 -->
 <!-- entete-page: 4 Annexe V -->
-<!-- pied-page: - 4 - -->
 
 ##### 1.1.2. Le système de formation initiale néerlandais combine enseignement général et apprentissage
 
@@ -5916,7 +5800,6 @@ La formation professionnelle apparaît également de moins en moins attractive p
 
 <!-- p. 177 -->
 <!-- entete-page: Annexe V 5 -->
-<!-- pied-page: - 5 - -->
 
 ##### 1.2.2. Le nombre d’apprentis diminue en Suisse
 
@@ -5942,7 +5825,6 @@ Au Danemark, 49 721 élèves sont entrés en apprentissage en 2022. Le stock d�
 
 <!-- p. 178 -->
 <!-- entete-page: 6 Annexe V -->
-<!-- pied-page: - 6 - -->
 
 ### 2. Les partenaires sociaux sont associés à la politique d’apprentissage dans les quatre pays, l’Allemagne et les Pays-Bas déployant des actions spécifiques pour mieux adapter la formation aux besoins des entreprises
 
@@ -5972,7 +5854,6 @@ La Confédération est en charge du pilotage et des développements stratégique
 
 <!-- p. 179 -->
 <!-- entete-page: Annexe V 7 -->
-<!-- pied-page: - 7 - -->
 
 Les cantons gèrent, à leur échelle, les écoles professionnelles. Il existe ainsi 26 offices cantonaux de la formation professionnelle. Ces offices sont les organes d’exécution de la formation professionnelle sur le plan cantonal. Ils coordonnent leurs activités au sein de la Conférence suisse des offices cantonaux de formation professionnelle (CSFP). Outre la mise en œuvre, les cantons ont une fonction de surveillance des contrats d’apprentissage, des écoles professionnelles et des écoles supérieures. Ils gèrent également la formation des formateurs dans les entreprises formatrices.
 
@@ -5996,7 +5877,6 @@ Les associations professionnelles suisses sont les interlocuteurs de l’État f
 
 <!-- p. 180 -->
 <!-- entete-page: 8 Annexe V -->
-<!-- pied-page: - 8 - -->
 
 Aux Pays-Bas, les partenaires sociaux jouent un rôle au travers du conseil d’administration du SBB, dont ils sont membres. Des concertations sur des questions régionales et thématiques ont lieu - et ce au sein de ses neuf chambres sectorielles et diverses commissions thématiques10 - entre les centres de formation (via l’association des centres de formation MBO et des administrateurs d’établissements) et les entreprises (via les associations patronales VNO-NCW, équivalent français du MEDEF, et MKB Nederland, association néerlandaise des PME) pour parfaire l’adéquation des formations avec le marché d’emploi11.
 
@@ -6028,7 +5908,6 @@ Les entreprises développent également des stratégies pour attirer les apprent
 
 <!-- p. 181 -->
 <!-- entete-page: Annexe V 9 -->
-<!-- pied-page: - 9 - -->
 
 Le gouvernement néerlandais a réaffirmé comme priorité l’adéquation entre l’offre de formation et les besoins du marché de l’emploi dans une lettre du gouvernement adressée à la Chambre basse sur les pénuries d’emploi en 202212.
 
@@ -6058,7 +5937,6 @@ Au Danemark, les différents acteurs de la formation sont engagés dans le déve
 
 <!-- p. 182 -->
 <!-- entete-page: 10 Annexe V -->
-<!-- pied-page: - 10 - -->
 
 87 % des diplômés des filières en apprentissage ont trouvé un emploi dans l’année en 2022 (+16 % par rapport à 2012), malgré de grandes différences existantes entre les filières, par exemple entre les techniciens aéronautiques (100 %), les aides-soignants (92 %) et les esthéticiennes ou assistants dentaires (64 %).
 
@@ -6072,7 +5950,6 @@ En matière d’employabilité, la formation professionnelle initiale (AFP et CF
 
 <!-- p. 183 -->
 <!-- entete-page: Annexe V 11 -->
-<!-- pied-page: - 11 - -->
 
 ### 3. Le principe d’un financement partagé entre pouvoirs publics et entreprises est commun aux quatre pays mais se décline selon des modalités différentes
 
@@ -6100,7 +5977,6 @@ L’apprentissage est financé par l’État, l’employeur et les étudiants ma
 
 <!-- p. 184 -->
 <!-- entete-page: 12 Graphique 3 : Le système de financement de l’apprentissage aux Pays-Bas Annexe V -->
-<!-- pied-page: - 12 - -->
 
 Source : Commission des affaires sociales de la Chambre basse des Pays-Bas.
 
@@ -6114,7 +5990,6 @@ Pour l’apprentissage HBO duaal, le financement public de l’apprentissage est
 
 <!-- p. 185 -->
 <!-- entete-page: Annexe V 13 -->
-<!-- pied-page: - 13 - -->
 
 L’État assure le financement des établissements d’enseignement, à partir du budget disponible national (4,1 Md€ pour l’année 2024)18, qui est divisé en un budget pour les formations d'entrée (niveau 1) et un budget pour les niveaux 2 à 4. Le budget des formations de niveau 1 est réparti entre les établissements au prorata du nombre d'élèves inscrits. Le budget des niveaux 2 à 4 est réparti au prorata du nombre d'étudiants inscrits et du nombre de diplômes délivrés par chaque établissement. Une pondération différenciée est accordée entre les élèves selon la voie de formation (apprentissage Bbl/bol) et des formations suivies.
 
@@ -6142,7 +6017,6 @@ Au Danemark, les frais de scolarité sont pris en charge par l’État21. En 202
 
 <!-- p. 186 -->
 <!-- entete-page: 14 Annexe V -->
-<!-- pied-page: - 14 - -->
 
 L’employeur a la charge du salaire de l’apprenti pour le temps passé en entreprise et il est remboursé de ce salaire lorsque l’apprenti est à l’école, grâce à la contribution des employeurs à la formation (AUB). Le fonds de l’AUB est alimenté par toutes les entreprises publiques et privées qui cotisent chaque année (422 € de cotisation en 2024 par employé à temps plein, à partir de deux employés), ainsi que par quelques contributions de l’État. L’AUB s’est élevé à 684 millions de DKK (92 M€) de financements en 2022, dont 80 % étaient alloués aux remboursements de salaires et 20 % à d’autres dépenses, par exemple des subventions pour les entreprises, les écoles professionnelles et les élèves.
 
@@ -6166,7 +6040,6 @@ Depuis le 1er janvier 2014, l’État accorde des subventions à l’apprentissa
 
 <!-- p. 187 -->
 <!-- entete-page: Annexe V 15 -->
-<!-- pied-page: - 15 - -->
 
 La subvention à l’apprentissage est limitée à 2 700€ par poste d’apprentissage créé, en fonction du plafond de la subvention et du nombre d'apprentis. Si le montant des subventions demandées dans une catégorie dépasse le plafond des subventions disponibles, une répartition proportionnelle entre toutes les demandes par catégorie est faite. Les plafonds de subvention sont recalculés et fixés chaque année. Les conditions d’accès aux subventions varient selon les catégories.
 
@@ -6198,7 +6071,6 @@ Afin d’encourager les entreprises à embaucher des apprentis, l’État financ
 
 <!-- p. 188 -->
 <!-- entete-page: 16 Annexe V -->
-<!-- pied-page: - 16 - -->
 
 ##### 3.2.3. Il n’existe pas de dispositif de soutien à l’embauche en apprentissage en Allemagne (hors dispositifs de crise) et en Suisse.
 
@@ -6228,7 +6100,6 @@ En sus d’une convention d’apprentissage tripartite signée (employeur, appre
 
 <!-- p. 189 -->
 <!-- entete-page: Annexe V 17 -->
-<!-- pied-page: - 17 - -->
 
 Le revenu des apprentis Bbl et HBO duaal est imposable, mais les employeurs s’acquittent d’un taux réduit28 pour les cotisations chômage pour les apprentis Bbl. Sauf dispositions contraires dans le règlement sur la retraite de la caisse de retraite de l’employeur, les apprentis ont les mêmes droits de retraite que les autres employés.
 
@@ -6352,16 +6223,16 @@ Toutefois, si le nombre de dossiers validés est en baisse depuis 2021, le prix 
 <!-- entete-page: Annexe VI -->
 
 <!-- tableau id=p197-t089 pages=197 -->
-Tableau 1 : Évolution du nombre de dossier CPF et du coût pédagogique entre fin 2019 et 2023.
+- **Titre** : Tableau 1 : Évolution du nombre de dossier CPF et du coût pédagogique entre fin 2019 et 2023.
 
 |  | Nov 2019 - 2020 | 2021 | 2022 | 2023 | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de dossiers acceptés (en million) | 1,18 | 2,35 | 2,09 | 1,45 | 7,07 |
 | Coût pédagogique (en milliard€) | 1,44 | 3,17 | 3,00 | 2,26 | 9,87 |
 | Prix moyen (en €) | 1 215 | 1 350 | 1 438 | 1 559 | 1 396 |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignation.
+- **Source** : Caisse des dépôts et consignation.
+<!-- /tableau -->
 
 #### 1.3. Alors que les demandeurs d’emploi restent les principaux bénéficiaires du CPF, les moins diplômés sont surreprésentés parmi les utilisateurs
 
@@ -6502,7 +6373,7 @@ Les formations accessibles à distance concernent pour 42,4 % des formations en 
 Sur une année, 88 % des titulaires ont un seul dossier et 10 % deux dossiers. En 2023, le profil des stagiaires est assez proche entre « les mono » et « multi » dossiers. On observe, en 2023, un coût et une durée plus faibles pour les multi dossiers (durée divisée par deux).
 
 <!-- tableau id=p200-t439 pages=200 -->
-Tableau 2 : Nombre de multi-dossier CPF par titulaire en 2022 et 2023
+- **Titre** : Tableau 2 : Nombre de multi-dossier CPF par titulaire en 2022 et 2023
 
 | Nombre de dossier par titulaire par an | 2022 | 2022 | 2023 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -6510,9 +6381,9 @@ Tableau 2 : Nombre de multi-dossier CPF par titulaire en 2022 et 2023
 | 2 dossiers | 9,55 % | 299 588 | 10,05 % | 233 512 |
 | 3 dossiers | 1,48 % | 69 540 | 1,76 % | 61 182 |
 | \+3 dossiers | 0,47 % | 32 466 | 0,52 % | 26 721 |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignations.
+- **Source** : Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 Enfin, si l’on se positionne sur l’ensemble de la période (2019-2023), il y a environ 17 % des titulaires avec deux dossiers, le temps augmentant la probabilité d’un nouveau dossier. Toutefois, un quart des dossiers sont validés dans la continuité du premier dossier et que les 2/3 sont validés moins d’un an après le premier.
 
@@ -6648,7 +6519,7 @@ Une forte concentration des dossiers Permis B est constatée sur l'Ile-de-France
 L’analyse de la répartition régionale des dossiers de permis B financés par le CPF (cf. tableau 3) montre une surreprésentation de la région Île de France (48 % des dossiers) soit 2,5 dossiers pour 100 actifs habitant dans cette région contre en moyenne contre 1 pour 100 actifs en moyenne nationale.
 
 <!-- tableau id=p203-t171 pages=203 -->
-Tableau 3 : Dossiers de permis B validés par région
+- **Titre** : Tableau 3 : Dossiers de permis B validés par région
 
 | Région | Nombre d’actifs entre 15 et 64 ans | Nombre de dossiers Permis B | Taux de dossiers validés par région | Taux de recours apporté au nombre d'actif par région | Taux d'actif rapporté au total des actifs |
 | --- | --- | --- | --- | --- | --- |
@@ -6666,9 +6537,9 @@ Tableau 3 : Dossiers de permis B validés par région
 | Pays de la Loire | 1 777 033 | 10 410 | 3,3 % | 0,59 % | 5,9 % |
 | Provence-Alpes-Côte d'Azur | 2 234 392 | 18 849 | 6,1 % | 0,84 % | 7,4 % |
 | Total | 30 189 371 | 311 300 | 100 % | 1,0 % | 100 % |
-<!-- /tableau -->
 
-Source : INSEE ; Caisse des dépôts et consignations ; mission.
+- **Source** : INSEE ; Caisse des dépôts et consignations ; mission.
+<!-- /tableau -->
 
 Paradoxalement, en s’intéressant particulièrement à la distribution des dossiers de permis B déposés dans la région Île de France en 2023 (cf. tableau 4), 64 % des dossiers sont déposés dans trois départements : Paris, Hauts de Seine et Seine Saint Denis (dont 39 % des dossiers à Paris) alors que ces territoires sont les plus urbanisés de la région (taux d’urbanisation supérieur à 85 %). Il y a donc une surreprésentation des urbains dans le recours au permis B grâce au CPF, ce qui peut s’expliquer notamment par une plus grande nécessité à passer son permis dans les départements les plus ruraux qui disposent de moins de transports en communs.
 
@@ -6678,7 +6549,7 @@ Paradoxalement, en s’intéressant particulièrement à la distribution des dos
 <!-- entete-page: Annexe VI -->
 
 <!-- tableau id=p204-t089 pages=204 -->
-Tableau 4 : Répartition des dossiers permis B en région Ile de France en 2023 par département
+- **Titre** : Tableau 4 : Répartition des dossiers permis B en région Ile de France en 2023 par département
 
 |  | Nombre de dossiers engagés | Taux | Taux de chômag e | Part des moins de 25 ans parmi les chômeurs | Part de déplacements domicile travail en voiture | Taux d'urbanisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6690,21 +6561,21 @@ Tableau 4 : Répartition des dossiers permis B en région Ile de France en 2023 
 | Val d'Oise | 11 225 | 8 % | 12 % | 12 % | 54 % | 27 % |
 | Val de Marne | 12 781 | 9 % | 12 % | 10 % | 37 % | 83 % |
 | Yvelines | 7 388 | 5 % | 10 % | 10 % | 55 % | 21 % |
-<!-- /tableau -->
 
-Source : Observatoire des territoires.
+- **Source** : Observatoire des territoires.
+<!-- /tableau -->
 
 En 2023, le montant des dépenses de CPF engagés pour une formation au permis B s’élève à 288 M€.
 
 <!-- tableau id=p204-t395 pages=204 -->
-Tableau 5 : Montants engagés pour la formation au permis B entre 2019 et 2023 (en M€)
+- **Titre** : Tableau 5 : Montants engagés pour la formation au permis B entre 2019 et 2023 (en M€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Permis B | 6 | 137 | 327 | 301 | 288 |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignation.
+- **Source** : Caisse des dépôts et consignation.
+<!-- /tableau -->
 
 Depuis le 12 janvier 2024, le CPF permet de financer tous les permis d’un véhicule terrestre moteur, incluant désormais le permis moto (A1 et A2)15, sous réserve que le demandeur atteste sur l’honneur que la délivrance du permis A1 ou A2 sécurisera son insertion ou son maintien dans l’emploi. Au 30 janvier 2024, 7 000 demandes de formation au permis moto ont été acceptées. Ainsi, quoi que sur une période réduite, le CPF constituerait la modalité de financement de 80 % des permis moto, par référence au total des inscriptions en janvier 2022 de la Sécurité routière16.
 
@@ -6903,7 +6774,7 @@ Enfin, seules quelques régions co-financent les formations éligibles au CPF, s
 - et l’Occitanie pour 130 k€.
 
 <!-- tableau id=p208-t517 pages=208 -->
-Tableau 6 : Répartition des financements du CPF entre 2021 et 2023 (nets des annulations) en M€
+- **Titre** : Tableau 6 : Répartition des financements du CPF entre 2021 et 2023 (nets des annulations) en M€
 
 | Financeur | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6915,9 +6786,9 @@ Tableau 6 : Répartition des financements du CPF entre 2021 et 2023 (nets des an
 | Compte engagement citoyen | 2 | 0 % | 2 | 0 % | 2 | 0 % |
 | Compte élus reconversion | 0 | 0 % | 3 | 0 % | 2 | 0 % |
 | Cout total | 2 791 | 100 % | 2 577 | 100 % | 2 090 | 100 % |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignation.
+- **Source** : Caisse des dépôts et consignation.
+<!-- /tableau -->
 
 - 14 -
 
@@ -7014,16 +6885,16 @@ Les coûts unitaires de formation varient selon la formation choisie. Le coût u
 Tableau 7 : Coût unitaire d’une formation engagée en 2022 selon le type et durée moyenne de
 
 <!-- tableau id=p210-t400 pages=210 -->
-formation
+- **Titre** : formation
 
 |  | Durée moyenne | Coût unitaire | Part des coûts pédagogiques |
 | --- | --- | --- | --- |
 | Exceptions législatives | 22 h | 1 337 € | 96 % |
 | › RNCP | 230 h | 2 012 € | 90 % |
 | › RS | 28 h | 1 433 € | 96 % |
-<!-- /tableau -->
 
-Source : France compétences.
+- **Source** : France compétences.
+<!-- /tableau -->
 
 À l’exception des coûts unitaires du permis B, globalement stables entre 2022 et 2023 (-0,2%), les coûts unitaires de plusieurs domaines de formation ont augmenté :
 
@@ -7045,7 +6916,7 @@ Ainsi, s’agissant des principales formations demandées en 2023 (cf. Tableau 8
 <!-- entete-page: Annexe VI -->
 
 <!-- tableau id=p211-t109 pages=211 -->
-Tableau 8 : Dynamique du nombre de dossiers et des coûts par domaine entre 2022 et 2023
+- **Titre** : Tableau 8 : Dynamique du nombre de dossiers et des coûts par domaine entre 2022 et 2023
 
 | Formations les plus demandées | 2022 › Nombre dossiers (en milliers) | 2022 › Coût pédagogique | 2022 › Coût unitaire | 2023 › Nombre dossiers (en milliers) | 2023 › Coût pédagogique | 2023 › Coût unitaire | Évolution 2023/2022 › Nombre dossiers | Évolution 2023/2022 › Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7066,7 +6937,7 @@ Tableau 8 : Dynamique du nombre de dossiers et des coûts par domaine entre 2022
 | ICDL traitement de texte | 31,0 | 49,0 M€ | 1580,6 € | 13,5 | 26,0 M€ | 1 926 € | -129,6 % | 17,9 % |
 | Ensemble | 2 085,4 | 2998,0 M€ | 1437,6 € | 1446,1 | 2253,0 M€ | 1 558 € | -44,2 % | 7,7 % |
 
-Source : données Caisse des dépôts et consignations, calculs mission.27
+- **Source** : données Caisse des dépôts et consignations, calculs mission.27
 <!-- /tableau -->
 
 - 17 -
@@ -7083,7 +6954,7 @@ Enfin, en moyenne les formations demandées par les cadres sont globalement plus
 Tableau 9 : Montants engagés et nombre de dossiers déposés en 2023 par catégorie socio-
 
 <!-- tableau id=p212-t248 pages=212 -->
-professionnelle selon la déclaration des usagers
+- **Titre** : professionnelle selon la déclaration des usagers
 
 | Situation du titulaire (déclaratif) | Montants engagés en € | Nombre de dossiers | Prix moyen en € |
 | --- | --- | --- | --- |
@@ -7094,9 +6965,9 @@ professionnelle selon la déclaration des usagers
 | Professions intermédiaires / Technicien / Agent de maîtrise | 29 669 054 | 18 540 | 1 600 |
 | Cadres et professions intellectuelles supérieures | 241 347 179 | 136 497 | 1 768 |
 | Non communiqué | 287 762 075 | 172 619 | 1 667 |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignations.
+- **Source** : Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 Le prix moyen augmente avec l’âge du bénéficiaire quel que soit la CSP. Alors que le coût unitaire moyen toute CSP est de 1 129€ pour les moins de 25 ans, ce cout moyen est d’environ 1 900 € pour les plus de 36 ans toutes CSP confondues (cf. graphique 8).
 
@@ -7144,7 +7015,7 @@ Source : Caisse des dépôts et consignation, mission.
 Alors que les formations relevant des exceptions législatives sont non certifiantes et représentent un levier modeste en termes d’amélioration de la formation professionnelle (malgré quelques effets en termes d’insertion s’agissant du permis de conduire), ces formations représentent 38 % des dossiers déposés en 2023 et 31 % des montants engagés, soit une dépense de 637 M€ (cf. tableau 10).
 
 <!-- tableau id=p213-t489 pages=213 -->
-Tableau 10 : Montants engagés et nombre de dossiers en 2023 par type de formation
+- **Titre** : Tableau 10 : Montants engagés et nombre de dossiers en 2023 par type de formation
 
 |  | Montants engagés | Montants engagés | Nombre de dossiers | Nombre de dossiers |
 | --- | --- | --- | --- | --- |
@@ -7152,9 +7023,9 @@ Tableau 10 : Montants engagés et nombre de dossiers en 2023 par type de formati
 | RNCP | 573 058 322 € | 28 % | 259 368 | 19 % |
 | Exceptions législatives | 637 071 155 € | 31 % | 512 686 | 38 % |
 | Total | 2 078 264 502 € | 100 % | 1 332 736 | 100 % |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignation
+- **Source** : Caisse des dépôts et consignation
+<!-- /tableau -->
 
 Les trois formations les plus demandées en 2023 ne sont pas certifiantes et représentent une dépense de 575 M€, soit un quart du montant total des dépenses engagées : il s’agit du permis B (288 M€), des bilans de compétences (165 M€) et des actions de formation pour création et reprise d'entreprise (121 M€) ; le TOIEC, formation inscrite au RS, n’est que la quatrième formation la plus demandée pour une dépense de 133 M€ (cf. Tableau 11).
 
@@ -7166,7 +7037,7 @@ Ce constat soulève la question de l’efficacité du CPF au regard de l’objec
 <!-- entete-page: Annexe VI -->
 
 <!-- tableau id=p214-t089 pages=214 -->
-Tableau 11 : Les huit formations les plus demandées en 2023
+- **Titre** : Tableau 11 : Les huit formations les plus demandées en 2023
 
 | Formation | Nombre de formation (en milliers) | Coût pédagogique, en M€ |
 | --- | --- | --- |
@@ -7179,9 +7050,9 @@ Tableau 11 : Les huit formations les plus demandées en 2023
 | Habilitation pour la conduite de véhicules de transports de marchandises | 21,6 | 23 |
 | CACES | 21,6 | 16 |
 | Total | 645,9 | 805 |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignation.
+- **Source** : Caisse des dépôts et consignation.
+<!-- /tableau -->
 
 ### 4. Responsabiliser les usagers du CPF par la création d’un ticket modérateur selon le type de formation choisi permettrait d’atteindre des économies de l’ordre de 190 M€
 
@@ -7219,7 +7090,7 @@ La direction du budget a par ailleurs établi un abaque donnant une première ap
 Tableau 12 : Économies engendrée par un ticket modérateur sur la base des montants engagés en
 
 <!-- tableau id=p215-t244 pages=215 -->
-2023
+- **Titre** : 2023
 
 | Montant du ticket modérateur | Répertoire spécifique | Répertoire national des certifications professionnelles | Autres formations | Économie en M€ |
 | --- | --- | --- | --- | --- |
@@ -7233,9 +7104,9 @@ Tableau 12 : Économies engendrée par un ticket modérateur sur la base des mon
 | 80 € | 44 854 560 € | 20 749 440 € | 41 014 880 € | 106,6 |
 | 90 € | 50 461 380 € | 23 343 120 € | 46 141 740 € | 119,9 |
 | 100 € | 56 068 200 € | 25 936 800 € | 51 268 600 € | 133,3 |
-<!-- /tableau -->
 
-Source : Direction du budget.
+- **Source** : Direction du budget.
+<!-- /tableau -->
 
 Cette première étude montre que le gain attendu maximal est de l’ordre de 130 M€ pour un ticket modérateur universel de 100€ (y compris pour les demandeurs d’emplois). Cependant, sans considération pour l’acceptabilité social d’un tel montant, ce premier calcul effectué par la direction du budget ne prend pas en compte le « taux de chute », c’est-à-dire le taux de report de la décision d’utiliser son CPF, engendré par un ticket modérateur élevé.
 
@@ -7455,7 +7326,7 @@ De plus, le taux d’éligibilité des dossiers déposés baisse de 18 points su
 Tableau 1 : Nombre de dossiers déposés et pris en charge dans le cadre du CIF en 2017 et 2018
 
 <!-- tableau id=p225-t101 pages=225 -->
-et du PTP en 2023
+- **Titre** : et du PTP en 2023
 
 | Année | CIF (CDI + CDD) › 2017 | CIF (CDI + CDD) › 2018 | PTP › 2023 |
 | --- | --- | --- | --- |
@@ -7464,9 +7335,9 @@ et du PTP en 2023
 | Taux de projets éligibles | 93 % | 95 % | 77 % |
 | Nombre de projets ayant fait l'objet d'une décision de prise en charge | 44 359 | 44 636 | 18 233 |
 | Taux de projets pris en charge | 64 % | 54 % | 81 % |
-<!-- /tableau -->
 
-Source : Jaunes budgétaires 2019 et 2021 ; DGEFP.
+- **Source** : Jaunes budgétaires 2019 et 2021 ; DGEFP.
+<!-- /tableau -->
 
 ##### Le PTP s’adresse aux salariés souhaitant changer de métier
 
@@ -7516,15 +7387,15 @@ Si le salaire moyen de référence est supérieur à deux fois le SMIC, les cond
 Toutefois, la rémunération perçue ne peut être inférieure à un montant égal à deux fois le SMIC.
 
 <!-- tableau id=p226-t321 pages=226 -->
-Tableau 2 : Modalités de prise en charge de la rémunération d’un bénéficiaire de PTP
+- **Titre** : Tableau 2 : Modalités de prise en charge de la rémunération d’un bénéficiaire de PTP
 
 | Salaire de référence › Durée du PTP | Inférieur ou égal à 2 › SMIC › < 1 an ou 1200h | Inférieur ou égal à 2 › SMIC › Au-delà | Supérieur à 2 SMIC › < 1 an ou 1200h › 90 % (plancher | Supérieur à 2 SMIC › Au-delà › 60 % (plancher |
 | --- | --- | --- | --- | --- |
 | Prise en charge | 100 % | 100 % |  |  |
 | › |  |  | à 2 SMIC) | à 2 SMIC) |
-<!-- /tableau -->
 
-Source : www.transitionspro.fr
+- **Source** : www.transitionspro.fr
+<!-- /tableau -->
 
 La CPIR peut également prendre en charge les frais de transport, de restauration et d’hébergement occasionnés par la formation suivie par le salarié qui exécute un projet de transition professionnelle.
 
@@ -7767,7 +7638,7 @@ Entre 2021 et 2023, le nombre de dépôts de demande de PTP est en diminution (-
 Toutefois, au total, le nombre de dossiers pris en charge est en baisse de 8 % entre 2021 et 2023, car à la baisse du nombre de dossiers déposés s’ajoute la baisse du taux de prise en charge (qui passe de 84 % en 2021 à 81 % en 2023).
 
 <!-- tableau id=p230-t480 pages=230 -->
-Tableau 3 : Nombre de projets de PTP déposés et pris en charge entre 2021 et 2023
+- **Titre** : Tableau 3 : Nombre de projets de PTP déposés et pris en charge entre 2021 et 2023
 
 |  | 2021 | 2022 | 2023 | Évolution |
 | --- | --- | --- | --- | --- |
@@ -7776,9 +7647,9 @@ Tableau 3 : Nombre de projets de PTP déposés et pris en charge entre 2021 et 2
 | Nombre de projets ayant fait l'objet d'une décision de prise en charge (y compris après recours) | 19 786 | 18 813 | 18 233 | -7,8 % |
 | Taux de dossiers éligibles/déposés | 76 % | 79 % | 77 % | \+1 ppc |
 | Taux de dossiers pris en charges/éligibles | 84 % | 83 % | 81 % | -3 ppc |
-<!-- /tableau -->
 
-Source : DGEFP.
+- **Source** : DGEFP.
+<!-- /tableau -->
 
 ##### 1.2.5. Le montant des PTP financés est d’environ 550 M€ par an depuis 2021
 
@@ -7794,7 +7665,7 @@ Dans ce cadre, le maintien de la rémunération (ainsi que les cotisations socia
 <!-- entete-page: 9 Annexe VII -->
 
 <!-- tableau id=p231-t090 pages=231 -->
-Tableau 4 : Composantes du coût unitaire5 d’un projet de transition professionnelle en 2022
+- **Titre** : Tableau 4 : Composantes du coût unitaire5 d’un projet de transition professionnelle en 2022
 
 |  | Coût | Part |
 | --- | --- | --- |
@@ -7802,9 +7673,9 @@ Tableau 4 : Composantes du coût unitaire5 d’un projet de transition professio
 | › Rémunération | 20 905 € | 71% |
 | ›› Coût pédagogique | 255 € | 1% |
 | Total | 29 481 € | 100% |
-<!-- /tableau -->
 
-Source : France Compétences, rapport sur l’utilisation des fonds 2023.
+- **Source** : France Compétences, rapport sur l’utilisation des fonds 2023.
+<!-- /tableau -->
 
 Alors que les montants totaux engagés restent relativement stables sur cette période entre 2021 et 2023 (cf. Tableau 5), la baisse du nombre de dossiers pris en charge sur cette période (cf. 1.2.4) peut s’expliquer par une hausse des rémunérations prises en charges lors des projets (+19 %). Cette hausse est notamment liée aux différentes hausses du SMIC (sept hausses du SMIC du 1er janvier 2021 au 1er mai 2023 et une hausse cumulée de 13,5 % sur la période) sur lequel s’ajuste les plafonds de prises en charge des rémunérations.
 
@@ -7834,7 +7705,7 @@ Ainsi, si les budgets votés sont stables depuis 2019 (hormis une augmentation e
 <!-- entete-page: Annexe VII 10 -->
 
 <!-- tableau id=p232-t072 pages=232 -->
-Tableau 5 : Financement du dispositif PTP par France compétences entre 2019 et 2023
+- **Titre** : Tableau 5 : Financement du dispositif PTP par France compétences entre 2019 et 2023
 
 |  | 2019 | 2020 | 2021* | 2022** | 2023 | Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7848,7 +7719,7 @@ Tableau 5 : Financement du dispositif PTP par France compétences entre 2019 et 
 | Montant moyen des frais annexes des projets pris en charge | N.D. | 247 € | 255 € | 255 € | 231 € | -6 % |
 | Montants moyens des projets de transitions professionnels pris en charge | 25 553 € | 26 234 € | 27 781 € | 29 481 € | 29 716 € | \+16 % |
 
-Source : DGEFP ; CERIF Pro ; budgets initiaux de France Compétences de 2019 à 2023 ; comptes annuels de France Compétences de 2019 à 2022. *Dont 100 M€ du Plan de relance. ** Dont 28 M€ de reversements sur contributions tardives de collecte de CUFPA.
+- **Source** : DGEFP ; CERIF Pro ; budgets initiaux de France Compétences de 2019 à 2023 ; comptes annuels de France Compétences de 2019 à 2022. *Dont 100 M€ du Plan de relance. ** Dont 28 M€ de reversements sur contributions tardives de collecte de CUFPA.
 <!-- /tableau -->
 
 - 10 -
@@ -8071,7 +7942,7 @@ En 2023, les dépenses évitées par la modulation des taux auraient été les s
 <!-- entete-page: 15 Annexe VII -->
 
 <!-- tableau id=p237-t123 pages=237 -->
-Tableau 6 : Simulation d’économie sur le financement des PTP selon différents scénarios sur les années 2020 à 2023
+- **Titre** : Tableau 6 : Simulation d’économie sur le financement des PTP selon différents scénarios sur les années 2020 à 2023
 
 | Modulation des bénéficiaires éligibles | 2020 › Économie | 2020 › Part de la dépense totale des PTP | 2020 › Taux de projets | 2021 › Économie | 2021 › Part de la dépense totale des PTP | 2021 › Taux de projets | 2022 › Économie | 2022 › Part de la dépense total des PTP | 2022 › Taux de projets | 2023 › Économie | 2023 › Part de la dépense totale des PTP | 2023 › Taux de projets |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8083,7 +7954,7 @@ Tableau 6 : Simulation d’économie sur le financement des PTP selon différent
 | › à 50% | 20 213 585 € | 5 % |  | 28 999 198 € | 5 % |  | 29 775 913 € | 5 % |  | 25 297 750 € | 5 % |  |
 | › à 75% | 10 106 793 € | 2 % |  | 14 499 599 € | 3 % |  | 14 887 956 € | 3 % |  | 12 648 875 € | 2 % |  |
 
-Source : Mission.
+- **Source** : Mission.
 <!-- /tableau -->
 
 - 15 -
@@ -8115,7 +7986,6 @@ Source : Mission.
 
 <!-- p. 243 -->
 <!-- entete-page: 1 Annexe VIII -->
-<!-- pied-page: - 1 - -->
 
 ### 1. Le fonds national pour l’emploi – Formation (FNE-Formation)
 
@@ -8133,7 +8003,6 @@ Depuis 2023, les besoins de formation ne s’inscrivent plus dans une situation 
 
 <!-- p. 244 -->
 <!-- entete-page: Annexe VIII 2 -->
-<!-- pied-page: - 2 - -->
 
 ##### 1.1.2. En 2024, les crédits du FNE-Formation sont en baisse de 25 % par rapport à 2023
 
@@ -8169,12 +8038,9 @@ Pour 2023, trois Opco reçoivent plus de la moitié des autorisations d’engage
 
 <!-- p. 245 -->
 <!-- entete-page: 3 Annexe VIII -->
-<!-- pied-page: - 3 - -->
-
-##### Tableau 1 : Montant conventionné par Opco en 2023 (en M€)
 
 <!-- tableau id=p245-t090 pages=245 -->
-Tableau 1 : Montant conventionné par Opco en 2023 (en M€)
+- **Titre** : Tableau 1 : Montant conventionné par Opco en 2023 (en M€)
 
 |  | Montant conventionné (dont frais de gestion à 5 %) | Part de l'ensemble |
 | --- | --- | --- |
@@ -8214,7 +8080,6 @@ Les Opco instruisent les projets de formation dans le respect des priorités nat
 
 <!-- p. 246 -->
 <!-- entete-page: Annexe VIII 4 -->
-<!-- pied-page: - 4 - -->
 
 Cette délégation de crédits permet de consommer 100 % des autorisations d’engagement allouées au FNE-Formation. Les crédits de paiement sont versés pour 50 % à la signature de la convention, pour 30 % au moment de l’engagement par l’Opco, le solde étant versé au moment du service fait. Ce suivi de conventionnement est réalisé par la DGEFP, qui acquiert une vue d’ensemble du réalisé au moment du dernier décaissement.
 
@@ -8240,7 +8105,6 @@ En 2023, il est élargi à toutes les entreprises, dont les projets de formation
 
 <!-- p. 247 -->
 <!-- entete-page: 5 Annexe VIII -->
-<!-- pied-page: - 5 - -->
 
 Sont éligibles l’ensemble des salariés, à l’exception de ceux en contrat d’apprentissage, en contrat de professionnalisation et ceux appelés à quitter l’entreprise dans le cadre d’un plan de sauvegarde de l’emploi ou d’une rupture conventionnelle collective. Il n’existe pas de condition relative au niveau de diplôme ou à la catégorie socio-professionnelle du salarié formé.
 
@@ -8264,7 +8128,6 @@ S’il est prévu que la formation ne puisse excéder une durée de douze mois, 
 
 <!-- p. 248 -->
 <!-- entete-page: Annexe VIII 6 -->
-<!-- pied-page: - 6 - -->
 
 ##### Graphique 1 : Durée moyenne des actions de formation selon les Opco
 
@@ -8310,10 +8173,8 @@ Source : DGEFP, mission.
 
 En 2023, les bénéficiaires des actions de formation concernent majoritairement les 30-49 ans mais n’excluent pas pour autant les autres groupes d’âge ; ainsi, les personnes de plus de 55 ans bénéficient de 12,6% des actions co-financées par le FNE-Formation (cf. tableau 2). Aux deux tiers, les bénéficiaires sont des hommes (68,0 %).
 
-##### Tableau 2 : âge des bénéficiaires du FNE-Formation en 2023
-
 <!-- tableau id=p248-t516 pages=248 -->
-Tableau 2 : âge des bénéficiaires du FNE-Formation en 2023
+- **Titre** : Tableau 2 : âge des bénéficiaires du FNE-Formation en 2023
 
 |  | Moins de 25 ans | 25-29 ans | 30-49 ans | 50-54 ans | 55 ans et + |
 | --- | --- | --- | --- | --- | --- |
@@ -8326,7 +8187,6 @@ Source : Données DGEFP, calculs mission.
 
 <!-- p. 249 -->
 <!-- entete-page: 7 Annexe VIII -->
-<!-- pied-page: - 7 - -->
 
 ##### Graphique 2 : bénéficiaires selon les catégories socio-professionnelles en 2023
 
@@ -8380,7 +8240,6 @@ Ainsi, la mission estime que le ciblage des bénéficiaires pourrait être plus 
 
 <!-- p. 250 -->
 <!-- entete-page: Annexe VIII 8 -->
-<!-- pied-page: - 8 - -->
 
 La mission préconise de réserver l’accès au FNE-Formation aux entreprises de moins de 250 salariés ; ce ciblage représente une économie potentielle de 51 M€ sur les montants conventionnés pour 2024, en pondérant la part des entreprises de 250 salariés en plus en 2023 par le taux maximal de subvention de 50 % qui leur est appliqué.
 
@@ -8402,10 +8261,8 @@ Pour rappel, trois Opco reçoivent plus de la moitié des autorisations d’enga
 
 Si 2i et Atlas se situent dans les mêmes proportions d’actions engagées, AKTO y est très largement sous-représenté avec 4,2 % des actions (contre 19,1 % des AE, cf. tableau 3).
 
-##### Tableau 3 : Poids des Opco en autorisations d’engagement et actions engagées (2023)
-
 <!-- tableau id=p250-t432 pages=250 -->
-Tableau 3 : Poids des Opco en autorisations d’engagement et actions engagées (2023)
+- **Titre** : Tableau 3 : Poids des Opco en autorisations d’engagement et actions engagées (2023)
 
 | Par Opco | Part des montants conventionnés | Part des actions engagées |
 | --- | --- | --- |
@@ -8421,15 +8278,14 @@ Tableau 3 : Poids des Opco en autorisations d’engagement et actions engagées 
 | ›› UNIFORMATION | 1,2 % | 1,5 % |
 | ›› SANTE | 0,4 % | 0,5 % |
 | Total | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Données DGEFP, calculs mission.
+- **Source** : Données DGEFP, calculs mission.
+<!-- /tableau -->
 
 Fin 2023, on constate d’importants écarts entre les Opco s’agissant du degré d’avancement des conventions, entendu comme la part du montant engagé rapporté au montant conventionné pour l’année. Si en moyenne 63 % des crédits de 2023 ont été engagés par les Opco au 31 décembre, plusieurs Opco se situent très en deçà de cette moyenne (AKTO, SANTE, EP, OCAPIAT, UNIFORMATION), d’autres se situent autour de cette moyenne (ATLAS, 2i, Opcommerce), d’autres enfin très nettement au-dessus (AFDAS avec 73 %, Opco Mobilités avec 93 %). Constructys a même dépassé le montant conventionné en engageant 119 % des crédits alloués pour 2023.
 
 <!-- p. 251 -->
 <!-- entete-page: 9 Annexe VIII -->
-<!-- pied-page: - 9 - -->
 
 ##### 1.3.2. La remontée d’information sur les actions engagées doit être fiabilisée
 
@@ -8439,10 +8295,8 @@ Au-delà de ces grands domaines de formation, il demeure cependant très diffici
 
 Lorsque le type de formation est renseigné8, les formations dans le domaine de l’informatique et des systèmes d’information concernent 6,2 % des actions engagées en 2023, suivies du transport (4,4 %), de l’efficacité personnelle (4,2 %), de la conduite du changement technologique (2,8 %), l’écologie (2,6 %) et la gestion commerciale des achats (2,3 %), comme le montre le tableau 4. Les autres types de formation renseignés ne concernent qu’individuellement moins de 5 000 actions de formation au niveau national.
 
-##### Tableau 4 : Actions de formation co-financées par le FNE-Formation
-
 <!-- tableau id=p251-t430 pages=251 -->
-Tableau 4 : Actions de formation co-financées par le FNE-Formation
+- **Titre** : Tableau 4 : Actions de formation co-financées par le FNE-Formation
 
 |  | Nombre d'actions engagées | Durée engagée (en heures) | FNE engagé (en €) | Durée moyenne (en heures) | Coût moyen engagé (en €) |
 | --- | --- | --- | --- | --- | --- |
@@ -8464,7 +8318,6 @@ La mission recommande d’améliorer la connaissance des actions de formation en
 
 <!-- p. 252 -->
 <!-- entete-page: Annexe VIII 10 -->
-<!-- pied-page: - 10 - -->
 
 #### 1.4. En synthèse, le FNE-Formation est un outil complémentaire aux plans de développement des compétences des entreprises mais son efficience doit être renforcée
 
@@ -8480,7 +8333,6 @@ Ainsi, le FNE-Formation est un dispositif utile et non-redondant, mais son effic
 
 <!-- p. 253 -->
 <!-- entete-page: 11 Annexe VIII -->
-<!-- pied-page: - 11 - -->
 
 ### 2. Les autres dispositifs de formation professionnelle à la main des entreprises
 
@@ -8510,7 +8362,6 @@ Conçu comme un outil de prévention des conséquences des mutations économique
 
 <!-- p. 254 -->
 <!-- entete-page: Annexe VIII 12 -->
-<!-- pied-page: - 12 - -->
 
 D’une durée de 6 à 12 mois, la Pro A permet aux salariés ayant un niveau de qualification inférieur à la licence de se former en alternance, avec maintien de la rémunération si la formation se déroule sur temps de travail. Le dispositif requiert un accord de branche étendu et repose sur un cofinancement avec les OPCO qui prennent en charge les frais pédagogiques et d’hébergement sur leur section « alternance » financée par France compétences.
 
@@ -8571,7 +8422,6 @@ Depuis le 1er janvier 2020, l’État ne co-finance plus le CSP : le financement
 
 <!-- p. 259 -->
 <!-- entete-page: Annexe IX 1 -->
-<!-- pied-page: - 1 - -->
 
 ### 1. La croissance des entrées en formation des demandeurs d’emploi a été portée principalement par le CPF et le PIC
 
@@ -8584,7 +8434,7 @@ Tous prescripteurs confondus, 1 337 414 entrées cumulées en formation de deman
 prescripteurs
 
 <!-- tableau id=p259-t320 pages=259 -->
-Tableau 1 : Nombre d’entrées définitives en formation cumulées en fin d’année, tous
+- **Titre** : Tableau 1 : Nombre d’entrées définitives en formation cumulées en fin d’année, tous
 
 |  | France travail, toutes formations prescrites | Conseils régionaux | Autre (AGEFIPH, financement par le bénéficiaire, etc.) | CPF Autonome | Non renseigné | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8593,9 +8443,9 @@ Tableau 1 : Nombre d’entrées définitives en formation cumulées en fin d’a
 | Cumulé 2020 | 324 729 | 260 715 | 29 350 | 316 593 | 15 363 | 946 750 |
 | Cumulé 2021 | 396 909 | 318 074 | 35 074 | 633 296 | 15 363 17 937 18 568 | 946 750 1 401 290 1 337 414 |
 | Cumulé 2022 | 406 793 | 300 453 | 42 925 | 568 675 | 17 937 18 568 es entrées | 1 401 290 1 337 414 en formation. |
-<!-- /tableau -->
 
-Source : France travail, mission ; NB : seules figurent dans ce tableau les données définitives sur les entrées en formation.
+- **Source** : France travail, mission ; NB : seules figurent dans ce tableau les données définitives sur les entrées en formation.
+<!-- /tableau -->
 
 ##### 1.1.2. 4 demandeurs d’emploi sur 10 qui accèdent à la formation professionnelle le font directement via leur CPF
 
@@ -8609,7 +8459,6 @@ Comme l’illustre le graphique 1, les entrées en formation sont réalisées vi
 
 <!-- p. 260 -->
 <!-- entete-page: 2 Annexe IX -->
-<!-- pied-page: - 2 - -->
 
 Graphique 1 : Entrées en formation cumulées en fin d’année, par prescripteur en 2022
 
@@ -8649,7 +8498,6 @@ Si les demandeurs d’emploi ont spontanément eu recours à leur CPF, France tr
 
 <!-- p. 261 -->
 <!-- entete-page: Annexe IX 3 -->
-<!-- pied-page: - 3 - -->
 
 #### 1.2. Le nombre d’entrées en formation prescrites par France travail se situe au même niveau qu’en 2018, avec un renforcement des formations collectives et une baisse des actions individuelles
 
@@ -8677,7 +8525,6 @@ Si les demandeurs d’emploi ont spontanément eu recours à leur CPF, France tr
 
 <!-- p. 262 -->
 <!-- entete-page: 4 Annexe IX -->
-<!-- pied-page: - 4 - -->
 
 ##### Par ailleurs, France travail verse quatre types de rémunération aux demandeurs d’emploi qui se forment :
 
@@ -8711,7 +8558,6 @@ Selon les données consolidées pour 20222, France travail a prescrit environ 41
 
 <!-- p. 263 -->
 <!-- entete-page: Graphique 2 : Entrées exécutées par France travail par type de formation Annexe IX 5 -->
-<!-- pied-page: - 5 - -->
 
 600 000
 
@@ -8785,7 +8631,6 @@ La formation ouverte à distance (FOAD) a connu une évolution rapide dans le co
 
 <!-- p. 264 -->
 <!-- entete-page: 6 Annexe IX -->
-<!-- pied-page: - 6 - -->
 
 Ces formations 100 % distancielles ont pu représenter jusqu’à une entrée sur 5 sur l’ensemble des entrées en formation collectives en 20213. Dans la Région Nouvelle-Aquitaine où la mission s’est déplacée, cette modalité représentait 8 % des entrées en formation des demandeurs d’emploi en 2023.
 
@@ -8805,9 +8650,9 @@ Tableau 2 : évolution des financements de la formation ouverte à distance depu
 | en M€ | 2020 | 2021 | 2022 | 2023 | 2024 (p) |
 | --- | --- | --- | --- | --- | --- |
 | FOAD | 0 19,6 | 21 106,4 | 22 131,6 | 23 161,1 | 74,4 |
-<!-- /tableau -->
 
-Source : France travail, mission.
+- **Source** : France travail, mission.
+<!-- /tableau -->
 
 [^3]: 3 Pôle emploi, éclairages et synthèses, décembre 2022 « La formation ouverte à distance, une modalité d’apprentissage adaptée à certains métiers et profils de demandeurs d’emploi ».
 
@@ -8817,7 +8662,6 @@ Source : France travail, mission.
 
 <!-- p. 265 -->
 <!-- entete-page: Annexe IX 7 -->
-<!-- pied-page: - 7 - -->
 
 ### 2. La dépense de formation des demandeurs d’emploi exécutée par France travail a doublé depuis 2018 en raison d’un important effet prix
 
@@ -8853,7 +8697,6 @@ En 2023, France travail a exécuté 1 872 M€ de dépense de formation des dema
 
 <!-- p. 266 -->
 <!-- entete-page: 8 Graphique 3 : Dépenses de formation exécutées par France travail, en M€ Annexe IX -->
-<!-- pied-page: - 8 - -->
 
 2 100
 
@@ -8909,7 +8752,6 @@ Les financements nationaux ont plus que doublé entre 2018 et 2023 (de 284 M€ 
 
 <!-- p. 267 -->
 <!-- entete-page: Graphique 4 : Financement de la dépense de formation exécutée par France travail (en M€) Annexe IX 9 -->
-<!-- pied-page: - 9 - -->
 
 1 852 1 872
 
@@ -8970,9 +8812,9 @@ Tableau 4 : Prévisions de financement du PIC national à France travail
 | 3- Inclusion FT (millions) | 201,6 | 136,3 | N.C. | N.C. | N.C. |
 | 4- Ingénierie et pilotage | 31,7 | 40,4 | N.C. | N.C. | N.C. |
 | 5- Autres | 0,0 | 45,0 | N.C. | N.C. | N.C. |
-<!-- /tableau -->
 
-Source : DGEFP.
+- **Source** : DGEFP.
+<!-- /tableau -->
 
 ##### 2.2.3. Le budget socle de France travail s’ajuste aux variations de financements nationaux et régionaux
 
@@ -8980,7 +8822,6 @@ Troisième source de financement à côté des financements régionaux et des fi
 
 <!-- p. 268 -->
 <!-- entete-page: 10 Annexe IX -->
-<!-- pied-page: - 10 - -->
 
 En 2023, le budget « socle » de France travail s’établit à 672,6 M€ et finance 56 % de la dépense de formation (63 % en 2018), hors financement régionaux.
 
@@ -9013,9 +8854,9 @@ Tableau 5 : Charges de France travail pour la formation des demandeurs d’emplo
 | Valorisation des acquis de l'expérience (VAE) | 3,0 | 0,4 % | 2,1 | 0,1 % | 71 % |
 | Subventions (essentiellement POEC) | 108,1 | 13,4 % | 221,3 | 11,9 % | 205 % |
 | Total des charges des dépenses de formation | 808,7 | 100,0 % | 1 852,4 | 100,0 % | 229 % |
-<!-- /tableau -->
 
-Source : France travail, mission.
+- **Source** : France travail, mission.
+<!-- /tableau -->
 
 [^9]: 9 La mission ne dispose pas d’une décomposition des seuls coûts de formation exécutés par France travail sur des financements nationaux ou budget socle de l’opérateur, l’opérateur ne tenant pas de comptabilité par financeurs.
 
@@ -9023,7 +8864,6 @@ Source : France travail, mission.
 
 <!-- p. 269 -->
 <!-- entete-page: Annexe IX 11 -->
-<!-- pied-page: - 11 - -->
 
 ##### 2.3.2. La décomposition des coûts unitaires souligne un fort effet prix, en particulier sur les formations collectives
 
@@ -9085,7 +8925,6 @@ France travail estime que ce doublement des coûts pédagogiques résulte de l�
 
 <!-- p. 270 -->
 <!-- entete-page: 12 Annexe IX -->
-<!-- pied-page: - 12 - -->
 
 - s’agissant des formations individuelles, France travail estime que ce surcoût global résulte d’un déplacement vers le CPF des formations les plus courtes, entrainant mécaniquement un allongement des aides individuelles à la formation (AIF), ainsi que par le déplafonnement des coûts horaires des POEI permis par le PIC ;
 
@@ -9107,7 +8946,7 @@ Ces augmentations sont portées à la fois par un allongement de la durée des f
 <!-- entete-page: Annexe IX 13 -->
 
 <!-- tableau id=p271-t104 pages=271 -->
-Tableau 6 : Coûts pédagogiques de formation des demandeurs d’emploi financés par France travail14
+- **Titre** : Tableau 6 : Coûts pédagogiques de formation des demandeurs d’emploi financés par France travail14
 
 | Montant en engagement | 2018 | 2019 | 2020 | 2021 | 2022 | Evol. 2022 à 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9127,7 +8966,7 @@ Tableau 6 : Coûts pédagogiques de formation des demandeurs d’emploi financé
 | Durée moyenne de formation pour les aides individuelles | 190 h. | 211 h. | 273 h. | 259 h. | 256 h. | \+35 % |
 | Coût horaire d'une formation pour les aides individuelles | 6,6 € | 7,5 € | 7,8 € | 8,0 € | 9,1 € | \+37 % |
 
-Source : France travail.
+- **Source** : France travail.
 <!-- /tableau -->
 
 14 Exprimés en engagement, et non en charges réellement supportées ; données transmises par France travail à la mission.
@@ -9136,7 +8975,6 @@ Source : France travail.
 
 <!-- p. 272 -->
 <!-- entete-page: 14 Annexe IX -->
-<!-- pied-page: - 14 - -->
 
 Ainsi, les coûts horaires ont augmenté (+26 % pour les formations collectives, +37 % pour les aides individuelles) ; France travail estime que la progression du coût horaire des aides individuelles est essentiellement liée à l’évolution du coût horaire des POEI, du fait du déplafonnement des coûts horaires mis en œuvre à compter de juillet 201915, permis grâce à l’enveloppe spécifique du PIC prévue pour financer ce déplafonnement16.
 
@@ -9158,12 +8996,11 @@ La mission formule l’estimation prudente que le surcoût de formation pourrait
 
 <!-- p. 273 -->
 <!-- entete-page: Annexe IX 15 -->
-<!-- pied-page: - 15 - -->
 
 du RSA à France travail
 
 <!-- tableau id=p273-t101 pages=273 -->
-Tableau 7 : projection des coûts de formation complets relatifs à l’inscription des bénéficiaires
+- **Titre** : Tableau 7 : projection des coûts de formation complets relatifs à l’inscription des bénéficiaires
 
 |  | Nombre d’entrées déc 22-nov 23 | Coût pédagogique moyen estimé en € | Montant total | Projection France travail +150 %17 |
 | --- | --- | --- | --- | --- |
@@ -9173,9 +9010,9 @@ Tableau 7 : projection des coûts de formation complets relatifs à l’inscript
 | AFPR | 5 460 | 1 370 | 7 480 200 | 18 700 500 |
 | POEC | 7 355 | 4 756 | 34 980 380 | 87 450 950 |
 | Total | 59 221 | 3 598 | 213 077 158 | 532 692 895 |
-<!-- /tableau -->
 
-Source : France travail, mission.
+- **Source** : France travail, mission.
+<!-- /tableau -->
 
 Basée sur les coûts complets de formation (incluant les coûts de rémunération) des actuels bénéficiaires du RSA, cette projection doit être considérée avec prudence, car France travail n’est pas en mesure d’estimer précisément les besoins de prescriptions de formation associés, car tous les bénéficiaires du RSA ne connaissent pas le même degré d’éloignement à l’emploi, et dès lors, n’auront pas besoin de la même intensité d’accompagnement. Par ailleurs, France travail note que les bénéficiaires du RSA peuvent d’ores et déjà bénéficier de formation (via les Régions notamment) sans que l’opérateur n’en connaisse le volume.
 
@@ -9191,7 +9028,6 @@ Au-delà de France travail, les nouveaux pactes régionaux État-Régions, en co
 
 <!-- p. 274 -->
 <!-- entete-page: 16 Annexe IX -->
-<!-- pied-page: - 16 - -->
 
 Enfin, les financements nationaux à France travail dans le cadre du soutien du PIC à la formation des demandeurs d’emploi sont en baisse pour 2024, le montant conventionnel passant de 577 M€ en 2023 à 399 M€ pour 2024.
 
@@ -9199,7 +9035,6 @@ L’opérateur estime que cette baisse de crédits nationaux ne pourra être com
 
 <!-- p. 275 -->
 <!-- entete-page: Annexe IX 17 -->
-<!-- pied-page: - 17 - -->
 
 ### 3. La dépense en faveur de la formation des demandeurs d’emploi peut être mieux ciblée et rationalisée selon les financeurs
 
@@ -9229,7 +9064,6 @@ Les formations courtes de préparation à l’emploi permettent un retour plus r
 
 <!-- p. 276 -->
 <!-- entete-page: 18 Annexe IX -->
-<!-- pied-page: - 18 - -->
 
 Selon la Dares27, les formations d’adaptation au poste de travail28 sont ainsi celles qui présentent l’écart le plus important toutes choses égales par ailleurs en termes de retour à l’emploi entre formés et non-formés29 (ce résultat devant néanmoins être interprété avec prudence30). Le rendement des formations courtes d’adaptation est cependant décroissant à long terme, à l’inverse de celui des formations longues qui croît avec le temps. En outre, les formations longues permettent un accès à des emplois plus stables et potentiellement à de meilleurs salaires31 mais à plus long terme, puisque la formation longue retarde mécaniquement le retour sur le marché du travail.
 
@@ -9247,7 +9081,6 @@ Dans cette étude, qui porte sur les personnes suivant une première formation, 
 
 <!-- p. 277 -->
 <!-- entete-page: Annexe IX 19 -->
-<!-- pied-page: - 19 - -->
 
 L’indicateur suivi par France travail sur le « Taux d'accès à l'emploi 6 mois après la sortie d'une formation » s’établit, en moyenne, au 4e trimestre 2022 à 55,5 % ; il varie fortement selon les l’objectif de formation, le type de formation et le degré d’éloignement de l’emploi.
 
@@ -9309,7 +9142,6 @@ Source : France travail, données en open data, mission.
 
 <!-- p. 278 -->
 <!-- entete-page: 20 Annexe IX -->
-<!-- pied-page: - 20 - -->
 
 L’effet de la formation sur le retour à l’emploi varie également selon le type de formation suivie (cf. graphique 7) :
 
@@ -9419,7 +9251,6 @@ Source : France travail, données en open data, mission.
 
 <!-- p. 279 -->
 <!-- entete-page: Annexe IX 21 -->
-<!-- pied-page: - 21 - -->
 
 Ces résultats doivent toutefois être considérés avec prudence : les publics accueillis dans les différentes formations ne présentent pas le même profil d’éloignement à l’emploi ; par ailleurs, ces résultats ne considèrent pas le biais de sélection susceptible de favoriser, parmi les publics entrant en formation, ceux qui sont le plus à même de retrouver facilement un emploi.
 
@@ -9473,7 +9304,7 @@ Source : France travail.
 <!-- entete-page: 22 Annexe IX -->
 
 <!-- tableau id=p280-t071 pages=280 -->
-Tableau 8 : demandeurs d’emploi inscrits en formation prescrite par France travail (2022)
+- **Titre** : Tableau 8 : demandeurs d’emploi inscrits en formation prescrite par France travail (2022)
 
 |  | Aides individuelles à la formation (AIF) | Actions de formation conventionnées (AFC) | POE individuelle | Action de formation préalable au recrutement | POE Collective | Non renseigné | Total entrées en formation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9481,14 +9312,13 @@ Tableau 8 : demandeurs d’emploi inscrits en formation prescrite par France tra
 | Part des DELD inscrits en formation | 17 % | 23 % | 15 % | 13 % | 15 % | 26 % | 18 % |
 | Total des entrées en formation | 122 140 | 148 910 | 38 780 | 49 990 | 46 970 | 4 090 | 410 880 |
 
-Source : France travail, mission.
+- **Source** : France travail, mission.
 <!-- /tableau -->
 
 - 22 -
 
 <!-- p. 281 -->
 <!-- entete-page: Annexe IX 23 -->
-<!-- pied-page: - 23 - -->
 
 Cette proportion diminue légèrement depuis 2019 : la part des demandeurs d’emploi entrant en formation s’établit à 15 % en 2022, alors qu’elle était de 17 % en 2019 et était montée à 18 % en 2021, en lien avec la baisse de la part des demandeurs d'emploi de longue durée parmi l'ensemble des demandeurs d'emploi42.
 
@@ -9510,7 +9340,7 @@ En juin 2023 (dernières données disponibles), les demandeurs d’emploi les mo
 <!-- entete-page: 24 Annexe IX -->
 
 <!-- tableau id=p282-t103 pages=282 -->
-Tableau 9 : Entrées en formation des demandeurs d'emploi par niveau de formation et par objectif de la formation en juin 2023
+- **Titre** : Tableau 9 : Entrées en formation des demandeurs d'emploi par niveau de formation et par objectif de la formation en juin 2023
 
 | Certification | Professionnalisation | la qualification |
 | --- | --- | --- |
@@ -9576,7 +9406,6 @@ Note de lecture : 45,2 % des DE ayant une formation initiale de niveau bac sont 
 
 <!-- p. 283 -->
 <!-- entete-page: Annexe IX 25 -->
-<!-- pied-page: - 25 - -->
 
 #### 3.2. L’efficience de la formation des demandeurs d’emploi peut encore être améliorée
 
@@ -9600,7 +9429,7 @@ Les coûts unitaires des POEC ont augmenté de 15,7 % entre 2019 et 2023 et vari
 <!-- entete-page: 26 Annexe IX -->
 
 <!-- tableau id=p284-t071 pages=284 -->
-Tableau 10 : Montants engagés avec les OCPO pour les POEC
+- **Titre** : Tableau 10 : Montants engagés avec les OCPO pour les POEC
 
 | Opco | Bilan intermédiaire POEC 2019 › Montants engagés (hors frais de gestion) | Bilan intermédiaire POEC 2019 › Nombre d'entrées | Bilan intermédiaire POEC 2019 › Coût POEC par stagiaire | Bilan intermédiaire POEC 2023 › Montants engagés (hors frais de gestion) | Bilan intermédiaire POEC 2023 › Nombre d'entrées | Bilan intermédiaire POEC 2023 › Coût POEC par stagiaire | Évolution des montants engagés 2023/2019* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9617,14 +9446,13 @@ Tableau 10 : Montants engagés avec les OCPO pour les POEC
 | Opco OpcoMMERCE | 4 106 659 | 1 784 | 2 302 | 7 129 246 | 2 274 | 3 135 | \+73,60 % |
 | TOTAL | 163 583 272 | 39 935 | 4 096 | 217 177 551 | 45 823 | 4 739 | \+32,76 % |
 
-Source : France travail. ; * évolution 2020/2023 pour Opco Santé.
+- **Source** : France travail. ; * évolution 2020/2023 pour Opco Santé.
 <!-- /tableau -->
 
 - 26 -
 
 <!-- p. 285 -->
 <!-- entete-page: Annexe IX 27 -->
-<!-- pied-page: - 27 - -->
 
 Ainsi que la mission a pu le constater lors de ses échanges et déplacements, certains Opco proposent les POEC à leurs entreprises adhérentes pour agir sur les savoir-être professionnels de base puis engager le demandeur vers un contrat de professionnalisation ou d’apprentissage, plutôt qu’à une préparation directe à un emploi en CDD ou CDI. Si la POEC peut effectivement être conçue comme une activation et une mise en parcours, elle doit surtout permettre à un demandeur d’emploi de se former dans les meilleures conditions possibles pour ensuite prétendre à l’emploi correspondant auprès des entreprises à l’origine du projet de POEC.
 
@@ -9646,7 +9474,6 @@ Devant répondre à ce besoin d’appariement, les formations préalables à l�
 
 <!-- p. 286 -->
 <!-- entete-page: 28 Annexe IX -->
-<!-- pied-page: - 28 - -->
 
 Les coûts unitaires des POEI portés par France travail ont augmenté de 77,5 % depuis 2019, en raison de l’arrêt de plusieurs mécanismes de cofinancement ; à partir de 2019, les OPCA devenues Opco n’ont plus eu d’obligation de réciprocité (avant, France travail finançait en moyenne 8 € et les OCPA 7€ par heure) ; l’Opco Atlas a maintenu ses cofinancements jusqu’en 2021 puis les a abandonnés. Les coûts de l’AFPR sont restés globalement stables sur la période (-1,4 %), avec un coût unitaire en hausse de 14,2 % car les volumes d’entrées ont baissé de 53 511 à 46 199).
 
@@ -9670,7 +9497,6 @@ Cette extension du rôle des Opco pourrait permettre aux entreprises de contribu
 
 <!-- p. 287 -->
 <!-- entete-page: Annexe IX 29 -->
-<!-- pied-page: - 29 - -->
 
 ##### 3.2.3. Les formations individuelles devraient prioritairement être cofinancées avec le CPF
 
@@ -9688,12 +9514,11 @@ De manière générale, les formations CPF les plus choisies par les demandeurs 
 
 <!-- p. 288 -->
 <!-- entete-page: 30 Annexe IX -->
-<!-- pied-page: - 30 - -->
 
 d’emploi
 
 <!-- tableau id=p288-t101 pages=288 -->
-Tableau 11 : Domaines de formations CPF les plus demandés en 2023 par les demandeurs
+- **Titre** : Tableau 11 : Domaines de formations CPF les plus demandés en 2023 par les demandeurs
 
 | Formation | Nombre de dossiers validés › (en milliers) | Part de l'ensemble |
 | --- | --- | --- |
@@ -9713,9 +9538,9 @@ Tableau 11 : Domaines de formations CPF les plus demandés en 2023 par les deman
 | TP concepteur designer UI | 4,5 | 1,0 % |
 | ICDL traitement de texte | 4,5 | 1,0 % |
 | Ensemble | 454,2 | 100,0 % |
-<!-- /tableau -->
 
-Source : données Caisse des dépôts, calculs mission.
+- **Source** : données Caisse des dépôts, calculs mission.
+<!-- /tableau -->
 
 Pour bénéficier d’un abondement de droits CPF par France travail, les demandeurs d’emploi ne peuvent en revanche choisir qu’une formation certifiante au sein du catalogue, gage d’un meilleur taux de retour à l’emploi (cf. 3.1.1). Un abondement ne peut par ailleurs intervenir que si le demandeur d’emploi ne dispose pas des droits CPF suffisants (ou que ses droits sont nuls) pour financer la formation.
 
@@ -9725,19 +9550,18 @@ En 2023, les demandeurs d’emploi ayant utilisé leurs droit CPF avec un abonde
 
 <!-- p. 289 -->
 <!-- entete-page: Annexe IX 31 -->
-<!-- pied-page: - 31 - -->
 
 abondements Pole emploi ou en autonomie
 
 <!-- tableau id=p289-t101 pages=289 -->
-Tableau 12 : Top 10 formations les plus suivies par les demandeurs d’emploi en 2023, avec
+- **Titre** : Tableau 12 : Top 10 formations les plus suivies par les demandeurs d’emploi en 2023, avec
 
 |  | Avec abondement France travail |  | En autonomie |
 | --- | --- | --- | --- |
 | 1. Transport marchandises, conduite poids lourd 2. Conduite de poids lourds : FIMO FCO50 3. Conduite automobile 4. Sécurité manutention, chariot automoteur 5. Sécurité manutention, engin de chantier 6. Conduite taxi 7. Petite enfance 8. Accueil hôpital, dossier soin, télésecrétariat, secrétariat 9. Conseil insertion professionnelle, GPEC 10. Secrétariat, assistanat, RH |  | 1. Conduite automobile 2. Sécurité manutention, chariot automoteur 3. Création d’entreprise, transmission d’entreprise 4. Anglais 5. Bilan professionnel 6. Conduite de poids lourds : FIMO FCO51 7. Transport marchandises, conduite poids lourd 8. Esthétique soin corporel 9. Conduite véhicule transport avec chauffeur 10. Sécurité manutention, engin de chantier |  |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignations, mission.
+- **Source** : Caisse des dépôts et consignations, mission.
+<!-- /tableau -->
 
 L’abondement des droits CPF par France travail permet ainsi d’accéder à des formations certifiantes, plus longues et plus coûteuses. L’abondement par France travail n’est pas systématique car il doit correspondre à plusieurs critères : les demandes ne doivent pas pouvoir être couvertes par une formation collective (2/3 des refus) et doivent répondre à un objectif professionnel (20 à 25 % des refus). En 2023, sur 51 002 demandes, un peu plus de la moitié ont été validées.
 
@@ -9753,7 +9577,6 @@ Les demandeurs d’emploi peuvent bénéficier d’autres abondements que ceux d
 
 <!-- p. 290 -->
 <!-- entete-page: 32 Annexe IX -->
-<!-- pied-page: - 32 - -->
 
 En pratique cependant, les abondements sont peu nombreux et sont en baisse de 44 % depuis 2021, par manque de connaissance de cette possibilité par des demandeurs d’emploi mais également des conseillers, alors même que l’abondement est avantageux :
 
@@ -9776,9 +9599,9 @@ Tableau 13 : Dossiers CPF abondés par France travail
 | Montant des abondements France travail | 72 M€ | 64 M€ | 49 M€ | -33 % |
 | Montant moyen de l’abondement FT | 1 566 € | 1 750 € | 1 887 € | \+20 % |
 | Part financement de France travail dans les dossiers des demandeurs d’emploi | 7,8 % | 7,8 % | 7,6 % |  |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignations, DGEFP, mission.
+- **Source** : Caisse des dépôts et consignations, DGEFP, mission.
+<!-- /tableau -->
 
 L’abondement moyen s’établit à 1889€ et permet de couvrir plus de la moitié du coût pédagogique moyen, plus élevé en raison du choix de la formation (3 325€ dans les dossiers abondés vs 1 287€ pour un dossier autonome).
 
@@ -9794,7 +9617,6 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 <!-- p. 293 -->
 <!-- entete-page: Annexe X 1 -->
-<!-- pied-page: - 1 - -->
 
 ## LISTE DES ACRONYMES
 
@@ -10282,7 +10104,6 @@ Ce coût moyen est inférieur au coût unitaire moyen d’une aide individuelle 
 
 <!-- p. 309 -->
 <!-- entete-page: Annexe XII -->
-<!-- pied-page: - 1 - -->
 
 ## Paris, le O 9 NOV, 2023
 

@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# Crédits budgétaires
-
 <!-- tableau id=p001-t001 feuille="Crédits budgétaires" plage=A1:Q181 -->
-Crédits budgétaires
+- **Titre** : Crédits budgétaires
 
 | Type de dépense | Mission | N° programme | Programme | Sous-action | Catégorie | Libellé mesure | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | Pourcentage 2025 | Explication de la dépense | Justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -210,10 +208,8 @@ Crédits budgétaires
 | BG | Écologie, développement et mobilité durables | 181 | Prévention des risques | 181-12 | Compétitivité verte | Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | 3 | 3 | 3 | 3 | 3 | 3 | Favorable |  | Depuis la loi de finances pour 2018, les actions de l'ADEME sont financées par cette sous-action (subventions pour charges de service public). | Les actions de l'ADEME (financement d'études, de projets via divers appels à projet qu'elle opère, etc.) contribuent directement à la bonne atteinte des objectifs de politiques publiques en matière climatique (atténuation, adaptation, maitrise de la demande d'énergie) et environnementale (économie circulaire, gestion de l'eau, dépollution et limitation de l'artificialisation via le Fonds Friche, etc.). |
 <!-- /tableau -->
 
-# Taxes affectées plafonnées
-
 <!-- tableau id=p002-t001 feuille="Taxes affectées plafonnées" plage=A1:S27 -->
-Taxes affectées plafonnées
+- **Titre** : Taxes affectées plafonnées
 
 | Norme | Mission | N° Programme | Programme | Code TA | Affectataire | Sigle affectataire | Description | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | Pourcentage 2025 | Catégorie | Explication de la dépense | Justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -245,10 +241,8 @@ Taxes affectées plafonnées
 | PDE | Agriculture, alimentation, forêt et affaires rurales | 206 | Sécurité et qualité sanitaires de l'alimentation | AFF1-TA79 | Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) | ANSES | Taxe sur la vente des produits phytopharmaceutiques disposant d'une autorisation de mise sur le marché (AMM) | 0 | 0 | 0 | 0 | 2 | 0 | Favorable |  | Ressources naturelles | La taxe est affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES). | Les projets portés par l'ANSES contribuent indirectement à la lutte contre les pollutions, par exemple via la publication d'évaluations des risques pour l'environnement associés aux produits phytosanitaires.  Par rapport à la précédente édition publiée avec le PLF 2023, les taxes affectées à l'ANSES sont désormais cotées neutres sur l’axe biodiversité aux motifs suivants :  La mission première de l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail est d’ordre sanitaire. L’ANSES contribue directement à la protection des populations humaines (risques pour la santé humaine) mais également des animaux d’élevage (santé des animaux) et des végétaux cultivés (phytosanitaires). A ce titre, elle mène des actions de recherche, de surveillance et d’évaluation des risques relatives à l’alimentation, la santé des animaux, la santé des végétaux, la santé au travail et la santé-environnement.  Par ces actions, l’Agence cible donc la protection d’espèces végétales et animales au sens sanitaire (lutte contre les maladies pouvant atteindre ces animaux et végétaux) mais non pas dans un objectif de préservation de la biodiversité c’est-à-dire de la diversité génétique, de la diversité des espèces animales et végétales, et de la diversité des écosystèmes. Parmi les activités de l'ANSES, seule la lutte contre les espèces invasives (ne correspondant  pas à une majorité des dépenses et activités de l'ANSES), qui est l’une des principales pressions responsables de l’érosion de la biodiversité d’après l’IPBES (Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques), contribue directement à la préservation de la biodiversité. La majorité des autres activités de l’ANSES n’a pas d’objectif direct de préservation de la biodiversité, et pas d'impact indirect positif documenté sur celle-ci.  Les montants des financements associés spécifiquement à la lutte contre les espèces invasives ne représentant pas la majorité des activités et des dépenses de l'ANSES, une cotation neutre sur l’axe biodiversité est choisie en cohérence avec la méthodologie Budget Vert. Cette cotation neutre permet en particulier de bien distinguer les dépenses d’agences ou d’instituts dont la mission principale est la préservation de la biodiversité, de dépenses majoritairement centrées sur un objectif de santé sanitaire, sans que les co-bénéfices sur la préservation de la biodiversité soient clairement documentés et correspondent à une majorité de la dépense ou des activités associées. |
 <!-- /tableau -->
 
-# Dépenses fiscales
-
 <!-- tableau id=p003-t001 feuille="Dépenses fiscales" plage=A1:P119 -->
-Dépenses fiscales
+- **Titre** : Dépenses fiscales
 
 | Mission | Numéro | Programme | Impôt | Libellé législatif | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | Dépenses Logement Quote-part défavorable | Secteur | Explication dépense et fondement juridique | Justification cotation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

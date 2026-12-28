@@ -43,7 +43,6 @@ destinataires.
 
 <!-- p. 2 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 2 -->
 
 # TABLE DES MATIÈRES
 
@@ -79,7 +78,6 @@ destinataires.
 
 <!-- p. 3 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 3 -->
 
 <!-- sommaire -->
     - 2.3.2 Les responsabilités des chefs de cour relatives au bon fonctionnement des CPH — p. 32
@@ -123,7 +121,6 @@ destinataires.
 
 <!-- p. 4 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
     - 4.4.2 Les défenseurs syndicaux et l’aide juridictionnelle — p. 75
@@ -141,7 +138,6 @@ destinataires.
 
 <!-- p. 5 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 5 -->
 
 # SYNTHÈSE
 
@@ -161,7 +157,6 @@ Le constat n’est pas nouveau et des propositions de réformes ont déjà été
 
 <!-- p. 6 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 6 -->
 
 #### La nécessité d’améliorer l’efficacité en assurant un pilotage effectif de ces tribunaux
 
@@ -177,7 +172,6 @@ Enfin, il est nécessaire de revoir la répartition des conseillers entre consei
 
 <!-- p. 7 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 7 -->
 
 # RECOMMANDATIONS
 
@@ -201,7 +195,6 @@ Recommandation n° 9. (DGT, DSJ) : engager la refonte de la carte des conseils d
 
 <!-- p. 8 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 8 -->
 
 # INTRODUCTION
 
@@ -217,13 +210,11 @@ Aucun de ces différents travaux ne remet en cause le caractère paritaire de la
 
 <!-- p. 9 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 9 -->
 
 Les observations qui en découlent décrivent rapidement les juridictions prud’homales et les évolutions intervenues ces dernières années (1), analysent l’organisation de la justice prud’homale et les missions des différents acteurs (2), et examinent les conditions de la désignation des conseillers prud’hommes, de leur formation et de leur gestion (3) ainsi que la performance de la justice prud’homale (4).
 
 <!-- p. 10 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 10 -->
 
 ## 1 DES EVOLUTIONS IMPORTANTES AU COURS DE CES DERNIERES ANNEES
 
@@ -251,7 +242,6 @@ Les CPH sont de tailles très diverses puisque les plus petits conseils comptaie
 
 <!-- p. 11 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 11 -->
 
 Carte n° 1 :  Implantation des conseils de prud’hommes
 
@@ -261,7 +251,6 @@ Source : DSJ
 
 <!-- p. 12 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 12 -->
 
 Malgré les différences de taille substantielles, les CPH sont tous régis par les mêmes règles du code du travail, hormis quelques différences minimes10.
 
@@ -276,7 +265,7 @@ Le CPH comporte également une formation de référé, où siègent un conseille
 En cas de partage de voix, c’est-à-dire lorsque les nombres de voix « pour » et « contre » une décision sont égaux, l’affaire est renvoyée devant le même bureau (de conciliation et d’orientation ou bureau de jugement) ou la même formation de référé, présidé, afin de dégager une majorité, par un juge du tribunal judiciaire, appelé juge départiteur13. Le taux de départage était, en 2020, de 11 %.
 
 <!-- tableau id=p012-t464 pages=12 -->
-Tableau n° 1 :  Données clés de la justice prud’homale pour l’année 2021
+- **Titre** : Tableau n° 1 :  Données clés de la justice prud’homale pour l’année 2021
 
 |  | Agricul-ture | Indus-trie | Com-merce | Encadre -ment | Activités diverses | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -284,15 +273,14 @@ Tableau n° 1 :  Données clés de la justice prud’homale pour l’année 2021
 | Affaires nouvelles hors référés (%) | 1,4% | 19,3% | 33,9% | 23,9% | 22,6% | 100,0% |
 | Référés | - | - | - | - | - | 14 382 |
 | Nombre théorique de conseillers* | 1 470 | 3 366 | 4 002 | 2 874 | 2 800 | 14 512 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données SDSE – C1666 et décret de 2008) Note : (*) tous les postes de conseillers ne sont pas pourvus
+- **Source** : Cour des comptes (données SDSE – C1666 et décret de 2008) Note : (*) tous les postes de conseillers ne sont pas pourvus
+<!-- /tableau -->
 
 [^10]: 10 Subdivision des sections en chambre (cf. ci-après) et indemnités des présidents et vice-présidents. 11 Certaines sections, pour les CPH les plus importants, sont subdivisées en chambres. 12 Ou chaque chambre d’une section lorsqu’une section comporte plusieurs chambres. 13 Les logigrammes de traitement d’une affaire sont présentés en annexe n° 3.
 
 <!-- p. 13 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 13 -->
 
 Pour les affaires ayant donné lieu à une décision en 202014 (85 422 au total) :  9,3 % ont constaté un accord des parties15 , 39,5 % consistaient en une acceptation totale ou partielle de la requête à l’origine de l’affaire et 20,6 % en un rejet. En 201916, la durée d’une affaire17 est en moyenne de 13,0 mois : 16,5 mois pour une affaire au fond (33,6 mois en cas de départage) et 2,3 mois en moyenne pour un référé (5,9 mois en cas de départage). Les indemnités octroyées par les CPH représentent des montants élevés : bien qu’aucune statistique n’existe, un calcul très approximatif montre que ce montant se situerait entre 400 et 800 M€ pour l’année 201918.
 
@@ -314,7 +302,6 @@ Le détail de la comparaison est donné en annexe n° 4 du présent rapport.
 
 <!-- p. 14 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 14 -->
 
 ### 1.2 Des évolutions juridiques récentes avec un fort impact sur la justice prud’homale
 
@@ -325,7 +312,7 @@ L’activité des CPH qui, porte sur l’application des règles régissant les 
 Dans la mesure où les litiges liés à la rupture des contrats de travail sont à l’origine de la majorité des contentieux portés devant les CPH (entre 87 et 95 % selon les années), comme le montre le tableau ci-après, les évolutions du cadre juridique en la matière sont susceptibles d’avoir des conséquences sur le volume de leur activité.
 
 <!-- tableau id=p014-t371 pages=14 -->
-Tableau n° 2 :  Motivation des demandes formées devant les conseils de prud’hommes
+- **Titre** : Tableau n° 2 :  Motivation des demandes formées devant les conseils de prud’hommes
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2019 / 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -342,9 +329,9 @@ Tableau n° 2 :  Motivation des demandes formées devant les conseils de prud’
 | 5 - Demande formée dans le cadre d'une procédure de redressement ou de liquidation judiciaire | 3 131 | 2 413 | 2 245 | 2 468 | 2 026 | -21,2% |
 | 6 - Autres demandes | 339 | 178 | 754 | 1 427 | 686 | \+320,9% |
 | Total | 148 226 | 125 236 | 118 231 | 117 242 | 101 871 | -20,9% |
-<!-- /tableau -->
 
-Source : SDSE (références statistiques justice) Note : l’évolution est calculée sur la période 2016-2019, l’année 2020 n’étant pas significative (crise sanitaire)
+- **Source** : SDSE (références statistiques justice) Note : l’évolution est calculée sur la période 2016-2019, l’année 2020 n’étant pas significative (crise sanitaire)
+<!-- /tableau -->
 
 L’instauration, en 200820, de la possibilité de rupture conventionnelle21, qui permet à l’employeur et au salarié de mettre fin, à l’amiable, au contrat de travail liant les deux parties sans que le salarié perde ses droits en matière d’indemnités de chômage, a ainsi réduit le recours par l’employeur au licenciement, et a donc modifié l’activité des CPH. Cette modification constitue un des facteurs expliquant la baisse de plus de 30 % des saisines des CPH liées à un licenciement et, par suite celle, de même niveau, de l’ensemble des saisines.
 
@@ -352,7 +339,6 @@ L’instauration, en 200820, de la possibilité de rupture conventionnelle21, qu
 
 <!-- p. 15 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 15 -->
 
 ###### 1.2.2 Les évolutions des règles régissant l’activité prud’homale
 
@@ -368,7 +354,6 @@ Si le salarié considère que son licenciement est injustifié et porte l’affa
 
 <!-- p. 16 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 16 -->
 
 - « renforcer l’égalité de traitement devant la justice et faciliter la résolution des litiges, notamment en incitant à la conciliation et en diminuant le taux d’appel (taux supérieur à 60 %) ».
 
@@ -386,7 +371,6 @@ Par ailleurs, ce même décret, dans l’objectif affiché d’harmoniser la pro
 
 <!-- p. 17 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 17 -->
 
 Enfin, un formulaire de requête a été conçu par le ministère de la justice28 pour la mise en œuvre de l’article. R. 1452-1 du code du travail, qui réduit l’oralité de la procédure en précisant que la demande en justice est formée soit par une requête, soit par la présentation volontaire des parties devant le bureau de conciliation et d'orientation29.
 
@@ -404,7 +388,6 @@ Alors la réforme de la carte judiciaire de 2008 avait conduit à supprimer 62 C
 
 <!-- p. 18 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 18 -->
 
 ###### ______________________ CONCLUSION INTERMÉDIAIRE ______________________
 
@@ -426,7 +409,6 @@ Le code du travail, dans ses parties législative et réglementaire, définit le
 
 <!-- p. 19 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 19 -->
 
 Le vice-président est associé à ce pilotage, les décisions du président nécessitant, pour la plupart d’entre elles, un avis conforme de sa part.
 
@@ -448,7 +430,6 @@ Par ailleurs, le mode de la désignation, par élection, des présidents et vice
 
 <!-- p. 20 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 20 -->
 
 ne permet pas d’avoir d’assurance sur la maîtrise des compétences de management par les présidents et vice-présidents. Par ailleurs, plus généralement, les présidents ne disposent d’aucune visibilité sur les formations suivies par les membres de la juridiction qu’ils dirigent.
 
@@ -457,7 +438,7 @@ Enfin, la charge que représente la présidence ou la vice-présidence d’un co
 Tableau n° 3 :  temps maximal indemnisable par mois
 
 <!-- tableau id=p020-t246 pages=20 -->
-pour un président de conseil de prud’hommes (h)
+- **Titre** : pour un président de conseil de prud’hommes (h)
 
 |  | Temps maximal indemnisables par mois |  |
 | --- | --- | --- |
@@ -466,9 +447,9 @@ pour un président de conseil de prud’hommes (h)
 | Conseils comportant 60 conseillers ou plus |  | 39 |
 | Conseils de Bobigny, Lyon, Marseille et Nanterre |  | 60 |
 | Conseil de Paris |  | 100 |
-<!-- /tableau -->
 
-Source : article R. 1423-72 du code du travail
+- **Source** : article R. 1423-72 du code du travail
+<!-- /tableau -->
 
 ###### 2.1.3 Le rôle central du greffe
 
@@ -478,7 +459,6 @@ En raison des particularités du CPH, son greffe a un positionnement différent 
 
 <!-- p. 21 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 21 -->
 
 Ces différentes raisons font que, encore bien plus que pour les autres juridictions, les CPH ne peuvent remplir leurs missions convenablement dès lors que leur greffe n’est pas suffisamment étoffé ou qu’il présente des dysfonctionnements. Or l’effectif des greffes est très variable. Un greffe ne peut comprendre qu’un seul agent. Pour ces conseils, la moindre absence du greffier ou difficulté rencontrée avec lui compromet l’activité de la juridiction. Le conseil de prud’hommes d’Avranches constitue un bon exemple de ces difficultés.
 
@@ -501,7 +481,6 @@ Cette situation se cumule avec d’autres difficultés rencontrées par le conse
 
 <!-- p. 22 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 22 -->
 
 d’ordinateurs (excepté le greffe) permettant un accès à la documentation de la cour d’appel et à la jurisprudence, ce qui oblige les conseillers prud’hommes à travailler uniquement sur leur ordinateur portable.
 
@@ -523,7 +502,6 @@ Pendant la même période, le nombre de conseillers prud’hommes n’a pas vari
 
 <!-- p. 23 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 23 -->
 
 L’absence de visibilité sur les effectifs des greffes depuis 2020 est à l’origine d’un point de crispation entre la DSJ et les membres du conseil supérieur de la prud’homie. Il est indispensable que le ministère de la justice objective la situation, en faisant régulièrement un état des lieux des effectifs des greffes au sein des CPH, leur rôle étant particulièrement important dans ces juridictions44.
 
@@ -543,7 +521,6 @@ Recommandation n° 1.  (DSJ, DGT) : allonger la durée minimale de mandat de pr�
 
 <!-- p. 24 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 24 -->
 
 Recommandation n° 2.  (DSJ) : réaliser annuellement un état des effectifs des greffes par conseil de prud’hommes.
 
@@ -567,7 +544,6 @@ Source : Cour des comptes d’après données SDSE (Stat_IT_CPH_r_W_t4) Note : l
 
 <!-- p. 25 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 25 -->
 
 Ce taux est d’ailleurs très variable en fonction des CPH. Il va d’un taux nul pour quelques conseils à un taux de 40,7 %48, comme le montre la répartition donnée par le graphique suivant.
 
@@ -585,7 +561,6 @@ Le départage peut aussi représenter une activité importante pour les juges de
 
 <!-- p. 26 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 26 -->
 
 Les 10 000 affaires en départage en 201954 correspondent, selon le référentiel établi par la conférence nationale des présidents de tribunaux judiciaires, à l’activité de 48 juges départiteurs à plein temps.
 
@@ -605,7 +580,6 @@ Le fait de renvoyer en départage des affaires posant des difficultés juridique
 
 <!-- p. 27 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 27 -->
 
 En définitive, une bonne organisation des relations entre le CPH et le tribunal judiciaire est indispensable pour que l’activité de départage se déroule dans des conditions satisfaisantes, permettant autant de maîtriser les délais nécessaires au départage que les taux de départage eux-mêmes. Certaines conditions sont nécessaires pour le bon déroulement du départage et pour en limiter le recours. Elles ne sont pas toujours respectées :
 
@@ -627,7 +601,6 @@ L’objectif de la réforme était de placer, sous une direction unique, non seu
 
 <!-- p. 28 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 28 -->
 
 ### 2.3 La double mission des cours d’appel en matière de justice prud’homale
 
@@ -645,10 +618,9 @@ Avec plus d’une décision sur deux faisant l’objet d’un appel, les CPH con
 
 <!-- p. 29 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 29 -->
 
 <!-- tableau id=p029-t173 pages=29 -->
-Tableau n° 4 : Taux d’appel des jugements prononcés au fond selon la juridiction d’origine
+- **Titre** : Tableau n° 4 : Taux d’appel des jugements prononcés au fond selon la juridiction d’origine
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,31 +630,30 @@ Tableau n° 4 : Taux d’appel des jugements prononcés au fond selon la juridic
 | Tribunal d'instance | 4,0 | 5,7 | 6,6 | 5,1 | 5,6 | 5,4 | 6,2 | 6,0 | 5,7 | 5,8 | 7,5 |  |
 | Conseil de prud'hommes sur jugements en premier ressort | 60,4 | 59,4 | 60,8 | 64,0 | 67,0 | 67,7 | 68,3 | 67,8 | 66,7 | 59,9 | 59,7 | 60,1 |
 | Tribunal de commerce sur jugements en premier ressort | 10,7 | 12,3 | 12,1 | 12,8 | 13,2 | 13,7 | 14,7 | 13,7 | 14,5 | 14,6 | 12,9 | 15,3 |
-<!-- /tableau -->
 
-Source : IGJ (rapport sur les cours d’appel, 2019) et chiffres clés de la justice pour 2018 et 2019 Note : * La méthode de calcul des taux d’appel a évolué pour 2019 et rend non-pertinente la comparaison avec ceux des années précédentes.
+- **Source** : IGJ (rapport sur les cours d’appel, 2019) et chiffres clés de la justice pour 2018 et 2019 Note : * La méthode de calcul des taux d’appel a évolué pour 2019 et rend non-pertinente la comparaison avec ceux des années précédentes.
+<!-- /tableau -->
 
 La conséquence de ce fort taux d’appel est que les décisions prud’homales représentent une part importante des affaires civiles traitées par les cours d’appel. Elle est bien plus élevée que celle des affaires traitées par les CPH dans le total des affaires civiles de premier ressort.
 
 Tableau n° 5 :  La part des affaires prud’homales dans les affaires nouvelles en appel en matière
 
 <!-- tableau id=p029-t488 pages=29 -->
-civile
+- **Titre** : civile
 
 |  | 2009 | 2016 | 2018 | 2021 |
 | --- | --- | --- | --- | --- |
 | Ensemble des affaires nouvelles en appel | 231 016 | 251 496 | 230 143 | 209 619 |
 | Affaires prud’homales (nombre) | 47 430 | 60 191 | 41 963 | 34 835 |
 | Part des affaires prud’homales (taux) | 20,5 % | 23,9 % | 18,2 % | 16,6 % |
-<!-- /tableau -->
 
-Source : IGJ (rapport sur les cours d’appel, 2019) et références justice 2021
+- **Source** : IGJ (rapport sur les cours d’appel, 2019) et références justice 2021
+<!-- /tableau -->
 
 Ce fort taux d’appel contribue aux difficultés de fonctionnement régulièrement dénoncées des juridictions d’appel statuant au civil et dont le rapport de synthèse des récents états généraux de la justice a souligné l’acuité. Évoquant le « lent déclassement de la justice civile » de premier ressort (p. 42) et ses traductions en termes de délais de jugement et de stocks, le rapport en a souligné les effets sur les cours d’appel qu’il a présentées comme « saturées ».
 
 <!-- p. 30 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 30 -->
 
 ###### 2.3.1.2 Les moyens consacrés en cour d’appel au traitement des appels contre les décisions des CPH
 
@@ -697,7 +668,7 @@ Porter une affaire en appel a bien évidemment des conséquences sur le délai n
 La durée des affaires prud’homales en appel (20,4 mois) est bien plus importante en 2018 que la durée moyenne de l’ensemble des affaires civiles (13,5 mois). Cet écart a d’ailleurs augmenté entre 2009 et 2018, passant de 2,3 mois à 6,9 mois. Il montre la dégradation plus importante du traitement par les cours d’appel des affaires prud’homales que celui des autres affaires civiles.
 
 <!-- tableau id=p030-t486 pages=30 -->
-Tableau n° 6 :  Évolution du nombre d’affaires terminées et de leur durée
+- **Titre** : Tableau n° 6 :  Évolution du nombre d’affaires terminées et de leur durée
 
 |  | Ensemble des affaires civiles en appel terminées › 2009 | Ensemble des affaires civiles en appel terminées › 2018 | Ensemble des affaires civiles en appel terminées › Écart | Affaires prud’homales › 2009 | Affaires prud’homales › 2018 | Affaires prud’homales › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -708,15 +679,14 @@ Tableau n° 6 :  Évolution du nombre d’affaires terminées et de leur durée
 | 2ème quartile (50%) | 9,9 | 11,3 | 1,4 | 12,1 | 20,5 | 8,4 |
 | 3ème quartile (75%) | 15,6 | 20,7 | 5,1 | 17,9 | 27,1 | 9,2 |
 | Écart interquartile | 11,1 | 17,0 | 5,9 | 9,4 | 15,6 | 6,2 |
-<!-- /tableau -->
 
-Source : IGJ (rapport sur les cours d’appel, 2019)
+- **Source** : IGJ (rapport sur les cours d’appel, 2019)
+<!-- /tableau -->
 
 [^65]: 65 L’effectif localisé de magistrats en cour d’appel était en 2018 de 1231, dont 58,9 % pour l’activité civile, les affaires prud’homales représentant environ 20 % des affaires civiles totales. 66 Délai moyen hors référé, d’après les statistiques RSJ civil 4.1 pour l’année 2018.
 
 <!-- p. 31 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 31 -->
 
 C’est dans les cours d’appel les plus importantes que les durées de jugement sont les plus élevées, et notamment à Paris avec une durée de 22 mois en 2018.
 
@@ -770,7 +740,6 @@ L’augmentation de la durée des appels des décisions prud’homales devrait c
 
 <!-- p. 32 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 32 -->
 
 ###### 2.3.2 Les responsabilités des chefs de cour relatives au bon fonctionnement des CPH
 
@@ -786,7 +755,6 @@ L’échantillon des sept cours d’appel rencontrées dans le cadre du présent
 
 <!-- p. 33 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 33 -->
 
 - les inspections prévues par le code du travail et le code de l’organisation judiciaire sont très peu fréquentes. Ainsi, sur les sept cours d’appel rencontrées, trois seulement avaient procédé à des inspections de CPH depuis 201871, d’ailleurs en nombre limité (au plus deux). Mais certains chefs de cour pensent que ces inspections peuvent les mettre en position inconfortable, devant à la fois animer le réseau de CPH du ressort et se comporter en service d’inspection. Par ailleurs, certaines cours d’appel souhaiteraient pratiquer des contrôles thématiques, qui permettraient d’examiner certains sujets pour l’ensemble des CPH de leur ressort.
 
@@ -808,7 +776,6 @@ Du fait de la proximité géographique entre le CPH et le tribunal judiciaire, e
 
 <!-- p. 34 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 34 -->
 
 Pour leur part, au-delà de leurs missions juridictionnelles, les cours d’appel ont une mission essentielle de contrôle des CPH et d’animation de leur réseau. Plus que les chefs de juridiction, les chefs de cour doivent être les garants du bon fonctionnement des CPH puisqu’ils sont les plus à même de comparer la situation des différents CPH de leur ressort, d’identifier des défaillances ou des bonnes pratiques en cohérence avec la jurisprudence d’appel et de proposer des évolutions d’allocations de moyens et d’organisation. Or l’exercice de cette mission est aujourd’hui très inégal. Il est donc indispensable de le renforcer en établissant une contractualisation entre les cours et les CPH. Fixant des objectifs en termes de nombre et délais de jugements, de tels contrats permettraient d’identifier des leviers pour améliorer le fonctionnement des CPH et la qualité de leurs jugements à travers la diffusion d’outils méthodologiques, de bonnes pratiques mais aussi des renforts en moyens humains, greffiers placés ou personnels contractuels, lorsque c’est nécessaire pour soutenir les conseillers, juges non professionnels.
 
@@ -822,7 +789,6 @@ Le pilotage, la gestion et le contrôle des CPH relève de deux ministères : le
 
 <!-- p. 35 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 35 -->
 
 ###### 2.4.1 La direction générale du travail
 
@@ -852,7 +818,6 @@ Pour la DACS, la sous-direction du droit civil élabore les textes législatifs 
 
 <!-- p. 36 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 36 -->
 
 La DSJ est en charge des questions de détermination des compétences juridictionnelles, d’organisation et de gestion du corps des conseillers prud’hommes et, en relation avec le secrétariat général, de localisation territoriale, de l’organisation interne et du contrôle des dotations des juridictions. Au sein de la DSJ, plusieurs bureaux ou sous-directions interviennent :
 
@@ -874,7 +839,6 @@ Informée de cette situation, la DSJ a adressé, le 14 avril 2020, aux chefs de 
 
 <!-- p. 37 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 37 -->
 
 Les travaux réalisés dans le cadre du présent contrôle confirment que l’activité des CPH a été, pour les juridictions visitées, totalement arrêtée jusqu’en avril, et que le redémarrage a été très variable, certains CPH n’ayant repris une activité, hors référé, qu’en septembre77.
 
@@ -900,7 +864,6 @@ Enfin, l’inspection générale de la justice (IGJ) est susceptible de réalise
 
 <!-- p. 38 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 38 -->
 
 - application de la réforme de la procédure prud’homale (mission thématique, avec un rapport établi en 2018) ;
 
@@ -926,7 +889,6 @@ Pour la période sous revue, le conseil a été présidé :
 
 <!-- p. 39 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 39 -->
 
 - depuis juillet 2022, par M. Jérôme Marchand-Arvier, conseiller d’État.
 
@@ -950,7 +912,6 @@ En revanche, certains sujets, relatifs au fonctionnement de la justice prud’ho
 
 <!-- p. 40 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 40 -->
 
 - le bilan annuel de la justice prud’homale n’a jamais été présenté. La présentation d’un tel bilan aurait d’ailleurs permis de relever que les informations, collectées par la SDSE sont insuffisantes et très tardives ;
 
@@ -972,7 +933,6 @@ Par ailleurs, les magistrats des tribunaux judiciaires et des cours d’appel86 
 
 <!-- p. 41 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 41 -->
 
 ###### ______________________ CONCLUSION INTERMÉDIAIRE ______________________
 
@@ -994,7 +954,6 @@ Le mode de désignation des conseillers prud’hommes, magistrats non-profession
 
 <!-- p. 42 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 42 -->
 
 ### 3.1 Le nouveau mode de désignation
 
@@ -1010,7 +969,6 @@ L’âge moyen des conseillers est élevé, avec un faible écart entre les deux
 
 <!-- p. 43 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 43 -->
 
 Graphique n° 4 :  Pyramide des âges des conseillers prud’hommes
 
@@ -1046,7 +1004,6 @@ Dans certaines sections de conseils de prud’hommes, comme à Paris où, du fai
 
 <!-- p. 44 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 44 -->
 
 Cette situation fragilise le principe de jugement par les pairs et doit conduire à des ajustements lors du renouvellement général des conseillers prud’hommes du mandat 2022-2025, c’est-à-dire en 2026.
 
@@ -1066,7 +1023,6 @@ La commission nationale de discipline a rendu 17 décisions disciplinaires en qu
 
 <!-- p. 45 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 45 -->
 
 Afin d’accentuer la portée pédagogique et préventive des décisions rendues, celles-ci, une fois anonymisées, sont mises en ligne sur le site internet de la Cour de cassation.
 
@@ -1084,7 +1040,6 @@ L’organisation de la formation initiale des conseillers prud’hommes a été 
 
 <!-- p. 46 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 46 -->
 
 Le dispositif de formation initiale obligatoire est effectif depuis le 1er février 2018 pour les conseillers prud’hommes nommés à l’issue du renouvellement général de 2018100.
 
@@ -1104,7 +1059,6 @@ La formation en présentiel délivrée sous forme d’ateliers collectifs sur de
 
 <!-- p. 47 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 47 -->
 
 Le bilan de la formation initiale de la première session104 mentionne un taux de réalisation de la formation initiale des 7 303 conseillers prud’hommes nouvellement nommés pour la mandature 2018-21 de 98 %. L’absence de formation a conduit à considérer comme démissionnaires 157 conseillers prud’hommes. Les données fournies par l’ENM sur l’étalement de la première promotion formée en distanciel et en présentiel (cf. annexe n° 5) mettent en évidence un certain nombre de constats que ne relève pas le bilan mentionné ci-dessus.
 
@@ -1122,7 +1076,6 @@ Dans la perspective du renouvellement général des conseillers prud’hommes de
 
 <!-- p. 48 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 48 -->
 
 ###### Illustration de l’organisation mise en œuvre par l’ENM dans la perspective du renouvellement général des conseillers prud’hommes de 2023
 
@@ -1144,14 +1097,13 @@ La mise en place de la formation initiale obligatoire des nouveaux conseillers p
 
 <!-- p. 49 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 49 -->
 
 Le tableau ci-dessous permet de retracer les dépenses effectuées109 par l’ENM pour l’organisation de la formation initiale des conseillers prud’hommes.
 
 Tableau n° 7 :  Le coût de la formation initiale dispensée par l’ENM pour les conseillers
 
 <!-- tableau id=p049-t205 pages=49 -->
-prud’hommes sur la période 2016-2022
+- **Titre** : prud’hommes sur la période 2016-2022
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1161,9 +1113,9 @@ prud’hommes sur la période 2016-2022
 | Frais de mission | 0 | 6 730 | 48 256 | 16 905 | 4 585 | 3 521 | 79 997 |
 | Prestations diverses | 0 | 88 104 | 301 705 | 94 175 | 12 583 | 12 583 | 509 150 |
 | Total | 7 950 | 822 326 | 1 392 102 | 1 161 584 | 720 418 | 471 503 | 4 575 883 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données ENM)
+- **Source** : Cour des comptes (données ENM)
+<!-- /tableau -->
 
 Entre la préfiguration de la formation initiale lancée en février 2018 et l’année 2022 (année de préparation du prochain renouvellement des conseillers prud’hommes en 2023), le coût pour l’ENM est 4,6 M€110. En y incluant les vacations pour les conseillers du collège employeur et les conseillers du collège salarié sans emploi ainsi que les remboursements des salaires aux employeurs pour les conseillers du collège salarié (cinq jours de formation de sept heures, soit trente-cinq heures), d’un montant total de 3,0 M€111, le coût total de la formation initiale est de 7,6 M€ pour l’ensemble des conseillers de la mandature 2018-2022, hors frais de déplacement pour la formation en présentiel. Ce coût est relativement faible comparé au coût annuel de la formation continue (cf. infra), d’autant plus qu’il comprend le remboursement des salaires des conseillers salariés et le versement des vacations des autres conseillers, qui ne sont pas compris dans le coût de la formation continue.
 
@@ -1171,7 +1123,6 @@ Entre la préfiguration de la formation initiale lancée en février 2018 et l�
 
 <!-- p. 50 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 50 -->
 
 ###### 3.3.1.3 L’évaluation de la formation initiale
 
@@ -1193,7 +1144,6 @@ Conformément aux dispositions de l’article L. 1442-1 du code du travail, l’
 
 <!-- p. 51 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 51 -->
 
 ###### 3.3.2.1 L’organisation générale de la formation continue
 
@@ -1213,7 +1163,6 @@ Le montant de la subvention du ministère du travail sur la durée de la convent
 
 <!-- p. 52 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 52 -->
 
 La subvention fait l’objet chaque année de trois versements : le premier est effectué lors de la notification de l’arrêté financier correspondant à 50 % des formations prévues ; et le deuxième constitue un versement intermédiaire s’il est constaté qu’à la date du 30 septembre de l’année le nombre de formations réalisé dépasse 50 % des formations prévues (correspondant au premier versement). Le solde est versé au premier trimestre de l’année suivante après réception et acceptation par le ministère du rapport retraçant les dernières formations dispensées (entre le 1er octobre et le 1er décembre), accompagnés des feuilles d’émargement, et après réception du rapport annuel de stage et du compte rendu financier provisoire. Le solde est calculé à partir du au nombre de jours-hommes de formations effectivement dispensés.
 
@@ -1224,7 +1173,7 @@ Le tableau ci-dessous retrace l’évolution des subventions sur la période 201
 Tableau n° 8 : Subventions allouées par le ministère du travail aux organismes de formation
 
 <!-- tableau id=p052-t466 pages=52 -->
-pour la période 2016-2021 (M€)
+- **Titre** : pour la période 2016-2021 (M€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2016-2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1232,9 +1181,9 @@ pour la période 2016-2021 (M€)
 | Associations syndicales | 3,64 | 3,43 | 5,35 | 5,66 | 5,45 | 4,75 | 28,28 |
 | Associations professionnelles | 1,72 | 1,51 | 2,22 | 2,63 | 2,73 | 1,31 | 12,12 |
 | Total | 5,48 | 5,05 | 7,9 | 8,73 | 8,51 | 6,39 | 42,06 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGT
+- **Source** : Cour des comptes d’après données DGT
+<!-- /tableau -->
 
 ###### 3.3.2.3 Le suivi et l’évaluation de la formation continue par la DGT
 
@@ -1244,20 +1193,19 @@ Tous les documents et informations censés être transmis ne le sont pas ou sont
 
 <!-- p. 53 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 53 -->
 
 Pour ce qui concerne les données quantitatives (jours-stagiaires), la DGT contrôle les feuilles d’émargement par rapport au programme prévisionnel. Le tableau ci-dessous retrace le nombre total de jours-homme de formation et le nombre moyen de jours de formation par conseiller pour l’année 2019 pour chacun des deux collèges.
 
 <!-- tableau id=p053-t186 pages=53 -->
-Tableau n° 9 :  Volume de formation par collège pour l’année 2019
+- **Titre** : Tableau n° 9 :  Volume de formation par collège pour l’année 2019
 
 |  | Collège employeur | Collège salarié | Ensemble |
 | --- | --- | --- | --- |
 | Jours-hommes de formation dispensés | 12 635 | 27 345 | 39 980 |
 | Nombre moyen de jours de formation par conseiller* | 2,1 | 4,5 | 3,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données DGT Note : (*) en prenant en compte tous les conseillers, qu’ils aient ou non bénéficié d’une formation
+- **Source** : Cour des comptes (données DGT Note : (*) en prenant en compte tous les conseillers, qu’ils aient ou non bénéficié d’une formation
+<!-- /tableau -->
 
 Le nombre de jours-hommes de formation dispensés pour le collège salarié est deux fois plus élevé que celui pour le collège employeur. Si la moyenne de jours-hommes de formation pour le collège salarié est satisfaisante par rapport à la moyenne d’ensemble, il n’en est rien pour le collège employeur qui a un nombre moyen de jours de formation insuffisant. Cette situation laisse supposer que les conseillers du collège salarié sont mieux formés que ceux du collège employeur.
 
@@ -1271,7 +1219,6 @@ Plus largement, la question des enjeux de formation continue des conseillers pru
 
 <!-- p. 54 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 54 -->
 
 Enfin, en matière budgétaire, la préoccupation de la DGT est de veiller à l’adéquation des plans de formation de chaque organisme avec la répartition des sièges de conseillers prud’hommes.
 
@@ -1293,7 +1240,6 @@ Les modalités d’indemnisation des conseillers prud’hommes prévues par le c
 
 <!-- p. 55 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 55 -->
 
 Lorsque le conseiller prud’homme appartient au collège employeur, il est rémunéré au taux de vacation horaire fixé à 8,40 € bruts lorsque les activités prud’homales sont exercées avant 8 heures et après 18 heures (ou s’il a cessé ses activités). Lorsque les conseillers prud’hommes exercent leur activité prud’homale aux horaires habituels d’activité, c’est-à-dire entre 8 heures et 18 heures, ils perçoivent des vacations au taux double (16,80 € bruts). Il est d’ailleurs difficile de comprendre pourquoi certains conseillers, âgés de plus de 70 ans, perçoivent des vacations au taux double alors qu’ils devraient avoir, du fait de leur âge, le statut de retraité.
 
@@ -1311,7 +1257,6 @@ Par ailleurs, le faible niveau d’indemnisation ne permet pas de compenser, pou
 
 <!-- p. 56 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 56 -->
 
 Pour les deux collèges, les conseillers prud’hommes sont affiliés au régime général de la sécurité sociale120 et paient la part salariale des cotisations, ramenant l’indemnisation de leur vacation horaire à 6,76 € et 13,52 € net.
 
@@ -1320,7 +1265,7 @@ Par ailleurs, les conseillers prud’hommes sont indemnisés de leurs frais de t
 Les dépenses correspondant aux remboursements des salaires maintenus des conseillers prud’hommes, des vacations et des remboursements de frais de déplacements sont supportées par le budget régional du ressort de chaque cour d’appel121. Le circuit de transmission des fiches de vacations, de remboursement des salaires maintenus, des états frais de déplacement entre le greffe du CPH et le service administratif régional (SAR) donne régulièrement lieu à un décalage dans le temps (et du retard) dans le paiement des conseillers prud’hommes122.
 
 <!-- tableau id=p056-t323 pages=56 -->
-Tableau n° 10 :  Retard de paiement des indemnités versés au conseillers prud’hommes
+- **Titre** : Tableau n° 10 :  Retard de paiement des indemnités versés au conseillers prud’hommes
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 (S1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1328,9 +1273,9 @@ Tableau n° 10 :  Retard de paiement des indemnités versés au conseillers prud
 | Paiements au titre de l'année N-1 (M€) | 0,00 | 3,62 | 2,68 | 2,96 | 3,63 |
 | Nombre moyen de mois au titre de N-1 payés en N |  | 4,4 | 3,5 | 5,5 | 4,6 |
 | Retard de paiement (mois) |  | 2,4 | 1,5 | 3,5 | 2,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données de paie) Note : le nombre normal de mois au titre de N-1 payés en N devrait être deux (le mois de novembre devrait être payé fin janvier et celui de décembre fin février). Le retard de paiement est donc compris entre 1,5 et 3,5 mois
+- **Source** : Cour des comptes (données de paie) Note : le nombre normal de mois au titre de N-1 payés en N devrait être deux (le mois de novembre devrait être payé fin janvier et celui de décembre fin février). Le retard de paiement est donc compris entre 1,5 et 3,5 mois
+<!-- /tableau -->
 
 L’évolution des dépenses de vacations et de remboursement aux employeurs des salaires maintenus des conseillers prud’hommes sur la période 2016-2021 (cf. tableau ci-dessous) résulte des journées indemnisées au titre de la formation obligatoire dispensée par l’ENM à partir de 2018 ; du passage en titre 2 au 1er janvier 2018 avec en corollaire une revalorisation du taux de vacation des conseillers prud’hommes (de 7,10 € à 8,40 € brut) ; de la diminution du nombre d’affaires portées devant les CPH ; ainsi qu’en 2020 de la baisse d’activité en raison de la crise sanitaire.
 
@@ -1338,21 +1283,20 @@ L’évolution des dépenses de vacations et de remboursement aux employeurs des
 
 <!-- p. 57 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 57 -->
 
 Tableau n° 11 : Évolution des dépenses de vacations et de remboursement aux employeurs des
 
 <!-- tableau id=p057-t120 pages=57 -->
-salaires maintenus des conseillers prud’hommes (M€)
+- **Titre** : salaires maintenus des conseillers prud’hommes (M€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Paiement vacations | 8,88 | 8,53 | 9,98 | 13,87 | 8,46 | 12,16 |
 | Remboursement aux employeurs des salaires maintenus | 10,14 | 7,98 | 7,64 | 8,25 | 7,68 | 7,13 |
 | Total | 19,02 | 16,52 | 17,61 | 22,12 | 16,14 | 19,29 |
-<!-- /tableau -->
 
-Source : DSJ Note : les vacations correspondent aux indemnités des conseillers du collège employeur et, lorsqu’ils sont sans activité professionnelle ou lorsqu’ils exercent leurs activités prud’homales e dehors des heures de traval, aux indemnités des conseillers du collège salarié.
+- **Source** : DSJ Note : les vacations correspondent aux indemnités des conseillers du collège employeur et, lorsqu’ils sont sans activité professionnelle ou lorsqu’ils exercent leurs activités prud’homales e dehors des heures de traval, aux indemnités des conseillers du collège salarié.
+<!-- /tableau -->
 
 D’une manière générale, l’indemnisation des conseillers prud’hommes est perçue comme symbolique, et plus particulièrement pour les vacations attribuées aux conseillers du collège employeur (et aux conseillers du collège salariés lorsqu’il sont indemnisés par des vacations).
 
@@ -1370,7 +1314,6 @@ Le dispositif d’indemnisation des conseillers prud’hommes ne pouvant en aucu
 
 <!-- p. 58 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 58 -->
 
 ## 4 LES DIFFICULTES PERSISTANTES DES CONSEILS DE PRUD’HOMMES
 
@@ -1390,7 +1333,6 @@ En premier lieu, certaines dispositions n’ont pas été ou ont très peu été
 
 <!-- p. 59 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 59 -->
 
 -l’absence de réel suivi de la mise en œuvre de la réforme, au-delà de la mission de suivi réalisée en 2017 par Mme. Christine Rostand124, qui avait eu une appréciation favorable de la réforme. En effet, l’élan initié par cette mission ne semble pas avoir été poursuivi ; - l’arrêt des juridictions en 2020 lors de la crise sanitaire, qui a suivi le renouvellement des conseillers de 2018. Cet arrêt a pu casser les nouvelles dynamiques.
 
@@ -1410,10 +1352,9 @@ Le plan annuel de performance du programme 166 – justice judiciaire, qui finan
 
 <!-- p. 60 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 60 -->
 
 <!-- tableau id=p060-t107 pages=60 -->
-Tableau n° 12 :  délai moyen de traitement des procédures civiles, hors procédures courtes (mois)
+- **Titre** : Tableau n° 12 :  délai moyen de traitement des procédures civiles, hors procédures courtes (mois)
 
 |  | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1424,14 +1365,14 @@ Tableau n° 12 :  délai moyen de traitement des procédures civiles, hors proc�
 | Contentieux de la protection | 6,3 | 7,9 | 6,0,0 | 7,0 | 6,5 | 5,5 |
 | Conseils de prud’hommes | 16,4 | 18,1 | 15,5 | 17,0 | 16,5 | 15,0 |
 | Tribunaux de commerce | 9,0 | 9,5 | 8,7 | 9,0 | 8,5 | 8,0 |
-<!-- /tableau -->
 
-Source : indicateur 1.1 du PAP 2022 du programme 166 – justice judicaire
+- **Source** : indicateur 1.1 du PAP 2022 du programme 166 – justice judicaire
+<!-- /tableau -->
 
 Tableau n° 13 :  délai théorique d'écoulement du stock des procédures (du point de vue du citoyen)
 
 <!-- tableau id=p060-t390 pages=60 -->
-(mois)
+- **Titre** : (mois)
 
 |  | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1439,15 +1380,14 @@ Tableau n° 13 :  délai théorique d'écoulement du stock des procédures (du p
 | Tribunaux judiciaires | 10,5 | 14,4 | 10,3 | 11,5 | 10,5 | 9,5 |
 | Conseils de prud'hommes | 15,7 | 25,7 | 15,2 | 16,0 | 15,0 | 14,0 |
 | Cour d'assises | 12,3 | 19,8 | 12,0 | 13,0 | 12,0 | 11,5 |
-<!-- /tableau -->
 
-Source : indicateur 1.4 du PAP 2022 du programme 166 – justice judicaire
+- **Source** : indicateur 1.4 du PAP 2022 du programme 166 – justice judicaire
+<!-- /tableau -->
 
 Les indicateurs relatifs aux conseils de prud’hommes ne reflètent que partiellement les performances de la justice prud’homale car ils excluent la procédure en appel et ne rendent pas compte de la qualité des décisions. Les deux principaux aspects de la performance de la justice prud’homale sont développés ci-après : la durée des procédures, y compris en appel, et la qualité des décisions rendues.
 
 <!-- p. 61 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 61 -->
 
 ###### 4.2.1 La durée des procédures
 
@@ -1467,7 +1407,6 @@ Le nombre des affaires nouvelles a pourtant fortement et régulièrement diminu�
 
 <!-- p. 62 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 62 -->
 
 Graphique n° 7 :  Évolution du nombre des affaires nouvelles par an
 
@@ -1478,7 +1417,7 @@ Cette diminution, expliquée par les différentes réformes intervenues depuis 2
 De plus, la proportion d’affaires qui donnent lieu à une décision du bureau de conciliation et d’orientation, dont les délais de traitement sont plus courts que ceux des bureaux de jugement, avec ou sans départage, a fortement augmentée depuis 2016 (cf. tableau ci-dessous).
 
 <!-- tableau id=p062-t476 pages=62 -->
-Tableau n° 14 :  nombre d’affaires selon la formation de jugement
+- **Titre** : Tableau n° 14 :  nombre d’affaires selon la formation de jugement
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1488,15 +1427,14 @@ Tableau n° 14 :  nombre d’affaires selon la formation de jugement
 | Formations avec départage | 15 123 | 15 893 | 12 531 | 10 414 | 8 567 |
 | Total | 172 423 | 155 005 | 116 615 | 108 086 | 79 213 |
 | Part des décisions du BCO | 6,9 % | 8,0 % | 9,2 % | 10,4 % | 13,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données Références statistiques justice)
+- **Source** : Cour des comptes (données Références statistiques justice)
+<!-- /tableau -->
 
 Plusieurs facteurs peuvent être à l’origine de cet écart entre la situation constatée et la situation qui était attendue, sans que de réelles études puissent apporter une explication objective : la réforme de la conciliation et de la mise en état, non maîtrisée, n’a pas produit les effets escomptés ; les affaires sont, depuis les différentes réformes, plus complexes (cf. infra) ;
 
 <!-- p. 63 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 63 -->
 
 la nécessité de déposer une requête introductive d’instance selon un modèle, particulièrement difficile à établir (cf. supra), a découragé les salariés dont l’affaire, d’un niveau de complexité peu élevé, représentait un enjeu faible ; et enfin, l’organisation des CPH fait que la répartition des affaires, et la rédaction des jugements, est concentrée sur quelques conseillers, ce qui peut donner lieu à des retards dès lors que l’un de ces conseillers rencontre des difficultés.
 
@@ -1514,7 +1452,6 @@ Cette durée moyenne des affaires varie ainsi de 5,5 (Lure126) à 30,1 mois (Sai
 
 <!-- p. 64 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 64 -->
 
 ###### 4.2.1.2 Des durées excessives à l’origine d’un coût pour l’État
 
@@ -1532,7 +1469,6 @@ Les taux d’appel contre les décisions des conseils de prud’hommes sont, par
 
 <!-- p. 65 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 65 -->
 
 ###### 4.2.2.1 Des taux d’appel stabilisés à un niveau encore très élevé
 
@@ -1541,7 +1477,7 @@ Après une augmentation jusqu’en 2014131, le taux des appels contre les décis
 Tableau n° 15 :  Évolution des taux d’appel des décisions sur le fond, du nombre de demandes et de
 
 <!-- tableau id=p065-t203 pages=65 -->
-décisions en appel
+- **Titre** : décisions en appel
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1560,12 +1496,11 @@ Comme le montre le tableau suivant, le taux d’appel des jugements est plus él
 
 <!-- p. 66 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 66 -->
 
 Tableau n° 16 :  Nombre et taux de décisions CPH en appel selon l'année de décision CPH et la
 
 <!-- tableau id=p066-t119 pages=66 -->
-formation ayant rendu la décision
+- **Titre** : formation ayant rendu la décision
 
 |  | Formations paritaires › Nb | Formations paritaires › Taux d'appel | Formations de départage › Nb | Formations de départage › Taux d'appel | Toutes formations › Nb | Toutes formations › Taux d'appel " |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1577,9 +1512,9 @@ formation ayant rendu la décision
 | 2015 | 44 698 | 62,1% | 9 767 | 72,6% | 54 465 | 63,8% |
 | 2016 | 42 852 | 59,5% | 9 093 | 70,3% | 51 945 | 61,2% |
 | Moyenne 2010-2016 | 43 091 | 61,1% | 9 095 | 67,7% | 52 186 | 62,2% |
-<!-- /tableau -->
 
-Source : DACS
+- **Source** : DACS
+<!-- /tableau -->
 
 ###### 4.2.2.2 Les jugements en appel mettent en évidence une légère amélioration de la qualité des jugements de premier ressort
 
@@ -1587,12 +1522,11 @@ Parmi les indicateurs de qualité de la justice en première instance, figurent,
 
 <!-- p. 67 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 67 -->
 
 Tableau n° 17 :  Nature des décisions en appel selon l'année de décision CPH et la formation ayant
 
 <!-- tableau id=p067-t158 pages=67 -->
-rendu la décision (%)
+- **Titre** : rendu la décision (%)
 
 |  |  |  | 2010 › % | 2010 › % › sur les DSD | 2011 › % | 2011 › % › sur les DSD | 2012 › % | 2012 › % › sur les DSD | 2013 › % | 2013 › % › sur les DSD | 2014 › % | 2014 › % › sur les DSD | 2015 › % | 2015 › % › sur les DSD | 2016 › % | 2016 › % › sur les DSD | moyenne › % | moyenne › % › sur les DSD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1622,9 +1556,9 @@ rendu la décision (%)
 | ›› |  | Confirmation totale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ›› | demande |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › |  | total | 67,3 | 100,0 | 69,4 | 100,0 | 72,2 | 100,0 | 72,3 | 100,0 | 71,6 | 100,0 | 70,2 | 100,0 | 70,0 | 100,0 | 70,5 | 100,0 |
-<!-- /tableau -->
 
-Source : DACS Note :  * décision statuant sur la demande ** radiation, désistement, irrecevabilité, retrait du rôle…
+- **Source** : DACS Note : * décision statuant sur la demande ** radiation, désistement, irrecevabilité, retrait du rôle…
+<!-- /tableau -->
 
 Les décisions faisant intervenir les juges départiteurs sont confirmées plus fréquemment que lorsque les décisions sont rendues par une formation paritaire (35,0 % contre 29,0 %), mais la sélection des affaires traitées par les juges départiteurs (cf. ci-dessus) est probablement à l’origine d’un biais, rendant cette comparaison peu pertinente.
 
@@ -1632,7 +1566,6 @@ D’autres données fournies par la DACS permettent un examen de l’évolution 
 
 <!-- p. 68 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 68 -->
 
 Graphique n° 9 :  Évolution des taux d’infirmation et de confirmation totales des décisions des CPH
 
@@ -1674,7 +1607,6 @@ Plusieurs actions ont été identifiés et pourraient faire l’objet de plans d
 
 <!-- p. 69 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 69 -->
 
 - améliorer l’accompagnement des conseillers prud’hommes par un renforcement de la formation sur la procédure, et notamment sur la rédaction des motivations des jugements ainsi que l’utilisation de la bibliothèque de motivations133 et par la mentorisation des conseillers ayant encore peu d’expérience dans la rédaction des jugements par ceux plus expérimentés134 ;
 
@@ -1696,7 +1628,6 @@ Ces actions vont dans le sens d’un meilleur accompagnement des CPH que la Cour
 
 <!-- p. 70 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 70 -->
 
 Recommandation n° 6.  (DSJ, DACS) : faire un bilan de la mise en œuvre par les conseils de prud’hommes des modifications apportées en matière de conciliation et de mise en état des affaires et accompagner les conseillers prud’hommes par la diffusion de guides méthodologiques et de bonnes pratiques, ainsi que des notes d’analyse de jurisprudence.
 
@@ -1716,7 +1647,6 @@ Le programme Portalis rencontre des difficultés importantes, concrétisées par
 
 <!-- p. 71 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 71 -->
 
 Le programme annuel de performance (PAP) pour l’année 2020 prévoyait ainsi un déploiement du module permettant la gestion du contentieux prud’homal en CPH en 2020, prévision revue par le PAP pour l’année 2022, avec un déploiement annoncé pour cette même année. À l’automne 2022, le module CPH n’était déployé que sur trois sites pilotes137 et plusieurs prérequis restaient à satisfaire pour décider d’une date de généralisation. Dans l’attente de cette généralisation, le ministère a pris la décision d’augmenter à l’été 2022 le nombre de sites pilotes (nouveau CPH dans le même ressort de cour d’appel que les CPH avaient déjà déployés, CPH dans des ressorts dynamiques).
 
@@ -1734,7 +1664,6 @@ Il existe par ailleurs, dans les CPH, quelques postes informatiques mis à dispo
 
 <!-- p. 72 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 72 -->
 
 Le ministère de la justice a indiqué, lors de la phase de contradiction, que le portail documentaire de la chancellerie devrait être accessible par internet au premier trimestre 2023, et qu’ainsi les conseillers prud’hommes disposeront des circulaires et notes du ministère de la justice. Il précise aussi que depuis le 30 novembre 2022, les conseillers prud’hommes ont accès, avec leurs ordinateurs personnels ou ceux qui sont à leur disposition dans les CPH, à la nouvelle version de la base Lexis-Nexis, avec les différents outils permettant de les accompagner pour leur permettre de prendre en main cette base.
 
@@ -1752,7 +1681,6 @@ Pour Pharos comme pour le répertoire civil ; les remontées se font mensuelleme
 
 <!-- p. 73 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 73 -->
 
 Il n’existe aucune remontée d’information et donc de consolidation relative à la quantification de l’activité des conseillers prud’hommes, ce qui interdit toute étude sur ce sujet, tant en nombre d’affaires traitées et qu’en temps passé. Le périmètre restreint des informations statistiques publiées, ainsi que leur publication tardive, font que la direction générale du travail ne dispose que d’une information très réduite, ne lui permettant pas d’avoir une vision suffisante de l’activité de la justice prud’homale.
 
@@ -1772,7 +1700,6 @@ La justice prud’homale souffre pas ailleurs de la faiblesse des informations s
 
 <!-- p. 74 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 74 -->
 
 Recommandation n° 8.  (SG, DSJ) : donner aux conseillers prud’hommes l’accès à Portalis et aux bases documentaires nécessaires à leur mission dans le respect des règles de sécurité du ministère de la justice.
 
@@ -1794,7 +1721,6 @@ Pour leur part, les formulaires « papier » de saisine du CPH147 (pour un salar
 
 <!-- p. 75 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 75 -->
 
 Enfin matière d’accueil physique, l’information accessible aux justiciables varie d’un ressort à un autre en fonction de l’organisation judiciaire territoriale. Le service d’accueil unique du justiciable (SAUJ149) n’est pas toujours compétent en matière de justice prud’homale. Un accueil est effectué mais il renvoie systématiquement sur le CPH en donnant des informations partielles (délivrance des formulaires de saisine). À Bordeaux, le service d’accueil unique du justiciable du tribunal judiciaire n’effectue aucune fonction d’accueil du CPH et le public s’y présentant est renvoyé vers la cour d’appel qui abrite le CPH, où l’accueil du CPH est pris en charge par le guichet unique de greffe (GUG) . À Colmar, le SAUJ renvoie les personnes directement vers le CPH qui n’est pas localisé au tribunal judiciaire ni d’ailleurs à la cour d’appel. A l’inverse, dans le cas de la cité judicaire de Dijon, le SAUJ fonctionne bien car le CPH est localisé au sein de la cité judiciaire et il peut donner les informations sur la saisine du CPH ou le déroulement d’une affaire.
 
@@ -1808,7 +1734,6 @@ Selon les données communiquées par la direction générale du travail, 4 250 d
 
 <!-- p. 76 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 76 -->
 
 annuel de performance annexé au projet de loi de finances pour 2022 prévoit une dépense de 3,71 M€ au titre de l’indemnisation des défenseurs syndicaux152.
 
@@ -1817,7 +1742,7 @@ Le rapport du Sénat de 2019 indiquait qu’aucune donnée précise ne permet de
 Tableau n° 18 :  Indemnisations de l’activité des défenseurs syndicaux par l’agence de services et de
 
 <!-- tableau id=p076-t273 pages=76 -->
-paiement (ASP) sur la période 2018 à 2021 (€)
+- **Titre** : paiement (ASP) sur la période 2018 à 2021 (€)
 
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -1826,9 +1751,9 @@ paiement (ASP) sur la période 2018 à 2021 (€)
 | Sous-total | 342 021 | 443 065 | 291 091 | 377 139 |
 | Frais de gestion | 230 602 | 139 281 | 126 583 | 140 038 |
 | Total | 572 623 | 582 346 | 417 674 | 517 177 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGT
+- **Source** : Cour des comptes d’après données DGT
+<!-- /tableau -->
 
 Au regard des prévisions de dépenses, le dispositif de défenseur syndical est très peu utilisé. L’intervention des défenseurs syndicaux154 est complémentaire à l’aide juridictionnelle, elle aussi peu utilisée en matière de justice prud’homale155.
 
@@ -1838,7 +1763,6 @@ Par ailleurs, la sincérité budgétaire du dispositif d’indemnisation des dé
 
 <!-- p. 77 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 77 -->
 
 ### 4.5 Une modification de la répartition des postes de conseillers entre sections et conseils pour 2023 imparfaite
 
@@ -1862,7 +1786,6 @@ Les options retenues par le groupe de travail ont été les suivantes :
 
 <!-- p. 78 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 78 -->
 
 - aucun conseil de prud’hommes n’était supprimé. Mais cette hypothèse n’a été retenue que postérieurement au début des travaux.
 
@@ -1884,21 +1807,20 @@ Cette proposition a été présentée par le DSJ aux chefs de cour en novembre 2
 
 <!-- p. 79 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 79 -->
 
 Tableau n° 19 :  Distribution des sections en fonction du nombre d’affaires nouvelles par an et par
 
 <!-- tableau id=p079-t119 pages=79 -->
-conseiller (nombre de sections par tranche de nombre d’affaires)
+- **Titre** : conseiller (nombre de sections par tranche de nombre d’affaires)
 
 |  | Moins de 5 | 5 à 10 | 10 à 15 | 15 à 20 | 20 à 25 | 25 et plus | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Situation jusqu’en 2022 | 492 | 330 | 152 | 40 | 5(*) | 3(*) | 1 022 |
 | Situation proposée par le groupe de travail | 288 | 541 | 38 | 6 | 1(**) | 2(**) | 886 |
 | Situation résultant du décret d’août 2021 | 427 | 505 | 75 | 12 | 1(***) | 2(***) | 1 022 |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes d’après données DSJ Notes : le nombre d’affaires nouvelles est celui constaté en moyenne sur la période 2017-2019 * sections activités diverses (CPH de Bobigny et de Bayonne), commerce (CPH de Villeneuve-Saint-Georges et Toulouse), encadrement (CPH de Nanterre) et industrie (CPH de Créteil, Charleville-Mézières et Riom) ** sections industrie des CPH de Lyon, Créteil et Riom *** sections industrie des CPH de Créteil, Charleville-Mézières et Riom
+- **Source** : calculs Cour des comptes d’après données DSJ Notes : le nombre d’affaires nouvelles est celui constaté en moyenne sur la période 2017-2019 * sections activités diverses (CPH de Bobigny et de Bayonne), commerce (CPH de Villeneuve-Saint-Georges et Toulouse), encadrement (CPH de Nanterre) et industrie (CPH de Créteil, Charleville-Mézières et Riom) ** sections industrie des CPH de Lyon, Créteil et Riom *** sections industrie des CPH de Créteil, Charleville-Mézières et Riom
+<!-- /tableau -->
 
 Le tableau ci-dessus montre que cette nouvelle répartition des effectifs permet de diminuer le nombre de sections pour lesquelles le nombre d’affaires par conseiller était important. En revanche, le nombre de sections présentant un nombre de dossiers peu élevé par conseiller ne diminue que faiblement. De plus, il sera moins aisé de réunir les 210 sections ne comportant que trois conseillers par collège, l’absence de plus d’un conseiller ne permettant pas d’atteindre le quorum.
 
@@ -1912,7 +1834,6 @@ La modification apportée dans la répartition des conseillers entre sections et
 
 <!-- p. 80 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 80 -->
 
 Ce constat est amplifié par la diminution globale du nombre d’affaires qui s’est poursuivie depuis 2018, année de référence pour le calcul de la répartition des conseillers entre sections et conseils. Ainsi, les conseillers siégeant dans ces sections auront, du fait de la réduction du nombre d’affaires, une expérience moindre, alors que la complexification des affaires nécessite une compétence accrue.
 
@@ -1926,7 +1847,6 @@ Recommandation n° 9.  (DGT, DSJ) : engager la refonte de la carte des conseils 
 
 <!-- p. 81 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 81 -->
 
 # CONCLUSION
 
@@ -1940,7 +1860,6 @@ C’est pourquoi le ministère de la justice doit engager sans délai un plan de
 
 <!-- p. 82 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 82 -->
 
 # ANNEXES
 
@@ -1957,12 +1876,9 @@ C’est pourquoi le ministère de la justice doit engager sans délai un plan de
 
 <!-- p. 83 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 83 -->
-
-##### Annexe n° 1. Liste des sigles utilisés
 
 <!-- tableau id=p083-t137 pages=83 -->
-Annexe n° 1. Liste des sigles utilisés
+- **Titre** : Annexe n° 1. Liste des sigles utilisés
 
 |  |  |
 | --- | --- |
@@ -1994,7 +1910,6 @@ Annexe n° 1. Liste des sigles utilisés
 
 <!-- p. 84 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 84 -->
 
 ##### Annexe n° 2. Les tribunaux de commerce
 
@@ -2024,7 +1939,6 @@ La loi du 18 novembre 2016 portant modernisation de la justice du XXIème siècl
 
 <!-- p. 85 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 85 -->
 
 -la prescription d’une obligation de déclaration d’intérêts ; - la limitation du nombre de mandats dans un même tribunal (cf. ci-dessus) et la limitation d’âge à 75 ans pour siéger.
 
@@ -2036,18 +1950,14 @@ Alors que les juges consulaires remplissent leur mission bénévolement, les con
 
 <!-- p. 86 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 86 -->
 
 ##### Annexe n° 3. Logigramme de traitement des affaires
 
 <!-- p. 87 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 87 -->
-
-##### Annexe n° 4. Les juridictions à l’étranger traitant les affaires prud’homales
 
 <!-- tableau id=p087-t132 pages=87-88 -->
-Annexe n° 4. Les juridictions à l’étranger traitant les affaires prud’homales
+- **Titre** : Annexe n° 4. Les juridictions à l’étranger traitant les affaires prud’homales
 
 |  | Juridictions compétentes en droit du travail | Composition des formations de jugement | Modalités de désignation des juges non professionnels |
 | --- | --- | --- | --- |
@@ -2072,20 +1982,16 @@ Annexe n° 4. Les juridictions à l’étranger traitant les affaires prud’hom
 
 <!-- p. 88 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 88 -->
 
 Source : Extrait du rapport d’information du sénat (n°653,2018-2019)
 
 <!-- p. 89 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 89 -->
 
 ##### Annexe n° 5. Informations relatives à la formation initiale
 
-###### Tableau n°1 : Etalement de la formation initiale en présentiel et en distanciel pour la première promotion formée
-
 <!-- tableau id=p089-t186 pages=89 -->
-Tableau n°1 : Etalement de la formation initiale en présentiel et en distanciel pour la première promotion formée
+- **Titre** : Tableau n°1 : Etalement de la formation initiale en présentiel et en distanciel pour la première promotion formée
 
 | date distanciel validé | 2018 › Trimestre2 | 2018 › Tri-mestre3 | 2018 › Trimestr e4 | Total 2018 | 2019 › Trimestr e1 | 2019 › Trimestr e2 | Total 2019 | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2103,20 +2009,17 @@ Tableau n°1 : Etalement de la formation initiale en présentiel et en distancie
 | 2020 | 1 | 2 | 10 | 13 | 4 |  | 4 | 17 |
 | Trimestre1 | 1 | 2 | 10 | 13 | 4 |  | 4 | 17 |
 | Total général | 1170 | 1490 | 2986 | 5646 | 1441 | 61 | 1502 | 7148 |
-<!-- /tableau -->
 
-Source : Ecole nationale de la magistrature
+- **Source** : Ecole nationale de la magistrature
+<!-- /tableau -->
 
 Lecture du tableau croisé dynamique fait apparaître pour la promotion 1, i) la date de validation des ateliers en présentiel (colonnes) et ii) la date de validation de la formation en distanciel (lignes) étant précisé que la date retenue est celle de la date de l’établissement de l’attestation une fois les 3 modules validées.
 
 <!-- p. 90 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 90 -->
-
-###### Tableau n°2 : Le coût de l’organisation de la formation initiale dispensée par l’ENM pour les conseillers prud’hommes :
 
 <!-- tableau id=p090-t120 pages=90 -->
-Tableau n°2 : Le coût de l’organisation de la formation initiale dispensée par l’ENM pour les conseillers prud’hommes :
+- **Titre** : Tableau n°2 : Le coût de l’organisation de la formation initiale dispensée par l’ENM pour les conseillers prud’hommes :
 
 |  | 2016 2017 2018 2019 2020 2021 2022 Total général |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2150,20 +2053,17 @@ Tableau n°2 : Le coût de l’organisation de la formation initiale dispensée 
 | › Impression 10 460 supports de formation |  |  | 29 408 |  |  |  |  | 29 408 |
 | TOTAL prestation diverses | - | 88 104 | 301 705 | 94 175 | 12 583 | 12 583 | 12 583 | 521 733 |
 | TOTAL CPH | 7 950 | 822 326 | 1 392 102 | 1 161 584 | 720 418 | 471 503 | 249 496 | 4 825 378 |
-<!-- /tableau -->
 
-Source : École nationale de la magistrature
+- **Source** : École nationale de la magistrature
+<!-- /tableau -->
 
 <!-- p. 91 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 91 -->
 
 ###### Méthodologie de calcul du coût de la formation initiale suivie par les conseillers en termes d’indemnités versées :
 
-###### Calcul de l’indemnité moyenne horaire :
-
 <!-- tableau id=p091-t158 pages=91 -->
-Calcul de l’indemnité moyenne horaire :
+- **Titre** : Calcul de l’indemnité moyenne horaire :
 
 |  |  |  |
 | --- | --- | --- |
@@ -2187,14 +2087,13 @@ Indemnité moyenne horaire x nbre d’heures de formation x nombre de conseiller
 
 <!-- p. 92 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 92 -->
 
 ##### Annexe n° 6. Informations relatives à la formation continue
 
 Tableau n° 20 :  Dépôt des documents mentionnés dans les conventions quadriennales 2018-2021
 
 <!-- tableau id=p092-t184 pages=92 -->
-pour l’année 2019 et dépôt du rapport d’évaluation sur la période quadriennale
+- **Titre** : pour l’année 2019 et dépôt du rapport d’évaluation sur la période quadriennale
 
 | Organismes de formation | Rapport de stage | Comptes annuels (bilan et compte de résultat) | Compte-rendu financiers | Rapport d'évaluation (2018-2021) |
 | --- | --- | --- | --- | --- |
@@ -2222,16 +2121,15 @@ pour l’année 2019 et dépôt du rapport d’évaluation sur la période quadr
 | ›› IFP-PME | X | X |  |  |
 | EDS-MEDEF |  |  |  |  |
 | › APFEES-UDES | X | X |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (situation à septembre 2022)
+- **Source** : Cour des comptes (situation à septembre 2022)
+<!-- /tableau -->
 
 <!-- p. 93 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 93 -->
 
 <!-- tableau id=p093-t114 pages=93 -->
-Tableau n° 21 : Détail des subventions versées par organismes (période 2016-2022)
+- **Titre** : Tableau n° 21 : Détail des subventions versées par organismes (période 2016-2022)
 
 | Organismes de formation | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2265,18 +2163,17 @@ Tableau n° 21 : Détail des subventions versées par organismes (période 2016-
 | › AFPEB | 40 824 | 59 523 | 8 785 |  |  |  | 109 132 |
 | Sous-total | 1 686 274 | 1 491 624 | 2 206 162 | 2 589 779 | 2 695 566 | 1 337 652 | 12 007 057 |
 | Total général | 5 352 727 | 5 015 132 | 7 777 461 | 8 627 009 | 8 311 986 | 6 329 398 | 41 413 713 |
-<!-- /tableau -->
 
-Source : données fournies par la DGT (situation à septembre 2022)
+- **Source** : données fournies par la DGT (situation à septembre 2022)
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 94 -->
 
 Tableau n° 22 :  Nombre de conseillers formés pour les organismes ayant la capacité d’en faire le
 
 <!-- tableau id=p094-t120 pages=94 -->
-recensement
+- **Titre** : recensement
 
 | Organismes de formation | 2018 | 2019 | 2020 | 2021 | janv-juil. 2022 | 2018 - juil. 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2305,16 +2202,15 @@ recensement
 | › EDS-MEDEF | 1 115 | 1 004 | 731 | 849 | 431 | 1952 |
 | APFEES-UDES |  |  |  |  |  |  |
 | Total | 3 625 | 3 396 | 2 095 | 2745 | non significatif | non significatif |
-<!-- /tableau -->
 
-Source : d’après les éléments fournis par la DGT (situation à septembre 2022)
+- **Source** : d’après les éléments fournis par la DGT (situation à septembre 2022)
+<!-- /tableau -->
 
 <!-- p. 95 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 95 -->
 
 <!-- tableau id=p095-t107 pages=95 -->
-Tableau n° 23 : bilan quantitatif de la formation continue pour l’année 2019
+- **Titre** : Tableau n° 23 : bilan quantitatif de la formation continue pour l’année 2019
 
 | Organismes de formation | Employeur / salarié | nb stagiaires | nb jours jormation | coût | nb j / stagiaire | Coût / jour | nbre sessions de formations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2345,18 +2241,15 @@ Tableau n° 23 : bilan quantitatif de la formation continue pour l’année 2019
 | › EDS-MEDEF E 5 870 |  |  | 6 483 | 1 045 140,00 | 1,10 | 161,20 | 401 |
 | › IFP-PME E 1 964 |  |  | 4 687 | 944 430,50 | 2,39 | 201,50 | 156 |
 | Total 19 139 |  |  | 42 100 | 8 198 034,25 | 2,20 | 194,73 | 1 657 |
-<!-- /tableau -->
 
-Source : Cour des comptes (d’après documents DGT – situation à septembre 2022)
+- **Source** : Cour des comptes (d’après documents DGT – situation à septembre 2022)
+<!-- /tableau -->
 
 <!-- p. 96 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 96 -->
-
-###### Estimation du nombre moyen de jours de formation par conseiller d’après les éléments connus et fournis dans les conventions :
 
 <!-- tableau id=p096-t139 pages=96 -->
-Estimation du nombre moyen de jours de formation par conseiller d’après les éléments connus et fournis dans les conventions :
+- **Titre** : Estimation du nombre moyen de jours de formation par conseiller d’après les éléments connus et fournis dans les conventions :
 
 |  |  |  |
 | --- | --- | --- |
@@ -2369,13 +2262,12 @@ Estimation du nombre moyen de jours de formation par conseiller d’après les �
 | Taux de vacance |  | 8% |
 | › | Nbre de conseillers effectifs | 13 351 |
 | ›› Nb de j moyen / conseiller |  | 3,15 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données DGT)
+- **Source** : Cour des comptes (données DGT)
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 98 -->
 
 ##### Annexe n° 7. Principales publications de la SDSE et du pôle Pharos portant sur la justice prud’homale
 
@@ -2391,7 +2283,6 @@ Les principales publications de la SDSE et du pôle Pharos portant sur la justic
 
 <!-- p. 99 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 99 -->
 
 ##### Annexe n° 8. Le formulaire « papier » de saisine du conseil de prud’hommes
 
@@ -2433,7 +2324,6 @@ Le formulaire de saisine du conseil de prud’hommes (« Requête aux fins de sa
 
 <!-- p. 100 -->
 <!-- entete-page: LES CONSEILS DE PRUD’HOMMES -->
-<!-- pied-page: 100 -->
 
 ###### Les termes sont pour certains ambigus ou peu intelligibles :
 

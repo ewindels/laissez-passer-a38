@@ -35,7 +35,6 @@ errata: []
 # POUVOIRS PUBLICS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -340,10 +339,8 @@ La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 20
 
 ### ANALYSE DES DÉPENSES PAR ACTION
 
-### Action I : Contrôle des normes
-
 <!-- tableau id=p028-t423 pages=28 -->
-Action I : Contrôle des normes
+- **Titre** : Action I : Contrôle des normes
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -352,10 +349,8 @@ Action I : Contrôle des normes
 
 La prévision budgétaire a été dépassée (6,93%), du fait de la mise en œuvre de la révision constitutionnelle du 23 juillet 2008 et la création de la question prioritaire de constitutionnalité (QPC), tant par l’augmentation des effectifs (traitements et charges sociales) que par l’acquisition des outils nécessaires.
 
-### Action II : Élections
-
 <!-- tableau id=p028-t565 pages=28 -->
-Action II : Élections
+- **Titre** : Action II : Élections
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -364,10 +359,8 @@ Action II : Élections
 
 Le contentieux électoral n’a pas fait l’objet d’une dotation en 2010, année sans élection nationale.
 
-### Action III : Relations extérieures
-
 <!-- tableau id=p028-t683 pages=28 -->
-Action III : Relations extérieures
+- **Titre** : Action III : Relations extérieures
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -379,10 +372,8 @@ Dans la même logique que l’action I, cette dotation a été dépassée (+10,7
 <!-- p. 29 -->
 <!-- entete-page: PLR 2010 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 29 -->
 
-### Action IV : Entretien et travaux
-
 <!-- tableau id=p029-t144 pages=29 -->
-Action IV : Entretien et travaux
+- **Titre** : Action IV : Entretien et travaux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |

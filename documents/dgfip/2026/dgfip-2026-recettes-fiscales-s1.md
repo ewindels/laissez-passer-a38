@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 Septembre 2026 DGFIP Statistiques N° 49
 
@@ -43,7 +42,6 @@ La catégorie des autres impôts et taxes (dont les taxes sur les assurances ou 
 La hausse des impôts sur la consommation entre le S1 2025 et le S1 2026 est de 2,4 %. Elle est notamment portée par l’augmentation de 3,2 % (soit +3,3 Md€) de la TVA nette. Celle-ci résulte d’une hausse des recettes brutes de 3,7 Md€, légèrement diminuée par une augmentation des remboursements et dégrèvements de 0,4 Md€.
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 DGFiP Statistiques La collecte des recettes fiscales par la DGFiP au 1er semestre 2026 N° 49 — SEPTEMBRE 2026
 
@@ -68,7 +66,6 @@ La hausse des impôts sur les revenus des ménages et des sociétés s’expliqu
 L’imposition sur le capital est en nette augmentation au S1 2026 par rapport au S1 2025 (+4,0 %), principalement en raison de la hausse des droits de mutation à titre onéreux (DMTO) (+7,3 %). Cette augmentation de 0,7 Md€ s’explique principalement par une forte hausse de ces recettes au T1 2026 par rapport au T1 2025 (+11,5 %), associée à deux facteurs. En premier lieu, le marché de l’immobilier ancien a continué de progresser au T1 2026 avec une augmentation des volumes de transactions sur lesquels sont assis les DMTO. En effet, fin mars 2026, le nombre de transactions réalisées au cours des 12 derniers mois continue d’augmenter, s’établissant à 952 000, après un point bas à 833 000 en août 2024 (Insee). En
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 DGFiP Statistiques La collecte des recettes fiscales par la DGFiP au 1er semestre 2026 N° 49 — SEPTEMBRE 2026 second lieu, les départements ont eu la possibilité1 à partir du 1er avril 2025 d’augmenter leur taux global des DMTO de 4,5 à 5 % du prix de vente des logements, ce qui a participé à cette hausse entre le T1 2025 et le T1 2026.
 
@@ -91,14 +88,11 @@ Les recettes de taxe sur les transactions financières affectées au budget de l
 [^1]: 1 Possibilité ouverte par l’article 116 de la loi de finances pour 2025.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 DGFiP Statistiques La collecte des recettes fiscales par la DGFiP au 1er semestre 2026 N° 49 — SEPTEMBRE 2026
 
-# Tableau 1 : Recettes fiscales semestrielles et annuelles collectées par la DGFiP
-
 <!-- tableau id=p004-t093 pages=4 -->
-Tableau 1 : Recettes fiscales semestrielles et annuelles collectées par la DGFiP
+- **Titre** : Tableau 1 : Recettes fiscales semestrielles et annuelles collectées par la DGFiP
 
 |  | Données au 1er semestre › S1 2025 (Md€) | Données au 1er semestre › S1 2026 (Md€) | Données au 1er semestre › Évol. (%) | Données au 1er semestre › Contribution à l’évol. (points de %) | Données annuelles › 2025 (Md€) | Données annuelles › Poids du 1er semestre 2025 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -138,12 +132,11 @@ Tableau 1 : Recettes fiscales semestrielles et annuelles collectées par la DGF
 | › Taxe sur les transactions financières | 1,0 | 1,5 | 53,7 | 0,2 | 2,5 | 40,0 |
 | › Taxe sur les rachats d'action | 0,3 | 0,2 | -41,6 | 0,0 | 0,5 | 60,0 |
 | › Remboursements et dégrèvements (hors TVA, IR, IS) | -6,9 | -6,9 | -0 | 0,0 | -15 | 46,0 |
+
+- **Source** : DGFiP, données budgétaires. * Net des remboursements et dégrèvements ns : non significatif. Note : La contribution à l’évolution des recettes d’une imposition particulière est mesurée par l’évolution des recettes de celle-ci pondérée par son poids dans les recettes totales. La somme des contributions des différentes impositions égale l’évolution des recettes totales, ici 3,7%. Les calculs d’évolution sont réalisés à partir des montants exprimés en M€.
 <!-- /tableau -->
 
-Source : DGFiP, données budgétaires. * Net des remboursements et dégrèvements ns : non significatif. Note : La contribution à l’évolution des recettes d’une imposition particulière est mesurée par l’évolution des recettes de celle-ci pondérée par son poids dans les recettes totales. La somme des contributions des différentes impositions égale l’évolution des recettes totales, ici 3,7%. Les calculs d’évolution sont réalisés à partir des montants exprimés en M€.
-
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 DGFiP Statistiques La collecte des recettes fiscales par la DGFiP au 1er semestre 2026 N° 49 — SEPTEMBRE 2026
 

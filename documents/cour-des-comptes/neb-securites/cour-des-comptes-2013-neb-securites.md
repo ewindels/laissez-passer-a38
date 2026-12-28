@@ -80,10 +80,8 @@ errata:
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
 
-# Synthèse
-
 <!-- tableau id=p004-t221 pages=4 -->
-Synthèse
+- **Titre** : Synthèse
 
 |  |  |
 | --- | --- |
@@ -186,7 +184,7 @@ Ce mouvement préfigure les réaménagements qui interviendront au sein de la mi
 ###### 1 - Une exécution qui reste dans le cadre des ouvertures initiales
 
 <!-- tableau id=p010-t335 pages=10 -->
-Le tableau ci-après reprend les principaux mouvements ayant affecté l’exécution au cours de l’exercice.
+- **Titre** : Le tableau ci-après reprend les principaux mouvements ayant affecté l’exécution au cours de l’exercice.
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -248,7 +246,7 @@ Le tableau ci-après reprend les données d’exécution des deux principaux pro
 <!-- entete-page: MISSION SECURITE 13 -->
 
 <!-- tableau id=p013-t192 pages=13 -->
-Dépenses de la mission Sécurité, en CP, de 2011 à 2013
+- **Titre** : Dépenses de la mission Sécurité, en CP, de 2011 à 2013
 
 |  |  |  |  | Mission |
 | --- | --- | --- | --- | --- |
@@ -368,7 +366,7 @@ La progression des autorisations ouvertes en loi de finances initiale apparaît 
 Progression 2012-2013 des autorisations de crédits en loi de finances
 
 <!-- tableau id=p019-t199 pages=19 -->
-initiale
+- **Titre** : initiale
 
 |  | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | Progression › AE | Progression › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -425,10 +423,8 @@ La gestion en cours d’exercice a été marquée par les fortes tensions sur le
 
 a) Le programme 176-Police nationale
 
-###### Détail de l’exécution du programme 176-Police nationale en 2013
-
 <!-- tableau id=p022-t221 pages=22 -->
-Détail de l’exécution du programme 176-Police nationale en 2013
+- **Titre** : Détail de l’exécution du programme 176-Police nationale en 2013
 
 | En M€ | AE | CP | dont titre 2 |
 | --- | --- | --- | --- |
@@ -466,10 +462,8 @@ En cours d'exercice, une demande de dégel de la mise en réserve hors titre 2 a
 
 b) Le programme 152-Gendarmerie nationale
 
-###### Détail de l’exécution du programme 152-Gendarmerie nationale en 2013
-
 <!-- tableau id=p024-t230 pages=24 -->
-Détail de l’exécution du programme 152-Gendarmerie nationale en 2013
+- **Titre** : Détail de l’exécution du programme 152-Gendarmerie nationale en 2013
 
 | En M€ | AE | CP | dont titre 2 |
 | --- | --- | --- | --- |
@@ -512,10 +506,8 @@ Le responsable de programme avait à exécuter les dépenses du titre 2 pour la 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Détail de l’exécution du programme 207-Sécurité et éducation routières
-
 <!-- tableau id=p026-t239 pages=26 -->
-Détail de l’exécution du programme 207-Sécurité et éducation routières
+- **Titre** : Détail de l’exécution du programme 207-Sécurité et éducation routières
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -550,7 +542,7 @@ Aucun type de crédits n’a été dispensé de gel au sein de la mission. Le ta
 Proportion des crédits gelés en 2013 par rapport à la loi de finances
 
 <!-- tableau id=p027-t296 pages=27 -->
-initiale (hors surgel de février 2013)
+- **Titre** : initiale (hors surgel de février 2013)
 
 | Programmes | + | Proportion de la réserve initiale par rapport à la LFI › T2 | Proportion de la réserve initiale par rapport à la LFI › HT2 | Proportion du gel IPH par rapport à la LFI › T2 | Proportion du gel IPH par rapport à la LFI › HT2 | Proportion de la réserve totale par rapport à la LFI › T2 | Proportion de la réserve totale par rapport à la LFI › HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -572,7 +564,7 @@ Le tableau ci-après décrit l’intégralité des mouvements affectant la rése
 <!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t197 pages=28 -->
-Mouvements affectant la réserve au cours de l’exercice 2013
+- **Titre** : Mouvements affectant la réserve au cours de l’exercice 2013
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -617,10 +609,8 @@ Compte tenu de ces mouvements, la proportion des annulations et des restitutions
 <!-- p. 29 -->
 <!-- entete-page: MISSION SECURITE 29 -->
 
-###### Restitutions et annulations ayant affecté la réserve en 2013
-
 <!-- tableau id=p029-t188 pages=29 -->
-Restitutions et annulations ayant affecté la réserve en 2013
+- **Titre** : Restitutions et annulations ayant affecté la réserve en 2013
 
 |  |  |  |  | Proportion des restitutions | Proportion des restitutions | Proportion des annulations | Proportion des annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,10 +669,8 @@ Sur l’ensemble de la mission, aucune dépense habituelle de l’exercice 2013 
 
 Selon les services du CBCM, les charges à payer automatiques8 se sont élevées pour l’exercice à 15,56 M€ sur le programme 176 et 22,32 M€ sur le programme 152, soit un total de 37,88 M€ moins élevé qu’en 2012 (48,29 M€). Sur le programme 176, il s’est agi essentiellement de dépenses de fonctionnement courant dans les SGAP.
 
-###### Charges à payer automatiques des programmes 176 et 152
-
 <!-- tableau id=p032-t263 pages=32 -->
-Charges à payer automatiques des programmes 176 et 152
+- **Titre** : Charges à payer automatiques des programmes 176 et 152
 
 | (€) | Programme 176 | Programme 152 | Total |
 | --- | --- | --- | --- |
@@ -695,10 +683,8 @@ Charges à payer automatiques des programmes 176 et 152
 
 En intégrant les charges à payer supplémentaires et complémentaires9, et notamment les rappels de dépenses du titre 2, le total des charges à payer atteint 110,1 M€, un montant là encore en recul par rapport à l’exercice précédent (183,67 M€).
 
-###### Ensemble des charges à payer des programmes 176 et 152
-
 <!-- tableau id=p032-t416 pages=32 -->
-Ensemble des charges à payer des programmes 176 et 152
+- **Titre** : Ensemble des charges à payer des programmes 176 et 152
 
 | (€) | Programme 176 | Programme 152 | Total |
 | --- | --- | --- | --- |
@@ -733,7 +719,7 @@ Malgré cette hausse de la consommation de crédits du titre 2, la mission sous-
 Plafond d’emplois par programmes de la mission Sécurité et exécution
 
 <!-- tableau id=p034-t202 pages=34 -->
-en 201310
+- **Titre** : en 201310
 
 | En ETPT | 2011 | 2012 | 2013 | Evolution 2011/2013 |
 | --- | --- | --- | --- | --- |
@@ -782,7 +768,7 @@ Malgré une autorisation initiale favorable, le schéma d’emplois prévu n’e
 Programme 176. Schémas d’emplois prévu et exécuté en 2013 (hors
 
 <!-- tableau id=p036-t202 pages=36 -->
-transferts)
+- **Titre** : transferts)
 
 | Schéma d'emplois en ETP | Exécution 2011 | Exécution 2012 | LFI 2013 | Exécution 2013 |
 | --- | --- | --- | --- | --- |
@@ -812,10 +798,8 @@ La répartition par catégories d’emplois exécutés est conforme au tableau c
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Répartition des effectifs réalisés au programme 176 en 2013
-
 <!-- tableau id=p038-t190 pages=38 -->
-Répartition des effectifs réalisés au programme 176 en 2013
+- **Titre** : Répartition des effectifs réalisés au programme 176 en 2013
 
 | Catégorie d’emploi | Transferts de gestion 2012 | Réalisation 2012 | LFI 2013 | Transferts de gestion 2013 | Réalisation 2013 | Écart à la LFI2013 (après transferts) | Évolution des effectifs entre 2012 et 2013 (périmètre constant 2011) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -841,7 +825,7 @@ Au cours de l'exercice 2013, la direction générale de la gendarmerie nationale
 Programme 152. Schéma d’emplois prévu et exécuté en 2013 (hors
 
 <!-- tableau id=p039-t199 pages=39 -->
-transferts)
+- **Titre** : transferts)
 
 | Schéma d'emplois en ETP | Exécution 2011 | Exécution 2012 | LFI 2013 | Exécution 2013 |
 | --- | --- | --- | --- | --- |
@@ -860,10 +844,8 @@ La répartition des effectifs selon les catégories d'emploi est conforme au tab
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Répartition des effectifs réalisés au programme 152 en 2013
-
 <!-- tableau id=p040-t190 pages=40 -->
-Répartition des effectifs réalisés au programme 152 en 2013
+- **Titre** : Répartition des effectifs réalisés au programme 152 en 2013
 
 | Catégorie d’emploi | Transferts de gestion 2012 | Réalisation 2012 | LFI 2013 | Transferts de gestion 2013 | Réalisation 2013 | Écart à la LFI 2013 (après transferts) | Évolution des effectifs entre 2012 et 2013 (périmètre constant 2012) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -887,10 +869,8 @@ Une enveloppe de 31,5 M€ avait été également programmée au titre des mesur
 <!-- p. 41 -->
 <!-- entete-page: MISSION SECURITE 41 -->
 
-###### Exécution des mesures catégorielles du programme 152 en 2013
-
 <!-- tableau id=p041-t224 pages=41 -->
-Exécution des mesures catégorielles du programme 152 en 2013
+- **Titre** : Exécution des mesures catégorielles du programme 152 en 2013
 
 |  | Budgétisation (M€) | Exécution (M€) |
 | --- | --- | --- |
@@ -914,10 +894,8 @@ Cependant, il est rapidement apparu que ce schéma d'emplois ne pourrait être r
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Programme 207. Schéma d’emplois prévu et exécuté en 2013
-
 <!-- tableau id=p042-t191 pages=42 -->
-Programme 207. Schéma d’emplois prévu et exécuté en 2013
+- **Titre** : Programme 207. Schéma d’emplois prévu et exécuté en 2013
 
 | Schéma d'emplois en ETP | LFI 2013 | Exécution 2013 |
 | --- | --- | --- |
@@ -943,7 +921,7 @@ L'an passé, la Cour avait relevé qu’entre 2008 et 2012, les crédits du titr
 Evolution de l’effectif rémunéré et part des dépenses du titre 2 dans les programmes 176-Police nationale et 152-Gendarmerie nationale, de 2006
 
 <!-- tableau id=p043-t210 pages=43 -->
-à 2013
+- **Titre** : à 2013
 
 |  |  | 176-Police nationale › 2006 | 176-Police nationale › 2013 | 176-Police nationale › Evolution | 152-Gendarmerie nationale › 2006 | 152-Gendarmerie nationale › 2013 | 152-Gendarmerie nationale › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -977,10 +955,8 @@ Ainsi que l’attestent le tableau suivant et les graphiques qui en sont tirés,
 
 <!-- p. 45 -->
 
-#### Dépenses des titres 3 et 5 autorisées et exécutées (CP) pour les programmes 176 et 152 de 2008 à 2013
-
 <!-- tableau id=p045-t082 pages=45 -->
-Dépenses des titres 3 et 5 autorisées et exécutées (CP) pour les programmes 176 et 152 de 2008 à 2013
+- **Titre** : Dépenses des titres 3 et 5 autorisées et exécutées (CP) pour les programmes 176 et 152 de 2008 à 2013
 
 | En M€ |  | 2008 › LFI | 2008 › Exéc. | 2009 › LFI | 2009 › Exéc. | 2010 › LFI | 2010 › Exéc. | 2011 › LFI | 2011 › Exéc. | 2012 › LFI | 2012 › Exéc. | 2013 › LFI | 2013 › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,10 +1051,8 @@ En exécution, seuls les programmes 176-Police nationale et 207-Sécurité et é
 
 Crédits de paiement exécutés au titre du fonctionnement courant
 
-###### (catégorie 31) de 2011 à 2013, à périmètre courant
-
 <!-- tableau id=p048-t202 pages=48 -->
-(catégorie 31) de 2011 à 2013, à périmètre courant
+- **Titre** : (catégorie 31) de 2011 à 2013, à périmètre courant
 
 | En M€ | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 | Evolution 2012-2013 | Evolution 2011-2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1102,10 +1076,8 @@ MISSION SERCURITE 49
 
 Dépenses de fonctionnement courant (titre 31) autorisées et exécutées, de
 
-###### 2011 à 2012, pour la mission sécurité, à périmètre courant (en M€)
-
 <!-- tableau id=p049-t202 pages=49 -->
-2011 à 2012, pour la mission sécurité, à périmètre courant (en M€)
+- **Titre** : 2011 à 2012, pour la mission sécurité, à périmètre courant (en M€)
 
 | LFI 2011 | Exéc. 2011 | LFI 2012 | Exéc. 2012 | LFI 2013 | Exéc. 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1126,7 +1098,7 @@ Les dépenses du titre 5 de la mission ont été exécutées selon le tableau su
 Evolution des dépenses du titre 5 exécutées sur la mission Sécurité de
 
 <!-- tableau id=p050-t202 pages=50 -->
-2011 à 2013
+- **Titre** : 2011 à 2013
 
 | en Md€ | Exécution 2011 › AE | Exécution 2011 › CP | Exécution 2012 › AE | Exécution 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP | Evolution 2011-2013 (exécution CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,7 +1130,7 @@ La répartition de l’investissement s’est faite selon le tableau ci-après.
 Répartition des dépenses du titre 5 exécutées par le programme 176 en
 
 <!-- tableau id=p051-t380 pages=51 -->
-2013
+- **Titre** : 2013
 
 | En M€ | AE | CP | %CP |
 | --- | --- | --- | --- |
@@ -1181,7 +1153,7 @@ Le tableau ci-dessous retrace l’exécution des crédits LOPPSI en 2013.
 Ecarts entre prévision et exécution 2013 des crédits LOPSI pour le
 
 <!-- tableau id=p052-t202 pages=52 -->
-programme 176
+- **Titre** : programme 176
 
 | En M€ | LFI avant mise en réserve › AE | LFI avant mise en réserve › CP | Crédits disponibles › AE | Crédits disponibles › CP | Crédits exécutés › AE | Crédits exécutés › CP | % CP exécutés/LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1209,7 +1181,7 @@ b) Le programme 152-Gendarmerie nationale
 MISSION SERCURITE 53
 
 <!-- tableau id=p053-t224 pages=53 -->
-Prévision et exécution 2013 des dépenses du titre 5 du programme 152
+- **Titre** : Prévision et exécution 2013 des dépenses du titre 5 du programme 152
 
 | En M€ | + | Prévision en début d’exécution › AE | Prévision en début d’exécution › CP | Crédits exécutés › AE | Crédits exécutés › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1249,7 +1221,7 @@ Les dépenses d'intervention de la mission Sécurité recouvrent, selon les prog
 <!-- entete-page: MISSION SECURITE 55 -->
 
 <!-- tableau id=p055-t275 pages=55 -->
-Dépenses du titre 6 exécutées par la mission Sécurité de 2011 à 2013
+- **Titre** : Dépenses du titre 6 exécutées par la mission Sécurité de 2011 à 2013
 
 | En M€ | Exéc. 2011 › 176 | 152 | Exéc. 2012 › 176 | 152 | LFI 2013 › 176 | 152 | 207 | Exéc. 2013 › 176 | 152 | 207 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1266,10 +1238,8 @@ Les gestionnaires des programmes 152 et surtout 176 ont sur-exécuté leurs cré
 
 a) Le programme 176-Police nationale
 
-###### Dépenses du titre 6 exécutées par le programme 176 de 2011 à 2013
-
 <!-- tableau id=p055-t529 pages=55 -->
-Dépenses du titre 6 exécutées par le programme 176 de 2011 à 2013
+- **Titre** : Dépenses du titre 6 exécutées par le programme 176 de 2011 à 2013
 
 | Catégorie | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 |
 | --- | --- | --- | --- | --- |
@@ -1295,10 +1265,8 @@ De 2009 à 2013, les montants de crédits du titre 6 accordés et exécutés son
 
 Evolution des crédits du titre 6 autorisés et exécutés pour le programme
 
-###### 152, de 2009 à 2013
-
 <!-- tableau id=p056-t521 pages=56 -->
-152, de 2009 à 2013
+- **Titre** : 152, de 2009 à 2013
 
 | En M€ | + | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1319,7 +1287,7 @@ La consommation de crédits du titre 6, malgré un ressaut en 2012, atteint son 
 Mises en chantiers et livraisons d’Équivalents Unités Logement de 2008
 
 <!-- tableau id=p057-t247 pages=57 -->
-à 2013
+- **Titre** : à 2013
 
 | Année | Mises en chantier | Livraisons |
 | --- | --- | --- |
@@ -1337,10 +1305,8 @@ Les livraisons, correspondant à des opérations lancées au cours des exercices
 
 c) Le programme 207-Sécurité et éducation routières
 
-###### Evolution des dépenses du titre 6 du programme 207 de 2011 à 2013
-
 <!-- tableau id=p057-t452 pages=57 -->
-Evolution des dépenses du titre 6 du programme 207 de 2011 à 2013
+- **Titre** : Evolution des dépenses du titre 6 du programme 207 de 2011 à 2013
 
 | Catégorie | Exec. 2011 › AE | Exec. 2012 › AE | LFI 2013 › AE = CP | Exec. 2013 › AE | Exec. 2013 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1398,7 +1364,7 @@ Cannes-Ecluse. De ce fait, l'opérateur a vu son plafond d'emplois augmenter de 
 Les crédits budgétaires consacrés aux opérateurs ont suivi la même augmentation.
 
 <!-- tableau id=p060-t281 pages=60 -->
-Évolution des crédits affectés aux opérateurs, de 2011 à 2013
+- **Titre** : Évolution des crédits affectés aux opérateurs, de 2011 à 2013
 
 | Tous opérateurs de la mission | Exécution 2011 | Exécution 2012 | LFI 2013 | Exécution 2013 |
 | --- | --- | --- | --- | --- |
@@ -1482,10 +1448,8 @@ Les résultats fournis ne sont que des estimations. Ils ne seront consolidés qu
 
 A la clôture de l’exercice, les restes à payer sur les deux principaux programmes de la mission se décomposaient de la façon suivante.
 
-###### Restes à payer des programmes 176 et 152 au titre de 2013
-
 <!-- tableau id=p065-t256 pages=65 -->
-Restes à payer des programmes 176 et 152 au titre de 2013
+- **Titre** : Restes à payer des programmes 176 et 152 au titre de 2013
 
 | Programmes | Bascule des EJ et DP non soldés › [1] | Engagements › [2] | Dépenses › [3] | Restes à Payer fin 2013 › [4=1+2-3] |
 | --- | --- | --- | --- | --- |

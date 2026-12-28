@@ -296,10 +296,8 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -315,10 +313,8 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 | Total des AE consommées |  | 3 579 105 099 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t489 pages=17 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -337,10 +333,8 @@ La loi de transition énergétique pour la croissance verte prévoit que des app
 <!-- p. 18 -->
 <!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -359,20 +353,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p019-t274 pages=19 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2016 |  | 193 433 000 |  | 193 433 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p019-t382 pages=19 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,10 +374,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p020-t224 pages=20 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -405,10 +393,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p020-t479 pages=20 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -420,10 +406,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 21 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 21 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p021-t161 pages=21 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -434,7 +418,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p021-t403 pages=21 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -468,10 +452,8 @@ Afin de mettre en cohérence le niveau des dépenses et celui des recettes prév
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Soutien aux énergies renouvelables électriques
-
 <!-- tableau id=p023-t220 pages=23 -->
-ACTION N° 01 Soutien aux énergies renouvelables électriques
+- **Titre** : ACTION N° 01 Soutien aux énergies renouvelables électriques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -481,10 +463,8 @@ ACTION N° 01 Soutien aux énergies renouvelables électriques
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p023-t375 pages=23 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -498,7 +478,7 @@ Les fournisseurs historiques sont tenus de conclure des contrats d’achat de l�
 Dans sa délibération du 15 octobre 2015, la Commission de régulation de l’énergie prévoit que la production d’électricité renouvelable soutenue en 2016 par les mécanismes précités s’élève à environ 45 TWh, soit environ 9 % de la production d’électricité en France, pour un surcoût de 4 714,7 M€.
 
 <!-- tableau id=p023-t620 pages=23 -->
-Cette prévision est détaillée par filière dans le tableau suivant :
+- **Titre** : Cette prévision est détaillée par filière dans le tableau suivant :
 
 | 2016 | Production bénéficiant d’un dispositif de soutien (TWh) | Surcoût (M€) |
 | --- | --- | --- |
@@ -517,10 +497,8 @@ Compte tenu des régularisations de charges 2014, les charges de soutien aux én
 <!-- p. 24 -->
 <!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### ACTION N° 03 Soutien à l'injection de bio-méthane
-
 <!-- tableau id=p024-t193 pages=24 -->
-ACTION N° 03 Soutien à l'injection de bio-méthane
+- **Titre** : ACTION N° 03 Soutien à l'injection de bio-méthane
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -530,10 +508,8 @@ ACTION N° 03 Soutien à l'injection de bio-méthane
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p024-t349 pages=24 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -579,7 +555,7 @@ L’arrêté du 13 mai 2016, pris en application de l’article R.121-31 du code
 Suite à la délibération du 13 juillet 2016 de la Commission de régulation de l’énergie, l’arrêté a été amendé afin de prendre en compte le montant exact du déficit de compensation à fin 2015 et ainsi modifier légèrement l’annuité 2020 de remboursement du principal.
 
 <!-- tableau id=p026-t449 pages=26 -->
-Dans sa rédaction actuelle, l’échéancier de remboursement est le suivant :
+- **Titre** : Dans sa rédaction actuelle, l’échéancier de remboursement est le suivant :
 
 | En M€ | DEFICIT DE COMPENSATION restant dû au 31 décembre de l’année N – hors intérêts 2015 | REMBOURSEMENT EN PRINCIPAL du déficit précité par le compte d’affectation spéciale « Transition énergétique » | PAIEMENT DES INTERETS FUTURS associés au déficit précité par le budget général |
 | --- | --- | --- | --- |
@@ -652,10 +628,8 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -671,10 +645,8 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 | Total des AE consommées |  | 357 226 631 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t514 pages=28 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -693,10 +665,8 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 <!-- p. 29 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 29 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p029-t237 pages=29 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -715,20 +685,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p030-t274 pages=30 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2016 |  |  |  |  |  | 361 600 000 |  | 361 600 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p030-t382 pages=30 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,10 +706,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t224 pages=31 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,10 +725,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p031-t528 pages=31 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -776,10 +738,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 32 -->
 <!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p032-t161 pages=32 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -790,7 +750,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p032-t403 pages=32 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,10 +782,8 @@ Les crédits du programme 765 ont permis de payer l’intégralité de l’annui
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
-
 <!-- tableau id=p034-t220 pages=34 -->
-ACTION N° 01 Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
+- **Titre** : ACTION N° 01 Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -835,10 +793,8 @@ ACTION N° 01 Désendettement vis-à-vis des opérateurs supportant des charges 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p034-t375 pages=34 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -851,10 +807,8 @@ Conformément à l’échéancier défini par l’arrêté du 13 mai 2016, puis 
 
 Une partie des compensations aux autres opérateurs a également été imputée sur cette action. Ces montants s'élèvent à 6,2 M€ au total, dont 11/12e payés en 2016, soit 5,6 M€, correspondant aux régularisations positives entre charges prévisionnelles et constatées au titre de 2014 et aux frais financiers associés.
 
-### ACTION N° 02 Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE
-
 <!-- tableau id=p034-t636 pages=34 -->
-ACTION N° 02 Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE
+- **Titre** : ACTION N° 02 Versement au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la TICFE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -869,10 +823,8 @@ Aucun versement du CAS vers le budget général n'a été effectué en 2016 pour
 <!-- p. 35 -->
 <!-- entete-page: PLR 2016 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 35 -->
 
-### ACTION N° 03 Versements au profit de la CDC correspondant à des remboursements partiels de CSPE
-
 <!-- tableau id=p035-t162 pages=35 -->
-ACTION N° 03 Versements au profit de la CDC correspondant à des remboursements partiels de CSPE
+- **Titre** : ACTION N° 03 Versements au profit de la CDC correspondant à des remboursements partiels de CSPE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -882,10 +834,8 @@ ACTION N° 03 Versements au profit de la CDC correspondant à des remboursements
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p035-t318 pages=35 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

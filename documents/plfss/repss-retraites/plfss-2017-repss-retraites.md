@@ -30,7 +30,6 @@ errata: []
 # PLFSS 2017
 
 <!-- p. 3 -->
-<!-- pied-page: Programme "Retraites" • 3 -->
 
 ## SOMMAIRE
 
@@ -74,7 +73,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: 4 • Programme "Retraites" -->
 
 <!-- sommaire -->
   - Objectif n°2 : Améliorer la connaissance par les assurés de leurs droits à la retraite — p. 82
@@ -92,7 +90,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Programme "Retraites" • 5 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
@@ -124,7 +121,6 @@ Depuis 2014, des dispositions sont également entrées en vigueur pour renforcer
 
 <!-- p. 6 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 6 • Programme "Retraites" -->
 
 En outre, les années de formation sont mieux prises en compte : les jeunes se sont vu ouvrir la possibilité de racheter des trimestres au titre des années d’études à un tarif préférentiel. Par ailleurs, les droits à retraite des apprentis, jeunes en alternance ou en stages ont été renforcés. La réforme renforce également la solidarité à l’égard des personnes handicapées, en simplifiant l’accès à la retraite anticipée, et en ouvrant plus largement les mécanismes de solidarité pour les aidants familiaux (création d’une majoration de durée d’assurance et suppression de la condition de ressources de l’assurance vieillesse des parents au foyer pour les « aidants familiaux »). Elle améliore le niveau de pension des retraités agricoles et de leurs conjoints par l’attribution de droits supplémentaires à la retraite complémentaire et un assouplissement des conditions d’accès au minimum de pension.
 
@@ -192,7 +188,6 @@ Si la pauvreté est moins fréquente parmi les retraités que dans l’ensemble 
 
 <!-- p. 7 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "Retraites" • 7 -->
 
 L’ASPA et les anciennes prestations constitutives du minimum vieillesse ont fait l’objet d’une revalorisation exceptionnelle au 1er octobre 2014, qui porte ces minima à 800 € par mois pour une personne seule.
 
@@ -264,7 +259,6 @@ A fin 2015, les élargissements successifs du dispositif de retraite anticipée 
 
 <!-- p. 8 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 8 • Programme "Retraites" -->
 
 ### Objectif n° 2 : améliorer la connaissance par les assurés de leurs droits à la retraite
 
@@ -288,7 +282,6 @@ D’autres dispositifs visent également à assouplir la transition entre activi
 
 <!-- p. 9 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "Retraites" • 9 -->
 
 La retraite progressive permet aux assurés ayant atteint l’âge légal de départ à la retraite de liquider partiellement leurs droits à la retraite et de poursuivre une activité à temps partiel. Si le recours à ce dispositif est nettement moins élevé qu’au cumul emploi retraite, le Gouvernement en a assoupli l'accès, notamment en abaissant, de 62 ans à 60 ans, l’âge à partir duquel les assurés peuvent recourir à ce dispositif de transition entre l’activité et la retraite. Ainsi plus de 5 200 personnes en bénéficiaient en 2015, un nombre qui a doublé depuis 2012. Le PLFSS pour 2017 prévoit une extension de la retraite progressive aux salariés ayant plusieurs employeurs afin d’assurer une égalité de traitement, à niveau d’activité comparable, entre salariés relavant d’un ou de plusieurs employeur (assistantes maternelles, employés de services à la personne, etc.).
 
@@ -342,7 +335,6 @@ Depuis, la situation financière de la CNAV et du FSV s’est rétablie progress
 
 <!-- p. 10 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 10 • Programme "Retraites" -->
 
 ### Synthèse
 
@@ -372,14 +364,11 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 
 <!-- p. 13 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 13 -->
 
 ## LISTE DES INDICATEURS DE CADRAGE
 
-## ET DES PRODUCTEURS TECHNIQUES
-
 <!-- tableau id=p013-t144 pages=13 -->
-ET DES PRODUCTEURS TECHNIQUES
+- **Titre** : ET DES PRODUCTEURS TECHNIQUES
 
 | Indicateur | Producteur technique |
 | --- | --- |
@@ -409,7 +398,6 @@ ET DES PRODUCTEURS TECHNIQUES
 
 <!-- p. 14 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 14 • Programme "Retraites" -->
 
 ### Indicateur n°1 : Vieillissement de la population
 
@@ -481,7 +469,6 @@ En 2016, les plus de 60 ans représentaient 25 % de la population, soit une pers
 
 <!-- p. 15 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 15 -->
 
 Malgré une légère baisse depuis 2006 (-1 %), la part de la population âgée de 20 à 59 ans représente toujours plus de la moitié de la population française. L'âge moyen des Français atteint 41 ans au 1er janvier 2016 ; il était de 37,8 ans il y a vingt ans.
 
@@ -547,7 +534,6 @@ L’évolution du ratio de dépendance traduit le rapport du nombre d’individu
 
 <!-- p. 16 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 16 • Programme "Retraites" -->
 
 En 2015, la France se situe dans la moyenne de l’union européenne avec un ratio de 32,8 %. L’Allemagne et l’Italie affichent des ratios élevés, de respectivement, 35 % et 37 %. D’après les projections de l’OCDE, le ratio de dépendance français en 2075 devrait s’établir à 53,4, soit un niveau inférieur à la moyenne de l’union européenne (57,2). Ces ratios devraient en revanche être particulièrement importants en Allemagne, au Portugal et en Espagne. Ces trois pays devraient atteindre-des ratios supérieurs à 60 %.
 
@@ -557,7 +543,6 @@ Précisions méthodologiques Les données et analyses présentées dans cet indi
 
 <!-- p. 17 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 17 -->
 
 ### Indicateur n°2 : Effectif total de retraités
 
@@ -627,7 +612,6 @@ Le nombre de pensions versées par les régimes de retraite de base et compléme
 
 <!-- p. 18 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 18 • Programme "Retraites" -->
 
 Un tiers des retraités de droit direct, soit 5,1 millions de personnes, sont polypensionnés. La part de polypensionnés est plus élevée chez les hommes (38,5 % en 2014, contre 27,3 % chez les femmes) car ils ont généralement une carrière plus longue et donc une plus forte probabilité de changer de régime. En outre, davantage d’hommes exercent des métiers de travailleurs indépendants, or, la majorité des personnes affiliées au régime social des indépendants a également cotisé à d’autres régimes de base (le plus souvent au régime général) au cours de leur carrière.
 
@@ -675,7 +659,6 @@ Précisions méthodologiques Par « retraités de droit direct », on entend l�
 
 <!-- p. 19 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 19 -->
 
 ### Sous-indicateur n°2-2 : Effectif total de retraités et de nouveaux retraités (régime général)
 
@@ -743,7 +726,6 @@ En 2010, le nombre de départs à la retraite a augmenté par rapport à 2009 : 
 
 <!-- p. 20 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 20 • Programme "Retraites" -->
 
 Suite au relèvement progressif de l’âge légal de départ en retraite de 60 à 62 ans par la réforme de 2010 pour les générations nées entre 1951 et 1955, le flux des départs à la retraite du régime général connaît depuis 2011 des évolutions non linéaires d’une année sur l’autre.
 
@@ -829,7 +811,6 @@ Source : Prisme (échantillon 1/20e du SNSP et prévisions pour l’année 2015)
 
 <!-- p. 21 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 21 -->
 
 On peut identifier deux modes de liquidation principaux : la liquidation à taux plein et la liquidation à taux réduit (c'est-à-dire avec décote). Néanmoins, il existe plusieurs sous-catégories au sein de ceux qui partent à la retraite au taux plein.
 
@@ -853,7 +834,6 @@ Les effectifs de nouveaux retraités sont comptabilisés par date d'effet (corre
 
 <!-- p. 22 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 22 • Programme "Retraites" -->
 
 ### Indicateur n°3 : Nombre de bénéficiaires des pensions de réversion
 
@@ -929,7 +909,6 @@ En 2015, on observe une forte hausse du nombre d'attributions qui s'établissent
 
 <!-- p. 23 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 23 -->
 
 Les effectifs de bénéficiaires - en stock - d’une pension de réversion sont en augmentation continue depuis plusieurs années : une progression supérieure à 2 % par an depuis 2004 sous l’effet des entrées plus dynamiques avant un léger ralentissement depuis 2008 (environ + 1,7 % en 2008 et 2009). Ce dynamisme s’explique en partie par la possibilité pour les assurés des générations du baby boom de bénéficier dès à présent d’un droit dérivé. En 2015 les effectifs ont augmenté de + 0,4 %, contre + 0,1 % en 2014.
 
@@ -941,7 +920,6 @@ Précisions méthodologiques Les données présentées ici portent sur le seul r
 
 <!-- p. 24 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 24 • Programme "Retraites" -->
 
 ### Sous-indicateur n°3-2 : Nombre de bénéficiaires de pensions de réversion, tous régimes
 
@@ -1065,10 +1043,9 @@ Les femmes sont nettement plus nombreuses à bénéficier d’un droit dérivé 
 
 <!-- p. 25 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 25 -->
 
 <!-- tableau id=p025-t069 pages=25 -->
-L’attribution d’une pension de réversion lors du décès du conjoint est conditionnée à plusieurs critères :
+- **Titre** : L’attribution d’une pension de réversion lors du décès du conjoint est conditionnée à plusieurs critères :
 
 |  | Base (régime général) | Complémentaire (AGIRC-ARRCO) |
 | --- | --- | --- |
@@ -1082,7 +1059,6 @@ Précisions méthodologiques Le modèle ANCETRE (Actualisation annuelle par Cala
 
 <!-- p. 26 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 26 • Programme "Retraites" -->
 
 ### Indicateur n°4 : Répartition des âges de départ à la retraite par génération
 
@@ -1160,13 +1136,11 @@ D’une génération à l’autre, l’âge de départ en retraite peut évoluer
 
 <!-- p. 27 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 27 -->
 
 Précisions méthodologiques Les données présentées ici (échantillon interrégimes des retraités 1997, 2001, 2004, 2008 et 2012) sont produites par la direction de la recherche, des études, de l’évaluation et des statistiques (DREES). Elles ne couvrent que les assurés nés en France par souci de comparabilité, les EIR antérieurs à 2004 ne portant que sur ce champ. L’âge de départ à la retraite n’est pas nécessairement égal à l’âge de cessation d’activité : une personne peut avoir quitté le marché du travail avant de liquider ses droits à la retraite, et se retrouver dans une autre situation d’inactivité dans la période intermédiaire (préretraite, chômage en dispense de recherche d’emploi, etc.) ; à l’inverse, il est également possible de continuer à exercer une activité après la liquidation des droits à la retraite (cumul emploi-retraite). C’est la raison pour laquelle l’âge moyen de départ des fonctionnaires militaires est particulièrement bas, autour de 45 ans, alors même que la très grande majorité d’entre eux continue d’exercer une activité par la suite, notamment dans le secteur privé. Enfin, lorsque l’assuré a cotisé à plusieurs régimes de retraite pendant sa carrière, l’âge de départ en retraite considéré ici est celui du premier droit liquidé.
 
 <!-- p. 28 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 28 • Programme "Retraites" -->
 
 ### Indicateur n°5 : Nombre de bénéficiaires d'un dispositif dérogatoire (longues carrières, handicap, amiante, pénibilité, inaptitude ou invalidité)
 
@@ -1210,7 +1184,6 @@ La loi du 20 janvier 2014 a prévu un nouvel élargissement du champ des trimest
 
 <!-- p. 29 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 29 -->
 
 Pour la fonction publique, la mesure de retraite anticipée est progressivement entrée en vigueur entre le 1er janvier 2005 et le 1er janvier 2008 : le départ à 59 ans est possible depuis le 1er janvier 2005, celui à 58 ans depuis le 1er juillet 2006, le départ à 56 et 57 ans a été ouvert à compter du 1er janvier 2008. Les conditions exigées en termes de durées validées et cotisées sont identiques à celles requises au régime général.
 
@@ -1225,9 +1198,9 @@ Pour la fonction publique, la mesure de retraite anticipée est progressivement 
 | Fonction Publique Territoriale | 7 343 | 1 871 | 1 973 | 2 129 | 3 973 | 7 685 | 10 410 | 11 945 | 36% |
 | Fonction Publique Hospitalière | 2 210 | 528 | 540 | 564 | 1 192 | 2 350 | 3 203 | 3 555 | 17% |
 | Fonction Publique d'État | 2 786 | 914 | 772 | 882 | 2 915 | 6 287 | 7 320 | 7 537 | 15% |
-<!-- /tableau -->
 
-Source : CNAV, RSI, MSA, CNRACL et FPE (champ : pensions civiles). Note : le nombre total de départs ne peut s’obtenir en sommant les flux des régimes du fait de doubles comptes ; la part des nouveaux retraités est calculée sur les données 2015. * Y compris VFU depuis 2014.
+- **Source** : CNAV, RSI, MSA, CNRACL et FPE (champ : pensions civiles). Note : le nombre total de départs ne peut s’obtenir en sommant les flux des régimes du fait de doubles comptes ; la part des nouveaux retraités est calculée sur les données 2015. * Y compris VFU depuis 2014.
+<!-- /tableau -->
 
 Au régime général, le nombre de départs en retraite anticipée a fluctué sensiblement depuis la mise en place du dispositif en 2004, où l’on recensait 113 100 bénéficiaires. Les flux de bénéficiaires sont restés supérieurs à 100 000 jusqu’en 2008 et ont chuté de près de 80 % en 2009, en raison du durcissement des possibilités de régularisation de cotisations arriérées qui permettaient à de nombreux assurés de bénéficier du dispositif de retraite anticipée, mais également de l’allongement de la durée d’assurance requise. Certains départs se sont toutefois reportés sur l’année suivante et expliquent le quasi-doublement du nombre de départs en retraite anticipée constaté en 2010. Sur l’année 2011, le nombre de retraites anticipées n’a que très légèrement diminué, s’établissant à 41 000 départs.
 
@@ -1239,7 +1212,6 @@ Dans la fonction publique, le nombre de bénéficiaires de la retraite anticipé
 
 <!-- p. 30 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 30 • Programme "Retraites" -->
 
 #### Retraites au titre de l’amiante
 
@@ -1251,9 +1223,9 @@ La réforme des retraites de 2010 a instauré un dispositif maintenant le dépar
 | Hommes | 1 243 | 5 100 | 4 674 | 4 622 | 5 110 |
 | Femmes | 251 | 1 180 | 1 031 | 1 042 | 1 207 |
 | Ensemble | 1 494 | 6 280 | 5 705 | 5 664 | 6 317 |
-<!-- /tableau -->
 
-Source : CNAV. Champ : régime général.
+- **Source** : CNAV. Champ : régime général.
+<!-- /tableau -->
 
 #### Retraites anticipées « handicap »
 
@@ -1272,15 +1244,14 @@ La loi de 2014 a assoupli l'accès à la retraite anticipée pour handicap en ab
 | MSA salariés agricoles | 67 | 79 | 122 | 114 | 89 | 110 | 120 | 236 | 355 | 363 | 401 | 0,4% |
 | Fonction Publique Territoriale |  |  |  | 158 | 98 | 109 | 118 | 133 | 156 | 192 | 187 | 0,6% |
 | Fonction Publique Hospitalière |  |  |  | 62 | 49 | 45 | 47 | 40 | 49 | 57 | 47 | 0,2% |
-<!-- /tableau -->
 
-Source : CNAV, RSI, MSA, CNRACL. Note : la part des nouveaux retraités est calculée sur les données 2015.
+- **Source** : CNAV, RSI, MSA, CNRACL. Note : la part des nouveaux retraités est calculée sur les données 2015.
+<!-- /tableau -->
 
 Après une forte progression en 2005 suite à l’ouverture du dispositif, le nombre de bénéficiaires a augmenté jusqu’en 2008 pour atteindre un pic de près de 1 300 retraités entrant dans le dispositif. Suite à l’augmentation de la durée d’assurance requise pour le bénéfice du taux plein appliquée à partir de 2009, les départs à la retraite anticipée pour handicap ont diminué pour se stabiliser à environ 1 060 assurés par an de 2009 à 2011. En 2012, une nette progression du nombre d’assurés bénéficiant du dispositif a été observée, avec près de 2000 nouveaux retraités, en lien avec la loi du 9 novembre 2010 qui a ouvert le champ de la retraite anticipée « handicap » aux assurés bénéficiant de la RQTH. En
 
 <!-- p. 31 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 31 -->
 
 2013 la hausse s’est poursuivie pour atteindre 2386 attributions ; ce nombre est resté stable en 2014 avec 2376 attributions. En 2015, une augmentation de 20,6 % du nombre d’attributions a été observée, soit 2 866 attributions.
 
@@ -1297,16 +1268,16 @@ La réforme des retraites de 2010 a introduit le recul progressif de l’âge l�
 - rythmes de travail, comme le travail de nuit, le travail en équipes successives alternantes ou encore le travail répétitif caractérisé par la répétition d’un même geste.
 
 <!-- tableau id=p031-t383 pages=31 -->
-Ce dispositif ne concerne pas le RSI, ni les régimes de la fonction publique.
+- **Titre** : Ce dispositif ne concerne pas le RSI, ni les régimes de la fonction publique.
 
 | Retraites au titre de l’incapacité permanente (dispositif loi 2010) | 2011 | 2012 | 2013 | 2014 | 2015 | % de nouveaux retraités |
 | --- | --- | --- | --- | --- | --- | --- |
 | Régime général | 983 | 3 025 | 3 388 | 3 078 | 3 227 | 0,5% |
 | MSA salariés agricoles | 179 | 649 | 855 | 858 | 882 | 0,8% |
 | MSA exploitants agricoles | 52 | 226 | 323 | 319 | 335 | 1,0% |
-<!-- /tableau -->
 
-Source : CNAV. Champ : régime général. Note : la part des nouveaux retraités est calculée sur les données 2015. En 2015, 3 227 retraites ont été attribuées au titre de l’incapacité permanente pour 4 386 demandes déposées au régime général (un certain nombre de demandes a été rejeté, mais d’autres peuvent être en cours d’attribution). Les rejets sont principalement liés aux avis rendus par les médecins conseil lors des passages en commission afin de reconnaître le taux d’incapacité. Sur les 13 701 attributions entre 2011 et 2015, 72 % ont concerné des assurés présentant un taux d’incapacité permanente égal ou supérieur à 20 %.
+- **Source** : CNAV. Champ : régime général. Note : la part des nouveaux retraités est calculée sur les données 2015. En 2015, 3 227 retraites ont été attribuées au titre de l’incapacité permanente pour 4 386 demandes déposées au régime général (un certain nombre de demandes a été rejeté, mais d’autres peuvent être en cours d’attribution). Les rejets sont principalement liés aux avis rendus par les médecins conseil lors des passages en commission afin de reconnaître le taux d’incapacité. Sur les 13 701 attributions entre 2011 et 2015, 72 % ont concerné des assurés présentant un taux d’incapacité permanente égal ou supérieur à 20 %.
+<!-- /tableau -->
 
 Globalement, la durée d’assurance des retraités bénéficiant d’un départ anticipé au titre de l’incapacité permanente est relativement élevée. Parmi les retraités partis à ce titre entre 2011 et 2015, près de 68 % des hommes et 79 % des femmes avaient validé suffisamment de trimestres pour obtenir le taux plein par la durée. Leur pension moyenne est supérieure de près de 20 % à celle perçue par les retraités des générations 1951 et 1954 partis en retraite à l’âge légal avant le 31 décembre 2015. Environ 19 % d’entre eux bénéficient du minimum contributif, soit une proportion comparable à celle constatée parmi les prestataires des générations 1951 à 1954, partis en retraite à l’âge légal entre 2011 et 2015 (22 %).
 
@@ -1316,7 +1287,6 @@ Les régimes de la fonction publique prévoient en revanche deux dispositifs vis
 
 <!-- p. 32 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 32 • Programme "Retraites" -->
 
 <!-- tableau id=p032-t054 pages=32 -->
 | Retraites anticipées pour catégories "active" et "insalubre" | 2011 | 2012 | 2013 | 2014 | 2015 | % de nouveaux retraités |
@@ -1324,9 +1294,9 @@ Les régimes de la fonction publique prévoient en revanche deux dispositifs vis
 | Fonction Publique Territoriale | 1 886 | 1 559 | 1 964 | 2 001 | 2 097 | 6,3% |
 | Fonction Publique Hospitalière | 11 696 | 8 906 | 10 304 | 9 974 | 9 455 | 45,0% |
 | Fonction Publique d'État |  | 12 425 | 13 556 | 13 626 | 12 918 | 25,3% |
-<!-- /tableau -->
 
-Source : CNRACL et FPE (champ : pensions civiles). Note : la part des nouveaux retraités est calculée sur les données 2015.
+- **Source** : CNRACL et FPE (champ : pensions civiles). Note : la part des nouveaux retraités est calculée sur les données 2015.
+<!-- /tableau -->
 
 Enfin, la loi du 20 janvier 2014 a instauré à compter du 1er janvier 2015, un compte de prévention de la pénibilité (C2P), destiné aux salariés du régime général et du régime agricole exposés à un ou plusieurs facteurs de risques professionnels. Le compte est alimenté d’un point par trimestre d'exposition (deux points en cas d'exposition simultanée à plusieurs facteurs d'exposition) dans la limite de 100 points pour l’ensemble de la carrière du salarié. Le salarié pourra ensuite utiliser les points acquis, pour suivre une formation visant à lui permettre d'occuper un emploi « moins pénible », pour travailler à temps partiel, ou encore pour partir à la retraite de façon anticipée (dans la limite de deux années). Un point ouvre droit à 25 heures de formation professionnelle, dix points à trois mois d’activité à mi-temps sans réduction de salaire ou à un trimestre de majoration de durée d’assurance. Pour les assurés nés à partir de 1960, les 10 à 20 premiers points sont réservés à la formation. L'assuré qui a droit de partir à la retraite avant l'âge légal au titre d'autres dispositifs (retraite anticipée pour carrière longue, retraite anticipée pour assurés handicapés, retraite pour pénibilité) peut choisir le dispositif dont il souhaite bénéficier. A fin juin 2016, environ 510 000 salariés ont été déclarés exposés à au moins un facteur de risque.
 
@@ -1353,15 +1323,14 @@ Les départs en retraite au titre de l’invalidité concernent les titulaires d
 | en % de l’ensemble des nouvelles pensions | 9,9% | 10,2% | 10,1% | 10,3% | 10,9% | 10,7% | 9,5% | 7,1% | 7,0% | 6,6% | 6,4% |
 | Substituées à une pension d’invalidité | 35 809 | 46 049 | 48 650 | 48 787 | 50 718 | 49 898 | 33 919 | 29 480 | 41 147 | 41 540 | 38 767 |
 | en % de l’ensemble des nouvelles pensions | 5,8% | 6,4% | 6,3% | 6,6% | 7,3% | 7,1% | 5,7% | 5,2% | 6,0% | 6,5% | 5,9% |
-<!-- /tableau -->
 
-Source : CNAV. Champ : régime général. Lecture : 6,4% des pensions attribuées en 2015 ont été attribuées au titre de l’inaptitude, 5,9 % ont été substituées à des pensions d’invalidité. Note : hors retraite pour taux d’incapacité permanente de 50 % (extension apportée en janvier 2015).
+- **Source** : CNAV. Champ : régime général. Lecture : 6,4% des pensions attribuées en 2015 ont été attribuées au titre de l’inaptitude, 5,9 % ont été substituées à des pensions d’invalidité. Note : hors retraite pour taux d’incapacité permanente de 50 % (extension apportée en janvier 2015).
+<!-- /tableau -->
 
 Au régime général, les départs au titre de l’inaptitude ou de l'invalidité suivent globalement la même évolution : une baisse significative des bénéficiaires entre 2011 et 2012, une augmentation en 2013 puis de nouveau une baisse en 2014 et 2015. Ces à-coups traduisent l’effet du recul de l’âge légal appliqué à partir de 2011, qui engendre des « creux » au cours desquels aucun assuré n’atteint l’âge légal. Parmi l’ensemble des départs en retraite, jusqu’en 2013, la part des retraites attribuées au titre de l’inaptitude était plus élevée que celle des pensions substituées à une pension d’invalidité. En 2014, leur proportion était presque identique. En 2015, la part des retraites attribuées au titre de l’inaptitude dans l’ensemble des départs en retraites (6,4 %, soit 41 995 départs) est plus élevée que celle des pensions substituées à une pension d’invalidité 5,9 %, soit 38 767 départs). Après avoir augmenté jusqu’en 2009, la part des départs en retraite à taux plein chez les inaptes diminue régulièrement : elle est ainsi passée de 10,9 % en 2009 à 6,4 % en 2015. Pour les pensions d’invalidité, on observe la même progression : après avoir augmenté jusqu’en 2009 (où ils représentaient 7,3 % de l’ensemble des départs en retraite) la proportion de départs en retraite au titre de l’invalidité a reculé, pour atteindre 5,9 % en 2015.
 
 <!-- p. 33 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 33 -->
 
 <!-- tableau id=p033-t132 pages=33 -->
 | Retraite pour inaptitude ou invalidité | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | % de nouveaux retraités |
@@ -1374,9 +1343,9 @@ Au régime général, les départs au titre de l’inaptitude ou de l'invalidit�
 | Fonction Publique Territoriale | 2 972 | 2 777 | 3 072 | 3 269 | 3 057 | 3 239 | 3 714 | 3 853 | 12% |
 | Fonction Publique Hospitalière | 1 878 | 1 727 | 1 837 | 1 854 | 1 646 | 1 720 | 1 810 | 1 845 | 9% |
 | Fonction Publique d'État |  |  |  |  | 3 390 | 3 592 | 3 677 | 3 311 | 6% |
-<!-- /tableau -->
 
-Source : CNAV, RSI, MSA, CNRACL et FPE (champ : pensions civiles). Note : la part des nouveaux retraités est calculée sur les données 2015. *Hors retraites pour taux d’incapacité permanente de 50 % (extension apportée en janvier 2015).
+- **Source** : CNAV, RSI, MSA, CNRACL et FPE (champ : pensions civiles). Note : la part des nouveaux retraités est calculée sur les données 2015. *Hors retraites pour taux d’incapacité permanente de 50 % (extension apportée en janvier 2015).
+<!-- /tableau -->
 
 Dans les autres régimes du secteur privé, 4 300 artisans et 5 200 commerçants (RSI) ont bénéficié d’un départ en retraite au titre de l’inaptitude ou de l’invalidité en 2015. Par ailleurs, on comptait environ 10 900 salariés agricoles et 1 550 exploitants agricoles (MSA) dans cette situation.
 
@@ -1390,7 +1359,6 @@ Les données de la fonction publique d’État présentées dans cette fiche con
 
 <!-- p. 34 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 34 • Programme "Retraites" -->
 
 ### Indicateur n°6 : Nombre d'assurés cumulant le bénéfice d'une pension de retraite avec un emploi
 
@@ -1408,10 +1376,8 @@ La loi du 20 janvier 2014 a réduit de 2 ans la condition d’âge pour la réta
 
 Depuis 2010, la répartition des bénéficiaires entre les différentes fractions de pension servies est assez stable : un peu plus de cinq individus sur six ont une fraction de pension inférieure ou égale à 50 % soit une quotité de travail au moins égale à un mi-temps.
 
-#### Évolution des effectifs de retraite progressive
-
 <!-- tableau id=p034-t456 pages=34 -->
-Évolution des effectifs de retraite progressive
+- **Titre** : Évolution des effectifs de retraite progressive
 
 | Fraction de pension servie | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1424,9 +1390,9 @@ Depuis 2010, la répartition des bénéficiaires entre les différentes fraction
 | de 31 à 50 % |  |  |  |  |  |  |  | 2 281 |  |
 | de 51 % et plus |  |  |  |  |  |  |  | 722 |  |
 | Ensemble |  |  |  |  |  |  |  | 5 208 |  |
-<!-- /tableau -->
 
-Source : CNAV. Champ : bénéficiaires d’une retraite progressive.
+- **Source** : CNAV. Champ : bénéficiaires d’une retraite progressive.
+<!-- /tableau -->
 
 L’utilisation de la retraite progressive reste également très marginale parmi les salariés agricoles et les travailleurs indépendants malgré une progression entre 2014 et 2015. Au 31 décembre 2015, la MSA comptait 540 retraites progressives en cours de paiement contre 400 au 31 décembre 2014 (soit une hausse de 33 %). Par ailleurs, 250 assurés du RSI bénéficiaient d’une retraite progressive au 1er janvier 2015 (dont 50 exerçaient une activité au RSI et 200 une activité dans un autre régime).
 
@@ -1436,7 +1402,6 @@ Selon les dispositions en vigueur jusqu’en 2008, les assurés du régime gén�
 
 <!-- p. 35 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 35 -->
 
 La loi de financement de la sécurité sociale pour 2009 a libéralisé le cumul emploi-retraite (en supprimant le plafonnement des revenus) pour les retraités ayant liquidé toutes leurs pensions des régimes obligatoires de retraite dès lors qu’ils ont atteint l’âge légal de départ en retraite et qu’ils totalisent la durée d’assurance requise pour obtenir une retraite à taux plein au régime général, ou s’ils ont atteint l’âge d’obtention du taux plein.
 
@@ -1496,7 +1461,6 @@ Les reports au compte au régime général ne permettent pas de distinguer un sa
 
 <!-- p. 36 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 36 • Programme "Retraites" -->
 
 Le graphique précédent (les séries « Ensemble », « Hommes » et « Femmes ») présente l’évolution des effectifs percevant un salaire dans le secteur privé de 2009 à 2015 et ayant liquidé leur pension de retraite de base au régime général avant le 31 décembre de chacune des années concernées, en excluant les retraités ayant perçu une prime d’activité ou ayant liquidé leur pension avant 2004.
 
@@ -1508,10 +1472,8 @@ Contrairement au cumul emploi intra-régime, les assurés qui exerçaient une ac
 
 Au 31 décembre 2014, environ 175 000 cotisants du RSI sont retraités du régime général et/ou du RSI. Il s’agit d’assurés qui exercent une activité au RSI en tant qu'artisan, commerçant ou profession libérale au 31 décembre de l’année N et qui sont retraités du régime général ou du RSI au 31 décembre N. Parmi eux, 106 500 cotisants étaient retraités au régime général mais non du RSI (inter-régimes), 68 500 étaient au moins retraités du RSI. Finalement, parmi les cotisants du RSI ayant atteint l’âge légal de la retraite, le taux de cumulants s’élève à 59 %.
 
-#### Cumul emploi retraite - actifs au RSI de plus de 55 ans et retraités du RSI et/ou du régime général
-
 <!-- tableau id=p036-t456 pages=36 -->
-Cumul emploi retraite - actifs au RSI de plus de 55 ans et retraités du RSI et/ou du régime général
+- **Titre** : Cumul emploi retraite - actifs au RSI de plus de 55 ans et retraités du RSI et/ou du régime général
 
 | Actifs au RSI et retraités … | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 › Art. | 2014 › Comm. | 2014 › P. lib.* | 2014 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1521,9 +1483,9 @@ Cumul emploi retraite - actifs au RSI de plus de 55 ans et retraités du RSI et/
 | Total des actifs au RSI et retraités du régime général et/ou du RSI | 62 692 | 87 120 | 121 508 | 131 683 | 153 158 | 157 262 | 43 3800 | 73 226 | 58 389 | 174 995 |
 | dont retraités RSI | 20 067 | 28 907 | 41 546 | 46 069 | 55 289 | 58 472 | 26 732 | 41 785 |  | 68 517 |
 | dont retraités RG | 60 625 | 84 686 | 118 565 | 128 825 | 149 885 | 153 826 | 41 408 | 69 041 | 58 389 | 168 838 |
-<!-- /tableau -->
 
-Source : CNAV, RSI. Champ : actifs du RSI au 31/12 âgés de 55 ans et plus. *les professions libérales cotisent au RSI uniquement au titre la maladie. Ils cotisent à la CNAVPL au titre de la vieillesse. De ce fait, ils ne sont comptabilisés que dans la première ligne.
+- **Source** : CNAV, RSI. Champ : actifs du RSI au 31/12 âgés de 55 ans et plus. *les professions libérales cotisent au RSI uniquement au titre la maladie. Ils cotisent à la CNAVPL au titre de la vieillesse. De ce fait, ils ne sont comptabilisés que dans la première ligne.
+<!-- /tableau -->
 
 Le stock de cotisants cumulant une activité au RSI avec un emploi augmente continuellement depuis 2008. Le nombre d’assurés bénéficiant du dispositif au sein du RSI a notamment fortement progressé en 2009 et 2010, suite à la libéralisation du dispositif intervenue en 2009 et à la création du statut d’auto-entrepreneur. L’évolution, toujours croissante, est moins marquée depuis 2011.
 
@@ -1531,28 +1493,23 @@ La réforme des retraites de 2014 a modifié les règles du cumul emploi-retrait
 
 <!-- p. 37 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 37 -->
-
-#### Adhérents de la MSA à la fois retraités et cotisants
 
 <!-- tableau id=p037-t069 pages=37 -->
-Adhérents de la MSA à la fois retraités et cotisants
+- **Titre** : Adhérents de la MSA à la fois retraités et cotisants
 
 | Retraités de la MSA | 2013 › Total | 2014 › Total | Retraités de 2014 cotisant en 2015 › Retraité non salarié agricole | Retraités de 2014 cotisant en 2015 › Retraité salarié agricole | Retraités de 2014 cotisant en 2015 › Total |
 | --- | --- | --- | --- | --- | --- |
 | Cotisants non salarié agricole | 45 036 | 43 369 | 26 570 | 15 582 | 42 152 |
 | Cotisants salarié agricole | 37 976 | 41 048 | 15 499 | 26 623 | 42 122 |
 | Total | 83 012 | 84 417 | 42 069 | 42 205 | 84 274 |
-<!-- /tableau -->
 
-Source : MSA. Champ: Retraités de la MSA ayant pris leur retraite en N-1 ou avant et cotisant en N.
+- **Source** : MSA. Champ: Retraités de la MSA ayant pris leur retraite en N-1 ou avant et cotisant en N.
+<!-- /tableau -->
 
 En matière de cumul emploi-retraite, les règles appliquées aux salariés agricoles sont les mêmes qu’au régime général. Pour les non-salariés agricoles, le cumul emploi retraite libéralisé (intra-régimes) est possible depuis janvier 2009 sous les mêmes conditions que les autres régimes et est assorti de quelques conditions favorisant l’installation des jeunes agriculteurs. A la MSA, environ 84 300 assurés ont bénéficié du dispositif en 2014 : 42 000 cotisants exploitants agricole et 42 000 salariés agricoles percevaient une retraite de la MSA.
 
-#### Retraités de la CNRACL en cumul emploi-retraite
-
 <!-- tableau id=p037-t264 pages=37 -->
-Retraités de la CNRACL en cumul emploi-retraite
+- **Titre** : Retraités de la CNRACL en cumul emploi-retraite
 
 | Retraités de la CNRACL | Fonctionnaires de la CNRACL ayant liquidé leur pension entre 2004 et 2011 › Fonction pub. territoriale | Fonctionnaires de la CNRACL ayant liquidé leur pension entre 2004 et 2011 › Fonction pub. hospitalière | Fonctionnaires de la CNRACL ayant liquidé leur pension entre 2004 et 2011 › Total |
 | --- | --- | --- | --- |
@@ -1561,9 +1518,9 @@ Retraités de la CNRACL en cumul emploi-retraite
 | Cotisants à la CARPIMKO en 2012 | 196 | 2 795 | 2 991 |
 | Autres combinaisons en 2012 | 12 | 295 | 307 |
 | Total | 10 725 | 34 392 | 45 117 |
-<!-- /tableau -->
 
-Source : base cumul CARPIMKO- CNAV-CNRACL-IRCANTEC, 2012. Champ: Retraités de la CNRACL ayant pris leur retraite entre 2004 et 2011 et cotisant en 2012.
+- **Source** : base cumul CARPIMKO- CNAV-CNRACL-IRCANTEC, 2012. Champ: Retraités de la CNRACL ayant pris leur retraite entre 2004 et 2011 et cotisant en 2012.
+<!-- /tableau -->
 
 Dans les fonctions publiques territoriale et hospitalière (FPT et PFH), 45 100 assurés ayant liquidé leur pension à la CNRACL entre 2004 et 2011 (soit 11 % des retraités de la CNRACL ayant liquidé leur pension depuis 2004) exerçaient en 2012 étaient affiliés à la CNAV et/ou à l’IRCANTEC et/ou à la CARPIMKO au titre d’une activité. Enfin, dans la fonction publique d’État (FPE y compris militaires), on dénombrait 4 500 bénéficiaires d’un cumul emploi-retraite inter-régime en 2013.
 
@@ -1571,7 +1528,6 @@ Précisions méthodologiques Dans la mesure où les règles de cumul sont diffé
 
 <!-- p. 38 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 38 • Programme "Retraites" -->
 
 ### Indicateur n°7 : Part des pensions attribuées avec décote, avec surcote
 
@@ -1579,10 +1535,8 @@ La réforme des retraites de 2003 a modifié le mécanisme du coefficient de min
 
 La « décote » est applicable au taux de liquidation de la pension lorsque l’assuré n’atteint pas l’âge du taux plein ou ne justifie pas de la durée d’assurance requise pour bénéficier du taux plein à l’âge légal d’ouverture des droits (cf. précisions méthodologiques). La loi prévoit une baisse progressive de la décote, dont le taux est passé, pour le régime général et les régimes alignés, de 10 % par an avant la réforme de 2003 à 5 % pour les générations atteignant l’âge légal à partir de 2013.
 
-#### Taux de décote annuel
-
 <!-- tableau id=p038-t241 pages=38 -->
-Taux de décote annuel
+- **Titre** : Taux de décote annuel
 
 | Assurés atteignant l’âge légal en | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 et + |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1644,7 +1598,6 @@ Au sein du régime des indépendants (RSI), les commerçants sont davantage conc
 
 <!-- p. 39 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 39 -->
 
 Avec des taux inférieurs à 4 % en 2014, les proportions d’assurés des régimes agricoles (MSA) liquidant avec une décote sont particulièrement faibles par rapport aux autres régimes. Les parts des pensions attribuées avec décote n’ont progressé que très modérément depuis 2006 : passant de 1,1 % en 2006 à 2,9 % en 2015 pour les salariés agricoles et de 2,2 % à 3,7 % pour les exploitants agricoles.
 
@@ -1696,7 +1649,6 @@ Au régime général, les premières années d’évolution de la part des pensi
 
 <!-- p. 40 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 40 • Programme "Retraites" -->
 
 #### Montant moyen procuré par la surcote (régime général)
 
@@ -1734,7 +1686,6 @@ En raison de règles spécifiques, la part des pensions attribuées avec surcote
 
 <!-- p. 41 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 41 -->
 
 Précisions méthodologiques Les données présentées sont issues de la CNAV, du RSI, de la MSA et des régimes de la fonction publique (FPE et CNRACL). Ces données calculées sur la base des dates d'attribution sont disponibles chaque année pour l’année N-1. Les données du régime général concernent les droits directs contributifs. Les données de la fonction publique d’État concernent les pensions civiles de retraite entrées en paiement l’année étudiée, y compris pensions anciennement cristallisées et soldes de réserve, hors pensions temporaires d’orphelins et pensions des agents antérieurement affiliés aux collectivités publiques de Mayotte (CRFM). La part des pensions attribuées avec surcote correspond au nombre de pensions liquidées avec au moins un trimestre de surcote comparé au nombre de pensions de droit direct liquidées au régime général. Le gain procuré par la surcote est évalué en comparant pour chaque retraité les montants mensuels de pension avant et après surcote. L’écart entre les deux montants donne l’effet imputable à la surcote. L’indicateur ne donne qu’une description imparfaite de l’impact du dispositif, puisqu’il n’est pas possible de distinguer les « effets d’aubaine » (personnes qui auraient de toute manière prolongé leur activité même en l’absence de surcote) des effets propres du dispositif. La formule d’application de la décote et de la surcote au régime général et dans les régimes alignés est la suivante :
 
@@ -1744,7 +1695,6 @@ Pension=75 %×(1-δn+αm)×min(1;(d⁄D))×S6M où le taux de décote (δ) appli
 
 <!-- p. 42 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 42 • Programme "Retraites" -->
 
 ### Indicateur n°8 : Pension moyenne
 
@@ -1858,7 +1808,6 @@ La revalorisation des pensions ayant été nulle en 2014, l’augmentation de la
 
 <!-- p. 43 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 43 -->
 
 En 2014, les femmes ont perçu une pension de droit direct en moyenne équivalente à 60,7 % de la pension moyenne des hommes. Cet écart diminue progressivement : les femmes percevaient une pension de droit direct en moyenne équivalente à 54,5 % de celle des hommes en 2004, à 57,1 % en 2008. La prise en compte des droits dérivés et des majorations pour enfants atténue l’écart de pension entre les femmes et les hommes, la pension des femmes étant alors égale à 74,8 % de celle des hommes.
 
@@ -1928,13 +1877,11 @@ Le montant moyen de la pension de réversion perçue par une femme est plus de d
 
 <!-- p. 44 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 44 • Programme "Retraites" -->
 
 Précisions méthodologiques Par « retraités de droit direct », on entend l’ensemble des assurés bénéficiant d’un droit propre à une prestation vieillesse versé en rente. Dès lors, sont exclues les personnes bénéficiant exclusivement d’une prestation au titre d’un droit dérivé (pensions de réversion, pensions vieillesse de veufs ou veuves), percevant une prestation de droit direct non contributive au titre du minimum vieillesse (Allocation aux vieux travailleurs salariés - AVTS -, …), ou ayant perçu un versement forfaitaire unique (VFU). Le modèle ANCETRE (Actualisation annuelle par Calage pour l’Estimation Tous Régimes des Effectifs de retraités) permet d’estimer tous les ans les principales grandeurs tous régimes (effectifs de retraités, montant des pensions, nouveaux retraités, ...). L’enquête annuelle auprès des caisses de retraite (EACR) repose sur des données administratives fournies par les caisses de retraite. Portant sur la situation en fin d’année de treize régimes de base et cinq régimes complémentaires en 2014, cette enquête couvre la quasi-totalité du champ des retraités. Les données relatives à l’année n sont disponibles en fin d’année n+1. L’échantillon interrégimes de retraités (EIR) est également construit à partir des données administratives des caisses de retraite, mais celles-ci sont regroupées par individu. L’EIR permet notamment, contrairement à l’EACR, d’avoir des informations sur les polypensionnés et donc d’estimer le nombre de retraités. Cette base concerne les retraités nés et résidant en France ou à l’étranger. Le modèle ANCETRE a été conçu pour rapprocher au mieux les données de l’EIR et celles de l’EACR. Il actualise la dernière version disponible de l’EIR en faisant vieillir les retraités déjà présents et en ajoutant de nouveaux retraités. La montée en charge de certains dispositifs comme le recul de l’âge légal est notamment simulée. Les évolutions des effectifs et des pensions des principales caisses de retraite fournies par l’EACR et les évolutions démographiques fournies par l’INSEE sont également prises en compte. Les évolutions entre 2011 et 2012 sont à prendre avec précaution, les données 2008-2011 étant estimées à partir de l'EIR 2008 et les données 2012-2013 étant estimées à partir de l'EIR 2012.
 
 <!-- p. 45 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 45 -->
 
 ### Sous-indicateur n°8-2 : Pension moyenne totale des retraités de 66 ans ou plus, par génération
 
@@ -2052,7 +1999,6 @@ Sources : EACR, EIR, modèle ANCETRE de la DREES. Note : le champ étant restrei
 
 <!-- p. 46 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 46 • Programme "Retraites" -->
 
 L’avantage principal de droit direct moyen perçu par les femmes augmente au fil des générations. La réduction de l’écart des pensions entre les femmes et les hommes au fil des générations résulte de plusieurs facteurs : l’augmentation du taux d'activité des femmes, et donc l’accès à un droit propre ou l’augmentation de ce droit ; l’élévation des niveaux de qualification et le rapprochement progressif des rémunérations des femmes de celles des hommes ; l’impact de la revalorisation importante depuis 2004 du « minimum contributif », dispositif qui bénéficie majoritairement aux femmes.
 
@@ -2064,7 +2010,6 @@ Précisions méthodologiques Par « retraités de droit direct », on entend l�
 
 <!-- p. 47 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 47 -->
 
 ### Sous-indicateur n°8-3 : Suivi des inégalités intragénérationnelles
 
@@ -2108,7 +2053,6 @@ Les données ayant servi à produire cet indicateur proviennent de l’Échantil
 
 <!-- p. 48 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 48 • Programme "Retraites" -->
 
 ### Indicateur n°9 : Part des nouvelles pensions du régime général portées au minimum contributif
 
@@ -2150,7 +2094,6 @@ Source : CNAV constaté, situation fin 2015 (échantillon 1/20e). * Montants du 
 
 <!-- p. 49 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 49 -->
 
 #### Effectifs de nouveaux retraités dont la pension est portée au minimum contributif
 
@@ -2208,19 +2151,17 @@ En effet, pour beaucoup d’assurés potentiellement bénéficiaires du minimum 
 
 Sans le changement de la législation, environ 254 250 assurés partant en retraite en 2012 auraient pu bénéficier du minimum contributif. Néanmoins, seuls 158 340 retraités, soit 62 % d’entre eux le touchaient réellement au 31 décembre 2015.
 
-#### Effectifs de nouveaux retraités potentiellement bénéficiaires du minimum contributif
-
 <!-- tableau id=p049-t624 pages=49 -->
-Effectifs de nouveaux retraités potentiellement bénéficiaires du minimum contributif
+- **Titre** : Effectifs de nouveaux retraités potentiellement bénéficiaires du minimum contributif
 
 |  | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 | Effectifs de nouveaux retraités potentiellement bénéficiaires du MICO | 254 256 | 289 254 | 270 611 | 209 113 |
 | Part de femmes | 67% | 66% | 66% | 68% |
 | Part des bénéficiaires percevant réellement le MICO | 62% | 59% | 58% | 51% |
-<!-- /tableau -->
 
-Source : CNAV constaté, situation fin 2015 (échantillon 1/20e).
+- **Source** : CNAV constaté, situation fin 2015 (échantillon 1/20e).
+<!-- /tableau -->
 
 Parallèlement, l’évolution du nombre de bénéficiaires du minimum contributif depuis 2012 est corrélée à l’évolution des départs à la retraite affectés par les effets de la réforme 2010 (recul de l’âge légal) et du décret du 2 juillet 2012 (accès élargi à la retraite anticipée). De juin à octobre 2012, aucun départ à l’âge légal n’a été possible du fait de la montée en charge de la réforme, ce qui a tiré à la baisse le nombre total de départs. En 2013, seuls les mois de novembre et de décembre étaient creux pour la même raison, c’est pourquoi le nombre de départs annuel a fortement augmenté cette année là, générant davantage de bénéficiaires du minimum contributif. En 2014, aucun départ n’était possible à l’âge légal entre janvier et mars. En 2015, la chute du nombre de bénéficiaires du minimum contributif est en partie liée à la baisse des départs annuels (aucun départ n’étant possible à l’âge légal entre avril et août 2015, soit pendant 5 mois) mais également au fait qu’au 31 décembre 2015, le nombre de départs à la retraite de 2015 n’est pas complet. En effet, il manque les départs rétroactifs c’est-à-dire les retraités dont le dossier sera clôturé en 2016 mais qui seront comptabilisés parmi les retraités de l’année 2015. Par ailleurs le calcul du minimum contributif tous régimes n’a pas encore été effectué pour un nombre important de retraités de l’année 20151 (manque de recul).
 
@@ -2228,7 +2169,6 @@ Parallèlement, l’évolution du nombre de bénéficiaires du minimum contribut
 
 <!-- p. 50 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 50 • Programme "Retraites" -->
 
 Les femmes représentent 80 % du flux des pensionnés portés au minimum contributif en 2015. Cette proportion a fortement progressé depuis 2011 (leur part s’établissait alors à 67 %), avec l’application du minimum contributif tous régimes. Ayant en moyenne des carrières plus courtes et moins régulières que celles des hommes, elles sont plus nombreuses à bénéficier du dispositif lorsqu’elles partent à la retraite à l’âge du taux plein : en 2015, 56 % des femmes partant à la retraite à l’âge du taux plein sont ainsi bénéficiaires du minimum contributif, contre 19 % des hommes.
 
@@ -2294,7 +2234,6 @@ La distribution cumulée de la pension globale servie par la CNAV en 2015 aux no
 
 <!-- p. 51 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 51 -->
 
 #### Distribution cumulée des flux de nouveaux bénéficiaires du MICO en 2015, par centile
 
@@ -2352,7 +2291,6 @@ Précisions méthodologiques La part des flux portés au minimum contributif est
 
 <!-- p. 52 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 52 • Programme "Retraites" -->
 
 ### Indicateur n°10 : Nombre d’allocataires du minimum vieillesse et de l’allocation de solidarité aux personnes âgées (ASPA) et proportion parmi les personnes de 65 ans ou plus
 
@@ -2370,9 +2308,9 @@ Afin de ne pas fausser la comparaison de cet indicateur d’une année à l’au
 | % des allocataires âgées de 65 ans ou plus dans la population de femmes de 65 ans ou plus | 4,9% | 4,7% | 4,6% | 4,4% | 4,3% | 4,2% | 4,0% | 3,9% |
 | Nombre total | 585 500 | 575 200 | 582 800 | 576 400 | 572 600 | 564 400 | 557 800 | 554 100 |
 | % des allocataires âgés de 65 ans ou plus dans la population de 65 ans ou plus | 4,8% | 4,6% | 4,6% | 4,4% | 4,3% | 4,2% | 4,0% | 4,0% |
-<!-- /tableau -->
 
-Sources : DREES, enquête sur les allocations du minimum vieillesse, Fonds de solidarité vieillesse et Insee au 31/12/N, estimation de population France entière au 01/01/N (provisoires pour 2013 et 2014). Note : depuis le 1er janvier 2007, l’allocation de solidarité aux personnes âgées (ASPA) se substitue aux deux étages constitutifs du minimum vieillesse pour les nouveaux allocataires.
+- **Source** : DREES, enquête sur les allocations du minimum vieillesse, Fonds de solidarité vieillesse et Insee au 31/12/N, estimation de population France entière au 01/01/N (provisoires pour 2013 et 2014). Note : depuis le 1er janvier 2007, l’allocation de solidarité aux personnes âgées (ASPA) se substitue aux deux étages constitutifs du minimum vieillesse pour les nouveaux allocataires.
+<!-- /tableau -->
 
 Fin 2014, 554 100 personnes bénéficiaient d'une allocation du minimum vieillesse (ASV ou ASPA). Ces effectifs ont diminué de 0,7 % en 2014 tous régimes de retraite confondus. Alors qu’ils s’inscrivaient en baisse depuis les années 1960, les effectifs d’allocataires ont cependant augmenté en 2009 sous l’effet de la forte revalorisation du minimum vieillesse pour les personnes seules (+6,9 % au 1er avril 2009) : un nombre plus important de personnes réunissaient les conditions de ressources du fait du caractère différentiel de la prestation. Depuis 2010, les effectifs diminuent à nouveau, malgré la poursuite des revalorisations exceptionnelles en 2010, 2011, 2012 et 2014, à la faveur de l’amélioration du niveau des pensions de retraite au fil du temps. Le recul de l’âge légal minimal introduit par la réforme de 2010 a aussi provoqué une baisse mécanique du nombre de nouveaux allocataires entrant dans le dispositif dès l’âge légal pour inaptitude au travail à partir de 2011.
 
@@ -2384,7 +2322,6 @@ Les personnes isolées (célibataires, veuves ou divorcées) sont surreprésent�
 
 <!-- p. 53 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 53 -->
 
 Fin 2014, les allocataires reçoivent en moyenne 340 euros mensuels pour l’ASV et 422 euros pour l'ASPA (champ France entière). Parmi les allocataires de l’ASPA, 7,8 % perçoivent une allocation dont le montant correspond au taux plein de l’allocation d’une personne seule (800 € par mois en 2014).
 
@@ -2398,7 +2335,6 @@ L’analyse du profil des bénéficiaires (c’est-à-dire les allocataires ou l
 
 <!-- p. 54 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 54 • Programme "Retraites" -->
 
 ### Indicateur n°11 : Ratio cotisants sur retraités tous régimes
 
@@ -2482,7 +2418,6 @@ Au 1er juillet 2015, en France métropolitaine, le nombre de retraités du régi
 
 <!-- p. 55 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 55 -->
 
 Les ratios démographiques des autres régimes connaissent des évolutions différenciées. Les régimes des fonctionnaires suivent une évolution similaire de celle du régime général. Leurs ratios démographiques sont plus favorables que pour l’ensemble des régimes de base mais diminuent fortement sur l’ensemble de la décennie. Le ratio de la CNRACL atteint 2,23 en 2015 contre 3,26 en 2002, reflétant le dynamisme des effectifs de retraités (+5 % par an en moyenne). Le ratio des fonctionnaires de l’État est inférieur à un dès 2012 contre 1,44 en 2002. A l’inverse, le ratio démographique des régimes non salariés non agricoles croît entre 2002 et 2014 pour atteindre 1,14 à cet horizon (contre 0,87 en 2002). La plupart de ces régimes n’ont en effet pas encore atteint leur maturité et leur population croît rapidement (les effectifs de cotisants augmentent de +4,5 % par an en moyenne). Il s’est néanmoins dégradé en 2015 (1,09) suite à un ralentissement de la progression des effectifs de cotisants. Enfin, les ratios démographiques des régimes agricoles et des régimes spéciaux (hors fonction publique) demeurent très faibles (respectivement 0,29 et 0,44 en 2015) et stagnent sur l’ensemble de la période (respectivement 0,31 et 0,46 en 2002). Le vieillissement de la population provoque simultanément une érosion des effectifs de cotisants (­1 % pour les régimes agricoles et les régimes spéciaux par an en moyenne annuelle sur la période) et de retraités (respectivement ­0,5 % et ­0,7 %). Ces ratios masquent toutefois une forte disparité au sein des régimes spéciaux : les mines et les marins obtiennent respectivement des ratios de 0,01 et 0,27 en 2015, tandis que les IEG et la RATP ont respectivement des coefficients démographiques de 0,85 et 0,88.
 
@@ -2494,7 +2429,6 @@ Précisions méthodologiques Conformément à la méthodologie de la CNAV, les n
 
 <!-- p. 56 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 56 • Programme "Retraites" -->
 
 ### Indicateur n°12 : Évolution et répartition des dépenses de prestations retraite par régime
 
@@ -2598,7 +2532,6 @@ Source : DSS – CCSS septembre 2016.
 
 <!-- p. 57 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 57 -->
 
 Les prestations de retraite, qui atteignent 219,1 Md€1 en 2015, sont servies par 25 régimes fortement hétérogènes. Le régime général représente plus de la moitié des prestations servies, soit 110,6 Md€ en 2015. Les régimes de la fonction publique (État, collectivités locales et fonction publique hospitalière) ont versé 70,3 Md€ de pensions en 2015, soit 32 % des prestations totales de retraite. Ainsi, les prestations de retraite des salariés du privé et des fonctionnaires représentent à eux seuls plus des quatre cinquièmes des prestations totales.
 
@@ -2622,7 +2555,6 @@ Précisions méthodologiques Les données sont issues des comptes 2009 à 2015 d
 
 <!-- p. 58 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 58 • Programme "Retraites" -->
 
 ### Indicateur n°13 : Part des dépenses de retraite dans le produit intérieur brut
 
@@ -2664,7 +2596,6 @@ La masse des pensions de droit dérivé des régimes obligatoires augmente de 0,
 
 <!-- p. 59 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 59 -->
 
 #### Montant des prestations de protection sociale couvrant le risque « vieillesse-survie »
 
@@ -2762,7 +2693,6 @@ Source : DREES-CPS pour la France ; Eurostat-Système européen de statistiques 
 
 <!-- p. 60 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 60 • Programme "Retraites" -->
 
 À l’exception de l’Allemagne, les dépenses augmentent depuis 2008 dans tous les pays sous l’effet conjugué du vieillissement démographique et de la hausse de l’effort relatif envers les personnes âgées (hausse du ratio de la dépense de vieillesse-survie par personne de 60 ans ou plus sur le PIB par habitant), principalement liée aux mécanismes d’indexation des pensions. Cette hausse des prestations par bénéficiaire dépasse les 2 points en Espagne qui a procédé, au cours de la période récente (2008-2014), à d’importantes revalorisations des pensions. À l’inverse, en Allemagne, les dépenses vieillesse-survie baissent, malgré une hausse de la population âgée. Ceci s’explique principalement par le mode d’indexation des pensions (indexation sur l’évolution des salaires bruts qui tient également compte de l’évolution du rapport entre actifs et retraités).
 
@@ -2780,7 +2710,6 @@ Précisions méthodologiques La masse totale des prestations de retraite est dé
 
 <!-- p. 61 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 61 -->
 
 ### Indicateur n°14 : Évolution et poids des dépenses du fonds de solidarité vieillesse sur l’ensemble des dépenses de retraite
 
@@ -2840,7 +2769,6 @@ Les charges du FSV demeurent dynamiques entre 2011 et 2014 (+4,4 % par an en moy
 
 <!-- p. 62 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 62 • Programme "Retraites" -->
 
 En 2015, les charges du FSV atteignent 25,4 Md€ (un niveau identique à 2014), soit 10,6 % des charges de l’ensemble des régimes de base, en légère baisse par rapport à 2014 (­0,2 point). Cette stagnation des charges s’explique notamment par une baisse de l’assiette forfaitaire servant de base au calcul des prises en charge de cotisations au titre du chômage qui est désormais alignée sur une durée hebdomadaire de travail de 35h (contre 39h auparavant). La baisse des charges qui en découle est néanmoins atténuée par une progression des effectifs de chômeurs et par l’instauration par la loi du 20 janvier 2014 de prises en charge de cotisations pour les stagiaires de la formation professionnelle et les apprentis qui entraînent une dépense supplémentaire de 0,3 Md€ pour le fonds.
 
@@ -2854,14 +2782,11 @@ Précisions méthodologiques Les données sont issues des comptes 2002 à 2015 d
 
 <!-- p. 63 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 63 -->
 
 ### Indicateur n°15 : Structure de financement des principaux régimes de retraite et effets de l’intégration des différents transferts
 
-#### Structure de financement des principaux régimes de retraite en 2015 (Md€)
-
 <!-- tableau id=p063-t124 pages=63 -->
-Structure de financement des principaux régimes de retraite en 2015 (Md€)
+- **Titre** : Structure de financement des principaux régimes de retraite en 2015 (Md€)
 
 |  |  | CNAV |  | Fonctionnaires › État | Fonctionnaires | Fonctionnaires › CNRACL |  | Régimes agricoles › Expl. | Régimes agricoles | Régimes agricoles › Sal. | SNCF | IEG |  | Indépendants › Com. | Indépendants | Indépendants › Art. | Mines | CNAVPL | Marins |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2875,9 +2800,9 @@ Structure de financement des principaux régimes de retraite en 2015 (Md€)
 | › | Produits | 120,1 |  | 51,9 |  | 20,1 |  | 7,7 |  | 6,5 | 5,3 | 7,4 |  | 4,1 |  | 3,7 | 1,7 | 2,5 | 1,1 |
 | › | Charges | 120,5 |  | 51,9 |  | 19,8 |  | 8,0 |  | 6,5 | 5,3 | 7,4 |  | 4,1 |  | 3,7 | 1,7 | 2,1 | 1,1 |
 |  | Ratio 4 | 99,7% |  | 100,0% |  | 101,5% |  | 96,2% |  | 100,0% | 100,0% | 100,5% |  | 100,0% |  | 100,0% | 99,7% | 120,6% | 99,4% |
-<!-- /tableau -->
 
-Source : DSS – CCSS septembre 2016.
+- **Source** : DSS – CCSS septembre 2016.
+<!-- /tableau -->
 
 Les différents ratios (produits/charges) présentés ci-dessus représentent la diversité des structures de financement des régimes de retraite de base. En effet, ces derniers sont financés à différents niveaux par des cotisations (ratio 1), des transferts de compensation démographique (ratio 2), des recettes fiscales et d’autres transferts (ratio 3) ainsi que des mécanismes d’équilibrages (ratio 4). Ces différentes sources de financement dépendent notamment des évolutions législatives, des spécificités propres à chaque régime, de leur situation financière et démographique.
 
@@ -2899,7 +2824,6 @@ En raison de leurs poids et de leurs rapports démographiques très dégradés, 
 
 <!-- p. 64 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 64 • Programme "Retraites" -->
 
 Les produits et charges de compensation permettent de faire converger les régimes vers l’équilibre, à l’exception du ratio de la CNAV qui se dégrade une fois intégration des transferts de compensation, passant de 83,2 % à 79,7 %. En 2015, après compensation, seuls les régimes de la CNRACL et de la CNAVPL demeurent en excédent avec des ratios produits sur charges s’élevant respectivement à 102,0 % et 120,6 %. La CNAV, les régimes des salariés agricoles, des indépendants et des IEG présentent un ratio compris entre 71,5 % et 90,8 %. Les autres régimes se situent en deçà de l’équilibre, avec des disparités importantes. Malgré les transferts de compensation qui amoindrissent les besoins de financement des régimes déficitaires, certains régimes restent très éloignés de l’équilibre. C’est le cas des mines, des marins, des fonctionnaires d’État et de la SNCF pour lesquels, après transferts de compensation, les charges demeurent au moins deux fois supérieures aux produits.
 
@@ -2933,7 +2857,6 @@ En 2015, un quart des régimes parmi les douze présentés ici sont excédentair
 
 <!-- p. 65 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 65 -->
 
 ### Indicateur n°16 : Les dispositifs compensatoires non contributifs ouvrant droit à période assimilée ou majoration de durée d’assurance ou de pension
 
@@ -3003,7 +2926,6 @@ Source : CNAV; champ : régime général, données prévisionnelles.
 
 <!-- p. 66 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 66 • Programme "Retraites" -->
 
 Cette décomposition des trimestres par type de report est à interpréter avec précaution. En effet, les trimestres cotisés, les trimestres assimilés et les trimestres AVPF n’étant cumulables que dans la limite que 4 par an, certains trimestres potentiels ne sont pas reportés et n’ont aucune incidence sur le niveau de la pension. Les trimestres retenus sont déterminés selon l’ordre de priorité suivant : les trimestres cotisés, les trimestres AVPF, les périodes d’invalidité, les périodes militaires, les périodes maladie (maternités incluses), les périodes de chômage, les périodes équivalentes et autres périodes. La MDA qui complète la durée à la liquidation n’est en revanche pas soumise à l’écrêtement. Les chiffres ci-dessus présentent les trimestres utiles, c’est-à-dire des trimestres qui sont effectivement retenus.
 
@@ -3080,7 +3002,6 @@ Source : CNAV; champ, régime général données prévisionnelles.
 
 <!-- p. 67 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 67 -->
 
 #### Les majorations de durée d’assurance
 
@@ -3161,7 +3082,6 @@ L’AVPF a pour objet la prise en compte par l’assurance vieillesse des pério
 
 <!-- p. 68 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 68 • Programme "Retraites" -->
 
 <!-- tableau id=p068-t096 pages=68 -->
 |  | Personne isolée Personne en couple | Personne isolée Personne en couple |
@@ -3215,7 +3135,6 @@ Source : CNAF, fascicule des prestations sociales 2014. NB : les données prése
 
 <!-- p. 69 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Retraites" • 69 -->
 
 #### Les majorations de pension
 
@@ -3227,7 +3146,7 @@ Une majoration proportionnelle au montant de la pension (de droit direct ou de d
 | Majoration de la pension pour enfant |  | Le montant de la pension de retraite est majoré de 10 % pour tout salarié ayant eu au moins 3 enfants. |  |
 | › Majoration pour aide constante d’une tierce personne |  | Une majoration de 40 % de la pension de retraite au titre de l’aide constante à une tierce personne peut être versée aux retraités titulaires d'une pension de vieillesse s’étant substituée à une pension d'invalidité ou attribuée pour inaptitude au travail. Cette majoration est accordée, lorsque les conditions d’attribution sont remplies, quelle que soit la durée d'assurance accomplie |  |
 
-* cet indicateur couvrant uniquement le champ des dispositifs non contributifs, les majorations pour prolongation de l’activité au-delà de l’âge légal (ou « surcotes ») ne sont pas présentées ici. Pour les mêmes raisons, les majorations liées au handicap, qui dépendent de la durée cotisée, ne sont pas abordées.
+- **Note** : * cet indicateur couvrant uniquement le champ des dispositifs non contributifs, les majorations pour prolongation de l’activité au-delà de l’âge légal (ou « surcotes ») ne sont pas présentées ici. Pour les mêmes raisons, les majorations liées au handicap, qui dépendent de la durée cotisée, ne sont pas abordées.
 <!-- /tableau -->
 
 En 2015, 5,5 millions de pensionnés, soit 40 % de l’ensemble des retraités du régime général, bénéficiaient de la majoration de pension pour enfants. Cette proportion a diminué de 4 points en 10 ans, conséquence de la diminution progressive de la taille des familles parmi les nouvelles générations de retraités.
@@ -3290,12 +3209,9 @@ Les conditions d’accès et les modalités d’attribution présentées dans ce
 
 <!-- p. 73 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: Programme "Retraites" • 73 -->
-
-## LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
 
 <!-- tableau id=p073-t117 pages=73 -->
-LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
+- **Titre** : LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
 
 | Objectif Indicateur | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
 | --- | --- | --- | --- |
@@ -3315,7 +3231,6 @@ LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
 
 <!-- p. 74 -->
 <!-- entete-page: Obj ectif n°1 : Assurer un ni veau de vi e adapté aux retraités et garantir l a solidarité entr e retraités PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 74 • Programme "Retraites" -->
 
 ### Indicateur n°1-1 : Comparaison entre ressources des retraités et des actifs
 
@@ -3333,7 +3248,7 @@ Résultats : le tableau suivant donne l’évolution depuis 2005 du ratio rappor
 | Taux de remplacement |  |  |  |  |  |  |  |  |  |  | Le plus |
 | agrégé : ratio (1)/(2) | 64,6% | 66,4% | 66,4% | 67,9% | 69,9% | 69,5% | 70,7% | 74,4% | 74,8% | 76,2% | élevé possible |
 
-* À partir de 2010, les estimations de revenus financiers mobilisent l'enquête Patrimoine 2010. ** L'enquête a été rénovée en 2012. Premièrement, le montant de l’impôt déduit du revenu a évolué. Auparavant, l’impôt déduit correspondait à l’impôt payé au titre du revenu perçu au cours de cette même année, indépendamment de l’année de paiement. Désormais c’est l’impôt payé durant l’année qui est déduit du revenu. Deuxièmement, les majorations de pensions de retraite pour avoir élevé 3 enfants ou plus ainsi que l’avantage en nature constitué par la participation des employeurs aux contrats collectifs de complémentaire santé sont maintenant comptabilisés dans le revenu disponible mesuré par l'ERFS. Note : Il s'agit des pensions et revenus individuels des personnes. Champ : France métropolitaine, individus vivant dans un ménage ordinaire dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n'est pas étudiante. Sources : INSEE-DGI, enquêtes Revenus fiscaux et sociaux rétropolées 2002 à 2004, INSEE-DGFIP-CNAF-CNAV-CCMSA, enquêtes Revenus fiscaux et sociaux 2005 à 2014.
+- **Note** : * À partir de 2010, les estimations de revenus financiers mobilisent l'enquête Patrimoine 2010. ** L'enquête a été rénovée en 2012. Premièrement, le montant de l’impôt déduit du revenu a évolué. Auparavant, l’impôt déduit correspondait à l’impôt payé au titre du revenu perçu au cours de cette même année, indépendamment de l’année de paiement. Désormais c’est l’impôt payé durant l’année qui est déduit du revenu. Deuxièmement, les majorations de pensions de retraite pour avoir élevé 3 enfants ou plus ainsi que l’avantage en nature constitué par la participation des employeurs aux contrats collectifs de complémentaire santé sont maintenant comptabilisés dans le revenu disponible mesuré par l'ERFS. Note : Il s'agit des pensions et revenus individuels des personnes. Champ : France métropolitaine, individus vivant dans un ménage ordinaire dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n'est pas étudiante. Sources : INSEE-DGI, enquêtes Revenus fiscaux et sociaux rétropolées 2002 à 2004, INSEE-DGFIP-CNAF-CNAV-CCMSA, enquêtes Revenus fiscaux et sociaux 2005 à 2014.
 <!-- /tableau -->
 
 En 2014, le montant médian des pensions perçues par un « jeune » retraité en 2014 s’établit à 76,2 % du revenu d’activité médian des actifs occupés « âgés ». Les régimes de retraite assurent donc au total un niveau élevé de remplacement des revenus d’activité par les pensions. Ce ratio a fortement progressé en dix ans (+11,6 points entre 2005 et 2014). En effet, les générations successives ayant acquis des droits à la retraite de plus en plus importants au cours de leur carrière professionnelle, le niveau médian des retraites servies augmente de manière plus dynamique que celui des revenus d’activité.
@@ -3344,7 +3259,6 @@ La distribution des pensions met en lumière les disparités de situation entre 
 
 <!-- p. 75 -->
 <!-- entete-page: Objectif n°1 :Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités -->
-<!-- pied-page: Programme "Retraites" • 75 -->
 
 Construction de l’indicateur : le sous-indicateur rapporte le montant médian des pensions perçues par un « jeune » retraité - soit un individu âgé de 65 à 74 ans et percevant une pension - au revenu d’activité médian des actifs occupés « âgés » - soit les individus âgés de 50 à 59 ans et ayant des revenus d’activité. Ce chiffre donne une mesure du revenu de remplacement qu’assure globalement le système de retraite français aux retraités les plus récents. La classe d’âge des 60-64 ans n’est pas retenue pour le calcul du ratio afin de neutraliser les effets de la transition entre activité et retraite.
 
@@ -3356,7 +3270,6 @@ Compte tenu de sa source, cet indicateur est fourni avec retard : les données r
 
 <!-- p. 76 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 76 • Programme "Retraites" -->
 
 ### Sous-indicateur n°1-1-2 : Niveau de vie médian des retraités rapporté à celui des actifs
 
@@ -3371,7 +3284,7 @@ Résultats : le tableau suivant donne l’évolution depuis 2005 du niveau de vi
 | Niveau de vie médian des actifs, en euros courants par an (2) | 18 390 | 18 920 | 19 690 | 20 450 | 20 590 | 20 680 | 21 110 | 21 370 | 21 500 | 21 570 |  |
 | Ratio (1) / (2) | 91,0% | 93,2% | 92,1% | 91,8% | 92,4% | 91,8% | 92,4% | 95,5% | 95,8% | 96,1% | Pas de dégradation |
 
-* À partir de 2010, les estimations de revenus financiers mobilisent l'enquête Patrimoine 2010. ** L'enquête a été rénovée en 2012. Premièrement, le montant de l’impôt déduit du revenu a évolué. Auparavant, l’impôt déduit correspondait à l’impôt payé au titre du revenu perçu au cours de cette même année, indépendamment de l’année de paiement. Désormais c’est l’impôt payé durant l’année qui est déduit du revenu. Deuxièmement, les majorations de pensions de retraite pour avoir élevé 3 enfants ou plus ainsi que l’avantage en nature constitué par la participation des employeurs aux contrats collectifs de complémentaire santé sont maintenant comptabilisés dans le revenu disponible mesuré par l'ERFS. Champ : personnes vivant en France métropolitaine dans un ménage dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n'est pas étudiante. Sources : Insee-DGI, enquêtes Revenus fiscaux et sociaux rétropolées 2002 à 2004, Insee-DGFiP-Cnaf-Cnav-CCMSA, enquêtes Revenus fiscaux et sociaux 2005 à 2014. Lecture : une fois neutralisés les effets de taille des ménages, les retraités ont un niveau de vie médian d’au moins 16 270 € par an en 2004 ; les actifs ont la même année un niveau de vie médian de 17 780 € ou plus, soit un écart de 8 % entre ces niveaux de vie moyens. En 2014, le rapport des niveaux de vie médian relatifs entre retraités et actifs atteint 96,7 % par unité de consommation, soit une hausse de 0,9 point par rapport à 2013. Ce ratio était resté relativement stable entre 2005 et 2011 (+1,4 point) et entre 2012 et 2013 (+0,3 point). Le changement méthodologique de l’enquête en 2012 (cf. sources du tableau ci-dessus) rend difficile l’analyse du bond de 3,1 points entre 2011 et 2012.
+- **Note** : * À partir de 2010, les estimations de revenus financiers mobilisent l'enquête Patrimoine 2010. ** L'enquête a été rénovée en 2012. Premièrement, le montant de l’impôt déduit du revenu a évolué. Auparavant, l’impôt déduit correspondait à l’impôt payé au titre du revenu perçu au cours de cette même année, indépendamment de l’année de paiement. Désormais c’est l’impôt payé durant l’année qui est déduit du revenu. Deuxièmement, les majorations de pensions de retraite pour avoir élevé 3 enfants ou plus ainsi que l’avantage en nature constitué par la participation des employeurs aux contrats collectifs de complémentaire santé sont maintenant comptabilisés dans le revenu disponible mesuré par l'ERFS. Champ : personnes vivant en France métropolitaine dans un ménage dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n'est pas étudiante. Sources : Insee-DGI, enquêtes Revenus fiscaux et sociaux rétropolées 2002 à 2004, Insee-DGFiP-Cnaf-Cnav-CCMSA, enquêtes Revenus fiscaux et sociaux 2005 à 2014. Lecture : une fois neutralisés les effets de taille des ménages, les retraités ont un niveau de vie médian d’au moins 16 270 € par an en 2004 ; les actifs ont la même année un niveau de vie médian de 17 780 € ou plus, soit un écart de 8 % entre ces niveaux de vie moyens. En 2014, le rapport des niveaux de vie médian relatifs entre retraités et actifs atteint 96,7 % par unité de consommation, soit une hausse de 0,9 point par rapport à 2013. Ce ratio était resté relativement stable entre 2005 et 2011 (+1,4 point) et entre 2012 et 2013 (+0,3 point). Le changement méthodologique de l’enquête en 2012 (cf. sources du tableau ci-dessus) rend difficile l’analyse du bond de 3,1 points entre 2011 et 2012.
 <!-- /tableau -->
 
 Cet indicateur montre que les retraités bénéficient d’un niveau de vie très proche de celui des actifs. Le niveau particulièrement élevé du ratio s’explique notamment par la prise en compte des revenus patrimoniaux dans le calcul du niveau de vie. En effet, les personnes âgées qui ont pu constituer leur patrimoine tout au long du cycle de vie détiennent généralement plus de patrimoine que les actifs.
@@ -3382,7 +3295,6 @@ Comme le souligne l’INSEE, ce constat est néanmoins à nuancer en raison nota
 
 <!-- p. 77 -->
 <!-- entete-page: Objectif n°1 :Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités -->
-<!-- pied-page: Programme "Retraites" • 77 -->
 
 Par ailleurs, une autre étude de l’INSEE1 montre que si le taux de pauvreté des retraités a baissé depuis 2011 notamment avec les revalorisations du minimum vieillesse, les inégalités de niveau de vie entre les retraités se sont accrues au détriment des retraités les plus âgés. La part de la population de retraités pauvres augmente avec l’âge : le taux de pauvreté des retraités âgés de 65 ans à 74 ans est de 5,6 %, il est de 8,5 % chez les plus de 75 ans. Le niveau de vie relatif médian des 75 ans et plus représente 89 %2 de celui des retraités âgés 65 à 74 ans en 2009 alors qu’il se situait à 94 % en 1996. Ce phénomène s’explique en grande partie par l’effet noria (les nouveaux retraités ont des carrières plus longues, plus complètes donc des pensions plus élevées que leurs ainés), mais également par la baisse de revenus disponible en cas de veuvage. Les femmes sont d’autant plus touchées par ce dernier point, elles ont en moyenne une pension de retraite plus faible que leur conjoint.
 
@@ -3404,14 +3316,13 @@ Il est probable que ces apports méthodologiques conduisent à améliorer la sit
 
 <!-- p. 78 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 78 • Programme "Retraites" -->
 
 ### Indicateur n°1-2 : Évolution des prix et revalorisation des pensions
 
 Finalité : tous les retraités doivent pouvoir bénéficier d’une garantie du pouvoir d’achat de leur pension. Pour approcher cet engagement, le présent indicateur met en rapport l’évolution des prix et la revalorisation des pensions des principaux régimes de base et complémentaires.
 
 <!-- tableau id=p078-t173 pages=78 -->
-Résultats : l’évolution des prix et les revalorisations successives des pensions depuis 2003 sont présentées dans le tableau suivant, en moyenne annuelle (base 100 en 1993) :
+- **Titre** : Résultats : l’évolution des prix et les revalorisations successives des pensions depuis 2003 sont présentées dans le tableau suivant, en moyenne annuelle (base 100 en 1993) :
 
 |  | 1993 | 2003 | 2004 | 2006 | 2008 | 2010 | 2012 | 2014 | 2015 | 2016(p) | Evol 2016(p)/2003 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3420,9 +3331,9 @@ Résultats : l’évolution des prix et les revalorisations successives des pens
 | ARRCO | 100 | 112,1 | 114,0 | 118,2 | 122,1 | 124,8 | 129,8 | 131,6 | 131,6 | 131,6 | 17,4% | pouvoir |
 | AGIRC | 100 | 107,7 | 109,6 | 113,6 | 117,3 | 119,9 | 122,7 | 124,0 | 124,0 | 124,0 | 15,1% | d'achat |
 | Prix (hors tabac) | 100 | 114,9 | 116,8 | 120,8 | 126,0 | 127,9 | 133,0 | 134,6 | 134,6 | 134,6 | 17,2% |  |
-<!-- /tableau -->
 
-Source : DSS.
+- **Source** : DSS.
+<!-- /tableau -->
 
 Selon les évolutions des revalorisations de pension et des prix, une pension du régime général liquidée en 1993 a bénéficié de légers gains de pouvoir d’achat entre l’année de la liquidation et 2016. Le cumul des gains de pouvoir d’achat s’élève à + 3,2 points (137,8 – 134,6) entre ces deux années. En revanche, les évolutions de la revalorisation de la pension de la fonction publique et des pensions complémentaires AGIRC et ARRCO sont inférieures à celle du prix. La perte cumulée de pouvoir d’achat en 2016 par rapport à 1993 est particulièrement marquée pour l’AGIRC : la revalorisation cumulée était inférieure de 10,6 points à l’évolution des prix pour l’AGIRC contre 3 points pour l’ARRCO et 2,3 points pour la fonction publique.
 
@@ -3438,7 +3349,6 @@ Précisions méthodologiques : l’indicateur retenu permet d’approcher l’é
 
 <!-- p. 79 -->
 <!-- entete-page: Objectif n°1 :Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités -->
-<!-- pied-page: Programme "Retraites" • 79 -->
 
 ### Indicateur n°1-3 : Proportion de personnes retraitées ayant un niveau de vie inférieur au seuil de pauvreté
 
@@ -3465,7 +3375,6 @@ Précisions méthodologiques : l’indicateur est calculé à partir des donnée
 
 <!-- p. 80 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 80 • Programme "Retraites" -->
 
 ### Indicateur n°1-4 : Écart de niveau de pension entre les femmes et les hommes
 
@@ -3481,9 +3390,9 @@ Résultats : le tableau suivant donne le montant brut des pensions de droit dire
 | › Hommes Femmes Ratio femmes /hommes (%) |  | 1 338 730 54,6 | 1 378 756 54,7 | 1 420 789 55,5 | 1 459 820 56,2 | 1 500 857 57,1 | 1 524 877 57,5 | 1 552 899 57,9 | 1 603 932 58,1 | 1 617 967 59,8 | 1 642 993 60,5 | 1 660 1 007 60,7 |  |
 | Pensions moyennes (base et complémentaires, y compris réversion et majoration pour enfants)* |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Hommes Femmes Ratio femmes /hommes (%) |  | 1 400 983 70,2 | 1 442 1 013 70,2 | 1 486 1 045 70,3 | 1 528 1 080 70,7 | 1 568 1 125 71,8 | 1 594 1 148 72 | 1 623 1 174 72,4 | 1 677 1 204 71,8 | 1 688 1 250 74,0 | 1 715 1 284 74,8 | 1 734 1 296 74,7 |  |
-<!-- /tableau -->
 
-Sources : EACR, EIR, modèle ANCETRE de la DREES. Champ : retraités titulaires d’un droit direct dans un régime de retraite de base ou complémentaire, résidant en France ou à l’étranger, vivants au 31 décembre de l’année n. *Les éléments accessoires autres que la majoration de pension pour 3 enfants (majoration pour conjoint à charge, tierce personne…) et les allocations du minimum vieillesse ne sont pas retracés.
+- **Source** : EACR, EIR, modèle ANCETRE de la DREES. Champ : retraités titulaires d’un droit direct dans un régime de retraite de base ou complémentaire, résidant en France ou à l’étranger, vivants au 31 décembre de l’année n. *Les éléments accessoires autres que la majoration de pension pour 3 enfants (majoration pour conjoint à charge, tierce personne…) et les allocations du minimum vieillesse ne sont pas retracés.
+<!-- /tableau -->
 
 En 2014, l’ensemble des avantages de retraite de droit direct perçus par les femmes s’élève à 1 007 euros par mois, soit 60,7 % du montant moyen perçu par les hommes (hors revalorisation exceptionnelle de 40 euros versée aux retraités percevant une pension inférieure à 1 200 euros en 2014). Si on prend en compte la pension de réversion et la majoration pour enfants, la pension des femmes s’élève alors à 1 296 euros, soit 74,7 % du montant perçu par les hommes. Si les régimes de retraite de base assurent une certaine redistribution entre genres en raison des dispositions non contributives qui avantagent les carrières incomplètes (notamment les majorations de durée d’assurance pour enfants), la logique des régimes complémentaires est plus strictement contributive.
 
@@ -3499,7 +3408,6 @@ Sur plus longue période, les écarts de pension de droit direct entre les femme
 
 <!-- p. 81 -->
 <!-- entete-page: Objectif n°1 :Assurer un niveau de vie adapté aux retraités et garantir la solidarité entre retraités -->
-<!-- pied-page: Programme "Retraites" • 81 -->
 
 Entre 2008 et 2014, l’écart de pension (y compris majorations de pensions pour enfants et pension de réversion) entre les hommes et les femmes s’est également réduit mais dans une mesure légèrement inférieure. Cela s’explique par le fait que le complément de pension (comprenant la pension de réversion) qui bénéficie davantage aux femmes qu’aux hommes en proportion du montant de pension, a évolué moins vite que les pensions de droits direct. En effet, le montant de la pension de réversion d’une femme dépend du montant que percevait son mari. De plus, avec l’augmentation de pension de droit direct des femmes, de plus en plus de femmes dépassent la condition de revenu maximum nécessaire pour bénéficier d’une pension de réversion.
 
@@ -3515,7 +3423,6 @@ Les évolutions entre 2011 et 2012 et entre 2007 et 2008 sont à prendre avec pr
 
 <!-- p. 82 -->
 <!-- entete-page: Obj ectif n°2 : Amélior er la connai ssance par l es assurés de l eurs dr oits à l a r etrai te PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 82 • Programme "Retraites" -->
 
 ### Indicateur n°2-1 : Proportion des relevés individuels de situation (RIS) et des estimations indicatives globales de pension (EIG) envoyés aux assurés des générations ciblées par le droit à l'information
 
@@ -3550,22 +3457,21 @@ Résultats : les résultats présentent la part des assurés éligibles à recev
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RIS | 94% | 94% | 95% | 95% | 94% | 95% | 96 % | 95% |
 | › EIG | 87% | 88% | 82% | 81% | 81% | 89% | 87 % | 90% |
-<!-- /tableau -->
 
-Source : GIP Union Retraite
+- **Source** : GIP Union Retraite
+<!-- /tableau -->
 
 Le taux d'expédition des RIS s'établit à 96 % en 2015, un niveau stable depuis 2009. Celui des EIG est de 87 % : après avoir retrouvé son niveau de 2010, il connaît une légère baisse liée aux difficultés de la mise en place des nouveaux calculs liés au cumul emploi retraite. De 2011 à 2013, les difficultés liées à la liquidation (mise en œuvre des envois en cas de liquidation partielle notamment) avaient entrainé la non composition d'une part sensible d'EIG. La correction de ces effets avait nécessité des développements supplémentaires dans certains régimes. Ces développements ont été terminés pour la campagne 2014.
 
 <!-- p. 83 -->
 <!-- entete-page: Objectif n°2 :Améliorer la connaissance par les assurés de leurs droits à la retraite -->
-<!-- pied-page: Programme "Retraites" • 83 -->
 
 Perspectives : le GIP Union Retraite a été créé en application de la loi du 20 janvier 2014. Il prend la suite du Gip Info Retraite pour ce qui concerne le droit à l’information, mais s’est vu affecter un grand nombre de nouvelles missions liées à l’inter-régimes. Parmi celles-ci figure la création d’un portail inter-régimes qui doit permettre, à court terme, d’accéder aux services en ligne du droit à l’information mais aussi à un ensemble de services partagés par les régimes, notamment le futur simulateur appuyé sur les données réelles, l’EIG en ligne, etc. Cette livraison interviendra le 4 octobre 2016.
 
 Satisfaction des assurés : comme tous les ans depuis la campagne de 2007, le GIP fait réaliser une enquête de satisfaction auprès des destinataires du droit à l’information.
 
 <!-- tableau id=p083-t216 pages=83 -->
-Les résultats montrent que les bénéficiaires jugent la démarche d’envoi systématique utile, voire très utile (en %) :
+- **Titre** : Les résultats montrent que les bénéficiaires jugent la démarche d’envoi systématique utile, voire très utile (en %) :
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3575,7 +3481,7 @@ Les résultats montrent que les bénéficiaires jugent la démarche d’envoi sy
 <!-- /tableau -->
 
 <!-- tableau id=p083-t296 pages=83 -->
-Par ailleurs, les tableaux des montants estimatifs sont jugés clairs par une large majorité des assurés :
+- **Titre** : Par ailleurs, les tableaux des montants estimatifs sont jugés clairs par une large majorité des assurés :
 
 |  | Très clair | Assez clair | Peu clair | Pas clair du tout | NSP |
 | --- | --- | --- | --- | --- | --- |
@@ -3583,7 +3489,7 @@ Par ailleurs, les tableaux des montants estimatifs sont jugés clairs par une la
 <!-- /tableau -->
 
 <!-- tableau id=p083-t352 pages=83 -->
-Enfin, les documents sont majoritairement perçus comme complets et justes :
+- **Titre** : Enfin, les documents sont majoritairement perçus comme complets et justes :
 
 | En % | Oui | Non | NSP |
 | --- | --- | --- | --- |
@@ -3597,7 +3503,6 @@ Précisions méthodologiques : les courriers revenant pour motif « Pli non dist
 
 <!-- p. 84 -->
 <!-- entete-page: Obj ectif n°3 : Aug menter progressi vement la durée d’ acti vité et accr oitre l’emploi des tr availleurs âg ées PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 84 • Programme "Retraites" -->
 
 ### Indicateur n°3-1 : Âge effectif au départ à la retraite des assurés du régime général par genre, des régimes alignés et de la fonction publique
 
@@ -3623,39 +3528,34 @@ Il est à noter, qu’en moyenne, que les hommes partent en retraite plus tôt q
 
 Résultats : l’âge moyen de départ en retraite des assurés de la CNAV évolue comme suit :
 
-#### Âge moyen de départ*
-
 <!-- tableau id=p084-t568 pages=84 -->
-Âge moyen de départ*
+- **Titre** : Âge moyen de départ*
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015(p) | 2016(p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hommes | 60,7 | 60,7 | 60,6 | 60,5 | 60,5 | 61,4 | 61,2 | 61,7 | 61,8 | 61,7 | 61,9 | 62,0 | 62,1 |  |
 | Femmes | 62,1 | 61,9 | 61,6 | 61,5 | 61,5 | 61,8 | 61,7 | 62,2 | 62,6 | 62,4 | 62,6 | 62,8 | 62,7 | Accrois-sement |
 | Ensemble | 61,3 | 61,2 | 61,0 | 61,0 | 61,0 | 61,6 | 61,5 | 62,0 | 62,2 | 62,1 | 62,3 | 62,4 | 62,5 |  |
+
+- **Source** : CNAV. *pour cause de vieillesse.
 <!-- /tableau -->
 
-Source : CNAV. *pour cause de vieillesse.
-
-#### Âge moyen de départ corrigé des retraites anticipées
-
 <!-- tableau id=p084-t661 pages=84 -->
-Âge moyen de départ corrigé des retraites anticipées
+- **Titre** : Âge moyen de départ corrigé des retraites anticipées
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015(p) | 2016(p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hommes | 61,5 | 61,5 | 61,3 | 61,2 | 61,2 | 61,2 | 61,2 | 61,8 | 62,1 | 62,0 | 62,5 | 62,8 | 62,7 |  |
 | Femmes | 62,3 | 62,1 | 61,8 | 61,7 | 61,8 | 61,7 | 61,7 | 62,4 | 62,7 | 62,4 | 62,9 | 63,2 | 63,0 | Accrois-sement |
 | Ensemble | 61,9 | 61,8 | 61,5 | 61,4 | 61,4 | 61,5 | 61,5 | 62,1 | 62,4 | 62,2 | 62,7 | 63,0 | 62,9 |  |
-<!-- /tableau -->
 
-Source : CNAV.
+- **Source** : CNAV.
+<!-- /tableau -->
 
 L’âge moyen de départ en retraite au régime général a augmenté au cours de la dernière décennie. Après une période de légère décroissance entre 2004 et 2008, il a ensuite augmenté de manière importante, passant de 61 ans en 2008 à 62,5 ans en 2016. Cette évolution s’explique par la combinaison de plusieurs facteurs, notamment les dispositifs de retraite anticipée, les politiques de relèvement de l’âge légal de départ à la retraite et les effets de structure démographique.
 
 <!-- p. 85 -->
 <!-- entete-page: Objectif n°3 :Augmenter progressivement la durée d’activité et accroitre l’emploi des travailleurs âgées -->
-<!-- pied-page: Programme "Retraites" • 85 -->
 
 La création de la retraite anticipée en 2004 a fait baisser l’âge moyen des départs au régime général. Cette baisse a été beaucoup plus marquée chez les hommes compte tenu de leur proportion plus importante (autour de 80 %) parmi les bénéficiaires de la retraite anticipée. Dans un deuxième temps, le durcissement des conditions de liquidation anticipée, appliqué à partir de 2009, a conduit à une réduction du nombre de nouveaux retraités partant en retraite avant 60 ans, induisant une hausse de l’âge moyen à la liquidation (cf. indicateur de cadrage n°5), qui est passé de 61 ans en 2008 à 61,6 ans en 2009. Le report à 2010, par certains assurés, de leur départ s’étant néanmoins traduit par un rebond du nombre de départs anticipés, l’âge moyen a légèrement diminué en 2010. Les assouplissements successifs de la retraite anticipée pour carrière longue (la réforme de 2010, le décret du 2 juillet 2012 et la réforme de 2014) ont finalement atténué, à partir de 2010, la hausse de l’âge moyen de départ en retraite, qui est imputable à d’autres facteurs.
 
@@ -3735,28 +3635,25 @@ Source : CNAV.
 
 <!-- p. 86 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 86 • Programme "Retraites" -->
 
 Le Conseil d’orientation de retraite (COR) propose un autre indicateur de suivi de l’évolution des âges de départ à la retraite : l’âge conjoncturel. Cet indicateur présente l’avantage de neutraliser les effets de structure démographique, comme l’arrivée à l’âge de la retraite des générations du baby-boom, et intègre l’information disponible la plus récente. En effet, à la différence de l’âge moyen de départ par génération, qui ne peut être déterminé que tardivement, lorsque la génération a atteint au moins l’âge d’annulation de la décote, l’âge conjoncturel peut être obtenu pour les générations qui ne sont pas encore complètement parties à la retraite, du fait de son mode de calcul basé sur les taux de retraités.
 
-#### Age conjoncturel de départ
-
 <!-- tableau id=p086-t174 pages=86 -->
-Age conjoncturel de départ
+- **Titre** : Age conjoncturel de départ
 
 |  | 2012 | 2013 | 2014 | 2015(p) | 2016(p) |
 | --- | --- | --- | --- | --- | --- |
 | Hommes | 62,0 | 62,0 | 62,2 | 62,4 | 62,6 |
 | Femmes | 62,4 | 62,5 | 62,6 | 62,8 | 63,0 |
 | Ensemble | 62,2 | 62,3 | 62,4 | 62,6 | 62,8 |
-<!-- /tableau -->
 
-Source : CNAV.
+- **Source** : CNAV.
+<!-- /tableau -->
 
 L’âge conjoncturel augmente progressivement depuis 2012, puisqu’il passerait de 62,2 ans en 2012 à 62,8 ans en 2016. Cette hausse est liée aux différentes réformes mises en place, et notamment à la montée en charge du relèvement de l’âge légal de la retraite.
 
 <!-- tableau id=p086-t330 pages=86 -->
-L’âge moyen de départ en retraite des assurés des régimes alignés (RSI et MSA salariés), de la MSA non-salariés et de la fonction publique évolue comme suit :
+- **Titre** : L’âge moyen de départ en retraite des assurés des régimes alignés (RSI et MSA salariés), de la MSA non-salariés et de la fonction publique évolue comme suit :
 
 |  | 2004 | 2006 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015(p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3767,9 +3664,9 @@ L’âge moyen de départ en retraite des assurés des régimes alignés (RSI et
 | FP Territoriale* | 59,2 | 59,3 | 59,1 | 59,8 | 59,9 | 58,9 | 61,2 | 61,3 | 61,6 | 61,8 |  |
 | FP Hospitalière* | 56,0 | 56,5 | 56,4 | 56,8 | 56,7 | 55,1 | 58,6 | 58,9 | 59,4 | 59,8 |  |
 | FP d'État (civils)* | 57,9 | 58,7 | 59,0 | 59,4 | 59,5 | 58,5 | 60,7 | 60,9 | 61,1 | 61,4 |  |
-<!-- /tableau -->
 
-Source : MSA, RSI, CNRACL et DGFIP, Service des retraites de l'État, bases des pensions. *Hors invalidité
+- **Source** : MSA, RSI, CNRACL et DGFIP, Service des retraites de l'État, bases des pensions. *Hors invalidité
+<!-- /tableau -->
 
 Depuis dix ans, l’âge moyen de départ en retraite des assurés de la branche « commerçants » du RSI est plus élevé que celui observé dans les autres régimes. En 2015, il s’élevait à 63,2 ans, contre 61,8 ans pour les salariés agricoles affiliés à la MSA, 62,3 pour les non-salariés agricoles et 62,4 ans pour les assurés de la branche « artisans » du RSI. Les régimes de la fonction publique sont caractérisés par un âge moyen de départ en retraite plus faible que les régimes du secteur privé, notamment en raison des différents dispositifs spécifiques qui permettent de partir en retraite avant l’âge légal (cf. indicateur de cadrage n°6). Cet écart tend toutefois à diminuer fortement avec le temps : l’écart entre les assurés de la fonction publique hospitalière (FPH, régime où l’âge de départ en retraite est le plus faible) et ceux du régime général est passé de 5,3 ans en 2004 à 2,6 ans en 2015, où l’âge moyen de départ en retraite s’établissait à 59,8 ans pour la FPH, 61,8 ans pour les assurés de la fonction publique territoriale (FPT) et 61,4 ans pour les assurés civils de la fonction publique d’État (FPE).
 
@@ -3779,7 +3676,6 @@ Malgré un fort recul en 2011, l’âge moyen de départ en retraite des assuré
 
 <!-- p. 87 -->
 <!-- entete-page: Objectif n°3 :Augmenter progressivement la durée d’activité et accroitre l’emploi des travailleurs âgées -->
-<!-- pied-page: Programme "Retraites" • 87 -->
 
 Construction de l’indicateur : les âges sont estimés en moyenne annuelle. Pour le régime général, l’âge pris en compte est celui à la date d’effet de la pension, c'est-à-dire au moment où l’assuré est éligible à une pension de retraite.
 
@@ -3795,7 +3691,6 @@ L’âge conjoncturel est calculé à partir des taux de retraités (nombre de r
 
 <!-- p. 88 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 88 • Programme "Retraites" -->
 
 ### Indicateur n°3-2 : Durée moyenne tous régimes cotisée et validée lors du départ à la retraite par les affiliés de la CNAV, par genre
 
@@ -3829,15 +3724,14 @@ Résultats : les évolutions de la durée moyenne, tous régimes, cotisée et va
 | 2015 (p) | 150 | 160 | 160 | 114 | 135 | 151 | 132 | 147 | 155 |
 | 2016 (p) | 150 | 159 | 159 | 121 | 141 | 158 | 135 | 150 | 159 |
 | Objectif | Accroissement |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNAV.
+- **Source** : CNAV.
+<!-- /tableau -->
 
 En 2016, la durée obtenue en contrepartie d’une activité ayant donné lieu à cotisation (durée cotisée) serait dans l’ensemble de 135 trimestres en moyenne. La durée validée qui prend en compte les trimestres assimilés et les majorations de durée d’assurance (MDA) atteindrait quant à elle 159 trimestres. Un écart entre genre en faveur des hommes subsiste au niveau du nombre de trimestres cotisés (150 trimestres pour les hommes contre 121 pour les femmes), mais il se réduit considérablement lorsque l’on compare les trimestres validés (159 trimestres pour les hommes contre 158 pour les femmes).
 
 <!-- p. 89 -->
 <!-- entete-page: Objectif n°3 :Augmenter progressivement la durée d’activité et accroitre l’emploi des travailleurs âgées -->
-<!-- pied-page: Programme "Retraites" • 89 -->
 
 Depuis 2005, les durées validées et cotisées suivent des évolutions relativement proches: elles ont augmenté de 5 trimestres pour les hommes et respectivement de 18 et 19 trimestres pour les femmes. Mais le rallongement de ces durées ne s’est pas réalisé de manière linéaire. Après une première hausse entre 2005 et 2008, la durée cotisée a chuté en 2009 pour ensuite évoluer de manière différente pour les hommes et les femmes jusqu’en 2011 : elle a augmenté progressivement pour retrouver un niveau équivalent à celui de 2005 pour les hommes, tandis que la durée cotisée des femmes s’est maintenue à un niveau supérieur à celui de 2005 (+4 trimestres). La hausse de la durée cotisée s’est réellement amorcée à partir de 2011. La durée moyenne des hommes et des femmes a respectivement crû de 5 et 7 trimestres en 3 ans. Celle des hommes est ensuite restée stable, tandis que la durée cotisée des femmes a de nouveau augmenté de 7 trimestres entre 2015 et 2016.
 
@@ -3845,10 +3739,8 @@ Cette évolution des durées cotisées et validées sur les dix dernières anné
 
 Le facteur démographique a eu des effets sur les durées validées surtout entre 2005 et 2011. Il existe des différences notables de la durée validée selon l’âge de départ à la retraite. Selon les prévisions pour l’année 2016, le nombre moyen de trimestres validés par des hommes partant en retraite avant 60 ans serait supérieur d’environ 13 trimestres à celui validé par des hommes partant en retraite entre 60 et 64 ans, et de 45 trimestres par rapport aux assurés qui partent après 65 ans. Ces écarts sont plus prononcés pour les femmes pour lesquelles ces différences de durée validée s’étendraient respectivement à 24 et 74 trimestres. En effet, les personnes ayant les carrières les plus complètes partent à la retraite plus tôt que les personnes ayant des carrières incomplètes et qui retardent leur départ afin de réduire ou annuler la décote. Les retraités partant jeunes disposent ainsi de durées validées plus importantes que ceux qui partent à l’âge taux plein ou plus tard. La variation du poids d’une tranche d’âge dans la population (à comportement de départ égal) affecte par conséquent directement la durée validée moyenne.
 
-#### Durée d’assurance validée en fonction de l’âge de départ en retraite (avec majoration de durée d’assurance)
-
 <!-- tableau id=p089-t362 pages=89 -->
-Durée d’assurance validée en fonction de l’âge de départ en retraite (avec majoration de durée d’assurance)
+- **Titre** : Durée d’assurance validée en fonction de l’âge de départ en retraite (avec majoration de durée d’assurance)
 
 |  | Hommes › avant 60 ans | Hommes › 60 à 64 ans | Hommes › après 65 ans | Femmes › avant 60 ans | Femmes › 60 à 64 ans | Femmes › après 65 ans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3864,9 +3756,9 @@ Durée d’assurance validée en fonction de l’âge de départ en retraite (av
 | 2014 | 172 | 165 | 135 | 178 | 167 | 114 |
 | 2015 (p) | 173 | 165 | 137 | 181 | 167 | 117 |
 | 2016 (p) | 178 | 165 | 134 | 191 | 170 | 125 |
-<!-- /tableau -->
 
-Source : CNAV.
+- **Source** : CNAV.
+<!-- /tableau -->
 
 Les durées validées tous régimes mesurées par la CNAV ont connu une augmentation significative en 2006 (+3 trimestres pour l’ensemble de la population) principalement en raison de l’arrivée à l’âge de la retraite des premières générations nombreuses d’après guerre : la proportion de départs à 60 ans, puis 61 ans, s’est accrue par rapport aux années précédentes induisant une hausse du nombre moyen de trimestres validés. On observe en revanche une baisse de la durée moyenne en 2011, année où la première génération du baby boom (1946) a liquidé au taux plein (à 65 ans). La baisse a été plus marquée chez les femmes qui sont plus nombreuses à partir à 65 ans.
 
@@ -3876,7 +3768,6 @@ Par ailleurs, l’écart de la durée moyenne validée entre genres, structurell
 
 <!-- p. 90 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 90 • Programme "Retraites" -->
 
 La distribution de la durée tous régimes par les assurés liquidant en 2016 met en évidence une forte concentration des individus ayant une durée validée proche de celle requise pour le taux plein (166 trimestres pour les générations atteignant 61 ans en 2016). Néanmoins, on constate là encore des différences entre les hommes et les femmes. En effet, la part des femmes est plus élevée pour les durées inférieures à la durée requise pour le taux plein ou très élevées (effet de la majoration de durée d’assurance pour enfant) tandis que la part des hommes est plus importante pour les durées proches de celle nécessaire pour le taux plein.
 
@@ -3910,30 +3801,25 @@ Précisions méthodologiques : le champ couvert par cet indicateur est celui des
 
 <!-- p. 91 -->
 <!-- entete-page: Objectif n°3 :Augmenter progressivement la durée d’activité et accroitre l’emploi des travailleurs âgées -->
-<!-- pied-page: Programme "Retraites" • 91 -->
 
 ### Indicateur n°3-3 : Taux d’emploi des 55-64 ans
 
 Finalité : la stratégie « Europe 2020 » pour l'emploi et la croissance succédant à la stratégie de Lisbonne (2000-2010) a été décidée par les conseils européens de mars et de juin 2010. Parmi les nouveaux grands objectifs chiffrés figure l’ambition de porter à 75 % le taux d'emploi des femmes et des hommes âgés de 20 à 64 ans, notamment grâce à une plus grande participation des travailleurs âgés. Résultats : le taux d’emploi des 55-64 ans évolue comme suit en France métropolitaine et dans l’Union européenne :
 
-#### Taux d’emploi des seniors, brut et corrigé des variations démographiques (en %)
-
 <!-- tableau id=p091-t199 pages=91 -->
-Taux d’emploi des seniors, brut et corrigé des variations démographiques (en %)
+- **Titre** : Taux d’emploi des seniors, brut et corrigé des variations démographiques (en %)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | France | 37,0 | 37,8 | 38,5 | 38,1 | 38,2 | 38,2 | 38,9 | 39,7 | 41,4 | 44,5 | 45,6 | 47,0 | 48,8 |  |
 | Taux d'emploi "sous-jacent" | 32,9 | 33,3 | 34,0 | 34,3 | 35,2 | 36,0 | 37,4 | 39,1 | 41,3 | 44,3 | 45,4 | 46,7 | 48,3 | Augmen-tation |
 | UE 28 | 39,8 | 40,4 | 42,2 | 43,3 | 44,5 | 45,5 | 45,9 | 46,2 | 47,2 | 48,7 | 50,1 | 51,8 | 53,3 |  |
+
+- **Source** : INSEE, enquêtes Emploi, calculs DARES pour la France (champ : France métropolitaine ; âge à la date de l’enquête) ; Eurostat, enquêtes Force de travail pour l’UE à 28. Lecture : le taux d’emploi « sous-jacent » est un taux d’emploi corrigé des effets de composition démographique. Remarque : les données diffusées par Eurostat ne permettent pas de calculer les taux d’emploi « sous-jacents » pour les différents pays européens.
 <!-- /tableau -->
 
-Sources : INSEE, enquêtes Emploi, calculs DARES pour la France (champ : France métropolitaine ; âge à la date de l’enquête) ; Eurostat, enquêtes Force de travail pour l’UE à 28. Lecture : le taux d’emploi « sous-jacent » est un taux d’emploi corrigé des effets de composition démographique. Remarque : les données diffusées par Eurostat ne permettent pas de calculer les taux d’emploi « sous-jacents » pour les différents pays européens.
-
-#### Taux d’emploi des seniors en France, brut et corrigé des variations démographiques par tranche d’âge (en %)
-
 <!-- tableau id=p091-t346 pages=91 -->
-Taux d’emploi des seniors en France, brut et corrigé des variations démographiques par tranche d’âge (en %)
+- **Titre** : Taux d’emploi des seniors en France, brut et corrigé des variations démographiques par tranche d’âge (en %)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3946,20 +3832,17 @@ Taux d’emploi des seniors en France, brut et corrigé des variations démograp
 | 65-69 ans | 2,6 | 2,9 | 2,8 | 2,4 | 3,2 | 3,6 | 3,7 | 4,0 | 5,2 | 5,9 | 5,6 | 5,6 | 5,9 |
 | Taux d'emploi "sous-jacent" | 2,6 | 2,8 | 2,8 | 2,5 | 3,2 | 3,6 | 3,5 | 3,8 | 5,0 | 5,6 | 5,3 | 5,4 | 5,8 |
 | UE 28 | 8,4 | 8,5 | 8,8 | 9,1 | 9,5 | 10,0 | 10,1 | 10,2 | 10,6 | 11,0 | 11,2 | 11,5 | 11,6 |
-<!-- /tableau -->
 
-Sources : INSEE, enquêtes Emploi, calculs DARES pour la France (champ : France métropolitaine ; âge à la date de l’enquête ); Eurostat, enquêtes Force de travail pour l’UE à 28. Lecture : le taux d’emploi « sous-jacent » est un taux d’emploi corrigé des effets de composition démographique.
+- **Source** : INSEE, enquêtes Emploi, calculs DARES pour la France (champ : France métropolitaine ; âge à la date de l’enquête ); Eurostat, enquêtes Force de travail pour l’UE à 28. Lecture : le taux d’emploi « sous-jacent » est un taux d’emploi corrigé des effets de composition démographique.
+<!-- /tableau -->
 
 Le taux d’emploi des seniors, c’est-à-dire la proportion de personnes en emploi entre 55 et 64 ans se situe pour la population des ménages de France métropolitaine à un niveau plus bas que la moyenne européenne (48,8 % en moyenne sur l’année 2015 contre 53,3 % dans l’Europe des 28). Pour les 55-59 ans, le taux d’emploi est supérieur à la moyenne européenne depuis 2011 (69,4 % en 2015 contre 67,0 % dans l’Europe des 28), tandis qu’il est nettement inférieur pour les 60-64 ans (27,5 % en 2015 contre 38,3 % dans l’Europe des 28). Entre 2003 et 2015, le taux d’emploi des 55-64 ans a progressé de 11,8 points en France. Cependant, en raison d’un important effet de structure démographique, l’évolution du taux d’emploi des seniors ne rend pas compte de l’évolution réelle des comportements d’activité entre 2001 et 2010 : en effet, à partir de 2001, les premières générations nombreuses de l’après seconde guerre mondiale ont atteint l’âge de 55 ans et le taux d’emploi des 55-64 ans a dans un premier temps augmenté mécaniquement avec l’accroissement du poids des 55 ans, plus souvent en emploi, dans la classe d’âge des 55-64 ans. Dans un second temps, de 2005 à 2010, le vieillissement de la génération du baby-boom et l’augmentation progressive des plus âgés, moins actifs, dans la classe d’âge des 55-64 ans a contribué à limiter la progression du taux d’emploi des 55-64 ans. Le taux d'emploi « sous-jacent » neutralise cet effet démographique et reflète l’évolution des comportements d’activité d’une classe d’âge (cf. construction de l’indicateur). Ainsi, de 2003 à 2015, corrigé des effets démographiques, le taux d’emploi des seniors a augmenté de 15,4 points. La progression s’est accentuée continument de 2009 à 2012 : alors que l’augmentation était inférieure à 1 point chaque année de 2004 à 2008, elle a été de 1,5 point en 2009 et a atteint 3,1 points en 2012. La progression a été plus lente ensuite, mais toujours plus forte que de 2004 à 2008 (+1,1 point en 2013, +1,3 en 2014 et +1,6 en 2015). Pour les 55-59 ans, après avoir été de 0,8 point par an en moyenne de 2004 à 2008, la progression du taux d’emploi a été particulièrement vive de 2009 à 2012, supérieure à 2 points chaque année. Ensuite, de 2013 à 2015, la hausse est revenue au rythme plus modéré des années 2004-2008. Pour les 60-64 ans, la hausse du taux d’emploi a été d’environ 1 point chaque année de 2007 à 2011. Elle a atteint 2,9 points en 2012, puis environ 2 points par an de 2013 à 2015. De 2008 à 2015, Le taux d’emploi des 65-69 ans reste faible, 5,8 % en 2015 une fois corrigé les effets de structure démographique. Il a cependant très nettement augmenté depuis 2006 (+3,3 points). Pour les 55-59 ans, comme pour les 60-64 ans et les 65-69 ans, la progression du taux d’emploi et du taux d’emploi « sous-jacent » a été de 2008 à 2015 plus fortes en France que dans l’Union européenne (respectivement pour le taux d’emploi de 13,0 %, 11,2 % et 2,3 % en France, contre 8,2 %, 8,2 % et 1,6 % dans l’Union européenne). Les réformes des retraites et l’importance des dispositifs publics de cessation anticipée d’activité (préretraites, dispense de recherche d’emploi, retraites anticipées pour carrières longues, handicap, pénibilité ou amiante) sont les principaux déterminants de l’évolution du taux d’emploi des seniors au cours de ces dernières années. Parmi ces dispositifs, seule la retraite anticipée demeure importante (3,2 % des 55-64 ans fin 2015, comptés en retraite anticipée jusqu’à ce qu’ils atteignent l’âge légal d’ouverture des droits à la retraite), la dispense de recherche d’emploi qui n'admet plus d'entrées depuis 2009 et les préretraites au titre de l’amiante ne concernant plus chacune que 0,2 % des 55-64 ans. De fin 2007 à fin 2012, période où la hausse du taux d’emploi des 55-59 ans a été la plus forte, la part des seniors de cette tranche d’âge bénéficiant d’une mesure publique de cessation anticipée d’activité a fortement baissé (-10 points) pour devenir marginale (2 %), alors qu’elle était stable de 2005 à 2008. Avec le report progressif de 60 à 62 ans de l’âge légal d’ouverture des droits à la retraite, le taux d’emploi des 60-61 ans a fortement accéléré à la mi-2011, expliquant l’accélération du taux d’emploi des 60-64 ans en 2012 en moyenne annuelle, la hausse du taux d’emploi des 62-64 ans étant régulière depuis 2007. L’élargissement des conditions de départ à la retraite à 60 ans inscrit dans le décret du 2 juillet 2012 a ensuite contribué à une moindre progression du taux d’emploi des 60-64 ans de 2013 à 2015 qu’en 2012.
 
 <!-- p. 92 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 92 • Programme "Retraites" -->
-
-#### Taux d’emploi des seniors en France, brut et corrigé des variations démographiques par sexe et tranche d’âge (en %)
 
 <!-- tableau id=p092-t338 pages=92 -->
-Taux d’emploi des seniors en France, brut et corrigé des variations démographiques par sexe et tranche d’âge (en %)
+- **Titre** : Taux d’emploi des seniors en France, brut et corrigé des variations démographiques par sexe et tranche d’âge (en %)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3987,19 +3870,17 @@ Taux d’emploi des seniors en France, brut et corrigé des variations démograp
 | Femmes de 65-69 ans | 1,6 | 1,9 | 2,4 | 1,9 | 2,4 | 2,8 | 2,9 | 3,0 | 4,2 | 4,8 | 4,4 | 4,3 | 4,8 |
 | › Taux d'emploi "sous-jacent" | 1,7 | 1,9 | 2,4 | 1,9 | 2,4 | 2,8 | 2,8 | 2,8 | 4,1 | 4,5 | 4,2 | 4,2 | 4,7 |
 | UE 28 | 6,1 | 6,0 | 6,2 | 6,4 | 6,7 | 7,1 | 7,4 | 7,6 | 7,9 | 8,0 | 8,2 | 8,4 | 8,6 |
-<!-- /tableau -->
 
-Sources : INSEE, enquêtes Emploi, calculs DARES pour la France (champ : France métropolitaine ; âge à la date de l’enquête ) ; Eurostat, enquêtes Force de travail pour l’UE à 28. Lecture : le taux d’emploi « sous-jacent » est un taux d’emploi corrigé des effets de composition démographique. Entre 2003 à 2015, la progression du taux d’emploi « sous-jacent » de l’ensemble des 55-64 ans a été supérieure pour les femmes (+16,8 points, contre +13,9 points pour les hommes), cette progression plus rapide s’observant à la fois pour les 55-59 ans et les 60-64 ans. Cependant, entre 2008 et 2012, malgré la hausse tendancielle de l’activité féminine, la progression du taux d’emploi « sous-jacent » des 55-59 ans avait été plus forte pour les hommes que pour les femmes, ces derniers étant davantage concernés par les dispositifs publics de cessation anticipée d’activité qui ont nettement reculé sur cette période. De même, pour les 60-64 ans, la progression du taux d’emploi « sous-jacent » avait été plus rapide pour les hommes que pour les femmes entre 2006 et 2012. Entre 2012 et 2015, la hausse du taux d’emploi sous-jacent des 55-59 ans et 60-64 ans a été plus rapide pour les femmes (respectivement de +2,7 et +7,5 points contre +1,4 et +4,1 points pour les hommes). Pour les 60-64 ans, l’élargissement des conditions de départ à la retraite à 60 ans a eu un impact beaucoup plus important pour les hommes (la proportion de 60-64 ans en retraite anticipée a augmenté de 7,3 points pour les hommes entre fin 2011 et fin 2015, contre 3,4 points pour les femmes).
+- **Source** : INSEE, enquêtes Emploi, calculs DARES pour la France (champ : France métropolitaine ; âge à la date de l’enquête ) ; Eurostat, enquêtes Force de travail pour l’UE à 28. Lecture : le taux d’emploi « sous-jacent » est un taux d’emploi corrigé des effets de composition démographique. Entre 2003 à 2015, la progression du taux d’emploi « sous-jacent » de l’ensemble des 55-64 ans a été supérieure pour les femmes (+16,8 points, contre +13,9 points pour les hommes), cette progression plus rapide s’observant à la fois pour les 55-59 ans et les 60-64 ans. Cependant, entre 2008 et 2012, malgré la hausse tendancielle de l’activité féminine, la progression du taux d’emploi « sous-jacent » des 55-59 ans avait été plus forte pour les hommes que pour les femmes, ces derniers étant davantage concernés par les dispositifs publics de cessation anticipée d’activité qui ont nettement reculé sur cette période. De même, pour les 60-64 ans, la progression du taux d’emploi « sous-jacent » avait été plus rapide pour les hommes que pour les femmes entre 2006 et 2012. Entre 2012 et 2015, la hausse du taux d’emploi sous-jacent des 55-59 ans et 60-64 ans a été plus rapide pour les femmes (respectivement de +2,7 et +7,5 points contre +1,4 et +4,1 points pour les hommes). Pour les 60-64 ans, l’élargissement des conditions de départ à la retraite à 60 ans a eu un impact beaucoup plus important pour les hommes (la proportion de 60-64 ans en retraite anticipée a augmenté de 7,3 points pour les hommes entre fin 2011 et fin 2015, contre 3,4 points pour les femmes).
+<!-- /tableau -->
 
 <!-- p. 93 -->
 <!-- entete-page: Objectif n°3 :Augmenter progressivement la durée d’activité et accroitre l’emploi des travailleurs âgées -->
-<!-- pied-page: Programme "Retraites" • 93 -->
 
 Construction de l’indicateur : l’indicateur est construit par la DARES à partir des enquêtes emploi de l’INSEE. Le taux d’emploi d’une classe d’âge est le nombre de personnes en emploi rapporté à la population totale de la classe d’âge. Le taux d’emploi « sous-jacent » est égal à la moyenne arithmétique des taux par âge détaillé : il n’est donc pas pondéré par la taille des différentes cohortes et permet de neutraliser les effets de composition démographique particulièrement importants de 2001 à 2010 avec le passage de la première cohorte du baby-boom (personnes nées en 1946) dans l’ensemble de la classe d’âge des 55-64 ans entre ces deux années. Au premier trimestre 2013, le questionnaire de l’enquête emploi a été rénové. Les séries de l’indicateur ont été rétropolées afin que les données des années 2003-2012 soient comparables à celles des années ultérieures.
 
 <!-- p. 94 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 94 • Programme "Retraites" -->
 
 ### Indicateur n°3-4 : Proportion d’assurés du régime général ayant reporté au moins un trimestre de salaires au cours de l’année précédant la liquidation de leur retraite
 
@@ -4007,10 +3888,8 @@ Finalité : permettre aux salariés âgés de se maintenir en emploi jusqu’à 
 
 Résultats : le tableau suivant donne la proportion d’assurés ayant validé, avant la liquidation, au moins un trimestre au titre de salaires reportés au compte individuel au régime général, ou dans un autre régime, ou de périodes assimilées - chômage, maladie, invalidité -. Il fournit également la proportion de personnes n’ayant validé aucun trimestre à aucun titre.
 
-#### Proportion d’assurés ayant validé des trimestres l’année même ou l’année précédant le départ en retraite, selon le type de validation (en %)
-
 <!-- tableau id=p094-t279 pages=94 -->
-Proportion d’assurés ayant validé des trimestres l’année même ou l’année précédant le départ en retraite, selon le type de validation (en %)
+- **Titre** : Proportion d’assurés ayant validé des trimestres l’année même ou l’année précédant le départ en retraite, selon le type de validation (en %)
 
 | Validation au titre | Ensemble › 2007 | Ensemble › 2008 | Ensemble › 2009 | Ensemble › 2010 | Ensemble › 2011 | Ensemble › 2012 | Ensemble › 2013 | Ensemble › 2014 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4033,15 +3912,14 @@ Proportion d’assurés ayant validé des trimestres l’année même ou l’ann
 | de la maladie | 0,7 | 0,6 | 0,7 | 0,8 | 0,7 | 0,8 | 0,8 | 0,8 | 0,8 | 0,7 | 0,8 | 0,8 | 0,8 | 0,7 | 0,7 | 0,7 |
 | aucun trimestre validé | 20,5 | 20,4 | 23,5 | 21,0 | 22,6 | 21,5 | 20,5 | 18,2 | 36,1 | 38,2 | 35,2 | 38,7 | 39,1 | 35,3 | 34,1 | 36,5 |
 | Ensemble | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Source : CNAV. Note : les données retenues sont les reports en glissement sur l’année précédant la liquidation et celle de la liquidation, en fonction du trimestre de liquidation. C’est-à-dire que pour les liquidations survenues durant le premier trimestre de l’année N, ont été retenus les reports au compte de l’année N-1. Pour les liquidations intervenues durant les 3 derniers trimestres de l’année N, ont été retenus les reports au compte de l’année N. Les résultats sont présentés en base 100, en priorisant les reports au compte comme suit : salaire, autre régime, chômage, invalidité, maladie et aucun report.
+- **Source** : CNAV. Note : les données retenues sont les reports en glissement sur l’année précédant la liquidation et celle de la liquidation, en fonction du trimestre de liquidation. C’est-à-dire que pour les liquidations survenues durant le premier trimestre de l’année N, ont été retenus les reports au compte de l’année N-1. Pour les liquidations intervenues durant les 3 derniers trimestres de l’année N, ont été retenus les reports au compte de l’année N. Les résultats sont présentés en base 100, en priorisant les reports au compte comme suit : salaire, autre régime, chômage, invalidité, maladie et aucun report.
+<!-- /tableau -->
 
 En 2014, près de 55 % des assurés du régime général ont une présomption d’emploi dans les mois précédents le départ en retraite. En effet, 39,9 % des assurés ont validé au moins un trimestre au titre d’une activité salariée du secteur privé et 15,5 % ont validé un trimestre dans un autre régime. La présomption d'emploi est orientée à la hausse depuis 2007 où elle concernait près de 49 % des assurés. Cette progression est tirée par l'augmentation de la part des assurés validant au moins un trimestre au titre du salaire (+6,9 points de 2007 à 2014), en raison du décalage de l’âge de départ à la retraite. En effet, certaines personnes ne pouvant plus partir à la retraite à l’âge légal en raison de son relèvement, sont parties à la retraite grâce au dispositif de retraite anticipée. Le nombre de retraites anticipées a augmenté : elles représentent 7 % du flux de 2011 et 25,4 % du flux de 2014. En 2014, 85 % des personnes bénéficiant du dispositif de retraite anticipée sont en emploi au moment de la liquidation.
 
 <!-- p. 95 -->
 <!-- entete-page: Objectif n°3 :Augmenter progressivement la durée d’activité et accroitre l’emploi des travailleurs âgées -->
-<!-- pied-page: Programme "Retraites" • 95 -->
 
 A contrario, la proportion des assurés au chômage indemnisé avant de liquider leur retraite, a diminué de près de 5 points passant de 17,4 % en 2007 à 12,3 % en 2014. Par ailleurs, les reports au compte au titre de l’invalidité fluctuent autour de 5 % entre 2007 et 2014. Après avoir augmenté entre 2007 et 2009, la proportion d’inactifs (aucun trimestre validé) est en nette diminution et atteint 26,4 % en 2014. Elle est inférieure à la proportion d’inactifs en 2007 (27,8 %).
 
@@ -4057,7 +3935,6 @@ La CNAV ne dispose pas encore de l’intégralité des données relatives au flu
 
 <!-- p. 96 -->
 <!-- entete-page: Obj ectif n°4 : Gar antir l a vi abilité financière des régimes de retraite PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 96 • Programme "Retraites" -->
 
 ### Indicateur n°4-1 : Taux d’adéquation des dépenses avec les recettes
 
@@ -4066,27 +3943,27 @@ La CNAV ne dispose pas encore de l’intégralité des données relatives au flu
 Finalité : le premier sous-indicateur de taux d’adéquation des dépenses et des recettes retenu est similaire à celui présenté pour chacune des branches de la protection sociale examinées dans les différents programmes de qualité et d’efficience. Il vise à apprécier l’équilibre financier du régime général de la branche vieillesse et du FSV. Afin d’examiner également les évolutions de la soutenabilité financière de l’ensemble du système de retraites et en raison de la coexistence d’un grand nombre de régimes, un second sous-indicateur similaire, mais portant sur l’ensemble des régimes de retraite de base, est également présenté.
 
 <!-- tableau id=p096-t234 pages=96 -->
-Résultats : sur le champ de la CNAV, l’équilibre réalisé et projeté est le suivant :
+- **Titre** : Résultats : sur le champ de la CNAV, l’équilibre réalisé et projeté est le suivant :
 
 | Dépenses (Md€) Recettes (Md€) Solde (Md€) | 2013 › 114,5 111,4 -3,1 | 2014 › 116,8 115,6 -1,2 | 2015 › 120,5 120,1 -0,3 | 2016 (p) › 122,9 124,0 1,1 | 2017 (p) › 125,0 126,5 1,6 | 2018 (p) › 128,5 129,1 0,7 | 2019 (p) › 132,7 133,4 0,7 | 2020 (p) › 137,6 138,7 1,1 | Objectif › Redressement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes / dépenses | 97,3% | 99,0% | 99,7% | 100,9% | 101,3% | 100,5% | 100,5% | 100,8% |  |
+
+- **Source** : PLFSS pour 2017
 <!-- /tableau -->
 
-Source : PLFSS pour 2017
-
 <!-- tableau id=p096-t342 pages=96 -->
-Sur le champ du FSV, l’équilibre réalisé et projeté s’établit comme suit :
+- **Titre** : Sur le champ du FSV, l’équilibre réalisé et projeté s’établit comme suit :
 
 | Dépenses (Md€) Recettes (Md€) Solde (Md€) | 2013 › 19,7 16,8 -2,9 | 2014 › 20,6 17,1 -3,5 | 2015 › 20,5 16,6 -3,9 | 2016 (p) › 20,3 16,5 -3,8 | 2017 (p) › 19,6 15,7 -3,8 | 2018 (p) › 18,8 16,2 -2,6 | 2019 (p) › 18,0 16,7 -1,3 | 2020 (p) › 17,1 17,3 0,3 | Objectif › Redressement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes / dépenses | 85,5% | 83,1% | 81,0% | 81,4% | 80,3% | 86,0% | 92,6% | 101,5% |  |
+
+- **Source** : PLFSS pour 2017
 <!-- /tableau -->
 
-Source : PLFSS pour 2017
-
 <!-- tableau id=p096-t450 pages=96 -->
-Sur le champ de l’agrégat constitué de la CNAV et du FSV, l’équilibre réalisé et projeté est le suivant :
+- **Titre** : Sur le champ de l’agrégat constitué de la CNAV et du FSV, l’équilibre réalisé et projeté est le suivant :
 
 |  | 2013 | 2014 | 2015 | 2016 (p) | 2017 (p) | 2018 (p) | 2019 (p) | 2020 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4104,7 +3981,6 @@ L’année 2014 a été marquée par une forte amélioration du solde de la CNAV
 
 <!-- p. 97 -->
 <!-- entete-page: Objectif n°4 :Garantir la viabilité financière des régimes de retraite -->
-<!-- pied-page: Programme "Retraites" • 97 -->
 
 L’amélioration de la situation financière de la branche vieillesse du régime général s’est poursuivie en 2015 avec un solde de ­0,3 Md€, soit un ratio des recettes sur les dépenses de 99,7 %. Les dépenses du régime ont été contenues par une revalorisation en moyenne annuelle de seulement 0,03 % (soit ­0,3 point par rapport à 2015). Par ailleurs, les hausses de taux (+0,2 point au global) continuent de majorer les recettes de la branche. Pour l’agrégat constitué de la CNAV et du FSV, le taux d’adéquation des dépenses avec les recettes s’est établi à 97 %, en hausse de 0,4 point par rapport à 2014.
 
@@ -4132,24 +4008,23 @@ Précisions méthodologiques : les valeurs sont exprimées en milliards d’euro
 
 <!-- p. 98 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 98 • Programme "Retraites" -->
 
 ### Sous-indicateur n°4-1-2 : Taux d’adéquation des dépenses avec les recettes de l’ensemble des régimes de retraite de base et du FSV
 
 Finalité : afin d’examiner également les évolutions de la soutenabilité financière de l’ensemble du système de retraites et en raison de la coexistence d’un grand nombre de régimes, un second sous-indicateur (similaire au précédent), mais portant sur l’ensemble des régimes de retraite de base, est également présenté.
 
 <!-- tableau id=p098-t182 pages=98 -->
-Résultats : sur le champ des régimes de base, l’équilibre réalisé et projeté s’établit comme suit :
+- **Titre** : Résultats : sur le champ des régimes de base, l’équilibre réalisé et projeté s’établit comme suit :
 
 | Dépenses (Md€) Recettes (Md€) Solde (Md€) | 2013 › 215,9 212,3 -3,6 | 2014 › 219,9 219,2 -0,8 | 2015 › 223,6 223,8 0,2 | 2016 (p) › 227,1 228,3 1,2 | 2017 (p) › 230,6 232,2 1,6 | 2018 (p) › 236,4 236,8 0,4 | 2019 (p) › 243,3 243,5 0,1 | 2020 (p) › 251,3 251,4 0,1 | Objectif › Redressement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes / dépenses | 98,3% | 99,7% | 100,1% | 100,5% | 100,7% | 100,2% | 100,1% | 100,0% |  |
+
+- **Source** : PLFSS pour 2017
 <!-- /tableau -->
 
-Source : PLFSS pour 2017
-
 <!-- tableau id=p098-t290 pages=98 -->
-En intégrant le FSV aux régimes de base, l’équilibre réalisé et projeté est le suivant :
+- **Titre** : En intégrant le FSV aux régimes de base, l’équilibre réalisé et projeté est le suivant :
 
 |  | 2013 | 2014 | 2015 | 2016 (p) | 2017 (p) | 2018 (p) | 2019 (p) | 2020 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4174,7 +4049,6 @@ Compte tenu de ces éléments, le ratio des recettes sur les dépenses des régi
 Précisions méthodologiques : Outre le passage à des charges et produits en grandeurs nettes et la consolidation des écritures symétriques (cf. précisions méthodologique du sous indicateur n°1), les charges et produits de l’ensemble des régimes de retraite sont consolidés des transferts entre régimes de base. Ces transferts concernent notamment les mécanismes de compensation démographique, d’équilibrage et d’adossement financier.
 
 <!-- p. 99 -->
-<!-- pied-page: Programme "Retraites" • 99 -->
 
 ## LISTE DES SIGLES UTILISÉS
 
@@ -4224,7 +4098,6 @@ Précisions méthodologiques : Outre le passage à des charges et produits en gr
 
 <!-- p. 100 -->
 <!-- entete-page: Liste des sigles utilisés -->
-<!-- pied-page: 100 • Programme "Retraites" -->
 
 <!-- tableau id=p100-t058 pages=100 -->
 | L |  |

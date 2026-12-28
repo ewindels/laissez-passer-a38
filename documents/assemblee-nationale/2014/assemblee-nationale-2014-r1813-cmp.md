@@ -1541,7 +1541,7 @@ c) Avant le dernier alinéa, sont insérés dix alinéas ainsi rédigés :
 frais de déplacement, de séjour et de restauration engagés par les personnes qui siègent au sein des organes de direction de cet organisme. Elles s’entendent également sous réserve des dispositions des accords professionnels conclus avant la
 
 <!-- tableau id=p070-t150 pages=70 -->
-… organisme. » ;
+- **Titre** : … organisme. » ;
 
 |  |
 | --- |

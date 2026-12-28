@@ -259,10 +259,8 @@ de la DGAFP, porte les crédits alloués à la formation des fonctionnaires de l
 
 Le montant des crédits ouverts en loi de finances initiale est très variable selon les programmes.
 
-###### Tableau n° 1 : Crédits ouverts en LFI pour 2016 par programme
-
 <!-- tableau id=p014-t459 pages=14 -->
-Tableau n° 1 :  Crédits ouverts en LFI pour 2016 par programme
+- **Titre** : Tableau n° 1 :  Crédits ouverts en LFI pour 2016 par programme
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -272,9 +270,9 @@ Tableau n° 1 :  Crédits ouverts en LFI pour 2016 par programme
 | Programme 309 | 134,0 | 143,7 |
 | Programme 148 | 231,5 | 234,4 |
 | Mission | 11 080,8 | 10 930,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 immatériel de l’État (APIE), TRACFIN, médiateur des ministères économiques et financiers.
 
@@ -319,10 +317,8 @@ La gestion des crédits en cours d’exercice se caractérise par de fortes réd
 <!-- p. 17 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
-###### Tableau n° 2 : Des crédits initiaux aux crédits consommés
-
 <!-- tableau id=p017-t244 pages=17 -->
-Tableau n° 2 :  Des crédits initiaux aux crédits consommés
+- **Titre** : Tableau n° 2 :  Des crédits initiaux aux crédits consommés
 
 | Mission GFPRH (en M€) | AE | CP | Dont T2 (AE=CP) |
 | --- | --- | --- | --- |
@@ -341,9 +337,9 @@ Tableau n° 2 :  Des crédits initiaux aux crédits consommés
 | Crédits consommés 2016 | 11 054,52 | 10 848,32 | 8 577,33 |
 | Crédits consommés 2015 | 11 033,08 | 11 111,79 | 8 703,28 |
 | Crédits consommés 2014 | 11 217,55 | 11 263,21 | 8 774,46 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La mission a donc été contributrice pour 150,5 M€ en CP (décrets d’avance et LFR) à la réduction du déficit budgétaire prévu en loi de finances, dont 8,6 M€ en crédits du titre 2.
 
@@ -360,10 +356,8 @@ Cette situation s’explique en partie par le rebasage en LFI des crédits allou
 
 Le montant des crédits mis en réserve s’élève, hors surgels techniques, à 348,5 M€ en AE HT2, 297,2 M€ en CP HT2 et à 44,3 M€ en T2. Aucun crédit n’a été dispensé de gel ni a donné lieu à un dégel dès le début de la gestion (dégels dits « initiaux »).
 
-###### Tableau n° 3 : Gestion des crédits mis en réserve
-
 <!-- tableau id=p018-t300 pages=18 -->
-Tableau n° 3 :  Gestion des crédits mis en réserve
+- **Titre** : Tableau n° 3 :  Gestion des crédits mis en réserve
 
 | Montants en M€ | AE HT2 | CP HT2 | T2 |
 | --- | --- | --- | --- |
@@ -378,9 +372,9 @@ Tableau n° 3 :  Gestion des crédits mis en réserve
 | Dégels pour annulations | 75,78 | 92,85 | 0 |
 | Réserve de fin de gestion | 0,0 | -88,93 | -13,18 |
 | Total des utilisations de la réserve | 349,03 | 232,47 | 31,83 |
-<!-- /tableau -->
 
-Source : CBCM des ministères économiques et financiers
+- **Source** : CBCM des ministères économiques et financiers
+<!-- /tableau -->
 
 La proportion des crédits ayant donné lieu à un dégel pour besoins de gestion en cours d’exercice est de 78 % en AE HT2, 47 % pour les CP HT2 et 70 % pour les crédits du titre 2 mis en réserve. Les crédits annulés en cours d’exercice par les décrets d’avance et la loi de finances de fin d’année ont été pris sur les crédits mis en réserve.
 
@@ -426,10 +420,8 @@ D’autres circonstances plus ponctuelles peuvent également expliquer l’augme
 
 En application de la loi de programmation des finances publiques pour les années 2014 à 2019, la norme de dépenses attribuée à la mission GFPRH, hors CAS, fonds de concours et attributions de produits pour l’année 2016, est fixée à 8,32 Md€ hors effets de périmètre et transferts.
 
-###### Tableau n° 4 : Respect de la norme de dépenses (LPFP 2014- 2019)
-
 <!-- tableau id=p020-t390 pages=20 -->
-Tableau n° 4 :  Respect de la norme de dépenses (LPFP 2014- 2019)
+- **Titre** : Tableau n° 4 :  Respect de la norme de dépenses (LPFP 2014- 2019)
 
 | En CP (Md€) | + | 2016 |
 | --- | --- | --- |
@@ -441,9 +433,9 @@ Tableau n° 4 :  Respect de la norme de dépenses (LPFP 2014- 2019)
 | Contribution de la mission au CAS pensions (e) |  | 2,69 |
 |  | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 8,10 |
 | Écart LPFP –exécution (III=I-II) |  | 0,17 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données des responsables des programmes
+- **Source** : Cour des comptes d’après données des responsables des programmes
+<!-- /tableau -->
 
 Le projet de loi de finances a pris en compte une mesure de périmètre de 29 M€ pour les dépenses de la mission, sur la base de la modification du circuit comptable et budgétaire de versement de la contribution des débitants de tabacs au RAVGDT. Même en ajoutant la diminution par amendement de la part de financement de l’État, qui a porté la mesure de périmètre à 55 M€, la norme de dépenses de la loi de programmation des finances publiques est respectée par la mission.
 
@@ -465,10 +457,8 @@ S’agissant des crédits de HT2, l’écart entre la LFI et l’exécution, cor
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Exécution HT2 en 2016 hors programme 309
-
 <!-- tableau id=p022-t194 pages=22 -->
-Tableau n° 5 :  Exécution HT2 en 2016 hors programme 309
+- **Titre** : Tableau n° 5 :  Exécution HT2 en 2016 hors programme 309
 
 | En M€ | AE HT2 | CP HT2 |
 | --- | --- | --- |
@@ -477,9 +467,9 @@ Tableau n° 5 :  Exécution HT2 en 2016 hors programme 309
 | 3. Reports en 2017 | 157,78 | 98,16 |
 | 4. Réalisé 2016 + Reports en 2017 (4=2+3) | 2 509,16 | 2 240,89 |
 | 5. Écart LFI exécution (5=4-1) | 34,79 | 47,28 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La diminution de la contribution du programme 302 au RAVGDT représente une mesure de périmètre reconductible d’environ 55 M€ au lieu de 29 M€ prévus en LFI, susceptible toutefois de diminuer dans l’avenir du fait de la diminution tendancielle du nombre des débits de tabac : la part restant à la charge de l’État demeure proportionnelle à la contribution versée par les débitants.
 
@@ -504,10 +494,8 @@ Les charges à payer automatiques, soit celles résultant des engagements ayant 
 
 Le programme 148 enregistre proportionnellement la plus forte augmentation des charges à payer, qui s’élèvent à 2,4 M€ au 31 décembre 2016, soit 1 M€ de plus (+67 %) que fin 2015. A l’inverse, le programme 156 enregistre une baisse de 16 % de ses charges à payer en fin d’exercice.
 
-###### Tableau n° 6 : Charges à payer automatiques
-
 <!-- tableau id=p023-t378 pages=23 -->
-Tableau n° 6 : Charges à payer automatiques
+- **Titre** : Tableau n° 6 : Charges à payer automatiques
 
 | Prog. | 2015 | 2016 |
 | --- | --- | --- |
@@ -517,18 +505,16 @@ Tableau n° 6 : Charges à payer automatiques
 | 309 | 7,9 | 10,9 |
 | 148 | 1,5 | 2,5 |
 | TOTAL | 74,7 | 77,6 |
-<!-- /tableau -->
 
-Source : Responsables des programmes (montants en M€)
+- **Source** : Responsables des programmes (montants en M€)
+<!-- /tableau -->
 
 ##### 1.4.2 Restes à payer
 
 L’état des engagements non couverts par des paiements en fin d’exercice a augmenté de 227 M€ (+27 %) entre 2015 et 2016.
 
-###### Tableau n° 7 : Restes à payer en fin d’exercice
-
 <!-- tableau id=p023-t580 pages=23 -->
-Tableau n° 7 :  Restes à payer en fin d’exercice
+- **Titre** : Tableau n° 7 :  Restes à payer en fin d’exercice
 
 | Prog. | 2015 | 2016 |
 | --- | --- | --- |
@@ -538,9 +524,9 @@ Tableau n° 7 :  Restes à payer en fin d’exercice
 | 309 | 92,0 | 87,1 |
 | 148 | 50,6 | 51,4 |
 | TOTAL | 844,5 | 1 069,6 |
-<!-- /tableau -->
 
-Source : Responsables des programmes (montants en M€)
+- **Source** : Responsables des programmes (montants en M€)
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -558,10 +544,8 @@ Ces augmentations sont expliquées par diverses circonstances propres aux engage
 
 L’exécution des dépenses du titre 2 en 2016 se caractérise par une baisse de 1,5 % par rapport à 2015, supérieure à celle qui avait déjà été observée en 2015. Cette baisse est de 1,9 % pour les rémunérations d’activité et de 0,6 % pour la contribution de la mission au CAS Pensions, soit une réduction comparable pour ce poste de dépenses à celle observée l’année précédente.
 
-###### Tableau n° 8 : Détail des dépenses du titre 2
-
 <!-- tableau id=p025-t397 pages=25 -->
-Tableau n° 8 :  Détail des dépenses du titre 2
+- **Titre** : Tableau n° 8 :  Détail des dépenses du titre 2
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,9 +557,9 @@ Tableau n° 8 :  Détail des dépenses du titre 2
 | › | dont CAS Pensions |  | 2 530,80 |  | 2 625,60 |  | 2 722,50 |  | 2 706,10 |  | 2 691,40 |  | 2 689 |
 | › | Prestations sociales |  | 31,80 |  | 31,30 |  | 31,70 |  | 31,50 |  | 31,60 |  | 28,1 |
 |  | Total mission |  | 8 680,70 |  | 8 739,40 |  | 8 774,20 |  | 8 703,20 |  | 8 597,20 |  | 8 703,27 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette baisse des dépenses du titre 2 est intervenue dans un contexte particulier en 2016 : d’une part, le programme 302 a été autorisé en loi de finances à créer 500 emplois en 2016, en plus des 35 déjà autorisés pour 2016 par la loi de finances pour 2015 ; d’autre part, une décision ministérielle du 10 mai 2016 a autorisé le programme 156 à réduire les réductions d’emplois prévues dans son schéma d'emplois de 80 ETP au titre de l'accueil des agents des chambres régionales des comptes, du renforcement des effectifs du service de traitement des déclarations rectificatives (STDR) et de la création de la direction de l'immobilier de l’État (DIE).
 
@@ -586,10 +570,8 @@ Cette baisse des dépenses du titre 2 est intervenue dans un contexte particulie
 
 Dans ce contexte, seul le programme 302 a vu ses dépenses de personnel augmenter de 1,1 % en 2016.
 
-###### Tableau n° 9 : Programme 302, détail des dépenses du titre 2
-
 <!-- tableau id=p026-t233 pages=26 -->
-Tableau n° 9 :  Programme 302, détail des dépenses du titre 2
+- **Titre** : Tableau n° 9 :  Programme 302, détail des dépenses du titre 2
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -600,9 +582,9 @@ Tableau n° 9 :  Programme 302, détail des dépenses du titre 2
 |  | dont CAS Pensions |  | 320,0 |  | 336,0 |  | 346,9 |  | 345,8 |  | 353,9 |  | 351,56 |
 |  | Prestations sociales |  | 4,0 |  | 4,0 |  | 3,4 |  | 3,7 |  | 3,9 |  | 3,05 |
 |  | Total P 302 |  | 1 118,00 |  | 1 135,00 |  | 1 141,90 |  | 1 136,90 |  | 1 155,90 |  | 1 149,04 |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 En contrepartie, les dépenses de personnel des programmes 156 et 218 baissent plus fortement que les années précédentes.
 
@@ -619,10 +601,8 @@ L’exécution du schéma d’emplois en 2016 fait ressortir un écart par rappo
 <!-- p. 27 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
-###### Tableau n° 10 : Mission GFPRH, schéma d’emplois 2016
-
 <!-- tableau id=p027-t296 pages=27 -->
-Tableau n° 10 :  Mission GFPRH, schéma d’emplois 2016
+- **Titre** : Tableau n° 10 :  Mission GFPRH, schéma d’emplois 2016
 
 | En ETP | Exécution 2013 | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -630,9 +610,9 @@ Tableau n° 10 :  Mission GFPRH, schéma d’emplois 2016
 | Dont retraites | 4 418 | 4 652 | 4 444 | 4 358 | 4 456 |
 | Entrées | 4 977 | 5 106 | 4 772 | 4 986 | 5 325 |
 | Variation des ETP | -2 223 | -2 532 | -2 354 | -1 953 | -1 888 |
-<!-- /tableau -->
 
-Source : Responsables des programmes 156, 218 et 302
+- **Source** : Responsables des programmes 156, 218 et 302
+<!-- /tableau -->
 
 Par rapport aux exercices précédents, la diminution des emplois de la mission est significativement inférieure, principalement du fait des décisions prises dans le cadre de la lutte contre le terrorisme au début de l’année 2016.
 
@@ -705,10 +685,8 @@ Toutefois, la sensible réduction des contributions trimestrielles du programme 
 
 La recommandation n°3 est donc maintenue.
 
-###### Tableau n° 12 : Versements du programme 302 au RAVGDT en 2016
-
 <!-- tableau id=p030-t513 pages=30 -->
-Tableau n° 12 :  Versements du programme 302 au RAVGDT en 2016
+- **Titre** : Tableau n° 12 :  Versements du programme 302 au RAVGDT en 2016
 
 | En M€ | Montant contribution | Date de versement |
 | --- | --- | --- |
@@ -716,9 +694,9 @@ Tableau n° 12 :  Versements du programme 302 au RAVGDT en 2016
 | 4ème trimestre 2015 | 21,67 | 05/04/2016 |
 | 1er trimestre 2016 | 12,14 | 07/12/2016 |
 | 2ème trimestre 2016 | 8,12 | 07/12/2016 |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 ### 2.4 La poursuite de la décrue des dépenses d’entretien immobilier
 
@@ -762,7 +740,7 @@ Le financement budgétaire des opérateurs est concentré sur le programme 148, 
 Programme 148 – financement des écoles de formation des
 
 <!-- tableau id=p033-t242 pages=33 -->
-fonctionnaires (CP en exécution)
+- **Titre** : fonctionnaires (CP en exécution)
 
 |  | RAP 2010 | RAP 2011 | RAP 2012 | RAP 2013 | RAP 2014 | RAP 2015 | RAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -778,9 +756,9 @@ fonctionnaires (CP en exécution)
 | ETP sous plafond | 1 335 | 1 322 | 1 285 | 1 272 | 1 224 | 1214 | 1223 |
 | Subvention (en M€) | 75,5 | 75,9 | 73,5 | 67,7 | 71,9 | 72,4 | 72,6 |
 | Subvention / ETP (en €) | 56 554 | 57 413 | 57 190 | 53 226 | 58 742 | 59604 | 60127 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 ###### Graphique n° 2 : Évolution des crédits des IRA et de l’ENA
 
@@ -826,10 +804,8 @@ L’objectif de la dépense fiscale DF160302 est d’« inciter les médecins au
 <!-- p. 35 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
-###### Tableau n° 13 : Coût budgétaire estimé des dépenses fiscales rattachées à la mission
-
 <!-- tableau id=p035-t256 pages=35 -->
-Tableau n° 13 : Coût budgétaire estimé des dépenses fiscales rattachées à la mission
+- **Titre** : Tableau n° 13 : Coût budgétaire estimé des dépenses fiscales rattachées à la mission
 
 |  | Dépense fiscale › DF 160302 Déduction forfaitaire de 3 % | Objectif › Inciter les médecins au conventionnement avec | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -837,9 +813,9 @@ Tableau n° 13 : Coût budgétaire estimé des dépenses fiscales rattachées à
 |  | DF110211 Réduction d’impôt pour frais de comptabilité et | Orienter certains |  |  |  |  |
 |  | d’adhésion à un centre de gestion ou une association agréés | contribuables vers les centres de gestion agréés | 46 | 52 | 55 | 37 |
 | TOTAL |  |  | 59 | 62 | 65 | 50 |
-<!-- /tableau -->
 
-Source : PLF 2017, fascicules Voies et Moyens II
+- **Source** : PLF 2017, fascicules Voies et Moyens II
+<!-- /tableau -->
 
 Comme elle l’a déjà signalé au titre des exercices précédents, la Cour considère que cette dépense fiscale doit être rattachée au programme 204, afin de regrouper dans un même programme les mesures fiscales incitatives en faveur des médecins conventionnés.
 

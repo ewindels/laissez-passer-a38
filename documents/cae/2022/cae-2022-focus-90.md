@@ -38,7 +38,6 @@ Ce Focus est publié sous la responsabilité de ses auteurs et n’en
 (*) Respectivement : Collège de France, INSEAD et London School of Economics (LSE) ; London School of Economics (LSE) ; London School of Economics (LSE).
 
 <!-- p. 2 -->
-<!-- pied-page: 2 Renforcer l’impact du Crédit d’impôt recherche -->
 
 ## Graphique 1. Soutien de l’État à la R&D privée, 2019
 
@@ -59,7 +58,6 @@ Dans un contexte de finances publiques contraintes, l’objectif de ce�
 Le CIR est le plus généreux des dispositifs fiscaux d’aide à la R&D des pays de l’OCDE, notamment pour les grandes entreprises. Depuis 2008, le taux d’aide est assis sur le volume de dépenses de R&D et s’élève à 30 % jusqu’à un seuil de 100 millions d’euros de dépenses, et à 5 % au‐delà. La dépense fiscale liée au CIR s’élevait en 2018 à près de 7 milliards d’euros (cf. graphique 2), soit près du budget du Centre national de la recherche scientifique (CNRS), du Centre national d’études spatiales (CNES) et de l’Institut national de la santé et de la recherche médicale (INSERM) réunis. À titre de comparaison, l’enveloppe globale pour le quatrième volet des investissements d’avenir (PIA‐4) s’élève à 4 milliards d’euros par an pendant cinq ans.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 Renforcer l’impact du Crédit d’impôt recherche -->
 
 Une caractéristique majeure du CIR est qu’il bénéficie principalement aux grandes entreprises. En 2018, les 100 premiers bénéficiaires recevaient 33 % de l’enveloppe totale du CIR, une proportion constante depuis 2008.
 
@@ -86,7 +84,6 @@ Ainsi, l’étude de la DG Trésor aboutit à une conclusion similaire
 En s’appuyant sur les données fiscales de la DGFiP (données FARE), appariées aux données du CIR (GECIR, MVC) ainsi que sur des données de dépôt de brevet au niveau mondial (PATSTAT), nous mettons en lumière que le « rendement » du CIR est plus avantageux lorsque celui‐ci est dirigé vers les très petites entreprises (TPE) et les petites et moyennes entreprises (PME) que lorsqu’il est dirigé vers les grandes entreprises (GE).
 
 <!-- p. 4 -->
-<!-- pied-page: 4 Renforcer l’impact du Crédit d’impôt recherche -->
 
 Cette analyse originale est complémentaire des différentes études académiques déjà conduites sur le CIR (cf. section 1.2). Dans un contexte budgétaire tendu, nous mettons en avant l’importance de considérer une notion de « retour sur investissement ». Alors que certaines études (Mulkay et Mairesse, 2018) estimaient une forme de retour sur investissement de la réforme de 2008 à un niveau macroéconomique et sur les dépenses de R&D uniquement, notre étude est la première, à notre connaissance, à estimer ce rendement en fonction de la taille des entreprises sur une mesure concrète de l’innovation, les brevets.
 
@@ -101,7 +98,6 @@ Cette estimation est cohérente avec l’évaluation du CNEPI ainsi qu�
 Source : Auteurs à partir des données FARE, GECIR, MVC, PATSTAT.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 Renforcer l’impact du Crédit d’impôt recherche -->
 
 ## Graphique 3. Brevets triadiques déposés par million d’euros de CIR, selon la taille de l’entreprise
 
@@ -114,7 +110,6 @@ Pour être pleinement efficace le CIR doit subventionner des investisse
 Pour s’en rendre compte, notons que, pour les grands bénéficiaires, les dépenses annuelles de R&D sont typiquement supérieures à 100 millions d’euros, seuil au‐delà duquel les dépenses sont subventionnées à 5 % au lieu de 30 %. On peut raisonnablement estimer que, même sans CIR, ces entreprises auraient de toute façon dépensé au moins 100 millions d’euros en R&D. En outre, la subvention à 5 % au‐delà du seuil de 100 millions d’euros constitue une incitation faible à l’investissement en R&D. Selon la base de données GECIR, les grands groupes bénéficient de 400 millions d’euros de CIR avec un taux de subvention marginale de seulement 5 %. Pour cette vingtaine d’entreprises, le crédit d’impôt à 5 % représente environ 30 % du total (cf. graphiques 4).
 
 <!-- p. 6 -->
-<!-- pied-page: 6 Renforcer l’impact du Crédit d’impôt recherche -->
 
 ## Graphique 4. Part du CIR infra‐marginal pour les grands bénéficiaires
 
@@ -133,12 +128,9 @@ Le second scénario est plus ambitieux en ceci qu’il propose d’aba
 (1) Dans son rapport de janvier 2022, le Conseil des prélèvements obligatoires (CPO) propose également d’abaisser le plafond du CIR.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 Renforcer l’impact du Crédit d’impôt recherche -->
-
-## Tableau. Renforcer l’impact du CIR
 
 <!-- tableau id=p007-t070 pages=7 -->
-Tableau. Renforcer l’impact du CIR
+- **Titre** : Tableau. Renforcer l’impact du CIR
 
 | Réformes | Montants concernés |
 | --- | --- |
@@ -148,11 +140,10 @@ Tableau. Renforcer l’impact du CIR
 | › ambitieuse | 1,75 milliard d’euros (25 % du CIR 2019) |
 | › Réduction du plafond de dépenses de 100 à 20 millions | Augmentation du taux de subvention de l’ensemble |
 | › d’euros sans subvention au‐delà | des bénéficiaires du CIR de 30 à 42 % |
+
+- **Note** : La réduction du plafond de dépenses dans la réforme dite « ambitieuse » ne ferait pas de perdants parmi les TPE, PME et ETI.
+- **Source** : FARE, GECIR et calculs des auteurs.
 <!-- /tableau -->
-
-Note : La réduction du plafond de dépenses dans la réforme dite « ambitieuse » ne ferait pas de perdants parmi les TPE, PME et ETI.
-
-Sources : FARE, GECIR et calculs des auteurs.
 
 Deux graphiques disponibles en annexe permettent d’envisager d’autres réformes à enveloppe budgétaire constante, en réduisant plus ou moins le seuil de dépenses éligibles et en redéployant les fonds vers les TPE/PME ou toutes les entreprises en deçà du seuil.
 
@@ -171,7 +162,6 @@ La création du CIR visait notamment à compenser le différentiel d�
 (3) En outre, l’abaissement de 3 à 2 % du taux de plafonnement de la cotisation économique territoriale (CET) en fonction de la valeur ajoutée permet d’éviter qu’une partie du gain de la baisse de la CVAE et des impôts fonciers ne soit neutralisée par le plafonnement.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 Renforcer l’impact du Crédit d’impôt recherche -->
 
 De  la  même  manière,  l’abaissement  progressif  du  taux  d’IS  de  33 %  en  2017  à  25 %  en  2022  réduit  le différentiel d’imposition avec les pays comparables et donc l’efficience du CIR à cet égard. Le différentiel se réduit par ailleurs car le Royaume‐Uni et les États‐Unis ont prévu d’augmenter leurs taux d’IS en sortie de crise.  Par  exemple,  au  Royaume‐Uni  le  taux  d’IS  doit  augmenter  de  19  à  25 %  au  1er avril  2023.  Enfin, l’évaluation de la CNEPI estime que le CIR tend à réduire de 5 à 15 points de pourcentage le taux effectif d’imposition des sociétés bénéficiaires. Si le CIR était maintenu inchangé, il pourrait ainsi conduire à un taux effectif d’IS inférieur au taux minimum mondial fixé à 15 % (OCDE, 2021).
 
@@ -216,7 +206,6 @@ Le constat que la Cour des comptes établissait en 2013 sur ces mêm
 (4) Les entreprises assujetties à la C3S ont un chiffre d’affaires qui dépasse le seuil de 19 millions d’euros.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 Renforcer l’impact du Crédit d’impôt recherche -->
 
 Cependant, le graphique 5 révèle également que la compétitivité coût n’est pas l’unique critère à considérer, puisque des grandes nations d’innovation, comme les États‐Unis, l’Allemagne ou le Japon ont un coût du chercheur sensiblement supérieur à la France avec CIR.
 
@@ -235,7 +224,6 @@ La  littérature  scientifique,  les  différents  rapports  d’évaluati
 (5) Trois arguments sont généralement avancés par les détracteurs d’une réforme du CIR, à savoir qu’une réforme serait néfaste pour la stabilité fiscale, enverrait un signal défavorable pour le soutien à l’innovation et pourrait constituer un risque juridique sur les aides d’État si la Commission européenne examine le nouveau dispositif. Les scénarios étudiés répondent par anticipation à ces critiques car le CIR n’est pas supprimé mais simplement redéployé (en prenant acte d’autres évolutions récentes de la fiscalité en France s’agissant de l’IS et des impôts de production) ; le signal envoyé à l’innovation est positif car le dispositif est redéployé pour maximiser le soutien à l’innovation ; le dispositif après la réforme serait plus proche des aides fiscales à la R&D en Allemagne, qui n’ont pas soulevé d’opposition de la part de la Commission européenne.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 Renforcer l’impact du Crédit d’impôt recherche -->
 
 # Références bibliographiques
 
@@ -278,7 +266,6 @@ Tübke A., F. Hervás et J. Jörg (2014) : « The 2013 EU Survey o
 von Zedtwitz M. et O. Gassmann (2002) : « Market versus Technology Drive in R&D Internationalization: Four Different Patterns of Managing Research and Development », Research Policy, vol. 31, n° 4, pp. 569‐588.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 Renforcer l’impact du Crédit d’impôt recherche -->
 
 # Annexe
 

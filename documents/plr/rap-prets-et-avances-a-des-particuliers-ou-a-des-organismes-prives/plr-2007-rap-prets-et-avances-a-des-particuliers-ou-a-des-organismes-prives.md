@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 13:20:16
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -290,10 +289,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -309,10 +306,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | Totaux des AE consommées |  |  | 770 944 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t525 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -333,10 +328,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,10 +348,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- p. 19 -->
 <!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 19 -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -377,10 +368,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- p. 20 -->
 <!-- entete-page: 20 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -403,10 +392,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -456,7 +443,7 @@ ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise e
 ### INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- tableau id=p023-t286 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -485,10 +472,8 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p024-t221 pages=24 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,10 +495,8 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 <!-- p. 25 -->
 <!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t173 pages=25 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -538,10 +521,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
-
 <!-- tableau id=p026-t204 pages=26 -->
-ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
+- **Titre** : ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -551,20 +532,16 @@ ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p026-t352 pages=26 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Prêts et avances | 110 000 |  | 110 000 |  |
 <!-- /tableau -->
 
-### ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
-
 <!-- tableau id=p026-t525 pages=26 -->
-ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
+- **Titre** : ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -574,10 +551,8 @@ ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’ha
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p026-t670 pages=26 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -587,10 +562,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- p. 27 -->
 <!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 27 -->
 
-### ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
-
 <!-- tableau id=p027-t147 pages=27 -->
-ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
+- **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -600,10 +573,8 @@ ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise e
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p027-t295 pages=27 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -657,10 +628,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -672,10 +641,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 | Totaux des AE consommées |  |  | 9 100 000 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t439 pages=31 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -690,10 +657,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- p. 32 -->
 <!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p032-t237 pages=32 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -712,10 +677,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p033-t236 pages=33 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -748,7 +711,7 @@ ACTION n° 01 : Prêts pour le développement économique et social
 ### INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
 
 <!-- tableau id=p035-t274 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,7 +723,7 @@ Mode de calcul : montant des prêts publics rapporté au montant des financement
 ### INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le biais du taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- tableau id=p035-t435 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -778,10 +741,8 @@ L’indicateur mesurant la pérennité des entreprises soutenues s’établit à
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p036-t221 pages=36 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -799,10 +760,8 @@ L’indicateur mesurant la pérennité des entreprises soutenues s’établit à
 <!-- p. 37 -->
 <!-- entete-page: PLR 2007 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 37 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t173 pages=37 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -827,10 +786,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prêts pour le développement économique et social
-
 <!-- tableau id=p038-t204 pages=38 -->
-ACTION n° 01 : Prêts pour le développement économique et social
+- **Titre** : ACTION n° 01 : Prêts pour le développement économique et social
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -840,10 +797,8 @@ ACTION n° 01 : Prêts pour le développement économique et social
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p038-t352 pages=38 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

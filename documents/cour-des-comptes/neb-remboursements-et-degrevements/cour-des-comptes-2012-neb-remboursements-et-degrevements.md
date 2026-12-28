@@ -254,10 +254,8 @@ Selon l’article 10 de la LOLF, les crédits de la mission Remboursements et d�
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
-##### Dépenses de la mission R et D en 2012 (M€, CP)
-
 <!-- tableau id=p011-t404 pages=11 -->
-Dépenses de la mission R et D en 2012 (M€, CP)
+- **Titre** : Dépenses de la mission R et D en 2012 (M€, CP)
 
 |  | P. 200 | P. 201 | Mission |
 | --- | --- | --- | --- |
@@ -278,10 +276,8 @@ Les dépenses de la mission ont été supérieures de 5,13 Md€ aux crédits pr
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-##### Dépenses (corrigées des changements comptables) de la mission R et D en 2012 (M€, CP)
-
 <!-- tableau id=p012-t234 pages=12 -->
-Dépenses (corrigées des changements comptables) de la mission R et D en 2012 (M€, CP)
+- **Titre** : Dépenses (corrigées des changements comptables) de la mission R et D en 2012 (M€, CP)
 
 |  | P. 200 | P. 201 | Mission |
 | --- | --- | --- | --- |
@@ -310,10 +306,8 @@ Comme en 2011, l’analyse de l’exécution des dépenses en 2012 illustre la d
 
 #### 1 - Le programme 200
 
-##### Crédits initiaux du programme 200 (en M€ ; CP)
-
 <!-- tableau id=p013-t243 pages=13 -->
-Crédits initiaux du programme 200 (en M€ ; CP)
+- **Titre** : Crédits initiaux du programme 200 (en M€ ; CP)
 
 |  | Intitulé | 2011 révisé | prév. 2012 (PLF) | Exéc. 2011 | LFI 2012 | Ecart LFI 2012 / exéc. 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -381,10 +375,8 @@ La Cour maintient les trois recommandations. Elle en ajoute une autre, relative 
 
 #### 2 - Le programme 201
 
-##### Crédits initiaux du programme 201 (en M€ ; AE=CP)
-
 <!-- tableau id=p016-t445 pages=16 -->
-Crédits initiaux du programme 201 (en M€ ; AE=CP)
+- **Titre** : Crédits initiaux du programme 201 (en M€ ; AE=CP)
 
 | Action | Intitulé | 2011 Révisé | PLF 2012 | Exécuti on 2011 | LFI 2012 | Ecart LFI 2012 / exécuti on 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -423,9 +415,9 @@ En consolidant le budget général et le comptes d’avances aux collectivités 
 | compte d'avances acomptes n solde n-1 | acomptes n-1 solde n-2 - restitutions n-2 | Dans le compte d'avances, les restitutions ne sont pas déduites des recettes, alors qu'elles sont déduites des dépenses |
 | › programme 201 | restitutions n-1 | Le programme 201 enregistre les restitutions alors qu'elles ne sont pas à la charge de l'Etat |
 |  |  | L'ensemble des enregistrements s'équilibre, au décalage d'exercice près. |
-<!-- /tableau -->
 
-Note : Les sommes enregistrées au cours d'un exercice n sont relatives à cet exercice ou aux deux exercices antérieurs (n-1 et n-2)
+- **Note** : Les sommes enregistrées au cours d'un exercice n sont relatives à cet exercice ou aux deux exercices antérieurs (n-1 et n-2)
+<!-- /tableau -->
 
 Il convient de mettre en place les circuits comptables appropriés afin de mettre fin à ces écritures non équilibrées.
 
@@ -440,10 +432,8 @@ Dans la mission R et D dont les crédits sont évaluatifs, les LFR procèdent à
 
 a) L’évolution des dotations budgétaires
 
-##### Crédits ouverts et exécutés sur le programme 200 (en M€, CP)
-
 <!-- tableau id=p019-t241 pages=19 -->
-Crédits ouverts et exécutés sur le programme 200 (en M€, CP)
+- **Titre** : Crédits ouverts et exécutés sur le programme 200 (en M€, CP)
 
 | Intitulé | LFI 2012 | LFR1 2012 | LFR2 2012 | LFR3 2012 | Ecart LFR3 / LFI | Exécuti on 2012 | Exécuti on/LFR 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -462,10 +452,8 @@ L’ensemble de ces modifications a un impact total de 2,3 Md€ sur les dépens
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-##### Crédits ouverts et exécutés sur le programme 200 (à écritures comptables constantes - en M€ ; CP)
-
 <!-- tableau id=p020-t203 pages=20 -->
-Crédits ouverts et exécutés sur le programme 200 (à écritures comptables constantes - en M€ ; CP)
+- **Titre** : Crédits ouverts et exécutés sur le programme 200 (à écritures comptables constantes - en M€ ; CP)
 
 |  |  | LFI 2012 | LFR1 2012 | LFR2 2012 | LFR3 corrig ée | Ecart LFR3 corrigé e - LFI | Exécuti on 2012 corrigé e | Ecart exécuti on corrigée - LFR3 corrigée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -546,10 +534,8 @@ La dernière sous-action enregistre les intérêts moratoires, en plus des datio
 
 b) La comparaison des exécutions 2011 et 2012
 
-##### Exécution par rapport à 2011 (en ME, AE=CP)
-
 <!-- tableau id=p024-t216 pages=24 -->
-Exécution par rapport à 2011 (en ME, AE=CP)
+- **Titre** : Exécution par rapport à 2011 (en ME, AE=CP)
 
 |  | Intitulé | Exécuti on 2011 | LFI 2012 | Exécution 2012 corrigée | Ecart à 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -597,10 +583,8 @@ Dans l’action 13 « gestion des impôts », les dépenses exécutées sont fin
 
 a) L’évolution des dotations budgétaires
 
-##### Crédits ouverts et exécutés sur le programme 201 (en M€, AE=CP)
-
 <!-- tableau id=p025-t542 pages=25 -->
-Crédits ouverts et exécutés sur le programme 201 (en M€, AE=CP)
+- **Titre** : Crédits ouverts et exécutés sur le programme 201 (en M€, AE=CP)
 
 | Action | Intitulé | LFI 2012 | LFR1 2012 | LFR2 2012 | LFR3 2012 | Ecart LFR3 / LFI | Exécuti on | Ecart exécuti on / LFR3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,10 +606,8 @@ L’action 01 - « Taxe professionnelle - Contribution économique territoriale 
 
 Comme en 2011, des écarts importants sont observés sur chacune des lignes, qui n’ont pas toujours été anticipés dans les LFR.
 
-##### Crédits ouverts et exécutés dans l’action 01 « Taxe professionnelle - Contribution économique territoriale »
-
 <!-- tableau id=p026-t354 pages=26 -->
-Crédits ouverts et exécutés dans l’action 01 « Taxe professionnelle - Contribution économique territoriale »
+- **Titre** : Crédits ouverts et exécutés dans l’action 01 « Taxe professionnelle - Contribution économique territoriale »
 
 |  | LFI 2012 | LFR1 2012 | LFR2 | LFR3 2012 | Ecart LFR3 / LFI | Exécut ion 2012 | Ecart exécut ion / LFR3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -638,9 +620,9 @@ Crédits ouverts et exécutés dans l’action 01 « Taxe professionnelle - Cont
 | Reliquidation CVAE 2010 | 0 | 0 | 0 | 0 | 0 | 40 | 40 |
 | Autres dégrèvements | 290 | 290 | 290 | 549 | 259 | 768 | 219 |
 | Total Action n°1 du P201 | 5 610 | 5 410 | 5 410 | 6 520 | 910 | 6 829 | 309 |
-<!-- /tableau -->
 
-Note : ces chiffres ne sont pas issus de la comptabilité, ils sont reconstitués à partir des ordonnancements
+- **Note** : ces chiffres ne sont pas issus de la comptabilité, ils sont reconstitués à partir des ordonnancements
+<!-- /tableau -->
 
 Le plafonnement de la CET à la valeur ajoutée représente une dépense de 1117 M€ en 2012, soit 297 M€ de plus que le montant prévu en LFR3, qui était quasiment identique à la LFI (-10 M€). Le reliquat de plafonnement de la TP à la valeur ajoutée coûte finalement 98 M€, soit à peu près ce qui était prévu en LFI (90 M€), alors que la LFR3 avait relevé à 200 M€ la prévision de dépenses.
 
@@ -668,10 +650,8 @@ Pour l’action 04 « admission en non-valeurs d’impôts locaux », la prévis
 
 b) La comparaison des exécutions 2011 et 2012
 
-##### Exécution 2012 par rapport à 2011 (Md€ ; CP)
-
 <!-- tableau id=p028-t457 pages=28 -->
-Exécution 2012 par rapport à 2011 (Md€ ; CP)
+- **Titre** : Exécution 2012 par rapport à 2011 (Md€ ; CP)
 
 | Action | Intitulé | Exécution 2011 | LFI 2012 | Exécution | Exécution 2012/2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -687,10 +667,8 @@ Les dépenses réalisées en 2012 sont finalement très proches de celles exécu
 <!-- p. 29 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 29 -->
 
-##### Dépenses exécutées en 2011 et 2012 sur l’action 01 – « Taxe professionnelle - Contribution économique territoriale »
-
 <!-- tableau id=p029-t203 pages=29 -->
-Dépenses exécutées en 2011 et 2012 sur l’action 01 – « Taxe professionnelle - Contribution économique territoriale »
+- **Titre** : Dépenses exécutées en 2011 et 2012 sur l’action 01 – « Taxe professionnelle - Contribution économique territoriale »
 
 |  | Exécution 2011 | LFI 2012 | Exécution 2012 | Ecart exécution 2012 / 2011 |
 | --- | --- | --- | --- | --- |
@@ -704,9 +682,9 @@ Dépenses exécutées en 2011 et 2012 sur l’action 01 – « Taxe professionne
 | Reliquidation de CVAE 2010 |  | 0 | 40 | 40 |
 | Autres dégrèvements | 872 | 290 | 768 | -104 |
 | Total Action n°1 du P201 | 6 743 | 5 610 | 6 829 | 86 |
-<!-- /tableau -->
 
-Note : ces chiffres ne sont pas issus de la comptabilité, ils sont reconstitués à partir des ordonnancements
+- **Note** : ces chiffres ne sont pas issus de la comptabilité, ils sont reconstitués à partir des ordonnancements
+<!-- /tableau -->
 
 Le détail des dépenses de l’action 01 illustre la réduction tendancielle et quasi achevée des dépenses au titre de la taxe professionnelle, et leur remplacement par celles relatives à la CET. En 2012, ce remplacement s’est fait à coût global inchangé, alors qu’en 2011, une baisse de 4,91 Md€ avait été constatée sur cette action.
 
@@ -725,10 +703,8 @@ Enfin, la diminution de l’exécution de l’action 04 ANV entre 2011 et 2012 p
 
 Les dépenses de la mission R et D sont pour l’essentiel classées dans les dépenses d’intervention (titre 6). Quelques-unes relèvent du titre 3 : il s’agit notamment des ANV, dations en paiement, intérêts moratoires.
 
-##### Dépenses de la mission par titres en 2012 (Md€ ; CP)
-
 <!-- tableau id=p030-t322 pages=30 -->
-Dépenses de la mission par titres en 2012 (Md€ ; CP)
+- **Titre** : Dépenses de la mission par titres en 2012 (Md€ ; CP)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -910,10 +886,8 @@ Deux nouvelles recommandations sont formulées sur l’exercice 2012. La premiè
 
 # Annexe
 
-##### Tableau des modifications comptables
-
 <!-- tableau id=p040-t230 pages=40 -->
-Tableau des modifications comptables
+- **Titre** : Tableau des modifications comptables
 
 |  |  | Intitulé | LFRIII 2012 | Exécution 2012 |
 | --- | --- | --- | --- | --- |

@@ -360,7 +360,7 @@ La Ville de Paris et la Région d’Île-de-France détiennent chacune, quant à
 Tableau des contributions et des droits de vote au CA de la SOLIDEO
 
 <!-- tableau id=p016-t588 pages=16 -->
-(avant prise en compte de la hausse d’une contribution)
+- **Titre** : (avant prise en compte de la hausse d’une contribution)
 
 | Collectivité | Montants en milliers d'€ | Nombre de droits de vote |
 | --- | --- | --- |
@@ -391,10 +391,8 @@ Lors de ces réunions, ont notamment été approuvés la liste des ouvrages dont
 
 En outre, dans le projet annuel de performance du programme budgétaire 350 pour 2018 et 2019, ont ainsi été proposés l’objectif suivant et deux indicateurs de performance mesurant le taux de signatures des conventions d’études préalables et des conventions d’objectifs ainsi que les valeurs cibles suivantes.
 
-## Objectif n°1 : garantir la livraison des ouvrages olympiques dans les délais requis
-
 <!-- tableau id=p017-t414 pages=17 -->
-Objectif n°1 : garantir la livraison des ouvrages olympiques dans les délais requis
+- **Titre** : Objectif n°1 : garantir la livraison des ouvrages olympiques dans les délais requis
 
 | Indicateur | Cible 2018 | Cible 2019 |
 | --- | --- | --- |
@@ -424,7 +422,7 @@ Pour 2019, l’effort de l’État est envisagé à hauteur de 238 M€ en AE et
 Les collectivités territoriales devraient contribuer pour leur part au budget de la SOLIDEO à hauteur de près de 41 M€ en 2018 et d’un montant quasi identique en 2019, correspondant aux besoins de l’établissement pour 2019. Le détail par collectivité et pour ces deux exercices est présenté dans le tableau ci-dessous.
 
 <!-- tableau id=p018-t457 pages=18 -->
-Détail des contributions annuelles prévisionnelles des collectivités territoriales et établissements publics de coopération intercommunale (estimation à l’automne 2018)
+- **Titre** : Détail des contributions annuelles prévisionnelles des collectivités territoriales et établissements publics de coopération intercommunale (estimation à l’automne 2018)
 
 | Apports des collectivités financeurs | 2018 | 2019 | Total 2018-2025 |
 | --- | --- | --- | --- |
@@ -440,10 +438,9 @@ Détail des contributions annuelles prévisionnelles des collectivités territor
 | Total apports collectivités | 40 460 | 40 725 | 443 394 |
 |  | 9% | 9% | 100% |
 
-* CD93, Paris Terres d'envol, MGP, Dugny
+- **Note** : * CD93, Paris Terres d'envol, MGP, Dugny
+- **Source** : SOLIDEO
 <!-- /tableau -->
-
-Source : SOLIDEO
 
 Les collectivités territoriales financeurs ont été sollicitées pour fournir un calendrier cible de versement. Celles qui l’ont fait ont majoritairement choisi une contribution lissée dans le temps. Pour quatre autres collectivités, les échanges se poursuivent et les montants mentionnés globalement dans le tableau ci-dessus pour les années 2018 et 2019 restent indicatifs. Ces échéanciers pour chaque collectivité feront l’objet de conventions avec la SOLIDEO.
 

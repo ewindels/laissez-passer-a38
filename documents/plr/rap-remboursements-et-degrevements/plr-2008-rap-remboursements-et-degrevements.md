@@ -37,7 +37,6 @@ errata: []
 # REMBOURSEMENTS ET DÉGRÈVEMENTS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -210,10 +209,8 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p013-t254 pages=13-15 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -313,10 +310,8 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t255 pages=16-18 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -410,10 +405,8 @@ Les crédits du programme “ remboursements et dégrèvements d’impôts d’�
 <!-- p. 19 -->
 <!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 19 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -435,10 +428,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p020-t274 pages=20 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,10 +438,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total | 0 | 7 696 000 000 | 0 | 7 696 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p020-t403 pages=20 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -462,10 +451,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -518,7 +505,7 @@ ACTION n° 05 : Autres produits directs indirects et divers
 ### INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours
 
 <!-- tableau id=p023-t274 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,7 +519,7 @@ Exprimé en taux, cet indicateur mesure le pourcentage des remboursements de cr�
 ### INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p023-t520 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -546,7 +533,7 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 ### INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois
 
 <!-- tableau id=p023-t720 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,10 +554,8 @@ Les réalisations des indicateurs de performance du programme " Remboursements e
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p025-t221 pages=25-26 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,10 +662,8 @@ Les réalisations des indicateurs de performance du programme " Remboursements e
 <!-- p. 28 -->
 <!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t170 pages=28 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -711,10 +694,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prime pour l’emploi
-
 <!-- tableau id=p029-t204 pages=29 -->
-ACTION n° 01 : Prime pour l’emploi
+- **Titre** : ACTION n° 01 : Prime pour l’emploi
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -724,10 +705,8 @@ ACTION n° 01 : Prime pour l’emploi
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p029-t353 pages=29 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -745,10 +724,8 @@ Pour l’exercice 2008, la consommation de crédits de cette action se monte à 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p029-t701 pages=29 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -769,10 +746,8 @@ En 2008, la consommation de crédit de cette action s’élève à 3 362 843 326
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t409 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -793,10 +768,8 @@ La consommation de crédit de cette action au titre de l’exercice 2008 s’ét
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t193 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -814,20 +787,16 @@ L’autorisation d’engagement inscrite en LFI pour 2008 s’élevait à 44 400
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p031-t541 pages=31 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 2 186 500 000 | 2 208 110 414 | 2 186 500 000 | 2 208 110 414 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t643 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -888,10 +857,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -915,10 +882,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -937,10 +902,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- p. 39 -->
 <!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 39 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p039-t236 pages=39 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -959,20 +922,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p040-t274 pages=40 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 16/10/2008 |  | 160 000 000 |  | 160 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p040-t369 pages=40 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -984,10 +943,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p041-t236 pages=41 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1033,7 +990,7 @@ ACTION n° 04 : Admission en non valeur d’impôts locaux
 ### INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- tableau id=p043-t274 pages=43 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +1008,8 @@ La réalisation de l'indicateur est supérieure au niveau cible inscrit dans le 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1078,10 +1033,8 @@ La réalisation de l'indicateur est supérieure au niveau cible inscrit dans le 
 <!-- p. 45 -->
 <!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 45 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t173 pages=45 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1106,10 +1059,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Taxe professionnelle
-
 <!-- tableau id=p046-t207 pages=46 -->
-ACTION n° 01 : Taxe professionnelle
+- **Titre** : ACTION n° 01 : Taxe professionnelle
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -1119,10 +1070,8 @@ ACTION n° 01 : Taxe professionnelle
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t353 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1140,10 +1089,8 @@ L’autorisation d’engagement inscrite dans la LFI pour 2008 s’élevait à 1
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t653 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1155,10 +1102,8 @@ L’autorisation d’engagement inscrite en LFI était de 640 000 000 €. En ex
 <!-- p. 47 -->
 <!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 47 -->
 
-### ACTION n° 03 : Taxe d’habitation
-
 <!-- tableau id=p047-t147 pages=47 -->
-ACTION n° 03 : Taxe d’habitation
+- **Titre** : ACTION n° 03 : Taxe d’habitation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1168,10 +1113,8 @@ ACTION n° 03 : Taxe d’habitation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p047-t297 pages=47 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1189,10 +1132,8 @@ L’autorisation d’engagement inscrite en LFI s’élevait à 3 220 000 000 �
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p047-t608 pages=47 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

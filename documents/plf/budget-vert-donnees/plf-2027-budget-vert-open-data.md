@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# Feuil1
-
 <!-- tableau id=p001-t001 feuille=Feuil1 plage=A1:X1775 -->
-Feuil1
+- **Titre** : Feuil1
 
 | Type de dépense | Mission | Numéro programme | Programme | Code action | Action (si crédit budgétaire) | Affectataire (si taxe affectée) | Impôt (si dépense fiscale) | Code dépense | Libellé | Atténuation climat | Adaptation climat | Eau | Déchets | Pollutions | Biodiversité | Cotation globale | % 2025 (si différent de 100) | % 2026 (si différent de 100) | % 2027 (si différent de 100) | Catégorie PLF 2027 | 579 539 293 243 › Exécution 2025 CP format PLF 2027 hors FdC/AdP | 595 467 986 662 › LFI 2026 CP (ou prévision si dépense fiscale) format PLF 2027 | 602 571 062 307 › PLF 2027 CP (ou prévision si dépense fiscale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

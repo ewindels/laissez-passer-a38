@@ -97,10 +97,8 @@ Programme 142 – Enseignement supérieur et recherches agricoles
 <!-- p. 5 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 5 -->
 
-# Synthèse
-
 <!-- tableau id=p005-t222 pages=5 -->
-Synthèse
+- **Titre** : Synthèse
 
 | (Md€) | LFI AE : 23,36 CP : 25,18 Crédits ouverts AE : 25,98 CP : 25,36 Exécution AE : 25,33 CP : 25,34 |
 | --- | --- |
@@ -253,7 +251,7 @@ En outre, la Cour recommande depuis plusieurs années que le périmètre du prog
 | Recherche et enseignement supérieur (MIRES) | 14 666 | 76,8% |
 | Total | 19 100 | 100,0% |
 
-* chiffres 2010 Source : rapport sur les politiques nationales de recherche et de formations supérieures 2012 (p.293)
+- **Note** : * chiffres 2010 Source : rapport sur les politiques nationales de recherche et de formations supérieures 2012 (p.293)
 <!-- /tableau -->
 
 La situation est moins problématique, s’agissant de la recherche. Les dotations budgétaires recherche de la MIRES ont représenté, en 2009, 95 % des dotations budgétaires affectées à la recherche civile, soit 13,8 Md€ au total (pour une dépense globale de R&D civile des administrations de 19,3 Md€, incluant l’ensemble des ressources des différents acteurs publics de la recherche)6. La part des crédits budgétaires en faveur de la recherche couverte par la MIRES ira néanmoins décroissante dans les prochaines années du fait de la mise en œuvre des investissements d’avenir à partir d’une autre mission.
@@ -267,10 +265,8 @@ A ce stade, c’est le rapport sur les politiques nationales de recherche et de 
 
 La mission est structurée dans une logique de responsables de programmes : deux programmes pour la DGESIP, trois pour la DGRI, 5 pour d’autres ministères.
 
-##### Architecture de la MIRES
-
 <!-- tableau id=p015-t271 pages=15 -->
-Architecture de la MIRES
+- **Titre** : Architecture de la MIRES
 
 | Programmes | + | Responsable de programme | Dépenses nettes 2011 en M€ | Part dans la mission |
 | --- | --- | --- | --- | --- |
@@ -287,9 +283,9 @@ Architecture de la MIRES
 |  | Enseignement supérieur et | Ministère de l’agriculture, de |  |  |
 | › 142 | recherche agricoles | l’alimentation, de la pêche, de la ruralité, et de l’aménagement du territoire/DGER | 298 | 1,2% |
 | › Mission " MIRES " |  |  | 25 335 | 100% |
-<!-- /tableau -->
 
-Source : Indialolf
+- **Source** : Indialolf
+<!-- /tableau -->
 
 [^7]: 7 Direction générale pour l’enseignement supérieur et l’insertion professionnelle 8 Direction générale pour la recherche et l’innovation
 
@@ -398,10 +394,8 @@ Les transferts entre titres atteignent des niveaux élevés. Ils sont liés, au 
 
 La comparaison des structures de consommation par titres de la MIRES entre 2007 et 2011 donne la mesure des modifications ainsi intervenues.
 
-##### Exécution par titres
-
 <!-- tableau id=p022-t578 pages=22 -->
-Exécution par titres
+- **Titre** : Exécution par titres
 
 | CP en M€ | Exécution 2007 | Exécution 2011 | Part en 2011 |
 | --- | --- | --- | --- |
@@ -411,9 +405,9 @@ Exécution par titres
 | Titre 6 | 3 420,57 | 4 841,52 | 19,1% |
 | Titre 7 | 336,99 | 366,48 | 1,4% |
 | Total | 21 352,23 | 25 335,42 | 100,0% |
-<!-- /tableau -->
 
-Source : Indialolf
+- **Source** : Indialolf
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 23 -->
@@ -429,7 +423,7 @@ L’exécution se situe finalement en hausse de 256,19 M€ en AE et de 373 M€
 <!-- p. 24 -->
 
 <!-- tableau id=p024-t155 pages=24 -->
-MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR  24 Programmation et exécution des crédits en 2011 – AE et CP
+- **Titre** : MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR  24 Programmation et exécution des crédits en 2011 – AE et CP
 
 | AE en M€ | LFI | Reports | LFR | Mouvements réglementaires | Fonds de concours | Crédits ouverts | Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -456,9 +450,9 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR  24 Programmation
 | › 186 | 125,03 | 0,74 | -1,53 | 0,00 | 0,09 | 124,34 | 123,59 |
 | › 142 | 300,04 | 0,00 | -4,51 | 2,41 | 0,00 | 297,94 | 297,93 |
 | Total | 25 183,60 | 56,19 | -84,79 | 35,20 | 165,41 | 25 355,60 | 25 335,42 |
-<!-- /tableau -->
 
-Source : INDIA Lolf et Farandole
+- **Source** : INDIA Lolf et Farandole
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 25 -->
@@ -488,10 +482,8 @@ Le taux d’exécution s’établit en 2011 à 99,9 %. Ce résultat, comparable 
 
 Entre 2007 et 2011, les crédits de la MIRES ont connu une évolution particulièrement dynamique : + 3,983 Md€ à périmètre courant en CP, soit +18,7 %. Cette croissance est concentrée sur les exercices 2007 à 2009, où les crédits ont augmenté de 13,8 %. Entre 2009 et 2011, la progression est ramenée à 4,2 %, soit un rythme annuel de +2,05 %.
 
-##### Exécution des crédits 2007- 2011 (périmètre courant) en M€ et %
-
 <!-- tableau id=p026-t375 pages=26 -->
-Exécution des crédits 2007- 2011 (périmètre courant) en M€ et %
+- **Titre** : Exécution des crédits 2007- 2011 (périmètre courant) en M€ et %
 
 | CP | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution 2007-2011 | Evolution 2007-2011 | Evol 2007-2009 | Evol 2009-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,9 +498,9 @@ Exécution des crédits 2007- 2011 (périmètre courant) en M€ et %
 | 186 | 148 | 143 | 154 | 152 | 124 | -24 | -16,5% | 4,3% | -20,0% |
 | 142 | 265 | 275 | 292 | 302 | 298 | 33 | 12,4% | 10,3% | 1,9% |
 | Total | 21 352 | 22 799 | 24 307 | 24 962 | 25 335 | 3 983 | 18,7% | 13,8% | 4,2% |
-<!-- /tableau -->
 
-Source :  IndiaLolf
+- **Source** : IndiaLolf
+<!-- /tableau -->
 
 [^20]: 20 Les évolutions des programmes 150 et 231 sont respectivement majorées et minorées par suite du transfert en 2010 depuis le programme 231 vers le programme 150 de la masse salariale et des effectifs de certains personnels universitaires.
 
@@ -554,10 +546,8 @@ Premièrement, comme les années précédentes, la Cour constate que la réserve
 
 ##### Régulation en gestion du montant total des subventions pour charges
 
-##### de service public
-
 <!-- tableau id=p028-t326 pages=28 -->
-de service public
+- **Titre** : de service public
 
 | Programme 150 | En M€ | En % du montant total des SCSP |
 | --- | --- | --- |
@@ -570,7 +560,7 @@ de service public
 <!-- /tableau -->
 
 <!-- tableau id=p028-t474 pages=28 -->
-N B : La SCSP théorique ne tient pas compte des reports.
+- **Titre** : N B : La SCSP théorique ne tient pas compte des reports.
 
 | Programme 172 | En M€ | En % du montant total des SCSP |
 | --- | --- | --- |
@@ -580,9 +570,9 @@ N B : La SCSP théorique ne tient pas compte des reports.
 | Crédits rétablis en gestion et versés aux opérateurs | 4 400 000 | 0,11% |
 | Crédits annulés | 13 666 578 | 0,35% |
 | Crédits redéployés | 38 157 769 | 0,99% |
-<!-- /tableau -->
 
-Source : réponses de la DGESIP et de la DGRI
+- **Source** : réponses de la DGESIP et de la DGRI
+<!-- /tableau -->
 
 [^21]: 21 La situation des EPSCP diffère de celle des EPST et des EPIC au regard de la circulaire 2MPAP du 19 juillet 2010, cette dernière ne s’appliquant pas aux EPSCP. Pour les EPST et les EPIC, la subvention notifiée pour la préparation des budgets n’est pas nette de la réserve, mais les arrêtés attributifs de subventions le sont.
 
@@ -654,9 +644,9 @@ L’exécution 2010 fait apparaître un niveau d’emplois sous plafond en lég�
 | 186 |  | 0 | 1 187 | 1 187 |  |  | 1 135 | 1 135 |
 | 142 | 0 | 2 676 | 917 | 3 593 |  | 2 681 | 920 | 3 601 |
 | Total mission | 1211 | 27 284 | 233 142 | 261 637 | 1 177 | 25 039 | 226 882 | 253 098 |
-<!-- /tableau -->
 
-Source : RAP et PAP
+- **Source** : RAP et PAP
+<!-- /tableau -->
 
 <!-- p. 34 -->
 
@@ -678,9 +668,9 @@ MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR  34
 | 142 |  | 2 646 | 583 | 3 229 |  | 2 606 | 889 | 3 495 |  | 2 599 | 829 | 3 428 |  | 2 681 | 920 | 3 601 |
 | Total |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | mission | 1 104 | 150 039 | 104 968 | 256 111 | 1 392 | 115 618 | 140 951 | 257 961 | 1 662 | 55 769 | 199 838 | 257 269 | 1 177 | 25 039 | 226 882 | 253 098 |
-<!-- /tableau -->
 
-Source : données d’exécution des RAP
+- **Source** : données d’exécution des RAP
+<!-- /tableau -->
 
 Plafond d’emploi ministériel en ETPT et plafond d’emploi opérateur en ETP
 
@@ -691,10 +681,8 @@ Si l’on examine plus particulièrement l’exécution des plafonds d’emplois
 
 ##### Exécution des plafonds d’emplois pour les programmes gérés par le
 
-##### MESR
-
 <!-- tableau id=p035-t277 pages=35 -->
-MESR
+- **Titre** : MESR
 
 |  | Exécution 2008 | LFI 2011 | Exécution 2011 | Ecart 2008-2011 |
 | --- | --- | --- | --- | --- |
@@ -704,16 +692,14 @@ MESR
 | Programme 187 | 16 502 | 17 205 | 16 124 | -378 |
 | Programme 193 | 2 377 | 2 417 | 2 407 | 30 |
 | Total | 245 322 | 248 273 | 240 490 | -4 832 |
-<!-- /tableau -->
 
-Source : RAP/PAP
+- **Source** : RAP/PAP
+<!-- /tableau -->
 
 Cette évolution s’est réalisée dans un contexte marqué par ailleurs par une dynamique extrêmement prononcée des emplois hors plafond de la mission : ils passent de 19 277 ETP en 2008 à 35 732 en 2011, soit +16455 ETP. Leur niveau dépasse largement celui prévu par la LFI pour 2011 (26 873) et appelle une vigilance particulière. Cette augmentation est supérieure à la baisse des emplois sous plafond durant la même période, conduisant à une augmentation totale des emplois de la mission de 11 443 ETP entre 2008 et 2011. En outre, comme la Cour l’avait déjà relevé l’année dernière, les établissements d’enseignement supérieur ont été autorisés à faire figurer dans leurs emplois hors plafonds des CDI dès lors qu’ils sont intégralement financés sur ressources propres.
 
-##### Emplois opérateurs hors plafonds (ETP)
-
 <!-- tableau id=p035-t544 pages=35 -->
-Emplois opérateurs hors plafonds (ETP)
+- **Titre** : Emplois opérateurs hors plafonds (ETP)
 
 |  | Exécution 2008 | Exécution 2009 | Exécution 2010 | LFI 2011 | Exécutio n 2011 | Ecart 2008-2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -727,9 +713,9 @@ Emplois opérateurs hors plafonds (ETP)
 | 186 |  |  |  |  |  |  |
 | › 142 | 992 | 429 | 542 | 371 | 540 | -452 |
 | Total | 19 277 | 26 484 | 31 138 | 26 873 | 35 732 | 16 455 |
-<!-- /tableau -->
 
-Source: RAP/PAP
+- **Source** : RAP/PAP
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -783,10 +769,8 @@ Recommandation n°9 : S’agissant des indicateurs de performance, examiner selo
 
 Le budget triennal 2009-2011 avait prévu une forte augmentation des crédits de la MIRES (+1,59 Md€ entre 2009 et 2011 en AE et +1,6 Md€ en CP). Cumulées sur la période2009-2011, les autorisations d’engagement se situent en deçà de ce que le budget triennal avait prévu (-264 M€ pour les crédits ouverts et -1 009 M€ pour les crédits exécutés). Il en va de même pour les CP avec des crédits ouverts de 400 M€ inférieurs au triennal en globalité et une exécution de 461 M€ inférieure. De fait si les dépenses de la mission se sont portées en 2009 au dessus des prévisions du triennal, elles se sont situées en 2010 très légèrement en retrait (-67M€) et plus nettement en 2011 (-530M€).
 
-##### Ecart avec l'exécution du budget triennal 2009-2011
-
 <!-- tableau id=p039-t416 pages=39 -->
-Ecart avec l'exécution du budget triennal 2009-2011
+- **Titre** : Ecart avec l'exécution du budget triennal 2009-2011
 
 | En Md€ | AE › 2009 | AE › 2010 | AE › 2011 |
 | --- | --- | --- | --- |
@@ -812,10 +796,8 @@ Ecart avec l'exécution du budget triennal 2009-2011
 
 Ainsi caractérisée, l’exécution 2011 ne débouche pas moins sur un résultat supérieur à ce que le budget triennal 2011-2013 a prévu : +203 M€ en AE, +320 M€ en CP. Le budget triennal 2011-2013 a en effet réduit le cadrage initial des dépenses pour 2011 au regard du triennal 2009-2011 (-1,07 Md€ en AE, -0,85 Md€ en CP) et prévoit une augmentation de ces crédits limitée à +0,46Md€ en AE et +0,43Md€ en CP à l’horizon 2013.
 
-##### Ecart avec l'exécution du budget triennal 2011-2013
-
 <!-- tableau id=p040-t282 pages=40 -->
-Ecart avec l'exécution du budget triennal 2011-2013
+- **Titre** : Ecart avec l'exécution du budget triennal 2011-2013
 
 | En Md€ | AE › 2011 | AE › 2011 | AE › 2012 |  | AE › 2013 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -844,10 +826,8 @@ La MIRES compte en 2011 dix-sept dépenses fiscales rattachées à titre princip
 <!-- p. 41 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 41 -->
 
-##### Dépenses fiscales rattachées à la MIRES
-
 <!-- tableau id=p041-t191 pages=41 -->
-Dépenses fiscales rattachées à la MIRES
+- **Titre** : Dépenses fiscales rattachées à la MIRES
 
 |  | Dépenses fiscales principales rattachées aux programmes › Nombre de dispositifs | Dépenses fiscales principales rattachées aux programmes › Montant total (en M€) | Dépenses fiscales subsidiaires rattachées aux programmes › Nombre de dispositifs | Dépenses fiscales subsidiaires rattachées aux programmes › Montant total (en M€) |
 | --- | --- | --- | --- | --- |
@@ -857,9 +837,9 @@ Dépenses fiscales rattachées à la MIRES
 | 2010 | 17 | 6 242,00 | 9 | 2 946,00 |
 | › LFI 2011 | 17 | 3 652,00 | 9 | 3 125,00 |
 | Evolution sur cinq ans | -2 | 1 527,00 | 0 | 890,00 |
-<!-- /tableau -->
 
-Source: PLF 2009 à 2012
+- **Source** : PLF 2009 à 2012
+<!-- /tableau -->
 
 #### 2 - Le crédit impôt recherche
 
@@ -897,10 +877,8 @@ Le PAP 2012 fait état, s’agissant de la dépense fiscale liée au CIR, d’un
 
 La Cour ne partage pas cette appréciation. En dépit de la qualité du travail fourni par les directions impliquées dans l’évaluation du coût de ce dispositif, l’estimation de la dépense fiscale liée au CIR est en effet, à l’heure actuelle, particulièrement délicate. Elle dépend de paramètres nombreux, à l’évolution incertaine dans une phase de tensions économiques, dans un contexte où la réforme du CIR de 2008 et les évolutions du mode de remboursement de la créance ainsi constituée en 2009 et 2011 ont profondément modifié l’économie générale du dispositif. L’évolution des prévisions de dépenses fiscales dans les PAP successifs témoigne de l’ampleur des changements de régime ainsi intervenus.
 
-##### Evaluation de la dépense liée au CIR dans les PAP (en M€)
-
 <!-- tableau id=p043-t506 pages=43 -->
-Evaluation de la dépense liée au CIR dans les PAP (en M€)
+- **Titre** : Evaluation de la dépense liée au CIR dans les PAP (en M€)
 
 |  | PAP 2008 | PAP 2009 | PAP 2010 | PAP 2011 | PAP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -909,9 +887,9 @@ Evaluation de la dépense liée au CIR dans les PAP (en M€)
 | 2010 |  |  | 4 000 | 4 500 | 4 900 |
 | 2011 |  |  |  | 2 100 | 2 275 |
 | 2012 |  |  |  | 2 100 | 2 300 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des PAP
+- **Source** : Cour des comptes à partir des PAP
+<!-- /tableau -->
 
 De fait, le calcul de la dépense fiscale associée au CIR repose d’abord sur une prévision du niveau de la créance des entreprises au titre de ce crédit d’impôt32. La créance fiscale est liée au niveau des dépenses 32 La créance fiscale correspond au montant du droit à réduction d’impôt obtenu par les entreprises pour une année n ; cette créance est imputée sur l’impôt sur les sociétés de l’entreprise pour l’année suivante ou les deux années qui suivent si l’imposition de R&D qui seront effectuées par les entreprises et à la part de celle-ci qui sera déclarée dans le cadre du CIR. L’objectif du CIR est de faire en sorte que, pour un niveau de production donné, la part des dépenses de R&D s’accroisse ; dans le même temps, ce type de dépenses a été par le passé particulièrement sensible à la conjoncture économique, les entreprises ayant eu tendance à réduire la part de la R&D dans des contextes de tension. Il est d’autant moins aisé de faire la part de ces deux évolutions potentiellement contradictoires que la réforme du CIR date de 2008, ce qui ne donne pas une profondeur temporelle suffisante pour avoir des points de référence dans le passé. Le scénario retenu dans le PAP 2012 est le scénario bas de la direction générale du trésor qui se situait entre le scénario du MESR et un scénario haut de la direction générale du trésor33.
 
@@ -929,18 +907,16 @@ n’est pas d’un montant suffisant, le solde faisant l’objet d’une restitu
 <!-- p. 45 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE RECHERCHE ET ENSEIGNEMENT SUPERIEUR 45 -->
 
-##### Evolution de la créance et de la dépense fiscale pour le CIR (en M€)
-
 <!-- tableau id=p045-t191 pages=45 -->
-Evolution de la créance et de la dépense fiscale pour le CIR (en M€)
+- **Titre** : Evolution de la créance et de la dépense fiscale pour le CIR (en M€)
 
 | Année | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Créance fiscale | 4 500 | 4 700 | 5 186 | 5 094 | 5 268 | 5 476 |
 | Dépense fiscale | 1 500 | 6 200 | 4 900 | 2 275 | 2 300 | n.d |
-<!-- /tableau -->
 
-Source : DGRI, réponse au questionnaire
+- **Source** : DGRI, réponse au questionnaire
+<!-- /tableau -->
 
 Une fois le dispositif du CIR stabilisé et son application entrée en régime de croisière, rien ne s’opposera à ce que la qualité de l’estimation fournie au titre du CIR dans les documents annexés aux lois de finances soit considérée comme bonne. Tant que ces conditions ne sont pas réunies, elle ne peut fournir, de l’avis de la Cour, qu’un ordre de grandeur de la dépense fiscale prévisible.
 
@@ -955,10 +931,8 @@ En fonction des paramètres retenus sur ces différents éléments, les hypothè
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-##### Evaluation de l’évolution de la dépense fiscale (en M€)
-
 <!-- tableau id=p046-t222 pages=46 -->
-Evaluation de l’évolution de la dépense fiscale (en M€)
+- **Titre** : Evaluation de l’évolution de la dépense fiscale (en M€)
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -969,9 +943,9 @@ Evaluation de l’évolution de la dépense fiscale (en M€)
 | Différence par rapport à la base budgétaire 2012 (scénario haut) |  |  |  | 3 461 |
 | Différence par rapport à la base budgétaire 2012 (scénario médian) |  |  |  | 2 152 |
 | Différence par rapport à la base budgétaire 2012 (scénario bas) |  |  |  | 844 |
-<!-- /tableau -->
 
-Source : comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011, annexe 3, 3ème partie p. 44 avec remboursement anticipé réservé aux PME indépendantes pour 2011, 2012 et 2013, PAP 2012 et Cour des comptes pour le scénario médian
+- **Source** : comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011, annexe 3, 3ème partie p. 44 avec remboursement anticipé réservé aux PME indépendantes pour 2011, 2012 et 2013, PAP 2012 et Cour des comptes pour le scénario médian
+<!-- /tableau -->
 
 Il n’appartient pas à la Cour, dans le cadre des notes d’exécution budgétaires, de porter un jugement sur la solidité des scénarios ainsi présentés pour les années à venir. L’existence de tels scénarios et la certitude que le niveau de la dépense fiscale rejoindra à relativement brève échéance celui de la créance fiscale constituent un point d’attention fort pour la construction des prochaines lois de finances et fait peser un risque en termes de soutenabilité que l’on peut estimer, en valeur médiane, de l’ordre de 2 Md€ à échéance 2013 ou 2014.
 
@@ -990,10 +964,8 @@ Recommandation n°10 : S’agissant du crédit impôt recherche, faire apparaît
 
 Entre 2007 et 2011, les dépenses d’intervention associées à la MIRES ont été particulièrement dynamiques (+1,41Md€, soit +41,5 %).
 
-##### Evolution des crédits du titre 6 en CP et en M€
-
 <!-- tableau id=p047-t324 pages=47 -->
-Evolution des crédits du titre 6 en CP et en M€
+- **Titre** : Evolution des crédits du titre 6 en CP et en M€
 
 | programmes | Dépenses 2007 | Dépenses 2008 | Dépenses 2009 | Dépenses 2010 | Dépenses 2011 | Evolution 2007-2011 (%) | Evolution en valeur |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1008,9 +980,9 @@ Evolution des crédits du titre 6 en CP et en M€
 | 186 | 5,8 | 5,7 | 6,1 | 7,9 | 4,0 | -31,14 | -2 |
 | 142 | 40,8 | 36,0 | 45,3 | 45,0 | 43,6 | 6,75 | 3 |
 | Total | 3 421 | 3 136 | 4 301 | 4 566 | 4 843 | 41,54 | 1 422 |
-<!-- /tableau -->
 
-Source : INDIALOLF et farandole au 8 mars 2012
+- **Source** : INDIALOLF et farandole au 8 mars 2012
+<!-- /tableau -->
 
 Une part importante de cette évolution est à rapporter à la mise en place de l’agence nationale de la recherche suite à la loi de programme de 2006 pour la recherche dont les aides qu’elle délivre figurent dans les dépenses d’intervention du programme 172 à compter de 200936. Si l’on excepte ce programme, l’augmentation des dépenses d’intervention de la MIRES est de 534 M€, soit +17 %, et appelle deux séries d’observations.
 
@@ -1071,7 +1043,7 @@ Le MESR couvre les engagements internationaux de l’Etat par le versement des c
 Contribution française à l'ESA et évolution de la dette
 
 <!-- tableau id=p051-t209 pages=51 -->
-source : PMT ESA présenté au Conseil d'Administration du CNES le 30 juin 2011
+- **Titre** : source : PMT ESA présenté au Conseil d'Administration du CNES le 30 juin 2011
 
 | En M€ courants | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1209,10 +1181,8 @@ Recommandation n°14 : Approfondir les mécanismes de dotation des subventions p
 
 La MIRES a été la principale bénéficiaire des investissements d’avenir, pour un montant de 21,9Md€.
 
-##### Investissements d’avenir dans la MIRES (en M€)
-
 <!-- tableau id=p059-t395 pages=59 -->
-Investissements d’avenir dans la MIRES (en M€)
+- **Titre** : Investissements d’avenir dans la MIRES (en M€)
 
 | Appels à projets |  |
 | --- | --- |
@@ -1235,9 +1205,9 @@ Investissements d’avenir dans la MIRES (en M€)
 | Nucléaire de demain | 1 000 |
 | Total hors appels à projets | 5 400 |
 | Total général | 21 900 |
-<!-- /tableau -->
 
-Source : ministère de l’enseignement supérieur et de la recherche
+- **Source** : ministère de l’enseignement supérieur et de la recherche
+<!-- /tableau -->
 
 Les investissements d’avenir représentent une gamme diversifiée d’outils d’intervention : équipements d’excellence (équipex), laboratoires d’excellence (labex), initiatives d’excellence (idex) identifiés au terme de procédures de sélection par des jurys internationaux, auxquels s’ajoutent de nouveaux dispositifs de transferts de technologie (SATT et IRT), des mécanismes spécifiques pour certains secteurs de recherche (santé et biotechnologies, instituts hospitalo-universitaires, espace, aéronautique, nucléaire, énergies décarbonnées) ou à vocation géographique et immobilière (plateau de Saclay, opération campus).
 
@@ -1257,10 +1227,8 @@ La majorité des financements est attribuée par la voie d’appels à projets, 
 
 ##### Investissements d’avenir, montants décaissés au 31/12/2011 par
 
-##### l’ANR
-
 <!-- tableau id=p061-t234 pages=61 -->
-l’ANR
+- **Titre** : l’ANR
 
 | Actions | Nombre de projets financés | Montants décaissés au 31/12/2011 * |
 | --- | --- | --- |
@@ -1274,9 +1242,9 @@ l’ANR
 | Laboratoires d’excellence | 99 | 97 500 000 € |
 | Instituts hospitalo-universitaires | 3 | 7 016 474 € |
 | TOTAL | 156 | 204 030 302 € |
-<!-- /tableau -->
 
-Source : Agence nationale de la recherche.
+- **Source** : Agence nationale de la recherche.
+<!-- /tableau -->
 
 La phase de sélection des projets étant achevée, la signature des conventions d’aide et les décaissements vont s’accélérer, le suivi des projets et leur évaluation étant confiés à l’ANR, celle-ci étant elle-même évaluée sur la mise en œuvre des projets.
 
@@ -1302,10 +1270,8 @@ Recommandation n°15 : Faire apparaître dans les RAP et les PAP les montants do
 
 Au titre de l’exercice 2010, la Cour avait formulé onze recommandations60 dont la mise en œuvre a fait l’objet d’un suivi.
 
-##### Tableau n° 20 : recommandations 2010
-
 <!-- tableau id=p063-t309 pages=63 -->
-Tableau n° 20 : recommandations 2010
+- **Titre** : Tableau n° 20 : recommandations 2010
 
 |  |
 | --- |
@@ -1336,10 +1302,8 @@ S’agissant enfin de l’opération Campus, un tableau de bord a été dévelop
 
 LA Cour formule quinze recommandations au titre de l’exercice 2011 :
 
-##### Tableau n°21 : recommandations 2012
-
 <!-- tableau id=p064-t324 pages=64 -->
-Tableau n°21 : recommandations 2012
+- **Titre** : Tableau n°21 : recommandations 2012
 
 |  |
 | --- |
@@ -1391,10 +1355,8 @@ Recommandation n°15 : Faire apparaître dans les RAP et les PAP les montants do
 
 ## V - ANNEXES
 
-##### Annexe 1 : Exécution par titres
-
 <!-- tableau id=p067-t237 pages=67 -->
-Annexe 1 : Exécution par titres
+- **Titre** : Annexe 1 : Exécution par titres
 
 | AE en € › Programme 150 | AE en € › Titre 2 Titre 3 Titre 5 Titre 6 Titre 7 NC | Exécution 2008 › 8 477 646 831 2 221 353 056 142 877 142 90 353 842 181 725 384 -3 155 489 | Exécution 2009 › 6 652 120 948 4 620 654 921 273 471 599 98 164 129 644 187 938 -2 831 179 | Exécution 2010 › 3 320 110 790 8 469 816 879 106 600 643 85 383 442 306 126 596 -39 773 | Exécution 2011 › 1 487 570 878 10 380 083 093 54 994 823 137 189 877 325 102 977 0 |
 | --- | --- | --- | --- | --- | --- |
@@ -1416,7 +1378,7 @@ Annexe 1 : Exécution par titres
 <!-- p. 68 -->
 
 <!-- tableau id=p068-t173 pages=68 -->
-68
+- **Titre** : 68
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1438,9 +1400,9 @@ Annexe 1 : Exécution par titres
 |  |  | -180 682 | 0 | 0 | 0 |
 |  |  | -8 276 830 | -8 920 542 | -102 516 | 0 |
 | › | Total | 22 781 269 562 | 24 884 182 519 | 25 077 520 572 | 25 334 429 388 |
-<!-- /tableau -->
 
-Source : RAP 2011
+- **Source** : RAP 2011
+<!-- /tableau -->
 
 <!-- p. 69 -->
 
@@ -1477,7 +1439,7 @@ Excédent d’initialisation Compensation emplois manquants
 redéploiement compensation
 
 <!-- tableau id=p069-t351 pages=69 -->
-Dotations attribuées
+- **Titre** : Dotations attribuées
 
 |  |
 | --- |
@@ -1487,7 +1449,7 @@ Dotations attribuées
 <!-- p. 70 -->
 
 <!-- tableau id=p070-t221 pages=70 -->
-Annexe 3 : Masse salariale des établissements passés aux RCE
+- **Titre** : Annexe 3 : Masse salariale des établissements passés aux RCE
 
 | Etablissement | dotation crédits masse salariale (Notification définitive › 2011) (*) | Masse salariale sous plafond Etat consommée à fin 2011 | Ecart Dotation / Consommation › Montant | Ecart Dotation / Consommation › % |
 | --- | --- | --- | --- | --- |
@@ -1544,7 +1506,7 @@ Annexe 3 : Masse salariale des établissements passés aux RCE
 <!-- p. 71 -->
 
 <!-- tableau id=p071-t173 pages=71 -->
-71
+- **Titre** : 71
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |

@@ -239,10 +239,8 @@ Concernant les versements au titre des transferts de compétences, une partie de
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t254 pages=15 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -252,10 +250,8 @@ Concernant les versements au titre des transferts de compétences, une partie de
 | Total |  | 450 000 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t416 pages=15 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -270,10 +266,8 @@ Concernant les versements au titre des transferts de compétences, une partie de
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -281,10 +275,8 @@ Concernant les versements au titre des transferts de compétences, une partie de
 | Total |  | 200 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t380 pages=16 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -295,10 +287,8 @@ Concernant les versements au titre des transferts de compétences, une partie de
 <!-- p. 17 -->
 <!-- entete-page: PLF 2013 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 17 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -312,10 +302,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p018-t221 pages=18 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -329,10 +317,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p019-t196 pages=19 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -391,10 +377,8 @@ AE nouvelles en 2013
 
 Totaux 450 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p019-t500 pages=19 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -409,7 +393,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 ### ACTION n° 01 Péréquation des disparités de la taxe d’apprentissage
 
 <!-- tableau id=p020-t213 pages=20 -->
-44,4 %
+- **Titre** : 44,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -427,10 +411,8 @@ Des disparités de taxe d’apprentissage perçue dans chaque région sont const
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p020-t493 pages=20 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -463,7 +445,7 @@ Cette dépense constitue un transfert aux collectivités territoriales.
 ### ACTION n° 02 Compensation au titre des compétences transférées aux régions en matière d’apprentissage
 
 <!-- tableau id=p021-t188 pages=21 -->
-55,6 %
+- **Titre** : 55,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -479,10 +461,8 @@ Les documents annexés au projet de loi de finances indiquent que le montant des
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p021-t495 pages=21 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -562,7 +542,7 @@ Les moyens supplémentaires consacrés au développement de l’apprentissage à
 ### INDICATEUR 1.1 : Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- tableau id=p025-t370 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -578,7 +558,7 @@ Explication des valeurs cibles : le nombre d'apprentis prévu en 2012 et 2013 es
 ### INDICATEUR 1.2 : Cofinancement effectif du conseil régional dans le cadre des COM apprentissage
 
 <!-- tableau id=p025-t585 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,10 +584,8 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t254 pages=26 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -616,10 +594,8 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 | Total |  | 360 000 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t416 pages=26 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -633,10 +609,8 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p027-t255 pages=27 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -645,10 +619,8 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 | Total |  | 360 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t417 pages=27 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -660,10 +632,8 @@ Explication des valeurs cibles : le cofinancement du conseil régional doit inte
 <!-- p. 28 -->
 <!-- entete-page: 28 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p028-t237 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -678,10 +648,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t221 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,20 +661,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 30 -->
 <!-- entete-page: 30 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p030-t170 pages=30 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
 | 7 500 000 |  | 473 317 000 | 480 817 000 |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p030-t303 pages=30 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
@@ -731,7 +695,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 ### ACTION n° 01 Contrats d’objectifs et de moyens pour le développement et la modernisation de l’apprentissage
 
 <!-- tableau id=p031-t213 pages=31 -->
-98,6 %
+- **Titre** : 98,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -753,10 +717,8 @@ Ces COM poursuivent l’objectif du maintien de la proportion des niveaux IV et 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t553 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -785,7 +747,7 @@ Cette dépense constitue, en nomenclature, un transfert aux collectivités terri
 ### ACTION n° 02 Modernisation de l’apprentissage dans les CFA à recrutement national
 
 <!-- tableau id=p032-t188 pages=32 -->
-1,4 %
+- **Titre** : 1,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -797,10 +759,8 @@ Cette action a pour objet le financement des centres de formation d’apprentis 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p032-t387 pages=32 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -878,7 +838,7 @@ Le premier indicateur permet de mesurer le taux d’alternants des entreprises d
 ### INDICATEUR 1.1 : Taux moyen d’alternants dans les entreprises de 250 salariés et plus
 
 <!-- tableau id=p035-t414 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,7 +869,7 @@ Le second indicateur présenté permet de mesurer la part des entreprises de plu
 ### INDICATEUR 2.1 : Part des entreprises de plus de 250 salariés employant plus de 4 % d’alternants
 
 <!-- tableau id=p036-t316 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,10 +891,8 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t254 pages=37 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -944,10 +902,8 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 | Total |  | 900 000 | 14 100 000 | 15 000 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t437 pages=37 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -962,10 +918,8 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -974,10 +928,8 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 | Total |  | 5 000 000 | 10 000 000 | 15 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t417 pages=38 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -989,10 +941,8 @@ Explication des valeurs cibles : valeur cible en cohérence avec l’objectif de
 <!-- p. 39 -->
 <!-- entete-page: PLF 2013 Incitations financières en direction des entreprises respectant les quotas en alternance PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 789 39 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p039-t237 pages=39 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1009,10 +959,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p040-t221 pages=40 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1027,10 +975,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p041-t196 pages=41 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1089,10 +1035,8 @@ AE nouvelles en 2013
 
 Totaux 15 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p041-t500 pages=41 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,7 +1051,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 ### ACTION n° 01 Aide de l’État aux entreprises ayant un stock d’alternants dépassant le quota de 4 %
 
 <!-- tableau id=p042-t213 pages=42 -->
-66,7 %
+- **Titre** : 66,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1131,10 +1075,8 @@ Cette aide est à mettre en regard du malus, surtaxe qui s’applique lorsque le
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p042-t649 pages=42 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1142,7 +1084,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p042-t718 pages=42 -->
-La dotation prévue s’élève à 10 M€ en AE et en CP. La justification est la suivante :
+- **Titre** : La dotation prévue s’élève à 10 M€ en AE et en CP. La justification est la suivante :
 
 | Coût unitaire de l’aide (1) | Nombre prévisionnel d’ETP éligibles en 2013 (2) | Crédits prévus en PLF 2013 (3) = (1) x (2) |
 | --- | --- | --- |
@@ -1157,7 +1099,7 @@ Cette dépense constitue un transfert aux entreprises.
 ### ACTION n° 02 Actions nationales de communication et de promotion de l’apprentissage
 
 <!-- tableau id=p043-t159 pages=43 -->
-32,7 %
+- **Titre** : 32,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1183,10 +1125,8 @@ Enfin, cette action permet également le financement de manifestations d’enver
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t556 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1195,10 +1135,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits prévus concernent les campagnes de communication qui se feront sous la forme de marchés publics.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t683 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1213,7 +1151,7 @@ Les crédits prévus sont destinés à la couverture financière de la promotion
 ### ACTION n° 03 Reversement de recettes indûment perçues
 
 <!-- tableau id=p044-t159 pages=44 -->
-0,7 %
+- **Titre** : 0,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1223,10 +1161,8 @@ Les crédits prévus sont destinés à la couverture financière de la promotion
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p044-t306 pages=44 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

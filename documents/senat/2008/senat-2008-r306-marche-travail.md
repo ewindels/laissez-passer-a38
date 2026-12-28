@@ -2063,7 +2063,7 @@ __________________
 TABLEAU COMPARATIF
 
 <!-- tableau id=p115-t163 pages=115-116 -->
-___
+- **Titre** : ___
 
 | Textes en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Propositions de la commission |
 | --- | --- | --- | --- |

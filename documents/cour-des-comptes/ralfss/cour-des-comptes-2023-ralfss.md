@@ -32,7 +32,6 @@ errata: []
 ##### Mai 2023
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Sommaire
 
@@ -65,7 +64,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 <!-- sommaire -->
 - Chapitre II Après la crise sanitaire, un Ondam à conforter comme outil de pilotage des dépenses de santé — p. 89
@@ -96,7 +94,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -130,7 +127,6 @@ errata: []
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 <!-- sommaire -->
   - C - Des indus à mieux constater et recouvrer, des sanctions à alourdir pour les auteurs — p. 245
@@ -163,7 +159,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 7
@@ -177,7 +172,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Procédures et méthodes1
 
@@ -195,7 +189,6 @@ La préparation du rapport est assurée, au sein de la Cour, par la chambre char
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité
 
@@ -212,7 +205,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par Mme Hamayon, présidente de chambre, et composée de Mmes Boutereau-Tichet, Carrère-Gée, Mondoloni, MM. Appia, Bizeul, Burckel, de la Guéronnière, Fulachier, Chastenet de Géry, Colcombet, Fourrier, Machard, Moguérou, Rabaté, conseillers maîtres et M. Guégano, conseiller maître en service extraordinaire.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -245,7 +237,6 @@ M. Bertucci, président de la chambre du contentieux, s’est déporté pour l�
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Délibéré
 
@@ -267,7 +258,6 @@ Ont été entendus :
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les membres de la chambre du conseil dont les noms suivent n’ont pas pris part à la délibération : M. Bertucci, président de chambre et M. Sitbon, président de section.
 
@@ -276,7 +266,6 @@ Mme Wirgin, secrétaire générale, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 16 mai 2023
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Récapitulatif des recommandations
 
@@ -294,7 +283,6 @@ Fait à la Cour, le 16 mai 2023
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 \5. Rétablir le seuil d’alerte en cas de risque de dépassement de l’Ondam de 0,5 % sans distinction entre dépenses covid et hors covid (ministère de la santé et de la prévention, ministère des solidarités, de l’autonomie et des personnes handicapées, ministère de l’économie, des finances et de la souveraineté industrielle et numérique, ministère du travail, du plein emploi et de l’insertion) ;
 
@@ -313,7 +301,6 @@ Fait à la Cour, le 16 mai 2023
 \9. Fournir, en vue de la préparation de l’annexe aux PLFSS 2024 et suivants, un niveau d’analyse de la situation financière des établissements de santé privés d’intérêt collectif équivalent à celui relatif aux hôpitaux publics et aux cliniques à but lucratif, et calculer
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -339,7 +326,6 @@ des indicateurs financiers identiques pour les trois catégories d’établissem
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 \18. Moduler davantage les types d’intervention de l’aide médicale urgente en fonction des besoins locaux, afin d’utiliser à bon escient les ressources médicales (Smur, transports infirmiers inter-hospitaliers, équipe paramédicalisée de médecine d’urgence).
 
@@ -362,7 +348,6 @@ des indicateurs financiers identiques pour les trois catégories d’établissem
 \27. Publier les textes réglementaires permettant d’assurer une application rapide et entière des dispositions organiques et législatives parues depuis 2020 qui concourent à lutter plus efficacement contre la fraude sociale (ministère du travail, du plein emploi et de l’insertion, ministère
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -386,7 +371,6 @@ de la santé et de la prévention, ministère des solidarités, de l’autonomie
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 (« hors-AMM ») et encadrer plus précisément cette utilisation (durée, posologie…) (ministère de la santé et de la prévention, Cnam, ANSM, HAS).
 
@@ -405,7 +389,6 @@ de la santé et de la prévention, ministère des solidarités, de l’autonomie
 \41. Accroître la place de la médiation dans la résolution des contestations à l’encontre des décisions des organismes du régime général, en intégrant progressivement à l’ensemble des notifications de décisions
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -416,7 +399,6 @@ défavorables la mention de la possibilité de saisir le médiateur (ministère 
 \42. Accélérer les délais de traitement des recours par les commissions de recours amiable des Urssaf, en supprimant l’intervention préalable des instances départementales d'instruction des recours amiables et des commissions des instances régionales de la protection sociale des travailleurs indépendants (ministère de l'économie, des finances et de la souveraineté industrielle et numérique).
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Introduction générale
 
@@ -436,7 +418,6 @@ Dès à présent, le rapport d’application des lois de financement de la sécu
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Une situation financière de la sécurité sociale à redresser
 
@@ -455,7 +436,6 @@ Les économies attendues des dispositions de la loi portant réforme des retrait
 [^3]: 3 La loi organique n°2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale a créé la loi d’approbation des comptes de la sécurité sociale (LACSS). Le RALFSS fait désormais l’objet d’un dépôt conjoint au projet de loi, avant le 1er juin suivant la clôture de l’exercice. Les délais impartis à la Cour des comptes pour conduire les analyses nécessaires aux avis sur les tableaux d’équilibre de l’exercice, pour tous les régimes obligatoires de base de sécurité sociale et le FSV, et sur le tableau de situation patrimoniale, inclus dans ce rapport, sont extrêmement contraints, au risque de limiter le degré d’assurance de l’opinion émise par ces avis. Un avancement du calendrier d’arrêté des comptes des organismes de sécurité sociale apparaît nécessaire.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -481,7 +461,6 @@ La Cour s’est attachée à apprécier la qualité de l’information sur la si
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Des réformes à poursuivre
 
@@ -508,7 +487,6 @@ En sept ans, de 2014 à 2020, le nombre d’appels reçus par les Samu centre-15
 L’organisation départementale de la régulation médicale mériterait parfois d’être mutualisée sur des zones géographiques plus étendues. Le recours à des auxiliaires médicaux pourrait également être envisagé dans certains cas pour éviter la mobilisation inutile de temps médical. Les
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -530,7 +508,6 @@ Des efforts importants restent indispensables pour mettre en œuvre les mesures 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ##### Des évolutions nécessaires
 
@@ -553,7 +530,6 @@ entre femmes et hommes
 La loi a fixé au système de retraite par répartition des objectifs de solidarité, notamment celui d’assurer l’égalité entre les femmes et les hommes. Elle prévoit aussi que les pensions versées soient en rapport avec les revenus tirés des activités professionnelles. Malgré l’augmentation du taux d’emploi des femmes et la réduction des écarts de salaires avec ceux des hommes, leurs pensions étaient encore inférieures de 28 % en 2020. Les dispositifs, coûteux et en partie inadaptés, d’attribution de droits liés aux enfants, ou de réversion à l’épouse survivante d’une partie de la pension du mari décédé, compensent partiellement ces écarts.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -576,14 +552,12 @@ La loi du 18 novembre 2016 de modernisation de la justice du XXIe siècle a réf
 Des simplifications restent nécessaires pour faciliter l’accès à la justice des assurés sociaux. Les juridictions doivent faire un usage plus efficace des moyens supplémentaires qui leur ont été attribués afin de réduire le délai de traitement des affaires. Les commissions de recours amiable, instances précontentieuses obligatoires des caisses de sécurité sociale, se caractérisent par des délais de traitement largement supérieurs au délai maximum fixé par la loi. Les décisions fondées sur leurs avis sont, en général, moins favorables aux usagers que ne le sont les propositions de résolution des litiges faites par les médiateurs, dont la place mériterait d’être renforcée.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Première partie
 
 ## Une situation financière de la sécurité sociale à redresser
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre I
 
@@ -595,7 +569,6 @@ Des simplifications restent nécessaires pour faciliter l’accès à la justice
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -612,7 +585,6 @@ En 2023, une forte réduction du déficit est attendue. Il atteindrait 8,2 Md€
 Le présent chapitre analyse le redressement limité des finances sociales en 2022 (I) et sa poursuite attendue en 2023 dans un contexte où, malgré la réforme des retraites, les conditions de retour à l’équilibre à moyen terme ne sont pas réunies et où les modalités de financement futures de la dette restent à prévoir (II).
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### I - Malgré le dynamisme des recettes en 2022, une trajectoire de retour à l’équilibre freinée par la hausse des dépenses
 
@@ -630,7 +602,6 @@ Note : La LFSS pour 2022 a été adoptée avec un déficit 2020 s’élevant à 
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Le solde est en amélioration de 1,8 Md€ par rapport à la prévision initiale de la LFSS pour 2022 (- 21,4 Md€), mais en légère détérioration par rapport aux dernières prévisions figurant en loi de financement rectificative pour 2023 (- 18,9 Md€), en raison d’un dernier trimestre 2022 moins favorable qu’anticipé.
 
@@ -649,16 +620,13 @@ S’appuyant sur l’opinion de la Cour, le Parlement a adopté un amendement re
 [^8]: 8 Afin d’alléger la trésorerie des travailleurs indépendants lors de la crise sanitaire, les prélèvements sociaux dont ils étaient redevables ont été appelés en 2020 sur la base de 50% de leurs revenus professionnels connus. La régularisation de ces prélèvements a été effectuée en 2021 sur la base des revenus de 2020 effectivement déclarés. Les prélèvements reportés ont improprement été comptabilisés parmi les produits de l’exercice 2021 alors qu’ils étaient rattachables à l’exercice 2020. Voir Cour des comptes, Certification des comptes du régime général de sécurité sociale – exercice 2021, mai 2022. 9 À l’exception de l’analyse des recettes par nature, du fait de l’absence de données comptables rectifiées adéquatement.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
 37
 
-###### Tableau n° 1 : soldes 2022 des Robss et du FSV comparés à la prévision initiale de 2022 et aux soldes de 2021 (en Md€)
-
 <!-- tableau id=p037-t209 pages=37 -->
-Tableau n° 1 : soldes 2022 des Robss et du FSV comparés à la prévision initiale de 2022 et aux soldes de 2021 (en Md€)
+- **Titre** : Tableau n° 1 : soldes 2022 des Robss et du FSV comparés à la prévision initiale de 2022 et aux soldes de 2021 (en Md€)
 
 |  | Réalisé 2022 | LFSS 2022 | Écart à la prévision | Réalisé 2021 | Écart 2022 - 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -671,9 +639,9 @@ Tableau n° 1 : soldes 2022 des Robss et du FSV comparés à la prévision initi
 | FSV | 1,3 | -1,7 | 3,0 | -1,5 | 2,8 |
 | Vieillesse + FSV | -2,5 | -3,6 | 1,1 | -4,2 | 1,7 |
 | Total Robss + FSV | -19,6 | -21,4 | 1,8 | -29,3 | 9,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFSS 2022, la LFSS 2023 (article 1 rectifiant les tableaux d’équilibre pour 2021) et les comptes définitifs 2022
+- **Source** : Cour des comptes d’après la LFSS 2022, la LFSS 2023 (article 1 rectifiant les tableaux d’équilibre pour 2021) et les comptes définitifs 2022
+<!-- /tableau -->
 
 Le déficit de la branche vieillesse s’accroît, passant de 2,7 Md€ en 2021 à 3,8 Md€ en 2022. Il est toutefois réduit d’un tiers par le FSV. Il s’explique par les déficits du régime général pour 2,9 Md€ (contre 1,1 Md€ en 2021) et de la caisse nationale de retraites des agents des collectivités locales (CNRACL) pour 1,8 Md€ (contre 1,2 Md€ en 2021). Les autres régimes sont, en règle générale, en excédent ou à l’équilibre. Cet équilibre est toutefois obtenu, pour le régime de la fonction publique d’État et pour un certain nombre de régimes spéciaux, par le versement de contributions de l’employeur ou de subventions de l’État d’un montant total de 51,3 Md€ en 202210, qui ont tendance à augmenter (+ 1,7 Md€ par rapport à 2021).
 
@@ -683,7 +651,6 @@ L’excédent (1,7 Md€) de la branche accidents du travail et maladies profess
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### B - Un rebond marqué de recettes poursuivi en 2022
 
@@ -691,10 +658,8 @@ Les produits des régimes obligatoires de base et du FSV, nets de charges pour n
 
 Comme en 2021, cette croissance a reposé sur une évolution très favorable de la masse salariale des entreprises du secteur privé déclarée aux Urssaf (+ 8,7 % en moyenne annuelle en 2022 après + 8,9 % en 2021). Elle a été portée par la bonne tenue de l’emploi dans le secteur privé (+ 2,7 %) et par l’augmentation du salaire moyen par tête (+ 5,8 %), soutenue par les revalorisations décidées dans le contexte d’une inflation durablement installée (hausse constatée de 5,3 % de l’indice des prix hors tabac en 2022).
 
-###### Tableau n° 2 : produits nets des régimes obligatoires de base et du FSV par nature de recettes en 2022 (en Md€)
-
 <!-- tableau id=p038-t406 pages=38 -->
-Tableau n° 2 :  produits nets des régimes obligatoires de base et du FSV par nature de recettes en 2022 (en Md€)
+- **Titre** : Tableau n° 2 :  produits nets des régimes obligatoires de base et du FSV par nature de recettes en 2022 (en Md€)
 
 |  | Réalisé 2022 | LFSS 2022 | Écart | Écart | Réalisé 2021 | Écart | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -708,14 +673,13 @@ Tableau n° 2 :  produits nets des régimes obligatoires de base et du FSV par n
 | Autres produits nets | 12,7 | 9,5 | 3,2 | 33,7 % | 10,6 | 2,1 | 19,8 % |
 | Rectification prélèvements TI | - | - | - | - | - 5,0 | 5,0 | 1,3 % |
 | Total Robss + FSV | 572,0 | 549,2 | 22,8 | 4,2 % | 538,0 | 34,0 | 6,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFSS 2022 et les comptes définitifs 2021 et 2022
+- **Source** : Cour des comptes d’après la LFSS 2022 et les comptes définitifs 2021 et 2022
+<!-- /tableau -->
 
 [^11]: 11 En 2021, le périmètre de la sécurité sociale s’est élargi à une cinquième branche, autonomie. Le Ralfss d’octobre 2022 avait comparé les comptes de 2021 à un réalisé de 2020 pro forma intégrant la totalité des recettes et des dépenses de la CNSA.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -739,16 +703,13 @@ Les transferts nets reçus ont connu de faibles évolutions. Outre le transfert 
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les autres produits nets ont crû (de 13,0 Md€ contre 10,6 Md€ en 2021), en raison, notamment, de la progression du produit des remises conventionnelles des entreprises pharmaceutiques, très marquée dans le secteur hospitalier (+ 0,8 Md€ pour atteindre 1,4 Md€) et significative en ville (+ 0,6 Md€ pour atteindre 5,8 Md€).
 
 Les recettes de la branche maladie ont connu, comme en 2021, la croissance en valeur la plus importante, (+ 11,7 Md€ par rapport à 2021, soit + 5,6 %). Cette évolution comprend l’effet de la réaffectation ponctuelle en 2022 de 1,2 Md€ de taxe sur les salaires de la branche famille à la branche maladie pour compenser le coût des indemnités journalières dérogatoires de garde d’enfant pendant la crise sanitaire.
 
-###### Tableau n° 3 : produits nets des régimes obligatoires de base et du FSV par branches en 2022 (en Md€)
-
 <!-- tableau id=p040-t354 pages=40 -->
-Tableau n° 3 : produits nets des régimes obligatoires de base et du FSV par branches en 2022 (en Md€)
+- **Titre** : Tableau n° 3 : produits nets des régimes obligatoires de base et du FSV par branches en 2022 (en Md€)
 
 |  | Réalisé 2022 | LFSS 2022 | Écart | Écart | Réalisé 2021 | Écart | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,9 +721,9 @@ Tableau n° 3 : produits nets des régimes obligatoires de base et du FSV par br
 | Total Robss | 570,3 | 550,5 | 19,8 | 3,6% | 539,2 | 31,1 | 5,8% |
 | FSV | 19,4 | 17,9 | 1,5 | 8,4% | 17,7 | 1,7 | 9,5% |
 | Robss + FSV | 572,0 | 549,2 | 22,8 | 4,2% | 538,0 | 34,0 | 6,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFSS 2022, la LFSS 2023 et les comptes définitifs 2022
+- **Source** : Cour des comptes d’après la LFSS 2022, la LFSS 2023 et les comptes définitifs 2022
+<!-- /tableau -->
 
 #### C - Une hausse rapide des dépenses, supérieure aux prévisions de la loi de financement initiale
 
@@ -771,7 +732,6 @@ Les charges nettes des régimes obligatoires de base et du FSV se sont élevées
 Comme en 2020 et en 2021, malgré le bouleversement des prévisions de la LFSS intervenu en cours d’année, le Gouvernement n’a pas déposé de projet de loi de financement rectificative. Ce n’est qu’au stade du dépôt du PLFSS 2023 que les prévisions de recettes et les objectifs de dépenses ont été révisés.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -782,7 +742,7 @@ Cette forte augmentation a deux causes principales. Comme en 2021, les effets de
 Tableau n° 4 : charges nettes des régimes obligatoires de base et du FSV
 
 <!-- tableau id=p041-t295 pages=41 -->
-par branches (en Md€)
+- **Titre** : par branches (en Md€)
 
 |  | Réalisé 2022 | LFSS 2022 | Écart réalisé-prévision | Écart réalisé-prévision | Réalisé 2021 | Écart 2022-2021 | Écart 2022-2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,9 +754,9 @@ par branches (en Md€)
 | Total Robss | 591,3 | 570,2 | 21,1 | 3,7 % | 567,0 | 24,3 | 4,3 % |
 | FSV | 18,0 | 19,6 | -1,6 | -8,2 % | 19,3 | -1,3 | -6,5 % |
 | Robss + FSV | 591,6 | 570,6 | 21,0 | 3,7 % | 567,3 | 24,3 | 4,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFSS 2022 et les comptes définitifs 2021 et 2022
+- **Source** : Cour des comptes d’après la LFSS 2022 et les comptes définitifs 2021 et 2022
+<!-- /tableau -->
 
 ###### 1 - Un Ondam en dépassement du fait des suites de la crise sanitaire, de la compensation aux établissements de charges nouvelles, mais aussi de la dérive de certaines dépenses
 
@@ -808,7 +768,6 @@ La LFSS 2022 avait fixé l’Ondam à 236,8 Md€ pour 2022, en diminution de 3 
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Le chapitre II du présent rapport analyse en détail les composantes de ce dépassement et, en conséquence, la capacité des pouvoirs publics à piloter cette dépense.
 
@@ -827,7 +786,6 @@ Les dépenses de la branche vieillesse se sont élevées à 262,8 Md€ pour tou
 [^15]: 15 Pour la hausse du point d’indice de la fonction publique et de son équivalent pour les établissements privés, la hausse de charges de fonctionnement (énergie…) et la revalorisation de la rémunération des gardes de nuit et du week-end dans les établissements de santé.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -841,10 +799,8 @@ L’augmentation du nombre des départs à la retraite en 2022 s’explique par 
 
 Le nombre de bénéficiaires de pensions de réversion est resté stable en 2022, comme au cours des dernières années.
 
-###### Tableau n° 5 : prestations légales de la branche vieillesse du régime général (en Md€)
-
 <!-- tableau id=p043-t437 pages=43 -->
-Tableau n° 5 : prestations légales de la branche vieillesse du régime général (en Md€)
+- **Titre** : Tableau n° 5 : prestations légales de la branche vieillesse du régime général (en Md€)
 
 |  | 2022 › Droits propres | 2022 › Droits dérivés Droits | 2022 › Total | 2021 › Droits propres propres | 2021 › Droits dérivés | 2021 › Total | Écart | Écart (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -852,9 +808,9 @@ Tableau n° 5 : prestations légales de la branche vieillesse du régime génér
 | Minimum vieillesse | 3,2 | 0,2 | 3,4 | 3,0 | 0,2 | 3,2 | 0,2 | 6,3 % |
 | Majorations | 4,4 | 0,7 | 5,1 | 4,2 | 0,7 | 4,9 | 0,2 | 3,7 % |
 | Total | 129,5 | 12,7 | 142,3 | 123,1 | 12,3 | 135,4 | 6,8 | 5,1 % |
-<!-- /tableau -->
 
-Source : comptes de la branche vieillesse du régime général
+- **Source** : comptes de la branche vieillesse du régime général
+<!-- /tableau -->
 
 Les charges de prestations légales pour vieillesse et invalidité de la CNRACL, régime également déficitaire, se sont élevées à 24,4 Md€ en 2022, en progression de 6,8 %. Cette hausse particulièrement importante s’explique, comme pour les autres régimes, par l’effet des revalorisations des pensions et aussi, par la progression du nombre de nouveaux pensionnés (+ 3,2 %), plus élevée pour ce régime dont la pyramide des âges a été longtemps favorable, mais dont le nombre de cotisants est désormais stable16.
 
@@ -862,7 +818,6 @@ Les charges de prestations légales pour vieillesse et invalidité de la CNRACL,
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 4 - Une branche famille dont les dépenses augmentent malgré la réduction du nombre de bénéficiaires des prestations
 
@@ -874,10 +829,8 @@ La hausse des autres prestations légales s’explique par la revalorisation, au
 
 Dans l’autre sens, pour les prestations sous conditions de ressources, le retour du pré-remplissage des heures supplémentaires dans les déclarations fiscales de revenus 2020 (supprimé en 2019) a permis en 2022 une meilleure prise en compte des conditions de ressources des familles, pour un gain de 170 M€.
 
-###### Tableau n° 6 : prestations versées par la branche famille (en Md€)
-
 <!-- tableau id=p044-t426 pages=44 -->
-Tableau n° 6 : prestations versées par la branche famille (en Md€)
+- **Titre** : Tableau n° 6 : prestations versées par la branche famille (en Md€)
 
 |  | 2022 | 2021 | Écart | Écart |
 | --- | --- | --- | --- | --- |
@@ -887,9 +840,9 @@ Tableau n° 6 : prestations versées par la branche famille (en Md€)
 | Prestations légales | 30,6 | 29,6 | 1,0 | 3,3 % |
 | Prestations extra-légales | 6,2 | 5,6 | 0,6 | 9,8 % |
 | Prestations branche famille | 36,8 | 35,2 | 1,5 | 4,4 % |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 Par ailleurs, le nombre de bénéficiaires a continué de décroître avec la réduction tendancielle de la natalité depuis 201017 et la baisse du recours à la prestation partagée d’éducation de l’enfant (PreParE), destinée aux parents d’enfants de moins de trois ans qui cessent de travailler ou réduisent leur temps de travail18.
 
@@ -898,7 +851,6 @@ Les prestations extra-légales d’action sanitaire et sociale ont augmenté en 
 [^17]: 17 En 2022, il y a eu 723 000 naissances selon l’Insee (833 000 en 2010). 18 Cf. Ralfss 2022 chapitre VIII, « La prestation d’accueil du jeune enfant : des objectifs inégalement atteints, une cohérence à restaurer ».
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -920,7 +872,6 @@ Les soldes des régimes de base de la sécurité sociale devraient poursuivre le
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### A - Une amélioration attendue en 2023 grâce à la dynamique des recettes et au reflux de la crise sanitaire
 
@@ -941,16 +892,13 @@ Le déficit de 2023 des régimes obligatoires de base serait de 7,1 Md€ selon 
 [^20]: 20 Avis n° 1 du 18 janvier 2023.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
 47
 
-###### Tableau n° 7 : prévisions de produits nets, charges nettes et soldes 2023 des Robss et du FSV (en Md€)
-
 <!-- tableau id=p047-t209 pages=47 -->
-Tableau n° 7 : prévisions de produits nets, charges nettes et soldes 2023 des Robss et du FSV (en Md€)
+- **Titre** : Tableau n° 7 : prévisions de produits nets, charges nettes et soldes 2023 des Robss et du FSV (en Md€)
 
 |  | LFSS 2023 | Réalisé › 2022 | Écart | Écart | LFSSR › 2023 | Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -967,9 +915,9 @@ Tableau n° 7 : prévisions de produits nets, charges nettes et soldes 2023 des 
 | FSV | 1,3 | 1,3 | 0,0 |  | 1,3 | 0,0 |
 | Vieillesse + FSV | -2,3 | -2,5 | 0,2 |  | -2,5 | -0,2 |
 | Total soldes Robss + FSV | -7,1 | -19,6 | 12,5 |  | -8,2 | -1,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFSSR 2023, la LFSS 2023 et la DSS pour les résultats 2022
+- **Source** : Cour des comptes d’après la LFSSR 2023, la LFSS 2023 et la DSS pour les résultats 2022
+<!-- /tableau -->
 
 Ces perspectives favorables sont fondées sur des facteurs conjoncturels. Après les revalorisations par anticipation des retraites et autres prestations sociales de 4 % en juillet 2022, leur augmentation serait en 2023 plus faible : 0,8 % le 1er janvier pour les pensions de retraite ; 1,6 % le 1er avril pour les prestations familiales et 1,54 % pour les pensions d’invalidité et rentes AT-MP. En conséquence, la progression moyenne des pensions de retraite devrait atteindre 2,8 % en 2023 et celle des prestations familiales, pensions d’invalidité et rentes AT-MP 3,6 %.  La progression attendue des recettes de cotisations, contributions et taxes affectées (+ 4,1 %) serait supérieure, tirée par l’inflation et par la meilleure situation de l’emploi.
 
@@ -979,7 +927,6 @@ Par ailleurs, le déficit de la branche maladie serait ramené de 21 Md€ en 20
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Le comité d’alerte sur l’évolution des dépenses d’assurance maladie a appelé à la vigilance dans son avis du 15 avril 2023, en constatant le maintien d’une dynamique de dépense soutenue pour les produits de santé, les indemnités journalières, les transports sanitaires et les médicaments. En revanche, il considère que le niveau de dépenses à la fin du premier trimestre reste en ligne avec le montant de la provision pour charges de crise sanitaire, tout en relevant le contexte de forte incertitude sur la situation épidémiologique.
 
@@ -994,7 +941,6 @@ L’amélioration de la situation financière attendue en 2023 ne devrait être 
 [^22]: 22 Cf. infra, chapitre II.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -1014,7 +960,6 @@ Le déficit, après un minimum atteint en 2023 à 8,2 Md€, devrait se dégrade
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Effet d’une variation de l’inflation sur les soldes de la sécurité sociale
 
@@ -1026,10 +971,8 @@ Un deuxième facteur de dégradation est lié à l’évolution du déficit de l
 
 Cette trajectoire peut en outre être considérée comme optimiste en raison des hypothèses sur lesquelles elle est bâtie.
 
-###### Tableau n° 8 : principales hypothèses de l’annexe du PLFRSS 2023
-
 <!-- tableau id=p050-t447 pages=50 -->
-Tableau n° 8 : principales hypothèses de l’annexe du PLFRSS 2023
+- **Titre** : Tableau n° 8 : principales hypothèses de l’annexe du PLFRSS 2023
 
 |  | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
@@ -1038,9 +981,9 @@ Tableau n° 8 : principales hypothèses de l’annexe du PLFRSS 2023
 | › Masse salariale privée | 5,0 % | 3,9 % | 3,6 % | 3,4 % |
 | › Ondam | -0,9 % | 2,4 % | 2,7 % | 2,6 % |
 | › Ondam hors crise sanitaire | 3,8 % | 2,8 % | 2,7 % | 2,6 % |
-<!-- /tableau -->
 
-Source : annexe du PLFRSS 2023
+- **Source** : annexe du PLFRSS 2023
+<!-- /tableau -->
 
 L’hypothèse de croissance est de 1,6 % à 1,7 % de 2024 à 2026, au-delà du taux de croissance potentiel, estimé à 1,35 % par le Gouvernement24 et à 1,1 % par l’OCDE25. Dans le même sens, l’évolution de la masse salariale privée repose sur l’hypothèse d’un taux de chômage qui poursuivrait sa décrue pour se stabiliser en-dessous de 5 %.
 
@@ -1049,7 +992,6 @@ L’hypothèse concernant l’évolution de l’Ondam, hors crise sanitaire, app
 [^24]: 24 Programme de stabilité, avril 2023. 25 OCDE, Perspectives économiques, juin 2022.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -1067,7 +1009,6 @@ La réforme des retraites adoptée le 14 avril 2023 a des finalités économique
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Dans le champ ainsi défini, la réforme n’aura d’effets financiers favorables que progressivement, la montée en charge des mesures d’accompagnement étant plus rapide que celle des mesures d’âge. Elle se traduirait ainsi par un surcoût jusqu’à la fin de 2024. Le gain net resterait limité à 1 Md€ en 2025 et à 2 Md€ en 2026.
 
@@ -1082,7 +1023,6 @@ Par ailleurs, le Gouvernement a annoncé, lors du dépôt du projet de loi, des 
 [^31]: 31 Départs anticipés pour les invalides, carrières longues, prévention de l’usure professionnelle, revalorisation des minima de pensions, mesures de transition retraites, revalorisation du seuil de récupération sur succession de l’Aspa, création d’une assurance vieillesse pour les aidants (mesure compensée par la branche autonomie).
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -1104,7 +1044,6 @@ L’étude d’impact, avec les précautions ci-dessus mentionnées, permet éga
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Graphique n° 4 : évolution prévisionnelle des soldes des régimes de base de la branche vieillesse et du FSV (en Md€)
 
@@ -1119,7 +1058,6 @@ La CNRACL gère un régime spécial qui couvre les risques retraite et invalidit
 La tendance déficitaire étant appelée à se poursuivre et à s’aggraver, la LFSS 2023 a autorisé la CNRACL à recourir à des ressources non-permanentes dans la limite de 7,5 Md€ pour assurer la pérennité des paiements des prestations sur l’ensemble de l’année 2023. Les besoins de financement sont provisoirement couverts par des emprunts à court-terme souscrits par l’Agence centrale des organismes de sécurité sociale (Acoss), solution de plus en plus coûteuse avec la remontée rapide des taux d’intérêt.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -1141,7 +1079,6 @@ Fin 2022, l’endettement financier net de l’Acoss atteignait 12,5 Md€, en r
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Une avance de trésorerie au titre du désendettement et de l’investissement hospitaliers
 
@@ -1164,25 +1101,22 @@ Au regard des prévisions de la LFSS pour 2023, corrigée à la marge par la LFS
 [^34]: 34 5 Md€ en 2021 par le décret n° 2021-40 du 19 janvier 2021, 5 Md€ en 2022 par le décret n° 2022-19 du 10 janvier 2022 et 3 Md€ en 2023 par le décret n° 2023-12 du 11 janvier 2023.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
 57
 
-###### Tableau n° 9 : évolution de la dette sociale portée par la Cades et par l’Acoss (2019-2023, en Md€)
-
 <!-- tableau id=p057-t208 pages=57 -->
-Tableau n° 9 : évolution de la dette sociale portée par la Cades et par l’Acoss (2019-2023, en Md€)
+- **Titre** : Tableau n° 9 : évolution de la dette sociale portée par la Cades et par l’Acoss (2019-2023, en Md€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 (p) |
 | --- | --- | --- | --- | --- | --- |
 | Situation nette négative Cades | 89,1 | 93,0 | 114,5 | 136,2 | 142,7 |
 | Cumul déficits non repris par la Cades et maintenus à l’Acoss (hors AT-MP) | 25,6 | 47,6 | 39,5 | 24,9 | 8,9 |
 | Dette sociale (déficits non amortis) | 114,7 | 140,6 | 154,0 | 161,1 | 151,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes 2019 à 2022, les décrets n° 020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-19 du 10 janvier 2022, n° 2023-12 du 11 janvier 2023 et les prévisions de la LFSSR 2023 et de la Cades sur son résultat 2023
+- **Source** : Cour des comptes d’après les comptes 2019 à 2022, les décrets n° 020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-19 du 10 janvier 2022, n° 2023-12 du 11 janvier 2023 et les prévisions de la LFSSR 2023 et de la Cades sur son résultat 2023
+<!-- /tableau -->
 
 ###### 3 - Un financement des déficits à définir pour les exercices 2024 et suivants
 
@@ -1190,10 +1124,8 @@ Grâce aux ressources qui lui sont affectées (la contribution à la réduction 
 
 Des décrets ont fixé les modalités du versement de la Cades à l’Acoss des 136 Md€ alloué par la loi du 7 août 2020. Le tableau ci-après donne la répartition de ces versements par exercice et par nature d’opérations.
 
-###### Tableau n° 10 : montants pris en charge par la Cades par exercices et par catégories d’opérations (en Md€)
-
 <!-- tableau id=p057-t544 pages=57 -->
-Tableau n° 10 : montants pris en charge par la Cades par exercices et par catégories d’opérations (en Md€)
+- **Titre** : Tableau n° 10 : montants pris en charge par la Cades par exercices et par catégories d’opérations (en Md€)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 (p) | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1204,13 +1136,12 @@ Tableau n° 10 : montants pris en charge par la Cades par exercices et par caté
 | Dette établissements de santé |  | 5,0 | 5,0 | 3,0 |  | 13,0 |
 | Reste pour reprise déficits 2023 |  |  |  |  | 8,8 | 8,8 |
 | Total | 20,0 | 40,0 | 40,0 | 27,2 | 8,8 | 136,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes des exercices 2020 et 2021, les décrets n° 020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-19 du 10 janvier 2022 et n° 2023-12 du 11 janvier 2023
+- **Source** : Cour des comptes d’après les comptes des exercices 2020 et 2021, les décrets n° 020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-19 du 10 janvier 2022 et n° 2023-12 du 11 janvier 2023
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 La Cades a repris les déficits 2020 de la branche maladie du régime général et du FSV et 2021 de la branche maladie du régime général, les situations nettes des autres branches du régime général étant alors excédentaires. En 202335, elle reprendra 24 Md€ au profit de la branche maladie pour couvrir le déficit de 2022 (21 Md€) et les reliquats de 2021 (0,2 Md€), 3 Md€ au profit de la branche vieillesse et 3 Md€ pour la dernière tranche du dispositif à destination des établissements de santé participant au service public.
 
@@ -1219,7 +1150,6 @@ Il ne restera donc plus que 8,8 Md€ disponibles à la Cades en application de 
 [^35]: 35 Décret n° 2023-12 du 11 janvier 2023. 36 Les textes actuels n’autorisent pas une reprise de la dette de la CNRACL cumulée après le déficit 2019.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UNE AMÉLIORATION TEMPORAIRE, UNE DÉGRADATION PRÉVISIBLE
 
@@ -1242,13 +1172,11 @@ Pour cela, un programme pluriannuel de réformes doit être établi, accompagné
 [^37]: 37 Cour des comptes, Ralfss 2022 chapitre I, « La situation financière de la sécurité sociale : un redressement sous contraintes mais nécessaire ».
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Avis de la Cour sur la cohérence des tableaux d’équilibre et du tableau patrimonial de la sécurité sociale pour l’exercice 2022
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -1267,7 +1195,6 @@ Au regard de leurs conditions de réalisation et d’audit et sous certaines obs
 [^38]: 38 La combinaison désigne la consolidation des comptes d’entités sans lien en capital entre elles, mais entretenant des relations suffisamment étroites pour justifier que soient établis des comptes communs dans lesquels sont éliminées leurs opérations réciproques. 39 Tableaux confirmés par la décision n° 2022-845 DC du 20 décembre 2022 du Conseil Constitutionnel.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
@@ -1287,7 +1214,6 @@ Le tableau d’équilibre de l’ensemble des régimes obligatoires de base regr
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les « recettes » et les « dépenses » ne correspondent pas à des recettes encaissées et à des dépenses décaissées42, mais à des produits et à des charges d’une comptabilité générale établie en droits constatés43, auxquels certains retraitements sont apportés. De même, le « solde » correspond à un résultat de comptabilité générale, et non à un solde de trésorerie.
 
@@ -1304,16 +1230,13 @@ En 2022, selon les tableaux d’équilibre établis par la DSS au 4 mai 2023, le
 [^42]: 42 Comme c’est le cas, par exemple, dans la comptabilité budgétaire de l’État. 43 Depuis 1996, les organismes de sécurité sociale doivent tenir leur comptabilité en droits constatés.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
 65
 
-###### Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale et du FSV au titre de 2022 (En Md€)
-
 <!-- tableau id=p065-t225 pages=65 -->
-Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale et du FSV au titre de 2022 (En Md€)
+- **Titre** : Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale et du FSV au titre de 2022 (En Md€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1329,10 +1252,8 @@ Tableau n° 11 : tableau d’équilibre de l’ensemble des régimes obligatoire
 
 (*) Le total « toutes branches » est retraité par la neutralisation des transferts entre branches Source DSS Version du 2 mai 2023 hors Assemblée nationale et Sénat45
 
-###### Tableau n° 12 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (En Md€)
-
 <!-- tableau id=p065-t464 pages=65 -->
-Tableau n° 12 :  tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (En Md€)
+- **Titre** : Tableau n° 12 :  tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (En Md€)
 
 |  | Produits | Charges | Solde |
 | --- | --- | --- | --- |
@@ -1345,7 +1266,6 @@ Source DSS
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### B - Avis de la Cour
 
@@ -1364,7 +1284,6 @@ En application de l’article LO. 111-4-6 du code de la sécurité sociale, auqu
 [^46]: 46 Sur cette question, voir C- 2 infra.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
@@ -1388,7 +1307,6 @@ La Cour salue le travail important réalisé par la DSS sociale en 2023 pour s�
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Graphique n° 5 : comparaison des calendriers 2022 et 2023
 
@@ -1399,7 +1317,6 @@ Le délai de préparation par la Cour des avis qu’elle doit rendre sur les tab
 [^47]: 47 Arrêté du 24 décembre 2014 fixant le calendrier d’établissement des comptes annuels et les modalités d’élaboration des balances mensuelles des organismes de sécurité sociale.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
@@ -1423,7 +1340,6 @@ Après avoir pris en compte les difficultés rencontrées pour mettre en œuvre 
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Cette opinion défavorable affecte l’appréciation qui peut être portée sur la ligne « famille » du tableau d’équilibre des régimes obligatoires de base, celle-ci reprenant de manière agrégée, après retraitement, les produits et les charges des comptes de la branche famille du régime général et à l’identique son résultat.
 
@@ -1440,16 +1356,13 @@ La Cour relève que, pour l’exercice 2022, un rapport ne lui avait pas été t
 [^50]: 50 Mentionnés dans la liste figurant en annexe 1 au PLFSS pour 2023. 51 Régimes gérés par la Caisse des dépôts et consignations, à l’exception de la CNRACL, ainsi que le régime de retraite de la Banque de France.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
 71
 
-###### Tableau n° 13 : synthèse des opinions exprimés par les auditeurs externes sur les états financiers de l’exercice 2022 des régimes obligatoires de base et du FSV
-
 <!-- tableau id=p071-t225 pages=71 -->
-Tableau n° 13 : synthèse des opinions exprimés par les auditeurs externes sur les états financiers de l’exercice 2022 des régimes obligatoires de base et du FSV
+- **Titre** : Tableau n° 13 : synthèse des opinions exprimés par les auditeurs externes sur les états financiers de l’exercice 2022 des régimes obligatoires de base et du FSV
 
 |  | Branches du régime général | Autres régimes | En % des charges brutes 2022 |
 | --- | --- | --- | --- |
@@ -1468,7 +1381,6 @@ Dans ses opinions sur les comptes des autres branches du régime général de s�
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 S’agissant des autres régimes, la Cour constate que leurs comptes ont été certifiés sans réserve par les commissaires aux comptes, sous trois exceptions.
 
@@ -1497,7 +1409,6 @@ De ce fait, elles minorent les montants des produits et des charges par rapport 
 [^15]: 15 Voir Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2022, mai 2023.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
@@ -1515,7 +1426,6 @@ Le périmètre du tableau de situation patrimoniale est moins étendu que celui 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### A - Le tableau de situation patrimoniale au 31 décembre 2022
 
@@ -1528,16 +1438,13 @@ Dans le tableau de situation patrimoniale, les montants du report à nouveau et 
 [^55]: 55 Annexe prévue au 2°) de l’article LO. 111-4-4.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
 75
 
-###### Tableau n° 14 : tableau de situation patrimoniale au 31 décembre 2022 (en Md€)
-
 <!-- tableau id=p075-t213 pages=75-76 -->
-Tableau n° 14 : tableau de situation patrimoniale au 31 décembre 2022 (en Md€)
+- **Titre** : Tableau n° 14 : tableau de situation patrimoniale au 31 décembre 2022 (en Md€)
 
 | Actif (en md€) | 2022 | 2021 | Var. | Passif (en md€) | 2022 | 2021 | Var. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1601,15 +1508,13 @@ Tableau n° 14 : tableau de situation patrimoniale au 31 décembre 2022 (en Md�
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
 <!-- tableau id=p077-t179 pages=77 -->
-77
+- **Titre** : 77
 
 | Actif (en md€) | 2022 | 2021 | Var. | Passif (en md€) | 2022 | 2021 | Var. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1634,7 +1539,6 @@ En 2022, les capitaux propres ont diminué de 5,7 Md€ (6,8 Md€ en 2021 et 25
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 En premier lieu, le résultat net d’ensemble reste déficitaire, quoique dans une proportion moindre qu’en 2021 (- 1,3 Md€, soit une amélioration de 3,6 Md€ par rapport à 2021).
 
@@ -1653,7 +1557,6 @@ Cette hausse recouvre notamment :
 [^56]: 56 Pour l’essentiel, l’endettement social est porté par la Cades et par l’Acoss. 57 Les actifs financiers sont principalement détenus par le FRR (21,4 Md€), la Cades (5,2 Md€), le régime de retraites de la Banque de France (12,3 Md€), non doté de la personnalité morale, l’Acoss (10,3 Md€) et la MSA (2,6 Md€). 58 Les titres de créances négociables ont diminué (1,9 Md€ contre 9,3 Md€ en 2021), tandis que les emprunts obligataires ont fortement progressé (141,7 Md€ contre 114 Md€). 59 Sous l’effet principalement de la diminution des opérations de trésorerie et interbancaires (-3,1 Md€) et de la hausse de dépôts de garantie (1,0 Md€).
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
@@ -1677,7 +1580,6 @@ En application du 2° de l'article LO. 111-4-6 du code de la sécurité sociale,
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 À l’issue de ses vérifications, la Cour estime que, du fait de ses
 
@@ -1692,7 +1594,6 @@ conditions de réalisation et d’audit, le tableau de situation patrimoniale pr
 Par ailleurs, la Cour appelle l’attention sur les cinq éléments suivants, nécessaires à la compréhension des informations procurées par le tableau de situation patrimoniale au regard de celles portées dans les états financiers de plusieurs entités majeures de son périmètre :
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
@@ -1714,7 +1615,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE S
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 accordée par la Banque (pour 0,7 Md€). La contrepartie de la réduction de l’avance consentie par la Banque de France est comptabilisée dans les produits de gestion technique de la caisse de réserve ;
 
@@ -1727,7 +1627,6 @@ accordée par la Banque (pour 0,7 Md€). La contrepartie de la réduction de l�
 [^69]: 69 Conformément au décret n° 2022-23 du 11 janvier 2022.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
@@ -1755,7 +1654,6 @@ S’agissant des entités comprises dans le champ du tableau de situation patrim
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1772,7 +1670,6 @@ La Cour salue le travail important mené par la DSS pour anticiper la mise à di
 Ces difficultés de mise en œuvre pour le premier exercice d’application de la réforme de la procédure d’approbation définitive des comptes de la sécurité sociale doivent conduire la DSS à mieux organiser les travaux de production des tableaux afin de permettre à la Cour de disposer d’un temps suffisant pour rendre ses avis d’audit.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2022
 
@@ -1797,14 +1694,11 @@ La Cour formule ainsi les recommandations suivantes aux ministères chargés de 
 [^71]: 71 Ces dates sont fixées au 15 mars pour les comptes de résultat et bilans définitifs et au 15 avril pour les états financiers complets comprenant l’annexe aux comptes.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### Annexe
 
-###### Tableau n° 15 : liste des régimes intégrés au tableau d’équilibre
-
 <!-- tableau id=p087-t227 pages=87-88 -->
-Tableau n° 15 :  liste des régimes intégrés au tableau d’équilibre
+- **Titre** : Tableau n° 15 :  liste des régimes intégrés au tableau d’équilibre
 
 |  | Risque Maladie-Invalidité | Risque AT-MP | Risque Vieillesse |
 | --- | --- | --- | --- |
@@ -1841,12 +1735,10 @@ Tableau n° 15 :  liste des régimes intégrés au tableau d’équilibre
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Note : Les tableaux reposent sur la notion de branche et non de risque. Par conséquent les prestations effectivement prises en charge peuvent varier entre les régimes identifiés comme disposant d’une même branche. Il en résulte que le risque invalidité est conventionnellement inclus dans la branche maladie pour les personnes n’ayant pas atteint l’âge légal de départ à la retraite et dans la branche vieillesse à partir de cet âge. Certains régimes d’assurance vieillesse servent des pensions d’invalidité ou de rentes. Lorsque ce sont les seules prestations incluses dans les comptes de la branche, il est indiqué *. Source : Tableau 1 - liste des régimes, annexée 1 au PLFSS 2023
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre II
 
@@ -1858,7 +1750,6 @@ Note : Les tableaux reposent sur la notion de branche et non de risque. Par cons
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -1873,7 +1764,6 @@ Ce chapitre analyse les dépassements de l’Ondam 2022 et l’absence de mesure
 [^72]: 72 Cour des comptes, Les dépenses d’assurance maladie entre 2010 et 2019 : des progrès dans la maîtrise globale des dépenses, des réformes à intensifier, Ralfss 2020, chapitre II. 73 Selon le premier constat provisoire de la direction de la sécurité sociale (DSS), début avril 2023.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -1893,7 +1783,6 @@ Six sous-objectifs le structurent : soins de ville, établissements de santé, �
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les chiffres-clés de l’Ondam74
 
@@ -1916,7 +1805,6 @@ En 2020 :
 [^74]: 74 Ondam et dépenses de santé, PLFSS 2023 (annexe 5).
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -1942,7 +1830,6 @@ Le Gouvernement a aussi décidé des mesures d’urgence pour faire face à la c
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Enfin, la dynamique d’activité a conduit à des dépenses non prévues de 1,5 Md€, notamment de produits de santé et d’indemnités journalières.
 
@@ -1957,7 +1844,6 @@ Source : Cour des comptes d’après les informations communiquées par la DSS
 [^76]: 76 La construction de l’Ondam 2022 a reposé sur l’Ondam 2021 rectifié en LFSS pour 2022 (238,8 Md€), avec un débasage des dépenses covid (non prises en compte dans le socle de dépenses 2022) de 16 Md€, soit 222,8 Md€. Les dépenses covid ont été finalement supérieures de 2,3 Md€ à cette estimation et les dépenses hors covid de 1 Md€. Il en résulte un effet de base favorable dans le socle 2022 de 1,3 Md€.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -1989,7 +1875,6 @@ D’une part, l’Ondam 2022 a été construit sur une hypothèse d’évolution
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 D’autre part, les mesures d’économie destinées à assurer le respect de l’Ondam ont été ramenées de 4 Md€ dans l’Ondam 2021 à 2,4 Md€ dans l’Ondam 202280. Cette diminution correspond notamment à l’abandon des mesures d’efficience sur les établissements de santé dans le contexte de la crise sanitaire.
 
@@ -2004,7 +1889,6 @@ Le comité d’alerte sur l'évolution des dépenses de l'assurance maladie a si
 [^80]: 80 À compter de 2022, les estimations d’économies issues de la maîtrise médicalisée des dépenses et de la lutte contre la fraude sont intégrées dans le tendanciel.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -2026,7 +1910,6 @@ L’Ondam hors covid a augmenté de 6,3 % (14 Md€) en 2022 par rapport à 2021
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Graphique n° 8 : exécution 2022 de l’Ondam hors covid par sous-objectifs comparée à la LFSS et à l’exécution 2021 (en Md€)
 
@@ -2037,16 +1920,13 @@ Source : Cour des comptes d’après les informations de la direction de la séc
 Les dépenses de soins de ville ont augmenté de 2,4 % et en hausse encore plus soutenue de 4,9 % hors covid par rapport à 2021.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
 99
 
-###### Tableau n° 16 : exécution 2022 des soins de ville (en Md€)
-
 <!-- tableau id=p099-t194 pages=99 -->
-Tableau n° 16 : exécution 2022 des soins de ville (en Md€)
+- **Titre** : Tableau n° 16 : exécution 2022 des soins de ville (en Md€)
 
 | En Md€ | Réalisé 2022 provisoire | Réalisé 2021 définitif | Écart 2022 / 2021 | Écart 2022 / 2021 |
 | --- | --- | --- | --- | --- |
@@ -2074,7 +1954,7 @@ Tableau n° 16 : exécution 2022 des soins de ville (en Md€)
 | Total produits de santé | 33,8 | 32,9 | 0,9 | 2,7 % |
 | Total soins de ville | 107,6 | 105,0 | 2,6 | 2,4 % |
 
-* Forfait patientèle médecin traitant, rémunération sur objectifs de santé publique, autres contrats. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale
+- **Note** : * Forfait patientèle médecin traitant, rémunération sur objectifs de santé publique, autres contrats. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale
 <!-- /tableau -->
 
 a) Une forte hausse des dépenses d’indemnités journalières hors covid
@@ -2085,7 +1965,6 @@ L’effet prix, dont l’estimation demeure complexe, s’est finalement montré
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 De plus, l’entrée en vigueur d’indemnités journalières pour maladie pour les professions libérales à compter du 1er juillet 2021 représente 0,7 point d’augmentation.
 
@@ -2102,7 +1981,6 @@ Seules les dépenses « covid » ont diminué, en particulier celles de biologie
 [^83]: 83 Revalorisations de la valeur du Smic au 1er mai (+ 2,65 %) et au 1er août (+ 2,01 %).
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -2126,7 +2004,6 @@ La revalorisation du point d’indice des fonctionnaires (3,5 % à compter du 1e
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 En outre, la hausse des dépenses des établissements de santé en 2022 est aussi liée à une dynamique soutenue des dépenses relatives aux produits de santé de la liste en sus86 (6,3 Md€ en net des remises et de la clause de sauvegarde, soit + 6,8 %)87.
 
@@ -2143,7 +2020,6 @@ Les dépenses brutes de produits de santé en ville et au titre des établisseme
 [^86]: 86 Au sein des établissements de santé, la « liste en sus » permet la prise en charge par l’assurance maladie de spécialités pharmaceutiques, pour certaines de leurs indications thérapeutiques, en sus des tarifs d’hospitalisation, lorsque ces indications présentent un caractère innovant. Cette liste est fixée par arrêté des ministres chargés de la santé et de la sécurité sociale et précise les seules indications concernées. 87 Ces dépenses de produits de santé ne sont pas financées par les recettes liées à l’activité des établissements, mais par une dotation spécifique de l’assurance maladie. 88 La rétrocession correspond à la dispensation de médicaments par les pharmacies hospitalières aux patients non hospitalisés, par dérogation ou en complément du circuit habituel des pharmacies de ville. Les médicaments rétrocédés aux assurés sociaux sont remboursés aux établissements de santé sur le fondement de leur prix de cession au public.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -2167,7 +2043,6 @@ La LFSS pour 2021 avait fixé ce montant à 24 Md€. La LFSS pour 2022 l’a re
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 In fine, malgré l’activation de la clause de sauvegarde et l’augmentation du montant des remises, les dépenses nettes de médicaments ont fortement augmenté, ce qui traduit une efficacité de ces dispositifs de maîtrise des dépenses moindre que par le passé.
 
@@ -2182,7 +2057,6 @@ En revanche, les dépenses sont restées inférieures de 202 M€ à l’objecti
 [^92]: 92 Depuis la création en 2004 de la CNSA, les dépenses publiques de santé des établissements et services médicaux sociaux sont recensées dans l’objectif global de dépense (OGD). Depuis la création de la cinquième branche, le périmètre de l’OGD coïncide avec celui des deux sous-objectifs médico-sociaux de l’Ondam. 93 Il s’agit d’une mesure équivalente à celle accordée aux personnels des établissements de santé (183 € nets/mois), dont l’impact est de 0,35 Md€ sous Ondam, sur un coût total de 0,72 Md€ en année pleine réparti entre l’État, la sécurité sociale et les départements.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -2206,7 +2080,6 @@ Plusieurs postes de dépenses ont diminué : les dépenses relatives à la couve
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 En revanche, les indemnités journalières pour personnes malades de la covid 19 ou cas contact ou pour garde d’enfants ont fortement augmenté (+ 0,9 Md€, soit 50 %) en raison notamment du pic épidémique lié au variant Omicron en début d’année 2022.
 
@@ -2223,7 +2096,6 @@ Après la forte progression de l’Ondam depuis 2020, qui ne s’explique pas se
 Le respect de l’Ondam en 2023 reste soumis à des aléas liés notamment à l’inflation, à la revalorisation du Smic de 2,2 % au 1er mai (affectant les charges de personnel et les indemnités journalières) et au rythme d’évolution des dépenses des produits de santé.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -2243,7 +2115,6 @@ La construction de l’Ondam 2023 repose sur l’hypothèse d’une circulation 
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les mesures nouvelles que recouvre l’Ondam 2023 sont principalement des mesures salariales supplémentaires, comme l’extension en année pleine de la revalorisation du point d’indice à mi-année 2022 (estimée à 1,4 Md€) et la dernière étape de la mise en œuvre des revalorisations au titre du Ségur de la santé (0,6 Md€). La LFSS rectificative a aussi intégré l’extension en année pleine de la majoration des horaires de garde de nuit et de week-end (0,6 Md€).
 
@@ -2258,7 +2129,6 @@ a) Un Ondam 2023 déjà sous contrainte
 Alors qu’en 2022, l’exécution de l’Ondam a bénéficié d’un effet de base favorable de 1,3 Md€, l’exécution de l’Ondam 2023 est en revanche pénalisée par un effet de base défavorable de 0,6 Md€. Il résulte
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -2278,7 +2148,6 @@ La provision pour dépenses covid s’élève à 1 Md€ en 2023, contre une dé
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 La Cour avait identifié fin 2022 des restes à payer de Santé publique France de l’ordre de 500 M€97. La DSS a indiqué à la Cour que cette provision en tenait compte pour les besoins liés à 2023.
 
@@ -2301,7 +2170,6 @@ La Cour identifie de manière récurrente les gisements d’efficacité et d’e
 [^97]: 97 Voir Cour des comptes, Santé publique France, des mission étendues, une stratégie à mieux définir, communication à la commission des affaires sociales du Sénat, décembre 2022. 98 Annexe de la LFRSS du 14 avril 2023.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 APRÈS LA CRISE SANITAIRE, UN ONDAM À CONFORTER COMME OUTIL DE PILOTAGE DES DÉPENSES DE SANTÉ
 
@@ -2319,7 +2187,6 @@ Les établissements de santé et médico-sociaux bénéficieront de 19 Md€ d�
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2338,7 +2205,6 @@ Dans cette perspective, la Cour formule les recommandations suivantes aux minist
 \7. dans une perspective pluriannuelle, poursuivre plus vigoureusement les réformes visant une meilleure efficience des dépenses de l’Ondam, notamment en remédiant aux dépassements par des dispositifs de régulation couvrant l’ensemble des secteurs.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre III
 
@@ -2350,7 +2216,6 @@ Dans cette perspective, la Cour formule les recommandations suivantes aux minist
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2365,7 +2230,6 @@ Pourtant, l’examen des éléments portés à la connaissance du Parlement dans
 Ce chapitre décrit les raisons pour lesquelles l’information communiquée au Parlement reste insuffisante (I), les voies et moyens pour améliorer les conditions de production de cette information (II) et les éléments plus complets et précis qui ont vocation à être communiqués au Parlement (III). Il ne constitue pas une analyse de la situation financière des hôpitaux, qui fera l’objet d’une publication particulière de la Cour dans les prochains mois.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2381,7 +2245,6 @@ Depuis 2013, les hôpitaux publics sont continûment déficitaires. Leur défici
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### I - Une information du Parlement encore insuffisante
 
@@ -2400,7 +2263,6 @@ S’agissant des dotations relatives aux missions d’intérêt général et d�
 [^108]: 108 Introduction progressive d’une tarification à la qualité, mise en place de forfaits pour les pathologies chroniques, réforme des modalités de financement des hôpitaux de proximité, des activités de psychiatrie, des urgences, des activités de soins de suite et réadaptation (SSR) et des unités de soins de longue durée (USLD). 109 Garantie de financement, compensation des surcoûts et de la perte de recettes annexes et prime « covid » versée à une grande partie du personnel.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2422,7 +2284,6 @@ Ces rapports annuels, qui devaient permettre d’apprécier les conditions de l�
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### B - Une nouvelle annexe au PLFSS qui n’apporte pas, à ce jour, de progrès notables
 
@@ -2435,7 +2296,6 @@ Ce document a pour finalité principale de présenter les conséquences de l’�
 [^112]: 112 La création de l’annexe répond, selon des modalités différentes, à la recommandation que la Cour avait formulée dans son rapport sur l’application des LFSS pour 2018, d’intégrer à l’annexe du PLFSS relative à l’objectif national de dépenses d’assurance maladie (Ondam), des indicateurs relatifs au résultat et à l’endettement constatés et prévisionnels. 113 Rapport de l’Assemblée nationale au nom de la commission spéciale, chargée notamment d’examiner les propositions de loi organique et de loi relatives aux LFSS, par M. Mesnier, rapporteur général, n° 4378 et 4379 du 15 juillet 2021. 114 Rapport du Sénat au nom de la commission des affaires sociales sur les propositions de loi organique et de loi relatives aux lois de financement de la sécurité sociale, par M. Vanlerenberghe, sénateur, n° 825 du 15 septembre 2021.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2463,7 +2323,6 @@ Ces indications portent uniquement sur le budget principal des hôpitaux publics
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’annexe, en contradiction avec la loi organique qui prévoit qu’elle présente « les dotations dont ils [les hôpitaux] bénéficient et leur répartition par région et par établissement », ne fournit aucune information sur le montant des diverses dotations versées par l’assurance maladie ni sur les conditions de leur répartition entre les régions et les établissements.
 
@@ -2476,7 +2335,6 @@ Les quelques éléments chiffrés ainsi préparés ont été retirés de la vers
 L’annexe ne permet toujours pas d’apprécier les relations entre les évolutions des résultats des établissements et de leurs principaux déterminants : nature et volume de l’activité, tarifs et montant des dotations non liées à l’activité pour les recettes ; charges de personnel, charges externes et charges d’intérêts pour les dépenses.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2494,7 +2352,6 @@ L’annexe 6 ne fournit pas non plus d’indication sur l’incidence des financ
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### II - Des conditions de production de l’information sur les comptes à améliorer
 
@@ -2511,7 +2368,6 @@ Les données de l’Atih sont très incomplètes. Au 17 août 2022, seuls 79 % d
 [^116]: 116 Selon l’encadré méthodologique, « certains éléments comptables ne sont pas finalisés et ne permettent pas de présenter des projections de résultats fiabilisées ». 117 Manquaient également les données de trois CH de plus de 150 M€ de chiffre d’affaires, de 18 CH de 70 M€ à 150 M€, de 31 CH de 20 à 70 M€ et de 114 CH de moins de 20 M€.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2535,7 +2391,6 @@ La Drees, dans son rapport sur les établissements de santé, produit des fiches
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Pour pouvoir présenter la situation financière des seuls hôpitaux publics de l’année n-1 dans l’annexe 6, la DGOS doit conduire sa propre analyse. Pour cela, elle a renoncé à utiliser les données d’Ancre pour les hôpitaux publics et privilégie celles d’Hélios, plus complètes118.
 
@@ -2552,7 +2407,6 @@ Le calendrier d’établissement des comptes des hôpitaux publics, notamment de
 [^118]: 118 La DGOS a structuré les comptes Hélios 2020 et 2021 des hôpitaux publics dans un « cube numérique », distinct de cette application, afin d’utiliser directement ces données. 119 Cette obligation s’applique aux établissements qui ont plus de 100 M€ de recettes (budget principal), soit 23 % des établissements représentant 79 % des recettes en 2021. 120 Arrêté du 15 décembre 2014 en application du décret du 23 décembre 2013 pour les hôpitaux publics, arrêté du 24 décembre 2014 pour les organismes de sécurité sociale.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2568,7 +2422,6 @@ Hors période exceptionnelle de crise pandémique121, les délais d’arrêté d
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Pour les organismes de l’État soumis aux règles de la comptabilité publique, la DGFiP a publié en 2017 un guide de bonnes pratiques qui recommande de faire débuter les travaux d’audit des CAC dès le 15 janvier, afin de pouvoir transmettre l’information à la tutelle, après approbation du compte financier par les organes délibérants, à la fin février au plus tard.
 
@@ -2585,7 +2438,6 @@ En raison des délais d’arrêté des comptes, l’information financière rela
 [^122]: 122 Les Migac regroupent 125 enveloppes distinctes, calculées pour chaque établissement afin de garantir l’équité de leur répartition et leur sécurité juridique.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2603,7 +2455,6 @@ Afin de permettre au ministère chargé de la santé de disposer plus rapidement
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Cet avancement du calendrier de l’arrêté des comptes apparaît réalisable. D’une part, les hôpitaux disposent d’une « journée » complémentaire d’un mois en janvier125, qui pourrait être supprimée, à l’image de ce qui a été fait pour d’autres établissements publics soumis au contrôle de l’État. D’autre part, la durée de l’audit des comptes provisoires pourrait être réduite à trois semaines, comme pour les régimes de sécurité sociale, une partie des travaux des commissaires aux comptes étant alors anticipée avant le 31décembre. Enfin, d’autres délais pourraient être réduits (transmission entre les directions départementales des finances publiques et les établissements, soumission des comptes arrêtés à l’approbation du conseil de surveillance).
 
@@ -2614,7 +2465,6 @@ Pour cela, il aurait à se fonder sur les prévisions de résultats à fin septe
 [^125]: 125 La « journée complémentaire » est le délai d’un mois, courant du 31 décembre n-1 au 31 janvier n, dont bénéficient certains organismes publics pour classer les opérations qui n’ont pas pu être imputées de façon certaine ou définitive à un compte déterminé, et ainsi, pour apurer les comptes d’attente. 126 La prévision RIA 2 au 15 février, à partir des balances comptables provisoires au 31 décembre n’aurait plus d’utilité et pourrait en conséquence être supprimée. 127 IGF-Igas, « Amélioration des outils de suivi et de prévision de la situation financière des établissements de santé », janvier 2022, non publié. Selon ce rapport, « les prévisions des établissements sont moins fiables (car encore plus pessimistes) que celles réalisées un an plus tôt au moment de l’élaboration de leur [budget prévisionnel] ». L’écart sur les résultats entre les comptes définitifs et les prévisions a d’ailleurs augmenté, « passant de 445 M€ en 2015 à 929 M€ en 2018 ».
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2638,7 +2488,6 @@ S’agissant des établissements privés, l’annexe ne fournit pas la chronique
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les éléments fournis par l’annexe sur les résultats globaux des hôpitaux publics, Espic et cliniques manquent d’homogénéité entre ces catégories. L’annexe indique ainsi que 43 % des hôpitaux publics étaient déficitaires en 2021, ce qui traduit une amélioration par rapport à 2019 (le ratio était alors de 55 %) grâce aux dispositifs exceptionnels de soutien face à la crise. Pour les cliniques à but lucratif, elle reprend les données de la Drees qui indiquent que 23,5 % des cliniques étaient déficitaires en 2020, après 26 % en 2019. L’annexe aurait également vocation à mentionner ce ratio pour les Espic, qui se rapproche de celui des cliniques avec 24 % d’établissements déficitaires en 2020, après 25 % en 2019.
 
@@ -2653,7 +2502,6 @@ Toutefois, la crise sanitaire, qui a débuté immédiatement après la signature
 [^130]: 130 Il s’agit du dispositif d’incitation financière à l’amélioration de la qualité (Ifaq), créé en 2016, et de dispositifs spécifiques (comme le financement des urgences).
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2673,7 +2521,6 @@ Le protocole aurait pu être adapté à ce nouveau contexte, mais le Gouvernemen
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les modes de financement des hôpitaux de proximité, des établissements psychiatriques et des établissements de soins de suite et de réadaptation133 font l’objet de réformes précisément décrites par l’annexe. Celle-ci devrait cependant préciser les conséquences de ces réformes sur les recettes et sur les résultats de ces établissements, de même que l’incidence de la réforme de la tarification des services d’urgence sur les comptes des établissements qui en sont dotés.
 
@@ -2690,7 +2537,6 @@ Le montant de cette enveloppe, déléguée par les ARS, a varié au cours du tem
 [^133]: 133 Ils sont désignés sous le terme d’établissements de soins médicaux et de réadaptation depuis un décret n° 2022-24 du 11 janvier 2022. 134 À composition (structure) inchangée des séjours. 135 Le délai de règlement entre entreprises, qui s’applique aux hôpitaux publics, est de 30 jours à compter de la réception des marchandises ou de l’exécution des prestations (45 jours fin de mois en cas d’accord entre les parties).
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2708,7 +2554,6 @@ De 2016 à 2019, 38 établissements ont bénéficié d’aides récurrentes. En 
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 4 - Préciser les modifications en cours d’année des financements prévus et leurs impacts sur le résultat des hôpitaux
 
@@ -2723,7 +2568,6 @@ L’avis du comité d’alerte, rendu au plus tard le 15 octobre de chaque anné
 [^138]: 138 Depuis 2017, le coefficient prudentiel, fixé à - 0,7 % depuis cette même année, est devenu prépondérant dans les mises en réserve (356 M€ sur 481 M€ en 2021) par rapport aux dotations hospitalières (125 M€). 139 Des dispositifs équivalents ont été mis en place pour la psychiatrie et les soins de suite et de réadaptation.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2743,7 +2587,6 @@ L’annexe 6 explique comment, après la mise en œuvre des plans Hôpital 2007 
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Graphique n° 14 : effort d’investissement (en proportion des recettes141) de 2009 à 2021
 
@@ -2756,7 +2599,6 @@ L’annexe précise le montant des financements du « Ségur de la santé » pou
 [^141]: 141 Produits bruts d’exploitation pour les Espic ; tous produits d’exploitation, financiers et exceptionnels pour les hôpitaux publics et les cliniques.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2778,7 +2620,6 @@ Une analyse en série longue et comparée de l’évolution des taux d’endette
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Graphique n° 15 : taux d’endettement (en proportion des produits), de 2009 à 2021
 
@@ -2791,7 +2632,6 @@ Il est en revanche anormal que l’annexe ne procède à aucune analyse du suren
 [^144]: 144 Le recours aux emprunts structurés est prohibé depuis 2011. Leur encours s’élevait encore à 820 M€ en 2020 selon l’Atih.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2817,12 +2657,10 @@ Pour autant, un grand nombre d’établissements, notamment parmi les CHU, conna
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Enfin, l’annexe ne devrait pas analyser la dette de manière uniquement rétrospective mais aussi, comme le prévoit expressément la loi organique du 14 mars 2022, de manière prospective. À cette fin, il conviendrait que les données servant à établir les plans globaux de financement pluriannuels des établissements, dont l’horizon est de cinq ans au minimum, soient homogénéisées et rendues exhaustives dans les stratégies régionales d’investissement des ARS, afin de faire l’objet d’une centralisation nationale et servir de support à une analyse prospective.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’INFORMATION DU PARLEMENT SUR LA SITUATION FINANCIÈRE DES HÔPITAUX : DES PROGRÈS NÉCESSAIRES
 
@@ -2845,14 +2683,12 @@ La Cour contribuera par ses travaux à cette nécessaire transparence. Dès à p
 - une analyse rétrospective et prospective des trajectoires d’investissement et d’endettement, en particulier pour les établissements surendettés (ministère de la santé et de la prévention) ; 9. fournir, en vue de la préparation de l’annexe aux PLFSS 2024 et suivants, un niveau d’analyse de la situation financière des établissements de santé privés d’intérêt collectif équivalent à celui relatif aux hôpitaux publics et aux cliniques à but lucratif, et calculer des indicateurs financiers identiques pour les trois catégories d’établissements (Atih et ministère de la santé et de la prévention) ; 10. attribuer aux établissements de santé, avant le 31 décembre, la totalité des dotations dues au titre de l’année n ; en cas de dépassement constaté de l’objectif de dépenses des établissements de santé, compenser le trop-versé en ajustant, à due concurrence, le montant des dotations de l’année n+1 (ministère de la santé et de la prévention) ; 11. avancer la date limite de l’arrêté définitif des comptes des hôpitaux publics pour la rapprocher de celle de l’assurance maladie (15 mars) et fixer la date limite d’approbation des comptes des hôpitaux par leurs conseils de surveillance avant celle du dépôt du projet de loi d’approbation des comptes de la sécurité sociale (avant le 1er juin) (ministère de l'économie, des finances et de la souveraineté industrielle et numérique, ministère de la santé et de la prévention).
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Deuxième partie
 
 ## Des réformes à poursuivre
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre IV
 
@@ -2862,7 +2698,6 @@ La Cour contribuera par ses travaux à cette nécessaire transparence. Dès à p
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2881,7 +2716,6 @@ Il apparaît que, si le cadre général de conduite et d’évaluation des expé
 [^147]: 147 Notamment la loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires ; la loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé ; la loi n° 2019-774 du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé. 148 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -2907,7 +2741,6 @@ Résidente dans un établissement pour personnes âgées dépendantes (Ehpad), M
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Mme Z souffre de diabète gestationnel. Les allers-retours réguliers
 
@@ -2924,7 +2757,6 @@ Les innovations peuvent porter sur de nouvelles technologies de santé comme sur
 [^149]: 149 En 2018, l’organisation mondiale de la santé (OMS), associée à l’Observatoire européen des systèmes et des politiques de santé, a proposé une définition de l’innovation organisationnelle des services de santé par la réunion de quatre facteurs : (i) un ensemble nouveau de comportements, d’habitudes, de pratiques et de manières de travailler, (ii) qui s’inscrit en discontinuité ou en rupture avec les pratiques précédentes, (iii) qui vise à améliorer les résultats de santé, l’efficacité administrative, le rapport coût/efficacité des soins ou de l’expérience du patient, et (iv) qui est mise en œuvre de manière planifiée et coordonnée.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -2946,7 +2778,6 @@ La mise en œuvre de chaque expérimentation était retardée par le délai néc
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les parties prenantes ne disposaient pas de visibilité sur le mode de
 
@@ -2965,7 +2796,6 @@ D’autres n’ont pas été poursuivies, comme celle relative au parcours pour 
 [^154]: 154 Les réseaux de santé ont été introduits par la loi du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé afin de renforcer la coordination des soins. Leur évaluation, présentée par le rapport d’activité du fonds d’intervention pour la coordination et la qualité des soins (Ficqs) de 2011, a été jugée insuffisamment rigoureuse et objectivée, sans mise en perspective des enseignements tirés par rapport aux enjeux d’une généralisation. La dépense relative à ces réseaux en 2010 atteignait 173,6 M€ pour 700 réseaux. 155 LFSS n° 2012-1404 du 17 décembre 2012, art. 48. 156 LFSS n° 2013-1203 du 23 décembre pour 2014 : expérimentations relatives au parcours de soins et à la prise en charge des personnes atteintes d’insuffisance rénale chronique (article 43 I) et au parcours de soins et à la prise en charge des personnes atteintes d’affections cancéreuses traitées par radiothérapie externe (article 43 II). 157 Inscrite dans le premier plan cancer 2003-2007.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -2989,7 +2819,6 @@ Pour qu’une innovation soit éligible au dispositif de « l’article 51 », d
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Les modèles étrangers d’innovations organisationnelles en santé
 
@@ -3012,7 +2841,6 @@ L’apport qualitatif de « l’accélérateur 51 » est reconnu, aussi bien par
 160Ateliers : « bienvenue », « cahier des charges », « mise en œuvre », « accompagnement renforcé », « rétrospective », « projets d’envergure ».
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -3038,7 +2866,6 @@ Source : Rapport d’activité au Parlement 2022, article 51 de la LFSS pour 201
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 2 - Des règles de rémunérations dérogatoires pour inciter les professionnels à travailler ensemble
 
@@ -3055,7 +2882,6 @@ La quasi-totalité des expérimentations comportent des innovations en matière 
 Source : ministère de la santé et de la prévention
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -3077,7 +2903,6 @@ Cependant, des expérimentations ont été engagées depuis 2018 en dehors du ca
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### L’engagement d’expérimentations hors dispositif de « l’article 51 »
 
@@ -3094,7 +2919,6 @@ Le modèle d’évaluation de « l’article 51 » fait intervenir trois critèr
 [^169]: 169 Rapport Igas, Expérimentation de l’accès direct aux actes de masso-kinésithérapie, février 2022. 170 Cnam-Drees, Guide méthodologique de l’évaluation des projets, 2019.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -3118,7 +2942,6 @@ L’obtention de l’autorisation d’accès aux données indispensables aux év
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### II - Une priorité à accorder désormais à la sélection des innovations pertinentes et à la préparation de leur généralisation
 
@@ -3135,7 +2958,6 @@ Afin de ne pas écarter a priori des initiatives de terrain, les pouvoirs public
 traitements automatisés à des fins d’évaluation des expérimentations au titre de l’article 51 de la loi n° 2017-1836 de LFSS pour 2018. Il convient de souligner le caractère innovant de cette autorisation, qui vaut pour l’ensemble des expérimentations de « l’article 51 ». 175 De nombreux projets qui consistaient soit en des demandes de subvention soit à des projets de recherche n’ont pas été retenus car ils ne répondaient aux critères de dérogation.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -3155,7 +2977,6 @@ Les expérimentations « article 51 » préparent deux grandes voies d’évolut
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Trois expérimentations structurantes en matière de rémunération des soignants
 
@@ -3176,7 +2997,6 @@ Le recours à de nouvelles expérimentations devrait désormais être particuli�
 [^177]: 177 En orthopédie : la prothèse totale de genou et celle de la hanche ; en chirurgie digestive : la colectomie programmée pour cancer. 178 Communautés professionnelles territoriales de santé (CPTS), MSP, centres de santé, groupements hospitaliers de territoire (GHT), CHU ou CH, dispositifs d’appui à la coordination (DAC).
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -3200,7 +3020,6 @@ En 2020, des groupes d’experts ont été constitués pour réaliser des évalu
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### B - Une sortie du cadre expérimental à préparer
 
@@ -3219,7 +3038,6 @@ Cependant, préparer la généralisation de l’ensemble des expérimentations c
 [^181]: 181 Trois expérimentations antérieures à l’article 51 et réintégrées : Paerpa, MRTC et Ecout’Emoi ; deux expérimentations natives de l’article 51 : Depist’C Pharma et T3T auxquelles il n’a pas été donné suite, au vu des résultats non probants. À la demande de son porteur, l’expérimentation de parcours de périnatalité coordonné ville-hôpital a été arrêtée de manière anticipée. 182 « Mission Retrouve ton Cap », qui permet aux enfants de bénéficier d’une prise en charge précoce et pluridisciplinaire, initialement lancée en 2016 par la Cnam ; « Ecout’Emoi », qui permet une prise en charge le plus en amont des jeunes en situation de souffrance psychique grâce à un meilleur accès aux psychologues, initialement lancée en 2021 par la DGS. 183 France expérimentations, lancé en 2016, est un dispositif interministériel qui permet de lever des blocages juridiques entravant la réalisation de projets innovants d’acteurs économiques (entreprises, associations, etc.), grâce à la mise en place de dérogations, à titre expérimental. Porté par la direction interministérielle de la transformation publique
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -3245,7 +3063,6 @@ Les actions à engager concernent en particulier les systèmes d’information, 
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les chantiers à venir, dont certains ont déjà été identifiés par le Hcaam186, auraient dû faire l’objet d’une programmation et d’un pilotage resserré bien avant l’échéance des expérimentations, ce qui aurait raccourci la phase de préparation d’entrée dans le droit commun. À titre d’exemple, les deux expérimentations « Candiss » et « MyDiabby » qui réorganisent le suivi et les soins des femmes enceintes diabétiques grâce à la télésurveillance, ont été prolongées du fait du retard pris pour autoriser la télésurveillance de manière générale.
 
@@ -3262,7 +3079,6 @@ Comme le prévoit la stratégie du numérique en santé189, l’État doit donc 
 [^186]: 186 Hcaam, Contribution à la stratégie de transformation du système de santé, 2018. 187 Cnam, Améliorer la qualité du système de santé et maîtriser les dépenses. Propositions de l'assurance maladie pour 2023, juillet 2022. 188 En dehors du paiement à l’acte et de la prise en charge du ticket modérateur, il n’existe pas de processus organisé de participation financière des complémentaires de santé, l’assurance maladie étant jusqu’ici le seul financeur des expérimentations. 189 Ministère de la Santé et de la solidarité, Feuille de route « accélérer le virage numérique », 2019 ; Stratégie d’accélération « santé numérique », 2021.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 EXPÉRIMENTER POUR REFORMER L’ORGANISATION ET LA TARIFICATION DES SOINS
 
@@ -3287,7 +3103,6 @@ La Cour formule ainsi les recommandations suivantes (ministère de la santé et 
 \16. organiser la conduite des chantiers de généralisation des expérimentations dans un cadre coordonné entre les services de l’État et ceux de l’Assurance maladie.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre V
 
@@ -3297,7 +3112,6 @@ La Cour formule ainsi les recommandations suivantes (ministère de la santé et 
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3310,7 +3124,6 @@ Les Samu se sont donc fortement éloignés de la conception qui avait présidé 
 [^190]: 190 Article L. 6311-2 du code de la santé publique. 191 Cette équipe doit comprendre au moins un médecin, un infirmier et un conducteur ou pilote selon l’article D. 6124-13 du code de la santé publique. 192 En 1993, le professeur Steg indiquait, dans un rapport présenté au nom de la section des affaires sociales du Conseil économique et social, que les services d’urgence devaient être moins nombreux, plus spécialisés et adossés à des plateaux techniques, afin de garantir une prise en charge de qualité. Il fallait alors généraliser les Samu-Smur sur le territoire pour orienter les patients dans de bonnes conditions.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3328,7 +3141,6 @@ Le coût des Samu-Smur s’élève à environ 1,20 Md€193.
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### I - Une adaptation récente de l’aide médicale urgente à l’évolution des demandes de soins
 
@@ -3345,7 +3157,6 @@ Les diagnostics posés par les médecins régulateurs des Samu ne sont ni harmon
 [^194]: 194 OCDE, Emergency care services Trends, drivers and interventions to manage the demand, 2015. 195 Décret n° 2003-880 du 15 septembre 2003 relatif aux modalités d'organisation de la permanence des soins et aux conditions de participation des médecins à cette permanence et modifiant le code de la santé publique 196 En 2021, 27,8 millions d’appels ont été « décrochés », c’est à dire pris en charge par les équipes de régulation médicale. Sur les 32 millions d’appels reçus, 2,3 millions sont raccrochés par l’appelant en moins de 15 secondes et sont considérés comme une erreur ou un faux appel. Le différentiel entre les 30 millions restants et les 28 millions d’appels décrochés correspond au niveau de performance actuel des Samu, étudié dans la seconde partie du présent chapitre. 197 Les suites données à un appel sont déduites de différentes bases de données : statistique annuelle des établissements (SAE), Cnam, statistique du ministère de l’intérieur et des outre-mer.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3365,7 +3176,6 @@ Le reste des dossiers de régulation (20 % du total), se sont conclus par de sim
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Schéma n° 2 : répartition et traitement des appels aux Samu
 
@@ -3378,7 +3188,6 @@ L’organisation du transport sanitaire nécessite un bon niveau de coordination
 [^201]: 201 En 2008, un référentiel relatif à l’organisation du secours à personne et de l’aide médicale urgente a été coconstruit par le ministère de l’intérieur et le ministère de la santé et des solidarités. Il a été évalué en 2014 puis en 2018, conjointement par l’Inspection générale de l’administration (IGA) et l’Inspection générale des affaires sociales (Igas), et apprécié par un comité national de suivi du référentiel commun. En outre, des comités départementaux de l'aide médicale urgente, de la permanence des soins et des transports sanitaires, co-présidés par le préfet et par le directeur de l’agence régionale de santé (ARS), veillent à la coordination des acteurs.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3396,7 +3205,6 @@ Les agences régionales de santé (ARS) disposaient d’un délai s’achevant e
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Cette réforme ayant pour but de diminuer le nombre des carences ambulancières, il conviendra de suivre la réalisation de cet objectif et de vérifier qu’il est effectivement atteint.
 
@@ -3417,7 +3225,6 @@ Ainsi, entre 2015 et 2019, la part de la population située à plus de trente mi
 [^206]: 206 Outre l’augmentation des demandes de régulation médicale urgente, le nombre des passages aux urgences a fortement progressé (16 % entre 2016 et 2019, avant la crise sanitaire). 207 Exemple des Etats-Unis, avec les équipes de « paramedics ». 208 Chaque département dispose d’un Samu à l’exception de la Loire, des Pyrénées- Atlantiques et de la Seine-Maritime, qui ont deux Samu, et du Territoire de Belfort, de la Haute-Saône, du Jura et de la Nièvre qui sont régulés médicalement par le Samu d’un autre département. 209 Circulaire ministérielle DHOS/O 1 n° 2003-195 du 16 avril 2003 relative à la prise en charge des urgences et instruction DGOS/R2/2013/228 du 6 juin 2013 visant à clarifier le cadre juridique et financier des médecins correspondants du Samu. 210 Analyse issue des travaux coordonnés par la Drees en 2015 et 2019.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3437,7 +3244,6 @@ Des mutualisations de services, même partielles – par exemple en nuit profond
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Depuis 2014214, les politiques d’allocation de moyens budgétaires contraints ont visé, en vain, à provoquer des rapprochements entre services. Les seuls rapprochements de Samu menés à bien concernent la Franche-Comté et le territoire de Belfort215 d’une part, et la Nièvre et la Côte-d’Or d’autre part, ainsi qu’une régulation commune en nuit profonde entre le Lot-et-Garonne et le Gers.
 
@@ -3452,7 +3258,6 @@ Les Smur sont en particulier sollicitées, soit pour réaliser des transports pr
 [^214]: 214 Les circulaires budgétaires depuis 2014 ont toutes souligné la nécessité de travailler à la « territorialisation » des Samu, c’est-à-dire à leur rapprochement en fonction des territoires et des périodes de la journée. À cette fin, la dotation pour mission d’intérêt général finançant les Samu (MIG Samu) a peu progressé, avec un taux de croissance annuel moyen de 0,6 % par an entre 2014 et 2019. 215 Le rapprochement de la régulation médicale de la Haute-Saône, du Doubs et du Jura était travaillé depuis 2005 et a été achevé avant 2013. 216 Données SAE et résumés des passages aux urgences en 2021 : 750 509 sorties d’un Smur (tous moyens confondus, dont 564 886 sorties primaires), 129 934 non suivies d’un transport médicalisé, 33 547 patients traités sur place, 54 380 patients décédés, 5 380 patients ayant refusé le transport, 173 398 transports par Smur vers les services d’urgence. 217 Des travaux sont en cours entre le ministère de la santé et de la prévention et l’ARS Bourgogne-Franche Comté afin de modéliser les besoins en transports médicalisés, ainsi que leurs implantations, en fonction de données populationnelles.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3470,7 +3275,6 @@ Ces dispositifs permettent d’adapter la réponse de la régulation au juste be
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### C - Le service d’accès aux soins : une évolution de la régulation médicale nécessaire mais encore fragile
 
@@ -3487,7 +3291,6 @@ Les SAS ne constituent pas seulement une réponse à un besoin organisationnel d
 [^222]: 222 Rapport sur la médicalisation des urgences, Adolphe Steg, 1993. 223 Vingt-deux projets de SAS223 ont été sélectionnés pour participer à la phase pilote, lancée en novembre 2020. Près de la moitié des SAS pilotes a été mise en œuvre en 2021 et la majorité utilise le numéro d’appel 15. 224 Irdes, Évaluation d’impact de l’expérimentation Parcours de santé des aînés (Paerpa), novembre 2020. 225 Cour des comptes, La prévention de la perte d’autonomie des personnes âgées, rapport public thématique, novembre 2021.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3507,7 +3310,6 @@ Source : Cour des comptes
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 2 - Un lien essentiel à établir entre l’hôpital et la médecine de ville
 
@@ -3526,7 +3328,6 @@ La gouvernance des SAS a vocation à refléter la bonne articulation entre l’h
 [^229]: 229 La régulation médicale libérale aux horaires de la permanence des soins (PDSA) a été étendue en journée dans plus de la moitié des départements, notamment depuis la crise sanitaire. 230 Par exemple, une filière pédiatrique a été mise en place au sein du Samu de Paris, une filière psychiatrique au sein du Samu du Val-de-Marne et une filière gériatrique est à l’étude au sein du Samu des Bouches-du-Rhône. 231 Créées par la loi de modernisation de notre système de santé du 26 janvier 2016. 232 Articles 1 et 5 de l’accord conventionnel interprofessionnel en faveur du développement de l’exercice coordonné et du déploiement des communautés professionnelles territoriales de santé. 233 En octobre 2022, 738 CPTS étaient dénombrées, à des stades d’avancement très différents ; seulement 347 ont signé l’accord conventionnel interprofessionnel. 234 Même si les Samu ont réalisé des études sur le nombre d’appels et le temps de décrochage afin d’optimiser leur organisation, ils n’ont pas établi d’analyse précise sur la nature de ces appels et la patientèle concernée afin d’ajuster l’organisation aux besoins avérés de leur territoire de santé.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3544,7 +3345,6 @@ Enfin, les SAS n’ont pas vocation à se substituer aux soins de premier recour
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### II - Des réorganisations structurelles à renforcer
 
@@ -3567,7 +3367,6 @@ Ce métier reste, en effet, insuffisamment attractif, comme en témoignent le ta
 [^240]: 240 Décret n° 2019-747 du 19 juillet 2019 relatif au diplôme d'assistant de régulation médicale et à l'agrément des centres de formation d'assistant de régulation médicale. 241 D’après l’AP-HP, la région Ile-de-France a par exemple connu une baisse constante du nombre d’inscrits à cette formation, passant de 160 en 2019 à 77 en 2022, soit une diminution de près de 52 % en quatre ans, et un taux d’abandon de 35 % en 2019 et de 33 % en 2020.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3595,7 +3394,6 @@ En 2020, la nouvelle version du référentiel de certification des établissemen
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 D’après l’état des lieux des EIGS spécifiques aux Samu et Smur, 36
 
@@ -3610,7 +3408,6 @@ Le suivi et le renforcement du plan national est indispensable pour rendre plus 
 [^245]: 245 Le guide de fonctionnement des Samu (HAS), le référentiel et le guide d’évaluation des Samu (Samu-Urgences de France et société française de la médecine d’urgence) définissent le taux d’accueil comme étant : nombre d’appels auxquels il est répondu/ (nombre d’appels distribués - nombre d’appels perdus avant 15 secondes), soit 27,8 millions/ (32,3 millions - 2,3 millions) et lui fixent la cible de 99 %. Données SAE 2021. 246 Selon les mêmes référentiels, la qualité de service correspond au nombre d’appels auxquels il est répondu avant 60 secondes/nombre total d’appels auxquels il est répondu et a pour cible 99 %. 247 Données SAE 2021. La SAE n’a recensé le nombre d’appels raccrochés en moins de 15 secondes qu’à partir de 2019. Le taux de raccrochements en moins de 15 secondes n’étant disponible qu’à partir de 2019, la Cour a extrapolé en prenant le taux de raccrochement en moins de 15 secondes le plus favorable pour les établissements, à savoir 7 %.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3632,7 +3429,6 @@ Lancé en 2014, le programme SI Samu avait pour but d’harmoniser l’ensemble 
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 2 - L’échec du système d’information national unifié
 
@@ -3649,7 +3445,6 @@ Le coût total du projet SI Samu, révisé à la baisse par l’abandon du modul
 [^252]: 252 Cf. Cour des comptes, La conduite des grands projets numériques de l’État, communication à la commission des finances du Sénat, juillet 2020. 253 Avis de la Direction interministérielle du numérique (Dinum) sur le programme « systèmes d’information et télécommunication des Samu centres-15 » (SI Samu) du 19 avril 2016. 254 La Dinum, dans son rapport de juillet 2019, estimait que « le coût réel de la solution a été sous-estimé lors de la phase de procédure concurrentielle avec négociation et les industriels se sont engagés sur des budgets irréalistes ». 255 Cette estimation de la Dinum supposait que tous les Samu soient connectés selon le cahier des charges initial, c’est-à-dire en intégrant un logiciel de régulation médicale unique pour tous les Samu. 256 Ce coût total de 225,80 M€ intègre le déploiement du projet SI Samu national (182,70 M€), la modernisation (11,40 M€) et l’exploitation des systèmes d’information locaux (31,70 M€). 257 En 2024, il est prévu de réaliser un point d’étape du programme et de fixer de nouveaux objectifs à cette échéance.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3669,7 +3464,6 @@ La mise en place d’un recueil d’activités spécifique aux Smur, Samu et pro
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### La mise en place d’indicateurs médico-économiques
 
@@ -3688,7 +3482,6 @@ Jusqu’en 2020, du fait de la nature de leur activité, le financement des Samu
 [^261]: 261 Il s’agit de recueils standardisés de données médicales issues des services d'accueil des urgences (code postal, motif de recours au transport, diagnostic principal). 262 Le réseau « Organisation de la surveillance coordonnée des urgences » (Oscour) a été mis en place en juillet 2004 au sein de Santé publique France afin de réaliser une veille concernant l’activité des services d’urgence. En 2021, la quasi-totalité des services d’urgence participe au réseau qui couvre désormais 93,3 % des passages aux urgences. 263 Pour la MIG Smur, le taux de croissance de 6,5 % observé entre 2016 et 2017 est dû à la réintégration des transports inter-hospitaliers, suite à l’interdiction de les facturer à part. La MIG Smur a alors été abondée de 72,30 M€ en année pleine pour compenser cette perte financière. 264 Circulaire DGOS/2014/359 du 22 décembre 2014 relative aux modalités d’organisation du travail applicables dans les structures d’urgence-Samu-Smur.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3708,16 +3501,13 @@ D’autres dispositifs participent néanmoins au fonctionnement des Samu et sont
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 À ce jour, le financement des SAS est prévu selon les mêmes modalités, via la MIG Samu, pour les infrastructures et pour les assistants de régulation médicale, et via les FIR268 pour la médecine de ville269.
 
 Enfin, l’assurance maladie finance les transports sanitaires urgents préhospitaliers (360 M€ en 2021), après transmission du tableau de garde par les ARS. De juillet 2019 à début 2021, ce financement a été complété par une aide transitoire via les FIR, à hauteur de 40 M€ environ en année pleine dans l’attente de la mise en œuvre de l’avenant n° 10 de la convention nationale des transporteurs privés.
 
-###### Tableau n° 17 : financements hors Smur en 2020 et 2021270
-
 <!-- tableau id=p190-t315 pages=190 -->
-Tableau n° 17 : financements hors Smur en 2020 et 2021270
+- **Titre** : Tableau n° 17 : financements hors Smur en 2020 et 2021270
 
 | Intitulé (Source financement) | 2020 | 2021 |
 | --- | --- | --- |
@@ -3730,16 +3520,15 @@ Tableau n° 17 : financements hors Smur en 2020 et 2021270
 | Carences ambulancières (FIR) | 36 308 370 | 44 358 272 |
 | Régulateurs libéraux SAS (assurance maladie) |  | 6 800 000 |
 | Total | 750 820 645 | 837 933 423 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le coût total des dispositifs concourant au fonctionnement des Samu et des SAS a augmenté de 46 % en 2022 par rapport à 2016 et pourrait atteindre 965 M€ en 2023 (soit + 62 % par rapport à 2016).
 
 [^268]: 268 Le FIR, pour financer cette nouvelle mission, dont notamment les opérateurs de soins non programmés et les vacations de régulation en journée, a été abondé à hauteur de 10 M€ en 2021 pour une cible à 59,6 M au terme du déploiement des SAS. 269 L’expérimentation des SAS est actuellement financée par le FIR. 270 Ce tableau vise à recenser les financements des dispositifs concourant au fonctionnement des Samu et des SAS, hors Smur. Le champ traité ici est donc différent de celui des chiffres énoncés en début de chapitre.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3757,7 +3546,6 @@ Ces financements dispersés ne permettent pas de disposer d’une vision du coû
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### L’exemple d’un financement FIR difficile à évaluer : le déploiement des médecins correspondants du Samu
 
@@ -3776,7 +3564,6 @@ Il conviendrait, en effet, d’assurer un suivi et une évaluation des conséque
 [^273]: 273 Instruction DGOS/R2/2013/228 du 6 juin 2013 visant à clarifier le cadre juridique et financier des médecins correspondants du Samu. 274 Données de MCS France, fédération des réseaux de médecins correspondants du Samu (MCS). 275 Source ARS Provence-Alpes-Côte d’Azur : 78 MCS sont recensés dans la région en février 2023. 276 Par exemple, le dispositif d’appui à la coordination pour les personnes fragiles est inclus dans le SAS de la Vienne ; une équipe mobile de gériatrie et des infirmières libérales interviennent après régulation du Samu, respectivement, dans les Bouches-du-Rhône et dans le Var ; des chirurgiens-dentistes ont intégré la régulation du Samu dans les Deux-Sèvres et en Gironde. 277 Exemples de l’ARS Occitanie qui a mis en place une direction du premier recours et de l’observatoire régional des soins non programmés d’Ile-de-France en lieu et place de l’observatoire régional des urgences.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES SAMU ET LES SMUR, DES ÉVOLUTIONS EN COURS À POURSUIVRE
 
@@ -3793,7 +3580,6 @@ Plus important encore, les SAS doivent constituer une structure facilitant la co
 La Cour formule les recommandations suivantes (ministère de la santé et de la prévention) : 17. adapter le maillage territorial des plateformes de régulation médicale (Samu) pour mettre en adéquation leur niveau d’activité et les ressources à mobiliser ; 18. moduler davantage les types d’intervention de l’aide médicale urgente en fonction des besoins locaux, afin d’utiliser à bon escient les ressources médicales (Smur, transports infirmiers inter-hospitaliers, équipe paramédicalisée de médecine d’urgence) ; 19. piloter de manière effective le déploiement des services d’accès aux soins, afin d’évaluer leur effet sur la pertinence des réponses aux demandes de soins non programmés de ville ; 20. renforcer le suivi du plan national « Qualité Samu » et étendre aux activités médicales de régulation le champ de l’accréditation de la qualité de la pratique professionnelle des médecins et des équipes médicales ; 21. respecter en 2024 le nouvel objectif de déploiement de systèmes d’information modernisés de régulation médicale (17 Samu équipés) ; 22. organiser un recueil de description médicale de l’activité des services de régulation médicale et d’accès aux soins, afin d’établir des référentiels de prise en charge dans un territoire.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre VI
 
@@ -3805,7 +3591,6 @@ La Cour formule les recommandations suivantes (ministère de la santé et de la 
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3820,7 +3605,6 @@ Des réformes récentes ont fait converger les différents régimes de congé de
 Le présent chapitre dresse un bilan de l’effet de ces réformes, tout en rappelant les données relatives à la dépense. Ainsi, les dépenses ont peu évolué malgré la baisse de la natalité et l’amélioration des droits (I). L’examen des modalités de gestion révèle des insuffisances auxquelles il doit être remédié (II).
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -3836,7 +3620,6 @@ Le montant des indemnités journalières versées en 2021 (tous régimes hors fo
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### I - Une dépense peu dynamique, des situations diverses selon les régimes
 
@@ -3855,7 +3638,6 @@ La dépense d’indemnisation de congés de maternité dépend du nombre de nais
 [^278]: 278 Ce périmètre exclut la fonction publique mais comporte les organismes suivants : Cnam, MSA, Enim, CANSSM, SNCF, CRPCEN, RATP, et RSI jusqu’à son intégration au sein du régime général en application de la LFSS pour 2018. 279 Le coût de la réforme avait été estimé par l’Igas entre 233 M€ et 529 M€/an.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -3875,7 +3657,6 @@ Les statistiques fournies par les régimes282 montrent une réduction de l’ord
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Graphique n° 23 : nombre de congés de maternité de 2014 à 2021
 
@@ -3890,7 +3671,6 @@ De 2014 à 2019, la dépense globale d’indemnités journalières pour les cong
 [^284]: 284 Le plafond de la sécurité sociale est un montant de référence – en l’occurrence sous forme de salaire mensuel - pris en compte pour le calcul du montant maximal de certaines prestations sociales. Il était de 3 428 € au 1er janvier 2022. 285 Les effectifs concernés (femmes de 25 à 54 ans) n’ont pas augmenté entre 2014 et 2021, selon l’Insee.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -3906,7 +3686,6 @@ Pendant la période 2014-2021, deux congés de maternité sur trois ont concern�
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Graphique n° 24 : les congés de maternité des salariées du régime général par tranche d’âge
 
@@ -3914,10 +3693,8 @@ Source : Cour des comptes d’après Cnam
 
 L’augmentation de l’âge moyen des femmes à la naissance de leurs enfants représente un enjeu de santé publique, les grossesses plus tardives étant plus à risque pour la mère comme pour l’enfant. À nombre d’enfants par femme inchangé, l’augmentation de l’âge moyen des mères à la naissance a aussi des conséquences sur les dépenses publiques : les congés sont généralement plus longs et les salaires des mères peuvent être plus élevés, augmentant ainsi le montant des indemnités journalières.
 
-###### Tableau n° 18 : évolution du montant moyen des indemnités et des durées moyennes des congés
-
 <!-- tableau id=p202-t505 pages=202 -->
-Tableau n° 18 : évolution du montant moyen des indemnités et des durées moyennes des congés
+- **Titre** : Tableau n° 18 : évolution du montant moyen des indemnités et des durées moyennes des congés
 
 |  | Indemnité journalière en euros › 2014 | Indemnité journalière en euros › 2021 | Durée moyenne du congé en jours › 2014 | Durée moyenne du congé en jours › 2021 |
 | --- | --- | --- | --- | --- |
@@ -3925,14 +3702,13 @@ Tableau n° 18 : évolution du montant moyen des indemnités et des durées moye
 | Salariées régime agricole | 50 | 56 | 125 | 121 |
 | Indépendantes | 51 | 45 | 73 | 98 |
 | Exploitantes agricoles | 147 | 160 | 91 | 91 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après régimes Méthodologie : moyenne des congés terminés pour les salariées du régime général à partir des données annuelles de dépenses pour les autres situations. L’allocation forfaitaire des indépendantes est de 2 549 € en 2021. Elle s’ajoute aux indemnités journalières.
+- **Source** : Cour des comptes d’après régimes Méthodologie : moyenne des congés terminés pour les salariées du régime général à partir des données annuelles de dépenses pour les autres situations. L’allocation forfaitaire des indépendantes est de 2 549 € en 2021. Elle s’ajoute aux indemnités journalières.
+<!-- /tableau -->
 
 Comme le montre le tableau ci-dessus, la durée moyenne pour les salariées du régime général, tous âges confondus, a ainsi augmenté de trois jours entre 2014 (105 jours) et 2021 (108 jours).
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -3944,10 +3720,8 @@ LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, D
 
 Pour les salariées, la durée légale du congé de maternité est fixée depuis 1980 à seize semaines pour un premier ou un deuxième enfant (quatorze semaines auparavant). La LFSS pour 2019 a prévu que les indépendantes et les agricultrices puissent bénéficier d’un congé de même durée289 que celui des salariées et une durée minimale d’interruption d’activité de huit semaines pour toutes les femmes290. Les conditions requises sont désormais très proches pour l’ensemble des mères.
 
-###### Tableau n° 19 : conditions d’indemnisation par régime en 2023
-
 <!-- tableau id=p203-t347 pages=203 -->
-Tableau n° 19 : conditions d’indemnisation par régime en 2023
+- **Titre** : Tableau n° 19 : conditions d’indemnisation par régime en 2023
 
 |  | Salariées du régime général | Salariées du régime agricole | Indépendantes |
 | --- | --- | --- | --- |
@@ -3957,15 +3731,14 @@ Tableau n° 19 : conditions d’indemnisation par régime en 2023
 | ›› Mode de calcul | Salaire journalier de base dans la limite du plafond de la SS, minoré de 21 % au titre des charges sociales. |  | Forfaits soumis à CSG et CRDS |
 | ›› Montant | Minimum : 10,24 €/j Maximum : 95,22 €/j |  | Allocation forfaitaire de 3 666 € + indemnité journalière de 6,026 €/j (plancher) ou 60,26 €/j (plafond) |
 | ›› Durée | - Pour les grossesses simples : 6 semaines avant et 10 après la naissance (premier et deuxième enfant) ; 8 semaines avant et 18 après la naissance (à partir du troisième enfant) ; - Pour les grossesses multiples : 12 semaines avant, 22 après la naissance pour des jumeaux : 24 semaines avant, 22 après la naissance pour des triplés ou plus. |  |  |
-<!-- /tableau -->
 
-Note : * à compter de la date de l’accouchement. ** les conditions heures travaillées/cotisations sont alternatives. Source : Cour des comptes
+- **Note** : * à compter de la date de l’accouchement. ** les conditions heures travaillées/cotisations sont alternatives. Source : Cour des comptes
+<!-- /tableau -->
 
 [^289]: 289 Avant la réforme de 2019, les indépendantes bénéficiaient d’un congé de maternité de six à dix semaines, plus court que celui des salariées. 290 Dont six semaines après la naissance. Certaines conventions collectives prévoient le maintien intégral du salaire, y compris au-delà du plafond de la sécurité sociale et son versement direct par l’employeur, dans certains cas sous conditions d’ancienneté.
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les conditions d’ouverture des droits pour les indépendantes ont été assouplies en 2019. Ainsi, la condition de ne pas avoir de retard de paiement des cotisations a été supprimée, mais le calcul de l’indemnité journalière se fonde sur un revenu théorique, recalculé en fonction des cotisations effectivement payées.
 
@@ -3978,7 +3751,6 @@ La durée maximale du congé pathologique demeure ainsi différente d’un régi
 [^291]: 291 L’indemnisation du congé de maternité est plus favorable (79 % du salaire brut) que celle des arrêts maladie (50 % du salaire brut). Par ailleurs aucun jour de carence ne s’applique. Les salariées ayant un an d’ancienneté, à l’exception des personnes travaillant à domicile, des saisonnières, des intermittentes et des intérimaires, peuvent bénéficier d’une indemnité complémentaire versée par l’employeur et prévue à l’article L. 1226-1 du code du travail. Les entreprises peuvent mettre en place une couverture prévoyance complémentaire. 292 L’existence de cette durée forfaitaire peut provoquer le rejet automatique du dossier d’indemnisation par les CPAM, lorsque le médecin prescrit à une indépendante un arrêt d’une durée inférieure à la durée forfaitaire de quinze jours.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -4000,7 +3772,6 @@ S’agissant des mères salariées, les statistiques disponibles montrent que ce
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Des conditions d’ouverture des droits assouplies pour les salariées
 
@@ -4011,7 +3782,6 @@ Il en va différemment pour les indépendantes. En 2021, seules six sur dix pren
 Pour les mères qui utilisent effectivement leurs droits à congé de maternité, l’évolution observée entre 2014 et 2021 (cf. supra tableau n° 1) montre un accroissement de la durée des congés. Cette tendance est nette pour les indépendantes, dont la durée moyenne de congé a augmenté de plus de 34 %. Cette hausse peut s’expliquer par l’harmonisation des durées de congés prévue par la LFSS pour 2019. Sauf pour les salariées agricoles, la durée moyenne de congés pris reste cependant structurellement inférieure à la durée légale des congés la plus basse, à savoir celle prévue pour la naissance d’un premier enfant (16 semaines).
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -4029,7 +3799,6 @@ Le congé de paternité a été largement réformé en 2021, afin de favoriser l
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Schéma n° 4 : séquencement des congés destinés aux pères
 
@@ -4044,7 +3813,6 @@ En France, comme en Allemagne, en Espagne, en Grèce, en Irlande, en Italie ou a
 Le récent allongement de la durée a eu un effet sensible sur la durée constatée des congés. Jusqu’en 2020, lorsque les pères salariés avaient recours à ce congé indemnisé, ils l’utilisaient en totalité (soit 11 jours). Dans le cadre du nouveau dispositif, au second semestre 2021, les pères qui ont recours à ce congé ont pris en moyenne 22 jours de congé (sur les 25 jours possibles). L’un des objectifs fixés par le législatif est donc en voie d’être atteint.
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -4066,7 +3834,6 @@ Pour les salariés en CDI, le taux de recours est également corrélé à la tai
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### II - Une gestion à améliorer, des enjeux de santé publique à mieux prendre en compte
 
@@ -4083,7 +3850,6 @@ Il conviendrait d’achever progressivement le transfert des dépenses de matern
 [^305]: 305 Cour des comptes, « Le financement de la sécurité sociale : des règles à clarifier et à stabiliser », Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2022 306 Le conseil d’administration de la Cnaf s’est jusqu’à présent montré défavorable au transfert des congés maternité post nataux. 307 Les limites portent en particulier sur les délais de versement anormalement longs, le suivi insuffisant de la dépense et la méconnaissance des congés pathologiques.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -4097,17 +3863,15 @@ La qualité du service rendu est mesurée par les délais de versement des indem
 
 En partie du fait de la crise sanitaire et malgré certaines mesures de gestion308, une nette dégradation de cet indicateur a été constatée au cours des dernières années. Pour les salariées du régime général, le délai moyen de versement, mesuré à partir du premier jour du congé, est passé de 31,4 jours en 2018, à 34,5 jours en 2021. Cette moyenne nationale recouvre par ailleurs des écarts très importants entre caisses.
 
-###### Tableau n° 20 : quelques délais moyens de versement des indemnités (2021, en jours)
-
 <!-- tableau id=p211-t376 pages=211 -->
-Tableau n° 20 : quelques délais moyens de versement des indemnités (2021, en jours)
+- **Titre** : Tableau n° 20 : quelques délais moyens de versement des indemnités (2021, en jours)
 
 | Moyenne nationale | Seine-Maritime | Eure | Guyane309 | Seine-Saint-Denis |
 | --- | --- | --- | --- | --- |
 | 34,5 | 26,5 | 27 | 45 | 49,5 |
-<!-- /tableau -->
 
-Source : Cour à partir des données des caisses et de la Cnam
+- **Source** : Cour à partir des données des caisses et de la Cnam
+<!-- /tableau -->
 
 Pour les indépendantes, les délais de versement ont fortement diminué depuis leur intégration au régime général (90 jours au premier semestre 2020), même s’ils restent élevés. Pour les agricultrices, les délais ont également diminué.
 
@@ -4115,12 +3879,9 @@ Pour les indépendantes, les délais de versement ont fortement diminué depuis 
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
-
-###### Tableau n° 21 : délais moyen de versement des indemnités journalières de maternité par régime (en jours)
 
 <!-- tableau id=p212-t210 pages=212 -->
-Tableau n° 21 : délais moyen de versement des indemnités journalières de maternité par régime (en jours)
+- **Titre** : Tableau n° 21 : délais moyen de versement des indemnités journalières de maternité par régime (en jours)
 
 | Régime | 2018 | 2021 |
 | --- | --- | --- |
@@ -4128,9 +3889,9 @@ Tableau n° 21 : délais moyen de versement des indemnités journalières de mat
 | dont subrogation à leurs employeurs | 51,4 | 42,6 |
 | Indépendantes | n.c. | 46 |
 | Agricultrices | 37,8 | 25,1 |
-<!-- /tableau -->
 
-Source : Cnam et CCMSA
+- **Source** : Cnam et CCMSA
+<!-- /tableau -->
 
 Les retards sont imputables en partie aux employeurs, qui envoient tardivement les attestations de salaire aux caisses primaires. Pourtant, en dépit de l’utilisation de la déclaration sociale nominative (DSN), obligatoire depuis 2017 et qui aurait dû simplifier le processus, un nombre encore important d’attestations de salaires demeurent transmises par les employeurs via le portail Net Entreprises310, ce qui complique l’instruction des dossiers par les CPAM. Il conviendrait de mettre fin à cette voie de transmission.
 
@@ -4139,7 +3900,6 @@ Par ailleurs, le versement des indemnités journalières pour maladie, pour acci
 [^310]: 310 Par ailleurs, en cas d’activité discontinue (CDD, intérim), des envois papier par les assurées de leurs données de salaire peuvent subsister. 311 La CPAM de Paris a rapporté des cas dans lesquels les employeurs subordonnent le versement des indemnités à leurs employés à la réception des montants « remboursés » par les caisses, conduisant ainsi, en contradiction avec les textes, à une rupture de droits au détriment de leurs salariés. Cette situation constitue une limite aux politiques d’amélioration de la subrogation dans la mesure où, en pratique, elle n’améliore pas les délais de versement des indemnités du point de vue des assurés.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -4165,7 +3925,6 @@ Le versement des indemnités journalières de maternité des salariées est inte
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Un risque notable concerne aussi une reprise anticipée du travail qui
 
@@ -4186,7 +3945,6 @@ Dans plus de la moitié des cas (58 dossiers, soit 15 % du nombre total de dossi
 [^314]: 314 Il est également prévu que les dossiers des salariés soient progressivement traités dans l’application déjà utilisée pour les indépendants d’ici fin 2023. 315 La Cour a examiné les données de la Cnam ainsi que les procédures détaillées des CPAM des Alpes-Maritimes, des Hauts-de-Seine, de la Mayenne, de Paris, et de la Caisse générale de sécurité sociale de Guyane. 316 Aucun rattrapage de ces contrôles n’est prévu par la Cnam. Ainsi, seuls 57 dossiers présentant des anomalies avec incidence financière ont été identifiés par les agents comptables des cinq caisses visitées.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -4214,7 +3972,6 @@ Le taux et les conditions de recours aux congés pathologiques, qui pourraient p
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 2 - Un suivi défaillant des congés pathologiques
 
@@ -4235,7 +3992,6 @@ Cette méconnaissance est regrettable, dans la mesure où les congés pathologiq
 [^319]: 319 Au périmètre des congés pris et terminés au sein d’une année civile donnée. 320 Les dépenses de congés pathologiques ne sont pas identifiées en tant que telles, et les durées correspondantes sont donc incluses dans les durées globales observées pour les congés de maternité. 321 Selon les échantillons réalisés par ces caisses pour la Cour, 13,6 % des congés de maternité sont suivis d’un arrêt maladie à Paris, et 10 % dans les Alpes-Maritimes.
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES DÉPENSES DE CONGÉS DE MATERNITÉ ET DE PATERNITÉ : DES DROITS ÉLARGIS, DES PROGRÈS DE GESTION NÉCESSAIRES
 
@@ -4253,7 +4009,6 @@ En outre, bien que les congés pathologiques postnatals soient indemnisés comme
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4276,7 +4031,6 @@ La Cour formule ainsi les recommandations suivantes :
 \26. aligner la durée des droits relatifs au congé d’adoption et au congé pathologique des non-salariés sur celle des salariés (ministère des solidarités, de l’autonomie et des personnes handicapées).
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre VII
 
@@ -4288,7 +4042,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4303,7 +4056,6 @@ Depuis 2020, la lutte contre les fraudes aux prestations a été relancée (I). 
 [^324]: 324 À l’inverse, les personnes qui remplissent les conditions pour bénéficier de prestations n’en demandent pas systématiquement l’attribution. Ce non-recours est difficile à évaluer et son intensité varie selon les prestations. 325 Cour des comptes, La lutte contre les fraudes aux prestations : des progrès trop lents, un changement d’échelle indispensable, communication à la commission des affaires sociales du Sénat, 8 septembre 2020. 326 Rapport n° 2485 de M. Pascal Brindeau, fait au nom de la commission d’enquête relative à la lutte contre les fraudes aux prestations sociales, présidée par M. Patrick Hetzel, septembre 2020.
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4327,7 +4079,6 @@ Montant des pénalités financières : 39 M€ en 2022.
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### I - Une relance de la lutte contre les fraudes aux prestations sociales à confirmer
 
@@ -4344,7 +4095,6 @@ Depuis 2008, les organismes de sécurité sociale sont dotés des mêmes prérog
 [^328]: 328 En application de dispositions réglementaires, sept jours ouvrés au plus, au-delà desquels les caisses d’assurance maladie doivent verser une pénalité. 329 Le droit de communication permet d’obtenir, auprès d’administrations ou d’entreprises comme les banques, les fournisseurs d’énergie et les opérateurs de téléphonie, sans que s’y oppose le secret professionnel, notamment bancaire, les informations nécessaires au contrôle de l’authenticité des documents fournis et de l’exactitude des déclarations faites en vue de l’attribution de droits ou de prestations.
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4366,7 +4116,6 @@ Selon le décret d’application331, si le titulaire d’un NIA ne fournit pas d
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Par ailleurs, les données de l’application de gestion des dossiers des ressortissants étrangers en France (Agdref) du ministère de l’intérieur consultables par les organismes sociaux ont été enrichies (situation familiale, existence d’une demande de renouvellement de titre de séjour et adresse de résidence). En 2023, les organismes de protection sociale auront accès aux pièces justificatives soumises à l’appui des demandes de titre de séjour.
 
@@ -4383,7 +4132,6 @@ En 2021, la branche vieillesse du régime général a versé 3,8 Md€ de pensio
 Comme elle s’y était engagée, la Cnav a expérimenté début 2021 la convocation d’assurés très âgés (80 ans et plus) résidant en Algérie au guichet de la banque qui verse les prestations. 472 assurés, sélectionnés en fonction de certains critères, ont ainsi été convoqués. 39 assurés, ayant 89 ans en moyenne, n’ont pas répondu à la convocation ; leurs paiements ont été suspendus. Compte tenu de l’étroitesse de l’échantillon, ces résultats ne peuvent être extrapolés à la population des personnes âgées de 80 ans et plus. Ils font néanmoins apparaître l’intérêt d’une extension de cette nouvelle modalité de contrôle à un nombre accru de dossiers.
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4403,7 +4151,6 @@ L’existence de plusieurs cartes Vitale au nom d’un même assuré peut facili
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 L’utilisation de la carte Vitale est subordonnée à la validité des droits de l’assuré. En pratique, si l’assurance maladie a fermé les droits, une tentative d’utilisation dans une pharmacie entraîne l’invalidation de la carte. En revanche, la carte peut toujours être utilisée auprès d’un autre professionnel de santé, si ce dernier ne vérifie pas les droits de l’assuré sur le service ADR de l’assurance maladie334. L’enjeu financier correspondant est limité : en 2022, l’assurance maladie a réglé 6,6 M€ de frais de santé au titre de cartes en fin de vie, pour lesquelles les droits avaient été fermés, ce qui représente moins de 0,01 % de ses règlements.
 
@@ -4418,7 +4165,6 @@ Selon ses promoteurs, la carte biométrique, physique ou dématérialisée, doit
 [^334]: 334 Ce service permet à un professionnel de santé, via son logiciel de facturation, d’obtenir les informations relatives aux droits d’un bénéficiaire de soins. 335 Fin 2022, 114 professionnels de santé étaient équipés d’un procédé de lecture de la carte APcV, 6 430 assurés avaient activé ApCV et 157 feuilles de soins avaient été facturées à l’assurance maladie sous ce format.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4442,7 +4188,6 @@ La direction de la sécurité sociale (DSS) et les organismes nationaux du régi
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 2 - Une intervention renforcée de l’instance de coordination interministérielle sur la fraude aux prestations sociales
 
@@ -4453,7 +4198,6 @@ La Micaf joue un rôle d’impulsion et de coordination des acteurs publics dans
 [^337]: 337 La Micaf a été créée par le décret n° 2020-872 du 15 juillet 2020. 338 Police, gendarmerie, administrations préfectorale, fiscale, douanière et du travail. 339 Chaque groupe est copiloté par la Micaf et une administration. Cinq Gonaf concernent pour partie les prestations sociales : la fraude documentaire et à l’identité, la fraude à la résidence (la DSS est en chef de file), les fraudes fiscales et sociales commises via des sociétés éphémères frauduleuses, l’adaptation des moyens d’enquête aux enjeux du numérique et le recouvrement des créances en matière de fraude aux finances publiques.
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4477,7 +4221,6 @@ Dans la feuille de route qu’ils ont adressée au directeur de la sécurité so
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Depuis 2010, la Cnaf établit selon une méthodologie solide une estimation périodique341 du montant des fraudes aux prestations légales (2,8 Md€ en 2021), qui sont principalement concentrées sur le revenu de solidarité active (RSA), la prime d’activité et les aides au logement. En revanche, la démarche est nouvelle pour la Cnam, qui s’était jusque-là refusée à estimer la fraude. La Cnav a dû engager à nouveau une estimation, après une première tentative en 2011 tenue pour infructueuse.
 
@@ -4494,7 +4237,6 @@ Les méthodes employées par la Cnam pour estimer les fraudes commises par les p
 [^341]: 341 Cette estimation n’est plus annuelle, comme elle l’était à l’origine. 342 Nombre réduit de professionnels contrôlés, forte hétérogénéité en conséquence des montants de préjudices constatés et absence de restitution de données importantes par
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4518,7 +4260,6 @@ l’outil de reporting des contrôles, comme le sont l’indication des contrôl
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Une estimation des fautes et des fraudes par la Cnav à fiabiliser
 
@@ -4537,7 +4278,6 @@ Malgré les limites qui les affectent, les estimations disponibles font apparaî
 Selon l’estimation la plus récente, la fraude aux prestations légales versées par les CAF s’élevait en 2020 entre 2,5 et 3,2 Md€, soit entre 3,1 %
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4547,10 +4287,8 @@ et 4,0 % du montant des prestations (entre 8,2 % et 11,8 % pour le RSA et entre 
 
 Pour les six estimations disponibles de l’assurance maladie, les préjudices liés à des fraudes et à des fautes atteignent en cumul entre 1,1 et 1,3 Md€. Au regard du poids financier des prestations pour lesquelles les fraudes et fautes ne sont pas encore estimées, cela laisse augurer un préjudice global pour l’assurance maladie très largement supérieur. L’application d’une simple règle de trois aux montants déjà estimés conduit, pour le régime général, à un montant de fraudes et de fautes à l’assurance maladie de l’ordre de 3,8 à 4,5 Md€. Toutefois, seule l’extension des travaux d’estimation à l’ensemble du champ des prestations (hors forfaits aux professionnels de santé et dotations aux établissements) et l’analyse critique des méthodes utilisées permettra de disposer d’une évaluation rigoureuse des montants en jeu.
 
-###### Tableau n° 22 : estimations disponibles des fraudes aux prestations
-
 <!-- tableau id=p233-t377 pages=233 -->
-Tableau n° 22 : estimations disponibles des fraudes aux prestations
+- **Titre** : Tableau n° 22 : estimations disponibles des fraudes aux prestations
 
 |  | Montant estimé des fraudes et des fautes | En % du montant des dépenses concernées | Montant détecté de fraudes et de fautes | % détecté du montant estimé de fraudes et de fautes |
 | --- | --- | --- | --- | --- |
@@ -4562,13 +4300,12 @@ Tableau n° 22 : estimations disponibles des fraudes aux prestations
 | ›››› Pharmaciens (2018-2019) | 91 M€ à 105 M€ | 0,5 à 0,6 % | 4,3 M€ (2019) 4,7 M€ (2018) | 8,8 à 10,8 % |
 | ››››› Transport de patients (2018-2019) | 145 M€ à 177 M€ | 3,9 à 4,9 % | 6,9 M€ (2019) 12,3 M€ (2018) | 4,8 à 6,9% |
 | ›››› Retraite (2020) | 100 M€ à 400 M€ | 0,1 à 0,3 % | 19,7 M€ | 4,9 à 19,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations de la Cnaf (fraudes, pas de constatation de fautes) de la Cnam (fraudes et fautes) et de la Cnav (fraudes et fautes) Note de lecture : l’année indiquée entre parenthèses est celle sur laquelle portent l’estimation et la détection des fraudes et des fautes.
+- **Source** : Cour des comptes d’après les informations de la Cnaf (fraudes, pas de constatation de fautes) de la Cnam (fraudes et fautes) et de la Cnav (fraudes et fautes) Note de lecture : l’année indiquée entre parenthèses est celle sur laquelle portent l’estimation et la détection des fraudes et des fautes.
+<!-- /tableau -->
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Comme le montre la dernière colonne du tableau précédent, seule une faible partie du montant estimé des préjudices liés à des fraudes ou à des fautes est détectée par les contrôles des caisses de sécurité sociale après versement des prestations (11 % pour les prestations versées par les CAF et entre 1 % et 11 % pour les frais de santé réglés par l’assurance maladie).
 
@@ -4585,7 +4322,6 @@ Le manque de rigueur dans les modalités de règlement des actes, séjours, bien
 Pour régler les professionnels et les établissements en tiers payant (soit 96 % des dépenses de prise en charge de frais de santé en 2021), l’assurance maladie utilise une application informatique ancienne dont le paramétrage en vigueur ne bloque qu’une part très limitée des factures qui contreviennent aux interdictions de cumul ou d’association de certains actes médicaux ou paramédicaux fixées par les nomenclatures tarifaires.
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4607,7 +4343,6 @@ La dématérialisation des ordonnances médicales344 peut permettre de prévenir
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Depuis mai 2022, l’ensemble des médecins et pharmaciens peuvent utiliser un service d’ordonnance numérique des médicaments mis à leur disposition par l’assurance maladie, à condition de disposer d’un logiciel « référencé Ségur » dont elle finance l’équipement (jusqu’à fin avril 2023). En outre, le forfait structure345 versé par l’assurance maladie aux médecins intègre une incitation à son utilisation. L’utilisation généralisée de l’ordonnance numérique d’ici 2024 apparaît cependant incertaine au vu du nombre réduit d’utilisateurs du service (en septembre 2022, 259 médecins et 76 pharmacies). Une incertitude identique affecte l’ordonnance numérique des transports de patients : en 2021, seul un médecin libéral sur dix (20 672) a utilisé au moins ponctuellement le service de prescription en ligne (SPEi) ouvert en 2017 ; les établissements effectuent quant à eux très peu de prescriptions en ligne, alors que 60 % des transports de patients correspondent à un trajet entre le domicile et un établissement.
 
@@ -4622,7 +4357,6 @@ Afin de limiter les déclarations à effectuer par les bénéficiaires des prest
 [^345]: 345 Le montant de cette aide à l’organisation et à l’informatisation du cabinet médical dépend de l’atteinte de certains objectifs. L’avenant 9 à la convention médicale du 31 juillet 2021 a prévu pour l’année 2023 une incitation de 280 € à l’usage de l’ordonnance numérique (sur un forfait de 9 975 € au plus).
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4642,7 +4376,6 @@ Il serait cependant préférable que les données du DRM ne soient pas injectée
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 3 - Les départs non déclarés à l’étranger
 
@@ -4663,7 +4396,6 @@ Pour appréhender plus largement les situations d’allocataires qui, ne résida
 Pour fiabiliser la population des assurés d’âge actif, la Cnam devrait demander à accéder à la base Class, en cours de création par l’Acoss et le ministère du travail, qui centralisera l’ensemble des informations recueillies par les administrations françaises sur les détachements de salariés en France et sur les autres événements relatifs aux mobilités internationales, notamment le travail transfrontalier.
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4687,7 +4419,6 @@ En novembre 2022, le dispositif technique (interface informatique ou API) permet
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### B - À renforcer, des ressources à redimensionner
 
@@ -4706,7 +4437,6 @@ La Cnam affiche l’objectif d’accroître significativement le montant des pr�
 [^353]: 353 Dont 69 M€ au titre d’actions de contrôle visant les honoraires facturés par des professionnels de santé au titre d’actes et de prestations liés à la crise sanitaire.
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4724,7 +4454,6 @@ Les établissements de santé restent aujourd’hui la seule catégorie de bén�
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Pour leur part, les contrôles effectués par les CPAM sur les factures émises par les professionnels de santé continuent à porter sur une fraction minime de ces dernières (en 2022, 3,2 % des factures des masseurs kinésithérapeutes, 4,2 % de celles des infirmiers, 4,2 % de celles des transporteurs sanitaires et des taxis conventionnés, 2 % de celles des pharmaciens et 1,7 % de celles des médecins). Augmenter le nombre de contrôles est indispensable afin de mettre en échec les surfacturations répétées de certains professionnels de santé au regard de leur activité réelle et d’accroître la part des montants de préjudices estimés qui est mise en recouvrement.
 
@@ -4735,16 +4464,13 @@ Comme le montre le tableau suivant, l’efficience croissante des contrôles a p
 [^354]: 354 Voir chapitre III du présent rapport.
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
 243
 
-###### Tableau n° 23 : nombre et résultats des contrôles des CAF
-
 <!-- tableau id=p243-t198 pages=243 -->
-Tableau n° 23 : nombre et résultats des contrôles des CAF
+- **Titre** : Tableau n° 23 : nombre et résultats des contrôles des CAF
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -4760,9 +4486,9 @@ Tableau n° 23 : nombre et résultats des contrôles des CAF
 | Nombre | 44 897 | 48 754 | 36 917 | 43 208 | 48 692 |
 | Montant (M€) | 305 | 324 | 255 | 309 | 351 |
 | En % de (*) | 43 | 41 | 32 | 41 | 40 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la Cnaf
+- **Source** : Cour des comptes d’après les données de la Cnaf
+<!-- /tableau -->
 
 Bien qu’en hausse en 2022, les montants d’indus détectés et qualifiés de frauduleux par les CAF n’entament qu’à la marge la fraude qui a augmenté au regard des deux dernières estimations de la Cnaf (2,8 Md€ en 2021, contre 2,3 Md€ en 2019). De fait, les contrôles sur place, les plus approfondis355, n’ont couvert en 2022 que 3 % des 3,1 millions de foyers bénéficiaires du RSA, prestation la plus fraudée. En accroître le nombre est indispensable afin de réduire l’étendue des fraudes au RSA, qui affectent un euro sur dix et un allocataire sur sept selon l’estimation de la Cnaf.
 
@@ -4772,7 +4498,6 @@ Le nombre de dossiers contrôlés par les caisses de retraite dans le cadre de l
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Accroître le montant des indus frauduleux ou fautifs détectés356 nécessite d’étendre les contrôles.
 
@@ -4789,7 +4514,6 @@ Lutter plus efficacement contre les fraudes aux prestations nécessite ainsi d�
 [^356]: 356 25 M€ en 2022 contre 23 M€ en 2019. 357 À titre d’illustration, les contrôles sur place effectués en 2021 par les CAF ont permis de détecter des indus ou des rappels pour 70 % des allocataires concernés.
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4811,7 +4535,6 @@ Mettre en recouvrement une part accrue des préjudices imputables à des fraudes
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Or, compte tenu des délais de réalisation des contrôles, les CPAM
 
@@ -4828,7 +4551,6 @@ En 2011, les organismes de sécurité sociale ont conclu une convention avec l�
 [^358]: 358 Les données de facturation par assuré sont conservées sur deux années et un trimestre, mais une requête peut permettre de les récupérer sur une durée plus longue.
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4850,7 +4572,6 @@ Les CPAM peuvent aussi engager une procédure de déconventionnement à l’enco
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Des possibilités renforcées de déconventionnement
 
@@ -4867,7 +4588,6 @@ La Cnam prévoit la mise en œuvre d’une action pédagogique à l’égard des
 [^362]: 362 Décret n° 2020-1465 du 27 novembre 2020 pris pour l’application de dispositions législatives datant de 2007. 363 Huit fois le plafond mensuel de la sécurité sociale, soit 29 328 € en 2023. 364 En 2022, 5,4 % des allocataires des CAF pour lesquels une fraude a été constatée ont récidivé.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA LUTTE CONTRE LES FRAUDES AUX PRESTATIONS SOCIALES : UNE ACTION PLUS DYNAMIQUE À RENFORCER ENCORE
 
@@ -4885,7 +4605,6 @@ La Cour réaffirme, par conséquent, les recommandations qu’elle a formulées 
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Elle formule de surcroît les quatre recommandations suivantes :
 
@@ -4898,14 +4617,12 @@ Elle formule de surcroît les quatre recommandations suivantes :
 \30. afin de réduire notablement les fraudes non détectées, porter dès 2024 le nombre de contrôles a posteriori à un niveau plus élevé que celui de 2019, antérieur à la crise sanitaire (ministère du travail, du plein emploi et de l’insertion, ministère de la santé et de la prévention, ministère des solidarités, de l’autonomie et des personnes handicapées, ministère l'économie, des finances et de la souveraineté industrielle et numérique, Cnaf, Cnam et Cnav).
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 # Troisième partie
 
 # Des évolutions nécessaires
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre VIII
 
@@ -4915,7 +4632,6 @@ Elle formule de surcroît les quatre recommandations suivantes :
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4930,7 +4646,6 @@ La mise en œuvre de la maîtrise médicalisée est délicate et le chiffrage de
 [^365]: 365 Code de la santé publique (CSP), art. R. 4127-32. 366 L’Objectif national de dépenses d’assurance maladie (Ondam) est un objectif de dépenses à ne pas dépasser en matière de soins de ville et d’hospitalisation dispensés dans les établissements privés ou publics, et dans les centres médico-sociaux. Il a été créé par ordonnance en 1996 et est fixé chaque année par le Parlement, dans la loi de financement de la sécurité sociale (LFSS). 367 CSP, art. L. 162-2-1.
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -4952,7 +4667,6 @@ Dans ce cadre, la maîtrise médicalisée vise à supprimer les dépenses liées
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 2 - Une conception qui a évolué au fil du temps
 
@@ -4967,7 +4681,6 @@ Aujourd’hui, la maîtrise médicalisée tend à être placé au second plan pa
 [^371]: 371 Rapport sur la sécurité sociale, Cour des comptes, 1997. 372 L’accord de bon usage des soins était un engagement collectif pour l’optimisation des pratiques, apparu dans la loi de financement de la sécurité sociale pour 2000. Fixé par les partenaires conventionnels, il intégrait un objectif d’évolution des pratiques médicales. Chaque convention nationale conclue avec les professionnels de santé devait comporter au moins un tel accord mais aucune pénalité n’était prévue en cas d’absence de résultat. 373 Introduite par la convention médicale de 2011, la Rosp consiste à accorder une rémunération supplémentaire aux médecins acceptant de faire évoluer leurs pratiques sur certains critères aussi bien médicaux qu’économiques. 374 Loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie. 375 La direction générale de la santé (DGS) y inclut également la réduction des déchets d’activité de soin à risque infectieux (Dasri).
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -4987,7 +4700,6 @@ La maîtrise médicalisée constitue, par construction, un outil de maîtrise de
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Ces actions, qui devront être évaluées dans la durée, ne doivent
 
@@ -5004,7 +4716,6 @@ La Cour rend compte, dans le présent chapitre, de la mise en œuvre de la maît
 En s’attaquant aux inefficiences du système de santé, sans rationner les soins, la régulation par la maîtrise médicalisée se veut a priori plus acceptable par l’ensemble des parties prenantes. Cependant, sauf exceptions telles que les prescriptions dont la prise en charge est soumise à accord
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5022,7 +4733,6 @@ Les mesures se concentrent sur le champ des médicaments, soit pour en limiter l
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Dans sa conception actuelle, la maîtrise médicalisée ne concerne que de manière secondaire les dispositifs médicaux388, les arrêts de travail389, certaines pathologies et les transports sanitaires, et encore moins les dépenses hospitalières. Ce champ restreint ne signifie pas que l’assurance maladie ne s’intéresse pas au bien-fondé et à la réduction de ces dépenses ; elle s’y emploie selon l’approche différente, et plus englobante, de la gestion du risque (cf. infra).
 
@@ -5035,7 +4745,6 @@ De même, au début des années 2010, les pouvoirs publics ont cherché à rédu
 [^388]: 388 Les dispositifs médicaux vont des consommables (pansements, masques chirurgicaux…) aux implants (prothèses cardiaques, stents…), en passant par des équipements (lits médicaux, fauteuils roulants, respirateurs…). Cf. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale 2020, chapitre VI « La régulation des dépenses de dispositifs médicaux : des actions de maîtrise à accentuer ». 389 Actions menées en direction de 7 000 médecins fortement prescripteurs, 7 000 très fortement prescripteurs et de 700 à 1 000 sur-prescripteurs, Cour des comptes, rapport d’application des lois de financement de la sécurité sociale 2019, chapitre III « Les indemnités journalières : des dépenses croissantes pour le risque maladie, une nécessaire maîtrise des arrêts de travail ». 390 L’antibiorésistance résulte de la sélection naturelle des souches de bactéries résistantes aux traitements antibiotiques ; ces catégories de bactéries, par définition plus résistantes, mettent en échec les traitements. 391 ANSM, « État des lieux de la consommation de benzodiazépines en France », avril 2017.
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5055,7 +4764,6 @@ L’assurance-maladie a consacré, en 2021, 1 094 équivalents-temps plein (ETP)
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### B - Des objectifs ambitieux, des résultats incertains
 
@@ -5063,24 +4771,21 @@ L’assurance-maladie a consacré, en 2021, 1 094 équivalents-temps plein (ETP)
 
 Un objectif d’économies de 700 M€ à 800 M€ est assigné chaque année à l’assurance maladie au titre de la maîtrise médicalisée, en tant que composante de la démarche plus globale de gestion du risque, ce qui représente près de 20 % du total des économies programmées lors de la construction de l’Ondam. Un rôle significatif demeure donc assigné à la maîtrise médicalisée dans le programme d’économies à réaliser394, même si l’objectif peut paraître limité, rapporté au montant de 12 à 18 Md€ des prescriptions estimées non pertinentes en ville (20 à 30 %395 de 60 Md€396).
 
-###### Tableau n° 24 : objectif d’économies intégré dans la construction de l’Ondam (en M€)
-
 <!-- tableau id=p262-t360 pages=262 -->
-Tableau n° 24 : objectif d’économies intégré dans la construction de l’Ondam (en M€)
+- **Titre** : Tableau n° 24 : objectif d’économies intégré dans la construction de l’Ondam (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Économies attendues | 3 185 | 3 410 | 4 050 | 4 165 | 3 830 | 4 185 | 3 995 | SO |
 | dont MM | 700 | 700 | 700 | 730 | 740 | 735 | 775 | 775 |
 | % | 22,0 % | 20,5 % | 17,3 % | 17,5 % | 19,3 % | 17,6 % | 19,4 % | SO |
-<!-- /tableau -->
 
-Source : PLFSS, annexes n° 9 (2015 et 2016) et n° 7 (2017 à 2022) pour le total attendu – PLFSS, annexe n° 1 pour les économies de maîtrise médicalisée et données DSS pour les années 2020 à 2022 Note : MM : maîtrise médicalisée ; SO : sans objet du fait de la crise sanitaire (pas d’objectif affiché et méthode de construction de l’Ondam modifiée – cf. encadré).
+- **Source** : PLFSS, annexes n° 9 (2015 et 2016) et n° 7 (2017 à 2022) pour le total attendu – PLFSS, annexe n° 1 pour les économies de maîtrise médicalisée et données DSS pour les années 2020 à 2022 Note : MM : maîtrise médicalisée ; SO : sans objet du fait de la crise sanitaire (pas d’objectif affiché et méthode de construction de l’Ondam modifiée – cf. encadré).
+<!-- /tableau -->
 
 [^394]: 394 Certains outils de régulation (demande d’accord préalable, protocole « prix-volume » en biologie, protocole « radiologie », maîtrise des volumes de médicaments biosimilaires) ne sont pas comptabilisés dans la maîtrise médicalisée, notamment pour éviter des doubles comptes d’économies avec le champ des mesures de contrôle et de lutte contre la fraude, bien qu’ils participent de la même logique. D’autres qui relèvent de mesures incitatives telles que la Rosp ou les actions de prévention, ne sont pas plus retenues dans la comptabilisation des économies du plan Ondam. 395 20 à 30 % de prescriptions des actes médicaux ne seraient pas pertinents si l’on en croit la stratégie nationale de santé. Ce chiffrage demeure toutefois peu documenté et résulte d’une étude Odoxa pour la Fédération hospitalière de France : La pertinence des actes et examens médicaux (2017), même si l’OCDE a pu estimer, dans un rapport publié en 2017 et intitulé « Lutter contre le gaspillage dans les systèmes de santé » que, dans les pays membres, « près d’un cinquième des dépenses de santé apportent une contribution nulle, ou très limitée, à l’amélioration de l’état de santé de la population ». 396 Avant la pandémie de covid 19, les prescriptions étaient à l’origine d’environ 60 Md€ de dépenses dans le sous-objectif ville de l’Ondam : 11,8 Md€ (20 %) d’honoraires paramédicaux, 3,8 Md€ (5 %) de dépenses de laboratoires, 4,2 Md€ (7 %) de transports, 28,8 Md€ (48 %) de produits de santé, 11,7 Md€ (20 %) d’indemnités journalières (rapport de la Commission des comptes de la sécurité sociale publié en 2019).
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5092,10 +4797,8 @@ Le chiffrage des économies envisagées ne repose pas sur une simulation ou sur 
 
 L’assurance maladie produit, chaque année, un tableau affichant le montant des économies considérées comme réalisées grâce à la maîtrise médicalisée, détaillées par type de dépense.
 
-###### Tableau n° 25 : taux de réalisation des économies attendues sur la dépense au titre de la maîtrise médicalisée (M€)398
-
 <!-- tableau id=p263-t406 pages=263 -->
-Tableau n° 25 : taux de réalisation des économies attendues sur la dépense au titre de la maîtrise médicalisée (M€)398
+- **Titre** : Tableau n° 25 : taux de réalisation des économies attendues sur la dépense au titre de la maîtrise médicalisée (M€)398
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -5108,15 +4811,14 @@ Tableau n° 25 : taux de réalisation des économies attendues sur la dépense a
 | dont IJ | 54 | 24 | 0 | 0 | 53 |
 | Objectif | 700 | 700 | 700 | 730 | 740 |
 | Taux d’atteinte | 85 % | 65 % | 101 % | 65 % | 51 % |
-<!-- /tableau -->
 
-Source : PLFSS, Annexe n° 1 Note : DM : dispositifs médicaux ; IJ : indemnités journalières Le taux d’atteinte des objectifs de maîtrise médicalisée se révèle très variable d’une année à l’autre et toujours inférieur aux attentes, à l’exception de l’année 2017, avec un point bas observé en 2019.
+- **Source** : PLFSS, Annexe n° 1 Note : DM : dispositifs médicaux ; IJ : indemnités journalières Le taux d’atteinte des objectifs de maîtrise médicalisée se révèle très variable d’une année à l’autre et toujours inférieur aux attentes, à l’exception de l’année 2017, avec un point bas observé en 2019.
+<!-- /tableau -->
 
 [^397]: 397 L’annexe n°7 au PLFSS pour 2022 se bornait, ainsi, à indiquer que le niveau retenu était proche « du rendement attendu, en 2022, des actions qu’il [lui] appartient de mener en matière de maîtrise médicalisée et pris en construction de l’Ondam [à] 775 M€ » . 398 La crise sanitaire s’est traduite par la suspension des actions de maîtrise médicalisée en raison d’une réorientation du réseau de l’assurance maladie et des ARS vers le traçage des personnes ayant été en contact avec des personnes contaminées par le virus. Aucun objectif d’économie ne leur a donc été assigné à ce titre en 2020, ni en 2021. 399 Les médicaments représentent, selon les années, de 48 % à 69 % des économies annoncées.
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 En outre, les montants d’économies doivent être lus avec réserve, dans la mesure où ils reposent sur des approximations du même ordre que celles utilisées pour la définition des objectifs. L’annexe n° 1 du PLFSS pour 2022 expose ainsi que les économies imputables à la maîtrise médicalisée des dépenses de santé résultent de la différence entre « le montant tendanciel », c’est-à-dire le « montant qui aurait été réalisé sans intervention de l’assurance maladie », et « le montant observé des dépenses d’assurance maladie ». Le raisonnement est fragile, dès lors qu’aucun élément précis n’est communiqué à l’appui des chiffres pour expliquer, d’une part, comment le « tendanciel » est estimé, d’autre part, comment est évaluée la part des économies imputable aux actions de maîtrise médicalisée.
 
@@ -5129,7 +4831,6 @@ Or, seul peut être observé le montant des dépenses exécutées. Ce montant in
 [^400]: 400 La « réserve prudentielle », c’est-à-dire la mise en réserve d’un pourcentage des dotations prévues dans l’année pour les établissements publics de santé, a ainsi servi de variable d’ajustement, de 2014 à 2016, faisant peser sur les dépenses hospitalières les aléas de la régulation par la maîtrise médicalisée.
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5149,7 +4850,6 @@ Il appartient aujourd’hui aux CPAM, afin de respecter leur objectif, de mettre
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Carte n° 2 : écart observé, selon les régions, entre les objectifs de dépense fixés et les résultats obtenus
 
@@ -5164,7 +4864,6 @@ Le chiffrage des économies prévues, d’une part, et des économies réalisée
 Malgré trente années de maîtrise médicalisée, avec une consommation de médicaments par habitant et par an dans la moyenne des pays de l’OCDE (589 $ en 2021), la France reste éloignée des pays les plus frugaux (301 $ pour le Danemark, 419 $ pour les Pays-Bas), ce qui, ramené à la population consommante française, représente un écart de l’ordre de 11 à 19 Md€. Pour les rejoindre, il convient de surmonter les obstacles qui s’opposent à l’efficacité de cet outil de maîtrise et de réviser profondément sa conception.
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5186,7 +4885,6 @@ En premier lieu, la maîtrise médicalisée s’appuie essentiellement sur l’a
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Le contrat d’amélioration de la qualité et de l’efficience des soins (Caqes) : un outil à destination de l’hôpital laissé en jachère
 
@@ -5203,7 +4901,6 @@ En deuxième lieu, les principales économies affichées ont reposé jusqu’ici
 [^405]: 405 Pour entrer en application, cet outil qui permettra à l’ARS, au terme d’une période de deux années, de procéder à un abattement forfaitaire du tarif national considéré, nécessite un arrêté précisant la liste des actes, prestations et prescriptions concernés ; cet arrêté n’était toujours pas publié à la clôture de la présente enquête. 406 Instruction interministérielle n° DSS/MCGR/DGOS/2021/170 du 27 juillet 2021 relative au contrat d’amélioration de la qualité et de l’efficience des soins (Caqes). 407 La Cnam cite notamment, dans ses rapports au ministre chargé de la sécurité sociale et au Parlement sur l’évolution des charges et produits de l’assurance maladie, les médicaments inhibiteurs des CDK 4 et 6 utilisés dans le traitement du cancer du sein, les anti-PCSK9 dans le traitement de traitement de l’hypercholestérolémie, ou les facteurs de croissance de la lignée blanche Granulocyte Colony Stimulating Factor (G-CSF) dans leur indication en prophylaxie des neutropénies chimio-induites.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5227,7 +4924,6 @@ Si, s’agissant des produits de santé, le nombre de recommandations apparaît 
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Plusieurs facteurs freinent cependant l’utilisation par les médecins des référentiels, en particulier s’agissant de ceux relatifs aux situations cliniques et aux parcours de soins : leur nombre insuffisant, leur obsolescence parfois rapide du fait des progrès de la connaissance, et la persistance de pratiques non conformes, très ancrées parce qu’anciennes.
 
@@ -5242,7 +4938,6 @@ Dans certains pays européens, comme le Danemark, ces données sont disponibles,
 [^410]: 410 C’est l’une des actions du chantier numérique Ma santé 2022. 411 Le diagnostic principal et ceux associés ne sont disponibles qu’en matière hospitalière. La séparation des données entre ville et hôpital pose en outre une difficulté dans la logique du parcours de soins, faute de réelle articulation entre les fichiers des professionnels (numéro RPPS) et ceux des établissements (numéro Finess), l’appariement des bases de données restant très complexe.
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5256,7 +4951,6 @@ L’absence de données relatives au diagnostic, étape initiale du processus de
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 S’agissant des données relatives au patient aujourd’hui non disponibles, le Collège de médecine générale, chargé notamment de contribuer à l’élaboration des bonnes pratiques en médecine générale, a élaboré en 2014 et mis à jour en 2022 une recommandation identifiant seize données sociales clé qui pourraient rendre plus pertinentes et ciblées la consultation et la prescription qui en découle415. Alors qu’elle pourrait contribuer à enrichir la connaissance de la santé de la population et à réduire les inégalités sociales qui peuvent lui être attachées, cette recommandation n’a pas été reprise par les pouvoirs publics.
 
@@ -5265,7 +4959,6 @@ Des progrès sont attendus de la prescription électronique416 en voie de déplo
 [^415]: 415 « Pourquoi et comment enregistrer la situation sociale d’un patient adulte en médecine générale ? Recommandations aux médecins généralistes de France », Groupe de travail universitaire et professionnel, Collège de médecine générale, novembre 2014 : date de naissance, sexe, adresse, statut par rapport à l’emploi, profession, assurance maladie, capacités de compréhension du langage écrit du patient, fait d’être en couple, nombre d’enfants à charge, fait de vivre seul, pays de naissance, niveau d’études, catégorie socioprofessionnelle Insee, fait de bénéficier de minima sociaux, conditions de logement et situation financière perçue. 416 Le Ségur de la santé a annoncé 1,4 Md€ pour le financement de la numérisation dans le domaine de la santé. 417 Celle-ci est prévue pour les médicaments d’ici à 2024 mais cela se révèle plus difficile pour les dispositifs médicaux (existence de lignes génériques) et plus encore pour les actes (infirmiers, masseurs-kinésithérapeutes…), faute de description suffisamment fine de leur contenu, même si l’assurance maladie assure y travailler sans qu’un calendrier ne soit toutefois arrêté.
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5285,7 +4978,6 @@ Selon le cadre technique qui sera retenu420, la prescription électronique pourr
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 La médicalisation des systèmes d’information, c’est-à-dire l’enrichissement des logiciels d’activité de soins et de facturation par les données médicales et les données du patient exploitables directement, bien qu’indispensable, demeure un chantier au long cours qui doit s’accompagner d’une sécurisation rigoureuse de données éminemment sensibles. À l’hôpital, la mise en place du programme de médicalisation des systèmes d’information (PMSI)422 a pris plus d’une dizaine d’années423. Il est toutefois sensiblement plus complexe.
 
@@ -5300,7 +4992,6 @@ Les prescriptions médicales y sont informatisées. Un registre commun des médi
 [^422]: 422 Le programme de médicalisation des systèmes d’information (PMSI) est un système de recueil de données pour l’ensemble des hospitalisations ayant lieu sur le territoire français avec, pour finalité, le financement des établissements de santé (tarification à l’activité sur la base de séjours hospitaliers) et l’organisation de l’offre de soins (planification). 423 Le PMSI a été évoqué pour la première fois en 1982 ; l’Agence technique de l’information sur l’hospitalisation (Atih), établissement public de l’État à caractère administratif placé sous la tutelle des ministres chargés de la santé, des affaires sociales et de la sécurité sociale, chargé de collecter les données du PMSI et de la gestion de celui-ci, a été créée en 2000.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA MAÎTRISE MÉDICALISÉE DES DÉPENSES DE SANTÉ : UNE RÉGULATION INABOUTIE
 
@@ -5320,7 +5011,6 @@ Il conviendrait ensuite, d’une part, d’accélérer la mise à jour de la nom
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -5339,7 +5029,6 @@ C’est pourquoi, la Cour formule les recommandations suivantes :
 \34. faire appliquer plus rigoureusement l’obligation pour le prescripteur de mentionner sur les ordonnances l’utilisation des médicaments en dehors du champ prévu par leur autorisation de mise sur le marché (« hors-AMM ») et encadrer plus précisément cette utilisation (durée, posologie… ) (ministère de la santé et de la prévention, Cnam, ANSM, HAS).
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre IX
 
@@ -5349,7 +5038,6 @@ C’est pourquoi, la Cour formule les recommandations suivantes :
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -5360,7 +5048,6 @@ La loi du 20 janvier 2014, tout en rappelant que les pensions de retraite dépen
 Le présent chapitre caractérise les écarts, en termes de carrière professionnelle et de salaire, qui conduisent les femmes à acquérir moins de droits à retraite, situation qu’aggravent les modalités d’acquisition des droits liés à l’emploi (I). Ces écarts sont atténués principalement par les droits liés aux enfants (plus de 20 Md€ de prestations) et les pensions de réversion (36 Md€), qui doivent cependant prendre davantage en compte les inégalités entre les femmes et les hommes tout en en permettant la maîtrise des dépenses (II).
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5382,7 +5069,6 @@ Il est mis en avant en matière de retraite depuis la loi de réforme du 9 novem
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 La loi du 20 janvier 2014 confère au conseil d’orientation des retraites (COR) et au comité de suivi des retraites (CSR), alors créé, un rôle spécifique. Le COR doit porter une attention particulière aux différences à la retraite entre les femmes et les hommes. Le CSR doit analyser la situation des femmes et des hommes en matière de retraite et ses recommandations doivent porter, parmi les mesures prioritaires de solidarité, sur l’égalité entre les femmes et les hommes. Force est de constater que, si les rapports annuels du COR comportent de nombreuses données sur l’équité entre les femmes et les hommes à la retraite, le CSR s’est très peu saisi du sujet.
 
@@ -5397,7 +5083,6 @@ Note de lecture : La pension de droit direct des femmes née en 1930 est en moye
 [^433]: 433 Total des pensions de base et complémentaires, y compris les dispositifs de solidarité (cf. II), mais hors pensions de réversion versées au décès du conjoint ou de l’ex-conjoint. 434 Ce champ est retenu par la suite et les données sont issues de la publication de la Drees, « les retraités et les retraites », édition 2022, sauf mention contraire. 435 La pension « en équivalent carrière complète » estime le montant de la pension dans l’hypothèse où la durée validée dans le régime correspond à la durée requise pour le taux plein, ce qui neutralise l’effet de durées différenciées de carrière.
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5417,7 +5102,6 @@ Or, la retraite des femmes est déjà actuellement d’environ trois ans et demi
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 #### B - Des situations encore inégales sur le marché du travail entre les femmes et les hommes
 
@@ -5438,7 +5122,6 @@ D’ici 2040441, les taux d’activité des femmes et des hommes augmenteraient,
 [^439]: 439 Sauf mention contraire, les données sont extraites du dossier suivant : Femmes et hommes : l’égalité en question , Insee Références, Édition 2022. 440 Moyenne des vingt-cinq meilleurs revenus annuels de la carrière, sous le plafond de la sécurité sociale, dans le régime général et dernier salaire hors primes perçu depuis au moins six mois pour les fonctionnaires. 441 Insee, Projections de la population active à l'horizon 2080, juillet 2022.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5456,7 +5139,6 @@ C’est pour les femmes de 25 à 49 ans, les plus directement concernées par la
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Le même type de constat est fait pour le travail à temps partiel. En 2021, parmi celles en emploi salarié, 39,7 % des mères de trois enfants ou plus dont le plus jeune était âgé de moins de trois ans y recouraient contre 24,6 % des femmes sans enfant. À l’inverse, la part des hommes salariés à temps partiel dépend peu du nombre d’enfants.
 
@@ -5477,7 +5159,6 @@ Dans le secteur privé, les femmes travaillent souvent dans des entreprises dont
 [^442]: 442 Plus précisément salaire en équivalent temps plein. 443 Insee Analyses n° 48, « Les trajectoires professionnelles des femmes les moins bien rémunérées sont les plus affectées par l’arrivée d’un enfant », octobre 2019. 444 Institut des politiques publiques, « Comprendre les inégalités de salaires entre femmes et hommes ».
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5499,7 +5180,6 @@ Les écarts de pensions entre les femmes et les hommes ne sont pas strictement p
 
 <!-- p. 286 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 1 - Des règles qui pénalisent les assurés à carrière courte et à bas salaires, généralement des femmes
 
@@ -5516,7 +5196,6 @@ Enfin, à l’âge d’ouverture des droits à la retraite, les femmes présente
 [^445]: 445 Insee, Économie et Statistique n° 441-442, « Les conséquences des profils individuels des revenus d’activité au long de la carrière sur le niveau des pensions de retraite », 2011. 446 Il y a sous revalorisation dans la mesure où les prix augmentent moins que les salaires sur longue période.
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5542,7 +5221,6 @@ Au régime général, l’effet du temps partiel sur la durée validée pour la 
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Dans la fonction publique, le calcul de la durée validée dans le régime est différent selon la nature du temps partiel : au prorata de la quotité de travail si le temps partiel est accordé sur autorisation (sous réserve des nécessités de service) et sur la base d’un temps plein s’il est de droit (jusqu’aux trois ans de son enfant, pour créer une entreprise, etc.). Le temps partiel de droit, spécifique à la fonction publique, n’a ainsi pas d’effet sur la retraite, alors que le temps partiel sur autorisation diminue la pension, d’environ 12 % pour dix années à mi-temps au lieu d’un temps plein.
 
@@ -5559,7 +5237,6 @@ Les indemnités journalières de maternité sont désormais prises en compte dan
 [^450]: 450 Avec l’accord de l’employeur qui devra également surcotiser sur la part employeur au régime général (article L. 351-15 du CSS) ; dans la limite d’une augmentation de la durée totale de service de quatre trimestres dans la fonction publique (article L. 11 bis du code des pensions civiles et militaires de retraite). 10 % des nouveaux retraités parmi les fonctionnaires de l’État en 2020 avaient surcotisé au moins une fois au cours de leur carrière. Le dispositif n’est pas suivi statistiquement au régime général.
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5581,16 +5258,13 @@ Pour la génération 1950, alors que la durée cotisée au titre de l’emploi �
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Fin 2016, selon la Drees454, l’ensemble des dispositifs de solidarité au sens large représentait 29,1 % des pensions de droit direct versées aux femmes, dont 50,2 % pour celles ayant eu trois enfants ou plus et 19,1 % pour les autres, contre 18,3 % de celles versées aux hommes. L’écart (près de 11 points) du poids de ces dispositifs dans les pensions de droit direct des hommes et des femmes résulte principalement des droits familiaux de retraite (écart de 10 points).
 
 Sans les dispositifs de solidarité, la pension moyenne de droit direct des femmes aurait été inférieure de 50 % à celle des hommes, et non de 42 % comme constaté.
 
-###### Tableau n° 26 : part des dispositifs de solidarité dans le total des pensions de droit direct tous régimes en 2016
-
 <!-- tableau id=p290-t331 pages=290 -->
-Tableau n° 26 : part des dispositifs de solidarité dans le total des pensions de droit direct tous régimes en 2016
+- **Titre** : Tableau n° 26 : part des dispositifs de solidarité dans le total des pensions de droit direct tous régimes en 2016
 
 | En % du total des pensions de droit direct | Femmes | Hommes |
 | --- | --- | --- |
@@ -5606,14 +5280,13 @@ Tableau n° 26 : part des dispositifs de solidarité dans le total des pensions 
 | ›› Autres majorations de durée (3) | 0,4 % | 1,4 % |
 | ›› Départs à taux plein pour invalidité ou inaptitude | 0,8 % | 0,5 % |
 | Total des dispositifs de solidarité | 29,1 % | 18,3 % |
-<!-- /tableau -->
 
-Notes : (1) Points et trimestres au titre de périodes de chômage, de maladie, de maternité ou d’invalidité ; (2) Catégories actives des fonctionnaires, départs pour handicap, pénibilité, etc. ; (3) Au titre de services insalubres, de campagnes militaires, etc. Source : Cour des comptes à partir des données de la Drees
+- **Note** : (1) Points et trimestres au titre de périodes de chômage, de maladie, de maternité ou d’invalidité ; (2) Catégories actives des fonctionnaires, départs pour handicap, pénibilité, etc. ; (3) Au titre de services insalubres, de campagnes militaires, etc. Source : Cour des comptes à partir des données de la Drees
+<!-- /tableau -->
 
 [^454]: 454 Les dossiers de la Drees n° 49 « Retraite : les dispositifs de solidarité représentent 22 % des pensions versées aux femmes et 12 % pour les hommes », février 2020. L’estimation a été réalisée sur la base de l’échantillon inter-régimes de retraités (EIR) de 2016, l’échantillon exploitable le plus récent qui recense les pensions de retraite versées par les différents régimes de retraite en décembre 2016.
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5637,7 +5310,6 @@ Les départs anticipés dans la fonction publique et les autres régimes spécia
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 3 - Des minima de pension majoritairement attribués aux femmes
 
@@ -5650,7 +5322,6 @@ Les bénéficiaires du minimum de pension du régime général (le « minimum co
 [^461]: 461 Ces points peuvent être utilisés, entre autres, pour majorer la durée d’assurance ou partir à la retraite à partir de 60 ans. 462 Travail de nuit, travail en équipes successives alternantes, travail répétitif, bruit, températures extrêmes et activités exercées en milieu hyperbare. 463 652,60 euros par mois pour une carrière complète au régime général en 2022. 464 Cour des comptes, « Les minima de pension de retraite : un système complexe à la logique devenue incertaine », déjà cité. 465 La majoration au minimum contributif, instaurée en 2004 et conditionnée par une durée minimale de 120 trimestres cotisés, a bénéficié jusqu’ici davantage aux hommes. Elle vaut 60,51 euros par mois, ce qui porte le montant majoré à 713,11 euros (+ 9,3 %).
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5668,7 +5339,6 @@ Les femmes sont, de fait, les premières à bénéficier des minima à destinati
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 4 - Des droits familiaux de retraite essentiels pour les mères, à simplifier et à harmoniser
 
@@ -5685,7 +5355,6 @@ Au total, les droits familiaux de retraite contribuent beaucoup à réduire les 
 [^469]: 469 Cour des comptes, « Les droits familiaux de retraite : des dispositifs à simplifier et à harmoniser », déjà cité. 470 Principales jurisprudences : Cour de justice de l’Union européenne (CJUE), 29 novembre 2001. Griesmar c/ ministère de l'économie, C-366/99 ; CJUE, 13 décembre 2001, Mouflin c/France, C-206/00 ; Cour de cassation, 2e chambre civile, 19 février 2009. 471 Cour des comptes, « Les droits familiaux de retraite : des dispositifs à simplifier et à harmoniser », déjà cité. La part des trois principaux droits familiaux (MDA, AVPF et majorations de pension) dans la masse des pensions de droit direct passerait de 6,7 % en 2016 à près de 10 % en 2040 (36 milliards d’euros constants).
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5707,7 +5376,6 @@ Les pensions de réversion consistent à reverser au conjoint ou à l’ex-conjo
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 1 - Des écarts de pension totale atténués par les pensions de réversion attribuées majoritairement à des femmes
 
@@ -5722,7 +5390,6 @@ En outre, plus d’un million de personnes, dont environ 574 000 résidant en Fr
 La part de la pension de réversion dans la pension totale des femmes se réduit (de 23 % en 2004 à 18 % en 2020), en relation principalement avec la hausse des pensions acquises grâce à leur activité professionnelle, et la réduction de l’écart de pension totale entre les femmes et les hommes au cours du temps résulte principalement des pensions de droit direct.
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5740,7 +5407,6 @@ Dans les pays européens examinés (Allemagne, Espagne, Italie, Pays-Bas, Danema
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Un niveau de vie à la retraite lié à la situation conjugale475
 
@@ -5755,7 +5421,6 @@ La raison est que les femmes divorcées ou célibataires actuellement à la retr
 [^475]: 475 COR, rapport annuel, septembre 2022. Le niveau de vie rapporte tous les revenus du ménage, y compris prestations sociales et après impôt, à sa taille exprimée en unités de consommation (cf. infra). 476 Seuil de pauvreté égal à 60 % du niveau de vie médian de l’ensemble de la population, soit 1 102 euros par mois en 2019. 477 Insee Première n° 1281, « Vivre en couple, la proportion de jeunes en couple se stabilise », février 2010. 478 « Retraites : droits familiaux et conjugaux », sixième rapport du COR, décembre 2008. Sur dix femmes, pour celles nées en 1930, une est restée célibataire, une a divorcé et les huit autres se sont mariées sans jamais divorcer ; pour celles nées en 1950, parties récemment à la retraite, une sera restée célibataire, trois auront divorcé (dont une se sera remariée à la retraite) et les six autres se seront mariées sans jamais divorcer ; pour celles nées en 1970, trois resteraient célibataires, trois se marieraient puis divorceraient (dont une serait remariée à la retraite) et quatre se marieraient sans jamais divorcer.
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5773,7 +5438,6 @@ L’objectif de maintien du niveau de vie du survivant est atteint par les dispo
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### L’appréciation du niveau de vie du conjoint survivant
 
@@ -5794,7 +5458,6 @@ Au régime général, si l’assuré décédé ne s’est jamais remarié, l’e
 [^484]: 484 En couple, son niveau de vie était égal à la pension de son mari, par exemple 1 500 €, divisée par 1,5, soit 1 000 € par UC. Une fois veuve, il est égal à la pension de réversion, soit la moitié de la pension du mari, ce qui correspond à 750 € par UC. 485 Si chaque conjoint a une pension de 1 500 €, le niveau de vie du couple était de 2 000 € par UC (3 000 € divisés par 1,5) ; celui de la veuve passe à 2 250 € par UC (1 500 € de pension de droit direct et 750 € de pension de réversion).
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LA RETRAITE DES FEMMES ET DES HOMMES : UNE RÉDUCTION DES ÉCARTS À POURSUIVRE
 
@@ -5814,7 +5477,6 @@ Dans tous les pays examinés, plus de 80 % des bénéficiaires de pension de ré
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -5829,7 +5491,6 @@ La loi de financement rectificative de la sécurité sociale pour 2023 portant r
 [^486]: 486 Selon l’exposé des motifs de la loi du 20 janvier 2014, « Le système de retraite n’a pas vocation à corriger toutes les inégalités. A minima, il doit éviter de les amplifier ». 487 Sous réserve de l’attribution d’une surcote aux assurés titulaires d’au moins un trimestre de majoration de durée d’assurance et disposant, un an avant l’âge légal de départ à la retraite, soit à 63 ans, du nombre de trimestres requis pour une pension à taux plein.
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre X
 
@@ -5839,7 +5500,6 @@ La loi de financement rectificative de la sécurité sociale pour 2023 portant r
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -5858,7 +5518,6 @@ Le régime de sécurité sociale des marins est caractérisé par des règles co
 [^488]: 488 Cour des comptes, 2020 : « Les mesures de soutien à la flotte de commerce ». Observations définitives S-2020-1719.
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -5886,7 +5545,6 @@ Source : Énim, Un régime dont les règles sont complexes, obsolètes et inéqu
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### I - Un régime dont les règles sont complexes, obsolètes et inéquitables
 
@@ -5901,7 +5559,6 @@ La part des cotisations sociales dans le financement du régime spécial des mar
 Source : Cour des comptes à partir de la synthèse des comptes de résultat de l’Énim
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -5921,7 +5578,6 @@ Au total, près de 40 % de l’effectif des marins affiliés à l’Énim relèv
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Ces constats illustrent l’obsolescence du tableau des fonctions des marins494 et des catégories qui en découlent, utilisées pour les seuls besoins du régime spécial : ainsi, 95 % des pensions servies par le régime en 2021 relèvent de cinq catégories seulement.
 
@@ -5940,7 +5596,6 @@ Les montants des salaires forfaitaires sont fixés chaque année par arrêté in
 [^494]: 494 Cet inventaire comprend des boulangers, bouchers, peintres, dactylos ou musiciens embarqués. 495 La direction générale de la mer, de la pêche et de l’aquaculture (DGAMPA) a proposé en 2008 aux représentants du secteur de réduire le nombre de catégories de vingt à huit a avec au total trente-six fonctions et deux critères (la jauge et la puissance du navire). Cette réforme, pourtant limitée, n’a pas abouti notamment du fait de réticences à voir le niveau des salaires forfaitaires augmenter pour certaines catégories. 496 Ce mode de rémunération consiste à partager le produit de la vente de la pêche déduction faite des frais communs nécessaires à l'exploitation du navire. 497 Les marins pêcheurs salariés bénéficient de deux garanties de rémunération : le smic annuel et une rémunération minimale en fonction du nombre de jours de mer.
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -5962,7 +5617,6 @@ En outre, les différents secteurs maritimes bénéficient de vingt dispositifs 
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 2 - Des avantages hors normes en matière de retraite
 
@@ -5977,7 +5631,6 @@ Les dépenses de retraite du régime spécial des marins sont financées en quas
 [^501]: 501 Parmi ces pensions, quatre sont des pensions de retraite stricto sensu, pour lesquelles l’âge de liquidation et le nombre d’années exigées sont différents. 502 Selon la formule suivante : SFR x NA x 2 % 503 La moitié des pensionnés bénéficie d’une majoration pour enfants. Celle-ci est de 5 % pour deux enfants, 10 % pour trois enfants, 15 % pour quatre enfants et plus. Cette dépense représente 42 M€ en 2021, la moyenne de bonification se situant à 10 %. 504 Les règles de liquidation de la pension offrent une option entre les trois dernières et les cinq meilleures années de la carrière en termes de catégorie. 505 Un changement important de catégorie peut résulter de l’obtention d’un nouveau brevet, ou d’un changement du type de navigation ou de taille du navire. 506 À hauteur de 799,4 M€ en 2021 via le programme 197 du budget de l’État, sachant que la compensation des exonérations de charge est prise en charge par le programme 205. Le total des subventions au titre de ces deux programmes est de 857 M€ en 2021. 507 Valeur instantanée de la prestation annuelle servie par le régime, obtenue par le versement d’un euro de cotisation.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -5997,7 +5650,6 @@ Enfin, 26 % des dépenses de pension de l’Énim sont imputables aux droits dé
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 3 - Un régime maladie aux archaïsmes défavorables aux assurés
 
@@ -6012,7 +5664,6 @@ Pour ce qui concerne les prestations en espèces (indemnités journalières), le
 [^513]: 513 Toutefois, un « complément de ressources » est versé par l’Énim en sus de l’indemnité journalière aux marins dont le contrat de travail prévoit le versement par l’employeur de l’indemnité de nourriture mentionnée à l’article L. 5542-24 du code des transports.
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -6050,7 +5701,6 @@ La ligne de service est un ensemble de données, caractérisant l’activité de
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Depuis 1953 et jusqu’en 2017, les rôles d’équipage contenant ces lignes de services devaient être déposés à la délégation maritime du littoral (DML)516 compétente. Cette formalité était nécessaire au départ du navire. Ces rôles d’équipage étaient généralement déposés sous forme manuscrite, les lignes de service étant ensuite saisies informatiquement par les services des affaires maritimes. Ceux-ci vérifiaient que l’armement du navire était conforme aux exigences de la sécurité517.
 
@@ -6061,7 +5711,6 @@ Ce système, bien qu’ancien519, était donc cohérent et reposait sur différe
 516 Les DML étaient dénommés « quartier des affaires maritimes » avant 2010. 517 La réglementation nationale ou internationale relative à la sécurité de la navigation prévoit l’effectif et les qualifications requises pour un navire et un type d’activité et de navigation données. 518 Le classement catégoriel du marin était réalisé en trois étapes par les services de l’Énim à partir de sa ligne de service. En premier lieu, la vérification des fonctions autorisées sur le navire en fonction de son type de navigation, de sa taille ou de sa puissance. Ensuite, la vérification de la fonction occupée. Enfin, le classement proprement dit en fonction du brevet possédé et de l’ancienneté du marin. Il existe une douzaine d’éléments qui influent sur le classement catégoriel pour une même fonction déclarée. 519 Certaines définitions tenant à la qualification du navire, par exemple le nombre de tonneaux, ne sont plus en usage dans la règlementation maritime internationale depuis 1969. Elles ont été remplacées à cette date par le système des UMS (universal measurement system) avec lequel la conversion n’est pas aisée car ce système ne mesure pas le volume mais de multiples caractéristiques du navire. D’autre part, la règlementation de l’Énim sur les brevets est restée figée dans les années 1990 alors que le droit des brevets a évolué en fonction du droit international, ce qui a conduit à une dichotomie croissante entre le classement catégoriel et les brevets attestés. 520 Ce régime était inchangé depuis 1942.
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -6083,7 +5732,6 @@ Les conséquences de la fin du contrôle a priori des rôles d’équipage n’o
 
 <!-- p. 316 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### L’absence quasi-totale de contrôle des recettes
 
@@ -6098,7 +5746,6 @@ L’Énim s’est engagé récemment dans une démarche d’identification de se
 [^522]: 522 Des montants comparables sont observés pour 2018 et pour 2020. 523 La cotation de ce risque a été mise à jour pour 2023. Il est désormais considéré comme « un risque fort » ayant un impact sur la liquidation des retraites pour un montant significatif. Cet ajustement est le résultat des échanges intervenus entre la Cour et l’Énim à l’occasion du contrôle des comptes et de la gestion, réalisé en 2022.
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -6116,7 +5763,6 @@ Ces défaillances du contrôle interne, de la gestion des risques et de la lutte
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### II - Une adaptation du régime de sécurité sociale des marins devenue inéluctable
 
@@ -6137,7 +5783,6 @@ Les travaux d’expression des besoins ont été effectués par l’Énim et le 
 [^526]: 526 Cette COG a été prolongée sur l’année 2021. 527 Au sein du bloc 40 qui contient les informations relatives au contrat de travail.
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -6159,7 +5804,6 @@ L’introduction de la DSN dans le secteur maritime s’est donc effectuée de m
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Une saisie des déclarations trop complexe
 
@@ -6176,7 +5820,6 @@ Elles n’ont toutefois pas suffi à assurer la qualité des données transmises
 [^530]: 530 Le bloc 30 contient les informations sur l’individu, le bloc 40 les informations sur son contrat de travail, le bloc 50 le salaire en base fiscale, le bloc 51 le salaire brut au sens social, le bloc 51 les autres rémunérations, le bloc 78 les différentes assiettes d’assujettissement à cotisation et le bloc 81 les différents taux et types de cotisations. 531 Ancienneté, brevets, propriétaire embarqué ou non, à terre rattaché à un navire ou non, etc. 532 Puissance du moteur, longueur, nombre de tonneaux, etc. 533 Pêche, commerce, outre-mer ou métropole, exposition au commerce international, etc. 534 Le service étant de date à date, il est impossible que le même jour figure dans deux lignes de service.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -6198,7 +5841,6 @@ L’accès de chacun des deux organismes aux informations de la DSN est donc clo
 
 <!-- p. 322 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Inversement, l’Urssaf est dans l’incapacité de contrôler l’assiette des cotisations à l’échelle d’un affilié ou d’un employeur. Jusqu’à récemment, elle n’avait en effet pas accès à ces informations, qui se situent dans des blocs de données de la DSN distincts de ceux qu’elle exploite536. Au demeurant, quand bien même l’Urssaf y a désormais accès, elle n’est pas en mesure de les utiliser en appui d’éventuels contrôles, du fait de leur grande complexité537. En conséquence, l’Urssaf n’a réalisé aucun contrôle dans le secteur maritime depuis janvier 2021538. Elle n’a d’ailleurs engagé aucun profilage des fraudes, ni défini de plan national de contrôle, deux ans après que le recouvrement de ces cotisations lui a été confié.
 
@@ -6213,7 +5855,6 @@ L’article L. 5553-5 du code des transports indique : « Les cotisations des ma
 [^536]: 536 L’Urssaf Poitou-Charentes n’a accès aux informations à échelle individuelle de la DSN maritime que depuis septembre 2022, mais n’est pas en mesure de l’exploiter en production, faute d’outils informatiques dédiés. 537 Cette tâche suppose la vérification de 27 points différents (caractéristiques du marin, de l’employeur et du navire, fonctions occupées, type de navigation), et la compréhension fine, dès lors que celle-ci découle de la fonction du marin, de ses lignes de service et des multiples informations concernant le navire et le type de navigation, ainsi que des complexes mécanismes de classement catégoriel. 538 L’exercice 2021 peut toutefois faire l’objet de contrôles jusqu’en 2024, la prescription étant triennale en matière de cotisations sociales.
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -6239,7 +5880,6 @@ En théorie, des adaptations informatiques (recoupements et contrôles a posteri
 
 <!-- p. 324 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Des pistes complexes et peu crédibles de contrôle des déclarations
 
@@ -6260,7 +5900,6 @@ Les « lignes de service » au sens de leur définition administrative français
 D’autres systèmes de recueil des informations nécessaires existent à l’étranger, et n’impliquent nullement que ce recueil soit organisé à partir de la paie du personnel, ni que les paramètres de la sécurité sociale des marins en dépendent. Le maintien de la déclaration des lignes de services en DSN pour les seuls besoins des services du ministère de la mer ne se justifie donc pas.
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -6282,7 +5921,6 @@ Depuis longtemps, le régime des marins n’est plus un régime dans lequel la p
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### Un régime de passage
 
@@ -6303,7 +5941,6 @@ S’agissant de la branche retraite du régime spécial, au regard de la situati
 [^541]: 541 Pour les générations nées entre 1960 et 2000, l’âge de la première affiliation à l’Énim est en moyenne de 22,1 ans et en médiane de 20,5 ans. 542 La durée de 37,5 ans est le maximum d’annuité qui peut être acquis dans le régime. 543 Sa durée moyenne est de quatre années. Environ 10 % des individus concernés par cette situation passent la totalité de leur vie professionnelle en situation de poly-activité. 544 Étude réalisée par la Cnav à la demande de la Cour, Juin 2022.
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LE RÉGIME DE SÉCURITÉ SOCIALE DES MARINS, UNE RÉFORME INDISPENSABLE
 
@@ -6317,7 +5954,6 @@ Sans attendre l’aboutissement de ces évolutions indispensables, la refonte du
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -6338,7 +5974,6 @@ La Cour formule ainsi les recommandations suivantes (ministère du travail, du p
 \38. appliquer un seul taux de cotisation patronale à tous les employeurs maritimes et prévoir un dispositif simplifié de réduction ou d’exonération de charges modulable uniquement en fonction des contraintes économiques propres à chaque secteur maritime.
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Chapitre XI
 
@@ -6352,7 +5987,6 @@ La Cour formule ainsi les recommandations suivantes (ministère du travail, du p
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -6369,7 +6003,6 @@ La loi de modernisation de la justice et des textes ultérieurs ont réorganisé
 [^545]: 545 Pour la réalisation de cette enquête, la Cour a bénéficié du concours de deux auditrices de la mission nationale de contrôle et d’audit de la direction de la sécurité sociale.
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6395,7 +6028,6 @@ Pour les branches famille, maladie et AT-MP, les risques de perte de litiges son
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ### I - La réforme des contentieux : des avancées à compléter
 
@@ -6410,7 +6042,6 @@ La loi du 18 novembre 2016 de modernisation de la justice du XXIe siècle, entr�
 À la suite de la réforme, les requérants n’ont plus à saisir différents tribunaux judiciaires, en fonction de leurs motifs de contestation, ce qui les exposait au risque de se tromper et de perdre les voies de recours.
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6432,7 +6063,6 @@ Les commissions départementales d’aide sociale (CDAS), juridictions administr
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Seuls les contentieux relatifs à la fixation des taux de cotisation AT-MP, formés par les entreprises, continuent à relever en première instance d’une juridiction spécifique : la Cour d’appel d’Amiens, qui succède à la Cour nationale de l’incapacité et de la tarification de l'assurance des accidents du travail (Cnitaat), également située à Amiens. Cette juridiction statue en premier et dernier ressort ; ses décisions peuvent uniquement faire l’objet d’un pourvoi devant la Cour de cassation.
 
@@ -6449,7 +6079,6 @@ C’était déjà le cas pour les Tass. En revanche, la présidence des TCI pouv
 [^546]: 546 Seuls les jugements portant sur des affaires dépassant un certain seuil (5 000 euros depuis 2019, contre 4 000 euros auparavant) ou de montant inconnu peuvent faire l’objet d’un appel. Les autres peuvent seulement donner lieu à un pourvoi en cassation. 547 Après deux reports, la suppression de la Cnitaat est intervenue fin 2022, une fois achevé le traitement des affaires introduites avant janvier 2019. 548 La date de consolidation correspond au moment à partir duquel l’état d’un patient est considéré comme stabilisé. 549 Un magistrat honoraire est un magistrat de l’ordre judiciaire à la retraite, âgé de 72 ans au plus. Il est rémunéré pour chaque audience par la voie d’une indemnité.
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6475,7 +6104,6 @@ Les CPAM, et accessoirement les caisses de la MSA, mettaient à la disposition d
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Depuis la réforme, le budget du ministère de la justice finance la totalité des emplois et des dépenses nécessaires à l’activité des juridictions.
 
@@ -6492,7 +6120,6 @@ Jusqu’à fin juin 2020, les fonctionnaires du ministère des affaires sociales
 [^550]: 550 Par concours exceptionnels pour l’accès aux corps de catégorie A, examens professionnels pour les corps de catégorie B et sans formalité pour ceux de catégorie C. Ces recrutements ont été tardivement organisés : l’épreuve écrite du concours réservé exceptionnel de directeurs des services de greffe a eu lieu le 11 mai 2021 et l’épreuve orale de l’examen professionnel réservé de greffier entre le 6 et le 17 septembre 2021.
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6516,7 +6143,6 @@ Les tribunaux judiciaires traitent la plupart des contentieux : refus et niveau 
 
 <!-- p. 338 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les tribunaux administratifs sont compétents pour l’aide sociale à
 
@@ -6533,7 +6159,6 @@ S’agissant des contentieux de la sécurité sociale, la procédure devant les 
 [^551]: 551 C’est également le cas pour l’ASH des personnes âgées, sauf si la décision prévoit une contribution des obligés alimentaires, auquel cas le tribunal judiciaire est compétent. 552 Décision n° 86-224 DC du 23 janvier 1987. 553 En se référant à la part des contentieux de l’aide sociale dans les décisions des juridictions administratives, 5 % des emplois de ces dernières, soit 60 magistrats et 80 agents administratifs, pourraient leur être affectés. Le Conseil d’État estime ces chiffres surévalués. Le ministère de la justice considère au contraire qu’ils sont sous-estimés.
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6557,7 +6182,6 @@ Grâce à des opérations visant à résorber le stock d’affaires, engagées a
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 La durée de traitement d’un dossier de contentieux de la sécurité sociale à partir de la saisine du tribunal, évaluée à 17,6 mois en moyenne lors du transfert des dossiers des Tass et TCI au 1er janvier 2019, a augmenté depuis lors, passant à 18,6 mois en 2019 à 21,8 mois en 2020 et à 24,1 mois en 2021, soit un peu plus de deux années.
 
@@ -6574,7 +6198,6 @@ L’évolution des délais de traitement des contentieux de la sécurité social
 [^556]: 556 Référés et ordonnances sur requête. 557 Hors incapacité des mineurs et protection des majeurs.
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6604,7 +6227,6 @@ Selon les données de ce ministère559, les TJ comptaient 104 ETP de magistrats 
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Les pôles sociaux des TJ bénéficient de surcroît de l’activité de magistrats honoraires. L’évolution de leur nombre par rapport à la période antérieure à la réforme n’est pas connue561. Afin de stabiliser cette ressource, qui a probablement un rôle plus important que pour les autres contentieux562 et s’ajoute aux emplois autorisés par la loi de finances, l’indemnité par audience qui leur est versée a été fortement revalorisée en 2020 par rapport à celle des présidents des ex-Tass et TCI (811,85 € au lieu de 98,29 €).
 
@@ -6621,7 +6243,6 @@ Pour réduire les délais de jugement, le ministère doit par ailleurs mener à 
 [^561]: 561 Selon le ministère de la justice, 289 magistrats honoraires étaient en fonction fin 2021. Le nombre de ceux des pôles sociaux des TJ n’est pas suivi. 562 En 2021, les magistrats honoraires représentaient trois des sept magistrats du pôle social du TJ de Paris ; un magistrat sur les deux de celui d’Amiens ; 1,25 ETP sur les 4 ETP de celui de Bordeaux. 563 Voir Cour des comptes, Améliorer le fonctionnement de la justice, point d’étape du plan de transformation numérique du ministère de la justice, janvier 2022.
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6641,7 +6262,6 @@ Les CRA sont constituées au sein des organes délibérants566 des organismes de
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Sous les réserves liées au manque de fiabilité568 ou de comparabilité569 d’une partie des données, les nombres de décisions de CRA connaissent une nette diminution, accélérée depuis 2020 (voir graphique ci-après). En 2021, les CRA des organismes du régime général ont ainsi rendu près de 101 000 décisions au total, soit une baisse de 25 % par rapport à 2016. Par ailleurs, plus de 28 700 recours (dont plus de 16 300 par des employeurs et de 12 300 par des assurés) ont été adressés en 2021 aux CMRA, soit une hausse de 40 % par rapport à l’année 2019 de leur création.
 
@@ -6652,7 +6272,6 @@ Source : Cour des comptes d’après les données transmises par la mission nati
 [^568]: 568 Les données des CPAM sont recensées par celles-ci selon des modalités hétérogènes. 569 La suppression du régime social des indépendants (RSI) et l’attribution de ses missions au régime général à compter de 2020 par la LFSS pour 2018 freinent la diminution du nombre de décisions des CRA des organismes du régime général.
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6674,7 +6293,6 @@ Selon l’estimation de la Cour, au moins 60 % des décisions des CRA comme des 
 
 <!-- p. 346 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 2 - Une motivation des décisions à mieux assurer
 
@@ -6693,16 +6311,13 @@ Sauf exception (CAF), le délai légal de deux mois n’est pas respecté. Dès 
 [^572]: 572 L’Acoss prescrit aux Urssaf de rappeler les faits à l’origine de la demande du cotisant, la demande, les fondements juridiques de la décision de CRA et in fine la décision de celle-ci. Lorsque la réclamation fait suite à un redressement d’assiette, la décision de la CRA doit être motivée de manière détaillée par motif de redressement.
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
 347
 
-###### Tableau n° 27 : délais moyens de traitement des contestations de droit par les CRA (2016-2021, en nombre de jours)
-
 <!-- tableau id=p347-t206 pages=347 -->
-Tableau n° 27 : délais moyens de traitement des contestations de droit par les CRA (2016-2021, en nombre de jours)
+- **Titre** : Tableau n° 27 : délais moyens de traitement des contestations de droit par les CRA (2016-2021, en nombre de jours)
 
 | CPAM hors AT-MP | 2016 › Le nombre de saisines et leur délai de traitement ne sont pas suivis par la Cnam | 2017 › Le nombre de saisines et leur délai de traitement ne sont pas suivis par la Cnam | 2018 › Le nombre de saisines et leur délai de traitement ne sont pas suivis par la Cnam | 2019 › Le nombre de saisines et leur délai de traitement ne sont pas suivis par la Cnam | 2020 › Le nombre de saisines et leur délai de traitement ne sont pas suivis par la Cnam | 2021 › Le nombre de saisines et leur délai de traitement ne sont pas suivis par la Cnam |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6710,9 +6325,9 @@ Tableau n° 27 : délais moyens de traitement des contestations de droit par les
 | CAF | 115 | 128 | 118 | 120 | 103 | 66 |
 | Carsat | - | 108 | 104 | 129 | 148 | 141 |
 | Urssaf | 184 | 246 | 249 | 223 | 308 | 231 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des organismes nationaux du régime général
+- **Source** : Cour des comptes d’après les données des organismes nationaux du régime général
+<!-- /tableau -->
 
 En 2021, les CRA des Urssaf n’ont respecté le délai légal que pour un recours sur cinq ; plus d’un recours sur trois a été traité en plus de six mois.
 
@@ -6726,7 +6341,6 @@ La maîtrise des délais de prise de décision des CRA doit constituer l’une d
 
 <!-- p. 348 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 S’agissant des CMRA, les mesures prises573 n’ont que partiellement remédié à la difficulté de disposer d’experts médicaux. Il pourrait s’avérer nécessaire de renforcer encore les effectifs de médecins conseils affectés à ces instances (portés de 15,9 ETP en 2021 à 26 ETP en 2022), malgré leur rareté574 au sein de l’assurance maladie.
 
@@ -6743,7 +6357,6 @@ Une voie d’évolution possible pourrait consister à confier au service médic
 [^573]: 573 Augmentation des effectifs d’agents administratifs du service médical de l’assurance maladie affectés aux CMRA (80,4 ETP en 2021, contre 25 en 2019) ; réduction du nombre de membres de la CMRA (un médecin conseil de l’assurance maladie et un médecin expert ayant voix prépondérante en cas de désaccord, au lieu d’un médecin conseil et deux médecins experts) ; assouplissement du niveau de qualification requis des médecins experts ; dérogations aux règles de compétence territoriale afin de répartir les dossiers en fonction des ressources disponibles. 574 Entre fin 2013 et fin 2021, le nombre de médecins conseil a chuté de 2 110 à 1 728. 575 Depuis 2016, deux membres peuvent siéger pour les dossiers relevant des tableaux de maladies professionnelles. Depuis 2019, l’ingénieur conseil de l’assurance maladie est entendu facultativement. Depuis mars 2022, un médecin actif ou retraité compétent pour les pathologies professionnelles (inscrit sur une liste arrêtée par l’ARS) peut siéger au lieu du médecin du travail (leur effectif a chuté de 4 908 à 4 650 entre 2015 et 2020).
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6765,7 +6378,6 @@ Qu’ils saisissent ou non la CRA, les particuliers et les entreprises peuvent a
 
 <!-- p. 350 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### 1 - Un recours croissant à la médiation
 
@@ -6778,7 +6390,6 @@ Le nombre de saisines des médiateurs des organismes du régime général de sé
 [^576]: 576 La Cnaf était dotée d’un pôle national de médiation mais pas d’un médiateur national. 577 Depuis 2020, les médiateurs des CPAM et des Carsat traitent des contestations qui relevaient auparavant de ceux de l’ex-RSI. Par ailleurs, une part importante des saisines des médiateurs des CPAM concerne les relations des assurés avec les professionnels de santé, notamment la difficulté à trouver un médecin traitant (28 % des saisines en 2021). 578 Depuis 2020, les indépendants portent leurs contestations devant les seuls médiateurs des instances régionales de la protection sociale des travailleurs indépendants (Irpsti), alors qu’ils saisissaient parfois les médiateurs des Urssaf en 2019.
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6794,10 +6405,8 @@ Source : Cour des comptes d’après les données des organismes nationaux du r�
 
 À la différence des contestations devant les CRA, les textes ne fixent pas de délai maximal à l’examen des réclamations par les médiateurs. Comme le montre le tableau suivant, des disparités apparaissent  dans l’ambition et les résultats des branches du régime général.
 
-###### Tableau n° 28 : délais d’intervention des médiateurs (2021)
-
 <!-- tableau id=p351-t560 pages=351 -->
-Tableau n° 28 : délais d’intervention des médiateurs (2021)
+- **Titre** : Tableau n° 28 : délais d’intervention des médiateurs (2021)
 
 |  | CAF | CPAM | Cnav/Carsat | Urssaf |
 | --- | --- | --- | --- | --- |
@@ -6807,13 +6416,12 @@ Tableau n° 28 : délais d’intervention des médiateurs (2021)
 | Réponse aux réclamations recevables |  |  |  |  |
 | › Objectifs | - | - | 30 jours | 30 jours (15 si urgence) |
 | ›› Résultats | 18,5 jours | 79 % <= un mois | 31 jours | 23 jours |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des organismes nationaux du régime général
+- **Source** : Cour des comptes d’après les données des organismes nationaux du régime général
+<!-- /tableau -->
 
 <!-- p. 352 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Des données partielles indiquent un effet souvent favorable de la médiation pour les requérants et une fréquence réduite de recours ultérieurs devant les tribunaux.
 
@@ -6830,7 +6438,6 @@ Selon les caisses de retraite, entre 1 % et 75 % des saisines recevables des mé
 [^579]: 579 Les données ici indiquées sont issues des bilans nationaux des médiations pour 2021. 580 Dont un peu plus de 37 % par l’apport d’explications, 21 % par le traitement d’une demande en retard, 10 % par accord amiable et 15 % par révision de la décision. 581 Selon quatre modalités : l’attribution du droit ou le versement de la prestation (40,6 % pour les frais de santé et les IJ maladie-maternité, 5,6 % pour les droits des bénéficiaires et 41,8 % pour les AT-MP), une autre solution, comme un échelonnement ou une remise de dette (8,6 %, 23,6 % et 6,8 %), la révision d’une décision (5,5 %, 1 % et 3,5 %) et l’apport d’explications comprises par le requérant (28,7 %, 49,9 % et 30,7 %). 582 Pour le solde : réorientation (6,7 %, 14,1 % et 6,3 %), désaccord persistant (4,2 %, 0,9 % et 4,7 %) ou abandon de la réclamation (4,2 %, 4,6 % et 3,3 %).
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6850,7 +6457,6 @@ En outre, il conviendrait de lever les obstacles qui peuvent demeurer à la sais
 
 <!-- p. 354 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Par ailleurs, il conviendrait de mieux préserver les délais de recours devant la CRA des particuliers et des entreprises qui saisissent un médiateur. Certes, les textes prévoient que la saisine du médiateur suspend le délai de saisine de la CRA jusqu’à ce que le médiateur ait rendu son avis. Cependant, les requérants déposent souvent des recours conservatoires devant les CRA dans l’attente de ces avis : d’une part, le délai maximal de deux mois pour saisir la CRA a commencé à courir ; d’autre part, le directeur de l’organisme concerné n’est pas obligé de suivre l’avis du médiateur. Les textes devraient prévoir que lorsque le médiateur a été saisi, le délai de recours de deux mois devant la CRA est interrompu et repart intégralement à compter de la notification par l’organisme au requérant des suites données à l’avis du médiateur.
 
@@ -6865,7 +6471,6 @@ Enfin et surtout, il conviendrait que les organismes du régime général de sé
 L’Acoss, la Cnam et la Cnav décident ou influencent les décisions de pourvoi en cassation des organismes de base de leurs réseaux afin de coordonner les actions introduites, d’harmoniser les argumentaires à soutenir et de prévenir des décisions défavorables de la Cour de cassation, susceptibles de faire jurisprudence et de porter atteinte à leurs intérêts.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6891,7 +6496,6 @@ L’informatisation du traitement des contestations n’a pas été jusqu’ici 
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 À l’heure actuelle, des données essentielles relatives aux nombres, montants, délais et résultats des contestations font défaut à des degrés variables selon les branches au plan national, à défaut d’être produites par les applications nationales, requêtées par les organismes nationaux sur ces dernières ou bien recensées auprès des organismes locaux.
 
@@ -6908,7 +6512,6 @@ Les résultats de la gestion de la reconnaissance des AT-MP et des contestations
 [^587]: 587 Le coût des remboursements ne diminue pas les ressources de la branche car il est intégré à une majoration nationale uniforme (M2) des taux de cotisation. Il réduit cependant la part des cotisations calculées par secteur d’activité ou entreprise, au détriment de l’incitation à la prévention des risques professionnels et contribue à déporter le financement de la branche des grandes entreprises vers les petites.
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 LES LITIGES DES PARTICULIERS ET DES ENTREPRISES AVEC LES ORGANISMES DU RÉGIME GÉNÉRAL DE SÉCURITÉ SOCIALE : DES PROGRÈS À AMPLIFIER
 
@@ -6928,7 +6531,6 @@ Les COG 2023-2027 des branches les plus concernées du régime général de séc
 
 <!-- p. 358 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -6947,7 +6549,6 @@ La Cour formule ainsi les recommandations suivantes :
 \42. accélérer les délais de traitement des recours par les commissions de recours amiable des Urssaf, en supprimant l’intervention préalable des instances départementales d'instruction des recours amiables et des commissions des instances régionales de la protection sociale des travailleurs indépendants (ministère de l'économie, des finances et de la souveraineté industrielle et numérique ).
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 ## Liste des abréviations
 
@@ -7009,7 +6610,6 @@ CAF .............. Caisse d’allocations familiales
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 CANSSM ..... Caisse autonome nationale de sécurité sociale dans les mines
 
@@ -7080,7 +6680,6 @@ CPRP-RATP  Caisse de prévoyance et de retraite du personnel de la RATP
 CPRP-SNCF  Caisse de prévoyance et de retraite du personnel de la SNCF
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 361
 
@@ -7158,7 +6757,6 @@ FIR ............... Fonds d’intervention régional
 
 <!-- p. 362 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 Finess ........... Fichier national des établissements sanitaires et sociaux
 
@@ -7229,7 +6827,6 @@ LPFP ............ Loi de programmation des finances publiques
 M€ ................ Million d’euros
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 363
 
@@ -7305,7 +6902,6 @@ RGPD ........... Référentiel général sur la protection des données
 
 <!-- p. 364 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2023 – mai 2023 -->
 
 RIA .............. Rapport infra-annuel
 

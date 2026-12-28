@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1/9 -->
 
 ## DÉLIBÉRATION N°2024-216
 
@@ -53,7 +52,6 @@ L’annexe 3 de la présente délibération contient par ailleurs la liste des c
 
 <!-- p. 2 -->
 <!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
-<!-- pied-page: 2/9 -->
 
 ## 1. Mise à jour des charges de service public de l’énergie liées aux boucliers tarifaires et amortisseurs au titre de 2023
 
@@ -67,10 +65,8 @@ La mise à jour des montants des dispositifs suscités au titre de 2023 entraine
 
 Les modalités d’évaluation des charges sont détaillées dans l’annexe 6 de la délibération du 11 juillet 2024.
 
-### Tableau 1 : Montant des charges de service public de l’énergie au titre des dispositifs boucliers tarifaires et amortisseurs électricité
-
 <!-- tableau id=p002-t465 pages=2 -->
-Tableau 1 : Montant des charges de service public de l’énergie au titre des dispositifs boucliers tarifaires et amortisseurs électricité
+- **Titre** : Tableau 1 : Montant des charges de service public de l’énergie au titre des dispositifs boucliers tarifaires et amortisseurs électricité
 
 | Dispositif | Charges évaluées en juil. 24 (délibération 2024-139) | Charges réévaluées 5 déc. 24 (délibération 2024-216) | Delta |
 | --- | --- | --- | --- |
@@ -90,7 +86,6 @@ Tableau 1 : Montant des charges de service public de l’énergie au titre des d
 
 <!-- p. 3 -->
 <!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
-<!-- pied-page: 3/9 -->
 
 ## 2. Réévaluation par la CRE du montant total des charges à compenser en 2024
 
@@ -98,10 +93,8 @@ Compte-tenu des éléments présentés précédemment, le montant total des char
 
 Le détail par opérateur figure à l’annexe 1.
 
-### Tableau 2 : Montant des charges de service public de l’énergie à compenser en 2024
-
 <!-- tableau id=p003-t217 pages=3 -->
-Tableau 2 : Montant des charges de service public de l’énergie à compenser en 2024
+- **Titre** : Tableau 2 : Montant des charges de service public de l’énergie à compenser en 2024
 
 |  | M€ | Mise à jour de la prévisi on au titre de 2024 | Charges constatées au titre de 2023 | Charges constatées au titre de 2023 | Mise à jour de la prévision au titre de 2023 (1) | Mise à jour de la prévision au titre de 2023 (1) | Écart de recouvrem ent 2023 | Écart de recouvrem ent 2023 | Charges constaté es au titre de 2022 (2) | Charges constaté es au titre de 2022 (2) |  | Charge s intégré es au calcul | Écart de recouvrem ent 2022 (2) | Écart de recouvrem ent 2022 (2) | Reliquat s antérieu rs à 2022 (2) | Frais financie rs 2022 (2) | Frais financie rs 2022 (2) | Charges à compens er en 2024 | Charges à compens er en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -127,14 +120,11 @@ Tableau 2 : Montant des charges de service public de l’énergie à compenser e
 
 <!-- p. 4 -->
 <!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
-<!-- pied-page: 4/9 -->
 
 La répartition des charges à compenser en 2024 est détaillée par action dans le Tableau 3. Seul le détail de l’action 8 est modifié par la présente délibération par rapport à la répartition présentée dans la délibération du 11 juillet 2024.
 
-### Tableau 3 : Répartition par actions des charges de service public de l’énergie à compenser en 2024
-
 <!-- tableau id=p004-t167 pages=4 -->
-Tableau 3 : Répartition par actions des charges de service public de l’énergie à compenser en 2024
+- **Titre** : Tableau 3 : Répartition par actions des charges de service public de l’énergie à compenser en 2024
 
 | Actions | Sous-actions | Charges à compenser en 2024 (M€) |
 | --- | --- | --- |
@@ -169,7 +159,6 @@ Tableau 3 : Répartition par actions des charges de service public de l’énerg
 
 <!-- p. 5 -->
 <!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
-<!-- pied-page: 5/9 -->
 
 ## 3. Réévaluation par la CRE du montant total des charges à compenser en 2025
 
@@ -178,12 +167,9 @@ Compte-tenu des éléments présentés précédemment, le montant total des char
 Le détail par opérateur figure à l’annexe 1.
 
 <!-- p. 6 -->
-<!-- pied-page: 6/9 -->
-
-### Tableau 3 : Montant des charges de service public de l’énergie à compenser en 2025
 
 <!-- tableau id=p006-t170 pages=6 -->
-Tableau 3 : Montant des charges de service public de l’énergie à compenser en 2025
+- **Titre** : Tableau 3 : Montant des charges de service public de l’énergie à compenser en 2025
 
 |  | M€ | Charges prévisionnelles au titre de 2025 › CP’ 25 | Mise à jour de la prévision au titre de 2024 | Mise à jour de la prévision au titre de 2024 › CP'' 24 | Charges intégrées au calcul du CP24 (1) | Charges intégrées au calcul du CP24 (1) › CP'' 24 | Écart de recouvrement prévisionnel 2024 | Écart de recouvrement prévisionnel 2024 › CP - CR' 24 24 | Charges constatées au titre de 2023 | Charges constatées au titre de 2023 › CC 23 | Charges intégrées au calcul du CP24 (1) | Charges intégrées au calcul du CP24 (1) › CC 23 | Écart de recouvrement 2023 (2) | Écart de recouvrement 2023 (2) › CP - CR 23 23 | Reliquats antérieurs à 2023 › R 23 | Frais financiers 2023 (annexe X) | Frais financiers 2023 (annexe X) › FF 23 | Charges à compenser en 2025 | Charges à compenser en 2025 › CP 25 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -202,7 +188,6 @@ Tableau 3 : Montant des charges de service public de l’énergie à compenser e
 (2) Ecart de recouvrement 2023 déjà intégré au calcul des charges à compenser pour 2024 donc non pris en compte ici.
 
 <!-- p. 7 -->
-<!-- pied-page: 7/9 -->
 
 La répartition des charges à compenser en 2025 est détaillée par action dans le Tableau 5. Seule l’action 7.1 (Frais financiers) est modifiée par la présente délibération par rapport à la répartition présentée dans la délibération du 11 juillet 2024. Tableau 5 : Répartition par actions des charges de service public de l’énergie à compenser en 2025
 
@@ -240,7 +225,6 @@ La répartition des charges à compenser en 2025 est détaillée par action dans
 
 <!-- p. 8 -->
 <!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
-<!-- pied-page: 8/9 -->
 
 ## 4. Obligation de se présenter à la déclaration de reliquats au titre des amortisseurs 2023 avant le 31 mars 2025
 
@@ -256,7 +240,6 @@ Les fournisseurs d’énergie ayant bénéficié des amortisseurs électricité 
 
 <!-- p. 9 -->
 <!-- entete-page: Délibération n°2024-216 5 décembre 2024 -->
-<!-- pied-page: 9/9 -->
 
 ## Décision de la CRE
 

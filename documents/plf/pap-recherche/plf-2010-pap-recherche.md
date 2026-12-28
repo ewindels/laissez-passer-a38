@@ -35,7 +35,6 @@ errata: []
 # RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -178,10 +177,8 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
-#### Valérie PECRESSE Ministre de l’Enseignement supérieur et de la recherche
-
 <!-- tableau id=p010-t196 pages=10 -->
-Valérie PECRESSE Ministre de l’Enseignement supérieur et de la recherche
+- **Titre** : Valérie PECRESSE Ministre de l’Enseignement supérieur et de la recherche
 
 |  |
 | --- |
@@ -224,7 +221,9 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » prévus à l'article 6 de la loi n° 2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009-2012.
 
-<!-- tableau id=p012-t217 pages=12 unite="(en milliards d’euros)" -->
+<!-- tableau id=p012-t217 pages=12 -->
+- **Unité** : (en milliards d’euros)
+
 |  | LFI 2009 / LPFP 2009 hors CAS Pensions | LPFP 2010 hors CAS Pensions | LPFP 2011 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 22,39 | 23,05 | 23,49 |
@@ -233,7 +232,9 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 #### 2010 / PLAFOND DE LA MISSION
 
-<!-- tableau id=p012-t372 pages=12 unite="(en millions d’euros)" -->
+<!-- tableau id=p012-t372 pages=12 -->
+- **Unité** : (en millions d’euros)
+
 |  | PLF 2010 au format LPFP (1) hors CAS Pensions | PLF 2010 (2) hors CAS Pensions | PLF 2010 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 23 173 | 24 305 | 25 425 |
@@ -249,20 +250,16 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 #### OBJECTIF : Répondre aux besoins de qualification supérieure
 
-#### Indicateur 150-1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
-
 <!-- tableau id=p013-t226 pages=13 -->
-Indicateur 150-1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
+- **Titre** : Indicateur 150-1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 150) | Unité | Prévision 2010 |
 | --- | --- | --- |
 | Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur | % | 47 |
 <!-- /tableau -->
 
-#### Indicateur 150-1.2 : Taux d’insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
-
 <!-- tableau id=p013-t314 pages=13 -->
-Indicateur 150-1.2 : Taux d’insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
+- **Titre** : Indicateur 150-1.2 : Taux d’insertion professionnelle des jeunes diplômés trois ans après leur sortie de formation initiale
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 150) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -278,10 +275,8 @@ Indicateur 150-1.2 : Taux d’insertion professionnelle des jeunes diplômés tr
 
 #### OBJECTIF : Produire des connaissances scientifiques au meilleur niveau international
 
-#### Indicateur : Production scientifique des opérateurs des programmes de la mission
-
 <!-- tableau id=p013-t614 pages=13 -->
-Indicateur : Production scientifique des opérateurs des programmes de la mission
+- **Titre** : Indicateur : Production scientifique des opérateurs des programmes de la mission
 
 | Sous-indicateur (voir le détail dans le programme concerné) | Unité | 2005 Réalisation |  | 2006 Réalisation |  | 2007 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -296,10 +291,8 @@ Cet indicateur agrégé porte sur les programmes 150, 172, 187, 189, 190 et 193 
 
 #### OBJECTIF : Participer activement à la construction de l'Europe de la recherche
 
-#### Indicateur : Taux de présence des opérateurs des programmes de la mission dans les projets financés par le PCRD de l'Union Européenne
-
 <!-- tableau id=p014-t199 pages=14 -->
-Indicateur : Taux de présence des opérateurs des programmes de la mission dans les projets financés par le PCRD de l'Union Européenne
+- **Titre** : Indicateur : Taux de présence des opérateurs des programmes de la mission dans les projets financés par le PCRD de l'Union Européenne
 
 | Sous-indicateur (voir le détail dans le programme concerné) | Unité | 5ème PCRD (1998-2002) | 6ème PCRD (2002-2006) | 7ème PCRD (à partir de 2007) |
 | --- | --- | --- | --- | --- |
@@ -626,10 +619,8 @@ Le programme est exécuté par 200 opérateurs aux statuts variés : université
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t254 pages=28 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -654,10 +645,8 @@ Le programme est exécuté par 200 opérateurs aux statuts variés : université
 <!-- p. 29 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 150 Formations supérieures et recherche universitaire 29 -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t254 pages=29 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,10 +673,8 @@ Le programme est exécuté par 200 opérateurs aux statuts variés : université
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t255 pages=30 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -712,10 +699,8 @@ Le programme est exécuté par 200 opérateurs aux statuts variés : université
 <!-- p. 31 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 150 Formations supérieures et recherche universitaire 31 -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t254 pages=31 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,10 +725,8 @@ Le programme est exécuté par 200 opérateurs aux statuts variés : université
 <!-- p. 32 -->
 <!-- entete-page: 32 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p032-t237 pages=32 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -774,10 +757,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p033-t342 pages=33 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p033-t342 pages=33 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -811,10 +793,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p034-t236 pages=34 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1109,7 +1089,7 @@ Source des données : CEREQ Commentaires : Même si les jeunes diplômés de l�
 #### INDICATEUR 1.3 : Pourcentage d’une classe d’âge accédant aux différents niveaux de diplôme de l’enseignement supérieur
 
 <!-- tableau id=p047-t396 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1141,7 +1121,7 @@ La construction de l’espace européen de l’enseignement supérieur permet d�
 #### INDICATEUR 2.1 : Part des inscrits dans les formations professionnelles courtes STS et IUT parmi les bacheliers technologiques et professionnels poursuivant leurs études dans l’enseignement supérieur
 
 <!-- tableau id=p048-t382 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,7 +1138,7 @@ Champ : enseignement public et privé sous contrat – Universités, IUT, STS et
 #### INDICATEUR 2.2 : Réussite au DUT et BTS selon le bac d’origine
 
 <!-- tableau id=p048-t644 pages=48 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,7 +1162,7 @@ Pour le BTS, on rapporte le nombre de candidats admis à l’examen à celui des
 #### INDICATEUR 2.3 : Jeunes sortis non diplômés de l’enseignement supérieur
 
 <!-- tableau id=p049-t284 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1196,7 +1176,7 @@ Les données sont disponibles en juin de l’année n+2 pour les sortants de l�
 #### INDICATEUR 2.4 : Part des licences obtenues trois ans après une première inscription en L1 (1ère année de licence ou de Deug, ou d’IUT) ou en STS dans le total des licenciés
 
 <!-- tableau id=p049-t494 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1211,7 +1191,7 @@ Le champ du premier sous-indicateur est celui des étudiants français (enseigne
 #### INDICATEUR 2.5 : Pourcentage des doctorants allocataires soutenant leur thèse en trois ans au plus
 
 <!-- tableau id=p049-t729 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1238,7 +1218,7 @@ Le système français d’enseignement supérieur souffrait de deux maux : d’u
 #### INDICATEUR 3.1 : Pourcentage de sites secondaires dont le nombre d’étudiants est inférieur à 1000
 
 <!-- tableau id=p050-t625 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1255,7 +1235,7 @@ Un site universitaire correspond à une agglomération (unité urbaine de l’IN
 #### INDICATEUR 3.2 : Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p051-t194 pages=51 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1277,7 +1257,7 @@ La formation tout au long de la vie répond à plusieurs objectifs : assurer l�
 #### INDICATEUR 4.1 : Pourcentage de diplômés en formation continue par rapport au nombre total de diplômés
 
 <!-- tableau id=p052-t148 pages=52 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1291,7 +1271,7 @@ L’enquête relative au « Bilan des actions de formation continue par les éta
 #### INDICATEUR 4.2 : Nombre des validations des acquis de l’expérience dans les universités et au CNAM
 
 <!-- tableau id=p052-t412 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1311,7 +1291,7 @@ Tout système d’enseignement supérieur est désormais soumis à une compétit
 #### INDICATEUR 5.1 : Part des étudiants étrangers inscrits en Master et en Doctorat (non titulaires du baccalauréat en France)
 
 <!-- tableau id=p053-t368 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,7 +1308,7 @@ Nombre d’étudiants étrangers non titulaires d’un baccalauréat inscrits da
 #### INDICATEUR 5.2 : Ratio de réussite comparé des étudiants étrangers par rapport aux étudiants français en licence, master
 
 <!-- tableau id=p053-t648 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1348,7 +1328,7 @@ Les efforts entrepris en matière d’accueil d’étudiants étrangers et de qu
 #### INDICATEUR 5.3 : Nombre de diplômes conjoints au niveau Doctorat
 
 <!-- tableau id=p054-t177 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1374,7 +1354,7 @@ Afin que la documentation devienne un élément majeur d’attractivité dans l�
 #### INDICATEUR 6.1 : Mesure de la disponibilité hebdomadaire des places de bibliothèque
 
 <!-- tableau id=p054-t697 pages=54 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1397,7 +1377,7 @@ L’équation de calcul est la suivante : Nombre de places de travail * durée h
 #### INDICATEUR 6.2 : Taux de fréquentation des bibliothèques par lecteur inscrit
 
 <!-- tableau id=p055-t311 pages=55 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1416,7 +1396,7 @@ La qualité de la science française se manifeste par sa capacité à produire d
 #### INDICATEUR 7.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p056-t319 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1431,7 +1411,7 @@ Mode de calcul : La part de publications des opérateurs du programme se calcule
 #### INDICATEUR 7.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p056-t709 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1455,7 +1435,7 @@ NB : proposés au PAP 2009 en substitution d’un ancien indicateur tout à fait
 #### INDICATEUR 8.1 : Proportion d’enseignants chercheurs et de chercheurs dans les unités de recherche classées A+ et A
 
 <!-- tableau id=p058-t208 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1469,7 +1449,7 @@ Le label de « publiant » accordé aux enseignants-chercheurs et la note donné
 #### INDICATEUR 8.2 : Part des publications des opérateurs du programme dans les domaines de pointe de la recherche
 
 <!-- tableau id=p058-t472 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1488,7 +1468,7 @@ La production de connaissances par les opérateurs de recherche du programme doi
 #### INDICATEUR 9.1 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p059-t674 pages=59 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1507,7 +1487,7 @@ Source des données : DEPP Observations méthodologiques : Cet indicateur est ca
 #### INDICATEUR 9.2 : Part des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p060-t293 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1526,7 +1506,7 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 #### INDICATEUR 10.1 : Attractivité des opérateurs du programme
 
 <!-- tableau id=p061-t161 pages=61 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1557,7 +1537,7 @@ Deux indicateurs permettent de mesurer l’intensité de l’engagement des labo
 #### INDICATEUR 11.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
 <!-- tableau id=p062-t258 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1572,7 +1552,7 @@ Mode de calcul : Taux de participation : on observe ici les participations d’�
 #### INDICATEUR 11.2 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 27) dans les articles des opérateurs du programme
 
 <!-- tableau id=p062-t623 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,7 +1579,7 @@ L’atteinte de cet objectif implique un changement de culture de la part des é
 #### INDICATEUR 12.1 : Part des ressources propres liées à des prestations de services sur les recettes totales des établissements
 
 <!-- tableau id=p063-t648 pages=63 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1619,7 +1599,7 @@ Source des données : DGESIP. Limites et biais connus : La variation du 1er sous
 #### INDICATEUR 12.2 : Taux d’occupation des locaux
 
 <!-- tableau id=p064-t233 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1639,10 +1619,8 @@ Périmètre : occupation des salles de cours banalisées et amphithéâtres pour
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p065-t221 pages=65 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,10 +1645,8 @@ Périmètre : occupation des salles de cours banalisées et amphithéâtres pour
 <!-- p. 66 -->
 <!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p066-t143 pages=66 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -1703,10 +1679,9 @@ AE = CP
 
 39 804 185
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p066-t455 pages=66 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p066-t455 pages=66 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | Sorties prévues | dont départs en retraite | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- |
@@ -1814,10 +1789,8 @@ Les entrées correspondent principalement au remplacement des agents partant à 
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p070-t162 pages=70 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -1830,10 +1803,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les effectifs de la rubrique « autres » correspondent aux emplois affectés dans les établissements d’enseignement supérieur dont la rémunération relève du Titre 2 du programme « Formations supérieures et recherche universitaire », c'est-à-dire aux établissements qui n’auront pas encore accédé aux responsabilités et compétences élargies en 2010.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p070-t346 pages=70 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1926,10 +1897,8 @@ Cette dépense se décompose de la manière suivante : L’évolution de la mass
 
 Dans le cadre de la garantie individuelle du pouvoir d’achat  (GIPA), les règles de mise en œuvre du dispositif en 2010 permettent d’envisager une diminution de 4,23 M€ de la dépense par rapport à 2009 en raison de la réduction du nombre de bénéficiaires. La dépense prévue pour 2009 s’élève à 8,99 M€ et la prévision de dépense pour 2010 est de 4,76 M€.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p072-t645 pages=72 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- |
@@ -1970,10 +1939,8 @@ Les mesures de transfert entre programmes de la MIRES : Le titre 2 du programme 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 75 -->
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p075-t150 pages=75 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2009 | Prévision 2010 |
 | --- | --- | --- |
@@ -2000,7 +1967,9 @@ Les deux premiers contrats de partenariat public-privé touchant le ministère d
 
 Dans le cas de Paris IV, il s’agit d’un contrat de partenariat dont les loyers seront financés par le budget du ministère de l’enseignement supérieur et de la recherche, d’une durée de 28 ans, afin de restructurer le site de la rue Francis de Croisset dans le 18ème arrondissement. Il s’agit de porter au meilleur standard de qualité les conditions d’enseignement du site Sorbonne-Clignancourt. L’opération s’élève à un montant d’investissement de 66 M€ (y compris 12 M€ de crédits CPER) et sera achevée à la rentrée universitaire 2013. Le programme fonctionnel comprend la démolition des bâtiments existants et la construction phasée du nouveau bâtiment de 21.000 m². 8 amphithéâtres dont un amphithéâtre de 500 places, une bibliothèque de 4.500 m², un ensemble sportif de 1.500 m², un important pôle de musicologie et une cafétéria composent les parties significatives du programme. La ministre a signé, pour ce projet, un contrat avec le groupement Bouygues.
 
-<!-- tableau id=p076-t259 pages=76 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p076-t259 pages=76 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 54 |  |  |  |  | 54 |
@@ -2011,10 +1980,8 @@ Dans le cas de Paris IV, il s’agit d’un contrat de partenariat dont les loye
 | + | Crédits de paiement |  |  |  | 1 | 2 | 0 | 3 |
 <!-- /tableau -->
 
-#### Programmation 2008-2013 (En Millions d’Euros) :
-
 <!-- tableau id=p076-t395 pages=76 -->
-Programmation 2008-2013 (En Millions d’Euros) :
+- **Titre** : Programmation 2008-2013 (En Millions d’Euros) :
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2030,7 +1997,9 @@ Programmation 2008-2013 (En Millions d’Euros) :
 
 Dans le cas de Paris VII, il s’agit d’un contrat de partenariat d’une durée de 30 ans, qui vise à parachever l’implantation de l’université Paris VII dans la ZAC Tolbiac. Ce contrat permettra le financement, la conception, la construction et la grande maintenance, sur la ZAC Paris Rive Gauche, de quatre nouveaux bâtiments universitaires pour un montant d’investissement de 158 millions d’euros dont les loyers seront financés par le budget du ministère de l’enseignement supérieur et de la recherche. Ce projet d’une surface globale de 44.550 m² sera terminé à la rentrée 2012.
 
-<!-- tableau id=p076-t634 pages=76 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p076-t634 pages=76 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 157 |  |  |  |  | 157 |
@@ -2045,7 +2014,7 @@ Dans le cas de Paris VII, il s’agit d’un contrat de partenariat d’une dur�
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 77 -->
 
 <!-- tableau id=p077-t140 pages=77 -->
-Programmation 2008-2013 (En Millions d’Euros) :
+- **Titre** : Programmation 2008-2013 (En Millions d’Euros) :
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2061,7 +2030,9 @@ Programmation 2008-2013 (En Millions d’Euros) :
 
 La restructuration de l’UFR de Médecine de l’Université de Versailles-Saint-Quentin prévoit la construction d’un ouvrage neuf destiné à accueillir un pôle d’enseignement et un pôle de recherche. La communauté d’agglomération de Saint-Quentin a cédé gracieusement un terrain de 4.700 m² à l’université et apporté une subvention de 6 millions d’euros. Le conseil général des Yvelines attribue de son côté une subvention de 7 millions d’euros au projet. Le contrat de partenariat conclu pour une période de 25 ans, qui pourrait être signé en 2009, permettra la livraison de l’ouvrage pour la rentrée universitaire 2012. Le montant à financer, incluant les subventions ci-dessus énumérées (13 M€) ainsi que les crédits du CPER (10 M€), est de l’ordre de 41 M€.
 
-<!-- tableau id=p077-t399 pages=77 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p077-t399 pages=77 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 41 |  |  |  |  | 41 |
@@ -2070,15 +2041,17 @@ La restructuration de l’UFR de Médecine de l’Université de Versailles-Sain
 | + | Crédits de paiement |  |  |  |  |  |  | 0 |
 | Financement | Autorisations d’engagement |  |  |  |  |  |  | 0 |
 | + | Crédits de paiement |  |  |  |  |  |  | 0 |
-<!-- /tableau -->
 
-NB : le contrat étant en cours de négociation, les flux de loyers ne sont pas encore arrêtés. Le montant figurant dans ce tableau est estimatif et pourrait varier pendant la phase de mise au point du contrat de partenariat.
+- **Note** : le contrat étant en cours de négociation, les flux de loyers ne sont pas encore arrêtés. Le montant figurant dans ce tableau est estimatif et pourrait varier pendant la phase de mise au point du contrat de partenariat.
+<!-- /tableau -->
 
 #### CONTRAT DE PARTENARIAT / MUSÉUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
 Le parc zoologique de Paris, communément appelé Zoo de Vincennes, est une composante du Muséum national d’histoire naturelle. Installé en 1931, le Zoo s’étend sur 15 hectares et nécessite une véritable réhabilitation. Le projet comprend la conception et la réalisation d’un ensemble de 5 biozones, une 6ème étant prévue ultérieurement. La signature du contrat est prévue pour début 2010. L’échéancier comporte 19 mois pour l’obtention de toutes les autorisations administratives nécessaires, 27 mois de travaux suivis d’une phase d’exploitation de 25 ans. Le projet, évalué à 150 millions d’euros, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€.
 
-<!-- tableau id=p077-t678 pages=77 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p077-t678 pages=77 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  |  | 30 |  |  |  | 30 |
@@ -2103,7 +2076,7 @@ Outre les quatre projets mentionnés ci-dessus, quatre autres projets ont été 
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p078-t438 pages=78 -->
-Crédits de paiement de la génération CPER 2000-2006
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006
 
 | Action | CP demandés pour 2010 | CP sur engagements à couvrir après 2010 |
 | --- | --- | --- |
@@ -2112,7 +2085,7 @@ Crédits de paiement de la génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p078-t512 pages=78 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2009 | CP réalisés au 31/12/2009 | AE demandées pour 2010 | CP demandés pour 2010 | CP sur engage-ments à couvrir après 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2122,7 +2095,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p078-t624 pages=78 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2010 | CP sur engagements à couvrir après 2010 |  |
 | --- | --- | --- |
@@ -2209,10 +2182,8 @@ Au PLF 2010 est prévu le transfert de la masse salariale du titre 2 vers le tit
 <!-- p. 85 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p085-t173 pages=85 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2266,10 +2237,8 @@ Ce solde de 1.446.403.061 euros se décompose comme suit. 1. 650.604.361 euros a
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
-
 <!-- tableau id=p087-t207 pages=87 -->
-ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
+- **Titre** : ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2277,10 +2246,8 @@ ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
 | Crédits de paiement | 745 194 484 | 2 006 444 762 | 2 751 639 246 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p087-t309 pages=87 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2295,10 +2262,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p087-t489 pages=87 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2333,10 +2298,8 @@ Paris 11, Paris 12, Paris 13, Pau, Poitiers, Rennes 1 Rennes 2, Toulouse 3, Tour
 <!-- p. 89 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
-#### ACTION n° 02 : Formation initiale et continue de niveau master
-
 <!-- tableau id=p089-t177 pages=89 -->
-ACTION n° 02 : Formation initiale et continue de niveau master
+- **Titre** : ACTION n° 02 : Formation initiale et continue de niveau master
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2359,10 +2322,8 @@ ACTION n° 02 : Formation initiale et continue de niveau master
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p089-t471 pages=89 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2383,10 +2344,8 @@ Le montant total des subventions pour charges de service public s’élève sur 
 | Crédits de paiement | 61 684 609 | 269 690 466 | 331 375 075 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p090-t304 pages=90 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2399,10 +2358,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p090-t459 pages=90 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2418,10 +2375,8 @@ Les subventions pour charges de service public de cette action s’élèvent sur
 
 19,0 M€ sont attribués aux établissements dont la dotation est effectuée en dehors du modèle d’allocation des moyens, au titre de la dotation de fonctionnement, au titre de la dotation contractuelle de ces établissements et au titre des crédits destinés aux monitorats.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p091-t217 pages=91 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2441,10 +2396,8 @@ L’institut universitaire européen de Florence (IUE Florence) : 5,6 M€ Cet i
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p091-t699 pages=91 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2480,10 +2433,8 @@ La mesure nouvelle de 4,5 M€ inscrite au PLF 2010, rajoutée au montant de la 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 93 -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p093-t160 pages=93 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2498,10 +2449,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p093-t340 pages=93 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2540,10 +2489,8 @@ La politique menée en faveur de la documentation et de l’information scientif
 | Crédits de paiement | 282 722 861 | 570 130 101 | 852 852 962 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p095-t415 pages=95 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2556,10 +2503,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p095-t570 pages=95 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2585,10 +2530,8 @@ L’année 2010 est l’année de renouvellement des contrats quadriennaux des 4
 <!-- p. 97 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p097-t160 pages=97 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2601,10 +2544,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p097-t315 pages=97 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2627,10 +2568,8 @@ Les subventions pour charges de service public de cette action correspondent à 
 | Crédits de paiement | 158 260 310 | 377 571 622 | 535 831 932 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p098-t454 pages=98 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2643,10 +2582,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p098-t609 pages=98 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2669,10 +2606,8 @@ L’année 2010 est l’année de renouvellement des contrats quadriennaux des 4
 | Crédits de paiement | 4 914 352 | 9 434 106 | 14 348 458 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p099-t717 pages=99 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2687,10 +2622,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p100-t193 pages=100 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2708,10 +2641,8 @@ Sur cette action sont inscrits en subventions pour charges de service public, 9,
 | Crédits de paiement | 42 194 619 | 97 008 730 | 139 203 349 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p100-t584 pages=100 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2727,10 +2658,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p101-t197 pages=101 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2758,10 +2687,8 @@ Les subventions pour charges de service public de cette action correspondent à 
 | Crédits de paiement | 276 546 589 | 626 081 415 | 902 628 004 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p102-t380 pages=102 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2775,10 +2702,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p102-t547 pages=102 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2801,10 +2726,8 @@ L’ensemble des établissements de cette vague rassemblaient en 2008, pour cett
 | Crédits de paiement | 243 886 095 | 667 660 456 | 911 546 551 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p103-t717 pages=103 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2821,10 +2744,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p104-t206 pages=104 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2842,10 +2763,8 @@ Les subventions pour charges de service public de cette action correspondent à 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 105 -->
 
-#### ACTION n° 13 : Diffusion des savoirs et musées
-
 <!-- tableau id=p105-t151 pages=105 -->
-ACTION n° 13 : Diffusion des savoirs et musées
+- **Titre** : ACTION n° 13 : Diffusion des savoirs et musées
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2853,10 +2772,8 @@ ACTION n° 13 : Diffusion des savoirs et musées
 | Crédits de paiement | 32 738 075 | 46 998 358 | 79 736 433 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p105-t252 pages=105 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2871,10 +2788,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p105-t433 pages=105 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2911,10 +2826,8 @@ La part destinée aux actions spécifiques représente 2,1 M€. Ces crédits so
 <!-- p. 107 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 107 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p107-t167 pages=107 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2922,7 +2835,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p107-t289 pages=107 -->
-0,02 M€ sont destinés au financement d’associations dans le domaine de la muséologie. ACTION n° 14 : Immobilier
+- **Titre** : 0,02 M€ sont destinés au financement d’associations dans le domaine de la muséologie. ACTION n° 14 : Immobilier
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2930,10 +2843,8 @@ DÉPENSES D’INTERVENTION
 | Crédits de paiement | 129 734 730 | 1 243 049 648 | 1 372 784 378 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p107-t391 pages=107 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -2946,10 +2857,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p107-t546 pages=107 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3002,10 +2911,8 @@ Même si l’établissement public d’aménagement universitaire – EPAU, cré
 
 L’adéquation des locaux mis à disposition des établissements avec leurs besoins immobiliers n’est pas toujours satisfaisante. Ainsi, certains d’entre eux, qui ne disposent pas de surfaces suffisantes notamment de façon provisoire lors d’une restructuration, peuvent être amenés à recourir à des locations. Une enveloppe de 19,3 M€ en AE et CP est destinée à soutenir les établissements pour des charges locatives.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p109-t492 pages=109 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3027,10 +2934,8 @@ Des projets non intégrés dans les contrats de projets signés entre l’État 
 
 Institut national d’histoire de l’art (INHA) Le réaménagement du site Richelieu au profit de l’INHA est une opération d’envergure qui nécessite d’être étalée sur plusieurs années de 2006 à 2013. Pour la tranche 2010, la participation attendue du ministère de l’enseignement supérieur et de la recherche est de 5,8 M€ en AE et 8 M€ en CP. Contrats triennaux « Strasbourg capitale européenne » 2006-2008 et 2009-2011 Le contrat triennal 2006-2008, signé le 13 novembre 2006 entre l’État, la ville, la communauté urbaine de Strasbourg, la région Alsace et le département du Bas-Rhin sera suivi d’un prochain contrat couvrant la période 2009-2011, en cours de signature. En 2010, il convient de couvrir en CP à hauteur de 1 M€ les AE ouvertes antérieurement au titre du triennal 2006-2008 et de prévoir une enveloppe d’AE et de CP pour financer les opérations du nouveau contrat pour lequel la participation de l’État devrait atteindre 26 M€. Dans le triennal 2009-2011, devrait être notamment inscrite la rénovation de la bibliothèque nationale de Strasbourg (BNUS) pour laquelle il est prévu que l’État participe à hauteur de 20 M€ et dont 3 M€ en AE et CP sont financés en 2009 sur le plan de relance de l’économie. D’autres opérations ont aussi vocation à s’imputer sur cette enveloppe, à l’exemple de la poursuite de la reconstruction de l’école nationale supérieure de chimie de Mulhouse après une explosion survenue en mars 2006, la construction de locaux pour le RTRA Toulouse School of Economics – TSE, la décontamination du site d’Arcueil ou le programme exceptionnel d’investissement (PEI) pour la Corse. Compte tenu de la nature des opérations hors CPER prévues, ces crédits d’un montant total de 24,08 M€ en AE et 38,36 M€ en CP se répartissent entre les titres 5 (pour les opérations pilotées par l’État) et 7 (pour les opérations à maîtrise d’ouvrage établissements ou collectivités locales). Sur le titre 5, il est prévu d’ouvrir 13,2 M€ en AE et 21 M€ en CP. Au-delà des crédits budgétaires, il est en outre prévu de rattacher des crédits provenant d’une part de collectivités territoriales et d’autres organismes tels que les universités, les centres régionaux des œuvres universitaires, le Centre national de la recherche scientifique (CNRS), et, d’autre part, du Fonds européen de développement régional (FEDER), pour un montant de 56,0 M€ en AE et en CP (dont 2 M€ en AE et 8 M€ en CP pour le FEDER). La majorité des opérations liées aux fonds de concours relatifs aux constructions universitaires s’inscrivent dans le cadre des contrats passés entre l’État et les régions.
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p110-t549 pages=110 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3062,10 +2967,8 @@ Hors projets « opération campus », financés sur des crédits extra budgétai
 
 Sur l’enveloppe des crédits d’opérations, une part correspondant notamment aux opérations de reconstruction et de restructuration est inscrite en titre 7 (126,54 M€ en AE et 123,6 M€ en CP), le solde étant imputé sur le titre 3. COÛTS SYNTHÉTIQUES
 
-#### Décomposition de la dépense immobilière
-
 <!-- tableau id=p111-t499 pages=111 -->
-Décomposition de la dépense immobilière
+- **Titre** : Décomposition de la dépense immobilière
 
 |  | LFI 2007 AE CP | LFI 2007 AE CP | LFI 2008 AE CP | LFI 2008 AE CP | LFI 2009 AE CP | LFI 2009 AE CP | PLF 2010 AE CP | PLF 2010 AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3103,10 +3006,8 @@ Décomposition de la dépense immobilière
 | Crédits de paiement | 498 484 345 | 757 049 553 | 1 255 533 898 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p112-t296 pages=112 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  |  |
 | --- | --- |
@@ -3123,10 +3024,8 @@ EFFECTIFS
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p112-t501 pages=112 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3164,10 +3063,8 @@ La loi « libertés et responsabilités des universités » du 10 août 2007 pr�
 <!-- p. 114 -->
 <!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p114-t470 pages=114 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3183,10 +3080,8 @@ Les dépenses d’intervention sur cette action s’élèvent à 4,2 M€ au tit
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p115-t221 pages=115 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3219,7 +3114,7 @@ Précisions d’ordre méthodologique Les données relatives au budget des opér
 Avertissement
 
 <!-- tableau id=p117-t189 pages=117 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -3235,10 +3130,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p117-t399 pages=117-118 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3280,10 +3173,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 A titre marginal, l’augmentation du nombre d’emplois « hors-plafond État » résulte de la mesure de périmètre évoquée ci-dessus pour les opérateurs secondaires (+ 201 ETP).
 
-#### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p119-t213 pages=119 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3314,10 +3205,9 @@ La politique contractuelle s'inscrit désormais au cœur de la relation entre l'
 <!-- p. 121 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 121 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p121-t415 pages=121-122 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p121-t415 pages=121-122 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3362,7 +3252,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p122-t417 pages=122 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Recettes | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3377,7 +3267,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p122-t602 pages=122 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Ressources | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3399,7 +3289,7 @@ S’agissant des dépenses, leur ventilation par nature montre qu’elles sont a
 Universités RCE 2009 Compte de résultat prévisionnel (en milliers d'euros)
 
 <!-- tableau id=p123-t290 pages=123 -->
-CHARGES CF 2008 BP 2009 PRODUITS CF 2008 BP 2009
+- **Titre** : CHARGES CF 2008 BP 2009 PRODUITS CF 2008 BP 2009
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3429,7 +3319,7 @@ Résultat : Bénéfice 4 983
 Total équilibre du CR 955 273 3 087 924 Total équilibre du CR 955 273 3 087 924
 
 <!-- tableau id=p123-t460 pages=123 -->
-Universités RCE 2009 Tableau de financement abrégé (en milliers d'euros)
+- **Titre** : Universités RCE 2009 Tableau de financement abrégé (en milliers d'euros)
 
 | EMPLOIS | CF 2008 | BP 2009 | RESSOURCES | CF 2008 | BP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3444,7 +3334,7 @@ Universités RCE 2009 Tableau de financement abrégé (en milliers d'euros)
 Universités (RCE +non RCE)
 
 <!-- tableau id=p123-t622 pages=123-124 -->
-Recettes – Prévision 2009
+- **Titre** : Recettes – Prévision 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3474,7 +3364,7 @@ Recettes – Prévision 2009
 <!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p124-t320 pages=124 -->
-Universités RCE Recettes – Prévisions 2009
+- **Titre** : Universités RCE Recettes – Prévisions 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3635,8 +3525,9 @@ Sub ven t ions Et at Sub ven t ions au tr e s Au tr e s r essour c es
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p125-t363 pages=125 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p125-t363 pages=125 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3665,7 +3556,7 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p126-t131 pages=126 -->
-Universités RCE – Budget prévisionnel 2009
+- **Titre** : Universités RCE – Budget prévisionnel 2009
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3751,10 +3642,8 @@ Réalisé 2008
 
 vie étudiante
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p126-t695 pages=126 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -3828,10 +3717,9 @@ Dans le programme 150 « Formations supérieures et recherche universitaire », 
 
 La tutelle des grands établissements est assurée directement par la ministre chargée de l'enseignement supérieur, à l'exception de l’université de technologie Paris-Dauphine, qui relève du recteur de l'académie de Paris. S'agissant des EPA, la tutelle est assurée par le recteur de l'académie compétent. Tous ces opérateurs disposent de l’autonomie pédagogique, administrative et financière. Ils délivrent des diplômes propres mais sont pour la plupart d’entre eux également habilités par la ministre chargée de l’enseignement supérieur à délivrer des diplômes nationaux. Leurs activités de formation, de recherche et de documentation font l’objet, dans le cadre de la carte des formations supérieures, de contrats d’établissement quadriennaux avec l’État. Chaque renouvellement de contrat donne lieu à une évaluation de ces activités.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p128-t391 pages=128-129 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p128-t391 pages=128-129 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3874,7 +3762,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p129-t382 pages=129 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Recettes | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3889,7 +3777,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p129-t567 pages=129 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Ressources | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3904,7 +3792,7 @@ Tableau de financement abrégé (en milliers d’euros)
 Autres établissements à vocation d’enseignement supérieur et recherche
 
 <!-- tableau id=p129-t747 pages=129-130 -->
-Recettes – Prévision 2009
+- **Titre** : Recettes – Prévision 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -4092,8 +3980,9 @@ Sub ven t ion s Et at Sub ven ti ons au tr e s Aut r es r e sso ur ce s
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p131-t182 pages=131 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p131-t182 pages=131 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4204,10 +4093,8 @@ For m at io n R ec her ch e B ibli et m usé es I m m obilie r P ilot a ge et vi
 <!-- p. 132 -->
 <!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2010 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p132-t137 pages=132 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -4268,10 +4155,9 @@ La tutelle de ces établissements est exercée par le ministère chargé de l’
 <!-- p. 135 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 135 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p135-t195 pages=135 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p135-t195 pages=135 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4310,7 +4196,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p136-t155 pages=136 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Recettes | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4325,7 +4211,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p136-t340 pages=136 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Ressources | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4340,7 +4226,7 @@ Tableau de financement abrégé (en milliers d’euros)
 Autres établissements à vocation principale de recherche
 
 <!-- tableau id=p136-t511 pages=136-137 -->
-Recettes – Prévisions 2009
+- **Titre** : Recettes – Prévisions 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -4507,8 +4393,9 @@ Sub ve nt ion s Eta t Su bve nt ion s a ut r es Aut r es r e sso ur ce s
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p137-t628 pages=137 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p137-t628 pages=137 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4527,7 +4414,9 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 138 -->
 <!-- entete-page: 138 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2010 -->
 
-<!-- tableau id=p138-t126 pages=138 unite="(En milliers d’euros)" -->
+<!-- tableau id=p138-t126 pages=138 -->
+- **Unité** : (En milliers d’euros)
+
 | Destination | Personnel Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- |
 | 114 - Immobilier | 1 654 11 468 |  | 24 870 | 37 992 |
@@ -4623,10 +4512,8 @@ For m at ion Re ch er che Bibl i e t m usée s Im mo bil ier Pilo t age e t vi e
 
 ét ud ian te
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p138-t420 pages=138 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -4678,10 +4565,9 @@ Les liens entre les établissements et le ministère relèvent essentiellement d
 <!-- p. 140 -->
 <!-- entete-page: 140 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2010 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p140-t144 pages=140 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p140-t144 pages=140 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4726,7 +4612,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p141-t155 pages=141 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Recettes | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4741,7 +4627,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p141-t340 pages=141 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Ressources | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4754,7 +4640,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p141-t502 pages=141 -->
-Écoles d’ingénieurs RCE 2009 Compte de résultat (en milliers d’euros)
+- **Titre** : Écoles d’ingénieurs RCE 2009 Compte de résultat (en milliers d’euros)
 
 | CHARGES | CF 2008 | BP 2009 | PRODUITS | CF 2008 | BP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -4769,7 +4655,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p141-t682 pages=141 -->
-Écoles d’ingénieurs RCE 2009 Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Écoles d’ingénieurs RCE 2009 Tableau de financement abrégé (en milliers d’euros)
 
 | EMPLOIS | CF 2008 | BP 2009 | RESSOURCES | CF 2008 | BP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -4785,7 +4671,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 142 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p142-t139 pages=142 -->
-Écoles d’ingénieurs (RCE + non RCE) Recettes – Prévision 2009
+- **Titre** : Écoles d’ingénieurs (RCE + non RCE) Recettes – Prévision 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -4812,7 +4698,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p142-t497 pages=142 -->
-Écoles d’ingénieurs (RCE) Recettes – Prévisions 2009
+- **Titre** : Écoles d’ingénieurs (RCE) Recettes – Prévisions 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -4977,8 +4863,9 @@ Su bve nt io ns Et at Sub ve nt ion s a ut re s Aut r es re sso ur ce s
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p143-t560 pages=143-144 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p143-t560 pages=143-144 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5007,7 +4894,7 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- entete-page: 144 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p144-t326 pages=144 -->
-Écoles d’ingénieurs RCE 2009 – Budget prévisionnel 2009
+- **Titre** : Écoles d’ingénieurs RCE 2009 – Budget prévisionnel 2009
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5104,10 +4991,8 @@ For mat ion Recher che Bibl i et mu sées Immob ilier Pilot age et vie
 
 étu diante
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p145-t290 pages=145 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -5146,10 +5031,9 @@ L’activité des EFE relève principalement de l’action 11 « Recherche unive
 
 Les cinq écoles sont placées sous la tutelle du ministère chargé de l’enseignement supérieur.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p146-t450 pages=146 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p146-t450 pages=146 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5173,7 +5057,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p147-t155 pages=147 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Recettes | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5188,7 +5072,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p147-t340 pages=147 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Ressources | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5203,7 +5087,7 @@ Tableau de financement abrégé (en milliers d’euros)
 Écoles françaises à l’étranger
 
 <!-- tableau id=p147-t502 pages=147-148 -->
-Recettes – Prévision 2009
+- **Titre** : Recettes – Prévision 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -5357,8 +5241,9 @@ Sub ven ti ons Et at Subv ent io ns a ut r es Aut r es r essou r ces
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p148-t551 pages=148 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p148-t551 pages=148 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5451,10 +5336,8 @@ Réalisé 2008
 
 ét ud ian te
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p149-t305 pages=149 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -5477,10 +5360,9 @@ Au titre du programme 231, les ENS relèvent de l’action 03 « santé des étu
 
 Les ENS sont placées sous la tutelle de la ministre chargée de l’enseignement supérieur. Celles d’Ulm et de Cachan relèvent d’un décret du 26 août 1987 ; un décret statutaire relatif à la nouvelle ENS de Lyon devrait entrer en vigueur au 31 décembre 2009. Chaque ENS conclut un contrat quadriennal avec le ministère en charge de l’enseignement supérieur. Cet engagement permet de fixer les objectifs en termes d’offre de formation, de diversification des parcours, d’ouverture internationale, de développement et de rayonnement de l’école. Les deux ENS d’Île-de-France négocieront fin 2009 leur contrat pour la période 2010-2013. La nouvelle ENS lyonnaise devra présenter un nouveau projet à la rentrée 2010 à l’issue de son évaluation par l’AERES.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p150-t335 pages=150-151 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p150-t335 pages=150-151 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5521,7 +5403,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p151-t273 pages=151 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Recettes | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5536,7 +5418,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p151-t459 pages=151 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Ressources | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5551,7 +5433,7 @@ Tableau de financement abrégé (en milliers d’euros)
 Écoles normales supérieures
 
 <!-- tableau id=p151-t631 pages=151-152 -->
-Recettes – Prévisions 2009
+- **Titre** : Recettes – Prévisions 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -5704,8 +5586,9 @@ Su bve nt ion s Et at Su bve nt ion s au tr es Aut re s r essour ce s
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p152-t668 pages=152-153 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p152-t668 pages=152-153 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5819,10 +5702,8 @@ For m at ion Rec he rc he Bi bli et mu sé es I mm obi lier Pilo t age e t vi e
 
 ét ud ian te
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p153-t620 pages=153 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -5878,10 +5759,9 @@ Le ministère siège au conseil d’administration de l’établissement public 
 
 Depuis sa création et jusqu’au 31 décembre  2009, l'EPCJ a bénéficié (toutes sources de financement confondues) d'un montant d'autorisations d’engagement de 1 092,7 M€ couverts à hauteur de 976,1 M€ en crédits de paiement. Cette somme conséquente est justifiée par l’importance et la complexité du chantier.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p155-t207 pages=155 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p155-t207 pages=155 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5894,7 +5774,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p155-t373 pages=155 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Recettes | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5909,7 +5789,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p155-t558 pages=155 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Ressources | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5925,7 +5805,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 156 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p156-t143 pages=156 -->
-EPCJ Recettes – Prévisions 2009
+- **Titre** : EPCJ Recettes – Prévisions 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -5952,8 +5832,9 @@ EPCJ Recettes – Prévisions 2009
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p156-t551 pages=156 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p156-t551 pages=156 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5978,10 +5859,9 @@ Les IEP relèvent, au sein du programme 150 « Formations supérieures et recher
 
 Leurs activités de formation, de recherche et de documentation font l’objet, dans le cadre de la carte des formations supérieures, de contrats d’établissement quadriennaux avec l’État ; et chaque renouvellement de contrat donne lieu à une évaluation de ces activités et de l’établissement lui-même. Les IEP pourront, dans des conditions fixées par décret, demander à bénéficier des responsabilités et des compétences élargies en matière budgétaire et de gestion des ressources humaines, définies par la loi relative aux libertés et responsabilités des universités, être habilités à créer une fondation partenariale et à bénéficier du transfert des biens mobiliers et immobiliers appartenant à l’État qui leur sont affectés ou sont mis à leur disposition. Le directeur d’un IEP est nommé par décret, sur proposition du conseil d’administration de l’établissement (le conseil de direction pour l’IEP de Paris). Pour les IEP de province, la tutelle de ces établissements est exercée par les recteurs, représentants de la ministre chargée de l’enseignement supérieur. S’agissant de l’IEP de Paris, les services centraux du ministère assurent directement ce rôle.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p157-t712 pages=157-158 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p157-t712 pages=157-158 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6015,7 +5895,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p158-t553 pages=158 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Recettes | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6033,7 +5913,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 159 -->
 
 <!-- tableau id=p159-t131 pages=159 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) | Ressources | Exécution 2008 | Budget prévisionnel 2009 + DM1 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6046,7 +5926,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p159-t303 pages=159 -->
-Instituts d’études politiques Recettes – Prévisions 2009
+- **Titre** : Instituts d’études politiques Recettes – Prévisions 2009
 
 | Origine des recettes | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -6203,8 +6083,9 @@ Sub ven ti ons Et at Subv ent io ns a ut r es Aut r es r essou r ces
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p160-t341 pages=160 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p160-t341 pages=160 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6291,10 +6172,8 @@ For m at ion Rec he rc he Bi bli et mu sé es I mm obi lier Pilo t age e t vi e
 <!-- p. 161 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 161 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p161-t137 pages=161 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -6450,10 +6329,8 @@ DU PREMIER DEGRÉ
 <!-- p. 163 -->
 <!-- entete-page: PLF 2010 Formations supérieures et recherche universitaire ANALYSE DES COÛTS Programme n° 150 163 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p163-t168 pages=163 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6591,10 +6468,8 @@ Permettre à chacun un égal accès aux études supérieures, une même chance d
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p171-t254 pages=171 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6605,10 +6480,8 @@ Permettre à chacun un égal accès aux études supérieures, une même chance d
 | Total |  | 424 994 773 | 28 000 000 | 1 562 023 025 | 2 015 017 798 | 6 000 000 |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p171-t434 pages=171 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6624,10 +6497,8 @@ Permettre à chacun un égal accès aux études supérieures, une même chance d
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p172-t255 pages=172 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6638,10 +6509,8 @@ Permettre à chacun un égal accès aux études supérieures, une même chance d
 | Total |  | 65 024 616 | 434 516 097 | 28 000 000 | 1 536 227 075 | 2 063 767 788 | 4 000 000 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p172-t434 pages=172 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6655,10 +6524,8 @@ Permettre à chacun un égal accès aux études supérieures, une même chance d
 <!-- p. 173 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 173 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p173-t237 pages=173 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -6689,10 +6556,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (3)
-
-<!-- tableau id=p174-t342 pages=174 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+<!-- tableau id=p174-t342 pages=174 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -6719,10 +6585,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- p. 175 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 175 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (3)
-
-<!-- tableau id=p175-t137 pages=175 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
+<!-- tableau id=p175-t137 pages=175 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -6746,10 +6611,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p176-t236 pages=176 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6867,7 +6730,7 @@ Les études statistiques montrent que les chances de réussite pour l’enfant s
 #### INDICATEUR 1.1 : Accès à l’enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p182-t148 pages=182 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6883,7 +6746,7 @@ Pourcentage de jeunes suivant ou ayant suivi des études supérieures, parmi l�
 #### INDICATEUR 1.2 : Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p182-t608 pages=182 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6904,7 +6767,7 @@ Les mesures prises doivent jouer un rôle non négligeable pour favoriser l’é
 #### INDICATEUR 1.3 : Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p183-t290 pages=183 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6932,7 +6795,7 @@ Les mouvements étudiants de 2007 ayant donné lieu à un fléchissement du taux
 #### INDICATEUR 2.1 : Répartition de la couverture des besoins en logements
 
 <!-- tableau id=p184-t236 pages=184 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6948,7 +6811,7 @@ Cet indicateur permet d’apprécier la progression du taux de couverture des be
 #### INDICATEUR 2.2 : Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p184-t534 pages=184 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6966,7 +6829,7 @@ Cet indicateur est basé sur les enquêtes de l’OVE. L’enquête triennale me
 #### INDICATEUR 2.3 : Taux de couverture des dépenses d’hébergement et de restauration par des ressources propres
 
 <!-- tableau id=p185-t160 pages=185 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6986,7 +6849,7 @@ L’objectif est d’assurer un meilleur suivi sanitaire de la population étudi
 #### INDICATEUR 3.1 : Pourcentage des étudiants du cursus licence ayant bénéficié d’une visite médicale au cours de l’année
 
 <!-- tableau id=p186-t160 pages=186 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7002,10 +6865,8 @@ Précisions méthodologiques : Les résultats de l’année n sont calculés par
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p187-t221 pages=187 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7016,10 +6877,8 @@ Précisions méthodologiques : Les résultats de l’année n sont calculés par
 | Total |  |  | 2 015 017 798 | 2 015 017 798 |  | 2 014 017 798 | 2 014 017 798 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p187-t413 pages=187 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -7030,10 +6889,9 @@ DÉPENSES DE PERSONNEL
 | Total | 1 371 | 0 | -1 371 |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p187-t603 pages=187 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p187-t603 pages=187 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | Sorties prévues | dont départs en retraite | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- |
@@ -7051,10 +6909,8 @@ L’ensemble des emplois relevant du Titre 2 du programme « Vie étudiante » e
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p188-t162 pages=188 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -7078,7 +6934,7 @@ A compter du 1er janvier 2010, les crédits du titre 2 du programme 231 sont tra
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p188-t561 pages=188 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2009 | CP réalisés au 31/12/2009 | AE demandées pour 2010 | CP demandés pour 2010 | CP sur engage-ments à couvrir après 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7087,7 +6943,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p188-t644 pages=188 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2010 | CP sur engagements à couvrir après 2010 |  |
 | --- | --- | --- |
@@ -7099,10 +6955,8 @@ Les éléments d’explication relatifs aux contrats de projet Etat-régions 200
 <!-- p. 189 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 189 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p189-t173 pages=189 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -7118,7 +6972,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 7 000 000 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. En 2010, seuls les crédits des contrats de projet Etat-régions sont inscrits pour des montants où les AE diffèrent des CP, selon un échéancier prévisionnel sur trois années : 25% des crédits de paiement couvrent les autorisations d’engagement ouvertes en année n, 50% les AE de l’année n-1 et le solde les AE de l’année n-2
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. En 2010, seuls les crédits des contrats de projet Etat-régions sont inscrits pour des montants où les AE diffèrent des CP, selon un échéancier prévisionnel sur trois années : 25% des crédits de paiement couvrent les autorisations d’engagement ouvertes en année n, 50% les AE de l’année n-1 et le solde les AE de l’année n-2
 <!-- /tableau -->
 
 <!-- p. 190 -->
@@ -7126,10 +6980,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Aides directes
-
 <!-- tableau id=p190-t207 pages=190 -->
-ACTION n° 01 : Aides directes
+- **Titre** : ACTION n° 01 : Aides directes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7139,10 +6991,8 @@ ACTION n° 01 : Aides directes
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p190-t346 pages=190 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7153,10 +7003,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits ouverts au PLF 2010 au titre des subventions pour charges de service public, d’un montant de 17,48 M€ en AE et en CP correspondent à la part du financement allouée par l’Etat au réseau des œuvres universitaires et scolaires pour la couverture de la rémunération et les charges connexes des personnels administratifs chargés de la gestion des aides directes (gestion du dossier social étudiant) dans les 28 centres régionaux des œuvres universitaires et scolaires (CROUS). Sur les 2 804 équivalents temps plein (ETP) de personnels administratifs titulaires rémunérés sur le budget des établissements du réseau, 613 ETP assurent l’instruction des dossiers de bourses en 2009.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p190-t608 pages=190 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7232,10 +7080,8 @@ Ces crédits correspondent au financement du fonds de garantie du nouveau systè
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p193-t716 pages=193 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7249,10 +7095,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Dans le cadre de la subvention pour charges de service public versée par l’Etat au réseau des oeuvres, 248,2 M€ en AE et CP sont destinés à financer les dépenses relatives à la gestion du logement et de la restauration universitaires, selon la répartition suivante. Les rémunérations des personnels : 154,1 M€ 128,0 M€ sont affectés aux dépenses de fonctionnement du réseau des œuvres et à la rémunération des personnels ouvriers des CROUS (9.990 ETP pour 2009) qui assurent le fonctionnement des résidences et des restaurants universitaires ; les rémunérations des personnels administratifs des CROUS (1.007 ETP) mobilisent 26,1 M€. Le logement et la restauration étudiants : 91,6 M€ ; Le réseau est un des principaux acteurs en matière de politique de logement étudiant et intervient notamment dans la mise en œuvre du plan Anciaux en participant au financement des réhabilitations et en assurant le premier équipement des nouveaux logements. Pour l’année 2009-2010, sont envisagées plus de 8.400 réhabilitations et 3.800 constructions neuves. Les nouveaux logements livrés chaque année permettent de se rapprocher de l’objectif défini par le plan Anciaux. Parallèlement, le réseau poursuit ses actions de réhabilitation, de modernisation et de mise aux normes d’hygiène et de sécurité des restaurants universitaires à raison de deux grosses structures par an. La politique de reconquête du public étudiant menée par les CROUS dépend en grande partie du bon état de ses restaurants universitaires. Depuis 2004, la fréquentation des restaurants a augmenté selon les années entre 1,2 % et 1,4 %. Après la baisse de 1,4 % en 2007, l’année 2008 a vu le taux de fréquentation remonter sensiblement au-dessus des 1 % mais une diminution est prévue en 2009 en raison des mouvements étudiants dans les universités au cours du 1er semestre 2009. Les éléments d’analyse concernant ces deux volets figurent dans la partie « opérateur » du projet annuel de performance. Enfin, 1,9 M€ sont prévus pour l’informatique du réseau des œuvres universitaires et scolaires et 0,6 M€ pour la formation des personnels du CNOUS et des CROUS affectés aux achats de restauration et de logement.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p194-t604 pages=194 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7268,10 +7112,8 @@ Le développement et l’amélioration du logement étudiant constituent une pri
 
 Dans le cadre du Plan de relance de l’économie, 20,1 M€ en AE et 11,45 M€ en CP ont été affectés en 2009 au logement étudiant afin d’accélérer la réalisation des CPER. En outre, 26,93 M€ en AE et 10,26 M€ en CP ont été directement attribués au réseau pour financer les projets de rénovation de logements étudiants pilotés par les CROUS.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p195-t191 pages=195 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7289,10 +7131,8 @@ Les crédits prévus au titre des transferts aux autres collectivités s‘élè
 | Crédits de paiement |  | 65 732 439 | 65 732 439 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p195-t511 pages=195 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -7307,10 +7147,8 @@ EFFECTIFS
 
 (**) Enseignants des services (inter)universitaires d’activités physiques et sportives – S(I)UAPS NB: effectifs en ETPT ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p195-t723 pages=195 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7342,10 +7180,8 @@ Un transfert de 17,0 M€ en AE et en CP vers le programme 150 concerne les rém
 
 - des aides au financement de dispositifs structurels et collectifs nécessaires à l’accompagnement des études : acquisition de matériel et de logiciels adaptés, mise en accessibilité de la documentation dans les bibliothèques, périphériques de travail…. En outre, une dotation de 25 M€ (en augmentation de 5 M€ par rapport à 2009) est destinée à financer les travaux immobiliers d’accessibilité dans les établissements d’enseignement supérieur ainsi que dans les restaurants et résidences universitaires des CROUS et de la Cité internationale universitaire de Paris (rampes d’accès, automatisation d’ouverture des portes, installation d’ascenseurs, pose d’appareils sanitaires adaptés…). En 2009, 10 M€ en AE et en CP supplémentaires ont été affectés aux travaux d’accessibilité pour les étudiants handicapés dans le cadre du Plan de relance de l’économie. 2,37 M€ sont destinés aux activités culturelles. Il s’agit des actions menées dans le domaine culturel par le réseau des œuvres universitaires et scolaires. Ce sont 34,4 ETPT qui sont affectés à la gestion des activités culturelles pour 2009.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p197-t599 pages=197 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7376,10 +7212,8 @@ Le montant des transferts aux autres collectivités de cette action s’élève 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p198-t627 pages=198 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7408,10 +7242,8 @@ Cette action regroupe les crédits :
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p200-t221 pages=200 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7426,7 +7258,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p200-t427 pages=200 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -7442,10 +7274,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p200-t650 pages=200 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7488,7 +7318,7 @@ Sans en être l’unique acteur, le réseau des œuvres universitaires est le pr
 <!-- entete-page: 202 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p202-t152 pages=202 -->
-Le fonctionnement de l’activité hébergement est essentiellement financé par les ressources propres des CROUS.
+- **Titre** : Le fonctionnement de l’activité hébergement est essentiellement financé par les ressources propres des CROUS.
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -7503,7 +7333,7 @@ En 2008, le taux de couverture des dépenses par les ressources propres a augmen
 | Prévision | 84 M€ | 136,4 M€ | 161,5 M€ | 119,2 M€ |
 | › Exécution * | 101 M€ | 102 M€ | non disponible | - |
 
-* exécution hors CPER En 2009, 84,6 M€ proviennent de subventions ; 34,6 M€ sont apportés par les établissements sur leurs ressources propres, dont l’emprunt, soit une diminution de 6% par rapport à 2008. Leur contribution, même si elle s’amoindrit compte tenu de la dégradation du résultat de certains établissements, doit être soulignée car elle représente, en 2009, sur cette activité, environ 30% de l’ensemble des financements. En outre, en 2009, le réseau bénéficie du Plan de relance avec 26,9 M€ en AE et 10,3 M€ en CP, permettant la réhabilitation de résidences existantes et la construction de nouvelles. Le nombre de places disponibles offert par le réseau des œuvres universitaires et scolaires pour les étudiants a régulièrement augmenté depuis l’exercice 2002 et a pris un nouvel essor en 2006 ; les chiffres, qui n’avaient pas encore atteint les niveaux prévus pour des raisons financières ou techniques, sont désormais dans une phase dynamique de rattrapage. Cette tendance devrait se confirmer, l’objectif étant, d’ici 2010, de réhabiliter 13 000 chambres supplémentaires et d’équiper 6 000 constructions nouvelles.
+- **Note** : * exécution hors CPER En 2009, 84,6 M€ proviennent de subventions ; 34,6 M€ sont apportés par les établissements sur leurs ressources propres, dont l’emprunt, soit une diminution de 6% par rapport à 2008. Leur contribution, même si elle s’amoindrit compte tenu de la dégradation du résultat de certains établissements, doit être soulignée car elle représente, en 2009, sur cette activité, environ 30% de l’ensemble des financements. En outre, en 2009, le réseau bénéficie du Plan de relance avec 26,9 M€ en AE et 10,3 M€ en CP, permettant la réhabilitation de résidences existantes et la construction de nouvelles. Le nombre de places disponibles offert par le réseau des œuvres universitaires et scolaires pour les étudiants a régulièrement augmenté depuis l’exercice 2002 et a pris un nouvel essor en 2006 ; les chiffres, qui n’avaient pas encore atteint les niveaux prévus pour des raisons financières ou techniques, sont désormais dans une phase dynamique de rattrapage. Cette tendance devrait se confirmer, l’objectif étant, d’ici 2010, de réhabiliter 13 000 chambres supplémentaires et d’équiper 6 000 constructions nouvelles.
 <!-- /tableau -->
 
 <!-- tableau id=p202-t660 pages=202 -->
@@ -7524,10 +7354,9 @@ En 2008, le chiffre d’affaires a augmenté de 5,4%, dont 3,5% dus à une repri
 
 - et ponctuellement, la mise en place de dispositif exceptionnel, et d’autre part, pour le paiement des rémunérations des personnels gérant les dossiers de bourses. Les autres bourses sont imputées directement sur le budget de l’Etat.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p203-t595 pages=203 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p203-t595 pages=203 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7551,7 +7380,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p204-t200 pages=204 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -7566,7 +7395,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p204-t377 pages=204 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -7576,9 +7405,9 @@ Tableau de financement abrégé (en milliers d’euros)
 |  |  |  | Autres ressources | 8 848 | 14 079 |
 | Total des emplois | 151 065 | 178 355 | Total des ressources | 142 483 | 168 153 |
 | Apport au fonds de roulement |  |  | Prélèvement sur le fonds de roulement | 8 582 | 10 202 |
-<!-- /tableau -->
 
-Avertissement : Les dépenses présentées n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif. Les différentes ressources du réseau des œuvres universitaires et scolaires sont retracées dans les tableaux donnés ci-dessus. Les ressources de fonctionnement s’élèvent à 1 030,32 M€ et correspondent aux seules opérations donnant lieu à encaissement. Il faut noter dans la présentation suivante que les ressources propres représentent près de la moitié des ressources de l’opérateur.
+- **Note** : Les dépenses présentées n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif. Les différentes ressources du réseau des œuvres universitaires et scolaires sont retracées dans les tableaux donnés ci-dessus. Les ressources de fonctionnement s’élèvent à 1 030,32 M€ et correspondent aux seules opérations donnant lieu à encaissement. Il faut noter dans la présentation suivante que les ressources propres représentent près de la moitié des ressources de l’opérateur.
+<!-- /tableau -->
 
 #### LES RESSOURCES PROPRES : 597,20 M€
 
@@ -7636,8 +7465,9 @@ Ce sont essentiellement des ressources affectées réparties en :
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p206-t418 pages=206 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p206-t418 pages=206 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7717,10 +7547,8 @@ Apport des CNOUS : On constate ainsi que l’apport des CNOUS dans le financemen
 | › - des remboursements de prêts | 0,60 M€ |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p209-t319 pages=209 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -7802,10 +7630,8 @@ L’ÉDUCATION NATIONALE
 
 L’ÉDUCATION NATIONALE
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p210-t676 pages=210 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -7933,10 +7759,8 @@ Enfin, dernier objectif transversal du programme qu’il convient de mentionner,
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p216-t254 pages=216 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -7958,10 +7782,8 @@ Enfin, dernier objectif transversal du programme qu’il convient de mentionner,
 <!-- p. 217 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 217 -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p217-t254 pages=217 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -7985,10 +7807,8 @@ Enfin, dernier objectif transversal du programme qu’il convient de mentionner,
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p218-t255 pages=218 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -8010,10 +7830,8 @@ Enfin, dernier objectif transversal du programme qu’il convient de mentionner,
 <!-- p. 219 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 219 -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p219-t254 pages=219 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -8035,10 +7853,8 @@ Enfin, dernier objectif transversal du programme qu’il convient de mentionner,
 <!-- p. 220 -->
 <!-- entete-page: 220 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p220-t237 pages=220 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -8062,10 +7878,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ». A noter que l’évaluation de la dépense fiscale 200302 fait exception à cette règle : par conséquent, le chiffrage du crédit d’impôt en faveur de la recherche tient compte de la prorogation de la mesure de restitution anticipée proposée dans le projet de loi de finances pour 2010.
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p221-t371 pages=221 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p221-t371 pages=221 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -8085,10 +7900,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- p. 222 -->
 <!-- entete-page: 222 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (1)
-
-<!-- tableau id=p222-t137 pages=222 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+<!-- tableau id=p222-t137 pages=222 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -8099,10 +7913,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 | Coût total des dépenses fiscales |  | 71 | 77 | 81 |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p222-t302 pages=222 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p222-t302 pages=222 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -8118,10 +7931,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p223-t236 pages=223 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -8368,7 +8179,7 @@ La qualité de la science française se manifeste principalement par sa capacit�
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p234-t612 pages=234 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8388,7 +8199,7 @@ Sources des données : base de données Thomson Reuters-Institute for Scientific
 #### INDICATEUR 1.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p235-t354 pages=235 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8405,7 +8216,7 @@ Mode de calcul : l'impact immédiat des opérateurs du programme se calcule en d
 #### INDICATEUR 1.3 : Efficience de la production scientifique : indice de coût d’une publication à bonne visibilité internationale
 
 <!-- tableau id=p236-t160 pages=236 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8424,7 +8235,7 @@ Accroître le dynamisme des équipes de recherche est un objectif essentiel dans
 #### INDICATEUR 2.1 : Rapport entre le financement sur projets et le financement récurrent
 
 <!-- tableau id=p237-t148 pages=237 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8443,7 +8254,7 @@ Mode de calcul : l’indicateur présente deux évaluations du rapport entre le 
 #### INDICATEUR 2.2 : Part des publications des opérateurs du programme dans les domaines de pointe de la recherche
 
 <!-- tableau id=p237-t708 pages=237 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8462,7 +8273,7 @@ Les organismes de recherche du programme construisent un socle de production de 
 #### INDICATEUR 3.1 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p238-t687 pages=238 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8481,7 +8292,7 @@ Source des données : comptes financiers et budgets des opérateurs. Observation
 #### INDICATEUR 3.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p239-t264 pages=239 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8495,7 +8306,7 @@ Mode de calcul : le pourcentage est obtenu en divisant la recette nette réalis�
 #### INDICATEUR 3.3 : Taux de succès des moyens accordés aux dispositifs d’incubation et de création d’entreprises
 
 <!-- tableau id=p239-t549 pages=239 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8516,7 +8327,7 @@ Mode de calcul : ratio calculé annuellement du chiffre d’affaires de l‘ann�
 #### INDICATEUR 3.4 : Dépenses de R&D privée supplémentaires par euro de crédit d’impôt recherche
 
 <!-- tableau id=p240-t281 pages=240 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8545,7 +8356,7 @@ L'Espace européen de la recherche (EER), conçu au sens large, regroupe des pol
 #### INDICATEUR 4.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
 <!-- tableau id=p241-t468 pages=241 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8563,7 +8374,7 @@ Mode de calcul : Taux de participation : on observe ici les participations d’�
 #### INDICATEUR 4.2 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 27) dans les articles des opérateurs du programme
 
 <!-- tableau id=p242-t160 pages=242 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8577,7 +8388,7 @@ Mode de calcul : nombre de publications produites par les opérateurs en collabo
 #### INDICATEUR 4.3 : Part du PCRD attribuée à des équipes françaises
 
 <!-- tableau id=p242-t412 pages=242 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8598,7 +8409,7 @@ L’accroissement de la mobilité des chercheurs vers l’entreprise vise à int
 #### INDICATEUR 5.1 : Nombre de chercheurs du secteur public ayant rejoint une entreprise dans l’année
 
 <!-- tableau id=p243-t277 pages=243 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8635,7 +8446,7 @@ L‘un des enjeux nationaux est d’encourager les partenariats et les échanges
 #### INDICATEUR 6.1 : Taux de chercheurs étrangers dans les recrutements
 
 <!-- tableau id=p244-t223 pages=244 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8651,10 +8462,8 @@ Mode de calcul : nombre  de chercheurs étrangers recrutés dans l’année / no
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p245-t221 pages=245 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8678,7 +8487,7 @@ Mode de calcul : nombre  de chercheurs étrangers recrutés dans l’année / no
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p245-t726 pages=245 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2009 | CP réalisés au 31/12/2009 | AE demandées pour 2010 | CP demandés pour 2010 | CP sur engage-ments à couvrir après 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8690,7 +8499,7 @@ Génération CPER 2007-2013
 <!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p246-t128 pages=246 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2010 | CP sur engagements à couvrir après 2010 |  |
 | --- | --- | --- |
@@ -8715,10 +8524,8 @@ Les  moyens inscrits en PLF 2010 pour les organismes de recherche subventionnés
 <!-- p. 248 -->
 <!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p248-t170 pages=248 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -8761,10 +8568,8 @@ non couverts par des paiements au 31/12/2008
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Pilotage et animation
-
 <!-- tableau id=p249-t207 pages=249 -->
-ACTION n° 01 : Pilotage et animation
+- **Titre** : ACTION n° 01 : Pilotage et animation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8774,10 +8579,8 @@ ACTION n° 01 : Pilotage et animation
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p249-t346 pages=249 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8815,10 +8618,8 @@ Cette enveloppe regroupe les crédits de fonctionnement des services du ministè
 
 La procédure d'accueil de post-doctorants permet de recruter de jeunes docteurs, français ou étrangers, dans le cadre d’un contrat dont la durée ne peut excéder 18 mois, menant un projet de recherche soutenu par un laboratoire public et favorisant leur insertion professionnelle. Le coût unitaire mensuel chargé d’un post-doctorant est de 2.927,83 € en EPST et en EPIC. Le montant de la dotation à inscrire au PLF résulte du produit du coût du salaire mensuel chargé par le nombre de « mois contrats » à payer dans l'année. Ce coût prend en compte la taxe sur les salaires résiduelle de certains EPIC (BRGM, IRSN, IFREMER, CEA, CIRAD). Cette taxe sur les salaires résiduelle résulte du régime de la TVA calculée sur les subventions versées par le ministère, qui détermine le régime fiscal applicable à chacun des établissements. Compte tenu de la signature et du renouvellement par « cohortes » successives depuis le 1er  juillet 2003 de contrats de 18 mois prenant effet au 1er janvier ou au 1er juillet, le stock des « mois contrats » financés en 2009 s’élevait à 7.800. En 2010, le nombre de mois contrats s’élève à 6.036 (après le gage de 50 suppressions supplémentaires pour les 30 créations d’emplois prévues à l’INRIA et les 20 à l’ANR le stock 2010 s’établit à 503 supports réels et 483 théoriques). Compte tenu de ces éléments, la dotation destinée au financement des « post-doc » s’élève à 17,672 M€ (AE=CP) en 2010. Sous action n° 8 : renforcement des liens entre science et société  (1,638 M€ en AE=CP) -  Institut des hautes études pour la science et la technologie (IHEST) L’Institut des hautes études pour la science et la technologie (IHEST) est un établissement public administratif institué par le décret n° 2007-634 du 27 avril 2007. Il assure une mission de formation, de diffusion de la culture scientifique dans la société. A la fois lieu d’échanges, tête de réseau et vivier de compétences pour la recherche, l’IHEST vise à anticiper la demande des citoyens sur la science et la technologie, à renforcer le dialogue sur les finalités de la recherche, ses méthodes, ses résultats et son évaluation. Les dépenses de fonctionnement de l’IHEST sont liées à la formation des auditeurs (frais de transport, d’hébergement, de restauration, location de salles, de rémunération des intervenants…). Par ailleurs, la diffusion de la culture scientifique nécessite des investissements en termes d’information et de production de contenus éditoriaux. La subvention de l’IHEST, destinée à financer ces dépenses, a été reconduite à hauteur de 1,638 M€ (AE=CP) en 2010.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p251-t579 pages=251 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8905,10 +8706,8 @@ Les autres dispositifs de CST financés sont :
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p255-t405 pages=255 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8921,10 +8720,8 @@ Il est prévu une subvention pour charges de service public à l’Agence nation
 
 #### DÉPENSES D’INTERVENTION
 
-#### ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé
-
 <!-- tableau id=p255-t664 pages=255 -->
-ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé
+- **Titre** : ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8937,10 +8734,8 @@ ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p256-t197 pages=256 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8959,10 +8754,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 - promouvoir le site d'Evry et la génomique.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p256-t548 pages=256 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9021,10 +8814,8 @@ Créé en 1982 et transformé en Fondation reconnue d’utilité publique en 199
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p259-t690 pages=259 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9038,10 +8829,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, dans le cadre des subventions pour charges de service public aux principaux opérateurs du programme inscrites pour 2010, un montant de 503,969 M€ en autorisations d’engagement et crédits de paiement (258,726 M€ pour le CNRS ; 89,782 M€ pour l’INRIA ; 155,461 M€ pour le CEA). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p260-t251 pages=260 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9070,10 +8859,8 @@ Centre de l’UNESCO, le CIMPA est une association internationale (loi de 1901),
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p261-t197 pages=261 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9084,10 +8871,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, dans le cadre des subventions pour charges de service public aux principaux opérateurs du programme inscrites pour 2010, un montant de 555,967 M€ en autorisations d’engagement et crédits de paiement (487,598 M€ pour le CNRS ; 68,369 M€ pour le CEA). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p261-t395 pages=261 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9112,10 +8897,8 @@ Afin de coordonner la mise en œuvre des engagements français dans le cadre de 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p262-t197 pages=262 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9126,10 +8909,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, dans le cadre des subventions pour charges de service public aux principaux opérateurs du programme inscrites pour 2010, un montant de 216,140 M€ en autorisations d’engagement et crédits de paiement (174,142 M€ pour le CNRS ; 41,998 M€ pour le CEA). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p262-t395 pages=262 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9156,10 +8937,8 @@ La contribution spéciale de la France sera complétée par une contribution sp�
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p263-t463 pages=263 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9170,10 +8949,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, dans le cadre des subventions pour charges de service public aux principaux opérateurs du programme inscrites pour 2010, un montant de 271,814 M€ en autorisations d’engagement et crédits de paiement (236,336 M€ pour le CNRS ; 27,836 M€ pour le CEA ; 7,643 M€ pour l’IPEV). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p263-t675 pages=263 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9205,10 +8982,8 @@ Le CEPMMT (European Centre for Medium-Range Weather Forecasts, ou ECMWF), créé
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p265-t197 pages=265 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9219,10 +8994,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, dans le cadre des subventions pour charges de service public aux principaux opérateurs du programme inscrites pour 2010, un montant de 314,793 M€ en autorisations d’engagement et crédits de paiement (305,993 M€ pour le CNRS ; 8,800 M€ pour l’INED). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p265-t395 pages=265 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9238,10 +9011,8 @@ Le CEPREMAP est né en 1967 de la fusion de deux Centres, le CEPREL et le CERMAP
 <!-- p. 266 -->
 <!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### ACTION n° 11 : Recherches interdisciplinaires et transversales
-
 <!-- tableau id=p266-t151 pages=266 -->
-ACTION n° 11 : Recherches interdisciplinaires et transversales
+- **Titre** : ACTION n° 11 : Recherches interdisciplinaires et transversales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9251,10 +9022,8 @@ ACTION n° 11 : Recherches interdisciplinaires et transversales
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p266-t286 pages=266 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9274,10 +9043,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p266-t637 pages=266 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9291,10 +9058,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- p. 267 -->
 <!-- entete-page: PLF 2010 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 267 -->
 
-#### ACTION n° 13 : Grandes infrastructures de recherche
-
 <!-- tableau id=p267-t151 pages=267 -->
-ACTION n° 13 : Grandes infrastructures de recherche
+- **Titre** : ACTION n° 13 : Grandes infrastructures de recherche
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9304,10 +9069,8 @@ ACTION n° 13 : Grandes infrastructures de recherche
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p267-t290 pages=267 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9348,7 +9111,7 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p268-t132 pages=268 -->
-Description succincte des opérations relevant du périmètre ministériel PLF 2010 (AE=CP)
+- **Titre** : Description succincte des opérations relevant du périmètre ministériel PLF 2010 (AE=CP)
 
 |  | ESFRI) |  |
 | --- | --- | --- |
@@ -9371,10 +9134,8 @@ Description succincte des opérations relevant du périmètre ministériel PLF 2
 | Total CEA |  | 72 417 372 € |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p268-t456 pages=268 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9401,10 +9162,8 @@ Le lancement du projet « PRACE » a été décidé par la réunion de 60 repré
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p269-t477 pages=269 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9420,10 +9179,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p270-t221 pages=270 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9438,7 +9195,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p270-t427 pages=270 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -9457,10 +9214,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p271-t191 pages=271 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9507,10 +9262,9 @@ Agence de financement de projets de recherche créée le 9 février 2005 sous la
 <!-- p. 273 -->
 <!-- entete-page: PLF 2010 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 273 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p273-t243 pages=273 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p273-t243 pages=273 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9522,7 +9276,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p273-t435 pages=273 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -9537,7 +9291,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p273-t612 pages=273 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -9616,8 +9370,9 @@ A l’occasion d’une réunion interministérielle en date du 4 juin 2009, le C
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p276-t435 pages=276 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p276-t435 pages=276 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9631,10 +9386,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total |  |  | 698 218 | 120 850 | 819 068 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p276-t621 pages=276 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -9663,10 +9416,9 @@ L’ANRS est constituée sous forme d’un groupement d’intérêt public (GIP)
 
 - la recherche dans les pays en développement : amélioration de l’accès aux traitements et connaissance de l’épidémie dans ces pays. Entre 2004 et 2006, 349 projets de recherche, dont 29 contrats d’initiation, ainsi que 186 bourses de recherche ont été financés par l’ANRS dans le cadre des appels d’offres bi-annuels. En 2007, 184 projets de recherche ont été financés. En 2008, l’ANRS a octroyé des financements pour 113 projets de recherche et 49 financements de contrat de doctorants ou post-doctorants. En 2008, 483 publications scientifiques sont issues de financements ANRS. 6% des publications issues de l’ANRS se situent dans le « top 1% d’excellence », ce qui est supérieur à la moyenne nationale dans les disciplines biomédicales. L’ANRS a renforcé, en 2006-2008, ses collaborations européennes et internationales afin de favoriser l’implantation de recherches, notamment cliniques, à large échelle. La recherche dans les pays du sud a été marquée par la mise en place de plusieurs projets portant sur la prise en charge de la tuberculose chez les patients affectés par le VIH et par une orientation forte donnée à la prise en charge des mères et des enfants séropositifs. Tous les trois ans, la stratégie scientifique de l’ANRS est déterminée dans le cadre d’un « Schéma de programmation scientifique et de moyens ». Le Schéma de programmation prévu pour la période 2007-2009 prévoit un renforcement des moyens dévolus aux recherches dans les pays en développement, sur les hépatites virales et sur le vaccin préventif.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p277-t685 pages=277 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p277-t685 pages=277 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9681,7 +9433,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p278-t155 pages=278 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -9696,7 +9448,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p278-t332 pages=278 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -9768,8 +9520,9 @@ L’établissement va développer la thématique « Recherche en Sciences Humain
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p280-t246 pages=280 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p280-t246 pages=280 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9783,10 +9536,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 850 | 1 410 | 38 993 | 49 | 41 302 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p280-t431 pages=280 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -9811,10 +9562,9 @@ Créé par l’ordonnance constitutive du 18 octobre 1945, le CEA a vu son statu
 
 - la mission d’enseignement et d’encadrement de thèses (INSTN), le CEA s’impliquant fortement dans la transmission du savoir et la formation par la recherche dans ses domaines d’expertise en promouvant la recherche de partenariats avec les établissements d’enseignement supérieur. Concernant le secteur du nucléaire civil, le CEA a comme objectif stratégique de répondre aux nouveaux défis d’ordre scientifique, technique ou socioéconomique (optimisation technico-économique par les industriels, acceptabilité de l’électronucléaire par les citoyens), notamment dans les domaines de gestion à long terme des déchets nucléaires, de démantèlement et d’assainissement des anciennes installations nucléaires et de l’acquisition des connaissances des effets sur l’homme et sur l’environnement des rayonnements ionisants. En 2009, de nouvelles priorités ont été assignées à l’établissement en matière de développement de filières industrielles performantes dans les énergies nouvelles. À plus long terme, la stratégie de recherche du CEA prépare l’émergence de générations futures de réacteurs (« génération IV ») de nature à satisfaire durablement les besoins énergétiques du pays tout en préservant l’environnement. Elle s’inscrit dans un cadre de développement de partenariats français, européens ou étrangers avec les organismes de recherche, les universités et les industriels (346 dépôts de brevets, 2.203 dossiers d’invention en vigueur en portefeuille, 97 entreprises créées dans le secteur des hautes technologies depuis 1984, 65 unités mixtes de recherche avec les grands organismes de recherche et d’enseignement supérieur). Créée au sein du CEA, l'Agence ITER France (AIF) est en charge de la gestion de la contribution française, de l'accueil de l'organisation internationale sur le site de Cadarache, de la préparation du site, de l'élaboration des dossiers de sécurité et de sûreté et du démantèlement de l’installation à la fin de son exploitation. La contribution française à l’AIF est portée en 2010 à 61,900 M€ (+15,000 M€). Le 5 juillet 2006, le CEA a signé avec l’Etat un Contrat d’objectifs sur la période 2006-2009, qui couvre l’ensemble de ses activités civiles. Ce contrat renforce et étend les missions du CEA à la recherche sur les énergies non émettrices de gaz à effet de serre, au premier rang desquelles l’énergie nucléaire. 33 indicateurs permettent de disposer d’informations sur la réalisation du suivi et de la qualité des recherches, sur la valorisation des recherches et les relations industrielles, sur l’enseignement la formation par la recherche et la diffusion des connaissances, sur la sécurité, sur la gestion de l’établissement. Les indicateurs du contrat sont en cohérence avec les indicateurs du programme.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p281-t576 pages=281-282 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p281-t576 pages=281-282 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9856,7 +9606,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p282-t548 pages=282 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -9874,7 +9624,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2010 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 283 -->
 
 <!-- tableau id=p283-t131 pages=283 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois › Insuffisance d'autofinancement | Exécution 2008 | Budget prévisionnel 2009 | Ressources › Capacité d'autofinancement | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -9992,8 +9742,9 @@ Pour information, la répartition du dispositif post-doctoral ministériel relev
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p288-t220 pages=288 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p288-t220 pages=288 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10007,10 +9758,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 909 600 | 1 055 800 | 30 600 | 309 100 | 2 305 100 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p288-t390 pages=288 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -10034,10 +9783,9 @@ Le Centre national de la recherche scientifique est un EPST placé sous la tutel
 
 - recentrer la direction du Centre sur la vision stratégique, l’anticipation et l’animation des Instituts. Ainsi, 3 Pôles transverses vont être créés pour éviter la fragmentation de la recherche. Ces pôles exerceront ainsi la mission d’intégration scientifique à partir de trois thèmes porteurs : « Le développement durable au service de l’homme » ; « Origine et maîtrise de la matière, nanosciences et nanotechnologies » ; « La société en réseau ». Les principaux objectifs et indicateurs du programme 172 figurent dans le contrat du CNRS qui s’engage notamment à produire des connaissances scientifiques au meilleur niveau international (objectif n° 1) et à participer activement à la construction de l’Espace européen de la recherche (objectif n° 4).
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p289-t465 pages=289-290 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p289-t465 pages=289-290 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10071,10 +9819,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 290 -->
 <!-- entete-page: 290 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2010 -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p290-t355 pages=290 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p290-t355 pages=290 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
@@ -10093,7 +9840,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 | Total des dépenses | 2 881 984 | 3 060 063 |
 <!-- /tableau -->
 
-<!-- tableau id=p290-t570 pages=290 unite="(en milliers d’euros)" -->
+<!-- tableau id=p290-t570 pages=290 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 2 331 359 | 2 452 881 |
@@ -10187,8 +9936,9 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p295-t195 pages=295 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p295-t195 pages=295 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10198,10 +9948,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 2 134 865 | 880 635 |  | 44 563 | 3 060 063 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p295-t323 pages=295 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -10219,10 +9967,9 @@ Depuis le décret n° 86-382 du 12 mars 1986, l’Institut national d’études 
 
 L’INED participe également au Centre d’étude population et développement (CEPED) qui a pour mission de favoriser les échanges entre les pays du Nord et ceux du Sud. Il accueille chaque année une trentaine de chercheurs étrangers.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p296-t182 pages=296 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p296-t182 pages=296 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations Crédits d’engagement de paiement |  | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10239,10 +9986,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 14 901 | 14 901 | 15 659 | 15 659 | 16 332 | 16 332 |
 <!-- /tableau -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p296-t460 pages=296 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p296-t460 pages=296 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
@@ -10261,7 +10007,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 | Total des dépenses | 16 972 | 17 969 |
 <!-- /tableau -->
 
-<!-- tableau id=p296-t676 pages=296-297 unite="(en milliers d’euros)" -->
+<!-- tableau id=p296-t676 pages=296-297 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 14 901 | 15 697 |
@@ -10304,8 +10052,9 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 16,2
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p298-t759 pages=298-299 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p298-t759 pages=298-299 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10318,10 +10067,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 299 -->
 <!-- entete-page: PLF 2010 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 299 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p299-t234 pages=299 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -10339,10 +10086,9 @@ Régi par le décret n° 85-831 du 2 août 1985, l’Institut national de recher
 <!-- p. 300 -->
 <!-- entete-page: 300 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2010 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p300-t144 pages=300 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p300-t144 pages=300 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations Crédits d’engagement de paiement |  | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10361,10 +10107,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 147 745 | 154 002 | 157 927 | 157 927 | 166 566 | 166 566 |
 <!-- /tableau -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p300-t458 pages=300 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p300-t458 pages=300 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
@@ -10383,7 +10128,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 | Total des dépenses | 187 524 | 199 290 |
 <!-- /tableau -->
 
-<!-- tableau id=p300-t673 pages=300-301 unite="(en milliers d’euros)" -->
+<!-- tableau id=p300-t673 pages=300-301 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 147 745 | 158 140 |
@@ -10474,8 +10221,9 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 163,
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p304-t182 pages=304 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p304-t182 pages=304 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10485,10 +10233,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 135 557 | 52 988 |  | 10 745 | 199 290 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p304-t310 pages=304 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -10512,10 +10258,9 @@ Instituts thématiques multi-organismes (ITMO), organes fonctionnels de la coord
 
 - favoriser le développement de grands pôles de recherche et de grands projets, et la constitution de ressources biologiques et informatiques par des actions décidées conjointement par des universités et des opérateurs de recherche nationaux. De plus, l’INSERM participe activement au Plan national « Alzheimer 2008-2012 » via la fondation de coopération scientifique pour la recherche sur la maladie d’Alzheimer et les maladies apparentées. Son volet « recherche » fait partie de l’Institut neurosciences, sciences cognitives, neurologie et psychiatrie. Un plan stratégique et un contrat d’objectifs sont en préparation. Ceux-ci suivront les recommandations de l’AERES formulées dans le rapport du comité international d’évaluation publié en novembre 2008.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p305-t331 pages=305 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p305-t331 pages=305 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10532,10 +10277,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 493 524 | 517 995 | 521 259 | 521 259 | 536 587 | 536 587 |
 <!-- /tableau -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p305-t609 pages=305 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p305-t609 pages=305 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel › 2009 |
 | --- | --- | --- |
@@ -10557,7 +10301,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 <!-- p. 306 -->
 <!-- entete-page: 306 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2010 -->
 
-<!-- tableau id=p306-t136 pages=306 unite="(en milliers d’euros)" -->
+<!-- tableau id=p306-t136 pages=306 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 493 524 | 522 502 |
@@ -10644,8 +10390,9 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 534,
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p308-t729 pages=308-309 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p308-t729 pages=308-309 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10658,10 +10405,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 309 -->
 <!-- entete-page: PLF 2010 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 309 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p309-t208 pages=309 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -10677,10 +10422,9 @@ L’IPEV est un groupement d’intérêt public (GIP) composé de 9 membres : mi
 <!-- p. 310 -->
 <!-- entete-page: 310 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2010 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p310-t206 pages=310 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p310-t206 pages=310 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10696,7 +10440,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p310-t422 pages=310 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -10711,7 +10455,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p310-t599 pages=310 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -10781,8 +10525,9 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 22,5
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p312-t627 pages=312 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p312-t627 pages=312 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10799,10 +10544,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 313 -->
 <!-- entete-page: PLF 2010 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 313 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p313-t137 pages=313 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -10905,10 +10648,8 @@ L’EDUCATION NATIONALE
 <!-- p. 315 -->
 <!-- entete-page: PLF 2010 Recherches scientifiques et technologiques pluridisciplinaires ANALYSE DES COÛTS Programme n° 172 315 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p315-t184 pages=315 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -11123,10 +10864,8 @@ Déclinées dans les contrats d’objectifs pluriannuels avec l’État, dont tr
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p324-t254 pages=324 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -11144,10 +10883,8 @@ Déclinées dans les contrats d’objectifs pluriannuels avec l’État, dont tr
 <!-- p. 325 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 187 Recherche dans le domaine de la gestion des milieux et des ressources 325 -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p325-t254 pages=325 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -11167,10 +10904,8 @@ Déclinées dans les contrats d’objectifs pluriannuels avec l’État, dont tr
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p326-t255 pages=326 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -11188,10 +10923,8 @@ Déclinées dans les contrats d’objectifs pluriannuels avec l’État, dont tr
 <!-- p. 327 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 187 Recherche dans le domaine de la gestion des milieux et des ressources 327 -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p327-t254 pages=327 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -11209,10 +10942,8 @@ Déclinées dans les contrats d’objectifs pluriannuels avec l’État, dont tr
 <!-- p. 328 -->
 <!-- entete-page: 328 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p328-t237 pages=328 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -11228,10 +10959,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p329-t236 pages=329 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -11373,7 +11102,7 @@ Le programme 187 a défini un premier objectif analogue à celui du programme 17
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p335-t661 pages=335 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11391,7 +11120,7 @@ Mode de calcul : la part de publications des opérateurs du programme se calcule
 #### INDICATEUR 1.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p336-t452 pages=336 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11410,7 +11139,7 @@ Les organismes de recherche du programme construisent un socle de production de 
 #### INDICATEUR 2.1 : Rentabilité de la valorisation : produit des redevances sur brevets, certificats d’obtention végétale, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle
 
 <!-- tableau id=p337-t509 pages=337 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11427,7 +11156,7 @@ Mode de calcul : cet indicateur est un ratio. Au numérateur figure le produit d
 #### INDICATEUR 2.2 : Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p338-t160 pages=338 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11443,7 +11172,7 @@ Dans un monde complexe où les choix locaux peuvent entraîner des conséquences
 #### INDICATEUR 3.1 : Nombre de rapports d’expertise publiés par les opérateurs du programme en réponse à une commande publique formalisée
 
 <!-- tableau id=p338-t674 pages=338 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11464,7 +11193,7 @@ La plus grande partie de la biodiversité se trouve dans les pays du Sud qui son
 #### INDICATEUR 4.1 : Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p339-t476 pages=339 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11485,7 +11214,7 @@ La construction de l’offre de recherche du programme implique la prise en comp
 #### INDICATEUR 5.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
 <!-- tableau id=p340-t462 pages=340 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11503,7 +11232,7 @@ Mode de calcul : Taux de participation : on observe ici les participations d’�
 #### INDICATEUR 5.2 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 27) dans les articles des opérateurs du programme
 
 <!-- tableau id=p341-t160 pages=341 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11519,10 +11248,8 @@ Mode de calcul : nombre de publications produites par les opérateurs en collabo
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p342-t221 pages=342 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11561,10 +11288,8 @@ Au-delà des moyens supplémentaires prévus au PLF 2010 pour les opérateurs pr
 <!-- p. 344 -->
 <!-- entete-page: 344 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p344-t173 pages=344 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -11580,7 +11305,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 345 -->
@@ -11588,10 +11313,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité
-
 <!-- tableau id=p345-t219 pages=345 -->
-ACTION n° 01 : Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité
+- **Titre** : ACTION n° 01 : Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11601,10 +11324,8 @@ ACTION n° 01 : Recherches scientifiques et technologiques sur les ressources, l
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p345-t358 pages=345 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11624,10 +11345,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p345-t730 pages=345 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11650,10 +11369,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p346-t425 pages=346 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11676,10 +11393,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p347-t197 pages=347 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11699,10 +11414,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p347-t568 pages=347 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11716,10 +11429,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- p. 348 -->
 <!-- entete-page: 348 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des technologies
-
 <!-- tableau id=p348-t151 pages=348 -->
-ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des technologies
+- **Titre** : ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des technologies
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11729,10 +11440,8 @@ ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des te
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p348-t290 pages=348 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11752,10 +11461,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p348-t660 pages=348 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11770,7 +11477,7 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources JUSTIFICATION AU PREMIER EURO Programme n° 187 349 -->
 
 <!-- tableau id=p349-t154 pages=349 -->
-Le détail des grandes infrastructures de recherche pour l’IRD et l’IFREMER est indiqué dans le tableau ci-dessous :
+- **Titre** : Le détail des grandes infrastructures de recherche pour l’IRD et l’IFREMER est indiqué dans le tableau ci-dessous :
 
 | Description succincte des opérations relevant du périmètre ministériel | + | PLF 2010 (AE=CP) |
 | --- | --- | --- |
@@ -11781,7 +11488,7 @@ Le détail des grandes infrastructures de recherche pour l’IRD et l’IFREMER 
 <!-- /tableau -->
 
 <!-- tableau id=p349-t338 pages=349 -->
-Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme. ACTION n° 08 : Moyens généraux et d’appui à la recherche
+- **Titre** : Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme. ACTION n° 08 : Moyens généraux et d’appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11791,10 +11498,8 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p349-t477 pages=349 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11810,10 +11515,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p350-t221 pages=350 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11828,7 +11531,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p350-t427 pages=350 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -11847,10 +11550,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p351-t165 pages=351 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11893,10 +11594,9 @@ Créé par le décret du 23 octobre 1959, le BRGM est un établissement public i
 <!-- p. 353 -->
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 353 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p353-t144 pages=353 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p353-t144 pages=353 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11931,7 +11631,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p353-t674 pages=353 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -11949,7 +11649,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 354 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p354-t157 pages=354 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -11980,8 +11680,9 @@ La subvention pour charges de service public inscrite sur l’enveloppe de créd
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p355-t703 pages=355 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p355-t703 pages=355 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11995,10 +11696,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 356 -->
 <!-- entete-page: 356 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2010 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p356-t150 pages=356 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -12026,10 +11725,9 @@ Le Centre national du machinisme agricole, du génie rural et des eaux et forêt
 <!-- p. 357 -->
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 357 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p357-t144 pages=357 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p357-t144 pages=357 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12053,10 +11751,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 72 658 | 75 850 | 77 157 | 77 157 | 78 998 | 78 998 |
 <!-- /tableau -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p357-t558 pages=357 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p357-t558 pages=357 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel › 2009 |
 | --- | --- | --- |
@@ -12078,7 +11775,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 <!-- p. 358 -->
 <!-- entete-page: 358 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2010 -->
 
-<!-- tableau id=p358-t123 pages=358 unite="(en milliers d’euros)" -->
+<!-- tableau id=p358-t123 pages=358 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 73 156 | 77 347 |
@@ -12138,8 +11837,9 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit, en PLF
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p360-t710 pages=360 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p360-t710 pages=360 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12152,10 +11852,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 361 -->
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 361 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p361-t150 pages=361 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -12175,10 +11873,9 @@ Depuis le décret n° 84-429 du 5 juin 1984, le CIRAD est un établissement publ
 
 Il se décline en 10 objectifs et trente trois actions auxquels sont associés indicateurs et jalons. Parmi les indicateurs de suivi du Contrat, figurent tous les indicateurs du programme 187. Lors du 1er bilan d’exécution du Contrat, la quasi totalité des indicateurs relatifs aux 33 actions du contrat a été renseignée avec en grande majorité des résultats conformes aux objectifs cibles.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p362-t220 pages=362 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p362-t220 pages=362 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12205,7 +11902,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p362-t642 pages=362 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -12223,7 +11920,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 363 -->
 
 <!-- tableau id=p363-t131 pages=363 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois › Insuffisance d'autofinancement | Exécution 2008 | Budget prévisionnel 2009 | Ressources › Capacité d'autofinancement | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -12259,8 +11956,9 @@ La SCSP inscrite sur l’enveloppe de crédits du programme 187 est arrêtée à
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p364-t707 pages=364 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p364-t707 pages=364 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12280,10 +11978,8 @@ Le tableau des dépenses 2009 par destination du CIRAD est présenté, par conve
 
 - hors report de crédits de paiement d’exercices antérieurs et financements sur conventions (pour 5,400 M€). Ces éléments, non répartissables par destination, expliquent la différence entre le tableau supra (213,229 M€) et l’EPRD voté (207,944 M€ = 213,229 M€ - 10,685 M€ + 5,400 M€).
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p365-t252 pages=365 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -12301,10 +11997,9 @@ Institué par le décret n° 84-428 du 5 juin 1984, l’Institut français de re
 <!-- p. 366 -->
 <!-- entete-page: 366 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2010 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p366-t144 pages=366 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p366-t144 pages=366 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12337,7 +12032,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p366-t655 pages=366 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -12355,7 +12050,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 367 -->
 
 <!-- tableau id=p367-t144 pages=367 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -12411,8 +12106,9 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 149,
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p369-t639 pages=369 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p369-t639 pages=369 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12428,10 +12124,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 370 -->
 <!-- entete-page: 370 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2010 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p370-t150 pages=370 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -12453,10 +12147,9 @@ Organisme de recherche agronomique placé sous la tutelle des ministères charg�
 <!-- p. 371 -->
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 371 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p371-t144 pages=371 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p371-t144 pages=371 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12482,10 +12175,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 603 048 | 629 853 | 640 499 | 640 499 | 652 666 | 652 666 |
 <!-- /tableau -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p371-t594 pages=371 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p371-t594 pages=371 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel › 2009 |
 | --- | --- | --- |
@@ -12507,7 +12199,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 <!-- p. 372 -->
 <!-- entete-page: 372 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2010 -->
 
-<!-- tableau id=p372-t123 pages=372 unite="(en milliers d’euros)" -->
+<!-- tableau id=p372-t123 pages=372 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 603 048 | 642 873 |
@@ -12580,8 +12274,9 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 648,
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p374-t630 pages=374 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p374-t630 pages=374 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12595,10 +12290,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 375 -->
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 375 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p375-t137 pages=375 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -12616,10 +12309,9 @@ Etablissement public à caractère scientifique et technologique depuis le décr
 <!-- p. 376 -->
 <!-- entete-page: 376 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2010 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p376-t144 pages=376 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p376-t144 pages=376 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12645,10 +12337,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 204 408 | 204 408 | 198 524 | 198 524 | 202 618 | 202 618 |
 <!-- /tableau -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p376-t586 pages=376 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p376-t586 pages=376 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel › 2009 |
 | --- | --- | --- |
@@ -12670,7 +12361,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 <!-- p. 377 -->
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 377 -->
 
-<!-- tableau id=p377-t123 pages=377 unite="(en milliers d’euros)" -->
+<!-- tableau id=p377-t123 pages=377 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 204 410 | 199 813 |
@@ -12713,8 +12406,9 @@ Les crédits budgétés sur l’action 7 du programme au titre des TGIR sont por
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p379-t372 pages=379 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p379-t372 pages=379 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12725,10 +12419,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 160 461 | 63 952 |  | 400 | 224 813 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p379-t512 pages=379 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -12821,10 +12513,8 @@ Moyens généraux et d’appui à la recherche
 <!-- p. 381 -->
 <!-- entete-page: PLF 2010 Recherche dans le domaine de la gestion des milieux et des ressources ANALYSE DES COÛTS Programme n° 187 381 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p381-t184 pages=381 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -12945,10 +12635,8 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- p. 387 -->
 <!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 193 Recherche spatiale 387 -->
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p387-t176 pages=387 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -12975,10 +12663,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p388-t254 pages=388 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -12992,10 +12678,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 584 033 193 | 718 210 000 | 1 302 243 193 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p388-t519 pages=388 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -13014,10 +12698,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p389-t255 pages=389 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -13031,10 +12713,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 568 037 629 | 712 210 000 | 1 280 247 629 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p389-t520 pages=389 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -13051,10 +12731,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 390 -->
 <!-- entete-page: 390 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p390-t237 pages=390 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -13070,10 +12748,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p391-t236 pages=391 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -13187,7 +12863,7 @@ Les techniques spatiales contribuent de manière essentielle aux progrès de la 
 #### INDICATEUR 1.1 : Production scientifique des opérateurs du programme
 
 <!-- tableau id=p396-t330 pages=396 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13202,7 +12878,7 @@ Sources des données : ISI-Thomson Scientific, indicateurs OST. Limites et biais
 #### INDICATEUR 1.2 : Reconnaissance scientifique des opérateurs du programme
 
 <!-- tableau id=p396-t584 pages=396 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13219,7 +12895,7 @@ Sources des données : ISI-Thomson Scientific, indicateurs OST. Limites et biais
 #### INDICATEUR 1.3 : Chiffre à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années
 
 <!-- tableau id=p397-t160 pages=397 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13235,7 +12911,7 @@ L’accès à l’espace est évidemment indispensable à toute politique spatia
 #### INDICATEUR 2.1 : Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p397-t549 pages=397 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13252,7 +12928,7 @@ Sources des données : Arianespace Mode de calcul : le marché « ouvert » est 
 #### INDICATEUR 2.2 : Coût moyen du lancement de satellites par le lanceur Ariane 5
 
 <!-- tableau id=p398-t148 pages=398 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13268,7 +12944,7 @@ La maîtrise des technologies spatiales génériques permet de réaliser les sys
 #### INDICATEUR 3.1 : Taux de bon fonctionnement des satellites fabriqués par l’industrie française
 
 <!-- tableau id=p398-t520 pages=398 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13286,7 +12962,7 @@ Sources des données : multi sources collectées par le CNES Mode de calcul : pr
 #### INDICATEUR 3.2 : Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p399-t148 pages=399 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13304,7 +12980,7 @@ Un des buts fondamentaux de la recherche spatiale est de préparer la mise en pl
 #### INDICATEUR 4.1 : Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins d’application de service
 
 <!-- tableau id=p399-t609 pages=399 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13325,7 +13001,7 @@ Un programme spatial complet doit associer nos partenaires européens, en partic
 #### INDICATEUR 5.1 : Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p400-t228 pages=400 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13341,10 +13017,8 @@ Sources des données : CNES La base des données est le plan à moyen terme (PMT
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p401-t221 pages=401 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13470,10 +13144,8 @@ France identique à celle pour « Jason-2 » (soit 17,50%), ceci dépendant évi
 <!-- p. 405 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 193 Recherche spatiale 405 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p405-t173 pages=405 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -13489,7 +13161,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 406 -->
@@ -13497,10 +13169,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Développement de la technologie spatiale au service de la science
-
 <!-- tableau id=p406-t207 pages=406 -->
-ACTION n° 01 : Développement de la technologie spatiale au service de la science
+- **Titre** : ACTION n° 01 : Développement de la technologie spatiale au service de la science
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13510,10 +13180,8 @@ ACTION n° 01 : Développement de la technologie spatiale au service de la scien
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p406-t346 pages=406 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13522,10 +13190,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, sur la subvention pour charges de service public inscrite pour le CNES en 2010, un montant de 67,164 M€ en autorisations d’engagement et de crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p406-t486 pages=406 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13550,10 +13216,8 @@ Il est prévu un montant de 65,075 M€ en autorisations d’engagement et de cr
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p407-t193 pages=407 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13562,10 +13226,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, sur la subvention pour charges de service public inscrite pour le CNES en 2010, un montant de 102,790 M€ en autorisations d’engagement et de crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p407-t337 pages=407 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13586,10 +13248,8 @@ Il est prévu au PLF 2010 un montant de 112,340 M€ en autorisations d’engage
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p407-t710 pages=407 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13603,10 +13263,8 @@ Il est prévu, sur la subvention pour charges de service public inscrite pour le
 
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p408-t188 pages=408 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13628,10 +13286,8 @@ Il est prévu au PLF 2010 un montant de 116,450 M€ en autorisations d’engage
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p408-t562 pages=408 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13640,10 +13296,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, sur la subvention pour charges de service public inscrite pour le CNES en 2010, un montant de 143,672 M€ en autorisations d’engagement et de crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p408-t702 pages=408 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13670,10 +13324,8 @@ Il est prévu au PLF 2010 un montant de 295,235 M€ en autorisations d’engage
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p409-t383 pages=409 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13682,10 +13334,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, sur la subvention pour charges de service public inscrite pour le CNES en 2010, un montant de 137,248 M€ en autorisations d’engagement et de crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p409-t536 pages=409 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13701,10 +13351,8 @@ Il est prévu au PLF 2010 un montant de 89,735 M€ en autorisations d’engagem
 <!-- p. 410 -->
 <!-- entete-page: 410 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### ACTION n° 06 : Moyens généraux et d’appui à la recherche
-
 <!-- tableau id=p410-t151 pages=410 -->
-ACTION n° 06 : Moyens généraux et d’appui à la recherche
+- **Titre** : ACTION n° 06 : Moyens généraux et d’appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13714,10 +13362,8 @@ ACTION n° 06 : Moyens généraux et d’appui à la recherche
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p410-t290 pages=410 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13726,10 +13372,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il est prévu, sur la subvention pour charges de service public inscrite pour le CNES en 2010, un montant de 108,630 M€ en autorisations d’engagement et de crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p410-t456 pages=410 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13754,10 +13398,8 @@ Il est prévu au PLF 2010 un montant de 6,165 M€ en autorisations d’engageme
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p411-t193 pages=411 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13775,10 +13417,8 @@ Il est prévue au PLF 2010 un montant de 33,210 M€ en autorisations d’engage
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p412-t221 pages=412 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -13793,7 +13433,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p412-t427 pages=412 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -13809,10 +13449,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p412-t637 pages=412 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13846,10 +13484,9 @@ Le CNES est un établissement public industriel et commercial placé sous la tut
 <!-- p. 414 -->
 <!-- entete-page: 414 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2010 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p414-t144 pages=414 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p414-t144 pages=414 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13880,7 +13517,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p414-t590 pages=414 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -13898,7 +13535,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2010 OPÉRATEURS Programme n° 193 Recherche spatiale 415 -->
 
 <!-- tableau id=p415-t131 pages=415 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -13977,8 +13614,9 @@ Dans un contexte de renforcement de la politique spatiale européenne, de mise e
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p418-t182 pages=418 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p418-t182 pages=418 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -13990,10 +13628,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 211 830 | 1 150 404 | 214 180 | 225 073 | 1 801 487 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p418-t335 pages=418 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -14080,10 +13716,8 @@ Développement des satellites de météorologie RECHERCHES SCIENTIFIQUES ET
 <!-- p. 420 -->
 <!-- entete-page: 420 Recherche spatiale Programme n° 193 ANALYSE DES COÛTS PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p420-t184 pages=420 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -14238,10 +13872,8 @@ Le programme « recherche dans les domaines de l'énergie, du développement et 
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p427-t254 pages=427-428 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14283,10 +13915,8 @@ Le programme « recherche dans les domaines de l'énergie, du développement et 
 <!-- p. 429 -->
 <!-- entete-page: PLF 2010 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 190 429 -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p429-t254 pages=429-430 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14330,10 +13960,8 @@ Le programme « recherche dans les domaines de l'énergie, du développement et 
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p431-t255 pages=431-432 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14375,10 +14003,8 @@ Le programme « recherche dans les domaines de l'énergie, du développement et 
 <!-- p. 433 -->
 <!-- entete-page: PLF 2010 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 190 433 -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p433-t254 pages=433-434 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14420,10 +14046,8 @@ Le programme « recherche dans les domaines de l'énergie, du développement et 
 <!-- p. 435 -->
 <!-- entete-page: PLF 2010 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 190 435 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p435-t237 pages=435 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -14449,10 +14073,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p436-t342 pages=436 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p436-t342 pages=436 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -14471,10 +14094,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p437-t236 pages=437 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -14616,7 +14237,7 @@ Choix de l’objectif : la reconnaissance, aux niveaux européen et internationa
 #### INDICATEUR 1.1 : Production scientifique des instituts de recherche du programme
 
 <!-- tableau id=p446-t342 pages=446 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14630,7 +14251,7 @@ Nombre de chercheurs : totalité des chercheurs du CSTB , du LCPC, de l’INRETS
 #### INDICATEUR 1.2 : Reconnaissance scientifique des instituts de recherche du programme
 
 <!-- tableau id=p446-t530 pages=446 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14648,7 +14269,7 @@ Cet indicateur est harmonisé avec les autres programmes de la mission « recher
 #### INDICATEUR 1.3 : Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p447-t160 pages=447 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14662,7 +14283,7 @@ Source des données : IFP Mode de calcul : Numérateur : chiffre d’affaires r�
 #### INDICATEUR 1.4 : Part des financements européens dans les ressources totales des instituts de recherche
 
 <!-- tableau id=p447-t429 pages=447 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14681,7 +14302,7 @@ Choix de l’objectif : Les programmes incitatifs (PREDIT, RGCU, PUCA et PREBAT)
 #### INDICATEUR 2.1 : Effet d’entraînement des crédits incitatifs
 
 <!-- tableau id=p448-t161 pages=448 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14696,7 +14317,7 @@ Sources des données : C2D2, PREBAT, PUCA, MUTS, RGCU, PREDIT. Mode de calcul : 
 #### INDICATEUR 2.2 : Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p448-t425 pages=448 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14722,7 +14343,7 @@ Choix de l’objectif : Ce choix correspond à la première des priorités du CE
 #### INDICATEUR 3.1 : Taux d’atteinte des résultats dans les délais prévus sur les volets « optimisation et évolution de l’outil industriel » et « déchets radioactifs, maîtrise de l’impact des activités nucléaires » du CEA
 
 <!-- tableau id=p449-t598 pages=449 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14759,7 +14380,7 @@ Choix de l’objectif : Le développement de nouvelles énergies et l'améliorat
 #### INDICATEUR 4.1 : Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP
 
 <!-- tableau id=p451-t198 pages=451 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14785,7 +14406,7 @@ Les leviers d’action : - le contrat d’objectifs de l’IRSN, - le futur comi
 #### INDICATEUR 5.1 : Indice de satisfaction des bénéficiaires de l’expertise de l’IRSN (services de l’état et autorités de sûreté)
 
 <!-- tableau id=p452-t429 pages=452 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14809,7 +14430,7 @@ Cet investissement public a contribué à hisser l’industrie aéronautique fra
 #### INDICATEUR 6.1 : Taux de remboursement cumulé en euro constants des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile
 
 <!-- tableau id=p453-t347 pages=453 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14825,10 +14446,8 @@ Il s’agit du taux de remboursement des avances remboursables, calculé comme l
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p454-t221 pages=454-455 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14896,7 +14515,7 @@ Le programme « Recherche dans le domaine de l’énergie, du développement et 
 |  |  |  |  |  |  | (11) = (8) - (9) - (10) |
 |  |  |  |  |  |  | 266 397 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant du solde des engagements non couverts au 31/12/2008 prend en compte l’évolution du périmètre du programme 190 résultant de la fusion avec le programme 189 « Recherche dans le domaine des risques et des pollutions » et le programme 188 « Recherche dans le domaine de l’énergie » et atteint 401 154 253 €. Les engagements dans le domaine de la construction aéronautique civile (ancien programme 190) y participent à hauteur de 314 957 144 €, le programme 188 à hauteur de 11 698 447 € et le programme 189 à hauteur de 74 498 662 €. Les engagements non couverts par des paiements provenant des programmes 189 et 188 sont le résultat d’opérations antérieures à la mise en œuvre de la LOLF et en cours d’apurement. Les engagements non couverts du programme 188 ont été pris auprès de l’ADEME en 2005 et 2006. Sur les engagements non couverts du programme 189, un montant de 45 904 998 € provient de l’ADEME et 4 081 994 € provient de l’INERIS. Ces engagements seront pour la plupart clôturés sans versement de subvention. Il est à noter que sur la demande d’AE 2010 s’élevant à 1 419,943 M€, 1 077,153 M€ sont versés en AE=CP, principalement au titre de la subvention pour charge de service public.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant du solde des engagements non couverts au 31/12/2008 prend en compte l’évolution du périmètre du programme 190 résultant de la fusion avec le programme 189 « Recherche dans le domaine des risques et des pollutions » et le programme 188 « Recherche dans le domaine de l’énergie » et atteint 401 154 253 €. Les engagements dans le domaine de la construction aéronautique civile (ancien programme 190) y participent à hauteur de 314 957 144 €, le programme 188 à hauteur de 11 698 447 € et le programme 189 à hauteur de 74 498 662 €. Les engagements non couverts par des paiements provenant des programmes 189 et 188 sont le résultat d’opérations antérieures à la mise en œuvre de la LOLF et en cours d’apurement. Les engagements non couverts du programme 188 ont été pris auprès de l’ADEME en 2005 et 2006. Sur les engagements non couverts du programme 189, un montant de 45 904 998 € provient de l’ADEME et 4 081 994 € provient de l’INERIS. Ces engagements seront pour la plupart clôturés sans versement de subvention. Il est à noter que sur la demande d’AE 2010 s’élevant à 1 419,943 M€, 1 077,153 M€ sont versés en AE=CP, principalement au titre de la subvention pour charge de service public.
 <!-- /tableau -->
 
 <!-- p. 457 -->
@@ -14909,10 +14528,8 @@ Le montant de 540,24 M€ des engagements non couverts au 31/12/2010 est princip
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 10 : Recherche dans le domaine de l’énergie
-
 <!-- tableau id=p458-t207 pages=458 -->
-ACTION n° 10 : Recherche dans le domaine de l’énergie
+- **Titre** : ACTION n° 10 : Recherche dans le domaine de l’énergie
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14924,10 +14541,8 @@ ACTION n° 10 : Recherche dans le domaine de l’énergie
 
 8 agents de la DGEC rémunérés sur le programme n°174 « Énergie et après-mine » contribuent à la mise en œuvre du programme 190. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p458-t414 pages=458 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15032,10 +14647,8 @@ Total dépenses Total recettes hors dotation Total subvention
 
 (1) La dotation budgétaire publique pour 2010 correspond aux chiffres nets de cette colonne. La répartition en termes de frais de personnel, de fonctionnement et d’investissement figurant dans les colonnes de droite concerne pour sa part les dépenses totales de l’institut sur chaque thématique. (2) Les frais de personnel valorisé s’entendent d’un coût analytique complet du personnel incluant salaires, charges sociales et frais généraux de fonctionnement non affectables directement sur les projets. (3) La part des frais de personnel dans les coûts de personnel valorisé correspond à la somme salaires + charges sociales. (4) Les coûts d’investissement ne sont pas individualisés par axe de recherche mais inclus sous la forme d’une charge d’amortissements dans les coûts de personnel valorisé (14% de ces coûts, montant figurant pour indication).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p462-t588 pages=462 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15062,10 +14675,8 @@ L'État a souhaité mettre en place un dispositif visant à assurer la reprise, 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p463-t561 pages=463 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15119,10 +14730,8 @@ Les objectifs prioritaires sont les suivants : - expertiser les systèmes nuclé
 <!-- p. 466 -->
 <!-- entete-page: 466 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### ACTION n° 12 : Recherche dans le domaine des transports, de la construction et de l’aménagement
-
 <!-- tableau id=p466-t151 pages=466 -->
-ACTION n° 12 : Recherche dans le domaine des transports, de la construction et de l’aménagement
+- **Titre** : ACTION n° 12 : Recherche dans le domaine des transports, de la construction et de l’aménagement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -15132,10 +14741,8 @@ ACTION n° 12 : Recherche dans le domaine des transports, de la construction et 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p466-t290 pages=466 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15161,10 +14768,8 @@ La dotation globale de l'INRETS s'élève à 44,3 M€ dont 1,25 M€ au titre d
 
 - domaine III-A : exploitation sûre et performante des systèmes guidés (7 %), - domaine III-B : communication, navigation, surveillance, diagnostic, maintenance (6 %), - domaine III-C : évaluation et réduction des émissions de gaz à effet de serre et des polluants (7 %), - domaine III-D : évaluation et réduction du bruit des transports, analyse multi-nuisances et réduction de la dépendance au pétrole (5 %).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p467-t697 pages=467 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15183,10 +14788,8 @@ Ses missions sont les suivantes : - contribuer aux travaux de recherche sur les 
 <!-- p. 469 -->
 <!-- entete-page: PLF 2010 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 469 -->
 
-#### ACTION n° 13 : Recherche partenariale dans le développement et l’aménagement durable
-
 <!-- tableau id=p469-t151 pages=469 -->
-ACTION n° 13 : Recherche partenariale dans le développement et l’aménagement durable
+- **Titre** : ACTION n° 13 : Recherche partenariale dans le développement et l’aménagement durable
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -15196,10 +14799,8 @@ ACTION n° 13 : Recherche partenariale dans le développement et l’aménagemen
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p469-t290 pages=469 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15224,10 +14825,8 @@ Le montant de la subvention pour charges de service public de l’AFSSET est sta
 
 Accompagnement des programmes : 5 360 000 € (AE=CP) Ces crédits comprennent notamment des dépenses d’accompagnement des programmes ministériels de recherche : animation, publications, organisation de colloques scientifiques et les dépenses de même type supportées pour les programmes interministériels que sont notamment le PREDIT, le PREBAT et le PUCA. Les dépenses au titre des thèmes « innovation et prospective » y sont rattachées en partie. Enfin les financements de projets de recherche, sous forme de marchés sont imputés à ce titre, en particulier pour le PUCA, le PREBAT et le PREDIT. La décomposition des montants par sous-action apparaît dans les tableaux de présentation des crédits par action. Evaluation des programmes ministériels de recherche : 240 000 € (AE=CP) Ces évaluations s’appuient sur une méthodologie qui intègre les bonnes pratiques internationales et sont confiées à des consultants extérieurs. Un comité de pilotage où l’ensemble des parties prenantes (service de la Recherche de la direction de la Recherche et de l’Innovation, chercheurs, acteurs des politiques publiques) est représenté, supervise l’ensemble. Il est prévu d’évaluer trois programmes incitatifs de recherche en 2010, soit un coût estimé d’environ 80 000 € de dépenses externes par évaluation. L’ensemble des programmes de recherche sont décrits dans le paragraphe suivant consacré aux dépenses d’intervention.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p470-t466 pages=470 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15252,10 +14851,8 @@ Pour la partie cohésion sociale, deux appels d’offre seront lancés pour un m
 
 -du lancement d’un appel à projets visant la mise en place d’opérations exemplaires. En termes d’actions de veille scientifique et de prospective, il s’agira d’achever le programme « Ville post-carbone », d’assurer la montée en puissance des programmes structurants « Transitions vers une économie écologique » et « Prospective durable 2030 » et de lancer des programmes « Reconfiguration des systèmes de recherche dans le cadre du développement durable » et « Gouvernance Multi échelle ».
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p473-t224 pages=473 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15279,10 +14876,8 @@ Les crédits disponibles pour le règlement des engagements arrivant à échéan
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p473-t659 pages=473 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15308,10 +14903,8 @@ La pression induite par la préoccupation environnementale, qui s’affirme chaq
 
 -la subvention au Bureau de normalisation de l’aéronautique (BNAé), association dépendant de l’AFNOR qui assure l’élaboration des normes appliquées par les industriels de la construction aéronautique, la normalisation étant un des outils permettant de renforcer la sécurité des aéronefs ainsi qu’un vecteur de compétitivité pour les technologies et les produits développés par le pays à l’origine de nouvelles normes (0,128 M€).
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p475-t211 pages=475 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15344,10 +14937,8 @@ En 2010, l’aide l’Etat pour le financement de l’hélicoptère EC 175, qui 
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p477-t221 pages=477 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -15362,7 +14953,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p477-t427 pages=477 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -15381,10 +14972,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p478-t165 pages=478 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15399,10 +14988,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-#### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p478-t380 pages=478 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15465,10 +15052,9 @@ Les travaux du Grenelle de l'environnement ont également souligné la nécessit
 
 - contribuer au développement des filières pétrolières et parapétrolières nationales.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p480-t651 pages=480 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p480-t651 pages=480 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15483,7 +15069,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p481-t155 pages=481 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -15498,7 +15084,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p481-t332 pages=481 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -15508,9 +15094,9 @@ Tableau de financement abrégé (en milliers d’euros)
 |  |  |  | Autres ressources | 12 825 |  |
 | Total des emplois | 83 290 | 39 000 | Total des ressources | 63 632 | 39 000 |
 | Apport au fonds de roulement |  |  | Prélèvement sur le fonds de roulement | 19 658 |  |
-<!-- /tableau -->
 
-Note : les subventions pour charges de service public figurent hors TVA. L’exécution 2008 fait apparaître une perte de 29,8 M€ correspondant à une crise financière qui a conduit à un fort accroissement des provisions et un prélèvement sur le fonds de roulement. Détail des recettes budget prévisionnel 2009 :
+- **Note** : les subventions pour charges de service public figurent hors TVA. L’exécution 2008 fait apparaître une perte de 29,8 M€ correspondant à une crise financière qui a conduit à un fort accroissement des provisions et un prélèvement sur le fonds de roulement. Détail des recettes budget prévisionnel 2009 :
+<!-- /tableau -->
 
 Subventions de l’État : La subvention de la LFI 2009 a été diminuée de la réserve légale.
 
@@ -15534,7 +15120,7 @@ Le montant des « Autres ressources » dans le compte de financement est net des
 <!-- entete-page: 482 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p482-t139 pages=482 -->
-Les dépenses globales de l’opérateur sont présentées ci-après :
+- **Titre** : Les dépenses globales de l’opérateur sont présentées ci-après :
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
@@ -15553,8 +15139,9 @@ Les dépenses globales de l’opérateur sont présentées ci-après :
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p482-t414 pages=482 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p482-t414 pages=482 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15584,10 +15171,8 @@ Les dépenses de personnel sont habituellement valorisées au coût complet (inc
 
 Le total général de dépenses est présenté avec les investissements et hors amortissements, provisions, charges externes à immobiliser.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p483-t321 pages=483 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -15609,10 +15194,9 @@ e) l'innovation technologique appliquée aux systèmes et matériels de transpor
 <!-- p. 485 -->
 <!-- entete-page: PLF 2010 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 485 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p485-t144 pages=485 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p485-t144 pages=485 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15621,10 +15205,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 40 400 | 40 400 | 43 314 | 43 314 | 44 300 | 44 300 |
 <!-- /tableau -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p485-t298 pages=485 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p485-t298 pages=485 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
@@ -15643,7 +15226,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 | Total des dépenses | 55 143 | 61 814 |
 <!-- /tableau -->
 
-<!-- tableau id=p485-t513 pages=485 unite="(en milliers d’euros)" -->
+<!-- tableau id=p485-t513 pages=485 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 40 399 | 42 760 |
@@ -15654,9 +15239,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 | Charges calculées |  | 2 200 |
 | Produits calculés |  |  |
 | Réalisation de l'équilibre (Augmentation / diminution du fonds de roulement) | 3 907 | -5 049 |
-<!-- /tableau -->
 
-Note : les subventions pour charge de service public sont présentées hors TVA dans le budget prévisionnel de l’établissement. Les résultats en exécution 2008 et en prévision 2009 entraînent des prélèvements sur le fonds de roulement respectivement de 3,906 M€ et de 5,049 M€ pour financer le schéma directeur des implantations. Les dépenses de l’établissement sont en augmentation de 12 % entre 2008 et 2009 passant de 55,14 M€ à 61,81 M€. Ce budget inclut une provision de 2 M€ en faveur des recrutements de CDD 3 ans sur fonds de garanties. Cette augmentation est liée également à l’accroissement de la masse salariale de 12 % passant de 35,009 M€ à 39,240 M€ qui résulte du changement de taux de CAS pension (+ 10,76 %), du recrutement nécessaire pour le nouveau site de Bron. Cet accroissement résulte également de l’augmentation des dépenses de fonctionnement de 10 % passant de 12,363 M€ à
+- **Note** : les subventions pour charge de service public sont présentées hors TVA dans le budget prévisionnel de l’établissement. Les résultats en exécution 2008 et en prévision 2009 entraînent des prélèvements sur le fonds de roulement respectivement de 3,906 M€ et de 5,049 M€ pour financer le schéma directeur des implantations. Les dépenses de l’établissement sont en augmentation de 12 % entre 2008 et 2009 passant de 55,14 M€ à 61,81 M€. Ce budget inclut une provision de 2 M€ en faveur des recrutements de CDD 3 ans sur fonds de garanties. Cette augmentation est liée également à l’accroissement de la masse salariale de 12 % passant de 35,009 M€ à 39,240 M€ qui résulte du changement de taux de CAS pension (+ 10,76 %), du recrutement nécessaire pour le nouveau site de Bron. Cet accroissement résulte également de l’augmentation des dépenses de fonctionnement de 10 % passant de 12,363 M€ à
+<!-- /tableau -->
 
 <!-- p. 486 -->
 <!-- entete-page: 486 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2010 -->
@@ -15665,8 +15250,9 @@ Note : les subventions pour charge de service public sont présentées hors TVA 
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p486-t331 pages=486 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p486-t331 pages=486 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15676,10 +15262,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 41 239 | 16 161 |  | 4 415 | 61 815 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p486-t459 pages=486 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -15697,10 +15281,9 @@ L'Institut de radioprotection et de sûreté nucléaire (IRSN) est un établisse
 
 -sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires et protection contre les malveillances. Un nouveau contrat d’objectif quadriennal est en cours de finalisation entre l’État et l’IRSN sur la période 2010-2012. Il reprendra les axes forts de l’approche stratégique globale du précédent contrat : refonder la dynamique de recherche, optimiser la mission d’appui technique aux pouvoirs publics, répondre aux besoins des autres acteurs économiques et sociaux en matière d’informations, d’expertises et d’études et jouer un rôle moteur sur la scène européenne et internationale. Ces contrats sont encadrés par un rapport annuel transmis au commissaire du gouvernement, un tableau analytique croisé des ressources et des activités et des indicateurs comme les publications de la recherche par l’IRSN. Le contrat d’objectifs comporte les indicateurs du présent programme ainsi que les indicateurs complémentaires qui permettent un pilotage fin de la performance des organismes. Le précédent contrat d’objectifs a été complété en 2008 par un plan à moyen et à long terme élaboré en liaison avec les ministères de tutelle qui quantifie les moyens nécessaires à l’accomplissement de ces objectifs.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p487-t317 pages=487 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p487-t317 pages=487 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15715,7 +15298,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p487-t512 pages=487 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -15730,7 +15313,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p487-t689 pages=487 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -15747,10 +15330,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Note : les subventions pour charge de service public sont présentées hors TVA dans ces tableaux. Le budget pour l’année 2009 est en augmentation de 12,6 % de 260,60 M€ à 292,77 M€. Cette variation est liée à l’évolution de la masse salariale de + 13,90 % de 110,427 M€ à 125,774 M€ et à la valorisation salariale des chercheurs pour qu’ils soient au même niveau que les chercheurs des autres sociétés du secteur. Les dépenses de fonctionnement quant à elles, augmentent de 11,60 % de 149,634 M€ à 167,0 M€ en raison de l’augmentation des achats et des variations de stocks, nécessaires aux expertises et aux recherches. Les recettes évoluent de +12,6 % de 260,601 M€ à 292,774 M€. Les subventions pour charges de service public hors TVA versées par les ministères en charge de l’environnement et en charge de la défense nationale augmentent de 10,84 % de 194,704 M€ à 216,091 M€ pour permettre à l’établissement de faire face à ses dettes. Les autres subventions en provenance de l’Europe atteignent 3,733 M€. Les recettes propres de l’établissement augmentent de 14,94 % de 45,889 M€ à 52,765 M€. L’insuffisance d’autofinancement de - 15,7 M€ correspond aux surcoûts de démantèlement des installations nucléaires CABRI. Dans les autres ressources, on peut noter un montant de 7,25 M€ en faveur du fonds dédié.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p488-t336 pages=488 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -15768,10 +15349,9 @@ Le laboratoire central des ponts et chaussées (LCPC), établissement public à 
 
 Les travaux du LCPC bénéficient à l’ensemble des acteurs de ses domaines d’activités, maîtres d’ouvrages, maîtres d’œuvre ou gestionnaires d’infrastructures, sociétés d’ingénierie, entreprises de construction, producteurs de matériaux ou d’équipements. Les attentes sur la qualité des travaux du LCPC sont d’autant plus fortes qu’ils concernent des objets ayant une longue durée de vie, un caractère souvent public et une exigence forte de sécurité. Le LCPC produit des connaissances nouvelles, des méthodologies de conception, de mesure ou d’évaluation, qui comportent des logiciels, des matériels de mesure ou d’essais, des matériels d’évaluation ou d’auscultation pour des produits et des ouvrages. Il a une importante activité d’expertise, y compris au niveau européen, qui concourt à la pertinence des priorités de recherches. Ses moyens - 617 emplois budgétaires sous plafond, auxquels se rajoutent 20 emplois hors plafond de doctorants, post doctorants ; - un budget de 53,47 M€ qui se répartit entre 3 grands types de dépenses : masse salariale (39,15 M€) représentant 73,2 % du budget, fonctionnement (13,925 M€) représentant 26 % et investissement programmé (0,4 M€) représentant 0,8 %. Dans le compte de résultat, l’investissement est inclus dans le fonctionnement. - les recettes proviennent de l’État pour un montant de 43,85 M€ (subvention pour charges de service public) et des recettes propres pour 9,63 M€. Ses programmes font l’objet d’une contractualisation quadriennale avec les deux ministères de tutelle respectivement en charge de la recherche et de l’équipement. Le contrat en cours qui couvre la période 2006-2009 répond aux attentes identifiées de la société pour les 25 ans à venir. Le prochain contrat quadriennal 2010-2013 est en cours de préparation et sera établi pour la fin de l'année 2009. Au sein de l'établissement la réflexion s'est largement inspirée des attentes émises lors du Grenelle de l'environnement. Sept thèmes ont été présentés dont quatre sont consacrés à des orientations thématiques : Ville et qualité de la vie; mobilité et systèmes de transport; risques et adaptation au changement climatique et énergie et économie de ressources. Le LCPC développe les recherches partenariales dans les domaines du génie civil et de l’équipement au niveau européen (appels d’offre en particulier sur le champ de la sécurité routière, notamment par l’utilisation d’aides à la conduite), au niveau français en répondant aux appels d’offre de l’ANR et en participant aux pôles de compétitivité (génie-civil ouest, pole ville et mobilité durable). Il a bénéficié du label Carnot, compte tenu du développement de son activité partenariale avec le monde industriel et structurée par des contrats-cadre avec l’IRSN et EDF. Il s’appuie sur l’institut Navier qui permet une synergie avec les collaborations de l’ENPC et de l’INRETS en particulier. Dans son contrat quadriennal 2006-2009, le LCPC, a marqué une forte réorientation de ses travaux de recherche vers des thématiques répondant aux besoins sociétaux les plus pressants. La plupart de ces thématiques sont très étroitement liées aux priorités exprimées aujourd'hui sous le vocable de « développement durable ».
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p489-t615 pages=489 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p489-t615 pages=489 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15783,10 +15363,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 490 -->
 <!-- entete-page: 490 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2010 -->
 
-#### BUDGET PRÉVISIONNEL 2009 DE L’EPST
-
-<!-- tableau id=p490-t147 pages=490 unite="(en milliers d’euros)" -->
-BUDGET PRÉVISIONNEL 2009 DE L’EPST
+<!-- tableau id=p490-t147 pages=490 -->
+- **Titre** : BUDGET PRÉVISIONNEL 2009 DE L’EPST
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
@@ -15805,7 +15384,9 @@ BUDGET PRÉVISIONNEL 2009 DE L’EPST
 | Total des dépenses | 52 629 | 53 475 |
 <!-- /tableau -->
 
-<!-- tableau id=p490-t362 pages=490 unite="(en milliers d’euros)" -->
+<!-- tableau id=p490-t362 pages=490 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Exécution2008 | Budget prévisionnel 2009 |
 | --- | --- | --- |
 | Subventions pour charges de service public des ministères de tutelles | 42 466 | 43 850 |
@@ -15822,8 +15403,9 @@ Le budget prévisionnel 2009 du LCPC est à l’équilibre pour un montant de 53
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p490-t742 pages=490-491 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p490-t742 pages=490-491 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15838,10 +15420,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 491 -->
 <!-- entete-page: PLF 2010 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 491 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p491-t242 pages=491 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -15863,10 +15443,8 @@ Le Commissariat à l’énergie atomique (CEA) est un établissement public à c
 
 39,4 % en 2006, 39,8 % en 2005). Enfin, les programmes de recherche menés au sein du CEA font l’objet d’une évaluation scientifique rigoureuse. Un conseil scientifique placé sous l’égide du Haut-commissaire à l’énergie atomique établit un programme conduisant à l’évaluation d’une grande thématique de recherche chaque année. Cette évaluation est complétée par celle du « Visiting Comittees » réunissant, sur les domaines concernés, les plus grands scientifiques, au plan international afin d’apporter une vision globale sur les stratégies et les orientations de recherche du CEA. Le programme d’évaluation est défini chaque année. L’activité de recherche des laboratoires de l’établissement est évaluée selon un découpage en thématiques dans le cadre d’un cycle de quatre ans. Tous les laboratoires sont ainsi évalués au moins une fois au cours du cycle. Enfin, le CEA poursuivra son effort consistant à tenir compte des recommandations émises par ces instances d’évaluation. Le rapport annuel d’évaluation qu’il publie chaque année continuera à présenter de façon synthétique les actions engagées et les progrès accomplis. Au sein du présent programme, le CEA assure avec l’IFP la mise en œuvre de l’action 10 « recherche dans le domaine de l’énergie ». Le CEA met directement en œuvre l’objectif 3 « Accroître, par la recherche, la compétitivité et la sécurité de l’énergie nucléaire sur l’ensemble du cycle », et participe à l’objectif 2 « Développer les recherches partenariales ». Il est également concerné par l’objectif 4 « Assurer l'efficience de la recherche dans le domaine de l'énergie (nouvelles technologies de l'énergie et efficacité énergétique) ». La présentation exhaustive du CEA est insérée dans son programme principal de rattachement, le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ».
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p492-t547 pages=492 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 * | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -15876,9 +15454,8 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Autres emplois (ETPT) en fonction dans l’opérateur | 12 667 | 12 679 | 12 679 |
 | › - rémunérés par l'État par ce programme | 12 667 | 12 679 | 12 679 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
-
-** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (172 Recherches scientifiques et technologiques pluridisciplinaires). * chiffres provisoires dans l'attente d'une confirmation par le CEA en lien avec le P 172.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (172 Recherches scientifiques et technologiques pluridisciplinaires). * chiffres provisoires dans l'attente d'une confirmation par le CEA en lien avec le P 172.
 <!-- /tableau -->
 
 <!-- p. 493 -->
@@ -15951,10 +15528,8 @@ PLURIDISCIPLINAIRES
 <!-- p. 494 -->
 <!-- entete-page: 494 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 ANALYSE DES COÛTS PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p494-t171 pages=494 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -16092,10 +15667,8 @@ La recherche et l’enseignement supérieur industriels sont une priorité et un
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p500-t254 pages=500 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16105,10 +15678,8 @@ La recherche et l’enseignement supérieur industriels sont une priorité et un
 | Total |  | 98 363 363 | 250 154 254 | 0 | 652 323 704 | 40 000 000 | 1 040 841 321 | 1 260 000 |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p500-t424 pages=500 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16123,10 +15694,8 @@ La recherche et l’enseignement supérieur industriels sont une priorité et un
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p501-t255 pages=501 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16136,10 +15705,8 @@ La recherche et l’enseignement supérieur industriels sont une priorité et un
 | Total |  | 95 320 966 | 241 442 297 | 45 000 000 | 617 141 863 | 1 000 000 | 999 905 126 | 1 360 000 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p501-t424 pages=501 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16152,10 +15719,8 @@ La recherche et l’enseignement supérieur industriels sont une priorité et un
 <!-- p. 502 -->
 <!-- entete-page: 502 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p502-t237 pages=502 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -16188,10 +15753,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (11)
-
-<!-- tableau id=p503-t342 pages=503-504 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
+<!-- tableau id=p503-t342 pages=503-504 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -16267,10 +15831,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p505-t236 pages=505 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -16445,7 +16007,7 @@ Les pôles ont pour objectif, dans une zone géographique et un domaine technolo
 #### INDICATEUR 1.1 : Impact de la politique des pôles de compétitivité sur les entreprises et les territoires
 
 <!-- tableau id=p513-t476 pages=513 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16471,7 +16033,7 @@ Qu’elle soit fondamentale ou finalisée, l’activité de recherche des école
 #### INDICATEUR 2.1 : Produit des redevances sur brevets rapporté aux dépenses de propriété intellectuelle pour les écoles du programme
 
 <!-- tableau id=p514-t487 pages=514 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16485,7 +16047,7 @@ Mode de calcul : Montant des redevances sur brevets obtenues en année n par l'e
 #### INDICATEUR 2.2 : Part des montants des contrats de recherche sur les ressources des écoles
 
 <!-- tableau id=p514-t729 pages=514-515 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16503,7 +16065,7 @@ Mode de calcul a) Montant des contrats de recherche de l'ensemble des écoles de
 #### INDICATEUR 2.3 : Bibliométrie des écoles
 
 <!-- tableau id=p515-t358 pages=515 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16522,7 +16084,7 @@ L’innovation et l’intégration de nouvelles technologies dans les produits e
 #### INDICATEUR 3.1 : Ecart du taux de croissance sur trois ans du CA des entreprises aidées par OSEO innovation rapporté à celui des entreprises similaires
 
 <!-- tableau id=p516-t160 pages=516 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16536,7 +16098,7 @@ L’indicateur a vocation à mesurer l’impact de l’intervention d’OSEO Inn
 #### INDICATEUR 3.2 : Ecart entre le taux de pérennité à trois ans des entreprises technologiques aidées par les écoles, et celui des entreprises nouvelles
 
 <!-- tableau id=p516-t472 pages=516 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16557,7 +16119,7 @@ Pour contribuer à l’émergence de telles plates-formes, l’Etat et la Caisse
 #### INDICATEUR 4.1 : Taux de remboursement en année n des aides à l’innovation engagées par OSEO innovation en année n-10
 
 <!-- tableau id=p517-t259 pages=517 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16571,7 +16133,7 @@ Précisions méthodologiques
 #### INDICATEUR 4.2 : Part des aides donnant lieu à un retour, au sein de l’enveloppe des aides attribuées par OSEO innovation
 
 <!-- tableau id=p517-t517 pages=517 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16592,7 +16154,7 @@ La productivité des formations dispensées par les écoles rattachées au progr
 #### INDICATEUR 5.1 : Evolution de la productivité des écoles d’ingénieurs du programme
 
 <!-- tableau id=p518-t298 pages=518 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16606,7 +16168,7 @@ La productivité de l’année n se calcule en faisant le rapport entre le nombr
 #### INDICATEUR 5.2 : Taux d’insertion des élèves diplômés des écoles du programme
 
 <!-- tableau id=p518-t458 pages=518 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16621,7 +16183,7 @@ Nombre d’élèves diplômés ayant trouvé un emploi à la date de l'enquête 
 #### INDICATEUR 5.3 : Ratio ressources propres sur ressources totales des Ecoles des Mines et de l’Institut Télécom et de Supélec
 
 <!-- tableau id=p518-t653 pages=518 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16637,10 +16199,8 @@ Les chiffres affichés reflètent imparfaitement la réalité des différentes �
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p519-t221 pages=519 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16650,10 +16210,8 @@ Les chiffres affichés reflètent imparfaitement la réalité des différentes �
 | Total |  | 98 363 363 | 942 477 958 | 1 040 841 321 | 98 363 363 | 843 877 958 | 942 241 321 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p519-t400 pages=519 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -16673,10 +16231,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 599 965 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p519-t654 pages=519 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p519-t654 pages=519 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | Sorties prévues | dont départs en retraite | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- |
@@ -16704,7 +16261,7 @@ Les coûts moyens des agents du programme sont de 65 278 euros pour un agent de 
 <!-- /tableau -->
 
 <!-- tableau id=p520-t371 pages=520 -->
-Pour l’année 2010, l’évolution des effectifs est retracée dans les tableaux ci-après : HYPOTHESES DE SORTIES
+- **Titre** : Pour l’année 2010, l’évolution des effectifs est retracée dans les tableaux ci-après : HYPOTHESES DE SORTIES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -16733,10 +16290,8 @@ Toutes catégories confondues, 120 entrées sont prévues, dont 78 par voie de c
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p521-t251 pages=521 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -16749,10 +16304,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les personnels « Autres » correspondent aux Ecoles des Mines.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p521-t410 pages=521 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -16762,10 +16315,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le programme comprend 1 310 ETPT. L’action n° 01 « Organismes de formation supérieure et de recherche » comporte 1 310 ETPT qui correspondent à 100 % des ETPT du programme. Ils regroupent les emplois des écoles des mines (991 ETPT) et du Groupe des écoles nationales d’économie et de statistiques (GENES : 319 ETPT). .
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p521-t608 pages=521-522 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -16809,10 +16360,8 @@ Les coûts moyens d’entrée et de sortie en année pleine sont estimés comme 
 
 Le PLF 2010 a été construit avec l’hypothèse d’une valeur du point fonction publique de 55,2871 € au 1er janvier 2010 et une progression de 0,5 % au 1er juillet, soit une valeur moyenne du point de 55,4253 €. La hausse de 0,5 % représente un montant de 0,135 M€ pour le programme. En outre, une enveloppe de 0,242 M€ a été provisionnée au titre de l’extension en année pleine sur 2010 de la revalorisation du point 2009. Par ailleurs, la mise en œuvre du dispositif de Garantie Individuelle du Pouvoir d’Achat (GIPA) prévue par le décret n°2008-539 du 6 juin 2008 s’élève à 14 950 € et concernerait 40 agents (pour la partie MTE). Enfin, l’enveloppe prévue en 2010 au titre du rachat de jours de compte-épargne temps (CET) est de 0,096 M€.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p522-t586 pages=522 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- |
@@ -16839,10 +16388,8 @@ Une enveloppe de 0,38 M€ a été prévue pour le programme au titre des mesure
 
 Un glissement vieillesse technicité (GVT) négatif de – 0,574 M€ est prévu au titre de l’économie naturelle due à l’écart de rémunération entre les effectifs sortants et entrants, soit une diminution de 0,80 % de la masse salariale 2009. Seule la population remplacée à été valorisée. Les personnels du programme connaissent une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents a été provisionnée pour 0,912 M€ représentant 1,30 % de progression de masse salariale. Le GVT solde du programme s’établit donc à 0,338 M€ et 0,50 %.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p523-t320 pages=523 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2009 | Prévision 2010 |
 | --- | --- | --- |
@@ -16878,7 +16425,7 @@ Par ailleurs, l’action sociale ministérielle et interministérielle (aide aux
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p524-t195 pages=524 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2009 | CP réalisés au 31/12/2009 | AE demandées pour 2010 | CP demandés pour 2010 | CP sur engage-ments à couvrir après 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16887,7 +16434,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p524-t286 pages=524 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2010 | CP sur engagements à couvrir après 2010 |
 | --- | --- |
@@ -16899,10 +16446,8 @@ Les six écoles des mines ont été autorisées à contracter dans le cadre des 
 <!-- p. 525 -->
 <!-- entete-page: PLF 2010 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 525 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p525-t173 pages=525 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -16918,7 +16463,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 284 560 000 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 551 110 720 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements sur années antérieures non couverts par des paiements au 31/12/2009, d’un montant prévisionnel de 1 034 230 720 € correspondent pour 45 000 000 € aux AE de titre 5 inscrites en LFI 2009 pour le projet d’implantation de l’ENSAE sur le campus de Saclay, pour 3 000 000 € aux engagements  restant à couvrir pour la construction du Centre de microélectronique de Provence (CMP), et pour la grande majorité aux aides accordées aux projets de recherche et développement sur le fonds de compétitivité des entreprises. Alors que les aides font l’objet d’un engagement global pour la totalité du projet, qui se déroule sur une durée moyenne de 36 mois, les versements s’échelonnent sur au moins quatre exercices budgétaires, dans la mesure où les versements, à l’exception de l’avance à notification, ne peuvent intervenir qu’après la réalisation et la justification des travaux, par partenaire pour les versements intermédiaires, et pour l’ensemble des partenaires pour le solde des aides. Il est à noter que sur la demande d’AE 2010 s’élevant à 1 040,841 M€, 344,086 M€ sont versés sous forme de dépenses de personnel et de subventions pour charges de service public, c'est-à-dire en AE=CP.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements sur années antérieures non couverts par des paiements au 31/12/2009, d’un montant prévisionnel de 1 034 230 720 € correspondent pour 45 000 000 € aux AE de titre 5 inscrites en LFI 2009 pour le projet d’implantation de l’ENSAE sur le campus de Saclay, pour 3 000 000 € aux engagements restant à couvrir pour la construction du Centre de microélectronique de Provence (CMP), et pour la grande majorité aux aides accordées aux projets de recherche et développement sur le fonds de compétitivité des entreprises. Alors que les aides font l’objet d’un engagement global pour la totalité du projet, qui se déroule sur une durée moyenne de 36 mois, les versements s’échelonnent sur au moins quatre exercices budgétaires, dans la mesure où les versements, à l’exception de l’avance à notification, ne peuvent intervenir qu’après la réalisation et la justification des travaux, par partenaire pour les versements intermédiaires, et pour l’ensemble des partenaires pour le solde des aides. Il est à noter que sur la demande d’AE 2010 s’élevant à 1 040,841 M€, 344,086 M€ sont versés sous forme de dépenses de personnel et de subventions pour charges de service public, c'est-à-dire en AE=CP.
 <!-- /tableau -->
 
 <!-- p. 526 -->
@@ -16931,10 +16476,8 @@ L’augmentation du montant d’AE non couverts par des CP entre fin 2009 et fin
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Organismes de formation supérieure et de recherche
-
 <!-- tableau id=p527-t207 pages=527 -->
-ACTION n° 01 : Organismes de formation supérieure et de recherche
+- **Titre** : ACTION n° 01 : Organismes de formation supérieure et de recherche
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -16942,10 +16485,8 @@ ACTION n° 01 : Organismes de formation supérieure et de recherche
 | Crédits de paiement | 98 363 363 | 202 837 958 | 301 201 321 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p527-t310 pages=527 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégories d’emploi | ETPT 2010 |
 | --- | --- |
@@ -16958,10 +16499,8 @@ EFFECTIFS
 
 L’action n° 01 « Organismes de formation supérieure et de recherche » comporte 1 310 ETPT qui correspondent à 100 % des ETPT du programme. Ils regroupent les emplois des écoles des mines (991 ETPT) et du Groupe des écoles nationales d’économie et de statistiques (GENES : 319 ETPT). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p527-t516 pages=527 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16988,20 +16527,16 @@ La dotation du GENES permet aux deux grandes écoles de l’INSEE, dont la fonct
 
 Pour les écoles des mines, qui bénéficient par ailleurs de titre 2 pour rémunérer les 991 ETPT en poste dans les écoles, la majorité de la dotation permet de rémunérer les personnels de recherche sous contrat de droit public, le solde permettant de financer les dépenses de fonctionnement ainsi que les petits et moyens équipements. Pour les autres écoles, les dotations permettent de couvrir les charges de service public, pour l’ensemble des dépenses de fonctionnement (personnel et autres dépenses de fonctionnement), Supélec bénéficiant également d’une subvention du ministère de l’Enseignement supérieur et de la Recherche. Une description détaillée des missions et budgets de ces 4 opérateurs est présentée dans la partie « opérateurs » de ce programme.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p528-t425 pages=528 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 0 | 0 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p528-t527 pages=528 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17011,10 +16546,8 @@ DÉPENSES D’INTERVENTION
 
 Les crédits d’intervention, d’un montant global de 3 123 704 euros (AE=CP) correspondent pour l’essentiel à des dépenses relevant de la catégorie 61 : transfert aux ménages. Ils permettent, à hauteur de 2 763 704 euros, aux écoles des mines d’octroyer des bourses sociales aux élèves ingénieurs justifiant de ressources insuffisantes. Ces bourses sont calculées selon des barèmes du ministère en charge de l’enseignement supérieur. Les élèves bénéficiaires représentent environ 30 % de l’effectif total. 360 000 euros sont prévus pour couvrir les bourses d’entretien, attribuées selon les mêmes critères, et les aides aux élèves non fonctionnaires des écoles du GENES.
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p528-t726 pages=528 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17035,10 +16568,8 @@ L’Institut Télécom est acteur de la constitution sur le plateau de Saclay d�
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p529-t491 pages=529 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17058,10 +16589,8 @@ Le montant des subventions pour charges de service public s’élève à 51,49 M
 
 La répartition effective de la dotation sera fixée par le conseil d’administration de l’opérateur en fin d’année, aussi les montants indiqués ne sont, à ce stade, qu’indicatifs. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance de ce programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p530-t293 pages=530 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17070,7 +16599,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p530-t383 pages=530 -->
-Les crédits d’intervention de cette action s’élèvent à 279,15 M€ (AE =CP).
+- **Titre** : Les crédits d’intervention de cette action s’élèvent à 279,15 M€ (AE =CP).
 
 | Dispositifs | AE | CP |
 | --- | --- | --- |
@@ -17094,10 +16623,8 @@ Ils recouvrent : 1) Une dotation de 170 M€ (AE=CP) destinée à financer les i
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p531-t439 pages=531 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17175,10 +16702,8 @@ Sur les 200 M€ de dotation du FUI (transfert « Défense » compris), une enve
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p535-t221 pages=535 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -17193,7 +16718,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p535-t427 pages=535 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -17209,10 +16734,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p535-t637 pages=535 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17229,10 +16752,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- p. 536 -->
 <!-- entete-page: 536 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2010 -->
 
-#### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p536-t135 pages=536 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17284,10 +16805,9 @@ L’opérateur OSEO innovation contribue à la performance du programme en parti
 
 - « Part des aides donnant lieu à un retour au sein de l'enveloppe des aides attribuées ».
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p539-t422 pages=539 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p539-t422 pages=539 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17300,7 +16820,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p539-t596 pages=539 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17318,7 +16838,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 540 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p540-t131 pages=540 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17334,18 +16854,17 @@ Les dépenses de fonctionnement de 2008 comprennent pour 746 K€ des risques pr
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p540-t391 pages=540 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p540-t391 pages=540 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 35 400 | 18 700 | 482 500 |  | 536 600 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p540-t477 pages=540 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -17383,10 +16902,9 @@ Pour 2010, la stratégie de l’Institut TELECOM se décline prioritairement en 
 <!-- p. 543 -->
 <!-- entete-page: PLF 2010 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 543 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p543-t144 pages=543 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p543-t144 pages=543 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17401,7 +16919,7 @@ Pour 2009, la totalité de la subvention de l’Etat (105,136 M€ en LFI) est i
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p543-t367 pages=543 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17416,7 +16934,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p543-t544 pages=543 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17437,8 +16955,9 @@ Commentaires sur le budget prévisionnel 2009 : Recettes : Les recettes 2008 ont
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p544-t444 pages=544 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p544-t444 pages=544 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17446,10 +16965,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 95 235 | 37 439 |  | 8 409 | 141 083 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p544-t552 pages=544 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -17483,10 +17000,9 @@ En cohérence avec le plan stratégique OSEM, les principaux projets de dévelop
 <!-- p. 547 -->
 <!-- entete-page: PLF 2010 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 547 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p547-t157 pages=547 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p547-t157 pages=547 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17502,7 +17018,7 @@ En 2009 la totalité de la subvention de l’Etat est inscrite dans l’action n
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p547-t456 pages=547 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17517,7 +17033,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p547-t634 pages=547 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17538,8 +17054,9 @@ Aux ressources propres enregistrées au niveau des établissements, s’ajoutent
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p548-t220 pages=548 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p548-t220 pages=548 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17547,10 +17064,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 47 364 | 43 402 |  | 21 283 | 112 049 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p548-t328 pages=548 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -17569,10 +17084,9 @@ L’ENSCI  a été créée le 26 octobre 1984 sous la forme d’un établissemen
 <!-- p. 549 -->
 <!-- entete-page: PLF 2010 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 549 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p549-t144 pages=549 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p549-t144 pages=549 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17588,7 +17102,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p549-t368 pages=549 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17603,7 +17117,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p549-t545 pages=549 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17617,8 +17131,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p549-t748 pages=549 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p549-t748 pages=549 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17628,10 +17143,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 550 -->
 <!-- entete-page: 550 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2010 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p550-t150 pages=550 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -17646,10 +17159,9 @@ L’Ecole supérieure d’électricité (Supélec) est une école d'ingénieurs 
 <!-- p. 551 -->
 <!-- entete-page: PLF 2010 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 551 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p551-t549 pages=551 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p551-t549 pages=551 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17669,7 +17181,7 @@ Depuis 2009 la subvention du ministère de l’économie, de l’industrie et de
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p552-t206 pages=552 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17684,7 +17196,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p552-t383 pages=552 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -17709,18 +17221,17 @@ Dépenses : Les charges de personnel représentent 70,7 % des dépenses (70 % da
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p553-t270 pages=553 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p553-t270 pages=553 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 25 090 | 7 890 |  | 2 486 | 35 466 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p553-t355 pages=553 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -17815,10 +17326,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 <!-- p. 555 -->
 <!-- entete-page: PLF 2010 Recherche et enseignement supérieur en matière économique et industrielle ANALYSE DES COÛTS Programme n° 192 555 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p555-t171 pages=555 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -17910,10 +17419,8 @@ INDICATEUR 2.1 Pourcentage de montant total des projets dont bénéficient les P
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p561-t254 pages=561 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -17924,10 +17431,8 @@ INDICATEUR 2.1 Pourcentage de montant total des projets dont bénéficient les P
 | Total |  | 200 000 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p561-t458 pages=561 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -17943,10 +17448,8 @@ INDICATEUR 2.1 Pourcentage de montant total des projets dont bénéficient les P
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p562-t255 pages=562 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -17957,10 +17460,8 @@ INDICATEUR 2.1 Pourcentage de montant total des projets dont bénéficient les P
 | Total |  | 200 000 000 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p562-t458 pages=562 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
@@ -17974,10 +17475,8 @@ INDICATEUR 2.1 Pourcentage de montant total des projets dont bénéficient les P
 <!-- p. 563 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 191 Recherche duale (civile et militaire) 563 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p563-t237 pages=563 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -17991,10 +17490,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p564-t236 pages=564 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -18113,7 +17610,7 @@ Il s’agit d’élaborer, dans le cadre d’une concertation du ministère de l
 #### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p569-t392 pages=569 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18129,7 +17626,7 @@ Les valeurs cibles sont fixées en cohérence avec les cibles générales de la 
 #### INDICATEUR 2.1 : Pourcentage de montant total des projets dont bénéficient les PME-PMI.
 
 <!-- tableau id=p569-t742 pages=569 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18148,10 +17645,8 @@ Montant annuel des travaux contractualisés par le CEA, le CNES avec des PME/PMI
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p571-t221 pages=571 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18167,7 +17662,7 @@ Montant annuel des travaux contractualisés par le CEA, le CNES avec des PME/PMI
 #### AUTRES COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p571-t500 pages=571 -->
-Actions en M€ (AE=CP)
+- **Titre** : Actions en M€ (AE=CP)
 
 | Acteurs et catégorie de coût LPM / thèmes | Recherche duale / Sciences du vivant | Recherche duale / Information Communication | Recherche duale / Aérospatial | Recherche duale / R&D duaux (1) |
 | --- | --- | --- | --- | --- |
@@ -18195,7 +17690,7 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- entete-page: 572 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p572-t142 pages=572 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2010
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2010
 
 | Engagements | Reste à payer fin 2008* |  |  |  |  |  | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18217,10 +17712,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2010
 <!-- p. 573 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 573 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p573-t173 pages=573 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -18236,7 +17729,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 574 -->
@@ -18244,10 +17737,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherche duale en sciences du vivant
-
 <!-- tableau id=p574-t207 pages=574 -->
-ACTION n° 01 : Recherche duale en sciences du vivant
+- **Titre** : ACTION n° 01 : Recherche duale en sciences du vivant
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -18257,10 +17748,8 @@ ACTION n° 01 : Recherche duale en sciences du vivant
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p574-t346 pages=574 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18278,7 +17767,7 @@ Cette action finance le commissariat à l’énergie atomique (CEA), hors progra
 #### II- ASPECTS FINANCIERS
 
 <!-- tableau id=p574-t695 pages=574 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
 | --- | --- | --- | --- |
@@ -18320,7 +17809,7 @@ Total 12,3
 Paiements associés 2010 2011 2012 Après 2012 Total
 
 <!-- tableau id=p575-t706 pages=575 -->
-Total 12,3 0,0 0,0 0,0 12,3 ACTION n° 02 : Recherche duale en sciences et techniques de l’information et de la communication
+- **Titre** : Total 12,3 0,0 0,0 0,0 12,3 ACTION n° 02 : Recherche duale en sciences et techniques de l’information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -18333,10 +17822,8 @@ Total 12,3 0,0 0,0 0,0 12,3 ACTION n° 02 : Recherche duale en sciences et techn
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p576-t197 pages=576 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18352,7 +17839,7 @@ La subvention pour charges de service public versée au CEA dans le cadre de cet
 #### II- ASPECTS FINANCIERS
 
 <!-- tableau id=p576-t431 pages=576 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
 | --- | --- | --- | --- |
@@ -18398,7 +17885,7 @@ Total 4,0
 Paiements associés 2010 2011 2012 Après 2012 Total
 
 <!-- tableau id=p577-t430 pages=577 -->
-Total 4,0 0,0 0,0 0,0 4,0 ACTION n° 03 : Recherche duale dans le domaine aérospatial
+- **Titre** : Total 4,0 0,0 0,0 0,0 4,0 ACTION n° 03 : Recherche duale dans le domaine aérospatial
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -18408,10 +17895,8 @@ Total 4,0 0,0 0,0 0,0 4,0 ACTION n° 03 : Recherche duale dans le domaine aéros
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p577-t565 pages=577 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18432,7 +17917,7 @@ Ces projets, qui impliquent la recherche et le développement de satellites, son
 #### II- ASPECTS FINANCIERS
 
 <!-- tableau id=p578-t253 pages=578 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
 | --- | --- | --- | --- |
@@ -18490,7 +17975,7 @@ Total 165,0
 Paiements associés 2010 2011 2012 Après 2012 Total
 
 <!-- tableau id=p579-t630 pages=579 -->
-Total 165,0 0,0 0,0 0,0 165,0 ACTION n° 04 : Autres recherches et développements technologiques duaux
+- **Titre** : Total 165,0 0,0 0,0 0,0 165,0 ACTION n° 04 : Autres recherches et développements technologiques duaux
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -18503,10 +17988,8 @@ Total 165,0 0,0 0,0 0,0 165,0 ACTION n° 04 : Autres recherches et développemen
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p580-t197 pages=580 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18522,7 +18005,7 @@ La subvention pour charges de service public versée au CEA dans le cadre de cet
 #### II- ASPECTS FINANCIERS
 
 <!-- tableau id=p580-t441 pages=580 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2010 › AE | Prévision de crédits 2010 › CP |
 | --- | --- | --- | --- |
@@ -18574,10 +18057,8 @@ Total 18,7 0,0 0,0 0,0 18,7
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p582-t221 pages=582 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -18592,7 +18073,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p582-t431 pages=582 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 | Réalisation | Budget prévisionnel | Prévision |
 | --- | --- | --- |
@@ -18611,10 +18092,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p582-t637 pages=582 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18688,10 +18167,8 @@ Autres recherches et développements  technologiques duaux
 <!-- p. 585 -->
 <!-- entete-page: PLF 2010 ANALYSE DES COÛTS Programme n° 191 Recherche duale (civile et militaire) 585 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p585-t184 pages=585 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -18776,10 +18253,8 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p590-t254 pages=590 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18790,10 +18265,8 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 | Total |  | 35 480 219 | 120 974 826 | 485 067 | 6 620 092 | 163 560 204 | 134 000 |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p590-t434 pages=590 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18809,10 +18282,8 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p591-t255 pages=591 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18823,10 +18294,8 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 | Total |  | 35 165 089 | 118 493 470 | 724 057 | 5 423 293 | 159 805 909 | 25 000 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p591-t434 pages=591 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18840,10 +18309,8 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- p. 592 -->
 <!-- entete-page: 592 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p592-t237 pages=592 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -18869,10 +18336,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p593-t236 pages=593 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -18961,7 +18426,7 @@ A ce jour, le Palais de la découverte ne dispose pas d’enquête de satisfacti
 #### INDICATEUR 1.1 : Evolution du nombre annuel de visiteurs physiques et virtuels des opérateurs de la culture scientifique et technique
 
 <!-- tableau id=p599-t197 pages=599 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18982,7 +18447,7 @@ NB : la fréquentation 2007 de la CSI a été affinée en cours d’année 2008 
 #### INDICATEUR 1.2 : Taux de satisfaction des visiteurs de la CSI
 
 <!-- tableau id=p599-t501 pages=599 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19003,7 +18468,7 @@ Il est à noter, afin de mieux interpréter les cibles fixées, que seule une pa
 #### INDICATEUR 2.1 : Part des ressources propres des opérateurs de la culture scientifique et technique
 
 <!-- tableau id=p600-t408 pages=600 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19020,10 +18485,8 @@ Le périmètre des ressources prises en compte recouvre les ressources non comme
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p601-t221 pages=601 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19034,10 +18497,8 @@ Le périmètre des ressources prises en compte recouvre les ressources non comme
 | Total |  | 35 480 219 | 128 079 985 | 163 560 204 | 35 480 219 | 125 529 985 | 161 010 204 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p601-t421 pages=601 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -19055,10 +18516,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 144 967 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p601-t649 pages=601 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p601-t649 pages=601 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | Sorties prévues | dont départs en retraite | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- |
@@ -19085,16 +18545,14 @@ L’année 2010 est marquée par une diminution de 22 ETPT par rapport au plafon
 | Filière technique et enseignement |  |  |  |
 | Filière accueil, surveillance et magasinage |  |  |  |
 | Filière scientifique | 44 449 | 56 164 | 52 441 |
-<!-- /tableau -->
 
-NB : La structuration des effectifs par filière d’emplois agrège des catégories statutaires très différentes (A+, A, B et contractuels). Les coûts moyens sont en conséquence des coûts composites.
+- **Note** : La structuration des effectifs par filière d’emplois agrège des catégories statutaires très différentes (A+, A, B et contractuels). Les coûts moyens sont en conséquence des coûts composites.
+<!-- /tableau -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p602-t517 pages=602 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -19107,10 +18565,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 La répartition des emplois par programmes et structures reste indicative. Elle doit être envisagée avec précaution et ne peut se substituer au plafond d’emplois de la mission. Elle est le fruit d’un important travail en cours de finalisation de mise en cohérence des effectifs budgétaires, réels, des chartes d’emplois du ministère et du décompte des emplois dans le système d’information des ressources humaines propre au ministère de la Culture et de la Communication. La catégorie « Autres » intègre les établissements publics.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p602-t752 pages=602 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -19123,10 +18579,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Tous les agents du ministère de la culture et de la communication appartenant à des corps de recherche, ainsi que les contractuels « recherche », sont rattachés au programme, indépendamment de leurs fonctions. Par convention et compte tenu du faible niveau des effectifs, tous les emplois du programme ont été regroupés sur l’action 04 « Recherches transversales et pilotage du programme ».
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p603-t223 pages=603 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -19166,10 +18620,8 @@ Le PLF 2010 a été construit avec une hypothèse de valeur moyenne du point fon
 <!-- p. 604 -->
 <!-- entete-page: 604 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p604-t135 pages=604 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- |
@@ -19192,10 +18644,8 @@ Le coût total des mesures catégorielles du programme représente 14 % de l’e
 
 Le Glissement Vieillesse Technicité positif est estimé à 1,38 % (le taux moyen du ministère a été utilisé pour tous les programmes), ce qui représente une progression de la masse salariale de 225 357 € (hors crédits destinés au CAS pensions). Le Glissement Vieillesse Technicité négatif (ou effet de Noria) est estimé à – 1,20 % (le taux moyen du ministère a été utilisé pour tous les programmes), ce qui représente une réduction de la masse salariale de – 184 331 € (hors crédits destinés au CAS pensions).
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p604-t495 pages=604 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2009 | Prévision 2010 |
 | --- | --- | --- |
@@ -19216,10 +18666,8 @@ Pour 2010, une enveloppe de 144 967 € est prévue au titre des prestations soc
 <!-- p. 605 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 605 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p605-t173 pages=605 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -19235,7 +18683,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 2 886 200 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 1 371 119 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les 4,37 M€ de CP 2010 demandés sur AE antérieures à 2010 (5) correspond principalement à la couverture des engagements liés aux opérations d’investissement pluriannuelles de la Cité des sciences et de l’industrie (rénovation de la médiathèque, réhabilitation technique, etc.). Il en va de même pour le solde des engagements non couverts par des CP au 31/12/2010 (8) de 10 M€ qu’il est prévu de couvrir progressivement dans la subvention pour charges de service public versée à la CSI.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les 4,37 M€ de CP 2010 demandés sur AE antérieures à 2010 (5) correspond principalement à la couverture des engagements liés aux opérations d’investissement pluriannuelles de la Cité des sciences et de l’industrie (rénovation de la médiathèque, réhabilitation technique, etc.). Il en va de même pour le solde des engagements non couverts par des CP au 31/12/2010 (8) de 10 M€ qu’il est prévu de couvrir progressivement dans la subvention pour charges de service public versée à la CSI.
 <!-- /tableau -->
 
 <!-- p. 606 -->
@@ -19243,10 +18691,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Recherche en faveur des patrimoines
-
 <!-- tableau id=p606-t207 pages=606 -->
-ACTION n° 01 : Recherche en faveur des patrimoines
+- **Titre** : ACTION n° 01 : Recherche en faveur des patrimoines
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -19256,10 +18702,8 @@ ACTION n° 01 : Recherche en faveur des patrimoines
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p606-t346 pages=606 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19298,10 +18742,8 @@ Le LRMH, créé en 1970, est un service à compétence nationale (SCN) du minist
 | TOTAL | 1, 11 | 1, 11 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p607-t708 pages=607 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19325,10 +18767,8 @@ Les opérations d’investissement concernent l’achat d’équipement des troi
 
 Sur les 400 415 € de crédits d’investissement de catégorie 51 de la sous-direction ARCHETIS, 100 000 € ont été transférés vers les crédits de catégorie 31 et 200 000 € vers les crédits de catégorie 63, afin de prendre en compte les mouvements de crédits réalisés au cours de la gestion 2008. Par ailleurs, un transfert de 14 000 € en AE=CP a été réalisé depuis la catégorie 31 vers la catégorie 51 de la même action concernant l’acquisition de l’installation téléphonique du LRMH.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p608-t359 pages=608 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19370,10 +18810,8 @@ Le Centre interrégional de conservation et de restauration du patrimoine (CICRP
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p609-t387 pages=609 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie Autorisations Crédits d’engagement de paiement Subventions pour charges de service public 980 673 980 673 AE | Catégorie Autorisations Crédits d’engagement de paiement Subventions pour charges de service public 980 673 980 673 AE | CP |
 | --- | --- | --- |
@@ -19401,10 +18839,8 @@ La majorité des crédits alloués aux ENSA permettra de poursuivre le soutien d
 <!-- p. 610 -->
 <!-- entete-page: 610 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p610-t234 pages=610 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19443,10 +18879,8 @@ En ce qui concerne les crédits alloués par la délégation aux arts plastiques
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p611-t489 pages=611 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19454,7 +18888,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p611-t611 pages=611 -->
-Deux opérateurs émargent sur cette action : la Cité des sciences et de l’industrie et le Palais de la découverte. Cité des sciences et de l'industrie :
+- **Titre** : Deux opérateurs émargent sur cette action : la Cité des sciences et de l’industrie et le Palais de la découverte. Cité des sciences et de l'industrie :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -19464,7 +18898,7 @@ Deux opérateurs émargent sur cette action : la Cité des sciences et de l’in
 <!-- /tableau -->
 
 <!-- tableau id=p611-t735 pages=611 -->
-Pour le détail de cet opérateur se reporter  à la partie « Opérateurs ». Palais de la découverte :
+- **Titre** : Pour le détail de cet opérateur se reporter  à la partie « Opérateurs ». Palais de la découverte :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -19485,10 +18919,8 @@ Pour le détail de cet opérateur se reporter  à la partie « Opérateurs ». U
 | Crédits de paiement | 35 480 219 | 2 784 068 | 38 264 287 |
 <!-- /tableau -->
 
-#### EFFECTIFS
-
 <!-- tableau id=p612-t366 pages=612 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -19498,10 +18930,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent les personnels des 4 corps de recherche (ingénieurs de recherche, ingénieurs d’étude, assistants ingénieurs, techniciens de recherche) et les contractuels « recherche ». Ils sont affectés pour un tiers dans les directions d’administration centrale et leurs services à compétence nationale (principalement à la direction des musées de France, à la direction de l’architecture et du patrimoine et à la délégation au développement et aux affaires internationales). Les deux tiers des effectifs servent dans les services déconcentrés, principalement au sein des conservations régionales des monuments historiques, et de façon croissante dans les écoles du ministère. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p612-t593 pages=612 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19522,10 +18952,8 @@ Les crédits de fonctionnement de l’action 4 sont consacrés aux moyens du dé
 | BPI - Bibliothèque publique d'information - soutien au programme de recherches sociologiques sur la lecture | 0,03 | 0,03 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p613-t283 pages=613 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19549,10 +18977,8 @@ Les crédits d’intervention de l’action 4 sont en grande partie réservés a
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p614-t203 pages=614 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -19567,7 +18993,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p614-t409 pages=614 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -19583,10 +19009,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p614-t619 pages=614 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19646,10 +19070,9 @@ En 2008, la fréquentation de la Cité a franchi pour la 4ème année consécuti
 
 Les travaux d’aménagement de la 4ème travée devraient pouvoir commencer en 2010 : ils n’ont pu être initiés pour le moment en raison du désengagement, dans un contexte de crise économique, de l’investisseur associé au groupe Apsys dans le cadre d’une SCI co-contractante. Apsys cherche donc un nouveau partenaire et le calendrier prévu devrait être décalé d’au moins un an.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p616-t492 pages=616 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p616-t492 pages=616 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19666,7 +19089,7 @@ La différence entre le PLF 2009 et la LFI 2009 s’explique par l’abattement 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p617-t155 pages=617 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -19681,7 +19104,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p617-t332 pages=617 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -19697,8 +19120,9 @@ Commentaires compte de résultat : * : Les crédits inscrits dans les « autres 
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p617-t648 pages=617 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p617-t648 pages=617 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -19708,10 +19132,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 <!-- p. 618 -->
 <!-- entete-page: 618 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLF 2010 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p618-t137 pages=618 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -19767,10 +19189,9 @@ Dans ces calculs, la rénovation des espaces d’exposition est considérée en 
 
 L’année 2010 sera principalement marquée par la mise en œuvre de la fusion avec la Cité des sciences et de l’industrie. Elle sera également marquée par la poursuite du plan de rénovation du bâtiment intermédiaire sud, initié en fin d’année 2008, qui accueillera notamment les espaces « Matières et Énergie » et « Mathématiques ».  La rénovation des surfaces d’exposition est financée par des subventions d’Etat à hauteur de 18,3 M€ en CP entre 2009 et 2011. Les travaux de sécurité du Palais de la découverte, conduits par l’Établissement public des maîtres d’ouvrage des travaux culturels (EMOC) sous la maîtrise d’ouvrage de l'Établissement public du Grand Palais des Champs-Élysées, s’achèveront avec l’isolation coupe-feu des locaux donnant sur les courettes (début 2009 pour une durée d’un an). Ces travaux de mise aux normes sont financés en intégralité par les crédits Etat qui ont été versés entre 2007 et 2008.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p619-t628 pages=619 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p619-t628 pages=619 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19787,7 +19208,7 @@ La différence entre le PLF 2009 et la LFI 2009 s’explique par l’abattement 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p620-t155 pages=620 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -19802,7 +19223,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p620-t332 pages=620 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -19820,18 +19241,17 @@ Les charges de fonctionnement intègrent 3,7 M€ de crédits à répartir dans 
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p620-t587 pages=620 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p620-t587 pages=620 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recherche culturelle et culture scientifique | 11 049 | 12 463 |  | 585 | 24 097 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p620-t672 pages=620 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -19888,10 +19308,8 @@ Recherches transversales et pilotage du programme
 
 Recherches transversales et pilotage du programme
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p621-t613 pages=621 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -19994,10 +19412,8 @@ S’agissant des formations, celles conduisant aux diplômes d’ingénieurs son
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p628-t254 pages=628 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20006,10 +19422,8 @@ S’agissant des formations, celles conduisant aux diplômes d’ingénieurs son
 | Total |  | 170 934 190 | 78 669 061 | 50 736 820 | 300 340 071 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p628-t392 pages=628 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20023,10 +19437,8 @@ S’agissant des formations, celles conduisant aux diplômes d’ingénieurs son
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p629-t255 pages=629 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20035,10 +19447,8 @@ S’agissant des formations, celles conduisant aux diplômes d’ingénieurs son
 | Total |  | 166 454 597 | 76 983 944 | 49 854 000 | 293 292 541 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p629-t393 pages=629 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20050,10 +19460,8 @@ S’agissant des formations, celles conduisant aux diplômes d’ingénieurs son
 <!-- p. 630 -->
 <!-- entete-page: 630 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p630-t237 pages=630 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -20079,10 +19487,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p631-t342 pages=631 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p631-t342 pages=631 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -20094,10 +19501,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | › Coût total des dépenses fiscales13 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p631-t506 pages=631 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p631-t506 pages=631 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -20117,10 +19523,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p632-t236 pages=632 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -20221,7 +19625,7 @@ L’efficacité socio-économique de l’enseignement supérieur agricole et vé
 #### INDICATEUR 1.1 : Taux d’insertion des diplômés à 18 mois
 
 <!-- tableau id=p636-t404 pages=636 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20237,7 +19641,7 @@ Les formations concernées sont celles des ingénieurs, des vétérinaires et de
 #### INDICATEUR 2.1 : Coût unitaire de formation par étudiant
 
 <!-- tableau id=p636-t707 pages=636 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20266,7 +19670,7 @@ L’objectif consistant à mobiliser les connaissances scientifiques vers les se
 #### INDICATEUR 3.1 : Part des publications destinées aux secteurs professionnels et à l’appui aux politiques publiques
 
 <!-- tableau id=p637-t515 pages=637 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20282,10 +19686,8 @@ Sources des données : données communiquées par le CEMAGREF. Explications sur 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p638-t221 pages=638 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20294,10 +19696,8 @@ Sources des données : données communiquées par le CEMAGREF. Explications sur 
 | Total |  | 170 934 190 | 129 405 881 | 300 340 071 | 170 934 190 | 132 845 882 | 303 780 072 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p638-t372 pages=638 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -20319,10 +19719,9 @@ DÉPENSES DE PERSONNEL
 
 AE = CP
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p638-t638 pages=638 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p638-t638 pages=638 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | Sorties prévues | dont départs en retraite | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- |
@@ -20359,10 +19758,8 @@ Toutes catégories confondues, 128 départs sont prévus dont 70 au titre des d�
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p639-t600 pages=639 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 |  | Service | ETPT |
 | --- | --- | --- |
@@ -20378,10 +19775,8 @@ Le plafond d'emplois du programme, soit 2 676 ETPT, est réparti uniquement dans
 <!-- p. 640 -->
 <!-- entete-page: 640 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p640-t135 pages=640 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -20396,10 +19791,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 - L'action 02 "Recherche, développement et transfert de technologie" qui regroupe les personnels de la recherche et compte 55 ETPT, soit 2,1% des effectifs. Parmi les 2 676 ETPT, le solde des transferts (2 ETPT) se répartit comme suit : + 3 ETPT pour la prise en charge des agents de l’Agence de services et de paiement (ASP) mis à disposition au titre de la convention cadre ayant accompagné la délocalisation du siège du CNASEA à Limoges ; -1 ETPT vers le programme 215 pour la mise en œuvre des recrutements de l'enseignement agricole.
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p640-t384 pages=640 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -20444,10 +19837,8 @@ Pour tenir compte de l’importance relative du corps des ingénieurs du génie 
 
 Le PLF 2010 a été construit avec une hypothèse de valeur moyenne du point fonction publique de 55,42 € intégrant une hausse de 0,73 % en masse, soit  799 436 €. Par ailleurs, la mise en œuvre du dispositif de garantie individuelle du pouvoir d'achat (GIPA) s'élève à  192 211 €.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p641-t351 pages=641 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | + | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -20484,10 +19875,8 @@ Ces mesures s'inscrivent dans le cadre du retour aux agents de la moitié des é
 
 Le GVT solde est estimé à +1,15% en 2010 (soit 1 200 102 €), dont +1,9% de GVT positif (soit 1 955 704  €), et 0,75% de GVT négatif (soit 755 602 €).
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p642-t286 pages=642 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2009 | Prévision 2010 |
 | --- | --- | --- |
@@ -20533,7 +19922,7 @@ Le montant des allocations suivantes est variable en fonction du montant des res
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p643-t208 pages=643 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2009 | CP réalisés au 31/12/2009 | AE demandées pour 2010 | CP demandés pour 2010 | CP sur engage-ments à couvrir après 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20543,7 +19932,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p643-t312 pages=643 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2010 | CP sur engagements à couvrir après 2010 |  |
 | --- | --- | --- |
@@ -20563,10 +19952,8 @@ Les crédits demandés (1,4 M€ en AE et CP) permettront, d’une part, le fina
 <!-- p. 644 -->
 <!-- entete-page: 644 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p644-t173 pages=644 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -20582,7 +19969,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant prévisionnel des engagements non couverts à fin 2010 se décomposent en :
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant prévisionnel des engagements non couverts à fin 2010 se décomposent en :
 <!-- /tableau -->
 
 - 12 590 210 € d'AE non couvertes en CP sur des programmes pluriannuels (subventions aux établissements supérieurs publics (HCPER et CPER) et privés) ;
@@ -20596,10 +19983,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Enseignement supérieur
-
 <!-- tableau id=p645-t207 pages=645 -->
-ACTION n° 01 : Enseignement supérieur
+- **Titre** : ACTION n° 01 : Enseignement supérieur
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -20611,10 +19996,8 @@ ACTION n° 01 : Enseignement supérieur
 
 L’action 01 comprend 2 621 ETPT. Elle regroupe les personnels de l’enseignement supérieur agricole public. Pour cette action, les autorisations d’engagement et les crédits de paiement des dépenses de personnels s’élèvent à 167 165 737 €. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p645-t440 pages=645 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20647,10 +20030,8 @@ Investissements CPER : AE : 2 994 736 € CP : 5 654 737 € Les opérations fin
 
 - aux établissements de rétablir leur fonds de roulement (atténuation de charges). Ce plan prévoit la résorption progressive des 124 emplois (base 2006) par tranche de 20 emplois par an. La dotation 2010 entre dans le cadre de ce plan.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p647-t420 pages=647 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20665,10 +20046,8 @@ Aides aux étudiants : AE : 10 172 000 € CP : 10 172 000 € Les étudiants de
 <!-- p. 648 -->
 <!-- entete-page: 648 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### Effectif boursiers enseignement supérieur long par échelon et taux
-
 <!-- tableau id=p648-t142 pages=648 -->
-Effectif boursiers enseignement supérieur long par échelon et taux
+- **Titre** : Effectif boursiers enseignement supérieur long par échelon et taux
 
 | Effectifs | Échelon 0 | 1er échelon | 2ème échelon | 3ème échelon | 4ème échelon | 5ème échelon | 6ème échelon | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20682,7 +20061,7 @@ Effectif boursiers enseignement supérieur long par échelon et taux
 <!-- /tableau -->
 
 <!-- tableau id=p648-t343 pages=648 -->
-NB : les chiffres pris en compte sont ceux de 2009. La dotation globale pour 2010 s’élève donc à 10,172 M€ ; soit une stabilité par rapport à 2009 (hors le transfert des crédits de l’ENSBANA).
+- **Titre** : NB : les chiffres pris en compte sont ceux de 2009. La dotation globale pour 2010 s’élève donc à 10,172 M€ ; soit une stabilité par rapport à 2009 (hors le transfert des crédits de l’ENSBANA).
 
 | TRANSFERTS AUX AUTRES COLLECTIVITÉS | AE : 28 184 820 € | CP : 28 184 820 € |
 | --- | --- | --- |
@@ -20694,10 +20073,8 @@ En application des articles R. 813-63 à R. 813-66 du code rural, les établisse
 <!-- p. 649 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 649 -->
 
-#### ACTION n° 02 : Recherche, développement et transfert de technologie
-
 <!-- tableau id=p649-t164 pages=649 -->
-ACTION n° 02 : Recherche, développement et transfert de technologie
+- **Titre** : ACTION n° 02 : Recherche, développement et transfert de technologie
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -20709,10 +20086,8 @@ ACTION n° 02 : Recherche, développement et transfert de technologie
 
 L’action 02 comprend 55 ETPT. Elle regroupe les personnels de la recherche mis à disposition. Pour cette action les autorisations d’engagement et les crédits de paiement des dépenses de personnels s’élèvent à : 3.768.453 €. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p649-t396 pages=649 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20748,10 +20123,8 @@ Ces crédits sont destinés à couvrir la rémunération de 84 agents qui assure
 
 Il est prévu une subvention pour charges de service public à l’Association de coordination technique agricole (ACTA) et à l’Association de coordination technique pour l’industrie agroalimentaire (ACTIA) d’un montant de 1 020 000 € en AE et CP. Cette subvention permet à ces associations de remplir leur rôle de têtes de réseau des organismes de développement (instituts et centres techniques agricoles et agroalimentaires). Cette dépense de fonctionnement est en baisse de 0,48 M€ par rapport au PLF 2009, la marge ainsi dégagée a été réaffectée à des dépenses d’intervention au sein de ces mêmes organismes. Ce transfert, décidé en accord avec ces organismes, ne remet pas en cause leur activité mais permet de renforcer leur rôle d'initiation, d'animation et de coordination dans la politique de qualification des instituts.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p650-t505 pages=650 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20801,10 +20174,8 @@ L’objectif est de produire des connaissances nécessaires à l’évaluation e
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p653-t221 pages=653 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -20831,7 +20202,7 @@ L'évolution des subventions pour charges de service public (SCSP) entre 2009 et
 Avertissement
 
 <!-- tableau id=p653-t656 pages=653 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -20852,10 +20223,8 @@ Les commentaires ont été inscrits au niveau de chaque catégorie d’opérateu
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p654-t200 pages=654 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20868,10 +20237,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-#### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p654-t382 pages=654 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20895,10 +20262,9 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 L’ACTA et l’ACTIA, associations loi 1901, sont les structures de coordination des réseaux d’instituts et de centres techniques, agricoles pour la première, et agroalimentaires pour la seconde. Elles jouent un rôle fondamental d’interface entre la recherche publique d’amont et les professionnels (agriculteurs et industriels), et indispensable pour l’innovation. Elles sélectionnent, soutiennent et évaluent des projets de recherche appliquée. Elles assurent la cohérence des projets financés et leur adéquation avec les orientations stratégiques pluriannuelles retenues. L’ACTA et l’ACTIA sont rattachées à l’action « Recherche, développement et transfert de technologie ». Cette action permet la mise en œuvre d’opérations qui viennent en appui aux politiques publiques du ministère de l'alimentation, de l'agriculture et de la pêche (MAAP) (formation à et par la recherche, aide à la décision publique, appui aux secteurs économiques) et vise à renforcer les interactions et les échanges entre la formation, la recherche et le développement dans les domaines de l’agriculture, de l’alimentation et du développement des territoires ruraux. Le Conseil d’administration de l’ACTA comprend un contrôleur financier (MEIE) et un commissaire du Gouvernement (MAAP). Les ministères chargés de l’agriculture, de la recherche et de l’environnement sont représentés dans le comité d’orientation scientifique et technique qui définit, dans le cadre du plan d’orientation scientifique et technique quinquennal, les thèmes et orientations prioritaires. La représentation des pouvoirs publics au conseil d’administration de l’ACTIA est assurée par le contrôleur financier et par les ministères chargés de l’agriculture et de la recherche. Ces ministères sont également représentés au sein du conseil scientifique et technique qui définit le plan d’orientation scientifique et technique quinquennal. Deux contrats d’objectifs (un pour chacune des deux associations) ont été signés en 2008 par le ministère en charge de l’agriculture. Le MAAP souhaite rationaliser les réseaux existants, renforcer l’excellence de la recherche effectuée dans les instituts et centres techniques et renforcer leurs liens avec la recherche et la formation. A cet effet, en application de la loi d’orientation agricole (LOA) du 5 janvier 2006, le MAAP a élaboré une procédure de qualification des instituts et centres techniques et promeut de nouvelles formes de partenariat avec les organismes de recherche et d’enseignement supérieur (UMT et RMT). Concernant le domaine agroalimentaire, ces crédits s’inscrivent dans le cadre du Programme national de développement des industries agro-alimentaires (PNDIAA) qui vise à soutenir la filière.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p655-t632 pages=655-656 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p655-t632 pages=655-656 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20926,7 +20292,7 @@ Pour ce qui concerne la catégorie "transferts", le montant inscrit au titre du 
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p656-t444 pages=656 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -20941,7 +20307,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p656-t621 pages=656 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -20958,18 +20324,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p657-t182 pages=657 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p657-t182 pages=657 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | TOTAL | 2 375 | 2 140 | 6 000 | 74 | 10 589 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p657-t268 pages=657 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -21010,10 +20375,9 @@ Au 1er janvier 2010, le processus de rénovation de l'enseignement supérieur ag
 <!-- p. 659 -->
 <!-- entete-page: PLF 2010 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 659 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p659-t170 pages=659 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p659-t170 pages=659 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21038,7 +20402,7 @@ Il est à noter le transfert  sur le programme 142 (sous-action 12) du financeme
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p659-t514 pages=659 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -21053,7 +20417,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p659-t691 pages=659 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -21086,8 +20450,9 @@ Les points remarquables sur l’évolution entre 2008 et 2009 sont :
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p660-t596 pages=660 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p660-t596 pages=660 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -21170,10 +20535,8 @@ ENSEIGNEMENT SUPERIEUR ET RECHERCHE
 
 ENSEIGNEMENT SUPERIEUR ET RECHERCHE
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p662-t678 pages=662 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

@@ -637,10 +637,8 @@ Subventions Fonds propres
 <!-- p. 27 -->
 <!-- entete-page: PLF 2023 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 27 -->
 
-#### TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
-
 <!-- tableau id=p027-t137 pages=27 -->
-TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
+- **Titre** : TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
 
 | ACTIONS PIA 1 | Opérateurs LFR 2010 | Opérateurs LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 1er janvier 2017 | 1er janvier 2018 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -695,10 +693,8 @@ TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M�
 <!-- p. 28 -->
 <!-- entete-page: 28 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2023 -->
 
-#### TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
-
 <!-- tableau id=p028-t137 pages=28 -->
-TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
+- **Titre** : TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 
 | ACTIONS PIA 2 | Opérateur | LFI 2014 | Fin 2014 | Fin 2015 | Mi 2016 | au 01/01/201 7 | Au 01/01/201 8 | Au 30/06/201 9 | Au 30/06/202 0 | Au 30/06/202 1 | Au 30/06/202 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +735,8 @@ TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 <!-- p. 29 -->
 <!-- entete-page: PLF 2023 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 29 -->
 
-#### TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
-
 <!-- tableau id=p029-t127 pages=29 -->
-TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
+- **Titre** : TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
 
 | PIA 1 et 2 - missions et programmes | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -846,10 +840,8 @@ Les enveloppes du PIA 3 n’ont évolué qu’à la marge et n’ont pas connu d
 <!-- p. 31 -->
 <!-- entete-page: PLF 2023 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 31 -->
 
-#### TABLEAU 5 : RÉPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 30 JUIN 2022
-
 <!-- tableau id=p031-t133 pages=31 -->
-TABLEAU 5 : RÉPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 30 JUIN 2022
+- **Titre** : TABLEAU 5 : RÉPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 30 JUIN 2022
 
 | Outil | Mission "Investir pour la France 2030" en M€ | Enveloppe pluriannuelle totale France 2030* | PIA 4 | Crédits 2022 |
 | --- | --- | --- | --- | --- |
@@ -1193,7 +1185,7 @@ Afin de limiter ces deux biais, il est proposé d’appliquer une logique combin
 Par ailleurs, les retours liés à l’action « Recherche aéronautique » sont plus spécifiques car ils correspondent à des redevances sur chiffre d’affaires. La prévision actualisée fournie au 30 août 2022 par l’opérateur figure dans le tableau infra.
 
 <!-- tableau id=p040-t395 pages=40 -->
-Enfin, les retours des actions considérés comme non significatifs (inférieurs à 500 K€ au total sur la période) ne sont pas présentés par souci de lisibilité.
+- **Titre** : Enfin, les retours des actions considérés comme non significatifs (inférieurs à 500 K€ au total sur la période) ne sont pas présentés par souci de lisibilité.
 
 | Volet Aides d'Etat (remboursement AR + intérêts / redevances / autres recettes) En M€ › Actions | Opérateur | ROI Réalisé › 2011-2021 | ROI prévisionnel › 2022 | ROI prévisionnel › 2023 | ROI prévisionnel › 2024-2026 | ROI prévisionnel › 2027-2029 | ROI prévisionnel › >2030 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1255,7 +1247,7 @@ Certains projets pour lesquels l’État attendait des retours financiers ont d�
 ##### Pertes
 
 <!-- tableau id=p041-t725 pages=41 -->
-Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul, hors SATT dont la gestion a été confiée à Bpifrance depuis 2019) :
+- **Titre** : Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul, hors SATT dont la gestion a été confiée à Bpifrance depuis 2019) :
 
 | Opérateur | Date | Pertes (en M€) |
 | --- | --- | --- |
@@ -1319,7 +1311,7 @@ Les dispositions relatives aux frais de gestion des fonds d’investissement dir
 | ONERA | 2 409 500 | 0,2% | 299 | 150 | 147 |
 | Total | 42 249 376 |  | 31 987 | 11 072 | 10 023 |
 
-* en cours de validation par le SGPI
+- **Note** : * en cours de validation par le SGPI
 <!-- /tableau -->
 
 (1) les enveloppes BPI et CDC correspondent à la somme des actions concernées par la facturation des frais de gestion
@@ -1644,7 +1636,7 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 - les IDEFI visent à soutenir des initiatives ambitieuses, à la hauteur des standards internationaux, et emblématiques d’une offre d’enseignement supérieur renouvelée, ainsi qu’à promouvoir de véritables démonstrateurs qui préfigurent, à tous les niveaux de formation, les formations universitaires de demain par de nouvelles démarches de formation, de nouveaux contenus et de nouvelles méthodes ;
 
 <!-- tableau id=p054-t453 pages=54 -->
-• les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
+- **Titre** : • les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
 | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1895,10 +1887,8 @@ Les projets d’Instituts Convergences réunissent trois conditions. La premièr
 
 À la suite des deux vagues de sélection, dix projets ont été retenus ; la première vague a eu lieu en juillet 2016, la seconde en avril 2017. En 2019, les dix Instituts des vagues 1 et 2 ont remonté les indicateurs et ont finalisé et signé leur accord de consortium.
 
-#### Liste des « Instituts Convergences »
-
 <!-- tableau id=p064-t200 pages=64 -->
-Liste des « Instituts Convergences »
+- **Titre** : Liste des « Instituts Convergences »
 
 | Acronyme du Projet | Intitulé de l’Institut Convergences | Porteur du projet | Montant en M€ (DC+intérêts DNC) |
 | --- | --- | --- | --- |
@@ -2245,7 +2235,7 @@ Huit projets filières ont été conventionnés fin 2015 à hauteur de 71 M€ d
 Depuis 2014, s’y ajoute le financement, pour les 3 premières années, de la plate-forme régionale du CEA en région Lorraine à hauteur de 15 M€. Après évaluation des résultats et perspectives au-delà des trois premières années de fonctionnement, il a été décidé par les parties de prolonger la durée des aides allouées au CEA en Lorraine à 5 ans pour un montant maximum de 12 M€. Ainsi, les deux prochaines années seront consacrées au suivi standard des projets avant la phase de clôture prévue en 2021.
 
 <!-- tableau id=p076-t616 pages=76-77 -->
-En 2022, la procédure de clôture des projets filières se poursuit. La phase d’évaluation finale se terminera fin 2022 avec l’évaluation des deux projets filières prolongés.
+- **Titre** : En 2022, la procédure de clôture des projets filières se poursuit. La phase d’évaluation finale se terminera fin 2022 avec l’évaluation des deux projets filières prolongés.
 
 | Valeur mesurée au Valeur mesurée au Indicateur 31/12/2020 31/12/2021 | Valeur mesurée au Valeur mesurée au Indicateur 31/12/2020 31/12/2021 | Valeur mesurée au Valeur mesurée au Indicateur 31/12/2020 31/12/2021 |
 | --- | --- | --- |
@@ -2367,7 +2357,7 @@ L’État évalue régulièrement les instituts et vérifie notamment leur capac
 En 2018 et 2019, les évaluations triennales ont été menées sur Supergrid, France Énergies Marines (FEM) et Géodénergies. Pour Supergrid et FEM, les évaluations se sont avérées positives. En revanche, l’évaluation de Géodénergies n’a pas été satisfaisante et l’ANR a constaté que, depuis son lancement, Geodenergies n’avait pas posé les bases attendues d’un ITE. Il a donc été décidé de cesser son financement.
 
 <!-- tableau id=p080-t626 pages=80 -->
-Il existe aujourd’hui les 7 structures ITE en activité :
+- **Titre** : Il existe aujourd’hui les 7 structures ITE en activité :
 
 | ITE en activité | Région | Thématique |
 | --- | --- | --- |
@@ -2577,10 +2567,8 @@ Le projet BLABLAMODES vise à développer un outil MaaS permettant de proposer u
 
 ###### 2.1.9. Promouvoir le nucléaire de demain
 
-#### Aspects financiers au 30 juin 2022 (hors frais de gestion)
-
 <!-- tableau id=p089-t503 pages=89 -->
-Aspects financiers au 30 juin 2022 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2022 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2680,10 +2668,8 @@ L’évaluation ex-post sera à prévoir à partir de 2022, toutefois, l’anné
 
 ###### 2.1.10. Financer les technologies de pointe dans le numérique
 
-#### Aspects financiers au 30 juin 2022 (hors frais de gestion)
-
 <!-- tableau id=p092-t453 pages=92 -->
-Aspects financiers au 30 juin 2022 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2022 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2868,7 +2854,7 @@ A ce jour, tous les appels à projets de l’action « Santé et biotechnologies
 Le bilan financier au 30 juin 2022 de l’ensemble de l’action figure dans le tableau ci-dessous :
 
 <!-- tableau id=p099-t282 pages=99 -->
-Le tableau infra présente l’objectif de l’action, le nombre de projets financés dans le cadre des 6 sous-actions (2 vagues pour chacune, à l’exception de « cohortes »), et l’état de la mise en œuvre.
+- **Titre** : Le tableau infra présente l’objectif de l’action, le nombre de projets financés dans le cadre des 6 sous-actions (2 vagues pour chacune, à l’exception de « cohortes »), et l’état de la mise en œuvre.
 
 | Sous-action | Objectifs | Nombre de projets | Statut |
 | --- | --- | --- | --- |
@@ -2894,7 +2880,7 @@ L’ANR et le SGPI ont défini des indicateurs de suivi pour chaque type de proj
 | Nanobiotechnologies* | 104 | 30 |
 | Bioinformatique* | 5 | 708 |
 
-* Actions terminées (iii) Perspectives
+- **Note** : * Actions terminées (iii) Perspectives
 <!-- /tableau -->
 
 <!-- p. 100 -->
@@ -3215,10 +3201,8 @@ Elle a donné lieu à l’instruction d’une quinzaine de dossiers entre fin 20
 
 À ce jour, seuls 3 projets poursuivent leur mise en œuvre, et par conséquent seuls des impacts prévisionnels (cf. infra) peuvent être présentés à ce stade. Les fonds ont ou vont être consommés pour payer à la fois le génie civil, le cœur des installations (méthanisateur, turbine électrique…) ainsi que les autres éléments permettant à la centrale de fonctionner. Un des projets a été remboursé volontairement en mars 2020 (rachat de la société par le Groupe ENGIE).
 
-#### Indicateurs d’impact au 30 juin 2022
-
 <!-- tableau id=p111-t251 pages=111 -->
-Indicateurs d’impact au 30 juin 2022
+- **Titre** : Indicateurs d’impact au 30 juin 2022
 
 | Indicateur |  | Valeurs cibles pour les 3 projets restants à compter de 2020 |
 | --- | --- | --- |
@@ -3265,10 +3249,8 @@ L'action « Industrie du futur » est encadrée par la convention du 29 décembr
 
 ###### 3.2.2. Soutien à l’innovation collaborative
 
-#### Aspects financiers au 30 juin 2022 (hors frais de gestion)
-
 <!-- tableau id=p112-t617 pages=112 -->
-Aspects financiers au 30 juin 2022 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2022 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3346,10 +3328,8 @@ Les derniers projets restant à solder le seront au cours des années 2022 et 20
 
 À titre liminaire, le tableau infra récapitule tous les aspects financiers (hors frais de gestion) au 30 juin 2022 des actions de cette partie.
 
-#### Aspects financiers au 30 juin 2022 (hors frais de gestion)
-
 <!-- tableau id=p115-t195 pages=115 -->
-Aspects financiers au 30 juin 2022 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2022 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3674,10 +3654,8 @@ L’état financier de l’ensemble des fonds propres figure dans le tableau ré
 <!-- p. 126 -->
 <!-- entete-page: 126 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES PLF 2023 -->
 
-#### Aspects financiers au 30 juin 2022 (hors frais de gestion)
-
 <!-- tableau id=p126-t133 pages=126 -->
-Aspects financiers au 30 juin 2022 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2022 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3907,10 +3885,8 @@ L’état d’avancement des dispositifs relatifs à cette action est le suivant
 
 #### Annexe 2: Évolution des enveloppes des actions par mission et programme budgétaire
 
-#### Mission « Recherche et enseignement supérieur »
-
 <!-- tableau id=p135-t140 pages=135 -->
-Mission « Recherche et enseignement supérieur »
+- **Titre** : Mission « Recherche et enseignement supérieur »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3957,10 +3933,8 @@ Mission « Recherche et enseignement supérieur »
 <!-- p. 136 -->
 <!-- entete-page: 136 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2023 -->
 
-#### Mission « Enseignement scolaire »
-
 <!-- tableau id=p136-t124 pages=136 -->
-Mission « Enseignement scolaire »
+- **Titre** : Mission « Enseignement scolaire »
 
 | PIA 1 - programme et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3974,10 +3948,8 @@ Mission « Enseignement scolaire »
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 500 | 650 | 756 | 748 | 813 | 804 | 802 | 802 | 802 | 822 |
 <!-- /tableau -->
 
-#### Mission « Travail et Emploi »
-
 <!-- tableau id=p136-t231 pages=136 -->
-Mission « Travail et Emploi »
+- **Titre** : Mission « Travail et Emploi »
 
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3989,10 +3961,8 @@ Mission « Travail et Emploi »
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 566 | 556 | 556 | 556 | 551 | 536 | 518 |
 <!-- /tableau -->
 
-#### Mission « Sport, jeunesse et vie associative »
-
 <!-- tableau id=p136-t339 pages=136 -->
-Mission « Sport, jeunesse et vie associative »
+- **Titre** : Mission « Sport, jeunesse et vie associative »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (annulation) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4005,10 +3975,8 @@ Mission « Sport, jeunesse et vie associative »
 <!-- p. 137 -->
 <!-- entete-page: PLF 2023 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 137 -->
 
-#### Mission « Défense »
-
 <!-- tableau id=p137-t105 pages=137 -->
-Mission « Défense »
+- **Titre** : Mission « Défense »
 
 | PIA 2 - programme et action | Opérateu r | LFI 2014 | LFR 1 (ouverture) | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4018,10 +3986,8 @@ Mission « Défense »
 | Recherche civile et militaire | CNES |  | 132 |  | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 |
 <!-- /tableau -->
 
-#### Mission « Direction de l’action du gouvernement »
-
 <!-- tableau id=p137-t200 pages=137 -->
-Mission « Direction de l’action du gouvernement »
+- **Titre** : Mission « Direction de l’action du gouvernement »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 2014 (annulation) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4029,10 +3995,8 @@ Mission « Direction de l’action du gouvernement »
 | Transition numérique de l'Etat et modernisation de l'action publique | CDC | 150 | 24 | 86 | 86 | 111 | 111 | 122 | 122 | 122 | 122 |
 <!-- /tableau -->
 
-#### Mission « Agriculture »
-
 <!-- tableau id=p137-t322 pages=137 -->
-Mission « Agriculture »
+- **Titre** : Mission « Agriculture »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4043,10 +4007,8 @@ Mission « Agriculture »
 <!-- p. 138 -->
 <!-- entete-page: 138 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2023 -->
 
-#### Mission « Écologie, développement et mobilité durables »
-
 <!-- tableau id=p138-t104 pages=138 -->
-Mission « Écologie, développement et mobilité durables »
+- **Titre** : Mission « Écologie, développement et mobilité durables »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4076,10 +4038,8 @@ Mission « Écologie, développement et mobilité durables »
 <!-- p. 139 -->
 <!-- entete-page: PLF 2023 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 139 -->
 
-#### Mission « Économie »
-
 <!-- tableau id=p139-t118 pages=139 -->
-Mission « Économie »
+- **Titre** : Mission « Économie »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1839,19 +1839,17 @@ UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
 Après des décennies où la France occupait le troisième rang dans l'industrie automobile, elle a connu un repli de sa production et des délocalisations vers l'Europe de l'Est dans les années 2000. Les constructeurs français, initialement centrés sur le marché national, se sont internationalisés pour rester compétitifs. En 2024, trois groupes (Stellantis, Renault, Toyota) produisent 1,32 million de véhicules légers en France, soit une baisse de 37 % depuis 2019. Ces données de production diffèrent dans leur périmètre des données de ventes mentionnées dans le tableau n° 2, illustrant la démarche de délocalisation des constructeurs.
 
-###### Tableau n° 1 : nombre de véhicules légers produits en France (en milliers)
-
 <!-- tableau id=p119-t425 pages=119 -->
-Tableau n° 1 : nombre de véhicules légers produits en France (en milliers)
+- **Titre** : Tableau n° 1 : nombre de véhicules légers produits en France (en milliers)
 
 | Production de véhicules en milliers | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Renault | 680 | 510 | 480 | 430 | 470 | 480 |
 | Stellantis | 1200 | 590 | 630 | 670 | 730 | 560 |
 | Toyota | 220 | 190 | 200 | 250 | 270 | 280 |
-<!-- /tableau -->
 
-Source : DGE d’après les données des constructeurs
+- **Source** : DGE d’après les données des constructeurs
+<!-- /tableau -->
 
 Les trois constructeurs automobiles produisant en France
 
@@ -1870,10 +1868,8 @@ est né de la fusion entre PSA (Peugeot/Citroën) et Fiat Chrysler. Il possède 
 
 Toyota France fait désormais partie des constructeurs présents sur le sol français. Filiale du groupe japonais, l’entreprise possède le site de production d’Onnaing près de Valenciennes dans les Hauts-de-France où il produit près de 300 000 Toyota Yaris.
 
-###### Tableau n° 2 : indicateurs pour les trois constructeurs produisant en France en 2024
-
 <!-- tableau id=p120-t238 pages=120 -->
-Tableau n° 2 : indicateurs pour les trois constructeurs produisant en France en 2024
+- **Titre** : Tableau n° 2 : indicateurs pour les trois constructeurs produisant en France en 2024
 
 | Constructeurs | Chiffre d'affaires | Chiffre d'affaires | Marge opérationnelle | Marge opérationnelle | Emplois | Emplois | Ventes de véhicules | Ventes de véhicules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1884,9 +1880,9 @@ Tableau n° 2 : indicateurs pour les trois constructeurs produisant en France en
 | › Stellantis | 62,6 | 156,9 | 1,1 | 5,5 | 40 000 | 248 243 | 0,57 | 1,98 (hors FCA) |
 | › Renault | 52,5 | 56,2 | 3,8 | 7,6 | 38 730 | 98 000 | 0,54 | 2,26 |
 | › Toyota | 3,6 | 287,2 | 1,1 | 11,8 | 10 000 | 380 000 | 0,28 | 10,82 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données publiques des constructeurs *Il s’agit ici du chiffre d’affaires et des marges opérationnelles des entités françaises des groupes mais qui ne recouvre pas la seule part de leur chiffre d’affaires ou de leur marge découlant de leur seule activité sur le sol français.
+- **Source** : Cour des comptes d’après les données publiques des constructeurs *Il s’agit ici du chiffre d’affaires et des marges opérationnelles des entités françaises des groupes mais qui ne recouvre pas la seule part de leur chiffre d’affaires ou de leur marge découlant de leur seule activité sur le sol français.
+<!-- /tableau -->
 
 La santé économique et financière des constructeurs repose en grande partie sur leur activité internationale : leur chiffre d’affaires découle de leur logique de groupe ; leur marge opérationnelle encore satisfaisante ne résulte pas de leur activité sur le sol français mais de délocalisations destinées à maintenir leur compétitivité face à leurs concurrents asiatiques. La part des salariés en France de Stellantis et Renault est désormais minoritaire.
 
@@ -2067,10 +2063,8 @@ La stratégie de l’État vis-à-vis de la filière automobile pâtit d’un ma
 <!-- p. 132 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur la période 2018-2024 (en Md€)
-
 <!-- tableau id=p132-t150 pages=132 -->
-Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur la période 2018-2024 (en Md€)
+- **Titre** : Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur la période 2018-2024 (en Md€)
 
 | Dispositif | + | Montant |
 | --- | --- | --- |
@@ -2083,9 +2077,9 @@ Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur
 | › Aides à l’offre | Dépenses fiscales | 2,19328 |
 |  | Total | 8,225 |
 | › Recettes | Malus | \+ 4,397 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### I - Une absence de stratégie claire de l’État
 
@@ -2226,10 +2220,8 @@ UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 #### D - Un dérapage des dépenses budgétaires jusqu’au recours aux certificats d’économie d’énergie à partir de 2025, avec un risque d’éviction sur d’autres dispositifs
 
-###### Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leasing social et la prime à la conversion et recettes liées au malus de 2018 à 2024 (M€)
-
 <!-- tableau id=p139-t212 pages=139 -->
-Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leasing social et la prime à la conversion et recettes liées au malus de 2018 à 2024 (M€)
+- **Titre** : Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leasing social et la prime à la conversion et recettes liées au malus de 2018 à 2024 (M€)
 
 | Total 2018-2024 (en M€) | + | LFI | Exécution | Différence |
 | --- | --- | --- | --- | --- |
@@ -2238,9 +2230,9 @@ Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leas
 |  | Leasing social | 110 | 300 | 190 |
 |  | Total | 6 984 | 9 420 | 2 436 |
 | › Recettes | Malus |  | 4 397 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget et les notes d’exécution budgétaire
+- **Source** : Cour des comptes d’après les données de la direction du budget et les notes d’exécution budgétaire
+<!-- /tableau -->
 
 Les dépenses budgétaires destinées à soutenir la demande des véhicules sont des aides de guichet au volume difficilement maîtrisable. Elles ont donné lieu à des dépassements importants et fréquents par rapport à la prévision budgétaire. Ainsi, entre 2019 et 2024, le dispositif de bonus écologique est systématiquement supérieur en exécution à son montant voté en loi de finances initiale, avec un dépassement de près de 1,6 Md€ par rapport aux 4,5 Md€ initialement prévus. En cumulant le leasing social, la prime à la conversion et le bonus écologique, plus de 2,4 Md€ de dépassements budgétaires sont constatés sur la période. Les aides effectivement versées par l’Agence de service et de paiement (ASP) se montent à 8,5 Md€ entre 2018 et août 2025. En parallèle, le malus écologique a représenté une recette de près de 4,4 Md€.
 
@@ -2376,10 +2368,8 @@ La pluralité des appels à projets, le financement fréquent des projets par pl
 
 Les financements accordés dans le cadre des programmes d’investissements d’avenir, principalement orientés vers le soutien à l’innovation, ont conduit, compte tenu de la pluralité des dispositifs et du nombre de projets soutenus, à un émiettement des soutiens.
 
-###### Tableau n° 5 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3 (en M€)
-
 <!-- tableau id=p146-t203 pages=146 -->
-Tableau n° 5 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3 (en M€)
+- **Titre** : Tableau n° 5 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3 (en M€)
 
 | Projets relevant du/des : | Nombre de bénéficiaires | Total des engagements (en M€) | Total des décaissements (en M€) |
 | --- | --- | --- | --- |
@@ -2387,9 +2377,9 @@ Tableau n° 5 : montant des aides accordées à la filière automobile postérie
 | PIA 2 | 6 | 5,4 | 0,5 |
 | PIA 3 | 87 | 152,2 | 60 |
 | Total | 122 | 203,2 | 104,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI. Note : Les projets de R&D pré-orientés CORAM 2020  (comité d’orientation pour la recherche automobile et mobilité) et financés par les dispositifs de soutien mentionnés dans le tableau, au nombre de 23, sont inclus ; ils représentent 131,6 M€ de soutiens.
+- **Source** : Cour des comptes d’après données SGPI. Note : Les projets de R&D pré-orientés CORAM 2020 (comité d’orientation pour la recherche automobile et mobilité) et financés par les dispositifs de soutien mentionnés dans le tableau, au nombre de 23, sont inclus ; ils représentent 131,6 M€ de soutiens.
+<!-- /tableau -->
 
 Les dispositifs du plan de relance spécifiques à la filière automobile ont abouti à une progression significative des soutiens. Ils ont permis d’accorder à la filière environ 403 M€ d’aides au 31 décembre 2024, pour environ 440 projets. D’après un récent comité opérationnel de suivi du plan de relance de juillet 2025, l’essentiel des projets de la filière automobile est terminé et 83 % des aides ont été décaissées par rapport aux montants prévus dans l’appel à projets. Le tableau suivant souligne également que plusieurs projets relatifs au véhicule hydrogène ont fait l’objet de montants d’aides significatifs, notamment dans le cadre du PIIEC hydrogène, avant que les perspectives de développement d’une filière de construction de véhicules légers hydrogène ne se dégradent.
 
@@ -2399,10 +2389,8 @@ UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 55
 
-###### Tableau n° 6 : montant des aides accordées dans le cadre de France relance, dans le cadre du PIA 4, et hors cadre de l’objectif 4 de France 2030 « produire deux millions de véhicules zéro émission d’ici 2030 » (en M€)
-
 <!-- tableau id=p147-t163 pages=147 -->
-Tableau n° 6 : montant des aides accordées dans le cadre de France relance, dans le cadre du PIA 4, et hors cadre de l’objectif 4 de France 2030 « produire deux millions de véhicules zéro émission d’ici 2030 » (en M€)
+- **Titre** : Tableau n° 6 : montant des aides accordées dans le cadre de France relance, dans le cadre du PIA 4, et hors cadre de l’objectif 4 de France 2030 « produire deux millions de véhicules zéro émission d’ici 2030 » (en M€)
 
 | Aides | Nombre de projets retenus au 31/12/24 | Montant d’aides attribuées au 31/12/24 | Montants d'aides versées au 31/12/24 | Opérateur pilote |
 | --- | --- | --- | --- | --- |
@@ -2417,19 +2405,17 @@ Tableau n° 6 : montant des aides accordées dans le cadre de France relance, da
 | PIIEC Hydrogène | 2 : Projets de Hyvia et de Faurecia. | 473,3 | 305,9 | ADEME |
 | AAP Hydrogène | 7 | 31,2 | 16,8 | ADEME |
 | Total |  | 1 046,6 | 760,3 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI, Bpifrance et DGE
+- **Source** : Cour des comptes d’après données SGPI, Bpifrance et DGE
+<!-- /tableau -->
 
 Enfin, le plan France 2030, doté de 54 Md€ déployés sur cinq ans, comporte l’objectif de produire en France, à l’horizon 2030, près de deux millions de véhicules électriques et hybrides, objectif doté d’une enveloppe de 4,8 Md€ au 31 décembre 2023. 4,3 Md€ ont été consacrés au périmètre de l’automobile et de la mobilité routière ; au 31 décembre 2024, 3,8 Md€ ont été engagés (3,9 Md€ en mai 2025, se décomposant entre 3,4 M€ de subventions, et 437 M€ d’avances remboursables), dont environ 2,5 Md€ consacrés à la filière batterie, témoignant de la prépondérance du soutien à cette nouvelle filière et du besoin d’investissements auquel elle est confrontée.
 
 <!-- p. 148 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 7 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries (en M€)
-
 <!-- tableau id=p148-t149 pages=148 -->
-Tableau n° 7 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries (en M€)
+- **Titre** : Tableau n° 7 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries (en M€)
 
 | Dispositifs de soutiens | Nombre de bénéficiaires | Total des engagements (en M€) | Total des décaissements (en M€) |
 | --- | --- | --- | --- |
@@ -2445,9 +2431,9 @@ Tableau n° 7 : montant des soutiens accordés et versés dans le cadre de l’o
 | Autres aides consenties aux batteries | 50 | 233,1 | 61,7 |
 | Compétences et métiers d'avenir | 6 | 68,9 | 25,9 |
 | Total | 530 | 3 814,8 | 1258,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données SGPI et Bpifrance
+- **Source** : Cour des comptes, d’après données SGPI et Bpifrance
+<!-- /tableau -->
 
 ###### 3 - Les soutiens à la transformation de la filière automobile
 
@@ -2498,10 +2484,8 @@ UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 59
 
-###### Tableau n° 8 : synthèse des financements des projets de gigafactories (en M€)
-
 <!-- tableau id=p151-t136 pages=151 -->
-Tableau n° 8 : synthèse des financements des projets de gigafactories (en M€)
+- **Titre** : Tableau n° 8 : synthèse des financements des projets de gigafactories (en M€)
 
 | Entreprises | Subventions région HDF et autres collectivités | Dont versé | État | Total montant investissements annoncés |
 | --- | --- | --- | --- | --- |
@@ -2512,9 +2496,9 @@ Tableau n° 8 : synthèse des financements des projets de gigafactories (en M€
 | ENVISION Phase 1 | 20 | 0 | 48** | 2 000 |
 | Prologium | 12 | 0 | 1375 | 5 200 |
 | Total | 243,5 | 134,6 | 2849 | 14 875 |
-<!-- /tableau -->
 
-Source : Cour des comptes Notes : *649 M de prêts de la BEI ** 450 M de prêts BEI et 73M en fonds propres de la Banque des Territoires
+- **Source** : Cour des comptes Notes : *649 M de prêts de la BEI ** 450 M de prêts BEI et 73M en fonds propres de la Banque des Territoires
+<!-- /tableau -->
 
 L’objectif est de faire émerger une industrie européenne des batteries capable d’alimenter l’ensemble de son industrie automobile. De ce point de vue, l’appui public48 à une industrie naissante répond à un besoin dont la satisfaction par les seuls investisseurs privés aurait été impossible ou incompatible avec l’échéance de 2035. La mise au point des processus industriels de fabrication de batteries, maitrisés par les acteurs asiatiques, demeure extrêmement lente pour des équipementiers européens partis plus tard dans la course. Elle conduit à des surcoûts significatifs qui pèsent sur la compétitivité des batteries fabriquées en Europe. Ainsi, l’enjeu du rattrapage technologique vis-à-vis des producteurs asiatiques est central car il permettra, s’il est atteint, de rendre durablement compétitive l’industrie européenne.
 
@@ -2551,17 +2535,15 @@ UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 61
 
-###### Tableau n° 9 : répartition des projets subventionnés par montant de subventions pour l’appel à projets automobile dans le cadre de France relance
-
 <!-- tableau id=p153-t149 pages=153 -->
-Tableau n° 9 : répartition des projets subventionnés par montant de subventions pour l’appel à projets automobile dans le cadre de France relance
+- **Titre** : Tableau n° 9 : répartition des projets subventionnés par montant de subventions pour l’appel à projets automobile dans le cadre de France relance
 
 | Montant des subventions | Moins de 200 000€ | 200 000€ à 500 000€ | 500 000€ à 800 000€ | 800 000€ à 1M€ | 1M€ à 1,8M€ | Plus de 1,8 M€ |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets sélectionnés | 5 | 64 | 89 | 185 | 56 | 25 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données du rapport final du comité d’évaluation du plan France Relance. Tome 2 -évaluation des dispositifs.
+- **Source** : Cour des comptes à partir des données du rapport final du comité d’évaluation du plan France Relance. Tome 2 -évaluation des dispositifs.
+<!-- /tableau -->
 
 Dans le cadre de France 2030, le nombre de projets soutenus est important (134 pour Invest Auto, 84 pour l’appel à projets relatif à la diversification des sous-traitants). Par ailleurs, pour les appels à projets de France 2030 relevant de l’objectif de production de véhicules électriques, les grandes entreprises ont bénéficié en mai 2025 de 79 % des aides en montant concernant 288 bénéficiaires50, soit un montant moyen d’aide de 10,6 M€, avec un impact fort de certains gros projets. En revanche, les PME et ETI, ont bénéficié de 16,5 % des aides, concernant 507 bénéficiaires, ce qui aboutit à un montant d’aide moyen assez faible, de l’ordre de 1,3 M€. Par ailleurs, presque 60 % des versements ont concerné des aides inférieures à 1 M€51.
 
@@ -2578,10 +2560,8 @@ Cependant, les éléments objectivés et chiffrés permettant de caractériser l
 
 Source : Cour des comptes à partir des tableaux de suivi France 2030 à mai 2025
 
-###### Graphique n° 7 : ventilation des bénéficiaires en fonction du montant des soutiens (par tranche) pour l’ensemble des aides relevant de l’objectif de production de véhicules zéro émission de France 2030
-
 <!-- tableau id=p154-t475 pages=154 -->
-Graphique n° 7 : ventilation des bénéficiaires en fonction du montant des soutiens (par tranche) pour l’ensemble des aides relevant de l’objectif de production de véhicules zéro émission de France 2030
+- **Titre** : Graphique n° 7 : ventilation des bénéficiaires en fonction du montant des soutiens (par tranche) pour l’ensemble des aides relevant de l’objectif de production de véhicules zéro émission de France 2030
 
 | Montant des soutiens | Part des bénéficiaires (%) | Part des montants (%) |
 | --- | --- | --- |
@@ -2591,9 +2571,9 @@ Graphique n° 7 : ventilation des bénéficiaires en fonction du montant des sou
 | › 10 à 30 M€ | 4 % | 8 % |
 | › 30 à 100 M€ | 0,1 % | 1 % |
 | › Supérieur à 100 M€ | 0,2 % | 25 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des tableaux de suivi France 2030, à mai 2025
+- **Source** : Cour des comptes à partir des tableaux de suivi France 2030, à mai 2025
+<!-- /tableau -->
 
 Aussi, convient-il de renforcer la concentration des moyens et de cibler les soutiens aux investissements sur les maillons de la chaîne de valeur pour lesquels l’impact est susceptible d’être le plus fort.
 
@@ -2648,28 +2628,24 @@ L’industrie automobile dans son ensemble est l’un des principaux utilisateur
 
 Sur la période 2018-2022, la filière a donc bénéficié de 1 849 M€ au titre du CIR.
 
-###### Tableau n° 10 : bénéficiaires du CIR par segment au sein du secteur automobile (M€)
-
 <!-- tableau id=p157-t539 pages=157 -->
-Tableau n° 10 : bénéficiaires du CIR par segment au sein du secteur automobile (M€)
+- **Titre** : Tableau n° 10 : bénéficiaires du CIR par segment au sein du secteur automobile (M€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Total constructeurs | 24 * | 296 | 254 | * | 238 |
 | Total équipementiers | 143,2 | 135,3 | 127,2 | 129 | 109,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes – Note : les données sont incomplètes ou manquantes en raison du secret statistique (une entreprise bénéficie à elle seule de plus de 85 % du CIR). De ce fait, les données de ce tableau ne sont pas réconciliables avec celles du tableau suivant. La série complète est toutefois cohérente.
+- **Source** : Cour des comptes – Note : les données sont incomplètes ou manquantes en raison du secret statistique (une entreprise bénéficie à elle seule de plus de 85 % du CIR). De ce fait, les données de ce tableau ne sont pas réconciliables avec celles du tableau suivant. La série complète est toutefois cohérente.
+<!-- /tableau -->
 
 [^58]: 58 Les données reprises ici concernent le secteur automobile, et non la filière, au sens des définitions de l’INSEE. 59 L’impact des achats publics de véhicules n’a cependant pas pu être mesuré en l’absence de données disponibles sur le lieu de production des véhicules achetés. En tout état de cause, cet impact resterait marginal puisqu’en 2025, 1 % des immatriculations de voitures particulières neuves et 3,2 % des véhicules utilitaires légers neufs concernaient des véhicules de l’État ou des collectivités territoriales.
 
 <!-- p. 158 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 11 : bénéficiaires du CIR par taille au sein du secteur automobile (M€)
-
 <!-- tableau id=p158-t136 pages=158 -->
-Tableau n° 11 : bénéficiaires du CIR par taille au sein du secteur automobile (M€)
+- **Titre** : Tableau n° 11 : bénéficiaires du CIR par taille au sein du secteur automobile (M€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -2677,9 +2653,9 @@ Tableau n° 11 : bénéficiaires du CIR par taille au sein du secteur automobile
 | ETI | 68,6 | 60,7 (11,9 %) | 56,4 (12,9 %) | 58,6 (17,2 %) | 52,8 (13 %) |
 | Grands groupes | 92,4 * | 432,3 (86,3 %) | 366,1 (84,2 %) | 271,3 (79,8 %) |  |
 | Total | 174 | 502,3 | 435,1 | 340,1 | 398,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes Note : les données sont incomplètes ou manquantes en raison du secret statistique (une entreprise bénéficie à elle seule de plus de 85 % du CIR). La série complète est toutefois cohérente.
+- **Source** : Cour des comptes Note : les données sont incomplètes ou manquantes en raison du secret statistique (une entreprise bénéficie à elle seule de plus de 85 % du CIR). La série complète est toutefois cohérente.
+<!-- /tableau -->
 
 ###### 2 - Le crédit d’impôt pour la compétitivité et l’emploi
 
@@ -2699,10 +2675,8 @@ UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 67
 
-###### Tableau n° 12 : les agréments au C3IV (M€)
-
 <!-- tableau id=p159-t136 pages=159 -->
-Tableau n° 12 : les agréments au C3IV (M€)
+- **Titre** : Tableau n° 12 : les agréments au C3IV (M€)
 
 | Secteur | Agréments demandés | Agréments délivrés | Agréments refusés | Montant des investissements | Montant du crédit d’impôt potentiel |
 | --- | --- | --- | --- | --- | --- |
@@ -2711,9 +2685,9 @@ Tableau n° 12 : les agréments au C3IV (M€)
 | Éolien | 12 | 4 | 1 | 1 415 | 184 |
 | Photovoltaïque | 12 | 2 | 7 | 3 723 | 195 |
 | Total | 88 | 22 | 21 | 20 655 | 1 281 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Pour le secteur automobile comme pour d’autres secteur d’activité, il n’existe pas de vision consolidée des prêts garantis par l’État (PGE) accordés par les établissements bancaires aux entreprises de la filière. La DGE indique que le groupe Renault a bénéficié de 5 Md€ de PGE, et la filière 5,8 Md€ au total. À titre illustratif, Bpifrance a inclus des PGE dans ses outils pour la filière automobile. Au total, 59 entreprises en ont bénéficié, essentiellement des PME sous-traitantes. L’encours total prêté a été de 57 M€, dont 22,4 M€ ont été remboursés au 30 septembre 2025.
 
@@ -2742,17 +2716,15 @@ L’industrie automobile en a été un utilisateur important depuis 2020 et jusq
 
 Qu’il s’agisse de soutiens spécifiques ou de droit commun, la filière automobile aura donc bénéficié sur la période de près d’1 Md€ d’aides à l’emploi. L’effort de reconversion des salariés sur les nouvelles compétences liées au véhicule électrique a été massif et a permis d’anticiper des besoins de recrutement, en particulier en région Hauts-de-France. Les aides liées à la fermeture de sites industriels ont permis d’amortir les conséquences sociales.
 
-###### Tableau n° 13 : aides à l’emploi (2018-2025) en M€
-
 <!-- tableau id=p160-t682 pages=160 -->
-Tableau n° 13 : aides à l’emploi (2018-2025) en M€
+- **Titre** : Tableau n° 13 : aides à l’emploi (2018-2025) en M€
 
 | Dispositif | EDEC | AMI | Fonds auto | Chômage partiel | APLD | FNE formation | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant | 1,7 | 85 | 50 | 508 | 287 | 35,6 | 967,3 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 <!-- p. 161 -->
 
@@ -3128,19 +3100,17 @@ autonomes) a testé des services de navettes automatisées et de desserte en zon
 
 L’impact des aides issues du CORAM sur le déclenchement des investissements doit cependant être nuancé. En effet, la DGE relève dans un bilan du CORAM que les projets proposés lors de la première édition ont été essentiellement proposés par les grandes entreprises leader de la filière (seulement 3,6 % des aides attribuées à des PME ou ETI). Ces projets préexistaient pour la plupart au dispositif d’aide, qui n’a donc pas joué un rôle déterminant pour la réalisation de l’innovation. Pour la deuxième édition du CORAM, des progrès ont été réalisés sur la participation des PME, qui bénéficient par ailleurs d’une part croissante du CIR71.
 
-###### Tableau n° 14 : dépenses intérieures de R&D, effectif total de R&D et de chercheurs de l’industrie automobile
-
 <!-- tableau id=p183-t319 pages=183 -->
-Tableau n° 14 : dépenses intérieures de R&D, effectif total de R&D et de chercheurs de l’industrie automobile
+- **Titre** : Tableau n° 14 : dépenses intérieures de R&D, effectif total de R&D et de chercheurs de l’industrie automobile
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses intérieures de R&D (en Md€) | 4,5 | 4,6 | 4,5 | 3,9 | 4,2 | 4,3 |
 | Effectif total de R&D (chercheurs et personnel de soutien en milliers d'ETP) | 32,2 | 30,7 | 28,1 | 26,7 | 25,1 | 22,5 |
 | Effectif de chercheurs (en millier d'ETP) | 20,4 | 20,1 | 19,4 | 18,8 | 17,8 | 15,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données du ministère chargé de l’enseignement supérieur et de la recherche. Notes SIES annuelles sur les dépenses de R&D des entreprises. ETP : emploi équivalent temps plein.
+- **Source** : Cour des comptes, à partir des données du ministère chargé de l’enseignement supérieur et de la recherche. Notes SIES annuelles sur les dépenses de R&D des entreprises. ETP : emploi équivalent temps plein.
+<!-- /tableau -->
 
 ###### 2 - Des soutiens publics qui n’ont pas empêché la baisse de la production de véhicules et un retard sur le segment des véhicules connectés
 
@@ -3153,10 +3123,8 @@ Quant à la production de véhicules légers électriques en France, elle progre
 <!-- p. 184 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-###### Tableau n° 15 : production de véhicules particuliers et utilitaires légers en France (en milliers)
-
 <!-- tableau id=p184-t150 pages=184 -->
-Tableau n° 15 : production de véhicules particuliers et utilitaires légers en France (en milliers)
+- **Titre** : Tableau n° 15 : production de véhicules particuliers et utilitaires légers en France (en milliers)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3164,9 +3132,9 @@ Tableau n° 15 : production de véhicules particuliers et utilitaires légers en
 | dont électriques | 80 | 110 | 130 | 160 | 170 | 180 |
 | dont hybrides | 120 | 160 | 260 | 300 | 340 | 300 |
 | dont thermiques | 1 900 | 1 020 | 930 | 900 | 980 | 850 |
-<!-- /tableau -->
 
-Source : données des constructeurs communiquées par la DGE. Il s’agit des véhicules sortant des lignes de production des sites français.
+- **Source** : données des constructeurs communiquées par la DGE. Il s’agit des véhicules sortant des lignes de production des sites français.
+<!-- /tableau -->
 
 Des travaux ont été conduits relatifs au déploiement de la connectivité véhicules-infrastructures, dans le cadre de la stratégie nationale de développement de la mobilité routière automatisée et connectée de février 2023. Le quatrième objectif du contrat stratégique de filière 2024-2027 est consacré à la création d’un écosystème du véhicule connecté et autonome, en vue de développer de nouveaux services de mobilité. Cependant, le nombre d’expérimentations, qui avait crû entre 2015 et 2019, a tendanciellement baissé après la période de la crise sanitaire. Par ailleurs, depuis 2021, les expérimentations ont surtout concerné des transports publics et des navettes autonomes, dans l’objectif de constituer une spécificité française en matière d’exploitation de ces véhicules, et le champ du véhicule particulier (robot taxi) a donc été peu investi. A contrario, les États-Unis et la Chine ont commencé à déployer ces technologies à grande échelle, avec des croissances de l’ordre de 10 % à 20 % par an72.
 
@@ -3305,10 +3273,8 @@ ANNEXES
 
 ##### Annexe n° 2 : le marché des véhicules automobiles
 
-###### Tableau n° 16 : écart de prix entre les différentes motorisations en France (en euros)
-
 <!-- tableau id=p194-t167 pages=194 -->
-Tableau n° 16 : écart de prix entre les différentes motorisations en France (en euros)
+- **Titre** : Tableau n° 16 : écart de prix entre les différentes motorisations en France (en euros)
 
 | Comparaison | Écart de prix |
 | --- | --- |
@@ -3316,18 +3282,16 @@ Tableau n° 16 : écart de prix entre les différentes motorisations en France (
 | Véhicules essence vs. motorisations électriques (BEV) | \+ 14 813 |
 | Véhicules hybrides non rechargeables (HEV) vs. motorisations électriques (BEV) | \+ 6 804 |
 | Véhicules électriques vs. véhicules diesel | \+ 3 882 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Intelligence Auto - la newsletter du marché automobile - AAA DATA
+- **Source** : Cour des comptes d’après Intelligence Auto - la newsletter du marché automobile - AAA DATA
+<!-- /tableau -->
 
 ###### Graphique n° 19 : immatriculations de voitures particulières neuves, en pourcentage
 
 Source : ACEA New car registrations: -0.7 % in July 2025 year-to-date; battery-electric 15.6 % market share - ACEA - European Automobile Manufacturers' Association
 
-###### Tableau n° 17 : parts d’acquisition par type d’acteurs (achats et location de longue durée) de voitures particulières et de véhicules utilitaires légers électriques et hybrides rechargeables dans les immatriculations françaises en 2023
-
 <!-- tableau id=p194-t580 pages=194 -->
-Tableau n° 17 : parts d’acquisition par type d’acteurs (achats et location de longue durée) de voitures particulières et de véhicules utilitaires légers électriques et hybrides rechargeables dans les immatriculations françaises en 2023
+- **Titre** : Tableau n° 17 : parts d’acquisition par type d’acteurs (achats et location de longue durée) de voitures particulières et de véhicules utilitaires légers électriques et hybrides rechargeables dans les immatriculations françaises en 2023
 
 | Pourcentage dans les acquisitions de VP/VUL neufs de chaque acteur en 2023 | Voitures particulière (VP) électriques | Voitures particulière (VP) hybrides rechargeables | Véhicules utilitaires légers (VUL) électriques | Véhicules utilitaires légers (VUL) hybrides rechargeables |
 | --- | --- | --- | --- | --- |
@@ -3336,9 +3300,9 @@ Tableau n° 17 : parts d’acquisition par type d’acteurs (achats et location 
 | › Collectivités territoriales | 33,0 % | 3,0 % | 33,0 % | 3,0 % |
 | › Entreprises | 11,0 % | 13,2 % | 11,0 % | 13,2 % |
 | › Grandes entreprises - parc > 100 véhicules | 9,0 % | 10,0 % | 9,0 % | 10,0 % |
-<!-- /tableau -->
 
-Source : Commission du développement durable et de l’aménagement du territoire de décembre 2024, communication sur la mission flash sur le verdissement des flottes
+- **Source** : Commission du développement durable et de l’aménagement du territoire de décembre 2024, communication sur la mission flash sur le verdissement des flottes
+<!-- /tableau -->
 
 <!-- p. 195 -->
 
@@ -3352,10 +3316,8 @@ ANNEXES
 
 Source : INSEE, note de conjoncture78
 
-###### Tableau n° 18 : évolution de la production de véhicules, voitures particulières et VUL dans le monde, en unités
-
 <!-- tableau id=p195-t426 pages=195 -->
-Tableau n° 18 :  évolution de la production de véhicules, voitures particulières et VUL dans le monde, en unités
+- **Titre** : Tableau n° 18 :  évolution de la production de véhicules, voitures particulières et VUL dans le monde, en unités
 
 | Production de voitures particulières | 2019 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -3376,9 +3338,9 @@ Tableau n° 18 :  évolution de la production de véhicules, voitures particuli�
 | Chine | 2 002 284 | 2 174 102 | 1 846 256 | 2 298 161 | 2 029 329 |
 | États-Unis | nc | Nc | nc | nc | nc |
 | TOTAL (incluant pour certains pays les minibus) | 20 278 557 | 18 450 203 | 19 745 446 | 21 488 361 | 20 898 694 |
-<!-- /tableau -->
 
-Source : OICA
+- **Source** : OICA
+<!-- /tableau -->
 
 [^78]: 78 Ecl-8_Vehicule Chinois_180325.indd
 
@@ -3397,10 +3359,8 @@ ANNEXES
 
 ##### Annexe n° 4 : principaux ratios financiers de l’industrie automobile en 2023
 
-###### Tableau n° 19 : ratios de l’industrie automobile par activité79. Données annuelles 2023
-
 <!-- tableau id=p197-t183 pages=197 -->
-Tableau n° 19 : ratios de l’industrie automobile par activité79. Données annuelles 2023
+- **Titre** : Tableau n° 19 : ratios de l’industrie automobile par activité79. Données annuelles 2023
 
 | Secteur d'activité | Valeur ajoutée (en M€) | Taux de valeur ajoutée | Taux de marge¹ | Taux d'exportation | Taux d'investis-sement |
 | --- | --- | --- | --- | --- | --- |
@@ -3408,9 +3368,9 @@ Tableau n° 19 : ratios de l’industrie automobile par activité79. Données an
 | Fabrication de carrosseries et remorques | 1 532 | 26,4 | 19 | 13,9 | 12,5 |
 | Fabrication d'équipements automobiles | 6 831 | 23,2 | 9,3 | 54 | 12,6 |
 | Ensemble | 23 042 | 13,6 | 29,8 | 56,9 | 19,3 |
-<!-- /tableau -->
 
-Source : INSEE-Esane Ratios de l'industrie automobile par activité | INSEE
+- **Source** : INSEE-Esane Ratios de l'industrie automobile par activité | INSEE
+<!-- /tableau -->
 
 - Lecture : en 2023, les entreprises de l’industrie automobile ont un taux de valeur ajoutée de 13,6 % .
 
@@ -3423,10 +3383,8 @@ Source : INSEE-Esane Ratios de l'industrie automobile par activité | INSEE
 
 ##### Annexe n° 5 : les constructeurs automobiles
 
-###### Tableau n° 20 : classement des pays en fonction de leur part dans la production mondiale de véhicules particuliers
-
 <!-- tableau id=p198-t181 pages=198 -->
-Tableau n° 20 : classement des pays en fonction de leur part dans la production mondiale de véhicules particuliers
+- **Titre** : Tableau n° 20 : classement des pays en fonction de leur part dans la production mondiale de véhicules particuliers
 
 |  | 2019 |  | 2024 |
 | --- | --- | --- | --- |
@@ -3444,9 +3402,9 @@ Tableau n° 20 : classement des pays en fonction de leur part dans la production
 |  |  | 12-Iran |  |
 |  |  | 13-Mexique |  |
 |  |  |  | 14-France |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de l’OICA
+- **Source** : Cour des comptes d’après les données de l’OICA
+<!-- /tableau -->
 
 <!-- p. 199 -->
 
@@ -3460,10 +3418,8 @@ ANNEXES
 
 Au départ, le compte d’affectation spéciale Aides à l’acquisition de véhicules propres (programmes 797 et 798) finançait le bonus et la prime à la conversion et portait en recettes le malus automobile. En 2019, la prime à la conversion qui a donné lieu à une dépense de 820 M€, contre 374 M€ en 2018 ; a été sortie du CAS pour ne pas compromettre son équilibre80 et rattachée au programme 174. Energie climat et après-mines. La loi de finances pour 2020 est revenue sur le principe de recette affectée. Le CAS a été supprimé et le bonus inclus dans le programme 174. Créé en 2024, le leasing social est également porté par le programme 174. En 2021, à la suite de la mise en œuvre des mesures d’urgence pour faire face à la crise sanitaire, le plan de relance a porté des actions visant à relancer des secteurs stratégiques, notamment en termes de décarbonation et de développement industriel. Dans ce cadre, le programme 362. Écologie, portant des crédits destinés à contribuer à la transition écologique, alimente le bonus écologique et la prime à la conversion, en plus du programme 174. Aides à l’acquisition de véhicules propres.
 
-###### Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus écologique, du leasing social et de la prime à la conversion
-
 <!-- tableau id=p199-t394 pages=199 -->
-Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus écologique, du leasing social et de la prime à la conversion
+- **Titre** : Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus écologique, du leasing social et de la prime à la conversion
 
 | année dispositif | 2018 › bénéficiaires | 2018 › montant | 2019 › bénéficiaires | 2019 › montant | 2020 › bénéficiaires | 2020 › montant | 2021 › bénéficiaires | 2021 › Montant | 2022 › bénéficiaires | 2022 › montant | 2023 › Bénéficiaires | 2023 › montant | 2024 › bénéficiaires | 2024 › montant | 16/06/2025 Bonus au › bénéficiaires | 16/06/2025 Bonus au › montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3471,19 +3427,17 @@ Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus �
 | prime à la conversion |  | 363,5 | 366 500 | 797,6 | 183 484 | 525,9 | 112 155 | 282,1 | 89 310 | 234,3 | 67 987 | 205,1 | 48 892 | 162 | 7 196 | 24,7 |
 | leasing social |  |  |  |  |  |  |  |  |  |  |  |  | 45582 | 265,7 | 1147 | 6,4 |
 | total | 33366 | 541,2 | 410 241 | 1 058,8 | 279 689 | 1 064,2 | 351 223 | 1 298,2 | 359 514 | 1 287,4 | 346 086 | 1 400,5 | 328 870 | 1 612,3 | 59 391 | 251,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de l’ASP. Les montants versés diffèrent des montants budgétairement exécutés en raison des décalages liés temps d’instruction des dossiers pour le versement des aides.
+- **Source** : Cour des comptes d’après les données de l’ASP. Les montants versés diffèrent des montants budgétairement exécutés en raison des décalages liés temps d’instruction des dossiers pour le versement des aides.
+<!-- /tableau -->
 
 [^80]: 80 Cour des comptes, note d’exécution budgétaire 2019, aides à l’acquisition de véhicules propres.
 
 <!-- p. 200 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
 
-###### Tableau n° 22 : montants votés et exécutés relatifs aux soutiens à la demande de véhicules (2018-2024)
-
 <!-- tableau id=p200-t149 pages=200 -->
-Tableau n° 22 : montants votés et exécutés relatifs aux soutiens à la demande de véhicules (2018-2024)
+- **Titre** : Tableau n° 22 : montants votés et exécutés relatifs aux soutiens à la demande de véhicules (2018-2024)
 
 | En M€ | LFI2018 | exécution 2018 | LFI2019 | exécution 2019 | LFI 2020 | Exécution 2020 | LFI 2021 | Exécution 2021 | LFI 22 | Exécution 2022 | LFI 2023 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3507,9 +3461,9 @@ Tableau n° 22 : montants votés et exécutés relatifs aux soutiens à la deman
 | › Bonus |  |  |  |  |  |  | 395 | 588 | 382 | 317 |  |  |  |  |
 | Total aides véhicules sur 362 | 0,00 | 0,00 | 0 | 0 | 0 | 0 | 667 | 710 | 670 | 449 | 0 | 0 | 0 | 0 |
 | Total dépenses | 266 | 186 | 860 | 1 149 | 797 | 1 400 | 1 173 | 1 273 | 1 176 | 1 427 | 1 300 | 1 720 | 1 290 | 1 900 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget et des notes d’exécution budgétaires.
+- **Source** : Cour des comptes d’après les données de la direction du budget et des notes d’exécution budgétaires.
+<!-- /tableau -->
 
 ###### Le bonus et le malus automobile
 
@@ -3529,10 +3483,8 @@ de catégorie M187 dont la masse excède 1 800 kg, au tarif de 10 €/kg sup
 
 Source : Cour des comptes d’après les données de l’ASP
 
-###### Tableau n° 23 : bénéficiaires et montants versés au titre du leasing social automobile
-
 <!-- tableau id=p201-t450 pages=201 -->
-Tableau n° 23 : bénéficiaires et montants versés au titre du leasing social automobile
+- **Titre** : Tableau n° 23 : bénéficiaires et montants versés au titre du leasing social automobile
 
 |  | Bénéficiaires | Montants |
 | --- | --- | --- |
@@ -3685,10 +3637,8 @@ Au final, sur la période 2020-2024 a bénéficié de 1,9 Md€ de financement p
 
 Le rapport entre le montant d’aides attribuées et le poids de la filière dans l’économie est dans un étiage assez similaire entre filière aéronautique et filière automobile.
 
-###### Tableau n° 24 : consommation des crédits du plan de soutien à la R&D aéronautique
-
 <!-- tableau id=p209-t209 pages=209 -->
-Tableau n° 24 :  consommation des crédits du plan de soutien à la R&D aéronautique
+- **Titre** : Tableau n° 24 :  consommation des crédits du plan de soutien à la R&D aéronautique
 
 | Financement | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Exécution totale 2020-2024 › AE | Exécution totale 2020-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3697,9 +3647,9 @@ Tableau n° 24 :  consommation des crédits du plan de soutien à la R&D aérona
 | P36259 |  |  | 744 | 233 | 186 | 335 |  | 307,2 | - 0,4 | 82,4 | 929,6 | 957,6 |
 | P42460 |  |  |  |  | 300 | 75 | 435 | 95,4 | 230 | 210 | 965 | 380,4 |
 | Total | 300 | 195 | 1 003,2 | 340 | 486 | 520,4 | 433,7 | 514,3 | 53 | 206,1 | 2505,9 | 1985,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le CGDD et la DGAC. Les retraits d’autorisations d’engagement ne sont pas pris en compte dans le présent tableau.
+- **Source** : Cour des comptes, d’après le CGDD et la DGAC. Les retraits d’autorisations d’engagement ne sont pas pris en compte dans le présent tableau.
+<!-- /tableau -->
 
 ###### Graphique n° 27 : bénéficiaires des crédits du plan de relance aéronautique en 2024 (en AE, par mandataire de projet)
 
@@ -3710,10 +3660,8 @@ Source : Cour des comptes, NEB 2024 Mission Recherche et enseignement supérieur
 
 ##### Annexe n° 10 : détail des subventions et avances remboursables versées dans le cadre des PIA et de France 2030
 
-###### Tableau n° 25 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3
-
 <!-- tableau id=p210-t192 pages=210 -->
-Tableau n° 25 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3
+- **Titre** : Tableau n° 25 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3
 
 | Projets | Nombre de bénéficiaires | Total des engagements | Total des décaissements |
 | --- | --- | --- | --- |
@@ -3744,9 +3692,9 @@ Tableau n° 25 : montant des aides accordées à la filière automobile postéri
 | Véhicules du futur | 1 | 120 526 | 96 421 |
 | › EVRA | 1 | 120 526 | 96 421 |
 | Total général | 122 | 203 203 920 | 104 347 773 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI, DGE, Bpifrance
+- **Source** : Cour des comptes d’après données SGPI, DGE, Bpifrance
+<!-- /tableau -->
 
 <!-- p. 211 -->
 
@@ -3754,10 +3702,8 @@ ANNEXES
 
 119
 
-###### Tableau n° 26 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries
-
 <!-- tableau id=p211-t149 pages=211 -->
-Tableau n° 26 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries
+- **Titre** : Tableau n° 26 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries
 
 |  | Nombre de projets retenus au 31/12/24 | Montant d'aides attribuées au 31/12/24 | Montants d'aides versées au 31/12/24 |
 | --- | --- | --- | --- |
@@ -3780,9 +3726,9 @@ Tableau n° 26 : montant des soutiens accordés et versés dans le cadre de l’
 | AMI Compétences et métiers d'avenir | 6 | 68 885 812 | 25 864 441 |
 | Total |  | 3 814 752 468 | 1 258 550 237 |
 | Projets France 2030 électroniques et numériques ayant un domaine d'application automobile | 56 | 1 034 710 194 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI, DGE, Bpifrance.
+- **Source** : Cour des comptes d’après données SGPI, DGE, Bpifrance.
+<!-- /tableau -->
 
 <!-- p. 212 -->
 <!-- entete-page: 120 COUR DES COMPTES -->

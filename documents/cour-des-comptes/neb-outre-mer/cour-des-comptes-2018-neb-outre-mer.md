@@ -88,10 +88,8 @@ En effet 86 programmes relevant de 33 missions concourent aux politiques publiqu
 
 Les dépenses fiscales étaient estimées à hauteur de 4,2 Md€ soit un effort financier global outre-mer de l’État de 22,18 Md€ en AE et 22,20 Md€ en CP. Au sein de cet ensemble, la mission Outre-mer est la deuxième mission contributrice (12,3 %) après la mission Enseignement scolaire (30,5 %), sachant que ces deux missions, additionnées aux missions Relations avec les Collectivités territoriales, Écologie, développement et aménagement durables et Sécurités, représentent à elles seules 68,9 % de l’effort de l’État en outre-mer.
 
-##### Tableau n° 1 : Part de la mission Outre-mer au sein des crédits de l'État en faveur des outre-mer
-
 <!-- tableau id=p006-t478 pages=6 -->
-Tableau n° 1 : Part de la mission Outre-mer au sein des crédits de l'État en faveur des outre-mer
+- **Titre** : Tableau n° 1 : Part de la mission Outre-mer au sein des crédits de l'État en faveur des outre-mer
 
 | en Md€ | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | PLF 2019 › AE | PLF 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -101,9 +99,9 @@ Tableau n° 1 : Part de la mission Outre-mer au sein des crédits de l'État en 
 | soit | 13% | 13% | 13% | 13% | 15% | 15% |
 | dont opérateurs de l'Etat | 1,54 | 1,63 | 1,61 | 1,78 | 1,52 | 1,33 |
 | dont dépenses fiscales | 4,14 | 4,14 | 4,22 | 4,22 | 4,30 | 4,30 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir du Document de politique transversale Outre-mer 2019.
+- **Source** : Cour des comptes, à partir du Document de politique transversale Outre-mer 2019.
+<!-- /tableau -->
 
 Malgré son intitulé, la mission Outre-mer ne représente en 2018 qu’une part très relative de l’ensemble des dépenses de l’État (0,46 % des CP du budget général) et de la politique de l’État outre-mer (13 % des CP).
 
@@ -321,10 +319,8 @@ La gestion des crédits 2018 est marquée par la mobilisation par le responsable
 
 Le tableau ci-dessous présente les montants des crédits initiaux, les crédits intervenus en cours de gestion et les crédits consommés de la mission Outre-mer pour l’année 2018.
 
-##### Tableau n° 2 : Évolution des crédits en gestion 2018 (M€)
-
 <!-- tableau id=p020-t353 pages=20 -->
-Tableau n° 2 : Évolution des crédits en gestion 2018 (M€)
+- **Titre** : Tableau n° 2 : Évolution des crédits en gestion 2018 (M€)
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -351,9 +347,9 @@ Tableau n° 2 : Évolution des crédits en gestion 2018 (M€)
 | ) Crédits disponibles | 905,1 | 828,1 | 1 471,2 | 1 464,7 | 2 376,4 | 2 292,8 |
 | Crédits consommés | 784,2 | 683,5 | 1 433,3 | 1 430,0 | 2 217,5 | 2 113,5 |
 | Crédits consommés DGOM | 843,5 | 684,0 | 1 439,8 | 1 430,0 | 2 283,4 | 2 114,0 |
-<!-- /tableau -->
 
-Source : Données CHORUS intégrant le reliquat de la réserve de précaution de 2M€.
+- **Source** : Données CHORUS intégrant le reliquat de la réserve de précaution de 2M€.
+<!-- /tableau -->
 
 La DGOM a procédé à des retraitements pour corriger les consommations réelles, des écarts significatifs apparaissent entre les AE déclarées par le responsable des programmes et celles enregistrées dans
 
@@ -392,10 +388,8 @@ Un « surgel » a été effectué pour le programme 138 – Emploi outre-mer à 
 
 Ces crédits ont fait l’objet d’un dégel total aux fins d’utilisation en gestion en HT2 tandis que les crédits en T2 sont restés gelés jusqu’au 31 décembre 2018.
 
-##### Tableau n° 3 : Évolution de la réserve en gestion 2018 (M€)
-
 <!-- tableau id=p023-t255 pages=23 -->
-Tableau n° 3 :   Évolution de la réserve en gestion 2018 (M€)
+- **Titre** : Tableau n° 3 :   Évolution de la réserve en gestion 2018 (M€)
 
 | En M€ | En M€ | En M€ | Réserve initiale (3% sur le HT2 et 0,5% sur le T2) | Tamponé de dégel partiel du 13/11/2018 | Tamponé de dégel complet du 13/11/2018 | Tamponé de surgel du 07/12/2018 | Tamponné de dégel du 12/12/2018 | Gel résiduel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,9 +407,9 @@ Tableau n° 3 :   Évolution de la réserve en gestion 2018 (M€)
 | › Mission Outre‐ mer | T2 | CP | 0,76 |  |  | 1,21 |  | 1,97 |
 |  |  | AE | 58,37 | ‐13,90 | ‐34,47 |  | ‐10,00 | 0,00 |
 | › | HT2 | CP | 57,28 | ‐12,00 | ‐35,27 |  | ‐10,00 | 0,00 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ###### 1.2.1.2 Les nombreux mouvements de régularisation
 
@@ -458,10 +452,8 @@ contrôleur budgétaire et comptable ministériel et d’autre part, un assoupli
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### Tableau n° 4 : Crédits en LFI et en exécution pour 2018 (M€)
-
 <!-- tableau id=p026-t216 pages=26 -->
-Tableau n° 4 :   Crédits en LFI et en exécution pour 2018 (M€)
+- **Titre** : Tableau n° 4 :   Crédits en LFI et en exécution pour 2018 (M€)
 
 | Numéro et intitulé du programme et de l’action | Ouvertes en LFI pour 2018 › AE | Ouvertes en LFI pour 2018 › CP | Execution pour 2018 › AE | Execution pour 2018 › CP |
 | --- | --- | --- | --- | --- |
@@ -478,9 +470,9 @@ Tableau n° 4 :   Crédits en LFI et en exécution pour 2018 (M€)
 | › 07 – Insertion économique et coopération régionales | 0,91 | 0,91 | 0,42 | 0,41 |
 | › 08 – Fonds exceptionnel d'investissement | 40,00 | 36,00 | 36,77 | 29,23 |
 | › 09 – Appui à l'accès aux financements bancaires | 46,47 | 17,33 | 25,34 | 12,33 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données CHORUS.
+- **Source** : Cour des comptes, données CHORUS.
+<!-- /tableau -->
 
 Cette sous-exécution est essentiellement portée par le programme 123 – Conditions de vie outre-mer pour un montant de 121 M€ en AE et 144,5 M€ en CP, le programme 138 – Emploi outre-mer ne représente que 37,9 M€ en AE et 34,7 M€ en CP par rapport aux crédits disponibles. Avec les seuls crédits alloués en LFI 2018, les dépenses de la mission auraient été couvertes puisque comme l’indique le tableau supra les crédits exécutés présentent une sous-consommation par rapport à la LFI. Le programme 123 est en dessous de la LFI à hauteur de 60 M€ tandis que les crédits alloués par la LFI au programme 138 n’auraient pas été suffisants du fait de la tension exercée par la dette de l’État vis-à-vis de l’ACOSS.
 
@@ -549,10 +541,8 @@ Le SMA a connu une montée en puissance significative depuis 2009, avec la mise 
 <!-- p. 31 -->
 <!-- entete-page: MISSION OUTRE-MER 31 -->
 
-##### Tableau n° 5 : Évolution du plafond d’emploi et des effectifs depuis 2015
-
 <!-- tableau id=p031-t212 pages=31 -->
-Tableau n° 5 :  Évolution du plafond d’emploi et des effectifs depuis 2015
+- **Titre** : Tableau n° 5 :  Évolution du plafond d’emploi et des effectifs depuis 2015
 
 |  | 2015 | 2016 | 2017 | 2018 | Évolution 2018/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -562,9 +552,9 @@ Tableau n° 5 :  Évolution du plafond d’emploi et des effectifs depuis 2015
 | Effectif total SMA en ETPT (exécuté)* | 5296 | 5301 | 5477 | 5474 | -3 |
 | dont volontaires | 4204 | 4206 | 4387 | 4353 | -34 |
 | dont personnel d'encadrement (civils et militaires) | 1092 | 1095 | 1090 | 1121 | \+31 |
-<!-- /tableau -->
 
-Source : DGOM -*Données issues des RAP.
+- **Source** : DGOM -*Données issues des RAP.
+<!-- /tableau -->
 
 Le SMA avance différentes explications à la sous-consommation observée par rapport au schéma d’emploi fixé par la LFI depuis désormais deux ans :
 
@@ -581,10 +571,8 @@ S’agissant de la population des cadres, sur un plafond d’emplois autorisé �
 
 La dépense de personnel du SMA (hors CAS pension) sur le programme 138 a néanmoins augmenté en 2018 de + 1,6 M€ par rapport aux dépenses exécutés sur ce poste 2017 (100,4 M€). Cette hausse s’explique par l'impact du schéma d’emplois pour tenir compte de l’augmentation de 20 ETPT de cadres, un GVT positif et des mesures catégorielles notamment au profit des militaires du rang.
 
-##### Tableau n° 6 : Principaux facteurs d’évolution de la dépense de personnel du SMA en 2017 et 2018
-
 <!-- tableau id=p032-t346 pages=32 -->
-Tableau n° 6 :  Principaux facteurs d’évolution de la dépense de personnel du SMA en 2017 et 2018
+- **Titre** : Tableau n° 6 :  Principaux facteurs d’évolution de la dépense de personnel du SMA en 2017 et 2018
 
 | Mission Outre-mer (M€) | 2017 | 2018 |
 | --- | --- | --- |
@@ -594,9 +582,9 @@ Tableau n° 6 :  Principaux facteurs d’évolution de la dépense de personnel 
 | Mesures catégorielles | 0,4 | 0,2 |
 | GVT-solde | 0,3 | 0,3 |
 | Rebasage/autres variations | -0,6 | 0 |
-<!-- /tableau -->
 
-Source : Données DGOM et RAP.
+- **Source** : Données DGOM et RAP.
+<!-- /tableau -->
 
 Dans le cadre du schéma de fin de gestion, 1,17 M€ des crédits du BOP SMA T2 ont été redéployés au profit du programme 138 au titre de la fongibilité asymétrique.
 
@@ -628,10 +616,8 @@ Source : Cour des comptes à partir des extractions CHORUS au 15/01/2019
 
 Les dépenses les plus rigides, dites de « guichet », correspondent à des dispositifs dont les leviers de maîtrise sont la modification de paramètres législatifs ou réglementaires qui régissent le niveau et les conditions d’ouverture des droits aux prestations. Elles représentent 61 % des dépenses d’intervention en AE et 64 % en CP, près de 55 % des dépenses totales de la mission Outre-mer. Il s’agit d’une part des compensations d’exonérations de charges sociales inscrites au programme 138, en augmentation de 13,26 % en AE et CP par rapport à l’exercice 2017 et, d’autre part, du fonds de continuité territoriale, qui enregistre une diminution d’environ 8 % malgré la mise en œuvre de dispositifs nouveaux contenus dans la loi du 28 février 2017 de programmation relative à l’égalité réelle outre-mer (EROM).
 
-##### Tableau n° 7 : Dépenses de guichet de la mission Outre-mer
-
 <!-- tableau id=p034-t585 pages=34 -->
-Tableau n° 7 : Dépenses de guichet de la mission Outre-mer
+- **Titre** : Tableau n° 7 : Dépenses de guichet de la mission Outre-mer
 
 | En M€ | Type de dépense | Exécution 2016 | Exécution 2017 | LFI 2018 | Exécution 2018 | Variation 2018/2017 | Variation LFI/Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -641,9 +627,9 @@ Tableau n° 7 : Dépenses de guichet de la mission Outre-mer
 | P138 | Compensation des exonérations CP | 982,8 | 1028,4 | 1078,2 | 1164,8 | 13,26% | 8,03% |
 | AE Total mission Outre-mer |  | 1012,4 | 1059,0 | 1088,1 | 1193,1 | 12,66% | 9,65% |
 | CP |  | 1012,5 | 1059,1 | 1109,7 | 1193,1 | 12,65% | 7,52% |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des documents budgétaires et de CHORUS
+- **Source** : Cour des comptes, à partir des documents budgétaires et de CHORUS
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION OUTRE-MER 35 -->
@@ -654,10 +640,8 @@ Au final, et alors que la promotion d’un habitat décent et adapté aux popula
 
 Enfin, la grande rigidité des dépenses de la mission fragilise, certes, les marges de manœuvre et la capacité de prévision de dépense du responsable de programme, mais également des partenaires et bénéficiaires des transferts à commencer par les collectivités territoriales.
 
-##### Tableau n° 8 : Dépenses d’intervention ventilées par destinataires
-
 <!-- tableau id=p035-t482 pages=35 -->
-Tableau n° 8 :  Dépenses d’intervention ventilées par destinataires
+- **Titre** : Tableau n° 8 :  Dépenses d’intervention ventilées par destinataires
 
 | En Type de dépense M€ |  | Exécution 2016 | Exécution 2017 | LFI 2018 | Exécution 2018 | Variation 2018/2017 | Variation LFI/Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -671,9 +655,9 @@ Tableau n° 8 :  Dépenses d’intervention ventilées par destinataires
 | (64) | CP | 32,3 | 28,0 | 10,2 | 27,8 | -0,71% | 172,55% |
 | Total T6 mission Outre-mer | AE | 1652,6 | 1778,5 | 1885,8 | 1950,3 | 9,66% | 3,42% |
 |  | CP | 1662,0 | 1782,4 | 1845,0 | 1853,3 | 3,98% | 0,45% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après documents budgétaires et CHORUS (15/01/2019)
+- **Source** : Cour des comptes, d’après documents budgétaires et CHORUS (15/01/2019)
+<!-- /tableau -->
 
 #### 1.3.4 Les dépenses d’investissement : un report important d’engagements juridiques en 2018
 
@@ -733,10 +717,8 @@ Par ailleurs, les crédits d’intervention au titre du programme 123 – Condit
 
 Cette tendance baissière des crédits d’intervention financés par l’État et relatifs à la  continuité territoriale22 pourrait toutefois s’inverser en 2019 sous réserve de la validation de l’avis au programme (+ 0,6 M€ en CP au PLF 2019 pour le P123 ).
 
-##### Tableau n° 9 : Évolution des crédits de financement de LADOM en CP
-
 <!-- tableau id=p039-t436 pages=39 -->
-Tableau n° 9 :  Évolution des crédits de financement de LADOM en CP
+- **Titre** : Tableau n° 9 :  Évolution des crédits de financement de LADOM en CP
 
 | En M€ | Exécution 2015 | Exécution 2016 | Exécution 2017 | LFI 2018 | Exécution 2018 | Évolution 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -744,9 +726,9 @@ Tableau n° 9 :  Évolution des crédits de financement de LADOM en CP
 | Subvention exceptionnelle (titre 3) | 9,00 | 4,00 | 0,00 | 0,00 | 0,00 |  |
 | Crédits de transferts exécutés (titre 6 au titre des P123 et P138) | 48,88 | 47,60 | 47,95 | 51,93 | 48,27 | -0,7% |
 | Total dotations du budget de l'Etat | 65,60 | 58,97 | 55,58 | 59,43 | 55,65 | -0,1% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ## 1.4 Une trajectoire budgétaire à sécuriser
 
@@ -848,19 +830,17 @@ Les restes à payer26 (RAP) de la mission Outre-mer s’élèvent à 1 680 M€ 
 
 Le logiciel CHORUS permet de connaître précisément le montant des restes à payer qui correspondent aux AE consommées sur des engagements juridiques mais non soldées par des consommations de CP. En raison des difficultés d’un suivi pluriannuel dans CHORUS et des travaux de fiabilisation des engagements juridiques les plus anciens par la DGOM, la consolidation des restes à payer constitue un exercice difficile à opérer compte tenu de la territorialisation des charges à payer dans les territoires des outre-mer.
 
-##### Tableau n° 10 : Évolution des restes à payer (M€)
-
 <!-- tableau id=p045-t511 pages=45 -->
-Tableau n° 10 : Évolution des restes à payer (M€)
+- **Titre** : Tableau n° 10 : Évolution des restes à payer (M€)
 
 | en M€ | Restes à payer au 31/12/2015 | Restes à payer au 31/12/2016 | Restes à payer au 31/12/2017 | Restes à payer au 31/12/2018 | Var.2018/2017 |
 | --- | --- | --- | --- | --- | --- |
 | Programme - 138 Emploi outre-mer | 50,0 | 59,2 | 54,4 | 64,1 | 17,8% |
 | Programme - 123 Conditions de vie outre-mer | 1 539,4 | 1 522,7 | 1 515,5 | 1 616,0 | 6,6% |
 | Total Mission Outre-mer | 1 589,4 | 1 581,9 | 1 569,9 | 1 680,1 | 7,0% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Compte-tenu de ces montants élevés et particulièrement dynamique cette année (+ 7 % en 2018 au lieu de 0,4 % en 2017), le suivi et la fiabilité de la comptabilité de ces restes à payer continuent de constituer un enjeu important pour la mission Outre-mer. Des explications ont été données par la DGOM pour justifier cette hausse importante sur le programme 123.
 
@@ -911,19 +891,17 @@ Les AE affectées non engagées (AENE) pour l’ensemble de la mission représen
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-##### Tableau n° 11 : Évolution des AENE (M€)
-
 <!-- tableau id=p048-t194 pages=48 -->
-Tableau n° 11 :  Évolution des AENE (M€)
+- **Titre** : Tableau n° 11 :  Évolution des AENE (M€)
 
 | en M€ | 2015 | 2016 | 2017 | 2018 | Var. 2018/2016 |
 | --- | --- | --- | --- | --- | --- |
 | P123 - Conditions de vie outre-mer | 1,8 | 1,3 | 1,2 | 1,1 | -15,4% |
 | P138 - Emploi outre-mer | 13,8 | 6,4 | 8,6 | 9,9 | 54,7% |
 | Total Mission Outre-mer | 15,6 | 7,7 | 9,8 | 11 | 42,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGOM
+- **Source** : Cour des comptes, données DGOM
+<!-- /tableau -->
 
 S’agissant du programme 123 – Conditions de vie outre-mer, les AENE poursuivent une tendance à la baisse bien que moins importante que l’an passé, soit une réduction de -15,4% sur deux ans. D’après les services du CBCM, seuls 168 375 € seront reportés au titre des AENE pour le programme 123. En 2018, le montant des AENE supérieures à deux ans ont fait l’objet d’un retrait d’affectation à hauteur de 125 075 €. Il concerne les opérations sur deux territoires en particulier : dix opérations d’amélioration de l’habitat (110 440 €) à la Réunion et l’opération « Grand Bassin au St Esprit / SIMAR » d'un montant de 14 635,20 € en Martinique.
 
@@ -1006,10 +984,8 @@ Le faible écart relatif entre prévisionnel et réalisé ne permet cependant pa
 <!-- p. 53 -->
 <!-- entete-page: MISSION OUTRE-MER 53 -->
 
-##### Tableau n° 12 : Action 2 – « Aménagement du territoire » (répartition par nature de dépense)
-
 <!-- tableau id=p053-t216 pages=53 -->
-Tableau n° 12 : Action 2 – « Aménagement du territoire » (répartition par nature de dépense)
+- **Titre** : Tableau n° 12 : Action 2 – « Aménagement du territoire » (répartition par nature de dépense)
 
 |  | AE prév. | AE réal. | Ecart | CP prév. | CP réal. | Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,9 +997,9 @@ Tableau n° 12 : Action 2 – « Aménagement du territoire » (répartition par
 | dont transferts aux CT (cat. 63) | 155 340 060 | 97 170 565 | -58 169 495 | 157 138 535 | 74 039 546 | -83 098 989 |
 | dont transferts à d'autres collectivités (cat. 64) | 3 808 800 | 15 466 402 | 11 657 602 | 3 808 800 | 11 309 258 | 7 500 458 |
 | Total | 161 388 860 | 183 876 184 | 22 487 324 | 166 155 514 | 151 245 328 | -14 910 186 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Montants prévisionnels issus du PAP (PLF 2018), ajout de 150 000 € de fonds de concours (contribution UE) rattachés au titre 3 ; montants exécutés extraits de CHORUS au 15 janvier 2019.
+- **Source** : Cour des comptes. Montants prévisionnels issus du PAP (PLF 2018), ajout de 150 000 € de fonds de concours (contribution UE) rattachés au titre 3 ; montants exécutés extraits de CHORUS au 15 janvier 2019.
+<!-- /tableau -->
 
 En outre, les crédits sont délégués localement à des entités ne disposant pas toujours de CHORUS. En l’absence de système d’information commun, la vision partagée du suivi financier entre les acteurs est délicate, pouvant remettre en cause la fiabilité de la comptabilité des AE.
 
@@ -1083,10 +1059,8 @@ L’année 2017 s’était caractérisée par une consommation exceptionnelle li
 <!-- p. 57 -->
 <!-- entete-page: MISSION OUTRE-MER 57 -->
 
-##### Tableau n° 13 : Principales dépenses de l’action 6 – « Collectivités territoriales »
-
 <!-- tableau id=p057-t216 pages=57 -->
-Tableau n° 13 : Principales dépenses de l’action 6 – « Collectivités territoriales »
+- **Titre** : Tableau n° 13 : Principales dépenses de l’action 6 – « Collectivités territoriales »
 
 |  | AE prev. | AE réal. | Ecart | CP prev. | CP réal. | Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1105,9 +1079,9 @@ Tableau n° 13 : Principales dépenses de l’action 6 – « Collectivités ter
 | Dotation au budget des TAAF | 4 940 000 | 4 883 784 | -1% | 4 940 000 | 4 883 784 | -1% |
 | Autres dépenses | 260 000 | 59 642 020 |  | 260 001 | 57 419 857 |  |
 | Total | 261 915 550 | 318 574 269 | 22% | 225 628 714 | 267 564 872 | 19% |
-<!-- /tableau -->
 
-Source : Cour des comptes, montants prévisionnels issus du PAP (PLF 2018), montants exécutés extraits de CHORUS au 15 janvier 2019.
+- **Source** : Cour des comptes, montants prévisionnels issus du PAP (PLF 2018), montants exécutés extraits de CHORUS au 15 janvier 2019.
+<!-- /tableau -->
 
 L’effort à destination de la Guyane se poursuit en 2018 avec la dotation spéciale dédiée à la construction et l’équipement des lycées et collèges : 50 M€ en AE (45,6 M€ exécutés) et 12,6 M€ en CP (9,1 M€) et l’augmentation de 5 M€ des dotations allouées aux constructions scolaires en Guyane.
 
@@ -1124,10 +1098,8 @@ Cette action vise à favoriser l’intégration des départements et collectivit
 
 Cette action, d’un poids budgétaire mineur au regard de l’ensemble des dépenses du programme 123 interroge néanmoins sur les acteurs de la coopération régionale, au regard du déséquilibre entre dépenses de fonctionnement et transferts aux collectivités. Au-delà d’erreurs d’imputation en cours de retraitement au dépôt de ce rapport, ce déséquilibre laisse penser que l’organisation de conférences de coopération régionale sous l’égide du ministère est souvent privilégiée au financement de projets de coopération.
 
-##### Tableau n° 14 : Écarts d’exécution de l’action 7
-
 <!-- tableau id=p058-t385 pages=58 -->
-Tableau n° 14 : Écarts d’exécution de l’action 7
+- **Titre** : Tableau n° 14 : Écarts d’exécution de l’action 7
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1140,9 +1112,9 @@ Tableau n° 14 : Écarts d’exécution de l’action 7
 | Ecart en % | -54% | -55% |
 | dont dépenses de fonctionnement | 215% | 104% |
 | dont dépenses de transferts | -80% | -70% |
-<!-- /tableau -->
 
-Source : Cour des comptes, Documents budgétaires et données CHORUS au 15/01/2019
+- **Source** : Cour des comptes, Documents budgétaires et données CHORUS au 15/01/2019
+<!-- /tableau -->
 
 ###### Action 8 – « Fonds exceptionnel d’investissement » (FEI)
 
@@ -1527,10 +1499,8 @@ Le tableau ci-après retrace l’évolution des cibles et des résultats depuis 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-##### Tableau n° 17 : Cibles et résultats des indicateurs de la mission
-
 <!-- tableau id=p080-t194 pages=80 -->
-Tableau n° 17 :  Cibles et résultats des indicateurs de la mission
+- **Titre** : Tableau n° 17 :  Cibles et résultats des indicateurs de la mission
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2015 | Cibles › 2016 | Cibles › 2017 | Cibles › 2018 | Résultats › 2015 | Résultats › 2016 | Résultats › 2017 | Résultats › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,9 +1519,9 @@ Tableau n° 17 :  Cibles et résultats des indicateurs de la mission
 | + |  | ss-indicateur 2 : Taux de mobilité dans le parc social (en %) | 8 | 8,5 | 10 | 10 | 8,7 | 11,3 | 8,3 | 8,5 |
 | › Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable | 123-2.1 | 123-2.2 Montant de l'investissement généré par un euro de subvention du programme 123 |  |  |  |  |  |  |  |  |
 | ›› |  | ss-indicateur 1 : Subventions d'investissement (en euros) | 2,1 | 2,1 | 2,1 | 2,1 | 2,4 | 2 | 2 | 2,1 |
-<!-- /tableau -->
 
-Source : DGOM..
+- **Source** : DGOM..
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: MISSION OUTRE-MER 81 -->
@@ -1611,10 +1581,8 @@ MISSION OUTRE-MER
 
 85
 
-#### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p085-t220 pages=85 -->
-Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1626,7 +1594,7 @@ Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution 
 86
 
 <!-- tableau id=p086-t176 pages=86 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 |  |  | prenantes au dispositif et d'obtenir directement ou de façon différée certains éléments de réponse sur les écarts constatés en gestion. Les prévisions présentées lors de ces réunions sont susceptibles de variations importantes, pesant fortement sur le budget du ministère des outre-mer, compte tenu de la prégnance de ce poste de dépense sur le programme 138. Il n'a pas encore été possible d'obtenir les précisions souhaitées sur les marges d'erreur pesant sur les chiffres communiqués. |  |
 | --- | --- | --- | --- |
@@ -1639,7 +1607,7 @@ COUR DES COMPTES
 MISSION OUTRE-MER
 
 <!-- tableau id=p087-t176 pages=87 -->
-87
+- **Titre** : 87
 
 |  |  | autant que de besoin les services locaux afin de s'assurer du taux de réalisation de la dépense. |  |
 | --- | --- | --- | --- |
@@ -1656,10 +1624,8 @@ COUR DES COMPTES
 
 #### Annexe n° 2 : Principales dépenses fiscales et évolutions 2018
 
-##### Tableau n° 18 : Les six dépenses fiscales les plus importantes de la mission (chiffrage pour 2018, en M€)
-
 <!-- tableau id=p088-t222 pages=88 -->
-Tableau n° 18 : Les six dépenses fiscales les plus importantes de la mission (chiffrage pour 2018, en M€)
+- **Titre** : Tableau n° 18 : Les six dépenses fiscales les plus importantes de la mission (chiffrage pour 2018, en M€)
 
 | 123/ | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale (chiffrage pour 2018 en M€) › Régime des départements de la Guadeloupe, de la Martinique et de la Réunion. Fixation des taux à : - | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale (chiffrage pour 2018 en M€) › Bénéficiaires 2017 : 41 000 entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives | Taxe | Chiff. 2018 |
 | --- | --- | --- | --- | --- |
@@ -1673,9 +1639,9 @@ Tableau n° 18 : Les six dépenses fiscales les plus importantes de la mission (
 | › 123/ 110224 | Réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités d'outre-mer | Bénéficiaires 2017 : 19 645 ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2015 - Fin d'incidence budgétaire : 2026 - Fin du fait générateur : 2025 - CGI : 199 undecies B | IR | 335 |
 | › 123/ 110256 | Réduction d'impôt au titre des investissements effectués dans le secteur du logement social dans les départements et collectivités d'outre-mer | Bénéficiaires 2017 : 8 190 ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 2009 - Dernière modification : 2015 - Fin d'incidence budgétaire : 2026 - Fin du fait générateur : 2025 - CGI : 199 undecies C | IR | 139 |
 | TOTAL |  |  |  | 4071 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du PAP et du Tome II Voies et moyens annexé au PLF. Les données correspondent au chiffrage 2018 inscrit dans le PLF 2019 ou, à défaut, le PLF 2018. Les dépenses cotées « nc » ont été retraitées à hauteur du dernier chiffrage connu. Les dépenses cotées « nc » et jamais chiffrées ont été considérées comme nulles.
+- **Source** : Cour des comptes à partir du PAP et du Tome II Voies et moyens annexé au PLF. Les données correspondent au chiffrage 2018 inscrit dans le PLF 2019 ou, à défaut, le PLF 2018. Les dépenses cotées « nc » ont été retraitées à hauteur du dernier chiffrage connu. Les dépenses cotées « nc » et jamais chiffrées ont été considérées comme nulles.
+<!-- /tableau -->
 
 <!-- p. 89 -->
 
@@ -1683,10 +1649,8 @@ MISSION OUTRE-MER
 
 89
 
-##### Tableau n° 19 : Les trois dépenses fiscales créées en 2018
-
 <!-- tableau id=p089-t204 pages=89 -->
-Tableau n° 19 : Les trois dépenses fiscales créées en 2018
+- **Titre** : Tableau n° 19 : Les trois dépenses fiscales créées en 2018
 
 |  | Dépenses fiscales sur impôts d'État (en M€) › Exonération du droit de partage de 2,5% à hauteur de la valeur des immeubles situés à Mayotte pour |  | Taxe › Droits | Chiffr. 2018 |
 | --- | --- | --- | --- | --- |
@@ -1695,9 +1659,9 @@ Tableau n° 19 : Les trois dépenses fiscales créées en 2018
 | 540102 123/ | personne publique et des actes de notoriété et décisions judiciaires constatant l'usucapion réalisés, au profit de propriétaires irréguliers de biens immeubles situés à Mayotte, du 1er janvier 2018 au 31 décembre 2025 | Bénéficiaires 2017 : (nombre non déterminé) ménages - Création : 2017 - Dernière modification : 2017 - Fin d'incidence budgétaire : 2026 - Fin du fait générateur : 2025 - CGI : 1043 B | d'enreg . et de timbre | nc |
 | › |  |  | Droits |  |
 | 520128 123/ | Exonération temporaire de certaines mutations portant sur les immeubles et les droits immobiliers situés à Mayotte réalisées entre le 1er janvier 2018 et le 31 décembre 2025 | Bénéficiaires 2017 : (nombre non déterminé) ménages - Méthode de chiffrage : - Fiabilité : - Création : 2017 - Dernière modification : 2017 - Fin d'incidence budgétaire : 2026 - Fin du fait générateur : 2025 - CGI : 1135 ter | d'enreg . et de timbre | nc |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du PAP et du Tome II Voies et moyens annexé au PLF. Les données correspondent au chiffrage 2018 inscrit dans le PLF 2019 ou, à défaut, le PLF 2018. Les dépenses cotées « nc » ont été retraitées à hauteur du dernier chiffrage connu. Les dépenses cotées « nc » et jamais chiffrées ont été considérées comme nulles.
+- **Source** : Cour des comptes à partir du PAP et du Tome II Voies et moyens annexé au PLF. Les données correspondent au chiffrage 2018 inscrit dans le PLF 2019 ou, à défaut, le PLF 2018. Les dépenses cotées « nc » ont été retraitées à hauteur du dernier chiffrage connu. Les dépenses cotées « nc » et jamais chiffrées ont été considérées comme nulles.
+<!-- /tableau -->
 
 <!-- p. 90 -->
 
@@ -1705,10 +1669,8 @@ Source : Cour des comptes à partir du PAP et du Tome II Voies et moyens annexé
 
 COUR DES COMPTES
 
-##### Tableau n° 20 : Quatre dispositifs classés dépenses fiscales en 2018
-
 <!-- tableau id=p090-t194 pages=90 -->
-Tableau n° 20 : Quatre dispositifs classés dépenses fiscales en 2018
+- **Titre** : Tableau n° 20 : Quatre dispositifs classés dépenses fiscales en 2018
 
 |  | Dépenses fiscales (en M€) | Dépenses fiscales (en M€) | Taxe | Chiffr. 2018 |
 | --- | --- | --- | --- | --- |
@@ -1719,10 +1681,8 @@ Tableau n° 20 : Quatre dispositifs classés dépenses fiscales en 2018
 | 123/ 170308 | Exclusion temporaire du revenu imposable des bénéfices provenant de l'exploitation de terrains auparavant non cultivés affectés à des cultures agréées pour la détermination du revenu imposable afférent aux exploitations agricoles situées dans les DOM | Bénéficiaires 2017 : (nombre non déterminé) - Création : 1960 - Dernière modification : 1960 - Fin d'incidence budgétaire : dépense fiscale non-bornée - Fin du fait générateur : dépense fiscale nonbornée - CGI : 76 bis | TVA | nc |
 <!-- /tableau -->
 
-##### Tableau n° 21 : Deux modifications de périmètres de dépenses fiscales en 2018
-
 <!-- tableau id=p090-t324 pages=90 -->
-Tableau n° 21 : Deux modifications de périmètres de dépenses fiscales en 2018
+- **Titre** : Tableau n° 21 : Deux modifications de périmètres de dépenses fiscales en 2018
 
 |  | Dépenses fiscales (en M€) | Dépenses fiscales (en M€) | Taxe | Chiffr. 2018 |
 | --- | --- | --- | --- | --- |
@@ -1750,10 +1710,8 @@ en Outre-mer : des résultats inégaux, une démarche de performance à consolid
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-#### Annexe n° 4 : Liste des sigles
-
 <!-- tableau id=p092-t205 pages=92-93 -->
-Annexe n° 4 : Liste des sigles
+- **Titre** : Annexe n° 4 : Liste des sigles
 
 |  |  |
 | --- | --- |

@@ -212,15 +212,15 @@ CP
 0
 
 <!-- tableau id=p012-t479 pages=12 -->
-P 149 P 206 P 215 Total mission
+- **Titre** : P 149 P 206 P 215 Total mission
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | AE | 3264,89 | 797,46 | 602,54 | 4664,89 |
 | CP | 3283,05 | 791,68 | 596,16 | 4670,90 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -242,10 +242,8 @@ Le budget de la mission ouvert LFI pour 2022 a été stable (+ 0,13% en AE, soit
 
 Les crédits ouverts pour chaque programme de la mission ont évolué comme suit :
 
-###### Tableau n° 1 : évolution des crédits par programme (en M€)
-
 <!-- tableau id=p013-t577 pages=13 -->
-Tableau n° 1 : évolution des crédits par programme (en M€)
+- **Titre** : Tableau n° 1 : évolution des crédits par programme (en M€)
 
 | En M€ | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | Évolution 2022/2021 › AE | Évolution 2022/2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -256,9 +254,9 @@ Tableau n° 1 : évolution des crédits par programme (en M€)
 | dont T2 | 549 | 549 | 554 | 554 | 0,91% | 0,91% |
 | Total mission | 3 026 | 3 040 | 3 030 | 3 005 | 0,13% | -1,15% |
 | dont T2 | 885 | 885 | 897 | 897 | 1,36% | 1,36% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -394,10 +392,8 @@ Les mouvements d’ouverture de crédits infra-annuels ont principalement concer
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
-###### Tableau n° 2 : de la LFI à l’exécution par programme en 2022 (en M€)
-
 <!-- tableau id=p019-t138 pages=19 -->
-Tableau n° 2 : de la LFI à l’exécution par programme en 2022 (en M€)
+- **Titre** : Tableau n° 2 : de la LFI à l’exécution par programme en 2022 (en M€)
 
 | En M€ | Programme 149 › AE | Programme 149 › CP | Programme 206 › AE | Programme 206 › CP | Programme 215 › AE | Programme 215 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -412,9 +408,9 @@ Tableau n° 2 : de la LFI à l’exécution par programme en 2022 (en M€)
 | dont Répartitions | 0,00 | 0,00 | 0,32 | 0,32 | 1,09 | 1,09 | 1,41 | 1,41 |
 | Total des crédits ouverts | 3 555,85 | 3 590,41 | 865,62 | 845,56 | 658,41 | 639,04 | 5 079,88 | 5 075,01 |
 | Crédits consommés | 3 264,89 | 3 283,05 | 797,46 | 791,68 | 602,54 | 596,16 | 4 664,89 | 4 670,90 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les évolutions les plus marquantes de la programmation résultent des deux lois de finances rectificatives (LFR) (917 M€ en AE et 939 M€ en CP). La LFR du 16 août 2022 a introduit une ouverture nette de 490 M€ en AE et CP pour faire face aux crises sectorielles (soutien à la filière porcine, épidémie d'influenza aviaire, épisodes de gel de 2022) sur les programmes 149 et 206. La LFR du 1er décembre 2022 a amplifié cette tendance avec une ouverture de crédits de 426 M€ en AE et 449 M€ en CP dans le cadre des soutiens de crise (influenza aviaire, crise en Ukraine, soutien à la filière porcine).
 
@@ -490,10 +486,8 @@ L’augmentation de la consommation provient, en premier lieu, du programme 149 
 
 #### A - Une mise sous tension du programme 149 par les aléas sanitaires et économiques
 
-###### Tableau n° 3 : évolution des crédits disponibles et consommés du programme 149 par action
-
 <!-- tableau id=p021-t205 pages=21 -->
-Tableau n° 3 : évolution des crédits disponibles et consommés du programme 149 par action
+- **Titre** : Tableau n° 3 : évolution des crédits disponibles et consommés du programme 149 par action
 
 |  | Crédits LFI | Crédits LFI | Crédits ouverts | Crédits ouverts | Crédits consommés | Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -514,9 +508,9 @@ Tableau n° 3 : évolution des crédits disponibles et consommés du programme 1
 | › Action 7 – Moyens mis en œuvre | 516,89 | 516,89 | 575,06 | 575,06 | 557,58 | 556,59 |
 | › Action 8 – Pêche et aquaculture | 47,90 | 47,91 | 116,88 | 116,89 | 99,10 | 101,89 |
 | Total | 1 774,88 | 1 764,47 | 3 555,85 | 3 590,42 | 3 264,89 | 3 283,05 |
-<!-- /tableau -->
 
-Source : MAS Note : crédits consommés avant retraitement des REJB
+- **Source** : MAS Note : crédits consommés avant retraitement des REJB
+<!-- /tableau -->
 
 L’exécution du programme 149 s’est établie à 3,28 Md€ en CP, en hausse de 0,9 Md€ par rapport à 2021, soit 38 %.
 
@@ -548,10 +542,8 @@ La consommation des AE s’est améliorée à 91,8 % (86 % en 2021) et à 91,4 %
 
 #### B - Une saturation des capacités de réponse sanitaire aux crises
 
-###### Tableau n° 4 : évolution des crédits disponibles et consommés du programme 206 par action, hors titre 2
-
 <!-- tableau id=p023-t188 pages=23 -->
-Tableau n° 4 : évolution des crédits disponibles et consommés du programme 206 par action, hors titre 2
+- **Titre** : Tableau n° 4 : évolution des crédits disponibles et consommés du programme 206 par action, hors titre 2
 
 |  | Crédits LFI | Crédits LFI | Crédits ouverts | Crédits ouverts | Crédits consommés | Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -572,9 +564,9 @@ Tableau n° 4 : évolution des crédits disponibles et consommés du programme 2
 | › | 4,91 | 4,91 | 5,10 | 5,10 | 4,64 | 4,83 |
 | › alimentaire |  |  |  |  |  |  |
 | Total | 271,01 | 268,13 | 522,14 | 502,07 | 473,68 | 467,90 |
-<!-- /tableau -->
 
-Source : MASA
+- **Source** : MASA
+<!-- /tableau -->
 
 L’exécution du programme 206, hors titre 2, s’établit à 474 M€ en AE et 468 M€ en CP, supérieure de plus de 60 % à celle de 2021 (292 M€ en AE et 289 M€ en CP). Hors titre 2, la LFI prévoyait 271 M€ en AE et 268 M€ en CP, les crédits ouverts sont supérieurs de 93 % en AE et 87 % en CP (522 M€ en AE et 502 M€ en CP).
 
@@ -589,10 +581,8 @@ Cependant, les crédits disponibles augmentés en gestion n’ont pas été cons
 
 #### C - Les dépenses des fonctions supports maitrisées malgré l’inflation
 
-###### Tableau n° 5 : évolution des crédits disponibles et consommés du programme 215 par action, hors titre 2
-
 <!-- tableau id=p024-t275 pages=24 -->
-Tableau n° 5 : évolution des crédits disponibles et consommés du programme 215 par action, hors titre 2
+- **Titre** : Tableau n° 5 : évolution des crédits disponibles et consommés du programme 215 par action, hors titre 2
 
 |  | Crédits LFI | Crédits LFI | Crédits ouverts | Crédits ouverts | Crédits consommés | Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -605,9 +595,9 @@ Tableau n° 5 : évolution des crédits disponibles et consommés du programme 2
 | › Action 3 – Moyens directions régionales | 7,36 | 7,56 | 12,62 | 14,72 | 9,98 | 11,51 |
 | › Action 4 – Moyens communs | 45,08 | 38,58 | 56,05 | 38,09 | 33,92 | 29,52 |
 | Total | 86,78 | 76,07 | 105,54 | 86,18 | 81,65 | 75,27 |
-<!-- /tableau -->
 
-Source : MASA
+- **Source** : MASA
+<!-- /tableau -->
 
 Les crédits votés en LFI ont été abondés au cours de l’année à hauteur de 19 M€ en AE et 10 M€ en CP. Les reports de 2021 ont représenté 16 M€ en AE et 7 M€ en CP. Ils ont été complétés par des fonds de concours à hauteur de 7 M€ en AE et CP au titre de l’assistance technique du Fonds européen agricole pour le développement rural (FEADER) et des études statistiques.
 
@@ -666,7 +656,7 @@ Les dépenses de personnel restent stables.
 0
 
 <!-- tableau id=p026-t328 pages=26 -->
-2017 2018 2019 2020 2021 2022
+- **Titre** : 2017 2018 2019 2020 2021 2022
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -675,9 +665,9 @@ Les dépenses de personnel restent stables.
 | Dépenses d'investissement (T5) 9,09 | 8,34 | 12,92 | 5,93 | 7,31 | 10,25 |
 | Dépenses de fonctionnement (T3) 1474,79 | 916,4 | 830,27 | 777,71 | 847,03 | 932,82 |
 | Depenses de personnel (T2) 880,41 | 862,33 | 856,83 | 859,82 | 849,55 | 844,67 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### A - Des dépenses d’intervention en hausse de 87 % du fait du plan de résilience et de la crise sanitaire
 
@@ -786,7 +776,7 @@ L’exécution budgétaire de 2022 permet d’identifier un montant de 412 M€ 
 0,00
 
 <!-- tableau id=p030-t317 pages=30 -->
-2016 2017 2018 2019 2020 2021 2022
+- **Titre** : 2016 2017 2018 2019 2020 2021 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -824,16 +814,16 @@ Les restes à payer sont donc en hausse d’un peu moins de 66 M€ une fois ret
 0,00
 
 <!-- tableau id=p031-t308 pages=31 -->
-2014 2015 2016 2017 2018 2019 2020 2021 2022
+- **Titre** : 2014 2015 2016 2017 2018 2019 2020 2021 2022
 
 |  |
 | --- |
 | P 215 64,60 57,04 54,16 53,76 47,31 39,75 39,18 35,07 41,41 |
 | P 206 42,71 44,54 50,29 59,01 57,28 54,97 57,17 60,96 66,64 |
 | P 149 1616,54 1717,58 1866,45 1837,49 1179,81 1020,92 1090,43 1073,03 1054,87 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le MASA
+- **Source** : Cour des comptes d’après le MASA
+<!-- /tableau -->
 
 ### VI - L’insuffisante caractérisation de l’impact des dépenses sur l’environnement
 
@@ -846,19 +836,17 @@ Comme pour le budget 2022, 30 % des crédits et dépenses fiscales de la mission
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 6 : part des dépenses contribuant aux six axes du budget vert
-
 <!-- tableau id=p032-t138 pages=32 -->
-Tableau n° 6 : part des dépenses contribuant aux six axes du budget vert
+- **Titre** : Tableau n° 6 : part des dépenses contribuant aux six axes du budget vert
 
 |  | Atténuation | Adaptation | Eau | Déchets | Pollutions | Biodiversité |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits et taxes affectées | 21,0 % | 29,1 % | 13,3 % | 0,1 % | 33,9 % | 27,4 % |
 | › Dépenses fiscales | 21,7 % | 21,7 % | 9,0 % | 0,0 % | 13,8 % | 18,1 % |
 | Total | 21,3 % | 26,3 % | 11,7 % | 0,1 % | 26,3 % | 23,9 % |
-<!-- /tableau -->
 
-Source : Rapport sur l’impact environnemental du budget de l’État, 2023
+- **Source** : Rapport sur l’impact environnemental du budget de l’État, 2023
+<!-- /tableau -->
 
 Dans le rapport sur l’impact environnemental du budget de l’État présenté en octobre 2022, les dépenses du PLF 2023 contribuant positivement au climat sont issues des actions 24, gestion équilibrée et durable des territoires (535 M€), et 26, gestion durable de la forêt et des filières bois (286 M€) du programme 149, ainsi que de l’ensemble des dépenses du programme 206 (655 M€) y compris les dépenses de personnel13 mais à l’exception de l’action 3, sécurité sanitaire de l’alimentation. En complément, six taxes affectées contribuent aux objectifs environnementaux, pour un total de 150 M€, la taxe finançant le FNGRA dont le produit double à 120 M€ en 2023, en représentant la majeure partie. Enfin, la contribution des dépenses fiscales est de 450 M€, à travers principalement trois dispositifs : l’exonération de taxe foncière en faveur des entreprises agricoles (105 M€), le crédit d’impôt en faveur de l’agriculture biologique (109 M€) et de la non-utilisation du glyphosate (85 M€).
 
@@ -939,10 +927,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES RELEVANT DE LA MISSION AAFAR
 
 Au total en 2022, 1,35 Md€ ont été dépensés en CP pour répondre à la crise de la grippe aviaire (378 M€), aux épisodes de gel d’avril 2021 (143 M€), à la guerre en Ukraine (532 M€) et à la crise de la filière porcine (215 M€). Ces dépenses, imputées sur le programme 149, ont été principalement gérées par FAM, à l’exception de la couverture des cotisations sociales gérées par la CCMSA (286 M€).
 
-###### Tableau n° 7 : dispositifs de crise hors COVID en 2021 et 2022 (en M€)
-
 <!-- tableau id=p037-t227 pages=37 -->
-Tableau n° 7 : dispositifs de crise hors COVID en 2021 et 2022 (en M€)
+- **Titre** : Tableau n° 7 : dispositifs de crise hors COVID en 2021 et 2022 (en M€)
 
 | Type de crise | + | Enveloppe | CP exécutés › 2021 | CP exécutés › 2022 |
 | --- | --- | --- | --- | --- |
@@ -960,9 +946,9 @@ Tableau n° 7 : dispositifs de crise hors COVID en 2021 et 2022 (en M€)
 | › | Conséquences chlordécone | 1,5 | 1,5 | 0 |
 | › | Conséquences Brexit | 120 | 0 | 28,5 |
 |  | Total | 2 785 | 122,5 | 1 347,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CBCM
+- **Source** : Cour des comptes d’après CBCM
+<!-- /tableau -->
 
 Les dispositifs de crise ont principalement été portés par l’action « Gestion de crise » du programme 149 (929 M€), les dispositifs de PEC étant couverts par l’action « Protection sociale ». Les dépenses de cette action ont progressé de 59 % entre 2021 et 2022, en raison de l’intensification des crises de 2022 et de la répercussion budgétaire de celles de 2021 en exécution 2022. Mais, comme le montre le graphique suivant, cette augmentation prolonge une tendance à l’œuvre depuis 2019, les dépenses de « gestion de crise » ayant augmenté de 105 % entre 2019 et 2020 et de 312 % entre 2020 et 2021. Alors que cette action ne représentait que 4 % des dépenses du programme 149 en 2017, ce ratio s’est établi à 31 % en 2021 et 36 % en 2022.
 
@@ -1067,17 +1053,15 @@ En dehors des SCSP, les opérateurs ont bénéficié de subventions et dotations
 
 Le produit des taxes affectées aux opérateurs de la mission, détaillées en annexe 3, s’établit à 44,9 M€, en diminution de 1,8 M€ par rapport à 2021, pour un plafond fixé en LFI 2020 à 49,2 M€.
 
-###### Tableau n° 8 : taxes affectées aux opérateurs de la mission
-
 <!-- tableau id=p042-t351 pages=42 -->
-Tableau n° 8 : taxes affectées aux opérateurs de la mission
+- **Titre** : Tableau n° 8 : taxes affectées aux opérateurs de la mission
 
 | En M€ | Exécution 2021 | Reversement Etat 2020 | Plafond LFI 2022 | Exécution 2022 prévision |
 | --- | --- | --- | --- | --- |
 | Taxes affectées | 46,7 | - | 49,2 | 44,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MASA
+- **Source** : Cour des comptes, MASA
+<!-- /tableau -->
 
 Les taxes affectées à l’ANSES ont progressé de 1 M€ par rapport à 2021 et 2020, en retrait par rapport à 2019, uniquement grâce à la hausse de la taxe liée aux dossiers de demande concernant les médicaments vétérinaires ou les établissements pharmaceutiques vétérinaires. Le produit des autres taxes n’a pas évolué.
 
@@ -1262,10 +1246,8 @@ ANNEXES
 
 51
 
-##### suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p051-t161 pages=51 -->
-suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1273,16 +1255,14 @@ suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 | 2 | (MASA et MCP) Poursuivre l’évaluation des dépenses fiscales en donnant la priorité à celles arrivant à échéance et chiffrer les dépenses fiscales pour lesquelles seul un ordre de grandeur est disponible (recommandation réitérée). | Le MASA a précisé oralement qu’aucune évaluation n’avait été réalisée en 2021. | Aucune évaluation de dépense fiscale n’a été réalisée en 2022. | Non mise en œuvre |
 | 3 | (MASA et DB) Réintroduire un indicateur mesurant la performance de la gestion des aides agricoles inscrites au programme 149. (recommandation réitérée). | Pas de réponse | L’indicateur n’a pas été réintroduit | Non mise en oeuvre |
 
-* Totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-##### taxes affectées relevant des politiques publiques financées par la mission –2021 et 2022 (en M€)
-
 <!-- tableau id=p052-t161 pages=52 -->
-taxes affectées relevant des politiques publiques financées par la mission –2021 et 2022 (en M€)
+- **Titre** : taxes affectées relevant des politiques publiques financées par la mission –2021 et 2022 (en M€)
 
 | M€ › Opérateur | M€ › Taxes affectées | 2021 › Plafond | 2021 › Exécution | 2021 › Revers. › Etat | 2022 › Plafond | 2022 › Prévision d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1303,10 +1283,8 @@ ANNEXES
 
 53
 
-##### actions financées entre 2018 et 2022 par la mission AAFAR dans le cadre du grand plan d’investissement (AE, CP en M€)
-
 <!-- tableau id=p053-t161 pages=53 -->
-actions financées entre 2018 et 2022 par la mission AAFAR dans le cadre du grand plan d’investissement (AE, CP en M€)
+- **Titre** : actions financées entre 2018 et 2022 par la mission AAFAR dans le cadre du grand plan d’investissement (AE, CP en M€)
 
 | M€ › Action | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2021 › AE | Exécution 2021 › CP | Exécution 2022 › AE | Exécution 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1330,6 +1308,6 @@ actions financées entre 2018 et 2022 par la mission AAFAR dans le cadre du gran
 | Accélérateur de PME |  |  |  |  |  | - |  |  |  |  |
 | Forêt bois | - | - |  |  | - |  |  |  |  |  |
 | Total par année | 169,0 | 253,0 | 170,0 | 216,5 | 242,5 | 175,4 | 205,0 | 179,1 | 132,7 | 145,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->

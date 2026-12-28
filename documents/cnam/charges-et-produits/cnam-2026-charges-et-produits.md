@@ -29,7 +29,6 @@ errata: []
 #### JUILLET 2025
 
 <!-- p. 2 -->
-<!-- pied-page: 1 -->
 
 ###### Introduction par le président du Conseil de la Caisse nationale de l’Assurance Maladie
 
@@ -52,7 +51,6 @@ Face à une Assemblée nationale fragmentée, j’espère que ce travail collect
 ###### Fabrice Gombert
 
 <!-- p. 3 -->
-<!-- pied-page: 2 -->
 
 ###### Introduction par le directeur général de la Caisse nationale de l’Assurance Maladie
 
@@ -85,7 +83,6 @@ Grâce aux analyses originales menées dans le cadre de ce rapport et notamment 
 ###### Thomas Fatôme
 
 <!-- p. 4 -->
-<!-- pied-page: 3 -->
 
 ###### Sommaire
 
@@ -127,7 +124,6 @@ Grâce aux analyses originales menées dans le cadre de ce rapport et notamment 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 4 -->
 
 ###### Liste des propositions
 
@@ -170,7 +166,6 @@ Grâce aux analyses originales menées dans le cadre de ce rapport et notamment 
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 5 -->
 
 <!-- sommaire -->
 - Proposition 36 : Faire connaître l’investissement public dans la santé au global (campagnes sur le coût d’un accouchement, une nuit à l’hôpital, etc.) et restituer à chaque assuré ce que l’Assurance Maladie a réellement investi pour sa consommation de soins . — p. 201
@@ -201,12 +196,10 @@ Grâce aux analyses originales menées dans le cadre de ce rapport et notamment 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 6 -->
 
 ###### 1. Se fixer une trajectoire pour rétablir la soutenabilité financière de notre système de santé en améliorant la protection contre la maladie et l’accès aux soins
 
 <!-- p. 8 -->
-<!-- pied-page: 7 -->
 
 En 2025, nous célébrons les 80 ans de la Sécurité sociale et la force de notre système d’assurance publique universelle dépend de sa capacité à garantir sa propre soutenabilité. L’Assurance Maladie est aujourd’hui face à un tournant : un déficit structurel, et qui s’aggrave, dans un contexte démographique défavorable (vieillissement de la population, explosion des pathologies chroniques) et économique incertain. Ce chapitre présente les principaux enjeux financiers à l’horizon 2030 pour l’Assurance Maladie afin de définir les contours d’une trajectoire vers un horizon économique viable pour notre système de santé.
 
@@ -254,7 +247,6 @@ Champ : branche maladie de la Sécurité sociale, tous régimes Source : commiss
 En 2020, la crise sanitaire a provoqué simultanément une forte hausse des dépenses de santé et une récession économique historique, annulant complètement les efforts de redressement de la situation financière de l’Assurance Maladie tout au long de la précédente décennie. Ce brutal effet de ciseau (accélération des dépenses et contraction des recettes) a plongé l’Assurance Maladie dans un déficit historique, s’établissant à 30,4 milliards d’euros.
 
 <!-- p. 9 -->
-<!-- pied-page: 8 -->
 
 Entre 2021 et 2023, le déficit s’est ensuite réduit en raison du rebond de l’activité économique puis de la baisse des dépenses liées à la gestion de l’épidémie de Covid : une partie de ces dépenses était en effet ponctuelle (tests, vaccins, masques, indemnités journalières, dotations exceptionnelles aux établissements de santé…) et a disparu avec la fin de la pandémie. Toutefois, une partie significative des dépenses supplémentaires décidées pendant la crise est pérenne : il s’agit de dépenses accordées dans le cadre du Ségur de la santé, en particulier des revalorisations salariales dans les établissements de santé, représentant au total environ 13,4 milliards d’euros de charges annuelles supplémentaires pour l’ensemble des branches de la Sécurité sociale1.
 
@@ -291,7 +283,6 @@ Les recettes ont été, elles, moins dynamiques. Le contexte macroéconomique a 
 \1. L’effet net sur le solde de l’Assurance Maladie est toutefois un peu réduit par le surcroît de recettes de cotisations et de la contribution sociale généralisée (CSG) induit par les revalorisations du Ségur de la santé.
 
 <!-- p. 10 -->
-<!-- pied-page: 9 -->
 
 ###### Un déficit des établissements de santé en forte dégradation en 2024 selon les premières prévisions disponibles
 
@@ -312,7 +303,6 @@ D’après la Drees3, la progression, en 2022, des charges du budget principal d
 \3. Sous la direction d’Alexandre Cazenave-Lacroutz (2024, juillet). Les établissements de santé en 2022 – Édition 2024. Panoramas de la DREES.
 
 <!-- p. 11 -->
-<!-- pied-page: 10 -->
 
 ###### La situation de la dette de l’Assurance Maladie et la charge financière de son amortissement
 
@@ -359,7 +349,6 @@ Source : Cnam
 En l’absence de mesures nouvelles en recettes ou d’une régulation de la dépense, la situation financière de l’Assurance Maladie se dégraderait. Pour permettre de dessiner les contours d’une trajectoire visant à préserver la soutenabilité de notre système de santé, il est nécessaire de projeter les dépenses et recettes de la branche à moyen terme afin d’identifier les enjeux financiers autour d’un retour à l’équilibre de notre système de santé et les leviers mobilisables.
 
 <!-- p. 12 -->
-<!-- pied-page: 11 -->
 
 ###### 1.2.1. Une évolution tendancielle des dépenses de l’Assurance Maladie à l’horizon 2030 guidée à la fois par le vieillissement de la population et la chronicisation des pathologies
 
@@ -400,7 +389,6 @@ Au regard de leur poids dans la dépense totale (91 %), l’évolution des dépe
 En particulier, la dynamique des dépenses de santé est largement portée par l’accroissement de la prévalence des maladies chroniques : 71 % de la croissance des dépenses de santé entre 2015 et 2023 s’expliquerait par la hausse des dépenses en lien avec les pathologies chroniques selon la cartographie des pathologies et des dépenses développées par la Caisse nationale de l’Assurance Maladie (Cnam). Tendanciellement, sans mesures fortes, il paraît raisonnable de considérer que cette dynamique passée des dépenses de santé va se maintenir. Entre 2019 et 2023, le vieillissement de la population a contribué pour 55 % à la hausse de la prévalence des pathologies chroniques. Or, selon les projections démographiques de l’Institut national de la statistique et des études économiques (Insee), le vieillissement de la population se poursuit à l’horizon 2030 avec, par exemple, la part des 70 ans et plus qui représenterait 17,9 % de la population contre 15,7 % aujourd’hui.
 
 <!-- p. 13 -->
-<!-- pied-page: 12 -->
 
 L’Ondam inclut également des recettes dites « atténuatives », telles que les remises conventionnelles, la clause de sauvegarde ou encore la taxe sur les organismes complémentaires. Ces recettes sont comptablement imputées en produits de la Cnam, mais viennent diminuer les dépenses de l’Ondam. Elles sont supposées ici, par convention, évoluer comme l’Ondam total, même si elles ont progressé beaucoup plus rapidement ces dernières années4. Cette hypothèse simplificatrice est sans impact sur la projection de solde5.
 
@@ -455,7 +443,6 @@ Par ailleurs, les dépenses de prestations hors champ de l’Ondam (9 % des char
 \5. La croissance très rapide des remises constatée ces dernières années s’est accompagnée d’une forte croissance des remboursements de médicaments par l’Assurance Maladie, globalement plus rapide que les autres postes de dépenses de l’Ondam. Pour simplifier l’exercice de projection à l’horizon de dix ans, on fait progresser les différentes composantes de l’Ondam au même rythme.
 
 <!-- p. 14 -->
-<!-- pied-page: 13 -->
 
 Encadré 1 : De l’objectif national des dépenses d’assurance maladie (Ondam) aux dépenses d’assurance maladie
 
@@ -512,7 +499,6 @@ CSG : contribution sociale généralisée ; CS : clause de sauvegarde ; TVA : ta
 Source : Cnam, d’après commission des comptes de la Sécurité sociale (CCSS)
 
 <!-- p. 15 -->
-<!-- pied-page: 14 -->
 
 Les projections de produits reposent sur le dernier scénario macroéconomique du gouvernement à horizon 20296, prolongé par celui du Conseil d’orientation des retraites entre 2030 et 2035. Ce cadre macroéconomique (produit intérieur brut (PIB), emploi, salaire, inflation) est complété par des hypothèses conventionnelles sur la dynamique des différentes assiettes des recettes de l’Assurance Maladie.
 
@@ -543,7 +529,6 @@ Dans le présent exercice de projection, il est fait l’hypothèse que ces exon
 \7. Annexe 4 du projet de loi de financement de la Sécurité sociale pour 2025. Disponible en ligne : https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2025/PLFSS2025_Annexe04.pdf
 
 <!-- p. 16 -->
-<!-- pied-page: 15 -->
 
 ###### 1.2.3. Une dégradation tendancielle du déficit de l’Assurance Maladie à l’horizon 2029
 
@@ -597,7 +582,6 @@ L’Assurance Maladie a déjà connu des périodes de déséquilibre financier s
 \9. Rapport à la Commission des comptes de la Sécurité sociale, Résultats 2024, Prévisions 2025. Disponible en ligne : https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2025/Rapport%20CCSS%20juin_BAT_%20avec%20couverture.pdf
 
 <!-- p. 17 -->
-<!-- pied-page: 16 -->
 
 ###### 1.3.1. Les enseignements de la décennie 2010-2019 : une stabilisation de la part de l’objectif national des dépenses d’assurance maladie dans le produit intérieur brut et des apports importants de recettes ont permis un quasi-retour à l’équilibre
 
@@ -632,7 +616,6 @@ Cnam : Caisse nationale de l’Assurance Maladie ; FSV : Fonds de solidarité vi
 Pour parvenir à ce redressement financier lors de la décennie 2010-2019, une régulation des dépenses ambitieuse a permis de contenir l’évolution moyenne de l’objectif national des dépenses d’assurance maladie (Ondam) au même rythme que celle du produit intérieur brut (PIB). Ainsi, durant cette période, les dépenses du champ de l’Ondam ont vu leur part dans le PIB en valeur rester stable, autour de 8,2 %.
 
 <!-- p. 18 -->
-<!-- pied-page: 17 -->
 
 Figure 10 : Évolution comparée des taux d’évolution du produit intérieur brut (PIB) en valeur, de l’objectif national des
 
@@ -699,7 +682,6 @@ En parallèle de ces mesures d’efficience, des accords pluriannuels avec certa
 La régulation s’est appuyée également sur des objectifs très ambitieux concernant la dépense de médicaments à travers un ensemble de leviers mobilisant des mesures de maîtrise des volumes, de baisses de prix ainsi qu’un renforcement des outils de contrôle prix-volume : enveloppe W pour les nouveaux traitements contre l’hépatite C, renforcement de la clause de sauvegarde (taux L qui a succédé en 2014 au taux K, dispositif historiquement peu contraignant), encadrement des tarifs en période d’autorisation temporaire d’utilisation (ATU). Cette politique volontariste a été très efficace et, entre 2011 et 2019, la croissance des remboursements de médicaments a été limitée à 0,6 % par an en moyenne, alors même que cette période a enregistré une accélération importante des innovations (par exemple, les traitements contre le virus de l’hépatite C – VHC) accompagnée d’une pression à la hausse sur les tarifs revendiqués par les Entreprises du médicament (Leem).
 
 <!-- p. 19 -->
-<!-- pied-page: 18 -->
 
 L’ensemble de cette régulation a permis de faire de la France le pays de l’Organisation de coopération et de développement économiques (OCDE) qui a connu l’évolution la plus faible de ses dépenses de santé entre 2015 et 2019. Ainsi, d’après les données de l’OCDE, les dépenses de santé par tête ont évolué de 0,7 % en France sur la période 2015-2019 contre 3,4 % en moyenne en Europe (2,8 % en Allemagne). Cette croissance a été largement supérieure dans les trois années suivantes puisque, d’après ces données, les dépenses de santé par tête ont crû de 2,2 % en moyenne par an en France, restant toutefois en retrait par rapport à la moyenne européenne (3,6 %).
 
@@ -874,7 +856,6 @@ Ces efforts sans précédent de maîtrise des dépenses de santé ont été tout
 Si des gains ont été constatés en début de période sur les recettes sur revenus d’activité (hausse de taux ou élargissement d’assiette, notamment contribution sociale généralisée – CSG), cette assiette n’a ensuite que peu été utilisée comme levier d’apport de recettes nouvelles à l’Assurance Maladie. Globalement, les compensations reçues de l’État, nettes des transferts de recettes internes à la Sécurité sociale, ont permis de quasi neutraliser à court terme l’impact financier cumulé des mesures. L’Assurance Maladie a enfin bénéficié d’environ 0,8 milliard d’euros de produits exceptionnels et de 0,9 milliard d’euros de hausse de taux de cotisation symétrique à la baisse du taux de cotisation AT/MP (accident du travail/maladie professionnelle). En revanche, les produits de la Cnam ont pâti de la modulation des taux de CSG remplacement en 2019 (mesures d’urgence économique et sociale, 1,5 milliard d’euros).
 
 <!-- p. 20 -->
-<!-- pied-page: 19 -->
 
 ###### 1.3.2. Maintenir les atouts du système de santé, répondre à de nouveaux défis tout en définissant une trajectoire de retour à l’équilibre
 
@@ -893,12 +874,10 @@ Source : Organisation de coopération et de développement économiques (OCDE)
 \10. La parité de pouvoir d’achat (PPA) est un taux de conversion monétaire qui permet d’exprimer dans une unité commune les pouvoirs d’achat des différentes monnaies. Ce taux exprime le rapport entre la quantité d’unités monétaires nécessaire dans des pays différents pour se procurer le même « panier » de biens et de services.
 
 <!-- p. 21 -->
-<!-- pied-page: 20 -->
 
 ###### 2. La prévention, la bataille de la décennie
 
 <!-- p. 22 -->
-<!-- pied-page: 21 -->
 
 Confronté à un défi inédit de soutenabilité, le système de santé doit fortement accélérer le développement de la prévention, approche indispensable pour garantir durablement la qualité de vie des assurés et maîtriser la hausse des dépenses de santé. La transition démographique et épidémiologique implique en effet une mutation profonde des enjeux de santé en France comme dans l’ensemble des pays à revenus élevés, où la prévalence des maladies chroniques croît de façon soutenue avec le vieillissement de la population et l’évolution des modes de vie.
 
@@ -915,7 +894,6 @@ Faisant de la prévention la grande cause transversale à l’ensemble de sa str
 \11. Drees, Études et Résultats, décembre 2024, no 1323.
 
 <!-- p. 23 -->
-<!-- pied-page: 22 -->
 
 ###### 2.1. Mobiliser l’ensemble des acteurs de la santé pour faire de la prévention une grande cause décennale
 
@@ -934,7 +912,6 @@ Figure 13 : Répartition des dépenses de prévention, par financeur et par sect
 Source : Direction de la recherche, des études, de l’évaluation et des statistiques (Drees)
 
 <!-- p. 24 -->
-<!-- pied-page: 23 -->
 
 En parallèle de ces dépenses de prévention institutionnelle, les organismes de complémentaire santé jouent un rôle croissant dans le champ de la prévention dite non institutionnelle. Les organismes interviennent principalement en menant des actions de sensibilisation auprès de leurs adhérents et en proposant, via leurs contrats, des garanties couvrant des postes de soins partiellement ou non pris en charge par l’assurance maladie obligatoire (AMO). Ils mettent aussi en place des campagnes ciblées sur des thématiques variées, telles que les risques routiers, les troubles auditifs, le vieillissement ou encore les maladies cardiovasculaires. Toutefois, les initiatives portées par l’assurance maladie complémentaire (AMC) demeurent aujourd’hui mal documentées, en l’absence de données centralisées et exhaustives concernant leur ampleur, tant en nombre qu’en montants financiers mobilisés. Leur impact semble néanmoins plus marqué dans le cadre des contrats collectifs souscrits en entreprise, comparativement aux contrats individuels.
 
@@ -949,7 +926,6 @@ D’autres acteurs importants interviennent dans le champ de la prévention et d
 Dans ce contexte, il importe de veiller à garantir un niveau élevé de coordination des acteurs impliqués en faveur de la prévention, autour de priorités stratégiques clairement identifiées, et en assurant une synergie d’actions de nature à favoriser une progression de l’adhésion aux dispositifs de prévention. Pour s’en assurer, l’Assurance Maladie propose donc d’installer une gouvernance de la prévention en santé, couvrant les dépistages et la vaccination, et permettant la coordination nationale et locale des financeurs et acteurs mobilisés en faveur de la prévention. Cette coordination prendrait la forme d’une coalition de financeurs du système de santé réunie tous les deux ans pour piloter la gouvernance stratégique et le déploiement opérationnel des programmes de prévention, en mobilisant les différents outils et canaux propres aux assureurs publics et privés au service des priorités de santé publique.
 
 <!-- p. 25 -->
-<!-- pied-page: 24 -->
 
 ###### 2.1.2. Développer le rôle des entreprises dans le cadre de la prévention
 
@@ -984,7 +960,6 @@ Le milieu de l’entreprise est un relais intéressant pour la réduction du ris
 Il repose actuellement sur quatre catégories de professionnels de santé : médecins (toutes spécialités) ; sages-femmes, pharmaciens, infirmiers. En 2024, un total de 60 882 bilans a été facturé à l’Assurance Maladie, en nette hausse au cours du second semestre, ce qui reste marginal par rapport à la population cible visée. En amont du bilan, un autoquestionnaire est mis à disposition. Cet autoquestionnaire a, lui, eu un succès important avec plus de 430 000 questionnaires complétés réalisés à tous les âges clés (Figure 14).
 
 <!-- p. 26 -->
-<!-- pied-page: 25 -->
 
 Figure 14 : Nombre total d’autoquestionnaires complétés sur Mon espace santé, par tranche d’âge, entre janvier et
 
@@ -1001,7 +976,6 @@ Le dépistage des troubles visuels, du langage, de la communication et des troub
 \12. C. Maillart, « Le trouble développemental du langage, un enjeu de santé publique… Quels défis pour les orthophonistes ? », Orbi, nov. 2023. C. Maillart. « Introduction. Le trouble développemental du langage : enjeux actuels », Enfance, 1(1), 2022, p. 5-23. Disponible en ligne : https://shs.cairn.info/revue-enfance-2022-1-page-5?lang=fr neurodéveloppement et orienter rapidement les enfants le nécessitant vers un parcours de soins (médecin traitant, soins optiques et auditifs, orthophonie, psychomotricité, etc.) et ainsi limiter durablement les inégalités sociales de santé. En sus de ces actions de dépistage, c’est bien tout l’arsenal de la promotion en santé qui doit être déployé auprès des enfants en bas âge (hygiène, alimentation, activité physique, intégrité du corps, sommeil, etc.).
 
 <!-- p. 27 -->
-<!-- pied-page: 26 -->
 
 Plusieurs actions sont déjà organisées par la puissance publique afin de favoriser le dépistage chez les enfants, à l’instar du bilan de santé obligatoire entre 3 et 4 ans effectué à l’école par les services de la protection maternelle et infantile (PMI) et de la visite médicale réalisée entre 5 et 6 ans par la médecine scolaire pour déceler d’éventuels troubles de l’apprentissage. Depuis 2021, l’Assurance Maladie déploie en collaboration avec l’Éducation nationale et les représentants des orthophonistes, des orthoptistes et des masseurs-kinésithérapeutes des actions de prévention des troubles visuels, du langage et du rachis dans 50 départements pilotes (année 2024-2025) pour près de 20 000 enfants ayant bénéficié d’une action de repérage en 2023-2024. Environ un tiers des enfants dépistés présentaient un trouble à corriger. Cette action permet une prise en charge précoce de ces troubles : 63 % des enfants dépistés avec une anomalie visuelle ont bénéficié de soins spécifiques un an après le dépistage, 55 % dans le cas de troubles du langage et 51 % pour les troubles du rachis.
 
@@ -1022,7 +996,6 @@ Les vaccinations obligatoires du nourrisson atteignent en quasi-totalité les ob
 \14. Situation de la rougeole au 14 mars 2025. Bulletin. Édition nationale. Saint-Maurice : Santé publique France, 6 p. Mars 2025. Directrice de publication : Caroline Semaille.
 
 <!-- p. 28 -->
-<!-- pied-page: 27 -->
 
 baisser substantiellement les vagues d’hospitalisations infantiles lors de la période hivernale – de l’ordre de 5 800 hospitalisations évitées pour l’hiver 2023-202415.
 
@@ -1033,7 +1006,7 @@ En effet, depuis l’avis rendu par le groupe consultatif stratégique d’exper
 Les couvertures vaccinales chez l’adulte restent également insuffisantes, notamment pour la grippe et le Covid-19 avec des taux en diminution ces dernières années, aussi bien chez les personnes de moins de 65 ans à risque (25,4 % en 2023-2024) que chez les personnes âgées de 65 ans et plus (54,0 % en 2023-2024). En France, le taux de couverture de la vaccination contre la grippe chez les 65-85 ans apparaît en retrait, la moyenne européenne étant de 75 %. Les couvertures vaccinales sont également faibles chez certains groupes de population particulièrement vulnérables : femmes enceintes (coqueluche, grippe, Covid-19, virus respiratoire syncytial – VRS), personnes âgées (grippe, Covid-19, pneumocoque, zona, VRS).
 
 <!-- tableau id=p028-t438 pages=28 -->
-Tableau 1 : Taux de couverture vaccinale contre la grippe saisonnière chez les personnes âgées, en 2024
+- **Titre** : Tableau 1 : Taux de couverture vaccinale contre la grippe saisonnière chez les personnes âgées, en 2024
 
 | France | Italie | Espagne | Royaume- Uni | Danemark | Portugal |
 | --- | --- | --- | --- | --- | --- |
@@ -1055,7 +1028,6 @@ Les couvertures vaccinales peuvent être également faibles dans certaines struc
 \17. Wu S, Ploner A, Astorga Alsina AM, Deng Y, Ask Schollin L, Lei J. Effectiveness of quadrivalent human papillomavirus vaccination against high-grade cervical lesions by age and doses: a population-based cohort study. Lancet Reg Health Eur. 2025 Jan 5;49:101178. doi: 10.1016/j.lanepe.2024.101178. PMID : 39989876; PMCID : PMC11846428.
 
 <!-- p. 29 -->
-<!-- pied-page: 28 -->
 
 Tableau 2 : Synthèse des couvertures vaccinales contre la grippe des résidents et professionnels par type d’établissement ou
 
@@ -1086,7 +1058,6 @@ Pour lever les freins identifiés et améliorer les taux de couverture vaccinale
 \22. En effet, les Ehpad avec pharmacie à usage intérieur (PUI) financent directement l’acquisition de doses de vaccins.
 
 <!-- p. 30 -->
-<!-- pied-page: 29 -->
 
 Encadré 3 : Vaccination contre le zona des personnes âgées
 
@@ -1125,14 +1096,13 @@ Certains freins sont également spécifiques à chaque dépistage, inhérents au
 \24. Direction interministérielle de la transformation publique. (Juin 2023). Dépistage du cancer du sein – Passer de l’intention à l’action. https://www.modernisation.gouv.fr/files/2023-09/Rapport%20Mon%20Espace%20santé%20-%20Dépistage%20du%20cancer%20du%20sein.pdf suggère que les femmes ne sous-estiment pas la probabilité d’avoir un cancer, mais plutôt l’efficacité d’un dépistage précoce sur leurs chances de survie, la génétique étant vue comme le principal facteur de risque de cancers. Le dépistage organisé du cancer du col de l’utérus souffre lui de représentations proches de celles du dépistage organisé du cancer du sein (DOCS), dont la peur de l’examen en raison de son caractère invasif ou d’une mauvaise expérience antérieure. Le suivi médical ou gynécologique constitue un déterminant important pour ce dépistage, notamment pour les femmes sans couverture médicale complémentaire. Par ailleurs, le lien entre défavorisation sociale et risque de cancer du col de l’utérus est particulièrement marqué. La perception du risque diminue avec l’âge, exposant particulièrement les femmes de plus de 60 ans.
 
 <!-- p. 31 -->
-<!-- pied-page: 30 -->
 
 ###### Les invitations aux dépistages : l’Assurance Maladie pleinement mobilisée depuis la reprise des envois
 
 Conformément aux orientations prises par les pouvoirs publics dans le cadre de la feuille de route 2021-2025 de la stratégie décennale de lutte contre le cancer, la reprise des invitations aux trois dépistages organisés des cancers du sein, du colon et du col de l’utérus est effective depuis janvier 2024. En 2024, 28 millions d’invitations (papier et dématérialisées) ont ainsi été adressées par l’Assurance Maladie aux assurés, 13,7 millions de premières relances et 4 millions de secondes relances, dont 1,2 million avec kit adressé au domicile des assurés.
 
 <!-- tableau id=p031-t284 pages=31 -->
-Tableau 3 : Invitations et relances envoyées par dépistage organisé, en 2024
+- **Titre** : Tableau 3 : Invitations et relances envoyées par dépistage organisé, en 2024
 
 |  | Cancer du sein (DOCS) | Cancer du côlon (DOCCR) | Cancer du col de l’utérus (DOCCU) |
 | --- | --- | --- | --- |
@@ -1154,7 +1124,6 @@ Depuis janvier 2024, le dispositif de dépistage du cancer du col de l’utérus
 \25. Pour le DOCCR, l’édition de l’invitation n’est pas disponible sur amelipro car elle n’est pas nécessaire à l’obtention d’un kit de dépistage.
 
 <!-- p. 32 -->
-<!-- pied-page: 31 -->
 
 Figure 15 : Nombre de kits remis par les pharmaciens d’officine en 2023 et 2024
 
@@ -1179,7 +1148,6 @@ En ce qui concerne le dépistage du cancer colorectal, l’examen de diagnostic 
 \26. Source : Cnam peuvent être facturés par certains praticiens, créant ainsi une inégalité d’accès. Cette situation est d’autant plus problématique que le dépistage du cancer colorectal s’inscrit dans une politique de santé publique visant à réduire la mortalité par une détection précoce accessible à tous. Certains actes de coloscopie font l’objet d’importants dépassements d’honoraires, qui croissent tendanciellement. Tel est le cas pour les actes d’exérèse d’un à trois polypes de moins de 1 cm de diamètre par coloscopie totale (HHFE00210 ; 18 millions d’euros de dépassements d’honoraires en 2024, soit un dépassement moyen de 56 euros par acte), pour les coloscopies totales avec franchissement de l’orifice iléocolique (HHQE00210 ; 13 millions d’euros de dépassements en 2024, soit un dépassement par acte de 59 euros) et pour celles avec visualisation du bas-fond cæcal sans franchissement de l’orifice iléocolique (HHQE00510 ; 16 millions d’euros de dépassements en 2024, soit un dépassement moyen par acte de 44 euros). Ces actes sont fréquemment associés à d’autres (respectivement 46 %, 56 % et 48 %), lesquels peuvent également faire l’objet d’un dépassement d’honoraires. À ce titre, les actes d’anesthésie associés font également l’objet de dépassements (respectivement 12 millions, 9 millions et 12 millions d’euros).
 
 <!-- p. 33 -->
-<!-- pied-page: 32 -->
 
 L’interdiction des dépassements d’honoraires pour les actes en lien avec les dépistages organisés, notamment la mammographie et les échographies qui peuvent être associées et la coloscopie en lien avec le dépistage organisé, permettrait de lever un frein financier important et de garantir la continuité entre le test de dépistage et l’examen diagnostique, dans un cadre tarifaire transparent et solidaire.
 
@@ -1204,7 +1172,6 @@ Parallèlement, après plusieurs mois de fonctionnement, le protocole des campag
 \27. Trouver un radiologue agréé pour le dépistage organisé des cancers du sein, ameli. https://radiologuesdepistage.ameli.fr/
 
 <!-- p. 34 -->
-<!-- pied-page: 33 -->
 
 Moselle) qui accompagnent dorénavant les assurés à la commande du kit de dépistage, sous la supervision d’un pharmacien-conseil spécifiquement formé. Dans le cas où l’éligibilité serait confirmée, le téléconseiller commande en ligne un kit de dépistage qui sera directement adressé au domicile de l’assuré. Il est attendu que la mise à disposition immédiate du kit de dépistage auprès de l’assuré, sans action complémentaire requise, facilite la participation de la population ciblée. Ces nouvelles modalités de remise contribuent à l’accélération du dispositif d’« aller vers » des programmes de dépistages organisés et s’inscrivent dans un objectif de réduction des inégalités en santé avec une attention particulière aux personnes en situation de vulnérabilité.
 
@@ -1225,7 +1192,6 @@ Concernant la maladie rénale chronique (MRC), également souvent asymptomatique
 Par ailleurs, l’Assurance Maladie soutient la réévaluation par la Haute Autorité de santé (HAS) de la stratégie de dépistage du diabète. Dans un contexte d’augmentation constante de la population à risque, il pourrait apparaître légitime d’adopter une approche plus systématique du dépistage à partir de 45 ans. Une telle orientation renforcerait la lisibilité de la politique de prévention et permettrait une mise en œuvre facilitée d’une stratégie d’« aller vers » les assurés concernés.
 
 <!-- p. 35 -->
-<!-- pied-page: 34 -->
 
 Enfin, l’amélioration du dépistage et de la prise en charge de l’hypertension artérielle (HTA) constitue un des axes majeurs de la refonte du parcours « MCVA », dont l’objectif est de mettre en place une approche globale du risque cardiovasculaire. L’HTA concerne 17 millions de patients28 (soit une prévalence d’un tiers chez les adultes) et son dépistage demeure nettement perfectible. En dépit des mesures régulières de pression artérielle (PA) réalisées par les médecins, l’étude Esteban a mis en évidence qu’en France, malgré des mesures régulières de la PA, seul un hypertendu sur deux avait connaissance de son hypertension29. De même, 22 % des HTA non traitées sont de grade 2 ou 3. Or, cette situation contraste avec la fréquence des mesures de PA (84 % de la population déclare en avoir eu une dans l’année30), mais peut s’expliquer par une tendance à banaliser les niveaux de pression artérielle supérieurs à la normale (93 % des patients émettent des réserves lors de la prescription d’un traitement antihypertenseur31).
 
@@ -1252,7 +1218,6 @@ Mon espace santé (MES), carnet de santé numérique de chaque assuré, est l’
 \32. Know your numbers!. Blood Pressure UK. https://www.bloodpressureuk.org/know-your-numbers/, https://www.nhs.uk/tests-and-treatments/nhs-health-check/ aujourd’hui enregistrés sont les comptes rendus d’examens de biologie (43 %), les prescriptions de médicaments (22 %) et les comptes rendus d’imagerie médicale (8 %). Grâce à Mon espace santé, chacun peut participer activement à son parcours de soins et améliorer sa prise en charge en favorisant l’information de ses professionnels de santé. Mon espace santé devient progressivement une solution numérique centrale dans le suivi quotidien de l’état de santé des assurés : chaque mois, 500 000 d’entre eux activent leur compte.
 
 <!-- p. 36 -->
-<!-- pied-page: 35 -->
 
 Mon espace santé propose d’ores et déjà un premier étage de prévention : carnet de vaccination connecté, autosuivi de ses mesures (adapté pour les enfants avec les courbes de poids et de croissance), messages de prévention ciblés selon l’âge et le sexe. Mon espace santé permet donc déjà de centraliser les informations médicales de l’usager. Les professionnels de santé peuvent consulter la synthèse de ces informations, les documents disponibles (ordonnances, comptes rendus d’hospitalisation, lettres de liaison, etc.) ainsi que les vaccinations réalisées. Ils disposent donc d’informations pour identifier un besoin de prévention spécifique pour chaque patient.
 
@@ -1277,7 +1242,6 @@ La mise en place d’un tableau de bord de prévention personnalisé à destinat
 -Un espace Prévention, dans lequel les assurés peuvent retrouver des contenus adaptés à leur profil ou à celui de leur enfant (âge et sexe), est également proposé. La mobilisation des données de l’Assurance Maladie permettrait d’adresser des messages beaucoup plus ciblés et pertinents.
 
 <!-- p. 37 -->
-<!-- pied-page: 36 -->
 
 ###### Aller vers la personnalisation des dépistages et des suivis
 
@@ -1298,7 +1262,6 @@ Ce chapitre examine successivement, pour chacun de ces facteurs de risque, la si
 \34. Pour le cancer colorectal : antécédent personnel ou familial d’adénome (parent au premier degré) ou de cancer colorectal, antécédent personnel de maladie inflammatoire chronique de l’intestin (Mici : Maladie de Crohn ou Rectocolite Hémorragique), polypose adénomateuse familiale (PAF) ou syndrome de Lynch (risque très élevé).
 
 <!-- p. 38 -->
-<!-- pied-page: 37 -->
 
 ###### 2.3.1. Face aux effets massifs du tabac sur la santé, l’impérative nécessité de renouveler nos efforts : les principales actions pour lutter contre le tabagisme
 
@@ -1327,7 +1290,6 @@ Exemples d’impacts des mesures mises en place en France :
 \35. Quelles sont les conséquences du tabagisme sur la santé ?. Santé publique France. https://www.santepubliquefrance.fr/determinants-de-sante/tabac/articles/quelles-sont-les-consequences-du-tabagisme-sur-la-sante#:~:text=Le%20plus%20connu%20est%20le,tabac%20et%20de%20l%27alcool
 
 <!-- p. 39 -->
-<!-- pied-page: 38 -->
 
 L’augmentation du prix du paquet de cigarettes de l’ordre de 42 % entre 2016 et 202036 par les pouvoirs publics constitue une mesure efficace qui a contribué progressivement à la réduction de la consommation de tabac37. Les différentes études économiques étudiant l’élasticité-prix du tabagisme sur les prix font état d’une élasticité-prix de - 0,6, c’est-à-dire qu’une hausse de 10 % du prix du tabac entraînerait une baisse de 6 % de la demande. Ce prix contribue aussi à la baisse de l’entrée dans le tabagisme des plus jeunes. Des exemples internationaux appuient ces constats : en Australie, le prix du paquet est supérieur à 25 dollars australiens (environ 15 euros) et le taux de fumeurs adultes est inférieur à 12 %.
 
@@ -1360,7 +1322,6 @@ Pour renforcer l’application de la loi du 24 juillet 2003 interdisant la vente
 \40. Brissot A, Le Nézet O, Spilka S. Focus. L’usage de tabac chez les jeunes de 17 ans : résultats de l’enquête Escapad. Bull Épidémiol Hebd. 2023;(9-10):166-9.
 
 <!-- p. 40 -->
-<!-- pied-page: 39 -->
 
 vente de tabac à un mineur. Concrètement, l’Assurance Maladie propose l’amplification des contrôles de type « clients mystères », associés à des sanctions renforcées et en partenariat avec des associations de patients telles qu’Association Addictions France.
 
@@ -1389,7 +1350,6 @@ La loi du 10 janvier 1991 (loi Évin) encadre par ailleurs strictement la public
 \42. Mission d’évaluation et de contrôle de la sécurité sociale (MECSS) du Sénat, citée par Elisabeth Doineau et Cathy Ponceau-Poly, sénatrices, dans le rapport d’information sénatorial La fiscalité comportementale en santé : stop ou encore ?, déposé le 29 mai 2024.
 
 <!-- p. 41 -->
-<!-- pied-page: 40 -->
 
 ###### 2.3.3. Soutenir une alimentation saine et durable et l’activité physique en renforçant la réglementation applicable à la publicité, en élargissant le champ du Nutri-Score et en introduisant une fiscalité plus incitative
 
@@ -1416,7 +1376,6 @@ Dans le cadre de son engagement en faveur de la transition écologique, l’Assu
 \45. Étude PEPS'PE : priorisation des effets sanitaires à surveiller dans le cadre du programme de surveillance en lien avec les perturbateurs endocriniens. Résultats. Saint-Maurice : Santé publique France, 2023. 73 p. www.santepubliquefrance.fr
 
 <!-- p. 42 -->
-<!-- pied-page: 41 -->
 
 ###### Les leviers de communication pour des comportements favorables à une alimentation saine et durable et par une meilleure information du public
 
@@ -1451,7 +1410,6 @@ Plusieurs pays de l’OCDE ont développé des taxes sur les aliments à faible 
 \52. La consommation d’édulcorants (promus comme des alternatives saines au sucre) est associée à un surrisque global de maladies cardiovasculaires, et cérébrovasculaires, selon de nouveaux travaux issus de la cohorte française NutriNet-Santé, publiés dans The British Medical Journal (BMJ 2022; 378 doi : https://doi.org/10.1136/bmj-2022-071204). Entre autres, la consommation d’aspartame (E951) était associée à une augmentation du risque d’événements cérébrovasculaires de 17 %, celle d’acésulfame de potassium (E950) et de sucralose (E955) à un risque de maladie coronarienne supérieur de 40 % et 30 %. Une consommation importante d’édulcorants, en particulier d’aspartame et d’acésulfame-K, est associée à un risque accru de cancers dans la cohorte française NutriNet-Santé. https://www.apmnews.com/story.php?uid=0&objet=375093
 
 <!-- p. 43 -->
-<!-- pied-page: 42 -->
 
 Tableau 4 : Pays de l’Organisation de coopération et de développement économiques (OCDE) ayant développé des taxes sur les
 
@@ -1488,7 +1446,6 @@ L’évolution récente de la législation européenne54 autorise le recours à 
 \54. Voir la directive 2006/112/CE modifiée par la directive 2022/542, annexe III point 16. https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32022L0542
 
 <!-- p. 44 -->
-<!-- pied-page: 43 -->
 
 L’application d’un taux réduit permettrait par exemple de distinguer les produits issus d’une agriculture durable et labellisée comme telle, en les rendant plus accessibles. D’un point de vue économique, un tel soutien aux produits labellisés est d’autant plus pertinent que le non-recours aux entrants chimiques peut pour certains produits contribuer à en augmenter le prix, compte tenu des coûts associés tels que le désherbage manuel. La modulation des taux de TVA contribuerait ainsi à orienter la consommation vers des produits favorables à la santé en compensant les surcoûts associés aux produits labellisés.
 
@@ -1517,7 +1474,6 @@ Dans la suite de ces études, des expérimentations mises en œuvre et soutenant
 ###### Proposition 2 : Faire progresser les dépistages du cancer
 
 <!-- p. 45 -->
-<!-- pied-page: 44 -->
 
 -Interdire les dépassements d’honoraires pour les actes en lien avec les dépistages organisés (mammographie, échographie et coloscopie…). - Élargir les compétences de certains professionnels de santé pour une plus large mobilisation dans la promotion des dépistages organisés, en ouvrant la possibilité de remettre le kit de dépistage du cancer colorectal aux infirmiers, aux biologistes et aux sages-femmes.
 
@@ -1550,12 +1506,10 @@ Proposition 8 : À taux de prélèvement obligatoire constant, repenser la fisca
 -À rendement constant, redéfinir les taux de taxe sur la valeur ajoutée (TVA) sur plusieurs catégories de produits pour inciter à une consommation de produits sains et durables et à la pratique d’une activité physique. - À taux de prélèvement obligatoire constant, renforcer et élargir progressivement les taxes comportementales (à mesure que leur rendement à assiette et taux constants baisse du fait de leur efficacité), afin de rendre les produits les plus nocifs pour la santé moins attractifs pour les consommateurs (sucre ajouté et produits alimentaires ultra-transformés, nitrites additifs, perturbateurs endocriniens (notamment le phtalate), boissons sucrées, tabac, alcool).
 
 <!-- p. 46 -->
-<!-- pied-page: 45 -->
 
 ### 3. Parcours de soins et qualité de la prise en charge : les évolutions structurantes nécessaires de notre système de santé
 
 <!-- p. 47 -->
-<!-- pied-page: 46 -->
 
 ###### 3.1. Une coordination ville-hôpital rénovée au service des patients les plus fragiles
 
@@ -1576,7 +1530,6 @@ Par ailleurs, en complément de ces orientations relatives aux soins programmés
 La baisse de la démographie médicale des médecins généralistes (hors médecins à expertise particulière – MEP) observée depuis plus de dix ans, conjuguée à la hausse de la population française, conduit à une baisse continue de la densité de médecins généralistes sur le territoire. Entre 2013 et 2023, on dénombre ainsi près de 2 000 médecins généralistes en moins pour une population qui progresse dans le même temps de 2,6 millions. La densité est ainsi passée de 82 médecins généralistes pour 100 000 habitants en 2013 à 76 en 2023. Pour parvenir à définir précisément les besoins pour chaque catégorie de professionnels (médecins par spécialité, infirmiers, dentistes, etc.) compte tenu de l’évolution démographique, de l’évolution des compétences, des organisations de travail, et des choix de carrière, il est nécessaire de se doter d’outils de planification de l’offre de soins pour également rétroagir sur les places d’université et en centre de formation, mais aussi anticiper les possibles évolutions des conditions d’installation des professionnels de santé et les outils de régulation possiblement mobilisables.
 
 <!-- p. 48 -->
-<!-- pied-page: 47 -->
 
 Dès aujourd’hui et malgré les efforts des médecins généralistes installés qui augmentent leur patientèle médecin traitant, la baisse de leur nombre et ainsi que celle des installations sont source de difficultés pour les patients en recherche d’un médecin traitant, en particulier les plus fragiles. Après une stagnation autour de 10 %, une hausse du taux de patients sans médecin traitant a été observée en 2020. Début 2023, le gouvernement a ainsi mandaté l’Assurance Maladie pour construire un plan d’action afin d’aider les patients en ALD qui n’ont pas déclaré de médecin traitant à en retrouver un. Un an après le lancement de ce plan, qui a fortement mobilisé les caisses primaires d’assurance maladie (CPAM) et les communautés professionnelles territoriales de santé (CPTS), la courbe du taux de patients sans médecin traitant s’est inversée : entre décembre 2022 et décembre 2024, la part des patients en ALD sans médecin traitant a baissé de 0,6 point dans la population générale et de 0,8 point chez les patients en ALD.
 
@@ -1599,7 +1552,6 @@ Les patients n’ayant pas de médecin traitant parviennent toutefois dans l’i
 \55. Délai observé sur 22 mois, soit la période maximale de données disponibles au moment de l’étude.
 
 <!-- p. 49 -->
-<!-- pied-page: 48 -->
 
 médecin traitant ont en moyenne 3,8 actes par an avec un médecin contre 6,5 actes pour les patients avec un médecin traitant, soit un recours de 47 % inférieur ; cet écart se réduit néanmoins à 33 % pour les ALD.
 
@@ -1616,7 +1568,6 @@ Champ : patients ayant retrouvé un médecin traitant entre janvier 2023 et octo
 Source : Cnam
 
 <!-- p. 50 -->
-<!-- pied-page: 49 -->
 
 Tableau 6 : Absence de recours à un médecin (libéral ou centre de santé) chez les patients en affection de longue durée (ALD),
 
@@ -1645,14 +1596,13 @@ Source : Cnam (DCIR)
 En ce qui concerne le recours hospitalier, bien que les patients en ALD sans recours en ville soient moins hospitalisés en médecine, chirurgie, obstétrique (MCO) que ceux avec recours, on s’aperçoit que leurs séjours sont plus sévères. Leurs hospitalisations sont plus longues (neuf jours contre sept) et davantage prises en charge en hospitalisation complète (70 % contre 55 %). On observe également pour eux une part de séjours en soins critiques plus importante (8,1 % des séjours contre 7,7 % chez les patients avec recours en ville) et notamment en réanimation (2,2 % contre 1,6 %). Enfin, ils ont un recours plus important à l’urgence que ce séjour soit ou non suivi d’hospitalisation (2,5 contre 1,8) ou avec une hospitalisation à la suite (36,1 % d’entrée par les urgences contre 11,8 % chez les patients avec recours) ; ce qui laisse à penser qu’il s’agit justement de l’une de leurs solutions de recours aux soins. Par ailleurs, quand ces patients sortent, ils rentrent moins à domicile (75 % contre 94 %) que les autres, mais plus en direction d’autres unités de soins, et notamment en psychiatrie (7,3 % contre 0,8 %). Les décès lors de l’hospitalisation sont bien plus élevés dans la population sans recours en ville : 3,9 % contre 0,1 %.
 
 <!-- p. 51 -->
-<!-- pied-page: 50 -->
 
 Les catégories majeures de diagnostics de recours de ces patients sont « Maladies et troubles mentaux » (15,4 % des séjours des patients sans recours contre 3,1 % chez les patients avec recours), « Affections de l’appareil respiratoire » (13,5 % contre 6,9 %), « Troubles mentaux organiques liés à l’absorption de drogues ou induits par celles-ci » (6,7 % contre 2,3 %), et « Affections du système nerveux » (11,2 % contre 7,7 %).
 
 Tableau 7 : Comparaison des hospitalisations en médecine, chirurgie, obstétrique (MCO) des patients avec ou sans médecin
 
 <!-- tableau id=p051-t164 pages=51 -->
-traitant (MT) et des patients avec ou sans affection de longue durée (ALD), en 2023
+- **Titre** : traitant (MT) et des patients avec ou sans affection de longue durée (ALD), en 2023
 
 |  | Patients NON ALD ac MT (n=5 264 015 patients) | Patients NON ALD ss MT (n=564 450 patients) | Patients ALD ac MT (n=4 491 978 patients) | Patients ALD ss MT (n=193 177 patients) |
 | --- | --- | --- | --- | --- |
@@ -1683,7 +1633,7 @@ Alors que les patients avec recours en ville ou en ACE sont plus souvent hospita
 Tableau 8 : Comparaison des hospitalisations en psychiatrie des patients avec ou sans médecin traitant (MT) et des patients
 
 <!-- tableau id=p051-t521 pages=51 -->
-avec ou sans affection de longue durée (ALD), en 2023
+- **Titre** : avec ou sans affection de longue durée (ALD), en 2023
 
 |  | Patients NON ALD ac MT (n=89 507 patients) | Patients NON ALD ss MT (n=16 660 patients) | Patients ALD ac MT (n=218 145 patients) | Patients ALD ss MT (n=22 647 patients) |
 | --- | --- | --- | --- | --- |
@@ -1709,7 +1659,6 @@ Champ : patients ayant eu un soin en ville dans l’année, de 17 ans et plus, t
 Source : Cnam (DCIR, PMSI)
 
 <!-- p. 52 -->
-<!-- pied-page: 51 -->
 
 ###### Les soins programmés spécialisés : un accès aux soins spécialistes rendu complexe par la pratique des dépassements d’honoraires
 
@@ -1752,7 +1701,6 @@ Figure 20 : Taux d’installation en secteur 2, par spécialité, entre 2017 et 
 Source : Fichier national des professionnels de santé (FNPS)
 
 <!-- p. 53 -->
-<!-- pied-page: 52 -->
 
 Pour permettre de limiter le reste à charge des patients consultant un médecin de secteur 2, il a été mis en place un dispositif optionnel de maîtrise des tarifs (l’Optam, pour option de pratique tarifaire maîtrisée). En contrepartie d’un engagement à respecter, notamment un taux de dépassement particulier, le médecin devient également éligible à divers avantages financiers. Ce dispositif a permis de stabiliser la part des dépassements dans les honoraires des médecins spécialistes en ville (hors médecins généralistes) qui est restée stable, proche de 15,5 % jusqu’en 2020. Cependant, on note, depuis 2020, une hausse de cette part qui a atteint 17,1 % en 2023. Dans le même temps, les taux de reste à charge des ménages pour les soins de spécialistes en ville (hors médecins généralistes) ont fortement diminué entre 2017 et 2021, passant de 12,4 % à 9,8 %, mais ont depuis augmenté pour atteindre 11,1 % en 202356.
 
@@ -1775,7 +1723,6 @@ Chez les jeunes, les indicateurs sont particulièrement préoccupants : la conso
 \58. Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l'Assurance Maladie pour 2025. Juillet 2024.
 
 <!-- p. 54 -->
-<!-- pied-page: 53 -->
 
 Figure 21 : Nombre d’adolescents et de jeunes adultes (12-25 ans) sous psychotropes et remboursements associés, entre
 
@@ -1796,7 +1743,6 @@ Face à ces indicateurs alarmants, plusieurs actions ont été menées pour renf
 \60. Santé mentale et psychiatrie : des difficultés d’accès aux soins persistantes et un recours aux soins hospitaliers très préoccupant chez les plus jeunes. Fédération hospitalière de France (FHF). https://www.fhf.fr/actualites/communiques-de-presse/sante-mentale-et-psychiatrie-des-difficultes-dacces-aux-soins-persistantes-et-un-recours-aux-soins les délais de rendez-vous et de prise en charge, notamment les premiers rendez-vous d’orientation, par un personnel non médical. Ces recrutements restent néanmoins difficiles à concrétiser.
 
 <!-- p. 55 -->
-<!-- pied-page: 54 -->
 
 Du côté de la ville, la convention médicale prévoit certaines revalorisations pour les psychiatres libéraux, notamment sur les consultations longues et complexes, mais sans que cela produise des effets immédiats sur le nombre de praticiens en activité (6 264 en 2023) ou sur les délais d’attente à organisation constante. Enfin, le dispositif « Mon soutien psy », lancé en 2022 et destiné à toute personne dès l’âge de 3 ans en souffrance psychique légère à modérée, a permis à près de 600 000 patients d’accéder à des soins en santé mentale depuis son lancement. Le dispositif, qui rassemble plus de 5 000 psychologues partenaires et qui est fortement plébiscité par les patients, doit poursuivre sa montée en charge pour répondre aux besoins de l’ensemble de la population concernée. Le dispositif « Santé Psy Étudiants », ciblant les étudiants de l’enseignement supérieur, complète « Mon soutien psy » et a accompagné plus de 110 000 étudiants depuis sa mise en place en 2021. Malgré ces avancées notables, l’accès rapide à une prise en charge adaptée reste, pour nombre de patients, une difficulté majeure.
 
@@ -1819,7 +1765,6 @@ Il faut tout d’abord renforcer le premier niveau de prise en charge (médecins
 \64. OECD (2011), Health at a Glance 2011: OECD Indicators, OECD Publishing, Paris, https://doi.org/10.1787/health_glance-2011-en.
 
 <!-- p. 56 -->
-<!-- pied-page: 55 -->
 
 certaines, comme Médecine Générale et Psychiatrie 37, proposent d’outiller le médecin généraliste dans le diagnostic et l’orientation vers le second recours via la téléexpertise ; d’autres développent le recours aux infirmiers spécialisés dans la prise en charge des troubles psychiques, comme le centre hospitalier Vauclaire en Dordogne, et certaines, comme l’expérimentation « article 51 » SESAME, cumulent les deux approches. Développer le rôle des infirmiers, en particulier des infirmiers diplômés d’État (IDE) expérimentés en psychiatrie et des infirmiers en pratique avancée (IPA) en psychiatrie et santé mentale, dans le cadre de l’exercice coordonné en ambulatoire, au côté du médecin traitant, apparaît primordial. L’intervention d’infirmiers spécialisés en santé mentale poursuit trois objectifs :
 
@@ -1840,7 +1785,6 @@ Le projet MÉDECINE GÉNÉRALE PSYCHIATRIE 37, porté par six communautés profe
 La capacité de la psychiatrie « générale » (libérale ou de secteur) à prendre en charge le deuxième recours et l’articulation avec le premier niveau doivent ensuite être renforcées, en instaurant des équipes de soins spécialisés en santé mentale sur tout le territoire et en déployant des équipes mobiles pour interventions rapides de diagnostic. En complément, il est nécessaire de soutenir les filières de prise en charge de l’urgence en santé mentale (comme le service d’accès aux soins – SAS – psychiatriques et le Samu psychiatrique) pour orienter rapidement le patient vers la juste prise en charge et éviter le passage inopportun par les urgences de médecine, chirurgie, obstétrique (MCO). Il s’agit donc aujourd’hui de proposer une offre complète de prise en charge en santé mentale en ville afin d’éviter les déports vers les institutions spécialisées, permettant ainsi de recentrer ces dernières sur les patients les plus sévères.
 
 <!-- p. 57 -->
-<!-- pied-page: 56 -->
 
 Enfin, pour prendre en charge les patients les plus complexes et les urgences psychiatriques, il faut garantir la capacité organisationnelle et financière des structures de troisième niveau (centre médicopsychologique, psychiatrie hospitalière…) et investir massivement dans l’offre de soins. Cela suppose tout d’abord de renforcer l’attractivité de la spécialité de psychiatrie, ce qui passe notamment par un financement pérenne des structures (établissements de santé, centres d’accueil et de crise, centres médicopsychologiques…) pour y recruter davantage de professionnels (psy, IPA, IDE…). Ces priorités rejoignent les mesures annoncées par le gouvernement dans le cadre de la Grande cause nationale sur la santé mentale en 2025.
 
@@ -1863,7 +1807,6 @@ En 2023, les urgences ont enregistré près de 20,9 millions de passages, concer
 Sur le long terme, la fréquentation des services d’urgences affichait une progression soutenue avant la crise sanitaire : en France métropolitaine, le volume annuel de passages a doublé entre 1996 et 2019. Cette croissance a été régulière. De 1996 à 2016, le taux moyen d’augmentation s’est établi à 3,5 % par an. De 2016 à 2019, le rythme, bien que ralenti, est demeuré positif, à 1,6 % par an. Depuis la crise sanitaire, le nombre de passages aux urgences n’a pas de nouveau atteint le niveau observé en 2019 avec près de 22 millions de passages aux urgences (Figure 22).
 
 <!-- p. 58 -->
-<!-- pied-page: 57 -->
 
 En 2023, près d’un quart des passages aux urgences concernent les enfants et 14 % les personnes de 75 ans et plus. Depuis 2019, le recours aux urgences diminue dans toutes les tranches d’âge, particulièrement chez les enfants : le volume de passages diminue de 17 % chez les moins de 2 ans et de 11 % chez les 2-15 ans, en raison d’une baisse démographique conjuguée à une baisse du recours. À l’inverse, les 75 ans et plus sont les seuls à enregistrer une hausse du nombre de passages (3 %), portée par une croissance démographique (9 %), bien que leur taux de recours diminue. Chez les 16-74 ans, les passages baissent de 8 % malgré une augmentation de 2 % de cette population.
 
@@ -1882,7 +1825,6 @@ Figure 23 : Fréquence des passages aux urgences dans l’année par tranche d�
 Source : Cnam (SNDS)
 
 <!-- p. 59 -->
-<!-- pied-page: 58 -->
 
 Une analyse conduite dans le cadre du rapport Charges et produits pour 202465 montrait que le recours aux urgences concernait davantage les personnes en situation de précarité (bénéficiaires de la Complémentaire santé solidaire ou résidant dans les communes les plus défavorisées), les patients sans médecin traitant (voir supra), certaines catégories démographiques comme les femmes de 15 à 34 ans, et les personnes atteintes de certaines pathologies, avec un gradient selon la fréquence de recours pour toutes ces caractéristiques. On observait notamment une surreprésentation des patients présentant des maladies psychiatriques, des maladies cardiovasculaires et des affections respiratoires chroniques parmi les usagers fréquents des urgences.
 
@@ -1893,7 +1835,7 @@ Le recours aux urgences pour des soins ne relevant pas du plateau technique ou d
 La classification clinique des malades aux urgences (CCMU) est une classification des patients en fonction de leur gravité (Tableau 9). En 2016, la classification CCMU a été introduite par la convention médicale dans la rémunération des urgentistes libéraux des structures des urgences des établissements privés (consultations U03 pour les consultations d’un niveau CCMU 3, et U45 pour les CCMU 4 et 5). Depuis 2022, la classification CCMU est prise en compte dans le financement de l’ensemble des structures d’urgences : les passages CCMU supérieurs ou égaux à trois entraînent le déclenchement d’un supplément SU3 (correspondant aux U03 et U45 précédemment créées), et certains passages CCMU 2 nécessitant la réalisation d’un acte rarement ou non réalisable en cabinet de ville se voient appliquer un supplément SU2. Ce dernier supplément ne s’applique qu’à une liste d’actes fixée par arrêté et ne concerne qu’une minorité des passages CCMU 2.
 
 <!-- tableau id=p059-t380 pages=59 -->
-Tableau 9 : Classification clinique des malades aux urgences (CCMU)
+- **Titre** : Tableau 9 : Classification clinique des malades aux urgences (CCMU)
 
 | CCMU | Définition |
 | --- | --- |
@@ -1904,16 +1846,15 @@ Tableau 9 : Classification clinique des malades aux urgences (CCMU)
 | › 5 | Situation pathologique engageant le pronostic vital. Prise en charge comportant la pratique immédiate de manœuvres de réanimation. |
 | › D | Patient décédé |
 | › P | Patient présentant un problème psychologique et/ou psychiatrique dominant en l’absence de toute pathologie somatique instable. |
-<!-- /tableau -->
 
-Source : Cnam
+- **Source** : Cnam
+<!-- /tableau -->
 
 En 2023, les passages aux urgences classés CCMU 1 et 2 représentent les trois quarts des passages (76 %). Cette proportion varie selon les âges : de 89 % pour les 2 à 15 ans à 56 % des passages pour les 75 ans et plus. On compte notamment deux fois moins de CCMU 1 chez les 75 ans et plus (7 % contre 17 % au global) et deux fois plus de CCMU 4 et 5 (4 % contre 2 % au global).
 
 \65. Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour 2024. Juillet 2023, p. 155 et suivantes.
 
 <!-- p. 60 -->
-<!-- pied-page: 59 -->
 
 Figure 24 : Répartition des résumés de passages aux urgences par classification clinique des malades aux urgences (CCMU), en
 
@@ -1934,7 +1875,7 @@ Ce score, visant à évaluer la complexité de la prise en charge liée à chaqu
 La catégorisation des passages selon leur niveau de complexité vise notamment à évaluer et à suivre dans le temps la proportion de « passages relevant potentiellement de la ville ». Il s’agit des situations pouvant être prises en charge par une offre de soins de ville alternative aux urgences : cela peut aller du simple cabinet médical à une structure disposant d’un accès rapide à un plateau technique diagnostique et thérapeutique, sans nécessiter le recours au plateau hospitalier ni à l’expertise d’un médecin urgentiste.
 
 <!-- tableau id=p060-t667 pages=60 -->
-Sur avis d’expert, les PRPV sont définis par :
+- **Titre** : Sur avis d’expert, les PRPV sont définis par :
 
 |  |  |
 | --- | --- |
@@ -1950,7 +1891,6 @@ La FEDORU a intégré ces indicateurs dans ses panoramas annuels en les considé
 Des travaux complémentaires de validation de ces indicateurs sont en cours.
 
 <!-- p. 61 -->
-<!-- pied-page: 60 -->
 
 Ainsi d’après ces travaux, les PRPV représentent 41 % des passages aux urgences (IC 95 : [36,0 % - 47,3 %]). On constate des disparités territoriales (Figure 25). Le taux de PRPV est plus élevé aux horaires de permanence des soins ambulatoires (PDSA)66, heures de fermeture habituelle des cabinets médicaux (43,5 % contre 38,8 % hors heures de PDSA). On constate une surreprésentation pédiatrique (35 % de moins de 18 ans parmi les PRPV contre 25 % dans l’ensemble des passages), et une faible part de personnes âgées (5 % des PRPV concernent les plus de 75 ans contre 14 % de l’ensemble des passages).
 
@@ -1973,7 +1913,6 @@ S’agissant du coût de ces prises en charge, le coût global des passages aux 
 \67. Naouri D, et al. BMJ Qual Saf 2020;29:449–464. doi:10.1136/bmjqs-2019-009396.
 
 <!-- p. 62 -->
-<!-- pied-page: 61 -->
 
 lucratifs anciennement financés par dotation globale). En comparaison, le coût moyen d’un PRPV rebasculé en ville (hors examens de biologie et d’imagerie) est estimé à 41 euros.
 
@@ -1992,7 +1931,6 @@ Pour que les organisations de soins non programmées viennent clairement en sout
 \68. Protocole d’expérimentation de la réorientation des patients à partir des services d’accueil des urgences (SAU) Toulon/La Seyne vers la médecine de ville via le SAS 83.
 
 <!-- p. 63 -->
-<!-- pied-page: 62 -->
 
 ###### 3.1.2. Une consolidation des parcours des personnes en perte d’autonomie au service d’une meilleure prise en charge à domicile
 
@@ -2025,7 +1963,6 @@ Peuvent être admises : « des personnes âgées de 60 ans et plus, malades ou d
 \72. L’hospitalisation à domicile (HAD) est une hospitalisation à temps complet assurée par des établissements de santé (publics ou privés) au cours de laquelle les soins sont effectués au domicile de la personne (cela peut comprendre également les établissements ou services médicosociaux (ESMS) avec hébergement). Une prise en charge conjointe avec un service de soins infirmiers à domicile ou un service polyvalent d’aide et de soins à domicile est également possible. Elle assure des soins non réalisables en ville, car trop complexes, trop intenses ou trop techniques, pour des personnes qui ont besoin de continuité des soins et d’une équipe de coordination pluridisciplinaire (infirmiers, rééducateurs, assistant social, psychologue, diététicien…) et médicalisée.
 
 <!-- p. 64 -->
-<!-- pied-page: 63 -->
 
 En 2022, 461 753 patients âgés de plus de 85 ans ont été pris en charge en ville par des infirmiers libéraux (477 413 patients en 2024)73, 191 514 patients en SSIAD74 et 36 002 patients en HAD 75(soit plus de 1 million de journées représentant 21 % de l’activité totale).
 
@@ -2068,7 +2005,6 @@ Sources : pour les services de soins infirmiers à domicile (SSIAD) : rapport de
 \76. L’avenant 6 à la convention nationale des infirmiers, signé le 29 mars 2019, a mis en place une réforme majeure concernant la prise en charge des patients dépendants à domicile : le bilan de soins infirmiers (BSI). L’objectif de ce dispositif est de mieux prendre en compte la complexité des interventions des infirmiers nécessaires, en fonction de l’état de dépendance de ces patients. Le BSI consiste, pour l’infirmier, à la suite d’une prescription de soins pour dépendance à domicile, à faire une évaluation de l’état de santé du patient dépendant afin d’établir un plan de soins infirmiers personnalisé. La réalisation d’un BSI détermine le niveau de forfait à facturer : forfait journalier de prise en charge légère (BSA, 13 euros) ; forfait journalier de prise en charge intermédiaire (BSB, 18,20 euros) ; forfait journalier de prise en charge lourde (BSC, 28,70 euros).
 
 <!-- p. 65 -->
-<!-- pied-page: 64 -->
 
 La gradation de la prise en charge à domicile avec des soins plus techniques assurés par les infirmiers libéraux et un accompagnement plus global et coordonné par les SSIAD ou SPASAD alliant soins de nursing et soins techniques pour les patients les plus dépendants semble adaptée. Une première analyse montre également une relative cohérence des montants de prise en charge journaliers une fois ramenés sur des périmètres équivalents entre les différents modes de prise en charge. Ils s’échelonnent entre 7,82 euros par jour pour les patients les moins dépendants pris en charge par des infirmiers libéraux et 30,34 euros par jour pour une prise en charge en SSIAD (constituée notamment de soins infirmiers, mais pas uniquement).
 
@@ -2089,7 +2025,6 @@ Les urgences sont la principale porte d’entrée des personnes âgées dans le 
 \78. Source : Les études de Matières Grises – # 2 – Juin 2019 – Objectif grand âge : éviter l’hôpital.
 
 <!-- p. 66 -->
-<!-- pied-page: 65 -->
 
 et d’une tendance au séjour en unité d’hospitalisation de courte durée (UHCD) en attente d’orientation (retour à domicile ou hospitalisation).
 
@@ -2108,7 +2043,6 @@ Plusieurs expérimentations semblent porter leurs fruits sur l’orientation rap
 En 2023, au global, 1 839 séjours en HAD provenaient d’un transfert des urgences (y compris UHCD), soit 39 680 journées. Soixante-dix-sept pour cent de ces séjours concernent des patients âgés de plus de 60 ans. Le schéma de répartition des sorties en HAD en focalisant uniquement sur le mode d’entrée par les urgences (Figure 28) démontre que sur 1 839 séjours en 2023, 35 % d’entre eux ont pu bénéficier d’un retour à domicile (ou ESMS) à la suite de l’HAD et 31 % ont pu connaître un transfert en hospitalisation conventionnelle (médecine, chirurgie, obstétrique – MCO –, soins de suite et de réadaptation – SSR –, soins de longue durée – SLD).
 
 <!-- p. 67 -->
-<!-- pied-page: 66 -->
 
 Figure 28 : Entrées et sorties en hospitalisation à domicile (HAD) depuis les urgences (y compris unité d’hospitalisation de
 
@@ -2131,7 +2065,6 @@ En complément de ces hospitalisations s’ajoute le volume des hospitalisations
 \80. La iatrogénie médicamenteuse a été décrite en 1969 par l’Organisation mondiale de la santé (OMS) comme étant tous les effets nocifs, involontaires et indésirables d’un médicament se produisant aux posologies normalement utilisées chez l’homme à des fins prophylactiques, diagnostiques et thérapeutiques, ou pour des modifications des fonctions physiologiques. Cela peut être lié intrinsèquement à l’effet du médicament mais également aux modalités d’utilisation de ce médicament ou à la situation clinique du patient. Elle fait partie des événements indésirables associés aux soins.
 
 <!-- p. 68 -->
-<!-- pied-page: 67 -->
 
 Ces nombreux effets indésirables des médicaments sont pourtant dans la majeure partie des cas prévisibles et évitables : on parle de iatrogénèse médicamenteuse évitable. Ils sont le plus souvent la conséquence d’une erreur thérapeutique (mauvaise indication, non-respect des contre-indications, posologie excessive ou traitement trop prolongé), d’une mauvaise observance du traitement ou d’une automédication inappropriée chez des patients polymédiqués, âgés et « fragiles ».
 
@@ -2156,7 +2089,6 @@ Le taux d’occupation des places d’hébergement en Ehpad a également diminu�
 \84. Julien Emmanuelli, Jean-Baptiste Frossard, Bruno Vincent, Rapport Igas 2023-014R. (Février 2024). Lieux de vie et accompagnement des personnes âgées en perte d’autonomie : les défis de la politique domiciliaire – se sentir chez soi où que l’on soit.
 
 <!-- p. 69 -->
-<!-- pied-page: 68 -->
 
 D’autres formes d’habitat inclusif sont en cours de développement, et pourraient permettre d’apporter un appui logistique aux interventions des professionnels de santé, notamment dans le cadre de l’habitat partagé. Avec une meilleure coordination des visites de ces professionnels autour de plusieurs patients par une « maîtresse de maison », « gouvernante » ou un ou une « porteur ou porteuse de projet partagé », les interventions des professionnels médicaux et paramédicaux seront réalisées avec des gains d’efficience et contribueront à l’amélioration de l’accès aux soins. Plus généralement, un soutien médicalisé au parcours « autonomie » pour mieux répondre aux besoins de soins de nos ainés contribuera à prévenir la perte d’autonomie et maintenir plus longtemps leur état de santé global.
 
@@ -2173,7 +2105,6 @@ Le second modèle s’inscrit dans une approche assurantielle qui consiste en un
 En France, ces organisations ont notamment été expérimentées dans le cadre du dispositif « article 51 » :
 
 <!-- p. 70 -->
-<!-- pied-page: 69 -->
 
 -Une quarantaine d’expérimentations comportent un financement au parcours de soins85. La coordination y est alors une intervention à part entière, ce qui entraîne l’apparition de nouveaux métiers dédiés à la gestion des parcours du patient : case/care manager, coordonnateur/IDE (infirmier diplômé d’État) de parcours, gestionnaires de cas… - Dans ces expérimentations, le coordonnateur intervient auprès du patient en lui délivrant une information précise ; il réalise un diagnostic de la situation de la personne et de son environnement et propose les solutions adéquates, intégrant le plan personnalisé de santé du patient. Il s’assure de la réalité de la mise en place des dispositifs centrés autour des besoins de ce dernier. - Il est également le garant de la continuité des soins. Positionné au sein d’un réseau d’acteurs, le coordonnateur de parcours s’assure de la continuité et de la qualité du parcours du patient depuis le début de sa prise en charge par la structure, l’équipe ou le réseau d’acteurs, jusqu’à la fin de celle-ci.
 
@@ -2200,7 +2131,6 @@ Les parcours de soins des patients soulèvent des besoins de coordination de dif
 \85. Depuis son lancement, l’article 51 abrite de nombreuses expérimentations de paiement au parcours. Parmi celles-ci, plusieurs grappes d’expérimentations s’intéressent aux prises en charge des patients chroniques : obésité (avec notamment l’expérimentation EMNO, première expérimentation de la grappe), insuffisance cardiaque (avec les expérimentations CECICS, Eva Corse et SLL – structures libérales légères), cancer (avec notamment les expérimentations Oncolink et Ako@dom Picto)…
 
 <!-- p. 71 -->
-<!-- pied-page: 70 -->
 
 -Un suivi renforcé pour les patients non stabilisés, a fortiori après un épisode de soins aigus ; il serait nécessaire d’assurer une surveillance articulée de deuxième niveau portée par les structures de second ou de troisième recours (établissements de santé / équipes de soins spécialisés) sur le modèle de l’expérimentation de l’article 51 sur le parcours de prise en charge proposé par les cellules d’expertise et de coordination de l’insuffisance cardiaque sévère (CECICS). Ces cellules, au sein de l’AP-HP, permettent de mettre en place pour les patients insuffisants cardiaques sévères ou instables une prise en charge essentiellement ambulatoire et en partie à distance, selon leurs besoins.
 
@@ -2225,7 +2155,6 @@ Ensuite, ces relations entre le volume et le résultat sont remarquablement coh�
 \87. Birkmeyer, J. D., Siewers, A. E., Finlayson, E. V., Stukel, T. A., Lucas, F. L., Batista, I., Welch, H. G., & Wennberg, D. E. (2002). Hospital volume and surgical mortality in the United States. The New England journal of medicine, 346(15), 1128–1137. https://doi.org/10.1056/NEJMsa012337
 
 <!-- p. 72 -->
-<!-- pied-page: 71 -->
 
 Le Conseil national de la chirurgie de septembre 2005 préconisait de respecter un seuil minimal d’activité d’un bloc opératoire à 2 000 interventions par an. Ce seuil est également souvent retrouvé dans la littérature sur les activités et qualités des soins sans pour autant qu’il constitue un seuil réglementaire en France. Ce lien entre volume d’activité et qualité s’explique par plusieurs éléments : la spécialisation des équipes, la performance des plateaux techniques (matériel, etc.), l’accès aux techniques et traitements les plus innovants donc coûteux, etc.
 
@@ -2240,7 +2169,6 @@ Champ : tous régimes – France entière Source : VISUCHIR
 En complément de cette analyse, sur la base de deux ratios standardisés sur les case-mix permettant de prendre en compte la complexité des prises en charge (l’indice global de réhospitalisation (IGR) à 7 jours et à 30 jours), sont identifiés les établissements dont les réhospitalisations sont très supérieures à l’attendu et donc à la cible de référence (moyenne nationale) : les 25 % d’établissements ayant l’IGR le plus haut (couleur orange) et les atypiques hauts (couleur rouge). Les établissements avec les volumes d’activité chirurgicale les plus faibles (gauche de l’abscisse) sont surreprésentés au niveau des points de couleur orange/rouge (Figure 30) par rapport aux établissements de grosse activité chirurgicale (droite de l’abscisse), témoignant bien du lien retrouvé entre faible activité chirurgicale et moindre qualité des soins, via des réhospitalisations plus fréquentes.
 
 <!-- p. 73 -->
-<!-- pied-page: 72 -->
 
 Figure 30 : Funnel plot des réhospitalisations à sept jours (indice global de réhospitalisation – IGR – et nombre de
 
@@ -2255,7 +2183,6 @@ Si un seuil global pour l’activité chirurgicale n’existe pas, des arrêtés
 \88. Jacques Meurette, Emile Daraï, Ayden Tajahmady, Annie Fouard, Anne Du Castel, Virginie Collin-Bund, Floriane Jochum, Lise Lecointre, Denis Querleu, Chérif Akladios, Intérêts de la centralisation de la chirurgie du cancer de l’ovaire en France, Bulletin du Cancer, Volume 111, Issue 3, 2024, Pages 239-247, ISSN 0007-4551, https://doi.org/10.1016/j.bulcan.2022.12.016.
 
 <!-- p. 74 -->
-<!-- pied-page: 73 -->
 
 Tableau 10 : Arrêté du 26 avril 2022 portant modification de l’arrêté du 29 mars 2007 fixant les seuils d’activité minimale
 
@@ -2264,7 +2191,6 @@ annuelle applicables à l’activité de soin de traitement du cancer
 Source : Legifrance
 
 <!-- p. 75 -->
-<!-- pied-page: 74 -->
 
 Le dénombrement des interventions chirurgicales par site, à partir des données de l’Atih ScanSanté, fait apparaître des établissements qui ne présentent pas un volume d’interventions chirurgicales cohérent avec les seuils fixés. Par exemple, 13 % des établissements autorisés en chirurgie oncologique digestive ne respectent pas le seuil d’intervention, c’est le cas de 23 % des établissements autorisés pour les activités de chirurgie ORL (otorhinolaryngologie) et maxillo-faciale, 12 % en urologie et 11 % pour la chirurgie mammaire (Figure 31). Par ailleurs, en chirurgie oncologique mammaire, 27 % des établissements autorisés ne respectent pas l’objectif de 70 interventions qui est le nouvel objectif à atteindre dans le cadre des nouvelles autorisations. C’est également le cas de 18 % des sites autorisés en chirurgie oncologique digestive. Les constats de non-respect des anciens seuils d’activité minimale peuvent couvrir plusieurs situations différentes qui n’ont pas pu être analysées sans retour vers les ARS : fragilité structurelle de l’établissement de santé autorisé en termes d’atteinte du seuil ; fragilité conjoncturelle de l’établissement de santé autorisé du fait d’une tension RH (ressources humaines : départ à la retraite, congés de maternité, maladie, départ du praticien…), recomposition de l’offre de soins avec une activité réalisée uniquement sur un nombre de mois limité dans l’année du fait de l’année N.
 
@@ -2301,7 +2227,6 @@ Ce non-respect des seuils réglementaires peut constituer une perte de chance po
 À partir des bases de données du programme de médicalisation des systèmes d’information (PMSI), pendant cinq années entre 2016 et 2020, 96 072 prostatectomies radicales ont été analysées ainsi que 20 989 séjours retrouvés dans les 30 jours suivant la sortie de l’épisode initial, soit au total 117 061 séjours étudiés. Les complications ont été identifiées à partir du croisement de listes de diagnostics CIM 10 et d’actes CCAM, à la fois dans l’épisode initial et dans les 30 jours suivant la sortie du séjour initial. Les trois techniques des vésiculo-prostatectomies totales ont fait l’objet d’exploration : laparotomie (technique la plus ancienne), cœlioscopie et chirurgie robotique (technique la plus récente).
 
 <!-- p. 76 -->
-<!-- pied-page: 75 -->
 
 L’étude constate à la fois :
 
@@ -2338,7 +2263,6 @@ OR : odds ratio ; IC : intervalle de confiance
 Champ : tous régimes – France entière Source : Cnam (PMSI 2016 à 2020)
 
 <!-- p. 77 -->
-<!-- pied-page: 76 -->
 
 En 2023, 55 sites chirurgicaux opèrent toujours moins de 11 prostatectomies par an (soit moins d’une par mois) et 140 sites opèrent moins de 26 prostatectomies par an (soit deux ou moins par mois). En comparaison, les dix sites français de référence ayant les plus gros volumes ont opéré en 2023 entre 180 et 450 prostatectomies radicales (plus de quinze par mois). Compte tenu des résultats de cette étude, on peut considérer que les 1 710 patients opérés en 2023 d’une prostatectomie radicale dans ces 140 sites chirurgicaux ont eu une perte de chance en termes de qualité et de sécurité des soins. Ces 140 sites, qui représentent 35 % des sites chirurgicaux pratiquant la prostatectomie, ne prennent en charge que 8 % des patients opérés d’un cancer de la prostate, soit autant que les six premiers sites français de référence.
 
@@ -2357,14 +2281,13 @@ Le contrôle du respect des seuils ne peut constituer une réponse isolée. Il s
 Entre 2013 et 2020, la chirurgie ambulatoire s’est développée avec une augmentation de son taux comprise entre 1,9 et 2,2 points par an. Elle ralentit depuis, avec pour 2023 la plus faible progression annuelle depuis quinze ans, hors Covid 2020, avec un taux ambulatoire national de 63,7 %. Même si la chirurgie ambulatoire a continué sa progression en dépassant en 2023 les quatre millions de séjours, son taux a progressé de moins d’un point. La France présente des taux de chirurgie ambulatoire parfois faibles sur certaines chirurgies par rapport à nos voisins.
 
 <!-- p. 78 -->
-<!-- pied-page: 77 -->
 
 La chirurgie ambulatoire est une prise en charge centrée sur le patient, source d’une meilleure qualité/sécurité des soins notamment par une limitation de l’exposition aux infections nosocomiales, contractées au cours d’un séjour dans un établissement de santé (hôpital, clinique…). D’après les données de VISUCHIR, les taux de réhospitalisation à 30 jours sont très inférieurs en chirurgie ambulatoire à l’hospitalisation complète : 5,14 % en ambulatoire contre 13,90 % en conventionnel.
 
 Le taux de chirurgie ambulatoire pourrait progresser de près de 19 points en harmonisant les pratiques des établissements sur l’ensemble du territoire vers les meilleures pratiques. À partir des 20 % des meilleures pratiques ambulatoires françaises constatées par acte chirurgical et en appliquant ces pratiques à l’ensemble des établissements chirurgicaux, un taux potentiel ambulatoire est estimé à 82,6 %, soit 1,27 million de séjours conventionnels transférables et 19 points d’augmentation potentielle du taux ambulatoire. Ce potentiel concerne toutes les catégories juridiques d’établissements de santé, selon des taux cibles et des volumes de potentiel adaptés à leurs case-mix et à leurs pratiques (Tableau 12).
 
 <!-- tableau id=p078-t258 pages=78 -->
-Tableau 12 : Taux ambulatoire et volume/taux potentiel ambulatoire selon les catégories juridiques, en 2023
+- **Titre** : Tableau 12 : Taux ambulatoire et volume/taux potentiel ambulatoire selon les catégories juridiques, en 2023
 
 | Catégorie juridique | Taux ambulatoire 2023 | Taux potentiel ambulatoire | Volume potentiel ambulatoire (en M) |
 | --- | --- | --- | --- |
@@ -2374,9 +2297,9 @@ Tableau 12 : Taux ambulatoire et volume/taux potentiel ambulatoire selon les cat
 | › Établissement de santé privé d’intérêt collectif | 64,9 % | 83,1 % | 0,08 |
 | › Cliniques privées | 73,3 % | 88,5 % | 0,6 |
 | Total | 63,7 % | 82,6 % | 1,3 M |
-<!-- /tableau -->
 
-Source : VISUCHIR
+- **Source** : VISUCHIR
+<!-- /tableau -->
 
 Ainsi, pour redynamiser la chirurgie ambulatoire, il est indispensable tout d’abord de faire converger les actions des pouvoirs publics vers la cible nationale de 80 %, rejoignant ainsi les taux atteints dans les pays anglo-saxons (contrat pluriannuel d’objectifs et de moyens – CPOM –, visite annuelle des établissements sanitaires – VAES –, accompagnement de l’Agence nationale de la performance sanitaire et médicosociale – Anap…). À noter que dans chaque région, la moitié du potentiel régional est concentrée sur les 20 % d’établissements porteurs des plus gros potentiels. Pour ce faire, il est proposé de fixer des objectifs par ARS qui elles-mêmes fixeraient des objectifs contractuels aux établissements.
 
@@ -2397,7 +2320,6 @@ Aux États-Unis, le développement de l’office-based surgery a été lié à c
 \92. Brökelmann J. Comparaison of Hospital- and Office-based Ambulatory Surgery in Germany: surgery in small free standing units offers many advantages. Ambulatory surgery 2021; 17(4): 83-85.
 
 <!-- p. 79 -->
-<!-- pied-page: 78 -->
 
 de 2 425 à 5 095 entre 1996 et 2005. Ces Free standing centers sont aujourd’hui considérés comme les plus performants (soins médicaux de haute qualité à des coûts inférieurs) avec des temps périopératoires significativement plus courts que dans les hôpitaux. Le National Health Statistics Reports évoque en 2006 des durées moyennes de séjour plus courtes, tant au niveau du temps passé dans la salle d’intervention (43,2 minutes dans les Free standing centers contre 61,7 minutes dans les unités hospitalières de chirurgie ambulatoire), que du temps d’intervention (25,1 minutes contre 34,2 minutes) et du temps de récupération postopératoire (53,1 minutes contre 79 minutes). Les avantages de ces organisations ont été analysés notamment dans des recommandations organisationnelles par la Haute Autorité de santé (HAS) et l’Agence nationale de la performance sanitaire et médicosociale (Anap) en mai 2013, ou par le Haut Conseil en santé publique en juin 2021.
 
@@ -2422,7 +2344,6 @@ Enfin, une réflexion sur la place et le modèle de financement de la radiologie
 \95. Académie nationale de chirurgie. (Novembre 2024). Préconisation pour un cadre réglementaire de la chirurgie hors bloc.
 
 <!-- p. 80 -->
-<!-- pied-page: 79 -->
 
 ###### Proposition 9 : Instituer un Observatoire de planification des besoins de soins et de l’offre correspondante à 10-20-30 ans
 
@@ -2443,7 +2364,6 @@ Proposition 13 : Favoriser autant que possible le domicile et les structures int
 ###### Proposition 14 : Renforcer l’accès aux soins spécialisés en travaillant à des évolutions des modes de régulation des dépassements d’honoraires dans le cadre de la mission parlementaire lancée par le Premier ministre
 
 <!-- p. 81 -->
-<!-- pied-page: 80 -->
 
 ###### Proposition 15 : Prévenir et repérer plus précocement les troubles de santé mentale
 
@@ -2464,7 +2384,6 @@ Proposition 13 : Favoriser autant que possible le domicile et les structures int
 ###### Proposition 19 : Faire respecter les seuils existants d’activité minimum pour réaliser certaines activités de chirurgie afin de garantir une égale qualité des soins pour tous, tout en maintenant une prise en charge de proximité
 
 <!-- p. 82 -->
-<!-- pied-page: 81 -->
 
 ###### 3.2. Faire évoluer notre système de prise en charge afin d’améliorer l’accompagnement des personnes souffrant d’une maladie chronique
 
@@ -2489,7 +2408,6 @@ En 2023, 202,5 milliards d’euros ont été remboursés par l’ensemble des r�
 \96. Population tous régimes de l’Assurance Maladie – France entière ayant eu au moins 1 euro de remboursement dans l’année, soit 68,7 millions de personnes.
 
 <!-- p. 83 -->
-<!-- pied-page: 82 -->
 
 concernent 36,9 % de la population (soit 25 millions de personnes pour l’ensemble des régimes). Quatre catégories de pathologies représentent plus de la moitié des dépenses remboursées :
 
@@ -2504,7 +2422,7 @@ concernent 36,9 % de la population (soit 25 millions de personnes pour l’ensem
 Par ailleurs, prises dans leur ensemble, les maladies cardiovasculaires et associées (MCVA), qui englobent notamment l’insuffisance cardiaque, le diabète, la maladie rénale chronique (MRC), les coronaropathies et la bronchopneumopathie chronique obstructive (BPCO), touchent environ 16 millions d’assurés, soit un consommant de soins sur quatre et représentent 45 milliards d’euros de remboursement.
 
 <!-- tableau id=p083-t312 pages=83 -->
-Encadré 8 : Éléments clés de la méthode, dernières évolutions de la cartographie et précautions d’interprétation
+- **Titre** : Encadré 8 : Éléments clés de la méthode, dernières évolutions de la cartographie et précautions d’interprétation
 
 | Éléments clés de la méthode |
 | --- |
@@ -2531,7 +2449,6 @@ Encadré 8 : Éléments clés de la méthode, dernières évolutions de la carto
 \98. C’est-à-dire identifiées par un diagnostic dans les données. Les personnes ayant un traitement chronique par psychotrope ont très probablement une maladie psychiatrique mais non identifiable.
 
 <!-- p. 84 -->
-<!-- pied-page: 83 -->
 
 o Les cancers « sans précision » sont désormais reclassés dans les localisations précisées lorsqu’un cancer de localisation précisée est repéré par ailleurs. Si ce cancer était en surveillance et que le cancer sans précision était actif, le cancer est considéré comme actif. Nous remercions l’Institut national du cancer (INCa) d’avoir partagé leurs règles de gestion que nous avons adaptées pour considérer les cinq ans de recul de requêtes de la cartographie.
 
@@ -2556,12 +2473,11 @@ Afin d’anticiper les évolutions épidémiologiques et ainsi adapter notre sys
 Les projections démographiques s’appuient sur les projections de population de l’Institut national de la statistique et des études économiques (Insee). D’après l’Insee, la population devrait faiblement croître à l’horizon 2035, mais le vieillissement de la population devrait se poursuivre à l’horizon 2035 selon son scénario central. Par exemple, à l’horizon 2030 et 2035, selon ce scénario central, les personnes de plus de 80 ans qui représentent 6,3 % de la population en 2025 vont ainsi représenter 7,7 % de la population en 2030 et 8,9 % en 2035 (Tableau 13).
 
 <!-- p. 85 -->
-<!-- pied-page: 84 -->
 
 Tableau 13 : Prévision d’évolution de la population selon le scénario central de l’Institut national de la statistique et des études
 
 <!-- tableau id=p085-t094 pages=85 -->
-économiques (Insee)
+- **Titre** : économiques (Insee)
 
 |  | 2025 | 2030 | 2035 |
 | --- | --- | --- | --- |
@@ -2569,9 +2485,9 @@ Tableau 13 : Prévision d’évolution de la population selon le scénario centr
 | Part des + de 60 ans | 28,4 % | 30,0 % | 31,5 % |
 | Part des + de 70 ans | 16,3 % | 17,9 % | 19,4 % |
 | Part des + de 80 ans | 6,3 % | 7,7 % | 8,9 % |
-<!-- /tableau -->
 
-Source : Insee
+- **Source** : Insee
+<!-- /tableau -->
 
 Les projections épidémiologiques s’appuient sur des hypothèses basées sur les évolutions observées ces dernières années en France dans la cartographie des pathologies de la Cnam. Trois scénarios, appliquant chacun des taux de prévalence99 par pathologie, âge et sexe aux populations projetées par l’Insee à l’horizon 2030 et 2035, ont été étudiés :
 
@@ -2592,7 +2508,6 @@ Source : Cnam (SNDS)
 \99. Les taux de prévalence par pathologie, âge et sexe sont calculés à partir des effectifs issus de la version G12 de la cartographie des pathologies et des dépenses (source : système national des données de santé – SNDS).
 
 <!-- p. 86 -->
-<!-- pied-page: 85 -->
 
 Figure 34 : Prévalence des maladies chroniques d’après la cartographie des dépenses et des pathologies à l’horizon 2030 et
 
@@ -2659,7 +2574,6 @@ Figure 35 : Projections des prévalences de quatre pathologies chroniques à l�
 Cartographie G12 scénario démographique scénario TCT scénario TLT
 
 <!-- p. 87 -->
-<!-- pied-page: 86 -->
 
 ###### Prévalence Diabète
 
@@ -2737,7 +2651,6 @@ Cartographie G12 scénario démographique scénario TCT scénario TLT
 TCT : tendanciel court terme ; TLT : tendanciel long terme Source : Cnam (Sniiram) et calculs Cnam
 
 <!-- p. 88 -->
-<!-- pied-page: 87 -->
 
 ###### 3.2.2. Les systèmes de remboursement des personnes souffrant d’une pathologie chronique en France et à l’étranger
 
@@ -2784,7 +2697,6 @@ La déclaration d’une ALD hors liste doit être argumentée, et fait interveni
 \101. Insuffisance respiratoire chronique grave (ALD 14), maladies métaboliques héréditaires (ALD 17), certaines pathologies de l’ALD 23 (affections psychiatriques de longue durée).
 
 <!-- p. 89 -->
-<!-- pied-page: 88 -->
 
 L’admission en ALD repose sur un processus standardisé, qui s’est largement automatisé au fil du temps : le médecin traitant initie la demande via un protocole de soins transmis par voie dématérialisée ou sous format papier, pour avis au service médical de l’Assurance Maladie. Si l’ALD est reconnue, la prise en charge à 100 % est accordée pour les soins et traitements liés à l’affection. Un courrier d’information de la mise en place d’une ALD est transmis à l’assuré. Par la suite, lorsque la prestation est présentée au remboursement comme en lien avec l’ALD, il y a exonération du ticket modérateur pour la prestation.
 
@@ -2805,10 +2717,9 @@ Douze ALD liste (hors ALD 12) représentant au total 2,9 millions de personnes o
 À l’opposé, dix affections de longue durée regroupent moins de 100 000 personnes chacune, soit au total 2,6 % des personnes exonérées au titre d’une affection sur liste.
 
 <!-- p. 90 -->
-<!-- pied-page: 89 -->
 
 <!-- tableau id=p090-t084 pages=90 -->
-Tableau 14 : Effectifs des personnes bénéficiant d’une prise en charge pour affection de longue durée (ALD), en 2022
+- **Titre** : Tableau 14 : Effectifs des personnes bénéficiant d’une prise en charge pour affection de longue durée (ALD), en 2022
 
 |  |
 | --- |
@@ -2858,7 +2769,6 @@ Le recours au dispositif des affections sur liste varie en fonction du territoir
 La Haute-Savoie (17,6 %), le Maine-et-Loire (18,0 %), les Hauts-de-Seine (18,0 %), la Savoie (18,2 %) et Paris (18,2 %) sont les cinq départements avec la prévalence standardisée la plus faible. À l’inverse, la Seine–Saint-Denis (23,3 %), la Haute-Corse (23,2 %), la Guadeloupe (23,3 %), La Réunion (22,6 %) et le Pas-de-Calais (22,5 %) sont les cinq départements avec les taux standardisés les plus élevés.
 
 <!-- p. 91 -->
-<!-- pied-page: 90 -->
 
 Figure 36 : Part standardisée sur l’âge d’assurés en affection de longue durée (ALD) parmi les consommants de la cartographie
 
@@ -2881,7 +2791,6 @@ Le taux de croissance annuel moyen (TCAM) du total des effectifs ALD est globale
 \103. En raison des changements intervenus dans le dispositif des affections sur liste en 2011, en particulier la suppression des admissions pour hypertension artérielle sévère (décret de juin 2011), du changement de champ en 2015 (passage au « tous régimes » en 2015 ; avant 2015, seules les données du régime général étaient disponibles dans le Sniiram et centralisées), de la pandémie de Covid-19, les taux d’évolution des effectifs de bénéficiaires du dispositif des affections sur liste ont été étudiés durant quatre périodes distinctes : de 2005 à 2012, de 2012 à 2015, de 2015 à 2019 et de 2019 à 2022. Les années 2012 et 2015 ont été traitées selon deux méthodes de calcul, afin de prendre en compte les ruptures de série de 2012 et de 2015.
 
 <!-- p. 92 -->
-<!-- pied-page: 91 -->
 
 d’affections sur liste), puis + 2,2 % (2,1 %) entre 2012 et 2015, + 2,6 % (2,5 %) entre 2015 et 2019 et + 2,3 % (2,3 %) entre 2019 et 2022 (Figure 37)
 
@@ -2904,7 +2813,6 @@ Sources : pour les années 2015 à 2022 : Cnam (cartographie des pathologies et 
 Les niveaux de dépenses associées aux ALD sont variables, notamment en fonction de la pathologie et de la situation médicale du bénéficiaire.
 
 <!-- p. 93 -->
-<!-- pied-page: 92 -->
 
 La revue de dépenses réalisée par l’Inspection générale des affaires sociales (Igas) et l’Inspection générale des finances (IGF) sur le régime ALD montre que la dépense moyenne annuelle pour un patient en ALD, tous soins confondus, s’élève à 9 300 euros par an en 2021, pour un reste à charge moyen de 840 euros par an (soit une prise en charge à 91 % par l’assurance maladie obligatoire). Le dispositif contribue largement à l’accès aux soins des assurés concernés. Néanmoins, le reste à charge moyen d’un patient en ALD est 1,8 fois plus élevé, en 2021, que celui des assurés sans ALD, qui s’explique principalement par les dépenses sans lien avec la pathologie chronique prise en charge : 82 % du reste à charge n’est pas lié au traitement de l’ALD, selon la mission d’inspection. À ces restes à charge peuvent s’ajouter des restes à charge sur les frais de santé qui ne sont pas dans le panier de soins pris en charge par l’assurance maladie obligatoire et par les organismes complémentaires.
 
@@ -2927,7 +2835,6 @@ En 2022, le montant remboursé total des dépenses de santé des personnes en AL
 En 2023, le montant remboursé total des dépenses de santé des personnes en ALD est de 135,2 milliards d’euros, dont 64,9 milliards d’euros pour les soins hospitaliers, 58,3 milliards d’euros pour les soins de ville et 12 milliards d’euros pour les prestations en espèces. La part de la dépense des personnes en ALD, que les soins soient en rapport ou non avec l’ALD, dans le total de la dépense remboursée, est de 66,8 %, de 74,5 % pour les dépenses de soins hospitaliers et de 70,0 % pour les soins de ville. Cette part varie selon les postes de dépenses de 23,5 % pour les soins dentaires à 90,4 % pour les transports. Elle est de 91,1 % pour les soins infirmiers, de 82,5 % pour le médicament, de 51,6 % pour la biologie, de 41,6 % pour les médecins généralistes et de 50,0 % pour les médecins spécialistes.
 
 <!-- p. 94 -->
-<!-- pied-page: 93 -->
 
 La hausse des pathologies chroniques devrait se répercuter sur le dispositif des affections de longue durée avec 26,1 % de la population qui pourrait bénéficier de ce dispositif en 2035, soit 18 millions de personnes contre 8 millions de personnes en 2004 (12 % de la population) et 14,1 millions en 2023. Cette forte hausse se traduira par une croissance également importante des dépenses en lien avec ce dispositif qui pourraient alors représenter trois quarts des dépenses de santé contre deux tiers actuellement.
 
@@ -2938,7 +2845,7 @@ Les patients atteints d’une maladie chronique, du fait de la fréquence et de 
 Trois types de modèles émergent de cette comparaison et sont développés dans l’analyse qui suit. La comparaison s’intéresse principalement aux dispositifs financiers et non de coordination médicale : cela inclut les dispositifs d’exonération de copaiements ainsi que les approches de couverture financière étendue, telles que les aides financières ou la prise en charge à 100 % de certains soins dans le parcours du patient.
 
 <!-- tableau id=p094-t390 pages=94 -->
-Encadré 10 : Définition des restes à charge (RAC) et des copaiements pour les patients
+- **Titre** : Encadré 10 : Définition des restes à charge (RAC) et des copaiements pour les patients
 
 | L’Organisation de coopération et de développement économiques (OCDE) définit les paiements directs ou restes à charge (RAC) |
 | --- |
@@ -2960,7 +2867,6 @@ La prise en charge au sein d’un dispositif principalement conditionné par des
 \104. La comparaison internationale ne retient que la région de l’Angleterre pour son analyse.
 
 <!-- p. 95 -->
-<!-- pied-page: 94 -->
 
 pathologies105. En Italie, une liste de 64 maladies chroniques donne droit à une prise en charge complète (esenzioni per malattie croniche, exemptions pour maladies chroniques)106 d’un ensemble de soins adaptés aux besoins médicaux du patient (pacchetto prestazionale, paquet de prestations)107. Pour cinq de ces maladies108, l’éligibilité à l’exonération dépend d’un niveau de gravité109 établi à partir des critères des sociétés savantes et est globalement équivalente à ceux utilisés en France pour l’ALD d’après les recommandations de la Haute Autorité de santé (HAS)110. Les cancers ne sont pas inclus dans cette liste de maladies chroniques, mais ils bénéficient d’un régime d’exonération spécifique pour les soins liés aux pathologies oncologiques111.
 
@@ -3003,7 +2909,6 @@ En Belgique, la logique de régulation des RAC repose principalement sur un plaf
 \118. Rapport KCE, Belgique, 2022, consulté au 18 février 2025 : https://kce.fgov.be/fr/publications première est purement économique : le statut d’affection chronique est automatiquement octroyé au patient lorsque ses dépenses en santé dépassent 300 euros par trimestre sur deux ans119. Le statut est alors accordé pour les deux années suivantes. La seconde, plus complexe, entremêle trois critères : la nécessité de soins continus pendant au moins six mois ou une hospitalisation, la justification d’un montant de RAC liés seulement aux copaiements de plus de 450 euros sur l’année civile en cours ainsi que la situation socioéconomique du patient120. Le statut d’affection chronique est attribué pour une période de deux à cinq ans maximum sur validation d’un médecin-conseil. Outre la réduction plus rapide du plafond financier des RAC, cette deuxième condition d’éligibilité ouvre des droits à une allocation forfaitaire annuelle selon les besoins médicaux du patient121.
 
 <!-- p. 96 -->
-<!-- pied-page: 95 -->
 
 En Allemagne, les patients atteints d’une maladie chronique peuvent bénéficier d’un abaissement du seuil de dépenses de santé déclenchant l’exonération des restes à charge, qui passe de 2 % à 1 % de leur revenu brut annuel122. En 2023, ce dispositif concernait 4,8 % de la population123. L’accès au statut de patient chronique permettant un abaissement du seuil de dépenses dépend d’un justificatif de suivi médical d’un an et de la reconnaissance du caractère « grave » de la pathologie, c’est-à-dire que la maladie doit avoir atteint un certain degré de gravité clinique qui a une conséquence économique sur la vie quotidienne du patient124. Cette gravité est définie à partir de l’un des trois critères suivants qui peuvent également se cumuler125 : une perte d’autonomie de niveau 3 évaluée à partir d’un scoring médicosocial126, un degré d’incapacité ou de dommages fonctionnels de 60 points sur 100 évalué à partir d’un scoring clinique127, ou encore la nécessité vitale d’un traitement continu. L’évaluation des critères d’éligibilité est respectivement partagée entre plusieurs institutions : les caisses de soins affiliées aux caisses d’assurance maladie, les antennes régionales du ministère du Travail et des Affaires sociales et les services hospitaliers. L’entrée dans le dispositif se fait a posteriori, sur présentation des justificatifs médicaux et résultats d’évaluation à la caisse d’assurance maladie, et le statut est accordé pour cinq ans.
 
@@ -3038,7 +2943,6 @@ En Australie, bien qu’il n’existe pas de dispositif public spécifique pour 
 \129. Site officiel de l’INAMI consulté au 14 avril 2025 : https://www.inami.fgov.be/fr/professionnels/professionnels-de-la-sante/medecins/qualite-des-soins/trajets-de-soins
 
 <!-- p. 97 -->
-<!-- pied-page: 96 -->
 
 Plan – GPMP), renouvelables tous les douze mois, qui ouvrent droit à cinq soins complémentaires entièrement remboursés (éducation thérapeutique, séances de diététique, etc.). Ce plan, établi par un médecin généraliste, peut déboucher sur des programmes de soins coordonnés interdisciplinaires plus complexes comme les Team Care Arrangements (prises en charge pluridisciplinaires coordonnées)130. Environ 11 % des Australiens131 bénéficient d’un GPMP dans le cadre d’une maladie chronique.
 
@@ -3057,7 +2961,7 @@ Ces modèles gagnent toutefois à être mis en regard avec d’autres prises en 
 Tableau 15 : Comparaison internationale de la part de la population bénéficiant d’une prise en charge financière en tant que
 
 <!-- tableau id=p097-t418 pages=97 -->
-patients chroniques
+- **Titre** : patients chroniques
 
 | Pays | Type de dispositif spécifique aux patients chroniques | Critères d’éligibilité | Part de la population (%) |
 | --- | --- | --- | --- |
@@ -3065,9 +2969,9 @@ patients chroniques
 | Belgique | Abaissement du bouclier sanitaire | Principalement financiers | 12 |
 | Australie | Prise en charge à 100 % de 5 soins dans le cadre du parcours « patients » | Cliniques | 11 |
 | France | Exonération du ticket modérateur | Cliniques | 19 |
-<!-- /tableau -->
 
-Champ : données agrégées par pays, 2020-2024 Source : Cnam
+- **Champ** : données agrégées par pays, 2020-2024 Source : Cnam
+<!-- /tableau -->
 
 \130. Site du gouvernement australien consulté au 12 mars 2025 : https://www.servicesaustralia.gov.au/prepare-gpmp-tcas-or-mhcc?context=20
 
@@ -3080,7 +2984,6 @@ Champ : données agrégées par pays, 2020-2024 Source : Cnam
 \134. Beerman, B., Meijer, M., Jong, J. de, Brabers, A. Onderzoek naar collectieve zorgverzekeringen: inzicht in het aanbod, de deelnamegraad en de gemaakte afspraken. Utrecht: Nivel, 2024. 63 p. https://www.nivel.nl/nl/nieuws/daling-van-het-aantal-collectieve-zorgverzekeringen-zet-door-2024
 
 <!-- p. 98 -->
-<!-- pied-page: 97 -->
 
 ###### 3.2.3. Les programmes d’action en faveur des dépistages et de l’accompagnement des patients chroniques
 
@@ -3105,7 +3008,6 @@ Prado (programme d’accompagnement du retour à domicile) accompagne les patien
 Le volet sophia, quant à lui, est un service d’accompagnement destiné aux personnes souffrant de pathologies chroniques à risque cardiovasculaire qui vise à renforcer l’adhésion au traitement et à encourager les comportements favorables à la santé. Initialement conçu pour les diabétiques (plus de 800 000 adhérents), sophia s’étend en 2025 aux patients souffrant de maladies cardiovasculaires. Le dispositif repose sur des entretiens téléphoniques menés par des infirmiers, offrant un soutien personnalisé, une sensibilisation aux habitudes de vie et à l’importance d’un suivi régulier. Il est également mis à disposition des patients concernés une documentation régulière, notamment le magazine sophia & vous (prochainement dématérialisé), pour les informer de manière continue.
 
 <!-- p. 99 -->
-<!-- pied-page: 98 -->
 
 Ces deux dispositifs se complètent et s’intègrent dans la feuille de route dédiée aux MCVA, où la détection précoce, le parcours structuré et l’engagement du patient constituent les trois leviers fondamentaux. Prado assure une transition hospitalière sécurisée et coordonnée, tandis que sophia permet une continuité éducative et de sensibilisation comportementale. Cette double approche permet non seulement de renforcer la qualité de la prise en charge, mais aussi de prévenir les complications évitables, de réduire les hospitalisations récurrentes et d’optimiser les dépenses liées aux pathologies chroniques.
 
@@ -3128,7 +3030,6 @@ Afin de prévenir les complications liées aux pathologies chroniques, l’Assur
 \136. Perrine, AL., Lecoffre, C., Olié, V., Prévalence de l’hypertension artérielle chez les adultes en France en 2015, étude Esteban, Rev. Epidémiol. Santé Publique, 2018 ;66(Suppl1):S50.
 
 <!-- p. 100 -->
-<!-- pied-page: 99 -->
 
 Figure 38 : Extrait d’un outil de diagnostic territorial sur les patients diabétiques, concernant leur recours annuel au médecin
 
@@ -3153,7 +3054,6 @@ Le deuxième niveau d’accompagnement sera mis en œuvre progressivement en 202
 Les données scientifiques sont formelles en ce qui concerne l’intérêt de la pratique de l’activité physique pour les différentes maladies chroniques, notamment dans la réduction des complications. L’Assurance Maladie promeut la prescription de l’activité physique adaptée (APA) auprès de l’ensemble des médecins généralistes, ainsi que des sages-femmes, infirmiers, pharmaciens et masseurs-kinésithérapeutes. L’objectif étant d’outiller les professionnels pour faciliter leur travail dans l’incitation des patients à la pratique d’activité physique ou d’activité physique adaptée, notamment en les informant sur les ressources territoriales (Maisons Sport-Santé, offres associatives, etc.). L’Assurance Maladie propose depuis le rapport Charges et produits pour 2024 le remboursement du bilan de l’APA, au bénéfice des patients atteints de diabète ou d’un cancer – pour lesquels l’APA est indiquée par la HAS dans un parcours de soins organisé.
 
 <!-- p. 101 -->
-<!-- pied-page: 100 -->
 
 ###### L’Assurance Maladie va communiquer sur le risque cardiovasculaire auprès du grand public
 
@@ -3178,7 +3078,6 @@ Mettre en place un suivi spécifique des populations de patients chroniques les 
 Dans le prolongement de l’objectif d’instaurer un suivi populationnel des patients chroniques, l’activité hospitalière pourrait être recentrée sur les prises en charge des situations aiguës afin de mieux prévenir les complications pour les patients atteints de pathologies chroniques. Cela impliquerait de renforcer certaines exigences de qualité (26 % des sites de chirurgie oncologique urologique ne respectent pas les seuils d’activité), mais aussi de permettre une prise en charge en ville de prestations actuellement réalisées en milieu hospitalier (41 % des passages aux urgences pourraient être pris en charge en soin de ville ; le taux de chirurgie ambulatoire est de 63,8 %, ce qui reste loin de l’objectif de 80 %). En libérant du temps médical chez les praticiens hospitaliers, ces derniers seraient alors plus en capacité d’assurer un suivi populationnel des patients chroniques dont l’état n’est pas stabilisé.
 
 <!-- p. 102 -->
-<!-- pied-page: 101 -->
 
 Afin de renforcer la prévention tertiaire dans un objectif d’amélioration de la qualité des soins et de soutenabilité du système de santé, l’Assurance Maladie recommande d’assurer une surveillance populationnelle, s’appuyant sur les nouvelles technologies du numérique en santé, et de mettre en place un financement incitatif pour les structures et équipes en charge.
 
@@ -3205,7 +3104,6 @@ Dans le cadre des réflexions sur la dynamique des pathologies chroniques, des �
 \138. https://www.has-sante.fr/jcms/c_810262/fr/avis-de-la-has-sur-la-liste-et-les-criteres-medicaux-d-admission-en-affections-de-longue-duree-ald-decembre-2007 une refonte du dispositif en proposant trois scénarios d’évolution. Il était notamment proposé, pour certaines affections du champ cardiovasculaire (AVC, maladie coronarienne, diabète ou néphropathies chroniques), une option qui prendrait uniquement en charge en affection de longue durée (ALD) les situations de gravité clinique avérée. L’objectif était de faire en sorte que l’exonération coïncide mieux avec les situations où le parcours de soins est susceptible de provoquer des « restes à charge » élevés : les formes ou les phases les moins coûteuses des affections concernées ne seraient donc plus prises en charge à 100 %. La HAS suggérait également que soient étudiés les dispositifs de bouclier sanitaire en vigueur en Allemagne ou en Belgique.
 
 <!-- p. 103 -->
-<!-- pied-page: 102 -->
 
 Récemment, au regard de la croissance importante du dispositif des affections de longue durée, l’Inspection générale des finances (IGF) et l’Inspection générale des affaires sociales (Igas)139 ont repris ces réflexions permettant ainsi de disposer d’éléments à date sur les différentes évolutions possibles du système des ALD. Cette étude s’inscrit donc dans la lignée des travaux de la HAS.
 
@@ -3232,7 +3130,6 @@ Mon espace santé et la version 2 de sophia constitueront de surcroît deux vect
 \140. Haute Autorité de santé, Rapport d’activité 2007.
 
 <!-- p. 104 -->
-<!-- pied-page: 103 -->
 
 compréhension du parcours de santé. L’entrée en ALD doit s’accompagner de l’activation par l’assuré de son espace de santé numérique pour favoriser la coordination des soins.
 
@@ -3251,7 +3148,6 @@ Pour les patients en ALD, l’ensemble des produits ou prestations est pris en c
 À court terme, afin de renforcer la pertinence des prescriptions et des dépenses associées aux ALD, il pourrait être envisagé de ne plus permettre la prise en charge à 100 % des prestations ou des produits de santé dont l’efficacité ne justifie pas un tel niveau de remboursement – ou qui ne présentent pas de lien avec une ALD, par exemple les cures thermales qui seraient alors remboursées selon le droit commun pour tous les assurés y compris ceux qui bénéficient d’une exonération au titre d’une affection de longue durée.
 
 <!-- p. 105 -->
-<!-- pied-page: 104 -->
 
 Proposition 20 : Sécuriser le parcours de prévention tertiaire des personnes souffrant de pathologies chroniques (éducation thérapeutique, sophia 2.0, télésurveillance, activité physique adaptée – APA) et assurer une surveillance populationnelle possiblement portée par les établissements de santé pour les patients non stabilisés, avec un financement incitatif (sur le modèle de l’expérimentation « article 51 » CECICS – cellules d’expertise et de coordination de l’insuffisance cardiaque sévère)
 
@@ -3268,7 +3164,6 @@ Entre 2019 et 2023, les indemnités journalières en cas d’arrêt maladie ont 
 La réglementation dense et spécifique à chaque statut de travailleur entraîne un manque de lisibilité à la fois pour les salariés et les employeurs. Les conditions d’ouverture de droits et les modalités de calcul des indemnités journalières varient considérablement selon la catégorie de travailleur (salarié, indépendant…), ajoutant une complexité supplémentaire. Celle-ci se traduit par des différences de traitement entre assurés, exacerbées par les disparités dans la couverture prévoyance offerte par les employeurs à leurs salariés. Les grandes entreprises sont par exemple plus susceptibles de couvrir les jours de carence ou d’assurer un maintien de salaire que les petites entreprises créant de fait des inégalités de traitement entre les salariés. Par ailleurs, les règles actuelles, notamment autour de la prescription, n’assurent pas toujours un suivi adapté à la pathologie des assurés en arrêt. Il semble ainsi nécessaire d’étudier la mise en œuvre d’un système plus juste et plus soutenable permettant un suivi efficient des personnes en arrêt.
 
 <!-- p. 106 -->
-<!-- pied-page: 105 -->
 
 ###### 3.3.1. Un système complexe de prise en charge générant une dépense croissante
 
@@ -3293,7 +3188,6 @@ L’analyse faite sur une longue période permet d’isoler certains de ces effe
 Au total, les facteurs économiques (notamment la hausse des salaires) et démographiques expliquent environ 60 % de la progression des dépenses d’indemnités journalières sur la période récente : 64 % entre 2010 et 2019, et 57 % entre 2019 et 2023 (Figure 39).
 
 <!-- p. 107 -->
-<!-- pied-page: 106 -->
 
 Les 40 % restants s’expliquent par une hausse de la sinistralité à âge donné, c’est-à-dire une augmentation de la fréquence ou de la durée des arrêts à caractéristiques démographiques équivalentes (âge et sexe). Cette tendance repose à la fois sur un allongement de la durée moyenne des arrêts et sur une hausse de la proportion de personnes indemnisées à âge identique. Les causes précises de cette progression de la sinistralité restent difficiles à cerner, et encore plus à quantifier. Elle pourrait être liée à une dégradation des conditions de travail. En effet, ces dernières années, l’exposition à des pénibilités physiques (Mauroux et al., 2021 ; Algava et Nass, 2023 ; Havet et Penot, 2021) et à des contraintes psychosociales (Havet et Penot, 2023) – toutes deux fortement associées aux arrêts de travail (Inan, 2013 ; Pollak, 2015 ; Havet et Plantier, 2023) – a augmenté. Un autre facteur concerne les arrêts de travail non justifiés, comme le révèlent les contrôles réalisés par le service médical de l’Assurance Maladie auprès des assurés et des prescripteurs. Plus généralement, les causes sont multifactorielles, incluant, au-delà des conditions de travail et des facteurs de pénibilité, des déterminants économiques comme la précarité, des disparités territoriales avec des inégalités d’accès aux soins, ainsi que des profils de prescripteurs très variés, avec parfois des comportements de surprescriptions.
 
@@ -3338,7 +3232,6 @@ Pour illustrer la hausse du recours, le nombre de jours indemnisés d’arrêts 
 -En 2024, les tranches extrêmes (moins de 29 ans et plus de 60 ans) représentent 20 % des jours indemnisés pour les indemnités journalières de plus de trois mois. En revanche, leur contribution à la croissance du nombre de jours indemnisés est de 53 %.
 
 <!-- p. 108 -->
-<!-- pied-page: 107 -->
 
 Figure 40 : Nombre de jours indemnisés d’arrêts de plus de trois mois par âge (30-39, 40-49, 50-59 ans à gauche, 29, 60-61,
 
@@ -3363,7 +3256,6 @@ Champ : régime général – France entière Source : Cnam (système national d
 À la différence des remboursements de soins, la croissance des indemnités journalières de plus de trois mois est principalement portée par des personnes qui ne souffrent pas d’une affection de longue durée (ALD). En effet, en 2013, le nombre de jours indemnisés des personnes en ALD représentait 40 % des indemnités journalières contre 33 % en 2024. On constate que le nombre de jours indemnisés a fortement augmenté durant la crise Covid. En 2024, le nombre de jours indemnisés reste supérieur à la tendance d’avant crise sanitaire (Figure 42).
 
 <!-- p. 109 -->
-<!-- pied-page: 108 -->
 
 Figure 42 : Nombre de jours indemnisés d’arrêts de plus de 3 mois, corrigé des variations saisonnières, en fonction du statut de
 
@@ -3378,7 +3270,6 @@ Pour les pathologies ou les accidents ne relevant pas du régime des ALD, l’in
 La sortie du dispositif d’indemnisation des arrêts de travail liés à une ALD non exonérante peut être le fait d’une reprise spontanée du travail de l’assuré ou d’un arrêt par le service médical ayant constaté soit une aptitude au travail, soit une incapacité stabilisée pouvant conduire à une indemnisation au titre de l’invalidité. Les dépenses d’indemnités journalières liées à des soins continus de plus de six mois (ALD non exonérante) représentent, en 2023, trois fois celles des personnes en affection de longue durée : 3,17 milliards d’euros pour 401 000 arrêts. Le nombre d’arrêts concernés augmente chaque année de plus de 6,4 % alors que celui des ALD n’a augmenté que de 0,9 % par an (Figure 43).
 
 <!-- p. 110 -->
-<!-- pied-page: 109 -->
 
 Figure 43 : Croissance des arrêts en affection de longue durée (ALD) et en ALD dite « non exonérante » entre 2017 et 2022, en
 
@@ -3403,16 +3294,13 @@ En effet, la réglementation relative aux conditions d’ouverture de droits et 
 Les modalités d’attribution des indemnités journalières maladie et leurs modalités de calcul s’avèrent particulièrement complexes à mettre en œuvre.
 
 <!-- p. 111 -->
-<!-- pied-page: 110 -->
 
 Tableau 16 : Conditions d’ouverture de droits aux indemnités journalières maladie (IJ) et calcul de l’indemnité journalière
 
 maladie
 
-###### Conditions d’ouverture de droits aux indemnités journalières maladie
-
 <!-- tableau id=p111-t107 pages=111 -->
-Conditions d’ouverture de droits aux indemnités journalières maladie
+- **Titre** : Conditions d’ouverture de droits aux indemnités journalières maladie
 
 |  |  |  |  |  |  | Nombre d’heures / | Période de référence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3439,7 +3327,7 @@ revenus
 revenus
 
 <!-- tableau id=p111-t278 pages=111 -->
-journalière (IJ)
+- **Titre** : journalière (IJ)
 
 | Revenus bruts | 1,4 Smic (plafond mensuel) | 3 mois |  | Revenus |
 | --- | --- | --- | --- | --- |
@@ -3478,7 +3366,6 @@ Indépendamment de cette obligation, la convention collective des cadres de 1947
 \141. Loi de mensualisation du 19 janvier 1978 qui prévoit le maintien en tout ou partie du salaire en cas d’arrêt maladie. En sont exclus : les travailleurs à domicile, les saisonniers, les intermittents et intérimaires.
 
 <!-- p. 112 -->
-<!-- pied-page: 111 -->
 
 taille des entreprises. Par exemple, 84 % des établissements de plus de 500 salariés prennent en charge les jours de carence alors que moins de 40 % des établissements de moins de dix salariés proposent cette couverture.
 
@@ -3503,10 +3390,9 @@ Sources : Direction de la recherche, des études, de l’évaluation et des stat
 En 2023, les principaux prescripteurs d’arrêts maladie sont les médecins libéraux (généralistes : 74 % et spécialistes : 10 %), devant les médecins salariés des établissements de santé (13 %). Cette donnée est stable depuis plusieurs années.
 
 <!-- p. 113 -->
-<!-- pied-page: 112 -->
 
 <!-- tableau id=p113-t093 pages=113 -->
-Tableau 18 : Lieu d’exercice des prescripteurs des arrêts maladie entre 2019 et 2023
+- **Titre** : Tableau 18 : Lieu d’exercice des prescripteurs des arrêts maladie entre 2019 et 2023
 
 | Année de prescription 2019 2020 2021 2022 2023 Année de prescription 2019 | Nombre de prescriptions d'arrêt ayant donné lieu à indemnisation Salariés N dont généralistes et dont spécialistes Salariés de centres d'établissements Libéraux* (en millions) libéraux libéraux de santé (hors centres de santé) 14,2 85 % 74 % 11 % 1 % 13 % 16,4 88 % 79 % 9 % 2 % 10 % 15,3 86 % 76 % 10 % 2 % 12 % 16,7 86 % 76 % 10 % 2 % 12 % 16,1 85 % 74 % 10 % 2 % 13 % Nombre de journées indemnisées associé Salariés N dont généralistes et dont spécialistes Salariés de centres d'établissements Libéraux* (en millions) libéraux libéraux de santé (hors centres de santé) 261 83 % 67 % 17 % 1 % 15 % | Nombre de prescriptions d'arrêt ayant donné lieu à indemnisation Salariés N dont généralistes et dont spécialistes Salariés de centres d'établissements Libéraux* (en millions) libéraux libéraux de santé (hors centres de santé) 14,2 85 % 74 % 11 % 1 % 13 % 16,4 88 % 79 % 9 % 2 % 10 % 15,3 86 % 76 % 10 % 2 % 12 % 16,7 86 % 76 % 10 % 2 % 12 % 16,1 85 % 74 % 10 % 2 % 13 % Nombre de journées indemnisées associé Salariés N dont généralistes et dont spécialistes Salariés de centres d'établissements Libéraux* (en millions) libéraux libéraux de santé (hors centres de santé) 261 83 % 67 % 17 % 1 % 15 % |
 | --- | --- | --- |
@@ -3515,10 +3401,9 @@ Tableau 18 : Lieu d’exercice des prescripteurs des arrêts maladie entre 2019 
 | 2022 | 316 84 % 68 % 15 % 2 % | 14 % |
 | 2023 | 316 83 % 66 % 16 % 2 % | 14 % |
 
-* Les sages-femmes et les dentistes peuvent également prescrire des arrêts
+- **Note** : * Les sages-femmes et les dentistes peuvent également prescrire des arrêts
+- **Source** : Cnam (SNDS)
 <!-- /tableau -->
-
-Source : Cnam (SNDS)
 
 ###### Des durées de prescription parfois très longues et inadaptées pour un suivi pertinent des patients
 
@@ -3531,7 +3416,6 @@ Cette situation de prescription d’arrêts pour de longues durées se retrouve 
 Depuis 2010, l’Assurance Maladie met à disposition des fiches repères pour fournir une aide à la pratique du médecin et au dialogue avec le patient. Ces fiches mentionnent les durées indicatives d’arrêt de travail pour des situations cliniques particulières ou des pathologies courantes et en fonction du poste de travail occupé ou du type d’intervention (chirurgie lourde, soins ambulatoires…). Ces fiches sont élaborées avec le concours de la HAS et en collaboration étroite avec les experts des sociétés savantes. Elles tiennent compte des référentiels français, existant en traumatologie principalement, et étrangers (américain, espagnol, anglais) et s’appuient sur des données terrain via l’analyse des durées réelles prescrites par pathologie dans le système national d’information interrégimes de l’Assurance Maladie (Sniiram).
 
 <!-- p. 114 -->
-<!-- pied-page: 113 -->
 
 ###### La majorité des 68 fiches réalisées142 concerne des interventions chirurgicales, mais également des pathologies ostéo-articulaires ou traumatiques.
 
@@ -3560,7 +3444,6 @@ Champ : arrêts prescrits via le télé-service dédié en 2023 ⸱ Source : Cna
 \142. Prescrire ou renouveler un arrêt de travail. Assurance Maladie. https://www.ameli.fr/bouches-du-rhone/medecin/exercice-liberal/regles-de-prescription-et-formalites/arret-de-travail/prescription-ou-renouvellement-d-un-arret-de-travail
 
 <!-- p. 115 -->
-<!-- pied-page: 114 -->
 
 ###### 3.3.2. Faire évoluer le système d’indemnisation des arrêts de travail afin de garantir une prise en charge juste, équitable et efficace
 
@@ -3593,7 +3476,6 @@ Parallèlement, les salariés dont l’activité est discontinue ne bénéficien
 Ce système créé en 1978 et accessible aux seuls salariés « mensualisés » ne paraît plus vraiment adapté à l’activité des salariés qui sont désormais beaucoup plus mobiles et ne réalisent plus l’ensemble de leur carrière au sein de la même entreprise.
 
 <!-- p. 116 -->
-<!-- pied-page: 115 -->
 
 En vue de favoriser une plus grande équité de traitement pour les salariés, quelle que soit la catégorie de salarié concerné (salariés travaillant à domicile, salariés saisonniers, salariés intermittents et salariés temporaires), un élargissement de la protection offerte par cette loi pourrait être étudié pour l’ensemble des salariés et indépendamment de toute notion de mensualisation.
 
@@ -3628,7 +3510,6 @@ Plusieurs moyens permettent aujourd’hui de déclarer un arrêt de travail par 
 Afin de faciliter le renseignement du motif de l’arrêt de travail et de la durée associée par le prescripteur, l’e-AAT et les logiciels des professionnels de santé pourraient proposer des listes déroulantes des motifs. Une fois le motif sélectionné, les dates de l’arrêt seraient complétées automatiquement conformément aux recommandations. Une autre option pourrait consister en l’affichage d’une fenêtre pop-up uniquement lorsque la durée d’arrêt renseignée par le prescripteur n’est pas celle recommandée. Le prescripteur gardera, dans tous les cas, la possibilité de modifier les dates prescrites en fonction de la situation.
 
 <!-- p. 117 -->
-<!-- pied-page: 116 -->
 
 Compte tenu de l’impossibilité matérielle de mentionner la liste complète sur le formulaire papier, il pourrait être intégré un QR code renvoyant sur une page dédiée avec les mêmes informations que le prescripteur consulterait après avoir scanné le QR code s’il a un doute sur la durée d’arrêt de travail préconisée.
 
@@ -3657,7 +3538,6 @@ Les situations médicales autorisant la prescription d’un droit au télétrava
 Confrontés à des situations complexes d’arrêt de travail pour leurs patients, qui peuvent être liées à des problématiques de santé, à des difficultés sociales ou à des conflits professionnels, les médecins libéraux expriment souvent des difficultés à trouver les bons interlocuteurs au sein de l’Assurance Maladie pour gérer ces cas complexes.
 
 <!-- p. 118 -->
-<!-- pied-page: 117 -->
 
 L’expérimentation du dispositif SOS IJ (pour « indemnités journalières »), dont l’objectif est d’offrir aux médecins un point d’entrée unique vers l’Assurance Maladie afin de les aider face aux situations complexes d’arrêt de travail, a été conduite entre fin janvier et fin mai 2025 dans les départements du Rhône et d’Eure-et-Loir auprès de plus de 2 500 médecins.
 
@@ -3694,7 +3574,6 @@ Pour favoriser ces échanges, l’Assurance Maladie mettra prochainement en plac
 \143. À noter, depuis la loi de financement de la Sécurité sociale pour 2025, l’Assurance Maladie est autorisée à informer l’employeur en cas de fraude aux indemnités journalières d’un de ses salariés.
 
 <!-- p. 119 -->
-<!-- pied-page: 118 -->
 
 ###### Repenser la prise en charge des arrêts longs pour accompagner le retour au travail
 
@@ -3715,12 +3594,10 @@ Avec plus de 170 000 accompagnements réalisés par le service social, l’Ass
 \144. Acteurs de la remobilisation et de la compensation : institutions en charge d’ensembles d’actions, de mesures et d’aides techniques et humaines visant à aider une personne à retrouver des capacités et à développer de nouvelles compétences, afin de l’aider à vivre de manière autonome, de favoriser son retour à la vie active ou à une participation accrue à la vie sociale. Ces acteurs, partenaires de l’Assurance Maladie, s’adressent à des personnes ayant perdu en autonomie (situation de handicap) et sont, par exemple, Cap emploi, l’Association de gestion du fonds pour l’insertion des personnes handicapées (Agefiph), l’association Objectif emploi des travailleurs handicapés (OETH).
 
 <!-- p. 120 -->
-<!-- pied-page: 119 -->
 
 # 4. Le juste soin au juste prix
 
 <!-- p. 121 -->
-<!-- pied-page: 120 -->
 
 ###### 4.1. Atteindre une régulation du prix du médicament compatible avec nos objectifs de soutenabilité financière du système de santé
 
@@ -3745,7 +3622,6 @@ Malgré la diminution des dépenses grâce aux remises et à la clause de sauveg
 \146. Montant estimé.
 
 <!-- p. 122 -->
-<!-- pied-page: 121 -->
 
 Figure 50 : Évolution des dépenses remboursées, des montants des remises produits, des montants de la contribution M, entre
 
@@ -3758,7 +3634,6 @@ Sources : Medic’AM, Retroced’AM, ScanSanté, Comité économique des produit
 La montée en charge des « remises produits » (Figure 51) est particulièrement spectaculaire depuis 2017, où elles atteignent successivement 1,4 milliard d’euros (2017), 5,7 milliards d’euros (2022) puis 8,0 milliards d’euros (2024), montée en charge expliquée notamment par les évolutions de l’accord-cadre régissant les relations entre le CEPS et les Entreprises du médicament (Leem). Ces remises sont très majoritairement concentrées sur les médicaments innovants, c’est-à-dire des médicaments ayant une amélioration du service médical rendu (ASMR) I à III : leur part dans le total des remises atteint 5,7 milliards d’euros en 2024, soit plus de 70 % du montant total des « remises produits », contre 0,8 milliard d’euros en 2017. Les médicaments d’ASMR IV, historiquement moins générateurs de remises, voient également leur contribution augmenter, atteignant 2,0 milliards d’euros en 2024, contre 0,5 milliard d’euros sept ans plus tôt.
 
 <!-- p. 123 -->
-<!-- pied-page: 122 -->
 
 Figure 51 : Évolution des montants des remises produits selon le meilleur niveau d’amélioration du service médical rendu
 
@@ -3829,7 +3704,6 @@ Ces exclusions ont pour objectif de se focaliser sur la part de la dépense qui 
 Le niveau d’ASMR intervient dans la fixation du prix d’un médicament remboursable. Concernant les dépenses ventilées par ASMR, pour les produits ayant plusieurs niveaux d’ASMR en fonction des indications thérapeutiques, seul le meilleur niveau d’ASMR a été retenu, sans s’intéresser à la date d’obtention de ce dernier. La commission de la transparence, dès 2000, a intégré l’ASMR dans ses avis.
 
 <!-- p. 124 -->
-<!-- pied-page: 123 -->
 
 ###### L’innovation : le principal moteur de la croissance des dépenses
 
@@ -3842,7 +3716,6 @@ La catégorie des médicaments à ASMR V, comprenant des médicaments n’apport
 La catégorie « Médicaments ayant perdu leur brevet » regroupe les génériques, biosimilaires et médicaments anciens (autorisation de mise sur le marché (AMM) antérieure à 1998). Si elle connaît une baisse entre 2017 et 2019 (de 11,5 à 10,8 milliards d’euros), elle progresse de 0,6 milliard d’euros entre 2021 et 2024, représentant un poste de dépenses toujours significatif. Cette relative résistance, malgré les politiques actives de promotion des génériques et biosimilaires, traduit une régulation sans doute moins importante sur cette période et l’existence d’un socle incompressible de prescriptions pour des molécules anciennes, mais toujours très utiles dans la pratique courante. La part relative de cette catégorie dans les dépenses totales diminue néanmoins sensiblement, passant de 40,8 % en 2017 à 33,6 % en 2024, illustrant le déplacement progressif des ressources vers les médicaments plus récents. Cette tendance, accentuée après 2021, reflète une transformation des prescriptions de médicaments en France.
 
 <!-- p. 125 -->
-<!-- pied-page: 124 -->
 
 Figure 52 : Évolution des dépenses remboursables nettes de remises produits, selon le niveau d’amélioration du service médical
 
@@ -3873,7 +3746,6 @@ Sources : Medic’AM, Retroced’AM, ScanSanté, Comité économique des produit
 On observe une différence notable entre la croissance des dépenses en ville et à l’hôpital. Les dépenses liées aux médicaments délivrés à l’hôpital ont connu une croissance plus rapide, avec un taux de croissance annuel moyen de 14,0 % entre 2017 et 2024 et un quasi-doublement des dépenses de médicaments dites « en sus » à l’hôpital, passant de 3,4 milliards d’euros à 6,2 milliards d’euros, contre une évolution dynamique, mais plus contenue, de 3,3 % pour les médicaments délivrés en ville (officine et rétrocession). Cette disparité s’explique notamment par l’arrivée récente de traitements innovants et coûteux, principalement administrés en milieu hospitalier. Entre 2020 et 2024, le taux de croissance annuel moyen des dépenses remboursables nettes de remises produits en ville s’élève à 4,4 %, contre - 2,1 % entre 2017 et 2019 en raison de la régulation forte sur cette dépense et le transfert d’une partie des marges des pharmaciens d’officine vers des honoraires de dispensation.
 
 <!-- p. 126 -->
-<!-- pied-page: 125 -->
 
 Figure 53 : Comparaison des dépenses remboursables en ville (officine et rétrocession) et à l’hôpital (liste en sus et accès
 
@@ -3898,7 +3770,6 @@ En 2024, les dépenses de la liste en sus ont atteint 9,3 milliards d’euros, e
 Les anticancéreux dominent le marché avec 6,25 milliards d’euros, tandis que les immunosuppresseurs et les immunoglobulines affichent des croissances très soutenues, respectivement + 24,2 % et + 20,0 %. Le marché est fortement concentré autour de cinq spécialités : Keytruda® génère à lui seul 2,1 milliards d’euros en 2024 et occupe une position dominante, suivi de près par Darzalex®, Opdivo®, Imfinzi® et Enhertu®.
 
 <!-- p. 127 -->
-<!-- pied-page: 126 -->
 
 ###### Une forte évolution des coûts de traitement pour les médicaments apportant une amélioration thérapeutique mineure
 
@@ -3915,7 +3786,6 @@ La hausse, ces dernières années, des coûts de traitement des médicaments ave
 \147. L’interprétation des analyses basées sur l’ASMR doit être prudente. En effet, un médicament peut avoir plusieurs indications apportant potentiellement chacune une plus-value thérapeutique différente. Un médicament peut donc avoir plusieurs ASMR. Dans l’analyse, l’ASMR la plus favorable a été retenue, ce qui met en avant sa plus-value maximale, mais ne reflète pas toujours la réalité globale de son intérêt dans chacune de ses indications. Par exemple, les innovations en cancérologie concentrent ainsi des ASMR élevées et des dépenses importantes, tandis que les maladies chroniques courantes sont souvent classées en ASMR IV ou V. Par ailleurs, l’ASMR ne prend pas en compte l’impact budgétaire global ni le volume de patients traités.
 
 <!-- p. 128 -->
-<!-- pied-page: 127 -->
 
 Figure 54 : Comparaison de la dépense remboursable, nette de remises, par patient, selon le niveau d’amélioration du service
 
@@ -3987,7 +3857,6 @@ Une étude présentée dans le rapport Charges et produits de 2017 (Propositions
 Dans le cadre de ses réflexions sur l’accès et le coût des médicaments contre le cancer, l’Assurance Maladie a mené une actualisation de cette étude sur la période 2016-2023. L’objectif de cette étude est de décrire l’évolution du coût par année de vie gagnée des médicaments anticancéreux au cours de cette période et de mettre le coût de ces médicaments au regard du critère de bénéfice clinique démontré au moment de l’inscription du produit.
 
 <!-- p. 129 -->
-<!-- pied-page: 128 -->
 
 Encadré 14 : Méthode et limites de l’étude
 
@@ -4022,7 +3891,6 @@ Ensuite, s’agissant de la détermination du bénéfice des produits analysés,
 Par ailleurs, le bénéfice clinique n’est pas le seul critère de l’ASMR. En effet, selon la doctrine de la commission de la transparence, l’ASMR repose également sur la qualité de la démonstration, la qualité de vie et le besoin médical. Ces critères ne sont pas explorés dans cette étude.
 
 <!-- p. 130 -->
-<!-- pied-page: 129 -->
 
 Concernant les coûts, l’analyse se limite aux prix à l’inscription des produits et ne tient pas compte des évolutions des prix au cours du temps pour un produit donné. Par ailleurs, la tarification par produit ne permet pas d’avoir la granularité du coût par indication. Ainsi pour certains produits, il est possible que le coût de certaines indications ait été porté par une autre indication. Ce biais est d’autant plus important pour les coûts nets, étant donné qu’ils ont été observés deux ans après la première fixation du prix, car d’autres indications auraient pu être tarifées dans ce laps de temps.
 
@@ -4043,7 +3911,6 @@ Figure 55 : Diagramme de flux : sélection des indications non retenues
 Source : Cnam
 
 <!-- p. 131 -->
-<!-- pied-page: 130 -->
 
 Les 35 indications retenues correspondaient à 31 produits différents. Parmi ces 35 indications, la distribution des ASMR obtenues était la suivante : quatorze ASMR de niveau III ou progrès thérapeutique modéré, quatorze AMSR de niveau IV ou progrès thérapeutique mineur et sept ASMR de niveau V ou absence de progrès thérapeutique. Les indications en oncologie solide étaient les plus représentées par rapport à celles d’oncohématologie (26 indications, 74 %), les indications dans le cancer du sein étant les plus fréquentes (28 %). Pour 17 indications (48 %), il s’agissait d’une association de traitement, majoritairement avec un autre médicament anticancéreux.
 
@@ -4056,7 +3923,7 @@ Les résultats de l’évolution du coût d’une indication par année de vie g
 Les résultats de l’analyse complémentaire des coûts nets portant sur les indications des produits matures (au moins deux ans de commercialisation) en confortent les résultats, suggérant également une augmentation du prix par année de vie gagnée entre 2016 et 2021, bien que moins importante que pour le prix facial. En considérant les prix nets, le coût incrémental moyen par année de vie gagnée (Analyse 2) a augmenté de 57 % entre le début (2016-2017) et la fin de l’étude (2019-2021). En excluant les produits à AMSR V, plus fréquents sur la période 2016-2017, cette évolution passe à 63 %.
 
 <!-- tableau id=p131-t406 pages=131 -->
-Tableau 19 : Coût moyen d’une indication par année de vie gagnée hors remise sur la période, entre 2016 et 2023
+- **Titre** : Tableau 19 : Coût moyen d’une indication par année de vie gagnée hors remise sur la période, entre 2016 et 2023
 
 |  |  | Coût moyen d’une indication par année de vie gagnée | Coût moyen d’une indication par année de vie gagnée | Coût moyen d’une indication par année de vie gagnée | Coût moyen d’une indication par année de vie gagnée | Coût moyen d’une indication par année de vie gagnée |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4064,12 +3931,11 @@ Tableau 19 : Coût moyen d’une indication par année de vie gagnée hors remis
 |  |  | 2016-2017 |  | 2019-2020 |  | 2022-2023 |
 | Analyse 1 : coût du traitement expérimental rapporté à son bénéfice | 144 520 € (11 indications) |  | 208 701 € (10 indications) |  | 332 511 € (6 indications) |  |
 | Analyse 2 (incrémentale) : coût du traitement expérimental rapporté à son bénéfice et considérant la différence de coût entre le traitement expérimental et le comparateur de l’étude | 94 240 € (11 indications) |  | 193 701 € (10 indications) |  | 304 343 € (6 indications) |  |
+
+- **Source** : données Haute Autorité de santé (HAS) et Cnam (Sniiram), calculs Cnam
 <!-- /tableau -->
 
-Sources : données Haute Autorité de santé (HAS) et Cnam (Sniiram), calculs Cnam
-
 <!-- p. 132 -->
-<!-- pied-page: 131 -->
 
 Figure 56 : Évolution du coût de l’indication par année de vie gagnée en fonction de son année d’inscription par la commission
 
@@ -4084,7 +3950,6 @@ fonction de l’amélioration du service médical rendu (ASMR) du produit au cou
 Sources : données Haute Autorité de santé (HAS) et Cnam (Sniiram), calculs Cnam
 
 <!-- p. 133 -->
-<!-- pied-page: 132 -->
 
 Figure 58 : Évolution du coût de l’indication par année de vie gagnée en fonction du niveau de preuve (médiane de survie)
 
@@ -4103,7 +3968,6 @@ Sources : données Haute Autorité de santé (HAS) et Cnam (Sniiram), calculs Cn
 Parmi les 35 indications retenues sur la période 2016-2023, le bénéfice moyen sur la survie pour la période étudiée était de 0,58 an (0,46 an en 2016-2017, 0,68 an en 2019-2020 et 0,42 an pour 2022-2023). Pour les 35 indications retenues dans l’analyse, le niveau de preuve fourni tel que défini dans l’étude, semble constant sur la période étudiée (Figure 60).
 
 <!-- p. 134 -->
-<!-- pied-page: 133 -->
 
 Figure 60 : Évolution du bénéfice démontré par indication en fonction de son année d’inscription par la commission de la
 
@@ -4128,7 +3992,6 @@ Un premier résultat de cette étude est la part considérable de produits inscr
 Pour les produits disposant de données de SG et SSP, l’analyse des indications évaluées par la commission de la transparence entre 2016 et 2023 avec un service médical rendu (SMR) suffisant et tarifé au 1er février 2025 suggère que le bénéfice moyen en matière de survie est stable au cours de la période. Cependant, le coût par année de vie gagnée démontrée à l’inscription augmente au cours de cette même période, que l’on considère le prix facial ou le prix net des indications.
 
 <!-- p. 135 -->
-<!-- pied-page: 134 -->
 
 Cette augmentation ne semble pas corrélée à la nature du niveau de preuve apportée au moment de l’inscription si on considère les données de SG versus SSP ni au niveau d’ASMR obtenu. L’augmentation observée du coût par année de vie gagnée démontrée est plus importante en considérant les coûts faciaux, compte tenu d’une hausse de remises conventionnelles octroyées sur ces produits au cours de cette période d’analyse, mais reste très significative en considérant les coûts nets.
 
@@ -4159,7 +4022,6 @@ Les essais de désescalade thérapeutique visent à réduire l’utilisation de 
 L’enjeu est donc double : réduire dès le démarrage de l’essai les coûts immédiats en adaptant les protocoles de soins, puis en cas de résultats positifs, démultiplier les économies et optimiser à long terme les stratégies thérapeutiques en limitant l’exposition inutile à certains traitements, améliorant ainsi la qualité de vie des patients et réduisant les effets indésirables.
 
 <!-- p. 136 -->
-<!-- pied-page: 135 -->
 
 ###### Des essais conduits en toute sécurité et bénéficiant à la qualité de vie des patients
 
@@ -4174,7 +4036,7 @@ Ainsi, ces études permettent non seulement d’optimiser les soins et de rédui
 Trois exemples d’études pragmatiques et stratégiques, promues par Unicancer, illustrent le potentiel des essais de désescalade thérapeutique et montrent que l’amélioration de la qualité de vie des patients et les économies ne sont pas uniquement prospectives : elles démarrent dès l’inclusion des patients dans l’essai, car certains traitements habituellement pris en charge sont supprimés ou réduits. Ces études génèreraient à leur issue des économies démultipliées en cas de résultats positifs (Tableau 20).
 
 <!-- tableau id=p136-t428 pages=136 -->
-Tableau 20 : Exemples d’essais de désescalade thérapeutique promus par Unicancer
+- **Titre** : Tableau 20 : Exemples d’essais de désescalade thérapeutique promus par Unicancer
 
 |  | Étude OPT-PEMBRO | Étude DECEMBER | Étude MOIO |
 | --- | --- | --- | --- |
@@ -4187,7 +4049,6 @@ Tableau 20 : Exemples d’essais de désescalade thérapeutique promus par Unica
 \149. FACT-B. Functional Assessment of Cancer Therapy – Breast. Facit.org. https://www.facit.org/measures/fact-b
 
 <!-- p. 137 -->
-<!-- pied-page: 136 -->
 
 <!-- tableau id=p137-t071 pages=137 -->
 | Objectif › Financement déjà trouvé |  | 9 cures supplémentaires après la chirurgie est discutable et doit être ré-évalué. C’est le but d’OPT-PEMBRO. › Optimiser l’utilisation du pembrolizumab en supprimant son administration après la chirurgie chez les patientes en réponse complète après le traitement d’induction. › OPT-PEMBRO a été évalué scientifiquement lors de l’autorisation d’accès précoce (AAP) PHRC-K22 et a obtenu un financement de 1 449 980 €. | CDK4/6i) pourrait être réalisée en toute sécurité chez une population bien sélectionnée (en réponse complète ou partielle avec une maladie osseuse exclusive après au moins 2 ans de combinaison). › Déterminer si une stratégie de réduction de durée de traitement peut offrir les mêmes bénéfices cliniques qu’un traitement standard. › NA | espacée pourrait ne pas impacter l’efficacité. › Déterminer si une stratégie d’espacement des traitements par immunothérapie peut offrir les mêmes bénéfices cliniques qu’une séquence standard. › MOIO a été évalué scientifiquement positivement lors de l’AAP PHRC-K20. |
@@ -4196,9 +4057,9 @@ Tableau 20 : Exemples d’essais de désescalade thérapeutique promus par Unica
 | › Économie durant l’étude |  | Environ 19 M€ 400 patients, recrutés sur une période de 4 ans, pourront éviter les séances hospitalières de traitement par pembrolizumab, soit 9 injections en traitement adjuvant. | Environ 13 M€ 453 patients, recrutés sur une période de 2 ans, pourront éviter ce traitement. Économie totale sur 1 an, soit 12 cycles (avec une estimation de 90 % de patients sans récidive). | Environ 12 M€ 323 patients pourraient bénéficier de la stratégie d’espacement des traitements, soit une économie d’environ 12 M€ pour 1 an. |
 | › | Économie attendue à terme en cas d’étude positive pour l’Assurance | 200 M€/an | 32 M€/an | 36 000 € par patient |
 |  | Maladie, lorsque disponible |  |  |  |
-<!-- /tableau -->
 
-Source : Cnam
+- **Source** : Cnam
+<!-- /tableau -->
 
 ###### 4.1.2. Générer plus d’économies grâce aux médicaments génériques et à des biosimilaires substituables en garantissant la qualité des soins
 
@@ -4211,7 +4072,6 @@ Dans le contexte actuel de contraintes budgétaires pesant sur notre système de
 En France, les dépenses liées aux médicaments biologiques ont très fortement progressé, passant de 6 milliards d’euros en 2017 à 14 milliards d’euros en 2024, soit une augmentation de 127 % en sept ans. Cette progression est nettement supérieure à celle des médicaments chimiques, qui sont passés de 19,3 milliards d’euros à 23,7 milliards d’euros sur la même période, soit une augmentation de 22,4 %. Bien que les médicaments biologiques ne représentent que 9 % du nombre de DCI remboursées, ils constituent plus d’un tiers des dépenses remboursables de médicaments. Cette disproportion s’explique par leur coût unitaire particulièrement élevé par rapport aux médicaments chimiques.
 
 <!-- p. 138 -->
-<!-- pied-page: 137 -->
 
 La progression des médicaments biologiques s’explique par :
 
@@ -4246,7 +4106,6 @@ Les plus grands réservoirs d’économies liées aux biosimilaires se trouvent 
 \150. « Ozempic* figure sur le podium des médicaments les plus vendus au monde en 2024 (infographie) », APMnews ; résultats financiers des laboratoires compilés par APM Market Access (groupe APM International, dont fait partie APMnews).
 
 <!-- p. 139 -->
-<!-- pied-page: 138 -->
 
 prix significatif entre biosimilaires et référent. Les bioréférents du ranibizumab (Lucentis®) et de l’adalimumab (Humira®) représentent les plus importants montants remboursés avec 243,3 millions d’euros et 238,1 millions d’euros respectivement, avec des taux de pénétration des biosimilaires encore modérés : environ 6 % pour le ranibizumab et 57 % pour l’adalimumab (Figure 62).
 
@@ -4271,7 +4130,6 @@ Parmi les médicaments biologiques, les traitements anti-VEGF (Vascular Endothel
 En 2024, les dépenses remboursées liées aux anti-VEGF s’élèvent à 918 millions d’euros (Figure 63), en progression de 3,5 % en moyenne par an depuis 2019. Dans ce contexte, l’arrivée des biosimilaires des molécules princeps, comme le ranibizumab (Lucentis®) et prochainement l’aflibercept (Eylea®), était attendue comme une source majeure d’économies, cruciale pour la soutenabilité financière du système. Ces économies étaient estimées en se basant sur des réductions de coûts potentielles de 20 % à 30 %, entre 160 et 240 millions d’euros d’économies. Près de 320 000 patients ont reçu au moins une délivrance d’un médicament de cette classe thérapeutique en 2024.
 
 <!-- p. 140 -->
-<!-- pied-page: 139 -->
 
 Figure 63 : Évolution des dépenses remboursées par produit pour la classe des anti-VEGF (Vascular Endothelial Growth Factor,
 
@@ -4292,7 +4150,6 @@ Par ailleurs, on observe des stratégies de la part des laboratoires pharmaceuti
 - un positionnement économique qui place ces produits au même niveau tarifaire que les produits princeps.
 
 <!-- p. 141 -->
-<!-- pied-page: 140 -->
 
 Figure 64 : Comparaison du nombre annuel d’injections observé pour les quatre molécules de la classe des anti-VEGF (Vascular
 
@@ -4317,7 +4174,6 @@ Champ : données en date de soins, tous régimes, médicaments délivrés en off
 Les nouveaux médicaments, qu’on pourrait appeler selon la terminologie « me-too » auparavant utilisée pour les médicaments chimiques, Vabysmo® et Beovu®, ont rapidement gagné des parts de marché au détriment de Lucentis®, malgré leur ASMR V par rapport à Eylea®. Cette dynamique confirme la stratégie de contournement des biosimilaires évoquée précédemment. Le nombre de patients en initiation de traitement par ranibizumab (Lucentis® et ses biosimilaires) a diminué de 20 % sur les douze derniers mois, alors que ce nombre était stable entre 2017 et 2023. Cette baisse coïncide avec l’arrivée de Ranivisio® (biosimilaire du ranibizumab) qui commence à apparaître dans les données de 2023-2024. À l’inverse, Eylea® (aflibercept) renforce sa position dominante avec une augmentation de 9 % du nombre de patients en initiation de traitement par rapport à 2023, atteignant près de 70 000 patients initiés en 2024.
 
 <!-- p. 142 -->
-<!-- pied-page: 141 -->
 
 Figure 65 : Évolution du nombre de patients initiés par médicament et nombre total de patients traités pour la classe des anti-
 
@@ -4336,7 +4192,6 @@ L’introduction de ces molécules entraîne, hors effet remise, un surcoût ann
 En 2024, pour les médicaments délivrés en officine, les dépenses remboursées des médicaments génériques atteignent 4,3 milliards d’euros, en hausse de 5,4 % en moyenne par an depuis 2019. L’évolution des médicaments génériques en France depuis 2013 est contrastée. La part des génériques en volume connaît une progression significative et constante, passant de 28,8 % en 2013 à 44,0 % en 2024 (Figure 66), témoignant de l’efficacité des politiques d’incitation mises en place par l’Assurance Maladie. Paradoxalement, la part des génériques en montants remboursés a diminué sur la même période, passant de 18,9 % à 16,2 %. Cette divergence s’explique par la baisse des prix des génériques et par l’évolution du marché pharmaceutique vers des médicaments innovants et coûteux non substituables. Le nombre absolu de boîtes de génériques a augmenté de près de 45 %, atteignant 1 045 millions en 2024 contre 722 millions en 2013. Malgré cette progression volumétrique, l’impact financier reste limité pour l’Assurance Maladie.
 
 <!-- p. 143 -->
-<!-- pied-page: 142 -->
 
 Figure 66 : Comparaison de la part, en montants remboursés et en volume, des génériques, des princeps et du paracétamol,
 
@@ -4361,7 +4216,6 @@ UCD : unité commune de dispensation
 Champ : données en date de liquidation, tous régimes, médicaments délivrés en officine ; médicaments référents (princeps) pour lesquels des alternatives génériques ont été remboursées au cours de l’année - France entière Source : Cnam (SNDS)
 
 <!-- p. 144 -->
-<!-- pied-page: 143 -->
 
 Par ailleurs, une analyse complémentaire de la pénétration des biosimilaires et des génériques par mois à compter de leur commercialisation révèle un dynamisme certain et met en évidence une réalité économique : les médicaments génériques constituent encore un levier majeur d’efficience pour notre système de santé avec en moyenne 35 groupes génériques créés annuellement, bien que ce chiffre varie (30 en 2024, 15 en 2023, 48 en 2022). À douze mois après commercialisation, le taux de pénétration atteint en moyenne 55 % pour les génériques contre seulement 8,5 % pour les biosimilaires. À 36 mois de commercialisation, cette différence s’accentue avec 70 % pour les génériques contre 14,5 % pour les biosimilaires.
 
@@ -4380,7 +4234,6 @@ L’article 66 de la loi de financement de la Sécurité sociale (LFSS) 2019 a i
 Accélérer la mise en place de ce tarif de remboursement ajusté permettrait d’optimiser le potentiel d’économies en lien avec la tombée de brevets dans le domaine public de molécules importantes comme Eliquis® (apixaban), Xtandi® (enzalutamide) et Forxiga® (dapagliflozine). En effet, l’écart de prix entre princeps et génériques diminue au cours du temps, les gains liés à un remboursement basé sur le tarif de remboursement ajusté sont donc plus importants dans les premières années de la commercialisation des médicaments ayant perdu leur brevet.
 
 <!-- p. 145 -->
-<!-- pied-page: 144 -->
 
 Parallèlement aux actions fortes nécessaires sur les médicaments chimiques et biologiques, il est également nécessaire de développer la substitution au sein des médicaments hybrides, notamment en lien avec la création du registre des groupes hybrides par l’ANSM en avril 2024.
 
@@ -4415,7 +4268,6 @@ Champ : nouveaux médicaments inscrits au remboursement au 31 décembre 2024, av
 \151. Par la commission de la transparence ou la Commission d’évaluation économique et de santé publique (CEESP) le cas échéant.
 
 <!-- p. 146 -->
-<!-- pied-page: 145 -->
 
 ###### Marges des pharmaciens et surcoûts liés aux prix nets
 
@@ -4434,7 +4286,6 @@ Champ : données en date de liquidation, tous régimes, médicaments délivrés 
 Cette dépense supplémentaire pour l’Assurance Maladie est fortement concentrée sur un nombre limité de médicaments. En 2024, les dix premiers produits représentent 58 % des surcoûts liés aux remises, et les 25 premiers concentrent 79 % de ces dépenses, soit une nette concentration des impacts financiers. Ces produits se caractérisent par un taux de remise moyen élevé et des volumes de vente importants. Ils incluent généralement des médicaments générant les dépenses les plus significatives pour l’Assurance Maladie. En 2024, près des trois quarts de ce surcoût pour l’Assurance Maladie portent sur des médicaments dont le niveau d’ASMR attribué par la HAS est mineur (ASMR IV) ou sans progrès thérapeutique (ASMR V).
 
 <!-- p. 147 -->
-<!-- pied-page: 146 -->
 
 ###### Proposition 25 : Garantir une hiérarchie des prix cohérente avec le progrès thérapeutique des médicaments
 
@@ -4465,7 +4316,6 @@ Cette dépense supplémentaire pour l’Assurance Maladie est fortement concentr
 ###### -Renforcer les incitations au débouclage en limitant dans le temps la durée de la négociation pour les médicaments bénéficiant d’un accès précoce.
 
 <!-- p. 148 -->
-<!-- pied-page: 147 -->
 
 ###### 4.2. Enjeu des rentes économiques et de l’optimisation financière de certains secteurs
 
@@ -4488,7 +4338,6 @@ On désigne par le terme « optimisation financière » l’ensemble des pratiqu
 \153. Assurance Maladie. Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour 2024. 2023 ; Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour 2025. 2024.
 
 <!-- p. 149 -->
-<!-- pied-page: 148 -->
 
 patients, réduction de la qualité des soins ou de la qualité du matériel utilisé, développement de l’offre de soins dans des zones attractives, ou encore optimisation de la facturation pouvant aller jusqu’à l’adoption de pratiques frauduleuses. L’optimisation financière peut également prendre une autre forme : le recours à des outils financiers visant à maximiser le retour sur le capital investi (endettement financier, montages juridiques faisant intervenir des sociétés commerciales ou immobilières, utilisation de sociétés holdings pour optimiser les flux financiers et fiscaux d’un groupe, etc.). Parmi ces outils financiers, le recours excessif à l’endettement, notamment pour financer des stratégies d’expansion, peut fragiliser la stabilité économique des structures de soins et, à terme, l’accès des patients à des prestations de qualité.
 
@@ -4503,7 +4352,6 @@ Dans la suite de ce chapitre, nous analyserons dans un premier temps la rentabil
 \154. Sénat, Financiarisation de l’offre de soins : une OPA sur la santé ?, 25 septembre 2024.
 
 <!-- p. 150 -->
-<!-- pied-page: 149 -->
 
 ###### 4.2.1. Des situations de rentes économiques se sont constituées dans certains secteurs de l’offre de soins
 
@@ -4534,7 +4382,6 @@ C’est le cas pour les cabinets médicaux, qui n’exercent qu’une activité 
 \155. Insee, Méthodologie de la statistique annuelle d’entreprises ; Description du système Ésane, collection Insee méthodes (2017).
 
 <!-- p. 151 -->
-<!-- pied-page: 150 -->
 
 rentabilité calculés ne reflètent pas la rentabilité d’une activité de soin en particulier, mais la rentabilité de l’entreprise toutes activités confondues.
 
@@ -4553,10 +4400,9 @@ Nous étudierons successivement, pour les secteurs analysés : le nombre d’ent
 \156. Les offreurs de soins dont les honoraires totaux représentent plus de 80 % de leur chiffre d’affaires ont été retenus pour le secteur de la dialyse (et 50 % pour le secteur de la médecine nucléaire). Le taux plus faible retenu pour le secteur de la médecine nucléaire s’explique par la volonté de conserver un nombre d’entreprises suffisant par année.
 
 <!-- p. 152 -->
-<!-- pied-page: 151 -->
 
 <!-- tableau id=p152-t112 pages=152 -->
-Tableau 21 : Nombre d’entreprises analysées par secteur, en 2018 et 2022
+- **Titre** : Tableau 21 : Nombre d’entreprises analysées par secteur, en 2018 et 2022
 
 | Secteur | Année | Entreprises actives (1) Nombre de Siren | Entreprises analysées › (2) Nombre de Siren | Entreprises analysées › (3) Nombre de structures |
 | --- | --- | --- | --- | --- |
@@ -4580,11 +4426,10 @@ Tableau 21 : Nombre d’entreprises analysées par secteur, en 2018 et 2022
 |  | 2018 | 265 | 52 | 151 |
 | Radiothérapie |  |  |  |  |
 |  | 2022 | 266 | 70 | 263 |
+
+- **Lecture** : 1. L’entreprise est identifiée ici par son numéro de Siren (système d’identification du répertoire des entreprises), qui correspond à un identifiant juridique pouvant regrouper plusieurs structures de soins (cabinets médicaux et/ou établissements). 2. Le nombre d’entreprises analysées, inférieur au nombre d’entreprises actives, s’explique par (i) des numéros Siren issus du Sniiram non retrouvés dans les données FARE lors de l’appariement (voir le champ des données FARE), (ii) l’application de la démarche d’identification de la rentabilité des activités de soins étudiées, et (iii) l’exclusion des observations correspondant aux 1er et 99e percentiles des ratios de rentabilité et des ratios financiers pour diminuer la sensibilité des moyennes calculées aux valeurs extrêmes de la distribution.
+- **Source** : Cnam (Sniiram), fichier approché des résultats d’Ésane (FARE)
 <!-- /tableau -->
-
-Note de lecture : 1. L’entreprise est identifiée ici par son numéro de Siren (système d’identification du répertoire des entreprises), qui correspond à un identifiant juridique pouvant regrouper plusieurs structures de soins (cabinets médicaux et/ou établissements). 2. Le nombre d’entreprises analysées, inférieur au nombre d’entreprises actives, s’explique par (i) des numéros Siren issus du Sniiram non retrouvés dans les données FARE lors de l’appariement (voir le champ des données FARE), (ii) l’application de la démarche d’identification de la rentabilité des activités de soins étudiées, et (iii) l’exclusion des observations correspondant aux 1er et 99e percentiles des ratios de rentabilité et des ratios financiers pour diminuer la sensibilité des moyennes calculées aux valeurs extrêmes de la distribution.
-
-Sources : Cnam (Sniiram), fichier approché des résultats d’Ésane (FARE)
 
 Le Tableau 21 présente les effectifs d’entreprises analysées pour chacun des secteurs étudiés (colonne (2)), par rapport au nombre d’entreprises actives identifiées dans les données de remboursement de l’Assurance Maladie (colonne (1)), et au nombre de structures de soins (entités physiques rattachées aux numéros de Siren, correspondant à des cabinets médicaux et/ou des établissements sanitaires et médicosociaux, colonne (3)).
 
@@ -4597,10 +4442,9 @@ La rentabilité des activités de radiologie et de radiothérapie en 2022 est an
 Les activités d’anatomopathologie, d’audioprothèse et de biologie sont exercées par des entreprises « monoactivité ». Pour ces secteurs, on observe directement la rentabilité de ces activités sans appliquer une démarche d’identification particulière. En 2022, le nombre d’entreprises analysées était de 70 pour le secteur de l’anatomopathologie, de 1 725 pour le secteur de l’audioprothèse et de 284 pour le secteur de la biologie.
 
 <!-- p. 153 -->
-<!-- pied-page: 152 -->
 
 <!-- tableau id=p153-t083 pages=153 -->
-Tableau 22 : Évolution du chiffre d’affaires moyen des offreurs de soins par secteur, entre 2018 et 2022
+- **Titre** : Tableau 22 : Évolution du chiffre d’affaires moyen des offreurs de soins par secteur, entre 2018 et 2022
 
 | Secteur | 2018 Moyenne (écart-type) | 2019 Moyenne (écart-type) | 2020 Moyenne (écart-type) | 2021 Moyenne (écart-type) | 2022 Moyenne (écart-type) | Évolution 2018-2022 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4611,18 +4455,16 @@ Tableau 22 : Évolution du chiffre d’affaires moyen des offreurs de soins par 
 | › Médecine nucléaire | 3 905 (3 050) | 4 020 (3 155) | 3 912 (3 216) | 4 418 (3 731) | 4 370 (4 039) | \+ 11,9 % |
 | › Radiologie | 3 580 (4 719) | 3 880 (4 925) | 3 931 (5 953) | 4 505 (6 297) | 4 927 (6 937) | \+ 37,6 % |
 | › Radiothérapie | 7 940 (6 515) | 8 399 (7 454) | 9 121 (7 695) | 10 761 (9 598) | 11 637 (9 567) | \+ 46,6 % |
+
+- **Lecture** : les moyennes de chiffres d’affaires et écarts-types (entre parenthèses) exprimées en milliers d’euros sont présentées pour chaque secteur de soins étudié, par année. La dernière colonne présente l’évolution (en pourcentage) du chiffre d’affaires moyen entre 2018 et 2022.
+- **Source** : Cnam (Sniiram), fichier approché des résultats d’Ésane (FARE)
 <!-- /tableau -->
-
-Note de lecture : les moyennes de chiffres d’affaires et écarts-types (entre parenthèses) exprimées en milliers d’euros sont présentées pour chaque secteur de soins étudié, par année. La dernière colonne présente l’évolution (en pourcentage) du chiffre d’affaires moyen entre 2018 et 2022.
-
-Sources : Cnam (Sniiram), fichier approché des résultats d’Ésane (FARE)
 
 Le Tableau 22 présente le chiffre d’affaires moyen des entreprises des secteurs de soins étudiés, en milliers d’euros, pour les années 2018 à 2022. Le chiffre d’affaires moyen des entreprises du secteur de l’anatomopathologie est passé de 3,3 millions d’euros en 2018 à 7,6 millions d’euros en 2022, représentant une hausse de 129 % sur la période, soit la plus forte parmi les secteurs étudiés. Juste derrière, avec + 107 %, le chiffre d’affaires moyen des entreprises de biologie médicale est passé de 13,9 millions d’euros en 2018 à 28,8 millions d’euros en 2022. Le chiffre d’affaires moyen des cabinets de radiothérapie s’est établi à 11,6 millions d’euros en 2022, soit une hausse de 46,6 % par rapport à 2018. Les secteurs de la dialyse et de la médecine nucléaire ont respectivement observé une hausse de 21 % et 11,9 % du chiffre d’affaires moyen, avec une moyenne par entreprise de 9,9 et 4,4 millions d’euros respectivement, en 2022. Les cabinets de radiologie réalisaient un chiffre d’affaires moyen proche de 5 millions d’euros en 2022, en hausse de 37,6 % par rapport à 2018. Enfin, seul le chiffre d’affaires moyen des centres d’audioprothèse est quant à lui resté relativement stable sur la période (+ 4,3 %), avec une moyenne de 1,2 million d’euros en 2022.
 
 On constate que l’augmentation globale des moyennes de chiffres d’affaires s’est accompagnée pour tous les secteurs d’une hausse des écarts-types (nombres entre parenthèses dans le Tableau 22), traduisant une augmentation des écarts de chiffres d’affaires entre les entreprises d’un même secteur entre 2018 et 2022. Ce résultat peut s’expliquer par une consolidation du marché, a minima pour les secteurs de l’anatomopathologie et de la biologie qui ont observé la plus forte hausse des écarts-types de chiffre d’affaires entre 2018 et 2022. Le Tableau 21Tableau 20 révèle en effet pour ces deux secteurs une diminution du nombre d’entreprises actives (colonne (1)) entre 2018 et 2022, mais une augmentation du nombre de structures de soins associées (colonne (3)) pour le secteur de l’anatomopathologie.
 
 <!-- p. 154 -->
-<!-- pied-page: 153 -->
 
 Figure 71 : Évolution de la moyenne des ratios de rentabilité selon le secteur d’activité, entre 2018 et 2022
 
@@ -4672,7 +4514,6 @@ En 2022, tous les secteurs de soins étudiés présentent une rentabilité opér
 \157. Insee, Compte de résultat des entreprises marchandes non agricoles et non financières, données annuelles 2022. https://www.insee.fr/fr/statistiques/2500775
 
 <!-- p. 155 -->
-<!-- pied-page: 154 -->
 
 Encadré 15 : Radiothérapie, biologie et radiologie : différents mécanismes de constitution des situations de rentes économiques
 
@@ -4695,7 +4536,6 @@ Pour ce qui relève de la radiologie, on peut analyser le niveau de rentabilité
 L’activité d’imagerie privée donne lieu à une facturation à l’acte, distinguant les actes intellectuels et, pour le scanner et l’imagerie par résonance magnétique (IRM), des forfaits techniques, intégralement remboursés par l’Assurance Maladie pour couvrir le coût d’investissement et de fonctionnement. Or, au vu des niveaux de rentabilité élevés que présente le secteur, et de la même manière que pour la radiothérapie, on peut se demander si le montant des forfaits techniques ne serait pas surévalué par rapport au coût réel des investissements en équipement, ce qui constituerait une surrémunération incitant, d’une part, au remplacement systématique des équipements au bout de sept ans (pour bénéficier d’un forfait technique à taux plein) et, d’autre part, à leur utilisation intensive pour maximiser le rendement économique des forfaits techniques. Un même raisonnement peut être fait pour le niveau de valorisation des actes de la CCAM qui sont cotés par les radiologues pour facturer leur activité et qui semblent devoir être abaissés pour ramener le niveau de rentabilité du secteur à un niveau plus équitable par rapport aux autres secteurs de la santé, et plus soutenable pour la collectivité.
 
 <!-- p. 156 -->
-<!-- pied-page: 155 -->
 
 Ci-dessous, la Figure 72 présente la rentabilité financière des entreprises, mesurée par le ratio « résultat net / capitaux propres », ainsi que le taux d’endettement, mesuré par le ratio « dettes / capitaux propres ». La rentabilité financière exprime ce qu’un actionnaire obtient en moyenne pour chaque euro investi au capital d’une entreprise. Le taux d’endettement présente la composition du passif (c’est-à-dire les sources de financement) des entreprises : un ratio de 100 % signifie qu’en moyenne les entreprises sont financées à 50 % par leurs ressources propres apportées par les investisseurs, et à 50 % par de la dette. C’est par exemple le cas du secteur de la radiologie en 2022 (110,5 %, + 8,3 % depuis 2018) qui présente par ailleurs un rendement financier de 27,9 % pour cette même année, soit une hausse de 37,4 % par rapport à 2018. La radiothérapie est le secteur qui présente le rendement financier le plus élevé, avec 60,6 % en 2022 (+ 55 % par rapport à 2018). Le taux d’endettement y est stable, aux alentours de 50 % sur la période étudiée. Le secteur de l’audioprothèse présente également un rendement financier élevé et stable autour de 58 % entre 2018 et 2022. Le taux d’endettement en 2022 était de 46,5 %, en hausse de 37,6 % par rapport à 2018. Le secteur de la médecine nucléaire présentait le taux d’endettement le plus élevé en 2022 avec 115,2 % (+ 89,2 % depuis 2018), pour une rentabilité financière de 43,7 %, en hausse de 22,8 % par rapport à 2018. La rentabilité financière de l’activité de biologie médicale a également augmenté de 76,6 % sur cette période pour s’établir à 27,2 % en 2022. En revanche, son taux d’endettement moyen a diminué, passant de 72,4 % en 2018 à 58,9 % en 2022 (- 18,6 %). Enfin, les centres de dialyse ont dégagé une rentabilité financière de 36,7 % en 2022 (+ 13,6 % par rapport à 2018), pour un taux d’endettement de 41,2 %, en hausse de 55,5 % par rapport à 2018.
 
@@ -4750,7 +4590,6 @@ Dans de précédents rapports, l’Assurance Maladie et des missions d’inspect
 Les dépenses de l’Assurance Maladie dans le champ des transports sanitaires, qui ont atteint 6,3 milliards d’euros en 2023, se caractérisent par un important dynamisme (croissance moyenne de 4,4 % par an entre 2016 et 2023). Néanmoins, la rentabilité des entreprises du secteur varie fortement à la fois selon la composition de leur flotte (ambulances, véhicules sanitaires légers (VSL), ou taxis conventionnés) et selon leur taille. En ce sens, l’évolution du résultat net et de l’excédent brut d’exploitation (EBE) permet de distinguer trois catégories d’entreprises :
 
 <!-- p. 157 -->
-<!-- pied-page: 156 -->
 
 -les sociétés disposant à la fois d’ambulances, de VSL et de taxis conventionnés, dont la rentabilité (EBE sur chiffre d’affaires – CA) était comprise entre 5 % et 8 % en 2021 ;
 
@@ -4777,7 +4616,6 @@ Outre les niveaux de rentabilité observés dans un certain nombre de secteurs, 
 \161. Le taux de marge ainsi défini reflète la capacité des entités concernées à dégager un revenu opérationnel après avoir rémunéré les facteurs de production, notamment le travail : c’est en effet en retranchant essentiellement la masse salariale de la valeur ajoutée (VA) que l’on obtient l’excédent brut d’exploitation (EBE). L’assiette étant plus restreinte que celle prise à partir du chiffre d’affaires, le ratio EBE/VA est donc plus important que s’il avait été calculé à partir du chiffre d’affaires (effet dénominateur).
 
 <!-- p. 158 -->
-<!-- pied-page: 157 -->
 
 Encadré 16 : Analyses de rentabilité dans les secteurs de la biologie et de la radiologie non hospitalières
 
@@ -4806,7 +4644,6 @@ Implications en termes d’analyse de rentabilité En termes d’analyse de rent
 \166. La prise en compte de la rémunération du capital requiert des méthodologies beaucoup plus complexes, en cours d’implémentation à la Drees, qui permettront de retrancher de l’EBE un « coût du capital » (correspondant aux efforts financiers nécessaires à l’entretien des équipements, puis à leur remplacement en fin de vie) pour obtenir des EBE et taux de marge « nets », comparables entre secteurs (« Définition - Excédent brut d'exploitation / EBE / EBE », Insee).
 
 <!-- p. 159 -->
-<!-- pied-page: 158 -->
 
 Dans le secteur de la biologie médicale, la distribution du taux de marge brute est peu dispersée autour d’une médiane qui était très légèrement supérieure à 25 % en 2016, pour un écart interquartile de 17 points de pourcentage. Ce taux de marge présentait une tendance très légèrement croissante jusqu’en 2019, mais a surtout atteint un pic notable en 2021, au plus fort de la pandémie de Covid-19, avec une valeur proche du double de sa valeur prépandémie (50 %), avant de décroître partiellement dès 2022. Des données provisoires pour 2023 montrent que la correction à la baisse s’est poursuivie l’année suivante.
 
@@ -4833,7 +4670,6 @@ Comme cela avait été présenté dans les précédentes éditions du rapport Ch
 -la concentration : regroupement de professionnels de santé libéraux sans apport de capitaux par de tiers financiers (il s’agit parfois d’une étape préalable à la financiarisation) ;
 
 <!-- p. 160 -->
-<!-- pied-page: 159 -->
 
 -la consolidation : processus par lequel une entreprise ou un investisseur regroupe différents actifs pour en simplifier la gestion ou optimiser le rendement.
 
@@ -4864,7 +4700,6 @@ La radiologie est aussi traversée par ce double mouvement de consolidation et d
 \169. Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour 2024, 2023, p. 202.
 
 <!-- p. 161 -->
-<!-- pied-page: 160 -->
 
 ou France Imagerie Territoire). Ces derniers peuvent également avoir recours à des groupements qualifiés d’indépendants, comme Vidi, qui s’engagent dans des partenariats avec des acteurs financiers et peuvent être assimilés à une autre forme de consolidation (notamment Vidi Capital).
 
@@ -4891,7 +4726,6 @@ Les pharmacies d’officine constituent un secteur spécifique en la matière. B
 \176. Sénat, Financiarisation de l’offre de soins : une OPA sur la santé ? Rapport d’information no 776 (2023-2024). p. 44-47.
 
 <!-- p. 162 -->
-<!-- pied-page: 161 -->
 
 partie du capital de l’officine au profit de l’investisseur extérieur en cas d’impayés ou encore l’obligation de se conformer à un business plan établi par l’investisseur extérieur.
 
@@ -4922,7 +4756,6 @@ l serait important de comprendre quels mécanismes sont à l’origine de ces é
 \178. Voir par exemple Covarrubias, Gutiérrez, et Philippon (2020), « From Good to Bad Concentration? US Industries over the Past 30 Years », NBER Macroeconomics Annual. Il faut noter qu’il existe un risque élevé qu’une situation de concentration « positive » bascule in fine en situation de concentration « néfaste », comme documenté pour plusieurs secteurs aux États-Unis.
 
 <!-- p. 163 -->
-<!-- pied-page: 162 -->
 
 ###### Des mouvements financiers qui sont aussi observés à l’international
 
@@ -4957,7 +4790,6 @@ L’opacité des données constitue le principal obstacle à la régulation de l
 \185. Assurance Maladie. (2024). Rapport au ministère chargé de la Sécurité sociale et au Parlement sur l’évolution des charges et des produits de l’Assurance Maladie au titre de 2025.
 
 <!-- p. 164 -->
-<!-- pied-page: 163 -->
 
 Afin de mieux identifier les leviers de régulation possibles, l’Assurance Maladie a contribué à une étude menée avec l’Observatoire européen des systèmes et des politiques de santé186. Elle dresse un état des lieux des dispositifs encadrant le capital-investissement dans sept pays : les États-Unis, le Canada, la Finlande, la France, l’Allemagne, l’Irlande et les Pays-Bas.
 
@@ -4980,7 +4812,6 @@ Pour rappel, on désigne par le terme « optimisation financière » l’ensembl
 [^186]: 186 Tracey, M., Schulmann, K., Tille, F., Rice, T., Mercille, J., Timans, R., Allin, S., Dottin, A., Syrjälä, S., Sotamaa, T., Keskimäki, I., & Rechel, B. (2025). What are the policy options for regulating private equity involvement in health care? A review of policies implemented or considered in seven high-income countries. In Health Policy (Vol. 156). https://doi.org/10.1016/j.healthpol.2025.105312
 
 <!-- p. 165 -->
-<!-- pied-page: 164 -->
 
 L’optimisation financière peut également avoir une autre définition : le recours à des outils financiers visant à maximiser le retour sur le capital investi (endettement financier, montages juridiques faisant intervenir des sociétés commerciales ou immobilières, utilisation de sociétés holdings pour optimiser les flux financiers et fiscaux d’un groupe, etc.).
 
@@ -5007,7 +4838,6 @@ Note de lecture :
 Source : Cnam
 
 <!-- p. 166 -->
-<!-- pied-page: 165 -->
 
 Si les dépenses en ophtalmologie et en orthoptie croissent de manière structurelle pour répondre à l’augmentation des besoins de soins (21,4 millions de patients pris en charge par l’ensemble des offreurs en 2023 contre 18 millions en 2013), la prise en charge des patients présente une déformation au profit des centres ophtalmologiques, dont les prestations sont relativement plus coûteuses que dans les cabinets. Ainsi, le taux de croissance annuel moyen du coût d’une séance a crû de 3,07 % entre 2014 et 2023, principalement porté par les centres proposant des soins en ophtalmologie et orthoptie. Ce phénomène s’explique par deux facteurs : la déformation de la demande au profit des centres (effet volume) et celle du coût moyen par patient sur une année (effet prix).
 
@@ -5030,7 +4860,6 @@ Les premières analyses réalisées conjointement avec la Drees sur les implicat
 \187. France Assos Santé, Note d’étape. La financiarisation du secteur de la santé en France : enjeux, risques et perspectives de régulation.
 
 <!-- p. 167 -->
-<!-- pied-page: 166 -->
 
 Encadré 18 : Premières analyses des implications de l’adossement à un groupe sur l’activité de radiologie libérale
 
@@ -5059,7 +4888,6 @@ Deuxième forme d’optimisation financière décrite dans ce chapitre, on obser
 \188. Elle repose sur une hypothèse d’identification selon laquelle l’activité des entités de radiologie intégrant un groupe ou un contour de groupe aurait évolué de façon identique à celle des entreprises n’ayant pas connu de changement de statut (restées indépendantes, ou opérant de façon continue au sein d’un groupe ou d’un contour de groupe).
 
 <!-- p. 168 -->
-<!-- pied-page: 167 -->
 
 de lieux de soins dans des zones qui ne sont pas suffisamment rentables, comme le montre l’exemple des maternités.
 
@@ -5120,7 +4948,6 @@ Ces mesures ont ainsi contribué à freiner une très forte dynamique de dévelo
 Le nombre d’ouvertures annuelles de centres de santé a ainsi fortement diminué en 2023 par rapport à 2022 (- 15 %) et en 2024 par rapport à 2023 (- 30 %).
 
 <!-- p. 169 -->
-<!-- pied-page: 168 -->
 
 Encadré 19 : Les centres de soins à horaires élargis dans les Bouches-du-Rhône
 
@@ -5143,7 +4970,6 @@ Cette dynamique témoigne d’un effort d’expansion de l’offre, notamment po
 La répartition des radiologues libéraux sur le territoire est très inégale, avec une forte concentration dans les grandes métropoles, en particulier dans les départements disposant d’un centre hospitalier universitaire (CHU), à Paris et sur le pourtour méditerranéen. Cette répartition géographique est étroitement liée à la disponibilité des équipements médicaux lourds (EML), dont la répartition est, elle aussi, déséquilibrée. Les territoires densément peuplés ont vu une croissance plus rapide du parc d’IRM et de scanners, ce qui impacte la répartition des professionnels. En conséquence, les territoires moins peuplés restent à l’écart de la croissance du parc d’EML, ce qui nuit à l’accès à l’imagerie médicale dans certains territoires. L’évolution actuelle du parc, principalement fondée sur des logiques d’investissement et de rendement, tend donc à creuser les écarts entre les territoires, tant en matière d’équipements que de présence médicale.
 
 <!-- p. 170 -->
-<!-- pied-page: 169 -->
 
 Par ailleurs, le parc français d’EML, bien que moins important que dans d’autres pays comparables, est utilisé de manière plus intensive que chez nos voisins, comme l’explique France Assos Santé : « Selon les données Eurostat (2022), pour les trois modalités combinées (scanner, IRM, TEP [tomographie par émission de positons]), la France enregistre 370 examens pour 1 000 habitants, largement devant l’Allemagne (315), le Danemark (210), les Pays-Bas (190) et l’Italie (185). Compte tenu du parc installé, cela se traduit par une production par scanner 2 à 4 fois plus élevée que dans ces pays189. »
 
@@ -5164,7 +4990,6 @@ Cette imprudence, sur laquelle l’Assurance Maladie avait alerté il y a deux a
 \189. France Assos Santé, Note d’étape. La financiarisation du secteur de la santé en France : enjeux, risques et perspectives de régulation.
 
 <!-- p. 171 -->
-<!-- pied-page: 170 -->
 
 Bien que la description ici faite ne soit pas exhaustive, on observe que de nombreux outils financiers sont déployés par les offreurs de soins afin de maximiser leur retour sur le capital investi, ce qui constitue une dernière forme d’optimisation, purement financière. Or, cela peut, à terme, constituer des risques pour le fonctionnement du système de santé en déstabilisant financièrement les offreurs de soins ayant pris de trop gros risques.
 
@@ -5173,7 +4998,6 @@ En effet, l’utilisation des outils financiers à des fins d’optimisation s�
 Cette situation, qui résulte également de la consolidation croissante de plusieurs secteurs au profit de grands groupes, fait peser un risque pour la stabilité de l’offre de soins qui appelle une régulation renforcée. Il est donc important de mieux documenter la situation financière des acteurs privés du système de santé ayant atteint une taille critique et à même de perturber fortement l’organisation des soins en cas de restructuration de leur activité, et de prévoir des mécanismes de régulation prudentiels en cas de défaut des groupes.
 
 <!-- p. 172 -->
-<!-- pied-page: 171 -->
 
 ###### Proposition 30 : Clarifier les règles de gouvernance des sociétés d’exercice libéral (SEL) ayant ouvert leur capital à des acteurs financiers pour garantir l’indépendance des professionnels de santé (sur le modèle de la conciliation organisée par le Conseil d’État dans la santé animale)
 
@@ -5194,7 +5018,6 @@ Cette situation, qui résulte également de la consolidation croissante de plusi
 ###### Proposition 35 : Pour éviter les phénomènes de « too big to fail » (prise en charge par la puissance publique des conséquences des erreurs de gestion d’un acteur privé), identifier les opérateurs de l’offre de soins dont la défaillance serait susceptible d’avoir un impact significatif sur l’offre de soins et les obliger à communiquer au régulateur un plan de continuité des soins en cas de défaut au niveau du groupe
 
 <!-- p. 173 -->
-<!-- pied-page: 172 -->
 
 ###### 4.3. Qualité, pertinence et juste sollicitation du système de santé
 
@@ -5221,7 +5044,6 @@ Ce niveau de consommation interroge la qualité et la pertinence des prescriptio
 \190. Données Médic’AM 2024, tous prescripteurs, tous régimes de l’Assurance Maladie, hors remises et clause de sauvegarde, hors rétrocession, hors préparations magistrales.
 
 <!-- p. 174 -->
-<!-- pied-page: 173 -->
 
 ###### Une consommation d’antibiotiques supérieure en France par rapport à la moyenne européenne
 
@@ -5266,7 +5088,6 @@ Les dépenses de psycholeptiques et les psychoanaleptiques remboursés en 2024 s
 \196. Données Sniiram, traitement Cnam.
 
 <!-- p. 175 -->
-<!-- pied-page: 174 -->
 
 486 millions d’euros et 285 millions d’euros en évolution de - 0,7 % et + 8,8 %), 40 % sont prescrits à l’hôpital. Les psycholeptiques ont été délivrés à près de 11 millions de patients et les psychoanaleptiques à près de 7 millions.
 
@@ -5301,7 +5122,6 @@ La problématique de la polymédication en France fait l’objet d’une mobilis
 \199. Mésusage calculé uniquement pour les patients âgés de 18 ans et plus.
 
 <!-- p. 176 -->
-<!-- pied-page: 175 -->
 
 Figure 76 : Illustration de la population concernée par la polymédication et l’hyperpolymédication
 
@@ -5320,7 +5140,7 @@ Sur les principales classes de médicament pour lesquelles l’hôpital n’a pa
 -+ 16 % sur les médicaments pour les syndromes obstructifs des voies aériennes.
 
 <!-- tableau id=p176-t404 pages=176 -->
-Tableau 23 : Principales classes de médicament dont la prescription n’est pas spécifique à l’hôpital
+- **Titre** : Tableau 23 : Principales classes de médicament dont la prescription n’est pas spécifique à l’hôpital
 
 | Sous-groupes thérapeutiques (2e niveau de la classification ATC) | Remboursements 2024 (en M€) | Évolution 2024/2023 | Nb boîtes 2024 (en milliers) | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- |
@@ -5343,14 +5163,13 @@ Tableau 23 : Principales classes de médicament dont la prescription n’est pas
 | Médicaments urologiques | 17 | 8 % | 2 973 | 9 % |
 | Inhibiteurs calciques | 11 | 6 % | 1 835 | 4 % |
 | Total général | 3 149 | 12 % | 203 781 | 6 % |
-<!-- /tableau -->
 
-Source : Cnam (Sniiram, DCIR)
+- **Source** : Cnam (Sniiram, DCIR)
+<!-- /tableau -->
 
 Cette variabilité interroge et pose des problématiques de pertinence de la prescription dans le cadre de prise en charge en sortie d’hospitalisation.
 
 <!-- p. 177 -->
-<!-- pied-page: 176 -->
 
 ###### Les dispositifs médicaux
 
@@ -5383,7 +5202,6 @@ Ce poste représente 5 % des dépenses de LPP, soit 551 millions d’euros en 20
 -l’importance du recours au mode d’administration par diffuseur, sans pour autant que cela soit nécessairement justifié.
 
 <!-- p. 178 -->
-<!-- pied-page: 177 -->
 
 Plus de la moitié des prescriptions émanent des établissements, ce qui a d’ailleurs conduit à la mise en place d’un incitatif au bon usage via le contrat d’amélioration de la qualité et l’efficience des soins (Caqes) (contrat de limitation des prescriptions hospitalières exécutées en ville (PHEV) conclu entre un établissement de santé, l’agence régionale de santé (ARS) et une caisse primaire d’assurance maladie – CPAM). Aucune inflexion réelle des pratiques n’a toutefois été constatée.
 
@@ -5404,7 +5222,6 @@ La HAS recommande une prise en charge graduelle de la dénutrition : la mise en 
 Plusieurs dispositions ont été prises en appui de ces recommandations : depuis 2019, la première prescription est limitée à un mois maximum et la première délivrance est limitée à dix jours de traitement. L’Assurance Maladie a mené une campagne auprès des prescripteurs et des engagements ont été pris par les partenaires conventionnels, avec comme objectif une diminution de 5 % des volumes remboursés de CNO d’ici 2027 par rapport au volume remboursé en 2023.
 
 <!-- p. 179 -->
-<!-- pied-page: 178 -->
 
 ###### Les prescriptions et les réalisations d’analyses biologiques
 
@@ -5437,7 +5254,6 @@ Les coûts induits par le mésusage sont estimés à environ 10 millions d’eur
 Les dépenses liées au groupe sanguin sont globalement stables : à 21,3 millions d’euros pour 3,7 millions d’actes en 2024, contre 22,8 millions d’euros pour 3,7 millions d’actes en 2023. Néanmoins, on observe un mésusage marqué lié à la surprescription d’actes de recherche du groupe sanguin alors même que les indications sont limitées à une seule détermination hors contexte transfusionnel avéré.
 
 <!-- p. 180 -->
-<!-- pied-page: 179 -->
 
 La nomenclature a été modifiée en 2024 pour expliciter cela. Une action est prévue en 2025 avec un rappel des indications des groupes sanguins via une campagne d’e-mails auprès des médecins généralistes, des anesthésistes, des gynécologues, des sages-femmes et des biologistes.
 
@@ -5460,7 +5276,6 @@ Le mésusage, difficile à évaluer, correspond aux situations de dépistage sys
 En 2025, la nomenclature a été modifiée pour que les libellés soient plus précis sur la place du PSA libre dans la stratégie de prise en charge du patient et les seuils d’anomalie du PSA total. Une campagne à destination des médecins généralistes et des biologistes a aussi été menée pour leur rappeler qu’il n’y a pas de dépistage organisé du cancer de la prostate en France, et les recommandations pour la réalisation de ces dosages.
 
 <!-- p. 181 -->
-<!-- pied-page: 180 -->
 
 ###### Les dépenses de transport de malades
 
@@ -5481,7 +5296,6 @@ Or, une grande majorité des transports des malades sont programmés et devraien
 Concernant les transports des patients dialysés : 12 % des dépenses de transport, soit 784 millions d’euros, concernent des patients ayant eu au moins une dialyse dans l’année et 92 % des patients dialysés ont eu au moins un transport en 2023. Plus de 80 % de ces dépenses de transport sont prescrites par un établissement et, parmi ces dernières, 80 % par l’établissement où se fait la séance de dialyse. La dépense annuelle moyenne de transport (tous modes confondus) pour les patients se rendant à une séance de dialyse est de près de 13 000 euros en 2023 (la médiane étant à 9 348 euros). À titre de comparaison, la dépense annuelle moyenne de transport (tous modes confondus) pour les patients se rendant à une séance de chimiothérapie est de 1 060 euros en 2023 (avec une médiane de 533 euros). Ces données montrent que la prescription des transports dans le cadre des séances de dialyse comporte un véritable enjeu d’efficience des dépenses de santé. La réforme du financement de la dialyse qui doit entrer en vigueur à compter du 1er janvier 2026 constitue une opportunité de réinterroger les mécanismes de financement afin de renforcer la pertinence de la prescription de transports et de pousser les structures à proposer des alternatives : mise en place de navettes collectives et partenariats avec des transporteurs privés (soit des dépenses de transport directement à la charge des centres de dialyse), ou incitation à la dialyse à domicile.
 
 <!-- p. 182 -->
-<!-- pied-page: 181 -->
 
 Figure 80 : Répartition des dépenses de transport des patients se rendant à une séance de dialyse, par prescripteurs, en 2023
 
@@ -5508,7 +5322,6 @@ L’Atlas des variations de pratiques médicales relève que dans la littératur
 \200. Institut de recherche et de documentation en économie de la santé (Irdes). (2024). Atlas des variations de pratiques médicales. Recours à onze interventions chirurgicales. https://www.irdes.fr/recherche/ouvrages/009-atlas-des-variations-de-pratiques-medicales-recours-a-onze-interventions-chirurgicales.pdf
 
 <!-- p. 183 -->
-<!-- pied-page: 182 -->
 
 -Les soins pour lesquels le bénéfice marginal est très faible, voire négatif pour certains patients, dont la réalisation peut être influencée par l’offre disponible. Par exemple, il existe différentes interventions pour le cancer de la prostate dont l’efficacité sur le pronostic à moyen ou long terme n’est pas établie.
 
@@ -5535,7 +5348,6 @@ Parmi ces professionnels de santé libéraux :
 -46 % sont des infirmiers diplômés d’État (Idel), soit environ 99 500 Idel, et concentrent plus de 61 % des dépenses paramédicales remboursées en 2023, soit 9 milliards d’euros ; - 37 % sont des masseurs-kinésithérapeutes, soit 78 800, avec 31 % des remboursements, soit 4,6 milliards d’euros ; - 17 % sont des orthophonistes, pédicures-podologues ou orthoptistes (environ 37 000 professionnels de santé).
 
 <!-- p. 184 -->
-<!-- pied-page: 183 -->
 
 En 2023, la dépense moyenne remboursée par patient au titre de soins paramédicaux s’élève à 213 euros201. Elle est de 129 euros par patient pour les soins infirmiers et de 67 euros pour les soins de kinésithérapie. Sur le plan territorial, la répartition de ces professionnels demeure hétérogène avec des densités variables selon les départements : si on compte en moyenne 145 Idel et 115 masseurs-kinésithérapeutes pour 100 000 habitants, les départements les moins dotés en comptent respectivement 48 et 45 et les départements les plus dotés 276 et 257.
 
@@ -5556,7 +5368,6 @@ Champ : densités au 31 décembre 2023 issues des bases de données en open data
 \201. Sur l’ensemble des consommants de soins de ville en France métropolitaine, hors Corse et départements et régions d’outre-mer (Drom).
 
 <!-- p. 185 -->
-<!-- pied-page: 184 -->
 
 Encadré 20 : Standardisation indirecte des dépenses moyennes par patient
 
@@ -5589,7 +5400,6 @@ Plusieurs obstacles à un déploiement plus avancé ont été identifiés :
 \202. Résultat d’une étude sur 150 médecins commandée par l’Assurance Maladie auprès de l’institut BVA en décembre 2024.
 
 <!-- p. 186 -->
-<!-- pied-page: 185 -->
 
 -pour les SADM, entre autres : une absence de cadre réglementaire et de visibilité sur les outils valides scientifiquement.
 
@@ -5614,7 +5424,6 @@ Les systèmes d’aide à la décision médicale (SADM) sont quant à eux des so
 Aussi, l’équipement et l’utilisation par tous les prescripteurs de LAP « dernière génération » deviennent une priorité pour lutter contre le mésusage et la iatrogénie. En sus des leviers financiers activés auprès des prescripteurs, une mise à niveau du parc plus « jacobine » sur le modèle du Ségur du numérique permettrait une mise à niveau plus rapide et plus homogène. Enfin la généralisation de l’ordonnance numérique, la labellisation des SADM, voire le financement des solutions non lucratives développées par des professionnels (comme Ebmfrance, Antibioclic, etc.), permettrait d’orienter les prescripteurs vers les solutions les plus pertinentes.
 
 <!-- p. 187 -->
-<!-- pied-page: 186 -->
 
 ###### Le fonctionnement du système de soins et l’utilisation des ressources naturelles
 
@@ -5625,7 +5434,6 @@ L’impact carbone des déplacements pour soins est également mis en avant avec
 Aussi, au-delà de la question de la soutenabilité financière, la problématique de juste sollicitation du système de soins est aussi une question de bonne affectation de ressources naturelles limitées et de réduction de l’impact des soins sur l’environnement pour continuer de soigner en protégeant la santé. La prise en compte des enjeux environnementaux est un enjeu de maintien de l’accès aux soins.
 
 <!-- p. 188 -->
-<!-- pied-page: 187 -->
 
 ###### 4.3.2. Propositions
 
@@ -5664,7 +5472,6 @@ Afin d’améliorer la transparence sur les coûts pris en charge par le systèm
 -Restituer à chaque assuré, y compris en format « push », sa consommation annuelle de soins prise en charge par l’Assurance Maladie
 
 <!-- p. 189 -->
-<!-- pied-page: 188 -->
 
 Dans un souci d’information, de transparence et de valorisation du service public, il est proposé de communiquer aux assurés leur consommation de soins remboursés par l’Assurance Maladie de façon plus pédagogique et lisible.
 
@@ -5701,7 +5508,6 @@ Ces indicateurs seront calculés et restitués à la maille de chaque patient, e
 \203. Source : résultats de l’étude YAWNS NB publiés dans le JAMA Psychiatry en septembre 2024 ; détails sur « Recherche de Mieux Dormir ». MieuxDormir. https://mieux-dormir.ca/recherche-de-mieuxdormir/
 
 <!-- p. 190 -->
-<!-- pied-page: 189 -->
 
 Parallèlement, depuis fin 2024, les médecins généralistes peuvent consulter depuis amelipro leur profil de prescription d’antibiotiques. Cette possibilité sera ouverte aux pédiatres et aux chirurgiens-dentistes d’ici la fin de l’année 2025. Les indicateurs seront enrichis en lien avec les campagnes nationales de l’Assurance Maladie.
 
@@ -5738,7 +5544,6 @@ Les enjeux inédits en matière de soutenabilité économique, écologique et ma
 Alors que cette sensibilisation demeure hétérogène et relativement limitée dans la plupart des cursus, il est proposé de travailler avec le ministère de la Santé et les différentes conférences de doyens pour insérer des modules relatifs à la pertinence des soins et des prescriptions dans les cursus de formation initiale des professions de santé en commençant, dans un premier temps par les 1er, 2e et 3e cycles de médecine. Afin de ne pas alourdir les programmes, l’objectif serait d’identifier dans les enseignements de 1er et 2e cycles, ceux propices à l’insertion d’un module « pertinence » complétant la formation actuelle. Un enseignement plus perfectionné pourrait le cas échéant être mis en place pour le 3e cycle.
 
 <!-- p. 191 -->
-<!-- pied-page: 190 -->
 
 -Conditionner le conventionnement des professionnels de santé libéraux à des formations obligatoires (mise à jour des recommandations de la Haute Autorité de santé (HAS), nomenclature et facturation, etc.)
 
@@ -5773,7 +5578,6 @@ Ce dispositif innovant, qui ne se substituerait pas au développement profession
 -Créer et rendre obligatoire une visite annuelle pour informer le médecin généraliste et établir un programme annuel personnalisé sur la pertinence, en s’appuyant en priorité sur les indicateurs de l’observatoire de la pertinence
 
 <!-- p. 192 -->
-<!-- pied-page: 191 -->
 
 La construction et le maintien dans le temps d’une relation singulière et incarnée entre l’Assurance Maladie et les professionnels de santé constituent un enjeu central dans le cadre de l’exercice conventionné. À cet effet, chaque année, ce sont près de 250 000 visites qui sont réalisées par des équipes de l’Assurance Maladie (délégués de l’Assurance Maladie, délégués au numérique en santé, praticiens-conseils…) pour présenter de nouveaux dispositifs conventionnels, de nouveaux outils numériques ou encore pour porter des campagnes de bon usage des produits de santé et de pertinence des prescriptions.
 
@@ -5810,7 +5614,6 @@ Afin de poursuivre et d’accélérer le développement de la déprescription, l
 - en fonction des premiers résultats observés dans le cadre de l’entrée en vigueur de la nouvelle convention médicale, étudier l’opportunité d’étendre le champ des consultations longues de déprescription en ville et en Ehpad et de revoir les mécanismes conventionnels associés (révision des seuils conventionnels, mécanismes d’incitation / sanction conventionnelle…).
 
 <!-- p. 193 -->
-<!-- pied-page: 192 -->
 
 ###### Rendre obligatoire le recours aux outils numériques d’aide à la prescription et à la décision médicale de dernière génération (avec intelligence artificielle) et étendre leur champ d’action (biologie, radiologie, transports)
 
@@ -5847,7 +5650,6 @@ Aussi, il est proposé à moyen terme de construire un cahier des charges des ob
 - des exigences relatives aux outils d’intelligence artificielle utilisés pour générer les recommandations.
 
 <!-- p. 194 -->
-<!-- pied-page: 193 -->
 
 La vérification du respect de ce cahier des charges serait assurée par une entité jugée compétente demeurant à définir. Enfin, ce cahier des charges pourrait contenir des obligations en matière de suivi de l’équipement réel des professionnels en LAP/LAD.
 
@@ -5878,7 +5680,6 @@ Pour certaines prescriptions pour lesquelles une standardisation est réalisable
 Dès 2026, une première expérimentation pourrait être conduite sur les perfusions à domicile, avec la production d’une ordonnance type de l’Assurance Maladie permettant, notamment, d’encadrer ces prescriptions en sortie d’hospitalisation.
 
 <!-- p. 195 -->
-<!-- pied-page: 194 -->
 
 -Limiter la durée de primodélivrance de certains médicaments ou dispositifs médicaux
 
@@ -5925,7 +5726,6 @@ Aujourd’hui déployée sur les prescriptions d’arrêt de travail, cette proc
 \204. Extrait de l’arrêté du 13 mars 2025 portant modification des modalités d’inscription des articles pour les pansements inscrits au chapitre 3 du titre I de la liste prévue à l’article L. 165-1 du code de la sécurité sociale.
 
 <!-- p. 196 -->
-<!-- pied-page: 195 -->
 
 cadre, les prescriptions visées par la procédure doivent faire l’objet d’une validation par le service médical de l’Assurance Maladie.
 
@@ -5954,7 +5754,6 @@ LAP : logiciel d’aide à la prescription ; LAD : logiciel d’aide à la déli
 Source : Cnam
 
 <!-- p. 197 -->
-<!-- pied-page: 196 -->
 
 ###### Mettre en place une plateforme de commande de transports gérée par l’Assurance Maladie
 
@@ -5989,7 +5788,6 @@ En 2025, l’Assurance Maladie participe à deux études visant à mieux connaî
 -À moyen terme, développer à large échelle la réutilisation des dispositifs médicaux ainsi que des médicaments non ouverts et non périmés
 
 <!-- p. 198 -->
-<!-- pied-page: 197 -->
 
 Même si les estimations varient, plusieurs études ont mis en exergue que 30 % à 40 %205 des aides techniques (béquilles, déambulateurs, loupes…) seraient jetées ou abandonnées après une durée d’utilisation limitée alors qu’elles pourraient être réemployées. Cela générerait plus de 50 000 tonnes de déchets évitables.
 
@@ -6022,7 +5820,6 @@ Au regard de la dynamique constatée depuis 2017 sur les prescriptions hospitali
 \205. Rapport Denormandie, 2020.
 
 <!-- p. 199 -->
-<!-- pied-page: 198 -->
 
 Si la mise en œuvre des Caqes a permis de construire un véritable dialogue avec les établissements sur les différentes thématiques prioritaires de pertinence et de mettre en place des accompagnements spécifiques, force est de constater que les résultats liés à cette contractualisation demeurent limités et surtout marginaux au regard de l’évolution globale des PHEV. L’une des principales raisons avancées est la faiblesse du montant global de l’intéressement. En effet, le montant moyen reversé aux établissements dans le cadre du Caqes au titre de 2023 est d’environ 10 000 euros, ce qui constitue une part négligeable du budget moyen d’un établissement de santé.
 
@@ -6063,7 +5860,6 @@ Si la réforme est d’ores et déjà en cours d’ingénierie, l’Assurance Ma
 -un indicateur de suivi des dépenses de transport prescrites par l’établissement de santé ;
 
 <!-- p. 200 -->
-<!-- pied-page: 199 -->
 
 -des indicateurs de pertinence des actes : dix à quinze actes à sélectionner sur des critères de poids financier et d’évolution des techniques médicales ;
 
@@ -6090,7 +5886,6 @@ Le praticien hospitalier titulaire exerçant une activité libérale au sein de 
 Des analyses ont démontré que près de 166 millions d’euros d’honoraires ont été facturés en sus des groupes homogènes de séjours (GHS) (exclusion du premier et du dernier jour d’hospitalisation afin de cibler exclusivement les actes liés au séjour d’hospitalisation – scénario 1). Le seuil s’élève à 367 millions d’euros en intégrant également, dans le périmètre, le premier et le dernier jour d’hospitalisation (scénario 2). Près de la moitié de ces dépenses concernent des actes de chirurgie (89 millions d’euros selon le scénario 1, 168 millions d’euros selon le scénario 2). Si l’on considère que les actes de chirurgie sont nécessairement liés à une hospitalisation, nous pourrions ainsi considérer que ce montant s’élève à 245 millions d’euros.
 
 <!-- p. 201 -->
-<!-- pied-page: 200 -->
 
 L’Assurance Maladie ne remet pas en cause la réglementation encadrant la possibilité pour les praticiens à temps plein de réaliser une activité libérale qui est un élément important d’attractivité et de fidélisation du personnel médical des établissements publics de santé. Néanmoins, le financement de ces établissements devrait prendre en considération ce double financement imputable aux dépenses de sécurité sociale.
 
@@ -6119,7 +5914,6 @@ Ainsi, il est proposé de renforcer les règles de régulation à l’installati
 En marge de cette régulation renforcée, des actions spécifiques d’accompagnement et de maîtrise médicalisée seront mises en place afin de sécuriser la pertinence des pratiques dans les zones très sur-dotées et de clarifier les règles relatives au salariat et au remplacement.
 
 <!-- p. 202 -->
-<!-- pied-page: 201 -->
 
 ###### Proposition 36 : Faire connaître l’investissement public dans la santé au global (campagnes sur le coût d’un accouchement, une nuit à l’hôpital, etc.) et restituer à chaque assuré ce que l’Assurance Maladie a réellement investi pour sa consommation de soins
 
@@ -6146,7 +5940,6 @@ En marge de cette régulation renforcée, des actions spécifiques d’accompagn
 ###### Proposition 47 : Transférer aux établissements de santé le budget des transports des patients dialysés dont ils auront désormais la gestion
 
 <!-- p. 203 -->
-<!-- pied-page: 202 -->
 
 ###### Proposition 48 : Revoir le financement de l’activité libérale des praticiens hospitaliers durant un séjour d’hospitalisation en établissement public de santé
 
@@ -6171,10 +5964,9 @@ Chaque année, un échantillon représentatif de factures déjà remboursées es
 Cette mesure des risques financiers permet ainsi d’identifier les principales sources d’erreurs auxquelles l’Assurance Maladie est confrontée et d’en suivre les évolutions d’une année sur l’autre. En 2023-2024, les cinq catégories de professionnels pour lesquelles les montants d’anomalies financières étaient les plus importants étaient ainsi les infirmiers, les masseurs-kinésithérapeutes, les pharmaciens, les transporteurs sanitaires et les taxis.
 
 <!-- p. 204 -->
-<!-- pied-page: 203 -->
 
 <!-- tableau id=p204-t083 pages=204 -->
-Tableau 24 : Enjeux financiers liés aux anomalies de facturation sur les principales professions en 2023 et 2024
+- **Titre** : Tableau 24 : Enjeux financiers liés aux anomalies de facturation sur les principales professions en 2023 et 2024
 
 | Principales professions | 2023 | 2024 |
 | --- | --- | --- |
@@ -6189,14 +5981,14 @@ Tableau 24 : Enjeux financiers liés aux anomalies de facturation sur les princi
 | › Sages-femmes | 10 M€ | 22 M€ |
 | › Taxis | 346 M€ | 273 M€ |
 | › Transporteurs sanitaires | 499 M€ | 563 M€ |
-<!-- /tableau -->
 
-Source : Cnam – résultats de l’indicateur de fiabilité des prestations en nature 2023-2024
+- **Source** : Cnam – résultats de l’indicateur de fiabilité des prestations en nature 2023-2024
+<!-- /tableau -->
 
 L’analyse des résultats de cet indicateur de fiabilité des prestations en nature permet également d’étudier la nature des principales anomalies rencontrées par catégorie de professionnels de santé (Tableau 25).
 
 <!-- tableau id=p204-t362 pages=204 -->
-Tableau 25 : Principales anomalies avec impact financier par catégorie de professionnels
+- **Titre** : Tableau 25 : Principales anomalies avec impact financier par catégorie de professionnels
 
 |  |
 | --- |
@@ -6233,7 +6025,6 @@ Source : Cnam – résultats IFPN 2024
 L’analyse de ces différentes données permet ainsi à l’Assurance Maladie d’enclencher des actions d’accompagnement, mais aussi de contrôle des professionnels de santé.
 
 <!-- p. 205 -->
-<!-- pied-page: 204 -->
 
 ###### Renforcer l’accompagnement des professionnels de santé lors de leur installation
 
@@ -6264,7 +6055,6 @@ Ce dispositif d’accompagnement et de contrôle continue à évoluer et à se r
 Le déploiement de la Mission nationale d’installation et de pratiques des professionnels de santé (MIPPS) figure parmi les engagements pris par l’Assurance Maladie dans sa convention d’objectifs et de gestion (COG) 2023-2027 avec l’État au regard des enjeux financiers liés à la qualité de la facturation.
 
 <!-- p. 206 -->
-<!-- pied-page: 205 -->
 
 En 2025, le dispositif sera expérimenté dans six CPAM avec la profession des masseurs-kinésithérapeutes avant une généralisation à l’ensemble du territoire prévue début 2026.
 
@@ -6299,7 +6089,6 @@ Ce dispositif innovant introduit dans la convention pharmaceutique démontre ain
 C’est pourquoi l’Assurance Maladie propose d’introduire dans les conventions avec les autres professions un dispositif similaire, qui s’appuie sur des objectifs simples et partagés de qualité de facturation, avec une contrepartie financière à la clé. La nouvelle négociation conventionnelle qui s’ouvre entre l’Assurance Maladie et les représentants des infirmiers libéraux sera l’occasion d’étendre ce dispositif à cette profession dès 2025, avant de l’envisager d’ici fin 2026 pour les masseurs-kinésithérapeutes et les médecins généralistes.
 
 <!-- p. 207 -->
-<!-- pied-page: 206 -->
 
 ###### 4.4.2. Renforcer la sécurité des échanges afin de limiter les risques d’erreurs ou de fraudes
 
@@ -6318,7 +6107,6 @@ Source : Cnam
 Certaines catégories de professionnels de santé présentent des taux de flux sécurisés structurellement plus faibles que les autres professions, comme les infirmiers, fournisseurs et masseurs-kinésithérapeutes. Cela peut notamment être lié, pour les infirmiers par exemple, pour lesquels 56 % de leur activité est facturée en flux dégradés, au fait qu’une partie importante des soins s’effectue à domicile, alors que la facturation est effectuée ultérieurement par le professionnel.
 
 <!-- p. 208 -->
-<!-- pied-page: 207 -->
 
 Figure 86 : Répartition du type de flux par catégorie de professionnels de santé, en 2024
 
@@ -6365,7 +6153,6 @@ La qualité de la facturation émise par les professionnels de santé est direct
 Les flux non sécurisés engendrent également un risque de fraudes accru : en effet, la télétransmission en l’absence de la carte Vitale de l’assuré peut engendrer un risque de facturation à l’insu de l’assuré. Ainsi, de nombreuses fraudes aux audioprothèses ont été réalisées par des télétransmissions non sécurisées, couplées avec l’usage du tiers payant : sont ainsi facturées des audioprothèses qui n’ont jamais été remises aux assurés.
 
 <!-- p. 209 -->
-<!-- pied-page: 208 -->
 
 Le renforcement de la sécurisation des flux est ainsi un enjeu fondamental pour améliorer la qualité de la facturation et réduire les erreurs ou les risques de fraudes.
 
@@ -6394,7 +6181,6 @@ L’ordonnance numérique vise à dématérialiser et à sécuriser le circuit d
 Les premières expérimentations de l’ordonnance numérique pour les médicaments ont été lancées en 2019 dans trois départements (Maine-et-Loire, Saône-et-Loire et Val-de-Marne). En septembre 2022, une présérie a été déployée sur huit départements. Le début de la généralisation a été entamé fin 2022 pour la prescription par les médecins de ville prescripteurs (généralistes et autres spécialistes) des produits de santé (médicaments et dispositifs médicaux).
 
 <!-- p. 210 -->
-<!-- pied-page: 209 -->
 
 Figure 88 : Vue d’ensemble du processus de sécurisation de la chaîne du médicament
 
@@ -6417,7 +6203,6 @@ Le téléservice d’aide à la détection d’atypies de consommation (ADAC) pe
 Dans le cadre d’une expérimentation menée depuis le premier semestre 2024, ADAC a été déployé auprès de 51 pharmacies volontaires situées dans les départements de l’Ille-et-Vilaine, de la Manche, de Paris, du Pas-de-Calais, du Puy-de-Dôme, des Pyrénées-Atlantiques, du Val-de-Marne et du Vaucluse. Le téléservice a déjà permis la détection de certaines fausses ordonnances et de contrôler le respect des seuils de prescription de bandelettes de glycémie et de capteurs de glucose interstitiel. Des signalements ont donc pu être remontés à l’Assurance Maladie.
 
 <!-- p. 211 -->
-<!-- pied-page: 210 -->
 
 La mise à disposition d’ADAC à l’ensemble des pharmaciens renforcerait le contrôle de la délivrance des produits de santé et des atypies de consommation dans un double objectif de maîtrise des dépenses et de lutte contre la fraude.
 
@@ -6446,7 +6231,6 @@ Ces deux avenants sont ainsi des exemples réussis d’une coopération entre l�
 Afin d’accélérer la lutte contre les fraudes, l’Assurance Maladie propose de généraliser le dispositif « tiers payant contre carte Vitale », ce qui nécessite une évolution législative afin de rendre obligatoire l’utilisation de la carte Vitale pour pratiquer le tiers payant, y compris pour toutes les situations où celui-ci doit être obligatoirement appliqué par le professionnel de santé (Complémentaire santé solidaire, ALD…).
 
 <!-- p. 212 -->
-<!-- pied-page: 211 -->
 
 Le développement de la version numérique de la carte Vitale au cours de l’année 2025 facilitera ce passage au « 100 % carte Vitale ». Ainsi, lorsque l’assuré aura perdu sa carte Vitale matérielle, il pourra toujours présenter, via l’AppCV, sa carte numérique. L’attestation papier ne sera plus acceptée (juridiquement, elle n’est déjà pas autorisée).
 
@@ -6473,10 +6257,9 @@ En s’appuyant sur les données accumulées lors de précédentes campagnes de 
 Ces travaux ont ainsi mis en évidence l’ampleur des risques de fraudes et les enjeux pour les finances sociales.
 
 <!-- p. 213 -->
-<!-- pied-page: 212 -->
 
 <!-- tableau id=p213-t086 pages=213 -->
-Tableau 26 : Résultats du premier cycle d’évaluation de la fraude portant sur 2018-2019
+- **Titre** : Tableau 26 : Résultats du premier cycle d’évaluation de la fraude portant sur 2018-2019
 
 | Prestation/acteur Masseurs-kinésithérapeutes Infirmiers libéraux Transporteurs sanitaires et taxis Médecins généralistes | + | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % › Montant | Fourchette basse Montant % 166 M€ 5,2% 286 M€ 5 % 145 M€ 3,9 % 185 M€ 3,1 % | Fourchette haute › Montant | Fourchette haute › % |
 | --- | --- | --- | --- | --- | --- |
@@ -6504,7 +6287,7 @@ Source : Cnam
 En 2024, une deuxième phase de travaux a débuté au cours de laquelle chaque acteur ou prestation sera réévalué. Ainsi les chiffrages relatifs à la Complémentaire santé solidaire et aux infirmiers libéraux ont été réévalués en partant des contrôles réalisés sur les dépenses de l’année 2022. Ils mettent en évidence une stabilisation de la fraude en pourcentage, mais une hausse en termes d’enjeux financiers compte tenu de l’augmentation des dépenses entre 2019 et 2022. Ces travaux de réévaluation vont se poursuivre jusqu’en 2027 sur l’ensemble des acteurs et prestations.
 
 <!-- tableau id=p213-t457 pages=213 -->
-Tableau 27 : Résultats des premiers travaux de réévaluation de la fraude portant sur 2022
+- **Titre** : Tableau 27 : Résultats des premiers travaux de réévaluation de la fraude portant sur 2022
 
 | Prestation/acteur | Fourchette basse › Montant | Fourchette basse › % | Fourchette haute › Montant | Fourchette haute › % |
 | --- | --- | --- | --- | --- |
@@ -6519,7 +6302,6 @@ Tableau 27 : Résultats des premiers travaux de réévaluation de la fraude port
 L’année 2024 a été marquée par un résultat record en matière de préjudice financier détecté et stoppé au titre de la lutte contre les fraudes, fautes et abus : près de 628 millions d’euros, soit une hausse de plus d’un tiers par rapport à l’année précédente (+ 34 %). Alors que la crise sanitaire des années 2020 et 2021 avait fortement impacté les résultats de lutte contre la fraude, les données 2024 s’inscrivent dans la dynamique issue de la mise en place mi-2022 de la nouvelle stratégie globale de contrôle et de lutte contre les fraudes.
 
 <!-- p. 214 -->
-<!-- pied-page: 213 -->
 
 Figure 89 : Évolution des objectifs et résultats de la lutte contre la fraude entre 2014 et 2024
 
@@ -6532,7 +6314,7 @@ Par ailleurs, la répartition des fraudes par catégorie d’acteurs montre que 
 Le principal fait marquant des dernières années est la hausse des résultats de la lutte contre les fraudes sur les dépenses de soins de ville (+ 100 millions d’euros entre 2023 et 2024), marquée par des fraudes d’opportunité (fraudes aux tests antigéniques Covid en 2021-2022 par certaines pharmacies), des fraudes en réseau (centres de santé ou trafics de médicaments) ou des fraudes résultant de la mise en place de nouveaux dispositifs de prise en charge (100 % Santé pour les audioprothésistes).
 
 <!-- tableau id=p214-t494 pages=214 -->
-Tableau 28 : Répartition des résultats de la lutte contre la fraude, par catégories de dépenses, en 2023 et 2024
+- **Titre** : Tableau 28 : Répartition des résultats de la lutte contre la fraude, par catégories de dépenses, en 2023 et 2024
 
 |  | 2023 | 2024 | Taux d’évolution |
 | --- | --- | --- | --- |
@@ -6552,7 +6334,6 @@ Source : Cnam
 La répartition des préjudices détectés par profession de santé met en évidence des résultats particulièrement en hausse sur le champ des audioprothésistes, dont le préjudice détecté et stoppé est multiplié par plus de cinq en un an et atteint 115,2 millions d’euros, contre 21,3 millions d’euros en 2023. La lutte contre les fraudes aux audioprothèses a été un des principaux axes d’action de la lutte contre la fraude de l’Assurance Maladie en 2024 pour faire face à de multiples types de fraudes : usurpation d’identité d’assurés, facturations fictives, prescriptions frauduleuses, exercice illégal de la profession d’audioprothésiste et entreprises fantômes sans locaux ni personnel qualifié… C’est ce qui a conduit à la mise en place du dispositif « tiers payant contre carte Vitale » depuis le 1er janvier 2025 (voir supra).
 
 <!-- p. 215 -->
-<!-- pied-page: 214 -->
 
 L’Assurance Maladie s’est également fortement mobilisée à l’encontre des réseaux de centres de santé qui présentent les mêmes anomalies de facturation dans l’ensemble de leurs centres répartis sur le territoire. En 2024, six réseaux de centres de santé ont été contrôlés avec des actions engagées. Les priorités d’action nationale en matière de contrôle des centres de santé continuent à porter leurs fruits puisque cette année le montant des préjudices s’élève à 39 millions d’euros, contre 58 millions d’euros en 2023.
 
@@ -6565,7 +6346,7 @@ Source : Cnam
 Concernant les assurés, les fraudes représentent un préjudice détecté et stoppé de près de 109 millions d’euros en 2024. Elles relèvent principalement de la fraude documentaire pour obtenir des droits (fausses pièces d’identité), des prestations en espèces (faux arrêts de travail) ou des remboursements de frais de santé (fausses ordonnances).
 
 <!-- tableau id=p215-t576 pages=215 -->
-Tableau 29 : Répartition de la fraude documentaire des assurés, en 2024
+- **Titre** : Tableau 29 : Répartition de la fraude documentaire des assurés, en 2024
 
 | Type de fraude documentaire | Préjudice financier |
 | --- | --- |
@@ -6573,12 +6354,11 @@ Tableau 29 : Répartition de la fraude documentaire des assurés, en 2024
 | › Fausses ordonnances | 13,5 millions d’euros |
 | ›› Fraude documentaire pour l’obtention de droits | 15 millions d’euros |
 | Total | 58,2 millions d’euros |
+
+- **Source** : Cnam
 <!-- /tableau -->
 
-Source : Cnam
-
 <!-- p. 216 -->
-<!-- pied-page: 215 -->
 
 ###### Renforcer les capacités d’intervention de l’Assurance Maladie face aux risques de fraudes des professionnels de santé
 
@@ -6591,7 +6371,7 @@ La nouvelle stratégie de contrôle et de lutte contre la fraude déployée à p
 En 2024, 79 professionnels de santé ont ainsi été déconventionnés par l’Assurance Maladie, principalement des centres de santé, des infirmiers, des taxis et des transporteurs sanitaires.
 
 <!-- tableau id=p216-t330 pages=216 -->
-Tableau 30 : Nombre de professionnels de santé déconventionnés par catégorie, en 2023 et 2024
+- **Titre** : Tableau 30 : Nombre de professionnels de santé déconventionnés par catégorie, en 2023 et 2024
 
 | Catégorie de professionnel | 2024 | 2023 |
 | --- | --- | --- |
@@ -6608,9 +6388,9 @@ Tableau 30 : Nombre de professionnels de santé déconventionnés par catégorie
 | Orthophoniste | 1 | 1 |
 | Autre catégorie | 2 | 3 |
 | Total général | 79 | 65 |
-<!-- /tableau -->
 
-Source : Cnam
+- **Source** : Cnam
+<!-- /tableau -->
 
 À l’issue de la période de déconventionnement pour une durée maximale prévue dans chacune des conventions nationales entre l’Assurance Maladie et les différentes catégories de professionnels, le professionnel de santé peut – et sauf s’il n’a pas été définitivement interdit de donner des soins aux assurés sociaux par le biais d’une sanction pénale ou ordinale – demander à être de nouveau conventionné avec l’Assurance Maladie. Rien ne permet à celle-ci de s’y opposer ou d’en repousser l’échéance.
 
@@ -6619,7 +6399,6 @@ Le reconventionnement d’un professionnel de santé sanctionné pour fraude dev
 Par ailleurs, avec la multiplication des situations de cumul d’exercice libéral et d’exercice salarié (soit concomitamment, soit en alternance dans le temps), l’Assurance Maladie n’a pas la possibilité juridique de suspendre le conventionnement d’un professionnel qui a exercé dans un centre de santé sanctionné pour fraudes et auxquelles l’intéressé a directement ou indirectement contribué. Ainsi, un chirurgien-dentiste ou un ophtalmologue ayant exercé dans un des 30 centres de santé déconventionnés en 2024 peut – s’il remplit les conditions – demander à s’installer en libéral sans que l’Assurance Maladie ne puisse refuser son conventionnement. Il est donc proposé que l’Assurance Maladie puisse s’opposer aux demandes de conventionnement en libéral d’un professionnel de santé salarié ayant exercé dans une structure déconventionnée pour fraude.
 
 <!-- p. 217 -->
-<!-- pied-page: 216 -->
 
 ###### Renforcer les conditions de conventionnement par l’Assurance Maladie des structures « personnes morales », notamment des centres de santé
 
@@ -6652,7 +6431,6 @@ Ainsi, en matière pénale, il a été jugé que le préjudice subi par la CPAM 
 -d’un seuil d’actes admissibles au-delà duquel l’activité du professionnel peut être considérée comme indue (Cour de cassation, chambre criminelle, 2 février 2016).
 
 <!-- p. 218 -->
-<!-- pied-page: 217 -->
 
 Au niveau ordinal, le Conseil d’État (décision du 24 février 2021) a pour sa part considéré, pour un infirmier, qu’au regard de la disposition de la nomenclature générale des actes professionnels (NGAP) selon laquelle un acte infirmier de soins (AIS) 3 doit avoir une durée de 30 minutes, les actes infirmiers facturés quotidiennement au-delà de 24 AIS 3 (activité journalière de 12 h) impliquent de facto « que certains de ces actes ont été surfacturés, soit qu’ils n’ont pas été réalisés, soit qu’ils l’ont été dans des conditions telles qu’alors même qu’ils auraient été effectués, ils équivaudraient à une absence de soins. Dès lors, la caisse primaire d’assurance maladie […] est fondée à soutenir que les honoraires perçus pour les actes ayant donné lieu à facturation au-delà de vingt-quatre actes AIS 3 par jour […] doivent être regardés comme des honoraires abusifs au sens des dispositions de l’article L. 145-2 du code de la sécurité sociale ». Concernant les médecins généralistes, la section des assurances sociales du conseil national de l’ordre des médecins a confirmé par plusieurs arrêts que le seuil de 60 actes par jour représente une situation au-delà de laquelle la qualité, la sécurité et l’efficacité des soins ne pouvaient plus être garanties : l’application de ce seuil n’est cependant pas automatique, l’Assurance Maladie devait démontrer, par des éléments concrets et objectifs, la dégradation de la qualité des soins, dossier par dossier.
 
@@ -6669,7 +6447,6 @@ La Direction de la Sécurité sociale en lien avec l’Assurance Maladie a initi
 L’Assurance Maladie réaffirme son attachement à la nécessité d’une évolution rapide du cadre juridique devant permettre – dans le respect des conditions fixées par la Commission nationale de l’informatique et des libertés (Cnil) – à la mise en place opérationnelle d’échanges de données pour que tous les acteurs de la prise en charge des dépenses de santé puissent agir de façon plus rapide et coordonnée face aux professionnels de santé repérés avec des pratiques frauduleuses.
 
 <!-- p. 219 -->
-<!-- pied-page: 218 -->
 
 ###### Davantage responsabiliser les assurés face aux fraudes
 
@@ -6704,7 +6481,6 @@ Le tiers payant permet aux assurés sociaux de ne pas faire l’avance de certai
 Face à des situations de consommation de soins, l’Assurance Maladie dispose actuellement de moyens d’action uniquement en cas de surconsommation médicamenteuse. Ainsi, chaque année depuis 2004, l’Assurance Maladie surveille les assurés qui sont en situation de nomadisme médical ou de surconsommation médicamenteuse pouvant mettre en danger la vie des intéressés. Dans ces cas, le Service médical peut mettre en place un protocole de soins, prévu par l’article L. 324-1 du code de la sécurité sociale, entre le médecin-conseil et le médecin que l’assuré aura désigné : le protocole fixe une diminution de consommation et peut permettre de désigner un seul médecin et une seule pharmacie pour la prescription et la délivrance du traitement.
 
 <!-- p. 220 -->
-<!-- pied-page: 219 -->
 
 Si, après analyse médicale, le médecin-conseil estime que les soins ne sont pas justifiés par l’état de santé du patient, la caisse d’assurance maladie informe l’assuré de la suspension de la prise en charge des soins non médicalement justifiés en application de la procédure L. 315-2 du code de la sécurité sociale. Cette procédure permet la suspension de la prise en charge des médicaments non justifiés médicalement et peut porter sur un ou plusieurs produits.
 
@@ -6727,7 +6503,6 @@ Face à ces situations de nomadisme médical avérées, l’Assurance Maladie en
 -convocation par le service médical de l’Assurance Maladie en cas de poursuite de comportements de nomadisme ;
 
 <!-- p. 221 -->
-<!-- pied-page: 220 -->
 
 -mise en œuvre de sanction financière pour abus de la qualité d’assuré social (élargissement de l’article R. 147-6 du code de la sécurité sociale) ;
 
@@ -6760,7 +6535,6 @@ Les expérimentations en cours se déploient à deux niveaux : en interne au sei
 Cette démarche vise à garantir la transparence des algorithmes, le contrôle public des critères utilisés pour le ciblage, et l’évaluation rigoureuse des impacts.
 
 <!-- p. 222 -->
-<!-- pied-page: 221 -->
 
 ###### Proposition 52 : Conditionner le tiers payant à l’utilisation systématique de la carte Vitale, sauf cas exceptionnel
 
@@ -6785,12 +6559,10 @@ Proposition 56 : Renforcer la responsabilisation des assurés à travers une int
 ###### Proposition 58 : Poursuivre et accélérer la montée en charge des nouveaux outils d’intelligence artificielle pour mieux détecter et stopper les fraudes
 
 <!-- p. 223 -->
-<!-- pied-page: 222 -->
 
 ###### 5. Trajectoire pour assurer la soutenabilité des dépenses de l’Assurance Maladie à l’horizon 2030
 
 <!-- p. 224 -->
-<!-- pied-page: 223 -->
 
 Le déficit de l’Assurance Maladie atteint aujourd’hui un niveau inédit hors contexte de crise, dans un pays qui consacre pourtant une part importante de ses ressources à la santé – la France étant le troisième pays de l’Organisation de coopération et de développement économiques (OCDE) en termes de dépenses de santé rapportées au produit intérieur brut (PIB). Cependant, cette dépense n’est pas toujours synonyme d’efficacité, en raison de pratiques inappropriées et de dysfonctionnements structurels. Face à cette situation, un pilotage plus rigoureux des dépenses apparaît nécessaire, en s’inspirant notamment des réformes ayant permis une modération de la croissance des coûts durant la décennie 2010-2019. Ainsi, un premier objectif dans le cadre du retour à l’équilibre de l’Assurance Maladie serait de maintenir, comme cela a été réalisé dans la période 2010-2019, la part de l’objectif national des dépenses d’assurance maladie (Ondam) dans la richesse nationale. Stabiliser la part de l’Ondam dans le PIB en valeur supposerait, au regard de la trajectoire tendancielle de l’évolution des dépenses de santé et des hypothèses de croissance de la richesse nationale retenues lors de la commission des comptes de la Sécurité sociale de juin 2025, de réaliser des efforts substantiels d’économies, de l’ordre de 22,5 milliards d’euros à l’horizon 2030. C’est donc un effort déjà important que cet objectif impliquera de réaliser.
 
@@ -6807,7 +6579,6 @@ l’aggravation du déficit
 Source : Cnam
 
 <!-- p. 225 -->
-<!-- pied-page: 224 -->
 
 ###### 5.1. Faire croître les dépenses de l’Assurance Maladie comme la richesse nationale nécessite de réaliser 22,5 milliards d’euros d’économies
 
@@ -6828,7 +6599,6 @@ Cette refondation doit donc s’appuyer sur une préservation de la répartition
 Si de premières pistes sont donc identifiées, la clarification de cet objectif de préservation du niveau d’investissement de l’AMO doit permettre aussi de mobiliser l’ensemble des acteurs du système de santé pour construire un système de remboursement des soins pertinent et durable. Les modalités de remboursement actuelles nécessitent en effet d’être réinterrogées, car elles répondent à des logiques différentes en fonction des soins. Ainsi, les tickets modérateurs sur le médicament dépendent de leur service médical rendu à la différence de l’ensemble des autres soins remboursés. Ensuite, les taux de remboursement diffèrent pour les soins parfois sans justifications évidentes. Ainsi, les soins infirmiers et les analyses de biologie médicale sont pris en charge à 60 % par l’AMO et les soins prodigués par des médecins, à 70 %. Il serait donc nécessaire de s’interroger sur la cohérence et la lisibilité de ce système qui n’applique pas la même logique ni le même niveau de couverture à différents soins. Cette réflexion permettrait de s’interroger sur la pertinence de graduer la prise en charge sur l’ensemble des soins en fonction de leur service médical ou au contraire d’aligner tous les remboursements sur un panier médicalement comparable.
 
 <!-- p. 226 -->
-<!-- pied-page: 225 -->
 
 Enfin, la refondation de cette articulation doit permettre de réaffirmer l’objectif que l’ensemble de la population puisse bénéficier d’une assurance maladie complémentaire. En 2019, dernière donnée disponible, 3,6 % de la population ne bénéficiait pas d’un contrat de complémentaire santé. La non-couverture est liée au niveau de revenus de ces personnes. La moitié des personnes non couvertes par une complémentaire santé appartiennent au premier quintile de revenus. Onze pour cent des retraités et 9,1 % des travailleurs indépendants ne disposent pas de couverture complémentaire santé. Ainsi, afin de permettre un accès plus large à la complémentaire santé pour les personnes avec des revenus modestes, il semble tout d’abord nécessaire de réinvestir dans le dispositif de la Complémentaire santé solidaire. La Complémentaire santé solidaire est une couverture complémentaire financée par l’État, destinée aux personnes disposant de ressources modestes. Elle est attribuée soit gratuitement, soit en contrepartie d’une cotisation minime (1 euro par jour et par personne maximum). Afin d’élargir la population pouvant bénéficier de ce dispositif, le plafond de ressources pourrait être aligné sur le seuil de pauvreté.
 
@@ -6843,7 +6613,6 @@ Au-delà d’un nouveau partage de prise en charge de certains soins avec les or
 -La régulation des produits de santé doit permettre de générer des économies de l’ordre de 6 milliards d’euros à l’horizon 2030. Les baisses importantes de tarifs permettant de retrouver une hiérarchie cohérente dans le niveau des prix en fonction de l’amélioration du service médical rendu, mais également la mise en œuvre de mesures fortes sur les biomédicaments afin de rendre la dépense de médicaments la plus pertinente possible devraient participer de façon conséquente à cet objectif. Par ailleurs, en ce qui concerne les dispositifs médicaux, la régulation notamment des dispositifs de pression positive continue (PPC), mais également la régulation tarifaire menée par le Comité économique des produits de santé (CEPS) doivent permettre de compléter les économies sur les produits de santé.
 
 <!-- p. 227 -->
-<!-- pied-page: 226 -->
 
 -La régulation sectorielle en lien avec les analyses menées sur la rentabilité des différents secteurs doit permettre de définir les contours des futurs protocoles d’accord traçant des trajectoires de régulation tarifaire en lien avec des objectifs de rentabilité compatibles avec un financement socialisé. Ces actions doivent permettre de générer 2 milliards d’euros à l’horizon 2030.
 
@@ -6858,7 +6627,6 @@ Source : Cnam
 Dès 2026, ces mesures pourraient se traduire par un niveau important d’économies de 3,9 milliards d’euros. Alors que l’Assurance Maladie propose historiquement environ 1,4 milliard d’euros d’économies dans le cadre de ce rapport, les analyses spécifiques menées dans le cadre de ce rapport, dans le contexte budgétaire complexe, identifient des marges de manœuvre pour documenter 3,9 milliards d’euros dès 2026 s’appuyant sur l’ensemble des leviers pluriannuels présentés précédemment, dont notamment la mise en place d’un nouveau partage de la prise en charge des soins entre l’AMO et l’AMC à hauteur de 600 millions d’euros.
 
 <!-- p. 228 -->
-<!-- pied-page: 227 -->
 
 Tableau 32 : Tableau d’économies en 2026
 
@@ -6873,7 +6641,6 @@ Afin d’éviter le décrochage des dépenses et des recettes, il est nécessair
 Parmi les leviers principaux pour parvenir à un dynamisme plus important des recettes, la fiscalité sur les produits nocifs à la santé doit être pleinement mobilisée (chapitre supra). Par ailleurs, il est nécessaire de parvenir à une rationalisation des affections des recettes existantes en lien avec les produits nocifs à la santé et la santé environnementale. En effet, cette fiscalité est en lien avec les conséquences sur la santé des facteurs de risque sur lesquels elle s’applique. Il serait donc nécessaire de faire bénéficier la branche maladie du rendement de l’ensemble de cette fiscalité, ce qui n’est pas le cas, notamment pour la taxe sur les émissions de CO2 des véhicules de tourisme. La majeure partie du rendement de cette taxe est en effet allouée à la Caisse nationale des allocations familiales (Cnaf) (750 millions d’euros).
 
 <!-- p. 229 -->
-<!-- pied-page: 228 -->
 
 Figure 92 : Affectation de la fiscalité comportementale, en millions d’euros, en 2024
 
@@ -6918,7 +6685,6 @@ Parallèlement, il pourrait être développé le remboursement en capital à la 
 -raccourcissant la durée de vie des dossiers qui ne peuvent aujourd’hui être clôturés tant que l’organisme verse les prestations à l’assuré social victime d’un dommage corporel ; - facilitant la gestion quotidienne des dossiers puisqu’il ne sera plus nécessaire de recenser annuellement les dépenses de santé de ces assurés sociaux ; - optimisant in fine les coûts de gestion en raison du temps passé par les agents pour traiter ces dossiers qui ne se solderont majoritairement qu’au décès de ces assurés sociaux.
 
 <!-- p. 230 -->
-<!-- pied-page: 229 -->
 
 ###### 5.3. La résorption du déficit actuel
 
@@ -6957,14 +6723,12 @@ Il apparaît donc nécessaire que la stratégie de pilotage des finances publiqu
 \206. Lorenzoni, L. et al. (2019), « Health Spending Projections to 2030: New results based on a revised OECD methodology », OECD Health Working Papers, No. 110, OECD Publishing, Paris, https://doi.org/10.1787/5667f23d-en
 
 <!-- p. 231 -->
-<!-- pied-page: 230 -->
 
 ###### Proposition 59 : Réunir l’ensemble des parties prenantes afin de déterminer les modalités de la participation financière des patients et de l’intervention des organismes complémentaires pour stabiliser la part financée par l’assurance maladie obligatoire (AMO) à 80 %
 
 ###### Proposition 60 : Rehausser le plafond de la Complémentaire santé solidaire pour que tous les assurés dont les revenus sont en dessous du seuil de pauvreté y soient éligibles
 
 <!-- p. 232 -->
-<!-- pied-page: 231 -->
 
 ###### Liste des figures
 
@@ -7006,7 +6770,6 @@ Il apparaît donc nécessaire que la stratégie de pilotage des finances publiqu
 <!-- /sommaire -->
 
 <!-- p. 233 -->
-<!-- pied-page: 232 -->
 
 <!-- sommaire -->
 - Figure 35 : Projections des prévalences de quatre pathologies chroniques à l’horizon 2030 et 2035, en pourcentage — p. 85
@@ -7043,7 +6806,6 @@ Il apparaît donc nécessaire que la stratégie de pilotage des finances publiqu
 <!-- /sommaire -->
 
 <!-- p. 234 -->
-<!-- pied-page: 233 -->
 
 Figure 66 : Comparaison de la part, en montants remboursés et en volume, des génériques, des princeps et du paracétamol, entre 2013 et 2024, en pourcentage ................................................................................. 142
 
@@ -7100,7 +6862,6 @@ Figure 91 : Les deux problématiques de la situation financière de l’Assuranc
 Figure 92 : Affectation de la fiscalité comportementale, en millions d’euros, en 2024 ................................. 228
 
 <!-- p. 235 -->
-<!-- pied-page: 234 -->
 
 ###### Liste des tableaux
 
@@ -7141,7 +6902,6 @@ Figure 92 : Affectation de la fiscalité comportementale, en millions d’euros,
 <!-- /sommaire -->
 
 <!-- p. 236 -->
-<!-- pied-page: 235 -->
 
 ###### Liste des encadrés
 
@@ -7172,7 +6932,6 @@ Figure 92 : Affectation de la fiscalité comportementale, en millions d’euros,
 <!-- /sommaire -->
 
 <!-- p. 237 -->
-<!-- pied-page: 236 -->
 
 ###### Options non consensuelles présentées au Conseil de la Caisse nationale de l’Assurance Maladie
 
@@ -7201,7 +6960,6 @@ Dans une perspective économique, ce type d’incitation repose sur l’idée qu
 \208. Carl Justus Bredthauer, Eva Kuhn, Alena Buyx, The ethics of behaviour-based insurance models: Solidarity based concerns in Germany’s statutory health insurance, Health Policy, Volume 156, 2025, 105318, ISSN 0168-8510, https://doi.org/10.1016/j.healthpol.2025.105318
 
 <!-- p. 238 -->
-<!-- pied-page: 237 -->
 
 Les incitations financières se sont révélées efficaces pour encourager des comportements favorables à la santé, tels que l’arrêt du tabac, la vaccination ou l’activité physique régulière209. Leur impact sur l’amélioration des taux de dépistage du cancer, notamment du sein et du col de l’utérus, est cependant plus contrasté, avec des effets positifs rapportés notamment pour le dépistage du cancer colorectal210 211. Ces effets sont susceptibles d’être atténués par des déterminants collectifs échappant à la responsabilité individuelle (freins socioéconomiques notamment) et la littérature souligne l’importance d’approches complémentaires212 comme les dispositifs d’« aller vers », l’amélioration de l’information du public ou la réduction des obstacles structurels à l’accès à la prévention, développées par ailleurs par l’Assurance Maladie.
 
@@ -7232,7 +6990,6 @@ En France, selon le Baromètre de Santé publique France 2021216, un quart des f
 \216. Andler R., Quatremère G., Pasquereau A., Demiguel V., Regnault N., Nguyen-Thanh V. Consommation de tabac et d’alcool pendant la grossesse. Résultats du Baromètre de Santé publique France 2021. Le point sur, septembre 2024. Saint-Maurice : Santé publique France, 7 p.
 
 <!-- p. 239 -->
-<!-- pied-page: 238 -->
 
 En Angleterre, à la suite d’une recommandation de l’Institut national pour l’excellence de la santé et des soins
 
@@ -7261,7 +7018,6 @@ Options discutées • Mettre en place des incitations personnalisées à la pr�
 \221. Tappin, D., Lee, J., McConnachie, A., Kock, L., Higgins, S. T., Heil, S. H., Berlin, I., Ondersma, S. J., Kee, F., Bernstein, I., & Bauld, L. (2025). Financial Rewards for Smoking Cessation During Pregnancy and Birth Weight: A Meta-Analysis. JAMA network open, 8(3), e250214. https://doi.org/10.1001/jamanetworkopen.2025.0214
 
 <!-- p. 240 -->
-<!-- pied-page: 239 -->
 
 ###### 1.2. Options présentées pour assurer la pérennité du dispositif des affections de longue durée
 
@@ -7286,7 +7042,6 @@ Actuellement, les ALD sont listées par groupe de pathologies et dépendent peu 
 L’Assurance Maladie souhaiterait en conséquence créer un nouveau statut, en amont de l’ALD, visant à identifier et à accompagner le plus tôt possible les patients chroniques. Ces patients pourraient bénéficier d’un panier de soins adapté et d’un accompagnement spécifique de l’Assurance Maladie et des professionnels de santé (« aller vers », information ciblée, etc.).
 
 <!-- p. 241 -->
-<!-- pied-page: 240 -->
 
 La mesure consisterait essentiellement en la mise en place d’un statut supplémentaire entre la prise en charge dans les conditions du droit commun et du régime ALD. Un statut de « risque chronique » serait créé et constitué au moment du diagnostic par le médecin traitant d’une hypertension artérielle, d’une obésité, d’un risque cardiovasculaire, d’une hypercholestérolémie, ou d’un diabète de type 2 sans comorbidité. La mise en place d’un régime de prévention renforcé, non exonéré du ticket modérateur, permettrait de poursuivre l’objectif de renforcer le virage préventif et d’améliorer la prise en charge précoce des pathologies chroniques. Ce statut serait déclaré par le médecin traitant pour des patients présentant des facteurs de risque majeurs ou des pathologies d’aggravation progressive comme le diabète, l’hypertension artérielle non compliquée (bien que retirée de la liste des ALD 30 en 2011), l’obésité ou encore les dyslipidémies. L’objectif serait de structurer un accompagnement précoce et ciblé afin d’éviter la progression vers une ALD reconnue et de réduire les complications à long terme. En pratique, les médecins identifiant un patient éligible, selon des référentiels précis par pathologie, renseigneraient ce statut via une déclaration simple. Cette dernière déclencherait l’accès à un ensemble de services et de soins adaptés : programmes d’éducation thérapeutique, bilan diététique ou bilan d’activité physique adaptée remboursés, voire soutien psychologique si nécessaire. L’Assurance Maladie serait également en mesure de déployer un certain nombre de ses outils (information ciblée, accompagnement sophia, « aller vers » pour les dépistages et à la vaccination, etc.).
 
@@ -7311,7 +7066,6 @@ hypertension artérielle, d’une obésité, d’un risque cardiovasculaire, d�
 ###### Dans ce schéma, les associations de patients et les sociétés savantes pourraient déterminer, pathologie par pathologie, la gradation de la prise en charge médicale et financière en lien avec la Haute Autorité de santé.
 
 <!-- p. 242 -->
-<!-- pied-page: 241 -->
 
 ###### 1.3. Options présentées sur les indemnités journalières maladie pour renforcer le rôle des entreprises et pour améliorer la prise en charge des arrêts longs
 
@@ -7334,12 +7088,11 @@ Les entreprises sélectionnées pour cette étude comprennent plus de 50 salari�
 \222. Dares. (Août 2020). Conditions de travail, prévention et performance économique et financière des entreprises, Document d’études no 238.
 
 <!-- p. 243 -->
-<!-- pied-page: 242 -->
 
 Tableau 33 : Principaux secteurs concernés par un taux d’absentéisme supérieur de 40 % à la moyenne nationale en 2021,
 
 <!-- tableau id=p243-t107 pages=243 -->
-2022 et 2023
+- **Titre** : 2022 et 2023
 
 | Code risque | CTN | Libellé › Crédit-bail mobilier et immobilier, location de brevets. Cabinets juridiques et | SIRET éligibles | dont SIRET avec écart à la moyenne > 40 % | Part SIRET avec écart à la moyenne > 40 % |
 | --- | --- | --- | --- | --- | --- |
@@ -7354,9 +7107,9 @@ Tableau 33 : Principaux secteurs concernés par un taux d’absentéisme supéri
 |  |  | Fabrication, installation, entretien, réparation de : matériels et appareils |  |  |  |
 | 321BC | A | électroniques de réception, de téléphonie, d’enregistrement, d’imagerie médicale, de composants, d’éléments chauffants. Fabrication, installation, entretien, réparation de matériel bureautique, informatique et activités connexes. | 298 | 74 | 25 % |
 | 602 MG | C | Transports routiers de marchandises. Location de véhicules avec chauffeur. | 1 128 | 73 | 6 % |
-<!-- /tableau -->
 
-Source : Cnam
+- **Source** : Cnam
+<!-- /tableau -->
 
 Un dispositif d’incitation à la diminution de cet absentéisme pourrait être institué à destination de ces établissements très atypiques afin de les faire converger vers un taux d’absentéisme plus cohérent avec celui de la moyenne de leur secteur. Ce dispositif pourrait prendre la forme, dans un premier temps, d’un accompagnement des caisses primaires et du versement d’un bonus en cas d’amélioration du taux d’absentéisme. Ce bonus pourrait être valorisé pour permettre un partage des gains entre l’entreprise et l’Assurance Maladie en lien avec la diminution des arrêts maladie. Afin de rendre le dispositif le plus incitatif possible, un possible malus pourrait être mis en place pour les entreprises qui resteraient très atypiques malgré l’accompagnement fourni par les caisses.
 
@@ -7369,7 +7122,6 @@ Cette solution présente plusieurs avantages :
 -un versement sans délai des premiers jours d’arrêt ; - une prise en charge de tous les salariés ; - une forte incitation pour l’employeur à développer la prévention au sein de l’entreprise.
 
 <!-- p. 244 -->
-<!-- pied-page: 243 -->
 
 Plusieurs propositions sont susceptibles de compenser partiellement le coût d’un tel transfert : introduire un jour de carence d’ordre public, sauf pour les personnes en ALD qui sont exonérées de carence en cas de prolongation. L’introduction d’un tel jour de carence obligatoire aurait pour effet un gain pour les employeurs qui couvrent aujourd’hui ces jours. Une autre modalité de compensation d’un tel transfert serait de plafonner la part couverte obligatoirement par l’employeur (aujourd’hui par l’Assurance Maladie à 50 % des revenus).
 
@@ -7394,7 +7146,6 @@ Dans les faits, les arrêts courts sont généralement couverts par les entrepri
 ###### - Prévenir les arrêts courts évitables (grippe via des dispositifs de vaccination en entreprise, douleurs évitables par des aménagements de poste, amélioration de la qualité de vie au travail, etc.) en introduisant un bonus-malus employeur sur l’absentéisme de court terme.
 
 <!-- p. 245 -->
-<!-- pied-page: 244 -->
 
 ###### - Transférer le financement des sept premiers jours d’arrêt de travail à l’employeur avec un
 
@@ -7421,7 +7172,6 @@ Parallèlement, de manière complémentaire aux baisses de tarifs, il pourrait �
 ###### Option discutée sur les phénomènes de rentes • De manière complémentaire aux baisses de tarifs, instaurer un mécanisme de régulation sectorielle (type « clause de sauvegarde ») pour les secteurs à forte rentabilité, qui se déclencherait lorsque la régulation tarifaire est temporairement insuffisante.
 
 <!-- p. 246 -->
-<!-- pied-page: 245 -->
 
 ###### 1.5. Options présentées pour assurer un accès à une couverture complémentaire santé pour tous
 
@@ -7438,7 +7188,6 @@ Afin d’assurer un accès à une assurance complémentaire santé de qualité p
 \225. https://www.senat.fr/travaux-parlementaires/structures-temporaires/missions-dinformation-communes/mission-dinformation-sur-les-complementaires-sante-mutuelles-limpact-sur-le-pouvoir-dachat-des-francais.html
 
 <!-- p. 247 -->
-<!-- pied-page: 246 -->
 
 ###### Contributions des organisations composant le Conseil de la Cnam
 
@@ -8175,7 +7924,6 @@ C’est pourquoi nous appelons à une réforme structurelle, notamment en confé
 5
 
 <!-- p. 281 -->
-<!-- pied-page: 1/2 -->
 
 ###### Rapport charges et produits CNAM 2026
 

@@ -351,7 +351,7 @@ INDICATEUR 1.1 Pourcentage de protocoles de prêt signés au cours de l’année
 ### INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p017-t280 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -389,10 +389,8 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -404,10 +402,8 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 | Total des AE consommées |  |  | 285 599 969 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t453 pages=18 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -424,10 +420,8 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -437,10 +431,8 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 | Total des AE consommées |  |  | 169 850 000 | 169 850 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t416 pages=19 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -453,10 +445,8 @@ On rappellera que différents facteurs exogènes, indépendants de l’activité
 <!-- p. 20 -->
 <!-- entete-page: 20 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -475,10 +465,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t221 pages=21 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -620,7 +608,7 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 ### ANALYSE DES RÉSULTATS
 
 <!-- tableau id=p023-t171 pages=23 -->
-Échéancier prévisionnel des CP sur les AE restant à couvrir au 31/12/2012 (en M€)
+- **Titre** : Échéancier prévisionnel des CP sur les AE restant à couvrir au 31/12/2012 (en M€)
 
 | AE restant à couvrir au 31/12/2012 | CP estimés en 2013 | CP estimés en 2014 | CP estimés en 2015 | CP estimés en 2016 | CP estimés au-delà 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -636,10 +624,8 @@ Par ailleurs, il faut noter que la plupart de ces opérations s’exécutent sur
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
-
 <!-- tableau id=p024-t216 pages=24 -->
-ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
+- **Titre** : ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -649,10 +635,8 @@ ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents,
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p024-t364 pages=24 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -721,7 +705,7 @@ INDICATEUR 1.1 Pourcentage des pays qui ont bénéficié, avec succès, de l’i
 ### INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés, et pour lesquels la France faisait partie des cinq plus importants créanciers
 
 <!-- tableau id=p029-t280 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -756,10 +740,8 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -771,10 +753,8 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 | Total des AE consommées |  |  | 387 690 590 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t461 pages=31 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -791,10 +771,8 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -804,10 +782,8 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 | Total des AE consommées |  |  | 211 980 520 | 211 980 520 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t424 pages=32 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -820,10 +796,8 @@ Autrement dit, alors que l’objectif de tous les pays ayant passé le point d�
 <!-- p. 33 -->
 <!-- entete-page: PLR 2012 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 33 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p033-t236 pages=33 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -842,10 +816,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p034-t221 pages=34 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -863,10 +835,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 35 -->
 <!-- entete-page: PLR 2012 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 35 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p035-t170 pages=35 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -877,7 +847,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p035-t409 pages=35 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,10 +880,8 @@ Le montant des CP nécessaires après 2012 pour couvrir les engagements non couv
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
-
 <!-- tableau id=p037-t216 pages=37 -->
-ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
+- **Titre** : ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -923,10 +891,8 @@ ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p037-t364 pages=37 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -986,10 +952,8 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t254 pages=41 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1001,10 +965,8 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 | Total des AE consommées |  |  | 402 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p041-t453 pages=41 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1021,10 +983,8 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t255 pages=42 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1034,10 +994,8 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 | Total des AE consommées |  |  | 379 712 375 | 379 712 375 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p042-t416 pages=42 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1050,10 +1008,8 @@ Les dépenses de ce programme contribuent, à travers le financement de l'Agence
 <!-- p. 43 -->
 <!-- entete-page: PLR 2012 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 étrangers 43 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p043-t236 pages=43 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1072,10 +1028,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1093,10 +1047,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 45 -->
 <!-- entete-page: PLR 2012 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 45 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p045-t170 pages=45 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1107,7 +1059,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p045-t409 pages=45 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1136,7 +1088,7 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 L’exécution du programme 853 est pluriannuelle : les AE déléguées à l’AFD une année donnée génèrent des CP au fur et à mesure du décaissement des différentes tranches du prêt correspondant. Réciproquement, les CP ouverts une année donnée correspondent quasi exclusivement au financement de prêts ayant fait l’objet d’engagements dans les années antérieures.
 
 <!-- tableau id=p046-t228 pages=46 -->
-En M€
+- **Titre** : En M€
 
 | AE restant à couvrir au 31/12/12 | CP 2013 | CP 2014 | CP 2015 | CP 2016 | CP au-delà de 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1148,10 +1100,8 @@ En M€
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
-
 <!-- tableau id=p047-t216 pages=47 -->
-ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
+- **Titre** : ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1161,10 +1111,8 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p047-t364 pages=47 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1235,7 +1183,7 @@ Aucun autre mouvement n’est à prévoir sur ce compte avant le premier rembour
 ### INDICATEUR 1.1 : Taux de participation de la France, dans le cadre d’une action coordonnée, au versement des tranches acceptées par les États membres de la zone euro
 
 <!-- tableau id=p052-t280 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,10 +1221,8 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t254 pages=53 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1288,10 +1234,8 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 | Total des AE consommées |  |  |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t445 pages=53 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1308,10 +1252,8 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t255 pages=54 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1322,10 +1264,8 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 | Total des AE consommées |  |  | 0 | 0 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t408 pages=54 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1339,10 +1279,8 @@ Cet indicateur est sans objet pour 2012 dès lors qu’il n’y a eu aucun déca
 <!-- p. 55 -->
 <!-- entete-page: PLR 2012 Prêts aux États membres de l’Union européenne dont la monnaie est l’euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 55 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p055-t236 pages=55 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2011 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées en 2012 (*) | Crédits de paiement › Consommés en 2011 (*) | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés en 2012 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1361,10 +1299,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p056-t274 pages=56 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,10 +1309,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 461 000 000 |  | 461 000 000 |  | 461 000 000 |  | 4 338 000 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p056-t403 pages=56 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1388,10 +1322,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p057-t221 pages=57 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1536,10 +1468,8 @@ Dès lors que le programme de prêts bilatéraux a été arrêté en décembre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro
-
 <!-- tableau id=p060-t204 pages=60 -->
-ACTION n° 01 : Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro
+- **Titre** : ACTION n° 01 : Soutien financier aux États membres de l’Union européenne dont la monnaie est l’euro
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,10 +1479,8 @@ ACTION n° 01 : Soutien financier aux États membres de l’Union européenne do
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p060-t352 pages=60 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

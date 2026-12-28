@@ -227,10 +227,8 @@ Source : Cour des comptes d’après les données Chorus
 
 Les crédits de la mission s’élèvent en loi de finances initiale à 19,59 Md€ en autorisations d’engagement et à 19,18 Md€ en crédits de paiements, soit une progression de 9 % en AE et de 7 % en CP8 par rapport à la LFI 2023.
 
-###### Tableau n° 1 : crédits ouverts en LFI 2023 et 2024 (en M€)
-
 <!-- tableau id=p015-t378 pages=15 -->
-Tableau n° 1 : crédits ouverts en LFI 2023 et 2024 (en M€)
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI 2023 et 2024 (en M€)
 
 | programmes | LFI 2023 › AE | LFI 2023 › CP | LFI 2024 › AE | LFI 2024 › CP | Évolution en pourcentage › AE | Évolution en pourcentage › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -241,9 +239,9 @@ Tableau n° 1 : crédits ouverts en LFI 2023 et 2024 (en M€)
 | 162 | 86 | 62 | 81 | 33 | -6 % | -46 % |
 | 177 | 2 826 | 2 851 | 2 901 | 2 926 | 3 % | 3 % |
 | Mission | 18 013 | 17 924 | 19 593 | 19 187 | 9 % | 7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 Les crédits du programme 109 augmentent en LFI (AE et CP) de 285 M€, soit 2 %, du fait de la hausse des prestations liées au coût des revalorisations des paramètres du barème et de la tendance défavorable sur le taux de chômage.
 
@@ -405,10 +403,8 @@ La mission a connu des mouvements de crédits importants en 2024. S’il a bén�
 
 En dehors des mouvements résultant des décrets portant annulations de crédits, le programme 109 a été peu concerné par les mouvements de crédits en cours d’année. En revanche, et contrairement à l’année précédente, le programme 147 a connu le mouvement de crédits à la baisse le plus important de la mission avec près de 100 M€, soit 19% de crédits annulés. La majorité des crédits de paiement du programme 135 provient de fonds de concours du fonds national d’aide à la pierre (Fnap) et de leurs reports. En complément des crédits ouverts en loi de finances, le programme 162 bénéficie quant à lui de crédits issus de fonds de concours et de reports de l’année 2023 correspondant à 0,7 fois les crédits initiaux en AE et à 5,9 fois en CP.
 
-###### Tableau n° 2 : LFI et solde des crédits ouverts et annulés en cours d’année (en M€)
-
 <!-- tableau id=p022-t359 pages=22 -->
-Tableau n° 2 :  LFI et solde des crédits ouverts et annulés en cours d’année (en M€)
+- **Titre** : Tableau n° 2 :  LFI et solde des crédits ouverts et annulés en cours d’année (en M€)
 
 | Programme |  | LFI | Solde des crédits ouverts et annulés en cours d’année |
 | --- | --- | --- | --- |
@@ -433,9 +429,9 @@ Tableau n° 2 :  LFI et solde des crédits ouverts et annulés en cours d’ann�
 | › | AE | 19 593,28 | 19 193,39 |
 | Total |  |  |  |
 | › | CP | 19 186,93 | 19 582,25 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 [^20]: 20 Décret n° 2024-124 du 21 février 2024 portant annulation de crédits. 21 Pour la DHUP, le montant total des crédits ouverts en 2024 pour le programme 109 est de 13 102 205 942 € en AE. 22 Idem, s’agissant des CP. 23 Pour la DGCL, le montant total des crédits ouverts est de 465 M€ en AE et de 433 M€ en CP.
 
@@ -453,19 +449,17 @@ Le montant des reports de crédits sur la mission continue la progression consta
 
 Concernant les fonds de concours, la plus grande partie des reports provient des versements du Fonds national des aides à la pierre (Fnap) vers le programme 135 (56 M€ en AE et 692 M€ en CP).
 
-###### Tableau n° 3 : les reports de la mission Cohésion des territoires 2021-2024 (en M€)
-
 <!-- tableau id=p023-t323 pages=23 -->
-Tableau n° 3 :  les reports de la mission Cohésion des territoires 2021-2024 (en M€)
+- **Titre** : Tableau n° 3 :  les reports de la mission Cohésion des territoires 2021-2024 (en M€)
 
 |  | 2021 vers 2022 › AE | 2021 vers 2022 › CP | 2022 vers 2023 › AE | 2022 vers 2023 › CP | 2023 à 2024 › AE | 2023 à 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Hors Fdc | 160,12 | 105,05 | 121,27 | 263,29 | 64,90 | 151,38 |
 | Fdc | 225,6 | 564,9 | 164,15 | 626,36 | 65,65 | 745,61 |
 | Total | 385,72 | 669,95 | 285,42 | 889,65 | 130,55 | 896,99 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 Le programme 112 a bénéficié de reports de crédits issus de fonds de concours à hauteur de 1,78 M€ en AE et 2,94 M€ en CP, notamment destinés au financement des structures France services, à celui des chefs de projets et à l’ingénierie déployée dans le cadre du programme « petite ville de demain » animé par l’ANCT (1,28 M€ AE et 2,24 M€ en CP).
 
@@ -881,10 +875,8 @@ Sur le programme 162, le montant des charges à payer au 31 décembre 2024 est d
 
 Pour le programme 177, le montant des charges à payer baisse de 3,1 M€ par rapport à 2023. Ces charges sont liées à la réception de factures dans les délais incompatibles avec la fin de gestion ainsi que des dossiers de demandes de non engagées avant la fin de gestion ou dont le versement est conditionné à la production de livrables attendus en 2025.
 
-###### Tableau n° 4 : évolution des charges à payer de la mission entre 2022 et 2024 (en M€)
-
 <!-- tableau id=p037-t262 pages=37 -->
-Tableau n° 4 : évolution des charges à payer de la mission entre 2022 et 2024 (en M€)
+- **Titre** : Tableau n° 4 : évolution des charges à payer de la mission entre 2022 et 2024 (en M€)
 
 | Programme | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -895,18 +887,16 @@ Tableau n° 4 : évolution des charges à payer de la mission entre 2022 et 2024
 | 162 | 5,8 | 2 | 0,95 |
 | 177 | 6,7 | 5,8 | 2,7 |
 | Total de la mission | 29,1 | 25,5 | 20,21 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### La soutenabilité à moyen termes : les restes à payer
 
 Le volume des restes à payer de la mission continue à progresser, et atteint en 2024 4,07 Md€. Les restes à payer portent sur les trois programmes à vocation principalement pluriannuelle (programmes 112, 135 et 162) ainsi que sur le programme 177. Le montant des restes à payer a progressé de 53 % depuis 2019 pour l’ensemble de la mission, progression due pour l’essentiel à celle des restes à payer du programme 135 (+58 % depuis 2019)
 
-###### Tableau n° 5 : évolution des restes à payer de la mission 2019-2023 (en M€)
-
 <!-- tableau id=p037-t530 pages=37 -->
-Tableau n° 5 : évolution des restes à payer de la mission 2019-2023 (en M€)
+- **Titre** : Tableau n° 5 : évolution des restes à payer de la mission 2019-2023 (en M€)
 
 | Programmes | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -917,9 +907,9 @@ Tableau n° 5 : évolution des restes à payer de la mission 2019-2023 (en M€)
 | 162 | 192 | 220 | 240 | 440 | 408 | 365,2 |
 | 177 | 61,7 | 37,8 | 18,3 | 105,6 | 100 | 79,3 |
 | Total de la mission | 2 642 | 2 686 | 3 145 | 3 440 | 3 924 | 4 074,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Sur le programme 112, le niveau des restes à payer est en diminution de 35 M€ par rapport à fin 2023 mais est en progression de 18 % par rapport au niveau à fin 2022. Le montant des restes à payer liés à des engagements juridiques antérieurs à 2019 représente 17,2 M€. 38 % de ces restes à payer sont liés à des dispositifs éteints (prime d’aménagement du territoire, contrats de ruralité, pactes État-métropoles et CPER de la génération 2007-2014 et 2015-2020). La DGCL avait entrepris en 2023 une analyse des restes à payer compte tenu de l’augmentation continue de ceux-ci et du poids qu’ils représentent. Ce travail d’apurement sur des AE non consommés depuis plus de 5 ans mériterait d’être achevé pour solder des engagements juridiques devenus obsolètes.
 
@@ -936,10 +926,8 @@ Sur le programme 177, le montant des restes à payer est de de 79,3 M€, en bai
 
 ###### En l’attente de vote du budget, la loi spéciale a été appliquée début 2025
 
-###### Tableau n° 6 : répartition des crédits relatifs aux services votés pour 2025 (en M€)
-
 <!-- tableau id=p038-t590 pages=38 -->
-Tableau n° 6 : répartition des crédits relatifs aux services votés pour 2025 (en M€)
+- **Titre** : Tableau n° 6 : répartition des crédits relatifs aux services votés pour 2025 (en M€)
 
 | programme | LFI 2024 › AE | LFI 2024 › CP | Exécution 2024 › AE | Exécution 2024 › CP | Services votés 2025 › AE | Services votés 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -950,9 +938,9 @@ Tableau n° 6 : répartition des crédits relatifs aux services votés pour 2025
 | 162 | 80,65 | 33,15 | 103,50 | 141,89 | 80,65 | 33,15 |
 | 177 | 2 900,92 | 2 925,67 | 3 103,54 | 3 131,30 | 2 900,92 | 2 925,68 |
 | total mission | 19 593,28 | 19 186,93 | 18 695,93 | 18 497,11 | 21 895,19 | 21 216,67 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après chorus et le décret n° 2024-1253 du 30 décembre 2024
+- **Source** : Cour des comptes d’après chorus et le décret n° 2024-1253 du 30 décembre 2024
+<!-- /tableau -->
 
 <!-- p. 39 -->
 
@@ -1100,19 +1088,17 @@ L’exécution 2024 s’inscrit dans la tendance des trois exercices précédent
 
 Les crédits consommés au titre de l’exercice 2024 sur l’action 01 du programme 109 s’élèvent à 13,093 M€ contre 13,282 M€ en 2023, ce qui représente une baisse de 189 M€ (- 1,4 %).
 
-###### Tableau n° 7 : écart entre consommation 2023 et consommation 2024 (en AE = CP et en M€)
-
 <!-- tableau id=p046-t382 pages=46 -->
-Tableau n° 7 : écart entre consommation 2023 et consommation 2024 (en AE = CP et en M€)
+- **Titre** : Tableau n° 7 : écart entre consommation 2023 et consommation 2024 (en AE = CP et en M€)
 
 |  | 2023 › LFI | 2023 › Exécution | 2024 › LFI | 2024 › Exécution72 |
 | --- | --- | --- | --- | --- |
 | Action 01 | 13 362 | 13 282 | 13 647 | 13 093 |
 | Action 02 | 9,3 | 9,0 | 9,4 | 9,2 |
 | Total P109 | 13 371,3 | 13 291,3 | 13 656,4 | 13 102,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la DHUP
+- **Source** : Cour des comptes, d’après les données de la DHUP
+<!-- /tableau -->
 
 Le risque d’insuffisance de crédits budgétaires relevé, au début de l’exercice 2024, par le contrôleur budgétaire et comptable ministériel a disparu au cours de l’exercice. Cela s’explique
 
@@ -1206,10 +1192,8 @@ LES POLITIQUES PUBLIQUES
 
 à l’action 11, soit 12 M€ en CP de plus qu’en LFI 2023. Les mesures de régulation ont touché l’action 11 notamment avec l’annulation de crédits sur les CPER (23,6 M€ en CP). Ces crédits ne font pas l’objet d’une répartition entre BOP régionaux, ils sont fongibles entre actions en fonction de l’avancement et de la priorisation des projets localement. Les taux d’exécutions des engagements contractuels sont détaillés dans le tableau ci-dessous. Cette exécution est en légère baisse par rapport à 2023 (de 3 M€ en CP).
 
-###### Tableau n° 8 : taux d’exécution des engagements contractuels de l’État (en CP et M€)
-
 <!-- tableau id=p051-t242 pages=51 -->
-Tableau n° 8 :  taux d’exécution des engagements contractuels de l’État (en CP et M€)
+- **Titre** : Tableau n° 8 :  taux d’exécution des engagements contractuels de l’État (en CP et M€)
 
 |  | LFI 2024 | Exécution 2024 | Taux d’exécution |
 | --- | --- | --- | --- |
@@ -1217,9 +1201,9 @@ Tableau n° 8 :  taux d’exécution des engagements contractuels de l’État (
 | dont CPER et CPIER | 96,54 | 112,59 | 117 % |
 | dont CCT | 4,24 | 3,25 | 77 % |
 | dont pactes | 30,03 | 11,92 | 40 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la DGCL
+- **Source** : Cour des comptes, d’après les données de la DGCL
+<!-- /tableau -->
 
 Pour les CPER et le CPIER, les taux d’exécution varient suivant l’antériorité de ces contrats. Les contrats les plus anciens couvrent la période 2007-2014, leur taux d’exécution est stable par rapport à l’an passé à 88 %, avec des crédits totalement consommés pour le volet aménagement (100 %) ainsi qu’enseignement supérieur (91 %) et écologie, tandis que le volet transport n’est exécuté qu’à 57 %. Sur cette période, un travail d’apurement d’AE non consommé reste à mener pour fiabiliser la dette du programme 112. En effet, les AE non consommées ayant plus de 5 ans, relatives aux CPER 2007-2014 et 2015-2020, représentent un montant de 17,2 M€ en 2024. Si leur montant diminue par rapport à 2023 (ils représentaient un montant de 29,2 M€), la DGCL reconnait que ce travail d’apurement reste à mener, en s’assurant soit de la concrétisation des projets avec les responsables de BOP, soit de leur abandon permettant ainsi d’annuler ces restes à payer. Il convient d’achever ce travail d’apurement des engagements juridiques anciens.
 
@@ -1314,19 +1298,17 @@ Le budget du programme 135 a connu en 2024 une très forte croissance. La consom
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 9 : budget et exécution du programme 135 (en M€)
-
 <!-- tableau id=p056-t134 pages=56 -->
-Tableau n° 9 : budget et exécution du programme 135 (en M€)
+- **Titre** : Tableau n° 9 : budget et exécution du programme 135 (en M€)
 
 |  | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Budget | 803 | 781 | 1 918 | 1 584 | 139 % | 103 % |
 | Crédits ouverts | 1 514 | 1 853 | 1 770 | 2 006 | 17 % | 8 % |
 | Exécution | 1 396 | 1 089 | 1 466 | 1 218 | 5 % | 12 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 Le programme 135 comporte, en LFI 2024, une dotation de 1,92 Md€ en AE et 1,58 Md€ en CP, soit une augmentation de plus de 1,1 Md€ en AE et 803 M€ en CP par rapport à la LFI 2023.
 
@@ -1375,10 +1357,8 @@ En 2024, 85 381 logements locatifs sociaux ont été agréés en offre nouvelle 
 
 Deux fonds de concours sont mobilisés : le fonds de concours n°479 finance les subventions pour la construction de logements neufs et un certain nombre d’actions complémentaires ou d’accompagnement (démolitions, rénovation des logements sociaux). Le fonds de concours n°480, alimenté par les communes carencées au regard de l’article 55 de la loi « solidarité et renouvellement urbains » (SRU)96, finance des opérations de logements très sociaux, dont les plus significatifs sont ceux relevant du dispositif PLAI adaptés.
 
-###### Tableau n° 10 : consommation des crédits des fonds de concours du Fnap en 2023 et 2024 (en M€)
-
 <!-- tableau id=p058-t309 pages=58 -->
-Tableau n° 10 :  consommation des crédits des fonds de concours du Fnap en 2023 et 2024 (en M€)
+- **Titre** : Tableau n° 10 :  consommation des crédits des fonds de concours du Fnap en 2023 et 2024 (en M€)
 
 |  | 2023 › Fdc 479 › AE | 2023 › Fdc 479 › CP | 2023 › Fdc 480 › AE | 2023 › Fdc 480 › CP | 2024 › Fdc 479 › AE | 2024 › Fdc 479 › CP | 2024 › Fdc 480 › AE | 2024 › Fdc 480 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1388,9 +1368,9 @@ Tableau n° 10 :  consommation des crédits des fonds de concours du Fnap en 202
 | Total crédits ouverts | 666,49 | 836,05 | 47,00 | 107,39 | 446,58 | 876,99 | 45,87 | 102,22 |
 | Consommation | 627,82 | 246,03 | 29,60 | 5,17 | 416,96 | 278,71 | 27,86 | 7,22 |
 | Taux de consommation | 94,2 % | 29,4 % | 63,0 % | 4,8 % | 93 % | 32 % | 61 % | 7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la DHUP
+- **Source** : Cour des comptes, d’après les données de la DHUP
+<!-- /tableau -->
 
 Malgré le faible taux de réalisation des crédits des fonds de concours du Fnap, la consommation des autorisations d’engagement pour le fonds de concours 479 est élevée en 2024 (93 %) mais en léger retrait par rapport à 2023 (94,2 %). 417 M€ d’AE ont été consommés en 2024 contre 628 M€ d’AE en 2023. En revanche, la consommation des crédits de paiements reste faible en 2024 (32 % pour le Fdc 479 et 7 % pour le Fdc 480) mais en légère hausse par rapport à 2023 (29,4 % pour le Fdc 479 et 4,8 % pour le Fdc 480).
 
@@ -1423,10 +1403,8 @@ Cette réforme de 2024 a permis d’adopter un second budget rectificatif du Fna
 
 Fnap à l’État était inférieur à celui qui aurait prévalu sans la modification de la règle. Le montant de CP versés au titre du fonds de concours 479 continue de diminuer passant de 370 M€ en 2023 à 288 M€ en 2024 (montant ajusté au budget rectificatif n° 2 du Fnap du 30 octobre 2024). Le montant des reports de fonds de concours du programme 135 se stabilise pour la première fois en 2024, depuis plusieurs années, à 693,28 M€ en CP (soit 598,28 M€ en CP pour le Fdc 479 et 95 M€ pour le Fdc 480).
 
-###### Tableau n° 11 : évolution des reports de crédits sur les fonds de concours du Fnap (Fdc 479 et 480)
-
 <!-- tableau id=p060-t242 pages=60 -->
-Tableau n° 11 : évolution des reports de crédits sur les fonds de concours du Fnap (Fdc 479 et 480)
+- **Titre** : Tableau n° 11 : évolution des reports de crédits sur les fonds de concours du Fnap (Fdc 479 et 480)
 
 |  | Année | Montant (en M€ et en CP) |
 | --- | --- | --- |
@@ -1434,9 +1412,9 @@ Tableau n° 11 : évolution des reports de crédits sur les fonds de concours du
 | Reports 2022-2023 |  | 596 |
 | Reports 2023-2024 |  | 692 |
 | Reports 2024-2025 |  | 693 |
-<!-- /tableau -->
 
-Source : DHUP, et notes d’analyse de l’exécution budgétaire des années précédentes
+- **Source** : DHUP, et notes d’analyse de l’exécution budgétaire des années précédentes
+<!-- /tableau -->
 
 Cette réforme 2024 a donc permis, d’une part, de consommer en priorité les reports de crédits déjà accumulés sur le programme 135 et, d’autre part, d’alléger la contrainte de versement annuel du Fnap à l’État, dans un contexte d’attrition de ses recettes propres.
 
@@ -1462,10 +1440,8 @@ L’année 2024 est marquée par une forte sous-exécution des crédits dévolus
 
 En 2024, l’Anah perçoit des crédits budgétaires des programmes 135 et 174 pour la rénovation énergétique des logements privés. Les crédits du programme 174 de la mission Écologie, développement et mobilité durables représentent environ deux tiers du financement de l’Anah105. Le programme 135 verse à l’Anah une subvention globale finançant à la fois le fonctionnement de l’agence et des dépenses d’intervention réalisées au titre de dispositifs d’aides à la pierre, dont les aides à la rénovation thermique (MaPrimeRénov’ notamment)106, soit in fine 380,2 M€ en CP au titre de l’exercice 2024.
 
-###### Tableau n° 12 : synthèse de l’exercice budgétaire 2024 pour MaPrimeRénov’ (MPR), en AE et en CP
-
 <!-- tableau id=p061-t463 pages=61-62 -->
-Tableau n° 12 : synthèse de l’exercice budgétaire 2024 pour MaPrimeRénov’ (MPR), en AE et en CP
+- **Titre** : Tableau n° 12 : synthèse de l’exercice budgétaire 2024 pour MaPrimeRénov’ (MPR), en AE et en CP
 
 | En Md€ | MPR (part du P135) › AE | MPR (part du P135) › CP | MPR (part du P174) › AE | MPR (part du P174) › CP | MPR (total) › AE | MPR (total) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1504,10 +1480,8 @@ LES POLITIQUES PUBLIQUES
 
 7 mai 2024 par le Conseil d’administration de l’Anah108, puis réajusté par le second budget rectificatif le 11 décembre 2024 en fonction des prévisions d’atterrissage finales (-71 000 dossiers sur MPR parcours « accompagné » et -250 000 dossiers pour MPR parcours « gestes »).
 
-###### Tableau n° 13 : hypothèses de programmation initiale de MaPrimeRénov’ et ajustements réalisés en cours d’année 2024
-
 <!-- tableau id=p063-t215 pages=63 -->
-Tableau n° 13 : hypothèses de programmation initiale de MaPrimeRénov’ et ajustements réalisés en cours d’année 2024
+- **Titre** : Tableau n° 13 : hypothèses de programmation initiale de MaPrimeRénov’ et ajustements réalisés en cours d’année 2024
 
 |  | Montant (en M€) BI 2024 | Nombre de dossiers BI 2024 | Montant (en M€) BR2 2024 | Nombre de dossiers BR2 2024 |
 | --- | --- | --- | --- | --- |
@@ -1520,9 +1494,9 @@ Tableau n° 13 : hypothèses de programmation initiale de MaPrimeRénov’ et aj
 | dont MaPrimeRénov Copropriétés | 607 | 80 000 | 347 | 34 400 |
 | Aides par geste | 1 874 | 500 000 | 954 | 255 000 |
 | dont MaPrimeRénov "Geste" | 1 874 | 500 000 | 954 | 255 000 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 La programmation des crédits est calibrée en fonction de la trajectoire de rénovation des logements dans le cadre de la planification écologique alignée sur la stratégie nationale bas carbone. La dynamique de ces aides, où les paiements interviennent plus d’un an après l’engagement des crédits, engendre des restes à payer particulièrement importants, qui rigidifient la trajectoire budgétaire pour les années à venir.
 
@@ -1598,10 +1572,8 @@ La contribution du Ministère de l’Éducation nationale, prend d’une part la
 
 En 2024, les crédits programmés en LFI dans le cadre du dispositif des adultes-relais ont été portés à 98 M€. Suite au surgel, ils ont été portés à 88,3 M€ avant mise en réserve et ont été consommés à hauteur de 86,68 M€. Dans le cadre de la note de la Directrice générale du 23 avril 2024, le dispositif adulte-relais a connu un gel de postes pour les renouvellements au-delà de six ans ou pour les nouveaux contrats Ce dispositif a connu en 2024 une baisse de crédits consommés de près de 6,4 M€ par rapport à 2023. En ce qui concerne le dispositif des bataillons de la prévention, ce dernier a été mis en œuvre à titre expérimental, permettant de financer de postes d’éducateurs spécialisés par le programme 147. En 2024, le dispositif a été financé sur les crédits du dégel 2023 à hauteur de 12,4 M€ mais il n’est pas reconduit en 2025. En outre, la circulaire ministérielle précitée précise que le financement peut se poursuivre, si les signataires des contrats de ville le souhaitent, sur les enveloppes locales de ces contrats.
 
-###### Tableau n° 14 : évolution des dépenses exécutées de l’action 1
-
 <!-- tableau id=p066-t691 pages=66 -->
-Tableau n° 14 : évolution des dépenses exécutées de l’action 1
+- **Titre** : Tableau n° 14 : évolution des dépenses exécutées de l’action 1
 
 |  | 2023 | 2024 | Différence | En % |
 | --- | --- | --- | --- | --- |
@@ -1638,9 +1610,9 @@ LES POLITIQUES PUBLIQUES
 | ›› Structures mutualisatrices | 5 968 716 € | 5 451 779 € | - 516 937 € | -8,66 % |
 | ›› Adultes-relais | 93 082 602 € | 86 683 386 € | - 6 399 216 € | -6,87 % |
 | Total | 498 229 043 € | 469 981 699 € | - 28 247 344 € | -5,67 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGCL
+- **Source** : Cour des comptes d’après DGCL
+<!-- /tableau -->
 
 ###### La nouvelle cartographie des QPV, les contrats de ville et l’Anru
 
@@ -1748,10 +1720,8 @@ L’apurement des restes à payer du PEI est passé fin 2024 à 128 M€ (contre
 
 La Cour estime qu’il convient de poursuivre l’apurement des restes à payer.
 
-###### Tableau n° 15 : échéancier de l’apurement des restes à payer du PEI Corse
-
 <!-- tableau id=p071-t568 pages=71-72 -->
-Tableau n° 15 :  échéancier de l’apurement des restes à payer du PEI Corse
+- **Titre** : Tableau n° 15 :  échéancier de l’apurement des restes à payer du PEI Corse
 
 |  | en M€ | RAP 2022 | CP 2023 | RAP 2023 | CP 2024 | RAP 2024 | CP 2025 | RAP 2025 | CP 2026 | RAP 2026 | CP 2027 | RAP 2027 | CP 2028 | RAP 2028 | CP 2029 | RAP 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1989,10 +1959,8 @@ Cependant, la question de l’agrégat de dépenses fiscales affectant la TVA re
 
 S’agissant d’un sujet systémique qui va au-delà du périmètre de la mission Cohésion des territoires, la position de la Cour sur ce sujet est exprimée dans le rapport global sur le budget de l’État (RBDE).
 
-###### Tableau n° 16 : écarts de chiffrage des dépenses fiscales entre PLF
-
 <!-- tableau id=p082-t318 pages=82 -->
-Tableau n° 16 :  écarts de chiffrage des dépenses fiscales entre PLF
+- **Titre** : Tableau n° 16 :  écarts de chiffrage des dépenses fiscales entre PLF
 
 | Document source |  | Dépenses fiscales année › N | Prévision | PLF N › Prévision | Prévision de réalisation | PLF N+1 › Prévision de réalisation | Réalisation | PLF N+2 › Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2002,9 +1970,9 @@ Tableau n° 16 :  écarts de chiffrage des dépenses fiscales entre PLF
 | PLF 2023 | 2023 |  |  | 15 919 |  | 11 292 |  | 15 857 |
 | PLF 2024 | 2024 |  |  | 11 607 |  | 15 489 |  |  |
 | PLF 2025 | 2025 |  |  | 15 792 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Tome II Voies et Moyens (montants « toutes administrations publiques » sauf pour le PLF 2024). Note de lecture : le PLF 2025 présente le chiffrage des dépenses fiscales pour trois années (prévision pour 2025, prévision de réalisation pour 2024 et réalisation 2023) correspondant à la même couleur. Cela permet de comparer les exercices de chiffrages de chaque PLF sur une même année entre la prévision et la réalisation.
+- **Source** : Cour des comptes d’après Tome II Voies et Moyens (montants « toutes administrations publiques » sauf pour le PLF 2024). Note de lecture : le PLF 2025 présente le chiffrage des dépenses fiscales pour trois années (prévision pour 2025, prévision de réalisation pour 2024 et réalisation 2023) correspondant à la même couleur. Cela permet de comparer les exercices de chiffrages de chaque PLF sur une même année entre la prévision et la réalisation.
+<!-- /tableau -->
 
 #### Des dépenses fiscales toujours nombreuses et coûteuses
 
@@ -2039,7 +2007,7 @@ LES MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE DE COHESION DES TERRITOIRES
 0
 
 <!-- tableau id=p083-t286 pages=83 -->
-162 147 112 177 135 109
+- **Titre** : 162 147 112 177 135 109
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2164,10 +2132,8 @@ LES MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE DE COHESION DES TERRITOIRES
 
 Quatre opérateurs de la mission ont le statut d’établissement public administratif, l’ANCT ayant un caractère hybride142. La loi ELAN143 a entériné le passage de l’Anru aux règles financières et de gestion applicable aux entreprises industrielles et commerciales à compter du 1er janvier 2021. Au regard des enjeux importants que porte l’agence dans la politique de la ville et dans la rénovation urbaine, la sortie de l’Anru du champ des opérateurs de l’État pose la question de son contrôle compte tenu de la disparition des trois « garde-fous » traditionnels (tutelle financière exercée par la direction du Budget, existence d’un contrôle économique et financier et intervention d’un agent de la DGFiP comptable public) et de son financement demeurant exclusivement par des dotations publiques144.
 
-###### Tableau n° 17 : exécution financière 2023
-
 <!-- tableau id=p089-t270 pages=89 -->
-Tableau n° 17 : exécution financière 2023
+- **Titre** : Tableau n° 17 : exécution financière 2023
 
 | Compte financier 2023 | ANCT | CGLLS | Anah | Fnap | Ancols | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2181,16 +2147,14 @@ Tableau n° 17 : exécution financière 2023
 | Trésorerie 31/12/2023 (En M€) | 199,9 | 732,1 | 1 066,5 | 286,1 | 11,9 | 2 296,4 |
 | Restes à payer (En M€) | 130,7 | 216,1 | 5 582,3 | 343,4 | 3,7 | 6 276,2 |
 | Emplois en ETPT* | 335 | 25 | 214 | 0 | 118 | 692 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes financiers 2023 (*ETPT sous plafond)
+- **Source** : Cour des comptes d’après les comptes financiers 2023 (*ETPT sous plafond)
+<!-- /tableau -->
 
 D’après les comptes financiers 2023, la ressource principale des cinq opérateurs de la mission est d’origine budgétaire pour un montant de 2 290 M€, dont 2 168 M€ pour l’Anah. Néanmoins le financement par des taxes affectées est notable puisque d’une part les montants sont conséquents (1 184 M€) et d’autre part la CGLLS et l’Ancols ne sont financées que par des taxes affectées. En ce qui concerne le volet dépenses, les dépenses de l’Anah, dont le volume d’activité a considérablement augmenté ces dernières années avec la montée en charge des aides à la rénovation énergétique, concentre 76 % des dépenses des opérateurs de la mission.
 
-###### Tableau n° 18 : prévisions d’exécution financière 2024
-
 <!-- tableau id=p089-t602 pages=89-90 -->
-Tableau n° 18 : prévisions d’exécution financière 2024
+- **Titre** : Tableau n° 18 : prévisions d’exécution financière 2024
 
 | Prévision exécution 2024 | ANCT (BR2) | CGLLS (BR1) | Anah (BR2) | Fnap (BR2) | Ancols (BR1) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2381,10 +2345,8 @@ Comme les années précédentes, l’agence a fait l’objet de deux budgets rec
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-###### Tableau n° 19 : ressources de l’Anah
-
 <!-- tableau id=p096-t134 pages=96 -->
-Tableau n° 19 :  ressources de l’Anah
+- **Titre** : Tableau n° 19 :  ressources de l’Anah
 
 | Ressources (En M€) | Compte financier 2023 | Budget initial 2024 | Budget rectificatif 1 2024 | Budget rectificatif 2 2024 | Compte financier 2024 | Budget initial 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2406,9 +2368,9 @@ Tableau n° 19 :  ressources de l’Anah
 | › Programme SARE |  | 1,29 | 1,29 | 1,29 |  |  |
 | › Recettes propres fléchées | 0,002 | 75,00 | 87,20 | 12,20 |  |  |
 | Total des recettes | 2 955,28 | 3 823,76 | 2 829,92 | 1 924,73 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DHUP
+- **Source** : Cour des comptes d’après DHUP
+<!-- /tableau -->
 
 En 2024, l’Anah perçoit des crédits budgétaires des programmes 135 et du 174. Les versements au titre du plan de relance (programmes 362 et 364) se sont terminés en 2023. Les recettes de l’agence pour le second budget rectificatif sont principalement constituées d’une dotation du programme 135 de 380 M€, des recettes propres notamment des contributions des fournisseurs d’énergie pour 175 M€, des crédits fléchés vers l'aide MaPrimeRénov', du programme 174 à hauteur de 649 M€ et d’une taxe plafonnée issue du produit de la mise aux enchères157 des « quotas carbone ».
 
@@ -2424,10 +2386,8 @@ LES MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE DE COHESION DES TERRITOIRES
 
 du programme 174 à hauteur de 649 M€ et du programme 135 à hauteur de 380 M€ soit 1 029 M€, les prévisions d’exécution des recettes des enchères des « quotas de carbone » pour l’État français s’élèveraient en 2024 à un montant très proche de 1 534 M€.
 
-###### Tableau n° 20 : gestion des recettes issues de la mise aux enchères des « quotas carbone » (en M€)
-
 <!-- tableau id=p097-t201 pages=97 -->
-Tableau n° 20 : gestion des recettes issues de la mise aux enchères des « quotas carbone » (en M€)
+- **Titre** : Tableau n° 20 : gestion des recettes issues de la mise aux enchères des « quotas carbone » (en M€)
 
 |  | Prix moyen tonne CO2 | Recettes État | Ressources Anah plafond | Reversement Budget général |
 | --- | --- | --- | --- | --- |
@@ -2439,9 +2399,9 @@ Tableau n° 20 : gestion des recettes issues de la mise aux enchères des « quo
 | 2022 | 80,10 € | 1 868 | 481 | 1 387 |
 | 2023 | 83,60 € | 2 113 | 700 | 1 413 |
 | 2024 | 64,76 € | 1 534 | 700 | 834 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après European Energy Exchange (EEX) EEX EUA Primary Auction Spot - Download
+- **Source** : Cour des comptes d’après European Energy Exchange (EEX) EEX EUA Primary Auction Spot - Download
+<!-- /tableau -->
 
 Compte tenu de la baisse des ressources budgétaires et du montant des ressources des enchères quotas carbone, la question se pose de l’augmentation du plafonnement ou de son déplafonnement afin de répondre aux besoins croissants de l’agence. D’autant plus que la directive n° 2003/87/CE du 13 octobre 2003 établissant un système d'échange de quotas d'émission de gaz à effet de serre dans la communauté européenne (directive SCEQE, article 10.3) prévoit expressément que cette ressource doit être fléchée, à hauteur de 50 % au moins, vers des actions tendant à réduire les émissions de gaz à effet de serre et plus largement à faire face aux conséquences du changement climatique.
 
@@ -2504,10 +2464,8 @@ Source : Cour des comptes d’après European Energy Exchange (EEX) EEX EUA Prim
 
 Les dépenses prévues par le second budget rectificatif pour 2024 s’élevant à 4 136,6 M€ en AE et 2 533 M€ en CP en baisse par rapport au budget initial (6 395,4 M€ en AE et 3 995,4 M€ en CP) se répartissent ainsi (cf. tableau ci-dessous).
 
-###### Tableau n° 21 : dépenses de l’agence (en M€)
-
 <!-- tableau id=p098-t502 pages=98 -->
-Tableau n° 21 :   dépenses de l’agence (en M€)
+- **Titre** : Tableau n° 21 :   dépenses de l’agence (en M€)
 
 |  | Compte financier 2023 | Budget Budget Budget rectificatif 1 rectificatif 2 initial 2024 2024 2024 | Compte financier 2024 | Budget initial 2025 |
 | --- | --- | --- | --- | --- |
@@ -2521,9 +2479,9 @@ Tableau n° 21 :   dépenses de l’agence (en M€)
 | + |  |  |  | 37,9 |
 |  |  |  |  | 4 623,2 |
 |  |  |  |  | 3 215,4 |
-<!-- /tableau -->
 
-Source : DHUP (liasses budgétaires et procès-verbaux des conseils d’administration)
+- **Source** : DHUP (liasses budgétaires et procès-verbaux des conseils d’administration)
+<!-- /tableau -->
 
 <!-- p. 99 -->
 
@@ -2533,19 +2491,17 @@ LES MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE DE COHESION DES TERRITOIRES
 
 Il convient de noter un solde budgétaire déficitaire qui s’est accru durant l’année 2024 au travers des exercices budgétaires infra annuel, une trésorerie prévisionnelle de l’agence qui recule sur la même période et des restes à payer qui sont à un niveau élevé par rapport au budget de l’agence.
 
-###### Tableau n° 22 : solde budgétaire, trésorerie et restes à payer de l’agence (en M€)
-
 <!-- tableau id=p099-t201 pages=99 -->
-Tableau n° 22 :  solde budgétaire, trésorerie et restes à payer de l’agence (en M€)
+- **Titre** : Tableau n° 22 :  solde budgétaire, trésorerie et restes à payer de l’agence (en M€)
 
 |  |  | Compte financier 2023 | Budget initial 2024 | Budget rectificatif 1 2024 | Budget rectificatif 2 2024 | Compte financier 2024 | Budget initial 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde budgétaire | CP | 79,33 | -171,9 | -514,9 | -608,3 |  | 9,9 |
 | Trésorerie |  | 1 066,5 | 607,1 | 558,3 | 471,9 | Non disponible | 482,1 |
 | Restes à payer |  | 5 582,3 | 5 582,3 | 5 190,5 | 4 716,9 |  | 5 536,1 |
-<!-- /tableau -->
 
-Source : DHUP (liasses budgétaires et procès-verbaux des conseils d’administration)
+- **Source** : DHUP (liasses budgétaires et procès-verbaux des conseils d’administration)
+<!-- /tableau -->
 
 MaPrimeAdapt’ (MPA) est la nouvelle aide à la pierre dédiée à l’adaptation des logements à la perte d’autonomie mis en place depuis le 1er janvier 2024. Cette aide est une politique prioritaire gouvernementale visant à la rénovation de 250 000 logements pour la période 2023-2027 soit un total d’environ 1,5 Md€.
 
@@ -2576,10 +2532,8 @@ La mission compte cinq fonds sans personnalité juridique :
 
 - le fonds de Compensation des Risques de l’Assurance de la Construction (FCAC).
 
-###### Tableau n° 23 : les cinq FSPJ de la mission
-
 <!-- tableau id=p100-t282 pages=100 -->
-Tableau n° 23 :  les cinq FSPJ de la mission
+- **Titre** : Tableau n° 23 :  les cinq FSPJ de la mission
 
 |  | Nom complet | Textes | Gestionnaire | Mission |
 | --- | --- | --- | --- | --- |
@@ -2602,9 +2556,9 @@ LES MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE DE COHESION DES TERRITOIRES
 |  |  |  |  | des coûts de construction sur leurs garanties d'assurance décennale. |
 | FNAL | Fonds national d'aide au logement | Articles L811-1 à L813-12 Code de la construction et de l'habitation Ordonnance n° 2019-770 du 17 juillet 2019 relative à la partie législative du livre VIII du code de la construction et de l'habitation | Caisse des dépôts et consignations | cf. paragraphe 1 ci-dessous |
 | › FNADVL | Fonds national d'accompagnement vers et dans le logement | Article L300-2 du Code de la construction et de l'habitation | Caisse de garantie du logement locatif social (CGLLS) | Cf. paragraphe 2 ci-dessous |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces fonds peuvent être regroupés en trois catégories :
 
@@ -2651,10 +2605,8 @@ LES MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE DE COHESION DES TERRITOIRES
 
 de déménagement160. Le Fnal est alimenté par des contributions budgétaires, du produit des prélèvements mis à la charge des employeurs, des revenus des fonds placés et des taxes affectées161. L’État assure l’équilibre des recettes et des dépenses du fonds national d'aide au logement. Le versement effectif des APL est ensuite réalisé par les caisses d’allocations familiales (CAF) et les caisses de la Mutualité sociale agricole (CMSA).
 
-###### Tableau n° 24 : évolution des recettes et des dépenses du Fnal 2022-2024 (en M€)
-
 <!-- tableau id=p103-t220 pages=103 -->
-Tableau n° 24 :  évolution des recettes et des dépenses du Fnal 2022-2024 (en M€)
+- **Titre** : Tableau n° 24 :  évolution des recettes et des dépenses du Fnal 2022-2024 (en M€)
 
 |  |  |  | 2022 (exécution) |  | 2023 (exécution) |  | 2024 (provisoire)162 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2671,9 +2623,9 @@ Tableau n° 24 :  évolution des recettes et des dépenses du Fnal 2022-2024 (en
 | › | Total de recettes (hors crédits) | 2 748 |  | 2 883 |  | 2 953 |  |
 | Dotation budgétaire (réserve levée et y compris crédits votés en LFR) |  |  | 13 070 |  | 13 282 |  | 13 093 |
 | Total des ressources |  |  | 15 818 |  | 16 165 |  | 16 046 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DHUP
+- **Source** : Cour des comptes d’après les données de la DHUP
+<!-- /tableau -->
 
 [^160]: 160 Article L. 821-1 du code de la construction et de l’habitation. 161 Fraction du produit de la taxe sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement annexées à ces catégories de locaux perçue dans la région d'Île-de-France, prévue au 1° du A du XI de l'article 36 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017. 162 Note de DGALN/DHUP : « Le montant exécuté au 31 décembre 2024 est provisoire. En effet, il manque encore les éléments comptables suivants : la notification des cotisations employeurs du régime général (ACOSS) de décembre ; la balance de décembre relative au régime agricole (CCMSA) en prestations et en recettes ; les données comptables 2024 relatives aux aides au logement de l’archipel de Saint-Pierre-et-Miquelon. La réception de ces documents est prévue au plus tard en février 2025. Dans l’attente, ces données sont estimées ».
 
@@ -2684,10 +2636,8 @@ L’État représente 81,6 % des recettes du Fnal en 2024 (contre 82,2 % en 2023
 
 La consommation des crédits budgétaires affectés au Fnal est en baisse de 1,4 % par rapport à l’exécution 2023, soit une diminution de 189 M€. Au 31 décembre 2024, le Fnal a une créance estimée à 26 M€ (contre 245 M€ au 31 décembre 2023) envers des organismes payeurs (ACOSS et CCMSA). Ce trop-versé au titre de l’exercice 2024 représente un reliquat qui sera mobilisé au cours de l’exercice 2025.
 
-###### Tableau n° 25 : focus sur la répartition des financeurs du Fnal 2023-2024
-
 <!-- tableau id=p104-t323 pages=104 -->
-Tableau n° 25 : focus sur la répartition des financeurs du Fnal 2023-2024
+- **Titre** : Tableau n° 25 : focus sur la répartition des financeurs du Fnal 2023-2024
 
 | Financement des différentes aides | M€ | 2023 › M€ | 2023 › % | M€ | 2024 (provisoire)163 › M€ | 2024 (provisoire)163 › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2698,9 +2648,9 @@ Tableau n° 25 : focus sur la répartition des financeurs du Fnal 2023-2024
 | Taxe sur les bureaux |  | 66 | 0,4 |  | 24,2 | 0,1 |
 | Produit de placement |  | 0 | 0,0 |  | 2,6 | 0,0 |
 | TOTAL |  | 16 165 | 100 |  | 16 046 | 100 |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après les données de la DHUP
+- **Source** : Cour des comptes d’après les données de la DHUP
+<!-- /tableau -->
 
 En application de l’article L. 813-1 du code de la construction et de l’habitat, lors de l’exercice 2024, le Fnal est financé par :
 
@@ -2833,10 +2783,8 @@ ANNEXES
 
 - article 72 : la dépense fiscale n° 110265, relative à la réduction d'impôt en faveur de l'investissement locatif intermédiaire rénové (Dispositif Denormandie), corrigée et prorogée au 31 décembre 2026.
 
-###### Tableau n° 26 : les 10 dépenses fiscales les plus couteuses da la mission (en M€)
-
 <!-- tableau id=p111-t236 pages=111 -->
-Tableau n° 26 :  les 10 dépenses fiscales les plus couteuses da la mission (en M€)
+- **Titre** : Tableau n° 26 :  les 10 dépenses fiscales les plus couteuses da la mission (en M€)
 
 | Numéro | Programme | Catégorie | Libellé législatif | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Réalisation 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2846,17 +2794,15 @@ Tableau n° 26 :  les 10 dépenses fiscales les plus couteuses da la mission (en
 | 110261 | 135 |  |  |  |  |  |  |  |  |  |  |
 | 730216 | 135 | Taxe sur la valeur ajoutée Impôt sur le revenu et impôt sur les sociétés Taxe sur la valeur ajoutée Impôt sur les sociétés Impôt sur le revenu et impôt sur les sociétés | Taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social pour les logements financés par un PLAI et PLUS ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain | 1 460 | 1 160 | 1 035 | 1 135 | 595 | 1 035 | 1 040 | 1 060 |
 | 730210 210313 730306 300102 220104 | 135 135 112 135 112 |  | Taux de 10 % dans le secteur du logement locatif social pour les opérations qui ne sont pas éligibles au taux réduit de 5,5 % Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+" Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse Exonération des organismes d'HLM et des offices publics d'aménagement et de construction (OPAC) Exonération d’impôt sur les bénéfices pour les entreprises créées ou reprises dans les ZRR TOTAL | 950 899 200 1 250 144 11 748 | 1 190 1 062 220 1 145 178 11 975 | 885 1 135 185 960 223 11 729 | 990 1 107 228 1 075 236 13 338 | 520 877 139 950 326 9 682 | 970 703 414 750 350 14 024 | 970 593 416 400 354 13 738 | 990 600 425 400 345 13 899 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Tome II Voies et Moyens PLF 2020 à 2025 (montants « toutes APU »)
+- **Source** : Cour des comptes d’après les données Tome II Voies et Moyens PLF 2020 à 2025 (montants « toutes APU »)
+<!-- /tableau -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
 
-###### Tableau n° 27 : dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur » (En M€)
-
 <!-- tableau id=p112-t125 pages=112 -->
-Tableau n° 27 :  dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur » (En M€)
+- **Titre** : Tableau n° 27 :  dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur » (En M€)
 
 | Numéro | Programme | Catégorie | 2023 | 2024 | 2025 | Création | Dernière modification | Méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2884,9 +2830,9 @@ Tableau n° 27 :  dépenses fiscales avec l’indice de fiabilité « Ordre de g
 | 720201 | 112 |  | 7 | 7 | 7 | 1978 | 1995 |  |
 | 730306 | 112 |  | 414 | 416 | 425 | 1967 | 2011 |  |
 |  |  | TOTAL | 4 762 | 4 686 | 4 733 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Tome II Voies et Moyens PLF 2025 (montants « toutes APU ») Légende :"-" (tiret) aucun effet budgétaire, « ε » montant inférieur à 0,5 M€
+- **Source** : Cour des comptes d’après Tome II Voies et Moyens PLF 2025 (montants « toutes APU ») Légende :"-" (tiret) aucun effet budgétaire, « ε » montant inférieur à 0,5 M€
+<!-- /tableau -->
 
 <!-- p. 113 -->
 
@@ -2894,10 +2840,8 @@ ANNEXES
 
 113
 
-###### Tableau n° 28 : dépenses fiscales « non bornées » dans le temps
-
 <!-- tableau id=p113-t122 pages=113 -->
-Tableau n° 28 : dépenses fiscales « non bornées » dans le temps
+- **Titre** : Tableau n° 28 : dépenses fiscales « non bornées » dans le temps
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2909,17 +2853,15 @@ Tableau n° 28 : dépenses fiscales « non bornées » dans le temps
 | › 300102 135 300110 135 Impôt sur les sociétés 320147 135 | 750 11 - | 400 11 - | 400 11 4 | 2003 2016 Non borné Non borné 2005 2005 Non borné Non borné 2021 2024 Non borné Non borné |
 | 730210 135 730213 135 730216 135 Taxe sur la valeur 730222 135 ajoutée 730223 135 720201 112 730306 112 | 970 4530 1035 265 2040 7 414 | 970 4550 1040 335 2050 7 416 | 990 4650 1060 415 2095 7 425 | 1998 2020 Non borné Non borné 1999 2023 Non borné Non borné 2006 2024 Non borné Non borné 2013 2024 Non borné Non borné 2013 2023 Non borné Non borné 1978 1995 Non borné Non borné 1967 2011 Non borné Non borné |
 | TOTAL | 12 345 | 12 002 | 12 285 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Tome II Voies et Moyens PLF 2025 (montants « toutes APU ») Légende :" - " (tiret) aucun effet budgétaire, " ε " montant inférieur à 0,5 M€, " nc " montant non calculé
+- **Source** : Cour des comptes d’après Tome II Voies et Moyens PLF 2025 (montants « toutes APU ») Légende :" - " (tiret) aucun effet budgétaire, " ε " montant inférieur à 0,5 M€, " nc " montant non calculé
+<!-- /tableau -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
 
-###### Tableau n° 29 : dépenses fiscales « non chiffrables »
-
 <!-- tableau id=p114-t111 pages=114 -->
-Tableau n° 29 : dépenses fiscales « non chiffrables »
+- **Titre** : Tableau n° 29 : dépenses fiscales « non chiffrables »
 
 | Numéro | Programme | Catégorie Droits d'enregistrement et de timbre Impôt sur le revenu Impôt sur le revenu et impôt sur les sociétés | 2023 nc nc nc nc nc nc nc nc nc nc nc 1836 nc nc nc nc nc | 2024 nc nc nc nc nc nc nc nc nc nc nc nc - nc nc nc nc | 2025 nc nc nc nc nc nc nc nc nc nc nc nc - nc nc nc nc | Création 1963 1993 1963 1982 2013 2014 2013 2014 1995 2017 2016 1989 2017 2020 2011 1952 1953 | Dernière modificatio n 2019 2000 2014 2023 2013 2017 2013 2014 2008 2017 2016 2008 2017 2024 2023 2024 1959 | Fin du fait générateur Non borné 1996 Non borné Non borné Non borné 2027 Non borné Non borné Non borné 2027 Non borné Non borné 2022 2027 2024 2026 Non borné | Fin d'incidence budgétaire Non borné Non borné Non borné Non borné Non borné 2028 Non borné Non borné Non borné 2028 Non borné Non borné 2023 2028 2025 2027 Non borné |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2940,9 +2882,9 @@ Tableau n° 29 : dépenses fiscales « non chiffrables »
 | 150406 | 135 |  |  |  |  |  |  |  |  |
 | 180102 | 135 |  |  |  |  |  |  |  |  |
 | 230101 | 135 |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Tome II Voies et Moyens PLF 2025 (montants « toutes APU »)
+- **Source** : Cour des comptes d’après Tome II Voies et Moyens PLF 2025 (montants « toutes APU »)
+<!-- /tableau -->
 
 ###### Tableau n° 30 : liste des dépenses fiscales devant faire l’objet d’une évaluation
 
@@ -2954,10 +2896,8 @@ ANNEXES
 
 115
 
-##### Annexe n° 3 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p115-t143 pages=115-116 -->
-Annexe n° 3 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 3 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Libellé de la recommandation | Observation de l'administration | Observation de la Cour | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -2975,7 +2915,7 @@ Annexe n° 3 :  suivi des recommandations formulées au titre de l’exécution 
 ANNEXES
 
 <!-- tableau id=p117-t096 pages=117 -->
-117
+- **Titre** : 117
 
 | N° | Libellé de la recommandation | Observation de l'administration de ville durable ». Pour les EPF, 4 % du montant des acquisitions sont consacrés à de l’extension urbaine, la majorité étant consacrée à des opérations de recyclage foncier. DGCL : Dans le programme 147, seules les dépenses de l'ANRU sont qualifiables, le reste des dépenses étant relatives à de l'ingénierie. | Observation de la Cour | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -2997,7 +2937,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p119-t096 pages=119-120 -->
-119
+- **Titre** : 119
 
 | N° | Libellé de la recommandation | Observation de l'administration | Observation de la Cour | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

@@ -443,7 +443,7 @@ La maîtrise des délais de jugement constitue la première préoccupation de la
 #### 1.1 – Délai moyen constaté de jugement des affaires devant le Conseil d’État, les cours administratives d’appel, les tribunaux administratifs et la Cour nationale du droit d’asile et délai prévisible moyen de jugement devant le Tribunal du stationnement payant
 
 <!-- tableau id=p022-t394 pages=22 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -491,7 +491,7 @@ Devant le TSP, le ralentissement du rythme de l’augmentation du nombre de requ
 #### 1.2 – Proportion d'affaires en stock enregistrées depuis plus de 2 ans au Conseil d'État, dans les cours administratives d'appel et dans les tribunaux administratifs et depuis plus d'un an à la Cour nationale du droit d'asile et au Tribunal du stationnement payant
 
 <!-- tableau id=p023-t591 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -545,7 +545,7 @@ L’effort de productivité demandé à la juridiction administrative ne doit pa
 #### 2.1 – Taux d'annulation des décisions juridictionnelles
 
 <!-- tableau id=p025-t191 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -598,7 +598,7 @@ Afin de mesurer les efforts des membres du Conseil d’État et des magistrats d
 #### 3.1 – Nombre d'affaires réglées par membre du Conseil d'État, par magistrat des tribunaux administratifs et des cours administratives d'appel, ou par rapporteur de la Cour nationale du droit d'asile
 
 <!-- tableau id=p026-t452 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -646,7 +646,7 @@ Pour le Tribunal du stationnement payant, la cible fixée pour 2026 est recondui
 #### 3.2 – Nombre d'affaires réglées par agent de greffe
 
 <!-- tableau id=p027-t421 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -701,7 +701,7 @@ Les sections administratives du Conseil d’État doivent bénéficier d’un d�
 #### 4.1 – Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- tableau id=p028-t652 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -733,10 +733,8 @@ Malgré le dépassement des objectifs fixés sur les dernières années, la diff
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p030-t267 pages=30 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -760,10 +758,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 470 644 957 | 84 097 331 | 12 289 442 | 567 031 730 | 200 000 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p030-t550 pages=30 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -790,10 +786,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 31 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p031-t236 pages=31 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -815,10 +809,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 566 804 162 | 200 000 | 561 700 062 | 200 000 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p031-t587 pages=31-32 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -854,10 +846,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p033-t254 pages=33 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -889,10 +879,8 @@ S’agissant des crédits hors titre 2, les autorisations d’engagement 2027 so
 
 Le programme 165 est concerné par un transfert sortant de crédits correspondant aux dépenses de la commission des sondages, désormais portées par le programme 308 « Protection des droits et libertés ». Il s’agit des indemnités versées aux membres de la commission et de quelques dépenses de fonctionnement.
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p034-t268 pages=34 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -903,10 +891,9 @@ TRANSFERTS EN CRÉDITS
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p034-t484 pages=34 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p034-t484 pages=34 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des mesures de périmètre pour 2027 (2) | Effet des mesures de transfert pour 2027 (3) | Effet des corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2026 sur 2027 | dont impact des schémas d'emplois 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -923,10 +910,9 @@ En 2027, le plafond d’emplois est fixé à 4 545 ETPT. L’évolution par rapp
 <!-- p. 35 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p035-t166 pages=35 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p035-t166 pages=35 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -942,10 +928,9 @@ Le schéma d’emplois du programme est de +84 ETP, destinés au renforcement de
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p035-t430 pages=35 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p035-t430 pages=35 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2026 | PLF 2027 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois 2026 sur 2027 | dont impact du schéma d'emplois 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -954,7 +939,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 4 498,01 | 4 545,03 | 0,00 | 0,00 | 7,00 | \+40,02 | -2,00 | \+42,02 |
 <!-- /tableau -->
 
-<!-- tableau id=p035-t548 pages=35 unite="(en ETP)" -->
+<!-- tableau id=p035-t548 pages=35 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2027 |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 683,00 |
@@ -969,10 +956,8 @@ Les emplois inscrits en « Administration centrale » correspondent aux membres 
 <!-- p. 36 -->
 <!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p036-t151 pages=36 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -1009,10 +994,8 @@ Action 8 : Tribunal du stationnement payant
 
 150 ETPT seront affectés directement à cette action, dont 15 magistrats et 135 agents de greffe.
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p036-t760 pages=36 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2026-2027 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -1024,10 +1007,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Les apprentis travailleront dans les domaines juridique et affaires publiques (64 %), informatique et numérique (19 %) et ressources humaines (17 %).
 
-##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p037-t189 pages=37 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés intégralement (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -1047,10 +1028,8 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 Pour rappel, les agents de greffe titulaires affectés dans les juridictions administratives et relevant de la double gestion avec le ministère de l’Intérieur sont désormais intégrés dans les effectifs et intégralement gérés sous plafond, ce qui reflète plus fidèlement l’activité de gestion réalisée pour cette population par les services RH du Conseil d’État (corroboration de la gestion administrative, gestion complète de la paye et de son contrôle, suivi des effectifs et de la masse salariale).
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p037-t571 pages=37 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2026 | PLF 2027 |
 | --- | --- | --- |
@@ -1074,10 +1053,9 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- p. 38 -->
 <!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p038-t169 pages=38 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p038-t169 pages=38 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -1117,10 +1095,8 @@ Les montants inscrits dans la ligne « Autres » de la rubrique « Autres variat
 <!-- p. 39 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p039-t136 pages=39 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,10 +1109,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts moyens d’entrée et de sortie sont susceptibles de faire apparaître des fluctuations significatives dues au nombre limité d’emplois du programme, aux modalités de recrutement ainsi qu’à l’exigence de mobilité qu’implique la carrière des membres du Conseil d’État et des magistrats administratifs. Les entrées des catégories B et C se rapportent en partie à des personnels dont la carrière est plus avancée que les personnes concernées par les sorties, notamment pour les agents de greffe.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p039-t379 pages=39 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2027 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1150,10 +1124,8 @@ La mesure catégorielle à l’attention des agents du Conseil d’État et de l
 
 La mesure catégorielle à l’attention des agents non titulaires rapporteurs à la Cour nationale du droit d’asile vise à rééquilibrer les rémunérations entre contractuels et titulaires notamment lors d’un premier contrat.
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p039-t678 pages=39 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1175,10 +1147,8 @@ Les crédits d’action sociale du programme 165 concernent les membres et agent
 
 ##### COÛTS SYNTHÉTIQUES
 
-##### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p040-t334 pages=40 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1197,7 +1167,7 @@ INDICATEURS IMMOBILIERS
 | + | 8 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m² | AE | 8,09 | AE | 20,10 | AE | 18,09 |
 |  |  |  |  | CP | 10,58 | CP | 10,95 | CP | 10,89 |
 
-* y compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État et ceux financés sur le programme 723. La direction de l’équipement poursuit ses efforts en matière de recherche d’économies, d’optimisation de l’entretien du patrimoine, tout en privilégiant les conditions de confort des occupants et d’accueil du public. La dernière mise en accessibilité des bâtiments sera achevée en 2027. L’amélioration de la sûreté des juridictions va concerner particulièrement le remplacement des installations les plus anciennes et dont l’entretien ne pourra plus être assuré.
+- **Note** : * y compris les crédits d’entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État et ceux financés sur le programme 723. La direction de l’équipement poursuit ses efforts en matière de recherche d’économies, d’optimisation de l’entretien du patrimoine, tout en privilégiant les conditions de confort des occupants et d’accueil du public. La dernière mise en accessibilité des bâtiments sera achevée en 2027. L’amélioration de la sûreté des juridictions va concerner particulièrement le remplacement des installations les plus anciennes et dont l’entretien ne pourra plus être assuré.
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1206,7 +1176,7 @@ INDICATEURS IMMOBILIERS
 ##### RATIO D'EFFICIENCE BUREAUTIQUE
 
 <!-- tableau id=p041-t149 pages=41 -->
-Ratio d’efficience bureautique
+- **Titre** : Ratio d’efficience bureautique
 
 | Ratio d’efficience bureautique | Réalisation 2025 | Prévision 2026 | Prévision 2027 |
 | --- | --- | --- | --- |
@@ -1223,20 +1193,16 @@ La direction des systèmes d’information s’efforce de maintenir à un haut n
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p042-t296 pages=42 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 104 621 286 | 0 | 88 087 238 | 102 778 941 | 44 727 547 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p042-t413 pages=42 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -1248,10 +1214,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 | Totaux | 90 297 775 | 28 891 768 | 10 390 969 | 11 710 942 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p042-t640 pages=42 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -1267,10 +1231,8 @@ Le montant prévisionnel des engagements non soldés au 31/12/2026 est évalué 
 
 #### ACTION (6,5 %)
 
-#### 01 – Fonction juridictionnelle : Conseil d'État
-
 <!-- tableau id=p043-t213 pages=43 -->
-01 – Fonction juridictionnelle : Conseil d'État
+- **Titre** : 01 – Fonction juridictionnelle : Conseil d'État
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1299,10 +1261,8 @@ Le président de la section du contentieux fixe, en liaison avec le vice-présid
 
 #### ACTION (11,7 %)
 
-#### 02 – Fonction juridictionnelle : Cours administratives d'appel
-
 <!-- tableau id=p044-t172 pages=44 -->
-02 – Fonction juridictionnelle : Cours administratives d'appel
+- **Titre** : 02 – Fonction juridictionnelle : Cours administratives d'appel
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1326,10 +1286,8 @@ Les magistrats sont assistés par des agents de greffe qui assurent notamment la
 
 #### ACTION (39,4 %)
 
-#### 03 – Fonction juridictionnelle : Tribunaux administratifs
-
 <!-- tableau id=p044-t637 pages=44 -->
-03 – Fonction juridictionnelle : Tribunaux administratifs
+- **Titre** : 03 – Fonction juridictionnelle : Tribunaux administratifs
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1354,10 +1312,8 @@ Ils sont composés d’un président, de présidents de chambre, de premiers con
 
 #### ACTION (3,2 %)
 
-#### 04 – Fonction consultative
-
 <!-- tableau id=p045-t404 pages=45 -->
-04 – Fonction consultative
+- **Titre** : 04 – Fonction consultative
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1384,10 +1340,8 @@ Les cours administratives d’appel et les tribunaux administratifs sont égalem
 
 #### ACTION (2,1 %)
 
-#### 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités
-
 <!-- tableau id=p046-t263 pages=46 -->
-05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités
+- **Titre** : 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1414,10 +1368,8 @@ La fonction « services rendus aux administrations de l’État et des collectiv
 
 #### ACTION (26,2 %)
 
-#### 06 – Soutien
-
 <!-- tableau id=p047-t172 pages=47 -->
-06 – Soutien
+- **Titre** : 06 – Soutien
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1480,10 +1432,8 @@ Le montant prévisionnel 2027 de ces dépenses s’élève à 12,28 M€ en AE e
 
 #### ACTION (9,0 %)
 
-#### 07 – Cour nationale du droit d'asile
-
 <!-- tableau id=p049-t172 pages=49 -->
-07 – Cour nationale du droit d'asile
+- **Titre** : 07 – Cour nationale du droit d'asile
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1514,10 +1464,8 @@ La Cour comprend, en dehors de son siège de Montreuil, 7 chambres territoriales
 
 #### ACTION (2,0 %)
 
-#### 08 – Tribunal du stationnement payant
-
 <!-- tableau id=p050-t172 pages=50 -->
-08 – Tribunal du stationnement payant
+- **Titre** : 08 – Tribunal du stationnement payant
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1611,7 +1559,7 @@ L’un des objectifs du CESE est de renforcer la prise en compte de ses travaux 
 #### 1.1 – Travaux consultatifs
 
 <!-- tableau id=p054-t628 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1641,7 +1589,7 @@ La cible de 25 % est maintenue sur l’ensemble de la période. Elle suppose de 
 #### 1.2 – Participation citoyenne
 
 <!-- tableau id=p055-t512 pages=55 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1682,7 +1630,7 @@ En parallèle, les prévisions de participation numérique sur la nouvelle plate
 #### 1.3 – Impact des travaux
 
 <!-- tableau id=p056-t305 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1724,7 +1672,7 @@ En parallèle, conformément à la mission confiée au CESE de promouvoir le dia
 #### 2.1 – Interagir avec les territoires et à l'international
 
 <!-- tableau id=p057-t423 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1774,7 +1722,7 @@ Conformément au décret tertiaire n° 2019-771, le CESE à l’obligation d’a
 #### 3.1 – Gestion environnementale du CESE
 
 <!-- tableau id=p058-t542 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1797,10 +1745,8 @@ Les objectifs du décret tertiaire sont -40 % de consommation d’énergie d’i
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p060-t267 pages=60 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1812,10 +1758,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 27 647 255 | 6 309 183 | 33 956 438 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p060-t420 pages=60 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1830,10 +1774,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 61 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p061-t236 pages=61 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1851,10 +1793,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 34 956 438 | 1 700 000 | 35 002 566 | 1 700 000 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p061-t549 pages=61 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1881,10 +1821,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p063-t254 pages=63 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1914,10 +1852,9 @@ Les dépenses des autres titres correspondent aux dépenses du titre 3. L’acti
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p064-t296 pages=64 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p064-t296 pages=64 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des mesures de périmètre pour 2027 (2) | Effet des mesures de transfert pour 2027 (3) | Effet des corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2026 sur 2027 | dont impact des schémas d'emplois 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1931,10 +1868,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Les corrections techniques permettent de corriger les erreurs d’arrondi et de prendre en compte certaines situations individuelles (notamment les promotions internes, les recrutements infra annuels et le passage en congé de longue durée)
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p064-t567 pages=64 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p064-t567 pages=64 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1951,10 +1887,9 @@ Les corrections techniques permettent de corriger les erreurs d’arrondi et de 
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p065-t193 pages=65 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p065-t193 pages=65 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois › 2026 sur 2027 | dont impact du schéma d'emplois › 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1962,17 +1897,17 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 152,59 | 152,00 | 0,00 | 0,00 | 1,03 | -1,62 | 0,00 | -1,62 |
 <!-- /tableau -->
 
-<!-- tableau id=p065-t298 pages=65 unite="(en ETP)" -->
+<!-- tableau id=p065-t298 pages=65 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2027 |
 | --- | --- | --- |
 | Administration centrale | -2,00 | 152,00 |
 | Total | -2,00 | 152,00 |
 <!-- /tableau -->
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p065-t439 pages=65 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -1981,10 +1916,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 152,00 |
 <!-- /tableau -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p065-t558 pages=65 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2026-2027 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -1996,10 +1929,8 @@ Un apprenti sera employé au cours de l’année scolaire 2026/2027, dans la dir
 <!-- p. 66 -->
 <!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
-##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p066-t149 pages=66 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaire s / effectifs gérés |  | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -2017,10 +1948,8 @@ L’indicateur est calculé sur la base du ratio entre le nombre de personnes ge
 
 - au numérateur, sont comptabilisés les effectifs « gérants » (8 ETP avant retraitement) de l’ensemble des personnels, sous et hors plafond d’emplois, intégralement ou partiellement gérés. Pour rendre compte dans le calcul des spécificités de la gestion des ressources humaines, un coefficient de 75,84 % correspondant aux seuls effectifs gérés inclus dans le plafond d’emplois a été appliqué aux effectifs « gérants ». Il convient de souligner que le Conseil économique, social et environnemental assure l’intégralité de la fonction paie, au-delà des opérations de pré liquidation de la paie. Le CESE a par ailleurs des fonctions élargies en matière de retraite. Le numérateur ainsi retraité pour les effectifs « gérants » à 6,07 ETP.
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p066-t602 pages=66 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2026 | PLF 2027 |
 | --- | --- | --- |
@@ -2044,10 +1973,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 149,75 k€ au titre du versement de l’allocation d’aides au retour à l’emploi pour 5 bénéficiaires (renouvellement des membres du cabinet à l’occasion du changement de mandature).
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p067-t207 pages=67 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p067-t207 pages=67 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -2087,10 +2015,8 @@ Les montants inscrits dans la ligne « Prestations sociales » de la rubrique «
 <!-- p. 68 -->
 <!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p068-t136 pages=68 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2105,10 +2031,8 @@ COÛTS ENTRÉE-SORTIE
 
 Aucune mesure catégorielle n’est prévue en 2027.
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p068-t405 pages=68 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2130,20 +2054,16 @@ La rubrique « autres » correspond à diverses dépenses d’action sociale (bo
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p069-t296 pages=69 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 7 603 012 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 7 632 551 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 7 660 695 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p069-t411 pages=69 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2155,10 +2075,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 6 355 311 7 614 567 0 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p069-t640 pages=69 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2172,10 +2090,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 #### ACTION (41,4 %)
 
-#### 04 – Travaux consultatifs
-
 <!-- tableau id=p070-t213 pages=70 -->
-04 – Travaux consultatifs
+- **Titre** : 04 – Travaux consultatifs
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2211,10 +2127,8 @@ Dans les enceintes multilatérales, le CESE poursuivra son engagement au sein de
 
 #### ACTION (58,6 %)
 
-#### 05 – Fonctions supports à l'institution
-
 <!-- tableau id=p071-t622 pages=71 -->
-05 – Fonctions supports à l'institution
+- **Titre** : 05 – Fonctions supports à l'institution
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2332,7 +2246,7 @@ Les juridictions financières tendent à renforcer leurs liens avec les citoyens
 #### 1.1 – Publication des rapports
 
 <!-- tableau id=p076-t518 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,7 +2292,7 @@ Cet objectif se réfère à l’une des quatre missions fondamentales de la Cour
 #### 2.1 – Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
 <!-- tableau id=p077-t560 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2411,7 +2325,7 @@ Entre 2027 et 2029, la cible du taux de mise en œuvre des recommandations formu
 #### 2.2 – Délais des travaux d'examen de la gestion
 
 <!-- tableau id=p078-t381 pages=78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2455,7 +2369,7 @@ La réalisation de cet objectif est mesurée par trois indicateurs :
 #### 3.1 – Nombre d'auditions au Parlement
 
 <!-- tableau id=p079-t346 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2482,7 +2396,7 @@ Pour 2027, la cible retenue (40 auditions) anticipe la diminution prévisible du
 #### 3.2 – Nombre de rapports établis par les CRTC
 
 <!-- tableau id=p080-t178 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2511,7 +2425,7 @@ Ainsi, afin de respecter la trajectoire des cibles définie en PAP, les CRC pour
 #### 3.3 – Avis rendus par le Haut-Conseil des Finances publiques
 
 <!-- tableau id=p080-t681 pages=80 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2550,7 +2464,7 @@ Les jugements rendus par cette chambre de la Cour des comptes peuvent être cont
 #### 4.1 – Suites données aux irrégularités
 
 <!-- tableau id=p081-t576 pages=81 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2583,10 +2497,8 @@ Pour les communications administratives, leur nombre devrait rester à un niveau
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p083-t267 pages=83 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2610,10 +2522,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 239 526 286 | 27 489 872 | 60 000 | 73 100 | 267 149 258 | 4 200 000 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p083-t558 pages=83 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2640,10 +2550,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 85 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p085-t236 pages=85 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2669,10 +2577,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 261 498 325 |  | 260 884 104 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p085-t625 pages=85-86 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2712,10 +2618,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p087-t254 pages=87 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2745,10 +2649,8 @@ La mise en œuvre le 1er mai 2026 du CGF, en rapprochant au sein d’une même s
 <!-- p. 88 -->
 <!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p088-t202 pages=88 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2757,10 +2659,8 @@ TRANSFERTS EN CRÉDITS
 | Transfert dans le cadre de la mise en place du CGF | ► 156 | -245 135 | -117 131 | -362 266 |  |  | -362 266 | -362 266 |
 <!-- /tableau -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p088-t339 pages=88 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -2773,10 +2673,9 @@ Ce transfert concerne cinq agents de catégorie B.
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p088-t552 pages=88 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p088-t552 pages=88 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des mesures de périmètre pour 2027 (2) | Effet des mesures de transfert pour 2027 (3) | Effet des corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2026 sur 2027 | dont impact des schémas d'emplois 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2790,10 +2689,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- p. 89 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p089-t166 pages=89 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p089-t166 pages=89 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2821,10 +2719,9 @@ Il est prévu 220 entrées au total en 2027 (hors promotions internes) dont 111 
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p090-t193 pages=90 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p090-t193 pages=90 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2026 | PLF 2027 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois 2026 sur 2027 | dont impact du schéma d'emplois 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2833,7 +2730,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 1 804,00 | 1 798,00 | -5,00 | 0,00 | 0,00 | -1,00 | -5,85 | \+4,85 |
 <!-- /tableau -->
 
-<!-- tableau id=p090-t312 pages=90 unite="(en ETP)" -->
+<!-- tableau id=p090-t312 pages=90 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2027 |
 | --- | --- | --- |
 | Administration centrale | -8,00 | 813,40 |
@@ -2843,10 +2742,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Les agents de la Cour des comptes figurent sur la ligne « Administration centrale » et ceux des chambres régionales et territoriales sur la ligne « Services régionaux ». En complémentarité avec les équipes locales, le secrétariat général de la Cour des comptes accompagne les chambres régionales et territoriales des comptes sur l’ensemble des fonctions d’appui aux contrôles, et porte une part prépondérante des dépenses qui y sont liées (outils numériques, fonction immobilière, gestion des ressources humaines, formation, documentation).
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p090-t530 pages=90 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -2864,10 +2761,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 <!-- p. 91 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p091-t136 pages=91 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2026-2027 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -2876,10 +2771,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Les juridictions financières vont accueillir 5 apprentis au cours de l’année scolaire 2026-2027 dont 2 ayant débuté leur apprentissage sur l’année scolaire 2025-2026 et 3 nouveaux apprentis.
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p091-t313 pages=91 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2026 | PLF 2027 |
 | --- | --- | --- |
@@ -2906,7 +2799,9 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 
 (en millions d'euros)
 
-<!-- tableau id=p092-t119 pages=91-92 unite="(en millions d'euros)" -->
+<!-- tableau id=p092-t119 pages=91-92 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
 | Socle Exécution 2026 retraitée | 179,48 |
@@ -2949,10 +2844,8 @@ Le GVT positif de l’ensemble des personnels des juridictions financières s’
 
 Le montant inscrit dans la ligne « Autres » de la rubrique « Autres variations des dépenses de personnel » porte sur la mise en œuvre du volet prévoyance de la protection sociale complémentaire des agents de la fonction publique de l’État prévu par le décret n° 2024-678 du 4 juillet 2024.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p092-t653 pages=92 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2967,10 +2860,8 @@ Les coûts moyens d’entrée et de sortie peuvent connaître des évolutions si
 <!-- p. 93 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p093-t188 pages=93 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2997,10 +2888,8 @@ L’action sociale mise en œuvre dans les juridictions financières couvre prin
 
 ##### COÛTS SYNTHÉTIQUES
 
-##### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p093-t537 pages=93-94 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3050,20 +2939,16 @@ Sur le programme 164, il est plus particulièrement prévu, pour la Cour des com
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p095-t296 pages=95 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 20 403 111 | 0 | 30 336 056 | 27 939 417 | 22 799 750 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p095-t411 pages=95 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3075,10 +2960,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 28 478 673 12 118 771 6 480 085 7 545 193
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p095-t640 pages=95 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3109,10 +2992,8 @@ Au 31 décembre 2027, les restes à payer prévisionnels s’élèveront à 26,1
 
 #### ACTION (20,3 %)
 
-#### 21 – Examen des comptes publics
-
 <!-- tableau id=p097-t213 pages=97 -->
-21 – Examen des comptes publics
+- **Titre** : 21 – Examen des comptes publics
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3140,10 +3021,8 @@ Par ailleurs, un fonds de concours (0,04 M€) est attendu dans le cadre de la c
 
 #### ACTION (7,7 %)
 
-#### 22 – Contrôle des finances publiques
-
 <!-- tableau id=p098-t172 pages=98 -->
-22 – Contrôle des finances publiques
+- **Titre** : 22 – Contrôle des finances publiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3165,10 +3044,8 @@ Pour leur part, les chambres régionales et territoriales des comptes rendent de
 
 #### ACTION (28,8 %)
 
-#### 23 – Contrôle des gestions publiques
-
 <!-- tableau id=p098-t646 pages=98 -->
-23 – Contrôle des gestions publiques
+- **Titre** : 23 – Contrôle des gestions publiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3191,10 +3068,8 @@ Par ailleurs, la Cour peut exercer sous certaines conditions des contrôles enve
 
 #### ACTION (16,2 %)
 
-#### 24 – Evaluation des politiques publiques
-
 <!-- tableau id=p099-t391 pages=99 -->
-24 – Evaluation des politiques publiques
+- **Titre** : 24 – Evaluation des politiques publiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3217,10 +3092,8 @@ Dans le cadre de leurs orientations stratégiques pluriannuelles de la programma
 
 #### ACTION (3,4 %)
 
-#### 25 – Information des citoyens
-
 <!-- tableau id=p100-t172 pages=100 -->
-25 – Information des citoyens
+- **Titre** : 25 – Information des citoyens
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3240,10 +3113,8 @@ L’action 25 recouvre l’activité de publication (pilotée par le rapporteur 
 
 #### ACTION (2,3 %)
 
-#### 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics
-
 <!-- tableau id=p100-t568 pages=100 -->
-26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics
+- **Titre** : 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3262,10 +3133,8 @@ La mise en jeu de la responsabilité des comptables et des gestionnaires publics
 
 #### ACTION (20,6 %)
 
-#### 27 – Pilotage et soutien des juridictions financières
-
 <!-- tableau id=p101-t210 pages=101 -->
-27 – Pilotage et soutien des juridictions financières
+- **Titre** : 27 – Pilotage et soutien des juridictions financières
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3298,7 +3167,7 @@ Les crédits de fonctionnement s’élèvent à 27,0 M€ en AE et 23,7 M€ en 
 <!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t154 pages=102 -->
-La prévision de consommation des crédits de fonctionnement inscrits sur cette action est la suivante :
+- **Titre** : La prévision de consommation des crédits de fonctionnement inscrits sur cette action est la suivante :
 
 |  | AE | CP | % en AE | % en CP |
 | --- | --- | --- | --- | --- |
@@ -3422,10 +3291,8 @@ Les crédits d’intervention inscrits sur l’action 27 s’élèvent pour 2027
 
 #### ACTION (0,6 %)
 
-#### 28 – Gouvernance des Finances publiques
-
 <!-- tableau id=p105-t210 pages=105 -->
-28 – Gouvernance des Finances publiques
+- **Titre** : 28 – Gouvernance des Finances publiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

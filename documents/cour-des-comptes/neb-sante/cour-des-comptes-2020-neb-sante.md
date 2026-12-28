@@ -169,10 +169,8 @@ Le montant des autorisations d’engagement (AE) de la mission est inférieur à
 <!-- p. 15 -->
 <!-- entete-page: MISSION SANTÉ 15 -->
 
-###### Tableau n° 1 : Budgétisation initiale de la mission Santé (CP, M€)
-
 <!-- tableau id=p015-t182 pages=15 -->
-Tableau n° 1 : Budgétisation initiale de la mission Santé (CP, M€)
+- **Titre** : Tableau n° 1 : Budgétisation initiale de la mission Santé (CP, M€)
 
 |  | LFI 2019 | Mesures de périmètre et de transfert | LFI 2020 |
 | --- | --- | --- | --- |
@@ -199,9 +197,9 @@ Tableau n° 1 : Budgétisation initiale de la mission Santé (CP, M€)
 | dont agence de santé de Wallis-et-Futuna | 37 | 0 | 44 |
 | › Modernisation de l'offre de soins | 3 | 2 | 5 |
 | Total mission Santé | 1 421 | -217 | 1 128 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Sources : LFI 2019 et 2020, documents de répartition initiale des crédits des programmes 183 et 204.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Sources : LFI 2019 et 2020, documents de répartition initiale des crédits des programmes 183 et 204.
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -276,28 +274,24 @@ En moindres dépenses, la réforme comprend des mesures de régulation et de lut
 
 Les économies en résultant ont été chiffrées à une nouvelle réduction de dépense de 60 M€, intervenant en sus de la réduction de 60 M€ déjà décomptée avant le dépôt du PLF. Le chiffrage des sous-jacents de ces 60 M€ n’est pas documenté.
 
-###### Tableau n° 2 : Impact en LFI 2020 de la réforme de l’AME
-
 <!-- tableau id=p020-t246 pages=20 -->
-Tableau n° 2 : Impact en LFI 2020 de la réforme de l’AME
+- **Titre** : Tableau n° 2 : Impact en LFI 2020 de la réforme de l’AME
 
 |  | Délai de carence PUMa | Mesures de périmètre | Mesures de périmètre › Réduction du maintien de droit | Régulation et lutte contre la fraude | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | AME de droit commun |  | 0 | \+ 15 M€ | - 60 M€ | - 45 M€ |
 | Soins urgents |  | \+ 20 M€ | \+ 10 M€ |  | \+30 M€ |
 | TOTAL |  | \+ 20 M€ | \+ 25 M€ | - 60 M€ | - 15 M€ |
-<!-- /tableau -->
 
-Source : DSS (-) économie / (+) coût.
+- **Source** : DSS (-) économie / (+) coût.
+<!-- /tableau -->
 
 En conséquence, les crédits du programme 183- Protection maladie ont été réduits de 15 M€ lors du vote de ces mesures. L’AME de droit commun a donc été dotée de 848 M€.
 
 Lors de la répartition initiale des crédits, 30 M€ ont été ajoutés à la dotation forfaitaire « soins urgents » de manière à maintenir stable la participation de l’assurance maladie à ce financement.
 
-###### Tableau n° 3 : Budgétisation initiale 2020 de l’AME de droit commun (en M€)
-
 <!-- tableau id=p020-t523 pages=20 -->
-Tableau n° 3 : Budgétisation initiale 2020 de l’AME de droit commun (en M€)
+- **Titre** : Tableau n° 3 : Budgétisation initiale 2020 de l’AME de droit commun (en M€)
 
 |  |  |
 | --- | --- |
@@ -306,9 +300,9 @@ Tableau n° 3 : Budgétisation initiale 2020 de l’AME de droit commun (en M€
 | Mesures de périmètre | \+ 15 |
 | Mesures d’économie en LFI | - 60 |
 | Prévision pour l’AME de droit commun en 2020 | 848 |
-<!-- /tableau -->
 
-Source : DSS, PLF et LFI
+- **Source** : DSS, PLF et LFI
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION SANTÉ 21 -->
@@ -341,19 +335,17 @@ Le programme 183 – Protection maladie a ainsi fait l’objet d’une mise en r
 <!-- p. 23 -->
 <!-- entete-page: MISSION SANTÉ 23 -->
 
-###### Tableau n° 4 : Gestion de la réserve du programme 183 (en €)
-
 <!-- tableau id=p023-t182 pages=23 -->
-Tableau n° 4 : Gestion de la réserve du programme 183 (en €)
+- **Titre** : Tableau n° 4 : Gestion de la réserve du programme 183 (en €)
 
 |  | AE | CP |
 | --- | --- | --- |
 | Mise en réserve initiale | 37 094 038 | 37 094 038 |
 | Dégel | 37 094 038 | 37 094 038 |
 | Montant de la réserve en fin de gestion | 0 | 0 |
-<!-- /tableau -->
 
-Source : DSS.
+- **Source** : DSS.
+<!-- /tableau -->
 
 La réserve de précaution a été répartie proportionnellement entre les BOP « AME », pour 36,8 M€, et « FIVA », pour 0,3 M€. Au sein du BOP « AME », la participation de l’État aux financement des soins urgents a été exemptée de mise en réserve en raison de sa nature forfaitaire, exemption compensée par un surcroît de mise en réserve sur les crédits d’AME de droit commun à hauteur de 2,1 M€. La réserve a été entièrement dégelée en gestion pour financer à due concurrence le dépassement des crédits alloués aux dépenses d’AME de droit commun. On notera que la réserve ne peut par elle-même avoir d’effet modérateur sur les dépenses d’AME, mais uniquement sur la part de ces dépenses remboursée par l’État, la part restante se traduisant par une dette de l’État à l’égard de l’assurance maladie.
 
@@ -364,10 +356,8 @@ S’agissant du programme 204 - Prévention, sécurité sanitaire et offre de so
 
 L’ensemble des crédits mis en réserve sur le programme 204 - Prévention, sécurité sanitaire et offre de soins a été dégelé en gestion.
 
-###### Tableau n° 5 : Gestion de la réserve du programme 204 (en €)
-
 <!-- tableau id=p024-t221 pages=24 -->
-Tableau n° 5 : Gestion de la réserve du programme 204 (en €)
+- **Titre** : Tableau n° 5 : Gestion de la réserve du programme 204 (en €)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -375,9 +365,9 @@ Tableau n° 5 : Gestion de la réserve du programme 204 (en €)
 | Dégel en gestion | 6 405 785 | 6 405 785 |
 | Crédits annulés en LFR | 0 | 0 |
 | Montant de la réserve en fin de gestion | 0 | 0 |
-<!-- /tableau -->
 
-Source : DGS/DGOS.
+- **Source** : DGS/DGOS.
+<!-- /tableau -->
 
 #### 1.2.2 La surconsommation du programme 204 masque une sous-consommation des crédits hors gestion de crise
 
@@ -403,10 +393,8 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Des crédits initiaux aux crédits consommés
-
 <!-- tableau id=p026-t170 pages=26 -->
-Tableau n° 6 : Des crédits initiaux aux crédits consommés
+- **Titre** : Tableau n° 6 : Des crédits initiaux aux crédits consommés
 
 | En € | Total mission Santé › AE | Total mission Santé › CP |
 | --- | --- | --- |
@@ -430,9 +418,9 @@ Tableau n° 6 : Des crédits initiaux aux crédits consommés
 | Annulation de crédits gelés ( d ) | 0 | 0 |
 | Crédits disponibles | 1 826 201 561 | 1 829 303 563 |
 | Crédits consommés | 1 765 998 420 | 1 724 034 087 |
-<!-- /tableau -->
 
-Source : DGS/DGOS et DSS.
+- **Source** : DGS/DGOS et DSS.
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION SANTÉ 27 -->
@@ -443,10 +431,8 @@ Source : DGS/DGOS et DSS.
 
 Concernant le programme 183 – Protection maladie, la prévision des dépenses d’AME de droit commun a été revue à la hausse en fin de gestion.  Dans le cadre du second compte-rendu de gestion (CRG2) du 15 septembre 2020, une prévision de dépense totale de 936,1 M€ a été présentée au CBCM. Il en résultait un besoin supplémentaire de financement pour un montant de 8,8 M€ après dégel de la réserve. Le dégel de l’ensemble des crédits portés en réserve sur le programme, soit 37,1 M€, a été prononcé au profit de l’AME de droit commun. S’y est ajouté une ouverture de 8,8 M€ de crédits en LFR4 du 30 novembre 2020.
 
-###### Tableau n° 7 : Mouvements en cours de gestion du programme 183 (en M€)
-
 <!-- tableau id=p027-t363 pages=27 -->
-Tableau n° 7 : Mouvements en cours de gestion du programme 183 (en M€)
+- **Titre** : Tableau n° 7 : Mouvements en cours de gestion du programme 183 (en M€)
 
 |  | Programme 183 › AE=CP |
 | --- | --- |
@@ -457,9 +443,9 @@ Tableau n° 7 : Mouvements en cours de gestion du programme 183 (en M€)
 | Réserve en fin de gestion | 0 |
 | Crédits disponibles | 936,1 |
 | Crédits consommés | 936,0 |
-<!-- /tableau -->
 
-Source : DSS.
+- **Source** : DSS.
+<!-- /tableau -->
 
 ###### 1.2.3.2 Une gestion mouvementée du programme 204
 
@@ -476,10 +462,8 @@ Un transfert a également été opéré à destination du programme 161 Sécurit
 
 La LFR4 a annulé 31,6 M€ d’AE et 32,3 M€ de CP non consommés.
 
-###### Tableau n° 8 : Mouvements en cours de gestion du programme 204 (en M€)
-
 <!-- tableau id=p028-t405 pages=28 -->
-Tableau n° 8 : Mouvements en cours de gestion du programme 204 (en M€)
+- **Titre** : Tableau n° 8 : Mouvements en cours de gestion du programme 204 (en M€)
 
 |  | Programme 204 › AE | Programme 204 › CP |
 | --- | --- | --- |
@@ -495,9 +479,9 @@ Tableau n° 8 : Mouvements en cours de gestion du programme 204 (en M€)
 | Réserve en fin de gestion | 0 | 0 |
 | Crédits disponibles | 890,1 | 893,2 |
 | Crédits consommés | 829,9 | 788,0 |
-<!-- /tableau -->
 
-Source : DGS/DGOS.
+- **Source** : DGS/DGOS.
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION SANTÉ 29 -->
@@ -534,9 +518,9 @@ o masques FFP2 et chirurgicaux pour 148 M€, incluant le transport aérien, o t
 | --- |
 | Graphique n° 5 : Répartition des dépenses du fonds de concours |
 | 1% 1% 1% 2% 0% Matériel médical 4% 3% Vaccins Transport et stockage Distrib. Masques 20% 48% Systèmes d'information Infrastructure logistique Prestations de conseil Recherche et enquêtes 20% Numéro vert Dotations Outre-Mers |
-<!-- /tableau -->
 
-Source : DGS, rapport de fin de gestion au 31 décembre 2020.
+- **Source** : DGS, rapport de fin de gestion au 31 décembre 2020.
+<!-- /tableau -->
 
 Plusieurs dépenses de crise exécutées par d’autres programmes ont été financées par les crédits du programme, mais ne sont pas retracées par le fonds de concours.
 
@@ -572,10 +556,8 @@ Au bilan, l’emploi du fonds de concours sur le P204 n’aura pas permis de tra
 
 Hors dépenses imputées sur le fonds de concours, la mission Santé présente une structure de dépense assez contrainte, avec 84 % de dépenses de guichet (AME de droit commun et soins urgents) et 6 % de subventions pour charge de service public (SCSP). Les dépenses de fonctionnement de la DGS et de la DGOS14 s’élèvent à seulement 12 M€, soit 1 % des dépenses de la mission hors fonds de concours, et les dépenses d’intervention discrétionnaires, qui recouvrent notamment les subventions aux associations, les dotations à l’ONIAM (notamment pour l’indemnisation des victimes de la Dépakine), à l’agence de santé de Wallis-et-Futuna, au FIVA et les dépenses d’AME hors AME de droit commun et soins urgents, à 97 M€, soit 9 % des dépenses hors fonds de concours.
 
-###### Tableau n° 9 : Répartition par type des dépenses de la mission Santé en CP (en M€, et en pourcentage du total), hors fonds de concours
-
 <!-- tableau id=p034-t455 pages=34 -->
-Tableau n° 9 : Répartition par type des dépenses de la mission Santé en CP (en M€, et en pourcentage du total), hors fonds de concours
+- **Titre** : Tableau n° 9 : Répartition par type des dépenses de la mission Santé en CP (en M€, et en pourcentage du total), hors fonds de concours
 
 |  |  |  |
 | --- | --- | --- |
@@ -595,10 +577,8 @@ Tableau n° 9 : Répartition par type des dépenses de la mission Santé en CP (
 <!-- p. 35 -->
 <!-- entete-page: MISSION SANTÉ 35 -->
 
-###### Tableau n° 10 : Évolution des dépenses de la mission en CP (en M€)
-
 <!-- tableau id=p035-t182 pages=35 -->
-Tableau n° 10 : Évolution des dépenses de la mission en CP (en M€)
+- **Titre** : Tableau n° 10 : Évolution des dépenses de la mission en CP (en M€)
 
 |  | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -607,19 +587,17 @@ Tableau n° 10 : Évolution des dépenses de la mission en CP (en M€)
 | Programme 204 | 437 | 427 | 408 | 788 |
 | Fonds de concours gestion de crise |  |  |  | 622 |
 | Autres dépenses |  |  |  | 166 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Chorus.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Chorus.
+<!-- /tableau -->
 
 La baisse de 11 M€ des dépenses d’intervention du programme 183 résulte pour l’essentiel de la diminution des dépenses d’AME de droit commun développée ci-dessous (-41 M € par rapport à 2019), et d’une augmentation de 30 M€ du forfait de couverture par l’État des dépenses de soins urgents prévue en LFI pour prendre en compte l’impact sur ces dépenses de la réforme de l’AME.
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Évolution des dépenses d’intervention du programme 183 en CP (en M€)
-
 <!-- tableau id=p036-t182 pages=36 -->
-Tableau n° 11 : Évolution des dépenses d’intervention du programme 183 en CP (en M€)
+- **Titre** : Tableau n° 11 : Évolution des dépenses d’intervention du programme 183 en CP (en M€)
 
 |  | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -631,19 +609,17 @@ Tableau n° 11 : Évolution des dépenses d’intervention du programme 183 en C
 | Dont FIVA | 7,4 | 7,8 | 7,8 | 7,7 |
 | Total AME | 803,9 | 903,3 | 939,5 | 928,4 |
 | Total | 811,2 | 911,1 | 947,2 | 936,0 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : DSS.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : DSS.
+<!-- /tableau -->
 
 Les dépenses du programme 204, hors fonds de concours, ont diminué de 242 M€. En effet, les dépenses de fonctionnement du programme ont diminué de 257 M€, du fait du transfert du financement de l’ANSP et de l’ANSM à l’Assurance maladie. À périmètre constant, ces dépenses ont augmenté de 6M€, du fait de la hausse de la SCSP de l’ANSES, conformément à la programmation.
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION SANTÉ 37 -->
 
-###### Tableau n° 12 : Évolution des dépenses de fonctionnement du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
-
 <!-- tableau id=p037-t194 pages=37 -->
-Tableau n° 12 : Évolution des dépenses de fonctionnement du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
+- **Titre** : Tableau n° 12 : Évolution des dépenses de fonctionnement du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
 
 |  | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -652,13 +628,11 @@ Tableau n° 12 : Évolution des dépenses de fonctionnement du programme 204 en 
 | Autre | 5,8 | 6,6 | 6,5 | 4,8 |
 | Total | 344,5 | 340,0 | 334,4 | 77,4 |
 
-* La hausse en 2017 des subventions pour charges de service public (SCSP) s’explique en partie par la requalification en SCSP de subventions comptabilisées en 2016 en dépenses d’intervention. Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : DGS/DGOS.
+- **Note** : * La hausse en 2017 des subventions pour charges de service public (SCSP) s’explique en partie par la requalification en SCSP de subventions comptabilisées en 2016 en dépenses d’intervention. Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : DGS/DGOS.
 <!-- /tableau -->
 
-###### Tableau n° 13 : Évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 en AE=CP (en M€)
-
 <!-- tableau id=p037-t423 pages=37 -->
-Tableau n° 13 : Évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 en AE=CP (en M€)
+- **Titre** : Tableau n° 13 : Évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 en AE=CP (en M€)
 
 |  | Exécution 2017 | Exécution 2018 | Exécution 2019 champ courant | Exécution 2019 champ constant | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -668,20 +642,17 @@ Tableau n° 13 : Évolution des subventions pour charges de service public des o
 | ANSES | 13,3 | 14,2 | 14,3 | 14,3 | 21,5 |
 | Total | 309,2* | 324,0* | 318,1* | 317,9* | 61,4* |
 
-* Ces chiffres diffèrent légèrement de ceux présentés dans le tableau n° 11, car 1) ce dernier inclut non seulement les SCSP mais aussi les autres subventions à des organismes contrôlés par l’État, et 2) sont ici présentés les seuls établissements rattachés en 2019 au programme 204, alors que le tableau n°11 inclut les SCSP de l’Agence de biomédecine et de l’École des hautes études en santé publique, dont le financement a été transféré en 2018 à l’assurance maladie. Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis.
+- **Note** : * Ces chiffres diffèrent légèrement de ceux présentés dans le tableau n° 11, car 1) ce dernier inclut non seulement les SCSP mais aussi les autres subventions à des organismes contrôlés par l’État, et 2) sont ici présentés les seuls établissements rattachés en 2019 au programme 204, alors que le tableau n°11 inclut les SCSP de l’Agence de biomédecine et de l’École des hautes études en santé publique, dont le financement a été transféré en 2018 à l’assurance maladie. Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis.
+- **Source** : DGS/DGOS.
 <!-- /tableau -->
-
-Source : DGS/DGOS.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
 Par ailleurs, les dépenses d’intervention du programme 204 sont en hausse de 16,3 M€, essentiellement du fait du versement de 5 M€ à la CNAM pour l’indemnisation des professionnels de santé libéraux atteints d’une maladie liée au coronavirus, et de la hausse des transferts à l’Oniam, pour 4 M€ pour le contentieux Dépakine et 2 M€ pour l’indemnisation des victimes de la vaccination de la grippe H1N1. S’y ajoutent 2 M€ transférés à l’Organisation mondiale de la santé pour la construction de son académie de santé à Lyon et le versement de 2 M€, soit 1 M€ de plus qu’en 2019 conformément au calendrier prévisionnel, pour la construction du nouveau centre international de recherche contre le cancer. Certaines dépenses ont par ailleurs été reportées du fait de la crise sanitaire, comme celles du projet PHARE, pour 2 M€. Les crédits exécutés au profit de l’agence de santé de Wallis-et-Futuna sont restés constants, s’élevant à 42,8 M€ contre 42,7 M€ en CP en 2019, du fait notamment de la réduction du nombre d’évacuations sanitaires et du retard de certaines dépenses du fait de la crise sanitaire (embauches de professionnels de santé, organisation de la Conférence territoriale de santé).
 
-###### Tableau n° 14 : Évolution des dépenses d’intervention du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
-
 <!-- tableau id=p038-t396 pages=38 -->
-Tableau n° 14 : Évolution des dépenses d’intervention du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
+- **Titre** : Tableau n° 14 : Évolution des dépenses d’intervention du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
 
 |  | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -692,7 +663,7 @@ Tableau n° 14 : Évolution des dépenses d’intervention du programme 204 en C
 | Modernisation de l’offre de soins | 21,1 | 2,7 | 3,2 | 1,3 |
 | Total | 92,3 | 86,7 | 73,2 | 89,5 |
 
-* La baisse en 2017 des dépenses au titre de la politique de santé publique mise en œuvre en administration centrale s’explique en partie par la requalification de subventions en subventions pour charges de service public (SCSP) comptabilisées en dépenses de fonctionnement. Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : DGS/DGOS.
+- **Note** : * La baisse en 2017 des dépenses au titre de la politique de santé publique mise en œuvre en administration centrale s’explique en partie par la requalification de subventions en subventions pour charges de service public (SCSP) comptabilisées en dépenses de fonctionnement. Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : DGS/DGOS.
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -702,26 +673,22 @@ Tableau n° 14 : Évolution des dépenses d’intervention du programme 204 en C
 
 La crise sanitaire a entraîné plusieurs mesures de sauvegarde des droits au profit des bénéficiaires de l’AME. L’obligation de dépôt physique d’une demande en CPAM ou en établissement de santé a été reportée. Une prolongation automatique de 3 mois a été mise en œuvre pour les personnes dont les droits à l’AME arrivaient à échéance entre 12 mars et le 31 juillet 2020, puis entre le 30 octobre et le 16 février 2021. Selon la DSS, il n’est pas possible de chiffrer l’effet de ces mesures en raison du nombre inconnu de renouvellements qui auraient été sollicités en situation normale.
 
-###### Tableau n° 15 : Nombre de bénéficiaires de l’AME sélectionnés en vue de la prolongation des droits
-
 <!-- tableau id=p039-t340 pages=39 -->
-Tableau n° 15 : Nombre de bénéficiaires de l’AME sélectionnés en vue de la prolongation des droits
+- **Titre** : Tableau n° 15 : Nombre de bénéficiaires de l’AME sélectionnés en vue de la prolongation des droits
 
 |  |  |
 | --- | --- |
 | 1er confinement (droits expirant entre le 12 mars et le 31 juillet 2020) | 192 667 |
 | Prolongation Guyane (droits expirant jusqu’au 30 octobre 2020) | 14 929 |
 | 2ème confinement (droits expirant entre le 30 octobre et le 16 février 2021) | 96 669 |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 En dépit de ces mesures et d’une activité de contrôle réduite, la consommation des soins dans le contexte de la crise sanitaire au cours de l’année 2020, telle que facturée à l’Etat par la CNAM, a subi une forte baisse de -5,6 % au total, que les tableaux suivants permettent de constater en global et par poste de dépense.
 
-###### Tableau n° 16 : Taux d’évolution des dépenses trimestrielles 2019/2020
-
 <!-- tableau id=p039-t592 pages=39 -->
-Tableau n° 16 : Taux d’évolution des dépenses trimestrielles 2019/2020
+- **Titre** : Tableau n° 16 : Taux d’évolution des dépenses trimestrielles 2019/2020
 
 |  |  |
 | --- | --- |
@@ -729,9 +696,9 @@ Tableau n° 16 : Taux d’évolution des dépenses trimestrielles 2019/2020
 | › 2e trimestre 2020 | -10,9 % |
 | › 3e trimestre 2020 | -0,6 % |
 | › 4e trimestre 2020 | 1,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DSS
+- **Source** : Cour des comptes d’après DSS
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -744,19 +711,17 @@ La grève du codage de l’APHP, qui a pris fin en janvier 2020 (et en mars dans
 
 Les dépenses d’AME de droit commun, exécutées à hauteur de 857 M€ après un abondement de 8,8 M€ en LFR4, ont permis de couvrir l’ensemble des facturations émises à ce titre par la CNAM, dont le total atteint 828 M€. Il en résulte un apurement de la dette de l’État à l’égard de l’Assurance maladie et la création d’une créance de l’État de 13,6 M€.
 
-###### Tableau n° 18 : Évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
-
 <!-- tableau id=p040-t417 pages=40 -->
-Tableau n° 18 : Évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
+- **Titre** : Tableau n° 18 : Évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart dépenses d’AME/crédits consommés | 5,7 | 12,5 | -1 | 38,3 | -13,7 | -20,8 | -29 |
 | Apurement | 0 | -57,3 | 0 | 0 | 0 | 0 | 0 |
 | Dette au 31/12 | 57,3 | 12,5 | 11,4 | 49,7 | 36,0 | 15,2 | -13,6 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis Source : DSS.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis Source : DSS.
+<!-- /tableau -->
 
 #### 1.3.4 La mission se maintient néanmoins sous le plafond de la LPFP en raison du statut du fonds de concours
 
@@ -767,10 +732,8 @@ Malgré leur progression, les dépenses de la mission s’établissent en 2020 �
 
 Le périmètre constant, en 2018, de la mission est apprécié en restaurant les 217 M€ sortis du périmètre en LFI 2020, à savoir en particulier les dotations de l’ANSP et de l’ANSM.
 
-###### Tableau n° 19 : Comparaison de l’exécution au plafond de dépenses de la LPFP 2018-2022 en CP (en M€)
-
 <!-- tableau id=p041-t250 pages=41 -->
-Tableau n° 19 : Comparaison de l’exécution au plafond de dépenses de la LPFP 2018-2022 en CP (en M€)
+- **Titre** : Tableau n° 19 : Comparaison de l’exécution au plafond de dépenses de la LPFP 2018-2022 en CP (en M€)
 
 |  |  |
 | --- | --- |
@@ -779,9 +742,9 @@ Tableau n° 19 : Comparaison de l’exécution au plafond de dépenses de la LPF
 | Fonds de concours et attribution de produits (c) | 700 |
 | Contribution de la mission au CAS pensions (d) | 0 |
 | Écart exécution LPFP (= a-b+c+d) | 299 |
-<!-- /tableau -->
 
-Source : DGS, DGOS, DSS.
+- **Source** : DGS, DGOS, DSS.
+<!-- /tableau -->
 
 ### 1.4 Des points de vigilance pour les exercices futurs
 
@@ -806,10 +769,8 @@ Une autre part des restes à payer porte sur le financement de la relocalisation
 
 Un report de crédits entre 2020 et 2021, du montant des restes à payer, va être demandé.
 
-###### Tableau n° 20 : Évolution des restes à payer au 31 décembre (en M€)
-
 <!-- tableau id=p042-t478 pages=42 -->
-Tableau n° 20 : Évolution des restes à payer au 31 décembre (en M€)
+- **Titre** : Tableau n° 20 : Évolution des restes à payer au 31 décembre (en M€)
 
 |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -818,9 +779,9 @@ Tableau n° 20 : Évolution des restes à payer au 31 décembre (en M€)
 | Dont financement de la relocalisation du Centre international de recherche sur le cancer (CIRC) | 5,3 | 5,0 | 4,0 | 2 |
 | Autres | 3,4 | 3,4 | 2,9 |  |
 | Programme 183 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : DGS/DGOS.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : DGS/DGOS.
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION SANTÉ 43 -->
@@ -942,17 +903,15 @@ Le compte financier pour 2020 de l’INCa établit son fonds de roulement au 31 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 21 : Évolution des dépenses de l’opérateur rattaché au programme 204 en CP (en M€)
-
 <!-- tableau id=p048-t182 pages=48 -->
-Tableau n° 21 : Évolution des dépenses de l’opérateur rattaché au programme 204 en CP (en M€)
+- **Titre** : Tableau n° 21 : Évolution des dépenses de l’opérateur rattaché au programme 204 en CP (en M€)
 
 |  | Exécution 2016 | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- |
 | INCA | 91 | 88 | 88 | 85 | 94 |
-<!-- /tableau -->
 
-Source : DGS/DGOS.
+- **Source** : DGS/DGOS.
+<!-- /tableau -->
 
 #### 2.1.3 Des effectifs stables et conformes à la prévision
 
@@ -960,18 +919,16 @@ En 2020, une réduction de 3 ETPT porte le plafond à 134 ETPT, effectifs réali
 
 Les effectifs hors plafond sont de 10 ETPT. Les personnels ont été recrutés en CDD à objet défini sur des programmes bénéficiant d’un cofinancement : Cancer-Info, recommandations, cohorte cancer, programmes européens. En outre, 5 ETPT ont été financés par des crédits fléchés : programme Tabado, recherche fonds addictions, recherche en pédiatrie financée par le MESRI, appel à projet prénéoplasie financé par l’INSERM.
 
-###### Tableau n° 22 : Évolution des emplois de l’opérateur dont le programme 204 est chef de file (en ETPT)
-
 <!-- tableau id=p048-t426 pages=48 -->
-Tableau n° 22 : Évolution des emplois de l’opérateur dont le programme 204 est chef de file (en ETPT)
+- **Titre** : Tableau n° 22 : Évolution des emplois de l’opérateur dont le programme 204 est chef de file (en ETPT)
 
 | INCA | Exécution 2018 | Exécution 2019 | Exécution 2020 |
 | --- | --- | --- | --- |
 | Emploi sous plafond | 135 | 134 | 134 |
 | Emplois hors plafond | 10,6 | 15 | 15 |
-<!-- /tableau -->
 
-Source : DGS/DGOS
+- **Source** : DGS/DGOS
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: MISSION SANTÉ 49 -->
@@ -991,10 +948,8 @@ Compte tenu des évolutions de périmètre de la mission, les dépenses des opé
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 23 : Montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2020
-
 <!-- tableau id=p050-t182 pages=50 -->
-Tableau n° 23 : Montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2020
+- **Titre** : Tableau n° 23 : Montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2020
 
 |  |  | Principales mesures | Montant |
 | --- | --- | --- | --- |
@@ -1004,17 +959,15 @@ Tableau n° 23 : Montants des changements de périmètre de la mission (en CP, e
 | 2017 | Transfert à l’Assurance maladie de la part de financement du fonds d’intervention régional assurée par l’État Transfert au programme 204 de la part de financement de l’ANSP assurée par l’Assurance maladie |  | -99 M€ |
 | 2018 | Transfert à l’Assurance maladie du financement de l’ABM et de l’EHESP |  | -22 M€ |
 | 2020 | Transfert à l’Assurance maladie du financement de l’ANSP et de l’ANSM Réforme de l’AME |  | -217 M€ |
-<!-- /tableau -->
 
-Source : notes d’exécution budgétaire de 2013 à 2019 et PLF 2020.
+- **Source** : notes d’exécution budgétaire de 2013 à 2019 et PLF 2020.
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: MISSION SANTÉ 51 -->
 
-###### Tableau n° 24 : Dépenses fiscales du programme 204 depuis 2012 (en M€)
-
 <!-- tableau id=p051-t201 pages=51-52 -->
-Tableau n° 24 : Dépenses fiscales du programme 204 depuis 2012 (en M€)
+- **Titre** : Tableau n° 24 : Dépenses fiscales du programme 204 depuis 2012 (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1040,10 +993,8 @@ Note : l’évaluation du coût du taux de 2,10 % de TVA applicable aux médicam
 <!-- p. 53 -->
 <!-- entete-page: MISSION SANTÉ 53 -->
 
-###### Tableau n° 25 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
-
 <!-- tableau id=p053-t194 pages=53 -->
-Tableau n° 25 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
+- **Titre** : Tableau n° 25 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1052,9 +1003,9 @@ Tableau n° 25 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
 | Déduction de l'actif successoral des rentes ou indemnités versées ou dues en réparation de dommages corporels liés à un accident ou une maladie | nc | nc | nc | nc | nc | nc | nc | nc | nc |
 | Réserve spéciale de solvabilité constituée par les mutuelles et unions régies par le Code de la mutualité et les institutions de prévoyance régies par les dispositions du Code de la sécurité sociale ou du Code rural à hauteur d'une fraction dégressive de leur résultat imposable des exercices ouverts entre 2009 et 2013 (IS) | - | 180 | 130 | - | - | - | - | - | - |
 | Total du programme 183 | 357 | 558 | 511 | 385 | 384 | 390 | 422 | 472 | 487 |
-<!-- /tableau -->
 
-Source : PAP.
+- **Source** : PAP.
+<!-- /tableau -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
@@ -1089,10 +1040,8 @@ Recommandation n° 2. (DSS, DGS, DLF, DB) Procéder à la revue des dépenses fi
 
 Les résultats 2020 des indicateurs de performance, publiés dans le PAP 2021, traduisent l’impact du premier confinement et de la crise sanitaire sur l’activité des administrations. Plusieurs sont ainsi en moindre réalisation, présentés dans le tableau ci-dessous.
 
-###### Tableau n° 26 : Indicateurs de la mission affectés par la crise
-
 <!-- tableau id=p056-t286 pages=56 -->
-Tableau n° 26 : Indicateurs de la mission affectés par la crise
+- **Titre** : Tableau n° 26 : Indicateurs de la mission affectés par la crise
 
 | Délai d’instruction des demandes d’AME | Cible 2020 › 20 jours | Réalisé 2020 › 33 jours |
 | --- | --- | --- |
@@ -1100,9 +1049,9 @@ Tableau n° 26 : Indicateurs de la mission affectés par la crise
 | › Décisions du FIVA présentées en 6 mois | 85% | 60% |
 | › Offres du FIVA payées en 2 mois | 95% | 85% |
 | › Couverture vaccinale contre la grippe des 65 ans et plus | 60% | 52% |
-<!-- /tableau -->
 
-Source : PAP 2021
+- **Source** : PAP 2021
+<!-- /tableau -->
 
 Les indicateurs de performance de la mission n’ont pas fait l’objet d’évolutions majeures en 2020. Ils continuent de porter de manière prépondérante sur la gestion et les moyens. Ils ne permettent donc d’apprécier que partiellement l’efficacité des politiques publiques portées par la mission et la pertinence des moyens financiers qui leur sont affectés.
 
@@ -1132,10 +1081,8 @@ Rapport public annuel 2017, Tome I. L'indemnisation amiable des victimes d'accid
 
 MISSION SANTÉ 59
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p059-t179 pages=59 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration |  | Appréciation par la Cour du degré de mise en œuvre* › Analyse de la Cour |
 | --- | --- | --- | --- | --- |
@@ -1145,7 +1092,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 60 -->
 
 <!-- tableau id=p060-t153 pages=60 -->
-60 COUR DES COMPTES
+- **Titre** : 60 COUR DES COMPTES
 
 |  |  | La progression significative de la dotation atteste de la volonté des pouvoirs publics de conforter l’action et les moyens de l’Agence pour répondre au mieux aux besoins de santé de la population de Wallis et Futuna, territoire français le plus éloigné de la Métropole (22 000 km). |  |
 | --- | --- | --- | --- |

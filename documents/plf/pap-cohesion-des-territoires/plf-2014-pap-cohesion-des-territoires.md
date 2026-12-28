@@ -108,10 +108,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### ÉGALITÉ DES TERRITOIRES, LOGEMENT ET VILLE
-
 <!-- tableau id=p007-t331 pages=7 -->
-ÉGALITÉ DES TERRITOIRES, LOGEMENT ET VILLE
+- **Titre** : ÉGALITÉ DES TERRITOIRES, LOGEMENT ET VILLE
 
 |  |  |
 | --- | --- |
@@ -137,32 +135,30 @@ La modernisation du dispositif d’hébergement/accès au logement s’appuiera 
 
 ### ÉVOLUTION DES CRÉDITS POUR 2014
 
-### RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
-
-<!-- tableau id=p009-t639 pages=9 unite="(en millions d’euros)" -->
-RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+<!-- tableau id=p009-t639 pages=9 -->
+- **Titre** : RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2013 (*) | LPFP 2014 (*) | LPFP 2015 (*) |
 | --- | --- | --- | --- |
 | Plafond des crédits de paiement | 7 770 | 7 729 | 7 726 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Égalité des territoires, logement et ville Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
-### PLAFONDS DE LA MISSION
-
-<!-- tableau id=p010-t147 pages=10 unite="(en millions d’euros)" -->
-PLAFONDS DE LA MISSION
+<!-- tableau id=p010-t147 pages=10 -->
+- **Titre** : PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | PLF 2014 au format LPFP (1) (*) | PLF 2014 (*) | PLF 2014 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement |  | 8 028 | 8 256 |
 | Plafond des crédits de paiement | 7 864 | 7 844 | 8 072 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
 (1) Ce montant correspond aux autorisations de crédits pour 2014 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques.
@@ -210,10 +206,8 @@ Sauf dans son volet « rénovation urbaine » qui ne peut à lui seul traiter l�
 
 ### OBJECTIF : Améliorer la qualité et l’efficience de l’offre de services pour les personnes les plus vulnérables
 
-### Indicateur 177-1.2 : Proportion des demandes adressées aux SIAO qui débouchent sur un hébergement ou un logement
-
 <!-- tableau id=p011-t644 pages=11 -->
-Indicateur 177-1.2 : Proportion des demandes adressées aux SIAO qui débouchent sur un hébergement ou un logement
+- **Titre** : Indicateur 177-1.2 : Proportion des demandes adressées aux SIAO qui débouchent sur un hébergement ou un logement
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 177) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -239,10 +233,8 @@ Indicateur 109-1.1 : Taux d’effort net moyen des ménages en locatif (avec cha
 
 ### OBJECTIF : Satisfaire dans les meilleurs délais la demande de logements locatifs, en particulier dans les zones tendues
 
-### Indicateur 135-1.1 : Fluidité du parc de logements sociaux
-
 <!-- tableau id=p012-t368 pages=12 -->
-Indicateur 135-1.1 : Fluidité du parc de logements sociaux
+- **Titre** : Indicateur 135-1.1 : Fluidité du parc de logements sociaux
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 135) › 1.1.1 - Pression de la demande sur le logement social | Unité | Prévision 2014 s. o. |
 | --- | --- | --- |
@@ -259,10 +251,8 @@ Indicateur 135-1.1 : Fluidité du parc de logements sociaux
 
 ### OBJECTIF : Optimiser l’utilisation des fonds dédiés au programme, capitaliser les expériences et diffuser l’information.
 
-### Indicateur 147-3.1 : Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales).
-
 <!-- tableau id=p012-t629 pages=12 -->
-Indicateur 147-3.1 : Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales).
+- **Titre** : Indicateur 147-3.1 : Part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales).
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 147) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -437,7 +427,7 @@ La stratégie de prévention de l’exclusion et d’insertion des personnes vul
 ### INDICATEUR 1.1 : Part des personnes sortant de CHRS qui accèdent à un logement ou à un emploi
 
 <!-- tableau id=p020-t464 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,7 +492,7 @@ Les prévisions pour les années 2013, 2014 et 2015 ont dû être réévaluées 
 ### INDICATEUR 1.3 : Proportion de places en maison relais par rapport au nombre de places d’hébergement (HI + HS + HU)
 
 <!-- tableau id=p022-t491 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -531,7 +521,7 @@ Les cibles sont fixées en tenant compte des objectifs de créations significati
 ### INDICATEUR 1.4 : Suivi de la contractualisation entre les opérateurs locaux et l’État
 
 <!-- tableau id=p023-t293 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -553,7 +543,7 @@ Un contrat peut donc concerner une ou plusieurs activités, certaines financées
 ### INDICATEUR 1.5 : Écart type des coûts moyens régionaux d’une place en CHRS
 
 <!-- tableau id=p024-t248 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,10 +579,8 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t254 pages=25 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -602,10 +590,8 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 | Total |  | 200 000 | 1 313 068 421 | 1 313 268 421 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t413 pages=25 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -620,10 +606,8 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t255 pages=26 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -634,10 +618,8 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 | Total |  | 200 000 | 1 223 188 614 | 1 223 388 614 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t426 pages=26 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -651,10 +633,8 @@ La cible a été déterminée par l’application d’une baisse linéaire de l�
 <!-- p. 27 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 177 Prévention de l’exclusion et insertion des personnes vulnérables 27 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p027-t237 pages=27 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -675,10 +655,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2014 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2014. L'impact des dispositions fiscales de ce dernier sur les recettes 2014 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p028-t342 pages=28 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p028-t342 pages=28 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -690,10 +669,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 | Coût total des dépenses fiscales2 |  | 45 | 45 | 45 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (10)
-
-<!-- tableau id=p028-t514 pages=28-29 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (10)
+<!-- tableau id=p028-t514 pages=28-29 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (10)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -765,10 +743,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (10)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p030-t221 pages=30 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -783,10 +759,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (10)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p031-t196 pages=31 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
@@ -835,10 +809,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 1 313 268 421 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p031-t529 pages=31 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -855,7 +827,7 @@ La budgétisation du programme 177 est établie en AE = CP.
 ### ACTION n° 11 Prévention de l’exclusion
 
 <!-- tableau id=p032-t213 pages=32 -->
-4,2 %
+- **Titre** : 4,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -876,10 +848,8 @@ Ces crédits permettent également d’apporter un soutien financier aux têtes 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2014 Prévention de l’exclusion et insertion des personnes vulnérables JUSTIFICATION AU PREMIER EURO Programme n° 177 33 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t149 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -911,7 +881,7 @@ Les dispositifs financés par cette action se décomposent comme suit : Les allo
 - Une partie des crédits permet en outre d’apporter un soutien financier aux têtes de réseaux associatifs intervenant en faveur des gens du voyage, dans le cadre d’interventions sociales ou de la lutte contre les exclusions. Ces crédits permettent également le soutien au niveau déconcentré d‘initiatives associatives locales qui ont notamment pour objectif de lutter contre l’exclusion de la population des gens du voyage, en favorisant l’accès aux droits, la préscolarisation et la scolarisation des enfants, la médiation, la formation des intervenants ou l’orientation de ces publics vers des formations adaptées. ACTION n° 12 Hébergement et logement adapté
 
 <!-- tableau id=p034-t253 pages=34 -->
-94,6 %
+- **Titre** : 94,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1067,7 +1037,7 @@ En 2014, le montant prévu pour l’AGLS est de 15 M€. Cette hausse des crédi
 - L’accompagnement vers et dans le logement (AVDL) : 4 M€ Expérimenté dans le cadre du plan de relance de l’économie pour être généralisé en 2011, ce dispositif vise à assurer une meilleure prise en charge des personnes pour accéder directement au logement et éviter ainsi des passages en hébergement. Il a pour but de favoriser les sorties réussies des structures d’hébergement et de logement temporaire vers le logement, de proposer un accompagnement adapté aux ménages sortant d’une situation de rue pour accéder au logement (en particulier pour les ménages logés en hôtel au cours de la période hivernale et devant être logés à l’issue de cette période transitoire), ainsi que de prévenir les expulsions notamment par le développement des commissions de surendettement. Ces crédits doivent avoir un effet levier pour mobiliser les bailleurs sociaux et les collectivités locales, en particulier les départements, qui sont chargés du fonds de solidarité logement (FSL). Pour 2014, les crédits programmés sur ce dispositif s’élèvent à 4 M€. Ces crédits, conjugués aux crédits issus du Fonds national d’accompagnement vers et dans le logement (FNAVDL), permettront d’étoffer les mesures d’accompagnement vers et dans le logement, conformément aux orientations du Plan pluriannuel de lutte contre la pauvreté, et ainsi de favoriser une meilleure articulation des dispositifs existants et de consolider une politique globale d’accompagnement favorisant l’insertion et le maintien dans le logement. C’est à ce titre qu’a été décidé l'élargissement du périmètre des actions pouvant être financées par le FNAVDL (loi n°2012-1509 du 29 décembre 2012 de finances 2013, art. 105), fonds initialement destiné à financer des actions d'accompagnement et de gestion locative adaptée favorisant le relogement des ménages bénéficiaires du droit au logement opposable (DALO). Cet élargissement permettra le financement d’actions à destination de personnes ou de familles non bénéficiaires du DALO, qui éprouvent des difficultés d'accès à un logement indépendant, afin de soutenir leur installation et prévenir ou gérer les éventuels incidents de parcours (conformément à la circulaire n° DGCS/DGALN/DHUP/2013/260 du 25 juin 2013 relative à la gestion du FNAVDL 2013 - modalités transitoires - qui organise, pour 2013, le cadre de gestion opérationnelle des crédits du FNAVDL pour les publics non bénéficiaires du DALO). ACTION n° 14 Conduite et animation des politiques de l’hébergement et de l’inclusion sociale
 
 <!-- tableau id=p041-t635 pages=41 -->
-1,2 %
+- **Titre** : 1,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1158,10 +1128,9 @@ associative
 
 14- Conduite et animation des politiques de l’hébergement et de l’inclusion sociale
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p044-t520 pages=44 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p044-t520 pages=44 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1170,10 +1139,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 14 - Conduite et animation des politiques de l’hébergement et de l’inclusion sociale | 15 880 |  | \+5 239 | 21 119 | \+33 % |
 | Total | 1 313 268 |  | \+43 109 | 1 356 378 | \+3,3 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p044-t662 pages=44 unite="(en milliers d’euros)" -->
+<!-- tableau id=p044-t662 pages=44 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -43 109 |
@@ -1186,10 +1157,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p045-t178 pages=45 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -1363,7 +1332,7 @@ L’État est un acteur majeur du droit au logement aux côtés des collectivit�
 ### INDICATEUR 2.1 : Part des personnes logées dans l’année dans le parc social et provenant d’un centre d’hébergement
 
 <!-- tableau id=p051-t410 pages=51 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1388,7 +1357,7 @@ L'organisation de collecte et de diffusion de l’information en matière de log
 ### INDICATEUR 3.1 : Taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
 
 <!-- tableau id=p052-t401 pages=52 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1412,10 +1381,8 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t254 pages=53 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -1425,10 +1392,8 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 | Total |  | 5 065 683 259 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t413 pages=53 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -1443,10 +1408,8 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t255 pages=54 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
@@ -1456,10 +1419,8 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 | Total |  | 4 892 947 897 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t413 pages=54 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
@@ -1472,10 +1433,8 @@ L'introduction, à compter de l'année 2012, d'un indicateur de performance dans
 <!-- p. 55 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 109 Aide à l’accès au logement 55 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p055-t237 pages=55 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1495,10 +1454,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2014 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2014. L'impact des dispositions fiscales de ce dernier sur les recettes 2014 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p056-t310 pages=56 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p056-t310 pages=56 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1515,10 +1473,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 | Coût total des dépenses fiscales5 |  | 61 | 65 | 65 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (1)
-
-<!-- tableau id=p056-t549 pages=56 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+<!-- tableau id=p056-t549 pages=56 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1537,10 +1494,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p057-t221 pages=57 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1571,20 +1526,16 @@ Le programme 109 porte les crédits destinés au financement des aides personnel
 <!-- p. 58 -->
 <!-- entete-page: 58 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p058-t170 pages=58 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 |  |  | 4 892 952 897 | 4 892 952 897 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p058-t311 pages=58 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -1597,10 +1548,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 5 065 683 259 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p058-t533 pages=58 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -1615,7 +1564,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 ### ACTION n° 01 Aides personnelles
 
 <!-- tableau id=p059-t213 pages=59 -->
-99,7 %
+- **Titre** : 99,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1656,7 +1605,7 @@ Les aides personnelles au logement sont versées mensuellement aux bénéficiair
 <!-- /tableau -->
 
 <!-- tableau id=p060-t377 pages=60 -->
-Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2012
+- **Titre** : Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2012
 
 |  | Bénéficiaires (en milliers) |
 | --- | --- |
@@ -1667,7 +1616,7 @@ Tableau 2 : bénéficiaires des aides personnelles au logement au 31/12/2012
 <!-- /tableau -->
 
 <!-- tableau id=p060-t507 pages=60 -->
-Tableau 3 : montants moyens mensuels des aides versées en décembre 2012
+- **Titre** : Tableau 3 : montants moyens mensuels des aides versées en décembre 2012
 
 | En € | Montant moyen en locatif | Montant moyen en accession |
 | --- | --- | --- |
@@ -1676,10 +1625,8 @@ Tableau 3 : montants moyens mensuels des aides versées en décembre 2012
 | APL | 252 | 176 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t630 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1743,7 +1690,7 @@ Les prévisions de recettes du FNAL tiennent compte :
 <!-- entete-page: 62 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p062-t139 pages=62 -->
-Les modalités d’équilibre du FNAL pour 2014 sont détaillées dans le tableau ci-après :
+- **Titre** : Les modalités d’équilibre du FNAL pour 2014 sont détaillées dans le tableau ci-après :
 
 |  | En M€ |
 | --- | --- |
@@ -1762,7 +1709,7 @@ Les modalités d’équilibre du FNAL pour 2014 sont détaillées dans le tablea
 ### ACTION n° 02 Information relative au logement et accompagnement des publics en difficulté
 
 <!-- tableau id=p062-t406 pages=62 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1799,7 +1746,7 @@ L’État apporte, chaque année, son soutien financier à environ 30 fédérati
 ### ACTION n° 03 Garantie des risques locatifs
 
 <!-- tableau id=p064-t159 pages=64 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1905,10 +1852,9 @@ ET DES RESSOURCES HUMAINES
 
 P309 Entretien des bâtiments de l’Etat
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p066-t632 pages=66 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p066-t632 pages=66 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1917,13 +1863,15 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 03 - Garantie des risques locatifs | 9 000 |  |  | 9 000 | 0 % |
 | Total | 5 065 683 |  | \+55 983 | 5 121 666 | \+1,1 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 109 Aide à l’accès au logement 67 -->
 
-<!-- tableau id=p067-t123 pages=67 unite="(en milliers d’euros)" -->
+<!-- tableau id=p067-t123 pages=67 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -55 983 |
@@ -1941,10 +1889,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p067-t379 pages=67 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -2119,7 +2065,7 @@ En ce qui concerne le sous-indicateur sur la pression de la demande, comme prév
 ### INDICATEUR 1.2 : Pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone
 
 <!-- tableau id=p076-t160 pages=76 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2140,7 +2086,7 @@ Après le renforcement très sensible du recentrage de la production de logement
 ### INDICATEUR 1.3 : Part des personnes auxquelles une offre de logement adaptée a été faite dans le cadre de la mise en oeuvre du droit au logement opposable (en année civile)
 
 <!-- tableau id=p076-t680 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2176,7 +2122,7 @@ L’article 55 de la loi n° 2000-1208 du 13 décembre 2000 relative à la solid
 ### INDICATEUR 2.1 : Atteinte des objectifs de production de logements sociaux (LLS) dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (loi SRU)
 
 <!-- tableau id=p079-t172 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2218,7 +2164,7 @@ La lutte contre l’habitat indigne et le redressement des copropriétés dégra
 ### INDICATEUR 3.1 : Taux de logements aidés par l’Anah en fonction des principales priorités
 
 <!-- tableau id=p081-t196 pages=81 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,7 +2193,7 @@ Les adaptations décidées en 2011 et 2013 du régime d’aides mis en œuvre pa
 ### INDICATEUR 3.2 : Pourcentage des subventions accordées par l’Anah en fonction des principales priorités
 
 <!-- tableau id=p083-t148 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2279,7 +2225,7 @@ Cet objectif vise à rendre compte de la politique menée en matière d’access
 ### INDICATEUR 4.1 : Part des ménages primo-accédants sur le total des accédants
 
 <!-- tableau id=p085-t148 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2299,7 +2245,7 @@ La cible à 75 % correspond à un objectif politique défini en 2011 au moment d
 ### INDICATEUR 4.2 : Pourcentage des bénéficiaires du PTZ+ par catégorie de revenus
 
 <!-- tableau id=p085-t485 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2325,7 +2271,7 @@ Promouvoir le développement durable devient aujourd’hui un objectif majeur à
 ### INDICATEUR 5.1 : Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements
 
 <!-- tableau id=p086-t656 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2360,7 +2306,7 @@ La maîtrise du développement urbain repose en premier lieu sur les documents d
 ### INDICATEUR 6.1 : Indice de maîtrise spatiale du développement urbain
 
 <!-- tableau id=p088-t148 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,7 +2324,7 @@ Cet indicateur rend compte de l’action de l’État pour veiller à ce que l�
 ### INDICATEUR 6.2 : Taux de pénétration de la planification dans les territoires urbains dont ceux concernés par une façade littorale
 
 <!-- tableau id=p088-t542 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2409,7 +2355,7 @@ Tous deux complémentaires, ces sous-indicateurs mesurent le taux de couverture 
 ### INDICATEUR 6.3 : Capacité d’accueil salariés et habitants sur les pôles de développement urbain d’intérêt national
 
 <!-- tableau id=p091-t160 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2441,7 +2387,7 @@ Conformément aux dispositions actuelles des articles L. 422-1 et L. 422-2 du co
 ### INDICATEUR 7.1 : Qualité du travail des services de l’Etat dans la mise en oeuvre du droit des sols
 
 <!-- tableau id=p092-t363 pages=92 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2477,10 +2423,8 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p094-t254 pages=94 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2494,10 +2438,8 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 | Total |  | 75 716 121 | 4 965 510 | 499 260 000 | 579 941 631 | 8 260 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p094-t471 pages=94 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2516,10 +2458,8 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p095-t255 pages=95 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2533,10 +2473,8 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 | Total |  | 65 924 063 | 5 309 654 | 555 667 000 | 626 900 717 | 21 960 000 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p095-t472 pages=95 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2553,10 +2491,8 @@ Sur l’ensemble du territoire, les services instructeurs de l’État maintienn
 <!-- p. 96 -->
 <!-- entete-page: 96 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p096-t237 pages=96 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -2583,10 +2519,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2014 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2014. L'impact des dispositions fiscales de ce dernier sur les recettes 2014 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (42)
-
-<!-- tableau id=p097-t342 pages=97-102 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (42)
+<!-- tableau id=p097-t342 pages=97-102 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (42)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -2827,10 +2762,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (42)
 <!-- p. 102 -->
 <!-- entete-page: 102 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (2)
-
-<!-- tableau id=p102-t510 pages=102 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
+<!-- tableau id=p102-t510 pages=102 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -2850,10 +2784,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- p. 103 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 135 Urbanisme, territoires et amélioration de l’habitat 103 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p103-t137 pages=103 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p103-t137 pages=103 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -2890,10 +2823,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p104-t221 pages=104 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2916,10 +2847,8 @@ Les crédits inscrits au programme 135 diminuent par rapport à la LFI 2013, sur
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p105-t196 pages=105 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
@@ -2966,10 +2895,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 588 130 131 488 533 334 443 600 000 1 104 728 778
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p105-t529 pages=105 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -2992,7 +2919,7 @@ L’essentiel des autres crédits (moyens de fonctionnement notamment) font en r
 ### ACTION n° 01 Construction locative et amélioration du parc
 
 <!-- tableau id=p106-t213 pages=106 -->
-78,5 %
+- **Titre** : 78,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3032,10 +2959,8 @@ La loi n° 2000-614 du 5 juillet 2000 relative à l'accueil et à l'habitat des 
 <!-- p. 108 -->
 <!-- entete-page: 108 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p108-t149 pages=108 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3108,7 +3033,7 @@ Sur les 5 M€ d’AE prévus pour 2014, 1,5 M€ d’engagements (soit 30 %) de
 ### ACTION n° 02 Soutien à l’accession à la propriété
 
 <!-- tableau id=p110-t315 pages=110 -->
-0,7 %
+- **Titre** : 0,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3148,7 +3073,7 @@ L’État verse à la Société de gestion du fonds de garantie de l'accession s
 La dotation prévue en 2014 pour ces commissions de gestion de la SGFGAS s’élève à 4,1 M€ en AE = CP. Les efforts de rationalisation entrepris par la SGFGAS devront ainsi être poursuivis afin de répondre aux nouveaux besoins liés au traitement des indus des PTZ et des éco-PTZ ainsi qu’à la mise en œuvre de l’éco-PTZ pour les syndicats de copropriétaires. ACTION n° 03 Lutte contre l’habitat indigne
 
 <!-- tableau id=p111-t525 pages=111 -->
-1,1 %
+- **Titre** : 1,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3161,10 +3086,8 @@ L’habitat indigne recouvre, selon les termes de la loi n° 2009-323 du 25 mars
 <!-- p. 112 -->
 <!-- entete-page: 112 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p112-t149 pages=112 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3189,7 +3112,7 @@ En matière de lutte contre l’insalubrité, la durée moyenne d’hébergement
 <!-- entete-page: PLF 2014 Urbanisme, territoires et amélioration de l’habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 113 -->
 
 <!-- tableau id=p113-t143 pages=113 -->
-Le tableau suivant récapitule les objectifs et coûts prévisionnels en AE=CP pour 2013 :
+- **Titre** : Le tableau suivant récapitule les objectifs et coûts prévisionnels en AE=CP pour 2013 :
 
 | Lutte contre l’habitat indigne | Total (en M€) |
 | --- | --- |
@@ -3203,7 +3126,7 @@ Le tableau suivant récapitule les objectifs et coûts prévisionnels en AE=CP p
 S’agissant dans la plupart des cas de travaux prescrits aux frais des propriétaires défaillants, ces dépenses donnent lieu à l’émission d’un titre de perception prévoyant le rétablissement des crédits au programme. ACTION n° 04 Réglementation, politique technique et qualité de la construction
 
 <!-- tableau id=p113-t336 pages=113 -->
-8,8 %
+- **Titre** : 8,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3288,7 +3211,7 @@ Un financement sera également accordé à un centre de traitement national char
 L’article 3 du projet de loi pour l’accès au logement et un urbanisme rénové consacre ces observatoires locaux des loyers. ACTION n° 05 Soutien
 
 <!-- tableau id=p115-t525 pages=115 -->
-2,9 %
+- **Titre** : 2,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3311,10 +3234,8 @@ Cette action regroupe les crédits budgétaires qui concourent globalement à la
 <!-- p. 116 -->
 <!-- entete-page: 116 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p116-t149 pages=116 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3370,7 +3291,7 @@ France, devrait faire l'objet d'investissements complémentaires pour permettre 
 - le système ORTHI, de repérage et de traitement de l'habitat indigne, actuellement en cours d'expérimentation dans une dizaine de départements devrait faire l'objet d'investissements complémentaires pour permettre son déploiement national. En matière d’urbanisme, les systèmes d’information de la DGALN ont fait l’objet d’investissements les années précédentes pour assurer le développement d’un système de suivi des documents de planification (le SudocuH) d’une part, et mettre en place la réforme de la fiscalité des taxes d’urbanisme et le raccordement à l’interface CHORUS-RECETTES d’autre part. Des chantiers liés à la modernisation ont par ailleurs été engagés. Il convient de poursuivre les investissements liés à ces systèmes d’information. En termes de modernisation et de numérisation, il est nécessaire de poursuivre les investissements de numérisation des Servitudes d’utilité publique (SUP) et des cartes communales ainsi que les Plans locaux de l’urbanisme (PLU), cette numérisation étant une condition à la création du GéoPortail de l’urbanisme prévu par la loi n° 2013-569 du 1er juillet 2013 habilitant le Gouvernement à adopter des mesures de nature législative pour accélérer les projets de construction. Il s’agit également de favoriser la dématérialisation de l’instruction des demandes d’autorisation de construire au travers de plusieurs volets dont un volet géomatique (boite à outils Géo ADS) et, en lien avec l’usager, un volet dématérialisation des formulaires (Certificat d’urbanisme, permis de construire.) ACTION n° 07 Urbanisme et aménagement
 
 <!-- tableau id=p118-t467 pages=118 -->
-7,9 %
+- **Titre** : 7,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3467,10 +3388,8 @@ L’État intervient sur un nombre restreint de territoires stratégiques dont c
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p123-t221 pages=123 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3482,10 +3401,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p123-t423 pages=123 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3502,10 +3419,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p123-t650 pages=123 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETP |
 | --- | --- |
@@ -3556,7 +3471,7 @@ Il convient de rappeler qu’il existe un décalage entre le moment où les subv
 En 2014, le programme prévisionnel des capacités d’engagement de l'Anah, dont le montant total devrait s’élever à 502 M€ (hors frais de structure), concernera les thématiques suivantes :
 
 <!-- tableau id=p125-t418 pages=125 -->
-2014
+- **Titre** : 2014
 
 | Type d'intervention | Objectifs en nombre | Montant en M€ |
 | --- | --- | --- |
@@ -3602,7 +3517,7 @@ Conformément aux orientations du Premier ministre, l’Anah va poursuivre en 20
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p127-t642 pages=127 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3622,7 +3537,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 128 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p128-t157 pages=128 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3638,8 +3553,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p128-t365 pages=128 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p128-t365 pages=128 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 |  | Destination | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement |  | Intervention | Intervention | Investissement | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3655,7 +3571,7 @@ Avertissement : Les dépenses 2013 présentées par destination n’incluent pas
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p128-t678 pages=128 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2012 › Crédits engagés | Consommation réalisée cumulée au 31/12/2012 › Crédits consommés | Prévision de consommation en 2013 › Crédits engagés | Prévision de consommation en 2013 › Crédits consommés | Prévision de consommation en 2014 › Crédits engagés | Prévision de consommation en 2014 › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3708,7 +3624,7 @@ Les produits de la cotisation et de la cotisation additionnelle se sont respecti
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p131-t155 pages=131 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3725,7 +3641,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p131-t345 pages=131 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3741,8 +3657,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p131-t612 pages=131 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p131-t612 pages=131 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3754,10 +3671,8 @@ Les dépenses d’interventions se composent en 116,2 M€ pour les politiques p
 <!-- p. 132 -->
 <!-- entete-page: 132 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p132-t137 pages=132 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3809,7 +3724,7 @@ La SGP ne reçoit pas de subvention de l’État. Elle est financée par des res
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p133-t602 pages=133 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3829,7 +3744,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 134 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p134-t131 pages=134 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -3853,10 +3768,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Les charges de personnel sont évaluées à 17,6 M€ pour un effectif de 105 ETP. Les charges de fonctionnement s’élèveraient à 105,9 M€ comprenant principalement des dépenses d’étude, d’expertise, de conseil et d’assistance à maîtrise d’ouvrage. Les dépenses d’investissement sont estimées à 79,7 M€, dont 43 M€ au titre des acquisitions foncières.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p134-t572 pages=134 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3934,10 +3847,9 @@ déconcentrées
 <!-- p. 136 -->
 <!-- entete-page: 136 Urbanisme, territoires et amélioration de l’habitat Programme n° 135 ANALYSE DES COÛTS PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p136-t180 pages=136 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p136-t180 pages=136 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3950,10 +3862,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 08 - Grand Paris |  |  |  |  | non dotée en crédits directs |
 | Total | 588 130 | 0 | \+998 360 | 1 586 490 | \+169,8 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p136-t387 pages=136 unite="(en milliers d’euros)" -->
+<!-- tableau id=p136-t387 pages=136 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -998 360 |
@@ -3973,10 +3887,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p136-t690 pages=136 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -4117,7 +4029,7 @@ L’indicateur 1.1 renseigne de la densité d’établissements (pour 1000 habit
 ### INDICATEUR 1.1 : Écart entre la densité d’établissements exerçant une activité d’industrie et de commerce dans les ZFU et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p142-t390 pages=142 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4159,7 +4071,7 @@ Instauré dans le cadre du plan de cohésion sociale et de la loi n°2005-32 du 
 ### INDICATEUR 2.1 : Évolution des chances de réussite scolaire des élèves scolarisés en ZUS
 
 <!-- tableau id=p143-t423 pages=143 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4190,7 +4102,7 @@ Sources des données : réussite au brevet des collèges : DEPP – ministère d
 ### INDICATEUR 2.2 : Efficience de l’allocation de moyens consacrés à la réussite éducative et aux internats d’excellence
 
 <!-- tableau id=p144-t160 pages=144 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4258,7 +4170,7 @@ Pour rendre l’habitat en zone urbaine sensible plus attractif et maintenir et 
 ### INDICATEUR 4.1 : Taux de couverture des démolitions par des reconstructions
 
 <!-- tableau id=p146-t323 pages=146 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4277,7 +4189,7 @@ Mode de calcul : jusqu’à la livraison des premières opérations, seront cons
 ### INDICATEUR 4.2 : Respect du calendrier d’engagement du PNRU
 
 <!-- tableau id=p146-t579 pages=146 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4314,10 +4226,8 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p148-t254 pages=148 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4328,10 +4238,8 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 | Total |  | 38 253 081 | 454 435 018 | 492 688 099 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p148-t442 pages=148 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4347,10 +4255,8 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p149-t255 pages=149 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -4361,10 +4267,8 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 | Total |  | 39 702 926 | 463 901 941 | 503 604 867 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p149-t442 pages=149 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -4378,10 +4282,8 @@ L’avancement du PNRU est ici appréhendé par l’indicateur 4.2. Les différe
 <!-- p. 150 -->
 <!-- entete-page: 150 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p150-t237 pages=150 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -4405,10 +4307,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2014 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2014. L'impact des dispositions fiscales de ce dernier sur les recettes 2014 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p151-t342 pages=151 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p151-t342 pages=151 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -4439,10 +4340,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- p. 152 -->
 <!-- entete-page: 152 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (10)
-
-<!-- tableau id=p152-t137 pages=152-153 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (10)
+<!-- tableau id=p152-t137 pages=152-153 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (10)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2012 | Chiffrage › pour 2013 | Chiffrage › pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -4502,10 +4402,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p154-t221 pages=154 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4565,20 +4463,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- p. 156 -->
 <!-- entete-page: 156 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p156-t170 pages=156 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 1 654 859 658 |  | 503 604 867 | 511 900 954 | 9 227 132 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p156-t311 pages=156 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -4589,10 +4483,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 481 400 000 | 20 515 231 |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p156-t533 pages=156 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -4618,7 +4510,7 @@ Sur le périmètre du programme 147 « Politique de la Ville », le montant des 
 ### ACTION n° 01 Actions territorialisées et Dispositifs spécifiques de la politique de la ville
 
 <!-- tableau id=p158-t213 pages=158 -->
-67,5 %
+- **Titre** : 67,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -4636,10 +4528,8 @@ Le dispositif « adultes-relais », créé par le CIV du 14 décembre 1999, favo
 <!-- p. 160 -->
 <!-- entete-page: 160 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p160-t149 pages=160 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4684,7 +4574,7 @@ Le SG-CIV assure la gestion de ces crédits en liaison avec les responsables des
 ### ACTION n° 02 Revitalisation économique et emploi
 
 <!-- tableau id=p161-t159 pages=161 -->
-27,4 %
+- **Titre** : 27,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -4726,7 +4616,7 @@ Le pilotage et la gestion de ces crédits sont assurés par le SG-CIV. 2. Emploi
 Nouveau dispositif lancé en juin 2013, le dispositif « emplois francs » prendra sa pleine mesure en 2014. Il sera financé à hauteur de 25,5 M€ en 2014, afin de respecter les engagements pris par le Président de la République le 31 juillet 2013. ACTION n° 03 Stratégie, ressources et évaluation
 
 <!-- tableau id=p162-t706 pages=162 -->
-5,1 %
+- **Titre** : 5,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -4746,10 +4636,8 @@ L’action 3 regroupe certains crédits de fonctionnement du secrétariat géné
 <!-- p. 164 -->
 <!-- entete-page: 164 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p164-t149 pages=164 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4812,10 +4700,8 @@ Cette enveloppe permet :
 <!-- p. 166 -->
 <!-- entete-page: 166 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ACTION n° 04 Rénovation urbaine et amélioration du cadre de vie
-
 <!-- tableau id=p166-t159 pages=166 -->
-ACTION n° 04 Rénovation urbaine et amélioration du cadre de vie
+- **Titre** : ACTION n° 04 Rénovation urbaine et amélioration du cadre de vie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -4846,10 +4732,8 @@ L’engagement du SG-CIV porte sur un montant global de 6 M€ entre 2011 et 201
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p167-t221 pages=167 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4861,10 +4745,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p167-t423 pages=167 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4879,10 +4761,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p167-t633 pages=167 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETP |
 | --- | --- |
@@ -5175,10 +5055,9 @@ Les crédits rattachés à cette action en 2013 sont désormais imputés sur l�
 <!-- p. 178 -->
 <!-- entete-page: 178 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p178-t144 pages=178 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p178-t144 pages=178 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5191,7 +5070,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p178-t310 pages=178 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5208,7 +5087,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p178-t500 pages=178 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5224,8 +5103,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p178-t716 pages=178 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p178-t716 pages=178 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5235,10 +5115,8 @@ Avertissement : Les dépenses 2013 présentées par destination n’incluent pas
 <!-- p. 179 -->
 <!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 147 Politique de la ville 179 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p179-t137 pages=179 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5264,10 +5142,9 @@ Le préfet, délégué territorial de l’ANRU dans le département, et son adjo
 
 Les préfets sont par ailleurs ordonnateurs délégués du directeur général de l’Agence pour les engagements et les paiements des subventions réservées dans les conventions.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p181-t406 pages=181 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p181-t406 pages=181 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5285,7 +5162,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p181-t641 pages=181 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5305,7 +5182,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 182 Politique de la ville Programme n° 147 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p182-t157 pages=182 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5321,8 +5198,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p182-t386 pages=182 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p182-t386 pages=182 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5333,10 +5211,8 @@ Avertissement : Les dépenses 2013 présentées par destination n’incluent pas
 | Total | 8 029 | 13 593 | 1 427 242 | 299 | 1 449 163 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p182-t518 pages=182 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5349,7 +5225,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p182-t664 pages=182 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2012 › Crédits engagés | Consommation réalisée cumulée au 31/12/2012 › Crédits consommés | Prévision de consommation en 2013 › Crédits engagés | Prévision de consommation en 2013 › Crédits consommés | Prévision de consommation en 2014 › Crédits engagés | Prévision de consommation en 2014 › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5432,10 +5308,9 @@ déconcentrées
 <!-- p. 184 -->
 <!-- entete-page: 184 Politique de la ville Programme n° 147 ANALYSE DES COÛTS PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p184-t157 pages=184 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p184-t157 pages=184 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5445,10 +5320,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 04 - Rénovation urbaine et amélioration du cadre de vie | 2 912 | \+640 | \+33 560 | 37 111 | \+1 174,6 % |
 | Total | 481 400 | 0 | \+70 499 | 551 899 | \+14,6 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p184-t320 pages=184 unite="(en milliers d’euros)" -->
+<!-- tableau id=p184-t320 pages=184 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -70 499 |
@@ -5467,10 +5344,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p184-t610 pages=184 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -5482,10 +5357,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 <!-- p. 185 -->
 <!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 147 Politique de la ville 185 -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p185-t139 pages=185 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -5562,10 +5435,8 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p189-t254 pages=189 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -5574,10 +5445,8 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 | Total |  | 804 581 023 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p189-t432 pages=189 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -5591,10 +5460,8 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p190-t255 pages=190 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5603,10 +5470,8 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 | Total |  | 816 130 016 | 1 000 | 816 131 016 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p190-t433 pages=190 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5618,10 +5483,8 @@ Il s’inscrit, d’un point de vue stratégique, dans la poursuite des priorit�
 <!-- p. 191 -->
 <!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 337 191 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p191-t237 pages=191 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -5639,10 +5502,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p192-t221 pages=192 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5651,10 +5512,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 804 581 023 | 0 | 804 581 023 | 804 581 023 | 0 | 804 581 023 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p192-t420 pages=192 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5669,10 +5528,8 @@ Précisions méthodologiques
 
 L’effet des corrections techniques pour 2014 correspond à l’ajustement de la ventilation des effectifs d’ouvriers des parcs et ateliers entre les catégories A, B et C. En effet, cette répartition est actualisée chaque année en fonction de l’évolution des coûts moyens de ces différentes catégories.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p192-t650 pages=192 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -5685,10 +5542,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 193 -->
 <!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville JUSTIFICATION AU PREMIER EURO Programme n° 337 193 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p193-t149 pages=193 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p193-t149 pages=193 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5733,10 +5589,8 @@ En 2014, il est prévu 482 entrées dont 270 recrutements externes ou « primo-r
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p194-t402 pages=194 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -5751,10 +5605,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 L’administration centrale comprend : les effectifs de l’action 2 (partie METL du secrétariat général, cabinets ministériels) ; de l’action 1 (DGALN partie relevant du METL). Les services régionaux comprennent : les effectifs des DREAL, DRIEA et DRIHL. Les services départementaux comprennent : les effectifs des directions départementales des territoires (et de la mer), des préfectures et autres services départementaux interministériels. Les autres services comprennent : en collectivités d'outre-mer, les effectifs des services techniques centraux, des services particuliers et des services à compétence nationale.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p194-t694 pages=194 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -5766,10 +5618,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 195 -->
 <!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville JUSTIFICATION AU PREMIER EURO Programme n° 337 195 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p195-t137 pages=195 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -5795,10 +5645,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondant seront redéployés pour contribuer au financement du coût de la mesure. La rubrique « rebasage de dépenses au profil atypique – hors GIPA » comprend les rachats des jours CET (0,9 M€), ainsi que les mesures d’accompagnement des restructurations (3 M€). La rubrique « autres variations des dépenses de personnel » du tableau comprend le remboursement de la dette ISS des IPEF affectés au CEREMA en application du décret n°2010-1705 relatif à l’instauration de la prime de performance et de fonctions (0,3 M€). En gestion 2014, l’ensemble des crédits de titre 2 et plafond d’emplois portés par le programme 337 sera transféré vers le programme 217 de la mission Écologie, développement et mobilité durables (EDMD) relevant du MEDDE, en tant que ministère gestionnaire des statuts et emplois des agents relevant du plafond d’emplois METL.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p195-t610 pages=195 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -5816,10 +5664,8 @@ Les dépenses liées à la GIPA sont évaluées pour 2014 à 2,5 M€. Le coût 
 <!-- p. 196 -->
 <!-- entete-page: 196 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p196-t135 pages=196 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5842,10 +5688,8 @@ Le GVT positif indiciaire est évalué à 1,72 % des rémunérations principales
 <!-- p. 197 -->
 <!-- entete-page: PLF 2014 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville JUSTIFICATION AU PREMIER EURO Programme n° 337 197 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p197-t150 pages=197 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -5859,10 +5703,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la contribution employeur au compte d’affectation spéciale « Pensions » inscrit au programme est de 227,98 M€ dont 227 M€ au titre des personnels civils (taux de 74,28 %) et 0,98 M€ au titre des allocations temporaires d’invalidité (taux de 0,32 %). Le montant de la cotisation employeur à la caisse nationale d’allocations familiales pour les personnes titulaires et non titulaires du ministère (taux de 5,4 %) est de 19,66 M€. Le montant de la cotisation employeur au Fonds d’aide au Logement est de 1,88 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p197-t403 pages=197 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -5884,10 +5726,8 @@ Les dépenses au titre de l’action sociale hors titre 2 sont présentées dans
 <!-- p. 198 -->
 <!-- entete-page: 198 Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville Programme n° 337 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p198-t170 pages=198 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
@@ -5934,10 +5774,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p198-t533 pages=198 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -5991,7 +5829,7 @@ Pour ce qui concerne les politiques du logement, l'accent sera mis, à l'instar 
 L’action n° 2 « Personnels œuvrant pour les politiques du programme CPPETLV» du programme 337 regroupe 1 916 ETPT. Il s’agit de personnels exerçant à temps plein, ou pour une part de leur temps, des activités de nature transversale, non rattachables directement à un programme de politique publique. Les effectifs de l’action 2 CPPETLV se répartissent à hauteur de 21 % en administration centrale, 70 % en services déconcentrés et 9 % dans les autres services (services techniques centraux, CMVRH, etc..). Les effectifs recensés au sein de l’action 2, sont répartis entre sept sous-actions, selon l’activité exercée. La ventilation indicative des ETPT par sous-action est la suivante :
 
 <!-- tableau id=p200-t385 pages=200 -->
-Répartition des effectifs
+- **Titre** : Répartition des effectifs
 
 | Sous-action : | en administration centrale | en services déconcentrés |
 | --- | --- | --- |
@@ -6055,10 +5893,9 @@ P147 Politique de la ville
 
 P147 Politique de la ville
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p201-t534 pages=201 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p201-t534 pages=201 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -6066,10 +5903,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 02 - Personnels oeuvrant au soutien du programme Conduite et pilotage de l’égalité des territoires, du logement et de la ville | 115 240 |  | -115 240 | 0 | -100 % |
 | Total | 804 581 |  | -804 581 | 0 | -100 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p201-t696 pages=201 unite="(en milliers d’euros)" -->
+<!-- tableau id=p201-t696 pages=201 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | \+804 581 |
@@ -6085,10 +5924,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
-
 <!-- tableau id=p202-t198 pages=202 -->
-INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
 
 |  |  |
 | --- | --- |

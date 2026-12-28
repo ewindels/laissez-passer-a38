@@ -43,7 +43,6 @@ En 2024,
 
 <!-- p. 2 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 2/20 -->
 
 # I. LA RUPTURE CONVENTIONNELLE, SÉPARATION D’UN COMMUN ACCORD QUI OUVRE LE DROIT À L’ASSURANCE CHÔMAGE
 
@@ -69,7 +68,6 @@ En matière fiscale et sociale, l’indemnité de rupture conventionnelle fait l
 
 <!-- p. 3 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 3/20 -->
 
 Initialement, le législateur a réservé le droit à un revenu de remplacement aux salariés dont la rupture du contrat de travail était involontaire ou assimilée. Ce droit a ensuite été ouvert aux ruptures d’un commun accord entre l’employeur et le salarié (rupture conventionnelle, rupture conventionnelle collective).
 
@@ -89,7 +87,6 @@ Extrait de l’article L. 5422-1 du code du travail :
 
 <!-- p. 4 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 4/20 -->
 
 # II. LES RUPTURES CONVENTIONNELLES EN FRANCE
 
@@ -183,7 +180,6 @@ Source : Dares, « Les ruptures conventionnelles en 2021 », août 2022
 
 <!-- p. 5 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 5/20 -->
 
 La rupture conventionnelle permet au salarié de bénéficier d’une indemnité spécifique de rupture conventionnelle au moins égale à un minimum légal qui dépend de l’ancienneté et du salaire.
 
@@ -198,7 +194,7 @@ Le montant légal de l’indemnité spécifique de rupture conventionnelle corre
 L’indemnité médiane de rupture conventionnelle s’élève à 1 465 €. Elle est globalement supérieure pour les cadres : leur indemnité médiane s’élève à 5 280 €, elle est de 1 000 € pour les employés (Tableau 1). Y compris à rémunération donnée, les indemnités de rupture obtenues par les cadres sont en moyenne plus élevées que pour les autres salariés et l’écart est croissant avec l’ancienneté (Graphique 3). Cet écart s’expliquerait principalement par des conventions collectives plus favorables et un pouvoir de négociation plus important, leur permettant d’obtenir des indemnités supérieures au minimum légal.
 
 <!-- tableau id=p005-t359 pages=5 -->
-TABLEAU 1 – INDEMNITÉS MÉDIANES PERÇUES, PAR CATÉGORIE SOCIOPROFESSIONNELLE ET PAR ANCIENNETÉ
+- **Titre** : TABLEAU 1 – INDEMNITÉS MÉDIANES PERÇUES, PAR CATÉGORIE SOCIOPROFESSIONNELLE ET PAR ANCIENNETÉ
 
 |  | Indemnité médiane › Ensemble des salariés ayant signé | Indemnité médiane › Salariés d'ancienneté | Indemnité médiane › Salariés d'ancienneté | Indemnité médiane › Salariés d'ancienneté |
 | --- | --- | --- | --- | --- |
@@ -213,13 +209,12 @@ TABLEAU 1 – INDEMNITÉS MÉDIANES PERÇUES, PAR CATÉGORIE SOCIOPROFESSIONNELL
 | ››››› Cadres | 5 280 € | 2 000 € | 6 840 € | 32 170 € |
 | ››››› dont cadres dirigeants | 12 730 € | 2 830 € | 11 510 € | 62 360 € |
 | ››› Total | 1 465 € | 720 € | 2 900 € | 13 700 € |
-<!-- /tableau -->
 
-Source : Dares, « Les ruptures conventionnelles en 2021 », août 2022
+- **Source** : Dares, « Les ruptures conventionnelles en 2021 », août 2022
+<!-- /tableau -->
 
 <!-- p. 6 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 6/20 -->
 
 GRAPHIQUE 3 – INDEMNITÉS MÉDIANES DE RUPTURE CONVENTIONNELLE PAR CATÉGORIE SOCIOPROFESSIONNELLE EN MOIS DE SALAIRE, SELON LE NOMBRE D’ANNÉES D’ANCIENNETÉ DANS L’ENTREPRISE, EN 2021
 
@@ -255,7 +250,6 @@ Source : Dares, « Les ruptures conventionnelles en 2021 », août 2022
 
 <!-- p. 7 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 7/20 -->
 
 ### En 2024, 450 000 entreprises ont signé une rupture conventionnelle, soit 38 % des entreprises du secteur privé hors agriculture, intérim et particuliers employeurs.
 
@@ -277,7 +271,6 @@ Champ : établissements du secteur privé, hors agriculture, intérim et particu
 
 <!-- p. 8 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 8/20 -->
 
 GRAPHIQUE 5 – PART DES RUPTURES CONVENTIONNELLES DANS LES RUPTURES DE CDI, PAR SECTEUR, EN 2024
 
@@ -341,7 +334,6 @@ Les quatre études adoptent des méthodes différentes. L’étude de la Dares d
 
 <!-- p. 9 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 9/20 -->
 
 Les études montrent de concert que les ruptures conventionnelles ont relativement peu remplacé les licenciements pour motif personnel, bien que l’introduction des ruptures conventionnelles eût pour objectif affiché de se substituer à des ruptures potentiellement litigieuses. En effet, seules 22 % des ruptures conventionnelles auraient remplacé des licenciements (pour motif personnel ou économique) selon l’étude de la Dares de 2013, tandis que 24 % auraient remplacé des licenciements pour motif personnel selon la note de l’IPP, et que cette part est estimée non significativement différente de zéro selon l’étude de la Dares de 2018. Selon Batut et Maurin (2020), les licenciements pour motif personnel auraient diminué de 10 % du fait des ruptures conventionnelles. Le Tableau 2 résume les résultats de ces différentes études.
 
@@ -350,7 +342,7 @@ Trois études sur les quatre trouvent une substitution plus importante des ruptu
 Enfin, trois études sur les quatre estiment l’effet des ruptures conventionnelles sur le nombre de séparations, et trouvent qu’une part des ruptures conventionnelles correspond à des séparations qui n’auraient pas eu lieu sans le dispositif : 28 % et autour de 10 % selon l’étude de la Dares de 2013 et celle de 2018 respectivement. Batut et Maurin trouvent quant à eux un effet bien plus important, à savoir une hausse de 20 % des séparations totales (sachant que le nombre annuel de ruptures conventionnelles est inférieur au nombre annuel de ruptures de CDI sans cette hausse de 20 %)9.
 
 <!-- tableau id=p009-t393 pages=9 -->
-TABLEAU 2 – SYNTHÈSE DES RÉSULTATS DE DIFFÉRENTES ÉTUDES SUR L’EFFET DES RUPTURES CONVENTIONNELLES SUR LES AUTRES MOTIFS DE FIN DE CDI ET SUR LE NOMBRE DE RUPTURES
+- **Titre** : TABLEAU 2 – SYNTHÈSE DES RÉSULTATS DE DIFFÉRENTES ÉTUDES SUR L’EFFET DES RUPTURES CONVENTIONNELLES SUR LES AUTRES MOTIFS DE FIN DE CDI ET SUR LE NOMBRE DE RUPTURES
 
 |  | Effet en % … | Dares (2013) | Dares (2018) | Batut et Maurin (2020) | Note IPP (2025) |
 | --- | --- | --- | --- | --- | --- |
@@ -363,14 +355,13 @@ TABLEAU 2 – SYNTHÈSE DES RÉSULTATS DE DIFFÉRENTES ÉTUDES SUR L’EFFET DES
 | ›››››› Nouvelles séparations | … des RC | 28 % des RC | 5 % à 15 % des RC | . | . |
 | ›››› | … de la catégorie | . | . | 20 % des séparations | . |
 
-* Substitution à l’ensemble des licenciements (effet englobant les licenciements pour motif personnel et les licenciements pour motif économique).
+- **Note** : * Substitution à l’ensemble des licenciements (effet englobant les licenciements pour motif personnel et les licenciements pour motif économique).
 <!-- /tableau -->
 
 [^9]: 9 En 2024, on recense 4 237 445 ruptures de CDI. Ce nombre diminué du même nombre divisé par 1,2 donne 706 241, pour 514 768 ruptures conventionnelles la même année (source : Mouvements de main-d'œuvre, Dares, calculs Unédic).
 
 <!-- p. 10 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 10/20 -->
 
 # III. LES ENTRÉES À L’ASSURANCE CHÔMAGE APRÈS UNE RUPTURE CONVENTIONNELLE
 
@@ -414,7 +405,6 @@ Champ : ouvertures de droit à l’Assurance chômage à la suite à une rupture
 
 <!-- p. 11 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 11/20 -->
 
 ### III.2. La rupture conventionnelle individuelle génère actuellement 26 % des dépenses
 
@@ -486,7 +476,6 @@ Afin de prendre en compte ces effets, nous simulons les dépenses d’indemnisat
 
 <!-- p. 12 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 12/20 -->
 
 Les ouvertures de droit à la suite d’une rupture conventionnelle concernent majoritairement des ex-salariés entre 25 et 44 ans, pour les hommes et les femmes (Graphique 8).
 
@@ -502,10 +491,9 @@ Note : il s’agit de l’âge à la fin du contrat de travail Source : FNA, cal
 
 <!-- p. 13 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 13/20 -->
 
 <!-- tableau id=p013-t123 pages=13 -->
-TABLEAU 3 – PROFILS DES ALLOCATAIRES AYANT OUVERT UN DROIT EN 2024, SELON LE MOTIF DE FIN DE CONTRAT
+- **Titre** : TABLEAU 3 – PROFILS DES ALLOCATAIRES AYANT OUVERT UN DROIT EN 2024, SELON LE MOTIF DE FIN DE CONTRAT
 
 |  | Autres Fin de contrat à Rupture Licenciement fins de durée limitée conventionnelle CDI | Ensemble |
 | --- | --- | --- |
@@ -516,9 +504,9 @@ TABLEAU 3 – PROFILS DES ALLOCATAIRES AYANT OUVERT UN DROIT EN 2024, SELON LE M
 | Qualification du dernier contrat Cadre Non-cadre | 3% 12% 25% 19% 97% 88% 75% 81% | 10% 90% |
 | Durée potentielle du droit Inférieure à 12 mois Entre 12 et 18 mois De 18 mois ou plus | 39% 11% 9% 25% 30% 15% 14% 22% 30% 74% 77% 53% | 27% 24% 49% |
 | Montant de l’allocation journalière Inférieur à 20€ Entre 20 et 30€ Entre 30 et 40€ Entre 40 et 50€ Supérieur à 50€ | 13% 10% 3% 15% 32% 12% 7% 21% 39% 30% 27% 25% 11% 22% 26% 16% 5% 26% 37% 24% | 11% 23% 34% 16% 16% |
-<!-- /tableau -->
 
-Source : FNA, Unédic Champ : ouvertures de droit en ARE au régime général de l’Assurance chômage en 2024 Lecture : parmi les 375 000 droits ouverts à la suite d’une rupture conventionnelle en 2024, 9 % concernent des allocataires de 16 à 24 ans.
+- **Source** : FNA, Unédic Champ : ouvertures de droit en ARE au régime général de l’Assurance chômage en 2024 Lecture : parmi les 375 000 droits ouverts à la suite d’une rupture conventionnelle en 2024, 9 % concernent des allocataires de 16 à 24 ans.
+<!-- /tableau -->
 
 ### III.4. Une part plus importante de créations d’entreprises par rapport aux autres
 
@@ -530,7 +518,6 @@ Les allocataires qui ouvrent un droit à la suite d’une rupture conventionnell
 
 <!-- p. 14 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 14/20 -->
 
 ### III.5. Les caractéristiques des droits ouverts après rupture conventionnelle
 
@@ -549,7 +536,7 @@ Ainsi, 35 % des ouvertures de droit après une rupture conventionnelle sont conc
 Parmi les allocataires indemnisés à la suite d’une rupture conventionnelle, les personnes aux allocations journalières (AJ) les plus élevées ont les différés les plus longs. Ainsi, 3 % – soit environ 13 000 allocataires – sont au plafond du nombre de jours de différé spécifique soit 150 jours et ces allocataires ont les AJ les plus élevées (124 € brut en moyenne) (Tableau 4).
 
 <!-- tableau id=p014-t518 pages=14 -->
-TABLEAU 4 – NOMBRE D’ALLOCATAIRES ET ALLOCATION JOURNALIÈRE BRUTE MOYENNE, SELON LE NOMBRE DE JOURS DE DIFFÉRÉ SPÉCIFIQUE* APRÈS UNE RUPTURE CONVENTIONNELLE
+- **Titre** : TABLEAU 4 – NOMBRE D’ALLOCATAIRES ET ALLOCATION JOURNALIÈRE BRUTE MOYENNE, SELON LE NOMBRE DE JOURS DE DIFFÉRÉ SPÉCIFIQUE* APRÈS UNE RUPTURE CONVENTIONNELLE
 
 | Différé spécifique* | Effectifs | Répartition | Montant moyen de l’allocation journalière brute |
 | --- | --- | --- | --- |
@@ -559,7 +546,7 @@ TABLEAU 4 – NOMBRE D’ALLOCATAIRES ET ALLOCATION JOURNALIÈRE BRUTE MOYENNE, 
 | 150 jours (plafond) | 13 000 | 3 % | 124 € |
 | Ensemble | 375 000 | 100 % | 53 € |
 
-* Les différés présentés ici sont des différés « théoriques », c’est-à-dire le nombre de jours pendant lesquels les personnes ne peuvent pas être indemnisées à compter de leur ouverture de droit (indépendamment de leur date effective d’inscription à France Travail). Note : en raison des arrondis la somme des effectifs par ligne diffère légèrement du total. Source : FNA, Unédic Champ : ouvertures de droits en ARE au régime général de l’Assurance chômage en 2024 faisant suite à une rupture conventionnelle Lecture : parmi les allocataires qui ont ouvert un droit à la suite d’une rupture conventionnelle, 65 % n’ont aucun jour de différé spécifique, en se basant sur le montant de leur indemnité supra-légale de rupture.
+- **Note** : * Les différés présentés ici sont des différés « théoriques », c’est-à-dire le nombre de jours pendant lesquels les personnes ne peuvent pas être indemnisées à compter de leur ouverture de droit (indépendamment de leur date effective d’inscription à France Travail). Note : en raison des arrondis la somme des effectifs par ligne diffère légèrement du total. Source : FNA, Unédic Champ : ouvertures de droits en ARE au régime général de l’Assurance chômage en 2024 faisant suite à une rupture conventionnelle Lecture : parmi les allocataires qui ont ouvert un droit à la suite d’une rupture conventionnelle, 65 % n’ont aucun jour de différé spécifique, en se basant sur le montant de leur indemnité supra-légale de rupture.
 <!-- /tableau -->
 
 Les allocataires entrés à la suite d’une rupture conventionnelle ayant des allocations journalières plus élevées que l’ensemble des autres allocataires, une plus grande part d’entre eux est concernée par la dégressivité. En effet, parmi les ouvertures de droit de 2024, 7 % des allocataires entrés à la suite d’une rupture conventionnelle sont concernés par la mesure contre 3 % pour l’ensemble des allocataires (cf. Encadré 2 pour le rappel réglementaire).
@@ -568,7 +555,6 @@ Les allocataires entrés à la suite d’une rupture conventionnelle ayant des a
 
 <!-- p. 15 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 15/20 -->
 
 ### ENCADRÉ 2 – RAPPEL RÉGLEMENTAIRE SUR LA DÉGRESSIVITÉ DE L’ALLOCATION D’AIDE AU RETOUR À L’EMPLOI
 
@@ -581,7 +567,7 @@ Trois quarts des allocataires ouvrant un droit à la suite d’une rupture conve
 ### III.6. Les situations d’emploi avant rupture conventionnelle
 
 <!-- tableau id=p015-t360 pages=15 -->
-TABLEAU 5 – RÉPARTITION DE LA DURÉE EN EMPLOI PRÉCÉDANT L’OUVERTURE DE DROIT EN RUPTURE CONVENTIONNELLE PAR STATUT
+- **Titre** : TABLEAU 5 – RÉPARTITION DE LA DURÉE EN EMPLOI PRÉCÉDANT L’OUVERTURE DE DROIT EN RUPTURE CONVENTIONNELLE PAR STATUT
 
 | Ouvertures de droit faisant suite à une rupture conventionnelle › Nombre | Ensemble › 375 000 (100 %) | Dont cadre › 95 000 (25 %) | Dont non-cadre › 280 000 (75 %) |
 | --- | --- | --- | --- |
@@ -598,15 +584,14 @@ TABLEAU 5 – RÉPARTITION DE LA DURÉE EN EMPLOI PRÉCÉDANT L’OUVERTURE DE D
 | ›› 9-10 ans | 2% | 2% | 1% |
 | ›› 10 ans ou plus | 10% | 15% | 9% |
 | Total | 100% | 100% | 100% |
-<!-- /tableau -->
 
-Note : Lorsque les données n’étaient pas disponibles pour la variable de statut cadre/non-cadre, les ouvertures de droit n’ont pas été prises en compte. Cela représente 1 900 ouvertures de droit pour l’année 2024. Source : FNA-DSN, calculs Unédic Champ : ouverture de droits en ARE faisant suite à une rupture conventionnelle en 2024, hors annexes 8 et 10 Lecture : 14 % des ouvertures de droits faisant suite à une rupture conventionnelle en 2024 concernaient des CDI qui avaient débuté moins d’1 an avant, c’est 8 % pami les cadres et 16 % parmi les non-cadres ouvrant un droit après une rupture conventionnelle.
+- **Note** : Lorsque les données n’étaient pas disponibles pour la variable de statut cadre/non-cadre, les ouvertures de droit n’ont pas été prises en compte. Cela représente 1 900 ouvertures de droit pour l’année 2024. Source : FNA-DSN, calculs Unédic Champ : ouverture de droits en ARE faisant suite à une rupture conventionnelle en 2024, hors annexes 8 et 10 Lecture : 14 % des ouvertures de droits faisant suite à une rupture conventionnelle en 2024 concernaient des CDI qui avaient débuté moins d’1 an avant, c’est 8 % pami les cadres et 16 % parmi les non-cadres ouvrant un droit après une rupture conventionnelle.
+<!-- /tableau -->
 
 [^14]: 14 À noter que nous ne disposons pas de données sur l’historique d’emploi dans les 5 années précédant l’entrée à l’Assurance chômage. Nous disposons uniquement des contrats dans la période de référence affiliation des allocataires, dont notamment le dernier contrat précédant l'entrée à l’Assurance chômage.
 
 <!-- p. 16 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 16/20 -->
 
 ### III.7. Ruptures conventionnelles et périodes de chômage antérieures
 
@@ -614,10 +599,9 @@ Globalement, nous n’observons pas plus de récurrence à l’Assurance chômag
 
 <!-- p. 17 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 17/20 -->
 
 <!-- tableau id=p017-t119 pages=17 -->
-TABLEAU 6 – NOMBRE ET PART D’OUVERTURES DE DROIT (OD) ANTÉRIEURES, POUR LES OUVERTURES DE DROIT 2024, FAISANT SUITE À UNE RUPTURE CONVENTIONNELLE
+- **Titre** : TABLEAU 6 – NOMBRE ET PART D’OUVERTURES DE DROIT (OD) ANTÉRIEURES, POUR LES OUVERTURES DE DROIT 2024, FAISANT SUITE À UNE RUPTURE CONVENTIONNELLE
 
 |  | OD à la suite d’une rupture conventionnelle › Nombre | OD à la suite d’une rupture conventionnelle › % | Autres OD › Nombre | Autres OD › % | Ensemble des OD › Nombre | Ensemble des OD › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -627,13 +611,11 @@ TABLEAU 6 – NOMBRE ET PART D’OUVERTURES DE DROIT (OD) ANTÉRIEURES, POUR LES
 | dont avec une précédente OD au titre d’une RC |  |  |  |  |  |  |
 | … dans les 5 années précédentes | 15 000 | 4 % | 60 000 | 4 % | 75 000 | 4 % |
 | … depuis 2008 | 60 000 | 16% | 160 000 | 10% | 220 000 | 11% |
+
+- **Source** : FNA, Unédic
+- **Champ** : ouvertures de droit en ARE hors annexes 8 et 10 en 2024
+- **Lecture** : parmi les 2 040 000 droits ouverts en 2024, 55 % de ces allocataires ont déjà ouvert un droit depuis 2008 et 11 % au moins une fois à la suite d’une rupture conventionnelle. TABLEAU 7 – PROFILS DES ALLOCATAIRES AYANT OUVERT UN DROIT EN 2024 Á LA SUITE D’UNE RUPTURE CONVENTIONNELLE, SELON LE FAIT D’AVOIR DÉJÀ OUVERT OU NON UN DROIT CONSÉCUTIF À UNE RUPTURE CONVENTIONNELLE
 <!-- /tableau -->
-
-Source : FNA, Unédic
-
-Champ : ouvertures de droit en ARE hors annexes 8 et 10 en 2024
-
-Lecture : parmi les 2 040 000 droits ouverts en 2024, 55 % de ces allocataires ont déjà ouvert un droit depuis 2008 et 11 % au moins une fois à la suite d’une rupture conventionnelle. TABLEAU 7 – PROFILS DES ALLOCATAIRES AYANT OUVERT UN DROIT EN 2024 Á LA SUITE D’UNE RUPTURE CONVENTIONNELLE, SELON LE FAIT D’AVOIR DÉJÀ OUVERT OU NON UN DROIT CONSÉCUTIF À UNE RUPTURE CONVENTIONNELLE
 
 <!-- tableau id=p017-t309 pages=17 -->
 | Nombre | Ouvertures de droit (OD) à la suite d’une rupture conventionnelle › A déjà eu une OD à la suite d’une RC depuis 2008 ? › Oui › 60 000 (16 %) | Ouvertures de droit (OD) à la suite d’une rupture conventionnelle › A déjà eu une OD à la suite d’une RC depuis 2008 ? › Non › 315 000 (84 %) | Ouvertures de droit (OD) à la suite d’une rupture conventionnelle › Ensemble › 375 000 (100%) |
@@ -662,13 +644,12 @@ Lecture : parmi les 2 040 000 droits ouverts en 2024, 55 % de ces allocataires o
 | ›› Entre 40 et 50€ | 27% | 26% | 26 % |
 | ›› Supérieur à 50€ | 38% | 36% | 37 % |
 | Total | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : FNA, Unédic Champ : ouvertures de droit en ARE hors annexes 8 et 10 en 2024 Lecture : parmi les 315 000 premiers droits ouverts à la suite d’une rupture conventionnelle, 10 % de ces droits ont été ouverts par des allocataires âgés entre 16 et 24 ans.
+- **Source** : FNA, Unédic Champ : ouvertures de droit en ARE hors annexes 8 et 10 en 2024 Lecture : parmi les 315 000 premiers droits ouverts à la suite d’une rupture conventionnelle, 10 % de ces droits ont été ouverts par des allocataires âgés entre 16 et 24 ans.
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 18/20 -->
 
 ### III.8. La consommation de droit à la suite d’une rupture conventionnelle
 
@@ -720,7 +701,6 @@ Note : le nombre moyen de mois indemnisés correspond au nombre de jours indemni
 
 <!-- p. 19 -->
 <!-- entete-page: PANORAMA STATISTIQUE SUR LES RUPTURES CONVENTIONNELLES Février 2026 -->
-<!-- pied-page: 19/20 -->
 
 # IV. ÉCLAIRAGES EUROPÉENS
 

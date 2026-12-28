@@ -299,7 +299,7 @@ Avertissement La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 1 554 744 526 | 1 274 302 676 |  |
 | Total Exécution | 756 904 276 | 430 045 395 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -414,7 +414,7 @@ Objectifs et indicateurs de performance Programme n° 851
 #### 1.1 – Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p019-t343 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,10 +457,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 851
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t238 pages=21 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -473,10 +471,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 851
 | Total des AE consommées | 756 904 276 | 756 904 276 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t421 pages=21 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -496,10 +492,8 @@ Programme n° 851 Présentation des crédits et des dépenses fiscales
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t244 pages=22 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -509,10 +503,8 @@ Programme n° 851 Présentation des crédits et des dépenses fiscales
 | Total des AE consommées -1 444 667 |  |  | -1 444 667 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t387 pages=22 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -522,10 +514,8 @@ Programme n° 851 Présentation des crédits et des dépenses fiscales
 | Total des CP consommés 252 498 858 |  |  | 252 498 858 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p022-t602 pages=22 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -534,7 +524,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 1 000 000 000 |  |  | 461 558 150 |  |
 | Total* | -1 444 667 | 1 000 000 000 | 756 904 276 | 252 498 858 | 461 558 150 | 205 045 395 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -546,10 +536,8 @@ Justification au premier euro Programme n° 851
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p023-t246 pages=23 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -561,13 +549,11 @@ Justification au premier euro Programme n° 851
 | Total des crédits consommés | 0 | 756 904 276 | 756 904 276 | 0 | 205 045 395 | 205 045 395 |
 | Crédits ouverts - crédits consommés |  | \+243 095 724 | \+243 095 724 |  | \+256 512 755 | \+256 512 755 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p023-t486 pages=23 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -581,10 +567,8 @@ PASSAGE DU PLF À LA LFI
 
 Programme n° 851 Justification au premier euro
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p024-t164 pages=24 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -594,10 +578,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 243 095 724 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p024-t399 pages=24 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,7 +604,7 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Justification au premier euro Programme n° 851
 
 <!-- tableau id=p025-t156 pages=25 -->
-Échéancier prévisionnel des crédits de paiement (CP) sur les autorisations d’engagement (AE) restant à couvrir au 31 décembre 2021 :
+- **Titre** : Échéancier prévisionnel des crédits de paiement (CP) sur les autorisations d’engagement (AE) restant à couvrir au 31 décembre 2021 :
 
 | AE restant à couvrir au 31/12/2021 | CP estimés en 2022 | CP estimés en 2023 | CP estimés en 2024 | CP estimés après 2024 |
 | --- | --- | --- | --- | --- |
@@ -642,10 +624,8 @@ Programme n° 851 Justification au premier euro
 
 #### ACTION
 
-#### 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
-
 <!-- tableau id=p026-t219 pages=26 -->
-01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
+- **Titre** : 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -653,10 +633,8 @@ Programme n° 851 Justification au premier euro
 | de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France |  | 756 904 276 | 756 904 276 |  | 205 045 395 | 205 045 395 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p026-t388 pages=26 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -749,7 +727,7 @@ Objectifs et indicateurs de performance Programme n° 852
 #### 1.1 – Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p031-t343 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,10 +759,8 @@ Programme n° 852 Présentation des crédits et des dépenses fiscales
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p032-t238 pages=32 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -797,10 +773,8 @@ Programme n° 852 Présentation des crédits et des dépenses fiscales
 | Total des AE consommées | 0 | 0 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t421 pages=32 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -822,10 +796,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 852
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p033-t244 pages=33 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -835,10 +807,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 852
 | Total des AE consommées 70 765 894 |  |  | 70 765 894 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t387 pages=33 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -848,10 +818,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 852
 | Total des CP consommés 70 765 894 |  |  | 70 765 894 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p033-t602 pages=33 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -860,7 +828,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 554 744 526 |  |  | 554 744 526 |  |
 | Total* | 70 765 894 | 554 744 526 | 0 | 70 765 894 | 554 744 526 | 0 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -874,10 +842,8 @@ Programme n° 852 Justification au premier euro
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p034-t246 pages=34 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -889,13 +855,11 @@ Programme n° 852 Justification au premier euro
 | Total des crédits consommés | 0 | 0 | 0 | 0 | 0 | 0 |
 | Crédits ouverts - crédits consommés |  | \+554 744 526 | \+554 744 526 |  | \+554 744 526 | \+554 744 526 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p034-t494 pages=34 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -911,10 +875,8 @@ Prêts à des États étrangers pour consolidation de dettes envers la France
 
 Justification au premier euro Programme n° 852
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p035-t164 pages=35 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -924,10 +886,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 554 744 526 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p035-t399 pages=35 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -957,10 +917,8 @@ Programme n° 852 Justification au premier euro
 
 #### ACTION
 
-#### 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
-
 <!-- tableau id=p036-t219 pages=36 -->
-01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
+- **Titre** : 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -968,10 +926,8 @@ Programme n° 852 Justification au premier euro
 | d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t409 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1030,10 +986,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 853
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t238 pages=39 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1046,10 +1000,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 853
 | Total des AE consommées | 0 | 0 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t421 pages=39 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1071,10 +1023,8 @@ Programme n° 853 Présentation des crédits et des dépenses fiscales
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p040-t244 pages=40 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -1084,10 +1034,8 @@ Programme n° 853 Présentation des crédits et des dépenses fiscales
 | Total des AE consommées 0 |  |  | 0 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t387 pages=40 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -1097,10 +1045,8 @@ Programme n° 853 Présentation des crédits et des dépenses fiscales
 | Total des CP consommés 247 000 000 |  |  | 247 000 000 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p040-t602 pages=40 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,7 +1055,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 0 |  |  | 258 000 000 |  |
 | Total* | 0 | 0 | 0 | 247 000 000 | 258 000 000 | 225 000 000 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1125,10 +1071,8 @@ Justification au premier euro Programme n° 853
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p041-t246 pages=41 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,13 +1084,11 @@ Justification au premier euro Programme n° 853
 | Total des crédits consommés | 0 | 0 | 0 | 0 | 225 000 000 | 225 000 000 |
 | Crédits ouverts - crédits consommés |  |  |  |  | \+33 000 000 | \+33 000 000 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p041-t486 pages=41 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1162,10 +1104,8 @@ Prêts à l'Agence française de développement en vue de favoriser le développ
 
 Programme n° 853 Justification au premier euro
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p042-t164 pages=42 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -1175,10 +1115,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2021 sur engagements 2021 (P4) | 0 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p042-t399 pages=42 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,10 +1148,8 @@ Justification au premier euro Programme n° 853
 
 #### ACTION
 
-#### 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
-
 <!-- tableau id=p043-t219 pages=43 -->
-01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
+- **Titre** : 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1225,10 +1161,8 @@ Cette action unique du programme correspond à la mise à disposition de l'AFD,
 
 L’AFD utilise les crédits du programme 853 conjointement avec les crédits du programme 110 «  Aide économique et financière au développement » du budget général pour octroyer à la fois des prêts souverains et non souverains concessionnels.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t475 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1277,10 +1211,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 854
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p047-t238 pages=47 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1292,10 +1224,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 854
 | Total des AE consommées |  | 0 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t421 pages=47 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1316,20 +1246,16 @@ Programme n° 854 Présentation des crédits et des dépenses fiscales
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p048-t244 pages=48 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 › 01 – Soutien financier aux États membres de l'Union européenne dont la monnaie est l'euro › Total des AE prévues en LFI | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP › 0 0 0 › 0 0 |
 | --- | --- | --- |
 | Total des AE consommées |  | 0 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p048-t387 pages=48 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 › 01 – Soutien financier aux États membres de l'Union européenne dont la monnaie est l'euro › Total des CP prévus en LFI | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP › 0 0 0 › 0 0 |
 | --- | --- | --- |
@@ -1347,10 +1273,8 @@ Justification au premier euro Programme n° 854
 
 ### Justification par action
 
-#### ACTION 01 – Soutien financier aux États membres de l'Union européenne dont la monnaie est l'euro
-
 <!-- tableau id=p049-t255 pages=49 -->
-ACTION 01 – Soutien financier aux États membres de l'Union européenne dont la monnaie est l'euro
+- **Titre** : ACTION 01 – Soutien financier aux États membres de l'Union européenne dont la monnaie est l'euro
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |

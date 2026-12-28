@@ -35,7 +35,6 @@ errata: []
 # SANTÉ
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -156,7 +155,9 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » prévus à l'article 6 de la loi n° 2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009-2012.
 
-<!-- tableau id=p010-t217 pages=10 unite="(en milliards d’euros)" -->
+<!-- tableau id=p010-t217 pages=10 -->
+- **Unité** : (en milliards d’euros)
+
 |  | LFI 2009 / LPFP 2009 hors CAS Pensions | LPFP 2010 hors CAS Pensions | LPFP 2011 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 1,13 | 1,15 | 1,17 |
@@ -165,7 +166,9 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 #### 2010 / PLAFOND DE LA MISSION
 
-<!-- tableau id=p010-t372 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t372 pages=10 -->
+- **Unité** : (en millions d’euros)
+
 |  | PLF 2010 au format LPFP (1) hors CAS Pensions | PLF 2010 (2) hors CAS Pensions | PLF 2010 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 1 196 | 1 181 | 1 181 |
@@ -181,10 +184,8 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 #### OBJECTIF : Améliorer l’état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
-#### Indicateur 204-2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
-
 <!-- tableau id=p011-t226 pages=11 -->
-Indicateur 204-2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
+- **Titre** : Indicateur 204-2.1 : Proportion de découvertes de séropositivité diagnostiquées à un stade de SIDA
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 204) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -192,10 +193,8 @@ Indicateur 204-2.1 : Proportion de découvertes de séropositivité diagnostiqu�
 | Ecart entre les 6 régions où la proportion est la plus élevée et les 6 régions où elle est la plus faible | % | 4 |
 <!-- /tableau -->
 
-#### Indicateur 204-2.2 : Taux de participation au dépistage organisé du cancer du sein dans la population cible
-
 <!-- tableau id=p011-t337 pages=11 -->
-Indicateur 204-2.2 : Taux de participation au dépistage organisé du cancer du sein dans la population cible
+- **Titre** : Indicateur 204-2.2 : Taux de participation au dépistage organisé du cancer du sein dans la population cible
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 204) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -203,20 +202,16 @@ Indicateur 204-2.2 : Taux de participation au dépistage organisé du cancer du 
 | Ecart type à la moyenne des régions | % | 1,30 |
 <!-- /tableau -->
 
-#### Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
-
 <!-- tableau id=p011-t427 pages=11 -->
-Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
+- **Titre** : Indicateur 204-2.3 : Consommation annuelle d’alcool par habitant de plus de 15 ans
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 204) | Unité | Prévision 2010 |
 | --- | --- | --- |
 | Consommation annuelle d’alcool par habitant de plus de 15 ans | Litres d’alcool pur | 11,9 |
 <!-- /tableau -->
 
-#### Indicateur 204-2.4 : Prévalence du tabagisme quotidien chez les jeunes
-
 <!-- tableau id=p011-t512 pages=11 -->
-Indicateur 204-2.4 : Prévalence du tabagisme quotidien chez les jeunes
+- **Titre** : Indicateur 204-2.4 : Prévalence du tabagisme quotidien chez les jeunes
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 204) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -363,10 +358,8 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -385,10 +378,8 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 <!-- p. 21 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention et sécurité sanitaire 21 -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -409,10 +400,8 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -426,10 +415,8 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 | Total |  | 238 096 311 | 225 690 110 | 463 786 421 | 2 500 000 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t544 pages=22 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -446,10 +433,8 @@ En 2010, le ministère chargé de la santé assurera directement le pilotage d'e
 <!-- p. 23 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention et sécurité sanitaire 23 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -473,10 +458,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p024-t342 pages=24 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p024-t342 pages=24 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -509,10 +493,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- p. 25 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 204 Prévention et sécurité sanitaire 25 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p025-t137 pages=25 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p025-t137 pages=25 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -529,10 +512,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p026-t236 pages=26 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -862,7 +843,7 @@ La participation des usagers s’exerce à différents niveaux (national, régio
 #### INDICATEUR 1.1 : Taux de participation des associations aux instances auxquelles elles doivent participer
 
 <!-- tableau id=p045-t366 pages=45 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,7 +937,7 @@ Le Programme National Nutrition Santé (PNNS) a pour objectif d’améliorer l�
 #### INDICATEUR 3.1 : Taux de reconnaissance des campagnes de l’INPES portant sur la nutrition
 
 <!-- tableau id=p047-t601 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -973,7 +954,7 @@ L’indicateur est renseigné sur la base d’enquêtes réalisées auprès d’
 #### INDICATEUR 3.2 : Prévalence de l’obésité et du surpoids chez l’enfant
 
 <!-- tableau id=p048-t148 pages=48 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -990,7 +971,7 @@ L’impact sur la santé humaine des dégradations de l'environnement fait parti
 #### INDICATEUR 4.1 : Evolution de la proportion de la population alimentée par de l’eau non conforme pour les paramètres microbiologiques et pesticides
 
 <!-- tableau id=p048-t643 pages=48 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,7 +991,7 @@ Indicateur relatif aux pesticides : La proportion de la population alimentée pa
 #### INDICATEUR 4.2 : Taux de déclarations obligatoires sur les risques d’intoxication au plomb ayant fait l’objet d’une enquête
 
 <!-- tableau id=p049-t311 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,7 +1010,7 @@ Mieux se préparer et mieux répondre aux urgences sanitaires était l’un des 
 #### INDICATEUR 5.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années
 
 <!-- tableau id=p050-t160 pages=50 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1044,7 +1025,7 @@ Il s’agit des plans nationaux et procédures créées ou modifiées suite à d
 #### INDICATEUR 5.2 : Pourcentage de membres de la réserve sanitaire d’intervention ayant bénéficié d’une formation dans l’année écoulée
 
 <!-- tableau id=p050-t407 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,7 +1041,7 @@ La pénurie de greffons reste un enjeu majeur de santé. Un des objectifs de l�
 #### INDICATEUR 6.1 : Nombre de greffes d’organes
 
 <!-- tableau id=p050-t672 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1081,7 +1062,7 @@ Dans le cadre de son second projet d’établissement « Ambition 2010 » et du 
 #### INDICATEUR 7.1 : Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- tableau id=p051-t300 pages=51 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1098,10 +1079,8 @@ Délai moyen AMM nationale : Le délai de traitement s’entend entre la date de
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p052-t221 pages=52 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,7 +1100,7 @@ Délai moyen AMM nationale : Le délai de traitement s’entend entre la date de
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p052-t595 pages=52 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2009 | CP réalisés au 31/12/2009 | AE demandées pour 2010 | CP demandés pour 2010 | CP sur engage-ments à couvrir après 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,7 +1109,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p052-t686 pages=52 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2010 | CP sur engagements à couvrir après 2010 |  |
 | --- | --- | --- |
@@ -1151,10 +1130,8 @@ Les crédits du programme servent principalement à la mise en œuvre des plans 
 <!-- p. 54 -->
 <!-- entete-page: 54 Prévention et sécurité sanitaire Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t170 pages=54 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1194,10 +1171,8 @@ Enfin, un certain nombre des restes à payer apparaissant dans les systèmes d�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 11 : Pilotage de la politique de santé publique
-
 <!-- tableau id=p055-t207 pages=55 -->
-ACTION n° 11 : Pilotage de la politique de santé publique
+- **Titre** : ACTION n° 11 : Pilotage de la politique de santé publique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1207,10 +1182,8 @@ ACTION n° 11 : Pilotage de la politique de santé publique
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t346 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1252,10 +1225,8 @@ Ces crédits correspondent :
 <!-- p. 57 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 57 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t154 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1312,10 +1283,8 @@ En matière de frais de justice, il est également prévu une subvention à l’
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t197 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1364,10 +1333,8 @@ Ces crédits destinés à l’échelon régional se répartissent comme suit: 1,
 
 Ces crédits sont destinés notamment à l’achat de kits de prélèvement sanguin à destination des forces de l’ordre dans le cadre de la sécurité routière (alcool et stupéfiants).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t679 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1406,10 +1373,8 @@ Ces crédits permettent le financement d’actions contre la violence. Plusieurs
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p061-t667 pages=61 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1486,10 +1451,8 @@ Les crédits sont destinés à assurer le financement  de la lutte contre les ar
 
 - évaluer la couverture et l’efficacité des interventions. 3. Tuberculose et vaccinations : 51,14 M€ en AE et CP 30,18 M€ en AE et CP permettent le financement des structures habilitées pour la lutte contre la tuberculose suite à la recentralisation des compétences sanitaires décidée par la loi du 13 août 2004 relative aux libertés et responsabilités locales et mise en place depuis le 1er janvier 2006. Ces crédits permettent en 2010 de financer des établissements publics de santé et des centres de santé dans les départements dans lesquels les conseils généraux ont décidé de ne pas poursuivre la gestion de la compétence. Le nombre de départements pour lesquels des structures doivent être habilitées pour remplir cette mission augmente chaque année du fait du retrait progressif des conseils généraux sur cette compétence. Ces structures ont plusieurs axes d’intervention, tous en adéquation avec les orientations fixées par le programme national de lutte contre la tuberculose présenté par Madame la Ministre de la santé, de la jeunesse et des sports le 11 juillet 2007. Parmi les missions de ces structures figurent la réalisation des enquêtes autour d’un cas, le dépistage, l’accès aux soins des publics précaires, le renforcement de la connaissance épidémiologique, l’harmonisation des pratiques sur le territoire. Ces crédits ont vocation à être mis en œuvre de manière territorialisée par les agences régionales de santé, qui veilleront à ce titre à assurer une meilleure coordination entre les actions de prévention et de dépistage ainsi qu’une couverture territoriale harmonisée de l’ensemble des besoins. 20,96 M€ en AE et CP permettent le financement des structures habilitées pour réaliser des vaccinations suite à la recentralisation des compétences sanitaires décidée par la loi du 13 août 2004 relative aux libertés et responsabilités locales et mise en place depuis le 1er janvier 2006. Ces crédits permettent le financement d’établissements publics de santé, de centres de santé ou le cas échéant d’autres porteurs de projets habilités à ce titre (chacun des départements dans lesquels les conseils généraux ont décidé d’abandonner la compétence « vaccinations » dispose en moyenne de deux structures de prise en charge des vaccinations.). Ils ont vocation à mettre en œuvre de manière territorialisée la politique vaccinale. Le nombre de départements pour lesquels des structures doivent être habilitées pour remplir cette mission augmente chaque année du fait du retrait progressif des conseils généraux sur cette compétence. Parmi ces crédits destinés à la politique de vaccination, 0,54 M€ seront utilisés spécifiquement pour la semaine de la vaccination qui se déroulera en avril 2010. Cette action qui a débuté en 2005, vise à promouvoir les vaccinations au travers de partenariats et d’actions locales. Organisée en collaboration avec l’INPES, elle s’inscrit dans un programme de l’OMS-Europe et fonctionne sur la base d’un appel à projets. Elle comprend un nombre de participants en constante augmentation, 5 régions en 2007, 10 régions en 2008, 19 régions et un département en 2009. La participation de l’ensemble des régions est attendue pour 2010.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t597 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1553,10 +1516,8 @@ Ces crédits sont dédiés à :
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p066-t518 pages=66 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1637,10 +1598,8 @@ Le montant des crédits affectés à l’échelon régional sur la thématique d
 <!-- p. 69 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 204 Prévention et sécurité sanitaire 69 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t154 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1708,10 +1667,8 @@ Pour 2010, la poursuite du plan « Qualité de vie des personnes atteintes de ma
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p071-t352 pages=71 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1787,10 +1744,8 @@ Ces crédits sont destinés à poursuivre les actions prévues dans le cadre des
 
 - études spécifiques dans le domaine du bruit et de l’habitat.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t630 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1816,10 +1771,8 @@ La poursuite de l’étude Nutrinet, étude de cohorte sur les comportements ali
 
 Ces crédits sont destinés au financement d’activités internationales par le soutien à l’OMS pour ses travaux dans le domaine des champs électromagnétiques, de l’habitat et sur le thème « santé-transport », le soutien aux activités du comité européen environnement et santé de l’OMS, ainsi que la réponse aux engagements internationaux de la France dans le cadre de l’accès équitable à l’eau.
 
-#### ACTION n° 16 : Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires
-
 <!-- tableau id=p074-t576 pages=74 -->
-ACTION n° 16 : Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires
+- **Titre** : ACTION n° 16 : Réponse aux alertes et gestion des urgences, des situations exceptionnelles et des crises sanitaires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1829,10 +1782,8 @@ ACTION n° 16 : Réponse aux alertes et gestion des urgences, des situations exc
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t715 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1885,10 +1836,8 @@ Les crédits de subvention sur cette action concernent l’Établissement de Pr�
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t197 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1916,10 +1865,8 @@ Les crédits de subvention pour charges de service public représentent 23,70 M�
 
 - 13,60 M€ de subvention à l’Agence de la biomédecine (ABM).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t623 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1957,10 +1904,8 @@ Cette action a vocation à accueillir les dotations dédiées aux ARS, dès que 
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p078-t221 pages=78 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1975,7 +1920,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p078-t427 pages=78 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -1995,10 +1940,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p078-t714 pages=78-79 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs sous | hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2021,10 +1964,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-#### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p079-t362 pages=79 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2010 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2010 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2077,10 +2018,9 @@ Les orientations stratégiques définies dans le contrat de performance de l'Age
 <!-- p. 81 -->
 <!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 81 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p081-t144 pages=81 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p081-t144 pages=81 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2100,7 +2040,7 @@ Le PLF 2010 intègre plus spécifiquement le financement, par l’augmentation d
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p081-t532 pages=81 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2118,7 +2058,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 82 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p082-t131 pages=82 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2132,8 +2072,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p082-t334 pages=82 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p082-t334 pages=82 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2142,10 +2083,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 
 Le total des charges non décaissables qui sont déduites des frais de fonctionnement s’élève à 1 125 K€. Le poste le plus élevé des frais de fonctionnement du BP 2009 concerne l’activité du registre France Greffe de Moelle, pour un montant de 24,4 M€, et est principalement constitué des prestations facturées au titre des greffons importés de l’étranger. Les dépenses de communication correspondent aux actions de promotion du don d’organes et du don de moelle osseuse, notamment au travers de différentes campagnes nationales annuelles de communication. L‘Agence met aussi en place une information auprès du grand public et des professionnels de santé concernant l’assistance médicale à la procréation et le don de gamètes.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p082-t545 pages=82 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -2163,10 +2102,9 @@ Le GIP ADALIS (Addictions Drogues Alcool Info Service) est un groupement d’int
 
 Il a, notamment, pour fonction la gestion de services accessibles par téléphone et par internet, ainsi que la gestion du répertoire national des structures spécialisées dans les différents domaines de l’addictologie. Ce GIP, créé pour une période de deux ans à compter du 1er janvier 2009 s’est substitué au groupement d’intérêt public « Drogues Alcool Tabac Info Services » (DATIS). Sa création répond à la nécessité d’offrir un service adapté aux enjeux actuels de la prévention et de la prise en charge des addictions, notamment par la prise en compte des addictions sans substances dont celles aux jeux. Le ministère de la santé et des sports a engagé une rationalisation de la téléphonie sanitaire dont l’INPES et le GIP ADALIS constituent des acteurs majeurs. Dans ce contexte, et dans l’attente de la détermination du schéma définitif de ce projet, il a été décidé de maintenir à titre dérogatoire le GIP ADALIS ex-DATIS dans le statut d’opérateur en PLF 2010 bien que les crédits soient attribués au GIP ADALIS par l’INPES dans le cadre de son pilotage national de la téléphonie sociale.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p083-t318 pages=83 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p083-t318 pages=83 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 |  | Exécution 2008 | Exécution 2008 | LFI 2009 | LFI 2009 | PLF 2010 | PLF 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2177,7 +2115,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p083-t444 pages=83 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2192,7 +2130,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p083-t621 pages=83 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2209,18 +2147,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p084-t182 pages=84 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p084-t182 pages=84 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 3 000 | 919 |  | 20 | 3 939 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p084-t268 pages=84 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -2259,10 +2196,9 @@ L’AFSSA se rattache à l’action n° 15 « Prévention des risques liés à l
 
 Conformément aux analyses de la mission RGPP, notamment pour en optimiser le fonctionnement et rendre plus lisible le système d’agences d’expertise sanitaire, intégrer l’ensemble des expositions, en élargir la pluridisciplinarité, la loi 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires, habilite le gouvernement à procéder par ordonnance à la reconfiguration de l’AFSSA et de l’AFFSET en vue de leur rapprochement.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p085-t306 pages=85 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p085-t306 pages=85 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2271,10 +2207,8 @@ FINANCEMENT DE L’ÉTAT
 | Total | 6 794 | 6 794 | 7 800 | 7 800 | 8 500 | 8 500 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p085-t450 pages=85 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 * | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -2282,9 +2216,8 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | › - sous plafond opérateurs | 1 051 | 1 107 | 1 069 |
 | › - hors plafond opérateurs | 56 | 43 | 76 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
-
-** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (206 Sécurité et qualité sanitaires de l’alimentation). AFSSAPS - AGENCE FRANÇAISE DE SÉCURITÉ SANITAIRE DES PRODUITS DE SANTÉ
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (206 Sécurité et qualité sanitaires de l’alimentation). AFSSAPS - AGENCE FRANÇAISE DE SÉCURITÉ SANITAIRE DES PRODUITS DE SANTÉ
 <!-- /tableau -->
 
 L’Agence française de sécurité sanitaire des produits de santé (AFSSAPS), établissement public de l’État, placé sous la tutelle du ministre chargé de la santé, a été créée par la loi du 1er juillet 1998 instituant un dispositif de veille et de sécurité sanitaires afin d’évaluer les bénéfices et les risques liés à l’utilisation des produits de santé et, de manière générale, de contribuer par ses diverses formes d’intervention à ce que les risques liés à la nature même de ces produits puissent être identifiés, analysés et maîtrisés dans toute la mesure du possible, en prenant en compte les besoins thérapeutiques et les impératifs de continuité des soins.
@@ -2302,10 +2235,9 @@ Elle ambitionne en particulier de poursuivre la réduction des délais liés à 
 
 La subvention pour charges de service public (8,4 M€ en 2008, 9,5 M€ en 2009) ne représente qu’une partie des recettes totales de l’AFSSAPS (plus de 100M€ en 2008). Elle augmente de + 0,6M€ entre 2009 et 2010. Cette subvention est imputée à la sous-action 17-1 de l’action 17 : « Qualité, sécurité et gestion des produits de santé et du corps humain ».
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p086-t566 pages=86 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p086-t566 pages=86 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2322,7 +2254,7 @@ Les ventes de prestations ont représentées 11 % des recettes de fonctionnement
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p087-t155 pages=87 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2337,7 +2269,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p087-t332 pages=87 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2351,18 +2283,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p087-t536 pages=87 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p087-t536 pages=87 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 71 290 | 31 321 | 0 | 12 514 | 115 125 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p087-t621 pages=87 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -2402,10 +2333,9 @@ En 2010, l’AFSSET apportera sa contribution à la mise en œuvre du plan sant�
 <!-- p. 89 -->
 <!-- entete-page: PLF 2010 Prévention et sécurité sanitaire OPÉRATEURS Programme n° 204 89 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p089-t157 pages=89 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p089-t157 pages=89 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2416,10 +2346,8 @@ FINANCEMENT DE L’ÉTAT
 
 Le montant de la subvention pour charges de service public inscrit dans le projet de loi de finances 2010 concernant l’AFSSET s’élève à 4 500 000 € au titre du programme « Prévention et sécurité sanitaire.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p089-t326 pages=89 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 * | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -2427,7 +2355,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | › - sous plafond opérateurs | 105 | 115 | 139 |
 | › - hors plafond opérateurs | 9 | 12 | 8 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (111 Amélioration de la qualité de l’emploi et des relations du travail). EPRUS - ETABLISSEMENT DE PRÉPARATION ET DE RÉPONSE AUX URGENCES SANITAIRES
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (111 Amélioration de la qualité de l’emploi et des relations du travail). EPRUS - ETABLISSEMENT DE PRÉPARATION ET DE RÉPONSE AUX URGENCES SANITAIRES
 <!-- /tableau -->
 
 L’établissement de préparation et de réponse aux urgences sanitaires (EPRUS) a été institué par la loi n°2007-294 du 5 mars 2007 relative à la préparation du système de santé à des menaces sanitaires de grande ampleur. Il assure la gestion des moyens de lutte contre les menaces sanitaires graves, tant du point de vue humain (réserve sanitaire) qu’au plan matériel (produits de santé). Il est sous la tutelle du ministère chargé de la santé. L’EPRUS a pour mission de gérer administrativement et financièrement la réserve sanitaire chargée de répondre à des situations exceptionnelles, constitutives de menaces sanitaires graves ou porteuses d'un risque majeur de désorganisation du système de soins. La réserve sanitaire n’a vocation à intervenir qu’en situation de catastrophe, d’urgence ou de menace sanitaires graves lorsque les moyens habituels du système sanitaire ou des services chargés d’une mission de sécurité civile ne suffisent pas. Elle est mobilisée par un arrêté conjoint des ministres de la santé et de l’intérieur. En outre, l’EPRUS a pour mission d’acquérir, de fabriquer, d’importer, de distribuer des produits et services nécessaires à la protection de la population face aux menaces sanitaires graves. Il peut également financer des actions de prévention des risques sanitaires majeurs. A cette fin, il lui appartient :
@@ -2445,10 +2373,9 @@ C’est dans ce cadre que l’EPRUS a perçu une dotation complémentaire de 46 
 
 - les opérations engagées au titre de 2009 et qui vont se poursuivre en 2010 avec le paiement des vaccins contre la grippe A (H1N1), les dispositifs médicaux (principalement les masques), les frais de répartiteurs, de transport et de gestion des stocks, - Le renouvellement des stocks de produits de santé et les dépenses récurrentes (dépenses de fonctionnement, dépenses de personnel etc.).
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p090-t507 pages=90 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p090-t507 pages=90 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2467,7 +2394,7 @@ L’établissement de préparation et de réponse aux urgences sanitaires est fi
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p091-t155 pages=91 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2482,7 +2409,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p091-t332 pages=91 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2496,8 +2423,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p091-t536 pages=91 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p091-t536 pages=91 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2527,10 +2455,9 @@ L’Institut National du Cancer (INCa) a une mission générale de coordination 
 
 - l’expertise. L'INCa relève de l’action n° 14 « Prévention des maladies chroniques et qualité de vie des malades », sous-action n° 14.2 « Cancer ». L’INCa est constitué, dans des conditions prévues par le décret n° 2005-419 du 3 mai 2005, sous forme d’un groupement d’intérêt public sans limitation de durée entre l’État et les différents acteurs de la lutte contre le cancer (caisses nationales d’assurance maladie, INSERM, CNRS, fédérations hospitalières et associations de patients). L’État est représenté au conseil d’administration du GIP INCa par le ministère chargé de la santé et par le ministère chargé de la recherche. Un contrat d'objectif et de performance entre l'INCa et ces deux ministères doit être signé au second semestre 2009. L’institut est positionné comme une agence nationale sanitaire et scientifique en cancérologie. Il agit à travers les structures existantes par des actions incitatives, des partenariats, des appels à projets soumis à expertise extérieure, collégiale et compétitive. Il réalise, mobilise et coordonne l’expertise en cancérologie et a le rôle de référent et d’expert pour l’État dans ce domaine.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p092-t408 pages=92 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p092-t408 pages=92 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2555,7 +2482,7 @@ Les recettes de l’INCa se composent de deux subventions pour charges de servic
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p093-t155 pages=93 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2570,7 +2497,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p093-t332 pages=93 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2584,8 +2511,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p093-t536 pages=93 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p093-t536 pages=93 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2597,10 +2525,8 @@ Avertissement : Les dépenses 2009 présentées par destination n’incluent pas
 | Total | 13 837 | 26 043 | 65 239 | 665 | 105 784 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p093-t680 pages=93 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -2627,10 +2553,9 @@ La loi relative à la politique de santé publique du 9 août 2004 a précisé e
 
 - il établit des programmes de formation à l’éducation pour la santé. L’ensemble des missions de l’INPES sont réparties au sein de l’action n°2 « accès à la santé et éducation à la santé » du programme, pour lequel l’Etat subventionne l’INPES à hauteur de 34,5 M€. L’INPES est placé sous la tutelle du ministre chargé de la santé (art. L1417-1 du CSP). La direction générale de la santé (DGS) est en charge de la tutelle budgétaire, administrative et stratégique de l’INPES. Les orientations stratégiques de l’agence ont été approuvées par la DGS et un projet d’établissement est en cours d’élaboration. A l’issue de la mission IGAS en cours, un contrat de performance entre l’Etat et l’établissement sera finalisé. L’institut suit l’indicateur de performance « taux de reconnaissance des campagnes de l’INPES portant sur la nutrition ». L’INPES est chargé de conduire une importante démarche de rationalisation de la téléphonie santé. L’institut va conduire un projet de redéploiement des activités du GIP « Addictions Drogues Alcool Info Service » à compter du 1er janvier 2010. Dans ce cadre, il est proposé de relever le montant de la dotation de 3,5 M€ afin de lui donner les moyens d’assurer directement le financement des actions du GIP.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p094-t520 pages=94 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p094-t520 pages=94 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2649,7 +2574,7 @@ L’INPES perçoit une contribution des régimes obligatoires d’assurance mala
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p095-t155 pages=95 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2664,7 +2589,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p095-t332 pages=95 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2678,18 +2603,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p095-t536 pages=95 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p095-t536 pages=95 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 10 160 | 4 771 | 97 300 | 900 | 113 131 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p095-t632 pages=95 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -2722,10 +2646,9 @@ L’Institut de veille sanitaire (InVS), établissement public de l’Etat, plac
 
 -poursuivre la montée en charge des Cellules interrégionales d’épidémiologie (17 Cire) qui constituent le maillage régional de l’alerte et de la veille sanitaire, tant en métropole qu’outre-mer ; - améliorer la coordination de la toxico-vigilance et de la biosurveillance ; Dans le cadre des missions de veille, de surveillance et d’alerte qui lui sont confiées par la loi, l’InVS se trouve actuellement très largement impliqué dans la surveillance et le contrôle de la pandémie de grippe A (H1N1) 2009. Son rôle est d’apporter en permanence, de façon réactive, les éléments nécessaires à la connaissance de l’épidémie, de son évolution et de ses paramètres, à sa gestion par les autorités de santé et à la protection des plus vulnérables. Cette mission mobilise à des degrés divers, et pour plusieurs mois, une grande partie des personnels de l’institut. Ceci a contraint l’Institut d’une part, à rééchelonner le calendrier de certaines activités, comme par exemple l’exploitation des résultats des études menées par d’autres agences auxquelles l’InVS participe, de la valorisation des données par la production de livrables, de la rédaction d’articles ou de rapports portant sur l’analyse des données recueillies et d’autre part, à renforcer transitoirement les effectifs en CIRE (Cellule interrégional d’épidémiologie). L’augmentation du plafond d’emploi de 5 ETP en 2010, permettra à l’InVS de pérenniser certains de ces emplois afin de consolider les CIRE en tant qu’échelon opérationnel régional dédié à l’alerte, l’analyse et l’évaluation du risque ainsi qu’à l’investigation.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p097-t381 pages=97 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p097-t381 pages=97 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2737,7 +2660,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p097-t547 pages=97 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2755,7 +2678,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 98 Prévention et sécurité sanitaire Programme n° 204 OPÉRATEURS PLF 2010 -->
 
 <!-- tableau id=p098-t131 pages=98 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2769,18 +2692,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p098-t334 pages=98 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p098-t334 pages=98 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 28 482 | 5 954 | 24 944 | 3 685 | 63 065 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p098-t431 pages=98 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -2875,10 +2797,8 @@ humain
 <!-- p. 100 -->
 <!-- entete-page: 100 Prévention et sécurité sanitaire Programme n° 204 ANALYSE DES COÛTS PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p100-t171 pages=100 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3001,10 +2921,8 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p106-t254 pages=106 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -3013,10 +2931,8 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 | Total |  | 16 640 000 | 107 940 160 | 124 580 160 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p106-t384 pages=106 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -3030,10 +2946,8 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t255 pages=107 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3042,10 +2956,8 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 | Total |  | 38 780 613 | 86 009 740 | 124 790 353 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p107-t385 pages=107 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3057,10 +2969,8 @@ INDICATEUR 3.1 Taux d’internes ayant effectué l’année-recherche qui partic
 <!-- p. 108 -->
 <!-- entete-page: 108 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p108-t237 pages=108 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -3083,10 +2993,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p109-t342 pages=109 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p109-t342 pages=109 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -3114,10 +3023,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 <!-- p. 110 -->
 <!-- entete-page: 110 Offre de soins et qualité du système de soins Programme n° 171 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (1)
-
-<!-- tableau id=p110-t137 pages=110 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+<!-- tableau id=p110-t137 pages=110 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -3133,10 +3041,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p111-t236 pages=111 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3236,7 +3142,7 @@ Le pilotage des systèmes d’information apparaît comme un des éléments esse
 #### INDICATEUR 1.1 : Taux d’évolution des délais compris entre le recueil des données du dernier établissement et la production de l’échelle nationale des coûts par l’Agence technique de l’information sur l’hospitalisation (ATIH)
 
 <!-- tableau id=p115-t352 pages=115 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3252,7 +3158,7 @@ L’amélioration de la qualité et de l’efficacité du système de soins pass
 #### INDICATEUR 2.1 : Taux de levée des conditions mises à la certification par la Haute Autorité de Santé (HAS)
 
 <!-- tableau id=p115-t732 pages=115 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3275,7 +3181,7 @@ L’État finance des dispositifs qui visent à l’amélioration de la recherch
 #### INDICATEUR 3.1 : Taux d’internes ayant effectué l’année-recherche qui participent à des fonctions de recherche à un an et cinq ans après la fin des études médicales.
 
 <!-- tableau id=p116-t421 pages=116 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3305,7 +3211,7 @@ Afin de garantir une offre de soins ambulatoires de premier recours, organisée,
 #### INDICATEUR 4.1 : Pourcentage des étudiants en médecine s’orientant vers la médecine générale de premier recours
 
 <!-- tableau id=p117-t235 pages=117 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3321,10 +3227,8 @@ Il s’agit de mesurer via des enquêtes de population le taux d’externes ayan
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p118-t221 pages=118 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3342,10 +3246,8 @@ Les dépenses de personnel figurent dans le programme “ Conduite et soutien de
 <!-- p. 119 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 171 Offre de soins et qualité du système de soins 119 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p119-t173 pages=119 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3361,7 +3263,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant des engagements sur années antérieures non couverts par des paiements au 31/12/2008, soit 9 638 960 €, porte principalement sur des opérations d'investissement transférées en LFI 2009 sur le programme 123 "conditions de vie outre-mer" de la mission Outre-mer. Après retrait de ces opérations et régularisation d'opérations terminées antérieurement à 2009, le solde des engagements non couverts par des CP, est ramené à 1 M€. Ce montant correspond à des engagements pluriannuels concernant les marchés, conventions et études, les actions de modernisation et la formation médicale dont les paiements afférents devraient intervenir dès l’année suivante.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant des engagements sur années antérieures non couverts par des paiements au 31/12/2008, soit 9 638 960 €, porte principalement sur des opérations d'investissement transférées en LFI 2009 sur le programme 123 "conditions de vie outre-mer" de la mission Outre-mer. Après retrait de ces opérations et régularisation d'opérations terminées antérieurement à 2009, le solde des engagements non couverts par des CP, est ramené à 1 M€. Ce montant correspond à des engagements pluriannuels concernant les marchés, conventions et études, les actions de modernisation et la formation médicale dont les paiements afférents devraient intervenir dès l’année suivante.
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -3369,10 +3271,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Niveau et qualité de l’offre de soins
-
 <!-- tableau id=p120-t207 pages=120 -->
-ACTION n° 01 : Niveau et qualité de l’offre de soins
+- **Titre** : ACTION n° 01 : Niveau et qualité de l’offre de soins
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3382,10 +3282,8 @@ ACTION n° 01 : Niveau et qualité de l’offre de soins
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p120-t346 pages=120 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3405,10 +3303,8 @@ Les crédits de fonctionnement inscrits pour cette action au titre de l’exerci
 
 Par ailleurs, au titre des autres dépenses de fonctionnement, une subvention d’un montant de 3 000 000 M€ en AE et CP est prévue pour le CNOM en vue du fonctionnement du dispositif de Formation médicale continue (FMC).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p120-t696 pages=120 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3458,10 +3354,8 @@ La subvention prévue pour la Haute autorité de santé s’élève à 6 230 160
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p122-t451 pages=122 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3507,10 +3401,8 @@ L’ATIH a été créée par le décret n° 2000-1282 du 26 décembre 2000 afin 
 <!-- p. 124 -->
 <!-- entete-page: 124 Offre de soins et qualité du système de soins Programme n° 171 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p124-t154 pages=124 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3524,10 +3416,8 @@ Les crédits d’intervention prévus pour cette action concernent la subvention
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p125-t221 pages=125 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3542,7 +3432,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p125-t427 pages=125 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -3558,10 +3448,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p125-t637 pages=125 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3589,10 +3477,9 @@ Les activités permettant de produire le programme de médicalisation du systèm
 
 Ce service MT2A est géré dans le cadre d’un budget annexe et financé par le fonds pour la modernisation des établissements de santé publics et privés (article 40 III ter de la loi du 23 décembre 2000 de financement de la sécurité sociale pour 2001).
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p126-t655 pages=126 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p126-t655 pages=126 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3607,7 +3494,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p127-t155 pages=127 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3622,7 +3509,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p127-t332 pages=127 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3636,8 +3523,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p127-t536 pages=127 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p127-t536 pages=127 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3656,10 +3544,9 @@ Le Centre national de gestion des praticiens hospitaliers et des personnels de d
 
 Les modalités de financement du CNG sont définies par l’article 116 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p128-t328 pages=128 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p128-t328 pages=128 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3671,7 +3558,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p128-t481 pages=128 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3686,7 +3573,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p128-t658 pages=128 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -3703,18 +3590,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 #### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p129-t182 pages=129 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p129-t182 pages=129 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 41 331 | 11 441 |  | 334 | 53 106 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p129-t268 pages=129 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -3777,10 +3663,8 @@ Modernisation du système de soins
 
 Modernisation du système de soins
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p130-t586 pages=130 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3872,10 +3756,8 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p135-t254 pages=135 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -3885,10 +3767,8 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 | Total |  | 585 000 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p135-t413 pages=135 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -3903,10 +3783,8 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p136-t255 pages=136 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -3916,10 +3794,8 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 | Total |  | 540 000 000 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p136-t413 pages=136 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -3932,10 +3808,8 @@ Les trois actions qui composent le programme “ protection maladie ” visent �
 <!-- p. 137 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 183 Protection maladie 137 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p137-t237 pages=137 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -3953,10 +3827,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (8)
-
-<!-- tableau id=p138-t342 pages=138-139 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
+<!-- tableau id=p138-t342 pages=138-139 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -4018,10 +3891,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p140-t236 pages=140 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4086,7 +3957,7 @@ Les prestations de CMU complémentaire sont versées, au choix du bénéficiaire
 | Nombre de bénéficiaires de la CMU complémentaire (moyenne annuelle) | 4 409 665 | 4 487 207 | 4 486 102 | 4 278 693 |
 | Nombre de bénéficiaires de l'aide à l'acquisition d'une complémentaire santé* | 177 710 | 240 664 | 329 669 | 441 948 |
 
-* Nombre de bénéficiaires ayant utilisé l'attestation délivrée par les caisses d'assurance maladie Les ressources du fonds CMU
+- **Note** : * Nombre de bénéficiaires ayant utilisé l'attestation délivrée par les caisses d'assurance maladie Les ressources du fonds CMU
 <!-- /tableau -->
 
 La loi de financement de la sécurité sociale pour 2009 et la loi de finances initiale pour 2009 ont introduit des modifications importantes des recettes du fonds CMU :
@@ -4186,7 +4057,7 @@ La loi a prévu des dispositifs pour favoriser l’accès aux soins des personne
 #### INDICATEUR 1.1 : Accès aux soins des bénéficiaires de la CMUc
 
 <!-- tableau id=p147-t354 pages=147 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4211,7 +4082,7 @@ En brut, les données sont exprimées en points d’écart pour les deux premier
 #### INDICATEUR 1.2 : Divergence entre les ressources déclarées et les ressources contrôlées
 
 <!-- tableau id=p147-t720 pages=147 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4230,7 +4101,7 @@ Une politique de contrôle adaptée doit contribuer à garantir que les droits �
 #### INDICATEUR 2.1 : Délai moyen d’instruction des dossiers
 
 <!-- tableau id=p148-t360 pages=148 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4244,7 +4115,7 @@ Le délai d’instruction correspond au délai qui s’écoule entre la date de 
 #### INDICATEUR 2.2 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
 
 <!-- tableau id=p148-t541 pages=148 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4266,7 +4137,7 @@ La volonté du législateur est d’assurer une indemnisation rapide, juste et �
 #### INDICATEUR 3.1 : Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p149-t301 pages=149 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4280,7 +4151,7 @@ Précisions méthodologiques suivi mensuel de l’évolution des délais moyens 
 #### INDICATEUR 3.2 : Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p149-t451 pages=149 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4297,10 +4168,8 @@ Précisions méthodologiques suivi mensuel de l'évolution des délais de paieme
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p150-t221 pages=150 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4319,10 +4188,8 @@ Les dépenses de personnel figurent dans le programme “ Conduite et soutien de
 <!-- p. 151 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 151 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p151-t173 pages=151 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4338,7 +4205,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 78 191 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le solde des engagements non couverts par des CP au 31/12/2010 provient :
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le solde des engagements non couverts par des CP au 31/12/2010 provient :
 <!-- /tableau -->
 
 - d’engagements réalisés par les services déconcentrés, en fin d’exercice, qui, de par leur caractère tardif, n’ont pu être honorés des mandatements correspondants ;
@@ -4350,10 +4217,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Accès à la protection maladie complémentaire
-
 <!-- tableau id=p152-t204 pages=152 -->
-ACTION n° 01 : Accès à la protection maladie complémentaire
+- **Titre** : ACTION n° 01 : Accès à la protection maladie complémentaire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4363,10 +4228,8 @@ ACTION n° 01 : Accès à la protection maladie complémentaire
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p152-t343 pages=152 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4384,10 +4247,8 @@ Les crédits de l’action “Accès à la protection maladie complémentaire”
 <!-- p. 153 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 183 Protection maladie 153 -->
 
-#### ACTION n° 02 : Aide médicale de l’Etat
-
 <!-- tableau id=p153-t175 pages=153 -->
-ACTION n° 02 : Aide médicale de l’Etat
+- **Titre** : ACTION n° 02 : Aide médicale de l’Etat
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4397,10 +4258,8 @@ ACTION n° 02 : Aide médicale de l’Etat
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p153-t311 pages=153 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4423,10 +4282,8 @@ Les crédits de l’action “ Aide médicale de l’État ” (AME) recouvrent 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p154-t375 pages=154 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4448,9 +4305,9 @@ Les crédits de l’action FIVA correspondent à la subvention allouée au fonds
 | (dont reprises sur provision) | 57 | 45% | 38 | -33% | 35 | 0% |
 | Résultat net | -6 | -- | -25 | -- | -200 | -- |
 | Résultat cumulé | 300 | -2% | 275 | -8% | 75 | -73% |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF / 6C) Les ressources totales prévisionnelles du FIVA s’élèvent en 2010 à 400 M€ :
+- **Source** : Direction de la sécurité sociale (SDEPF / 6C) Les ressources totales prévisionnelles du FIVA s’élèvent en 2010 à 400 M€ :
+<!-- /tableau -->
 
 - le montant de la dotation de l’Etat au fonds d’indemnisation des victimes de l’amiante s’élève en 2010, à 50 M€ ;
 
@@ -4472,10 +4329,8 @@ Les prévisions de dépenses du FIVA s’élèvent à 600M€, et prennent en co
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p156-t221 pages=156 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4490,7 +4345,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p156-t427 pages=156 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -4506,10 +4361,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p156-t637 pages=156 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4538,10 +4391,9 @@ Directions d’administration centrale chargées de la tutelle : direction de la
 
 - Convention entre l’État et le fonds CMU déterminant les modalités de versement de la dotation budgétaire d’équilibre éventuelle que l’État verse au fonds au titre de sa contribution au financement de la couverture maladie complémentaire. Dans la logique de résultat et de performance de la LOLF, cette convention a évolué, en 2006 pour une application à compter du 1er janvier 2007, vers un contrat d’objectifs entre l’État, le fonds CMU et la CNAMTS. L’opérateur et la CNAMTS, gestionnaire “ de premier niveau ” de la CMUc, sont amenés à fournir des éléments en vue d’une gestion plus efficiente du dispositif de CMUc. Partie “ performance ” L’ensemble des données relatives aux indicateurs de performance qui sont assignés au programme en matière d’accès à la protection maladie complémentaire (voir partie « objectifs et indicateurs de performance », l’objectif 1), est fourni par l’opérateur. Partie “ justification au premier euro ” Voir la partie : Justification des éléments de la dépense par nature des crédits d’intervention de l’action “Accès à la protection maladie complémentaire”.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p157-t625 pages=157 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p157-t625 pages=157 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4562,7 +4414,7 @@ L’article 12 de la loi de financement de la sécurité sociale pour 2009 a int
 #### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p158-t265 pages=158 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -4577,7 +4429,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p158-t442 pages=158 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -4589,10 +4441,8 @@ Tableau de financement abrégé (en milliers d’euros)
 | Apport au fonds de roulement | 79 087 | 96 811 | Prélèvement sur le fonds de roulement |  |  |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p158-t600 pages=158 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -4656,10 +4506,8 @@ Fonds d’indemnisation des victimes de l’amiante
 
 Fonds d’indemnisation des victimes de l’amiante
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p159-t593 pages=159 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

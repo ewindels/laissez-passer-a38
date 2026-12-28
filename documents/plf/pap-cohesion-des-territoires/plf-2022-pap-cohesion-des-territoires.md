@@ -296,10 +296,9 @@ Lors du Comité interministériel des villes (CIV) du 29 janvier 2021 à Grigny,
 
 En 2022, les moyens financiers qui sont affectés au programme 147 en faveur des QPV continueront d’être amplifiés, en lien avec ces annonces du CIV : lancement de nouvelles cités éducatives pour atteindre l’objectif fixé par le Premier ministre d’une labellisation de 200 cités dans les QPV, les cités éducatives existantes ayant démontré leur capacité à fédérer tous les acteurs autour de la réussite des enfants ; financement des « bataillons de la prévention », dispositif qui regroupe la création de 300 nouveaux postes d’éducateurs de prévention spécialisée et le recrutement de 300 postes d’adultes-relais formés à la médiation sociale; abondement de 2 Md€ du NPNRU.
 
-### TAXES AFFECTÉES PLAFONNÉES
-
-<!-- tableau id=p013-t252 pages=13 unite="(en millions d'euros)" -->
-TAXES AFFECTÉES PLAFONNÉES
+<!-- tableau id=p013-t252 pages=13 -->
+- **Titre** : TAXES AFFECTÉES PLAFONNÉES
+- **Unité** : (en millions d'euros)
 
 | Programme | Taxe | Plafond 2021 | Plafond 2022 |
 | --- | --- | --- | --- |
@@ -335,7 +334,7 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 ### Indicateur 1.1 : Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc (P109)
 
 <!-- tableau id=p014-t264 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -363,7 +362,7 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 ### Indicateur 2.1 : Fluidité du parc de logements sociaux (P135)
 
 <!-- tableau id=p015-t189 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2019 Réalisation › Sans objet | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -383,7 +382,7 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 ### Indicateur 3.1 : Part de logements sociaux attribués à des ménages sans domicile (P177)
 
 <!-- tableau id=p015-t482 pages=15 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +392,7 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 ### Indicateur 3.2 : Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement (P177)
 
 <!-- tableau id=p015-t602 pages=15 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -408,7 +407,7 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 ### Indicateur 4.1 : Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes (P147)
 
 <!-- tableau id=p016-t193 pages=16 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -421,7 +420,7 @@ En outre, le soutien aux territoires s’appuiera largement sur l’accélérati
 ### Indicateur 5.1 : Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale (P112)
 
 <!-- tableau id=p016-t392 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -752,7 +751,7 @@ Le pilotage du programme ainsi que l’élaboration, la mise en œuvre et l’an
 ### INDICATEUR    mission 1.1 – Part de logements sociaux attribués à des ménages sans domicile
 
 <!-- tableau id=p030-t306 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,7 +796,7 @@ L’animation nationale et territoriale de l’objectif a été intensifiée fin
 ### INDICATEUR mission 1.2 – Taux de réponse positive du SIAO (service intégré d'accueil et d'orientation) aux demandeurs d'hébergement
 
 <!-- tableau id=p031-t175 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,7 +836,7 @@ Le volume du parc d’hébergement étant globalement stable en 2022 par rapport
 ### INDICATEUR 2.1 – Suivi de la contractualisation pluriannuelle entre les opérateurs locaux et l'État
 
 <!-- tableau id=p031-t682 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -881,10 +880,8 @@ La prévision 2021 a été actualisée sur la base d'une estimation de l'état d
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p033-t262 pages=33 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -894,10 +891,8 @@ La prévision 2021 a été actualisée sur la base d'une estimation de l'état d
 | Total | 3 200 000 | 2 782 600 000 | 2 785 800 000 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t411 pages=33 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -912,10 +907,8 @@ La prévision 2021 a été actualisée sur la base d'une estimation de l'état d
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p034-t263 pages=34 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -925,10 +918,8 @@ La prévision 2021 a été actualisée sur la base d'une estimation de l'état d
 | Total | 262 657 | 2 174 256 110 | 2 174 518 767 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t411 pages=34 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -938,10 +929,8 @@ La prévision 2021 a été actualisée sur la base d'une estimation de l'état d
 | Total | 262 657 | 2 199 737 343 | 2 200 000 000 | 0 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p034-t631 pages=34 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -970,10 +959,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p035-t425 pages=35 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p035-t425 pages=35 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -981,10 +969,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total |  | 25 | 25 | 25 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
-
-<!-- tableau id=p035-t609 pages=35-36 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
+<!-- tableau id=p035-t609 pages=35-36 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1009,10 +996,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p037-t286 pages=37 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +1015,8 @@ Les actions de prévention de lutte contre l’exclusion concernant les campemen
 
 L’aide sociale recouvre les prestations auxquelles ont droit les personnes qui ne peuvent pas accéder aux prestations de droit commun. Il s’agit d’aides attribuées dans des circonstances exceptionnelles, notamment les frais de séjour en ESMS de personnes âgées ou handicapées sans domicile fixe, l’allocation simple aux personnes âgées ne disposant pas de droits à la retraite et non éligibles à l’ASPA, de l’allocation différentielle aux adultes handicapés, des aides d’urgence pour personnes atteintes de la maladie de Creutzfeldt Jakob. Cette compétence résiduelle de l’État en matière d’aide sociale relève de l’article L.121-7 du CASF pour lequel la DGCS est compétente. Ces prestations ne relèvent pas de la politique de l’hébergement. Leur caractère de prestation sociale a donc conduit au transfert de la dotation sur le programme 304 - Inclusion sociale et protection des personnes.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p037-t705 pages=37 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1050,10 +1033,8 @@ TRANSFERTS EN CRÉDITS
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p038-t290 pages=38 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1085,10 +1066,8 @@ Les crédits de paiement prévus pour couvrir les engagements au-delà de 2022 s
 
 ### ACTION 1,1 %
 
-### 11 – Prévention de l'exclusion
-
 <!-- tableau id=p039-t242 pages=39 -->
-11 – Prévention de l'exclusion
+- **Titre** : 11 – Prévention de l'exclusion
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1100,10 +1079,8 @@ Les crédits de l’action 11 financent des actions d’accès aux droits, d’i
 
 Ils permettent de financer, d’une part, en partenariat avec la Caisse nationale des allocations familiales, le fonctionnement des aires d’accueil des gens du voyage via une aide au logement temporaire (dispositif dit « ALT2 ») servie aux gestionnaires des aires et d’autre part, des actions en faveur de la résorption des bidonvilles et de la prévention des expulsions locatives ainsi que des subventions à des associations en faveur des gens du voyage.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t485 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1145,10 +1122,8 @@ Au niveau déconcentré, les crédits sont versés à des associations pour pré
 
 ### ACTION 98,5 %
 
-### 12 – Hébergement et logement adapté
-
 <!-- tableau id=p041-t164 pages=41 -->
-12 – Hébergement et logement adapté
+- **Titre** : 12 – Hébergement et logement adapté
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1222,10 +1197,8 @@ La fixation de « tarifs plafonds » pour les centres d’hébergement et de ré
 <!-- p. 43 -->
 <!-- entete-page: PLF 2022 Hébergement parcours vers le logement et insertion des personnes JUSTIFICATION AU PREMIER EURO Programme n° 177 vulnérables 43 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t150 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1361,10 +1334,8 @@ Par ailleurs, elle porte le dispositif d’appartement de coordination thérapeu
 
 ### ACTION 0,3 %
 
-### 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
-
 <!-- tableau id=p048-t175 pages=48 -->
-14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
+- **Titre** : 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1378,10 +1349,8 @@ La Dihal, en s’appuyant sur un travail interministériel et partenarial, est g
 
 Au niveau national, la Dihal s’appuie sur les diverses instances compétences sur son périmètre (CNLE, CNH…). Elle apporte un soutien financier aux principales associations intervenant dans le secteur « Accueil-Hébergement-Insertion » (AHI).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t516 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1504,7 +1473,7 @@ Les aides personnelles au logement visent à diminuer les dépenses de logement 
 ### INDICATEUR mission 1.1 – Taux d'effort net médian des ménages en locatif ordinaire ou en accession selon la configuration familiale et le type de parc
 
 <!-- tableau id=p055-t388 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1578,10 +1547,8 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p057-t262 pages=57 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -1591,10 +1558,8 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 | Total | 13 079 400 000 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t411 pages=57 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -1609,10 +1574,8 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p058-t263 pages=58 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -1621,11 +1584,9 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 | 03 – Sécurisation des risques locatifs | 1 000 000 | 0 |
 | Total | 12 439 300 000 | 0 |
 <!-- /tableau -->
-
-### 2021 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p058-t411 pages=58 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -1635,10 +1596,8 @@ En complément de leur action de solvabilisation des ménages, les aides personn
 | Total | 12 439 300 000 | 0 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p058-t631 pages=58 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,10 +1625,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p059-t425 pages=59 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p059-t425 pages=59 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1677,10 +1635,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total |  | 59 | 59 | 59 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p059-t601 pages=59 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p059-t601 pages=59 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1691,10 +1648,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 60 -->
 <!-- entete-page: 60 Aide à l'accès au logement Programme n° 109 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p060-t150 pages=60 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p060-t150 pages=60 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1709,10 +1665,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p061-t286 pages=61 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1729,10 +1683,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p062-t290 pages=62 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
@@ -1758,10 +1710,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 99,9 %
 
-### 01 – Aides personnelles
-
 <!-- tableau id=p063-t242 pages=63 -->
-01 – Aides personnelles
+- **Titre** : 01 – Aides personnelles
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1801,7 +1751,7 @@ Les aides personnelles au logement sont versées mensuellement aux bénéficiair
 Les tableaux ci-dessous présentent, de façon synthétique, les chiffres-clés concernant les aides personnelles au logement.
 
 <!-- tableau id=p064-t316 pages=64 -->
-Tableau 1 : financement des aides personnelles au logement en 2020 (source : compte financier du FNAL arrêté au 31/12/2020)
+- **Titre** : Tableau 1 : financement des aides personnelles au logement en 2020 (source : compte financier du FNAL arrêté au 31/12/2020)
 
 |  |  | En M€ | En % |
 | --- | --- | --- | --- |
@@ -1816,7 +1766,7 @@ Tableau 1 : financement des aides personnelles au logement en 2020 (source : com
 Tableau 2 : bénéficiaires 2020 des aides personnelles au logement
 
 <!-- tableau id=p064-t516 pages=64 -->
-Nota : données obtenues par « photographie au 30 juin », mois le plus représentatif de la moyenne annuelle du nombre de bénéficiaires.
+- **Titre** : Nota : données obtenues par « photographie au 30 juin », mois le plus représentatif de la moyenne annuelle du nombre de bénéficiaires.
 
 |  | Bénéficiaires (en milliers) |
 | --- | --- |
@@ -1827,7 +1777,7 @@ Nota : données obtenues par « photographie au 30 juin », mois le plus repr�
 <!-- /tableau -->
 
 <!-- tableau id=p064-t642 pages=64 -->
-Tableau 3 : montants moyens mensuels des aides versées au 31/12/2020
+- **Titre** : Tableau 3 : montants moyens mensuels des aides versées au 31/12/2020
 
 | En € | Montant moyen en locatif et foyer | Montant moyen en accession |
 | --- | --- | --- |
@@ -1839,10 +1789,8 @@ Tableau 3 : montants moyens mensuels des aides versées au 31/12/2020
 <!-- p. 65 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Aide à l'accès au logement Programme n° 109 65 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t150 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1892,7 +1840,7 @@ La prévision actualisée des prestations d’APL, d’ALS et d’ALF à verser 
 - du rendement de l’économie budgétaire généré par la réduction de loyer solidarité à hauteur de 1,3 Md€ garantie jusqu’en 2022 par la clause de revoyure conclue avec le mouvement HLM et le premier ministre en mai 2019.
 
 <!-- tableau id=p065-t743 pages=65-66 -->
-Les modalités d’équilibre prévisionnel du FNAL pour 2022 sont détaillées dans le tableau ci-après, en comparaison à l'équilibre de la LFI 2021 :
+- **Titre** : Les modalités d’équilibre prévisionnel du FNAL pour 2022 sont détaillées dans le tableau ci-après, en comparaison à l'équilibre de la LFI 2021 :
 
 | en M€ | 2021 | 2022 |
 | --- | --- | --- |
@@ -1916,10 +1864,8 @@ Ainsi, afin d’assurer l’équilibre du FNAL, la contribution de l’État au 
 
 ### ACTION 0,1 %
 
-### 02 – Information relative au logement et accompagnement des publics en difficulté
-
 <!-- tableau id=p066-t377 pages=66 -->
-02 – Information relative au logement et accompagnement des publics en difficulté
+- **Titre** : 02 – Information relative au logement et accompagnement des publics en difficulté
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1944,10 +1890,8 @@ Les ADIL participent à la mise en œuvre du droit au logement opposable (DALO).
 
 Enfin les ADIL et l’ANIL sont fortement impliquées dans la mise en œuvre du réseau des observatoires locaux des loyers.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t389 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1962,10 +1906,8 @@ La subvention que perçoit chaque ADIL comprend une somme forfaitaire et une par
 
 ### ACTION 0,0 %
 
-### 03 – Sécurisation des risques locatifs
-
 <!-- tableau id=p067-t668 pages=67 -->
-03 – Sécurisation des risques locatifs
+- **Titre** : 03 – Sécurisation des risques locatifs
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2176,10 +2118,8 @@ Outre l’Anah et le FNAP évoqués précédemment, deux autres opérateurs publ
 
 - l’Agence nationale de contrôle du logement social (ANCOLS), chargée de contrôler et d’évaluer l’ensemble des acteurs d’Action Logement et du logement locatif social. L’agence assure la gestion des suites des contrôles qui peuvent mener à la mise en demeure des organismes contrôlés, voire à l’application d’astreintes en cas d’absence de réponse de l’organisme contrôlé. L’ANCOLS est chargée de proposer au ministre en charge du logement les éventuelles sanctions.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p076-t320 pages=76 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2222,7 +2162,7 @@ Enfin, les résultats positifs obtenus par l’accroissement de l’offre de log
 ### INDICATEUR mission 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p077-t584 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 1.1.1 - Pression de la demande sur le logement social | Unité | 2019 Réalisation › Sans objet | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2277,7 +2217,7 @@ Le recentrage des dernières années des aides directes sur les zones les plus t
 ### INDICATEUR 1.2 – Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS et PLS) en zone tendue (A et B1)
 
 <!-- tableau id=p078-t562 pages=78 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2314,7 +2254,7 @@ Cette orientation, mise en évidence par l’indicateur qui rend compte de l’�
 ### INDICATEUR 1.3 – Nombre de personnes reconnues DALO logées ou n'étant plus à reloger pour 100 décisions favorables prises par les commissions DALO sur la même année civile
 
 <!-- tableau id=p079-t407 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2353,7 +2293,7 @@ La poursuite de la mobilisation des contingents réservés de l’État et des a
 ### INDICATEUR 1.4 – Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain
 
 <!-- tableau id=p080-t211 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2435,7 +2375,7 @@ Face à ce constat, le Gouvernement propose, au travers du projet de loi 3DS (di
 ### INDICATEUR 2.1 – Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p082-t255 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2488,7 +2428,7 @@ Le montant de l’aide est majoritairement forfaitaire et continue de s’adapte
 ### INDICATEUR 3.1 – Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p084-t177 pages=84 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2590,7 +2530,7 @@ Le Plan de Relance a par ailleurs mobilisé des moyens très conséquents pour l
 ### INDICATEUR 4.1 – Consommation énergétique globale des logements
 
 <!-- tableau id=p086-t655 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2650,7 +2590,7 @@ De même, la constitution (ou la reconstitution) de pôles de développement urb
 ### INDICATEUR 5.1 – Taux de couverture de la planification urbaine intercommunale
 
 <!-- tableau id=p088-t389 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2716,7 +2656,7 @@ L'intégration des objectifs de réduction de la consommation d'espaces naturels
 ### INDICATEUR 5.2 – Intervention des Etablissements Publics Fonciers (EPF) d’État et locaux en recyclage de friches.
 
 <!-- tableau id=p089-t626 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2755,7 +2695,7 @@ La cible est fixée à 13 %, sur la base d’une augmentation de 1 % par an, e
 ### INDICATEUR 5.3 – Développement des pôles urbains d'intérêt national
 
 <!-- tableau id=p090-t442 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2809,10 +2749,8 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p092-t262 pages=92 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -2827,10 +2765,8 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 | Total | 76 450 000 | 14 530 000 | 439 297 932 | 530 277 932 | 535 000 000 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p092-t478 pages=92 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -2850,10 +2786,8 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p093-t263 pages=93 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2866,10 +2800,8 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 | Total | 76 368 866 | 11 100 000 | 435 992 945 | 523 461 811 | 452 000 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p093-t452 pages=93 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2885,10 +2817,8 @@ Concernant le second sous-indicateur, la valeur-cible recherchée doit être sup
 <!-- p. 94 -->
 <!-- entete-page: 94 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p094-t226 pages=94 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2921,10 +2851,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (47)
-
-<!-- tableau id=p095-t425 pages=95-101 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (47)
+<!-- tableau id=p095-t425 pages=95-101 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (47)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -2981,10 +2910,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (47)
 <!-- p. 101 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Urbanisme territoires et amélioration de l'habitat Programme n° 135 101 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p101-t538 pages=101 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p101-t538 pages=101 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -2996,10 +2924,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 102 -->
 <!-- entete-page: 102 Urbanisme territoires et amélioration de l'habitat Programme n° 135 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p102-t150 pages=102 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p102-t150 pages=102 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -3010,10 +2937,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | Total |  | 1 141 | 344 | 194 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p102-t544 pages=102 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p102-t544 pages=102 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -3029,10 +2955,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p103-t286 pages=103 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3049,10 +2973,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p103-t590 pages=103 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3069,7 +2991,7 @@ TRANSFERTS EN CRÉDITS
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p104-t273 pages=104 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3078,7 +3000,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p104-t396 pages=104 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 |  |  | Consommation au 31/12/2021 | Consommation au 31/12/2021 | Prévision 2022 | Prévision 2022 | 2023 et après |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3090,20 +3012,16 @@ Génération CPER 2021-2027
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p105-t195 pages=105 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 2 085 393 879 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 1 082 441 728 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 1 363 740 952 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 1 804 094 655 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p105-t311 pages=105 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3115,10 +3033,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 1 065 277 932 445 151 765 461 933 950 897 008 940
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p105-t551 pages=105 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -3132,10 +3048,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION 3,3 %
 
-### 01 – Construction locative et amélioration du parc
-
 <!-- tableau id=p106-t242 pages=106 -->
-01 – Construction locative et amélioration du parc
+- **Titre** : 01 – Construction locative et amélioration du parc
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3195,10 +3109,8 @@ Dans le cadre de la révision des schémas départementaux, l’État continue d
 
 En complément de ce dispositif, l’État participe également au financement des dépenses de fonctionnement de ces aires permanentes d’accueil (aide au logement temporaire) dont les crédits figurent à présent au sein du programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » de la présente mission.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p108-t277 pages=108 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3214,10 +3126,8 @@ En complément de ce dispositif, l’État participe également au financement d
 
 ### ACTION 0,8 %
 
-### 02 – Soutien à l'accession à la propriété
-
 <!-- tableau id=p108-t511 pages=108 -->
-02 – Soutien à l'accession à la propriété
+- **Titre** : 02 – Soutien à l'accession à la propriété
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3248,10 +3158,8 @@ Il est notamment complété par les dispositifs suivants :
 
 Par ailleurs, la SGFGAS perçoit également des commissions de gestion au titre du suivi des éco-prêts à taux zéro (éco-PTZ), prêts en faveur de la rénovation énergétique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p109-t369 pages=109 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3273,10 +3181,8 @@ La dotation prévue en 2022 pour ces commissions de gestion de la SGFGAS rattach
 
 ### ACTION 2,9 %
 
-### 03 – Lutte contre l'habitat indigne
-
 <!-- tableau id=p110-t175 pages=110 -->
-03 – Lutte contre l'habitat indigne
+- **Titre** : 03 – Lutte contre l'habitat indigne
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3292,10 +3198,8 @@ L’article 196 de la loi ELAN a généralisé et systématisé l’application 
 
 La simplification des polices de l'habitat indigne, réalisée par ordonnance du 16 septembre 2020, est entrée en vigueur le 1er janvier 2021.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p110-t566 pages=110 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3345,10 +3249,8 @@ Ces crédits sont destinés à majorer les aides de l’Anah au profit des propr
 
 ### ACTION 41,0 %
 
-### 04 – Réglementation, politique technique et qualité de la construction
-
 <!-- tableau id=p111-t626 pages=111 -->
-04 – Réglementation, politique technique et qualité de la construction
+- **Titre** : 04 – Réglementation, politique technique et qualité de la construction
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3369,10 +3271,8 @@ Cette action regroupe les crédits budgétaires relatifs à la politique de qual
 <!-- p. 112 -->
 <!-- entete-page: 112 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p112-t173 pages=112 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3450,10 +3350,8 @@ Les crédits inscrits en 2022 permettront de poursuivre les démarches engagées
 
 ### ACTION 5,5 %
 
-### 05 – Soutien
-
 <!-- tableau id=p114-t520 pages=114 -->
-05 – Soutien
+- **Titre** : 05 – Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3478,10 +3376,8 @@ L’action regroupe également les dotations relatives au haut comité pour le l
 <!-- p. 115 -->
 <!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 115 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p115-t160 pages=115 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3566,10 +3462,8 @@ La dotation budgétaire au profit des Start-ups d’État permet le financement 
 
 ### ACTION 46,5 %
 
-### 07 – Urbanisme et aménagement
-
 <!-- tableau id=p117-t324 pages=117 -->
-07 – Urbanisme et aménagement
+- **Titre** : 07 – Urbanisme et aménagement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3588,10 +3482,8 @@ Cette action comprend aussi les crédits consacrés, depuis 2021, au financement
 <!-- p. 118 -->
 <!-- entete-page: 118 Urbanisme territoires et amélioration de l'habitat Programme n° 135 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p118-t150 pages=118 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3683,10 +3575,8 @@ Ce mécanisme global de compensation budgétaire est introduit pour les établis
 
 ### ACTION 0,0 %
 
-### 09 – Crédits Relance Cohésion
-
 <!-- tableau id=p121-t362 pages=121 -->
-09 – Crédits Relance Cohésion
+- **Titre** : 09 – Crédits Relance Cohésion
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3706,10 +3596,8 @@ S’agissant de la cohésion sociale, il s’agit des trois actions suivantes :
 
 ### ACTION 0,0 %
 
-### 10 – Crédits Relance Écologie
-
 <!-- tableau id=p121-t674 pages=121 -->
-10 – Crédits Relance Écologie
+- **Titre** : 10 – Crédits Relance Écologie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3724,10 +3612,8 @@ Le Plan de relance mobilise des moyens conséquents pour financer des réhabilit
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p122-t226 pages=122 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3744,10 +3630,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p122-t527 pages=122 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3763,10 +3647,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 123 -->
 <!-- entete-page: PLF 2022 Urbanisme territoires et amélioration de l'habitat JUSTIFICATION AU PREMIER EURO Programme n° 135 123 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p123-t140 pages=123 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -3910,10 +3792,9 @@ Les crédits attribués à l’Anah dans le cadre du plan de relance sont mobili
 
 - renforcer les aides au financement de la rénovation des structures d’hébergement.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p127-t618 pages=127 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p127-t618 pages=127 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3937,7 +3818,9 @@ Ces crédits au titre de la relance expliquent les écarts en matière de transf
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p128-t264 pages=128 unite="(en ETPT)" -->
+<!-- tableau id=p128-t264 pages=128 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 174 | 207 |
@@ -4028,10 +3911,9 @@ La CGLLS poursuivra ses missions, en particulier sur les thématiques suivantes�
 
 En sa qualité de garant de certains prêts sur Fonds d’Épargne de la CDC, la CGLLS continuera de garantir les nouveaux produits spécifiques dédiés lancés en 2020 et 2021, à l’instar du PHB Chantiers COVID, des prêts fonciers allongés à 80 ans, des Eco Prêts bonifiés pour l’éradication des passoires thermiques ou la massification des investissements.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p130-t630 pages=130 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p130-t630 pages=130 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4047,7 +3929,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p131-t167 pages=131 unite="(en ETPT)" -->
+<!-- tableau id=p131-t167 pages=131 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 28 | 28 |
@@ -4169,10 +4053,9 @@ Au titre du pilotage de l’agence, les principaux enjeux sont les suivants :
 <!-- p. 134 -->
 <!-- entete-page: 134 Urbanisme territoires et amélioration de l'habitat Programme n° 135 OPÉRATEURS PLF 2022 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p134-t150 pages=134 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p134-t150 pages=134 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4185,7 +4068,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p134-t373 pages=134 unite="(en ETPT)" -->
+<!-- tableau id=p134-t373 pages=134 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 136 | 136 |
@@ -4266,10 +4151,9 @@ Enfin, conformément aux dispositions de l’article R.435-8 du code de la const
 
 Le FNAP a été mobilisé en 2021 dans le cadre du Plan de relance via l’attribution de crédits à hauteur de 20  M€ pour le renforcement du plan de traitement des foyers de travailleurs migrants (10 M€) et pour la création de places d’hébergement (10 M€). Les actions engagées en 2021 se poursuivront en 2022.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p136-t388 pages=136 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p136-t388 pages=136 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4396,7 +4280,7 @@ Enfin, l’État poursuit son action en faveur des territoires concernés par le
 ### INDICATEUR    mission 1.1 – Ecart du taux de création d'entreprises dans les zones prioritaires d'aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p142-t318 pages=142 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4445,7 +4329,7 @@ La prorogation des différents encadrements européens en matière d’aides d�
 ### INDICATEUR 2.1 – Réduction du temps d'accès des usagers à une maison "France Services" et amélioration du service rendu
 
 <!-- tableau id=p143-t478 pages=143 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4485,7 +4369,7 @@ Ainsi, le deuxième sous-indicateur relatif à l’offre de services permet de m
 ### INDICATEUR 2.2 – Impact des crédits FNADT dans les dispositifs contractuels entre l’État et les collectivités locales
 
 <!-- tableau id=p144-t455 pages=144 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4529,7 +4413,7 @@ Pour tenir compte des disparités régionales et des aléas exogènes, la cible 
 ### INDICATEUR 3.1 – Soutenir efficacement les collectivités en demande d’ingénierie pour accélérer leurs projets spécifiques
 
 <!-- tableau id=p145-t492 pages=145 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4575,10 +4459,8 @@ Les prévisions 2022 et 2023 ont également été déterminées en fonction des 
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p147-t262 pages=147 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -4589,10 +4471,8 @@ Les prévisions 2022 et 2023 ont également été déterminées en fonction des 
 | Total | 65 329 442 | 145 077 423 | 210 406 865 | 37 946 000 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p147-t424 pages=147 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -4608,10 +4488,8 @@ Les prévisions 2022 et 2023 ont également été déterminées en fonction des 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p148-t263 pages=148 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -4622,10 +4500,8 @@ Les prévisions 2022 et 2023 ont également été déterminées en fonction des 
 | Total | 65 344 907 | 109 676 423 | 175 021 330 | 17 500 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p148-t425 pages=148 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -4636,10 +4512,8 @@ Les prévisions 2022 et 2023 ont également été déterminées en fonction des 
 | Total | 65 344 907 | 164 631 783 | 229 976 690 | 17 500 000 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p148-t648 pages=148 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4668,10 +4542,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
-
-<!-- tableau id=p149-t425 pages=149-151 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
+<!-- tableau id=p149-t425 pages=149-151 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -4697,10 +4570,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (16)
 <!-- p. 151 -->
 <!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 151 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
-
-<!-- tableau id=p151-t538 pages=151-152 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
+<!-- tableau id=p151-t538 pages=151-152 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -4719,10 +4591,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 152 -->
 <!-- entete-page: 152 Impulsion et coordination de la politique d'aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
-
-<!-- tableau id=p152-t654 pages=152-153 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
+<!-- tableau id=p152-t654 pages=152-153 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -4748,10 +4619,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p154-t286 pages=154 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4764,10 +4633,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p154-t536 pages=154 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4792,7 +4659,7 @@ Le programme 112 fait l’objet d’une mesure de transfert en PLF 2022. Cette m
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p155-t273 pages=155 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4801,7 +4668,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p155-t396 pages=155 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4810,7 +4677,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p155-t519 pages=155 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2022 | CP sur engagements à couvrir après 2022 |
 | --- | --- | --- |
@@ -4839,7 +4706,7 @@ Au total, les crédits affectés aux CPER, toutes générations confondues, repr
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p156-t366 pages=156 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4861,20 +4728,16 @@ Par ailleurs, la ventilation des crédits par territoire n’a qu’une valeur i
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p157-t195 pages=157 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 339 849 571 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 191 418 840 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 253 460 026 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 277 808 385 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p157-t311 pages=157 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4886,10 +4749,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 277 957 896 95 543 152 67 415 813 85 244 389
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p157-t551 pages=157 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -4899,7 +4760,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 La couverture des engagements 2022 nécessite un montant de 137,6 M€ en CP dès 2022, soit un taux de 65 % dès la première année d’engagement (hors FDC).
 
 <!-- tableau id=p157-t698 pages=157 -->
-Cette clé d’ouverture résulte de la combinaison des différents dispositifs portés par le programme 112, qui connaissent un rythme d’ouverture de CP variable, tel qu’il est explicité ci-dessous.
+- **Titre** : Cette clé d’ouverture résulte de la combinaison des différents dispositifs portés par le programme 112, qui connaissent un rythme d’ouverture de CP variable, tel qu’il est explicité ci-dessous.
 
 |  | Prévision d'engagements 2022 | CP 2022 sur engagements 2022 | Clé d'ouverture 2022 |
 | --- | --- | --- | --- |
@@ -4942,10 +4803,8 @@ En revanche, les subventions pour le financement des structures France Services 
 
 ### ACTION 40,0 %
 
-### 11 – FNADT section locale
-
 <!-- tableau id=p159-t242 pages=159 -->
-11 – FNADT section locale
+- **Titre** : 11 – FNADT section locale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4953,10 +4812,8 @@ En revanche, les subventions pour le financement des structures France Services 
 | Crédits de paiement | 0 | 89 893 077 | 89 893 077 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p159-t381 pages=159 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5051,10 +4908,8 @@ Conformément au mandat de négociation, les projets qui sont soutenus dans le v
 
 ### ACTION 28,9 %
 
-### 12 – FNADT section générale
-
 <!-- tableau id=p161-t358 pages=161 -->
-12 – FNADT section générale
+- **Titre** : 12 – FNADT section générale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5062,10 +4917,8 @@ Conformément au mandat de négociation, les projets qui sont soutenus dans le v
 | Crédits de paiement | 0 | 65 897 270 | 65 897 270 | 37 946 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p161-t497 pages=161 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5126,10 +4979,8 @@ Les CP seront notamment mobilisés pour financer les dernières tranches de subv
 
 ### ACTION 31,0 %
 
-### 13 – Soutien aux Opérateurs
-
 <!-- tableau id=p163-t480 pages=163 -->
-13 – Soutien aux Opérateurs
+- **Titre** : 13 – Soutien aux Opérateurs
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5137,10 +4988,8 @@ Les CP seront notamment mobilisés pour financer les dernières tranches de subv
 | Crédits de paiement | 0 | 65 329 442 | 65 329 442 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p163-t619 pages=163 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5166,10 +5015,8 @@ L’agence Business France est l’opérateur né de la fusion au 1er janvier 20
 
 ### ACTION 0,0 %
 
-### 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles
-
 <!-- tableau id=p164-t388 pages=164 -->
-14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles
+- **Titre** : 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5177,10 +5024,8 @@ L’agence Business France est l’opérateur né de la fusion au 1er janvier 20
 | Crédits de paiement | 0 | 18 892 107 | 18 892 107 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p164-t527 pages=164 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5216,10 +5061,8 @@ Les CP 2021 serviront à couvrir les restes à payer des engagements pris en 201
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p166-t226 pages=166 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5249,10 +5092,8 @@ S’agissant de l’ANCT, l’écart entre 2021 et 2022 s’explique par un tran
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p166-t688 pages=166 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5265,10 +5106,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 167 -->
 <!-- entete-page: PLF 2022 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 167 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p167-t178 pages=167 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -5368,10 +5207,9 @@ Dans le cadre de l’appui en ingénierie de l’ANCT, 40 M€ du plan de relan
 
 Enfin, l’ANCT pilotera le fonds de déficit d’opération de restructuration des locaux d'activité et accompagnera des projets de territoire grâce au nouveau contrat de relance et de transition écologique (CRTE).
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p171-t242 pages=171 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p171-t242 pages=171 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5386,7 +5224,9 @@ L'évolution du montant de la subvention pour charges de service public entre 20
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p171-t503 pages=171 unite="(en ETPT)" -->
+<!-- tableau id=p171-t503 pages=171 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 329 | 344 |
@@ -5520,7 +5360,7 @@ INDICATEUR 1.1 Écart entre la densité d'établissements exerçant une activit�
 ### INDICATEUR 1.1 – Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes
 
 <!-- tableau id=p177-t318 pages=177 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5562,7 +5402,7 @@ La cible retenue pour 2023 consiste en une réduction de l'écart de la densité
 ### INDICATEUR 2.1 – Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p178-t350 pages=178 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5607,7 +5447,7 @@ Un des objectifs de la loi Refondation pour l’école est de réduire à moins 
 ### INDICATEUR mission 3.1 – Écart de revenu et d'emploi entre les QPV et celui des agglomérations environnantes
 
 <!-- tableau id=p179-t364 pages=179 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5653,7 +5493,7 @@ En raison de la poursuite de la crise sanitaire, la cibles ajustée en 2021 est 
 ### INDICATEUR 4.1 – Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU
 
 <!-- tableau id=p180-t464 pages=180 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5689,7 +5529,7 @@ Pour le taux de reconstitution du logement social, sur les agglomérations tendu
 ### INDICATEUR 4.2 – Suivi de l’amélioration de la qualité des logements locatifs sociaux dans le cadre du NPNRU
 
 <!-- tableau id=p181-t376 pages=181 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5717,10 +5557,8 @@ Les opérations de requalification rapidement engagées par les maitres d’ouvr
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p182-t262 pages=182 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5731,10 +5569,8 @@ Les opérations de requalification rapidement engagées par les maitres d’ouvr
 | Total | 18 871 649 | 32 632 976 | 506 563 164 | 0 | 558 067 789 | 350 000 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p182-t436 pages=182 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5750,10 +5586,8 @@ Les opérations de requalification rapidement engagées par les maitres d’ouvr
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p183-t263 pages=183 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5764,10 +5598,8 @@ Les opérations de requalification rapidement engagées par les maitres d’ouvr
 | Total | 18 871 649 | 32 332 976 | 461 390 440 | 300 000 | 512 895 065 | 350 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p183-t436 pages=183 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5781,10 +5613,8 @@ Les opérations de requalification rapidement engagées par les maitres d’ouvr
 <!-- p. 184 -->
 <!-- entete-page: 184 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p184-t226 pages=184 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5821,10 +5651,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p185-t425 pages=185 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p185-t425 pages=185 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -5837,10 +5666,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 186 -->
 <!-- entete-page: 186 Politique de la ville Programme n° 147 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
-
-<!-- tableau id=p186-t150 pages=186-187 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
+<!-- tableau id=p186-t150 pages=186-187 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -5859,10 +5687,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 187 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Politique de la ville Programme n° 147 187 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
-
-<!-- tableau id=p187-t305 pages=187-188 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
+<!-- tableau id=p187-t305 pages=187-188 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (9)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -5888,10 +5715,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p189-t286 pages=189 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5904,10 +5729,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p189-t562 pages=189 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p189-t562 pages=189 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5921,10 +5745,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p190-t187 pages=190 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p190-t187 pages=190 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5932,17 +5755,17 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 291,00 | 291,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p190-t292 pages=190 unite="(en ETP)" -->
+<!-- tableau id=p190-t292 pages=190 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Services départementaux | 0,00 | 0,00 |
 | Total | 0,00 | 0,00 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p190-t444 pages=190 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -5953,10 +5776,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 291,00 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p190-t604 pages=190 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -5987,10 +5808,9 @@ Dans le cas d’un agent d’une autre fonction publique, le remboursement est e
 
 Les délégués du préfet bénéficient également d’une prime spécifique de fonctions, encadrée par le décret n° 2016-1972 du 28 décembre 2016, modifiant le décret n° 2008-1311 du 11 décembre 2008 et l’arrêté du 20 avril 2012, modifié par l’arrêté du 28 décembre 2016, fixant le montant annuel de la prime spécifique de fonctions attribuée aux agents exerçant les fonctions de délégué du préfet dans les quartiers de la politique de la ville. Son montant est de 3 700 € brut par an, modulé sur proposition du préfet de plus ou moins 40 % (soit un montant variant de 2 220 € à 5 180 € pour une année pleine).
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p191-t399 pages=191 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p191-t399 pages=191 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -6030,10 +5850,8 @@ Les délégués du préfet bénéficient également d’une prime spécifique de
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p192-t290 pages=192 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -6063,10 +5881,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 87,9 %
 
-### 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville
-
 <!-- tableau id=p193-t242 pages=193 -->
-01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville
+- **Titre** : 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6097,10 +5913,8 @@ Le financement du dispositif des adultes relais, créés pour répondre aux enje
 <!-- p. 194 -->
 <!-- entete-page: 194 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p194-t173 pages=194 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6348,10 +6162,8 @@ Afin de renforcer la logique d’insertion professionnelle, des financements son
 
 ### ACTION 6,0 %
 
-### 02 – Revitalisation économique et emploi
-
 <!-- tableau id=p202-t340 pages=202 -->
-02 – Revitalisation économique et emploi
+- **Titre** : 02 – Revitalisation économique et emploi
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6361,10 +6173,8 @@ Afin de renforcer la logique d’insertion professionnelle, des financements son
 
 L’action 02 regroupe la subvention de l’Établissement pour l'insertion dans l'emploi (EPIDE), ainsi que les crédits dédiés à la compensation auprès des régimes de sécurité sociale des exonérations de charges sociales en zones franches urbaines (ZFU). Les dispositifs portés dans le cadre des contrats de ville en faveur du développement économique et de l’insertion professionnelle sont, quant à eux, rattachés à l’action 01 de ce programme.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p202-t529 pages=202 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6408,10 +6218,8 @@ Il a été remplacé par le dispositif « zone franche urbaine-territoires entre
 
 ### ACTION 3,4 %
 
-### 03 – Stratégie, ressources et évaluation
-
 <!-- tableau id=p203-t699 pages=203 -->
-03 – Stratégie, ressources et évaluation
+- **Titre** : 03 – Stratégie, ressources et évaluation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6424,10 +6232,8 @@ L’action 03 porte la masse salariale des délégués des préfets (cf supra p
 <!-- p. 204 -->
 <!-- entete-page: 204 Politique de la ville Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p204-t213 pages=204 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6439,10 +6245,8 @@ L’action 03 porte la masse salariale des délégués des préfets (cf supra p
 
 ### ACTION 2,7 %
 
-### 04 – Rénovation urbaine et amélioration du cadre de vie
-
 <!-- tableau id=p204-t391 pages=204 -->
-04 – Rénovation urbaine et amélioration du cadre de vie
+- **Titre** : 04 – Rénovation urbaine et amélioration du cadre de vie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6452,10 +6256,8 @@ L’action 03 porte la masse salariale des délégués des préfets (cf supra p
 
 Cette action porte la contribution apportée par l’État au financement du nouveau programme national de renouvellement urbain (NPNRU) mis en place par l’Agence nationale de rénovation urbaine (ANRU).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p204-t556 pages=204 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6512,10 +6314,8 @@ En 2022, 15 M€ sont prévus sur le programme 147 pour financer le NPNRU.
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p206-t226 pages=206 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6580,10 +6380,8 @@ L'action 11 « reconquête de la qualité des cours d'eau en Pays de la Loire 
 
 L’action 12 « service d’incendie et de secours de Wallis-et-Futuna » porte le financement de l’établissement public dédié à la sécurité civile, dans l’attente de la révision du statut qui attribuera cette compétence à l’assemblée territoriale.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p209-t322 pages=209 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -6615,7 +6413,7 @@ L’indicateur mesure l’évolution de la concentration moyenne en nitrates des
 ### INDICATEUR 1.1 – Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes
 
 <!-- tableau id=p210-t430 pages=210 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6656,7 +6454,7 @@ Un projet ambitieux de raccordement à la fibre optique permettra à l’ensembl
 ### INDICATEUR 2.1 – Qualité des équipements structurants de la Corse
 
 <!-- tableau id=p211-t502 pages=211 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6687,7 +6485,7 @@ L’objectif principal de l’action 08 du PITE consiste à réduire l’exposit
 ### INDICATEUR 3.1 – Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p212-t326 pages=212 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6744,7 +6542,7 @@ L’indicateur mesure le nombre de personnes bénéficiant de l’amélioration 
 ### INDICATEUR 4.1 – Nombre de personnes bénéficiant de l'amélioration du niveau d'équipement
 
 <!-- tableau id=p213-t606 pages=213 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6778,10 +6576,8 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p215-t262 pages=215 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -6795,10 +6591,8 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 | Total | 4 715 748 | 3 764 466 | 39 953 159 | 48 433 373 | 48 694 940 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p215-t481 pages=215 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -6817,10 +6611,8 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p216-t263 pages=216 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -6834,10 +6626,8 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 | Total | 2 065 458 | 2 211 863 | 36 529 105 | 40 806 426 | 118 200 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p216-t481 pages=216 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -6854,10 +6644,8 @@ Les micro-folies visent à permettre 18 700 visites chaque année. 4 dispositifs
 <!-- p. 217 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Interventions territoriales de l'État Programme n° 162 217 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p217-t226 pages=217 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6880,10 +6668,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p218-t286 pages=218 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6906,10 +6692,8 @@ Les modifications apportées visent à prendre en compte l’ajustement de péri
 <!-- p. 219 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 219 -->
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p219-t178 pages=219 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6934,7 +6718,7 @@ TRANSFERTS EN CRÉDITS
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p220-t273 pages=220 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6948,20 +6732,16 @@ Contrat de convergence et de transformation 2019-2022
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p221-t206 pages=221 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 220 478 695 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 184 740 518 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 83 080 863 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 369 147 176 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p221-t322 pages=221 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6973,10 +6753,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 126 416 268 94 827 481 79 698 142 165 333 598
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p221-t557 pages=221 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -7011,10 +6789,8 @@ S’agissant des volets du contrat de convergence et de transformation de la Guy
 
 ### ACTION 4,1 %
 
-### 02 – Eau - Agriculture en Bretagne
-
 <!-- tableau id=p223-t242 pages=223 -->
-02 – Eau - Agriculture en Bretagne
+- **Titre** : 02 – Eau - Agriculture en Bretagne
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7043,10 +6819,8 @@ L’action eau et agriculture en Bretagne est articulée autour des 4 axes suiva
 <!-- p. 224 -->
 <!-- entete-page: 224 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p224-t150 pages=224 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7120,10 +6894,8 @@ Le projet de réponse des services de l’État, prenant également en compte le
 
 ### ACTION 47,5 %
 
-### 04 – Programme exceptionnel d'investissements en faveur de la Corse
-
 <!-- tableau id=p226-t164 pages=226 -->
-04 – Programme exceptionnel d'investissements en faveur de la Corse
+- **Titre** : 04 – Programme exceptionnel d'investissements en faveur de la Corse
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7141,10 +6913,8 @@ La programmation des dernières opérations inscrites au PEI a été finalisée 
 
 Le plan de transformation et d’investissement de la Corse (PTIC), annoncé par le Président de la République dès 2018, prend la suite du PEI au 1er janvier 2020  pour contribuer, par une politique ciblée d’investissements structurants, tant au développement durable de l’île qu’à une réponse aux besoins de ses habitants et aux spécificités de son territoire.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p226-t585 pages=226 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7216,10 +6986,8 @@ Outre le PITE, plusieurs organismes interviennent dans la mise en œuvre du PEI 
 
 ### ACTION 8,9 %
 
-### 08 – Volet territorialisé du plan national d'action chlordécone
-
 <!-- tableau id=p228-t175 pages=228 -->
-08 – Volet territorialisé du plan national d'action chlordécone
+- **Titre** : 08 – Volet territorialisé du plan national d'action chlordécone
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7256,10 +7024,8 @@ Le plan IV est déployé dans le cadre d’un axe 5 : mesures du plan chlordéco
 <!-- p. 229 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Interventions territoriales de l'État Programme n° 162 229 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p229-t150 pages=229 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7340,10 +7106,8 @@ S’agissant de la filière pêche, afin de favoriser la professionnalisation de
 
 ### ACTION 12,2 %
 
-### 09 – Plan littoral 21
-
 <!-- tableau id=p231-t336 pages=231 -->
-09 – Plan littoral 21
+- **Titre** : 09 – Plan littoral 21
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7368,10 +7132,8 @@ A ce jour, en Occitanie, le plan littoral 21 est articulé autour des 3 axes sui
 <!-- p. 232 -->
 <!-- entete-page: 232 Interventions territoriales de l'État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p232-t150 pages=232 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7432,10 +7194,8 @@ L’action s’attachera à poursuivre l’aménagement durable du territoire av
 
 ### ACTION 24,6 %
 
-### 10 – Fonds interministériel pour la transformation de la Guyane
-
 <!-- tableau id=p234-t175 pages=234 -->
-10 – Fonds interministériel pour la transformation de la Guyane
+- **Titre** : 10 – Fonds interministériel pour la transformation de la Guyane
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7476,10 +7236,8 @@ Au titre du volet développement du réseau routier national du CCT, il s’agit
 
 Au titre du volet infrastructures portuaires du grand port maritime du CCT, il s’agit de 6  M€ pour la création d’un poste de contrôle frontalier afin de favoriser les circuits courts en transport maritime, pour structurer l’axe Est-Ouest et viabiliser le domaine portuaire afin de favoriser l’implantation d’installations de recyclage et de valorisation des déchets sur le port, et pour l’éclairage LED du port.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p235-t261 pages=235 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7594,10 +7352,8 @@ Objectif stratégique 3 : développement des filières à enjeu, déploiement de
 
 ### ACTION 0,1 %
 
-### 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire
-
 <!-- tableau id=p237-t631 pages=237 -->
-11 – Reconquête de la qualité des cours d'eau en Pays de la Loire
+- **Titre** : 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7620,10 +7376,8 @@ Elle est articulée autour des 3 axes suivants :
 
 -Axe 3 : renforcer les connaissances et le suivi.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p238-t307 pages=238 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7693,10 +7447,8 @@ Le montant total estimé de ces programmes d’études est compris entre 1,6 et 
 
 ### ACTION 2,6 %
 
-### 12 – Service d'incendie et de secours à Wallis-et-Futuna
-
 <!-- tableau id=p240-t175 pages=240 -->
-12 – Service d'incendie et de secours à Wallis-et-Futuna
+- **Titre** : 12 – Service d'incendie et de secours à Wallis-et-Futuna
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7716,10 +7468,8 @@ Une mission conjointe d’audit de l’inspection générale de la sécurité ci
 
 L’action 12 « service d’incendie et de secours de Wallis-et-Futuna » porte le financement de l’établissement public en l’attente de la révision du statut qui attribuera cette compétence à l’assemblée territoriale.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p240-t598 pages=240 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7738,10 +7488,8 @@ Ils sont destinés au paiement des 30 agents (1 M€) et aux frais de fonctionn
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p241-t226 pages=241 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |

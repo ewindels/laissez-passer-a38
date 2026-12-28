@@ -35,7 +35,6 @@ errata: []
 # AVANCES AU FONDS D’AIDE À L’ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -269,10 +268,8 @@ Par ailleurs, la fin de la prime à la casse a entraîné la réactivation du «
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t254 pages=16 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
@@ -280,10 +277,8 @@ Par ailleurs, la fin de la prime à la casse a entraîné la réactivation du «
 | Total |  | 300 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t395 pages=16 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
@@ -296,10 +291,8 @@ Par ailleurs, la fin de la prime à la casse a entraîné la réactivation du «
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
@@ -307,10 +300,8 @@ Par ailleurs, la fin de la prime à la casse a entraîné la réactivation du «
 | Total |  | 360 000 000 |  |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t395 pages=17 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
@@ -321,10 +312,8 @@ Par ailleurs, la fin de la prime à la casse a entraîné la réactivation du «
 <!-- p. 18 -->
 <!-- entete-page: 18 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -338,10 +327,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -385,7 +372,7 @@ Le dispositif de bonus-malus vise à orienter les choix des consommateurs vers l
 ### INDICATEUR 1.1 : Part des véhicules soumis au malus dans les ventes totales
 
 <!-- tableau id=p022-t418 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -404,7 +391,7 @@ Source des données : MEEDDM /CGDD / Observatoire statistique des transports à 
 ### INDICATEUR 1.2 : Part des véhicules bénéficiaires du bonus dans les ventes totales
 
 <!-- tableau id=p023-t158 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,10 +407,8 @@ En 2010, 1 103 911 véhicules neufs émettant 125 g de CO2/km ou moins et pouvan
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p024-t221 pages=24 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,10 +419,8 @@ En 2010, 1 103 911 véhicules neufs émettant 125 g de CO2/km ou moins et pouvan
 <!-- p. 25 -->
 <!-- entete-page: PLF 2012 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 25 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t173 pages=25 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -463,9 +446,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 0 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 1 104 535 |
 | + |  | 1 104 535 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
@@ -474,10 +457,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
-
 <!-- tableau id=p026-t207 pages=26 -->
-ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
+- **Titre** : ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -487,10 +468,8 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p026-t341 pages=26 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -581,10 +560,8 @@ Depuis la fin de la prime à la casse, une prévision de dotation pour le progra
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t254 pages=31 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
@@ -592,10 +569,8 @@ Depuis la fin de la prime à la casse, une prévision de dotation pour le progra
 | Total |  | 12 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t411 pages=31 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
@@ -608,10 +583,8 @@ Depuis la fin de la prime à la casse, une prévision de dotation pour le progra
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
@@ -619,10 +592,8 @@ Depuis la fin de la prime à la casse, une prévision de dotation pour le progra
 | Total |  | 12 000 000 |  |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t411 pages=32 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
@@ -633,10 +604,8 @@ Depuis la fin de la prime à la casse, une prévision de dotation pour le progra
 <!-- p. 33 -->
 <!-- entete-page: PLF 2012 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES simultanée d’un véhicule de plus de quinze ans Programme n° 872 33 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t237 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -650,10 +619,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p034-t236 pages=34 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -691,7 +658,7 @@ Les finalités de cette action recoupent intégralement l’objet du programme 8
 ### INDICATEUR 1.1 : Nombre de véhicules bénéficiaires du super-bonus
 
 <!-- tableau id=p037-t256 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,10 +676,8 @@ Source des données : Agence de services et de paiement (ASP) et CGDD.
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t221 pages=38 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -723,10 +688,8 @@ Source des données : Agence de services et de paiement (ASP) et CGDD.
 <!-- p. 39 -->
 <!-- entete-page: PLF 2012 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 39 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t173 pages=39 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -752,9 +715,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 0 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 0 |
 | + |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
@@ -763,10 +726,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
-
 <!-- tableau id=p040-t219 pages=40 -->
-ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
+- **Titre** : ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -776,10 +737,8 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p040-t353 pages=40 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

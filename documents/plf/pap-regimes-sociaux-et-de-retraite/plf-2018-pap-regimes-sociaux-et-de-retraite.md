@@ -100,10 +100,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### RÉGIMES SOCIAUX ET DE RETRAITE
-
 <!-- tableau id=p007-t331 pages=7 -->
-RÉGIMES SOCIAUX ET DE RETRAITE
+- **Titre** : RÉGIMES SOCIAUX ET DE RETRAITE
 
 |  |  |
 | --- | --- |
@@ -140,7 +138,7 @@ Enfin, il convient de noter que la plupart de ces régimes disposent également 
 ### ÉVOLUTION DES CRÉDITS POUR 2018-2020
 
 <!-- tableau id=p009-t154 pages=9 -->
-Plafonds de la mission (hors contribution de l’État au CAS pensions) (en millions d’euros)
+- **Titre** : Plafonds de la mission (hors contribution de l’État au CAS pensions) (en millions d’euros)
 
 |  | LFI 2017 au format 2018 (1) | PLF 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -187,7 +185,7 @@ Bien que l’essentiel des crédits de la mission finance des dépenses d’inte
 L’objectif de maîtrise des coûts de gestion revêt une importance particulière s’agissant des régimes spéciaux puisque ces derniers sont gérés par de petites caisses, présentent un nombre d’assurés réduits par rapport au régime général et sont régis par des règles dérogatoires parfois anciennes et complexes.
 
 <!-- tableau id=p010-t300 pages=10 -->
-Indicateur MRB.1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite (du point de vue du contribuable)
+- **Titre** : Indicateur MRB.1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,7 +363,7 @@ Ces accords ont été étendus par arrêtés du 29 septembre 2015.
 ### INDICATEUR 1.1 Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p019-t171 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -402,7 +400,7 @@ La Caisse de prévoyance et de retraite du personnel de la SNCF (CPRPSNCF) est u
 ### INDICATEUR 2.1 Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p020-t171 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -432,7 +430,7 @@ Pour la période 2018-2020, la COG suivante n’étant pas finalisée, la prévi
 ### INDICATEUR 2.2 Coût unitaire d'une primo liquidation de pensions retraite
 
 <!-- tableau id=p020-t608 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -465,7 +463,7 @@ Cependant, la baisse du nombre de primo-liquidations, conséquence de la pyramid
 ### INDICATEUR 2.3 Taux de récupération des "indus"
 
 <!-- tableau id=p021-t438 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,7 +503,7 @@ La caisse de retraite du personnel de la RATP (CRPRATP) est un organisme de séc
 ### INDICATEUR 3.1 Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p022-t304 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -531,7 +529,7 @@ L’augmentation des coûts de gestion correspond aux investissements (informati
 ### INDICATEUR 3.2 Coût unitaire d'une primo liquidation de pensions retraite
 
 <!-- tableau id=p022-t686 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -556,7 +554,7 @@ Les prévisions 2017 et 2018 ainsi que la cible 2020 reprennent les objectifs et
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- tableau id=p023-t262 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,10 +587,8 @@ Les prévisions 2017 et 2018 ainsi que la cible 2020 sont des projections techni
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t260 pages=24 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -602,10 +598,8 @@ Les prévisions 2017 et 2018 ainsi que la cible 2020 sont des projections techni
 | Total | 4 119 817 163 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t421 pages=24 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -620,10 +614,8 @@ Les prévisions 2017 et 2018 ainsi que la cible 2020 sont des projections techni
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t259 pages=25 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -633,10 +625,8 @@ Les prévisions 2017 et 2018 ainsi que la cible 2020 sont des projections techni
 | Total | 4 049 096 778 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t420 pages=25 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -649,10 +639,8 @@ Les prévisions 2017 et 2018 ainsi que la cible 2020 sont des projections techni
 <!-- p. 26 -->
 <!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t237 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -667,10 +655,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t224 pages=27 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -685,20 +671,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p028-t191 pages=28 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 0 |  | 4 049 096 778 | 4 049 096 778 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p028-t315 pages=28 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -719,10 +701,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 ACTION N° 03 79,7 %
 
-### Régime de retraite du personnel de la SNCF
-
 <!-- tableau id=p029-t222 pages=29 -->
-Régime de retraite du personnel de la SNCF
+- **Titre** : Régime de retraite du personnel de la SNCF
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -750,7 +730,7 @@ Ses ressources se composent des cotisations des salariés et de l’employeur ai
 <!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p030-t134 pages=30 -->
-Le rapport entre les années validées et les années cotisées s’établit en 2016 à :
+- **Titre** : Le rapport entre les années validées et les années cotisées s’établit en 2016 à :
 
 |  |  |
 | --- | --- |
@@ -762,7 +742,7 @@ Le rapport entre les années validées et les années cotisées s’établit en 
 (*) dont bonifications propres au régime de retraite SNCF
 
 <!-- tableau id=p030-t221 pages=30 -->
-Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2016 :
+- **Titre** : Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2016 :
 
 |  |  |
 | --- | --- |
@@ -774,7 +754,7 @@ Le rapport entre la durée moyenne d’activité et la durée moyenne de service
 La durée moyenne d’activité comprend l’ancien service militaire. Les données sont calculées à partir de la population des décès enregistrés en 2016.
 
 <!-- tableau id=p030-t343 pages=30 -->
-Le rapport entre la subvention versée et la masse des pensions servies depuis 2011 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre la subvention versée et la masse des pensions servies depuis 2011 figure sur le tableau ci-après :
 
 | année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -789,10 +769,8 @@ Les recettes de la CPRP-SNCF ont été modifiées par l'arrêté du 2 mai 2017, 
 
 Les engagements du régime de retraite de la SNCF ont été estimés à 154 milliards d’euros au 31 décembre 2016 (sur la base d'un taux d’actualisation de – 0,49%) ; les détails sont présentés dans le compte général de l’État annexé au projet de loi de règlement pour 2016.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t623 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -806,10 +784,8 @@ La justification au premier euro d’une subvention à un régime de retraite d�
 <!-- p. 31 -->
 <!-- entete-page: PLF 2018 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
-### Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la SNCF – Partie vieillesse
-
 <!-- tableau id=p031-t134 pages=31 -->
-Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la SNCF – Partie vieillesse
+- **Titre** : Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la SNCF – Partie vieillesse
 
 | Charges en M€ | LFI 2017 | PLF 2018 | Produits en M€ | LFI 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -829,10 +805,8 @@ Pour l’année 2018, le nombre de pensionnés devrait être de 258 173 et le no
 
 ACTION N° 04 17,2 %
 
-### Régime de retraite du personnel de la RATP
-
 <!-- tableau id=p031-t505 pages=31 -->
-Régime de retraite du personnel de la RATP
+- **Titre** : Régime de retraite du personnel de la RATP
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -869,7 +843,7 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 <!-- /tableau -->
 
 <!-- tableau id=p032-t473 pages=32 -->
-(*) dont bonifications propres au régime de retraite RATP Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2016 :
+- **Titre** : (*) dont bonifications propres au régime de retraite RATP Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2016 :
 
 |  |  |
 | --- | --- |
@@ -881,7 +855,7 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 La durée moyenne d’activité est égale à la durée moyenne d’années cotisées dont sont exclues certaines annuités (campagne de guerre, services militaires notamment). Les données sont calculées à partir de la population des décès enregistrés en 2016.
 
 <!-- tableau id=p032-t592 pages=32 -->
-Le rapport entre la subvention versée et la masse des pensions servies depuis 2011 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre la subvention versée et la masse des pensions servies depuis 2011 figure sur le tableau ci-après :
 
 | année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -897,10 +871,8 @@ Les engagements du régime de retraite de la RATP sont estimés à 50,87 milliar
 <!-- p. 33 -->
 <!-- entete-page: PLF 2018 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 33 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t156 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -911,10 +883,8 @@ Les engagements du régime de retraite de la RATP sont estimés à 50,87 milliar
 
 La justification au premier euro d’une subvention à un régime de retraite démographiquement déficitaire, comme celui de la RATP, se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens qui y sont consacrés par le budget de l’État. Les éléments présentés ci-dessous ont, à ce stade de l’année et de la préparation du budget 2018 de la caisse, un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État au régime de retraite.
 
-### Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la RATP – Partie vieillesse
-
 <!-- tableau id=p033-t334 pages=33 -->
-Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la RATP – Partie vieillesse
+- **Titre** : Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la RATP – Partie vieillesse
 
 | Charges en M€C | LFI 2017 | PLF 2018 | Produits en M€ | LFI 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -931,10 +901,8 @@ Au 31 décembre 2016, le régime comptait environ 49310 pensionnés affiliés (4
 
 ACTION N° 05 3,1 %
 
-### Autres régimes
-
 <!-- tableau id=p033-t634 pages=33 -->
-Autres régimes
+- **Titre** : Autres régimes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -955,10 +923,8 @@ L’État subventionne, par ailleurs, deux dispositifs d’aide au départ à la
 <!-- p. 34 -->
 <!-- entete-page: 34 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t182 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1067,7 +1033,7 @@ Dans le cadre de traitements de masse et de coûts obligatoires, l’optimisatio
 ### Population concernée par le régime spécial
 
 <!-- tableau id=p039-t176 pages=39 -->
-Situation des effectifs des bénéficiaires (source : Enim)
+- **Titre** : Situation des effectifs des bénéficiaires (source : Enim)
 
 | Effectifs de décembre | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,32 +1041,30 @@ Situation des effectifs des bénéficiaires (source : Enim)
 | Nombre de Titulaires de Pensions Vieillesse | 117 899 | 117 090 | 115 486 | 114 689 | 113 595 | 112 784 | 112 027 | 111 176 |
 | - droits directs | 72 212 | 71 489 | 70 694 | 69 915 | 69 081 | 68 644 | 67 790 | 66 873 |
 | - droits dérivés | 45 553 | 45 601 | 44 792 | 44 020 | 44 765 | 44 392 | 44 490 | 44 557 |
-<!-- /tableau -->
 
-Source : Erasme et D-SID Penhir, Traitements Enim MAP,  juillet 2017
+- **Source** : Erasme et D-SID Penhir, Traitements Enim MAP, juillet 2017
+<!-- /tableau -->
 
 ### Présentation de la branche vieillesse
 
 <!-- tableau id=p039-t345 pages=39 -->
-Rapport nombre de marins en activité/nombre de pensionnés (y compris réversions) (source Enim)
+- **Titre** : Rapport nombre de marins en activité/nombre de pensionnés (y compris réversions) (source Enim)
 
 | Effectifs de décembre | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017(p) | 2018(p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Marins en activité* (2) | 31 997 | 31 469 | 31 008 | 30 498 | 30 356 | 30 560 | 30 327 | 30 182 |
 | Titulaires de pensions (1) | 117 899 | 117 090 | 115 486 | 114 689 | 113 595 | 112 784 | 112 027 | 111 176 |
 | (2)/(1) | 0,27 | 0,27 | 0,27 | 0,27 | 0,27 | 0,27 | 0,27 | 0,27 |
-<!-- /tableau -->
 
-Source : D-SID Lignes de services et Penhir, Traitements Enim MAP, juillet 2017
+- **Source** : D-SID Lignes de services et Penhir, Traitements Enim MAP, juillet 2017
+<!-- /tableau -->
 
 * Correspond aux marins actifs cotisant pour la vieillesse et/ou la prévoyance et en activité le dernier mois de l’exercice (décembre), toutefois, sur l’année 2016, on comptait 39 158 marins cotisants en activité.
 
 Les prévisions relatives au nombre de pensions ont été établies en tenant compte des évolutions tendancielles sur moyenne période, notamment les données les plus récentes qui confirment un retournement de tendance pour la part des carrières courtes dans les entrants.
 
-### Age moyen de départ en retraite des pensionnées vieillesse de droit direct
-
 <!-- tableau id=p039-t552 pages=39 -->
-Age moyen de départ en retraite des pensionnées vieillesse de droit direct
+- **Titre** : Age moyen de départ en retraite des pensionnées vieillesse de droit direct
 
 | Année de concession des pensions | Hommes | Femmes * | Total |
 | --- | --- | --- | --- |
@@ -1115,9 +1079,9 @@ Age moyen de départ en retraite des pensionnées vieillesse de droit direct
 | 2016 | 59,0 | 58,9 | 59,0 |
 | 2017 (p) | 59,1 | 58,9 | 59,1 |
 | 2018 (p) | 59,4 | 59,2 | 59,4 |
-<!-- /tableau -->
 
-Source : D-SID Penbas et Penhir, Traitements Enim MAP, juillet 2017
+- **Source** : D-SID Penbas et Penhir, Traitements Enim MAP, juillet 2017
+<!-- /tableau -->
 
 * Eu égard à la très faible proportion de femmes parmi les nouveaux pensionnés vieillesse (3 % en 2016), cet indicateur n’est pas très significatif.
 
@@ -1127,7 +1091,7 @@ Source : D-SID Penbas et Penhir, Traitements Enim MAP, juillet 2017
 L’âge moyen de départ en retraite est supérieur à 55 ans en raison de la part importante de pensions spéciales, accordées aux marins disposant de moins de 15 ans de services. En effet, ces pensions contrairement aux pensions d’ancienneté ou proportionnelles (obtenues après 15 ans de service) ne sont accordées qu’à partir de l’âge de 60 ans (sauf si le marin détient une autre pension servie par l’État ou par un autre régime de sécurité sociale). L’effet indirect de la réforme des retraites de 2010 conduit à un report significatif du nombre de pensions spéciales liquidées. L’âge moyen de départ en retraite en 2016 est de 62,1 ans pour les pensions spéciales alors qu’il est de 55,9 ans pour les pensions d’ancienneté.
 
 <!-- tableau id=p040-t224 pages=40 -->
-Caisse de retraites des marins: flux des pensions de droit direct concédées
+- **Titre** : Caisse de retraites des marins: flux des pensions de droit direct concédées
 
 | Années | Nombre de pensions concédées de droit direct | dont pensions spéciales* › Nombre | dont pensions spéciales* › Soit en proportion du total | Âge moyen de départ à la retraite |
 | --- | --- | --- | --- | --- |
@@ -1141,9 +1105,9 @@ Caisse de retraites des marins: flux des pensions de droit direct concédées
 | 2016 | 2 402 | 1 220 | 51 % | 59,0 |
 | 2017 (p) | 2 187 | 1 061 | 49 % | 59,1 |
 | 2018(p) | 2 168 | 1 044 | 48 % | 59,4 |
-<!-- /tableau -->
 
-Source : D-SID Penbas et Penhir, Traitements Enim MAP, juillet 2017
+- **Source** : D-SID Penbas et Penhir, Traitements Enim MAP, juillet 2017
+<!-- /tableau -->
 
 *pension spéciale, proportionnelle à la durée des services, accordée à un marin qui ne peut prétendre à l’attribution d’une pension d’ancienneté ou d’une pension proportionnelle (services effectifs d’une durée inférieure à 15 ans).
 
@@ -1154,7 +1118,7 @@ Le montant des engagements financiers de l’État au 31 décembre 2016, c’est
 Rapport entre la durée moyenne d’activité et la durée moyenne de service
 
 <!-- tableau id=p040-t496 pages=40 -->
-de la pension de droit direct
+- **Titre** : de la pension de droit direct
 
 | Année | Durée moyenne d’activité (en années) retenue à la liquidation de la pension par année de paiement (1) | Durée moyenne (en années) de service de la pension par année de décès du bénéficiaire (2) | Ratio (1) / (2) |
 | --- | --- | --- | --- |
@@ -1222,7 +1186,7 @@ Le troisième indicateur retrace l’efficacité de l’établissement dans le r
 ### INDICATEUR 1.1 Coût unitaire d’une primo liquidation de pension retraite
 
 <!-- tableau id=p042-t655 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1247,7 +1211,7 @@ La prévision réalisée conduit à une relative stabilité des primo liquidatio
 ### INDICATEUR 1.2 Dépenses de gestion pour 1 € de pension
 
 <!-- tableau id=p043-t339 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1269,7 +1233,7 @@ La masse salariale représente, quant à elle, de l’ordre de 77 % du coût de 
 ### INDICATEUR 1.3 Taux de recouvrement « global »
 
 <!-- tableau id=p043-t712 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1297,10 +1261,8 @@ Grâce au travail de fond réalisé, la cible est une amélioration du taux de r
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t255 pages=45 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1308,10 +1270,8 @@ Grâce au travail de fond réalisé, la cible est une amélioration du taux de r
 | Total | 11 142 241 | 813 182 341 | 824 324 582 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t383 pages=45 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1324,10 +1284,8 @@ Grâce au travail de fond réalisé, la cible est une amélioration du taux de r
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t255 pages=46 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -1335,10 +1293,8 @@ Grâce au travail de fond réalisé, la cible est une amélioration du taux de r
 | Total | 10 767 723 | 817 300 396 | 828 068 119 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t383 pages=46 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -1349,10 +1305,8 @@ Grâce au travail de fond réalisé, la cible est une amélioration du taux de r
 <!-- p. 47 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 47 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p047-t237 pages=47 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -1368,10 +1322,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p048-t224 pages=48 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1379,10 +1331,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 824 324 582 | 824 324 582 |  | 824 324 582 | 824 324 582 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p048-t376 pages=48 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p048-t376 pages=48 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2018 | CP PLF 2018 |
 | --- | --- | --- |
@@ -1400,20 +1351,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p049-t187 pages=49 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 828 068 119 | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 828 068 119 | Évaluation des engagements non couverts par des paiements au 31/12/2017 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p049-t311 pages=49 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2018 |  | CP 2019 |  | CP 2020 |  | CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1425,10 +1372,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 Totaux 824 324 582 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p049-t535 pages=49 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -1442,10 +1387,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 ACTION N° 01 100,0 %
 
-### Régimes de retraite et de sécurité sociale des marins
-
 <!-- tableau id=p050-t222 pages=50 -->
-Régimes de retraite et de sécurité sociale des marins
+- **Titre** : Régimes de retraite et de sécurité sociale des marins
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1461,10 +1404,8 @@ L’Enim devrait verser en 2018 des pensions de retraite pour environ 111 689 ay
 
 S’agissant des recettes (1 068,8 M€ pour la branche vieillesse), la subvention du programme 197 devrait représenter 77 % de celles-ci (824,32 M€).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t570 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1514,7 +1455,7 @@ Pour les pensions spéciales, après effet de la réforme des retraites via un r
 <!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p052-t140 pages=52 -->
-Projection des effectifs des nouvelles liquidations de pensions et montant moyen annuel (droit direct et droit dérivé) :
+- **Titre** : Projection des effectifs des nouvelles liquidations de pensions et montant moyen annuel (droit direct et droit dérivé) :
 
 | Année | Effectifs totaux | Evolution | Pension moyenne | Evolution |
 | --- | --- | --- | --- | --- |
@@ -1546,17 +1487,17 @@ En 2018, le budget de l’action sanitaire et sociale de l’Enim est cadré par
 <!-- p. 53 -->
 <!-- entete-page: PLF 2018 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 53 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p053-t127 pages=53 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2018. Ainsi, les opérateurs ne seront plus détaillés dans les programmes non chef de file et, pour les opérateurs soumis à la comptabilité budgétaire introduite par le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, les « compte de résultat » et « tableau de financement abrégé » établis en comptabilité générale ne seront plus publiés. RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p053-t267 pages=53 unite="(en milliers d’euros)" -->
+<!-- tableau id=p053-t267 pages=53 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 10 890 | 10 890 | 11 142 | 11 142 |
@@ -1567,10 +1508,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p053-t465 pages=53 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2016 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2017 › ETPT rémunérés par ce programme (2) | LFI 2017 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2017 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2018 › ETPT rémunérés par ce programme (2) | PLF 2018 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2018 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1580,10 +1519,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (1)  La réalisation 2016 reprend la présentation du RAP 2016. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p053-t619 pages=53 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1613,10 +1550,9 @@ En dépenses, la branche vieillesse représente environ 2/3 du total des charges
 
 La maîtrise des dépenses de gestion est un objectif prioritaire pour l’Enim, dont les dépenses de fonctionnement sont encadrées par une convention d’objectif et de gestion (ordonnance COG du 24 avril 1996). La première COG de l’Enim avec l’État a été (mise en œuvre) instituée au 1er janvier 2013, la nouvelle COG est couvre la période 2016-2020.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p054-t510 pages=54 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p054-t510 pages=54 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1634,7 +1570,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p055-t154 pages=55 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -1661,7 +1597,7 @@ Les autres financements publics comprennent les transferts entre OSS sur le cham
 La fiscalité affectée correspond au versement d’une fraction de la taxe tabac, qui a vocation à être remplacée par d’autres vecteurs d’équilibrage (sur ce point, voir les annexes du PLFSS).
 
 <!-- tableau id=p055-t511 pages=55 -->
-Équilibre financier (budget initial 2017) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -1675,10 +1611,9 @@ La fiscalité affectée correspond au versement d’une fraction de la taxe taba
 | Total des besoins | 31 081 | Total des financements | 31 081 |
 <!-- /tableau -->
 
-### DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p055-t723 pages=55 unite="(en milliers d’euros)" -->
-DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p055-t723 pages=55 -->
+- **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,10 +1625,9 @@ DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 56 -->
 <!-- entete-page: 56 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2018 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p056-t174 pages=56 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p056-t174 pages=56 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | LFI 2017 (2) | PLF 2018 |
 | --- | --- | --- | --- |
@@ -1752,10 +1686,8 @@ En 2018, le programme 195 financera quatre régimes spéciaux de retraite en voi
 
 En outre, depuis la loi de finances initiale 2017, le programme porte également une subvention forfaitaire de 55 M€ au régime de retraite complémentaire obligatoire (RCO) des exploitants agricoles, décidée dans le cadre des débats parlementaires. Cette subvention étant trop faible pour justifier la création d’un programme dédié, il a été décidé de la placer sur le programme 195. Ce régime, qui n’est pas en voie d’extinction, présente toutefois un fort déséquilibre démographique.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p058-t649 pages=58 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -1781,7 +1713,7 @@ L’activité principale des régimes de retraite des mines et de la SEITA rési
 ### INDICATEUR 1.1 Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p059-t376 pages=59 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1806,7 +1738,7 @@ Les prévisions de cet indicateur sont le reflet des prévisions démographiques
 ### INDICATEUR 1.2 Rapport entre la rémunération versée par l'État et la masse des prestations servies (caisse des mines)
 
 <!-- tableau id=p059-t716 pages=59 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1831,7 +1763,7 @@ Les prévisions de cet indicateur sont le reflet des prévisions démographiques
 ### INDICATEUR 1.3 Rapport entre la rémunération versée par l'État et la masse des prestations servies (régime SEITA)
 
 <!-- tableau id=p060-t303 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1870,7 +1802,7 @@ Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés 
 ### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- tableau id=p061-t171 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1899,10 +1831,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t260 pages=62 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -1914,10 +1844,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | Total | 1 388 087 516 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t470 pages=62 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -1934,10 +1862,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t259 pages=63 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -1952,10 +1878,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | Total | 1 430 745 306 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t531 pages=63 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -1973,10 +1897,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- p. 64 -->
 <!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p064-t237 pages=64 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -1991,10 +1913,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p065-t224 pages=65 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2011,10 +1931,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p066-t191 pages=66 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -2032,10 +1950,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux |  | 1 388 087 516 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p066-t535 pages=66 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -2051,10 +1967,8 @@ Les crédits du programme 195 sont budgétisés et consommés en AE=CP. Il s’a
 
 ACTION N° 01 84,8 %
 
-### Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p067-t234 pages=67 -->
-Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2074,10 +1988,8 @@ La gestion opérationnelle du régime de sécurité sociale dans les mines est c
 
 Cette délégation de gestion fait, à partir de 2016 et jusqu’à 2019, l’objet d’une convention d’objectifs et de gestion (COG) passée avec l’État.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t670 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2106,10 +2018,8 @@ Outre l’équilibrage du régime de retraite et le financement des prestations 
 
 ACTION N° 02 11,0 %
 
-### Régime de retraite de la SEITA
-
 <!-- tableau id=p069-t177 pages=69 -->
-Régime de retraite de la SEITA
+- **Titre** : Régime de retraite de la SEITA
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2127,10 +2037,8 @@ Au 1er janvier 2017, le régime de retraite de la SEITA comptait 3 cotisants act
 
 La gestion opérationnelle du régime de retraite de la SEITA est confiée à l’association pour la prévoyance collective (APC).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t533 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2143,10 +2051,8 @@ Le régime ne disposant plus de ressources propres significatives, la subvention
 
 ACTION N° 04 0,2 %
 
-### Caisse des retraites des régies ferroviaires d'outre-mer
-
 <!-- tableau id=p069-t728 pages=69 -->
-Caisse des retraites des régies ferroviaires d'outre-mer
+- **Titre** : Caisse des retraites des régies ferroviaires d'outre-mer
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2163,10 +2069,8 @@ La Caisse des dépôts verse chaque mois les pensions de droits directs et déri
 
 Les bénéficiaires sont les agents permanents ayant appartenu au statut du personnel de coopération technique ferroviaire entré en vigueur le 1er juillet 1963, ou au statut du personnel des régies ferroviaires d’outre-mer, certains anciens agents permanents SNCF, leurs conjoints survivants et leurs orphelins relèvent de ce régime.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t378 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2179,10 +2083,8 @@ La participation de l’État au régime de retraite des régies ferroviaires d�
 
 ACTION N° 07 0,0 %
 
-### Versements liés à la liquidation de l'ORTF
-
 <!-- tableau id=p070-t560 pages=70 -->
-Versements liés à la liquidation de l'ORTF
+- **Titre** : Versements liés à la liquidation de l'ORTF
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2201,10 +2103,8 @@ Versements liés à la liquidation de l'ORTF
 <!-- p. 71 -->
 <!-- entete-page: PLF 2018 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 71 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t210 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2216,10 +2116,8 @@ Versements liés à la liquidation de l'ORTF
 
 ACTION N° 11 4,0 %
 
-### Régime de retraite complémentaire des exploitants agricoles (RCO)
-
 <!-- tableau id=p071-t368 pages=71 -->
-Régime de retraite complémentaire des exploitants agricoles (RCO)
+- **Titre** : Régime de retraite complémentaire des exploitants agricoles (RCO)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2274,10 +2172,8 @@ Le soutien de l’État au régime s’élèverait donc en 2018 à 338 M€, soi
 
 Articles L. 732-56 à L. 732-63, D. 732-151 à D. 732-166-6,L, 781-37 à L, 781-41 et D. 781-81 à D. 781-102 du code rural et de la pêche maritime.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t666 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

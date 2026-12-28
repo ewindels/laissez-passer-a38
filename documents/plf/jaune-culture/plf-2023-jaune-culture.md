@@ -99,7 +99,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 5 -->
 
 # Introduction générale
 
@@ -125,18 +124,14 @@ Ce document, annexe au projet de loi de finances pour 2023 (PLF 2023), a pour ob
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 6 -->
 
 Récapitulatif des dépenses de l’État destinées directement et indirectement à des objets d’ordre culturel En 2023, les dépenses directes de l’État (budget général, budget annexe, comptes spéciaux) dans le domaine de la culture et de la communication représentent 9,2 milliards d’euros. Ce montant recouvre les dépenses des missions budgétaires « Culture » et « Médias, livre et industries culturelles » ainsi que les dépenses des autres missions qui participent à l’une des grandes politiques culturelles de l’État (cf. tableaux 1 et 2). En ajoutant les dépenses du comptes spécial « Avances à l’audiovisuel public » (tableau 3), la dépense atteint 13 Md€. En outre, les taxes affectées (tableau 4) et les dépenses fiscales (tableau 5), portent l’effort consenti par l’État dans le domaine de la culture et de la communication à près de 16,4 Md€ en prévision 2023 (tableau 6). Sur ces 16,4 Md€, 11,6 Md€ sont portés par le ministère de la Culture et près de 4,8 Md€ proviennent des contributions des autres ministères. Enfin, l’effort consenti par l’État dans le domaine de la culture et de la communication atteindra en 2023 près de 16,5 Md€ en intégrant les crédits du Plan de relance.
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 7 -->
-
-#### Tableau 1 : Synthèse des crédits de 2021 à 2023 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
 
 <!-- tableau id=p007-t150 pages=7 -->
-Tableau 1 : Synthèse des crédits de 2021 à 2023 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
+- **Titre** : Tableau 1 : Synthèse des crédits de 2021 à 2023 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2021 (crédits exécutés) › dont T2 | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2022 (crédits ouverts en LFI) › dont T2 | 2023 (crédits inscrits en PLF) › AE | 2023 (crédits inscrits en PLF) › CP | 2023 (crédits inscrits en PLF) › dont T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,10 +145,8 @@ Tableau 1 : Synthèse des crédits de 2021 à 2023 par grande politique culturel
 | Contribution à l'audiovisuel et à la diversité radiophonique | 9,11 | 8,76 | 0,71 | 9,21 | 8,96 | 0,56 | 12,31 | 12,16 | 0,56 |
 <!-- /tableau -->
 
-#### Tableau 2 : Synthèse des crédits par ministère et par mission de 2021 à 2023
-
 <!-- tableau id=p007-t433 pages=7-8 -->
-Tableau 2 : Synthèse des crédits par ministère et par mission de 2021 à 2023
+- **Titre** : Tableau 2 : Synthèse des crédits par ministère et par mission de 2021 à 2023
 
 | Mission Programme (en millions d’euros) | 2021 (Crédits exécutés) › AE | 2021 (Crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (crédits inscrits en PLF) › AE | 2023 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -213,12 +206,9 @@ Tableau 2 : Synthèse des crédits par ministère et par mission de 2021 à 2023
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 8 -->
-
-#### Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2021 à 2023
 
 <!-- tableau id=p008-t589 pages=8 -->
-Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2021 à 2023
+- **Titre** : Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2021 à 2023
 
 | (en millions d’euros TTC) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (crédits inscrits en PLF) › AE | 2023 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -227,12 +217,9 @@ Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovis
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 9 -->
-
-#### Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2021 à 2023
 
 <!-- tableau id=p009-t122 pages=9 -->
-Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2021 à 2023
+- **Titre** : Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2021 à 2023
 
 | (en millions d'euros) | Exécution 2021 | Prévisions 2022 | Prévisions 2023 |
 | --- | --- | --- | --- |
@@ -242,10 +229,8 @@ Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la comm
 | Centre national du cinéma et de l’image animée (CNC) | 630,80 | 705,50 | 720,40 |
 <!-- /tableau -->
 
-#### Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2021 à 2023
-
 <!-- tableau id=p009-t246 pages=9 -->
-Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2021 à 2023
+- **Titre** : Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2021 à 2023
 
 | (en millions d'euros) | Exécution 2021 | Prévisions 2022 | Prévisions 2023 |
 | --- | --- | --- | --- |
@@ -258,14 +243,12 @@ Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communicati
 | › Livre et industries culturelles | 406,00 | 561,00 | 601,00 |
 | › CNC | 394,00 | 545,00 | 587,00 |
 | Avance à l'audiovisuel public (France télévision | 627,00 | 0,00 | 0,00 |
+
+- **Note** : les dégrèvements de TVA dont bénéficie France Télévisions sont comptabilisés à la fois en tant que dépenses fiscales et au titre du compte de concours financiers « Avances à l’audiovisuel public ». Elles ne sont toutefois retenues qu’au seul titre du compte de concours financiers dans le tableau bilan (tableau 6).
 <!-- /tableau -->
 
-NB : les dégrèvements de TVA dont bénéficie France Télévisions sont comptabilisés à la fois en tant que dépenses fiscales et au titre du compte de concours financiers « Avances à l’audiovisuel public ». Elles ne sont toutefois retenues qu’au seul titre du compte de concours financiers dans le tableau bilan (tableau 6).
-
-#### Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2021 à 2023
-
 <!-- tableau id=p009-t512 pages=9 -->
-Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2021 à 2023
+- **Titre** : Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2021 à 2023
 
 | CP (en millions d'euros) | 2021 (crédits exécutés) | 2022 (crédits ouverts en LFI) | 2023 (crédits inscrits en PLF) |
 | --- | --- | --- | --- |
@@ -277,18 +260,15 @@ Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2021 à 
 | Livre et industries culturelles | 2 506,38 | 2 718,72 | 2 842,27 |
 | Contribution à l'audiovisuel et à la diversité radiophonique (hors dépenses fiscales) | 3 727,78 | 3 710,27 | 3 827,87 |
 | Recherche culturelle et culture scientifique | 7,30 | 8,54 | 9,54 |
-<!-- /tableau -->
 
-NB : ce tableau additionne des dépenses budgétaires, des taxes affectées et des dépenses fiscales, qui sont de nature relativement différentes. Ce tableau ne comprend pas les crédits de la Mission Relance
+- **Note** : ce tableau additionne des dépenses budgétaires, des taxes affectées et des dépenses fiscales, qui sont de nature relativement différentes. Ce tableau ne comprend pas les crédits de la Mission Relance
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 10 -->
-
-#### Tableau 7 : Détail du volet Culture du plan de Relance
 
 <!-- tableau id=p010-t110 pages=10 -->
-Tableau 7 : Détail du volet Culture du plan de Relance
+- **Titre** : Tableau 7 : Détail du volet Culture du plan de Relance
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts) › AE | 2022 (crédits ouverts) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -312,14 +292,11 @@ Tableau 7 : Détail du volet Culture du plan de Relance
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 11 -->
 
 # Première partie : Les crédits des missions et programmes du budget général et des budgets annexes de l’État – Ventilation par ministère
 
-## Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
-
 <!-- tableau id=p011-t217 pages=11 -->
-Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
+- **Titre** : Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -352,12 +329,9 @@ Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 12 -->
-
-### 1.1. Le programme 143 – Enseignement technique agricole
 
 <!-- tableau id=p012-t143 pages=12 -->
-1.1. Le programme 143 – Enseignement technique agricole
+- **Titre** : 1.1. Le programme 143 – Enseignement technique agricole
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -387,7 +361,6 @@ L’enseignement technique agricole, piloté par la direction générale de l’
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 13 -->
 
 Près de 515 ETPT d’enseignants sont consacrés à l’éducation socio-culturelle au sein de l’enseignement agricole technique, pour un coût estimé à 33,1 M€ en 2022 et 34,6 M€ pour 2023. Les actions menées par ces enseignants s’inscrivent dans le cadre de la convention « Alimentation Agri-Culture » signée avec le ministère chargé de la culture depuis 2011 et actuellement en cours de renouvellement, et bénéficient du soutien, au niveau régional et national, du réseau « Animation et développement culturel » (ADC) de la Direction générale de l'enseignement et de la recherche, animé par un agent à temps plein. Regroupant les enseignants d’ESC et référents culture en Direction régionale de l’Alimentation, de l’Agriculture et de la Forêt (DRAAF), ce réseau a pour objectif de relayer les grandes orientations nationales, d’offrir un espace de rencontre et de recherche entre enseignants, et de partager les projets culturels emblématiques de l’enseignement agricole. A ce titre, plusieurs projets récents et emblématiques de l’animation socio-culturelle peuvent être cités en exemple :
 
@@ -409,16 +382,14 @@ Cette étude a notamment fait apparaître :
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 14 -->
 
 Ces résultats font actuellement l’objet d’une « confrontation » au terrain, à travers deux recherches menées par l’Inspection de l’enseignement agricole et l’ENSFEA, au sujet du fonctionnement et des missions des ALESA. Ces études ont pour objectif d’actualiser le cadre réglementaire des ALESA, d’améliorer leur reconnaissance et leur valorisation par l'institution (au niveau local et national) et d’engager leur structuration en réseau. Ces recherches alimentent également la réécriture en cours de la convention « Alimentation Agri-Culture ». Actant la massification et l’uniformisation des pratiques sociales et culturelles des jeunes, ce texte sera l’occasion de déplacer le curseur de l’action publique en matière d’éducation artistiques et culturelle. L’accent mis, au sein des précédents textes, sur la démocratisation culturelle dans le monde rural se prolongera cette fois par le prisme de l’accompagnement aux « transitions » en cours dans notre société : transition agro-écologique, transition territoriale, transitions sociale et sociétale. Par ce biais, l’objectif sera de traduire de façon sensible les mutations économiques, climatiques et humaines de notre époque, d’offrir aux jeunes de l’enseignement agricole la possibilité d’agir sur ces questions, et de favoriser la participation de ces publics, de leurs familles et de leurs territoires, à l’action culturelle menée par les services de l’État. Enfin, la politique d’éducation artistique et culturelle développée au sein de l’enseignement agricole se concrétise également dans le déploiement du Pass Culture pour les jeunes de 15 à 18 ans annoncé par le Président de la République le 21 mai 2020. L’objectif de ce Pass est de permettre aux jeunes concernés de renforcer leurs pratiques culturelles en autonomie à travers une part individuelle accessible aux jeunes via une application dédiée et une part collective gérée par leur enseignant sur une plateforme dédiée. La part individuelle du Pass est à la charge du ministère de la culture et la part collective repose sur le ministère chargé de l’agriculture (hors titre 2). Le coût pour ce dernier est progressif du fait de la montée en puissance du dispositif : il s’est élevé à 1,2 M€ en 2022, s’élèvera à 2,8 M€ en 2023 et sera de 3,4 M€ par an par la suite (jusqu’en 2027 inclus).
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 15 -->
 
 <!-- tableau id=p015-t085 pages=15 -->
-Chapitre 2. Le ministère des Armées
+- **Titre** : Chapitre 2. Le ministère des Armées
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -456,12 +427,9 @@ Chapitre 2. Le ministère des Armées
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 16 -->
-
-### 2.1. Le programme 178 – Préparation et emploi des forces
 
 <!-- tableau id=p016-t118 pages=16 -->
-2.1. Le programme 178 – Préparation et emploi des forces
+- **Titre** : 2.1. Le programme 178 – Préparation et emploi des forces
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -494,7 +462,6 @@ Avant la crise sanitaire de 2020, plus de 260 000 visiteurs étaient accueillis 
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 17 -->
 
 Les musées gérés par l’armée de Terre sont organisés en huit pôles :
 
@@ -520,7 +487,6 @@ En plus de ces collections, il possède également un important fond photographi
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 18 -->
 
 Afin de faire rayonner l’ensemble de ce patrimoine en France et à l'étranger tout en répondant parallèlement à une forte demande en la matière, le MSSA met par ailleurs en œuvre une politique dynamique de prêts consentis à d'autres institutions culturelles.
 
@@ -544,7 +510,6 @@ Il rassemble des fonds documentaires de haut niveau, issus des collections de l�
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 19 -->
 
 Il met par ailleurs à la disposition de ses usagers dans les domaines de la stratégie, de la défense et de la sécurité, des relations internationales et de la géopolitique près de 130 000 monographies et documents de recherche (thèses, mémoires, congrès), 300 titres de périodiques ainsi que des ressources électroniques spécialisées.
 
@@ -574,7 +539,6 @@ Créée sous Louis XV en 1752, supprimée sous la Convention en 1793, refondée 
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 20 -->
 
 #### Contribution à la mise en valeur et à la préservation du patrimoine de la Marine
 
@@ -590,12 +554,9 @@ Dans ce cadre, le DPMar dispose de crédits pour le soutien de diverses actions 
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 21 -->
-
-### 2.2. Le programme 212 - Soutien de la politique de la défense
 
 <!-- tableau id=p021-t103 pages=21 -->
-2.2. Le programme 212 - Soutien de la politique de la défense
+- **Titre** : 2.2. Le programme 212 - Soutien de la politique de la défense
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,7 +587,6 @@ Le programme 212 participe au financement des musées suivants : le musée de l�
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 22 -->
 
 Les écarts constatés au global entre la prévision 2021 (environ 87 M€ en AE/CP) et l’exécuté (environ 101 M€ en AE/CP) sur la contribution du programme s’expliquent principalement sur le poste de dépenses « patrimoines » en raison de dotations complémentaires réalisées au profit des musées permettant notamment :
 
@@ -654,7 +614,6 @@ Outre le financement du fonctionnement et des investissements des musées sous t
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 24 -->
 
 ## Chapitre 3. Le ministère de la Transition Écologique et de la Cohésion des territoires
 
@@ -685,7 +644,7 @@ Livre et industries culturelles 106,53 106,15 106,27 106,09 91,27 91,09
 Contribution à l'audiovisuel public 0,88 0,60 0,59 0,49 0,72 0,62
 
 <!-- tableau id=p024-t292 pages=24 -->
-dont titre 2 20,90 16,00 15,12 13,45 15,12 13,45
+- **Titre** : dont titre 2 20,90 16,00 15,12 13,45 15,12 13,45
 
 | Par missions et programmes (en millions d’euros) - Après transferts | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -719,12 +678,9 @@ dont titre 2 20,90 16,00 15,12 13,45 15,12 13,45
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 25 -->
-
-### 3.1. Le programme 147 – Politique de la ville
 
 <!-- tableau id=p025-t123 pages=25 -->
-3.1. Le programme 147 – Politique de la ville
+- **Titre** : 3.1. Le programme 147 – Politique de la ville
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -752,7 +708,6 @@ Pour le ministère de la Transition écologique et de la Cohésion des territoir
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 26 -->
 
 La politique de la ville organise son soutien autour des objectifs suivants :
 
@@ -773,7 +728,6 @@ La politique de la ville organise son soutien autour des objectifs suivants :
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 27 -->
 
 #### Diffusion culturelle
 
@@ -795,7 +749,6 @@ Ce dispositif permet de financer les manifestations culturelles qui prévoient d
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 28 -->
 
 #### Médias de proximité et audiovisuel
 
@@ -819,7 +772,6 @@ Le fonds « Images de la diversité » cofinancé par le programme 147 et le CNC
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 29 -->
 
 #### Accès à la citoyenneté
 
@@ -833,10 +785,8 @@ Les actions financées doivent rendre visible l’histoire des territoires et la
 
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets chargés de la politique de la ville, sur les services de l’État concernés et sur les délégués du préfet.
 
-### 3.2. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
-
 <!-- tableau id=p029-t512 pages=29 -->
-3.2. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
+- **Titre** : 3.2. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -856,7 +806,6 @@ Le programme 112 « Impulsion et coordination de la politique d’aménagement d
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 30 -->
 
 - soutenir la compétitivité et l’attractivité des territoires ;
 
@@ -870,7 +819,6 @@ Le programme 112 contribue à la promotion des patrimoines culturel et naturel, 
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 31 -->
 
 #### Services parties prenantes de ces actions
 
@@ -878,10 +826,8 @@ En   administration   centrale, la   DGCL s’attache à coordonner et mettre en
 
 Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opérateur placé sous la tutelle du ministère chargé de la cohésion des territoires, participe également à la mise en place et au suivi des dispositifs spécifiques de cette politique publique.
 
-### 3.3. Le programme 113 – Paysage, eau et biodiversité
-
 <!-- tableau id=p031-t325 pages=31 -->
-3.3. Le programme 113 – Paysage, eau et biodiversité
+- **Titre** : 3.3. Le programme 113 – Paysage, eau et biodiversité
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -910,7 +856,6 @@ La politique relative à la préservation et la valorisation des sites et paysag
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 32 -->
 
 #### 2) Espaces protégés
 
@@ -924,13 +869,11 @@ Les 11 parcs nationaux contribuent au patrimoine avec trois finalités distincte
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 33 -->
 
 "Faire connaitre le patrimoine et accueillir les visiteurs" 21 M€ en AE et 18,6 M€ en CP en 2021 (contre 16,4 M€ en AE et 16,6 M€ en CP en 2020). La loi du 14 avril 2006 a introduit la notion de préservation du patrimoine culturel et en fait une mission à part entière des parcs nationaux. Cette évolution vers une meilleure prise en compte du patrimoine culturel permet la mise en place de mesures de connaissance et de protection plus complètes et approfondies du patrimoine bâti, de l'architecture, des usages et des traditions qui ont façonné les parcs nationaux français. Des inventaires physiques sont réalisés dans les cœurs de parcs pour identifier les éléments du patrimoine culturel à conserver et valoriser. Les parcs nationaux mettent également en œuvre des actions visant à la valorisation et la transmission des savoirs, savoir-faire et la préservation des patrimoines (valorisation des savoir-faire traditionnel des populations indigènes pour le parc amazonien de Guyane) ; l'entretien et la réhabilitation du patrimoine historique (réhabilitation de la villa Michel Simon et bâtisse de Vaufrèges au parc national des Calanques, réhabilitation du Fort du Pradeau au parc national de Port-Cros, aménagement et travaux au siège du parc national des Cévennes) ; actions de préservation du patrimoine naturel (supports de vulgarisation et outils d'analyse sur le bien réunionnais "pitons, cirques et remparts", réponse à un appel à projet du ministère de la transition écologique sur la construction d’un plan paysage réunionnais). Des partenariats sont également menés avec les acteurs locaux (communes adhérentes aux chartes des parcs nationaux, associations, populations) afin de préserver et valoriser les patrimoines culturels matériels et immatériels : valorisation des savoir-faire traditionnels (revitalisation de la transmission des pratiques culturelles et valorisation des savoirs et savoir-faire traditionnels avec la commune de Maripasoula, requalification de l’écomusée du mont Lozère au parc des Cévennes), réhabilitation et entretien du patrimoine historique (projet de requalification du site des gravures rupestres du mont Bégo au parc du Mercantour, réhabilitation du fort du Pradeau au parc de Port-Cros, réhabilitation des cases traditionnelles de Loka et Boniville au parc amazonien de Guyane, réhabilitation de la Villa Michel Simon au parc national des Calanques), soutien aux filières artisanales traditionnelles (formation aux techniques traditionnelles de construction en pierre à Aspres-lès-Corps dans le parc des Ecrins). Les parcs nationaux interviennent également en matière de conseil et de prescription des règles architecturales sur leurs territoires. Les travaux dans le cœur des parcs nationaux doivent faire l’objet d’une autorisation préalable de la direction de l’établissement public. C’est à cette occasion que les parcs nationaux accompagnent les porteurs de projet dans le montage, la préparation des dossiers et le cas échéant la réalisation des travaux. Par ailleurs, les parcs nationaux s’investissent dans la promotion et la valorisation auprès du public de leur patrimoine culturel. Chaque année, ils accueillent près de 8 millions de visiteurs (en diminution en 2020 et 2021 compte-tenu de la crise sanitaire). Afin d'améliorer l'accueil des visiteurs, les parcs nationaux restaurent et entretiennent un réseau important de sentiers (entretien annuel des sentiers, ainsi que la restauration suite à la tempête Alex pour le parc national du Mercantour), et aménagement des maisons des parcs (ouverture de la maison du tourisme et du parc à Florac pour le parc national des Cévennes) ainsi que les différents sites touristiques (aménagement aires de pique-nique de sites de la route de la Traversée et de la passerelle Beaugendre au Parc national de la Réunion; mise en place d'équipements structurants pour le Parc national de Forêts : création d'un grand itinéraire pédestre, équestre et VTT, équipements d'accueil). Le Parc national de la Réunion a mis en œuvre un projet de restauration et d'aménagement pour un accès au public de 5 hectares de terrains naturels jouxtant la maison du parc (parcours de connaissance, réhabilitation de parcelles arborées, découverte de l'écosystème "bois de couleurs des Hauts").
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 34 -->
 
 Des actions de sensibilisation sont ainsi réalisées au profit du public scolaire et périscolaire mais également des touristes. Les parcs nationaux sont acteurs de proximité du développement des territoires, ils accompagnent les écoles et associations locales, par le biais de formations, d'animations ou de financement de projets (fête de la nature, Journée de la Terre pour le parc amazonien de Guyane; Les parcs nationaux mettent en œuvre des actions de communication à destination du grand public visites virtuelles, aménagement des espaces muséographiques).Enfin, les parcs nationaux gèrent plusieurs sites classés au patrimoine mondial de l’UNESCO (cirque de Gavarnie au Parc national des Pyrénées, Causses et Cévennes au parc national des Cévennes, les pitons, cirques et remparts de l’île de la Réunion). Cela constitue une reconnaissance du caractère exceptionnel et de la richesse biologique de ces espaces ete concourt aussi à la mise en place d’un système de coopération et d’assistance internationale grâce la mise en place d’un plan de gestion entre les parties visant à soutenir les efforts du gestionnaire pour préserver ce patrimoine remarquable.
 
@@ -940,7 +883,6 @@ Cet établissement participe également à l’action culturelle, en parallèle 
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 35 -->
 
 #### L’établissement public du Mont-Saint-Michel
 
@@ -948,7 +890,6 @@ Suite à l’opération de « rétablissement du caractère maritime du Mont-Sai
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 36 -->
 
 Il contribue par ailleurs au développement et à l'amélioration des services et offres, à la programmation culturelle, aux stratégies de transport et plus généralement au développement économique. Si les missions confiées à l’établissement sont essentiellement de nature économique et culturelle, le MTE est attentif à l’attention portée par l’établissement à la nécessité de préserver les qualités environnementales et paysagères du site et du cadre dans lequel il s’inscrit, ainsi qu’à la poursuite de l’objectif d’une résilience du site face aux pressions liées à sa forte fréquentation.
 
@@ -962,7 +903,6 @@ Chambord a été déposé et dix hectares des prairies de l’Ormetrou ont fait 
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 37 -->
 
 Plus spécifiquement, le Muséum assure notamment les responsabilités suivantes :
 
@@ -996,7 +936,6 @@ La DGAMPA a mis en place des « COPIL Phares et Balises » permettant suivi et �
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 38 -->
 
 Au-delà de la définition d’une politique et du pilotage des services, la DGAMPA contribue tous les ans, prioritairement pour des raisons techniques, à la préservation et à la valorisation du patrimoine de la signalisation maritime par des actions liées aux bâtiments eux-mêmes :
 
@@ -1029,12 +968,9 @@ Pour 2023, il n’est pas encore possible de déterminer les montants précis, c
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 39 -->
-
-### 3.5. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
 
 <!-- tableau id=p039-t125 pages=39 -->
-3.5. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
+- **Titre** : 3.5. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1061,12 +997,9 @@ Pour 2023, il est prévu de poursuivre ces actions culturelles en coordination a
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 40 -->
-
-## Chapitre 4. Le ministère de la Culture
 
 <!-- tableau id=p040-t110 pages=40 -->
-Chapitre 4. Le ministère de la Culture
+- **Titre** : Chapitre 4. Le ministère de la Culture
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1117,12 +1050,9 @@ Chapitre 4. Le ministère de la Culture
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 41 -->
-
-### 4.1. Le programme 131 – Création
 
 <!-- tableau id=p041-t123 pages=41 -->
-4.1. Le programme 131 – Création
+- **Titre** : 4.1. Le programme 131 – Création
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1155,7 +1085,6 @@ Dans le cadre du Plan pour la création, une enveloppe de 16 M€ sera ainsi con
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 42 -->
 
 #### Le soutien à l’emploi artistique
 
@@ -1175,16 +1104,13 @@ Les mesures nouvelles nécessaires pour la mise en œuvre du plan artistes-auteu
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 43 -->
 
 - La poursuite d’une politique volontariste d’investissements pour la création
 
 Le projet de rénovation complète de la salle Jean Vilar du théâtre national de la danse de Chaillot lancé en 2021 doit se poursuivre jusqu’en 2025. Il vise à remettre en conformité réglementaire l’ensemble des équipements de la salle principale du théâtre de Chaillot tout en améliorant le confort des spectateurs et la performance énergétique du bâtiment. Le chantier de rénovation des façades du Centre national de la danse (Cnd) à Pantin sera lancé en 2023. Le Cnd occupe un bâtiment en béton armé, dont l’état des façades s’est dégradé fortement, nécessitant l’installation de filets de sécurité. Les mesures nouvelles inscrites au PLF 2023 permettront d’engager l’opération de restauration des façades et plus particulièrement les études de maîtrise d’œuvre préalables à une consultation d’entreprises. Dans le domaine des arts visuels, le chantier emblématique de relocalisation du Centre national des arts plastiques (CNAP) a débuté en 2019 avec des études de maîtrise d’œuvre et s’est poursuivi par des premiers travaux de curage et de consolidation des fondations du site de Pantin. À terme, le site devrait regrouper en un lieu unique le siège de l’établissement ainsi que les réserves abritant les 100 000 œuvres de la collection, tout en offrant des possibilités de mutualisation plus large des réserves du ministère, notamment pour celles du Mobilier national. L’État accompagnera également des projets d’investissements structurants en régions, notamment dans le cadre de la nouvelle génération 2021-2027 des contrats de plan État-Région (CPER), en cours de négociation avec les collectivités territoriales.
 
-### 4.2. Le programme 175 - Patrimoines
-
 <!-- tableau id=p043-t421 pages=43 -->
-4.2. Le programme 175 - Patrimoines
+- **Titre** : 4.2. Le programme 175 - Patrimoines
 
 | (en millions d'euros) 2023 (prévision PLF) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1206,7 +1132,6 @@ En 2023, les crédits budgétaires consacrés au programme 175 « Patrimoines »
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 44 -->
 
 - soutenir la création architecturale et encourager la qualité de la construction sur l’ensemble du territoire, accompagner la formation et l’exercice professionnel des architectes, favoriser l’appropriation de l’architecture contemporaine par le grand public. Elle s'appuie sur le développement des synergies avec les différents acteurs des politiques culturelles et tout particulièrement sur les partenariats entre l’État et les collectivités territoriales. Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir et mettre en valeur les monuments historiques, les sites patrimoniaux, le patrimoine muséal, archéologique, archivistique, immatériel et le développement de l’architecture et à en assurer la diffusion auprès du public le plus large. Les orientations stratégiques pour l’année 2023 s’articulent autour des priorités suivantes :
 
@@ -1220,7 +1145,6 @@ En 2023, les crédits budgétaires consacrés au programme 175 « Patrimoines »
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 45 -->
 
 - conduire des programmes de restauration sur le territoire avec le renforcement du fonds incitatif et partenarial à destination des communes à faibles ressources, la poursuite de la restauration de la cathédrale de Nantes à la suite de l’incendie survenu en 2020 ; le lancement des études et travaux de restauration du grand cloître de l’ancienne abbaye de Clairvaux ; la contribution de l’État au projet de revalorisation du château de Gaillon porté par l’agglomération Seine-Eure ;
 - valoriser les savoir-faire patrimoniaux et architecturaux français, sur le plan national, dans le cadre d’opérations destinées à développer l’attractivité des métiers du patrimoine et à les mettre en valeur, mais aussi sur le plan international en s’appuyant sur la convention signée en mai 2017 entre le ministère de la Culture et Expertise France, qui offre un nouveau cadre opérationnel à la mobilisation et à la promotion de l’expertise patrimoniale française, garantir la qualité des compétences architecturales et les valoriser internationalement dans un partenariat avec le ministère de l’Europe et des affaires étrangères ;
@@ -1241,7 +1165,6 @@ En 2023, les crédits budgétaires consacrés au programme 175 « Patrimoines »
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 46 -->
 
 Achever le plan de relance et accompagner le secteur du patrimoine et de l’architecture dans le contexte économique actuel et de sortie de crise sanitaire. Les années 2020 et 2021 ont été marquées par une crise sanitaire sans précédent affectant l’ensemble des politiques publiques. Comme de nombreux secteurs, celui du patrimoine et de l’architecture a été fortement et durablement touché par la crise. Les professions de la filière patrimoniale, dont le savoir-faire est reconnu, ont été fragilisées de même que les structures publiques comme privées qui maillent le territoire dans le secteur du patrimoine. Quant aux opérateurs patrimoniaux, cette situation a remis en cause leur modèle économique et, par conséquent, leur capacité à développer l’offre culturelle. La crise a ainsi montré la forte dépendance du secteur patrimonial à la sphère publique et aux secteurs de la construction et du tourisme. Face aux conséquences de la crise sanitaire et en complément des mesures transversales prises par le Gouvernement, le ministère de la Culture a apporté une réponse forte et déployé des moyens sans précédent. Les moyens déployés en faveur du patrimoine et de l’architecture depuis 2020 sont massifs et d’une ampleur inédite, dont 614 M€ dans le cadre du plan de relance et 236 M€ de soutien complémentaires en faveur des opérateurs patrimoniaux. Le secteur patrimonial bénéficiera de moyens complémentaires (32,9 M€) à l’automne 2022 par redéploiements de crédits du plan de relance au titre de la restauration du château de Villers-Cotterêts et du maintien de la capacité d’investissement des établissements publics affectée par la crise sanitaire. L’année 2023 permettra de réaliser les derniers paiements des opérations engagées en 2021 et 2022. Ces moyens ont rendu possible :
 
@@ -1253,7 +1176,6 @@ Achever le plan de relance et accompagner le secteur du patrimoine et de l’arc
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 47 -->
 
 Le ministère de la Culture est par ailleurs fortement mobilisé pour maintenir le budget de l’État en faveur des politiques patrimoniales en dépit du contexte économique inflationniste. Une mesure de correction de l’inflation est prévue en PLF 2023 à hauteur de 37,4 M€. Contribuer au projet national d’éducation artistique et culturelle et à la qualité de l’accueil des publics L’accès au patrimoine constitue un levier majeur de l’éducation artistique et culturelle. Au-delà de l’attention constante portée à l’évolution de la fréquentation des institutions patrimoniales, l'accent sera mis sur :
 
@@ -1268,7 +1190,6 @@ Le ministère de la Culture élabore des règles communes et s’assure de la co
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 48 -->
 
 Dans ce cadre, le ministère de la Culture se donne notamment pour objectifs :
 
@@ -1281,7 +1202,6 @@ Dans ce cadre, le ministère de la Culture se donne notamment pour objectifs :
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 49 -->
 
 La conservation préventive dans le domaine des musées et la politique de protection et de numérisation des archives publiques participent également de ces objectifs.
 
@@ -1291,7 +1211,6 @@ Très largement territorialisées et cofinancées, les politiques architecturale
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 50 -->
 
 #### Moyens d'intervention
 
@@ -1307,7 +1226,6 @@ Outre la direction générale des patrimoines et de l’architecture dont la mis
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 51 -->
 
 - les réseaux associatifs qui constituent un relais important pour porter la politique de qualité architecturale dans tous les territoires : le réseau des CAUE, présents dans chaque département, et des maisons de l’architecture, dans chaque région créée par la loi de 1977, dont les missions sont la sensibilisation à la qualité architecturale auprès du grand public et l’accompagnement des collectivités dans leurs projets de territoire ;
 
@@ -1315,10 +1233,8 @@ Outre la direction générale des patrimoines et de l’architecture dont la mis
 
 - le réseau des Écoles Nationales Supérieures d’Architecture (ENSA), qui ont vocation, depuis la loi LCAP, à venir en appui des politiques publiques sur les territoires par leurs missions de conseil.
 
-### 4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
-
 <!-- tableau id=p051-t377 pages=51 -->
-4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
+- **Titre** : 4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,7 +1265,6 @@ La stratégie du programme 361 s’articule autour de cinq grandes priorités :
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 52 -->
 
 Découverte et de la Cité des sciences et de l’industrie (EPPDCSI) « Universcience », opérateur référent en la matière. Ces priorités sont mises en œuvre au plus près des publics et des territoires et en lien avec les collectivités territoriales. Ce processus de déconcentration permet ainsi l’amélioration du service rendu à l’usager et un déploiement plus efficace et plus visible des politiques culturelles. Pour 2023, les crédits budgétaires consacrés au programme 361 « Transmission des savoirs et démocratisation de la culture », s’élèvent, après transferts et hors dépenses de personnel, à 800,68 M€ en AE et à 798,18 M€ en CP. Ces crédits se répartiront comme suit :
 
@@ -1370,7 +1285,6 @@ L'enseignement supérieur culture (ESC) compte 99 établissements répartis sur 
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 53 -->
 
 - Lutter contre les violences et le harcèlement sexuels et sexistes notamment à travers une cellule d’écoute externe juridique et psychologique, tant pour les agents du ministère que pour les étudiants de l’ESC ;
 - Déployer la carte étudiante européenne et dématérialiser le processus des mobilités internationales ;
@@ -1382,13 +1296,11 @@ La participation à la vie culturelle de l’ensemble de la population est un ob
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 54 -->
 
 La relation partenariale avec les collectivités territoriales et les associations et fédérations d’élus est également renouvelée, notamment grâce à la mise en place du Conseil national des territoires pour la culture et de sa déclinaison locale, les Conseils locaux des territoires pour la culture qui offrent un cadre d’échange et de débat sur les enjeux et les orientations des politiques culturelles sur les territoires. Enfin, le Pacte en faveur des artistes et de la culture ultramarine, cosigné en mars 2022 par la ministre de la Culture et le ministre en charge des outre-mer, entrera dans sa mise en œuvre concrète en 2023 au regard des onze engagements qui y figurent pour faire circuler la richesse culturelle des territoires ultramarins, trop souvent méconnus des professionnels et des publics en Hexagone. Afin de soutenir les acteurs culturels et une offre accessible à tous pendant la période estivale, l’opération « Été culturel » a été renouvelée pour la troisième édition consécutive mobilisant une enveloppe budgétaire de 19,7 M€ en 2022. Cette opération a permis de soutenir une offre culturelle et artistique au plus près des habitants sur tout le territoire métropolitain et ultramarin en ciblant notamment les zones prioritaires (ruralité, politique de la ville) ainsi que les français qui ne partent pas en vacances, en particulier les jeunes et les familles ainsi que les personnes isolées en institutions. Les collectivités territoriales et les associations de proximité sont partie prenante de cette opération qui permet de développer des partenariats dans les territoires. Cette opération, complémentaire de Quartiers d’été et de Vacances apprenantes, sera reconduite en 2023. Dans le prolongement de ces actions, le ministère de la Culture et ses directions régionales (DRAC), en partenariat avec les collectivités territoriales, poursuivront les actions en faveur des territoires prioritaires et des publics empêchés notamment les personnes âgées dépendantes dans les EPHAD. Le partenariat avec le ministère de la Santé et de la cohésion sociale permettra de renforcer les pratiques artistiques et culturelles dans ce domaine. Les politiques orientées vers les personnes nécessitant un accompagnement particulier sont construites et pilotées en interministériel à travers des protocoles dédiés (Culture/Santé, médico-social, handicap, Culture/Justice, Culture/Politique de la ville, Culture/Agriculture, Culture/Sport) et s’appuient sur les établissements publics, les structures culturelles, le monde associatif, notamment les réseaux d’éducation populaire et les associations de solidarité. Le ministère continuera également à porter ses efforts dans le domaine du tourisme culturel comme vecteur de dynamisation et d’attractivité des territoires, grâce notamment au partenariat avec l’UNAT, l’association tête de réseau du tourisme social et solidaire et à travers le label « Capitale française de la culture », visant à encourager, valoriser et soutenir les nombreuses collectivités qui font le choix de la culture pour dynamiser leur territoire. Dans le cadre du plan Destination France, destiné à favoriser la relance du tourisme français et accélérer sa transformation durable, une nouvelle convention signée avec Atout France en 2022 permettra de mener des actions communes de valorisation de la culture et du patrimoine et d’accompagner les acteurs du territoire. La valorisation touristique des Itinéraires culturels du Conseil de l’Europe sera notamment développée. La visibilité de la politique ministérielle en faveur du tourisme culturel repose également sur les Rencontres du tourisme culturel, offrant un cadre d’échange aux acteurs de la culture et du tourisme au niveau national et local. Enfin, avec une forte implication des directions régionales, le ministère de la Culture développe ses partenariats visant à créer des liens entre les lieux de vacance, l’offre culturelle des territoires et les artistes afin de favoriser un tourisme culturel de proximité : extension du partenariat avec les acteurs du tourisme social et solidaire (Union nationale des associations de tourisme et de plein air - Unat) en juin 2021, opération « Musée au camping » initiée en 2021 (avec la fédération nationale de l’hôtellerie de plein air – FNHPA). Dès 2023, la délégation générale apportera son soutien à des innovations culturelles territoriales dans le cadre d’expérimentations au niveau national et régional. Enfin, en matière de numérique, le ministère de la Culture élabore et met en œuvre une stratégie ministérielle orientée vers la diffusion et la valorisation des contenus culturels numériques, en vue d’accroître leur accessibilité au plus grand nombre. Le ministère s’attachera à resserrer les liens entre les acteurs culturels et ceux de l’écosystème de l’innovation numérique en soutenant la structuration du tissu économique culturel. La politique de numérisation des ressources culturelles continue à évoluer pour articuler, d’une part, la dimension patrimoniale de la numérisation, essentielle pour conserver et rendre accessible les informations et, d’autre part, l’approche fondée sur les usages, pour une diffusion au plus grand nombre. L’emploi et le développement de la langue française et du plurilinguisme (4,22 M€ en AE et en CP) L'action du ministère est conduite en cohérence avec le plan "Une ambition pour la langue française et le plurilinguisme", engagé par le Président de la République le 20 mars 2018. Elle vise à garantir dans notre pays l’emploi de la langue française, élément essentiel de la cohésion sociale, dans une perspective d’ouverture aux autres langues et de renforcement des solidarités francophones. Dans cette perspective, la délégation générale à la langue française et aux langues de France (DGLFLF) privilégiera quatre axes de travail :
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 55 -->
 
 - Faire en sorte que l’État soit exemplaire dans l’emploi de la langue de la République en renforçant l'action interministérielle en faveur de l'emploi de la langue française ;
 - Développer de nouvelles ressources de référence sur la langue française, adaptées aux besoins des publics ;
@@ -1397,18 +1309,14 @@ La relation partenariale avec les collectivités territoriales et les associatio
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 56 -->
 
 Le ministère tisse des partenariats avec des organismes de recherche de grande envergure, tels que le centre national de la recherche scientifique (CNRS), l’INED et l’INRIA. La recherche culturelle est également menée dans les différents services et/ou établissements du ministère, dans leur domaine de compétences spécifiques. Pour ne citer que quelques exemples, il s’agit notamment du soutien : au département des recherches archéologiques subaquatiques et sous-marines (DRASSM) pour ses missions de recherche en matière de patrimoine archéologique immergé ; au centre de recherche et de restauration des musées de France (C2RMF) ; à l’institut de recherche et de coordination acoustique (IRCAM) pour ses recherches menées dans le spectacle vivant ; au laboratoire de recherche des monuments historiques (LRMH). Le ministère soutient également la recherche au sein de groupements d’intérêt public, de la Fondation des sciences du patrimoine, d’établissements publics de coopération culturelle ou encore au sein d’associations. Un soutien accru est apporté aux activités de recherche dans les écoles de l’ESC, activités indispensables au développement des doctorats et de leur participation aux écoles doctorales. Le ministère collabore notamment avec l’ANR lors d’appels à projets et apporte son soutien à la réalisation de colloques ou de séminaires tels que les Rencontres recherche et création en Avignon. En matière de culture scientifique et technique, le ministère de la Culture est chargé d’assurer, en coordination avec le ministère de l’enseignement supérieur et de la recherche, la diffusion au plus large public des connaissances scientifiques et techniques et les enjeux de société liés à leur développement. Cette action est assurée par l’opérateur Universcience, établissement public regroupant le Palais de la découverte et la Cité des sciences et de l’industrie (EPPDCSI) placé sous la tutelle des deux ministères. Les actions de CSTI s’inscrivent et sont évaluées dans la stratégie nationale de culture scientifique, technique et industrielle. Grâce à Universcience qui bénéficiera d’une subvention pour charges de service public de X M€ en AE et en CP en 2023, le programme 361 a pour ambition de poursuivre le rapprochement entre la recherche, les sciences et la société, d’assurer la mise en œuvre d’actions éducatives, de contribuer à susciter de nouvelles vocations pour les métiers scientifiques et techniques, de participer à la diffusion de la culture scientifique et technique aux niveaux national et international, en prenant part à des réseaux et en mettant en œuvre des partenariats avec les autres acteurs intervenant dans ce domaine. Malgré l’impact de la crise sanitaire du Covid-19 sur la situation financière de l’établissement public Universcience, ce dernier continuera à mettre l’accent sur l’accroissement de son influence et de son rayonnement sur la scène internationale : meilleure visibilité de ses actions au niveau national, européen et international en continuant à proposer et à promouvoir l’offre culturelle et scientifique français particulièrement diversifiée sur site, hors les murs et dématérialisée (expositions thématiques, activités de médiation et conférences, offre événementielle accrue, activités numériques), intensification de sa mise en réseau et du partage des informations.
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 57 -->
-
-### 4.4. Le programme 224 – Soutien des politiques du ministère de la culture
 
 <!-- tableau id=p057-t129 pages=57 -->
-4.4. Le programme 224 – Soutien des politiques du ministère de la culture
+- **Titre** : 4.4. Le programme 224 – Soutien des politiques du ministère de la culture
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1442,7 +1350,6 @@ Tunisie, Maurice, Égypte, etc.), elle s’attachera à être présente dans d�
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 58 -->
 
 culturels, renouvellement de la relation avec le continent africain, telles sont quelques-unes des avancées auxquelles le ministère aura largement contribué ces dernières années.
 
@@ -1470,7 +1377,6 @@ Le ministère de la Culture poursuit également son engagement en faveur du dév
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 59 -->
 
 la Culture, des repères annuels et pluriannuels appuyés sur des indicateurs spécifiques à chacun des champs couverts permettant de suivre la mise en œuvre globale du dispositif.
 
@@ -1496,7 +1402,6 @@ outils qui permettent de réaliser l’égalité et la diversité de façon conc
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 60 -->
 
 #### OPTIMISATION DES MOYENS DE FONCTIONNEMENT ET MODERNISATION NUMERIQUE
 
@@ -1524,7 +1429,6 @@ de Valois et des frais d’accompagnement du projet (AMO). Ce montant a été ac
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 61 -->
 
 #### Parallèlement, les estimations des produits de cession ou de valorisation par bail emphytéotique des immeubles de la rue des Pyramides et de la rue de Richelieu ont été réévaluées, passant respectivement de 54 M€ à 74 M€ et de 10 M€ à 12 M€, auxquels il convient d’ajouter les 6,66 M€ de
 
@@ -1558,7 +1462,6 @@ supérieures à 150 K€ TTC. La mise en place d’un contrôle de gestion achat
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 62 -->
 
 modernisation du ministère, et combler l’écart de rémunération entre les agents rémunérés par le ministère de la Culture et la moyenne interministérielle, objectivé par la mise en place de l’indemnité de fonctions, de sujétions et d'expertise (IFSE), via la poursuite et l’amplification du plan de rattrapage indemnitaire engagé en 2018.
 
@@ -1572,10 +1475,8 @@ Après plusieurs années de baisse sur le dernier quinquennat, la trajectoire re
 
 qui les emploient se poursuivra par la délégation de gestion des agents du Mobilier national et des manufactures nationales des Gobelins, de Beauvais et de la Savonnerie. Cette délégation de gestion s’accompagne du transfert de la gestion et de la paye de 338 ETPT et de la masse salariale associée.
 
-### 4.5. Le programme 180 – Presse et médias
-
 <!-- tableau id=p062-t430 pages=62 -->
-4.5. Le programme 180 – Presse et médias
+- **Titre** : 4.5. Le programme 180 – Presse et médias
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1596,7 +1497,6 @@ La presse écrite permet une appropriation active de l’information, une mise e
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 63 -->
 
 La crise structurelle que subit le secteur de la presse, en particulier la presse quotidienne d’information politique et générale (IPG), appelle une continuité de l’action des autorités publiques afin d’accompagner le secteur dans sa mutation technologique, tout en confortant le pluralisme des idées.
 
@@ -1612,7 +1512,6 @@ L’accès de nos concitoyens à une presse pluraliste sur l’ensemble du terri
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 64 -->
 
 Un protocole d’accord entre l’État, la presse, La Poste et l’Autorité de régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) a été signé le 14 février 2022, autour des axes suivants :
 
@@ -1634,7 +1533,6 @@ Le Gouvernement a également mis en œuvre depuis 2017 un plan global et ambitie
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 65 -->
 
 Figurent également au sein du programme 180 les crédits consacrés par l’État à l’Agence France-Presse (AFP). Figurant parmi les trois grandes agences de presse mondiales, l’AFP représente à la fois un vecteur du rayonnement international de la France et un rempart contre la désinformation, son indépendance et son expertise reconnues apportant le gage d’une information certifiée et de qualité. Après un soutien renforcé au moment de la crise sanitaire, l’État poursuit son effort au profit de l’agence, laquelle a par ailleurs conclu fin 2021 un ambitieux accord avec un des géants du numérique portant sur la rémunération des droits voisins. Les crédits à destination de l’AFP inscrits au PLF 2023 sont ainsi conformes à la trajectoire définie dans le contrat d’objectifs et de moyens (COM) 2019-2023. Le projet d’un nouveau COM 2024-2028 devra être élaboré courant 2023.
 
@@ -1648,16 +1546,13 @@ Les crédits du programme 180 « Presse et médias » apportent également un so
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 66 -->
 
 Par ailleurs, l’État a lancé en 2021 un appel à projets destiné aux autrices et auteurs de podcasts et de créations radiophoniques. Ce dispositif vise à accompagner les auteurs dans l’écriture ou la réécriture d’œuvres sonores originales, qu’il s’agisse de fictions, de documentaires ou de formats hybrides innovants. Face au succès rencontré par la première édition (113 projets d’écriture accompagnés), l’expérimentation a été reconduite en 2022. La création d’un Observatoire du podcast en 2022, sous l’égide du ministère de la Culture et de l'Arcom, devrait aussi permettre de disposer de données d’études sur l’économie du secteur. Des moyens supplémentaires sont inscrits en PLF 2023 pour poursuivre ce soutien au podcast.
 
 Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT), pour assurer la couverture des coûts salariaux des journalistes français travaillant à Médi1, sont maintenus en 2023.
 
-### 4.6. Le programme 334 – Livre et industries culturelles
-
 <!-- tableau id=p066-t344 pages=66 -->
-4.6. Le programme 334 – Livre et industries culturelles
+- **Titre** : 4.6. Le programme 334 – Livre et industries culturelles
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1676,7 +1571,6 @@ Le programme 334 « Livre et industries culturelles » regroupe, au sein de la m
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 67 -->
 
 L’État joue en outre un rôle moteur en matière d’expérimentation et d’innovation dans les pratiques de lecture. Cette politique passe soit par des opérations expérimentales sur les objectifs nationaux que constituent l’éducation artistique et culturelle ou l’éducation aux médias et à l’information, soit par un soutien aux associations qui développent des actions originales en direction de différents publics, en particulier les plus éloignés de la lecture (publics empêchés notamment). En la matière, la Bibliothèque publique d’information (Bpi), établissement public de référence, joue un rôle de laboratoire au service de toutes les bibliothèques, en expérimentant certaines pratiques pour élargir et diversifier les publics qui la fréquentent. L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France (BnF) ou bien dans des bibliothèques relevant de collectivités territoriales. L’État soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques. Il s’emploie aussi à préparer, au travers de l’adaptation du dépôt légal, la conservation de la production numérique, toute à la fois reflet de l’activité des industries culturelles et partie essentielle de notre patrimoine de demain. La politique publique en direction de l’économie du livre a pour finalité la promotion et le maintien de la diversité éditoriale. Elle s’appuie pour cela sur une approche dynamique de la propriété littéraire et artistique, sur une régulation économique spécifique au secteur et sur un ensemble d’interventions ciblées tendant à encourager la diversité des acteurs de la « chaîne du livre », notamment la librairie indépendante qui demeure le principal lieu de diffusion des titres à vente lente.
 
@@ -1686,24 +1580,19 @@ Dans le secteur des industries culturelles, l’intervention publique ne vise na
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 68 -->
 
 Dans le secteur de la musique, la loi liberté de création, architecture et patrimoine promulguée en 2016 a notamment permis de définir les conditions d’amélioration de la transparence des relations entre l’ensemble des parties prenantes à la chaîne de valeur (depuis la création jusqu’à la distribution), à assurer une rémunération plus juste des artistes et à permettre une meilleure exposition de la musique à la radio. L’adoption en 2019 de la directive sur le droit d’auteur dans le marché unique numérique et sa transposition partielle en droit français en 2021 confortent cette approche. De même, l’accord conclu entre les organisations professionnelles du champ de l’édition phonographique le 12 mai 2022, fixant le niveau et les modalités d’une garantie de rémunération minimale pour les artistes-interprètes s’agissant des exploitations en ligne de leurs enregistrements, et rendu obligatoire par arrêté de la ministre de la Culture, s’inscrit dans cette même trajectoire La politique publique en faveur de la filière musicale se déploie au travers de la consolidation des moyens du Centre national de la musique (CNM), créé au 1er janvier 2020 par la loi n° 2019-110 du 30 octobre 2019. Constitué à partir du Centre national de la Chanson, des Variétés et du Jazz (CNV), le CNM a atteint son plein régime de fonctionnement avec l’intégration le 1er novembre 2020 du FCM (fonds pour la création musicale), de l’IRMA (centre d’information et de ressources pour les musiques actuelles), du Burex (bureau export de la musique française) et du Calif (Club Action des Labels et des Disquaires Indépendants Français), dont il reprend les moyens et les missions. Cette montée en puissance s’est traduite par des mesures nouvelles à hauteur de 7,5M€ en LFI 2020, 7,5 M€ LFI 2021 et enfin 5M€ en LFI 2022, portant ainsi l’effort complémentaire de l’État à 20 M€. Depuis 2021, la subvention octroyée au CNM intègre les crédits auparavant fléchés vers les organismes et dispositifs qui ont intégré la structure, soit 3,17M€, ainsi que par le transfert de l’enveloppe de 2 M€ correspondant à l’aide à l’innovation et à la transition numérique de la musique enregistrée, opérée par la DGMIC depuis 2016 et transférée au CNM en 2021. Le CNM, en mettant en œuvre dès ses premières semaines d’existence des mesures de soutien d’urgence à la filière musicale, très fortement impactée par la crise sanitaire, a démontré son rôle stratégique pour l’ensemble du secteur. Il a pour cela bénéficié de moyens exceptionnels à hauteur de 152 M€, attribués à l’occasion des différentes lois de finances rectificatives votées en 2020. Afin de poursuivre cette politique de soutien à la filière musicale durement impactée par la crise, le CNM bénéficie par ailleurs en 2021 de 175 M€ de crédits sur le programme 363 du Plan de relance, 38 M€ de crédits exceptionnels sur le programme 334 et 30 M€ sur le programme 131 afin de contribuer au redémarrage de l’activité du secteur et au maintien de certains dispositifs d’urgence (soutien aux festivals, aux captations audiovisuelles, ou encore à la compensation des pertes de billetterie). En 2022, l’établissement est doté de 30 M€ supplémentaires au titre du Plan de relance (programme 363) pour accompagner la reprise progressive de l’activité, plus tardive qu’anticipée, en particulier dans le secteur du spectacle vivant. La politique de soutien de l’État à la musique enregistrée et au spectacle vivant et de variétés poursuit dans ce nouveau cadre ses objectifs en matière de développement et de diffusion de la création musicale, dans toute sa diversité. L’ensemble des acteurs de la chaîne du disque sont ainsi accompagnés (producteurs, distributeurs, éditeurs, intermédiaires techniques concourant à l’amélioration de l’offre légale, diffuseurs, disquaires). La lutte contre le piratage se poursuit à travers les moyens consacrés à la protection des œuvres sur Internet assurée par la Haute autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI) – à hauteur de 8,15 M€ en LFI 2021. La loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l'accès aux œuvres culturelles à l'ère numérique a permis le renforcement de ces missions à compter du 1er janvier 2022, en regroupant la HADOPI et le Conseil supérieur de l’audiovisuel (CSA) au sein de l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM). Dans ce contexte, les crédits précédemment dévolus au financement de la HADOPI sur le programme 334 ont été transférés au budget des services du Premier ministre (programme 308 « Protection des droits et libertés » de la mission « Direction de l'action du Gouvernement »).
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 69 -->
 
 Enfin, le ministère se consacre au soutien à l’entrepreneuriat culturel, grâce à une mesure de 1 M€ en AE et en CP inscrite depuis 2018 sur le programme 224, puis sur le programme 361 en 2021, et destinée, notamment à travers un appel à projets dédié, à la formation et à l’insertion professionnelle des jeunes entrepreneurs culturels. Cette action se traduit également par l’organisation du forum Entreprendre dans la culture. Cette manifestation annuelle a pour but d’apporter des informations pratiques et concrètes aux entrepreneurs des filières culturelles, afin de les aider dans leur professionnalisation et la structuration de leur entreprise, mais aussi aux étudiants ou jeunes diplômés qui souhaitent entreprendre dans ces secteurs et aux institutionnels qui souhaitent transmettre une information fiable à leurs interlocuteurs. Sa 8ème édition s’est déroulée du 27 au 30 juin 2022, et se prolongera au travers de ses déclinaisons régionales et internationales. Ce soutien aux entreprises culturelles s’est également traduit, durant la crise sanitaire de 2020, par un renforcement des moyens d’intervention de l’Institut pour le financement du cinéma et des industries culturelles (IFCIC) à hauteur de 85 M€, grâce à des crédits obtenus en loi de finances rectificatives du 30 juillet 2020, mobilisés pour la consolidation des fonds d’intervention de l’établissement en matière de prêts bancaires aux acteurs des industries culturelles. Cet effort en faveur de l’IFCIC s’est prolongé en 2021 grâce à des dotations de 14 M€ sur les crédits du programme 363 du Plan de relance, fléchés vers les fonds de garantie gérés par l’établissement, et 25 M€ sur le fonds de prêt à l’innovation, financée sur les crédits du programme d’investissements d’avenir (PIA). Plus largement, une démarche de structuration de la filière des industries culturelles et créatives (ICC) a été initiée avec le lancement des États généraux des ICC (EGICC) en novembre 2019 par les ministres de la Culture, de l’Europe et des Affaires étrangères, et de l’Économie, des Finances et de la Relance. Ils se sont prolongés en 2020 avec l’objectif d’identifier les enjeux transversaux à la filière afin d’achever sa transition numérique, de se saisir des opportunités offertes par les innovations technologiques et de répondre à ses défis communs. La vaste concertation conduite notamment au travers des États généraux des ICC a permis l’élaboration d’une « stratégie interministérielle pour l’innovation des industries culturelles et créatives », qui se décline autour de 5 axes et d’une trentaine de dispositifs. Cette stratégie a été validée en interministérielle le 8 mars 2021. D’une durée de 5 ans (2021-2025), elle est financée à hauteur de 400 M€ par le quatrième Plan d’Investissements d’Avenir. Le ministère de la Culture assure le chef-de-filât interministériel de cette stratégie.
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 70 -->
-
-## Chapitre 5. Le ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique
 
 <!-- tableau id=p070-t120 pages=70 -->
-Chapitre 5. Le ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique
+- **Titre** : Chapitre 5. Le ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,10 +1627,8 @@ Chapitre 5. Le ministère de l’Économie, des Finances et de la Souveraineté 
 | › dont autres titres | 4,54 | 4,74 | 4,82 | 5,08 | 5,00 | 5,00 |
 <!-- /tableau -->
 
-### 5.1. Le programme 134 – Développement des entreprises et régulation
-
 <!-- tableau id=p070-t616 pages=70 -->
-5.1. Le programme 134 – Développement des entreprises et régulation
+- **Titre** : 5.1. Le programme 134 – Développement des entreprises et régulation
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,7 +1645,6 @@ Chapitre 5. Le ministère de l’Économie, des Finances et de la Souveraineté 
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 71 -->
 
 #### Actions en faveur du commerce, de l’artisanat et des services
 
@@ -1782,12 +1668,9 @@ En PLF 2023, les crédits prévus au titre du programme 134 s’élèvent à 40 
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 72 -->
-
-### 5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- tableau id=p072-t138 pages=72 -->
-5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
+- **Titre** : 5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1811,7 +1694,6 @@ Créée en 1982, l’ENSCI a le statut d’établissement public à caractère i
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 73 -->
 
 En formation continue :
 
@@ -1825,12 +1707,9 @@ En formation continue :
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 74 -->
-
-### 5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p074-t105 pages=74 -->
-5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
+- **Titre** : 5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits LFI) › AE | 2022 (crédits LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1878,7 +1757,6 @@ structures (directions, EP, agences) du périmètre afin de cadrer les dépenses
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 75 -->
 
 Le BDA gère : MEF :
 
@@ -1912,12 +1790,9 @@ numériques ;
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 76 -->
-
-## Chapitre 6. Le ministère de l’Éducation nationale et de la Jeunesse
 
 <!-- tableau id=p076-t123 pages=76 -->
-Chapitre 6. Le ministère de l’Éducation nationale et de la Jeunesse
+- **Titre** : Chapitre 6. Le ministère de l’Éducation nationale et de la Jeunesse
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1975,7 +1850,6 @@ Les crédits relatifs à l’action culturelle du ministère de l’Éducation n
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 77 -->
 
 #### Mission « enseignement scolaire »
 
@@ -2008,7 +1882,6 @@ Les enseignements artistiques constituent un axe structurant pour le développem
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 78 -->
 
 - Au lycée professionnel : un enseignement « arts appliqués et culture artistique » existe à tous les niveaux, pour l’ensemble des élèves. La place des arts appliqués et de la culture artistique dans la voie professionnelle est ainsi affirmée. L’objectif d’élargissement de la culture artistique privilégie le croisement des disciplines et fait référence au cinéma. La réforme du lycée professionnel, avec la réalisation du chef-d’œuvre, projet pluridisciplinaire individuel ou collectif, faisant l’objet d’une présentation lors d’un oral de fin d’année de terminale, peut développer des compétences, connaissances et pratiques artistiques ou culturelles, en incitant les élèves à être créatifs.
 
@@ -2039,7 +1912,6 @@ Il s’agit, chaque année, d’accompagner les enseignants pour qu’ils engage
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 79 -->
 
 Depuis 2016, des crédits sont affectés chaque année sur le programme 230 au titre du Parcours d'éducation artistique et culturelle (PEAC) pour permettre la mise en œuvre des projets. Pour l’année scolaire 2022-2023, les crédits dédiés au PEAC s’élèvent à 2 443 050 €. Comme chaque année, le ministère veille à ce que ces crédits soient versés sous la forme d’appels à projets, afin d’avoir une vision plus qualitative et plus précise de leur utilisation (nombre d’élèves concernés, projets développés, territoires, thématiques…). Tous sont recensés dans l’application ADAGE, outil de croisement partenarial et de gestion des projets EAC.
 
@@ -2065,7 +1937,6 @@ Il est enfin à noter que le MENJ contribue également, en lien avec les partena
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 80 -->
 
 #### 3. La mise en œuvre du Pass Culture
 
@@ -2096,7 +1967,6 @@ Pour assurer son déploiement dans des conditions optimales, tous les établisse
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 81 -->
 
 Cette mission est ouverte à tous les professeurs, indépendamment de leur discipline. Elle donne lieu à l’attribution d’une indemnité pour mission particulière (IMP) dont le taux peut varier selon la charge effective de travail.
 
@@ -2120,12 +1990,9 @@ Pour l’essentiel de ces dépenses, il s’agit du déploiement du Pass Culture
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 82 -->
-
-### 6.1. Le programme 139 – Enseignement privé du premier et du second degrés
 
 <!-- tableau id=p082-t141 pages=82 -->
-6.1. Le programme 139 – Enseignement privé du premier et du second degrés
+- **Titre** : 6.1. Le programme 139 – Enseignement privé du premier et du second degrés
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2147,10 +2014,8 @@ Pour l’essentiel de ces dépenses, il s’agit du déploiement du Pass Culture
 | Contribution à l’audiovisuel public |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### 6.2. Le programme 140 – Enseignement scolaire public du premier degré
-
 <!-- tableau id=p082-t448 pages=82 -->
-6.2. Le programme 140 – Enseignement scolaire public du premier degré
+- **Titre** : 6.2. Le programme 140 – Enseignement scolaire public du premier degré
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2174,12 +2039,9 @@ Pour l’essentiel de ces dépenses, il s’agit du déploiement du Pass Culture
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 83 -->
-
-### 6.3. Le programme 141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p083-t120 pages=83 -->
-6.3. Le programme 141 – Enseignement scolaire public du second degré
+- **Titre** : 6.3. Le programme 141 – Enseignement scolaire public du second degré
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2201,10 +2063,8 @@ Pour l’essentiel de ces dépenses, il s’agit du déploiement du Pass Culture
 | Contribution à l’audiovisuel public |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### 6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
-
 <!-- tableau id=p083-t450 pages=83 -->
-6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
+- **Titre** : 6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2228,12 +2088,9 @@ Pour l’essentiel de ces dépenses, il s’agit du déploiement du Pass Culture
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 84 -->
-
-### 6.5. Le programme 230 – Vie de l’élève
 
 <!-- tableau id=p084-t125 pages=84 -->
-6.5. Le programme 230 – Vie de l’élève
+- **Titre** : 6.5. Le programme 230 – Vie de l’élève
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2256,10 +2113,8 @@ Pour l’essentiel de ces dépenses, il s’agit du déploiement du Pass Culture
 
 #### Mission « sport, jeunesse et vie associative »
 
-### 6.6. Le programme 163 – Jeunesse et vie associative
-
 <!-- tableau id=p084-t444 pages=84 -->
-6.6. Le programme 163 – Jeunesse et vie associative
+- **Titre** : 6.6. Le programme 163 – Jeunesse et vie associative
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2283,7 +2138,6 @@ Le programme 163 « Jeunesse et vie associative » regroupe une partie des créd
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 85 -->
 
 Les crédits du programme 163 « Jeunesse et vie associative » contribuant à l’effort de l’État dans le domaine de la culture regroupent une part des montants alloués en faveur du développement de la vie associative et de l’éducation populaire. S’y ajoutent les actions menées en faveur de l’engagement des jeunes au travers du Service civique et du Service national universel (SNU).
 
@@ -2315,7 +2169,6 @@ Par ailleurs, le Fonds pour le développement de la vie associative (FDVA) perme
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 86 -->
 
 Dans ce cadre, 19,4 % des soutiens ont visé le champ culturel.
 
@@ -2345,7 +2198,6 @@ L’appel à projets « Jeunes en milieu rural », lancé en 2019, vise « à fa
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 87 -->
 
 Enfin, le FEJ a également lancé, début 2019, l’appel à projets « Insertion sociale et professionnelle des jeunes, développement de la vie associative pour et par les jeunes » dont l’objectif était d’expérimenter des dispositifs innovants visant soit à faciliter l’insertion sociale et professionnelle des jeunes, soit à aider au développement et la structuration des associations par et pour les jeunes.
 
@@ -2357,14 +2209,11 @@ L’association propose des stages pratiques gratuits d’initiation aux métier
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 88 -->
 
 ## Chapitre 7. Le ministère des sports et des jeux Olympiques et Paralympiques
 
-### 7.1 programme 219 – Sport
-
 <!-- tableau id=p088-t148 pages=88 -->
-7.1 programme 219 – Sport
+- **Titre** : 7.1 programme 219 – Sport
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2394,18 +2243,14 @@ Le Musée national du sport (MNS), opérateur de l’État, conduit la politique
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 89 -->
 
 Paris. Malheureusement, la crise sanitaire a retardé la mise en œuvre opérationnelle de ce parcours permanent qui a été finalement présenté au public en septembre 2021. Plus immersif, et ayant pour but de créer une véritable émotion pour les visiteurs, ce nouveau parcours permanent est une véritable réussite. Les principaux objectifs du MNS sont désormais d’accroître sa fréquentation et sa notoriété nationale et internationale, de valoriser ses collections, de développer le mécénat et de s’inscrire en « partenaire-culture » du comité d’organisation des Jeux olympiques et paralympiques d’été de Paris 2024 et du comité national olympique et sportif français (CNOSF). Le recrutement d’un chargé de projet et la mise à disposition, par le ministère de la culture, d’un agent devraient contribuer à l’atteinte de ces objectifs. Tout comme l’ensemble des musées français, la crise sanitaire ayant imposé, en 2020 et en 2021, des fermetures du MNS, le nombre d’entrées n’est pas revenu au niveau de 2019 (18 540 visiteurs contre 69 355 en 2019). Le MNS espère une reprise de l’activité normale sur une année entière en 2022. Les subventions pour charges de service publics versées au MNS se sont élevées en 2021 à 2,9 M€, ventilés de la façon suivante : 1,3 M€ de masse salariale et 1,6 M€ de subvention de fonctionnement.
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 90 -->
-
-## Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
 
 <!-- tableau id=p090-t129 pages=90 -->
-Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
+- **Titre** : Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts) › AE | 2022 (crédits ouverts) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2443,12 +2288,9 @@ Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 91 -->
-
-### 8.1. Le programme 150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p091-t120 pages=91 -->
-8.1. Le programme 150 – Formations supérieures et recherche universitaire
+- **Titre** : 8.1. Le programme 150 – Formations supérieures et recherche universitaire
 
 | (en millions d’euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2486,7 +2328,6 @@ Dès le premier confinement, les musées ont déployé de nouvelles pratiques nu
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 92 -->
 
 #### Le Muséum national d’histoire naturelle (MNHN)
 
@@ -2526,7 +2367,6 @@ Une subvention d’investissement est aussi ouverte en LFI 2021 au bénéfice de
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 93 -->
 
 Le contrat d’objectifs et de performance couvrant les années 2021-2023 du MQB-JC élaboré en lien étroit avec les tutelles ministérielles a été adopté au conseil d’administration du 4 novembre 2021.
 
@@ -2566,7 +2406,6 @@ PATSTEC – en synergie avec les chefs de projet des missions régionales et ave
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 94 -->
 
 Ainsi en 2021 et 2022, la mission a travaillé à une nouvelle version de la base de données et du site internet permettant la sauvegarde de 23 779 fiches d’inventaire, dont près de 13 000 sont accessibles sur le site.
 
@@ -2598,7 +2437,6 @@ Les crédits alloués sur l’action 5 couvrent essentiellement les subventions 
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 95 -->
 
 (ABES). Enfin, 18,1 M€ sont consacrés par les universités à l’acquisition de la licence nationale ELSEVIER.
 
@@ -2626,7 +2464,6 @@ Par ailleurs, le ministère de l’enseignement supérieur, de la recherche part
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 96 -->
 
 Ces opérations qui ont pris de l’ampleur sont menées en partenariat avec le ministère de la culture ainsi qu’avec des institutions publiques ou privées.
 
@@ -2640,12 +2477,9 @@ Profondément affecté par le contexte sanitaire début 2021, le fonctionnement 
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 97 -->
-
-### 8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p097-t122 pages=97 -->
-8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
+- **Titre** : 8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts) › AE | 2022 (crédits ouverts) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2674,7 +2508,6 @@ Inscrit dans la loi de programmation de la recherche (LPR), le dialogue entre sc
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 98 -->
 
 #### La mise en œuvre des actions de la stratégie nationale consacrées à la culture scientifique, technique et industrielle (CSTI)
 
@@ -2694,7 +2527,6 @@ La stratégie nationale de CSTI, co-construite avec les acteurs de la CSTI et pr
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 99 -->
 
 #### Les actions de diffusion et de partage de la culture scientifique, technique et industrielle (CSTI), financées par le MESR, concernent notamment la Fête de la science et le soutien aux actions spécifiques :
 
@@ -2706,12 +2538,9 @@ o 1 000 000 €, soit une hausse de 20 % du budget global, ont été alloués en
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 100 -->
-
-## Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 
 <!-- tableau id=p100-t122 pages=100 -->
-Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
+- **Titre** : Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2751,10 +2580,8 @@ Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 | dont autres titres | 7,32 | 7,32 | 7,62 | 7,62 | 10,62 | 10,62 |
 <!-- /tableau -->
 
-### 9.1. Le programme 105 – Action de la France en Europe et dans le monde
-
 <!-- tableau id=p100-t614 pages=100 -->
-9.1. Le programme 105 – Action de la France en Europe et dans le monde
+- **Titre** : 9.1. Le programme 105 – Action de la France en Europe et dans le monde
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2771,7 +2598,6 @@ Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 101 -->
 
 D’une part, le programme 105 participe à l’effort financier de l’État dans le domaine de la culture et de la communication à travers le versement de contributions à des organisations internationales suivant 3 axes principaux :
 
@@ -2782,10 +2608,8 @@ D’une part, le programme 105 participe à l’effort financier de l’État da
 
 Avec 25,78M€ de crédits ouverts en LFI 2022, le domaine culturel représentait 5% du montant des contributions internationales hors opérations de maintien de la paix (OMP) des actions 2 et 4 de ce programme (514,07M€).
 
-#### Détail des contributions internationales dans le domaine culturel :
-
 <!-- tableau id=p101-t316 pages=101 -->
-Détail des contributions internationales dans le domaine culturel :
+- **Titre** : Détail des contributions internationales dans le domaine culturel :
 
 | Organisations internationales (en millions d’euros) | Exécution 2021 (AE=CP) | LFI 2022 (AE = CP) | PLF 2023 (AE = CP) |
 | --- | --- | --- | --- |
@@ -2805,12 +2629,9 @@ D’autre part, des crédits du programme 105 sont également mobilisés pour l�
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 102 -->
-
-#### Détail des subventions dans le domaine culturel
 
 <!-- tableau id=p102-t112 pages=102 -->
-Détail des subventions dans le domaine culturel
+- **Titre** : Détail des subventions dans le domaine culturel
 
 |  | Exécution 2021 (AE=CP) | Exécuté 2022 au 15/07/2022 (AE = CP) |
 | --- | --- | --- |
@@ -2825,10 +2646,8 @@ Détail des subventions dans le domaine culturel
 | TOTAL | 0,31 | 0,22 |
 <!-- /tableau -->
 
-### 9.2. Le programme 185 – Diplomatie culturelle et d’influence
-
 <!-- tableau id=p102-t389 pages=102 -->
-9.2. Le programme 185 – Diplomatie culturelle et d’influence
+- **Titre** : 9.2. Le programme 185 – Diplomatie culturelle et d’influence
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2858,7 +2677,6 @@ Toutes les actions du programme 185, à l’exception des actions 03 « Objectif
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 103 -->
 
 La feuille de route ministérielle « Diplomatie d’influence » présentée en décembre 2021 par le ministre Jean-Yves Le Drian a d’ailleurs fourni un cadre d’action visant à consolider et développer l’influence de la France dans le monde. Elle décline les priorités du Président de la République en matière de rayonnement et d’attractivité dans un contexte de forte compétition internationale. Revêtant un caractère stratégique, le renforcement de l’influence française est essentiel afin de défendre les intérêts diplomatiques et économiques de la France à l’étranger et de promouvoir un modèle humanisme français et européen au XXIème siècle.
 
@@ -2883,7 +2701,6 @@ L’Institut français est l’opérateur pivot de la politique culturelle exté
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 104 -->
 
 L’appui au réseau culturel français à l’étranger est au cœur de l’action de l’opérateur. L’Institut français travaille également en synergie et dans une logique de complémentarité avec l’ensemble des acteurs culturels, opérateurs, partenaires français et francophones qui contribuent à la promotion à l’international de notre culture et de notre langue. Une attention particulière est portée aux Alliances françaises dans le cadre du rapprochement entre la Fondation des Alliances Françaises (FAF) et l’Institut français souhaité par le Président de la République en août 2017. Le réseau culturel français s’appuie en effet également sur le réseau des Alliances françaises qui participent, de manière complémentaire à celui des Instituts français locaux, à la promotion de la culture et de la langue françaises dans le monde. Ce réseau associatif est constitué de 834 alliances françaises implantées dans le monde, réparties dans 131 pays, dont 434 alliances françaises conventionnées ou ayant reçu un soutien du MEAE le programme 185 finance également l’enseignement français à l’étranger en 2021.
 
@@ -2908,7 +2725,6 @@ La mission prioritaire se traduit depuis 2020 par la mise en place d’actions c
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 105 -->
 
 La plupart des filières professionnelles des ICC françaises sont organisées collectivement pour améliorer leur position à l’export. Soutenus de façon directe par le MEAE, le Centre National de la Musique (intégrant l’ex Bureau Export de la musique française), Unifrance (pour le cinéma et intégrant TV France International pour l’audiovisuel), le Bureau international de l’édition française (BIEF) et l’association des Architectes français à l’export (AFEX) collaborent avec le réseau de coopération et d’action culturelle pour mieux valoriser les productions françaises à l’étranger. Dans les postes, en lien avec ces différents organismes à l’export, les attachés spécialisés en charge de l’audiovisuel, du livre et de la musique accompagnent les professionnels français en leur offrant un accès facilité aux marchés étrangers. Ils effectuent également un travail d’analyse et d’alerte sur les opportunités qu’offrent les marchés internationaux aux entreprises françaises et assurent le bon positionnement de l’expertise française sur la scène mondiale.
 
@@ -2922,7 +2738,6 @@ L’enseignement du français dans les centres de langue des Instituts français
 
 <!-- p. 106 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 106 -->
 
 ### 9.3. Le programme 209 – Solidarité à l’égard des pays en développement
 
@@ -2955,7 +2770,6 @@ L’aide au développement des médias mise en œuvre par CFI s’inscrit dans l
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 107 -->
 
 En 2021, CFI a mené 35 projets à destination des professionnels des médias d’une vingtaine de pays. Près de la moitié des bénéficiaires des actions réalisées sont des femmes (42 %).
 
@@ -2982,7 +2796,6 @@ Cinq nouveaux projets FSPI (Fonds de solidarité pour les projets innovants, la 
 
 <!-- p. 108 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 108 -->
 
 Au titre du PLF 2023, il est envisagé un maintien de la subvention annuelle à CFI à hauteur de 7 620 946 € avant réserve et le versement d’une dotation additionnelle de 3 M€ à partir de 2023 dans le cadre du soutien à la lutte contre la désinformation.
 
@@ -2990,12 +2803,9 @@ Enfin, à la suite de la refonte des programmes 185 et 209 en 2011, la plupart d
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 109 -->
-
-## Chapitre 10. Le ministère de l’Intérieur
 
 <!-- tableau id=p109-t123 pages=109 -->
-Chapitre 10. Le ministère de l’Intérieur
+- **Titre** : Chapitre 10. Le ministère de l’Intérieur
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3019,10 +2829,8 @@ Chapitre 10. Le ministère de l’Intérieur
 | dont autres titres | 5,2 | 4,66 | 4,92 | 6,16 | 6,86 | 6,71 |
 <!-- /tableau -->
 
-### 10.1. Le programme 354 – Administration territoriale de l’État
-
 <!-- tableau id=p109-t486 pages=109 -->
-10.1. Le programme 354 – Administration territoriale de l’État
+- **Titre** : 10.1. Le programme 354 – Administration territoriale de l’État
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3041,12 +2849,9 @@ Le programme 354 regroupe les moyens du réseau des préfectures et des sous-pr�
 
 <!-- p. 111 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 111 -->
-
-## Chapitre 11. Le ministère de la Justice
 
 <!-- tableau id=p111-t123 pages=111 -->
-Chapitre 11. Le ministère de la Justice
+- **Titre** : Chapitre 11. Le ministère de la Justice
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3078,10 +2883,8 @@ Chapitre 11. Le ministère de la Justice
 | dont autres titres | 47,533 | 26,261 | 13,585 | 32,224 | 197,350 | 75,212 |
 <!-- /tableau -->
 
-### 11.1. Le programme 182 – Protection judiciaire de la jeunesse
-
 <!-- tableau id=p111-t528 pages=111 -->
-11.1. Le programme 182 – Protection judiciaire de la jeunesse
+- **Titre** : 11.1. Le programme 182 – Protection judiciaire de la jeunesse
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3104,7 +2907,6 @@ La direction de la protection judiciaire de la jeunesse (DPJJ) est chargée au s
 
 <!-- p. 112 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 112 -->
 
 En liaison avec les directions compétentes, elle en conçoit les normes et les cadres d’organisation. Depuis le décret du 25 avril 20175, elle anime et contrôle l'action du ministère public en matière de protection de l'enfance.
 
@@ -3134,7 +2936,6 @@ charge au travers d'une refonte de la procédure pénale) que les mineurs en dan
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 113 -->
 
 - Renforcement des partenariats avec les différents niveaux de collectivités territoriales d’un niveau stratégique avec la mobilisation des conseils régionaux à un niveau plus opérationnel avec le développement de partenariats avec les départements, les établissements publics de coopération intercommunale (EPCI) et les communes ;
 - Renforcement de la place de la formation des acteurs des deux ministères en lien avec les collectivités territoriales et l’ensemble des acteurs locaux (notamment dans le cadre de formations croisées permettant de faire émerger des cultures professionnelles communes), ainsi que la professionnalisation des bénéficiaires et des intervenants qui va de pair avec le principe de l’excellence artistique et culturelle ;
@@ -3146,7 +2947,6 @@ charge au travers d'une refonte de la procédure pénale) que les mineurs en dan
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 114 -->
 
 - L’opération « Des cinés, la vie ! », créée en 2006 en partenariat avec le ministère de la Culture et le Centre national de la cinématographie, vise à sensibiliser à l’image les adolescents pris en charge par la PJJ. Chaque année, 12 courts métrages sont sélectionnés sur un thème donné. Cette action permet l’échange, la discussion argumentée, le débat autour de thèmes de société et de cinéma. Une journée de remise du prix organisée chaque année à la Cinémathèque permet aux jeunes de découvrir ce lieu culturel, de participer à des ateliers autour des images et du cinéma et de rencontrer des professionnels du cinéma. En amont de cette journée, un « parcours d’images » proposé aux jeunes sur le territoire de l’Île-de-France, permet une découverte de lieux, de métiers et d’activités diverses autour de la thématique des images et du cinéma. La DPJJ s'implique également dans l'organisation annuelle du « Festival national du film d’éducation » à Évreux, piloté par les centres d'entraînement aux méthodes d'éducation active (CEMEA). Ce festival est destiné aux professionnels de l’éducation et du champ social. L'École nationale de protection judiciaire de la jeunesse (ENPJJ) s’appuie notamment sur cette manifestation comme support de formation aux élèves éducateurs en 2ème année. La DPJJ et les CEMEA sont liés par des conventions pluriannuelles d’objectifs renouvelées depuis 2012 dont l’objet est notamment la promotion de la médiation culturelle, vecteur d’insertion, auprès des professionnels et au travers de la formation. Ce partenariat permet, par ailleurs, de mettre en place un accompagnement culturel des mineurs dans le cadre de manifestations culturelles locales et nationales (Festival d’Avignon, Printemps de Bourges, Festival d’Aurillac, Trans-musicales, etc.). Les professionnels de la PJJ s’appuient également sur les projets nationaux organisés par le ministère de la Culture pour structurer la prise en charge éducative des jeunes (la semaine de la langue française, le Concours « dis-moi dix mots », le Printemps des poètes, la Fête de la musique, les Journées du patrimoine, la « Nuit de la lecture » etc.). L’action culturelle développée dans les services de la PJJ fait appel à des artistes professionnels et collabore avec les pôles culturels régionaux : les directions régionales des affaires culturelles (DRAC) dans le cadre du protocole justice-culture, les maisons de la poésie, les théâtres, les musées, les centres de culture scientifique et les associations culturelles. À titre d’illustrations, plusieurs projets sont initiés dans le cadre de la politique culturelle de la DPJJ au cours de l’année 2022 :
 
@@ -3158,17 +2958,14 @@ accompagne la DAP et la DPJJ dans le développement de la lecture au sein des se
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 115 -->
 
 - Chèque culture : la crise sanitaire liée à la COVID-19 a fait émerger un intérêt croissant des professionnels de la PJJ pour des activités autour du livre et de la lecture, rejoignant le souhait du Président de la République qui a déclaré la lecture « grande cause nationale ». Ainsi depuis trois ans en partenariat avec le ministère de la Culture, une importante opération de distribution de chèques-lire est menée dans les établissements et services du ministère de la Justice (DAP et DPJJ) en lien avec les Nuits de la lecture. Ces chèques sont attribués aux structures ayant organisé un évènement s’inscrivant dans le cadre de l’opération nationale et sont directement remis aux mineurs pris en charge pour l’acquisition de livres ;
 - « Pass culture » : ce « pass culture », grand projet d’État en direction de la jeunesse et du secteur culturel sous la tutelle du ministère de la culture, et lancé en 2019 sous une forme expérimentale dans 14 départements a été généralisé à l’ensemble du territoire en mai 2021. Ses objectifs sont de renforcer et de diversifier les pratiques culturelles des jeunes, de mettre à disposition des acteurs culturels une plateforme de mise en valeur de leurs propositions et de lien avec ce public. Le « pass culture » a développé des partenariats avec les grands réseaux socio-éducatifs afin d’inscrire durablement ce dispositif dans le champ social et de le proposer aux jeunes éligibles passant par ces structures, comme pour tout dispositif de droit commun. La DPJJ organise en septembre 2022 un webinaire ouvert à tous les professionnels pour présenter le dispositif et les mettre en capacité de sensibiliser et accompagner leurs publics sur le « Pass Culture » ;
 - Partenariat en lien avec l’association ARIANA autour d’un projet artistique et citoyen au sein des établissements pénitentiaires pour mineurs. Ce projet sensibilise les mineurs détenus aux valeurs républicaines, à la notion de citoyenneté et au vivre-ensemble au travers des arts plastiques et de la bande-dessinée ;
 - En partenariat avec le ministère de la Culture et l’association « les déclencheurs » Création d’un outil pédagogique autour de l’éducation aux médias et à l’information, pour les professionnels de la PJJ. La conception de l’outil a été réalisée par l’association en associant des jeunes et des professionnels. En 2022, l’ENPJJ a organisé au moins quatre cycles de formation, le réseau des référents laïcité – citoyenneté au moins deux, afin d’accompagner progressivement l’essaimage de l’outil. Dans le cadre des manifestations nationales de la PJJ, l’outil est également utilisé soit par les éducateurs en formation soit par les professionnels pour animer des ateliers d’éducation aux médias et à l’information.
 
-### 11.2. Le programme 107 – Administration pénitentiaire
-
 <!-- tableau id=p115-t539 pages=115 -->
-11.2. Le programme 107 – Administration pénitentiaire
+- **Titre** : 11.2. Le programme 107 – Administration pénitentiaire
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3189,7 +2986,6 @@ NB : La distinction entre les différents axes d’action n’étant pas réalis
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 116 -->
 
 En 2021, les crédits consacrés au développement de la culture dans le milieu pénitentiaire se sont élevés à 6,46 M€ en CP. Les principales opérations financées par les établissements pénitentiaires concernent la transmission des savoirs et la démocratisation de la culture (5,73 M€ en CP), ainsi que l’acquisition de livres et industries culturelles (0,73 M€ en CP). Les crédits prévus au titre de l’exercice 2022 s’élèvent respectivement à 7,1 M€ en AE et en CP.
 
@@ -3199,7 +2995,6 @@ Le programme 107 est l’un des six programmes de la mission justice. Sous l'aut
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 117 -->
 
 Conformément à la circulaire de 2012, la bibliothèque en détention doit être correctement aménagée et suffisamment dotée en publications et en ouvrages de toute sorte par un budget annuel dédié. Un état des lieux national est effectué régulièrement. La dernière enquête nationale a été effectuée en 2021 et met en lumières les améliorations opérées depuis le recensement de 2015 notamment sur les questions de modernisation et d’attractivité de ces espaces. Les bibliothèques en détention sont notamment animées par des personnes détenues, dites « auxiliaires bibliothécaires », formées par des professionnels, dans le respect du règlement intérieur de l’établissement. L’effort est maintenu pour entretenir et/ou initier des partenariats locaux avec le réseau de lecture publique. L’éducation aux médias et aux images est une autre priorité de l’administration pénitentiaire : depuis plusieurs années la sous-direction des missions soutient de nombreux projets qui concernent l’éducation et le décryptage des médias mais aussi des projets de dynamisation des canaux vidéo interne, véritables outils de communication au sein des établissements. Là encore c’est l’acquisition de savoir-faire et savoir-être qui est visée. Dans le prolongement du protocole national, une convention est signée depuis 2010 entre l’École nationale de l’administration pénitentiaire (ENAP) et le ministère de la Culture (renouvelée tous les trois ans) comportant en particulier les deux objectifs suivants : proposer une sensibilisation à la culture pour les professionnels de l’administration pénitentiaire en formation initiale et continue, et développer un centre de ressources et de conservation des productions culturelles réalisées en milieu pénitentiaire. Un bilan annuel évalue les actions conjointes. Cette convention est en cours de renouvellement. Au niveau local, la conception de la programmation culturelle est pilotée par le service pénitentiaire d’insertion et de probation (SPIP), en lien étroit avec les chefs des établissements pénitentiaires du département (article D.414-6-du code pénitentiaire). La programmation culturelle en milieu pénitentiaire ne doit pas être purement occupationnelle. Cette programmation doit s’inscrire dans le parcours de peine de la personne placée sous main de justice. Pour qu’elle soit cohérente et adaptée aux besoins de la population pénale, les établissements et les SPIP font appel à des intervenants de structures culturelles reconnues par les DRAC pour la qualité et le professionnalisme de leurs animations. Ils s’appuient également sur le réseau d’artistes, associations, collectivités locales présentes sur le territoire. En effet, au sein des directions régionales des affaires culturelles, des conseillers sectoriels spécialisés par champ artistique/territoire/type de public (dont les PPSMJ) collaborent régulièrement avec les référents inter-régionaux de la politique culturelle rattachés aux départements des politiques d’insertion, de probation et de prévention de la récidive des directions interrégionales. Cette collaboration permet aux DISP d’être associées aux comités de sélection des projets portés au bénéfice des personnes sous main de justice suivis par l’AP/PJJ et cofinancés par les DRAC. En outre, les deux entités développent l’offre partenariale, conçoivent des temps de formation et d’échanges permettant de regrouper les coordonnateurs culturels, des personnels pénitentiaires, des associations et des opérateurs culturels. La mise en œuvre opérationnelle des projets socio-culturels est assurée par les coordinateurs culturels et/ou coordonnateurs d’activités qui peuvent exercer leurs missions à un échelon départemental. Ceux-ci sont rattachés hiérarchiquement au SPIP ou de manière plus exceptionnelle au chef d’établissement. Ils assurent un rôle essentiel de conseil technique, de planification, de prospection partenariale et de structuration des projets dans les établissements et en milieu ouvert. Ces professionnels diplômés, sont soit recrutés directement par les SPIP (T2 : ils sont alors des agents non titulaires de l’État) ou dans le cadre de marchés inter-régionaux (T3) ou mis à disposition par des associations à qui les services pénitentiaires versent une subvention annuelle (T6) ou payent des prestations horaires sur factures (T3). Il a été mesuré que la présence de ces personnels dans les établissements pénitentiaires permet d’augmenter de manière notable le nombre d’heures d’activités socio-culturelles proposées aux personnes détenues mais aussi leur qualité et leur éclectisme. Leur rôle est essentiel puisqu’ils assurent pleinement les 3 missions principales et indispensables pour le développement d’activités adaptées aux besoins de la population pénale détenue et/ou suivie en milieu ouvert :
 
@@ -3207,7 +3002,6 @@ Conformément à la circulaire de 2012, la bibliothèque en détention doit êtr
 
 <!-- p. 118 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 118 -->
 
 2 - En mettant en place concrètement les activités : il élabore (en lien avec le référent activités de l’établissement) le planning des actions, en assure la promotion auprès des personnes détenues et des personnels, il sélectionne les personnes détenues en collaboration avec le SPIP et l’établissement, il s’assure de la bonne communication entre les services pour que les intervenants accèdent facilement aux salles d’activités. 3 - En évaluant l’impact pédagogique des interventions au sein de l’établissement en lien avec le SPIP, le personnel de direction, de surveillance et les partenaires. Il veille également à évaluer les actions auprès des personnes détenues dans le cadre de l’article 29 de la loi pénitentiaire. Les projets se construisent donc en équipe pluridisciplinaire. Les personnels pénitentiaires sont informés, sensibilisés et formés à l’intérêt et aux enjeux de la mise en œuvre d’activités culturelles et artistiques en détention. Les actions sont développées en adéquation avec les contraintes liées au milieu carcéral (règlement intérieur, règles liées aux sorties-entrées de matériels, mouvements des personnes, etc.) et les spécificités des publics, tant en milieu fermé qu’en milieu ouvert. Les services déconcentrés de l’administration pénitentiaire sont régulièrement sollicités par la direction de l’administration pénitentiaire pour rendre compte et évaluer la politique culturelle locale et notamment :
 
@@ -3219,7 +3013,6 @@ o L’association Cartooning for Peace qui propose en itinérance 3 jeux d’exp
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 119 -->
 
 - La fête de la musique : fête plébiscitée puisqu’une centaine d’établissements y ont participé en 2018 et en 2019. Cet évènement n’a pu se dérouler qu’à la marge pour les éditions 2020 et 2021 en raison de la crise sanitaire ;
 - La nuit de la lecture : lancée en 2017 à l’initiative du ministère de la Culture, cette manifestation a pour objectif de promouvoir, et de fêter la lecture partout en France métropolitaine, en Outre-mer et à l’étranger, de conforter les liens entre les différents acteurs du livre. En 2021, une trentaine d’établissements pénitentiaires se sont associés à cette action et ont notamment pu bénéficier de chèques lire à destination des personnes détenues. Ces grands évènements proposés à l’ensemble de la population trouvent naturellement une place cohérente au sein des programmations locales également enrichies par la possibilité de s’inscrire à des dispositifs pénitentiaires nationaux. Les quatre exemples de dispositifs décrits ci-après visent à donner à la population pénale le désir de lire et d’écrire, dans une démarche de projets de création ou encore de mise en scène artistique :
@@ -3231,14 +3024,11 @@ o L’association Cartooning for Peace qui propose en itinérance 3 jeux d’exp
 
 <!-- p. 120 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 120 -->
 
 Un effort particulier doit se poursuivre pour soutenir financièrement la mise en œuvre de projets d’insertion qui prennent la forme de parcours culturels fortement mobilisateurs pour la personne suivie car ils utilisent des disciplines et donc des techniques artistiques pour professionnaliser les personnes placées sous main de justice. C’est par exemple le cas à la maison centrale de Saint-Maur où l’association Les Musiques de la boulangère a permis l’implantation de postes d’opérateurs de numérisations –et réparation- des archives de l’INA. Ces projets sont souvent pilotés par des artistes ou des structures en résidences sur le long terme (orchestres, compagnie de théâtre, compositeurs, performeurs, plasticiens, auteurs etc.) et intègrent des temps de formation aux techniques des arts du spectacle, de la création audiovisuelle, du photoreportage et de la conception journalistique.
 
-### 11.3. Le programme 166 – Justice judiciaire
-
 <!-- tableau id=p120-t252 pages=120 -->
-11.3. Le programme 166 – Justice judiciaire
+- **Titre** : 11.3. Le programme 166 – Justice judiciaire
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3279,7 +3069,6 @@ CP. En 2023, il est prévu d’affecter 197,35 M€ d’AE et de déléguer 75,2
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 121 -->
 
 #### Prévision de livraison d’opérations en 2021, 2022 2023
 
@@ -3331,7 +3120,6 @@ ont débuté en janvier 2021, avec une remise aux utilisateurs prévue en mars 2
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 122 -->
 
 - Les travaux de réfection des toitures et de rénovation des salles d’audiences historiques du tribunal judiciaire d’Aurillac (CFE : 2,22 M€), entrepris depuis novembre 2019, pour la phase des toitures, se poursuivront pour une livraison globale programmée en 2024.
 
@@ -3371,7 +3159,6 @@ devraient débuter en août 2022, pour une livraison programmée en 2024.
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 123 -->
 
 - Les travaux de rénovation des façades du palais de justice de Laon, ancien palais épiscopal (CFE : 2,3
 
@@ -3415,7 +3202,6 @@ Salon Doré) de la Cour d’appel de Toulouse, ancien Parlement du Languedoc (CF
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 124 -->
 
 NB : le financement de cette opération est également complété pour le bâtiment « B2 – P1 » à hauteur de 32,48 M€ par le plan de relance (Programme 362).
 
@@ -3423,12 +3209,9 @@ En complément des travaux délégués à l’APIJ, les services du ministère d
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 125 -->
-
-## Chapitre 12. Le ministère des Outre-mer
 
 <!-- tableau id=p125-t114 pages=125 -->
-Chapitre 12. Le ministère des Outre-mer
+- **Titre** : Chapitre 12. Le ministère des Outre-mer
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | (crédits › AE | 2022 ouverts en LFI) | ouverts en LFI) › CP | 2023 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3457,10 +3240,8 @@ Concernant le FCR, seules les données budgétaires relatives aux projets 2021 o
 
 Enfin concernant le FEI, il n’est pas possible de fournir de prévision concernant le PLF 2023.
 
-### 12.1 Le programme 123 - Conditions de vie outre-mer
-
 <!-- tableau id=p125-t546 pages=125 -->
-12.1 Le programme 123 - Conditions de vie outre-mer
+- **Titre** : 12.1 Le programme 123 - Conditions de vie outre-mer
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3483,7 +3264,6 @@ développement (CDEV), dans les collectivités d’outre-mer.
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 126 -->
 
 Le volet culturel est doté d’une enveloppe de 36,81 M€ sur la durée des contrats9, dont 24,9 M€ pour le seul territoire de la Nouvelle Calédonie10. 14,27 M€ d’AE et 4,16 M€ de CP ont été consommés au titre de l’exercice 2021 dont 10,6 M€ d’AE et 3,2 M€ de CP au titre de la rénovation et de l’agrandissement du
 
@@ -3521,7 +3301,6 @@ Dans le cadre du Livre bleu des outre-mer, le fonds global a été abondé de 0,
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 127 -->
 
 ##### L’aide aux documentaires et fictions audiovisuelles
 
@@ -3567,7 +3346,6 @@ initialement prévus.
 
 <!-- p. 128 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 128 -->
 
 Les principaux projets financés sont les suivants :
 
@@ -3605,12 +3383,9 @@ culturelle s’élève à 1,39 M€, le montant des CP programmés pour le volet
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 129 -->
-
-## Chapitre 13. Les services du Premier ministre
 
 <!-- tableau id=p129-t120 pages=129 -->
-Chapitre 13. Les services du Premier ministre
+- **Titre** : Chapitre 13. Les services du Premier ministre
 
 | (en millions d'euros) | 2020 (crédits exécutés) › AE | 2020 (crédits exécutés) › CP | 2021 (crédits ouverts en LFI) › AE | 2021 (crédits ouverts en LFI) › CP | 2022 (prévision PLF) › AE | 2022 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3642,10 +3417,8 @@ Chapitre 13. Les services du Premier ministre
 | dont autres titres |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### 13.1. Le programme 165 - Le Conseil d’État
-
 <!-- tableau id=p129-t520 pages=129 -->
-13.1. Le programme 165 - Le Conseil d’État
+- **Titre** : 13.1. Le programme 165 - Le Conseil d’État
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3668,7 +3441,6 @@ récemment, sont achevées.
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 130 -->
 
 L’appel d’offres travaux est en cours, le démarrage des travaux est prévu cette fin d’année.
 
@@ -3720,7 +3492,6 @@ remplacement des fenêtres sur rue va être réalisé au 2e semestre 2022.
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 131 -->
 
 #### S’agissant du tribunal administratif de Rouen (Ancien hôtel de Crosne, partiellement MH), le traitement de l’humidité des soubassements des murs du côté de la rue Flaubert sera réalisé cette
 
@@ -3730,10 +3501,8 @@ année.
 
 débuter en 2023.
 
-### 13.2. Le programme 137 – Égalité entre les femmes et les hommes
-
 <!-- tableau id=p131-t246 pages=131 -->
-13.2. Le programme 137 – Égalité entre les femmes et les hommes
+- **Titre** : 13.2. Le programme 137 – Égalité entre les femmes et les hommes
 
 | (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3768,7 +3537,6 @@ Aussi, le ministère en charge de l’Égalité (service des droits des femmes e
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 132 -->
 
 Du point de vue budgétaire, au niveau national, en 2022, le ministère a engagé différents partenariats et a apporté son concours financier à hauteur de 170 000 € sur le programme 137. De même, au niveau local, le réseau déconcentré du Service des droits des femmes (DRDFE et DDDFE) soutient financièrement des projets culturels portés par des associations et participe à des actions partenariales sur les territoires, notamment avec des DRAC, des lieux culturels.
 
@@ -3798,12 +3566,9 @@ En matière de communication et de meilleure visibilité des femmes dans les mé
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 133 -->
-
-# Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
 
 <!-- tableau id=p133-t160 pages=133 -->
-Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
+- **Titre** : Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
 
 | (en millions d'euros TTC) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) | (crédits ouverts en LFI) › CP | (prévision PLF) › AE | 2023 (prévision PLF) | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3853,7 +3618,6 @@ Les programmes « France Télévisions », « ARTE France », « Radio France »
 
 <!-- p. 134 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 134 -->
 
 Les priorités des politiques publiques de communication et de soutien aux médias s’inscrivent dans le cadre des missions de service public conférées à ces organismes et définies (à l’exception de celles relatives à TV5 Monde) par la loi n° 86-1067 du 30 septembre 1986 modifiée relative à la liberté de communication. En application des dispositions de l’article 43-11 de cette loi, les sociétés nationales de programme (France Télévisions, Radio France et France Médias Monde) sont notamment chargées de présenter au public, pris dans toutes ses composantes, un ensemble de programmes et de services qui se caractérisent par leur diversité et leur pluralisme, leur exigence de qualité et d’innovation, le respect des droits de la personne et des principes démocratiques constitutionnellement définis ;
 
@@ -3891,7 +3655,6 @@ vocation à poursuivre la dynamique de transformation du secteur.
 
 <!-- p. 135 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 135 -->
 
 ## Chapitre 1. France Télévisions
 
@@ -3923,7 +3686,6 @@ Face au risque de manipulation et à la multiplication des sources, l’informat
 
 <!-- p. 136 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 136 -->
 
 S’agissant de la proximité et de la représentation des territoires, il s’agit pour France Télévisions de développer de véritables médias globaux dans les territoires pour répondre aux enjeux de cohésion nationale et de résorption des fractures territoriales. Dans cette perspective, le volume horaire quotidien des programmes régionaux poursuit sa hausse dans les différents genres télévisuels, y compris le documentaire. Les collaborations avec le réseau France Bleu s’amplifient avec la généralisation progressive des matinales communes à l’ensemble du territoire et le lancement d’une offre numérique commune - « Ici » - le 4 avril 2022. La stratégie de média global est également confortée dans les territoires ultramarins. Le renforcement de la visibilité des outre-mer dans l’ensemble des offres du groupe de France Télévisions se poursuivit dans le cadre des engagements du Pacte pour la visibilité des outre-mer, signé en juillet 2019 par les ministères des outre-mer et de la culture et France Télévisions et déjà largement mis en œuvre. Il l’est également par le biais du
 
@@ -3953,7 +3715,6 @@ Le COM 2020-2022 signé entre l’État et France Télévisions traduit cette am
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 137 -->
 
 ## Chapitre 2. ARTE France, Radio France, France Médias Monde, l’INA, et TV5 Monde
 
@@ -3989,7 +3750,6 @@ France est chargée de concevoir et de programmer des émissions de radio à car
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 138 -->
 
 Premier groupe radiophonique français, Radio France produit et diffuse sept chaînes généralistes, thématiques et de proximité : France Inter, France Info, France Culture, France Musique, France Bleu,
 
@@ -4035,7 +3795,6 @@ Les sites et applications de Radio France ont également connu en 2021 une crois
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 139 -->
 
 En juin 2021, pour souligner la place essentielle qu’occupe la musique au sein des missions de Radio
 
@@ -4073,7 +3832,6 @@ En 2021, France Médias Monde a enregistré un repli de ses audiences TV, radio 
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 140 -->
 
 2019, l’audience en 2021 est en progression de 18% (207,3 millions de contacts hebdomadaires). En outre, la société a poursuivi ses développements à travers le renforcement de son offre de contenus en langues africaines, la montée en puissance de la chaîne France 24 en espagnol (passage à 24 heures de diffusion quotidienne à budget constant), la poursuite de sa transformation numérique, le développement de ses coopérations internationales, notamment avec le diffuseur allemand Deutsche Welle ainsi que la poursuite des synergies avec les autres entreprises de l’audiovisuel public.
 
@@ -4107,7 +3865,6 @@ Dans le prolongement des précédents contrats d’objectifs et de moyens (COM),
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 141 -->
 
 Les efforts de l’Institut afin d’adapter ses offres aux nouveaux usages et attentes des publics sont récompensés, avec des audiences numériques de nouveau en croissance avec 1,18 milliard de vues toutes plateformes confondues en 2021 contre 1,12 milliards en 20120. Les audiences sont principalement enregistrées sur les plateformes Facebook et YouTube qui représentent à elles seules près de 80% des vidéos vues. L’année 2021 a également été marquée par la refonte complète et la mise en ligne du site ina.fr, avec des démontrant la capacité de l’INA à s’adapter aux nouveaux usages d’internet et aux modes de consommation des contenus par les utilisateurs.
 
@@ -4131,7 +3888,6 @@ En 2021, l’action de TV5 Monde s’est principalement concentrée sur les deux
 
 <!-- p. 142 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 142 -->
 
 Les audiences linéaires agrégées de TV5 Monde et de la chaîne jeunesse TiVi5 s’établissent à 59,6 millions de téléspectateurs hebdomadaires en 2021 (contre 59,2en 2020). En 2020, TV5 Monde avait réalisé des records d’audience sur le numérique notamment du fait de la pandémie. En 2021, la fréquentation de ses environnements propres a continué de progresser (9,2 millions de visites mensuelles en moyenne sur ses sites et application, soit +16 % par rapport à 2020) grâce à la croissance des offres d’information, de promotion de la langue française et de la plateforme
 
@@ -4145,16 +3901,13 @@ HT, en progression de +3,8 M€ par rapport à 2022 (+2,2 M€ par rapport à la
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 143 -->
 
 # Troisième partie : les taxes fiscales affectées et les dépenses fiscales
 
 ## Chapitre 1. Les taxes fiscales affectées au domaine de la culture
 
-#### Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
-
 <!-- tableau id=p143-t223 pages=143 -->
-Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
+- **Titre** : Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
 
 |  | Recettes nettes (M€) | Recettes nettes (M€) | Recettes nettes (M€) |
 | --- | --- | --- | --- |
@@ -4181,9 +3934,9 @@ Tableau récapitulatif des taxes fiscales affectées à des personnes morales au
 | › Centre national de la chanson, des variétés et du jazz (CNV) | 12,30 | 3,10 | 22,0 |
 | Centre national de la musique (CNM) depuis le 1er janvier 2020 |  |  |  |
 | Total des taxes fiscales affectées | 646,02 | 713,61 | 748,90 |
-<!-- /tableau -->
 
-Source : ministère de la Culture / Centre national du cinéma et de l’image animée / Centre national de la musique. Les données présentent la prévision de taxe 2020 pour la TST-E et la TSV intégrant les effets de la réforme fiscale proposée, actuellement en cours de stabilisation pour une inscription dans le PLF 2020.
+- **Source** : ministère de la Culture / Centre national du cinéma et de l’image animée / Centre national de la musique. Les données présentent la prévision de taxe 2020 pour la TST-E et la TSV intégrant les effets de la réforme fiscale proposée, actuellement en cours de stabilisation pour une inscription dans le PLF 2020.
+<!-- /tableau -->
 
 ### 1.1. Les recettes fiscales destinées à financer les actions de soutien au cinéma et à l’audiovisuel
 
@@ -4197,7 +3950,6 @@ Les principales missions du CNC sont :
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 144 -->
 
 - La promotion du cinéma et de l'audiovisuel et leur diffusion auprès de tous les publics : le CNC met en place une politique visant à favoriser la promotion et la diffusion des œuvres, ainsi que l’accès d’un large public aux salles de cinéma grâce à un dispositif d’aides spécifiques ;
 
@@ -4229,7 +3981,6 @@ La taxe distributeurs (TST-D) est assise, d’une part, sur les abonnements et a
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 145 -->
 
 #### La taxe sur la diffusion en vidéo physique et en ligne de contenus audiovisuels (TSV) est recouvrée et contrôlée par la DGFIP, qui prélève 2,5 % de son produit au titre de ses frais de gestion. Elle est assise sur le chiffre d’affaires des secteurs de la distribution de vidéo physique (DVD, Blu-ray) et de la vidéo à la demande (VàD). Son taux est de 2 %. Un taux majoré à 10 % s’applique aux œuvres pornographiques ou d’incitation à la violence. Une mesure d’extension de la taxe sur les services vidéo aux opérateurs établis hors de France mais visant le marché français a été votée en loi de finances rectificative pour 2013. De plus, l’article 56 de la loi de finances rectificative pour 2016 a étendu l’assiette de la TSV aux recettes publicitaires tirées de la diffusion de vidéo en ligne. Ces deux mesures d’extension de l’assiette sont entrées en vigueur à la suite de leur validation par la
 
@@ -4263,7 +4014,6 @@ Ces cotisations sont recouvrées directement par le CNC auprès des entreprises 
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 146 -->
 
 ### 1.2. Les recettes fiscales destinées à financer les actions de soutien au spectacle vivant
 
@@ -4303,7 +4053,6 @@ L’ASTP perçoit la taxe fiscale sur les spectacles lorsqu’elle est due au ti
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 147 -->
 
 Peuvent être adhérents de l’association, les entrepreneurs entrant dans les critères de la charte du théâtre privé et les entrepreneurs de spectacles en tournée.
 
@@ -4337,7 +4086,6 @@ L’activité de l’ASTP comprend :
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 148 -->
 
 - l’aide sur fonds d’intervention permettant d’apporter une aide de trésorerie à un établissement connaissant des difficultés temporaires ;
 
@@ -4345,10 +4093,8 @@ L’activité de l’ASTP comprend :
 
 Dans le cadre d’une convention triennale de travaux entre la Ville de Paris, l’État et l’ASTP, les théâtres peuvent percevoir des aides pour les travaux d’entretien et de réhabilitation dans le cadre d’un comité de pilotage.
 
-#### Ressources provenant de la perception de la taxe fiscale. Évolutions 2014-2018
-
 <!-- tableau id=p148-t253 pages=148 -->
-Ressources provenant de la perception de la taxe fiscale. Évolutions 2014-2018
+- **Titre** : Ressources provenant de la perception de la taxe fiscale. Évolutions 2014-2018
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -4401,7 +4147,6 @@ compétences, en complément du rôle joué par l'État et les collectivités te
 
 <!-- p. 149 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 149 -->
 
 #### Le CNM s’est substitué au Centre national de la chanson, des variétés et du jazz (CNV), et bénéficie à ce titre du produit de la taxe sur les spectacles de variétés prévue à l'article 76 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003) perçue au titre des spectacles de variétés,
 
@@ -4415,10 +4160,8 @@ Pour 2017, elle a été réévaluée à 34 M€ en 2017 et à 50 M€ depuis 201
 
 Les ressources provenant de la perception de la taxe fiscale, en constante progression jusqu’en 2019, ont subi un coup d’arrêt en 2020 en raison de la crise sanitaire et de l’interruption d’activité dans les lieux de spectacle qu’elle a occasionnée. Alors que ces recettes avaient approché 36 M€ en 2019, elles ne représentent que 12,3 M€ en 2020. La perception de la taxe a par ailleurs été annulée pour la période comprise entre le 17 mars 2020 et le 30 juin 2021, ce qui a limité très fortement le niveau des recettes fiscales de l’établissement en 2021, en complément d’une activité durablement ralentie et marquée par des contraintes sanitaires pesant sur la jauge des spectateurs.
 
-#### Ressources provenant de la perception de la taxe fiscale. Évolutions 2016-2021
-
 <!-- tableau id=p149-t396 pages=149 -->
-Ressources provenant de la perception de la taxe fiscale. Évolutions 2016-2021
+- **Titre** : Ressources provenant de la perception de la taxe fiscale. Évolutions 2016-2021
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4431,12 +4174,9 @@ de finances pour 2022 et mentionné à l’article 220 septdecies du code géné
 
 <!-- p. 150 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 150 -->
-
-## Chapitre 2. Les dépenses fiscales
 
 <!-- tableau id=p150-t114 pages=150 -->
-Chapitre 2. Les dépenses fiscales
+- **Titre** : Chapitre 2. Les dépenses fiscales
 
 | N° |  | Dispositif (dispositifs inactifs en gris) |  | 2021 (données PAP › 2023) |  | 2022 (données PAP › 2023) |  | 2023 (données PAP › 2023) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4460,7 +4200,6 @@ Chapitre 2. Les dépenses fiscales
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 151 -->
 
 <!-- tableau id=p151-t086 pages=151-152 -->
 | N° | N° |  | Dispositif (dispositifs inactifs en gris) |  | 2021 (données PAP › 2023) |  | 2022 (données PAP › 2023) |  | 2023 (données PAP › 2023) |
@@ -4508,11 +4247,9 @@ Chapitre 2. Les dépenses fiscales
 
 <!-- p. 152 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 152 -->
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2023 - Effort financier de l’État dans le domaine de la culture et de la communication -->
-<!-- pied-page: 153 -->
 
 <!-- tableau id=p153-t086 pages=153 -->
 | N° | Dispositif (dispositifs inactifs en gris) | 2021 (données PAP 2023) | 2022 (données PAP 2023) | 2023 (données PAP 2023) |
@@ -4536,11 +4273,10 @@ Chapitre 2. Les dépenses fiscales
 | 841 - France Télévisions | 627 000 000 | 0 | 0 |
 | TOTAL dépenses fiscales Ministère de la Culture (rattachement aux programmes à titre principal) | 2 735 000 000 | 2 495 000 000 | 2 658 000 000 |
 | TOTAL dépenses fiscales Ministère de la Culture hors dégrèvement CAP | 2 108 000 000 | 2 495 000 000 | 2 658 000 000 |
+
+- **Note** : Le périmètre des dépenses fiscales du ministère de la Culture a fait l’objet de récents ajustements dont l’intégration complète sera réalisée dans les documents budgétaires de l’année prochaine.
+- **Note** : Les dégrèvements relatifs à la contribution à l’audiovisuel public ne sont pas comptabilisés dans le tableau ci-dessus ; ces montants apparaissant par ailleurs dans les comptes de concours financiers « Avances à l’audiovisuel public ».
 <!-- /tableau -->
-
-NB : Le périmètre des dépenses fiscales du ministère de la Culture a fait l’objet de récents ajustements dont l’intégration complète sera réalisée dans les documents budgétaires de l’année prochaine.
-
-NB : Les dégrèvements relatifs à la contribution à l’audiovisuel public ne sont pas comptabilisés dans le tableau ci-dessus ; ces montants apparaissant par ailleurs dans les comptes de concours financiers « Avances à l’audiovisuel public ».
 
 (1) Ce dispositif relève du programme « Développement des entreprises et régulation » du programme de la mission économie mais il est traditionnellement intégré dans le champ des dépenses fiscales relevant du ministère de la Culture et comptabilisé au titre des dépenses en faveur de la création.
 

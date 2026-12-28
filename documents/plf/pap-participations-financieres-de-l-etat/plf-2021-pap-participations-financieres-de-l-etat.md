@@ -226,10 +226,8 @@ Le Commissaire aux participations de l’État, directeur général du service �
 <!-- p. 11 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DU COMPTE Participations financières de l'État Mission 11 -->
 
-### ÉVALUATION ET JUSTIFICATION DES RECETTES
-
 <!-- tableau id=p011-t213 pages=11 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES
 
 | Section / Ligne de recette | LFI 2020 | PLF 2021 |
 | --- | --- | --- |
@@ -420,10 +418,8 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 
 Dans le contexte actuel, et en vertu de l’article 22 de la loi n°2020-473 du 25 avril 2020 de finances rectificative pour 2020, l’Agence des Participations de l’État veillera à ce que les entreprises de son portefeuille qui bénéficient des plans de soutien quels qu’ils soient intègrent les objectifs de responsabilité sociale, sociétale et environnementale dans leur stratégie, notamment en matière de lutte contre le changement climatique.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p019-t666 pages=19 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -472,10 +468,8 @@ Au-delà de la création de valeur et des performances financières des entrepri
 
 Les entreprises relevant du portefeuille de l’APE sont particulièrement incitées à œuvrer en faveur d’une plus grande féminisation des conseils d’administration et de surveillance. L’évolution du taux de féminisation des administrateurs des organes de gouvernance est désormais présentée dans le projet annuel de performances à titre d’information.
 
-#### Parité dans les conseils d’administration et de surveillance des entreprises du périmètre de l’APE (hors administrateurs salariés) :
-
 <!-- tableau id=p021-t211 pages=21 -->
-Parité dans les conseils d’administration et de surveillance des entreprises du périmètre de l’APE (hors administrateurs salariés) :
+- **Titre** : Parité dans les conseils d’administration et de surveillance des entreprises du périmètre de l’APE (hors administrateurs salariés) :
 
 |  | 1er juillet 2018 | 1er juillet 2019 | 1er juillet 2020 |
 | --- | --- | --- | --- |
@@ -498,7 +492,7 @@ Précisions méthodologiques :
 ### INDICATEUR 1.1 – Rentabilité opérationnelle des capitaux employés (ROCE)
 
 <!-- tableau id=p021-t463 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,7 +529,7 @@ La prévision 2020, portant sur les comptes combinés 2020, comporte encore de n
 ### INDICATEUR 1.2 – Suivi et maîtrise de l'endettement
 
 <!-- tableau id=p022-t187 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -580,7 +574,7 @@ La prévision 2020, portant sur les comptes combinés 2020, comporte encore de n
 ### INDICATEUR 1.3 – Taux de rendement de l'actionnaire
 
 <!-- tableau id=p023-t163 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,7 +620,7 @@ A l’occasion de la rédaction du PAP 2021, il est proposé d’ajouter le CAC 
 <!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 <!-- tableau id=p024-t141 pages=24 -->
-Dividendes perçus par l'État actionnaire (en Mds€ par exercice budgétaire) :
+- **Titre** : Dividendes perçus par l'État actionnaire (en Mds€ par exercice budgétaire) :
 
 | Exercice budgétaire | 2009 (*) | 2010 (*) | 2011 (*) | 2012 (*) | 2013 (*) | 2014 (*) | 2015 (*) | 2016 (*) | 2017 (*) | 2018 (*) | 2019 | 2020 Prévisions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -661,7 +655,7 @@ Le succès des opérations de cessions résulte également de l’intérêt qu�
 ### INDICATEUR 2.1 – Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 <!-- tableau id=p025-t177 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -725,7 +719,7 @@ Concernant l’indicateur 2.1, l’écart entre les recettes de cessions et la v
 ### INDICATEUR 2.2 – Taux des commissions versées par l'État à ses conseils
 
 <!-- tableau id=p026-t174 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,10 +771,8 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p027-t262 pages=27 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -792,10 +784,8 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 | Total | 0 | 13 225 200 000 | 13 225 200 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t449 pages=27 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -812,10 +802,8 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t263 pages=28 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -825,10 +813,8 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 | Total | 200 000 000 | 9 980 000 000 | 10 180 000 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t423 pages=28 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -841,10 +827,8 @@ Par ailleurs, aucune information sur les taux de commission ne pourrait être co
 <!-- p. 29 -->
 <!-- entete-page: PLF 2021 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 29 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p029-t226 pages=29 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -862,10 +846,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p030-t286 pages=30 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -884,20 +866,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p031-t318 pages=31 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 28 436 608 266 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 28 436 608 266 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p031-t434 pages=31 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,10 +887,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 13 225 200 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p031-t669 pages=31 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,10 +902,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 ### ACTION 98,0 %
 
-### 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés
-
 <!-- tableau id=p032-t242 pages=32 -->
-01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés
+- **Titre** : 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -951,10 +925,8 @@ L’État peut également procéder à des opérations en capital dans deux autr
 
 - la création d’une entité ex nihilo qui suppose une intervention du même type que la précédente.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t595 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1039,10 +1011,8 @@ Outre ces dépenses d’ores et déjà identifiées, le solde des crédits ouver
 
 ### ACTION 0,0 %
 
-### 03 – Achats ou souscriptions de titres, parts ou droits de société
-
 <!-- tableau id=p034-t656 pages=34 -->
-03 – Achats ou souscriptions de titres, parts ou droits de société
+- **Titre** : 03 – Achats ou souscriptions de titres, parts ou droits de société
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1065,10 +1035,8 @@ A la date de rédaction du projet annuel de performance annexé au projet de loi
 
 ### ACTION 2,0 %
 
-### 04 – Autres investissements financiers de nature patrimoniale
-
 <!-- tableau id=p035-t396 pages=35 -->
-04 – Autres investissements financiers de nature patrimoniale
+- **Titre** : 04 – Autres investissements financiers de nature patrimoniale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1084,10 +1052,8 @@ L’État doit se comporter comme un investisseur avisé et espérer un retour f
 
 Les dotations aux fonds publics de capital risque sont une illustration de ce type d’investissement de nature patrimoniale.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t662 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1117,10 +1083,8 @@ L’ensemble du dispositif s’inscrivant dans le cadre d’opérations patrimon
 
 ### ACTION 0,0 %
 
-### 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État
-
 <!-- tableau id=p036-t528 pages=36 -->
-05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État
+- **Titre** : 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1157,10 +1121,8 @@ La Taxe sur les Transactions financières concernant en principe l’acquisition
 
 ### ACTION 0,0 %
 
-### 06 – Versements au profit du Mécanisme européen de stabilité
-
 <!-- tableau id=p037-t488 pages=37 -->
-06 – Versements au profit du Mécanisme européen de stabilité
+- **Titre** : 06 – Versements au profit du Mécanisme européen de stabilité
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1221,7 +1183,7 @@ Les deux indicateurs permettent de mesurer la contribution des dotations du prog
 ### INDICATEUR 1.1 – Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- tableau id=p041-t440 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1248,7 +1210,7 @@ Au titre de 2021, le montant prévisionnel consacré au désendettement de l’�
 ### INDICATEUR 1.2 – Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- tableau id=p042-t158 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1278,10 +1240,8 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p043-t262 pages=43 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -1289,10 +1249,8 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 | Total | 100 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t379 pages=43 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -1305,10 +1263,8 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p044-t263 pages=44 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -1316,10 +1272,8 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 | Total | 2 000 000 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t380 pages=44 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -1330,10 +1284,8 @@ La réalisation en 2021 de l'objectif de désendettement sera cependant liée au
 <!-- p. 45 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 45 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p045-t226 pages=45 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,10 +1301,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p046-t286 pages=46 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1367,20 +1317,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p047-t318 pages=47 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 0 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 0 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p047-t434 pages=47 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1392,10 +1338,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 100 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p047-t674 pages=47 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -1409,10 +1353,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 ### ACTION 100,0 %
 
-### 01 – Désendettement de l'État ou d'établissements publics de l'État
-
 <!-- tableau id=p048-t242 pages=48 -->
-01 – Désendettement de l'État ou d'établissements publics de l'État
+- **Titre** : 01 – Désendettement de l'État ou d'établissements publics de l'État
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1430,10 +1372,8 @@ L’amortissement financier et, par conséquent, le désendettement des APU, peu
 
 L’État est également émetteur de titres de dette ; les produits de cessions de participations peuvent être affectés au désendettement de l’État, dans la perspective de la restructuration de son propre bilan, via la Caisse de la dette publique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t575 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

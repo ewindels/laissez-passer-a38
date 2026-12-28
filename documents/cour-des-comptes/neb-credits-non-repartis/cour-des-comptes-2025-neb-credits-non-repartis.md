@@ -158,10 +158,8 @@ Source : Cour des comptes
 
 Les crédits votés en LFI sont en baisse par rapport à ceux de 2024. La diminution est de 285,5 M€ en AE et CP et touche les deux programmes de la mission, à hauteur de 185,5 M€ sur le programme 551 et de 100 M€ sur le programme 552. Les crédits ouverts par le décret du 30 décembre 2024 portant répartition des crédits relatifs aux services votés sont égaux à ceux ouverts en LFI 2024. L’augmentation modérée entre le PLF et la LFI 2025 s’explique par une augmentation de 30 M€ du programme 551.
 
-###### Tableau n° 1 : évolution des crédits de la mission Crédits non répartis (en M€)
-
 <!-- tableau id=p012-t230 pages=12 -->
-Tableau n° 1 :  évolution des crédits de la mission Crédits non répartis (en M€)
+- **Titre** : Tableau n° 1 :  évolution des crédits de la mission Crédits non répartis (en M€)
 
 |  |  | LFI 2019 | LFI 24 | Décret services votés 2025 | PLF 25 | LFI 25 | diminution LFI 24/LFI 25 | baisse, en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -170,9 +168,9 @@ Tableau n° 1 :  évolution des crédits de la mission Crédits non répartis (e
 |  | CP | 124 | 225 | 225 | 125 | 125 | 100 | 44% |
 | Total | AE | 476,75 | 810,5 | 810,5 | 495 | 525 | 285,5 | 35% |
 |  | CP | 176,75 | 510,5 | 510,5 | 195 | 225 | 285,5 | 56% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette baisse entre 2024 et 2025 est cohérente avec les niveaux de crédits prévus dans la loi de programmation des finances publiques (LPFP) 2023-2027 qui prévoyait un montant de CP de la mission de 1,2 Md€ en 2023, 0,5 Md€ en 2024 et 0,2 Md€ en 2025. Elle a respecté la tendance à la normalisation du niveau des crédits par rapport à leur niveau « pré-crises » amorcée en 20244.
 
@@ -356,10 +354,8 @@ LA GESTION DES CRÉDITS ET SA RÉGULARITÉ
 
 La consommation totale du programme, de 20,3 M€, est en retrait par rapport à l’année précédente. En 2024, elle s’élevait à 76 M€ sur un total de 285,5 M€ votés en LFI. Leur utilisation, pour leur grande part (67,7 M€), s’était avérée discutable : les crédits avaient servi à finaliser le schéma de fin de gestion des rémunérations de la mission Enseignement scolaire. En 2025 également, l’utilisation des crédits du programme 551 en 2025 s’écarte de l’usage prévu à l’article 7 I 2° de la LOLF, c’est-à-dire les cas où la répartition par programme ne peut être déterminée avec précision au moment du vote de la LFI.
 
-###### Tableau n° 2 : arrêtés portant répartition de crédits en 2025 (en €)
-
 <!-- tableau id=p019-t313 pages=19 -->
-Tableau n° 2 :  arrêtés portant répartition de crédits en 2025 (en €)
+- **Titre** : Tableau n° 2 :  arrêtés portant répartition de crédits en 2025 (en €)
 
 |  | Programme cible |  | Montant (AE=CP) | Motif |
 | --- | --- | --- | --- | --- |
@@ -370,9 +366,9 @@ Tableau n° 2 :  arrêtés portant répartition de crédits en 2025 (en €)
 |  | Programme 204-Prévention, sécurité sanitaire et offre de soins (mission Santé) | 600 000 |  | Abondement permettant de payer les frais de jury. |
 | Total |  |  | 20 276 934 |  |
 | Crédits non consommés |  |  | 79 723 066 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses de la direction du budget et des notes des CBCM
+- **Source** : Cour des comptes à partir des réponses de la direction du budget et des notes des CBCM
+<!-- /tableau -->
 
 Le virement de 11 M€ vers le programme 206 - Sécurité et qualité sanitaire de l’alimentation du 8 décembre 2025 s’explique par la sous-budgétisation initiale du programme et le retard pris dans le reclassement des vétérinaires inspecteurs contractuels dans un nouveau référentiel de rémunération. Le surcoût estimé à ce retard s’élève à 7 M€. Cette sous-budgétisation était connue dès la prévision puisque le contrôleur budgétaire et comptable ministériel (CBCM) indique que « dès le DPGECP6, le programme 206 affichait un déficit de
 
@@ -391,10 +387,8 @@ Enfin, le virement de 600 000 € vers le programme 204 - Prévention, sécurit�
 
 ### II - Programme 552 : une contribution contestable de la DDAI au programme 129- Coordination du travail gouvernemental
 
-###### Tableau n° 3 : décrets portant ouverture et annulation de crédits en 2025 (en €)
-
 <!-- tableau id=p020-t600 pages=20 -->
-Tableau n° 3 :  décrets portant ouverture et annulation de crédits en 2025 (en €)
+- **Titre** : Tableau n° 3 :  décrets portant ouverture et annulation de crédits en 2025 (en €)
 
 |  |  | Programme cible |  | Montant en AE |  | Montant en CP |  | Motif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -418,9 +412,9 @@ LA GESTION DES CRÉDITS ET SA RÉGULARITÉ
 | --- | --- | --- | --- |
 | Total | 87 000 000 | 55 400 00° |  |
 | Crédits non consommés | 338 000 000 | 69 600 000 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget
+- **Source** : Cour des comptes d’après les données de la direction du budget
+<!-- /tableau -->
 
 #### A - Un virement vers le budget du SGDSN qui ne respecte pas la condition d’imprévisibilité
 
@@ -542,10 +536,8 @@ Annexe n° 1. suivi des recommandations formulées au titre de l’exercice 2024
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-##### Annexe n° 1. suivi des recommandations formulées au titre de l’exercice 2024
-
 <!-- tableau id=p028-t161 pages=28 -->
-Annexe n° 1. suivi des recommandations formulées au titre de l’exercice 2024
+- **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exercice 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation de la Cour |
 | --- | --- | --- | --- | --- |

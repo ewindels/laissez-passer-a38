@@ -182,7 +182,7 @@ Les charges et les produits 2015 sont retracés dans le tableau ci-dessous. Comm
 ### DESCRIPTION DES CHARGES
 
 <!-- tableau id=p012-t192 pages=12 -->
-La structure des charges par grandes catégories de dépenses est la suivante :
+- **Titre** : La structure des charges par grandes catégories de dépenses est la suivante :
 
 |  | 2014 | 2015 |
 | --- | --- | --- |
@@ -219,7 +219,7 @@ En 2015, la masse salariale se répartit entre :
 Les dépenses de déplacement liées à l’activité du Président de la République représentent 13,8 M€. Elles sont inférieures de 0,5 M€ aux prévisions initiales et en réduction de 0,7 M€ par rapport aux dépenses 2014 (-5 %) malgré un nombre de déplacements beaucoup plus important (138 en 2015 / 90 en 2014).
 
 <!-- tableau id=p012-t707 pages=12 -->
-La répartition entre les dépenses ETEC et les différents types de déplacement (France / activité diplomatique) est la suivante :
+- **Titre** : La répartition entre les dépenses ETEC et les différents types de déplacement (France / activité diplomatique) est la suivante :
 
 | DEPLACEMENTS – RESULTAT D’EXECUTION | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -437,7 +437,7 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### SITUATION D’ENSEMBLE
 
 <!-- tableau id=p022-t188 pages=22 -->
-La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 2015 s’est élevée à 10 190 000 €, répartis comme suit :
+- **Titre** : La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 2015 s’est élevée à 10 190 000 €, répartis comme suit :
 
 |  |  |
 | --- | --- |
@@ -449,7 +449,7 @@ La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 20
 <!-- /tableau -->
 
 <!-- tableau id=p022-t279 pages=22 -->
-Les dépenses arrêtées au 31 décembre 2015 se sont élevées à 9 488 505,79 €, décomposées de la façon suivante :
+- **Titre** : Les dépenses arrêtées au 31 décembre 2015 se sont élevées à 9 488 505,79 €, décomposées de la façon suivante :
 
 |  |  |
 | --- | --- |
@@ -462,10 +462,8 @@ Les dépenses arrêtées au 31 décembre 2015 se sont élevées à 9 488 505,79 
 
 ### ANALYSE DES DÉPENSES PAR ACTION
 
-### Action I : Contrôle des normes
-
 <!-- tableau id=p022-t394 pages=22 -->
-Action I : Contrôle des normes
+- **Titre** : Action I : Contrôle des normes
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -474,10 +472,8 @@ Action I : Contrôle des normes
 
 Les dépenses sont supérieures à la prévision budgétaire (+10,71 %), ce qui s’explique par le traitement d’un nombre important de décisions, hors année électorale.
 
-### Action II : Élections
-
 <!-- tableau id=p022-t494 pages=22 -->
-Action II : Élections
+- **Titre** : Action II : Élections
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -486,10 +482,8 @@ Action II : Élections
 
 Les dépenses sont inférieures aux prévisions (-5,08 %).ce qui s’explique par l’absence d’élection soumise au Conseil Constitutionnel.
 
-### Action III : Relations extérieures
-
 <!-- tableau id=p022-t594 pages=22 -->
-Action III : Relations extérieures
+- **Titre** : Action III : Relations extérieures
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -498,10 +492,8 @@ Action III : Relations extérieures
 
 Les dépenses consacrées aux relations extérieures sont inférieures au budget alloué (-36,56 %), du fait d’une stabilité de l’activité et de déplacements ayant eu lieu essentiellement sur la zone européenne.
 
-### Action IV : Entretien et travaux
-
 <!-- tableau id=p022-t695 pages=22 -->
-Action IV : Entretien et travaux
+- **Titre** : Action IV : Entretien et travaux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -513,10 +505,8 @@ Les dépenses s’imputent sur les crédits ouverts au budget 2015 ou reportés 
 <!-- p. 23 -->
 <!-- entete-page: PLR 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 23 -->
 
-### Action V : Frais généraux
-
 <!-- tableau id=p023-t170 pages=23 -->
-Action V : Frais généraux
+- **Titre** : Action V : Frais généraux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -529,10 +519,8 @@ Les frais généraux restent maîtrisés, dans l’ensemble. Cependant, le dépa
 
 Le solde budgétaire de 2015 est excédentaire de 774 776,59 € du fait pour l’essentiel à la maîtrise de coût concernant la restauration du bureau du Président et la négociation de nouveaux contrats passés dans le cadre de marchés publics.
 
-### DÉPENSES 2015 – RÉPARTITION EN ACTIONS
-
 <!-- tableau id=p023-t396 pages=23 -->
-DÉPENSES 2015 – RÉPARTITION EN ACTIONS
+- **Titre** : DÉPENSES 2015 – RÉPARTITION EN ACTIONS
 
 | Actions | Membres › Dotation | Membres › Dépense | Personnels › Dotation | Personnels › Dépense | Fonctionnement › Dotation | Fonctionnement › Dépense | Totaux › Dotation | Totaux › Dépense |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,7 +577,7 @@ Les économies réalisées sur les frais de fonctionnement (6 700 €, 14 000 �
 L'exécution budgétaire 2015 s'est effectuée sans aléa.
 
 <!-- tableau id=p026-t661 pages=26 -->
-Comparatif prévisions / dépenses réelles courantes sur l'année 2015
+- **Titre** : Comparatif prévisions / dépenses réelles courantes sur l'année 2015
 
 | Rubrique | Prévisions | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -605,7 +593,7 @@ Comparatif prévisions / dépenses réelles courantes sur l'année 2015
 <!-- entete-page: PLR 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 27 -->
 
 <!-- tableau id=p027-t136 pages=27 -->
-Reversement de la Cour de justice de la République sur l'exercice budgétaire 2015
+- **Titre** : Reversement de la Cour de justice de la République sur l'exercice budgétaire 2015
 
 | Rubrique | Montants |
 | --- | --- |

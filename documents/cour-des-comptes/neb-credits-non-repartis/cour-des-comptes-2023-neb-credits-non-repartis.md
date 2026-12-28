@@ -146,10 +146,8 @@ Source : Cour des comptes
 
 Avec 1 454 M€ en AE et 1 154 M€ en CP en LFI, le montant des crédits de la mission pour l’année 2023 a crû de manière importante par rapport à la LFI 2022 (+ 71,5 % en AE et + 110,7 % en CP) du fait de la forte hausse de la dotation du programme 552 (+ 950 M€ en AE et en CP, soit +224,1 % en AE et + 766,1 % en CP).
 
-###### Tableau n° 1 : mission Crédits non répartis – LFI 2022 et 2023
-
 <!-- tableau id=p011-t357 pages=11 -->
-Tableau n° 1 :  mission Crédits non répartis – LFI 2022 et 2023
+- **Titre** : Tableau n° 1 :  mission Crédits non répartis – LFI 2022 et 2023
 
 | En M€ | + | PLF 2022 | LFI 2022 | PLF 2023 | LFI 2023 | Variation LFI 2023/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -159,9 +157,9 @@ Tableau n° 1 :  mission Crédits non répartis – LFI 2022 et 2023
 | › Prog. 552 | CP | 124 | 124 | 1 774,0 | 1 074,0 | \+ 766,1 % |
 | Total mission | AE | 747,7 | 847,7 | 2 154,0 | 1 454,0 | \+71,5 % |
 |  | CP | 447,7 | 547,7 | 1 854,0 | 1 154,0 | \+110,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En conséquence, les montants ouverts en LFI pour 2023 ont atteint des niveaux inédits comme le montre le graphique ci-après.
 
@@ -467,19 +465,17 @@ Préciser, en annexe du projet de loi de finances, les objectifs et les enjeux b
 
 La mission Crédits non répartis est dotée en LFI8 pour l’année 2024 de 810,5 M€ en AE et 510,5 M€ en CP, conformément aux montants prévus au PLF 2024.
 
-###### Tableau n° 2 : mission crédits non répartis en LFI 2024
-
 <!-- tableau id=p023-t353 pages=23 -->
-Tableau n° 2 :  mission crédits non répartis en LFI 2024
+- **Titre** : Tableau n° 2 :  mission crédits non répartis en LFI 2024
 
 | LFI 2024 (en €) | AE | CP |
 | --- | --- | --- |
 | Mission Crédits non répartis | 810 526 298 | 510 526 298 |
 | Provision relative aux rémunérations publiques | 285 526 298 | 285 526 298 |
 | Dépenses accidentelles et imprévisibles | 525 000 000 | 225 000 000 |
-<!-- /tableau -->
 
-Source : LFI 2024
+- **Source** : LFI 2024
+<!-- /tableau -->
 
 La provision relative aux rémunérations publiques (programme 551) s’élève à près de 286 M€. Elle a notamment pour objet de financer les évolutions statutaires de la couverture « Prévoyance » des agents publics de l’État, dans le cadre du chantier de la protection sociale complémentaire (PSC) des agents publics., des mesures catégorielles interministérielles liées à l’attractivité de certains métiers en tension et à la réforme de la haute fonction publique, le renforcement des plateformes régionales d’appui interministériel à la gestion des ressources humaines (45 ETP), le recrutement d’expert de haut niveau au profit du ministère de l’Intérieur et des outre-mer (77 ETP).
 
@@ -534,14 +530,12 @@ Pour ce qui concerne le programme 551, le nouvel impératif d’analyse de l’i
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-#### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p028-t133 pages=28 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | Préciser, en annexe du projet de loi de finances, les objectifs et les enjeux budgétaires des mesures de rémunération susceptibles d’être financées par le programme 551 (recommandation nouvelle). | Ces éléments font l'objet d'une présentation dans le cadre de la JPE du P551. | Malgré une amélioration dans le descriptif des mesures dans l’annexe au PLF pour 2023, les éléments contenus dans le projet annuel de performance du programme 551 restent succincts, en deçà des attentes formulées par la Cour dans sa recommandation. | Mise en œuvre partielle |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

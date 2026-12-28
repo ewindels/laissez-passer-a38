@@ -442,7 +442,7 @@ La directive 2008/50/CE sur la qualité de l’air a été transposée dans la p
 <!-- entete-page: - 20 - -->
 
 <!-- tableau id=p020-t171 pages=20 -->
-Treize polluants1 sont actuellement réglementés par des valeurs limites2. S’agissant des principaux polluants émis par le transport routier, les seuils sont les suivants :
+- **Titre** : Treize polluants1 sont actuellement réglementés par des valeurs limites2. S’agissant des principaux polluants émis par le transport routier, les seuils sont les suivants :
 
 | Polluant | Valeur limite (en moyenne annuelle) |
 | --- | --- |
@@ -1205,9 +1205,9 @@ D’après les chiffres fournis par la DGEC, et en prenant en compte les restric
 | Strasbourg | 3 % | 6 440 |
 | Reims | 9 % | 9 447 |
 | Rouen | 9 % | 24 553 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 Cela étant dit, les restrictions actuellement en vigueur ne concernent à ce stade pas les véhicules classés Crit’air 3. Or, le schéma de restriction de circulation applicable aux ZFE-m dépassant de manière régulière les normes de qualité de l’air prévoit l’interdiction des véhicules classés Crit’air 3 et plus d’ici le 1er janvier 2025, c’est-à-dire d’ici un an et demi. De plus, la plupart des 11 ZFE-m déjà en vigueur envisagent des restrictions de circulation s’appliquant aux véhicules particuliers classés Crit’air 3 à compter de 2025.
 
@@ -2081,7 +2081,7 @@ Au demeurant, cette proposition s’inscrit dans une démarche de progressivité
 Calendrier d’évolution des restrictions de circulation dans la zone B de Milan
 
 <!-- tableau id=p099-t132 pages=99 -->
-(classe environnementale minimale pour circuler en zone B)
+- **Titre** : (classe environnementale minimale pour circuler en zone B)
 
 | Applicable à partir de | Voitures | Voitures | Véhicules commerciaux | Véhicules commerciaux | Motos | Motos | Motos |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2094,9 +2094,9 @@ Calendrier d’évolution des restrictions de circulation dans la zone B de Mila
 | ›››››› 1er octobre 2025 | Euro 4 | Euro 6 |  |  |  | Euro 3 | Euro 4 |
 | ››››››› 1er octobre 2028 | Euro 5 | Euro 6d1 | Euro 5 |  |  | Euro 4 |  |
 | ››› 1er octobre 2030 |  | Euro 6d interdit |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : urbanaccessregulations.eu et commune de Milan2
+- **Source** : urbanaccessregulations.eu et commune de Milan2
+<!-- /tableau -->
 
 L’assouplissement nécessaire du calendrier proposé par la commission vise à donner de nouvelles marges de manœuvre aux agglomérations qui se trouvent aujourd’hui au pied du mur, mais il n’interdit en rien aux collectivités qui le souhaitent de mettre en place des restrictions de circulation s’appliquant aux véhicules classés Crit’air 3 avant cette date, d’une part, et d’envisager des actions alternatives, d’autre part. Ainsi, la Métropole de Nice considère que la ZFE-m n’est pas le dispositif le plus efficace pour améliorer la qualité de l’air sur son territoire.
 
@@ -2943,10 +2943,8 @@ o Communauté d’agglomération Béthune-Bruay o Brest Métropole o Dijon métr
 
 ## Zones à faibles émissions mobilité (ZFE-m)
 
-## Les 9 propositions 14 juin 2023
-
 <!-- tableau id=p143-t201 pages=143-144 -->
-Les 9 propositions 14 juin 2023
+- **Titre** : Les 9 propositions 14 juin 2023
 
 | N° de la proposition | Proposition | Acteurs concernés | Calendrier prévisionnel | Support |
 | --- | --- | --- | --- | --- |
@@ -3575,7 +3573,7 @@ La municipalité de Milan a adopté un calendrier de durcissement progressif des
 CALENDRIER D’ÉVOLUTION DES RESTRICTIONS DE CIRCULATION
 
 <!-- tableau id=p179-t253 pages=179 -->
-DANS LA ZONE B DE MILAN (classe environnementale minimale pour circuler en zone B)
+- **Titre** : DANS LA ZONE B DE MILAN (classe environnementale minimale pour circuler en zone B)
 
 | Applicable à partir de | Voitures | Voitures | Véhicules commerciaux | Véhicules commerciaux | Motos | Motos | Motos |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3588,9 +3586,9 @@ DANS LA ZONE B DE MILAN (classe environnementale minimale pour circuler en zone 
 | ›››››› 1er octobre 2025 | Euro 4 | Euro 6 |  |  |  | Euro 3 | Euro 4 |
 | ››››››› 1er octobre 2028 | Euro 5 | Euro 6d1 | Euro 5 |  |  | Euro 4 |  |
 | ››› 1er octobre 2030 |  | Euro 6d interdit |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : urbanaccessregulations.eu et commune de Milan2
+- **Source** : urbanaccessregulations.eu et commune de Milan2
+<!-- /tableau -->
 
 [^1]: 1 Véhicules acquis après le 31 décembre 2018. 2 https://www.comune.milano.it/documents/20 126/696 294/Area_B+ %281535 359 330 748 %29.p df/eda52f27-24ba-23a9-59cc-dadafb19993d ?t=1551 459 125 554
 

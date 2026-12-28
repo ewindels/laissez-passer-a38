@@ -124,10 +124,8 @@ Trois points particuliers ont marqué la gestion 2018 : l’absence de mesures d
 
 # 1 L’ANALYSE DE L’EXECUTION BUDGETAIRE
 
-##### Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p008-t271 pages=8 -->
-Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 | En M€ | Programme 129 › AE | CP | Programme 308 › AE | CP | Programme 333 › AE | CP | Total mission › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,9 +148,9 @@ Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et d
 | Annulation de crédits gelés (d) |  |  |  |  |  |  |  |  |
 | › Crédits disponibles | 648,37 | 677,86 | 100,15 | 95,58 | 816,59 | 667,28 | 1 565,12 | 1 440,72 |
 | › Crédits consommés | 615,20 | 635,36 | 91,87 | 92,80 | 630,14 | 658,18 | 1 337,21 | 1 386,33 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de CHORUS
+- **Source** : Cour des comptes à partir de CHORUS
+<!-- /tableau -->
 
 ### 1.1 La programmation initiale
 
@@ -256,18 +254,16 @@ En comparaison de la LFI 2017, la mission dispose d’une augmentation de crédi
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-##### Passage de la LFI 2017 à la LFI 2018 (en M€)
-
 <!-- tableau id=p014-t205 pages=14 -->
-Passage de la LFI 2017 à la LFI 2018 (en M€)
+- **Titre** : Passage de la LFI 2017 à la LFI 2018 (en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | 7,1 | -1,9 | 1,3 | 9,2 | 0,0 | -1,8 |
 | 1 465,02 |  |  |  |  | 1480,44 |
-<!-- /tableau -->
 
-Source : Direction des services administratifs et financiers (DSAF)
+- **Source** : Direction des services administratifs et financiers (DSAF)
+<!-- /tableau -->
 
 #### 1.1.1 L’articulation AE-CP
 
@@ -313,10 +309,8 @@ Ainsi, en fin de période, la réserve s’élevait à 5 608 725 € en AE et CP
 
 La régulation budgétaire a été sans commune mesure avec les deux années précédentes où le programme 129 avait subi des annulations de crédits importantes (25,6 M€ de CP hors titre 2 en 2017 et 29,8 M€ de CP en 2016).
 
-##### Utilisation de la réserve du PGR 129 (en M€)
-
 <!-- tableau id=p016-t476 pages=16 -->
-Utilisation de la réserve du PGR 129 (en M€)
+- **Titre** : Utilisation de la réserve du PGR 129 (en M€)
 
 |  |  |
 | --- | --- |
@@ -329,9 +323,9 @@ Utilisation de la réserve du PGR 129 (en M€)
 |  | Dégel en LFR |
 |  | 4,47 |
 | Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
@@ -346,10 +340,8 @@ En fin de gestion 2018, la réserve de précaution en titre 2 a évolué de la m
 
 Une remise à disposition intégrale de la réserve hors titre 2 de précaution est intervenue fin 2018 dans l’objectif de couvrir une dépense liée à un contentieux entre le CSA et la société C8. Celui-ci ne s’étant pas dénoué en 2018, un report de crédits a été demandé.
 
-##### Utilisation de la réserve du PGR 308 (en M€)
-
 <!-- tableau id=p017-t415 pages=17 -->
-Utilisation de la réserve du PGR 308 (en M€)
+- **Titre** : Utilisation de la réserve du PGR 308 (en M€)
 
 |  |  |
 | --- | --- |
@@ -360,9 +352,9 @@ Utilisation de la réserve du PGR 308 (en M€)
 | › Réserve initiale 1,81 | Dégel en LFR |
 | › | 1,58 |
 | Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour le programme 333, la réserve initiale de précaution s'est élevée à 912 499 € en AE et CP en crédits de titre 2, 19 316 345 € en AE et 14 650 113 € en CP de crédits hors titre 2. Un « surgel » de 3,8 M€ en AE et CP a été opéré sur les crédits de titre 2, correspondant à 2,6 M€ de crédits hors CAS « Pensions » et à 1,2 M€ de crédits CAS « Pensions ».
 
@@ -371,10 +363,8 @@ Pour le programme 333, la réserve initiale de précaution s'est élevée à 912
 
 L’intégralité de la réserve hors crédits de titre 2 a été annulée par la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018. La loi de finances rectificative n° 2018-1104 du 10 décembre 2018 a annulé 21,7 M€ d’AE et 17 M€ de CP. Dès lors que le montant de la réserve de précaution était moins élevé que l’année précédente et que la prévision budgétaire s’est avérée plus fiable, le programme n’a pas connu de tension en 2018.
 
-##### Utilisation de la réserve du PGR 333 (en M€)
-
 <!-- tableau id=p018-t317 pages=18 -->
-Utilisation de la réserve du PGR 333 (en M€)
+- **Titre** : Utilisation de la réserve du PGR 333 (en M€)
 
 |  |  |
 | --- | --- |
@@ -385,9 +375,9 @@ Utilisation de la réserve du PGR 333 (en M€)
 | › Réserve initiale | LFR |
 | › 15,56 | 17,04 |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### 1.2.2 Les mouvements effectués par voie réglementaire ou législative
 
@@ -572,10 +562,8 @@ Source : Cour des Comptes
 
 ###### 1.3.3.1 Le plafond d’emplois et le schéma d’emplois
 
-##### Tableau n° 2 : Évolution du plafond d’emplois et de son exécution
-
 <!-- tableau id=p029-t259 pages=29 -->
-Tableau n° 2 : Évolution du plafond d’emplois et de son exécution
+- **Titre** : Tableau n° 2 : Évolution du plafond d’emplois et de son exécution
 
 |  | PRG | 2016 | 2017 | 2018 | Évolution 2018/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -589,9 +577,9 @@ Tableau n° 2 : Évolution du plafond d’emplois et de son exécution
 | › | Plafond d'emplois en ETPT | 1 976 | 1 979 | 2 015 | 36 |
 | › | Exécution du plafond d'emplois en ETPT | 1 910 | 1 919 | 1 957 | 38 |
 | Total mission (Exécution du plafond d'emplois) |  | 5 020 | 5 215 | 5 258 | 43 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Pour le programme 129, le plafond d’emplois s’élève à 2 991 ETPT, soit une hausse de 129 ETPT par rapport à 2017. L’évolution du plafond d’emplois entre 2017 et 2018 résulte de l'impact sur 2018 des schémas d'emplois à hauteur de +22 ETPT incluant l'extension en année pleine du schéma d'emplois 2017 (+44 ETPT), ainsi que l'effet du schéma d'emplois 2018 (-22 ETPT), d'une correction technique de +45 ETPT correspondant principalement au changement de Gouvernement du 17 mai 2017, des transferts entrants de 52 ETPT dont 39 ETPT au titre de la mutualisation des fonctions support dans le cadre du regroupement sur le site immobilier de Ségur-Fontenoy. Enfin, la loi n°2018-1104 du 10 décembre 2018 de finances rectificative pour 2018 a réduit le plafond d’emplois de 20 ETPT et des transferts sont notamment intervenus en gestion pour un solde de - 59 ETPT sur le programme 129, portant le plafond d’emplois autorisé à 2 910 ETPT.
 
@@ -653,10 +641,8 @@ Le schéma d’emplois est de -13,4 ETP. Il est conforme à l’objectif fixé e
 
 ###### 1.3.3.2 La gestion des crédits de titre 2
 
-##### Tableau n ° 3 : Décomposition de l’évolution de la masse salariale hors CAS « Pensions » par programme
-
 <!-- tableau id=p033-t243 pages=33 -->
-Tableau n ° 3 : Décomposition de l’évolution de la masse salariale hors CAS « Pensions » par programme
+- **Titre** : Tableau n ° 3 : Décomposition de l’évolution de la masse salariale hors CAS « Pensions » par programme
 
 | en M€ hors CAS "Pensions" | PGR 129 | PGR 308 | PGR 333 |
 | --- | --- | --- | --- |
@@ -669,9 +655,9 @@ Tableau n ° 3 : Décomposition de l’évolution de la masse salariale hors CAS
 | GVT positif (mesures individuelles) | 2,07 | 0,52 | 1,04 |
 | Mesures diverses | 5,10 | 0,08 | -0,26 |
 | Exécution 2018 | 183,94 | 38,61 | 127,40 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 En 2018, les dépenses de personnels s’élèvent à 442,1 M€ en AE et CP, soit 31 % des crédits consommés en AE et CP de la mission. La consommation entre 2017 et 2018 a augmenté de 6,4 M€, soit 1,5 %.
 
@@ -699,10 +685,8 @@ En 2018, la consommation des crédits de fonctionnement est de 757,2 M€ en AE 
 
 À périmètre constant, entre 2017 et 2018, les dépenses de fonctionnement de la mission ont légèrement augmenté en ce qui concerne les CP (2,4 M€, soit une hausse de 0,3 %) et fortement baissé s’agissant des AE (124,4 M€, soit une chute de 14 %). Elles excèdent le montant alloué en LFI de 11,2 M€ en CP, soit 1,4 % de dépassement.
 
-##### Tableau n° 3 : Dépenses de fonctionnement (périmètre constant)
-
 <!-- tableau id=p035-t342 pages=35 -->
-Tableau n° 3 :  Dépenses de fonctionnement (périmètre constant)
+- **Titre** : Tableau n° 3 :  Dépenses de fonctionnement (périmètre constant)
 
 | En M€ | Exéc. 2017 › AE | Exéc. 2017 › CP | Exéc. 2017 format 2018 › AE | Exéc. 2017 format 2018 › CP | LFI 2018 › AE | LFI 2018 › CP | Exéc. 2018 › AE | Exéc. 2018 › CP | Écart 2018/2017 › AE | Écart 2018/2017 › CP | Écart 2018/LFI › AE | Écart 2018/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -714,9 +698,9 @@ Tableau n° 3 :  Dépenses de fonctionnement (périmètre constant)
 | Total mission |  |  |  |  |  |  |  |  | - |  | - |  |
 |  | 891,7 | 820,6 | 887,0 | 809,2 | 927,9 | 800,3 | 757,2 | 811,5 |  | 2,3 |  | 11,2 |
 |  |  |  |  |  |  |  |  |  | 129,8 |  | 170,7 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de CHORUS et de données de la DSAF
+- **Source** : Cour des comptes à partir de CHORUS et de données de la DSAF
+<!-- /tableau -->
 
 Le programme 129 a consommé 305 M€ en AE et 329,1 M€ en CP à fin 2018. Celui-ci est à l’origine de l’écart positif entre les CP consommés de la mission et ceux votés en LFI dès lors que la consommation sur le titre 3 a dépassé de 16,7 M€ en CP les crédits prévus en LFI. En effet, l’action n° 2 « Coordination de la sécurité et de la défense » a connu une surconsommation de 8,7 M€ en CP suite à l’augmentation des crédits de fonds spéciaux (21,2 M€ en CP), à la montée en puissance du GIC (6,3 M€ en CP) et à la sous-exécution du SGDSN en crédits de fonctionnement (-18,8 M€ en CP). L’action n° 10 « Soutien » a consommé 8,5 M€ de CP au-delà de la prévision en LFI en raison des frais de déplacements des services et du cabinet du Premier ministre ainsi que par la mise en place de nouveaux marchés. Enfin, en comparaison des crédits votés, 9,4 M€ en CP de plus ont été consommés par l’action n° 15 « Mission interministérielle de lutte contre les drogues et les conduites addictives ». Ce surplus correspond aux fonds de concours de la MILDECA.
 
@@ -744,10 +728,8 @@ En 2018, la consommation des crédits d’intervention est de 93,2 M€ en AE et
 
 Concernant le programme 129, quasiment toutes les dépenses d’intervention de la mission sont des subventions accordées à des associations, des fondations ou des instituts de recherche. Elles intègrent, depuis 2016, des dépenses d’indemnisation des victimes d’essais nucléaires (CIVEN) et depuis 2018 des crédits du programme d’investissements d’avenir (PIA 2).
 
-##### Tableau n° 4 : Dépenses d’intervention (périmètre constant)
-
 <!-- tableau id=p037-t400 pages=37 -->
-Tableau n° 4 :  Dépenses d’intervention (périmètre constant)
+- **Titre** : Tableau n° 4 :  Dépenses d’intervention (périmètre constant)
 
 | En M€ | Exéc. 2017 › AE | Exéc. 2017 › CP | Exéc. 2017 format 2018 › AE | Exéc. 2017 format 2018 › CP | LFI 2018 › AE | LFI 2018 › CP | Exéc. 2018 › AE | Exéc. 2018 › CP | Écart 2018/2017 › AE | Écart 2018/2017 › CP | Écart 2018/LFI › AE | Écart 2018/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,9 +737,9 @@ Tableau n° 4 :  Dépenses d’intervention (périmètre constant)
 | PGR 308 | 37,0 | 37,1 | 37,0 | 37,1 | 37,5 | 37,5 | 37,1 | 37,1 | 0,1 | 0,0 | -0,4 | -0,4 |
 | PGR 333 | 0,8 | 0,7 | 0,8 | 0,7 | 0,0 | 0,0 | 0,7 | 0,7 | -0,2 | -0,1 | 0,7 | 0,7 |
 | Total mission | 77,1 | 77,5 | 75,2 | 79,7 | 81,2 | 81,4 | 93,2 | 92,2 | 18,1 | 12,5 | 12,0 | 10,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de CHORUS et de données de la DSAF
+- **Source** : Cour des comptes à partir de CHORUS et de données de la DSAF
+<!-- /tableau -->
 
 Sur le programme 129, les dépenses de titre 6 s’élèvent à 55,5 M€ en AE et 54,5 M€ en CP pour 2018, soit une augmentation de 18,1 M€ en AE (49 %) et 12,6 M€ en CP (30 %) par rapport à 2017, à périmètre constant. Cette croissance est due à plusieurs mouvements et notamment 11 M€ en AE et CP au titre du redéploiement des crédits PIA 2 porté par la DINSIC, 4 M€ en AE et CP en raison de l’augmentation des indemnisations versées par le CIVEN suite à la loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique dite « EROM » qui a modifié la méthodologie d’appréciation du droit à indemnisation des demandeurs.
 
@@ -781,10 +763,8 @@ En 2018, la consommation des crédits d’investissement est de 42,6 M€ en AE 
 
 À périmètre constant, entre 2017 et 2018, les dépenses de titre 5 de la mission ont fortement augmenté, de 12,7 M€ en AE, soit une hausse de 43 % et 9,2 M€ en CP, soit un accroissement de 32 %. Elles restent très inférieures aux montants en LFI de -85,6 M€ en AE (-67 %) et de - 90,7 M€ en CP (-71 %), ce qui est le résultat de transferts sortants importants de la part du programme 129.
 
-##### Tableau n° 5 : Dépenses d’investissement de la mission (périmètre constant)
-
 <!-- tableau id=p039-t380 pages=39 -->
-Tableau n° 5 :  Dépenses d’investissement de la mission (périmètre constant)
+- **Titre** : Tableau n° 5 :  Dépenses d’investissement de la mission (périmètre constant)
 
 | En M€ | Exéc. 2017 › AE | Exéc. 2017 › CP | Exéc. 2017 format 2018 › AE | Exéc. 2017 format 2018 › CP | LFI 2018 › AE | LFI 2018 › CP | Exéc. 2018 › AE | Exéc. 2018 › CP | Écart 2018/2017 › AE | Écart 2018/2017 › CP | Écart 2018/LFI › AE | Écart 2018/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,9 +772,9 @@ Tableau n° 5 :  Dépenses d’investissement de la mission (périmètre constan
 | PGR 308 | 0,1 | 0,2 | 0,1 | 0,2 | 0,0 | 0,0 | 0,2 | 0,1 | 0,0 | -0,1 | 0,2 | 0,1 |
 | PGR 333 | 12,0 | 12,4 | 12,0 | 12,4 | 15,7 | 15,7 | 12,0 | 10,9 | 0,1 | -1,5 | -3,7 | -4,8 |
 | Total mission | 29,8 | 29,2 | 29,8 | 29,2 | 128,2 | 129,1 | 42,6 | 38,4 | 12,7 | 9,2 | -85,6 | -90,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de CHORUS et de données de la DSAF
+- **Source** : Cour des comptes à partir de CHORUS et de données de la DSAF
+<!-- /tableau -->
 
 Pour le programme 129, l’exécution 2018 des crédits d’investissement s’élève à 30,4 M€ en AE et 27,4 M€ en CP. L’écart considérable avec les crédits prévus en LFI provient de transferts sortants du SGDSN (84,1 M€ en AE et 91,2 M€ en CP) à destination des missions Défense et Sécurités pour des projets interministériels concourant à la défense et à la sécurité nationale. Comme évoqué l’année précédente, ce phénomène récurrent peut altérer la sincérité budgétaire présentée lors du vote au Parlement. De plus, la consommation de 3,8 M€ en AE et 4,9 M€ en CP est constatée pour la MILDECA et la DINSIC sans que des crédits n’aient été prévus en LFI. En effet, ces dépenses ne sont pas financées sur les crédits issus de la loi de finances, mais sur les crédits rattachés par voie de fonds de concours pour la MILDECA et par redéploiement au sein du BOP pour la DINSIC.
 
@@ -839,10 +819,8 @@ Les autres restes à payer correspondent à des engagements pluriannuels dans le
 
 Contrairement à 2017, aucune tranche fonctionnelle présentant plus de 0,5 M€ d’AE affectées ne demeure en 2018. La tranche fonctionnelle la plus importante est de 365 483 € d’AE portant sur l’hôtel de Montalivet sur l’action n° 10 « Soutien ».
 
-##### Tableau n° 6 : Évolution des restes à payer du programme 129 (en M€)
-
 <!-- tableau id=p042-t299 pages=42 -->
-Tableau n° 6 :  Évolution des restes à payer du programme 129 (en M€)
+- **Titre** : Tableau n° 6 :  Évolution des restes à payer du programme 129 (en M€)
 
 | Entités | Restes à payer › 2017 | Restes à payer › 2018 | Variation 2018/2017 › en M€ | Variation 2018/2017 › en % |
 | --- | --- | --- | --- | --- |
@@ -855,9 +833,9 @@ Tableau n° 6 :  Évolution des restes à payer du programme 129 (en M€)
 | MILDECA | 10,3 | 7,2 | -3,0 | -30% |
 | DINSIC | 16,3 | 16,0 | -0,3 | -2% |
 | Total | 450,8 | 421,4 | -29,3 | -7% |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Pour le programme 308, les restes à payer s’élèvent à 2,8 M€, pour 3,9 M€ en 2017. Leur diminution de 1,1 M€ s’explique principalement par le déménagement du Défenseur des droits et de la CNIL dans l’ensemble immobilier « Ségur-Fontenoy » qui s’est traduit par la fin des baux privés correspondant aux locaux précédemment occupés par les entités et par le paiement de l’annuité 2018 des AE engagées au titre des baux privés du contrôleur général des lieux de privation de liberté (CGLPL).
 
@@ -916,10 +894,8 @@ Les opérateurs ont élaboré des indicateurs internes de suivi de la performanc
 
 #### 2.2.1 Les subventions versées
 
-##### Tableau n° 7 : Montant des subventions versées aux opérateurs
-
 <!-- tableau id=p047-t397 pages=47 -->
-Tableau n° 7 : Montant des subventions versées aux opérateurs
+- **Titre** : Tableau n° 7 : Montant des subventions versées aux opérateurs
 
 | Programme 129 | En M€ | En % du montant total théorique |
 | --- | --- | --- |
@@ -929,9 +905,9 @@ Tableau n° 7 : Montant des subventions versées aux opérateurs
 | Crédits annulés | 0 | 0,00% |
 | Crédits effectivement versés aux opérateurs | 41 | 98,90% |
 | Crédits restés sans emploi au terme de la gestion | 0 | 0,00% |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les subventions notifiées aux opérateurs sont nettes de la mise en réserve. Celle-ci fait l’objet d’un calcul de réduction pour chaque opérateur, conformément aux modalités décrites dans la circulaire annuelle de la direction du budget relative au cadre budgétaire et comptable des opérateurs de l’État et des établissements publics nationaux et selon la maquette du document de répartition initiale des crédits et des emplois. Les subventions pour charges de service public, versées aux opérateurs sur le titre 3, catégorie de dépense 32, se voient ainsi appliquer un taux de mise en réserve réduit par rapport au taux de mise en réserve applicable aux crédits hors titre 2. Le montant total versé en 2018 a été de 41,1 M€ (40,1 M€ en 2017).
 
@@ -946,10 +922,8 @@ S’agissant de la Grande chancellerie de la Légion d’honneur, la subvention 
 
 Sur le programme 129, les dépenses de fonctionnement évoluent comme suit de 2016 à 2018 :
 
-##### Tableau n° 8 : Évolution des dépenses des opérateurs (en K€)
-
 <!-- tableau id=p048-t476 pages=48 -->
-Tableau n° 8 : Évolution des dépenses des opérateurs (en K€)
+- **Titre** : Tableau n° 8 : Évolution des dépenses des opérateurs (en K€)
 
 | Opérateurs | Exécution 2016 › Pers. | Exécution 2016 › Fonct. | Exécution 2016 › Inter. | Exécution 2017 › Pers. | Exécution 2017 › Fonct. | Exécution 2017 › Inter. | Budget initial 2018 › Pers. | Budget initial 2018 › Fonct. | Budget initial 2018 › Inter. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -959,9 +933,9 @@ Tableau n° 8 : Évolution des dépenses des opérateurs (en K€)
 | INHESJ | 4 885 | 3 073 |  | 5 039 | 2 692 |  | 5 300 | 2 955 |  |
 | OFDT | 2 007 | 1 143 |  | 1 780 | 1 193 |  | 2 075 | 1 296 |  |
 | Total | 34 174 | 16 895 | 66 | 34 859 | 16 645 | 81 | 36 234 | 16 847 | 88 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Entre 2016 et 2017, les dépenses de personnel ont augmenté de 0,7 M€ (2 %) tandis que les dépenses de fonctionnement ont très légèrement baissé (-1 %).
 
@@ -970,17 +944,15 @@ Entre 2016 et 2017, les dépenses de personnel ont augmenté de 0,7 M€ (2 %) t
 
 #### 2.2.2 La gestion des emplois
 
-##### Tableau n ° 9 : Évolution du plafond d’emplois et de son exécution (en ETPT)
-
 <!-- tableau id=p049-t249 pages=49 -->
-Tableau n ° 9 : Évolution du plafond d’emplois et de son exécution (en ETPT)
+- **Titre** : Tableau n ° 9 : Évolution du plafond d’emplois et de son exécution (en ETPT)
 
 | Opérateurs de la mission | Exéc. 2016 | Exéc. 2017 | Exéc. 2018 | LFI 2018 |
 | --- | --- | --- | --- | --- |
 | Plafond d’emplois | 543 | 531 | 521,7 | 597 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Concernant les emplois exécutés, ils sont passés de 531 ETPT en 2017 à 521,7 ETPT en 2018, soit une sous-consommation importante du plafond d’emplois de 75,3 ETPT, soit 13 %. L’essentiel de cette sous-consommation provient des effectifs de l’OLH, dont le plafond d’emplois, de 405 ETPT en 2017, a été exécuté à 347,2. L’IHEDN et l’INHESJ avaient un plafond d’emplois à 165 ETPT pour une utilisation à 149,8 lors de l’exercice 2018.
 
@@ -1047,9 +1019,9 @@ Tableau n° 7 : Évolution des dépenses annuelles pour un agent en moyenne
 | PGR 308 | 74 647 | 72 987 | 74 434 | -0,3% | 75 504 | 76 564 | 78 562 | 4,0% |
 | PGR 333 | 122 880 | 125 576 | 125 786 | 2,4% | 91 585 | 91 817 | 90758 | -0,9% |
 | Total mission | 87 829 | 88 901 | 89 439 | 1,8% | 83 481 | 83 554 | 84 077 | 0,7% |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
@@ -1140,10 +1112,8 @@ Enfin, s’agissant du niveau de sécurité des systèmes d’information (SI), 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### Tableau n° 8 : Résultats du programme 129
-
 <!-- tableau id=p056-t195 pages=56 -->
-Tableau n° 8 :  Résultats du programme 129
+- **Titre** : Tableau n° 8 :  Résultats du programme 129
 
 | P 129 › OBJECTIF 1 | P 129 › Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes | Cibles › 2016 | Cibles › 2017 | Cibles › 2018 | Résultats › 2016 | Résultats › 2017 | Résultats › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1172,18 +1142,15 @@ Tableau n° 8 :  Résultats du programme 129
 | › INDICATEUR 7.5 | Efficience de la fonction achat (gains relatifs aux actions achat en M€) | 10,6 | 10,6 | 10 | 8,81 | 8,6 | 10 |
 | › INDICATEUR 7.6 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (%) | 4 | 6 | 3,51 | 3,35 | 3,82 | 3,51 |
 
-* Indicateurs 6.1 et 6.3 SGMAP (partie DITP) hors Prog 129
+- **Note** : * Indicateurs 6.1 et 6.3 SGMAP (partie DITP) hors Prog 129
+- **Source** : DSAF
 <!-- /tableau -->
-
-Source : DSAF
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 57 -->
 
-##### Tableau n° 9 : Résultats du programme 308
-
 <!-- tableau id=p057-t206 pages=57 -->
-Tableau n° 9 :  Résultats du programme 308
+- **Titre** : Tableau n° 9 :  Résultats du programme 308
 
 | OBJECTIF 1 | Défendre et protéger efficacement les droits et les libertés | Cibles › 2016 | Cibles › 2017 | Cibles › 2018 | Résultats › 2016 | Résultats › 2017 | Résultats › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,17 +1177,15 @@ Tableau n° 9 :  Résultats du programme 308
 | › INDICATEUR 3.4 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 DDD (en %) | 6,3 | 7,53 | 6,14 | 8 | 6,60 | 6,14 |
 | › INDICATEUR 3.4 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 CSA (en %) | 4,23 | 4,58 | 4,93 | 4,77 | 4,66 | 4,93 |
 | › INDICATEUR 3.4 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 CNIL (en %) | 4 | 4 | 2,50 | 2,1 | 2,60 | 2,50 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-##### Tableau n° 10 : Résultats du programme 333
-
 <!-- tableau id=p058-t195 pages=58 -->
-Tableau n° 10 :  Résultats du programme 333
+- **Titre** : Tableau n° 10 :  Résultats du programme 333
 
 | OBJECTIF 1 | Améliorer l'efficience de la gestion des services déconcentrés de l'État | Cibles › 2016 | Cibles › 2017 | Cibles › 2018 | Résultats › 2016 | Résultats › 2017 | Résultats › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1229,9 +1194,9 @@ Tableau n° 10 :  Résultats du programme 333
 | INDICATEUR 1.3 | Optimisation de l’occupation de l’immobilier de bureau (m²/poste) | 21,09 | 21,44 | 21 | 22 | 21 | 21 |
 | OBJECTIF 2 | Assurer la parité des emplois de DDI et de secrétaires généraux aux affaires régionales |  |  |  |  |  |  |
 | › INDICATEUR 2.1 | Taux de féminisation des postes de direction (%) | 35 | 40 | 35 | 42 | 34 | 35 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 59 -->

@@ -189,10 +189,8 @@ La dotation 2016 du FNSA ne fait pas état de l’apurement de la dette 2015 (99
 <!-- p. 7 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION, ÉGALITÉ DES CHANCES 7 -->
 
-##### Les recommandations de la Cour
-
 <!-- tableau id=p007-t184 pages=7 -->
-Les recommandations de la Cour
+- **Titre** : Les recommandations de la Cour
 
 |  |
 | --- |
@@ -263,10 +261,8 @@ En loi de finances initiale
 
 (LFI) 2015, la mission représente 15,74 Md€ en autorisations d’engagement (AE) et en crédits de paiement (CP). Le poids relatif des différents programmes met en évidence la prépondérance du programme 157.
 
-###### Tableau n° 1 : Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2015 en M€)
-
 <!-- tableau id=p010-t329 pages=10 -->
-Tableau n° 1 : Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2015 en M€)
+- **Titre** : Tableau n° 1 : Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2015 en M€)
 
 | Programme | AE en M€ | CP en M€ | en % |
 | --- | --- | --- | --- |
@@ -275,9 +271,9 @@ Tableau n° 1 : Les programmes de la mission Solidarité, insertion et égalité
 | 137 | 25,30 | 25,30 | 0,16 |
 | 124 | 1 495,82 | 1 491,72 | 9,50 |
 | Total | 15 743,00 | 15 738,90 | 100 |
-<!-- /tableau -->
 
-Source: Cour des comptes, d’après la LFI pour 2015
+- **Source** : Cour des comptes, d’après la LFI pour 2015
+<!-- /tableau -->
 
 #### 1.3 Une forte concentration sur un nombre restreint de dispositifs d’intervention
 
@@ -310,10 +306,8 @@ Le solde des mouvements réglementaires (-10,53 M€ d’AE et + 5,6 M€ de CP)
 
 COUR DES COMPTES
 
-###### Tableau n° 2 : Crédits initiaux, mouvements de crédits et crédits consommés (2015)
-
 <!-- tableau id=p012-t204 pages=12 -->
-Tableau n° 2 : Crédits initiaux, mouvements de crédits et crédits consommés (2015)
+- **Titre** : Tableau n° 2 : Crédits initiaux, mouvements de crédits et crédits consommés (2015)
 
 | en M€ | Programme 304 › AE | Programme 304 › CP | Programme 157 › AE | Programme 157 › CP | Programme 137 › AE | Programme 137 › CP | Programme 124 › AE | Programme 124 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -330,9 +324,9 @@ Tableau n° 2 : Crédits initiaux, mouvements de crédits et crédits consommés
 | Fonds de concours et attribution produits | 0,68 | 0,68 | 15,07 | 16,54 | 0,14 | 0,21 | 3,88 | 3,69 | 19,77 | 21,12 |
 | Crédits disponibles | 2 837,07 | 2 849,94 | 11 911,14 | 11 914,25 | 25,00 | 25,15 | 1 485,54 | 1 495,47 | 16 258,75 | 16 284,80 |
 | Crédits consommés | 2 834,47 | 2 846,64 | 11 909,97 | 11 911,63 | 23,45 | 23,39 | 1 484,43 | 1 493,22 | 16 252,323 | 16 274,88 |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après la base de données de gestion Chorus au 26/01/2016 ; Les « reports » s’entendent hors reports des fonds de concours qui sont pris en compte dans la ligne « fonds de concours et attributions de produits »
+- **Source** : Cour des comptes d'après la base de données de gestion Chorus au 26/01/2016 ; Les « reports » s’entendent hors reports des fonds de concours qui sont pris en compte dans la ligne « fonds de concours et attributions de produits »
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION, ÉGALITÉ DES CHANCES 13 -->
@@ -485,10 +479,8 @@ Une ouverture de crédits par LFR a par conséquent été nécessaire. Sur les 1
 <!-- p. 21 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION, ÉGALITÉ DES CHANCES 21 -->
 
-###### Tableau n° 3 : Financement de la part État du FNSA (en M€)
-
 <!-- tableau id=p021-t273 pages=21 -->
-Tableau n° 3 : Financement de la part État du FNSA (en M€)
+- **Titre** : Tableau n° 3 : Financement de la part État du FNSA (en M€)
 
 |  | Exéc. 2014 | LFI 2015 | EPRD 2015 | Exéc. 2015 |
 | --- | --- | --- | --- | --- |
@@ -505,9 +497,9 @@ Tableau n° 3 : Financement de la part État du FNSA (en M€)
 | Prélèvement solidarité et autres | 1 577 | 0 | 0 | 0 |
 | Total recettes | 2 545 | 2 531 | 2 529 | 2 725 |
 | Report de charges | -96 | -96 | -138 | -99 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le conseil de gestion du FNSA du 10/04/2015 (sauf exécution)
+- **Source** : Cour des comptes d’après le conseil de gestion du FNSA du 10/04/2015 (sauf exécution)
+<!-- /tableau -->
 
 L’exécution 2015 du FNSA s’élève à 2,73 Md€ ; un report de charges estimé en avril 2016 à 99 M€ porte à 2,81 Md€ les dépenses qui auraient dû être couvertes, somme proche de l’estimation rendue disponible par la CNAF au moment de la LFI 2015.
 
@@ -590,10 +582,8 @@ En exécution 2015, quatre dispositifs relevant de deux programmes ont un coût 
 
 L’ASI (248,7 M€) et les services tutélaires (205,3 M€) arrivent respectivement au cinquième et sixième rang.
 
-###### Tableau n° 4 : Évolution des principales dépenses d’intervention
-
 <!-- tableau id=p026-t354 pages=26 -->
-Tableau n° 4 : Évolution des principales dépenses d’intervention
+- **Titre** : Tableau n° 4 : Évolution des principales dépenses d’intervention
 
 | Programme | Intitulé de la dépense d'intervention | Exécution 2014 (M€) | Exécution 2015 (M€) | Évolution 2014-2015 |
 | --- | --- | --- | --- | --- |
@@ -603,9 +593,9 @@ Tableau n° 4 : Évolution des principales dépenses d’intervention
 |  | ESAT (dotation globale fonctionnement) | 1 451,36 | 1 462,36 | 0,76% |
 |  | aide au poste - GRTH | 1 253,28 | 1 268,20 | 1,19% |
 |  | ASI | 247,50 | 248,70 | 0,48% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGCS
+- **Source** : Cour des comptes d’après DGCS
+<!-- /tableau -->
 
 En LFI 2015, les dépenses d’interventions sont orientées à 87,1 % vers les ménages (12,41 Md€), et les 12,9 % restant vers les collectivités autres que les collectivités territoriales (1,84 Md€). Le profil des bénéficiaires évolue légèrement au bénéfice des ménages par rapport aux années précédentes, sous l’impulsion de la rebudgétisation du FNSA.
 
@@ -692,19 +682,17 @@ Au contraire, les expérimentations, par définition modulables, ont diminué de
 
 Depuis 2012, 27 opérateurs de l’État sont rattachés directement à la mission. Ils sont regroupés en deux catégories : les Agences régionales de santé (ARS) (programme 124), au nombre de 26, et l’Agence française de l’adoption (AFA) (programme 304).
 
-###### Tableau n° 5 : Subventions aux opérateurs rattachés à la mission
-
 <!-- tableau id=p031-t448 pages=31 -->
-Tableau n° 5 : Subventions aux opérateurs rattachés à la mission
+- **Titre** : Tableau n° 5 : Subventions aux opérateurs rattachés à la mission
 
 | en M€ | 2013 › Exéc. | 2014 › LFI | 2014 › Exéc. | 2015 › LFI | 2015 › Exéc. | 2016 › LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFA | 2,98 | 2,93 | 2,84 | 2,77 | 2,63 | 2,70 |
 | 26 ARS | 584,5 | 592,5 | 576,80 | 599,38 | 570,21 | 598,43 |
 | TOTAL | 587,5 | 592,5 | 579,6 | 602,15 | 572,21 | 601,13 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après responsables de programme
+- **Source** : Cour des comptes d’après responsables de programme
+<!-- /tableau -->
 
 En 2015, les subventions pour charges de service public versées aux opérateurs rattachés à la mission diminuent à nouveau légèrement (près de 1 %) et atteignent en exécution 572,84 M€, dont la quasi-totalité sont destinés aux ARS (2,63 M€ pour l’AFA). Ceci représente 3,5 % de dépenses de la mission, les ARS consommant près des trois quart des crédits de paiement du P124.
 
@@ -809,19 +797,17 @@ En 2015 comme en 2014, quatre dépenses fiscales ont un coût supérieur à 1 Md
 
 L’incidence financière des dépenses fiscales rattachées à titre principal à la mission est retracée dans le tableau suivant.
 
-###### Tableau n° 6 : Montant (en M€) et poids des dépenses fiscales
-
 <!-- tableau id=p036-t383 pages=36 -->
-Tableau n° 6 : Montant (en M€) et poids des dépenses fiscales
+- **Titre** : Tableau n° 6 : Montant (en M€) et poids des dépenses fiscales
 
 | (en M€) | 2014 › État | 2014 › Mission | 2014 › en % | 2015 › État | 2015 › Mission | 2015 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | PLF 2014 | 80 015 | 12 217 | 15,3 % | - | - | - |
 | PLF 2015 | 78 873 | 13 026 | 16,5 % | 81 934 | 13 413 | 16,4 % |
 | PLF 2016 | 78 337 | 13 291 | 17,0 % | 84 358 | 13 636 | 16,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des PAP et du tome II de l’évaluation des voies et moyens de 2014 à 2016
+- **Source** : Cour des comptes, sur la base des PAP et du tome II de l’évaluation des voies et moyens de 2014 à 2016
+<!-- /tableau -->
 
 Les PAP successifs ont conduit à réévaluer le coût des dépenses fiscales de la mission² tant en 2014 qu’en 2015. Le coût a été revu à la hausse de 8,8 % entre fin 2013 et fin 2015, ce qui montre la difficulté des estimations. Selon les prévisions les plus récentes, les dépenses de 2015 (13,64 Md€) sont supérieures de 2,6 % à celles de 2014 (13,29 Md€). Elles croissent cependant moins vite que les dépenses fiscales totales du budget général qui augmentent de 7,7 %.
 

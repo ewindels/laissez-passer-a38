@@ -342,19 +342,17 @@ Source : Cour des comptes, à partir de données Chorus
 
 Dans la loi de finances initiale (LFI) 2022, les crédits de la mission Relations avec les collectivités territoriales (RCT) ont progressé de 430 M€ par rapport à la LFI 2021, pour atteindre 4 349 M€. Cette augmentation résulte essentiellement des évolutions tendancielles (+ 190 M€) et de mesures nouvelles (+ 246 M€). Les mesures de périmètre n’ont qu’une incidence limitée.
 
-###### Tableau n° 1 : la programmation initiale des crédits en 2022 (CP)
-
 <!-- tableau id=p015-t390 pages=15 -->
-Tableau n° 1 :  la programmation initiale des crédits en 2022 (CP)
+- **Titre** : Tableau n° 1 :  la programmation initiale des crédits en 2022 (CP)
 
 | (CP en M€) | LFI 2021 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2022 | Écart (M€) | Écart (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P119 | 3 727 | -7 | 179 | 214 | 4 113 | 386 | 10,4 % |
 | P122 | 192 | 0 | 11 | 33 | 236 | 44 | 22,7 % |
 | Mission RCT | 3 919 | -7 | 190 | 246 | 4 349 | 430 | 11,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données DB et DGCL
+- **Source** : Cour des comptes, d’après des données DB et DGCL
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -420,19 +418,17 @@ Sur le programme 119, le montant de la réserve est inférieur au taux réglemen
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
-###### Tableau n° 2 : mise en réserve initiale
-
 <!-- tableau id=p019-t119 pages=19 -->
-Tableau n° 2 :  mise en réserve initiale
+- **Titre** : Tableau n° 2 :  mise en réserve initiale
 
 | (en M€) | Programme 119 › AE | Programme 119 › CP | Programme 122 › AE | Programme 122 › CP | Mission RCT › AE | Mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2022 | 4 657 | 4 113 | 259 | 236 | 4 916 | 4 349 |
 | Réserve initiale | 180 | 158 | 10 | 9 | 190 | 167 |
 | Utilisation | 180 | 158 | 10 | 9 | 190 | 167 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données de la DGCL
+- **Source** : Cour des comptes, d’après des données de la DGCL
+<!-- /tableau -->
 
 Sur le programme 119, le niveau de la réserve positionné sur les dotations d’investissement représente 59 % du montant total de la réserve en AE et 53 % en CP.
 
@@ -457,18 +453,16 @@ Les reports de crédits 2021 sur l’exercice 2022 se sont élevés à 111,9 M�
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 3 : reports de crédits 2021 sur l’exercice 2022
-
 <!-- tableau id=p020-t110 pages=20 -->
-Tableau n° 3 : reports de crédits 2021 sur l’exercice 2022
+- **Titre** : Tableau n° 3 : reports de crédits 2021 sur l’exercice 2022
 
 | (en M€) | Programme 119 › AE | Programme 119 › CP | Programme 122 › AE | Programme 122 › CP | Total mission RCT › AE | Total mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits disponibles fin 2021 | 20 | 34 | 101 | 99 | 121 | 133 |
 | Reports sur 2022 | 16 | 7 | 96 | 98 | 112 | 105 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données de la direction du budget
+- **Source** : Cour des comptes, d’après des données de la direction du budget
+<!-- /tableau -->
 
 Sur le programme 119, les reports se sont élevés à 16,1 M€ en AE et à 6,8 M€ en CP, soit 0,35 % des AE et 0,17 % des CP ouverts en loi de finances initiale pour 2022, bien en-deçà du seuil de 3 % des crédits ouverts en LFI2. En 2021, les reports avaient été déplafonnés pour les mesures de soutien aux collectivités (fonds de stabilisation des départements et DSIL exceptionnelle). En AE, les reports concernent essentiellement la DGD bibliothèques (15 M€). En CP, les reports concernent des reliquats de dotations d’investissement non consommés en 2021.
 
@@ -485,10 +479,8 @@ Les lois de finances rectificatives3 ont abondé les crédits de la mission Rela
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
-###### Tableau n° 4 : crédits ouverts en lois de finances rectificatives
-
 <!-- tableau id=p021-t119 pages=21 -->
-Tableau n° 4 : crédits ouverts en lois de finances rectificatives
+- **Titre** : Tableau n° 4 : crédits ouverts en lois de finances rectificatives
 
 | (en M€) | AE | Programme 119 | Programme 119 › CP | AE | Programme 122 | Programme 122 › CP | AE | Mission RCT › AE | Mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -500,9 +492,9 @@ Tableau n° 4 : crédits ouverts en lois de finances rectificatives
 | Aides exceptionnelles aux communes - centres municipaux de santé |  | 0 | 0 |  | 8 | 8 |  | 8 | 8 |
 | Rétablissement de crédits annulés dans le cadre du décret d'avance (reconstitution de la réserve) |  | 0 | 0 |  | 5,1 | 5,1 |  | 5,1 | 5,1 |
 | Annulation de crédits mis en réserve |  | -80 | 0 |  | 0 | 0 |  | -80 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données DGCL
+- **Source** : Cour des comptes, d’après des données DGCL
+<!-- /tableau -->
 
 Sur le programme 119, les ouvertures de crédits se sont élevées à 41 M€ en AE et à 121 M€ en CP. La dotation pour titres sécurisés a été abondée à hauteur de 14 M€, compte tenu du surcroît d’activité liée à l’établissement des documents officiels. Dans le prolongement des dotations instaurées en LFI 2021, dans le cadre du « pacte productif », deux nouvelles dotations ont été créées :
 
@@ -537,10 +529,8 @@ Sur les crédits mis en réserve, sur le programme 122, 5,1 M€ en AE et en CP 
 
 Les crédits de la mission Relations avec les collectivités territoriales ont été consommés à hauteur de 4 616 M€ en AE et 4 261 M€ en CP, soit respectivement 90 % et 92 % des crédits disponibles. Ces taux d’exécution sont inférieurs à ceux de 2021 (94 % en AE et 97 % en CP).
 
-###### Tableau n° 5 : consommation des crédits de la mission Relations avec les collectivités territoriales
-
 <!-- tableau id=p022-t424 pages=22 -->
-Tableau n° 5 : consommation des crédits de la mission Relations avec les collectivités territoriales
+- **Titre** : Tableau n° 5 : consommation des crédits de la mission Relations avec les collectivités territoriales
 
 |  | Programme |  | Programme |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -555,9 +545,9 @@ Tableau n° 5 : consommation des crédits de la mission Relations avec les colle
 | Crédits consommés | 4 293 | 3 991 | 322 | 269 | 4 616 | 4 261 |
 | en % des crédits disponibles | 91 % | 94 % | 81 % | 72 % | 90 % | 92 % |
 | Crédits non consommés | 421 | 242 | 74 | 105 | 495 | 348 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données DGCL
+- **Source** : Cour des comptes, d’après des données DGCL
+<!-- /tableau -->
 
 La sous-consommation des AE, sur le programme 119, concerne principalement le plan Marseille en grand (253 M€), la dotation d’équipement des territoires ruraux (DETR, à hauteur de 84,6 M€), la DSIL classique (35,9 M€), la dotation pour titres sécurisés (20 M€) et la dotation pour la Seine-Saint-Denis (10 M€). Sur le programme 122, les sous-consommations d’AE ont notamment porté sur les crédits relatifs aux conséquences de la tempête Alex
 
@@ -626,19 +616,17 @@ Fin 2022, les restes à payer sur AE consommées ont atteint 5,92 Md€, contre 
 
 Cette progression concerne les deux programmes : + 302 M€ sur le programme 119 et + 52 M€ sur le programme 122.
 
-###### Tableau n° 6 : restes à payer au 31 décembre 2022
-
 <!-- tableau id=p025-t612 pages=25 -->
-Tableau n° 6 : restes à payer au 31 décembre 2022
+- **Titre** : Tableau n° 6 : restes à payer au 31 décembre 2022
 
 | (en M€) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (1) | AE consommés 2022 (2) | CP consommés 2022 (3) | Engagements non couverts par des paiements au 31/12/2022 (4) = (1)+(2)-(3) | Variation (5) = (4)-(1) |
 | --- | --- | --- | --- | --- | --- |
 | Mission RCT | 5 563 | 4 616 | 4 261 | 5 918 | 355 |
 | Programme 119 | 5 365 | 4 293 | 3 991 | 5 668 | 302 |
 | Programme 122 | 198 | 322 | 269 | 250 | 53 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -651,19 +639,17 @@ Elle résulte des dotations de soutien à l’investissement local, gérées de 
 
 Les reports de crédits demandés de 2022 à 2023 s’élèvent à 322 M€ en AE et à 122 M€ en CP. Ces montants sont supérieurs à ceux effectués de 2021 à 2022 (112 M€ en AE, 105 M€ en CP).
 
-###### Tableau n° 7 : reports de crédits de 2022 sur 2023
-
 <!-- tableau id=p026-t376 pages=26 -->
-Tableau n° 7 : reports de crédits de 2022 sur 2023
+- **Titre** : Tableau n° 7 : reports de crédits de 2022 sur 2023
 
 | (en M€) | AE | CP |
 | --- | --- | --- |
 | Mission RCT | 322,3 | 121,7 |
 | › Programme 119 | 284,3 | 26,2 |
 | › Programme 122 | 38,0 | 95,5 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Les reports demandés pour le programme 119 s’élèvent à 284,3 M€ en AE et à 26,2 M€ en CP. Ce montant se situe sous le seuil des 3 % des crédits ouverts en LFI. Ils concernent le plan Marseille en grand (253 M€ en AE et 5 M€ en CP). Le versement des crédits était conditionné à la signature d’une convention de gestion qui n’a pas été conclue en 2022. Des reports sont demandés au titre de la dotation pour titres sécurisés (20 M€ en AE et CP). 10 M€ font l’objet d’une demande de report concernant le plan d’action pour l’attractivité de la Seine-Saint-Denis.
 
@@ -704,10 +690,8 @@ La Cour réitère la recommandation suivante :
 
 Le périmètre des dépenses discrétionnaires du programme 119 s’est élargi en 2022. Aux dotations d’investissement de droit commun (DETR, DPV, DSIL classique et part « projet » de la DSID) et de la DSIL exceptionnelle, sont venus s’ajouter le plan Marseille en grand et la dotation exceptionnelle d’investissement au profit de la Seine-Saint-Denis.
 
-###### Tableau n° 8 : dépenses discrétionnaires et de guichet du programme 119
-
 <!-- tableau id=p029-t415 pages=29 -->
-Tableau n° 8 : dépenses discrétionnaires et de guichet du programme 119
+- **Titre** : Tableau n° 8 : dépenses discrétionnaires et de guichet du programme 119
 
 |  | AE › 2021 | AE › 2022 | AE › 2022-2021 | CP › 2021 | CP › 2022 | CP › 2022-2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -717,9 +701,9 @@ Tableau n° 8 : dépenses discrétionnaires et de guichet du programme 119
 | Programme 119 (en %) | 100 % | 100 % |  | 100 % | 100 % |  |
 | Dépenses discrétionnaires | 48 % | 48 % | 0 % | 43 % | 44 % | 2 % |
 | Dépenses de guichet | 52 % | 52 % | 0 % | 57 % | 56 % | - 2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 S’agissant des AE, les montants respectifs de dépenses discrétionnaires et de guichet ont diminué. Cette situation s’explique, pour les dépenses discrétionnaires, par une moindre consommation de DSIL exceptionnelle (- 383 M€), qui n’est qu’en partie compensée par une forte progression de la DSIL classique, à la suite d’un abondement exceptionnel (+ 295 M€). Pour leur part, les dépenses de guichet reculent en raison de l’extinction de dispositifs relatifs à la crise sanitaire (- 294 M€) et malgré la création de dotations, consécutive aux réformes fiscales.
 
@@ -732,10 +716,8 @@ En CP, seules ont augmenté les dépenses discrétionnaires, sous l’effet de l
 
 La mission Relations avec les collectivités territoriales a donné lieu à la mise en place de mesures de soutien aux collectivités, lors de la crise sanitaire, en partie intégrées au plan de relance. En 2022, une seule mesure relative à l’inflation a concerné la mission (une dotation exceptionnelle à la collectivité territoriale de Corse).
 
-###### Tableau n° 9 : mesures de soutien, de relance et de résilience de la mission Relations avec les collectivités territoriales
-
 <!-- tableau id=p030-t227 pages=30 -->
-Tableau n° 9 : mesures de soutien, de relance et de résilience de la mission Relations avec les collectivités territoriales
+- **Titre** : Tableau n° 9 : mesures de soutien, de relance et de résilience de la mission Relations avec les collectivités territoriales
 
 | (en M€) | 2020 | 2021 | AE 2022 | 2022-2021 | 2020 | CP 2021 | CP 2022 | 2022-2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -748,9 +730,9 @@ Tableau n° 9 : mesures de soutien, de relance et de résilience de la mission R
 | Abondement "relance" de la DGD bibliothèques | 0 | 15 | 15 | 0 | 0 | 15 | 15 | 0 |
 | Mesure de résilience/liée à l’inflation |  |  | 33 | 33 |  |  | 33 | 33 |
 | Dotation exceptionnelle à la collectivité territoriale de Corse |  |  | 33 | 33 |  |  | 33 | 33 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données DGCL et DB
+- **Source** : Cour des comptes, d’après des données DGCL et DB
+<!-- /tableau -->
 
 Il ne s’agit pas des seules mesures de soutien, de relance et de résilience à destination des collectivités locales, certaines relevant des prélèvements sur recettes de l’État, des missions Plan d’urgence et Plan de relance ou encore des avances aux collectivités (cf. partie 3 de la présente note).
 
@@ -804,10 +786,8 @@ Les dotations d’investissement relèvent de dépenses discrétionnaires en ce 
 
 En 2022, la consommation d’AE relatives à ces dotations a diminué de 33 M€. Cette baisse est principalement le contrecoup de la consommation d’AE de la DSIL exceptionnelle, la quasi-totalité des 950 M€ d’AE prévues ayant été consommée en 2020 et 2021. L’extinction de la consommation des AE de la DSIL exceptionnelle n’est que partiellement compensée par la majoration exceptionnelle de la DSIL de droit commun, provenant de fonds européens.
 
-###### Tableau n° 10 : dotation de soutien à l’investissement (AE consommées)
-
 <!-- tableau id=p032-t294 pages=32 -->
-Tableau n° 10 : dotation de soutien à l’investissement (AE consommées)
+- **Titre** : Tableau n° 10 : dotation de soutien à l’investissement (AE consommées)
 
 | (en M€) | 2019 | 2020 | 2021 | 2022 | 2022-2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -817,16 +797,14 @@ Tableau n° 10 : dotation de soutien à l’investissement (AE consommées)
 | DSIL exceptionnelle | 0,0 | 571,1 | 377,4 | -5,110 | -382,5 |
 | DSID part "projets" | 180,1 | 155,7 | 150,7 | 199,8 | 49,0 |
 | Dotations à l'investissement | 1 846,6 | 2 334,1 | 2 089,9 | 2 058,6 | -31,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 À l’inverse, la consommation des crédits de paiement a progressé de 52 M€ en 2022, dont 28 M€ au titre de la DETR, 26 M€ au titre de la DSIL exceptionnelle et 24 M€ au titre de la DSID.
 
-###### Tableau n° 11 : dotations de soutien à l’investissement (CP consommés)
-
 <!-- tableau id=p032-t519 pages=32 -->
-Tableau n° 11 : dotations de soutien à l’investissement (CP consommés)
+- **Titre** : Tableau n° 11 : dotations de soutien à l’investissement (CP consommés)
 
 | (en M€) | 2019 | 2020 | 2021 | 2022 | 2022-2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -836,9 +814,9 @@ Tableau n° 11 : dotations de soutien à l’investissement (CP consommés)
 | DSIL exceptionnelle | 0,0 | 9,5 | 158,2 | 184,4 | 26,2 |
 | DSID part "projets" | 18,6 | 62,9 | 77,7 | 102,1 | 24,4 |
 | Dotations à l'investissement | 1 390,1 | 1 509,4 | 1 704,5 | 1 756,6 | 52,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^10]: 10 Annulations d’AE.
 
@@ -944,10 +922,8 @@ Mise en œuvre à compter de 2021, la réforme de la fiscalité locale se tradui
 
 L’État compense les collectivités en leur affectant de nouvelles recettes. Seule une partie d’entre elles relève de la mission Relations avec les collectivités locales. L’incidence de cette réforme dépasse le seul cadre de cette mission, la compensation par l’État étant principalement assurée par l’affectation de parts de TVA aux collectivités11.
 
-###### Tableau n° 12 : impact de la réforme de la fiscalité locale – mission RCT
-
 <!-- tableau id=p035-t407 pages=35 -->
-Tableau n° 12 : impact de la réforme de la fiscalité locale – mission RCT
+- **Titre** : Tableau n° 12 : impact de la réforme de la fiscalité locale – mission RCT
 
 | (CP consommés en M€) | 2021 | 2022 | 2022-2021 |
 | --- | --- | --- | --- |
@@ -958,9 +934,9 @@ Tableau n° 12 : impact de la réforme de la fiscalité locale – mission RCT
 | Dotation frais de gestion CVAE/CFE |  | 107 | 107 |
 | Dotation de compensation DCP (départements) |  | 52 | 52 |
 | Total | 312 | 571 | 260 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^11]: 11 Fraction de TVA EPCI (ex TH), fraction de TVA Ville de Paris (ex TH), Fraction de TVA départements (ex TFPB) et fraction de TVA départements (fonds de sauvegarde).
 
@@ -986,10 +962,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 En 2022, le niveau des crédits consommés a sensiblement progressé en AE (+ 45 M€) comme en CP (+ 69 M€).
 
-###### Tableau n° 13 : composantes des dépenses du programme 122
-
 <!-- tableau id=p037-t232 pages=37 -->
-Tableau n° 13 : composantes des dépenses du programme 122
+- **Titre** : Tableau n° 13 : composantes des dépenses du programme 122
 
 | (en M€) | AE › 2021 | AE › 2022 | AE › 2022-2021 | CP › 2021 | CP › 2022 | CP › 2022-2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1005,9 +979,9 @@ Tableau n° 13 : composantes des dépenses du programme 122
 | Dépenses de guichet | 54 % | 55 % | 1 % | 72 % | 66 % | -6 % |
 | Dépenses de fonctionnement | 1 % | 1 % | 0 % | 1 % | 1 % | 0 % |
 | Dépenses d'investissement | 0 % | 0 % | 0 % | 0 % | 0 % | 0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses du programme 122 relèvent principalement de dépenses de guichet, ces dernières étant à près de 80 % constituées de dotations à destination de la Nouvelle-Calédonie15. L’augmentation constatée en 2022 résulte principalement de la création d’une dotation exceptionnelle en faveur de la collectivité territoriale de Corse au motif du contexte d’inflation.
 
@@ -1022,10 +996,8 @@ Les dépenses discrétionnaires se limitent aux aides exceptionnelles aux collec
 
 La survenue de la tempête Alex dans les Alpes-Maritimes en octobre 2020 avait conduit dès cette année à la mobilisation des crédits de la dotation de solidarité au titre des événements climatiques (DSEC).
 
-###### Tableau n° 14 : les incidences de la tempête Alex sur les dépenses d’intervention discrétionnaires
-
 <!-- tableau id=p038-t214 pages=38 -->
-Tableau n° 14 : les incidences de la tempête Alex sur les dépenses d’intervention discrétionnaires
+- **Titre** : Tableau n° 14 : les incidences de la tempête Alex sur les dépenses d’intervention discrétionnaires
 
 | (en M€) | AE › 2020 | AE › 2021 | AE › 2022 | AE › 2022-2021 | CP › 2020 | CP › 2021 | CP › 2022 | CP › 2022-2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,9 +1006,9 @@ Tableau n° 14 : les incidences de la tempête Alex sur les dépenses d’interv
 | Fonds exceptionnel | 0,0 | 0,0 | 93,7 | 93,7 | 0,0 | 0,0 | 31,6 | 31,6 |
 | Total | 25,7 | 122,9 | 135,3 | 12,4 | 25,7 | 20,9 | 67,3 | 46,5 |
 | en % des dépenses discrétionnaires du programme 122 | NS | NS | NS |  | 39,3% | 38,4% | 75,8% |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La DSEC a fait l’objet d’une forte consommation d’AE en 2021 (120 M€), pour l’essentiel au titre de la tempête Alex (117 M€). Le calendrier de consommation des CP a subi un décalage, les travaux financés par la DSEC ayant dû être précédés par des opérations préalables. Ainsi, 19 M€ de CP avaient été reportés sur 2022. 15 M€ de CP non consommés en 2022 ont fait l’objet d’une demande de report sur 2023.
 
@@ -1343,10 +1315,8 @@ ANNEXES
 
 53
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p053-t148 pages=53 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

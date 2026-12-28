@@ -28,7 +28,6 @@ errata: []
 # BILAN DES RELATIONS FINANCIÈRES ENTRE L’ÉTAT ET LA PROTECTION SOCIALE
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # Introduction
 
@@ -83,7 +81,6 @@ Le champ de la protection sociale doit être distingué des Administrations de s
 [^4]: 4 Définition Comptes de la protection sociale, Edition 2017, DREES.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Schéma 1 : Acteurs institutionnels au sens des comptes nationaux assumant des opérations de protection sociale
 
@@ -102,7 +99,6 @@ Ils présentent les dépenses, les recettes et le solde financier des comptes de
 [^5]: 5 Les régimes obligatoires de base de sécurité sociale correspondent aux régimes listés, en vertu de l’article L.O 111-4 du code de la sécurité sociale, dans le document triennal de présentation des régimes obligatoires de base annexé au projet de loi de financement de la sécurité sociale.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Schéma 2 : Illustration des différences de champs entre comptes de la protection sociale, comptes des administrations de sécurité sociale et comptes de la sécurité sociale
 
@@ -123,12 +119,10 @@ Le document comporte trois parties :
 - la troisième partie rappelle les obligations de l’État à l’égard de la sécurité sociale, place le respect de ces obligations dans une perspective historique et précise la situation des relations État- sécurité sociale au 31 décembre 2017.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 # 1. Typologie des relations financières entre l’État et la protection social
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Les relations financières entre l’État et la protection sociale recouvrent des formes diverses, l’État étant à la fois :
 
@@ -139,7 +133,7 @@ Les garanties financières accordées par l’État à certains régimes de prot
 Hors garanties financières apportées par l’État, les flux financiers entre l’État et la protection sociale s’élèvent ainsi à 339,4 Md€ en PLF 2019.
 
 <!-- tableau id=p009-t367 pages=9 -->
-Tableau 1 : Synthèse des relations financières entre l’État et la protection sociale
+- **Titre** : Tableau 1 : Synthèse des relations financières entre l’État et la protection sociale
 
 | en M€ | Exécution 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- |
@@ -150,7 +144,7 @@ Tableau 1 : Synthèse des relations financières entre l’État et la protectio
 | Affectation d’impôts et taxes * | 181 085 | 203 400 | 238 420 |
 | TOTAL | 281 753 | 305 028 | 339 388 |
 
-* La colonne LFI 2018 correspond ici à la prévision pour 2018 sous-jacente au PLF 2019 Schéma 3 : Typologie des relations financières entre l’État et la protection sociale en PLF 2019
+- **Note** : * La colonne LFI 2018 correspond ici à la prévision pour 2018 sous-jacente au PLF 2019 Schéma 3 : Typologie des relations financières entre l’État et la protection sociale en PLF 2019
 <!-- /tableau -->
 
 ### Relations financières entre l'Etat et la protection sociale en PLF 2019 (en Mds €)
@@ -178,7 +172,6 @@ et taxes
 238,4 i. En tant qu’employeur, l’État assure son personnel au titre de certains risques sociaux et cotise aux régimes obligatoires de base de sécurité sociale au titre des autres risques
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Le montant des dépenses de titre 2 de l’État s’élèvent à 131,7 Md€ en PLF 2019 dont 55,4 Md€ au titre de ses obligations d’employeur. Le plafond d’autorisation d’emplois associé est fixé à 1 964 659 Equivalents temps plein travaillés (ETPT). De manière générale, si les fonctionnaires se voient appliquer les règles du régime général pour les prestations de la branche famille, ils relèvent d’un régime propre pour les autres risques. Selon les risques et selon le statut des personnes employées, l’État cotise à un régime de protection sociale tiers, ou bien est, en vertu des textes en vigueur, son propre assureur. Ainsi :
 
@@ -201,7 +194,6 @@ Le montant des dépenses de titre 2 de l’État s’élèvent à 131,7 Md€ en
 CNAF = caisse nationale des allocations familiales / CNAM = caisse nationale d’assurance maladie / RAFP = régime de retraite additionnelle de la fonction publique / CNAV = caisse nationale d’assurance vieillesse / IRCANTEC = institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Cas particulier des congés paternité : la Caisse nationale des allocations familiales (CNAF) supporte, en application du 7° de l’article L. 223-1 du code de la sécurité sociale, le coût du congé paternité, quel que soit le mode d’indemnisation ou de rémunération des bénéficiaires. Les employeurs publics sont donc remboursés, dans les conditions définies à l’article D. 223-1 du même code, de la rémunération qu’ils continuent de servir à leurs personnels titulaires qui ne bénéficient pas des prestations en espèces de la sécurité sociale. Les personnels concernés sont les fonctionnaires civils, titulaires et stagiaires, les magistrats, les militaires et les ouvriers sous statut d’État. Le remboursement des congés paternité à l’Etat se traduit ainsi par un flux financier de la CNAF au bénéfice de l’Etat retracé dans l’état semestriel. Le budget 2019 repose sur une évolution du titre 2 (à périmètre constant, hors contributions aux CAS « Pensions ») de 1,5 Md€ par rapport à la LFI 2018, soit 1,7 %. L’augmentation des dépenses de cotisations sociales de l’État-employeur résulte notamment de la poursuite de la mise en œuvre du protocole « Parcours professionnel, carrières et rémunérations6 » (PPCR) en 2019. Le tableau ci-après présente de façon synthétique les charges budgétaires de l’État concernant la protection sociale de ses personnels civils, militaires et ouvriers, qu’ils soient titulaires ou non titulaires d’un grade de la fonction publique de l’État. Comme le ministère en charge du budget s’y était engagé vis-à-vis du Parlement et de la Cour des comptes, la mise en œuvre du nouveau plan de comptes de l’État permet depuis 2016 d’avoir une décomposition plus précise par nature de dépense. A noter que pour les titulaires, l’assiette de cotisation se limite le plus souvent au seul traitement indiciaire. Tableau 3 : Cotisations sociales de l’État employeur (en M€)
 
@@ -238,15 +230,12 @@ Cas particulier des congés paternité : la Caisse nationale des allocations fam
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 [^6]: 6 Le protocole PPCR (mis en application à partir de 2016 pour certaines catégories) prévoit l’évolution progressive des grilles indiciaires ainsi qu’une modification de leur structure en grades et des conditions de promotions. Il met en place également un transfert primes-points avec pour objectif d’intégrer progressivement une partie des primes dans le traitement indiciaire des fonctionnaires.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 (1) Hors affiliations rétroactives L’affiliation au régime général de la sécurité sociale des Collaborateurs occasionnels du service public (COSP) de la justice a été redéfinie par les décrets n° 2015-1869 du 30 décembre 2015 et n° 2016-744 du 2 juin 2016. Les paiements réalisés en 2017 ont généré des charges à payer sur les exercices ultérieurs. La LFI 2018 a prévu, en plus du besoin identifié pour la LFI 2017, l’impact sur les cotisations d’une revalorisation tarifaire pour l’ensemble des prestataires (surcoût de 8 M€), portant à 50,8 M€ le total de la ressource destinée aux cotisations sociales des COSP. Le PLF 2019 prend en compte l’ajustement des coûts identifiés en cours de gestion 2018.
 
@@ -257,7 +246,6 @@ Cas particulier des congés paternité : la Caisse nationale des allocations fam
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 ## ii. L’État prend à sa charge le financement d’exonérations de cotisations sociales des employeurs
 
@@ -286,7 +274,6 @@ A noter toutefois que la compensation des pertes de recettes issues du pacte de 
 [^9]: 9 Le pacte de responsabilité et de solidarité comporte notamment un renforcement des exonérations générales de cotisations et une réduction des cotisations famille.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Aujourd’hui, l’État ne finance plus par crédits budgétaires que les seules exonérations ciblées de cotisations sociales. 5,6 Md€ de crédits budgétaires sont prévus en PLF 2019 au titre de cette compensation, par l’État, aux régimes obligatoires de base de sécurité sociale et à certains régimes complémentaires.
 
@@ -327,11 +314,10 @@ Aujourd’hui, l’État ne finance plus par crédits budgétaires que les seule
 | › Baisse des cotisations maladie des exploitants agricoles | 447 |  | 0 |  | 0 |
 | Exonérations ciblées de cotisations sociales compensées | 6 566 |  | 6 432 |  | 5 603 |
 
-* seule une partie de cette exonération concerne les régimes obligatoires de base de sécurité sociale (ROBSS), le périmètre est ainsi plus large que celui du même tableau publié dans l'annexe 5 du PLFSS 2019 ** versement à l'UNEDIC donc hors régimes obligatoires de base de sécurité sociale - ce versement n'apparaît pas dans le tableau de l'annexe 5 du PLFSS 2019
+- **Note** : * seule une partie de cette exonération concerne les régimes obligatoires de base de sécurité sociale (ROBSS), le périmètre est ainsi plus large que celui du même tableau publié dans l'annexe 5 du PLFSS 2019 ** versement à l'UNEDIC donc hors régimes obligatoires de base de sécurité sociale - ce versement n'apparaît pas dans le tableau de l'annexe 5 du PLFSS 2019
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Ce montant est en diminution de 13 % par rapport à la LFI 2018, en raison notamment de la suppression de plusieurs dispositifs d’exonérations ciblées dans le Projet de loi de financement de la sécurité sociale (PLFSS) pour 2019. En 2019, la transformation du Crédit d’impôt compétitivité emploi (CICE) – et du Crédit d’impôt taxe sur les salaires (CITS) – en réduction de 6 points des cotisations maladie patronales et le renforcement des allègements généraux de 4 points au niveau du SMIC, prévus dans la LFI 2018, auront pour effet d’alléger significativement du coût du travail, notamment sur les bas salaires. Ce mouvement de diminution du coût du travail a par conséquent appelé un réexamen de plusieurs dispositifs d’exonérations ciblées dans le PLFSS 2019. Les exonérations patronales au titre des contrats de formation en alternance et les exonérations au titre des contrats soutenus en faveur de l’insertion par l’activité économique (AI et ACI), devenant moins favorables en 2019 que le droit commun, sont supprimées (sauf pour les employeurs publics). Les exonérations au titre des travailleurs occasionnels demandeurs d’emploi, dites TO-DE, sont également supprimées. Les exonérations en outre-mer dites LODEOM et les exonérations bénéficiant aux entreprises et associations employant des aides à domicile chez des personnes fragiles sont refondues pour tenir compte de la perte du CICE pour ces secteurs. Les mesures ciblées sur certains publics concentrent la moitié de la dépense :
 
@@ -409,14 +395,13 @@ Montants compensation crédits budgétaires
 Précision méthodologique : le périmètre retenu ici est celui des compensations aux régimes obligatoires de base de sécurité sociale (ROBSS) ainsi qu’aux régimes complémentaires protection sociale (UNEDIC et régimes obligatoires de retraites complémentaires).
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 ## iii. L’État finance des prestations de protection sociale
 
 33,6 Md€ de crédits budgétaires sont prévus en PLF 2019 au titre des prestations de protection sociale financées par l’État et opérées par des organismes de sécurité sociale. Ce montant est en diminution de 1,0 % par rapport à la LFI 2018. Alors que les revalorisations de l’Allocation aux adultes handicapés (AAH) et de la Prime d’activité conduisent à augmenter significativement les crédits de la mission « Solidarité, insertion et égalité des chances »,  ceux de la mission « Cohésion des territoires » sont en diminution en raison de la réforme des Aides personnelles au logement (APL) dite de « contemporanéisation des bases ressources ». Par ailleurs, le financement de la prise en charge des tickets modérateurs et des forfaits journaliers hospitaliers des personnes écrouées a été transféré au régime général en LFI 2018.
 
 <!-- tableau id=p016-t252 pages=16 -->
-Tableau 5 : Contributions budgétaires de l’État au financement des prestations de protection sociale (en M€)
+- **Titre** : Tableau 5 : Contributions budgétaires de l’État au financement des prestations de protection sociale (en M€)
 
 | Pgm |  | Dispositif |  | Exécution › 2017 |  | LFI › 2018 |  | PLF › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,14 +442,13 @@ Tableau 5 : Contributions budgétaires de l’État au financement des prestatio
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ## iv. L’Etat accorde des subventions à certains régimes de sécurité sociale
 
 Les subventions budgétaires aux régimes de protection sociale ou aux organismes participant à leur financement s’élèvent à 6,4 Md€ en PLF 2019. Il s’agit principalement des subventions versées par l’État à des régimes spéciaux de retraite. Chaque régime spécial fait l’objet d’une description détaillée dans les projets annuels de performance de la mission « Régimes sociaux et de retraite » et « Ecologie, développement et mobilité durables » du PLF.
 
 <!-- tableau id=p017-t200 pages=17 -->
-Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€)
+- **Titre** : Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€)
 
 | Organismes | Programmes | Exécution 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -495,7 +479,6 @@ Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ## v. Les organismes de sécurité sociale perçoivent le produit d’impôts et taxes
 
@@ -506,7 +489,6 @@ Cette nouvelle augmentation des recettes fiscales affectées aux organismes de s
 Schéma 6 : Répartition des impôts et taxes par organismes de protection sociale
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ## vi. L’Etat apporte des garanties financières à certains régimes de protection sociale
 
@@ -524,15 +506,12 @@ Il faut toutefois noter que la plupart des engagements ne génèrent pas de dép
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 # 2. Les dépenses de protection sociale dans le budget de l’État
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Hors dépenses de personnel des différents programmes et hors CAS « Pensions », 45,6 Md€ de crédits du projet de loi de finances pour 2019 sont dédiés au financement de la protection sociale.
 
@@ -566,14 +545,13 @@ Avec la transformation du Crédit d’impôt compétitivité emploi (CICE) en r�
 [^10]: 10 Les exonérations dans le secteur des services à la personne concernent trois dispositifs : l’aide à domicile employée par une association ou une entreprise auprès d'une personne fragile (prestataire), l’aide à domicile employée par un particulier fragile (emploi direct ou mandataire) et la déduction forfaitaire pour les particuliers employeurs. 11 Notamment Allocation de solidarité spécifique (ASS), Allocation équivalent retraite (AER), Allocation de professionnalisation et de solidarité (APS), Allocation de fin de droits (AFD).
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 - conformément à l’article 49 de la LFI 2017 et son décret d’application (décret 2017-826 du 5 mai
 
 2017), les entrées en ATA sont arrêtées depuis le 1er septembre 2017.
 
 <!-- tableau id=p024-t224 pages=24 -->
-Tableau 9 : Crédits de la mission Travail et emploi dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 9 : Crédits de la mission Travail et emploi dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2017 | LFI 2018 | PLF 2018 |
 | --- | --- | --- | --- | --- |
@@ -608,14 +586,13 @@ La poursuite de la montée en charge de la prime d’activité et la revalorisat
 LFI 2018, tient notamment compte de l’évolution dynamique du nombre de foyers bénéficiaires, de l’effet en année pleine de la revalorisation exceptionnelle de 20 € de son montant forfaitaire – intervenue à compter du 1er août 2018 –, ainsi que de l’évolution des bonifications en 2019. Cette augmentation est cependant modérée par l’effet en année pleine de l’abaissement de la pente d’abattement de 62 % à 61 % (entré en vigueur au 1er août 2018) ;
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 - à l’inverse, les crédits prévus au titre des « Autres dispositifs de solidarité » poursuivent leur baisse (RSA Jeunes) ou se stabilisent (prime de Noël).
 
 A partir de 2019, les relations entre l’Etat et la sécurité sociale pourront aussi être affectées par la dynamique de la dépense de revenu de solidarité active (RSA) en Guyane et à Mayotte, ces dépenses d’allocation étant recentralisées à partir du 1er janvier prochain. Le niveau de budgétisation initiale prévue pour cette dépense (170 M€) correspond au tendanciel prévisionnel pour 2019 majoré des frais de gestion.
 
 <!-- tableau id=p025-t202 pages=25 -->
-Tableau 10 : Crédits de la mission Solidarité, insertion et égalité des chances dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 10 : Crédits de la mission Solidarité, insertion et égalité des chances dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -635,7 +612,7 @@ Pour tenir compte de la transformation du CICE en réduction de cotisations mala
 A noter également que le montant inscrit au titre de la protection sociale à Saint-Pierre-et-Miquelon correspond à la prise en charge de l’allocation de solidarité aux personnes âgées servie dans cette collectivité.
 
 <!-- tableau id=p025-t553 pages=25 -->
-Tableau 11 : Crédits de la mission Outre-Mer dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 11 : Crédits de la mission Outre-Mer dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -648,14 +625,13 @@ Tableau 11 : Crédits de la mission Outre-Mer dédiés au financement de la prot
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ## v. Mission « Agriculture, alimentation, forêt et affaires rurales»
 
 Les crédits consacrés à la protection sociale au sein de la mission « Agriculture, alimentation, forêt et affaires rurales » sont en baisse du fait de la suppression en PLFSS 2019 de l’exonération totale des cotisations de sécurité sociale patronales pour les travailleurs occasionnels-demandeurs d’emplois (TO-DE). La somme de 60 M€ prévue en PLF 2019 pour ce dispositif doit servir à payer les exonérations au titre du quatrième trimestre 2018. En outre, la baisse des cotisations maladie des exploitants agricoles, temporairement compensée par crédits budgétaires de la mission en 2017, ne l’est plus depuis 2018.
 
 <!-- tableau id=p026-t214 pages=26 -->
-Tableau 12 : Crédits de la mission Agriculture, alimentation, forêt et affaires rurales dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 12 : Crédits de la mission Agriculture, alimentation, forêt et affaires rurales dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -670,10 +646,9 @@ Tableau 12 : Crédits de la mission Agriculture, alimentation, forêt et affaire
 Les Aides personnelles au logement (APL), qui constituent le principal poste budgétaire de la politique du logement, sont ciblées sur les ménages aux ressources les plus modestes. Elles ont pour objet de réduire le reste à charge des dépenses de logement, que ces ménages soient locataires ou accédant à la propriété. Ces prestations devraient s’élever en 2019 à 16,0 Md€ au total, dont 13,1 Md€ à la charge du budget de l’État, en baisse de près de 1,15 Md€ par rapport au montant de LFI 2018. Les APL, qui sont versées par les Caisses d’allocations familiales (CAF) et les caisses de mutualité sociale agricole, sont désormais intégralement financées par l’Etat via le Fonds national d’aide au logement (FNAL), la branche famille ne participant plus au financement de ces dépenses depuis 2016. En 2019, les crédits de l’Etat représenteront 82 % des financements du FNAL, le reste étant principalement assuré par des cotisations employeurs. La baisse des crédits Etat en 2019 tient notamment compte de la réforme dite de « contemporanéisation des ressources » qui vise à calculer et verser les APL sur la base des revenus contemporains, en lieu et place des données fiscales ayant deux ans d’ancienneté. Cette actualisation des ressources prises en compte pour calculer les APL permettra de déterminer de façon plus juste le montant d’aide à verser au bénéficiaire, en s’adaptant de manière réactive – tous les trimestres – à l’évolution de ses ressources. Elle se fera de manière automatique en s’appuyant sur les informations relatives aux salaires et aux revenus de remplacement issus des déclarations sociales nominatives et des systèmes d'information spécifiques mise en place dans le cadre du prélèvement à la source de l'impôt sur le revenu. Cette réforme permettra de réaliser en 2019 une économie de 0,9 Md€. Le niveau des dépenses relatif aux APL inscrit dans le PLF 2019 est également lié à l'effet en année pleine des mesures de la LFI pour 2018. Il tient enfin compte d’une revalorisation des paramètres des aides personnelles au logement, fixée à 0,3 % pour 2019 et 2020. Par ailleurs, les crédits relatifs aux APL sont rehaussés de 105 M€ afin de compenser les moindres cotisations versées par les employeurs au FNAL, qui résultent du relèvement du seuil d’assujettissement des employeurs à cette cotisation, prévue dans le projet de loi PACTE. Le dispositif d’exonération pour les zones franches urbaines est fermé depuis le 31 décembre 2014. Il ne fait plus l’objet de nouvelles entrées depuis lors, et s’éteint progressivement pour les entreprises bénéficiant des exonérations à cette date, donnant lieu à une diminution graduelle du montant des compensations versées par l’État aux régimes de sécurité sociale.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t098 pages=27 -->
-Tableau 13 : Crédits de la  mission Cohésion des territoires dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 13 : Crédits de la  mission Cohésion des territoires dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -709,7 +684,6 @@ La subvention budgétaire de l'Etat au régime complémentaire obligatoire (RCO)
 [^12]: 12 Le décret n° 2010-1009 du 30 août 2010 portant organisation administrative et financière de l'Etablissement national des invalides de la marine ne prévoit pas d’obligation d’équilibrer la branche vieillesse de l’ENIM par une subvention de l’État. L’article 13 du décret indique que les recettes de l’établissement comprennent notamment les subventions et concours de l’État. Le décret du 27 novembre 1946 portant organisation de la sécurité sociale dans les mines ne prévoit pas non plus d’obligation explicite d’équilibrer la branche vieillesse de la CANSSM par une subvention de l’Etat. L’article 99 du décret indique que les ressources du régime sont constituées notamment « d’une subvention du budget de l’Etat » parmi un ensemble d’autres ressources où figurent également les produits de compensation démographique, les produits de cession du patrimoine immobilier du régime des mines et même « tous produits et contributions prévus par des dispositions législatives ou réglementaires.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 viii. Autres missions participant au financement de la protection sociale 840 M€ de crédits budgétaires sont prévus en PLF 2019 sur 9 autres missions afin de financer des prestations de protection sociale, des compensations d’exonérations de cotisations sociales ou des subventions à des régimes spéciaux. Pour la mission « Ecologie, Développement et Mobilité durables », l’importante augmentation des exonérations de cotisations d'allocations familiales des entreprises d'armement maritimes et des exonérations de cotisations sociales chômage pour les marins entre l’exécution 2017 et la LFI 2018 est une conséquence de l’extension du périmètre de ces exonérations. En juin 2016, la loi économie bleue avait prévu d’élargir le périmètre des exonérations de cotisations aux marins français travaillant sur les navires de fret et de services quand auparavant seuls les marins travaillant sur des navires de passagers bénéficiaient de ces exonérations. Cependant, ce régime n’a jamais été validé par la Commission européenne, et l’exécution 2017 n’intègre donc pas cette mesure d’élargissement. A compter de 2018, afin de rendre cette mesure compatible avec le droit européen, il a été proposé à la Commission européenne d’élargir ces exonérations à l’ensemble des marins battants pavillons communautaire, et non plus seulement aux marins battants pavillons français. Tableau 15 : Crédits des autres missions dédiés au financement de la protection sociale (en M€)
 
@@ -745,12 +719,10 @@ viii. Autres missions participant au financement de la protection sociale 840 M�
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 # 3. Equilibre financier des relations entre l’État et la sécurité sociale
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 i. Le principe de compensation Le IV de l’article LO 111-3 du code de la sécurité sociale précise que seules des lois de financement de la sécurité sociale peuvent créer ou modifier, sans compensation, des mesures de réduction, d'abattement ou d'exonération relatives à des cotisations ou à des contributions affectées à la sécurité sociale. Cette disposition implique en pratique que les lois de financement de la sécurité sociale récapitulent les nouvelles mesures d’exonération ou d’abattement intervenues en cours d’année et qu’elles prévoient explicitement de ne pas les compenser, afin de tenir compte de leur incidence sur les conditions de l’équilibre financier de la sécurité sociale. En outre, la loi Veil de 1994 a prévu un principe de compensation dit de « compensation intégrale » des pertes de recettes ou de transferts de charges entre l’État et la sécurité sociale. Aujourd’hui codifié à l’article L. 131-7 du code de la sécurité sociale, ce principe consiste en une compensation à l’euro près, année par année, des pertes. Il s’applique depuis 1994 aux pertes de recettes de la sécurité sociale résultant d’une réduction ou exonération de cotisations et, depuis 2004, aux pertes de recettes résultant d’une réduction ou exonération de contributions sociales, ou d’une réduction ou abattement de l’assiette de cotisations ou contributions sociales. Ce principe concerne, également depuis 2004, les transferts de charges entre l’État et la sécurité sociale et s’applique de manière réciproque – il vaut aussi bien pour les charges transférées de l’État vers la sécurité sociale que pour celles transférées de la sécurité sociale vers l’État –. Toutefois, le principe de « compensation intégrale » étant de niveau législatif, le législateur peut y déroger  dès lors qu’il le prévoit explicitement dans la loi. Le législateur a ainsi instauré à plusieurs reprises des compensations dites pour « solde de tout compte » par dérogation à l’article L. 131-7 du code de la sécurité sociale (cf. encadré). Dans les faits, le principe de compensation intégrale ne concerne aujourd’hui plus que les dispositifs d’exonérations ciblées de cotisations sociales.
 
@@ -759,7 +731,6 @@ Deux exemples de dérogation au principe posé par l’article L. 131-7 : Les r�
 [^13]: 13 La compensation des pertes de recettes pour la sécurité sociale résultant de la transformation du CICE en réduction de cotisations maladie et le renforcement des allègements généraux, prévus dans la LFI 2018 pour 2019, s’est également faite selon ce principe.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 ii. Présentation de l’état semestriel L’état semestriel compare, d’une part, le coût supporté par les régimes obligatoires de base de sécurité sociale au titre des mesures faisant l’objet d’une compensation, et d’autre part, les financements mobilisés par l’État pour la couverture de ce coût.
 
@@ -790,7 +761,6 @@ Source : Annexes « Bilan des relations financières entre l’État et la prote
 [^14]: 14 Il intègre notamment les coûts et les versements des régimes complémentaires, qui ne sont pas inclus dans le périmètre de l’état semestriel
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 La dette de l’Etat au 31 décembre 2017, actualisée au 30 juin 2018, s’établit à 650 M€, soit une hausse de 279 M€ par rapport au 31 décembre 2016. Le niveau de dégradation de la dette correspond à celui observé lors de l’exercice précédent où la dette était passée de 59 M€ à 371 M€. En 2017, les 279 M€ de dette supplémentaires sont en grande partie imputables à la montée en charge, plus rapide qu’anticipée dans les prévisions des organismes de sécurité sociale et la budgétisation initiale, de la Prime d’activité et de l’Aide aux chômeurs créateurs repreneurs d’entreprises (ACCRE). Dans un contexte où les flux retracés dans l’Etat semestriel ont cru de plus de 33 % en passant de 33 Md€ à 44 Md€ entre 2015 et 2017, le pilotage des relations financières Etat-sécurité sociale continue d’apparaître satisfaisant.
 
@@ -809,10 +779,9 @@ Les versements effectués au titre des années antérieures n’ont ainsi pas é
 - le solde du dispositif « entreprises implantées dans les DOM » est corrigé de +0,4 M€. Les montants retracés dans le tableau ci-dessous correspondent aux montants présentés dans l’état semestriel publiés dans l’annexe 6 du PLFSS 2019.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 <!-- tableau id=p034-t107 pages=34-36 -->
-Tableau 16 : Etat semestriel par dispositif actualisé au 30 juin 2018 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2017
+- **Titre** : Tableau 16 : Etat semestriel par dispositif actualisé au 30 juin 2018 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2017
 
 | DISPOSITIFS | P r o g r a m m e s | Situation nette au 31/12/2016 actualisée au 30/06/2017 (a) | Versements pour 2016 et antérieurs effectués entre le 1 janvier et le 31 décembre 2017 (b) | Coût total de la mesure en 2017 › [c] | Versements de l'Etat pour 2017 comptabilisés entre le 1er janvier et le 31 décembre 2017 (d) | Situation nette au 31 décembre 2017 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2018 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -938,31 +907,27 @@ Tableau 16 : Etat semestriel par dispositif actualisé au 30 juin 2018 des somme
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Note de lecture : un montant positif correspond à une dette de l’Etat vis-à-vis des organismes de sécurité sociale, un montant négatif à une
 
 créance.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 ## v. Rénovation des relations financières entre l’Etat et la sécurité sociale
 
 Partant du constat de la complexification croissante des relations financières entre l’Etat et la sécurité sociale et du retour à l’équilibre des comptes sociaux, alors que le budget de l’Etat enregistre encore des déficits significatifs, les lois financières pour 2019 entament un mouvement de simplification des relations financières entre l’Etat et la sécurité sociale et instaurent une solidarité financière entre les deux sphères. Sur la base du rapport du Gouvernement prévu par l’article 27 de la loi de programmation des finances publiques (LPFP) 2018-2022, il est prévu que les pertes de recettes liées à la réduction des prélèvements obligatoires, aux mesures de réduction ou de suppression de cotisations sociales, ou bien à celles diminuant les recettes fiscales affectées à la sécurité sociale, ne seront désormais plus systématiquement compensées. Le retour de la sécurité sociale à un équilibre durable permet ainsi d’envisager un mécanisme de minoration de la fraction de TVA affectée à la sécurité sociale à compter de 2020 à hauteur de 1,5 Md€ en 2020, puis de 3,5 Md€ en 2021 et 5 Md€ en 2022. Ces nouvelles règles garantissent l’équilibre durable de la sécurité sociale, la poursuite de la trajectoire financière de désendettement des régimes sociaux et leur contribution à l’équilibre des finances publiques.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 # Annexes
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 # Annexe 1 : Liste et rendement des prélèvements fiscaux bénéficiant aux organismes de protection sociale
 
 <!-- tableau id=p039-t128 pages=39-41 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | Taxe | Référence juridique › Art L136-1 à L136-8 du Code | Organismes bénéficiaires › CNAF, FSV, régimes obligatoires d'assurance | Exécution 2017 (brute) | Prévision d'exécution 2018 (brute) | Prévision d'exécution 2019 (brute) |
 | --- | --- | --- | --- | --- | --- |
@@ -1036,20 +1001,15 @@ En millions d’euros
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 # Annexe 2 : Principaux flux financiers entre l’État et les organismes de protection sociale
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
-
-# Annexe 3 : Etat semestriel par régime actualisé au 30 juin 2018 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2017
 
 <!-- tableau id=p043-t136 pages=43 -->
-Annexe 3 : Etat semestriel par régime actualisé au 30 juin 2018 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2017
+- **Titre** : Annexe 3 : Etat semestriel par régime actualisé au 30 juin 2018 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2017
 
 | NOM DU REGIME | r o g r a m m e | Situation nette au 31/12/2016 actualisée au 30/06/2017 (a) | Versements pour 2016 et antérieurs effectués entre le 1 janvier et le 31 décembre 2017 (b) | Coût total de la mesure en 2017 › [c] | Versements de l'Etat pour 2017 comptabilisés entre le 1er janvier et le 31 décembre 2017 (d) | Situation nette au 31 décembre 2017 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2018 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1080,6 +1040,6 @@ Annexe 3 : Etat semestriel par régime actualisé au 30 juin 2018 des sommes res
 | ›› CANSSM |  | -1 152 010,86 € | -930 468,71 € | 5 356 458,02 € | 5 808 855,43 € | -673 939,56 € | 0,00 € | -673 939,56 € |
 | ›› AUTRES REGIMES |  | 208 194 691,85 € | 16 534 454,11 € | 5 351 075 902,89 € | 5 310 219 123,80 € | 232 517 016,83 € | 28 811 401,31 € | 261 328 418,14 € |
 | TOTAL GENERAL |  | 332 034 385,51 € | 276 028 537,87 € | 44 350 669 230,01 € | 43 785 313 127,72 € | 621 361 949,93 € | 28 811 401,31 € | 650 173 351,24 € |
-<!-- /tableau -->
 
-Note de lecture : un montant positif correspond à une dette de l’Etat vis-à-vis des organismes de sécurité sociale, un montant négatif à une créance.
+- **Lecture** : un montant positif correspond à une dette de l’Etat vis-à-vis des organismes de sécurité sociale, un montant négatif à une créance.
+<!-- /tableau -->

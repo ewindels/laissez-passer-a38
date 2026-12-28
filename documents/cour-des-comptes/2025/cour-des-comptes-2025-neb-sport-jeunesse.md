@@ -179,10 +179,8 @@ Les crédits de personnel (titre 2) supportés par la mission Sport, jeunesse et
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2025 à périmètre courant
-
 <!-- tableau id=p012-t136 pages=12 -->
-Tableau n° 1 :  crédits ouverts en LFI pour 2025 à périmètre courant
+- **Titre** : Tableau n° 1 :  crédits ouverts en LFI pour 2025 à périmètre courant
 
 | En M€ | AE | Évolution LFI2024/LFI2025 | CP | Évolution LFI2024/LFI2025 |
 | --- | --- | --- | --- | --- |
@@ -191,9 +189,9 @@ Tableau n° 1 :  crédits ouverts en LFI pour 2025 à périmètre courant
 | Programme 350 | 3,25 | -92,42 % | 48,21 | -63,93 % |
 | Programme 385 | 20,00 | / | 9,20 | / |
 | Mission | 1 566,01 | -8,90 % | 1 498,66 | -17,19 % |
-<!-- /tableau -->
 
-Source : lois de finances initiales 2024 et 2025
+- **Source** : lois de finances initiales 2024 et 2025
+<!-- /tableau -->
 
 ##### Mission Sport, jeunesse et vie associative
 
@@ -269,10 +267,8 @@ Source : Cour des comptes
 
 ### I - La programmation initiale
 
-###### Tableau n° 2 : évolution des CP entre les LFI 2024 et 2025 (en M€)
-
 <!-- tableau id=p015-t327 pages=15 -->
-Tableau n° 2 :  évolution des CP entre les LFI 2024 et 2025 (en M€)
+- **Titre** : Tableau n° 2 :  évolution des CP entre les LFI 2024 et 2025 (en M€)
 
 | Mission | LFI 2024 | Mesures de périmètre et d e transfert | Tendanciel | Mesures nouvelles | Economies structurelles | LFI 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -283,9 +279,9 @@ Tableau n° 2 :  évolution des CP entre les LFI 2024 et 2025 (en M€)
 | P 350 | 133,65 | 0 | -85,44 | 0 | 0 | 48,21 |
 | P 385 |  |  |  | 9,20 |  | 9,20 |
 | Total | 1 809,79 | -0,01 | -129,15 | -57 | -124,98 | 1 498,66 |
-<!-- /tableau -->
 
-Source : lois de finances initiales, secrétariat général (SG) du ministère
+- **Source** : lois de finances initiales, secrétariat général (SG) du ministère
+<!-- /tableau -->
 
 Les crédits prévus dans le PLF 2025 avaient été évalués à 1,64 Md€ en AE et 1,58 Md€ en CP, ce qui correspondait à une diminution de 5 % en AE et de 13 % en CP par rapport à la LFI 2024, en cohérence avec la fin des jeux olympiques et paralympiques de 2024 et des dépenses exceptionnelles qui y étaient liées. Pour mémoire, les crédits votés en LFI 2024 étaient en augmentation de 7,65 % en AE et en CP pour le programme 163 – Jeunesse et vie associative et de 29 % en AE et 10,7 % en CP pour le programme 219 – Sport par rapport à la LFI 2023.
 
@@ -552,10 +548,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 ###### 1 - L’exécution des crédits relatifs aux services votés
 
-###### Tableau n° 3 : les crédits relatifs aux services votés (en M€)
-
 <!-- tableau id=p025-t259 pages=25 -->
-Tableau n° 3 :  les crédits relatifs aux services votés (en M€)
+- **Titre** : Tableau n° 3 :  les crédits relatifs aux services votés (en M€)
 
 |  | Programme 163 › AE | Programme 163 › CP | Programme 219 › AE | Programme 219 › CP | Programme 350 › AE | Programme 350 › CP | Programme 385 › AE | Programme 385 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -563,18 +557,16 @@ Tableau n° 3 :  les crédits relatifs aux services votés (en M€)
 | Crédits rendus disponibles (25 %) | 225,27 | 225,27 | 193,78 | 193,77 | 10,73 | 33,41 |  |  | 429,77 | 452,45 |
 | Crédits consommés au 14/02/25 | 132,04 | 127,8 | 6,54 | 8,35 | 0 | 0 |  |  | 138,58 | 136,16 |
 | Taux de consommation des crédits relatifs aux services votés | 58,6 % | 56,7 % | 3,4 % | 4,3 % | 0 % | 0 % |  |  | 32,2 % | 30,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DAF
+- **Source** : Cour des comptes d’après les données DAF
+<!-- /tableau -->
 
 Le décret n°2024-1253 du 30 décembre 2024 reconduit les crédits de la LFI 2024 pour les services votés en 2025. Ces crédits ont été plafonnés par l’arrêté du 30 décembre 2024 relatif à la gestion budgétaire pendant la période de mise en œuvre de la loi n°2024-1188 du 20 décembre 2024 spéciale, à hauteur de 25 % en AE et en CP.
 
 À la promulgation de la LFI 2025, le 14 février 2025, le taux d’exécution de la mission s’élevait à 32,2 % en AE et 30,1 % en CP. Il est variable selon les programmes, à l’exception du programme 350 – Jeux olympiques et paralympiques 2024, pour lequel aucun crédit n’a été exécuté pendant la période des services votés, et du programme 385 – Jeux olympiques et paralympiques d’hiver 2030, qui n’entrait pas dans le champ des services votés.
 
-###### Tableau n° 4 : rythme de consommation des CP février 2024/février 2025 et juin 2024/juin 2025
-
 <!-- tableau id=p025-t560 pages=25 -->
-Tableau n° 4 :  rythme de consommation des CP février 2024/février 2025 et juin 2024/juin 2025
+- **Titre** : Tableau n° 4 :  rythme de consommation des CP février 2024/février 2025 et juin 2024/juin 2025
 
 |  | CP › Février 2024 | CP › Février 2025 | CP › Var. février 24/25 | CP › Juin 2024 | CP › Juin 2025 | CP › Var. juin 24/25 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -582,9 +574,9 @@ Tableau n° 4 :  rythme de consommation des CP février 2024/février 2025 et ju
 | › Programme 219 | 13 % | 10 % | -3 pt | 41 % | 45 % | \+4 pt |
 | › Programme 350 | 22 % | 0 % | -22 pt | 76 % | 93 %15 | \+24 pt |
 | Total | 21 % | 14 % | -7 pt | 55 % | 53 % | -2 pt |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de Chorus
+- **Source** : Cour des comptes d’après les données de Chorus
+<!-- /tableau -->
 
 [^15]: 15 Le rythme de consommation du programme 350 – Jeux olympiques et paralympiques 2024 en juin 2025 est calculé sur la base de l’exécution de novembre 2025 (17,26 M€ en CP) correspondant à la subvention 2025 versée par l’État à la SOLIDEO, avant le rétablissement de crédits intervenu en décembre 2025 à l’origine du solde négatif (-12,19 M€ en CP) du programme 350 en fin de gestion.
 
@@ -595,10 +587,8 @@ La période des services votés a duré six semaines et s’est traduite par un 
 
 ###### 2 - L’exécution de la dépense entre 2024 et 2025
 
-###### Tableau n° 5 : des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p026-t304 pages=26 -->
-Tableau n° 5 :  des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 5 :  des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ | Programme 163 › AE | Programme 163 › CP | Programme 219 › AE | Programme 219 › CP | Programme 350 › AE | Programme 350 › CP | Programme 385 › AE | Programme 385 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -634,9 +624,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de consommation des crédits disponibles (s)/(r) | 97,7 % | 97,9 % | 98,9 % | 99,3 % | / | / | 92,7 % | 90,8 % | 96,1 % | 97,2 % |
 | › Taux de consommation des crédits LFI (s)/(a) | 96,9 % | 98,3 % | 74,7 % | 87,8 % | / | / | 95,5 % | 96,7 % | 85,2 % | 90,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus, CBCM et DAF
+- **Source** : Cour des comptes d’après les données Chorus, CBCM et DAF
+<!-- /tableau -->
 
 1 333,48 M€ en AE et 1 350,89 M€ en CP ont été consommés par la mission, soit un taux de consommation de 96,1 % des AE et de 97,2 % des CP disponibles16 et de 85,2 % des AE et 90,1 % des CP ouverts en LFI17. La totalité des crédits mis en réserve a été consommée (dégels et annulations).
 
@@ -913,10 +903,8 @@ Les dépenses de fonctionnement du titre 3 s’élèvent à 687,1 M€ en CP et 
 
 Seules sont examinées ici les dépenses de fonctionnement de la catégorie 31. Les dépenses de fonctionnement relevant de la catégorie 32 relative aux subventions pour charges de service public (SCSP) sont abordées dans la partie relative aux opérateurs (cf. Chapitre III).
 
-###### Tableau n° 6 : évolution des dépenses de fonctionnement en CP (en M€)
-
 <!-- tableau id=p033-t265 pages=33 -->
-Tableau n° 6 :  évolution des dépenses de fonctionnement en CP (en M€)
+- **Titre** : Tableau n° 6 :  évolution des dépenses de fonctionnement en CP (en M€)
 
 | Mission | 2021 | 2022 | 2023 | 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -925,9 +913,9 @@ Tableau n° 6 :  évolution des dépenses de fonctionnement en CP (en M€)
 | P 350 |  |  |  | 0,1 | 0 | 0,1 |
 | P 385 |  |  |  |  |  |  |
 | Total | 46,1 | 75,0 | 113,2 | 143,3 | 63,9 | 82,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DAF, RPROG et Chorus
+- **Source** : Cour des comptes à partir des données DAF, RPROG et Chorus
+<!-- /tableau -->
 
 Les dépenses de fonctionnement de la catégorie 31 représentent 82,5 M€ en CP en 2025, soit 6,1 % des crédits consommés de la mission. Elles diminuent de 42,4 % par rapport à 2024 (- 60,7 M€), en raison principalement de la mise en extinction du dispositif SNU, porté par le programme 163 – Jeunesse et vie associative, à compter de l’été 2025 (- 49,3 M€).
 
@@ -946,10 +934,8 @@ Les dépenses d’intervention ont connu entre 2017 et 2022 une hausse réguliè
 
 La ventilation par programme par le secrétariat général a évolué de dépenses « de guichet » à « discrétionnaires » concernant le programme 350 – Jeux olympiques et paralympiques 2024 à compter de 2024. De la même manière, si aucune dépense de guichet n’était jusqu’ici répertoriée par le responsable du programme 163 – Jeunesse et vie associative, une distinction entre les deux types de dépense est désormais opérée22.
 
-###### Tableau n° 7 : évolution des dépenses d’intervention (en M€ et CP)
-
 <!-- tableau id=p034-t305 pages=34 -->
-Tableau n° 7 :  évolution des dépenses d’intervention (en M€ et CP)
+- **Titre** : Tableau n° 7 :  évolution des dépenses d’intervention (en M€ et CP)
 
 | Mission | 2020 | 2021 | 2022 | 2023 | 2024 | LFI 2025 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,9 +950,9 @@ Tableau n° 7 :  évolution des dépenses d’intervention (en M€ et CP)
 | dont programme 350 | 0 | 0 | 0 | 0 | 107,9 | 36 | -18,6 |
 | dont programme 385 |  |  |  |  |  | 2 | 2 |
 | Total | 543,7 | 894,7 | 965,8 | 913,6 | 750,3 | 611,1 | 512,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DAF
+- **Source** : Cour des comptes à partir des données DAF
+<!-- /tableau -->
 
 Les dépenses d’intervention du programme 163 – Jeunesse et vie associative s’élèvent à 222,8 M€ en CP contre 233,4 M€ en 2024 (- 10,6 M€ soit -4,5 %). Cette diminution s’explique principalement par la baisse de la subvention versée au FONJEP (- 7,2 M€) du fait de l’extinction du dispositif « FONJEP Jeunes » initié dans le cadre du plan de relance, la diminution des crédits consommés au titre de l’animation de la vie associative (- 4 M€), et au titre du dispositif « Colos apprenantes » (- 2,6 M€). Cette baisse est atténuée par l’augmentation des crédits consommés au titre du dispositif « mentorat » (+ 5,6 M€). Les dépenses d’intervention de ce programme sont pour l’essentiel des subventions directes (FDVA, FONJEP, etc.) de soutien à la structuration du projet associatif ou d’autres subventions dans le cadre de partenariats stables dans la durée (Erasmus+, l'Office franco-allemand pour la Jeunesse, etc.). Les dépenses discrétionnaires représentent 84 % des dépenses d’intervention en CP soit 186,9 M€. En 2025, 73 % des CP consommés concernaient quatre dispositifs du
 
@@ -997,10 +983,8 @@ Elles sont réparties entre le programme 219 – Sport (6,28 M€), le programme
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 8 : dépenses d’investissement et d’opérations financières (en M€)
-
 <!-- tableau id=p036-t136 pages=36 -->
-Tableau n° 8 :  dépenses d’investissement et d’opérations financières (en M€)
+- **Titre** : Tableau n° 8 :  dépenses d’investissement et d’opérations financières (en M€)
 
 | Mission | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,9 +993,9 @@ Tableau n° 8 :  dépenses d’investissement et d’opérations financières (e
 | P 350 | 31,18 | 13,33 | 69,50 | 24,42 | 1,62 | 20,13 | 10,14 | 15,19 | 0,01 | 13,13 | 0 | 3,75 |
 | P 385 |  |  |  |  |  |  |  |  |  |  | 13,01 | 5,05 |
 | Total | 31,75 | 15,73 | 70,89 | 27,94 | 6,50 | 24,75 | 18,43 | 24,67 | 3,80 | 22,10 | 18,37 | 15,07 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DAF et RPROG
+- **Source** : Cour des comptes d’après les données DAF et RPROG
+<!-- /tableau -->
 
 Aucun crédit n’a été consommé pour le programme 163 – Jeunesse et vie associative en 2025 (0,1 M€ en 2024).
 
@@ -1043,10 +1027,8 @@ Concernant le programme 385 – Jeux olympiques et paralympiques d’hiver Alpes
 
 #### B - Les restes à payer et les AE non engagés
 
-###### Tableau n° 9 : montants des restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p037-t210 pages=37 -->
-Tableau n° 9 :  montants des restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 9 :  montants des restes à payer en fin d’exercice (en M€)
 
 | Mission | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1055,9 +1037,9 @@ Tableau n° 9 :  montants des restes à payer en fin d’exercice (en M€)
 | P 350 | 276,3 | 135,69 | 45,08 | 0 |
 | P 385 |  |  |  | 10,21 |
 | Total | 375,04 | 317,67 | 253,67 | 204,40 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données RPROG
+- **Source** : Cour des comptes d’après les données RPROG
+<!-- /tableau -->
 
 S’agissant du programme 163 – Jeunesse et vie associative, le montant des restes à payer s’élève à 5,57 M€ et se décompose de la façon suivante :
 
@@ -1094,10 +1076,8 @@ Les restes à payer du programme 385 – Jeux olympiques et paralympiques d’hi
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 10 : montants des AE non engagés (en €)
-
 <!-- tableau id=p038-t136 pages=38 -->
-Tableau n° 10 :  montants des AE non engagés (en €)
+- **Titre** : Tableau n° 10 :  montants des AE non engagés (en €)
 
 | Mission | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1106,9 +1086,9 @@ Tableau n° 10 :  montants des AE non engagés (en €)
 | P 350 | 0 | 0 | 0 | 0 | 0 | 0 |
 | P 385 |  |  |  |  |  | 0 |
 | Total | 0,01 | 0 | 0,02 | 0 | 0 | 0,56 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données RPROG
+- **Source** : Cour des comptes d’après les données RPROG
+<!-- /tableau -->
 
 Le montant de 0,56 M€, affecté et non engagé, correspond à des opérations ayant été finalisées.
 
@@ -1245,10 +1225,8 @@ En 2025, le dispositif a été redéfini avec une revalorisation du montant forf
 
 Ce dispositif a été mis en œuvre dans l’urgence en 2021, avec des résultats mitigés, notamment la sous-consommation des crédits, et un taux de recours peu élevés. Si le contexte sanitaire pouvait expliquer pour partie cette situation, la Cour constatait en 2022 et 2023 qu’en dépit d’une large sous-consommation des crédits, la budgétisation avait été reconduite dans le cadre de la LFI pour 100 M€. À compter de 2024, l’enveloppe budgétaire a été abaissée en LFI (85,4 M€), pour tenir compte de la réalité du dispositif et de la dynamique constatée sur les exercices précédents.
 
-###### Tableau n° 11 : évolution budgétaire et déploiement du Pass’Sport
-
 <!-- tableau id=p045-t610 pages=45 -->
-Tableau n° 11 :  évolution budgétaire et déploiement du Pass’Sport
+- **Titre** : Tableau n° 11 :  évolution budgétaire et déploiement du Pass’Sport
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1257,9 +1235,9 @@ Tableau n° 11 :  évolution budgétaire et déploiement du Pass’Sport
 | Nombre de bénéficiaires (en millions) | 1,03 | 1,21 | 1,32 | 1,65 | 0,44 |
 | Nombre de structures sportives concernées | 46 536 | 52 271 | 56 468 | 59 392 | 47 881 |
 | Taux de recours | Un peu moins de 20 % | 17,5 % | 22,5 % | 26 % | 16,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction des sports
+- **Source** : Cour des comptes d’après les données de la direction des sports
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
@@ -1307,19 +1285,17 @@ Comme relevé dans les NEB 2023 et 2024, la gestion budgétaire du plan 5 000 te
 
 Le plan 5 000 équipements – « Génération 2024 » a bénéficié de l’ouverture de 100 M€ de crédits en AE et en CP en LFI 2024, soit 94,5 M€ une fois la réserve de précaution appliquée. En 2025, le plan a été doté de 100 M€ en AE, soit 94,5 M€ après application de la réserve de précaution. Ces crédits ont été gelés puis annulés en LFG. Fin 2025, 41,02 M€ en AE et 2 M€ en CP avaient été exécutés.
 
-###### Tableau n° 12 : versements en faveur des plans équipements à partir du budget général (en M€)
-
 <!-- tableau id=p048-t440 pages=48 -->
-Tableau n° 12 :  versements en faveur des plans équipements à partir du budget général (en M€)
+- **Titre** : Tableau n° 12 :  versements en faveur des plans équipements à partir du budget général (en M€)
 
 |  | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plan 5000 terrains de sport | 96 | 96 | 96 | 0 | 0 | 3,88 | 0 | 0 | 192 | 99,88 |
 | Plan 5000 équipements - « Génération 2024 » |  |  |  |  | 41,02 | 0 | 0 | 2 | 41,02 | 2 |
 | Total | 96 | 96 | 96 | 0 | 41,02 | 3,88 | 0 | 2 | 233,02 | 101,88 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la direction des sports
+- **Source** : Cour des comptes d’après la direction des sports
+<!-- /tableau -->
 
 L’État a engagé la totalité des AE annoncés pour le premier plan, soit 192 M€ et partiellement ceux du second plan (41,02 M€). En 2022, la consommation de la moitié des CP du premier plan dépassait très largement les besoins de l’ANS pour faire face à ses engagements auprès des porteurs de projets. Entre 2022 et 2025, l’État a limité les versements (un peu moins de 6 M€ de CP ont été consommés pour les deux plans), car le rythme des dépenses assumées par l’agence était progressif et moindre que les crédits octroyés par l’État, bénéficiant à la trésorerie de l’opérateur. À fin 2025, l’analyse des dépenses opérées par l’ANS pour financer les deux programmes révèle un autofinancement de 44,6 M€.
 
@@ -1333,10 +1309,8 @@ LES POLITIQUES PUBLIQUES
 
 ###### 2 - Un autofinancement des plans par l’ANS
 
-###### Tableau n° 13 : financement des plans équipements sportifs par l’ANS (en M€)
-
 <!-- tableau id=p049-t162 pages=49 -->
-Tableau n° 13 :  financement des plans équipements sportifs par l’ANS (en M€)
+- **Titre** : Tableau n° 13 :  financement des plans équipements sportifs par l’ANS (en M€)
 
 | Date de lancement des plans | Plan 5 000 terrains de sport › 2022 | Plan 5 000 équipements - « Génération 2024 » › 2024 |
 | --- | --- | --- |
@@ -1349,9 +1323,9 @@ Tableau n° 13 :  financement des plans équipements sportifs par l’ANS (en M�
 | Restes à payer au 31/12/25 à la charge de l’ANS | 54,33 | 138,34 |
 | Fin prévisionnelle des plans | 2027 | 2032 |
 | Coût prévisionnel des plans | 186,05 | 163,46 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DAF
+- **Source** : Cour des comptes d’après les données DAF
+<!-- /tableau -->
 
 Le RPROG indique qu’un travail de pilotage du niveau de trésorerie de l’agence a été initié. Il sera nécessaire de le mener à terme afin de s’assurer de la capacité de l’agence à honorer ses engagements.
 
@@ -1454,18 +1428,16 @@ Après plusieurs révisions à la hausse pour tenir compte notamment de l’infl
 
 En 2025, la SOLIDEO, dans son rôle de superviseur de la maitrise d’ouvrage, a constaté en fin d’année des économies réalisées sur les ouvrages olympiques et paralympiques, ayant donné lieu, après une annulation de 22,85 M€ de CP par le décret du 25 avril 2025, à un rétablissement de crédits de 29,54 M€. Celui-ci permet de diminuer la contribution de l’État, qui s’élève à - 12,28 M€52 en 2025, ramenant le financement global de l’établissement public par l’État à 1 070,3 M€.
 
-###### Tableau n° 14 : programmation et exécution des CP du programme 350 à la SOLIDEO (en M€)
-
 <!-- tableau id=p054-t380 pages=54 -->
-Tableau n° 14 :  programmation et exécution des CP du programme 350 à la SOLIDEO (en M€)
+- **Titre** : Tableau n° 14 :  programmation et exécution des CP du programme 350 à la SOLIDEO (en M€)
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Total 2018 - 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 48 | 65,3 | 129,3 | 225,6 | 262,9 | 269,8 | 103,5 | 48,2 | 1 152,6 |
 | Exécution | 48 | 65,3 | 127,7 | 226,9 | 275,8 | 275,8 | 76 | -12,3 | 1 070,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des PAP, RAP, jaunes budgétaires et des résultats de l’exécution 2025
+- **Source** : Cour des comptes à partir des PAP, RAP, jaunes budgétaires et des résultats de l’exécution 2025
+<!-- /tableau -->
 
 La clôture du programme 350 – Jeux olympiques et paralympiques 2024 intervient dans le cadre du vote de la LFI 2026, qui ne comporte plus ce programme au sein de la mission Sport, jeunesse et vie associative. Toutefois, l’EPIC SOLIDEO, bien qu’adossé à GPA, poursuit ses missions jusqu’à sa dissolution prévue au plus tard au 31 décembre 2028, sans programme budgétaire support53.
 
@@ -1533,7 +1505,7 @@ Si la maquette de performance a été élaborée sur le modèle du programme 350
 LES POLITIQUES PUBLIQUES
 
 <!-- tableau id=p057-t069 pages=57 -->
-57
+- **Titre** : 57
 
 |  |
 | --- |
@@ -1646,10 +1618,8 @@ Les programmes 350 – Jeux olympiques et paralympiques 2024 et 385 – Jeux oly
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### Tableau n° 15 : coût budgétaire des dépenses fiscales rattachées depuis 2014 (M€)
-
 <!-- tableau id=p062-t136 pages=62 -->
-Tableau n° 15 : coût budgétaire des dépenses fiscales rattachées depuis 2014 (M€)
+- **Titre** : Tableau n° 15 : coût budgétaire des dépenses fiscales rattachées depuis 2014 (M€)
 
 | Tome II du PLF | Coût exécuté | Nb de dispositifs | Dépenses fiscales rattachées au programme 163 | Dépenses fiscales rattachées au programme 163 › Montant total (en M€) | Nb de dispositifs | Dépenses fiscales rattachées au programme 219 | Dépenses fiscales rattachées au programme 219 › Montant total (en M€) | Nb de dispositifs | Dépenses fiscales rattachées à la mission | Dépenses fiscales rattachées à la mission › Montant total (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,9 +1636,9 @@ Tableau n° 15 : coût budgétaire des dépenses fiscales rattachées depuis 201
 | 2026 | 2024 |  | 10 | 4 194 |  | 6 | 109 |  | 16 | 4 303 |
 | › 2026 | 2025 (prévision) |  | 10 | 4 514 |  | 6 | 101 |  | 16 | 4 615 |
 | Évaluation sur 10 ans (2014 – 2024) |  |  | -2 | \+1 748 |  | \+4 | \+90 |  | \+2 | \+1 838 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après annexes au PLF, Évaluation des voies et moyens (tome 2), RAP et PAP
+- **Source** : Cour des comptes d’après annexes au PLF, Évaluation des voies et moyens (tome 2), RAP et PAP
+<!-- /tableau -->
 
 Après une très forte progression en 2020 (+ 273 M€ par rapport à 2019), essentiellement liée à la dépense relative au mécénat, et une augmentation plus mesurée en 2021 (+ 27 M€), le coût des dépenses fiscales a connu de nouvelles augmentations significatives en 2022 (+ 302 M€), puis 2023 (+ 380 M€), pour s’établir à 4 303 M€ en 2024 (+ 325 M€). La prévision pour 2025 est de 4 615 M€, soit une nouvelle hausse de 7,3 % (+ 312 M€). La progression de la dépense relative aux dons des ménages est attendue à + 214 M€, tandis que celle de la dépense relative au mécénat est estimée à + 95 M€.
 
@@ -1717,10 +1687,8 @@ Le programme 163 – Jeunesse et vie associative ne compte qu’un opérateur, l
 
 En prenant en compte les taxes affectées et les différentes catégories de subventions, les dépenses destinées au financement des opérateurs de la mission se sont élevées à 951,81 M€ en 2025, un montant supérieur de 9 % à celui de 2024 (875,23 M€), en raison notamment de l’augmentation de 120 M€ du total des SCSP (essentiellement du fait de l’augmentation de 130,85 M€ la SCSP de l’ASC), la diminution des transferts (-108 M€, chiffrage incluant l’exécution « négative » de la SOLIDEO de – 18,57 M€ sur le titre 6) et l’augmentation des taxes affectées (+ 65 M€ en exécution). Les SCSP (catégorie 32) demeurent le premier poste de financement des opérateurs à 605,18 M€ en AE et 604,55 M€ en CP, soit 45 % du total des dépenses exécutées de la mission (57 % en 2024).
 
-###### Tableau n° 16 : financement des opérateurs (en CP, en M€)
-
 <!-- tableau id=p064-t600 pages=64 -->
-Tableau n° 16 : financement des opérateurs (en CP, en M€)
+- **Titre** : Tableau n° 16 : financement des opérateurs (en CP, en M€)
 
 | Mission | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1747,9 +1715,9 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DU SPORT, DE LA JEUNESSE ET 
 | Dotation en fonds propres | 0,15 | 0,29 | 1,60 | 2,59 | 2,11 | 0,19 | 0 | 0 |
 | Subvention pour charges d'investissement |  |  |  |  | 2,99 | 4,05 | 3,20 | 3,59 |
 | Total | 801,98 | 964,04 | 998,01 | 1033,01 | 1118,45 | 875,23 | 1070,98 | 951,81 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SG et RPROG * Pour les taxes affectées, les montants sont nets de frais d’assiette et de recouvrement. ** Ce montant inclut notamment 15,48 M€ de transferts issus du programme 362 – Écologie du Plan de relance et concernant le dispositif « Rénovation énergétique des équipements sportifs ».
+- **Source** : Cour des comptes d’après SG et RPROG * Pour les taxes affectées, les montants sont nets de frais d’assiette et de recouvrement. ** Ce montant inclut notamment 15,48 M€ de transferts issus du programme 362 – Écologie du Plan de relance et concernant le dispositif « Rénovation énergétique des équipements sportifs ».
+<!-- /tableau -->
 
 ###### 1 - L’Agence du service civique
 
@@ -1770,10 +1738,8 @@ En LFI 2025, les SCSP des opérateurs du programme 219 – Sport hors ANS se son
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 17 : subventions des opérateurs du programme 219 – Sport, hors ANS (en M€)
-
 <!-- tableau id=p066-t189 pages=66 -->
-Tableau n° 17 :  subventions des opérateurs du programme 219 – Sport, hors ANS (en M€)
+- **Titre** : Tableau n° 17 :  subventions des opérateurs du programme 219 – Sport, hors ANS (en M€)
 
 |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,18 +1752,16 @@ Tableau n° 17 :  subventions des opérateurs du programme 219 – Sport, hors A
 |  | masse salariale | 37,06 | 36,88 | 37,46 | 37,73 | 38,68 | 40,12 | 40,26 |
 | Total | hors masse salariale | 5,69 | 6,72 | 6,50 | 8,11 | 9,92 | 8,55 | 8,36 |
 |  | Total général | 42,75 | 43,60 | 43,96 | 45,84 | 48,61 | 48,67 | 48,62 |
-<!-- /tableau -->
 
-Source : SG du ministère. * Écoles = ENSM + ENVSN (I2N) + IFCE
+- **Source** : SG du ministère. * Écoles = ENSM + ENVSN (I2N) + IFCE
+<!-- /tableau -->
 
 Les Centres de ressources d’expertise et de performance sportive (CREPS) sont des établissements publics participant au réseau national du sport de haut niveau. Ils ne sont plus opérateurs du programme 219 – Sport mais représentent 60,40 M€ de masse salariale et 10,50 M€ de « subvention haut niveau » (hors crédits correspondant aux pôles ressources implantés dans les CREPS, qui représentent 0,97 M€), sur ce programme en 2025.
 
 ###### 4 - L’évolution des emplois des opérateurs
 
-###### Tableau n° 18 : évolution des emplois sous plafond des opérateurs (en ETPT)
-
 <!-- tableau id=p066-t513 pages=66 -->
-Tableau n° 18 :  évolution des emplois sous plafond des opérateurs (en ETPT)
+- **Titre** : Tableau n° 18 :  évolution des emplois sous plafond des opérateurs (en ETPT)
 
 |  | 2021 | 2022 | 2023 | 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1806,9 +1770,9 @@ Tableau n° 18 :  évolution des emplois sous plafond des opérateurs (en ETPT)
 | Programme 350 | 107 | 128 | 138 | 115 | 48 | 48 |
 | Programme 385 |  |  |  |  | 14 | 14 |
 | Total | 705 | 748 | 763 | 742 | 697 | 686 |
-<!-- /tableau -->
 
-Source : RAP et SG du ministère.
+- **Source** : RAP et SG du ministère.
+<!-- /tableau -->
 
 Pour le programme 163 – Jeunesse et vie associative, le plafond d’emplois de l’ASC a été maintenu à 69 ETPT en 2025 (identique depuis 2023) ; il avait connu une hausse de 17 ETPT en 2021 pour faire face à la hausse de l’objectif d’entrées en service civique. L’exécution 2025 est inférieure au plafond de 1 ETPT.
 
@@ -1836,10 +1800,8 @@ Le produit plafonné de ces deux taxes s’élevait à 214,3 M€ (après prél�
 
 ###### Tableau n° 19 : plafond et rendement des taxes affectées à l’ANS depuis 2019 (en M€)
 
-###### en valeur nette de frais de gestion et recouvrement
-
 <!-- tableau id=p067-t577 pages=67-68 -->
-en valeur nette de frais de gestion et recouvrement
+- **Titre** : en valeur nette de frais de gestion et recouvrement
 
 |  |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1940,10 +1902,8 @@ ANNEXES
 
 73
 
-##### Annexe n° 2 : suivi des recommandations au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p073-t161 pages=73 -->
-Annexe n° 2 :  suivi des recommandations au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 :  suivi des recommandations au titre de l’exécution budgétaire 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire (NEB) 2024 | Réponse de l’administration | Analyse de la Cour | Suite donnée dans la NEB 2025 |
 | --- | --- | --- | --- | --- |

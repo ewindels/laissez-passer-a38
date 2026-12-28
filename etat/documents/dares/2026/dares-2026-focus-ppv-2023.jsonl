@@ -1,14 +1,7 @@
 {"controle": "hors-vocabulaire", "tableau": "p001-t361", "tag": "composante:entreprises"}
 {"controle": "hors-vocabulaire", "tableau": "p001-t361", "tag": "composante:salaries"}
 {"controle": "nombres-isoles", "page": 2}
-{"controle": "pied-de-tableau-hors-bloc", "tableau": "p001-t361"}
-{"controle": "pied-de-tableau-hors-bloc", "tableau": "p002-t278"}
-{"controle": "pied-de-tableau-hors-bloc", "tableau": "p003-t452"}
 {"controle": "saut-niveau-titre", "page": 1}
 {"controle": "saut-niveau-titre", "page": 2}
-{"controle": "saut-niveau-titre", "page": 3}
 {"controle": "saut-niveau-titre", "page": 4}
-{"controle": "tableau-texte-non-type", "tableau": "p001-t361"}
 {"controle": "tableau-texte-non-type", "tableau": "p002-t278"}
-{"controle": "tableau-texte-non-type", "tableau": "p003-t452"}
-{"controle": "tableau-texte-non-type", "tableau": "p004-t679"}

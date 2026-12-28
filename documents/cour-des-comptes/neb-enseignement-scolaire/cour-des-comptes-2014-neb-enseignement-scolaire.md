@@ -199,10 +199,8 @@ Recommandation n°2 : désigner un chef de file unique pour la mission intermini
 
 Au cours de la gestion 2014, les crédits consommés ont été légèrement supérieurs aux crédits votés en loi de finances initiale (+ 141 M€ en AE et + 147,5 M€ en CP, soit un dépassement de 0,2 %), essentiellement du fait du programme n° 140 – Enseignement scolaire public du premier degré (+ 122,6 M€ en CP, soit un dépassement de + 0,6 %).
 
-###### Tableau n°2 : Exécution budgétaire en AE/CP
-
 <!-- tableau id=p011-t362 pages=11 -->
-Tableau n°2 : Exécution budgétaire en AE/CP
+- **Titre** : Tableau n°2 : Exécution budgétaire en AE/CP
 
 | Programmes | + | Autorisations d'engagement (AE) › LFI | Autorisations d'engagement (AE) › Crédits ouverts (a) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -242,10 +240,8 @@ En 2014 et à périmètre constant (hors crédits du nouveau programme n° 408 �
 
 - les crédits consommés ont progressé de 2,6 % en AE et de 2,4 % en CP par rapport à 20135. Ces augmentations sont plus conséquentes que lors de l’exercice précédent (+ 2,4 % en AE et + 1,75 % en CP exécutés en 2013) reflétant le caractère prioritaire accordé à la mission. Elles se sont focalisées principalement sur les programmes Vie de l’élève et Enseignement scolaire public du premier degré.
 
-###### Tableau n°3 : Evolution des dépenses en AE/CP
-
 <!-- tableau id=p012-t360 pages=12 -->
-Tableau n°3 : Evolution des dépenses en AE/CP
+- **Titre** : Tableau n°3 : Evolution des dépenses en AE/CP
 
 | Programmes | + | Autorisations d'engagement (AE) › LFI 2013 | Autorisations d'engagement (AE) › LFI 2014 | Autorisations d'engagement (AE) › Evolution | Autorisations d'engagement (AE) › Exécution 2013 | Autorisations d'engagement (AE) › Exécution 2014 | Autorisations d'engagement (AE) › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -268,7 +264,7 @@ Tableau n°3 : Evolution des dépenses en AE/CP
 | › n°143 | Enseignement agricole | 1 324,59 | 1 342,73 | 1,4% | 1 328,53 | 1 353,55 | 1,9% |
 | Total |  | 64 002,27 | 64 963,92 | 1,5% | 63 436,25 | 65 111,41 | 2,6% |
 
-Sources : RAP 2013, Infocentre Chorus
+- **Source** : RAP 2013, Infocentre Chorus
 <!-- /tableau -->
 
 [^4]: 4 A périmètre courant, cette augmentation est portée à + 1,7 % en AE et + 1,5 % en CP. 5 A périmètre courant, elles ont progressé de 2,8 % en AE et de 2,6 % en CP.
@@ -383,10 +379,8 @@ Au total,550,1 M€ en AE (474,1 M€ en CP) ont été mis en réserve dont 301 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n°4 : Mise en réserve des crédits pour 2014
-
 <!-- tableau id=p018-t191 pages=18 -->
-Tableau n°4 : Mise en réserve des crédits pour 2014
+- **Titre** : Tableau n°4 : Mise en réserve des crédits pour 2014
 
 | AE (en M€) › Programme | + | Titre 2 › Crédits | Titre 2 › Mise en réserve | Titre 2 › Levée de la réserve | Titre 2 › Annulation de crédits | Autres titres › Crédits | Autres titres › Mise en réserve | Autres titres › Levée de la réserve | Autres titres › Annulation de crédits |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -410,7 +404,7 @@ Tableau n°4 : Mise en réserve des crédits pour 2014
 | › n°143 | Enseignement agricole | 862,4 | -4,3 | 4,3 |  | 480,3 | -34,5 | 34,5 |  |
 | Total |  | 60 191,6 | -301,0 | 158,7 | -142,3 | 4 772,3 | -173,1 | 153,1 | -15,0 |
 
-Source : LFI 2014 et RAP 2014
+- **Source** : LFI 2014 et RAP 2014
 <!-- /tableau -->
 
 En 2013, plus de 90 % des crédits mis en réserve avaient été restitués (99,5 % pour les crédits de titre 2 et 92,2 % pour les crédits hors titre 2). En 2014 et s’agissant des programmes relevant du MENESR, les crédits du titre 2 mis en réserve ont été restitués à hauteur de 52 % en décembre afin d’assurer le paiement des rémunérations de fin d’année (71,3 % des crédits hors CAS Pensions et 8,7 % des crédits du CAS Pensions).
@@ -474,10 +468,8 @@ Enfin, une annulation de crédits devenus sans objet est intervenue par décret 
 <!-- p. 21 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
-###### Tableau n°5 : Ouverture et annulation de crédits du titre 2 en fin de gestion 2014 sur les programmes relevant du MENESR (en M€)
-
 <!-- tableau id=p021-t203 pages=21 -->
-Tableau n°5 : Ouverture et annulation de crédits du titre 2 en fin de gestion 2014 sur les programmes relevant du MENESR (en M€)
+- **Titre** : Tableau n°5 : Ouverture et annulation de crédits du titre 2 en fin de gestion 2014 sur les programmes relevant du MENESR (en M€)
 
 | Programme | Nature des crédits | Ouverture par décret d'avance | Réserve résiduelle * | Annulation par décret du 19 janvier 2015 |
 | --- | --- | --- | --- | --- |
@@ -499,9 +491,9 @@ Tableau n°5 : Ouverture et annulation de crédits du titre 2 en fin de gestion 
 |  | T2 hors CAS | 320,00 | 58,79 | -82,87 |
 | Total | CAS Pensions | 0,00 | 83,50 | -91,11 |
 |  | Total | 320,00 | 142,29 | -173,98 |
-<!-- /tableau -->
 
-Source: MENESR * Crédits  non remis à disposition des services
+- **Source** : MENESR * Crédits non remis à disposition des services
+<!-- /tableau -->
 
 Au total, l’ouverture de crédits de titre 2 hors CAS Pensions a été sur-évaluée (de l’ordre de 82 M€) lors de l’établissement du décret d’avance, notamment pour les crédits du programme n°139 – Enseignement privé du premier et du second degré15.
 
@@ -561,10 +553,8 @@ La loi de programmation des finances publiques pour les années 2014 à 2019 a r
 
 Le plafond d’emplois de la MIES en loi de finances initiale pour 2014 est de 979 816 ETPT, en progression de 1 % (+9 685 ETPT) par rapport au plafond adopté en LFI 2013, dans le prolongement de l’inflexion politique donnée depuis 2012 en matière de politique d’emplois des ministères. Ce relèvement est lié à l’extension en année pleine des mesures prises en 2013 (pour 6 005 ETPT), et à l’exécution du schéma d’emplois 2014 (pour 2 935 ETPT) par le MENESR.
 
-###### Tableau n°7 : Plafonds d’emplois 2014 par programme, en ETPT
-
 <!-- tableau id=p025-t384 pages=25 -->
-Tableau n°7 : Plafonds d’emplois 2014 par programme, en ETPT
+- **Titre** : Tableau n°7 : Plafonds d’emplois 2014 par programme, en ETPT
 
 |  | 140 1er degré public | 141 2nd degré public | 230 Vie de l'élève | 139 Enseigne-ment privé | 214 Soutien | S/Total Ministère de l'édu-cation nationale | 143 Enseigne-ment agricole | Total Mission inster-minis-térielle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -576,9 +566,9 @@ Tableau n°7 : Plafonds d’emplois 2014 par programme, en ETPT
 | Total | 322 388 | 450 149 | 37 041 | 131 578 | 23 741 | 964 897 | 14 819 | 979 716 |
 | Ecart entre plafond LFI 2013 et plafond LFI 2014 | 3 878 | 3 513 | 1 246 | 799 | 27 | 9 463 | 222 | 9 685 |
 | Evolution plafond LFI 2013 et LFI 2014 | 1,22% | 0,79% | 3,48% | 0,61% | 0,11% | 0,99% | 1,52% | 1,00% |
-<!-- /tableau -->
 
-Sources : RAP 2013, LFI et PAP 2014
+- **Source** : RAP 2013, LFI et PAP 2014
+<!-- /tableau -->
 
 L’évolution du plafond d’emplois pour 2014 exprime les intentions affichées dans la loi de refondation et marque la concrétisation croissante de celle-ci. En termes de volume l’ensemble des programmes sont concernés par l’ augmentation du plafond. Deux programmes en ont particulièrement bénéficié, le n°140 avec 3 878 ETPT en plus et le n°141 avec 3 513 ETPT supplémentaires. En termes relatifs, c’est le programme n°230 qui a bénéficié de la plus forte augmentation (+3,5 %).
 
@@ -587,10 +577,8 @@ Ces évolutions à la hausse des plafonds d’emplois par programme sont déterm
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n°8 : Schéma d’emplois pour la MIES en LFI 2014, en ETP
-
 <!-- tableau id=p026-t185 pages=26 -->
-Tableau n°8 : Schéma d’emplois pour la MIES en LFI 2014, en ETP
+- **Titre** : Tableau n°8 : Schéma d’emplois pour la MIES en LFI 2014, en ETP
 
 | LFI | Entrées prévues | Sorties prévues | Dont départs en retraite | Schéma d'emplois prévu | Evolution du schéma d'emplois |
 | --- | --- | --- | --- | --- | --- |
@@ -603,9 +591,9 @@ Tableau n°8 : Schéma d’emplois pour la MIES en LFI 2014, en ETP
 | S/Total ministère de l'éducation nationale | 49 671 | 40 867 | 21 093 | 8 804 | 21,5% |
 | 143 - Ens.tech.agricole | 635 | 485 | 274 | 150 | 30,9% |
 | Total | 50 306 | 41 352 | 21 367 | 8 954 | 21,7% |
-<!-- /tableau -->
 
-Source: PAP 2014
+- **Source** : PAP 2014
+<!-- /tableau -->
 
 Le schéma d’emplois positif du ministère lui permet non seulement de remplacer l’ensemble des sorties anticipées, et notamment les départs à la retraite, mais également de créer des postes supplémentaires, conformément aux engagements pris dans le cadre de la loi d’orientation et de programmation pour la refondation de l’école de la République. Le schéma d’emplois prévoyait à ce titre une évolution de + 21,7 % par rapport au seul remplacement des départs anticipés, soit une augmentation nette de 8 954 ETP19.
 
@@ -624,10 +612,8 @@ Si l’exercice 2014 est de nouveau marqué par une sous-réalisation du plafond
 
 Pour le MENESR, l’écart à la prévision s’accroit à chaque exercice depuis 2012, ce qui traduit certainement la difficulté à ajuster le plafond d’emplois en phase de modifications de la politique ministérielle de l’emploi. Il en résulte un affaiblissement relatif du plafond d’emplois comme outil structurant du pilotage budgétaire, les crédits de masse salariale étant consommés à près de 100% (Cf. ci-dessous).
 
-###### Tableau n°9 : l’exécution du plafond d’emplois pour la MIES en 2014 (ETPT)
-
 <!-- tableau id=p027-t422 pages=27 -->
-Tableau n°9 : l’exécution du plafond d’emplois pour la MIES en 2014 (ETPT)
+- **Titre** : Tableau n°9 : l’exécution du plafond d’emplois pour la MIES en 2014 (ETPT)
 
 | Programmes | LFI 2013 | 2013 Réalisation | Ecart à la LFI | LFI 2014 | Mouvements en gestion | 2014 Total | Réalisation (*) | Ecart à la LFI | ∆2013-2014 LFI | ∆2013-2014 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -659,10 +645,8 @@ Néanmoins, ce solde net est composé d’une part d’une sous réalisation des
 <!-- p. 29 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 29 -->
 
-###### Tableau n°10 : Exécution du schéma d’emplois en 2014, en ETP
-
 <!-- tableau id=p029-t191 pages=29 -->
-Tableau n°10 : Exécution du schéma d’emplois en 2014, en ETP
+- **Titre** : Tableau n°10 : Exécution du schéma d’emplois en 2014, en ETP
 
 | LFI | Entrées prévues | Sorties prévues | Dont départs en retraite | Schéma d'emplois prévu |
 | --- | --- | --- | --- | --- |
@@ -697,7 +681,7 @@ Tableau n°10 : Exécution du schéma d’emplois en 2014, en ETP
 | 143 - Ens.tech.agricole | 541 | 400 | -8 | 141 |
 | Total | -1 138 | -1 195 | -958 | 57 |
 
-Sources: PAP et RAP 2014 et réponse du MENESR
+- **Source** : PAP et RAP 2014 et réponse du MENESR
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -737,10 +721,8 @@ En matière de recrutement, sur les 22 206 postes créés entre 2012 et 2014, 17
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n°12 : bilan des créations d’emplois et de la réalisation des schémas d’emplois, en ETP, depuis la LFR-2 2012
-
 <!-- tableau id=p032-t206 pages=32 -->
-Tableau n°12 : bilan des créations d’emplois et de la réalisation des schémas d’emplois, en ETP, depuis la LFR-2 2012
+- **Titre** : Tableau n°12 : bilan des créations d’emplois et de la réalisation des schémas d’emplois, en ETP, depuis la LFR-2 2012
 
 | Exercice | 2012 2013 2014 | 2015 |
 | --- | --- | --- |
@@ -751,9 +733,9 @@ Tableau n°12 : bilan des créations d’emplois et de la réalisation des sché
 | › Reste à créer sur 2016 - 2017 |  | 22 373 |
 | › Réalisation schéma emplois entre 2012 et 2014 |  | 17 947 |
 | › Reste à pourvoir sur 2015 - 2017 |  | 36 053 |
-<!-- /tableau -->
 
-Sources : RAP 2012, 2013 et réponse du MENESR
+- **Source** : RAP 2012, 2013 et réponse du MENESR
+<!-- /tableau -->
 
 ##### 5 - La masse salariale
 
@@ -764,10 +746,8 @@ Depuis 2012, malgré une sous-consommation du plafond d’emplois du MENESR, qui
 <!-- p. 33 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
-###### Tableau n°13 : consommation des crédits T2 hors CAS Pensions (en M€)
-
 <!-- tableau id=p033-t203 pages=33 -->
-Tableau n°13 : consommation des crédits T2 hors CAS Pensions (en M€)
+- **Titre** : Tableau n°13 : consommation des crédits T2 hors CAS Pensions (en M€)
 
 | Programmes | LFI | Exécution | Ecart exé / LFI |
 | --- | --- | --- | --- |
@@ -780,10 +760,9 @@ Tableau n°13 : consommation des crédits T2 hors CAS Pensions (en M€)
 | 143 | 655,0 | 640,3* | 14,7 |
 | Total MIES | 41 692,0 | 41 911,4 | -219,4 |
 
-* 22,95 M€ ont f ait l’objet d’une mesure de fongibilité asymétrique
+- **Note** : * 22,95 M€ ont f ait l’objet d’une mesure de fongibilité asymétrique
+- **Source** : MENESR et MAAF
 <!-- /tableau -->
-
-Sources : MENESR et MAAF
 
 Le MENESR a pourtant identifié très tôt dans l’année les principales causes de cette sous-budgétisation sur le titre 2 : il s’agit principalement d’une sous-évaluation du coût moyen de l’emploi pour l’ensemble des programmes de la mission (avec un coût moyen hors CAS Pensions, hors HS, réalisé de 41,93 K€ soit un écart à la prévision d’environ 800 euros par ETPT). Il est utile de relever à cet égard que :
 
@@ -815,10 +794,8 @@ Pour le MENESR, la masse salariale hors CAS Pensions a été exécutée à haute
 
 S’agissant du MAAF, la masse salariale hors CAS Pensions sur le programme n°143 a été exécutée à hauteur de 640,3 M€, auxquels il convient d’ajouter 22,9 M€ ayant fait l’objet d’une fongibilité asymétrique dans le cadre de la subvention dite « article 44 », soit un total de 663,2 M€ en 2014, en hausse de 10,9 M€ (1,7%), soit au dela de la budgétisation initiale à hauteur de 8,2 M€. La consommation de crédits de titre 2 entier s’établit à 11,2 M€ au-dessus du montant prévu en LFI.
 
-###### Tableau n°14 : Ouverture et exécution des crédits de titre 2 de la MIES
-
 <!-- tableau id=p035-t312 pages=35 -->
-Tableau n°14 : Ouverture et exécution des crédits de titre 2 de la MIES
+- **Titre** : Tableau n°14 : Ouverture et exécution des crédits de titre 2 de la MIES
 
 | Programme | LFI | Reports | LFR | Mvts en gestion | Fds de concours et attribution de produits | Fongibilité asymétrique | Crédits ouverts | Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -845,7 +822,7 @@ L’une des principales difficultés de prévision constatée lors des précéde
 ###### Tableau n°15 : le GVT des personnels du MENESR en 2014
 
 <!-- tableau id=p036-t271 pages=36 -->
-Source : DAF du MENESR, réponse au questionnaire n°1
+- **Titre** : Source : DAF du MENESR, réponse au questionnaire n°1
 
 |  | P 139 | P 140 | P 141 | P 214 | P 230 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -854,9 +831,9 @@ Source : DAF du MENESR, réponse au questionnaire n°1
 | GVT solde prévu en LFI | 5,0 | 28,5 | 16,2 | 0,7 | 0,6 | 51,0 |
 | GVT solde constaté | 16,5 | 110,6 | 97,6 | 4,6 | 6,9 | 236,2 |
 | Ecart à la prévision | 11,5 | 82,1 | 81,4 | 3,9 | 6,3 | 185,2 |
-<!-- /tableau -->
 
-Sources : DAF du MENESR, réponse au questionnaire n°1, RAP
+- **Source** : DAF du MENESR, réponse au questionnaire n°1, RAP
+<!-- /tableau -->
 
 Pour autant, l’écart à la prévision des consommations de crédits liés au GVT solde dépasse largement cet effet. Evalué à 51 M€ en LFI (en diminution de 57,5 % par rapport à la LFI 2013), le GVT solde a été exécuté à hauteur de 236 M€ (en hausse de 4,6 % par rapport à l’exécution 2013) soit un écart à la prévision de 185 M€. Cet écart à la prévision est lié à une insuffisance de la prévision sur le GVT négatif (écart à la prévision de 142 M€) et à l’écart constaté sur le GVT positif (43 M€). De fait, la budgétisation en LFI 2014 du GVT solde est faiblement documentée.
 
@@ -888,19 +865,17 @@ Concernant le programme n°143, les dépenses de fonctionnement s’élèvent à
 
 Les dépenses d’intervention se sont élevées en 2014 à 3,84 Md€ en hausse de 1,2 % par rapport à l’exercice 2013, hausse plus marquée de 3,5 % sur le périmètre du MENESR. Elles constituent 81,8 % des dépenses hors titre 2 de la mission Enseignement scolaire.
 
-###### Tableau n°16 : Dépenses d’intervention par catégorie (en M€)
-
 <!-- tableau id=p038-t447 pages=38 -->
-Tableau n°16 : Dépenses d’intervention par catégorie (en M€)
+- **Titre** : Tableau n°16 : Dépenses d’intervention par catégorie (en M€)
 
 | Catégorie | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 | LFI 2014 | Exec. 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet |  |  | 1 395,8 | 1 951,3 | 2 099,5 | 2 151,4 |
 | Dépenses discrétionnaires |  |  | 1 761,5 | 1 780,6 | 1 703,8 | 1 694,2 |
 | Total des dépenses d'intervention | 3 483,3 | 3 585,9 | 3 157,3 | 3 731,9 | 3 803,3 | 3 845,7 |
-<!-- /tableau -->
 
-Sources : PAP 2013, 2014, RAP 2011, 2012, 2013 et réponses des ministères
+- **Source** : PAP 2013, 2014, RAP 2011, 2012, 2013 et réponses des ministères
+<!-- /tableau -->
 
 Le cadrage fixé par le Premier ministre pour la construction du budget triennal 2013-2015 a précisé que les dépenses d’intervention pilotables de l’Etat devaient être systématiquement réexaminées, en vue de réduire leur montant de 4 % en 2014 par rapport à 2013. A cet égard, cette contrainte a été appliquée par les ministères de manière différenciée selon la catégorie de dépenses d’intervention.
 
@@ -941,19 +916,17 @@ Les marges de manœuvre prévisionnelles sur les dépenses discrétionnaires res
 
 Les dépenses d’intervention du MAAF représentent 36 % des crédits de paiement du programme n°143 en 2014, comme en 2012 et 2013.
 
-###### Tableau n°17 : Dépenses d’intervention par catégorie (en M€)
-
 <!-- tableau id=p041-t258 pages=41 -->
-Tableau n°17 : Dépenses d’intervention par catégorie (en M€)
+- **Titre** : Tableau n°17 : Dépenses d’intervention par catégorie (en M€)
 
 |  | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- |
 | Dépenses d'intervention (en M€) | 494,4 | 474,8 | 495,4 |
 | Dont dépenses de guichet (en %) | 96% | 97% | 97% |
 | Dont dépenses discrétionnaires (en %) | 4% | 3% | 3% |
-<!-- /tableau -->
 
-Sources: RAP 2013 et 2014, LFI 2014, réponse du MAAF
+- **Source** : RAP 2013 et 2014, LFI 2014, réponse du MAAF
+<!-- /tableau -->
 
 A noter : Contrairement au MENESR, le MAAF reporte le financement des assistants d’éducation (27,2 M€) comme des dépenses de guichet (voir tableau 18).
 
@@ -994,10 +967,8 @@ Les cinq opérateurs sous plafond du MENESR rattachés au programme n° 214 - So
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n°19 : Crédits des opérateurs en LFI et exécution
-
 <!-- tableau id=p044-t191 pages=44 -->
-Tableau n°19 : Crédits des opérateurs en LFI et exécution
+- **Titre** : Tableau n°19 : Crédits des opérateurs en LFI et exécution
 
 | Tous opérateurs de la mission | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 | Evolution exécution 2013 - 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1007,9 +978,9 @@ Tableau n°19 : Crédits des opérateurs en LFI et exécution
 | ONISEP- Office national d'information sur les enseignements et les professions | 30,1 | 32,1 | 29,7 | 27,2 | -15,1% |
 | SCEREN - Service culture, éditions, ressources pour l'éducation nationale | 94,2 | 94,2 | 93,2 | 91,5 | -2,8% |
 | Total crédits budgétaires | 210,6 | 216,6 | 210,3 | 203,4 | -6,1% |
-<!-- /tableau -->
 
-Sources: PAP et RAP 2014, Réponses du ministère
+- **Source** : PAP et RAP 2014, Réponses du ministère
+<!-- /tableau -->
 
 En 2014, le financement de la stratégie numérique a été intégré en LFI, le CNED se voyant octroyer à ce titre 2,22 M€ supplémentaires. Des économies structurelles de fonctionnement et une réduction de 32 emplois ont permis toutefois de réduire de – 0,16 % l’enveloppe globale des subventions pour charge de services publics en LFI. Seul le CNED a bénéficié d’une augmentation nette de ses crédits de l’ordre de 1,35 M€ soit +1,89 %.
 
@@ -1018,10 +989,8 @@ En exécution, l’année 2014 est caractérisée par la sous exécution des cr�
 <!-- p. 45 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 45 -->
 
-###### Tableau n°20 : Emplois des opérateurs en LFI et exécution (en ETP)
-
 <!-- tableau id=p045-t203 pages=45 -->
-Tableau n°20 : Emplois des opérateurs en LFI et exécution (en ETP)
+- **Titre** : Tableau n°20 : Emplois des opérateurs en LFI et exécution (en ETP)
 
 | Tous opérateurs de la mission | Exécution 2013 | LFI 2014 | Exécution 2014 | Evolution exécution 2013 - 2014 |
 | --- | --- | --- | --- | --- |
@@ -1031,9 +1000,9 @@ Tableau n°20 : Emplois des opérateurs en LFI et exécution (en ETP)
 | ONISEP- Office national d'information sur les enseignements et les professions | 499 | 540 | 478 | -4,2% |
 | SCEREN - Service culture, éditions, ressources pour l'éducation nationale | 1 563 | 1 745 | 1 508 | -3,5% |
 | Total crédits budgétaires | 4 091 | 4 413 | 3 983 | -2,6% |
-<!-- /tableau -->
 
-Sources: PAP et RAP 2014, Réponses du ministère
+- **Source** : PAP et RAP 2014, Réponses du ministère
+<!-- /tableau -->
 
 En matière d’emplois, la LFI 2014 prévoyait la suppression de 32 emplois. Comme en 2013, le plafond d’emplois a été respecté, les opérateurs gelant une partie des emplois afin de maîtriser leur masse salariale. La LFI 2015 fait d’ailleurs apparaitre un ajustement technique du plafond d’emploi de - 190 ETPT correspondant à des emplois demeurés vacants ou bloqués et non financés.
 
@@ -1071,10 +1040,8 @@ Les deux dépenses fiscales à titre principal de la mission totalisent en 2014 
 
 Des changements structurels intervenus en 2014 contribueront sans doute à maîtriser en partie ces dépenses à partir de 2015. En effet, à compter de la rentrée 2015, l’exonération des indemnités de stage sera plafonnée au montant annuel du salaire minimum interprofessionnel de croissance (SMIC). Un temps envisagée, la suppression de la réduction d’impôts pour frais de scolarité n’a pas été approuvée par le Parlement.
 
-###### Tableau n°21 : Dépenses fiscales de 2012 à 2014
-
 <!-- tableau id=p047-t348 pages=47 -->
-Tableau n°21 : Dépenses fiscales de 2012 à 2014
+- **Titre** : Tableau n°21 : Dépenses fiscales de 2012 à 2014
 
 | en M€ | Dépenses fiscales contribuant au programme de manière principale › 2012 | Dépenses fiscales contribuant au programme de manière principale › 2013 | Dépenses fiscales contribuant au programme de manière principale › 2014 | Dépenses fiscales contribuant au programme de manière subsidiaire › 2012 | Dépenses fiscales contribuant au programme de manière subsidiaire › 2013 | Dépenses fiscales contribuant au programme de manière subsidiaire › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,7 +1123,7 @@ Point positif, au contraire de la présentation des objectifs stratégiques, les
 | 4 | Taux d’accès au brevet | 141-1.4 (2nd degré, secteur public) 139-2.2 (2nd degré, secteur privé) | 83% | Ne figure pas en tant qu'indicateur "représentatif" au RAP 2014 |
 | 5 | Taux d’insertion professionnelle | 143-1.2 (Enseignement agricole) | de 39,3% (CAPA à 7 mois) à 76,1% (BTSA à 7 mois) |  |
 
-Source : PAP et RAP 2014
+- **Source** : PAP et RAP 2014
 <!-- /tableau -->
 
 Il est délicat de juger de la pertinence du choix de ces indicateurs dits « représentatifs » dans la mesure où les objectifs stratégiques eux-mêmes ne sont pas véritablement établis.
@@ -1172,10 +1139,8 @@ La MIES présente sept programmes au PAP 2014, comprenant la création temporair
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n°23 : Récapitulatif du nombre d’indicateurs
-
 <!-- tableau id=p052-t300 pages=52 -->
-Tableau n°23 : Récapitulatif du nombre d’indicateurs
+- **Titre** : Tableau n°23 : Récapitulatif du nombre d’indicateurs
 
 | Programme | PAP 2013 › Obj. | PAP 2013 › Indic. | PAP 2014 › Obj. | PAP 2014 › Indic. | PAP 2015 › Obj. | PAP 2015 › Indic. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1188,9 +1153,9 @@ Tableau n°23 : Récapitulatif du nombre d’indicateurs
 | Total | 24 | 85 | 19 | 76 | 16 | 57 |
 | 408 - Internats de la réussite |  |  | 3 | 6 |  |  |
 | Total | 24 | 85 | 22 | 82 | 16 | 57 |
-<!-- /tableau -->
 
-Sources : documents budgétaires, PAP et RAP
+- **Source** : documents budgétaires, PAP et RAP
+<!-- /tableau -->
 
 La réduction du nombre d’indicateurs concernant les programmes de la mission gérés par le MENESR, qui s’est apparemment poursuivie à la lecture du PAP 2015, illustre un réel effort de rationaliser la présentation des documents budgétaires.
 
@@ -1237,10 +1202,8 @@ A ce jour, le suivi détaillé des moyens mis en œuvre n’a pas été réalis�
 <!-- p. 55 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 55 -->
 
-###### Tableau n°24 : Rappel de la répartition des nouveaux emplois du MENESR
-
 <!-- tableau id=p055-t221 pages=55 -->
-Tableau n°24 : Rappel de la répartition des nouveaux emplois du MENESR
+- **Titre** : Tableau n°24 : Rappel de la répartition des nouveaux emplois du MENESR
 
 | Affectation | Emplois |
 | --- | --- |
@@ -1257,9 +1220,9 @@ Tableau n°24 : Rappel de la répartition des nouveaux emplois du MENESR
 | › Amélioration de l’équité territoriale interacadémique | 3 000 |
 | Accompagnement des élèves en situation de handicap, CPE, personnels administratifs, médico-sociaux, vie scolaire | 6 000 |
 | Total | 54 000 |
-<!-- /tableau -->
 
-Source : annexe à la loi n°2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République
+- **Source** : annexe à la loi n°2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République
+<!-- /tableau -->
 
 Depuis la loi de finances rectificative pour 2012 (LFR-2), l’apport des moyens d’enseignement nouveaux se concentrerait sur le programme n°140 enseignement scolaire public du premier degré avec 6 401 ETP, dont 2 925 ETP pour la démographie scolaire et la scolarisation précoce, 3 409 ETP pour la lutte contre les difficultés scolaires et 67 ETP pour d’autres actions. Pour le second degré public, le solde des moyens nouveaux d’enseignement serait de 4 750 ETP, dont 2 976 ETP pour la démographie scolaire, 1 574 ETP pour la lutte contre les difficultés scolaires, et 200 ETP pour la formation des enseignants. Enfin, le programme n°139 enseignement privé du premier et du second degrés aurait bénéficié de 1 096 ETP en moyens d’enseignement, sans précision sur leur répartition.
 
@@ -1353,10 +1316,8 @@ Le report des opérations de construction, notamment en Outre-mer, d’une anné
 <!-- p. 61 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 61 -->
 
-###### Tableau n°24 : AE affectées non engagées au 31 décembre 2014
-
 <!-- tableau id=p061-t191 pages=61 -->
-Tableau n°24 : AE affectées non engagées au 31 décembre 2014
+- **Titre** : Tableau n°24 : AE affectées non engagées au 31 décembre 2014
 
 |  | en M€ |
 | --- | --- |
@@ -1367,9 +1328,9 @@ Tableau n°24 : AE affectées non engagées au 31 décembre 2014
 | Consommation d’AE sur tranches fonctionnelles | -97,72 |
 | Clôture de tranches fonctionnelles | -0,28 |
 | AEaffectées non engagées fin 2014 à reporter sur 2015 | 87,21 |
-<!-- /tableau -->
 
-Source : Réponse du ministère
+- **Source** : Réponse du ministère
+<!-- /tableau -->
 
 ##### 2 - Une soutenabilité des dépenses à conforter
 
@@ -1388,10 +1349,8 @@ Celle-ci hausse le plafond de l’année 2015 de +890 M€ (+ 1,9 %) et accorde 
 
 ###### Tableau n°25 : Evolution comparée des plafonds de la LPFP
 
-###### 2012 - 2017 et des dépenses exécutées (hors CAS Pensions)
-
 <!-- tableau id=p062-t203 pages=62 -->
-2012 - 2017 et des dépenses exécutées (hors CAS Pensions)
+- **Titre** : 2012 - 2017 et des dépenses exécutées (hors CAS Pensions)
 
 | (M€) | 2013 | 2014 | 2015 (prévisionnel) |
 | --- | --- | --- | --- |
@@ -1400,21 +1359,19 @@ Celle-ci hausse le plafond de l’année 2015 de +890 M€ (+ 1,9 %) et accorde 
 | › - en programmation | 0 | \+ 210 | \+ 850 |
 | › - en exécution | \+ 190 | \+ 260 | - |
 | Evolution de la dépense en année (n) par rapport à l’exécution en année (n-1) (%) | \+ 930(**) (+2,06 %) | \+ 690 (+1,50 %) | \+ 860 (+ 1,85 %)(***) |
+
+- **Source** : RAP 2011, 2012, 2013 et réponses MENESR et MAAF (*) PAP 2015 (**) Exécution hors CAS Pension en 2012 de 44,95 Md€ (***) En faisant l’hypothèse d’une exécution conforme à la programmation
 <!-- /tableau -->
 
-Source : RAP 2011, 2012, 2013 et réponses MENESR et MAAF (*) PAP 2015 (**) Exécution hors CAS Pension en 2012 de 44,95 Md€ (***) En faisant l’hypothèse d’une exécution conforme à la programmation
-
-###### Tableau n°26 : Evolution des plafonds de programmation de la LPFP 2014 - 2019 (hors CAS Pensions)
-
 <!-- tableau id=p062-t426 pages=62 -->
-Tableau n°26 :  Evolution des plafonds de programmation de la LPFP 2014 - 2019 (hors CAS Pensions)
+- **Titre** : Tableau n°26 :  Evolution des plafonds de programmation de la LPFP 2014 - 2019 (hors CAS Pensions)
 
 | (M€) | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Evolution du plafond LPFP 2014 – 2019 (année n/n-1) (%) | - | \+ 400 (+0,84 %) | \+ 320 (+0,67 %) |
-<!-- /tableau -->
 
-Source : LPFP 2014-2019
+- **Source** : LPFP 2014-2019
+<!-- /tableau -->
 
 Cependant, la dynamique des dépenses exécutées hors CAS Pensions sur les exercices 2013 et 2014 demeure plus importante que l’évolution des plafonds du nouveau triennal (cf. tableaux 25 et 26). Par conséquent, en dépit du réhaussement initial et au vu des dépassements récurrents en exécution32, demeure un risque de soutenabilité de la dépense, et ce à l’horizon du nouveau triennal 2015 - 2017.
 
@@ -1486,10 +1443,8 @@ Titre 5 : dépenses d’investissement Titre 6 : dépenses d’intervention
 
 68 COUR DES COMPTES
 
-##### 2 - Tableau n°25 : Crédits ouverts en AE et CP et consommation de crédits par programme
-
 <!-- tableau id=p068-t196 pages=68 -->
-2 -  Tableau n°25 : Crédits ouverts en AE et CP et consommation de crédits par programme
+- **Titre** : 2 -  Tableau n°25 : Crédits ouverts en AE et CP et consommation de crédits par programme
 
 | A E › P ro g ra m | LF I › To tal | LF I | LF R | LF R › Do nt | R e po rts | R e po rts › Do nt | Vire m e nts | Vire m e nts › Do nt | Tra ns fe rts | Tra ns fe rts › Do nt | D é c re ts d'a v a nc e | D é c re ts d'a v a nc e › Do nt | A nnula tio ns | A nnula tio ns › Do nt | To ta l de s mo uv e m e nts de c ré dits | To ta l de s mo uv e m e nts de c ré dits › Do nt | F o nds de c o nc o urs e t a ttributio ns de | F o nds de c o nc o urs e t a ttributio ns de › Do nt | F o ng ibilité a s ym é triqu e | To ta l de s c ré dits dis po nible s | To ta l de s c ré dits dis po nible s › Do nt titre | Exé c utio n (yc fo nds de c o nc o urs ) › To tal | Exé c utio n (yc fo nds de c o nc o urs ) › Do nt titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1521,10 +1476,8 @@ Titre 5 : dépenses d’investissement Titre 6 : dépenses d’intervention
 <!-- p. 69 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 69 -->
 
-##### 3 - Tableau n°26 : Mouvements administratifs en gestion (en €)
-
 <!-- tableau id=p069-t222 pages=69 -->
-3 -  Tableau n°26 : Mouvements administratifs en gestion (en €)
+- **Titre** : 3 -  Tableau n°26 : Mouvements administratifs en gestion (en €)
 
 | Référence du décret | Nature | Motif | Programme | T2 | HT2 |
 | --- | --- | --- | --- | --- | --- |
@@ -1575,10 +1528,8 @@ Titre 5 : dépenses d’investissement Titre 6 : dépenses d’intervention
 
 70 COUR DES COMPTES
 
-##### 4 - Récapitulatif des objectifs stratégiques de la mission (PAP 2011 à 2015)
-
 <!-- tableau id=p070-t195 pages=70 -->
-4 -  Récapitulatif des objectifs stratégiques de la mission (PAP 2011 à 2015)
+- **Titre** : 4 -  Récapitulatif des objectifs stratégiques de la mission (PAP 2011 à 2015)
 
 |  | Nombre d’objectifs stratégiques présentés | Libellés des objectifs stratégiques présentés › 1. « Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire » |
 | --- | --- | --- |
@@ -1591,7 +1542,7 @@ Titre 5 : dépenses d’investissement Titre 6 : dépenses d’intervention
 <!-- p. 71 -->
 
 <!-- tableau id=p071-t146 pages=71 -->
-MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE               71
+- **Titre** : MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE               71
 
 |  |  |  |
 | --- | --- | --- |

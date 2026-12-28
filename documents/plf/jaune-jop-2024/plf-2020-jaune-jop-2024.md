@@ -28,7 +28,6 @@ errata: []
 # JEUX OLYMPIQUES ET PARALYMPIQUES DE PARIS 2024
 
 <!-- p. 3 -->
-<!-- pied-page: 1 -->
 
 # Introduction : rappel sur la gouvernance des jeux Olympiques et
 
@@ -53,7 +52,6 @@ Il assure les relations de l’État avec le COJO et, en liaison avec les préfe
 [^1]: 1 La SOLIDEO est placée sous la tutelle de trois administrations relevant de trois ministères différents : la direction de l’habitat, de l’urbanisme et des paysages (DHUP – ministère de la cohésion des territoires et des relations avec les collectivités territoriales), la direction des sports (ministère des sports) et la direction du budget (ministère de l’action et des comptes publics)
 
 <!-- p. 4 -->
-<!-- pied-page: 2 -->
 
 Au sein de quatre ministères stratégiques pour l’organisation des Jeux, ont également été désignés par arrêté ministériel un responsable administratif chargé de la conduite et du pilotage de ce dossier :
 
@@ -71,7 +69,6 @@ L’année 2019 est celle de la montée en puissance de ces deux institutions en
 2020 sera l’année de l’attribution de nombreux marchés de travaux et celle du lancement des premiers chantiers.
 
 <!-- p. 5 -->
-<!-- pied-page: 3 -->
 
 # 1. La liquidation du « GIP Paris 2024 » : une gestion exemplaire des crédits publics par le comité de candidature
 
@@ -94,7 +91,6 @@ S’agissant des personnels, les salariés du GIP Paris 2024 non repris par le C
 L’interruption des contrats et des engagements en cours passés avec le GIP en prenant en compte le démarrage de l’activité du COJO, n’a d’ailleurs donné lieu à aucun contentieux.
 
 <!-- p. 6 -->
-<!-- pied-page: 4 -->
 
 S’agissant du calcul de l’excédent de gestion et de la restitution aux membres fondateurs de la part non utilisée des contributions des membres fondateurs, le rapport de liquidation a mis en évidence les éléments suivants :
 
@@ -109,7 +105,6 @@ La deuxième sous-enveloppe est liée à l’abondement de l’État de 3,5 M �
 En définitive, les contributions nettes de de l’État, de la Région Ile-de-France et de la Ville de Paris au comité de candidature se seront finalement élevées à respectivement 10,69 M€, 8,04 M€ et 8,04M €.
 
 <!-- p. 7 -->
-<!-- pied-page: 5 -->
 
 # 2. Le soutien à la SOLIDEO : des besoins financiers en croissance continue jusqu’en 2022, au rythme des chantiers de travaux
 
@@ -137,7 +132,6 @@ Les principales délibérations adoptées lors de ces trois réunions statutaire
 - l’attribution de 88 % de l’enveloppe consacrée à la rénovation des sites d’entrainement, répartie entre 15 équipements sportifs franciliens,
 
 <!-- p. 8 -->
-<!-- pied-page: 6 -->
 
 - l’adhésion de la SOLIDEO au fonds d’innovation « Paris Fonds Vert » pour faire rayonner l’innovation française sur la thématique de la construction en lien avec le développement durable.
 
@@ -147,10 +141,8 @@ Le respect des échéances, en particulier, reste au cœur du projet annuel de p
 
 En effet, dans le prolongement des deux indicateurs de performance mesurant le taux de signatures des conventions d’études préalables et des conventions d’objectifs pour 2018 et 2019, et dont la valeur cible de 100 % sera atteinte à la fin de cette année, deux nouveaux indicateurs ont été proposés pour les deux années suivantes. Leur intitulé, ainsi que les valeurs cibles retenues, sont mentionnés dans le tableau ci-dessous :
 
-## Objectif n°1 : garantir la livraison des ouvrages olympiques dans les délais requis
-
 <!-- tableau id=p008-t339 pages=8 -->
-Objectif n°1 : garantir la livraison des ouvrages olympiques dans les délais requis
+- **Titre** : Objectif n°1 : garantir la livraison des ouvrages olympiques dans les délais requis
 
 | Indicateur | Cible 2020 | Cible 2021 |
 | --- | --- | --- |
@@ -165,7 +157,6 @@ Un Protocole financier, validé par le Premier Ministre et l’ensemble des part
 Les coûts prévisionnels par ouvrage figurent dans le tableau ci-après.
 
 <!-- p. 9 -->
-<!-- pied-page: 7 -->
 
 <!-- tableau id=p009-t071 pages=9 -->
 | En k€ HT - Valeur 2016 | Maître d'ouvrage | Coût travaux | Financements publics |
@@ -205,7 +196,6 @@ Les coûts prévisionnels par ouvrage figurent dans le tableau ci-après.
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- pied-page: 8 -->
 
 A noter que le coût d’objectif de chaque opération comporte :
 
@@ -277,7 +267,6 @@ JOP 2024 MAÎTRES D’OUVRAGE
 26
 
 <!-- p. 11 -->
-<!-- pied-page: 9 -->
 
 ## Le Conseil d’administration de la SOLIDEO a validé en septembre 2019 la mise en place d’un budget de 47,9 M€ dédié à l’innovation visant à :
 
@@ -294,9 +283,9 @@ JOP 2024 MAÎTRES D’OUVRAGE
 | Centre aquatique de Saint-Denis | MGP | 45 860 | 9 140 | 20 000 | - | - | 15 000 | - |
 | Village / cluster des médias | SOLIDEO | 102 028 | - | - | - | - |  | 10 000 |
 | FONDS INNOVATION ET DD | 47 900 | 23 382 | 10 000 | 10 000 | 2 018 | 1 400 | 600 | 500 |
-<!-- /tableau -->
 
-Source : Protocole des co-financeurs (juin 2018)
+- **Source** : Protocole des co-financeurs (juin 2018)
+<!-- /tableau -->
 
 Conventions avec les financeurs
 
@@ -315,7 +304,6 @@ En outre, il convient de noter qu’en fin d’année dernière et au début de 
 - la Métropole du Grand Paris a voté une augmentation de sa subvention à la SOLIDEO de 1,8 M € (qui passe donc de 15 M € à 16,8 M €) pour lui permettre d’honorer sa quote-part à la réserve pour aléas constituée par l’établissement public.
 
 <!-- p. 12 -->
-<!-- pied-page: 10 -->
 
 Ces montants s’entendent en euros, valeur 2016, hors actualisation. Le séquencement de la contribution de l’État de 933 M€ sur la période (hors effet de l’actualisation) est indicatif et pourra être ajusté en tenant compte de l’avancée effective des chantiers.
 
@@ -328,7 +316,6 @@ Toutefois, l’État a souhaité anticiper dès 2020 l’effet de l’actualisat
 Il convient enfin de préciser que la SOLIDEO percevra également des ressources privées liées à des ventes de charges foncières, conformément aux dossiers de réalisation des ZAC, pour un montant estimé total de 139 M€ sur la période 2020-2025, dont 107,3 M€ (€ 2016) sur le secteur du village olympique et 31,7 M€ (€ 2016) sur celui du cluster des médias. Le montant de ces recettes sera connu en 2020, quand les contrats relatifs à la construction des zones olympiques seront conclus avec les futurs promoteurs.
 
 <!-- p. 13 -->
-<!-- pied-page: 11 -->
 
 # 3. Le soutien au COJO : un financement public résiduel
 
@@ -337,7 +324,7 @@ Il convient enfin de préciser que la SOLIDEO percevra également des ressources
 Depuis sa création, le COJO a tenu six conseils d’administration (CA), qui se sont déroulés les 2 mars, 5 juillet et 8 novembre 2018, ainsi que les 24 janvier, 17 avril et 27 juin 2019.
 
 <!-- tableau id=p013-t208 pages=13 -->
-Reprenant les 5 axes stratégiques définis pour 2018, le COJO approfondit, actualise ou fait évoluer ses orientations majeures pour 2019, qui ont été votées au CA du 24 janvier dernier :
+- **Titre** : Reprenant les 5 axes stratégiques définis pour 2018, le COJO approfondit, actualise ou fait évoluer ses orientations majeures pour 2019, qui ont été votées au CA du 24 janvier dernier :
 
 | Orientations | Priorités 2018 | Priorités 2019 |
 | --- | --- | --- |
@@ -358,7 +345,6 @@ Les candidatures en vue de l’obtention du label s’effectueront via une plate
 - 3 au titre de l’héritage : à titre d’illustration, organiser une épreuve sportive lors de la journée olympique du 23 juin, mettre en place la semaine olympique et paralympique dans les établissements scolaires ou promouvoir la pratique sportive auprès des personnels de la collectivité ;
 
 <!-- p. 14 -->
-<!-- pied-page: 12 -->
 
 - 3 au titre de l’engagement : par exemple, relayer l’actualité du projet Paris 2024 sur le site internet de la collectivité ou du club, valoriser l’engagement des bénévoles auprès des clubs ou encore désigner un référent Paris 2024 au sein de la collectivité ou du club.
 
@@ -382,7 +368,6 @@ L’organe de mise en œuvre de la stratégie d’héritage sera un fonds de dot
 Un autre point notable au bilan des 18 premiers mois d’activité du COJO a été l’adoption par son conseil d’administration d’une charte sociale, signée par son président Tony Estanguet ainsi que par les 8 organisations représentatives des salariés et des employeurs. Elle détermine et promeut des engagements sociaux visant à laisser un héritage fort et exemplaire pour l’organisation des éditions suivantes des JOP.
 
 <!-- p. 15 -->
-<!-- pied-page: 13 -->
 
 Ce texte, composé de 16 points, insiste sur la gouvernance à mettre en place pour assurer cette exemplarité sociale, place l’emploi de qualité et les conditions de travail des salariés au cœur de l’impact socio-économique des JOP de 2024, favorise le développement des compétences et la sécurisation des parcours professionnels des salariés et des bénévoles engagés dans l’organisation des Jeux et vise à faire du sport le moteur d’un développement économique, social et solidaire.
 
@@ -416,11 +401,10 @@ Les dépenses du COJO sur la période 2018-2024, établies en janvier 2019 à 3,
 | Présidence / DG | Y compris les provisions pour aléas | 443,5 |
 | Total |  | 3 807 |
 
-* International Paralympic Committee
+- **Note** : * International Paralympic Committee
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- pied-page: 14 -->
 
 Les recettes du COJO sont à 97 % d’origine privée : elles proviendront, pour l’essentiel, d’une subvention du CIO (1,150 milliard d’€, issue essentiellement des droits de retransmission et des partenaires marketing du CIO), de parrainages nationaux (1,087 milliard d’€), de la billetterie (1,140 milliards d’€), et de produits de licences et de merchandising (127 millions d’€).
 
@@ -431,7 +415,6 @@ En complément, le COJO bénéficiera également d’une subvention publique de 
 Cette contribution se répartira entre 80 M € à la charge de l’État, 10 M € pour la Région Ile-de-France et 10 M € pour la Ville de Paris. Elle sera attribuée au COJO d’ici 2024.
 
 <!-- p. 17 -->
-<!-- pied-page: 15 -->
 
 # 4. Autres enjeux liés aux Jeux Olympiques et Paralympiques de 2024
 
@@ -462,7 +445,6 @@ On désigne par le terme « héritage » tout ce que les Jeux de 2024 lègueront
 Dans ce dernier cas, l’enjeu consiste à s’inscrire dans l’élan de la préparation des JOP 2024 pour déployer des politiques publiques ambitieuses en matière de développement des pratiques sportives et au-delà, pour mettre en place des mesures à dimension sociétale en cohérence avec les valeurs portées depuis la candidature de Paris pour les Jeux de 2024 et par l’organisation de cet événement aujourd’hui : éducation, santé, insertion sociale et professionnelle, engagement citoyen, accessibilité universelle, lutte contre les discriminations, structuration des filières économiques, recherche et innovation, rayonnement culturel à l’international, transparence et intégrité, exemplarité environnementale,…
 
 <!-- p. 18 -->
-<!-- pied-page: 16 -->
 
 Le programme d’héritage de l’État, aujourd’hui en cours de finalisation, s’appuiera sur des propositions de mesures émanant de tous les ministères sans exception et relevant de l’ensemble des thématiques précitées. A ce titre, il s’inscrira dans la continuité des actions, et sera très largement financé au sein des plafonds de dépenses de chaque ministère concerné (Sports, Travail, Santé,…).
 
@@ -493,7 +475,6 @@ Le budget 2020 sera construit avec les parties prenantes de la nouvelle gouverna
 L’ensemble de ces moyens s’inscrivent dans la dynamique de Paris 2024 avec pour finalité cette échéance sportive majeure pour le sport français. Toutefois cette mobilisation n’est pas exclusive des autres échéances sportives majeures qui jalonnent le sport international d’ici à 2024 et qui contribueront à la réussite sportive française, en particulier les prochains Jeux Olympiques et Paralympiques d’été à Tokyo en 2020 et d’hiver à Pékin en 2022.
 
 <!-- p. 19 -->
-<!-- pied-page: 17 -->
 
 Au sein des différents montants, il est donc impossible d’isoler une part relevant exclusivement de la préparation des athlètes pour l’échéance olympique et paralympique de 2024.
 
@@ -517,7 +498,6 @@ Ce programme prioritaire de recherche, piloté par le CNRS, doté d’un budget 
 Il se décline en 9 défis thématiques qui couvrent tous les champs de la performance sportive de très haut niveau de manière à accompagner de manière optimisée et opérationnelle les meilleurs athlètes français vers la haute performance. Ces thématiques abordent l’équilibre de vie et l’environnement de l’athlète, la prévention et le traitement des facteurs de risque, la cognition et la préparation mentale, les interactions homme-matériel et l’optimisation du matériel, l’apprentissage et l’optimisation du geste sportif, la quantification des charges d’entrainement, les big data et l’intelligence artificielle au service de la performance, la performance dans son environnement et enfin les spécificités du domaine paralympique.
 
 <!-- p. 20 -->
-<!-- pied-page: 18 -->
 
 ### 4.4 La sécurité
 

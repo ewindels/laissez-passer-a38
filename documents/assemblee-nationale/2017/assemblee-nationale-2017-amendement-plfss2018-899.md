@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1/5 -->
 
 APRÈS ART. 13 N° 899 ASSEMBLÉE NATIONALE
 
@@ -68,14 +67,13 @@ b) Le premier alinéa du II est supprimé ;
 
 <!-- p. 2 -->
 <!-- entete-page: APRÈS ART. 13 N° 899 -->
-<!-- pied-page: 2/5 -->
 
 « 4° Dont le titre alcoométrique n’excède pas 1,2 % vol. ou, dans le cas des bières au sens de l’article 520 A, 0,5 % vol.
 
 « Sont exclus du périmètre de cette contribution les laits infantiles premier et deuxième âges, les laits de croissance, les produits de nutrition entérale pour les personnes malades et les boissons à base de soja avec au minimum 2,9 % de protéines issues de la graine de soja.
 
 <!-- tableau id=p002-t224 pages=2 -->
-« II. – Lorsque la boisson mentionnée au I ne contient aucun édulcorant de synthèse, le tarif applicable est le suivant :
+- **Titre** : « II. – Lorsque la boisson mentionnée au I ne contient aucun édulcorant de synthèse, le tarif applicable est le suivant :
 
 | Quantité de sucre en kg de sucres ajoutés par hL de boisson | Tarif applicable (en euros par hL) |
 | --- | --- |
@@ -88,7 +86,7 @@ b) Le premier alinéa du II est supprimé ;
 <!-- /tableau -->
 
 <!-- tableau id=p002-t452 pages=2 -->
-« III. – Lorsque la boisson mentionnée au I contient des édulcorants de synthèses, le tarif applicable est le suivant :
+- **Titre** : « III. – Lorsque la boisson mentionnée au I contient des édulcorants de synthèses, le tarif applicable est le suivant :
 
 | Quantité de sucre en kg de sucres ajoutés par hL de boisson | Tarif applicable (en euros par hL) |
 | --- | --- |
@@ -108,7 +106,6 @@ Les tarifs fixés aux II et III sont relevés au 1er janvier de chaque année à
 
 <!-- p. 3 -->
 <!-- entete-page: APRÈS ART. 13 N° 899 -->
-<!-- pied-page: 3/5 -->
 
 « VI. – La contribution est due à raison des boissons mentionnées au I par leurs fabricants établis en France, leurs importateurs et les personnes qui réalisent en France des acquisitions intracommunautaires, sur toutes les quantités livrées à titre onéreux ou gratuit.
 
@@ -130,7 +127,6 @@ III. – Les pertes de recettes pour les organismes de sécurité sociale sont c
 
 <!-- p. 4 -->
 <!-- entete-page: APRÈS ART. 13 N° 899 -->
-<!-- pied-page: 4/5 -->
 
 # EXPOSÉ SOMMAIRE
 
@@ -154,6 +150,5 @@ Eu égard à cette situation, on ne peut se satisfaire d’une taxation qui frap
 
 <!-- p. 5 -->
 <!-- entete-page: APRÈS ART. 13 N° 899 -->
-<!-- pied-page: 5/5 -->
 
 Il s’agit donc de revoir entièrement cette addition de taxation en favorisant les produits les plus appropriés pour la santé des consommateurs.

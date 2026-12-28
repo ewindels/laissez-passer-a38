@@ -165,32 +165,30 @@ La loi organique du 17 décembre 2012 transpose en droit français les stipulati
 
 ### ÉVOLUTION DES CRÉDITS POUR 2014
 
-### RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
-
-<!-- tableau id=p009-t674 pages=9 unite="(en millions d’euros)" -->
-RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+<!-- tableau id=p009-t674 pages=9 -->
+- **Titre** : RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2013 (*) | LPFP 2014 (*) | LPFP 2015 (*) |
 | --- | --- | --- | --- |
 | Plafond des crédits de paiement | 493 | 497 | 503 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Conseil et contrôle de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
-### PLAFONDS DE LA MISSION
-
-<!-- tableau id=p010-t147 pages=10 unite="(en millions d’euros)" -->
-PLAFONDS DE LA MISSION
+<!-- tableau id=p010-t147 pages=10 -->
+- **Titre** : PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | PLF 2014 au format LPFP (1) (*) | PLF 2014 (*) | PLF 2014 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement |  | 508 | 645 |
 | Plafond des crédits de paiement | 494 | 494 | 630 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
 (1) Ce montant correspond aux autorisations de crédits pour 2014 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques. PROGRAMME 165 « CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES »
@@ -276,10 +274,8 @@ L'indicateur unique du HCFP n'est pas retenu au niveau de la mission mais dével
 
 ### OBJECTIF : Réduire les délais de jugement
 
-### Indicateur 165-1.1 : Délai prévisible moyen de jugement des affaires en stock
-
 <!-- tableau id=p013-t323 pages=13 -->
-Indicateur 165-1.1 : Délai prévisible moyen de jugement des affaires en stock
+- **Titre** : Indicateur 165-1.1 : Délai prévisible moyen de jugement des affaires en stock
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 165) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -291,10 +287,8 @@ Indicateur 165-1.1 : Délai prévisible moyen de jugement des affaires en stock
 
 ### OBJECTIF : Associer les principales organisations de la société civile à l’élaboration de la politique économique sociale et environnementale de la Nation
 
-### Indicateur 126-1.1 : Production intellectuelle du CESE
-
 <!-- tableau id=p013-t509 pages=13 -->
-Indicateur 126-1.1 : Production intellectuelle du CESE
+- **Titre** : Indicateur 126-1.1 : Production intellectuelle du CESE
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 126) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -304,10 +298,8 @@ Indicateur 126-1.1 : Production intellectuelle du CESE
 
 ### OBJECTIF : Contribuer à l’amélioration de la gestion publique et des politiques publiques
 
-### Indicateur 164-2.1 : Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
-
 <!-- tableau id=p013-t650 pages=13 -->
-Indicateur 164-2.1 : Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
+- **Titre** : Indicateur 164-2.1 : Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 164) | Unité | Prévision 2014 |
 | --- | --- | --- |
@@ -505,7 +497,7 @@ Un nouveau renforcement de sa capacité de jugement devrait permettre à cette j
 ### INDICATEUR 1.2 : Délai moyen constaté pour les affaires ordinaires
 
 <!-- tableau id=p022-t186 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -541,7 +533,7 @@ S’agissant de la CNDA, l’augmentation régulière du nombre de décisions re
 ### INDICATEUR 1.3 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans au Conseil d’Etat, dans les cours administratives d’appel et dans les tribunaux administratifs et depuis plus d’un an à la Cour nationale du droit d’asile
 
 <!-- tableau id=p023-t172 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,7 +562,7 @@ La CNDA poursuit sa politique de réduction du stock ancien. L’objectif cible 
 ### INDICATEUR 1.4 : Délai moyen de l’instance pour les affaires en cassation devant le Conseil d’Etat
 
 <!-- tableau id=p023-t674 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +591,7 @@ L'effort de productivité demandé à la juridiction administrative ne doit pas 
 ### INDICATEUR 2.1 : Taux d’annulation des décisions juridictionnelles
 
 <!-- tableau id=p024-t385 pages=24 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -643,7 +635,7 @@ Afin de mesurer les efforts des membres du Conseil d’État et des magistrats d
 ### INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’État, par magistrat des tribunaux administratifs et des cours administratives d’appel, ou par rapporteur de la Cour nationale du droit d’asile
 
 <!-- tableau id=p025-t423 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,7 +673,7 @@ Nombre d’affaires réglées par le Conseil d’État au cours de l’année (e
 ### INDICATEUR 3.2 : Nombre d’affaires réglées par agent de greffe
 
 <!-- tableau id=p026-t410 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -717,7 +709,7 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 ### INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d’Etat
 
 <!-- tableau id=p027-t544 pages=27 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,10 +736,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t254 pages=28 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -761,10 +751,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 | Total |  | 310 324 453 | 60 410 000 | 15 670 000 | 386 404 453 | 372 867 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t495 pages=28 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -783,10 +771,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t255 pages=29 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -800,10 +786,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 | Total |  | 303 824 395 | 80 580 000 | 12 000 000 | 390 000 | 396 794 395 | 372 867 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t496 pages=29 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -820,10 +804,8 @@ Les bons résultats obtenus les années précédentes, qui se sont traduits par 
 <!-- p. 30 -->
 <!-- entete-page: 30 Conseil d’État et autres juridictions administratives Programme n° 165 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p030-t237 pages=30 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -849,10 +831,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t221 pages=31 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -875,10 +855,8 @@ L’exercice 2014 ne présentera pas d’évolution très significative par rapp
 <!-- p. 32 -->
 <!-- entete-page: 32 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p032-t143 pages=32 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -891,10 +869,8 @@ DÉPENSES DE PERSONNEL
 | Total | 3 713 |  |  | 12 | \+13 | 3 738 | 310 324 453 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p032-t336 pages=32 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -928,10 +904,8 @@ Le plafond d'autorisation d'emplois 2014 (PAE) du programme 165 est fixé à 3 7
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p033-t162 pages=33 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -946,10 +920,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les tribunaux administratifs, les cours administratives d’appel et la Cour nationale du droit d’asile (CNDA) n’étant pas des « services régionaux ou départementaux », leurs effectifs ont été inscrits dans la rubrique « Autres ». Les emplois répartis en « Administration centrale » correspondent aux membres et agents du Conseil d’État inscrits dans les actions 1, 4, 5 et 6. Le reste du plafond d’emplois est inscrit dans la rubrique « Autres ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p033-t393 pages=33 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1001,10 +973,8 @@ Action n° 06 - fonction soutien
 
 Action n° 07 - Cour nationale du droit d’asile
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p034-t684 pages=34 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés (ETP ou effectifs physiques) | Ratios effectifs gestionnaires / effectifs gérés (ETP ou effectifs physiques) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › 2003 |
 | --- | --- | --- |
@@ -1019,7 +989,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
 <!-- tableau id=p035-t140 pages=35 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) | partiellement gérés (agents en détachement sortant et en MAD entrante) |
 | --- | --- | --- | --- |
@@ -1028,10 +998,8 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 Les agents de greffe des tribunaux administratifs et cours administratives d’appel (hors assistants de justice) sont gérés conjointement par le Conseil d’État et le ministère de l’intérieur, et figurent à ce titre dans la colonne des effectifs partiellement gérés. Ainsi, une part importante des activités de gestion des ressources humaines est réalisée pour le compte du ministère de l’intérieur. Les gestionnaires en charge exclusive de la gestion des agents de greffe (10 ETP) ont été retirés du total des effectifs gérants.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p035-t313 pages=35 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -1057,10 +1025,8 @@ Les agents de greffe des tribunaux administratifs et cours administratives d’a
 
 Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondant seront redéployés pour financer une partie du coût de la mesure. La catégorie « Rebasage de dépenses au profil atypique » correspond au coût des mesures liées aux comptes épargne temps (300 K€) ainsi qu’au remboursement des personnels mis à disposition d’autres structures (-1,3 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p035-t674 pages=35 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -1082,10 +1048,8 @@ Les coûts moyens d’entrée et sortie sont susceptibles de faire apparaître d
 
 Les crédits destinés au financement de la garantie individuelle du pouvoir d’achat et des mesures bas salaires sont estimés globalement à 1 M€.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p036-t247 pages=36 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1110,10 +1074,8 @@ Les principales mesures catégorielles concernent :
 
 Le « glissement vieillesse technicité » positif prévu en 2014 est estimé à +2,7% soit +3,29 M€. Le « glissement vieillesse technicité » négatif prévu en 2014 est estimé à -1% soit -1,26 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p036-t636 pages=36 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -1130,10 +1092,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2014 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p037-t150 pages=37 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -1148,10 +1108,8 @@ PRESTATIONS SOCIALES
 
 Les congés de longue durée sont imputés depuis le 1er janvier 2012 sur la catégorie 21 « Rémunérations d’activité ».
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p037-t337 pages=37 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1168,10 +1126,8 @@ Les crédits de l’action sociale en faveur des membres et agents du Conseil d�
 
 Toutefois, le programme « Conseil d’État et autres juridictions administratives » ne comprend pas les crédits de l’action sociale en faveur des agents de greffe des tribunaux administratifs et des cours administratives d’appel, qui relèvent statutairement du ministère de l’intérieur. Les dotations relatives à cette action sont inscrites au budget du ministère de l’intérieur. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p037-t644 pages=37 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1196,15 +1152,13 @@ INDICATEURS IMMOBILIERS
 |  |  | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 0.0 CP 0.0 | AE 14.2 CP 13.0 | AE 11.9 CP 11.0 |
 |  |  | 12 | Coût des travaux structurants | € | AE 2 000 000 CP 1 050 000 | AE 6 016 577 CP 2 485 000 | AE 8 016 577 CP 3 535 000 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Au-delà du recensement de l’ensemble des surfaces, la direction des affaires immobilières du Conseil d’Etat s’est engagée dans une démarche de recherche d’économies, grâce notamment à la maîtrise des coûts de maintenance, la réalisation de diagnostics thermiques et la mise en œuvre systématique des garanties des droits de l’Etat sur les travaux réalisés.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Au-delà du recensement de l’ensemble des surfaces, la direction des affaires immobilières du Conseil d’Etat s’est engagée dans une démarche de recherche d’économies, grâce notamment à la maîtrise des coûts de maintenance, la réalisation de diagnostics thermiques et la mise en œuvre systématique des garanties des droits de l’Etat sur les travaux réalisés.
 <!-- /tableau -->
 
 Cette démarche, s’inscrivant nécessairement dans le moyen et le long terme, constitue un enjeu important qui sera poursuivi avec rigueur. La base de données patrimoniale, en cours de développement, sera déployée avant la fin de l’année 2013. Elle devrait contribuer de manière importante à la tenue de ces objectifs, au-delà de la fiabilisation et de l’uniformisation de l’ensemble des éléments techniques liés aux bâtiments.
 
-### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p038-t413 pages=38 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 |  | Réalisation 2012 | Prévision 2013 | Prévision 2014 |
 | --- | --- | --- | --- |
@@ -1219,20 +1173,16 @@ L’année 2014 ne devrait pas connaître d’opération exceptionnelle en dehor
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p039-t196 pages=39 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 93 236 114 |  | 107 850 074 | 68 810 290 | 104 595 123 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p039-t311 pages=39 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -1245,10 +1195,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2013
 | Totaux | 64 980 000 | 18 462 321 | 15 771 327 | 81 811 475 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p039-t529 pages=39 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -1269,7 +1217,7 @@ Le montant des engagements non soldés au 31/12/2013 s’élève à 104,6 M€. 
 ### ACTION n° 01 Fonction juridictionnelle : Conseil d’État
 
 <!-- tableau id=p040-t213 pages=40 -->
-6,6 %
+- **Titre** : 6,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1280,7 +1228,7 @@ Le montant des engagements non soldés au 31/12/2013 s’élève à 104,6 M€. 
 Cette action recouvre l’ensemble de l’activité contentieuse du Conseil d’État. Le Conseil d’État est l’échelon suprême de la juridiction administrative, chargé de juger les litiges entre les particuliers et l’administration. Il est le juge de cassation des arrêts des cours administratives d’appel, des jugements des tribunaux administratifs insusceptibles d’appel et des décisions des juridictions administratives spécialisées. Il peut aussi être juge en premier et dernier ressort des affaires dont la nature ou l’importance justifie qu’il soit dérogé à la compétence naturelle du juge de première instance et au principe de double juridiction. Ces compétences en premier et dernier ressort ont été recentrées par le décret du 22 février 2010. Le Conseil d’État est notamment compétent en premier et dernier ressort pour connaître des recours dirigés contre certains actes tels que les ordonnances du Président de la République et les décrets, contre les actes réglementaires des ministres et des autres autorités à compétence nationale, contre les circulaires et instructions de portée générale des mêmes autorités. Il est également compétent en premier et dernier ressort pour les litiges relatifs au recrutement, à la discipline et à la fin de fonctions des agents publics nommés par décret du Président de la République ainsi que pour le contentieux des élections européennes et régionales. Enfin, il est compétent en appel pour connaître du contentieux des élections municipales et cantonales et des questions préjudicielles, notamment sur l’appréciation de la légalité d’actes administratifs, posées par les juridictions judiciaires. La section du contentieux du Conseil d’État est chargée de mettre en œuvre l’action juridictionnelle du Conseil d’État. Elle comprend : dix sous-sections, un département du greffe et de la coordination des services administratifs, un bureau d’aide à la décision, un bureau d’aide juridictionnelle, un bureau de suivi de l’activité contentieuse et un bureau des référés et des compétences des présidents. Elle dispose par ailleurs, pour l’aider dans sa tâche, d’un centre de recherches et de diffusion juridiques. Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis. ACTION n° 02 Fonction juridictionnelle : Cours administratives d’appel
 
 <!-- tableau id=p040-t702 pages=40 -->
-12,8 %
+- **Titre** : 12,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1296,7 +1244,7 @@ Cette action recouvre l’ensemble de l’activité contentieuse des cours admin
 Elles sont devenues les juges d’appel de droit commun des tribunaux administratifs, à l’exception, notamment, du contentieux des élections municipales et cantonales et des questions préjudicielles des juridictions judiciaires, qui relèvent du Conseil d’État en appel. Il existe actuellement huit cours administratives d’appel (Bordeaux, Douai, Lyon, Marseille, Nancy, Nantes, Paris et Versailles). Les cours administratives d’appel sont organisées et se prononcent conformément aux dispositions du code de justice administrative. Elles sont présidées par un conseiller d’État et sont composées de présidents de chambre, d’assesseurs, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues. ACTION n° 03 Fonction juridictionnelle : Tribunaux administratifs
 
 <!-- tableau id=p041-t320 pages=41 -->
-38,4 %
+- **Titre** : 38,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1307,7 +1255,7 @@ Elles sont devenues les juges d’appel de droit commun des tribunaux administra
 Cette action recouvre l’ensemble de l’activité contentieuse des tribunaux administratifs. Les tribunaux administratifs ont été créés en 1953. Ils sont depuis cette date les juges administratifs de droit commun en premier ressort des litiges administratifs. Il existe 42 tribunaux, dont 31 en France métropolitaine (Amiens, Bastia, Besançon, Bordeaux, Caen, Cergy-Pontoise, Châlons-en-Champagne, Clermont-Ferrand, Dijon, Grenoble, Lille, Limoges, Lyon, Marseille, Melun, Montpellier, Montreuil, Nancy, Nantes, Nice, Nîmes, Orléans, Paris, Pau, Poitiers, Rennes, Rouen, Strasbourg, Toulon, Toulouse, Versailles), auxquels s’ajoutent 11 tribunaux administratifs d’outre-mer (Cayenne, Fort-de-France, Saint-Denis de la Réunion, Nouvelle-Calédonie, Basse-Terre, Saint-Pierre-et-Miquelon, Polynésie française, Mayotte, Wallis et Futuna, Saint-Barthélemy et Saint-Martin). Ils ont succédé, avec de profonds changements, aux conseils de préfecture qui avaient été créés dans chaque département par la loi du 28 pluviôse an VIII. Les tribunaux administratifs sont organisés et se prononcent conformément aux dispositions du code de justice administrative. Ils sont composés d’un président, de présidents de chambre, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues. ACTION n° 04 Fonction consultative
 
 <!-- tableau id=p041-t650 pages=41 -->
-2,8 %
+- **Titre** : 2,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1323,7 +1271,7 @@ Cette action recouvre l’ensemble de l’activité consultative du Conseil d’
 Le Conseil d’État peut, par ailleurs, être consulté par le Gouvernement sur toute question ou difficulté d’ordre juridique ou administratif. L’activité consultative du Conseil d’Etat a été notablement renforcée par les dispositions issues de la révision constitutionnelle du 23 juillet 2008, qui permettent au président d'une assemblée parlementaire de soumettre pour avis au Conseil d'État, avant son examen en commission, une proposition de loi déposée par l'un des membres de cette assemblée. L’action consultative du Conseil d’État relève de cinq sections administratives : la section de l’intérieur, la section des finances, la section des travaux publics, la section sociale et la section de l’administration, qui a été créée par le décret n°2008-225 du 6 mars 2008. Les affaires sont réparties entre ces cinq sections, conformément aux dispositions d’un arrêté du Premier ministre et du garde des sceaux, ministre de la justice, pris sur proposition du vice-président du Conseil d’État. Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de loi), sont soumis à l’Assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente. Les cours administratives d’appel et les tribunaux administratifs sont également investis d’une fonction consultative. Ils peuvent, en effet, être saisis de demandes d’avis par les préfets.
 
 <!-- tableau id=p042-t363 pages=42 -->
-ACTION n° 05 4,2 % Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
+- **Titre** : ACTION n° 05 4,2 % Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1349,7 +1297,7 @@ La fonction « études » est exercée par la section du rapport et des études 
 ### ACTION n° 06 Soutien
 
 <!-- tableau id=p043-t159 pages=43 -->
-29,5 %
+- **Titre** : 29,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1372,10 +1320,8 @@ Les crédits de titre 2 de cette action retracent l’activité des services adm
 
 L’intégralité des crédits hors titre 2 est affectée à l’action soutien, dont toutes les actions du programme sont bénéficiaires. Les dépenses de fonctionnement (titre 3) comprennent les dépenses de frais de justice (sous-action 06-01) et les autres dépenses de fonctionnement (sous-action 06-02), tandis que les dépenses d’investissement (titre 5) correspondent aux immobilisations corporelles (travaux immobiliers) et incorporelles (projets informatiques).
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t649 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Dépenses de fonctionnement (titre 3) | AE 2014 en M€ | CP 2014 en M€ |
 | --- | --- | --- |
@@ -1401,7 +1347,7 @@ Les dépenses de frais de justice en matière administrative sont essentiellemen
 <!-- /tableau -->
 
 <!-- tableau id=p044-t304 pages=44 -->
-Ces frais de justice se répartissent sur les quatre niveaux de juridiction de la manière suivante :
+- **Titre** : Ces frais de justice se répartissent sur les quatre niveaux de juridiction de la manière suivante :
 
 | Niveau de juridiction | AE=CP 2014 en M€ |
 | --- | --- |
@@ -1415,7 +1361,7 @@ Ces frais de justice se répartissent sur les quatre niveaux de juridiction de l
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
 <!-- tableau id=p044-t486 pages=44 -->
-Les dépenses de fonctionnement courant affectées à la fonction soutien sont réparties ainsi entre les quatre niveaux de juridiction :
+- **Titre** : Les dépenses de fonctionnement courant affectées à la fonction soutien sont réparties ainsi entre les quatre niveaux de juridiction :
 
 | Niveau de juridiction | AE 2014 en M€ | CP 2014 en M€ |
 | --- | --- | --- |
@@ -1478,10 +1424,8 @@ Les dépenses d’informatique (6,28 M€ en AE et 5,38 M€ en CP) sont entièr
 | Total | 6,28 | 5,38 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p045-t674 pages=45 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Nature de l’investissement | AE 2014 en M€ | CP 2014 en M€ |
 | --- | --- | --- |
@@ -1498,7 +1442,7 @@ Les AE demandées en matière d’investissement immobilier vont notamment perme
 ### ACTION n° 07 Cour nationale du droit d’asile
 
 <!-- tableau id=p046-t159 pages=46 -->
-5,8 %
+- **Titre** : 5,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1577,10 +1521,9 @@ P309 Entretien des bâtiments de l’Etat
 
 07- Cour nationale du droit d’asile
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p047-t603 pages=47 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p047-t603 pages=47 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1593,13 +1536,15 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 07 - Cour nationale du droit d’asile | 22 232 | \+11 586 |  | 33 818 | \+52,1 % |
 | Total | 375 327 | 0 | \+250 | 375 578 | \+0,1 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 Conseil d’État et autres juridictions administratives Programme n° 165 ANALYSE DES COÛTS PLF 2014 -->
 
-<!-- tableau id=p048-t144 pages=48 unite="(en milliers d’euros)" -->
+<!-- tableau id=p048-t144 pages=48 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -250 |
@@ -1609,10 +1554,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
-
 <!-- tableau id=p048-t298 pages=48 -->
-INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 
 |  |  |
 | --- | --- |
@@ -1621,10 +1564,8 @@ INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p048-t382 pages=48 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -1777,7 +1718,7 @@ En milieu de mandature le nombre total de « production intellectuelle » (avis,
 ### INDICATEUR 1.2 : Activités partenariales
 
 <!-- tableau id=p054-t597 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1801,7 +1742,7 @@ Le nombre de personnes participant aux colloques et événements va augmenter en
 ### INDICATEUR 1.3 : Diffusion des avis du CESE et mention dans la presse de l’institution et de ses travaux
 
 <!-- tableau id=p055-t245 pages=55 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1826,7 +1767,7 @@ Le nouveau sous-indicateur concernant le pourcentage de recettes de valorisation
 ### INDICATEUR 2.1 : Assiduité aux réunions
 
 <!-- tableau id=p055-t658 pages=55 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1848,7 +1789,7 @@ Peu d’évolution prévue pour ces deux indicateurs qui font apparaitre d’ore
 ### INDICATEUR 2.2 : Fonctionnement
 
 <!-- tableau id=p056-t220 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1867,7 +1808,7 @@ Il est prévu d’une part une diminution des dépenses de fonctionnement et d�
 ### INDICATEUR 2.3 : Gestion environnementale de l’institution
 
 <!-- tableau id=p056-t476 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1894,10 +1835,8 @@ Le CESE a prévu de s’engager à court terme dans une politique volontaire de 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t254 pages=57 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1907,10 +1846,8 @@ Le CESE a prévu de s’engager à court terme dans une politique volontaire de 
 | Total |  | 32 740 217 | 4 865 000 | 5 000 000 | 42 605 217 | 1 700 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t405 pages=57 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1925,10 +1862,8 @@ Le CESE a prévu de s’engager à court terme dans une politique volontaire de 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1938,10 +1873,8 @@ Le CESE a prévu de s’engager à court terme dans une politique volontaire de 
 | Total |  | 32 740 217 | 4 365 000 | 1 550 000 | 50 000 | 38 705 217 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t405 pages=58 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1954,10 +1887,8 @@ Le CESE a prévu de s’engager à court terme dans une politique volontaire de 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 126 Conseil économique, social et environnemental 59 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1981,10 +1912,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p060-t221 pages=60 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1994,10 +1923,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 32 740 217 | 9 865 000 | 42 605 217 | 32 740 217 | 5 715 000 | 38 455 217 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p060-t384 pages=60 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2035,10 +1962,8 @@ Instituée par la loi n° 57-761 du 10 juillet 1957, confirmée par l’article 
 
 Pour 2014, le financement budgétaire de la Caisse de retraites est prévu pour 7 763 288 € dont 2 863 288 € au titre de la cotisation du double et 4 900 000 € pour la subvention dite d’équilibre. À noter que le montant ouvert par le projet de loi de finances au titre de la subvention d’équilibre pourra être complété par les attributions de produits provenant de la valorisation du Palais d’Iéna. Le CESE a mis en place au 1er juillet 2011 un certain nombre de mesures visant à stabiliser le fonds de réserve de la Caisse de retraite : augmentation des taux de cotisation, diminution des annuités de pensions et création d’une cotisation de sauvegarde.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p061-t519 pages=61 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -2048,10 +1973,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 61 187 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p061-t654 pages=61 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p061-t654 pages=61 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2069,10 +1993,8 @@ Il est prévu en 2014 de compenser les sorties définitives du programme (5 ETP,
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p062-t362 pages=62 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -2085,10 +2007,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 159 | 156 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p062-t530 pages=62 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2123,10 +2043,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondant seront redéployés pour contribuer au financement du coût de la mesure.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p063-t377 pages=63 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -2136,10 +2054,8 @@ COÛTS ENTRÉE-SORTIE
 
 (*) y compris charges sociales hors CAS Pensions.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p063-t492 pages=63 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -2151,10 +2067,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 | Cotisation employeur FSPOEIE |  |  |
 <!-- /tableau -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p063-t632 pages=63 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -2170,10 +2084,8 @@ PRESTATIONS SOCIALES
 <!-- p. 64 -->
 <!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p064-t150 pages=64 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2188,10 +2100,8 @@ ACTION SOCIALE – HORS TITRE 2
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p064-t354 pages=64 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale |
 | --- | --- | --- | --- | --- |
@@ -2208,7 +2118,7 @@ INDICATEURS IMMOBILIERS
 | + | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 353 CP 42 |
 | + | 12 | Coût des travaux structurants | € | AE CP |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -2288,10 +2198,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 5 715 000 850 000 850 000 2 450 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p065-t529 pages=65 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -2306,7 +2214,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 ### ACTION n° 01 Représentation des activités économiques et sociales
 
 <!-- tableau id=p066-t213 pages=66 -->
-64 %
+- **Titre** : 64 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -2316,10 +2224,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 Sur le plan de la représentation des activités économiques et sociales, le Conseil économique, social et environnemental (CESE) est composé de 233 conseillers. La loi organique du 29 décembre 1958 modifiée précise la composition du CESE et fixe les catégories de représentation. Le nombre de 233 membres a été confirmé à l’occasion de la dernière réforme constitutionnelle et la composition du Conseil a été modifiée par la loi organique du 28 juin 2010. Les conseillers sont désignés pour 5 ans renouvelables. Leur profil est très varié, la composition permet à  des catégories socio- professionnelles peu présentes dans le champ de la prise de décision politique de s’exprimer. Aux conseillers s’ajoutent 72 personnalités associées qui assurent un rôle d’expert auprès d’une section dans le cadre d’une mission et pour une durée déterminée.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t458 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2344,7 +2250,7 @@ Les crédits de déplacement des membres sont estimés à 1 300 000 €.
 ### ACTION n° 02 Fonctionnement de l’institution
 
 <!-- tableau id=p067-t159 pages=67 -->
-33,2 %
+- **Titre** : 33,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -2354,10 +2260,8 @@ Les crédits de déplacement des membres sont estimés à 1 300 000 €.
 
 Cette action isole les moyens nécessaires au bon fonctionnement de l’institution dans tous ses aspects, qu’il s’agisse de ressources humaines où un important effort de polyvalence est réalisé, de gestion logistique où l’accent est mis sur le respect des normes environnementales, ou encore de l’entretien et de la modernisation d’un bâtiment partiellement classé. Ce dernier point revêt pour quelques années une importance toute particulière, le plan pluriannuel d’investissement ayant aussi pour finalité de faire progresser les recettes de valorisation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t354 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2382,7 +2286,7 @@ Les crédits de fonctionnement prévus sont de 2 880 000 €. Le montant est en 
 ### ACTION n° 03 Communication et international
 
 <!-- tableau id=p068-t159 pages=68 -->
-2,8 %
+- **Titre** : 2,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -2515,7 +2419,7 @@ La Cour des comptes garantit la qualité des comptes publics notamment par la ce
 ### INDICATEUR 1.1 : Part contrôlée des comptes tenus par les comptables publics (en masse financière)
 
 <!-- tableau id=p072-t475 pages=72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2539,7 +2443,7 @@ La fourchette définie demeure constante afin de garantir un exercice équilibr�
 ### INDICATEUR 1.2 : Effets sur les comptes des travaux de certification
 
 <!-- tableau id=p073-t148 pages=73 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2596,7 +2500,7 @@ La cible fixée correspond à un juste milieu recherché entre des recommandatio
 ### INDICATEUR 2.2 : Délais des travaux d’examen de la gestion
 
 <!-- tableau id=p074-t439 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2634,7 +2538,7 @@ Cet objectif correspond aux travaux effectués par la Cour dans le cadre de sa m
 ### INDICATEUR 3.1 : Réalisation des travaux demandés par les pouvoirs publics dans les délais
 
 <!-- tableau id=p075-t434 pages=75 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2656,7 +2560,7 @@ La cible retenue reflète la volonté de la Cour d’apporter un concours utile 
 ### INDICATEUR 3.2 : Nombre d’auditions au Parlement
 
 <!-- tableau id=p075-t700 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2685,7 +2589,7 @@ La Cour rend publique une part croissante de ses travaux. Sont disponibles en li
 ### INDICATEUR 4.1 : Nombre de retombées presse
 
 <!-- tableau id=p076-t582 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2717,7 +2621,7 @@ La progression de la cible pour cet indicateur intègre une modification du mode
 ### INDICATEUR 4.2 : Fréquentation du site Internet des juridictions financières
 
 <!-- tableau id=p077-t224 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2739,7 +2643,7 @@ Cet objectif concerne la mise en jeu de la responsabilité des comptables public
 ### INDICATEUR 5.1 : Délais de jugement
 
 <!-- tableau id=p077-t608 pages=77 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2764,7 +2668,7 @@ Cet objectif concerne la fonction pilotage, ainsi que la fonction soutien, garan
 ### INDICATEUR 6.1 : Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p078-t376 pages=78 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2794,10 +2698,8 @@ Les cibles fixées pour ce ratio correspondent à des effectifs permettant de pr
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p079-t254 pages=79 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2811,10 +2713,8 @@ Les cibles fixées pour ce ratio correspondent à des effectifs permettant de pr
 | Total |  | 188 053 319 | 26 230 732 | 594 649 | 50 000 | 214 928 700 | 1 120 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p079-t479 pages=79 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2833,10 +2733,8 @@ Les cibles fixées pour ce ratio correspondent à des effectifs permettant de pr
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p080-t255 pages=80 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2850,10 +2748,8 @@ Les cibles fixées pour ce ratio correspondent à des effectifs permettant de pr
 | Total |  | 189 358 830 | 29 044 344 | 506 000 | 50 000 | 218 959 174 | 1 382 994 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p080-t480 pages=80 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2870,10 +2766,8 @@ Les cibles fixées pour ce ratio correspondent à des effectifs permettant de pr
 <!-- p. 81 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 164 Cour des comptes et autres juridictions financières 81 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p081-t237 pages=81 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -2899,10 +2793,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p082-t221 pages=82 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2936,10 +2828,8 @@ Le décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 83 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p083-t159 pages=83 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -2949,10 +2839,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 701 595 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p083-t294 pages=83 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p083-t294 pages=83 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3041,10 +2930,8 @@ La prévision porte sur le retour de 22 magistrats (réintégration après déta
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p085-t441 pages=85 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -3059,10 +2946,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les agents de la Cour des comptes figurent sur la ligne « Administration centrale » et ceux des chambres régionales et territoriales des comptes sur la ligne « Services régionaux ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p085-t634 pages=85 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3080,7 +2965,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p086-t133 pages=86 -->
-Ventilation des ETPT et de la masse salariale par action
+- **Titre** : Ventilation des ETPT et de la masse salariale par action
 
 |  | ETPT | Coût total en M€ | Coût hors CAS pensions en M€ |
 | --- | --- | --- | --- |
@@ -3097,10 +2982,8 @@ Ventilation des ETPT et de la masse salariale par action
 <!-- p. 87 -->
 <!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 87 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p087-t137 pages=87 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -3126,10 +3009,8 @@ Ventilation des ETPT et de la masse salariale par action
 
 Le Gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents, les mesures bas salaires et la GIPA seraient alors devenues sans objet, et les montants correspondants seront redéployés pour financer une partie du coût de la mesure.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p087-t461 pages=87 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -3148,10 +3029,8 @@ Le PLF 2014 intègre un montant de 0,3 M€ au titre de la garantie individuelle
 <!-- p. 88 -->
 <!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p088-t135 pages=88 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût 2014 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3169,10 +3048,8 @@ Au titre des mesures catégorielles, il est prévu de consacrer 0,4 M€ aux ava
 
 Le GVT positif moyen prévisionnel des personnels des juridictions financières s’élève à 3 %.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p088-t508 pages=88 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -3189,10 +3066,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale pens
 <!-- p. 89 -->
 <!-- entete-page: PLF 2014 Cour des comptes et autres juridictions financières JUSTIFICATION AU PREMIER EURO Programme n° 164 89 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p089-t150 pages=89 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -3207,10 +3082,8 @@ PRESTATIONS SOCIALES
 
 Les crédits consacrés aux prestations sociales sont estimés à 0,7 M€ dont près des deux tiers concernent le remboursement des trajets domicile – travail.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p089-t349 pages=89 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -3235,10 +3108,8 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 
 - la médecine de prévention. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p089-t655 pages=89 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3263,13 +3134,11 @@ INDICATEURS IMMOBILIERS
 |  |  | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 12,09 CP 12,09 | AE 8,34 CP 8,34 | AE 9,30 CP 9,30 |
 |  |  | 12 | Coût des travaux structurants | € | AE 0 CP 62 872 | AE 0 CP 0 | AE 0 CP 62 872 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Au lieu de « Administration centrale », il convient de lire « Cour des comptes » et au lieu de « Services déconcentrés », il convient de lire « Chambres régionales et territoriales des comptes ». Sur les surfaces Les surfaces indiquées sont issues de la base de données CHORUS RE-FX établie et actualisée depuis le 1er février 2010. À la suite de la loi n° 2011-1862 du 13 décembre 2011 relative à la répartition des contentieux et à l’allègement de certaines procédures juridictionnelles, ainsi que du décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des chambres régionales des comptes, l’achèvement de la réorganisation territoriale des chambres régionales des comptes devrait permettre, sur l’exercice 2014, la consolidation définitive des surfaces dans l’outil CHORUS RE-FX. Elle s’inscrira en cohérence avec les orientations de la politique immobilière de l’Etat, déclinées dans le cadre du schéma pluriannuel de stratégie immobilière (SPSI) des juridictions financières établi en liaison avec les services de France Domaine. Par ailleurs, le relèvement des seuils d’apurement administratif des comptes, consécutif à la loi précitée, ainsi que le développement de la dématérialisation, devraient conduire à moyen terme à une réduction substantielle des surfaces occupées par les archives. A ce titre, au cours des exercices 2014 et 2015, il est prévu de compléter le SPSI d’un schéma directeur relatif au stockage des archives. Sur l'occupation Le coût de l'entretien courant (ligne 8) correspond à la prévision de dépenses de titre 3 sur le compte catégorie de produits 04.03.04 « entretien divers » du programme 164. Ainsi, les dépenses projetées en « administration centrale » sont principalement destinées à poursuivre l’aménagement et la maintenance des cabinets du Palais Cambon. Pour ce qui concerne les dépenses relevant des « services déconcentrés », il est notamment prévu de poursuivre les travaux d’aménagement, de réorganisation spatiale et de recâblage informatique de bureaux, en cohérence avec les orientations du SPSI et dans le cadre des réaménagements accompagnant la réforme de la cartographie des CRTC. Sur l'entretien lourd Le coût de l’entretien lourd (ligne 10) correspond à la prévision de dépenses sur le titre 5 des programmes 164 et 309. Sur le programme 164, il est prévu de financer des travaux de mise aux normes de sécurité (remplacement des portes coupe-feu). La mobilisation des crédits du programme 309 vise principalement à améliorer la performance énergétique des bâtiments domaniaux des CRTC (remplacement des menuiseries et des stores thermiques notamment), en cohérence avec les orientations interministérielles en matière de développement durable et le SPSI. Les dépenses portant sur les travaux structurants (ligne 12) correspondent aux derniers paiements liés à la levée des garanties concernant les travaux de restructuration du siège de la chambre territoriale des comptes de Nouvelle-Calédonie.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Au lieu de « Administration centrale », il convient de lire « Cour des comptes » et au lieu de « Services déconcentrés », il convient de lire « Chambres régionales et territoriales des comptes ». Sur les surfaces Les surfaces indiquées sont issues de la base de données CHORUS RE-FX établie et actualisée depuis le 1er février 2010. À la suite de la loi n° 2011-1862 du 13 décembre 2011 relative à la répartition des contentieux et à l’allègement de certaines procédures juridictionnelles, ainsi que du décret n° 2012-255 du 23 février 2012 relatif au siège et au ressort des chambres régionales des comptes, l’achèvement de la réorganisation territoriale des chambres régionales des comptes devrait permettre, sur l’exercice 2014, la consolidation définitive des surfaces dans l’outil CHORUS RE-FX. Elle s’inscrira en cohérence avec les orientations de la politique immobilière de l’Etat, déclinées dans le cadre du schéma pluriannuel de stratégie immobilière (SPSI) des juridictions financières établi en liaison avec les services de France Domaine. Par ailleurs, le relèvement des seuils d’apurement administratif des comptes, consécutif à la loi précitée, ainsi que le développement de la dématérialisation, devraient conduire à moyen terme à une réduction substantielle des surfaces occupées par les archives. A ce titre, au cours des exercices 2014 et 2015, il est prévu de compléter le SPSI d’un schéma directeur relatif au stockage des archives. Sur l'occupation Le coût de l'entretien courant (ligne 8) correspond à la prévision de dépenses de titre 3 sur le compte catégorie de produits 04.03.04 « entretien divers » du programme 164. Ainsi, les dépenses projetées en « administration centrale » sont principalement destinées à poursuivre l’aménagement et la maintenance des cabinets du Palais Cambon. Pour ce qui concerne les dépenses relevant des « services déconcentrés », il est notamment prévu de poursuivre les travaux d’aménagement, de réorganisation spatiale et de recâblage informatique de bureaux, en cohérence avec les orientations du SPSI et dans le cadre des réaménagements accompagnant la réforme de la cartographie des CRTC. Sur l'entretien lourd Le coût de l’entretien lourd (ligne 10) correspond à la prévision de dépenses sur le titre 5 des programmes 164 et 309. Sur le programme 164, il est prévu de financer des travaux de mise aux normes de sécurité (remplacement des portes coupe-feu). La mobilisation des crédits du programme 309 vise principalement à améliorer la performance énergétique des bâtiments domaniaux des CRTC (remplacement des menuiseries et des stores thermiques notamment), en cohérence avec les orientations interministérielles en matière de développement durable et le SPSI. Les dépenses portant sur les travaux structurants (ligne 12) correspondent aux derniers paiements liés à la levée des garanties concernant les travaux de restructuration du siège de la chambre territoriale des comptes de Nouvelle-Calédonie.
 <!-- /tableau -->
 
-### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p090-t730 pages=90 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 |  | Réalisation 2012 | Prévision 2013 | Prévision 2014 |
 | --- | --- | --- | --- |
@@ -3299,20 +3168,16 @@ Le ratio d’efficience bureautique a été établi en prenant en compte :
 <!-- p. 92 -->
 <!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p092-t170 pages=92 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 13 878 468 |  | 35 442 208 | 35 750 529 | 11 441 811 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p092-t311 pages=92 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -3325,10 +3190,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 29 175 840 | 4 969 687 | 2 787 855 | 2 344 810 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p092-t533 pages=92 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -3345,7 +3208,7 @@ Au 31 décembre 2012, le montant des engagements non couverts par des paiements,
 ### ACTION n° 21 Examen des comptes publics
 
 <!-- tableau id=p093-t213 pages=93 -->
-18,3 %
+- **Titre** : 18,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3362,7 +3225,7 @@ En deuxième lieu, elles exercent un contrôle juridictionnel sur les comptes de
 Enfin, à l’occasion de leurs contrôles de la gestion des collectivités et organismes publics, elles vérifient la qualité et la régularité de leurs comptes.
 
 <!-- tableau id=p093-t480 pages=93 -->
-En outre, le Premier président exerce les fonctions de commissaire aux comptes d’organisations internationales. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : En outre, le Premier président exerce les fonctions de commissaire aux comptes d’organisations internationales. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3383,7 +3246,7 @@ Les autres crédits de fonctionnement ainsi que les crédits d’investissement 
 ### ACTION n° 22 Contrôle des finances publiques
 
 <!-- tableau id=p094-t159 pages=94 -->
-7,4 %
+- **Titre** : 7,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3400,7 +3263,7 @@ En outre, en application de la loi organique du 1er août 2001 relative aux lois
 Pour leur part, les chambres régionales et territoriales des comptes rendent des avis sur les budgets et comptes locaux, sur saisine des préfets, ainsi que sur les marchés et conventions de délégations de service public. ACTION n° 23 Contrôle des gestions publiques
 
 <!-- tableau id=p094-t491 pages=94 -->
-28 %
+- **Titre** : 28 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3424,7 +3287,7 @@ Par ailleurs, la Cour peut exercer des contrôles à l’égard de certains orga
 ### ACTION n° 24 Evaluation des politiques publiques
 
 <!-- tableau id=p095-t159 pages=95 -->
-16,1 %
+- **Titre** : 16,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3437,7 +3300,7 @@ La Cour évalue les politiques publiques. Elle apprécie notamment l’efficienc
 Depuis la loi constitutionnelle du 23 juillet 2008, l’évaluation des politiques publiques participe des missions d’assistance au Parlement et au Gouvernement incombant à la Cour. Les chambres régionales et territoriales des comptes peuvent contribuer à cette mission. ACTION n° 25 Information des citoyens
 
 <!-- tableau id=p095-t359 pages=95 -->
-3,4 %
+- **Titre** : 3,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3454,7 +3317,7 @@ La plupart des travaux des chambres régionales et territoriales des comptes son
 L’action recouvre aujourd’hui l’activité de publication (pilotée par le rapporteur général du comité des rapports publics et des programmes et la direction de la communication), ainsi que l’activité de représentation de la Cour et des chambres régionales et territoriales des comptes, assurée par le Premier président, le Procureur général, les présidents de chambre, les présidents de chambre régionale et territoriale ou les autres magistrats qui y concourent. ACTION n° 26 Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics
 
 <!-- tableau id=p095-t642 pages=95 -->
-2,2 %
+- **Titre** : 2,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3472,7 +3335,7 @@ Par ailleurs, à l’égard de l’ensemble des gestionnaires, et notamment des 
 La Cour de discipline budgétaire et financière sanctionne directement les irrégularités ou les fautes de gestion commises par tous les gestionnaires. ACTION n° 27 Pilotage et soutien des juridictions financières
 
 <!-- tableau id=p096-t238 pages=96 -->
-24,6 %
+- **Titre** : 24,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -3511,7 +3374,7 @@ Toutes les dépenses de fonctionnement indivises de la Cour des comptes et des a
 Il s’agit des dépenses liées à l’immobilier, à l’informatique et aux télécommunications, au fonctionnement courant ainsi qu’aux ressources humaines. Le budget alloué au fonctionnement des services de la Cour et des chambres régionales et territoriales des comptes (CRTC) s’élève à 24,83 M€ en AE et à 26,06 M€ en CP.
 
 <!-- tableau id=p097-t185 pages=97 -->
-La prévision de consommation des crédits du titre 3 inscrits sur cette action est la suivante :
+- **Titre** : La prévision de consommation des crédits du titre 3 inscrits sur cette action est la suivante :
 
 | Unités de justification | Montant prévisionnel (AE) en M€ | Montant prévisionnel (CP) en M€ | % en AE | % en CP |
 | --- | --- | --- | --- | --- |
@@ -3521,7 +3384,7 @@ La prévision de consommation des crédits du titre 3 inscrits sur cette action 
 | Ressources humaines | 2,30 | 2,34 | 9,3 % | 9,0 % |
 | Total | 24,83 | 26,06 | 100 % | 100 % |
 
-* Y compris les loyers budgétaires. Parmi les dépenses du titre 3, les dépenses immobilières (12,31 M€ en CP) représentent près de la moitié des crédits demandés. Sur ce montant, la dépense prévisionnelle relative aux loyers s’élève à 7 M€, y compris les loyers budgétaires qui représentent 2,5 M€. Le solde intègre notamment les crédits concernant les fluides pour 0,85 M€, le nettoyage des locaux pour 1 M€, le gardiennage pour 0,7 M€, ainsi que les travaux (dont certains ont été engagés en 2013) et l’entretien courant pour 2,7 M€. La prévision de dépenses intègre en 2014 une économie globale attendue de 0,95 M€ qui est la conséquence de la réforme de la carte des chambres régionales des comptes (fermeture des sièges des sept CRC regroupées). Sur l’exercice 2014, ces économies sont partiellement compensées par les coûts d’aménagements et de mise aux normes des locaux des sept CRC de regroupement, notamment pour l’accueil d’effectifs supplémentaires issus des CRC regroupées. Le poste « Informatique et télécommunications » (5,09 M€ en CP) est marqué par la poursuite du déploiement du nouveau schéma stratégique des systèmes d’information (SSSI), initié en 2013, qui répond à la nécessité de rénover profondément les outils et les méthodes de contrôle et d’évaluation, dans une logique de dématérialisation et d’adaptation des systèmes d’information aux nouveaux modes d’organisation du travail dans les juridictions financières. Les crédits 2014 concernent principalement :
+- **Note** : * Y compris les loyers budgétaires. Parmi les dépenses du titre 3, les dépenses immobilières (12,31 M€ en CP) représentent près de la moitié des crédits demandés. Sur ce montant, la dépense prévisionnelle relative aux loyers s’élève à 7 M€, y compris les loyers budgétaires qui représentent 2,5 M€. Le solde intègre notamment les crédits concernant les fluides pour 0,85 M€, le nettoyage des locaux pour 1 M€, le gardiennage pour 0,7 M€, ainsi que les travaux (dont certains ont été engagés en 2013) et l’entretien courant pour 2,7 M€. La prévision de dépenses intègre en 2014 une économie globale attendue de 0,95 M€ qui est la conséquence de la réforme de la carte des chambres régionales des comptes (fermeture des sièges des sept CRC regroupées). Sur l’exercice 2014, ces économies sont partiellement compensées par les coûts d’aménagements et de mise aux normes des locaux des sept CRC de regroupement, notamment pour l’accueil d’effectifs supplémentaires issus des CRC regroupées. Le poste « Informatique et télécommunications » (5,09 M€ en CP) est marqué par la poursuite du déploiement du nouveau schéma stratégique des systèmes d’information (SSSI), initié en 2013, qui répond à la nécessité de rénover profondément les outils et les méthodes de contrôle et d’évaluation, dans une logique de dématérialisation et d’adaptation des systèmes d’information aux nouveaux modes d’organisation du travail dans les juridictions financières. Les crédits 2014 concernent principalement :
 <!-- /tableau -->
 
 - la tierce maintenance des applications du SI pour 1,4 M€ ;
@@ -3544,7 +3407,7 @@ Enfin, des recettes à hauteur de 0,02 M€ sont attendues au titre de la vente 
 L’ensemble des dépenses d’investissement indivises de la Cour des comptes et des autres juridictions financières sont affectées à cette action. Le budget inscrit sur le titre 5 s’élève à 0,59 M€ en AE et à 0,70 M€ en CP.
 
 <!-- tableau id=p098-t191 pages=98 -->
-La prévision de consommation de ces crédits est la suivante :
+- **Titre** : La prévision de consommation de ces crédits est la suivante :
 
 | Unités de justification | Montant prévisionnel (AE) en M€ | Montant prévisionnel (CP) en M€ | % en AE | % en CP |
 | --- | --- | --- | --- | --- |
@@ -3610,10 +3473,9 @@ P309 Entretien des bâtiments de l’Etat
 
 27- Pilotage et soutien des juridictions financières
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p099-t584 pages=99 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p099-t584 pages=99 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3626,13 +3488,15 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 27 - Pilotage et soutien des juridictions financières | 54 178 | -54 178 |  | 0 | -100 % |
 | Total | 217 388 | 0 | \+1 345 | 218 733 | \+0,6 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 ANALYSE DES COÛTS PLF 2014 -->
 
-<!-- tableau id=p100-t123 pages=100 unite="(en milliers d’euros)" -->
+<!-- tableau id=p100-t123 pages=100 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -1 345 |
@@ -3642,10 +3506,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
-
 <!-- tableau id=p100-t277 pages=100 -->
-INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 
 |  |  |
 | --- | --- |
@@ -3654,10 +3516,8 @@ INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p100-t361 pages=100 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -3756,7 +3616,7 @@ Le Haut Conseil des finances publiques est chargé de rendre des avis sur les pr
 ### INDICATEUR 1.1 : Avis rendus dans les délais
 
 <!-- tableau id=p105-t366 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3778,10 +3638,8 @@ La cible retenue reflète la volonté du Haut Conseil des finances publiques d�
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p106-t254 pages=106 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -3789,10 +3647,8 @@ La cible retenue reflète la volonté du Haut Conseil des finances publiques d�
 | Total |  | 368 675 | 450 000 | 818 675 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p106-t380 pages=106 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -3803,10 +3659,8 @@ La cible retenue reflète la volonté du Haut Conseil des finances publiques d�
 <!-- p. 107 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 340 Haut Conseil des finances publiques 107 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p107-t237 pages=107 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -3824,10 +3678,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p108-t221 pages=108 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3842,7 +3694,7 @@ Le programme 340 « Haut Conseil des finances publiques » a été créé en app
 En 2014, le fonctionnement du Haut Conseil des finances publiques (HCFP) est pour la première fois financé en année pleine. Le montant des crédits est en très légère augmentation (+0,04 M€) par rapport à l’année précédente, soit 0,82 M€, pour tenir compte de l’évolution de la masse salariale (GVT notamment) et de l’effet année pleine. Sur le hors titre 2, l’extension en année pleine est compensée par la non reconduction de 0,075 M€ de crédits nécessités en 2013 pour l’aménagement des locaux du Haut Conseil au sein de la Cour des comptes. La dotation du programme 340 est à nouveau prélevée sur les crédits du programme 164. La mise en place du programme du HCFP reste ainsi neutre pour le budget général de l’État, y compris en année pleine.
 
 <!-- tableau id=p108-t587 pages=108 -->
-Le programme 340 comporte une action unique regroupant des crédits de titre 2 et de titre 3. DÉPENSES DE PERSONNEL
+- **Titre** : Le programme 340 comporte une action unique regroupant des crédits de titre 2 et de titre 3. DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3854,10 +3706,8 @@ Le programme 340 comporte une action unique regroupant des crédits de titre 2 e
 <!-- p. 109 -->
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 340 Haut Conseil des finances publiques 109 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p109-t137 pages=109 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -3873,10 +3723,8 @@ Le plafond d’emplois du programme 340 est fixé pour l’exercice 2014 à 3 ET
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p109-t448 pages=109 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 ETPT | PLF 2014 ETPT |
 | --- | --- | --- |
@@ -3889,10 +3737,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total |  | 3 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p109-t616 pages=109 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3905,10 +3751,8 @@ L’action unique « Haut Conseil des finances publiques » du programme 340 com
 <!-- p. 110 -->
 <!-- entete-page: 110 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p110-t137 pages=110 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -3929,10 +3773,8 @@ L’action unique « Haut Conseil des finances publiques » du programme 340 com
 
 Le socle prévisionnel d'exécution 2013 (hors CAS pensions) est de 0,24 M€, auxquels s'ajoutent 0,03 M€ au titre du « GVT positif » et des « autres variations des dépenses de personnel ».
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p110-t450 pages=110 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -3949,10 +3791,8 @@ Le GVT positif des personnels du Haut Conseil des finances publiques est estimé
 
 Par ailleurs, dans le cadre de la réglementation applicable à leurs statuts respectifs, les personnels rattachés au programme 340 peuvent prétendre aux avancements de grades et de corps.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p110-t686 pages=110 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -3973,10 +3813,8 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 
 Le montant prévisionnel de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de l’ordre de 0,0005 M€ (taux de 0,5 %).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p111-t248 pages=111 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2014 |
 | --- | --- | --- |
@@ -3998,20 +3836,16 @@ Le Haut Conseil des finances publiques est installé au sein des locaux de la Co
 <!-- p. 112 -->
 <!-- entete-page: 112 Haut Conseil des finances publiques Programme n° 340 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p112-t170 pages=112 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 |  |  | 450 000 | 450 000 | 30 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p112-t311 pages=112 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -4022,10 +3856,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 450 000 | 30 000 |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p112-t533 pages=112 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -4039,10 +3871,8 @@ Le programme ayant été créé en 2013 (décret d’avance n° 2013-398 du 13 m
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Haut Conseil des finances publiques
-
 <!-- tableau id=p113-t213 pages=113 -->
-ACTION n° 01 Haut Conseil des finances publiques
+- **Titre** : ACTION n° 01 Haut Conseil des finances publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -4061,7 +3891,7 @@ L’intégralité des crédits du programme 340 est regroupée sur une action un
 <!-- /tableau -->
 
 <!-- tableau id=p113-t506 pages=113 -->
-La prévision de dépenses de fonctionnement sur l’action (0,45 M€) est la suivante :
+- **Titre** : La prévision de dépenses de fonctionnement sur l’action (0,45 M€) est la suivante :
 
 | Unités de justification | Montant prévisionnel (AE) en M€ | Montant prévisionnel (CP) en M€ | % de l’unité de justification (AE) | % de l’unité de justification (CP) |
 | --- | --- | --- | --- | --- |

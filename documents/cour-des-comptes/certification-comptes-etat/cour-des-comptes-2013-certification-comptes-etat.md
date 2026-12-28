@@ -34,7 +34,6 @@ errata: []
 ## Mai 2014
 
 <!-- p. 3 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 #### Table des matières
 
@@ -58,7 +57,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 La certification des comptes de l’État par la Cour des comptes
 
@@ -81,7 +79,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 <!-- p. 6 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 II COUR DES COMPTES
 
@@ -100,7 +97,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 Les rapports de la Cour des comptes sur les résultats et la gestion budgétaire de l’État, comme ses autres rapports sur les finances publiques et les actes de certification des comptes de l’État, sont accessibles en ligne sur le site Internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Ils sont diffusés par La documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 # Délibéré
 
@@ -115,7 +111,6 @@ Ont été entendus :
 ˗ en sa présentation, M. Briet, président de la formation interchambres chargée des travaux sur lesquels l’acte de certification est fondé et de la préparation du projet d’acte de certification ; ˗ en son rapport, M. Paul, rapporteur du projet devant la chambre du conseil, assisté de MM. Pannier, conseiller maître, Vareille, conseiller référendaire, et Zérah, expert, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Laboureix, conseiller maître, contre-rapporteur devant cette même formation ;
 
 <!-- p. 8 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 IV COUR DES COMPTES
 
@@ -126,7 +121,6 @@ M. Jérôme Filippini, secrétaire général, assurait le secrétariat de la cha
 Fait à la Cour, le 20 mai 2014.
 
 <!-- p. 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 DÉLIBÉRÉ V
 
@@ -145,7 +139,6 @@ Les contre-rapporteurs étaient MM. Selles puis Laboureix (à partir du 12 déce
 Le projet d’acte de certification a été examiné et approuvé, le 6 mai 2014, par le comité du rapport public et des programmes de la Cour des comptes, composé de MM. Migaud, Premier président, Mme Froment-Meurice, MM. Durrleman, Levy, Lefas, Briet, Mme Ratte, M. Vachia, M. Paul, rapporteur général du comité, présidents de chambre, et M. Johanet, procureur général, entendu en ses avis.
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 # Introduction
 
@@ -161,7 +154,6 @@ Comme prévu par la loi organique en son article 27, l’État tient deux compta
 
 <!-- p. 12 -->
 <!-- entete-page: 2 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Ces deux comptabilités sont étroitement articulées entre elles afin d’assurer la cohérence de l’ensemble des comptes de l’État. Pour autant, seule la comptabilité générale fait actuellement l’objet d’un cadre normatif formalisé et complet.
 
@@ -178,7 +170,6 @@ Le rapport sur le contrôle interne comptable de l’État s’attache à décri
 Enfin, un document de communication financière présente, sur quatre pages, les principaux évènements de l’exercice.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 INTRODUCTION 3
 
@@ -196,7 +187,6 @@ Le compte général de l’État de 2013 a été préparé sous la responsabilit
 
 <!-- p. 14 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Il a été arrêté le 16 mai 2014 par le ministre des finances et des comptes publics. Il est joint avec le présent acte de certification et le rapport de gestion au projet de loi de règlement pour l’année 2013, dont le dépôt intervient au plus tard le 1er juin 2014 conformément à la LOLF.
 
@@ -217,7 +207,6 @@ Si de telles difficultés sont identifiées, alors une certification avec réser
 La Cour fonde son jugement professionnel en appréciant l’intensité et le nombre de ces difficultés.
 
 <!-- p. 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 INTRODUCTION 5
 
@@ -239,7 +228,6 @@ En 2013, la dynamique d’amélioration de la qualité des comptes de l’État 
 
 <!-- p. 16 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Le cœur du système d’information financière de l’État étant désormais stabilisé, celle-ci a poursuivi activement ses travaux de fiabilisation du recensement et de l’évaluation du patrimoine immobilier de l’État, ainsi que des obligations de remise en état ou aux normes qui s’y attachent.
 
@@ -250,7 +238,6 @@ Ces travaux ont été réalisés dans le contexte d’un exercice comptable marq
 Il appartient désormais à l’administration de consolider dans la durée les progrès accomplis en 2013, d’exploiter davantage les possibilités qu’offre désormais le système d’information financière et de poursuivre la rationalisation de ce dernier afin de mieux répondre aux besoins des utilisateurs des comptes de l’État.
 
 <!-- p. 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ## I - Position de la Cour sur les comptes de l’État de 2013
 
@@ -270,7 +257,6 @@ autres immobilisations financières, cinq parties concernant la méthode comptab
 
 <!-- p. 18 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 concernant l’incidence comptable des dispositifs d’intervention de l’État, les contentieux fiscaux de série et les passifs non financiers résultant d’accords bien définis.
 
@@ -289,7 +275,6 @@ Autres vérifications
 \7. La Cour constate que le rapport de présentation, celui sur le contrôle interne et le document de quatre pages de communication financière ne comportent pas d’anomalie ou de discordance significative avec le compte général de l’État, que ces documents accompagnent.
 
 <!-- p. 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ## II - Motivations détaillées de la position
 
@@ -307,7 +292,6 @@ Le dispositif de contrôle interne relatif à la trésorerie des collectivités 
 
 <!-- p. 20 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 L’information présentée en annexe dans le tableau des impôts et taxes affectés (partie de la réserve n° 3 sur les comptes de 2012)
 
@@ -327,7 +311,6 @@ Les immobilisations et les stocks mis à la disposition de partenaires industrie
 
 <!-- p. 21 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Les demandes d’information concernant les actifs gérés par la SIMMAD (partie de la réserve n° 4 sur les comptes de 2012)
 
@@ -347,7 +330,6 @@ La comptabilisation du programme d’armement Félin (partie de la réserve n° 
 
 <!-- p. 22 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 L’approche par composants dans les comptes des entités contrôlées par l’État (partie de la réserve n° 5 sur les comptes de 2012)
 
@@ -371,7 +353,6 @@ opérateurs.
 
 <!-- p. 23 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Les règles de comptabilisation par les établissements publics des biens historiques et culturels (partie de la réserve n° 5 sur les comptes de 2012)
 
@@ -391,7 +372,6 @@ L’information en annexe relative à certaines participations non contrôlées 
 
 <!-- p. 24 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Les droits détenus par l’État sur certains fonds sans personnalité morale (partie de la réserve n° 5 sur les comptes de 2012)
 
@@ -415,7 +395,6 @@ La remise en état ou aux normes des biens immobiliers de l’État (partie de l
 
 <!-- p. 25 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \43. En 2013, l’administration a procédé de manière satisfaisante au recensement et à l’examen des dispositions légales et réglementaires qui s’attachent au patrimoine immobilier de l’État, s’agissant en particulier de la mise aux normes des ascenseurs, de l’efficacité énergétique des bâtiments publics et de leur accessibilité aux personnes handicapées. Elle en a tiré les conséquences dans les comptes au 31 décembre 2013.
 
@@ -433,7 +412,6 @@ Les coefficients d’évolution des prix du marché immobilier (partie de la ré
 
 <!-- p. 26 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 L’incidence comptable des dispositifs d’intervention de l’État (partie de la réserve n° 7 sur les comptes de 2012)
 
@@ -457,7 +435,6 @@ Les contentieux fiscaux de série (partie de la réserve n° 7 sur les comptes d
 
 <!-- p. 27 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \55. Par ailleurs, le producteur des comptes a apporté à la Cour des éléments probants permettant d’établir qu’au moment de l’arrêté des comptes de l’État de 2013, les réclamations contentieuses non déclarées mais susceptibles d’être introduites dans le cadre de ces contestations de masse déjà identifiées représentaient un enjeu financier non significatif.
 
@@ -477,7 +454,6 @@ Les passifs non financiers résultant d’accords bien définis (partie de la r�
 
 <!-- p. 29 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ### B - Réserves substantielles sur les comptes de l’État de 2013
 
@@ -495,7 +471,6 @@ en valeur absolue) et au compte de résultat (0,5 Md€ en valeur absolue).
 
 <!-- p. 31 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 21 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 #### 1 - Le système d’information financière
 
@@ -511,7 +486,6 @@ en valeur absolue) et au compte de résultat (0,5 Md€ en valeur absolue).
 
 <!-- p. 32 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Le progiciel Chorus et son intégration au sein du système d’information financière de l’État
 
@@ -531,7 +505,6 @@ Le progiciel Chorus et son intégration au sein du système d’information fina
 
 <!-- p. 33 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 23 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \77. La trajectoire de mise en place de ce format d’échange reste d’autant plus incertaine que, par exemple, la nouvelle application Saturne utilisée en 2014 à la Caisse des dépôts et consignations sera raccordée à Chorus sans y recourir et en utilisant l’ancien référentiel comptable.
 
@@ -549,7 +522,6 @@ Le progiciel Chorus et son intégration au sein du système d’information fina
 
 <!-- p. 34 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \84. L’intégration des écritures dans les modules comptables de Chorus fait l’objet d’un suivi quotidien par l’administration. Cependant, la réconciliation annuelle des soldes qui ressortent des applications « remettantes » et ceux de la comptabilité générale fait défaut dans le dispositif de contrôle. Ce dernier n’offre pas une assurance raisonnable sur l’exhaustivité des enregistrements en fin d’exercice.
 
@@ -567,7 +539,6 @@ Le progiciel Chorus et son intégration au sein du système d’information fina
 
 <!-- p. 35 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 25 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \91. En outre, compte tenu de leur nombre, la Cour n’est pas en mesure de s’assurer, dans des délais compatibles avec sa mission, de l’effectivité des contrôles manuels réalisés.
 
@@ -587,7 +558,6 @@ Les autres applications du système d’information financière de l’État
 
 <!-- p. 36 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \98. Les modalités de déversement des données de la solde des militaires issues du logiciel Louvois, et les anomalies constatées sur ses états de restitution, ne permettent pas de réaliser la réconciliation de ses données avec les écritures comptables enregistrées dans Chorus.
 
@@ -603,7 +573,6 @@ Les autres applications du système d’information financière de l’État
 
 <!-- p. 37 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 27 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \104. En l’absence d’un contrôle interne efficace et en raison de la persistance des dysfonctionnements graves du système d’information Louvois au ministère de la défense, la Cour constate une incertitude sur la qualité des comptes de charges de personnel relatifs à la solde des militaires en 2013.
 
@@ -623,7 +592,6 @@ Les autres applications du système d’information financière de l’État
 
 <!-- p. 39 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 29 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ##### 2 - Le contrôle interne et l’audit interne ministériels
 
@@ -647,7 +615,6 @@ Les autres applications du système d’information financière de l’État
 
 <!-- p. 40 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \120. La levée de la réserve formulée de manière constante par la Cour depuis 2006 suppose que les administrations soient en mesure de s’engager sur l’effectivité et l’efficacité des dispositifs de maîtrise des risques sur les processus de gestion à enjeux financiers significatifs au sein de leurs périmètres de responsabilité respectifs.
 
@@ -667,7 +634,6 @@ La démarche ministérielle de renforcement du contrôle interne
 
 <!-- p. 41 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 31 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \127. Les travaux d’identification et de formalisation des processus de gestion se sont poursuivis dans la plupart des ministères, mais six d’entre eux ne sont toujours pas en mesure de produire une carte des processus ministériels (ministères chargés de la défense, de l’intérieur, de la santé, de la justice, de l’agriculture, du travail et de l’emploi).
 
@@ -683,7 +649,6 @@ La démarche ministérielle de renforcement du contrôle interne
 
 <!-- p. 42 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \133. Dans l’ensemble des ministères à l’exception du ministère de l’intérieur, des ministères économique et financier et dans une moindre mesure du ministère de la défense, le plan d’action ministériel s’articule de manière satisfaisante avec les principaux risques identifiés dans la carte des risques. Néanmoins, la lisibilité et la traçabilité de ce chaînage pourrait être améliorée, comme constaté au ministère des affaires étrangères.
 
@@ -699,7 +664,6 @@ Les outils d’évaluation de l’effectivité et de l’efficacité du contrôl
 
 <!-- p. 43 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \138. À l’exception des ministères chargés de la défense et de l’écologie, le rythme de remontée des résultats des plans de contrôle et des informations sur l’usage des outils de maitrise des risques n’apparait pas suffisamment adapté au calendrier comptable et au fonctionnement des ministères pour que les instances de gouvernance puissent disposer d’un compte rendu régulier sur l’effectivité du dispositif.
 
@@ -719,7 +683,6 @@ Les outils d’évaluation de l’effectivité et de l’efficacité du contrôl
 
 <!-- p. 44 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \146. Le caractère structuré et opérationnel de la fonction d’audit interne a été constaté en 2013 dans deux nouveaux ministères (ministères chargés des affaires étrangères et de la justice). A contrario, deux ministères (ministères chargés de l’éducation nationale et de la culture) se singularisent par la fragilité du développement de leur audit interne.
 
@@ -737,7 +700,6 @@ L’effectivité et l’efficacité du contrôle interne de certains processus e
 
 <!-- p. 45 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 35 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \152. Le contrôle interne se rapportant à l’enregistrement des relevés bancaires journaliers de la Banque de France comporte des anomalies ponctuelles. Certains relevés bancaires font l’objet d’un enregistrement agrégé en comptes d’imputation provisoire, en lieu et place d’un enregistrement régulier en comptes de discordance bancaire.
 
@@ -755,7 +717,6 @@ L’effectivité et l’efficacité du contrôle interne de certains processus e
 
 <!-- p. 46 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \159. Les flux de trésorerie reconstitués ne font l’objet d’aucun rapprochement de concordance avec les flux constatés sur les comptes d’opérations du Trésor à la Banque de France. En l’absence de contrôles de cohérence de cette nature, la fiabilité des flux de trésorerie n’apparaît pas suffisamment garantie.
 
@@ -775,7 +736,6 @@ L’effectivité et l’efficacité du contrôle interne de certains processus e
 
 <!-- p. 47 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 37 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \167. Les incertitudes relatives aux encours immobiliers anciens concernent 13 % de la valeur du parc contrôlé par l’État à fin 2013. La procédure de fiabilisation des encours et de suivi des mises en service établie par l’administration reste insuffisamment efficace. Il en résulte un risque que ces travaux figurent au bilan de l’État de façon erronée, soit parce qu’ils sont déjà pris en compte dans la valeur de marché des biens constituant le parc de l’État, soit parce qu’ils sont achevés et donc déjà contrôlés par un opérateur lorsque l’État a été le maître d’ouvrage pour le compte de celui-ci.
 
@@ -795,7 +755,6 @@ coefficients d’évolution des prix présente des faiblesses que les contrôles
 
 <!-- p. 48 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \173. Par ailleurs, la procédure d’inventaire relative aux concessions hydrauliques ne permet ni d’identifier l’exhaustivité des indices de perte de valeur affectant les actifs ni de corriger l’évaluation des actifs concernés lorsque la valeur vénale résultant d’un test de dépréciation devient inférieure à la valeur comptable.
 
@@ -817,7 +776,6 @@ coefficients d’évolution des prix présente des faiblesses que les contrôles
 
 <!-- p. 49 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 39 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \182. La procédure de confirmation externe n’a pas été appliquée aux garanties liées à des missions d’intérêt général, aux garanties de passif, ni à certains encours de dette garantie alors même que leurs encours étaient supérieurs au seuil de 1 Md€ prévu par le guide de procédures pour les garanties accordées par l’État.
 
@@ -839,7 +797,6 @@ coefficients d’évolution des prix présente des faiblesses que les contrôles
 
 <!-- p. 50 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \191. Le contrôle interne de la branche Famille comporte toujours des insuffisances structurelles qui affectent, dans une mesure accrue en 2013, la maîtrise des risques financiers relatifs aux prestations versées et ne permettent pas d’obtenir une assurance suffisante sur la réalité et l’exactitude des charges d’intervention de l’État relatives aux prestations dont il assure le financement (22,8 Md€ en 2013 au titre des aides au logement, de l’allocation aux adultes handicapés et du revenu de solidarité active – part activité).
 
@@ -849,7 +806,6 @@ coefficients d’évolution des prix présente des faiblesses que les contrôles
 
 <!-- p. 51 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 #### 3 - Les produits régaliens
 
@@ -869,7 +825,6 @@ l’information utile et de manière conforme aux principes de rattachement déf
 
 <!-- p. 52 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 L’environnement comptable en matière de produits régaliens
 
@@ -889,7 +844,6 @@ L’environnement comptable en matière de produits régaliens
 
 <!-- p. 53 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \206. Or, les données fiscales nécessaires à la constatation des droits et obligations ainsi qu’à la détermination des écritures d’inventaire ne sont pas systématiquement rapprochées de la comptabilité.
 
@@ -909,7 +863,6 @@ L’environnement comptable en matière de produits régaliens
 
 <!-- p. 54 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \214. Enfin, la qualité des analyses menées sur les comptes reste insuffisante et se limite trop souvent à la validation de la saisie des données chiffrées en comptabilité. Les informations transmises par les bureaux de la gestion fiscale ne sont pas suffisamment examinées pour valider la qualité et l’intégrité des données avant leur comptabilisation.
 
@@ -933,7 +886,6 @@ La présentation dans les comptes de l’État de certaines dispositions fiscale
 
 <!-- p. 55 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \223. Les données à caractère fiscal ne sont pas enregistrées selon un référentiel comptable suffisamment développé pour permettre des analyses pertinentes a posteriori. Cette situation dégrade la qualité de l’information restituée dans les comptes de l’État.
 
@@ -953,7 +905,6 @@ référençant les redevables ne sont toujours pas partagées entre la direction
 
 <!-- p. 57 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 #### 4 - Les actifs et passifs du ministère de la défense
 
@@ -973,7 +924,6 @@ opérationnelle des matériels aéronautiques de la défense (SIMMAD), qui a por
 
 <!-- p. 58 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ˗ la fiabilisation des immobilisations dites anciennes, acquises antérieurement à l’exercice 2006 ; ˗ le rapprochement entre les données issues de Chorus relatives au matériel immobilisé et celles figurant dans les systèmes d’information logistique (SIL) des services gestionnaires de biens ; ˗ le recensement et le traitement comptable des biens immobiliers propres au ministère de la défense ; ˗ le recensement des biens mis à disposition des industriels.
 
@@ -997,7 +947,6 @@ Les stocks
 
 <!-- p. 59 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \242. Le rapprochement des fichiers informatisés d’inventaire des biens suivis à l’aide du système d’information logistique SIM@T à fin 2008 avec ceux à fin 2013 permet de déduire que les travaux réalisés n’ont pu couvrir plus de 30 % des références stockées au 31 décembre 2013.
 
@@ -1019,7 +968,6 @@ Les stocks
 
 <!-- p. 60 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \251. Les contrôles effectués sur ces fichiers portent, pour l’essentiel, sur la compatibilité de leur format pour leur intégration dans Chorus et n’offrent ainsi qu’une assurance réduite sur la fiabilité des données.
 
@@ -1041,7 +989,6 @@ Les stocks
 
 <!-- p. 61 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Les matériels
 
@@ -1065,7 +1012,6 @@ Les matériels
 
 <!-- p. 62 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Ces immobilisations ne répondent pas au critère d’identification requis par les normes n° 5 et n° 6 du RNCE.
 
@@ -1091,7 +1037,6 @@ Les terrains et constructions
 
 <!-- p. 63 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 53 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \278. L’absence d’analyse de l’antériorité des encours immobiliers du ministère de la défense et la méthode retenue pour évaluer les actifs issus de la mise en service de ces encours font peser une incertitude sur leur réalité et leur évaluation dans les comptes de l’État.
 
@@ -1111,7 +1056,6 @@ Les terrains et constructions
 
 <!-- p. 64 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \286. L’absence de prise en compte de certains indices de perte de valeur comptable ou de dégradation des biens immobiliers du ministère de la défense, évalués en valeur de marché, fait peser une incertitude sur leur évaluation dans les comptes de l’État.
 
@@ -1127,7 +1071,6 @@ Les terrains et constructions
 
 <!-- p. 65 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 55 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Les passifs liés à certaines immobilisations du ministère
 
@@ -1147,7 +1090,6 @@ Les passifs liés à certaines immobilisations du ministère
 
 <!-- p. 66 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \298. Par ailleurs, les deux réacteurs assurant la propulsion du porte-avions Charles de Gaulle, qui sont identiques à ceux des sous-marins lanceurs d’engins, ne font l’objet d’aucune provision dans les comptes de l’État au 31 décembre 2013. La DGA s’est cependant engagée à fournir une estimation pour fin 2014.
 
@@ -1161,7 +1103,6 @@ Les passifs liés à certaines immobilisations du ministère
 
 <!-- p. 67 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 57 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ##### 5 - Les immobilisations financières
 
@@ -1179,7 +1120,6 @@ Les passifs liés à certaines immobilisations du ministère
 
 <!-- p. 68 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Les participations contrôlées par l’État
 
@@ -1199,7 +1139,6 @@ Les participations contrôlées par l’État
 
 <!-- p. 69 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 59 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \316. À défaut, la Cour exploite les rapports d’audit interne, les comptes-rendus de missions d’inspection, de vérification ou de contrôle éventuellement disponibles, ses propres travaux de contrôle organique et, enfin, les réponses aux questionnaires qu’elle adresse directement à un échantillon d’entités.
 
@@ -1221,7 +1160,6 @@ réserves.
 
 <!-- p. 70 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \323. Les comptes des entités contrôlées sont ainsi arrêtés, le plus souvent, trop tardivement pour pouvoir être utilisés dans les délais de l’arrêté des comptes de l’État :
 
@@ -1239,7 +1177,6 @@ de comptes provisoires et, le plus souvent, non encore audités par leurs commis
 
 <!-- p. 71 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 61 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \328. La Cour a également constaté que les instructions comptables relatives aux passifs et aux engagements hors bilan, qui datent respectivement de janvier 2006 et décembre 2008, restent insuffisamment respectées au 31 décembre 2013 : pour 29 entités représentant une valeur d’équivalence totale de 4,6 Md€, des lacunes ont été constatées par les commissaires aux comptes ou les auditeurs internes.
 
@@ -1257,7 +1194,6 @@ de comptes provisoires et, le plus souvent, non encore audités par leurs commis
 
 <!-- p. 72 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Les autres immobilisations financières
 
@@ -1279,7 +1215,6 @@ Les autres immobilisations financières
 
 <!-- p. 73 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 63 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \341. La Cour maintient son désaccord sur le classement et la méthode d’évaluation retenus par l’administration pour le Fonds d’épargne au 31 décembre 2013.
 
@@ -1305,7 +1240,6 @@ Les autres immobilisations financières
 
 <!-- p. 74 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \352. D’autres dispositifs de prêts sur le territoire français, d’un montant total de 507 M€, sont également conclus à des conditions préférentielles et pourraient devoir être dépréciés dans les comptes de l’État de 2013.
 
@@ -1323,7 +1257,6 @@ Les autres immobilisations financières
 
 <!-- p. 75 -->
 <!-- entete-page: MOTIVATIONS DÉTAILLÉES DE LA POSITION DE LA COUR 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \359. Une incertitude pèse sur le recensement, le classement et l’évaluation des autres entités ad hoc de l’État au 31 décembre 2013.
 
@@ -1334,7 +1267,6 @@ Les autres immobilisations financières
 \362. Enfin, le fonds des sociétés d’accélération du transfert de technologie (SATT) géré par la CDC et les fonds communs de placement à risque gérés par Bpifrance Investissement, d’une valeur totale de 300 M€, sont intégrés dans les immobilisations financières de l’État mais sont présentés à tort parmi les « Autres immobilisations financières » dans les comptes de l’État de 2013, alors qu’ils devaient classés avec les autres « Entités ad hoc ».
 
 <!-- p. 77 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ## III - Compte rendu des vérifications sur les comptes de l’État de 2013
 
@@ -1352,7 +1284,6 @@ conformément à des référentiels à caractère spécifique », ISA 805 « Asp
 
 <!-- p. 78 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \366. Dans le cadre de la certification des comptes de l’État de 2013, les normes suivantes n’ont pas trouvé à s’appliquer :
 
@@ -1369,7 +1300,6 @@ norme concernant les vérifications spécifiques réalisées en 2006, lors du pr
 \370. La Cour a disposé le 28 février 2014 d’une balance des comptes de 2013 arrêtés provisoirement au 27 février 2014, lui laissant 29 jours francs pour mener ses vérifications finales sur les comptes de 2013 (soit autant que pour ceux de 2012 mais un de moins que pour ceux de 2011) et demander leur modification, le cas échéant. Dans un ensemble aussi considérable et complexe que l’État, ces vérifications exigent pourtant la mise en œuvre de procédures lourdes de réception et de traitement des données comptables et de pièces justificatives produites dans l’ensemble des services de l’État.
 
 <!-- p. 79 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 COMPTE RENDU DES VÉRIFICATIONS 69
 
@@ -1389,14 +1319,12 @@ Société de financement local ; ˗ le prêt bilatéral à la Grèce ; ˗ les in
 
 <!-- p. 80 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \375. Les échanges entre la Cour, le producteur des comptes et les principales administrations concernées ont été continus dans le cadre du comité d’échange et de suivi coprésidé par le président de la formation interchambres « Exécution du budget et comptes de l’État » de la Cour et le directeur général des finances publiques et dans le cadre d’une instance technique de préparation.
 
 \376. La Cour a obtenu une lettre d’affirmation de la part du comptable centralisateur des comptes de l’État en date du 15 mai 2014, conforme aux dispositions de la norme ISA 580 – « Déclarations écrites ». Il y indique, notamment, avoir satisfait à ses responsabilités relatives à l’établissement des comptes de l’État et avoir mis à disposition de la Cour les données s’y rapportant ainsi que celles demandées par elle à titre complémentaire. Il y confirme, par ailleurs, un certain nombre d’informations et d’hypothèses importantes ayant concouru à l’arrêté des comptes de l’État de 2013.
 
 <!-- p. 81 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 COMPTE RENDU DES VÉRIFICATIONS 71
 
@@ -1418,7 +1346,6 @@ COMPTE RENDU DES VÉRIFICATIONS 71
 
 <!-- p. 82 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \383. Le ministère de l’économie et des finances a, en outre, fait l’objet de vérifications appropriées pour les procédures qui sont de son seul ressort (produits régaliens, dette financière et instruments financiers à terme, trésorerie, participations non contrôlées et autres immobilisations financières, garanties données par l’État).
 
@@ -1433,7 +1360,6 @@ COMPTE RENDU DES VÉRIFICATIONS 71
 par l’administration en réponse à l’audit réalisé par la Cour en 2011 de la version 6 de Chorus a continué de faire l’objet d’un suivi en 2013.
 
 <!-- p. 83 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 COMPTE RENDU DES VÉRIFICATIONS 73
 
@@ -1446,7 +1372,6 @@ COMPTE RENDU DES VÉRIFICATIONS 73
 publiques, une synthèse des NEC, sous la forme d’une lettre de l’article R. 143-9 du code des juridictions financières.
 
 <!-- p. 85 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 COMPTE RENDU DES VÉRIFICATIONS 75
 
@@ -1468,7 +1393,6 @@ COMPTE RENDU DES VÉRIFICATIONS 75
 
 <!-- p. 86 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 \394. Les données issues de la comptabilité générale ont également fait l’objet d’analyses informatisées, conduites en collaboration avec le bureau Contrôle de la qualité des comptes de la direction générale des finances publiques, sur la totalité des comptes de gestion des postes comptables centralisateurs. Ces travaux ont consisté à collecter des éléments probants permettant d'obtenir une assurance raisonnable quant à la qualité et à l'intégrité de l'information issue de Chorus.
 
@@ -1481,7 +1405,6 @@ COMPTE RENDU DES VÉRIFICATIONS 75
 \398. Comme lors des vérifications intermédiaires, une enquête a été réalisée sur la qualité des comptes de 198 entités contrôlées par l’État, évaluées à l’actif de son bilan pour 93,6 Md€ (soit 67 % de la valeur totale des participations contrôlées au 31 décembre 2013), à partir de l’exploitation des rapports des commissaires aux comptes sur les comptes de 2013 de ces entités (ou, à défaut, de 2012), des rapports de la mission risques et audits (MRA) de la DGFiP et du contrôle général économique et financier (CGEFi) et des réponses reçues aux questionnaires adressés par la Cour à certaines de ces entités.
 
 <!-- p. 87 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 COMPTE RENDU DES VÉRIFICATIONS 77
 
@@ -1497,14 +1420,13 @@ COMPTE RENDU DES VÉRIFICATIONS 77
 
 <!-- p. 88 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 #### 2 - L’incidence des vérifications réalisées au cours des missions finales
 
 \403. Au terme des vérifications finales sur les comptes de l’État de 2013, 122 observations d’audit – comprenant 47 demandes de modification du compte général de l’État – ont été formulées, soit 19 de moins que sur les comptes de l’exercice précédent.
 
 <!-- tableau id=p088-t315 pages=88 -->
-\404. L’incidence des 39 observations qui ont entraîné une modification satisfaisante des comptes est la suivante :
+- **Titre** : 404. L’incidence des 39 observations qui ont entraîné une modification satisfaisante des comptes est la suivante :
 
 | En Md€ | Incidence des corrections comptabilisées › Ajustement à la hausse | Incidence des corrections comptabilisées › Ajustement à la baisse | Incidence des corrections comptabilisées › Net |
 | --- | --- | --- | --- |
@@ -1520,7 +1442,6 @@ COMPTE RENDU DES VÉRIFICATIONS 77
 \406. Le rapport en vue de la certification (motivations détaillées de la position) a été contredit avec tous les ministères pour la ou les parties les concernant et a donné lieu à audition des directeurs d’administration centrale principalement concernés les 28 et 29 avril 2014 devant la formation interchambres « Exécution du budget et comptes de l’État ».
 
 <!-- p. 89 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ## Annexes
 
@@ -1534,12 +1455,10 @@ Le compte général de l’État, arrêté le 16 mai 2014 par le ministre des fi
 
 <!-- p. 90 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Le bilan au 31 décembre 2013 (en M€)
 
 <!-- p. 91 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ANNEXES 81
 
@@ -1547,12 +1466,10 @@ Le compte de résultat de 2013 : tableau des charges nettes (en M€)
 
 <!-- p. 92 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 Le compte de résultat de 2013 : tableau des produits régaliens nets et tableau de détermination du solde des opérations de l’exercice (en M€)
 
 <!-- p. 93 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ANNEXES 83
 
@@ -1560,7 +1477,6 @@ Le tableau des flux de trésorerie de 2013 (en M€)
 
 <!-- p. 94 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ### B - La position de la Cour sur les comptes des exercices 2006 à 2013
 
@@ -1583,7 +1499,6 @@ Le tableau des flux de trésorerie de 2013 (en M€)
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l’Etat exercice 2013 – mai 2014 -->
 
 ANNEXES 85
 

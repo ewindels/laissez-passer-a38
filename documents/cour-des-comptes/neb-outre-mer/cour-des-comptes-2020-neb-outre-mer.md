@@ -184,10 +184,8 @@ Bien que les crédits de la mission n’aient été que marginalement mobilisés
 
 La programmation initiale 2020 portait sur un budget hors CAS Pensions de 2,57 Md€ en AE et 2,42 Md€ en CP à périmètre constant3 (2,50 Md€ en AE et 2,36 Md€ en CP à périmètre courant), représentant respectivement une baisse des crédits par rapport à la LFI 2019 de 1,33 % en AE et de 3,96 % en CP. Cette budgétisation intégrait l’évolution des ressources dédiées au financement des contrats de convergence et de transformation signés le 8 juillet 2019, la poursuite du soutien au Plan Logement Outre-mer 2019-2022 et la mise en place d’une stratégie ministérielle de développement durable en outre-mer, baptisée « Trajectoire outre-mer 5.0 ».
 
-###### Tableau n° 1 : Évolution des crédits inscrits en loi de finances 2019 et en programmation initiale 2020 (à périmètre constant)
-
 <!-- tableau id=p013-t465 pages=13 -->
-Tableau n° 1 :  Évolution des crédits inscrits en loi de finances 2019 et en programmation initiale 2020 (à périmètre constant)
+- **Titre** : Tableau n° 1 :  Évolution des crédits inscrits en loi de finances 2019 et en programmation initiale 2020 (à périmètre constant)
 
 |  | AE (en M€) › LFI 2019 | AE (en M€) › PLF 2020 | AE (en M€) › Évolution | CP (en M€) › LFI 2019 | CP (en M€) › PLF 2020 | CP (en M€) › Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -195,10 +193,9 @@ Tableau n° 1 :  Évolution des crédits inscrits en loi de finances 2019 et en 
 | P. 138* | 1 780,78 | 1 746,99 | -1,90% | 1784,06 | 1 750,27 | -1,89% |
 | Mission Outre-mer | 2 661,37 | 2 626,85 | -1,30% | 2 575,70 | 2 475,90 | -3,88% |
 
-* dont CAS Pensions
+- **Note** : * dont CAS Pensions
+- **Source** : Cour des comptes d’après LFI 2019 et PLF 2020
 <!-- /tableau -->
-
-Source : Cour des comptes d’après LFI 2019 et PLF 2020
 
 Quatre amendements sont venus corriger la prévision initiale, portant principalement sur le programme 123. Parmi les plus significatifs, l’amendement AN n°II-11 adopté le 15 novembre 2019 est venu minorer de 10 M€ les crédits de la mission Outre-mer, afin de tenir compte des votes intervenus dans le cadre de l’examen du projet de loi de finances pour 2020. Cette diminution des crédits a été répartie entre les programmes 123 et 138 (minorations de 1,58 M€ en AE et CP du programme 138 et de 8,42 M€ en AE et CP du programme 123).
 
@@ -301,10 +298,8 @@ Source : Cour des comptes d’après Chorus
 
 #### 1.2.1.1 La réserve de précaution et les annulations de crédits en loi de finances rectificative
 
-###### Tableau n° 2 : Évolution de la réserve en gestion 2020
-
 <!-- tableau id=p020-t280 pages=20 -->
-Tableau n° 2 :  Évolution de la réserve en gestion 2020
+- **Titre** : Tableau n° 2 :  Évolution de la réserve en gestion 2020
 
 |  | Programme 123 | Programme 123 | Programme 138 | Programme 138 | Total mission | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -317,9 +312,9 @@ Tableau n° 2 :  Évolution de la réserve en gestion 2020
 | › Dégel initial |  |  |  |  |  |  |
 | › Dégels en gestion | 18,7 |  | 10,7 | 1,8 | 29,4 | 1,8 |
 | › Annulation | 22,3 | 75,0 | 43,2 | 52,3 | 65,5 | 127,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGOM
+- **Source** : Cour des comptes d’après les données de la DGOM
+<!-- /tableau -->
 
 La réserve de précaution initiale portant sur le titre 2 s’est élevée à 545 288 € sur les crédits hors CAS pensions et à 257 728 € sur le CAS pensions, soit, au total, 0,5 % des crédits du titre 2.
 
@@ -371,10 +366,8 @@ Enfin, les reports de tranches fonctionnelles se sont élevés à 14,9 M€ en A
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 3 : reports de 2019 sur 2020 du programme 123
-
 <!-- tableau id=p024-t195 pages=24 -->
-Tableau n° 3 : reports de 2019 sur 2020 du programme 123
+- **Titre** : Tableau n° 3 : reports de 2019 sur 2020 du programme 123
 
 | En M€ | Programme 123 › AE | Programme 123 › CP |
 | --- | --- | --- |
@@ -386,9 +379,9 @@ Tableau n° 3 : reports de 2019 sur 2020 du programme 123
 | › Crédits généraux | 0,00 | 59,05 |
 | › Reports techniques AENE | 14,89 | 0,00 |
 | TOTAL | 20,2 | 75,52 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGOM
+- **Source** : Cour des comptes d’après les données de la DGOM
+<!-- /tableau -->
 
 Pour le programme 138, les reports s’élevaient à 20,2 M€ en AE et 31,87 M€ en CP, soit un niveau quasiment similaire à celui de 2019 (24,13 M€ en AE et 29,4 M€ en CP).
 
@@ -401,10 +394,8 @@ Enfin, d’importants reports techniques d’AE affectées non engagées (AENE) 
 <!-- p. 25 -->
 <!-- entete-page: MISSION OUTRE-MER 25 -->
 
-###### Tableau n° 4 : Reports de 2019 sur 2020 du programme 138
-
 <!-- tableau id=p025-t196 pages=25 -->
-Tableau n° 4 :  Reports de 2019 sur 2020 du programme 138
+- **Titre** : Tableau n° 4 :  Reports de 2019 sur 2020 du programme 138
 
 | En M€ | Programme 138 › AE | Programme 138 › CP |
 | --- | --- | --- |
@@ -416,18 +407,16 @@ Tableau n° 4 :  Reports de 2019 sur 2020 du programme 138
 | › Crédits généraux | 2,24 | 14,41 |
 | › Reports techniques AENE | 10,37 | 0,00 |
 | TOTAL | 20,2 | 31,87 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGOM
+- **Source** : Cour des comptes d’après les données de la DGOM
+<!-- /tableau -->
 
 Le CBCM avait invité le responsable de programme, dans son avis sur le Drice, à faire preuve de prudence dans sa programmation initiale des crédits. En effet, alors qu’un décret de virement de 2,9 M€ du programme 138 vers le programme 123 ne devait être arbitré par le ministre de l’Action et des comptes publics qu’à la fin du premier semestre 2020, le responsable de programme l’avait déjà inscrit en mouvement certain. Or, ce virement en gestion n’a pas été réalisé.
 
 Pour ce qui est des transferts de crédits, huit mouvements ont été portés par le programme 123 et un mouvement par le programme 138 (financement des Assises des Outre-mer). Ils ont représenté un montant net total de – 8,32 M€ en AE et – 8,88 M€ en CP. Les différents transferts démontrent le fort caractère interministériel des sujets touchant les outre-mer.
 
-###### Tableau n° 5 : Transferts de crédits de la mission Outre-mer
-
 <!-- tableau id=p025-t525 pages=25-26 -->
-Tableau n° 5 :  Transferts de crédits de la mission Outre-mer
+- **Titre** : Tableau n° 5 :  Transferts de crédits de la mission Outre-mer
 
 | En M€ | AE | Mission › Outre-mer | Mission › Outre-mer › CP | Mission › Outre-mer › CP | Mouvements | Mouvements › Entra nt | Mouvements | Mouvements › Sortan t | Objet du transfert | Objet du transfert |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -455,10 +444,8 @@ Source : Cour des comptes d’après décrets du 7 août 2020 et du 24 novembre 
 
 #### 1.2.2 Des sous-exécutions limitées grâce à un pilotage plus fin de la prévision de la dépense
 
-###### Tableau n° 6 : Évolution des crédits en gestion 2020
-
 <!-- tableau id=p026-t443 pages=26-27 -->
-Tableau n° 6 :  Évolution des crédits en gestion 2020
+- **Titre** : Tableau n° 6 :  Évolution des crédits en gestion 2020
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -500,10 +487,8 @@ Malgré cet effort en faveur d’une plus grande qualité comptable, des écarts
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Reconstitution de la ressource hors fonds de concours et attribution de produits par programme (CP, en M€)
-
 <!-- tableau id=p028-t404 pages=28 -->
-Tableau n° 7 :  Reconstitution de la ressource hors fonds de concours et attribution de produits par programme (CP, en M€)
+- **Titre** : Tableau n° 7 :  Reconstitution de la ressource hors fonds de concours et attribution de produits par programme (CP, en M€)
 
 |  | LFI | LFR | Reports | DT | FdC et AdP | Ressour ces | Exécuti on 2020 | Écart exécution 2020 - ressource s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -517,9 +502,9 @@ Tableau n° 7 :  Reconstitution de la ressource hors fonds de concours et attrib
 | + |  | -75,00 | 59,10 | -8,70 | 0,00 | 600,30 | 603,00 | 2,70 |
 | + | 0 |  |  |  |  |  |  |  |
 | › FdC et AdP | 0,00 | 0,00 | 16,50 | 0,00 | 5,30 | 21,80 | 0,90 | -20,90 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus
+- **Source** : Cour des comptes d’après les données Chorus
+<!-- /tableau -->
 
 [^9]: 9 À l’exception des fonds européens Europ’Act qui demeurent gérés par les services de la DGOM. 10 La DGOM a d’ores et déjà transmis aux RBOP, le 24 février 2021, une instruction relative aux modalités de suivi des crédits consommés sur les recettes non fiscales (fonds de concours et attribution de produit).
 
@@ -554,10 +539,8 @@ La DGOM considère que les crédits consommés en AE en gestion 2020 sont supér
 
 Retraitée de la minoration « technique » des montants exécutés, la consommation des AE ne s’écarte, pour l’essentiel, de la prévision qu’en raison d’une réalisation moindre qu’anticipée du montant des compensations d’exonération de cotisations sociales.
 
-###### Tableau n° 8 : Répartition des crédits disponibles en fin de gestion 2020
-
 <!-- tableau id=p031-t363 pages=31 -->
-Tableau n° 8 : Répartition des crédits disponibles en fin de gestion 2020
+- **Titre** : Tableau n° 8 : Répartition des crédits disponibles en fin de gestion 2020
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -573,9 +556,9 @@ Tableau n° 8 : Répartition des crédits disponibles en fin de gestion 2020
 | Dont versement du FEDER |  |  | 13,44 | 27,69 | 13,44 | 27,69 |
 | diverses opérations SMA Dont participations à |  |  | 0,28 | 0,28 | 0,28 | 0,28 |
 | Reliquat | 1,66 | 0,04 | 11,98 | 3,83 | 15,44 | 3,77 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus et DGOM
+- **Source** : Cour des comptes d’après les données Chorus et DGOM
+<!-- /tableau -->
 
 #### 1.2.3 Un impact modéré de la crise sanitaire sur les dépenses de la mission
 
@@ -700,10 +683,8 @@ En 2020, 5 191 équivalents temps plein travaillé (ETPT) ont été réalisés p
 
 Les effectifs d’encadrement du SMA ont connu une augmentation de 35 ETPT en 2020 au titre de la loi de finances initiale 2020. Afin de pallier le sous-encadrement au sein des régiments, le quinquennal 2018-2022 a accordé 140 ETPT de cadres supplémentaires sur la période, pour répondre à divers besoins dont le recrutement de psychologues (conformément à l’un des projets développés dans le cadre du plan SMA 2025 de renforcer l’accompagnement médico-psycho-social individualisé des jeunes), ou la création d’une unité isolée autonome en Nouvelle-Calédonie.
 
-###### Tableau n° 9 : Évolution du plafond d’emploi et des effectifs depuis 2016
-
 <!-- tableau id=p038-t624 pages=38-39 -->
-Tableau n° 9 :  Évolution du plafond d’emploi et des effectifs depuis 2016
+- **Titre** : Tableau n° 9 :  Évolution du plafond d’emploi et des effectifs depuis 2016
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | Évolution 2020/2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -752,10 +733,8 @@ Le montant des dépenses de fonctionnement s’élève à 80,2 M€ en AE et 79,
 
 La sur-exécution concerne principalement deux actions : l’action 2 – « aide à l’insertion et à la qualification professionnelle » du programme 138 et l’action 2 – « aménagement du territoire » du programme 12315. La quasi absence de dotation en LFI en 2019 comme en 2020 de cette dernière action alors que son exécution ressort sur ces deux années à plus de 10 M€ pourrait, si elle se prolongeait les années prochaines, constituer une insincérité de prévision.
 
-###### Tableau n° 10 : Principales dépenses de fonctionnement en sur- exécution (en M€)
-
 <!-- tableau id=p041-t338 pages=41 -->
-Tableau n° 10 :  Principales dépenses de fonctionnement en sur- exécution (en M€)
+- **Titre** : Tableau n° 10 :  Principales dépenses de fonctionnement en sur- exécution (en M€)
 
 | Prog | Intitulé de l'action |  | LFI 2019 | Exécutio n 2019 | LFI 2020 | Exécutio n 2020 | Écart 2020 Exéc./LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -865,10 +844,8 @@ La DGOM s’est toutefois engagée, depuis 2019, dans un processus de nettoyage 
 
 La DB signale toutefois que le montant de ces REJB aurait pu être plus important. En effet, l’agence pour l’informatique financière de l’État a été saisie en fin d’année 2020 pour finaliser à son niveau 60 EJ pour un montant de 76 M€. Des difficultés techniques sous Chorus ont empêché les comptables locaux de procéder à cette finalisation, qui aurait permis d’encore réduire les restes à payer de la mission Outre-mer de près de 25 M€.
 
-###### Tableau n° 11 : Évolution des retraits d’engagements d’années antérieures (en M€)
-
 <!-- tableau id=p047-t439 pages=47 -->
-Tableau n° 11 :  Évolution des retraits d’engagements d’années antérieures (en M€)
+- **Titre** : Tableau n° 11 :  Évolution des retraits d’engagements d’années antérieures (en M€)
 
 |  | P. 123 | P.138 | Mission Outre-mer |
 | --- | --- | --- | --- |
@@ -877,16 +854,14 @@ Tableau n° 11 :  Évolution des retraits d’engagements d’années antérieur
 | 2018 | -59,8 | -6,9 | -66,7 |
 | 2017 | -49,5 | -3,1 | -52,6 |
 | 2016 | -55 | -6,8 | -61,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du CBCM
+- **Source** : Cour des comptes d’après les données du CBCM
+<!-- /tableau -->
 
 L’évolution des restes à payer par BOP montre une hétérogénéité des territoires dans la gestion de ces engagements juridiques et des évolutions contrastées.
 
-###### Tableau n° 12 : Évolution des restes à payer par territoire
-
 <!-- tableau id=p047-t598 pages=47-48 -->
-Tableau n° 12 :  Évolution des restes à payer par territoire
+- **Titre** : Tableau n° 12 :  Évolution des restes à payer par territoire
 
 | En M€ | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -978,10 +953,8 @@ Nonobstant une augmentation des crédits dédiés à la ligne budgétaire unique
 
 En 2020, alors que la représentation nationale insistait sur les besoins de construction et de rénovation des logements sociaux, mais aussi de résorption de l’habitat insalubre outre-mer, la budgétisation en LFI de l’action 1 – « Logement » a diminué de 15,42 M€ par rapport à 2019. Bien que des sous-consommations aient été constatées en AE (- 24,1 M€), et, à la marge, en CP (- 2,57 M€), elles demeurent très nettement inférieures aux sous-consommations enregistrées en 2019. En AE, elles s’expliquent principalement par la « minoration technique » des consommations résultant du retrait des engagements juridiques d’années antérieures. Malgré une budgétisation en retrait, le niveau des engagements a fortement progressé, passant de 147,74 M€ en 2019 à 182,52 M€ en 2020.
 
-###### Tableau n° 13 : Programme 123 – Exécution de l’action 1
-
 <!-- tableau id=p053-t523 pages=53 -->
-Tableau n° 13 :  Programme 123 – Exécution de l’action 1
+- **Titre** : Tableau n° 13 :  Programme 123 – Exécution de l’action 1
 
 | En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -993,9 +966,9 @@ Tableau n° 13 :  Programme 123 – Exécution de l’action 1
 | › - aux autres collectivités | 0,00 | 2,77 | 2,77 | 0,00 | 1,40 | 1,40 |
 | Opérations financières | 0,00 | 0,00 | 0,00 | 0,00 | 12,00 | 12,00 |
 | TOTAL | 206,62 | 182,52 | -24,1 | 181,90 | 179,33 | -2,57 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2020 et Chorus
+- **Source** : Cour des comptes d’après LFI 2020 et Chorus
+<!-- /tableau -->
 
 L’action 1 est quasi-exclusivement composée de dépenses de transfert. En 2020, celles vers les collectivités locales ont encore été largement sous-exécutées.
 
@@ -1036,10 +1009,8 @@ Les transferts aux collectivités présentent l’écart le plus significatif en
 
 A contrario, les opérations non contractualisées (plan séisme Antilles, fonds intercommunal de péréquation Équipement en Nouvelle-Calédonie, contrats de village aux îles Wallis et Futuna) ont connu une sur-exécution, à laquelle s’ajoute la sur-exécution en dépenses d’investissement (Cf. 1.3.3.2) et de fonctionnement.
 
-###### Tableau n° 14 : Programme 123 – Exécution de l’action 2
-
 <!-- tableau id=p056-t365 pages=56 -->
-Tableau n° 14 :  Programme 123 – Exécution de l’action 2
+- **Titre** : Tableau n° 14 :  Programme 123 – Exécution de l’action 2
 
 | En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,9 +1022,9 @@ Tableau n° 14 :  Programme 123 – Exécution de l’action 2
 | › - aux collectivités territoriales | 184,63 | 96,74 | -87,89 | 141,67 | 75,41 | -66,26 |
 | › - aux autres collectivités | 5,62 | 13,35 | 7,73 | 6,42 | 9,96 | 3,54 |
 | TOTAL | 196,88 | 181,76 | -15,12 | 161,87 | 137,1 | -24,77 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2020 et Chorus
+- **Source** : Cour des comptes d’après LFI 2020 et Chorus
+<!-- /tableau -->
 
 ###### Action 3 – « Continuité territoriale »
 
@@ -1068,10 +1039,8 @@ Miquelon et 16 % à Wallis-et-Futuna entre la prévision en LFI et l’exécutio
 
 Les dépenses d’intervention de l’action 3 ont toutefois pâti de la fermeture des espaces aériens au printemps 2020, qui a eu un impact direct sur la mise en œuvre du droit à la continuité territoriale.
 
-###### Tableau n° 15 : Programme 123 – Exécution de l’action 3
-
 <!-- tableau id=p057-t338 pages=57 -->
-Tableau n° 15 :  Programme 123 – Exécution de l’action 3
+- **Titre** : Tableau n° 15 :  Programme 123 – Exécution de l’action 3
 
 | En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1082,9 +1051,9 @@ Tableau n° 15 :  Programme 123 – Exécution de l’action 3
 | › - aux collectivités territoriales | 2,88 | 3,33 | 0,45 | 2,88 | 3,31 | 0,43 |
 | › - aux autres collectivités | 2,04 | 3,02 | 0,98 | 2,04 | 2,97 | 0,93 |
 | TOTAL | 43,48 | 33,54 | -9,94 | 43,79 | 31,48 | -12,31 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2020 et Chorus
+- **Source** : Cour des comptes d’après LFI 2020 et Chorus
+<!-- /tableau -->
 
 ###### Action 4 – « Sanitaire, social, culture, jeunesse et sports »
 
@@ -1099,10 +1068,8 @@ Cette action vise à améliorer la cohésion sociale et favoriser l’égalité 
 
 Ainsi, en 2020, alors que les crédits ouverts en LFI s’élevaient à 5,65 M€ en AE et CP, une sur-exécution de + 14,77 M€ en AE et + 15,85 M€ en CP a été constatée.
 
-###### Tableau n° 16 : Programme 123 – Exécution de l’action 4
-
 <!-- tableau id=p058-t247 pages=58 -->
-Tableau n° 16 :  Programme 123 – Exécution de l’action 4
+- **Titre** : Tableau n° 16 :  Programme 123 – Exécution de l’action 4
 
 | En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1113,9 +1080,9 @@ Tableau n° 16 :  Programme 123 – Exécution de l’action 4
 | › - aux collectivités territoriales | 0,00 | 12,11 | 12,11 | 0,00 | 13,96 | 13,96 |
 | › - aux autres collectivités | 3,95 | 7,39 | 3,44 | 3,95 | 6,73 | 2,78 |
 | TOTAL | 5,65 | 20,42 | 14,77 | 5,65 | 21,5 | 15,85 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2020 et Chorus
+- **Source** : Cour des comptes d’après LFI 2020 et Chorus
+<!-- /tableau -->
 
 ###### Action 6 – « Collectivités territoriales »
 
@@ -1139,10 +1106,8 @@ En LFI, l’action a fait l’objet d’une baisse significative des crédits qu
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 17 : Programme 123 – Exécution de l’action 6
-
 <!-- tableau id=p060-t195 pages=60 -->
-Tableau n° 17 :  Programme 123 – Exécution de l’action 6
+- **Titre** : Tableau n° 17 :  Programme 123 – Exécution de l’action 6
 
 | En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,9 +1119,9 @@ Tableau n° 17 :  Programme 123 – Exécution de l’action 6
 | › - aux collectivités territoriales | 160,62 | 153,43 | -7,19 | 133,21 | 148,00 | 14,79 |
 | › - aux autres collectivités | 0,00 | 0,11 | 0,11 | 0,00 | 0,11 | 0,11 |
 | TOTAL | 171,62 | 154,91 | -16,71 | 144,21 | 149,44 | 5,23 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2020 et Chorus
+- **Source** : Cour des comptes d’après LFI 2020 et Chorus
+<!-- /tableau -->
 
 ###### Action 7 – « Insertion économique et coopération régionale »
 
@@ -1164,19 +1129,17 @@ Cette action entend favoriser l’intégration et l’insertion économique des 
 
 Bien que son poids budgétaire soit mineur au regard de l’ensemble des dépenses du programme 123, l’écart entre programmation initiale et réalisation interpelle : l’action enregistre ainsi une sous-exécution de – 63 % en AE et – 54 % en CP par rapport aux crédits votés en LFI. De plus, la répartition par poste de dépense et l’utilisation des crédits interrogent toujours autant sur les acteurs véritables de la politique de coopération régionale, au regard des déséquilibres entre dépenses de fonctionnement et transferts aux collectivités.
 
-###### Tableau n° 18 : Programme 123 – Exécution de l’action 7
-
 <!-- tableau id=p060-t569 pages=60 -->
-Tableau n° 18 :  Programme 123 – Exécution de l’action 7
+- **Titre** : Tableau n° 18 :  Programme 123 – Exécution de l’action 7
 
 | P123 - Action 7 › En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 0,08 | 0,03 | -0,05 | 0,08 | 0,09 | 0,01 |
 | Dépenses de transferts | 0,89 | 0,33 | -0,56 | 0,89 | 0,36 | -0,53 |
 | TOTAL | 0,97 | 0,36 | -0,61 | 0,97 | 0,45 | -0,52 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2020 et Chorus
+- **Source** : Cour des comptes d’après LFI 2020 et Chorus
+<!-- /tableau -->
 
 ###### Action 8 – « Fonds exceptionnel d’investissement »
 
@@ -1189,10 +1152,8 @@ La dotation en LFI 2020 était de 110 M€ en AE et 60 M€ en CP. L’enveloppe
 
 Enfin, la crise sanitaire et le report du second tour des élections municipales ont limité les possibilités d’engagement des projets à hauteur de près de 6 M€, notamment sur les territoires de Mayotte et de Polynésie (retard du projet de contrat de redynamisation des sites de défenses en Polynésie).
 
-###### Tableau n° 19 : Programme 123 – Exécution de l’action 8
-
 <!-- tableau id=p061-t547 pages=61 -->
-Tableau n° 19 :  Programme 123 – Exécution de l’action 8
+- **Titre** : Tableau n° 19 :  Programme 123 – Exécution de l’action 8
 
 | P123 - Action 8 › En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,9 +1161,9 @@ Tableau n° 19 :  Programme 123 – Exécution de l’action 8
 | › - aux entreprises | 0,00 | 0,00 | 0,00 | 0,00 | 0,22 | 0,22 |
 | › - aux collectivités territoriales | 110,00 | 50,75 | -59,25 | 60,00 | 54,96 | -5,04 |
 | TOTAL | 110,00 | 50,75 | -59,25 | 60,00 | 55,18 | -4,82 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2020 et Chorus
+- **Source** : Cour des comptes d’après LFI 2020 et Chorus
+<!-- /tableau -->
 
 [^28]: 28 Réseau de surveillance volcanologique et sismologique de Mayotte.
 
@@ -1215,10 +1176,8 @@ L’objet du dispositif porté par cette action est de favoriser les investissem
 
 La consommation de cette enveloppe est en nette diminution par rapport à 2019 (- 22,8 M€ en AE et – 8,39 M€ en CP). L’an passé, un versement exceptionnel à l’AFD de 17,5 M€ en fin de gestion avait contribué à augmenter dans les derniers jours de la gestion la consommation des crédits de cette action.
 
-###### Tableau n° 20 : Programme 123 – Exécution de l’action 9
-
 <!-- tableau id=p062-t353 pages=62 -->
-Tableau n° 20 :  Programme 123 – Exécution de l’action 9
+- **Titre** : Tableau n° 20 :  Programme 123 – Exécution de l’action 9
 
 | En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,9 +1185,9 @@ Tableau n° 20 :  Programme 123 – Exécution de l’action 9
 | › - aux collectivités territoriales | 15,00 | 33,70 | 18,70 | 0,93 | 0,03 | -0,90 |
 | › - aux autres collectivités | 24,35 | 0,00 | -24,35 | 25,56 | 29,42 | 3,86 |
 | TOTAL | 39,35 | 33,70 | -5,65 | 26,49 | 29,45 | 2,96 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2020 et Chorus
+- **Source** : Cour des comptes d’après LFI 2020 et Chorus
+<!-- /tableau -->
 
 ### 2.2 Un programme 138 affecté par les conséquences de la crise sanitaire
 
@@ -1352,10 +1311,8 @@ Sur les 28 dépenses fiscales recensées en 2020 pour la mission Outre-mer dans 
 
 <!-- p. 70 -->
 
-###### Tableau n° 21 : Sept dépenses représentent 92 % du montant total des dépenses fiscales de la mission en 2020 (en M€)
-
 <!-- tableau id=p070-t115 pages=70 -->
-Tableau n° 21 : Sept dépenses représentent 92 % du montant total des dépenses fiscales de la mission en 2020 (en M€)
+- **Titre** : Tableau n° 21 : Sept dépenses représentent 92 % du montant total des dépenses fiscales de la mission en 2020 (en M€)
 
 | Cat | N° | Prog | Libellé législatif | Estimation 2020 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1366,9 +1323,9 @@ Tableau n° 21 : Sept dépenses représentent 92 % du montant total des dépense
 | TVA | 710103 | 123 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion. Fixation des taux à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit | 1930 |  |
 | TVA | 710105 | 138 | Non applicabilité provisoire de la TVA en Guyane et Mayotte |  | 180 |
 | TICP E | 800401 | 123 | Exclusion des départements d'outre-mer du champ d'application de la taxe intérieure de consommation applicable aux carburants |  | 1595 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Tome II Voies et Moyens 2021
+- **Source** : Cour des comptes, d’après Tome II Voies et Moyens 2021
+<!-- /tableau -->
 
 En 2019, les dépenses fiscales ultramarines totalisaient 5 642 M€. En 2020, elles devraient diminuer de 348 M€ (PLF 2021)34 soit de – 6 % du fait de l’impact de la crise sanitaire sur la consommation et l’activité économique. Comme le relève la DLF, il convient de préciser que l’impact de la crise sanitaire sur les dépenses fiscales ne pourra être observé que lorsque l’administration disposera de premières données, c’est-à-dire au moment du dépôt des déclarations d’impôt sur les revenus de l’année 2020 en milieu d’année 2021.
 
@@ -1429,10 +1386,8 @@ Des écarts significatifs sont toujours constatés entre le chiffrage initial et
 
 Il s’écoule en conséquence deux ans entre l‘estimation initiale dans le PLF « n » et le chiffrage définitif de ces dépenses fiscales dans le PLF de l’année «  n+2 »..
 
-###### Tableau n° 22 : Écarts entre prévisions et réalisations de dépenses fiscales
-
 <!-- tableau id=p072-t455 pages=72 -->
-Tableau n° 22 : Écarts entre prévisions et réalisations de dépenses fiscales
+- **Titre** : Tableau n° 22 : Écarts entre prévisions et réalisations de dépenses fiscales
 
 | Exercice | PLF n › Prévision | PLF n+1 › Prévision de réalisation | PLF n+2 › Réalisation | Écart prév/réal. |
 | --- | --- | --- | --- | --- |
@@ -1530,10 +1485,8 @@ Le ministère des Outre-mer consacre à Ladom plusieurs enveloppes budgétaires 
 
 En 2020, les crédits votés en LFI au profit de l’opérateur ont diminué de 5,6 % par rapport à ceux de la LFI 2019.
 
-###### Tableau n° 23 : Évolution des financements de Ladom (CP, en M€)
-
 <!-- tableau id=p075-t551 pages=75 -->
-Tableau n° 23 :  Évolution des financements de Ladom (CP, en M€)
+- **Titre** : Tableau n° 23 :  Évolution des financements de Ladom (CP, en M€)
 
 | En M€ | Exécution 2016 | Exécution 2017 | Exécution 2018 | Exécution 2019 | LFI 2020 | Exécution 2020 | Évolution exécution 2020/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1542,9 +1495,9 @@ Tableau n° 23 :  Évolution des financements de Ladom (CP, en M€)
 | Dotation en fonds propres (titre7) |  | 0,00 | 0,00 | 0,15 | 0,69 | 0,94 | 526,6 % |
 | Crédits de transferts exécutés (titre 6) | 47,60 | 47,96 | 45,40 | 41,77 | 49,52 | 22,84 | -44,68 % |
 | Total dotations du budget de l'État | 58,97 | 55,58 | 52,78 | 48,990 | 57,41 | 30,85 | -37,02% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Jaune Opérateurs 2021 et données DGOM
+- **Source** : Cour des comptes d’après Jaune Opérateurs 2021 et données DGOM
+<!-- /tableau -->
 
 [^47]: 47 La DGOM précise qu’à la suite des observations formulées par la Cour, le rapprochement entre l’Agence et Pôle emploi, pour les grandes fonctions de gestion et certaines fonctions opérationnelles s’est imposé comme le scénario d’évolution le plus réaliste pour Ladom.La DB considère également que ce rapprochement « devrait conduire à des gains en matière d’effectifs ».
 
@@ -1564,10 +1517,8 @@ Principalement composés de dépenses de guichet, les crédits d’intervention 
 
 La DGOM indique ainsi qu’entre le 1er janvier et le 31 décembre 2020, la cible de réalisation des mesures de formation professionnelle prescrites par Ladom s’est élevée à 2 264 contre 4 495 au budget initial, soit une diminution de 49,6 %.
 
-###### Tableau n° 24 : Variation des cibles de réalisation du PMFP en 2020
-
 <!-- tableau id=p076-t517 pages=76 -->
-Tableau n° 24 :  Variation des cibles de réalisation du PMFP en 2020
+- **Titre** : Tableau n° 24 :  Variation des cibles de réalisation du PMFP en 2020
 
 | Dispositifs du programme 138 | Programmation initiale 2020 | Programmation révisée (cible au 31/12/20) | Évolution en % |
 | --- | --- | --- | --- |
@@ -1580,14 +1531,12 @@ Tableau n° 24 :  Variation des cibles de réalisation du PMFP en 2020
 | Autres (Réservation/Hébergement) | 256 | 205 | -19,92% |
 | Total en nombre de mesures | 4495 | 2264 | -49,63% |
 | Total coût budgétaire | 23 075 500 € | 16 028 249 € | -30,54% |
+
+- **Source** : Cour des comptes d’après DGOM
 <!-- /tableau -->
 
-Source : Cour des comptes d’après DGOM
-
-###### Tableau n° 25 : Variation des cibles de réalisation du fonds de continuité territoriale en 2020
-
 <!-- tableau id=p076-t709 pages=76-77 -->
-Tableau n° 25 : Variation des cibles de réalisation du fonds de continuité territoriale en 2020
+- **Titre** : Tableau n° 25 : Variation des cibles de réalisation du fonds de continuité territoriale en 2020
 
 | Dispositifs du programme 123 | Programmation initiale 2020 | Programmation révisée (cible au 31/12/2020) | Évolution en % |
 | --- | --- | --- | --- |
@@ -1715,10 +1664,8 @@ La DGOM constate que des efforts ont été réalisés par les différents respon
 
 <!-- p. 82 -->
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p082-t125 pages=82 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la NEB 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1742,10 +1689,8 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 
 <!-- p. 84 -->
 
-##### Annexe n° 3 : Table des sigles
-
 <!-- tableau id=p084-t130 pages=84-86 -->
-Annexe n° 3 : Table des sigles
+- **Titre** : Annexe n° 3 : Table des sigles
 
 |  |  |
 | --- | --- |

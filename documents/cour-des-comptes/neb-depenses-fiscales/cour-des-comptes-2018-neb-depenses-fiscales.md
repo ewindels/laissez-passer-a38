@@ -34,17 +34,15 @@ errata: []
 
 ## Infographie
 
-###### Évaluation du coût des dépenses fiscales pour l’année 2018 (Md€)
-
 <!-- tableau id=p002-t241 pages=2 -->
-Évaluation du coût des dépenses fiscales pour l’année 2018 (Md€)
+- **Titre** : Évaluation du coût des dépenses fiscales pour l’année 2018 (Md€)
 
 |  | Évaluation du PLF 2018 | Évaluation révisée du PLF 2019 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 99,81 | 100,17 | \+ 0,36 |
-<!-- /tableau -->
 
-Source : annexes Voies et moyens (tome II) des PLF pour 2018 et 2019
+- **Source** : annexes Voies et moyens (tome II) des PLF pour 2018 et 2019
+<!-- /tableau -->
 
 ###### Date de création et taux de modification depuis 2000 des dépenses fiscales
 
@@ -63,9 +61,9 @@ Source : annexes Voies et moyens (tome II) des PLF pour 2018 et 2019
 | 38 |
 | › 28 11 |
 | 17 8 6 1 |
-<!-- /tableau -->
 
-Source : PLF 2019, tome II de l’annexe Voies et moyens Note de lecture : 28 dépenses fiscales recensées dans le PLF pour 2019 ont été créées entre 1960 et 1970, et 64 % d'entre elles ont vu leurs paramètres modifiés depuis 2000.
+- **Source** : PLF 2019, tome II de l’annexe Voies et moyens Note de lecture : 28 dépenses fiscales recensées dans le PLF pour 2019 ont été créées entre 1960 et 1970, et 64 % d'entre elles ont vu leurs paramètres modifiés depuis 2000.
+<!-- /tableau -->
 
 <!-- p. 3 -->
 <!-- entete-page: LES DEPENSES FISCALES 3 -->
@@ -207,17 +205,15 @@ Les 474 dispositions fiscales dérogatoires recensés dans l’annexe au PLF pou
 
 Le PLF pour 2018 estimait à 99,81 Md€ le coût total des dépenses fiscales en 2018. Dans le PLF pour 2019, ces dépenses sont réévaluées à 100,17 Md€, soit une hausse de 0,36 Md€.
 
-###### Évaluation du coût des dépenses fiscales pour l’année 2018 (Md€)
-
 <!-- tableau id=p010-t369 pages=10 -->
-Évaluation du coût des dépenses fiscales pour l’année 2018 (Md€)
+- **Titre** : Évaluation du coût des dépenses fiscales pour l’année 2018 (Md€)
 
 |  | Évaluation du PLF 2018 | Évaluation révisée du PLF 2019 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 99,81 | 100,17 | \+ 0,36 |
-<!-- /tableau -->
 
-Source : PLF pour 2018 et 2019
+- **Source** : PLF pour 2018 et 2019
+<!-- /tableau -->
 
 Depuis 2016, le chiffrage du coût des dépenses fiscales en année n est systématiquement sous-évalué, en moyenne de 1,94 Md€, comparé au chiffrage en année n + 1. Les missions comportant les mesures les plus couteuses concentrent naturellement les écarts les plus importants. Ainsi pour la mission Solidarité, insertion et égalité des chances sur la période 2011-2017, pour l’ensemble des dépenses fiscales de la mission, la prévision initiale est en moyenne annuellement inférieure de 678 M€ au chiffrage définitif.
 
@@ -226,10 +222,8 @@ S’agissant du chiffrage en n + 2, les données pour 2018 ne sont pas encore co
 <!-- p. 11 -->
 <!-- entete-page: LES DEPENSES FISCALES 11 -->
 
-###### Écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2016
-
 <!-- tableau id=p011-t206 pages=11 -->
-Écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2016
+- **Titre** : Écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2016
 
 | En Md€ | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -238,9 +232,9 @@ S’agissant du chiffrage en n + 2, les données pour 2018 ne sont pas encore co
 | révision année n +2 | \+ 1,86 | \+ 0,45 | nc |
 | écart total d’estimation | \+ 4,25 | \+ 3,55 | nc |
 | chiffrage final | 87,62 | 93 ,43 | nc |
-<!-- /tableau -->
 
-Source : PLF pour 2016, 2017, 2018 et 2019
+- **Source** : PLF pour 2016, 2017, 2018 et 2019
+<!-- /tableau -->
 
 La révision à la hausse du coût des dépenses fiscales pour 2017 dans le PLF pour 2018 provenait principalement des écarts de prévision de 2,2 Md€ dont 0,7 Md€ au titre du CIR et des changements de méthode à hauteur de 0,8 Md€. Dans le PLF pour 2019, cet écart s’explique toujours par des différences de prévision de 0,5 Md€ et des changements de méthode de chiffrage à hauteur de 0,1 Md€.
 
@@ -259,10 +253,8 @@ Hors dynamisme des dépenses fiscales, les mesures nouvelles adoptées par voie 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Graphique n° 1 : Décomposition de la hausse du chiffrage du coût des dépenses fiscales en 2018 (Md€)
-
 <!-- tableau id=p012-t216 pages=12 -->
-Graphique n° 1 : Décomposition de la hausse du chiffrage du coût des dépenses fiscales en 2018 (Md€)
+- **Titre** : Graphique n° 1 : Décomposition de la hausse du chiffrage du coût des dépenses fiscales en 2018 (Md€)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -270,9 +262,9 @@ Graphique n° 1 : Décomposition de la hausse du chiffrage du coût des dépense
 |  |  | - 0,12 |  |  |
 | 99,81 |  |  |  |  |
 | Dépenses fiscales 2018 (LFI2018) | Evolution spontanée | Changement de méthode de chiffrage | Mesures nouvelles | Dépenses fiscales 2018 (LFI2019) |
-<!-- /tableau -->
 
-Source : PLF pour 2018 et 2019 et DLF, retraitement Cour des comptes
+- **Source** : PLF pour 2018 et 2019 et DLF, retraitement Cour des comptes
+<!-- /tableau -->
 
 ##### 1.1.1 La révision du coût des dépenses fiscales pour 2018 s’explique par le dynamisme de nombreux dispositifs
 
@@ -379,19 +371,17 @@ Le coût des dépenses fiscales a ainsi augmenté de 0,9 point de PIB depuis 201
 
 Le montant des dépenses fiscales en pourcentage des recettes fiscales nettes progresse (RFN) sur l’ensemble de la période, et passe de 25,4 % des RFN en 2013 à 33,9 % en 2018.
 
-###### Coût des dépenses fiscales depuis 2013
-
 <!-- tableau id=p017-t544 pages=17 -->
-Coût des dépenses fiscales depuis 2013
+- **Titre** : Coût des dépenses fiscales depuis 2013
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,1 | 78,3 | 85,1 | 87,6 | 93,4 | 100,2 |
 | Coût (% PIB) | 3,4 | 3,6 | 3,9 | 3,9 | 4,1 | 4,3 |
 | Coût (% RFN) | 25,4 | 28,5 | 30,4 | 30,8 | 31,6 | 33,9 |
-<!-- /tableau -->
 
-Source : PIB courant, PLF pour 2014 à 2019, * chiffrage PLF pour 2019
+- **Source** : PIB courant, PLF pour 2014 à 2019, * chiffrage PLF pour 2019
+<!-- /tableau -->
 
 [^9]: 9 Chiffrage PLF pour 2019 déflaté par l’indice des prix à la consommation.
 
@@ -448,18 +438,16 @@ Hors CICE, les dépenses fiscales ont progressé de 8 Md€ depuis 201310, soit 
 
 Après une relative stabilité en 2014 et 2015, la hausse du coût des dépenses fiscales hors CICE a eu tendance à s’accentuer en 2016, 2017 et 2018.
 
-###### Progression des dépenses fiscales hors CICE
-
 <!-- tableau id=p019-t293 pages=19 -->
-Progression des dépenses fiscales hors CICE
+- **Titre** : Progression des dépenses fiscales hors CICE
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018* |
 | --- | --- | --- | --- | --- | --- |
 | Montant hors CICE (Md€) | 71,9 | 72,7 | 74,7 | 77,7 | 80,1 |
 | Variation (%) | - 0,33 | 1,16 | 2,77 | 3,99 | 3,12 |
-<!-- /tableau -->
 
-Source : PLF 2016 à 2019, retraitement Cour des comptes * données PLF pour 2019
+- **Source** : PLF 2016 à 2019, retraitement Cour des comptes * données PLF pour 2019
+<!-- /tableau -->
 
 ###### Évolution des dépenses hors CICE entre 2017 et 2018
 
@@ -501,25 +489,21 @@ Le nombre de dépenses fiscales ayant eu un impact budgétaire en 2018 est estim
 <!-- p. 21 -->
 <!-- entete-page: LES DEPENSES FISCALES 21 -->
 
-###### Évolution du nombre de dépenses fiscales recensées
-
 <!-- tableau id=p021-t194 pages=21 -->
-Évolution du nombre de dépenses fiscales recensées
+- **Titre** : Évolution du nombre de dépenses fiscales recensées
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de dispositifs | 491 | 464 | 460 | 453 | 449 | 451 | 457 | 474 |
 | avec un impact budgétaire | 447 | 433 | 432 | 431 | 438 | 449 | 450 | 441 |
-<!-- /tableau -->
 
-Source : DLF
+- **Source** : DLF
+<!-- /tableau -->
 
 Le coût des dépenses fiscales est particulièrement concentré : les 15 premiers dispositifs représentent plus de 58,5 % total estimé pour 2018, soit 58,58 Md€ selon le chiffrage du PLF pour 2019.
 
-###### Les 15 principales dépenses fiscales en 2018 (M€)
-
 <!-- tableau id=p021-t373 pages=21-22 -->
-Les 15 principales dépenses fiscales en 2018 (M€)
+- **Titre** : Les 15 principales dépenses fiscales en 2018 (M€)
 
 | N° DF | Impôt | Dispositif | PLF 2018 | PLF 2019 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -617,10 +601,8 @@ Nombre de missions connaissent sur la longue période une augmentation continue.
 
 La mission Recherche et enseignement supérieur, ne compte que 15 dispositifs, mais dont le coût estimé atteint 7,08 Md€ pour 2018 du fait de l’importance du CIR (chiffré à 6 Md€ pour 2018, estimé à 6,26 Md€ pour 2019).
 
-###### missions pour lesquelles le coût des dépenses fiscales est supérieur à 1 Md€ (PLF pour 2019)
-
 <!-- tableau id=p024-t430 pages=24 -->
-missions pour lesquelles le coût des dépenses fiscales est supérieur à 1 Md€ (PLF pour 2019)
+- **Titre** : missions pour lesquelles le coût des dépenses fiscales est supérieur à 1 Md€ (PLF pour 2019)
 
 | Mission | Coût (Md€) | Nombre |
 | --- | --- | --- |
@@ -636,9 +618,9 @@ missions pour lesquelles le coût des dépenses fiscales est supérieur à 1 Md�
 | Sport, jeunesse et vie associative | 2,94 | 18 |
 | Travail et emploi | 8,43 | 23 |
 | Avances à l'audiovisuel public | 1,21 | 3 |
-<!-- /tableau -->
 
-Source : PLF pour 2019, DLF
+- **Source** : PLF pour 2019, DLF
+<!-- /tableau -->
 
 [^14]: 14 Certaines missions ne comportent toutefois aucune mesure. D’autres un nombre réduit au cout faible. Ainsi, la seule dépense fiscale de la mission Direction de l’action du Gouvernement est celle du programme 129 relative à l’exonération de l’impôt sur le revenu du traitement attaché à la légion d’honneur et à la médaille militaire. Elle a été stable sur l’ensemble de la période 2015-2017 et est estimée à moins de 0,5 M€.
 
@@ -718,10 +700,8 @@ Cette méconnaissance des bénéficiaires effectifs des dépenses fiscales s’a
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Graphique n° 5 : Date de création des dépenses fiscales en vigueur et taux de modification depuis 2000
-
 <!-- tableau id=p028-t216 pages=28 -->
-Graphique n° 5 : Date de création des dépenses fiscales en vigueur et taux de modification depuis 2000
+- **Titre** : Graphique n° 5 : Date de création des dépenses fiscales en vigueur et taux de modification depuis 2000
 
 |  |
 | --- |
@@ -735,9 +715,9 @@ Graphique n° 5 : Date de création des dépenses fiscales en vigueur et taux de
 | 38 |
 | › 28 11 |
 | 17 8 6 1 |
-<!-- /tableau -->
 
-Source : PLF pour 2019 voies et moyens Lecture : 28 dépenses fiscales recensées dans le PLF pour 2019 ont été créées entre 1960-  1970, et 64 % d'entre elles ont fait l'objet d'une modification depuis 2000
+- **Source** : PLF pour 2019 voies et moyens Lecture : 28 dépenses fiscales recensées dans le PLF pour 2019 ont été créées entre 1960- 1970, et 64 % d'entre elles ont fait l'objet d'une modification depuis 2000
+<!-- /tableau -->
 
 Ainsi, plus de 110 dépenses fiscales recensées dans l’annexes Voies et moyens du PLF pour 2019 n’ont pas été actualisées depuis 200018. Parmi elles, trois dépenses fiscales créées avant 1940 n’ont ainsi pas été modifiées depuis plus de vingt ans comme l’exonération d’IS des chambres de commerce maritime par exemple.
 
@@ -776,19 +756,17 @@ Au cours des trois précédents exercices, il a été systématiquement dépass�
 <!-- p. 31 -->
 <!-- entete-page: LES DEPENSES FISCALES 31 -->
 
-###### Évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2014-2019 (en Md€)
-
 <!-- tableau id=p031-t206 pages=31 -->
-Évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2014-2019 (en Md€)
+- **Titre** : Évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2014-2019 (en Md€)
 
 | En Md€ | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Plafond | 80,6 | 81,8 | 86,0 |
 | Coût des dépenses fiscales (périmètre PLF pour 2013) | 83,3 | 83,9 | 89,5 |
 | Dépassement | 2,7 | 2,1 | 3,5 |
-<!-- /tableau -->
 
-Source : PLF 2017 à 2019, retraitement Cour des comptes
+- **Source** : PLF 2017 à 2019, retraitement Cour des comptes
+<!-- /tableau -->
 
 La LPFP 2018-2022 rompt avec cette logique : son article 20 fixe aussi un plafond annuel, mais exprimé en pourcentage : le rapport entre le coût annuel des dépenses fiscales et la somme des recettes fiscales du budget général, nettes des remboursements et dégrèvements et des dépenses fiscales, ne pouvant excéder 28 % pour les années 2018 et 2019, 27 % pour 2020, 26 % pour 2021 et 25 % pour 2022.
 

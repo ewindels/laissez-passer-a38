@@ -35,7 +35,6 @@ errata: []
 # POUVOIRS PUBLICS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -334,10 +333,8 @@ Solde général global 43 194
 <!-- p. 30 -->
 <!-- entete-page: 30 Cour de justice de la République RAPPORT RELATIF AUX DOTATIONS PLR 2008 -->
 
-### DOTATION 2008 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
-
 <!-- tableau id=p030-t177 pages=30 -->
-DOTATION 2008 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
+- **Titre** : DOTATION 2008 : COMPARATIF PRÉVISIONS / DÉPENSES RÉELLES COURANTES
 
 | Rubrique | Prévision | Dépense | Solde |
 | --- | --- | --- | --- |

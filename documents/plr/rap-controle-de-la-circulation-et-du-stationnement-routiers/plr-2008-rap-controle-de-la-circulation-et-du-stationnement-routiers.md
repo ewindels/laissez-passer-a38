@@ -39,7 +39,6 @@ errata: []
 # AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -257,10 +256,8 @@ En outre, dans le cadre du plan « Passage à niveau » annoncé en juin 2008 pa
 
 Le renforcement et le développement des dispositifs de contrôle automatisés opérés en 2008 font du programme 751 un outil essentiel de la lutte contre l’insécurité sur les routes et un élément important de la politique de sécurité routière de notre pays.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p016-t668 pages=16 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -278,10 +275,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -294,10 +289,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total des AE consommées |  |  | 88 262 156 | 74 814 531 | 163 076 687 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t432 pages=17 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -315,10 +308,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -328,10 +319,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total des AE consommées |  |  | 111 472 394 | 8 243 876 | -40 000 |  | 119 676 270 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t395 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -344,10 +333,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 19 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 751 Radars 19 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -370,20 +357,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p020-t274 pages=20 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2008 |  |  |  | 64 822 207 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p020-t369 pages=20 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -395,10 +378,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -439,7 +420,7 @@ ACTION n° 01 : Radars
 ### INDICATEUR 1.1 : Évolution des vitesses moyennes
 
 <!-- tableau id=p023-t274 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -455,7 +436,7 @@ On constate que la moyenne annuelle des vitesses moyennes, pour 2006 et 2007 est
 ### INDICATEUR 1.2 : Évolution des excès de vitesse de plus de 30 km/h et de plus de 40 km/h
 
 <!-- tableau id=p023-t476 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -475,7 +456,7 @@ On constate que la moyenne annuelle des excès de vitesse, pour 2006 et 2007 est
 ### INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des radars
 
 <!-- tableau id=p024-t179 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,7 +471,7 @@ Le premier sous-indicateur a été abandonné dans le PAP 2009 car il ne permett
 ### INDICATEUR 1.4 : Disponibilité des radars
 
 <!-- tableau id=p024-t444 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,10 +571,8 @@ Le niveau de disponibilité réalisé (92,38 %) est supérieur au niveau prévu 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -611,10 +590,8 @@ Le niveau de disponibilité réalisé (92,38 %) est supérieur au niveau prévu 
 <!-- p. 28 -->
 <!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t170 pages=28 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -648,10 +625,8 @@ En effet, dans le cadre du CAS « Contrôle et sanction automatisés des infract
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Radars
-
 <!-- tableau id=p029-t204 pages=29 -->
-ACTION n° 01 : Radars
+- **Titre** : ACTION n° 01 : Radars
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +636,8 @@ ACTION n° 01 : Radars
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p029-t353 pages=29 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -835,10 +808,8 @@ Un désengagement d’AE d’années antérieures à 2008 a été opéré pour p
 <!-- p. 33 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p033-t166 pages=33 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -970,7 +941,7 @@ Ces dépenses sont étroitement liées au programme de déploiement des disposit
 | DISPOSITIFS COMMANDES DANS L’ANNEE | 335 | 110 | 445 |
 | DISPOSITIFS payés DANS L’ANNEE | 300 | 90 | 390 |
 
-* 336 radars fixes ont été installés courant 2008, dont 10 en amont de certains passages à niveau.
+- **Note** : * 336 radars fixes ont été installés courant 2008, dont 10 en amont de certains passages à niveau.
 <!-- /tableau -->
 
 ### 1. Maintien en condition opérationnelle des dispositifs de contrôle : 29,683 M€ en AE et 32,162 M€
@@ -980,7 +951,7 @@ Pour le maintien en condition opérationnelle, les engagements de l’année (29
 Les dépenses de maintien en condition opérationnelle recouvrent les dépenses de maintenance préventive (nettoyage des vitres et vérifications réglementaires), les dépenses de maintenance curative pour faire face aux pannes et aux accidents et l’évolution des logiciels. Ce poste intègre également les dépenses relatives au traitement du vandalisme.
 
 <!-- tableau id=p035-t673 pages=35 -->
-Elles se répartissent comme suit :
+- **Titre** : Elles se répartissent comme suit :
 
 | Dispositif | Opération | Nombre * | Coût unitaire | CP 2008 |
 | --- | --- | --- | --- | --- |
@@ -993,7 +964,7 @@ Elles se répartissent comme suit :
 | Dépenses sur marché antérieur |  |  |  | 2,64 M€ |
 | Total du maintien en condition opérationnelle |  |  |  | 32,16 M€ |
 
-* Le nombre de dispositifs de contrôle pris en compte dans le paiement de la maintenance en condition opérationnelle (1 985) est légèrement inférieur au nombre pondéré de dispositifs installés en 2008 (2 069). En effet, la maintenance facturée correspond à la pondération des dispositifs installés sur la période novembre 2007-octobre 2008. Ce décalage de deux mois fait que le nombre pondéré de radars fixes pris en compte dans la maintenance est de 1 235, à comparer aux 1 293 radars fixes pondérés en 2008. Pour les radars mobiles, les chiffres sont respectivement de 750 et 776.
+- **Note** : * Le nombre de dispositifs de contrôle pris en compte dans le paiement de la maintenance en condition opérationnelle (1 985) est légèrement inférieur au nombre pondéré de dispositifs installés en 2008 (2 069). En effet, la maintenance facturée correspond à la pondération des dispositifs installés sur la période novembre 2007-octobre 2008. Ce décalage de deux mois fait que le nombre pondéré de radars fixes pris en compte dans la maintenance est de 1 235, à comparer aux 1 293 radars fixes pondérés en 2008. Pour les radars mobiles, les chiffres sont respectivement de 750 et 776.
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1222,10 +1193,8 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p043-t254 pages=43 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1238,10 +1207,8 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 | Total des AE consommées |  |  | 12 762 541 | 524 817 | 13 287 358 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t432 pages=43 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1259,10 +1226,8 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t255 pages=44 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,10 +1237,8 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 | Total des AE consommées |  |  | 8 746 498 | 829 001 |  | 9 575 499 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t395 pages=44 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,10 +1251,8 @@ L’installation du contrôle-sanction-automatisé est à l’origine de la prof
 <!-- p. 45 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 45 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p045-t236 pages=45 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1312,20 +1273,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p046-t274 pages=46 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2008 |  | 15 824 399 |  | 21 121 388 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p046-t369 pages=46 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1337,10 +1294,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p047-t236 pages=47 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,7 +1328,7 @@ ACTION n° 01 : Fichier national du permis de conduire
 ### INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- tableau id=p049-t262 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1391,10 +1346,8 @@ L’avancement du projet FAETON de modernisation du système informatique subit 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p050-t221 pages=50 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,7 +1382,7 @@ AE affectées non engagées au 31/12/2008 (*)
 CP ouverts en 2008 (**)
 
 <!-- tableau id=p051-t349 pages=51 -->
-2 147 253 33 146 388
+- **Titre** : 2 147 253 33 146 388
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 (1) | AE engagées en 2008 (2) | Total des engagements réalisés au 31/12/2008 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -1481,10 +1434,8 @@ sur 2009
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Fichier national du permis de conduire
-
 <!-- tableau id=p052-t204 pages=52 -->
-ACTION n° 01 : Fichier national du permis de conduire
+- **Titre** : ACTION n° 01 : Fichier national du permis de conduire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1494,10 +1445,8 @@ ACTION n° 01 : Fichier national du permis de conduire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p052-t353 pages=52 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1508,10 +1457,8 @@ Les dépenses imputées en 2008 ont concerné la gestion des droits à conduire 
 
 Ces dépenses sont étroitement corrélées au déploiement des appareils de contrôle automatique de la vitesse (fixes et mobiles), même si une partie des infractions génératrices de retraits de points est relevée par les autres dispositifs répressifs mis en œuvre par les forces de l’ordre.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p052-t607 pages=52 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

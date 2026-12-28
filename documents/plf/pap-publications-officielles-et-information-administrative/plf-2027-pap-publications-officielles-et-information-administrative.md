@@ -162,7 +162,7 @@ Le précédent plan plaçait les usagers au cœur des priorités de la DILA. Le 
 ##### Indicateur 1.1 : Accès aux informations et aux démarches administratives
 
 <!-- tableau id=p010-t656 pages=10 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -219,7 +219,7 @@ Ces évolutions ne constituent toutefois que des estimations, encore relativemen
 ##### Indicateur 1.2 : Diffusion de la norme juridique
 
 <!-- tableau id=p012-t160 pages=12 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -251,7 +251,7 @@ Au 1er août 2026, 152 495 abonnés recevaient le sommaire électronique du Jour
 ##### Indicateur 1.3 : Transparence du débat public
 
 <!-- tableau id=p013-t148 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -288,8 +288,9 @@ De nouvelles métriques de performance, tenant compte des évolutions en cours, 
 
 ## Présentation budgétaire
 
-<!-- tableau id=p014-t200 pages=14 unite="(en millions d'euros)" -->
-Activité courante
+<!-- tableau id=p014-t200 pages=14 -->
+- **Titre** : Activité courante
+- **Unité** : (en millions d'euros)
 
 | Dépenses par titre | Dépenses par titre | Recettes | Recettes |
 | --- | --- | --- | --- |
@@ -322,10 +323,8 @@ Activité courante
 <!-- p. 15 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
-## Évaluation des recettes d'activité
-
 <!-- tableau id=p015-t184 pages=15 -->
-Évaluation des recettes d'activité
+- **Titre** : Évaluation des recettes d'activité
 
 | Recettes | 2026 | 2027 | Écart 2027 / 2026 | 2028 | 2029 |
 | --- | --- | --- | --- | --- | --- |
@@ -637,7 +636,7 @@ L’objectif de la DILA en la matière est de réduire la gâche papier en optim
 #### 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p032-t258 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -671,7 +670,7 @@ Le nombre de comptes ne devrait être que de l’ordre de 27 000 et se maintenir
 #### 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p033-t178 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -700,7 +699,7 @@ Par ailleurs, une attention particulière restera portée au niveau de l’équi
 #### 1.3 – Améliorer la productivité et réduire l'impact environnemental
 
 <!-- tableau id=p034-t178 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -732,10 +731,8 @@ La DILA réfléchit à faire évoluer cet indicateur qui présente des biais en 
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t267 pages=35 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -747,10 +744,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 33 410 618 | 19 643 000 | 53 053 618 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p035-t420 pages=35 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -765,10 +760,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 36 -->
 <!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p036-t236 pages=36 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -786,10 +779,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 42 254 468 |  | 45 978 431 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p036-t549 pages=36 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -814,10 +805,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p038-t254 pages=38 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -828,10 +817,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p038-t464 pages=38 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -847,10 +834,8 @@ TRANSFERTS EN CRÉDITS
 
 ##### GRANDS PROJETS INFORMATIQUES
 
-##### NOPN
-
 <!-- tableau id=p039-t284 pages=39 -->
-NOPN
+- **Titre** : NOPN
 
 | Année de lancement du projet | 2021 |
 | --- | --- |
@@ -861,7 +846,7 @@ NOPN
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p039-t373 pages=39 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2024 et années précédentes › AE | 2024 et années précédentes › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 Prévision › AE | 2027 Prévision › CP | 2028 et années suivantes › AE | 2028 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -871,7 +856,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p039-t497 pages=39 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -882,7 +867,7 @@ Coût détaillé par nature (en millions d'euros)
 ##### GAINS DU PROJET
 
 <!-- tableau id=p039-t630 pages=39 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -980,20 +965,16 @@ L’effet cumulé des espérances de gains directs et indirects, excluant les ga
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p044-t198 pages=44 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 12 077 111 | 0 | 45 486 142 | 43 728 845 | 10 825 563 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p044-t314 pages=44 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -1016,10 +997,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 #### ACTION (69,5 %)
 
-#### 01 – Accès au droit et diffusion légale
-
 <!-- tableau id=p045-t213 pages=45 -->
-01 – Accès au droit et diffusion légale
+- **Titre** : 01 – Accès au droit et diffusion légale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1182,10 +1161,8 @@ Les crédits de titre 5 de la sous-action n° 2 « Infrastructure et sécurité 
 
 #### ACTION (30,5 %)
 
-#### 02 – Information administrative et vie publique
-
 <!-- tableau id=p051-t601 pages=51 -->
-02 – Information administrative et vie publique
+- **Titre** : 02 – Information administrative et vie publique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1410,10 +1387,8 @@ Concomitamment à la réorganisation des espaces, la DILA engage des travaux con
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p063-t267 pages=63 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1427,10 +1402,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 49 876 530 | 23 072 575 | 2 800 000 | 24 900 000 | 100 649 105 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p063-t450 pages=63 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1447,10 +1420,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 64 -->
 <!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p064-t236 pages=64 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1476,10 +1447,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 102 166 924 |  | 99 376 924 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p064-t625 pages=64-65 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1517,10 +1486,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p066-t254 pages=66 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1533,10 +1500,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p066-t515 pages=66 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1545,10 +1510,8 @@ TRANSFERTS EN CRÉDITS
 | Transferts sortants |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p066-t644 pages=66 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1562,10 +1525,9 @@ TRANSFERTS EN ETPT
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p067-t194 pages=67 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p067-t194 pages=67 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des mesures de périmètre pour 2027 (2) | Effet des mesures de transfert pour 2027 (3) | Effet des corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2026 sur 2027 | dont impact des schémas d'emplois 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1587,10 +1549,9 @@ Cette évolution résulte des éléments suivants :
 
 - le transfert entrant de 1 ETPT.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p067-t556 pages=67 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p067-t556 pages=67 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1619,10 +1580,9 @@ La mesure de réinternalisation des compétences numériques doit contribuer à 
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p068-t371 pages=68 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p068-t371 pages=68 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois › 2026 sur 2027 | dont impact du schéma d'emplois › 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1630,17 +1590,17 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 487,16 | 489,00 | \+1,00 | 0,00 | 0,00 | \+0,84 | -2,16 | \+3,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p068-t476 pages=68 unite="(en ETP)" -->
+<!-- tableau id=p068-t476 pages=68 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2027 |
 | --- | --- | --- |
 | Administration centrale | \+5,00 | 456,10 |
 | Total | \+5,00 | 456,10 |
 <!-- /tableau -->
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p068-t617 pages=68 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -1656,10 +1616,8 @@ Les effectifs du programme sont concentrés au sein de l’action 03, intitulée
 <!-- p. 69 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p069-t136 pages=69 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2026-2027 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -1668,10 +1626,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Pour la rentrée 2026-2027, 31 contrats d’apprentissage sont prévus au sein de la DILA, couvrant les domaines du numérique, de la communication, de l’édition, de l’impression et des RH.
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p069-t313 pages=69 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2026 | PLF 2027 |
 | --- | --- | --- |
@@ -1698,7 +1654,9 @@ Les autres prestations sociales s’élèvent à 6 250 573 €, dont 284 856 €
 
 (en millions d'euros)
 
-<!-- tableau id=p070-t119 pages=69-70 unite="(en millions d'euros)" -->
+<!-- tableau id=p070-t119 pages=69-70 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
 | Socle Exécution 2026 retraitée | 40,81 |
@@ -1755,10 +1713,8 @@ Les autres prestations sociales s’élèvent à 6 250 573 €, dont 284 856 €
 
 - une revalorisation de l’enveloppe prévisionnelle des subrogations à 0,3 M€, contre 0,2 M€ initialement prévu, soit +0,1 M€. Cette revalorisation tient compte de l’exécution 2025 plus élevée que la prévision déterminée en LFI.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p070-t723 pages=70-71 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1776,10 +1732,8 @@ COÛTS ENTRÉE-SORTIE
 
 Aucune mesure catégorielle n’est prévue au titre de l’année 2027.
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p071-t342 pages=71 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1826,20 +1780,16 @@ Enfin, les frais de gestion dans le cadre de la convention signée avec France T
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p073-t296 pages=73 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 8 165 910 | 0 | 53 005 914 | 52 770 075 | 7 737 303 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p073-t411 pages=73 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1851,10 +1801,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 50 606 575 5 061 694 2 841 609 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p073-t640 pages=73 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1868,10 +1816,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 #### ACTION (8,9 %)
 
-#### 01 – Pilotage, modernisation et activités supports
-
 <!-- tableau id=p074-t213 pages=74 -->
-01 – Pilotage, modernisation et activités supports
+- **Titre** : 01 – Pilotage, modernisation et activités supports
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1991,7 +1937,7 @@ Justification des crédits d’investissement Les crédits d’investissement in
 La réalisation de ces travaux structurants sont prévus au PAP 2027 pour un montant global de 2 800 000 € en AE et 3 100 000 € en CP, en diminution par rapport à la LFI 2026 (3,8 M€).
 
 <!-- tableau id=p077-t438 pages=77 -->
-Le tableau ci-dessous présente le détail des opérations d’investissement programmées sur l’action 1 du programme 624 :
+- **Titre** : Le tableau ci-dessous présente le détail des opérations d’investissement programmées sur l’action 1 du programme 624 :
 
 |  | PLF 2027 | PLF 2027 |
 | --- | --- | --- |
@@ -2003,10 +1949,8 @@ Le tableau ci-dessous présente le détail des opérations d’investissement pr
 | › Projets Immobiliers (P624) | 2 800 000 | 3 100 000 |
 <!-- /tableau -->
 
-#### ACTION 02 – Promotion et distribution des publications
-
 <!-- tableau id=p077-t643 pages=77 -->
-ACTION 02 – Promotion et distribution des publications
+- **Titre** : ACTION 02 – Promotion et distribution des publications
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2018,10 +1962,8 @@ ACTION 02 – Promotion et distribution des publications
 
 #### ACTION (49,6 %)
 
-#### 03 – Dépenses de personnel
-
 <!-- tableau id=p078-t172 pages=78 -->
-03 – Dépenses de personnel
+- **Titre** : 03 – Dépenses de personnel
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2035,10 +1977,8 @@ ACTION 02 – Promotion et distribution des publications
 
 #### ACTION (41,5 %)
 
-#### 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
-
 <!-- tableau id=p078-t414 pages=78 -->
-04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
+- **Titre** : 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

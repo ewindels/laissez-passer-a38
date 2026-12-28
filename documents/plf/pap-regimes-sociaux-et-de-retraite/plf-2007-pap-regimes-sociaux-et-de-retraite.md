@@ -200,10 +200,8 @@ totaux
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -212,10 +210,8 @@ totaux
 | Totaux 3 289 936 911 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t406 pages=15 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -229,10 +225,8 @@ totaux
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -241,10 +235,8 @@ totaux
 | Totaux 3 001 040 000 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t406 pages=16 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -256,10 +248,8 @@ totaux
 <!-- p. 17 -->
 <!-- entete-page: PLF 2007 Régimes sociaux et de retraite des transports terrestres CRÉDITS DU PROGRAMME Programme n° 198 17 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -275,10 +265,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p018-t236 pages=18 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -386,10 +374,8 @@ Cet objectif est rattaché à l’action « Régimes sociaux des transports terr
 
 - le complément de pension institué en 1955 (et étendu en 1997 aux personnes ayant bénéficié d’un congé de fin d’activité) qui permet aux anciens conducteurs de bénéficier d’une retraite du régime général à taux plein à 60 ans, quelle que soit leur durée de cotisation. En 2004, le nombre de bénéficiaires du complément de pension (droits directs et bénéficiaires d’une pension de réversion) s’est élevé à 773 personnes. Le congé de fin d’activité est géré par un fonds paritaire (employeurs/salariés) créé spécifiquement à cet effet (FONGECFA pour les marchandises, AGECFA pour les voyageurs). Le CFA prévoit notamment des contreparties d’emploi : chaque départ en CFA doit être, selon les accords professionnels, compensé soit par l’embauche de conducteurs (jeunes ou moins jeunes) dans le cadre d’un contrat à durée indéterminée à temps plein, soit par le passage à temps complet des conducteurs employés à temps partiel. Le volume des départs est dépendant de la structure démographique des populations concernées, les recrutements découlent quant à eux des conditions économiques, Dès lors, le nombre de jeunes embauchés et le volume de personnes recrutées ne peuvent être connus avec certitude. Néanmoins, l’objectif est de conserver le « rendement » constaté depuis plusieurs années c’est à dire une proportion de 30 %. de jeunes conducteurs au sein des nouvelles embauches par l’effet du dispositif CFA. En 2005, le montant de la subvention de l’Etat au financement du CFA s’est élevé à 80,4 millions d’€, soit un taux de participation de l’Etat de 43 % par rapport au montant total des allocations. La subvention ne couvrant pas les frais de gestion, aucun indicateur portant sur l’efficience de le gestion n’a été retenu.
 
-## INDICATEUR 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
-
 <!-- tableau id=p022-t620 pages=22 -->
-INDICATEUR 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
+- **Titre** : INDICATEUR 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -401,10 +387,8 @@ INDICATEUR 1.1 : Pourcentage d’allocations de congé de fin d’activité (CFA
 <!-- p. 23 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 23 -->
 
-## INDICATEUR 1.2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
-
 <!-- tableau id=p023-t155 pages=23 -->
-INDICATEUR 1.2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
+- **Titre** : INDICATEUR 1.2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,10 +401,8 @@ Précisions méthodologiques : Les deux indicateurs de l’objectif 1 sont rense
 
 Cet objectif est rattaché à l’action « Régime de retraite des transports terrestres ». Il s’agit de l’objectif visé par l’article 30 du cahier des charges de la SNCF annexé au décret n° 83-817 du 13 septembre 1983 qui fixe les modalités de calcul du versement de l’Etat au compte retraites de la SNCF.
 
-## INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies.
-
 <!-- tableau id=p023-t464 pages=23 -->
-INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies.
+- **Titre** : INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -431,10 +413,8 @@ INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies.
 
 Précisions méthodologiques : L’indicateur n° 1 est le rapport entre les frais de gestion et le total des prestations servies. Les coûts de gestion correspondent à une partie des charges de gestion totales de l’organisme Caisse de prévoyance et de retraite (qui n’a pas de personnalité morale mais une autonomie financière au sein de la SNCF), ventilées sur les opérations de retraite selon une clé de répartition analytique. Ils sont constitués pour l’essentiel des dépenses de personnel, de services extérieurs (informatique et travaux d’entretien) et de frais d’administration générale. Les charges de trésorerie de la Caisse n’y sont pas intégrées.
 
-## INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
-
 <!-- tableau id=p023-t640 pages=23 -->
-INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
+- **Titre** : INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -444,10 +424,8 @@ INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 <!-- p. 24 -->
 <!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 2.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
-
 <!-- tableau id=p024-t167 pages=24 -->
-INDICATEUR 2.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
+- **Titre** : INDICATEUR 2.3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -456,10 +434,8 @@ INDICATEUR 2.3 : Pourcentage de pensions payées aux retraités suivant la date 
 | Dans le délai de deux mois suivant l’échéance | % | 99 | 99.5 | 99.5 | 99.5 | 99.5 | 99.5 |
 <!-- /tableau -->
 
-## INDICATEUR 2.4 : Taux de récupération des "indus"
-
 <!-- tableau id=p024-t306 pages=24 -->
-INDICATEUR 2.4 : Taux de récupération des "indus"
+- **Titre** : INDICATEUR 2.4 : Taux de récupération des "indus"
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -472,10 +448,8 @@ Précisions méthodologiques :
 
 Cet objectif est rattaché à l’action « Régimes de retraite des transports terrestres ». L’individualisation de la dotation destinée à compenser le déséquilibre démographique du régime est une conséquence du transfert à la région Ile de France de la responsabilité du STIF conformément aux dispositions de la loi libertés et responsabilités locales du 13 août 2004. La Caisse de retraites du personnel de la Régie autonome des transports parisiens assure le fonctionnement du régime spécial de retraites dont relèvent les agents et anciens agents du cadre permanent de la Régie autonome des transports parisiens ainsi que leurs ayants droit. La Caisse de retraites du personnel de la Régie autonome des transports parisiens est un organisme de sécurité sociale de droit privé, doté de la personnalité morale. Elle est chargée d'une mission de service public au profit des agents et anciens agents de la RATP. Elle est placée sous la tutelle conjointe des ministres chargés du budget, des transports et de la sécurité sociale. Pour information, les actifs et les retraités étaient en 2004 respectivement au nombre de 43 600 et 43 140.
 
-## INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies
-
 <!-- tableau id=p024-t691 pages=24 -->
-INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies
+- **Titre** : INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -503,14 +477,12 @@ INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies
 | Au jour du paiement | % | 100 | 100 | 100 | 100 | 100 | 100 |
 | Dans le délai d’un mois suivant l’échéance | % | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dans le délai de deux mois suivant l’échéance | % | 0 | 0 | 0 | 0 | 0 | 0 |
+
+- **Note** : Dans le cas de la RATP, la valeur de cet indicateur ne varie pas, car la procédure d’anticipation interne mise en œuvre pour les départs à la retraite ne crée pas de rupture entre le dernier salaire et la première pension. Cet indicateur est présenté par parallélisme avec celui portant sur la Caisse de prévoyance et de retraite de la SNCF.
 <!-- /tableau -->
 
-NB : Dans le cas de la RATP, la valeur de cet indicateur ne varie pas, car la procédure d’anticipation interne mise en œuvre pour les départs à la retraite ne crée pas de rupture entre le dernier salaire et la première pension. Cet indicateur est présenté par parallélisme avec celui portant sur la Caisse de prévoyance et de retraite de la SNCF.
-
-## INDICATEUR 3.4 : Taux de récupération des "indus"
-
 <!-- tableau id=p025-t433 pages=25 -->
-INDICATEUR 3.4 : Taux de récupération des "indus"
+- **Titre** : INDICATEUR 3.4 : Taux de récupération des "indus"
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -524,10 +496,8 @@ Précisions méthodologiques Source de données (indicateurs 1à 4) : Caisse de 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p026-t221 pages=26 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -547,10 +517,8 @@ Les emplois qui concourent à la réalisation du programme sont rattachés au pr
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Régimes sociaux des transports terrestres
-
 <!-- tableau id=p027-t231 pages=27 -->
-ACTION n° 01 : Régimes sociaux des transports terrestres
+- **Titre** : ACTION n° 01 : Régimes sociaux des transports terrestres
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -560,10 +528,8 @@ ACTION n° 01 : Régimes sociaux des transports terrestres
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p027-t369 pages=27 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -572,7 +538,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p027-t477 pages=27 -->
-TRANSFERTS AUX MENAGES
+- **Titre** : TRANSFERTS AUX MENAGES
 
 | Subventions AGECFA-FONGECVA | Titre 6 – catégorie 1 |
 | --- | --- |
@@ -597,7 +563,7 @@ L'Etat finance le congé de fin d'activité institué en faveur des conducteurs 
 <!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p028-t178 pages=28 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES
 
 | Subvention CARCEPT | Titre 6 – catégorie 4 |
 | --- | --- |
@@ -608,10 +574,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 
 La CARCEPT verse un complément de pension aux salariés partis à la retraite à 60 ans avec un nombre insuffisant de trimestres pour bénéficier d’une pension complète de régime général (titre II du décret du 3 octobre 1955 organisant la CARCEPT) ainsi que le remboursement des trimestres manquants aux salariés sortant d’un congé de fin d’activité (titre III). Les dépenses relatives au titre II du décret précité sont évaluées à 2 100 000 € pour une population de 630 personnes. Celles qui découlent du titre III du décret précité à 200 000 € pour 105 bénéficiaires.
 
-## ACTION n° 02 : Régimes de retraite des transports terrestres
-
 <!-- tableau id=p028-t407 pages=28 -->
-ACTION n° 02 : Régimes de retraite des transports terrestres
+- **Titre** : ACTION n° 02 : Régimes de retraite des transports terrestres
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -621,10 +585,8 @@ ACTION n° 02 : Régimes de retraite des transports terrestres
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p028-t545 pages=28 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -634,7 +596,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p028-t668 pages=28 -->
-TRANSFERTS AUX MENAGES
+- **Titre** : TRANSFERTS AUX MENAGES
 
 | Garanties de retraite des anciens agents des services publics d’Afrique du Nord et d’outre-mer | Titre 6 – catégorie 1 |
 | --- | --- |
@@ -649,7 +611,7 @@ L’État garantit des pensions aux anciens agents des chemins de fer et des tra
 <!-- entete-page: PLF 2007 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 <!-- tableau id=p029-t139 pages=29 -->
-La dotation se décompose de la façon suivante (à partir de l’estimation des bénéficiaires en 2007) :
+- **Titre** : La dotation se décompose de la façon suivante (à partir de l’estimation des bénéficiaires en 2007) :
 
 | Régime | Bénéficiaires | Coût |
 | --- | --- | --- |
@@ -671,7 +633,7 @@ La Caisse Nationale d’ Assurance-Vieillesse verse les pensions aux agents de l
 - l’État pour le Chemin de fer de la Mure, - l’État, le département, et la communauté urbaine de Lyon pour les transports en commun de la région lyonnaise, l’Etat ne participant qu’à hauteur de 0,825 %. La population concernée fin 2005 était de 284 personnes. Son évolution est estimée à 255 en 2006 et 203 en 2007.
 
 <!-- tableau id=p029-t412 pages=29 -->
-TRANSFERTS AUX ENTREPRISES
+- **Titre** : TRANSFERTS AUX ENTREPRISES
 
 | Subvention d’équilibre au régime de retraite SNCF | Titre 6 – catégorie 2 |
 | --- | --- |
@@ -685,7 +647,7 @@ Les prévisions de la SNCF pour 2007 sont effectuées sur la base d’un effecti
 - une diminution du nombre moyen de pensionnés d’environ 0,8 % par an, - une masse de pensions en progression du fait des mesures salariales prévues par la SNCF, de l’effet glissement (0,8 %), - une masse de cotisations également en augmentation, évaluée en 2006 à 1 568,4 M€ et en 2007 à 1 587,2 M€, - en matière de compensation, les données sont celles fournies par la direction de la sécurité sociale et tendent à la baisse dans les années à venir. Ainsi, le montant de la contribution de l’État pour les charges de retraite de la SNCF est estimé, pour 2007, à 2 771 000 000 €.
 
 <!-- tableau id=p029-t671 pages=29 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES
 
 | Subvention d’équilibre au régime de retraite RATP | Titre 6 – catégorie 4 |
 | --- | --- |
@@ -777,10 +739,8 @@ dans le délai de deux mois.
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -790,10 +750,8 @@ dans le délai de deux mois.
 | Totaux 718 600 000 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t411 pages=36 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -808,10 +766,8 @@ dans le délai de deux mois.
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t255 pages=37 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -821,10 +777,8 @@ dans le délai de deux mois.
 | Totaux 684 180 000 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t410 pages=37 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -837,10 +791,8 @@ dans le délai de deux mois.
 <!-- p. 38 -->
 <!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p038-t237 pages=38 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -854,10 +806,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p039-t236 pages=39 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -990,10 +940,8 @@ L’ENIM sert aux marins handicapés des primes de fin de rééducation en vue d
 
 Comme tout service public, l’ENIM peut et doit optimiser les moyens dont il dispose afin d’assurer une qualité de service optimale à l’usager. Cette performance peut être mesurée dans l’action pensions et l’action prévoyance au travers de trois interventions types : le premier versement d’une pension, le traitement d’une feuille de soins et le traitement d’une demande de secours en matière d’action sanitaire et sociale. Dans un contexte où l’activité essentielle des pensions est une activité de gestion de dossiers et d’émissions d’actes en nombre, avec des traitements largement automatisés et des délais constants une fois les droits du pensionné ouverts, la mesure de la performance sera mise en évidence par le délai dans lequel les droits sont ouverts et la première pension versée une fois le droit à pension acquis par le futur pensionné, en amont du cycle régulier des paiements par la suite. Pour rendre compte de ce délai, un simple délai moyen arithmétique entre date d’ouverture des droits et date de concession ne permettrait pas forcément de lisser quelques aberrations dues à des délais exagérément longs en raison de dossiers complexes (contentieux, erreurs de transmission). Il est alors plus pertinent de dégager un taux de paiement effectif dans le mois ou les deux mois qui suivent l’ouverture théorique du droit au profit du pensionné. Un objectif cible de 100 % de traitement dans le mois n’est pas réaliste car certains dossiers particulièrement complexes perdureront (reconstitution manuelle de carrières pour les services anciens des marins, accroissement du nombre de poly pensionnés, dossiers incomplets). En revanche, une augmentation de 30 % en cinq ans, par une modernisation des outils et procédures, semble accessible. L’activité essentielle de liquidation des prestations maladie voit sa nature changer en raison de l’évolution du nombre des feuilles de soins électroniques (FSE), qui représentent aujourd’hui environ 60% des dossiers. C’est pourquoi l’ENIM propose à l’horizon 2008 de mettre au point un indicateur de suivi de traitement des feuilles de soins électroniques. Cependant, il n’est pas inutile de continuer à mesurer le délai de traitement des feuilles de soins papier qui offrira pour plusieurs années encore, des pistes d’amélioration de la performance. Ce délai moyen est un outil usuel d’évaluation de leur performance par les divers régimes de sécurité sociale chargés de gérer la branche maladie. Un objectif cible idéal doit bien sûr être le plus bas possible, tout en tenant compte de délais incompressibles et de pics d’activités liés à des facteurs climatiques, environnementaux voire épidémiologiques. Il faut cependant tenir compte de plusieurs facteurs susceptibles d’allonger ce délai comme les réformes de l’assurance maladie (médecin traitant, parcours de soins coordonnés, dossier médical personnel…), ainsi que l’adossement technique de l’ENIM à la CNAM qui va exiger le déploiement de nouveaux outils informatiques et de nouvelles procédures. L’augmentation relative du délai de traitement constaté en 2005 (4,14 jours) s’explique essentiellement par l’incidence de ces facteurs. Ce ressaut devrait perdurer encore en 2006 et 2007 mais le délai moyen de traitement devrait revenir à 5 jours à l’horizon 2009. Il convient de souligner qu’en tout état de cause ces délais de traitement restent particulièrement faibles. Enfin, la réponse aux situations de détresse, de fragilité et/ou d’urgence des populations maritimes au travers de l’action sanitaire et sociale et notamment des aides financières individuelles aux marins et à leurs familles (secours) se doit d’être rapide. La rapidité du traitement des dossiers, sans nuire à sa qualité, est essentielle dans ces situations.
 
-## INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
-
 <!-- tableau id=p045-t715 pages=45 -->
-INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
+- **Titre** : INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +952,8 @@ INDICATEUR 1.1 : Pourcentage de pensions payées aux marins : dans le délai d�
 <!-- p. 46 -->
 <!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 1.2 : Délai moyen de traitement d’une feuille de soins " papier "
-
 <!-- tableau id=p046-t143 pages=46 -->
-INDICATEUR 1.2 : Délai moyen de traitement d’une feuille de soins " papier "
+- **Titre** : INDICATEUR 1.2 : Délai moyen de traitement d’une feuille de soins " papier "
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,10 +962,8 @@ INDICATEUR 1.2 : Délai moyen de traitement d’une feuille de soins " papier "
 
 Précisions méthodologiques : Source des données : ENIM. Indicateurs construits pour la première fois en 2003. Le taux de pensions payées est obtenu en extrayant de l’application informatique de gestion des pensions la totalité des pensions liquidées pour la première fois lors de l’année considérée. On mesure l’écart en jours séparant la date d’entrée en jouissance de la date de la concession et on répartit ce délai en deux catégories (délai de traitement inférieur à un mois ou 31 jours, délai de traitement inférieur à deux mois ou 62 jours). Ne sont pris en compte dans ce calcul que les pensions servies en droit direct (les réversions ne sont dans la plupart des cas qu’un changement de bénéficiaire d’une pension déjà liquidée) à des marins résidant en France (les délais de traitement pour des pensionnés résidant à l’étranger pouvant être très variables en fonction des contextes géographique, administratif et juridique des pays de résidence). Le délai de traitement des feuilles est obtenu sur la base des informations fournies par les centres de liquidation des prestations de l’ENIM qui enregistrent les feuilles de soins à leur arrivée et notent la date de leur fin de traitement. Le délai moyen de chaque centre est pondéré par le volume de feuilles qu’il doit traiter, puis les trois délais moyens pondérés sont fondus en un seul délai moyen global.
 
-## INDICATEUR 1.3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
-
 <!-- tableau id=p046-t377 pages=46 -->
-INDICATEUR 1.3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
+- **Titre** : INDICATEUR 1.3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1041,10 +985,8 @@ Dans le cadre de sa mission de protection sociale des marins, l’ENIM a pour mi
 
 Il convient de signaler à cet égard que le taux de recouvrement décrit ci-dessus est un taux brut sur exercice courant directement lisible dans les comptes de l’ENIM, mais qui est par construction le plus défavorable. A titre d’exemple, le taux dit à la date de limite de paiement s’établit à 93% en 2005 (contre 95 % en 2004). Par ailleurs l’objectif cible 2009 doit être ajusté du fait de l’intervention de la loi sur le Registre International Français (loi dite “RIF” n° 2005-412 du 3 mai 2005). En effet, cette loi introduit une exonération des cotisations patronales pour les navires soumis à la concurrence internationale. De ce fait la structure des titres de cotisations émis par l’ENIM se trouve modifiée dans la mesure où la part des titres à échéance mensuelle décroît au profit des titres à échéance trimestrielle. Une fraction plus importante de ceux-ci ne pourra donc pas être recouvrée sur l’exercice (titres de fin d’année). Il convient donc de modifier l’objectif cible pour tenir compte de ce phénomène.
 
-## INDICATEUR 2.1 : Taux de recouvrement « global ».
-
 <!-- tableau id=p047-t292 pages=47 -->
-INDICATEUR 2.1 : Taux de recouvrement « global ».
+- **Titre** : INDICATEUR 2.1 : Taux de recouvrement « global ».
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1052,10 +994,8 @@ INDICATEUR 2.1 : Taux de recouvrement « global ».
 | Echéance : 1 an | % | 91 | 92 | 89 | 89 | 89,5 | 91 |
 <!-- /tableau -->
 
-## INDICATEUR 2.2 : Taux de recouvrement « amiable » (sans action contentieuse).
-
 <!-- tableau id=p047-t398 pages=47 -->
-INDICATEUR 2.2 : Taux de recouvrement « amiable » (sans action contentieuse).
+- **Titre** : INDICATEUR 2.2 : Taux de recouvrement « amiable » (sans action contentieuse).
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1073,10 +1013,8 @@ Dès lors que 96 % des dépenses de l’ENIM sont des dépenses obligatoires don
 
 - L’action prévoyance des marins est hétérogène, on y trouve par exemple des remboursements directs de prestations aux assurés, des dossiers de secours ou de subvention dans le cadre de l’action sanitaire et sociale ou encore des versements de participation au budget global hospitalier. Les modalités de ces tâches sont trop différentes pour qu’on puisse dégager un coût unitaire pertinent, faute d’une unité de valeur commune. Un ratio global divisant le montant du soutien par le montant des dépenses de l’action permet, en ramenant à l’euro dépensé, de mesurer les coûts de gestion de l’action. Pour ces deux indicateurs, les prévisions des coûts de soutien se basent sur le budget primitif voté, ce qui peut entraîner des écarts avec le réalisé.
 
-## INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite.
-
 <!-- tableau id=p048-t388 pages=48 -->
-INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite.
+- **Titre** : INDICATEUR 3.1 : Coût unitaire d’une primo liquidation de pension retraite.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,10 +1042,8 @@ Précisions méthodologiques : Source des données : ENIM. Indicateurs construit
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p049-t221 pages=49 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,10 +1058,8 @@ Précisions méthodologiques : Source des données : ENIM. Indicateurs construit
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Pensions de retraite des marins
-
 <!-- tableau id=p050-t231 pages=50 -->
-ACTION n° 01 : Pensions de retraite des marins
+- **Titre** : ACTION n° 01 : Pensions de retraite des marins
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1135,10 +1069,8 @@ ACTION n° 01 : Pensions de retraite des marins
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t369 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1146,7 +1078,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p050-t520 pages=50 -->
-Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances. ACTION n° 02 : Prévoyance des marins
+- **Titre** : Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances. ACTION n° 02 : Prévoyance des marins
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1156,10 +1088,8 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t658 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1171,10 +1101,8 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- p. 51 -->
 <!-- entete-page: PLF 2007 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 51 -->
 
-## ACTION n° 03 : Action sanitaire et sociale des marins
-
 <!-- tableau id=p051-t151 pages=51 -->
-ACTION n° 03 : Action sanitaire et sociale des marins
+- **Titre** : ACTION n° 03 : Action sanitaire et sociale des marins
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1184,10 +1112,8 @@ ACTION n° 03 : Action sanitaire et sociale des marins
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t289 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1195,7 +1121,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p051-t451 pages=51 -->
-Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances. ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances. ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1207,10 +1133,8 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p052-t221 pages=52 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1220,10 +1144,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 684 180 000 | 684 180 000 | 718 600 000 | 718 600 000 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p052-t398 pages=52 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -1233,10 +1155,8 @@ CONSOLIDATION DES EMPLOIS
 
 La diminution des emplois entre 2006 et 2007 est due principalement au non remplacement de départs à la retraite correspondant à la suppression de douze emplois budgétaires.
 
-## 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p052-t557 pages=52 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT | ETP (à défaut) | Effectifs employés (à défaut) |
 | --- | --- | --- | --- |
@@ -1282,10 +1202,8 @@ Le régime de sécurité sociale des marins géré par l’Etablissement nationa
 <!-- p. 54 -->
 <!-- entete-page: 54 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2007 -->
 
-## PRÉSENTATION SOMMAIRE DU PROJET DE BUDGET 2007 DE L’ENIM (À TITRE INDICATIF)
-
 <!-- tableau id=p054-t148 pages=54 -->
-PRÉSENTATION SOMMAIRE DU PROJET DE BUDGET 2007 DE L’ENIM (À TITRE INDICATIF)
+- **Titre** : PRÉSENTATION SOMMAIRE DU PROJET DE BUDGET 2007 DE L’ENIM (À TITRE INDICATIF)
 
 |  | Projet de budget 2007 | %Variation 2007/2006 |
 | --- | --- | --- |
@@ -1308,10 +1226,12 @@ PRÉSENTATION SOMMAIRE DU PROJET DE BUDGET 2007 DE L’ENIM (À TITRE INDICATIF)
 | › Dont subventions versées par le régime général ** | 174,3 | 0 |
 | TOTAL RECETTES | 1 589 | 1,8 |
 
-* : Prise en charge par le programme Sécurité et affaires maritimes des compensations d’exonérations de cotisations prévues par la loi n°2005-412 du 3 mai 2005 relative à la création du registre international français ** : Prise en charge de la part de la subvention correspondant à l’action prévoyance des marins par le régime général à partir du PLF 2007 (174,3 millions d’euros pour 2007) Commentaires : (cf. supra). FINANCEMENT DE L’ÉTAT
+- **Note** : * : Prise en charge par le programme Sécurité et affaires maritimes des compensations d’exonérations de cotisations prévues par la loi n°2005-412 du 3 mai 2005 relative à la création du registre international français ** : Prise en charge de la part de la subvention correspondant à l’action prévoyance des marins par le régime général à partir du PLF 2007 (174,3 millions d’euros pour 2007) Commentaires : (cf. supra). FINANCEMENT DE L’ÉTAT
 <!-- /tableau -->
 
-<!-- tableau id=p054-t624 pages=54-55 unite="(En milliers  d’euros)" -->
+<!-- tableau id=p054-t624 pages=54-55 -->
+- **Unité** : (En milliers d’euros)
+
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme Régimes de retraite et de sécurité sociale des marins | 822 | 822 | 684 | 684 | 718,6 | 718,6 |
@@ -1331,7 +1251,7 @@ PRÉSENTATION SOMMAIRE DU PROJET DE BUDGET 2007 DE L’ENIM (À TITRE INDICATIF)
 ## 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p055-t326 pages=55 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -1339,7 +1259,7 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p055-t426 pages=55 -->
-Dépenses de l’opérateur (hors dotation amortissement) (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (hors dotation amortissement) (En milliers  d’euros)
 
 | Destination | Personnel | Fonctionnement (prestations servies + fonctionnement courant) | Investissement | Totaux |
 | --- | --- | --- | --- | --- |
@@ -1407,10 +1327,8 @@ Action sanitaire et sociale des marins
 <!-- p. 57 -->
 <!-- entete-page: PLF 2007 Régimes de retraite et de sécurité sociale des marins ANALYSE DES COÛTS Programme n° 197 57 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p057-t171 pages=57 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1499,10 +1417,8 @@ SEITA)
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -1514,10 +1430,8 @@ SEITA)
 | Totaux 972 540 000 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t476 pages=63 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -1534,10 +1448,8 @@ SEITA)
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -1549,10 +1461,8 @@ SEITA)
 | Totaux 806 240 000 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t476 pages=64 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -1567,10 +1477,8 @@ SEITA)
 <!-- p. 65 -->
 <!-- entete-page: PLF 2007 Régime de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 65 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t237 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1584,10 +1492,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p066-t236 pages=66 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1689,10 +1595,8 @@ Une préoccupation majeure des usagers, au moment de la liquidation de leurs dro
 | % à deux mois | % | 94,4 | ND | 94,7 | 94,7 * | 94,7 * | 94,7 * |
 <!-- /tableau -->
 
-## INDICATEUR 1.2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
-
 <!-- tableau id=p070-t452 pages=70 -->
-INDICATEUR 1.2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
+- **Titre** : INDICATEUR 1.2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1727,10 +1631,8 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 
 - à long terme, elles doivent faire l’objet de remises gracieuses ou d’admissions en non valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention. Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés ou ne disposant que de très peu de cotisants actifs, l’optimisation du taux de recouvrement des cotisations ne constitue pas un enjeu aussi majeur que dans d’autres régimes. Dès lors qu’en revanche ces régimes ont pour activité principale de verser des prestations et que cette activité est potentiellement génératrice d’indus et de trop versés aux assurés, il importe de mesurer l’efficience du régime dans la récupération des sommes qui auraient pu, pour diverses raisons, être liquidées et versées à tort.
 
-## INDICATEUR 2.1 : Taux de récupération des indus et trop versés
-
 <!-- tableau id=p071-t458 pages=71 -->
-INDICATEUR 2.1 : Taux de récupération des indus et trop versés
+- **Titre** : INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,10 +1647,8 @@ L’activité principale de ces régimes est le service de prestations et de pen
 <!-- p. 72 -->
 <!-- entete-page: 72 Régime de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 3.1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
-
 <!-- tableau id=p072-t204 pages=72 -->
-INDICATEUR 3.1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
+- **Titre** : INDICATEUR 3.1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,10 +1658,8 @@ INDICATEUR 3.1 : Coût unitaire d’une primoliquidation de pensions (tous droit
 
 Précisions méthodologiques : Source des données : ces données seront issues des documents comptables de  la CANSSM et du service gestionnaire de la CDC pour les mines et fournies par l’APC pour le régime de la SEITA. S’agissant de l’indicateur relatif au coût unitaire d’une primo-liquidation, la Retraite des Mines ne dispose pas encore d’une comptabilité analytique. A compter de 2005, les données de gestion sont celles de la Direction des Retraites de la CDC déclinées pour le régime minier. En effet, ces données ne sont pas disponibles dans le Système d’Information de la CANSSM, raison pour laquelle elles n’avaient pas été fournies par la CDC en 2005, les données fournies sont donc celles de 2005, avec une période transitoire pour arriver à des données fiabilisées en 2007. La valeur cible devra être affinée en conséquence. Par ailleurs, il faut noter, pour le régime SEITA, que le coût unitaire de la primo-liquidation en tant qu’acte de gestion est un des éléments du calcul global de la rémunération de l’APC (qui repose sur un tarif par acte de gestion et intègre également les coûts de fonctionnement pour l’APC). La progression du coût de primo-liquidation est donc celle du coût unitaire de l’acte de gestion fixé par l’APC et revalorisé chaque année en fonction de l’inflation prévisionnelle. Il est donc stable en euros courants. En fin de chaque gestion, l’écart entre le coût unitaire revalorisé sur une base prévisionnelle et le coût constaté fait l’objet d’une régularisation. La réalisation des objectifs de rapport varie en fonction de l’activité. Mode de calcul : montant des rémunérations versées à l’institution gestionnaire rapporté au nombre de dossiers  de primo-liquidation de pension traités.
 
-## INDICATEUR 3.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
-
 <!-- tableau id=p072-t473 pages=72 -->
-INDICATEUR 3.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
+- **Titre** : INDICATEUR 3.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1770,10 +1668,8 @@ INDICATEUR 3.2 : Rapport entre la rémunération versée par l’Etat et la mass
 | Ratio % | % | 1,53 | 1,53 | 1,52 | 1,46 | 1,35 | 1,19 |
 <!-- /tableau -->
 
-## INDICATEUR 3.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
-
 <!-- tableau id=p072-t613 pages=72 -->
-INDICATEUR 3.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
+- **Titre** : INDICATEUR 3.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1789,10 +1685,8 @@ Précisions méthodologiques : Source des données : ces données seront issues 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p073-t221 pages=73 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,10 +1703,8 @@ Précisions méthodologiques : Source des données : ces données seront issues 
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p074-t243 pages=74 -->
-ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1822,10 +1714,8 @@ ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome n
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t378 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1835,7 +1725,7 @@ DÉPENSES D’INTERVENTION
 Dans le cas du versement d’une subvention d’équilibre à un régime de retraite démographiquement déficitaire comme celui des mines, la justification des crédits demandés se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens d’équilibre qui y sont consacrés par le budget de l’Etat. Les éléments prospectifs présentés ci-dessous ont à ce stade de l’année et de la préparation du budget 2007 de la caisse des mines un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’Etat au régime de retraite.
 
 <!-- tableau id=p074-t560 pages=74 -->
-REGIME DE RETRAITE DES MINES (en M€)
+- **Titre** : REGIME DE RETRAITE DES MINES (en M€)
 
 | CHARGES 2007 | CHARGES 2007 | PRODUITS 2007 | PRODUITS 2007 |
 | --- | --- | --- | --- |
@@ -1856,10 +1746,8 @@ REGIME DE RETRAITE DES MINES (en M€)
 <!-- p. 75 -->
 <!-- entete-page: PLF 2007 Régime de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 75 -->
 
-## ACTION n° 02 : Régime de retraite de la SEITA
-
 <!-- tableau id=p075-t151 pages=75 -->
-ACTION n° 02 : Régime de retraite de la SEITA
+- **Titre** : ACTION n° 02 : Régime de retraite de la SEITA
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1869,10 +1757,8 @@ ACTION n° 02 : Régime de retraite de la SEITA
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t289 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1882,7 +1768,7 @@ DÉPENSES D’INTERVENTION
 Dans le cas du versement d’une subvention d’équilibre à un régime de retraite fermé comme celui de la SEITA, la justification des crédits demandés se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le moyen d’équilibre du régime et donc la justification des crédits qui y sont consacrés par le budget de l’Etat. Les hypothèses de construction de l’équilibre du régime en 2007 sont traduites par le tableau ci-dessous, qui a un caractère indicatif.
 
 <!-- tableau id=p075-t456 pages=75 -->
-REGIME DE RETRAITE DE LA SEITA (en M€)
+- **Titre** : REGIME DE RETRAITE DE LA SEITA (en M€)
 
 | CHARGES 2007 | CHARGES 2007 | PRODUITS 2007 | PRODUITS 2007 |
 | --- | --- | --- | --- |
@@ -1898,10 +1784,8 @@ REGIME DE RETRAITE DE LA SEITA (en M€)
 |  |  | Total PRODUITS | 152,16 |
 <!-- /tableau -->
 
-## ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
-
 <!-- tableau id=p075-t672 pages=75 -->
-ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
+- **Titre** : ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1914,10 +1798,8 @@ ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t171 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1935,10 +1817,8 @@ Les crédits demandés au titre de cette action correspondent aux dix pensions e
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t463 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1956,10 +1836,8 @@ Les crédits demandés au titre de cette action correspondent aux pensions encor
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t756 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

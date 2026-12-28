@@ -52,7 +52,7 @@ Source : données Chorus
 ## Synthèse
 
 <!-- tableau id=p003-t227 pages=3 -->
-Les chiffres clés de la mission au 1er janvier 2020
+- **Titre** : Les chiffres clés de la mission au 1er janvier 2020
 
 |  | PIA 3 | PIA 1 et 2 (*) |
 | --- | --- | --- |
@@ -60,9 +60,9 @@ Les chiffres clés de la mission au 1er janvier 2020
 | Montant des enveloppes de crédits disponibles (AE en M€) | 10 491 | 38 610 |
 | dont crédits « maastrichtiens » (**) | 6 491 | 13 006 |
 | Part de crédits « maastrichtiens » | 61,87 % | 33,68 % |
-<!-- /tableau -->
 
-Notes : (*) Sur le périmètre des quatre « opérateurs » du PIA 3 = Caisse des dépôts et consignations (CDC), Agence de l’environnement et de la maîtrise de l’énergie (ADEME), Agence nationale de la recherche (ANR), Bpifrance. Les montants de crédits du PIA 3 correspondent à l’enveloppe telle que modifiée par redéploiements en gestion 2019.
+- **Note** : (*) Sur le périmètre des quatre « opérateurs » du PIA 3 = Caisse des dépôts et consignations (CDC), Agence de l’environnement et de la maîtrise de l’énergie (ADEME), Agence nationale de la recherche (ANR), Bpifrance. Les montants de crédits du PIA 3 correspondent à l’enveloppe telle que modifiée par redéploiements en gestion 2019.
+<!-- /tableau -->
 
 (**) Les crédits « maastrichtiens » correspondent au volet subventionnel du PIA, qui peut prendre dans la mission Investissements d’avenir, la forme de subventions, de dotations décennales et d’avances remboursables. Les crédits « non maastrichtiens » correspondent aux seules prises de participation, dès lors que celles-ci sont celles d’un « investisseur avisé ».
 
@@ -71,9 +71,9 @@ Notes : (*) Sur le périmètre des quatre « opérateurs » du PIA 3 = Caisse de
 | --- | --- | --- | --- |
 | 9 750 | 2 099 | 2 054 | 482 |
 | › Impact sur le budget de l’État | Impact sur le budget de l’État | Impact sur le budget des opérateurs | Impact sur le budget des opérateurs |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI.
+- **Source** : Cour des comptes d’après données SGPI.
+<!-- /tableau -->
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
@@ -157,7 +157,7 @@ Au total, si la traçabilité budgétaire est possible mais complexe, certaines 
 MISSION D’INVESTISSEMENT D’AVENIR 11
 
 <!-- tableau id=p011-t208 pages=11 -->
-Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -495,7 +495,7 @@ Au total, ces mouvements se traduisent par les ouvertures et les annulations pr�
 Tableau n° 1 : Redéploiements effectués en LFR 2019 au titre de
 
 <!-- tableau id=p036-t238 pages=36 -->
-l’ensemble du PIA (1, 2 et 3)
+- **Titre** : l’ensemble du PIA (1, 2 et 3)
 
 |  | Mission |  | Programme | Ouvertures › AE | Ouvertures | Ouvertures › CP |  | Annulations › AE | Annulations | Annulations › CP |  | Total › AE | Total | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,9 +505,9 @@ l’ensemble du PIA (1, 2 et 3)
 | Recherche et enseignement supérieur |  | 193 - Recherche spatiale |  | 48 |  | 48 |  | 0 |  | 0 |  | 48 |  | 48 |
 |  | Compte d'affectation spéciale (CAS) | 731- Participations financières de l'État (PFE) |  | 120 | 120 |  | 120 |  | 120 |  | 0 |  | 0 |  |
 |  | Total des redéploiements |  |  | 1 085,1 |  | 643,3 |  | 1 085,1 |  | 625,3 |  | 0 |  | 18 |
-<!-- /tableau -->
 
-Source : SGPI, réponse à questionnaire de la Cour
+- **Source** : SGPI, réponse à questionnaire de la Cour
+<!-- /tableau -->
 
 Il est à noter que ces redéploiements ont été non seulement effectués sur le PIA 3, au sein des trois programmes de la mission mais également entre les différents PIA. Ainsi, les reliquats de crédits d’actions des PIA 1 et 2 ont pu abonder les actions « nucléaire de demain », « accompagnement et transformation des filières » et « territoires d’innovation de grande ambition » du PIA 3 (programmes 422 et 423), dans une logique de fongibilité des crédits des différents PIA, par le jeu de rétablissements de crédits sur les programmes pertinents des missions concernées.
 
@@ -552,7 +552,7 @@ Les reports d’AE et les redéploiements se traduisent par un écart entre cré
 <!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t181 pages=38 -->
-Tableau n° 2 : Des crédits ouverts à l’exécution en 2019 (en M€)
+- **Titre** : Tableau n° 2 : Des crédits ouverts à l’exécution en 2019 (en M€)
 
 | Autorisations d'engagement (en M€) | P. 421 | P. 422 | P. 423 | Total mission |
 | --- | --- | --- | --- | --- |
@@ -568,9 +568,9 @@ Tableau n° 2 : Des crédits ouverts à l’exécution en 2019 (en M€)
 | Fonds de concours et att | 0,00 | 0,00 | 0,00 | 0,00 |
 | Total des crédits disponibles ( = LFI + LFR + mouv. de crédits + fonds de | 222,00 | 120,30 | 559,70 | 902,00 |
 | Total des crédits consom | -10,00 | 120,30 | 359,70 | 470,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI. Le montant négatif en AE sur le programme 421 est lié aux REJB et à la non prise en compte de la consommation de 232 M€ qui sont reportés sur 2020.
+- **Source** : Cour des comptes d’après des données du SGPI. Le montant négatif en AE sur le programme 421 est lié aux REJB et à la non prise en compte de la consommation de 232 M€ qui sont reportés sur 2020.
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION D’INVESTISSEMENT D’AVENIR 39 -->
@@ -590,9 +590,9 @@ Source : Cour des comptes d’après des données du SGPI. Le montant négatif e
 | Fonds de concours et att | 0,00 | 0,00 | 0,00 | 0,00 |
 | Crédits disponibles ( = LFI + LFR + mouv. de crédits + fonds de concours) | 212,50 | 568,30 | 238,70 | 1 019,50 |
 | Crédits consommés | 212,50 | 568,30 | 238,70 | 1 019,50 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI.
+- **Source** : Cour des comptes d’après des données du SGPI.
+<!-- /tableau -->
 
 Graphique n° 3 : De la LFI à l’exécution (CP, en M€)
 
@@ -680,17 +680,15 @@ en M€)
 
 Source : Cour des comptes d’après données de Chorus.
 
-##### Graphique n° 8 : Les dépenses 201958 de la mission par titre (CP consommés, en %)
-
 <!-- tableau id=p045-t380 pages=45 -->
-Graphique n° 8 : Les dépenses 201958 de la mission par titre (CP consommés, en %)
+- **Titre** : Graphique n° 8 : Les dépenses 201958 de la mission par titre (CP consommés, en %)
 
 |  |  |  |
 | --- | --- | --- |
 | 11% 55% | 34% | Dépenses de fonctionnement - 350 M€ Dépenses d'intervention - 564,5 M€ Dépenses d'opérations financières - 108 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de Chorus.
+- **Source** : Cour des comptes d’après données de Chorus.
+<!-- /tableau -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -826,10 +824,8 @@ Enfin, l’action 07 « Territoires d’innovation pédagogique » était dotée
 
 Le tableau ci-après dresse la liste indicative des enveloppes des appels à projets de l’action.
 
-##### Tableau n° 3 Liste indicative des enveloppes des appels à projets de l’action :
-
 <!-- tableau id=p054-t253 pages=54 -->
-Tableau n° 3 Liste indicative des enveloppes des appels à projets de l’action :
+- **Titre** : Tableau n° 3 Liste indicative des enveloppes des appels à projets de l’action :
 
 | Volets de l’action | Enveloppes indicatives prévisionnelles* |  |
 | --- | --- | --- |
@@ -838,9 +834,9 @@ Tableau n° 3 Liste indicative des enveloppes des appels à projets de l’actio
 | › AAP "MOOC et solutions numériques pour l'orientation" |  | 10 M€ |
 | › AAP "Dispositifs territoriaux" |  | 70 M€ |
 | › AAP "Campus connectés" |  | 25 M€ |
-<!-- /tableau -->
 
-Source : SGPI.
+- **Source** : SGPI.
+<!-- /tableau -->
 
 *les chiffres effectifs des enveloppes une fois les projets lauréats choisis pourront différer légèrement par rapport à l’enveloppe prévisionnelle initiale
 
@@ -1083,7 +1079,7 @@ Les tableaux ci-après rappellent le nombre d’actions et les moyens dévolus �
 Tableau n° 4 Répartition des enveloppes de crédits (AE en M€) par
 
 <!-- tableau id=p071-t198 pages=71 -->
-programmes et opérateurs du PIA 3 au 1er janvier 2019
+- **Titre** : programmes et opérateurs du PIA 3 au 1er janvier 2019
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1091,14 +1087,14 @@ programmes et opérateurs du PIA 3 au 1er janvier 2019
 | 422 - Valorisation de la recherche (5 actions) | 1 193,6 | 650,0 | 1 071,7 | 825,0 | 3 740,3 |
 | 423 - Accélération de la modernisation des entreprises (9 actions) | 771,7 | 2 970,8 | 0,0 | 136,0 | 3 878,5 |
 | Total mission | 2 847,3 | 3 620,8 | 3 061,7 | 961,0 | 10 490,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI.
+- **Source** : Cour des comptes d’après des données du SGPI.
+<!-- /tableau -->
 
 Tableau n° 5 Répartition des actions et des crédits (AE en M€) entre
 
 <!-- tableau id=p071-t380 pages=71 -->
-opérateurs du PIA 3
+- **Titre** : opérateurs du PIA 3
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1106,11 +1102,10 @@ opérateurs du PIA 3
 | Volume des AE concernées (M€) | 2 847 | 3 621 | 3 061 | 961 | 10 490 |
 | dont crédits "maastrichtiens" (subventions et dotations décennales) en M€ | 1 447 | 1 100 | 3 061 | 600 | 6 218 |
 | Part de crédits "maastrichtiens" | 51 % | 30 % | 100 % | 60 % | 59 % |
+
+- **Source** : Cour des comptes d’après des données du SGPI.
+- **Note** : (*) une même action du PIA pouvant être mise en œuvre par plusieurs « opérateurs », le total des actions affiché par opérateur (29) est supérieur au nombre d’actions des programmes 421, 422 et 423 (21).
 <!-- /tableau -->
-
-Source : Cour des comptes d’après des données du SGPI.
-
-Note : (*) une même action du PIA pouvant être mise en œuvre par plusieurs « opérateurs », le total des actions affiché par opérateur (29) est supérieur au nombre d’actions des programmes 421, 422 et 423 (21).
 
 Par rapport aux précédents PIA (voir tableau ci-dessous), on relève le poids accru de la CDC et de Bpifrance, ces deux « opérateurs » étant chargés de gérer plus de la moitié des enveloppes.
 
@@ -1120,7 +1115,7 @@ Par rapport aux précédents PIA (voir tableau ci-dessous), on relève le poids 
 Tableau n° 6 Répartition des actions et des crédits entre les mêmes
 
 <!-- tableau id=p072-t198 pages=72 -->
-« opérateurs » au titre des PIA précédents
+- **Titre** : « opérateurs » au titre des PIA précédents
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1129,9 +1124,9 @@ Tableau n° 6 Répartition des actions et des crédits entre les mêmes
 | Répartition | 14,6 % | 17,9 % | 60,1 % | 7,4 % | 100,0 % |
 | dont crédits "maastrichtiens" en M€ | 2 900 | 3 400 | 4 670 | 2 250 | 13 220 |
 | Part des crédits "maastrichtiens" | 50,9 % | 48,6 % | 19,9 % | 77,9 % | 33,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après une réponse du SGPI à un questionnaire parlementaire (PLF 2019).
+- **Source** : Cour des comptes d’après une réponse du SGPI à un questionnaire parlementaire (PLF 2019).
+<!-- /tableau -->
 
 Un tableau détaillé des enveloppes attribuées par action et par opérateur du PIA 3 figure en annexe 4.
 
@@ -1283,10 +1278,8 @@ En 2019, comme les deux années précédentes, la documentation budgétaire asso
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-##### Tableau n°7 : Retours financiers par nature : réalisation et prévision
-
 <!-- tableau id=p082-t200 pages=82 -->
-Tableau n°7 : Retours financiers par nature : réalisation et prévision
+- **Titre** : Tableau n°7 : Retours financiers par nature : réalisation et prévision
 
 | Natures de retours | + | Retours réalisés 2011 - 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › À partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1299,9 +1292,9 @@ Tableau n°7 : Retours financiers par nature : réalisation et prévision
 |  | (a) |  |  |  |  |  |  |  |  |
 | Remboursement du principal - prêts |  | 141 | 210 | 511 | 509 | 142 | 445 | 226 | 2 183 |
 | Remboursement du principal - avances remboursables |  | 48 | 45 | 82 | 115 | 147 | 160 | 457 | 1 055 |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 En prenant en compte des hypothèses raisonnables de sinistralité pour les avances remboursables et de performance des fonds d’investissement pour les trois PIA, l’estimation de retours financiers totaux (y compris fonds d’investissements), qu’il convient d’apprécier en prenant toute la prudence requise, est de l’ordre de 11 à 12 Md€ sur la période 2017-2033. Or, d’après le jaune budgétaire, qui établit une prévision globale de 6,6 Md€ de retours financiers cumulés sur les PIA 1 et 2, seuls 0,4 Md€ étaient anticipés pour 2019 et 1,4 Md€ de plus d’ici fin 2021. Ce manque de visibilité sur les retours de dépenses publiques aussi importantes exige la mise en place d’une documentation qui éclaire davantage le Parlement sur l’utilisation des deniers publics dans le cadre des PIA.
 
@@ -1400,10 +1393,8 @@ Cour des comptes, Le budget de l’État en 2017, rapport annuel prévu par le 4
 
 Cour des comptes, Le budget de l’État en 2018, rapport annuel prévu par le 4 ° de l’article 58 de la LOLF, publié en mai 2019 ainsi que les notes d’exécution budgétaire 2018 (NEB) relatives aux Investissements d’avenir, aux Recettes non fiscales ainsi qu’aux Participations financières de l’État (CAS PFE).
 
-#### Annexe 2 - Impact sur les finances publiques (source : commission des finances du Sénat)
-
 <!-- tableau id=p090-t449 pages=90 -->
-Annexe 2 - Impact sur les finances publiques (source : commission des finances du Sénat)
+- **Titre** : Annexe 2 - Impact sur les finances publiques (source : commission des finances du Sénat)
 
 |  | Dette |  | Déficit budgétaire |  | Déficit maastrichtien |
 | --- | --- | --- | --- | --- | --- |
@@ -1420,10 +1411,8 @@ Annexe 2 - Impact sur les finances publiques (source : commission des finances d
 
 91 COUR DES COMPTES
 
-##### Annexe 3 - Chronique de CP PIA 3 2019 – 2022 et au-delà (instruments « maastrichtiens » et « non maastrichtiens ») – source : SGPI
-
 <!-- tableau id=p091-t189 pages=91 -->
-Annexe 3 - Chronique de CP PIA 3 2019 – 2022 et au-delà (instruments « maastrichtiens » et « non maastrichtiens ») – source : SGPI
+- **Titre** : Annexe 3 - Chronique de CP PIA 3 2019 – 2022 et au-delà (instruments « maastrichtiens » et « non maastrichtiens ») – source : SGPI
 
 | Mission "Investissements d'avenir" › Priorités PIA 3 | Mission "Investissements d'avenir" › Objectifs PIA 3 | Mission "Investissements d'avenir" › Actions PIA 3 | Mission "Investissements d'avenir" › Opérateur | Mission "Investissements d'avenir" › Programmes LOLF | CP 2020 › Dépensesde fonctionnement (Fonds propres) (T3) Non maastrichtien | CP 2020 › Dépenses d'intervention (Subventions) (T6) | CP 2020 › Dépenses d'intervention (DD) (T6) | CP 2020 › Dépenses d'opérations financières (AR) (T7) | CP 2020 › TOTAL CP 2020 | CP TRIENNAL 2021-2022 › 2021 › Maastrichtien | CP TRIENNAL 2021-2022 › 2021 › Non Maastrichtien | CP TRIENNAL 2021-2022 › 2022 › M | CP TRIENNAL 2021-2022 › 2022 › NM | CP > 2023 › M | CP > 2023 › NM |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,7 +1432,7 @@ Annexe 3 - Chronique de CP PIA 3 2019 – 2022 et au-delà (instruments « maast
 <!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t204 pages=92 -->
-Annexe 4 - Enveloppes des actions PIA 3 au 1er janvier 2020 et détail de la budgétisation 2019 (source : SGPI)
+- **Titre** : Annexe 4 - Enveloppes des actions PIA 3 au 1er janvier 2020 et détail de la budgétisation 2019 (source : SGPI)
 
 |  | PIA 3 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1580,10 +1569,8 @@ Source : LFI 2019 et PAP 2020 de la mission. La répartition en % se lit sur l�
 <!-- p. 95 -->
 <!-- entete-page: 95 COUR DES COMPTES -->
 
-##### Annexe 7 - Écart budgétisation/consommation 2019 par programme et action (CP en M€)
-
 <!-- tableau id=p095-t215 pages=95 -->
-Annexe 7 - Écart budgétisation/consommation 2019 par programme et action (CP en M€)
+- **Titre** : Annexe 7 - Écart budgétisation/consommation 2019 par programme et action (CP en M€)
 
 | Numéro et intitulé du programme et de l’action | + | CP LFI 2019 | CP LFI 2019 | CP consommés 2019 | CP consommés 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1621,9 +1608,9 @@ Annexe 7 - Écart budgétisation/consommation 2019 par programme et action (CP e
 | › 08- Fonds de fonds « Multicap Croissance » n° 2 | 0 | 200 |
 | › 09- Grands Défis | 0 | 0 |
 | TOTAL MISSION | 1 049,5 | 1 019,5 |
-<!-- /tableau -->
 
-Sources : PAP 2019 et données Chorus.
+- **Source** : PAP 2019 et données Chorus.
+<!-- /tableau -->
 
 <!-- p. 97 -->
 <!-- entete-page: 97 COUR DES COMPTES -->
@@ -1632,10 +1619,8 @@ Sources : PAP 2019 et données Chorus.
 
 Le contenu et les modalités de financement retenues pour les différentes actions des programmes de la mission sont présentés dans les trois tableaux suivants.
 
-##### Tableau n° 1 : Présentation synthétique des sept actions du P. 421
-
 <!-- tableau id=p097-t320 pages=97-99 -->
-Tableau n° 1 : Présentation synthétique des sept actions du P. 421
+- **Titre** : Tableau n° 1 : Présentation synthétique des sept actions du P. 421
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -1659,7 +1644,7 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 ##### Tableau n° 2 : Présentation synthétique des actions du P.
 
 <!-- tableau id=p100-t187 pages=100-103 -->
-422
+- **Titre** : 422
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -1681,10 +1666,8 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
 
-##### Tableau n° 3 : Présentation synthétique des neuf actions du P. 423
-
 <!-- tableau id=p104-t187 pages=104-107 -->
-Tableau n° 3 : Présentation synthétique des neuf actions du P. 423
+- **Titre** : Tableau n° 3 : Présentation synthétique des neuf actions du P. 423
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -1851,10 +1834,8 @@ relative au programme d'investissements d'avenir (action « Démonstrateurs et t
 <!-- p. 119 -->
 <!-- entete-page: 119 COUR DES COMPTES -->
 
-##### Annexe 12 - État d’avancement des appels à projets du PIA 3 clôturés et lancés en 2019 (source : SGPI)
-
 <!-- tableau id=p119-t223 pages=119-120 -->
-Annexe 12 - État d’avancement des appels à projets du PIA 3 clôturés et lancés en 2019 (source : SGPI)
+- **Titre** : Annexe 12 - État d’avancement des appels à projets du PIA 3 clôturés et lancés en 2019 (source : SGPI)
 
 | STATUT | ACTION | TYPE | PROCEDURE | OBJET | date publication JO | date fin procédure | Nombre dossiers soumis | Nombre dossiers séléctionnés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2009,7 +1990,7 @@ Requalifications de la nature de financement (transformation d'avances remboursa
 ##### Annexe 14 - Redéploiements PIA 3
 
 <!-- tableau id=p126-t203 pages=126 -->
-1/ Redéploiements PIA 1&2 > actions PIA 1&2
+- **Titre** : 1/ Redéploiements PIA 1&2 > actions PIA 1&2
 
 |  |
 | --- |
@@ -2166,7 +2147,7 @@ Retrait d'engagement (AE)
 <!-- p. 128 -->
 
 <!-- tableau id=p128-t155 pages=128 -->
-128 COUR DES COMPTES
+- **Titre** : 128 COUR DES COMPTES
 
 |  |  |  |
 | --- | --- | --- |
@@ -2261,10 +2242,8 @@ L’état des derniers coûts de gestion facturés au PIA est présenté dans le
 <!-- p. 131 -->
 <!-- entete-page: MISSION D’INVESTISSEMENT D’AVENIR 131 -->
 
-##### Annexe 16 - La maquette de performance des programmes 421, 422 et 423
-
 <!-- tableau id=p131-t216 pages=131 -->
-Annexe 16 - La maquette de performance des programmes 421, 422 et 423
+- **Titre** : Annexe 16 - La maquette de performance des programmes 421, 422 et 423
 
 | création-suppression-modification-maintien | Indicateurs | Indicateurs | Précisions - Commentaires | Sous-indicateurs | Unité | Source des données |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2283,9 +2262,9 @@ Annexe 16 - La maquette de performance des programmes 421, 422 et 423
 | › | 1.3 | Investissement en capital innovation en proportion du PIB | Proposition de modication du libellé : suppression "pour information". Lien à renforcer avec le PIA en analyse | Montant des investissements en capital innovation par rapport au PIB | % | France Invest - AFIC rapport d'activité sur le K investissement |
 | › |  | Evolution du nombre de partenaires privés |  | Taux de croissance du nombre de |  |  |
 | › Maintien | 2.2 | impliqués dans des projets d’innovation collaborative (PSPC) | Valeurs de la fiche indicateurs actualisées | partenaires privés impliqués dans des projets d’innovation collaborative (PSPC) | % | Bpifrance |
-<!-- /tableau -->
 
-Source : SGPI.
+- **Source** : SGPI.
+<!-- /tableau -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
@@ -2309,10 +2288,8 @@ Le remboursement des avances repose sur des éléments « déclencheurs », lié
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
 
-##### Annexe 18 - Typologie des retours financiers de la mission Investissements d’avenir
-
 <!-- tableau id=p134-t196 pages=134 -->
-Annexe 18 - Typologie des retours financiers de la mission Investissements d’avenir
+- **Titre** : Annexe 18 - Typologie des retours financiers de la mission Investissements d’avenir
 
 |  | Impact année N | Impact année N | Canal de retour |
 | --- | --- | --- | --- |
@@ -2329,9 +2306,9 @@ Annexe 18 - Typologie des retours financiers de la mission Investissements d’a
 | ››› Dividendes | Oui (+) | Oui (+) | RNF131 |
 | ››› Plus-value de cession | Non (0) | Oui (+) | CAS PFE |
 | ››› Moins-value de cession | Non (0) | Oui (-) | CAS PFE |
-<!-- /tableau -->
 
-Source : SGPI – document de travail susceptible d’évoluer, les circuits financiers des retours PIA étant pour certains encore en construction. RNF = recette non fiscale ; CCF = compte de concours financier ; CAS PFE = compte d’affectation spéciale Participations financières de l’État.
+- **Source** : SGPI – document de travail susceptible d’évoluer, les circuits financiers des retours PIA étant pour certains encore en construction. RNF = recette non fiscale ; CCF = compte de concours financier ; CAS PFE = compte d’affectation spéciale Participations financières de l’État.
+<!-- /tableau -->
 
 [^131]: 131 Modification apportée sur le document, en accord avec le SGPI (le document original fourni indiquait CAS PFE)
 

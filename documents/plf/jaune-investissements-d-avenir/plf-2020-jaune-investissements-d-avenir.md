@@ -155,7 +155,6 @@ Afin de rendre plus lisible son déploiement au fil des trois programmes success
 Des encadrés dédiés à des points spécifiques viennent illustrer ou approfondir la lecture. Des annexes permettent de compléter les données financières de manière exhaustive. Un glossaire explicite les sigles utilisés.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 # PREMIÈRE PARTIE
 
@@ -251,7 +250,6 @@ Pour le troisième et pour le dernier axe, des prestataires externes ont été s
 Ces trois missions sont en cours d’achèvement et permettront au Comité de surveillance de compléter ses propres travaux et de finaliser un rapport qui sera rendu au Premier ministre avant la fin de l’année.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 # DEUXIEME PARTIE
 
@@ -275,10 +273,8 @@ Le premier graphe infra revient sur la répartition des enveloppes au 30 juin 20
 <!-- p. 14 -->
 <!-- entete-page: 14 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2020 -->
 
-### TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
-
 <!-- tableau id=p014-t135 pages=14 -->
-TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
+- **Titre** : TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
 
 | ACTIONS PIA 1 | Opérateurs | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | au 01/01/2017 | Au 01/01/2018 | Au 30/06/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -329,16 +325,14 @@ TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M�
 | Recherche dans le domaine aéronautique | ONERA | 1 500 | 1 500 | 1 500 | 1 500 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 |
 | TOTAL |  | 34 640 | 34 640 | 34 967 | 34 967 | 34 684 | 34 002 | 34 262 | 34 262 | 34 229 | 33 857 |
 
-* y compris intérêts redéployés en 2012 et 2016
+- **Note** : * y compris intérêts redéployés en 2012 et 2016
 <!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2020 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 15 -->
 
-### TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
-
 <!-- tableau id=p015-t135 pages=15 -->
-TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
+- **Titre** : TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 
 | ACTIONS PIA 2 | Opérateur | LFI 2014 | Fin 2014 | Fin 2015 | Mi 2016 | au 01/01/2017 | Au 01/01/2018 | Au 30/06/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -381,10 +375,8 @@ TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 <!-- p. 16 -->
 <!-- entete-page: 16 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2020 -->
 
-### TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
-
 <!-- tableau id=p016-t112 pages=16 -->
-TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
+- **Titre** : TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
 
 | PIA 1 et 2 - missions et programmes | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -497,7 +489,7 @@ Les enveloppes du PIA 3 n’ont évolué qu’à la marge et n’ont pas connu d
 Les redéploiements de l’automne 2018 ont été de trois natures : des redéploiements internes au PIA 1 et 2, des redéploiements des PIA 1 et 2 vers le PIA 3 ainsi que des redéploiements internes au PIA 3.
 
 <!-- tableau id=p018-t191 pages=18 -->
-1/ Redéploiements PIA 1&2
+- **Titre** : 1/ Redéploiements PIA 1&2
 
 | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programm e | Actions bénéficiaires | PIA | Opérateur "receveur" | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,7 +502,7 @@ Les redéploiements de l’automne 2018 ont été de trois natures : des redépl
 <!-- /tableau -->
 
 <!-- tableau id=p018-t356 pages=18 -->
-2/ Redéploiements PIA 1 et 2 vers PIA 3
+- **Titre** : 2/ Redéploiements PIA 1 et 2 vers PIA 3
 
 | Actions contributrices › Programme de soutien à | PIA | Opérateur "donneur" | Nature de crédits › Subventions/ | Montant redéployé (M€) | N° de programm e | Actions bénéficiaires | PIA | Opérateur "receveur" | Nature de crédits › Subventions/ | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -519,7 +511,7 @@ Les redéploiements de l’automne 2018 ont été de trois natures : des redépl
 <!-- /tableau -->
 
 <!-- tableau id=p018-t451 pages=18 -->
-3/ Redéploiements internes PIA 3
+- **Titre** : 3/ Redéploiements internes PIA 3
 
 | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programm e | Actions bénéficiaires | PIA | Opérateur "receveur" | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,7 +606,6 @@ La répartition exhaustive par action et par catégorie figure dans le tableau c
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2020 -->
-<!-- pied-page: Véhicule du futur (1 & 2 ) Total 317 - 3 903 - 33 681 1 665 9 412 101 47 312 1 766 -->
 
 <!-- tableau id=p022-t099 pages=22 -->
 | En M€ | Etat (hors PIA) | Opérateur | Privé | Public | Total |
@@ -715,10 +706,8 @@ Par ailleurs, le PIA a retourné à l’Etat l’ensemble des actifs (titres, cr
 <!-- p. 24 -->
 <!-- entete-page: 24 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2020 -->
 
-### RETOURS FINANCIERS REALISES ET ESTIMES AU 30 JUIN 2019
-
 <!-- tableau id=p024-t148 pages=24 -->
-RETOURS FINANCIERS REALISES ET ESTIMES AU 30 JUIN 2019
+- **Titre** : RETOURS FINANCIERS REALISES ET ESTIMES AU 30 JUIN 2019
 
 | Montants en M€ › Nature | Montants en M€ › Action | Montants en M€ › Opérateur | ROI réalisé › 2011 2012 2013 2014 2015 2016 2017 2018 | ROI réalisé › 2011 2012 2013 2014 2015 2016 2017 2018 | ROI réalisé › 2011 2012 2013 2014 2015 2016 2017 2018 | ROI réalisé › 2011 2012 2013 2014 2015 2016 2017 2018 | ROI réalisé › 2011 2012 2013 2014 2015 2016 2017 2018 | ROI réalisé › 2011 2012 2013 2014 2015 2016 2017 2018 | ROI réalisé › 2011 2012 2013 2014 2015 2016 2017 2018 | ROI réalisé › 2011 2012 2013 2014 2015 2016 2017 2018 | ROI prévisionnel › 2019 2020 2021 2022 2023 À partir de 2024 | ROI prévisionnel › 2019 2020 2021 2022 2023 À partir de 2024 | ROI prévisionnel › 2019 2020 2021 2022 2023 À partir de 2024 | ROI prévisionnel › 2019 2020 2021 2022 2023 À partir de 2024 | ROI prévisionnel › 2019 2020 2021 2022 2023 À partir de 2024 | ROI prévisionnel › 2019 2020 2021 2022 2023 À partir de 2024 | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,7 +781,7 @@ Certains projets pour lesquels l’État attendait des retours financiers ont d�
 ##### 2.3.3. Pertes
 
 <!-- tableau id=p025-t259 pages=25 -->
-Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul) :
+- **Titre** : Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul) :
 
 | Opérateur | Date | Pertes (en M€) |
 | --- | --- | --- |
@@ -851,7 +840,7 @@ Les dispositions relatives aux frais de gestion des fonds d’investissement dir
 | France Agrimer | 120 000 | 0,9% | 21 | 0 | n.d. |
 | Total | 42 252 727 |  | 24 289 | 25 358 |  |
 
-* en cours de validation par le SGPI
+- **Note** : * en cours de validation par le SGPI
 <!-- /tableau -->
 
 (1) les enveloppes BPI et CDC correspondent à la somme des actions concernées par la facturation des frais de gestion
@@ -915,13 +904,12 @@ Le tableau ci-dessous s’efforce d’indiquer la part des crédits issus des PI
 |  | 1 & 2 | Véhicule du futur (1 & 2 ) | ADEME | 934,4 | 894,6 | 894,6 | 536,1 | 536,1 |
 | Total général |  |  |  | 16 882,9 | 13 653,3 | 9 128,6 | 8 393,4 | 6 027,5 |
 
-* Transition écologique et énergétique
+- **Note** : * Transition écologique et énergétique
 <!-- /tableau -->
 
 Pour les actions dont les crédits ont été logés au sein d’un fonds d’investissement (SPI, PSIM 2), l’engagement cumulé correspond au montant souscrit au sein du fonds.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 # TROISIEME PARTIE
 
@@ -952,10 +940,8 @@ Cette première section distingue les actions relevant de l’enseignement scola
 
 À titre liminaire, le tableau infra récapitule les aspects financiers (hors frais de gestion) et le nombre de projets au 30 juin 2019 des actions de cette partie.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p029-t581 pages=29 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1129,10 +1115,8 @@ Pour 2019, l’objectif est de solder une grande majorité des 18 projets. Quinz
 
 À titre liminaire, le tableau infra récapitule les aspects financiers de deux programmes du PIA 3 (hors frais de gestion) et le nombre de projets au 30 juin 2019 des actions de cette partie. Les aspects financiers relatifs aux IDEFI sont détaillés dans la partie dédiée. La composition des IDEFI fait également l’objet d’une présentation en annexe 2.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p033-t664 pages=33 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements Contractualisation | Engagements Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,7 +1136,7 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 - les IDEFI visent à soutenir des initiatives ambitieuses, à la hauteur des standards internationaux, et emblématiques d’une offre d’enseignement supérieur renouvelée, ainsi qu’à promouvoir de véritables démonstrateurs qui préfigurent, à tous les niveaux de formation, les formations universitaires de demain par de nouvelles démarches de formation, de nouveaux contenus et de nouvelles méthodes ;
 
 <!-- tableau id=p034-t289 pages=34 -->
-• les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
+- **Titre** : • les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
 | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements | Engagements › Montant engagé › DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations | Contractualisations › Montant contractualisé › DC | Montant décaissé DC | Montant décaissé DC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,7 +1229,7 @@ L'action « Territoires d'innovation pédagogique » (TIP), encadrée en partie 
 Cette action vise à financer des innovations dans le domaine éducatif, principalement pour l’enseignement scolaire et la transition avec l’enseignement supérieur. Elle est composée de trois volets détaillés infra.
 
 <!-- tableau id=p036-t618 pages=36 -->
-Au 30 juin 2019, l’action a engagé à hauteur de 5,3 M€, les procédures de sélection sont encore en cours.
+- **Titre** : Au 30 juin 2019, l’action a engagé à hauteur de 5,3 M€, les procédures de sélection sont encore en cours.
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1275,10 +1259,8 @@ Cette deuxième section détaille les actions ayant vocation à restructurer le 
 
 Les aspects financiers généraux (hors frais de gestion) de ces actions sont résumés dans le tableau infra au 30 juin 2019. Les enveloppes et aspects financiers relatifs aux Initiatives et aux laboratoires d’excellence peuvent varier des éléments détaillés ci-après selon le périmètre choisi. Par convention, les IDEFI sont intégrés dans les enveloppes des IDEX de même que certains LABEX. La cartographie des IDEX et des LABEX est présentée en annexe 2.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p037-t508 pages=37 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisation › Crédits non consommables | Contractualisation › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1393,10 +1375,8 @@ Les projets d’Instituts Convergences réunissent trois conditions. La premièr
 <!-- p. 41 -->
 <!-- entete-page: PLF 2020 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 41 -->
 
-### Liste des « Instituts Convergences »
-
 <!-- tableau id=p041-t130 pages=41 -->
-Liste des « Instituts Convergences »
+- **Titre** : Liste des « Instituts Convergences »
 
 | Acronyme du Projet | Intitulé de l’Institut Convergences | Porteur du projet | Montant en M€ (DC+intérêts DNC) |
 | --- | --- | --- | --- |
@@ -1493,10 +1473,8 @@ Les moyens consacrés à cette action soutiennent donc des projets visant à amp
 
 ### 1.3. Soutien à la recherche
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p043-t512 pages=43 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisation › Crédits non consommables | Contractualisation › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,10 +1577,8 @@ L’action « Fonds national de valorisation » (FNV) regroupe les volets « soc
 
 La convention du 19 août 2019 (portant avenant n°7 à la convention) entre l’État et l’ANR relative au PIA (action « Valorisation – Fonds national de valorisation ») a permis de consolider les avenants précédents relatifs à cette action, notamment pour tenir des enveloppes complémentaires dédiées aux SATT prévues dans le PIA 3 dans le cadre des actions « Nouveaux écosystèmes d’innovation – Expérimentations FNV » dotée de 30 M€ et « Accélération du développement des écosystèmes d’innovation performants – Accélération des SATT » à hauteur de 200 M€. Cet avenant permet également de confier à l’EPIC Bpifrance la mission d’opérateur du volet SATT auprès de l’ANR en lieu et place de la CDC.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p046-t558 pages=46 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1729,10 +1705,8 @@ L’action est décomposée en trois actions spécifiques :
 
 - Tremplin Carnot
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p049-t723 pages=49 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisation › Crédits non consommables | Contractualisation › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1810,10 +1784,8 @@ Concernant les indicateurs, les valeurs cibles ont été définies à fin 2019. 
 
 « France Brevets », géré par l’ANR, est une structure d’investissement dont l’une des missions est d’acquérir des droits sur les brevets et les autres titres de propriété intellectuelle issus de la recherche publique et privée, de les regrouper en grappes technologiques cohérentes et de les licencier, à des conditions de marché, auprès des entreprises, France Brevets est également en charge d’une mission d’accompagnement des petites et moyennes entreprises dans le cadre de la mise en œuvre de leur stratégie de protection de leur propriété intellectuelle. L’objectif est autant d’augmenter les revenus issus de la propriété intellectuelle que d’apporter aux entreprises les moyens de sécuriser leurs droits d’exploitation.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p051-t508 pages=51 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1843,10 +1815,8 @@ Le programme NFC, valorisant notamment la propriété intellectuelle développé
 
 L’objectif des 8 IRT, créés dans le PIA 1 et pilotés par l’ANR, est, en s’inspirant des meilleures pratiques internationales, de constituer un nombre restreint de campus d’innovation technologique de dimension mondiale. Ils regroupent des établissements de formation, des laboratoires de recherche appliquée publics et privés, des moyens de prototypage et de démonstration industrielle et des acteurs industriels sur un même site. L’action du PIA 1, d’une durée initiale de 10 ans, est prolongée jusque mi 2025.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p052-t229 pages=52 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisation › Crédits non consommables | Contractualisation › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1901,10 +1871,8 @@ L’action « Instituts pour la transition énergétique »8 (ITE), dont l’op�
 
 Ils regroupent des établissements de formation, des laboratoires de recherche appliquée publics et privés, des moyens de prototypage et de démonstration industrielle le cas échéant, et des acteurs économiques, pour l’essentiel sur un même site. Ces instituts renforcent les écosystèmes constitués par les pôles de compétitivité.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p053-t691 pages=53 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisation › Crédits non consommables | Contractualisation › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1991,10 +1959,8 @@ Il s’agit de renforcer leur compétitivité internationale sur le plan scienti
 
 Cette action, opérée par l’ANR depuis 2010, se prolonge dans le cadre du PIA 3 via le volet « IHU 2 » de l’action « Nouveaux écosystèmes d’innovation » avec pour objectif de sélectionner de nouveaux IHU. L’enveloppe de cette action s’élève à 95 M€.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p056-t287 pages=56 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisation › Crédits non consommables | Contractualisation › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2019,7 +1985,7 @@ Dans le cadre du PIA 3, à l’issue du processus de sélection en 2018, seul le
 Pour chaque IHU et type d’IHU, 20 à 30 indicateurs ont été définis. Les données présentées ci-dessous ne présentent pas un caractère exhaustif mais permettent d’illustrer l’activité des IHU en 2018, suivie par l’ANR. Au total, les IHU ont publié plus de 5 000 articles, réalisé plus de 1 100 essais cliniques et déposé plus de 300 brevets.
 
 <!-- tableau id=p056-t646 pages=56 -->
-Valeur mesurée au IHU Indicateur 31/12/2018
+- **Titre** : Valeur mesurée au IHU Indicateur 31/12/2018
 
 | IHUA | Articles publiés en 2018 | 18 878 (3 196 en 2018) |
 | --- | --- | --- |
@@ -2033,7 +1999,7 @@ Valeur mesurée au IHU Indicateur 31/12/2018
 <!-- entete-page: PLF 2020 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 57 -->
 
 <!-- tableau id=p057-t114 pages=57 -->
-Valeur mesurée au IHU Indicateur 31/12/2018
+- **Titre** : Valeur mesurée au IHU Indicateur 31/12/2018
 
 | IHUB+PHUC | Publications | 2026 |
 | --- | --- | --- |
@@ -2076,10 +2042,8 @@ Une thématique « diversité », rebaptisée « tremplin » est également intr
 
 Ce volet French Tech correspond à la fois à de la valorisation de la recherche (programme 422) et de la modernisation des entreprises (programme 423). De ce fait, un renvoi est effectué dans la parte 3.1.1.4 du présent document.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p058-t404 pages=58 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2111,10 +2075,8 @@ Elle finance des projets de démonstration de solutions et technologies innovant
 
 La présente section couvre également le « fonds écotechnologies » du PIA 1 et le fonds « first of a kind » (FOAK) du PIA 3 qui vise à accompagner, de façon minoritaire, des infrastructures de production d'énergie et plus largement de décarbonation de l'économie qui présentent une innovation technologique ou organisationnelle non encore commercialisée.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p059-t333 pages=59 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Enveloppe | Nombre de projets | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2222,10 +2184,8 @@ Le volet « Transports et mobilité durable » , régi par la convention du 15 d
 
 Cette action s’inscrit dans la continuité des actions « Véhicules du futur » des PIA 1 et 2 [cf. partie 3.2.3.2]
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p061-t424 pages=61 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2238,10 +2198,8 @@ Certains dossiers déposés dans le cadre de l’appel à projets lancé début 
 
 ##### 2.2.2. Promouvoir le nucléaire de demain
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p061-t585 pages=61 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2342,10 +2300,8 @@ Afin de répondre aux demandes des porteurs de projets de disposer d’un délai
 
 ##### 2.2.3. Financer les technologies de pointe dans le numérique
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p063-t733 pages=63 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2380,10 +2336,8 @@ En 2020, il est prévu de verser 12 M€ de CP afin de solder son financement.
 
 ##### 2.2.4. Dynamiser les territoires
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p064-t565 pages=64 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2575,7 +2529,7 @@ Le tableau infra présente l’objectif de l’action, le nombre de projets fina
 <!-- /tableau -->
 
 <!-- tableau id=p069-t416 pages=69 -->
-S’agissant des aspects financiers, le tableau ci-dessous détaille les dotations engagées, contractualisées et décaissées au 30 juin 2019.
+- **Titre** : S’agissant des aspects financiers, le tableau ci-dessous détaille les dotations engagées, contractualisées et décaissées au 30 juin 2019.
 
 | Sous-action | Engagements › Crédits non consommables | Engagements › Crédits consommables | Engagements › Intérêts de crédits non consommables (sur 10 ans) | Contractualisation › Crédits non consommables | Contractualisation › Crédits consommables | Contractualisation › Intérêts de crédits non consommables (sur 10 ans) | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2615,10 +2569,8 @@ L’année 2019 sera donc consacrée à ces évaluations, et celle de 2020, suiv
 
 #### 2.2.5.2. Recherche Hospitalo-universitaire (RHU)
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p070-t310 pages=70 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2639,7 +2591,7 @@ Quatre appels à projets (AAP) ont été ouverts entre 2014 et 2018 dans le cadr
 Dans le cadre des 3 premières vagues, le PIA finance 24 projets RHU, représentant 185,4 M€ d’aide. En 2019, 15 projets ont été retenus au titre de la 4e vague pour un montant d'aide de 121 M€ à partir de 67 dossiers examinés par le jury international.
 
 <!-- tableau id=p070-t643 pages=70 -->
-Les objectifs intermédiaires mesurés à fin 2018 sont repris dans le tableau infra. Les objectifs finaux ne sont pas évaluables à ce stade, les plus avancés étant à 3 ans de leur lancement.
+- **Titre** : Les objectifs intermédiaires mesurés à fin 2018 sont repris dans le tableau infra. Les objectifs finaux ne sont pas évaluables à ce stade, les plus avancés étant à 3 ans de leur lancement.
 
 | Indicateur | RHU 1 | RHU 2 | RHU 3 |
 | --- | --- | --- | --- |
@@ -2699,10 +2651,8 @@ Le soutien à la demande peut se traduire par l’adaptation de l’offre de for
 
 À titre liminaire, les aspects financiers (hors frais de gestion) au 30 juin 2019 des actions correspondantes figurent dans le tableau infra.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p072-t489 pages=72 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2729,10 +2679,8 @@ L’évaluation du programme se déroulait en deux étapes :
 
 - Les résultats de la 2ème étape, réalisée sur la base de la 2ème tranche conditionnelle du programme affermie en 2017, ont été rendus en 2019. Cette 2ème phase d’évaluation montre que les points forts des projets PIA FPA portent essentiellement sur la structuration d’une offre de formation en apprentissage qui tend à être davantage en adéquation avec les besoins actuels et futurs des entreprises, avec une approche intégrée formation initiale-formation continue et le développement de filières longues de formation permettant de couvrir un spectre plus large de besoins. Le taux d’insertion des apprentis PIA, 7 mois après leur sortie de formation, s’élève à 81%.
 
-### Indicateurs de résultat au 30 juin 2019
-
 <!-- tableau id=p073-t218 pages=73 -->
-Indicateurs de résultat au 30 juin 2019
+- **Titre** : Indicateurs de résultat au 30 juin 2019
 
 | Indicateur | + | Valeur mesurée au 30/06/2019 | Valeur cible |
 | --- | --- | --- | --- |
@@ -2803,10 +2751,8 @@ Les années 2019 et 2020 seront consacrées aux procédures de sélection dans l
 
 Les aspects financiers (hors frais de gestion) au 30 juin 2019 des prêts du PIA figurent dans le tableau infra.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p074-t591 pages=74 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2908,10 +2854,8 @@ Les actions présentées ci-après visent à aider l’entreprise à innover en 
 
 ##### 3.2.1. Soutien à l’innovation de l’entreprise
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p077-t148 pages=77 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2933,10 +2877,8 @@ Les objectifs de ce programme sont poursuivis dans le cadre de l’action « Con
 
 Le volet subventions de l’action est doté de 130 M€ au 30 juin 2019 au bénéfice de 243 projets. Le programme n’a pas donné lieu à de nouveaux appels à projets en 2018 dans la mesure où l’objectif qu’il poursuit est dorénavant appréhendé à travers l’action « concours d’innovation » du PIA 3.
 
-### Les indicateurs de résultat pour l’enveloppe CMI au 30 juin 2019
-
 <!-- tableau id=p077-t436 pages=77 -->
-Les indicateurs de résultat pour l’enveloppe CMI au 30 juin 2019
+- **Titre** : Les indicateurs de résultat pour l’enveloppe CMI au 30 juin 2019
 
 | Indicateur (source : liasses fiscales 2018 disponibles) › Somme des chiffres | Valeur mesurée au 31/12/2018 | Commentaires › 2 partenaires représentent 5,8 Md€ de CA. Les autres |
 | --- | --- | --- |
@@ -2978,10 +2920,8 @@ Elle a donné lieu à l’instruction d’une quinzaine de dossiers entre fin 20
 
 Les 4 projets terminent leur phase de développement et entament progressivement la production, et par conséquent seuls des impacts prévisionnels (cf infra) peuvent être présentés à ce stade. Les fonds ont ou vont être consommés pour payer à la fois le génie civil, le cœur des installations (méthanisateur, turbine électrique…) ainsi que les autres éléments permettant à la centrale de fonctionner.
 
-### Indicateurs d’impact au 30 juin 2019
-
 <!-- tableau id=p078-t609 pages=78 -->
-Indicateurs d’impact au 30 juin 2019
+- **Titre** : Indicateurs d’impact au 30 juin 2019
 
 | Indicateur | Valeur mesurée |
 | --- | --- |
@@ -3050,10 +2990,8 @@ L’action sera mise en œuvre à compter de 2020.
 
 ##### 3.2.2. Soutien à l’innovation collaborative
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p080-t483 pages=80 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3124,7 +3062,7 @@ L’action PIAVE, opérée par Bpifrance, dispose à ce jour d’une enveloppe d
 (ii) État d’avancement
 
 <!-- tableau id=p082-t236 pages=82 -->
-Le volet aides d’État permet de financer 105 projets, dont les principaux indicateurs de résultat figurent ci-dessous.
+- **Titre** : Le volet aides d’État permet de financer 105 projets, dont les principaux indicateurs de résultat figurent ci-dessous.
 
 | Indicateur › Somme des chiffres | Valeur mesurée au 31/12/2018 | Commentaires › 4 partenaires représentent 9 Md€ de CA. Les |
 | --- | --- | --- |
@@ -3141,10 +3079,8 @@ En 2019, un appel à projets « innovation et diversification d’entreprises sp
 
 À titre liminaire, le tableau infra récapitule tous les aspects financiers (hors frais de gestion) et le nombre de projets au 30 juin 2019 des actions de cette partie.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion
-
 <!-- tableau id=p082-t528 pages=82 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3443,10 +3379,8 @@ En 2018, 6 projets supplémentaires ont pu être sélectionnés à partir des re
 
 ### État d’avancement des indicateurs par programmes
 
-### Indicateurs par appels à projets au 30/06/2019
-
 <!-- tableau id=p090-t147 pages=90 -->
-Indicateurs par appels à projets au 30/06/2019
+- **Titre** : Indicateurs par appels à projets au 30/06/2019
 
 | Projets | Indicateur de résultat | Valeur mesurée au 30/06/19 |
 | --- | --- | --- |
@@ -3491,10 +3425,8 @@ Le programme « Habiter Mieux » mis en place dans le cadre de l’action « Ré
 
 La prime exceptionnelle créée en 2013 est par ailleurs gérée par l’Agence de services et de paiements (ASP), pour un montant de 37 M€ après redéploiements en 2018.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion)
-
 <!-- tableau id=p091-t299 pages=91 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion)
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisati ons | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3638,7 +3570,7 @@ Les instruments financiers du PIA ESS (contrat d’apport associatif et prêt pa
 Par son mode d’intervention, le PIA ESS a fortement renforcé des acteurs majeurs du financement de l’ESS en France, de manière très ciblée (réseau France active et PARGEST notamment). Il a en revanche eu un effet moins significatif sur l’ouverture effective d’autres partenaires financiers à l’ESS.
 
 <!-- tableau id=p095-t264 pages=95 -->
-Les données issues des indicateurs au 30 juin 2019 figurent dans le tableau infra.
+- **Titre** : Les données issues des indicateurs au 30 juin 2019 figurent dans le tableau infra.
 
 | Indicateur | Valeur mesurée 30/06/2018 | Valeur mesurée 30/06/2019 |
 | --- | --- | --- |
@@ -3701,10 +3633,8 @@ La convention associée à la levée de fonds « Global Tech », est en cours de
 
 Le soutien public aux filières a pour objectif de garantir la pérennité du tissu industriel par la consolidation ou le renouvellement de ses activités, de répondre aux besoins du marché national et de conquérir des positions fortes à l’exportation tout en favorisant la prise en compte de la transition écologique et énergétique.
 
-### Aspects financiers au 30 juin 2019 (hors frais de gestion
-
 <!-- tableau id=p096-t703 pages=96 -->
-Aspects financiers au 30 juin 2019 (hors frais de gestion
+- **Titre** : Aspects financiers au 30 juin 2019 (hors frais de gestion
 
 | En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3789,10 +3719,8 @@ Le dispositif au niveau national a été lancé en novembre 2018 dans le cadre d
 
 ### Annexe 1 : Évolution des enveloppes des actions par mission et programme budgétaire
 
-### Mission « Recherche et enseignement supérieur »
-
 <!-- tableau id=p099-t180 pages=99 -->
-Mission « Recherche et enseignement supérieur »
+- **Titre** : Mission « Recherche et enseignement supérieur »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3835,10 +3763,8 @@ Mission « Recherche et enseignement supérieur »
 | PIA 1 + 2 | total (M€) | - | - | - | - | 27 359 | 27 559 | 27 662 | 27 727 | 27 777 | 27 798 |
 <!-- /tableau -->
 
-### Mission « Enseignement scolaire »
-
 <!-- tableau id=p099-t504 pages=99 -->
-Mission « Enseignement scolaire »
+- **Titre** : Mission « Enseignement scolaire »
 
 | PIA 1 - programme et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3855,10 +3781,8 @@ Mission « Enseignement scolaire »
 <!-- p. 100 -->
 <!-- entete-page: 100 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2020 -->
 
-### Mission « Travail et Emploi »
-
 <!-- tableau id=p100-t131 pages=100 -->
-Mission « Travail et Emploi »
+- **Titre** : Mission « Travail et Emploi »
 
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3870,10 +3794,8 @@ Mission « Travail et Emploi »
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 566 | 556 | 556 | 556 |
 <!-- /tableau -->
 
-### Mission « Sport, jeunesse et vie associative »
-
 <!-- tableau id=p100-t318 pages=100 -->
-Mission « Sport, jeunesse et vie associative »
+- **Titre** : Mission « Sport, jeunesse et vie associative »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (annulation) | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3881,10 +3803,8 @@ Mission « Sport, jeunesse et vie associative »
 | Favoriser des politiques de jeunesse intégrées à l'échelle d'un territoire | ANRU | 100 | 16 | 84 | 84 | 94 | 94 | 94 |
 <!-- /tableau -->
 
-### Mission « Cohésion des territoires »
-
 <!-- tableau id=p100-t414 pages=100 -->
-Mission « Cohésion des territoires »
+- **Titre** : Mission « Cohésion des territoires »
 
 | PIA 1 - programme et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3893,10 +3813,8 @@ Mission « Cohésion des territoires »
 | Prime exceptionnelle (FSREH) | ASP | 0 | 0 | 0 | 135 | 135 | 41 | 41 | 41 | 41 | 37 |
 <!-- /tableau -->
 
-### Mission « Défense »
-
 <!-- tableau id=p100-t525 pages=100 -->
-Mission « Défense »
+- **Titre** : Mission « Défense »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 1 (ouverture) | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3906,10 +3824,8 @@ Mission « Défense »
 | Recherche civile et militaire | CNES |  | 132 |  | 132 | 132 | 132 | 132 | 132 |
 <!-- /tableau -->
 
-### Mission « Direction de l’action du gouvernement »
-
 <!-- tableau id=p100-t647 pages=100 -->
-Mission « Direction de l’action du gouvernement »
+- **Titre** : Mission « Direction de l’action du gouvernement »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 2014 (annulation) | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3926,10 +3842,8 @@ Mission « Direction de l’action du gouvernement »
 <!-- p. 101 -->
 <!-- entete-page: PLF 2020 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 101 -->
 
-### Mission « Agriculture »
-
 <!-- tableau id=p101-t131 pages=101 -->
-Mission « Agriculture »
+- **Titre** : Mission « Agriculture »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3937,10 +3851,8 @@ Mission « Agriculture »
 | Projets agricoles et agroalimentaires d'avenir | FranceAgriMer | 0 | 120 | 120 | 120 | 120 | 120 | 120 |
 <!-- /tableau -->
 
-### Mission « Écologie, développement et mobilité durables »
-
 <!-- tableau id=p101-t254 pages=101 -->
-Mission « Écologie, développement et mobilité durables »
+- **Titre** : Mission « Écologie, développement et mobilité durables »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3970,10 +3882,8 @@ Mission « Écologie, développement et mobilité durables »
 <!-- p. 102 -->
 <!-- entete-page: 102 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2020 -->
 
-### Mission « Economie »
-
 <!-- tableau id=p102-t131 pages=102 -->
-Mission « Economie »
+- **Titre** : Mission « Economie »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

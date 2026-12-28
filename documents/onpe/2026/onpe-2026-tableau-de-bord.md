@@ -73,7 +73,6 @@ L’utilisation de plusieurs indicateurs et l’explo-ration de nouveaux repose 
 
 <!-- p. 3 -->
 <!-- entete-page: LE PANORAMA DE LA PRÉCARITÉ ÉNERGÉTIQUE -->
-<!-- pied-page: Sources : (1) Ministère de la Transition écologique, 2026 | (2) Médiateur national de l’énergie, 2026 | (3) INSEE, 2026 | (4) EDF, ENGIE et TotalEnergies, 2026 | (5) Anah, 2026 | (6) Wimoov, 2026 -->
 
 Cette page contient les données existantes les plus récentes en date du 30/09/26
 
@@ -121,7 +120,6 @@ ont été subventionnées par MaPrimeRénov’ par geste par l’Anah en 2025 ch
 
 <!-- p. 4 -->
 <!-- entete-page: Un niveau de lecture adapté à chaque degré d’expertise Vous découvrez le sujet ? -->
-<!-- pied-page: 4 -->
 
 # CLÉS DE LECTURE
 
@@ -139,10 +137,8 @@ Le chiffre clé indique l’information principale à retenir
 
 les chiffres clés.
 
-###### Le document rassemble les principaux indicateurs permettant de :
-
 <!-- tableau id=p004-t176 pages=4 -->
-Le document rassemble les principaux indicateurs permettant de :
+- **Titre** : Le document rassemble les principaux indicateurs permettant de :
 
 |  |
 | --- |
@@ -170,12 +166,9 @@ Les données sont fournies par les partenaires de l’ONPE ou collectées via l�
 
 <!-- p. 5 -->
 <!-- entete-page: Fig. 1 • Année de référence des principaux indicateurs Quantification et qualification de la précarité énergétique -->
-<!-- pied-page: 5 Quantification et qualification du phénomène 2025 -->
-
-#### Estimation du nombre de ménages en précarité énergétique selon le taux d’effort énergétique 2024
 
 <!-- tableau id=p005-t079 pages=5 -->
-Estimation du nombre de ménages en précarité énergétique selon le taux d’effort énergétique 2024
+- **Titre** : Estimation du nombre de ménages en précarité énergétique selon le taux d’effort énergétique 2024
 
 |  |
 | --- |
@@ -261,7 +254,6 @@ Un tableur de données est associé à ce document : il permet d’accéder à t
 
 <!-- p. 6 -->
 <!-- entete-page: Préface Le panorama de la précarité énergétique 2 3 Dispositifs financiers nationaux de lutte contre la précarité énergétique 28 -->
-<!-- pied-page: 6 Partenaires de l’ONPE 53 -->
 
 # SOMMAIRE
 
@@ -299,7 +291,6 @@ En France, la précarité énergétique a été définie pour la première fois 
 nement (12 juillet 2010)
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ###### Fig. 2 • Les dimensions de la précarité énergétique
 
@@ -355,7 +346,6 @@ Ne pas avoir de véhicule
 
 <!-- p. 9 -->
 <!-- entete-page: de ménages sont en situation -->
-<!-- pied-page: 9 -->
 
 ## 3,5 millions ESTIMATION DU NOMBRE DE MÉNAGES EN PRÉCARITÉ ÉNERGÉTIQUE, SELON LE TAUX D’EFFORT ÉNERGÉTIQUE
 
@@ -431,7 +421,6 @@ Précaution de lecture : la révision des données alimentant le modèle indui
 
 <!-- p. 10 -->
 <!-- entete-page: ESTIMATION -->
-<!-- pied-page: 10 -->
 
 DU NOMBRE DE MÉNAGES EN PRÉCARITÉ ÉNERGÉTIQUE, SELON LE TAUX D’EFFORT ÉNERGÉTIQUE
 
@@ -441,10 +430,8 @@ DU NOMBRE DE MÉNAGES EN PRÉCARITÉ ÉNERGÉTIQUE, SELON LE TAUX D’EFFORT ÉN
 
 En 2024, le bouclier tarifaire est encore partiellement actif sur l’électricité. Sans ce dispositif, le taux de précarité énergétique aurait été de 12,1 %.
 
-###### Fig. 4 • Estimation du taux de précarité énergétique (basé sur le TEE_3D brut) selon les dispositifs de soutien pris en compte
-
 <!-- tableau id=p010-t140 pages=10 -->
-Fig. 4 • Estimation du taux de précarité énergétique (basé sur le TEE_3D brut) selon les dispositifs de soutien pris en compte
+- **Titre** : Fig. 4 • Estimation du taux de précarité énergétique (basé sur le TEE_3D brut) selon les dispositifs de soutien pris en compte
 
 |  |  |
 | --- | --- |
@@ -481,7 +468,6 @@ L’INSEE construit un indicateur de vulnérabilité énergétique. Un ménage e
 
 <!-- p. 11 -->
 <!-- entete-page: des foyers modestes* ont souffert du froid Fig. 7 • Vous déclarez -->
-<!-- pied-page: 11 aux mesures de sobriété (22 %, + 1 point). -->
 
 43%
 
@@ -590,7 +576,6 @@ d’une panne de chauffage
 d’une coupure de fournisseur d’énergie suite à une facture impayée
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 ##### des foyers modestes estiment que les factures d’énergie sont un sujet de préoccupation majeur
 
@@ -680,7 +665,6 @@ Les moins de 35 ans sont particulièrement concernés : 78 % ont restreint leu
 
 <!-- p. 13 -->
 <!-- entete-page: 9 de personnes sont en -->
-<!-- pied-page: 13 -->
 
 ##### millions
 
@@ -779,7 +763,6 @@ absence de données
 2024 2025(p) 2020 2021 2023 2022
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 ###### En 2025, 44,9 % des ménages accueillis déclarent faire face à des impayés
 
@@ -815,17 +798,15 @@ Groupe de travail
 | 70 % | Ménages en logement 60,9 % |
 | 60 % | stable |
 | 50 % 40 % | 44,9 % Ensemble des ménages |
+
+- **Source** : Secours Catholique - Caritas France (2026).
+- **Champ** : Ménages rencontrés par le Secours Catholique qui font face à des impayés et pour lesquels une fiche statistique a été renseignée (56 717 ménages en 2025).
 <!-- /tableau -->
-
-Source :  Secours Catholique - Caritas France (2026).
-
-Champ :  Ménages rencontrés par le Secours Catholique qui font face à des impayés et pour lesquels une fiche statistique a été renseignée (56 717 ménages en 2025).
 
 2017 2016 2018 2019 2021 2020 2023 2022 2025 2024
 
 <!-- p. 15 -->
 <!-- entete-page: c’est le montant médian des impayés -->
-<!-- pied-page: 15 -->
 
 ### 500 €
 
@@ -866,7 +847,6 @@ En 2025, parmi l’ensemble des ménages en situation d’impayés, 49,2 % son
 
 <!-- p. 16 -->
 <!-- entete-page: Les interventions pour impayés diminuent légèrement en 2025 -->
-<!-- pied-page: 16 l’électricité qui incite les États membres à « veiller à ce que -->
 
 Au total, les fournisseurs d’énergie ont diminué de 3,7 % leurs demandes d’interventions pour impayés par rapport à 2024. Alors que les coupures de gaz ont augmenté de près de 4 %, les fournisseurs d’électricité ont été plus enclins à ne plus couper l’électricité chez leurs
 
@@ -946,7 +926,6 @@ propane
 
 <!-- p. 17 -->
 <!-- entete-page: des foyers modestes* déclarent avoir -->
-<!-- pied-page: 17 (**) les chiffres sont affichés pour l’ensemble de la population -->
 
 ### 67% PROPORTION DE MÉNAGES SOUFFRANT D’UN EXCÈS DE CHALEUR DANS LEUR LOGEMENT
 
@@ -1002,10 +981,10 @@ Sources :  : Médiateur national de l’énergie 2026 ; la donnée 2021 n’e
 | 60 % |  | 55 |  |  |
 | 50 % | 51 |  | 42 | 49 |
 
+- **Champ** : France métropolitaine, échantillon de 2 000 personnes
+
 40 %
 <!-- /tableau -->
-
-Champ :  France métropolitaine, échantillon de 2 000 personnes
 
 Précaution de lecture : (*) les niveaux de vie des ménages sont reconstitués à partir des données collectées dans le baromètre et selon la méthode de l’INSEE (cf. page 21). Les foyers sont considérés comme modestes lorsqu’ils appartiennent aux 3 premiers déciles de niveau de vie.
 
@@ -1017,7 +996,6 @@ Précaution de lecture : (*) les niveaux de vie des ménages sont reconstitué
 
 <!-- p. 18 -->
 <!-- entete-page: des personnes ayant souffert du froid -->
-<!-- pied-page: 18 -->
 
 ### 4/5
 
@@ -1059,7 +1037,6 @@ parent est une femme avec les mêmes caractéristiques de statut d’occupation 
 
 <!-- p. 19 -->
 <!-- entete-page: La précarité mobilité recoupe mobilité contraignantes comme les à un proche (52 %). Parallèlement, -->
-<!-- pied-page: 19 population française. en carburants et des conditions de 0 % 2022 2024 2026 -->
 
 ###### quatre situations cumulables
 
@@ -1168,7 +1145,6 @@ La performance énergétique des logements
 Le budget énergétique des ménages
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 ###### Les niveaux de vie augmentent en 2024 pour toute la population
 
@@ -1252,7 +1228,6 @@ RSA* - 636 €
 
 <!-- p. 22 -->
 <!-- entete-page: 9,8 de personnes résidant en logement ordinaire en France métropolitaine -->
-<!-- pied-page: 22 13 % 2016 2017 2018 2019 2020** 2021 2022 2023 2024 -->
 
 ##### millions
 
@@ -1341,7 +1316,6 @@ Précaution de lecture : (**)le point 2020 présente des fragilités liées au
 13,6
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 ###### Fig. 21 • Prix des énergies pour la consommation finale des clients résidentiels (€TTC courant / MWh)
 
@@ -1440,7 +1414,6 @@ En 2025, les prix des carburants sont en légère baisse (entre 4,5 % et 5,2�
 2023 2024 2025 2019 2022 2021 2020
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 ###### L’hiver 2024-2025 relativement doux
 
@@ -1535,7 +1508,6 @@ Lille
 2016 2017 2018 2019 2020 2021 2023 2022 2025 2024
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ###### La consommation énergétique moyenne des logements stagne
 
@@ -1581,7 +1553,6 @@ thermique des logements sur la consommation réelle d’énergie résidentielle 
 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ### 3,9
 
@@ -1624,7 +1595,6 @@ Champ :  France métropolitaine, résidences principales
 Un arrêté du 19 août 2026 prévoit une nouvelle modification du facteur de conversion en énergie primaire de l’élec-
 
 <!-- p. 27 -->
-<!-- pied-page: 27 2500 € 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 -->
 
 #### BUDGET ÉNERGÉTIQUE (LOGEMENT ET MOBILITÉ) DES MÉNAGES
 
@@ -1723,14 +1693,13 @@ septembre 2026)
 réseau des acteurs contre la pauvreté et la précarité énergétique dans le logement
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 #### HISTORIQUE DES PRINCIPAUX DISPOSITIFS NATIONAUX DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE
 
 Cette frise chronologique vise à faciliter l’interprétation de l’évolution du recours aux aides par les bénéficiaires, au regard de l’évolution des dispositifs. Pour plus de détails, l’ONPE invite à consulter les tableaux de bord de la précarité énergétique des années passées.
 
 <!-- tableau id=p029-t160 pages=29 -->
-2025 2026 2016 2017 2018 2019 2020 2021 2022 2023 2024
+- **Titre** : 2025 2026 2016 2017 2018 2019 2020 2021 2022 2023 2024
 
 |  |
 | --- |
@@ -1767,7 +1736,7 @@ Tableaux de bord 2015
 ­			  ­
 
 <!-- tableau id=p029-t425 pages=29 -->
-­	
+- **Titre** : ­	
 
 |  |  |
 | --- | --- |
@@ -1799,7 +1768,6 @@ AIDES À LA PERFORMANCE
 
 <!-- p. 30 -->
 <!-- entete-page: Fig. 29 • Ménages bénéficiaires du FSL énergie -->
-<!-- pied-page: 30 2016 2017 2018 2019 2020 2021(p) 2022(p) 2023(p) 2024 2025 -->
 
 ###### en 2025 parmi les clients d’EDF, ENGIE et TotalEnergies (pour 1000 ménages)
 
@@ -1858,7 +1826,6 @@ Depuis 2024, le nombre de bénéficiaires retrouve le niveau pré-COVID, malgré
 158 356
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 ##### dossiers de surendettement ont été déposés selon la Banque de France
 
@@ -1922,7 +1889,6 @@ Les ménages en difficulté de gestion de leur budget, désormais minoritaires
 
 <!-- p. 32 -->
 <!-- entete-page: 4,4 -->
-<!-- pied-page: 32 -->
 
 ###### … et le taux d’utilisation du chèque énergie avoisine celui de 2024
 
@@ -2022,7 +1988,6 @@ En 2025, le montant moyen des chèques utilisés s’élève à 152 €. Les pri
 
 <!-- p. 33 -->
 <!-- entete-page: Fig. 32 • Effectifs de chèques énergie annuels envoyés en 2025 pour 1 000 ménages -->
-<!-- pied-page: 33 -->
 
 ###### En 2025, 96,6 % des chèques servent à régler des factures d’énergie
 
@@ -2087,7 +2052,6 @@ La carte du bas illustre le taux d’utilisation du chèque énergie. Il dépass
 51% à 81%
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 #### ZOOM SUR LES PRATIQUES DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE DE QUATRE CCAS
 
@@ -2120,7 +2084,6 @@ Cette photographie présente les résultats 2025 des CCAS à propos des ménages
 L’enquête est réalisée auprès de structures volontaires, sélectionnées pour leur hétérogénéité en termes
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 #### AIDES FINANCIÈRES DISTRIBUÉES PAR LE SECOURS CATHOLIQUE
 
@@ -2174,7 +2137,6 @@ Source : Secours Catholique – Caritas France (2026)
 Champ : Ménages aidés par le Secours Catholique
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 ##### rénovations d’ampleur ont été réalisées en 2025 (+ 37,8 %)
 
@@ -2248,7 +2210,6 @@ En 2025, les plafonds de revenus annuels s’établissent respec-tivement à 22 
 
 <!-- p. 37 -->
 <!-- entete-page: Fig. 36 • MPR’ Parcours Accompagné Propriétaires Fig. 37 • MPR’ Copropriétés* -->
-<!-- pied-page: 37 -->
 
 ###### occupants modestes et très modestes engagés en 2025
 
@@ -2295,7 +2256,6 @@ appropriation du dispositif par les ménages. Les projets de rénovation sont pl
 Les travaux financés par le Parcours Accompagné permettent d’éliminer les passoires énergétiques qui repré-sentent 77 % des logements avant travaux.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 ##### dossiers MPR’ « rénovation par geste » ont été financés au bénéfice des ménages modestes et très modestes en 2025
 
@@ -2339,7 +2299,6 @@ La poursuite de la tendance s’explique par l’attractivité du dispositif «�
 
 <!-- p. 39 -->
 <!-- entete-page: 2 000 Fig. 39 • Nombre de chantiers d’ARA engagés par l’ANCB 1868 -->
-<!-- pied-page: 39 -->
 
 1 476
 
@@ -2419,7 +2378,6 @@ L’inclusion sociale des ménages en grande difficulté
 
 <!-- p. 40 -->
 <!-- entete-page: Neuf opérations standardisées représentent 85 % des volumes de CEE « précarité énergétique » délivrés -->
-<!-- pied-page: 40 -->
 
 Pour la période du 01/01/2022 au 31/05/2026
 
@@ -2491,7 +2449,6 @@ appartements individuels » (depuis décembre 2023)
 
 <!-- p. 41 -->
 <!-- entete-page: SLIME Territoires Zéro Exclusion Énergétique Location sociale de voitures électriques -->
-<!-- pied-page: 41 -->
 
 ###### 2025
 
@@ -2592,7 +2549,6 @@ Accompagner 15 000 personnes en situation de précarité économique et sociale 
 Contribuer à la structuration du secteur en émergence de l’éco-mobilité inclusive via la création d’un centre de ressources partenarial et le déploiement de solutions locales.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 ###### Bilan 2025 du programme
 
@@ -2694,7 +2650,6 @@ factures d’énergie et 57 % les aides auxquelles ils ont droit ; 53 % des 
 
 <!-- p. 43 -->
 <!-- entete-page: Les résultats du programme -->
-<!-- pied-page: 43 -->
 
 Entre mars 2024 et mai 2026 :
 
@@ -2731,7 +2686,6 @@ Source : Association Bail Rénov’ (2026)
 1 200 sessions de médiation bailleur-loca-taire ont été organisées
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 ###### Le programme est opérationnel depuis 2012
 
@@ -2787,9 +2741,9 @@ en France, rapport annuel (Fondation pour le Logement des Défavorisés, 2026)
 |  | 672 |  |  |  |  |  |  | 582 |  |  |
 | 600 400 |  | 506 |  | 520 | 456 | 459 | 569 |  | 475 | 423 |
 | 200 |  |  | 427 |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Fondation pour le Logement des Défavorisés (2026)
+- **Source** : Fondation pour le Logement des Défavorisés (2026)
+<!-- /tableau -->
 
 Les opérations mobilisent nécessairement des subventions PLAI (prêt locatif aidé d’intégration) ou Anah Organisme, le concours des collectivités locales et d’autres partenaires financiers publics ou privés. Le programme Toits d’abord 2 est financé grâce aux fonds des donateurs de la Fondation (53 %) et à la valorisation des certificats d’économie d’énergie (47 %).
 
@@ -2798,7 +2752,6 @@ Les opérations mobilisent nécessairement des subventions PLAI (prêt locatif a
 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 ###### Un programme initié depuis 3 ans
 
@@ -2853,7 +2806,6 @@ Source : ADEME (2026)
 1,1 à 5,6
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 ###### Le soutien de 69 projets de mobilité durable et inclusive
 
@@ -2912,7 +2864,6 @@ Six mois après la fin de leur accompagnement, plus de la moitié des bénéfici
 Projets
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 # ET AILLEURS EN EUROPE ? 4
 
@@ -2932,7 +2883,6 @@ L’EPAH est la principale initiative européenne visant à lutter contre la pr�
 
 <!-- p. 48 -->
 <!-- entete-page: Fig. 45 • Part de la population -->
-<!-- pied-page: 48 -->
 
 nationale déclarant une incapacité à maintenir une température adéquate dans le logement en hiver en 2025
 
@@ -2995,7 +2945,6 @@ d’Européens déclarent une incapacité à maintenir une température adéquat
 Non dispo.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 ###### QUANTIFICATION ET QUALIFICATION DU PHÉNOMÈNE
 
@@ -3018,7 +2967,6 @@ En 2025, parmi la population des deux premiers déciles, 25,9 % d’Européens
 Non dispo.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 ###### Projet ASS UMM ER Pro j et B E ACO N P roj et N E XUS
 
@@ -3069,7 +3017,6 @@ Projet BEACON (Commission européenne, 23 juin 2026)
 Projet NEXUS (Commission européenne, 1er septembre 2025)
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 ###### Dépenses conventionnelles d’énergie
 
@@ -3142,7 +3089,6 @@ ONU organisation des nations unies
 ENL enquête nationale logement
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 # REMERCIEMENTS
 
@@ -3181,7 +3127,6 @@ Cédric Belloir, Lola Lepy, Matthieu Marchand et Florence Verkarre, TotalEnergie
 ###### Lilou Heas et Thibault Guérin, Wimoov
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 # PARTENAIRES DE L’ONPE
 

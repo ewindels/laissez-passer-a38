@@ -66,7 +66,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 5 -->
-<!-- pied-page: évaluations et les contre-expertises mentionnées au premier alinéa. Les conditions d'application du présent article sont prévues par décret. » ; la loi ne couvre pas les investissements militaires. -->
 
 ### Contexte et enjeux
 
@@ -80,7 +79,6 @@ A ces fins, le pilotage des investissements civils de l’État, de ses établis
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 6 -->
-<!-- pied-page: sur la nature des évaluations déjà constituées et celles en cours ; 4/ un calendrier des étapes décisives du projet. Ont été ajoutées cette année quelques éléments qualitatifs concernant les impacts environnementaux des projets, analysés en deuxième partie. -->
 
 - un grand nombre de projets à l’étude ont été mis en chantier cette année,
 - beaucoup de nouveaux projets sont apparus en parallèle, notamment dans le secteur hospitalier suite au Ségur de la santé et dans une visée de modernisation des infrastructures publiques,
@@ -393,12 +391,9 @@ France de 2030 ».  Ce nouvel effort financier de l’État vise à identifier e
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 13 -->
-<!-- pied-page: comptabilité nationale utilisées par l’INSEE et Eurostat. -->
-
-#### Tableau 1 – Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20235
 
 <!-- tableau id=p013-t115 pages=13 -->
-Tableau 1 – Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20235
+- **Titre** : Tableau 1 – Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20235
 
 | Mission › Défense Justice Sécurités Transformation et fonction publiques Culture Plan de relance Autres | CP ouverts en PLF Proportion des 2023 (Mds €) investissements du BG › 13,8 71,1 % 1,1 5,9 % 0,8 4,3 % 0,6 3,2 % 0,4 1,9 % 0,2 1 % 2,5 12,63 % |
 | --- | --- |
@@ -449,7 +444,6 @@ Culture et divertissements Autres investissements
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 14 -->
-<!-- pied-page: 6 OCDE, Améliorer l’efficience de l’investissement public en France, 5 juillet 2019 -->
 
 A l’échelle de toutes les administrations publiques françaises, les investissements publics suivent ces priorités et sont donc essentiellement destinés à la défense et aux infrastructures publiques, d’abord pour les transports et dans une moindre mesure, pour la santé et l’enseignement supérieur. Selon l’évaluation française faite par l’OCDE en 2019, la politique d’investissement de la France doit encore plus s’orienter vers l’entretien des infrastructures pour maintenir la qualité de son capital6.
 
@@ -469,7 +463,6 @@ Enfin, l’enseignement supérieur demeure un poste d’investissement public im
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 15 -->
-<!-- pied-page: 7 Décret n° 2012-1246 du 7 novembre 2012 -->
 
 ## 2. La gouvernance des investissements publics
 
@@ -513,7 +506,6 @@ INSEE – % des investissements publics totaux
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 16 -->
-<!-- pied-page: 8 Article 34 de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019, repris dans l’ordonnance n°2015-899 du 23 juillet 2015 relative aux marchés publics -->
 
 L’exemple le plus emblématique à ce titre est celui des contrats de plan État-Région (CPER), entrés dans leur septième génération avec la signature en 2021 des contrats portant sur la période 2021-2027. Ces documents pluriannuels, signés entre l’État et les conseils régionaux, sont compatibles avec le calendrier relatif aux programmes opérationnels européens, vis-à-vis desquels ils représentent une contrepartie financière importante.
 
@@ -541,7 +533,6 @@ financements.
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 17 -->
-<!-- pied-page: 10 Rapport Barbizet : Le Programme d'investissements d'avenir, un outil à préserver, une ambition à refonder, novembre 2019. -->
 
 #### Enfin, les investissements d’avenir jouissent d’une gouvernance singulière, destinée à mieux cibler l’investissement public. L’enveloppe n’est en effet pas directement versée à des bénéficiaires finaux par le Gouvernement, mais par des opérateurs spécialistes du domaine d’intervention concerné. Ces opérateurs procèdent par appels à projets, sur la base de conventions signées avec l’État, et les décisions sont proposées par des jurys d’experts, souvent internationaux. Il s’agit d’une professionnalisation de la décision d’investissement, prise de façon pleinement indépendante sur la base d’un cahier des charges précis. La performance de ces investissements d’avenir est également assurée par certaines obligations de cofinancement avec des partenaires, privés ou publics. L’implication de ces derniers est considérée comme une garantie de pertinence des projets soutenus : dès lors qu’il s’agit d’investissements en fonds propres, l’État doit en effet agir en « investisseur avisé » au sens du droit européen. La Cour des comptes9 et le rapport Barbizet10, remis au Premier ministre en novembre 2019, ont ainsi confirmé la pertinence
 
@@ -574,7 +565,6 @@ Décarboner notre économie en réduisant les émissions de gaz à effet de serr
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 19 -->
-<!-- pied-page: 11 S’agissant de projets « à l’étude », les montants envisagés sont parfois très préliminaires et ne correspondent pas toujours aux dépenses finales. -->
 
 ## 1. Les principaux éléments à retirer de l’inventaire 2022
 
@@ -678,7 +668,6 @@ Le taux de renouvellement des projets est de l’ordre de 43 % entre 2021 et 202
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 21 -->
-<!-- pied-page: qui ont la responsabilité principale du projet. -->
 
 ## 2. La répartition des projets inventoriés entre les ministères et entre les territoires
 
@@ -689,7 +678,7 @@ Les projets d’investissement à l’étude ne concernent pas tous les ministè
 #### Tableau 2 - Nombre de projets d’investissement par ministère
 
 <!-- tableau id=p021-t279 pages=21 -->
-Inventaire 2022 du SGPI
+- **Titre** : Inventaire 2022 du SGPI
 
 | Ministère pilote | Nombre de fiches de l’inventaire › 2014 | Nombre de fiches de l’inventaire › 2015 | Nombre de fiches de l’inventaire › 2016 | Nombre de fiches de l’inventaire › 2017 | Nombre de fiches de l’inventaire › 2018 | Nombre de fiches de l’inventaire › 2019 | Nombre de fiches de l’inventaire › 2020 | Nombre de fiches de l’inventaire › 2021 | Nombre de fiches de l’inventaire › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -720,7 +709,6 @@ Inventaire 2022 du SGPI
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 22 -->
-<!-- pied-page: numérique (ELAN) -->
 
 Cette hétérogénéité entre ministères peut également refléter des efforts supplémentaires d’investissements dans des domaines spécifiques. L’exemple le plus illustratif est celui des hôpitaux, dont les investissements sont exclusivement pilotés par le Ministère de la Santé et de la Prévention. Bien que les investissements publics dans les infrastructures hospitalières aient toujours figuré parmi les plus élevés, ces derniers ont augmenté de près d’un tiers en valeur et en volume13. La poursuite du pan investissements du Ségur de la Santé, annoncé en juillet 2020 et doté de 19 milliards d’euros (dont 6 milliards d’euros issus du plan France Relance), transparaît dans cet exercice : 207 projets hospitaliers bénéficient d’une subvention au titre du Ségur, pour un montant total de 4.97 milliards d’euros. Les priorités annoncées par le plan se retrouvent dans les projets recensés : la majorité des investissements envisagés concerne la modernisation et la transformation des structures de soin et d’hébergement.
 
@@ -740,7 +728,6 @@ Avec la 1ère échéance en septembre 2022 du décret « rénovation tertiaire �
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 23 -->
-<!-- pied-page: (valeur) 171 086 89 040 - 4 350 3 826 1 863 27 019 24 780 1 935 5 645 2 999 2 092 3 901 92 676 -->
 
 ### 2.2. Les projets sont diversement répartis entre les territoires
 
@@ -751,7 +738,7 @@ Il s’agit de noter que les données des tableaux et infographies suivantes (fi
 #### Tableau 3 - Nombre et coûts des projets d’investissement par région et par domaine
 
 <!-- tableau id=p023-t360 pages=23 -->
-Inventaire 2022 du SGPI – en millions d’euros
+- **Titre** : Inventaire 2022 du SGPI – en millions d’euros
 
 |  | Coût total des projets (en M€) | Financement de l’État (en M€) | Nombre de projets | Aménagement | Autre immobilier | Culture | Energie | Hôpitaux | Immobilier ESR | Justice | Modernisation de l'État | Recherche | THD | Transports |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -780,7 +767,6 @@ Inventaire 2022 du SGPI – en millions d’euros
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 24 -->
-<!-- pied-page: 15 Les montants de projets visant la France ou l’international sont répartis dans les régions au prorata de leur PIB. -->
 
 #### Figure 10 a. – Répartition des projets d’investissements sur le territoire
 
@@ -797,10 +783,8 @@ La première carte (figure 10 a.) présente la disparité des dépenses d’inve
 
 On peut mettre en évidence plusieurs grands projets structurants pour chaque territoire : la majorité relèvent des domaines de l’aménagement, des transports ou des hôpitaux, traduisant une dynamique d’investissements toujours majoritairement tournée vers les infrastructures physiques.
 
-#### Tableau 4 – Présentation des grands projets d’investissement de chaque territoire
-
 <!-- tableau id=p025-t172 pages=25 -->
-Tableau 4 – Présentation des grands projets d’investissement de chaque territoire
+- **Titre** : Tableau 4 – Présentation des grands projets d’investissement de chaque territoire
 
 | Auvergne-Rhône-Alpes | - Autoroute ferroviaire transalpin Transport ferroviaire<br>- Contournement ferroviaire de l’agglomération lyonnaise Transport ferroviaire<br>- Programme Très Haut Débit Numérique |
 | --- | --- |
@@ -827,7 +811,6 @@ Tableau 4 – Présentation des grands projets d’investissement de chaque terr
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 26 -->
-<!-- pied-page: sur le nombre d’années envisagé entre le début des travaux et la mise en service. -->
 
 ## 3. Les horizons très divers de mise en service de l’ensemble de ces projets
 
@@ -872,12 +855,11 @@ Le tableau ci-dessous (tableau 4) donne un aperçu de la conduite des évaluatio
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 28 -->
-<!-- pied-page: pour des projets ayant déjà franchi le stade des études préalables – l’application du décret devrait se traduire à terme par 100 % d’évaluations socio-économiques disponibles pour les projets approuvés. -->
 
 #### Tableau 5 – Nombre de projets à l’étude bénéficiant d’une ou plusieurs évaluations
 
 <!-- tableau id=p028-t133 pages=28 -->
-Inventaire 2022 du SGPI
+- **Titre** : Inventaire 2022 du SGPI
 
 | Domaine | Evaluation socio- économique économique | Evaluation environnementale |
 | --- | --- | --- |
@@ -913,7 +895,6 @@ Toutefois, la pratique des évaluations socioéconomiques s’améliore : celle-
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 31 -->
-<!-- pied-page: l’Etat et de ses établissements au sens de la loi et du décret sur l’évaluation socio-économique -->
 
 ## 1. La mise en œuvre effective de la procédure de contre-expertise depuis 2013
 
@@ -990,7 +971,7 @@ Des projets des secteurs des transports (28 projets) et des hôpitaux (28) font 
 #### Tableau 6 - Répartition par domaine des contre-expertises réalisées entre 2013 et 2022
 
 <!-- tableau id=p032-t220 pages=32 -->
-Registre SGPI de suivi des contre-expertises – en milliards d’euros
+- **Titre** : Registre SGPI de suivi des contre-expertises – en milliards d’euros
 
 | Projets contre-expertisés | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2013-2022 | Montants (Mds €) | Financement État (Mds €) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1105,10 +1086,8 @@ Le tableau 7 caractérise les projets dont l’évaluation socio-économique a d
 <!-- p. 36 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 36 -->
 
-#### Tableau 7 - Les contre-expertises organisées par le SGPI de janvier 2021 à août 2022
-
 <!-- tableau id=p036-t068 pages=36 -->
-Tableau 7 - Les contre-expertises organisées par le SGPI de janvier 2021 à août 2022
+- **Titre** : Tableau 7 - Les contre-expertises organisées par le SGPI de janvier 2021 à août 2022
 
 | Nom du projet | Date du dossier | Domaine | Dossier adressé au SGPI par: | Région | Coût total (M€) | Financement État (M€) | Date avis | Avis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1138,7 +1117,6 @@ Tableau 7 - Les contre-expertises organisées par le SGPI de janvier 2021 à ao�
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2023 - Évaluation des grands projets d’investissement publics 37 -->
-<!-- pied-page: 19 Commission européenne, Public Investment Management in the EU : Key Features & Practices, décembre 2021 -->
 
 Conclusion générale La pratique de l’évaluation des grands projets d’investissements, notamment au sein du SGPI, s’est considérablement enrichie ces dernières années. Les différents instruments – évaluation socio-économique préalable, inventaire, contre-expertise indépendante – sont de plus en plus systématisés et deviennent des outils de pilotage incontournables de la politique d’investissement de l’État et de ses établissements. Les différents seuils d’application des différents outils permettent d’adapter les procédures à chaque nature et ampleur de projet dans le but de garantir la pertinence de la décision publique, sans alourdir anormalement la conduite des opérations.
 

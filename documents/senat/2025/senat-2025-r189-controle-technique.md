@@ -83,7 +83,6 @@ Sénateurs
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # ESSENTIEL
 
@@ -108,7 +107,6 @@ Trois points méritent plus particulièrement d’être soulignés :
 - elle demande, enfin, d’inclure la vérification de l’existence d’un éventuel rappel des véhicules présentant des risques de sécurité graves lors des opérations de contrôle technique.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ## I. LE CONTRÔLE TECHNIQUE : UN DISPOSITIF ESSENTIEL DE LA
 
@@ -127,7 +125,6 @@ A. UNE RÉVISION DES CONTRÔLES RENDUE NÉCESSAIRE PAR L’ÉVOLUTION DU PARC DE
 En effet, la structure du parc automobile a fortement évolué et la part des motorisations électriques et hybrides est en nette augmentation. Par ailleurs, tous les nouveaux véhicules sont dotés de systèmes de sécurité active et de systèmes intelligents d’aide à la conduite (ADAS). Pour répondre à cette double évolution, la Commission européenne propose de modifier les directives pour y inclure de nouveaux points de contrôle pour les véhicules électriques à batterie et les véhicules hybrides.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 La commission des affaires européennes se félicite de ces ajouts mais reste vigilante sur le fait que les nouvelles méthodologies définies puissent être facilement déployées auprès de l’ensemble des centres de contrôle technique et que les investissements nécessaires restent proportionnés aux objectifs visés. Elle souligne également l’importance de pouvoir associer les constructeurs automobiles à cette démarche, en leur demandant de mettre gratuitement à la disposition des autorités compétentes des États membres les informations techniques nécessaires au contrôle technique.
 
@@ -146,7 +143,6 @@ La Commission européenne estime le taux de fraude kilométrique en France à pr
 En réaction aux accidents liés aux airbags Takata, la commission des affaires européennes soutient la proposition des autorités françaises visant à utiliser les opérations de contrôle technique pour faciliter les opérations de rappel des véhicules présentant des défauts de sécurité graves. L’inscription de cette possibilité en droit européen permettrait de sécuriser juridiquement l’ensemble de la procédure.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## III. …MAIS UNE RÉFORME QUI DOIT TENIR COMPTE DES COÛTS ET
 
@@ -163,7 +159,6 @@ En outre, la commission des affaires européennes demande qu’une attention par
 Pour développer le contrôle routier à une plus grande échelle, la Commission européenne a également proposé la mise en place de dispositifs de télédétections qui contrôleraient les émissions sonores et les émissions atmosphériques d’au moins 30 % du parc national. Compte tenu des dispositions déjà applicables en matière de contrôle technique périodique, du risque majeur en termes d’acceptabilité sociale et du manque de maturité technique d’une telle mesure, la commission des affaires européennes demande que cette mesure reste facultative. Elle préfère encourager les États membres, voire les collectivités locales qui le souhaitent, à effectuer des expérimentations.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Le troisième objectif poursuivi par la proposition de révision vise à accélérer la dématérialisation des certificats, à favoriser l’échange d’informations entre États membres et à faciliter la reconnaissance mutuelle des dispositifs des autres États membres.
 
@@ -174,7 +169,6 @@ Concernant la reconnaissance mutuelle des certificats d’immatriculation, elle 
 Enfin, la Commission européenne envisage de fixer les délais de transposition de ces directives à deux ans. La commission des affaires européennes propose que ces délais soient rallongés au regard de l’ampleur des mesures proposées et des déclinaisons opérationnelles à mettre en œuvre.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 # AVANT-PROPOS
 
@@ -195,7 +189,6 @@ Il devient nécessaire d’actualiser les contrôles techniques pour obtenir de 
 [^1]: 1 La directive permet aux États membres d’exclure les véhicules présentant un intérêt historique de son application.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 Par ailleurs, un contrôle insuffisant des émissions de polluants atmosphériques et des émissions sonores des véhicules peut être déploré. Certains contrôles effectués dans le cadre des contrôles techniques périodiques actuels ne sont plus suffisamment sensibles pour détecter les défaillances du système de contrôle des émissions des véhicules modernes, et les procédures de contrôle actuelles ne sont pas adaptées pour atteindre les objectifs stratégiques de l’Union européenne (UE) en matière de pollution atmosphérique et sonore. La mesure des émissions de NOx ou les valeurs du nombre de particules pour les voitures neuves ne sont toujours pas couvertes par les directives actuelles, et il n’existe actuellement aucune réglementation de l’Union permettant de contrôler si les véhicules sont équipés de systèmes de réduction des NOx ou de filtres à particules défectueux ou manipulés.
 
@@ -212,7 +205,6 @@ Les trois principaux objectifs des propositions de révision présentées par la
 -accroître le stockage et l’échange électronique de données pertinentes relatives à l’identification et au statut du véhicule (y compris son kilométrage) et favoriser la dématérialisation des certificats.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 ## I. LE PAQUET « CONTRÔLE TECHNIQUE » VISE À RENFORCER LES
 
@@ -229,12 +221,10 @@ Au niveau de l’Union européenne, on déplore malheureusement encore 19 800 d�
 Les statistiques sont très variables selon les États membres et la France n’est pas la meilleure élève. En 2024, 3 432 personnes sont décédées sur les routes de France métropolitaine et d’outre-mer, soit une augmentation de 1 % par rapport à 2023, mais une diminution de 1,9 % par rapport à 2019.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Les principales causes des accidents de la route sont la conduite sous l’influence de l’alcool ou de drogues, la distraction au volant (téléphone, télévision, …), les excès de vitesse, ainsi que diverses erreurs humaines.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Le mauvais état ou la mauvaise conception de l’infrastructure (surfaces glissantes, marquages inadéquats et mauvais entretien) en sont également responsables.
 
@@ -259,7 +249,6 @@ D’autres pays s’inspirent ensuite de ces approches : l’Australie, la Nouve
 [^2]: 2 Déclaration de Stockholm effectuée lors de la troisième conférence ministérielle mondiale sur la sécurité routière des 19 et 20 février 2020. 3 Déclaration de La Valette de mars 2017 adoptée par le Conseil sur la sécurité routière lors de sa réunion du 8 juin 2017.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 L’approche Système Sûr prend véritablement forme sur le plan international lorsque l’OCDE et le Forum International des Transports (FIT/ITF) publient en 2008, après deux ans de travaux, le rapport « Zéro tué sur la route, un Système sûr, des cibles ambitieuses », qui synthétise et formalise les principes fondamentaux de cette philosophie.
 
@@ -286,7 +275,6 @@ Les travaux internationaux, consolidés en 20225, structurent aujourd’hui le S
 [^4]: 4 La directive 2019/1936 du Parlement européen et du Conseil du 23 octobre 2019 sur la gestion des infrastructures routières mentionne cette approche dans ses considérants. 5 Un deuxième rapport « Zéro tué et blessés graves sur les routes, mener un changement de paradigme vers un Système Sûr » est publié en 2016 et présente les 4 principes qui sous-tendent une approche de type Système Sûr. En juin 2022, un troisième rapport « le Système Sûr en action » ajoute aux précédents principes celui du management de la sécurité routière et celui de la gestion de l’après-accident.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 B. LE PAQUET « CONTRÔLE TECHNIQUE » COMPLÈTE UTILEMENT LE
 
@@ -313,7 +301,6 @@ Cette nouvelle directive prévoit notamment :
 [^6]: 6 Directive (UE) 2025/2205 du Parlement européen et du Conseil du 22 octobre 2025 relative au permis de conduire, modifiant le règlement (UE) 2018/1724 du Parlement européen et du Conseil et la directive (UE) 2022/2561 du Parlement européen et du Conseil, et abrogeant la directive 2006/126/CE du Parlement européen et du Conseil et le règlement (UE) n° 383/2012 de la Commission. 7 Directive (UE) 2025/2206 du Parlement européen et du Conseil du 22 octobre 2025 modifiant la directive (UE) 2025/2205 en ce qui concerne certaines interdictions de conduire. 8 Directive (UE) 2024/3237 du Parlement européen et du Conseil du 19 décembre 2024 modifiant la directive (UE) 2015/413 facilitant l’échange transfrontalier d’informations concernant les infractions en matière de sécurité routière.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 - de contrôler de façon systématique, par la mise en place d’un examen médical, la santé physique et mentale des conducteurs lors de la délivrance ou du renouvellement des permis9. Toutefois, les États-membres peuvent remplacer cet examen médical par la mise en place de tests d’auto-évaluations et/ou la mise en place d’un système national d’évaluation qui permet de s’assurer qu’une évolution du niveau de santé physique et mentale du conducteur reste compatible avec les minima de la directive.
 
@@ -326,7 +313,6 @@ La nouvelle directive oblige l’État membre dans lequel l’infraction a été
 [^9]: 9 Un arrêté du 28 mars 2022 fixe déjà la liste des affections médicales incompatibles ou compatibles, avec ou sans aménagements ou restrictions pour l’obtention, le renouvellement ou le maintien du permis de conduire ou pouvant donner lieu à la délivrance de permis de conduire de durée de validité limitée. 10 Directive 2006/126/CE du Parlement européen et du Conseil du 20 décembre 2006 relative au permis de conduire. 11 L’interdiction de conduire doit constituer un retrait, une suspension ou une restriction du droit de conduire, du permis de conduire ou de la reconnaissance de la validité du permis de conduire. La décision d’interdiction de conduire ne doit plus être susceptible de recours dans l’État membre de l’infraction. Dans les cas où l’interdiction de conduire est imposée pour une durée déterminée, sa durée doit être d’au moins trois mois. Au moment de la notification, la durée restante de la suspension ou de la restriction à accomplir en vertu de l’interdiction de conduire doit être supérieure à un mois. Enfin, la personne faisant l’objet de l’interdiction de conduire doit être identifiée comme étant le conducteur qui a commis l’infraction entraînant une interdiction de conduire (et non le propriétaire du véhicule).
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 Enfin, la directive 2024/3237 vise à faciliter l’échange transfrontalier d’informations concernant les infractions en matière de sécurité routière et l’exécution des sanctions, lorsque lesdites infractions ont été commises avec un véhicule immatriculé dans un État membre autre que celui où l’infraction a été commise.
 
@@ -341,7 +327,6 @@ Elle impose également aux points de contact nationaux des États membres de coo
 [^12]: 12 Directive (UE) 2015/413 du Parlement européen et du Conseil du 11 mars 2015 facilitant l’échange transfrontalier d’informations concernant les infractions en matière de sécurité routière.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Si les mesures de transposition de la directive relative au permis de conduire sont principalement de nature réglementaire, une proposition de loi, déposée le 18 mars 2025 à l’Assemblée nationale par le député Frédéric Valletoux et plusieurs de ses collègues (n° 1147, 17e législature), vise à renforcer la prévention des accidents de la route en instituant des visites médicales à intervalles réguliers. Cette proposition de loi envisage de conditionner l’obtention du permis de conduire ainsi que son renouvellement, soit tous les 15 ans, à une visite médicale. Cette visite serait effectuée tous les 5 ans lorsque le conducteur est âgé de 70 ans ou plus. Le texte prévoit par ailleurs que l’État, les collectivités territoriales et leurs groupements ainsi que les associations rendent public, sur une plateforme numérique nationale, le recensement des solutions de mobilités adaptées qu’ils proposent aux particuliers afin d’accompagner les personnes déclarées inaptes à la conduite et afin de rendre cette mesure acceptable socialement.
 
@@ -360,7 +345,6 @@ Les centres sont soit des centres indépendants soit des centres affiliés à de
 L’administration centrale définit le cadre réglementaire, assure la surveillance des réseaux de contrôle et anime l’activité de surveillance des centres et des contrôleurs réalisée par les services déconcentrés du ministère de la transition écologique (les directions régionales de l’Environnement, de l’Aménagement et du Logement - DREAL). Des sanctions administratives (suspension temporaire, retrait d’agrément) et pénales peuvent être prises, à l’encontre du centre et/ou du contrôleur, en cas de manquement à la réglementation13.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 L’administration centrale s’appuie sur l’Union technique de l’Automobile, du motocycle et du cycle (UTAC) désignée comme Organisme Technique Central (OTC) par le ministre des transports, lequel assure la collecte et l’analyse des données de contrôle technique remontées par les centres de contrôle et fournit une expertise technique.
 
@@ -387,14 +371,12 @@ Au 31 décembre 2024, les contrôles techniques portent sur 13 fonctions, compre
 [^13]: 13 Par exemple, 17 avertissements ont été adressés aux centres et contrôleurs et dix décisions de suspensions d’agrément ont été prises en région Centre-Val de Loire en 2024. Depuis 2022, sur l’ensemble de la région Pays de la Loire, 14 opérations « coup de poing » ont été menées dans le cadre des comités départementaux anti-fraudes (CODAF) ou dans le cadre de perquisitions. 60 sanctions administratives ont été prononcées dont 9 suspensions de centres de contrôles techniques avec des sanctions allant jusqu’à 16 mois de fermeture administrative.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 Les véhicules de 10 ans et moins représentent 32,98 % des contrôles techniques périodiques pour les véhicules diesel et 48,66 % des contrôles techniques périodiques pour les véhicules essence. L’âge moyen des véhicules diesel est de 13,1 ans et celle des véhicules essence est de 13 ans.
 
 En moyenne, en 2024, la proportion de contrôles non-conformes pour défaillances majeures (S) est de 18,7 % et pour défaillances critiques (R) est de 0,73 % (4,3 millions de véhicules). La proportion de contrôles non-conformes est de 4,7 % pour les véhicules M1 de 4 ans et moins et de 25,43 % pour ceux de plus de 10 ans.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Concernant le contrôle technique des poids lourds, on dénombre 399 centres de contrôle (dont 175 centres non rattachés) employant 852 contrôleurs agréés.
 
@@ -417,7 +399,6 @@ Afin de réduire ces émissions, des règles révisées sur la qualité de l’a
 [^14]: 14 Analyse d’impact accompagnant la proposition de règlement Euro 7 - SWD(2022) 359. 15 Directive (UE) 2024/2881 du Parlement européen et du Conseil du 23 octobre 2024 concernant la qualité de l’air ambiant et un air pur pour l’Europe.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 La proposition de révision proposée répond à ces nouvelles exigences en chargeant, d’une part, la Commission européenne d’établir de nouveaux protocoles de mesures permettant de mesurer efficacement les émissions de particules et les émissions des NOx, et d’autre part de renforcer le contrôle de ces émissions et des émissions sonores, tant lors des contrôles périodiques que lors des contrôles routiers. Ces contrôles renforcés permettront d’identifier les véhicules les plus émetteurs mais aussi les véhicules dont les systèmes de dépollution ont été désactivés
 
@@ -434,7 +415,6 @@ Par ailleurs, un sondage réalisé par l’institut CSA dans le cadre d’une mi
 [^16]: 16 Le Coût social du bruit en France - https://librairie.ademe.fr/mobilite-et-transports/4815-cout-social-du-bruit-en-france.html# 17 Rapport d’information n° 783 (2024-2025) déposé le 25 juin 2025 de MM. Guillaume Chevrollier et Gilbert-Luc Devinaz intitulé : « Prévenir l’exposition au bruit lié aux transports : une politique publique à mettre en musique ».
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ## II. DES OBJECTIFS SOUTENABLES MAIS UNE VIGILANCE QUANT À
 
@@ -453,7 +433,6 @@ La part des motorisations électriques et hybrides rechargeables, elle, est de 2
 Compte tenu de cette tendance, la structure du parc automobile français a fortement évolué. Les voitures diesel, si elles restent prédominantes, représentent désormais moins de la moitié du parc en circulation (48,3 %). Les véhicules hybrides non rechargeables constituent près de 6 % du parc au 1er janvier 2025. Les motorisations électrique, hydrogène, hybride rechargeable et bicarburation essence-GPL correspondent à 5,5 % du parc.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ## Les voitures ayant un classement CRIT’AIR 1
 
@@ -468,7 +447,6 @@ Source : Service des données et études statistiques (SDES) des ministères cha
 Alors que le nombre des véhicules électriques, y compris les véhicules électriques hybrides ne cesse d’augmenter, il n’existe pas de règles harmonisées en matière de contrôle technique des composants haute tension de ces véhicules, avec pour conséquence que les États membres ont élaboré des protocoles de contrôle différents. Pour garantir l’exploitation sûre de ces véhicules tout au long de leur durée de vie utile et éviter des pratiques contradictoires en matière de contrôle dans les États membres, les points pertinents à contrôler devraient faire partie des exigences minimales concernant le contenu et les méthodes de contrôle recommandées.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 De même, les nouveaux véhicules sont dotés de systèmes de sécurité active et de systèmes intelligents d’aide à la conduite (ADAS18) conçus pour éviter les collisions et réduire le nombre de victimes et de blessés graves. En effet, depuis juillet 2022, le règlement (UE) 2019/214419 a imposé sur les nouveaux modèles de véhicules commercialisés (nouvelles homologations) l’équipement progressif d’un certain nombre de dispositifs additionnels de sécurité. Depuis le 7 juillet 2024, c’est l’ensemble de la production automobile commercialisée qui est concerné par ces équipements obligatoires. Les avantages escomptés ne seront toutefois pas atteints si ces systèmes se dégradent au fil du temps ou font l’objet d’altérations. Ces nouveaux systèmes électroniques devraient donc être inclus dans les contrôles périodiques et routiers pour garantir qu’ils produisent les effets bénéfiques escomptés en matière de sécurité.
 
@@ -481,7 +459,6 @@ Les rapporteurs se félicitent de ces ajouts mais restent vigilants sur le fait 
 [^18]: 18 ADAS : sigle pour « Advanced Driver Assistance Systems ». 19 Règlement (UE) 2019/2144 du Parlement européen et du Conseil du 27 novembre 2019 relatif aux prescriptions applicables à la réception par type des véhicules à moteur et de leurs remorques, ainsi que des systèmes, composants et entités techniques distinctes destinés à ces véhicules, en ce qui concerne leur sécurité générale et la protection des occupants des véhicules et des usagers vulnérables de la route, modifiant le règlement (UE) 2018/858 du Parlement européen et du Conseil et abrogeant les règlements (CE) nº 78/2009, (CE) nº 79/2009 et (CE) nº 661/2009 du Parlement européen et du Conseil et les règlements (CE) nº 631/2009, (UE) nº 406/2010, (UE) nº 672/2010, (UE) nº 1003/2010, (UE) nº 1005/2010, (UE) nº 1008/2010, (UE) nº 1009/2010, (UE) nº 19/2011, (UE) nº 109/2011, (UE) nº 458/2011, (UE) nº 65/2012, (UE) nº 130/2012, (UE) nº 347/2012, (UE) nº 351/2012, (UE) nº 1230/2012 et (UE) 2015/166 de la Commission.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 De même, ils soutiennent la demande faite par les contrôleurs techniques que des tests soient réalisés en conditions réelles dès l’homologation des véhicules de façon à adapter leurs centres aux évolutions réalisées par les constructeurs durant les 4 années qui séparent la mise en service du premier contrôle technique20.
 
@@ -502,7 +479,6 @@ La Belgique, qui a mis en place en 2006 le système du Car-Pass, et les Pays-Bas
 [^20]: 20 Les centres de contrôles ont témoigné, lors de leur audition, de cas de véhicules (camping-car) qui ne pouvaient pas être contrôlés dans tous les centres car leurs dimensions spécifiques ne correspondaient pas à celles des bancs de freinage (châssis à voie large).
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 ## Le système Car-Pass mis en place par la Belgique
 
@@ -525,7 +501,6 @@ L’historique du kilométrage devra ensuite être partagé avec les contrôleur
 L’étude d’impact de la Commission estime que l’économie réalisée par la mise en place de ces mesures serait de près de 9,9 milliards d’euros pour les acheteurs de l’Union et de 1,55 milliard pour les seuls acheteurs français.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 Les rapporteurs soutiennent cette proposition qui permettra de réduire de façon importante la fraude sur le marché de l’occasion. Toutefois, ils s’inquiètent de la pertinence, à court terme, d’imposer cette obligation à tous les acteurs. Cela pourrait créer des problèmes d’accréditation, de déploiement d’application ainsi que des charges administratives disproportionnées. Aussi préfèrent-ils que cette obligation se limite, dans un premier temps, aux constructeurs automobiles et aux garages et concessionnaires agréés par ces derniers.
 
@@ -548,7 +523,6 @@ Le paquet présenté propose de compléter cette inclusion par l’obligation, p
 [^21]: 21 Recommandation (UE) 2023/688 de la Commission du 20 mars 2023 relative à la mesure du nombre de particules lors du contrôle technique périodique des véhicules équipés d’un moteur à allumage par compression.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Les rapporteurs soutiennent ces mesures qui visent à réduire les émissions de polluants des véhicules qui nuisent à l’environnement et à la santé publique. Toutefois, si la mise en place de la mesure des particules pour les véhicules diesel ne semble pas poser de problème technique et peut être facilement déployée à un coût raisonnable pour les centres de contrôle (quelques milliers d’euros), le coût semble plus important si des mesures devaient être effectuées de façon obligatoire lors de l’ensemble des contrôles routiers. Par ailleurs, la méthodologie reste encore à définir pour les véhicules à essence.
 
@@ -567,7 +541,6 @@ De même, ils sont naturellement convaincus de la nécessité de supprimer toute
 [^22]: 22 La Commission européenne indique avoir réalisé ces essais dans son laboratoire mais également dans 11 stations de contrôle technique réparties dans 6 États membres, ainsi qu’auprès de 3 entreprises privées.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Les rapporteurs demandent donc que soient développées des méthodologies permettant de mettre en évidence le retrait des filtres à particules (défapage) ou la modification des systèmes de dépollution (vanne EGR23 ou système de réduction catalytique sélective (SCR-urée24)).
 
@@ -586,14 +559,11 @@ La Commission considère que les véhicules plus anciens présentent généralem
 23« Exhaust Gas Recirculation » : vanne permettant de recirculer les gaz d’échappement dans le circuit d’admission. 24Le système SCR nécessite un réservoir d’urée qui doit être réapprovisionné régulièrement. La solution d’urée peut être commercialisée sous les marques AdBlue® ou ClearNOx®.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 ## Tableau des fréquences des contrôles techniques périodiques
 
-## par pays
-
 <!-- tableau id=p033-t106 pages=33 -->
-par pays
+- **Titre** : par pays
 
 | Pays | Fréquence des contrôles (en années) | Pays | Fréquence des contrôles (en années) | Pays | Fréquence des contrôles (en années) |
 | --- | --- | --- | --- | --- | --- |
@@ -606,9 +576,9 @@ par pays
 | › Danemark | 4-2-2-2- | Lituanie | 3-2-2-2- | Suède | 3-2-14 mois |
 | › Espagne | 4-2-2-2-1- | Lettonie | 2-2-1-1- | Slovénie | 4-2-2-1- |
 | › Estonie | 4-2-2-2-1- | Luxembourg | 4-2-1-1- | Slovaquie | 4-2-2-2- |
-<!-- /tableau -->
 
-Source : https://road-safety.transport.ec.europa.eu
+- **Source** : https://road-safety.transport.ec.europa.eu
+<!-- /tableau -->
 
 L’Allemagne, Chypre, le Danemark, la France, la Grèce, la Hongrie, l’Italie, la Lituanie, Malte, la République Tchèque et la Slovaquie, qui représentent les flottes de véhicules les plus importantes de l’Union, appliquent un contrôle bisannuel de leurs véhicules. Ces États membres ne sont pas favorables à ce que l’annualité devienne obligatoire pour les véhicules de plus de 10 ans.
 
@@ -621,7 +591,6 @@ Surtout, les propriétaires des véhicules les plus anciens sont souvent aussi l
 [^25]: 25 Pour les véhicules diesel, la fréquence est de 3-1-1-1-.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 Les rapporteurs s’opposent ainsi à ce que cette mesure devienne obligatoire et préfèrent que soit laissé le choix aux États membres d’appliquer des règles plus contraignantes. Les négociations en cours au Conseil s’orientent dans ce sens.
 
@@ -648,7 +617,6 @@ Dans la mesure où ce contrôle est déjà obligatoire en France, les rapporteur
 [^27]: 27 Décret n° 2023-974 du 23 octobre 2023 modifiant des dispositions du code de la route et du décret n° 2021-1062 du 9 août 2021, relatives à la mise en place du contrôle technique des véhicules motorisés à deux ou trois roues et quadricycles à moteur, et dérogeant temporairement aux articles R. 323-14 et R. 323-18 du code de la route et arrêté du 23 octobre 2023 relatif au contrôle technique des véhicules motorisés à deux ou trois roues et quadricycles à moteur.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 F. LES AUTORITÉS FRANÇAISES PROPOSENT D’INTÉGRER L’EXISTENCE
 
@@ -671,7 +639,6 @@ Bien que cette mesure puisse être prise dans un cadre strictement national, l�
 Les rapporteurs soutiennent pleinement cette proposition des autorités françaises qui répond à un enjeu majeur de sécurité.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Les mesures mises en place pour rappeler les véhicules équipés d’airbags de la
 
@@ -688,7 +655,6 @@ Le ministre des transports, Philippe Tabarot, a, par une lettre de mission du 22
 [^28]: 28 Service à compétence nationale créé en 2020 et rattaché à la direction générale de l’énergie et du climat (DGEC). 29 Stop drive est l’injonction du constructeur de cesser immédiatement de conduire le véhicule jusqu’au remplacement du ou des airbags concernés. 30 Au 30 mai 2025, le nombre de décès aux États-Unis s’élevait à 27 et Honda, qui a probablement été le constructeur le plus touché aux États-Unis, en recensait 20 sur son parc, dont deux en 2023, ce qui montre que les rappels ne sont toujours pas terminés
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 La mission de l’IGEDD a publié son rapport le 29 juillet 2025. Elle y formule plusieurs recommandations :
 
@@ -719,7 +685,6 @@ La directive 2014/47/UE complète la directive 2014/45/UE en exigeant des États
 [^31]: 31 Arrêté du 29 juillet 2025 imposant des mesures restrictives provisoires concernant les véhicules équipés d’airbags Takata et modifiant l’arrêté du 9 avril 2025 imposant des mesures restrictives provisoires concernant les véhicules équipés d’airbags Takata contenant du nitrate d’ammonium en phase stabilisée (PSAN) visés par un rappel constructeur. 32 Si le rendez-vous est dans plus de 15 jours, l’arrêté prévoit une obligation de mise à disposition gratuite, pour les propriétaires de véhicules sous « stop drive », de solutions de mobilité jusqu’au remplacement des airbags concernés (via le prêt d’un véhicule de courtoisie ou de location ou le financement d’un autre moyen de transport équivalent), et des rendez-vous de réparation à domicile ou de remorquage du véhicule jusqu’au centre de réparation.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 Ces contrôles comprennent un contrôle routier initial et, si l’inspecteur le juge nécessaire, un contrôle technique routier plus approfondi. Les points contrôlés lors des contrôles approfondis sont les mêmes que ceux contrôlés lors des contrôles périodiques et peuvent également inclure le contrôle de l’arrimage du chargement. Si une défaillance majeure ou critique est détectée lors d’un contrôle routier, l’État membre dans lequel le contrôle a eu lieu est tenu de le notifier à l’État membre d’immatriculation afin d’assurer la réparation du véhicule dont l’autorisation de circuler a été suspendue.
 
@@ -738,7 +703,6 @@ En matière de pollution, il est procédé à une inspection visuelle et olfacti
 En France, le parc de VUL est composé d’environ 6,5 millions de véhicules. La mesure proposée par la Commission nécessiterait la réalisation de 130 000 contrôles supplémentaires par an, ce qui conduirait à tripler le nombre de ces contrôles sur route. Sans un accroissement conséquent des effectifs et des moyens, une telle disposition risquerait de s’opérer au détriment d’autres activités de contrôle des transports, pour lesquelles ce type d’opérations est pourtant indispensable (réglementation sociale européenne, cabotage, détachement, matières dangereuses, règles d’accès à la profession, …).
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 Les autorités françaises ont proposé de limiter l’extension du champ aux véhicules utilitaires légers compris entre 2,5 et 3,5 tonnes utilisés pour le transport de marchandises à titre commercial. Elles estiment en effet que les enjeux en termes de sécurité et de protection de l’environnement des véhicules utilitaires les plus légers (2,5 tonnes et moins) et de ceux qui ne sont pas utilisés pour des activités commerciales de transport routier sont traités par le système de contrôle technique périodique auquel ils sont déjà soumis.
 
@@ -755,7 +719,6 @@ Les contrôles appelant des appareils technologiques doivent être opérés dans
 Enfin, les rapporteurs, suivant la demande de certains services de l’État, propose que les délais de transposition envisagés soient rallongés au regard de l’ampleur des mesures proposées et des déclinaisons opérationnelles à mettre en œuvre
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 H. LA MISE EN PLACE DE SYSTÈMES DE TÉLÉDÉTECTION ET DE CHASSE
 
@@ -776,7 +739,6 @@ Compte tenu des dispositions déjà applicables en matière de contrôle techniq
 [^33]: 33 Véhicules équipés de détecteurs sonores et de détecteurs qui pourront mesurer la qualité de l’air à la sortie des pots d’échappement des véhicules qu’ils suivent.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 Des tests pilotes ont été menés en France, notamment sur des routes à fort trafic de camions, pour mesurer les émissions de NOx et de particules fines. Une mise à niveau des informations techniques reste nécessaire pour dresser un état des lieux en la matière et définir, le cas échéant les besoins d’analyses complémentaires. De telles investigations n’ont pas été conduites à ce stade au niveau national. Un travail à l’échelle de l’Union européenne des experts nationaux apparaîtrait également pertinent.
 
@@ -803,7 +765,6 @@ Les propositions de révision présentées par la Commission européenne visent 
 [^34]: 34 Cet article a été modifié par l’article 92 de la loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités dite LOM puis par l’article 53 de la loi n° 2022-217 du 21 février 2022 dite loi 3DS.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 Selon le texte proposé, les États membres devront ainsi veiller à ce que ces certificats soient délivrés sous la forme d’attestations électroniques d’attributs aux portefeuilles européens d’identité numérique conformément au règlement (UE) nº 910/201438.
 
@@ -822,7 +783,6 @@ Les rapporteurs prennent acte de cette proposition. Ils demandent toutefois que 
 [^35]: 35 Paris (2 sites : rue Cardinet dans le 17e et rue d’Avron dans le 20e), Rueil-Malmaison, Villeneuve-le-Roi, Communauté de communes de la Haute Vallée de Chevreuse, Bron, Nice, Toulouse. 36 Décret n° 2022-1 du 3 janvier 2022 fixant, en application du cinquième alinéa de l’article L. 130-9 du code de la route, la procédure d’expérimentation de la constatation des niveaux d’émissions sonores des véhicules en mouvement par des appareils de contrôle automatique fixes et mobiles et modifiant le code de la route. 37 Proposition de loi n° 887 (2024-2025) de M. Guillaume CHEVROLLIER, déposé au Sénat le 9 septembre 2025. 38 Règlement (UE) nº 910/2014 du Parlement européen et du Conseil du 23 juillet 2014 sur l’identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE. 39 Règlement d’exécution (UE) 2016/480 de la Commission du 1er avril 2016 établissant des règles communes concernant l’interconnexion des registres électroniques nationaux relatifs aux entreprises de transport routier et abrogeant le règlement (UE) nº 1213/2010.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 Ainsi, l’accès des autres États membres aux données sensibles contenues dans les registres nationaux doit être aussi limité que possible, notamment dans un souci de respect de la protection des données personnelles.
 
@@ -847,7 +807,6 @@ En effet, l’arrêt de la CJUE du 24 janvier 2019 (affaire C-326/17) considère
 Cet arrêt impose ainsi une ré-immatriculation, sans réception complémentaire, des véhicules d’occasion, même si la réception de ces derniers n’est pas reconnue dans l’État membre de ré-immatriculation et sans possibilité de faire corriger des manquements réglementaires constatés et parfois graves.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 Les autorités françaises ont recensé de nombreux cas de véhicules importés qui obtiennent une homologation dans d’autres États membres alors qu’elle aurait été rejetée en France.
 
@@ -862,7 +821,6 @@ Le Conseil Transports, télécommunications et énergie (TTE) devrait arrêter s
 À l’issue de la présentation des rapporteurs, la commission des affaires européennes a adopté l’avis politique figurant dans le rapport.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 # AVIS POLITIQUE SUR LA PROPOSITION DE DIRECTIVE DU
 
@@ -911,7 +869,6 @@ documents d’immatriculation des véhicules,
 du 23 juillet 2014 sur l’identification électronique et les services de confiance pour les transactions électroniques au sein du marché intérieur et abrogeant la directive 1999/93/CE,
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 (9) Vu le règlement (UE) 2016/679 du Parlement européen et du Conseil
 
@@ -942,7 +899,6 @@ du 14 décembre 2022 établissant le programme d’action pour la décennie num�
 du 13 décembre 2023 concernant des règles harmonisées portant sur l’équité de l’accès aux données et de l’utilisation des données et modifiant le règlement (UE) 2017/2394 et la directive (UE) 2020/1828 (règlement sur les données),
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 (16) Vu le règlement (UE) 2024/1257 du Parlement européen et du Conseil
 
@@ -985,7 +941,6 @@ politique de l’UE en matière de sécurité routière pour la décennie d’ac
 véhicules lourds pour 2024, publiés par l’Union Technique de l’Automobile, du motocycle et du Cycle - Organisme Technique Central (UTAC-OTC), publiés le 4 février 2025,
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 (26) Vu le rapport d’information du Sénat n° 783 (2024-2025), intitulé
 
@@ -1036,7 +991,6 @@ coûte près de 10 milliards d’euros aux acheteurs de véhicules européens,
 des émissions nocives de polluants atmosphériques, en particulier de NOx et de particules fines,
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 (38) Considérant que le transport routier contribue à une part importante
 
@@ -1079,7 +1033,6 @@ automobiles de participer activement à l’amélioration du contrôle technique
 approuve dans ce cadre, sous réserve que le champ de l’obligation soit limité, dans un premier temps, aux constructeurs automobiles ainsi qu’aux garages et concessionnaires agréés par ces derniers, la proposition formulée par la Commission européenne exigeant qu’ils transmettent gratuitement tous les relevés kilométriques dont ils disposent, notamment les données des véhicules connectés ; demande donc, dans une logique de subsidiarité, que les États membres disposent d’une marge de manœuvre en la matière leur permettant de décider, s’ils le souhaitent, des mesures plus contraignantes ;
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 (48) Encourage la mise en place de mesures visant à réduire les émissions
 
@@ -1118,7 +1071,6 @@ parc des VUL, en raison notamment de l’accroissement considérable des effecti
 des VUL, ces contrôles devant correspondre au moins à 10 % des contrôles à effectuer pour les véhicules lourds ;
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 (57) Demande qu’une attention particulière soit portée à la faisabilité
 
@@ -1141,7 +1093,6 @@ soit conditionnée à la reconnaissance des conditions d’homologation des véh
 regard de l’ampleur des mesures proposées à mettre en œuvre.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 # EXAMEN EN COMMISSION
 
@@ -1164,7 +1115,6 @@ La deuxième directive concerne le contrôle routier des véhicules, c’est-à-
 La troisième directive, enfin, porte sur les documents d’immatriculation des véhicules.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 Plus de dix ans après sa mise en œuvre, une révision de ce paquet « contrôle technique » est devenue indispensable. En effet, depuis 2014, la structure du parc de véhicules a fortement évolué et les véhicules sont dotés, pour beaucoup, de nouveaux systèmes de sécurité active ou de systèmes intelligents d’aide à la conduite. Les exigences minimales fixées par la directive actuelle sur les contrôles périodiques ne tiennent pas compte de ces évolutions. Il est donc nécessaire d’actualiser les protocoles pour garantir la conformité et l’entretien des véhicules électriques et hybrides notamment, mais aussi pour surveiller les nouvelles technologies embarquées.
 
@@ -1175,7 +1125,6 @@ Outre l’amélioration de la qualité et de l’objectivité de ces contrôles,
 Ce paquet « contrôle technique » est l’une des pièces essentielles du plan d’action de l’Union visant à améliorer, d’une part, la sécurité routière et, d’autre part, la lutte contre les émissions de polluants et les émissions sonores. Concernant la sécurité routière, nous déplorons, hélas, toujours près de 20 000 décès sur les routes de l’Union européenne en 2024. En France, 3 432 personnes sont décédées. Ce nombre ne baisse plus, puisqu’il est en augmentation de 1 % depuis 2023. Les principales causes des accidents de la route sont la conduite sous l’influence de l’alcool ou de drogues, la distraction au volant due au téléphone, aux SMS, aux écrans, voire à la télévision pour certains poids lourds, les excès de vitesse, bien sûr, ainsi que diverses erreurs humaines. Le mauvais état ou la mauvaise conception de l’infrastructure – surface glissante, marquage inadéquat, mauvais entretien – en sont également responsables. L’amélioration des dispositifs de sécurité des véhicules et la mise en place des contrôles périodiques et routiers en bord de route ont conduit à ce que les défaillances des véhicules ne constituent plus qu’une faible part des accidents. Elles en demeurent toutefois un facteur contributif, et une part de ces défaillances reste évitable via un contrôle efficace et effectif.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 S’inscrivant dans la poursuite de l’objectif de réduire de 50 % le nombre de tués et de blessés graves sur les routes entre 2020 et 2030, la Commission européenne estime que les différentes mesures proposées pourraient permettre de sauver quelque 7 000 vies et d’éviter quelque 65 000 blessés graves entre 2026 et 2050. Ces nouvelles dispositions viennent utilement compléter les mesures du paquet « permis de conduire » qui vient d’être adopté. Notre rapport sera d’ailleurs complété pour en présenter les principaux points.
 
@@ -1188,7 +1137,6 @@ Pour toutes ces raisons, nous soutenons pleinement les objectifs que cherche à 
 La première mesure proposée concerne l’adaptation nécessaire du contrôle technique aux nouveaux véhicules et à leur technologie embarquée. En effet, comme je l’ai indiqué précédemment, la structure du parc automobile a fortement évolué. En 2024, le diesel thermique ne représente plus que 7,2 % des achats de véhicules neufs. La motorisation hybride non rechargeable à essence progresse nettement et devient la motorisation dominante, représentant 33,4 % des ventes. La part des motorisations électriques et hybrides rechargeables représente, elle, 25,2 % des ventes. De même, depuis 2024, en application de la réglementation européenne, tous les nouveaux véhicules sont dotés de systèmes de sécurité active et de systèmes intelligents d’aide à la conduite, les ADAS, systèmes conçus pour éviter les collisions et réduire le nombre de victimes et de blessés graves.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 Pour répondre à cette double évolution, la Commission européenne propose de modifier les annexes des directives pour y inclure de nouveaux éléments à contrôler pour les véhicules électriques à batterie et les véhicules hybrides. Nous nous félicitons de ces ajouts, mais nous restons vigilants sur le fait que les nouvelles méthodologies définies puissent être facilement déployées auprès de l’ensemble des centres de contrôle technique et que les investissements nécessaires restent proportionnés aux objectifs visés. L’extension du nombre de nouveaux points de contrôle – près de 600 – pourrait ainsi être peut-être moins ambitieuse et le choix de ces points, être repriorisé.
 
@@ -1199,7 +1147,6 @@ Afin de lutter contre la fraude au compteur kilométrique et en s’inspirant de
 L’étude d’impact de la Commission estime que l’économie réalisée par la mise en place de ces mesures serait de près de 9,9 milliards d’euros pour les acheteurs de l’Union et de 1,55 milliard d’euros pour les seuls acheteurs français. En effet, elle estime le taux de fraude kilométrique en France à 3,7 % sur le marché national de l’occasion et à 10,4 % pour les achats transfrontaliers, ce qui représente près de 760 000 véhicules. Des véhicules qui coûtent donc plus cher à ceux qui en font l’acquisition du fait d’un kilométrage truqué. La triche est, en moyenne, de l’ordre de 30 000 kilomètres. Nous soutenons donc cette proposition, qui permettra de réduire de façon importante la fraude sur le marché de l’occasion. Toutefois, nous nous inquiétons de la pertinence d’imposer, dès à présent, cette obligation à tous les acteurs. Cela pourrait créer des charges administratives et de mise en place disproportionnées. Aussi préférons-nous que cette obligation se limite, dans un premier temps, aux constructeurs automobiles ainsi qu’aux garages et concessionnaires agréés par ces derniers.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 Mme Pascale Gruny, rapporteur – Jacques Fernique l’a dit tout à l’heure, nous avons été particulièrement vigilants concernant l’impact social et la soutenabilité économique des mesures proposées. L’un des enjeux majeurs des textes présentés par la Commission européenne concerne les véhicules les plus anciens, qui présentent le plus de défauts et sont donc davantage impliqués dans des collisions. La Commission européenne estime qu’un contrôle annuel des voitures et véhicules utilitaires légers de plus de dix ans pourrait largement contribuer à réduire le nombre de collisions et les émissions nocives.
 
@@ -1214,14 +1161,12 @@ Nous nous opposons ainsi à ce que cette mesure devienne obligatoire et préfér
 Le transport routier contribue à une part importante des émissions nocives de polluants atmosphériques, en particulier de NOx et de particules fines, comme l’indiquait Jacques Fernique. Or, les méthodes de contrôle actuelles pour les émissions à l’échappement ne sont pas adaptées. Ces méthodes ne permettent pas de détecter les véhicules diesel équipés de filtres à particules défectueux ou d’un catalyseur manipulé qui produisent des émissions élevées de particules et de NOx. La Commission propose donc d’imposer la mesure du nombre de particules et des émissions de NOx lors des contrôles techniques et des contrôles routiers. Nous soutenons ces mesures qui visent à réduire les émissions de polluants des véhicules, qui nuisent à l’environnement et, bien sûr, à la santé publique. Toutefois, les méthodologies de mesure ne sont pas encore bien établies.
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 Hormis la mesure des particules fines pour les véhicules diesel, les mesures de NOx sont toujours l’objet de débats. En effet, le protocole de mesure proposé par la Commission européenne doit être effectué avec un moteur chaud, ce qui semble incompatible avec les modalités actuelles de déroulement d’un contrôle technique ou nécessite des investissements disproportionnés. C’est pourquoi nous engageons la Commission européenne et les experts nationaux à poursuivre leurs travaux afin de trouver une méthodologie à la fois scientifiquement établie, mais opérationnellement et économiquement acceptable. Pour compléter le contrôle périodique de l’émission de polluants, la Commission européenne propose de soumettre les véhicules utilitaires légers à un contrôle annuel de leurs émissions un an après la date de première immatriculation. Nous nous interrogeons sur la pertinence et l’acceptabilité sociale d’un tel contrôle dès la première année. En revanche, nous sommes convaincus de la nécessité de supprimer toute velléité de manipuler le système de dépollution de son véhicule pour éviter une opération de maintenance ou pour améliorer à court terme ses performances. Nous demandons donc que soient développées des méthodologies permettant de mettre en évidence le retrait des filtres à particules ou la modification des systèmes de dépollution. Concernant les deux-roues, la Commission européenne propose de rendre le contrôle obligatoire. Ce contrôle obligatoire, vous le savez tous, car il y a eu beaucoup de débats à ce sujet, est déjà mis en place en France. Nous demandons cependant que la proposition de révision laisse des marges de manœuvre suffisantes aux États membres pour transposer cette obligation. Évitons de rouvrir ce dossier qui a été particulièrement complexe. En réaction aux accidents liés à la dégradation accélérée des airbags Takata, qui a causé le décès de 18 personnes et fait 26 blessés graves, et suivant une des recommandations du rapport d’une mission d’inspection, les autorités françaises ont proposé que la directive offre la possibilité, pour les États membres qui le souhaitent, de prévoir dans leur droit national des dispositions permettant d’utiliser les opérations de contrôle technique afin de faciliter les opérations de rappel des véhicules présentant des risques de sécurité graves. Cette mesure pourrait être prise dans un cadre strictement national. Toutefois, l’inscription de cette possibilité en droit européen permettrait de sécuriser juridiquement l’ensemble de la procédure. Nous soutenons donc pleinement cette position des autorités françaises qui répond à un enjeu de sécurité majeur.
 
 La Commission européenne a par ailleurs proposé plusieurs modifications de la directive sur le contrôle routier. Elle fixe un pourcentage national de contrôle des poids lourds équivalent à 5 % du nombre de véhicules de cette catégorie, alors qu’actuellement, il ne s’agit que d’un objectif européen.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 Elle fixe également un objectif de 2 % pour les véhicules utilitaires légers, qui étaient jusque-là exclus du champ de la directive. Nous le jugeons disproportionné, puisqu’il conduirait à un accroissement conséquent des effectifs et des moyens dans un contexte budgétaire déjà très contraint. Cela conduirait en effet à passer de 65 000 à 195 000 contrôles routiers. Nous soutenons ainsi la position de compromis qui semble se dessiner au Conseil pour demander que les contrôles sur route des véhicules de la catégorie N1 correspondent au moins à 10 % des contrôles à effectuer pour les véhicules lourds.
 
@@ -1236,7 +1181,6 @@ Concernant la dématérialisation des certificats, nous encourageons cette mesur
 Concernant l’échange d’informations, nous prenons acte de la proposition de la Commission d’utiliser la plateforme Move-Hub pour faciliter les transferts de données. Toutefois, nous demandons que la mise en place de ce système d’échange ne conduise pas à des doublons et à des charges administratives inutiles et que seules les données strictement nécessaires à l’objectif recherché soient transmises et échangées.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 Concernant la reconnaissance mutuelle des dispositifs nationaux, nous prenons acte de la mesure visant à ouvrir la possibilité aux propriétaires ou détenteurs de voitures particulières de procéder à un contrôle technique périodique dans un État membre autre que celui d’immatriculation. Dans ce cas, le certificat de contrôle technique délivré aura seulement une durée de validité de six mois.
 
@@ -1251,7 +1195,6 @@ J’appelle également votre attention sur l’inspection des centres de contrô
 M. Jacques Fernique, rapporteur. – Quelques remarques sur les enjeux importants de cette révision. Il y a, effectivement, l’obligation du contrôle technique annuel pour les véhicules anciens de plus de dix ans. Sur ce point, les positions convergent entre les États et la situation évolue dans le bon sens.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 Sur la question de la pollution atmosphérique, si les contrôles techniques ont évolué depuis leur création en 1992, on ne peut que constater que les dispositifs de mesure en France sont vieillissants et inadaptés. Ils peuvent détecter ce que l’on appelle les « fumées noires », mais ne peuvent pas faire une mesure précise du dioxyde d’azote et des particules fines. Il faut savoir que, même avec la fin de la commercialisation des véhicules thermiques neufs à l’échéance de 2035, nous aurons encore pendant trente à quarante ans des véhicules thermiques en circulation via le marché de l’occasion. Il est donc important que la mesure de la pollution puisse entrer dans les protocoles des contrôles techniques de façon moderne et adaptée. Sur ce point, l’idée est de donner délégation à la Commission européenne pour travailler sur des protocoles fiables et praticables, en s’appuyant sur les pays européens qui sont les plus avancés dans ce domaine.
 
@@ -1264,7 +1207,6 @@ Elle approuve également à l’unanimité le rapport d’information et sa publ
 ## M. Jean-François Rapin, président. – Je vous remercie.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -1319,7 +1261,6 @@ o M. Florent MORETTI, conseiller Transports terrestres et
 Intermodalité.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES
 

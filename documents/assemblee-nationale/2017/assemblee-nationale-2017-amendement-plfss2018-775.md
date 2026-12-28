@@ -54,7 +54,7 @@ b) Le II est ainsi rédigé ;
 « II. – Le tarif de la contribution mentionnée au I est le suivant :
 
 <!-- tableau id=p001-t592 pages=1 -->
-«
+- **Titre** : «
 
 | Quantité de sucre en kg de sucres ajoutés par hL de boisson | Tarif applicable en euros par hL de boisson |
 | --- | --- |

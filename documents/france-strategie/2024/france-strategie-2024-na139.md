@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Sources : SDES, RSVERO ; ASP pour les bonus décidés -->
 
 # Le soutien au développement des véhicules électriques est-il adapté ?
 
@@ -90,7 +89,6 @@ Lecture : en 2023, 47,5 % des achats de voitures particulières neuves étaient 
 
 <!-- p. 2 -->
 <!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
-<!-- pied-page: 2 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 # INTRODUCTION
 
@@ -155,7 +153,6 @@ https://www.notre-environnement.gouv.fr/donnees-et-ressources/ressources/publica
 https://www.notre-environnement.gouv.fr/donnees-et-ressources/ressources/publications/article/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990
 
 <!-- p. 3 -->
-<!-- pied-page: www.strategie.gouv.fr FRANCE STRATÉGIE 3 -->
 
 LES DISPOSITIFS DE SOUTIEN PUBLIC JOUENT UN RÔLE DÉTERMINANT POUR ACCOMPAGNER LES MÉNAGES DANS LA TRANSITION VERS LA MOBILITÉ ÉLECTRIQUE
 
@@ -245,7 +242,6 @@ https://www.primealaconversion.gouv.fr/dboneco/accueil/media/documents/PAC_VP.pd
 
 <!-- p. 4 -->
 <!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
-<!-- pied-page: 4 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 en compte l’empreinte carbone liée à la production des véhicules électriques a mené à l’introduction d’un score environnemental15 depuis début 2024, conduisant à exclure les véhicules dont les principales composantes (batteries) sont produites en dehors de l’Europe16. Si une condition de poids est également appliquée depuis début 2023 (à 2,4 tonnes), celle-ci demeure symbolique car le prix élevé des véhicules de ce type les exclut de facto du dispositif.
 
@@ -263,10 +259,8 @@ On peut étudier à partir de cas-types comment la rentabi-lité du choix d’un
 
 Décomposer l’ensemble des coûts liés à l’acquisition et à l’usage d’un véhicule et comparer entre les motorisations selon la gamme du véhicule et la catégorie des ménages fait apparaître un nécessaire arbitrage, lors de l’achat d’un véhicule électrique, entre surcoût à l’investissement et gains à l’usage. Les hypothèses de calcul formulées pour cet exercice, réalisé à partir de cas-types de véhicules, ainsi que les terminologies employées pour catégoriser les ménages sont résumées dans l’Encadré 1 page 6.
 
-### Tableau 1 − Bonus décidés pour des voitures particulières depuis 2018
-
 <!-- tableau id=p004-t566 pages=4 -->
-Tableau 1 − Bonus décidés pour des voitures particulières depuis 2018
+- **Titre** : Tableau 1 − Bonus décidés pour des voitures particulières depuis 2018
 
 |  | 2018 | 2019 | 2020 › Personnes physiques | 2021 › Personnes physiques | 2022 | 2023* | T1 2024* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -277,10 +271,10 @@ Tableau 1 − Bonus décidés pour des voitures particulières depuis 2018
 |  |  |  | Personnes morales |  |  |  |  |
 | Total | 14 548 | 15 099 | 33 858 | 86 800 | 82 622 | 71 644 | 6 000 |
 
+- **Note** : avant 2023, le bonus était également attribué aux voitures hybrides rechargeables.
+
 *Données provisoires liées à l’application de périodes transitoires, et aux délais de livraison des véhicules, dépôt des demandes et instruction par l’ASP. À noter que l’octroi de bonus pour les personnes morales et les véhicules d’occasion a pris fin à la suite du décret du 12 février 2024.
 <!-- /tableau -->
-
-Note : avant 2023, le bonus était également attribué aux voitures hybrides rechargeables.
 
 ##### Source : données ASP, éléments transmis par la DGEC
 
@@ -289,7 +283,6 @@ Note : avant 2023, le bonus était également attribué aux voitures hybrides re
 https://www.unwater.org/publications/un-world-water-development-report-2009
 
 <!-- p. 5 -->
-<!-- pied-page: www.strategie.gouv.fr FRANCE STRATÉGIE 5 -->
 
 ### Graphique 3 − Décomposition des achats de véhicules neufs en 2023, par statut et par motorisation
 
@@ -349,7 +342,6 @@ https://www.eea.europa.eu/data-and-maps/figures/water-exploitation-index-plus-we
 
 <!-- p. 6 -->
 <!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
-<!-- pied-page: 6 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 ### Encadré 1 — Arbitrages des ménages pour l’acquisition d’un véhicule électrique : présentation des cas-types et principales hypothèses de calcul
 
@@ -404,23 +396,19 @@ https://www.insee.fr/fr/statistiques/serie/010596132 https://www.helowatt.fr/con
 #### http://www.geoprodig.cnrs.fr/items/show/62720 https://www.ined.fr/fichier/s_rubrique/33681/610.fr.web.fr.pdf
 
 <!-- p. 7 -->
-<!-- pied-page: www.strategie.gouv.fr FRANCE STRATÉGIE 7 -->
-
-### Graphique 4 − Surcoûts (à droite) et économies (à gauche) associés à l’achat d’une voiture neuve du segment B par type de ménage, compte tenu des aides en vigueur en 2024 (hors ZFE)
 
 <!-- tableau id=p007-t110 pages=7 -->
-Graphique 4 − Surcoûts (à droite) et économies (à gauche) associés à l’achat d’une voiture neuve du segment B par type de ménage, compte tenu des aides en vigueur en 2024 (hors ZFE)
+- **Titre** : Graphique 4 − Surcoûts (à droite) et économies (à gauche) associés à l’achat d’une voiture neuve du segment B par type de ménage, compte tenu des aides en vigueur en 2024 (hors ZFE)
 
 | Surcoût et économies d’une citadine électrique vs thermique, hors aides Surcoût net des aides et économies - Ménage supérieur Ménage intermédiaire | -3 000 € -1 190 €/an |  |  | \+16 200 +11 800 € +10 300 € | \+16 200 +11 800 € +10 300 € | \+16 200 +11 800 € +10 300 € | \+16 200 +11 800 € +10 300 € | € |  | 4 400 € 5 900 € |  | Surcoût à l'investissement Effet des aides et du malus Différentiel de prix de revente au bout |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ménage modeste |  |  |  | \+7 300 |  | € |  |  | 8 900 € |  |  | de dix ans Économies annuelles |
 | Ménage très modeste / Modeste « gros rouleur » |  |  |  | \+3 900 € |  |  | 12 400 € |  |  |  |  | à l’usage |
 | › -10 000 € | -5 000 | €- | 0 | € | 5 000 € |  | 10 000 € |  |  |  | 15 000 € 20 000 € |  |
+
+- **Note** : les montants en euros ne sont pas actualisés. Sans déduction des aides, le prix d’acquisition du modèle de citadine électrique retenu est de 35 000 euros (auquel on ajoute 1 200 euros d’installation de borne de recharge à domicile), celui du modèle thermique de 20 000 euros. Les aides perçues varient selon le type de ménage : le bonus écologique (4 000 euros pour les ménages intermédiaires et supérieurs, 7 000 euros sinon) et la PAC (1 500 euros pour les intermédiaires et modestes, 5 000 euros pour les très modestes et aucune pour les autres). On y ajoute, pour tous les ménages, l’aide à l’installation d’une borne de recharge (300 euros39), et le malus sur les émissions de CO2 du modèle thermique (100 euros pour le modèle retenu), qui contribue à réduire davantage le surcoût. Le montant des économies annuelles à l’usage ainsi que le gain à la revente entre électrique et thermique ne sont pas actualisés, et sont équivalents quel que soit le type de ménage, car les aides n’interviennent que sur l’investissement initial.
+- **Lecture** : le surcoût d’investissement hors aides du cas-type « segment B électrique » par rapport au cas-type « segment B thermique » est de 16 200 euros (dont 1 000 euros pour l’installation d’une borne de recharge à domicile). Net des aides, le surcoût est rabaissé de 3 900 à 11 800 euros selon le type de ménage. Le gain à la revente au bout de dix ans par rapport à une citadine thermique est de 3 000 euros. À l’usage, une citadine électrique permet d’économiser près de 1 200 euros par an par rapport à une citadine thermique.
 <!-- /tableau -->
-
-Note : les montants en euros ne sont pas actualisés. Sans déduction des aides, le prix d’acquisition du modèle de citadine électrique retenu est de 35 000 euros (auquel on ajoute 1 200 euros d’installation de borne de recharge à domicile), celui du modèle thermique de 20 000 euros. Les aides perçues varient selon le type de ménage : le bonus écologique (4 000 euros pour les ménages intermédiaires et supérieurs, 7 000 euros sinon) et la PAC (1 500 euros pour les intermédiaires et modestes, 5 000 euros pour les très modestes et aucune pour les autres). On y ajoute, pour tous les ménages, l’aide à l’installation d’une borne de recharge (300 euros39), et le malus sur les émissions de CO2 du modèle thermique (100 euros pour le modèle retenu), qui contribue à réduire davantage le surcoût. Le montant des économies annuelles à l’usage ainsi que le gain à la revente entre électrique et thermique ne sont pas actualisés, et sont équivalents quel que soit le type de ménage, car les aides n’interviennent que sur l’investissement initial.
-
-Lecture : le surcoût d’investissement hors aides du cas-type « segment B électrique » par rapport au cas-type « segment B thermique » est de 16 200 euros (dont 1 000 euros pour l’installation d’une borne de recharge à domicile). Net des aides, le surcoût est rabaissé de 3 900 à 11 800 euros selon le type de ménage. Le gain à la revente au bout de dix ans par rapport à une citadine thermique est de 3 000 euros. À l’usage, une citadine électrique permet d’économiser près de 1 200 euros par an par rapport à une citadine thermique.
 
 ##### Source : hypothèses et calculs France Stratégie, sur la base des modèles de véhicules suivants : Peugeot e-208, Renault Clio
 
@@ -453,10 +441,8 @@ https://www.lemonde.fr/economie/article/2023/12/10/les-kei-cars-japonaises-aveni
 
 Malgré un marché qui reste à développer, que peut-on dire de la rentabilité actuelle des véhicules électriques sur le marché de l’occasion par rapport aux modèles thermiques ? Les gains à l’usage restent significatifs entre une citadine électrique et une citadine thermique équivalente (plus de 800 euros par an), et le surcoût à l’achat pour l’électrique, bien que toujours présent, est limité (2 500 euros) (Graphique 5). Relativement à un véhicule plus ancien et polluant (Crit’air 3), le surcoût est nettement plus important que ce soit pour un véhi-cule Crit’air 1 (11 000 euros) ou électrique (13 500 euros). Ce qui peut expliquer en partie pourquoi les véhicules anciens représentent encore une part importante des ventes.
 
-### Graphique 5 − Surcoût à l’achat et gains à l’usage entre une citadine électrique, une citadine Crit’air 1 équivalente et une citadine Crit’air 3 ancienne
-
 <!-- tableau id=p008-t233 pages=8 -->
-Graphique 5 − Surcoût à l’achat et gains à l’usage entre une citadine électrique, une citadine Crit’air 1 équivalente et une citadine Crit’air 3 ancienne
+- **Titre** : Graphique 5 − Surcoût à l’achat et gains à l’usage entre une citadine électrique, une citadine Crit’air 1 équivalente et une citadine Crit’air 3 ancienne
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -525,7 +511,6 @@ https://www.rte-france.com/actualites/bilan-electrique-2022
 
 <!-- p. 10 -->
 <!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
-<!-- pied-page: 10 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 ### Encadré 3 — SUV : cas-types, ménages supérieurs
 
@@ -533,10 +518,8 @@ Un SUV-C éligible au bonus est par exemple rentabilisé grâce aux gains à l�
 
 ### En comparant deux modèles SUV plus haut de gamme de SUV-D, c’est principalement le montant du malus sur les émis-sions pour la version thermique qui rend la version électrique significativement plus rentable dès l’achat (Tableau 2).
 
-### Tableau 2 − Cas-types de SUV électrique et thermique
-
 <!-- tableau id=p010-t211 pages=10 -->
-Tableau 2 − Cas-types de SUV électrique et thermique
+- **Titre** : Tableau 2 − Cas-types de SUV électrique et thermique
 
 | € | (1) SUV-C électrique › [45 000 - 47 000] € › 2,1 t | (2) SUV-D électrique › [45 000 - 71 000] € › [2 - 2,2] t | (3) SUV-C essence › [35 000 - 40 000] € › 1,4 t | (4) SUV-D essence › [62 000 - 70 000] € › 1,8 t |
 | --- | --- | --- | --- | --- |
@@ -569,7 +552,6 @@ De même, le Royaume-Uni a fini l’année 2023 avec 17 % de part de marché des
 https://www.bretagne-environnement.fr/sites/default/files/notices_documentaires/files/datalab_essentiel_332_irrigation_fev2024.pdf https://www.dumas.ccsd.cnrs.fr/dumas-04079587v1
 
 <!-- p. 11 -->
-<!-- pied-page: www.strategie.gouv.fr FRANCE STRATÉGIE 11 -->
 
 ### Graphique 6 − Part des véhicules électriques, hybrides rechargeables et thermiques dans les ventes de véhicules particuliers neufs en France, 2011-2024
 
@@ -687,7 +669,6 @@ Lecture : en 2023, la part des véhicules électriques parmi les nouvelles immat
 
 <!-- p. 12 -->
 <!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
-<!-- pied-page: 12 www.strategie.gouv.fr FRANCE STRATÉGIE -->
 
 En 2024, plusieurs pays ont mis fin aux subventions pour soutenir l’achat de véhicules propres — c’est notamment le cas de l’Allemagne, de la Croatie et de la Finlande —, quand d’autres, comme la Roumanie ou l’Espagne, les ont diminuées.
 
@@ -826,7 +807,6 @@ https://www.ipp.eu/wp-content/uploads/2024/01/vp_rapport_final-3.pdf
 https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/fs-2024-rapport-france_relance_volume_i_0.pdf
 
 <!-- p. 13 -->
-<!-- pied-page: www.strategie.gouv.fr FRANCE STRATÉGIE 13 -->
 
 ### Graphique 9 − Moyenne annuelle des émissions de CO2 des voitures individuelles neuves dans les pays européens
 
@@ -908,10 +888,8 @@ Après être restée stable entre 2015 et 2018, l’intensité moyenne des émis
 
 La part de marché des véhicules électriques, quant à elle, a crû de 1,9 % en 2019 à 9,8 % en 2021 (colonne 4). Elle aurait augmenté en l’absence de bonus-malus de 1 % à 5,8 % (colonne 5). Le bonus-malus aurait donc contribué à accroître la part des véhicules électriques à hauteur de 0,9 point en 2019 et de 3,9 points en 2021 (colonne 6). Autrement dit, le système de bonus-malus aurait contribué à 40 % de la progression de la part de marché des véhicules électriques dans le marché du neuf de 2019 à 2021.
 
-### Tableau 3 − Évolution des variables d’intérêt en France avec et sans bonus−malus
-
 <!-- tableau id=p013-t472 pages=13 -->
-Tableau 3 − Évolution des variables d’intérêt en France avec et sans bonus−malus
+- **Titre** : Tableau 3 − Évolution des variables d’intérêt en France avec et sans bonus−malus
 
 | Année | (1) › CO2 (g/km NEDC) › Série observée | (2) › CO2 (g/km NEDC) › Situation sans bon./mal.* | (3) › CO2 (g/km NEDC) › Δ en % | (4) (5) (6) › Part des ventes de véhicules électriques (%) › Situation Série sans observée bon./mal. * | (4) (5) (6) › Part des ventes de véhicules électriques (%) › Δ en ppc** |
 | --- | --- | --- | --- | --- | --- |
@@ -923,12 +901,12 @@ Tableau 3 − Évolution des variables d’intérêt en France avec et sans bonu
 | 2020 | 96 | 104 | -7,5 | 6,7 3,6 | 3,1 |
 | 2021 | 88 | 98 | -12,1 | 9,8 5,8 | 3,9 |
 
+- **Lecture** : pour chaque variable d’intérêt retenue (émissions de CO2, part des ventes électriques et part de la localisation française), l’écart entre la valeur observée sur la période 2015-2021 et la série contrefactuelle, c’est-à-dire en l’absence de dispositifs d’aides.
+
 *La situation sans bonus/malus correspond à la série contrefactuelle dans laquelle il n’y aurait pas de dispositif d’aides.
 
 **ppc : point de pourcentage.
 <!-- /tableau -->
-
-Lecture : pour chaque variable d’intérêt retenue (émissions de CO2, part des ventes électriques et part de la localisation française), l’écart entre la valeur observée sur la période 2015-2021 et la série contrefactuelle, c’est-à-dire en l’absence de dispositifs d’aides.
 
 ##### Source : IPP
 
@@ -936,12 +914,9 @@ Lecture : pour chaque variable d’intérêt retenue (émissions de CO2, part de
 
 <!-- p. 14 -->
 <!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
-<!-- pied-page: 14 www.strategie.gouv.fr FRANCE STRATÉGIE -->
-
-### Tableau 4 − Exercice contrefactuel : le malus à 0 en France mais le bonus est conservé en l’état
 
 <!-- tableau id=p014-t110 pages=14 -->
-Tableau 4 − Exercice contrefactuel : le malus à 0 en France mais le bonus est conservé en l’état
+- **Titre** : Tableau 4 − Exercice contrefactuel : le malus à 0 en France mais le bonus est conservé en l’état
 
 | Année | (1) › CO2 (g/km NEDC) › Série observée | (2) › CO2 (g/km NEDC) › CF Zéro malus | (3) › CO2 (g/km NEDC) › Δ en % | (4) › Part des ventes de véhicules électriques (%) › Série observée | (5) (6) › Part des ventes de véhicules électriques (%) › CF Zéro Δ en malus ppc |
 | --- | --- | --- | --- | --- | --- |
@@ -952,9 +927,9 @@ Tableau 4 − Exercice contrefactuel : le malus à 0 en France mais le bonus est
 | 2019 | 111 | 114 | -1,9 | 1,9 | 1,9 0,1 |
 | 2020 | 96 | 101 | -4,3 | 6,7 | 6,4 0,3 |
 | 2021 | 88 | 95 | -7,9 | 9,8 | 9,1 0,6 |
-<!-- /tableau -->
 
-Lecture : en 2020, le malus aurait contribué à une baisse de 4,3 % de la consommation moyenne des véhicules, à une augmentation de 0,3 % de la part de ventes des véhicules électriques.
+- **Lecture** : en 2020, le malus aurait contribué à une baisse de 4,3 % de la consommation moyenne des véhicules, à une augmentation de 0,3 % de la part de ventes des véhicules électriques.
+<!-- /tableau -->
 
 ##### Source : IPP
 
@@ -966,10 +941,8 @@ Le bonus contribue en revanche davantage à la diffusion des véhicules électri
 
 Globalement, les bonus attribués en 2022 généreraient une économie annuelle de 0,09 million de tonnes de CO2 sur la durée de vie des véhicules, pour un coût budgétaire de 1 milliard d’euros. On peut en déduire un coût pour les finances publiques de 600 euros par tonne de CO2 évitée (voire 800 euros par tonne en tenant compte du différen-
 
-### Tableau 5 − Exercice contrefactuel : part de localisation française
-
 <!-- tableau id=p014-t109 pages=14 -->
-Tableau 5 − Exercice contrefactuel : part de localisation française
+- **Titre** : Tableau 5 − Exercice contrefactuel : part de localisation française
 
 | Année | (1) › Série observée | (2) › CF Zéro bonus-malus | (3) › Δ en ppc | (4) › CF Zéro malus | (5) › Δ en ppc |
 | --- | --- | --- | --- | --- | --- |
@@ -980,9 +953,9 @@ Tableau 5 − Exercice contrefactuel : part de localisation française
 | 2019 | 25 | 24 | 0,8 | 25 | 0,6 |
 | 2020 | 18 | 17 | 1,1 | 18 | 0,5 |
 | 2021 | 17 | 16 | 0,7 | 16 | 0,5 |
-<!-- /tableau -->
 
-Lecture : les colonnes (1) à (3) présentent l’exercice concernant la part des véhicules assemblés en France dans un scénario « contrefactuel » sans bonus-malus. Cette variable vise à capter dans quelle mesure le dispositif bonus-malus cible des produits offerts par des entreprises ayant des activités de production en France. On constate un effet positif du dispositif bonus-malus de l’ordre de +0,6 point de pourcentage en 2015 et de 0,7 point de pour-centage en 2022.
+- **Lecture** : les colonnes (1) à (3) présentent l’exercice concernant la part des véhicules assemblés en France dans un scénario « contrefactuel » sans bonus-malus. Cette variable vise à capter dans quelle mesure le dispositif bonus-malus cible des produits offerts par des entreprises ayant des activités de production en France. On constate un effet positif du dispositif bonus-malus de l’ordre de +0,6 point de pourcentage en 2015 et de 0,7 point de pour-centage en 2022.
+<!-- /tableau -->
 
 ##### Source : IPP
 
@@ -999,7 +972,6 @@ Si on le compare au scénario sans malus mais en conservant en revanche le bonus
 \64. Selon l’analyse empirique, le bonus réduirait de 4 gCO2/km les émissions des ventes de véhicules particuliers neufs en 2021. En supposant ce chiffre stable dans les années suivantes, 14 000 kilomètres parcourus par véhicule/an, et 1,65 million d’immatriculations de véhicules neufs, on obtient 0,09 MtCO2eq économisées chaque année, et 1,6 MtCO2eq en cumulé sur dix-huit ans. Rapporté au coût budgétaire de 1 milliard d’euros, on obtient 600 euros la tonne de CO2eq économisée.
 
 <!-- p. 15 -->
-<!-- pied-page: www.strategie.gouv.fr FRANCE STRATÉGIE 15 -->
 
 ### Encadré 4 —Coûts d'abattement publics : de quoi parle-t-on ?
 
@@ -1039,7 +1011,6 @@ https://www.ecologie.gouv.fr/sites/default/files/thema_essentiel_21_prime_a_la_c
 
 <!-- p. 16 -->
 <!-- entete-page: LA NOTE D’ANALYSE JUIN 2024 - N°139 -->
-<!-- pied-page: FRANCE STRATÉGIE – 20, AVENUE DE SÉGUR – TSA 90725 – 75334 PARIS CEDEX 07 TÉL. +(33)1 42 75 60 00 -->
 
 ## CONCLUSION
 

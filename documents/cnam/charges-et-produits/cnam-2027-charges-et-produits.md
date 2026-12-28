@@ -704,7 +704,6 @@ Champ : Tous régimes, dépenses remboursées – France entière. Source : Cnam
 18
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ###### 1.2.2 La polypathologie en France en 2024 : une analyse à partir de la cartographie Cnam des pathologies et des dépenses
 
@@ -729,7 +728,6 @@ Les pathologies prises en compte couvrent la morbidité de l’ensemble des orga
 [^11]: 11 Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour l’année 2019. Section 1.3 : https://www.assurance-maladie.ameli.fr/etudes-et-donnees/2018-rapport-propositions-pour-2019-charges-produits
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 <!-- tableau id=p020-t071 pages=20 -->
 | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 | + | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 › N | Tableau 2 : Liste des pathologies prises en compte pour la définition de la polypathologie et prévalence parmi l’ensemble des adultes consommants de soins, en 2024 › % |
@@ -782,11 +780,10 @@ Les pathologies prises en compte couvrent la morbidité de l’ensemble des orga
 | › | Infection par le VIH | 172 190 | 0,3 |
 | › | Mucoviscidose | 6 770 | 0,01 |
 
-Source : Cnam (cartographie – version de juillet 2026).
+- **Source** : Cnam (cartographie – version de juillet 2026).
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 ###### Une situation clinique fréquente associée à une mortalité et à des dépenses de soins plus élevées
 
@@ -799,7 +796,7 @@ La polypathologie est par ailleurs plus fréquente au sein des territoires défa
 Tableau 3 : Nombre de pathologies repérées et prévalence de la polypathologie, parmi l’ensemble des adultes et selon le sexe,
 
 <!-- tableau id=p021-t332 pages=21 -->
-en 2024
+- **Titre** : en 2024
 
 | Effectif › Nombre de pathologies(a) | Nombre de pathologies(a) | Effectif › N | % |
 | --- | --- | --- | --- |
@@ -828,7 +825,6 @@ en 2024
 Source : Cnam (cartographie – version de juillet 2026).
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 Figure 7 : Prévalence de la polypathologie et effectifs de personnes polypathologiques selon le sexe, l’âge et le niveau de
 
@@ -861,7 +857,6 @@ FDep : indice de défavorisation sociale
 Source : Cnam (cartographie – version de juillet 2026).
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Par rapport aux adultes non polypathologiques (c’est-à-dire avec aucune ou une seule des pathologies prises en compte), les adultes polypathologiques sont plus âgés, avec une moyenne d’âge d’environ 69 ans contre 47 ans, mais présentent un sexe-ratio et une part de bénéficiaires de la Complémentaire santé solidaire non ajustés similaires (Tableau 4). Au cours de l’année 2024, les adultes polypathologiques ont eu une dépense remboursée d’environ 11 000 euros par personne, dont 5 700 euros de dépenses de soins hospitaliers et un taux brut de décès de 4,50 %. Après prise en compte des caractéristiques sociodémographiques, le surcoût moyen lié à la polypathologie au cours de l’année 2024 est estimé à + 8 863 euros au global, dont + 4 764 euros pour les soins hospitaliers, + 3 272 euros pour les soins de ville et + 827 euros pour les prestations en espèces. Le risque de décès est 5,1 fois plus élevé que celui des personnes non polypathologiques.
 
@@ -870,7 +865,7 @@ Ces résultats illustrent la sévérité de l’état de santé de ces patients 
 Tableau 4 : Caractéristiques sociodémographiques, dépenses de soins et mortalité annuelles, selon la présence de
 
 <!-- tableau id=p023-t212 pages=23 -->
-polypathologie parmi les adultes, en 2024
+- **Titre** : polypathologie parmi les adultes, en 2024
 
 | Ensemble des adultes en 2024 |  | Ensemble des adultes en 2024 | Ensemble des adultes en 2024 › Avec polypathologie | Ensemble des adultes en 2024 › Sans polypathologie |
 | --- | --- | --- | --- | --- |
@@ -906,7 +901,6 @@ Source : Cnam (cartographie – version de juillet 2026).
 Les personnes polypathologiques ont en moyenne 2,6 pathologies parmi les 38 pathologies prises en compte : 85 % ont 2 ou 3 pathologies et 15 % 4 pathologies ou plus. Elles constituent une population hétérogène, avec plus de 150 000 combinaisons différentes observées. Certaines pathologies sont toutefois fréquemment présentes dans ces combinaisons : 45 % des adultes polypathologiques sont pris en charge pour une hypertension non compliquée (hors maladies cardio-neurovasculaires), 36 % pour un diabète et 22 % pour une maladie respiratoire chronique (Tableau 5).
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Le regroupement de certaines pathologies au sein de domaines permet de synthétiser l’information (1 305 combinaisons différentes) et d’illustrer le poids de certains domaines. Ainsi, plus d’une personne polypathologique sur trois est prise en charge pour au moins une pathologie du domaine de la santé mentale ou du domaine cardio-neurovasculaire : 37 % pour au moins une pathologie du domaine de la santé mentale, le plus souvent pour un trouble névrotique et de l’humeur ou un traitement antidépresseur ou thymorégulateur (34 % des personnes polypathologiques) et 36 % pour au moins une pathologie du domaine cardio-neurovasculaire, le plus souvent pour une maladie coronaire (16 % des personnes polypathologiques) ou un trouble du rythme ou de la conduction cardiaque (15 % des personnes polypathologiques). Environ une personne polypathologique sur quatre est prise en charge pour un cancer (Tableau 5).
 
@@ -915,7 +909,7 @@ L’analyse par domaines permet également d’approcher la complexité clinique
 Figure 8) : près de 1 million (9 %) ont des pathologies relevant d’un seul domaine, 6,2 millions (61 %) de deux domaines, 2,3 millions (22 %) de trois domaines et environ 700 000 (7 %) de quatre domaines ou plus. La part des adultes polypathologiques avec des pathologies relevant de deux domaines ou plus varie en fonction de l’âge, de 68 % au sein des 18-44 ans à 90 % au sein des tranches d’âge supérieures à 45 ans.
 
 <!-- tableau id=p024-t301 pages=24 -->
-Tableau 5 : Effectifs et prévalence des domaines parmi les adultes polypathologiques, en 2024
+- **Titre** : Tableau 5 : Effectifs et prévalence des domaines parmi les adultes polypathologiques, en 2024
 
 | Domaines(a) | N avec au moins ce domaine | % parmi total polypathologie |
 | --- | --- | --- |
@@ -938,7 +932,6 @@ Tableau 5 : Effectifs et prévalence des domaines parmi les adultes polypatholog
 Source : Cnam (cartographie – version de juillet 2026).
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Figure 8 : Nombre de domaines(a) concernés pour l’ensemble des adultes polypathologiques et selon l’âge, en 2024
 
@@ -953,10 +946,9 @@ On observe que l’hypertension artérielle non compliquée est la pathologie la
 Enfin, on constate que la part des adultes polypathologiques que représentent ces dix combinaisons les plus fréquentes diminue avec l’âge : ces combinaisons représentent plus de 50 % des adultes polypathologiques entre 18 et 44 ans, puis 24 % des femmes et 17 % des hommes de plus de 85 ans. Ceci traduit la diversité croissante des situations de polypathologies avec l’âge et la complexité clinique des prises en charge.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 <!-- tableau id=p026-t101 pages=26 -->
-Tableau 6 : Combinaisons de pathologies les plus fréquentes par classe d’âge, selon le sexe, parmi les adultes polypathologiques, en 2024
+- **Titre** : Tableau 6 : Combinaisons de pathologies les plus fréquentes par classe d’âge, selon le sexe, parmi les adultes polypathologiques, en 2024
 
 | Classe d'âge | Parmi les femmes adultes polyapathologiques | Parmi les femmes adultes polyapathologiques › Combinaisons de pathologies | (N=5 281 264) | N | % | Classe d'âge | Parmi les hommes adultes polyapathologiques (N=4 893 005) | Parmi les hommes adultes polyapathologiques (N=4 893 005) › Combinaisons de pathologies | Parmi les hommes adultes polyapathologiques (N=4 893 005) |  | N | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,7 +1002,6 @@ Tableau 6 : Combinaisons de pathologies les plus fréquentes par classe d’âge
 Tr. : troubles ; Mal : maladies ; HTA : hypertension artérielle Source : Cnam (cartographie – version de juillet 2026).
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 ###### 1.2.3 Le dynamisme des pathologies chroniques nécessite d’anticiper les évolutions épidémiologiques pour adapter notre système de santé
 
@@ -1023,7 +1014,7 @@ Afin d’anticiper les évolutions épidémiologiques et ainsi adapter notre sys
 Les projections démographiques s’appuient sur les projections de population de l’Institut national de la statistique et des études économiques (Insee). D’après l’Insee, la population devrait faiblement croître à l’horizon 2035, mais le vieillissement de la population devrait se poursuivre selon le scénario central de l’Institut. À l’horizon 2030 et 2035, selon ce scénario central, les personnes de plus de 80 ans, qui représentent 6,3 % de la population en 2025, vont ainsi représenter 7,7 % de la population en 2030 et 8,9 % en 2035 (Tableau 7).
 
 <!-- tableau id=p027-t387 pages=27 -->
-Tableau 7 : Prévision d’évolution de la population selon le scénario central de l’Insee, en 2025, 2030 et 2035
+- **Titre** : Tableau 7 : Prévision d’évolution de la population selon le scénario central de l’Insee, en 2025, 2030 et 2035
 
 |  | 2025 | 2030 | 2035 |
 | --- | --- | --- | --- |
@@ -1031,9 +1022,9 @@ Tableau 7 : Prévision d’évolution de la population selon le scénario centra
 | Part des plus de 60 ans | 28,4 % | 30,0 % | 31,5 % |
 | Part des plus de 70 ans | 16,3 % | 17,9 % | 19,4 % |
 | Part des plus de 80 ans | 6,3 % | 7,7 % | 8,9 % |
-<!-- /tableau -->
 
-Sources : Institut national de la statistique et des études économiques - Insee
+- **Source** : Institut national de la statistique et des études économiques - Insee
+<!-- /tableau -->
 
 Les projections épidémiologiques s’appuient sur des hypothèses basées sur les évolutions observées ces dernières années en France dans la cartographie des pathologies de la Cnam. Trois scénarios, appliquant chacun des taux de prévalence12 par pathologie, âge et sexe aux populations projetées par l’Insee à l’horizon 2030 et 2035, ont été étudiés :
 
@@ -1046,7 +1037,6 @@ Les projections épidémiologiques s’appuient sur des hypothèses basées sur 
 [^12]: 12 Les taux de prévalence par pathologie, âge et sexe sont calculés à partir des effectifs issus de la version G13 de la cartographie des pathologies et des dépenses (source SNDS), rapportés à la population Insee.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 Le simple effet du vieillissement de la population pourrait entraîner une hausse de 1,5 million à l’horizon 2030 et 2,1 millions à l’horizon 2035 des personnes souffrant d’une maladie chronique. Cette hausse pourrait s’avérer encore plus prononcée si les tendances récentes des évolutions des pathologies chroniques se poursuivaient. Ainsi, en reprenant le taux de croissance annuel moyen observé entre 2019 et 2024 (scénario TCT), le nombre de personnes souffrant d’une maladie chronique pourrait s’élever à 28,2 millions en 2030 et 30,4 millions en 2035, soit une hausse de 2,6 millions à l’horizon 2030 et de 4,8 millions à l’horizon 2035 (Figure 9). Dans ce scénario TCT, 41 % de la population souffrirait d’une maladie chronique en 2030 et 44 % de la population en 2035, contre 38 % en 2024 (Figure 10). À noter qu’à partir des données de la cartographie de l’année précédente (2023), la part de population souffrant d’une pathologie chronique avait été projetée à 43 % en 2035. La prise en compte de l’année 2024 pour nos projections semble donc aboutir en 2035 à un nombre plus élevé de patients atteints de maladies chroniques. Toujours dans ce scénario, comparativement aux autres scénarios, les effectifs de malades chroniques sont importants pour le traitement du risque vasculaire (hors pathologies) et pour les traitements psychotropes hors pathologies, en raison de l’augmentation des prévalences de ces deux types de traitements dans la période récente (2019-2024). On observe également des effectifs de patients atteints de maladies respiratoires chroniques plus importants que dans les deux autres scénarios, conséquence de la tendance observée sur ces pathologies pendant la période Covid.
 
@@ -1099,7 +1089,6 @@ Source : Cnam (Sniiram) et calculs Cnam.
 Le simple effet du vieillissement de la population pourrait également entraîner une hausse des patients atteints de polypathologies de 810 000 personnes en 2030 et 1 410 000 en 2035, pour atteindre un effectif total de 11,6 millions à horizon 2035. En reprenant le scénario TCT, cette hausse serait de 1 230 000 (respectivement 2 280 000 en 2035) et le nombre de patients atteints de polypathologies atteindrait 12 450 000 personnes en 2035, soit 18 % de la population.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 Figure 11 : Prévalence de la polypathologie à l’horizon 2030 et 2035, en pourcentage
 
@@ -1175,7 +1164,6 @@ Prévalence Maladies psychiatriques ou psychotropes
 Cartographie G13 scénario démographique scénario TCT scénario TLT
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 Prévalence Maladies cardioneurovasculaires
 
@@ -1266,7 +1254,6 @@ Trois scénarios ont été étudiés :
 - Le premier scénario ou scénario quasi tendanciel (SQT) : dans ce scénario, les prévalences par pathologie, âge et sexe vont évoluer, par année, entre 2024 et 2030 (ou 2035) de la même manière que la tendance de long terme (conduisant aux prévalences du scénario TLT sur les graphiques précédents) observée entre 2015 et 2024 (TCAM 2015-2024). Parallèlement, les dépenses moyennes par pathologie et individu évoluent, entre 2024 et 2030 (2035), en termes réels (c’est-à-dire déflatés de l’indice général des prix) au même rythme que l’évolution des dépenses réelles observée entre 2019 et 2024, période durant laquelle la régulation des dépenses de santé a été plus modérée.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 - Dans le deuxième scénario ou scénario « Régulation forte » (SRF), les prévalences par pathologie, âge et sexe continuent d’évoluer entre 2024 et 2030 (2035), pareillement au premier scénario, à partir du tendanciel observé entre 2015-2024 (TLT). Les dépenses moyennes par pathologie et individu évoluent, entre 2024 et 2030 (2035), en termes réel (c’est-à-dire déflaté de l’indice général des prix) au même rythme que l’évolution des dépenses réelles observée entre 2015 et 2019 (période de régulation plus forte que la période 2019-2024).
 
@@ -1319,7 +1306,6 @@ SQT : scénario quasi tendanciel ; SRF : scénario « Régulation forte » ; SVP
 Sources : Projections établies à partir de données de la version de juillet 2026 de la cartographie (Cnam) et des projections de l’Institut national de la statistique et des études économiques (Insee).
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Les dépenses des pathologies chroniques, qui représentent, en 2024, 65,1 % de la dépense totale remboursée (champ : cartographie des dépenses de santé hors soins courants), pourraient atteindre, en 2035, 69,6 % de la dépense totale selon le scénario quasi tendanciel, avec un montant total de dépenses associées de 228,1 milliards d’euros (Figure 15). Le montant des dépenses associées aux pathologies chroniques en 2035 serait de 200 milliards d’euros avec le scénario « Régulation forte » et de 184 milliards d’euros avec le scénario « Virage préventif et régulation forte ».
 
@@ -1334,7 +1320,7 @@ Sources : Projections établies à partir de données de la version de juillet 2
 Les évolutions des dépenses réaffectées varient selon les pathologies et les scénarios (Tableau 8). Ainsi, la dépense liée aux cancers actifs passerait de 13 % (26,8 milliards d’euros) de la dépense totale en 2024 à 18,4 % (60,3 milliards d’euros – euros courants) en 2035 selon le SQT et 17,0 % (47,4 milliards d’euros) selon le SVPRF. Le montant de dépenses associées aux maladies cardiovasculaires (11,4 % en 2024, 23,5 milliards d’euros) connaîtrait une progression plus contenue en 2035 entre 33,6 milliards d’euros (SRF et SVPRF) et 35,5 milliards d’euros (SQT). Les dépenses affectées au diabète seraient en augmentation de 55 % en 2035 par rapport à 2024 avec le SQT, 49 % avec le SRF et 30 % avec le SVPRF. L’évolution des dépenses affectées aux maladies neurologiques serait relativement stable en montant et en progression (entre 12,7 et 12,9 milliards d’euros, soit + 40 % entre 2024 et 2035).
 
 <!-- tableau id=p032-t456 pages=32 -->
-Tableau 8 : Dépenses remboursées par pathologie à horizon 2035, selon scénario
+- **Titre** : Tableau 8 : Dépenses remboursées par pathologie à horizon 2035, selon scénario
 
 | Dépenses remboursées en euros courants (en Md€ et en % de la dépense totale) libellé | Dépenses remboursées 2024 › Total | Dépenses remboursées 2024 › en % | Dépenses remboursées 2035 Scénario SQT › Total | Dépenses remboursées 2035 Scénario SQT › en % | Dépenses remboursées 2035 Scénario SRF › Total | Dépenses remboursées 2035 Scénario SRF › en % | Dépenses remboursées 2035 Scénario SVPRF › Total | Dépenses remboursées 2035 Scénario SVPRF › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1366,7 +1352,6 @@ Tableau 8 : Dépenses remboursées par pathologie à horizon 2035, selon scénar
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 SQT : scénario quasi tendanciel ; SRF : scénario « Régulation forte » ; SVPRF : scénario « Virage préventif et régulation forte »
 
@@ -1387,7 +1372,6 @@ TCAM : taux de croissance annuel moyen ; PIB : produit intérieur brut ; SQT : s
 Sources : Projections établies à partir de données de la version de juillet 2026 de la cartographie (Cnam) et des projections de l’Institut national de la statistique et des études économiques (Insee).
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 Ce rapport s’inscrit dans ce contexte financier et dans la continuité des analyses présentées dans le précédent rapport Charges et produits. Comme souligné dans le rapport précédent, rien ne sera évidemment possible sans un investissement massif en faveur de la prévention en santé, principale clé de voûte d’un système de santé durablement sobre, solidaire et performant. Un partenariat original a ainsi été mis en place avec l’Organisation de coopération et de développement économiques (OCDE) afin de réaliser une évaluation des retours sur investissement de différentes actions de prévention, dont le Nutri-Score, pour prioriser et déterminer les actions à mettre en œuvre rapidement pour infléchir la trajectoire épidémiologique actuelle.
 
@@ -1408,7 +1392,6 @@ Enfin, les efforts se poursuivent dans la lutte contre les fraudes, dans la lign
 Ce rapport a été élaboré, comme l’année précédente, en concertation étroite avec le Conseil de la Cnam à travers des échanges réguliers sur chaque thématique pour permettre de partager le contenu des études et de définir des propositions contenues dans le rapport.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 2 Prévention : la bataille de la décennie
 
@@ -1443,7 +1426,6 @@ C’est dans la même logique que l’Assurance Maladie a proposé, dans son rap
 [^15]: 15 Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Cet article de loi vise à répondre aux limites dont souffre le dispositif ALD concernant la détection, la prise en charge et l’accompagnement des maladies chroniques de manière plus précoce, alors même que ces pathologies peuvent parfois être détectées très tôt sans nécessairement emporter de prise en charge particulièrement coûteuse, mais nécessitent davantage une prise en charge précoce et préventive. Le diabète sans complication et l’hypertension artérielle ainsi que l’obésité figurent parmi les pathologies qui pourront prioritairement relever de ce nouvel accompagnement.
 
@@ -1480,7 +1462,6 @@ Depuis plusieurs années, l’Assurance Maladie simplifie l’accès au kit de d
 [^20]: 20 https://www.santepubliquefrance.fr/cancers/cancer-du-colon-rectum/bulletin-national/participation-au-programme-de-depistage-organise-du-cancer-colorectal-periode-2023-2024-et-evolution
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 Le rapport Charges et produits pour 2025 a montré que la diversification des modalités de remise du test a plutôt eu un effet de substitution et n’a pas permis d’augmenter la participation au DOCCR. Afin d’améliorer la participation, le rapport proposait d’ouvrir la possibilité de remettre le kit de dépistage à d’autres professionnels de santé et notamment aux infirmiers et infirmières libéraux diplômés d’État (Idel), avec pour objectif de renforcer le maillage territorial des professionnels impliqués dans le DOCCR.
 
@@ -1511,7 +1492,6 @@ Dans un contexte où les ressources consacrées à la santé restent limitées, 
 [^23]: 23 Bras, P-L et Monasse, H. La prise en compte des preuves scientifiques dans les actions de prévention et promotion de la santé. IGAS, octobre 2024. 105 p. 2024-027R.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 Le renforcement des évaluations en santé publique apparaît dès lors comme un levier essentiel pour améliorer l’efficience des politiques de prévention et en maximiser les bénéfices sanitaires et économiques. L’Assurance Maladie a déjà engagé cette réflexion dans de précédents rapports Charges et produits pour chiffrer les dépenses évitées grâce à la prévention, sur la base d’une méthodologie standardisée visant à chiffrer le retour sur investissement (ROI) pour l’Assurance Maladie24.
 
@@ -1542,7 +1522,6 @@ bénéfices en santé exprimés sous forme de QALY25. Ces gains en santé sont p
 [^25]: 25 L’échelle de Quality-Adjusted Life Year (QALY), ou année de vie ajustée par la qualité, est une méthode pour mesurer la durée et la qualité de vie d’une personne. Un QALY représente une année de vie en bonne santé.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 o Études coût-conséquence : les effets positifs sont quantifiés dans une métrique propre à la dimension considérée. Le modèle SPHeP (pour Strategic Public Health Planning, planification stratégique de la santé publique) de l’Organisation de coopération et de développement économiques (OCDE) permet de conduire ce genre d’analyse qui restitue les effets sanitaires (maladies évitées) de l’intervention ainsi que les bénéfices économiques induits par ces effets sanitaires : réduction des dépenses de santé, mais aussi accroissement de la population active et de la productivité.
 
@@ -1573,10 +1552,9 @@ Les sept interventions s’inscrivent dans quatre domaines prioritaires identifi
 [^29]: 29 Nutri-Score (version volontaire) et Prescription de l’activité physique : accessibles ici. Conseils sur la consommation d’alcool en soins primaires et Intervention brève au travail sur la consommation d’alcool : accessible ici (chapitre 7). Programmes visant à réduire la sédentarité au travail et Programmes de bien-être au travail : accessible ici (chapitre 6).
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 <!-- tableau id=p040-t074 pages=40 -->
-Tableau 9 : Les sept interventions évaluées
+- **Titre** : Tableau 9 : Les sept interventions évaluées
 
 | Domaine | Description des interventions |
 | --- | --- |
@@ -1587,19 +1565,18 @@ Tableau 9 : Les sept interventions évaluées
 | › Prévention en entreprise | Programmes de réduction de la sédentarité au travail : initiative visant à diminuer le temps passé assis grâce à la mise à disposition de bureaux réglables en hauteur et de postes de travail actifs (bureaux installés sur un tapis de marche) (OCDE, 2019). |
 | › | Programmes de bien-être au travail : mesures visant à améliorer la santé et à promouvoir des modes de vie plus sains, combinant outils d’évaluation des risques pour la santé des employés, dispositifs d’auto-assistance, consultations téléphoniques individuelles, formations et activités collectives. Ces programmes peuvent inclure la diffusion de messages éducatifs, la promotion de l’usage des escaliers, l’amélioration de l’offre alimentaire au travail, des incitations financières30 ou des mesures visant à faciliter l’accès à des infrastructures sportives (OCDE, 2019). |
 |  | Intervention brève au travail visant à réduire la consommation d’alcool : dépistage en entreprise, suivi d’une consultation médicale brève pour les employés identifiés à risque, puis d’une évaluation dix mois après l’entrée dans le programme (OCDE, 2021). |
-<!-- /tableau -->
 
-Source : OCDE (2026), Prévention des maladies chroniques en France : impacts sanitaires et économiques à long terme, Éditions OCDE, Paris, https://www.oecd.org/fr/publications/els-etudes-de-cas_3d36ce8e-fr/prevention-des-maladies-chroniques-en-france-impacts-sanitaires-et-economiques-a-long-terme_f72beff6-fr.html
+- **Source** : OCDE (2026), Prévention des maladies chroniques en France : impacts sanitaires et économiques à long terme, Éditions OCDE, Paris, https://www.oecd.org/fr/publications/els-etudes-de-cas_3d36ce8e-fr/prevention-des-maladies-chroniques-en-france-impacts-sanitaires-et-economiques-a-long-terme_f72beff6-fr.html
+<!-- /tableau -->
 
 Ces interventions se distinguent par leur niveau d’efficacité, la durée des effets, le taux d’exposition (c’est-à-dire la part des individus effectivement bénéficiaires de l’intervention, exprimée en proportion de la population cible et en proportion de la population totale), et le coût de mise en œuvre (Tableau 10). Ces paramètres constituent la base de l’évaluation.
 
 [^30]: 30 Concernent environ 30 % des programmes. Les incitations prennent le plus souvent la forme de remboursements liés à la participation au programme, mais elles incluent également le remboursement de versements initiaux effectués avant la participation. Dans certains cas, cela pouvait impliquer qu’un employeur retienne une faible part de la rémunération des salariés jusqu’à leur participation au programme.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 <!-- tableau id=p041-t088 pages=41 -->
-Tableau 10 : Paramètres de modélisation des interventions
+- **Titre** : Tableau 10 : Paramètres de modélisation des interventions
 
 | Intervention | Efficacité | Durée de l’efficacité | Population cible – définition | Hypothèse de déploiement de l’intervention | Taux d’exposition (% de la population exposée à l’intervention) | Coût de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1619,7 +1596,6 @@ Source : Élaboration de l’OCDE, OCDE (2026), Prévention des maladies chroniq
 [^31]: 31 Metabolic Equivalent of Task (MET) : unité de mesure qui quantifie l’intensité d’une activité physique en comparant sa dépense énergétique à celle du repos, standardisée à 3,5 mL d’oxygène par kilogramme par minute. 1,0 MET correspond au niveau de dépense énergétique au repos, assis sur une chaise. Les activités entre 3 à 6 MET correspondent à des activités d’intensité modérée, celles supérieures à 6 MET sont considérées comme intenses.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 ###### Des actions complémentaires pour des bénéfices sanitaires et économiques importants
 
@@ -1694,7 +1670,6 @@ Le Nutri-Score obligatoire est une intervention à fort impact, car elle permet 
 [^32]: 32 L’indicateur le plus utilisé pour mesurer l’impact des maladies est le DALY (Disability-Adjusted Life Year), aussi appelé ACVI (Année année de Vie vie Corrigée corrigée de l’iInvalidité). Il quantifie les années de vie perdues, que ce soit par mortalité prématurée ou par incapacité. Le DALY se compose de deux éléments : les années de vie perdues (YLL, Years of Life Lost), calculées en comparant l’âge du décès à l’espérance de vie selon l’âge et le sexe, et les années vécues avec une incapacité (YLD, Years Lost due to Disability), ajustées par un coefficient d’incapacité (Disability Weight – DW) allant de 0 (bonne santé) à 1 (décès). En additionnant ces deux composantes, le DALY offre une mesure unique du fardeau global des maladies, intégrant à la fois mortalité et morbidité.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 Sur le plan économique, la réduction des dépenses de santé est particulièrement notable pour les interventions sur les facteurs de risque cardiovasculaire en soins primaires. Le programme d’amélioration des modes de vie et la prescription de l’activité physique pourraient générer respectivement 0,7 euro et 1 euro d’économies annuelles par habitant (période 2026-2050). En ciblant des personnes à risque, voire à haut risque, ces actions permettent d’éviter une partie des dépenses de soins associées à une trajectoire de maladie chronique dont la survenue est très probable en l’absence de modification des modes de vie.
 
@@ -1717,7 +1692,6 @@ En parallèle, poursuivre le déploiement de dispositifs de prévention primaire
 Au-delà des actions visant l’information, le dépistage et l’accompagnement des personnes, il est également important d’agir sur les environnements qui façonnent les comportements, notamment en matière d’alimentation.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 ###### 2.2.1 Le repérage précoce des troubles visuels et du langage chez l’enfant : un enjeu de santé publique et de réduction des inégalités en santé
 
@@ -1756,7 +1730,6 @@ Par ailleurs, il est constaté une corrélation inverse et significative entre l
 [^40]: 40 L’indice de position sociale (IPS) des écoles permet d’appréhender la situation sociale des élèves à partir des catégories sociales de leurs parents.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 Figure 19 : Analyses de la corrélation entre le taux d’anomalies observé (en pourcentage) et l’indice de position sociale (IPS)
 
@@ -1767,7 +1740,6 @@ Note de lecture : L’IPS des écoles permet d’appréhender la situation socia
 Sources : Taux d’anomalies issus des données de la plateforme dépistages scolaires de l’Assurance Maladie sur l’année scolaire 2024-2025 ; IPS des établissements scolaires : https://data.education.gouv.fr/explore/assets/fr-en-ips-ecoles-ap2022/
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 ###### Les perspectives de développement des actions de prévention des troubles visuels et du langage à l’école
 
@@ -1798,7 +1770,6 @@ En cas de repérage d’un trouble, la famille est invitée à consulter un prof
 [^42]: 42 Questionnaire DPL 3, F. Coquet, B. Maetz, OrthoEdition.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 ###### 2.2.2 Santé mentale des jeunes : innover pour détecter tôt et agir rapidement
 
@@ -1829,7 +1800,6 @@ Une meilleure gradation des soins en matière de santé mentale est nécessaire 
 Le bien-être mental des enfants et des jeunes connaît une détérioration nette depuis plusieurs années, particulièrement depuis la pandémie de Covid-19. La proportion d’enfants et d’adolescents déclarant plusieurs troubles de santé – souvent utilisée comme indicateur du bien-être global – a augmenté dans presque l’ensemble des pays de l’Union européenne. Les problèmes de santé les plus répandus sont souvent ceux liés à la santé mentale (nervosité, irritabilité, difficultés à s’endormir ou déprime), pour les filles comme pour les garçons. La France se situe au-dessus de la moyenne européenne avec environ 55 % des adolescents de 15 ans déclarant des problèmes de santé multiples (Figure 21).
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 Figure 21 : Part des adolescents de 15 ans déclarant des problèmes de santé multiples, en 2018 et en 2022, en pourcentage
 
@@ -1856,7 +1826,6 @@ Deux constats peuvent être faits : l’augmentation des délivrances d’antid�
 [^46]: 46 Nombre de 12-25 ans ayant fait l’objet d’une délivrance de psychotropes pris en charge par l’Assurance Maladie.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 ###### Des dispositifs de première ligne pour promouvoir le bien-être mental
 
@@ -1885,7 +1854,6 @@ L’adolescence est une étape charnière qui s’accompagne de profonds bouleve
 L’Assurance Maladie finance, depuis 2021, dans tous les territoires, des formations aux premiers secours en santé mentale. Elle propose les modules Standard (pour les adultes) et Jeunes (pour les 11 à 25 ans) à des bénévoles et professionnels en contact avec des jeunes (11 à 25 ans) et aux jeunes eux-mêmes (18 à 25 ans). En 2025, 5 094 personnes ont été formées, et au total 11 774 depuis 2021. L’objectif est d’atteindre 1 million de personnes formées, en France, d’ici 2030.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 ###### L’application Mon journal mental47, une ressource pour accompagner chacun dans le suivi de sa santé mentale
 
@@ -1914,7 +1882,6 @@ L’expérimentation SESAME arrivera à terme en novembre 2026. Elle propose un 
 [^49]: 49 Charlotte Pelletan. Renforcer la prise en charge de la santé mentale en soins primaires : quelle efficacité et quels usages des outils numériques ?. Paris : Caisse nationale de l’Assurance Maladie (Cnam), octobre 2022. Comparaisons internationales, no 3. https://www.assurance-maladie.ameli.fr/etudes-et-donnees/2022-comparaisons-internationales-sante-mentale-outils-num
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 Aujourd’hui, si le modèle expérimental s’adresse seulement aux plus de 18 ans, une éventuelle inscription en droit commun pourrait prévoir une ouverture aux jeunes avec des troubles modérés, voire à une mobilisation pour une articulation avec les services spécialisés de détection précoce en cas de situation à risque de bascule vers des troubles plus sévères, comme le recommande le rapport « 10 mesures d’urgence pour le repérage et l’intervention précoce en santé mentale » remis à la ministre de la Santé en février 2026.
 
@@ -1947,7 +1914,6 @@ L’accès vers des soins spécialisés dans le cas où une prise en charge psyc
 [^54]: 54 https://droits-usagers.solidarites-sante.gouv.fr/ministere/documentation-et-publications-officielles/rapports/article/10-mesures-d-urgence-pour-le-reperage-et-l-intervention-precoce-en-sante
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 Détecter tôt et intervenir rapidement auprès des jeunes permet d’influencer favorablement le pronostic à long terme. Les études démontrent en effet que les services spécialisés pour les PEP favorisent une meilleure adhésion aux soins et améliorent les résultats cliniques et fonctionnels par rapport aux prises en charge standard55. Le rapport « 10 mesures d’urgence pour le repérage et l’intervention précoce en santé mentale » formule un ensemble de recommandations pour favoriser l’implantation à l’échelle nationale de programmes de détection et d’intervention précoce (DIP), sur la base de trois grands principes : une gradation claire et lisible des soins sur le territoire, une démarche sortant des silos des catégories diagnostiques et la continuité des parcours.
 
@@ -1972,7 +1938,6 @@ L’expérimentation DIPPE (dispositif de « détection et d’intervention pré
 [^57]: 57 https://www.ghu-paris.fr/fr/actualites/primor-le-premier-questionnaire-qui-permet-de-sorienter-un-outil-destination-des-jeunes
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 Encadré 7 : L’expérimentation « Détection et intervention précoce des troubles psychotiques émergents » (DIPPE)
 
@@ -2003,7 +1968,6 @@ L’objectif du parcours coordonné renforcé (PCR) « enfance protégée »59 e
 [^59]: 59 Arrêté du 21 avril 2026 modifiant l’arrêté du 26 février 2026 pris pour l’application de l’article R. 4012-1 du code de la santé publique pour ajouter le parcours coordonné renforcé « enfance protégée » à la liste des parcours coordonnés renforcés.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 ###### 2.2.3 L’alimentation saine et durable pour tous, un enjeu majeur pour la soutenabilité du système de santé et de l’environnement
 
@@ -2032,10 +1996,9 @@ En 2025, la revue The Lancet a coordonné les travaux de 43 chercheurs internati
 [^62]: 62 Monteiro, C., Louzada, M., Steele-Martinez, E. et al. Ultra-processed foods and human health: the main thesis and the evidence. The Lancet, 2025, vol. 406, pp. 2667-2684.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 <!-- tableau id=p055-t069 pages=55 -->
-Encadré 8 : La définition de l’alimentation ultra-transformée en Colombie
+- **Titre** : Encadré 8 : La définition de l’alimentation ultra-transformée en Colombie
 
 | La Colombie est le premier pays à avoir mis en place en 2022 des taxes ciblant les aliments ultra-transformés (Ley 2277 — |
 | --- |
@@ -2074,7 +2037,6 @@ Enfin, l’étude Esteban 2014-2016 a montré que les régimes alimentaires les 
 [^68]: 68 Drees. Les maladies chroniques touchent plus souvent les personnes modestes et réduisent davantage leur espérance de vie. Études et Résultats, octobre 2022, no 1243.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 ###### Renforcer les actions en faveur d’une alimentation saine et durable
 
@@ -2117,7 +2079,6 @@ Avec cette loi, le Chili fait partie des pays pionniers à avoir mis en place un
 [^75]: 75 https://www.globalfoodresearchprogram.org/policy-research/labeling-regulations/
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 Dans ce même souci de transparence et d’information du consommateur, les mentions des allégations nutritionnelles de santé, notamment sur les produits trop sucrés, gras, salés, interrogent. En effet, si un cadre réglementaire précis existe76, un meilleur contrôle, ou une évolution de cette réglementation, semble nécessaire dans l’intérêt de l’information du consommateur et la cohérence des politiques publiques en matière de promotion d’une alimentation favorable à la santé.
 
@@ -2158,7 +2119,6 @@ La France fait partie des pays de l’OCDE comptant le plus grand nombre de fume
 [^77]: 77 https://www.aok.de/pp/hessen/pm/jolinchenkids/ , https://www.acker.co/gemueseackerdemie
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 Figure 22 : Fumeurs quotidiens parmi la population âgée de 15 ans et plus, 2023 (ou année la plus proche)
 
@@ -2195,7 +2155,6 @@ La BPCO est une maladie respiratoire chronique caractérisée par une obstructio
 [^83]: 83 https://www.has-sante.fr/jcms/pprd_2974843/fr/bpco-causes-frequentes-tabagisme-et-expositions-professionnelles
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ###### Le sous-diagnostic de la bronchopneumopathie chronique obstructive, un enjeu majeur de santé publique
 
@@ -2242,7 +2201,6 @@ Il est déployé sur cinq ans et vise à démontrer la faisabilité, l’efficac
 [^94]: 94 https://sante-respiratoire.com/analyse-des-obstacles-au-diagnostic-precoce-de-la-bpco-en-france-resultats-qualitatifs-et-quantitatifs-de-letude-abcd/
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 ###### Le dépistage de la bronchopneumopathie chronique obstructive : état des lieux
 
@@ -2268,9 +2226,9 @@ Tableau 11 : Spirométries réalisées en cabinet libéral
 | Pédiatrie | 15 746 | 8,8 % |
 | Médecine interne | 1 683 | 0,9 % |
 | Autres spécialités | 1 216 | 0,7 % |
-<!-- /tableau -->
 
-Champ : Bénéficiaires interrégimes – 2025 – France entière. Source : Cnam (SNDS).
+- **Champ** : Bénéficiaires interrégimes – 2025 – France entière. Source : Cnam (SNDS).
+<!-- /tableau -->
 
 [^95]: 95 Guide du parcours de soins Bronchopneumopathie chronique obstructive. Juin 2014, actualisation novembre 2019.
 
@@ -2287,7 +2245,6 @@ Champ : Bénéficiaires interrégimes – 2025 – France entière. Source : Cna
 [^101]: 101 https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020897405/2009-07-23
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 En 2025, en France, on dénombre au total un peu plus de 360 000 bénéficiaires d’une spirométrie.
 
@@ -2298,16 +2255,16 @@ On observe un âge moyen de 48 ans (±24,9) parmi les bénéficiaires de spirom�
 En 2017, la Cnam a lancé une expérimentation dénommée SPIROU (spirométrie par les médecins généralistes et nouvelles BPCO diagnostiquées) dont l’objectif était de lutter contre la problématique du sous-diagnostic de la BPCO en soins primaires en fournissant un spiromètre aux médecins généralistes et en encourageant l’auto-évaluation des patients à risque. En cas de résultats concluants, elle avait vocation à être généralisée afin d’améliorer le dépistage et d’accroître le recours à la spirométrie des médecins généralistes. Trois territoires pilotes ont été retenus pour l’expérimentation : la Gironde, l’Artois (Pas-de-Calais) et l’Essonne. Sur ces trois sites, les médecins volontaires pouvaient commander un spiromètre via leur compte amelipro, pris en charge par la Cnam, et bénéficiaient d’une formation obligatoire à son utilisation. Au total, 282 médecins ont été équipés. Les caisses primaires d’assurance maladie (CPAM) proposaient en parallèle aux patients à risque de ces médecins de compléter l’autoquestionnaire de repérage GOLD validé par de la Haute Autorité de santé (HAS) et les invitaient, selon le résultat, à consulter leur médecin traitant pour la réalisation de la spirométrie. Les résultats des spirométries effectuées par les médecins généralistes étaient déposés sur une plateforme dédiée permettant à des pneumologues d’en assurer le contrôle qualité. L’expérimentation s’est déroulée sur une période d’un an. L’évaluation de cette expérimentation était composée de deux volets complémentaires : le premier volet consistait en une analyse quantitative fondée sur le suivi de la cotation des actes dans le système national des données de santé (SNDS) entre mars 2017 et avril 2018 et l’examen des résultats de spirométries déposées sur la plateforme dédiée. Le deuxième volet était une évaluation qualitative menée auprès d’un échantillon de médecins participants. Les résultats des deux volets convergent vers le même constat : malgré l’intérêt des médecins pour la détection précoce de la BPCO, la spirométrie n’avait pas trouvé sa place dans leur pratique quotidienne. Les principaux freins identifiés sont le temps de réalisation de l’acte, sa complexité technique, l’adhésion du patient. En conséquence, les recommandations issues de l’évaluation quantitative ont explicitement préconisé de s’orienter vers d’autres effecteurs de spirométrie en repensant une autre organisation du dépistage. Ces obstacles rejoignent les multiples constats de la littérature qui expliquent en grande partie le retard diagnostique.
 
 <!-- tableau id=p061-t431 pages=61 -->
-Tableau 12 : Freins liés au dépistage de la spirométrie
+- **Titre** : Tableau 12 : Freins liés au dépistage de la spirométrie
 
 |  |  |
 | --- | --- |
 | Médecins généralistes | Parmi les contraintes les plus fréquemment évoquées par les médecins généralistes, on note des difficultés comme le manque de temps, l’accès limité à la spirométrie, une insuffisance de formation et de confiance dans son utilisation et son interprétation de la spirométrie102. La spirométrie est perçue comme longue et peu rentable, tandis que la réticence des patients au sevrage tabagique et le déni de certains patients compliquent la démarche103. Enfin, l’absence de recommandations pour un dépistage systématique limite l’implication proactive des médecins généralistes104. |
 | › Inégalités d’accès | Le dépistage reste limité en raison d’une offre de soins inégale selon les territoires, d’un accès difficile à la spirométrie et d’un manque de coordination entre médecine générale et soins spécialisés105. À cela s’ajoute l’absence d’outils de repérage dans les cabinets. |
 | › Les obstacles liés à la pathologie et à l’environnement | La bronchopneumopathie chronique obstructive est souvent asymptomatique à un stade précoce et ses symptômes sont peu spécifiques. Elle est fréquemment associée à d’autres pathologies cardiovasculaires et métaboliques, ce qui complique son identification. |
-<!-- /tableau -->
 
-Source : Cnam.
+- **Source** : Cnam.
+<!-- /tableau -->
 
 [^102]: 102 https://dumas.ccsd.cnrs.fr/dumas-01616251
 
@@ -2318,7 +2275,6 @@ Source : Cnam.
 [^105]: 105 https://www.sciencedirect.com/science/article/abs/pii/S076184251830977X
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 ###### Des modèles d’organisation efficaces déployés sur certains territoires
 
@@ -2345,7 +2301,6 @@ Une fois les patients repérés, l’enjeu principal réside dans l’accès eff
 Dans cette optique, les CPTS ont un rôle de structuration et de cartographie de l’offre territoriale disponible. L’Assurance Maladie a engagé, depuis 2025, une démarche d’optimisation du parcours BPCO dans son ensemble en mettant à disposition des CPTS un outil de diagnostic territorial (ODT) destiné à identifier les points de rupture dans ce parcours. Si cet outil commence à être approprié et mobilisé par certaines CPTS, son déploiement reste encore partiel et inégal selon les territoires. Ce travail doit se faire en lien avec les équipes de soins spécialisés (ESS), qui permettront à terme de faciliter la collaboration entre les acteurs de premier, deuxième et troisième recours tout en étant un point de contact privilégié des médecins traitants, et qui pourront utilement, en matière de BPCO, structurer le parcours de prise en charge à la suite des dépistages.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 En conclusion, l’amélioration du dépistage de la BPCO en soins primaires requiert une réponse territoriale structurée, pilotée et reproductible, s’appuyant sur cinq leviers indissociables. Les expériences de plusieurs CPTS (Croisée Comtoise en Bourgogne–Franche-Comté, Moselle 3 vallées dans le Grand Est, Sud Toulousain en Occitanie, ou d’autres encore en région Haut-de-France) démontrent la faisabilité d’un modèle fondé sur la coordination pluriprofessionnelle, la clarification des rôles de chaque acteur à chaque étape du parcours, du repérage à l’orientation pneumologique ; la formalisation de délais cibles mesurables assortis d’indicateurs d’évaluation ; la définition d’un modèle économique viable articulant les financements existants avec les évolutions réglementaires à venir, notamment l’élargissement des compétences des IDE en matière de spirométrie sans prescription. Enfin, la prise en compte des spécificités territoriales en prévoyant des variantes adaptées aux zones sous-dotées, notamment la télé-expertise et les ressources locales disponibles. Le dépistage constitue la première étape d’un parcours de soins plus large.
 
@@ -2374,7 +2329,6 @@ L’éligibilité à ces parcours suit une logique de stratification du risque v
 [^109]: 109 Site du Zorginstitut, consulté au 13 avril 2026 : https://www.zorginstituutnederland.nl/verzekerde-zorg/k/ketenzorg-zvw
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 ###### Des parcours de prévention qui concernent une part limitée de la population
 
@@ -2405,7 +2359,6 @@ Toutefois, le contenu du panier de soins Ketenzorg peut varier en pratique en ra
 [^115]: 115 France. Sénat. L'assurance maladie aux Pays-Bas. Paris : Sénat, octobre 2024. (Étude de législation comparée, no LC 340). Disponible à l'adresse : senat.fr [consulté le 8 avril 2026].
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 ###### Des coûts de prise en charge modérés et des résultats probants
 
@@ -2432,7 +2385,6 @@ La prise en charge du risque chronique en France devrait vraisemblablement s’i
 [^118]: 118 Données du National Institutes of Health (NIH) à dix ans sur le programme public développé aux États-Unis, Diabetes Prevention Program Outcomes Study (DPPOS).
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 À ce titre, deux sous-populations peuvent être identifiées :
 
@@ -2465,7 +2417,6 @@ Les analyses menées montrent, malgré des progrès importants ces dernières an
 Les taux élevés de précarité persistent et renforcent les inégalités territoriales de santé. Les politiques de prévention sont à renforcer, notamment sur l’alimentation, les addictions, la périnatalité ainsi que les dépistages organisés et la vaccination.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 ###### 2.3.1 Facteurs de risque : alimentation, surpoids, addictions et environnement dans les départements et régions d’outre-mer
 
@@ -2500,7 +2451,6 @@ Cette loi de 2013 vise à garantir que la quantité de sucres ajoutés dans les 
 [^122]: 122 Leduc, A., Deroyon, T., Rochereau, T. et Renaud, A. Premiers résultats de l’enquête santé européenne (EHIS) 2019 : Métropole, Guadeloupe, Martinique, Guyane, La Réunion, Mayotte. Paris : Drees, avril 2021. 98 p. (Les dossiers de la DREES, no 78). https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://drees.solidarites-sante.gouv.fr/sites/default/files/2021-04/DD78.pdf&ved=2ahUKEwimweqj1vyTAxW7RaQEHRGCJ4IQFnoECB4QAQ&usg=AOvVaw0yn3ooiBXCNnTvHMtMctX9
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 - Art. L. 3232–6. – « La teneur en sucres ajoutés des denrées alimentaires de consommation courante destinées au consommateur final distribuées dans les collectivités mentionnées à l’article 73 de la Constitution ainsi que dans les collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, mais non distribuées par les mêmes enseignes en France hexagonale, ne peut être supérieure à la teneur en sucres ajoutés la plus élevée constatée dans les denrées alimentaires assimilables de la même famille les plus distribuées en France hexagonale. »
 
@@ -2527,7 +2477,6 @@ Peu de contrôles exhaustifs ont eu lieu : la Direction générale de la concurr
 [^125]: 125 DGCCRF, Résultats de l'enquête sur le respect des dispositions de la loi Lurel, 2021 — economie.gouv.fr
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 Sur la base de l’expertise de l’IRD et des évaluations de la loi Lurel, un volet « Outre-mer » du Programme national nutrition santé 2019-2023 (PNNS 4) a été publié en septembre 2022. Il intègre une action spécifique visant à diminuer la consommation des produits sucrés dans les Drom, le renforcement du déploiement du Nutri-Score auprès des opérateurs locaux, et l’adaptation des recommandations nutritionnelles aux habitudes alimentaires ultramarines. Il prévoyait également la mise en place d’un groupe de travail pour analyser le bilan de la loi Lurel et proposer des améliorations126.
 
@@ -2548,7 +2497,7 @@ Les enfants scolarisés dans les départements d’outre-mer ont deux fois plus 
 De plus, les enfants et les jeunes dans les départements d’outre-mer consultent moins souvent un chirurgien-dentiste : le recours annuel des enfants de 3 à 24 ans au chirurgien-dentiste est de 55,1 % en moyenne en France (France entière, y compris Drom) en mars 2026, alors que celui-ci est de 45,6 % à La Réunion, 44,7 % en Martinique, 42,1 % en Guadeloupe, 19,2 % en Guyane et 10,3 % à Mayotte. La densité de chirurgiens-dentistes peut expliquer le sous-recours à Mayotte et en Guyane (densité de dentistes libéraux pour 100 000 habitants inférieure à la moyenne hexagonale, respectivement 3,5 et 22,4 contre 58,3 dans l’Hexagone). Toutefois, la densité de dentistes à La Réunion, en Martinique et en Guadeloupe est supérieure à la moyenne (densité allant de 65,8 à 78,4 contre 58,3 dans l’Hexagone).
 
 <!-- tableau id=p069-t376 pages=69 -->
-Tableau 14 : Taux de recours aux chirurgiens-dentistes par région, à fin mars 2026
+- **Titre** : Tableau 14 : Taux de recours aux chirurgiens-dentistes par région, à fin mars 2026
 
 | Taux de recours CD par région | Mars 2025 | Mars 2026 |
 | --- | --- | --- |
@@ -2584,7 +2533,6 @@ Champ : Régime général hors sections locales mutualistes (SLM) – France ent
 [^128]: 128 Alimentation et nutrition dans les départements et régions d’Outre-mer, Expertise scientifique collective de l’IRD réalisée à la demande de la Direction générale de la santé, Institut de recherche pour le développement. Éditions, 2020.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 Il apparaît nécessaire, d’une part, de renforcer les politiques de prévention en matière d’alimentation saine et durable dans les Drom et, d’autre part, d’aligner strictement les taux de sucre avec les produits distribués en France hexagonale et de renforcer les contrôles sur l’application effective de la loi Lurel.
 
@@ -2617,7 +2565,6 @@ Enfin, le pourcentage de femmes en surpoids ou obèses avant leur grossesse a au
 [^134]: 134 HAS. Surpoids et obésité chez la femme : dépistage et accompagnement. Février 2025
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 Encadré 13 : Centre d’examens de santé de Guadeloupe, une offre de prévention renforcée et structurée
 
@@ -2654,7 +2601,6 @@ En Guadeloupe et en Martinique, la part des accidents de la route impliquant l�
 [^138]: 138 Santé publique France, Bulletin de santé publique alcool – La Réunion, janvier 2025. Données urgences : réseau OSCOUR® ; données mortalité : CépiDC, Inserm.
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 Figure 24 : Consommation ingérée d’alcool dans les départements et régions d’outre-mer et dans l’Hexagone
 
@@ -2695,7 +2641,6 @@ Les interventions psychoéducatives de renforcement des CPS visent à favoriser 
 [^145]: 145 Étude Opinion Way réalisée en ligne auprès de 1 045 Français âgés de 18 ans et plus du 22 au 26 juin 2023 pour le compte de l’association SAF France.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 - la résistance à la pression des pairs ;
 
@@ -2740,7 +2685,6 @@ Ces vulnérabilités sont désormais intégrées au troisième Plan national d�
 [^149]: 149 HAS, juin 2026, https://www.has-sante.fr/jcms/p_4092688/fr/pertinence-du-dosage-de-la-chlordeconemie-et-prise-en-charge-des-patients
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 Depuis 2011, les échouements de sargasses sont devenus récurrents et de plus en plus intenses dans les Antilles françaises, avec des niveaux particulièrement élevés en 2025. Au titre d’un dispositif particulièrement innovant, rejoignant les préoccupations de préservation de la santé au travail des salariés comme de l’environnement, une subvention exceptionnelle a été accordée à la caisse générale de sécurité sociale (CGSS) de la Martinique pour contribuer à la mise en œuvre d’une barge de stockage de sargasses, puis d’élimination en haute mer (financement au titre du dispositif R. 422-8 du code de la sécurité sociale). Les côtes martiniquaises sont en effet fortement impactées par l’invasion de ces algues qui émettent sur les côtes, à la suite de leur décomposition, des émissions d’hydrogène sulfuré (H2S) et d’ammoniaque NH3 dangereuses pour la santé. Afin de soulager la collecte sur terre (exposant notamment des salariés à ces émissions dangereuses), une stratégie de gestion en mer du phénomène a été mise en place à l’aide de barrages et de collectes en mer, conformément aux orientations du Plan national de prévention et de lutte contre les sargasses 2022-2025. L’ARS a déployé depuis 2025 de nombreuses actions de prévention (consultations avancées, centres de répit, transferts de communautés éducatives et de leurs élèves d’un établissement exposé vers un établissement préservé, etc.). Un chantier sur la traçabilité de l’activité associée à cette crise environnementale est à ouvrir collectivement.
 
@@ -2757,12 +2701,11 @@ Source : Agence régionale de santé (ARS) Guyane.
 En Guyane, 57 % des femmes enceintes ont un taux supérieur au seuil de 10 µg/g de cheveu sur le Haut-Maroni, avec 100 % sur la commune de Maripasoula et 22 % sur la commune de Trois-Saut. Le dépistage de l’imprégnation au mercure est une priorité inscrite dans le Projet régional de santé 2018-2027 en Guyane et le Projet régional de santé environnement (PRSE) et qui se décline dans le Plan d’action régional de la Direction coordonnatrice de la gestion du risque (DCGDR) de Guyane.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 En décembre 2025, 321 prélèvements avaient été réalisés sur les années 2024-2025, ce qui correspond à un taux de pénétration de 55 % (rapport entre le nombre de personnes testées et le nombre de personnes ciblées). Parmi les personnes dépistées, 34 % présentaient un taux d’imprégnation au mercure supérieur ou égal à 11 µg/g de cheveu.
 
 <!-- tableau id=p075-t126 pages=75 -->
-Tableau 15 : Taux d’imprégnation au mercure en Guyane, en 2024 et 2025
+- **Titre** : Tableau 15 : Taux d’imprégnation au mercure en Guyane, en 2024 et 2025
 
 | Taux d’imprégnation (µg/g) | Nombre de prélèvements | Pourcentage de prélèvements |
 | --- | --- | --- |
@@ -2770,9 +2713,9 @@ Tableau 15 : Taux d’imprégnation au mercure en Guyane, en 2024 et 2025
 | Entre 2,5 et 11 | 153 | 47,66 % |
 | Supérieur ou égal à 11 | 109 | 33,96 % |
 | Nombre total de prélèvements | 321 | 100,00 % |
-<!-- /tableau -->
 
-Source : Caisse générale de sécurité sociale (CGSS), décembre 2025.
+- **Source** : Caisse générale de sécurité sociale (CGSS), décembre 2025.
+<!-- /tableau -->
 
 Au regard des résultats, il apparaît nécessaire de faciliter les dépistages précoces et d’étendre le financement dérogatoire par l’Assurance Maladie du dosage d’imprégnation mercurielle des femmes enceintes et des bébés à la naissance et des enfants jusqu’à 6 ans en Guyane.
 
@@ -2789,19 +2732,18 @@ Cette faible participation aux programmes de dépistages organisés des cancers 
 [^150]: 150 https://www.santepubliquefrance.fr/cancers
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 <!-- tableau id=p076-t083 pages=76 -->
-Tableau 16 : Bilan de participation aux dépistages des cancers, en 2025
+- **Titre** : Tableau 16 : Bilan de participation aux dépistages des cancers, en 2025
 
 | Indicateurs |  | GUADELOUPE | MARTINIQUE | GUYANE | RÉUNION | MAYOTTE | RÉSULTATS NATIONAUX |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Taux de dépistage du cancer colorectal | 30 % | 27,7 % | 3,4 % | 26,7 % | 1,6 % | 36,1 % |
 |  | Taux de dépistage du cancer col de l’utérus | 67,3 % | 63,4 % | 64,8 % | 69,2 % | 33,2 % | 72,2 % |
 |  | Taux de dépistage du cancer du sein | 51,1 % | 55,2 % | 33,6 % | 43,4 % | 18,5 % | 60 % |
-<!-- /tableau -->
 
-Champ : régime général ; janvier à décembre 2025. Source : Données du contrat pluriannuel de gestion (CPG).
+- **Champ** : régime général ; janvier à décembre 2025. Source : Données du contrat pluriannuel de gestion (CPG).
+<!-- /tableau -->
 
 ###### Le déploiement des dépistages organisés du cancer colorectal
 
@@ -2816,7 +2758,6 @@ La densité de l’offre de radiologie demeure faible dans les territoires ultra
 De plus, l’échographie mammaire constitue un examen complémentaire qui peut être associé à la mammographie dans certaines situations, notamment pour caractériser une anomalie détectée à la mammographie, analyser les seins denses ou orienter le diagnostic entre lésion bénigne et tumeur maligne. Cet examen ne bénéficiant pas de la prise en charge à 100 %, il peut constituer un motif de renoncement aux soins, notamment en absence de complémentaire santé.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 ###### Des leviers déjà activés pour améliorer la participation aux dépistages organisés des cancers
 
@@ -2863,7 +2804,6 @@ Actions :
 - distribution de supports d’information et suivi post-dépistage des compétences psychosociales.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 Pour améliorer la participation aux dépistages précoces, deux leviers peuvent être activés :
 
@@ -2884,7 +2824,6 @@ En 2024, 12,5 millions de personnes ont contracté le virus de la dengue dans le
 L’incidence de la leptospirose est 50 à 100 fois plus élevée dans les régions tropicales avec un taux de mortalité supérieur à 10 % au niveau mondial. En 2024, l’incidence de la leptospirose à La Réunion était proche de 25 pour 100 000 habitants (231 cas, dont plus de 80 % durant la saison des pluies, 169 cas en 2022). En France hexagonale, environ 600 cas sont diagnostiqués par an (incidence de 1 pour 100 000 habitants) et la recrudescence saisonnière a lieu en été et en automne.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 Figure 26 : Nombre de cas de leptospirose et taux d’incidence pour 100 000 habitants, année de début des signes, à La
 
@@ -2911,7 +2850,6 @@ Différentes campagnes et expérimentations ont eu lieu en outre-mer pour favori
 S’agissant de la leptospirose, l’ARS, la CGSS et les CHU de La Réunion ont lancé en septembre 2025 une campagne de vaccination à titre exceptionnel, intégralement prise en charge, orientée prioritairement sur les publics exposés.
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 Début 2025, face à la forte progression de l’épidémie de chikungunya, une campagne de vaccination a été lancée à La Réunion (à la suite de l’avis favorable de la HAS pour ce premier vaccin), en priorité pour les personnes de plus de 65 ans, les adultes ayant des comorbidités et les agents de la lutte antimoustiques. Pour la campagne vaccinale, 40 000 doses ont été acquises, dont 6 800 distribuées en pharmacie et 3 650 administrées. Pour la vaccination hors campagne, 2 262 vaccins ont été vendus par les grossistes, 1 500 ont été achetés par le CHU avec environ 1 000 personnes vaccinées hors campagne officielle.
 
@@ -2944,7 +2882,6 @@ L’âge des mères est également moins élevé en moyenne dans les Drom. Selon
 [^154]: 154 ENP-Drom 2021, SPF.
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 Les indicateurs de santé périnatale dans les Drom sont des marqueurs forts des inégalités de santé territoriales. D’après le sixième rapport de l’Enquête nationale confidentielle sur les morts maternelles (ENCMM, période 2013-2015), publié dans le Bulletin épidémiologique hebdomadaire de 2023, un décès maternel sur sept survient dans les Drom, et le ratio de mortalité maternelle y est plus de trois fois supérieur à celui de la France hexagonale (32 contre 9,5 décès pour 100 000 naissances vivantes).
 
@@ -2969,7 +2906,6 @@ Les Drom présentent une prévalence des infections sexuellement transmissibles 
 [^159]: 159 Sauvage, C., Balcon, C., Chazelle, É., Peuchant, O., Moreau, C., Lot, F. et al. Prévalence de l’infection à Chlamydia trachomatis, Neisseria gonorrhoeae et Mycoplasma genitalium chez les femmes et les hommes de 18-59 ans, en France hexagonale, enquête PrévIST. Bull Epidemiol Hebd. 2025, no 19-20, p. 392-403. https:// beh.santepubliquefrance.fr/beh/2025/19-20/2025_19-20_5.html
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 Figure 27 : Taux de découverte de séropositivité du virus de l’immunodéficience humaine (VIH) par région de domicile, par
 
@@ -2982,7 +2918,7 @@ Les taux de dépistage des IST dans les Drom sont en hausse depuis 2015160, nota
 Tableau 17 : Nombre de dépistages pour 1 000 affiliés au régime général, dans les départements et région d’outre-mer (Drom)
 
 <!-- tableau id=p082-t398 pages=82 -->
-entre septembre 2024 et décembre 2025
+- **Titre** : entre septembre 2024 et décembre 2025
 
 |  | Tests chlamydia et/ou gonorrhée | Tests syphilis | Tests hépatite B (VHB(a)) | Tests VIH(b) |
 | --- | --- | --- | --- | --- |
@@ -3003,7 +2939,6 @@ Source : Cnam.
 [^160]: 160 SNDS DCIR (tous régimes), profil national 32, laboratoires de biologie médicale (LBM) et bénéficiaires France entière, dépistages réalisés du 1er septembre 2024 au 31 décembre 2025 et mandatés jusqu’au 31 décembre 2025.
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 Figure 28 : Nombre de tests chlamydia, syphilis, hépatite B, VIH pour 1 000 affiliés du régime général, entre septembre 2024 et
 
@@ -3024,7 +2959,7 @@ Enfin, l’accès aux traitements, notamment antirétroviraux, peut s’avérer 
 Tableau 18 : Nombre de tests chlamydia, syphilis, hépatite B, VIH(a) pour 1 000 affiliés du régime général, entre septembre
 
 <!-- tableau id=p083-t575 pages=83 -->
-2024 et décembre 2025
+- **Titre** : 2024 et décembre 2025
 
 | Drom | Nombre de pharmacies actives en décembre 2025 | Nombre de bénéficiaires avec au moins un remboursement d’un produit de la classe ARV(b) |
 | --- | --- | --- |
@@ -3042,7 +2977,6 @@ Remarque : Des doublons de personnes sont possibles en cas de changement de rég
 Source : Cnam.
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 Afin de faciliter le recours au traitement et son observance, l’Assurance Maladie propose, après avis de la HAS et évolution réglementaire, d’autoriser la délivrance dérogatoire de traitements antirétroviraux pour trois mois, dans les Drom où le maillage officinal est insuffisant.
 
@@ -3075,7 +3009,6 @@ Il apparaît alors nécessaire de renforcer la mobilisation des acteurs autour d
 [^165]: 165 Conseil économique, social et environnemental (CESE), https://www.lecese.fr/sites/default/files/pdf/Avis/2026/2026_02_sante_OM.pdf
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 ###### Propositions
 
@@ -3104,7 +3037,6 @@ Il apparaît alors nécessaire de renforcer la mobilisation des acteurs autour d
 ###### - En étendant les compétences des professionnels de santé comme les infirmiers et infirmières pour le cancer du col de l’utérus. - En adaptant la communication aux assurés des Drom en collaboration avec les agences régionales de santé (ARS) (au-delà des initiatives locales).
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 ###### Proposition 8 : Aligner strictement les taux de sucre avec ceux des produits distribués en France hexagonale (Drom)
 
@@ -3129,7 +3061,6 @@ dosage d’imprégnation mercurielle des femmes enceintes et des bébés à la n
 -Mobiliser une coalition d’acteurs autour d’une campagne de vaccination contre les papillomavirus humains (HPV) dans les Drom : Assurance Maladie / agences régionales de santé / professionnels de santé / Éducation nationale avec gouvernance adaptée ; formation d’ambassadeurs thématiques au sein des communautés locales comme relais d’information et pour lutter contre les tabous.
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 3 Parcours de soins et qualité de la prise en charge : les évolutions structurantes nécessaires de notre système de santé
 
@@ -3164,7 +3095,6 @@ L’hôpital conserve un rôle essentiel, mais davantage centré sur les situati
 Cette organisation graduée permet de garantir le bon soin au bon endroit. Elle répond à un impératif de qualité pour les patients, tout en préservant les ressources hospitalières pour les situations qui requièrent réellement leur intervention et en assurant la soutenabilité de notre système de santé.
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 ###### 3.1 L’engagement patient : un levier de transformation et d’amélioration de la qualité des soins
 
@@ -3189,7 +3119,6 @@ La mesure des résultats de santé et le recueil de l’expérience des soins so
 [^168]: 168 Enquêtes de qualité de vie et de santé perçue dès les années 1970-1980, les QALY dans les années 1990...
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 Dans une perspective de recherche ou d’amélioration des soins à l’échelon individuel ou des organisations, de nombreux acteurs hospitaliers et de premiers recours, collèges nationaux des professions, agences régionales de santé (ARS), acteurs de la recherche (plateforme ComPaRe de l’Assistance publique – Hôpitaux de Paris (AP-HP), équipes de recherches en soins primaires170), mais également les associations de patients171 s’engagent dans ces démarches de recueil de l’expérience patient et d’engagement patient. La mobilisation des patients, principalement par la réponse à des questionnaires, pour évaluer les soins et la santé, a pris une importance croissante172 avec le déploiement du numérique en santé.
 
@@ -3198,7 +3127,7 @@ Ces initiatives ont été peu appréhendées dans leur ensemble, et ce, d’auta
 Tableau 20 : Représentation synthétique de la mobilisation de l’expérience des soins et des résultats de santé perçus par les
 
 <!-- tableau id=p089-t333 pages=89 -->
-patients dans les systèmes de santé
+- **Titre** : patients dans les systèmes de santé
 
 | Niveau d’action | Objectifs et usages | Exemple |
 | --- | --- | --- |
@@ -3224,7 +3153,6 @@ Source : Cnam
 [^175]: 175 Haute Autorité de santé (HAS). Partenariat en santé et patients partenaires : Guide et fiches pratiques [en ligne]. Saint-Denis-La Plaine : HAS, 30 juin 2026. https://www.has-sante.fr/jcms/p_4085651/fr/partenariat-en-sante-et-patients-partenaire [LIEN].
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 ###### 3.1.2 Recueillir l’expérience patient pour renforcer l’engagement patient : la clarification nécessaire des objectifs et usages
 
@@ -3259,7 +3187,6 @@ Le travail à mener pour déployer effectivement les PROMs va nécessiter des ef
 [^178]: 178 Lindström, C. et al. The implementation of the 2017 national policy on patient-reported outcomes in Denmark: An overview of developments after six years. Health Policy. 2023, vol. 130, article 104755. https://doi.org/10.1016/j.healthpol.2023.104755 [LIEN].
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 Le Pays de Galles179 a engagé dès 2014 une stratégie nationale de « prudent healthcare » où le recueil de PROMs et PREMs (Patient-Reported Experience Measures) constitue un des leviers opérationnels pour améliorer la qualité des soins. En raison de nombreuses initiatives locales non coordonnées de collecte de PROMs et PREMs, la priorité a été mise sur leur standardisation via le programme financé PPEP (PROMs, PREMs and Effectiveness Programme). Ce dernier comprend trois équipes complémentaires : une équipe technique pour le développement d’une plateforme numérique de recueil, une équipe d’appui auprès des acteurs locaux, et une équipe académique pour la construction/traduction des questionnaires et l’analyse des données. L’élaboration de parcours de recueil de PROMs mobilise les réseaux cliniques et consulte les patients, sans toutefois les intégrer formellement dans la gouvernance au niveau national. En 2020, la plateforme nationale comptait 30 PROMs et 60 000 répondants. Le programme, désormais porté par le Welsh Value in Health Centre créé en 2021, a depuis évolué vers une décentralisation s’appuyant sur des plateformes privées répondant à un cahier des charges. Il compte aujourd’hui 51 parcours nationaux. Chaque parcours standardise pour une pathologie ou un soin donné (par exemple, cancer de la prostate, arthroplastie de l’épaule…) les questionnaires à utiliser et les modalités de recueil (par exemple, moment du parcours où les mobiliser).
 
@@ -3286,7 +3213,6 @@ Ces constats ont été approfondis à l’occasion d’un séminaire internation
 [^180]: 180 Bourgueil, Y. et al. Politiques d’engagement des patients pour améliorer la qualité et l’efficience des systèmes de santé : quels enseignements tirer des expériences étrangères ?. Paris : Cnam / DGOS, juin 2026. Collection Comparaisons internationales, no 10. https://www.assurance-maladie.ameli.fr/etudes-et-donnees/2026-seminaire-international-politique-engagement-patient [LIEN]
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 ###### 3.1.3 Favoriser l’engagement des patients en soins primaires : consulter les patients, recueillir l’expérience des patients et coconstruire avec eux
 
@@ -3315,7 +3241,6 @@ La participation est intégrée dans les modèles de rémunération des structur
 Lors de la campagne 2025, sur 53 structures sollicitées, 39 (74 %) ont participé, sur une durée de deux à quatre semaines consécutives. Le taux de participation a atteint environ 25 %, avec de fortes disparités entre structures. En 2025, 75 % des répondants ont rempli le questionnaire directement dans la structure, via QR code (39 %) ou support numérique fourni sur place (38 %). Près d’un tiers des patients ont bénéficié d’une aide au remplissage.
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 Cette campagne de recueil s’inscrit en complémentarité des initiatives déjà déployées par certaines structures pour évaluer l’expérience ou la satisfaction de leurs patients. En parallèle, plusieurs ont maintenu leurs modalités habituelles de recueil : questionnaires internes, boîtes à idées, réunions de concertation ou encore échanges informels avec les patients.
 
@@ -3342,7 +3267,6 @@ Figure 31 : Répartition des répondants selon l’assistance reçue pour compl�
 Champ : L’analyse porte sur l’ensemble des patients ayant répondu au questionnaire dans le cadre de la campagne « Expérience Patient 2025 », menée du 14 avril 2025 au 6 juillet 2025. Source : Cnam (Campagne Expérience Patient 2025)
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 ###### Analyse des 7 500 réponses : des patients bénéficiant souvent d’un suivi régulier, de plus de 55 ans, globalement satisfaits de leur prise en charge avec des pistes d’amélioration sur le délai d’obtention d’un rendez-vous et le délai d’attente
 
@@ -3363,7 +3287,6 @@ L’analyse des motifs de consultation révèle que les consultations aiguës, l
 [^181]: 181 Les patients « médecin traitant » d’une structure sont l’ensemble des patients dont le médecin traitant exerce au sein de la structure.
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 Figure 34 : Répartition des répondants selon le motif principal du rendez-vous
 
@@ -3388,7 +3311,6 @@ Les retours sur le dernier rendez-vous sont positifs : plus de 95 % des patients
 Ces éléments, bien que minoritaires, soulignent des pistes concrètes d’amélioration pour renforcer la continuité et l’accessibilité des soins.
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 Figure 37 : Expérience des patients lors de leur dernier rendez-vous et de leur suivi en général
 
@@ -3411,7 +3333,6 @@ Les faits saillants qui ressortent de cette campagne sont les suivants :
 - Une mobilisation importante des équipes participant aux expérimentations et un taux de participation relativement élevé des patients, de l’ordre de 25 %.
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 - La grande majorité des patients qui initient le questionnaire vont jusqu’au bout, avec une durée de remplissage moyenne inférieure à cinq minutes.
 
@@ -3448,7 +3369,6 @@ L’enjeu est de débuter une dynamique de transformation pour l’ensemble des 
 Concrètement, l’Assurance Maladie propose d’intégrer dans un avenant à l’ACIP une déclaration d’intention par laquelle les partenaires conventionnels s’engagent à élaborer ensemble un programme national d’actions pour l’engagement patient en soins primaires, copiloté et évalué par les parties prenantes – professionnels, associations de patients et institutions.
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 En effet, soutenir l’engagement patient est avant tout une transformation culturelle, dont le moteur doit s’appuyer sur la motivation intrinsèque des professionnels, ancrée dans les valeurs professionnelles des soignants. La déclaration d’intention permettrait de travailler à un programme pluriannuel permettant de soutenir le développement du recueil et de l’utilisation de l’expérience patient en soins primaires. Il s’agirait de consolider des pratiques déjà existantes ou émergentes, de mobiliser différents leviers incitatifs (tels les cadres de la certification professionnelle182, les modalités de rémunération actuelles déjà identifiées sur cette thématique et visant à inciter à l’engagement dans la démarche, qu’il sera possible de renforcer progressivement par des incitations ciblées associées à des indicateurs adaptés). Le programme financerait principalement les systèmes d’information, les outils de recueil, le lien avec Mon espace santé, les ressources en langage clair et en FALC (facile à lire et à comprendre), la formation, l’animation et l’évaluation.
 
@@ -3485,7 +3405,6 @@ Le cadre actuel a permis d’initier la démarche et de laisser une marge de man
 [^184]: 184 Assurance Maladie [LIEN].
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 Forte de ces constats, l’Assurance Maladie propose de renommer cet indicateur en « Engagement des usagers », en accord avec la terminologie de la HAS185, et de le remodeler progressivement autour de trois actions cumulables, mais indépendantes.
 
@@ -3512,7 +3431,6 @@ Il s’agit d’outiller, par le recueil de l’expérience patient, des disposi
 [^188]: 188 Diabète, insuffisance cardiaque, syndromes coronariens chroniques (SCC), bronchopneumopathie chronique obstructive (BPCO) et maladie rénale chronique (MRC).
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 L’action pilote consisterait à systématiser le recueil de la perception des patients sur leur état de santé, et de l’inclure au maximum dans la pratique clinique des professionnels qui interviennent auprès du patient, afin d’adapter si nécessaire le plan de soins.
 
@@ -3537,7 +3455,6 @@ Les premières études envisagées sont dans le cadre du 100 % Santé et du forf
 \1. Le prescripteur de l’étude se connecte à Eval-Santé, par exemple, via son compte Pro Santé Connect. Il peut recevoir des QR codes/liens qu’il partage à ses patients afin qu’ils puissent répondre à son questionnaire. Il peut aussi renseigner directement les e-mails de ses patients pour qu’ils reçoivent de la plateforme un message d’invitation. Pour les établissements, une transmission est possible via les fichiers PMSI (programme de médicalisation des systèmes d’information – avec chiffrement des adresses e-mail) afin qu’Eval-Santé envoie les invitations souhaitées.
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 \2. Le patient qui reçoit l’e-mail d’enrôlement, ou qui flashe le QR code, se connecte avec France Connect, se crée un compte (ou s’identifie s’il en a déjà un) et peut répondre aux questionnaires pour lesquels le promoteur l’a enrôlé ainsi que retrouver tous les questionnaires auxquels il a déjà répondu.
 
@@ -3566,7 +3483,6 @@ Aujourd’hui, moins de la moitié des patients estiment avoir été bien inform
 [^194]: 194 Moins de la moitié des patients estiment avoir été bien informés sur les traitements. Étude Quavi-REIN, Agence de la biomédecine, 2018 [LIEN] ; 19 % des patients souhaitent vouloir passer à domicile et ils citent à 36 % comme obstacle que cela ne leur a jamais été proposé ou qu’ils ignoraient cette possibilité. Enquête Dialyse et qualité de vie de France Rein, 2023 [LIEN] ; 56 % des patients sont mal ou pas du tout informés sur l’hémodialyse à domicile ; 58 % des patients sont mal ou pas du tout informés sur la possibilité d’une greffe préemptive. Enquête Chois’Ir de Renaloo, 2025. [LIEN].
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 ###### Un cadre réglementaire qui se structure avec une obligation d’information des patients
 
@@ -3611,7 +3527,6 @@ Enfin, l’information délivrée par les professionnels doit s’accompagner d�
 [^197]: 197 Montalescot, L. et al. Patient perspectives on chronic kidney disease and decision-making about treatment. Discourse of participants in the French CKD-REIN cohort study. Journal of Nephrology, 2022, vol. 35, no 6, p. 1651-1659 [LIEN].
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 Des outils d’aide à la décision (Patient Decision Aids) existent et ont fait leurs preuves193. La méthode préconisée par la HAS pour favoriser l’engagement du patient dans son choix de traitement de suppléance repose sur la mobilisation de l’équipe de néphrologie, en particulier les infirmières et infirmiers, et sur plusieurs étapes, allant de l’information à la délibération et au choix, en s’appuyant sur différents outils (brochures, vidéos, partages d’expérience par d’autres patients lors de séances d’éducation thérapeutique (ETP)…) déjà bien développés, en particulier par les associations de patients France Rein et Renaloo. Des études ont également évalué qu’un dispositif structuré, associant des rendez-vous avec des coordinateurs formés à la décision médicale partagée, un outil de cartographie des options de traitement et un recueil des préférences, permettrait d’atteindre des taux de décision de haute qualité. De tels dispositifs amélioreraient la concordance entre le traitement initialement choisi et le traitement finalement suivi198 et rééquilibreraient la répartition des modalités de dialyse en faveur des options domiciliaires ou de greffe préemptive199.
 
@@ -3640,7 +3555,6 @@ Le calendrier vaccinal des personnes de 65 ans et plus cible neuf maladies infec
 [^201]: 201 https://www.insee.fr/fr/statistiques
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 Tableau 21 : Calendrier 2025 simplifié des vaccinations pour les personnes âgées de 65 ans et plus
 
@@ -3693,7 +3607,6 @@ Fin février 2026, on recense 14,5 millions d’assurés de 65 ans et plus. Parm
 [^204]: 204 Organisation de coopération et de développement économiques (OCDE). Routine vaccination. In : Health at a Glance 2025 : OECD Indicators. Paris : OECD Publishing, 2025, p. 126-127. https://doi.org/10.1787/8f9e3f98-en
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 Le fardeau médico-économique des infections respiratoires à prévention vaccinale est important et bien documenté205. 50 à 80 % des hospitalisations liées à la grippe concernent les 65 ans et plus et 90 % des 9 000 décès par an imputables à la grippe en moyenne surviennent chez les 65 ans et plus206. 60 % des admissions en réanimation et 95 % des décès du Covid-19 concernaient des 65 ans et plus. Le coût des pneumonies et des infections à pneumocoques chez les 65 ans et plus est estimé entre 2,7 et 3,4 milliards d’euros par an. Les pneumonies aiguës communautaires et les infections invasives à pneumocoque sont responsables de 240 000 hospitalisations par an chez les 65 ans et plus, et 13 000 décès annuels sont directement attribués à la pneumonie. Enfin, les coûts directs du VRS sont estimés à 152 millions d’euros par an chez les 65 ans et plus. Les infections à VRS sont responsables de 10 000 à 20 000 hospitalisations par an chez les 65 ans et plus.
 
@@ -3744,7 +3657,6 @@ Outre les professionnels de ville, les vaccins peuvent également être achetés
 [^207]: 207 Décret n° 2024-1132 du 4 décembre 2024. https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000050731158
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 Faciliter les opportunités de vaccination, en ville comme à l’hôpital, constitue un levier essentiel d’amélioration de la prévention et de réduction des complications évitables, en particulier pour les personnes atteintes de pathologies chroniques. Ces patients présentent en effet un risque accru de formes graves, de décompensations et d’hospitalisations liées à certaines infections respiratoires ou invasives, alors même que leur couverture vaccinale demeure insuffisante. Il apparaît donc nécessaire de multiplier les occasions de vaccination tout au long du parcours de soins, en levant les freins organisationnels, financiers et logistiques qui persistent aujourd’hui.
 
@@ -3773,7 +3685,6 @@ Mais la prévalence des états anxieux et EDC pourrait être sous-estimée chez 
 [^209]: 209 Léon, C., Gillaizeau, I., du Roscoät, E., Pelissolo, A. et Beck, F. Prévalence des états anxieux chez les 18-85 ans : résultats du Baromètre Santé publique France (2017-2021). Bull Epidemiol Hebd. 2025;(14):246-55. https://beh.santepubliquefrance.fr/
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 Si les personnes âgées déclarent moins d’états anxieux ou dépressifs que le reste de la population dans les enquêtes en population générale du Baromètre de Santé publique France, à l’inverse, la prévalence des assurés pris en charge pour une maladie psychiatrique augmente avec l’âge dans la cartographie des pathologies de l’Assurance Maladie issue des données du système national des données de santé (SNDS).
 
@@ -3806,7 +3717,6 @@ Les anxiolytiques sont des médicaments qui aident à lutter contre les symptôm
 [^218]: 218 Legrand, D., Roberge, P., Vanasse, A. et al. (2025). Association between benzodiazepines and dementia: A case-control study from Canadian health surveys and medico-administrative databases, Journal of the Neurological Sciences, 2025, vol. 479, art. no. 123746. https://doi.org/10.1016/j.jns.2025.123746.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 La durée maximale de leur prescription est limitée à quatre semaines pour les hypnotiques et à douze semaines pour les anxiolytiques dans leur autorisation de mise sur le marché (AMM), règles de bon usage régulièrement rappelées par la Haute Autorité de santé (HAS) et l’Agence nationale de sécurité du médicament et des produits de santé (ANSM)219.
 
@@ -3839,7 +3749,6 @@ Les hommes âgés dépassent plus souvent les repères de consommation d’alcoo
 [^225]: 225 Andler, R., Quatremère, G., Gautier, A., Nguyen-Thanh, V. et Beck, F. Consommation d’alcool : part d’adultes dépassant les repères de consommation à moindre risque à partir des données du Baromètre de Santé publique France 2021. Bulletin Épidémiologique Hebdomadaire, 2023, no 11, p. 178-186. http://beh.santepubliquefrance.fr/ beh/2023/11/2023_11_2.htm
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 ###### Les actions de l’Assurance Maladie pour la santé mentale des personnes âgées
 
@@ -3874,7 +3783,6 @@ Chez les personnes âgées traitées par benzodiazépines, les stratégies de d�
 [^232]: 232 Niznik, J. D., Collins, B. J., Armistead, L. T. et al. Pharmacist interventions to deprescribe opioids and benzodiazepines in older adults: A rapid review. Research in Social & Administrative Pharmacy : RSAP, 2022, vol. 18, no 6, p. 2913–2921. https://doi.org/10.1016/j.sapharm.2021.07.012
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 ###### 3.2.3 Valoriser au mieux l’évolution du métier infirmier afin de permettre une prise en charge à domicile de qualité pour les patients les plus dépendants
 
@@ -3903,7 +3811,6 @@ o La création d’une majoration dans le cadre du bilan de soins infirmiers (BS
 [^233]: 233 La réalisation d’un bilan de soins infirmiers (BSI) par l’infirmier ou l’infirmière permet de mettre en place un plan de soins personnalisé selon l’état de santé du patient. Le niveau (BSA/BSB/BSC) détermine le tarif de l’Assurance Maladie pour les actes infirmiers (par exemple, 13 euros pour un BSA – dépendance légère –, 28,70 euros pour un BSC – dépendance lourde).
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 ###### 3.2.4 Poursuivre les efforts en faveur d’un développement du repérage précoce des fragilités afin de ralentir la perte d’autonomie
 
@@ -3940,7 +3847,6 @@ Le diagnostic de MAMA repose sur un examen clinique, un bilan biologique, une im
 [^240]: 240 Livingston, G., Huntley, J., Liu, K. et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. The Lancet, 2024, vol. 404, no 10452, p. 572-628.
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 En 2023, 531 établissements proposaient une consultation mémoire en France, dont 85 % dans le secteur public. La file active de ces consultations s’élève à 277 700 patients, parmi lesquels 131 500 sont de nouveaux patients241.
 
@@ -3983,7 +3889,6 @@ Ces dispositifs spécialisés répondent aux besoins des patients et de leurs ai
 [^250]: 250 Bohic, D. N., Corlay, D., et Viossat, L.-C. Évaluation des dispositifs spécialisés de prise en charge des personnes atteintes de maladies neurodégénératives. Paris : Inspection générale des affaires sociales (Igas), juillet 2023. Rapport Igas, no 2021-104R. https://igas.gouv.fr/Evaluation-des-dispositifs-specialises-de-prise-en-charge-des-personnes
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 ###### 3.2.5 L’engorgement des parcours gériatriques : le cas spécifique des établissements autorisés en soins médicaux et de réadaptation
 
@@ -4012,7 +3917,7 @@ Quatre motifs253 (manifestations morbides principales ou diagnostics associés s
 Tableau 22 : Estimation des prises en charge moyennes pour l’Assurance Maladie : coûts d’une journée en SMR, Ehpad, SLD et
 
 <!-- tableau id=p113-t532 pages=113 -->
-HAD
+- **Titre** : HAD
 
 | Structure |  | Soins médicaux et de | Établissement d’hébergement pour personnes âgées dépendantes (Ehpad) | Soins de longue durée (SLD) | Hospitalisation à domicile (HAD) |
 | --- | --- | --- | --- | --- | --- |
@@ -4024,9 +3929,9 @@ HAD
 | › |  |  | Prix mensuel calculé sur la base du prix | (Hébergement/dépendance) |  |
 | › |  |  | hébergement par jour x 30 jours + tarif | Hébergement à la charge |  |
 | › |  |  | dépendance | des patients |  |
-<!-- /tableau -->
 
-Sources : Données de l’Agence technique de l’information sur l’hospitalisation (Atih) et portail pour-les-personnes-agees.gouv.fr255.
+- **Source** : Données de l’Agence technique de l’information sur l’hospitalisation (Atih) et portail pour-les-personnes-agees.gouv.fr255.
+<!-- /tableau -->
 
 [^251]: 251 Articles R. 6123-118 à R. 6123-126 du code de la santé publique et décret no 2022-24 du 11 janvier 2022.
 
@@ -4039,7 +3944,6 @@ Sources : Données de l’Agence technique de l’information sur l’hospitalis
 [^255]: 255 Les prix hébergement, tarifs dépendance et prestations affichés dans l’annuaire des Ehpad et SLD. Ces tarifs sont mentionnés à titre indicatif et issus des textes règlementaires et du site ma personne âgée : https://www.pour-les-personnes-agees.gouv.fr/ ; https://www.pour-les-personnes-agees.gouv.fr/vivre-dans-un-ehpad/comprendre-les-prix-en-ehpad/le-cout-des-soins-en-ehpad-et-en-usld-unites-de-soins-de-longue-duree
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 Pour le patient, rester hospitalisé peut avoir un effet délétère sur sa santé mentale et sociale ; lors d’un séjour hospitalier, les contraintes inhérentes à ces séjours ne permettent pas de maintenir une vie sociale et familiale équivalente au domicile, notamment. Parallèlement, les séjours en SMR présentent un montant moyen facturable par jour d’hospitalisation (en SMR polyvalent ou gériatrique avec moins d’un acte par jour de présence en semaine) d’environ 240 euros, ce qui s’avère supérieur aux autres hébergements, comme les séjours en Ehpad, en soins de longue durée (SLD) ou à domicile.
 
@@ -4078,7 +3982,6 @@ Par ailleurs, les procédures de protection juridique (tutelle, curatelle) pourr
 [^257]: 257 Atih. Soins médicaux et de réadaptation : Analyse de l’activité hospitalière 2024. Lyon : Atih, 2024. https://www.atih.sante.fr/sites/default/files/public/content/5093/smr_aah24_0.pdf
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 ###### Développer les solutions d’hébergement temporaire en sortie de soins médicaux et de réadaptation
 
@@ -4117,7 +4020,6 @@ Les établissements d’hébergement pour personnes âgées dépendantes (Ehpad)
 [^258]: 258 Note d’information no DGCS/SD3A/2024/105 du 8 juillet 2024 relative aux orientations nationales sur l’hébergement temporaire en sortie d’hospitalisation.
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 En Île-de-France, en 2024, le dispositif HT-SH259 reposait sur 209 places réparties dans 38 structures, avec un taux de recours moyen de 43 %, variable selon les territoires. À l’issue du séjour (28 jours en moyenne), les trajectoires des bénéficiaires sont diversifiées : retour à domicile (35 %), entrée en établissement (33 %), réhospitalisation (19 %) ou décès (5 %).
 
@@ -4146,7 +4048,6 @@ Les résidents, majoritairement féminins (72 %), sont âgés en moyenne de 87 a
 [^261]: 261 Deux options tarifaires existent en Ehpad : le tarif partiel qui couvre les charges de personnels infirmiers et aides-soignants, le temps de médecin coordonnateur ainsi qu’une partie du matériel médical et le tarif global qui couvre, en plus des postes couverts par le tarif partiel, les consultations d’omnipraticiens, l’ensemble des soins d’auxiliaires médicaux, les examens de radiologie légère et les examens de biologie courante.
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 Figure 42 : Structure par âge et par sexe des résidents de 65 ans et plus accueillis en Ehpad, en 2023
 
@@ -4161,7 +4062,7 @@ Les hospitalisations aux âges élevés sont fréquentes. La plus grande dépend
 Le recours hospitalier des résidents en Ehpad concerne, d’abord, les hospitalisations en court séjour, médecine chirurgie, obstétrique (MCO), avec 43 % des résidents en Ehpad en 2023 hospitalisés au moins une fois en 2023-2024 et en moyenne 2,6 séjours par résident. Les hospitalisations en psychiatrie sont moins courantes (2,0 séjours par résident en moyenne), pour lesquelles on dénombre 1,1 % de résidents263. Entre 2018 et 2023, le recours hospitalier des résidents en Ehpad a baissé pour les hospitalisations MCO et psychiatriques (Tableau 23).
 
 <!-- tableau id=p117-t504 pages=117 -->
-Tableau 23 : Part de résidents ayant recours aux services hospitaliers, selon le type de recours, en 2018 et 2023
+- **Titre** : Tableau 23 : Part de résidents ayant recours aux services hospitaliers, selon le type de recours, en 2018 et 2023
 
 |  | 2018 | 2023 |
 | --- | --- | --- |
@@ -4184,7 +4085,6 @@ Par ailleurs, deux types d’hospitalisations se distinguent en fonction du mode
 [^264]: 264 Les groupes homogènes de séjours (GHS) correspondent aux tarifs des groupes homogènes de malades (GHM), c’est-à-dire au coût du séjour. Il est à noter que les GHS des établissements ex-OQN (ex-objectif quantifié national – privés commerciaux) ne comprennent pas les honoraires médicaux à la différence des GHS des établissements ex-DGF (ex-dotation globale de fonctionnement – publics et ESPIC). Ces honoraires des établissements ex-OQN n’ont pas été pris en compte dans la valorisation des séjours MCO.
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 ###### Les hospitalisations en médecine, chirurgie, obstétrique avec entrée par le service des urgences représentent 44 % des séjours en médecine, chirurgie, obstétrique des résidents en Ehpad
 
@@ -4215,7 +4115,6 @@ Ces séjours, s’ils sont plus nombreux que ceux avec entrée par le service de
 [^265]: 265 Pour les sorties d'hospitalisation, la distinction entre domicile ou Ehpad n'est pas possible dans les bases de données.
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 Tableau 24 : Caractéristiques des séjours et des résidents en fonction du type de recours, en 2023 et 2024
 
@@ -4242,7 +4141,6 @@ Au global, que ce soit pour la BPCO, les complications liées au diabète, la d�
 [^266]: 266 L’indicateur « Hospitalisation potentiellement évitable » (HPE) utilisé a été établi par la direction générale de l’offre de soins (DGOS) et l’Agence technique de l’information sur l’hospitalisation (Atih). Il concerne six affections : l’asthme, la BPCO, l’insuffisance cardiaque, les complications du diabète à court terme, l’angine de poitrine sans infarctus du myocarde et la déshydratation. Ces HPE ont été sélectionnées en appliquant des critères d’inclusion sur les diagnostics principaux et sur l’âge, et d’exclusion sur les diagnostics associés significatifs, et sur certains types de séjours, telles les prestations interétablissements, les séances et les séances réalisables en hospitalisation.
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 Tableau 25 : Part des patients hospitalisés pour une hospitalisation potentiellement évitable (HPE), selon qu’ils sont résidents
 
@@ -4271,7 +4169,6 @@ Champ : France entière. Source : Cnam (SNDS).
 [^267]: 267 Les HPE relatives à l’angine de poitrine et à l’asthme n’ont pas fait l’objet d’analyses plus fines compte tenu de leurs faibles effectifs chez les résidents en Ehpad.
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 La part des patients hospitalisés pour une HPE « déshydratation » ne suit pas la même tendance, selon que les patients résident ou non en Ehpad. Pour les résidents en Ehpad, on constate une diminution de la part des patients hospitalisés pour HPE « déshydratation » à mesure que l’âge augmente, alors que celle-ci ne fait qu’augmenter avec l’âge, pour les autres consommants. Entre 65 et 90 ans, la part des résidents en Ehpad avec ce type de HPE est surreprésentée (de + 0,9 point au maximum). Le point de bascule s’établit à 91 ans, où la part des autres consommants avec HPE « déshydratation » devient supérieure à celle des résidents en Ehpad (Figure 44).
 
@@ -4298,7 +4195,6 @@ Ehpad : établissement d’hébergement pour personnes âgées dépendantes
 Champ : France entière. Source : Cnam (SNDS).
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
 
 Figure 46 : Part des patients avec une hospitalisation potentiellement évitable (HPE) « complications liées au diabète » sur
 
@@ -4319,14 +4215,14 @@ Ce constat est cependant à relativiser, du fait des faibles écarts observés e
 Parmi les résidents en Ehpad, 28,9 % (en légère hausse par rapport à 2018) se sont rendus aux urgences sans nécessité d’hospitalisation. Ces résidents ont eu, en moyenne, 1,6 passage aux urgences non suivi d’hospitalisation, en 2023-2024 (Tableau 26).
 
 <!-- tableau id=p122-t525 pages=122 -->
-Tableau 26 : Part de résidents ayant recours aux urgences non suivies d’hospitalisation, en 2018 et 2023
+- **Titre** : Tableau 26 : Part de résidents ayant recours aux urgences non suivies d’hospitalisation, en 2018 et 2023
 
 |  | 2018 | 2023 |
 | --- | --- | --- |
 | Passages aux urgences non suivis d’une hospitalisation | 28,2 % | 28,9 % |
-<!-- /tableau -->
 
-Champ : France entière. Source : Cnam (SNDS).
+- **Champ** : France entière. Source : Cnam (SNDS).
+<!-- /tableau -->
 
 De grandes disparités entre Ehpad existent concernant ce recours. Alors que les 10 % d’Ehpad avec les plus faibles taux de résidents passés par les urgences sans hospitalisation présentent un taux inférieur à 13,9 %, à l’opposé, les 10 % d’Ehpad dont le recours est plus élevé affichent un taux supérieur à 45,3 %, soit un recours 3,3 fois plus élevé.
 
@@ -4337,12 +4233,11 @@ Ces résultats sont les mêmes, que l’Ehpad soit en tarif global ou en tarif p
 On observe également un gradient concernant la polypathologie : les Ehpad ayant une part importante de résidents polypathologiques ont un recours plus élevé aux urgences par rapport aux Ehpad avec une part plus faible de résidents polypathologiques (Tableau 27).
 
 <!-- p. 123 -->
-<!-- pied-page: 123 -->
 
 Tableau 27 : Caractéristiques de l’ensemble des établissement d’hébergement pour personnes âgées dépendantes (Ehpad), en fonction de la part de résidents avec passages par les urgences non suivis d’hospitalisation (classement en percentile), en 2023
 
 <!-- tableau id=p123-t090 pages=123 -->
-et 2024
+- **Titre** : et 2024
 
 |  |  | Total | Tous Ehpad › Total | Tous Ehpad › 10 % des Ehpad avec le recours le plus faible (< 13,9 %) | Tous Ehpad › 10 % des Ehpad avec un recours médian | Tous Ehpad › 10 % des Ehpad avec le recours le plus élevé (> 45,3 %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4371,7 +4266,6 @@ Les Ehpad en tarif global, d’une part, et avec PUI, d’autre part, accueillen
 Champ : France entière. Source : Cnam (SNDS).
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 ###### 3.3 Déterminants de l’activité des hôpitaux publics en médecine, chirurgie et obstétrique
 
@@ -4410,7 +4304,6 @@ Récemment, dans un rapport sur la situation financière des hôpitaux publics27
 [^278]: 278 IGF et Igas. Face à la gravité de la situation financière des hôpitaux publics, renforcer l'efficience par une intégration territoriale. Paris : IGF : Igas, 2025.
 
 <!-- p. 125 -->
-<!-- pied-page: 125 -->
 
 Dans ce contexte, ce chapitre étudie l’évolution des ressources hospitalières, des caractéristiques des patients (vieillissement de la population, entre autres), des séjours, avec l’objectif de mesurer l’évolution de l’activité entre 2017 et 2023, en s’intéressant notamment aux années pré et post-Covid – hors 2020279, une fois prise en compte l’évolution de l’ensemble de ces facteurs.
 
@@ -4461,7 +4354,6 @@ Dans cette étude, les hôpitaux publics sont considérés au niveau de l’enti
 [^287]: 287 On attribue à chaque GHM absent en 2017 (environ 50 GHM) un coût qui correspond au coût médian des 10 GHM les plus proches. On calcule ensuite un coût moyen tous séjours confondus par hôpital qui inclut ces séjours imputés. Puis, on répète cette opération 1 000 fois (Bootstrap). Pour chaque hôpital, chaque année, les 1 000 coûts ainsi obtenus présentaient une variabilité très faible et démontraient la robustesse de la méthode d’imputation. Au final, plus de 99 % des séjours ont un coût associé mesuré à partir de l’Étude nationale des coûts 2017.
 
 <!-- p. 126 -->
-<!-- pied-page: 126 -->
 
 et des Hospices civils de Lyon (HCL), qui sont, quant à eux, considérés au niveau des sites géographiques. En 2023, on dénombrait ainsi 631 hôpitaux comprenant 79 centres hospitaliers universitaires (CHU), 427 centres hospitaliers (centres hospitaliers – CH), hors anciens hôpitaux locaux, et 125 centres hospitaliers anciens hôpitaux locaux (HL)288, réalisant 10,6 millions de séjours en médecine, chirurgie, obstétrique (MCO) en hospitalisation complète ou ambulatoire (hors séances) auprès de l’ensemble de la population. Ce nombre d’hôpitaux est resté stable entre 2017 et 2023. L’objectif de cette étude étant d’analyser l’évolution de l’activité par lit des hôpitaux publics au cours du temps, plusieurs critères de sélection ont été appliqués289 et, au final, 554 hôpitaux ont été étudiés (86 % des hôpitaux initiaux), composés de 73 CHU (92 %), 405 CH (95 %) et 76 HL (61 %), qui réalisaient 10,5 millions de séjours en 2023 (99 % des séjours initiaux).
 
@@ -4482,10 +4374,9 @@ Concernant l’activité par lit, on observe une évolution relativement similai
 [^289]: 289 Chaque hôpital doit i) être présent toutes les années de la période étudiée et avoir des effectifs renseignés strictement positifs de médecins salariés, d’infirmiers, d’aides-soignants, et de lits et places (581 hôpitaux) ; ii) avoir un nombre minimum de séjours chaque année (au moins 48 séjours, soit le premier percentile de la distribution des hôpitaux selon leur nombre de séjours annuels ; 577 hôpitaux) ; et iii) avoir un nombre de séjours ou de lits et places dont l’évolution annuelle n’est pas atypique (plus de 100 % d’augmentation ou 50 % de diminution d’une année sur l’autre) et pourrait résulter de fermetures ou d’ouvertures de sites (554 hôpitaux).
 
 <!-- p. 127 -->
-<!-- pied-page: 127 -->
 
 <!-- tableau id=p127-t068 pages=127 -->
-Tableau 28 : Activité(a), nombre de séjours, personnels et blocs opératoires des hôpitaux publics étudiés, par taille, en 2017 et
+- **Titre** : Tableau 28 : Activité(a), nombre de séjours, personnels et blocs opératoires des hôpitaux publics étudiés, par taille, en 2017 et
 
 | 2023, et leur évolution › Toutes catégories d'hôpitaux CHU CH HL | Tous hôpitaux N : 554 73 13% 405 73% 76 14% En volume 2017 2023 Evol. | 2023, et leur évolution › Plus de 20 000 séjours annuels N : 175 55 31% 119 68% 1 0,6% Moyenne (écart-type) 2017 2023 Evol. | De 5 000 à 20 000 séjours annuels N : 174 5 2,9% 168 97% 1 0,6% Moyenne (écart-type) 2017 2023 Evol. | Moins de 5 000 séjours annuels N : 205 13 6,3% 118 58% 74 36% Moyenne (écart-type) 2017 2023 Evol. | Moins de 5 000 séjours annuels N : 205 13 6,3% 118 58% 74 36% Moyenne (écart-type) 2017 2023 Evol. |
 | --- | --- | --- | --- | --- | --- |
@@ -4546,7 +4437,6 @@ Plus de 20 000 séjours annuels De 5 000 à 20 000 séjours annuels Moins de 5 0
 Sources : Traitement Cnam, données du programme de médicalisation des systèmes d’information (PMSI), de la statistique annuelle des établissements de santé (SAE) et de l’Étude nationale des coûts (ENC).
 
 <!-- p. 128 -->
-<!-- pied-page: 128 -->
 
 ###### Une prise en charge des patients qui s’est complexifiée dans toutes les catégories d’hôpitaux publics
 
@@ -4561,7 +4451,7 @@ De même, les missions connexes nécessitent du temps de personnel et peuvent im
 Tableau 29 : Case-mix, diversité des hospitalisations et missions connexes aux séjours des hôpitaux publics étudiés, par taille,
 
 <!-- tableau id=p128-t404 pages=128 -->
-en 2017 et 2023, et leur évolution
+- **Titre** : en 2017 et 2023, et leur évolution
 
 | Case-mix(a) moy. (écart-type) Age › Taux de femme | Tous tailles d'hôpitaux N : 554 2017 2023 Evol. › 61,9 (13) 62,9 (13) 1,5% › 55% (5%) 54% (5%) -1 | Tous tailles d'hôpitaux N : 554 2017 2023 Evol. › 61,9 (13) 62,9 (13) 1,5% › ,8% | Plus de 20 000 séjours De 5 000 à 20 000 séjours Moins de 5 000 séjours N : 175 N : 174 N : 205 2017 2023 Evol. 2017 2023 Evol. 2017 2023 Evol. › 52,1 (7) 53,0 (8) 1,7% 57,0 (7) 58,6 (7) 2,9% 74,5 (10) 74,8 (10) 0,5% › 53% (3%) 53% (4%) 0,0% 55% (4%) 55% (4%) 0,0% 56% (7%) 55% (6%) -1 | Plus de 20 000 séjours De 5 000 à 20 000 séjours Moins de 5 000 séjours N : 175 N : 174 N : 205 2017 2023 Evol. 2017 2023 Evol. 2017 2023 Evol. › 52,1 (7) 53,0 (8) 1,7% 57,0 (7) 58,6 (7) 2,9% 74,5 (10) 74,8 (10) 0,5% › 53% (3%) 53% (4%) 0,0% 55% (4%) 55% (4%) 0,0% 56% (7%) 55% (6%) -1 | Plus de 20 000 séjours De 5 000 à 20 000 séjours Moins de 5 000 séjours N : 175 N : 174 N : 205 2017 2023 Evol. 2017 2023 Evol. 2017 2023 Evol. › 52,1 (7) 53,0 (8) 1,7% 57,0 (7) 58,6 (7) 2,9% 74,5 (10) 74,8 (10) 0,5% › 53% (3%) 53% (4%) 0,0% 55% (4%) 55% (4%) 0,0% 56% (7%) 55% (6%) -1 | Plus de 20 000 séjours De 5 000 à 20 000 séjours Moins de 5 000 séjours N : 175 N : 174 N : 205 2017 2023 Evol. 2017 2023 Evol. 2017 2023 Evol. › 52,1 (7) 53,0 (8) 1,7% 57,0 (7) 58,6 (7) 2,9% 74,5 (10) 74,8 (10) 0,5% › 53% (3%) 53% (4%) 0,0% 55% (4%) 55% (4%) 0,0% 56% (7%) 55% (6%) -1 | Plus de 20 000 séjours De 5 000 à 20 000 séjours Moins de 5 000 séjours N : 175 N : 174 N : 205 2017 2023 Evol. 2017 2023 Evol. 2017 2023 Evol. › 52,1 (7) 53,0 (8) 1,7% 57,0 (7) 58,6 (7) 2,9% 74,5 (10) 74,8 (10) 0,5% › 53% (3%) 53% (4%) 0,0% 55% (4%) 55% (4%) 0,0% 56% (7%) 55% (6%) -1 | Plus de 20 000 séjours De 5 000 à 20 000 séjours Moins de 5 000 séjours N : 175 N : 174 N : 205 2017 2023 Evol. 2017 2023 Evol. 2017 2023 Evol. › 52,1 (7) 53,0 (8) 1,7% 57,0 (7) 58,6 (7) 2,9% 74,5 (10) 74,8 (10) 0,5% › ,8% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4580,9 +4470,9 @@ en 2017 et 2023, et leur évolution
 |  |  |  |  |  |  |  |  | 2% |
 | › ACE(j), milliers de patient x jour | 112 (140) 121 (155) 8, | 1% | 263 (157) 287 (179) 8, |  | 8% 78 (32) 82 (35) 5, | 3% 11 (15) 12 (19) 9, |  | 7% |
 | Urgence, milliers de patient x jour a Case-mix calculé à partir des séjours hospitaliers et des caractéristiques des patients: par exemple, l'âge d'un patient ayant N séjours dans un hôpital donné sera comptabilisé N fois pour le calcul de l'âge moyen. b Indice de morbidité et mortalité prédictif de la mortalité à 2 ans (M ortality-Related M orbidity Index, M RM I) prédictif de la mortalité à deux ans. (Constantinou P and all. Journal of Clinical Epidemiology, 2018; 103, 60-70) c C2S : Complémentaire santé solidaire. Avant sa mise en place en 2019, est dans ce travail assimilée à la couverture mutuelle universelle (CM U) ou l'aide à la complémentaire santé (ACS). d Indice de défavorisation élaboré pour les communes, basé sur le salaire médian, le taux de chômage, le taux d'ouvrier, le taux de personnes avec le baccalauréat e APL : L’indicateur d’accessibilité potentielle localisée (APL) mesure l’adéquation spatiale entre l’offre et la demande de soins de premier recours à un échelon géographique fin f Taux de séjours avec des patients hospitalisés pour lesquels au moins un forfait pour réanimation, soins intensifs ou surveillance continue a été facturé g CM D : Catégorie majeur de diagnostic, répartissant l'ensemble des séjours hospitaliers en différentes catégories au nombre de 27 (hors séances) h GHM : Groupe homogène de maladie, environ 2500 GHM caractérise l'ensemble des séjours hospitaliers i ACE : actes et consultations externes. "patient x jour" s'entend comme un nombre de patient pour un jour donné ; un patient venant X jours différents sera comptabilisé X fois | 24 (26) 24 (26) -2 | ,3% | 54 (25) 54 (26) -0,7% 19 (9) 18 (9) -4, |  |  | 6% 3,3 (5) 2,8 (5) -1 |  | 4% |
-<!-- /tableau -->
 
-Sources : Traitement Cnam, données du programme de médicalisation des systèmes d’information (PMSI) et de la statistique annuelle des établissements de santé (SAE).
+- **Source** : Traitement Cnam, données du programme de médicalisation des systèmes d’information (PMSI) et de la statistique annuelle des établissements de santé (SAE).
+<!-- /tableau -->
 
 [^290]: 290 Indice de morbidité et mortalité (Mortality-Related Morbidity Index, MRMI) prédictif de la mortalité à deux ans. (Constantinou, P. et al. Journal of Clinical Epidemiology, 2018; 103, 60-70).
 
@@ -4595,7 +4485,6 @@ Sources : Traitement Cnam, données du programme de médicalisation des système
 [^294]: 294 Taux de séjours avec des patients hospitalisés pour lesquels au moins un forfait de réanimation, soins intensifs ou surveillance continue a été facturé.
 
 <!-- p. 129 -->
-<!-- pied-page: 129 -->
 
 ###### 3.3.2 Les caractéristiques des établissements selon l’évolution de leur activité par lit
 
@@ -4616,14 +4505,13 @@ Source : Calculs Cnam.
 Pour les établissements qui présentent une augmentation de leur activité (groupe « hausse »), celle-ci s’explique majoritairement (66 %) par une contribution positive des ressources en personnel, en particulier une augmentation du nombre de médecins (20,5 %) et du nombre d’infirmiers et d’infirmières (24,6 %), ainsi qu’une contribution positive associée à la diminution du nombre de lits au profit de places (6,8 %) (Tableau 30).
 
 <!-- p. 130 -->
-<!-- pied-page: 130 -->
 
 Des changements dans les caractéristiques de la patientèle, notamment la diminution du taux de patients hospitalisés bénéficiaires de la Complémentaire santé solidaire, ont également contribué à cette hausse d’activité, bien que plus modestement (9,6 %). À l’inverse, la hausse des consultations externes, des séances, ainsi que la diminution du nombre de séjours en réanimation, ont contribué négativement à l’activité par lit observée (- 4,4 %, - 3,0 % et - 4,2 %, respectivement), malgré une diminution de la durée moyenne de séjour et une augmentation du taux de chirurgie qui l’ont favorisée (+ 2,7 % et + 1,1 %, respectivement).
 
 Finalement, l’augmentation de l’activité par lit, et qui n’est pas en lien avec l’ensemble des facteurs cités précédemment, explique un tiers (34,1 %) de la hausse d’activité par lit observée entre 2017 et 2023 pour ces 288 hôpitaux. Cela traduit des « gains de productivité » dont les causes ne sont pas directement mesurables au moyen des éléments disponibles dans les bases de données utilisées.
 
 <!-- tableau id=p130-t187 pages=130 -->
-Tableau 30 : Décomposition de l’écart moyen d’activité par lit observée entre 2017 et 2023
+- **Titre** : Tableau 30 : Décomposition de l’écart moyen d’activité par lit observée entre 2017 et 2023
 
 | Nombre d'hôpitaux Différence d'activité par lit observée entre 2017 et 2023 à expliquer par les ressources Lits Médecins Personnel infirmier Aide-soignants Autre personnel Plateau technique Total expliqué par les ressources (a) par les caractéristiques des patients Indice de comorbidité Taux de C2S APL au MG Indice de défavorisation (5e quintile) Total expliqué par les caractéristiques des patients (b) par les caractéristiques de l'activité Durée moyenne de séjour (>1) Taux de chirurgie Taux d'ACE Taux de passages aux urgences Taux de séjours en réanimation Taux de séances Taux de décès | (1) Hôpitaux avec une baisse d'activité par lit observée (groupe "baisse") 266 -13,8% Différence expliquée Effet marginal (en %) › -0,241 0,3% 0,033 -2,2% 0,065 0,4% 0,017 ns -0,010 ns -0,002 ns -1,5% › 0,032 -1,4% -0,468 -1,5% 0,117 0,6% -0,009 ns -2,3% › -0,036 20,5% 0,210 ns 0,000 ns -0,026 -0,1% 0,152 ns 0,035 ns -0,368 1,9% | (2) Hôpitaux avec une hausse d'activité par lit observée (groupe "hausse") 288 11,0% Différence expliquée Effet marginal (en %) › -0,080 6,8% 0,067 20,5% 0,124 24,6% -0,021 ns 0,048 12,2% 0,018 2,4% 66,6% › 0,029 2,5% -0,710 6,8% 0,078 -0,7% -0,288 1,0% 9,6% › -0,027 2,8% 0,246 1,1% -0,008 -4,4% -0,013 1,1% 1,093 -4,2% -0,079 -3,0% 0,192 ns |
 | --- | --- | --- |
@@ -4646,7 +4534,6 @@ Concernant les 266 hôpitaux dont l’activité par lit observée a diminué (gr
 Au final, 20 % de la baisse d’activité par lit, observée au sein de ces 266 hôpitaux, est expliquée par une augmentation de la durée moyenne des séjours et 80 % de cette baisse est due à une variation négative de l’activité par lit, indépendamment de l’ensemble des facteurs étudiés dans cette analyse (nombre de professionnels de santé, caractéristiques des patients, etc.).
 
 <!-- p. 131 -->
-<!-- pied-page: 131 -->
 
 Le Tableau 31 ci-dessous présente, en moyenne, les caractéristiques de ces deux groupes d’hôpitaux et leurs évolutions entre 2017 et 2023. Parmi les 266 hôpitaux du groupe « baisse », plus de la moitié sont des hôpitaux de « petite » taille (moins de 5 000 séjours annuels). À l’inverse, ces « petits » hôpitaux sont plus de deux fois moins nombreux au sein du groupe « hausse », et les « grands » hôpitaux (plus de 20 000 séjours annuels) y sont deux fois plus nombreux (41 %, contre 21 % parmi les hôpitaux en recul d’activité). Cette différence de taille entre les deux groupes se traduit logiquement par une différence de ressources : les hôpitaux du groupe « baisse » comptaient en moyenne 123 ETP de médecins en 2023, contre 216 parmi les hôpitaux du groupe « hausse », avec une évolution similaire entre 2017 et 2023 (+ 17 % en moyenne dans les deux groupes).
 
@@ -4667,7 +4554,6 @@ La Figure 49 (infra) présente l’évolution de l’activité par lit en moyenn
 La baisse d’activité par lit est plus marquée en 2021 chez les « petits » hôpitaux (environ - 10 % par rapport à 2017) que chez les hôpitaux « moyens » (- 5,8 % par rapport à 2017). Les « grands » hôpitaux n’ont, en revanche, pas subi de baisse significative d’activité par lit en 2021 (par rapport au niveau de 2017), et avaient en 2023 un niveau d’activité comparable à celui de 2017. Les hôpitaux « moyens » avaient, en 2023, une activité par lit inférieure au niveau atteint en 2017 (- 4 %), mais en reprise par rapport à 2021 (+ 1,4 %). Les petits hôpitaux semblent avoir été impactés plus durablement par la perte d’activité survenue entre 2019 et 2021 avec, en 2023, un niveau d’activité par lit toujours inférieur de 10 % à celui de 2017. Il semble que pour ces hôpitaux, les conséquences de la crise sanitaire se ressentent de façon plus durable que pour les hôpitaux de plus grande taille, et la reprise d’un niveau d’activité comparable à celui atteint à la fin des années 2010 ne pourrait s’observer qu’à partir des années 2024, voire 2025.
 
 <!-- p. 132 -->
-<!-- pied-page: 132 -->
 
 Figure 49 : Évolution moyenne de l’activité par lit des hôpitaux publics, indépendamment de l’évolution des ressources en
 
@@ -4692,7 +4578,6 @@ D’autres explications à ces variations d’activités peuvent être avancées
 [^295]: 295 IGF, Igas. Face à la gravité de la situation financière des hôpitaux publics, renforcer l'efficience par une intégration territoriale. Paris : IGF : Igas, février 2026. Rapport IGF no 2025-E-023-02, Rapport IGAS no 2025-030R.
 
 <!-- p. 133 -->
-<!-- pied-page: 133 -->
 
 Encadré 22 : Modélisation économétrique de l’activité hospitalière de médecine, chirurgie, obstétrique (MCO)
 
@@ -4731,7 +4616,6 @@ Enfin, le modèle introduit des constantes propres à chaque hôpital (Πℎ+ �
 [^302]: 302 Voir la note de bas de page 293.
 
 <!-- p. 134 -->
-<!-- pied-page: 134 -->
 
 ###### 3.4 Face à une offre de soins inégalement répartie, fluidifier les parcours et structurer des plans d’action locaux et partenariaux pour répondre aux enjeux sanitaires des territoires ultramarins
 
@@ -4758,14 +4642,13 @@ La Guyane et Mayotte présentent une sous-densité critique pour toutes les prof
 [^304]: 304 Insee, 2024.
 
 <!-- p. 135 -->
-<!-- pied-page: 135 -->
 
 Les densités de sages-femmes sont aussi globalement plus élevées, particulièrement en Martinique, et les densités de chirurgiens-dentistes libéraux sont légèrement supérieures à l’Hexagone (hors Mayotte et Guyane), malgré un recours aux soins dentaires plus faible.
 
 Si le maillage de la médecine générale libérale apparaît plutôt solide dans ces territoires, les Drom accusent à l’inverse un retard marqué pour la médecine spécialisée libérale, aggravé par un vieillissement démographique critique des spécialistes libéraux dans les Antilles. La faiblesse de l’offre libérale est néanmoins partiellement compensée par une densité relativement élevée de médecins hospitaliers, proche de 100 contre 78,6 au national, traduisant une médecine spécialisée centrée sur l’hôpital.
 
 <!-- tableau id=p135-t224 pages=135 -->
-Tableau 32 : Densités de professionnels de santé libéraux et hospitaliers pour 100 000 habitants, en 2025
+- **Titre** : Tableau 32 : Densités de professionnels de santé libéraux et hospitaliers pour 100 000 habitants, en 2025
 
 | Spécialité | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine | Densité de professionnels de santé pour 100 000 habitants › Guadeloupe Martinique Guyane La Réunion Mayotte France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4787,12 +4670,11 @@ Tableau 32 : Densités de professionnels de santé libéraux et hospitaliers pou
 | o oogues | Hospitaliers 0,0 0,6 0,3 0,1 |  |  |  |  | NC | 0,1 |
 | Ortho tistes | Libéraux 3,4 |  | 3,1 | 1,3 | 10,9 | 0,6 | 5,0 |
 | p | Hospitaliers 0,3 (2024) |  | 0,9 | 1,0 | 0,5 | 0,0 | 1,1 |
+
+- **Champ** : Densités de libéraux : professionnels en exercice libéral intégral ou mixte. La densité pour 100 000 habitants est calculée en rapportant le nombre de professionnels au 31 décembre de l’année N à la population au 1er janvier de l’année N + 1 estimée par l’Institut national de la statistique et des études économiques (Insee). Les densités sont exprimées pour 100 000 habitants à l’exception des sage-femmes pour qui la densité est exprimée pour 100 000 femmes de 15 à 49 ans. Densités hospitalières : professionnels salariés hospitaliers exclusifs d’après les données du répertoire partagé des professionnels de santé (RPPS). Densités pour 100 000 habitants calculées en rapportant le nombre de professionnels au 1er janvier de l’année N à la population au 1er janvier de l’année N estimée par l’Insee. Source : Densités libérales : Cnam (SNDS) ; densités hospitalières : Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) ; population : estimations de l’Insee.
 <!-- /tableau -->
 
-Champ : Densités de libéraux : professionnels en exercice libéral intégral ou mixte. La densité pour 100 000 habitants est calculée en rapportant le nombre de professionnels au 31 décembre de l’année N à la population au 1er janvier de l’année N + 1 estimée par l’Institut national de la statistique et des études économiques (Insee). Les densités sont exprimées pour 100 000 habitants à l’exception des sage-femmes pour qui la densité est exprimée pour 100 000 femmes de 15 à 49 ans. Densités hospitalières : professionnels salariés hospitaliers exclusifs d’après les données du répertoire partagé des professionnels de santé (RPPS). Densités pour 100 000 habitants calculées en rapportant le nombre de professionnels au 1er janvier de l’année N à la population au 1er janvier de l’année N estimée par l’Insee. Source : Densités libérales : Cnam (SNDS) ; densités hospitalières : Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) ; population : estimations de l’Insee.
-
 <!-- p. 136 -->
-<!-- pied-page: 136 -->
 
 ###### L’offre de soins de ville de premier recours (hors Mayotte et Guyane)
 
@@ -4817,7 +4699,6 @@ ALD : affection longue durée
 Champ : Tous régimes. Patients âgés de 17 ans et plus ayant eu au moins une consommation de soins de ville en 2024. Source : Cnam.
 
 <!-- p. 137 -->
-<!-- pied-page: 137 -->
 
 Figure 52 : Pyramides des âges des médecins généralistes des départements et régions d’outre-mer selon les territoires, en
 
@@ -4836,7 +4717,6 @@ MT : médecin traitant
 Champ : Ensemble des médecins généralistes libéraux ; patients tous régimes - France entière Source : Cnam.
 
 <!-- p. 138 -->
-<!-- pied-page: 138 -->
 
 Enfin, l’exercice coordonné s’est développé ces dernières années et est désormais bien implanté dans ces territoires, particulièrement à La Réunion, qui compte 23 maisons de santé pluriprofessionnelles (MSP) en activité sous accord conventionnel interprofessionnel (ACI) en 2025, et 6 communautés professionnelles territoriales de santé (CPTS) assurant un maillage de l’ensemble du territoire. Il est également en plein développement en Guadeloupe, qui compte une dizaine de MSP en activité, 2 CPTS constituées et 6 en cours de constitution, avec certaines zones du territoire encore non couvertes par les CPTS. En Martinique, une CPTS couvre l’ensemble du territoire, et on compte une dizaine de MSP en fonctionnement.
 
@@ -4863,7 +4743,6 @@ départements et régions d’outre-mer, en 2024
 Source : Cnam.
 
 <!-- p. 139 -->
-<!-- pied-page: 139 -->
 
 Figure 55 : Recours aux masseurs-kinésithérapeutes selon l’âge, dans les départements et régions d’outre-mer, en 2024
 
@@ -4882,7 +4761,6 @@ Champ : Les densités sont exprimées pour 100 000 habitants avec les exceptio
 - pédiatres : la densité est exprimée pour 100 000 habitants de moins de 15 ans. Densités de libéraux : professionnels en exercice libéral intégral ou mixte. La densité pour 100 000 habitants est calculée en rapportant le nombre de professionnels au 31 décembre de l’année N à la population au 1er janvier de l’année N+ 1 estimée par l’Insee. Densités hospitalières : professionnels salariés hospitaliers exclusifs d’après les données du répertoire partagé des professionnels de santé (RPPS). Densités pour 100 000 habitants calculées en rapportant le nombre de professionnels au 1er janvier de l’année N à la population au 1er janvier de l’année N estimée par l’Insee. Chirurgiens : regroupement de treize spécialités chirurgicales : chirurgie générale, neurochirurgie, chirurgie urologique, chirurgie orthopédique et traumatologie, chirurgie infantile, chirurgie maxillo-faciale, chirurgie plastique reconstructrice et esthétique, chirurgie thoracique et cardiovasculaire, chirurgie vasculaire et chirurgie viscérale et digestive, stomatologie, chirurgie maxillo-faciale et stomatologie, chirurgie orale. Sources : Densités libérales : Cnam (SNDS) ; densités hospitalières : Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) ; population : estimations de l’Institut national de la statistique et des études économiques (Insee).
 
 <!-- p. 140 -->
-<!-- pied-page: 140 -->
 
 Les professions de santé en lien avec la périnatalité (sages-femmes, gynécologues, pédiatres) présentent globalement des densités comparables ou supérieures à la moyenne nationale, avec des situations hétérogènes selon les territoires.
 
@@ -4901,7 +4779,6 @@ régions d’outre-mer et en France métropolitaine, selon les territoires, en 2
 Champ : Médecins spécialistes libéraux  actifs au 31 décembre 2024, tous secteurs, conventionnés et non conventionnés, ayant au moins un euro d'honoraire en 2024. Source : Cnam.
 
 <!-- p. 141 -->
-<!-- pied-page: 141 -->
 
 En revanche, l’accessibilité financière aux spécialistes libéraux est meilleure dans les outre-mer, car ils exercent majoritairement en secteur 1 (autour de 60 % aux Antilles et à La Réunion, contre 43 % au national), c’est-à-dire sans dépassement d’honoraires autorisé. Par ailleurs, on observe un meilleur taux d’adhésion à l’option de pratique tarifaire maîtrisée (Optam) pour les spécialistes de secteur 2, à l’exception de la Martinique.
 
@@ -4934,7 +4811,6 @@ Concernant l’offre de premier recours, on note tout de même une augmentation 
 [^306]: 306 France. Agence régionale de santé (ARS) de Mayotte et Observatoire régional de la santé (ORS) de Mayotte. Panorama Statistique de la Santé à Mayotte 2025. Dzaoudzi : ARS : ORS, 15 avril 2025.
 
 <!-- p. 142 -->
-<!-- pied-page: 142 -->
 
 En parallèle, une communauté professionnelle territoriale de santé (CPTS) est en fonctionnement dans le sud de l’île et une autre est en cours de constitution sur l’île de Petite-Terre. Quatre maisons de santé pluridisciplinaires (MSP) ont vu le jour (dont trois sous accord conventionnel interprofessionnel – ACI), intégrant principalement sages-femmes et auxiliaires médicaux (infirmiers et masseurs-kinésithérapeutes). Trois centres de santé sont également habilités : un centre polyvalent (médecine générale, audition et vision), un centre spécialisé en télé-ophtalmologie et un centre de télésanté, proposant des consultations de télémédecine et, quelques jours par semaine, des consultations en présentiel de médecine générale et spécialisée306.
 
@@ -4959,7 +4835,6 @@ Une communauté professionnelle territoriale de santé (CPTS) est en fonctionnem
 [^308]: 308 Rapport d’information : l’accès aux soins à Mayotte. Commission des affaires sociales du Sénat, juillet 2022.
 
 <!-- p. 143 -->
-<!-- pied-page: 143 -->
 
 ###### Une diffusion limitée de la télémédecine dans les départements et régions d’outre-mer, à renforcer dans la continuité des Assises de la télémédecine
 
@@ -4990,7 +4865,6 @@ Comme dans l’Hexagone, le recours est le plus élevé chez les jeunes adultes,
 [^310]: 310 UFC-Que Choisir. La fracture numérique cimentée par la défaillance du déploiement de la fibre. Paris : UFC-Que Choisir, service des études, 2023. Données au 31 décembre 2022. hal.science/hal-04667129
 
 <!-- p. 144 -->
-<!-- pied-page: 144 -->
 
 Par ailleurs, en reflet de la démographie de la population de ces territoires, l’âge moyen des patients ayant recours à la téléconsultation est plus élevé dans les Antilles et à La Réunion (environ 40 ans) que dans l’Hexagone (37 ans), tandis qu’il est plus faible à Mayotte et en Guyane (32 à 33 ans). Par conséquent, la prévalence des ALD augmentant avec l’âge, la part des téléconsultations pour des patients en ALD diffère de manière significative : elle est plus élevée dans les Antilles et à La Réunion (environ un tiers des téléconsultations) que dans l’Hexagone (près d’un quart), et elle est plus faible à Mayotte et en Guyane (seulement 12 à 14 % des téléconsultations).
 
@@ -5011,7 +4885,6 @@ Si cette exigence de territorialité ne s’applique pas dans les ZIP, sachant q
 En outre, la part des patients ayant recours à la téléconsultation sans aucune consultation physique dans l’année (toutes spécialités médicales confondues) est sensiblement plus élevée à Mayotte et en Guyane (respectivement 17 % et 12 %), tandis qu’elle est comparable dans les Antilles et dans l’Hexagone (7 à 8 %) et nettement plus faible à La Réunion (4 %).
 
 <!-- p. 145 -->
-<!-- pied-page: 145 -->
 
 Figure 60 : Répartition des téléconsultations selon le mode d’exercice du médecin et le lieu d’exercice, en 2025
 
@@ -5032,7 +4905,6 @@ En outre, lorsque la téléconsultation est mobilisée, son intensité d’usage
 La pratique de la téléconsultation est encore moins développée chez les médecins spécialistes. Dans l’Hexagone, elle est surtout développée chez les endocrinologues, les allergologues, les psychiatres et les pédiatres (au moins un praticien sur deux l’utilise), tandis qu’elle reste marginale dans des spécialités comme l’ophtalmologie, la chirurgie, l’otorhinolaryngologie (ORL) ou la cardiologie (au plus, un praticien sur huit). Dans les Drom, les niveaux d’usage sont globalement plus faibles, avec quelques spécificités. La pratique des psychiatres est comparable à celle de l’Hexagone à La Réunion et en Guyane, mais plus limitée dans les Antilles. Elle demeure faible dans la plupart des autres spécialités, notamment chez les pédiatres, sauf en Guadeloupe. À l’inverse, les gynécologues présentent un niveau d’usage relativement élevé à La Réunion, supérieur à l’Hexagone, tandis qu’il demeure plus faible dans les Antilles et en Guyane.
 
 <!-- p. 146 -->
-<!-- pied-page: 146 -->
 
 Figure 62 : Part de spécialistes ayant facturé au moins une téléconsultation dans l’année 2025 : zoom sur trois spécialités aux
 
@@ -5063,7 +4935,6 @@ Au regard du panorama de l’offre de soins, la cartographie des pathologies et 
 Pour évaluer l’état de santé de la population des départements et régions d’outre-mer (Drom) et le comparer à celui de la France hexagonale, une analyse a été menée à partir des données de la cartographie des pathologies et des dépenses, croisées avec les données de population de l’Institut national de la statistique et des études économiques (Insee).
 
 <!-- p. 147 -->
-<!-- pied-page: 147 -->
 
 Encadré 25 : Limites méthodologiques dans l’estimation des prévalences et des recours aux soins dans les départements et
 
@@ -5094,7 +4965,7 @@ Une différence est dite « statistiquement significative » lorsque l’interva
 De manière générale, Mayotte et la Guyane apparaissent pour la majorité des pathologies avec une prévalence plus faible qu’en France hexagonale. Ces résultats doivent être interprétés avec précaution, compte tenu des biais de mesure potentiels liés à la prévalence des pathologies (voir l’Encadré 25, supra). Cependant, la cartographie nous permet de dresser un panorama global de l’état de santé dans les Drom.
 
 <!-- tableau id=p147-t525 pages=147 -->
-Tableau 35 : Prévalences brutes et standardisées des principales pathologies
+- **Titre** : Tableau 35 : Prévalences brutes et standardisées des principales pathologies
 
 |  | Guadeloupe Prév. Prév. brute stan. | Martinique Prév. Prév. brute stan. | La Réunion Prév. Prév. brute stan. | Mayotte Prév. Prév. brute stan. | Guyane Hexagone Prév. Prév. Prév. Prév. brute stan. brute stan. |
 | --- | --- | --- | --- | --- | --- |
@@ -5108,7 +4979,6 @@ Remarque : Les prévalences ont été calculées par rapport à la population de
 Champ : 2024, tous régimes – France entière. Source : Cnam (cartographie – version de juillet 2026).
 
 <!-- p. 148 -->
-<!-- pied-page: 148 -->
 
 Figure 63 : Risque des pathologies dans les départements et régions d’outre-mer en comparaison avec la France hexagonale
 
@@ -5137,7 +5007,6 @@ Toutes localisations confondues, le risque de cancer est moins élevé dans les 
 [^312]: 312 Vaccarella, S., Li, M., Bray, F. et al. Prostate cancer incidence and mortality in Europe and implications for screening activities: population based study. BMJ, 2024, vol. 386, e077738.
 
 <!-- p. 149 -->
-<!-- pied-page: 149 -->
 
 Figure 64 : Risque des cancers dans les départements et régions d’outre-mer en comparaison avec la France hexagonale
 
@@ -5170,7 +5039,6 @@ Champ : Tous régimes – France entière. Source : Cnam (cartographie – versi
 La prévalence brute des pathologies cardiovasculaires est de plus de 6 % aux Antilles et à La Réunion, de plus de 2 % en Guyane et de moins de 1 % à Mayotte, contre plus de 8 % en France hexagonale. Hormis Mayotte, où il y a probablement un biais de mesure, un surrisque d’accident vasculaire cérébral (AVC) peut être observé dans tous les Drom (RR = 1,5 à La Réunion et RR = 1,2 en Guadeloupe), lié à la fois à un surrisque d’AVC aigu et de séquelles d’AVC.
 
 <!-- p. 150 -->
-<!-- pied-page: 150 -->
 
 Figure 66 : Risque d’accident vasculaire cérébral dans les départements et régions d’outre-mer en comparaison avec la France
 
@@ -5189,7 +5057,7 @@ Dans les Drom, les tarifs des prestations de santé sont souvent majorés afin d
 Les coûts présentés correspondent à ceux des consommants de la cartographie des pathologies et de dépenses et ne reflètent pas intégralement l’ensemble des dépenses de soins. En particulier, les prestations globalisées de certains dispensaires ne sont pas intégrées dans les calculs.
 
 <!-- tableau id=p150-t403 pages=150 -->
-Figure 67 : Comparaison des dépenses en France hexagonale et dans les départements et régions d’outre-mer en 2024
+- **Titre** : Figure 67 : Comparaison des dépenses en France hexagonale et dans les départements et régions d’outre-mer en 2024
 
 |  | Total (en Nombre de millions consommants d’euros) | Montant moyen (en euros) |
 | --- | --- | --- |
@@ -5206,7 +5074,6 @@ La répartition moyenne des dépenses est assez différente, puisque dans tous l
 Aux Antilles, le montant moyen remboursé pour les dépenses de santé est supérieur de plus de 20 % par rapport à l’Hexagone. Ceci s’explique en partie par les majorations de tarifs, en ville ou à l’hôpital. Cependant, les montants moyens remboursés en soins de ville sont plus de 50 % plus élevés aux Antilles (3 900 euros en Guadeloupe, contre 3 110 euros dans l’Hexagone) et à La Réunion, ce qui semble dépasser le seul effet des majorations tarifaires.
 
 <!-- p. 151 -->
-<!-- pied-page: 151 -->
 
 L’étude par poste de dépenses des soins de ville permet de mettre en avant les postes pour lesquelles les écarts sont importants par rapport à l’Hexagone : les dépenses moyennes observées aux Antilles sur les postes des infirmiers, des kinésithérapeutes, de la liste des produits et prestations (LPP) et des transports sont plus de 50 % plus élevées que dans l’Hexagone. À La Réunion, les dépenses moyennes observées pour les généralistes, les sages-femmes, les infirmiers et les transports sont également plus élevées de 50 % par rapport à l’Hexagone. Ces différences peuvent être le reflet d’une offre de soins de différentes natures (par exemple, une dépense de spécialiste en ville plus faible peut s’expliquer par une offre moindre en spécialistes libéraux, éventuellement compensée en partie par le recours à des spécialistes hospitaliers qui ne sont pas comptabilisés dans les soins de ville), d’un recours aux soins différent, lié en particulier à la structure d’âge de la population (par exemple, la structure d’âge de la population et le taux de natalité ont un impact sur les dépenses de sages-femmes).
 
@@ -5225,10 +5092,9 @@ La prévalence du diabète traité est jusqu’à deux fois plus élevée dans l
 De plus, les interruptions de traitement sont plus fréquentes dans ces territoires. Pour exemple, à La Réunion, une étude longitudinale des parcours des patients mis sous traitement antidiabétique en 2010 et suivis jusqu’en 2018, menée par l’Observatoire régional de la santé (ORS), l’agence régionale de santé (ARS) et l’Assurance Maladie, a montré que 40 % des patients sont en arrêt de traitement au bout de huit ans.
 
 <!-- p. 152 -->
-<!-- pied-page: 152 -->
 
 <!-- tableau id=p152-t093 pages=152 -->
-Tableau 36 : Focus sur les patients diabétiques en 2024
+- **Titre** : Tableau 36 : Focus sur les patients diabétiques en 2024
 
 |  | Diabète › Effectif | Diabète › Prévalence | Diabète › Prévalence standardisée | Diabète insulino-traité › Effectif | Diabète insulino-traité › Prévalence | Diabète insulino-traité › Prévalence standardisée |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5239,11 +5105,10 @@ Tableau 36 : Focus sur les patients diabétiques en 2024
 | Mayotte | 7 766 | 2,4 % | 9,5 % | 2 335 | 0,7 % | 3,0 % |
 | Hexagone | 4 274 609 | 6,4 % | 6,4 % | 904 206 | 1,4 % | 1,4 % |
 | France entière | 4 471 938 | 6,5 % | 6,5 % | 950 327 | 1,4 % | 1,4 % |
+
+- **Note** : Les prévalences ont été calculées par rapport à la population de l’Institut national de la statistique et des études économiques (Insee), ce qui peut conduire à des écarts par rapport aux indicateurs mis à disposition sur le site de datavisualisation Data pathologies (https://data.ameli.fr/pages/data-pathologies/), qui sont calculés parmi les consommants de la cartographie.
+- **Champ** : Tous régimes – France entière. Source : Cnam (cartographie – version de juillet 2026).
 <!-- /tableau -->
-
-Remarque : Les prévalences ont été calculées par rapport à la population de l’Institut national de la statistique et des études économiques (Insee), ce qui peut conduire à des écarts par rapport aux indicateurs mis à disposition sur le site de datavisualisation Data pathologies (https://data.ameli.fr/pages/data-pathologies/), qui sont calculés parmi les consommants de la cartographie.
-
-Champ : Tous régimes – France entière. Source : Cnam (cartographie – version de juillet 2026).
 
 Dans les départements et régions d’outre-mer (Drom), les patients diabétiques sont plus jeunes qu’en France hexagonale (55 ans en moyenne, contre 60 ans dans l’Hexagone). Le diabète touche plus les femmes que les hommes (9,6 % de diabète traité pour les femmes, contre 7,9 % pour les hommes). Les complications sont plus nombreuses et plus précoces (1,5 fois plus d’accidents vasculaires cérébraux – AVC –, 2,6 fois plus d’amputations à La Réunion et 2 fois plus d’insuffisances rénales chroniques terminales – IRCT).
 
@@ -5258,7 +5123,6 @@ L’électrocardiogramme (ECG) et le fond d’œil, qui dépistent les complicat
 [^314]: 314 https://beh.santepubliquefrance.fr/beh/2016/9/2016_9_2.html
 
 <!-- p. 153 -->
-<!-- pied-page: 153 -->
 
 Tableau 37 : Suivi des examens recommandés
 
@@ -5297,7 +5161,6 @@ Le bilan du PRND s’articule autour d’actions concrètes et structurées :
 - Une communication étoffée, ciblée et diffusée grâce aux sites masanté.re et pilonpilé.re…
 
 <!-- p. 154 -->
-<!-- pied-page: 154 -->
 
 Dans la continuité du PRND, l’ARS a élargi à la thématique sur l’obésité en lançant le 12 février 2026 le Programme réunionnais de nutrition et de lutte contre le diabète et l’obésité (PRNDO), coconstruit avec les partenaires locaux.
 
@@ -5330,7 +5193,6 @@ L’enjeu de ce plan serait de dépister au stade de prédiabète et d’éviter
 L’adhésion des acteurs locaux et le développement du partenariat avec les professions de santé concernées (médicaux et paramédicaux / libéraux et hospitaliers), les acteurs de l’exercice coordonné, les institutionnels, les réseaux associatifs, les usagers et les représentants d’usagers, représentent un facteur clé de la réussite du plan d’action. Le suivi du bilan du programme à La Réunion et le lancement d’un grand plan diabète pourraient faire l’objet d’un partage inter-Drom avec des instances de suivi et d’échange adaptées.
 
 <!-- p. 155 -->
-<!-- pied-page: 155 -->
 
 ###### 3.4.4 Améliorer la prise en charge des troubles de santé mentale malgré une offre de psychologues et psychiatres restreinte
 
@@ -5349,7 +5211,7 @@ Globalement, la densité de psychologues installés pour 100 000 habitants de 
 Tableau 38 : Offre de psychologues et patientèle en France métropolitaine et dans les départements et régions d’outre-mer
 
 <!-- tableau id=p155-t511 pages=155 -->
-(Drom)
+- **Titre** : (Drom)
 
 | Départements psychologue | France métropolitaine (Moyenne) | Guadeloupe | Martinique | Guyane | La Réunion | Mayotte |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5363,14 +5225,13 @@ Tableau 38 : Offre de psychologues et patientèle en France métropolitaine et d
 | Nombre de patients inclus dans le dispositif | 1 178 091 | 3 110 | 1 706 | 136 | 9 323 | 0 |
 | Nombre de patients inclus dans le dispositif par département pour 100 000 habitants de 3 ans et + | 1 748 | 871 | 514 | 51 | 1 144 | 0 |
 | Part de patients ayant été suivis par un psychogue de leur département | 79% | 97% | 95% | 78% | 97% | 0% |
-<!-- /tableau -->
 
-Source : Cnam (SNDS) au 31 mars 2026.
+- **Source** : Cnam (SNDS) au 31 mars 2026.
+<!-- /tableau -->
 
 [^315]: 315 Direction de la recherche, des études, de l’évaluation et des statistiques – Drees.
 
 <!-- p. 156 -->
-<!-- pied-page: 156 -->
 
 Concernant le ratio psychologues conventionnés / psychologues installés, une grande hétérogénéité est observée. La Réunion a tendance à suivre la moyenne nationale de la France métropolitaine, tandis que les autres Drom sont plus en atypie. Ce ratio est en effet très faible en Guyane (5 %), à Mayotte (10 %) et en Martinique (16 %).
 
@@ -5387,17 +5248,17 @@ En effet, le nombre de patients inclus dans le dispositif pour 100 000 habitan
 Les capacités d’accueil psychiatrique dans les Drom sont marquées par de fortes disparités internes : si la Martinique et la Guadeloupe présentent des niveaux proches de la France métropolitaine, La Réunion, la Guyane et plus encore Mayotte accusent des capacités d’hospitalisation – complète comme partielle – nettement inférieures rapportées à leur population. Cette insuffisance de l’offre se traduit par des taux de recours particulièrement atypiques et bas en Guyane, où seuls 334 patients pour 100 000 habitants ont recours aux soins psychiatriques ambulatoires (contre 3 217 en moyenne nationale) et 189 pour 100 000 habitants ont recours aux soins à temps complet ou partiel (contre 601 au niveau national).
 
 <!-- tableau id=p156-t367 pages=156 -->
-Tableau 39 : Densité de structures de prise en charge ambulatoires, de lits et de places en psychiatrie en 2023
+- **Titre** : Tableau 39 : Densité de structures de prise en charge ambulatoires, de lits et de places en psychiatrie en 2023
 
 | Département | Densité de structures de prise en charge ambulatoire en psychiatrie (pour 100 000 habitants) | Densité de lits et de places pour les prises en charge à temps complet et à temps partiel en psychiatrie (pour 100 000 habitants) |
 | --- | --- | --- |
 | France métropole (Moyenne) Guadeloupe Martinique Guyane La Réunion Mayotte | 11 13 11 4 7 3 | 129 114 121 39 98 3 |
+
+- **Source** : Direction de la recherche, des études, de l’évaluation et des statistiques (Drees). Les établissements de santé en 2023 – édition 2025.
 <!-- /tableau -->
 
-Source : Direction de la recherche, des études, de l’évaluation et des statistiques (Drees). Les établissements de santé en 2023 – édition 2025.
-
 <!-- tableau id=p156-t518 pages=156 -->
-Tableau 40 : Nombre de patients pris en charge en psychiatrie en 2023
+- **Titre** : Tableau 40 : Nombre de patients pris en charge en psychiatrie en 2023
 
 | Département | Nombre de patients pris en charge en soins ambulatoires de psychiatrie en 2023 (pour 100 000 habitants) | Nombre de patients pris en charge à temps complet ou partiel en psychiatrie en 2023 (pour 100 000 habitants) |
 | --- | --- | --- |
@@ -5416,7 +5277,6 @@ Source : Direction de la recherche, des études, de l’évaluation et des stati
 Face à ces constats, renforcer le dispositif Mon soutien psy dans les Drom apparaît nécessaire pour permettre une meilleure prise en charge de premier niveau pour les troubles de santé mentale légers à modérés. En premier lieu, une campagne d’adhésion ciblée auprès des psychologues exerçant dans les Drom permettrait d’élargir le réseau de professionnels conventionnés, condition préalable à la montée en charge du dispositif sur ces territoires. En second lieu, les modalités d’accès seraient assouplies pour tenir compte de l’offre déficitaire, notamment à Mayotte et en Guyane, avec la possibilité de réaliser la première séance du parcours Mon soutien psy à distance. Enfin, à l’instar des majorations tarifaires déjà applicables aux consultations médicales classiques dans les Drom, une majoration des tarifs de remboursement des séances Mon soutien psy serait instaurée, afin de renforcer l’attractivité du dispositif pour les psychologues et d’aligner les conditions d’exercice sur celles en vigueur pour les autres professionnels de santé. Cet ensemble de propositions doit permettre d’ancrer une offre de premier recours en santé mentale pérenne et accessible en outre-mer.
 
 <!-- p. 157 -->
-<!-- pied-page: 157 -->
 
 ***
 
@@ -5443,7 +5303,6 @@ Face à ces constats, renforcer le dispositif Mon soutien psy dans les Drom appa
 ###### Proposition 18 : Déployer la gradation des soins dans les groupements hospitaliers de territoire pour permettre une soutenabilité des organisations hospitalières, une efficacité renforcée et répondre aux besoins des patients tout en garantissant la qualité des soins
 
 <!-- p. 158 -->
-<!-- pied-page: 158 -->
 
 ###### Propositions spécifiques aux départements et régions d’outre-mer
 
@@ -5462,7 +5321,6 @@ Face à ces constats, renforcer le dispositif Mon soutien psy dans les Drom appa
 ###### Proposition 22 : Ouvrir l’accès au diagnostic des maladies vectorielles en laboratoire en période épidémique (Drom)
 
 <!-- p. 159 -->
-<!-- pied-page: 159 -->
 
 4 Le juste soin au juste prix
 
@@ -5491,7 +5349,6 @@ La moitié des remises négociées par le CEPS sont générées par des médicam
 [^318]: 318 Hors médicaments délivrés en intra-GHS.
 
 <!-- p. 160 -->
-<!-- pied-page: 160 -->
 
 La dépense de médicaments anticancéreux est particulièrement concentrée, puisque les dix premières molécules représentent plus de 46 % de la dépense nette en 2024 et 69 % pour les 25 premières. En 2024, les médicaments de la liste en sus concentrent 54 % (3,8 milliards d’euros) de la dépense, contre 43 % (3,1 milliards d’euros) pour les médicaments dispensés en officine. Bien qu’en forte croissance, les dépenses de médicaments dispensés en ville contribuent moins fortement à la croissance que ceux de la liste en sus. Les données ne font pas apparaître de substitution entre les deux circuits de délivrance : le canal hospitalier et le canal de ville progressent simultanément, tant en nombre de patients qu’en dépenses. Le canal hospitalier affiche même une croissance plus soutenue, avec une hausse de 47,1 % du nombre de patients et de 98 % des dépenses nettes de remises entre 2019 et 2024, contre respectivement + 19,7 % et + 71 % pour la ville.
 
@@ -5522,7 +5379,6 @@ Les patients comptabilisés dans cette étude ne représentent, par conséquent,
 Ainsi, trois précautions de lecture s’imposent pour ce chapitre.
 
 <!-- p. 161 -->
-<!-- pied-page: 161 -->
 
 - D’abord, les montants présentés sont exprimés (quasi exclusivement) en dépenses nettes de remises. Les remises conventionnelles négociées entre les laboratoires et le CEPS demeurent confidentielles, ce qui interdit toute comparaison nette au niveau de chaque médicament et justifie le raisonnement par segment agrégé.
 
@@ -5549,7 +5405,6 @@ Depuis 2022, la hausse de la dépense nette de médicaments anticancéreux se st
 [^319]: 319 À partir de 2021, la réforme de l’accès précoce – avec la création des autorisations d’accès précoce (AAP) et autorisations d’accès compassionnel (AAC) en remplacement des autorisations temporaires d’utilisation (ATU) et recommandations temporaires d’utilisation (RTU) – a modifié les canaux de prise en charge. Une partie des situations auparavant observées via I999999 a pu être redirigée vers ces dispositifs, ce qui peut réduire le flux de nouvelles dépenses codées I999999, tout en laissant évoluer le dénominateur (dépenses totales de liste en sus) et donc la part relative, sans préjuger à elle seule d’une baisse en valeur absolue.
 
 <!-- p. 162 -->
-<!-- pied-page: 162 -->
 
 Figure 71 : Décomposition annuelle de la croissance de la dépense nette de médicaments anticancéreux, entre 2019 et 2024,
 
@@ -5562,7 +5417,7 @@ Sources : Cnam (SNDS – DCIR et PMSI), Comité économique des produits de sant
 Les médicaments anticancéreux ont connu une forte dynamique avec une dépense passant de 4,3 milliards d’euros en 2019 à 7,1 milliards d’euros en 2024 (ensemble des médicaments anticancéreux dispensés en officine, rétrocession et l’hôpital hors intra-GHS). La décomposition de la croissance des dépenses en oncologie (Encadré 27, infra) met en évidence une croissance des dépenses où la hausse des coûts de traitement joue un rôle prépondérant malgré des résultats thérapeutiques parfois limités.
 
 <!-- tableau id=p162-t466 pages=162 -->
-Tableau 41 : Décomposition de l’évolution des dépenses remboursées nettes de remises en oncologie, entre 2019 et 2024
+- **Titre** : Tableau 41 : Décomposition de l’évolution des dépenses remboursées nettes de remises en oncologie, entre 2019 et 2024
 
 |  |  |  |
 | --- | --- | --- |
@@ -5573,12 +5428,11 @@ Tableau 41 : Décomposition de l’évolution des dépenses remboursées nettes 
 | › Effet prix | - 0,9 Md€ | - 21,7 % |
 | › Dépenses remboursées nettes en 2024 | 7,1 Md€ | 62,6 % |
 | › | (+ 2,7 Md€) |  |
+
+- **Source** : Cnam (SNDS – DCIR et PMSI), Comité économique des produits de santé (CEPS) pour les remises ; médicaments délivrés en officine, rétrocessions, liste en sus, accès précoce et compassionnel ; traitements Cnam.
 <!-- /tableau -->
 
-Sources : Cnam (SNDS – DCIR et PMSI), Comité économique des produits de santé (CEPS) pour les remises ; médicaments délivrés en officine, rétrocessions, liste en sus, accès précoce et compassionnel ; traitements Cnam.
-
 <!-- p. 163 -->
-<!-- pied-page: 163 -->
 
 La hausse du nombre de patients traités explique 30 % de la progression des dépenses remboursées, soit + 1,1 milliard d’euros sur la période (+ 24,5 %). Cet effet volume traduit avant tout l’augmentation de la population traitée, portée notamment par le vieillissement démographique. Le nombre de patients traités par médicaments anticancéreux est passé d’environ 984 000 en 2019 à près de 1,2 million en 2024, soit une hausse de plus de 24 % en six ans. L’augmentation de l’incidence des patients traités – plus de 390 000 cas en 2024, contre 290 000 en 2019 – élargit mécaniquement le nombre de personnes traitées. La dynamique du nombre de patients traités est particulièrement visible sur les immunothérapies : les patients traités par inhibiteurs de points de contrôle (nivolumab, pembrolizumab) ont été multipliés par 1,8 entre 2019 et 2024 pour atteindre 104 900 patients traités en 2024, et ceux sous cellules CAR-T par 5,9 sur la même période (1 434 patients en 2024).
 
@@ -5601,7 +5455,6 @@ Source : Cnam (SNDS – DCIR et PMSI), Comité économique des produits de sant�
 [^322]: 322 HER 2+ : human epidermal growth factor receptor 2
 
 <!-- p. 164 -->
-<!-- pied-page: 164 -->
 
 L’importance de cet effet structure ne semble pas en lien avec l’apport thérapeutique des médicaments anticancéreux. Sur l’ensemble de la période, aucun produit d’oncologie n’a obtenu d’amélioration du service médical rendu I (majeure) ou II (importante). Le niveau ASMR III (amélioration modérée) reste lui-même très limité, oscillant entre une et cinq spécialités par an, avec un pic en 2021 (cinq produits) suivi d’un recul marqué en 2024 (un seul produit). Ce constat est frappant compte tenu de l’intensité du développement clinique en oncologie et du volume croissant de dossiers déposés à la Haute Autorité de santé (HAS). Ainsi, sur l’ensemble de la période, la très grande majorité des inscriptions obtient une ASMR V (absence de progrès thérapeutique démontré) : 30 spécialités en 2019, pic à 45 en 2020, puis tendance à la baisse jusqu’à 15 en 2023, avant une remontée à 23 en 2024. Sur six ans, les ASMR V représentent environ 80 % du total des inscriptions dans les classes de médicaments anticancéreux. Cela signifie que quatre produits oncologiques sur cinq mis sur le marché et remboursés n’apportent pas de valeur ajoutée clinique démontrée par rapport aux traitements existants. L’ASMR IV (amélioration mineure) est, elle aussi, peu fréquente et très variable : de 0 en 2021 à 7 en 2024. Pour rappel, le rapport Charges et produits pour 2026 indique que le coût moyen net par année de vie gagnée a lui-même augmenté de 57 % entre 2016-2017 et 2020-2021 pour les anticancéreux323. De plus, il souligne que cette dynamique n’est pas réservée aux médicaments à fort service médical rendu (SMR) : elle touche aussi des produits dont l’ASMR est jugée mineure ou inexistante.
 
@@ -5654,7 +5507,6 @@ Pour chaque strate et chaque année, trois indicateurs sont calculés :
 [^323]: 323 Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour 2026. Juillet 2025. https://www.assurance-maladie.ameli.fr/sites/default/files/2025-07_rapport-propositions-pour-2026_assurance-maladie.pdf
 
 <!-- p. 165 -->
-<!-- pied-page: 165 -->
 
 - le volume de soins dispensés (UCD) ;
 
@@ -5721,7 +5573,6 @@ Cet effet isole spécifiquement la déformation de la structure de prescription 
 La décomposition est additive par construction : la somme algébrique des quatre effets est exactement égale à la variation totale des dépenses, sans résidu ni écart d’arrondi.
 
 <!-- p. 166 -->
-<!-- pied-page: 166 -->
 
 ###### 4.1.2 Une transformation en profondeur des dépenses de médicaments anticancéreux à la suite de l’arrivée des immunothérapies et des anticorps monoclonaux
 
@@ -5742,7 +5593,6 @@ Les inhibiteurs de kinase progressent régulièrement (1,7 milliard d’euros en
 L’hormonothérapie (1,0 milliard d’euros en 2024 ; TCAM : + 8,5 %) confirme son profil structurel de classe « haut volume, coût moyen contenu » : elle représente une part importante des initiations, notamment en adjuvant sein et en prostate, mais reste modeste en contribution aux dépenses globales, à l’exception des nouvelles hormonothérapies de deuxième génération (apalutamide, enzalutamide, darolutamide). Ces dernières ont grandement contribué à la hausse des dépenses nettes de cette classe (+ 334 millions d’euros) entre 2019 et 2024. Pour ce segment, le coût moyen net par patient atteint 1 731 euros en 2024, soit une progression de 5,6 % par an depuis 2019.
 
 <!-- p. 167 -->
-<!-- pied-page: 167 -->
 
 Figure 74 : Évolution de la structure des dépenses nettes et du nombre de patients par segment thérapeutique, entre 2019 et
 
@@ -5765,7 +5615,6 @@ Indications principales : mélanome, cancers du poumon, de la vessie, hémopathi
 ANTICORPS MONOCLONAUX ET ANTICORPS CONJUGUÉS (L01F hors L01FF et L01FX)
 
 <!-- p. 168 -->
-<!-- pied-page: 168 -->
 
 Ce segment comprend les anticorps monoclonaux (ACM) anticancéreux hors immunothérapies et les anticorps conjugués (ADC). Les ACM se lient à des antigènes spécifiques exprimés à la surface des cellules tumorales pour les bloquer ou les détruire (trastuzumab, cétuximab, daratumumab). Les ADC associent un anticorps ciblant la cellule tumorale à une molécule cytotoxique : l’anticorps permet une délivrance sélective de la substance active directement dans la cellule cible.
 
@@ -5792,7 +5641,7 @@ CHIMIOTHÉRAPIES CYTOTOXIQUES (L01 résiduel + L04AX03)
 Les chimiothérapies cytotoxiques interfèrent directement avec la division cellulaire, en endommageant l’ADN ou en bloquant la mitose. Leur action n’est pas spécifique d’une anomalie moléculaire tumorale, ce qui explique un profil d’effets indésirables plus large : myélotoxicité, mucites, neuropathies périphériques. Ils comprennent les agents alkylants, les antimétabolites (méthotrexate), les poisons du fuseau (alcaloïdes de la pervenche), les antibiotiques cytotoxiques et les sels de platine.
 
 <!-- tableau id=p168-t514 pages=168 -->
-Exemples : éribuline, capécitabine, doxorubicine, pémétrexed.
+- **Titre** : Exemples : éribuline, capécitabine, doxorubicine, pémétrexed.
 
 |  |
 | --- |
@@ -5810,7 +5659,6 @@ Près de 4 % des patients traités sont décédés au cours du séjour hospitali
 La survie à un an était de 77 % chez les patients traités, variant de 71 % pour le lymphome diffus à grande cellule B à 92 % pour les lymphomes folliculaires. La principale cause de mortalité chez ces patients était liée à la progression de l’hémopathie maligne sous-jacente.
 
 <!-- p. 169 -->
-<!-- pied-page: 169 -->
 
 Figure 75 : Nombre de patients traités pat CAR-T cell en France entre 2019 et juin 2025
 
@@ -5853,7 +5701,6 @@ Les patients traités pour un cancer de la prostate ou un myélome sont en moyen
 [^325]: 325 Hors patients retraités par CAR-T
 
 <!-- p. 170 -->
-<!-- pied-page: 170 -->
 
 Figure 76 : Évolution du nombre de patients recevant un médicament anticancéreux (hors traitement intra-groupe homogène
 
@@ -5870,7 +5717,7 @@ La population des patients bénéficiant d’un traitement anticancéreux selon 
 Les patients avec un traitement anticancéreux correspondent à des cancers actifs au sens de la cartographie, à l’exception des cancers du sein sous inhibiteurs de l’aromatase ou anti-œstrogènes. En effet, ces traitements au long cours indiqués en prévention des récidives ne sont pas pris en compte dans l’algorithme du cancer du sein actif. Par construction, les femmes concernées sont affectées au cancer du sein sous surveillance.
 
 <!-- tableau id=p170-t602 pages=170 -->
-Tableau 42 : Effectifs de cancers actifs ou surveillés en 2024
+- **Titre** : Tableau 42 : Effectifs de cancers actifs ou surveillés en 2024
 
 |  | Nombre de patients | Cancers actifs › Âge moyen (années) | Dont nouveaux patients(a) | Cancers › Nombre de patients | Cancers surveillés › Âge moyen (années) |
 | --- | --- | --- | --- | --- | --- |
@@ -5886,7 +5733,6 @@ Tableau 42 : Effectifs de cancers actifs ou surveillés en 2024
 Source : Cnam (cartographie – version de juillet 2026).
 
 <!-- p. 171 -->
-<!-- pied-page: 171 -->
 
 ###### Une incidence des traitements anticancéreux en progression quel que soit l’âge
 
@@ -5909,7 +5755,6 @@ Le mélanome représente le cas le plus onéreux en raison de l’arrivée de hu
 [^326]: 326 Insee, Estimation de la population au 1ᵉʳ janvier 2024 : Séries par région, département, sexe et âge de 1975 à 2024. Paris : Insee, 16 janvier 2024. Chiffres détaillés. https://www.insee.fr/fr/statistiques/7752095
 
 <!-- p. 172 -->
-<!-- pied-page: 172 -->
 
 Le cancer du poumon (23 000 euros par an par patient), quatrième poste, mobilise l’immunothérapie (pembrolizumab) et des thérapies ciblées pour les sous-populations porteuses de mutations identifiables (EGFR, ALK…). La dépense globale reste néanmoins moins élevée que pour le mélanome, car une fraction des patients en stade précoce relève encore de chimiothérapies conventionnelles peu coûteuses.
 
@@ -5930,7 +5775,6 @@ La plupart des nouvelles molécules s’ajoutent aux traitements existants plut�
 [^327]: 327 DCI : dénomination commune internationale, cela correspond au nom scientifique de la substance active d’un médicament, utilisé de façon commune dans le monde entier. Elle permet d’identifier clairement le principe actif, indépendamment du nom commercial.
 
 <!-- p. 173 -->
-<!-- pied-page: 173 -->
 
 - premièrement, l’essor des combinaisons immunothérapie + chimiothérapie (exemple : pembrolizumab + chimiothérapie à base de sel de platine dans les CBNPC, cancers gastriques, col utérin) ;
 
@@ -5955,7 +5799,6 @@ Les prescripteurs franciliens concentrent à eux seuls 17,9 % des dépenses nett
 [^328]: 328 HAS. Accès précoce aux médicaments : 180 décisions en deux ans. Saint-Denis La Plaine : HAS, octobre 2023. Bilan d'activité, 1 p. Données du 1er juillet 2021 au 30 juin 2023. https://www.has-sante.fr/upload/docs/application/pdf/2023-10/bilan_aap.pdf.
 
 <!-- p. 174 -->
-<!-- pied-page: 174 -->
 
 Figure 80 : Courbe de concentration des dépenses nettes de médicaments anticancéreux selon le prescripteur, en pourcentage,
 
@@ -5974,7 +5817,6 @@ Source : Cnam (SNDS – DCIR et PMSI) ; médicaments délivrés en officine, ré
 [^329]: 329 Le ratio ne tient pas compte de la structure par âge des patients : les populations plus âgées, surreprésentées dans certains territoires, présentent un profil de comorbidités différent et peuvent être moins souvent éligibles aux immunothérapies en raison de contre-indications (maladies auto-immunes, insuffisance rénale, état général altéré). De même, la distribution des types de cancers varie selon les territoires – les cancers bronchiques et mélanomes, pour lesquels l'immunothérapie est particulièrement indiquée, ne sont pas uniformément répartis sur le territoire national. Un département présentant une forte prévalence de cancers colorectaux, pour lesquels l'immunothérapie reste plus limitée, affichera mécaniquement un ratio plus faible sans que cela reflète un défaut d'accès.
 
 <!-- p. 175 -->
-<!-- pied-page: 175 -->
 
 ###### Les traitements et protocoles les plus efficients
 
@@ -6007,7 +5849,6 @@ La désescalade thérapeutique en oncologie vise à réduire l’intensité, la 
 [^336]: 336 Stratégie décennale de lutte contre les cancers 2021-2030 (Objectif II-4 : Proposer un programme national de pertinence et désescalade thérapeutique (https://www.cancer.fr/content/download/97886/file/Strate%CC%81gie+ de%CC%81cennale+ de+ lutte+ contre+ les+ cancers+ 20 21-2030+ V2.pdf?version=2).
 
 <!-- p. 176 -->
-<!-- pied-page: 176 -->
 
 - Sur le plan collectif, cette démarche génère des économies substantielles pour l’Assurance Maladie, libérant ainsi des marges de manœuvre financières indispensables pour continuer à financer l’innovation.
 
@@ -6040,7 +5881,6 @@ Source : Cnam (SNDS – DCIR et PMSI), médicaments délivrés en officine, rét
 [^340]: 340 Données de l’essai BOOST.
 
 <!-- p. 177 -->
-<!-- pied-page: 177 -->
 
 Encadré 31 : Contribution du centre régional de lutte contre le cancer Gustave Roussy
 
@@ -6063,7 +5903,6 @@ Au-delà des actions ciblant les prescriptions – optimisation des prescription
 [^341]: 341 https://www.cancer.fr/registre-national-des-cancers/pourquoi-un-registre-national-des-cancers/a-quoi-va-servir-le-registre-national-des-cancers
 
 <!-- p. 178 -->
-<!-- pied-page: 178 -->
 
 ###### 4.2 Vyndaqel® (tafamidis 61 mg) dans l’amylose cardiaque à transthyrétine du sujet âgé : exemple du suivi d’un médicament innovant et onéreux ; une étude d’utilisation à partir du système national des données de santé
 
@@ -6092,7 +5931,6 @@ Plusieurs résultats interrogent cependant la transposabilité des résultats de
 Depuis sa commercialisation en 2021, l’instauration des traitements par tafamidis connaît une forte dynamique. Ainsi, en 2025, près de 15 500 patients ont été traités pour une population cible HAS évaluée en 2021 à 5 000 patients. Un total de 1,08 milliard de dépenses brutes a été remboursé par l’Assurance Maladie au titre des prescriptions exécutées en ville des spécialités à base de tafamidis, plaçant le Vyndaqel® en tête des dépenses de médicaments remboursées, tous produits confondus, pour la troisième année consécutive. Cette dépense, en forte croissance depuis 2021, représente un impact économique significatif pour l’Assurance Maladie.
 
 <!-- p. 179 -->
-<!-- pied-page: 179 -->
 
 Le Vyndaqel® constitue ainsi un exemple de mise à disposition d’un médicament innovant et très onéreux dans un contexte de maladie « émergente » du sujet âgé, jusqu’alors sans traitement médicamenteux spécifique et pour laquelle les recommandations sur l’instauration et le suivi du traitement sont encore en cours d’élaboration.
 
@@ -6121,7 +5959,6 @@ L’âge moyen à l’instauration du traitement est passé de 81,1 ans en 2021 
 Dans la sous-cohorte de patients disposant de données avec au moins un an de suivi postinstauration (N = 12 623), 10,1 % sont décédés et 7,6 % (analyse de sensibilité : 6,3 %) ont interrompu leur traitement avant la première année de traitement.
 
 <!-- p. 180 -->
-<!-- pied-page: 180 -->
 
 Près de 24 % des patients (N = 3 469) avaient été hospitalisés pour insuffisance cardiaque dans l’année précédant l’initiation du tafamidis. Au total, entre 7,5 % (critère i) et 5,2 % (ii) ont été identifiés comme ayant une insuffisance cardiaque avancée. Comparativement aux patients sans insuffisance cardiaque avancée, ces patients avaient des taux nettement plus élevés de comorbidités et de traitements concomitants, notamment : insuffisance rénale (33,5 % contre 4,2 %), valvulopathies (41,4 % contre 17,2 %), traitement par gliflozines (11,2 % contre 8,0 %), antagonistes des récepteurs des minéralocorticoïdes (43,0 % contre 22,1 %) ou dispositifs cardiaques implantables (35,4 % contre 13,8 %). Des différences substantielles ont également été observées concernant la mortalité toutes causes à un an entre les deux groupes avec et sans insuffisance cardiaque avancée (32,1 % contre 8,9 %, respectivement). Ces caractéristiques illustrent aussi la pertinence clinique du résultat de l’algorithme.
 
@@ -6148,7 +5985,6 @@ Une prescription médicamenteuse est considérée comme inappropriée chez un pa
 [^342]: 342 Laroche, M. L., Bouthier, F., Merle, L. et Charmes, J. P. Médicaments potentiellement inappropriés aux personnes âgées : intérêt d’une liste adaptée à la pratique médicale française. La Revue de médecine interne, 2009, vol. 30, no 7, p. 592–601. https://www.omedit-grand-est.ars.sante.fr/prescriptions-inappropriees
 
 <!-- p. 181 -->
-<!-- pied-page: 181 -->
 
 Les patients âgés, souvent polypathologiques et polymédiqués, sont à haut risque de PMI. La polymédication augmente en effet fortement le risque d’exposition à des médicaments potentiellement inappropriés (MPI) et chaque nouvelle spécialité administrée augmente de 12 à 18 % le risque d’effet indésirable avec un impact sur les admissions hospitalières et aux urgences344.
 
@@ -6167,7 +6003,7 @@ Les taux les plus élevés de MPI sont identifiés en Ehpad : en 2024, 57,6 % de
 Tableau 44 : Taux de polymédication et de médicaments potentiellement inappropriés (MPI) chez les patients âgés de 75 ans et
 
 <!-- tableau id=p181-t464 pages=181 -->
-plus, en 2024
+- **Titre** : plus, en 2024
 
 |  | Taux de patients polymédiqués | Taux de patients avec MPI | Taux de patients polymédiqués avec MPI |
 | --- | --- | --- | --- |
@@ -6199,7 +6035,6 @@ Ces chiffres recoupent les résultats de la dernière étude spécifique aux MPI
 [^349]: 349 https://www.epi-phare.fr/rapports-detudes-et-publications/medicaments-inappropries-personnes-agees/
 
 <!-- p. 182 -->
-<!-- pied-page: 182 -->
 
 ###### 4.3.2 Quels leviers pour favoriser la réévaluation des prescriptions ?
 
@@ -6218,7 +6053,6 @@ Source : Cnam à partir d’une revue de littérature.
 [^352]: 352 https://doi.org/10.1101/2025.07.30.25328075, article en prépublication
 
 <!-- p. 183 -->
-<!-- pied-page: 183 -->
 
 Encadré 32 : Les outils intégrés au logiciel du médecin favorisent la déprescription
 
@@ -6255,7 +6089,6 @@ En 2025, 67 792 patients ont bénéficié d’un bilan partagé de médication
 [^355]: 355 Source SNDS - Données extraites sur la période du 1er janvier 2024 au 31 décembre 2024 et du 1er janvier 2025 au 31 décembre 2025 en date de remboursement AM, tous régimes, France entière.
 
 <!-- p. 184 -->
-<!-- pied-page: 184 -->
 
 Le dispositif de déprescription en ville s’ancre donc dans ces deux dispositifs complémentaires visant à favoriser la coordination entre le médecin et le pharmacien. Des expériences réussies à l’étranger confirment l’importance du binôme médecin-pharmacien pour engager un processus de déprescription et offrent des pistes pour renforcer leur coordination (voir ci-dessous).
 
@@ -6296,7 +6129,6 @@ Par ailleurs, dans l’objectif d’accompagner la diminution de la polymédicat
 [^365]: 365 Patient qui s’est vu délivrer au moins dix molécules, au moins trois fois, sur une période déterminée, quel que soit le prescripteur.
 
 <!-- p. 185 -->
-<!-- pied-page: 185 -->
 
 Encadré 33 : Étude Ipsos BVA : l’ordonnance de déprescription, un levier d’accompagnement des médecins
 
@@ -6315,14 +6147,13 @@ Figure 83 : Exemple d’ordonnance de déprescription pour les inhibiteurs de la
 Source : Ordonnance de déprescription IPP (PDF) OMéDIT Grand Est. https://www.omedit-grand-est.ars.sante.fr/la-deprescription-des-ipp
 
 <!-- p. 186 -->
-<!-- pied-page: 186 -->
 
 ###### Les campagnes de l’Assurance Maladie dans les Ehpad sans pharmacie à usage intérieur et dans les établissements de santé
 
 Des actions d’accompagnement sont menées depuis 2008 en Ehpad avec un fil conducteur commun : la prévention de la iatrogénie médicamenteuse en ciblant le bon usage des benzodiazépines (BZD). La consommation de BZD reste en effet élevée en Ehpad sans pharmacie à usage intérieur (PUI), avec une accélération de la consommation des benzodiazépines anxiolytiques après la crise sanitaire, alors que la consommation des hypnotiques se stabilise après une baisse significative entre 2013 et 2018.
 
 <!-- tableau id=p186-t188 pages=186 -->
-Tableau 45 : Consommations de benzodiazépines en Ehpad sans pharmacie à usage intérieur, entre 2013 et 2024
+- **Titre** : Tableau 45 : Consommations de benzodiazépines en Ehpad sans pharmacie à usage intérieur, entre 2013 et 2024
 
 | Ehpad sans PUI | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6361,7 +6192,6 @@ Les messages suivants sont portés par les équipes de l’Assurance Maladie sou
 [^367]: 367 HAS. Qualité de la lettre de liaison à la sortie en MCO : Fiche descriptive de l’indicateur de qualité et de sécurité des soins. Saint-Denis La Plaine : HAS, direction de l’amélioration de la qualité et de la sécurité des soins (DAQSS), janvier 2025. Version 2025, 13 p. https://www.has-sante.fr/upload/docs/application/pdf/2025-01/iqss_2025_fiche_descriptive_qls_mco.pdf.
 
 <!-- p. 187 -->
-<!-- pied-page: 187 -->
 
 Si la déprescription peut être amorcée lors d’un séjour hospitalier court, notamment grâce à une conciliation médicamenteuse, une coordination en aval de l’hospitalisation est nécessaire pour éviter les represcriptions. Obligatoire depuis le 1er janvier 2017, la lettre de liaison de sortie (LLS) a pour objectif d’améliorer la coordination entre les différents professionnels de santé pour optimiser la prise en charge des patients à leur sortie d’hospitalisation. De son bon usage dépendent en effet la sécurité et la qualité des soins délivrés aux patients en sortie hospitalière. La LLS doit inclure les traitements médicamenteux prescrits à la sortie de l’établissement (ou ordonnances de sortie) et ceux arrêtés durant le séjour et le motif d’arrêt ou de remplacement, en précisant, notamment pour les traitements médicamenteux, la posologie et la durée du traitement.
 
@@ -6396,7 +6226,6 @@ L’étude D-Prescribe est un essai randomisé mené au Québec auprès de 489 p
 [^374]: 374 Au Québec, l’avis pharmaceutique est un acte initié par le pharmacien, reconnu légalement et remboursé, visant à faciliter la communication entre pharmaciens et médecins. Canadian Pharmacists Association. A review of pharmacy services in Canada and the health and economic evidence. Ottawa, ON: Canadian Pharmacists Association, 2016. 28 p. https://www.pharmacists.ca/cpha-ca/assets/File/cpha-on-the-issues/Pharmacy%20Services%20Report%201.pdf
 
 <!-- p. 188 -->
-<!-- pied-page: 188 -->
 
 Ces résultats montrent qu’une intervention simple, centrée sur l’éducation des patients et la coordination pharmacien-médecin, peut fortement améliorer la déprescription avec un effet particulièrement marqué pour les sédatifs-hypnotiques et les AINS.
 
@@ -6433,7 +6262,6 @@ Ce programme repose sur une collaboration tripartite entre le patient, le médec
 [^379]: 379 Il existe trois schémas de sevrage possibles : la diminution des doses peut comporter 5, 7 ou 10 paliers de 10, 20 ou 30 jours. Cela correspond à une diminution par palier de 20 %, 15 % ou 10 % de la dose initiale.
 
 <!-- p. 189 -->
-<!-- pied-page: 189 -->
 
 Les médecins ne bénéficient pas d’incitation financière. En revanche, les pharmaciens bénéficient d’honoraires pour chaque entretien et pour la réalisation des préparations magistrales. Ces préparations sont réalisées à partir de spécialités pharmaceutiques existantes, payées par le patient, car les benzodiazépines ne sont pas prises en charge par l’INAMI380. Le coût global théorique estimé par patient est de 170 euros par programme (sur la base d’un programme réalisé entièrement avec deux entretiens pharmacien et d’un programme de déprescription suivi dans son intégralité).
 
@@ -6462,7 +6290,6 @@ Cette méthode est notamment utilisée aux Pays-Bas sous la forme de Tapering st
 [^384]: 384 Musso, M., Van Os, J., Groot, P. C. Un sevrage progressif responsable et sûr à l’aide de Tapering strips. L’Information Psychiatrique, 1er novembre 2022, vol. 98, no 9, p. 737-742. doi:10.1684/ipe.2022.2506
 
 <!-- p. 190 -->
-<!-- pied-page: 190 -->
 
 Cette approche fait néanmoins l’objet de débats : sur sa faisabilité pratique difficile en conditions de médecine générale, peu propice à un protocole élaboré de déprescription, ainsi que sur son niveau de preuve limité, son fondement théorique n’expliquant pas les variations interindividuelles385.
 
@@ -6491,7 +6318,6 @@ Un bilan de médication complexe doit être effectué annuellement pour les pati
 [^386]: 386 Suède. The National Board of Health and Welfare (Socialstyrelsen). SOSFS 2012:9 Ändring i föreskrifterna och allmänna råden (SOSFS 2000:1) om läkemedelshantering i hälso- och sjukvården. Västerås : Socialstyrelsen, 2012. [Changes in regulations and general advices regarding the handling of drugs in the health care system].
 
 <!-- p. 191 -->
-<!-- pied-page: 191 -->
 
 Pour inciter les médecins à réaliser ces bilans, le comté de Stockholm a mis en place un forfait de 300 SEK (couronnes suédoises, environ 27 euros) par bilan de médication effectué en ville et enregistré dans le dossier médical du patient. Une pénalité était appliquée au médecin de ville si moins de la moitié des bilans était réalisée auprès des patients en Ehpad387.
 
@@ -6514,7 +6340,6 @@ La déprescription s’impose comme un levier majeur contre les prescriptions in
 [^389]: 389 Résultats SIMPLE ID : https://www.unisante.ch/fr/media/2286/download
 
 <!-- p. 192 -->
-<!-- pied-page: 192 -->
 
 ###### Propositions
 
@@ -6539,7 +6364,6 @@ La déprescription s’impose comme un levier majeur contre les prescriptions in
 ###### Proposition 30 : Reproduire les bénéfices médico-économiques d’une pénétration accrue des biosimilaires dans les départements et régions d’outre-mer (Drom)
 
 <!-- p. 193 -->
-<!-- pied-page: 193 -->
 
 ###### 4.4 Performance économique des secteurs de soins conventionnés et présence d’acteurs financiers au capital des offreurs de soins
 
@@ -6568,7 +6392,6 @@ Après appariement, une démarche d’identification systématique est appliqué
 [^393]: 393 Hors secteurs agricole et financier.
 
 <!-- p. 194 -->
-<!-- pied-page: 194 -->
 
 Encadré 36 : Démarche d’identification de la rentabilité des offreurs de soins privés
 
@@ -6601,14 +6424,13 @@ Les secteurs de soins analysés d’après la méthodologie décrite dans l’En
 [^395]: 395 Cette situation est anormale, sauf dans de rares cas où l’unité légale bénéficie de subventions d’exploitation très importantes.
 
 <!-- p. 195 -->
-<!-- pied-page: 195 -->
 
 Comme pour l’édition précédente du rapport, les unités légales d’anatomopathologie, de dialyse, de médecine nucléaire, de radiologie et de radiothérapie représentent une fraction du total des unités légales actives dans ces secteurs, car une majorité d’entre elles sont des unités « multiactivité », dont la rentabilité agrège celles de plusieurs activités. Dès lors, l’application de la démarche d’identification présentée en Encadré 36 (supra) vise à identifier précisément les unités légales « monoactivité » parmi ces secteurs. Pour la dialyse, nous conservons les unités dont les honoraires versés par l’Assurance Maladie au titre de l’activité de dialyse représentent 80 % de leur chiffre d’affaires ou plus. Cela représente 34 à 37 unités légales de dialyse qui rassemblent plus de 80 centres. Pour les autres secteurs (anatomopathologie, médecine nucléaire, radiologie et radiothérapie), nous effectuons l’analyse à partir des cabinets médicaux, en excluant l’activité réalisée au sein des établissements multiactivité (qui sont majoritairement des cliniques privées). Pour chacun de ces secteurs, le panel d’entreprises analysées représente plus de la moitié de l’activité totale réalisée, en nombre d’actes.
 
 Enfin, pour les secteurs restants que sont l’anatomopathologie, l’audioprothèse, la biologie et les pharmacies d’officine, les unités légales n’exercent pas une activité multiple et il n’est donc pas nécessaire d’appliquer une démarche d’identification particulière pour analyser la rentabilité de leur activité.
 
 <!-- tableau id=p195-t241 pages=195 -->
-Tableau 46 : Nombre d’unités légales privées analysées par secteur
+- **Titre** : Tableau 46 : Nombre d’unités légales privées analysées par secteur
 
 | Secteur | Année | Unités légales privées actives › Nombre de Siren(a) | Unités légales analysées › Nombre de Siren(a) | Unités légales analysées › Nombre de structures |
 | --- | --- | --- | --- | --- |
@@ -6643,12 +6465,11 @@ Parmi les secteurs dont le chiffre d’affaires moyen a progressé entre 2018 et
 Viennent ensuite les secteurs de la radiologie, de la médecine nucléaire et de la radiothérapie, dont le chiffre d’affaires moyen respectif a augmenté d’environ 50 % entre 2018 et 2023, passant de 3,5 à 5,4 millions d’euros pour le premier, de 4,8 à 7,4 millions d’euros pour le deuxième, et de 8,7 à 13 millions d’euros pour le troisième.
 
 <!-- p. 196 -->
-<!-- pied-page: 196 -->
 
 Enfin, le chiffre d’affaires moyen des pharmacies d’officine et des centres de dialyse a crû respectivement de 30 % et de 27 %, pour des niveaux toutefois différents. En effet, le chiffre d’affaires des pharmacies s’élevait en moyenne à 2,3 millions d’euros en 2023, contre près de 10 millions d’euros pour les centres de dialyse.
 
 <!-- tableau id=p196-t131 pages=196 -->
-Tableau 47 : Moyennes (écarts-types) de chiffre d’affaires et évolutions entre 2018 et 2023, par secteur
+- **Titre** : Tableau 47 : Moyennes (écarts-types) de chiffre d’affaires et évolutions entre 2018 et 2023, par secteur
 
 | Indicateur › Année | Chiffre d’affaires moyen par société en milliers d’euros › 2018 | Chiffre d’affaires moyen par société en milliers d’euros › 2023 | Chiffre d’affaires moyen par société en milliers d’euros › Évolution (%) |
 | --- | --- | --- | --- |
@@ -6660,11 +6481,10 @@ Tableau 47 : Moyennes (écarts-types) de chiffre d’affaires et évolutions ent
 | ›› Pharmacie d’officine | 1 762 (1493) | 2 297 (1864) | \+ 30,4 % |
 | ›› Radiologie | 3 504 (4677) | 5 439 (7770) | \+ 55,2 % |
 | › Radiothérapie | 8 739 (6866) | 12 938 (10889) | \+ 48,0 % |
+
+- **Lecture** : Les moyennes de chiffres d’affaires et écarts-types (entre parenthèses) exprimées en milliers d’euros sont présentées pour chaque secteur de soins étudié, par année. La dernière colonne présente l’évolution (en pourcentage) du chiffre d’affaires moyen entre 2018 et 2023.
+- **Source** : Cnam (Sniiram), FARE.
 <!-- /tableau -->
-
-Note de lecture : Les moyennes de chiffres d’affaires et écarts-types (entre parenthèses) exprimées en milliers d’euros sont présentées pour chaque secteur de soins étudié, par année. La dernière colonne présente l’évolution (en pourcentage) du chiffre d’affaires moyen entre 2018 et 2023.
-
-Sources : Cnam (Sniiram), FARE.
 
 ###### 4.4.2 Rentabilité des offreurs de soins de ville privés
 
@@ -6679,7 +6499,6 @@ De nombreux indicateurs peuvent être mobilisés pour évaluer la rentabilité. 
 [^396]: 396 Détail du calcul de l’EBE = (chiffre d’affaires + production stockée + production immobilisée + subventions d’exploitation + autres produits) - (achats de marchandises + variations de stocks de marchandises + achats de matières premières et approvisionnement + variations de stocks de matières premières et d’approvisionnement + autres achats et charges externes + autres charges d’exploitation + impôts, taxes et versements assimilés + salaires et traitements + charges sociales). L’EBE simplifié est calculé sans les éléments apparaissant en gras et italique dans la formule de l’EBE.
 
 <!-- p. 197 -->
-<!-- pied-page: 197 -->
 
 Pour rappel, les données de performance économique et d’endettement sont calculées au niveau des unités légales pour l’ensemble des secteurs. Ainsi, les dettes contractées au niveau des groupes (via des sociétés holdings) ne sont pas comptabilisées.
 
@@ -6740,7 +6559,6 @@ Sources : Cnam (Sniiram), FARE.
 [^398]: 398 Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour 2026. Juillet 2025. Encadré 16, p. 157.
 
 <!-- p. 198 -->
-<!-- pied-page: 198 -->
 
 La performance opérationnelle des centres de dialyse a progressé au cours de la période 2018 à 2023, pour atteindre + 20 % en 2021 et 2022 par rapport à l’année 2018, avant de diminuer entre 2022 et 2023 pour atteindre un niveau toujours supérieur à 2018 (+ 7 %).
 
@@ -6807,7 +6625,6 @@ Le secteur présentant la rentabilité globale la plus faible est celui des phar
 [^399]: 399 Retrouvez plus de détails sur la réforme « 100% Santé » sur le site sante.gouv : https://sante.gouv.fr/systeme-de-sante/100pourcent-sante/
 
 <!-- p. 199 -->
-<!-- pied-page: 199 -->
 
 Figure 88 : Rentabilité globale en 2023, par secteur
 
@@ -6855,7 +6672,6 @@ Notons que de manière générale, une rentabilité financière est considérée
 On remarque des différences de rentabilité financière importantes selon les secteurs étudiés. Le secteur de l’anatomopathologie présente une rentabilité financière légèrement inférieure à 10 %, avec 8,2 % en 2023. Les secteurs de la biologie médicale et des pharmacies d’officine présentent une « bonne » rentabilité financière en 2023, avec respectivement 10,6 % et 12,6 %, en moyenne. Les secteurs de la dialyse et de la radiologie ont quant à eux une « excellente » rentabilité financière, qui dépassait les 20 % en 2023, avec respectivement 27 % pour l’activité de dialyse, et 25,2 % pour l’activité de radiologie. Enfin, deux secteurs se distinguent par des rentabilités financières très élevées qui excèdent les 60 % : la médecine nucléaire, avec 61,7 %, et la radiothérapie avec 66,8 % en 2023.
 
 <!-- p. 200 -->
-<!-- pied-page: 200 -->
 
 Figure 89 : Rentabilité des capitaux propres, en 2023, par secteur
 
@@ -6902,7 +6718,6 @@ Sources : Cnam (Sniiram), FARE.
 Le taux d’endettement moyen est plus homogène entre les secteurs, avec un ratio dette / capitaux propres qui se situe autour de 70 % pour la majorité des secteurs en 2023. C’est le cas du secteur de l’anatomopathologie (69,3 %), de l’audioprothèse (73,8 %), de la biologie (69,2 %), de la médecine nucléaire (70,7 %), des pharmacies d’officine (74,2 %), et de la radiologie, qui présente un taux d’endettement légèrement inférieur, d’environ 65 %. Les deux secteurs qui présentaient les taux d’endettement moyens les plus faibles en 2023 sont le secteur de la dialyse (16,2 %) et de la radiothérapie (36,2 %). Plus précisément pour la biologie médicale, à noter que l’Igas et l’IGF estimaient dans leur rapport sur la financiarisation des systèmes de santé de 2025391un ratio dettes / fonds propres des laboratoires de biologie médicale en 2023 de 69 % pour les laboratoires indépendants, et de 85 % pour les laboratoires appartenant à un groupe.
 
 <!-- p. 201 -->
-<!-- pied-page: 201 -->
 
 Figure 90 : Taux d’endettement en 2023, par secteur
 
@@ -6959,7 +6774,7 @@ Le deuxième poste de charges le plus conséquent concerne les charges de person
 L’EBE, qui correspond à la différence entre les produits et les charges d’exploitation – qui, nous l’avons vu, sont respectivement composés à plus de 90 % par le chiffre d’affaires, les achats et les charges de personnel – s’élevait à 3 milliards d’euros pour l’ensemble du secteur des pharmacies d’officine en 2023, soit un niveau identique à celui de 2018. Or, en 2018, le chiffre d’affaires total du secteur était inférieur de 9 milliards d’euros par rapport au total atteint en 2023. Il en résulte une rentabilité opérationnelle en recul de près de 20 % entre 2018 et 2023, et de 3 pp (-31 %) entre 2022 et 2023.
 
 <!-- tableau id=p201-t710 pages=201-202 -->
-Tableau 48 : Montants totaux des produits et charges d’exploitation entre 2018 et 2023
+- **Titre** : Tableau 48 : Montants totaux des produits et charges d’exploitation entre 2018 et 2023
 
 | Charge | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6973,12 +6788,11 @@ Tableau 48 : Montants totaux des produits et charges d’exploitation entre 2018
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- pied-page: 202 -->
 
 Source : FARE.
 
 <!-- tableau id=p202-t226 pages=202 -->
-Figure 91 : Poids des différents postes dans le total des charges d’exploitation, entre 2018 et 2023
+- **Titre** : Figure 91 : Poids des différents postes dans le total des charges d’exploitation, entre 2018 et 2023
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -6999,7 +6813,6 @@ Si ces évolutions fournissent de premiers éléments sur l’évolution des com
 Cet acteur semble capter une partie de la valeur pour les médicaments remboursables. En effet, en tant qu’intermédiaire, il perçoit des versements de la part des industriels qui souhaitent être répertoriés dans le catalogue des groupements, et des officines qui, grâce aux groupements, peuvent mutualiser et externaliser plusieurs fonctions supports. Afin de comprendre les évolutions contrastées de la situation économique des différents acteurs de la chaîne de distribution des médicaments, une analyse plus approfondie des groupements, et notamment des liens avec les officines, semble donc nécessaire. Cette analyse devra permettre à la fois de clarifier le modèle économique des groupements, mais également les liens financiers et économiques qu’ils entretiennent avec les officines pour dresser un bilan robuste de la situation économique de ces différents acteurs.
 
 <!-- p. 203 -->
-<!-- pied-page: 203 -->
 
 Figure 92 : Ratio EBE/CA de 2020 à 2023 en base 100
 
@@ -7024,7 +6837,6 @@ De façon symétrique aux travaux publiés dans le précédent rapport de propos
 [^400]: 400 Insee. Insee Première, janvier 2026, no 2089.
 
 <!-- p. 204 -->
-<!-- pied-page: 204 -->
 
 Le secteur des soins dentaires est, quant à lui, relativement préservé de la présence d’acteurs financiers par la réglementation qui encadre le fonctionnement des sociétés d’exercice libéral (SEL), qui interdisent la présence de ces tiers au capital des sociétés. Théoriquement, les centres de soins dentaires constitués sous forme associative ne peuvent pas faire l’objet d’investissements directs de la part d’acteurs financiers. La mission a toutefois identifié onze sociétés de gestion de fonds présentes au cours des vingt dernières années au capital de sociétés prestataires de services à destination des centres de soins dentaires. Cette stratégie d’investissement de la part des fonds est similaire à celle rencontrée dans le secteur des pharmacies d’officine, au travers des groupements d’officines. À l’instar des cabinets dentaires, les règles qui encadrent les SEL des pharmacies d’officine interdisent la participation d’acteurs financiers au capital de ces sociétés. Ces derniers investissent alors dans les groupements d’officines qui proposent des services à leurs membres, moyennant un reversement d’une partie du chiffre d’affaires des pharmacies401.
 
@@ -7053,7 +6865,6 @@ De même, une autre étude sur données américaines a estimé que les rachats d
 [^404]: 404 « En l’absence de données suffisantes pour conclure formellement, les indicateurs partiels ne montrent à ce stade ni dégradation ni amélioration mesurables de la qualité ou de l’accès aux soins en lien avec l’intervention des acteurs financiers », rapport sur la financiarisation du système de santé (2025), mission IGAS-IGF (voir note de bas de page 391).
 
 <!-- p. 205 -->
-<!-- pied-page: 205 -->
 
 Si les conséquences de la présence d’acteurs financiers sont encore difficiles à évaluer empiriquement en Europe, faute de données disponibles, de récents travaux sur données anglaises ont évalué les conséquences de la consolidation du secteur des soins primaires, via les fusions de cabinets, sur la qualité et la continuité des soins. Bien que n’évaluant pas directement le phénomène de rachat par des acteurs financiers, évaluer les effets de la concentration de l’offre de soins est utile pour anticiper les effets auxquels on peut s’attendre dans le cadre d’un marché ouvert aux acteurs du capital-investissement. En effet, de manière générale, le phénomène de financiarisation passe en premier lieu par un début de concentration des secteurs de soins, avant l’arrivée de tiers investisseurs permettant d’étendre les parts de marché des groupes émergents. Ce fut le cas en France, comme mentionné dans la partie précédente, pour les secteurs des cliniques privées et des laboratoires de biologie médicale.
 
@@ -7084,7 +6895,6 @@ Dans le cadre de nos travaux sur la financiarisation du secteur de la santé et 
 [^409]: 409 Assurance Maladie. Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour 2024. Juillet 2023. Encadré 21, page 205.
 
 <!-- p. 206 -->
-<!-- pied-page: 206 -->
 
 ###### 4.5 Masseurs-kinésithérapeutes : une dynamique des dépenses soutenue, mais qui ne garantit pas une viabilité économique et une attractivité de la profession
 
@@ -7115,7 +6925,6 @@ Sur les dix dernières années, on peut distinguer trois périodes :
 [^411]: 411 Le volume économique mesure la consommation de soins indépendamment des variations de prix.
 
 <!-- p. 207 -->
-<!-- pied-page: 207 -->
 
 - puis une période de chute et de rattrapage de l’activité pendant la crise sanitaire en 2020 et 2021, suivie d’une croissance atone en 2022 ;
 
@@ -7134,7 +6943,7 @@ Cette dynamique se retrouve dans l’ensemble des indicateurs d’activité. Ent
 Cette hausse s’explique également par une intensification des prises en charge : le nombre moyen de séances par an et par patient passe de 23 à 25 entre 2015 et 2025. Le remboursement moyen par patient augmente également, de 339 euros à 409 euros, sous l’effet combiné de la hausse du nombre de séances, de l’évolution des cotations et des revalorisations tarifaires.
 
 <!-- tableau id=p207-t482 pages=207 -->
-Tableau 49 : Principaux indicateurs en 2015, 2022, 2025
+- **Titre** : Tableau 49 : Principaux indicateurs en 2015, 2022, 2025
 
 |  | 2015 | 2022 | 2025 | TCAM 2015-2022 | TCAM 2022-2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -7151,7 +6960,6 @@ TCAM : taux de croissance annuel moyen ; MK : masseur-kinésithérapeute ; AMO :
 Champ : Tous régimes, en date de soins, libéraux. Source : Amos et DCIR.
 
 <!-- p. 208 -->
-<!-- pied-page: 208 -->
 
 ###### Le vieillissement de la population et une hausse du recours aux soins de kinésithérapie contribuent principalement à la dynamique des soins de masso-kinésithérapie
 
@@ -7176,7 +6984,6 @@ ALD : affection de longue durée
 Champ : Tous régimes, en date de soins, libéraux. Source : Cnam (DCIR).
 
 <!-- p. 209 -->
-<!-- pied-page: 209 -->
 
 ###### Une intensification des prises en charge
 
@@ -7199,7 +7006,6 @@ Ce phénomène tient notamment aux évolutions conventionnelles, mais également
 [^412]: 412 Dans la nomenclature générale des actes professionnels (NGAP), tout acte est désigné par une lettre clé et un coefficient. Vingt lettres clés sont utilisées par les masseurs-kinésithérapeutes selon la désignation de l’acte. Le coefficient est un nombre indiquant la valeur relative de chaque acte professionnel et est déterminé en tenant compte notamment de la complexité de l’acte et du temps nécessaire à sa réalisation. Le tarif d’un acte est déterminé par le produit de la valeur de la lettre clé (2,21 euros en métropole et 2,43 euros dans les départements et régions d’outre-mer – Drom) et du coefficient.
 
 <!-- p. 210 -->
-<!-- pied-page: 210 -->
 
 ###### Des revalorisations tarifaires importantes qui ont également porté la croissance des remboursements
 
@@ -7224,7 +7030,6 @@ Au total, entre 2015 et 2025, environ 30 % de la croissance est liée à des fac
 La croissance plus dynamique observée entre 2022 et 2025 est davantage tirée par les évolutions de pratique qui représentent sur cette période environ 54 % de la croissance, alors que les facteurs démographiques contribuent légèrement moins qu’auparavant (environ 25 %). De même, la hausse des coefficients moyens ne contribue plus qu’à hauteur de 10 % à la croissance, alors qu’à l’inverse, les effets tarifaires contribuent pour 15 % à la croissance sous l’effet de la revalorisation de la lettre clé.
 
 <!-- p. 211 -->
-<!-- pied-page: 211 -->
 
 Figure 98 : Décomposition de la croissance 2015-2022 et 2022-2025, en pourcentage
 
@@ -7247,7 +7052,6 @@ Le statut ALD (affection de longue durée) est déterminant dans le niveau de re
 Cette concentration est attendue, notamment pour les patients âgés ou en ALD, mais on observe également des prises en charge intense, quel que soit le statut du patient. Tous statuts confondus, les patients du premier décile ont en moyenne 1 séance, contre 98 séances pour ceux du dernier décile. Le remboursement moyen passe de 29 euros à 1 781 euros.
 
 <!-- p. 212 -->
-<!-- pied-page: 212 -->
 
 Pour les patients en ALD, mais ayant des soins sans rapport avec leur ALD, le dernier décile atteint 82 séances en moyenne, pour 1 055 euros de remboursement. Pour les patients sans ALD, le dernier décile atteint 71 séances, pour 1 015 euros de remboursement.
 
@@ -7270,7 +7074,6 @@ Les actes NMI (rééducation des affections neuromusculaires ou rhumatismales in
 À l’inverse, certains actes très fréquents présentent une intensité plus modérée. Les actes RAM (rachis non opéré) représentent 11,0 % des remboursements et concernent plus de 3 millions de patients, avec 16 séances par patient en moyenne. Les actes de rééducation des membres non opérés (VIM – membre inférieur non opéré et VSM – membre supérieur non opéré,) se situent également à des niveaux plus modérés, respectivement 14 et 15 séances par patient. Leur contribution aux volumes tient davantage au nombre élevé de patients concernés qu’à la longueur des prises en charge.
 
 <!-- p. 213 -->
-<!-- pied-page: 213 -->
 
 Figure 101 : Nombre de séances par patients, part des patients sans affection de longue durée (ALD) et montants
 
@@ -7293,7 +7096,6 @@ HSD : honoraires sans dépassement
 Source : Data professionnels de santé (data PSL).
 
 <!-- p. 214 -->
-<!-- pied-page: 214 -->
 
 Figure 103 : Honoraires moyens par masseur-kinésithérapeute, depuis 2014
 
@@ -7320,7 +7122,6 @@ Source : Data professionnels de santé (data PSL).
 La file active présente également une forte dispersion. Le nombre moyen de patients suivis par masseur-kinésithérapeute varie de 140 à 292 patients selon les départements, contre 209 patients en moyenne nationale.
 
 <!-- p. 215 -->
-<!-- pied-page: 215 -->
 
 Ces deux indicateurs évoluent en sens inverse dans les territoires les plus denses : les masseurs-kinésithérapeutes y suivent en moyenne moins de patients. Ce constat suggère que l’augmentation de la densité ne se traduit pas mécaniquement par une amélioration homogène de l’accès aux soins, mais peut aussi s’accompagner d’une activité plus dispersée entre professionnels.
 
@@ -7343,7 +7144,6 @@ La déclinaison par acte confirme que les écarts territoriaux observés au glob
 - Les écarts sont encore plus marqués pour les actes RPE – rééducation à la déambulation du sujet âgé. Le nombre de séances standardisées par patient varie de niveaux inférieurs à 30 séances dans certains départements à plus de 60 séances dans plusieurs territoires du Sud ou d’outre-mer, notamment les Bouches-du-Rhône, les Alpes-Maritimes, le Var, l’Hérault, la Corse et La Réunion. Compte tenu du public concerné, ces écarts peuvent refléter des différences de besoins, mais ils suggèrent aussi une forte hétérogénéité des pratiques de prise en charge des personnes âgées. On note néanmoins que ces écarts entre départements ne semblent pas corrélés à la densité de lits et de places en soins médicaux et de réadaptation (SMR) pour 100 000 habitants de 50 ans et plus.
 
 <!-- p. 216 -->
-<!-- pied-page: 216 -->
 
 - Les actes NMI – rééducation des affections neuromusculaires ou rhumatismales inflammatoires –, deuxième groupe d’actes les plus remboursés en 2025 (13 % des remboursements), pour environ 850 000 patients essentiellement en ALD, présentent également une dispersion importante, avec des niveaux allant d’environ 29 à 32 séances dans certains départements à plus de 50 séances dans le Nord, l’Hérault, la Haute-Corse ou La Réunion.
 
@@ -7366,7 +7166,6 @@ La croissance rapide des effectifs de masseurs-kinésithérapeutes ne s’est pa
 Entre 2014 et 2024, la densité nationale augmente de 30 masseurs-kinésithérapeutes pour 100 000 habitants, pour atteindre environ 120 masseurs-kinésithérapeutes pour 100 000 habitants. Cette progression masque toutefois des écarts très importants entre départements : en 2024, la densité varie de 47 masseurs-kinésithérapeutes pour 100 000 habitants en Seine–Saint-Denis à 269 masseurs-kinésithérapeutes dans les Hautes-Alpes.
 
 <!-- p. 217 -->
-<!-- pied-page: 217 -->
 
 À noter que l’avenant 5 de 2017 de la convention nationale organisant les rapports entre les masseurs-kinésithérapeutes libéraux et l’Assurance Maladie a revu la politique de zonage en distinguant plusieurs catégories de territoires : les zones sous-dotées et très sous-dotées, ouvrant droit à des aides à l’installation ; les zones intermédiaires et très dotées, où l’installation reste libre, mais sans aide ; et les zones non prioritaires, dans lesquelles une installation n’est possible qu’en remplacement d’un départ. Un point de vigilance concerne le recours au salariat. Dans les zones non prioritaires, le zonage limite les nouvelles installations libérales, mais n’empêche pas nécessairement l’augmentation de l’activité d’un cabinet déjà installé par l’embauche de masseurs-kinésithérapeutes salariés.
 
@@ -7389,7 +7188,6 @@ Leur part dans l’activité des masseurs-kinésithérapeutes diminue de manièr
 [^413]: 413 Sur la base du zonage en vigueur en 2025 et de la population Insee 2023 par commune.
 
 <!-- p. 218 -->
-<!-- pied-page: 218 -->
 
 Figure 108 : Part des frais de déplacement dans l’activité de masseur-kinésithérapeute, entre 2015 et 2025, en pourcentage
 
@@ -7410,7 +7208,6 @@ Si la problématique est aujourd’hui très concentrée en Île-de-France, les 
 [^414]: 414 Il ne s’agit ici que des dépassements qui remontent dans le Sniiram en dépassements pour exigence.
 
 <!-- p. 219 -->
-<!-- pied-page: 219 -->
 
 Figure 109 : Dépassements moyens par masseur-kinésithérapeute, en 2024
 
@@ -7429,7 +7226,6 @@ Champ : Tous régimes, en date de soins, libéraux. Source : Cnam (DCIR).
 8,8 % des patients ont acquitté au moins un dépassement dans l’année, pour un montant moyen de 180 euros par patient concerné. En 2024, pour les patients ayant payé des dépassements, ceux-ci ont représenté jusqu’à 259 euros en moyenne à Paris, 185 euros dans les Hauts-de-Seine ou encore 125 euros en Seine–Saint-Denis. Dans les autres départements, où les dépassements sont moins fréquents, on observe toutefois des dépassements moyens de 20 euros à 120 euros sur un nombre très limité de patients.
 
 <!-- p. 220 -->
-<!-- pied-page: 220 -->
 
 Figure 111 : Dépassements moyens par patient dans les départements où 20 % ou plus des masseurs-kinésithérapeutes ont
 
@@ -7452,7 +7248,6 @@ Dans un contexte de vieillissement de la population et d’augmentation du nombr
 À travers cet avenant, les partenaires conventionnels avaient également souhaité souligner l’importance de garantir à tous les assurés, sur l’ensemble du territoire, un accès aux masseurs-kinésithérapeutes. À ce titre, des mesures fortes ont été mises en place pour renforcer le dispositif démographique en favorisant l’installation et le maintien des masseurs-kinésithérapeutes dans les zones déficitaires en offre de soins et en allant plus loin sur la régulation à l’installation des professionnels en zones « non prioritaires ». Pour s’installer en libéral, cet avenant prévoit notamment que les étudiants ayant débuté leur formation à compter de 2023 devront justifier d’une expérience professionnelle préalable de deux ans en établissement sanitaire ou médicosocial en France ou s’engager à réaliser les deux premières années de leur conventionnement dans une zone « très sous-dotée » ou « sous-dotée ». Compte tenu de la forte évolution démographique de la profession, ces mesures ont vocation à améliorer la répartition des masseurs-kinésithérapeutes sur le territoire, en particulier dans les zones les plus fragiles, mais leurs effets ne pourront être constatés que dans quelques années.
 
 <!-- p. 221 -->
-<!-- pied-page: 221 -->
 
 Parallèlement, afin de garantir l’attractivité de la profession dans un contexte économique marqué par une inflation importante, des mesures significatives de revalorisation ont été mises en place avec une augmentation du tarif des lettres clés de 3 % et une revalorisation des coefficients des principaux actes facturés.
 
@@ -7487,7 +7282,6 @@ Toutefois, rapportée à la démographie globale de la profession, cette pratiqu
 L’analyse resserrée sur une année glissante (juillet 2024-juin 2025) permet d’observer la répartition précise des 395 389 actes, réalisés par 4 239 professionnels.
 
 <!-- p. 222 -->
-<!-- pied-page: 222 -->
 
 Sur l’année glissante, l’accès direct concerne notamment la rééducation de territoires multiples (TER 9,49), devant la déambulation du sujet âgé (RPE 8,5) et la prise en charge du rachis (RAM 7,53). Parallèlement, le fort volume d’actes de masseurs-kinésithérapeutes (AMK) 10,7 confirme le respect du bilan diagnostic kinésithérapique (BDK) préalable, tandis que les cotations AMK 2,2 traduisent un recours fréquent aux suppléments de balnéothérapie. Les actes les plus pratiqués en accès direct sont également ceux qui sont les plus fréquents dans l’activité globale des masseurs-kinésithérapeutes.
 
@@ -7512,7 +7306,6 @@ MSP : maison de santé pluriprofessionnelle ; Ehpad : établissement d’héberg
 Champ : Données tous régimes des actes de masso-kinésithérapie réalisés en accès direct, en date de soins, date de liquidation au 31 décembre 2025 – France entière Source : Cnam (SNDS, DCIR)
 
 <!-- p. 223 -->
-<!-- pied-page: 223 -->
 
 Au-delà de l’organisation de l’offre, l’analyse des profils de patients éclaire la nature des besoins auxquels répond concrètement l’accès direct.
 
@@ -7531,7 +7324,7 @@ Dans tous les pays étudiés, on observe une forme de différenciation des patho
 Les taux de remboursement varient entre 70 et 100 % selon les cas en Belgique. Ils sont plus élevés pour certaines pathologies dites « lourdes » en Belgique, par exemple (de l’ordre de 90 %), ainsi que pour les pathologies dites « aiguës » ou « chroniques » (de l’ordre de 85 %). Ils sont même de 100 % pour certaines prises en charge, comme les soins palliatifs à domicile.
 
 <!-- tableau id=p223-t496 pages=223 -->
-Tableau 51 : Belgique – Tickets modérateurs et taux de remboursement selon le type de prestation
+- **Titre** : Tableau 51 : Belgique – Tickets modérateurs et taux de remboursement selon le type de prestation
 
 | Catégorie de prestation | Ticket modérateur (€) | Taux de remboursement % approx. du tarif |
 | --- | --- | --- |
@@ -7547,17 +7340,16 @@ Tableau 51 : Belgique – Tickets modérateurs et taux de remboursement selon le
 Source : Institut national d’assurance maladie-invalidité (INAMI, Belgique), 2026.
 
 <!-- p. 224 -->
-<!-- pied-page: 224 -->
 
 <!-- tableau id=p224-t084 pages=224 -->
-Tableau 52 : Belgique – Pathologies ouvrant droit à un taux de remboursement majoré
+- **Titre** : Tableau 52 : Belgique – Pathologies ouvrant droit à un taux de remboursement majoré
 
 | Pathologies « lourdes » - Liste E | Pathologies « aiguës » - Liste Fa | Pathologies « chroniques » - Liste Fb |
 | --- | --- | --- |
 | Paralysie périphérique étendue (monoplégie, syndrome de Guillain-Barré) • Affections neurologiques centrales de caractère évolutif avec déficit moteur étendu (sclérose en plaques, maladie de Parkinson, sclérose latérale amyotrophique, etc.) • Séquelles motrices étendues d’origine encéphalique ou médullaire (hémiplégie, spina bifida, syndrome cérébelleux, etc.) • Suites de brûlures graves • Perte fonctionnelle • Pied bot varus équin chez l’enfant de moins de 2 ans • Dysfonction articulaire grave • Polyarthrites chroniques inflammatoires d’origine immunitaire • Myopathies • Mucoviscidose ou dyskinésie ciliaire bronchiale • Lymphœdème • Anomalie structurelle du système locomoteur | - Post-intervention de chirurgie orthopédique ou neurochirurgie<br>- Post-soins intensifs néonataux<br>- Insuffisance respiratoire < 16 ans à la suite d’infections récidivantes<br>- Orthopédie/traumatologie : fractures du bassin, de la rotule, du tibia, du coude, luxations, entorses graves avec rupture de ligaments<br>- Déficit moteur et invalidité à la suite d’une mononeuropathie, polyneuropathie motrice ou mixte ou d’une myopathie induite par médication ou contact avec des substances toxiques<br>- Capsulite rétractile<br>- Rééducation uro-, gynéco–, colo- ou proctologique<br>- Rééducation postopératoire du dysfonctionnement sphinctérien<br>- Pathologies fonctionnelles pour les enfants de moins de 16 ans<br>- Syndrome douloureux régional complexe<br>- Polytraumatismes avec répercussions fonctionnelles<br>- Post-interventions de stomatologie… | - Rééducation fonctionnelle de la marche pour les personnes de plus de 65 ans à risque de récidive de chute<br>- Troubles du développement psychomoteur chez les enfants de moins de 16 ans<br>- Insuffisance respiratoire en cas d’oxygénothérapie de longue durée à domicile ou en cas de respiration artificielle à domicile<br>- Polyneuropathie chronique<br>- Syndrome de fatigue chronique / encéphalomyélite myalgique<br>- Syndrome fibromyalgique<br>- Dystonie cervicale primaire |
-<!-- /tableau -->
 
-Source : Institut national d’assurance maladie-invalidité (INAMI, Belgique), 2026.
+- **Source** : Institut national d’assurance maladie-invalidité (INAMI, Belgique), 2026.
+<!-- /tableau -->
 
 ###### Un plafonnement du nombre de séances remboursées selon les indications dans les trois pays
 
@@ -7582,7 +7374,6 @@ Les pathologies de la liste Fa nécessitent un traitement de kinésithérapie in
 Les pathologies de la liste Fb nécessitent, quant à elles, un traitement régulier de kinésithérapie qui peut durer plusieurs années. Le patient peut bénéficier d’un maximum de 60 séances de kinésithérapie remboursées au meilleur tarif par année civile, pendant une période allant de la première séance effectuée au 31 décembre de la deuxième année civile qui suit l’année de cette première séance. Si l’état de santé du patient le nécessite, une liste « Fb » est renouvelable.
 
 <!-- p. 225 -->
-<!-- pied-page: 225 -->
 
 Après ces 60 séances, le traitement peut être poursuivi avec un remboursement régressif. Le taux de remboursement diminue, dans un premier temps pour les 20 séances suivantes, puis une deuxième fois pour les séances effectuées à partir de la 81e séance.
 
@@ -7605,7 +7396,7 @@ Aux Pays-Bas, il existe une « liste principale » d’indications courantes pou
 À l’inverse, une liste de pathologies chroniques est prise en charge à partir de la 21e séance uniquement (Tableau 43). Il s’agit de troubles du système nerveux, de troubles musculosquelettiques et de pathologies lourdes, peu fréquentes et qui nécessitent une prise en charge dans la durée.
 
 <!-- tableau id=p225-t310 pages=225 -->
-Tableau 53 : Pays-Bas – Pathologies prises en charge à partir de la 21e séance
+- **Titre** : Tableau 53 : Pays-Bas – Pathologies prises en charge à partir de la 21e séance
 
 | Troubles du système nerveux | Troubles musculosquelettiques | Autres troubles |
 | --- | --- | --- |
@@ -7621,9 +7412,9 @@ Tableau 53 : Pays-Bas – Pathologies prises en charge à partir de la 21e séan
 | - Trouble de la moelle épinière |  |  |
 | - Maladie musculaire |  |  |
 | - Perte de fonction due à une tumeur au cerveau ou à la moelle épinière ou à une lésion cérébrale |  |  |
-<!-- /tableau -->
 
-Source : Nederlandse Zorgautoriteit (NZa), autorité néerlandaise de soins de santé, 2026.
+- **Source** : Nederlandse Zorgautoriteit (NZa), autorité néerlandaise de soins de santé, 2026.
+<!-- /tableau -->
 
 Une indication non listée n’ouvre droit à aucune prise en charge par l’assurance maladie obligatoire.
 
@@ -7634,7 +7425,6 @@ Les enfants sont pris en charge dès la première séance, quelle que soit l’i
 En France, la pratique des masseurs-kinésithérapeutes fait déjà l’objet d’un encadrement médicalisé au travers de référentiels élaborés par la Haute Autorité de santé (HAS) et traduits, pour partie, dans la nomenclature générale des actes professionnels (NGAP) et dans les seuils fixés pour les demandes d’accord préalable (DAP).
 
 <!-- p. 226 -->
-<!-- pied-page: 226 -->
 
 Actuellement, quatorze situations cliniques ont un seuil indicatif de séances fixé par la HAS au-delà duquel le masseur-kinésithérapeute doit formuler une DAP auprès de l’Assurance Maladie. Elles couvrent notamment certaines prises en charge traumatiques, telles que les entorses récentes de cheville, les suites de prothèse totale de hanche ou de genou, les reconstructions du ligament croisé antérieur ou encore les lombalgies.
 
@@ -7651,7 +7441,7 @@ La NGAP intègre également des recommandations issues de la HAS avec, par exemp
 Tableau 54 : Patients, Remboursements et nombre moyen de séances en 2025 des actes soumis à demande d’accord préalable
 
 <!-- tableau id=p226-t510 pages=226 -->
-(DAP)
+- **Titre** : (DAP)
 
 | Situation de rééducation | Demande d'accord préalable | Nombre de patients | Nombre moyen de séances | Remboursements (en M€) | Nombre de patient au-delà du seuil | Nombre moyen de séances au-delà du seuil | Remboursement au delà du seuil (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7670,16 +7460,15 @@ Tableau 54 : Patients, Remboursements et nombre moyen de séances en 2025 des ac
 | › Après fracture non opérée de l'extrémité proximale de l'humérus À partir de la 31e séance 30 K 21 7 5 K 20 1 |  |  |  |  |  |  |  |
 | › Dans le cadre d'un traumatisme récent du rachis cervical sans lésion neurologique | À partir de la 11e séance | 57 K | 11 | 8 | 20 K | 12 | 3 |
 | Dans le cadre d'une tendinopathie de la coiffe des rotateurs non opérée À partir de la 26e séance 399 K 15 67 87 K 13 10 |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Champ : Tous régimes, en date de soins, libéraux. Source : Cnam (DCIR).
+- **Champ** : Tous régimes, en date de soins, libéraux. Source : Cnam (DCIR).
+<!-- /tableau -->
 
 ###### 4.5.6 Vers une évolution des modalités de financement
 
 Les modalités actuelles de rémunération des masseurs-kinésithérapeutes, largement centrées sur un paiement à l’acte, ne permettent pas de prendre suffisamment en compte la complexité des situations des patients (voir l’Encadré 38 pour un exemple sur la biologie). De plus, cette tarification à l’acte n’incite pas intrinsèquement à développer l’autonomisation des patients ni à réduire les durées de prise en charge des épisodes aigus.
 
 <!-- p. 227 -->
-<!-- pied-page: 227 -->
 
 Encadré 38 : Garantir la pertinence de la prise en charge en biologie via la forfaitisation de certains actes
 
@@ -7716,13 +7505,11 @@ Pourtant, en 2024, pour les patients ayant eu un seul dosage de ferritine dans l
 | Dont hémogramme le jour même | 9 650 383 | 90 % |
 | Dont autre | 154 999 | 1 % |
 
-Champ : Tous régimes.
-
-Source : Cnam (DCIR).
+- **Champ** : Tous régimes.
+- **Source** : Cnam (DCIR).
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- pied-page: 228 -->
 
 Or, dans une grande majorité des cas, l’hémogramme se révèle négatif (5 % des hommes et environ 25 % des femmes adultes présentent des niveaux anormalement faibles de réserves en fer415).
 
@@ -7749,7 +7536,6 @@ Ces évolutions, couplées à des réflexions sur la répartition de la prise en
 [^415]: 415 Santé publique France. Étude de santé sur l’environnement, la biosurveillance, l’activité physique et la nutrition (Esteban 2014-2016). Saint-Maurice : Santé publique France, 2017-2019. Études et enquêtes.
 
 <!-- p. 229 -->
-<!-- pied-page: 229 -->
 
 ###### Propositions
 
@@ -7760,7 +7546,6 @@ Ces évolutions, couplées à des réflexions sur la répartition de la prise en
 ###### Proposition 34 : Explorer une prise en charge forfaitisée d’actes de biologie et étendre ces réflexions à d’autres actes pour améliorer la pertinence des tests réalisés (par exemple le bilan anémique)
 
 <!-- p. 230 -->
-<!-- pied-page: 230 -->
 
 ###### 4.6 Les indemnités journalières au titre des accidents du travail et maladies professionnelles (AT/MP)
 
@@ -7783,7 +7568,7 @@ Les indemnités journalières versées au titre des arrêts de travail AT/MP pou
 Tableau 56 : Évolution des principales composantes des indemnités journalières au titre des accidents du travail et maladies
 
 <!-- tableau id=p230-t568 pages=230 -->
-professionnelles
+- **Titre** : professionnelles
 
 |  | Année de remboursement › 2020 | Année de remboursement › 2021 | Année de remboursement › 2022 | Année de remboursement › 2023 | Année de remboursement › 2024 | Evolution par rapport à l'année précédente › 2020 / › 2019 | Evolution par rapport à l'année précédente › 2021 / › 2020 | Evolution par rapport à l'année précédente › 2022 / › 2021 | Evolution par rapport à l'année précédente › 2023 / › 2022 | Evolution par rapport à l'année précédente › 2024 / › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7800,7 +7585,6 @@ IJ : indemnités journalières
 Source : Cnam.
 
 <!-- p. 231 -->
-<!-- pied-page: 231 -->
 
 Il existe plusieurs natures et valorisations pour les indemnités journalières AT/MP. Ainsi, dans l’évolution globale des montants des indemnités journalières AT/MP, il convient de distinguer :
 
@@ -7863,12 +7647,11 @@ La croissance des indemnités journalières AT/MP est portée par chacun des tro
 - Concernant les maladies professionnelles, leur rythme de croissance est plus élevé que les deux autres risques entre 2018-2021, et reste soutenu depuis, avec une croissance de 9,8 % en 2024. Il faut rappeler que les modalités de prise en charge des maladies professionnelles ont été modifiées en juillet 2018 : la prise en charge a été avancée à la date de la première constatation médicale par un médecin, à concurrence de deux ans pour les indemnités journalières, en lieu et place de la date du certificat médical initial (CMI), qui peut lui être bien postérieur. Cette réforme a eu essentiellement un impact sur les montants d’indemnités journalières de l’année 2019. Cette croissance des maladies professionnelles concerne essentiellement les lésions physiques qui se caractérisent par des troubles musculosquelettiques (TMS) (et non les risques psychosociaux – RPS) (voir l’analyse selon les lésions, infra).
 
 <!-- p. 232 -->
-<!-- pied-page: 232 -->
 
 Tableau 57 : Montants (en millions d’euros) des indemnités journalières au titre des accidents du travail et maladies
 
 <!-- tableau id=p232-t095 pages=232 -->
-professionnelles, par risque, et évolution annuelle, de 2019 à 2024
+- **Titre** : professionnelles, par risque, et évolution annuelle, de 2019 à 2024
 
 | Année | AT Montant % d'évo en M€ › Montant en M€ | AT Montant % d'évo en M€ | AT Montant % d'évo en M€ | TRAJET % d'évo Montant en M€ 364 | % d'évo | % d'évo | MP | Montant en M€ |  |  |  | Risque non défini/ régularisations % d'évo Montant en M€ | % d'évo | % d'évo | TOTAL Montant en M€ 3 446 | TOTAL Montant en M€ 3 446 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7911,7 +7694,6 @@ Sur les 3 263 personnes décédées en 2025 :
 - 1 543 étaient dans un véhicule de tourisme (+ 25 tués). Sept tués sur dix sont des hommes. Plus de la moitié des passagers tués sont des hommes.
 
 <!-- p. 233 -->
-<!-- pied-page: 233 -->
 
 Parmi les 16 800 blessés graves, 2 000 étaient piétons (- 1,3 %), 2 800 des cyclistes (+ 9,2 %), 1 200 des utilisateurs d’EDPm (+ 39 %), 5 000 des occupants de véhicule de tourisme (+ 4,6 %), et 5 200 étaient en 2RM (+ 2,4 %).
 
@@ -7934,7 +7716,6 @@ Les groupes contribuant le plus à la croissance des jours d’arrêt sont les a
 Malgré une évolution en pourcentage qui reste forte et continue d’une année sur l’autre, les risques psychosociaux ne représentent qu’une minorité des sinistres (4 % des AT en 2024, moins de 6 % de l’ensemble des sinistres en 2025), mais, présentant de façon générale des arrêts plus longs que la moyenne, ils contribuent à hauteur de 11 % à la croissance, avec plus de 120 jours d’arrêt.
 
 <!-- p. 234 -->
-<!-- pied-page: 234 -->
 
 Figure 116 : Répartition des accidents du travail par siège de lésion, et contributions à l’évolution du nombre de jours d’arrêt,
 
@@ -7951,7 +7732,6 @@ Les secteurs dont les montants d’indemnités journalières sont les plus forts
 Le secteur médicosocial est également bien représenté avec un poids de 15 %, en cumulant les activités d’hébergement médicosocial et social, les activités pour la santé humaine et l’action sociale sans hébergement.
 
 <!-- p. 235 -->
-<!-- pied-page: 235 -->
 
 Figure 117 : Parts des montants d’indemnités journalières (IJ) 2024 et parts contributives à la croissance 2024-2023 pour les
 
@@ -7968,7 +7748,6 @@ Entre 2010 et 2024, les dépenses d’indemnités journalières pour AT/MP ont d
 Plusieurs facteurs contribuent à cette évolution du montant indemnisé, principalement : l’évolution de la population salariée, la déformation de la structure d’âge de cette population (à la fois de la population salariée et de la population des bénéficiaires d’indemnités journalières), l’évolution du taux de recours aux indemnités journalières à âge donné, l’évolution du nombre de journées indemnisées par bénéficiaire d’indemnités journalières à âge donné, aussi appelé durée d’arrêt, et l’évolution du montant journalier d’indemnités journalières à âge donné (liée à l’augmentation du salaire minimum interprofessionnel de croissance (Smic), par exemple).
 
 <!-- p. 236 -->
-<!-- pied-page: 236 -->
 
 L’emploi salarié progresse près de deux fois plus vite au cours de la période récente (+ 1,3 % par an sur 2019-2024) qu’au cours de la période précédente (+ 0,8 % par an sur 2010-2019). Cette progression de l’emploi salarié, particulièrement forte aux deux extrêmes de la pyramide des âges, explique 23 % de l’évolution du montant indemnisé des indemnités journalières entre 2010 et 2019 et 19 % entre 2019 et 2024.
 
@@ -7993,7 +7772,6 @@ Champ : Régime général – France entière. Source : Cnam.
 L’analyse supra montre que c’est l’allongement de la durée des arrêts de travail qui contribue le plus à l’augmentation des dépenses. Il existe des raisons structurelles à l’augmentation de la durée des arrêts. Ces raisons sont complexes, car elles mêlent des problématiques médicales, administratives et sociales/psychosociales. Une étude qualitative menée par Ipsos BVA en 2026, auprès de treize médecins généralistes confrontés à des arrêts de longue durée liés à des accidents du travail ou maladies professionnelles (AT/MP), a permis d’identifier les principaux éléments qui rendent difficile l’accompagnement de l’assuré dans le cadre de son arrêt, notamment pour trouver des solutions en cas de possible reprise du travail.
 
 <!-- p. 237 -->
-<!-- pied-page: 237 -->
 
 ###### Une gestion complexe car pluridimensionnelle
 
@@ -8026,12 +7804,11 @@ L’amélioration de la coordination entre les acteurs, le renforcement des conn
 Le principal levier réside dans la mise en place d’une reprise progressive, notamment via le temps partiel thérapeutique (TPT). Ce dispositif permet au patient de reprendre son activité de manière sécurisée, tout en bénéficiant d’un suivi médical, ce qui limite le risque de rechute et facilite la transition vers un retour à temps plein. D’autres leviers importants doivent être mobilisés : l’aménagement du poste de travail, le soutien de l’employeur, la poursuite de la rééducation fonctionnelle et, de manière générale, une meilleure coordination entre les acteurs de santé.
 
 <!-- p. 238 -->
-<!-- pied-page: 238 -->
 
 Encadré 40 : Une expérimentation sur des parcours pour troubles musculosquelettiques ou psychosociaux pour faciliter la
 
 <!-- tableau id=p238-t094 pages=238 -->
-reprise plus rapide du travail
+- **Titre** : reprise plus rapide du travail
 
 | Dès 2026, la Caisse nationale de l’Assurance Maladie (Cnam) lance une expérimentation dans trois régions pilotes (Nouvelle- |
 | --- |
@@ -8064,7 +7841,6 @@ Expérimenté dès 2025 dans deux départements pilotes, SOS IJ a confirmé l’
 Ainsi, SOS IJ ne vise pas à constituer une contrainte supplémentaire pour les praticiens, mais un véritable service d’appui, pensé pour et avec les médecins.
 
 <!-- p. 239 -->
-<!-- pied-page: 239 -->
 
 ###### Simplifier la déclaration de l’évolution de l’état de santé du patient dans le cas d’un passage en incapacité permanente
 
@@ -8075,7 +7851,7 @@ La réforme des certificats médicaux AT/MP (décret no 2019-854 du 20 août 201
 De ce fait, le CMF n’est plus associé au suivi courant du patient, ce qui a conduit à une diminution significative du nombre de CMF émis entre 2018 et 2024.
 
 <!-- tableau id=p239-t271 pages=239 -->
-Tableau 58 : Nombre de certificats médicaux finaux, en 2018 et 2024
+- **Titre** : Tableau 58 : Nombre de certificats médicaux finaux, en 2018 et 2024
 
 |  | Nombre CMF(a) | Nombre CMF(a) avec IJ(b) | Nombre CMF(a) sans IJ(b) |
 | --- | --- | --- | --- |
@@ -8094,7 +7870,6 @@ Cette évolution ne permet pas d’expliquer à elle seule l’allongement de du
 ###### ***
 
 <!-- p. 240 -->
-<!-- pied-page: 240 -->
 
 ###### Propositions
 
@@ -8109,7 +7884,6 @@ Cette évolution ne permet pas d’expliquer à elle seule l’allongement de du
 ###### Proposition 37 : Étendre aux plus de 12 ans l’obligation du port du casque à vélo et pour les engins de déplacement personnel motorisé en lien avec l’augmentation des accidents de trajet
 
 <!-- p. 241 -->
-<!-- pied-page: 241 -->
 
 ###### 4.7 Le juste soin au juste prix dans les territoires ultramarins : enjeux d’équité, de qualité et de soutenabilité
 
@@ -8128,7 +7902,6 @@ Note de lecture : Le taux de pénétration des biosimilaires est calculé en rap
 Champ : Tous régimes, données 2025 en date de liquidation – France entière Source : Cnam (SNDS – DCIR).
 
 <!-- p. 242 -->
-<!-- pied-page: 242 -->
 
 Pourtant, les biosimilaires constituent un levier majeur d’efficience pour l’Assurance Maladie. Lors de l’entrée sur le marché d’un biosimilaire, une mécanique de décotes tarifaires s’enclenche : le bioréférent subit une décote de 20 % par rapport à son prix net de remises antérieur, tandis que le biosimilaire est positionné 40 % en dessous de ce même prix de référence. Ensuite, les prix convergent progressivement vers un niveau de prix unique, comme c’est désormais le cas pour la grande majorité des molécules biosimilarisées. Seules quelques classes font encore exception, avec un écart de prix persistant entre le référent et le ou les biosimilaires : c’est notamment le cas de l’ustékinumab, du tocilizumab, de l’aflibercept, de l’omalizumab et du dénosumab, ces trois derniers ayant été biosimilarisés fin 2025 et se trouvant donc encore dans cette phase à fort potentiel d’économies.
 
@@ -8147,7 +7920,6 @@ Si les contraintes liées aux territoires ultramarins sont évidemment à prendr
 [^416]: 416 Collet, Charles-Édouard. Le circuit de la chaîne du froid des médicaments : un enjeu majeur pour un nouveau centre hospitalier universitaire. Thèse d'exercice en pharmacie (DES Pharmacie Hospitalière). Caen : Université de Caen Normandie, 2021. https://dumas.ccsd.cnrs.fr/dumas-03615264/file/COLLET-charles-edouard.pdf
 
 <!-- p. 243 -->
-<!-- pied-page: 243 -->
 
 ###### 4.7.3 Un recours élevé à la permanence des soins ambulatoires dans les départements et régions d’outre-mer
 
@@ -8170,23 +7942,22 @@ France métropolitaine, par âge, en 2024, en pourcentage
 Source : Cnam.
 
 <!-- p. 244 -->
-<!-- pied-page: 244 -->
 
 ###### 4.7.4 La lutte contre la fraude : une coordination inter-Drom de lutte contre les fraudes
 
 La lutte contre la fraude dans les Drom présente des résultats similaires à ceux de l’Hexagone avec des montants de préjudices élevés qui progressent fortement.
 
 <!-- tableau id=p244-t159 pages=244 -->
-Tableau 59 : Montants des préjudices subis et évités dans les caisses d’outre-mer depuis 2023, en millions d’euros
+- **Titre** : Tableau 59 : Montants des préjudices subis et évités dans les caisses d’outre-mer depuis 2023, en millions d’euros
 
 |  | Résultat préjudice › subi | Résultat préjudice › évité | Résultat préjudice › financier total | Taux d’évolution |
 | --- | --- | --- | --- | --- |
 | 2023 | 13,1 M€ | 2,2 M€ | 15,3 M€ |  |
 | 2024 | 26,1 M€ | 4,7 M€ | 30,8 M€ | 102 % |
 | 2025 | 49 M€ | 11 M€ | 60 M€ | 95 % |
-<!-- /tableau -->
 
-Source : Cnam (tableau de bord du contrat pluriannuel de gestion)
+- **Source** : Cnam (tableau de bord du contrat pluriannuel de gestion)
+<!-- /tableau -->
 
 Dans les Drom comme dans la France entière, il est constaté ces dernières années une professionnalisation et une pluralité des origines des fraudeurs (fraudes en réseau ou en bandes organisées), et une diversification et une complexification des méthodes de fraudes. De plus, les régions d’outre-mer se caractérisent par des spécificités propres, telles que l’implantation des mêmes acteurs dans plusieurs régions avec une diffusion rapide des méthodes et une sophistication des modes de contournement.
 
@@ -8199,7 +7970,6 @@ Cette coordination peut s’appuyer également sur les nouveaux pôles interrég
 Certaines fraudes détectées et investiguées en outre-mer peuvent par ailleurs servir de support à une modélisation pour une détection des comportements frauduleux sur l’ensemble du territoire national et éviter leur propagation. C’est ainsi le cas des fraudes en matière de perfusion à domicile, détectées et investiguées en premier lieu dans les caisses d’outre-mer. Ces fraudes consistent à facturer des prestations de perfusions à domicile non réalisées, pour certaines sous forme de bandes organisées pilotées par le prestataire et impliquant prescripteur, infirmier et pharmacien. Une attention particulière est également portée sur les fraudes en lien avec la dispensation de médicaments onéreux. À titre d’exemple, sur les deux dernières années, quatre pharmacies ont fait l’objet de plaintes pénales, pour un préjudice évalué à plus de 8 millions d’euros.
 
 <!-- p. 245 -->
-<!-- pied-page: 245 -->
 
 5 Trajectoire pour assurer la soutenabilité des dépenses de l’Assurance Maladie à l’horizon 2030
 
@@ -8220,14 +7990,11 @@ Les évolutions de la prise en charge des arrêts maladie ainsi que les actions 
 Enfin, les actions de lutte contre les fraudes et sur la qualité/pertinence du système de santé devraient permettre de générer environ 1,3 milliard d’euros, dont 450 millions d’euros pour la lutte contre les fraudes en lien avec des objectifs croissants s’appuyant sur les résultats observés ces dernières années.
 
 <!-- p. 246 -->
-<!-- pied-page: 246 -->
 
 Tableau 60 : Proposition d’économies pour l’année 2027
 
-###### D TAIL UR L RA D L M T P UR UIVR LA TRA CT IR FI L RIZ
-
 <!-- tableau id=p246-t348 pages=246 -->
-D TAIL   UR L    RA D   L M  T  P UR  UIVR  LA TRA  CT IR FI L   RIZ
+- **Titre** : D TAIL   UR L    RA D   L M  T  P UR  UIVR  LA TRA  CT IR FI L   RIZ
 
 | Thématiques | Mesures C P 202 avec effet 202 Mesures issues de C P 202 |
 | --- | --- |
@@ -8246,7 +8013,6 @@ Source : Cnam.
 Parallèlement, il est indispensable de sécuriser une trajectoire symétrique viable de recettes. Aussi, comme pour les dépenses, il est nécessaire de maintenir une évolution des recettes égale à celle de la richesse nationale, objectif défini dans le précédent rapport Charges et produits. Sans ce parallélisme, un décrochage entre les recettes et nos objectifs sur les dépenses entraînerait la constitution ou l’aggravation d’un déficit. Pour garantir une dynamique des recettes identiques à la richesse nationale, il est nécessaire d’identifier 2,5 milliards d’euros de recettes nouvelles à l’horizon 2030. Cet écart de dynamisme entre la richesse nationale et les recettes de l’Assurance Maladie tient notamment aux taxes comportementales dont la dynamique tend à ralentir à mesure qu’elles produisent leurs effets. Le précédent rapport Charges et produits avait notamment proposé de préserver la dynamique des taxes comportementales qui ralentissent au fur et à mesure qu’elles atteignent leurs objectifs. À ce titre, la hausse de la taxe sur les boissons sucrées à travers une modification des barèmes dans le cadre de la loi de financement de la Sécurité sociale participe à la mise en œuvre de cette recommandation.
 
 <!-- p. 247 -->
-<!-- pied-page: 247 -->
 
 ###### 5.2 Le renforcement de l’articulation entre les assurances maladie pour permettre un accès à l’assurance complémentaire pour tous
 
@@ -8287,7 +8053,6 @@ Les travaux en lien avec les organismes complémentaires se poursuivent pour am�
 [^418]: 418 Données régime général, chirurgiens-dentistes libéraux et centres de santé.
 
 <!-- p. 248 -->
-<!-- pied-page: 248 -->
 
 Un niveau élevé de coordination des acteurs impliqués, et plus particulièrement des assurances maladie obligatoire et complémentaire, est une absolue nécessité pour garantir l’adhésion aux dispositifs de prévention et atteindre nos objectifs en termes d’actions de prévention. Pour garantir cette coordination, l’Assurance Maladie a proposé l’année dernière d’installer une gouvernance de la prévention en santé afin de permettre une coordination nationale comme locale des financeurs de la prévention. Pour aller plus loin, elle propose aujourd’hui de prolonger cette action en construisant en deux ans, avec les professionnels de santé, les patients et les organismes complémentaires, une campagne de vaccination pneumocoque d’une même ampleur que la campagne grippe pour les assurés de 65 ans et plus (communication, grand public, mobilisation individuelle des patients, sensibilisation des professionnels de santé…).
 
@@ -8312,7 +8077,6 @@ En 2023, 96,6 % de la population bénéficie d’une assurance complémentaire, 
 [^419]: 419 Un contrat santé est dit « responsable » lorsqu’il encourage le respect du parcours de soins coordonnés, qu’il ne prend pas en charge les différentes franchises et participations forfaitaires mises en place par l’Assurance Maladie afin de modérer la dépense de santé en responsabilisant l’assuré et qu’il respecte des minima et maxima de prise en charge définis par la loi, notamment sur la prise en charge du ticket modérateur.
 
 <!-- p. 249 -->
-<!-- pied-page: 249 -->
 
 Parallèlement, le dispositif de la Complémentaire santé solidaire joue un rôle important pour permettre la couverture des assurés aux revenus les plus modestes. Plus de la moitié des 10 % de ménages les plus modestes sont couverts par la Complémentaire santé solidaire : 51 % à titre gratuit, 6 % moyennant une contribution financière. Dans le deuxième dixième de niveau de vie, la Complémentaire santé solidaire couvre trois personnes sur dix. Depuis sa création en 2019, les effectifs de la Complémentaire santé solidaire poursuivent leur progression pour atteindre 8,0 millions de bénéficiaires en avril 2026, dont 6,0 millions bénéficient de la Complémentaire santé solidaire gratuite et 1,9 million de la Complémentaire santé solidaire avec participation financière. Dernière statistique disponible en évolution annuelle, les effectifs ont augmenté de 1,9 % entre décembre 2024 et décembre 2025, soit près de 150 000 bénéficiaires supplémentaires. Ce dynamisme est notamment soutenu par les mesures facilitant l’accès aux dispositifs avec une affiliation automatique, notamment des bénéficiaires du revenu de solidarité active et d’autres minima sociaux pour laquelle l’Assurance Maladie est mobilisée. Elle continue par ailleurs à promouvoir le dispositif de la Complémentaire santé solidaire au travers d’actions de communication et d’« aller vers » les populations les plus concernées avec l’ensemble des parties prenantes.
 
@@ -8335,7 +8099,6 @@ Champ : France hors Mayotte, personnes de 16 ans ou plus vivant en logement ordi
 [^420]: 420 En 2023, les personnes sous le seuil de pauvreté restent bien plus souvent sans complémentaire santé que les autres. Source : Drees.
 
 <!-- p. 250 -->
-<!-- pied-page: 250 -->
 
 ###### L’évolution des primes d’assurance complémentaire pour les contrats individuels
 
@@ -8360,7 +8123,6 @@ Source : Enquête auprès des organismes offrant des couvertures complémentaire
 [^421]: 421 https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/250923_DATA_organismes-couvertures-compl%C3%A9mentaires-sant%C3%A9
 
 <!-- p. 251 -->
-<!-- pied-page: 251 -->
 
 Si ces données permettent de juger de l’évolution de l’ensemble des contrats sur le marché des contrats individuels, les données publiées par l’Institut national de la statistique et des études économiques (Insee) dans le cadre de son indice de prix à la consommation permettent de rendre compte de l’évolution des primes des contrats individuels nouvellement proposés (les contrats collectifs ne sont pas inclus dans cet indicateur Insee). Ainsi, l’indice de prix à la consommation comprend un indice des prix des assurances complémentaires santé. Cet indice mesure les primes à partir de relevés de prix sur internet d’une centaine de contrats chez 30 organismes complémentaires. Les sept assureurs suivis proposant ces contrats individuels représentent 26 % du chiffre d’affaires total du secteur. Les devis sont réalisés pour plusieurs profils différents (âge, sexe, nombre d’enfants, date de naissance, ville, etc.). À partir de cet indice, on constate une très forte hausse des primes sur la période récente, entre 2023 et 2025, de 15 %, contre une évolution proche de ce que nous constatons dans les données Drees, entre 2019 et 2023, avec une évolution de 6,9 %. Une progression quatre fois plus rapide des primes est donc constatée ces deux dernières années. Cette évolution s’explique notamment par la segmentation du marché de la complémentaire santé entre les contrats individuels couvrant les personnes les plus exposées au risque maladie, l’effet du 100 % Santé sur les populations seniors, et les contrats collectifs qui ont une pris une place plus importance depuis un peu plus de dix ans avec la généralisation des contrats en entreprise, puis dans la fonction publique d’État.
 
@@ -8379,7 +8141,6 @@ Parallèlement, les contrats proposant strictement les garanties minimales des c
 [^422]: 422 https://drees.solidarites-sante.gouv.fr/sources-outils-et-enquetes/enquete-aupres-des-organismes-offrant-des-couvertures-complementaires
 
 <!-- p. 252 -->
-<!-- pied-page: 252 -->
 
 Afin de permettre l’accessibilité à la complémentaire santé, il pourrait être envisagé d’identifier un contrat complémentaire santé qui serait proposé par les organismes complémentaires et couvrant strictement les garanties minimales du contrat responsable. Il pourrait être ainsi envisagé de demander aux organismes complémentaires d’en faire la promotion. Ces contrats viendraient s’intégrer dans l’offre de contrats responsables déjà existante et qui représente la quasi-totalité des contrats aujourd’hui présents sur le marché. Il s’agirait uniquement de compléter cette offre au sein du portefeuille de contrats responsables des organismes complémentaires et d’inciter les organismes complémentaires à faire valoir ces contrats. Cette réflexion doit par ailleurs participer aux travaux globaux sur le contenu des contrats responsables et participer à ouvrir la possibilité de réinterroger ce contenu pour permettre une souplesse dans le niveau de garanties offertes conciliant une réponse adaptée aux besoins des assurés avec une meilleure maîtrise des dépenses. Cela permettrait de disposer d’une variété plus large de contrats « responsables » en réponse aux attentes des assurés et de lutter contre la diffusion de contrats non responsables. Dans ce cadre, une réflexion pourrait aussi s’ouvrir sur de nouveaux postes de prise en charge, comme les dépassements, par exemple, réalisés dans le cadre de l’option de pratique tarifaire maîtrisée (Optam).
 
@@ -8406,7 +8167,6 @@ des pièces justificatives (via SCOR) d’ici le 1er janvier 2028 et la vérific
 ###### Proposition 42 : Promouvoir un contrat complémentaire santé individuel « strictement responsable »
 
 <!-- p. 253 -->
-<!-- pied-page: 253 -->
 
 ###### Liste des figures
 
@@ -8487,7 +8247,6 @@ Figure 37 : Expérience des patients lors de leur dernier rendez-vous et de leur
 Figure 38 : Répartition des verbatims selon la thématique principale abordée par les répondants dans la question en champ libre .................................................................................................................................... 96
 
 <!-- p. 254 -->
-<!-- pied-page: 254 -->
 
 Figure 39 : Pourcentage de la population de 65 ans et plus à jour de ses vaccins, fin février 2026 ............... 105
 
@@ -8550,7 +8309,6 @@ Figure 67 : Comparaison des dépenses en France hexagonale et dans les départem
 Figure 68 : Dépenses de soins de ville en France hexagonale et dans les départements et régions d’outre-mer ....................................................................................................................................................... 151
 
 <!-- p. 255 -->
-<!-- pied-page: 255 -->
 
 <!-- sommaire -->
 - Figure 69 : Évolution des dépenses de médicaments anticancéreux remboursées, brutes et nettes de remises (en milliards d’euros), et part des remises (en pourcentage), entre 2019 et 2024 — p. 160
@@ -8597,7 +8355,6 @@ Figure 68 : Dépenses de soins de ville en France hexagonale et dans les départ
 <!-- /sommaire -->
 
 <!-- p. 256 -->
-<!-- pied-page: 256 -->
 
 Figure 110 : Part des masseurs-kinésithérapeutes facturant des dépassements et part des patients concernés, par département, en 2024 .................................................................................................................. 219
 
@@ -8630,7 +8387,6 @@ Figure 123 : Type de complémentaire santé selon le niveau de vie, en 2023, en 
 Figure 124 : Évolution de l’indice des primes mesurées dans le cadre de l’indicateur « Assurance complémentaire santé », intégré dans le calcul de l’indice des prix à la consommation pour les contrats individuels, entre 2000 et 2025 ................................................................................................................................................ 251
 
 <!-- p. 257 -->
-<!-- pied-page: 257 -->
 
 ###### Listes des tableaux
 
@@ -8673,7 +8429,6 @@ Figure 124 : Évolution de l’indice des primes mesurées dans le cadre de l’
 <!-- /sommaire -->
 
 <!-- p. 258 -->
-<!-- pied-page: 258 -->
 
 Tableau 36 : Focus sur les patients diabétiques en 2024 ........................................................................ 152
 
@@ -8730,7 +8485,6 @@ Tableau 61 : Motif principal de non-couverture par une complémentaire santé se
 Tableau 62 : Primes moyennes annuelles des contrats individuels, par âge, en 2019 et en 2023 et leur évolution entre 2019 2023 ............................................................................................................................... 250
 
 <!-- p. 259 -->
-<!-- pied-page: 259 -->
 
 ###### Listes des encadrés
 
@@ -8778,7 +8532,6 @@ Tableau 62 : Primes moyennes annuelles des contrats individuels, par âge, en 20
 <!-- /sommaire -->
 
 <!-- p. 260 -->
-<!-- pied-page: 260 -->
 
 ###### Glossaire
 
@@ -8871,7 +8624,6 @@ AVC : accident vasculaire cérébral
 AVCI : année de vie corrigée de l’incapacité
 
 <!-- p. 261 -->
-<!-- pied-page: 261 -->
 
 BDK : bilan diagnostic kinésithérapique
 
@@ -8970,7 +8722,6 @@ CPTS : communauté professionnelle territoriale de santé
 CRÉDOC : Centre de recherche pour l’étude et l’observation des conditions de vie
 
 <!-- p. 262 -->
-<!-- pied-page: 262 -->
 
 CS : clause de sauvegarde
 
@@ -9067,7 +8818,6 @@ ECIS : European Cancer Information System, système européen d’information su
 EDC : épisode dépressif caractérisé
 
 <!-- p. 263 -->
-<!-- pied-page: 263 -->
 
 EDPm : engin de déplacement personnel motorisé
 
@@ -9160,7 +8910,6 @@ HCL : Hospices civils de Lyon
 HCSP : Haut Conseil de la santé publique
 
 <!-- p. 264 -->
-<!-- pied-page: 264 -->
 
 HL : hôpital local
 
@@ -9259,7 +9008,6 @@ MCVA : maladies cardiovasculaires et associées
 MES : Mon espace santé
 
 <!-- p. 265 -->
-<!-- pied-page: 265 -->
 
 MET : Metabolic Equivalent of Task
 
@@ -9356,7 +9104,6 @@ PMI : protection maternelle et infantile
 PMSI : programme de médicalisation des systèmes d’information
 
 <!-- p. 266 -->
-<!-- pied-page: 266 -->
 
 PMSI MCO : programme de médicalisation des systèmes d’information relatifs à l’activité de médecine, de chirurgie et d’obstétrique
 
@@ -9449,7 +9196,6 @@ Smic : salaire minimum interprofessionnel de croissance
 SMR : service médical rendu
 
 <!-- p. 267 -->
-<!-- pied-page: 267 -->
 
 SMR : soins médicaux et de réadaptation
 
@@ -9544,7 +9290,6 @@ VAES : visite annuelle en établissement de santé
 VEMS : volume expiratoire maximal à la première seconde
 
 <!-- p. 268 -->
-<!-- pied-page: 268 -->
 
 VHB : virus de l’hépatite B
 
@@ -9565,7 +9310,6 @@ ZAR : zone d’accompagnement régional
 ZIP : zone d’intervention prioritaire
 
 <!-- p. 269 -->
-<!-- pied-page: 269 -->
 
 ###### Contributions des organisations composant le Conseil de la Cnam
 
@@ -10002,7 +9746,6 @@ Enfin, plusieurs travaux apparaissent indispensables, notamment sur les conséqu
 2
 
 <!-- p. 289 -->
-<!-- pied-page: CFTC – Contribution charges et produits – Juillet 2026 -->
 
 ###### Paris, le 06/07/2026
 
@@ -10023,7 +9766,6 @@ Compte tenu de l'évolution démographique et de la progression des affections d
 La proposition consistant à interdire la vente de tabac aux personnes nées après 2009, afin de créer une « génération sans tabac », répond à un objectif de santé publique que la CFTC partage pleinement. Néanmoins, elle s'interroge sur l'effectivité d'une telle mesure dans le contexte actuel. En effet, le marché parallèle représenterait désormais plus de 50 % des cigarettes consommées en France, selon une étude de KPMG publiée le 3 juin 2026. Dans un marché européen ouvert, la capacité à contrôler efficacement les achats transfrontaliers, à lutter contre les trafics et à garantir le respect du principe républicain d'égalité devant la loi apparaît déterminante pour assurer la réussite d'une telle réforme. La CFTC soutient le renforcement du financement des contrôles par «
 
 <!-- p. 290 -->
-<!-- pied-page: CFTC – Contribution charges et produits – Juillet 2026 -->
 
 ###### clients mystères » relatifs à la vente de tabac et d'alcool aux mineurs. Cette mesure permet d’améliorer l'effectivité de l'interdiction de vente aux mineurs et à renforcer la prévention des conduites addictives dès le plus jeune âge
 
@@ -10044,7 +9786,6 @@ Cette gradation des soins ne pourra être pleinement efficace qu'à la condition
 La CFTC soutient pleinement la volonté de renforcer l'engagement des patients dans les soins primaires. Le développement du recueil de l'expérience patient ainsi que l'expérimentation du recueil des résultats de santé rapportés par les patients constituent des leviers pertinents pour mieux adapter les parcours de soins, renforcer la qualité des prises en charge et faire du patient un véritable acteur de sa santé.
 
 <!-- p. 291 -->
-<!-- pied-page: CFTC – Contribution charges et produits – Juillet 2026 -->
 
 La CFTC partage l'objectif de réduire le recours aux benzodiazépines chez les personnes âgées, mais s'interroge sur la capacité du seul dispositif « Mon soutien psy » à répondre efficacement à cet enjeu. Elle préconise, en complément, une campagne nationale de prévention et d'information à destination des proches afin de mieux repérer les signes de la dépression chez les personnes âgées et de favoriser une orientation précoce vers une prise en charge adaptée.
 
@@ -10065,7 +9806,6 @@ La CFTC salue le travail conjoint mené par la Cnam et la CAT-MP sur les indemni
 La CFTC s'oppose fermement à la proposition consistant à conditionner tout remboursement de soins à l'usage obligatoire de la facturation numérique. Si la dématérialisation des procédures constitue un objectif partagé, les outils informatiques demeurent faillibles et des dysfonctionnements peuvent survenir. Une telle mesure ferait peser un risque de pénalisation injustifiée, tant pour les professionnels de santé que pour les assurés, alors même que ces derniers ne sont pas responsables des défaillances techniques. La CFTC s'oppose à une généralisation du tiers payant. Si elle partage l'objectif de garantir un accès aux soins et un remboursement rapide des assurés, elle considère qu'il est également nécessaire de préserver la responsabilisation du patient dans son parcours de soins. Le remboursement constitue un moment de lisibilité sur les dépenses de santé. Il offre également un moyen de contrôle utile, en permettant de vérifier que les actes facturés correspondent bien aux soins effectivement réalisés et de contribuer ainsi à la prévention des fraudes.
 
 <!-- p. 292 -->
-<!-- pied-page: CFTC – Contribution charges et produits – Juillet 2026 -->
 
 La CFTC est favorable à un accès des organismes complémentaires aux données de santé, à condition qu'il soit strictement encadré, sécurisé et limité à des finalités clairement définies. Le fonctionnement actuel en silos nuit à l'efficience globale du système, notamment en matière de lutte contre la fraude, de prévention et de pilotage des dépenses de santé.
 
@@ -10753,10 +10493,8 @@ Le rôle de l’Assurance Maladie dans le sujet prévention doit également s’
 
 ###### Il est inacceptable que le sujet de la sous-déclaration des maladies professionnelles ne soit jamais abordé dans ce chapitre - pas un mot sur le sujet - alors que ses conséquences sont documentées et constituent un manque à gagner considérable pour la branche maladie.
 
-###### Il faut rappeler les enjeux avec le rapport triennal de la commission instituée par l’article L. 176-2 du code de la sécurité sociale :
-
 <!-- tableau id=p329-t248 pages=329 -->
-Il faut rappeler les enjeux avec le rapport triennal de la commission instituée par l’article L. 176-2 du code de la sécurité sociale :
+- **Titre** : Il faut rappeler les enjeux avec le rapport triennal de la commission instituée par l’article L. 176-2 du code de la sécurité sociale :
 
 | Indicateur |  | Cas sous-déclarés | Coût moyen annuel | Coût de la sous-déclaration, en M€ |
 | --- | --- | --- | --- | --- |

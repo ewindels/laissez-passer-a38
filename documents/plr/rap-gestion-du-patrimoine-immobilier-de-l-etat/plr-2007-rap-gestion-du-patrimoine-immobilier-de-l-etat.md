@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 13:16:56
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -508,10 +507,8 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -524,10 +521,8 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 | Totaux des AE consommées |  |  | 175 121 748 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t432 pages=21 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -545,10 +540,8 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -559,10 +552,8 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 | Totaux des AE consommées |  |  | 68 376 856 | 136 997 |  | 68 513 853 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t418 pages=22 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -576,10 +567,8 @@ Le programme 721 étant alimenté par une partie du produit des cessions, sa per
 <!-- p. 23 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 721 Contribution au désendettement de l’État 23 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -599,10 +588,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p024-t274 pages=24 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -612,10 +599,8 @@ ARRÊTÉ DE REPORT
 | Totaux |  | 51 457 435 |  | 51 457 435 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉ D’OUVERTURE DE CRÉDITS (ARTICLE 21)
-
 <!-- tableau id=p024-t415 pages=24 -->
-ARRÊTÉ D’OUVERTURE DE CRÉDITS (ARTICLE 21)
+- **Titre** : ARRÊTÉ D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -624,10 +609,8 @@ ARRÊTÉ D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 | Totaux |  | 55 477 795 |  | 55 477 795 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p024-t544 pages=24 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,10 +622,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -675,7 +656,7 @@ ACTION n° 01 : Contribution au désendettement de l’État
 ### INDICATEUR 1.1 : Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- tableau id=p027-t274 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -697,10 +678,8 @@ Le recul de l'indicateur en 2007 par rapport à 2006 s'explique par la sous-éva
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t221 pages=28 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -733,7 +712,7 @@ AE affectées non engagées au 31/12/2007 (*)
 CP ouverts en 2007 (**)
 
 <!-- tableau id=p029-t349 pages=29 -->
-181 935 230
+- **Titre** : 181 935 230
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 (1) | AE engagées en 2007 (2) | Total des engagements réalisés au 31/12/2007 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -785,10 +764,8 @@ sur 2008
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Contribution au désendettement de l’État
-
 <!-- tableau id=p030-t204 pages=30 -->
-ACTION n° 01 : Contribution au désendettement de l’État
+- **Titre** : ACTION n° 01 : Contribution au désendettement de l’État
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -798,10 +775,8 @@ ACTION n° 01 : Contribution au désendettement de l’État
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p030-t353 pages=30 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -889,10 +864,8 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -905,10 +878,8 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 | Totaux des AE consommées |  |  | 109 846 192 | 638 545 519 | 4 734 141 | 753 125 852 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t432 pages=35 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -924,10 +895,8 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- p. 36 -->
 <!-- entete-page: 36 Dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p036-t237 pages=36 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -947,10 +916,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p036-t584 pages=36 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -964,10 +931,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p037-t274 pages=37 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -979,10 +944,8 @@ ARRÊTÉ DE REPORT
 | Totaux |  | 791 848 029 |  | 869 332 038 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p037-t439 pages=37 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,10 +955,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Totaux | 0 | 372 810 | 0 | 372 810 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉ D’OUVERTURE DE CRÉDITS (ARTICLE 21)
-
 <!-- tableau id=p037-t580 pages=37 -->
-ARRÊTÉ D’OUVERTURE DE CRÉDITS (ARTICLE 21)
+- **Titre** : ARRÊTÉ D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +965,8 @@ ARRÊTÉ D’OUVERTURE DE CRÉDITS (ARTICLE 21)
 | Totaux |  | 271 992 226 |  | 271 992 226 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p037-t708 pages=37 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,10 +978,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p038-t236 pages=38 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1086,7 +1043,7 @@ ACTION n° 01 : Dépenses immobilières
 ### INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle de France Domaine
 
 <!-- tableau id=p041-t274 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1096,7 +1053,7 @@ ACTION n° 01 : Dépenses immobilières
 Source des données : France Domaine. Observations : Le service France Domaine lance en fin d’année un recensement des biens inutiles aux services et qui peuvent faire l’objet d’une cession dans l’année qui suit. Les services locaux du domaine ainsi que les ministères établissent ainsi une liste de biens pouvant être vendus. Après retraitement afin d’éviter les doubles comptes notamment, cette liste devient le programme national, qui fait l’objet d’un suivi tout au long de l’année. Ce programme représente une part de 20 % environ du nombre total des ventes, mais dont on a vu l’extrême hétérogénéité en termes d’importance. Ce programme porte en réalité sur les biens les plus importants, ceux dont la cession doit être préparée et qui présente les plus grands enjeux.
 
 <!-- tableau id=p041-t461 pages=41 -->
-Programme national de cessions 2007
+- **Titre** : Programme national de cessions 2007
 
 | Ministères | Propositions | dont par ministère lui-même | Report années antérieures | Réellement à céder (1) | Cédés | Dont cédés à coloc | % cession à coloc/total cessions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,7 +1085,7 @@ Le nombre d’immeubles recensés en 2007 a très nettement dépassé les prévi
 ### INDICATEUR 1.2 : Rapport du nombre d’immeubles vendus au nombre d’immeubles recensés en fin d’année précédente
 
 <!-- tableau id=p042-t166 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,7 +1097,7 @@ Source des données : France Domaine. Observations : Cet indicateur est destiné
 ### INDICATEUR 1.3 : Rapport du nombre d’immeubles vendus au nombre d’immeubles recensés en fin d’année
 
 <!-- tableau id=p042-t375 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,7 +1128,7 @@ Toutefois, ramené au nombre d’immeubles restant à vendre au 31 décembre 200
 ### INDICATEUR 2.1 : Pourcentage des opérations immobilières de relogement de services agréées par France Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût immobilier par agent
 
 <!-- tableau id=p043-t233 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1187,10 +1144,8 @@ Les dossiers de remploi proposés à France Domaine par les administrations pour
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1223,7 +1178,7 @@ AE affectées non engagées au 31/12/2007 (*)
 CP ouverts en 2007 (**)
 
 <!-- tableau id=p045-t349 pages=45 -->
-118 800 291 1 566 697 074
+- **Titre** : 118 800 291 1 566 697 074
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 (1) | AE engagées en 2007 (2) | Total des engagements réalisés au 31/12/2007 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -1275,10 +1230,8 @@ sur 2008
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Dépenses immobilières
-
 <!-- tableau id=p046-t204 pages=46 -->
-ACTION n° 01 : Dépenses immobilières
+- **Titre** : ACTION n° 01 : Dépenses immobilières
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,10 +1241,8 @@ ACTION n° 01 : Dépenses immobilières
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p046-t353 pages=46 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1299,10 +1250,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 16 416 988 |  | 16 460 988 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p046-t462 pages=46 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1311,10 +1260,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 300 000 |  | 300 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t580 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1468,7 +1415,7 @@ Ce tableau ne prend pas en compte les attributions complémentaires de crédits 
 Les remplois du ministère des affaires étrangères et européennes (439 079 575 €) représentent par conséquent près de 80 % du montant total des crédits accordés en 2007 à l’ensemble des ministères sur la base d’un dossier.
 
 <!-- tableau id=p049-t589 pages=49 -->
-La répartition des dépenses par titre ci-après témoigne de l’utilisation de ces crédits sur le programme n° 722 « Dépenses immobilières ».
+- **Titre** : La répartition des dépenses par titre ci-après témoigne de l’utilisation de ces crédits sur le programme n° 722 « Dépenses immobilières ».
 
 |  | Titre 3 (fonctionnement) | Titre 5 (investissement) | Titre 6 (charges) | Total |
 | --- | --- | --- | --- | --- |
@@ -1520,7 +1467,7 @@ Autorisations d’engagement
 Crédits de paiement
 
 <!-- tableau id=p050-t454 pages=50 -->
-Le détail par nature des dépenses payées au 31/12/2007 figure dans le tableau ci-dessous :
+- **Titre** : Le détail par nature des dépenses payées au 31/12/2007 figure dans le tableau ci-dessous :
 
 | DÉPENSES DE FONCTIONNEMENT |  |
 | --- | --- |

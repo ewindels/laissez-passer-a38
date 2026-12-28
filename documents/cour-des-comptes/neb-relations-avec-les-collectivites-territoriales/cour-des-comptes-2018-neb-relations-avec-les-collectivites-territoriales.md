@@ -125,10 +125,8 @@ Ce rapport analyse l’exécution budgétaire, les grandes composantes de la dé
 
 ### 1.1 La programmation initiale des crédits
 
-##### Tableau n° 1 : La programmation initiale des crédits en 2018
-
 <!-- tableau id=p009-t262 pages=9 -->
-Tableau n° 1 : La programmation initiale des crédits en 2018
+- **Titre** : Tableau n° 1 : La programmation initiale des crédits en 2018
 
 | En M€ en CP | P119 | P122 | TOTAL RCT |
 | --- | --- | --- | --- |
@@ -141,9 +139,9 @@ Tableau n° 1 : La programmation initiale des crédits en 2018
 | Économies non reconductibles |  |  | 0,00 |
 | Économies structurelles |  |  | 0,00 |
 | LFI 2018 | 3412,4 | 249,39 | 3661,75 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 En programmation initiale, la mission présente une stabilité budgétaire (+ 1%) par rapport à 2017.
 
@@ -201,10 +199,8 @@ La Cour notait que pour la gestion 2017 « les prévisions de CP n’ont pas ass
 
 ### 1.2 La gestion des crédits et sa régularité
 
-##### Tableau n° 2 : Des crédits initiaux aux crédits consommés 2018 (en M€)
-
 <!-- tableau id=p013-t238 pages=13 -->
-Tableau n° 2 : Des crédits initiaux aux crédits consommés 2018 (en M€)
+- **Titre** : Tableau n° 2 : Des crédits initiaux aux crédits consommés 2018 (en M€)
 
 | En M€ LFI | Programme AE 3 607,9 | 119 CP 3 412,4 | Programme AE 184,7 | 122 CP 249,4 | Total AE 3 792,6 | mission RCT CP 3 661,8 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -403,18 +399,16 @@ Plusieurs mouvements de fongibilité internes ont permis de financer les besoins
 
 #### 1.2.5 L’exécution des crédits
 
-##### Tableau n° 3 : Évolution des crédits exécutés de la mission entre 2014 et 2018
-
 <!-- tableau id=p023-t235 pages=23 -->
-Tableau n° 3 : Évolution des crédits exécutés de la mission entre 2014 et 2018
+- **Titre** : Tableau n° 3 : Évolution des crédits exécutés de la mission entre 2014 et 2018
 
 | M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2015/ 2014 | 2016/ 2015 | 2017/ 2016 | 2018/ 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 2 777,9 | 3 005,2 | 3 726,6 | 4 372,7 | 3 772,2 | 8,3% | 24% | 17,3% | -13,64% |
 | CP | 2 720,6 | 2 738,0 | 2 747,6 | 3 389,0 | 3 571,8 | 0,4% | 2,4% | 20,4% | 5,39% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La consommation de crédits a globalement baissé de 13,64 % en AE entre 2018 et 2017. Elle a progressé de 5,39 % en CP.
 
@@ -441,10 +435,8 @@ En 2018, la consommation du programme a fortement diminué en AE (une baisse de 
 
 ### 1.3 L’évolution de la dépense
 
-##### Tableau n° 4 : Comparaison LPFP-exécution 2016
-
 <!-- tableau id=p024-t510 pages=24 -->
-Tableau n° 4 : Comparaison LPFP-exécution 2016
+- **Titre** : Tableau n° 4 : Comparaison LPFP-exécution 2016
 
 | En CP (Md€) | 2018 |
 | --- | --- |
@@ -456,9 +448,9 @@ Tableau n° 4 : Comparaison LPFP-exécution 2016
 | Contribution de la mission au CAS pensions (e) | 0,00 |
 | Exécution 2018 hors fonds de concours et pensions (II = c-d-e) | 3,57 |
 | Écart Exécution-LPFP (III=I-II) | 0,09 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 25 -->
@@ -483,20 +475,16 @@ Le PAP 2019 évalue ainsi au 31 décembre 2018 le total des restes à payer au t
 <!-- p. 27 -->
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 27 -->
 
-##### Tableau n° 5 : Programme 119 (En Md€)
-
 <!-- tableau id=p027-t194 pages=27 -->
-Tableau n° 5 : Programme 119 (En Md€)
+- **Titre** : Tableau n° 5 : Programme 119 (En Md€)
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion posterieurs au RAP 2017 | AE LFI 2018+ reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 3, 521 |  | 3,610 | 3, 413 | 3, 717 |
 <!-- /tableau -->
 
-##### Tableau n° 6 : Programme 122 (en M€)
-
 <!-- tableau id=p027-t361 pages=27 -->
-Tableau n° 6 : Programme 122 (en M€)
+- **Titre** : Tableau n° 6 : Programme 122 (en M€)
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion posterieurs au RAP 2017 | AE LFI 2018+ reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
@@ -593,10 +581,8 @@ Recommandation n°3 : Regrouper les crédits de fonctionnement et d’investisse
 
 ### 2.1 Des dépenses de guichet en grande majorité
 
-##### Tableau n° 7 : Répartition des dépenses de la mission RCT en 2017 et 2018
-
 <!-- tableau id=p033-t250 pages=33 -->
-Tableau n° 7 : Répartition des dépenses de la mission RCT en 2017 et 2018
+- **Titre** : Tableau n° 7 : Répartition des dépenses de la mission RCT en 2017 et 2018
 
 | TOTAL DE LA MISSION RCT en M€ | LFI 2017 | Exéc. 2017 | LFI 2017 format 2018 | Exéc. 2017 format 2018 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -609,9 +595,9 @@ Tableau n° 7 : Répartition des dépenses de la mission RCT en 2017 et 2018
 | Dont programme 122 | 254,4 | 459 | 254,4 | 459 | 249,4 | 266,9 |
 | Dépenses de guichet | 112,6 | 117,2 | 112 ,6 | 117,2 | 142,7 | 167,2 |
 | Discrétionnaires | 141 ;8 | 341 ,8 | 141,8 | 141,8 | 106,7 | 99,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCL
+- **Source** : Cour des comptes d’après données DGCL
+<!-- /tableau -->
 
 La mission RCT regroupe majoritairement (61,25 %) des dépenses de guichet pour lesquelles le responsable de programme ne dispose pas de marge de manœuvre.
 
@@ -626,10 +612,8 @@ En revanche, certaines dépenses sont davantage discrétionnaires même si elles
 
 Dans l’ensemble, les dépenses exceptionnelles de la mission évoluent de la manière suivante telles que présentées dans le tableau ci-après.
 
-##### Tableau n° 8 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
-
 <!-- tableau id=p034-t258 pages=34 -->
-Tableau n° 8 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
+- **Titre** : Tableau n° 8 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
 
 | M€ | Communes en difficulté › AE | Communes en difficulté › CP | Calamités publiques › AE | Calamités publiques › CP | TDIL › AE | TDIL › CP | Restructurations › AE | Restructurations › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,9 +623,9 @@ Tableau n° 8 : Programmation et exécution de certaines aides exceptionnelles a
 | Crédits disponibles 2018 | 2,05 | 2,05 | 105,1 | 28,2 | 2,4 | 74,4 | 0,3 | 0,3 |
 | Exécution 2018 | 2,05 | 2,05 | 32,7 | 29,9 | 2,4 | 67,5 | 0,2 | 0,2 |
 | LFI 2019 | 2,0 | 2,0 | 40,0 | 30,0 |  | 44,7 |  |  |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 ### 2.2 Une consolidation des crédits consacrés à l’investissement local
 
@@ -652,10 +636,8 @@ Cette évolution justifie l’attention portée au rythme de consommation des CP
 <!-- p. 35 -->
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 35 -->
 
-##### Tableau n° 9 : Crédits en AE et CP dédiés aux DETR, DPV et DSIL,
-
 <!-- tableau id=p035-t194 pages=35 -->
-Tableau n° 9 : Crédits en AE et CP dédiés aux DETR, DPV et DSIL,
+- **Titre** : Tableau n° 9 : Crédits en AE et CP dédiés aux DETR, DPV et DSIL,
 
 | en M€ | DETR › AE | DETR › CP | DPV › AE | DPV › CP | DSIL › AE | DSIL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -757,7 +739,7 @@ Recommandation n°5 : Définir des indicateurs de performance adaptés à chaque
 <!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t239 pages=40 -->
-Pour l’année 2018, les résultats, en augmentation par rapport à 2017, sont conformes à la cible, dont il convient de souligner qu’elle a été abaissée de 5% entre 2017 et 2018.
+- **Titre** : Pour l’année 2018, les résultats, en augmentation par rapport à 2017, sont conformes à la cible, dont il convient de souligner qu’elle a été abaissée de 5% entre 2017 et 2018.
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cible › 2017 | Cible › 2018 | Résultats › 2016 | Résultats › 2017* | Résultats › 2018** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -798,10 +780,8 @@ Recommandation n°1 : (réitérée) Veiller à la fiabilité des prévisions de 
 
 MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES  43
 
-#### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p043-t204 pages=43 -->
-Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -813,7 +793,7 @@ Annexe n° 1 :  Suivi des recommandations formulées au titre de l’exécution 
 <!-- p. 44 -->
 
 <!-- tableau id=p044-t178 pages=44 -->
-44 COUR DES COMPTES
+- **Titre** : 44 COUR DES COMPTES
 
 |  |  |  |  |
 | --- | --- | --- | --- |

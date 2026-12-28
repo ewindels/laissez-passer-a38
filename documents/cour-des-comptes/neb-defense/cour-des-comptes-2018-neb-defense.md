@@ -314,10 +314,8 @@ Ce schéma de financement est présenté dans le tableau n° 1 ci-après.
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-##### Tableau n° 1 : Origine des financements ayant permis de couvrir les besoins de financements additionnels OPEX-MISSINT en 2018
-
 <!-- tableau id=p018-t218 pages=18 -->
-Tableau n° 1 : Origine des financements ayant permis de couvrir les besoins de financements additionnels OPEX-MISSINT en 2018
+- **Titre** : Tableau n° 1 : Origine des financements ayant permis de couvrir les besoins de financements additionnels OPEX-MISSINT en 2018
 
 | Nature des redéploiements ou ouvertures de crédits | + |  | Montant (M€ de CP) |
 | --- | --- | --- | --- |
@@ -327,9 +325,9 @@ Tableau n° 1 : Origine des financements ayant permis de couvrir les besoins de 
 | HT2 | Redéploiement interne de crédits HT2 du P212 |  | 9 |
 | Ouvertures de crédits | Ouvertures, intégralement gagées par des annulations de la mission Défense (P144, P212 et P146) |  | 404 |
 | Total permettant de couvrir les besoins de financements additionnels OPEX-MISSINT |  |  | 578 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministère des armées
+- **Source** : Cour des comptes d’après données ministère des armées
+<!-- /tableau -->
 
 Les constats relatifs à ce schéma de financement confirment et accentuent les tendances amorcées lors de l’exercice 2017 :
 
@@ -406,10 +404,8 @@ Le résultat des arbitrages relatifs à la couverture des besoins de financement
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-##### Tableau n° 2 : Reste à charge de la mission Défense, montant total des annulations et besoins de financements additionnels OPEX- MISSINT constatés depuis 2011 (en M€)
-
 <!-- tableau id=p022-t305 pages=22 -->
-Tableau n° 2 : Reste à charge de la mission Défense, montant total des annulations et besoins de financements additionnels OPEX- MISSINT constatés depuis 2011 (en M€)
+- **Titre** : Tableau n° 2 : Reste à charge de la mission Défense, montant total des annulations et besoins de financements additionnels OPEX- MISSINT constatés depuis 2011 (en M€)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,9 +413,9 @@ Tableau n° 2 : Reste à charge de la mission Défense, montant total des annula
 | Besoins de financements additionnels OPEX-MISSINT | 555 | 204 | 574 | 624 | 807 | 847 | 1009 | 578 |  |  |
 | Reste à charge de la mission Défense | 230 | 150 | 542 | 1046 | 460 | 113 | 226 | 542 |  |  |
 | Total des annulations supportées par la mission Défense | 357 | 685 | 741 | 898 | 226 | 672 | 850 | 404 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministère des armées.
+- **Source** : Cour des comptes d’après données ministère des armées.
+<!-- /tableau -->
 
 Le reste à charge évolue de manière erratique mais il croît depuis 2016. Cette croissance est liée au recours accru à l’auto-assurance de la mission pour couvrir les besoins de financements additionnels OPEX-MISSINT, ainsi qu’à la baisse du solde des annulations et ouvertures de crédits. Le graphique présenté en annexe 2 retrace pour chaque année les déterminants de cette évolution.
 
@@ -521,10 +517,8 @@ rehaussé en cours de gestion à 160 M€) ;
 
 Le tableau ci-dessous présente le bilan d’exécution de l’ensemble des ressources exceptionnelles en 2018.
 
-##### Tableau n° 3 : Prévision et exécution des ressources exceptionnelles
-
 <!-- tableau id=p026-t245 pages=26 -->
-Tableau n° 3 : Prévision et exécution des ressources exceptionnelles
+- **Titre** : Tableau n° 3 : Prévision et exécution des ressources exceptionnelles
 
 | En M€ | + | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -535,9 +529,9 @@ Tableau n° 3 : Prévision et exécution des ressources exceptionnelles
 | › | Exécution | 8 | 54 | 59 |  |
 | › | Prévision | 250 | 250 | 190 | 150 |
 | › Total | Exécution | 132 | 166 | 193 |  |
-<!-- /tableau -->
 
-Notes : le montant de 140 M€ de prévision 2018 pour le CAS Immobilier correspond au plafond initial, avant l’augmentation à 160 M€ décidée en gestion. La colonne « 2019 » ne comporte pas de prévision de recettes issues de cessions de matériels car la LPM 2019-2025 n'intègre pas de prévisions de ressources exceptionnelles dans sa trajectoire budgétaire. Source : Cour des comptes d’après données du ministère des armées
+- **Note** : le montant de 140 M€ de prévision 2018 pour le CAS Immobilier correspond au plafond initial, avant l’augmentation à 160 M€ décidée en gestion. La colonne « 2019 » ne comporte pas de prévision de recettes issues de cessions de matériels car la LPM 2019-2025 n'intègre pas de prévisions de ressources exceptionnelles dans sa trajectoire budgétaire. Source : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 La difficulté à mobiliser les crédits du CAS Immobilier pour répondre aux besoins du ministère des armées se confirme une nouvelle fois en 2018 : en dépit de la demande d’augmentation du plafond de dépenses qui a permis de relever la prévision de 140 à 160 M€, les montants finalement exécutés se limitent à 134 M€.
 
@@ -632,10 +626,8 @@ L’exécution 2018 conduit à une augmentation des restes à payer de la missio
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Tableau n° 4 : Montant des restes à payer de la mission Défense
-
 <!-- tableau id=p030-t246 pages=30 -->
-Tableau n° 4 : Montant des restes à payer de la mission Défense
+- **Titre** : Tableau n° 4 : Montant des restes à payer de la mission Défense
 
 | Restes à payer en M€ | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 | au 31/12/2017 | au 31/12/2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -644,9 +636,9 @@ Tableau n° 4 : Montant des restes à payer de la mission Défense
 | P178 | 6 570 | 7 847 | 9 424 | 9 575 | 8 934 |
 | P212 | 3 013 | 3 087 | 3 481 | 3 612 | 3 590 |
 | Mission Défense | 47 034 | 48 093 | 50 401 | 52 107 | 53 410 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 L’analyse par programme confirme le rôle prépondérant des effets de cycle dans l’évolution des restes à payer :
 
@@ -742,10 +734,8 @@ Le report de charges de fin 2018, qui détermine les conditions d’entrée dans
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-##### Tableau n° 5 : Reports de charges hors titre 2 de la mission Défense sur 2014 à 2018 et cibles rapportées à la mission Défense hors T2, ventilées par programme budgétaire
-
 <!-- tableau id=p034-t230 pages=34 -->
-Tableau n° 5 : Reports de charges hors titre 2 de la mission Défense sur 2014 à 2018 et cibles rapportées à la mission Défense hors T2, ventilées par programme budgétaire
+- **Titre** : Tableau n° 5 : Reports de charges hors titre 2 de la mission Défense sur 2014 à 2018 et cibles rapportées à la mission Défense hors T2, ventilées par programme budgétaire
 
 | en M€ | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 | au 31/12/2017 | au 31/12/2018 | Cible 2019 | Cible 2020 | Cible 2021 | Cible 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,16 +745,14 @@ Tableau n° 5 : Reports de charges hors titre 2 de la mission Défense sur 2014 
 | P212 | 112 | 98 | 204 | 211 | 218,2 |  |  |  |  |
 | Mission Défense | 3 362 | 2 986 | 3 010 | 3 149 | 3 405,3 |  |  |  |  |
 | Rapporté à la mission Défense hors T2 | 18,3 % | 16,5 % | 14,6 % | 15,1 % | 15,3 % | 16 % | 15 % | 14 % | 12 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le ministère des armées
+- **Source** : Cour des comptes d’après le ministère des armées
+<!-- /tableau -->
 
 Le montant du report de charges de la mission Défense est en augmentation de + 8,1 % par rapport au report de charges constaté fin 2017. La hausse est majoritairement portée par le programme 146, dont les dettes fournisseurs sont en forte hausse (cf. tableau n°6 ci-après).
 
-##### Tableau n° 6 : Dettes fournisseurs hors titre 2 de la mission Défense sur 2014 à 2018, ventilées par programme budgétaire
-
 <!-- tableau id=p034-t490 pages=34 -->
-Tableau n° 6 : Dettes fournisseurs hors titre 2 de la mission Défense sur 2014 à 2018, ventilées par programme budgétaire
+- **Titre** : Tableau n° 6 : Dettes fournisseurs hors titre 2 de la mission Défense sur 2014 à 2018, ventilées par programme budgétaire
 
 | en M€ | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 | au 31/12/2017 | au 31/12/2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -773,9 +761,9 @@ Tableau n° 6 : Dettes fournisseurs hors titre 2 de la mission Défense sur 2014
 | P178 | 407 | 303 | 391 | 314 | 286 |
 | P212 | 45 | 31 | 115 | 112 | 103 |
 | Mission Défense | 2 294 | 1 764 | 1 615 | 1 483 | 2 031 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 Les programmes 144, 178 et 212 présentent des baisses respectives de leurs dettes fournisseurs par rapport à fin 2017 de 4 %, 9 % et 8 %.
 
@@ -859,10 +847,8 @@ Le tableau suivant présente l’ensemble des mécanismes internes au P146 perme
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-##### Tableau n° 7 : Mécanismes permettant de différer les effets des annulations (en CP, en M€)
-
 <!-- tableau id=p040-t218 pages=40 -->
-Tableau n° 7 : Mécanismes permettant de différer les effets des annulations (en CP, en M€)
+- **Titre** : Tableau n° 7 : Mécanismes permettant de différer les effets des annulations (en CP, en M€)
 
 |  |  |
 | --- | --- |
@@ -875,7 +861,7 @@ Tableau n° 7 : Mécanismes permettant de différer les effets des annulations (
 | › -ressources supplémentaires non prévues en LFI | 16 |
 | Réduction des besoins de CP 2018 par reprogrammation d’opérations (I-II-III) | 44 |
 
-* AUG : avion à usage gouvernemental Source : Cour des Comptes à partir de données ministère des armées
+- **Note** : * AUG : avion à usage gouvernemental Source : Cour des Comptes à partir de données ministère des armées
 <!-- /tableau -->
 
 La reprogrammation des opérations reportées fait l’objet de travaux conjoints de la direction générale de l’armement (DGA) et de l’état-major des armées (EMA) afin de concilier au mieux la satisfaction des besoins opérationnels avec les contraintes financières, techniques et contractuelles. Malgré ces efforts, certaines opérations décalées en raison des annulations de 2017 n’ont pas encore été reprogrammées47. Les opérations reportées en raison des annulations de 2018 s’ajoutent donc à ces besoins de reprogrammation restant à satisfaire, générant des effets d’éviction en chaîne au détriment d’autres besoins capacitaires dans la programmation militaire.
@@ -1084,10 +1070,8 @@ indemnités versées aux militaires au titre de leur participation aux opératio
 
 Le montant et le nombre des bénéficiaires de ces mesures sont présentés dans le tableau ci-après.
 
-##### Tableau n° 8 : Dépenses fiscales de la mission Défense
-
 <!-- tableau id=p048-t245 pages=48 -->
-Tableau n° 8 : Dépenses fiscales de la mission Défense
+- **Titre** : Tableau n° 8 : Dépenses fiscales de la mission Défense
 
 | Numéro de la dépense fiscale et programme concerné | 2016 › Montant ( M€) | 2016 › Nombre de bénéficiaires | 2017 › Montant ( M€) | 2017 › Nombre de bénéficiaires | 2018 › Montant ( M€) | 2018 › Nombre de bénéficiaires |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1098,9 +1082,9 @@ Tableau n° 8 : Dépenses fiscales de la mission Défense
 | 230605 (P212) | 7 | 900 | 7 | 900 | 6 | 820 |
 | 090201 (P212) | 3 | 254 | 3 | 254 | NS | 188 |
 | Total | 74 |  | 110 |  | 115 |  |
-<!-- /tableau -->
 
-Source : direction du budget (Tome II Voies et moyens). (nd = non déterminé. NS= Non significatif, montant négligeable par rapport à l’ordre de grandeur considéré.)
+- **Source** : direction du budget (Tome II Voies et moyens). (nd = non déterminé. NS= Non significatif, montant négligeable par rapport à l’ordre de grandeur considéré.)
+<!-- /tableau -->
 
 Le volume des dépenses fiscales de la mission Défense est très limité relativement aux crédits budgétaires, comme en témoigne le graphique ci-après.
 
@@ -1222,10 +1206,8 @@ En 2018, les onze opérateurs de la mission dont le ministère des armées assur
 <!-- p. 53 -->
 <!-- entete-page: MISSION DÉFENSE 53 -->
 
-##### Tableau n° 9 : Périodes couvertes par les contrats d’objectif et de performance des opérateurs de la mission Défense
-
 <!-- tableau id=p053-t206 pages=53 -->
-Tableau n° 9 : Périodes couvertes par les contrats d’objectif et de performance des opérateurs de la mission Défense
+- **Titre** : Tableau n° 9 : Périodes couvertes par les contrats d’objectif et de performance des opérateurs de la mission Défense
 
 | Programme | Opérateurs | Période couverte par le COP |
 | --- | --- | --- |
@@ -1241,9 +1223,9 @@ Tableau n° 9 : Périodes couvertes par les contrats d’objectif et de performa
 | › | ONERA | 2017-2021 |
 | › 178 | École navale | 2018-2021 |
 |  | École de l'air | Opérateur à compter de 2020 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 En 2017, le seul opérateur relevant de la mission Défense qui ne disposait pas de COP était l’École navale. Le ministère des armées indique que le changement de statut au 1er janvier 2017 de cette école a nécessité de prendre en compte les observations enregistrées sur une année de fonctionnement et un travail conjoint entre l’opérateur et sa tutelle pour établir les grandes orientations de ce contrat. Le COP 2018-2021 a été signé par la ministre des armées et le directeur général de l’École navale le 7 décembre 2018.
 
@@ -1574,7 +1556,7 @@ MISSION DÉFENSE 77
 #### Annexe n° 4 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 <!-- tableau id=p077-t233 pages=77 -->
-Les recommandations qui figurent dans le référé adressé le 19 juillet 2017 au ministre de l’action et des comptes publics sont signalées par un astérisque (*).
+- **Titre** : Les recommandations qui figurent dans le référé adressé le 19 juillet 2017 au ministre de l’action et des comptes publics sont signalées par un astérisque (*).
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -1621,7 +1603,7 @@ mise en œuvre
 <!-- p. 81 -->
 
 <!-- tableau id=p081-t178 pages=81 -->
-MISSION DÉFENSE 81
+- **Titre** : MISSION DÉFENSE 81
 
 |  |  | Les officiers finances OCCAR transmettent ensuite ces budgets à la section trésorerie de l’OCCAR, qui se charge de l’émission des appels de fonds pour l’année N. L'OCCAR établit des états financiers conformément à son règlement financier. Les états financiers rendent compte de l’emploi des crédits budgétaires mis en place par les Nations. Ces états financiers sont établis programme par programme et la situation par État est indiqué. Les états financiers sont audités annuellement par le collège des auditeurs. Le représentant français à ce collège est un membre de la Cour des comptes. |  |
 | --- | --- | --- | --- |

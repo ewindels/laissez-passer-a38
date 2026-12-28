@@ -192,7 +192,7 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 ### Indicateur 1.1 : Diffusion de la presse (P180)
 
 <!-- tableau id=p011-t353 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -205,7 +205,7 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 ### Indicateur 2.1 : Fréquentation des bibliothèques (P334)
 
 <!-- tableau id=p011-t542 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -427,7 +427,7 @@ Le deuxième indicateur est un indicateur de gestion mesurant la croissance des 
 ### INDICATEUR 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p019-t408 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -467,7 +467,7 @@ La crise sanitaire a également fortement perturbé l’activité d’AFP Servic
 ### INDICATEUR 1.2 – Croissance des charges
 
 <!-- tableau id=p020-t385 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,7 +498,7 @@ Cet objectif est décliné à travers un indicateur qui vise à mesurer l’impa
 ### INDICATEUR mission 2.1 – Diffusion de la presse
 
 <!-- tableau id=p021-t261 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -538,7 +538,7 @@ L’indicateur 3.2 mesure la part des aides attribuées chaque année aux titres
 ### INDICATEUR 3.1 – Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p022-t377 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -556,7 +556,7 @@ L’année 2019 a marqué, à droit constant, une hausse significative de l’ef
 ### INDICATEUR 3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p022-t730 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,7 +614,7 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 ### INDICATEUR 4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p024-t525 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -642,10 +642,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t262 pages=25 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -657,10 +655,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 | Total | 21 782 374 | 266 776 989 | 288 559 363 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t446 pages=25 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -677,10 +673,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p026-t263 pages=26 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -692,10 +686,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 | Total | 21 778 375 | 258 618 988 | 280 397 363 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t446 pages=26 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -710,10 +702,8 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- p. 27 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 27 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p027-t226 pages=27 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -743,10 +733,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p028-t407 pages=28-29 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p028-t407 pages=28-29 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -762,10 +751,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 <!-- p. 29 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 29 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p029-t337 pages=29 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p029-t337 pages=29 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -774,10 +762,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 | Total |  | 9 | 10 | 10 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p029-t615 pages=29 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p029-t615 pages=29 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -788,10 +775,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 <!-- p. 30 -->
 <!-- entete-page: 30 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p030-t150 pages=30 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p030-t150 pages=30 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -807,10 +793,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p031-t286 pages=31 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -824,10 +808,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p031-t550 pages=31 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -845,20 +827,16 @@ TRANSFERTS EN CRÉDITS
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p032-t290 pages=32 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
 | 42 963 004 | 0 | 456 662 096 | 454 847 955 | 22 202 585 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p032-t406 pages=32 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2020 | CP 2021 › CP demandés sur AE antérieures à 2021 CP PLF CP FdC et AdP | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2021 | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2021 | CP au-delà de 2023 › Estimation des CP au-delà de 2023 sur AE antérieures à 2021 |
 | --- | --- | --- | --- | --- |
@@ -870,10 +848,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 | Totaux | 288 559 363 | 8 651 455 | 4 921 722 | 8 629 408 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p032-t642 pages=32 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -892,7 +868,7 @@ Dans le cadre du nouveau fonds de soutien à l’émergence et à l’innovation
 Le montant des CP 2021 demandés sur AE antérieures à 2021 (7,17 M€) correspond aux crédits estimés nécessaires en 2021 pour couvrir des engagements antérieurs relatifs aux ex-fonds d’aide à la modernisation de la presse et d’aide aux services de presse en ligne avant 2012, ainsi qu’aux trois ex-sections du FSDP jusqu’en 2013 et au fonds stratégique unifié à partir de 2014.
 
 <!-- tableau id=p033-t280 pages=33 -->
-Les estimations de CP pour 2022, 2023 et au-delà de 2023 sur les engagements non couverts au 31  décembre 2020 se ventilent de la façon suivante :
+- **Titre** : Les estimations de CP pour 2022, 2023 et au-delà de 2023 sur les engagements non couverts au 31  décembre 2020 se ventilent de la façon suivante :
 
 | En M€ | Estimation des CP 2022 sur engagements non couverts au 31/12/2019 | Estimation des CP 2023 sur engagements non couverts au 31/12/2019 | Estimation du montant maximal de CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2020 |
 | --- | --- | --- | --- |
@@ -912,10 +888,8 @@ La différence importante observée entre les « Engagements sur années antér
 
 ### ACTION 46,8 %
 
-### 01 – Relations financières avec l'AFP
-
 <!-- tableau id=p034-t242 pages=34 -->
-01 – Relations financières avec l'AFP
+- **Titre** : 01 – Relations financières avec l'AFP
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -933,10 +907,8 @@ Le financement total des MIG de l’AFP (incluant les montants votés en LFI et 
 
 Le versement au titre de la convention d’abonnement reste stable (21,7 M€).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t635 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -954,10 +926,8 @@ La compensation des MIG relève de la catégorie 62 (transferts aux entreprises
 
 ### ACTION 40,9 %
 
-### 02 – Aides à la presse
-
 <!-- tableau id=p035-t164 pages=35 -->
-02 – Aides à la presse
+- **Titre** : 02 – Aides à la presse
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -988,7 +958,7 @@ Transferts aux ménages 150 000 150 000
 Transferts aux entreprises 117 936 325 117 936 325
 
 <!-- tableau id=p035-t703 pages=35-36 -->
-Total 118 086 325 118 086 325
+- **Titre** : Total 118 086 325 118 086 325
 
 | Action 2 " Aides à la presse " | AE | CP |
 | --- | --- | --- |
@@ -1042,7 +1012,7 @@ En complément de l’aide au portage, le souhait de renforcer le soutien au dé
 Les bénéficiaires sont les VCP ou porteurs de presse effectuant sur la voie publique ou par portage à domicile la vente de publications quotidiennes et assimilées, au sens de l’article 39 bis A du code général des impôts, ainsi que d’hebdomadaires d’information politique et générale (depuis 2014). L’exonération est applicable aux employeurs pour les porteurs de presse payante et pour les porteurs de presse gratuite, au titre de leur rémunération effective relative à l’activité de portage de presse. Il s’agit ainsi d’une dépense de « guichet », versée automatiquement aux acteurs remplissant les conditions. L’organisme gestionnaire en est l’Agence centrale des organismes de sécurité sociale (ACOSS).
 
 <!-- tableau id=p037-t264 pages=37 -->
-Le montant nécessaire pour compenser cette exonération est estimé pour 2021 par l’ACOSS à 12  887 903 € (v. ci-dessous) :
+- **Titre** : Le montant nécessaire pour compenser cette exonération est estimé pour 2021 par l’ACOSS à 12  887 903 € (v. ci-dessous) :
 
 |  | Estimation des effectifs | Estimation du nombre moyen d’exemplaires portés mensuellement par porteurs | Montant mensuel de l’exonération | Prévision montant de l’exonération 2021 |
 | --- | --- | --- | --- | --- |
@@ -1098,7 +1068,7 @@ L’aide attribuée au titre de la 1re section du fonds bénéficie aux publica
 L’aide attribuée au titre de la 2e section bénéficie à des publications qui ont bénéficié d’une aide au titre de la première section pendant au moins trois années, mais ne peuvent plus en bénéficier du fait de leurs recettes publicitaires, et dont les recettes de publicité représentent moins de 35 % des recettes totales de l’entreprise.
 
 <!-- tableau id=p038-t482 pages=38 -->
-Le montant de crédits alloués en totalité en 2021 aux deux sections du fonds relatif aux publications hors quotidiens est inscrit en reconduction par rapport aux crédits 2020 à 4 M€.
+- **Titre** : Le montant de crédits alloués en totalité en 2021 aux deux sections du fonds relatif aux publications hors quotidiens est inscrit en reconduction par rapport aux crédits 2020 à 4 M€.
 
 |  | Nombre de bénéficiaires en 2019 | Aide versée en 2019 | Montant moyen de l’aide en 2019 |
 | --- | --- | --- | --- |
@@ -1125,7 +1095,7 @@ Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,40 M€ e
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
-Le nombre de bénéficiaires devrait rester stable en 2020 par rapport à 2019, soit 13  bénéficiaires. Le montant moyen de l’aide sera alors de 107 692 €.
+- **Titre** : Le nombre de bénéficiaires devrait rester stable en 2020 par rapport à 2019, soit 13  bénéficiaires. Le montant moyen de l’aide sera alors de 107 692 €.
 
 |  | Nombre de bénéficiaires en 2019 | Aide versée en 2019 | Montant moyen de l’aide en 2019 |
 | --- | --- | --- | --- |
@@ -1236,10 +1206,8 @@ L’ensemble de ces actions est mené par le Club des innovateurs, qui rassemble
 
 ### ACTION 0,6 %
 
-### 05 – Soutien aux médias de proximité
-
 <!-- tableau id=p042-t279 pages=42 -->
-05 – Soutien aux médias de proximité
+- **Titre** : 05 – Soutien aux médias de proximité
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1255,10 +1223,8 @@ Compte tenu du succès rencontré par l’appel à projets « médias de proxim
 
 En 2020, 224 demandes ont été instruites et 141 ont obtenu une subvention, soit un taux de sélection supérieur à 60  % (respectivement 232 et 130 en 2019, avec un taux supérieur à 50 %). La dotation du fonds pour 2021 est en augmentation de 0,25 M€ par rapport à 2020.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t662 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1275,10 +1241,8 @@ Les dossiers de candidature des structures aidées au titre du fonds de soutien 
 
 ### ACTION 11,1 %
 
-### 06 – Soutien à l'expression radiophonique locale
-
 <!-- tableau id=p043-t175 pages=43 -->
-06 – Soutien à l'expression radiophonique locale
+- **Titre** : 06 – Soutien à l'expression radiophonique locale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1301,10 +1265,8 @@ Depuis le 28 février 2007, l’aide publique aux radios locales associatives es
 <!-- p. 44 -->
 <!-- entete-page: 44 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t150 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1346,10 +1308,8 @@ Pour 2021, le montant des crédits alloués à l’action « Soutien à l’exp
 
 ### ACTION 0,6 %
 
-### 07 – Compagnie internationale de radio et télévision (CIRT)
-
 <!-- tableau id=p045-t274 pages=45 -->
-07 – Compagnie internationale de radio et télévision (CIRT)
+- **Titre** : 07 – Compagnie internationale de radio et télévision (CIRT)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1359,10 +1319,8 @@ Pour 2021, le montant des crédits alloués à l’action « Soutien à l’exp
 
 Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Internationale) est détenue à 86,3  % par les partenaires marocains (à 43,15 % par la Banque marocaine du commerce extérieur et à 43,15 % par le SFG) et à 13,7 % par la France, par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT). Cette radio bilingue franco-marocaine diffuse au Maghreb des programmes d’information et de divertissement.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t439 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1485,7 +1443,7 @@ Cet objectif peut se mesurer à travers deux indicateurs :
 ### INDICATEUR mission 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p051-t488 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1526,7 +1484,7 @@ Afin de renforcer cette dynamique, le Plan Bibliothèques porté par le ministè
 ### INDICATEUR mission 1.2 – Amélioration de l'accès au document écrit
 
 <!-- tableau id=p052-t756 pages=52 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,7 +1528,7 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 ### INDICATEUR 2.1 – Renouvellement de la création éditoriale
 
 <!-- tableau id=p054-t172 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1595,7 +1553,7 @@ Sources des données :
 ### INDICATEUR 2.2 – Part de marché des librairies indépendantes
 
 <!-- tableau id=p054-t733 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1628,10 +1586,8 @@ Si les librairies ont été très durement impactées par la crise sanitaire en 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p056-t262 pages=56 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1640,10 +1596,8 @@ Si les librairies ont été très durement impactées par la crise sanitaire en 
 | Total | 246 322 947 | 0 | 32 270 084 | 58 135 595 | 336 728 626 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t392 pages=56 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1657,10 +1611,8 @@ Si les librairies ont été très durement impactées par la crise sanitaire en 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p057-t263 pages=57 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1669,10 +1621,8 @@ Si les librairies ont été très durement impactées par la crise sanitaire en 
 | Total | 235 756 769 | 0 | 32 570 084 | 28 135 595 | 296 462 448 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t393 pages=57 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1684,10 +1634,8 @@ Si les librairies ont été très durement impactées par la crise sanitaire en 
 <!-- p. 58 -->
 <!-- entete-page: 58 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p058-t226 pages=58 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1722,10 +1670,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p059-t407 pages=59-60 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p059-t407 pages=59-60 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -1748,10 +1695,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p061-t286 pages=61 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1762,10 +1707,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p061-t493 pages=61 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,10 +1726,8 @@ TRANSFERTS EN CRÉDITS
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p062-t290 pages=62 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1802,10 +1743,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 | Totaux |  | 321 379 728 | 2 405 608 | 0 | 30 000 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p062-t642 pages=62 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -1826,7 +1765,7 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2020, so
 Ce montant sera couvert en CP 2021 à hauteur de 15 M€ et en CP 2022 à hauteur de 2,1 M€. Les CP 2021 demandés sur AE nouvelles s’établissent ainsi à 306,4 M€ (sur un montant total de CP de 321,4 M€ incluant 3,4 M€ attendus sur fonds de concours).
 
 <!-- tableau id=p063-t213 pages=63 -->
-L’estimation des CP pour 2022 sur AE nouvelles en 2021 ou antérieures à 2021 se décompose comme suit :
+- **Titre** : L’estimation des CP pour 2022 sur AE nouvelles en 2021 ou antérieures à 2021 se décompose comme suit :
 
 | En € | Estimation des CP 2022 sur engagements non couverts au 31/12/2021 | Estimation des CP 2023 sur engagements non couverts au 31/12/2021 | Estimation du montant maximal des CP nécessaires après 2023 pour couvrir les engagements non couverts au 31/12/2021 |
 | --- | --- | --- | --- |
@@ -1842,10 +1781,8 @@ L’estimation des CP pour 2022 sur AE nouvelles en 2021 ou antérieures à 2021
 
 ### ACTION 90,9 %
 
-### 01 – Livre et lecture
-
 <!-- tableau id=p064-t242 pages=64 -->
-01 – Livre et lecture
+- **Titre** : 01 – Livre et lecture
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1909,7 +1846,7 @@ Jusqu’en 2018, le CNL assurait ces missions en s’appuyant sur les ressources
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 67 -->
 
 <!-- tableau id=p067-t147 pages=67 -->
-Les crédits de l’action « Livre et lecture » sont répartis en 4 sous-actions, comme suit :
+- **Titre** : Les crédits de l’action « Livre et lecture » sont répartis en 4 sous-actions, comme suit :
 
 | AE | Fonctionnement courant (catégorie 31) | Subventions pour charges de service public et dotations en fonds propres (catégorie 32 et 72) | Investissement (titre 5) | Intervention (titre 6) | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -1925,10 +1862,8 @@ Les crédits de l’action « Livre et lecture » sont répartis en 4 sous-act
 | Total “ Livre et lecture ” | 9 804 381 | 252 037 263 | 8 023 500 | 17 516 669 | 287 381 813 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t456 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1959,10 +1894,8 @@ Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et de
 <!-- p. 68 -->
 <!-- entete-page: 68 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### Subventions pour charges de service public et dotations en fonds propres (278,9 M€ en AE et 252 M€ en CP)
-
 <!-- tableau id=p068-t228 pages=68 -->
-Subventions pour charges de service public et dotations en fonds propres (278,9 M€ en AE et 252 M€ en CP)
+- **Titre** : Subventions pour charges de service public et dotations en fonds propres (278,9 M€ en AE et 252 M€ en CP)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2000,7 +1933,7 @@ Le projet de rénovation, dont le coût total actualisé est estimé à 244,9 M
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 69 -->
 
 <!-- tableau id=p069-t211 pages=69 -->
-S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération est le suivant :
+- **Titre** : S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération est le suivant :
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -2017,7 +1950,7 @@ S’agissant des interventions dans le domaine du livre et de la lecture, une me
 Les crédits d’intervention restant inscrits au programme 334, prévus à hauteur de 17,5  M€ en AE = CP au total pour 2021, contribuent à la mise en œuvre de la sous-action 3 « Développement de la lecture et des collections » d’une part et de la sous-action 4 « Édition, librairie et professions du livre » d’autre part.
 
 <!-- tableau id=p069-t505 pages=69 -->
-Des crédits centraux (10,2 M€) et déconcentrés (7,3 M€) contribuent à la mise en œuvre de cette politique.
+- **Titre** : Des crédits centraux (10,2 M€) et déconcentrés (7,3 M€) contribuent à la mise en œuvre de cette politique.
 
 | Synthèse des dépenses d’intervention de l’action 01 “ Livre et lecture ” | AE | CP |
 | --- | --- | --- |
@@ -2104,10 +2037,8 @@ Ces crédits ont principalement vocation à :
 
 ### ACTION 9,1 %
 
-### 02 – Industries culturelles
-
 <!-- tableau id=p071-t676 pages=71 -->
-02 – Industries culturelles
+- **Titre** : 02 – Industries culturelles
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2132,10 +2063,8 @@ La création du Centre national de la musique (CNM), en regroupant différents l
 
 Enfin, le soutien à la diversité et au renouvellement des acteurs de ce secteur se traduit également au travers du dispositif du crédit d’impôt en faveur de la production phonographique, qui représente une dépense fiscale d’environ 11 M€ par an. Ce crédit d’impôt, dont la gestion est confiée au CNM à partir du 1 er octobre 2020, constitue en effet un instrument structurel réel d’incitation à la prise de risque et à la promotion de la diversité musicale.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t568 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2196,10 +2125,9 @@ L’établissement a vocation à achever sa structuration en 2021, en accueillan
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p075-t240 pages=75 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p075-t240 pages=75 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2228,10 +2156,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p076-t206 pages=76 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2020 › ETPT rémunérés par d’autres programmes (1) | LFI 2020 › ETPT rémunérés par ce programme (1) | LFI 2020 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2020 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2020 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2021 › ETPT rémunérés par d’autres programmes (1) | PLF 2021 › ETPT rémunérés par ce programme (1) | PLF 2021 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2021 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2021 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2246,10 +2172,8 @@ EMPLOIS DES OPÉRATEURS
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p076-t495 pages=76 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -2295,10 +2219,9 @@ Enfin, la BnF poursuivra ses démarches de transformation numérique de ses proc
 <!-- p. 78 -->
 <!-- entete-page: 78 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2021 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p078-t150 pages=78 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p078-t150 pages=78 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2327,7 +2250,9 @@ La dotation en fonds propres connaît une évolution de +34 M€ en AE et +4 M
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p078-t640 pages=78 unite="(en ETPT)" -->
+<!-- tableau id=p078-t640 pages=78 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 219 | 2 212 |
@@ -2367,10 +2292,9 @@ Enfin, l’année 2021 sera l’année de renouvellement de la convention entre 
 <!-- p. 80 -->
 <!-- entete-page: 80 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2021 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p080-t150 pages=80 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p080-t150 pages=80 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2397,7 +2321,9 @@ La dotation en fonds propres de l’établissement connaît une diminution de -4
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p080-t573 pages=80 unite="(en ETPT)" -->
+<!-- tableau id=p080-t573 pages=80 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 67 | 68 |
@@ -2474,10 +2400,9 @@ Le CNM aura ainsi pour ambition :
 
 - de poursuivre la stratégie amorcée de soutien à la musique enregistrée et à la création musicale, et d’engager la montée en puissance des nouvelles missions (export, innovation…).
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p082-t486 pages=82 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p082-t486 pages=82 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2513,7 +2438,9 @@ Au-delà de ces mesures nouvelles, la dotation du CNM intégrera les crédits d�
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p083-t408 pages=83 unite="(en ETPT)" -->
+<!-- tableau id=p083-t408 pages=83 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 111 | 116 |
@@ -2550,10 +2477,9 @@ Par ailleurs, le CNL mettra en œuvre le plan de relance du secteur du livre en 
 
 Parallèlement à ces activités, il faut noter que le ministre de la Culture a annoncé, en janvier 2019, le lancement d’une nouvelle politique publique en faveur de la bande dessinée, dont le premier axe consistait à faire de l’année 2020 une année dédiée au « 9ème art » sur l’ensemble des territoires et pour tous les publics. Son organisation a été confiée au CNL et à la Cité internationale de la bande dessinée et de l’image (CIBDI), en collaboration avec les services déconcentrés. L’organisation de l’année de la bande dessinée a commencé à être préparée dès le printemps 2019 par le CNL. L’événement ayant été décalé de six mois compte tenu de la crise sanitaire, ces actions se poursuivront en 2021.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p084-t554 pages=84 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p084-t554 pages=84 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2573,7 +2499,9 @@ La dotation en fonds propres est reconduite à l’identique en 2021 par rapport
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p085-t167 pages=85 unite="(en ETPT)" -->
+<!-- tableau id=p085-t167 pages=85 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 49 | 49 |
@@ -2630,10 +2558,9 @@ La partie du document stratégique de performance du CNC consacrée à l’exéc
 <!-- p. 87 -->
 <!-- entete-page: PLF 2021 Livre et industries culturelles OPÉRATEURS Programme n° 334 87 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p087-t150 pages=87 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p087-t150 pages=87 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2658,7 +2585,9 @@ FINANCEMENT DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p087-t522 pages=87 unite="(en ETPT)" -->
+<!-- tableau id=p087-t522 pages=87 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 465 | 465 |
@@ -2678,10 +2607,9 @@ En PLF 2021, le plafond des emplois rémunérés par le CNC est en reconduction 
 
 ### CINÉMATHÈQUE FRANÇAISE
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p088-t201 pages=88 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p088-t201 pages=88 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2702,7 +2630,9 @@ Ses subventions de fonctionnement et d’investissement sont versées par le Cen
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p088-t537 pages=88 unite="(en ETPT)" -->
+<!-- tableau id=p088-t537 pages=88 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 218 | 213 |

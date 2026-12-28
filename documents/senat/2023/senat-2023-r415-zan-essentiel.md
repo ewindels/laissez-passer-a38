@@ -46,7 +46,6 @@ Ces objectifs sont traduits, très concrètement, par des obligations applicable
 
 <!-- p. 2 -->
 <!-- entete-page: B. MAIS LA MISE EN PRATIQUE DU « ZAN » SE HEURTE À L’INADÉQUATION DES -->
-<!-- pied-page: 2 -->
 
 ## TEXTES D’APPLICATION ET À DES DIFFICULTÉS PRATIQUES MAL ANTICIPÉES
 
@@ -78,7 +77,6 @@ Pour la période 2021-2031, on estime qu’environ 20 000 hectares, soit environ
 
 <!-- p. 3 -->
 <!-- entete-page: certains cas tenues d’atteindre une réduction non pas de 50 %, mais de 85 % de l’artificialisation régionale. -->
-<!-- pied-page: 3 -->
 
 En outre, rien dans la loi Climat-résilience n’impose la réduction de l’impact de ces grands projets : la loi ne prévoit que la possibilité de mutualiser les projets d’ampleur régionale ou nationale.
 
@@ -105,12 +103,11 @@ Tant le Sénat que les associations représentatives d’élus locaux se sont fo
 En juillet 2022, un an après l’adoption de la loi Climat-résilience, la consultation en ligne des élus locaux organisée par les commissions des affaires économiques et de l’aménagement du territoire et du développement durable du Sénat révélait que 72 % des élus s’estimaient insuffisamment informés sur le « ZAN », et que seuls 18 % d’entre eux pensaient disposer des moyens humains et techniques pour mettre en œuvre les dispositions de la loi Climat-résilience en matière de lutte contre l’artificialisation des sols.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Votre collectivité a-t-elle les moyens humains et techniques de mettre en œuvre les
 
 <!-- tableau id=p004-t074 pages=4 -->
-dispositions d'urbanisme de la loi "Climat-Résilience" ?
+- **Titre** : dispositions d'urbanisme de la loi "Climat-Résilience" ?
 
 |  | Oui | Plutôt | oui | Plutôt | non | Non | Ne | se prononce pas | se prononce pas |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -138,7 +135,6 @@ La proposition de loi présentée le 14 décembre dernier répond à deux grands
 - D’autre part, adapter, compléter et réinsuffler au texte de la loi Climat-résilience l’esprit de décentralisation et de différenciation défendu de manière constante par le Sénat, et que les décrets d’application ont contribué à dévoyer. L’aménagement du territoire et l’urbanisme sont, avant tout, des compétences locales, absolument centrales pour les libertés locales, le développement des territoires, et la lutte contre les inégalités. Face à la tentation étatique d’un centralisme déguisé, il est primordial de démontrer que la transition environnementale ne pourra se faire sans les collectivités et sans la décentralisation.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 C’est dans cet esprit que les auteurs proposent d’améliorer le dialogue territorial et de doter les collectivités de nouveaux outils pour répondre aux défis de demain.
 
@@ -179,7 +175,6 @@ Article 12 – Instaurer un « sursis à statuer ZAN » et un « droit de préem
 Article 13 – Prendre en compte dès 2021 les efforts de renaturation des collectivités territoriales, conformément à la logique « d’artificialisation nette »
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 # 3. SOUTENANT PLEINEMENT LES AVANCÉES PORTÉES PAR LE TEXTE DE LA MISSION CONJOINTE, LA COMMISSION SPÉCIALE L’A COMPLÉTÉ POUR APPROFONDIR SON INTENTION FACILITATRICE
 
@@ -206,7 +201,6 @@ En cohérence avec les simplifications procédurales et de calendrier portées p
 - introduire, par parallélisme avec la procédure dérogatoire proposée pour les SRADDET, la possibilité d’une consultation simultanée du public et des personnes publiques associées, pour les modifications des SCoT et les PLU(i) relatives à la lutte contre l’artificialisation des sols (COM-60).
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Au même article 1er, elle a également souhaité permettre aux collectivités territoriales de saisir la commission départementale de conciliation en matière d’urbanisme, dans les cas où la modification des cartes communales, plans locaux d’urbanisme ou schémas de cohérence territoriale rendue obligatoire par la loi Climat-résilience ferait émerger des divergences problématiques entre l’administration déconcentrée et les élus locaux (COM-61). Il faut sécuriser juridiquement cette phase de modification générale des documents d’urbanisme et apaiser le dialogue.
 
@@ -229,7 +223,6 @@ Dans un nouvel article 12 bis, la commission a logiquement prévu d’imputer su
 ## À l’article 6, la commission a adopté sur proposition du rapporteur un amendement (COM–76) qui améliore la prise en compte des efforts de sobriété foncière
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 effectués par les collectivités territoriales, lors de la déclinaison des objectifs de réduction de l’artificialisation par les SRADDET et les SCoT. Les efforts seront désormais comptabilisés dans les mêmes termes par les SRADDET et les SCoT sur toute la période.
 
@@ -251,7 +244,6 @@ Par l’adoption de trois amendements identiques (COM-14, 23 et 85), la commissi
 
 <!-- p. 9 -->
 <!-- entete-page: locales que les régions et les autres collectivités pourraient collecter pour suivre -->
-<!-- pied-page: 9 -->
 
 - Doter les élus locaux de nouveaux outils efficaces pour lutter contre l’artificialisation
 

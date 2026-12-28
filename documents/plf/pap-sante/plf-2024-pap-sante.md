@@ -188,10 +188,9 @@ Le programme 379 a pour vocation d’assurer la compensation à la sécurité so
 <!-- p. 10 -->
 <!-- entete-page: 10 Santé Mission Présentation stratégique de la mission PLF 2024 -->
 
-##### TAXES AFFECTÉES PLAFONNÉES
-
-<!-- tableau id=p010-t151 pages=10 unite="(en millions d'euros)" -->
-TAXES AFFECTÉES PLAFONNÉES
+<!-- tableau id=p010-t151 pages=10 -->
+- **Titre** : TAXES AFFECTÉES PLAFONNÉES
+- **Unité** : (en millions d'euros)
 
 | Programme | Taxe | Plafond 2023 | Plafond 2024 |
 | --- | --- | --- | --- |
@@ -236,7 +235,7 @@ Le déploiement des dispositifs se poursuivra avec, pour les dons de vaccins, un
 ##### Indicateur 1.1 : État de santé perçue - Pourcentage de la population de 16 ans et plus se déclarant en bonne ou très bonne santé générale
 
 <!-- tableau id=p011-t558 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -275,7 +274,7 @@ Les prévisions (de 2023 à 2026) ont été réalisées en vue de faire progress
 ##### Indicateur 1.2 : Espérance de vie en bonne santé
 
 <!-- tableau id=p012-t344 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -552,7 +551,7 @@ En effet, le tabagisme constitue l’un des déterminants majeurs des maladies c
 #### 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p021-t616 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -583,7 +582,7 @@ Une campagne nationale de communication sur la vaccination contre la grippe en d
 #### 1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p022-t598 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,7 +638,7 @@ Au regard des évolutions réalisées pour faciliter la remise des kits, une am�
 #### 1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans
 
 <!-- tableau id=p024-t173 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -696,7 +695,7 @@ La mesure du délai de prise en compte des signalements s’inscrit dans le cadr
 #### 2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p025-t505 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -735,7 +734,7 @@ Les leviers d’action permettant d’obtenir cette amélioration reposent princ
 #### 2.2 – Pourcentage de signalements traités en 1h
 
 <!-- tableau id=p026-t480 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -776,10 +775,8 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t265 pages=28 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -801,10 +798,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 1 300 000 | 131 412 995 | 87 368 273 | 220 081 268 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p028-t530 pages=28 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -829,10 +824,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 29 -->
 <!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Prévention, sécurité sanitaire et offre de soins Programme n° 204 29 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p029-t227 pages=29 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -857,10 +850,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 <!-- p. 30 -->
 <!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p030-t225 pages=30 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -903,10 +894,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2024, le montant pris en compte dans le total 2024 correspond au dernier chiffrage connu (montant 2023 ou 2022); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p031-t446 pages=31-32 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p031-t446 pages=31-32 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
@@ -929,10 +919,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p033-t261 pages=33 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -954,20 +942,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p034-t275 pages=34 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 65 756 322 | 0 | 289 406 758 | 327 932 305 | 20 874 707 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p034-t390 pages=34 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2023 | CP 2024 › CP demandés sur AE antérieures à 2024 CP PLF CP FdC et AdP | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2024 | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2024 | CP au-delà de 2026 › Estimation des CP au-delà de 2026 sur AE antérieures à 2024 |
 | --- | --- | --- | --- | --- |
@@ -979,10 +963,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 222 081 268 | 3 756 896 | 1 861 781 | 11 956 030 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p034-t620 pages=34 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -996,10 +978,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (31,6 %)
 
-#### 11 – Pilotage de la politique de santé publique
-
 <!-- tableau id=p035-t215 pages=35 -->
-11 – Pilotage de la politique de santé publique
+- **Titre** : 11 – Pilotage de la politique de santé publique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1017,10 +997,8 @@ Elle permet de développer les études et la recherche dans le domaine de la san
 
 Enfin, l’action 11 supporte l’ensemble des frais liés aux actions juridiques et contentieuses relevant de la compétence de la direction générale de la santé et de la direction générale de l’offre de soins.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t576 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1180,10 +1158,8 @@ En outre, l’État verse une dotation à l’Office national d’indemnisation 
 
 #### ACTION (0,5 %)
 
-#### 12 – Santé des populations
-
 <!-- tableau id=p041-t299 pages=41 -->
-12 – Santé des populations
+- **Titre** : 12 – Santé des populations
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1195,10 +1171,8 @@ Corriger les inégalités et garantir pour tous les meilleures chances face à l
 
 Les actions menées concourent à la mise en œuvre de la Stratégie nationale de santé (SNS) et du Plan « priorité prévention ». L’objectif est de créer un environnement favorable à la santé tout au long de la vie, avec une politique incluant la prévention dans tous les milieux et tout au long de la vie. Il s’agit également de lutter contre les inégalités sociales et territoriales d’accès à la santé, en particulier pour les populations en situation de précarité, les gens du voyage ou les personnes migrantes, ainsi que les personnes placées sous main de justice.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t558 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1251,10 +1225,8 @@ Des crédits sont prévus pour soutenir des associations nationales œuvrant à 
 
 #### ACTION (21,4 %)
 
-#### 14 – Prévention des maladies chroniques et qualité de vie des malades
-
 <!-- tableau id=p043-t540 pages=43 -->
-14 – Prévention des maladies chroniques et qualité de vie des malades
+- **Titre** : 14 – Prévention des maladies chroniques et qualité de vie des malades
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1269,10 +1241,8 @@ Les orientations des différents plans mis en œuvre dans ce cadre (stratégie n
 <!-- p. 44 -->
 <!-- entete-page: 44 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t157 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1525,10 +1495,8 @@ Dans ce cadre général, les crédits du programme permettront de soutenir :
 
 #### ACTION (13,8 %)
 
-#### 15 – Prévention des risques liés à l'environnement et à l'alimentation
-
 <!-- tableau id=p052-t618 pages=52 -->
-15 – Prévention des risques liés à l'environnement et à l'alimentation
+- **Titre** : 15 – Prévention des risques liés à l'environnement et à l'alimentation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1547,10 +1515,8 @@ Ces crédits regroupent principalement des dépenses d’intervention sous forme
 
 Ils permettent également de financer des dépenses de fonctionnement destinées essentiellement au développement de normes et de référentiels techniques et à la réalisation de mesures ou d’études prévues par certains plans et réglementations (plan national santé environnement, plan radon, plan d’action interministériel amiante, plan interministériel de lutte contre les punaises de lit). La subvention pour charges de service public versée à l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses) fait également partie de ces dépenses de fonctionnement.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p053-t319 pages=53 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1674,10 +1640,8 @@ En application de l’ordonnance n° 2010-18 du 7 janvier 2010 et le décret n�
 
 #### ACTION (4,9 %)
 
-#### 16 – Veille et sécurité sanitaire
-
 <!-- tableau id=p056-t316 pages=56 -->
-16 – Veille et sécurité sanitaire
+- **Titre** : 16 – Veille et sécurité sanitaire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1689,10 +1653,8 @@ Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » pe
 
 Une attention particulière est également apportée à la démarche qualité du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS). Enfin, depuis 2023 des financements transitoires sur le P204 sont nécessaires pour l’exécution du projet de stocks européens « rescEU ».
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p056-t577 pages=56 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1745,10 +1707,8 @@ Ces crédits couvriront, pour les décaissements réalisés en 2024, la TVA (no
 
 #### ACTION (2,0 %)
 
-#### 17 – Politique des produits de santé et de la qualité des pratiques et des soins
-
 <!-- tableau id=p058-t181 pages=58 -->
-17 – Politique des produits de santé et de la qualité des pratiques et des soins
+- **Titre** : 17 – Politique des produits de santé et de la qualité des pratiques et des soins
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1768,10 +1728,8 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 
 - la conception des politiques relatives à la qualité et à la sécurité des éléments et produits du corps humain ainsi que les règles éthiques et les modalités d’encadrement des activités liées à ces éléments et produits.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p058-t535 pages=58 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1810,10 +1768,8 @@ Compte tenu du succès de l’édition 2022 (3 projets sur l’antibiorésistanc
 <!-- p. 60 -->
 <!-- entete-page: 60 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
-#### ACTION 18 – Projets régionaux de santé
-
 <!-- tableau id=p060-t161 pages=60 -->
-ACTION 18 – Projets régionaux de santé
+- **Titre** : ACTION 18 – Projets régionaux de santé
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1823,10 +1779,8 @@ ACTION 18 – Projets régionaux de santé
 
 #### ACTION (25,9 %)
 
-#### 19 – Modernisation de l'offre de soins
-
 <!-- tableau id=p060-t334 pages=60 -->
-19 – Modernisation de l'offre de soins
+- **Titre** : 19 – Modernisation de l'offre de soins
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1842,10 +1796,8 @@ Il se doit donc de porter son attention sur l’amélioration constante des perf
 
 Cette action, qui finance notamment l’Agence de santé du territoire des îles Wallis-et-Futuna et le groupement d’intérêt public « Agence du Numérique en Santé » (ANS), lequel est essentiellement porté par des crédits inscrits dans la loi de financement de la sécurité sociale (LFSS), participe ainsi à la réalisation de ces divers objectifs.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t662 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1905,10 +1857,8 @@ Les crédits de T2, d’un montant de 1,3 M€, ressortent en augmentation de 0
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p063-t206 pages=63 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1925,10 +1875,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p063-t520 pages=63 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2023 › ETPT rémunérés par d’autres programmes (1) | LFI 2023 › ETPT rémunérés par ce programme (1) | LFI 2023 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2023 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2023 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2023 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2024 › ETPT rémunérés par d’autres programmes (1) | PLF 2024 › ETPT rémunérés par ce programme (1) | PLF 2024 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2024 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2024 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1941,10 +1889,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 64 -->
 <!-- entete-page: 64 Prévention, sécurité sanitaire et offre de soins Programme n° 204 Justification au premier euro PLF 2024 -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p064-t140 pages=64 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2046,10 +1992,9 @@ Parmi les projets emblématiques lancés en 2023 et qui se poursuivront en 2024,
 
 En 2023, à mi-parcours, la mise en œuvre de la feuille de route 2021-2025 de la stratégie implique le lancement de 55 mesures nouvelles, mais aussi la poursuite et le suivi des actions mises en place en 2021 et 2022 et la préparation des 28 actions qui sont prévues en 2024. La mobilisation de l’ensemble des acteurs impliqués dans la stratégie sera essentielle pour assurer le déploiement et la pérennité des actions entreprises.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p067-t647 pages=67 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p067-t647 pages=67 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2068,7 +2013,9 @@ La dotation 2024 de l’opérateur est recalibrée au regard du niveau de son 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p068-t185 pages=68 unite="(en ETPT)" -->
+<!-- tableau id=p068-t185 pages=68 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 151 | 161 |
@@ -2138,7 +2085,7 @@ Cet objectif vise à garantir l’accès aux soins des personnes éligibles à l
 #### 1.1 – Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p071-t389 pages=71 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2171,7 +2118,7 @@ Néanmoins, du fait de l’augmentation de l’activité des CPAM en 2023 (volum
 #### 1.2 – Pourcentage des dossiers d'aide médicale de l'Etat contrôlés
 
 <!-- tableau id=p072-t367 pages=72 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2210,7 +2157,7 @@ Cet objectif vise à assurer et garantir le traitement des demandes d’indemnis
 #### 2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p073-t403 pages=73 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2245,7 +2192,7 @@ Ces différents éléments permettent d’expliquer le recul du pourcentage de d
 #### 2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p074-t418 pages=74 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2273,10 +2220,8 @@ La cible, légèrement relevée à 97 % à partir de 2024, est maintenue à ce 
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p075-t265 pages=75 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2288,10 +2233,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 1 216 300 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p075-t422 pages=75 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2306,10 +2249,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 76 -->
 <!-- entete-page: 76 Protection maladie Programme n° 183 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p076-t227 pages=76 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2323,10 +2264,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 1 274 600 000 |  | 1 274 600 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p076-t483 pages=76 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2355,10 +2294,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2024, le montant pris en compte dans le total 2024 correspond au dernier chiffrage connu (montant 2023 ou 2022); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p077-t446 pages=77 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p077-t446 pages=77 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
@@ -2375,10 +2313,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p078-t261 pages=78 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2394,20 +2330,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p079-t275 pages=79 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 59 | 0 | 1 220 300 000 | 1 220 300 000 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p079-t390 pages=79 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2023 | CP 2024 › CP demandés sur AE antérieures à 2024 CP PLF CP FdC et AdP | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2024 | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2024 | CP au-delà de 2026 › Estimation des CP au-delà de 2026 sur AE antérieures à 2024 |
 | --- | --- | --- | --- | --- |
@@ -2419,10 +2351,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 1 216 300 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p079-t620 pages=79 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -2436,10 +2366,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (99,3 %)
 
-#### 02 – Aide médicale de l'Etat
-
 <!-- tableau id=p080-t215 pages=80 -->
-02 – Aide médicale de l'Etat
+- **Titre** : 02 – Aide médicale de l'Etat
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2505,10 +2433,8 @@ En offrant également à ses bénéficiaires un accès aux soins de ville, l’A
 
 Sur 106 CPAM ou CGSS en 2022, dix seulement concentrent 64 % de la dépense : la CPAM de Paris concentre 21 % de la dépense d’AME totale (France entière), celle de Bobigny 10 % et celle de Cayenne 8 %.
 
-##### Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
-
 <!-- tableau id=p082-t475 pages=82 -->
-Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
+- **Titre** : Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
 
 |  | Nombre de bénéficiaires de l’AME |
 | --- | --- |
@@ -2624,10 +2550,8 @@ Il convient de préciser que deux mesures décidées dans le cadre du comité in
 
 Enfin, un décret en cours de parution permettra aux services consulaires d’accéder à la base des bénéficiaires de l’Aide médicale de l’État de la CNAM. L’objectif est d’empêcher l’octroi de visa aux « touristes médicaux », en permettant notamment la détection des personnes qui bénéficieraient d’un droit AME en cours, susceptible de laisser supposer qu’elles ont besoin d’être soignées en France et souhaitent que leurs frais de santé soient alors pris en charge.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p086-t306 pages=86 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2677,10 +2601,8 @@ L’enveloppe des crédits des « Autres AME » est reconduite pour 2024 à ha
 
 #### ACTION (0,7 %)
 
-#### 03 – Fonds d'indemnisation des victimes de l'amiante
-
 <!-- tableau id=p087-t550 pages=87 -->
-03 – Fonds d'indemnisation des victimes de l'amiante
+- **Titre** : 03 – Fonds d'indemnisation des victimes de l'amiante
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2713,10 +2635,8 @@ Le fonds est administré par un conseil d’administration composé de vingt-deu
 
 Le conseil d’administration a notamment pour rôle de définir la politique d’indemnisation du fonds en fixant les orientations relatives aux procédures, aux conditions de reconnaissance de l’exposition à l’amiante, d’indemnisation et de versement des provisions aux victimes et aux conditions d’action en justice du fonds. Il adopte également le budget du fonds.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p088-t720 pages=88 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2730,10 +2650,8 @@ Le conseil d’administration a notamment pour rôle de définir la politique d�
 <!-- p. 89 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Protection maladie Programme n° 183 89 -->
 
-##### Tableau des charges et des produits du FIVA de 2019 à 2024
-
 <!-- tableau id=p089-t146 pages=89 -->
-Tableau des charges et des produits du FIVA de 2019 à 2024
+- **Titre** : Tableau des charges et des produits du FIVA de 2019 à 2024
 
 | En millions d’euros | 2019 | 2020 | 2021 | 2022 | 2023 (p) | 2024 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2872,7 +2790,7 @@ Programme n° 379 Objectifs et indicateurs de performance
 #### 1.1 – Nombre d'établissements de santé soutenus dans leurs investissements "du quotidien"
 
 <!-- tableau id=p094-t352 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2905,7 +2823,7 @@ Objectifs et indicateurs de performance Programme n° 379
 #### 1.2 – Nombre de projets d’investissement dans la construction, la rénovation énergétique et la modernisation d’établissements de santé > 20 millions d’euros
 
 <!-- tableau id=p095-t240 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2944,7 +2862,7 @@ Programme n° 379 Objectifs et indicateurs de performance
 #### 2.1 – Nombre de places construites ou rénovées en établissement d’hébergement pour personnes âgées
 
 <!-- tableau id=p096-t276 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2972,10 +2890,8 @@ Présentation des crédits et des dépenses fiscales Programme n° 379
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p097-t272 pages=97 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2985,10 +2901,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 906 900 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p097-t408 pages=97 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -3003,10 +2917,8 @@ CRÉDITS DE PAIEMENTS
 
 Programme n° 379 Présentation des crédits et des dépenses fiscales
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p098-t234 pages=98 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3020,10 +2932,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 519 400 000 |  | 519 400 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p098-t490 pages=98 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3044,10 +2954,8 @@ Justification au premier euro Programme n° 379
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p099-t268 pages=99 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3069,10 +2977,8 @@ Programme n° 379 Justification au premier euro
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p100-t282 pages=100 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -3098,10 +3004,8 @@ Justification au premier euro Programme n° 379
 
 ### Justification par action
 
-#### ACTION 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers
-
 <!-- tableau id=p101-t223 pages=101 -->
-ACTION 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers
+- **Titre** : ACTION 01 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3117,10 +3021,8 @@ Comme pour 2023, des crédits pourront être ouverts en loi de fin de gestion af
 
 #### ACTION (100,0 %)
 
-#### 02 – Ségur investissement du PNRR
-
 <!-- tableau id=p101-t529 pages=101 -->
-02 – Ségur investissement du PNRR
+- **Titre** : 02 – Ségur investissement du PNRR
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3143,10 +3045,8 @@ La chronique de reversement des fonds européens sur la période 2021-2026 a fai
 
 Ainsi, cette action ne porte pas en tant que telle de politique publique, mais crée un tuyau de financement ad hoc permettant in fine la majeure partie de la compensation des 6 Md€ de dépenses de la sécurité sociale par des crédits européens.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p102-t304 pages=102 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

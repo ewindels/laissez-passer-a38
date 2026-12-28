@@ -176,10 +176,8 @@ Bien que l'essentiel des crédits de la mission finance des dépenses d'interven
 
 ### OBJECTIF 1 : Optimiser la gestion des régimes
 
-### Indicateur 1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite
-
 <!-- tableau id=p009-t374 pages=9 -->
-Indicateur 1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite
+- **Titre** : Indicateur 1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -332,10 +330,8 @@ La dernière évolution significative caractérisant ces régimes résulte de la
 
 Les modalités d’équilibrage financier du régime spécial de la SNCF ont été ajustées par l’article 25 de la loi n° 2019-1446 de financement de la sécurité sociale pour 2020, qui dispose que le régime spécial des agents du cadre permanent de la SNCF est compensé, à compter de 2020, des pertes de ressources résultant de la fermeture du statut. Les modalités de cette compensation sont définies dans le cadre d’une convention tripartite, en cours de conclusion entre la CPRP SNCF, la CNAV et l’Agirc-Arrco.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p015-t584 pages=15 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -394,7 +390,7 @@ Si les négociations n’ont pas encore été engagées à ce jour, elles devrai
 ### INDICATEUR 1.1 – Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p017-t172 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -441,7 +437,7 @@ La troisième COG, qui a été approuvée par le Conseil d’administration de l
 ### INDICATEUR 2.1 – Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p018-t486 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -470,7 +466,7 @@ Les années 2022 et 2023 n’étant pas prises en compte dans la COG actuelle de
 ### INDICATEUR 2.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p019-t158 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,7 +490,7 @@ Pour les années 2022-2023, non couvertes par la COG actuelle, la variation des 
 ### INDICATEUR 2.3 – Taux de récupération des "indus"
 
 <!-- tableau id=p019-t548 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -528,7 +524,7 @@ La caisse de retraites du personnel de la RATP (CRP RATP) est un organisme de s�
 ### INDICATEUR 3.1 – Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p020-t448 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -557,7 +553,7 @@ Pour calculer les prévision 2021 – 2023, la caisse a reconduit le coût de ge
 ### INDICATEUR 3.2 – Coût unitaire d'une primo liquidation de pension de retraite
 
 <!-- tableau id=p021-t182 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -585,7 +581,7 @@ Ainsi pour 2021 - 2023, même si le régime de la RATP connaît aussi un creux d
 ### INDICATEUR 3.3 – Taux de récupération des "indus"
 
 <!-- tableau id=p021-t644 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -619,10 +615,8 @@ Par ailleurs, la CRPRATP ne fait pas de prévisions sur le montant des indus.
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p023-t262 pages=23 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -632,10 +626,8 @@ Par ailleurs, la CRPRATP ne fait pas de prévisions sur le montant des indus.
 | Total | 4 195 016 143 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t403 pages=23 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -650,10 +642,8 @@ Par ailleurs, la CRPRATP ne fait pas de prévisions sur le montant des indus.
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p024-t263 pages=24 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -663,10 +653,8 @@ Par ailleurs, la CRPRATP ne fait pas de prévisions sur le montant des indus.
 | Total | 4 200 966 603 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t403 pages=24 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -679,10 +667,8 @@ Par ailleurs, la CRPRATP ne fait pas de prévisions sur le montant des indus.
 <!-- p. 25 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes sociaux et de retraite des transports terrestres Programme n° 198 25 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p025-t226 pages=25 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -699,10 +685,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p026-t286 pages=26 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -719,20 +703,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p027-t318 pages=27 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 4 223 057 569 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 4 223 057 569 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p027-t434 pages=27 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,10 +724,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 4 195 016 143 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p027-t669 pages=27 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,10 +739,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 ### ACTION 78,4 %
 
-### 03 – Régime de retraite du personnel de la SNCF
-
 <!-- tableau id=p028-t242 pages=28 -->
-03 – Régime de retraite du personnel de la SNCF
+- **Titre** : 03 – Régime de retraite du personnel de la SNCF
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -785,7 +761,7 @@ Par ailleurs, le régime de retraite du personnel du cadre permanent de la SNCF 
 ### Caractéristiques du régime SNCF :
 
 <!-- tableau id=p028-t621 pages=28 -->
-L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
+- **Titre** : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
 
 | année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -810,7 +786,7 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 <!-- /tableau -->
 
 <!-- tableau id=p029-t259 pages=29 -->
-Le rapport entre les années validées et les années cotisées à la SNCF depuis 2012 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre les années validées et les années cotisées à la SNCF depuis 2012 figure sur le tableau ci-après :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,7 +798,7 @@ Le rapport entre les années validées et les années cotisées à la SNCF depui
 Les années validées comprennent les bonifications propres au régime de retraite SNCF.
 
 <!-- tableau id=p029-t393 pages=29 -->
-Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension à la SNCF depuis 2012 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension à la SNCF depuis 2012 figure sur le tableau ci-après :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -832,7 +808,7 @@ Le rapport entre la durée moyenne d’activité et la durée moyenne de service
 <!-- /tableau -->
 
 <!-- tableau id=p029-t502 pages=29 -->
-Le rapport entre la subvention versée et la masse des pensions servies depuis 2012 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre la subvention versée et la masse des pensions servies depuis 2012 figure sur le tableau ci-après :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -844,7 +820,7 @@ Le rapport entre la subvention versée et la masse des pensions servies depuis 2
 En millions d’euros
 
 <!-- tableau id=p029-t628 pages=29 -->
-Le rapport entre les cotisations reçues par la CPRPSNCF et la masse des pensions servies par cette dernière depuis 2012 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre les cotisations reçues par la CPRPSNCF et la masse des pensions servies par cette dernière depuis 2012 figure sur le tableau ci-après :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -862,10 +838,8 @@ Par ailleurs, les engagements de L’État au titre du besoin de financement du 
 <!-- p. 30 -->
 <!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t150 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -876,10 +850,8 @@ Par ailleurs, les engagements de L’État au titre du besoin de financement du 
 
 La justification au premier euro d’une subvention à ce régime de retraite démographiquement déficitaire se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens qui y sont consacrés par le budget de l’État. Les éléments présentés ci-dessous ont, à ce stade de l’année et de la préparation du budget 2021 de la caisse, un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État.
 
-### Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la SNCF – Partie vieillesse
-
 <!-- tableau id=p030-t365 pages=30 -->
-Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la SNCF – Partie vieillesse
+- **Titre** : Compte de résultat de la Caisse de prévoyance et de retraite du personnel de la SNCF – Partie vieillesse
 
 | Charges en M€ | LFI 2020 | PLF 2021 | Produits en M€ | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -912,10 +884,8 @@ Ainsi les effets sensibles de la fermeture du statut sur le niveau de la subvent
 
 ### ACTION 17,6 %
 
-### 04 – Régime de retraite du personnel de la RATP
-
 <!-- tableau id=p031-t178 pages=31 -->
-04 – Régime de retraite du personnel de la RATP
+- **Titre** : 04 – Régime de retraite du personnel de la RATP
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -934,7 +904,7 @@ Par ailleurs, le régime de retraite RATP est également concerné par les mesur
 ### Caractéristiques du régime RATP :
 
 <!-- tableau id=p031-t526 pages=31 -->
-L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
+- **Titre** : L’âge moyen de départ en retraite pour les pensionnés de droit direct depuis 2012 est le suivant :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -952,7 +922,7 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 <!-- /tableau -->
 
 <!-- tableau id=p031-t712 pages=31 -->
-Le rapport entre les années validées et les années cotisées à la RATP depuis 2012 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre les années validées et les années cotisées à la RATP depuis 2012 figure sur le tableau ci-après :
 
 | Année 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -967,7 +937,7 @@ Les années validées comprennent les bonifications propres au régime de retrai
 <!-- entete-page: 32 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p032-t145 pages=32 -->
-Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension à la RATP depuis 2012 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension à la RATP depuis 2012 figure sur le tableau ci-après :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -979,7 +949,7 @@ Le rapport entre la durée moyenne d’activité et la durée moyenne de service
 La durée moyenne d’activité est égale à la durée moyenne d’années cotisées dont sont exclues certaines annuités (campagnes de guerre, services militaires notamment). Les données sont calculées à partir de la population des décès enregistrés en 2017.
 
 <!-- tableau id=p032-t284 pages=32 -->
-Le rapport entre la subvention versée et la masse des pensions servies depuis 2012 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre la subvention versée et la masse des pensions servies depuis 2012 figure sur le tableau ci-après :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -991,7 +961,7 @@ Le rapport entre la subvention versée et la masse des pensions servies depuis 2
 En millions d’euros
 
 <!-- tableau id=p032-t396 pages=32 -->
-Le rapport entre les cotisations reçues par la caisse et la masse des pensions servies depuis 2012 figure sur le tableau ci-après :
+- **Titre** : Le rapport entre les cotisations reçues par la caisse et la masse des pensions servies depuis 2012 figure sur le tableau ci-après :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1008,10 +978,8 @@ Aucune dette ne subsiste.
 
 Les engagements de L’État au titre du besoin de financement du régime de retraite de la RATP à horizon 2019 ont été estimés à 113 milliards d'euros au 31 décembre 2019. Les détails sont présentés dans le compte général de L’État annexé au projet de loi de règlement pour 2019.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t642 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1025,10 +993,8 @@ La justification au premier euro d’une subvention à ce régime de retraite d�
 <!-- p. 33 -->
 <!-- entete-page: PLF 2021 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 33 -->
 
-### Compte de résultat de la Caisse de retraite du personnel de la RATP – Partie vieillesse
-
 <!-- tableau id=p033-t147 pages=33 -->
-Compte de résultat de la Caisse de retraite du personnel de la RATP – Partie vieillesse
+- **Titre** : Compte de résultat de la Caisse de retraite du personnel de la RATP – Partie vieillesse
 
 | Charges en M€C | LFI 2020 | PLF 2021 | Produits en M€ | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1046,10 +1012,8 @@ En ce qui concerne les prévisions de départ en retraite, il convient de préci
 
 ### ACTION 4,0 %
 
-### 05 – Autres régimes
-
 <!-- tableau id=p033-t468 pages=33 -->
-05 – Autres régimes
+- **Titre** : 05 – Autres régimes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1067,10 +1031,8 @@ L’État subventionne, par ailleurs, deux dispositifs d’aide au départ à la
 
 - les pensions de certains anciens agents des chemins de fer secondaires au travers de l'ancienne Caisse autonome mutuelle de retraite (CAMR).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t677 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1093,10 +1055,8 @@ Depuis le 1er juillet 2011, l’âge d’entrée dans le dispositif est reculé
 
 L’âge moyen de départ en congé de fin d’activité et l’allocation moyenne mensuelle depuis 2012 sont les suivants :
 
-### I. AGECFA
-
 <!-- tableau id=p034-t343 pages=34 -->
-I. AGECFA
+- **Titre** : I. AGECFA
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,10 +1064,8 @@ I. AGECFA
 | Allocation moyenne | 1 809 | 1 836 | 1 881 | 1 895 | 1 926 | 1 916 | 1 922 | 1943 |
 <!-- /tableau -->
 
-### II. FONGECFA
-
 <!-- tableau id=p034-t458 pages=34 -->
-II. FONGECFA
+- **Titre** : II. FONGECFA
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,7 +1091,7 @@ L’État garantit les pensions des anciens agents des chemins de fer et des tra
 <!-- entete-page: PLF 2021 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 35 -->
 
 <!-- tableau id=p035-t147 pages=35 -->
-La dotation se décompose de la façon suivante (à partir de l’estimation du nombre des bénéficiaires pour 2021) :
+- **Titre** : La dotation se décompose de la façon suivante (à partir de l’estimation du nombre des bénéficiaires pour 2021) :
 
 | Régime | Nombre prévisionnel de bénéficiaires | Coût prévisionnel (en euros) |
 | --- | --- | --- |
@@ -1161,7 +1119,7 @@ L’État finance intégralement via la CARCEPT (Caisse Autonome de Retraites Co
 Le complément de pension est égal à la différence entre le montant de la pension d’assurance vieillesse que le bénéficiaire aurait obtenue s’il avait réuni les conditions pour bénéficier d’une pension au taux plein et celui de la pension qui lui est servie par le régime général de la sécurité sociale. Il prend effet à la même date que la pension de vieillesse de la sécurité sociale.
 
 <!-- tableau id=p035-t640 pages=35 -->
-L’allocation moyenne annuelle servie par la CARCEPT depuis 2012 est la suivante :
+- **Titre** : L’allocation moyenne annuelle servie par la CARCEPT depuis 2012 est la suivante :
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1176,10 +1134,9 @@ Pour 2021, il est prévu une population de 341 personnes pour le Titre II et de�
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p036-t240 pages=36 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p036-t240 pages=36 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1191,10 +1148,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p036-t460 pages=36 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1205,10 +1160,8 @@ EMPLOIS DES OPÉRATEURS
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p036-t622 pages=36 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -1313,7 +1266,7 @@ Le troisième indicateur retrace l’efficacité de l’établissement dans le r
 ### INDICATEUR 1.1 – Coût unitaire d'une primo liquidation de pension retraite
 
 <!-- tableau id=p040-t745 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,7 +1291,7 @@ La prévision 2021 (807 €) tient compte d'une diminution du nombre de primo li
 ### INDICATEUR 1.2 – Dépenses de gestion pour 1 € de pension
 
 <!-- tableau id=p041-t360 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1369,7 +1322,7 @@ La prévision 2021 est établie en hypothèse haute, sur la base d’une recondu
 ### INDICATEUR 1.3 – Taux de recouvrement « global »
 
 <!-- tableau id=p042-t158 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1396,10 +1349,8 @@ Le contexte de crise sanitaire rend difficile les prévisions pour l’année 20
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p043-t262 pages=43 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -1407,10 +1358,8 @@ Le contexte de crise sanitaire rend difficile les prévisions pour l’année 20
 | Total | 10 195 065 | 799 396 314 | 809 591 379 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t384 pages=43 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -1423,10 +1372,8 @@ Le contexte de crise sanitaire rend difficile les prévisions pour l’année 20
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p044-t263 pages=44 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -1434,10 +1381,8 @@ Le contexte de crise sanitaire rend difficile les prévisions pour l’année 20
 | Total | 10 195 065 | 812 994 873 | 823 189 938 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t384 pages=44 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -1448,10 +1393,8 @@ Le contexte de crise sanitaire rend difficile les prévisions pour l’année 20
 <!-- p. 45 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Régimes de retraite et de sécurité sociale des marins Programme n° 197 45 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p045-t226 pages=45 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1469,10 +1412,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p046-t286 pages=46 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1487,20 +1428,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p047-t297 pages=47 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 823 189 938 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 823 189 938 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p047-t413 pages=47 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,10 +1449,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 809 591 379 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p047-t653 pages=47 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -1531,10 +1466,8 @@ L'ensemble des crédits de l'enveloppe du 197 en AE et en CP sont transférés e
 
 ### ACTION 100,0 %
 
-### 01 – Régimes de retraite et de sécurité sociale des marins
-
 <!-- tableau id=p048-t242 pages=48 -->
-01 – Régimes de retraite et de sécurité sociale des marins
+- **Titre** : 01 – Régimes de retraite et de sécurité sociale des marins
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1550,10 +1483,8 @@ En projection, l’Enim devrait verser en 2021, 107 778 pensions de retraite pou
 
 S’agissant des recettes 2021 (1 036,9 M€ en prévision pour la branche vieillesse), la subvention du programme 197 devrait représenter 78 % de celles-ci (809,6 M€). Il convient de noter une forte incertitude concernant les recettes liées aux cotisations, l’Enim n’étant pas en mesure, à ce stade, d’évaluer l’impact de la crise sanitaire sur l’activité maritime.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t685 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1602,10 +1533,8 @@ Concernant les nouvelles pensions de droit direct sur la période 2019-2022, la 
 <!-- p. 50 -->
 <!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### Projection des effectifs des nouvelles liquidations de pensions et montant moyen annuel (droit direct et droit dérivé) :
-
 <!-- tableau id=p050-t153 pages=50 -->
-Projection des effectifs des nouvelles liquidations de pensions et montant moyen annuel (droit direct et droit dérivé) :
+- **Titre** : Projection des effectifs des nouvelles liquidations de pensions et montant moyen annuel (droit direct et droit dérivé) :
 
 |  |  |  |
 | --- | --- | --- |
@@ -1659,10 +1588,9 @@ Le budget de l’action sanitaire et sociale de l’Enim a fait l’objet d’un
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p051-t240 pages=51 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p051-t240 pages=51 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1679,10 +1607,8 @@ L'amélioration du rapport démographique du régime d'assurance vieillesse des 
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p051-t544 pages=51 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2020 › ETPT rémunérés par d’autres programmes (1) | LFI 2020 › ETPT rémunérés par ce programme (1) | LFI 2020 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2020 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2020 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2021 › ETPT rémunérés par d’autres programmes (1) | PLF 2021 › ETPT rémunérés par ce programme (1) | PLF 2021 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2021 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2021 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1695,10 +1621,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 52 -->
 <!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p052-t140 pages=52 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -1762,10 +1686,9 @@ Il convient d’insister sur le rôle de plus en plus important d’information 
 
 La maîtrise des dépenses de gestion est un objectif prioritaire pour l’ENIM, dont les dépenses de fonctionnement sont encadrées par une Convention d’Objectifs et de Gestion (ordonnance COG du 24 avril 1996). La première COG de l’ENIM avec l’État a été instituée au 1er janvier 2013, la COG actuelle couvrant la période 2016-2020, et sera prorogée d'une année supplémentaire en 2021 par un avenant, avant un renouvellement pour une autre période pluriannuelle.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p054-t352 pages=54 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p054-t352 pages=54 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1797,7 +1720,9 @@ Dans ces conditions, le montant de trésorerie pour les deux branches au terme d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p055-t264 pages=55 unite="(en ETPT)" -->
+<!-- tableau id=p055-t264 pages=55 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 294 | 293 |
@@ -1872,7 +1797,7 @@ La nature « fermée » de ces deux régimes conduit à une diminution mécaniqu
 ### INDICATEUR 1.1 – Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p059-t457 pages=59 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1902,7 +1827,7 @@ Le régime ne disposant plus d'actif cotisant, il n'y aura plus de primo-liquida
 ### INDICATEUR 1.2 – Dépenses de gestion pour 1€ de prestations servies (caisse des mines)
 
 <!-- tableau id=p060-t158 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1924,7 +1849,7 @@ Les prévisions de cet indicateur sont le reflet des prévisions démographiques
 ### INDICATEUR 1.3 – Dépenses de gestion pour 1€ de prestations servies (régime SEITA)
 
 <!-- tableau id=p060-t461 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1967,7 +1892,7 @@ Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés 
 ### INDICATEUR 2.1 – Taux de récupération des indus et trop versés
 
 <!-- tableau id=p061-t396 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1994,10 +1919,8 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2019 s�
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p062-t262 pages=62 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -2009,10 +1932,8 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2019 s�
 | Total | 1 148 714 460 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t430 pages=62 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -2029,10 +1950,8 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2019 s�
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p063-t263 pages=63 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -2043,10 +1962,8 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2019 s�
 | Total | 1 203 372 966 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t425 pages=63 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -2060,10 +1977,8 @@ Pour ce qui concerne la SEITA, le solde total des indus au 31 décembre 2019 s�
 <!-- p. 64 -->
 <!-- entete-page: 64 Régimes de retraite des mines de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p064-t226 pages=64 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2080,10 +1995,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p065-t286 pages=65 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2102,20 +2015,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p066-t297 pages=66 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 1 203 372 966 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 1 203 372 966 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p066-t413 pages=66 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2127,10 +2036,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 1 148 714 460 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p066-t653 pages=66 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -2146,10 +2053,8 @@ Les crédits du programme 195, de même que ceux de l'ensemble de la mission « 
 
 ### ACTION 88,0 %
 
-### 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p067-t254 pages=67 -->
-01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2172,10 +2077,8 @@ Avec les hypothèses arrêtées au 31 décembre 2019 et toutes choses égales pa
 <!-- p. 68 -->
 <!-- entete-page: 68 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t150 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2232,10 +2135,8 @@ Les charges de gestion courante comprennent la rémunération de la Caisse des d
 
 ### ACTION 11,9 %
 
-### 02 – Régime de retraite de la SEITA
-
 <!-- tableau id=p069-t428 pages=69 -->
-02 – Régime de retraite de la SEITA
+- **Titre** : 02 – Régime de retraite de la SEITA
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2256,10 +2157,8 @@ La gestion opérationnelle du régime de retraite de la SEITA est confiée à l'
 <!-- p. 70 -->
 <!-- entete-page: 70 Régimes de retraite des mines de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t150 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2272,10 +2171,8 @@ Le régime ne compte désormais plus aucun actif cotisant, il n'enregistre donc 
 
 ### ACTION 0,1 %
 
-### 04 – Caisse des retraites des régies ferroviaires d'outre-mer
-
 <!-- tableau id=p070-t352 pages=70 -->
-04 – Caisse des retraites des régies ferroviaires d'outre-mer
+- **Titre** : 04 – Caisse des retraites des régies ferroviaires d'outre-mer
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2289,10 +2186,8 @@ La Caisse des dépôts verse chaque mois les pensions de droits directs et déri
 
 Les bénéficiaires sont les agents permanents ayant appartenu au statut du personnel de coopération technique ferroviaire entré en vigueur le 1er juillet 1963, ou au statut du personnel des régies ferroviaires d’outre-mer ; certains anciens agents permanents SNCF, leurs conjoints survivants et leurs orphelins relèvent de ce régime.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t655 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2308,10 +2203,8 @@ La participation de l'État au régime de retraite des régies ferroviaires d'ou
 
 ### ACTION 0,0 %
 
-### 07 – Versements liés à la liquidation de l'ORTF
-
 <!-- tableau id=p071-t185 pages=71 -->
-07 – Versements liés à la liquidation de l'ORTF
+- **Titre** : 07 – Versements liés à la liquidation de l'ORTF
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2327,10 +2220,8 @@ A ce titre, un certain nombre d'avantages de pension est toujours versé à d'an
 
 - d'allocation sur-complémentaires de retraite : à la suite de la dissolution de l'office, les agents ont été affiliés à des régimes de retraite complémentaire ARRCO. Certains agents, âgés d'au moins 55 ans, ont été mis en position spéciale. A ce titre, l'arrêté du 26 juin 1980 a admis les anciens agents non-journalistes de l'ORTF placés en position spéciale au bénéfice des prestations viagères de retraite « sur-complémentaire » prévues par l'Institution paritaire de retraites interprofessionnelle des salariés (IPRIS) et ce à compter du 1 er janvier 1976. Ce même arrêté a prévu que ces prestations seraient liquidées et payées par l'association pour la prévoyance collective (APC). Une convention établie entre l'État et l'APC a fixé les tâches confiées à l'APC pour le compte de l'État, ainsi que les conditions financières de la gestion. Au cours du 1 er trimestre 2020, 52 allocataires bénéficiaient de ce dispositif. La prévision de dépenses pour 2021 est estimée à 90 000 €.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t514 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2344,10 +2235,8 @@ Les « transferts aux ménages » correspondent aux sommes versées directement 
 
 ### ACTION 0,0 %
 
-### 11 – Régime de retraite complémentaire des exploitants agricoles (RCO)
-
 <!-- tableau id=p071-t720 pages=71 -->
-11 – Régime de retraite complémentaire des exploitants agricoles (RCO)
+- **Titre** : 11 – Régime de retraite complémentaire des exploitants agricoles (RCO)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2360,10 +2249,9 @@ Les « transferts aux ménages » correspondent aux sommes versées directement 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p072-t240 pages=72 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p072-t240 pages=72 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2375,10 +2263,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p072-t446 pages=72 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2389,10 +2275,8 @@ EMPLOIS DES OPÉRATEURS
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p072-t608 pages=72 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |

@@ -35,7 +35,6 @@ errata: []
 # POUVOIRS PUBLICS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.budget.gouv.fr/ -->
 
 ## NOTE EXPLICATIVE
 
@@ -127,7 +126,7 @@ Après restitution par la Présidence en fin d’année de 2 % de ses crédits, 
 Le résultat positif à la fin de l’année est de 560 267,21 €.
 
 <!-- tableau id=p012-t452 pages=12 -->
-Le tableau annexé retrace les dépenses et les recettes dans le budget de la Présidence exécuté en 2011, selon une ventilation identique aux années précédentes, afin d’en faciliter au mieux le suivi.
+- **Titre** : Le tableau annexé retrace les dépenses et les recettes dans le budget de la Présidence exécuté en 2011, selon une ventilation identique aux années précédentes, afin d’en faciliter au mieux le suivi.
 
 |  | EXECUTION 2010 | LFI 2011 | EXECUTION 2011 |
 | --- | --- | --- | --- |
@@ -420,10 +419,8 @@ La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 20
 
 ### ANALYSE DES DÉPENSES PAR ACTION
 
-### Action I : Contrôle des normes
-
 <!-- tableau id=p026-t436 pages=26 -->
-Action I : Contrôle des normes
+- **Titre** : Action I : Contrôle des normes
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -432,10 +429,8 @@ Action I : Contrôle des normes
 
 La dépense est légèrement inférieure à la prévision (-1,46 %).
 
-### Action II : Élections
-
 <!-- tableau id=p026-t554 pages=26 -->
-Action II : Élections
+- **Titre** : Action II : Élections
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -444,10 +439,8 @@ Action II : Élections
 
 Les dépenses s’élèvent à plus du double du budget alloué (+107,1 %), ce qui est dû à l’anticipation d’un certain nombre de dépenses préparatoires à l’élection présidentielle, notamment la conception d’un logiciel de traitement des présentations des candidats.
 
-### Action III : Relations extérieures
-
 <!-- tableau id=p026-t696 pages=26 -->
-Action III : Relations extérieures
+- **Titre** : Action III : Relations extérieures
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -459,10 +452,8 @@ Les dépenses consacrées aux relations extérieures dépassent de peu le budget
 <!-- p. 27 -->
 <!-- entete-page: PLR 2011 RAPPORT RELATIF AUX DOTATIONS Conseil constitutionnel 27 -->
 
-### Action IV : Entretien et travaux
-
 <!-- tableau id=p027-t144 pages=27 -->
-Action IV : Entretien et travaux
+- **Titre** : Action IV : Entretien et travaux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |

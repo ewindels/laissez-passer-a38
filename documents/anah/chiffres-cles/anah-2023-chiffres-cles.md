@@ -74,10 +74,8 @@ LOGEMENTS EN COPROPRIÉTÉ
 
 ###### AIDES À LA RÉNOVATION ÉNERGÉTIQUE
 
-###### MaPrimeRénov’— 569 243 logements rénovés / 2,74 milliards d’euros d’aides dont:
-
 <!-- tableau id=p002-t240 pages=2 -->
-MaPrimeRénov’— 569 243 logements rénovés / 2,74 milliards d’euros d’aides dont:
+- **Titre** : MaPrimeRénov’— 569 243 logements rénovés / 2,74 milliards d’euros d’aides dont:
 
 |  |  | Propriétaires occupants | Propriétaires bailleurs | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -94,10 +92,8 @@ MaPrimeRénov’— 569 243 logements rénovés / 2,74 milliards d’euros d’a
 
 ###### AIDES AUX COPROPRIÉTÉS
 
-###### 51 559 logements rénovés / 345,7 millions d’euros d’aides dont:
-
 <!-- tableau id=p002-t617 pages=2 -->
-51 559 logements rénovés / 345,7 millions d’euros d’aides dont:
+- **Titre** : 51 559 logements rénovés / 345,7 millions d’euros d’aides dont:
 
 | R dont 30 167 logements MaPrimeRénov’ Copropriété | Copropriétés en difficulté | Copropriétés fragiles* | Autres copropriétés* | Accessibilité de l’immeuble |
 | --- | --- | --- | --- | --- |
@@ -105,12 +101,11 @@ MaPrimeRénov’— 569 243 logements rénovés / 2,74 milliards d’euros d’a
 | Montants des aides (en M€) | 186,8 | 90,5 | 68,4 | 0,06 |
 | Aide moyenne par logement (en €) | 8 017 | 7 696 | 4 373 | 72 |
 
-* 100% de rénovations énergétiques
+- **Note** : * 100% de rénovations énergétiques
 <!-- /tableau -->
 
 <!-- p. 3 -->
 <!-- entete-page: AMBITIONS SOCIALES ET ÉCOLOGIQUES -->
-<!-- pied-page: À noter : certains logements font l’objet de plusieurs aides de l’Anah et peuvent donc être comptabilisés plusieurs fois. -->
 
 ### 46 % des ménages aidés ont des revenus très modestes
 
@@ -126,10 +121,8 @@ LE GAIN ÉNERGÉTIQUE MOYEN POUR UNE RÉNOVATION D’AMPLEUR EST DE + 54 % 5,3 M
 
 ###### AIDES À L’ADAPTATION DES LOGEMENTS À LA PERTE D’AUTONOMIE
 
-###### 26 227 logements rénovés / 95,1 millions d’euros d’aides dont :
-
 <!-- tableau id=p003-t240 pages=3 -->
-26 227 logements rénovés / 95,1 millions d’euros d’aides dont :
+- **Titre** : 26 227 logements rénovés / 95,1 millions d’euros d’aides dont :
 
 | R dont 725 logements MaPrimeRénov’ Sérénité | Maintien à domicile | Situation de handicap | Accessibilité de l’immeuble * |
 | --- | --- | --- | --- |
@@ -137,7 +130,7 @@ LE GAIN ÉNERGÉTIQUE MOYEN POUR UNE RÉNOVATION D’AMPLEUR EST DE + 54 % 5,3 M
 | Montants des aides (en M€) | 81,9 | 13,1 | 0,06 |
 | Aide moyenne par logement (en €) | 3 645 | 4 544 | 72 |
 
-* La mise en accessibilité de l’immeuble est également comptabilisée dans « Aides aux copropriétés ».
+- **Note** : * La mise en accessibilité de l’immeuble est également comptabilisée dans « Aides aux copropriétés ».
 <!-- /tableau -->
 
 R  en 2024, Habiter
@@ -146,10 +139,8 @@ Facile devient MaPrimeAdapt’
 
 ###### AIDES AU TRAITEMENT DE L’HABITAT INDIGNE ET TRÈS DÉGRADÉ
 
-###### 13 394 logements rénovés / 186,2 millions d’euros d’aides dont :
-
 <!-- tableau id=p003-t434 pages=3 -->
-13 394 logements rénovés / 186,2 millions d’euros d’aides dont :
+- **Titre** : 13 394 logements rénovés / 186,2 millions d’euros d’aides dont :
 
 | R dont 4 690 logements MaPrimeRénov’ Sérénité | Propriétaires occupants | Propriétaires bailleurs | Copropriétaires | Communes* |
 | --- | --- | --- | --- | --- |
@@ -157,7 +148,7 @@ Facile devient MaPrimeAdapt’
 | Montants des aides (en M€) | 35,7 | 69,6 | 79,2 | 1,6 |
 | Aide moyenne par logement (en €) | 26 084 | 24 013 | 8 781 | 16 156 |
 
-* Pour des travaux d’office
+- **Note** : * Pour des travaux d’office
 <!-- /tableau -->
 
 R  en 2024, Habiter
@@ -168,10 +159,8 @@ En plus des aides aux travaux : 23,2 millions d’euros pour financer 78 étapes
 
 ###### AIDES AUX PROPRIÉTAIRES BAILLEURS
 
-###### 4 598 logements rénovés et conventionnés / 89,2 millions d’euros d’aides 3 301 logements conventionnés sans travaux
-
 <!-- tableau id=p003-t682 pages=3 -->
-4 598 logements rénovés et conventionnés / 89,2 millions d’euros d’aides 3 301 logements conventionnés sans travaux
+- **Titre** : 4 598 logements rénovés et conventionnés / 89,2 millions d’euros d’aides 3 301 logements conventionnés sans travaux
 
 | Loc 1 (loyer intermédiaire) | Loc 2 (loyer social) | Loc 3 (loyer très social) | Autres*** |
 | --- | --- | --- | --- |
@@ -193,7 +182,6 @@ Conventions signées sans travaux **
 * Intentions de conventionnements (la signature de la convention intervient après la réalisation des travaux) ** Comptabilisées au 11/01/24  *** Loyers libres.
 
 <!-- p. 4 -->
-<!-- pied-page: de type 3 Hors aides MaPrimeRénov' -->
 
 ## L'ANAH DANS LES RÉGIONS
 
@@ -436,7 +424,6 @@ Opah-RR : Opah revitalisation rurale
 Opah-CB : Opah centres-bourgs
 
 <!-- p. 6 -->
-<!-- pied-page: LE SITE INTERNET anah.gouv.fr LES RÉSEAUX SOCIAUX @Anah_officiel Anah -->
 
 ## LES PROGRAMMES NATIONAUX
 

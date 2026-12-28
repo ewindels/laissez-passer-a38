@@ -222,10 +222,8 @@ Les dépenses discrétionnaires augmentent très légèrement (+0,8 M€) depuis
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : évolution des prévisions de dépenses d’intervention de la mission en LFI
-
 <!-- tableau id=p014-t141 pages=14 -->
-Tableau n° 1 :  évolution des prévisions de dépenses d’intervention de la mission en LFI
+- **Titre** : Tableau n° 1 :  évolution des prévisions de dépenses d’intervention de la mission en LFI
 
 | En M € | LFI 2024 | LFI 2025 | Evol LFI 2024/2025 |
 | --- | --- | --- | --- |
@@ -257,9 +255,9 @@ Tableau n° 1 :  évolution des prévisions de dépenses d’intervention de la 
 | Dépenses de guichet | 1666,6 | 1581,4 | -5,11 % |
 | Dépenses discrétionnaires | 118,3 | 119,1 | 0,66 % |
 | Total des dépenses d'intervention | 1784,9 | 1700,4 | -4,73 % |
-<!-- /tableau -->
 
-Source : Cour des comptes. Le tableau présente l’évolution des dépenses d’intervention (titre 6) qui constituent la majorité des dépenses budgétaires de la mission (97,7 % des crédits budgétaires en LFI 2025).
+- **Source** : Cour des comptes. Le tableau présente l’évolution des dépenses d’intervention (titre 6) qui constituent la majorité des dépenses budgétaires de la mission (97,7 % des crédits budgétaires en LFI 2025).
+<!-- /tableau -->
 
 Les dépenses en faveur de la jeunesse (15-25 ans) portées par l’action 8 « liens armées-jeunesse » du programme 169 à travers l’organisation de la journée défense et citoyenneté
 
@@ -485,17 +483,15 @@ En 2024, 2025 et 2026, les plafonds de crédits alloués à la mission, hors con
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 2 : les plafonds de crédits alloués à la mission de 2023 à 2026
-
 <!-- tableau id=p022-t136 pages=22 -->
-Tableau n° 2 :  les plafonds de crédits alloués à la mission de 2023 à 2026
+- **Titre** : Tableau n° 2 :  les plafonds de crédits alloués à la mission de 2023 à 2026
 
 | Crédits de paiement (en Md€) | Loi de finances pour 2023 (format 2023) | Loi de finances pour 2023 (format 2024) | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Anciens combattants, mémoire et liens avec la Nation | 1,9 | 1,9 | 1,9 | 1,8 | 1,7 |
-<!-- /tableau -->
 
-Source : Légifrance – extraction LPFP
+- **Source** : Légifrance – extraction LPFP
+<!-- /tableau -->
 
 Avec une cible pour l’annuité 2025 fixée par la loi de programmation à 1,8 Md€ et une consommation réalisée en gestion légèrement supérieure à 1,85 Md€ (incluant les ressources externes, tels que les fonds de concours ou les reports de crédits ainsi que les crédits ouverts en gestion), l’exécution 2025 demeure légèrement supérieure à la trajectoire.
 
@@ -547,19 +543,17 @@ Des économies à hauteur de 15,6 M€ ont été constatées en raison notamment
 
 La loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025 a en conséquence annulé 15,2 M€.
 
-###### Tableau n° 3 : exécution 2025 du programme 158
-
 <!-- tableau id=p025-t507 pages=25 -->
-Tableau n° 3 : exécution 2025 du programme 158
+- **Titre** : Tableau n° 3 : exécution 2025 du programme 158
 
 | en CP, en M€ | Programme 158 |  |
 | --- | --- | --- |
 | LFI 2025 |  | 85,35 |
 | Économies de constatation |  | -15,59 |
 | Exécution 2025 |  | 69,76 |
-<!-- /tableau -->
 
-Source : Secrétariat général du gouvernement
+- **Source** : Secrétariat général du gouvernement
+<!-- /tableau -->
 
 Ce programme rassemble trois dispositifs d’indemnisation en faveur de victimes ou de leurs ayants droit :
 
@@ -598,10 +592,8 @@ mise en œuvre du plan Ambition Armées Jeunesse (AAJ) et le service militaire v
 
 Le tableau ci-après retrace les montants de la LFI du programme 169 ainsi que la consommation des crédits budgétaires au 31 décembre 2025.
 
-###### Tableau n° 4 : consommation des crédits du programme 169 par action (en €)
-
 <!-- tableau id=p027-t250 pages=27 -->
-Tableau n° 4 :  consommation des crédits du programme 169 par action (en €)
+- **Titre** : Tableau n° 4 :  consommation des crédits du programme 169 par action (en €)
 
 |  | LFI 2025 › AE | LFI 2025 › CP | Consommation au 31/12/2025 › AE | Consommation au 31/12/2025 › CP |
 | --- | --- | --- | --- | --- |
@@ -611,9 +603,9 @@ Tableau n° 4 :  consommation des crédits du programme 169 par action (en €)
 | › 07 - Action en faveur des rapatriés | 123 532 530 | 123 532 530 | 135 019 669 | 135 019 669 |
 | › 08 - Lien armées – jeunesse | 41 046 893 | 41 046 893 | 30 943 602 | 31 286 524* |
 | › 09 - Politiques de mémoire | 33 131 785 | 33 131 785 | 23 120 478 | 23 162 710 |
-<!-- /tableau -->
 
-Source : responsable de programme et Chorus * Hors fonds de concours d’un montant de 12,6 M€
+- **Source** : responsable de programme et Chorus * Hors fonds de concours d’un montant de 12,6 M€
+<!-- /tableau -->
 
 Le programme 169 d’un montant de 1 769,1 M€ de crédits budgétaires en LFI est prépondérant au sein de la mission (95,4 % des crédits). Les crédits d’intervention (titre 6) constituent 91,4 % des ressources du programme. Ils s’élèvent à 1 617,1 M€, dont 93 % sont alloués à des dépenses de guichet (1 498,1 M€), le solde étant consacré aux dépenses discrétionnaires (119,1 M€). Les crédits de fonctionnement (titre 3) de 139,9 M€ et ceux imputés au titre 5 (investissement) pour 12,1 M€, représentent respectivement 7,9% et 0,7 % des ressources.
 
@@ -634,10 +626,8 @@ Au cours de l’exercice 2025, le programme a bénéficié de ressources supplé
 
 Le taux global d’exécution du programme 169 est de 100,6 % par rapport à la LFI, et de 98,6 % une fois pris en compte les reports de crédits de 2024 vers 2025 et de 2025 vers 2026, les fonds de concours ainsi que les crédits annulés et ouverts en cours de gestion.
 
-###### Tableau n° 5 : exécution 2025 du programme 169
-
 <!-- tableau id=p028-t406 pages=28 -->
-Tableau n° 5 : exécution 2025 du programme 169
+- **Titre** : Tableau n° 5 : exécution 2025 du programme 169
 
 | en CP, en M€ |  | Programme 169 |
 | --- | --- | --- |
@@ -652,9 +642,9 @@ Tableau n° 5 : exécution 2025 du programme 169
 | Économies discrétionnaires | -17,8 |  |
 | Reports de dépenses de 2025 vers 2026 | -25,3 |  |
 | Exécution 2025 |  | 1 780,4 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 <!-- p. 29 -->
 
@@ -668,19 +658,17 @@ Pour procéder au paiement de l’allocation de reconnaissance du combattant et 
 
 Le solde cumulé du programme 743 au 31 décembre 2025 est excédentaire à hauteur de 4,8 M€, soit une diminution de 1,4 M€ par rapport au solde cumulé au 31 décembre 2024.
 
-###### Tableau n° 6 : situation du CAS Pensions – Programme 743 (M€)
-
 <!-- tableau id=p029-t310 pages=29 -->
-Tableau n° 6 :  situation du CAS Pensions – Programme 743 (M€)
+- **Titre** : Tableau n° 6 :  situation du CAS Pensions – Programme 743 (M€)
 
 | Solde cumulé du CAS Pensions en M€ au titre du P743 | 31/12/2020 | 31/12/2021 | 31/12/2022 | 31/12/2023 | 31/12/2024 | 31/12/2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pension militaire d'invalidité | 5,48 | 10,59 | 12,56 | 2,91 | 3,05 | 1,19 |
 | Allocation de reconnaissance du combattant (Retraite du combattant jusqu’en 2023) | -0,80 | 4,75 | 4,98 | 3,74 | 3,14 | 3,59 |
 | Total P743 | 4,68 | 15,34 | 17,54 | 6,64 | 6,18 | 4,78 |
-<!-- /tableau -->
 
-Source : ministère des armées et des anciens combattants
+- **Source** : ministère des armées et des anciens combattants
+<!-- /tableau -->
 
 #### D - La situation de la dette viagère et des autres dispositifs sociaux
 
@@ -797,10 +785,8 @@ Dépenses fiscales Dépenses budgétaires
 
 Source : Cour des comptes
 
-###### Tableau n° 7 : principales dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
-
 <!-- tableau id=p034-t430 pages=34 -->
-Tableau n° 7 :  principales dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
+- **Titre** : Tableau n° 7 :  principales dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
 
 | Dépense fiscale | Dépense fiscale › Numéro | Dépense fiscale | Dépense fiscale › Libellé législatif | Prog. | 2025 (M€) | Nombre de ménages bénéficiaires | Création | Dernière modification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -820,18 +806,16 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES ANCIENS COMBATTANTS, DE LA M
 | Dépense fiscale | Numéro |  | Libellé législatif | Prog. | 2025 (M€) | Nombre de ménages bénéficiaires | Création | Dernière modification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 120126 |  | Exonération des pensions servies en vertu des dispositions du code des pensions militaires d’invalidité et des victimes de guerre, de la retraite du combattant, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits et de certaines prestations versées aux orphelins de guerre Finalité : aider les anciens combattants |  | 169 | 79 | 1 135 401 | 1934 | 2023 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 ### II - Les opérateurs
 
 La mise en œuvre des dispositifs de la mission Anciens combattants, mémoire et liens avec la Nation s’appuie sur les trois opérateurs de l’État, rattachés au programme 169 : l’Office national des combattants et des victimes de guerre (ONaCVG), l’Institution nationale des invalides (INI) et l’Ordre de la libération.
 
-###### Tableau n° 8 : ressources et dépenses des opérateurs (données budgétaires, en M€)
-
 <!-- tableau id=p035-t574 pages=35 -->
-Tableau n° 8 :  ressources et dépenses des opérateurs (données budgétaires, en M€)
+- **Titre** : Tableau n° 8 :  ressources et dépenses des opérateurs (données budgétaires, en M€)
 
 | 2025 | ONaCVG | INI | Ordre de la libération |
 | --- | --- | --- | --- |
@@ -839,9 +823,9 @@ Tableau n° 8 :  ressources et dépenses des opérateurs (données budgétaires,
 | Dont subvention pour charges de service public (SCSP) | 67,8 | 14,4 | 1,7 |
 | Dépenses | 219,6 | 47,6 | 2,25 |
 | Dont personnel (titre 2) | 50,1 | 30 | 1 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -854,18 +838,16 @@ L’augmentation de 3,5 M€ de la SCSP versée à l’ONaCVG est expliquée par
 
 S’agissant du schéma d’emploi de l’ONaCVG, le contrat d’objectifs et de performance (COP) 2020-2025, adopté en juillet 2020, prévoyait une réduction des effectifs de l’établissement de 114 ETPT sous plafond sur la période, pour atteindre la cible finale de 764 ETPT.
 
-###### Tableau n° 9 : trajectoire des effectifs prévue au COP 2020-2025 de l’ONaCVG pour les annuités 2023, 2024 et 2025
-
 <!-- tableau id=p036-t383 pages=36 -->
-Tableau n° 9 :  trajectoire des effectifs prévue au COP 2020-2025 de l’ONaCVG pour les annuités 2023, 2024 et 2025
+- **Titre** : Tableau n° 9 :  trajectoire des effectifs prévue au COP 2020-2025 de l’ONaCVG pour les annuités 2023, 2024 et 2025
 
 | ETPT | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | Plafond d’emplois au titre de la LFI fixé par le COP | 787 | 775 | 766 | 764 |
 | Plafond d’emplois fixé par la LFI | 778 | 775 | 779 | 779 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 Tel que constaté dans le compte financier de l’opérateur son plafond d’emplois a été exécuté à hauteur de 746 ETPT au 31 décembre 2025, soit un écart de -33 ETPT par rapport au plafond fixé en LFI (779) et -18 ETPT par rapport au plafond fixé dans le COP 2020-2025. Le responsable de programme précise que cette sous-exécution résulte d’une volonté de maitrise des dépenses globales de l’opérateur.
 
@@ -883,17 +865,15 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES ANCIENS COMBATTANTS, DE LA M
 
 La trajectoire des effectifs de l’établissement est inscrite au COP 2022-2026 de l’INI signé le 23 février 2022. Les effectifs de l’établissement sont prévus à 410 ETPT sur cette période et le plafond fixé en LFI 2025 s’établit à 410 ETPT, en conformité avec le plafond d’emploi des effectifs inscrit dans le COP 2022-2026.
 
-###### Tableau n° 10 : trajectoire des effectifs inscrits au COP 2022-2026 de l’INI
-
 <!-- tableau id=p037-t232 pages=37 -->
-Tableau n° 10 : trajectoire des effectifs inscrits au COP 2022-2026 de l’INI
+- **Titre** : Tableau n° 10 : trajectoire des effectifs inscrits au COP 2022-2026 de l’INI
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Effectifs à temps plein sous plafond | 410 | 410 | 410 | 410 | 410 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 Les prévisions d’effectifs de l’INI au 31 décembre 2025 s’élèvent à 365,4 ETPT sous plafond, soit 44,6 ETPT de moins par rapport au plafond d’emplois de la LFI 2025. Comme en 2023 et 2024, cet écart s’explique par les difficultés récurrentes rencontrées par l’établissement pour le recrutement des personnels paramédicaux (personnel aide-soignant et infirmier).
 

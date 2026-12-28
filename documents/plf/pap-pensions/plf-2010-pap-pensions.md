@@ -35,7 +35,6 @@ errata: []
 # PENSIONS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -153,10 +152,8 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 
 ### OBJECTIF : Maîtriser le coût de la gestion des pensions civiles et militaires de retraite (PCMR)
 
-### Indicateur 741-1.1 : Coût unitaire d’une primo-liquidation
-
 <!-- tableau id=p009-t226 pages=9 -->
-Indicateur 741-1.1 : Coût unitaire d’une primo-liquidation
+- **Titre** : Indicateur 741-1.1 : Coût unitaire d’une primo-liquidation
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 741) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -165,10 +162,8 @@ Indicateur 741-1.1 : Coût unitaire d’une primo-liquidation
 
 ### OBJECTIF : Maîtriser le besoin de financement du programme
 
-### Indicateur 741-2.1 : Âge moyen à la date de radiation des cadres
-
 <!-- tableau id=p009-t347 pages=9 -->
-Indicateur 741-2.1 : Âge moyen à la date de radiation des cadres
+- **Titre** : Indicateur 741-2.1 : Âge moyen à la date de radiation des cadres
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 741) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -176,10 +171,8 @@ Indicateur 741-2.1 : Âge moyen à la date de radiation des cadres
 | Personnels militaires | Âge | 46,07 |
 <!-- /tableau -->
 
-### Indicateur 741-2.2 : Durée moyenne de cotisation
-
 <!-- tableau id=p009-t437 pages=9 -->
-Indicateur 741-2.2 : Durée moyenne de cotisation
+- **Titre** : Indicateur 741-2.2 : Durée moyenne de cotisation
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 741) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -537,10 +530,8 @@ PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALI
 
 En raison des règles édictées par l’article 20-I de la loi organique relative aux lois de finances (LOLF), les coûts des personnels assurant les fonctions du régime de retraite (contrôles, liquidations, concessions, paiements) ne sont pas inscrits au programme de dépenses du compte d’affectation spéciale mais en dépenses du budget général, précisément au sein de l’action « Gestion des pensions » du programme n° 156 « Gestion fiscale et financière de l’État et du secteur public local » de la mission « Gestion des finances publiques et des ressources humaines » ; l’objectif de qualité du service rendu a donc été associé au programme en question.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p022-t540 pages=22 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -561,10 +552,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t254 pages=23 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -574,10 +563,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 46 681 500 000 | 500 000 | 46 682 000 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t429 pages=23 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -592,10 +579,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t255 pages=24 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -605,10 +590,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 45 681 100 000 | 500 000 | 45 681 600 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t429 pages=24 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -621,10 +604,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 25 -->
 <!-- entete-page: PLF 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 25 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p025-t237 pages=25 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -640,10 +621,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p026-t236 pages=26 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -922,7 +901,7 @@ Source des données : Service des retraites de l’État.
 ### INDICATEUR 2.3 : Part des agents concernés par la décote et par la surcote
 
 <!-- tableau id=p034-t148 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -949,7 +928,7 @@ La prévision actualisée au titre de 2009 tient compte de la révision à la ba
 ### INDICATEUR 3.1 : Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution
 
 <!-- tableau id=p034-t628 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -968,10 +947,8 @@ Sources des données : Direction du budget / Service des retraites de l’État 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t221 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +1028,8 @@ La dépense pour 2010 est estimée à 141 millions € soit une augmentation de 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2010 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 37 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t173 pages=37 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1070,7 +1045,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -1078,10 +1053,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p038-t207 pages=38 -->
-ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1093,10 +1066,8 @@ ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et m
 
 Les dépenses inscrites sous cette action s’imputent en quasi-totalité sur le titre 2. Leur justification est développée plus haut. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p038-t438 pages=38 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1121,10 +1092,8 @@ Les dépenses inscrites sous cette action s’imputent en quasi-totalité sur le
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p039-t197 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1211,10 +1180,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p043-t254 pages=43 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1226,10 +1193,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 | Total |  | 1 801 907 589 | 8 878 340 | 1 810 785 929 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t438 pages=43 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1211,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t255 pages=44 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1261,10 +1224,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 | Total |  | 1 782 729 000 | 8 747 000 | 1 791 476 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t438 pages=44 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1279,10 +1240,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- p. 45 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 742 Ouvriers des établissements industriels de l’État 45 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p045-t237 pages=45 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1298,10 +1257,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p046-t236 pages=46 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1432,7 +1389,7 @@ Les dépenses de pensions sont ainsi appelées à croître plus rapidement que l
 ### INDICATEUR 1.1 : Âge moyen à la radiation des cadres
 
 <!-- tableau id=p050-t420 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1446,7 +1403,7 @@ L’indicateur est calculé à partir des départs à la retraite pour anciennet
 ### INDICATEUR 1.2 : Durée moyenne de cotisation
 
 <!-- tableau id=p050-t593 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1467,7 +1424,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 ### INDICATEUR 2.1 : Coût du contrôle d’une liquidation
 
 <!-- tableau id=p051-t203 pages=51 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1487,7 +1444,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 ### INDICATEUR 2.2 : Rapport entre la rémunération versée par l’État et le montant des prestations servies
 
 <!-- tableau id=p051-t470 pages=51 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,7 +1469,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 ### INDICATEUR 3.1 : Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p052-t223 pages=52 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1530,10 +1487,8 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p053-t221 pages=53 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1602,10 +1557,8 @@ Les comptes prévisionnels pour 2010 des deux régimes, le Fonds spécial des pe
 <!-- p. 55 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 55 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t173 pages=55 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1621,7 +1574,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1629,10 +1582,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prestations vieillesse et invalidité
-
 <!-- tableau id=p056-t204 pages=56 -->
-ACTION n° 01 : Prestations vieillesse et invalidité
+- **Titre** : ACTION n° 01 : Prestations vieillesse et invalidité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1644,10 +1595,8 @@ ACTION n° 01 : Prestations vieillesse et invalidité
 
 Les dépenses inscrites sous cette action s’imputent en totalité sur le titre 2. Leur justification est développée plus haut.
 
-### ACTION n° 02 : Cessations anticipées d’activité
-
 <!-- tableau id=p056-t449 pages=56 -->
-ACTION n° 02 : Cessations anticipées d’activité
+- **Titre** : ACTION n° 02 : Cessations anticipées d’activité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1662,10 +1611,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- p. 57 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 57 -->
 
-### ACTION n° 03 : Autres dépenses spécifiques
-
 <!-- tableau id=p057-t173 pages=57 -->
-ACTION n° 03 : Autres dépenses spécifiques
+- **Titre** : ACTION n° 03 : Autres dépenses spécifiques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1674,10 +1621,8 @@ ACTION n° 03 : Autres dépenses spécifiques
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t312 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1686,10 +1631,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Cette action regroupe les prestations diverses et les allocations supplémentaires au titre de la vieillesse et de l’invalidité, telles les transferts de cotisations réalisés avec le régime général d’assurance vieillesse (CNAVTS) et le régime complémentaire des agents non titulaires des collectivités publiques (IRCANTEC), au titre des titulaires sans droit, les charges financières, ainsi que les charges techniques correspondant aux pertes sur créances irrécouvrables et aux excédents de cotisation sur validations.
 
-### ACTION n° 04 : Gestion du régime
-
 <!-- tableau id=p057-t531 pages=57 -->
-ACTION n° 04 : Gestion du régime
+- **Titre** : ACTION n° 04 : Gestion du régime
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1699,10 +1642,8 @@ ACTION n° 04 : Gestion du régime
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t670 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1714,10 +1655,8 @@ Les crédits demandés au titre de cette action correspondent aux dépenses dév
 <!-- p. 58 -->
 <!-- entete-page: 58 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-### ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
-
 <!-- tableau id=p058-t180 pages=58 -->
-ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
+- **Titre** : ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1729,10 +1668,8 @@ ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établisseme
 
 Les dépenses inscrites sous cette action s’imputent en quasi-totalité sur le titre 2. Leur justification est développée plus haut. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t410 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1763,10 +1700,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t254 pages=62 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1780,10 +1715,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 | Total |  | 15 100 000 | 2 616 107 600 | 2 631 207 600 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t479 pages=62 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1802,10 +1735,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1819,10 +1750,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 | Total |  | 14 400 000 | 2 645 857 613 | 2 660 257 613 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t480 pages=63 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1839,10 +1768,8 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- p. 64 -->
 <!-- entete-page: 64 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p064-t237 pages=64 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1858,10 +1785,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p065-t236 pages=65 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2084,10 +2009,8 @@ Le financement de ces deux catégories de pensions s’effectue à partir de cr�
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p072-t221 pages=72 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2120,10 +2043,8 @@ C’est au programme du budget général que se trouve développée la justifica
 <!-- p. 73 -->
 <!-- entete-page: PLF 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p073-t173 pages=73 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2139,7 +2060,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2147,10 +2068,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Reconnaissance de la Nation
-
 <!-- tableau id=p074-t207 pages=74 -->
-ACTION n° 01 : Reconnaissance de la Nation
+- **Titre** : ACTION n° 01 : Reconnaissance de la Nation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2160,10 +2079,8 @@ ACTION n° 01 : Reconnaissance de la Nation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t343 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2176,10 +2093,8 @@ En ce qui concerne les traitements de la Légion d’Honneur et de la Médaille 
 
 Les crédits du budget général alimentent les recettes inscrites en regard de la présente action, sous la section de compte « Pensions militaires d’invalidité et des victimes de guerre et autres pensions ». La justification des crédits de la présente action est développée dans les deux programmes susmentionnés.
 
-### ACTION n° 02 : Réparation
-
 <!-- tableau id=p074-t603 pages=74 -->
-ACTION n° 02 : Réparation
+- **Titre** : ACTION n° 02 : Réparation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2189,10 +2104,8 @@ ACTION n° 02 : Réparation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t738 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2206,10 +2119,8 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 
 C’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
-### ACTION n° 03 : Pensions d’Alsace-Lorraine
-
 <!-- tableau id=p075-t279 pages=75 -->
-ACTION n° 03 : Pensions d’Alsace-Lorraine
+- **Titre** : ACTION n° 03 : Pensions d’Alsace-Lorraine
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2221,10 +2132,8 @@ ACTION n° 03 : Pensions d’Alsace-Lorraine
 
 Les dépenses inscrites sous cette action s’imputent en totalité sur le titre 2. Leur justification est développée plus haut.
 
-### ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
-
 <!-- tableau id=p075-t486 pages=75 -->
-ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
+- **Titre** : ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2234,10 +2143,8 @@ ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t622 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2251,10 +2158,8 @@ C’est au programme du budget général que se trouve développée la justifica
 <!-- p. 76 -->
 <!-- entete-page: 76 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-### ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
-
 <!-- tableau id=p076-t190 pages=76 -->
-ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
+- **Titre** : ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2264,10 +2169,8 @@ ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t325 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2278,10 +2181,8 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 
 C’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
-### ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
-
 <!-- tableau id=p076-t536 pages=76 -->
-ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
+- **Titre** : ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2291,10 +2192,8 @@ ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense p
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t672 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2308,10 +2207,8 @@ C’est au programme du budget général que se trouve développée la justifica
 <!-- p. 77 -->
 <!-- entete-page: PLF 2010 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 77 -->
 
-### ACTION n° 07 : Pensions de l’ORTF
-
 <!-- tableau id=p077-t164 pages=77 -->
-ACTION n° 07 : Pensions de l’ORTF
+- **Titre** : ACTION n° 07 : Pensions de l’ORTF
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2321,10 +2218,8 @@ ACTION n° 07 : Pensions de l’ORTF
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t299 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

@@ -268,7 +268,7 @@ Ce cadre plus souple et plus simple a permis de rendre le PIA 4 opérationnel d�
 ##### Indicateur 1.1 : Contribution de France 2030 à l'effort de R&D national
 
 <!-- tableau id=p010-t353 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,7 +303,7 @@ Dans leur conception, France 2030 et les investissements d’avenir visent à fi
 ##### Indicateur 2.1 : Coûts de gestion de France 2030
 
 <!-- tableau id=p011-t178 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -561,7 +561,7 @@ Aucune évolution de la maquette n’est à signaler.
 #### 1.1 – Part de la population étudiante et enseignante impliquée dans des projets financés par le PIA
 
 <!-- tableau id=p019-t373 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +599,7 @@ Toutefois, il convient de noter que la population concernée a vocation à augme
 #### 2.1 – Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden
 
 <!-- tableau id=p020-t283 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -631,7 +631,7 @@ S’agissant de l’indicateur 2.1.2, de la même manière, la tendance est cell
 #### 2.2 – Evolution de la part de la production scientifique issue des IDEX et ISITE
 
 <!-- tableau id=p021-t170 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -657,7 +657,7 @@ L’indicateur 2.2. pour la production de la recherche connaît les mêmes enjeu
 #### 3.1 – Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p021-t572 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,10 +681,8 @@ Les cibles présentées correspondent au cofinancement des EQUIPEX des 3 PIA rap
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t263 pages=22 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -704,10 +702,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p022-t505 pages=22 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -730,10 +726,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 23 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien des progrès de l'enseignement et de la recherche Programme n° 421 23 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p023-t226 pages=23 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -747,10 +741,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 |  |  | 251 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p023-t479 pages=23 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -769,10 +761,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p024-t258 pages=24 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -793,20 +783,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p025-t303 pages=25 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | 1 550 000 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | 0 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 0 | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 245 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2022 | 1 305 000 000 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p025-t416 pages=25 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2023 |  | CP 2024 |  | CP 2025 |  | CP au-delà de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,10 +804,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 Totaux 244 000 000 267 000 000 251 000 000 543 000 000
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p025-t646 pages=25 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -840,10 +824,8 @@ Les échéanciers de paiement sont revus à la lumière des mouvements qui ont d
 
 ### Justification par action
 
-#### ACTION 01 – Nouveaux cursus à l'université
-
 <!-- tableau id=p027-t213 pages=27 -->
-ACTION 01 – Nouveaux cursus à l'université
+- **Titre** : ACTION 01 – Nouveaux cursus à l'université
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -866,10 +848,8 @@ Les CP demandés pour 2023 s’élèvent à 25 M€, conformément à la trajec
 <!-- p. 28 -->
 <!-- entete-page: 28 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t156 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -878,10 +858,8 @@ Les CP demandés pour 2023 s’élèvent à 25 M€, conformément à la trajec
 | Total |  | 25 000 000 |
 <!-- /tableau -->
 
-#### ACTION 02 – Programmes prioritaires de recherche
-
 <!-- tableau id=p028-t314 pages=28 -->
-ACTION 02 – Programmes prioritaires de recherche
+- **Titre** : ACTION 02 – Programmes prioritaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -947,10 +925,8 @@ Au total, 70 % de l’enveloppe a été à ce jour engagée sur cette action. L
 <!-- p. 30 -->
 <!-- entete-page: 30 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t177 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -959,10 +935,8 @@ Au total, 70 % de l’enveloppe a été à ce jour engagée sur cette action. L
 | Total |  | 27 000 000 |
 <!-- /tableau -->
 
-#### ACTION 03 – Équipements structurants de recherche
-
 <!-- tableau id=p030-t344 pages=30 -->
-ACTION 03 – Équipements structurants de recherche
+- **Titre** : ACTION 03 – Équipements structurants de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -987,10 +961,8 @@ Enfin, il finance également le projet de coacquisition avec EuroHPC d’un supe
 
 Au 30 juin 2021, tous les projets de cette action sont engagés et en cours de mise en œuvre. Les CP proposés pour 2023 s’élèvent à 67 M€ pour couvrir les besoins de décaissements des bénéficiaires.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t345 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -999,10 +971,8 @@ Au 30 juin 2021, tous les projets de cette action sont engagés et en cours de m
 | Total |  | 67 000 000 |
 <!-- /tableau -->
 
-#### ACTION 04 – Soutien des grandes universités de recherche
-
 <!-- tableau id=p031-t492 pages=31 -->
-ACTION 04 – Soutien des grandes universités de recherche
+- **Titre** : ACTION 04 – Soutien des grandes universités de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1023,10 +993,8 @@ Elle apporte également un soutien à l’initiative européenne « Université
 
 Les CP demandés pour 2023 s’élèvent à 90 M€ conformément à la trajectoire prévue en dotations décennales.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t242 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1035,10 +1003,8 @@ Les CP demandés pour 2023 s’élèvent à 90 M€ conformément à la traject
 | Total |  | 90 000 000 |
 <!-- /tableau -->
 
-#### ACTION 05 – Constitution d'écoles universitaires de recherche
-
 <!-- tableau id=p032-t385 pages=32 -->
-ACTION 05 – Constitution d'écoles universitaires de recherche
+- **Titre** : ACTION 05 – Constitution d'écoles universitaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1056,10 +1022,8 @@ L’année 2021 a été une année d’expansion et de diversification du dispos
 
 Les CP demandés pour 2023 s’élèvent à 15 M€ en dotations décennales.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t739 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1071,10 +1035,8 @@ Les CP demandés pour 2023 s’élèvent à 15 M€ en dotations décennales.
 <!-- p. 33 -->
 <!-- entete-page: PLF 2023 Soutien des progrès de l'enseignement et de la recherche Justification au premier euro Programme n° 421 33 -->
 
-#### ACTION 06 – Créations expérimentales de sociétés universitaires et scientifiques
-
 <!-- tableau id=p033-t161 pages=33 -->
-ACTION 06 – Créations expérimentales de sociétés universitaires et scientifiques
+- **Titre** : ACTION 06 – Créations expérimentales de sociétés universitaires et scientifiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1090,10 +1052,8 @@ Cette action avait notamment vocation à soutenir un nombre limité de projets d
 
 Les redéploiements initiés sur cette action depuis 2020 seront finalisés en fin d’année 2022 pour atteindre une dotation s’élevant à 10 M€ afin d’assurer le financement des 2 projets validés en comité d’engagement en 2021 (« Villa Créative » porté par le CNRS et « Idylle »).
 
-#### ACTION 07 – Territoires d'innovation pédagogique
-
 <!-- tableau id=p033-t476 pages=33 -->
-ACTION 07 – Territoires d'innovation pédagogique
+- **Titre** : ACTION 07 – Territoires d'innovation pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1155,10 +1115,8 @@ Tous les appels à projets et procédures prévus pour cette action sont à pré
 
 Les CP demandés pour 2023 s’élèvent à 20 M€, dont 10 M€ de dotations décennales.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t470 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1172,10 +1130,8 @@ Les CP demandés pour 2023 s’élèvent à 20 M€, dont 10 M€ de dotations
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p036-t208 pages=36 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1192,10 +1148,8 @@ Cette section fait uniquement apparaître les dotations en subventions et en dot
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p036-t508 pages=36 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1263,7 +1217,7 @@ Aucune évolution de la maquette n’est à signaler.
 #### 1.1 – Evolution du nombre d'essais cliniques réalisés par les écosystèmes de santé soutenus par le PIA
 
 <!-- tableau id=p039-t336 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1294,7 +1248,7 @@ A titre d’illustration, pour les IHU A et B ainsi que les projets en cours des
 #### 1.2 – Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres et à accompagner les start-ups
 
 <!-- tableau id=p040-t188 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,7 +1292,7 @@ Au 31 décembre 2021, 575 start-ups avaient été créées depuis la création d
 #### 2.1 – Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- tableau id=p041-t251 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1366,10 +1320,8 @@ Les prévisions de retours financiers transmis par l’opérateur , fondées sur
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p042-t263 pages=42 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1387,10 +1339,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p042-t484 pages=42 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1411,10 +1361,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 43 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Valorisation de la recherche Programme n° 422 43 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p043-t226 pages=43 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1434,10 +1382,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 |  |  | 103 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p043-t534 pages=43 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1462,10 +1408,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p044-t258 pages=44 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1484,20 +1428,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p045-t272 pages=45 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | 1 264 675 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | 0 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 0 | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 846 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2022 | 418 675 000 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p045-t385 pages=45 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2023 |  | CP 2024 |  | CP 2025 |  | CP au-delà de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1509,10 +1449,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 Totaux 33 000 000 243 000 000 103 000 000 39 675 000
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p045-t618 pages=45 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -1528,10 +1466,8 @@ Les échéanciers de paiement sont revus à la lumière des mouvements qui ont d
 
 ### Justification par action
 
-#### ACTION 01 – Intégration des SATT, incubateurs et accélérateurs
-
 <!-- tableau id=p046-t213 pages=46 -->
-ACTION 01 – Intégration des SATT, incubateurs et accélérateurs
+- **Titre** : ACTION 01 – Intégration des SATT, incubateurs et accélérateurs
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1552,10 +1488,8 @@ Aucun CP n’est proposé pour cette action en 2023.
 <!-- p. 47 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Valorisation de la recherche Programme n° 422 47 -->
 
-#### ACTION 02 – Fonds national post-maturation "Frontier venture"
-
 <!-- tableau id=p047-t161 pages=47 -->
-ACTION 02 – Fonds national post-maturation "Frontier venture"
+- **Titre** : ACTION 02 – Fonds national post-maturation "Frontier venture"
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1586,10 +1520,8 @@ Il n’est pas prévu d’ouvrir de CP en 2023 sur cette action.
 <!-- p. 48 -->
 <!-- entete-page: 48 Valorisation de la recherche Programme n° 422 Justification au premier euro PLF 2023 -->
 
-#### ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
-
 <!-- tableau id=p048-t161 pages=48 -->
-ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
+- **Titre** : ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1653,10 +1585,8 @@ Ce volet de l’action vise à terminer la construction du réacteur Jules Horow
 
 Le dernier versement à l’ANR dans le cadre de cette action s’est élevé à 84 M€ en 2022 conformément à la trajectoire définie pour la mise en œuvre du projet. Aucun CP n’est proposé en 2023 sur ce volet.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t256 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1670,10 +1600,8 @@ Le dernier versement à l’ANR dans le cadre de cette action s’est élevé à
 | Total |  | 20 000 000 |
 <!-- /tableau -->
 
-#### ACTION 04 – Nouveaux écosystèmes d'innovation
-
 <!-- tableau id=p050-t495 pages=50 -->
-ACTION 04 – Nouveaux écosystèmes d'innovation
+- **Titre** : ACTION 04 – Nouveaux écosystèmes d'innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1702,10 +1630,8 @@ Au 30 juin 2022, 23,25 M€ avaient été engagés et 15,6 M€ décaissés su
 
 Il n’est pas prévu de verser de CP en 2023 au titre de cette action.
 
-#### ACTION 05 – Accélération du développement des écosystèmes d'innovation performants
-
 <!-- tableau id=p051-t485 pages=51 -->
-ACTION 05 – Accélération du développement des écosystèmes d'innovation performants
+- **Titre** : ACTION 05 – Accélération du développement des écosystèmes d'innovation performants
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1736,10 +1662,8 @@ Un avenant n° 1 du 27 juillet 2020 à la convention permet (i) d’élargir le
 
 Au 30 juin 2022, l’action était engagée à 95 %. Un montant de 5 M€ est demandé sur 2023 en subventions.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t622 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1756,10 +1680,8 @@ Au 30 juin 2022, l’action était engagée à 95 %. Un montant de 5 M€ est 
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p053-t208 pages=53 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1778,10 +1700,8 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p053-t566 pages=53 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1849,7 +1769,7 @@ En 2022, la majorité des dispositifs au sein des actions est programmée et tou
 #### 1.1 – Qualité du soutien à l'innovation
 
 <!-- tableau id=p057-t308 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1877,7 +1797,7 @@ En 2021, le PIA a financé 101 projets, pour une aide totale octroyée cumulée 
 #### 1.2 – Investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p057-t730 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1908,7 +1828,7 @@ D’après les dernières données disponibles (S2 2022), le capital-innovation
 #### 2.1 – Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- tableau id=p058-t552 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,10 +1856,8 @@ A partir de 2023, la majorité des dispositifs aura été clôturée si bien que
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p059-t263 pages=59 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1957,10 +1875,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p059-t484 pages=59 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1981,10 +1897,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 60 -->
 <!-- entete-page: 60 Accélération de la modernisation des entreprises Programme n° 423 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p060-t226 pages=60 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2006,10 +1920,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 |  |  | 152 150 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p060-t554 pages=60 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2037,10 +1949,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p061-t258 pages=61 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2063,10 +1973,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p062-t274 pages=62 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -2082,10 +1990,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux |  | 92 500 000 | 204 700 000 | 151 300 000 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p062-t615 pages=62 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -2101,10 +2007,8 @@ Les échéanciers de paiement sont revus à la lumière des mouvements qui ont d
 
 ### Justification par action
 
-#### ACTION 01 – Soutien à l'innovation collaborative
-
 <!-- tableau id=p063-t213 pages=63 -->
-ACTION 01 – Soutien à l'innovation collaborative
+- **Titre** : ACTION 01 – Soutien à l'innovation collaborative
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2122,10 +2026,8 @@ Tous les appels à projets sont à présent clôturés et les projets sélection
 
 Au 30 juin 2022, la totalité de cette enveloppe a été engagée auprès de lauréats et de bénéficiaires, 40  % a été décaissé. Les CP demandés pour 2023 s’élèvent à 42,5 M€ (21,25 M€ en subventions et 21,25 M€ en avances remboursables) et ont vocation à couvrir la poursuite des décaissements des projets .
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t675 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2139,10 +2041,8 @@ Au 30 juin 2022, la totalité de cette enveloppe a été engagée auprès de lau
 <!-- p. 64 -->
 <!-- entete-page: 64 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLF 2023 -->
 
-#### ACTION 02 – Accompagnement et transformation des filières
-
 <!-- tableau id=p064-t178 pages=64 -->
-ACTION 02 – Accompagnement et transformation des filières
+- **Titre** : ACTION 02 – Accompagnement et transformation des filières
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2179,10 +2079,8 @@ Au 30 juin 2022, l’action était engagée à 85 % sur son volet subventionnel
 
 Enfin, cette action comprend également une partie en fonds propres à hauteur de 715,527 M€ après redéploiements. Ces fonds propres initialement rattachés au fonds SPI-Société de projets industriels créé par la convention du 27 novembre 2014 entre l’État et Bpifrance relative à l’action « Projets industriels d’avenir » (PIAVE) seront mobilisés dans le cadre du SPI 2, faisant l’objet d’une nouvelle convention en date du 31 mars 2022 entre l’État, l’EPIC Bpifrance et la société par actions simplifiée Bpifrance Investissement relative au plan France 2030 (action «  Accélération de la croissance (fonds propres) » - volet « Société de projets industriels 2 »). Le Fonds est également abondé par France 2030 pour atteindre un volume total d’1 Md€. Une première souscription a été effectuée 2022. Les CP proposés pour 2023 portent uniquement sur le volet fonds propres à hauteur de 50 M€ pour compléter le lancement rapide du fonds.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t382 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2193,10 +2091,8 @@ Enfin, cette action comprend également une partie en fonds propres à hauteur d
 | Total |  | 50 000 000 |
 <!-- /tableau -->
 
-#### ACTION 03 – Industrie du futur
-
 <!-- tableau id=p065-t578 pages=65 -->
-ACTION 03 – Industrie du futur
+- **Titre** : ACTION 03 – Industrie du futur
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2211,10 +2107,8 @@ En outre, les crédits du volet « Industrie du futur », initialement doté 
 <!-- p. 66 -->
 <!-- entete-page: 66 Accélération de la modernisation des entreprises Programme n° 423 Justification au premier euro PLF 2023 -->
 
-#### ACTION 04 – Adaptation et qualification de la main d'oeuvre
-
 <!-- tableau id=p066-t188 pages=66 -->
-ACTION 04 – Adaptation et qualification de la main d'oeuvre
+- **Titre** : ACTION 04 – Adaptation et qualification de la main d'oeuvre
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2245,10 +2139,8 @@ Les CP ont d’ores et déjà été entièrement versés pour ce volet.
 <!-- p. 67 -->
 <!-- entete-page: PLF 2023 Accélération de la modernisation des entreprises Justification au premier euro Programme n° 423 67 -->
 
-#### ACTION 05 – Concours d'innovation
-
 <!-- tableau id=p067-t161 pages=67 -->
-ACTION 05 – Concours d'innovation
+- **Titre** : ACTION 05 – Concours d'innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2264,10 +2156,8 @@ L’action a vocation à accompagner des startups et PME dans leurs projets d’
 
 Le concours national finance des projets allant jusqu’à 2 M€ d’aide. Au total, 7 sessions ont été organisées depuis début 2018, avec une priorisation thématique pour chaque session. Au 30 juin 2022, l’action avait été engagée auprès de bénéficiaires à 95 % et décaissée à plus de 65 %. L’intégralité des CP a d’ores et déjà été versée à l’opérateur pour la mise en œuvre de cette action. Les projets des vagues 8 et 9 au titre de l’année 2022 sont financés dans le cadre de l’action 02 du P425.
 
-#### ACTION 06 – Fonds national d'amorçage n° 2
-
 <!-- tableau id=p067-t616 pages=67 -->
-ACTION 06 – Fonds national d'amorçage n° 2
+- **Titre** : ACTION 06 – Fonds national d'amorçage n° 2
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2286,10 +2176,8 @@ Au 31 décembre 2021, le FNA 2 a souscrit 228 M€ dans 12 fonds, dont 5 en 202
 
 Tous les CP ont été versés sur cette action.
 
-#### ACTION 07 – Fonds à l'internationalisation des PME
-
 <!-- tableau id=p068-t320 pages=68 -->
-ACTION 07 – Fonds à l'internationalisation des PME
+- **Titre** : ACTION 07 – Fonds à l'internationalisation des PME
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2301,10 +2189,8 @@ L’action « Fonds à l’internationalisation des PME » était dotée initi
 
 Pour la mise en œuvre de cette action, il a été créé le Fonds pour la croissance par l’internationalisation, encadré par la convention du 29 novembre 2017 entre l’État et la Caisse des dépôts et consignations, destiné à accompagner les prises de position stratégiques des PME et ETI françaises à l’étranger, qui souhaitent passer par  des acquisitions ciblées permettant soit d’acquérir une technologie spécifique, soit étendre une aire commerciale. Pour cela, une première tranche de 100 M€ avait été souscrite en 2018 et les CP versés à l’opérateur. Néanmoins, aucun projet n’était parvenu jusqu’au stade du comité d’engagement, dans un contexte de marché des opérations transfrontalières très ralenti par la crise sanitaire et ce pour une durée indéterminée. Constatant cette situation, il a été mis fin de manière anticipée au Fonds. L’intégralité des crédits disponibles a été redéployée en 2020 et en 2021.
 
-#### ACTION 08 – Fonds de fonds "Multicap Croissance" n° 2
-
 <!-- tableau id=p068-t601 pages=68 -->
-ACTION 08 – Fonds de fonds "Multicap Croissance" n° 2
+- **Titre** : ACTION 08 – Fonds de fonds "Multicap Croissance" n° 2
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2327,10 +2213,8 @@ Au 31 décembre 2021, le MC3 a souscrit 515 M€ dans 19 fonds. Il est engagé 
 
 Aucun CP n’est à prévoir pour les années 2023 et suivantes.
 
-#### ACTION 09 – Grands défis
-
 <!-- tableau id=p069-t381 pages=69 -->
-ACTION 09 – Grands défis
+- **Titre** : ACTION 09 – Grands défis
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2424,7 +2308,7 @@ Dans la mesure où l’élaboration de ces nouveaux indicateurs a été menée e
 #### 1.1 – Mobiliser la recherche sur les innovations
 
 <!-- tableau id=p074-t502 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2449,7 +2333,7 @@ Au regard de l’avancée des travaux de la filière, aucune cible pertinente n�
 #### 1.2 – Préparer les métiers de demain
 
 <!-- tableau id=p075-t170 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2471,7 +2355,7 @@ Au regard des premiers résultats obtenus lors de la première vague de l’appe
 #### 2.1 – Transfert de technologies dans les filières d'avenir
 
 <!-- tableau id=p075-t529 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2498,7 +2382,7 @@ L’objectif de cet indicateur est de pouvoir mesurer l’efficience des finance
 #### 3.1 – Taux de réussite commerciale des projets soutenus
 
 <!-- tableau id=p076-t243 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2538,7 +2422,7 @@ De la même manière, le deuxième sous-indicateur est un taux de réussite. L�
 #### 4.1 – Création de nouveaux sites industriels
 
 <!-- tableau id=p077-t238 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2560,10 +2444,8 @@ Un objectif général de 100 nouveaux sites par an dont au moins 30 % financés
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p078-t263 pages=78 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2583,10 +2465,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p078-t505 pages=78 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2609,10 +2489,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 79 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Financement des investissements stratégiques Programme n° 424 79 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p079-t226 pages=79 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2630,10 +2508,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 |  |  | 6 430 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p079-t517 pages=79 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2660,10 +2536,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p080-t258 pages=80 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2683,20 +2557,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p081-t283 pages=81 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | 9 000 000 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | 0 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 29 998 300 000 | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 4 078 300 000 | Évaluation des engagements non couverts par des paiements au 31/12/2022 | 34 920 000 000 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p081-t396 pages=81 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2023 |  | CP 2024 |  | CP 2025 |  | CP au-delà de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2708,10 +2578,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 Totaux 3 485 000 000 4 960 000 000 6 430 000 000 20 045 000 000
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p081-t629 pages=81 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -2725,10 +2593,8 @@ Les autorisations d’engagement correspondant à l’ensemble de France ont ét
 
 ### Justification par action
 
-#### ACTION 01 – Programmes et équipements prioritaires de recherche
-
 <!-- tableau id=p082-t213 pages=82 -->
-ACTION 01 – Programmes et équipements prioritaires de recherche
+- **Titre** : ACTION 01 – Programmes et équipements prioritaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2759,10 +2625,8 @@ Un montant de 200 M€ de CP est demandé pour 2023.
 <!-- p. 83 -->
 <!-- entete-page: PLF 2023 Financement des investissements stratégiques Justification au premier euro Programme n° 424 83 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p083-t156 pages=83 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2771,10 +2635,8 @@ Un montant de 200 M€ de CP est demandé pour 2023.
 | Total |  | 200 000 000 |
 <!-- /tableau -->
 
-#### ACTION 02 – Maturation de technologies, R&D, valorisation de la recherche
-
 <!-- tableau id=p083-t314 pages=83 -->
-ACTION 02 – Maturation de technologies, R&D, valorisation de la recherche
+- **Titre** : ACTION 02 – Maturation de technologies, R&D, valorisation de la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2809,10 +2671,8 @@ Les projets sont en cours d’instruction.
 
 Pour 2023, 160 M€ de CP sont demandés au titre de cette action.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p084-t273 pages=84 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2822,10 +2682,8 @@ Pour 2023, 160 M€ de CP sont demandés au titre de cette action.
 | Total |  | 160 000 000 |
 <!-- /tableau -->
 
-#### ACTION 03 – Démonstration en conditions réelles, amorçage et premières commerciales
-
 <!-- tableau id=p084-t444 pages=84 -->
-ACTION 03 – Démonstration en conditions réelles, amorçage et premières commerciales
+- **Titre** : ACTION 03 – Démonstration en conditions réelles, amorçage et premières commerciales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2860,10 +2718,8 @@ Les CP proposés pour 2023 à hauteur de 650 M€ sont répartis au prorata de 
 
 Depuis 2021, ce sont 41 dispositifs (appels à projets/appels à manifestation d’intérêt) au total qui ont été lancés et ont donné lieu à sélection de projets. Un grand nombre est encore ouvert et/ou en cours de sélection. Au 1 er septembre 2022, 1,3 Md€ a d’ores et déjà été formellement engagé auprès de bénéficiaires et de lauréats.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p085-t396 pages=85 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2873,10 +2729,8 @@ Depuis 2021, ce sont 41 dispositifs (appels à projets/appels à manifestation d
 | Total |  | 650 000 000 |
 <!-- /tableau -->
 
-#### ACTION 04 – Soutien au déploiement
-
 <!-- tableau id=p085-t556 pages=85 -->
-ACTION 04 – Soutien au déploiement
+- **Titre** : ACTION 04 – Soutien au déploiement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2901,10 +2755,8 @@ Les CP proposés pour 2023 à hauteur de 625 M€ sont répartis au prorata de 
 
 Depuis 2021, ce sont 18 dispositifs (appels à projets/appels à manifestation d’intérêt) au total qui ont été lancés et ont donné lieu à sélection de projets. Un grand nombre est encore ouvert et/ou en cours de sélection. Au 1 er septembre 2022, 900 M€ ont d’ores et déjà été formellement engagés auprès de bénéficiaires et de lauréats.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p086-t522 pages=86 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2913,10 +2765,8 @@ Depuis 2021, ce sont 18 dispositifs (appels à projets/appels à manifestation d
 | Total |  |  | 625 000 000 |
 <!-- /tableau -->
 
-#### ACTION 05 – Accélération de la croissance (fonds propres)
-
 <!-- tableau id=p086-t679 pages=86 -->
-ACTION 05 – Accélération de la croissance (fonds propres)
+- **Titre** : ACTION 05 – Accélération de la croissance (fonds propres)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2941,10 +2791,8 @@ Enfin, d’autres instruments sont en cours d’élaboration, notamment pour suc
 
 Les fonds propres sont souscrits par tranche et transitent par le compte d’affectation spéciale « participations financières de l’État ». 450 M€ de CP sont demandés pour 2023.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p087-t448 pages=87 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2953,10 +2801,8 @@ Les fonds propres sont souscrits par tranche et transitent par le compte d’aff
 | Total |  | 450 000 000 |
 <!-- /tableau -->
 
-#### ACTION 06 – Industrialisation et déploiement
-
 <!-- tableau id=p087-t605 pages=87 -->
-ACTION 06 – Industrialisation et déploiement
+- **Titre** : ACTION 06 – Industrialisation et déploiement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2975,10 +2821,8 @@ Au regard de la programmation définie à ce jour, l’enveloppe disponible a é
 
 A ce jour, une dizaine de dispositifs (appels à projets et appels à manifestation d’intérêt) a été lancé depuis mars 2022 et devrait donner lieu à de premières sélections de lauréats d’ici la fin de l’année.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p088-t297 pages=88 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2992,10 +2836,8 @@ A ce jour, une dizaine de dispositifs (appels à projets et appels à manifestat
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p089-t208 pages=89 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3014,10 +2856,8 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p089-t554 pages=89 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -3102,7 +2942,7 @@ Dans la mesure où l’élaboration de ces nouveaux indicateurs a été menée e
 #### 1.1 – Effet de levier des financements de l'enseignement supérieur et de la recherche sur des cofinancements publics et privés
 
 <!-- tableau id=p094-t529 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3133,7 +2973,7 @@ La cible recherchée pour 2023 pour cette action dont les principaux dispositifs
 #### 2.1 – Financement des start-ups industrielles
 
 <!-- tableau id=p095-t336 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3153,7 +2993,7 @@ Un objectif général de 500 startups à vocation industrielle par an financées
 #### 2.2 – Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables
 
 <!-- tableau id=p095-t638 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3198,10 +3038,8 @@ Un taux de croissance des entreprises soutenues supérieur à celui des entrepri
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p097-t263 pages=97 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3215,10 +3053,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 262 500 000 | 262 500 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p097-t441 pages=97 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3235,10 +3071,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 98 -->
 <!-- entete-page: 98 Financement structurel des écosystèmes d'innovation Programme n° 425 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p098-t226 pages=98 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3256,10 +3090,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 |  |  | 1 574 900 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p098-t517 pages=98 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3284,10 +3116,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p099-t258 pages=99 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3304,20 +3134,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p100-t305 pages=100 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 3 185 242 579 | 0 | 6 279 628 199 | 1 415 821 863 | 8 049 048 915 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p100-t420 pages=100 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -3339,10 +3165,8 @@ Les autorisations d’engagement correspondent aux AE disponibles au titre de Fr
 
 ### Justification par action
 
-#### ACTION 01 – Financements de l'écosystème ESRI et valorisation
-
 <!-- tableau id=p101-t213 pages=101 -->
-ACTION 01 – Financements de l'écosystème ESRI et valorisation
+- **Titre** : ACTION 01 – Financements de l'écosystème ESRI et valorisation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3385,10 +3209,8 @@ Deux dispositifs dans le domaine de la recherche en santé ont par ailleurs ét�
 
 - un appel à manifestation d’intérêt consacré aux « Bioclusters », également doté d’une enveloppe prévisionnelle de 300 M€.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p102-t580 pages=102 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3402,10 +3224,8 @@ Deux dispositifs dans le domaine de la recherche en santé ont par ailleurs ét�
 
 #### ACTION (100,0 %)
 
-#### 02 – Aides à l'innovation « bottom-up » (subventions et prêts)
-
 <!-- tableau id=p103-t161 pages=103 -->
-02 – Aides à l'innovation « bottom-up » (subventions et prêts)
+- **Titre** : 02 – Aides à l'innovation « bottom-up » (subventions et prêts)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3434,10 +3254,8 @@ A ce jour, 2,05 Md€ en AE ont été consommés par décision du Premier minis
 
 Au total, les CP demandés au titre de cette action s’élèvent à 528,128 M€ pour 2023.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p104-t650 pages=104 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3449,10 +3267,8 @@ Au total, les CP demandés au titre de cette action s’élèvent à 528,128 M�
 <!-- p. 105 -->
 <!-- entete-page: PLF 2023 Financement structurel des écosystèmes d'innovation Justification au premier euro Programme n° 425 105 -->
 
-#### ACTION 03 – Aides à l’innovation « bottom-up » (fonds propres)
-
 <!-- tableau id=p105-t161 pages=105 -->
-ACTION 03 – Aides à l’innovation « bottom-up » (fonds propres)
+- **Titre** : ACTION 03 – Aides à l’innovation « bottom-up » (fonds propres)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3470,10 +3286,8 @@ A ce stade, les instruments envisagés sont les suivants :
 
 Les fonds propres de France 2030 sont souscrits par tranche et transitent par le compte d’affectation spéciale « participations financières de l’État ». 1500 M€ de CP sont demandés pour 2023.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p105-t475 pages=105 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3487,10 +3301,8 @@ Les fonds propres de France 2030 sont souscrits par tranche et transitent par le
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p106-t208 pages=106 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3507,10 +3319,8 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p106-t508 pages=106 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |

@@ -262,7 +262,7 @@ La dotation de l’Etat est fixée à 301 865 785 €, en progression de 2,01 % 
 <!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 19 -->
 
 <!-- tableau id=p019-t139 pages=19 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 | Budget 2006 Section de fonctionnement | Budget 2006 Section de fonctionnement | Budget 2007 | Variation 2007 / 2006 › en valeur absolue | Variation 2007 / 2006 › en % |
 | --- | --- | --- | --- | --- |
@@ -378,7 +378,7 @@ Pour 2007, la dotation annuelle de la société a été arrêtée à la somme de
 ## ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p024-t178 pages=24 -->
-Le tableau suivant récapitule les crédits demandés pour 2007 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2007 par l'Assemblée nationale et le Sénat :
 
 |  | Dotation 2006 | Dotation 2007 | Variation 2007/2006 | Variation 2007/2006 › en valeur absolue | Variation 2007/2006 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -417,7 +417,7 @@ Le service des «Indemnités des représentants français au Parlement européen
 Les pouvoirs publics constitutionnels déterminent eux-mêmes les crédits nécessaires à leur fonctionnement. En application de cette règle, inhérente au principe de leur autonomie financière, les dispositions de l’article 115 de la loi de finances pour 2002 prévoient, pour la Présidence de la République, la production d’un document budgétaire destiné à l’information du Parlement. LA PRÉSENTATION BUDGÉTAIRE
 
 <!-- tableau id=p032-t316 pages=32 -->
-La dotation nécessaire au fonctionnement de la Présidence de la République se répartit ainsi qu’il suit :
+- **Titre** : La dotation nécessaire au fonctionnement de la Présidence de la République se répartit ainsi qu’il suit :
 
 |  |  |  | Budget 2006 | Budget 2006 | Budget 2007 | Budget 2007 | Variation 2007/2006 | Variation 2007/2006 › Montant | Variation 2007/2006 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -489,7 +489,7 @@ Les produits divers sont évalués à 365 000 € (sans changement par rapport �
 ## ANNEXE
 
 <!-- tableau id=p035-t165 pages=35 -->
-Tableau des effectifs de la Présidence de la République (au 1er janvier 2006)
+- **Titre** : Tableau des effectifs de la Présidence de la République (au 1er janvier 2006)
 
 |  | Entité | Catégorie | Catégorie › A | Catégorie › B | Catégorie › C | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -574,7 +574,9 @@ Une dotation exceptionnelle de 1.709.000 € est demandée pour la deuxième pha
 
 ## RÉCAPITULATIF
 
-<!-- tableau id=p038-t168 pages=38 unite="(En millions d’euros)" -->
+<!-- tableau id=p038-t168 pages=38 -->
+- **Unité** : (En millions d’euros)
+
 |  | Dotation 2006 | Dotation 2007 | Variation 2007/2006 | Variation 2007/2006 › en valeur absolue | Variation 2007/2006 › en % |
 | --- | --- | --- | --- | --- | --- |
 | membres | 1,655 | 1,866 |  | \+ 0,211 | \+ 12,75 |
@@ -587,10 +589,8 @@ Une dotation exceptionnelle de 1.709.000 € est demandée pour la deuxième pha
 | Total général | 5,732 | 7,242 |  |  |  |
 <!-- /tableau -->
 
-## Budget prévisionnel 2007 – Répartition en 5 actions
-
 <!-- tableau id=p038-t368 pages=38 -->
-Budget prévisionnel 2007 – Répartition en 5 actions
+- **Titre** : Budget prévisionnel 2007 – Répartition en 5 actions
 
 | ACTIONS | MEMBRES | PERSONNELS | FONCTIONNEMENT | TOTAUX PAR ACTION |
 | --- | --- | --- | --- | --- |
@@ -605,10 +605,8 @@ Budget prévisionnel 2007 – Répartition en 5 actions
 
 *fonctionnement : 1 709 000 euros  pour la 2éme phase de  l'élection présidentielle en 2007
 
-## Budget prévisionnel 2006 – Répartition en 5 actions
-
 <!-- tableau id=p038-t604 pages=38 -->
-Budget prévisionnel 2006 – Répartition en 5 actions
+- **Titre** : Budget prévisionnel 2006 – Répartition en 5 actions
 
 | ACTIONS | MEMBRES | PERSONNELS | FONCTIONNEMENT | TOTAUX PAR ACTION |
 | --- | --- | --- | --- | --- |
@@ -680,7 +678,7 @@ e) Service Administratif et financier : 6 personnes dont :
 <!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 41 -->
 
 <!-- tableau id=p041-t114 pages=41 -->
-PREVISIONS BUDGETAIRES POUR 2006 ET 2007
+- **Titre** : PREVISIONS BUDGETAIRES POUR 2006 ET 2007
 
 | Ventilation dépense | Nature de la dépense | Année 2006 › MONTANT | Année 2007 › MONTANT |
 | --- | --- | --- | --- |
@@ -739,7 +737,7 @@ PREVISIONS BUDGETAIRES POUR 2006 ET 2007
 | TOTAL GENERAL |  | 424.000,00 | 1.709.000,00 |
 | Total prévisionnel des 2 années 2.133.000,00 |  |  |  |
 
-* Compte tenu du transfert des compétences à la CNCCFP du contrôle des comptes de campagne( loi organique n° 2006-404 du 5 avril 2006), le Conseil constitutionnel a réglé directement en 2006 les factures du matériel destiné à la CNCCFP
+- **Note** : * Compte tenu du transfert des compétences à la CNCCFP du contrôle des comptes de campagne( loi organique n° 2006-404 du 5 avril 2006), le Conseil constitutionnel a réglé directement en 2006 les factures du matériel destiné à la CNCCFP
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -747,10 +745,8 @@ PREVISIONS BUDGETAIRES POUR 2006 ET 2007
 
 # COUR DE JUSTICE DE LA RÉPUBLIQUE
 
-## Prévisions budgétaires pour l’année 2007 : Frais de fonctionnement
-
 <!-- tableau id=p042-t218 pages=42 -->
-Prévisions budgétaires pour l’année 2007 : Frais de fonctionnement
+- **Titre** : Prévisions budgétaires pour l’année 2007 : Frais de fonctionnement
 
 |  |  |  |
 | --- | --- | --- |

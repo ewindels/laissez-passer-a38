@@ -95,10 +95,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### RÉGIMES SOCIAUX ET DE RETRAITE
-
 <!-- tableau id=p007-t331 pages=7 -->
-RÉGIMES SOCIAUX ET DE RETRAITE
+- **Titre** : RÉGIMES SOCIAUX ET DE RETRAITE
 
 |  |  |
 | --- | --- |
@@ -132,7 +130,7 @@ Enfin, conformément aux dispositions intégrées dans les projets de loi de fin
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p008-t713 pages=8 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2015 au format du PLF 2016 | LPFP 2016 au format du PLF 2016 | PLF 2016 | LPFP 2017 au format du PLF 2016 |
 | --- | --- | --- | --- | --- |
@@ -154,7 +152,7 @@ L’indicateur stratégique au niveau de la mission reflète l’évolution glob
 ### Indicateur MRB.1.1 : Coût unitaire d'une primo-liquidation de pensions de retraite
 
 <!-- tableau id=p009-t310 pages=9 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -324,7 +322,7 @@ L'article 88-1 de la loi du 21 décembre 2011 portant financement de la sécurit
 ### INDICATEUR 1.1 Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p017-t171 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -357,7 +355,7 @@ La COG prévoit ainsi une baisse de 15 % sur quatre ans du budget de fonctionnem
 ### INDICATEUR 2.1 Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p018-t171 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -387,7 +385,7 @@ La baisse du ratio prévue de 2015 (0,47) à 2017 (0,43) est due à la combinais
 ### INDICATEUR 2.2 Coût unitaire d'une primo liquidation de pensions retraite
 
 <!-- tableau id=p018-t540 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -410,7 +408,7 @@ La liquidation d’une pension se déroule en trois temps : reconstitution de la
 ### INDICATEUR 2.3 Taux de récupération des "indus"
 
 <!-- tableau id=p019-t171 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -439,7 +437,7 @@ La caisse de retraites du personnel de la RATP est un organisme de sécurité so
 ### INDICATEUR 3.1 Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p019-t645 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -464,7 +462,7 @@ L’augmentation des coûts de gestion à partir de 2015 correspond aux investis
 ### INDICATEUR 3.2 Coût unitaire d'une primo liquidation de pensions retraite
 
 <!-- tableau id=p020-t279 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,7 +482,7 @@ La baisse des charges de personnel, couplée à la hausse du nombre de dossiers 
 ### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- tableau id=p020-t551 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -518,10 +516,8 @@ Le montant récupéré en 2014 est nettement plus faible que celui de 2013 car d
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -531,10 +527,8 @@ Le montant récupéré en 2014 est nettement plus faible que celui de 2013 car d
 | Total | 4 038 730 778 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t416 pages=22 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -549,10 +543,8 @@ Le montant récupéré en 2014 est nettement plus faible que celui de 2013 car d
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -562,10 +554,8 @@ Le montant récupéré en 2014 est nettement plus faible que celui de 2013 car d
 | Total | 4 035 921 512 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t416 pages=23 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -578,10 +568,8 @@ Le montant récupéré en 2014 est nettement plus faible que celui de 2013 car d
 <!-- p. 24 -->
 <!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p024-t237 pages=24 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -596,10 +584,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p025-t224 pages=25 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -614,20 +600,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p026-t191 pages=26 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 0 |  | 4 035 921 512 | 4 035 921 512 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p026-t345 pages=26 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -639,10 +621,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 4 038 730 778 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p026-t560 pages=26 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -658,10 +638,8 @@ Les crédits du programme 198 sont en AE=CP. Il s’agit, en effet, de prestatio
 
 ACTION N° 03 79,6 %
 
-### Régime de retraite du personnel de la SNCF
-
 <!-- tableau id=p027-t222 pages=27 -->
-Régime de retraite du personnel de la SNCF
+- **Titre** : Régime de retraite du personnel de la SNCF
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -702,10 +680,8 @@ Le rapport entre la durée moyenne d’activité et la durée moyenne de service
 | Ratio | 1,150 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t322 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -734,10 +710,8 @@ La justification au premier euro d’une subvention à un régime de retraite d�
 
 ACTION N° 04 16,2 %
 
-### Régime de retraite du personnel de la RATP
-
 <!-- tableau id=p029-t164 pages=29 -->
-Régime de retraite du personnel de la RATP
+- **Titre** : Régime de retraite du personnel de la RATP
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -765,7 +739,7 @@ Années validées (*) 39,74 30,18 1,32
 <!-- /tableau -->
 
 <!-- tableau id=p029-t708 pages=29 -->
-(*) dont bonifications propres au régime de retraite RATP Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2014 :
+- **Titre** : (*) dont bonifications propres au régime de retraite RATP Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2014 :
 
 |  |  |
 | --- | --- |
@@ -781,10 +755,8 @@ La durée moyenne d’activité est égale à la durée moyenne d’années coti
 
 Les engagements du régime de retraite de la RATP ont été estimés à 43 milliards d’euros au 31 décembre 2014 (taux d’actualisation de 0,17 %).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t202 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -796,7 +768,7 @@ Les engagements du régime de retraite de la RATP ont été estimés à 43 milli
 La justification au premier euro d’une subvention à un régime de retraite démographiquement déficitaire, comme celui de la RATP, se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens qui y sont consacrés par le budget de l’État. Les éléments présentés ci-dessous ont, à ce stade de l’année et de la préparation du budget 2016 de la caisse, un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État au régime de retraite.
 
 <!-- tableau id=p030-t376 pages=30 -->
-Compte de résultat de la caisse de prévoyance et de retraite du personnel de la RATP - Partie vieillesse
+- **Titre** : Compte de résultat de la caisse de prévoyance et de retraite du personnel de la RATP - Partie vieillesse
 
 | Charges en M€ | LFI 2015 | PLF 2016 | Produits en M€ | LFI 2015 | PLF 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -810,10 +782,8 @@ Le régime contribue au financement du mécanisme de compensation inter-régime 
 
 ACTION N° 05 4,2 %
 
-### Autres régimes
-
 <!-- tableau id=p030-t633 pages=30 -->
-Autres régimes
+- **Titre** : Autres régimes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -834,10 +804,8 @@ L’État subventionne, par ailleurs, deux dispositifs d’aide au départ à la
 <!-- p. 31 -->
 <!-- entete-page: PLF 2016 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t151 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -929,10 +897,8 @@ La structure de la performance du programme 197 ne comprend qu’un objectif « 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2016 Régimes de retraite et de sécurité sociale des marins PROJET ANNUEL DE PERFORMANCES Programme n° 197 35 -->
 
-### Indicateurs de contexte (source : ENIM)
-
 <!-- tableau id=p035-t160 pages=35 -->
-Indicateurs de contexte (source : ENIM)
+- **Titre** : Indicateurs de contexte (source : ENIM)
 
 | Situation des effectifs | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -947,7 +913,7 @@ Les prévisions relatives au nombre de pensions ont été établies en tenant co
 ### Présentation de la branche vieillesse (source : ENIM)
 
 <!-- tableau id=p035-t315 pages=35 -->
-Rapport nombre de marins en activité/nombre de pensionnés (y compris réversions)
+- **Titre** : Rapport nombre de marins en activité/nombre de pensionnés (y compris réversions)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -961,7 +927,7 @@ Rapport nombre de marins en activité/nombre de pensionnés (y compris réversio
 À partir de 2014, une distinction est faite entre le nombre de pensions servies et le nombre de pensionnés. En effet, quelques pensionnés bénéficient de plusieurs pensions.
 
 <!-- tableau id=p035-t456 pages=35 -->
-Âge moyen de départ en retraite
+- **Titre** : Âge moyen de départ en retraite
 
 | Années | Hommes | Femmes * | Total |
 | --- | --- | --- | --- |
@@ -983,7 +949,7 @@ L’âge moyen de départ en retraite est supérieur à 55 ans en raison de la p
 <!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 <!-- tableau id=p036-t128 pages=36 -->
-Caisse de retraites des marins : flux des pensions de droit direct concédées
+- **Titre** : Caisse de retraites des marins : flux des pensions de droit direct concédées
 
 | Années | Nombre de pensions concédées de droit direct | dont pensions spéciales* › Nombre | dont pensions spéciales* › % |
 | --- | --- | --- | --- |
@@ -1006,7 +972,7 @@ Le montant des engagements portés par l’ENIM au 31 décembre 2014, c’est-à
 Le changement de système d’information ne permet pas de calculer la durée moyenne d’activité pour l’année 2014. Toutefois, une nouvelle série sera mise en place pour 2015.
 
 <!-- tableau id=p036-t442 pages=36 -->
-Rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension
+- **Titre** : Rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension
 
 | Année de liquidation de la retraite | Durée moyenne (en années) retenue à la liquidation de la pension (1) | Durée moyenne (en années) de service de la pension (2) | Ratio (1) / (2) |
 | --- | --- | --- | --- |
@@ -1063,7 +1029,7 @@ Le troisième indicateur retrace l’efficacité de l’établissement dans le r
 ### INDICATEUR 1.1 Coût unitaire d’une primo liquidation de pension retraite
 
 <!-- tableau id=p038-t660 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1086,7 +1052,7 @@ La prévision actualisée de 2015 est inférieure à la prévision initiale figu
 ### INDICATEUR 1.2 Dépenses de gestion pour 1 € de pension
 
 <!-- tableau id=p039-t243 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1108,7 +1074,7 @@ L’actualisation 2015 des prévisions tient compte, pour les dépenses de pensi
 ### INDICATEUR 1.3 Taux de recouvrement « global »
 
 <!-- tableau id=p039-t602 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,10 +1099,8 @@ La prévision actualisée 2015 conforte la prévision PAP 2015 et devrait être 
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1144,10 +1108,8 @@ La prévision actualisée 2015 conforte la prévision PAP 2015 et devrait être 
 | Total | 9 849 897 | 814 988 410 | 824 838 307 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t383 pages=40 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1160,10 +1122,8 @@ La prévision actualisée 2015 conforte la prévision PAP 2015 et devrait être 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t255 pages=41 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -1171,10 +1131,8 @@ La prévision actualisée 2015 conforte la prévision PAP 2015 et devrait être 
 | Total | 10 255 958 | 842 696 623 | 852 952 581 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p041-t383 pages=41 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -1185,10 +1143,8 @@ La prévision actualisée 2015 conforte la prévision PAP 2015 et devrait être 
 <!-- p. 42 -->
 <!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p042-t237 pages=42 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1204,10 +1160,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p043-t224 pages=43 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1215,10 +1169,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 824 838 307 | 824 838 307 |  | 824 838 307 | 824 838 307 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p043-t376 pages=43 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p043-t376 pages=43 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -1236,20 +1189,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p044-t191 pages=44 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 0 |  | 852 952 581 | 852 952 581 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p044-t345 pages=44 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -1270,10 +1219,8 @@ Les crédits du programme 197 sont en AE=CP. Il s’agit, en effet, de prestatio
 
 ACTION N° 01 100,0 %
 
-### Régimes de retraite et de sécurité sociale des marins
-
 <!-- tableau id=p045-t222 pages=45 -->
-Régimes de retraite et de sécurité sociale des marins
+- **Titre** : Régimes de retraite et de sécurité sociale des marins
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1287,10 +1234,8 @@ En 2014, l’Enim a payé en moyenne un peu plus de 115 000 (115 216 en décembr
 
 La subvention de l’État est destinée en totalité au financement de cette action.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t510 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1321,7 +1266,7 @@ Concernant les nouveaux pensionnés (droit direct), une diminution de 5,41 % sur
 Pour les pensions spéciales, après effet de la réforme des retraites via un report de l’âge de départ, en 2011 et 2012, la tendance est une légère diminution sur la période d’ici 2019. Concernant l’estimation de l’évolution de la pension moyenne des nouveaux entrants, toutes natures de pensions confondues, il a été constaté une évolution assez irrégulière mais l’analyse séparée de la moyenne des pensions nouvelles pour chacune des sous-catégories apparaît beaucoup plus régulière. Chacune de ces séries a fait l’objet d’une projection. Le résultat de ces projections permet de valoriser les projections des effectifs et donc de déterminer l’évolution des montants globaux liés aux nouveaux pensionnés.
 
 <!-- tableau id=p046-t509 pages=46 -->
-Projection des effectifs totaux des nouvelles liquidations de pensions et montant moyen annuel (droit direct et droit dérivé) :
+- **Titre** : Projection des effectifs totaux des nouvelles liquidations de pensions et montant moyen annuel (droit direct et droit dérivé) :
 
 | Année | Effectifs totaux | Evolution | Pension moyenne | Evolution |
 | --- | --- | --- | --- | --- |
@@ -1357,10 +1302,9 @@ Ce graphique ventile la totalité des dépenses d’aides individuelles d’acti
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p048-t210 pages=48 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p048-t210 pages=48 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1374,10 +1318,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p048-t426 pages=48 lignes=ETP|ETPT -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1391,10 +1333,8 @@ DE FILE
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p048-t621 pages=48 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1434,10 +1374,9 @@ La première convention d’objectif et de gestion (COG) de l’Enim avec l’É
 
 - La mise en œuvre des politiques générales de l’État (réduction des frais de gestion, lutte contre la fraude, amélioration de la performance écologique de l’Enim).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p049-t624 pages=49 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p049-t624 pages=49 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1461,7 +1400,7 @@ En conséquence, dans le tableau de compte de résultat figurant ci-dessous, les
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p050-t330 pages=50 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1478,7 +1417,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p050-t518 pages=50 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1497,7 +1436,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: PLF 2016 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 51 -->
 
 <!-- tableau id=p051-t137 pages=51 -->
-Présentation sommaire du budget initial 2015 et du projet de budget 2016 (à titre indicatif) de L’ENIM.
+- **Titre** : Présentation sommaire du budget initial 2015 et du projet de budget 2016 (à titre indicatif) de L’ENIM.
 
 | Charges | BI 2015 | Projet de BI 2016 | Produits | BI 2015 | Projet de BI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1516,8 +1455,9 @@ Présentation sommaire du budget initial 2015 et du projet de budget 2016 (à ti
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p051-t483 pages=51 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p051-t483 pages=51 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1528,10 +1468,8 @@ dépréciations d’actifs.
 
 Les provisions de la branche vieillesse sont estimées à 9,9 M€ dont une part concerne les créances douteuses relatives aux cotisations. Celles de la branche maladie concernent à la fois les créances douteuses mais également les provisions pour charges sur soins de ville et soins hospitaliers pour la part la plus importante.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p051-t643 pages=51 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -1610,7 +1548,7 @@ L’activité principale des régimes de retraite des mines et de la SEITA rési
 ### INDICATEUR 1.1 Coût unitaire d'une primo liquidation de pensions (tous droits)
 
 <!-- tableau id=p055-t398 pages=55 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1638,7 +1576,7 @@ Les prévisions de cet indicateur sont le reflet des prévisions démographiques
 ### INDICATEUR 1.2 Rapport entre la rémunération versée par l'Etat et la masse des prestations servies (caisse des mines)
 
 <!-- tableau id=p056-t183 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1660,7 +1598,7 @@ Une baisse de la rémunération de la Caisse des dépôts plus rapide que celle 
 ### INDICATEUR 1.3 Rapport entre la rémunération versée par l'Etat et la masse des prestations servies (régime SEITA)
 
 <!-- tableau id=p056-t487 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1697,7 +1635,7 @@ Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés 
 ### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- tableau id=p057-t408 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1726,10 +1664,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -1743,10 +1679,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | Total | 1 456 785 889 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t515 pages=58 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -1765,10 +1699,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -1782,10 +1714,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | Total | 1 525 080 597 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t514 pages=59 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -1802,10 +1732,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- p. 60 -->
 <!-- entete-page: 60 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1819,10 +1747,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p061-t224 pages=61 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1841,20 +1767,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p062-t191 pages=62 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 0 |  | 1 525 080 597 | 1 525 080 597 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p062-t345 pages=62 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -1866,10 +1788,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 1 456 785 889 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p062-t560 pages=62 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -1885,10 +1805,8 @@ Les crédits du programme 195 sont en AE=CP. Il s’agit, en effet, de prestatio
 
 ACTION N° 01 88,8 %
 
-### Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p063-t234 pages=63 -->
-Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1906,10 +1824,8 @@ La gestion opérationnelle du régime de sécurité sociale dans les mines est c
 
 Cette délégation de gestion fait, à partir de 2012 et jusqu’à 2015, l’objet d’une convention d’objectifs et de gestion (COG) passée avec l’État. Une nouvelle COG est en cours de négociation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t624 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1926,7 +1842,7 @@ Les éléments présentés ci-dessous ont à ce stade de l’année et de la pr�
 <!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p064-t139 pages=64 -->
-Compte de résultat du régime de retraite des mines en M€
+- **Titre** : Compte de résultat du régime de retraite des mines en M€
 
 |  | 2012 | 2013 | 2014 | PLF 2015 | P 2015 | PLF 2016 |  | 2012 | 2013 | 2014 | PLF 2015 | P 2015 | PLF 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1981,10 +1897,8 @@ La durée moyenne de perception de la pension par les personnes décédées en 2
 
 La gestion opérationnelle du régime de retraite de la SEITA est confiée à l’association pour la prévoyance collective (APC).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t305 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1993,10 +1907,8 @@ La gestion opérationnelle du régime de retraite de la SEITA est confiée à l�
 | Total | 160 620 000 | 160 620 000 |
 <!-- /tableau -->
 
-### Compte de résultat du régime de retraite de la SEITA
-
 <!-- tableau id=p065-t412 pages=65 -->
-Compte de résultat du régime de retraite de la SEITA
+- **Titre** : Compte de résultat du régime de retraite de la SEITA
 
 | CHARGES en M€ | PLF 2015 | PLF 2016 | PRODUITS en M€ | PLF 2015 | PLF 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2011,10 +1923,8 @@ La justification au premier euro d’une subvention à un régime de retraite d�
 
 ### Caisse des retraites de l'Imprimerie nationale
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t733 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2028,10 +1938,8 @@ La justification au premier euro d’une subvention à un régime de retraite d�
 
 ACTION N° 04 0,2 %
 
-### Caisse des retraites des régies ferroviaires d'outre-mer
-
 <!-- tableau id=p066-t195 pages=66 -->
-Caisse des retraites des régies ferroviaires d'outre-mer
+- **Titre** : Caisse des retraites des régies ferroviaires d'outre-mer
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2041,10 +1949,8 @@ Caisse des retraites des régies ferroviaires d'outre-mer
 
 La participation de l’État au régime de retraite des régies ferroviaires d’outre mer (CRRFOM), régime fermé en extinction qui ne réunit plus que 145 affiliés au 1er juillet 2015, se traduit par le versement d’une subvention couvrant le montant des pensions et les frais de gestion de la Caisse des dépôts gestionnaire du régime
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t361 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2055,10 +1961,8 @@ La participation de l’État au régime de retraite des régies ferroviaires d�
 
 ACTION N° 07 0,0 %
 
-### Versements liés à la liquidation de l'ORTF
-
 <!-- tableau id=p066-t506 pages=66 -->
-Versements liés à la liquidation de l'ORTF
+- **Titre** : Versements liés à la liquidation de l'ORTF
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2068,10 +1972,8 @@ Versements liés à la liquidation de l'ORTF
 
 La participation de l’État au régime de retraite de l’ORTF, régime fermé en extinction qui ne réunit plus que 118 affiliés au 1er juillet 2015, se traduit par le versement d’une subvention couvrant le montant des pensions de retraite et des rentes d’accidents du travail ainsi que les frais de gestion de l’Association pour la Prévoyance Collective (APC), gestionnaire des pensions de retraite.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t684 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

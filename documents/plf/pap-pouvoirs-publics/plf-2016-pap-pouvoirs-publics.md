@@ -169,7 +169,7 @@ Les prévisions 2016 prennent en compte l’engagement du chef de l’État, dep
 Ces efforts ont permis de ramener dès 2014 la dotation de l’État à 100 M€ ainsi que s’y était engagé le chef de l’État (sur les 101,66 M€ inscrits en loi de finances 2014, la Présidence de la République a restitué en loi de règlement 1,66 M€).
 
 <!-- tableau id=p012-t547 pages=12 -->
-Pour la deuxième année consécutive, la stabilité de la LFI traduit la tendance pluriannuelle de maîtrise du montant global des dépenses.
+- **Titre** : Pour la deuxième année consécutive, la stabilité de la LFI traduit la tendance pluriannuelle de maîtrise du montant global des dépenses.
 
 |  |  | Budget 2012 | Budget 2013 | Budget 2014 (1) | Budget 2015 | Budget 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -222,7 +222,7 @@ Personnel 110 000 110 000
 ### CHARGES
 
 <!-- tableau id=p013-t486 pages=13 -->
-Les charges sont ventilées en quatre grandes catégories :
+- **Titre** : Les charges sont ventilées en quatre grandes catégories :
 
 |  |  |
 | --- | --- |
@@ -414,7 +414,7 @@ Les tendances suivantes se dégagent :
 - le prélèvement sur les disponibilités serait significatif en 2016 et s’élèverait à 14 957 918 €, soit un montant légèrement supérieur de 132 938 € (+0,90 %) à la prévision pour 2015.
 
 <!-- tableau id=p019-t619 pages=19 -->
-Le tableau suivant retrace l’évolution des prévisions de charges et de ressources d’une année sur l’autre (montants en euros) :
+- **Titre** : Le tableau suivant retrace l’évolution des prévisions de charges et de ressources d’une année sur l’autre (montants en euros) :
 
 |  |  | Budget 2014 | Exécuté 2014 | Taux d’exécution | Budget 2015 | Budget 2016 | Variations sur budget 2015 › en valeur absolue | Variations sur budget 2015 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -448,9 +448,9 @@ Le tableau suivant retrace l’évolution des prévisions de charges et de resso
 | IV – Produits divers |  | 4 404 800 | 4 860 628 | 110,35 % | 4 237 000 | 3 871 000 | -366 000 | -8,64 % |
 | V – Prélèvement sur les disponibilités |  | 15 529 966 | 0 |  | 14 824 980 | 14 957 918 | 132 938 | 0,90 % |
 | DOTATION |  | 517 890 000 | 517 890 000 |  | 517 890 000 | 517 890 000 |  |  |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 ### CHARGES
 
@@ -601,10 +601,8 @@ Le maintien au même niveau de la dotation de l’État, couplé avec la stabili
 
 Le Sénat demande donc une stabilisation de la dotation de l’État pour 2016 au niveau des années antérieures, ce qui est en phase avec l’évolution prévue des dépenses. Cette dotation couvrirait 97,3 % des dépenses prévisionnelles de l’exercice.
 
-### Crédits et exécution de la dotation du Sénat, ensemble des trois actions (Sénat, Jardin et Musée)
-
 <!-- tableau id=p025-t428 pages=25 -->
-Crédits et exécution de la dotation du Sénat, ensemble des trois actions (Sénat, Jardin et Musée)
+- **Titre** : Crédits et exécution de la dotation du Sénat, ensemble des trois actions (Sénat, Jardin et Musée)
 
 |  | Budget 2014 | Exécuté 2014 | Taux d’exécution | Budget 2015 | Budget 2016 | Variation 2016/2015 › en valeur | Variation 2016/2015 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -623,9 +621,9 @@ Crédits et exécution de la dotation du Sénat, ensemble des trois actions (Sé
 | Produits | 5 393 100 | 6 856 549 | 127,14 % | 5 027 600 | 4 900 200 | -127 400 | -2,53 % |
 | Prélèvement sur les disponibilités | 23 437 220 | 1 633 025 | 6,97 % | 11 600 340 | 4 040 110 | -7 560 230 | -65,17 % |
 | Dotation du budget de l’État | 323 584 600 | 323 584 600 | 100,00 % | 323 584 600 | 323 584 600 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
@@ -633,7 +631,7 @@ Source : Sénat
 ### Les évolutions des trois actions
 
 <!-- tableau id=p026-t158 pages=26 -->
-La répartition prévue dans le budget 2016 entre les trois actions est la suivante :
+- **Titre** : La répartition prévue dans le budget 2016 entre les trois actions est la suivante :
 
 |  | Ensemble de la mission | Sénat | Jardin | Musée |
 | --- | --- | --- | --- | --- |
@@ -645,9 +643,9 @@ La répartition prévue dans le budget 2016 entre les trois actions est la suiva
 | › Dotation de l’État | 323 584 600 | 311 627 700 | 11 956 900 |  |
 | › Prélèvement sur disponibilités | 4 040 110 | 3 510 510 | 689 600 | - 160 000 |
 | Total en recettes et en dépenses | 332 524 910 | 319 586 410 | 12 848 500 | 90 000 |
-<!-- /tableau -->
 
-Source : Sénat, rapport sur le budget du Sénat pour 2016
+- **Source** : Sénat, rapport sur le budget du Sénat pour 2016
+<!-- /tableau -->
 
 L’action n° 1 représente 96,1 % des dépenses et recettes de la mission, cette clé de répartition demeurant stable.
 
@@ -658,10 +656,8 @@ L’action n° 1 représente 96,1 % des dépenses et recettes de la mission, cet
 
 La dotation de l’État versée au Sénat au titre de sa mission institutionnelle est fixée en 2016 à 311 627 700 €. Avec un prélèvement sur les ressources propres prévu à 3 510 510 € et des produits de 4 448 200 €, les crédits dont disposera le Sénat pour ses missions institutionnelles s’élèveront en 2016 à 319 586 410 €, hors report de crédits.
 
-### Évolution du budget du Sénat
-
 <!-- tableau id=p027-t240 pages=27 -->
-Évolution du budget du Sénat
+- **Titre** : Évolution du budget du Sénat
 
 |  | Budget 2014 | Exécuté 2014 | Taux d’exécution | Budget 2015 | Budget 2016 | Variation 2016 / 2015 › en valeur | Variation 2016 / 2015 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,21 +684,21 @@ La dotation de l’État versée au Sénat au titre de sa mission institutionnel
 | Produits | 5 003 100 | 6 280 323 | 125,53 % | 4 576 600 | 4 448 200 | -128 400 | -2,81 % |
 | Prélèvement sur les disponibilités | 23 491 220 | 2 037 047 | 8,67 % | 10 967 140 | 3 510 510 | -7 456 630 | -67,99 % |
 | Dotation du budget de l’État | 311 627 700 | 311 627 700 | 100,00 % | 311 627 700 | 311 627 700 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 ### LES DÉPENSES
 
 <!-- tableau id=p027-t737 pages=27 -->
-Les dépenses prévisionnelles de l’action Sénat sont réparties ainsi :
+- **Titre** : Les dépenses prévisionnelles de l’action Sénat sont réparties ainsi :
 
 | Indemnités parlementaires | IRFM | Collaborateurs | Groupes politiques | Fonctionnaires | Contractuels et assimilés | Fonctionnement et gestion courante | Investissement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 14 % | 9 % | 20 % | 3 % | 36 % | 3 % | 13 % | 2 % |
-<!-- /tableau -->
 
-Source : Sénat, rapport sur le budget du Sénat pour 2016
+- **Source** : Sénat, rapport sur le budget du Sénat pour 2016
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
@@ -794,10 +790,8 @@ Compte tenu du niveau relativement élevé des produits et de la modération des
 
 Le Jardin du Luxembourg fait partie du domaine immobilier du Sénat ouvert au public.
 
-### Évolution du budget du Jardin du Luxembourg
-
 <!-- tableau id=p031-t216 pages=31 -->
-Évolution du budget du Jardin du Luxembourg
+- **Titre** : Évolution du budget du Jardin du Luxembourg
 
 |  | Budget 2014 | Exécuté 2014 | Taux d’exécution | Budget 2015 | Budget 2016 | Variation 2016 / 2015 › en valeur | Variation 2016 / 2015 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,9 +812,9 @@ Le Jardin du Luxembourg fait partie du domaine immobilier du Sénat ouvert au pu
 | Produits | 160 000 | 330 658 | 206,66 % | 202 000 | 202 000 | 0 | 0,00 % |
 | Prélèvement sur les disponibilités | 26 000 | -224 654 | -864,05 % | 729 200 | 689 600 | -39 600 | -5,43 % |
 | Dotation du budget de l’État | 11 956 900 | 11 956 900 | 100,00 % | 11 956 900 | 11 956 900 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 Le budget 2016 est quasiment inchangé par rapport au budget 2015 (-0,31 %) et en hausse de 6,5 % par rapport à l’exécution 2014. Il se monte à 12 848 500 €, dont 9,38 % pour l’investissement et 90,62 % pour le fonctionnement. Cette relative stabilité est la résultante de deux mouvements de sens contraire :
 
@@ -835,10 +829,8 @@ Les produits divers de gestion courante (redevances versées par les 17 exploita
 
 ### ACTION n° 03 : Musée du Luxembourg
 
-### Évolution du budget du Musée du Luxembourg
-
 <!-- tableau id=p032-t185 pages=32 -->
-Évolution du budget du Musée du Luxembourg
+- **Titre** : Évolution du budget du Musée du Luxembourg
 
 |  | Budget 2014 | Exécuté 2014 | Taux d’exécution | Budget 2015 | Budget 2016 | Variation 2016 / 2015 › en valeur | Variation 2016 / 2015 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -851,9 +843,9 @@ Les produits divers de gestion courante (redevances versées par les 17 exploita
 | Produits | 230 000 | 245 568 | 106,77 % | 249 000 | 250 000 | 1 000 | 0,40 % |
 | Prélèvement sur fonds propres | -80 000 | -179 368 | 224,21 % | -96 000 | -160 000 | -64 000 | 66,67 % |
 | Dotation du budget de l’État |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 La gestion du Musée du Luxembourg a été confiée en 2010 à la Réunion des musées nationaux (RMN) dans le cadre d’une délégation de service public.
 
@@ -893,7 +885,7 @@ Elles prennent en compte trois facteurs spécifiques :
 Dans ce cadre, les projections sont les suivantes :
 
 <!-- tableau id=p033-t438 pages=33 -->
-en M€
+- **Titre** : en M€
 
 |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -910,10 +902,8 @@ Le Sénat ne pourra donc en tout état de cause financer les investissements pr�
 <!-- p. 34 -->
 <!-- entete-page: 34 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
-## LA CHAÎNE PARLEMENTAIRE
-
 <!-- tableau id=p034-t141 pages=34 -->
-LA CHAÎNE PARLEMENTAIRE
+- **Titre** : LA CHAÎNE PARLEMENTAIRE
 
 |  |
 | --- |
@@ -948,7 +938,7 @@ Comme en 2015, la chaîne supportera en 2016 la charge de l’emprunt de 750 000
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p035-t274 pages=35 -->
-Le tableau suivant récapitule les crédits demandés pour 2016 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2016 par l'Assemblée nationale et le Sénat :
 
 |  | Réalisation 2014 | Dotation 2015 | Dotation 2016 | Variation 2016 / 2015 › en valeur | Variation 2016 / 2015 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -983,10 +973,8 @@ Le Conseil constitutionnel poursuit ainsi son engagement en faveur de la maîtri
 
 Les dépenses de travaux s’élèvent à 1 323 000 € (1,78 M€ en 2015). Ces dépenses de travaux correspondent à la poursuite de rénovation des locaux et des équipements du Conseil constitutionnel.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2016 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p038-t416 pages=38 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2016 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2016 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Total Prévision 2016 |
 | --- | --- | --- | --- | --- |
@@ -1007,10 +995,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2016 ENTRE LES CINQ ACTIONS
 <!-- p. 40 -->
 <!-- entete-page: 40 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2016 -->
 
-### Prévisions budgétaires pour l’année 2016 : frais de fonctionnement et frais de justice
-
 <!-- tableau id=p040-t148 pages=40 -->
-Prévisions budgétaires pour l’année 2016 : frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2016 : frais de fonctionnement et frais de justice
 
 |  | Prévisions |
 | --- | --- |

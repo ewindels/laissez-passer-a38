@@ -326,10 +326,8 @@ Pour mettre en œuvre les investissements, les opérateurs perçoivent des frais
 
 #### B - Vue d’ensemble de l’exécution budgétaire
 
-###### Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
-
 <!-- tableau id=p018-t174 pages=18 -->
-Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
+- **Titre** : Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
 
 |  | AE | AE | AE | AE | AE | AE | CP | CP | CP | CP | CP | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -349,9 +347,9 @@ Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
 | dont rétablissements de crédits | -9 |  |  |  |  | -9 | -9 |  |  |  |  | -9 |
 | (*) hors reports vers 1 |  |  |  |  |  |  |  |  |  |  |  |  |
 | Taux de consommation | 100% | 100% |  | 67% | 78% | 70% | 100% | 100% | 100% | 99,8% | 100% | 99,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus, LFI, LFFG
+- **Source** : Cour des comptes d’après Chorus, LFI, LFFG
+<!-- /tableau -->
 
 En 2023, 263 M€ d’AE sont ouvertes en LFI. Ce montant, faible en comparaison des engagements pris sur l’année (18 Md€), correspond à la budgétisation du fonds pour l’innovation et l’industrie (FII, cf. Chapitre I II -C -2 -). Sur les 9,70 Md€ ouverts pour l’exercice 2023, 9,52 Md€ proviennent des reports des AE non consommées l’année précédente. Les autres mouvements d’AE (cf. C -) ont conduit à une diminution de 85 M€ des crédits ouverts. En 2023, les AE exécutées ont atteint 6,79 Md€ dont 4,91 Md€ et pour le 424, 1,88 Md€ pour le 425. Hormis des mouvements de 9 M€ en loi de fin de gestion (cf. C -), il n’y a pas eu d’AE sur les programmes 421, 422 et 423. En fin d’année, 2,91 Md€ d’AE restent non consommés, soit un taux de consommation de 70 %. Outre le temps nécessaire pour engager les crédits, les reports d’AE sont utilisés pour offrir une flexibilité de gestion des crédits adaptée à la mission d’investissement dans l’économie selon des priorités et une vitesse de mise en œuvre qui sont peu prévisibles.
 
@@ -586,10 +584,8 @@ Source/Note : Cour des comptes d’après données des RAP et Chorus FdC : fonds
 
 Au 31 décembre 2023, 47,61 Md€ d’AE ont été ouvertes au titre des programmes 424 et 425 (cf. annexes n° 6 et 7) et 13,03 Md€ de CP ont couvert ces AE. 73% d’AE restent à couvrir par des CP. Une accélération des CP est prévue en 2024 et 2025. Le calibrage des CP suit la logique d’un rythme de calibrage en fonction du niveau de trésorerie des opérateurs (cf. chapitre I II -D).
 
-###### Tableau n° 2 : AE restant à couvrir par des CP au 31 décembre 2023 (Md€)
-
 <!-- tableau id=p024-t474 pages=24 -->
-Tableau n° 2 :  AE restant à couvrir par des CP au 31 décembre 2023 (Md€)
+- **Titre** : Tableau n° 2 :  AE restant à couvrir par des CP au 31 décembre 2023 (Md€)
 
 | Programme | Action | Enveloppe pluriannuelle › France 2030 au 31/12/2023 | Total des AE ouvertes au 31/12/2023 | CP versés › 2021-2023 | AE restant à couvrir par des CP |
 | --- | --- | --- | --- | --- | --- |
@@ -605,9 +601,9 @@ Tableau n° 2 :  AE restant à couvrir par des CP au 31 décembre 2023 (Md€)
 | 425.3 | Aides à l'innovation « bottom up » | 3,00 | 2,61 | 2,10 | 0,51 |
 | Total programme 425 |  | 10,10 | 9,59 | 4,06 | 5,52 |
 | Total PIA 4 et France 2030 |  | 50,52 | 47,61 | 13,03 | 34,57 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
@@ -626,10 +622,8 @@ Participations financières de l’État (CAS PFE) ;
 
 81% des AE sont ouvertes, depuis 2017, sous forme de subventions et dotations décennales (titre 6), 2 % sous forme d’avances remboursables et 17 % sont attribuées sous forme de prises de participation. Pour PIA 4 et France 2030, il n’y a pas eu d’ouvertures sur le titre 7 (avances remboursables).
 
-###### Tableau n° 3 : répartition par titre des modes de financement des crédits en AE ouvertes par les différents plans d’investissement rattachés à la mission (en Md€)
-
 <!-- tableau id=p025-t385 pages=25-26 -->
-Tableau n° 3 : répartition par titre des modes de financement des crédits en AE ouvertes par les différents plans d’investissement rattachés à la mission (en Md€)
+- **Titre** : Tableau n° 3 : répartition par titre des modes de financement des crédits en AE ouvertes par les différents plans d’investissement rattachés à la mission (en Md€)
 
 | PIA | Année d’ouverture des AE | Subventions et dotations décennales (titre 6) | Prêts et avances remboursables (titre 7) | Prises de participation (CAS PFE) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -677,10 +671,8 @@ Les prises de participation ont la particularité dès lors que ces opérations 
 
 En 2022, le recours aux prises de participation était en net recul depuis le lancement du PIA 3, et les crédits non maastrichtiens ne représentaient plus qu’un quart des crédits de paiement ouverts en 2022. En LFI 2023, 32,85% des CP ouverts en LFI sont des crédits non-maastrichtiens soit +7 points par rapport à 2022 (cf. Tableau n°4). L’assiette totale des CP ouverts en LFI 2023 est de 6,09 Md€, soit près de 1 Md€ de moins qu’en 2022. Cumulés, de 2018 à 2023, ce moyen de financement représente un tiers des CP ouverts en LFI.
 
-###### Tableau n° 4 : crédits de paiement ouverts en LFI pour les PIA 3 et PIA 4 (en Md€ et %)
-
 <!-- tableau id=p027-t511 pages=27 -->
-Tableau n° 4 :  crédits de paiement ouverts en LFI pour les PIA 3 et PIA 4 (en Md€ et %)
+- **Titre** : Tableau n° 4 :  crédits de paiement ouverts en LFI pour les PIA 3 et PIA 4 (en Md€ et %)
 
 | Année | Total des CP ouverts en LFI hors transferts (Md€) | Dont crédits maastrichtiens › en Md€ | Dont crédits maastrichtiens › en % | Dont crédits non maastrichtiens › en Md€ | Dont crédits non maastrichtiens › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -690,9 +682,9 @@ Tableau n° 4 :  crédits de paiement ouverts en LFI pour les PIA 3 et PIA 4 (en
 | 2021 | 3,98 | 2,98 | 74,85 | 1,00 | 25,15 |
 | 2022 | 7,00 | 5,22 | 74,58 | 1,78 | 25,42 |
 | 2023 | 6,09 | 4,09 | 67,15 | 2,00 | 32,85 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et PAP
+- **Source** : Cour des comptes d’après LFI et PAP
+<!-- /tableau -->
 
 [^29]: 29 Au sens de l’article 345 du traité sur le fonctionnement de l’Union européenne, (TFUE), qui reconnaît la liberté des entités publiques de détenir des participations dans les entreprises, sous réserve du respect des dispositions de l’article 107 relatives aux aides d’État (cf. annexe n° 3 de la NEB PIA 2021). 30 Critères d’endettement public et de déficit public, permettant d’apprécier, par rapport à des valeurs de référence, le caractère soutenable de la situation des finances publiques.
 
@@ -767,10 +759,8 @@ L’échéancier prévisionnel des CP pour 2024 et les années suivantes a été
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 5 : échéancier prévisionnel des CP 2024 et suivants (en Md€)
-
 <!-- tableau id=p030-t138 pages=30 -->
-Tableau n° 5 :  échéancier prévisionnel des CP 2024 et suivants (en Md€)
+- **Titre** : Tableau n° 5 :  échéancier prévisionnel des CP 2024 et suivants (en Md€)
 
 | Programme | CP 2024 | CP 2025 | CP 2026 | CP 2027 | CP au-delà de 2027 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -781,9 +771,9 @@ Tableau n° 5 :  échéancier prévisionnel des CP 2024 et suivants (en Md€)
 | 425 | 1,65 | 1,28 | 1,20 | 0,57 | 1,21 | 5,92 |
 | Total | 7,70 | 8,51 | 7,67 | 6,02 | 9,37 | 39,29 |
 | dont 424+425 | 7,34 | 7,84 | 7,26 | 5,76 | 9,27 | 37,48 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 Le calibrage pluriannuel des CP des programmes 424 et 425 est réalisé par le SGPI en tenant compte des éléments suivants :
 
@@ -802,10 +792,8 @@ Si les AE sont toutes ouvertes l’année de lancement d’un nouveau programme 
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
-###### Tableau n° 6 : chronique des AE des programmes 424 et 425 de 2021 à 2023 (en Md€)
-
 <!-- tableau id=p031-t138 pages=31 -->
-Tableau n° 6 :  chronique des AE des programmes 424 et 425 de 2021 à 2023 (en Md€)
+- **Titre** : Tableau n° 6 :  chronique des AE des programmes 424 et 425 de 2021 à 2023 (en Md€)
 
 | Année | 2021 | 2021 | 2022 | 2022 | 2023 | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -816,16 +804,14 @@ Tableau n° 6 :  chronique des AE des programmes 424 et 425 de 2021 à 2023 (en 
 | AE consommées pendant l'exercice | 10,50 | 3,75 | 22,61 | 3,96 | 4,91 | 1,88 | 47,60 |
 | AE annulées en fin d'exercice | 0,00 | -0,05 | 0,00 | -0,04 | 0,00 | 0,00 | -0,09 |
 | AE reportées sur l'exercice suivant | 2,00 | 0,27 | 7,30 | 2,22 | 2,40 | 0,52 | 14,70 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 #### E - Les perspectives associées à la trajectoire budgétaire
 
-###### Tableau n° 7 : état des ouvertures de crédits en LFI, des exécutions (AE et CP) et des décaissements au 31/12/2023 (en Md€)
-
 <!-- tableau id=p031-t414 pages=31 -->
-Tableau n° 7 : état des ouvertures de crédits en LFI, des exécutions (AE et CP) et des décaissements au 31/12/2023 (en Md€)
+- **Titre** : Tableau n° 7 : état des ouvertures de crédits en LFI, des exécutions (AE et CP) et des décaissements au 31/12/2023 (en Md€)
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1074,10 +1060,8 @@ La Cour formule les recommandations suivantes :
 
 Créé en loi de finances initiale pour 2017, le PIA 3 est dans une phase de mise en œuvre qui a vu 81 % de son enveloppe de 10,51 Md€ engagés. Les décaissements de crédits pour les bénéficiaires s’établissement à 4,71 Md€ au troisième trimestre 2023, soit 45 % de l’enveloppe globale.
 
-###### Tableau n° 8 : avancement des programmes du PIA 3 (Md€)
-
 <!-- tableau id=p044-t458 pages=44 -->
-Tableau n° 8 : avancement des programmes du PIA 3 (Md€)
+- **Titre** : Tableau n° 8 : avancement des programmes du PIA 3 (Md€)
 
 | Programme | Enveloppe | Engagement | Contractualisation | Décaissement |
 | --- | --- | --- | --- | --- |
@@ -1085,9 +1069,9 @@ Tableau n° 8 : avancement des programmes du PIA 3 (Md€)
 | 422 - Valorisation de la recherche | 3,69 | 3,13 | 2,79 | 1,92 |
 | 423 - Accélération de la modernisation des entreprises | 4,46 | 3,22 | 3,13 | 1,93 |
 | Total | 10,51 | 8,54 | 8,00 | 4,71 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 Il n’y a pas eu d’ouverture d’AE sur l’exercice 2023 pour les programmes 421, 422 et 423. 369 M€ de CP ont été ouverts sur les trois programmes dont 244 M€ pour le programme 421. Les dotations décennales occupent une part importante des CP ouverts puisqu’elles totalisent 211 M€ soit 57 % du total des ouvertures.
 
@@ -1107,19 +1091,17 @@ Le programme 423 - Accélération de la modernisation des entreprises constitue 
 
 Créés en loi de finances 2021 pour le PIA 4, les programmes 424 et 425 ont connu d’importantes ouvertures d’AE en 2022 au moment du lancement du plan France 2030. Au total, ces programmes couvrent une enveloppe de 50,52 Md€ au 31 décembre 2023. À la différence des programmes 421, 422 et 423, les derniers programmes de la mission, créés plus récemment, sont dans une phase d’engagement et de contractualisation. En effet, 54 % des crédits ont fait l’objet d’un engagement du Premier ministre au 31 décembre 2023 dont la grande majorité en 2023 et moins de 20 % des crédits ont été contractualisés avec les bénéficiaires40. Les décaissements au 31 décembre 2023 ne dépassent pas 9 % de l’enveloppe.
 
-###### Tableau n° 9 : avancement des programmes du PIA 4 et du plan France 2030 (Md€)
-
 <!-- tableau id=p045-t569 pages=45 -->
-Tableau n° 9 : avancement des programmes du PIA 4 et du plan France 2030 (Md€)
+- **Titre** : Tableau n° 9 : avancement des programmes du PIA 4 et du plan France 2030 (Md€)
 
 | Programme | Envelopp e | Engagemen t | Contractualisatio n | Décaissemen t |
 | --- | --- | --- | --- | --- |
 | 424 – Financement des investissements stratégiques | 40,41 | 20,22 | 7,29 | 3,07 |
 | 425 – Financement structurel des écosystèmes d'innovation | 10,10 | 6,77 | 2,89 | 1,28 |
 | Total | 50,52 | 26,99 | 10,18 | 4,35 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 [^40]: 40 Contractualisation au troisième trimestre 2023, donnée SGPI la plus récente.
 
@@ -1195,10 +1177,8 @@ Le TGV du futur d’Alstom et le projet « train léger innovant » visent à d�
 
 Le projet « Autotranfsaero » de Borgwarner SAS France, équipementier mondial automobile de rang 1 qui fournit des composants sur tous les segments des véhicules légers, des utilitaires et des poids lourds. Le projet « Autotranfsaero » vise à amorcer la transformation industrielle du site en diversifiant son activité aujourd’hui exclusivement automobile vers des marchés de l’aéronautique et de la défense pour pérenniser le site. À cette fin, l’entreprise doit adapter son outil industriel pour répondre aux exigences spécifiques de ces secteurs.
 
-###### Tableau n° 10 : indicateurs de performance de l’objectif
-
 <!-- tableau id=p049-t302 pages=49 -->
-Tableau n° 10 :  indicateurs de performance de l’objectif
+- **Titre** : Tableau n° 10 :  indicateurs de performance de l’objectif
 
 | # | Indicateur | Unité | Cible 2030 |
 | --- | --- | --- | --- |
@@ -1208,9 +1188,9 @@ Tableau n° 10 :  indicateurs de performance de l’objectif
 | 4 | Nombre de services territorialisés de transports de personnes automatisés financés par un dispositif France 2030 | Nombre entier | 225 |
 | 5 | Classement mondial de la performance logistique | Rang | 8e (classement de 2029) |
 | 6 | Kilomètres de lignes de desserte fine des territoires (UIC 7 à 9) desservies par un service à partir de trains légers ou très légers mettant en œuvre au moins une solution financée par France 2030 (sign, mat. Roulant…) | Km | 1 000 (cible SA DDM) |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 #### B - Objectif 6 - Innover pour une alimentation saine, durable et traçable
 
@@ -1247,10 +1227,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 France Agrimer (37 %), des grandes entreprises (22 %) et des collectivités territoriales, associations, et entreprises de taille intermédiaire (3 %).
 
-###### Tableau n° 11 : répartition des crédits engagés au titre de l’action 424.4 (en M€)
-
 <!-- tableau id=p051-t185 pages=51 -->
-Tableau n° 11 :  répartition des crédits engagés au titre de l’action 424.4 (en M€)
+- **Titre** : Tableau n° 11 :  répartition des crédits engagés au titre de l’action 424.4 (en M€)
 
 | Typologie bénéficiaires | Montant de l’aide | dont subventions | dont avance remboursable |
 | --- | --- | --- | --- |
@@ -1259,14 +1237,12 @@ Tableau n° 11 :  répartition des crédits engagés au titre de l’action 424.
 | Grandes entreprises | 82,65 | 51,21 | 31,43 |
 | Autres (associations, collectivités terr., entreprises de taille intermédiaire) | 13,09 | 9,33 | 3,75 |
 | Total | 377,62 | 286,92 | 90,69 |
+
+- **Source** : Cour des comptes d’après données du SGPI
 <!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
-
-###### Tableau n° 12 : indicateurs de performance de l’objectif 6
-
 <!-- tableau id=p051-t366 pages=51 -->
-Tableau n° 12 :  indicateurs de performance de l’objectif 6
+- **Titre** : Tableau n° 12 :  indicateurs de performance de l’objectif 6
 
 | # | Indicateur | Unité | Cible 2030 |
 | --- | --- | --- | --- |
@@ -1289,10 +1265,8 @@ Le quatrième levier du plan France 2030 est consacré à la souveraineté numé
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 13 : montant total des engagements par stratégie et pour les trois plus importantes procédures (M€)
-
 <!-- tableau id=p052-t265 pages=52 -->
-Tableau n° 13 : montant total des engagements par stratégie et pour les trois plus importantes procédures (M€)
+- **Titre** : Tableau n° 13 : montant total des engagements par stratégie et pour les trois plus importantes procédures (M€)
 
 | Procédure | Total des crédits engagés (M€) |
 | --- | --- |
@@ -1317,9 +1291,9 @@ Tableau n° 13 : montant total des engagements par stratégie et pour les trois 
 | PEPR | 43 |
 | AMI Développement de technologies cyber innovantes critiques 2 | 18 |
 | Total général | 1 173 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le tableau des bénéficiaires au 31 décembre 2023
+- **Source** : Cour des comptes, d’après le tableau des bénéficiaires au 31 décembre 2023
+<!-- /tableau -->
 
 Les principales actions budgétaires impliquées dans le financement de ce levier sont les actions 1 à 4 du programme 424 - Financement des investissements stratégiques, c’est-à-dire les actions les plus en amont du processus d’innovation. Cela atteste d’un choix du CPM d’investir davantage dans le développement des capacités de recherche ou de démonstration que dans la mise en œuvre ou de mise en production des technologies numériques. En cohérence avec ce choix, l’agence nationale de la recherche (ANR) est le principal opérateur en charge des procédures de sélection des lauréats (près de 53 % des crédits engagés) suivi par Bpi France (46 % des crédits engagés). Dans chacune des stratégies d’accélération, les PEPR apparaissent comme l’un des principaux vecteurs de financement.
 
@@ -1343,10 +1317,8 @@ Certaines procédures importantes ont débuté au cours de l’exercice 2023 :
 
 - les AAP « solutions d’intelligence artificielle embarquée » qui visent à soutenir les innovations matérielles et logicielles liées aux applications d’IA embarquée depuis leur conception jusqu’à la démonstration de leur efficacité en situation réelle, et « briques d’intelligence artificielle » qui ambitionne de soutenir les innovations matérielles, logicielles et systèmes soutenant la maturation et la démonstration de systèmes fonctionnels critiques intégrant de l’intelligence artificielle de confiance, ont été lancés en juin 2023.
 
-###### Tableau n° 14 : principaux indicateurs de performance associés au levier 4
-
 <!-- tableau id=p053-t479 pages=53 -->
-Tableau n° 14 : principaux indicateurs de performance associés au levier 4
+- **Titre** : Tableau n° 14 : principaux indicateurs de performance associés au levier 4
 
 | Indicateur | Cible 2030 |
 | --- | --- |
@@ -1357,9 +1329,9 @@ Tableau n° 14 : principaux indicateurs de performance associés au levier 4
 | Qubits utiles dans les ordinateurs quantiques | 4 000 |
 | Production de solutions 5G proposées en partie sur le territoire national et en partie en Europe | Trajectoire non définissable à ce stade |
 | Nombre d’ETI cyber françaises | Trajectoire non définissable à ce stade |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la maquette de performance du SGPI
+- **Source** : Cour des comptes d’après la maquette de performance du SGPI
+<!-- /tableau -->
 
 [^43]: 43 CSIA, France 2030 : Lancement maîtrisé d’un plan d’investissement à impacts majeurs, première évaluation in itinere, juin 2023 (page 221).
 
@@ -1381,10 +1353,8 @@ L’enveloppe pluriannuelle totale dédiée aux programmes 424 et 425 est de 50,
 
 Bpifrance est le premier opérateur en volume d’ouverture d’AE en raison des engagements du PIA 4 et de France 2030.
 
-###### Tableau n° 15 : répartition des AE consommées par programmes et opérateurs des PIA 3 et 4 au 31 décembre 2023 (en Md€)
-
 <!-- tableau id=p055-t624 pages=55-56 -->
-Tableau n° 15 : répartition des AE consommées par programmes et opérateurs des PIA 3 et 4 au 31 décembre 2023 (en Md€)
+- **Titre** : Tableau n° 15 : répartition des AE consommées par programmes et opérateurs des PIA 3 et 4 au 31 décembre 2023 (en Md€)
 
 | Programme | Bpifrance | ANR | ADEME | CDC | Autres (Etat) | Total AE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1405,10 +1375,8 @@ Source/note : Cour des comptes d’après données du SGPI / Les enveloppes ne p
 
 D’autre part, la mobilisation des moyens financiers des opérateurs au profit des bénéficiaires finaux est suivie par deux indicateurs : les engagements (décision du Premier ministre et contractualisation) et les décaissements (versement effectif de fonds au bénéficiaire)44. Concernant le suivi des décaissements, dont l’information remonte des opérateurs au SGPI, des difficultés subsistent pour obtenir des chiffres fiables concordant avec les montant totaux attendus. En l’attente d’un système d’information fonctionnel, le SGPI doit effectuer des retraitements manuels qui sont source d’erreur. Un outil informatique, dont l’objectif est une remontée fiable des décaissements, doit être déployé dans les meilleurs délais.
 
-###### Tableau n° 16 : répartition des engagements et décaissements au 31 décembre 2023 au titre des programmes 424 et 425 (en Md€)
-
 <!-- tableau id=p056-t410 pages=56 -->
-Tableau n° 16 : répartition des engagements et décaissements au 31 décembre 2023 au titre des programmes 424 et 425 (en Md€)
+- **Titre** : Tableau n° 16 : répartition des engagements et décaissements au 31 décembre 2023 au titre des programmes 424 et 425 (en Md€)
 
 | Opérateur | Enveloppe pluriannuelle (AE) | Engagements | %engagements /enveloppe | Décaissements |
 | --- | --- | --- | --- | --- |
@@ -1453,10 +1421,8 @@ Au 31 décembre 2023, le montant total des engagements auprès des bénéficiair
 
 C’est principalement le programme 424 qui a été engagé pour 20,96 Md€ et 4 977 projets (dont 10,49 Md€ pour les grandes entreprises). Le programme 425 a été engagé à hauteur de 6,77 Md € et 1 123 projets. Le déploiement des engagements s’accroît sensiblement entre les exercices 2021 et 2023. En 2021, le montant total des engagements auprès des bénéficiaires s’élève à 2,68 Md€. Il est de 7,23 Md€ en 2022 et 18,22 Md€ en 2023.
 
-###### Tableau n° 17 : engagements des programmes 424 et 425 au 31/12/2023 (en Md€)
-
 <!-- tableau id=p058-t454 pages=58 -->
-Tableau n° 17 :  engagements des programmes 424 et 425 au 31/12/2023 (en Md€)
+- **Titre** : Tableau n° 17 :  engagements des programmes 424 et 425 au 31/12/2023 (en Md€)
 
 |  | Programme 424 › Nombre de projets | Programme 424 › Montant | Programme 425 › Nombre de projets | Programme 425 › Montant |
 | --- | --- | --- | --- | --- |
@@ -1469,9 +1435,9 @@ Tableau n° 17 :  engagements des programmes 424 et 425 au 31/12/2023 (en Md€)
 | Autres47 | 132 | 0,25 | 240 | 0,47 |
 | Non communiqué48 | 21 | 1,70 | 33 | 3 |
 | Total | 4 977 | 20,96 | 1 123 | 6,77 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 [^47]: 47 Autres : associations, fondations, personnes physiques, laboratoires. 48 Opérations spécifiques sans bénéficiaires.
 
@@ -1491,10 +1457,8 @@ Six opérateurs interviennent, de façon très inégale quant aux montants finan
 
 Les interventions du CNES et de la DGAC sont limitées à des projets spécifiques. Pour le CNES, il s’agit de la stratégie « lanceur réutilisable et nano-satellites » pour l’objectif 9 et pour la DGAC, il s’agit de projets dans le cadre de la stratégie « avion bas carbone » pour l’objectif 4.
 
-###### Tableau n° 18 : financements des opérateurs (en Md€)
-
 <!-- tableau id=p059-t498 pages=59 -->
-Tableau n° 18 :  financements des opérateurs (en Md€)
+- **Titre** : Tableau n° 18 :  financements des opérateurs (en Md€)
 
 | Opérateur | Entreprises | EP et ONR* | Collect territ | Autres ** | Spécifique*** | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1587,7 +1551,7 @@ La Cour a demandé à accéder aux évaluations ex-ante des principaux projets a
 Les fonds sans personnalité juridique (FSPJ) sont des véhicules financiers contrôlés par l’État et dont la gestion est confiée à des tiers50. Les ressources qui leur sont attribuées ne figurent pas au budget de l’État, hormis leur abondement initial, et leurs dépenses sont effectuées hors du budget de l’État. De plus, les ressources et les dépenses des FSPJ ne sont pas systématiquement comptabilisées par l’organisme gestionnaire. Depuis 2017, la Cour souligne que ces fonds contribuent à la fragmentation du pilotage des finances publiques et préconise leur remise en ordre. Quatorze FSPJ sont actuellement utilisés pour mettre en œuvre certaines actions de la mission (cf. Tableau n° 19 : ). Parmi ces fonds d’investissement, quatre réalisent des investissements en fonds d’investissement, pour un total de 3,05 Md€, ce qui les classe dans la catégorie des fonds de fonds (cf. colonne correspondante dans le tableau infra).
 
 <!-- tableau id=p062-t471 pages=62 -->
-Tableau n° 19 :  enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
+- **Titre** : Tableau n° 19 :  enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
 
 | Programme Nom | Fonds de fonds | AE | CP | Contractualisé | Décaissé |
 | --- | --- | --- | --- | --- | --- |
@@ -1621,9 +1585,9 @@ AUTRES ÉLÉMENTS EN VUE DE L’ÉVALUATION BUDGÉTAIRE D’ENSEMBLE
 |  | French tech souveraineté (2020) |  | 900 | 500 | 239 | 224 |
 |  | Fond Deep Tech (2023) |  | 100 | 100 | 0 | 0 |
 |  | Fonds national d’amorçage 3 (2023) |  | 400 | 250 | 0 | 0 |
-<!-- /tableau -->
 
-Source : « jaune » investir pour la France de 2030 complétée de données fournies par le SGPI
+- **Source** : « jaune » investir pour la France de 2030 complétée de données fournies par le SGPI
+<!-- /tableau -->
 
 Au cours de l’exercice 2023, les principales nouveautés concernant les FSPJ ont été portées par l’action 05 Accélération de la croissance (fonds propres) du programme 424 et par l’action 03 Aides à l'innovation « bottom-up » (fonds propres) du programme 425, toutes deux dédiées aux financements en fonds propres. L’année 2023 a été marqué par une forte croissance de ce mode d’investissement puisque quatre nouveaux FSPJ ont été créés pour un total de 2 Md€ d’engagements à terme (deep tech, fonds national d’amorçage 3, métaux critiques et scale up Europe).
 
@@ -1640,10 +1604,8 @@ En 2023, les retours financiers présentés dans le rapport relatif aux investis
 
 2030 et un relatif rapprochement des retours exécutés avec les retours prévisionnels. Pourtant, de nombreux défauts subsistent dans l’information sur les retours financiers (voir infra).
 
-###### Tableau n° 20 : retours financiers réalisés et prévisionnels par nature pour tous les PIA et France 2030 (en M€)
-
 <!-- tableau id=p064-t203 pages=64 -->
-Tableau n° 20 : retours financiers réalisés et prévisionnels par nature pour tous les PIA et France 2030 (en M€)
+- **Titre** : Tableau n° 20 : retours financiers réalisés et prévisionnels par nature pour tous les PIA et France 2030 (en M€)
 
 | Type de retour | Nature des retours |  | Retours réalisés › 2010-2022 | 2023 | Retours prévisionnels | Retours prévisionnels › 2024 | Retours prévisionnels › 2025 | Retours prévisionnels › 202 6 | Retours prévisionnels › Après 2026 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1657,9 +1619,9 @@ Tableau n° 20 : retours financiers réalisés et prévisionnels par nature pour
 | › Fonds propres |  |  | 901 |  |  | - | - | - | - | 924 |
 | › | (cessions liquidation) |  |  |  | 3 |  |  |  |  |  |
 | Total | Total |  | 3 560 | 75 2 |  | 38 0 | 1 116 | 67 3 | 523 | 6 904 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du rapport investir pour la France de 2030 annexé au PLF 2024
+- **Source** : Cour des comptes d’après les données du rapport investir pour la France de 2030 annexé au PLF 2024
+<!-- /tableau -->
 
 Afin d’alimenter le rapport sur les investissements d’avenir annexé au projet de loi finances, les opérateurs remontent chaque année (avant le 15 janvier) les retours qu’ils ont constatés au cours de l’année achevée. En dépit des recommandations de la Cour, l’information fournie dans ce rapport souffre d’important défauts. D’abord, les écarts constatés d’une année sur l’autre, y compris dans la partie réalisée, attestent de la faible qualité de l’information financière. À titre d’exemple, en 2023, l’action innovation de rupture PSIM 2 indique des recettes totales pour les investissements en fonds propres de 45,6 M€ entre 2011 et 2022 alors que l’année précédente, cette même action indiquait un total de 56,4 M€ pour les retours réalisés entre 2011 et 2021. Concernant les prêts et les avances remboursables, dont l’information est réputée plus fiable, le total des avances remboursables pour l’action recherche aéronautique baisse de 2 Md€ entre 2022 et 2023 sans qu’une explication ne soit fournie. De même, l’action refinancement OSEO voit son réalisé bondir de 500 M€ sans qu’aucune prévision ne l’indique et alors que ce chiffre avait chuté du même montant un an auparavant. Par ailleurs, cette représentation ne fait pas la distinction entre les PIA 1 et 2 qui ont été lancés depuis de nombreuses années et les PIA 3, 4 et France 2030 qui sont dans une mission budgétaire dédiée et qui sont plus récents. Enfin, ces retours ne font pas la distinction entre les crédits constatés par les opérateurs et ceux inscrits dans comptes de l’État.  À ce jour, rien ne permet de garantir que les montants indiqués sont comptabilisés dans le budget de l’État et encore moins inscrit au budget général soumis au vote du Parlement. L’information à la représentation nationale souffre donc d’importants défauts car elle ne peut rendre compte de la rentabilité des projets dans lesquels l’État investit, ni du niveau des pertes déjà constatées.
 
@@ -1712,10 +1674,8 @@ Dans le cas des frais de gestion, l’indicateur a été supprimé en 2023.  La 
 
 Concernant le programme 424, quatre indicateurs ont été mis en place en 2022 pour répondre notamment aux recommandations de la Cour. Ces indicateurs couvrent l’ensemble des actions du programme, à l’exception de l’action 05 Accélération de la croissance (fonds propres) qui n’est pas traitée de manière spécifique, tout en restant en nombre limité. Ils constituent donc un progrès pour construire cette maquette de performance.
 
-###### Tableau n° 21 : indicateurs de performance du programme 424
-
 <!-- tableau id=p067-t566 pages=67 -->
-Tableau n° 21 :  indicateurs de performance du programme 424
+- **Titre** : Tableau n° 21 :  indicateurs de performance du programme 424
 
 | Objectifs | Indicateur › Mobiliser la recherche | Sous-indicateur › Part des publications issues des laboratoires participant aux PEPR des stratégies | 2023 | Cible | Cible › 2024 | Cible › 2025 | Cible › 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1736,16 +1696,14 @@ Tableau n° 21 :  indicateurs de performance du programme 424
 | › |  | % de projets ayant atteint leurs TRL56 cibles | Non déterminé |  | Non déterminé | Non déterminé | Non déterminé |
 | › Soutenir l'industrialisation | Création de nouveaux | Création de nouveaux sites industriels soutenus par |  |  |  |  |  |
 | › dans les filières d'avenir | sites industriels | France 2030 dans le total des nouveaux sites industriels créés en France |  | Non déterminé | 286 | 301 | 316 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP 2024
+- **Source** : Cour des comptes d’après PAP 2024
+<!-- /tableau -->
 
 Concernant le programme 425, la maquette a été enrichie en 2022. Comme pour le programme 424, il n’existe pas d’indicateurs spécifiques pour l’action en fonds propres et le projet annuel de performance indique le lien fort entre la maquette de performance et la démarche d’évaluation in itinere en cours de construction. Une attention particulière sera portée à la Cour s’assurera de la mise en œuvre opérationnelle de cette démarche.
 
-###### Tableau n° 22 : indicateurs de performance du programme 425
-
 <!-- tableau id=p068-t519 pages=68 -->
-Tableau n° 22 :  indicateurs de performance du programme 425
+- **Titre** : Tableau n° 22 :  indicateurs de performance du programme 425
 
 | Objectifs › Transformer le | Indicateur › Effet de levier des financements de l'enseignement | Sous-indicateur › Part Effet de levier des financements de l'enseignement supérieur et de la recherche sur des cofinancements publics et privés des publications | Cible › 2023 | Cible › 2024 | Cible › 2025 | Cible › 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1767,9 +1725,9 @@ AUTRES ÉLÉMENTS EN VUE DE L’ÉVALUATION BUDGÉTAIRE D’ENSEMBLE
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 2023 | 2024 | 2025 | 2026 |
 | › nouveaux sites industriels | Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables | Écart entre le taux de croissance à 3 ans du CA des entreprises soutenues par les aides à l'innovation de Bpifrance Financement et celui des entreprises similaires | >0 | >0 | >0 | >0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP 2024
+- **Source** : Cour des comptes d’après PAP 2024
+<!-- /tableau -->
 
 Malgré l’absence d’évolution de la maquette depuis 2022, certains indicateurs ne disposent toujours pas de cibles en 2023. De plus, le SGPI n’étant pas à ce jour en capacité de consolider les différentes données afin de vérifier l’atteinte de ces indicateurs pour 2023, un point de vigilance doit être porté sur sa capacité à mettre en œuvre les dispositifs de collecte de données nécessaires. Il est également à noter une forte interrogation sur la fiabilité des cibles à atteindre pour les années à venir.
 
@@ -1829,10 +1787,8 @@ En 2023 le SGPI n’a pas appliqué le décret 2013-121 et, malgré les engageme
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-###### Tableau n° 23 : projets 2023 qui n’ont pas été soumis à l’ECE (en Md€)
-
 <!-- tableau id=p072-t189 pages=72 -->
-Tableau n° 23 :  projets 2023 qui n’ont pas été soumis à l’ECE (en Md€)
+- **Titre** : Tableau n° 23 :  projets 2023 qui n’ont pas été soumis à l’ECE (en Md€)
 
 | Opérateur | Nom du projet | Nom du porteur | Montant |
 | --- | --- | --- | --- |
@@ -1843,14 +1799,12 @@ Tableau n° 23 :  projets 2023 qui n’ont pas été soumis à l’ECE (en Md€
 | › BPI | Veymont | Verkor | 0,58 |
 | › BPI | IPCEI MECT 2026 | ST Microelectronics France | 0,45 |
 | › BPI | Nuward | Nuward SAS | 0,30 |
+
+- **Source** : Cour des comptes d’après données SGPI
 <!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
-
-###### Tableau n° 24 : évaluations réalisées en 2023
-
 <!-- tableau id=p072-t395 pages=72 -->
-Tableau n° 24 :  évaluations réalisées en 2023
+- **Titre** : Tableau n° 24 :  évaluations réalisées en 2023
 
 | Intitulé | Date de livraison | Type d’évaluation |
 | --- | --- | --- |
@@ -1864,9 +1818,9 @@ Tableau n° 24 :  évaluations réalisées en 2023
 | ››› Satisfaction des lauréats et non-lauréats (rapport du Comité de surveillance) | Octobre 2023 | In itinere |
 | ››› Délais d’instruction (rapport du Comité de surveillance) | Juin 2023 | In itinere |
 | ›› Recherche en matière de sûreté nucléaire (RSNR) | Juin 2023 | Ex post |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 Même si les démarches d’évaluations semblent être prises en compte par l’ensemble des administrations et des opérateurs chargés de la mise en œuvre de France 2030, elles ne sont aujourd’hui pas suffisamment généralisées et consolidées pour garantir leur bonne intégration au cycle de décision d’investissement. À titre d’exemple, le volet régional du PIA 3 n’a pas été évalué avant le lancement du volet régional de France 2030 ce qui ne permet pas une intégration
 
@@ -1940,10 +1894,8 @@ La Cour formule les recommandations suivantes :
 
 78
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p078-t143 pages=78 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2095,10 +2047,8 @@ Source : SGPI, Rapport relatif à la mise en œuvre et au suivi des investisseme
 
 ##### Annexe n° 4 : conventions tripartites de France 2030 régionalisé
 
-###### Tableau n° 25 : répartition des financements État-Région par région (en M€)
-
 <!-- tableau id=p083-t163 pages=83 -->
-Tableau n° 25 :  répartition des financements État-Région par région (en M€)
+- **Titre** : Tableau n° 25 :  répartition des financements État-Région par région (en M€)
 
 | Régions | Etat convention | Part État | Part région | Engagements total |
 | --- | --- | --- | --- | --- |
@@ -2121,19 +2071,17 @@ Tableau n° 25 :  répartition des financements État-Région par région (en M�
 | Corse | Signée | 2,5 | 2,5 | 5 |
 | Martinique | Signée | 2,7 | 2,7 | 5,4 |
 | TOTAL |  | 500 | 395 | 728 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du SGPI
+- **Source** : Cour des comptes d’après les données du SGPI
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: COUR DES COMPTES -->
 
 84
 
-##### Annexe n° 5 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2022 et 2023 (en Md€)
-
 <!-- tableau id=p084-t168 pages=84 -->
-Annexe n° 5 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2022 et 2023 (en Md€)
+- **Titre** : Annexe n° 5 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2022 et 2023 (en Md€)
 
 | Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Programmation 2023 › Enveloppe au 31 décembre 2023 | Programmation 2023 › Engagement auprès des bénéficiaires finaux au 31 décembre 2023 | Programmation 2022 › Enveloppe au 31 décembre 2022 | Programmation 2022 › Engagement auprès des bénéficiaires finaux au 31 décembre 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2157,19 +2105,17 @@ Annexe n° 5 : programmation financière prévisionnelle avec réserve et engage
 | Frais de gestion |  |  | 1,10 |  |  |  |
 | Evaluation |  |  | 0,05 |  |  |  |
 | Total |  |  | 53,10 | 29,93 | 57,00 | 11,72 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 <!-- p. 85 -->
 <!-- entete-page: ANNEXES -->
 
 85
 
-##### Annexe n° 6 : enveloppe de la programmation pluriannuelle, hors réserve, (en Md€) au 31 décembre 2023
-
 <!-- tableau id=p085-t152 pages=85 -->
-Annexe n° 6 : enveloppe de la programmation pluriannuelle, hors réserve, (en Md€) au 31 décembre 2023
+- **Titre** : Annexe n° 6 : enveloppe de la programmation pluriannuelle, hors réserve, (en Md€) au 31 décembre 2023
 
 | Programme | Mission Investir pour la France 2030 en Md€ | Enveloppe pluriannuelle totale France 2030 au 31 décembre 2022 | Mouvement 2023 | Enveloppe pluriannuelle totale France 2030 au 31 décembre 2023 |
 | --- | --- | --- | --- | --- |
@@ -2195,10 +2141,8 @@ Source / notes : Cour des comptes d’après données du SGPI / *y compris trans
 
 <!-- p. 86 -->
 
-##### Annexe n° 7 : flux budgétaire par opérateur et par programme au 31 décembre 2023 (en Md€)
-
 <!-- tableau id=p086-t181 pages=86 -->
-Annexe n° 7 : flux budgétaire par opérateur et par programme au 31 décembre 2023 (en Md€)
+- **Titre** : Annexe n° 7 : flux budgétaire par opérateur et par programme au 31 décembre 2023 (en Md€)
 
 | Programme | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › Ademe › AE | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › Ademe › CP | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › ANR › AE | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › ANR › CP | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › BPI › AE | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › BPI › CP | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › CDC › AE | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › CDC › CP | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › Autres (Etat) › AE | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › Autres (Etat) › CP | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › Total › AE | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › Total › CP | Cycle budgétaire - AE/CP consommés au 31/12/2023 (Etat-opérateurs) › Reste à répart ir en AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2236,9 +2180,9 @@ Annexe n° 7 : flux budgétaire par opérateur et par programme au 31 décembre 
 | + |  |  |  |  |  | 0 |  |  |  |  |  |  |  |
 | Sous-total Mission | 8,4 | 1,1 | 8,6 | 1,9 | 26,6 | 8,4 | 3,0 | 1,3 | 0,76 | 0,20 | 47,6 | 13,0 | 2,91 |
 | IF30* | 0 | 2 | 7 | 0 | 8 | 4 | 9 | 9 |  |  | 0 | 3 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->
 
 <!-- p. 87 -->
 
@@ -2246,10 +2190,8 @@ ANNEXES
 
 87
 
-##### Annexe n° 8 : flux extra-budgétaire par opérateur et par programme au 31 décembre 2023 (en Md€)
-
 <!-- tableau id=p087-t181 pages=87-88 -->
-Annexe n° 8 : flux extra-budgétaire par opérateur et par programme au 31 décembre 2023 (en Md€)
+- **Titre** : Annexe n° 8 : flux extra-budgétaire par opérateur et par programme au 31 décembre 2023 (en Md€)
 
 | Progra mme › P424 - Financement des investissements stratégiques | Mission Investir pour la France 2030 › P424 - Financement des investissements stratégiques | Ademe › E › 2,2 2 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › Ademe › D › 0,1 8 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › ANR › E › 3,6 2 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › ANR › D › 0,7 2 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › BPI › E › 13, 41 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › BPI › D › 1,8 3 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › CDC › E › 0,9 7 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › CDC › D › 0,3 4 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › Total › E › 20, 22 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › Total › Rest e à enga ger › 20,1 9 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › Total › D › 3,0 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2287,10 +2229,8 @@ ANNEXES
 
 89
 
-##### Annexe n° 9 : objectifs et Jalons PNRR suivi par le SGPI
-
 <!-- tableau id=p089-t165 pages=89-90 -->
-Annexe n° 9 : objectifs et Jalons PNRR suivi par le SGPI
+- **Titre** : Annexe n° 9 : objectifs et Jalons PNRR suivi par le SGPI
 
 | Nom de la mesure | Dénomination | Objectif quantitatif / indicateur qualitatif | Description | Calendri er | Demand e de paiemen t n° |  | Mécanisme de vérification |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2321,6 +2261,6 @@ ANNEXES
 | Nom de la mesure | Dénomination | Objectif quantitatif / indicateur qualitatif | Description | Calendri er | Demand e de paiemen t n° |  | Mécanisme de vérification projet ; b) les destinataires ; et c) le lieu. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C9.I8 PIA4 - Soutien aux écosystèmes d’enseigneme nt, de recherche, de valorisation et d’innovation | Attribution des marchés – décision d’exécution du Premier ministre | Rapport du secrétariat général pour l’investissement (SGPI) | Décision d’exécution de la Première ministre à l’issue des appels à propositions/app els à manifestation d’intérêt lancés dans le cadre du jalon 9-18; autorisant la contractualisatio n avec les bénéficiaires au moyen de conventions d’octroi de fonds à signer pour tous les bénéficiaires. | T4 2023 |  | 3 | Décision d’exécution signée par le Premier ministre à l’issue des appels à propositions/app els à manifestation d’intérêt lancés dans le cadre du jalon 9-18, en vue de permettre la contractualisatio n avec les destinataires au moyen de conventions d’octroi de fonds signées avec tous les destinataires. Pour chaque appel, la liste des projets retenus, assortie des indications et éléments suivants : a) la description du projet; b) les destinataires; et c) le lieu. |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du SGPI
+- **Source** : Cour des comptes d’après données du SGPI
+<!-- /tableau -->

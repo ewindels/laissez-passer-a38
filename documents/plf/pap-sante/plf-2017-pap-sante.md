@@ -135,7 +135,7 @@ Le programme 204 contribue aussi au financement de la politique de sécurité sa
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p009-t168 pages=9 -->
-Plafonds de la mission (en millions d’euros)
+- **Titre** : Plafonds de la mission (en millions d’euros)
 
 |  | LFI 2015 hors contribution de l’État au CAS pensions | LFI 2016 hors contribution de l’État au CAS pensions | PLF 2017 hors contribution de l’État au CAS pensions | PLF 2017 |
 | --- | --- | --- | --- | --- |
@@ -173,7 +173,7 @@ Il convient enfin de préciser que pour les indicateurs de programme, sauf excep
 ### Indicateur MSA.1.1 : Etat de santé perçue - Pourcentage de la population de 16 ans et plus se déclarant en
 
 <!-- tableau id=p010-t316 pages=10 -->
-bonne ou très bonne santé générale (du point de vue du citoyen)
+- **Titre** : bonne ou très bonne santé générale (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -269,7 +269,9 @@ Le programme 183, piloté par la direction de la sécurité sociale (DSS), bén�
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p015-t296 pages=15 unite="(en milliers d’euros)" -->
+<!-- tableau id=p015-t296 pages=15 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P183 – Protection maladie | 823 213 |  | \+1 121 | 824 334 | \+0,1 % |
@@ -453,7 +455,7 @@ Le tabagisme reste l’un des problèmes de santé publique les plus importants 
 ### INDICATEUR 1.1 Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p022-t575 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -482,7 +484,7 @@ Afin de renforcer le réflexe de vaccination, il convient d’améliorer l’inf
 ### INDICATEUR 1.2 Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p023-t278 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -521,7 +523,7 @@ Les années 2014 et 2015 sont donc une période de transition entre l’utilisat
 ### INDICATEUR 1.3 Prévalence du tabagisme quotidien en population de 15 ans à 75 ans
 
 <!-- tableau id=p024-t208 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,7 +592,7 @@ La mesure du délai de prise en compte des signalements s’inscrit dans le cadr
 ### INDICATEUR 2.1 Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p025-t420 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -627,7 +629,7 @@ Les leviers d’action permettant d’obtenir cette amélioration reposent princ
 ### INDICATEUR 2.2 Pourcentage de signalements traités en 1h
 
 <!-- tableau id=p026-t306 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,7 +662,7 @@ Les cibles retenues pour la période triennale 2015-2017 ont été établies en 
 ### INDICATEUR 2.3 Délai de traitement des autorisations de mise sur le marché (AMM)
 
 <!-- tableau id=p027-t221 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -687,10 +689,8 @@ L’agence a poursuivi en 2016 ses projets d’optimisation des processus, notam
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t255 pages=28 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -705,10 +705,8 @@ L’agence a poursuivi en 2016 ses projets d’optimisation des processus, notam
 | Total | 358 315 255 | 73 464 261 | 431 779 516 | 18 000 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t519 pages=28 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -728,10 +726,8 @@ L’agence a poursuivi en 2016 ses projets d’optimisation des processus, notam
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t255 pages=29 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -747,10 +743,8 @@ L’agence a poursuivi en 2016 ses projets d’optimisation des processus, notam
 | Total | 301 030 001 | 195 795 082 | 496 825 083 | 18 000 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t540 pages=29 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -769,10 +763,8 @@ L’agence a poursuivi en 2016 ses projets d’optimisation des processus, notam
 <!-- p. 30 -->
 <!-- entete-page: 30 Prévention, sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p030-t237 pages=30 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -796,10 +788,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
-
-<!-- tableau id=p031-t352 pages=31-32 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
+<!-- tableau id=p031-t352 pages=31-32 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -831,10 +822,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p033-t224 pages=33 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -861,10 +850,8 @@ Les évolutions concernent essentiellement les opérateurs avec la fusion en mai
 
 L’action 13 du PLF 2016 « Prévention des risques infectieux et des risques liés aux soins » a été supprimée avec une répartition des crédits correspondants entre les actions 12, 14, 16 et 17.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p033-t725 pages=33 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -878,10 +865,9 @@ MESURES DE TRANSFERTS
 
 Ce transfert en provenance du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » correspond à l’extension en année pleine du transfert des effectifs des cellules interrégionales d’épidémiologie (CIRE) acté en 2015 au profit de l’InVS. Il est réalisé cette année au profit de l’ANSP.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p034-t231 pages=34 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p034-t231 pages=34 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -908,20 +894,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p035-t187 pages=35 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 31 081 444 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 492 349 254 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 492 949 896 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 29 618 035 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p035-t322 pages=35 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -933,10 +915,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 451 079 516 | 5 541 200 | 1 300 000 | 21 476 835 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p035-t542 pages=35 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -956,10 +936,8 @@ Les engagements non couverts par des paiements au 31 décembre 2016 s’élèven
 
 ACTION N° 11 43,5 %
 
-### Pilotage de la politique de santé publique
-
 <!-- tableau id=p036-t222 pages=36 -->
-Pilotage de la politique de santé publique
+- **Titre** : Pilotage de la politique de santé publique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -994,10 +972,8 @@ Elle se traduit aussi dans le soutien apporté aux programmes de l’Institut de
 
 - Développement et exploitations des SI L’usage des outils numériques est aujourd’hui devenu indispensable pour améliorer l’exercice des missions de santé : collecte des informations, diffusion à tous ceux qui ont à en connaître, surveillance des populations, alerte relative aux événements indésirables, gestion des crises et recherche épidémiologique,…
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t330 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1126,10 +1102,8 @@ L’office national d’indemnisation des accidents médicaux (ONIAM) assure, po
 
 ACTION N° 12 0,3 %
 
-### Santé des populations
-
 <!-- tableau id=p041-t255 pages=41 -->
-Santé des populations
+- **Titre** : Santé des populations
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1185,10 +1159,8 @@ Elle s’appuie sur le programme national d’amélioration de la politique vacc
 <!-- p. 43 -->
 <!-- entete-page: PLF 2017 Prévention, sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 43 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t156 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1231,7 +1203,7 @@ Ces crédits sont prévus pour soutenir des associations nationales œuvrant à 
 Ces crédits sont prévus pour soutenir des associations nationales et des sociétés savantes œuvrant à la communication auprès du public et à l’information et la formation des professionnels pour améliorer le taux de couverture vaccinale. Ces actions s’inscrivent dans le cadre du plan de rénovation de la politique vaccinale et s’appuieront sur les propositions issues de la concertation citoyenne organisée en 2016.
 
 <!-- tableau id=p044-t310 pages=44 -->
-ACTION N° 14 13,0 % Prévention des maladies chroniques et qualité de vie des malades
+- **Titre** : ACTION N° 14 13,0 % Prévention des maladies chroniques et qualité de vie des malades
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1307,10 +1279,8 @@ Touchant près de 15 millions de personnes, les maladies chroniques, dans leur e
 
 La lutte contre le VIH/Sida et les IST, les hépatites virales et la tuberculose s’intègre dans les volets « prévention », « lutte contre les inégalités de santé » et « organisation du parcours de santé des patients » de la SNS. La lutte contre la tuberculose est engagée en France depuis des décennies, dans le cadre du programme national de lutte contre la tuberculose (PNLT).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t615 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1399,10 +1369,8 @@ Les prévisions de dépenses s’élèvent à :
 
 ACTION N° 15 4,5 %
 
-### Prévention des risques liés à l'environnement et à l'alimentation
-
 <!-- tableau id=p049-t318 pages=49 -->
-Prévention des risques liés à l'environnement et à l'alimentation
+- **Titre** : Prévention des risques liés à l'environnement et à l'alimentation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1437,10 +1405,8 @@ Ces crédits regroupent également des dépenses d’intervention sous forme de 
 <!-- p. 50 -->
 <!-- entete-page: 50 Prévention, sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t156 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1516,10 +1482,8 @@ La participation à de nombreux travaux nationaux, européens et internationaux 
 
 ACTION N° 16 0,3 %
 
-### Veille et sécurité sanitaire
-
 <!-- tableau id=p052-t716 pages=52 -->
-Veille et sécurité sanitaire
+- **Titre** : Veille et sécurité sanitaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1563,10 +1527,8 @@ Des évolutions dans la répartition des compétences sont à noter en 2017 :
 
 Cette sous action finance le fonctionnement de la plate-forme téléphonique ACTICALL, activée lors de situations sanitaires exceptionnelles telles les épisodes de canicule, pour répondre aux interrogations du public. Par ailleurs, la DGS conduit une politique d’exercices de crises sanitaires visant à renforcer la préparation et la professionnalisation de l’ensemble des acteurs concernés. L’action 16 contribue à financer cette politique, prépondérante dans le contexte actuel de menaces, notamment terroristes. Enfin, la DGS a été certifiée ISO9001 en 2015 sur une partie de ses activités. L’action 16 participe au financement non seulement du maintien de cette accréditation, mais aussi de la poursuite du déploiement de cette démarche.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t290 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1609,10 +1571,8 @@ Les crédits sont consacrés au fonctionnement du Centre national d’expertise 
 
 ACTION N° 17 30,2 %
 
-### Politique des produits de santé et de la qualité des pratiques et des soins
-
 <!-- tableau id=p055-t207 pages=55 -->
-Politique des produits de santé et de la qualité des pratiques et des soins
+- **Titre** : Politique des produits de santé et de la qualité des pratiques et des soins
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1632,10 +1592,8 @@ Cette action rassemble les crédits dédiés aux politiques publiques visant à 
 
 - la conception des politiques relatives à la qualité et à la sécurité des éléments et produits du corps humain ainsi que les règles éthiques et les modalités d’encadrement des activités liées à ces éléments et produits.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t482 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1686,10 +1644,8 @@ Les crédits seront alloués au département de santé publique du Centre hospit
 
 ### ACTION N° 18
 
-### Projets régionaux de santé
-
 <!-- tableau id=p056-t526 pages=56 -->
-Projets régionaux de santé
+- **Titre** : Projets régionaux de santé
 
 |  |
 | --- |
@@ -1709,10 +1665,8 @@ Projets régionaux de santé
 
 ACTION N° 19 8,3 %
 
-### Modernisation de l'offre de soins
-
 <!-- tableau id=p057-t164 pages=57 -->
-Modernisation de l'offre de soins
+- **Titre** : Modernisation de l'offre de soins
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1751,10 +1705,8 @@ Pour répondre à l’objectif de rationalisation de l’organisation et du fonc
 
 Il s’agit de crédits d’intervention destinés à la prise en charge des frais de jury des diplômes du champ sanitaire (VAE ou certification classique).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p058-t231 pages=58 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1811,10 +1763,9 @@ Ces crédits d’intervention sont destinés à la prise en charge des frais de 
 
 Le volet opérateur des projets annuels de performance évolue au PLF 2017 pour tenir compte de la mise en œuvre, au sein des organismes qui y sont assujettis, de la comptabilité budgétaire introduite par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ainsi, dans les parties consacrées à la présentation par opérateur, les tableaux figurant dans la rubrique relative au « budget initial 2016 de l’opérateur » comprennent, pour les opérateurs soumis à la comptabilité budgétaire, les états en droits constatés (compte de résultat et tableau de financement abrégés renseignés pour les comptes financiers 2015 et budgets initiaux 2016) ainsi que les nouveaux états introduits avec la comptabilité budgétaire (tableau des autorisations budgétaire et tableau d’équilibre financier renseignés pour les budgets initiaux 2016), en cohérence avec les états soumis au vote des organes délibérants à compter de l’exercice 2016.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p060-t294 pages=60 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p060-t294 pages=60 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1830,10 +1781,8 @@ Les crédits inscrits en PLF 2017 intègrent :
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p060-t572 pages=60 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2016 › ETPT rémunérés par ce programme (2) | LFI 2016 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2016 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2017 › ETPT rémunérés par ce programme (2) | PLF 2017 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2017 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1854,10 +1803,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 Les emplois sous plafond des opérateurs s’élèvent à 2 295 ETPT en LFI 2016. L’écart de 604 ETPT correspond aux ETPT prévus en LFI 2016 au profit du GIP Adalis, de l’INPES, de l’EPRUS et de l’InVS. Les emplois hors plafond des quatre opérateurs ayant fusionné au sein de l’ANSP s’élèvent à 14 en LFI 2016.
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p061-t214 pages=61 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2015 (1) | LFI 2016 (3) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -1867,10 +1814,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1)  La réalisation 2015 reprend la présentation du RAP 2015. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p061-t362 pages=61 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1995,10 +1940,9 @@ Sur le plan immobilier, l’ABM est locataire de l’ensemble des locaux qu’el
 <!-- p. 65 -->
 <!-- entete-page: PLF 2017 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 65 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p065-t158 pages=65 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p065-t158 pages=65 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2022,7 +1966,7 @@ Les autres ressources correspondent aux recettes du registre EUROCORD, à la fac
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p065-t599 pages=65 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2041,7 +1985,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 66 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p066-t130 pages=66 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2061,7 +2005,7 @@ Le budget initial 2016 présente quant à lui une perte d’exploitation de 2 67
 Le montant de la SCSP a été corrigé dans le cadre d’un budget rectificatif approuvé en février 2016. La SCSP s’élève pour 2016 à 13 048 K€ compte tenu de la réserve gouvernementale. Cette rectification a eu pour conséquence de minorer la contribution de l’assurance maladie, qui correspond au double de la SCSP. Cette contribution s’élève donc pour 2016 à 26 097 K€. Le résultat prévisionnel s’élève à – 3 242 K€ et le prélèvement sur fonds de roulement à 4 150 K€.
 
 <!-- tableau id=p066-t448 pages=66 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2078,7 +2022,7 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 78 267 | 80 477 | Total des recettes | 76 388 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 4 089 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 En matière de marchés, la grande majorité des contrats signés par l’ABM sont reconduits chaque année, c’est la raison pour laquelle l’écart entre niveaux d’autorisations d’engagement et crédits de paiement est faible.
@@ -2105,7 +2049,7 @@ Ce montant a été porté à 5 853 K€ au budget rectificatif voté en février
 - diminution du niveau des subventions 2016 de 564 K€ (188 K€ État et 376 K€ assurance maladie).
 
 <!-- tableau id=p067-t208 pages=67 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -2120,10 +2064,9 @@ Ce montant a été porté à 5 853 K€ au budget rectificatif voté en février
 | Total des besoins | 4 092 | Total des financements | 4 092 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p067-t420 pages=67 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p067-t420 pages=67 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2159,10 +2102,9 @@ Les prévisions de dépenses identifiées pour l’année 2016 ont donc été r�
 <!-- p. 68 -->
 <!-- entete-page: 68 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p068-t148 pages=68 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p068-t148 pages=68 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2213,10 +2155,9 @@ Une nouvelle mission est confiée par le ministère chargé de la santé à l’
 
 Enfin, les missions de toxicovigilance (fonctionnement des Centres anti poison (CAP)) seront assurées par l’ANSéS et non plus par l’ANSP. La minoration de 950 K€ de la SCSP de l'ANSP sur ce périmètre permettra ainsi l’abondement de la SCSP de l'ANSéS.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p069-t658 pages=69 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p069-t658 pages=69 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2285,10 +2226,9 @@ En matière de rationalisation des fonctions support, l’agence poursuit ses r�
 
 Au-delà de la composante technique Système d’Information, l’application du décret GBCP a impacté fortement d’une part la gestion 2016 avec la mise en œuvre de nouveaux concepts budgétaires (autorisations d’engagement, crédits de paiement, encaissements, décaissements), et d’autre part, l’activité des directions avec la révision de l’organisation des processus budgétaires et comptables. La nouvelle organisation vise notamment la création de centres de responsabilité budgétaire (CRB) permettant de renforcer le pilotage et le dialogue de gestion entre les directions opérationnelles et les directions supports. Enfin, certaines dépenses de fonctionnement, qui étaient affectées précédemment sur plusieurs directions, ont été centralisées au sein des CRB afin d’assurer une rationalisation et permettre de réaliser des économies d’échelle au sein de l’agence.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p072-t282 pages=72 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p072-t282 pages=72 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2306,7 +2246,7 @@ La SCSP 2017 de l'ANSM est fixée à 112,67 M€, soit une diminution de 1,06 M�
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p072-t591 pages=72 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2325,7 +2265,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2017 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 73 -->
 
 <!-- tableau id=p073-t130 pages=73 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2349,7 +2289,7 @@ La SCSP de l'ANSM relève de l’action 17 « Qualité, sécurité et gestion de
 Depuis 2012, l’ANSM a créé une enveloppe limitative d’intervention regroupant les subventions versées pour la vigilance (CRPV/CEIP/CRMRV/CRAT), ainsi que celles versées aux bénéficiaires des appels à projets recherche/associations. Dans le cadre d’un appel à candidature, cette enveloppe englobe également depuis 2014 le financement de deux plateformes en pharmaco épidémiologie constituées d’équipes de haut niveau ayant la capacité de conduire des études sur les bases de données française en santé et les très grandes cohortes nationales pour documenter l’usage de produits de santé en vie réelle et évaluer leur sécurité d’emploi.
 
 <!-- tableau id=p073-t516 pages=73 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2363,14 +2303,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 132 250 | 132 402 | Total des recettes | 122 509 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 9 893 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p074-t130 pages=74 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -2384,10 +2324,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 9 893 | Total des financements | 9 893 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p074-t343 pages=74 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p074-t343 pages=74 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2398,10 +2337,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 80 200 | 80 200 | 28 100 | 28 100 | 12 750 | 12 902 | 11 200 | 11 200 | 132 250 | 132 402 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p074-t561 pages=74 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p074-t561 pages=74 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2464,10 +2402,9 @@ La loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de sant
 
 En 2017, l’accent sera mis sur la surveillance des maladies infectieuses. L’agence animera le nouveau réseau des centres nationaux de référence et adaptera ses modalités de pilotage en conformité avec les dispositions du décret n° 2016-816 du 16 juin 2016 relatif aux centres nationaux de référence pour la lutte contre les maladies transmissibles. Elle renforcera son rôle d’animation scientifique dans le domaine des infections associées aux soins, selon les orientations de la loi de modernisation de notre système de santé. Elle accordera une attention particulière aux maladies vectorielles transmises par les moustiques et les tiques selon les orientations des plans préparés par le ministère chargé de la santé. Elle continuera à élargir le champ d’application d’E-DO à d’autres pathologies et en cohérence avec les travaux d’urbanisation des systèmes d’informations concourant à la veille et à la sécurité sanitaires mis en place par la DGS. Par ailleurs, l’agence poursuivra ses travaux de surveillance des comportements (baromètres santé), des pathologies non transmissibles (maladies chroniques), d’impact sur la santé de certains agents chimiques (biosurveillance), de surveillance des maladies à caractère professionnels (santé au travail) afin de disposer des informations lui permettant de mieux promouvoir la santé des populations.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p077-t361 pages=77 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p077-t361 pages=77 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2494,7 +2431,7 @@ La SCSP 2017 de l'ANSP est donc fixée à 150,54 M€, dont 65 M€ au titre de 
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p078-t168 pages=78 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2510,7 +2447,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p078-t373 pages=78 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2535,7 +2472,7 @@ Le budget de l'ANSP au 1er mai 2016 résulte de la différence entre le cumul de
 <!-- entete-page: PLF 2017 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 79 -->
 
 <!-- tableau id=p079-t130 pages=79 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2552,11 +2489,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 135 776 | 151 218 | Total des recettes | 129 088 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 22 130 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p079-t349 pages=79 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -2571,10 +2508,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 22 130 | Total des financements | 22 130 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p079-t561 pages=79 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p079-t561 pages=79 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2590,10 +2526,9 @@ Les montants des dépenses 2016 inscrits sont ceux du budget provisoire 2016. Il
 <!-- p. 80 -->
 <!-- entete-page: 80 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2017 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p080-t148 pages=80 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p080-t148 pages=80 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2701,10 +2636,9 @@ Depuis la signature du COP 2014-2018, l’EHESP a souhaité réaffirmer son posi
 
 - La préparation à l’évaluation HCERES.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p082-t528 pages=82 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p082-t528 pages=82 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,7 +2668,7 @@ La SCSP de l'EHESP relève de l’action 11 « Pilotage de la politique de sant�
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p083-t254 pages=83 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2750,7 +2684,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p083-t459 pages=83 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2767,7 +2701,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: 84 Prévention, sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2017 -->
 
 <!-- tableau id=p084-t130 pages=84 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2781,11 +2715,11 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 61 384 | 62 275 | Total des recettes | 57 544 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 4 731 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- tableau id=p084-t349 pages=84 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -2799,10 +2733,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 6 567 | Total des financements | 6 567 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p084-t561 pages=84 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p084-t561 pages=84 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2816,10 +2749,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 85 -->
 <!-- entete-page: PLF 2017 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 85 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p085-t148 pages=85 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p085-t148 pages=85 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -2923,10 +2855,9 @@ En 2017, l’INCa poursuivra ses efforts de maîtrise des dépenses de fonctionn
 
 Des économies seront recherchées sur certaines dépenses de recherche et développement, d’études et de communication, et les budgets et les échéances des appels à projets et de certaines subventions de structures seront ajustés.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p087-t370 pages=87 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p087-t370 pages=87 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement | LFI 2016 › Autorisations d’engagement | LFI 2016 › Crédits de paiement | PLF 2017 › Autorisations d’engagement | PLF 2017 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2951,7 +2882,7 @@ Par ailleurs, l’INCa perçoit de l’ANR une subvention de 38 M€ au titre du
 ### BUDGET INITIAL 2016 DE L’OPÉRATEUR
 
 <!-- tableau id=p088-t168 pages=88 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2015 | Budget initial 2016 | Produits | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2967,7 +2898,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p088-t373 pages=88 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2015 | Budget initial 2016 | Ressources | Compte financier 2015 | Budget initial 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2981,7 +2912,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p088-t553 pages=88 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -2995,14 +2926,14 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des dépenses | 82 213 | 94 225 | Total des recettes | 89 050 |
 | Solde budgétaire (excédent) |  |  | Solde budgétaire (déficit) | 5 175 |
 
-* uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
+- **Note** : * uniquement pour les EPSCP, le cas échéant, sur autorisation du contrôleur budgétaire, une ou plusieurs enveloppes destinées à des contrats de recherche.
 <!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2017 Prévention, sécurité sanitaire et offre de soins OPÉRATEURS Programme n° 204 89 -->
 
 <!-- tableau id=p089-t130 pages=89 -->
-Équilibre financier (budget initial 2016) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2016) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -3016,10 +2947,9 @@ Autorisations budgétaires (en milliers d’euros)
 | Total des besoins | 5 175 | Total des financements | 5 175 |
 <!-- /tableau -->
 
-### DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p089-t343 pages=89 unite="(en milliers d’euros)" -->
-DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p089-t343 pages=89 -->
+- **Titre** : DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3036,10 +2966,9 @@ DÉPENSES 2016 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 14 000 | 14 000 | 13 435 | 16 830 | 54 635 | 63 000 | 143 | 395 | 82 213 | 94 225 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p089-t596 pages=89 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p089-t596 pages=89 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2015 (1) | LFI 2016 (2) | PLF 2017 |
 | --- | --- | --- | --- |
@@ -3125,7 +3054,7 @@ Pour mesurer les efforts accomplis, les objectifs et indicateurs de performance 
 ### INDICATEUR 1.1 Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p093-t302 pages=93 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3145,7 +3074,7 @@ Le deuxième semestre 2015 a permis une amélioration sensible des délais d’i
 ### INDICATEUR 1.2 Contrôle des ressources déclarées des bénéficiaires de l'AME
 
 <!-- tableau id=p093-t640 pages=93 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,7 +3106,7 @@ Pourcentage des dossiers contrôlés par entretien et ayant conduit à un refus 
 ### INDICATEUR 2.1 Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p094-t484 pages=94 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3202,7 +3131,7 @@ La réduction du délai de décision pour les victimes atteintes de pathologies 
 ### INDICATEUR 2.2 Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p095-t218 pages=95 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3227,10 +3156,8 @@ Les mesures initiées en 2012 (dématérialisation des documents et circuit all�
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p096-t260 pages=96 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -3239,10 +3166,8 @@ Les mesures initiées en 2012 (dématérialisation des documents et circuit all�
 | Total | 823 213 193 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p096-t400 pages=96 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -3256,10 +3181,8 @@ Les mesures initiées en 2012 (dématérialisation des documents et circuit all�
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p097-t259 pages=97 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -3268,10 +3191,8 @@ Les mesures initiées en 2012 (dématérialisation des documents et circuit all�
 | Total | 752 430 028 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t400 pages=97 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -3283,10 +3204,8 @@ Les mesures initiées en 2012 (dématérialisation des documents et circuit all�
 <!-- p. 98 -->
 <!-- entete-page: 98 Protection maladie Programme n° 183 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p098-t237 pages=98 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -3304,10 +3223,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L'impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p099-t320 pages=99 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p099-t320 pages=99 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -3326,10 +3244,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p100-t224 pages=100 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3343,20 +3259,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p101-t187 pages=101 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 752 055 922 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 752 055 922 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p101-t322 pages=101 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -3368,10 +3280,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 823 213 193 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p101-t542 pages=101 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -3385,10 +3295,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 ACTION N° 02 99,0 %
 
-### Aide médicale de l'Etat
-
 <!-- tableau id=p102-t222 pages=102 -->
-Aide médicale de l'Etat
+- **Titre** : Aide médicale de l'Etat
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3467,10 +3375,8 @@ Ainsi, alors que ces séjours étaient facturés en fonction du prix de journée
 
 Cette évolution de la tarification des soins hospitaliers est sans effet sur l’accès aux soins de la population concernée.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p104-t492 pages=104 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3506,10 +3412,8 @@ Le montant des crédits prévus pour 2017 au titre de ce dernier poste de dépen
 
 ACTION N° 03 1,0 %
 
-### Fonds d'indemnisation des victimes de l'amiante
-
 <!-- tableau id=p105-t380 pages=105 -->
-Fonds d'indemnisation des victimes de l'amiante
+- **Titre** : Fonds d'indemnisation des victimes de l'amiante
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3540,10 +3444,8 @@ Les ressources du FIVA sont constituées pour l’essentiel d’une dotation de 
 
 Le rôle dévolu au conseil est majeur en matière de politique d’indemnisation. Les décisions d’indemnisation peuvent en effet faire l’objet de contestation devant les cours d’appel et les montants fixés sont mis à la charge du FIVA. Le fonds est administré par un conseil d’administration composé de 22 membres, outre le président – magistrat – siègent 5 représentants de l’État, 8 représentants des organisations patronales (3 membres) et syndicales (5 membres), 4 membres des organisations nationales d’aide aux victimes de l’amiante, quatre personnalités qualifiées dans les domaines de compétence du fonds. Le conseil d’administration a notamment pour rôle de définir la politique d’indemnisation du fonds en fixant les orientations relatives aux procédures, aux conditions de reconnaissance de l’exposition à l’amiante, d’indemnisation et de versement des provisions aux victimes et aux conditions d’action en justice du fonds. Il adopte également le budget du fonds.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p106-t430 pages=106 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3552,10 +3454,8 @@ Le rôle dévolu au conseil est majeur en matière de politique d’indemnisatio
 | Total | 8 000 000 | 8 000 000 |
 <!-- /tableau -->
 
-### Tableau des charges et des produits du FIVA de 2014 à 2017 :
-
 <!-- tableau id=p106-t532 pages=106 -->
-Tableau des charges et des produits du FIVA de 2014 à 2017 :
+- **Titre** : Tableau des charges et des produits du FIVA de 2014 à 2017 :
 
 | En millions d’euros | 2014 | 2015 | 2016 (P) | 2017 (P) |
 | --- | --- | --- | --- | --- |

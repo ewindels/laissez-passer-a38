@@ -65,17 +65,15 @@ La mission Économie se compose de quatre programmes :
 
 - Le programme 134 – Développement des entreprises et du tourisme est un programme multidirectionnel qui a pour objectif de favoriser l’emploi, la croissance, la compétitivité des entreprises et le développement des exportations. Il regroupe les instruments de soutien aux entreprises, notamment sous forme de dépenses d’intervention. Le programme représente en loi de finances initiale (LFI) une dépense budgétaire de 851,3 M€ en AE et 837,9 M€ en CP, soit près de la moitié des crédits ouverts pour la mission. Il comporte 14 actions, comprend 66 dépenses fiscales1 pour 20,5 Md€ environ en 2016 (soit 15 % des dépenses fiscales de l’État qui couvrent près de 24 % de la totalité de leur coût) et porte les cinq opérateurs de la mission. Il a connu en 2016 plusieurs évolutions de périmètre, dont l’ajout d’une nouvelle action « Économie sociale et solidaire » (ESS), soit 4,9 M€ (AE/CP) en LFI. L’éclatement des gestionnaires de crédits et le positionnement du responsable de programme, rattaché au secrétariat général du ministère, rendent son pilotage particulièrement complexe.
 
-###### Graphique n° 1 : Les gestionnaires du programme 134
-
 <!-- tableau id=p006-t494 pages=6 -->
-Graphique n° 1 : Les gestionnaires du programme 134
+- **Titre** : Graphique n° 1 : Les gestionnaires du programme 134
 
 |  |  |  |
 | --- | --- | --- |
 | DGE CGEIET CRE | 48,9% 12,4% DG Trésor ARCEP ESS | 28,3% DGCCRF Autorité concurrence |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après documents budgétaires.
+- **Source** : Cour des comptes, d’après documents budgétaires.
+<!-- /tableau -->
 
 - Le programme 220 – Statistiques et études économiques retrace l’activité de l’Institut national de la statistique et des études économiques (Insee). Il vise à fournir aux acteurs institutionnels et économiques ainsi qu’au grand public des informations statistiques pertinentes, fiables et cohérentes. Il représente un peu moins d’un quart des crédits ouverts pour l’ensemble de la mission (437,8 M€ en AE et 437,6 M€ en CP), répartis au sein de six actions.
 
@@ -212,10 +210,8 @@ La mission fait également face à une réduction continue de ses moyens budgét
 
 Le tableau ci-dessous présente les montants des crédits initiaux alloués à la mission, des crédits intervenus en cours de gestion et des crédits consommés en 2016.
 
-###### Tableau n° 1 : Des crédits initiaux aux crédits consommés 2016
-
 <!-- tableau id=p015-t275 pages=15 -->
-Tableau n° 1 : Des crédits initiaux aux crédits consommés 2016
+- **Titre** : Tableau n° 1 : Des crédits initiaux aux crédits consommés 2016
 
 | AE (M€) | P134 | P220 | P305 | Total hors P343 | P343 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -265,9 +261,9 @@ Tableau n° 1 : Des crédits initiaux aux crédits consommés 2016
 | Autres blocages | 0,1 |  |  | 0,1 |  | 0,1 |
 | Crédits disponibles | 948,8 | 446,1 | 428,4 | 1823,2 | -13,0 | 1810,2 |
 | Crédits consommés | 861,2 | 440,0 | 421,9 | 1723,0 | -13,0 | 1710,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données CBCM.
+- **Source** : Cour des comptes d’après Chorus et données CBCM.
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION ÉCONOMIE 17 -->
@@ -324,19 +320,17 @@ Sur le programme 343, le CBCM a également rendu un avis défavorable sur la pr�
 
 ##### 1.2.1 La réserve de précaution
 
-###### Tableau n° 2 : Utilisation de la réserve de la mission Économie
-
 <!-- tableau id=p019-t571 pages=19 -->
-Tableau n° 2 :  Utilisation de la réserve de la mission Économie
+- **Titre** : Tableau n° 2 :  Utilisation de la réserve de la mission Économie
 
 | Réserve (M€) |  | Utilisation (M€) |  |
 | --- | --- | --- | --- |
 | Réserve initiale | 59,4 | Dégel initial |  |
 | Surgels | 153,84 | Dégels en gestion | 146,25 |
 |  |  | Réserve en fin de gestion | 67,01 |
-<!-- /tableau -->
 
-Source : Mission Économie
+- **Source** : Mission Économie
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -638,17 +632,15 @@ Le schéma d’emplois de la mission, fixé à -112 ETP en LFI, a été exécut�
 
 Sur le programme 134, la LFI 2016 a intégré des mesures de périmètre à hauteur de +27 ETPT29. À structure constante, le programme 134 a connu une baisse de son plafond d’emplois de 1,3 % par rapport à 2015 (-66 ETPT), qui résulte de la réduction du schéma d’emplois (-62 ETPT) et de corrections techniques (-4 ETPT). En cours de gestion, le programme a bénéficié de transferts d’emplois à hauteur de 15 ETPT30. Ainsi, comme les années passées, le plafond d’emplois programmé a été respecté en exécution (5 071 ETPT). La marge de sous-exécution s’est réduite à 117 ETPT, contre 146 en 2015.
 
-###### Graphique n° 5 : Schéma d'emplois du programme 134
-
 <!-- tableau id=p029-t359 pages=29 -->
-Graphique n° 5 :  Schéma d'emplois du programme 134
+- **Titre** : Graphique n° 5 :  Schéma d'emplois du programme 134
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 -20 -40 -60 -80 | 2013 | 2014 | 2015 | 2016 | 2017 | LFI Exécution |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP et données RPROG pour l’exécution 2016
+- **Source** : Cour des comptes d’après PAP et données RPROG pour l’exécution 2016
+<!-- /tableau -->
 
 Concernant le schéma d’emplois, la LFI 2016 a été marquée en programmation par un effort de réduction des effectifs moins important de la part du programme 134 que les années passées. En effet, après une diminution programmée de 52 ETP en LFI 2015 et exécutée à -33 ETP, le schéma d’emplois 2016 visait une baisse plus modérée de 17 ETP, contre -52 prévus dans l’annualité 2016 du triennal. L’exécution 2016 est allée au-delà de cette programmation puisque le schéma d’emplois réalisé a été de -23 ETP. Dans le détail, la DGE a supprimé 29 emplois comme prévu en LFI ; la sur-exécution de la DGCCRF, de l’ARCEP et du CGIET ont compensé les six créations de postes intervenues au bénéfice de la CRE.
 
@@ -699,10 +691,8 @@ En gestion, l’Insee bénéficie toutefois de deux tendances facilitatrices. Ai
 <!-- p. 31 -->
 <!-- entete-page: MISSION ÉCONOMIE 31 -->
 
-###### Tableau n° 3 : Évolution des effectifs du programme 220 (en ETP)
-
 <!-- tableau id=p031-t305 pages=31 -->
-Tableau n° 3 :  Évolution des effectifs du programme 220 (en ETP)
+- **Titre** : Tableau n° 3 :  Évolution des effectifs du programme 220 (en ETP)
 
 | Schéma d'emplois | Exé. 2014 | Exé. 2015 | LFI 2016 | Exé. 2016 |
 | --- | --- | --- | --- | --- |
@@ -710,9 +700,9 @@ Tableau n° 3 :  Évolution des effectifs du programme 220 (en ETP)
 | - dont sorties pour retraites | 253 | 325 | 199 | 262 |
 | Entrées | 371 | 455 | 292 | 498 |
 | Variation des ETP (entrées moins sorties totales) | -79 | -89 | -80 | -80 |
-<!-- /tableau -->
 
-Source : Insee
+- **Source** : Insee
+<!-- /tableau -->
 
 Le rapport de la Cour consacré au transfert de l’Insee à Metz recommandait de ne pas pérenniser l’avantage obtenu par l’Insee en matière d’allègement du schéma d’emplois à la faveur de l’installation du Centre de statistique de Metz, et notait qu’il importerait d’en tenir compte lors de la détermination du prochain budget triennal 2018/2020. En outre, ce même rapport recommandait que le nombre d’emplois31 devant être délocalisés ou transférés à Metz soient formalisés par une décision interministérielle.
 
@@ -727,10 +717,8 @@ Sur le programme 305, l’exécution 2016 du plafond d’emplois marque une rupt
 
 Par ailleurs, le schéma d’emplois prévu pour 2016 en LFI (-15 ETP) n’a pas été respecté puisque l’exécution s’est élevée à -12 ETP. L’administration centrale de la direction générale du Trésor avait toutefois, bénéficié d'un allègement de son schéma d'emplois de six ETP au profit notamment de l'APE. Quatre recrutements ont effectivement été réalisés auxquels s’ajoute un départ, alors que les onze suppressions de postes ont été intégralement supportées par les services du réseau international.
 
-###### Tableau n° 4 : Schéma d’emplois du programme 305 (2014-2016)
-
 <!-- tableau id=p032-t293 pages=32 -->
-Tableau n° 4 : Schéma d’emplois du programme 305 (2014-2016)
+- **Titre** : Tableau n° 4 : Schéma d’emplois du programme 305 (2014-2016)
 
 | Schéma d’emplois en ETP | 2014 | 2015 | LFI 2016 | Exe. 2016 |
 | --- | --- | --- | --- | --- |
@@ -738,9 +726,9 @@ Tableau n° 4 : Schéma d’emplois du programme 305 (2014-2016)
 | - dont départs en retraite | 39 | 39 | 35 | 26 |
 | Entrées | 307 | 345 | 254 | 343 |
 | Variation des ETP | -28 | -9 | -15 | -12 |
-<!-- /tableau -->
 
-Source : PAP, RAP et DGT
+- **Source** : PAP, RAP et DGT
+<!-- /tableau -->
 
 Cette année encore, l’abaissement global et répété du plafond d’emplois à l’échelle de la mission doit être nuancé par la hausse continue du poids des catégories A au sein des effectifs globaux. Cette tendance est particulièrement marquée au sein du programme 134. En effet, si la part des catégories A+ y est restée stable entre 2015 et 2016 (10%), celle des catégories A a augmenté de 1,9% et atteint 57% en 2016. Comme en 2015, cette hausse a essentiellement été portée par la DGCCRF qui procède à des revalorisations catégorielles. L’intégration des effectifs affectés à l’intelligence économique32 (42 ETPT) a également accentué le poids des catégories A, le service créé étant composé à 95% de cadres.
 
@@ -789,10 +777,8 @@ Sur le programme 220, les dépenses de personnel ont été exécutées à hauteu
 
 Sur le programme 305, la masse salariale a été exécutée à 149,27 M€, en dépassement de 2,47 M€36 par rapport aux crédits ouverts en LFI, couvert, comme en 2015, par un décret de virement depuis le programme 220. Si les dotations ouvertes ont été respectées pour l’administration centrale, la masse salariale du réseau international du Trésor (70,67 M€) a dépassé de 2,71 M€ (4 %) la prévision initiale.
 
-###### Tableau n° 5 : Évolution de la masse salariale du programme 305 (en M€)
-
 <!-- tableau id=p035-t385 pages=35 -->
-Tableau n° 5 :  Évolution de la masse salariale du programme 305 (en M€)
+- **Titre** : Tableau n° 5 :  Évolution de la masse salariale du programme 305 (en M€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -804,9 +790,9 @@ Tableau n° 5 :  Évolution de la masse salariale du programme 305 (en M€)
 |  | GVT positif (mesures individuelles) | 2,50 |
 | + | mesures diverses | 2,13 |
 | Exécution 2016 |  | 149,27 |
-<!-- /tableau -->
 
-Source : DG Trésor
+- **Source** : DG Trésor
+<!-- /tableau -->
 
 En administration centrale, un socle d’exécution 2015 inférieur à celui anticipé lors de la construction du budget 2016 (- 0,3 M€) et un GVT solde inférieur de 0,27 M€ à la prévision ont financé l’augmentation de la valeur du point fonction publique du Trésor.
 
@@ -819,22 +805,18 @@ En revanche, dans le réseau international, l’effet-socle a joué en sens inve
 
 ### 2.2 Les dépenses de fonctionnement de l’État
 
-###### Tableau n° 6 : Dépenses de fonctionnement de la mission (exécution 201637)
-
 <!-- tableau id=p036-t279 pages=36 -->
-Tableau n° 6 : Dépenses de fonctionnement de la mission (exécution 201637)
+- **Titre** : Tableau n° 6 : Dépenses de fonctionnement de la mission (exécution 201637)
 
 | CP (M€) | LFI 2015 | Exé 2015 | LFI 2015 format 2016 | Exé 2015 format 2016 | LFI 2016 | Exé 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses | 532,2 | 540,5 | 532,2 | 540,5 | 490,5 | 489,6 |
+
+- **Source** : CBCM
 <!-- /tableau -->
 
-Source : CBCM
-
-###### Graphique n° 8 : Répartition des CP 2016 de la mission (M€)
-
 <!-- tableau id=p036-t378 pages=36 -->
-Graphique n° 8 : Répartition des CP 2016 de la mission (M€)
+- **Titre** : Graphique n° 8 : Répartition des CP 2016 de la mission (M€)
 
 |  |
 | --- |
@@ -889,10 +871,8 @@ Les réductions des coûts dans ce domaine46 apparaissent en effet nécessaires 
 <!-- p. 39 -->
 <!-- entete-page: MISSION ÉCONOMIE 39 -->
 
-###### Tableau n° 7 : Évolution des coûts de traitement des dossiers de surendettement
-
 <!-- tableau id=p039-t206 pages=39 -->
-Tableau n° 7 :  Évolution des coûts de traitement des dossiers de surendettement
+- **Titre** : Tableau n° 7 :  Évolution des coûts de traitement des dossiers de surendettement
 
 | Dossiers de surendettement | 2014 | 2015 | 2016 | 2017 Prev |
 | --- | --- | --- | --- | --- |
@@ -900,26 +880,22 @@ Tableau n° 7 :  Évolution des coûts de traitement des dossiers de surendettem
 | Nombre de dossiers traités | 246 538 | 237 259 | 209 748 | 215 000 |
 | Coût complet d’un dossier | 870 € | 893 € | 996 €* | 926 € |
 | Nombre de dossiers par agent | 149 | 152 | 148 * | 154 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor, données BdF * estimations
+- **Source** : direction générale du Trésor, données BdF * estimations
+<!-- /tableau -->
 
 ### 2.3 Les dépenses d’intervention
 
-###### Tableau n° 8 : Dépenses d’intervention de la mission (exécution 201647)
-
 <!-- tableau id=p039-t356 pages=39 -->
-Tableau n° 8 : Dépenses d’intervention de la mission (exécution 201647)
+- **Titre** : Tableau n° 8 : Dépenses d’intervention de la mission (exécution 201647)
 
 | CP (M€) | LFI 2015 | Exé 2015 | LFI 2015 format 2016 | Exé 2015 format 2016 | LFI 2016 | Exé 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses | 311,3 | 292,8 | 316,2 | 296,3 | 275,3 | 280,1,0 |
 <!-- /tableau -->
 
-###### Graphique n° 9 : Répartition des CP 2016 de la mission (M€)
-
 <!-- tableau id=p039-t460 pages=39 -->
-Graphique n° 9 : Répartition des CP 2016 de la mission (M€)
+- **Titre** : Graphique n° 9 : Répartition des CP 2016 de la mission (M€)
 
 |  |
 | --- |
@@ -936,10 +912,8 @@ adaptées à la commission, suivi des dossiers transmis aux juges d’instances)
 
 - Comme l’année dernière, les aides au transport de presse représentent la dépense la plus importante (119 M€ en 2016 contre 130 M€ en 2015). En contrepartie de sa mission de service public de transport et de distribution de la presse, la Poste reçoit une compensation de l’État imputée sur le programme 134. Encadrée depuis 2009 par les accords Schwartz, cette dépense a été renégociée à la baisse en 2016 jusqu’en 2020. Le report de charges constaté l’année dernière a, dans cette perspective, été annulé. L’aide à la presse pose toujours une double difficulté sur son positionnement et sur le fond. La Cour réitère sa recommandation que cette subvention relève du programme 180 compte-tenu de sa finalité très orientée vers la presse. Cela permettrait en outre de véritablement instruire l’ensemble des aides à la presse pour apprécier leur efficience et les adapter en conséquence.
 
-###### Tableau n° 9 : Évolution des dépenses d’aides au transport de presse
-
 <!-- tableau id=p040-t378 pages=40 -->
-Tableau n° 9 : Évolution des dépenses d’aides au transport de presse
+- **Titre** : Tableau n° 9 : Évolution des dépenses d’aides au transport de presse
 
 | M€ (AE = CP) | 2014 | 2015 | 2016 | 2017 (prév.) |
 | --- | --- | --- | --- | --- |
@@ -947,9 +921,9 @@ Tableau n° 9 : Évolution des dépenses d’aides au transport de presse
 | Reports |  | 50 | 50 |  |
 | Décret d'avance (3/10/2016) |  |  | -50 |  |
 | Total versé | 100 | 130 | 119 | 119 |
-<!-- /tableau -->
 
-Source : RPROG
+- **Source** : RPROG
+<!-- /tableau -->
 
 - Le FISAC reste un dispositif important (+74% par rapport à 201549). Depuis 2015, il a été profondément rénové et se présente désormais sous forme d’une procédure d’appel à projets, avec une déconnexion entre les AE et des CP. Le dispositif a été renforcé sur les modes d’évaluation des projets et de sélection des dossiers. Si le programme 134 souligne les progrès constatés (clarification des rôles, répartition des missions, qualité des dossiers liée à une meilleure sélection, etc.), le dispositif reste encore long50 et pourrait à nouveau être évalué ;
 
@@ -1020,28 +994,24 @@ Enfin, si confier la gestion des fonds à la Caisse des dépôts était une dém
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
-###### Tableau n° 10 : Dépenses d’investissement de la mission (exécution 201667, M€, CP)
-
 <!-- tableau id=p045-t253 pages=45 -->
-Tableau n° 10 : Dépenses d’investissement de la mission (exécution 201667, M€, CP)
+- **Titre** : Tableau n° 10 : Dépenses d’investissement de la mission (exécution 201667, M€, CP)
 
 | CP (M€) | LFI 2015 | Exé 2015 | LFI 2015 format 2016 | Exé 2015 format 2016 | LFI 2016 | Exé 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses | 2,9 | 2,5 | 2,9 | 2,5 | 2,0 | 4,0 |
+
+- **Source** : CBCM
 <!-- /tableau -->
 
-Source : CBCM
-
-###### Graphique n° 10 : Répartition des CP 2016 de la mission (M€)
-
 <!-- tableau id=p045-t372 pages=45 -->
-Graphique n° 10 :  Répartition des CP 2016 de la mission (M€)
+- **Titre** : Graphique n° 10 :  Répartition des CP 2016 de la mission (M€)
 
 |  |  |
 | --- | --- |
 | 1,13 2,66 Programme 134 Programme 220 | 0,15 Programme 305 |
 
-Source : Cour des comptes, d’après Chorus et CBCM.
+- **Source** : Cour des comptes, d’après Chorus et CBCM.
 <!-- /tableau -->
 
 Les dépenses d’investissement ont sensiblement augmenté en 2016 (+58,9% par rapport à l’exécution 2015), mais restent en tout état de cause peu significatives (3,94 M€ en 2016).
@@ -1074,10 +1044,8 @@ Les opérateurs ont consommé 96 % de leur plafond d’emplois, la sous-exécuti
 <!-- p. 47 -->
 <!-- entete-page: MISSION ÉCONOMIE 47 -->
 
-###### Tableau n° 11 : Effectifs des opérateurs de la Mission Économie
-
 <!-- tableau id=p047-t194 pages=47 -->
-Tableau n° 11 : Effectifs des opérateurs de la Mission Économie
+- **Titre** : Tableau n° 11 : Effectifs des opérateurs de la Mission Économie
 
 | Mission Économie | Effectifs (en ETPT) › LFI 2015 | Effectifs (en ETPT) › Exé 2015 | Effectifs (en ETPT) › LFI 2016 | Effectifs (en ETPT) › Exé 2016 | Effectifs (en ETPT) › LFI 2015 / LFI 2016 | Effectifs (en ETPT) › Exé 2015 / LFI 2016 | Effectifs (en ETPT) › Exé 2015 / Exé 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1087,9 +1055,9 @@ Tableau n° 11 : Effectifs des opérateurs de la Mission Économie
 | ANFr | 307 | 299 | 305 | 299 | -0,7% | \+2,0% | = |
 | Business France | 1524 | 1521 | 1532 | 1524 | \+0,5 | \+0,7% | \+0,2% |
 | Total | 2637 | 2595 | 2628 | 2580 | -0,3% | \+1,3% | -0,6% |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 ###### 2.5.1.2 Les subventions pour charges de service public
 
@@ -1104,10 +1072,8 @@ En exécution, les subventions ont été consommées à 95,2 %. Le montant sous-
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 12 : Les ressources des opérateurs de la mission
-
 <!-- tableau id=p048-t389 pages=48 -->
-Tableau n° 12 :  Les ressources des opérateurs de la mission
+- **Titre** : Tableau n° 12 :  Les ressources des opérateurs de la mission
 
 | Mission › Économie (M€) | Budget (SCSP hors transferts) › LFI 2015 | Budget (SCSP hors transferts) › Exé 2015 | Budget (SCSP hors transferts) › LFI 2016 | Budget (SCSP hors transferts) › Exé 2016 | Budget (SCSP hors transferts) › LFI 2015/ LFI 2016 | Budget (SCSP hors transferts) › Exé 2015 / Exé 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,9 +1081,9 @@ Tableau n° 12 :  Les ressources des opérateurs de la mission
 | ANFr | 32,0 | 30,7 | 31,78 | 30,58 | -0,69% | \+0,4% |
 | Business France | 108,77 | 105,37 | 101,35 | 96,25 | -6,8% | -8,7% |
 | Total | 147,5 | 142,1 | 139,40 | 132,69 | -5,49% | -6,6% |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 [^72]: 72 L’article 79 de la loi n°2001-1276 de finances rectificatives pour 2001 ouvre en effet la possibilité pour l’État de percevoir un dividende sur le résultat des établissements publics placés sous sa tutelle, sans préciser la part du résultat concernée. Dans le cas de l’INPI, la dernière perception d’un dividende par l’État portait sur le résultat de l’exercice 2014 (arrêté du 9 juillet 2015). 73 Amendement n°I-58 au nom de la Commission des finances du Sénat, ayant reçu un avis défavorable du Gouvernement adopté en 1ère lecture le 13 novembre 2015 et rejeté en 2e lecture à l’issue de la commission mixte paritaire. 74 Cour des comptes, référé n°70807 du 20 octobre 2014
 
@@ -1322,10 +1288,8 @@ La formalisation de la démarche de performance ainsi que son suivi n’ont pas 
 <!-- p. 59 -->
 <!-- entete-page: MISSION ÉCONOMIE 59 -->
 
-###### Tableau n° 13 : Objectifs et indicateurs de la mission Économie
-
 <!-- tableau id=p059-t194 pages=59 -->
-Tableau n° 13 :  Objectifs et indicateurs de la mission Économie
+- **Titre** : Tableau n° 13 :  Objectifs et indicateurs de la mission Économie
 
 |  |  | 2016 |
 | --- | --- | --- |
@@ -1341,9 +1305,9 @@ Tableau n° 13 :  Objectifs et indicateurs de la mission Économie
 | › | P220 | 4 |
 | › | P305 | 8 |
 | Total |  | 19 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP.
+- **Source** : Cour des comptes d’après PAP.
+<!-- /tableau -->
 
 Le nombre d’objectifs et d’indicateurs est stable pour la mission et tous les programmes qui la constituent. Il n’évoluera pas non plus en 2017 d’après les éléments fournis dans le PAP. À titre indicatif, à l’échelle de la mission, et notamment du programme 134, une réflexion sera toutefois conduite dans le cadre de la procédure d’élaboration du prochain triennal (ou quinquennal) pour la production de nouveaux indicateurs, sans précision à ce stade sur les indicateurs et périmètres concernés.
 
@@ -1445,10 +1409,8 @@ RIP Réseau d’initiative publique RSI Régime spécial des indépendants SCSP 
 <!-- p. 67 -->
 <!-- entete-page: MISSION ÉCONOMIE 67 -->
 
-##### Annexe n° 2 : Évolution des dépenses d’intervention du programme 134 (2014-2016)
-
 <!-- tableau id=p067-t217 pages=67 -->
-Annexe n° 2 :  Évolution des dépenses d’intervention du programme 134 (2014-2016)
+- **Titre** : Annexe n° 2 :  Évolution des dépenses d’intervention du programme 134 (2014-2016)
 
 |  | 2014 | 2015 | 2016 | Variation 2014/2016 |
 | --- | --- | --- | --- | --- |
@@ -1477,9 +1439,9 @@ Annexe n° 2 :  Évolution des dépenses d’intervention du programme 134 (2014
 | PIA 2016 |  |  | 36,0 |  |
 | Total | 427,4 | 369,26 | 293,7 | -31% |
 | Total après retraitement | 194,4 | 139,26 | 138,0 | -29% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données RPROG 134
+- **Source** : Cour des comptes, d’après données RPROG 134
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
@@ -1487,7 +1449,7 @@ Source : Cour des comptes, d’après données RPROG 134
 ##### Annexe n° 3 : Le financement des opérateurs (en M€)
 
 <!-- tableau id=p068-t231 pages=68 -->
-Source : responsables de la mission Économie
+- **Titre** : Source : responsables de la mission Économie
 
 | En M€ | LFI 2015 | Exé. 2015 | LFI 2015 format 2016 | Exé. 2015 format 2016 | LFI 2016 | Exé. 2016 |
 | --- | --- | --- | --- | --- | --- | --- |

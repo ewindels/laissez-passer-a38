@@ -83,10 +83,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### REMBOURSEMENTS ET DÉGRÈVEMENTS
-
 <!-- tableau id=p007-t330 pages=7 -->
-REMBOURSEMENTS ET DÉGRÈVEMENTS
+- **Titre** : REMBOURSEMENTS ET DÉGRÈVEMENTS
 
 |  |  |
 | --- | --- |
@@ -215,7 +213,7 @@ L’objectif est d’améliorer le service à l’usager en réduisant le délai
 ### INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours
 
 <!-- tableau id=p014-t420 pages=14 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -236,7 +234,7 @@ En 2012, la réalisation de l’indicateur 1.1 (89,4 %) est demeurée élevée, 
 ### INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p015-t160 pages=15 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -254,7 +252,7 @@ Le niveau de l’indicateur 1.2 s’est très sensiblement amélioré entre 2011
 ### INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
 <!-- tableau id=p015-t439 pages=15 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -276,10 +274,8 @@ Depuis 2011, l’indicateur 1.3 tient compte de la contribution à l’audiovisu
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t230 pages=16 -->
-2014 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -312,10 +308,8 @@ Depuis 2011, l’indicateur 1.3 tient compte de la contribution à l’audiovisu
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2013/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2013/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -354,10 +348,8 @@ Depuis 2011, l’indicateur 1.3 tient compte de la contribution à l’audiovisu
 <!-- p. 19 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) 19 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -374,10 +366,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p020-t221 pages=20-21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -411,20 +401,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 22 -->
 <!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p022-t170 pages=22 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 26 510 456 |  | 85 240 591 000 | 85 240 591 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p022-t311 pages=22 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -437,10 +423,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 90 622 984 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p022-t533 pages=22 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -455,7 +439,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 ### ACTION n° 11 Remboursements et restitutions liés à la mécanique de l’impôt
 
 <!-- tableau id=p023-t213 pages=23 -->
-70,6 %
+- **Titre** : 70,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -483,7 +467,7 @@ Ce type d’opérations, bien que ne constituant pas un remboursement relatif à
 ### Autres remboursements et dégrèvements liés à la mécanique de l’impôt
 
 <!-- tableau id=p024-t301 pages=24 -->
-Cette sous-action concerne les remboursements et dégrèvements de contribution sociale sur les bénéfices. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : Cette sous-action concerne les remboursements et dégrèvements de contribution sociale sur les bénéfices. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -542,7 +526,7 @@ La sous-action est prévue à 0,1 Md€ pour 2013 et à 0,1 Md€ pour 2014.
 ### ACTION n° 12 Remboursements et dégrèvements liées à des politiques publiques
 
 <!-- tableau id=p026-t183 pages=26 -->
-15,3 %
+- **Titre** : 15,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -651,7 +635,7 @@ En outre, la prévision 2013 tient compte de l’impact de la hausse de 2 € (d
 En revanche, le coût du dispositif de dégrèvements en faveur des personnes de condition modeste au titre des « droits acquis » devrait légèrement diminuer entre 2012 et 2013. ACTION n° 13 Remboursements et dégrèvements liés à la gestion des produits de l’Etat
 
 <!-- tableau id=p029-t710 pages=29 -->
-14,2 %
+- **Titre** : 14,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -845,7 +829,7 @@ L’objectif est d’améliorer le service à l’usager en réduisant le délai
 ### INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- tableau id=p037-t380 pages=37 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,10 +853,8 @@ Les cibles proposées permettent d’allier réalisme et ambition. Elles s’ins
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t254 pages=38 -->
-2014 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -888,10 +870,8 @@ Les cibles proposées permettent d’allier réalisme et ambition. Elles s’ins
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t255 pages=39 -->
-2013/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2013/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
@@ -905,10 +885,8 @@ Les cibles proposées permettent d’allier réalisme et ambition. Elles s’ins
 <!-- p. 40 -->
 <!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -923,10 +901,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t221 pages=41 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -940,20 +916,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 42 -->
 <!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p042-t170 pages=42 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 8 371 249 |  | 10 922 900 000 | 10 922 900 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p042-t311 pages=42 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -966,10 +938,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 11 317 074 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p042-t533 pages=42 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -1038,7 +1008,7 @@ Les dégrèvements de la TP, la CET et l’IFER correspondent à des transferts 
 ### ACTION n° 02 Taxes foncières
 
 <!-- tableau id=p045-t159 pages=45 -->
-8,1 %
+- **Titre** : 8,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1078,7 +1048,7 @@ Le dégrèvement plafonné à 50 % peut être complété par décision des colle
 Les dégrèvements en matière de taxe foncière correspondent à des transferts aux collectivités locales. L’essentiel des dégrèvements correspond aux rectifications d'impositions effectuées postérieurement à l'émission initiale. L’action concerne également les dégrèvements d’office de taxe foncière sur les propriétés bâties (TFPB) accordés aux personnes âgées ou de condition modeste (0,1 Md€ en 2013), les dégrèvements partiels de TFPB en faveur des organismes HLM et des SEM (0,1 Md€ en 2013) et les dégrèvements de taxe foncière sur les propriétés non bâties dont bénéficient certains agriculteurs (pertes de récolte et jeunes agriculteurs) pour un total estimé à 0,03 Md€ pour 2013. Au total, les crédits de cette action sont estimés à 0,9 Md€ en 2013 et à 0,9 Md€ pour 2014. ACTION n° 03 Taxe d’habitation
 
 <!-- tableau id=p046-t360 pages=46 -->
-32,2 %
+- **Titre** : 32,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1108,7 +1078,7 @@ Cette action retrace notamment le plafonnement de la taxe d’habitation en fonc
 Les dégrèvements au titre de la TH correspondent à des transferts aux collectivités locales. Les dégrèvements dus au plafonnement de la taxe d’habitation (TH) en fonction du revenu en constituent la part prépondérante, le coût de ce dispositif devant atteindre 3,0 Md€ en 2013 et 3,2 Md€. De manière sensiblement plus marginale, cette action concerne également le dégrèvement d'office de TH en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées (coût estimé à 0,04 Md€ pour 2013) et le dégrèvement en faveur des personnes de condition modeste relogées dans le cadre d’un projet conventionné au titre du programme de l’Agence Nationale pour la Rénovation Urbaine (coût estimé à 0,03 Md€ pour 2013). Les autres dégrèvements correspondent à des rectifications d’impositions effectuées postérieurement à l’émission initiale. À cet égard, le nombre de réclamations déposées en matière de taxe d’habitation a augmenté de 4,8 % entre le premier semestre 2012 et le premier semestre 2013, le nombre de demandes gracieuses évoluant également fortement dans le même temps. Au total, les crédits de cette action sont estimés à 3,5 Md€ pour 2013 et à 3,6 Md€ pour 2014. ACTION n° 04 Admission en non valeur d’impôts locaux
 
 <!-- tableau id=p047-t422 pages=47 -->
-3,6 %
+- **Titre** : 3,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1125,10 +1095,8 @@ L’action retrace les dépenses consécutives aux constats d’irrecouvrabilit�
 <!-- p. 48 -->
 <!-- entete-page: 48 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t149 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

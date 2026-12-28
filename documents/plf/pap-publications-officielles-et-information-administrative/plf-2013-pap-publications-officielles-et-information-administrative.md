@@ -111,10 +111,8 @@ Ainsi, le projet de modernisation de l’imprimerie, avec l’acquisition et l�
 
 budgétaire et comptable intégrant toutes les fonctionnalités à l’horizon 2015. Par ailleurs, la décision d’assujettir les annonces de marchés publics à la TVA prendra effet le 1er janvier prochain. Cette mesure s’accompagnera d’une augmentation des tarifs TTC à due proportion et de la récupération supplémentaire de TVA déductible en 2013. La DILA achèvera la mise en œuvre du projet « DILA 2012 », dont l’objectif est la restructuration de son organisation administrative, dans le prolongement de la fusion de la direction des journaux officiels et de la direction de la documentation française en 2010, avec sa prise en compte dans les différents outils de gestion.
 
-### ÉVOLUTION DES CRÉDITS POUR 2013-2015
-
 <!-- tableau id=p008-t672 pages=8 -->
-ÉVOLUTION DES CRÉDITS POUR 2013-2015
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2013-2015
 
 |  | LFI 2012 au format 2013 (1) CP | PLF 2013 CP | 2014 CP | 2015 CP |
 | --- | --- | --- | --- | --- |
@@ -127,7 +125,7 @@ budgétaire et comptable intégrant toutes les fonctionnalités à l’horizon 2
 <!-- entete-page: PLF 2013 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Publications officielles et information administrative 9 -->
 
 <!-- tableau id=p009-t155 pages=9 -->
-A la série triennale ci-dessus, s’ajoute pour la même période les prévisions de recettes et d’excédent budgétaire ci-dessous :
+- **Titre** : A la série triennale ci-dessus, s’ajoute pour la même période les prévisions de recettes et d’excédent budgétaire ci-dessous :
 
 | en M€ | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -190,10 +188,8 @@ Le régime de la TVA s’étend à partir de 2013 aux annonces des marchés publ
 
 ## ÉVALUATION DES RECETTES
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p011-t186 pages=11 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | + | 2012 | 2013 | Différence entre 2012 et 2013 |
 | --- | --- | --- | --- | --- |
@@ -209,10 +205,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total recettes nettes de fonctionnement |  | 200 290 794 | 219 550 000 | \+19 259 206 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p011-t400 pages=11 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | 2012 | 2013 | Différence entre 2012 et 2013 |
 | --- | --- | --- | --- | --- |
@@ -308,10 +302,8 @@ Enfin, les autres postes devraient connaître en 2013 soit un ajustement à la b
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p014-t260 pages=14 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -320,10 +312,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 178 632 972 | 179 864 200 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p014-t382 pages=14 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -337,10 +327,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p015-t260 pages=15 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -353,10 +341,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 172 072 648 | 178 632 972 |  | 173 257 243 | 179 864 200 |  |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p015-t477 pages=15 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -373,10 +359,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p016-t260 pages=16 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -391,10 +375,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 172 072 648 | 178 632 972 |  | 173 257 243 | 179 864 200 |  |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p016-t537 pages=16 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Autorisations d’engagement › FDC et ADP attendus en 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 | Crédits de paiement › FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -492,7 +474,7 @@ La direction de l’information légale et administrative (DILA) poursuit active
 ### INDICATEUR 1.1 : Progression du nombre de visiteurs uniques sur les nouveaux sites internet créés en 2009 (sites « BOAMP » et « Circulaires »)
 
 <!-- tableau id=p021-t208 pages=21 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -509,7 +491,7 @@ La cible 2015 du nombre de visiteurs uniques sur le site « BOAMP.fr » est conf
 ### INDICATEUR 1.2 : Satisfaction des visiteurs du portail "service-public.fr"
 
 <!-- tableau id=p021-t599 pages=21 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,7 +514,7 @@ Le degré de satisfaction des usagers est mesuré tous les 18 mois environ. Il s
 ### INDICATEUR 1.3 : Nombre de téléchargements de documents numériques
 
 <!-- tableau id=p022-t303 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -565,7 +547,7 @@ La DILA poursuit la production et la diffusion du site « Journal officiel », q
 ### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public »
 
 <!-- tableau id=p024-t160 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -583,7 +565,7 @@ Le coût unitaire de la visite sur chaque site est établi à partir des donnée
 ### INDICATEUR 2.2 : Coût unitaire du renseignement téléphonique sur le "39-39"
 
 <!-- tableau id=p024-t673 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,7 +586,7 @@ L’extension des horaires d’ouverture du service et la suppression de la surt
 ### INDICATEUR 2.3 : Pourcentage d’annonces traitées en moins de cinq jours
 
 <!-- tableau id=p025-t282 pages=25 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -618,7 +600,7 @@ L'objectif est de publier les annonces au BOAMP (Bulletin officiel des annonces 
 ### INDICATEUR 2.4 : Coût moyen de traitement de la page PDF
 
 <!-- tableau id=p025-t616 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -643,7 +625,7 @@ Ce nouvel indicateur a été mis en œuvre pour les années 2011 à 2013. Le ré
 ### INDICATEUR 2.5 : Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- tableau id=p026-t272 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -663,10 +645,8 @@ Il est recherché de faire progresser le chiffre d’affaires moyen des nouveaut
 
 ### 2013 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p027-t254 pages=27 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -675,10 +655,8 @@ Il est recherché de faire progresser le chiffre d’affaires moyen des nouveaut
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 95 045 297 | 12 000 419 | 107 045 716 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t387 pages=27 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -694,10 +672,8 @@ Il est recherché de faire progresser le chiffre d’affaires moyen des nouveaut
 
 ### ACTION n° 01 : Diffusion légale
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p028-t310 pages=28 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -711,10 +687,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 35 978 537 | 36 156 958 | 35 645 172 | 35 902 711 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p028-t547 pages=28 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -729,10 +703,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACTION n° 02 : Edition et information administrative
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p029-t310 pages=29 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -748,10 +720,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 56 292 540 | 56 186 640 | 59 400 125 | 59 931 807 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p029-t580 pages=29 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -766,10 +736,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p030-t252 pages=30 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -785,10 +753,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 92 271 077 | 95 045 297 | 92 343 598 | 95 834 518 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p030-t522 pages=30 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -803,10 +769,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t221 pages=31 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -815,10 +779,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 34 945 716 | 72 100 000 | 107 045 716 | 34 945 716 | 73 100 000 | 108 045 716 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p031-t368 pages=31 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,10 +800,9 @@ Au montant des crédits demandés pour 2013 dans le plafond d’emplois (34 777 
 
 - des dépenses prévisionnelles pour l’emploi de stagiaires pour 35 000€, - des indemnités versées aux agents mis à disposition au CIRA de Metz pour 168 001€.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p031-t658 pages=31 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p031-t658 pages=31 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -859,10 +820,8 @@ Dans le cadre du projet d’internalisation de la mission ETALAB les 5 agents en
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p032-t238 pages=32 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -875,10 +834,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 436 | 454 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p032-t406 pages=32 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -887,10 +844,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 454 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p032-t514 pages=32 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -915,10 +870,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 33 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 623 Édition et diffusion 33 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p033-t135 pages=33 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -939,10 +892,8 @@ Selon la circulaire 2012/001 du syndicat de la presse nationale quotidienne (SPQ
 
 - 0,4% au 1er mars 2013, - 0,5% au 1er mai 2013.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p033-t440 pages=33 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -965,10 +916,8 @@ Les statuts représentés à la DILA (public et privé) s’accompagnent, à l�
 <!-- p. 34 -->
 <!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p034-t150 pages=34 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -982,10 +931,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant prévisionnel de la contribution employeur 2013 pour le programme 623 est calculé par application du taux forfaitaire de 74,6 % fixé par la circulaire n° 1BLF-12-3121 en date du 30 mai 2012.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p034-t329 pages=34 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -1007,10 +954,8 @@ Les dépenses d’action sociales sont imputées sur le programme 624.
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p035-t196 pages=35 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,10 +1014,8 @@ AE nouvelles en 2013
 
 Totaux 73 100 000 10 021 525 2 800 000 1 100 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p035-t500 pages=35 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1087,7 +1030,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 ### ACTION n° 01 Diffusion légale
 
 <!-- tableau id=p036-t213 pages=36 -->
-36,3 %
+- **Titre** : 36,3 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1137,7 +1080,7 @@ Les prévisions de dépenses d’investissement relatives à l’action 1 du pro
 ### ACTION n° 02 Edition et information administrative
 
 <!-- tableau id=p037-t159 pages=37 -->
-63,7 %
+- **Titre** : 63,7 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1287,10 +1230,8 @@ P623 Edition et diffusion
 
 02- Edition et information administratives
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p040-t619 pages=40 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1525,10 +1466,8 @@ A la suite des nouvelles implantations à Metz et avenue de Ségur, les ratios o
 
 ### 2013 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t254 pages=48 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1537,10 +1476,8 @@ A la suite des nouvelles implantations à Metz et avenue de Ségur, les ratios o
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 83 587 675 | 19 343 000 | 102 930 675 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p048-t395 pages=48 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1556,10 +1493,8 @@ A la suite des nouvelles implantations à Metz et avenue de Ségur, les ratios o
 
 ### ACTION n° 01 : Pilotage, modernisation et activités numériques
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p049-t310 pages=49 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1575,10 +1510,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 69 308 172 | 70 465 246 | 74 199 722 | 74 641 729 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p049-t572 pages=49 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1593,10 +1526,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACTION n° 02 : Promotion et distribution des publications
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p050-t310 pages=50 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1615,10 +1546,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p051-t252 pages=51 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1634,10 +1563,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP | 79 801 571 | 83 587 675 | 80 913 645 | 84 029 682 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p051-t514 pages=51 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1652,10 +1579,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p052-t221 pages=52 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1664,10 +1589,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 42 730 675 | 60 200 000 | 102 930 675 | 42 730 675 | 61 800 000 | 104 530 675 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p052-t384 pages=52 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1710,10 +1633,9 @@ Le tout représentant 16 486 552 €.
 <!-- p. 53 -->
 <!-- entete-page: PLF 2013 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 53 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p053-t149 pages=53 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p053-t149 pages=53 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1727,10 +1649,8 @@ Les postes ouverts concerneront plus particulièrement des emplois d’experts-m
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p053-t343 pages=53 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -1743,10 +1663,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 398 | 381 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p053-t511 pages=53 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1789,10 +1707,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 40,8
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p054-t245 pages=54 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1815,10 +1731,8 @@ Selon la circulaire 2012/001 du syndicat de la presse quotidienne nationale (SPQ
 
 - 0,5 % au 1er mai 2013.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p054-t538 pages=54 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1845,10 +1759,8 @@ Trois nouvelles dispositions seront mises en place :
 
 Les statuts représentés à la DILA (public et privé) s’accompagnent, à l’instar de ce qui est observé en matière de mesures générales, de dispositifs d’avancement mixtes, les uns liés aux dispositifs statutaires des diverses catégories de titulaires représentées (attachés, secrétaires administratifs …), d’autres à l’application des accords collectifs et conventions collectives de la Presse (grilles d’avancement ou de qualifications, ancienneté …).
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p055-t234 pages=55 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -1862,10 +1774,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant prévisionnel de la contribution employeur 2013 pour le programme 624 est calculé par application d’un taux de cotisation de 74,6 %.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p055-t411 pages=55 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -1878,10 +1788,8 @@ PRESTATIONS SOCIALES
 | Total |  | 4 020 611 |
 <!-- /tableau -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p055-t572 pages=55 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1909,20 +1817,16 @@ En outre, plusieurs associations bénéficient de versement de subvention par la
 <!-- p. 56 -->
 <!-- entete-page: 56 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p056-t170 pages=56 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
 | 10 390 281 |  | 43 455 818 | 45 849 894 | 7 483 207 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p056-t303 pages=56 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
@@ -1947,7 +1851,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 ### ACTION n° 01 Pilotage, modernisation et activités numériques
 
 <!-- tableau id=p057-t213 pages=57 -->
-90,9 %
+- **Titre** : 90,9 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2124,7 +2028,7 @@ Les dépenses d’investissement de ce programme concernent les projets informat
 ### ACTION n° 02 Promotion et distribution des publications
 
 <!-- tableau id=p059-t601 pages=59 -->
-9,1 %
+- **Titre** : 9,1 %
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2204,10 +2108,8 @@ P624 Pilotage et activités de développement des publications
 
 02- promotion et distribution des publications
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p061-t598 pages=61 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

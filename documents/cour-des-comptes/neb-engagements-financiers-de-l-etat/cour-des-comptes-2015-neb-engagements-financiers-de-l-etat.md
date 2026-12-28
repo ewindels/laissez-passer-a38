@@ -226,10 +226,8 @@ La présente note examine (1) les conditions de l’exécution de la mission, (2
 
 L’exécution 2015 de la mission Engagements financiers de l’État s’est établie comme suit :
 
-###### Tableau n° 1 : Exécution de la mission Engagements financiers de l’État
-
 <!-- tableau id=p011-t383 pages=11 -->
-Tableau n° 1 : Exécution de la mission Engagements financiers de l’État
+- **Titre** : Tableau n° 1 : Exécution de la mission Engagements financiers de l’État
 
 | Autorisations d'engagement (AE) | programme | programme | programme | programme | programme |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -246,9 +244,9 @@ Tableau n° 1 : Exécution de la mission Engagements financiers de l’État
 | LFI | 188 | 44 337 | 477 | 168 | 50 | 45 220 |
 | Crédits disponibles | 188 | 42 292 | 274 | 161 | 1231 | 43 038 |
 | Crédits consommés | 146 | 42 136 | 254 | 160 | 30 | 42 725 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données Farandole
+- **Source** : Cour des comptes, données Farandole
+<!-- /tableau -->
 
 L’exécution de la mission a principalement été marquée en 2015 par l’ouverture d’un nouveau programme destiné à abriter les aides accordées aux collectivités territoriales corrélativement à leur 1 Dont 4 M€ de réserve de précaution. A ce montant s’ajoute le solde de crédit disponible de l’Agence des services de paiement, pour 43,5 M€ au 1er janvier 2015, consommé à hauteur de 18 M€ en cours d’année.
 
@@ -272,10 +270,8 @@ Au total, les crédits de la mission s’élevaient en LFI à 46,6 Md€ en AE e
 
 Sur la période 2009-2015, l’exécution de la mission a évolué comme suit :
 
-###### Tableau n° 2 : Évolution pluriannuelle de la mission à périmètre constant (M€)
-
 <!-- tableau id=p013-t272 pages=13 -->
-Tableau n° 2 : Évolution pluriannuelle de la mission à périmètre constant (M€)
+- **Titre** : Tableau n° 2 : Évolution pluriannuelle de la mission à périmètre constant (M€)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -323,10 +319,8 @@ Par ailleurs, deux conventions signées en novembre 2014, d’une part avec la C
 <!-- p. 15 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 15 -->
 
-###### Tableau n° 3 : Mouvements de crédits en gestion (AE en M€)
-
 <!-- tableau id=p015-t269 pages=15 -->
-Tableau n° 3 : Mouvements de crédits en gestion (AE en M€)
+- **Titre** : Tableau n° 3 : Mouvements de crédits en gestion (AE en M€)
 
 | AE (en M€) | PGM 114 | PGM 117 | PGM 145 | PGM 168 | PGM 344 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -349,10 +343,8 @@ Tableau n° 3 : Mouvements de crédits en gestion (AE en M€)
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Mouvements de crédits en gestion (CP en M€)
-
 <!-- tableau id=p016-t194 pages=16 -->
-Tableau n° 4 : Mouvements de crédits en gestion (CP en M€)
+- **Titre** : Tableau n° 4 : Mouvements de crédits en gestion (CP en M€)
 
 | CP (en M€) | PGM 114 | PGM 117 | PGM 145 | PGM 168 | PGM 344 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -368,9 +360,9 @@ Tableau n° 4 : Mouvements de crédits en gestion (CP en M€)
 | Fonds de concours et att. produits |  |  |  |  | 12 | 12 |
 | Total des crédits disponibles | 188 | 42 292 | 274 | 161 | 123 | 43 038 |
 | Crédits consommés | 146 | 42 136 | 254 | 160 | 30 | 42 725 |
-<!-- /tableau -->
 
-Source : données Chorus
+- **Source** : données Chorus
+<!-- /tableau -->
 
 ###### 1.2.2 Mesures de régulation budgétaire
 
@@ -395,19 +387,17 @@ La loi de programmation des finances publiques (LPFP) pour la période 2014 – 
 
 Hors charge de la dette, l’exécution 2015 s’élève à 0,6 Md€ et est donc conforme à la loi de programmation des finances publiques pour les années 2014 à 2019. Pour 2016, les crédits de paiement hors charge de la dette s’élève à 0,7 Md€ soit un montant nettement inférieur au plafond prévu en LPFP.
 
-###### Tableau n° 5 : Plafond de dépenses de la mission (hors charge de la dette) fixé par la LPFP 2014 – 2019
-
 <!-- tableau id=p017-t479 pages=17 -->
-Tableau n° 5 : Plafond de dépenses de la mission (hors charge de la dette) fixé par la LPFP 2014 – 2019
+- **Titre** : Tableau n° 5 : Plafond de dépenses de la mission (hors charge de la dette) fixé par la LPFP 2014 – 2019
 
 | Crédits de paiement (Md€) | Prévu en LPFP | Réalisé | Écart (%) |
 | --- | --- | --- | --- |
 | 2015 | 0,88 | 0,59 | -33% |
 | 2016 | 0,86 | 0,71* |  |
 | 2017 | 0,68 |  |  |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor - *Prévision LFI 2016
+- **Source** : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor - *Prévision LFI 2016
+<!-- /tableau -->
 
 Le plafond de dépense de la mission hors charge de la dette défini par la LPFP combine des crédits limitatifs (programmes 145 – Épargne et 168 – Majoration de rentes) et des crédits évaluatifs (programme 114 – Appels en garantie de l’État). Ces derniers financent des appels en garantie par nature incertains et imprévisibles.
 
@@ -433,10 +423,8 @@ Depuis 2011, l’exécution du programme s’est établie comme suit (les donné
 <!-- p. 19 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 19 -->
 
-###### Tableau n° 6 : Exécution du programme 114 sur la période 2010-2015 (ventilé par action)
-
 <!-- tableau id=p019-t206 pages=19 -->
-Tableau n° 6 : Exécution du programme 114 sur la période 2010-2015 (ventilé par action)
+- **Titre** : Tableau n° 6 : Exécution du programme 114 sur la période 2010-2015 (ventilé par action)
 
 | M€ | + | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -539,10 +527,8 @@ Le résultat déficitaire des opérations de trésorerie a été légèrement d�
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Aperçu général de l'exécution 2015 du programme 117 (AE=CP) en M€
-
 <!-- tableau id=p024-t293 pages=24 -->
-Tableau n° 7 : Aperçu général de l'exécution 2015 du programme 117 (AE=CP) en M€
+- **Titre** : Tableau n° 7 : Aperçu général de l'exécution 2015 du programme 117 (AE=CP) en M€
 
 |  | PGM 117 | Action › n° 01 › Dette | Action › n° 03 › Trésorerie de l’État |
 | --- | --- | --- | --- |
@@ -550,9 +536,9 @@ Tableau n° 7 : Aperçu général de l'exécution 2015 du programme 117 (AE=CP) 
 | Crédits annulés |  |  |  |
 | › LFR du 29 décembre 2015 | -2 045 |  |  |
 | › Dépenses exécutées | 42 136 | 41 181 | 955 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 La charge de la dette a fait l’objet d’une révision à la baisse en loi de finances rectificative à hauteur de 2,045 Md€. Les dépenses et les recettes du programme sont analysées dans la note d’analyse de l’exécution budgétaire du compte de commerce 903 - Gestion de la dette et trésorerie de l’État.
 
@@ -571,10 +557,8 @@ Le programme 145 – Épargne porte également la dépense fiscale liée à l’
 
 La dépense budgétaire du programme 145 est en diminution rapide depuis 2010. L’exécution s’établit comme suit depuis 2010 (AE=CP) :
 
-###### Tableau n° 8 : Exécution du programme 145
-
 <!-- tableau id=p025-t327 pages=25 -->
-Tableau n° 8 :  Exécution du programme 145
+- **Titre** : Tableau n° 8 :  Exécution du programme 145
 
 | M€ |  | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -586,9 +570,9 @@ Tableau n° 8 :  Exécution du programme 145
 | › | AE | 1 337,5 | 697,0 | 654,0 | 575,9 | 385,4 | 253,5 |
 | Programme 145 |  |  |  |  |  |  |  |
 | › | CP | 1 337,5 | 697,0 | 654,0 | 575,9 | 385,4 | 253,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DG Trésor
+- **Source** : Cour des comptes, données DG Trésor
+<!-- /tableau -->
 
 (a) Épargne-logement
 
@@ -609,10 +593,8 @@ b) Instruments de financement du logement
 
 La dépense au titre de l’action n°2 « Instruments de financement du logement » finance des bonifications d’intérêts et des commissions de gestion de prêts à l’accession à la propriété accordés aux personnes physiques dans le cadre de dispositifs aujourd’hui fermés et en extinction, ainsi que des frais de gestion et de contrôle des prêts conventionnés. La dépense est logiquement en diminution, s’établissant à 2,2 M€ pour l’année 2015 au lieu de 2,4 M€ prévus en LFI pour 2015.
 
-###### Tableau n° 9 : Exécution de l’action n° 02 du programme 145 - Épargne, par titre
-
 <!-- tableau id=p026-t596 pages=26 -->
-Tableau n° 9 : Exécution de l’action n° 02 du programme 145 - Épargne, par titre
+- **Titre** : Tableau n° 9 : Exécution de l’action n° 02 du programme 145 - Épargne, par titre
 
 | M€ |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -620,9 +602,9 @@ Tableau n° 9 : Exécution de l’action n° 02 du programme 145 - Épargne, par
 | › 02. instruments de financement du logement | Titre 6 | 2,96 | 2,49 | 2,10 | 1,78 | 1,53 | 1,33 |
 |  | TOTAL | 5,01 | 4,33 | 3,64 | 3,09 | 2,64 | 2,20 |
 |  | Part du titre 3 | 40,9 % | 42,5 % | 42,3 % | 42,4 % | 42,0 % | 39,5% |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données direction générale du Trésor
+- **Source** : Cour des Comptes à partir de données direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 27 -->
@@ -697,18 +679,16 @@ La baisse de l’inflation et la prise en compte par les organismes débirentier
 
 En définitive, l’État rembourse chaque année une partie des majorations légales de rentes viagères versées au cours de l’année précédente par les organismes assureurs aux personnes physiques ayant souscrit ou adhéré à un contrat de rente viagère avant 1987.
 
-###### Tableau n° 10 : Exécution du programme 168- Majoration de rentes
-
 <!-- tableau id=p029-t559 pages=29 -->
-Tableau n° 10 :   Exécution du programme 168- Majoration de rentes
+- **Titre** : Tableau n° 10 :   Exécution du programme 168- Majoration de rentes
 
 | M€ |  | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01. Participation de l’État aux | AE | 204,1 | 194,7 | 183,3 | 179,2 | 169,0 | 159,8 |
 | majorations de rentes viagères | CP | 204, 1 | 194,7 | 183,3 | 179,2 | 169,0 | 159,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la direction générale du Trésor
+- **Source** : Cour des comptes à partir des données de la direction générale du Trésor
+<!-- /tableau -->
 
 Les paiements aux organismes assureurs sont logiquement en décroissance année après année, le dispositif étant fermé. Ils atteignent 160 M€ en 2015. En l’absence de modification, on peut estimer entre quinze et vingt années la durée résiduelle d’extinction du dispositif.
 
@@ -798,18 +778,16 @@ Les dépenses du programme sont uniquement des dépenses d’intervention et de 
 
 Les crédits disponibles pour 2015 se répartissent comme suit :
 
-###### Tableau n° 11 : Crédits disponibles (M€)
-
 <!-- tableau id=p035-t334 pages=35 -->
-Tableau n° 11 : Crédits disponibles (M€)
+- **Titre** : Tableau n° 11 : Crédits disponibles (M€)
 
 | (M€) | AE-CP votés LFI 2015 (a) | Reports et fonds de concours (b) | Loi de finance rectificative pour 2015 (c) | Total disponible pour 2015 (a+b+c) | Exécution 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | 1 427 | 73 | 1 500 | 3 000 | 3 000 |
 | Crédits disponibles | 46 | 11723 |  | 163 | 48 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données fournis par le SPDSER
+- **Source** : Cour des comptes, à partir des données fournis par le SPDSER
+<!-- /tableau -->
 
 ###### 2.5.3 Les autorisations d’engagement
 
@@ -1145,10 +1123,8 @@ La Cour recommande de :
 
 ###### COUR DES COMPTES
 
-###### Annexe n° 1 : Détail des écarts à la loi de finances initiale, par programme
-
 <!-- tableau id=p052-t202 pages=52 -->
-Annexe n° 1 : Détail des écarts à la loi de finances initiale, par programme
+- **Titre** : Annexe n° 1 : Détail des écarts à la loi de finances initiale, par programme
 
 | M€ | PGM 117 › AE | PGM 117 › CP | PGM 114 › AE | PGM 114 › CP | PGM 145 › AE | PGM 145 › CP | PGM 168 › AE | PGM 168 › CP | PGM 344 › AE | PGM 344 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1159,9 +1135,9 @@ Annexe n° 1 : Détail des écarts à la loi de finances initiale, par programme
 | LFI 2015 | 44 337 | 44 337 | 188 | 188 | 477 | 477 | 168 | 168 | 1 427 | 50 |
 | Exécution 2015 | 42 136 | 42 136 | 146 | 146 | 254 | 254 | 160 | 160 | 2999 | 30 |
 | LFI 2016 | 44 452 | 44 452 | 150 | 150 | 354 | 354 | 151 | 151 | 0 | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction générale du Trésor et Chorus
+- **Source** : Cour des comptes à partir de données direction générale du Trésor et Chorus
+<!-- /tableau -->
 
 <!-- p. 53 -->
 
@@ -1171,10 +1147,8 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT
 
 ###### Annexe n° 2 : Programme 114 : principaux indicateurs relatifs aux procédures publiques
 
-###### Tableau n° 12 : Évolution des encours des procédures publiques gérées par la Coface
-
 <!-- tableau id=p053-t239 pages=53 -->
-Tableau n° 12 :   Évolution des encours des procédures publiques gérées par la Coface
+- **Titre** : Tableau n° 12 :   Évolution des encours des procédures publiques gérées par la Coface
 
 | encours M€ au 31.12 | + | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1193,39 +1167,33 @@ Tableau n° 12 :   Évolution des encours des procédures publiques gérées par
 
 54
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p054-t182 pages=54 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | encours M€ au 31.12 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total (hors promesses) | 69 610 | 76 376 | 76 270 | 73 901 | 78 485 | 88 882 |
+
+- **Source** : direction générale du Trésor
 <!-- /tableau -->
 
-Source : direction générale du Trésor
-
-###### Tableau n° 13 : Budget accordé en assurance-prospection
-
 <!-- tableau id=p054-t286 pages=54 -->
-Tableau n° 13 :   Budget accordé en assurance-prospection
+- **Titre** : Tableau n° 13 :   Budget accordé en assurance-prospection
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | M€ au 31.12 |  | 20100 | 20110 | 20120 | 2013 | 2014 | 2015 |
 | 04 | Budget accordé en assurance-prospection | 220 | 225 | 230 | 224 | 271 | 235 |
 | 04 | dont assurance prospection premiers pas | n/a | n/a | 35 | 56 | 47 | 31.2 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 55 -->
 
-###### Tableau n° 14 : Résultat technique des procédures gérées par la Coface
-
 <!-- tableau id=p055-t252 pages=55 -->
-Tableau n° 14 :  Résultat technique des procédures gérées par la Coface
+- **Titre** : Tableau n° 14 :  Résultat technique des procédures gérées par la Coface
 
 | M€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,10 +1213,8 @@ Source : Direction générale du Trésor
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 15 : Trésorerie sur le compte des procédures publiques
-
 <!-- tableau id=p056-t247 pages=56 -->
-Tableau n° 15 :   Trésorerie sur le compte des procédures publiques
+- **Titre** : Tableau n° 15 :   Trésorerie sur le compte des procédures publiques
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,29 +1223,25 @@ Tableau n° 15 :   Trésorerie sur le compte des procédures publiques
 | Prélèvement budgétaire (c) | 1 000 | 900 | 450 | 600 | 840 | 725 | 0 |
 | Flux de trésorerie sur le compte des procédures publiques (a) + (b) – (c) | \+24,4 | - 18,1 | \+32,2 | \+24,9 | -81,5 | -5,5 | -142,9 |
 | Solde de trésorerie du compte des procédures publiques au 31.12 | 4 656 | 4 638 | 4 670 | 4 695 | 4 614 | 4 609 | 4468 |
+
+- **Source** : Direction générale du Trésor
 <!-- /tableau -->
 
-Source : Direction générale du Trésor
-
-###### Tableau n° 16 : Rémunération de la Coface
-
 <!-- tableau id=p056-t521 pages=56 -->
-Tableau n° 16 :   Rémunération de la Coface
+- **Titre** : Tableau n° 16 :   Rémunération de la Coface
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rémunération de la Coface | 61,8 | 64,7 | 62,2 | 60 | 60 | 59,8 | * |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 57 -->
 
-###### Annexe n° 3 : Programme 114 : principaux indicateurs liés à la garantie de taux d’intérêt
-
 <!-- tableau id=p057-t216 pages=57 -->
-Annexe n° 3 :  Programme 114 : principaux indicateurs liés à la garantie de taux d’intérêt
+- **Titre** : Annexe n° 3 :  Programme 114 : principaux indicateurs liés à la garantie de taux d’intérêt
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,25 +1250,23 @@ Annexe n° 3 :  Programme 114 : principaux indicateurs liés à la garantie de t
 | Prélèvement budgétaire sur le compte de l’État auprès de Natixis (c) | n/d | n/d | 220 | 100 | 61,0 | 60 | 60 |
 | Flux de trésorerie sur le compte de l’État auprès de Natixis (a) + (b) – (c) | n/d | n/d | -99,6 | -0,5 | 58,0 | 37,2 | 38,5 |
 | Solde de trésorerie du compte de l’État auprès de Natixis au 31.12 | n/d | n/d | 547,2 | 546,7 | 603,0 | 641,1 | 679,6 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 <!-- tableau id=p057-t463 pages=57 -->
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rémunération de Natixis | 7,5 | 7,4 | 7,7 | 6,6 | 7 | 6,8 | 6,5 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Annexe n° 4 : Programme 114 - évolution des encours des principales garanties octroyées
-
 <!-- tableau id=p058-t216 pages=58 -->
-Annexe n° 4 :  Programme 114 - évolution des encours des principales garanties octroyées
+- **Titre** : Annexe n° 4 :  Programme 114 - évolution des encours des principales garanties octroyées
 
 | Action | Encours au 31.12 (M€) | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1334,10 +1294,8 @@ Annexe n° 4 :  Programme 114 - évolution des encours des principales garanties
 <!-- p. 59 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 59 -->
 
-###### Tableau n° 17 : Évolution relative à l’action n°4
-
 <!-- tableau id=p059-t211 pages=59 -->
-Tableau n° 17 : Évolution relative à l’action n°4
+- **Titre** : Tableau n° 17 : Évolution relative à l’action n°4
 
 | encours M€ au 31.12 | + | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1351,17 +1309,15 @@ Tableau n° 17 : Évolution relative à l’action n°4
 | 04 | Encours garanti au titre de la garantie des investissements | 705 | 531 | 580 | 530 | 221 | 119 |
 | 04 | Encours en garantie du taux d’intérêts (Natixis) | 6 095 | 7 761 | 8 832 | 9 538 | 10 270 | 11 300 |
 |  | Total | 69 610 | 76 376 | 76 270 | 73 901 | 78 485 | 88 882 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Annexe n° 5 : Programme 114 - Indicateurs de performance
-
 <!-- tableau id=p060-t216 pages=60-61 -->
-Annexe n° 5 :  Programme 114 - Indicateurs de performance
+- **Titre** : Annexe n° 5 :  Programme 114 - Indicateurs de performance
 
 | Indicateur | + | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Cible 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1397,10 +1353,8 @@ Source : direction générale du Trésor, PAP 2015
 
 ###### COUR DES COMPTES
 
-##### Annexe n°10 : Indicateurs de performance du programme 117
-
 <!-- tableau id=p062-t204 pages=62 -->
-Annexe n°10 : Indicateurs de performance du programme 117
+- **Titre** : Annexe n°10 : Indicateurs de performance du programme 117
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2013 | Cibles › 2014 | 2015 | 2013 | Résultats › 2014 | Résultats › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1419,7 +1373,7 @@ Annexe n°10 : Indicateurs de performance du programme 117
 MISSION ENGAGEMENTS FINANCIERS DE L’ETAT
 
 <!-- tableau id=p063-t176 pages=63 -->
-63
+- **Titre** : 63
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé › Qualité du système de contrôle : notation externe du contrôle interne | Cibles › 2013 › Indicateur composite | Cibles › 2014 › Indicateur composite | 2015 › Indicateur composite | 2013 › Indicateur composite | Résultats › 2014 › Indicateur composite | Résultats › 2015 › Indicateur composite |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1431,10 +1385,8 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-###### Annexe n° 6 : Programme 145 - indicateurs de performance
-
 <!-- tableau id=p064-t216 pages=64 -->
-Annexe n° 6 :  Programme 145 - indicateurs de performance
+- **Titre** : Annexe n° 6 :  Programme 145 - indicateurs de performance
 
 | Indicateur | Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Indicateur › Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Réalisé 2009 › Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Réalisé 2010 › Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Réalisé 2011 › Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Réalisé 2012 › Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Réalisé 2013 › Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Réalisé 2014 › Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Réalisé 2015 (p) › Objectif n°1 : Favoriser l’investissement dans le logement en préservant l’équilibre financier du fonds d’épargne | Cible 2016 (p) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1455,22 +1407,18 @@ Nd : le résultat de l’indicateur ne sera pas connu avant la fin du premier se
 
 ###### Annexe n° 7 : Programme 145 - Principaux indicateurs relatifs à la gestion du secteur aidé
 
-###### Encours des prêts du secteur aidé
-
 <!-- tableau id=p065-t234 pages=65 -->
-Encours des prêts du secteur aidé
+- **Titre** : Encours des prêts du secteur aidé
 
 | M€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Encours des prêts du secteur aidé du Crédit foncier de France | 861 | 658 | 500 | 378 | 280 | 205 |
+
+- **Source** : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
 <!-- /tableau -->
 
-Source : Cour des Comptes à partir de données Cour des Comptes et direction générale du Trésor
-
-###### Dépense budgétaire relative à la gestion du secteur aidé
-
 <!-- tableau id=p065-t340 pages=65 -->
-Dépense budgétaire relative à la gestion du secteur aidé
+- **Titre** : Dépense budgétaire relative à la gestion du secteur aidé
 
 | € | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1479,14 +1427,12 @@ Dépense budgétaire relative à la gestion du secteur aidé
 | Primes versées au titre de l’amélioration de l’habitat rural | 3 053 | 2 665 | 1 022 | 535 | 0 | 0 |
 | Rétrocession de 0,60 % | 301 | 0 | 0 | 0 | 0 | 0 |
 | Frais de gestion et de contrôle des prêts conventionnés (SGFAS) | 249 582 | 257 813 | 257 379 | 272 631 | 256 116 | 220 830 |
+
+- **Source** : direction générale du Trésor
 <!-- /tableau -->
 
-Source : direction générale du Trésor
-
-###### Trésorerie de la gestion du secteur aidé
-
 <!-- tableau id=p065-t567 pages=65 -->
-Trésorerie de la gestion du secteur aidé
+- **Titre** : Trésorerie de la gestion du secteur aidé
 
 | M€ | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -1501,10 +1447,8 @@ Trésorerie de la gestion du secteur aidé
 
 ###### Annexe n° 8 : Principaux indicateurs liés au programme 344
 
-###### Tableau n° 18 : Typologie des collectivités ayant sollicité le fonds de soutien et aides versées en 2015 (M€)
-
 <!-- tableau id=p066-t258 pages=66 -->
-Tableau n° 18 : Typologie des collectivités ayant sollicité le fonds de soutien et aides versées en 2015 (M€)
+- **Titre** : Tableau n° 18 : Typologie des collectivités ayant sollicité le fonds de soutien et aides versées en 2015 (M€)
 
 | Au 31/12/2015 | Nombre de collectivités concernées par le dispositif | Nombre de collectivités ayant sollicité le dispositif | Encours de prêts concernés | Encours de prêts renégociés | Montant des aides versées en une seule fois | Montant des aides versées sous forme d’annuités constantes31 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1514,19 +1458,17 @@ Tableau n° 18 : Typologie des collectivités ayant sollicité le fonds de souti
 | Région | nsp | 6 | 243 M€ | nsp | 0 | 0 |
 | Autres | nsp | 205 | 1 977 M€ | nsp | 8 M€ | 0 |
 | Total | nsp | 676 | 6 299 M€ | nsp | 48M€ | 0 |
-<!-- /tableau -->
 
-Source : SPDSER
+- **Source** : SPDSER
+<!-- /tableau -->
 
 [^31]: 31 Somme des flux actualisée au taux zéro.
 
 <!-- p. 67 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 67 -->
 
-###### Tableau n° 19 : Prévisionnel de flux d’engagements du fonds de soutien
-
 <!-- tableau id=p067-t241 pages=67 -->
-Tableau n° 19 :  Prévisionnel de flux d’engagements du fonds de soutien
+- **Titre** : Tableau n° 19 :  Prévisionnel de flux d’engagements du fonds de soutien
 
 |  | dispositif clos au 31/12/15 › Encours des prêts concernés faisant l’objet d’une aide en une fois (M€) | dispositif clos au 31/12/15 › Montant de l’aide sur ces prêts (M€) | prévisionnel › Encours des prêts faisant l’objet d’une aide sous forme d’annuités constantes (M€) | prévisionnel › Montant plafond de l’aide sur ces prêts32 (M€) |
 | --- | --- | --- | --- | --- |
@@ -1536,19 +1478,17 @@ Tableau n° 19 :  Prévisionnel de flux d’engagements du fonds de soutien
 | ››› Région | - € | - € | 243 M€ | 143 M€ |
 | ›››› Autres | 3 M€ | 8 M€ | 1 974 M€ | 933 M€ |
 | ››› Total | 105 M€ | 48 M€ | 6 193 M€ | 2 708 M€ |
-<!-- /tableau -->
 
-Source : SPDSER
+- **Source** : SPDSER
+<!-- /tableau -->
 
 [^32]: 32 Somme des annuités non actualisées
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### Tableau n° 20 : État des lieux des aides notifiées et accordées au 31 décembre 2015
-
 <!-- tableau id=p068-t206 pages=68 -->
-Tableau n° 20 :   État des lieux des aides notifiées et accordées au 31 décembre 2015
+- **Titre** : Tableau n° 20 :   État des lieux des aides notifiées et accordées au 31 décembre 2015
 
 |  | Nombre de collectivités concernées | Encours entrant dans la charte Gissler (M€) | Encours n’entrant pas dans la charte Gissler (M€) Classés hors-charte | Montant plafond de l’aide proposée (M€) | Existence d’un aléa résiduel sur le montant de l’aide (oui/non) |
 | --- | --- | --- | --- | --- | --- |
@@ -1567,10 +1507,8 @@ Tableau n° 20 :   État des lieux des aides notifiées et accordées au 31 déc
 <!-- p. 69 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 69 -->
 
-###### Tableau n° 21 : Encours des prêts faisant l’objet de l’aide du fonds de soutien et aides accordées (réalisé et prévisionnel au 31 décembre 2015)
-
 <!-- tableau id=p069-t218 pages=69 -->
-Tableau n° 21 :   Encours des prêts faisant l’objet de l’aide du fonds de soutien et aides accordées (réalisé et prévisionnel au 31 décembre 2015)
+- **Titre** : Tableau n° 21 :   Encours des prêts faisant l’objet de l’aide du fonds de soutien et aides accordées (réalisé et prévisionnel au 31 décembre 2015)
 
 |  | dispositif clos au 31/12/15 › Encours des prêts concernés faisant l’objet d’une aide en une fois (M€) | dispositif clos au 31/12/15 › Montant de l’aide sur ces prêts (M€) | prévisionnel › Encours des prêts faisant l’objet d’une aide sous forme d’annuités constantes (M€) | prévisionnel › Montant plafond de l’aide sur ces prêts34 (M€) |
 | --- | --- | --- | --- | --- |
@@ -1580,19 +1518,17 @@ Tableau n° 21 :   Encours des prêts faisant l’objet de l’aide du fonds de 
 | ››› Région | - € | - € | 243 M€ | 143 M€ |
 | ›››› Autres | 3 M€ | 8 M€ | 1 974 M€ | 933 M€ |
 | ››› Total | 105 M€ | 48 M€ | 6 193 M€ | 2 708 M€ |
-<!-- /tableau -->
 
-Source : SPDSER
+- **Source** : SPDSER
+<!-- /tableau -->
 
 [^34]: 34 Somme des annuités non actualisées
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-###### Tableau n° 22 : Encours de prêts sensibles au bilan des établissements bancaires concernés au 31 décembre 2014
-
 <!-- tableau id=p070-t206 pages=70 -->
-Tableau n° 22 :   Encours de prêts sensibles au bilan des établissements bancaires concernés au 31 décembre 2014
+- **Titre** : Tableau n° 22 :   Encours de prêts sensibles au bilan des établissements bancaires concernés au 31 décembre 2014
 
 | SFIL | 5,175 G€ |
 | --- | --- |
@@ -1602,14 +1538,12 @@ Tableau n° 22 :   Encours de prêts sensibles au bilan des établissements banc
 | › CREDIT AGRICOLE | 103 M€ |
 | › RBS | 19 M€ |
 | › DEPFA | 12 M€ |
+
+- **Source** : SPDSER
 <!-- /tableau -->
 
-Source : SPDSER
-
-###### Tableau n° 23 : Typologie d’indexation des prêts sensibles (encours en M€) –au 31 décembre 2014
-
 <!-- tableau id=p070-t439 pages=70 -->
-Tableau n° 23 :   Typologie d’indexation des prêts sensibles (encours en M€) –au 31 décembre 2014
+- **Titre** : Tableau n° 23 :   Typologie d’indexation des prêts sensibles (encours en M€) –au 31 décembre 2014
 
 |  | Capital restant dû (M€) |
 | --- | --- |
@@ -1617,9 +1551,9 @@ Tableau n° 23 :   Typologie d’indexation des prêts sensibles (encours en M�
 | Écart entre points de la courbe de taux EUR | 1990 |
 | Autres | 1820 |
 | USD/CHF (direct ou via EUR) | 978 |
-<!-- /tableau -->
 
-Source : SPDSER
+- **Source** : SPDSER
+<!-- /tableau -->
 
 <!-- p. 71 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 71 -->

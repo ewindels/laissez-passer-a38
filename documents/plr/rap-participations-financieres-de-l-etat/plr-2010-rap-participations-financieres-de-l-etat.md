@@ -37,7 +37,6 @@ errata: []
 # PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -369,10 +368,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -391,10 +388,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 | Total des AE consommées |  |  | 5 | 6 710 357 566 | 6 710 357 571 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t544 pages=19 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -418,10 +413,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -437,10 +430,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 | Total des AE consommées |  |  | -17 844 | 1 796 861 907 |  | 1 796 844 063 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t507 pages=20 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -459,10 +450,8 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 <!-- p. 21 -->
 <!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État CRÉDITS DU PROGRAMME Programme n° 731 21 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -483,10 +472,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p022-t274 pages=22 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 |  | Ouvertures | Ouvertures | Ouvertures | Ouvertures | Annulations | Annulations | Annulations | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -497,30 +484,24 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p022-t403 pages=22 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/03/2010 |  | 5 659 240 139 |  | 5 659 240 139 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p022-t511 pages=22 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/03/2010 |  | 1 940 000 000 |  | 1 940 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p022-t620 pages=22 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,10 +513,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t236 pages=23 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +578,7 @@ ACTION n° 05 : Prestations de services : commissions bancaires, frais juridique
 ### INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés
 
 <!-- tableau id=p025-t256 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -617,14 +596,14 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 Résultats sectoriels
 
 <!-- tableau id=p025-t469 pages=25 -->
-Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre :
+- **Titre** : Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre :
 
 |  | Industrie de défense | Infrastructures de transport | Transports | Energie | Services | Médias |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 2009 2010 Réalisation Réalisation | 2009 2010 2009 Réalisation Réalisation Réalisation hors impact RFF | 2010 2009 Réalisation Réalisation | 2009 2010 2009 Réalisation Réalisation Réalisation hors GDF Suez* | 2010 2009 Réalisation Réalisation | 2010 2009 Réalisation Réalisation |
 | › Rentabilité opérationnelle des capitaux employés | NA NA | 6,3% 1,1% 30,9% | -0,7% 5,2% | 20,3% 27,4% 20,6% | 1,5% 14,6% | 1,9% -21,2% |
 
-* 2009 Réalisation hors GDF Suez : il s'agit des comptes combinés 2008 retraités de l'effet de la mise en équivalence de GDF Suez au 31 décembre 2008 i.e. comptes combinés sans prise en compte de la participation de l'État dans Gaz de France sur les six premiers mois en 2008 ni de la participation de l'État dans GDF Suez sur les six derniers mois de 2008.
+- **Note** : * 2009 Réalisation hors GDF Suez : il s'agit des comptes combinés 2008 retraités de l'effet de la mise en équivalence de GDF Suez au 31 décembre 2008 i.e. comptes combinés sans prise en compte de la participation de l'État dans Gaz de France sur les six premiers mois en 2008 ni de la participation de l'État dans GDF Suez sur les six derniers mois de 2008.
 <!-- /tableau -->
 
 D’une manière générale le ratio de rentabilité opérationnelle des capitaux employés (hors RFF) est stable. Les principales variations concernent le secteur Infrastructures de transport, qui était porté par RFF (résultat opérationnel de 8,8 Md€ en 2008 contre 1,6 Md€ en 2009), et le secteur Transports, fortement impacté par les résultats négatifs de la SNCF (variation du résultat opérationnel de - 1,3 Md€). Par ailleurs le secteur Énergie connaît une baisse relative car, en dépit de l’effet de la sortie de périmètre de Gaz de France (à hauteur de 2,7 Md€ en 2009) et de la baisse du résultat opérationnel chez AREVA (pour 0,3 Md€), le secteur reste quasiment stable grâce à EDF qui accroît son résultat opérationnel de 2,1 Md€. L’amélioration de la rentabilité opérationnelle du secteur Medias s’explique principalement par l’augmentation du résultat opérationnel du secteur à hauteur de 132 M€ (dont 163 M€ pour France Télévisions).
@@ -659,7 +638,7 @@ Médias : Entités comptabilisées par intégration globale : ARTE, France Tél�
 ### INDICATEUR 1.2 : Rentabilité financière des capitaux propres
 
 <!-- tableau id=p026-t370 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,7 +656,7 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 Résultats sectoriels
 
 <!-- tableau id=p026-t642 pages=26 -->
-Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique présenté pour l’indicateur 1.1).
+- **Titre** : Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique présenté pour l’indicateur 1.1).
 
 |  | Industrie de défense | Infrastructures de transport | Transports | Energie | Services | Médias |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -693,7 +672,7 @@ Hors effets de périmètre suite à la sortie de Gaz de France (- 1,7 Md€), et
 ### INDICATEUR 1.3 : Marge opérationnelle
 
 <!-- tableau id=p027-t148 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -711,7 +690,7 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 Résultats sectoriels
 
 <!-- tableau id=p027-t343 pages=27 -->
-Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique présenté pour l’indicateur 1.1).
+- **Titre** : Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique présenté pour l’indicateur 1.1).
 
 |  | Industrie de défense | Infrastructures de transport | Transports | Energie | Services | Médias |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -724,7 +703,7 @@ Les secteurs Industrie de défense, Énergie et Médias ont une marge opération
 ### INDICATEUR 1.4 : Soutenabilité de l’endettement
 
 <!-- tableau id=p027-t500 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -742,7 +721,7 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 Résultats sectoriels
 
 <!-- tableau id=p027-t694 pages=27 -->
-Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique présenté pour l’indicateur 1.1).
+- **Titre** : Le tableau ci-après présente les évolutions de ce ratio selon les principaux grands secteurs d’activité du périmètre (cf. guide méthodologique présenté pour l’indicateur 1.1).
 
 |  | Industrie de défense | Infrastructures de transport | Transports | Energie | Services | Médias |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -757,7 +736,7 @@ L’augmentation du ratio global de soutenabilité de l’endettement s’expliq
 ### INDICATEUR 1.5 : Distribution de dividendes
 
 <!-- tableau id=p028-t148 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Exercice comptable (1) | Unité | 2008 Réalisation › 2007 | 2009 Réalisation › 2008 | 2010 Prévision PAP 2010 › 2009 | 2010 Prévision mi 2010 › 2009 | 2010 Réalisation › 2009 | 2010 Cible PAP 2010 › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -798,7 +777,7 @@ Indicateur 1.5 : La différence entre prévision et réalisation est essentielle
 ### INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
 <!-- tableau id=p029-t215 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -825,7 +804,7 @@ Source des données :Avis publiés par la Commission des participations et des t
 ### INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
 <!-- tableau id=p029-t582 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -863,10 +842,8 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t221 pages=31 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -889,10 +866,8 @@ Les opérations qui rentrent dans la construction des valeurs sont :
 <!-- p. 32 -->
 <!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t184 pages=32 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -920,9 +895,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 8 599 240 139 |
 | AE reportées sur 2011 |  | 1 888 882 568 |
 | CP reportés sur 2011 |  | 1 888 882 568 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -937,10 +912,8 @@ Un arrêté de report du 4 mars 2011 a réparti ces 2 143 M€ : 1 889 M€ sur 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
-
 <!-- tableau id=p033-t216 pages=33 -->
-ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
+- **Titre** : ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -950,10 +923,8 @@ ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p033-t364 pages=33 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -988,10 +959,8 @@ Par ailleurs, à l’exception de la dotation du Fonds national d’amorçage, f
 
 Enfin, l’augmentation de capital de La Poste, prévue par le PAP 2010, a eu lieu le 6 avril 2011.
 
-### ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
-
 <!-- tableau id=p034-t438 pages=34 -->
-ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
+- **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,10 +970,8 @@ ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p034-t586 pages=34 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1024,10 +991,8 @@ Luxembourgeois, l’État contribué à hauteur de 6 317 € à la constitution 
 <!-- p. 35 -->
 <!-- entete-page: PLR 2010 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 35 -->
 
-### ACTION n° 04 : Autres investissements financiers de nature patrimoniale
-
 <!-- tableau id=p035-t178 pages=35 -->
-ACTION n° 04 : Autres investissements financiers de nature patrimoniale
+- **Titre** : ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1037,10 +1002,8 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p035-t326 pages=35 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1053,10 +1016,8 @@ Les opérations réalisées ont été les suivantes :
 
 - versement de 7,5 M€ au Fonds de fonds technologique 3 (FFT3), qui a vocation à investir dans les fonds de capital risque qui participent au financement de la création et du développement des PME innovantes.
 
-### ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
-
 <!-- tableau id=p035-t558 pages=35 -->
-ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
+- **Titre** : ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -1066,10 +1027,8 @@ ACTION n° 05 : Prestations de services : commissions bancaires, frais juridique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p035-t705 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1129,10 +1088,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t254 pages=39 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1144,10 +1101,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 | Total des AE consommées |  |  |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t439 pages=39 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | + | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1164,10 +1119,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -1178,10 +1131,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 | Total des AE consommées |  |  |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t402 pages=40 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -1195,10 +1146,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- p. 41 -->
 <!-- entete-page: PLR 2010 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 41 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p041-t236 pages=41 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1217,10 +1166,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p042-t274 pages=42 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 |  | Ouvertures | Ouvertures | Ouvertures | Ouvertures | Annulations | Annulations | Annulations | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1231,10 +1178,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p042-t403 pages=42 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures | Ouvertures | Ouvertures | Ouvertures | Annulations | Annulations | Annulations | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1248,10 +1193,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p043-t236 pages=43 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,7 +1225,7 @@ ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l
 ### INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
 
 <!-- tableau id=p045-t268 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2014 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1303,7 +1246,7 @@ Sources des données : Comptes des entités entrant dans ce champ (EPFR, CDF, EM
 ### INDICATEUR 1.2 : Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- tableau id=p045-t501 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1316,7 +1259,7 @@ Commentaires techniques
 L’indicateur donne l’impact sur la charge d’intérêt de l’État de l’affectation de recettes au désendettement de l’État, calculé en moyenne annuelle sur les cinq années qui suivent cette affectation. Par hypothèse, l’affectation des recettes au désendettement se traduit par une moindre émission de dette ou par des rachats. En raison d’effets de coupons courus, l’impact budgétaire d’une moindre émission de titres d’État de moyen ou long terme est quasiment nul la première année. Les hypothèses du Consensus Forecast et la courbe des taux forward sont utilisées pour actualiser les flux futurs et pour évaluer le taux de la dette qui prévaudra dans les années à venir.
 
 <!-- tableau id=p045-t663 pages=45 -->
-Pour information complémentaire, la part des recettes du programme affectée au désendettement de l’État et d’établissements publics de l’État est la suivante :
+- **Titre** : Pour information complémentaire, la part des recettes du programme affectée au désendettement de l’État et d’établissements publics de l’État est la suivante :
 
 |  | Unité | 2008 › Réalisation | 2009 › Réalisation | 2010 › Prévision | 2010 › Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -1334,10 +1277,8 @@ En l’absence d’opérations de désendettement, les réalisations 2010 des de
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p046-t221 pages=46 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1354,10 +1295,8 @@ En l’absence d’opérations de désendettement, les réalisations 2010 des de
 <!-- p. 47 -->
 <!-- entete-page: PLR 2010 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 47 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p047-t184 pages=47 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1382,9 +1321,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 4 000 000 000 |
 | AE reportées sur 2011 |  | 253 774 085 |
 | CP reportés sur 2011 |  | 253 774 085 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -1399,10 +1338,8 @@ Un arrêté de report du 4 mars 2011 a réparti ces 2 143 M€ : 1 889 M€ sur 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
-
 <!-- tableau id=p048-t204 pages=48 -->
-ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
+- **Titre** : ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1412,10 +1349,8 @@ ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p048-t352 pages=48 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

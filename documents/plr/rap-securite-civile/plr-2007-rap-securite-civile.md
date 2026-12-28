@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 12:44:26
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -287,10 +286,8 @@ Le groupement d’hélicoptères de la sécurité civile a fêté son 50ème ann
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t254 pages=14 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -309,10 +306,8 @@ Le groupement d’hélicoptères de la sécurité civile a fêté son 50ème ann
 | Totaux des AE consommées |  |  | 122 363 878 | 107 403 786 | 10 054 920 | 239 822 584 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t507 pages=14 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -336,10 +331,8 @@ Le groupement d’hélicoptères de la sécurité civile a fêté son 50ème ann
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,10 +348,8 @@ Le groupement d’hélicoptères de la sécurité civile a fêté son 50ème ann
 | Totaux des AE consommées |  |  | 117 349 459 | 84 474 196 | 14 772 194 |  | 216 595 849 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t470 pages=15 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -396,10 +387,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 17 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 161 Intervention des services opérationnels 17 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -420,10 +409,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p017-t596 pages=17 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -437,10 +424,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p018-t274 pages=18 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -449,20 +434,16 @@ DÉCRET DE TRANSFERT
 | Totaux |  |  |  |  | 4 967 246 | 50 000 | 4 967 246 | 33 330 000 |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p018-t403 pages=18 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/12/2007 |  | 536 082 |  | 536 082 | 100 000 |  | 100 000 |  |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p018-t498 pages=18 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -471,10 +452,8 @@ DÉCRET D’AVANCE
 | Totaux |  |  |  |  |  | 5 979 042 |  | 4 441 348 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p018-t627 pages=18 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -486,10 +465,8 @@ ARRÊTÉ DE REPORT
 <!-- p. 19 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 161 Intervention des services opérationnels 19 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p019-t137 pages=19 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,20 +475,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Totaux | 0 | 44 675 | 0 | 44 675 |  |  |  |  |
 <!-- /tableau -->
 
-### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p019-t266 pages=19 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  |  |  |  | 8 000 000 | 16 851 | 8 000 000 | 29 045 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p019-t362 pages=19 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -527,7 +500,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-<!-- tableau id=p020-t336 pages=20 unite="(En millions d’euros)" -->
+<!-- tableau id=p020-t336 pages=20 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 520116 | Exonération de droits de mutation des successions des sapeurs-pompiers décédés en opération de secours | ε | ε | ε |
@@ -545,10 +520,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -594,7 +567,7 @@ ACTION n° 04 : Neutralisation des engins explosifs
 ### INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux"
 
 <!-- tableau id=p023-t274 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,7 +589,7 @@ Les résultats liés à cet indicateur sont très satisfaisants, car pour trois 
 ### INDICATEUR 2.1 : Coût total de l’heure de vol de la flotte de la BASC par flottille
 
 <!-- tableau id=p024-t209 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -631,7 +604,7 @@ Les résultats liés à cet indicateur sont très satisfaisants, car pour trois 
 Commentaires techniques : Le coût total comprend la maintenance, dont la rémunération des personnels de soutien, le carburant, le fonctionnement de la Base Avions de la Sécurité Civile. La prise en compte de l’ensemble de ces éléments permet de se rapprocher de la notion de coût complet. Le tableau détaille le montant de ces quatre postes pour les années 2006 et 2007
 
 <!-- tableau id=p024-t406 pages=24 -->
-Maintenance Fonctionnement Carburant Equipage TOTAL
+- **Titre** : Maintenance Fonctionnement Carburant Equipage TOTAL
 
 |  | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,7 +617,7 @@ Maintenance Fonctionnement Carburant Equipage TOTAL
 <!-- /tableau -->
 
 <!-- tableau id=p024-t533 pages=24 -->
-Nombre d’heures de vol réalisées par l’ensemble de la flotte avion :
+- **Titre** : Nombre d’heures de vol réalisées par l’ensemble de la flotte avion :
 
 |  |  | 2006 | 2007 |
 | --- | --- | --- | --- |
@@ -667,7 +640,7 @@ La faible augmentation du coût global de l’heure de vol, alors que les param�
 ### INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile
 
 <!-- tableau id=p025-t221 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,7 +654,7 @@ La qualité des travaux de maintenance des camions citernes de feux de forêts  
 ### INDICATEUR 4.1 : Pourcentage des effectifs en opérations ou disponibles pour intervention (moyens engagés et engageables)
 
 <!-- tableau id=p025-t643 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -702,7 +675,7 @@ L’indicateur est stable. Il permet de constater que la totalité du temps d’
 ### INDICATEUR 5.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
 <!-- tableau id=p026-t309 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -715,7 +688,7 @@ Commentaires techniques : Disponibilité totale : nombre d'appareils de la flott
 ### INDICATEUR 5.2 : Coût total de l’heure de vol de la flotte du groupement d’hélicoptères de la sécurité civile
 
 <!-- tableau id=p026-t522 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -725,7 +698,7 @@ Commentaires techniques : Disponibilité totale : nombre d'appareils de la flott
 Commentaires techniques : Le coût total comprend la maintenance, le carburant, le fonctionnement des bases et du groupement d’hélicoptères, et la rémunération de l’équipage pour se rapprocher de la notion de coût complet. Le tableau ci-dessous détaille le montant de ces quatre postes pour les années 2006 et 2007 :
 
 <!-- tableau id=p026-t662 pages=26 -->
-Maintenance Fonctionnement Carburant Equipage Total
+- **Titre** : Maintenance Fonctionnement Carburant Equipage Total
 
 |  | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -741,7 +714,7 @@ Nombre d’heures de vol effectuées pour l’ensemble de la flotte d’hélicop
 ### INDICATEUR 5.3 : Coût total de la flotte GHSC / nombre de personnes secourues
 
 <!-- tableau id=p027-t154 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,7 +728,7 @@ L’indicateur relatif au taux de disponibilité reste quasi stable alors même 
 ### INDICATEUR 6.1 : Délai moyen de satisfaction des demandes d’interventions sur engins de guerre (explosion ordonance disposal ou EOD)
 
 <!-- tableau id=p027-t540 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2011 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -770,7 +743,7 @@ Commentaires techniques : L’indicateur prend en compte la moyenne des délais 
 ### INDICATEUR 6.2 : Délai moyen d’intervention sur colis piégé
 
 <!-- tableau id=p028-t154 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,10 +759,8 @@ Le résultat de l’indicateur 6.1 est particulièrement remarquable. En effet, 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t221 pages=29 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,10 +802,8 @@ Au cours de l’année 2007, le programme Intervention des services opérationne
 <!-- p. 30 -->
 <!-- entete-page: 30 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p030-t143 pages=30 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -859,10 +828,8 @@ DÉPENSES DE PERSONNEL
 
 L’effectif global du programme s’établit à 2112 ETPT pour un plafond d’emploi fixé à 2139. La vacance de 27 ETPT s’explique principalement par le départ à la retraite de pilotes d’hélicoptère non remplaçables dans la même catégorie, le report de 8 recrutements de démineurs pour des raisons techniques et la démission de pilotes d’avion. Indépendamment du transfert de 108 militaires vers le programme 128 « Coordination des moyens de secours », 400 départs sont intervenus en 2007 sur le programme et 354 entrées ont été constatées.  Les entrées et les sorties  se sont déroulées en moyenne au mois de juillet. Le solde des entrées et des sorties, compte tenu de leur date d’effectivité, s’établit à – 46 ETPT. Le nombre de sorties est conforme aux prévisions du PAP 2007, bien que le nombre de départs à la retraite des civils ait été plus important que prévu (28 au lieu de 19). En revanche, le nombre d’entrées est inférieur aux prévisions du fait du ralentissement des recrutements pour tenir compte de la suppression de 23 emplois prévue en PLF 2008.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p030-t628 pages=30 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -925,7 +892,7 @@ Conformément aux prévisions, 46 507 € en AE = CP de commandes ont été pass
 ### Travaux immobiliers
 
 <!-- tableau id=p032-t405 pages=32 -->
-Le tableau, ci-dessous, détaille la répartition des travaux par action.
+- **Titre** : Le tableau, ci-dessous, détaille la répartition des travaux par action.
 
 |  | Prévision LFI 2007 › AE | Prévision LFI 2007 › CP | Consommation 2007 › AE | Consommation 2007 › CP | Répartition de la consommation des AE entre titres › Titre 3 | Répartition de la consommation des AE entre titres › Titre 5 | Répartition de la consommation des CP entre titres › Titre 3 | Répartition de la consommation des CP entre titres › Titre 5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,10 +931,8 @@ La DDSC a décidé d'acquérir des équipements radios numériques permettant de
 <!-- p. 34 -->
 <!-- entete-page: 34 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t170 pages=34 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1011,10 +976,8 @@ Les CP consommés en 2007 sur engagements antérieurs correspondent à :
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Participation de l’État à la lutte contre les feux de forêts
-
 <!-- tableau id=p035-t204 pages=35 -->
-ACTION n° 01 : Participation de l’État à la lutte contre les feux de forêts
+- **Titre** : ACTION n° 01 : Participation de l’État à la lutte contre les feux de forêts
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1026,10 +989,8 @@ ACTION n° 01 : Participation de l’État à la lutte contre les feux de forêt
 
 Les activités qui contribuent à l’action 1 "Participation de l’Etat à la lutte contre les feux de forêts" sont assurées par 952 ETPT. Elles sont prises en charge par le personnel de la base d’avions de la sécurité civile, soit 108 personnels techniques, 1 personnel administratif et 16 ouvriers d’Etat, ainsi que par 60 % de l’effectif total des formations militaires de la sécurité civile en poste dans les unités et à l’état-major, soit 827 ETPT de militaires, en proportion de la part de la lutte contre les feux de forêts dans leurs missions. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p035-t496 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1090,10 +1051,8 @@ L’exécution des dépenses de carburant aérien s’est élevée à 4 333 782 
 
 Les avions CL 415 de la DDSC sont équipés pour une partie (9) de FDR SAGEM, pour une autre (3) de FDR/CVR L3 COM. La société SAGEM ne soutenant pas, à court terme, ses FDR, qui vont donc être frappés d'obsolescence, un marché d’acquisition d’enregistreurs a été passé en 2007 pour un montant de 1 202 491  € en AE et 301 630 € en CP. Ces enregistreurs sont d’autant plus importants que, suite aux accidents survenus durant l'été 2005, la DDSC a décidé, au titre du plan d'action de sécurité aérienne de la base d'avions de la sécurité civile (BASC), de mettre en place une analyse systématique des vols. Cette analyse ne peut se faire sans enregistreurs de données de vol type FDR/QAR et sans enregistreurs de voix (CVR). Ces enregistreurs sont également utiles en exploitation normale, d'une part pour enrichir le retour d'expérience et faire évoluer les consignes d'exploitation, et d'autre part pour apprécier correctement le vieillissement de l'avion et adapter en conséquence la maintenance. Autres 61 924 € en AE = CP ont été dépensés au titre des matériels  de lutte contre les feux de forêt destinés aux formations militaires.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p037-t413 pages=37 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1130,10 +1089,8 @@ Un programme d'acquisition de matériels spécifiques de lutte contre les feux d
 
 Sont placés dans cette action 554 ETPT de militaires, soit 40 % de l’effectif des formations militaires de la sécurité civile en poste dans les unités et à l’état-major. Ce chiffre correspond à la part des interventions spécialisées sur les autres catastrophes naturelles et technologiques dans leurs missions. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p038-t528 pages=38 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1143,10 +1100,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de fonctionnement de l'action 2 relative aux interventions spécialisées sur les autres catastrophes naturelles et technologiques couvrent, outre les dépenses listées dans les coûts transversaux (1 369 888 € en AE et 1 451 469 € en CP), les crédits relatifs à l’acquisition de matériels spécialisés. 234 026 € en AE et 248 142 € en CP ont été utilisés pour  mettre aux normes des matériels de santé, acquérir 3 zodiacs et du matériel de sauvetage-déblaiement. La faible consommation des crédits s’explique par une forte imputation des dépenses transversales sur l’action 1.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p038-t734 pages=38 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1169,10 +1124,8 @@ Les crédits d'investissement de l'action 2 relative aux interventions spéciali
 
 Les 284 ETPT de l’action 3 se composent des personnels du groupement d'hélicoptères de Nîmes et des 22 bases d'hélicoptères, soit 203 personnels techniques, 13 ouvriers d’Etat, 23 personnels relevant de la catégorie “ hauts fonctionnaires, corps de conception et de direction et corps de commandement ” de la police nationale et 45 ETPT du corps d’encadrement et d’application de la police nationale. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p039-t566 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1209,10 +1162,8 @@ Le groupement d’hélicoptères de la DDSC à Nîmes possède la capacité tech
 
 L’exécution des dépenses de carburant aérien s’est élevée à 4 078 867 € en AE et 4 020 471 € en CP pour un volume de 4 372 500 litres. Autres 98 175 € en AE ont été dépensés au titre du renouvellement du parc de véhicules. 22 412 358 € en AE au titre du marché d’acquisition des 3 EC145. Ces items sont développés dans la partie investissement.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p040-t566 pages=40 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1268,10 +1219,8 @@ Sont compris dans cette action les personnels des 20 centres et 6 antennes de d�
 <!-- p. 42 -->
 <!-- entete-page: 42 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t244 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1292,10 +1241,8 @@ Les dépenses de fonctionnement courant des 20 centres et 6 antennes de déminag
 
 - 175 000 € d’explosifs divers
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p042-t719 pages=42 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1396,10 +1343,8 @@ COORDINATION DES MOYENS DE SECOURS
 <!-- p. 45 -->
 <!-- entete-page: PLR 2007 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 45 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p045-t171 pages=45 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1433,10 +1378,8 @@ Il n’y a pas de ventilation interne au programme.
 <!-- p. 46 -->
 <!-- entete-page: 46 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLR 2007 -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p046-t143 pages=46 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1567,10 +1510,8 @@ Le programme “ coordination des moyens de secours ”  a pour objectif d’ide
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t254 pages=54 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1587,10 +1528,8 @@ Le programme “ coordination des moyens de secours ”  a pour objectif d’ide
 | Totaux des AE consommées |  |  | 22 016 871 | 34 579 226 | 84 311 264 | 109 378 013 | 2 500 000 | 252 785 374 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t479 pages=54 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1612,10 +1551,8 @@ Le programme “ coordination des moyens de secours ”  a pour objectif d’ide
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t255 pages=55 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1629,10 +1566,8 @@ Le programme “ coordination des moyens de secours ”  a pour objectif d’ide
 | Totaux des AE consommées |  |  | 17 066 857 | 25 575 018 | 5 342 520 | 167 957 116 |  | 215 941 511 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p055-t441 pages=55 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,10 +1602,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 57 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 128 Coordination des moyens de secours 57 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p057-t237 pages=57 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,10 +1632,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p057-t700 pages=57 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1716,20 +1647,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p058-t274 pages=58 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/12/2007 |  | 231 837 |  | 231 837 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p058-t369 pages=58 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,20 +1665,16 @@ DÉCRET D’AVANCE
 | Totaux |  |  |  |  | 2 000 000 | 795 498 | 2 000 000 | 6 860 976 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p058-t498 pages=58 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2007 |  | 1 145 204 |  | 22 000 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p058-t594 pages=58 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1768,20 +1691,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 59 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 128 Coordination des moyens de secours 59 -->
 
-### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p059-t137 pages=59 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  |  |  |  | 1 600 000 | 8 044 671 | 1 600 000 | 92 393 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p059-t233 pages=59 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1797,7 +1716,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-<!-- tableau id=p060-t336 pages=60 unite="(En millions d’euros)" -->
+<!-- tableau id=p060-t336 pages=60 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 120123 | Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires | 20 | 25 | 20 |
@@ -1814,10 +1735,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p061-t236 pages=61 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1858,7 +1777,7 @@ ACTION n° 03 : Soutien à la politique de sécurité civile
 ### INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives
 
 <!-- tableau id=p063-t262 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1880,7 +1799,7 @@ Commentaires techniques : Numérateur : cumul des jours d’engagement des colon
 ### INDICATEUR 1.2 : Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne "saison feux"
 
 <!-- tableau id=p063-t576 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1899,7 +1818,7 @@ Le dispositif présente un bon résultat au regard des risques encourus durant l
 ### INDICATEUR 2.1 : Accidentologie des sapeurs-pompiers en service commandé
 
 <!-- tableau id=p064-t540 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1914,7 +1833,7 @@ Commentaires techniques : Numérateur : nombre d’accidents en service command�
 ### INDICATEUR 2.2 : Attrait des formations proposées par l’Ecole nationale supérieure des officiers de sapeurs-pompiers
 
 <!-- tableau id=p065-t166 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1926,7 +1845,7 @@ Commentaires techniques : Numérateur : nombre d’officiers sapeurs pompiers pr
 ### INDICATEUR 2.3 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
 <!-- tableau id=p065-t356 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1942,10 +1861,8 @@ En matière d’accidentologie, les travaux de fiabilisation et de systémisatio
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p066-t221 pages=66 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2024,10 +1941,8 @@ Le solde entrées/sorties en ETPT est donc quasiment  à l’équilibre, en neut
 <!-- p. 68 -->
 <!-- entete-page: 68 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p068-t150 pages=68 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -2074,10 +1989,8 @@ L’interopérabilité des services publics (police, gendarmerie, SAMU et sapeur
 <!-- p. 70 -->
 <!-- entete-page: 70 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p070-t170 pages=70 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2109,10 +2022,8 @@ Les crédits de paiement consommés en 2007 sur engagements antérieurs concerne
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Préparation et gestion des crises
-
 <!-- tableau id=p071-t204 pages=71 -->
-ACTION n° 01 : Préparation et gestion des crises
+- **Titre** : ACTION n° 01 : Préparation et gestion des crises
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2124,10 +2035,8 @@ ACTION n° 01 : Préparation et gestion des crises
 
 L’action 1 “ Préparation et gestion des crises ” compte 136 ETPT, soit 30,29% des effectifs du programme. Ces ETPT sont ventilés de la manière suivante : 23 personnels administratifs, 5 personnels techniques  1 personnel relevant du corps d’encadrement et d’application de la police nationale, et 107 militaires. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p071-t433 pages=71 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2176,10 +2085,8 @@ Afin de répondre rapidement aux premiers dommages subis par des particuliers à
 
 - 2 000 € pour l’association française de protection contre les catastrophes naturelles. Autres 192 353 € en AE et CP ont été consommés au titre des colonnes de renfort.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p072-t543 pages=72 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2191,10 +2098,8 @@ Les crédits de titre 5 de l'action 1 relative à la préparation et la gestion 
 <!-- p. 73 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 73 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t175 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2250,10 +2155,8 @@ L’action 2 “ Coordination des acteurs de la sécurité civile ” compte 31 
 
 - 2 ouvriers d’État. Ces personnels composent la sous-direction des sapeurs-pompiers et des acteurs du secours (SDSPAS). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t600 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2273,10 +2176,8 @@ Dépenses de fonctionnement autres que celles de personnel Antarès : Alors que 
 
 - 264 500 € en AE = CP ont été dépensés pour les actions de prévention des feux de forêt ; ces dépenses, qui ont été évoquées dans l’action 1 Préparation et gestion des crises, ont été imputées par erreur sur le titre 3 de cette action.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p075-t303 pages=75 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2290,10 +2191,8 @@ Les crédits d’investissement de l’action 2 “ Coordination des acteurs de 
 
 - 118 029 € en CP ont été dépensés au titre du Fonds d’aide à l’investissement des SDIS. Ces crédits auraient dû être imputés en titre 6.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t526 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2344,7 +2243,7 @@ L’exécution totale du FAI s’est chiffrée à 21 997 574 € en AE et 37 525
 <!-- /tableau -->
 
 <!-- tableau id=p076-t548 pages=76 -->
-Le tableau ci-après fournit une ventilation géographique des dépenses de 2007 :
+- **Titre** : Le tableau ci-après fournit une ventilation géographique des dépenses de 2007 :
 
 | Zone de défense | Pourcentage | Montant (en €) |
 | --- | --- | --- |
@@ -2358,10 +2257,8 @@ Le tableau ci-après fournit une ventilation géographique des dépenses de 2007
 | Outre-mer | 7,88 % | 2 955 108 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p076-t710 pages=76 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2373,10 +2270,8 @@ Le montant des crédits inscrits en dotation en fonds propres, soit 2,5 M€ en 
 <!-- p. 77 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 77 -->
 
-### ACTION n° 03 : Soutien à la politique de sécurité civile
-
 <!-- tableau id=p077-t173 pages=77 -->
-ACTION n° 03 : Soutien à la politique de sécurité civile
+- **Titre** : ACTION n° 03 : Soutien à la politique de sécurité civile
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2388,10 +2283,8 @@ ACTION n° 03 : Soutien à la politique de sécurité civile
 
 L’action 3 “ Soutien à la politique de sécurité civile ” compte 281 ETPT (soit 62,81 % des ETPT du programme), en fonction à Asnières, dans les locaux de la direction de la défense et de la sécurité civiles, ainsi que dans les établissements de soutien opérationnel et logistique. Ces effectifs se répartissent en 100 personnels administratifs, 76 personnels techniques, 95 ouvriers d’Etat, 7 personnels relevant de la catégorie “ hauts fonctionnaires, corps de conception et de direction, corps de commandement ” de la police nationale et 3 agents du corps d’encadrement et d’application de la police. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p077-t453 pages=77 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2448,10 +2341,8 @@ Ce poste correspond aux dépenses de fonctionnement liées à la maintenance et 
 
 - 48 178 € en AE et CP sont des crédits d’extrême urgence ;
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p078-t542 pages=78 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2466,10 +2357,8 @@ Acquisition de véhicules 339 884 € ont été utilisés pour financer l’acqu
 <!-- p. 79 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 79 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p079-t150 pages=79 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2485,10 +2374,8 @@ DÉPENSES D’INTERVENTION
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p080-t221 pages=80 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2498,10 +2385,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 7 025 049 | 6 633 548 | 7 015 275 | 7 015 275 | 7 877 349 | 7 868 334 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p080-t396 pages=80 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 (RAP) | Prévision 2007 (Budget prévisionnel) | Réalisation 2007 (Compte financier) |
 | --- | --- | --- | --- |
@@ -2510,10 +2395,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) | 107 | 120 | 118 |
 <!-- /tableau -->
 
-### EMPLOIS DES OPERATEURS
-
 <!-- tableau id=p080-t548 pages=80 -->
-EMPLOIS DES OPERATEURS
+- **Titre** : EMPLOIS DES OPERATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2544,10 +2427,9 @@ Le montant des crédits versés par l’État à l’ENSOSP se répartit de la m
 
 L’Ecole Nationale des Officiers de Sapeurs-Pompiers (ENSOSP) a été instituée par le décret n°2004-502 du 7 juin 2004. Les missions assignées à l’ENSOSP (Etablissement public national à caractère administratif placé sous la tutelle du ministère chargé de la sécurité civile) lui confèrent un rôle d’école d’application comparable aux autres écoles de formation des cadres de la fonction publique et d’animateur du réseau des écoles de sapeurs-pompiers, ainsi qu’un rôle premier dans l’organisation de formations en matière d’incendie et de secours à l’intention des acteurs autres que les sapeurs-pompiers. L’établissement, sous la tutelle de l’Etat garant de la cohérence de la sécurité civile au plan national, est chargé de la diffusion des règles d’emploi des sapeurs-pompiers afin d’assurer l’unité de doctrine et de commandement. Dans le cadre de la valorisation de son savoir-faire, l’accent est mis sur le rôle de l’ENSOSP en matière d’études et de recherche dans les domaines relevant du champ de compétence des services d’incendie et de secours, ainsi que sur sa vocation internationale et notamment européenne.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p082-t438 pages=82 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p082-t438 pages=82 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2560,10 +2442,8 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention attribuée par l’Etat permet de réaliser des actions de formation et de doter l’ENSOSP des moyens pédagogiques nécessaires à la mise en œuvre de ses missions.
 
-### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p082-t634 pages=82 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2580,7 +2460,7 @@ Les données indiquées dans les tableaux ci-dessus ne retracent que les ressour
 L’écart enregistré de 2,980M€ entre la prévision et l’exécution 2007 s’explique par une baisse des recettes sur le poste 70 “ vente modules de formation ” du fait de l’annulation de concours et de stages.
 
 <!-- tableau id=p083-t167 pages=83 -->
-S’agissant de l’investissement : (en milliers d’euros)
+- **Titre** : S’agissant de l’investissement : (en milliers d’euros)
 
 | 2007 Investissement | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2591,7 +2471,7 @@ S’agissant de l’investissement : (en milliers d’euros)
 ### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p083-t284 pages=83 -->
-Prévision 2007 (budget prévisionnel) (En milliers d’euros)
+- **Titre** : Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2600,7 +2480,7 @@ Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p083-t355 pages=83 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2608,10 +2488,8 @@ Exécution 2007 (En milliers d’euros)
 | Totaux | 6 686 | 9 653 | 0 | 21 344 | 37 806 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p083-t449 pages=83 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -2706,10 +2584,8 @@ POLICE NATIONALE
 <!-- p. 85 -->
 <!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 128 Coordination des moyens de secours 85 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p085-t171 pages=85 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2741,10 +2617,8 @@ Sur le total du programme, les écarts observés entre dépenses directes exécu
 <!-- p. 86 -->
 <!-- entete-page: 86 Coordination des moyens de secours Programme n° 128 ANALYSE DES COÛTS PLR 2007 -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p086-t143 pages=86 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |

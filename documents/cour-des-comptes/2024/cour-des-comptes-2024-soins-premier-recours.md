@@ -26,7 +26,6 @@ errata: []
 ##### Mai 2024
 
 <!-- p. 3 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -60,7 +59,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - Chapitre III Une politique publique à structurer en fonction de résultats attendus — p. 79
@@ -80,7 +78,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédures et méthodes
 
@@ -98,7 +95,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La collégialité intervient pour conclure les principales étapes des
 
@@ -111,7 +107,6 @@ Cette enquête a été engagée sous la forme d’une évaluation de politique p
 L’objectif de l’enquête est resté inchangé : apprécier l’efficacité et la cohérence des divers plans ou mesures destinés à mieux répartir et organiser les soins de premier recours, non seulement en termes de moyens mais, surtout, en matière de qualité globale de la réponse aux besoins de soins de la population. Au-delà de l’exploitation des données quantitatives disponibles, les outils qualitatifs mobilisés ont permis aux juridictions financières d’examiner l’activité libérale des professionnels de santé.
 
 <!-- p. 7 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -130,7 +125,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 9 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Synthèse
 
@@ -148,7 +142,6 @@ La demande, quant à elle, augmente en raison de la fréquence croissante des pa
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Plusieurs indicateurs quantitatifs traduisent ces tensions : les délais moyens pour obtenir des rendez-vous avec les médecins s’allongent, selon les données disponibles - même lacunaires. La part de patients sans médecin traitant s’accroît, de même que la part de médecins ne prenant plus de nouveaux patients. Les efforts réalisés pour « aller-vers » les patients les plus éloignés du soin se heurtent aux mêmes difficultés, liées à la saturation de l’offre médicale. Parmi les patients sans médecin traitant, la part des plus précaires (bénéficiant de l’assurance complémentaire santé solidaire - C2S), plus importante, s’accroît aussi proportionnellement plus vite.
 
@@ -165,7 +158,6 @@ L’accent a d’abord été mis sur le rôle de « pivot » donné aux médecin
 [^2]: 2 Même si la santé est une compétence du territoire et ne relève donc pas de la compétence des autorités de métropole, l’examen de l’organisation des soins de premier recours en Nouvelle-Calédonie met en évidence l’acuité des différences de situation entre provinces et entre territoires plus fins, et l’importance d’une stratégie globale, coordonnée, pour répondre aux défis liés à ce premier échelon de soins.
 
 <!-- p. 11 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -183,7 +175,6 @@ Qu’il s’agisse des aides directes aux professionnels de santé, destinées �
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des éléments positifs sont à noter, certes, par exemple s’agissant de la mise en place du service d’accès aux soins. Dans l’ensemble, cependant, du double point de vue de l’accès aux soins et de la réduction des inégalités territoriales et sociales de santé, les aides apportées, même en hausse, se révèlent insuffisantes si l’on en juge par leur faible impact.
 
@@ -196,7 +187,6 @@ En outre, la possibilité pour les professionnels de métiers différents d’or
 Pour consolider et rendre durables les dynamiques positives déjà engagées et surtout pour éviter que ces dynamiques « n’oublient » des territoires entiers, une stratégie globale est indispensable, destinée à mobiliser de manière ajustée les leviers disponibles, en fonction des alertes identifiées dans chaque territoire. Comme le montrent les premiers travaux engagés en ce sens dans le département de l’Aveyron, la définition au niveau des départements de projets territoriaux d’organisation des soins de premier recours, déclinés ensuite par CPTS (ou bassins de vie, en leur absence), paraît prometteuse et mériterait d’être généralisée. Ces projets, placés sous l’égide des délégations départementales des ARS et des Cpam mais ouverts à des partenariats, devraient être clairement animés par une logique de résultats, à partir d’une batterie très sélective d’indicateurs
 
 <!-- p. 13 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -207,7 +197,6 @@ SYNTHÈSE
 Au service de ces projets territoriaux, les aides existantes seraient adaptées, en devenant plus sélectives et ciblées sur les territoires ou les patients les plus vulnérables. Dans les territoires les plus carencés, des interventions plus volontaristes sont indispensables, cependant, avec le déploiement si nécessaire de centres de santé hospitaliers ou le déploiement de cabinets médicaux secondaires, soutenus par des aides à la construction et l’aménagement et – à terme – par une obligation d’exercice partiel en zones sous-denses, en contrepartie de la possibilité données aux médecins, généralistes et spécialistes, de s’installer dans des zones les mieux dotées.
 
 <!-- p. 15 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Récapitulatif des recommandations
 
@@ -226,7 +215,6 @@ Au service de ces projets territoriaux, les aides existantes seraient adaptées,
 \7. Dans les zones manquant de professionnels de santé, confier aux hôpitaux une mission d’intérêt général nouvelle, consistant à déployer des centres de santé polyvalents (ministère de la santé).
 
 <!-- p. 17 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -242,7 +230,6 @@ En France, en effet, comme dans l’ensemble des pays développés, l’accès �
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’importance de cette « première ligne » de soins a été reconnue et promue depuis plus de quarante ans par l’Organisation mondiale de la santé (OMS) et par l’Organisation de coopération et de développement économiques (OCDE). Elle a été consacrée en France par plusieurs lois, en 2009 puis en 2016 et en 2019 notamment, qui ont cherché à améliorer la couverture des besoins en soins des patients par des équipes de professionnels de premier recours, disponibles et compétents, facteur reconnu comme décisif de l’efficacité du système de santé.
 
@@ -257,7 +244,6 @@ Pour construire une politique plus efficace (chapitre III), il convient d’abor
 [^4]: 4 Voir l’insertion au RPA de mars 2023, Mieux coordonner et hiérarchiser les interventions des collectivités territoriales dans l’accès aux soins de premier recours.
 
 <!-- p. 19 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -275,7 +261,6 @@ La demande de soins de premier recours augmente sous l’effet de la croissance 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Une demande de soins de premier recours importante et en progression
 
@@ -292,7 +277,6 @@ S’agissant de soins moins lourds que les soins dispensés en établissements, 
 [^6]: 6 Dans la littérature de santé publique comme d’ailleurs en France dans le code de la santé publique, plusieurs expressions se recoupent : « soins primaires », « soins de proximité », « soins de premier recours ». Dans d’autres pays, avec des significations voisines, on emploie aussi les expressions de « soins communautaires » ou de « soins de première ligne ». La notion de « soins de premier recours » est privilégiée ici car elle met l’accent sur la gradation de l’offre de soins en niveaux articulés entre eux. Ces notions voisines visent à appréhender la constitution d’un maillage de l’offre capable de répondre aux besoins de soins imprévus, de suivre les patients qui ont besoin de soins continus, de les conseiller et de les orienter dans le système de soins et de prévention. 7 France entière, hors médecins à exercice particulier : voir détail en annexe n° 2. 8 Le nombre de séances (décomptées dans le secteur public) était en outre de 13,9 millions : dialyses, chimiothérapies ou radiothérapies.
 
 <!-- p. 21 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -302,10 +286,8 @@ tout importantes : selon les données des comptes de la santé établis par la d
 
 Une estimation fondée sur les seules dépenses remboursées conduit à des montants moindres, le taux de prise en charge par l’assurance maladie obligatoire des soins en ville étant moins élevé que celui des dépenses hospitalières. Le tableau qui suit présente les dépenses remboursées pour les différents professionnels de santé qui peuvent assurer une première entrée dans les soins10.
 
-###### Tableau n° 1 : dépenses remboursées par l’assurance maladie
-
 <!-- tableau id=p021-t373 pages=21 -->
-Tableau n° 1 : dépenses remboursées par l’assurance maladie
+- **Titre** : Tableau n° 1 : dépenses remboursées par l’assurance maladie
 
 | En milliards d’euros | 2015 | 2017 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -319,15 +301,14 @@ Tableau n° 1 : dépenses remboursées par l’assurance maladie
 | TOTAL soins premier recours | 20,7 | 22,1 | 23,3 | 22,4 |
 | Total dépenses remboursées | 152,4 | 160,1 | 166,9 | 168,1 |
 | Part soins premier recours/dépenses remboursées | 13,6 % | 13,8 % | 13,9 % | 13,3 % |
-<!-- /tableau -->
 
-Source : système national des données de santé (SNDS)
+- **Source** : système national des données de santé (SNDS)
+<!-- /tableau -->
 
 [^9]: 9 Le périmètre précis des « soins de premier recours » ne fait pas l’objet d’un consensus. Plusieurs regroupements sont effectués, l’OCDE proposant, dans ses travaux, de présenter plusieurs agrégats aux frontières plus ou moins larges (voir annexe n° 1). Certes, ces divergences limitent un peu la portée des données financières consolidées mais elles ne remettent pas en cause l’intérêt de l’approche fondée sur cette notion, qui souligne l’importance de coopérations, même si leurs contours peuvent être variables. 10 Au moins pour une partie de leur activité (les dépenses des spécialistes en accès direct ne sont pas retracées).
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Une demande de soins en augmentation
 
@@ -340,7 +321,6 @@ La progression des pathologies suivies au long cours par les professionnels de p
 [^11]: 11 Le Rapport Charges et produits pour 2024, paru en juillet 2023, présente une édition actualisée de la « cartographie médicalisée des dépenses ». 12 Les catégories pour lesquelles on observe une baisse concernent quant à elles des effectifs moindres. Il s’agit de patients traités par une classe thérapeutique, sans autre pathologie identifiée : risque vasculaire, traitement antalgique ou anti-inflammatoire, traitements psychotropes. Ces diminutions traduisent une meilleure maîtrise des prescriptions (ainsi, la baisse du recours aux statines) mais l’allégement de la demande de soins adressée aux professionnels de santé est plus limité. En revanche, on relève une diminution sensible des hospitalisations ponctuelles. 13 À partir des données du SNDS, en regroupant les dépenses de soins infirmiers, de kinésithérapie et de généralistes, de soins dentaires, et les « autres dépenses de soins de ville » (hors biologie, médicaments et produits de santé notamment). 14 Pour les 30 pathologies reconnues comme des affections de longue durée (ALD).
 
 <!-- p. 23 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -360,12 +340,9 @@ Le tableau qui suit présente les effectifs de professionnels de santé, tels qu
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 2 : effectif des professionnels de santé libéraux par catégorie professionnelle
 
 <!-- tableau id=p024-t210 pages=24 -->
-Tableau n° 2 : effectif des professionnels de santé libéraux par catégorie professionnelle
+- **Titre** : Tableau n° 2 : effectif des professionnels de santé libéraux par catégorie professionnelle
 
 | Profession | Effectif 2012 (milliers) | Effectif 2022 (milliers) | Évolution 2022/2012 |
 | --- | --- | --- | --- |
@@ -382,9 +359,9 @@ Tableau n° 2 : effectif des professionnels de santé libéraux par catégorie p
 | Masseurs-kinésithérapeutes | 54,3 | *75,6 | 39,2 % |
 | Total professions paramédicales | 159,6 | 222, 8 | 39,5 % |
 | Total | 320,0 | 379,1 | 18,5 % |
-<!-- /tableau -->
 
-NB : professionnels exclusifs et mixtes, sauf mention contraire ; données de 2021 pour les IDE, de 2020 pour les masseurs-kinésithérapeutes Source : Drees (voir détail en annexe n° 1)
+- **Note** : professionnels exclusifs et mixtes, sauf mention contraire ; données de 2021 pour les IDE, de 2020 pour les masseurs-kinésithérapeutes Source : Drees (voir détail en annexe n° 1)
+<!-- /tableau -->
 
 ##### 2 - L’activité des médecins généralistes libéraux
 
@@ -393,7 +370,6 @@ Comme le montrent les données issues du RPPS (détaillées à l’annexe n° 2)
 [^16]: 16 Mais pas pour les quelques spécialités en accès direct (voir annexe n° 3).
 
 <!-- p. 25 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -411,7 +387,6 @@ Alors que l’effectif a légèrement diminué, l’activité globale des médec
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’évolution la plus récente est cependant préoccupante : après avoir progressé de 2004 à 2015, l’activité globale des médecins généralistes libéraux a diminué nettement de 2015 à 2019, la pandémie de covid-19 amplifiant cette diminution, compensée en partie seulement en 2021.
 
@@ -426,7 +401,6 @@ Les effectifs de médecins salariés ou de remplaçants, quant à eux, augmenten
 [^19]: 19 La crise sanitaire de la covid a amplifié une tendance préexistante à l’augmentation du nombre de bénéficiaires recevant au moins un soin dans l’année. 20 Pour être exhaustif, il conviendrait également de tenir compte des médecins généralistes employés dans des services de prévention (presque 6 000 au 1er janvier 2022, toujours selon le RPPS) ou dans les « autres secteurs », au nombre de 14 000. On peut en effet inclure dans les soins de premier recours les effectifs des professionnels de santé en fonction dans les services de médecine scolaire, de protection maternelle et infantile ou de médecine du travail, notamment.
 
 <!-- p. 27 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -446,7 +420,6 @@ En cas de problème imprévu ou pour le suivi de leur parcours de santé, les pa
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### La place des divers professionnels de santé dans les prises en charge de premier recours, à la lumière des ateliers d’acteurs
 
@@ -459,7 +432,6 @@ Une prise en charge de qualité semble compatible avec l’objectif d’optimisa
 Ces évolutions globales sont préoccupantes. Elles prennent une acuité particulière en raison de l’effet de résonnance que créent les inégalités territoriales pour l’accès aux soins de médecine, notamment de médecine générale, d’une part (A), pour les autres soins de premier recours, d’autre part (B).
 
 <!-- p. 29 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -479,7 +451,6 @@ Source : Cnam
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces inégalités sont très anciennes et se sont aggravées dans les années récentes. Les départements qui ont gagné des praticiens sont ceux qui étaient déjà les plus avantagés : entre 2012 et 2022, alors que la densité des médecins généralistes a baissé de 8 % au niveau national, plusieurs départements déjà bien dotés ont vu la densité de ces praticiens progresser fortement, comme les Hautes-Alpes (20 %), la Savoie (17 %) ou le Morbihan (18%)24. Corrigée de la structure d’âge de la population, la surdensité médicale dans ces départements est atténuée mais demeure nette.
 
@@ -498,7 +469,6 @@ Pour analyser plus finement les difficultés d’accès aux soins, la Drees a cr
 [^24]: 24 Source : rapport d’évaluation des politiques de sécurité sociale-maladie, mai 2023.
 
 <!-- p. 31 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -516,7 +486,6 @@ Les inégalités ne concernent pas seulement l’accès aux médecins. L’accè
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce constat vaut pour des territoires assez vastes, comme les départements : c’est le cas par exemple des habitants du département d’Eure-et-Loir. Il peut être décliné par territoires plus fins. À cette échelle, l’étude précitée de la Drees montre que 20 % des Français connaissent au moins une difficulté d’accès à un professionnel de santé, la moitié (soit 10 % des Français) rencontrant des difficultés d’accès à plusieurs professions de santé. Environ 3 % de la population, soit 1,7 million de personnes, est très défavorisée en termes d’accès, tout à la fois, aux médecins généralistes, aux infirmiers et aux masseurs-kinésithérapeutes.
 
@@ -527,7 +496,6 @@ La carte des territoires les plus défavorisés serait inchangée dans ses const
 [^26]: 26 Dossier de la Drees n° 17, Déserts médicaux : comment les définir ? Comment les mesurer ? (p. 15). Ce dossier illustre la difficulté d’une approche synthétique par trois critères : l’accès aux médecins généralistes, aux pharmaciens (en moins de 10 minutes en voiture) et aux urgences. Le constat en résultant est que, si 13,6 % de la population connaissent une difficulté d’accès, 0,5 % seulement cumule les trois.
 
 <!-- p. 33 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -549,7 +517,6 @@ Le délai d’obtention d’un rendez-vous est jugé essentiel par les Français
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Selon une première étude publiée en 201829, les résultats étaient contrastés : un rendez-vous sur deux avec un médecin généraliste était obtenu en moins de deux jours (pour une moyenne de six jours). Pour certaines spécialités médicales, parfois en accès direct, le délai d’attente moyen était en revanche de plus de deux mois. C’est en ophtalmologie (80 jours en moyenne), en dermatologie (61 jours), en cardiologie, en gynécologie et en rhumatologie qu’il était le plus long.
 
@@ -564,7 +531,6 @@ Deuxième enseignement : les taux de refus de rendez-vous sont en moyenne élev�
 [^29]: 29 Millien C., Chaput H., Cavillon M., "La moitié des rendez-vous sont obtenus en deux jours chez le généraliste, en 52 jours chez l’ophtalmologiste", Études et résultats, DREES n°1085, octobre 2018. 30 Les refus de soins opposés aux bénéficiaires de la complémentaire santé solidaire et de l’aide médicale de l’État, Lucie Le Rolland et alii, mai 2023. Pour cette enquête, plus restreinte dans son périmètre, 34 000 tentatives d’appels ont été réalisées sur la période par une équipe de 10 enquêteurs et enquêtrices ; 3 086 praticiens – médecins généralistes, ophtalmologues et pédiatres – ont été joints trois fois. 31 Voir l’encadré méthodologique. 14 « ateliers d’acteurs » ont été organisés dans quatre départements, autour des trois thèmes « soins programmés », « soins non programmés » et « aller-vers » avec à chaque fois une dizaine de professionnels de profils très divers.
 
 <!-- p. 35 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -586,7 +552,6 @@ Depuis 2004, chaque assuré doit s’inscrire dans un « parcours coordonné » 
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au 30 septembre 2022, 6,7 millions de patients sont sans médecin traitant (soit 12 % de la population), dont 714 000 souffrant d’une affection longue durée.
 
@@ -597,7 +562,6 @@ Autant que le niveau absolu du taux, qui dépend en partie de conventions métho
 [^35]: 35 Nombre de médecins acceptent de prendre des patients dans leur file active de manière régulière mais sans les reconnaître et donc les déclarer comme PMT. 36 Cet indicateur global est préféré ici à celui, souvent utilisé, ne concernant que les seuls patients en ALD. Ce dernier indicateur a évolué plus fortement comme le montre le graphique et son suivi justifie des actions prioritaires ciblées (voir infra), mais un indicateur à plus large assiette paraît plus robuste, moins sensible à des mesures éventuelles de simple formalisation administrative entre les patients et les médecins qui les auraient intégrés déjà dans leur file active (comme les CPAM ont entrepris de le faire ; voir en annexe la présentation des indicateurs retenus ici).
 
 <!-- p. 37 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -617,7 +581,6 @@ Au sein même de chaque département, les différences entre territoires sont ma
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Bonneval et de 26 % dans celle de Dreux, écart qui ne s’explique que partiellement par la structure d’âge de la population. Dans de nombreux départements, on constate des situations de pénurie de médecins traitants.
 
@@ -636,7 +599,6 @@ De surcroît, la distinction entre « soins programmés » et « soins non progr
 [^38]: 38 Consultation limitée à un seul motif pour en diminuer la durée ; demande de paiement de rendez-vous que le patient n’a pas honoré sans prévenir ; demande de paiement direct pour l’établissement de certificats médicaux en même temps qu’une consultation…
 
 <!-- p. 39 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -656,7 +618,6 @@ Pour répondre à ces demandes, des structures spécialisées ont vu le jour : o
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Un accès aux soins non programmés moins aisé en France que dans d’autres grands pays occidentaux
 
@@ -665,7 +626,6 @@ Un premier indice de « désajustement » entre l’offre et la demande de soins
 [^41]: 41 Créées souvent sur l’initiative des centres hospitaliers et avec l’apport des médecins généralistes hospitaliers. 42 Ces centres regrouperaient un peu moins de 200 soignants et auraient accueilli 820 000 patients dans l’année, selon la synthèse présentée par cette structure. 43 Voir en annexe n°1.3 les références et la méthode précise de l’enquête (pour la France, un peu plus de 3 000 patients ont été interrogés). D’autres graphiques issus de la même étude sont développés en annexe n°3.
 
 <!-- p. 41 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -685,7 +645,6 @@ Cependant, pour apprécier de manière synthétique les écarts entre les demand
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 D’après l’observatoire régional des urgences (ORU) d’Occitanie, l’un des plus anciens mis en place en France, le taux de patients en CCMU 1 est stable autour de 15 % depuis 2010. Les données du « Panorama des observatoires régionaux des urgences », consolidées au niveau national46, confirment cette stabilité mais ce taux s’applique à un nombre global de passages aux urgences en forte croissance : plus de 21 millions de passages en 2019 contre 14 millions en 2002. En conséquence, le nombre des passages inadéquats progresse aussi fortement. En valeur absolue, le nombre de rendez-vous qui ont fait défaut « en ville » a ainsi sensiblement progressé, confirmant que l’écart entre l’offre et la demande concerne des effectifs croissants.
 
@@ -698,7 +657,6 @@ Il apparaît ainsi que le taux de patients en CCMU 1 peut être utilisé comme i
 [^45]: 45 Après la prise en charge du patient, l’urgentiste affecte le patient à une classe. Le stade CCMU 2 correspond aux patients dont l’état est stable mais qui ont eu besoin d’examens complémentaires : ils ne pourraient être pris en charge en dehors de l’hôpital qu’à la condition d’avoir accès à des plages de consultations et d’examens complémentaires non programmés ou à des structures pratiquant la petite traumatologie. Ils représentent la majorité des recours aux urgences (60 à 70 %). 46 ORU Occitanie, Panorama Activité des structures d’urgences. Une enquête de la Drees sur les données de 2002 mettait en lumière un taux de CCMU 1 de 14 %. Voir Les usagers des urgences, premiers résultats d’une enquête nationale, Études et résultats, avril 2003, n°212. 47 FédORU, Panorama 2021. Recueil et analyse des données des structures d’urgence de toutes les régions de l’hexagone pour l’année 2021, novembre 2022.
 
 <!-- p. 43 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -706,10 +664,8 @@ DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
 en ville. C’est d’ailleurs à cette fin que l’ARS de la région Grand-Est a favorisé la mise à disposition de données, pour chaque communauté professionnelle territoriale de santé (CPTS), par l’observatoire régional des urgences48. Figure ci-dessous l’exemple des données de l’année 2022 pour le seul département des Ardennes qui connaît, au sein de cette région, les problèmes les plus aigus.
 
-###### Tableau n° 3 : taux de passages aux urgences classés en CCMU 1 par CPTS, dans le département des Ardennes
-
 <!-- tableau id=p043-t295 pages=43 -->
-Tableau n° 3 : taux de passages aux urgences classés en CCMU 1 par CPTS, dans le département des Ardennes
+- **Titre** : Tableau n° 3 : taux de passages aux urgences classés en CCMU 1 par CPTS, dans le département des Ardennes
 
 | CPTS | Nombre de passages aux urgences | CCMU 1 en semaine | CCMU 1 pendant la permanence des soins | Total |
 | --- | --- | --- | --- | --- |
@@ -719,9 +675,9 @@ Tableau n° 3 : taux de passages aux urgences classés en CCMU 1 par CPTS, dans 
 | Rives de la Meuse | 3 604 | 21 % | 18 % | 39 % |
 | Charleville et alentours | 40 883 | 27 % | 22 % | 49 % |
 | Total Ardennes | 93 466 | 22 % | 17 % | 39 % |
-<!-- /tableau -->
 
-Source : Observatoire régional des urgences (ORU) de Grand-Est. Note : RPU : résumés de passages aux urgences. PDS : permanence des soins. Le total n’est pas égal à la somme des CPTS, le département n’étant pas totalement couvert.
+- **Source** : Observatoire régional des urgences (ORU) de Grand-Est. Note : RPU : résumés de passages aux urgences. PDS : permanence des soins. Le total n’est pas égal à la somme des CPTS, le département n’étant pas totalement couvert.
+<!-- /tableau -->
 
 L’ampleur des écarts infra-départementaux témoigne du fait qu’il s’agit d’une performance collective, reposant sur une équipe de professionnels assez limitée49.
 
@@ -729,7 +685,6 @@ L’ampleur des écarts infra-départementaux témoigne du fait qu’il s’agit
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Une capacité à « aller-vers » les patients vulnérables, elle aussi dégradée
 
@@ -746,7 +701,6 @@ Ces moyens sont donc encore relativement modestes. L’essentiel de la capacité
 [^50]: 50 Les permanences d’accès aux soins de santé (PASS) sont des cellules de prise en charge médico-sociale qui doivent faciliter l’accès des personnes démunies, non seulement au système hospitalier mais aussi aux réseaux institutionnels ou associatifs de soins et d’aide sociale. Il en existe au moins une dans chaque département. D’autres structures existent, adossées aux établissements sanitaires : les lits d’accueil médicalisés (LAM), les lits halte-soins-santé (LHSS), les appartements de coordination thérapeutique (ACT), les centres de soins, d’accompagnement et de prévention en addictologie (CSAPA) ou encore les centres d’accueil et d’accompagnement à la réduction de risques pour les usagers de drogues (CAARUD).
 
 <!-- p. 45 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -764,12 +718,9 @@ Pour traduire de manière synthétique la diversité des catégories vulnérable
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 4 : évolution comparée des taux de patients sans médecin traitant (PSMT), de 2015 à 2022
 
 <!-- tableau id=p046-t206 pages=46 -->
-Tableau n° 4 : évolution comparée des taux de patients sans médecin traitant (PSMT), de 2015 à 2022
+- **Titre** : Tableau n° 4 : évolution comparée des taux de patients sans médecin traitant (PSMT), de 2015 à 2022
 
 |  | Patients [1] (millions) › 30 sept. › 2022 | Patients [1] (millions) › 30 sept. › 2022 | PSMT [2] (taux) › 31 déc. › 2019 | PSMT [2] (taux) › 31 déc. › 2015 |
 | --- | --- | --- | --- | --- |
@@ -790,7 +741,6 @@ Au total, les indicateurs retenus ici pour rendre compte de l’évolution de ch
 [^2]: [2] En cumulant les patients sans MT, ceux qui en ont un mais en cessation d’activité et ceux qui ont reçu un numéro fictif des Cpam (voir les définitions en annexe). Source : Cnam
 
 <!-- p. 47 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES ÉVOLUTIONS DÉCEVANTES DANS LES CONDITIONS D’ACCÈS AUX SOINS
 
@@ -808,7 +758,6 @@ Source : Cour des comptes
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -817,7 +766,6 @@ La demande de soin de premier recours a augmenté au cours des vingt dernières 
 L’offre de soins, qui résulte d’évolutions contradictoires des effectifs des professionnels de santé (stagnants pour les médecins généralistes, les pharmaciens ou les chirurgiens-dentistes, tandis que ceux des infirmiers libéraux ou des masseurs kinésithérapeutes ont progressé fortement) ne répond pas suffisamment à ces demandes accrues, comme le montre l’évolution des principaux indicateurs synthétiques : les délais moyens pour obtenir des rendez-vous avec les médecins s’allongent, la part de patients sans médecins traitant s’accroît, de même que le nombre absolu des patients qui s’orientent vers les urgences sans justification médicale évidente. Le suivi infra départemental de ces difficultés, à partir des indicateurs d’alerte pertinents, constituerait un progrès indispensable à la mise en place de réponses adaptées, déclinées par territoires.
 
 <!-- p. 49 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -835,7 +783,6 @@ Le principe d’une politique publique53 visant à « organiser les soins de pre
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - La reconnaissance de la nécessité d’une intervention publique
 
@@ -848,7 +795,6 @@ Dans le cas particulier des soins de ville, ces évolutions jurisprudentielles �
 [^54]: 54 Ainsi à l’article L. 162-2 du code de la sécurité sociale : « dans l’intérêt des assurés sociaux et de la santé publique, le respect de la liberté d’exercice et de l’indépendance professionnelle et morale des médecins est assuré conformément aux principes déontologiques fondamentaux que sont le libre choix du médecin par le malade, la liberté de prescription du médecin, le secret professionnel, le paiement direct des honoraires par le malade, la liberté d’installation du médecin, sauf dispositions contraires en vigueur à la date de promulgation de la loi du 3 juillet 1971 ». 55 Voir CE, Ass., 31 mai 2006, Ordre des avocats au barreau de Paris.
 
 <!-- p. 51 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -870,7 +816,6 @@ Plusieurs textes successifs ont renforcé la mission du médecin généraliste56
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le premier corollaire de cette priorité a été le soutien à l’installation et au maintien des médecins généralistes dans les territoires défavorisés du point de vue de l’accès aux soins. Une loi de 2005 a autorisé les collectivités territoriales à intervenir en ce sens58, puis les agences régionales de santé ont pris le relais par divers « contrats », intégrés ensuite dans les accords conclus entre l’assurance maladie et les professions de santé59.
 
@@ -879,7 +824,6 @@ Un deuxième corollaire a été la volonté d’organiser une forme « d’amont
 [^57]: 57 Les assurés de 16 ans ou plus peuvent choisir un médecin traitant qu’ils désignent à l’assurance maladie : ils ne consultent alors un autre médecin que sur prescription de leur médecin traitant. Le non-respect de ce principe entraîne une pénalisation financière. À compter de 2016, cette obligation relative d’inscription auprès d’un médecin traitant a été étendue aux enfants de moins de 16 ans. 58 Voir l’insertion précitée au RPA de mars 2023, Les interventions des collectivités territoriales en faveur de l’accès aux soins. 59 Ces accords ont concerné les infirmiers, les médecins, les masseurs-les kinésithérapeutes, les chirurgiens-dentistes, les sages-femmes et les orthophonistes, dans les conventions ou avenants respectifs signés avec l‘assurance maladie, de 2017 à 2019 selon les professions. 60 La loi du 4 mars 2002, relative aux droits des malades et à la qualité du système de santé, leur a donné les a pérennisés. Créés par les ARS, ils pouvaient bénéficier de dotations de l’assurance-maladie ou de forfaits spécifiques de prise en charge, permettant notamment de proposer aux patients atteints de maladies chroniques des prestations non remboursées dans le droit commun : psychologues, diététiciennes, éducation thérapeutique…
 
 <!-- p. 53 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -895,7 +839,6 @@ Dans le cas général, la question de la coordination pluriprofessionnelle des s
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tous ces dispositifs ont été encouragés sur le plan financier64 par les pouvoirs publics, agences régionales de santé, assurance-maladie ou collectivités territoriales, conjuguant leurs aides pour fixer une offre de soins structurée sur un territoire.
 
@@ -908,7 +851,6 @@ L’intérêt de l’exercice coordonné tient à sa capacité à organiser des 
 [^64]: 64 Plusieurs dispositifs de financement se sont succédé : d’abord les « expérimentations de nouveaux modes de rémunération » puis, à partir de 2015, la généralisation d’un soutien dans un accord conventionnel interprofessionnel qui prévoit des financements forfaitaires, sous condition de continuité et de qualité dans le fonctionnement. Les centres de santé ont aussi bénéficié, de leur côté, de financements spécifiques. 65 Outre les aides ciblées à l’installation ou au maintien en zones sous-denses de professionnels de santé. 66 Un financement par l’assurance maladie du protocole national de « coopération entre médecins et infirmiers pour la prise en charge à domicile des patients âgés ou en situation de handicap et en difficulté pour se déplacer aux cabinets des médecins » vient d’être autorisé. Il peut être mis en œuvre en maison de santé pluriprofessionnelle, en centre de santé, en équipes de soins primaires et communautés professionnelles territoriales de santé.
 
 <!-- p. 55 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -924,7 +866,6 @@ Pour répondre en partie à la première difficulté, d’autres dispositifs com
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le développement progressif des communautés professionnelles territoriales de santé (CPTS)71 reflète aussi la recherche des moyens d’étendre le périmètre des coopérations : les missions de ces nouvelles structures sont très larges72 mais, sauf exceptions, elles n’agissent pas directement ; elles constituent plutôt un échelon de coordination destiné à favoriser l’émergence d’offres pluridisciplinaires ou pluriprofessionnelles. C’est à ce titre qu’elles apportent souvent un appui aux maisons de santé pluriprofessionnelle ou aux équipes de soins primaires.
 
@@ -937,7 +878,6 @@ Dans une logique différente, d’autres plans ou ensembles de mesures ont été
 [^71]: 71 Un bilan au 31 mars 2023 indique que 803 CPTS sont répertoriées (sur un objectif initial d’environ 1 000), à des stades d’avancement divers : 427 contrats constitutifs sont signés, 35 CPTS sont en négociation en vue d’un tel contrat, avec un projet de santé validé ; 155 CPTS construisent leur projet de santé, avec une lettre d’intention validée ; enfin 186 sont encore en phase de pré-projet. La population couverte varie entre 22 000 et 390 000 habitants par CPTS. 72 Plus précisément, depuis 2019, les CPTS doivent s’engager à participer au moins à certaines des six missions reconnues de service public, précisées par la loi. Pour bénéficier de financements pérennes de l’assurance maladie, chaque CPTS doit conclure un contrat, conforme à l’accord conventionnel interprofessionnel (ACI), signé entre les professionnels impliqués, la Cpam et l’agence régionale de santé (ARS). 73 L’objectif initial était de financer 4 000 de ces postes en 2022. En octobre 2022, le bilan d’étape réalisé par l’assurance-maladie s’établissait à 3 545 contrats signés (dont 1 797 en zone sous-dense) : 2 776 par des médecins généralistes, 769 par des spécialistes (en premier lieu des cardiologues et des ophtalmologues). L’objectif fixé par le gouvernement est désormais de 10 000 contrats signés d’ici fin 2024.
 
 <!-- p. 57 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -955,7 +895,6 @@ Au total, la superposition des mesures crée un effet de halo qui rend peu lisib
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cependant, cette stratégie n’est pas assortie d’objectifs opérationnels, évaluables. La Drees a tenté en 2021 d’évaluer la stratégie nationale de santé. L’analyse de cette stratégie, confiée à des cabinets de conseil78, a confirmé l’absence d’objectif précis. Sur le thème des inégalités de santé, le rapport relève ainsi, à partir de plus de deux cents entretiens conduits, l’absence d’outils, de ressources, d’indicateurs, de priorité entre les différents objectifs (« tous les objectifs sont positionnés au même niveau, au risque de tomber dans un « effet catalogue »), l’absence de mention d’un horizon temporel (« dans les prochaines années »), ou le manque de cadre budgétaire.
 
@@ -964,7 +903,6 @@ Le rapport d’évaluation des politiques de sécurité sociale79 qui a pour voc
 [^77]: 77 On peut d’ailleurs relever que son premier axe, relatif à la prévention, concerne des missions confiées en partie aux professionnels de premier recours et que son deuxième axe, consacré à « la lutte contre les inégalités sociales et territoriales d’accès aux soins », contient un paragraphe qui prévoit de « garantir l’accès aux soins sur l’ensemble du territoire », grâce à une meilleure répartition des médecins, au numérique et à une politique de confiance vis-à-vis des acteurs locaux. 78 Rapport d’évaluation de la SNS, juillet 2022. Plus de 200 entretiens ont été réalisés, le coût en honoraires étant estimé par un document du Sénat à un peu plus de 1 M€ (voir son rapport sur le recours aux cabinets de conseils). 79 Ces rapports annuels étaient des annexes aux PLFSS jusqu’en 2021 inclus (ils étaient alors dénommés Programmes de qualité et d’efficience) ; depuis 2022, ils sont annexés aux projets de loi d’approbation des comptes de la Sécurité sociale.
 
 <!-- p. 59 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -982,12 +920,9 @@ Aucun bilan financier, même approximatif, ne totalise non plus le coût pour le
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 5 : montant des aides publiques pour l’accès aux soins de premier recours (estimations de l’année pertinente)
 
 <!-- tableau id=p060-t210 pages=60 -->
-Tableau n° 5 :  montant des aides publiques pour l’accès aux soins de premier recours (estimations de l’année pertinente)
+- **Titre** : Tableau n° 5 :  montant des aides publiques pour l’accès aux soins de premier recours (estimations de l’année pertinente)
 
 | Type d’aide | Montant annuel | Observations › Données 2020 pour la |
 | --- | --- | --- |
@@ -997,9 +932,9 @@ Tableau n° 5 :  montant des aides publiques pour l’accès aux soins de premie
 | › Aides aux emplois de |  | Estimation à partir des |
 | › soutien (assistants médicaux et autres) | 425 M€ | effectifs prévus à la fin de 2024 |
 | › Total | 1 055 M€ |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir des données disponibles : voir annexe n° 4)
+- **Source** : Cour des comptes (à partir des données disponibles : voir annexe n° 4)
+<!-- /tableau -->
 
 Faute de bilan consolidé, une couverture toujours plus large du territoire national par des structures d’exercice coordonné, en particulier en maisons de santé pluriprofessionnelles (MSP), puis en communautés professionnelles territoriales de santé (CPTS), a ainsi été et continue d’être présentée parfois, par les fédérations représentatives de ces structures notamment, comme un préalable nécessairement long à la pleine efficacité des mesures d’organisation des soins de premier recours, alors même qu’aucun outil ne peut, à lui seul, résoudre toutes les difficultés d’accès aux soins de premier recours.
 
@@ -1010,7 +945,6 @@ Les indicateurs correspondants sont en cours de détermination mais le risque pa
 [^85]: 85 L’indicateur du nombre de structures d’exercice coordonné a ainsi contribué, avec 56 autres indicateurs, au calcul du complément indemnitaire annuel des préfets.
 
 <!-- p. 61 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1030,7 +964,6 @@ Les protocoles de coopération, et donc de délégations exceptionnelles d’act
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Le dispositif Asalée
 
@@ -1045,7 +978,6 @@ De même, le protocole concernant la filière visuelle, formalisant la coopérat
 [^88]: 88 Les infirmiers sont en général salariés mais l’exercice peut aussi s’effectuer à titre libéral (en honoraires), à plein temps ou à temps partiel, de manière exclusive ou non. 89 http://www.asalee.org/#history 90 Arrêté du 1er mars 2021 relatif à l’autorisation du protocole de coopération « Asalée : travail en équipe infirmier(e)s délégué(e)s à la santé populationnelle et médecins généralistes pour l’amélioration de la qualité des soins et l’allocation optimisée de la disponibilité des professionnels de santé sur le territoire concerné ». 91 Après quelques hésitations sur le modèle (discussions sur le rôle des opticiens, les possibilités de renouvellement d’ordonnance, la place des orthoptistes…), le protocole de coopération entre ophtalmologistes et orthoptistes actuellement en vigueur a été autorisé dans la LFSS pour 2016. Voir l’instruction du 30 août 2017 relative à la mise en œuvre des contrats de coopération pour les soins visuels. 92 Charges et produits pour 2020, chapitre 3.4.3, et rapport Igas n° 2019-154 : La filière visuelle : modes d’exercice, pratiques professionnelles et formations.
 
 <!-- p. 63 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1065,7 +997,6 @@ Pour autant, nombre de bilans ont montré que les délégations étaient, en Fra
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 D’autres voies que les délégations protocolisées ont été plus récemment explorées en vue de l’ouverture de certaines tâches à plusieurs exercices professionnels (médecin, infirmier, pharmacien, sage-femme...). L’accès aux soins est ainsi élargi, même en cas d’indisponibilité du médecin. Sans que puissent être examinées ici de manière détaillée les différentes pistes explorées de manière parallèle, certaines des expérimentations dites « de l’article 51 »96, en cours d’évaluation, qui couvrent des champs très divers d’autonomie accrue des pharmaciens ou des infirmiers97, s’annoncent prometteuses.
 
@@ -1078,7 +1009,6 @@ Cette démarche multiforme et progressive peut paraître pragmatique et prudente
 [^96]: 96 Voir le chapitre 4 du Ralfss, publié par la Cour des comptes en mai 2023 : Expérimenter pour reformer l’organisation et la tarification des soins . 97 Deux expérimentations, en particulier, peuvent avoir un impact net. L’expérimentation dite Osys autorise les pharmaciens à traiter une quinzaine de pathologies simples en déployant un algorithme de traitement, son application étant prévue de manière sélective en zones sous-denses ou dans des horaires de fermeture des cabinets médicaux. Une autre expérimentation prévoit la possibilité pour des infirmières de réaliser des visites régulières à domicile, avec une mallette de télé-soin, lorsque l’état du ou de la patient(e) leur semble l’exiger.
 
 <!-- p. 65 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1100,7 +1030,6 @@ Il en va ainsi des trois grandes catégories d’aides : les aides directes aux 
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Les aides à l’installation et au maintien des professionnels de santé en zones sous-denses
 
@@ -1113,7 +1042,6 @@ Dans cet éventail de mesures, les collectivités locales apportent une part sig
 [^102]: 102 Loi du 23 février 2005 relative au développement des territoires ruraux. L’article L. 1511-8 du code général des collectivités territoriales (CGCT) qui en est issu autorise ainsi plusieurs formes d’interventions dans des « zones sous-dotées » : subventions d’investissement, mise à disposition de locaux construits et aménagés, prise en charge d’une partie des frais de fonctionnement (avec parfois la mise à disposition de personnel ou la prise en charge de salaires pour l’accueil ou la coordination) … 103 Département de l’Aveyron, de l’Eure- et- Loir, du Gers, du Loiret de la Mayenne et de la Saône- et- Loire.
 
 <!-- p. 67 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1131,7 +1059,6 @@ Le régime des aides accordées par l’assurance maladie résulte donc d’un e
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Non seulement le champ des bénéficiaires potentiels s’élargit mais les critères de sélectivité des aides s’allègent aussi. Ainsi, pour les médecins installés en zone d’intervention prioritaire (ZIP) : les territoires éligibles aux aides des ARS et de l’assurance maladie qui représentaient 18 % de la population nationale en représentent aujourd’hui 30 %.
 
@@ -1146,7 +1073,6 @@ L’efficacité des aides à l’installation n’a pas fait l’objet d’étud
 [^105]: 105 Une première liste, correspondant aux communes les moins bien dotées, classées conventionnellement en « ZIP », ouvre le droit aux aides à l’installation des collectivités territoriales mais aussi à celles de l’assurance maladie. L’inscription des communes en situation moins critique sur une deuxième liste, en « ZAC », conditionne en principe le bénéfice des aides des collectivités (des CRC ont relevé nombre de cas où des aides hors ZIP ou ZAC étaient accordées cependant par certaines collectivités). 106 Voir notamment le document présenté devant la commission de gestion du risque, le 23 juin 2022, Bilan quantitatif et qualitatif des dispositifs d’aide à l’installation des professionnels de santé. 107 Remédier aux pénuries de médecins dans certaines zones géographiques - Les leçons de la littérature internationale, Dominique Polton et alii, Les dossiers de la Drees, n° 89, paru le 9 décembre 2021.
 
 <!-- p. 69 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1166,7 +1092,6 @@ Le bilan mitigé des aides qui se déduit de ces constats est corroboré par les
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les expériences internationales se rejoignent souvent, malgré la diversité des contextes géographiques. Dans plusieurs des études examinées112, il est souligné que « les conditions de travail anticipées dans les zones sous-médicalisées – isolement, charge de travail importante, mobilisation fréquente pour la permanence des soins, difficulté de remplacement – constituent une perspective peu attractive pour des jeunes médecins. De fait, les données objectives montrent qu’en zone rurale le nombre d’heures de travail est plus élevé, ainsi que la fréquence des gardes et astreintes ». D’autres études soulignent qu’à l’inverse, « l’autonomie, le champ étendu de la pratique clinique et des responsabilités (les médecins exerçant dans des zones où le recours au spécialiste est limité assurent eux-mêmes des actes qu’ils ne réalisent pas en milieu urbain) sont des sources de satisfaction professionnelle pour les praticiens qui ont ce type d’exercice ».
 
@@ -1181,7 +1106,6 @@ Les structures d’exercice coordonné, maisons de santé ou centres de santé, 
 [^112]: 112 Dans l’étude précitée, Remédier aux pénuries de médecins dans certaines zones géographiques - Les leçons de la littérature internationale.
 
 <!-- p. 71 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1197,7 +1121,6 @@ Les aides aux structures d’exercice coordonné, qui ne sont généralement pas
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les communauté professionnelles territoriales de santé (CPTS) ne sont pas des structures de soins114 mais elles sont apparentées par certains de leurs traits à ces structures, en ce qu’elles visent à développer les coopérations sous diverses formes entre professionnels de santé et qu’elles doivent, elles aussi, établir à cette fin un projet médical. Elles sont aussi soutenues par les pouvoirs publics : d’une part, par les ARS, parfois à parité avec les régions qui contribuent ainsi à la phase de préfiguration de ces communautés, et, d’autre part, par l’assurance maladie qui a conclu un accord national destiné à financer leur fonctionnement, sous contrepartie de l’atteinte d’objectifs négociés avec les professionnels. Les aides peuvent être assez élevées puisqu’elles atteignent 300 000 € par an et par structure « pour un échantillon de 348 CPTS », comme l’indique la présentation à la commission paritaire de suivi de l’accord, en juin 2023115. Ces aides ne sont soumises à aucune sélectivité territoriale, les CPTS ayant vocation à couvrir l’ensemble du territoire national.
 
@@ -1208,7 +1131,6 @@ La Cnam et le ministère de la santé suivent la mise en place des structures d�
 [^114]: 114 Du moins en principe mais la frontière est parfois mal respectée. Dans un rapport récemment remis à la ministre alors chargée de l’organisation territoriale et des professions de santé, il est ainsi signalé que « certaines CPTS financent des soins sur leurs enveloppes ACI. Par exemple, salariat d’infirmière de pratique avancée (IPA), financement d’un centre de santé structurellement déficitaire, financement d’un supplément aux rémunérations prévues par la convention pour les soins non programmés […] ». Voir le rapport Tour de France des CPTS remis par Marie-Hélène Certain, Albert Lautman et Hugo Gilardi, 2023. 115 417 contrats ont été signés jusqu’à fin 2022 (dont 171 en 2002, principalement signés en fin d’année), Le montant global avait atteint 105,8 M€, correspond donc à une aide moyenne d’un peu plus de 300 000 € par an (pour les 348 CPTS analysées). 116 Ces derniers sont regroupés autour de trois axes : a) accès aux soins : amplitude horaire, soins non programmés, missions de santé publique, implication des usagers… ; b) travail en équipe : fonction de coordination, formation des stagiaires, revue de dossiers, démarche qualité… ; c) systèmes d’information.
 
 <!-- p. 73 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1222,7 +1144,6 @@ En 2021, une nouvelle étude publiée indique qu’exercer en MSP a un léger ef
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En tout état de cause, les effets observés sont de faible amplitude. Certes, les enquêtes effectuées auprès des professionnels confirment leur satisfaction et, donc, un effet positif sur l’attractivité des activités mais ce type d’évaluation se heurte à des difficultés méthodologiques : disparité des structures évaluées en termes de taille, de mode d’organisation, de lieu d’implantation, d’ancienneté, et difficultés pour établir un groupe « témoin » comparable. Aussi, ces études ne permettent-elles pas de répondre à plusieurs questions importantes : dans quelle mesure ces MSP ou CdS permettent-ils de mieux couvrir le territoire, en termes d’accès à un médecin traitant ou de délais de rendez-vous ? Au regard des rémunérations supplémentaires reçues, sont-elles efficientes ?
 
@@ -1233,7 +1154,6 @@ Des évaluations intégrant l’effet dans la durée de ces structures coordonn�
 [^120]: 120 Relevé d’observations définitives sur la gestion des centres de santé du CH de la Tour Blanche à Issoudun, juillet 2023. 121 Rapport précité, annexe relative à l’analyse par la DGOS du questionnaire adressé aux 19 CPTS enquêtées, p. 79 (NB : 65 % de l’échantillon a répondu à la question).
 
 <!-- p. 75 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1255,7 +1175,6 @@ L’aide à l’emploi d’assistants médicaux ayant fait l’objet d’un suiv
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il ressort des travaux des juridictions financières que les emplois de soutien (assistants médicaux, infirmiers de santé publique) peuvent avoir des effets positifs sur l’activité et le revenu des médecins. En effet, le passage à un rythme « pendulaire »124 dans les consultations permet de diminuer sensiblement le temps médical par patient, donc d’augmenter le nombre de patients examinés et donc le revenu des médecins.
 
@@ -1268,7 +1187,6 @@ Sans attendre que des évaluations soient disponibles sur les nouvelles formes d
 [^124]: 124 Les consultations du médecin sont préparées par les assistants médicaux qui, avant l’intervention du médecin, mesurent certaines constantes physiologiques du patient, mettent en état son dossier puis, en fin d’intervention, lui expliquent son traitement pendant que le médecin examine un autre patient. Le recours à cette organisation permet d’accroître sensiblement le nombre de consultations, l’augmentation globale dépendant alors des plage horaires consacrées à ce type de soins. 125 Dans certains pays, comme l’Allemagne, le temps moyen de consultation est beaucoup plus bas (de l’ordre de huit minutes) mais tous les indicateurs de santé n’y sont pas excellents, notamment celui de la mortalité évitée qui dépend justement des comportements de prévention : selon les données de l’OCDE, en 2017 (dernière année où la donnée était disponible pour la France), le taux était de 160 décès évités pour 100 000 habitants en France, contre 196 en Allemagne.
 
 <!-- p. 77 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES MESURES DISPERSÉES ET PEU CIBLÉES
 
@@ -1282,7 +1200,6 @@ Source : Cour des comptes
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1291,7 +1208,6 @@ Depuis le début des années 2000, divers plans, « pactes » ou mesures ont ét
 Le suivi de ces mesures, toutefois, se limite au décompte du nombre de dispositifs déployés. Il ne consolide pas les montants mobilisés ni n’analyse les difficultés persistantes rencontrées par les patients. Or, la pertinence des outils déployés n’est pas garantie : si des éléments positifs sont à noter, par exemple s’agissant de la mise en place du service d’accès aux soins, dans l’ensemble cependant les aides apportées n’ont pas permis d’enrayer la dégradation de l’accès aux soins de premier recours et se sont révélées peu sélectives, du double point de vue des inégalités territoriales et sociales de santé.
 
 <!-- p. 79 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1307,7 +1223,6 @@ Dans quelques pays développés, les soins de premier recours sont l’un des ma
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Des modèles d’opérateurs de soins intégrés
 
@@ -1324,7 +1239,6 @@ Leur mise en œuvre en France supposerait le plus souvent une refonte profonde d
 [^126]: 126 El Saïr, Philippe, Émilie Lebée-Thomas, et Antoine Malone. Pour un système de santé français intégré, Futuribles, vol. 449, no. 4, 2022, pp. 5-24. Cet article se fonde notamment sur une étude britannique de Curry Natasha et Ham Chris, Clinical and Service Integration: The Route to Improved Outcomes : The King’s Fund, 2010.
 
 <!-- p. 81 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1344,7 +1258,6 @@ Dans le cadre de la réforme du financement des établissements sanitaires, il c
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Québec ou comme dans certaines expérimentations françaises127. Cependant, de telles organisations ne peuvent constituer qu’une réponse partielle et limitée, compte tenu de l’attachement des acteurs à la diversité de leurs statuts actuels128.
 
@@ -1361,7 +1274,6 @@ Dans le cadre institutionnel français actuel qui maintient séparés l’exerci
 [^127]: 127 Une expérimentation en cours dans un réseau de maisons de santé parisiennes, « Ipso santé », est fondée sur la valorisation de la patientèle sous forme d’abonnement, avec pondération de la patientèle en fonction de catégories forfaitaires (troubles psychiques, ALD, fragilités sociales…). 128 Plusieurs projets de réforme, impliquant une refonte du cadre d’ensemble, ont été proposés, sans recueillir le consensus minimal des acteurs : le rapport Devictor, en 2013, avait envisagé un service public des soins de premier recours ; un rapport remis en 2018 sur l’organisation des soins dans le cadre de la stratégie « Ma santé 2022 » avait de même proposé la création d’un établissement public départemental, chargé de coordonner les différents types de soins.
 
 <!-- p. 83 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1379,7 +1291,6 @@ Ces principes vont dans le sens des évolutions récentes, comme le montrent les
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Une gouvernance à clarifier au niveau local
 
@@ -1394,7 +1305,6 @@ Les constats établis à l’issue des contrôles des chambres régionales des c
 [^131]: 131 Comme le montre une étude de la Cnam sur les médecins à faible patientèle « médecin traitant » (PMT) qui compare les caractéristiques des médecins de plus (ou de moins) de 500 patients MT » (réalisée en 2022 pour le Hcaam). 132 Est ainsi posé le principe qu’une consultation correspond à un « motif » médical et un seul (principe que de nombreux médecins généralistes appliquent, en particulier dans des zones sous-denses), ce qui va à l’encontre de la mission de prévention exercée à l’occasion des consultations.
 
 <!-- p. 85 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1414,7 +1324,6 @@ L’importance des facteurs locaux explique le choix du législateur, avec la lo
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les unions régionales des professions de santé (URPS) exercent, pour chaque profession d’exercice libéral, la mission de service public, financée par une cotisation obligatoire, « de contribuer à l’organisation des soins de premier recours ». Une enquête récente de la Cour de comptes135 a souligné que leurs interventions étaient très variables d’une profession à l’autre et d’une région à l’autre. Un de leurs apports les plus notables a été, et continue d’être, la contribution à la création des CPTS et des maisons de santé pluriprofessionnelles.
 
@@ -1429,7 +1338,6 @@ L’ensemble de ces acteurs sont réunis dans les instances consultatives qui pa
 [^135]: 135 Voir les observations définitives sur les URPS, rendues publiques le 5 février 2024. 136 Instance consultative, elle réunit un nombre de membres élevé : plus de 50, par exemple, selon l’arrêté de l’ARS de Paca du 12 juin 2023 qui en précise la composition.
 
 <!-- p. 87 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1449,7 +1357,6 @@ Il serait en effet logique de s’appuyer sur les outils existants, comme les «
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 professionnels139, sans référence à un document de cadrage préparatoire qui devrait être établi à l’échelle d’un territoire suffisamment vaste.
 
@@ -1464,7 +1371,6 @@ Comme c’est déjà le cas dans certaines régions, un état des lieux départe
 [^139]: 139 Code de la santé publique, art. L. 1434-10, al. 1 : « le projet territorial de santé définit le territoire pertinent pour la mise en œuvre par ses acteurs de l’organisation des parcours de santé ». 140On peut également imaginer une commission spécialisée, au sein du CTS, chargée d’établir des projets de plans d’action territoriaux. 141 La définition des territoires pertinents serait laissée à l’appréciation des responsables de cette politique : tantôt les EPCI, tantôt les CPTS, tantôt les « Pays » (CPER), selon le cadre qui paraît le mieux adapté à une contractualisation ultérieure. Selon le président du conseil départemental de Saône-et-Loire, les EPCI seraient très nombreux et l’échelle optimale pour déployer des centres de santé départementaux seraient les pays.
 
 <!-- p. 89 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1484,7 +1390,6 @@ Les associations de consommateurs, comme « UFC Que choisir ? » ou l’associat
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Au niveau national, un suivi consolidé à mettre en œuvre
 
@@ -1497,7 +1402,6 @@ Il est nécessaire aussi de mettre en place un suivi plus global intégrant nota
 Ce suivi consolidé ne saurait être retardé davantage : il doit être institué sur l’initiative du secrétariat général du ministère chargé de la santé. Il devrait être organisé en chantiers, destinés à mesurer son impact et assortis à cet effet d’indicateurs de résultat et d’objectifs précis, chantiers confiés, pour la définition et le suivi de ces objectifs, aux directions d’administrations centrale (DGOS, Drees, DSS) ou à la Cnam.
 
 <!-- p. 91 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1523,7 +1427,6 @@ Tout d’abord, une partie des aides conventionnelles servies par l’assurance 
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une répartition entre les départements des emplois d’infirmières de santé publique (comme celles du réseau Asalée, par exemple) mériterait de même d’être soumise à une appréciation fine des priorités départementales (aujourd’hui, l’activité des infirmières de santé publique est très variable, selon les cabinets et la plus ou moins forte volonté des médecins de déléguer effectivement le suivi de patients).
 
@@ -1538,7 +1441,6 @@ Comme indiqué précédemment, le développement des coopérations entre profess
 [^144]: 144 Leur répartition est prévue par un accord conventionnel. Celui-ci devrait prévoir une part distribuée au niveau départemental (50 %, par exemple, soit 5 000 sur les 10 000 prévus) sur critères cohérents avec le schéma départemental, par degré de priorité croissant jusqu’à épuisement d’une enveloppe départementale. La ventilation entre les départements ferait l’objet d’un cadrage national. Elle serait ensuite soumise aux commissions paritaires existantes pour la vérification des autres critères. 145 Voir le RPA précité, notamment sa recommandation n° 2. 146 Avec un risque pris pour l’organisation des cabinets, peu flexible à court terme, et de longue durée.
 
 <!-- p. 93 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1560,7 +1462,6 @@ Serait proposée une équipe de soins primaires (ESP) centrée sur les patients 
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’initiative de proposer une prise en charge pluriprofessionnelle
 
@@ -1575,7 +1476,6 @@ Un autre levier permettant d’obtenir un ciblage territorial efficace est le re
 [^148]: 148 Modification de certains des membres de l’équipe éventuellement, avec l’accord du médecin traitant coordonnateur. 149 Selon le rapport, le conventionnement devrait être « subordonné à la re-certification périodique des professionnels de santé et aux besoins des territoires d’installation ». RPT L’avenir de l’assurance maladie de novembre 2017. 150 L’organisation adoptée depuis de nombreuses années en Allemagne est en général jugée efficace et consensuelle, mais complexe. Il convient en outre de noter que la densité médicale en Allemagne est très supérieure à celle de la France (4,5 médecins pour 1 000 habitants contre 3,2 en 2020). Voir Matthias Brunn, Réguler l’installation des médecins : la comparaison avec le cas allemand. The Conversation, 21 janvier 2023.
 
 <!-- p. 95 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1595,7 +1495,6 @@ En outre, ce rééquilibrage est plus facile quand le nombre de professionnels d
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour être acceptables par les professionnels, les mesures restrictives doivent s’accompagner de mesures incitatives. Une option pourrait consister à lier l’installation en zones sur-denses à des engagements de présence régulière154 dans des cabinets secondaires en zones sous-denses, cette présence étant soutenue par un plan d’équipement public pour la constitution de ces cabinets secondaires155. Cette activité, parfois dénommée aussi « en consultations avancées », permettrait en outre de développer une part d’activité en téléconsultation (la condition de contact préalable avec les patients et les équipes de soins locales étant vérifiée, un relèvement du plafond de 20 % autorisé pour l’activité de téléconsultation pourrait être envisagé).
 
@@ -1606,7 +1505,6 @@ Cette contrainte s’appliquerait aux étudiants qui arrivent aujourd’hui en t
 [^154]: 154 À titre d’exemple, une présence minimale équivalant à une journée par semaine dégagerait un temps médical utile de 40 jours par an, soit huit à 10 semaines d’activité à temps plein. Cette obligation pourrait être modulée selon les difficultés d’accès et l’isolement des zones desservies. 155 L’assurance maladie prendrait en charge quant à elle les frais de déplacement induits. Dans l’insertion précitée au RPA de mars 2023, les juridictions financières ont déjà proposé de recentrer les aides des collectivités territoriales vers l’immobilier, avec en corollaire la définition d’un plan départemental dédié. L’inscription dans ce plan d’un volet destiné au soutien aux cabinets secondaires s’inscrit ainsi dans le prolongement des recommandations récentes des juridictions financières.
 
 <!-- p. 97 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1628,7 +1526,6 @@ Un point d’attention doit cependant être signalé : comme la Cour l’a déj�
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Des centres de santé aux missions et aux rattachements multiples
 
@@ -1641,7 +1538,6 @@ Au terme de leur enquête sur les interventions des collectivités territoriales
 [^156]: 156 Voir insertion au RPA de mars 2023 Mieux coordonner et hiérarchiser les interventions des collectivités territoriales dans l’accès aux soins. 157 Insertion précitée au RPA de mars 2023 Mieux coordonner et hiérarchiser les interventions des collectivités territoriales dans l’accès aux soins de premier recours. Est par exemple noté le nombre moyen relativement faible de rendez-vous par médecin et journée travaillée dans le centre de santé municipal de Châteaudun (28) ou les centres départements de Saône-et-Loire.
 
 <!-- p. 99 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1661,7 +1557,6 @@ En tout état de cause, l’implantation d’un centre de santé rattaché à un
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Réguler la demande et mieux utiliser la télémédecine
 
@@ -1676,7 +1571,6 @@ La mission de « filtre » d’entrée dans les soins qu’assurent les professi
 [^159]: 159 On doit pouvoir traduire en temps médical économisé l’effet d’une meilleure régulation de la demande, de même que (au niveau d’un territoire) le déploiement accru de la télémédecine. 160 Voir notamment le rapport de la Cour des comptes sur l’organisation des soins en psychiatrie et santé mentale, RPT de février 2021.
 
 <!-- p. 101 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1694,7 +1588,6 @@ Une autre cause de demandes sans justification médicale réelle est administrat
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Des voies d’amélioration à explorer
 
@@ -1707,7 +1600,6 @@ Diverses mesures ont déjà été prises depuis une dizaine d’années pour lim
 [^163]: 163 Les médecins sont autorisés en pratique, par une facilité du système d’information, à saisir un arrêt jusqu’à 48 heures avant la date de la consultation. 164 D’autres enquêtes, notamment en région parisienne, donnent des estimations nettement plus élevées pour ces consultations non honorées. 165 Voir le rapport de la mission menée par le docteur Jacques Franzoni et M. Pierre Albertini Pour réduire les tâches administratives des médecins et leur redonner du temps médical, et les mesures annoncées par le ministre de la santé le 8 février 2023.
 
 <!-- p. 103 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1725,7 +1617,6 @@ La question de l’auto-déclaration des arrêts de travail courts est un sujet 
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un tel système d’auto-certification présente des risques d’abus en
 
@@ -1742,7 +1633,6 @@ Les exemples étrangers montrent le profit qui peut être tiré de la création 
 [^169]: 169 J. Kausto et al. Self-certification versus physician certification of sick leave for reducing sickness absence and associated costs, Cochrane Database of Systematic Reviews 2019, Issue 5. Art. N° CD013098. 170 Regroupement autonome des généralistes jeunes installés et remplaçants, Rapport simplification administrative. Propositions pour libérer du temps médical par la confiance aux usagers et aux professionnels de santé, juillet 2023.
 
 <!-- p. 105 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1762,7 +1652,6 @@ Porteurs de gains, en efficacité et sans doute en efficience, ces nouveaux outi
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 « désintermédiation » qu’introduit le recours croissant à des plateformes de prise de rendez-vous. Celles-ci excluent en effet le dialogue entre les patients et les professionnels (ou leur secrétariat), et donc le conseil visant à reporter le soin ou à s’en dispenser lorsque celui-ci n’est pas utile ou pas urgent. Un exemple de ce risque est donné par le recours à des applications informatiques de gestion de rendez-vous, qui permettent aux médecins de fermer leur agenda à tout nouveau patient, sans même d’ailleurs que la mention en soit toujours explicite (le créneau affiché dans l’application ne peut pas être réservé). Ce système, de plus en plus répandu, entérine et légitime ainsi un déni de service de la part des professionnels, qui reporte les patients sur les autres médecins qui demeurent accessibles (et se plaignent de voir leur « fardeau » alourdi, comme l’ont confirmé les professionnels rencontrés), voire sur les maisons médicales de garde ou les urgences hospitalières.
 
@@ -1773,7 +1662,6 @@ Les représentants d’une de ces applications de rendez-vous médicaux, interro
 De nombreux auteurs ou professionnels de santé soutiennent que la télémédecine peut constituer l’une des solutions aux difficultés d’accès aux soins, notamment en zones de faible densité médicale. Une telle orientation paraît en effet fondée mais elle ne va pas de soi : le déploiement de la télémédecine a, jusqu’à présent, renforcé au contraire les inégalités préexistantes en confirmant les relations déjà établies, dans les centres urbains, entre les patients et leur médecin traitant. La période de confinement induite par la pandémie de covid-19 a encore accentué ce trait (1). Faire de la télémédecine un outil de réduction des inégalités territoriales et sociales de santé suppose ainsi un effort pour en conditionner plus fortement l’usage (2).
 
 <!-- p. 107 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1793,7 +1681,6 @@ Comment, dès lors, développer le recours à la télémédecine dans les zones 
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De telles règles avaient été inscrites dans l’avenant n° 6 de la convention signée entre l’assurance maladie et les médecins, qui imposait que le patient soit connu au préalable du médecin téléconsultant177, le suivi alternant consultations physiques et téléconsultations. Cependant, dans le contexte de la pandémie de covid-19, la condition de la connaissance préalable du patient par le médecin effectuant la téléconsultation a été assouplie par les décrets et avants ultérieurs178.
 
@@ -1802,7 +1689,6 @@ Certes, comme l’a rappelé le Conseil d’État179, le respect du « parcours 
 [^177]: 177 Une exception était prévue pour les patients sans médecin traitant. 178 Un seuil d’activité lui a été substitué : ils ne pouvaient pas réaliser plus de 20 % de leur volume d’activité globale conventionné à distance - téléconsultation et télé-expertise - sur une année civile. 179 Selon une décision du 14 octobre 2022, « si la consultation peut ainsi désormais être réalisée à distance, y compris lorsque le patient en bénéficiant n’est pas encore connu du médecin consultant, c’est sous réserve (…) que le parcours de soins coordonné soit respecté, que le médecin traitant et le médecin correspondant aient apprécié l’opportunité du recours à cette modalité de consultation, que le patient, informé des conditions de réalisation de l’acte, ait donné son consentement préalable à celui-ci et que son suivi régulier s’effectue à la fois par des consultations en présentiel et des téléconsultations ». 180 Voir également l’audit flash réalisé sur ces plateformes par la commission des affaires sociales de l’Assemblée nationale en juin 2023.
 
 <!-- p. 109 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1814,7 +1700,6 @@ En revanche, la règle de plafonnement de l’activité autorisée en téléméd
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1835,7 +1720,6 @@ Les recommandations qui suivent visent toutes à contribuer à une telle démarc
 \3. prévoir, dans le cadre des négociations conventionnelles entre la CNAM et les médecins libéraux, qu’une part des aides à la création d’emplois d’assistants médicaux soit allouée, de manière distincte, sur des critères de priorités territoriales (par exemple de 50 %) (ministère de la santé, Cnam) ;
 
 <!-- p. 111 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 
@@ -1850,7 +1734,6 @@ UNE POLITIQUE PUBLIQUE À STRUCTURER EN FONCTION DE RÉSULTATS ATTENDUS
 \7. dans les zones manquant de professionnels de santé, confier aux hôpitaux une mission d’intérêt général nouvelle, consistant à déployer des centres de santé polyvalents (ministère de la santé).
 
 <!-- p. 113 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Conclusion générale
 
@@ -1866,7 +1749,6 @@ Il convient aussi de réorienter au moins partiellement les différents leviers 
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les différentes évolutions préconisées devraient ainsi contribuer à réduire l’écart entre la demande de soins de premier recours et l’offre disponible, sous un double pilotage national et local visant à ajuster l’ampleur de l’effort, au service d’une trajectoire pluriannuelle de correction des inégalités et d’amélioration de l’accès aux soins.
 
@@ -1879,7 +1761,6 @@ Dit autrement, il doit être donné à une politique d’organisation des soins 
 [^181]: 181 Elle fait l’objet d’un travail en cours du Haut Conseil pour l’avenir de l’assurance maladie (HCAAM). 182 Voir RALFSS de 2022, Les conventions entre les professionnels de santé en ville et l’assurance maladie. 183 La Cog entre le ministère et la Cnam a d’ailleurs prévu une série de mesures en ce sens, notamment unifier les contrats incitatifs à l’installation des professionnels en zone sous-denses, les rendre plus lisibles et plus simples.
 
 <!-- p. 115 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -1887,19 +1768,15 @@ ALD ............. Affection de longue durée ANI .............. Accords nationau
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 (P)LFSS ........ (projet de) loi de financement de la sécurité sociale PTA .............. Plateforme territoriale d’appui PTS ............... Projets territoriaux de santé » RPPS ............ Répertoire partagé des professionnels (intervenant dans le système)
 
 de santé SAS .............. Service d’accès aux soins SNDS ........... Système national des données de santé SNS .............. Stratégie nationale de santé UNPS ........... Union nationale des professions de santé URPS ............ Union régionale des professionnels de santé ZAC .............. Zone d’action complémentaire SG-MAS ....... Secrétariat général du ministère des affaires sociales ZIP................ Zones d’intervention prioritaire
 
 <!-- p. 117 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-# Annexes
 
 <!-- tableau id=p117-t268 pages=117 -->
-Annexes
+- **Titre** : Annexes
 
 | Annexe n° 1 : | la notion de soins de premier recours et son extension .......118 |
 | --- | --- |
@@ -1910,7 +1787,6 @@ Annexes
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : la notion de soins de premier recours et son extension
 
@@ -1930,7 +1806,6 @@ Comme on le voit, la définition oscille entre une approche descriptive (l’off
 
 <!-- p. 119 -->
 <!-- entete-page: ANNEXES 119 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette dimension programmatique paraît également marquée, en tout cas dans le contexte de son introduction dans la loi en France, à la fin des années 2000. Dans un article déjà assez ancien186, P.L. Bras soulignait le caractère « génétiquement » imprécis de ces termes. Selon lui, « la portée normative de ces définitions législatives n’apparaît pas clairement. Elles ont, pour l’essentiel, valeur de symbole. L’enjeu majeur semble être de reconnaître l’importance des soins primaires et le rôle éminent que jouent les généralistes dans leur dispensation. […] Le syndicat MG France (serait) pour une grande part à l’origine de ces dispositions qui s’inscrivent dans le prolongement de l’action qu’il mène depuis sa constitution pour affirmer les spécificités de la médecine générale. S’il est certainement regrettable que la loi soit utilisée non pour établir des droits ou fixer des normes, mais, de façon quelque peu incantatoire, pour témoigner d’une « reconnaissance », cet accent mis sur les soins de premier recours est en phase avec de nombreuses réflexions qui insistent sur leur rôle déterminant pour garantir l’efficacité et l’équité du système de soins dans sa globalité. La notion vient ainsi consacrer le besoin d’une politique de structuration de l’offre en ville, sans la fonder sur un périmètre rigoureux. »
 
@@ -1942,7 +1817,6 @@ Dans une première acception, peuvent être considérés comme des soins de prem
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \2. Un périmètre imprécis
 
@@ -1956,7 +1830,6 @@ Enfin, concernant la médecine spécialisée, le HCAAM, dans son avis d’avril 
 
 <!-- p. 121 -->
 <!-- entete-page: ANNEXES 121 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 6 : typologie des spécialités selon le HCAAM
 
@@ -1968,7 +1841,6 @@ Autre question, de grande ampleur potentielle (en nombre de professionnels conce
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En outre, nombre de praticiens ont insisté sur le rôle très important des secrétaires médicales (formées pour cette tâche et connaissant la patientèle) dans la régulation des appels.
 
@@ -1990,7 +1862,6 @@ En réalité, cette notion de « soins de premier recours » vaut par le, ou les
 
 <!-- p. 123 -->
 <!-- entete-page: ANNEXES 123 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Coopérations entre professionnels de santé : éléments de définition
 
@@ -2012,7 +1883,6 @@ L’OCDE a tenté de préciser les montants des dépenses de soins primaires191.
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le calcul présenté par l’OCDE distingue plusieurs variantes : il exclut, ou non, les dépenses de médicaments mais intègre de manière générale les soins dentaires (même si ceux-ci, comme le reconnaît l’étude, peuvent inclure une part de chirurgie assez poussée, qui va au-delà de la notion intuitive de « soins primaires »).
 
@@ -2024,7 +1894,6 @@ Source : Statistiques de l’OCDE sur la santé 2021
 
 <!-- p. 125 -->
 <!-- entete-page: ANNEXES 125 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour les 22 pays ayant participé à l’étude, la moyenne des dépenses identifiées « à dire d’experts » comme « de soins primaires » s’élevait en 2016 à environ 13 % de l’ensemble des dépenses de santé192 (le poste « médicaments » en ville représentant quant à lui environ 15 % de ces dépenses, selon l’étude). Comme le montre le graphique, plus de la moitié des soins primaires correspond aux soins généraux en ville (6,8 % des dépenses totales), 40 % aux soins dentaires.
 
@@ -2048,16 +1917,13 @@ Le tableau ci-dessous présente l’évolution du nombre de médecins générali
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le nombre de médecins libéraux exclusifs a baissé de 11 % en dix ans. Pour ce qui est de la densité, on est passé de 98,3 médecins généralistes libéraux exclusifs pour 100 000 habitants en 2012 à 84,1 en 2022, soit une baisse de 14,5 %. Cette densité diminuera encore quelques années selon les projections de la Drees, avant de remonter au milieu des années 2030.
 
 Les données du répertoire partagé des professionnels de santé (RPPS) fournissent des éléments plus précis : en 2022, parmi les libéraux, 22 728 sont comptabilisés en cabinet individuel, 26 889 en cabinet de groupe et 3 132 en société ; 1 652 exercent essentiellement dans un établissement privé à but lucratif. Le solde doit concerner les remplaçants (les activités remplaçantes représentent 10 498 praticiens en 2022, et il doit y avoir dans cet effectif des libéraux et des salariés). Par ailleurs, parmi les salariés, 2 671 médecins exercent en centre de santé.
 
-###### Tableau n° 7 : évolution des effectifs de médecins généralistes, France entière, 2012-2022
-
 <!-- tableau id=p126-t385 pages=126 -->
-Tableau n° 7 : évolution des effectifs de médecins généralistes, France entière, 2012-2022
+- **Titre** : Tableau n° 7 : évolution des effectifs de médecins généralistes, France entière, 2012-2022
 
 | Année | Ensemble | 1 - Libéraux exclusifs | 2 - Mixtes | 3 - Salariés hospitaliers | 4 - Autres salariés |
 | --- | --- | --- | --- | --- | --- |
@@ -2073,15 +1939,14 @@ Tableau n° 7 : évolution des effectifs de médecins généralistes, France ent
 | 2021 | 100 621 | 57 533 | 8 365 | 19 030 | 15 693 |
 | 2022 | 99 941 | 57 033 | 8 437 | 18 939 | 15 532 |
 | 2022/2012 | - 1,5 % | - 11,1 % | 76,5 % | 11,6 % | - 0,1 % |
-<!-- /tableau -->
 
-Source : RPPS, données au 1er janvier
+- **Source** : RPPS, données au 1er janvier
+<!-- /tableau -->
 
 La Cnam dispose d’un niveau de détail plus fin sur les professionnels libéraux : elle a comptabilisé en 2021 (dernière année disponible) 57 156 omnipraticiens, France entière (exercices exclusifs et mixtes inclus), dont 52 291 généralistes et 4 865 médecins à exercice particulier (MEP)193, non inclus dans le champ des professionnels de premier recours dans le présent rapport. Parmi les généralistes « hors MEP », 48 541 sont libéraux exclusifs.
 
 <!-- p. 127 -->
 <!-- entete-page: ANNEXES 127 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans cet effectif, lorsque l’assurance maladie considère les médecins « à part entière » (APE : âgé de moins de 65 ans et ayant exercé une activité du 1er janvier au 31 décembre de l’année considérée, dans un cadre conventionné avec l’assurance maladie, hors activité libérale à l’hôpital), on ne comptabilise plus que 41 139 généralistes, avec une patientèle moyenne de 1 766 patients.
 
@@ -2089,10 +1954,8 @@ b) Les spécialités médicales en accès direct
 
 Les effectifs des praticiens libéraux et en exercice mixte sont donnés dans le tableau ci-après.
 
-###### Tableau n° 8 : effectifs de médecins de spécialités en accès direct, France entière, 2012-2022, libéraux et mixtes
-
 <!-- tableau id=p127-t379 pages=127-128 -->
-Tableau n° 8 : effectifs de médecins de spécialités en accès direct, France entière, 2012-2022, libéraux et mixtes
+- **Titre** : Tableau n° 8 : effectifs de médecins de spécialités en accès direct, France entière, 2012-2022, libéraux et mixtes
 
 | Année | P é d i a t r e s | P é d Gynécologie a médicale r e | Ophtalmologie | Stomatologie | Psychiatrie |
 | --- | --- | --- | --- | --- | --- |
@@ -2136,17 +1999,14 @@ Tableau n° 8 : effectifs de médecins de spécialités en accès direct, France
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 127 -->
 <!-- entete-page: ANNEXES 127 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 [^193]: 193 Dont en 2021 : 996 angiologues, 898 homéopathes, 985 en médecine d’urgence ou SOS médecins, 824 acupuncteurs, 281 en médecine physique, 175 allergologues, 128 gériatres, 96 nutritionnistes, 91 en échographie, 76 en médecine thermale, 56 en phlébologie…
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Source : RPPS, données au 1er janvier
 
@@ -2158,12 +2018,9 @@ Le tableau suivant reprend les données du RPPS pour les pharmaciens. Les pharma
 
 <!-- p. 129 -->
 <!-- entete-page: ANNEXES 129 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 9 : effectifs de pharmaciens, France entière, 2012-2022
 
 <!-- tableau id=p129-t198 pages=129 -->
-Tableau n° 9 : effectifs de pharmaciens, France entière, 2012-2022
+- **Titre** : Tableau n° 9 : effectifs de pharmaciens, France entière, 2012-2022
 
 | Année | Ensemble | 1 - Libéraux exclusifs | 2 - Mixtes | 3 - Salariés hospitaliers | 4 - Autres salariés |
 | --- | --- | --- | --- | --- | --- |
@@ -2175,18 +2032,16 @@ Tableau n° 9 : effectifs de pharmaciens, France entière, 2012-2022
 | 2021 | 73 427 | 28 984 | 148 | 9 438 | 34 857 |
 | 2022 | 73 574 | 28 482 | 149 | 9 701 | 35 242 |
 | 2022/2012 | 1,3 % | - 10,5 % | 11,2 % | 20,4 % | 8,1 % |
-<!-- /tableau -->
 
-Source : RPPS, données au 1er janvier
+- **Source** : RPPS, données au 1er janvier
+<!-- /tableau -->
 
 d) Les chirurgiens-dentistes
 
 La situation des chirurgiens-dentistes est très différente de ce point de vue, la proportion de libéraux dans la profession étant largement majoritaire. La très légère diminution du nombre de chirurgiens-dentistes en exercice libéral exclusif est compensée en partie par la progression d’un exercice mixte.
 
-###### Tableau n° 10 : effectifs de chirurgiens-dentistes, France entière, 2012-2022
-
 <!-- tableau id=p129-t488 pages=129 -->
-Tableau n° 10 : effectifs de chirurgiens-dentistes, France entière, 2012-2022
+- **Titre** : Tableau n° 10 : effectifs de chirurgiens-dentistes, France entière, 2012-2022
 
 | Année | Ensemble | 1 - Libéraux exclusifs | 2 - Mixtes | 3 - Salariés hospitaliers | 4 - Autres salariés |
 | --- | --- | --- | --- | --- | --- |
@@ -2198,24 +2053,21 @@ Tableau n° 10 : effectifs de chirurgiens-dentistes, France entière, 2012-2022
 | 2021 | 43 134 | 34 010 | 2 885 | 748 | 5 491 |
 | 2022 | 44 154 | 34 246 | 2 989 | 748 | 6 171 |
 | 2022/2012 | 9,1 % | - 2,1 % | 73,1 % | 104,9 % | 80,5 % |
-<!-- /tableau -->
 
-Source : RPPS, données au 1er janvier
+- **Source** : RPPS, données au 1er janvier
+<!-- /tableau -->
 
 Les effectifs de libéraux exclusifs n’ont diminué que de 2 % sur les dix ans. La Cnam, pour sa part, à partir des données des remboursements, comptabilisait 37 458 chirurgiens-dentistes libéraux en 2021, France entière, dont 35 725 libéraux exclusifs ; 32 108 sont « APE » (« à part entière »), pour 903 patients en moyenne par praticien.
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 e) Les sages-femmes
 
 Les sages-femmes ont connu une évolution démographique plus favorable. Leur effectif a augmenté nettement, en particulier en secteur libéral, avec un doublement en dix ans. La Cnam a comptabilisé 7 223 sages-femmes libérales en 2021, France entière, dont 6 420 exerçant « à part entière ». La patientèle moyenne est estimée à 494 patientes.
 
-###### Tableau n° 11 : effectifs de sages-femmes, France entière, 2012-2022
-
 <!-- tableau id=p130-t319 pages=130 -->
-Tableau n° 11 : effectifs de sages-femmes, France entière, 2012-2022
+- **Titre** : Tableau n° 11 : effectifs de sages-femmes, France entière, 2012-2022
 
 | Année | Ensemble | 1 - Libéraux exclusifs | 2 - Mixtes | 3 - Salariés hospitaliers | 4 - Autres salariés |
 | --- | --- | --- | --- | --- | --- |
@@ -2227,22 +2079,19 @@ Tableau n° 11 : effectifs de sages-femmes, France entière, 2012-2022
 | 2021 | 23 541 | 5 471 | 2 458 | 13 801 | 1 811 |
 | 2022 | 23 764 | 5 915 | 2 432 | 13 538 | 1 879 |
 | 2022/2012 | 21,5 % | 106,2 % | 138,0 % | - 4,6 % | 27,7 % |
-<!-- /tableau -->
 
-Source : RPPS, données au 1er janvier
+- **Source** : RPPS, données au 1er janvier
+<!-- /tableau -->
 
 <!-- p. 131 -->
 <!-- entete-page: ANNEXES 131 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \2. Les autres professions de santé (non médicales)
 
 a) Les professions paramédicales
 
-###### Tableau n° 12 : évolution des effectifs des professions paramédicales, France entière, 2012-2022, libéraux et mixtes
-
 <!-- tableau id=p131-t252 pages=131 -->
-Tableau n° 12 : évolution des effectifs des professions paramédicales, France entière, 2012-2022, libéraux et mixtes
+- **Titre** : Tableau n° 12 : évolution des effectifs des professions paramédicales, France entière, 2012-2022, libéraux et mixtes
 
 | Année | IDE (<62 ans194) | Orthophonistes (<62 ans) | Orthoptistes (<62 ans) | Kiné (<62 ans) |
 | --- | --- | --- | --- | --- |
@@ -2254,9 +2103,9 @@ Tableau n° 12 : évolution des effectifs des professions paramédicales, France
 | 2021 | 123 357 | 20 311 | 3 058 |  |
 | 2022 |  | 20 657 | 3 190 |  |
 | 2021(2022)/2012 | 41,9 % | 29,1 % | 31,9 % | 39,2 % |
-<!-- /tableau -->
 
-Notes : certaines années ne sont pas disponibles. Source : RPPS, données au 1er janvier
+- **Note** : certaines années ne sont pas disponibles. Source : RPPS, données au 1er janvier
+<!-- /tableau -->
 
 En se centrant sur les professionnels libéraux et mixtes, le tableau ci-dessus fournit les effectifs des professions intégrées dans le champ des soins primaires. Comme on le voit, un fait notable est l’augmentation importante des effectifs des professionnels paramédicaux sur la période étudiée.
 
@@ -2270,14 +2119,11 @@ Même si la frontière est parfois ténue, il importe d’établir une limite en
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Comme le montre le tableau qui suit, on décompte environ 120 000 professionnels. Sont en effet à considérer les assistants dentaires, les assistants médicaux, les médiateurs en santé, les diététiciens, les psychologues et certains métiers du « care » (NB : pourraient être intégrées également, ce qui n’a pas été fait, les aides-soignantes, réputées par convention ne pas assurer de soins).
 
-###### Tableau n° 13 : autres professionnels libéraux
-
 <!-- tableau id=p132-t355 pages=132 -->
-Tableau n° 13 : autres professionnels libéraux
+- **Titre** : Tableau n° 13 : autres professionnels libéraux
 
 | Année | Effectif 2012 | Effectif 2022 | Évolution en % |
 | --- | --- | --- | --- |
@@ -2287,9 +2133,9 @@ Tableau n° 13 : autres professionnels libéraux
 | Diététiciens | 3 000 | 6 792 | \+ 126 % |
 | Psychologues | 38 128 | 70 790 | \+ 86 % |
 | Total | 77 832 | 119 262 | \+ 53 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir des données Adeli, RPPS ou autres)
+- **Source** : Cour des comptes (à partir des données Adeli, RPPS ou autres)
+<!-- /tableau -->
 
 Quelques précisions sont utiles pour situer l’importance de leurs missions, du point de vue des soins.
 
@@ -2301,7 +2147,6 @@ Une proposition de loi portée par Mme Stéphanie Rist a été adoptée au Parle
 
 <!-- p. 133 -->
 <!-- entete-page: ANNEXES 133 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le métier d’assistant médical a été créé en 2019 par l’arrêté du 20 août 2019 qui approuve l’avenant n° 7 à la convention médicale du 20 juin 2019, afin d’alléger le travail des médecins et de leur permettre de prendre en charge davantage de patients. La disposition a été reprise dans le règlement arbitral de mai 2023. Leur champ de missions est large, chaque médecin pouvant adapter le contenu des tâches à l’organisation de son activité. Il peut prendre en charge trois types de missions :
 
@@ -2317,7 +2162,6 @@ Le recrutement de ces assistants fait l’objet d’un soutien conventionnel de 
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’objectif initial était d’avoir 4 000 postes ainsi financés en 2022. En octobre 2022, le bilan d’étape s’établissait à 3 545 contrats signés (dont 1 797 en zone sous-dense) : 2 776 par des médecins généralistes, 769 par des spécialistes (en premier lieu des cardiologues et des ophtalmologues). L’objectif fixé par le ministre chargé de la Santé est maintenant de 10 000 contrats signés d’ici fin 2024.
 
@@ -2331,7 +2175,6 @@ Les actes des diététiciens ne font pas l’objet d’un remboursement par l’
 
 <!-- p. 135 -->
 <!-- entete-page: ANNEXES 135 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans le cadre de l’expérimentation dite « Obepedia » (de l’article 51 de la LFSS 2018)200, une prise en charge par l’assurance maladie des actes des diététiciens est prévue, dans certaines conditions. Un dispositif personnalisé de soins est proposé aux enfants et adolescents souffrant d’obésité sévère, dans neuf centres spécialisés obésité (CSO). Après un bilan initial, un projet de soins est établi, pouvant inclure : des bilans en hôpital de jour, des consultations du médecin traitant, un accompagnement personnalisé, des prises en charge dérogatoires par un diététicien et/ou un psychologue et/ ou un psychomotricien ou de l’activité physique adaptée. Des forfaits sont versés par l’assurance maladie aux professionnels (environ 3 000 € par parcours sur la durée de l’expérimentation). Le même type de dispositif, qui vise à prévenir le surpoids et l’obésité infantile, est développé par l’assurance maladie, avec la « Mission ; retrouve ton cap ».
 
@@ -2343,7 +2186,6 @@ Comme pour les diététiciens, une petite part des prestations des psychologues 
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 2 : les évolutions de l'activité des médecins généralistes
 
@@ -2357,7 +2199,6 @@ La capacité des médecins à répondre aux demandes des patients dépend de fac
 
 <!-- p. 137 -->
 <!-- entete-page: ANNEXES 137 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’organisation du temps médical des médecins est en outre un sujet complexe : on dispose d’assez peu de données objectives et de beaucoup d’éléments déclaratifs (notamment au travers des différents panels de la Drees). Il est, de plus, difficile de faire des projections sur l’évolution des comportements des soignants et des patients. La simple comptabilisation des effectifs de médecins ou de leur activité peut être faussée, d’ailleurs, entre les différentes études car la population étudiée ou le type d’actes ne sont pas forcément les mêmes : tantôt les études portent sur les omnipraticiens (médecin généraliste et MEP), tantôt sur les médecins généralistes seuls. Dans certains documents, on parle des médecins généralistes (en général) dans d’autres des médecins généralistes actifs toute l’année. L’inclusion parmi ces effectifs des remplaçants est variable (alors que leur nombre a crû sensiblement). S’agissant des actes, parfois, on comptabilise les consultations et les visites mais pas les actes « autres » (qui représentent un peu plus de 3 % du nombre total d’actes).
 
@@ -2371,7 +2212,6 @@ Comme le relève le bulletin de l’ordre des médecins, « le nombre de médeci
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les données retracées par la Drees, sans être aussi détaillées, rendent compte elles aussi de la complexité de la démographie médicale, l’érosion de la médecine générale se trouvant compensée, et au-delà, par les progrès des autres spécialités.
 
@@ -2389,7 +2229,6 @@ Ce sentiment de raréfaction du temps disponible s’explique ainsi surtout par 
 
 <!-- p. 139 -->
 <!-- entete-page: ANNEXES 139 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En conséquence, le nombre d’actes par patient a diminué de manière sensible, passant de 5,5 actes par an et par patient en 2004 à 4,2 en 2020.
 
@@ -2403,7 +2242,6 @@ Source : SNDS
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### D. Évolution du temps de travail des médecins généralistes sur les 20 dernières années
 
@@ -2427,7 +2265,6 @@ Note : Ici les calculs sont effectués sans utiliser les poids de redressements 
 
 <!-- p. 141 -->
 <!-- entete-page: ANNEXES 141 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 [^206]: 206 Études et résultats n° 797, mars 2012, Les emplois du temps des médecins généralistes. Steve Jakoubovitch (Drees) et alii.
 
@@ -2435,7 +2272,6 @@ Note : Ici les calculs sont effectués sans utiliser les poids de redressements 
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 3 : quels indicateurs de suivi des soins de premier recours ?
 
@@ -2455,7 +2291,6 @@ Il est possible également d’identifier des modes d’organisation qui cherche
 
 <!-- p. 143 -->
 <!-- entete-page: ANNEXES 143 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 i) Au Royaume-Uni, les pouvoirs publics mènent régulièrement des enquêtes nationales d’une grande ampleur sur la qualité des services rendus par les médecins généralistes (General Practitioner) : sont ainsi mesurés le niveau de disponibilité des plages de rendez-vous dans la semaine, les délais, la qualité de l’écoute et de la relation de soins, etc. Les résultats sont publiés, y compris sous la forme de cartes.
 
@@ -2469,7 +2304,6 @@ Le Fonds du Commonwealth fait réaliser de manière périodique des enquêtes su
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 5 300 au Canada (où un financement complémentaire a visé à régionaliser les résultats de l’enquête).
 
@@ -2485,7 +2319,6 @@ Source : Fonds du Commonwealth
 
 <!-- p. 145 -->
 <!-- entete-page: ANNEXES 145 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette bonne couverture par l’assurance maladie rend compte des bons résultats observés sur les critères suivants :
 
@@ -2497,7 +2330,6 @@ Sur certains items qui concernent les soins de premier recours, les résultats d
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 10 : répondants qui ont déclaré avoir un médecin ou un lieu de soins attitré
 
@@ -2507,7 +2339,6 @@ On a vu que la comparaison des réponses faisait apparaître des résultats rela
 
 <!-- p. 147 -->
 <!-- entete-page: ANNEXES 147 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 11 : objets de discussion avec le professionnel de santé
 
@@ -2517,7 +2348,6 @@ Source : Fonds du Commonwealth
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### B. Les indicateurs de cadrage
 
@@ -2537,7 +2367,6 @@ Mais le lien entre ces indicateurs globaux et l’offre de soins est ténu, les 
 
 <!-- p. 149 -->
 <!-- entete-page: ANNEXES 149 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Les indicateurs tirés de l’interrogation des usagers
 
@@ -2553,7 +2382,6 @@ Autre enseignement, on constate depuis 2014 une baisse du taux de satisfaction, 
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 13 : part des personnes satisfaites des soins médicaux offerts, selon le type de structure
 
@@ -2569,7 +2397,6 @@ Un autre indicateur parfois cité, mais difficile à décliner et à utiliser de
 
 <!-- p. 151 -->
 <!-- entete-page: ANNEXES 151 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il est encore plus difficile d’apprécier l’effet sur ces taux des facteurs liés à l’accès à l’offre de soins, d’autant que les différents facteurs se conjuguent. Les facteurs culturels, liés à la fois au revenu et au type de résidence, accroissent encore les effets différentiels sur le renoncement aux soins : « la peur du médecin, de l’hôpital, de l’examen ou du traitement retient de consulter 1,1 % des patients dont le niveau de vie est inférieur au premier quintile de niveau de vie. Cette proportion est quatre fois moindre parmi les 40 % de patients aux niveaux de vie les plus aisés », selon l’Insee.
 
@@ -2585,7 +2412,6 @@ L’évolution du nombre de consultations par an et par patient peut constituer 
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 14 : nombre annuel de consultations de médecins par habitant 1990-2020
 
@@ -2603,7 +2429,6 @@ D’autres indicateurs, comme la part de la population déclarant avoir des beso
 
 <!-- p. 153 -->
 <!-- entete-page: ANNEXES 153 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Belgique et 4,5 % en Grande Bretagne – mais 0,3 % en Allemagne) sont également plutôt rassurants (même s’ils s’expliquent sans doute plus par des facteurs relatifs à la prise en charge financière qu’à l’offre de soins).
 
@@ -2619,7 +2444,6 @@ Plusieurs indicateurs218 ont paru conjuguer deux qualités importantes, du point
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 1) L’APL
 
@@ -2637,7 +2461,6 @@ L’indicateur APL, exprimé en nombre de consultations accessibles par an et pa
 
 <!-- p. 155 -->
 <!-- entete-page: ANNEXES 155 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La carte suivante présente pour l’année 2022 la situation des médecins généralistes libéraux ou exerçant en centre de santé, de 65 ans et moins (source DREES) : on relève que le territoire national est parsemé de zones denses et de zones peu denses, les unes et les autres n’étant pas forcément très éloignées, rendant possible pour un médecin un exercice dans deux zones, distantes de moins d’une heure.
 
@@ -2649,7 +2472,6 @@ Ainsi, par exemple, en réalisant un zoom sur la Loire-Atlantique, on observe de
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APL de Nantes atteint 4,6, alors que Sainte-Pazanne, au Sud-Ouest, est à 2,3, cette commune étant située à 40 minutes du centre de Nantes. Vallons de l’Erdre, au Nord-Est du département, à 53 minutes de Nantes, a un APL MG de 2 seulement.
 
@@ -2663,7 +2485,6 @@ La valeur qui concentre le plus l’attention est l’APL pour les médecins gé
 
 <!-- p. 157 -->
 <!-- entete-page: ANNEXES 157 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 15 : part de la population concernée ou non par des difficultés d’accessibilité aux professionnels de santé selon le type de commune de résidence (en 2019)
 
@@ -2677,7 +2498,6 @@ Pour le premier indicateur, une analyse récente, réalisée sur l’ensemble de
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 16 : taux de patients sans médecin traitant en fonction de la densité de médecins généralistes libéraux
 
@@ -2691,7 +2511,6 @@ Pour les patients en ALD eux aussi, qui peuvent apparaître comme les plus dépe
 
 <!-- p. 159 -->
 <!-- entete-page: ANNEXES 159 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cnam a entrepris de rechercher une couverture exhaustive des patients en ALD par un médecin traitant. Une part au moins de l’effort consiste à convertir un patient vu en « file active » en patient inscrit auprès d’un médecin traitant. L’augmentation des forfaits versés pour l’inscription d’un patient ALD en PMT est un des leviers mobilisés, de même que la recherche systématique de possibilités « d’appariement » entre un patient et son médecin le plus fréquemment consulté. Le progrès est réel, mais il ne sera pas spectaculaire pour tous les patients qui même sans être jusque-là « PMT » étaient de facto suivis de manière régulière.
 
@@ -2705,7 +2524,6 @@ Selon une étude récente de la Drees222, 265 000 hospitalisations auraient pu �
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le risque d’hospitalisation évitable est en effet cinq fois et demi plus élevé pour les patients n’ayant pas consulté leur médecin traitant au cours des 12 mois précédents que pour ceux ayant consulté une ou deux fois leur médecin traitant. L’analyse des taux d’hospitalisation évitable par territoire contribue donc à mettre en évidence les territoires où le suivi des patients en ville est insuffisant et la prévention de l’hospitalisation défaillante.
 
@@ -2721,7 +2539,6 @@ Le stade CCMU 2 est constitué par les patients dont l’état est stable, mais 
 
 <!-- p. 161 -->
 <!-- entete-page: ANNEXES 161 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans ce deuxième sous-ensemble, la part potentielle de patients pouvant être pris en charge en ville est loin d’être majoritaire, elle serait au maximum de l’ordre de 20 %224. Une analyse approfondie récente, menée sur les données d’une enquête ancienne de la Drees de juin 2013 (30 000 patients adultes inclus), estime la fourchette de ces recours inadéquats entre 13,5 % et 27,4 %225. La probabilité de recours inadéquat est diminuée chez les patients les plus âgés et ceux habitant à plus de 10 km ; elle est par contre augmentée pour les patients sans assurance complémentaire, sous CMU, ou porteurs de symptômes depuis plusieurs jours. Il n’y a pas d’impact observé de la densité de l’offre médicale.
 
@@ -2733,7 +2550,6 @@ Les informations élémentaires sont contenues dans les résumés de passages au
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 4 : les aides ciblées attribuées aux professionnels de santé pour mieux organiser l’offre de soins de premier recours
 
@@ -2753,7 +2569,6 @@ On propose ici d’adopter une règle pragmatique et de considérer que ne const
 
 <!-- p. 163 -->
 <!-- entete-page: ANNEXES 163 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 On peut prendre l’exemple du financement de la PDSA : l’organisation d’une permanence des soins efficace est une question essentielle pour l’ensemble du système des soins de premier recours, il s’agit même d’une de ses missions primordiales. Mais son financement, qui allie de manière complexe et d’ailleurs variable selon les territoires, des forfaits pour les astreintes, la rémunération des interventions et celle de la régulation téléphonique ne fait pas apparaître d’aide repérable228, indépendante de charges évidentes.
 
@@ -2769,7 +2584,6 @@ Des mesures beaucoup plus significatives au plan financier ont été mises en pl
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour les différentes professions soutenues en zones sous-denses, les aides de l’assurance maladie sont ainsi le levier principal, au moins par leur montant global.  Elles prennent la forme de contrats, conclus entre le professionnel et la caisse locale (Cpam) pour une durée déterminée, renouvelable par tacite reconduction : de cinq ans pour ceux (plus avantageux) qui soutiennent une installation professionnelle et de trois ans pour ceux relatifs à un maintien d’activité dans des zones sous-denses (en zone d’intervention prioritaire231). En contrepartie d’un engagement du professionnel à exercer en zone sous-dense pendant toute la durée de son contrat, à avoir un certain niveau d’activité et à remplir certaines conditions techniques d’informatisation et de télétransmission des justificatifs, il perçoit une aide forfaitaire de l’assurance maladie.
 
@@ -2779,7 +2593,6 @@ Le montant de ces aides est variable selon les professions, allant de 50 000€ 
 
 <!-- p. 165 -->
 <!-- entete-page: ANNEXES 165 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette dynamique est variable selon les professions. Au 31 décembre 2020, sur les 10 800 médecins libéraux conventionnés exerçant en zone sous-dense, 4 600 environ bénéficiaient d’un contrat conventionnel, pour un montant total d’aides de 28,7 M€ intégrant les majorations des ARS233. La montée en charge de ces dispositifs est plus limitée chez les infirmiers, le nombre de contrats étant passé de 2 019 en 2016 à 2 678 en 2020, avec en parallèle une augmentation de l’aide moyenne perçue.
 
@@ -2809,7 +2622,6 @@ Quant aux aides démographiques des collectivités territoriales, elles sont dif
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 On arrive donc à une estimation de 91 M € que l’on peut arrondir à 100 M € à ce stade.
 
@@ -2829,7 +2641,6 @@ Les ARS ont un rôle particulier en amont pour la mise en place de ce soutien pu
 
 <!-- p. 167 -->
 <!-- entete-page: ANNEXES 167 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En complément des rémunérations majorées qui peuvent être accordées à chacun des professionnels de santé235, l’aide versée de manière globale s’élevait en moyenne à 60 680 € par structure, pour un montant total de 55,6 M€ en 2019. Les montants consacrés à ce double objectif ont progressé de manière sensible, au cours des années récentes. Cette dépense devrait encore progresser dans les années futures, dans la mesure où un objectif de croissance volontariste a été réaffirmé par le gouvernement, avec une cible de 4 000 MSP soutenus par l’ACI en 2027.
 
@@ -2845,7 +2656,6 @@ Les aides au fonctionnement des CPTS sont souvent assimilées à des aides à l�
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les aides à leur fonctionnement apportées par l’assurance maladie prennent la forme d’un forfait libre d’emploi, d’un montant qui varie entre 50 000 et 90 000 € par an, selon l’importance du territoire d’assiette de la communauté et l’étendue des missions. Au total, en 2022, le montant total versé aux CPTS atteignait un peu plus de 100 M € (ce montant devant également progresser, au fur et à mesure que le maillage territorial par les CPTS se poursuit et tend vers une couverture complète).
 
@@ -2865,7 +2675,6 @@ Enfin les dépenses nettes de recettes des collectivités territoriales, en dire
 
 <!-- p. 169 -->
 <!-- entete-page: ANNEXES 169 -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le total des trois composantes, en direction des structures d’exercice coordonné, serait donc de 530 M € par an.
 
@@ -2883,7 +2692,6 @@ Le montant des dépenses de subvention versée par la Cnam à l’association As
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Organisation territoriale des soins de premier recours - mai 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au total, les aides de la Cnam sous forme de mise à disposition d’emplois seraient de 200 M€ en 2022. Celles des collectivités territoriales peuvent être estimées à 20 M€ par an, celle des ARS à 30 M €, soit un total annuel de 250 M€.
 
@@ -2899,10 +2707,8 @@ Le tableau qui suit est destiné à présenter un ordre de grandeur des aides en
 
 Avec ces incertitudes, il est cependant possible d’esquisser la totalisation qui suit, pour 2022 (ou à défaut la dernière années connue).
 
-###### Tableau n° 14 : aides pour l’organisation des soins de premier recours (estimations de l’année pertinente)
-
 <!-- tableau id=p170-t533 pages=170 -->
-Tableau n° 14 :  aides pour l’organisation des soins de premier recours (estimations de l’année pertinente)
+- **Titre** : Tableau n° 14 :  aides pour l’organisation des soins de premier recours (estimations de l’année pertinente)
 
 | En M€ | Montant | Observations |
 | --- | --- | --- |
@@ -2910,8 +2716,8 @@ Tableau n° 14 :  aides pour l’organisation des soins de premier recours (esti
 | Exercice coordonné | 530 | Données 2022 |
 | Assistants médicaux | 425 | Estimation des effectifs 2024 |
 | Total | 1 055 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir données Cnam ou estimations)
+- **Source** : Cour des comptes (à partir données Cnam ou estimations)
+<!-- /tableau -->
 
 On en déduit un ordre de grandeur d’aides d’environ 1 Md€ par an.

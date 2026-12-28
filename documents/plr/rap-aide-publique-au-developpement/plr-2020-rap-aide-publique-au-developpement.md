@@ -176,10 +176,8 @@ Dans le même temps, sous l’impulsion du président de la République, notre a
 
 La France est aujourd’hui le quatrième bailleur mondial dans le domaine de la santé (900 M€ en 2018). L’engagement politique et financier de la France dans les fonds multilatéraux en faveur de la santé se poursuit à un niveau très élevé, avec des contributions cumulées de plus de 500 M€ par an. La France est le 2e contributeur historique au Fonds mondial, le 1er contributeur à Unitaid, et le 6e contributeur à GAVI, l’Alliance du vaccin. La France est le premier bailleur mondial dans le domaine de la biodiversité (1,4 Md€ d’engagements en 2018) et le quatrième bailleur en matière d’atténuation du changement climatique (1,1 Md€ d’engagements en 2018). En 2019, le Groupe AFD a octroyé plus de 6 Mds€ de financements à co-bénéfices climat et 2 Mds€ à des projets d’adaptation au changement climatique. La France a renforcé son soutien aux pays les moins avancés via ses contributions aux guichets concessionnels de la Banque mondiale et de la Banque africaine de développement. Cela s’est traduit par une augmentation de 36 % de l’APD allouée aux PMA sur la période 2014-2019 (de 1,9 Mds$ à 2,6 Mds€). La France a également mobilisé ses leviers d’action en faveur de la promotion de l’égalité femmes-hommes ainsi que de l’éducation. Elle est le troisième bailleur mondial en faveur de l’éducation (1,04 Md€ d’APD bilatérale en 2019). En 2019,  l’APD bilatérale de la France contribuant à l’égalité entre les femmes et les hommes s’est quant à elle élevée à 1,7  Mds€, soit 25 % de notre APD bilatérale.
 
-### FONDS DE SOLIDARITÉ POUR LE DÉVELOPPEMENT
-
 <!-- tableau id=p010-t667 pages=10 -->
-FONDS DE SOLIDARITÉ POUR LE DÉVELOPPEMENT
+- **Titre** : FONDS DE SOLIDARITÉ POUR LE DÉVELOPPEMENT
 
 |  | LFI 2020 › Recettes | Dépenses | Exécution 2020 › Recettes | Dépenses | LFI 2021 › Recettes | Dépenses |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -237,7 +235,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 7 001 600 822 | 3 396 206 901 | 1 446 |
 | Total Exécution | 6 523 663 060 | 3 380 203 170 | 1 507 |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -411,7 +409,7 @@ INDICATEUR 2.2 Capacité des banques multilatérales et de développement et des
 ### INDICATEUR 1.1 – Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p019-t302 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -428,7 +426,7 @@ Le calcul de l’indicateur intègre les dons et comptabilise l’élément de c
 ### INDICATEUR 1.2 – Part, dans le coût pour l'État des prêts mis en œuvre par l'AFD, des coûts des prêts à destination des priorités géographiques du CICID
 
 <!-- tableau id=p019-t527 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -463,7 +461,7 @@ Aussi le coût-État calculé pour une année donnée (à partir des montants de
 ### INDICATEUR 1.3 – Part des ressources subventionnées des banques multilatérales et de développement et des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID
 
 <!-- tableau id=p020-t286 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -481,7 +479,7 @@ L’indicateur « Climat » est ciblé sur la priorité thématique pour laque
 ### INDICATEUR 1.4 – Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID
 
 <!-- tableau id=p020-t514 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,7 +508,7 @@ En 2020, la part des ressources subventionnées des fonds multilatéraux consacr
 En revanche, les priorités géographiques de la France ont été largement prises en compte lors des négociations des reconstitutions de l’Association internationale de développement (AID) et  du Fonds africain de développement (FAD) en 2020, en particulier sur le soutien aux États fragiles de l’Afrique subsaharienne et principalement pour les pays africains les plus pauvres. Les premiers effets devraient intervenir à partir de 2021/2022.
 
 <!-- tableau id=p021-t304 pages=21 -->
-Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds ne sont que prévisionnels pour 2020)
+- **Titre** : Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds ne sont que prévisionnels pour 2020)
 
 | Institutions | Année | Pays les moins avancés (PMA) | Afrique subsaharienne (ASS) |
 | --- | --- | --- | --- |
@@ -546,7 +544,7 @@ Les priorités thématiques de la France ont été largement prises en compte lo
 <!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2020 -->
 
 <!-- tableau id=p022-t137 pages=22 -->
-Indicateur par institution
+- **Titre** : Indicateur par institution
 
 | Institution | Année | Cimat |
 | --- | --- | --- |
@@ -580,7 +578,7 @@ En 2020, cette cible a été atteinte et même dépassée, et ce malgré la réo
 ### INDICATEUR 2.1 – Effet de levier de l'activité de prêts de l'AFD
 
 <!-- tableau id=p022-t595 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -617,7 +615,7 @@ A partir de 2020, cet indicateur est modifié. Il mesure l'impact en APD des bon
 ### INDICATEUR 2.2 – Capacité des banques multilatérales et de développement et des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p023-t378 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,7 +637,7 @@ Les variations à la hausse ou la baisse de ces sous-indicateurs doivent être i
 ### INDICATEUR 2.3 – Frais de gestion
 
 <!-- tableau id=p023-t710 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -680,7 +678,7 @@ Depuis 2020, cet indicateur, initialement calculé sur les résultats de la Banq
 En 2020, le taux de satisfaction des projets jugés satisfaisants est de 56  %, résultat inférieur à la prévision de 73 % du fait de l'intégration du Fonds africain de développement dans le calcul de cet indicateur, d'une mise à jour des chiffres des années antérieures et d'un chiffre estimatif pour 2020 à cette date de l'année.
 
 <!-- tableau id=p024-t665 pages=24 -->
-Indicateur par institution
+- **Titre** : Indicateur par institution
 
 | Institution | Année | Part des projets évalués satisfaisants ou mieux |
 | --- | --- | --- |
@@ -712,10 +710,8 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p026-t262 pages=26 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -732,10 +728,8 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 | Total des AE consommées |  | 11 324 380 | 1 620 460 273 | 2 132 551 329 | 3 764 335 981 |  |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t494 pages=26 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -757,10 +751,8 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p027-t262 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -774,10 +766,8 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 | Total des AE consommées 7 518 832 812 615 898 0 |  |  |  |  |  | 820 134 730 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t454 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -794,10 +784,8 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 <!-- p. 28 -->
 <!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p028-t226 pages=28 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2019 | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Consommées* en 2020 | Crédits de paiement › Consommés* en 2019 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Consommés* en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -813,15 +801,13 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | -329 170 233 |  |  | \+50 636 938 |  |
 | Total* | 820 134 730 | 4 135 165 809 | 3 764 335 981 | 994 043 800 | 1 187 481 912 | 1 180 183 771 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p028-t587 pages=28 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -829,10 +815,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 109 172 344 |  | 64 048 386 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p028-t715 pages=28 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -843,10 +827,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 29 -->
 <!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 29 -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p029-t136 pages=29 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -854,10 +836,8 @@ DÉCRETS DE VIREMENT
 | Total |  |  |  |  |  | 16 166 787 |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p029-t264 pages=29 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -865,10 +845,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 410 638 290 |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p029-t392 pages=29 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -892,10 +870,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p030-t407 pages=30 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p030-t407 pages=30 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2019 | Chiffrage initial 2020 | Chiffrage actualisé 2020 |
 | --- | --- | --- | --- |
@@ -910,10 +887,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p031-t272 pages=31 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -929,15 +904,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total des crédits consommés |  | 0 | 3 764 335 981 | 3 764 335 981 | 0 | 1 180 183 771 | 1 180 183 771 |
 | Crédits ouverts - crédits consommés |  |  | \+370 829 828 | \+370 829 828 |  | \+7 298 141 | \+7 298 141 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
+- **Note** : La consommation d'autorisations d'engagement (AE) présentée ci-dessus est une consommation nette tenant compte des retraits d'autorisations d'engagement sur exercices antérieurs non recyclés pour 52 056 610,98 €. Ils concernent principalement la contribution versée en 2020 à l’International Finance Facility for Immunisation (IFFIm) pour 52,05 M€ et financée via le fonds de solidarité pour le développement depuis 2017.
 <!-- /tableau -->
 
-NB : La consommation d'autorisations d'engagement (AE) présentée ci-dessus est une consommation nette tenant compte des retraits d'autorisations d'engagement sur exercices antérieurs non recyclés pour 52 056 610,98 €. Ils concernent principalement la contribution versée en 2020 à l’International Finance Facility for Immunisation (IFFIm) pour 52,05 M€  et financée via le fonds de solidarité pour le développement depuis 2017.
-
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p031-t596 pages=31 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -957,10 +929,8 @@ Par ailleurs, un décret de transfert de 11,5 M€ en AE et 13,4 M€ en CP es
 
 Enfin, 16,2 M€ en AE ont été virées à destination des programmes 220 « Statistiques et études économiques » et 305 « Stratégie économique et fiscale » de la mission « Économie » afin d’assurer la soutenabilité des annulations de crédits intervenues par amendement parlementaire sur ces programmes dans le cadre de la troisième loi de finances rectificative pour 2020 (décret n° 2020-1224 du 5 octobre 2020 portant virement de crédits).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p032-t460 pages=32 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -975,10 +945,8 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 ### DÉPENSES PLURIANNUELLES
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p033-t245 pages=33 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -988,10 +956,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 370 829 828 | dont CP consommés en 2020 sur engagements 2020 (P4) | 396 995 259 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p033-t460 pages=33 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1091,10 +1057,8 @@ Nota : l’écart avec le montant indiqué ci-dessus (8 922 M€) s’explique
 
 ### ACTION
 
-### 01 – Aide économique et financière multilatérale
-
 <!-- tableau id=p036-t242 pages=36 -->
-01 – Aide économique et financière multilatérale
+- **Titre** : 01 – Aide économique et financière multilatérale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1102,10 +1066,8 @@ Nota : l’écart avec le montant indiqué ci-dessus (8 922 M€) s’explique
 | multilatérale |  | 2 606 728 200 | 2 606 728 200 |  | 694 786 568 | 694 786 568 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t373 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1122,10 +1084,8 @@ Nota : l’écart avec le montant indiqué ci-dessus (8 922 M€) s’explique
 
 ### 1 - Participation à des fonds du groupe de la Banque Mondiale
 
-#### Centre pour l’intégration en Méditerranée (CMI) :
-
 <!-- tableau id=p036-t609 pages=36 -->
-Centre pour l’intégration en Méditerranée (CMI) :
+- **Titre** : Centre pour l’intégration en Méditerranée (CMI) :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1142,10 +1102,8 @@ Pour la phase 4 (juillet 2018 – juin 2022), il a été décidé de ne pas allo
 <!-- p. 37 -->
 <!-- entete-page: PLR 2020 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
-#### Fonds fiduciaires de la Banque Mondiale en faveur des Territoires Palestiniens
-
 <!-- tableau id=p037-t133 pages=37 -->
-Fonds fiduciaires de la Banque Mondiale en faveur des Territoires Palestiniens
+- **Titre** : Fonds fiduciaires de la Banque Mondiale en faveur des Territoires Palestiniens
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1167,10 +1125,8 @@ Les contributions aux fonds sectoriels sont articulées autour de trois thémati
 
 Le FMI a établi neuf centres régionaux d'assistance technique, dont trois au Moyen-Orient (METAC) et six en Afrique (AFRITAC). Ils aident les États à renforcer leurs moyens humains et institutionnels pour concevoir et mettre en œuvre des politiques favorisant la croissance et le recul de la pauvreté. Ils organisent par ailleurs des formations à l'attention des fonctionnaires des pays membres par l'intermédiaire d'un réseau de sept programmes régionaux de formation.
 
-#### Middle East Regional Technical Assistance Center (METAC)
-
 <!-- tableau id=p037-t498 pages=37 -->
-Middle East Regional Technical Assistance Center (METAC)
+- **Titre** : Middle East Regional Technical Assistance Center (METAC)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1180,10 +1136,8 @@ Middle East Regional Technical Assistance Center (METAC)
 
 Créé à Beyrouth (Liban) en 2004, le METAC dessert quatorze pays du Moyen-Orient et d’Asie centrale (Afghanistan, Algérie, Djibouti, Égypte, Irak, Jordanie, Liban, Libye, Maroc, Soudan, Syrie, Territoires palestiniens (Cisjordanie et Gaza), Tunisie, Yémen). Après avoir contribué au financement de ce centre à hauteur de 1 M€ sur la période 2008-2010, puis 1,8 M€ sur 2011-2015, la France a engagé une contribution de 2 M€ au titre de la nouvelle phase (2016-2020) pour laquelle le champ géographique du METAC a été étendu à l’Algérie, au Maroc, à la Tunisie et à Djibouti. Le montant de 0,4 M€ de CP en 2020 correspond au versement de la dernière tranche de cet engagement.
 
-#### Africa Regional Technical Assistance Center (AFRITAC) Ouest et Centre
-
 <!-- tableau id=p037-t659 pages=37 -->
-Africa Regional Technical Assistance Center (AFRITAC) Ouest et Centre
+- **Titre** : Africa Regional Technical Assistance Center (AFRITAC) Ouest et Centre
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1202,10 +1156,8 @@ Dans le cadre de la Présidence française du G7 et des besoins identifiés avec
 
 Cette contribution complémentaire répond à la stratégie ministérielle 2019 pour l’appui à la mobilisation des ressources intérieures établit dans le cadre du plan d’investissement stratégique (PISD) pour la période 2020 - 2023 et couvrent les domaines qui sont alignés avec les secteurs d’interventions de ces deux centres d’assistance techniques : renforcement des capacités des administrations fiscales et douanières, aide à la gestion des dépenses et de la dette publique, appui à la réforme des administrations et des politiques fiscales.
 
-#### Fonds fiduciaire Lutte anti-blanchiment/Lutte anti-terrorisme (LAB/LAT)
-
 <!-- tableau id=p038-t261 pages=38 -->
-Fonds fiduciaire Lutte anti-blanchiment/Lutte anti-terrorisme (LAB/LAT)
+- **Titre** : Fonds fiduciaire Lutte anti-blanchiment/Lutte anti-terrorisme (LAB/LAT)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1217,10 +1169,8 @@ La France participe depuis 2008 au financement d’un fonds fiduciaire Topical T
 
 A la suite de l’annonce d’une troisième phase du fonds, la France a confirmé son engagement en 2019 pour un montant de 1M$ (soit environ 815 000 €), effectivement réalisé  en 2020 pour la période 2020-2025, avec un premier décaissement de 163 000€.
 
-#### Fonds EGPS sur les industries extractives (ITIE)
-
 <!-- tableau id=p038-t460 pages=38 -->
-Fonds EGPS sur les industries extractives (ITIE)
+- **Titre** : Fonds EGPS sur les industries extractives (ITIE)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1239,10 +1189,8 @@ Lors de la 8ème conférence mondiale des 17-19 juin 2019 organisée par l’ITI
 <!-- p. 39 -->
 <!-- entete-page: PLR 2020 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
-#### Fonds de lutte contre les juridictions non coopératives (JNC)
-
 <!-- tableau id=p039-t133 pages=39 -->
-Fonds de lutte contre les juridictions non coopératives (JNC)
+- **Titre** : Fonds de lutte contre les juridictions non coopératives (JNC)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1256,10 +1204,8 @@ A la suite de la conférence internationale tenue à Paris en 2018 sur la lutte 
 
 Des contributions pour des actions similaires à des organismes régionaux de type GAFI sont reportées à 2021 pour le reliquat de crédits en AE et CP.
 
-#### Initiative en faveur de la mobilisation des ressources intérieures – Action multilatérale
-
 <!-- tableau id=p039-t398 pages=39 -->
-Initiative en faveur de la mobilisation des ressources intérieures – Action multilatérale
+- **Titre** : Initiative en faveur de la mobilisation des ressources intérieures – Action multilatérale
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1306,10 +1252,8 @@ L’engagement de 2 M€ n’a pu être réalisé en 2020 et a été reporté e
 
 - ENVIRONNEMENT
 
-#### Fonds pour l’environnement mondial (FEM)
-
 <!-- tableau id=p040-t629 pages=40 -->
-Fonds pour l’environnement mondial (FEM)
+- **Titre** : Fonds pour l’environnement mondial (FEM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1326,10 +1270,8 @@ Les négociations pour la septième reconstitution du FEM pour la période 2019-
 
 #### Contributions pour la préservation des forêts tropicales
 
-#### Natural Capital Lab
-
 <!-- tableau id=p041-t237 pages=41 -->
-Natural Capital Lab
+- **Titre** : Natural Capital Lab
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1337,10 +1279,8 @@ Natural Capital Lab
 | Exécution | 24 000 000 | 8 000 000 |
 <!-- /tableau -->
 
-#### Contribution à un ou plusieurs fonds thématiques en appui à la lutte contre le changement climatique
-
 <!-- tableau id=p041-t306 pages=41 -->
-Contribution à un ou plusieurs fonds thématiques en appui à la lutte contre le changement climatique
+- **Titre** : Contribution à un ou plusieurs fonds thématiques en appui à la lutte contre le changement climatique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1354,10 +1294,8 @@ Dans le cadre de la présidence française du G7 en 2019 et à la suite d’impo
 
 - Une contribution apportée à l’ONG Conservation International de 12,5 M€ dans le cadre du projet « Nos Forêts Futures », destiné à la préservation des forêts tropicales.
 
-#### Fonds multilatéral pour le protocole de Montréal (FMPM)
-
 <!-- tableau id=p041-t581 pages=41 -->
-Fonds multilatéral pour le protocole de Montréal (FMPM)
+- **Titre** : Fonds multilatéral pour le protocole de Montréal (FMPM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1436,10 +1374,8 @@ Pour accroître la prévisibilité de son aide, la France a renouvelé son engag
 
 De plus, le ministère de l’Economie, des Finances et de la Relance (MEFR) a décidé d’apporter un concours financier de 20 000 € pour permettre aux représentants issus des pays en développement de participer au Groupe de travail III de la Commission des Nations unies pour le droit commercial international (CNUDCI) et promouvoir plus efficacement auprès de ces pays le projet de cour multilatérale permanente défendu par l’Union Européenne et ses États membres. Cette cour permettrait de régler les litiges d’investissement et répondrait aux critiques, toujours vives, suscitées par les mécanismes traditionnels d’arbitrage investisseur-État (ou « ISDS »).
 
-#### Initiative Affirmative Finance Action for Women in Africa (AFAWA)
-
 <!-- tableau id=p043-t748 pages=43 -->
-Initiative Affirmative Finance Action for Women in Africa (AFAWA)
+- **Titre** : Initiative Affirmative Finance Action for Women in Africa (AFAWA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1460,10 +1396,8 @@ La contribution de la France concourt au volet « garantie » de l’initiativ
 
 Suite à un retard dans les négociations, l’engagement de la France pour cette contribution a été reporté à 2021.
 
-#### Initiative G7 sur l’inclusion numérique financière des femmes
-
 <!-- tableau id=p044-t349 pages=44 -->
-Initiative G7 sur l’inclusion numérique financière des femmes
+- **Titre** : Initiative G7 sur l’inclusion numérique financière des femmes
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1500,10 +1434,8 @@ Les financements seront fléchés vers un programme déjà actif de ce centre de
 
 - SANTÉ
 
-#### L’ International Finance Facility for Immunisation (IFFIm)
-
 <!-- tableau id=p045-t550 pages=45 -->
-L’ International Finance Facility for Immunisation (IFFIm)
+- **Titre** : L’ International Finance Facility for Immunisation (IFFIm)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1526,10 +1458,8 @@ Un retrait des autorisations d’engagement (AE) a donc été réalisé pour 52,
 
 ### 3 - Bonifications des prêts à des institutions et fonds internationaux
 
-#### FMI - Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC)
-
 <!-- tableau id=p046-t303 pages=46 -->
-FMI - Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC)
+- **Titre** : FMI - Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRPC)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1545,10 +1475,8 @@ La consommation des crédits concernant les bonifications FRPC  s’élève en 
 
 Pour rappel, le prêt au FMI est réalisé en DTS et l’évolution du coût des bonifications est dépendante (i) des conditions de financement de l’AFD, (ii) de l’évolution du panier de devises constituant le DTS et (iii) du taux de change des devises formant le DTS par rapport à l’euro.
 
-#### Bonifications pour le prêt au Clean Technology Fund - Initiative de lutte contre le changement climatique
-
 <!-- tableau id=p046-t578 pages=46 -->
-Bonifications pour le prêt au Clean Technology Fund - Initiative de lutte contre le changement climatique
+- **Titre** : Bonifications pour le prêt au Clean Technology Fund - Initiative de lutte contre le changement climatique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1567,10 +1495,8 @@ Les CP 2020 correspondant à ces bonifications représentent 5,14 M€.
 <!-- p. 47 -->
 <!-- entete-page: PLR 2020 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 47 -->
 
-#### Bonifications pour le prêt au Fonds vert pour le climat
-
 <!-- tableau id=p047-t133 pages=47 -->
-Bonifications pour le prêt au Fonds vert pour le climat
+- **Titre** : Bonifications pour le prêt au Fonds vert pour le climat
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1582,10 +1508,8 @@ Pour la période 2015-2018, la France a décidé, en complément de sa contribut
 
 Dans le cadre de la reconstitution du Fonds vert pour le climat pour la période 2019-2022, la contribution française qui a doublé, comprend une partie don pour 1 238 M€ financé et un prêt très concessionnel de 310 M€, porté par l’AFD. L’État prend en charge le coût de la bonification du taux d’intérêt qui a été estimé à 120 M€ compte tenu des conditions de marché, dont 2 M€ pour la rémunération de l’AFD. Le coût réel des bonifications sera connu que lorsque l’AFD aura levé la totalité de la ressource en 2022.
 
-#### Bonifications pour le prêt au Fonds international de développement agricole (FIDA)
-
 <!-- tableau id=p047-t346 pages=47 -->
-Bonifications pour le prêt au Fonds international de développement agricole (FIDA)
+- **Titre** : Bonifications pour le prêt au Fonds international de développement agricole (FIDA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1616,10 +1540,8 @@ Les CP 2020 correspondant à ces bonifications ont été versés pour un montant
 
 ### 1 - Participation au groupe de la Banque mondiale
 
-#### Association internationale de développement (AID)
-
 <!-- tableau id=p047-t767 pages=47 -->
-Association internationale de développement (AID)
+- **Titre** : Association internationale de développement (AID)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1689,10 +1611,8 @@ En tenant compte de la couverture de change, du calendrier de paiement accélér
 
 ### 3 – Contributions aux fonds sectoriels
 
-#### Fonds international de développement agricole (FIDA)
-
 <!-- tableau id=p049-t640 pages=49 -->
-Fonds international de développement agricole (FIDA)
+- **Titre** : Fonds international de développement agricole (FIDA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1715,10 +1635,8 @@ Les dépenses de fonctionnement comptabilisées sur l'action 1 multilatérale du
 
 ### ACTION
 
-### 02 – Aide économique et financière bilatérale
-
 <!-- tableau id=p050-t367 pages=50 -->
-02 – Aide économique et financière bilatérale
+- **Titre** : 02 – Aide économique et financière bilatérale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1726,10 +1644,8 @@ Les dépenses de fonctionnement comptabilisées sur l'action 1 multilatérale du
 | bilatérale |  | 793 575 232 | 793 575 232 |  | 334 610 881 | 334 610 881 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t511 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1751,10 +1667,8 @@ Certaines actions bilatérales financées par le programme 110 sont mises en œu
 <!-- p. 51 -->
 <!-- entete-page: PLR 2020 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 51 -->
 
-#### Rémunération de l'Agence française de développement (AFD)
-
 <!-- tableau id=p051-t133 pages=51 -->
-Rémunération de l'Agence française de développement (AFD)
+- **Titre** : Rémunération de l'Agence française de développement (AFD)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1782,10 +1696,8 @@ La présente ligne couvre la rémunération de l’Agence française de dévelop
 
 La sous-exécution 2020 en crédits de paiement résulte principalement de moindres décaissements du Fonds d’expertise technique et d’échange d’expérience (FEXTE) porté depuis 2019 par le programme 110 et antérieurement par la part de la taxe sur les transactions financières affectées directement à l’AFD. La rémunération de l'AFD pour le FEXTE étant pour moitié liée aux décaissements, les délais de mis en œuvre se sont traduits par un report de la rémunération sur les prochaines années.
 
-#### Rémunération de la gestion des outils d’aide-projet
-
 <!-- tableau id=p051-t504 pages=51 -->
-Rémunération de la gestion des outils d’aide-projet
+- **Titre** : Rémunération de la gestion des outils d’aide-projet
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1814,10 +1726,8 @@ En 2020, les prêts du Trésor ont progressé de 12 % par rapport à l’année
 
 ### 2 – Recherche et innovation bilatérale - Évaluations
 
-#### Évaluation des opérations relevant de l'aide au développement
-
 <!-- tableau id=p052-t249 pages=52 -->
-Évaluation des opérations relevant de l'aide au développement
+- **Titre** : Évaluation des opérations relevant de l'aide au développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1874,10 +1784,8 @@ S’agissant de l’activité de prêt, cet objectif conduit à réserver les ou
 
 L’exécution totale 2020 s’élève à 600 M€ en AE et 191 M€ en CP. La sous-consommation en AE s’explique principalement par une hypothèse de hausse des taux retenue lors de la construction de la loi de finances initiale, qui ne s’est pas réalisée, ainsi que par une hypothèse de volume d’activité plus élevée lors de la loi de finances initiale, alors que le plan d’activité 2020 a été revu à la baisse du fait de la crise de la Covid-19. La consommation en CP, proche de la LFI 2020,  prend en compte le report de charge 2019 à hauteur de 11,8 M€ sur l’exercice 2020.
 
-#### Partenariat Finance Climat ( Climate Finance Partnership )
-
 <!-- tableau id=p053-t696 pages=53 -->
-Partenariat Finance Climat ( Climate Finance Partnership )
+- **Titre** : Partenariat Finance Climat ( Climate Finance Partnership )
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1890,10 +1798,8 @@ Le Climate Finance Partnership (CFP) est un projet de coopération entre des fon
 <!-- p. 54 -->
 <!-- entete-page: 54 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-#### Fonds français pour l’environnement mondial (FFEM)
-
 <!-- tableau id=p054-t247 pages=54 -->
-Fonds français pour l’environnement mondial (FFEM)
+- **Titre** : Fonds français pour l’environnement mondial (FFEM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1919,10 +1825,8 @@ La stratégie 2019-2022 du FFEM, adoptée par son comité de pilotage fin 2018, 
 
 La  FFEM a été reconstituée à hauteur de 120 M€ d'AE pour la période 2019-2022. La consommation des CP en 2020 s’élève à 17,5 M€, incluant les frais de fonctionnement du FFEM.
 
-### 2 - Aides budgétaires globales (ABG)
-
 <!-- tableau id=p054-t632 pages=54 -->
-2 - Aides budgétaires globales (ABG)
+- **Titre** : 2 - Aides budgétaires globales (ABG)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1939,10 +1843,8 @@ En 2020, les crédits dédiés aux ABG ont été consommés à hauteur de 80,7 
 
 ### 3 - Coopération technique et ingénierie
 
-#### Fonds d’étude et d’aide au secteur privé (FASEP)
-
 <!-- tableau id=p055-t237 pages=55 -->
-Fonds d’étude et d’aide au secteur privé (FASEP)
+- **Titre** : Fonds d’étude et d’aide au secteur privé (FASEP)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1954,10 +1856,8 @@ L’aide au renforcement des capacités des pays en développement passe notamme
 
 L’année 2020 a été marquée par un accroissement significatif de la demande de FASEP en raison d’une augmentation du volume dédié aux lignes de soutien aux PME et aux PMI au Maroc, en Tunisie et dans les Territoires palestiniens, et du nombre d’entreprises qui souhaiteront bénéficier d’une aide pour se positionner en amont de grands projets d’infrastructures dans un contexte de concurrence accrue par la crise sanitaire. Les CP d’une année ne sont que marginalement liés aux AE de l’année en cours, ils correspondent majoritairement à des paiements effectués sur des projets engagés les années antérieures. La consommation 2020 pour 17,3 M€, comme celle de 2019,  reste supérieure aux années précédentes, traduisant ainsi la hausse continue des engagements réalisés ces dernières années.
 
-#### Fonds d’expertise technique et d’échange d’expériences (FEXTE)
-
 <!-- tableau id=p055-t496 pages=55 -->
-Fonds d’expertise technique et d’échange d’expériences (FEXTE)
+- **Titre** : Fonds d’expertise technique et d’échange d’expériences (FEXTE)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1997,10 +1897,8 @@ Suite à la signature du nouveau contrat d’objectifs et de moyens (COM) liant 
 
 La mise en place de ce mécanisme de compensation a représenté un effort pour le programme 110 de 2  M€ en AE et 0,3 M€ en CP pour l’exercice 2020.
 
-#### Initiative en faveur de la mobilisation des ressources intérieures – AFD et Expertise France – Action bilatérale
-
 <!-- tableau id=p056-t562 pages=56 -->
-Initiative en faveur de la mobilisation des ressources intérieures – AFD et Expertise France – Action bilatérale
+- **Titre** : Initiative en faveur de la mobilisation des ressources intérieures – AFD et Expertise France – Action bilatérale
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2017,10 +1915,8 @@ La sous-consommation des crédits de paiement par rapport à la LFI 2020 s’exp
 
 Une enveloppe de 7 M€ a été engagée pour des projets concernant l’AFD dont 0,5 M€ concernant la rémunération. Les premiers décaissements interviendront à partir de 2021. Une enveloppe de 6,5 M€ a également été engagée pour les projets concernant Expertise France avec un premier décaissement de 1,5 M€.
 
-#### Programme de renforcement des capacités commerciales (PRCC)
-
 <!-- tableau id=p057-t211 pages=57 -->
-Programme de renforcement des capacités commerciales (PRCC)
+- **Titre** : Programme de renforcement des capacités commerciales (PRCC)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2040,10 +1936,8 @@ En 2020, trois versements ont été effectués au titre du PRCC 5 (deux versemen
 
 ### ACTION
 
-### 03 – Traitement de la dette des pays pauvres
-
 <!-- tableau id=p057-t629 pages=57 -->
-03 – Traitement de la dette des pays pauvres
+- **Titre** : 03 – Traitement de la dette des pays pauvres
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2054,10 +1948,8 @@ En 2020, trois versements ont été effectués au titre du PRCC 5 (deux versemen
 <!-- p. 58 -->
 <!-- entete-page: 58 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p058-t145 pages=58 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2072,10 +1964,8 @@ En 2020, trois versements ont été effectués au titre du PRCC 5 (deux versemen
 
 ### COMPENSATION DES ANNULATIONS DE LA DETTE BILATÉRALE
 
-#### Indemnisation de l’Agence française de développement (AFD) au titre du traitement de la dette (notamment Dakar I et II)
-
 <!-- tableau id=p058-t392 pages=58 -->
-Indemnisation de l’Agence française de développement (AFD) au titre du traitement de la dette (notamment Dakar I et II)
+- **Titre** : Indemnisation de l’Agence française de développement (AFD) au titre du traitement de la dette (notamment Dakar I et II)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2234,10 +2124,8 @@ Le projet de loi de programmation relatif au développement solidaire et à la l
 <!-- p. 66 -->
 <!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 BILAN STRATÉGIQUE PLR 2020 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p066-t168 pages=66 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2267,7 +2155,7 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 – Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID
 
 <!-- tableau id=p067-t286 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2318,7 +2206,7 @@ Périmètre : P209.
 ### INDICATEUR 1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
 <!-- tableau id=p068-t175 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2362,7 +2250,7 @@ Périmètre : contributions multilatérales sur le P209 (hors FED) et FSD.
 ### INDICATEUR 1.3 – Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p068-t588 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2517,7 +2405,7 @@ Pour précision méthodologique, la part des crédits multilatéraux dirigée ve
 ### INDICATEUR 2.1 – Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p073-t534 pages=73 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2546,7 +2434,7 @@ Cet indicateur est calculé en année N sur la base des décaissements de l'ann�
 ### INDICATEUR 2.2 – Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p074-t172 pages=74 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2574,7 +2462,7 @@ L'APD transitant par les collectivités territoriales françaises via la Facilit
 ### INDICATEUR 2.3 – Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
 <!-- tableau id=p074-t528 pages=74 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2654,7 +2542,7 @@ Dans le cadre de l’opérationnalisation du Plan d’investissement extérieur 
 ### INDICATEUR 3.1 – Part des versements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p076-t454 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2735,7 +2623,7 @@ Parmi les versements réalisés en 2020* dans le secteur de la santé, on peut n
 ### INDICATEUR 4.1 – Coût moyen de l'instruction d'un projet de l'AFD
 
 <!-- tableau id=p078-t630 pages=78 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2752,7 +2640,7 @@ Sous-indicateur 1. : « Coût moyen de l'instruction d'un projet de l'AFD » Sou
 ### INDICATEUR 4.2 – Part de la rémunération sur les projets gérés par l'AFD
 
 <!-- tableau id=p079-t163 pages=79 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2770,7 +2658,7 @@ Périmètre: P209 et taxes affectées
 ### INDICATEUR 4.3 – Frais de gestion
 
 <!-- tableau id=p079-t370 pages=79 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2828,10 +2716,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p081-t262 pages=81 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2852,10 +2738,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 | Total des AE consommées |  | 152 465 916 | 68 117 420 | 2 538 743 742 | 2 759 327 078 |  |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p081-t538 pages=81 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2881,10 +2765,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p082-t262 pages=82 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2902,10 +2784,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 | Total des AE consommées 155 884 222 9 605 795 2 983 241 101 |  |  |  |  |  | 3 148 731 117 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p082-t497 pages=82 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2926,10 +2806,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 <!-- p. 83 -->
 <!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 83 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p083-t225 pages=83 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2019 | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Consommées* en 2020 | Crédits de paiement › Consommés* en 2019 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Consommés* en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2949,13 +2827,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+36 850 749 |  |  | \+82 498 883 |  |
 | Total* | 3 148 731 117 | 2 866 435 013 | 2 759 327 078 | 1 998 314 589 | 2 208 724 989 | 2 200 019 400 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p083-t563 pages=83 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2019 | Autorisations d'engagement › Prévues en LFI pour 2020 | Autorisations d'engagement › Ouvertes en 2020 | Crédits de paiement › Ouverts en 2019 | Crédits de paiement › Prévus en LFI pour 2020 | Crédits de paiement › Ouverts en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2969,10 +2845,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p084-t263 pages=84 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2985,10 +2859,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 | Total |  | 2 268 546 |  | 2 268 546 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p084-t458 pages=84 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2996,10 +2868,8 @@ ARRÊTÉS DE REPORT DE FDC
 | Total |  | 2 650 118 |  | 2 650 118 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p084-t586 pages=84 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3007,10 +2877,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 50 000 |  | 1 340 219 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p084-t714 pages=84 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3021,10 +2889,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 85 -->
 <!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 85 -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p085-t136 pages=85 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3033,10 +2899,8 @@ DÉCRETS DE VIREMENT
 | Total |  | 20 344 585 |  | 21 434 710 | 3 228 978 |  | 3 228 978 |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p085-t277 pages=85 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3044,10 +2908,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  | 41 393 842 | 2 058 266 |  | 2 058 266 |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p085-t405 pages=85 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3061,10 +2923,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p086-t272 pages=86 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3084,13 +2944,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 152 465 916 | 2 606 861 162 | 2 759 327 078 | 152 465 916 | 2 047 553 483 | 2 200 019 400 |
 | Crédits ouverts - crédits consommés |  | \+3 695 763 | \+103 412 172 | \+107 107 935 | \+3 695 763 | \+5 009 827 | \+8 705 590 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p086-t598 pages=86 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3144,10 +3002,8 @@ Quatre fonds de concours ont été abondés sur le programme 209 pour un total d
 
 - 712 882,50 € en AE et CP au titre de la participation de la Commission européenne aux dépenses du centre de crise et de soutien (1-1-00638).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p087-t616 pages=87 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3164,10 +3020,9 @@ En complément des mouvements réglementaires détaillés précédemment, le pro
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p088-t207 pages=88 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p088-t207 pages=88 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2019 (1) | Réalisation 2019 (2) | LFI + LFR 2020 (3) | Transferts de gestion 2020 (4) | Réalisation 2020 (5) | Écart à LFI + LFR 2020 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3178,7 +3033,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | 0,00 | 1 522,61 | 1 446,00 | 0,00 | 1 506,69 | \+60,69 |
 <!-- /tableau -->
 
-<!-- tableau id=p088-t375 pages=88 unite="(en ETPT)" -->
+<!-- tableau id=p088-t375 pages=88 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2020 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2019 sur 2020 | dont impact du schéma d'emplois 2020 sur 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1101 – Titulaires et CDI en administration centrale | 0,00 | 0,00 | 0,00 | \+5,19 | \+6,26 | -1,07 |
@@ -3197,10 +3054,9 @@ Les corrections techniques correspondent au rétablissement nécessaire d’éca
 <!-- p. 89 -->
 <!-- entete-page: PLR 2020 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 89 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p089-t150 pages=89 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p089-t150 pages=89 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3215,10 +3071,8 @@ Les commentaires sur l’évolution des emplois et les hypothèses d’entrées 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
 <!-- tableau id=p089-t422 pages=89 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | ETP au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3232,10 +3086,8 @@ Il n’est pas possible de répartir les personnels relevant de la catégorie G3
 
 A titre indicatif, sur le périmètre ministériel, la consommation de la catégorie G3 s’élève à 1 777,4 ETPT (73 %) à l'étranger et à 671,5 ETPT (27 %) en administration centrale.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p089-t642 pages=89 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -3261,10 +3113,8 @@ Le recours aux apprentis permet notamment de mieux faire connaître les métiers
 
 En 2020, le ratio s’est établi à 2,26 % sur le périmètre ministériel. Après application du schéma d’emplois et malgré le transfert de 52 agents (principalement dans le cadre de la réintégration des effectifs et de la masse salariale de 3 établissements à autonomie financière au Brésil, au Costa Rica et en Norvège), les effectifs du ministère de l'Europe et des affaires étrangères baissent et le ratio augmente donc légèrement.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p090-t464 pages=90 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2019 | Prévision LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- |
@@ -3288,10 +3138,9 @@ La catégorie 23 "Prestations sociales et allocations diverses" intègre notamme
 <!-- p. 91 -->
 <!-- entete-page: PLR 2020 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 91 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p091-t141 pages=91 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p091-t141 pages=91 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -3335,10 +3184,8 @@ Enfin, la ligne « Autres variations des dépenses de personnel » regroupe les 
 <!-- p. 92 -->
 <!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p092-t136 pages=92 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3352,10 +3199,8 @@ Les coûts moyens globaux par catégories ventilés ci-dessus ne comprennent pas
 
 Pour la catégorie LOLF G5 (agents de droit local), le coût moyen d'entrée supérieur au coût moyen de sortie s'explique par le recrutement de profils expérimentés ainsi que par une politique de fidélisation et de montée en compétence des agents de droit local.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p092-t362 pages=92 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2020 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3383,10 +3228,8 @@ Le budget de l'action sociale relevant du programme 105, les dépenses (hors tit
 
 ### DÉPENSES PLURIANNUELLES
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p093-t234 pages=93 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -3396,10 +3239,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 103 412 172 | dont CP consommés en 2020 sur engagements 2020 (P4) | 1 642 952 329 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p093-t449 pages=93 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3426,10 +3267,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### ACTION
 
-### 02 – Coopération bilatérale
-
 <!-- tableau id=p094-t242 pages=94 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-02 – Coopération bilatérale
+- **Titre** : 02 – Coopération bilatérale
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3437,10 +3276,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 | + | Réalisation | 25 433 | 1 406 618 545 | 1 406 643 978 | 25 433 | 900 574 784 | 900 600 217 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p094-t387 pages=94 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3459,10 +3296,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 Dépenses de fonctionnement
 
-### Appui logistique aux projets de coopération
-
 <!-- tableau id=p094-t668 pages=94 -->
-Appui logistique aux projets de coopération
+- **Titre** : Appui logistique aux projets de coopération
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3505,10 +3340,8 @@ D’autres évaluations ont également été réalisées au cours de l’année 
 
 Transfert aux ménages
 
-### Bourses
-
 <!-- tableau id=p095-t693 pages=95 -->
-Bourses
+- **Titre** : Bourses
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3529,10 +3362,8 @@ Ces crédits sont versés à l’opérateur de mobilité Campus France pour la m
 
 Le nombre de bénéficiaires en 2020 est de 239 (dont 158 bourses de stage et 81 bourses d'étude), contre 694 en 2019 (dont 601 bourses de stage et 93 bourses d’étude), soit une baisse de 65 % par rapport à l’année 2019. Cette baisse s’explique par l’annulation de nombreux stages en raison de la crise sanitaire.
 
-### Échanges d'expertise
-
 <!-- tableau id=p096-t329 pages=96 -->
-Échanges d'expertise
+- **Titre** : Échanges d'expertise
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3550,10 +3381,8 @@ En 2020 ces crédits ont financé 81 missions et 88 invitations, soit 169 béné
 
 Transfert aux entreprises
 
-### Expertise France
-
 <!-- tableau id=p096-t674 pages=96 -->
-Expertise France
+- **Titre** : Expertise France
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3584,10 +3413,8 @@ Le mécanisme d'appui représentait 10 M€ d'autorisations d'engagements et 5,
 
 La commande dans le domaine de la santé a porté sur un projet d'appui aux organisations régionales et sous-régionales africaines (OOAS ; CEMAC ; Africa CDC) dans le cadre de la riposte à la pandémie Covid-19 avec, entre autres, une assistance technique en matière de surveillance épidémiologique et de communication institutionnelle.
 
-### Canal France International
-
 <!-- tableau id=p097-t641 pages=97 -->
-Canal France International
+- **Titre** : Canal France International
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3608,10 +3435,8 @@ CFI va initier la mise en place d’études de l’impact, sur le moyen et long 
 
 En 2020, CFI s’est adapté au contexte et a su répondre au besoin d’informations fiables sur la thématique du C ovid en aidant les médias à traiter ce sujet, ce qui a limité l’impact de la crise sanitaire sur ses activités.
 
-### Rémunération de l'AFD
-
 <!-- tableau id=p098-t479 pages=98 -->
-Rémunération de l'AFD
+- **Titre** : Rémunération de l'AFD
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3622,7 +3447,7 @@ Rémunération de l'AFD
 A la suite de la hausse des moyens alloués à l’AFD en 2019, le Ministère a anticipé des économies d’échelle sur les frais de gestion de l’Agence et a souhaité une évolution de leur calcul. Des nouvelles modalités de rémunération ont ainsi été arrêtées entre le MEAE et l’Agence.
 
 <!-- tableau id=p098-t642 pages=98 -->
-Ces modalités ont fait l’objet de deux avenants à la convention cadre en 2019 et 2020 en attente de la finalisation de la nouvelle convention cadre.
+- **Titre** : Ces modalités ont fait l’objet de deux avenants à la convention cadre en 2019 et 2020 en attente de la finalisation de la nouvelle convention cadre.
 
 | Indice de production (en M€) | < 400 | Barème de rémunération | Barème de rémunération › 400 - 800 | Barème de rémunération › > 800 |
 | --- | --- | --- | --- | --- |
@@ -3643,10 +3468,8 @@ Ce montant s’est avéré moins important que prévu initialement en raison de 
 
 Transfert aux collectivités territoriales
 
-### Coopération décentralisée
-
 <!-- tableau id=p099-t255 pages=99 -->
-Coopération décentralisée
+- **Titre** : Coopération décentralisée
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3689,10 +3512,8 @@ NB: ces données correspondent aux cofinancements dans le cadre des appels à pr
 
 Transferts aux autres collectivités
 
-### Dotations pour opération aux établissements à autonomie financière
-
 <!-- tableau id=p100-t333 pages=100 -->
-Dotations pour opération aux établissements à autonomie financière
+- **Titre** : Dotations pour opération aux établissements à autonomie financière
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3708,10 +3529,8 @@ Les dotations pour opérations, allouées aux EAF, permettent la mise en œuvre 
 
 - 10 000 € en appui à la formation linguistique des fonctionnaires par le poste de Khartoum.
 
-### Autres crédits d'intervention des directions et des postes
-
 <!-- tableau id=p100-t538 pages=100 -->
-Autres crédits d'intervention des directions et des postes
+- **Titre** : Autres crédits d'intervention des directions et des postes
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3740,10 +3559,8 @@ D’autre part, la crise sanitaire s’est traduite par la nécessité de verser
 
 - un versement complémentaire de 2 M€ à l’Institut Pasteur afin d’appuyer ses actions en Afrique en réponse à la crise du Covid-19.
 
-### Aide projet (don projet et don ONG de l'AFD)
-
 <!-- tableau id=p101-t281 pages=101 -->
-Aide projet (don projet et don ONG de l'AFD)
+- **Titre** : Aide projet (don projet et don ONG de l'AFD)
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3762,7 +3579,7 @@ Le niveau de consommation sur le don projet, sensiblement supérieur aux crédit
 L’enveloppe d’aide projet a enfin été destinataire d’un rétablissement de crédits à hauteur de 2,95  M€. Initialement attendu fin 2019, le report du remboursement de la Banque africaine de développement avait entraîné une baisse de 2,9 M€ en AE/CP du montant versé à l’Agence au titre du Don ONG et a été régularisé en 2020.
 
 <!-- tableau id=p101-t630 pages=101 -->
-Répartition de la consommation du don-projet en 2020 (crédits du programme 209 & FSD inclus) :
+- **Titre** : Répartition de la consommation du don-projet en 2020 (crédits du programme 209 & FSD inclus) :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -3791,14 +3608,14 @@ Ventilation par zones géographiques des consommations d'AE et de CP des dons-pr
 | Trois Océans[2] | 111 788 540 | 12,99 % | 21 811 828 | 4,81 % |
 | Multi-pays étrangers | 63 639 738 | 7,39 % | 26 826 235 | 5,91 % |
 | Total | 860 792 456 | 100,00 % | 453 630 274 | 100,00 % |
-<!-- /tableau -->
 
-Source : AFD (2020)
+- **Source** : AFD (2020)
+<!-- /tableau -->
 
 En 2020, les octrois et les versements de crédits du programme 209 relatifs à l’activité en dons-projets de l’AFD ont bénéficié au total à 69 pays (hors projets multi-pays). Les dix premiers bénéficiaires sont présentés dans le tableau ci-dessous. Conformément aux priorités géographiques de la politique française de développement, neuf des dix premiers pays bénéficiaires[3] font partie des pays prioritaires de la politique française de développement (liste établie par le CICID du 8 février 2018).
 
 <!-- tableau id=p102-t474 pages=102 -->
-Dix premiers pays bénéficiaires d'AE et de CP de l'AFD sur dons-projets 2020 :
+- **Titre** : Dix premiers pays bénéficiaires d'AE et de CP de l'AFD sur dons-projets 2020 :
 
 | 10 premiers pays en termes d’octrois | AE | 10 premiers pays en termes de décaissements | CP |
 | --- | --- | --- | --- |
@@ -3812,9 +3629,9 @@ Dix premiers pays bénéficiaires d'AE et de CP de l'AFD sur dons-projets 2020 
 | › NIGER | 27 M€ | MAURITANIE | 16 M€ |
 | › SÉNÉGAL | 27 M€ | GUINEE | 15 M€ |
 | › MADAGASCAR | 26 M€ | SENEGAL | 14 M€ |
-<!-- /tableau -->
 
-Source : AFD (2020)
+- **Source** : AFD (2020)
+<!-- /tableau -->
 
 Sur le plan sectoriel (tableau ci-dessous), ces crédits ont permis à l’Agence d’engager de nombreux projets en cohérence avec les priorités de la politique française de développement (traitement des crises et fragilités ; éducation et formation professionnelle ; climat et biodiversité ; égalité femmes-hommes ; santé)[4].
 
@@ -3828,7 +3645,7 @@ L’AFD a également pu financer des projets de promotion de l’égalité femme
 La disponibilité de ressources en subvention additionnelles a également permis de renforcer les financements de projets à fort impact environnemental, notamment en lien avec la protection de la biodiversité (financement d’un appui au développement d’entreprises communautaires pro-nature en Afrique Australe avec l’ONG américaine Conservation International par exemple.) et l'adaptation au changement climatique (financement de l’Energy transition partnership avec l’UNOPS).
 
 <!-- tableau id=p103-t299 pages=103 -->
-Ventilation sectorielle des consommations d'AE et de CP de l'AFD sur dons-projets 2020 :
+- **Titre** : Ventilation sectorielle des consommations d'AE et de CP de l'AFD sur dons-projets 2020 :
 
 | Secteurs CICID | AE | Part des AE | CP | Part des CP |
 | --- | --- | --- | --- | --- |
@@ -3846,9 +3663,9 @@ Ventilation sectorielle des consommations d'AE et de CP de l'AFD sur dons-projet
 | Transport | 17 501 150 | 2,03 % | 2 836 366 | 0,63 % |
 | Energie | 7 238 034 | 0,84 % | 7 549 974 | 1,66 % |
 | Crises et fragilités | 3 350 000 | 0,39 % | 2 427 825 | 0,54 % |
-<!-- /tableau -->
 
-Source : AFD – BDD (2020)
+- **Source** : AFD – BDD (2020)
+<!-- /tableau -->
 
 #### 2/ Les dons aux Organisations de la société civile (OSC) via le dispositif Initiative-OSC.
 
@@ -3863,10 +3680,8 @@ Près de 82 % des financements octroyés en 2020 ont bénéficié à des interv
 <!-- p. 104 -->
 <!-- entete-page: 104 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### Projets en matière de sécurité
-
 <!-- tableau id=p104-t147 pages=104 -->
-Projets en matière de sécurité
+- **Titre** : Projets en matière de sécurité
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3884,10 +3699,8 @@ Ces crédits ont également permis la poursuite de deux autres projets : d'une p
 
 Dans le domaine de la protection civile, outre les projets au profit de huit États partenaires et la prolongation du projet de protection civile en Afrique de l’ouest (PCAO), l’année 2020 a été marquée par un abondement de 2 500 000 € pour aider dans la lutte contre la pandémie liée à la Covid-19. Ces crédits ont été utilisés pour soutenir les politiques de prévention et de lutte contre la crise sanitaire mises en place par les États partenaires, en Afrique et au Liban, sous forme d’aide logistique directe (équipements de protection individuelle, respirateurs, postes médicaux avancés, etc.). Pour partie (1 M€), ces crédits ont également été consacrés au projet transverse de Protection Civile en Afrique de l’Ouest (phase 2) qui a pour objet de renforcer la protection des populations, des biens et de l’environnement dans neuf pays d’Afrique de l’Ouest par l’amélioration de la formation de base et continue des sapeurs-pompiers.
 
-### Fonds de solidarité pour les projets innovants (FSPI)
-
 <!-- tableau id=p104-t590 pages=104 -->
-Fonds de solidarité pour les projets innovants (FSPI)
+- **Titre** : Fonds de solidarité pour les projets innovants (FSPI)
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3937,10 +3750,8 @@ Voici, à titre illustratif, quelques exemples de projets FSPI :
 <!-- p. 106 -->
 <!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### Contrats de désendettement et de développement (C2D)
-
 <!-- tableau id=p106-t161 pages=106 -->
-Contrats de désendettement et de développement (C2D)
+- **Titre** : Contrats de désendettement et de développement (C2D)
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3970,10 +3781,8 @@ En 2020, les 4 pays bénéficiaires d’un C2D actif (Cameroun, Côte d’Ivoire
 *Montant payé en février 2020 par les autorités Congolaises au titre de l’apurement de leur stock d’arriérés. Ne donne pas lieu à une programmation de crédits sur P209.
 <!-- /tableau -->
 
-### Aide budgétaire post-conflit et sortie de crise
-
 <!-- tableau id=p106-t737 pages=106 -->
-Aide budgétaire post-conflit et sortie de crise
+- **Titre** : Aide budgétaire post-conflit et sortie de crise
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -3990,10 +3799,8 @@ Cette enveloppe se décompose en deux objets dont la programmation est réalisé
 
 - 5 M€ au « Fonds de soutien aux victimes de violences ethniques et religieuses au Moyen Orient » mis en œuvre par le Centre de crise et de soutien du MEAE (CDCS), dont le détail de la consommation est présenté dans la partie relative au Fonds d'urgence humanitaire ci-dessous et qui explique l’écart par rapport aux crédits en LFI.
 
-### Fonds d'urgence humanitaire (FUH)
-
 <!-- tableau id=p107-t251 pages=107 -->
-Fonds d'urgence humanitaire (FUH)
+- **Titre** : Fonds d'urgence humanitaire (FUH)
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4063,10 +3870,8 @@ Lors de la CNH, l’engagement du CDCS en faveur de l’espace humanitaire a ét
 
 Le CDCS a également piloté un important dialogue entre les services de l’État, les banques et les ONG, afin de faciliter l’accès bancaire des ONG dans les zones sensibles. Ce travail a déjà abouti à la production de deux guides à destination des ONG sur la lutte contre le financement du terrorisme et les dérogations aux régimes de sanction.
 
-### Aide alimentaire
-
 <!-- tableau id=p109-t263 pages=109 -->
-Aide alimentaire
+- **Titre** : Aide alimentaire
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4103,10 +3908,8 @@ Sur la zone Amériques et Caraïbes (2,1 M€), le Venezuela a bénéficié d�
 
 Enfin, parmi les organisations récipiendaires de l’assistance alimentaire française, le premier opérateur partenaire reste le PAM, avec 27,16 M€ en 2020. Viennent ensuite les autres organisations internationales, à hauteur de 27 % (FAO : 4,61 M€; CICR : 4,45 M€ ; UNRWA: 3 M€ ; UNICEF: 1,62 M€ ; ONU Femmes : 150 164 €), puis les ONG, à hauteur de 17 % (8,8 M€) et la coopération bilatérale avec Haïti, pour 2 % (0,8 M€).
 
-### Volontariat
-
 <!-- tableau id=p110-t577 pages=110 -->
-Volontariat
+- **Titre** : Volontariat
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4139,10 +3942,8 @@ La plate-forme France Volontaires, créée en 2010, regroupe les pouvoirs public
 
 Par ailleurs, le MEAE aide l'Agence du service civique, opérateur du ministère en charge de la Jeunesse, à promouvoir et développer les missions de service civique à l’étranger. Le rôle concret du ministère est cependant limité à l’instruction des demandes de missions, en collaboration avec France Volontaires, ainsi qu’à la communication des informations sécuritaires adéquates. Plus de 2 500 missions ont été pourvues dans 110 pays en 2019 : le service civique à l’international représente seulement 2 % du nombre total de missions de service civique.
 
-### Fonds Pacifique
-
 <!-- tableau id=p111-t539 pages=111 -->
-Fonds Pacifique
+- **Titre** : Fonds Pacifique
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4196,10 +3997,8 @@ Les projets sélectionnés se sont répartis entre les trois dominantes principa
 
 ### ACTION
 
-### 05 – Coopération multilatérale
-
 <!-- tableau id=p113-t175 pages=113 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-05 – Coopération multilatérale
+- **Titre** : 05 – Coopération multilatérale
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4207,10 +4006,8 @@ Les projets sélectionnés se sont répartis entre les trois dominantes principa
 | + | Réalisation |  | 356 024 423 | 356 024 423 |  | 302 775 025 | 302 775 025 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p113-t320 pages=113 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4223,10 +4020,8 @@ Les projets sélectionnés se sont répartis entre les trois dominantes principa
 
 Dépenses de fonctionnement
 
-### Loyer de la maison de la Francophonie
-
 <!-- tableau id=p113-t517 pages=113 -->
-Loyer de la maison de la Francophonie
+- **Titre** : Loyer de la maison de la Francophonie
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4247,10 +4042,8 @@ La conclusion de ce bail pour une durée de dix ans s’est traduit par la conso
 
 Dépenses d'intervention
 
-### Contributions volontaires aux Nations Unies
-
 <!-- tableau id=p114-t215 pages=114 -->
-Contributions volontaires aux Nations Unies
+- **Titre** : Contributions volontaires aux Nations Unies
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4284,7 +4077,7 @@ La France a également poursuivi sa politique d’attractivité, incarnée budg�
 Ci-dessous la liste exhaustive des contributions classées par agences :
 
 <!-- tableau id=p115-t286 pages=115 -->
-Contributions volontaires aux Nations Unies (CVNU) exécution 2020
+- **Titre** : Contributions volontaires aux Nations Unies (CVNU) exécution 2020
 
 | Agences | Montant en € en AE = CP | Poids CVNU | dont engagements fléchés |
 | --- | --- | --- | --- |
@@ -4319,10 +4112,8 @@ Contributions volontaires aux Nations Unies (CVNU) exécution 2020
 | Total | 146 353 032 | 100 % | 87 187 555 |
 <!-- /tableau -->
 
-### Autres contributions volontaires
-
 <!-- tableau id=p115-t748 pages=115 -->
-Autres contributions volontaires
+- **Titre** : Autres contributions volontaires
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4557,10 +4348,8 @@ Les gestionnaires du fonds ont commandé un rapport de capitalisation de Bêkou,
 
 En 2020, une nouvelle extension du fonds a été demandée et accordée jusqu’en décembre 2021 afin d’assurer la continuité opérationnelle des activités en RCA jusqu’à la mise en marche effective du nouvel instrument de financement de l’action extérieure de l’UE, l’Instrument de voisinage, de développement et de coopération internationale (NDICI).
 
-### Francophonie
-
 <!-- tableau id=p122-t657 pages=122 -->
-Francophonie
+- **Titre** : Francophonie
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4608,10 +4397,8 @@ Le ministère a également poursuivi son appui à l’Association internationale
 | Total des contributions | 45 657 025 | 100 % |
 <!-- /tableau -->
 
-### Jeunes Experts Associés - Fonds fiduciaires
-
 <!-- tableau id=p124-t324 pages=124 -->
-Jeunes Experts Associés - Fonds fiduciaires
+- **Titre** : Jeunes Experts Associés - Fonds fiduciaires
 
 |  | LFI 2020 | Consommation 2020 (données Chorus) | Consommation 2020 (corrigée) |
 | --- | --- | --- | --- |
@@ -4638,10 +4425,8 @@ Dans l’ensemble de ces institutions clés, au regard de ses priorités, le MEA
 
 ### ACTION
 
-### 07 – Coopération communautaire
-
 <!-- tableau id=p125-t400 pages=125 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-07 – Coopération communautaire
+- **Titre** : 07 – Coopération communautaire
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4649,10 +4434,8 @@ Dans l’ensemble de ces institutions clés, au regard de ses priorités, le MEA
 | + | Réalisation |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p125-t531 pages=125 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4691,10 +4474,8 @@ Les conséquences pour le P209 sont importantes. A compter de 2021, le NDICI est
 
 ### ACTION
 
-### 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
-
 <!-- tableau id=p127-t190 pages=127 -->
-08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
+- **Titre** : 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4702,10 +4483,8 @@ Les conséquences pour le P209 sont importantes. A compter de 2021, le NDICI est
 | concourant au programme "Solidarité à l'égard des pays en développement" | 152 219 620 | 388 143 | 152 607 762 | 152 219 620 | 373 623 | 152 593 242 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p127-t350 pages=127 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4720,10 +4499,8 @@ Les conséquences pour le P209 sont importantes. A compter de 2021, le NDICI est
 
 ### ACTION
 
-### 09 – Actions de co-développement
-
 <!-- tableau id=p127-t578 pages=127 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-09 – Actions de co-développement
+- **Titre** : 09 – Actions de co-développement
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4736,10 +4513,8 @@ Les crédits mentionnés sur cette ligne correspondent à des erreurs d’imputa
 <!-- p. 128 -->
 <!-- entete-page: 128 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p128-t145 pages=128 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4760,10 +4535,8 @@ Les crédits mentionnés sur cette ligne correspondent à des erreurs d’imputa
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p129-t234 pages=129-130 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -225,7 +225,7 @@ En outre, la contribution fiscale de chaque type de boisson alcoolique ne reflè
 <!-- entete-page: — 9 — -->
 
 <!-- tableau id=p009-t110 pages=9 -->
-particulièrement régressive, les ménages aisés achetant relativement plus de vin et des produits de meilleure qualité, moins taxés.
+- **Titre** : particulièrement régressive, les ménages aisés achetant relativement plus de vin et des produits de meilleure qualité, moins taxés.
 
 |  |
 | --- |

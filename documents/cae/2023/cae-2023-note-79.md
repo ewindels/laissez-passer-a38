@@ -51,7 +51,6 @@ effets d’évitement, les mécanismes de partage de la valeur ajoutée devraien
 
 <!-- p. 2 -->
 <!-- entete-page: 2 Que faut-il attendre des mécanismes de partage de la valeur ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 79 -->
 
 # Pourquoi s’intéresser aux mécanismes de partage de la valeur ?
 
@@ -136,7 +135,6 @@ Les auteurs remercient l’équipe permanente du CAE pour le suivi de cette Note
 
 <!-- p. 3 -->
 <!-- entete-page: Juillet 2023 3 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 En parallèle de ces tendances macroéconomiques de long terme, les poussées inflationnistes ressenties dès la fin 2021 et exacerbées par le déclenchement de la guerre en Ukraine en février 2022 ont remis sur le devant de la scène le sujet du partage de la valeur ajoutée. Cela s’est traduit, entre autres, par des discussions autour de l’augmentation des taux de marge des entreprises en période inflationniste (« greedfla-tion ») et de la taxation des superprofits des géants pétro-liers ; puis par la mise en place de mesures d’urgence pour la protection du pouvoir d’achat en août 2022 favorisant, entre autres, le versement de primes salariales.
 
@@ -160,7 +158,6 @@ En 2021, 6,9 milliards d’euros ont été versés au titre de la participation
 
 <!-- p. 4 -->
 <!-- entete-page: 4 Que faut-il attendre des mécanismes de partage de la valeur ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 79 -->
 
 ## Encadré 1 : Les mécanismes de partage des profits en France
 
@@ -200,7 +197,6 @@ La prime de partage de la VA est déductible du bénéfice imposable à l’IS e
 
 <!-- p. 5 -->
 <!-- entete-page: Juillet 2023 5 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 priori assis sur les performances des entreprises (Figure 3). Lorsqu’on décompose l’évolution de la valeur ajoutée, on voit que les dispositifs de partage sont non seulement modestes, et jouent un rôle quasi nul dans l’absorption des chocs sur la valeur ajoutée au niveau agrégé : ce sont les revenus du capi-tal qui absorbent la plus grande partie des chocs négatifs, tandis que les chocs positifs sont répartis à peu près égale-ment entre hausses des salaires (hors dispositifs de partage) et hausses des revenus du capital.
 
@@ -298,7 +294,6 @@ a. Fraction des salariés recevant de l’intéressement b. Part de de l’inté
 
 <!-- p. 6 -->
 <!-- entete-page: 6 Que faut-il attendre des mécanismes de partage de la valeur ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 79 -->
 
 Constat 2. Parce qu’ils sont plus présents dans les entreprises les plus grandes et les plus rentables, la redistribution de la VA via ces dispositifs est hétérogène entre entreprises. Ils profitent plus aux salariés du haut de l’échelle des salaires.
 
@@ -324,7 +319,6 @@ En l’absence d’effet négatif sur les salaires, il est logique que la partic
 
 <!-- p. 7 -->
 <!-- entete-page: Juillet 2023 7 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 #### Figure 5. Distribution de l’emploi
 
@@ -348,9 +342,9 @@ En l’absence d’effet négatif sur les salaires, il est logique que la partic
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | 60 | 70 | 80 | 90 100 110 120 nombre de salariés | 130 | 140 | 150 |
-<!-- /tableau -->
 
-Sources : Nimier-David E., Sraer D. et Thesmar D. (2023) : « Les effets de la participation obligatoire, les enseignement de la réforme de 1990 », CAE, Focus n°100, juillet.
+- **Source** : Nimier-David E., Sraer D. et Thesmar D. (2023) : « Les effets de la participation obligatoire, les enseignement de la réforme de 1990 », CAE, Focus n°100, juillet.
+<!-- /tableau -->
 
 Cette hausse est cofinancée par l’État, qui subit une légère baisse de la part de l’impôt sur les sociétés dans la valeur ajoutée, et par les actionnaires, dont la part des profits dans la valeur ajoutée baisse significativement.
 
@@ -378,9 +372,9 @@ L’exploitation des données employeurs-employés DADS per-met d’explorer l�
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 1985 | 1987 traité | 1989 1991 1993 contrôle (>100) | 1995 1997 contrôle (<50) |
-<!-- /tableau -->
 
-Sources : Nimier-David E., Sraer D. et Thesmar D. (2023) : « Les effets de la participation obligatoire, les enseignement de la réforme de 1990 », CAE, Focus n°100, juillet.
+- **Source** : Nimier-David E., Sraer D. et Thesmar D. (2023) : « Les effets de la participation obligatoire, les enseignement de la réforme de 1990 », CAE, Focus n°100, juillet.
+<!-- /tableau -->
 
 Au-delà de ses effets redistributifs, la participation peut affec-ter les entreprises de deux manières : (1) en fournissant des incitations plus fortes aux salariés, elle peut encourager une hausse de la productivité ; (2) dans la mesure où le rendement espéré des fonds propres de l’entreprise est supérieur aux 5 % inscrits dans la formule, la participation peut décourager l’in-vestissement. L’analyse de la réforme de 1990 montre cepen-dant que ces deux effets sont négligeables : la mise en place de la participation obligatoire ne diminue pas l’investissement mais n’augmente pas non plus la productivité.
 
@@ -388,7 +382,6 @@ Constat 3. La participation obligatoire ne se substitue pas aux salaires, ne ré
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Que faut-il attendre des mécanismes de partage de la valeur ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 79 -->
 
 # Les effets des adoptions volontaires de dispositifs de partage de la valeur
 
@@ -412,7 +405,6 @@ L’adoption volontaire de dispositifs de partage ne semble pas non plus affecte
 
 <!-- p. 9 -->
 <!-- entete-page: Juillet 2023 9 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 #### Figure 7. Adoption volontaire de dispositifs de participation dans les entreprises de moins
 
@@ -502,7 +494,6 @@ S’ils n’affectent pas les performances de l’entreprise et les comportement
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Que faut-il attendre des mécanismes de partage de la valeur ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 79 -->
 
 coût budgétaire total par euro de valeur ajoutée transférée effectivement dépend donc de ce taux mécanique, mais éga-lement du niveau de substitution avec les salaires induit par le dispositif. En effet, une plus forte substitution implique que l’État devra faire plus de concessions fiscales pour transférer effectivement un euro des profits vers les salariés.
 
@@ -534,7 +525,6 @@ Ce dispositif unique devrait idéalement être assis sur une for-mule simple, tr
 
 <!-- p. 11 -->
 <!-- entete-page: Juillet 2023 11 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 La formule de participation définit les surprofits comme tous les profits réalisés au-delà de 5 % des fonds propres. Ce ren-dement espéré des fonds propres peut convenir pour les plus grandes entreprises. En revanche, pour les PME pour les-quelles le risque porté par les actionnaires est moins diver-sifié, il peut être trop faible. La formule de la participation obligatoire pourrait donc être retenue pour toutes les entre-prises, mais en modulant le rendement des fonds propres utilisé dans la formule en fonction de la taille de l’entreprise. Afin d’éviter des effets de seuil, le taux utilisé pourrait baisser graduellement avec la taille de l’entreprise.
 

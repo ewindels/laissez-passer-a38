@@ -68,7 +68,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: Partie I - Formation professionnelle et emploi -->
-<!-- pied-page: - 3 - -->
 
 <!-- sommaire -->
     - 1. État des lieux et obligation de légiférer — p. 91
@@ -133,7 +132,6 @@ Si depuis l’institution du système de formation professionnelle continue le t
 -en fonction de la taille de l’entreprises - plus l’entreprise est grande, plus les salariés accèdent à la formation continue : dans le secteur privé 53 % des salariés bénéficient de la formation dans les entreprises de plus de 1 000 salariés, mais seulement 29 % dans les entreprises de moins de 10 salariés ; - en fonction des catégories socioprofessionnelles - les ingénieurs et les cadres ont un taux d’accès à la formation de 56,5 % contre seulement 32,4 % pour les ouvriers, soit de l’ordre de deux fois plus de chances d’être formés. Alors que le taux d’accès à la formation des ingénieurs dans les entreprises de 500 salariés et plus dépasse les 67% il n’est que de 12,2% pour les ouvriers des entreprises de moins de 20 salariés ; - en fonction du sexe - d’après les données de l’enquête Adult Education Survey 2012, les taux d’accès à la formation continue des hommes et des femmes salariés sont très proches (respectivement : 59 % et 58,8 %, l’écart étant  légèrement  plus sensible dans le secteur privé). Toutefois, un clivage marque clairement l’accès à la formation selon le sexe. D’un côté, les cadres et professions intermédiaires, catégories dans lesquelles les femmes se forment plus souvent que les hommes ; de l’autre, les employés et ouvriers, catégories dans lesquelles les hommes se forment plus souvent que les femmes. En outre, les formations « qualifiantes » concernent davantage les hommes (22 %) que les femmes (15 %). Un élément explicatif selon l’enquête du Cereq de 2009, Concilier vie familiale et formation continue, une affaire de femmes, réside dans les réorganisations de la vie personnelle et familiale (garde d’enfants…) parfois nécessaires au suivi des formations : 21 % des femmes ont été amenées à se réorganiser contre 14 % des hommes. Les écarts des taux d’accès des femmes à la formation continue (29% pour les ouvrières contre 81% pour les femmes cadres) renvoient pour partie aux moyens financiers que les femmes les plus qualifiées peuvent mobiliser pour déléguer une partie de la charge familiale, contrairement aux professionnelles moins qualifiées. - en fonction du statut des actifs - le taux d’accès des demandeurs d’emploi à la formation professionnelle reste faible même si les formations suivies sont en moyenne plus longues. En 2011, 20,3% des demandeurs d’emploi au sens du BIT  ont entamé une formation sur l’année. Outre ces disparités, le système de financement de la formation professionnelle continue apparaît complexe avec trois contributions obligatoires distinctes (professionnalisation, congé individuel de formation et plan de formation), des taux variables selon les tailles d’entreprise, pour lesquelles les collecteurs peuvent être différents (OPCA / FONGECIF) et qui se voient appliquer des règles de gestion qui peuvent également varier.
 
 <!-- p. 7 -->
-<!-- pied-page: - 7 - -->
 
 Le financement du plan de formation est ainsi régi par des règles très spécifiques s’appuyant sur le principe « former ou payer » qui se traduit par l’existence de dépenses libératoires susceptibles d’être directement réalisées par les entreprises et leur permettant de réduire d’autant leur obligation fiscale. Ce système constitue le cœur d’un système très formalisé, en matière de financement, de dialogue social et de catégorisation des actions de formation, qui laisse parfois plus de place à une approche gestionnaire et administrative qu’à de véritables stratégies de développement par la formation.
 
@@ -148,7 +146,6 @@ Ce document d’orientation a fixé trois grandes ambitions à cette réforme :
 -sécuriser les parcours professionnels notamment en permettant d’améliorer l’accès de ceux qui en ont le plus besoin à la formation, qu’ils soient salariés ou demandeurs d’emploi ; - renforcer la formation professionnelle comme levier de compétitivité des entreprises ; - améliorer la lisibilité et l’efficacité du système.
 
 <!-- p. 8 -->
-<!-- pied-page: - 8 - -->
 
 Sur cette base, et dans la pleine continuité de l’ANI du 11 janvier 2013, les partenaires sociaux ont su trouver un accord le 14 décembre 2013, qui réinterroge en profondeur l’ensemble du système :
 
@@ -165,7 +162,6 @@ Depuis la création du droit individuel à la formation (DIF), tout salarié tit
 Avec un taux d’accès de 4,9 %, l’usage du DIF est en recul en 2011. Ce tassement fait suite à un démarrage lui-même plutôt décevant du dispositif. Près de 10 ans après sa création et en dépit des évolutions qui ont pu lui être apportées en 2009 pour favoriser son utilisation, la mobilisation du DIF est restée particulièrement faible et la durée des actions est souvent limitée avec une durée moyenne de 22,5 heures qui illustre la faible part de formations concourant à une qualification réalisées à ce titre et le faible niveau global d’utilisation des droits.
 
 <!-- p. 9 -->
-<!-- pied-page: - 9 - -->
 
 En 2012, les DIF de moins de 20 heures représentaient 50% des DIF financés et ceux de moins de 60 heures 89%. La formation se déroule principalement sur le temps de travail (74 %).
 
@@ -190,7 +186,6 @@ En premier lieu, l’une des caractéristiques essentielles du compte personnel 
 Les nouveaux droits sont attachés à la personne et ouverts dès l’entrée dans la vie professionnelle (16 ans, voire 15 ans dans le cadre d’un contrat d’apprentissage) jusqu’au départ en retraite. Sa mobilisation résulte de la volonté de son titulaire et le refus par le salarié de mobiliser son compte personnel de formation n’est jamais fautif. Il est mobilisable à l’initiative du salarié sur le temps de travail avec accord de l’employeur et dans certains cas, sans son accord ou hors temps de travail sans accord de l’employeur. Pour le demandeur d’emploi, la mobilisation de son CPF vaut validation dans le cadre de son projet personnalisé d’accès à l’emploi s’il dispose de suffisamment d’heures pour suivre une formation éligible présente sur les listes mentionnées infra.
 
 <!-- p. 10 -->
-<!-- pied-page: - 10 - -->
 
 #### 1.2.2. Le compte personnel de formation va permettre aux salariés comme aux demandeurs d’emploi de suivre des formations plus longues et qualifiantes
 
@@ -203,7 +198,6 @@ Pour les salariés, les formations éligibles devront appartenir à une des list
 Dans la limite du nombre d’heures inscrites au CPF, les frais de formation du salarié sont pris en charge par l’employeur en cas d’existence d’un accord d’entreprise spécifique, ou par l’OPCA en cas d’inexistence de cet accord. Le FPSPP, lui, prend en charge les frais de formation des salariés mobilisant leur CPF dans le cadre d’un CIF ou ceux des demandeurs d’emploi.
 
 <!-- p. 11 -->
-<!-- pied-page: - 11 - -->
 
 Toutefois, autre nouveauté, le CPF ne se limite pas au financement des formations d’une durée maximum de 150 heures. Il est conçu pour pouvoir s’adosser aux autres dispositifs de formation existants et ainsi augmenter et faciliter le nombre de formations qualifiantes pouvant être financées et effectivement suivies. Ainsi, le CPF pourra faire l’objet d’abondements par l’employeur, le salarié, un OPCA, un OPACIF, l’État, l’institution gérant le compte personnel de prévention de la pénibilité, les Conseils régionaux, Pôle Emploi et l’AGEFIPH pour les personnes en situation de handicap, qui, chacun mobiliseront les dispositifs qu’ils gèrent (plan, période de professionnalisation, CIF, service public régional de la formation, aides individuelles etc.) pour financer et ainsi permettre l’accès à une formation éligible dont la durée dépasserait les heures acquises par le titulaire du CPF.
 
@@ -222,7 +216,6 @@ Le CPF a une vocation universelle mais se mettra en œuvre progressivement. L’
 Selon les dispositions financières de l’ANI du 14 décembre 2013, le CPF serait doté d’environ 900 M€ sans compter les financements par le biais du Fonds paritaire de sécurisation des parcours (qui pourraient s’élever en début de mise en œuvre à environ 300 M€). Cela permettrait par exemple chaque année à environ 1,2 million de salariés du secteur privé de bénéficier d’un financement équivalent à 75 heures de formation qualifiante au titre des heures acquises du CPF, qui ont vocation à être complétées par des abondements.
 
 <!-- p. 12 -->
-<!-- pied-page: - 12 - -->
 
 A titre de comparaison, 1,4 millions de salariés du secteur privé ont utilisé leur DIF en 2011, mais pour des durées de formations généralement quatre fois moins longues en moyenne (22,5 heures), non abondées par d’autres dispositifs de formation et donc non qualifiantes.
 
@@ -239,7 +232,6 @@ Plus globalement le compte personnel de formation marque une rupture avec un sys
 En effet, les financements au titre du congé individuel de formation et du droit individuel à la formation s’élevaient jusqu’alors à environ 1,2 Md€ par an. Demain, avec l’augmentation des fonds destinés au CIF et la création d’un financement dédié au CPF, 2,3 Md€ pourraient être consacrés au financement de formations qualifiantes ou certifiantes mobilisées à l’initiative des salariés et des demandeurs d’emploi.
 
 <!-- p. 13 -->
-<!-- pied-page: - 13 - -->
 
 #### 1.4. Mise en œuvre des dispositions
 
@@ -248,7 +240,6 @@ La mise en œuvre du compte personnel de formation nécessitera 9 textes réglem
 -un décret en Conseil d’État pour définir les conditions d’abondement du CPF par le compte personnel de prévention de la pénibilité ; - un décret déterminant les formations éligibles au CPF visant à acquérir un socle de connaissances et de compétences mentionné au 4° de l’article L 6323-5. - un décret en Conseil d’État pour la mise en place du traitement automatisé de mise en œuvre et du système d’information dédié au CPF ; - un décret pour définir le contenu du passeport d’orientation, de formation et de compétences ; - un décret en Conseil d’État pour fixer le montant de la somme forfaitaire correspondant à 100 heures due par l’employeur à son OPCA pour abonder le CPF d’un salarié n’ayant pas bénéficié des entretiens professionnels ou d’au moins deux des trois mesures (formation professionnelle, évolution salariale ou d’emploi…)prévues législativement durant une période de six ans ; - un décret précisant le délai de réponse de l'employeur sur les demandes de formation suivies tout ou partie pendant le temps de travail ; - un décret déterminant les modalités de la prise en charge des frais de formation pour les salariés des entreprises non couvertes par un accord d'entreprise ; - un décret en Conseil d’État pour définir les conditions d’élaboration des listes des formations éligibles au CPF; - un décret en Conseil d’État pour définir les conditions de transfert et d’utilisation des heures accumulés au titre du DIF ;
 
 <!-- p. 14 -->
-<!-- pied-page: - 14 - -->
 
 #### 2. Faire de la formation professionnelle un élément central du dialogue social dans les branches professionnelles et les entreprises (article 2)
 
@@ -275,7 +266,6 @@ Le plan de formation peut comporter deux types d’actions :
 Une étude récente (Plan de formation dans les entreprises : de la formalité à l’étude stratégique, juin 2013) réalisée par le Commissariat général à la stratégie et à la prospective sur le plan de formation en 2013 a constaté que le système avait produit des mécanismes de gestion entrant en contradiction avec les ambitions initiales : calendrier d’élaboration du plan trop complexe, règles administratives de l’imputabilité des dépenses très contraignantes, priorités de branche trop nombreuses et souvent peu lisibles, consultation des IRP sur le plan de formation déconnectée des enjeux de développement  de l’entreprise. D’après cette étude, le formalisme des règles de gestion prend parfois le pas sur des réflexions plus stratégiques sur la formation dans l’entreprise et les oblige à dédier des moyens importants à la gestion  de la formation au détriment d’un pilotage plus stratégique.
 
 <!-- p. 15 -->
-<!-- pied-page: - 15 - -->
 
 #### 2.1.2. Des marges de progrès importantes en matière de dialogue, tant individuel que collectif, dans les branches professionnelles et dans les entreprises sur le thème de la formation professionnelle
 
@@ -292,7 +282,6 @@ La loi du 14 juin 2013 relative à la sécurisation de l’emploi a permis des a
 Selon une approche plus individuelle, après un an d’ancienneté, seuls 38 % des salariés ont bénéficié d’un entretien professionnel avec leur supérieur hiérarchique. 53% des entreprises de plus de 10 salariés organisent des entretiens professionnels avec tout ou partie de leurs salariés. Mais parmi celles-ci, seules 15% le font pour l’ensemble du personnel (Source CVTS 2011- Cereq – Calculs DARES).
 
 <!-- p. 16 -->
-<!-- pied-page: - 16 - -->
 
 Or, il apparaît que les entretiens professionnels constituent un levier important pour identifier des besoins de développement des compétences. Parmi les entreprises qui organisent de tels entretiens, 58% considèrent en effet que ceux-ci constituent la seule voie pour évaluer les besoins en compétences des salariés (Source CVTS 2011- Cereq – Calculs DARES).
 
@@ -311,7 +300,6 @@ A l’échelle des entreprises, la négociation triennale obligatoire pour les e
 A défaut d’accord d’entreprise à l’issue de cette négociation, l’ensemble des thèmes obligatoirement abordés dans le cadre de la négociation triennale sur la GPEC feront l’objet d’une consultation du comité d’entreprise. C’est une avancée considérable qui permettra que dans toutes les grandes entreprises, la GPEC soit le socle d’une stratégie partagée, quand bien même les conditions ne seraient pas réunies pour aboutir à un accord. Dans la même logique que celle adoptée pour la sécurisation de l’emploi, la négociation est ici privilégiée mais, si elle ne peut aboutir, c’est alors le comité d’entreprise qui doit pouvoir jouer pleinement son rôle consultatif.
 
 <!-- p. 17 -->
-<!-- pied-page: - 17 - -->
 
 En ce qui concerne la consultation du comité d’entreprise sur le plan de formation dans les entreprises de 50 salariés et plus, elle portera désormais non seulement sur l’exécution de l’année précédente et sur le projet de plan pour l’année à venir mais également sur l’exécution de l’année en cours. Cela permettra de faire un bilan sur le début de mise en œuvre du plan.
 
@@ -332,7 +320,6 @@ En ce qui concerne les salariés en arrêt de travail, à condition de répondre
 Enfin l’article 2 vise à permettre le développement encadré de la formation ouverte et à distance en clarifiant ce que doit prévoir dans ce cas le programme de formation, à savoir notamment la nature des travaux demandés, le temps estimé pour le réaliser et les modalités de suivi et d’évaluation. L’absence de cadre clair et les difficultés de prise en charge liées à la question de la comptabilisation en heures des formations ont nui jusqu’ici au développement de la formation ouverte et à distance. Le projet de loi doit permettre de la développer tout en fixant des exigences adaptées concernant les informations à fournir sur les programmes de formation.
 
 <!-- p. 18 -->
-<!-- pied-page: - 18 - -->
 
 #### 2.3. Evaluation des impacts
 
@@ -353,7 +340,6 @@ Il faudra par ailleurs modifier le décret qui fixe la liste des pièces à four
 Un décret précisera les modalités de mise en œuvre des actions de formation à distance quant aux obligations spécifiques du programme d’organisation, de suivi et d’évaluation de ces formations.
 
 <!-- p. 19 -->
-<!-- pied-page: - 19 - -->
 
 #### 3. Réformer les périodes de professionnalisation et préciser les conditions de mise en œuvre des contrats de professionnalisation (article 3)
 
@@ -376,7 +362,6 @@ Le contrat de professionnalisation est un dispositif qui a prouvé son utilité 
 La modification de l’article L.6324-1 du code du travail redéfinit l’objet des périodes de professionnalisation et pose en principe l’objectif de sécurisation des parcours professionnels par la qualification en listant les possibilités de recours à la période de professionnalisation pour :
 
 <!-- p. 20 -->
-<!-- pied-page: - 20 - -->
 
 -permettre d’acquérir une qualification  correspondant aux besoins de l'économie prévisibles à court ou moyen terme :
 
@@ -403,7 +388,6 @@ La période de professionnalisation est ouverte aux salariés relevant de struct
 Les formations financées au titre de la professionnalisation gagneront en clarté et en attractivité en étant clairement identifiées comme des formations en alternance (contrats de professionnalisation et périodes de professionnalisation). En effet, lorsque des accords de branche le permettaient, le DIF était également financé sur les contributions « professionnalisation » et représentait environ 176 M€ de dépenses, soit 10 % des charges de formations « professionnalisation ».  Le CPF, lui, bénéficiera d’un financement dédié et ne viendra donc pas grever les fonds de la professionnalisation.
 
 <!-- p. 21 -->
-<!-- pied-page: - 21 - -->
 
 La redéfinition des actions éligibles dans le cadre de la professionnalisation, orientées sur les formations qualifiantes, permettra par ailleurs de corriger la pratique actuelle qui, trop souvent, pouvait s’apparenter à des actions de formation s’inscrivant dans le plan de formation de l’entreprise, les statistiques laissant apparaître que les actions mobilisées dans le cadre des périodes de professionnalisation  ne sont pas qualifiantes dans 67 % des cas, et de durée modeste (en 2012, d’après les déclarations des OPCA, les périodes de professionnalisation prises en charge par les OPCA présentaient une durée moyenne de 145 heures).
 
@@ -426,7 +410,6 @@ Un décret devra fixer les conditions de désignation d’un tuteur par l’empl
 Tout employeur, quel que soit le nombre de salariés, la nature de l'activité ou le statut juridique (entreprise individuelle ou société), doit aujourd’hui participer au financement des actions de formation continue de son personnel et des demandeurs d'emploi, en payant une contribution légale, dont le montant dépend du nombre de salariés.
 
 <!-- p. 22 -->
-<!-- pied-page: - 22 - -->
 
 Les obligations de financement diffèrent en fonction de la taille de l’entreprise :
 
@@ -452,7 +435,6 @@ Soit en moyenne 2,06% et un taux toujours supérieur à 0,9% pour toutes les tra
 Ainsi, pour beaucoup d’entreprises l’obligation fiscale à hauteur 0,9 % de la masse salariale au titre du plan de formation apparaît comme une contrainte formelle, qui génère souvent une approche comptable et oublieuse des contenus de la dépense de formation, symbolisée par l’obligation de déclaration administrative dite 24/83.
 
 <!-- p. 23 -->
-<!-- pied-page: - 23 - -->
 
 #### 4.1.2. Des mécanismes de solidarité et de mutualisation au profit des petites entreprises qui fonctionnent de façon insatisfaisante
 
@@ -471,7 +453,6 @@ Cet article transforme profondément les modalités de financement de la formati
 La réforme simplifie le versement de la contribution due au titre de la formation professionnelle en définissant  un taux unique de contribution de 0,55% de la masse salariale pour les entreprises de moins de 10 salariés et de 1% pour les entreprises de 10 salariés et plus.
 
 <!-- p. 24 -->
-<!-- pied-page: - 24 - -->
 
 Le projet de loi consacre l’existence d’un financement spécifiquement dédié au compte personnel de formation à hauteur d’au moins 0,2 % de la masse salariale dans toutes les entreprises de 10 salariés et plus. Par ailleurs, il traduit la volonté des partenaires sociaux que les employeurs de dix salariés et plus puissent, sous réserve de l’existence d’un accord d’entreprise, financer directement la mise en œuvre du compte personnel de formation de leurs salariés à hauteur d’au moins 0,2 % de leur masse salariale. Cette possibilité est encadrée pour s’assurer qu’à défaut d’utilisation effective de ces fonds au titre du financement des comptes personnels, un reversement soit fait à l’OPCA concerné, ou, à défaut, au Trésor public.
 
@@ -482,7 +463,6 @@ La contrainte administrative de la déclaration obligatoire 24/83, qui servait e
 L’accord national interprofessionnel du 14 décembre 2013 prévoit la ventilation suivante :
 
 <!-- p. 25 -->
-<!-- pied-page: - 25 - -->
 
 <!-- tableau id=p025-t095 pages=25 -->
 |  | Nouvelles obligations légales de contribution à la formation professionnelle selon la taille de l'entreprise › moins de 10 salariés | Nouvelles obligations légales de contribution à la formation professionnelle selon la taille de l'entreprise › de 10 à 49 salariés | Nouvelles obligations légales de contribution à la formation professionnelle selon la taille de l'entreprise › de 49 à 299 salariés | Nouvelles obligations légales de contribution à la formation professionnelle selon la taille de l'entreprise › plus de 300 salariés |
@@ -514,7 +494,6 @@ La répartition de la part des financements gérée au sein des OPCA directement
 La nouvelle contribution unique et sa répartition devraient permettre un accès renforcé à la formation au bénéfice des très petites entreprises. Le niveau de contribution des entreprises de moins de dix salariés est maintenu à son taux actuel pour permettre de maintenir l’effort de formation qu’elles assurent actuellement. Cette obligation, couplée avec la nouvelle mission confiée  par le projet de loi (article 5) au FPSPP de soutien au plan de formation de cette catégorie d’entreprise, ainsi que la mutualisation descendante pour les financements au titre du plan entre entreprises de plus de 50 salariés et entreprises de moins de 50 salariés, sont de nature à augmenter l’accès à la formation des TPE.
 
 <!-- p. 26 -->
-<!-- pied-page: - 26 - -->
 
 Si l’actuelle contribution légale réserve au plan de formation la part la plus importante de la collecte pour les entreprises de plus de 10 salariés (0,9 %), ne conservant que 0,15 % pour les dispositifs plus qualifiants pour les entreprises de 10 à 20 salariés et 0,7 % pour les entreprises de plus de 20 salariés, la nouvelle contribution unique porte l’effort de financement au titre de ces dispositifs (professionnalisation, CPF, CIF, FPSPP) à un taux compris entre  0,80 % et 1 % de la masse salariale en fonction de la taille de l’entreprise.
 
@@ -533,7 +512,6 @@ La collecte globale au titre de l’obligation légale de financement du plan de
 En revanche la collecte au titre de l’obligation légale de financement du plan de formation sera en hausse pour les entreprises de moins de 10 salariés, traduisant la fin du prélèvement sur cette collecte au titre du financement du FPSPP. Il faudra y ajouter le montant  que le FPSPP consacrera demain, dans le cadre de ses nouvelles missions précisées à l’article 5, au financement de la formation dans les TPE.
 
 <!-- p. 27 -->
-<!-- pied-page: - 27 - -->
 
 Les partenaires sociaux proposent en effet dans leur accord que 20 % de la totalité des ressources du fonds paritaire de sécurisation des parcours professionnels soient consacrés à cette mutualisation interprofessionnelle au profit de la formation des salariés des petites entreprises. Une telle mutualisation contribuera à fortement accroître les financements théoriques (hors mutualisation et versements volontaires) consacrés à la formation des salariés dans les petites entreprises telle que présenté dans le schéma ci-dessous :
 
@@ -548,7 +526,6 @@ A cette collecte supplémentaire viendront s’ajouter :
 -le refinancement par le FPSPP, dans les conditions prévues à l’article 5, des heures mobilisées au titre du compte personnel de formation dans le cadre d’un CIF, qui permettront aux FONGECIF et OPACIF de bénéficier d’autres ressources complémentaires ; - la contribution spécifique perçue auprès des entreprises pour le CIF-CDD
 
 <!-- p. 28 -->
-<!-- pied-page: - 28 - -->
 
 Enfin le FPSPP, qui poursuivra son action en faveur de la qualification des salariés et des demandeurs d’emploi bénéficiera désormais d’un financement sécurisé et stable, et non plus soumis à des négociations annuelles, susceptibles d’entraîner des évolutions financières irrégulières.
 
@@ -565,7 +542,6 @@ Par ailleurs, un décret en Conseil d’État définira le contenu de l’inform
 Les dispositions du présent article entreront en vigueur au 1er janvier 2015 et les nouveaux taux s’appliqueront donc à la collecte réalisée sur la masse salariale 2015.
 
 <!-- p. 29 -->
-<!-- pied-page: - 29 - -->
 
 #### 5. Adapter les missions des organismes paritaires et les modalités de gestion aux objectifs de la réforme (article 5)
 
@@ -590,7 +566,6 @@ Sur la base de l'accord national interprofessionnel du 7 janvier 2009, la loi du
 -contribuer au développement de la formation professionnelle continue (prise en charge des dépenses des employeurs) ; - informer, sensibiliser et accompagner les entreprises dans l’analyse et la définition de leurs besoins de formation professionnelle ; - participer à l’identification des compétences et des qualifications mobilisables au sein de l’entreprise, participer à la définition des besoins collectifs et individuels au regard de la stratégie de l’entreprise, compte tenu des objectifs fixés par les accords GPEC. Dans les limites posées par la loi et le règlement et le ou les accords collectifs qui le régissent, le conseil d’administration paritaire de l’OPCA détermine librement les règles de financement des formations : montant des prises en charge des coûts pédagogiques et/ou des frais annexes, type et durée des actions de formation jugées prioritaires, paiement direct à l’organisme de formation ou remboursement à l’entreprise, etc.
 
 <!-- p. 30 -->
-<!-- pied-page: - 30 - -->
 
 #### 5.1.2. La mutualisation
 
@@ -637,7 +612,6 @@ En pratique cette fongibilité relative au plan de formation n’est pas opéran
 -d’une part le dispositif actuel permet aux entreprises de se libérer de tout ou partie de leur obligation fiscale au titre du plan de formation en procédant par elles-mêmes au financement de formations. Telle est la voie empruntée par la plupart des grandes entreprises, ce qui diminue d’autant la collecte des OPCA et les possibilités de mutualisation au titre du plan de formation ;
 
 <!-- p. 31 -->
-<!-- pied-page: - 31 - -->
 
 -d’autre part, selon les éléments statistiques et financiers fournis par les OPCA, en 2011, la section comptable du plan de formation des entreprises de moins de 10 salariés a bénéficié de la mutualisation issue de la section plan de formation des entreprises de 10 salariés et plus pour un montant de 4,7 M€ ce qui est très faible au vu de la collecte au titre du plan de 3,5 milliards d’euros. Ces sommes démontrent que l’objectif de mutualisation sur le plan de formation et en particulier pour les entreprises de moins de dix salariés, n’est pas atteint.  Par ailleurs, plus l’entreprise est de grande taille, plus ses salariés accèderont à des formations, plus longues, pour une prise en charge plus importante.
 
@@ -654,7 +628,6 @@ En pratique cette fongibilité relative au plan de formation n’est pas opéran
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- pied-page: - 32 - -->
 
 <!-- tableau id=p032-t071 pages=32 -->
 | Actions selon les modalités de certification | Actions de développement, d’entretien ou de perfectionnement des compétences majoritaires. | Actions de développement, d’entretien ou de perfectionnement des compétences majoritaires. | Actions de développement, d’entretien ou de perfectionnement des compétences majoritaires. |
@@ -678,7 +651,6 @@ Le FPSPP remplit les missions qui lui sont confiées en application de dispositi
 Au moyen des ressources d’origine légale, conventionnelle ou contractuelle qu’il reçoit et gère, le FPSPP a notamment pour missions :
 
 <!-- p. 33 -->
-<!-- pied-page: - 33 - -->
 
 -de contribuer au financement d’actions de formation professionnelle concourant à la qualification et à la requalification des salariés et demandeurs d’emploi sur la base d’appels à projets, au bénéfice de publics dont les caractéristiques sont déterminées par Convention-cadre conclue entre le Fonds paritaire et l’État ; - d’assurer la péréquation des fonds par des versements complémentaires aux organismes collecteurs paritaires agréés au titre de la professionnalisation et du congé individuel de formation pour le financement d’actions de professionnalisation et du congé individuel de formation ; - de contribuer au financement du service dématérialisé d’information en matière d’orientation et de formation professionnelle; - d’assurer l’animation du réseau des OPCA et OPACIF du champ interprofessionnel; - d’assurer la conduite d’études et d’actions de promotion, d’information ou d’évaluation en lien avec son objet social.
 
@@ -699,7 +671,6 @@ L’article 5 définit les missions des OPCA en tant qu’organismes pouvant pre
 Leur rôle en matière de  développement de la formation en alternance est consacré en lien avec la réforme de la collecte de la taxe d’apprentissage et une mission à part entière leur est confiée, sous l’autorité des branches professionnelles, quant à la qualité des formations dispensées. Si les OPCA sont agréés par les pouvoirs publics, notamment au regard de leur application d’une charte des bonnes pratiques établie par le FPSPP qui pose comme principe une implication des OPCA en faveur de  l’amélioration de l’offre de formation, il est apparu nécessaire de réaffirmer au niveau législatif l’obligation pour les OPCA de s’assurer de la qualité des formations financées.
 
 <!-- p. 34 -->
-<!-- pied-page: - 34 - -->
 
 La notion de service de proximité pour les TPE PME est explicitée comme devant notamment permettre d’améliorer l’information et de faciliter l’accès des salariés des TPE-PME à la formation professionnelle.
 
@@ -718,7 +689,6 @@ Pour mieux suivre la gestion des fonds versés au titre du plan de formation, en
 En ce qui concerne les organismes paritaires agréés pour la prise en charge du congé individuel de formation, ils font dorénavant l’objet d’un chapitre spécifique dans le code du travail. Ces organismes sont chargés du financement des congés individuels de formation, délivrent le conseil en évolution professionnelle créé par la loi pour la sécurisation de l’emploi du 14 juin 2013 et précisé par ailleurs dans le présent projet de loi, s’assurent de la qualité des formations dispensées et accompagnent les salariés et les demandeurs d’emploi.
 
 <!-- p. 35 -->
-<!-- pied-page: - 35 - -->
 
 Ils reçoivent désormais leurs ressources des collecteurs uniques que sont les OPCA.
 
@@ -741,7 +711,6 @@ Le FPSPP aura une mission spécifique d’aide à l’accès des entreprises de 
 La modification de l’exercice de péréquation permettra de faire de la péréquation un levier plus puissant en faveur du développement de l’alternance et de l’insertion professionnelle des jeunes conformément aux orientations du gouvernement et aux objectifs par ailleurs de la réforme de l’apprentissage.
 
 <!-- p. 36 -->
-<!-- pied-page: - 36 - -->
 
 Ainsi, il sera instauré un mécanisme de péréquation centré sur le financement des contrats de professionnalisation et dont les nouvelles règles encourageront par ailleurs les OPCA à renforcer leur intervention en faveur de l’apprentissage.
 
@@ -760,7 +729,6 @@ Le versement à un seul OPCA est de nature à simplifier le respect l’obligati
 Avec l’instauration d’une contribution unique et la rationalisation du réseau de collecte des OCTA, le panorama des organismes collecteurs se trouve largement simplifié.
 
 <!-- p. 37 -->
-<!-- pied-page: - 37 - -->
 
 #### 5.3.2. Les OPCA et les OPACIF
 
@@ -771,7 +739,6 @@ Aussi, au regard du caractère récent de cette refonte et afin de permettre à 
 Les OPCA devront cependant en partie revoir leur organisation afin de répondre à leurs nouvelles missions : collecte unique et reversement de la part prévue par la loi au FPSPP et à destination des FONGECIF, veille sur la qualité de la formation et possibilité de collecter la taxe d’apprentissage. Les sous-sections destinées à gérer les contributions au titre du plan de formation selon la taille des entreprises devront également être constituées et le principe de mutualisation de la collecte dès réception pleinement mis en œuvre.
 
 <!-- p. 38 -->
-<!-- pied-page: - 38 - -->
 
 Pour les FONGECIF cette adaptation sera d’autant plus importante que ces structures se trouvent consacrées dans leur fonction de gestion du CIF mais n’auront plus de fonction de collecte. Ils  se voient en revanche confier un rôle clé dans la mise en œuvre du conseil en évolution professionnelle.
 
@@ -796,7 +763,6 @@ Un décret en Conseil d’État déterminera, au sein de la part de la contribut
 Un décret en Conseil d’État fixera les règles d'affectation à chacune des sections des sommes collectées par les OPCA.
 
 <!-- p. 39 -->
-<!-- pied-page: - 39 - -->
 
 #### 6. Impacts de la loi
 
@@ -831,7 +797,6 @@ Identiques à ceux de la métropole.
 Pour mesurer l’impact de la réforme, il faut d’abord être au clair sur son périmètre. Les articles 1 à 5 de la loi concernent essentiellement les financements par les entreprises de la formation professionnelle, à l’exclusion des dépenses des collectivités publiques, des ménages et de la formation dans la fonction publique.
 
 <!-- p. 40 -->
-<!-- pied-page: - 40 - -->
 
 Ainsi, elle va essentiellement faire évoluer les comportements des entreprises vis-à-vis de la formation professionnelle continue. La réforme se traduit d’abord pour les entreprises de 10 salariés et plus par une baisse de leurs contributions légales au titre du financement de la formation professionnelle. Mais elle les conduira surtout  à mieux utiliser la formation comme un levier de compétitivité à court et moyen terme en clarifiant les responsabilités autour des dépenses à consacrer à l’adaptation des compétences des salariés ; - en portant l’effort de formation sur l’accès à la qualification des salariés, gage d’amélioration des process et de conquête de nouveaux marchés ; - en renforçant au sein de l’entreprise le dialogue individuel et collectif autour de l’évolution des compétences, gage de stratégies de formation partagées, pertinentes et efficaces ; - en simplifiant différentes contraintes administratives entourant aujourd’hui l’effort de formation, tant à l’égard des organismes collecteurs que de l’administration.
 
@@ -846,7 +811,6 @@ Un accès renforcé à la qualification pour les salariés, en particulier les m
 Le renforcement de l’effort en faveur de la formation des demandeurs d’emploi et des publics en difficulté d’insertion professionnelle (insertion par l’activité économique notamment) devrait faciliter le retour à l’emploi durable de ces publics.
 
 <!-- p. 41 -->
-<!-- pied-page: - 41 - -->
 
 Concernant les jeunes, la mission de péréquation du FPSPP est reconfigurée : elle devrait permettre la mobilisation au sein des branches professionnelles, de financements supplémentaires en faveur à la fois des contrats de professionnalisation et des contrats d’apprentissage, ce qui contribuera à l’amélioration de l’insertion professionnelle des jeunes.
 
@@ -877,7 +841,6 @@ Les régions pourront abonder le CPF et seront associées à la constitution des
 Elles se voient confier par ailleurs un rôle d’animation du service public régional de l’orientation dont les FONGECIF seront parties prenantes, au titre de leur rôle en matière de conseil en évolution professionnelle notamment.
 
 <!-- p. 42 -->
-<!-- pied-page: - 42 - -->
 
 #### 7. Modalités d’application de la réforme
 
@@ -902,7 +865,6 @@ De façon formelle, le Conseil national de la formation professionnelle tout au 
 Voir infra les éléments relatifs aux différents articles.
 
 <!-- p. 43 -->
-<!-- pied-page: - 43 - -->
 
 ### Section 2 - APPRENTISSAGE ET EMPLOI (articles 6 à 10-XII)
 
@@ -927,7 +889,6 @@ C’est à ce titre que la réforme a été engagée dans le cadre des objectifs
 Afin d’améliorer le financement de l’apprentissage et de remédier aux fortes disparités constatées en matière de coût de formation, il est apparu nécessaire de fixer une méthodologie de calcul de ces coûts par arrêté du ministre chargé de la formation professionnelle sur proposition du conseil national de la formation professionnelle tout au long de la vie (CNFPTLV) qui regroupe l’ensemble des acteurs de l’apprentissage (État, Régions, organismes consulaires, partenaires sociaux). Cela permettra d’harmoniser sur l’ensemble du territoire les coûts de formation, inscrits dans les conventions de création des centres de formation d’apprentis et des sections d’apprentissage, et qui constituent la base des versements obligatoires de la taxe d’apprentissage effectués par les entreprises au titre de la formation de ses apprentis.
 
 <!-- p. 44 -->
-<!-- pied-page: - 44 - -->
 
 Par ailleurs, le trop grand nombre d’OCTA (147) nuit à la lisibilité du système. Les différents modes d'habilitation des organismes de collecte (ministères en charge de la formation professionnelle, de l'éducation nationale, de l'agriculture et préfets de région) n'obéissent pas aux mêmes critères d'attribution et sont délivrés à des organismes de différentes natures dont les champs géographiques et professionnels se chevauchent très souvent, entravant ainsi la visibilité de la collecte et de ses processus de répartition.
 
@@ -946,7 +907,6 @@ Par ailleurs, il existe actuellement différentes formes de « périodes d’imm
 Ces différents dispositifs ont un objet similaire : confronter la personne à une situation de travail et créer des liens avec des employeurs. Ces périodes de mise en situation en milieu professionnel permettent à un bénéficiaire engagé dans un parcours d’insertion sociale ou professionnelle, de se confronter à des situations réelles de travail, de découvrir, évaluer, développer et de capitaliser les savoir-faire et les savoir-être nécessaires à l’exercice d’un poste donné. Elles contribuent à l’orientation, la construction et la sécurisation des processus d’accompagnement socioprofessionnel vers et dans l’emploi et/ou la formation et favorisent les opportunités de mise en relation avec des employeurs.
 
 <!-- p. 45 -->
-<!-- pied-page: - 45 - -->
 
 Néanmoins, ces différentes périodes ne reposent aujourd’hui sur aucun un cadre normatif qui en permettrait un usage sécurisé et accessible à l’ensemble des publics en accompagnement social ou professionnel, quel que soit le dispositif dans lequel il est suivi.
 
@@ -969,7 +929,6 @@ Les COM, prévus à l’article L. 6211-3 du code du travail, ont été créés 
 La disposition suivante concerne les centres de formation d’apprentis nationaux, régis par l’article L. 6232-1 du code du travail. Le projet de loi a pour objet d’achever le mouvement de régionalisation des CFA engagé, dès 2007, par le ministère de l’éducation nationale. Ainsi, les CFA à recrutement national seront transférés aux régions. Ces dernières disposeront désormais de la compétence pleine et entière en matière d’apprentissage puisqu’elles seront les seules à pouvoir créer un CFA.
 
 <!-- p. 46 -->
-<!-- pied-page: - 46 - -->
 
 Il ne reste à ce jour que deux centres de formation d’apprentis à recrutement national, financés par le compte d’affectation spéciale FNDMA : le CFA à recrutement national des compagnons du devoir et du tour de France (AOCDTF), présent sous forme d’antennes dans 4 régions (Bourgogne en cours de régionalisation, Basse-Normandie, Haute-Normandie et Franche-Comté) mais sous la forme de CFA régionaux dans d’autres régions, et le CFA des métiers de la musique (ITEMM) situé en région Pays de la Loire.
 
@@ -994,7 +953,6 @@ Une telle mesure permettra notamment pour les jeunes qui en seront bénéficiair
 Les parties au contrat d’apprentissage auront donc le choix, lors de la conclusion du contrat, d’opter pour une durée limitée à l’instar des textes actuels, ou pour une relation à durée indéterminée.
 
 <!-- p. 47 -->
-<!-- pied-page: - 47 - -->
 
 L’ensemble des mesures de modification proposées au titre de ces deux articles ne sont que l’expression des incidences de la création de ce CDI, prévoyant la « période d’apprentissage » par laquelle débutera le CDI.
 
@@ -1025,7 +983,6 @@ L’option retenue rappelle que cette recherche d’employeur doit se faire en l
 Le maintien de la situation actuelle de détermination des coûts de formation des apprentis ferait apparaître de grandes disparités régionales de coûts de formation pour un même diplôme, ce qui est de nature à nuire à la lisibilité des circuits de financement de l’apprentissage, notamment pour les entreprises.
 
 <!-- p. 48 -->
-<!-- pied-page: - 48 - -->
 
 Par conséquent, cette option ne permettrait pas d’améliorer l’efficience du financement de l’apprentissage. En effet, les coûts de formation constituent la base des versements obligatoires de taxe d’apprentissage effectués par les entreprises au titre de la formation de leurs apprentis.
 
@@ -1046,7 +1003,6 @@ Par ailleurs, il est prévu que les entreprises ne pourront verser leur taxe d�
 Enfin, et afin de s’assurer de la bonne gestion de la collecte et de la répartition des fonds de la taxe d'apprentissage, le XI précise dans quatre nouveaux articles (L. 6242-6 à L. 6242-9 du code du travail) :
 
 <!-- p. 49 -->
-<!-- pied-page: - 49 - -->
 
 -une obligation d’établir une convention triennale d’objectifs et de moyens pour les nouveaux collecteurs ; - le non cumul d’une fonction dans un centre de formation d’apprentis avec celle au sein d’un organisme collecteur ; - l’obligation d’une comptabilité analytique séparée pour les collecteurs à activités multiples ; - les conditions de la dévolution en cas de cessation d’activité des anciens collecteurs.
 
@@ -1063,7 +1019,6 @@ Les modalités, issues de la loi 2013-185 du 1er mars 2013, pour bénéficier de
 [^1]: 1 Source : Ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social.
 
 <!-- p. 50 -->
-<!-- pied-page: - 50 - -->
 
 #### 2.5.2. Périodes de mise en situation en milieu professionnel
 
@@ -1090,7 +1045,6 @@ La loi de finances pour 2014 supprime le taux de prise en charge financière sp�
 Les dispositions de l’article 10 adaptent le cadre juridique du CDDI et du CUI-CAE pour tenir compte des nouvelles modalités de financement des embauches dans les ACI.
 
 <!-- p. 51 -->
-<!-- pied-page: - 51 - -->
 
 Il s’agit, ainsi :
 
@@ -1115,7 +1069,6 @@ Les mesures envisagées en matière d’apprentissage n’ont pas d’impacts di
 [^2]: 2 Une manière d’appréhender la ségrégation professionnelle consiste à répartir les métiers en trois catégories : métiers à dominance féminine, masculine ou mixtes. Si pour un métier, la part des femmes dans l’emploi est supérieure de plus 15 points à la part moyenne des femmes pour l’ensemble des métiers, ce métier est dit à dominance féminine. Si au contraire, la part des femmes est pour un métier inférieur d’au moins 15 points à la part moyenne des femmes tous métiers confondus, alors ce métier est classé parmi ceux à dominance masculine. Si la part des femmes dans un métier se situe entre les deux, le métier est considéré comme mixte.
 
 <!-- p. 52 -->
-<!-- pied-page: - 52 - -->
 
 Les dispositions relatives aux périodes en milieu professionnel et à l’insertion par l’activité économique sont de nature à favoriser une meilleure insertion des femmes les plus éloignées de l’emploi.
 
@@ -1150,7 +1103,6 @@ L’évolution des modalités relatives aux autres dispositifs va permettre de c
 L’efficience accrue du financement de l’apprentissage devrait permettre de financer un nombre plus important de formations par apprentissage. La facilitation de l’entrée en apprentissage, outre l’acquisition d’une formation professionnelle et d’un titre ou diplôme afférent, sera renforcée par la sécurisation du parcours, du fait du renforcement des missions des CFA à cet égard.
 
 <!-- p. 53 -->
-<!-- pied-page: - 53 - -->
 
 Les possibilités de déléguer la collecte et la répartition des fonds affectés de la taxe devraient limiter les incidences sur l’emploi dues à la réduction du nombre de collecteurs de la taxe d’apprentissage.
 
@@ -1183,7 +1135,6 @@ Les dispositions renforcent le rôle des collectivités territoriales dans la po
 En complément de la création du service public régional de la formation professionnelle et de l’accroissement des prérogatives de la région en matière d’orientation, le rôle des régions est considérablement renforcé en matière d’apprentissage.
 
 <!-- p. 54 -->
-<!-- pied-page: - 54 - -->
 
 Les régions devront appliquer la méthodologie de calcul fixée par arrêté ministériel pour la détermination du coût de formation fixé dans la convention de création des centres de formation des apprentis et sections d’apprentissage.
 
@@ -1210,7 +1161,6 @@ Dans ce cadre, la mise en œuvre des dispositions spécifiques applicables aux e
 Enfin, une période transitoire de deux ans est instaurée afin que les organismes gestionnaires des CFA à recrutement national (ITEMM et AOCDTF notamment) et les régions concernées puissent élaborer puis signer une convention de création d’un CFA régional avant le début d’une année scolaire.
 
 <!-- p. 55 -->
-<!-- pied-page: - 55 - -->
 
 #### 4.2. Application dans l’espace
 
@@ -1233,7 +1183,6 @@ Dans un second temps, l’ensemble des instances nécessaires à la réforme ont
 Voir le paragraphe « impacts juridiques ».
 
 <!-- p. 56 -->
-<!-- pied-page: - 56 - -->
 
 ### Section 3 - TEMPS PARTIEL (article 10-XIII)
 
@@ -1260,7 +1209,6 @@ Dans ce contexte, il a été considéré qu’il était nécessaire de prolonger
 [^3]: 3 Les salariés âgés de moins de 26 ans et poursuivant leurs études ainsi que les salariés inscrits dans un parcours d’insertion sont exclus du champ d’application de cette durée minimale
 
 <!-- p. 57 -->
-<!-- pied-page: - 57 - -->
 
 #### 2. Objectifs
 
@@ -1297,7 +1245,6 @@ La mesure permet une sécurisation des contrats conclus par les entreprises en l
 Elle évite les contentieux qui pourraient naître à raison de la période de négociation des accords de branche.
 
 <!-- p. 58 -->
-<!-- pied-page: - 58 - -->
 
 #### 4.4. Impacts sur l’emploi
 
@@ -1328,7 +1275,6 @@ Ces dispositions législatives sont applicables sur l'ensemble du territoire.
 Réunion du 14 janvier.
 
 <!-- p. 59 -->
-<!-- pied-page: - 59 - -->
 
 ### Section 4 - GOUVERNANCE ET DECENTRALISATION (articles 11 à 15)
 
@@ -1349,7 +1295,6 @@ Dans le domaine de la formation professionnelle continue, la région a progressi
 Ainsi, elle élabore le contrat de plan régional de développement des formations professionnelles, organise et participe à l’assistance aux candidats à la validation des acquis de l’expérience, en recherche d’emploi ou d’une nouvelle orientation professionnelle, organise des actions favorisant un accès équilibré des femmes et des hommes aux différentes filières de formation, et assure l'accueil en formation de la population résidant sur son territoire ou dans une autre région. De plus, la région peut signer des conventions, avec les organismes paritaires collecteurs agrées, sur l’étendue de sa participation financière aux actions de formation entrant dans le champ de la formation professionnelle et aux rémunérations des personnes bénéficiaires d’un congé individuel de formation (article L. 6121-3 du code du travail).
 
 <!-- p. 60 -->
-<!-- pied-page: - 60 - -->
 
 Dans ce cadre, en 2010, les régions ont dépensé 4,5 milliards d’euros pour la formation professionnelle continue et l’apprentissage (hors dépenses pour leurs agents territoriaux). Par ailleurs, elles axent davantage que les autres financeurs leurs efforts de formation sur les jeunes4. Deuxième domaine d’intervention pour les conseils régionaux, les dépenses à destination des demandeurs d’emploi en constituent la principale source de financement des coûts pédagogiques (57 % des formations débutées en 2010). Les dépenses à destination des actifs occupés ne représentent que 9 % des dépenses des régions.
 
@@ -1366,7 +1311,6 @@ Il ressort de ce qui précède que la formation professionnelle se caractérise 
 [^4]: 4 Ainsi, 52 % des stages financés par les Régions sont destinés aux jeunes de moins de 26 ans, contre 45 % pour les stages de l’État et 30 % pour ceux financés par Pôle emploi.
 
 <!-- p. 61 -->
-<!-- pied-page: - 61 - -->
 
 #### 1.2. Objectifs poursuivis
 
@@ -1385,7 +1329,6 @@ C’est pourquoi le projet de loi clarifie la répartition des compétences en p
 Le rôle d’ensemblier de la Région permettra de mieux adapter l’offre de formation aux besoins des personnes et des entreprises dans les bassins d’emploi.
 
 <!-- p. 62 -->
-<!-- pied-page: - 62 - -->
 
 b) Formations relatives au socle de connaissances et de compétences :
 
@@ -1406,7 +1349,6 @@ c) Formation des publics dits « spécifiques »
 [^5]: 5 Enquête Information et Vie Quotidienne de l’INSEE 2012.
 
 <!-- p. 63 -->
-<!-- pied-page: - 63 - -->
 
 L’intervention du ministère de l’emploi au titre des actions de formation au bénéfice des publics spécifiques est portée à travers deux modalités d’intervention : 1. un marché « Formation des publics spécifiques » organisé en fonction de chaque public concerné :
 
@@ -1427,7 +1369,6 @@ En outre, et afin de faciliter l’échange d’informations entre la région et
 Ces dispositions s’inscrivent dans le cadre d’un objectif visant à mettre en place un système d’information sur l’offre de formation s’appuyant sur l’action des régions et dont l’objectif est d’améliorer sur l’ensemble du territoire national la lisibilité de l’offre de formation en général, les formations éligibles au compte personnel de formation en particulier.
 
 <!-- p. 64 -->
-<!-- pied-page: - 64 - -->
 
 #### 1.2.3. L’approfondissement des compétences régionales en matière de financement de la rémunération des stagiaires et d’accompagnement des candidats à la validation des acquis de l’expérience
 
@@ -1444,7 +1385,6 @@ Le plus souvent, la rémunération des stagiaires handicapés est calculée sur 
 Dans le cadre de sa compétence globale en matière de formation professionnelle, la région contribue à assurer l’accompagnement des candidats à la validation des acquis de l’expérience. Le transfert, vers les régions, du financement du Ministère chargé de l’Emploi consacré, d’une part, à l’accompagnement à la VAE des demandeurs d’emploi sur ses certifications, d’autre part, à l’assistance renforcée des personnes en difficulté avec la formalisation de leur expérience concourt à rendre plus lisible, pour les usagers, le financement de cette étape du parcours VAE et son contenu qui sera défini par décret.
 
 <!-- p. 65 -->
-<!-- pied-page: - 65 - -->
 
 L’extension du périmètre d’intervention de la région dans ce domaine permet, de surcroît, de la positionner comme entité coordinatrice sur l’accompagnement à la VAE et d’optimiser la régulation des offres de prestations sur ce marché.
 
@@ -1467,7 +1407,6 @@ C’est pourquoi le projet de loi définit le service public régional de la for
 Comme rappelé plus haut, malgré le silence de la loi française sur ce point, de nombreuses régions ont organisé, par voie de délibération, des mandatements dont le régime est déduit de la jurisprudence communautaire sur les aides d’état. L’application du droit communautaire impose en effet aux régions de respecter les règles de concurrence dans le financement de la formation professionnelle. Pour autant l’application du code des marchés publics montre parfois des limites, notamment pour la programmation d’actions de formation au profit des publics les plus fragiles, qui nécessite des possibilités d’adaptation ou d’individualisation particulières.
 
 <!-- p. 66 -->
-<!-- pied-page: - 66 - -->
 
 Le projet de loi créé un nouveau régime, dit de l’« habilitation » permettant de confier aux opérateurs sélectionnés des missions d’intérêt économique général au bénéfice des personnes rencontrant des difficultés particulières d’apprentissage ouvrant droit à des compensations de charges de service public.
 
@@ -1486,7 +1425,6 @@ Le projet de loi institue un droit d’option en faveur des conseils régionaux 
 Un arrêté ministériel fixera la liste des biens visés et les modalités de cession afin de permettre aux régions qui le souhaitent de formuler leur demande auprès de l’État.
 
 <!-- p. 67 -->
-<!-- pied-page: - 67 - -->
 
 Ce faisant, cette disposition diffère du projet de dévolution porté par l’article 54 de la loi n°2009-1437 du 24 novembre 2009 relative à l’orientation et à la formation professionnelle tout au long de la vie législatif, censuré par le Conseil constitutionnel à la suite d’une QPC le 17 décembre 2010. Cet article posait le principe du transfert à l’AFPA, à titre gratuit et en pleine propriété, et sans contrepartie, des biens immobiliers appartenant à l’État et mis à la disposition de l’association dans le cadre de son activité. Or, le Conseil constitutionnel a estimé que "des biens publics ne pouvaient pas être aliénés à des personnes privées poursuivant des fins privées sans contrepartie appropriée lorsque l'opération de transfert ne comporte aucune garantie permettant le maintien de l'affectation à des missions de service public"6. En l'espèce et dans le même texte législatif, l'AFPA s'était vu retirer une partie des missions de services publics relatives à l'orientation des demandeurs d'emploi, jusque-là exercée par les psychologues de l’AFPA.
 
@@ -1505,7 +1443,6 @@ Un nouvel outil de programmation est créé : il s’agit du programme régional
 [^6]: 6 AJDA, Jean Dufau, AJDA 2012 p.1381
 
 <!-- p. 68 -->
-<!-- pied-page: - 68 - -->
 
 Les modalités d’affectation des ressources de l’AGEFIPH sont précisées au sein d’un article unique et sont complétées sur le financement des parcours de formation professionnelle préqualifiante et certifiante des demandeurs d’emploi handicapés. Cette disposition reprend une partie de l’article L.5214-1-1 (issu de la loi de finances 2011) qui est abrogé.
 
@@ -1526,7 +1463,6 @@ Conformément aux dispositions de l’article L. 121-2 du code de l’éducation
 [^7]: 7 Données tirées du rapport d’Éveline Duhamel et Henri Joyeux, Femmes et précarité, Les études du Conseil économique, social et environnemental, Février 2013, dont la source provient des statistiques INSEE/CNAF au 31/12/2010 8 Données tirées du rapport de l’Agence nationale de lutte contre l’illettrisme, Egalité hommes – femmes et lutte contre l’illettrisme, mai 2011
 
 <!-- p. 69 -->
-<!-- pied-page: - 69 - -->
 
 Pour ce qui concerne la formation des Français de l’étranger : Compte tenu du faible nombre de bénéficiaires, le ministère des Affaires étrangères envisage de concentrer géographiquement les destinations d’accueil sur un nombre restreint de régions présentant à la fois l’offre de formation, les moyens d’accueil et d’accompagnement ainsi que de prise en charge les plus adaptés aux besoins de ces publics. Deux hypothèses ont été formulées, soit une convention globale entre l’État et une à quatre régions sélectionnées, soit une convention entre l’État et chacune des régions. Dans tous les cas Pôle Emploi contribuera à la sécurisation du projet de formation de la personne.
 
@@ -1541,7 +1477,6 @@ De même, un décret devra préciser les conditions de mise en œuvre du systèm
 Concernant les dispositions relatives aux diplômes de travail social, le décret fixant les conditions minimales de l’agrément par la région devra évoluer, tout comme l’arrêté ministériel qui fixe la composition du dossier de déclaration préalable et de la liste d’enregistrement des établissements de formation. La responsabilité de ces textes relève de la Direction générale de la cohésion sociale (DGCS), en coordination avec les départements ministériels intéressés. Des mesures transitoires seront nécessaires : actuellement, certains établissements de formation qui ont satisfait à l’obligation de déclaration préalable auprès du représentant de l’État pour préparer à un ou plusieurs diplômes de travail social n’ont pas, en revanche, sollicité l’agrément de la région en vue du financement nécessaire à la mise en œuvre d’une formation initiale. Des mesures transitoires sont nécessaires afin de laisser le temps à ces établissements de solliciter l’agrément de la région et de ne pas faire encourir de risque de rupture de formation aux étudiants qui seront en cours de formation dans ces établissements au moment de la publication de la loi.
 
 <!-- p. 70 -->
-<!-- pied-page: - 70 - -->
 
 Concernant les dispositions relatives aux formations sanitaires, ces dispositions seront applicables à l’occasion de la publication des prochains arrêtés fixant le nombre d’étudiants à admettre en première année de formation. En effet, ces arrêtés doivent être publiés chaque année, à l’issue de l’enquête menée auprès des conseils régionaux, avant l’ouverture des concours d’entrée généralement organisés au premier trimestre.
 
@@ -1566,7 +1501,6 @@ Pour ce qui concerne la rémunération des stagiaires, le transfert des crédits
 Pour l’année 2011, le montant des dépenses totales de rémunération des handicapés en CRP (rémunérations, charges sociales et frais annexes) a représenté 119,2 M€ pour l’État (77,5 %) et 34,6 M€ pour les régions (22,5 %) sur un total de 153,8 M€. Il reste à évaluer le montant de la rémunération correspondant aux formations en faveur des publics spécifiques.
 
 <!-- p. 71 -->
-<!-- pied-page: - 71 - -->
 
 L’opérateur de la rémunération est le même pour le compte de l’État et des conseils régionaux : il s’agit de l’ASP (agence de services et de paiement). Le transfert de la rémunération serait ainsi transparent pour les stagiaires.
 
@@ -1591,7 +1525,6 @@ Pas d'impact environnemental particulier. Pour autant, les programmes de formati
 La dynamique de décentralisation a progressivement conduit à transférer aux régions et aux départements des compétences connexes à la politique de l’emploi conduite par l’État. Ce contexte plus complexe nécessite d’accentuer et de renforcer  les compétences des agents de l’État en services déconcentrés en terme de gestion de projets et d’animation de partenariat. Cette évolution est initiée avec la mise en place et l’évolution des modalités d’action des  DIRECCTE, en cours de concertation dans le cadre du projet « Ministère fort ».
 
 <!-- p. 72 -->
-<!-- pied-page: - 72 - -->
 
 #### 1.3.10. Impacts sur les collectivités territoriales
 
@@ -1618,7 +1551,6 @@ La loi n° 2009-1437 du 24 novembre 2009 relative à l’orientation et à la fo
 -la création d’un délégué à l’information et l’orientation, placé auprès du Premier ministre, chargé de proposer les priorités de la politique nationale d’information et d’orientation scolaire et professionnelle, d’établir des normes et d’évaluer les politiques nationales et régionales ;
 
 <!-- p. 73 -->
-<!-- pied-page: - 73 - -->
 
 -la création, sous l’autorité de ce délégué, d’un service dématérialisé d’information et d’orientation, pour lequel une convention peut être conclue entre l’État, les régions et le Fonds Paritaire de Sécurisation des Parcours Professionnels ;
 
@@ -1639,7 +1571,6 @@ S’agissant de l’accompagnement des jeunes déscolarisés ou en voie de l’�
 Les premiers résultats disponibles (mai à décembre 2011 – source DGESCO) font apparaître que sur les 165 875 prises de contact, 89 884 ont débouché sur un entretien réalisé par les partenaires privilégiés appartenant au 1er cercle des acteurs locaux (mission locale, CIO, MGI, etc.) et que 58 524 solutions ont été apportées aux décrocheurs, dont 88% de solutions « orientation ou insertion » et 12% de solution « emploi ».
 
 <!-- p. 74 -->
-<!-- pied-page: - 74 - -->
 
 Toutefois, malgré des résultats satisfaisants, le dispositif opérationnel au niveau régional axé sur l’essaimage des solutions proposées aux jeunes nécessite le renforcement du rôle de la région en termes de coordination.
 
@@ -1664,7 +1595,6 @@ Le projet de loi confie aux régions, en lien avec les autorités académiques, 
 Il réserve à l’État, au plan national, la mise en œuvre et la coordination du dispositif de collecte et de transmission des données relatives aux jeunes « décrocheurs ».
 
 <!-- p. 75 -->
-<!-- pied-page: - 75 - -->
 
 #### 2.2.3. Créer un conseil en évolution professionnel à destination des actifs
 
@@ -1693,7 +1623,6 @@ Le Gouvernement a estimé que les régions étaient les mieux à même d’assur
 Ces dispositions trouvent, en outre, une articulation naturelle avec celles concernant le développement socio-économique des territoires, la formation professionnelle et l’apprentissage, ou l’insertion professionnelle des jeunes en difficulté, conduisant à l’identification d’un bloc cohérent de compétences confiées à la région.
 
 <!-- p. 76 -->
-<!-- pied-page: - 76 - -->
 
 #### 2.4. Impacts
 
@@ -1726,7 +1655,6 @@ Pas de mesures spécifiques.
 a) du rôle de chef file de la région en matière d’orientation La loi du 13 août 2004 relative aux libertés et responsabilités locales a confié à la région une compétence générale en matière de formation professionnelle. A ce titre, elle définit et met en œuvre une politique régionale pour les jeunes et les adultes à la recherche d’un emploi ou d’une nouvelle orientation professionnelle.
 
 <!-- p. 77 -->
-<!-- pied-page: - 77 - -->
 
 Ainsi, le contrat de plan de développement des formations professionnelles (CPRDFP), élaboré par la région, aborde les problématiques d'orientation des jeunes et des adultes. A vocation prescriptive et programmatique, cet outil contractualisé entre le président du conseil régional, le préfet et l'autorité académique permet à la région d'exercer une coordination de l’action des organismes participant à l'orientation sur son territoire afin, notamment, de les mettre en réseau et de rechercher la complémentarité de leurs offres de service. Elle s'appuie, pour ce faire, sur les ressources existantes, qu'elle complète si besoin.
 
@@ -1749,7 +1677,6 @@ En outre, le développement d'une culture d'orientation tout au long de la vie p
 Un service public de l'orientation mieux coordonné conduira chaque jeune à trouver sa voie en fonction de ses aspirations et de ses capacités en lui permettant de bénéficier d’un parcours d’orientation organisé dans une continuité pédagogique, alliant l’acquisition de compétences en matière d’orientation  et la mobilisation de dispositifs de découverte des métiers, ainsi que dans une continuité entre le cursus scolaire-universitaire et le monde professionnel. Dans ce cadre, une attention particulière est portée aux jeunes sortis de formation initiale sans diplôme national ou titre professionnel classé au répertoire national des certifications professionnelles.
 
 <!-- p. 78 -->
-<!-- pied-page: - 78 - -->
 
 De même, la création du conseil en évolution professionnelle a pour vocation d’accompagner, dans le respect de l’autonomie de la personne, le projet d’évolution professionnelle des actifs, notamment ceux qui en ont le plus besoin, les salariés peu ou pas qualifiés ou en recherche d’emploi.
 
@@ -1774,7 +1701,6 @@ De par leur compétence en matière de développement économique et de formatio
 Leur compétence de coordination s'étend à la coordination des opérateurs du conseil en évolution professionnelle dont la plus-value consiste en l'assistance d'un projet professionnel réaliste jusqu'au montage pédagogique et financier, le cas échéant, d'une action de formation. En effet, l'offre de service afférente est mise en œuvre dans le cadre du service public régional de l'orientation qui garantit notamment à chaque personne un droit à l'information, au conseil et à l'orientation prévu à l'article L. 6111-3.  A ce titre, ces organismes sont membres à part entière du service public régional de l'orientation
 
 <!-- p. 79 -->
-<!-- pied-page: - 79 - -->
 
 #### 2.5. Modalités d’application
 
@@ -1801,7 +1727,6 @@ Le premier est d’ores et déjà mis en place. Les modalités opérationnelles 
 La création des contrats de plan régionaux de développement de la formation professionnelle (CPRDFP) par la loi du 24 novembre 2009 a permis d’améliorer la négociation entre acteurs au sein du CCREFP, en instaurant une contractualisation entre conseil régional, État et autorités académiques. En effet, bien que ceux-ci n’aient pas bouleversé les modes de pilotage de la formation initiale et continue, la négociation des CPRDFP s’est faite avec le souci de donner un caractère plus opérationnel à cette démarche qu’à celles conduites précédemment, notamment dans le cadre des PRDF. Ces négociations, ressenties comme riches et importantes à la compréhension des enjeux locaux par l’ensemble des partenaires, ont réellement permis l’émergence de stratégies régionales qu’il convient de consolider en confirmant l’importance de cet outil.
 
 <!-- p. 80 -->
-<!-- pied-page: - 80 - -->
 
 Pour autant, si des engagements communs ont pu être pris à moyen terme entre signataires dans les régions, ces engagements ont souvent porté sur de grands principes sans préciser les moyens opérationnels permettant d’articuler les actions du conseil régional et de l’État.
 
@@ -1816,7 +1741,6 @@ Ces clarifications concernent :
 -le nom du CPRDFP, qui évolue pour prendre en compte plus expressément l’orientation et faire de cet outil un instrument d’articulation de la chaîne emploi-orientation-formation professionnelle, ainsi que les possibilités d’hébergement des jeunes en formation initiale dans la perspective d’accès à la formation, notamment aux formations inégalement réparties sur le territoire national, d’amélioration de la mixité sociale et d’optimisation des capacités d’hébergement ; - le champ de l’orientation désormais couvert par les CPRDFOP (information, accueil conseil et accompagnement, y compris sur la VAE) ; - les modalités d’adoption du CPRDFOP sont précisées ; - le nouveau CREFOP est expressément appelé à être le lieu de négociation du CPRDFOP tandis que certaines consultations sont supprimées ; - les partenaires sociaux, via les organisations syndicales de salariés et les organisations professionnelles d’employeurs représentées au sein du comité, sont désormais expressément invités à signer le contrat de plan, donnant ainsi tout son poids au CPRDFOP pour adapter la planification de la carte régionale de formation continue aux besoins du marché de l’emploi ; - par ailleurs, les pratiques ayant été variables sur ce point, il est précisé que l’adoption par le conseil régional doit être effectuée avant la signature du contrat par le président du conseil régional.
 
 <!-- p. 81 -->
-<!-- pied-page: - 81 - -->
 
 #### 3.3. Option
 
@@ -1855,7 +1779,6 @@ Pas de transfert spécifique lié à cet article, qui est une simple réécritur
 LeCPRDFOP a pour objet l’analyse des besoins à moyen terme du territoire régional en matière d’emplois, de compétences et de qualifications et la programmation des actions de formation professionnelle des jeunes et des adultes, compte tenu de la situation et des objectifs de développement économique du territoire.
 
 <!-- p. 82 -->
-<!-- pied-page: - 82 - -->
 
 Son objectif vise donc à assurer une meilleure articulation entre les besoins en emploi et en qualification des territoires, d’assurer un meilleur fléchage des financements publics destinés à la formation et in fine à assurer une meilleure insertion dans l’emploi des individus.
 
@@ -1880,7 +1803,6 @@ Les actuels CPRDFP devront être renouvelés au plus tard au moins de juin suiva
 En termes d’impact, la signature des représentants des organisations syndicales de salariés et des organisations professionnelles d’employeurs permettra de garantir une meilleure articulation des formations régionales avec les priorités à moyen terme du marché de l’emploi, notamment en termes de diversité au sein des filières (équilibre homme-femmes, accueil des personnes en situation de handicap, etc). Il est attendu que la signature des partenaires sociaux constitue un levier pour que les branches et les OPCA s’investissent activement dans la mise en œuvre des CPRDFOP, y compris sur le plan financier.
 
 <!-- p. 83 -->
-<!-- pied-page: - 83 - -->
 
 #### 3.5. Modalités d’application
 
@@ -1903,7 +1825,6 @@ Dans chaque région, un conseil régional de l’emploi (CRE) est présidé par 
 Le Conseil national de la formation professionnelle tout au long de la vie (CNFPTLV) a été institué par la loi n°2009-1437 du 24 mai 2009 relative à l’orientation et à la formation professionnelle tout au long de la vie. L’article L. 6123-1 du code du travail lui confie la mission de favoriser la concertation nationale entre l’État, les régions, les partenaires sociaux et les autres acteurs pour la définition des orientations pluriannuelles et des priorités annuelles des politiques de formation professionnelle initiale et continue. Ce conseil est également chargé d’évaluer ces politiques, et d’émettre un avis sur les projets de lois, d’ordonnances et de dispositions règlementaires dans ces domaines.
 
 <!-- p. 84 -->
-<!-- pied-page: - 84 - -->
 
 Dans chaque région, un comité de coordination régional de l’emploi et de la formation professionnelle (CCREFP) a pour mission de favoriser la concertation entre les divers acteurs afin d'assurer une meilleure coordination des politiques de formation professionnelle et d'emploi (article L. 6123-18 du code du travail). Ces comités ont été créés par la loi n°2002-73 du 17 janvier 2002 de modernisation sociale. L’élaboration du contrat de plan régional de développement des formations professionnelles a lieu au sein du CCREFP (article L. 214-13 du code de l’éducation). Ce comité régional est composé, outre du préfet de région et du président du conseil régional, de représentants du rectorat et d’autres administrations de l’État, d’autres représentants de la région, des représentants d’organisations représentatives d’employeurs et de salariés.
 
@@ -1922,7 +1843,6 @@ Malgré leur création par voie d'ANI, et les interactions importantes de ces in
 Le projet de loi engage une rationalisation de la gouvernance institutionnelle des politiques de l’emploi et de la formation professionnelle. Il est ainsi proposé de fusionner les missions du conseil national de l’emploi et du conseil national de la formation professionnelle tout au long de la vie, dans la mesure où ces deux politiques sont étroitement liées. Le projet de loi propose à cette fin de créer le conseil national de l’emploi, de l’orientation et de la formation professionnelles qui exercera les missions jusqu’à présent confiées aux organismes précités. Cette nouvelle institution sera placée auprès du Premier ministre, et sera composée de représentants élus des conseils régionaux, des représentants de l’État et du Parlement, des organisations professionnelles et syndicales ainsi que, sans voix délibérative les principaux opérateurs de l’emploi, de l’orientation et de la formation (nouvel article L. 5611-2 du code du travail).
 
 <!-- p. 85 -->
-<!-- pied-page: - 85 - -->
 
 Par ailleurs, les missions du futur CNEFOP sont enrichies  par rapport à celles de l’actuel CNFPTLV en matière d’orientation professionnelle, de système d’information ou de suivi de l’engagement des principaux financeurs de la formation professionnelle et de l’apprentissage.  La loi réaffirme le rôle d'ensemblier joué par cette instance quadripartite et en fait le destinataire de l'ensemble des études et travaux d'observation ainsi que de bilans financiers lui permettant d'améliorer le partage de l'information entre acteurs, et d'alimenter ses travaux en matière d'évaluation.
 
@@ -1939,7 +1859,6 @@ Pour ce qui concerne la gouvernance paritaire nationale, il est proposé d'inté
 De même, il est créé au niveau régional un comité paritaire régional pour la formation professionnelle et l’emploi (CPRFPE) qui a l'image de l'instance nationale, a notamment pour mission d’animer en région le déploiement territorial des politiques paritaires définies par les accords nationaux interprofessionnels en matière de formation professionnelle et d’emploi, de coordonner les travaux prospectifs des observatoires de branches et des OPCA. Par ailleurs, la loi reprend à son compte les attributions visant à rendre un avis motivé sur la carte régionale des formations professionnelles initiales et à arrêter les listes régionales des formations éligibles au titre du compte personnel de formation, tout en articulant ces attributions avec le champ de compétence du comité régional de l’emploi, de l’orientation et de la formation professionnelles.
 
 <!-- p. 86 -->
-<!-- pied-page: - 86 - -->
 
 #### 4.3. Impacts de la loi
 
@@ -1966,7 +1885,6 @@ Au plan régional, le CREFOP sera, quant à lui, amené à assurer la coordinati
 Un décret en Conseil d’Etat prévoit les conditions dans lesquelles le CNEFOP réunit son bureau, en cas d’urgence, pour consultation et avis.
 
 <!-- p. 87 -->
-<!-- pied-page: - 87 - -->
 
 Un décret en Conseil d’État précise le rôle et le fonctionnement du bureau et du secrétariat permanent du CREFOP.
 
@@ -1997,7 +1915,6 @@ Dès la conférence environnementale pour la transition écologique de septembre
 Le futur CNEFOP sera le lieu de débat et de concertation au plan national des défis posés par la transition écologique et énergétique en matière d’évolution des emplois, des compétences et des formations. Dans le cadre des missions qui lui sont attribuées par la loi,  il aura à réaliser un travail de capitalisation et de bilan des initiatives engagées dans ce domaine tant au niveau des branches que des régions et à définir les priorités nationales de formation dans les filières principalement concernées par ces transformations
 
 <!-- p. 88 -->
-<!-- pied-page: - 88 - -->
 
 A cet effet, il pourra s’appuyer sur les travaux réalisés par les travaux du Commissariat général au développement durable ainsi qu’à la stratégie et à la prospective, des observatoires. Il pourra également mobiliser, en tant que de besoin, les travaux de l’observatoire national des emplois et des métiers de l’économie verte et ceux des observatoires de branches dont la synthèse est transmise au Comité paritaire national pour la formation professionnelle et l’emploi, instance de définition des politiques paritaires en matière d’emploi et de formation désormais inscrite dans le code du travail.
 
@@ -2024,7 +1941,6 @@ L’article 15 pose le principe et les modalités de la compensation aux région
 La compensation financière des charges nouvelles dévolues aux collectivités territoriales dans le cadre de la décentralisation fait l’objet de dispositions constitutionnelles et législatives, éclairées par la jurisprudence du Conseil constitutionnel.
 
 <!-- p. 89 -->
-<!-- pied-page: - 89 - -->
 
 Ainsi, les transferts de compétences vers les collectivités territoriales doivent s’accompagner de l’attribution de ressources équivalentes à celles précédemment consacrées par l’État à l’exercice des compétences transférées.
 
@@ -2041,7 +1957,6 @@ A ce titre, constituent des transferts de compétences au sein de ce projet de l
 - de la compétence d'accompagnement des candidats à la validation des acquis de l’expérience (VAE) et des actions de sensibilisation et de promotion de la VAE, en complément du transfert déjà organisé l’organisation du réseau des centres et points d’information et de conseil sur la VAE (de l’ordre de 5 M€) - du financement de la part préalablement à la charge de l’État de la rémunération des différents publics stagiaires en formation (travailleurs handicapés, apprentis au contrat rompu, mais aussi personnes sous main de justice et Français de l'étranger), pour un montant supérieur à 100 M€ par an.
 
 <!-- p. 90 -->
-<!-- pied-page: - 90 - -->
 
 # PARTIE II - DEMOCRATIE SOCIALE (articles 16 à 19)
 
@@ -2077,7 +1992,6 @@ En cas de contestation ou de refus de la reconnaissance de représentativité d�
 
 <!-- p. 92 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 92 - -->
 
 Cette jurisprudence a été rappelée par le Conseil d’État dans une décision récente11 statuant sur le recours de l’Union des Syndicats et Groupements d’Employeurs Représentatifs dans l’Economie Sociale (USGERES) tendant à être reconnue représentative au niveau national et interprofessionnel et à être admise à désigner des représentants employeurs à la Commission nationale de la négociation collective (CNNC), au Conseil supérieur de la Prud’homie et à l’Agence nationale pour l’amélioration des conditions de travail (ANACT).
 
@@ -2097,7 +2011,6 @@ Le troisième cercle de représentation patronale est constitué des organisatio
 
 <!-- p. 93 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 93 - -->
 
 #### 1.2.2. Un nombre de branches professionnelles pléthorique à l’origine d’une représentation éclatée
 
@@ -2130,7 +2043,6 @@ Au-delà de ces questions de taille, il existe, par ailleurs, une grande hétér
 
 <!-- p. 94 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 94 - -->
 
 Par ailleurs, le dynamisme de la négociation est très variable d’une branche à une autre de même que le nombre d’adhérents et les moyens humains et matériels mobilisés pour la négociation collective dont disposent les organisations patronales des branches.
 
@@ -2152,7 +2064,6 @@ L’idée reçue selon laquelle la présence d’un nombre important d’organis
 
 <!-- p. 95 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 95 - -->
 
 b) L’hétérogénéité et la complexité du monde patronal Au-delà des chiffres, une impression de grande diversité domine. Historiquement dans les branches, le collège des employeurs était souvent représenté par une seule organisation (ex : UIMM dans les branches de la métallurgie). Dans ce contexte, la question de la représentativité ne se posait pas en tant que telle. Progressivement, l’évolution des activités professionnelles des branches sur les plans économique, technique et social a suscité l’émergence de nouvelles organisations revendiquant une place au sein des collèges employeurs.
 
@@ -2166,7 +2077,6 @@ La structuration interne des organisations professionnelles ou des confédérati
 
 <!-- p. 96 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 96 - -->
 
 branche interprofession
 
@@ -2210,7 +2120,6 @@ D’après ces premiers éléments statistiques, le « taux de multi-adhésion �
 
 <!-- p. 97 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 97 - -->
 
 Dans le cadre des enquêtes de représentativité menées par le ministère du travail, le taux d’adhésion constaté se révèle très variable : de 25% à 40% dans certaines branches à quelques points (autour de 1% ou  2%) pour certaines organisations professionnelles dans d’autres branches. La présence d’un nombre important de petites entreprises composant les branches examinées contribue souvent à expliquer le très faible taux d’adhésion constaté.
 
@@ -2236,7 +2145,6 @@ Ces conflits ou contentieux ont la plupart du temps un effet négatif sur la né
 
 <!-- p. 98 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 98 - -->
 
 Dans certaines branches, les négociations se poursuivent mais plus difficilement (exemple des hôtels-cafés-restaurants dans le passé ou des fleuristes et animaux familiers). Dans d’autres, les négociations se déroulent avec une partie seulement des organisations professionnelles (ex : particuliers employeurs). Dans certains rares cas, ces conflits débouchent sur des scissions (ex : esthétique -  parfumerie).
 
@@ -2262,7 +2170,6 @@ Enfin, il existe une procédure d’élargissement18 qui permet de rendre applic
 
 <!-- p. 99 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 99 - -->
 
 L’application du dispositif de la loi du 31 janvier 2007 a rendu cette procédure sans objet dès lors que la plupart des ANI sont maintenant transposés dans une loi.
 
@@ -2292,7 +2199,6 @@ L’article L.1 qui en est issu aboutit le plus souvent à faire reprendre dans 
 
 <!-- p. 100 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 100 - -->
 
 Par le lien qui existe désormais entre les contenus de l’ANI et de la loi de transposition, la loi du 31 janvier 2007 bouleverse indirectement les conditions, sinon de validité, du moins de négociation des ANI.
 
@@ -2320,7 +2226,6 @@ Les objectifs recherchés par la réforme de la représentativité patronale son
 
 <!-- p. 101 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 101 - -->
 
 Les limites d’une représentativité patronale fondée sur la reconnaissance mutuelle et sur des décisions administratives ou judiciaire ont été soulignées par celles et ceux qui, par contraste, insistent sur la légitimité renouvelée des organisations syndicales de salariés. En entreprise comme au niveau des branches professionnelles ou au niveau national et interprofessionnel, celles-ci doivent en effet désormais périodiquement affronter les suffrages des salariés. Ce n’est pas le cas pour les organisations professionnelles qui n’ont pas eu jusqu’à présent à remettre en jeu leur mandat auprès des entreprises qu’elles représentent. Il en résulte une asymétrie entre les deux collèges présents autour de la table des négociations au niveau des branches et au niveau national et interprofessionnel. Dans un contexte de développement de la négociation collective, une telle asymétrie doit être corrigée.
 
@@ -2342,7 +2247,6 @@ Dans un système de représentativité ascendante, la représentativité au nive
 
 <!-- p. 102 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 102 - -->
 
 2008 relative à la démocratie sociale, le principe de la présomption irréfragable de représentativité syndicale fondée sur l'arrêté du 31 mars 1966 était une parfaite illustration d'une représentativité descendante.
 
@@ -2366,7 +2270,6 @@ Outre le risque potentiel de voir émerger des organisations d’employeurs qui 
 
 <!-- p. 103 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 103 - -->
 
 b) Une mesure d’audience fondée sur les adhésions Outre les arguments précédemment évoqués pour écarter la mise en place d’un système visant à mesurer l’audience des organisations professionnelles d’employeurs au travers d’une élection, il faut souligner à ce stade que l’option d’une mesure d’audience fondée sur la prise en compte des adhésions des entreprises a les faveurs de ces organisations  patronales elles-mêmes qui considèrent qu’elle constitue la solution la plus adaptée pour tenir compte de leurs spécificités. Dans leur position commune du 19 juin 2013, le MEDEF, la CGPME et l’UPA préconisent ainsi « une représentativité montante fondée sur l’adhésion des entreprises ».
 
@@ -2382,7 +2285,6 @@ Figurant déjà au titre des objectifs affichés de la réforme, le principe de 
 
 <!-- p. 104 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 104 - -->
 
 Le point de départ envisagé est l’année 2017 qui est celle au cours de laquelle seront publiés les arrêtés ministériels à l’issue du second cycle de la représentativité syndicale engagée sur le fondement de la loi du 20 août 2008.
 
@@ -2408,7 +2310,6 @@ Parmi ces critères, figurent :
 
 <!-- p. 105 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 105 - -->
 
 À ces critères, il faut ajouter, au niveau des branches professionnelles, celui de l’implantation territoriale équilibrée qui permet de s’assurer que l’organisation dispose d’adhérents dans les régions et départements dans lesquels les entreprises de la branche sont le plus fortement implantées.
 
@@ -2424,7 +2325,6 @@ La transparence financière est la seule obligation issue de la loi du 20 août 
 
 <!-- p. 106 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 106 - -->
 
 Le choix retenu est de faire du respect de l’obligation de transparence un critère de premier rang dans l’établissement de la représentativité patronale. Dans le projet de loi, il est prévu d’imposer à toute organisation d’employeurs une certification de ses comptes. En l’état actuel du droit, seules les organisations dont les ressources annuelles excédent le seuil de 230 000 € sont tenues de faire certifier leurs comptes25.
 
@@ -2448,7 +2348,6 @@ L’expérience acquise par le ministère du travail en matière d’enquêtes d
 
 <!-- p. 107 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 107 - -->
 
 S’inspirer de ce mode de calcul pourrait fragiliser la représentativité des organisations professionnelles dans certaines branches caractérisées par un très faible taux d’adhésion et mettre fin à toute représentation patronale et donc à toute négociation. Pour limiter ces inconvénients, le projet de loi prévoit de prendre en compte une assiette de calcul plus resserrée, constituée de l’ensemble des entreprises adhérant, à jour de leur cotisation, à toutes les organisations professionnelles sur le champ considéré, et de rapporter à ce total le nombre d’entreprises adhérant à chacune des organisations professionnelles.
 
@@ -2472,7 +2371,6 @@ Les adhésions d’employeurs à plusieurs organisations professionnelles et d�
 
 <!-- p. 108 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 108 - -->
 
 Constitutionnellement et dans la pratique, il n’est ni possible ni souhaitable d’interdire les multi-adhésions.
 
@@ -2500,7 +2398,6 @@ Pour être valides, les accords collectifs doivent, en application de la loi du 
 
 <!-- p. 109 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 109 - -->
 
 Compte tenu de la spécificité patronale, le projet de loi prévoit la reconnaissance d’un droit d’opposition majoritaire : une convention collective ou un accord collectif – professionnel ou interprofessionnel – peut être étendu dès lors qu’il est signé par une organisation professionnelle d’employeurs représentative et qu’il n’a pas fait l’objet d’une opposition de la part d’une ou de plusieurs organisations professionnelles représentatives ayant un poids d’au moins 50% dans la branche ou au niveau national et interprofessionnel.
 
@@ -2526,7 +2423,6 @@ S’agissant des déclarations sur les entreprises adhérentes ou leur nombre de
 
 <!-- p. 110 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 110 - -->
 
 Les modalités techniques de cette attestation devront être définies en lien avec les différents acteurs concernés.
 
@@ -2550,7 +2446,6 @@ Deuxièmement, des difficultés concrètes surgissent du fait de la faiblesse de
 
 <!-- p. 111 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 111 - -->
 
 Or si l’activité conventionnelle de branche est en constante augmentation sur le moyen terme29, en revanche, aucun texte n’a été signé depuis de nombreuses années dans une large proportion de conventions infranationales notamment.
 
@@ -2572,7 +2467,6 @@ En droit, le ministre du travail dispose du pouvoir qui lui a été reconnu  par
 
 <!-- p. 112 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 112 - -->
 
 Les initiatives de l’administration du travail, autres que régaliennes, qui passent par la mobilisation de ses agents, notamment par le biais des présidences de commissions mixtes paritaires, reposent sur la persuasion et la pédagogie ce qui nécessite un temps considérable (plus de 500 réunions sous l’égide notamment du Ministère du travail ont ainsi été nécessaires entre 2005 et 2013  pour aboutir à une nouvelle structuration conventionnelle dans le spectacle en passant de 20 conventions collectives et 47 accords professionnels dans le spectacle vivant et le spectacle enregistré à 8).
 
@@ -2594,7 +2488,6 @@ En parallèle, le projet de loi donne une base législative pour refuser l’ext
 
 <!-- p. 113 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 113 - -->
 
 L’ingénierie de la restructuration des branches est un exercice délicat qui implique tout à la fois un fort volontarisme de l’État et des moyens d’action mis à sa disposition puisque les décisions qu’il serait amené à prendre dans ce cadre impliqueraient, nécessairement en concertation avec les partenaires sociaux, un travail sur le contenu et le rapprochement des normes applicables aux salariés et aux entreprises couverts par les conventions collectives regroupées.
 
@@ -2618,7 +2511,6 @@ Aucune élection n’étant organisée dans le cadre du volet représentativité
 
 <!-- p. 114 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 114 - -->
 
 Il convient d’ailleurs de souligner que le nombre d’accords de branche conclus sur le thème de l’égalité professionnelle enregistre une progression en 201231 avec 186 accords abordant ce thème (contre 167 en 2011) dont 19 en traitant spécifiquement. Le contenu de ces accords est en amélioration constante.
 
@@ -2640,7 +2532,6 @@ Le présent projet de loi s’applique dans les départements d’outre-mer (hor
 
 <!-- p. 115 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 115 - -->
 
 L’application du projet de loi à Mayotte, qui est régi par un code du travail spécifique, appelle un certain nombre d’adaptations. Le Gouvernement souhaite y procéder par voie d’ordonnance de l’article 38 de la Constitution.
 
@@ -2666,7 +2557,6 @@ b) Traitement des candidatures des organisations professionnelles d’employeurs
 
 <!-- p. 116 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 116 - -->
 
 c) Calcul des seuils : Un système décisionnel doit être mis en place permettant de calculer l’atteinte des seuils d’audience de 8 % et d’opposition de 50 % à partir d’un ensemble de règles de gestion discutées avec les partenaires sociaux dans le cadre du Haut conseil du dialogue social.
 
@@ -2694,7 +2584,6 @@ Au titre de leur audience, l’ensemble de ces organisations va devoir faire att
 
 <!-- p. 117 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 117 - -->
 
 Parallèlement, le projet de loi généralise la certification des comptes à l’ensemble des organisations professionnelles ou interprofessionnelles alors que le régime actuel n’impose cette obligation qu’à celles d’entre elles qui disposent de ressources annuelles supérieures ou égales à 230 000 €. Les obligations de dépôt des comptes sur le site  www.journal-officiel.gouv.fr, en DIRECCTE ou sur le site des organisations demeurent, quant à elles, inchangées. Au 25 novembre 2013, 620 organisations ayant des ressources supérieures à 230 000 € ont déposé leurs comptes sur le site internet www.journal-officiel.gouv.fr.
 
@@ -2720,7 +2609,6 @@ Il n’est par contre pas à prévoir d’impact sur les DIRECCTE et autres serv
 
 <!-- p. 118 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 118 - -->
 
 L’impact concernant l’aspect restructuration des branches du présent projet de loi nécessitera par ailleurs au moins 1 ETP puisqu’il faudra animer et préparer l’ensemble des travaux permettant d’aboutir à l’objectif de réduction des branches.
 
@@ -2742,7 +2630,6 @@ La réforme de la représentativité patronale n’emporte pas de conséquence e
 
 <!-- p. 119 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 119 - -->
 
 #### 5. Modalités d’application de la réforme
 
@@ -2814,10 +2701,8 @@ Les mesures législatives sont applicables de plein droit sur l'ensemble du terr
 
 La CNNC  a été consultée dans sa séance du  14  janvier 2014.
 
-#### 5.4. Textes d’application
-
 <!-- tableau id=p119-t582 pages=119-120 -->
-5.4. Textes d’application
+- **Titre** : 5.4. Textes d’application
 
 | ARTICLE LOI | BASE LEGALE (code du travail) | NATURE | OBJET | ADMINISTRATION RESPONSABLE |
 | --- | --- | --- | --- | --- |
@@ -2832,11 +2717,9 @@ La CNNC  a été consultée dans sa séance du  14  janvier 2014.
 
 <!-- p. 120 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 120 - -->
 
 <!-- p. 121 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 121 - -->
 
 ### Section 2 - REPRESENTATIVITE SYNDICALE (article 17)
 
@@ -2866,7 +2749,6 @@ La première catégorie d'articles visait à moderniser le système de représen
 
 <!-- p. 122 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 122 - -->
 
 La seconde catégorie d'articles de ce projet prévoyait de nouvelles règles de validité de ceux-ci, renforçant ainsi leur légitimité.
 
@@ -2890,7 +2772,6 @@ Les arrêts rendus par la Cour de cassation dans le cadre de la mise en œuvre d
 
 <!-- p. 123 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 123 - -->
 
 La jurisprudence de la Cour de cassation a également permis d’éclairer les échanges du Haut Conseil du dialogue social, dans la mesure où les options retenues pour l’entreprise pouvaient être transposées au niveau de la branche (s’agissant par exemple de la prise en compte des élections partielles ou encore de l’appréciation des différents critères de représentativité).
 
@@ -2912,7 +2793,6 @@ Ce travail de bilan a été nourri par une réflexion plus large associant tous 
 
 <!-- p. 124 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 124 - -->
 
 Le bilan du Ministère du travail a été présenté pour avis à la Commission Nationale de la Négociation Collective le 16 décembre 2013.
 
@@ -2940,7 +2820,6 @@ A titre d’exemple, tant la question de la délimitation du périmètre de comp
 
 <!-- p. 125 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 125 - -->
 
 #### 2.1.2. Approfondir le renforcement de la légitimité des organisations syndicales
 
@@ -2966,7 +2845,6 @@ Parmi ces propositions, deux options appellent des développements spécifiques 
 
 <!-- p. 126 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 126 - -->
 
 La première des options écartée est une remise en cause profonde des fondations de la réforme de la représentativité (suppression des seuils d’audience électorale, mesure de l’audience basée sur le nombre d’adhérents des organisations syndicales et non les suffrages qu’elles ont recueillis lors des élections professionnelles ; suppression de l’obligation pour le syndicat de désigner un délégué syndical qui recueille un minimum de 10% des suffrages sur son nom.)
 
@@ -2992,7 +2870,6 @@ Les actuelles dispositions du code du travail relatives au calendrier d’organi
 
 <!-- p. 127 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 127 - -->
 
 Or ce très court délai de convocation ne permet pas facilement aux organisations syndicales de s’organiser et de prendre les mesures nécessaires pour pouvoir participer utilement aux négociations préélectorales et présenter des listes de candidats.
 
@@ -3006,7 +2883,6 @@ Afin de sécuriser la préparation des élections et les mandats en cours des re
 
 <!-- p. 128 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 128 - -->
 
 Le processus électoral est organisé par un protocole préélectoral, signé de l’employeur et des organisations syndicales, qui en fixe les modalités. En cas de désaccord, l’autorité administrative, le DIRECCTE, peut être saisi pour procéder à un arbitrage. C’est en revanche le tribunal d’instance, juge de l’élection, qui est compétent pour fixer  les modalités matérielles d’organisation du scrutin.
 
@@ -3028,7 +2904,6 @@ Afin de sécuriser le processus électoral, il est proposé de poser ce principe
 
 <!-- p. 129 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 129 - -->
 
 #### 3.2.3. Harmonisation et clarification des règles de validité du protocole d’accord préélectoral
 
@@ -3054,7 +2929,6 @@ Le présent projet de loi prévoit bien qu’il s’agit d’une faculté pour l
 
 <!-- p. 130 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 130 - -->
 
 Cet équilibre permet de respecter le principe de la liberté syndicale.
 
@@ -3080,7 +2954,6 @@ La mesure vise à clarifier le texte actuellement appliqué dans le sens de la j
 
 <!-- p. 131 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 131 - -->
 
 #### 3.2.7. Déconnexion du périmètre de désignation du délégué syndical du périmètre de la représentativité
 
@@ -3106,7 +2979,6 @@ Dans son rapport la Cour de cassation considère que ce point mérite une attent
 
 <!-- p. 132 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 132 - -->
 
 #### 3.2.9. Ajout d’un critère de transparence financière pour la recevabilité des candidatures au scrutin TPE
 
@@ -3134,7 +3006,6 @@ La déconnexion du périmètre de la mesure de l’audience syndicale de celui d
 
 <!-- p. 133 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 133 - -->
 
 Il apparaît difficile de quantifier le nombre de délégués syndicaux additionnels qui seront désignés dans les entreprises.
 
@@ -3152,7 +3023,6 @@ Les ajustements apportés vont nécessiter de la part des différents acteurs du
 
 <!-- p. 134 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 134 - -->
 
 Les ajustements au corpus juridique existant, notamment par la codification de la jurisprudence de la Cour de cassation, auront un impact social limité sur les acteurs du dialogue social dans les entreprises puisqu’ils sont déjà largement mis en œuvre, mais concourront à la clarification et à une meilleure accessibilité du droit.
 
@@ -3180,7 +3050,6 @@ Ainsi, la mesure législative du projet de loi, en posant le principe de l’inc
 
 <!-- p. 135 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 135 - -->
 
 Selon les statistiques tirées du rapport d’activité de l’inspection du travail en 2011, environ 850 décisions d’arbitrage préélectoral ont été rendues par les services en 2011.
 
@@ -3226,7 +3095,6 @@ Les mesures législatives relatives aux ajustements à la réforme de la représ
 
 <!-- p. 136 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 136 - -->
 
 #### 5.2. Application dans l’espace
 
@@ -3238,7 +3106,6 @@ La Commission Nationale de la Négociation Collective a été consultée dans sa
 
 <!-- p. 137 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 137 - -->
 
 ### Section 3 - FINANCEMENT DES ORGANISATIONS SYNDICALES ET PATRONALES (article 18)
 
@@ -3264,7 +3131,6 @@ Les dispositions du présent projet de loi visent à une rationalisation des sou
 
 <!-- p. 138 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 138 - -->
 
 -une prise en charge assumée des missions d’intérêt général assurées par les partenaires sociaux combinée à une exigence de rendu-compte global de l’usage des fonds.
 
@@ -3292,7 +3158,6 @@ Elles participent en effet à un grand nombre d’organismes paritaires en charg
 
 <!-- p. 139 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 139 - -->
 
 Si le fait de siéger dans l’un de ces organismes ne donne jamais droit à rémunération, tous les organismes procèdent toutefois au défraiement direct des administrateurs qui y siègent, pour leurs frais de déplacement, de séjour, de restauration, etc.
 
@@ -3316,7 +3181,6 @@ Le produit total des « préciputs » représente environ 30 M€ par an.
 
 <!-- p. 140 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 140 - -->
 
 Il convient de relever également que certaines branches professionnelles (une centaine) ou regroupement de branches (branches de l’artisanat notamment) ont mis en place des accords de financement du dialogue social. Ceux-ci prévoient une contribution obligatoire des entreprises de la branche, assise sur la masse salariale, pour financer le dialogue paritaire dans la branche. Les montants prélevés sont reversés aux organisations syndicales de salariés et d’employeurs représentatives dans la branche, selon des modalités déterminées par l’accord.
 
@@ -3329,7 +3193,7 @@ c) Les subventions publiques Outre l’appui au titre du crédit d’impôt sur 
 La loi n°2008-789 du 20 août 2008 portant rénovation de la démocratie sociale a imposé pour la première fois des obligations comptables aux organisations syndicales et professionnelles. Son article 10 prévoit en effet une obligation d’établissement, de certification et de publication de leurs comptes.
 
 <!-- tableau id=p140-t521 pages=140 -->
-Les obligations dépendent du niveau de ressources des organisations. Les modalités d’établissement et de publication des comptes se déclinent comme suit :
+- **Titre** : Les obligations dépendent du niveau de ressources des organisations. Les modalités d’établissement et de publication des comptes se déclinent comme suit :
 
 | Ressources de l’organisation | Forme des comptes | Mode de publication |
 | --- | --- | --- |
@@ -3342,7 +3206,6 @@ De plus, les organisations syndicales et professionnelles dont les ressources so
 
 <!-- p. 141 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 141 - -->
 
 #### 1.1.3. Des faiblesses structurelles en amont en raison de l’atomisation des financements et de l’absence de lisibilité du système.
 
@@ -3360,7 +3223,6 @@ Une part de cette problématique réside dans la faible documentation publique d
 
 <!-- p. 142 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 142 - -->
 
 2006 (même si on peut relever que le sujet du financement fait l’objet de développement plus réduits que ceux relatifs aux questions de représentativité)
 
@@ -3394,7 +3256,6 @@ La réforme proposée permet de :
 
 <!-- p. 143 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 143 - -->
 
 -clarifier la gouvernance des sommes destinées aux financements des organisations et les missions au titre desquelles elles sont attribuées ; - poser un cadre modernisé de la répartition de ces sommes entre les organisations qui tiennent compte, lorsque que cela se justifie en raison du niveau de charges induit, de l’audience des organisations. Elle vise ainsi à construire un cadre pérenne de financement qui permette d’assurer une transparence des ressources mobilisées par les organisations patronales comme syndicales dans l’exercice de leurs missions d’intérêt général.
 
@@ -3403,7 +3264,7 @@ La réforme proposée permet de :
 Le schéma ci-après synthétise les options retenues.
 
 <!-- tableau id=p143-t300 pages=143 -->
-Fonds paritaire de financement des OS-OP
+- **Titre** : Fonds paritaire de financement des OS-OP
 
 |  |
 | --- |
@@ -3440,7 +3301,6 @@ Les éléments structurants de sa gouvernance sont fixés par la loi :
 
 <!-- p. 144 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 144 - -->
 
 -il est administré par une association paritaire de gestion dont le conseil d’administration est composé des représentants des organisations syndicales et patronales représentatives au niveau national et interprofessionnel. Ce modèle d’association paritaire se retrouve aujourd’hui dans le cas des accords de financements du dialogue social existant au niveau sectoriel ou dans les branches. Il permet de se rattacher à une structure de gouvernance simple, connue des partenaires sociaux ; - sa présidence est assurée de manière tournante par un représentant des organisations syndicales et un représentant des organisations patronales. Un tel modèle se retrouve aujourd’hui par exemple pour la présidence de nombreux organismes paritaires. Il permet d’institutionnaliser un partage des responsabilités entre les partenaires sociaux syndicaux et patronaux ; - l’association se dote d’un règlement intérieur agréé par les pouvoirs publics. Ce règlement permet notamment de préciser les modalités concrètes de fonctionnement du fonds en matière de fonctionnement du conseil d’administration (convocation, quorum, modalités de vote le cas échéant) ; - les pouvoirs publics sont représentés au sein de l’association paritaire de gestion par le biais d’un commissaire du Gouvernement désigné par le Ministre du travail. Une telle présence est justifiée, outre par le souhait d’assurer une présence extérieure garante d’une forme de transparence institutionnelle demandée par les partenaires sociaux eux-mêmes, par le fait que le fonds paritaire sera amené à recevoir et à répartir des fonds d’origine publique. Le commissaire du gouvernement pourra s’opposer aux décisions du conseil d’administration portant sur les subventions publiques (cf. infra). La nature paritaire du fonds se justifie par son objet. Les structures alternatives – établissements publics, autorité indépendante – n’auraient pas permis un modèle fondé en premier lieu sur une construction conventionnelle à l’initiative des partenaires sociaux pour les besoins de leur financement, qui respecte leur autonomie dans le cadre posé par la loi.
 
@@ -3460,7 +3320,6 @@ L’intégralité de ce périmètre n’a pas nécessairement vocation à être 
 
 <!-- p. 145 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 145 - -->
 
 Le projet loi reconnaît en deuxième lieu dans le périmètre d’intervention du fonds paritaire la participation des partenaires sociaux à la conception, à la mise en œuvre et au suivi des politiques publiques relevant de la compétence de l’État, notamment par la négociation, la consultation et la concertation.
 
@@ -3486,7 +3345,6 @@ a) La contribution des entreprises La contribution des entreprises a vocation à
 
 <!-- p. 146 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 146 - -->
 
 Assise sur la masse salariale des entreprises, son taux est défini par accord national et interprofessionnel agréé par le Ministre du travail. A défaut d’accord agréé, il est défini par décret.
 
@@ -3516,7 +3374,6 @@ Ce mécanisme soulève plusieurs difficultés :
 
 <!-- p. 147 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 147 - -->
 
 Dans ce cadre, le mécanisme de mutualisation de la prise en charge de la rémunération du congé de formation syndicale permet un meilleur accès pour les salariés tout en simplifiant la gestion pour les entreprises.
 
@@ -3546,7 +3403,6 @@ L’article L. 2145-3 du code du travail pose le principe d’une subvention acc
 
 <!-- p. 148 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 148 - -->
 
 syndicales ont vocation à entrer dans le périmètre du fonds paritaire, le subventionnement des instituts supérieurs demeurant réalisé directement par le Ministère du travail sur la base d’un conventionnement.
 
@@ -3564,7 +3420,6 @@ Les contributions justifient un fléchage au regard des missions qu’elles cont
 
 <!-- p. 149 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 149 - -->
 
 Enveloppe attribuée au titre de la formation économique et sociale syndicale et de l’animation et l’information des représentants syndicaux
 
@@ -3600,7 +3455,6 @@ Pas d’impact spécifique
 
 <!-- p. 150 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 150 - -->
 
 #### 4.3. Impacts juridiques
 
@@ -3638,7 +3492,6 @@ Seule la contribution publique nouvelle au titre de la participation des organis
 
 <!-- p. 151 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 151 - -->
 
 Cette charge nouvelle sera financée par réaffectation d’une partie des crédits inscrits au budget du Ministère du travail au titre de l’organisation de l’élection désignant les conseillers prud’hommes, qui doit être remplacée par un mécanisme de désignation dont la mise en œuvre permet de dégager des économies.
 
@@ -3678,12 +3531,9 @@ La CNNC a été consultée dans sa séance du 14 janvier 2014.
 
 <!-- p. 152 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 152 - -->
-
-#### 5.4. Textes d’application
 
 <!-- tableau id=p152-t116 pages=152 -->
-5.4. Textes d’application
+- **Titre** : 5.4. Textes d’application
 
 | ARTICLE LOI | BASE LEGALE (code du travail) | NATURE | OBJET | ADMINISTRATION RESPONSABLE |
 | --- | --- | --- | --- | --- |
@@ -3699,7 +3549,6 @@ La CNNC a été consultée dans sa séance du 14 janvier 2014.
 
 <!-- p. 153 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 153 - -->
 
 ### Section 4 - TRANSPARENCE DES COMPTES DES COMITES D’ENTREPRISE (article 19)
 
@@ -3729,7 +3578,6 @@ Pour l’exercice de ses attributions économiques, l’employeur verse une subv
 
 <!-- p. 154 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 154 - -->
 
 Pour la gestion des activités sociales et culturelles, l’employeur verse une contribution annuelle (Art. L.2323-86, R.2323-34 et R.2323-35 du code du travail) qui sert à financer la création, la gestion et l’organisation des activités sociales et culturelles.
 
@@ -3753,7 +3601,6 @@ Les comités d’établissement et le CCE sont dotés de la personnalité civile
 
 <!-- p. 155 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 155 - -->
 
 #### La subvention de fonctionnement dans les entreprises à établissements multiples
 
@@ -3779,7 +3626,6 @@ Outre leur caractère laconique, ces dispositions présentent des imperfections 
 
 <!-- p. 156 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 156 - -->
 
 La réglementation actuelle relative aux comptes des comités d’entreprise, notamment l’article R. 2323-37 du code du travail, ne peut ainsi constituer le support d’une véritable transparence financière de ces instances.
 
@@ -3815,7 +3661,6 @@ Les partenaires sociaux partagent l’objectif d’une plus grande transparence 
 
 <!-- p. 157 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 157 - -->
 
 Tous les CE sont soumis à des règles sur la tenue des comptes. Sont également concernés les CCE et les comités inter-entreprises (CIE).
 
@@ -3849,7 +3694,6 @@ Les seuils ainsi fixés sont les suivants :
 
 <!-- p. 158 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 158 - -->
 
 #### 1.3 Ressources prises en compte pour l’appréciation du seuil
 
@@ -3881,7 +3725,6 @@ Seuls les membres élus du CE peuvent arrêter et approuver les comptes. Les mod
 
 <!-- p. 159 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 159 - -->
 
 L’approbation des comptes a nécessairement lieu en plénière et fait l’objet d’un vote par l’ensemble des élus dans le cadre d’une réunion spécifique.
 
@@ -3923,7 +3766,6 @@ Ce rapport contiendra, notamment :
 
 <!-- p. 160 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 160 - -->
 
 - un descriptif de l’activité en rappelant la part subventionnée par le comité d’entreprise, le prestataire auquel a fait appel le comité d’entreprise, le lieu de réalisation de l’activité (par exemple pour un voyage) ;
 
@@ -3963,7 +3805,6 @@ Cette procédure d’alerte pourrait se dérouler selon les étapes suivantes :
 
 <!-- p. 161 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 161 - -->
 
 L’ensemble des organisations syndicales ont approuvé au mois de janvier 2013 le document de synthèse. Le MEDEF l’a également approuvé, les autres organisations patronales n’ont  pas fait de commentaire.
 
@@ -3989,7 +3830,6 @@ Conformément au consensus dégagé lors du groupe de travail piloté par la Dir
 
 <!-- p. 162 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 162 - -->
 
 (DUP), au comité central d’entreprise (CCE), aux comités d’établissement et aux comités interentreprises (CIE) qui ont toutes les attributions économiques et/ou des activités sociales et culturelles du CE.
 
@@ -4023,7 +3863,6 @@ Il est donc essentiel pour l’ensemble des partenaires sociaux et le Gouverneme
 
 <!-- p. 163 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 163 - -->
 
 #### 2.4. La lisibilité pour les salariés
 
@@ -4051,7 +3890,6 @@ Les dispositions du projet de loi reprennent ainsi la philosophie de ce cadre g�
 
 <!-- p. 164 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 164 - -->
 
 -la mise en œuvre d’un mécanisme de publicité à l’égard des salariés. Les travaux du groupe de travail se sont néanmoins écartés des dispositions sur les comptes des organisations syndicales et professionnelles pour plusieurs raisons :
 
@@ -4079,7 +3917,6 @@ Compte tenu de la spécificité des CE (qui, notamment, ne sont pas concernés a
 
 <!-- p. 165 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 165 - -->
 
 -les CE remplissant au moins deux des trois critères appliquent une comptabilité de droit commun avec certification de leurs comptes par un commissaire aux comptes, mise en place d’une commission des marchés et application d’une procédure d’alerte en cas de difficulté constatée. Les principes dégagés par le groupe de travail piloté par la Direction générale du travail et repris dans le projet de loi répondent aux recommandations de la Cour des comptes.
 
@@ -4103,7 +3940,6 @@ Dans le cadre du travail sur la transparence des comptes des comités d’entrep
 
 <!-- p. 166 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 166 - -->
 
 Les travaux de l’ANC ont été conduits à partir des conclusions du groupe de travail piloté par la Direction générale du travail.
 
@@ -4139,7 +3975,6 @@ Un décret en Conseil d’État doit intervenir en vue :
 
 <!-- p. 167 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 167 - -->
 
 -fixer les seuils des ressources et des trois critères relatifs au nombre de salariés, aux ressources annuelles et au total du bilan ; - déterminer le contenu du rapport établi par le comité d’entreprise ; - fixer le délai de réponse du secrétaire du CE au commissaire aux comptes dans le cadre de la procédure d’alerte ; - définir les ressources annuelles ; - déterminer les conditions d’application des dispositions au comité central d’entreprise ; - déterminer les clauses de la convention de transfert de gestion.
 
@@ -4173,7 +4008,6 @@ Selon les chiffres de la DADS 2010, on compte 1.562.308 entreprises en France en
 
 <!-- p. 168 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 168 - -->
 
 <!-- tableau id=p168-t095 pages=168 -->
 | Taille d'entreprise | Nombre d'entreprises en 2010 | % d’entreprises concernées | Masse salariale brute moyenne par entreprise (en euros) en 2010 | Budget de fonctionnement (0,2% de la masse salariale brute) | ASC (évalué à 0,8% en moyenne) | Ressources totales (BF+ASC) |
@@ -4204,7 +4038,6 @@ En outre, en ayant accès à l’ensemble des documents comptables et à des inf
 
 <!-- p. 169 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 169 - -->
 
 « politique » du CE.  Si les salariés ne sont pas d’accord avec la façon dont sont gérées et utilisées les ressources, les élus devront en répondre aux prochaines élections professionnelles.
 
@@ -4232,7 +4065,6 @@ La mission du commissaire aux comptes est porteuse de valeur ajoutée : elle s�
 
 <!-- p. 170 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 170 - -->
 
 Les présentes mesures législatives prévoient également l’intervention du commissaire aux comptes qui pourra attirer l’attention du CE sur des éléments importants susceptibles de remettre en cause la pérennité ou l’avenir de ce dernier.
 
@@ -4270,7 +4102,6 @@ Les obligations de certification et de consolidation des comptes sont retardées
 
 <!-- p. 171 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 171 - -->
 
 Les dispositions qui complètent l’article L.2327-16 (III de l’article 18) s’appliquent à compter de la publication du décret qui viendra définir les clauses de cette convention de transfert de gestion.
 
@@ -4292,10 +4123,8 @@ Saisi par le Ministère de la Justice, le Haut Conseil a été consulté en séa
 
 Le Ministère du Travail a saisi l’ANC par lettre du 30 décembre 2013. Le Collège de l’ANC a été consulté dans sa séance du 14 janvier 2014.
 
-#### 5.4. Textes d’application
-
 <!-- tableau id=p171-t481 pages=171-172 -->
-5.4. Textes d’application
+- **Titre** : 5.4. Textes d’application
 
 | ARTICLE LOI | BASE LEGALE (code du travail) | NATURE | OBJET | ADMINISTRATION RESPONSABLE |
 | --- | --- | --- | --- | --- |
@@ -4316,17 +4145,14 @@ Le Ministère du Travail a saisi l’ANC par lettre du 30 décembre 2013. Le Col
 
 <!-- p. 172 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 172 - -->
 
 <!-- p. 173 -->
 <!-- entete-page: Partie II - Démocratie sociale -->
-<!-- pied-page: - 173 - -->
 
 # PARTIE III - INSPECTION ET CONTROLE (articles 20 à 22)
 
 <!-- p. 174 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 174 - -->
 
 ### Section 1 - ORGANISATION ET POUVOIRS DU SYSTEME D’INSPECTION DU TRAVAIL (article 20)
 
@@ -4346,7 +4172,6 @@ Si les risques traditionnels sont toujours très présents (chutes de hauteur, �
 
 <!-- p. 175 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 175 - -->
 
 Au regard des priorités affichées par le gouvernement en matière de lutte contre la fraude, l’inspection du travail risque de se trouver prise dans une lutte de vitesse face à l’évolution rapide de stratégies de contournement en matière de travail illégal, et d’être en difficulté dans la tâche de juguler la montée des fraudes. Elle est en effet entravée par son organisation émiettée et circonscrite sur des territoires limités, de sorte que, par rapport à certaines thématiques, ou face à des organisations complexes et à des secteurs d’activités problématiques, son caractère généraliste est difficile à concilier, dans la structure actuelle, avec la nécessité à la fois d’un travail collectif et d’une spécialisation technique.
 
@@ -4370,7 +4195,6 @@ Le système est généraliste, organisé territorialement au sein des sections q
 
 <!-- p. 176 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 176 - -->
 
 Sur les 3032 agents affectés au sein des sections d’inspection, on dénombre 796 agents administratifs, 2236 agents de contrôle dont 1493 contrôleurs du travail et 743 inspecteurs. Une section couvre en moyenne 2300 établissements et 23200 salariés.
 
@@ -4398,7 +4222,6 @@ Le système d’inspection du travail gardera son double caractère généralist
 
 <!-- p. 177 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 177 - -->
 
 L’organisation renforcera l’approche collective : l’échelon d’intervention, appelé unité de contrôle, regroupera 8 à 12 agents de contrôle (au lieu de 2 ou 3 dans l’actuelle « section ») ; chaque agent aura compétence sur un territoire cohérent toujours appelé section, mais exercera ses fonctions au sein d’un collectif favorable à la qualité du travail, animé et piloté par un responsable d’unité de contrôle. Les spécificités sectorielles (agriculture, transports, construction ou autres) ou socio-économiques (les petites entreprises, notamment) resteront prises en considération. Des échelons d’intervention seront créés aux niveaux régional et national pour la prise en charge de problématiques particulières. Cette réforme profonde de l’inspection se traduira par une évolution sensible des compétences : alors qu’elle est composée aujourd’hui d’un tiers d’inspecteurs du travail (catégorie A disposant de pouvoirs étendus) et de deux tiers de contrôleurs du travail (catégorie B, disposant de pouvoirs plus limités), l’inspection sera demain composée à 100 % d’inspecteurs. Un plan de transformation d’environ 1400 emplois de contrôleurs en inspecteurs, avec une première étape de 540 engagée en 2013-2015, s’étalera sur une dizaine d’années.
 
@@ -4416,7 +4239,6 @@ Le responsable d’unité de contrôle a pour mission centrale d’assurer l’e
 
 <!-- p. 178 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 178 - -->
 
 b) L’échelon régional de la DIRECCTE Le niveau régional sera  pourvu obligatoirement d’une unité régionale d’appui et de contrôle en matière de travail illégal et, facultativement, en fonction des besoins, d’un réseau sur des risques particuliers, ou même, si nécessaire, une unité régionale de contrôle sur des risques particuliers ;
 
@@ -4430,7 +4252,6 @@ c) L’échelon central Un groupe national de contrôle, d'appui et de veille, r
 
 <!-- p. 179 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 179 - -->
 
 #### 1.3.3. Les conséquences de cette réorganisation sur les métiers :
 
@@ -4452,7 +4273,6 @@ L’arrêt de travaux BTP qui permet à l’agent de contrôle de procéder à u
 
 <!-- p. 180 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 180 - -->
 
 #### Les mises en demeure du DIRECCTE
 
@@ -4468,7 +4288,6 @@ un accès aux documents rendus obligatoires par le code du travail (article L. 8
 
 <!-- p. 181 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 181 - -->
 
 Dans une très large majorité des cas cet accès se passe dans de bonnes conditions et les documents sollicités sont présentés. Par ailleurs la demande par l’agent de contrôle de la copie d’un document est accueillie favorablement par l’entreprise.
 
@@ -4492,7 +4311,6 @@ Il existe des situations où l’employeur s’oppose à la mission de l’inspe
 
 <!-- p. 182 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 182 - -->
 
 #### 2.2. Objectifs de la réforme
 
@@ -4514,7 +4332,6 @@ b) Allongement de la liste des cas susceptibles de justifier le retrait d’un t
 
 <!-- p. 183 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 183 - -->
 
 c) Auteur de la décision : simplification interne à l’administration relative à ce dispositif Point 6 a) et 7 du I de l’article 20 du projet de loi L’arrêt de travaux prévu à l’article L. 4731-1 du code du travail relève de la compétence de l’inspecteur, celui-ci pouvant aujourd’hui déléguer cette attribution aux contrôleurs placés sous son autorité. Il est prévu de supprimer cette délégation et de reconnaître le droit d’arrêter les travaux aux contrôleurs et d’autoriser leur reprise pour être cohérent avec les délégations accordées, aujourd’hui, quasi-systématiquement par les inspecteurs du travail.
 
@@ -4534,7 +4351,6 @@ En matière de recours : Par souci de cohérence, le régime juridique de la mis
 
 <!-- p. 184 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 184 - -->
 
 #### 2.3.3. Une extension des pouvoirs d'investigations.
 
@@ -4558,7 +4374,6 @@ Ce montant est aligné sur celui prévu pour les cas d’obstacles concernant le
 
 <!-- p. 185 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 185 - -->
 
 b) Le non-respect de la décision du DIRECCTE - Point 12 du I de l’article 20 du projet de loi. Il existe actuellement une disproportion entre le champ d’application de la mise en demeure du DIRECCTE, à savoir l’existence « d’une situation dangereuse », et les sanctions encourues en cas de non-respect de cette décision, en l’occurrence une contravention de 5ème classe. Il est proposé d’aligner sur ce montant les amendes encourues pour non-respect de la mise en demeure du DIRECCTE, ce qui contribuera à asseoir son autorité. Le non-respect des règles de sécurité sera est sanctionné par une amende délictuelle de 3 750 euros (L. 4741-1 du code du travail).
 
@@ -4580,7 +4395,6 @@ Les délais de traitement judiciaires sont longs et peu compatibles avec les ré
 
 <!-- p. 186 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 186 - -->
 
 #### 3.1.2. La grande absence de sanctions administratives.
 
@@ -4612,7 +4426,6 @@ Le DIRECCTE assure une politique uniforme dans le prononcé des sanctions. Le pr
 
 <!-- p. 187 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 187 - -->
 
 Le montant de l’amende est au maximum de 2000 euros avec un principe de multiplication par le nombre de travailleurs concernés. Afin de garantir le principe de personnalisation et de proportionnalité des peines, ce montant a vocation à être modulé en fonction de la situation de l’auteur du manquement : circonstances, gravité du manquement, comportement de l’auteur et ressources et charges de ce dernier.
 
@@ -4636,7 +4449,6 @@ Ces infractions sont aujourd’hui sanctionnées pénalement par des amendes pr�
 
 <!-- p. 188 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 188 - -->
 
 c) Infractions aux règles d’hygiène et d’hébergement : Les règles relatives à l’hygiène et l’hébergement ne relèvent pas exactement de la sécurité au travail mais constituent bien un droit fondamental, celui du respect de la dignité des individus et du bien-être au travail. Bien que sanctionnées actuellement par une amende délictuelle (donc sans peine de prison), ces manquements nécessitent une action des DIRECCTE et une régularisation très rapides. L’hygiène est envisagée dans son sens large en y intégrant, outre les sanitaires, les vestiaires, le réfectoire et le local de repos.
 
@@ -4660,7 +4472,6 @@ La loi prévoit un régime spécifique de transaction pour chaque administration
 
 <!-- p. 189 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 189 - -->
 
 #### 3.3.3. L’Ordonnance pénale
 
@@ -4686,7 +4497,6 @@ Le projet de loi habilite le Gouvernement à modifier par ordonnance les parties
 
 <!-- p. 190 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 190 - -->
 
 Le projet habilite d’autre part le gouvernement à modifier la partie législative du code du travail afin de réviser l’échelle des peines en matière de santé et de sécurité au travail.
 
@@ -4710,14 +4520,13 @@ Compte tenu du fait qu’un grand nombre des dispositions à contrôler relève 
 
 <!-- p. 191 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 191 - -->
 
 L'ordonnance prévoira la circulation d'informations entre ces deux services afin de faciliter le suivi du contrôle des navires prévu par la convention de travail maritime 2006.
 
 L'ordonnance précisera également la compétence des agents de l'inspection du travail pour le contrôle des navires en application de la réglementation du code des transports et de la convention de travail maritime de 2006 : les agents seront habilités à porter leurs contrôles au-delà des eaux territoriales pour le contrôle de l'État du pavillon ou de l'État d'accueil. Cette mise à jour permettra entre autres le contrôle des champs d'éoliennes en mer qui, dans un avenir proche, seront situés au-delà de ces limites.
 
 <!-- tableau id=p191-t214 pages=191 -->
-c) Le code rural et de la pêche maritime
+- **Titre** : c) Le code rural et de la pêche maritime
 
 |  |
 | --- |
@@ -4738,7 +4547,6 @@ Il s'agit d'actualiser des références au code du travail, de remédier aux év
 
 <!-- p. 192 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 192 - -->
 
 #### 4.2. Le quantum des peines en matière de droit pénal du travail
 
@@ -4768,7 +4576,6 @@ Le projet de loi ne contient aucune disposition susceptible d’avoir un impact 
 
 <!-- p. 193 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 193 - -->
 
 #### 5.2. Impacts en termes d’égalité entre les femmes et les hommes
 
@@ -4810,7 +4617,6 @@ Le projet de loi modifie le code de procédure pénale. Le code du travail n’e
 
 <!-- p. 194 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 194 - -->
 
 #### 5.4. Impacts outre-mer
 
@@ -4844,7 +4650,6 @@ Il y a lieu ensuite de rapprocher le coût de la prévention (par exemple locati
 
 <!-- p. 195 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 195 - -->
 
 La possibilité pour l’entreprise d’agir en référé en cas de désaccord encadre le dispositif et le sécurise.
 
@@ -4870,7 +4675,6 @@ Les modifications apportées aux pouvoirs d'intervention peuvent, dans le domain
 
 <!-- p. 196 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 196 - -->
 
 #### 5.9. Impacts administratifs
 
@@ -4889,7 +4693,7 @@ b) La fonction appui ressources méthodes (ARM) Les agents ARM seront soit recla
 Les responsables d’unité de contrôle, l'unité régionale d'appui et de contrôle en matière de lutte contre le travail illégal, ainsi que les unités régionales de contrôle des risques particuliers ou les réseaux de risques particuliers, apporteront aux agents des sections territoriales un appui plus solide qu'il n'était possible de le faire auparavant.
 
 <!-- tableau id=p196-t687 pages=196 -->
-c) Les assistants administratifs
+- **Titre** : c) Les assistants administratifs
 
 |  |
 | --- |
@@ -4899,7 +4703,6 @@ c) Les assistants administratifs
 
 <!-- p. 197 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 197 - -->
 
 superflue, au moment où la requalification des contrôleurs en inspecteurs aurait conduit à devoir faire prêter serment à 540 agents dans les 3 ans en sus des recrutements annuels ordinaires.
 
@@ -4929,7 +4732,6 @@ Chaque année, c’est moins de 10 décisions qui font l’objet d’une saisine
 
 <!-- p. 198 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 198 - -->
 
 En outre, l’élargissement des secteurs professionnels et des thèmes en matière d’arrêt de travaux pourrait donner lieu à 2.400 décisions supplémentaires. Pour ces situations nouvelles le non-respect des décisions initiales des agents de contrôle susceptibles de donner lieu à une sanction administrative par le DIRECCTE pourrait être également de l’ordre de 10 %, soit 240 décisions.
 
@@ -4959,7 +4761,6 @@ Par contre les dispositions relatives à l’organisation seront applicables sel
 
 <!-- p. 199 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 199 - -->
 
 Enfin, dès la publication du décret relatif à l'organisation, les DIRECCTE pourront désigner des agents de leur direction en charge de la préparation de la mise en place des futures unités de contrôle.
 
@@ -4989,7 +4790,6 @@ Le droit du travail en Nouvelle-Calédonie relève de la compétence des autorit
 
 <!-- p. 200 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 200 - -->
 
 Le droit du travail en Polynésie relève de la compétence des autorités locales, l’État n’a donc pas vocation à intervenir en la matière (cf. loi organique n° 2004-192 du 27 février 2004 portant statut de l’autonomie de la Polynésie française).
 
@@ -4998,7 +4798,7 @@ Il faut noter que le code du travail de la Polynésie française a été refondu
 #### 6.3. Consultations
 
 <!-- tableau id=p200-t267 pages=200 -->
-a) Consultation du Conseil national de l’inspection du travail (CNIT)
+- **Titre** : a) Consultation du Conseil national de l’inspection du travail (CNIT)
 
 |  |
 | --- |
@@ -5017,7 +4817,6 @@ Le tableau ci-dessous comporte la liste des dispositions du présent projet d’
 
 <!-- p. 201 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 201 - -->
 
 <!-- tableau id=p201-t071 pages=201 -->
 | Article de loi concerné | Base légale (code du travail) | Objet du texte | Catégorie de texte | Administrations concernées + Consultations |
@@ -5032,7 +4831,6 @@ Le tableau ci-dessous comporte la liste des dispositions du présent projet d’
 
 <!-- p. 202 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 202 - -->
 
 En pratique, il est envisagé d’élaborer trois décrets en Conseil d’État :
 
@@ -5040,7 +4838,6 @@ En pratique, il est envisagé d’élaborer trois décrets en Conseil d’État 
 
 <!-- p. 203 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 203 - -->
 
 ### Section 2 - CONTROLE DE LA FORMATION PROFESSIONNELLE (article 21)
 
@@ -5068,7 +4865,6 @@ En réponse à ces constats, le projet d’article de loi propose de renforcer l
 
 <!-- p. 204 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 204 - -->
 
 Par ailleurs, s’agissant de la formation professionnelle continue, le financement  est assuré essentiellement par les entreprises (13 milliards d’euros), mais aussi par les pouvoirs publics (État, Régions, Pôle emploi…) et les ménages. Ce financement fait l’objet de contrôles administratifs et financiers menés  par les services de contrôle des DIRECCTE.
 
@@ -5092,7 +4888,6 @@ Enfin, s’agissant de la formation professionnelle continue, la réforme doit c
 
 <!-- p. 205 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 205 - -->
 
 #### 2. Dispositifs retenus
 
@@ -5116,7 +4911,6 @@ De même si l’article L. 6254-4-1 autorise les agents visés à l’article L.
 
 <!-- p. 206 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 206 - -->
 
 #### 2.2. Renforcement des pouvoirs d’investigation et de sanctions en matière de contrôle de la formation professionnelle continue (II. du projet d’article 21)
 
@@ -5140,7 +4934,6 @@ Cette possibilité ouverte aux agents de contrôle trouvera rapidement une appli
 
 <!-- p. 207 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 207 - -->
 
 (PNCAVT). Elle leur permettra en effet de recueillir des avis ou expertises utiles des Agences régionales de Santé (ARS), d’autorités professionnelles comme les Ordres professionnels nationaux ou régionaux ou comme la Mission Interministérielle de Vigilance et de Lutte contre les Dérives Sectaires (MIVILUDES) pour les aider à apprécier les moyens financiers, techniques et pédagogiques mis en œuvre pour la formation professionnelle continue.
 
@@ -5176,7 +4969,6 @@ Le Pacte national pour la croissance, la compétitivité et l’emploi a fixé l
 
 <!-- p. 208 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 208 - -->
 
 #### 3.7. Impacts sociaux
 
@@ -5208,7 +5000,6 @@ Le Conseil national de la formation professionnelle tout au long de la vie (CNFP
 
 <!-- p. 209 -->
 <!-- entete-page: Partie III - Inspection et contrôle -->
-<!-- pied-page: - 209 - -->
 
 ### Section 3 - MAYOTTE (article 22)
 

@@ -18,14 +18,12 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # Développement et impact du crédit d’impôt recherche : 1983-2011
 
 ## avril 2014
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Résumé
 
@@ -44,7 +42,6 @@ Les modes de soutien public à la R&D des entreprises en France ont fortement é
 Dans les années 1990, la France était, comme les Etats-Unis, parmi les pays qui cumulaient d’importants financements publics directs à la R&D des entreprises et des incitations fiscales. Après la baisse des financements directs, le CIR a été fortement augmenté depuis la seconde moitié des années 2000. En 2011, la créance du CIR a atteint 5,2 Mds € et les financements directs 2,5 Mds, soit un total de 7,7 Mds représentant 0,37% du PIB. Le taux de financement de la R&D des entreprises est revenu à son niveau du début des années 1990, mais les poids respectifs du CIR et des aides directes ont été inversés au sein du policy mix.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 L’utilisation du CIR par les entreprises a beaucoup varié depuis 1983
 
@@ -67,7 +64,6 @@ Malgré les effets négatifs de la désindustrialisation, l’intensité en R&D 
 L’impact de la désindustrialisation sur la structure économique de la France a pesé sur l’intensité en R&D mesurée au niveau macroéconomique (R&D/PIB). Une analyse détaillée montre que cette tendance structurelle est compensée, depuis 2006 et plus fortement depuis 2008, par une intensification des investissements en R&D au niveau sectoriel. Si l’intensité en R&D des secteurs était restée constante depuis 2001, l’effet de structure de la désindustrialisation se serait traduit par une baisse des dépenses de recherche des entreprises à 18 Mds € en 2011. Or, les dépenses observées en 2011 se sont montées à 29 Mds €. Cet écart de 11 Mds € est plus de deux fois supérieur au montant du CIR, qui a été de 5,2 Mds € en 2011. A partir de 2008, l’intensification des dépenses de R&D dans les différents secteurs, industriels et de services, est devenu suffisamment forte pour entraîner un redressement de l’intensité en R&D au niveau macroéconomique, qui atteint 1,48% en 2012. Les entreprises étrangères ont contribué à cette dynamique et identifient le CIR comme facteur d’attraction pour les activités de R&D en France. Parallèlement à l’augmentation de leurs dépenses de R&D, les entreprises ont accru le nombre de chercheurs qu’elles emploient, de 125 000 en 2007 à près de 160 000 en 2012.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 Le renforcement du CIR depuis 2004 a eu un impact avéré sur les dépenses de R&D des entreprises, ce qui exclut l’hypothèse d’un effet d’aubaine
 
@@ -78,7 +74,6 @@ Le CIR est complémentaire d’autres dispositifs en faveur de la R&D et de l’
 La politique française en faveur de la R&D comporte plusieurs dispositifs et les entreprises utilisent souvent plusieurs de ces dispositifs. Ainsi, les Jeunes entreprises innovantes cumulent-elles des exonérations de charges, des subventions à la R&D et le CIR. Les entreprises adhérentes des pôles de compétitivité peuvent faire appel à différents dispositifs pour mener à bien leurs travaux de R&D, notamment le CIR. Une étude récente indique les PME adhérentes aux pôles ont eu plus recours au CIR que des entreprises homologues qui n’ont pas adhéré. Cette étude estime que les PME appartenant à un pôle font plus de R&D que des entreprises similaires hors pôles, sans pouvoir distinguer l’impact spécifique du pôle de celui du CIR. Les dispositifs en faveur de la recherche partenariale entrent aussi en synergie avec le CIR. La politique en faveur de l’innovation combine en effet des incitations à la demande par des entreprises via des contrats de R&D avec des institutions publiques (CIR) avec des incitations à l’offre par des laboratoires (instituts Carnot). Les évaluations d’impact doivent prendre ces interactions en compte afin d’apprécier l’efficacité des différents dispositifs, mais aussi le policy mix en faveur de tel ou tel objectif. Cette règle est particulièrement importante pour les dispositifs dont les objectifs convergent avec ceux du CIR du fait de son poids.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 # Table des matières
 
@@ -120,7 +115,6 @@ La politique française en faveur de la R&D comporte plusieurs dispositifs et le
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 # Liste des tableaux
 
@@ -147,7 +141,6 @@ La politique française en faveur de la R&D comporte plusieurs dispositifs et le
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 # Liste des graphiques
 
@@ -200,14 +193,12 @@ Encadré 8.  Dates de dépôt des déclarations CIR ............................
 Encadré 9. Composantes du coût d’usage de la R&D pour les entreprises .......................................... 80
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 # Introduction
 
 Les analyses empiriques menées dans différents pays et à l’échelle internationale indiquent que les investissements en R&D améliorent les performances des entreprises, qu’elles soient mesurées par la productivité, l’introduction de nouveaux produits ou les exportations. Au niveau individuel, les activités de R&D permettent à l’entreprise d’innover, mais aussi d’accroître sa capacité à absorber des connaissances développées par d’autres et à adopter des innovations. Autrement dit, les activités de R&D des entreprises constituent à la fois un facteur d’innovation et un facteur de diffusion de l’innovation dans une économie. Les entreprises qui conduisent des activités de R&D sont aussi mieux à même de tirer parti d’innovations étrangères. La capacité de croissance par l’innovation d’un pays dépend ainsi en grande partie de l’effort de recherche des entreprises sur son territoire. C’est pourquoi les politiques publiques en Europe cherchent depuis une décennie à stimuler les investissements dans les activités de R&D. Il s’agit d’accroître la capacité de croissance intensive en connaissance dans un contexte mondial où les activités industrielles se sont diffusées et où de nombreux pays investissent dans l’innovation. Cet objectif a été réaffirmé dans le cadre de la démarche stratégique engagée par la Commission Européenne pour 2020, l’Union pour l’innovation. En France, le rôle de l’innovation dans la compétitivité des entreprises et la capacité de croissance nationale a été reconnu, et le renforcement de la capacité d’innovation constitue l’un des axes forts de la politique économique. L’importance des investissements dans la connaissance n’a pas été éclipsée par la crise économique qui s’est déclenchée en 2008. Au contraire, différents pays ont accru leur soutien aux activités de R&D dans le cadre des plans de relance et des stratégies de sortie de crise. La France s’est inscrite dans cette perspective avec le cumul de l’accélération du remboursement des créances de crédit d’impôt recherche (CIR), l’accroissement des aides directes à l’innovation et le Programme d’investissements d’avenir. A la fin des années 2000, la France est ainsi l’un des pays qui apporte le plus de soutien à la R&D des entreprises. Le CIR a été profondément réformé en 2008, devenant assis sur le volume des dépenses déclarées et offrant un taux normal de 30%. Suite à cette réforme, le CIR est devenu le principal financement public des activités de R&D des entreprises en France. En conséquence, il interagit avec tous les autres dispositifs incitatifs en matière de R&D des entreprises. L’évaluation de l’impact du CIR est ainsi non seulement importante du fait des montants de financement public en jeu, mais aussi du fait de son rôle au sein du policy mix de la France en faveur de la R&D et de l’innovation. Le CIR est une mesure dont l’utilisation est connue en détail, notamment à travers la base de données générée à partir des opérations de suivi et de gestion du MESR. Au-delà, le CIR a fait l’objet d’un grand nombre de rapports depuis 2006. Premièrement, de la part des corps de contrôle, IGF et Cour des comptes. Deuxièmement, de la part du Parlement. Enfin, de la part du gouvernement, qui a rendu quatre rapports au Parlement qui avaient été prévus par la loi de programmation de la recherche de 2006 et des lois de finances. Les rapports transmis au Parlement (MESR 2006b, 2008, 2009a, 2010) ont apporté des analyses statistiques sur l’évolution du CIR et développé des thèmes spécifiques comme l’utilisation de plusieurs types d’aide par les entreprises ou l’impact sur l’attractivité de la France pour la R&D. Ils ont aussi rendu compte des travaux d’évaluation d’impact du CIR, ainsi que de travaux similaires menés dans les pays qui disposent de dispositifs fiscaux en faveur de la R&D. Depuis le dernier rapport au Parlement en 2010, les travaux d’évaluation du CIR ont été poursuivis et ont donné lieu à des échanges avec la Cour des comptes dans le cadre de ses travaux en 2012 et  2013 (Cour des comptes 2013). Les études d’impact n’ont pas pu porter sur toutes les années pour lesquelles les données du CIR étaient disponibles en 2013 (soit 2011) car d’autres données d’entreprises nécessaires n’étaient pas encore disponibles. Le présent rapport a ainsi un double objectif. Premièrement, exploiter de manière approfondie les données disponibles sur le CIR dans une perspective historique et jusqu’à l’année 2011. Ces données sont utilisées conjointement avec les données sur les dépenses de R&D des entreprises et sur les autres financements publics des activités de R&D des entreprises. Cela permet de donner une image précise de l’évolution du CIR et de son rôle dans le policy mix en faveur de la R&D. Cela permet aussi de fournir une analyse approfondie de l’évolution de l’intensité en R&D privée en France, qui s’est redressée depuis 2008. Deuxièmement, le rapport propose une synthèse des évaluations d’impact du CIR, y compris la dernière étude commissionnée par le MESR qui a pu s’appuyer sur les données 2008 et 2009, donc après la réforme. Là encore, il s’efforce de prendre en compte l’existence d’autres dispositifs de politique publique en faveur de la R&D et de l’innovation. Le rapport comporte 4 chapitres. Le chapitre 1 revient sur le rôle des dépenses de R&D privée dans le potentiel de croissance des pays à hauts revenus. Il précise pourquoi et comment les politiques publiques soutiennent les dépenses de R&D des entreprises. Le policy mix de la France dans ce domaine a fortement changé depuis vingtaine d’années, au profit du CIR. Le chapitre 2 détaille l’évolution du CIR entre 1983 et 2011. Il souligne le contraste entre la décennie 1990 au cours de laquelle le CIR a enregistré une certaine désaffection de la part des entreprises et la dernière décennie. Ce chapitre fournit des statistiques détaillées sur l’utilisation du CIR et des financements directs à la R&D par les entreprises jusqu’en 2011. Des données détaillées sont fournies sur l’utilisation des différentes dispositions du CIR. Le chapitre 3 analyse l’évolution des dépenses de R&D des entreprises en France au cours de la décennie 2001-2011. Il souligne le rôle de la composition sectorielle de l’économie pour expliquer l’intensité en R&D de la France. Le chapitre propose ensuite une analyse approfondie de la dynamique de l’intensité en R&D de la France et du rôle de la désindustrialisation au cours de la décennie 2000. Ce chapitre souligne qu’à partir de 2008 la France a connu un redressement de l’intensité en R&D privée malgré la désindustrialisation. Cette dynamique s’est accompagnée d’une augmentation du nombre de chercheurs dans les entreprises. Le chapitre 4 traite plus spécifiquement des études d‘évaluation d’impact du CIR sur les dépenses de R&D des entreprises. Il présente les résultats de l’étude la plus récente qui évalue à la fois l’impact du CIR et l’impact des subventions à la R&D. Le chapitre aborde aussi la question de l’évaluation de l’impact du cumul de différents dispositifs d’aide par certaines entreprises. La conclusion synthétise les résultats sur le rôle du CIR dans la politique publique. Elle envisage les nouvelles analyses qui peuvent contribuer à approfondir l’évaluation de l’impact du CIR et au-delà de la politique en faveur de la R&D et de l’innovation.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 # Chapitre 1 Pourquoi et comment soutenir les dépenses de R&D des entreprises ?
 
@@ -218,7 +209,6 @@ Les politiques publiques cherchent à stimuler l’innovation comme facteur esse
 Les entreprises investissent dans les activités de R&D dans la mesure où elles en attendent une amélioration de leurs performances et de leur positionnement concurrentiel. Les résultats de leurs efforts de R&D génèrent des connaissances qui nourrissent la capacité d’innovation de l’entreprise de deux manières. Premièrement, des connaissances directement utilisables pour obtenir des résultats et générer des innovations, de produits ou de procédés. Deuxièmement, des connaissances qui renforcent la capacité d’absorption et d’ouverture efficace aux connaissances externes. Etant donné que le stock de connaissances de l’entreprise s’appuie à la fois sur les efforts de R&D internes et sur l’absorption de résultats externes (graphique 1), les investissements en matière de R&D et d’innovation de l’entreprise doivent veiller à assurer une bonne capacité d’absorption. Ainsi, les entreprises les plus innovantes, notamment dans les secteurs intensifs en recherche, tirent parti de travaux de recherche de base menés en interne ou en coopération1. Graphique 1. Impact de la R&D d’une entreprise sur ses performances et sur les
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 connaissances externes
 
@@ -227,7 +217,6 @@ Sources : élaboration à partir de la littérature économique Au-delà de leur
 [^1]: 1 Voir (Leten et al. 2010), Weick et Jain (2014).
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Les risques présentés par certains projets de R&D constituent des motivations complémentaires d’intervention publique. Le risque peut être trop important et à trop long terme pour être assumé par un ou quelques acteurs privés dans la mesure où le financement par les marchés de ce type de projet est difficile. L’Etat qui a la capacité de mutualiser les risques, peut alors chercher à inciter les acteurs à les prendre. De plus, des phénomènes d’asymétrie d’information entre entrepreneurs et créanciers peuvent empêcher des projets de R&D pourtant rentables, d’être financés. Par ailleurs, les politiques de soutien à la R&D des entreprises ont été influencées par le contexte de la mondialisation et l’émergence de réseaux mondiaux d’innovation. L’internationalisation des activités de R&D des entreprises a d’abord été suscitée par le développement de la demande et des capacités de production dans de nouveaux pays. La Chine, mais aussi d’autres pays en rattrapage où le dynamisme de la croissance a attiré des unités de production, qui elles-mêmes appellent des activités de développement technique pour assurer l’adaptation aux spécificités de la demande locale et des conditions de production. L’internationalisation de la R&D résulte cependant aussi de l’attraction exercée par les capacités scientifiques et techniques disponibles à l’étranger. Le développement de réseaux mondiaux d’innovation à la configuration mouvante ont fait de l’attractivité pour les activités de R&D un enjeu de plus en plus central pour les politiques publiques2. Cette préoccupation n’est certes pas complètement nouvelle, mais elle s’est nettement affirmée avec l’évolution de la mobilité des activités de R&D des entreprises depuis une vingtaine d’années. Les politiques publiques cherchent ainsi à favoriser les dépenses de R&D sur leur territoire de la part des entreprises locales et des entreprises étrangères.
 
@@ -242,14 +231,12 @@ Des nombreux travaux ont estimé l’impact des investissements en R&D des entre
 [^2]: 2 Pour une revue des contributions et données récentes, voir Sachwald (2013).
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Des travaux plus nombreux ont estimé l’impact des dépenses de R&D sur la propension à innover des entreprises d’une part et l’impact de l’innovation sur les performances des entreprises d’autre part. Différentes analyses empiriques ont établi un impact positif des dépenses de R&D des entreprises sur leurs performances en matière d’innovation. Des analyses récentes sur données françaises, néerlandaises ou canadiennes montrent que les entreprises qui ont effectué de la R&D de manière continue dans un passé proche ont une probabilité plus forte d’introduire un produit nouveau et/ou d’avoir un chiffre d’affaires innovant plus élevé (Raymond et al. 2013, Rosa et Mohnen 2013). Conte et Vivarelli (2013) montrent aussi, à partir de données italiennes, que l’investissement en R&D augmente la probabilité de l’entreprise de générer des innovations de produit. L’intensité en R&D de l’entreprise3 a en outre un impact positif sur le montant du chiffre d’affaires innovant en France et aux Pays-Bas (Raymond et al. 2013). Ces études récentes confirment ainsi que les entreprises qui conduisent régulièrement des travaux de R&D tendent à être les plus innovantes. Une analyse sur données françaises a notamment montré que ce sont les entreprises qui conduisent des travaux de R&D qui sont les pionnières sur leur marché, plutôt que les « imitatrices » (MENESR, 2007). Or, c’est l’introduction de produits nouveaux pour le marché qui permet d’augmenter significativement les ventes de l’entreprise, alors que l’introduction de produits nouveaux seulement pour l’entreprise a un impact beaucoup plus faible (Isogawa et al. 2012). Les entreprises qui investissent en R&D et sont des pionnières sur leurs marchés conduisent aussi des innovations organisationnelles et de marketing. Innovations technologiques et non-technologiques ne doivent donc pas être opposées, même si les secondes sont plus fréquentes que les premières, notamment dans les secteurs de services. Une étude allemande confirme les interactions positives entre innovations technologiques et non-technologiques : les innovations marketing coïncident souvent avec des innovations de produits et les innovations organisationnelles tendent à accompagner des innovations de procédé (Schmidt et Rammer 2007). Si les dépenses de R&D ont un impact positif sur les innovations de produit, l’acquisition de technologies (brevets par exemple) influence plutôt les innovations de procédés (Conte et Vivarelli 2013). Par ailleurs, l’acquisition de technologie tend à avoir un impact supérieur sur les innovations de procédés et les ventes de produits innovants pour les petites entreprises. Les dépenses de R&D s’avèrent elles fondamentales pour stimuler l’innovation de produit, que ce soit dans les petites ou les grandes entreprises. L’impact de la R&D est cependant plus fort sur le chiffre d’affaires innovant pour les grandes entreprises. Les études qui mesurent l’impact de l’innovation sur la productivité ou les exportations de l’entreprise trouvent un impact positif. Dans sa recension des travaux sur ce sujet, Hall (2011) souligne que de nombreuses études économiques ont mesuré un impact positif et significatif de l’innovation de produit sur la productivité des entreprises. Il y a potentiellement des liens de causalité réciproques entre innovation et productivité et certaines analyses se sont attachées à montrer que c’est bien l’innovation de produit qui a un impact positif sur la productivité du travail et non l’inverse (Raymond et al. 2013). Isogawa et al. (2012) montrent à partir de données japonaises que l’innovation de produit a un impact positif sur le niveau de productivité de l’entreprise, mais que cet impact n’est significatif que si l’innovation est nouvelle pour le marché et non pour la seule entreprise, c’est-à-dire dans les cas où elle est imitatrice. Plus généralement, il est intéressant de distinguer les types d’innovation, même si cette question est empiriquement difficile (Hall, Mairesse et Mohnen, 2009). Différents travaux ont aussi cherché à mesurer l’impact de l’innovation sur les exportations des entreprises. Exporter implique généralement une adaptation aux exigences des marchés étrangers en termes de qualité et/ou de compétitivité-coût. En conséquence, les décisions d’exporter et d’innover peuvent être simultanées. Cette analyse générale a été confirmée dans le cas de la France (Bellone et Guillou 2010, Bouvier 2012) et du Royaume-Uni (Ganotakis et Love 2011) par exemple. L’analyse de l’impact spécifique de l’innovation sur les exportations suppose donc de  contrôler l’endogénéité potentielle entre innovation et exportation. Différents travaux ont abordé cette problématique et ont  conclu que l’introduction d’innovations de produit a un impact positif et significatif sur la probabilité d’exporter4 ou sur l’intensité de l’exportation (Bocquet et Musso, 2011 ; Lachenmaier et Woessmann, 2006). Quelques études n’ont cependant pas mesuré d’impact significatif de l’innovation sur les exportations5.
 
 [^3]: 3 Dépenses de R&D par employé.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 \1. 2. 2 Evaluation du rendement social de la R&D
 
@@ -258,7 +245,6 @@ Les connaissances générées par les activités de R&D des entreprises ne sont 
 [^4]: 4 Voir Cassiman et Martinez-Ros (2005), Caldera (2010), Becker et Egger (2007), Bocquet et Musso (2011), Ganotakis et Love (2011). 5 Damijan et al. (2008), Van Beveren et Vandenbussche (2009). 6 Les estimations du rendement social varient plus d’une méthode à l’autre ou d’un échantillon à l’autre que celles du rendement privé.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Des analyses plus précises des processus d’innovation des entreprises suggèrent que certains projets de R&D génèrent plus d’externalités que d’autres. Ainsi, les projets d’innovation radicale représentent à la fois plus de risques et génèrent plus de connaissances nouvelles. Ils impliquent aussi désormais souvent des pratiques d’innovation ouverte. Les entreprises pionnières, qui introduisent les innovations sur le marché, s’appuient à la fois sur des interactions avec leurs clients et avec la recherche académique. Les entreprises imitatrices utilisent elles relativement plus leurs fournisseurs et leurs concurrents comme source d’information pour innover (MENESR, 2007). Les entreprises qui ont adopté une stratégie d’innovation ouverte (qui ont acheté et/ou vendu des services de R&D à d’autres entreprises) sont plus innovantes que les entreprises qui effectuent leur R&D uniquement en interne (Lokshin et al. 2008, Rosa et Mohnen 2013). Les grandes entreprises ont une probabilité plus élevée d’adopter une stratégie d’innovation ouverte que les petites (Rosa et Mohnen 2013). Les entreprises qui ont atteint la frontière technologique dans leur secteur bénéficiant moins des externalités provenant d’autres entreprises, elles ont intérêt à collaborer avec des universités étrangères (Monjon et Waelbroeck 2003). Les analyses empiriques mesurent les externalités positives des activités de R&D des entreprises et les facteurs qui peuvent les amplifier. Elles indiquent aussi que les coopérations en matière de R&D et les pratiques d’innovation ouverte ont un impact positif sur l’innovation, notamment sur la propension à générer des innovations radicales. Ces analyses confirment ainsi la pertinence des politiques publiques de soutien à la R&D des entreprises et aux pratiques de recherche collaborative, notamment avec les institutions publiques de recherche. Les politiques publiques de nombreux pays ont développé des dispositifs incitatifs spécifiques dans ce domaine de façon à favoriser la complémentarité entre recherche publique et privée et à stimuler les transferts de technologie. Il faut cependant noter que les analyses empiriques soulignent aussi l’importance pour le succès de pratiques d’innovation ouverte, de cultiver la capacité d’absorption de l’entreprise.
 
@@ -267,7 +253,6 @@ Des analyses plus précises des processus d’innovation des entreprises suggèr
 Les politiques publiques qui visent à inciter les entreprises à accroître leurs dépenses de R&D en réduisant le coût de la R&D utilisent deux grands types d’instruments : le financement direct (subventions) et le financement indirect ou fiscal (crédit d’impôt, déduction majorée). Chacun présente des spécificités, des points forts et des points faibles. Comme d’autres pays, la France utilise les deux types d’incitation à la R&D. Il faut donc apprécier le dosage de chacun des instruments au sein d’un policy mix qui dépend des spécificités de l’économie nationale et des priorités de la politique publique. L’instrument fiscal est transversal et crée un environnement plus favorable à l’investissement en R&D pour toutes les entreprises, quel que soit leur âge, leur taille ou leur secteur d’activité. Il laisse le choix des projets de R&D aux entreprises, ce qui peut être un avantage dans un contexte de progrès technologique rapide et de multiplication des combinaisons entre technologies et secteurs pour innover. Les subventions semblent elles mieux adaptées à des interventions ciblées, sur un projet, un secteur ou une catégorie d’entreprises, faisant face par exemple à des externalités ou des risques particulièrement élevés. Elles supposent d’une part que les autorités publiques sont en mesure d’identifier les secteurs et les projets pertinents et d’autre part qu’elles disposent de ressources et compétences suffisantes pour instruire les dossiers.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Graphique 2. Financements publics à la R&D des entreprises en France,
 
@@ -308,21 +293,18 @@ Total financements directs dont défense dont civil CIR
 Sources : MESR- DGRI-C1et DGESIP/DGRI-SIES-C1
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 Depuis le début des années 1990, la France, comme d’autres pays de l’OCDE, a modifié son policy mix en faveur des activités de R&D des entreprises, d’abord en réduisant les aides directes, puis en renforçant les aides fiscales (graphique 2). La comparaison des graphiques 2 et 3 souligne que cette évolution a été plus nette en part du PIB qu’en montant des aides publiques. En pourcentage du PIB, le financement public de la R&D a baissé de près de 0,12% au début des années 1990, pour augmenter de 0,22% entre 2004 et 2008 (graphique 3). Après la baisse des financements directs au cours des années 1990, le taux est resté relativement stable autour de 0,15% du PIB, avant une nouvelle baisse du financement de la R&D de défense. En conséquence, le financement de la R&D de défense, longtemps resté deux fois plus important que celui de la R&D civile, est devenu équivalent autour de 0,05% du PIB. A l’inverse, l’intensité de l’aide fournie par le CIR a augmenté à partir de 2004, devenant plus forte que l’intensité des subventions à la R&D civile dès 2005 et plus forte que l’ensemble des financements directs à partir de 2008. Au total, l’ensemble des financements publics de la R&D des entreprises retrouve son niveau du début des années 1990 à la fin de la décennie 2000, mais avec un policy mix inversé entre les aides directes et indirectes. Cette évolution du policy mix peut s’expliquer par des tendances de fond. Dans les pays où la R&D de défense était importante, le financement public a été réduit dans les années 1990 avec la fin de la guerre froide. Plus généralement, différentes analyses des systèmes d’innovation ont souligné l’importance de l’environnement des affaires et des écosystèmes favorables à la créativité et à la prise de risque pour stimuler les dépenses de R&D et d’innovation. Or, ces caractéristiques transversales des économies nationales ne reposent pas sur des subventions ciblées. Par ailleurs, la complexité des processus d’innovation et le caractère pluri-technologique de nombreuses innovations peuvent justifier un soutien général aux dépenses de R&D qui génèrent des externalités pour l’ensemble de l’économie sans que les secteurs les plus bénéficiaires soient identifiés à l’avance. Enfin, dans le contexte de l’internationalisation des activités de R&D, le renforcement des aides fiscales traduit en partie la concurrence à laquelle se livrent les pays pour attirer de nouvelles implantations de centres de R&D. Les instruments de financement direct ont eux-mêmes évolué en faveur de d’incitations aux projets de R&D collaborative (projets ANR thématiques, pôles de compétitivité, projets ISI notamment). Au début des années 2000, la France se trouvait, avec les Etats-Unis, dans la catégorie des pays qui cumulaient des financements publics directs aux entreprises importants et des incitations fiscales non négligeables (Jaumotte et Pain 2005, Lhuillery 2005). Depuis le milieu des années 2000, la réduction de l’intensité des financements publics directs à la R&D a été plus que compensée par la très forte augmentation du CIR. Ainsi en 2011, le total des financements publics à la R&D des entreprises en France a atteint 0,38% du PIB, soit le taux le plus élevé après la Russie et la Corée du Sud (OCDE 2013). L’importance relative des aides à la R&D en France est ainsi devenue sensiblement plus élevée qu’aux Etats-Unis.
 
 L’importance du financement public peut aussi être mesurée en proportion de la R&D des entreprises. En 2007, les financements publics directs à la R&D des entreprises se montaient à 2,7 milliards € et la créance CIR à 1,8 milliards, soit un total de 4,5 milliards.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Les dépenses de R&D exécutées par les entreprises (DIRDE) ayant été cette même année de 24,7 milliards €, le taux de financement total a été de 18,2%. En 2011, les financements directs ont atteint 2,3 milliards € et la créance du CIR à 5,2 milliards, portant le total à 7,4 milliards et le taux de financement public à 26% de la DIRDE7. Entre 2007 et 2011, le taux de financement public total à la R&D a donc augmenté de 0,14 points de PIB et de plus de 8 points de DIRDE. Il s’agit d’une moyenne nationale, les taux pouvant varier sensiblement par secteur et par taille d’entreprise8.
 
 [^7]: 7 La DIRDE s’est élevée à 28,851 Mds€. 8 Voir la section 1.3 pour la discussion de la variation du taux de financement public par taille d’entreprise.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 # Chapitre 2 Utilisation des aides à la R&D par les entreprises en France
 
@@ -337,10 +319,9 @@ En 1983, la France a introduit un crédit d’impôt assis sur l’augmentation 
 [^9]: 9 Même si les crédits négatifs pouvaient être annulés pour certaines années.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 <!-- tableau id=p022-t146 pages=22 -->
-Tableau 1. Principales évolutions du mode de calcul du CIR*, 1983-2011
+- **Titre** : Tableau 1. Principales évolutions du mode de calcul du CIR*, 1983-2011
 
 | Date de début | Formule de calcul à partir de l’accroissement des dépenses éligibles (D) | Taux sur le volume des dépenses de R&D | Plafond |
 | --- | --- | --- | --- |
@@ -360,7 +341,6 @@ Tableau 1. Principales évolutions du mode de calcul du CIR*, 1983-2011
 * L’évolution détaillée du dispositif est retracée par l’annexe 1. ** Les plafonds exprimés en francs dans les textes avant 2000 ont été convertis. Source : MESR-DGRI-C1 Le graphique 5 mesure tout d'abord, l’effet du CIR sur le coût d’usage de la R&D. Cet effet a eu tendance à augmenter fortement : lorsque l'on tient compte de la législation fiscale, et de celle du CIR au premier chef, mais aussi de l'évolution des taux d'intérêt et des subventions à la R&D, le coût d'usage d'un euro de capital de R&D est passé ainsi de 6 centimes d'euros en moyenne au début des années 1980 à 21 centimes en 2007. Il montre aussi que la réduction du coût de la R&D due au CIR s’est amoindrie du début des années 1990 à 2003 (écart entre la courbe rouge et la courbe bleue). Le renforcement du CIR depuis 2004 a au contraire rendu la mesure beaucoup plus attractive pour les entreprises. Le graphiques 5 montre bien la rupture introduite par le CIR en volume facteur de réduction du coût de la R&D dès 2004, puis beaucoup plus radicalement à partir de 2008. Le graphique 4 souligne l’accroissement continu du nombre de déclarants depuis l’introduction d’une part en volume en 2004 et l’augmentation particulièrement forte (35%) en 2008. Le nombre de bénéficiaires suit la même tendance mais est inférieur car les groupes fiscalement intégrées cumulent le CIR de leurs filiales (encadré 1 p. 25). Notons qu’il existe de nombreux groupes de petite taille avec une ou deux filiales.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Graphique 4. Nombre de déclarants et de bénéficiaires du CIR, 1983-2011
 
@@ -371,7 +351,6 @@ les subventions à la R&D, 1978-2008
 * Coût réel, exprimé en centimes d’euro pour l’utilisation d’une unité de R&D. Voir l’annexe 4 pour obtenir plus de précisions. Source : Mulkay et Mairesse (2011)
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Les entreprises ont logiquement répondu au renforcement du CIR en y ayant massivement recours. D’autant plus que l’augmentation de l’incitation fiscale s’est accompagnée d’une amplification des activités d’information et de conseil aux entreprises de la part du MESR et des autres acteurs de la politique en faveur de la R&D et de l’innovation. Les pôles de compétitivité ont ainsi joué un rôle actif pour inciter les entreprises à utiliser le CIR (Bellégo et Dortet-Bernadet 2013)10. Les entrées et sorties du CIR sont nombreuses. Les causes des sorties sont variées : activité de R&D non continue, cessation d’activité de l’entreprise... La conséquence du point de vue du dispositif est que la population qui connaît et pratique le CIR est en fait sensiblement supérieure au nombre d’entreprises qui le pratiquent une année donnée.
 
@@ -386,7 +365,6 @@ Les tableaux 2 et 3 permettent tout d’abord de comparer le nombre de bénéfic
 [^10]: 10 Sur les interactions entre dispositifs, voir la section 4.3.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Ces sociétés peuvent néanmoins être des filiales de groupes et ne sont donc pas nécessairement indépendantes dans un sens économique.
 
@@ -395,12 +373,9 @@ Ces sociétés peuvent néanmoins être des filiales de groupes et ne sont donc 
 Dans le CIR la notion d’entreprise indépendante est entendue en référence à l’intégration fiscale des groupes. Le régime de l’intégration fiscale est défini à l’article 223 A du Code Général des Impôts. C’est une option que peut prendre une société mère pour intégrer dans le calcul de son bénéfice fiscal les bénéfices de ses filiales détenues à plus de 95 %. La société mère paye ainsi l’impôt des sociétés pour l’ensemble de ses filiales intégrées. Dans le cas du CIR, les filiales déclarent les dépenses de R&D et calculent leur CIR, la société mère cumulant les crédits d’impôt de ses filiales. Le tableau 3 identifie lui des entreprises économiquement indépendantes dans la mesure où il utilise les définitions des PME et des ETI de la Loi de de l’économie de 2008 (voir le glossaire p 81-83). Ainsi, certaines entreprises de moins de 250 salariés du tableau 2 sont intégrées dans des groupes pour le tableau 3, ce qui réduit le nombre de PME dans ce dernier. De même pour certaines ETI. Le nombre de grandes entreprises est en revanche plus élevé dans le tableau 3 que dans le tableau 2. Au-delà de ces différences et du fait que les deux tableaux résultent de processus de recueil des données distincts (déclaration fiscale et enquête statistique), leur rapprochement indique que la très grande majorité des entreprises qui ont des activités de R&D utilisent le CIR. L’écart entre les dépenses déclarées au CIR et le total des dépenses de R&D des entreprises (DIRDE) s’explique par les modalités de détermination des dépenses éligibles (soustraction des subventions de l’assiette, plafonnement des dépenses externes combiné à une non-déclaration chez des sous-traitants, de prise en compte des investissements à travers les amortissements). Les deux tableaux permettent aussi d’analyser la distribution par taille d’entreprise des dépenses déclarées au CIR et des dépenses de R&D. La part des groupes, y compris leurs filiales, représente 61% des dépenses de R&D en France (tableau 3). Les entreprises de plus de 5 000 salariés représentent 37,5% des dépenses déclarées au CIR (tableau 2). La différence s’explique notamment par le fait que certaines de leurs filiales sont comptabilisées séparément comme des PME ou des ETI, comme expliqué ci-dessus. De plus, ce sont les grandes entreprises qui sont le plus touchées par les plafonds de dépenses externalisées. En 2011, les entreprises fiscalement indépendantes de moins de 250 salariés ont reçu 25% du CIR alors qu’elles n’avaient déclaré que 23% des dépenses éligibles. A l’inverse, les entreprises bénéficiaires de plus de 5 000 salariés ont reçu 33% du CIR alors qu’elles ont représenté 38% des dépenses déclarées. Plus généralement, le taux de financement par le CIR diminue régulièrement à mesure que les effectifs augmentent, des plus petites entreprises de moins de 10 salariés au plus grandes (tableau 1, dernière colonne). Le tableau 2 souligne à quel point les petites, voire les très petites entreprises sont nombreuses à déposer une déclaration. Leur nombre a très fortement augmenté depuis la réforme de 2008. En 2011, plus de 5 000 entreprises de moins de 10 salariés et plus de 13 000 de moins de 250 salariés ont déposé une déclaration, représentant 90% du total des déposants.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
-
-#### Tableau 2. Distribution des bénéficiaires, des dépenses déclarées et du CIR par taille d’entreprise, 2011
 
 <!-- tableau id=p026-t097 pages=26 -->
-Tableau 2. Distribution des bénéficiaires, des dépenses déclarées et du CIR par taille d’entreprise, 2011
+- **Titre** : Tableau 2. Distribution des bénéficiaires, des dépenses déclarées et du CIR par taille d’entreprise, 2011
 
 | Effectif | Entreprises bénéficiaires1 › Nombre | Entreprises bénéficiaires1 › Part › % | Entreprises bénéficiaires1 › Indépendantes2 › % | Dépenses déclarées › Montant › Millions € | Dépenses déclarées › Part › % | Dépenses déclarées › Indépendantes2 › % | CIR › Montant › Millions € | CIR › Part › % | CIR › Indépendantes2 › % | CIR/ dépenses déclarées % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -415,17 +390,17 @@ Tableau 2. Distribution des bénéficiaires, des dépenses déclarées et du CIR
 | non renseigné3 | 346 | 2,3 | 1,4 | 167 | 0,9 | 0,5 | 54 | 1,1 | 0,6 | n.d |
 | Total | 14 882 | 100 | 80,9 | 18 388 | 100 | 32,4 | 5 166 | 100 | 35,2 | 28,1 |
 
+- **Source** : Base GECIR mai 2013, MESR-DGRI-C1
+
 \1. Le nombre de bénéficiaires est inférieur à celui des déclarants car les groupes cumulent le CIR de leurs filiales. Les effectifs sont ceux des bénéficiaires (somme des effectifs des filiales pour les groupes fiscalement intégrés).
 
 \2. Entreprise fiscalement indépendante : voir la définition à l’encadré 1. Lecture : 80,9% des entreprises bénéficiaires sont fiscalement indépendantes.
 
 \3. Le croisement avec la base Esane de l’INSEE a permis de diviser par quatre le nombre d’entreprises non renseignées persistant après l’interrogation de la base Diane.
-
-Source : Base GECIR mai 2013, MESR-DGRI-C1
 <!-- /tableau -->
 
 <!-- tableau id=p026-t370 pages=26 -->
-Tableau 3. Entreprises ayant une activité interne de R&D et dépenses intérieures de R&D par catégorie d’entreprises en 2010
+- **Titre** : Tableau 3. Entreprises ayant une activité interne de R&D et dépenses intérieures de R&D par catégorie d’entreprises en 2010
 
 |  | Nombre d’entreprises* | Dépenses de R&D (DIRDE) en Md € | Part dans le total des dépenses de R&D |
 | --- | --- | --- | --- |
@@ -434,18 +409,16 @@ Tableau 3. Entreprises ayant une activité interne de R&D et dépenses intérieu
 | Grandes entreprises | 200 | 16,8 | 61,3% |
 | Ensemble | 13 000 | 27,4 | 100% |
 
-* Arrondi à la centaine.
+- **Note** : * Arrondi à la centaine.
+- **Source** : MESR (2013b)
 <!-- /tableau -->
 
-Source : MESR (2013b)
-
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 De plus, une part non négligeable des déposants déclarent des dépenses de faible, voire très faible montant. Près de 2 000 entreprises déclarent des dépenses qui génèrent un crédit inférieur à 10 000 euros (tableau 4).
 
 <!-- tableau id=p027-t188 pages=27 -->
-Tableau 4. Distribution des montants de CIR en 2011
+- **Titre** : Tableau 4. Distribution des montants de CIR en 2011
 
 |  | Montant de CIR en € | Nombre de déclarants1 |
 | --- | --- | --- |
@@ -464,7 +437,6 @@ Lecture. 1er décile : en 2011, 1816 entreprises, soit 10% du nombre de déclara
 [^11]: 11 Sur le cumul des aides à la R&D, voir la section 4.3.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 ### Graphique 7. Distribution des dépenses de R&D et des financements publics par taille d’entreprises, 2011
 
@@ -531,7 +503,7 @@ Au total, le tableau 5 montre que les PME bénéficient d’un taux de financeme
 Tableau 5. Distribution des financements publics à la R&D par taille d’entreprise,
 
 <!-- tableau id=p028-t522 pages=28 -->
-milliards €, 2010
+- **Titre** : milliards €, 2010
 
 |  | PME | ETI | ETI |  | Grandes entreprises | Ensemble | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,7 +521,6 @@ milliards €, 2010
 \2.  Ministère de la défense y compris CEA militaire 3. Taux de financements publics en pourcentage de la DIRDE de la catégorie d’entreprises Source : MESR (2013b)
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 ### 2. 3 Evolution des dépenses déclarées et du CIR par secteur d’activité
 
@@ -560,10 +531,9 @@ Le tableau 6 présente, pour l’année 2011, la distribution sectorielle des d�
 Les sociétés de holding sont définies comme des entités qui détiennent les actifs (possèdent le contrôle des fonds propres) d’un groupe de sociétés filiales et dont la principale activité est d’être propriétaire de ce groupe. Les sociétés de holding ne fournissent aucun autre service aux entreprises dans lesquelles elles détiennent des fonds propres, en d’autres termes, elles n’administrent pas ou ne gèrent pas d’autres entités (Nomenclature d’activités NAF 2008, accessible sur le site de l’INSEE http://www.insee.fr/fr/methodes/default.asp?page=nomenclatures/naf2008/naf2008.htm ). La plupart des sociétés de holdings bénéficiaires du CIR, dont l’activité est classée parmi les activités de services financiers selon la nomenclature de la déclaration CIR, contrôlent des entreprises industrielles ou de services non financiers. D’un point du vue légal et tel que réglementé par le Code Général des Impôts (Article 223 O-1-b), le crédit d'impôt est déterminé au niveau de chaque filiale de groupe. Mais la société mère se substitue aux filiales pour l'imputation des crédits d'impôt dégagés par chaque société du groupe. Le CIR est ainsi imputé sur le montant de l'impôt sur les sociétés dont la société mère est redevable pour le groupe. La loi ne donne pas d’indication concernant les modalités de cette distribution interne au groupe. Cela relève en effet des conventions d’intégration par lesquelles les sociétés d’un groupe prévoient de régler leurs contributions respectives aux diverses impositions. Le secteur des services en R&D représente aussi des activités de recherche dans des domaines divers. Par ailleurs, certaines filiales de groupe spécialisées en R&D sont classées dans ce secteur, ce qui constitue une source de minoration des dépenses déclarées et du CIR des secteurs concernés. La partie droite du tableau 6 fournit la distribution des dépenses déclarées et du CIR 2008 compte tenu de la réaffectation du CIR des sociétés ne déclarant pas de dépenses éligibles (holdings…) et des sociétés de services utilisés dans les secteurs industriels (principalement de services de recherche et développement). Cette réaffectation permet de rendre compte de la distribution des dépenses déclarées par secteur et du CIR en fonction de ces dépenses. La méthode est expliquée par l’encadré 3. La réaffectation des dépenses de R&D aux sociétés déclarantes permet de vérifier que les holdings gèrent des activités qui relèvent largement de l’industrie. La part des industries manufacturières dans les dépenses déclarées passe ainsi de 55 à 64%. La part du secteur « pharmacie, parfumerie, entretien » augmente tout particulièrement, à la fois du fait de la réaffectation des dépenses déclarées par des sociétés intégrées à des holdings et du fait de la réaffectation des dépenses de sociétés dont l’activité principale est la R&D dans le domaine pharmaceutique. Son CIR augmente encore plus fortement que ses dépenses.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 <!-- tableau id=p030-t119 pages=30 -->
-Tableau 6. Distribution des dépenses de R&D et du CIR par activité en 2011, %
+- **Titre** : Tableau 6. Distribution des dépenses de R&D et du CIR par activité en 2011, %
 
 |  | Avec la nomenclature des déclarations › Dépenses déclarées | Avec la nomenclature des déclarations › CIR | Après réaffectation des secteurs holdings et R&D › Dépenses déclarées | Après réaffectation des secteurs holdings et R&D › CIR |
 | --- | --- | --- | --- | --- |
@@ -587,9 +557,8 @@ Tableau 6. Distribution des dépenses de R&D et du CIR par activité en 2011, %
 | Autres secteurs** | 1,3 | 0,6 | 1,9 | 2,0 |
 | Total | 100 | 100 | 100 | 100 |
 
-* Pour les groupes fiscalement intégrés, la holding reçoit la totalité du CIR des filiales qui effectuent la R&D et remplissent une déclaration. Les groupes concernés et qui sont comptabilisés sur cette ligne appartiennent essentiellement à des secteurs manufacturiers (automobile, pharmacie…).
-
-** « Agriculture, sylviculture et pêche » et « Bâtiment et travaux publics » Source : Base GECIR octobre 2013,  MESR-DGRI-C1 (voir l’annexe 1)
+- **Note** : * Pour les groupes fiscalement intégrés, la holding reçoit la totalité du CIR des filiales qui effectuent la R&D et remplissent une déclaration. Les groupes concernés et qui sont comptabilisés sur cette ligne appartiennent essentiellement à des secteurs manufacturiers (automobile, pharmacie…).
+- **Note** : ** « Agriculture, sylviculture et pêche » et « Bâtiment et travaux publics » Source : Base GECIR octobre 2013, MESR-DGRI-C1 (voir l’annexe 1)
 <!-- /tableau -->
 
 ### Encadré 3. Méthode pour la réaffectation du CIR aux sociétés déclarantes
@@ -597,14 +566,13 @@ Tableau 6. Distribution des dépenses de R&D et du CIR par activité en 2011, %
 Etape 1. Réaffectation du CIR des sociétés mères qui ne déclarent pas de dépenses éligibles Le CIR est réaffecté dans les secteurs des filiales déclarantes des sociétés mères qui elles-mêmes ne déclarent pas de dépenses éligibles. Deux types de sociétés se trouvent dans ce cas : la plupart des sociétés classées dans le secteur « Activités des sociétés de holdings » ; certaines sociétés mères classées dans d’autres secteurs, et notamment dans « Services bancaires et assurances ». Le CIR a été calculé en appliquant au montant des dépenses déclarées par les filiales le ou les taux auxquels elles ont droit *. Etape 2. Réaffectation du CIR des sociétés de holdings déclarant des dépenses éligibles Certaines sociétés de holdings déclarent des dépenses éligibles : ces dépenses représentent 4,7% des dépenses déclarées (tableau 6, colonne de gauche). Le montant du CIR correspondant à ces dépenses a été affecté au secteur de la filiale déclarant le plus de dépenses. A la suite de cette réaffectation, la part du CIR de nombreux secteurs augmente car ils se voient réaffectés le CIR des filiales des holdings et des sociétés mères appartenant à d’autres secteurs et ne déclarant pas de dépenses éligibles. Le secteur « Services bancaires et assurances » voit à l’inverse sa part du CIR diminuer sensiblement. Ceci s’explique par le fait que de nombreuses entreprises du secteur ne déclarent pas de dépenses tout en percevant le CIR de leurs filiales.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Etape 3. Traitement des activités de recherche et développement Une part non négligeable du CIR réaffecté au terme des étapes 1 et 2 vient grossir la part reçue par le secteur « Recherche et développement ». Ce secteur rassemble des entreprises dont l’activité principale est la fourniture de services de R&D. Parmi ces entreprises, un certain nombre sont en fait des laboratoires d’entreprises qui sont filiales de sociétés appartenant à des secteurs des industries manufacturières. Le CIR des entreprises du secteur « Recherche et développement » a été réaffecté aux secteurs utilisateurs par le service statistique du MESR, selon la même procédure que celle de l’enquête annuelle sur les dépenses de R&D des entreprises. Les entreprises du secteur « Recherche et développement » sont interrogées lors de cette enquête sur le secteur utilisateur de leurs travaux, et, en fonction de leur réponse, les dépenses qu’elles déclarent sont affectées aux secteurs utilisateurs. La grande majorité des dépenses déclarées par des entreprises du secteur « Recherche et développement » a ainsi pu être réaffectée. Les entreprises qui déclarent des dépenses au CIR mais n’ont pas été enquêtées en 2010 sont restées affectées sur la ligne « R&D ».
 
 * Certaines filiales n’ayant pas effectué le calcul du CIR dans leur déclaration, il a été nécessaire de calculer leur créance. Dans un souci d’homogénéité, les CIR de toutes les autres sociétés sont aussi calculés (partie droite du tableau 6). Le cas du secteur des services bancaires et des assurances est symétrique. Sa part des dépenses déclarées n’est pas modifiée, mais sa part du CIR passe de 3,5% à 1,9%. En effet, ce secteur comprend des sociétés qui sans réaliser des dépenses de R&D reçoivent le CIR de leurs filiales appartenant à d’autres secteurs (encadré 3, étape 1). La réaffectation déplace les montants de CIR correspondants vers les secteurs des sociétés déclarantes. Le tableau 7 précise les montants de CIR reçus par les principaux secteurs bénéficiaires.
 
 <!-- tableau id=p031-t464 pages=31 -->
-Tableau 7. Distribution sectorielle du CIR 2011, en M€
+- **Titre** : Tableau 7. Distribution sectorielle du CIR 2011, en M€
 
 |  | CIR en M€ |
 | --- | --- |
@@ -623,12 +591,11 @@ Tableau 7. Distribution sectorielle du CIR 2011, en M€
 |  | 613 |
 |  | 105 |
 |  | 5 109 |
+
+- **Source** : Base GECIR octobre 2013, MESR-DGRI-C1
 <!-- /tableau -->
 
-Source : Base GECIR octobre 2013, MESR-DGRI-C1
-
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 L’industrie électrique et électronique reste le premier secteur bénéficiaire, mais le secteur du conseil en informatique devient le deuxième bénéficiaire avec près de 700 M€ de CIR, devant la pharmacie. Cette évolution correspond à l’entrée de très nombreuses entreprises de l’informatique dans le CIR depuis 2008. Ce sont le plus souvent des PME. Entre 2007 et 2011, le nombre d’entreprises du secteur conseil et assistance en informatique a été multiplié par 2,3 alors que le total des déclarants été multiplié par moins de 2. En 2011, plus de 3 400 entreprises de ce secteur déposaient une déclaration CIR. Le CIR soutient ainsi beaucoup plus qu’auparavant les activités de R&D des entreprises du numérique.
 
@@ -637,7 +604,7 @@ L’industrie électrique et électronique reste le premier secteur bénéficiai
 Le CIR finance d’abord des dépenses de personnel de R&D, qui représentaient 49% des dépenses déclarées en 2011 (tableau 8). Cette proportion atteint 80% pour les salaires environnés, c'est-à-dire en ajoutant le forfait relatif aux frais de fonctionnement.
 
 <!-- tableau id=p032-t341 pages=32 -->
-Tableau 8. Distribution des dépenses déclarées au CIR par type, en %, 2011
+- **Titre** : Tableau 8. Distribution des dépenses déclarées au CIR par type, en %, 2011
 
 | Ligne de dépense de la déclaration fiscale | Part |  |
 | --- | --- | --- |
@@ -666,12 +633,11 @@ La recherche externalisée représente une part croissante des dépenses déclar
 Rappelons que les dépenses externalisées sont soumises à trois plafonds pour le calcul de l’assiette du CIR : 2 millions € pour les entités ayant un lien de dépendance avec le donneur d’ordre12, porté à 10 millions s’il n’y a pas de lien de dépendance et à 12 millions si les travaux sont confiés à des institutions publiques de recherche sans lien de dépendance (MESR 2014). En conséquence, le montant reporté dans l’assiette peut être inférieur aux dépenses inscrites par une entreprise dans sa déclaration CIR. Les entreprises concernées sont peu nombreuses, mais ce sont typiquement de grandes entreprises dont les dépenses externes de R&D peuvent être très supérieures au plafond (d’un maximum de 12 M€). De plus les entreprises sont susceptibles de ne pas déclarer toutes leurs dépenses externalisées dans la mesure où elles sont plafonnées pour le calcul de l’assiette. Cette ligne de dépenses ne doit donc pas être interprétée comme s’il s’agissait de la part des dépenses externalisées dans le total des dépenses de R&D des entreprises. D’après les enquêtes auprès des entreprises, cette part est d’ailleurs supérieure – de l’ordre de 25%, variant selon les secteurs et les pays.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 La dynamique des dépenses externalisées pourrait cependant se refléter dans l’évolution de leur part dans les dépenses déclarées au CIR. La croissance de la part des dépenses externalisées auprès des institutions publiques de recherche, correspond à une augmentation du nombre d’entreprises ayant recours à ces institutions (tableau 9). Entre 2007 et 2011, le nombre de ces entreprises a augmenté de près de 103%.
 
 <!-- tableau id=p033-t394 pages=33 -->
-Tableau 9. Nombre d’entreprises ayant confié des travaux de R&D à des institutions publiques de recherche sans lien de dépendance ou embauché des jeunes docteurs
+- **Titre** : Tableau 9. Nombre d’entreprises ayant confié des travaux de R&D à des institutions publiques de recherche sans lien de dépendance ou embauché des jeunes docteurs
 
 | Nombre de déclarants CIR | 2007 | 2008 | 2009 | 2010 | 2011 | Croissance 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -679,17 +645,16 @@ Tableau 9. Nombre d’entreprises ayant confié des travaux de R&D à des instit
 | Taux de croissance |  | 30% | 19% | 20% | 9% | 10103%2 |
 | Ayant embauché des jeunes docteurs | 439 | 700 | 781 | 927 | 1143 |  |
 | Taux de croissance |  | 59% | 12% | 13% | 23% | 6160% |
-<!-- /tableau -->
 
-Source : Base GECIR février 2014, MESR-DGRI-C1 Le tableau 10 exploite l’information introduite depuis la déclaration CIR 2009 sur la localisation des entités à qui les entreprises confient des travaux de R&D. Du fait des plafonds rappelés ci-dessus, le tableau distingue les dépenses externalisées auprès d’entités dépendantes de celles qui sont confiées à des entités indépendantes. La distribution de ces deux types de dépenses est très différente. Les travaux confiés à des entités ayant des liens de dépendance le sont généralement à des filiales des entreprises, majoritairement localisées en France, mais aussi à l’étranger. Dans ce dernier cas, il s’agit majoritairement de filiales de groupes français implantées dans l’Espace économique européen. Dans une minorité de cas, il s’agit à l’inverse de filiales étrangères en France qui sous-traitent une partie de leurs dépenses de R&D à des entités de leur groupe situées soit dans le pays d’origine soit ailleurs au sein de l’Espace économique européen. La part des dépenses confiées à des entreprises en Europe mais hors de France a augmenté entre 2010 et 2011, de 32% à 40%.
+- **Source** : Base GECIR février 2014, MESR-DGRI-C1 Le tableau 10 exploite l’information introduite depuis la déclaration CIR 2009 sur la localisation des entités à qui les entreprises confient des travaux de R&D. Du fait des plafonds rappelés ci-dessus, le tableau distingue les dépenses externalisées auprès d’entités dépendantes de celles qui sont confiées à des entités indépendantes. La distribution de ces deux types de dépenses est très différente. Les travaux confiés à des entités ayant des liens de dépendance le sont généralement à des filiales des entreprises, majoritairement localisées en France, mais aussi à l’étranger. Dans ce dernier cas, il s’agit majoritairement de filiales de groupes français implantées dans l’Espace économique européen. Dans une minorité de cas, il s’agit à l’inverse de filiales étrangères en France qui sous-traitent une partie de leurs dépenses de R&D à des entités de leur groupe situées soit dans le pays d’origine soit ailleurs au sein de l’Espace économique européen. La part des dépenses confiées à des entreprises en Europe mais hors de France a augmenté entre 2010 et 2011, de 32% à 40%.
+<!-- /tableau -->
 
 [^12]: 12 Des liens de dépendance existent entre deux entités lorsque l’une détient directement ou par personne interposée la majorité du capital social de l’autre ou y exerce le pouvoir de décision, ou lorsqu’elles sont placées sous le contrôle d’une même tierce entreprise.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 <!-- tableau id=p034-t119 pages=34 -->
-Tableau 10. Dépenses externalisées selon le type de sous-traitant, 2011
+- **Titre** : Tableau 10. Dépenses externalisées selon le type de sous-traitant, 2011
 
 |  |  |
 | --- | --- |
@@ -716,12 +681,11 @@ La première période de renforcement du CIR en 2004 s’est accompagnée de la 
 [^13]: 13 Dans le respect des plafonds et conditions de dépendance entre contractants, voir la note 12, page 34.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 Tableau 11.  Modalités d’application du CIR pour les dépenses externalisées à des
 
 <!-- tableau id=p035-t130 pages=35 -->
-institutions publiques de recherche
+- **Titre** : institutions publiques de recherche
 
 | Taux pour les dépenses Elargissements successifs des listes des externalisées à des institutions publiques de - institutions éligibles au - entreprises bénéficiant du recherche doublement* remboursement immédiat 1983 - 2003 Pas de taux spécifique | Taux pour les dépenses Elargissements successifs des listes des externalisées à des institutions publiques de - institutions éligibles au - entreprises bénéficiant du recherche doublement* remboursement immédiat 1983 - 2003 Pas de taux spécifique | Taux pour les dépenses Elargissements successifs des listes des externalisées à des institutions publiques de - institutions éligibles au - entreprises bénéficiant du recherche doublement* remboursement immédiat 1983 - 2003 Pas de taux spécifique | Taux pour les dépenses Elargissements successifs des listes des externalisées à des institutions publiques de - institutions éligibles au - entreprises bénéficiant du recherche doublement* remboursement immédiat 1983 - 2003 Pas de taux spécifique |
 | --- | --- | --- | --- |
@@ -732,7 +696,7 @@ institutions publiques de recherche
 | - 60% 2011 - 80% la 1ère année et 70% la 2ème |  |  |  |
 | › 2013 | 60% si les plafonds de la recherche externalisée ne sont pas atteints |  |  |
 
-* Les acronymes sont développés dans le glossaire, Source : MESR-DGRI-C1
+- **Note** : * Les acronymes sont développés dans le glossaire, Source : MESR-DGRI-C1
 <!-- /tableau -->
 
 Graphique 8. Dépenses externalisées à des institutions publiques de recherche en
@@ -744,31 +708,29 @@ Le graphique prend en compte le montant non doublé, donc les dépenses effectiv
 Source : Base GECIR février 2014, MESR-DGRI-C1
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Le graphique 8 souligne le fort dynamisme des dépenses déclarées au titre de l’externalisation de travaux de R&D à des institutions publiques, avec ou sans liens de dépendance14. Ces dépenses externalisées à des institutions publiques ont été plus dynamiques que l’ensemble des dépenses, alors même que ces dépenses sont plafonnées. En 2011, les entreprises ont ainsi contracté pour 533 M€ de travaux avec les institutions publiques (courbe violette), soit une augmentation de 301 M€ depuis 2006, date à partir de laquelle les taux en volume croissent substantiellement (tableau 11). En 2011, le CIR généré par la recherche externalisée aux institutions publiques de recherche s’est monté à 211 M €.
 
 Tableau 12. Evolution des dépenses externalisées déclarées au CIR, institutions et
 
 <!-- tableau id=p036-t286 pages=36 -->
-entreprises sans lien de dépendance, 2005 - 2011
+- **Titre** : entreprises sans lien de dépendance, 2005 - 2011
 
 | Effectifs des entreprises | Montant de dépenses externalisées à : › institution publique | Montant de dépenses externalisées à : › entreprises | Montant externalisé à : institution publique | moyen de externalisé à : entreprises | Nombre d’entreprises qui externalisent à : › institution publique | Nombre d’entreprises qui externalisent à : › entreprises |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 à 249 | 537% | 325% | 81% | -3% | 253% | 340% |
 | › Indépendantes 1 à 249 | 523% | 321% | 92% | 1% | 224% | 315% |
 | › Toutes entreprises (dont dépenses externes plafonnées) | 150% | 156% | -21% | -32% | 214% | 276% |
+
+- **Source** : Base GECIR février 2014, MESR-DGRI-C1 Le tableau 12 retient uniquement les petites entreprises dans la mesure où certaines grandes entreprises sont concernées par les plafonds. Les dépenses externalisées par des petites entreprises à des institutions publiques ont été beaucoup plus dynamiques que le total des dépenses externalisées, avec une multiplication par plus de 6. Cela s’explique à la fois par l’augmentation du montant moyen (81% et 92% pour les indépendantes) et par l’augmentation du nombre d’entreprises qui externalisent auprès s’institutions publiques (253% et 224%). Dans le cas de la recherche externalisée à des entreprises, l’augmentation du montant total est sensiblement moindre (2,5 fois). Le tableau 13 indique l’évolution du nombre d’entreprises déclarant des dépenses externes en fonction de leurs effectifs. Le tableau précise si le contrat a été passé avec une institution publique ou une entreprise. Certains déclarants externalisent des dépenses auprès des deux types de sous-traitants. Le taux de croissance de 2005 à 2011 a été le plus fort pour les PME, qui étaient près de 3 000 à déclarer des contrats de R&D avec des entreprises et 2 000 avec des institutions publiques de recherche. Les grandes entreprises sont beaucoup moins nombreuses à déclarer des dépenses externes, mais le font proportionnellement plus souvent. 14 Voir note 12, page 34.
 <!-- /tableau -->
 
-Source : Base GECIR février 2014, MESR-DGRI-C1 Le tableau 12 retient uniquement les petites entreprises dans la mesure où certaines grandes entreprises sont concernées par les plafonds. Les dépenses externalisées par des petites entreprises à des institutions publiques ont été beaucoup plus dynamiques que le total des dépenses externalisées, avec une multiplication par plus de 6. Cela s’explique à la fois par l’augmentation du montant moyen (81% et 92% pour les indépendantes) et par l’augmentation du nombre d’entreprises qui externalisent auprès s’institutions publiques (253% et 224%). Dans le cas de la recherche externalisée à des entreprises, l’augmentation du montant total est sensiblement moindre (2,5 fois). Le tableau 13 indique l’évolution du nombre d’entreprises déclarant des dépenses externes en fonction de leurs effectifs. Le tableau précise si le contrat a été passé avec une institution publique ou une entreprise. Certains déclarants externalisent des dépenses auprès des deux types de sous-traitants. Le taux de croissance de 2005 à 2011 a été le plus fort pour les PME, qui étaient près de 3 000 à déclarer des contrats de R&D avec des entreprises et 2 000 avec des institutions publiques de recherche. Les grandes entreprises sont beaucoup moins nombreuses à déclarer des dépenses externes, mais le font proportionnellement plus souvent. 14 Voir note 12, page 34.
-
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 Tableau 13. Distribution par taille des entreprises déclarant des dépenses externes
 
 <!-- tableau id=p037-t154 pages=37 -->
-dans leur assiette CIR, institutions et entreprises sans lien de dépendance
+- **Titre** : dans leur assiette CIR, institutions et entreprises sans lien de dépendance
 
 | Effectif des déclarants | Contractants | Nombre › 2005 | Nombre › 2011 | Evolution |
 | --- | --- | --- | --- | --- |
@@ -783,11 +745,10 @@ dans leur assiette CIR, institutions et entreprises sans lien de dépendance
 | Total | publics | 889 | 2 795 | 214% |
 |  | privés | 1 093 | 4 106 | 276% |
 
-* En 2011, 346 déclarants CIR n’ont pas d’effectifs renseignés (tableau 2 chapitre 2). Source : Base GECIR février 2014, MESR-DGRI-C1 Toutes les entreprises, quelle que soit leur taille, contractent plus souvent des travaux de R&D avec des partenaires privés qu’avec des partenaires publics. Ces constations à partir des déclarations CIR correspondent aux observations plus générales sur l’externalisation de la R&D ou la coopération en matière de R&D : plus souvent pratiquées par les grandes entreprises et beaucoup plus souvent avec des partenaires d’autres entreprises qu’avec des institutions académiques. La part des entreprises externalisant vers le public apparaît plutôt élevée en comparaison des études sur la collaboration des entreprises en matière de R&D.
+- **Note** : * En 2011, 346 déclarants CIR n’ont pas d’effectifs renseignés (tableau 2 chapitre 2). Source : Base GECIR février 2014, MESR-DGRI-C1 Toutes les entreprises, quelle que soit leur taille, contractent plus souvent des travaux de R&D avec des partenaires privés qu’avec des partenaires publics. Ces constations à partir des déclarations CIR correspondent aux observations plus générales sur l’externalisation de la R&D ou la coopération en matière de R&D : plus souvent pratiquées par les grandes entreprises et beaucoup plus souvent avec des partenaires d’autres entreprises qu’avec des institutions académiques. La part des entreprises externalisant vers le public apparaît plutôt élevée en comparaison des études sur la collaboration des entreprises en matière de R&D.
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 # Chapitre 3 Dynamique des dépenses de R&D des entreprises en France 2001-11
 
@@ -800,7 +761,6 @@ Ce chapitre s’appuie sur une analyse de statistique descriptive pour mesurer l
 Au cours des dernières années, les déterminants de l’intensité en R&D privée ont fait l’objet de nombreuses études dans différents pays et au niveau européen15. Les résultats convergent pour confirmer le rôle central que joue la structure de l’activité économique d’un pays. Cette intensité en R&D privée est en effet égale à la somme des intensités de R&D de chaque secteur marchand pondérées par le poids de chaque secteur dans la production nationale (valeur ajoutée/PIB). Typiquement, un pays où les secteurs intensifs en connaissances ont un poids important dans l’activité économique aura une intensité en R&D plus élevée qu’un pays où dominent des industries peu intensives en R&D ou des secteurs de services peu intensifs en connaissances. Des pays comme la Finlande ou Israël ont ainsi des intensités en R&D très élevées. L’Allemagne et le Japon ont des industries de moyenne-haute technologie très puissantes, ce qui accroît l’intensité 15 Pour un point sur les différentes études, voir l’analyse du « déficit de R&D de l’UE » dans le rapport d’experts, The role of community research policy in the knowledge-based economy (UE 2009).
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 en R&D de leurs économies. Des comparaisons entre la France et l’Allemagne montrent que la structure sectorielle de l’industrie allemande, avec notamment le poids des industries automobile et mécanique, explique le différentiel d’intensité en R&D entre les deux pays (MESR 2012). Le graphique 9 illustre le rôle de la structure sectorielle des économies pour expliquer l’intensité en R&D des économies de l’OCDE. Si le Japon, l’Allemagne et la Corée du Sud avaient la structure sectorielle de la moyenne de l’OCDE, l’intensité en R&D de leur secteur privé serait sensiblement plus faible. Ces pays sont spécialisés dans des secteurs relativement intensifs en R&D, mais, à secteur donné, l’intensité moyenne en R&D des entreprises sur leur territoire n’est pas particulièrement élevée.
 
@@ -813,7 +773,6 @@ Danemark, France, Allemagne, Italie, Portugal, Espagne, Royaume-Uni : données 2
 Source : Adapté d’OCDE (2013) Les Etats-Unis, la France ou les Pays-Bas sont dans une situation symétrique. Leur structure sectorielle est plus orientée vers les services, mais certains de leurs secteurs sont particulièrement intensifs en R&D. C’est le cas des Etats-Unis, où les services aux entreprises et les industries de haute technologie investissent particulièrement dans les activités de R&D. Avec la structure sectorielle moyenne de l’OCDE (qui est influencée par celles des plus grands pays), la France aurait une intensité en R&D supérieure à celle de l’Allemagne et au-delà de l’objectif de 3%. Il s’agit d’une simulation qui illustre l’importance de la structure sectorielle, mais cette dernière est endogène et ne se décrète pas. Une analyse plus fine est nécessaire pour apprécier la capacité de l’économie française à accroître son intensité en R&D, soit en renforçant la propension à faire de la R&D des différents secteurs, soit en modifiant sa structure sectorielle.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 ### 3. 2 Impact de la désindustrialisation (et du CIR) sur l’intensité en R&D
 
@@ -860,7 +819,6 @@ Source : MESR-DGESIP/DGRI-SIES-C1 Le graphique 10 indique que l’intensité en 
 [^16]: 16 Pour une analyse récente, voir Ferrero et al. (2014).
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 Au total, la désindustrialisation exerce deux effets opposés sur l’intensité en R&D : un effet positif car l’intensité augmente mécaniquement dans l’industrie et un effet négatif car le poids de l’industrie dans le PIB diminue. Afin d’observer plus précisément l’évolution de l’intensité en R&D, il est possible d’appliquer une décomposition des effets utilisée dans d’autres domaines comme l’évolution de la part des exportations sur les marchés mondiaux ou la part d’une région dans l’économie nationale17. La méthode détaillée par l’encadré 4 consiste à décomposer la variation de l’intensité en R&D afin d’isoler sa composante structurelle. Il est alors possible d’attribuer une hausse de l’intensité totale18 à :
 
@@ -963,7 +921,6 @@ VA VA
 [^17]: 17 Cette méthode de décomposition d’une évolution de part, dite shift-share, a été appliquée à la part des brevets d’un pays dans le total mondial par Laursen (1999). 18 La décomposition serait symétrique pour une baisse de l’intensité en R&D.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 J J jT j jT j jT j jT j jT j jT j j j jT j jT j
 
@@ -1072,12 +1029,11 @@ Le tableau ci-dessous permet de développer la décomposition de l’effet de st
 L’application de la méthode de décomposition suppose de disposer des dépenses de R&D et de la valeur ajoutée selon la même nomenclature. Or ce n’est pas le cas et cet encadré explique les options prises pour les calculs, ainsi que leurs implications. Distribution de la R&D par branche d’activité et par secteur d’activité Les dépenses de R&D (DIRD) des entreprises sont disponibles par branche de recherche. Ces branches sont agrégées pour calculer l’intensité en R&D au niveau macroéconomique. Une distribution par secteur pourrait poser le problème de l’allocation de l’activité de R&D des secteurs de services de R&D, des services informatiques, des holdings et des entreprises étrangères1. De plus, de nombreuses entreprises mènent leurs activités de R&D dans des filiales ou des sous-traitants spécialisées en R&D, ce qui augmente la R&D du secteur des services de R&D, alors même que ce sont des groupes industriels qui financent ces travaux et en bénéficient. La distribution de la valeur ajoutée par branche de recherche n’étant pas disponible, les calculs ont utilisé la valeur ajoutée par secteur. Ceci constitue une approximation car ce ne sont pas exactement les mêmes entreprises qui figurent dans les secteurs ou branches du même nom dans chacune des deux nomenclatures (R&D et valeur ajoutée). Les secteurs ayant le plus tendance à organiser leur R&D en filiales qui peuvent appartenir à d’autres secteurs voient leurs dépenses mieux prises en compte avec une distribution de la R&D par branches de recherche, alors que leur valeur ajoutée n’est pas modifiée. Ceci augmente mécaniquement l’intensité en R&D de ces secteurs comme par exemple l’automobile (voir le graphique 12). Définitions Branche de recherche Branche d’activité de l’entreprise bénéficiaire des travaux de R&D. Les branches sont construites ici à partir de la nomenclature d’activités française révisée 2 (NAF rév. 2, INSEE). Secteur d’activité Correspond à l’activité principale de l’entreprise effectuant les travaux de R&D (code APE). Valeur ajoutée La valeur ajoutée figure au dénominateur de l’intensité en R&D par secteur2 afin de correspondre à la notion d’intensité en R&D au niveau agrégé qui est communément mesurée par rapport au PIB (somme des valeurs ajoutées au niveau macroéconomique). 1 Qui sont considérées comme des entreprises commerciales alors que leurs concurrentes françaises dans les mêmes activités sont classées dans l’industrie ou des services. 20 Le chiffre d’affaires est parfois aussi utilisé, mais pas pour les indicateurs nationaux officiels.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 Le tableau 14 décompose l’écart d’intensité en R&D privée de 2002 à 2011 par rapport à 2001. L’intensité en R&D baisse de 2002 à 2006 et ne redevient supérieure à 2001 qu’à partir de 2009 (col. 1). La courbe noire du graphique 11 retrace cette évolution de l’écart par rapport à 2001. Le tableau 14 quantifie la composition de l’écart observé par rapport à 2001, qui est l’addition de l’effet d’intensité positif et croissant (1) et des deux effets de structure négatifs (2 et 3).
 
 <!-- tableau id=p043-t523 pages=43 -->
-Tableau 14. Décomposition de l’écart d’intensité en R&D privée par rapport à 2001
+- **Titre** : Tableau 14. Décomposition de l’écart d’intensité en R&D privée par rapport à 2001
 
 |  | Ecart observé | Effet d’intensité (1) | Effet de structure (2) | Effet de structure dynamique, dont (3) | secteurs dont la › part dans la valeur ajoutée augmente (3.1) | secteurs dont la › part dans la valeur ajoutée diminue (3.2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,7 +1050,6 @@ Tableau 14. Décomposition de l’écart d’intensité en R&D privée par rappo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 Source : Calculs à partir des données MESR-DGESIP/DGRI-SIES-C1 A partir de 2009, l’augmentation de l’intensité en R&D de différentes activités fait plus que compenser la structure défavorable de l’économie française. La décomposition de l’effet de structure dynamique (3) montre le fort impact négatif de la désindustrialisation : les secteurs dont la part dans la valeur ajoutée diminue (3.2) sont souvent des secteurs manufacturiers dont l’intensité en R&D augmente et où l’effet sur l’intensité en R&D de la France est négatif. Les secteurs dont la part dans la valeur ajoutée augmente à l’inverse ont une intensité en R&D en baisse jusqu’en 2008, avant d’augmenter en fin de période (3.1). Il semble ainsi qu’à partir de la fin des années 2000, la France a réussi à combiner une augmentation de l’intensité en R&D dans de nombreux secteurs (effet statique, 1) avec un léger effet d’accroissement de la part de secteurs dynamiques en R&D.
 
@@ -1107,21 +1062,18 @@ Source : Calculs à partir des données MESR-DGESIP/DGRI-SIES-C1 Au total, l’�
 \1. L’effet de structure négatif domine au début des années 2000 du fait de la désindustrialisation. 2. L’effet d’intensité positif s’accentue et compense l’effet structurel à partir de 2008. 3. La France continue à augmenter la part de sa valeur ajoutée dans des secteurs dont l’intensité technologique est peu dynamique.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 Le graphique 12 confirme la très forte augmentation de l’intensité en R&D dans certaines activités de haute et moyenne-haute technologie au cours de la décennie 2000. Les évolutions inverses de l’effet structurel et de l’effet d’intensité ont été claires pour certaines de ces activités. La part dans la valeur ajoutée de l’automobile et de l’électronique a très fortement baissé entre 2001 à 2011. Dans le même temps, l’automobile a vu augmenter significativement ses dépenses de R&D tandis que l’électronique a connu une relative stabilité. Ceci a eu pour conséquence une augmentation très importante de leurs intensités en R&D. Le graphique permet également de visualiser des augmentations d’intensité en R&D substantielles dans certains secteurs auparavant peu intensifs en R&D. L’intensité en R&D de l’activité Informatique et services d'information a ainsi été multipliée par trois et le secteur textile par plus de deux sur la période. Leur poids respectif dans le total des dépenses de R&D privée restent néanmoins limité. C’est aussi le cas des services bancaires et d’assurance (partie zoom du graphique 12). En conclusion, l’analyse approfondie de la dynamique de l’intensité en R&D de la France a permis d’établir trois résultats.
 
 \1. L’accroissement de l’intensité en R&D de nombreux secteurs industriels et de services a été moteur dans le redressement de l’intensité en R&D. L’effet d’intensité positif domine l’effet de structure négatif dû à la désindustrialisation à partir de 2008 2. L’effet d’intensité positif s’est accentué, avec des augmentations visibles en 2006 et 2008, années de renforcement du CIR. 3. Depuis 2009, se dessine une tendance modeste à l’accroissement de la part dans la production de secteurs dont les dépenses de R&D sont dynamiques. On peut interpréter les différents effets de structure en termes de capacité de l’économie à se repositionner sur les secteurs dont l’intensité en R&D augmente qui sont susceptibles d’être des secteurs innovants et dynamiques. De ce point de vue, malgré les évolutions positives en termes d’intensité et de structure en fin de période, la structure de l’économie française paraît insuffisamment dynamique pour se réorienter rapidement vers de nouveaux secteurs intensifs en R&D et en connaissance.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 Graphique 12. Evolution de la part de la R&D dans la valeur ajoutée par activité, 2001, 2007 et 2011
 
 Source : MESR-DGESIP/DGRI-SIES-C1
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 Le graphique 13 transcrit les résultats de cette analyse en montants de dépenses de R&D privée. La courbe violette simule l’évolution des dépenses de R&D des entreprises sans l’effet d’intensité analysé ci-dessus. Autrement dit, elle figure les dépenses qui auraient été observées du fait de la désindustrialisation si les entreprises n’avaient pas accru leur intensité en R&D (courbe verte du graphique 11). La courbe violette souligne l’accélération de l’effet négatif mécanique de la désindustrialisation sur le montant des dépenses de R&D des entreprises au moment de la crise de 2008. La courbe bleue correspond au montant des dépenses de R&D effectivement observé.
 
@@ -1132,7 +1084,6 @@ désindustrialisation et du CIR, 2002-2011
 Source : Calculs à partir des données MESR-DGESIP/DGRI-SIES-C1 et GECIR pour le CIR Le graphique indique qu’en 2011 les dépenses de R&D des entreprises ont atteint 28,8 Mds € alors que sans effet d’intensité elles auraient été de 17,7 Mds€. Soit un écart supérieur à 11 Mds €. Cette même année, la créance du CIR a été de 5,2 Mds €. Les entreprises ont donc dépensé 6 Mds € de plus en R&D que ce qui aurait résulté du seul cumul de l’impact (négatif) de la désindustrialisation et (positif) du CIR. Cet exercice de simulation rapide illustre ainsi l’impact de l’effet d’intensité sur le  montant des dépenses de R&D. Ces résultats suggèrent indiquent une divergence croissante entre l’augmentation des dépenses de R&D observées et l’impact négatif de la désindustrialisation sur ces dépenses. La prise en compte des augmentations du CIR (2006 et surtout 2008) suggère qu’avant 2006 le dispositif CIR avait un impact peu perceptible sur les dépenses de R&D mais que cet impact a sans doute augmenté après. L’accélération de l’effet de la désindustrialisation indiqué par la courbe violette en 2008 et 2009 ne se traduit pas par une baisse des dépenses de R&D. Ces analyses statistiques ne sont cependant pas des études d’impact et si ces résultats suggèrent que le CIR a pu jouer un rôle dans la stabilisation puis l’augmentation de l’intensité en R&D privée depuis 2006-2007, ils permettent pas de quantifier un impact du CIR. En effet, l’analyse comporte des limites qui tiennent aux problèmes de nomenclatures (encadré 6) et à la non prise en compte de toutes les variables pertinentes.  Le chapitre 4 présentera les résultats d’études d’impact sur données microéconomiques dont les méthodes ont précisément cet objectif.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 ### 3. 3 Augmentation du nombre de chercheurs dans les entreprises
 
@@ -1147,7 +1098,6 @@ Graphique 14. Evolution du personnel de R&D dans les entreprises en France, ETP*
 (1) Données provisoires.                                                                         Source : MESR-DGESIP/DGRI-SIES-C1 Les autres personnels de recherche n’ont pas connu cette évolution dynamique, ce qui suggère que les activités ont pu simultanément évoluer, du fait de la composition sectorielle des entreprises ou du fait de l’évolution du contenu même des activités de R&D. Il serait intéressant d’examiner dans quelle mesure les activités de R&D actuelles peuvent demander une proportion supérieure de chercheurs par rapport aux autres personnels de recherche.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 ### 3. 4 Evolution de l’attractivité de la France pour les activités de R&D
 
@@ -1158,32 +1108,30 @@ L’un des objectifs du renforcement du CIR en 2008 a été d’accroître l’a
 Le graphique 5 (chapitre 2) a souligné la baisse de coût des activités de R&D que représente le CIR. Cette analyse statistique est cohérente avec deux études de benchmarking international des coûts des entreprises menées en 2012 (KPMG 2012a, 2012b). KPMG a développé une méthode de comparaison des coûts de localisation dans différents pays et villes. L’approche consiste à calculer le coût de l’implantation et du fonctionnement d’activités représentatives dans 19 secteurs et avec un horizon de 10 ans. L’analyse est menée à un niveau général, mais aussi par type d’activité : fabrication, services aux entreprises, numérique et R&D. En 2012, la France avait en général des coûts de près de 4% inférieurs à ceux des Etats-Unis, mais aussi de l’Allemagne. Parmi les pays à hauts revenus, le Royaume-Uni, le Canada et les Pays-Bas avaient les coûts relatifs les plus bas (environ 5% plus faibles que les Etats-Unis). La France présente des coûts plus faibles que les Etats-Unis dans toutes les activités, mais c’est pour la R&D qu’elle est la plus compétitive, avec des coûts inférieurs aux coûts américains, allemands et britanniques notamment. Tout comme la France, c’est pour les activités de R&D que les Pays-Bas et le Canada obtiennent leur meilleure position relative (ils présentent d’ailleurs des coûts légèrement inférieurs à la France). D’après KPMG, les dispositifs de crédits d’impôt recherche de ces trois pays expliquent largement ce résultat. L’étude qui analyse plus précisément la composante fiscale des coûts (KPMG 2012b) montre que les incitations fiscales à la R&D ont un poids important dans le taux d’imposition effectif des activités de R&D en France. Par ailleurs, des enquêtes menées par l’ANRT auprès de ses membres indiquent que le coût du chercheur en entreprise en France est très compétitif du fait du CIR. L’enquête 2013 a reçu les réponses de douze grands groupes ayant des effectifs de R&D en France et à l’étranger (ANRT 2013). Les calculs à partir de leurs déclarations indiquent que le chercheur serait moins onéreux en France après application du CIR qu’en Allemagne, en Suède ou au Japon. L’étude de 2012 avait recueilli les réponses des groupes multinationaux d’origine française concernant la localisation de leurs activités de R&D : ils déclaraient exécuter 43% de leur R&D en France, soit une part nettement supérieure à la part de la France dans leur chiffre d’affaires (ANRT 2012). Cette donnée confirme la persistance de ce que les études économiques ont identifié comme un « biais en faveur du pays d’origine » de la localisation des centres de R&D (Belderbos et al. 2013). Ce biais s’est réduit avec le développement de réseaux mondiaux d’innovation, mais persiste et peut être renforcé par certains facteurs locaux favorables (Sachwald 2013). L’enquête menée en 2009 sur le CIR (n°5 dans l’encadré 6 ci-dessous,) a exploré la question de l’attractivité. L’enquête envoyée à de nombreuses multinationales a reçu 115 réponses. D’après ces réponses, un an après la réforme 2008, 10% des groupes étrangers et 21% des groupes français de l’échantillon, le CIR constituerait une incitation à ajouter une unité de R&D en France. Ce chiffre relativement faible pour les groupes étrangers pourrait provenir de l’échantillon constitué d’entreprises ayant déjà des unités de R&D en France. Des entreprises qui ne sont pas encore implantées en France pourraient voir un effet attractif du CIR, mais cette population n’a pas pu être correctement sondée et ce volet de l’enquête a dû être abandonné. En revanche, 46% des groupes étrangers et 57% des groupes français sondés considéraient que le CIR les inciterait à allouer plus de projets de R&D dans leurs unités déjà existantes en France. Ce résultat est logique au regard de la littérature économique. Si le fait d’implanter une nouvelle unité de R&D dépend de nombreux facteurs tels que l’accès au marché ou la qualité du personnel de R&D et pas seulement du coût de la R&D, le nombre de projets ou la quantité de dépenses de R&D, une fois que la décision de s’implanter est déjà prise, dépend plus directement du coût de la R&D. Enfin, 32% des groupes étrangers ont indiqué que le CIR les inciterait à confier des travaux de R&D à des établissements publics de recherche en France, ce qui constitue l’un des objectifs du CIR, la proportion étant similaire pour les groupes français. Cette enquête a permis de souligner l’importance de coupler le CIR avec d’autres facteurs d’attractivité comme la qualité du personnel de R&D et des institutions de recherche publique, afin de renforcer son impact. L’Agence française pour les investissements internationaux (AFII, 2013) observe pour sa part que le CIR et les pôles de compétitivité constituent des facteurs d’attractivité identifiés par les entreprises étrangères.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 \3. 4. 2 Investissements étrangers dans la R&D en France
 
 Le nombre de projets d’implantation d’activités de R&D par des entreprises étrangères a augmenté fortement en 2009 et 2010, avant de se stabiliser (tableau 15). En 2013, 51 projets ont été dénombrés, ce qui est significativement plus élevé que le nombre moyen de projets sur la période 2003-2008 (26). Les activités d’ingénierie et de design n’ont pas connu une dynamique aussi positive. Les Etats-Unis sont à l’origine du tiers des projets de R&D sur la période 2001-2012 suivis de l’Allemagne (12%) et du Japon (7%), l’Europe représente quant à elle près de 50% des projets.
 
 <!-- tableau id=p050-t640 pages=50 -->
-Tableau 15. Nombre de projets d'implantation en France, 2003-2013
+- **Titre** : Tableau 15. Nombre de projets d'implantation en France, 2003-2013
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R&D | 28 | 29 | 25 | 27 | 25 | 21 | 40 | 51 | 40 | 45 | 51 |
 | Ingénierie, design | 11 | 10 | 20 | 15 | 20 | 2 | 11 | 22 | 11 | 13 | 26 |
+
+- **Source** : AFII (2013)
 <!-- /tableau -->
 
-Source : AFII (2013)
-
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 En 2010, 1 400 entreprises étrangères effectuaient de la R&D en France, pour un montant total de 5,5 milliards d’euros (tableau 16). Elles représentent 11% des entreprises effectuant de la R&D et 20% des dépenses de R&D en France. L’écart tient notamment au fait qu’elles sont en moyenne plus grandes que leurs homologues françaises. Le tableau 16 indique que les entreprises américaines arrivent en tête avec 1,6 milliards d’euros de dépenses de R&D, suivies des entreprises allemandes. Au total, 900 entreprises étrangères de l’UE ont effectué de la R&D en France, pour un montant de 2,9 milliards d’euros.
 
 Tableau 16. Nombre d’entreprises ayant une activité de R&D en France et montant de leur
 
 <!-- tableau id=p051-t233 pages=51 -->
-DIRD par nationalité d’origine, 2010
+- **Titre** : DIRD par nationalité d’origine, 2010
 
 |  | Nombre d'entreprises ayant une activité de R&D * | Nombre d'entreprises ayant une activité de R&D * | Dépenses intérieures de R&D (en Md€) | Dépenses intérieures de R&D (en Md€) |
 | --- | --- | --- | --- | --- |
@@ -1196,13 +1144,12 @@ DIRD par nationalité d’origine, 2010
 | dont britanniques | 100 | 1 % | 0,3 | 1 % |
 | Total | 13 300 | 100 % | 27,5 | 100 % |
 
-* données arrondies à la centaine. Source : MESR (2013c) Corrigée de l’évolution des prix, les investissements en R&D des entreprises étrangères ont augmenté de 1,2% en moyenne par an de 2000 à 2010, soit au même rythme que ceux des entreprises françaises. La part des entreprises étrangères dans la DIRDE reste constante et suit l’augmentation des dépenses de R&D générale. Les entreprises étrangères ont donc suivi le mouvement d’intensification en R&D décrit plus haut. Au sein de l’OCDE la France est le 4e pays recevant le plus d’investissements directs étrangers (IDE) en R&D après les Etats-Unis, l’Allemagne et le Royaume-Uni (OCDE, 2013). Sa part dans le total des IDE en R&D reçus par les pays de l’OCDE a augmenté de 7,6% à 8,7% de 2001 à 2009 alors que le montant annuel d’IDE dans l’OCDE augmentait de 64 à 98 milliards de dollars (PPA). Les activités de R&D des entreprises étrangères en France sont donc restées dynamiques au cours des années récentes. Ces entreprises s’intègrent dans le tissu économique national et les évolutions défavorables comme la désindustrialisation les touchent aussi (voir la section 3.2). Le CIR semble ainsi avoir aussi joué un rôle incitatif pour les entreprises étrangères. Ce rôle apparaît d’ailleurs clairement dans le résultat de l’enquête annuelle de la Commission européenne auprès des entreprises qui disposent des budgets de R&D les plus élevés19. Pour ces entreprises, le soutien public à la R&D à travers le CIR est le premier facteur d’attraction d’activités de recherche en France, devant la qualité du personnel de R&D. A l’inverse, les entreprises signalent l’absence d’incitations fiscales comme un facteur négatif dans le cas de l’Allemagne.
+- **Note** : * données arrondies à la centaine. Source : MESR (2013c) Corrigée de l’évolution des prix, les investissements en R&D des entreprises étrangères ont augmenté de 1,2% en moyenne par an de 2000 à 2010, soit au même rythme que ceux des entreprises françaises. La part des entreprises étrangères dans la DIRDE reste constante et suit l’augmentation des dépenses de R&D générale. Les entreprises étrangères ont donc suivi le mouvement d’intensification en R&D décrit plus haut. Au sein de l’OCDE la France est le 4e pays recevant le plus d’investissements directs étrangers (IDE) en R&D après les Etats-Unis, l’Allemagne et le Royaume-Uni (OCDE, 2013). Sa part dans le total des IDE en R&D reçus par les pays de l’OCDE a augmenté de 7,6% à 8,7% de 2001 à 2009 alors que le montant annuel d’IDE dans l’OCDE augmentait de 64 à 98 milliards de dollars (PPA). Les activités de R&D des entreprises étrangères en France sont donc restées dynamiques au cours des années récentes. Ces entreprises s’intègrent dans le tissu économique national et les évolutions défavorables comme la désindustrialisation les touchent aussi (voir la section 3.2). Le CIR semble ainsi avoir aussi joué un rôle incitatif pour les entreprises étrangères. Ce rôle apparaît d’ailleurs clairement dans le résultat de l’enquête annuelle de la Commission européenne auprès des entreprises qui disposent des budgets de R&D les plus élevés19. Pour ces entreprises, le soutien public à la R&D à travers le CIR est le premier facteur d’attraction d’activités de recherche en France, devant la qualité du personnel de R&D. A l’inverse, les entreprises signalent l’absence d’incitations fiscales comme un facteur négatif dans le cas de l’Allemagne.
 <!-- /tableau -->
 
 [^19]: 19 172 entreprises ont répondu à l’enquête 2013. Leurs budgets de R&D cumulés représentent 62 Mds €, soit 41% du total des 1 000 entreprises européennes disposant des budgets de R&D les plus élevés (EC 2013).
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 # Chapitre 4 Evaluation de l’impact du CIR sur la R&D des entreprises
 
@@ -1211,7 +1158,6 @@ Les études d’évaluation des aides publiques aux activités de recherche des 
 [^20]: 20 Le rapport au Parlement 2009 passe en revue différentes contributions (MESR 2009a). Les études commissionnées par le MESR présentées ci-dessous s’appuient aussi sur la littérature scientifique (Mulkay et Mairesse 2011, Lhuillery et al. 2013). Enfin, pour deux recensions récentes des évaluations d’impact des dispositifs fiscaux en faveur de la R&D, voir Ientile et Mairesse (2009) et Köhler et al. (2012). 21 Deux études de l’OCDE notamment utilisent cette approche (Guellec et van Pottelsberghe 2003, Westmore 2014). Etudier des pays disposant de politiques et de contextes économiques très différents rend l’exercice économétrique difficile.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 ### 4. 1 Stratégie d’évaluation de l’impact du CIR
 
@@ -1224,7 +1170,6 @@ Depuis 2005, le MESR a lancé huit études d’évaluation du CIR, dont les mét
 Des enquêtes avant et après la réforme de 2008 ont permis de mieux connaître les pratiques des entreprises en matière de CIR et d’autres aides publiques à la R&D. L’enquête 2008 (encadré 6 n°4) a souligné que les entreprises qui mènent des activités de R&D recourent souvent à deux ou plusieurs aides. C’est notamment le cas des plus petites. Ce résultat a ensuite orienté les efforts d’analyse statistique et d’évaluation vers la prise en compte de l’utilisation simultanée de différents dispositifs par les entreprises qui ont recours au CIR.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 Le MESR a par ailleurs mené des actions de benchmarking en matière d’évaluation d’impact des mesures fiscales d’aide à la R&D, notamment au niveau européen22. Dans ce cadre, il contribue notamment aux travaux de suivi des dispositifs nationaux de l’OCDE. Récemment, le MESR a ainsi répondu au questionnaire de l’OCDE sur les aides fiscales à la R&D de juin 2013. Les informations sont utilisées pour des indicateurs du tableau de bord de la science, de la technologie et de l’industrie de l’OCDE et pour des études spécifiques.
 
@@ -1233,7 +1178,6 @@ Enfin, le MESR encourage les travaux d’évaluation du CIR qui peuvent résulte
 [^22]: 22 Par exemple, participation au projet Common Impact Assessment for Optimising the Policy Mix (CIA4OPM 2011). 23 Etudes 1, 2 et 5 de l’encadré 6 ; voir les rapports au Parlement sur le CIR 2007 et 2009. 24 Klassen et al. (2004), Hall (1993), Mairesse et Mulkay (2004), Ientile et Mairesse (2009).
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 R&D par rapport à son coût25 est un paramètre central de l’évaluation des programmes d’aide. Plus la dépense de R&D sera sensible à son coût, plus la politique de réduction du coût sera efficace. La baisse du coût à travers le CIR enclenche un processus d’ajustement vers un niveau supérieur d’investissement désiré en R&D. Concrètement, il s’agit de calculer le coût d'usage de la R&D qui correspond au coût d'utilisation d'une unité de connaissance ou de R&D au cours d'une année, qui équivaut au coût fictif de location de cette unité de connaissance. Le graphique 5 (chapitre 2) permet de visualiser le poids des différents constituants dans le coût d’usage de la R&D. Il souligne que dès la réforme de 2004 introduisant une part en volume, la réduction du coût de la R&D due au CIR a sensiblement augmenté.
 
@@ -1246,7 +1190,6 @@ La mesure de l’additionnalité à travers le rendement de l’euro d’aide (R
 [^25]: 25 Ou l’élasticité, soit le taux d’augmentation de la dépense de R&D lorsque le coût d’usage baisse de 1%. 26 Outre l’étude elle-même (Mulkay et Mairesse 2011), le modèle a été présenté dans le rapport au Parlement 2009 (MESR 2009a). 27 Voir Lokshin et Mohnen (2010); Hægeland et Moen (2007); Baghana et Mohnen (2009); Caiumi (2010).
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 ### Encadré 7. Indicateurs d’impact des aides publiques à la R&D
 
@@ -1291,12 +1234,11 @@ En conclusion, si ε = 0 ,  il y a effet d’addition et si ε > 0 , il y a effe
 C’est l’approche retenue par l’étude de S. Lhuillery, M. Mariano et S. Parotta (2013) dans le rapport rendu au MESR. L’étude propose une évaluation globale de l’impact des aides à la R&D en France, subventions et CIR, sur la période 1993-2009. Elle quantifie le taux de rendement du CIR et des subventions à la R&D en fonction de l’importance de l’aide reçue par l’entreprise, assimilée à une « dose de traitement ». Les auteurs utilisent les méthodes récemment proposées d’appariement sur traitement continu qui permettent d’affiner la description de l’hétérogénéité de l’impact le long de la distribution des montants d’aides28. L’étude utilise quatre sources de données : enquête annuelle sur les dépenses de R&D, déclarations CIR, enquête annuelle sur les entreprises (EAE), données sur les liens financiers entre entreprises. Elle procède à plusieurs types d’estimations, dont les résultats convergent pour conclure à un effet d’addition du CIR, sauf pour certains montants petits ou moyens. On ne présente ici qu’une partie des résultats s’appuyant sur la méthode d’appariement continu. Les résultats résumés dans le tableau 17 concernent l’estimation de l’impact d’un euro d’aide supplémentaire à partir de différents montants initiaux d’aide (la dose de traitement).
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 Tableau 17. Impact d’un euro supplémentaire d’aide sur la dépense de R&D, selon les
 
 <!-- tableau id=p057-t289 pages=57 -->
-dispositifs, les montants d’aide et les périodes
+- **Titre** : dispositifs, les montants d’aide et les périodes
 
 | 17a Subventions seulement Dose, € 1998-2009 1998-2003 2004-2009 | 17a Subventions seulement Dose, € 1998-2009 1998-2003 2004-2009 | 17a Subventions seulement Dose, € 1998-2009 1998-2003 2004-2009 | 17a Subventions seulement Dose, € 1998-2009 1998-2003 2004-2009 |
 | --- | --- | --- | --- |
@@ -1312,7 +1254,6 @@ En gras : valeur statistiquement significatives au seuil de 10% Lecture : pour u
 [^28]: 28 Pour des présentations des techniques d’appariement pour l’évaluation d’impact de politiques publiques, voir Givord (2010), Gertler et al. (2011).
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 ### 4. 3 Impacts combinés du CIR et d’autres dispositifs de soutien à la R&D
 
@@ -1321,12 +1262,11 @@ Les entreprises peuvent utiliser deux ou plusieurs dispositifs de financement pu
 [^29]: 29 Comme le souligne le rapport lui-même ou les commentaires extérieurs qui ont été sollicités dans le cadre du pilotage de l’étude et qui sont publiés avec le rapport sur le site du MESR. 30 Sur l’appariement, voir le glossaire, et sur les méthodes les présentations déjà mentionnées : Givord (2010), Gertler et al. (2011).
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 Tableau 18. Subventions aux dépenses de R&D déclarées par les entreprises dans le cadre
 
 <!-- tableau id=p059-t208 pages=59 -->
-du CIR, 2011
+- **Titre** : du CIR, 2011
 
 | Effectif | Subventions, millions € | Part du montant de subventions | Entreprises déclarant des subventions | Part du nombre d’entreprises |
 | --- | --- | --- | --- | --- |
@@ -1335,12 +1275,12 @@ du CIR, 2011
 | > ou égal à 5 000 | 154 | 16,4% | 39 | 1,1% |
 | Non renseigné | 29 | 3,1% | 225 | 6,1% |
 | Total | 940 | 100,0% | 3 676 | 100,0% |
+
+- **Source** : Base GECIR mars 2014, MESR-DGRI-C1 Les entreprises bénéficiant du statut de JEI cumulent souvent les exonérations de charges attachées à ce statut avec des subventions et le recours au CIR. En 2011, les 2 008 déclarants ayant indiqué leur statut de JEI ont perçu 246,5 millions d’euros de CIR (tableau 19). De nombreuses JEI sont des sous-traitants agréés pour des travaux de R&D d’entreprises touchant le CIR et ne déclarent pas elles-mêmes de dépenses, ce qui explique la différence entre le nombre total de JEI (2 818 en 2011) et le nombre de celles qui touchent le CIR. Au total, les activités de R&D des JEI, estimées à 720 millions d’euros, sont fortement aidées puisqu’au montant du CIR s’ajoutent une centaine de millions d’euros pour les exonérations de charges et près de 140 millions de subventions (MESR 2013)
 <!-- /tableau -->
 
-Source : Base GECIR mars 2014, MESR-DGRI-C1 Les entreprises bénéficiant du statut de JEI cumulent souvent les exonérations de charges attachées à ce statut avec des subventions et le recours au CIR. En 2011, les 2 008 déclarants ayant indiqué leur statut de JEI ont perçu 246,5 millions d’euros de CIR (tableau 19). De nombreuses JEI sont des sous-traitants agréés pour des travaux de R&D d’entreprises touchant le CIR et ne déclarent pas elles-mêmes de dépenses, ce qui explique la différence entre le nombre total de JEI (2 818 en 2011) et le nombre de celles qui touchent le CIR. Au total, les activités de R&D des JEI, estimées à 720 millions d’euros, sont fortement aidées puisqu’au montant du CIR s’ajoutent une centaine de millions d’euros pour les exonérations de charges et près de 140 millions de subventions (MESR 2013)
-
 <!-- tableau id=p059-t472 pages=59 -->
-Tableau 19. Les JEI et le CIR
+- **Titre** : Tableau 19. Les JEI et le CIR
 
 |  | Nombre de déclarants JEI1 | CIR des JEI, M € |  | Taux de CIR (CIR/dépenses éligibles) |  | JEI agréées2 comme sous-traitant et ne déclarant pas de CIR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1353,14 +1293,12 @@ Tableau 19. Les JEI et le CIR
 \1. La déclaration CIR comporte une case que l’entreprise peut cocher si elle est JEI, mais cette information n’est pas obligatoire et il est possible que plus de JEI utilisent en fait le CIR. 2. L’agrément est généralement accordé pour une période de trois ans et le chiffre correspond à un stock. Source : Base GECIR mars 2014, MESR-DGRI-C1 Les entreprises des pôles de compétitivité utilisent aussi plusieurs dispositifs de soutien à la R&D et à l’innovation. Une analyse de la participation aux pôles des PME et les ETI a souligné que ces entreprises avaient déjà un profil d’innovantes, réalisant plus de R&D que des entreprises homologues n’étant pas entrées dans les pôles. Par ailleurs, l’appartenance à un pôle les a incitées à recourir au CIR (Bellégo et Dortet-Bernadet 2013). Au total, les entreprises des pôles ont donc pu mobiliser à la fois plus de financements publics directs et plus de CIR. L’impact des dispositifs sur les dépenses de R&D de ces entreprises est donc combiné. Cette analyse de l’impact de l’appartenance a estimé qu’en 2009 une PME de pôle aurait reçu 97 000 euros de financements publics de plus qu’une entreprise similaire restée hors pôles, dont 44 000 euros de subventions et 53 000 de CIR31. Cette même entreprise aurait réalisé 116 000 euros de dépenses de R&D de plus qu’une entreprise similaire restée hors d’un pôle (Bellégo et Dortet-Bernadet 2013). L’augmentation des dépenses a donc été aidée par plusieurs dispositifs et l’étude n’a pas pu distinguer l’effet pôles de l’effet CIR. Le CIR peut aussi interagir avec d’autres dispositifs, comme les bourses CIFRE ou les instituts Carnot. Une entreprise qui embauche un doctorant dans le cadre d’une CIFRE peut inclure les dépenses afférentes non subventionnées dans l’assiette de son CIR. En conséquence, l’emploi du doctorant cumule deux sources de financement public. Par ailleurs, le jeune docteur, éventuellement après une CIFRE, peut bénéficier d’une embauche dans le cadre du dispositif jeune docteur du CIR. Depuis 2007, le nombre d’entreprises qui recourent à ce dispositif a été multiplié par 2,6 et approche 1 150 en 2011. Ce chiffre peut être rapproché du nombre de CIFRE, soit environ un millier par an. Le dispositif Carnot vise à inciter les laboratoires labellisés à accroître leur activité de recherche contractuelle avec des entreprises. L’abondement calculé en proportion du chiffre d’affaires de la recherche partenariale constitue une incitation à l’offre de la part des instituts Carnot. Symétriquement, le CIR comporte une forte incitation à la demande à travers le doublement du CIR pour l’externalisation de travaux de R&D à des institutions publiques de recherche. Le graphique 8 (chapitre 2) a souligné la forte augmentation des dépenses de R&D externalisées à des institutions publiques depuis les renforcements du CIR (2004-2007 et 2008). En 2011, 2 800 entreprises ont déclaré 435 millions euros de dépenses à ce titre et généré 211 millions de CIR. Si ces contrats avaient été passés à des entreprises de R&D, ils n’auraient bénéficié que du taux standard et pour lesquelles l’incitation spécifique est de l’ordre de 105 millions d’euros. Les incitations à la conclusion de contrats de R&D des entreprises avec des laboratoires publics se montent ainsi à 60 millions côté offre avec l’abondement Carnot et à 105 millions côté demande avec le CIR, soit un total de 165 millions d’euros. Et pour certains contrats, ces deux incitations se cumulent. Une évaluation d’impact de chacun de ces dispositifs en matière de contrats de R&D entre des entreprises et des laboratoires publics devrait donc tenir compte de leur complémentarité. Concernant le CIR, Michel Cosnard, PDG de l’Inria, institut Carnot, a récemment déclaré : "en trois ans, nous avons doublé notre CA avec les PME et même si je ne sais pas ce qui est vraiment dû au CIR, je pense que cela doit être important"32. Lors de son intervention, il a aussi suggéré que le CIR joue un rôle dans le transfert par création de start ups: "Inria a créé 130 start-up à ce jour. Maintenant, toutes ces entreprises font appel au CIR, et ce dès le début de leur création. C’est un mécanisme qui est rentré dans les gènes de l’entreprise…". De façon générale, l’importance prise par le CIR dans les politiques en faveur de la R&D et de l’innovation devrait être prise en compte pour évaluer ces politiques. Il faut notamment examiner quelles peuvent être les complémentarités entre tel ou tel dispositif et le CIR chaque fois qu’il s’agit d’examiner l’impact d’une mesure sur le comportement des entreprises en matière de R&D.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 [^31]: 31 Dans l’étude les financements CIR et JEI sont confondus pour les entreprises qui touchent les deux.
 
 [^32]: 32 Table ronde lors de Rencontres Universités-Entreprises du 21 mars 2014 (AEF 2014).
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 # Conclusion
 
@@ -1377,7 +1315,6 @@ Le CIR est distribué en proportion des activités de R&D. Il est ainsi plus lar
 [^33]: 33 Telle qu’elle a été enregistrée par l’enquête sur les dépenses de R&D.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 ### Le renforcement du CIR s’est accompagné d’une augmentation de l’intensité en R&D de la France, malgré la désindustrialisation
 
@@ -1390,7 +1327,6 @@ Les résultats des trois études économétriques d’impact du CIR convergent p
 [^34]: 34 1 € de CIR supplémentaire entraîne au minimum 1 € de R&D privée.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 Pour les petites entreprises, l’impact le plus important du CIR pourrait être sa capacité à les inciter à commencer une activité de R&D. Or, les estimations conduites jusqu’à maintenant ne permettent pas d’appréhender le phénomène d'entrée / sortie de l'activité de R&D. Cette question, ainsi que l’existence d’effets différenciés en fonction de la taille des entreprises, pourrait faire l’objet d’études ultérieures.
 
@@ -1403,44 +1339,36 @@ Du fait de son volume et de son caractère générique, le CIR est devenu une me
 Les travaux d’évaluation du CIR doivent se poursuivre d’une part pour vérifier la validité des résultats exposés dans ce rapport sur les données les plus récentes et d’autre part pour évaluer certaines dispositions qui ne l’ont pas encore été. Une étude a ainsi été engagée sur les dispositions relatives à l’embauche de jeunes docteurs. Des analyses sont aussi en cours sur les entreprises les plus jeunes et les plus petites. Parallèlement, le rapport a souligné l’importance de prendre en compte le CIR pour évaluer l’impact d’autres dispositifs de politique publique avec lesquels il interagit. Ces efforts doivent contribuer à apprécier l’efficacité du policy mix français en faveur de l’innovation. Ils présentent des difficultés méthodologiques, mais peuvent aussi être l’occasion d’expliciter les interactions et les externalités, et ainsi d’aller au-delà de l’approche par le rendement de l’aide qui a été privilégiée jusqu’à maintenant dans les évaluations d’impact du CIR.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 # Références
 
 AEF (2014), « Compte rendu du débat "Le CIR favorise-t-il les collaborations entre recherche publique et recherche privée ?"  », dans le cadre des Rencontres universités entreprises, 21 mars 2014, Dépêche n°477934 AFII (2013), « Rapport annuel 2012 des investissements étrangers créateurs d’emploi en France », Agence française pour les investissements internationaux, http://www.invest-in-france.org/Medias/Publications/1972/Rapport-annuel-2012-des-investissements-etrangers-createurs-d-emploi-en-France.pdf ANRT (2012), « Comparaison internationale sur le cours du chercheur comptabilisé par les groupes bénéficiaires du CIR en 2011 », http://www.anrt.asso.fr/fr/espace_europe/pdf/ANRT_CIR%202011_INNECO_120725.pdf ANRT (2013), « Comparaison internationale sur le cours du chercheur comptabilisé par les groupes bénéficiaires du CIR en 2012 », http://www.anrt.asso.fr/fr/espace_europe/pdf/2013-anrt-cir-inneco-130909.pdf, Becker, S. O. & P. Egger (2013), « Endogenous Product vs Process Innovation and a Firm’s Propensity to Export », Empirical Economics, Volume 44, Issue 1, pp 329-354, Belderbos, R., B. Leten and S. Suzuki (2013), « How Global is R&D? Determinants of the Home Country Bias in R&D Investments », KU Leuven, https://lirias.kuleuven.be/bitstream/123456789/402579/1/MSI_1308.pdf Bellégo, C. et V. Dortet-Bernadet (2013), « La participation aux pôles de compétitivité, quelle incidence sur les dépenses de R&D et l'activité des PME et ETI ? », Document de travail Insee n° G2013/06, http://www.insee.fr/fr/publications-et-services/docs_doc_travail/G2013-06.pdf Bellone, F. et S. Guillou (2010), « Innovation et performance des exportateurs : une analyse empirique sur données d’entreprises françaises », DGCIS, http://archives.dgcis.gouv.fr/2012/www.industrie.gouv.fr/p3e/analyses/innovation/innovation-3-2.pdf Bocquet, R. & Musso, P. (2011), « Product Innovation and Export Performance », document de travail,http://www.leuphana.de/fileadmin/user_upload/PERSONALPAGES/Fakultaet_2/Wagn er_Joachim/files/Musso.pdf Bouvier, A. (2012), « Innover pour résister à la crise ou se développer à l’export », INSEE n° 1420, http://www.insee.fr/fr/themes/document.asp?ref_id=ip1420 Bloom, N., R. Griffith et J. Van Reenen (2002), « Do R&D tax credits work? Evidence from a panel of countries 1979–1997 », Journal of Public Economics 85:1–31 Bloom, N., Schankerman, M. & Van Reenen, J. (2013), « Identifying Technology Spillovers and Product Market Rivalry », Econometrica, Vol 81, Issue 4, 1347–1393 Busom I. (1999), « An empirical evaluation of the Effects of R&D subsidies », University of California, Burch Working Paper, N° B99-05, http://elsa.berkeley.edu/~burch/rdsub.pdf
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 Cahu, P., L. Demmou et E. Massé (2009), « Les effets économiques de la réforme du CIR », Lettre Trésor-Eco n°50, DGTPE-MEIE, https://www.tresor.economie.gouv.fr/file/326893 Caldera, A. (2010), « Innovation and exporting: Evidence from Spanish Manufacturing Firms », Review of World Economics, vol. 146, issue 4, 657-689 Capasso, M., T. Treibich et B. Verspagen (2014), « The medium-term effects of R&D on firm growth », document de travail UNU-Merit, http://pub.maastrichtuniversity.nl/e011abbc-9c8f-432f-98c9-056e000d4406 Cassiman, B. & Martinez-Ros, E. (2005), « Product Innovation and Exports: Evidence from Spanish Manufacturing », IESE mimeo, http://dev3.cepr.org/meets/wkcn/6/6652/papers/Cassiman.pdf CE (2008),  Key Figures 2007 on Science, Technology and Innovation , http://ec.europa.eu/research/era/docs/en/facts&figures-european-commission-key-figures2007-en.pdf CE (2009),  The role of community research policy in the knowledge-based economy, http://ec.europa.eu/research/era/pdf/community_research_policy_role.pdf CE (2013), The 2013 EU Survey on Industrial R&D Investment Trends, http://iri.jrc.ec.europa.eu/survey13.html CIA4OPM (2011), « Optimizing the research and innovation policy mix: The practice and challenges of impact assessment in Europe », http://www.cia4opm.com/sites/default/files/publicfileuploads/CIA4OPM_OMC_NET_201106 07.pdf Conte, A. et Vivarelli, M. (2013), « Succeeding in Innovation: Key Insights on the Role of R&D and Technological Acquisition Drawn from Company Data », IZA Discussion Paper No. 7671, http://ftp.iza.org/dp7671.pdf Cour des comptes (2006), Le crédit d’impôt recherche. Exercices 1983 à 2006 Cour des comptes (2013), L’évolution et les conditions de maîtrise du crédit d’impôt en faveur de la recherche, Communication à la Commission des finances de l’Assemblée Nationale, http://www.ccomptes.fr/Publications/Publications/L-evolution-et-les-conditions-de-maitrise-du-credit-d-impot-en-faveur-de-la-recherche Crépon B., E. Duguet, et J. Mairesse, 1998, « Research, innovation and productivity: An econometric analysis at the firm level », Economics of Innovation and New Technology, 7(2): 115-158, http://www.nber.org/papers/w6696 Czarnitzki, D., P. Hanel et J.M. Rosa (2005), « Evaluating the impact of R&D tax credit on innovation: A microeconometric study on Canadian firms », Document de travail ZEW N°04-77, http://papers.ssrn.com/sol3/papers.cfm?abstract_id=651341
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 Czarnitzki, D. et A. Wastyn (2010), « Competing internationally: On the Importance of R&D for Export Activity », Document de travail ZEW N° 10-071, ftp://ftp.zew.de/pub/zew-docs/dp/dp10071.pdf Damijan, J. P., Č. Kostevc, & S. Polanec (2008), « From innovation to exporting or vice versa?  », Working paper Institute for Economic Research, Ljubljana, No. 43. Demmou, L. (2010), « La désindustrialisation en France », Documents de travail de la DGTPE, février, https://www.tresor.economie.gouv.fr/file/326045 Dortet-Bernadet, V. (2013), « La participation aux pôles de compétitivité : quels effets pour les PME et ETI ? », INSEE n°14, http://www.insee.fr/fr/themes/document.asp?reg_id=0&ref_id=iana14 Duguet, E. (2004), « Are R&D subsidies a substitute or a complement to privately funded R&D? », Revue d’économie politique, 114(2), March-April 2004, 263-292, http://www.cairn.info/resume.php?ID_ARTICLE=REDP_142_0245 Duguet (2012), « The effect of the incremental R&D tax credit on the private funding of R&D an econometric evaluation on french firm level data », Revue d’économie politique, 2012/3, vol 122, 405-435, http://www.cairn.info/resume.php?ID_ARTICLE=REDP_223_0405 Ferrero, G., A. Gazaniol et G. Lalanne (2014), « L’industrie : quels défis pour l’économie française ? », Lettre Trésor-Eco, février, http://www.tresor.economie.gouv.fr/File/397503 Ganotakis, P. and Love, J. H. (2011), « R&D, product innovation, and exporting: evidence from UK new technology based firms », Oxford Economic Papers, 63, 279-306 Gertler P., S. Martinez, P. Premand, L. Rawlings et C. Vermeersch (2011), « L’évaluation d’impact en pratique », Banque Mondiale, https://openknowledge.worldbank.org/bitstream/handle/10986/2550/599980PUB0FRENCH0l0 evaluation0d0impact.pdf?sequence=6 Givord, P. (2010), « Méthodes économétriques pour l’évaluation de politiques publiques », Direction des Études et Synthèses Économiques, Document de travail, G 2010 / 08, INSEE, http://www.insee.fr/fr/publications-et-services/docs_doc_travail/G2010-08.pdf Guellec, D. et B. Van Pottelsberghe (2000), « The impact of public R&D expenditure on business R&D ». Document de travail OCDE, Département STI, N°2000-4, http://www.oecd-ilibrary.org/science-and-technology/the-impact-of-public-r-d-expenditure-on-business-r-d_670385851815 Hall, B. (1993), « R&D Tax Policy During the 1980s: Success of Failure? », in James M. POTERBA edt. : Tax Policy and the Economy, 7, NBER, 1-35, http://www.nber.org/chapters/c10876.pdf Hall, B. (2011) « Innovation and Productivity », paper presented at the Nordic Economic Policy Review conference, Helsinki, April 2011, NBER Working paper, No. 17178, http://ideas.repec.org/p/dgr/unumer/2011028.html
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 Hall, R. et D. Jorgenson (1967), « Tax Policy and Investment Behavior », American Economic Review, 59 (June), pp. 388-401 Hall, B. H., J. Mairesse et P. Mohnen (2009), « Measuring the Returns to R&D », NBER Working Paper No. 15622, http://www.nber.org/papers/w15622 Hall, B. et J. Van Reenen (2000), « How effective are fiscal incentives for R&D? A review of the evidence », Research Policy, vol. 29, 449-469 Harris, R. & Q. Li, (2009), « Exporting, R&D and absorptive capacity in UK establishments », Oxford Economic Papers, 61, 74–103 Isogawa, D., K. Nishikawa et H. Ohashi (2012), « New-to-Market Product Innovation and Firm Performance: Evidence from a firm-level innovation survey in Japan », RIETI Discussion Paper Series 12-E-077, http://www.rieti.go.jp/jp/publications/dp/12e077.pdf IGAENR-IGF (2007), « Rapport sur la valorisation de la recherche », janvier. http://cache.media.education.gouv.fr/file/27/2/4272.pdf Jaumotte, F. et N. Pain (2005), « An overview of public policies to support innovation economics », Economics Department working papers, 456, http://www.oecd-ilibrary.org/economics/an-overview-of-public-policies-to-support-innovation_707375561288;jsessionid=2rp30ku6g13u.delta IGF (2010), Mission d’évaluation sur le crédit d’impôt recherche, Rapport 2010-M035-02, http://www.ladocumentationfrancaise.fr/rapports-publics/104000492/ Ientile, D. et J. Mairesse (2009), « A policy to boost R&D: Does the R&D tax credit work? », EIB Papers, Vol. 14 n°1, Banque Européenne d’Investissement, http://www.eib.org/attachments/efs/eibpapers/eibpapers_2009_v14_n01_en.pdf#page=146 IPTS (2007), « Business R&D in Europe », http://ftp.jrc.es/eur22937en.pdf Klassen, K., J. Pittman et M. Reed (2004), « A cross-national comparison of R&D expenditure decisions: Tax incentives and financial constraints », Contemporary Accounting Research, Vol. 21/3: 639-84 Köhler, C., P. Larédo et C. Rammer (2012), “The Impact and Effectiveness of Fiscal Incentives for R&D”, Compendium of Evidence on the Effectiveness of Innovation Policy Intervention, Manchester Institute of Innovation Research, http://innovation-policy.org.uk/compendium/section/Default.aspx?topicid=2 KPMG (2012a), « Choix concurrentiels - Guide de KPMG sur les coûts liés au choix d’un pays où exercer ses activités », Édition 2012, http://www.competitivealternatives.com/ KPMG (2012b), « Choix concurrentiels - Rapport spécial : Pleins feux sur la fiscalité », Édition 2012, https://www.kpmg.com/ca/fr/issuesandinsights/articlespublications/pages/competitive-alternatives-2012-focus-on-tax.aspx
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 Lachenmaier, S. et L.  Woessmann (2006), « Does innovation cause exports? Evidence from exogenous innovation impulses and obstacles using German micro data », Oxford Economic Papers, 58 (2), 317-350 Laursen, K. (1999), « The impact of technological opportunity on the dynamics of trade performance », Structural Change and Economic Dynamics, 10, 341–357, http://www.druid.dk/laursen/papers/SCED_laursen1999.pdf Leten, B., S. Kelchtermans et R. Belderbos (2010), « Internal basic research, external basic research and the technological performance of pharmaceutical firms », Kaltholieke Universiteit Leuven, https://lirias.kuleuven.be/bitstream/123456789/407993/1/LetenKelchtermadBelderbos.pdf Lhuillery, S. (2005), « Un panorama international des mécanismes nationaux d'aides fiscales à la recherche et à l'innovation », Note d'Information, Ministère de l’Education Nationale, http://www.enseignementsup-recherche.gouv.fr/reperes/telechar/nr/nr0502.pdf Lhuillery S., M. Marino et P. Parrotta (2013), « Evaluation de l’impact des aides directes et indirectes à la R&D en France », Rapport pour le Ministère de l’enseignement supérieur et de la recherche Lokshin, B.; Belderbos, R. and Carree, M. (2008), « The Productivity Effects of Internal and External R&D: Evidence from a Dynamic Panel Data Model.  », Oxford Bulletin of Economics and Statistics, 70(3), 399-413 Lokshin, B. et P. Mohnen (2010), « How effective are level-based R&D tax credits ? Evidence from the Netherlands », UNU-MERIT Working paper series, 2010-040, http://ideas.repec.org/p/dgr/unumer/2010040.html Mairesse J. et B. Mulkay (2004), « Une évaluation du crédit d’impôt recherche en France : 1980-1997 », Document de travail du CREST, N° 2004-43, http://ideas.repec.org/p/crs/wpaper/2004-43.html MEC (2010), « Mission d’évaluation et de contrôle sur le crédit d’impôt recherche », Commission des finances, de l’économie générale et du contrôle budgétaire, 30 juin, http://www.ladocumentationfrancaise.fr/rapports-publics/104000492/ MESR (2007), « L’innovation dans les entreprises ayant une activité interne de recherche et développement », Note d’information 07.22, http://www.enseignementsup-recherche.gouv.fr/reperes/telechar/ni/ni0722.pdf MESR (2006), « L’externalisation de la R&D: quel arbitrage entre sous-traitance et coopération ? », Note d’information 06.02, http://www.enseignementsup-recherche.gouv.fr/reperes/telechar/nr/nr0602.pdf MESR (2006b), « Rapport au Parlement sur le crédit d’impôt recherche », http://media.enseignementsup-recherche.gouv.fr/file/42/6/20426.pdf MESR (2008), « Rapport au Parlement sur le crédit d’impôt recherche », http://cache.media.enseignementsup-recherche.gouv.fr/file/CIR/05/2/Rapport_CIR_au_Parlement-2007_155052.pdf
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 MESR (2009a), « Rapport au Parlement sur le crédit d’impôt recherche », http://www.enseignementsup-recherche.gouv.fr/cid51055/rapport-parlement-sur-credit-impot-recherche-2009.html MESR (2009b), « R&D : le potentiel des entreprises de taille intermédiaire », Note d’information 09.27, http://www.enseignementsup-recherche.gouv.fr/reperes/telechar/ni/ni0927.pdf MESR (2010), « Rapport au Parlement sur le crédit d’impôt recherche », http://cache.media.enseignementsup-recherche.gouv.fr/file/CIR/16/4/20110419183444_-_Rapport_au_Parlement_2010_RevisionInterministerielle_Finale_190411_177164.pdf MESR (2012), « Un déficit d’effort de recherche des entreprises françaises ? Comparaison France-Allemagne », Note d’information 12.09, http://www.enseignementsup-recherche.gouv.fr/reperes/telechar/ni/ni1209.pdf MESR (2013a), « Le bilan du Crédit d’Impôt Recherche en 2011 », http://cache.media.enseignementsup-recherche.gouv.fr/file/2011/35/0/bilanCIR2011_262350.pdf MESR (2013b), « Les PME, acteurs méconnus de la recherche en France », Note d’information 13.01, http://www.enseignementsup-recherche.gouv.fr/reperes/telechar/ni/ni1301.pdf MESR (2013c), « Les entreprises étrangères  représentent un cinquième de la R&D privée française », Note d’information 13.08, http://www.enseignementsup-recherche.gouv.fr/reperes/telechar/ni/ni1308.pdf MESR (2013d), « L’Etat de l’Enseignement supérieur et de la Recherche en France », http://www.enseignementsup-recherche.gouv.fr/cid66659/l-etat-de-l-enseignement-superieur-et-de-la-recherche-n-6-fevrier-2013.html MESR (2014), « Guide du crédit d’impôt recherche », http://www.enseignementsup-recherche.gouv.fr/cid59828/guide-du-credit-d-impot-recherche-2014.html Ministry of Economic Affairs (2007), « WBSO Evaluation 2001-2005, Impacts, target group reach and implementation », Research series, March, http://www.worldcat.org/title/wbso-evaluation-2001-2005-impact-target-group-reach-and-implementation/oclc/206570082 Monjon, S. et P. Waelbroeck, (2003), « Assessing Spillovers from Universities to Firms: Evidence from French firm-level data », International Journal of Industrial Organization, vol. 21 (9), 1255-1270 Mulkay, B. et J. Mairesse (2011), « Evaluation de l’impact du crédit d’impôt recherche », Rapport pour le Ministère de l’enseignement supérieur et de la recherche, http://cache.media.enseignementsup-recherche.gouv.fr/file/Rapports/94/8/evaluation-impact-cir-mulkay-mairesse_203948.pdf Mulkay, B et J. Mairesse (2013), « The R&D tax credit in France: assessment and ex ante evaluation of the 2008 reform », Oxford Economic Papers, Oxford University Press, vol. 65(3), pages 746-766
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 OCDE (2002), « Manuel de Frascati : Méthode type proposée pour les enquêtes sur la recherche et le développement expérimental, 6ème édition », http://www.oecd.org/fr/science/inno/manueldefrascatimethodetypeproposeepourlesenquetessurl arechercheetledeveloppementexperimental6emeedition.htm OCDE (2006), « Government R&D funding and company behaviour, Measuring behavioural additionality », http://www.oecd.org/fr/sti/inno/governmentrdfundingandcompanybehaviourmeasuringbehavio uraladditionality.htm OCDE (2013), « Tableau de bord des Politiques de la Science, de la Technologie et de l’Industrie 2013 », http://www.oecd-ilibrary.org/science-and-technology/tableau-de-bord-de-l-ocde-de-la-science-de-la-technologie-et-de-l-industrie-2013_sti_scoreboard-2013-fr Raymond, W., J. Mairesse, P. Mohnen et F. Palm (2013), « Dynamic models of R&D, innovation and productivity: Panel data evidence for Dutch and French manufacturing », document de travail UNU-MERIT, http://ideas.repec.org/p/dgr/unumer/2013025.html Rosa, J. M. et P.  Mohnen (2013), « Doing R&D in a closed or open mode: Dynamics and impacts on productivity », UNU-MERIT working papers series, http://ideas.repec.org/p/unm/unumer/2013060.html Sachwald, F. (2013), « The development of global innovation networks », Innovation for growth Policy brief 22, Commission européenne, http://ec.europa.eu/research/innovation-union/pdf/expert-groups/i4g-reports/i4g_policy_brief__22_-_development_global_innovation_networks.pdf Schmidt, T. et S. Rammer (2007), « Non-Technological and Technological Innovation: Strange Bedfellows?  », ZEW - Centre for European Economic Research Discussion Paper No. 07-052, http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1010301 Sénat (2010), « Rapport d'information de M. Christian GAUDIN », Commission des finances n° 493 (2009-2010), http://www.senat.fr/notice-rapport/2009/r09-493-notice.html Shank, S. et S. Zheng (2006), « Econometric Modelling of R&D and Australia’s Productivity », Productivity Commission Staff Working Paper, Canberra, http://www.pc.gov.au/research/staff-working/research-development-econometric-modelling Statistics Norway (2010), « Evaluation of the Norwegian R&D tax credit scheme”, Discussion Papers 640 », Research Department, https://www.ssb.no/a/publikasjoner/pdf/DP/dp640.pdf UE (2009), « The role of community research policy in the knowledge-based economy », http://bookshop.europa.eu/en/the-role-of-community-research-policy-in-the-knowledge-based-economy-pbKINA24202/ Van Beveren, I. & Vandenbussche, H. (2010), « Product and Process Innovation and Firms’ decision to Export », Journal of Economic Policy Reform, Vol. 13, No. 1, p 3-24 Weick, CW et RK, Jain (2014), “Rethinking industrial research, development and innovation in the 21st century”, Research Policy
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 ## Annexe 1. Evolution des dispositions du CIR, 1983-2011
 
@@ -1463,7 +1391,6 @@ Possibilité d'intégrer certaines dépenses de normalisation dans l'assiette du
 Disparition du crédit d'impôt recherche en volume et instauration d’un crédit d'impôt recherche en accroissement égal à 50% de [n  - (n-1 + n-2)], plafond porté à 40 MF. Frais de fonctionnement portés de 55% à 75%, dotations aux amortissements des biens meubles et immeubles
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 ### 1992
 
@@ -1482,7 +1409,6 @@ Instauration d’un rescrit fiscal pour le CIR.
 Renouvellement du dispositif pour 5 ans. Restitution immédiate pour les entreprises nouvelles, quel que soit leur lieu d'implantation géographique. Possibilité de mobiliser la créance pour les autres sociétés (via la BDPME). Agrément d'office des organismes de recherche publics et des universités et agrément des stylistes et des bureaux de style pour le secteur textile-habillement-cuir. Application de la règle "de minimis" pour le secteur textile-habillement-cuir. (CIR plafonné à 100.000 euros par période de 3 ans) Amnistie : possibilité d'opter à nouveau pour les entreprises n'ayant pas déposé de déclaration sur les cycles 1993-1995 et 1996-1998. Obligation de recalculer les bases de R&D de chacune de ces 6 années, pour déterminer le crédit d'impôt y afférent. Annulation des crédits d'impôt négatifs antérieurs à 1993. Lors d'un contrôle, les services fiscaux sollicitent l'avis du ministère de la recherche sur l'appréciation du caractère scientifique des travaux. Obligation pour les groupes de faire "remonter" les crédits d'impôt négatifs de leurs filiales (Effet rétroactif sur l'année 1998).
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 Loi du 12 juillet 1999, sur l'innovation et la recherche Frais de fonctionnement portés à 100% pour l’embauche de jeunes docteurs. Loi de Finances Rectificative 1999 Suppression de la modulation des frais de fonctionnement en fonction de la localisation géographique : retour à un taux unique de 75% (effet au 1er janvier 1999).
 
@@ -1513,7 +1439,6 @@ Impact sur les dépenses 2005 :
 - Défense des dessins et modèles (secteur textile) plafonnée à 60.000 €
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 LFR Plafond porté de 10 M€ à 16M € (impact sur les dépenses 2007) 2007 Remboursement immédiat du C.I.R, pour les J.E.I et les "Gazelles" (concerne le crédit d'impôt calculé entre le 1er janvier 2006 et le 31 décembre 2009). Plafond supprimé pour la défense des brevets (impact sur les dépenses 2006) Reconnaissance des certificats d'obtention végétale (COV) (impact sur les dépenses 2006) 2008 La part en accroissement à 40% et le plafond à 16 millions d’euros sont supprimés. Calcul du CIR :
 
@@ -1524,7 +1449,6 @@ LFR Plafond porté de 10 M€ à 16M € (impact sur les dépenses 2007) 2007 Re
 Sécurité juridique : En application du nouvel article L 13 CA du livre des procédures fiscales, les entreprises ont la possibilité de demander un contrôle sur le CIR. Le délai de réponse du rescrit est ramené de 6 mois à 3 mois (au 1er mars 2008). LFR Remboursement du CIR à titre exceptionnel pour 2009, des créances 2005, 2006, 2007 et par anticipation 2008. Il s’agit de créances non utilisées et non mobilisées.
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 Loi de Modernisation de l’économie (Art 136 loi n° 2008-776 du 4/8/2008, décret n° 2009-1046 du 27 août 2009 et arrêté du 27 août 2009 – Convention du 26 janvier 2010) - Article L 80B 3° du Livre des procédures fiscales (article initial aménagé) L’entreprise peut demander un avis à l’administration fiscale préalablement au démarrage des travaux. La réponse doit intervenir dans un délai de 3 mois, sinon l’avis est réputé favorable. Le DRRT, l’ANR ou Oséo doit être sollicité sur la nature scientifique et technique des travaux décrits.
 
@@ -1547,7 +1471,6 @@ Prise en compte dans l’assiette du CIR des dépenses liées aux fonctionnaires
 Elargissement de la recherche sous-traitée publique aux structures adossées (associations régies par la loi du 1er  juillet 1901 ayant pour fondateur et membre un organisme public de recherche ou un établissement d’enseignement supérieur délivrant un diplôme conférant le grade de master ou des sociétés de capitaux dont le capital ou les droits de vote sont détenus pour plus de 50% par l’un de ces mêmes organismes). Ces dépenses sont retenues pour le double de leur montant à la condition qu’il n’existe pas de lien de dépendance entre l’entreprise qui bénéficie du crédit d’impôt et la structure adossée.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 ### 2010
 
@@ -1564,7 +1487,6 @@ Pérennisation du remboursement immédiat pour les PME au sens communautaire (< 
 - ne détient pas ou n’a pas détenu au cours de la même période de 5 année au moins 25% du capital d’une autre entreprise n’ayant plus d’activité effective et ayant bénéficié du CIR au cours de la même période de 5 années. Frais de fonctionnement : modification de l’assiette (50% pour les dépenses de personnel, 75% pour les dotations aux amortissements). Plafonnement des dépenses confiées à des organismes privés à 3 fois le montant total des autres dépenses éligibles. Obligation, pour les entreprises qui engagent plus de 100 millions d’€ de dépenses de R&D, de joindre à la déclaration de CIR un dossier justificatif (description et état d’avancement de leurs travaux de R&D en cours, descriptif et localisation des moyens matériels et humains). Sanction en cas de manquement à l’obligation (amende de 1500 €). Communication par le MESR des informations aux services chargés de la réalisation d’étude économiques relevant du ministère chargé de l’économie et des finances.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 ## Annexe 2. Traitement des données relatives au CIR
 
@@ -1581,7 +1503,6 @@ Traitement des déclarations hors délais
 Les entreprises peuvent déposer une déclaration dans le délai de réclamation prévu en matière de contentieux fiscal aux articles R* 196-1 et R*196-3 du livre des procédures fiscales.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 ## Annexe 3. Rapports publics sur le CIR depuis 2006
 
@@ -1622,7 +1543,6 @@ Les entreprises peuvent déposer une déclaration dans le délai de réclamation
 - Avis sur le crédit d’impôt recherche du 24 septembre 2012
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 ## Annexe 4. Coût d’usage de la R&D pour les entreprises
 
@@ -1681,12 +1601,9 @@ CIR du Effets s subvention des Effets
 Plusieurs facteurs de coût doivent être pris en compte, en dehors du coût de base des opérations de R&D. L’imperfection des marchés des capitaux modifie le coût d'usage du capital car il dépend de l'écart entre le coût de financement par la dette (avec la déductibilité fiscale des charges financières) et le coût des fonds internes de l'entreprise, le taux de rendement net (ρ). L'impôt sur les sociétés augmente le coût du capital R&D pour l'entreprise car une partie des bénéfices de la R&D est prélevée par l'Etat. En revanche, du fait de la déductibilité des dépenses de R&D de la base taxable, le coût du capital est réduit pour l'entreprise. Cette réduction de coût peut aussi provenir des subventions directes à la R&D que reçoit l'entreprise.
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
-
-## Annexe 5. Glossaire (acronymes et définitions)
 
 <!-- tableau id=p081-t172 pages=81 -->
-Annexe 5. Glossaire (acronymes et définitions)
+- **Titre** : Annexe 5. Glossaire (acronymes et définitions)
 
 |  |  |
 | --- | --- |
@@ -1710,7 +1627,6 @@ Annexe 5. Glossaire (acronymes et définitions)
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 <!-- tableau id=p082-t106 pages=82 -->
 | Externalité (de connaissance) | L’activité de R&D d’une entreprise génère de nouvelles connaissances, qui auront tendance à se diffuser dans l’économie du fait même des caractéristiques des connaissances et au-delà des droits de propriété intellectuelle. D’où des effets externes positifs (ou externalités positives) sur d’autres entreprises (en termes d’innovation, de productivité et de capacité d’absorption notamment), sans que ces dernières aient besoin de fournir une contrepartie monétaire ou de prendre un risque. |
@@ -1736,7 +1652,6 @@ Annexe 5. Glossaire (acronymes et définitions)
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 être en règle générale autonome, c’est-à-dire indépendante ou alors ne pas détenir plus de 25% du capital ou des droits de vote d’une ou des autre(s) entreprise(s) ou ne pas être détenu à plus de 25% par une ou des autre(s) entreprise(s). Il existe des exceptions selon le statut de l’investisseur (si c’est une université ou une société de capital-risque par exemple le seuil passe à 50%). Pour plus de précisions (notamment lorsque l'entreprise détient plus de 25% du capital ou des droits de vote d’une ou des autre(s) entreprise(s) ou qu'elle est détenue à plus de 25% par une ou des autre(s) entreprise(s)), voir :
 
@@ -1759,7 +1674,6 @@ Structure adossée
 Sens utilisé dans le cadre du CIR, voir l’annexe 1
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 ## Remerciements
 

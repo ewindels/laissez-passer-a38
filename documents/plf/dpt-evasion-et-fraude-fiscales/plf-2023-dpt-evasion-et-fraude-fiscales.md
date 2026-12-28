@@ -420,7 +420,7 @@ marchandises sur l'ensemble de la chaîne logistique
 #### Efficacité de la lutte contre la fraude fiscale
 
 <!-- tableau id=p020-t338 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -509,7 +509,7 @@ Par ailleurs, la crise sanitaire exceptionnelle rencontrée depuis mars 2020 pou
 #### Garantir la conformité des marchandises sur l'ensemble de la chaîne logistique
 
 <!-- tableau id=p024-t334 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -542,7 +542,7 @@ La cible pour l’année 2023 est fixée à 29 000 constatations, puis les cibl
 #### Faire de la donnée un outil central de la douane
 
 <!-- tableau id=p025-t239 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 (Cible) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,7 +573,7 @@ Les cibles pour les trois années à venir ont été fixées en se basant sur le
 #### PROGRAMME P156 – Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- tableau id=p028-t201 pages=28 -->
-Mission : Gestion des finances publiques Responsable du programme : Jérôme FOURNEL, Directeur général des finances publiques
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Jérôme FOURNEL, Directeur général des finances publiques
 
 | Numéro et intitulé de l'action | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -584,7 +584,7 @@ Mission : Gestion des finances publiques Responsable du programme : Jérôme FOU
 <!-- /tableau -->
 
 <!-- tableau id=p028-t354 pages=28 -->
-P156 GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL
+- **Titre** : P156 GESTION FISCALE ET FINANCIÈRE DE L’ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
 | Numéro et intitulé de l’action et total pour le programme | Exécution 2021 › Autorisations d’engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d’engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -683,7 +683,7 @@ Les moyens et objectifs du programme permettent ainsi à la mission de contrôle
 #### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
 <!-- tableau id=p032-t294 pages=32 -->
-Mission : Gestion des finances publiques Responsable du programme : Isabelle BRAUN-LEMAIRE, Directrice générale des douanes et droits indirects
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Isabelle BRAUN-LEMAIRE, Directrice générale des douanes et droits indirects
 
 | Numéro et intitulé de l'action | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | LFI + LFRs 2022 › Autorisations d'engagement | LFI + LFRs 2022 › Crédits de paiement | PLF 2023 › Autorisations d'engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1731,7 +1731,7 @@ Ces notes mettent en lumière une augmentation des signalements patrimoniaux, no
 La DNEF a reçu 4 912 notes de renseignement de TRACFIN entre le 1er octobre 2009 et le 31 décembre 2021.
 
 <!-- tableau id=p062-t358 pages=62 -->
-Concernant ces dernières années, les chiffres des notes reçues, sont les suivants :
+- **Titre** : Concernant ces dernières années, les chiffres des notes reçues, sont les suivants :
 
 | Période | Nombre d’informations reçues |
 | --- | --- |
@@ -1785,7 +1785,7 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 2013 2014 2015 2016 2017 2018 2019 2020 2021 % Évolution 2021/2019
 
 <!-- tableau id=p063-t382 pages=63 -->
-% Évolution 2021/2020
+- **Titre** : % Évolution 2021/2020
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2055,7 +2055,7 @@ Les tableaux ci-après présentent les résultats 2021 des inter-régions et des
 (1) :Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
 <!-- tableau id=p068-t614 pages=68-69 -->
-(Nombres en unités et montants en M€)
+- **Titre** : (Nombres en unités et montants en M€)
 
 | INTERRÉGION |  | ÎLE DE FRANCE | CENTRE OUEST | SUD PYRÉNÉES | BRIG. VERIF. NATIONALES24 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2094,10 +2094,8 @@ Les tableaux ci-après présentent les résultats 2021 des inter-régions et des
 
 (1) :Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
-##### 2. Résultats du contrôle fiscal par compétence départementale des directions des finances publiques pour les départements de plus de 1 million d’habitants
-
 <!-- tableau id=p069-t441 pages=69 -->
-\2. Résultats du contrôle fiscal par compétence départementale des directions des finances publiques pour les départements de plus de 1 million d’habitants
+- **Titre** : 2. Résultats du contrôle fiscal par compétence départementale des directions des finances publiques pour les départements de plus de 1 million d’habitants
 
 | Département | Nombre d’opérations (V.G. et E.S.F.P) | Total des droits nets (en M€) | Total des pénalités (en M€) |
 | --- | --- | --- | --- |
@@ -2134,10 +2132,8 @@ Les tableaux ci-après présentent les résultats 2021 des inter-régions et des
 
 A. LE CONTRÔLE DES PRIX DE TRANSFERT 25 RESTE UN AXE MAJEUR DE LUTTE CONTRE LA PLANIFICATION FISCALE AGRESSIVE
 
-##### Les résultats en matière de contrôle des prix de transfert restent soutenus
-
 <!-- tableau id=p070-t194 pages=70 -->
-Les résultats en matière de contrôle des prix de transfert restent soutenus
+- **Titre** : Les résultats en matière de contrôle des prix de transfert restent soutenus
 
 |  | 2019 | 2020 | 2021 | Variation 2020/2021 |
 | --- | --- | --- | --- | --- |
@@ -2198,10 +2194,8 @@ En cas de contrôle fiscal portant sur les exercices couverts par l’APP, les i
 
 À ce titre, 36 nouvelles demandes d’APP ont été enregistrées en 2021. Le délai moyen de conclusion des accords conclus en 2021 s’établit à 50 mois. En 2021, 16 APP ont été signés.
 
-##### B - TERRITORIALITÉ ET LUTTE CONTRE L’EVASION FISCALE : MOINS DE PROBLÉMATIQUES MAIS UN DÉVELOPPEMENT JURISPRUDENTIEL INÉDIT
-
 <!-- tableau id=p071-t697 pages=71 -->
-B  - TERRITORIALITÉ ET LUTTE CONTRE L’EVASION FISCALE : MOINS DE PROBLÉMATIQUES MAIS UN DÉVELOPPEMENT JURISPRUDENTIEL INÉDIT
+- **Titre** : B  - TERRITORIALITÉ ET LUTTE CONTRE L’EVASION FISCALE : MOINS DE PROBLÉMATIQUES MAIS UN DÉVELOPPEMENT JURISPRUDENTIEL INÉDIT
 
 |  | 2019 | 2020 | 2021 | Variation 2020/2021 |
 | --- | --- | --- | --- | --- |
@@ -2220,10 +2214,8 @@ Certains dossiers relatifs à un siège de direction effectif ont pu faire l’o
 
 L’action de la DNEF en matière d’établissement stable et de siège de direction effectif reste primordiale par la mise en œuvre des perquisitions fiscales prévues à l’art L 16B du LPF. 80 % des perquisitions réalisées en 2021 par la DNEF concernent la sphère internationale. En 2021, 135 cas sur un total de 168 ont concerné une activité occulte, un ES ou un SDE.
 
-##### C. LA LUTTE CONTRE LES MONTAGES VISANT À DÉLOCALISER LA MATIÈRE IMPOSABLE
-
 <!-- tableau id=p072-t376 pages=72 -->
-C. LA LUTTE CONTRE LES MONTAGES VISANT À DÉLOCALISER LA MATIÈRE IMPOSABLE
+- **Titre** : C. LA LUTTE CONTRE LES MONTAGES VISANT À DÉLOCALISER LA MATIÈRE IMPOSABLE
 
 |  | 2019 | 2020 | 2021 | Variation 2020/2021 |
 | --- | --- | --- | --- | --- |
@@ -2287,7 +2279,7 @@ En 2021, la part des contrôles sur place réprimant les fraudes les plus caract
 <!-- entete-page: 74 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p074-t140 pages=74 -->
-Pour illustration, le tableau suivant présente les résultats à iso périmètre :
+- **Titre** : Pour illustration, le tableau suivant présente les résultats à iso périmètre :
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2314,7 +2306,7 @@ Par ailleurs, le nombre de plaintes pour présomptions caractérisées de fraude
 - Répartition par nature d’infractions
 
 <!-- tableau id=p074-t500 pages=74 -->
-Suivant leur nature, les infractions ayant motivé en 2021 l’engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2021 l’engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre* | Pourcentage |
 | --- | --- | --- |
@@ -2324,15 +2316,14 @@ Suivant leur nature, les infractions ayant motivé en 2021 l’engagement de pou
 | Autres procédés de fraude** | 123 | 7,95 % |
 | Totaux | 1 548 | 100 % |
 
-* Dénonciations obligatoires transmises aux parquets, plaintes autorisées par la CIF et plaintes pour saisine d’un service d’enquête judiciaire fiscale (« police fiscale »).
-
-** La rubrique « Autres procédés de fraude » comprend notamment les plaintes pour saisine d’un service d’enquête judiciaire fiscale (« police fiscale »).
+- **Note** : * Dénonciations obligatoires transmises aux parquets, plaintes autorisées par la CIF et plaintes pour saisine d’un service d’enquête judiciaire fiscale (« police fiscale »).
+- **Note** : ** La rubrique « Autres procédés de fraude » comprend notamment les plaintes pour saisine d’un service d’enquête judiciaire fiscale (« police fiscale »).
 <!-- /tableau -->
 
 - Répartition par catégorie socioprofessionnelle
 
 <!-- tableau id=p074-t678 pages=74 -->
-Les dossiers de fraude fiscale en 2021 sont répartis de la manière suivante :
+- **Titre** : Les dossiers de fraude fiscale en 2021 sont répartis de la manière suivante :
 
 | Catégorie socioprofessionnelle | Nombre de dossiers de fraude fiscale* | Pourcentage |
 | --- | --- | --- |
@@ -2355,8 +2346,9 @@ Les dossiers de fraude fiscale en 2021 sont répartis de la manière suivante :
 
 ##### C. PLAINTES POUR ESCROQUERIE FISCALE
 
-<!-- tableau id=p075-t234 pages=75 unite="(Montants en millions €)" -->
-Le nombre de plaintes pour escroquerie fiscale déposées depuis 2013 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+<!-- tableau id=p075-t234 pages=75 -->
+- **Titre** : Le nombre de plaintes pour escroquerie fiscale déposées depuis 2013 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+- **Unité** : (Montants en millions €)
 
 |  | 2013 | 2014 | 2015* | 2016* | 2017* | 2018* | 2019* | 2020* | 2021* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2369,10 +2361,8 @@ Le nombre de plaintes pour escroquerie fiscale déposées depuis 2013 et le tota
 
 En 2021, 32 signalements ont ainsi été effectués (contre 39 en 2020 et 37 en 2019). Ces signalements sont intégrés dans le nombre de plaintes pour escroquerie mais pas dans les éléments financiers, la quantification des enjeux reposant alors sur les investigations judiciaires.
 
-##### D. PROCÉDURES D’OPPOSITION A FONCTION (1)
-
 <!-- tableau id=p075-t436 pages=75 -->
-D. PROCÉDURES D’OPPOSITION A FONCTION (1)
+- **Titre** : D. PROCÉDURES D’OPPOSITION A FONCTION (1)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2402,8 +2392,9 @@ Le montant global des sommes recouvrées en 2021 (10,7 Md€) est en hausse et 
 
 ##### 1. Indicateur de recouvrement des créances de contrôle sur place
 
-<!-- tableau id=p076-t224 pages=76 unite="(Montants en M€)" -->
-Le tableau suivant restitue les taux de recouvrement au 31 décembre 2021 des impôts recouvrés par la DGFiP au titre du contrôle sur place (droits et pénalités d’assiette).
+<!-- tableau id=p076-t224 pages=76 -->
+- **Titre** : Le tableau suivant restitue les taux de recouvrement au 31 décembre 2021 des impôts recouvrés par la DGFiP au titre du contrôle sur place (droits et pénalités d’assiette).
+- **Unité** : (Montants en M€)
 
 | Année de prise en charge | Sommes prises en charge IR, IS, TVA/autres impôts (1) | Recouvrement effectif IR, IS, TVA/autres impôts (1) | Taux commun de recouvrement (col. 3 / col. 2) x 100 (2) |
 | --- | --- | --- | --- |
@@ -2576,7 +2567,7 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 - pour l’ensemble des émissions.
 
 <!-- tableau id=p079-t658 pages=79-80 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -2610,7 +2601,7 @@ Proportion en nombre des impositions entièrement soldées (en % des articles �
 - par catégorie d’impôt (impôt sur le revenu, prélèvements sociaux et impôt sur la fortune immobilière, autres impôts).
 
 <!-- tableau id=p080-t380 pages=80 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -2636,7 +2627,7 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 RECOUVREMENT SELON L’ANNÉE DE MISE EN RECOUVREMENT DES RAPPELS DE TAXES SUR LE CHIFFRE D’AFFAIRES FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS).
 
 <!-- tableau id=p081-t180 pages=81 -->
-Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2018 à 2021.
+- **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2018 à 2021.
 
 | Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) (*) | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › 2021 | Apurement a) encaissements b) admissions en non-valeurs › Total (*) | Taux de recouvreme nt effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2656,7 +2647,7 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS).
 
 <!-- tableau id=p081-t506 pages=81 -->
-Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2018 à 2021.
+- **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2018 à 2021.
 
 | Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) (*) | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › 2021 | Apurement a) encaissements b) admissions en non-valeurs › Total (*) | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2759,7 +2750,7 @@ Par conséquent, lorsque des enjeux fiscaux sont identifiés34 , les contrôles 
 | Autres* | 4,7 | 4,6 | 3,8 | 16,7 |
 | TOTAL | 103,3 | 149,5 | 77,2 | 108,8 |
 
-* Impôts directs locaux, amendes, taxe sur les salaires (nota : dont un dossier exceptionnel pénalisé pour 12,4 M€).
+- **Note** : * Impôts directs locaux, amendes, taxe sur les salaires (nota : dont un dossier exceptionnel pénalisé pour 12,4 M€).
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -2815,7 +2806,7 @@ La France a adressé 3 120 demandes en matière de TVA en 2021, soit une hausse
 Le délai de réponse de nos partenaires étrangers est de 128 jours (contre 145 jours en 2020). L’article 10 du règlement 904/2010 impose des délais pour le traitement des demandes en matière de TVA : le pays requis doit fournir les renseignements le plus rapidement possible, et au plus tard trois mois à compter de la date de réception de la demande.
 
 <!-- tableau id=p085-t470 pages=85 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE DEMANDES | DÉLAI DE RÉPONSE |
 | --- | --- | --- |
@@ -2831,7 +2822,7 @@ La France a reçu 1 415 demandes en matière de TVA en 2020, soit une baisse de 
 Le délai de réponse de la France est de 130 jours (145 jours en 2020). L’objectif étant de 90 jours en application du règlement (UE) 904/2010.
 
 <!-- tableau id=p085-t662 pages=85 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE DEMANDES | DÉLAI DE RÉPONSE |
 | --- | --- | --- |
@@ -2858,7 +2849,7 @@ Les demandes sont réparties à parts égales entre les pays de l’Union europ�
 L’article 7 de la directive 2011/16 impose des délais pour le traitement des demandes en matière d’impôts directs  : le pays requis doit fournir les renseignements le plus rapidement possible, et au plus tard six mois à compter de la date de réception de la demande. En dehors de l’Union européenne, les termes de référence 2016 du Forum mondial sur la transparence et l’échange de renseignements à des fins fiscales prévoient que les juridictions doivent être en mesure de répondre dans les 90 jours à compter de la réception de la demande en fournissant les renseignements requis ou en informant la juridiction requérante du statut de sa demande.
 
 <!-- tableau id=p086-t376 pages=86 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE DEMANDES | DÉLAI DE RÉPONSE |
 | --- | --- | --- |
@@ -2874,7 +2865,7 @@ La France a reçu 792 demandes en matière d’impôts directs en 2021, soit une
 La France a transmis 869 réponses dans un délai de 195 jours (199 jours en 2020).
 
 <!-- tableau id=p086-t556 pages=86 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE DEMANDES | DÉLAI DE RÉPONSE |
 | --- | --- | --- |
@@ -2911,7 +2902,7 @@ Les travaux d’exploitation engagés ont d’ores et déjà permis d’identifi
 Au niveau mondial, 105 pays ont participé à l’échange automatique d’informations en 2021, fournissant à leurs autorités nationales des données sur 84 millions de comptes financiers détenus à l’étranger par leurs résidents, représentatifs d’un actif total de 10 000 Md€.
 
 <!-- tableau id=p087-t316 pages=87 -->
-Le nombre de comptes bancaires déclarés en 2021 par la France à ses partenaires est en diminution de 15  % par rapport à la campagne précédente :
+- **Titre** : Le nombre de comptes bancaires déclarés en 2021 par la France à ses partenaires est en diminution de 15  % par rapport à la campagne précédente :
 
 |  | Campagne 2020 (millésime 2019) | Campagne 2021 (millésime 2020) | Évolution 2020/2021 |
 | --- | --- | --- | --- |
@@ -2920,7 +2911,7 @@ Le nombre de comptes bancaires déclarés en 2021 par la France à ses partenair
 <!-- /tableau -->
 
 <!-- tableau id=p087-t406 pages=87 -->
-Le nombre de comptes bancaires déclarés en 2021 par les pays partenaires est en augmentation de 9 % par rapport à la campagne précédente :
+- **Titre** : Le nombre de comptes bancaires déclarés en 2021 par les pays partenaires est en augmentation de 9 % par rapport à la campagne précédente :
 
 |  | Campagne 2020 (millésime 2019) | Campagne 2021 (millésime 2020) | Évolution 2020/2021 |
 | --- | --- | --- | --- |
@@ -2964,7 +2955,7 @@ a) - L’échange spontané de la France vers l’étranger
 La France a adressé 33 informations en matière de TVA en 2021, soit une hausse de 74 % par rapport à 2020 (19).
 
 <!-- tableau id=p088-t530 pages=88 -->
-Nos 2 principaux partenaires sont :
+- **Titre** : Nos 2 principaux partenaires sont :
 
 | PAYS | NOMBRE DE RENSEIGNEMENTS |
 | --- | --- |
@@ -2977,7 +2968,7 @@ b) - L’échange spontané de l’étranger vers la France
 La France a reçu 515 renseignements en matière de TVA en 2021, soit une baisse de 3 % par rapport à 2020 (533 renseignements).
 
 <!-- tableau id=p088-t669 pages=88 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE RENSEIGNEMENTS |
 | --- | --- |
@@ -2998,7 +2989,7 @@ a) - L’échange spontané de la France vers l’étranger
 La France a adressé 22 renseignements en matière d’impôts directs en 2021, soit une baisse de 69 % par rapport à 2020 (71 renseignements).
 
 <!-- tableau id=p089-t222 pages=89 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE RENSEIGNEMENTS |
 | --- | --- |
@@ -3012,7 +3003,7 @@ b) L’échange spontané de l’étranger vers la France
 La France a reçu 1 663 renseignements en matière d’impôts directs en 2021, soit une baisse de 11,5 % par rapport à 2020 (1 880 renseignements).
 
 <!-- tableau id=p089-t360 pages=89 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE RENSEIGNEMENTS |
 | --- | --- |
@@ -3025,10 +3016,8 @@ Les nombreuses informations spontanées fournies par l’Allemagne correspondent
 
 Ci-dessous le détail des échanges spontanés.
 
-##### DETAILS – DEMANDE DE LA FRANCE VERS L’ÉTRANGER
-
 <!-- tableau id=p089-t588 pages=89-94 -->
-DETAILS – DEMANDE DE LA FRANCE VERS L’ÉTRANGER
+- **Titre** : DETAILS – DEMANDE DE LA FRANCE VERS L’ÉTRANGER
 
 | PAYS | ANNEXE 1 : ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › IMPÔTS DIRECTS › Nb demandes envoyées SAD | ANNEXE 1 : ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › IMPÔTS DIRECTS › Nb réponses reçues | ANNEXE 1 : ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › IMPÔTS DIRECTS › Délai | ANNEXE 1 : ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › TVA › Nb demandes envoyées SAD | ANNEXE 1 : ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › TVA › Nb réponses reçues | ANNEXE 1 : ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › TVA › Délai |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3261,10 +3250,8 @@ DETAILS – DEMANDE DE LA FRANCE VERS L’ÉTRANGER
 <!-- p. 94 -->
 <!-- entete-page: 94 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
-##### DETAILS – DEMANDES DE L’ÉTRANGER VERS LA FRANCE
-
 <!-- tableau id=p094-t584 pages=94-98 -->
-DETAILS – DEMANDES DE L’ÉTRANGER VERS LA FRANCE
+- **Titre** : DETAILS – DEMANDES DE L’ÉTRANGER VERS LA FRANCE
 
 | PAYS | ANNEXE 2 : ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › IMPOTS DIRECTS › Nb demandes reçues EAD | ANNEXE 2 : ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › IMPOTS DIRECTS › Nb réponses envoyées | ANNEXE 2 : ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › IMPOTS DIRECTS › Délai | ANNEXE 2 : ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › TVA › Nb demandes reçues EAD | ANNEXE 2 : ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › TVA › Nb réponses envoyées | ANNEXE 2 : ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › TVA › Délai |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3441,10 +3428,8 @@ DETAILS – DEMANDES DE L’ÉTRANGER VERS LA FRANCE
 <!-- p. 98 -->
 <!-- entete-page: 98 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
-##### DETAILS – ÉCHANGES SPONTANÉS
-
 <!-- tableau id=p098-t463 pages=98-99 -->
-DETAILS – ÉCHANGES SPONTANÉS
+- **Titre** : DETAILS – ÉCHANGES SPONTANÉS
 
 | PAYS | ANNEXE 3 : ASSISTANCE SPONTANÉE (SAS et EAS) › IMPOTS DIRECTS › Informations spontanées envoyées SAS | ANNEXE 3 : ASSISTANCE SPONTANÉE (SAS et EAS) › IMPOTS DIRECTS › Informations spontanées reçues EAS | ANNEXE 3 : ASSISTANCE SPONTANÉE (SAS et EAS) › TVA › Informations spontanées envoyées SAS | ANNEXE 3 : ASSISTANCE SPONTANÉE (SAS et EAS) › TVA › Informations spontanées reçues EAS |
 | --- | --- | --- | --- | --- |
@@ -3862,7 +3847,7 @@ La conduite des contrôles reste attachée au respect du droit des cotisants et 
 La COG a mis l’accent sur l’adaptation de la stratégie de la lutte contre la fraude. Ainsi, les actions de lutte contre la fraude doivent mieux s’insérer dans le contrôle interne, permettre une identification plus pertinente des risques de fraude, encourager le développement d’outils de croisement de données (interbranches, inter-régimes) et de détection des fraudes (datamining, big data), s’appuyer sur les échanges (acteurs des branches et partenaires externes) et se centrer sur les forts enjeux financiers.
 
 <!-- tableau id=p112-t398 pages=112 -->
-Les objectifs chiffrés fixés par la COG ont été révisés au regard de la crise sanitaire :
+- **Titre** : Les objectifs chiffrés fixés par la COG ont été révisés au regard de la crise sanitaire :
 
 | Indicateurs | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -3916,7 +3901,7 @@ La singularité de guichet unique du régime agricole est de dispenser des pres
 Dans la continuité de la COG pour la période 2016-2020, il a été demandé à la CCMSA pour la période 2021-2025 de conforter ses dispositifs de maîtrise des risques et de lutte contre la fraude. A l’issue des négociations menées jusqu’en 2021, la CCMSA s’est engagée à renforcer sa stratégie de contrôle et de lutte contre la fraude en activant l’ensemble des moyens juridiques et techniques à sa disposition.
 
 <!-- tableau id=p113-t454 pages=113 -->
-Des objectifs chiffrés ambitieux sont prévus par la COG pour piloter l’activité de lutte contre la fraude :
+- **Titre** : Des objectifs chiffrés ambitieux sont prévus par la COG pour piloter l’activité de lutte contre la fraude :
 
 | Indicateurs | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -3998,7 +3983,7 @@ En 2021, ce sont 10 281 actions conjointes (actions de prévention et actions c
 En 2021, les organismes du recouvrement affichent à nouveau des résultats et des performances financières solides en matière de lutte contre le travail dissimulé. Le réseau a procédé au redressement de 789,4 millions d’euros, un résultat en progression de 30 % au regard des 606 millions comptabilisés en 2020 (et +11 % en rapport des sommes redressées en 2019, année normale hors crise sanitaire).
 
 <!-- tableau id=p115-t466 pages=115 -->
-Le montant des redressements et l’application des sanctions financières associées s’établit comme suit :
+- **Titre** : Le montant des redressements et l’application des sanctions financières associées s’établit comme suit :
 
 |  | Montants globaux de redressements (en euros) | dont redressements forfaitaires (en euros) | dont annulations d’exonération (en euros) | dont majorations de redressements complémentaires 25 % ou 40 % (en euros) |
 | --- | --- | --- | --- | --- |
@@ -4023,7 +4008,7 @@ La coopération avec les caisses prestataires a été significativement renforc�
 ###### Les redressements par type d’actions
 
 <!-- tableau id=p116-t152 pages=116 -->
-Les URSSAF (et CGSS) ont procédé au redressement de plus de 789 millions d’euros qui se déclinent selon les activités, de la manière suivante :
+- **Titre** : Les URSSAF (et CGSS) ont procédé au redressement de plus de 789 millions d’euros qui se déclinent selon les activités, de la manière suivante :
 
 | Types d’actions de contrôle | Montants de redressement | Evolution 2021 / 2020 |
 | --- | --- | --- |
@@ -4037,7 +4022,7 @@ Les URSSAF (et CGSS) ont procédé au redressement de plus de 789 millions d’e
 <!-- /tableau -->
 
 <!-- tableau id=p116-t302 pages=116 -->
-Les montants moyens de redressements sont globalement à la hausse au cours des 3 dernières années :
+- **Titre** : Les montants moyens de redressements sont globalement à la hausse au cours des 3 dernières années :
 
 |  | Actions ciblées régime général | Actions ciblées travailleur indépendant | Actions exploitation PV partenaires |
 | --- | --- | --- | --- |
@@ -4123,7 +4108,7 @@ Cette amélioration du résultat financier s’explique essentiellement par une 
 <!-- /tableau -->
 
 <!-- tableau id=p118-t361 pages=118 -->
-Le montant de l’ensemble des redressements et l’application des sanctions financières associées au travail illégal s’établit comme suit au cours des 3 dernières années :
+- **Titre** : Le montant de l’ensemble des redressements et l’application des sanctions financières associées au travail illégal s’établit comme suit au cours des 3 dernières années :
 
 |  | Montants des redressements Travail illégal (en millions euros) | dont redressements forfaitaires (en millions euros) | dont majorations de redressement et annulations d’exonération (en millions euros) | Montants des redressements Fraude aux cotisations (en millions euros) |
 | --- | --- | --- | --- | --- |
@@ -4191,7 +4176,7 @@ Ces agents de l’administration fiscale obtiennent la qualité d’officier fis
 Depuis la création de la brigade, quatre promotions d’officiers fiscaux judiciaires (2010/2014/2017/2020) ont été recrutées. Une nouvelle promotion de sept OFJ arrive à compter du 3 juillet 2022, traduisant l’engagement de la DGFIP vis-à-vis de la BNRDF.
 
 <!-- tableau id=p120-t688 pages=120-121 -->
-Le niveau des emplois affectés à la brigade s’établit comme suit :
+- **Titre** : Le niveau des emplois affectés à la brigade s’établit comme suit :
 
 | Année | Nombre d’OFJ | Nombre de policiers | Total |
 | --- | --- | --- | --- |
@@ -4228,7 +4213,7 @@ Dans toutes les enquêtes, les saisies des avoirs criminels sont recherchées et
 Par ailleurs, la BNRDF en accédant par ses enquêtes, aux montages juridiques et techniques les plus complexes, est en capacité de les analyser et de partager avec les autres services des modes opératoires identifiés, qui pourront se retrouver dans des affaires d’une autre nature. Ainsi, il est régulièrement constaté que des réseaux de blanchiment de fraude fiscale ou de corruption sont interpénétrés avec ceux du trafic de stupéfiants (Affaires Virus…).
 
 <!-- tableau id=p121-t524 pages=121 -->
-Depuis 2010, les saisies représentent un montant total de plus de 230 millions qui se décompose comme suit :
+- **Titre** : Depuis 2010, les saisies représentent un montant total de plus de 230 millions qui se décompose comme suit :
 
 | ANNEES | NB DE SAISIES | VALEUR SAISIE |
 | --- | --- | --- |
@@ -4244,9 +4229,9 @@ Depuis 2010, les saisies représentent un montant total de plus de 230 millions 
 | 2020 | 33 | 106 827 926 € |
 | 2021 | 30 | 19 156 496 € |
 | TOTAL | 302 | 232 937 628 € |
-<!-- /tableau -->
 
-Remarque  : une saisie record de plus de 80 millions en 2020.
+- **Note** : une saisie record de plus de 80 millions en 2020.
+<!-- /tableau -->
 
 Quelques éléments chiffrés permettent de mesurer l’activité de la BNRDF :
 
@@ -4284,7 +4269,7 @@ Les deux tableaux suivants synthétisent l’activité.
 En ce qui concerne les saisines :
 
 <!-- tableau id=p122-t656 pages=122-123 -->
-Saisines de la BNRDF
+- **Titre** : Saisines de la BNRDF
 
 | Année | Affaires | Origine DGFIP (L228 LPF) | Origine Justice en blanchiment de fraude fiscale | Initiative en blanchiment de fraude fiscale |
 | --- | --- | --- | --- | --- |
@@ -4309,7 +4294,7 @@ Saisines de la BNRDF
 En ce qui concerne les dossiers traités et transmis :
 
 <!-- tableau id=p123-t247 pages=123 -->
-Affaires transmises par la BNRDF
+- **Titre** : Affaires transmises par la BNRDF
 
 | Année | Affaires | Origine DGFIP (L228 LPF) | Origine Justice en blanchiment de fraude fiscale | Initiative en blanchiment de fraude fiscale |
 | --- | --- | --- | --- | --- |
@@ -4364,7 +4349,7 @@ Dans le cadre des priorités d’action publique qui lui sont fixées, la BNEE a
 La BNEE participe chaque année à plus de 1 200 auditions et perquisitions.
 
 <!-- tableau id=p124-t354 pages=124 -->
-Le service est à l’origine de 435 propositions de contrôle fiscal en moyenne par an.
+- **Titre** : Le service est à l’origine de 435 propositions de contrôle fiscal en moyenne par an.
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Moyenne 2016-2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4372,7 +4357,7 @@ Le service est à l’origine de 435 propositions de contrôle fiscal en moyenne
 <!-- /tableau -->
 
 <!-- tableau id=p124-t433 pages=124 -->
-Les droits et pénalités issus des contrôles fiscaux proposés par la BNEE s’élèvent en moyenne annuelle sur la période 2016-2021 à presque 200 M€ .
+- **Titre** : Les droits et pénalités issus des contrôles fiscaux proposés par la BNEE s’élèvent en moyenne annuelle sur la période 2016-2021 à presque 200 M€ .
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Moyenne 2016-2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4473,10 +4458,8 @@ La lutte contre les filières d’immigration illégale   : il s’agit de dém
 
 La lutte contre la fraude documentaire : la Division de l’Expertise en Fraude Documentaire et à l’Identité et les analystes en fraude documentaire répartis sur l’ensemble du territoire sont chargés de l’analyse des documents pour l’ensemble des administrations. Leurs analyses donnent régulièrement lieu à des rapports attestant de la présence de faux documents dont les services d’investigations s’emparent pour diligenter des procédures judiciaires pouvant déboucher sur l’identification de moyen d’évasion fiscale ou sociale.
 
-##### Evolution des effectifs des BMR et des cellules de fraude documentaire
-
 <!-- tableau id=p126-t624 pages=126 -->
-Evolution des effectifs des BMR et des cellules de fraude documentaire
+- **Titre** : Evolution des effectifs des BMR et des cellules de fraude documentaire
 
 | Année | 2019 | 2020 | 2021 | Taux d’évolution entre 2019 et 2021 |
 | --- | --- | --- | --- | --- |
@@ -4541,7 +4524,7 @@ Parallèlement à cette action menée de manière autonome, les GIR participent 
 ##### Bilan d’activité
 
 <!-- tableau id=p128-t232 pages=128 -->
-Après la période de confinement et la reprise de l’activité judiciaire, le nombre d’opérations réalisées par les GIR a connu une augmentation de 33,7 % en 2021.
+- **Titre** : Après la période de confinement et la reprise de l’activité judiciaire, le nombre d’opérations réalisées par les GIR a connu une augmentation de 33,7 % en 2021.
 
 |  | 2021 | 2020 | 2019 |
 | --- | --- | --- | --- |
@@ -4577,10 +4560,8 @@ En parallèle, un mode opératoire rationalisé a été élaboré avec les impô
 
 - Pour les impôts : effectuer des contrôles sur des sociétés vivantes afin de procéder au recouvrement des dettes éventuelles.
 
-###### Bilan chiffré et qualitatif de la BRDP
-
 <!-- tableau id=p129-t689 pages=129 -->
-Bilan chiffré et qualitatif de la BRDP
+- **Titre** : Bilan chiffré et qualitatif de la BRDP
 
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -4592,7 +4573,7 @@ Bilan chiffré et qualitatif de la BRDP
 | Dont gardes à vue | 12 | 10 | 9 | 8 |
 | Avoirs criminels saisis | 0 | 545 215 € | 1 080 911 € | 953 487 € |
 
-* calculés à partir des préjudices estimés par l’URSSAF dans leurs rapports (dossiers entrants) et estimés a posteriori par l’URSSAF sur les notes TRACFIN (dossiers sortants)
+- **Note** : * calculés à partir des préjudices estimés par l’URSSAF dans leurs rapports (dossiers entrants) et estimés a posteriori par l’URSSAF sur les notes TRACFIN (dossiers sortants)
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -4717,10 +4698,8 @@ L’ensemble des personnels ainsi formés sont placés dans les différentes uni
 <!-- p. 134 -->
 <!-- entete-page: 134 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
-##### Personnels formés ETIF/ESTIF
-
 <!-- tableau id=p134-t126 pages=134 -->
-Personnels formés ETIF/ESTIF
+- **Titre** : Personnels formés ETIF/ESTIF
 
 | ETIF | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4731,7 +4710,7 @@ Personnels formés ETIF/ESTIF
 <!-- /tableau -->
 
 <!-- tableau id=p134-t235 pages=134 -->
-2 002
+- **Titre** : 2 002
 
 | ESTIF | 2015 - 1 | 2015 - 2 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4851,7 +4830,7 @@ Un état relatif aux affaires nouvelles et terminées en 1re instance à partir 
 - Nombre d’affaires terminées = nombre d’affaires jugées au fond devant le TC[2] (y compris les jugements sur opposition) + nombre d’affaires jugées en CRPC[3] + nombre d’affaires jugées en OP[4] (il y en a très peu).
 
 <!-- tableau id=p137-t524 pages=137 -->
-Les statistiques ont été produites à partir des données saisies dans Cassiopée jusqu’au 30/04/2022 inclus.
+- **Titre** : Les statistiques ont été produites à partir des données saisies dans Cassiopée jusqu’au 30/04/2022 inclus.
 
 | E21 - Fraude fiscale | Affaires nouvelles et terminées - Vision nationale › Affaires enregistrées au parquet | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › Jugements devant le TC | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › CRPC | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › Ordonnances pénales | Affaires nouvelles et terminées - Vision nationale › Affaires jugées au fond › TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -5000,7 +4979,7 @@ Dans le cadre des détachements offerts aux magistrats de l’ordre judiciaire, 
 <!-- entete-page: 140 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p140-t146 pages=140 -->
-Ainsi, le tableau ci-dessous met en évidence les magistrats actuellement détachés sur ce type de postes :
+- **Titre** : Ainsi, le tableau ci-dessous met en évidence les magistrats actuellement détachés sur ce type de postes :
 
 | ORGANISME D’ACCUEIL | FONCTION DU MAGISTRAT DETACHE |
 | --- | --- |
@@ -5053,7 +5032,7 @@ Cependant, pour la 3e année consécutive, conformément aux préconisations du 
 Dans ce cadre, les chefs de cour ont été invités à renseigner des tableaux relatifs aux effectifs de greffe affectés au sein des services JIRS afin de recueillir un ensemble de données d’activités pour analyser au mieux l’organisation et le fonctionnement de ces juridictions.
 
 <!-- tableau id=p141-t322 pages=141 -->
-Dialogue de gestion -2021 - 2022 - Déclaratif ETPT affectés -DSJ
+- **Titre** : Dialogue de gestion -2021 - 2022 - Déclaratif ETPT affectés -DSJ
 
 | en ETPT | Parquet JIRS | Instructions JIRS (Hors LD) | Correctionnel JIRS | Total |
 | --- | --- | --- | --- | --- |
@@ -5098,10 +5077,8 @@ Le champ infractionnel retenu pour l’analyse de la structure de la réponse p�
 
 ##### b) Orientations par le parquet des affaires de fraude fiscale (non compris le recel et le blanchiment)
 
-##### Orientations par le parquet des affaires de fraude fiscale (NB : hors recel de fraude fiscale et blanchiment)
-
 <!-- tableau id=p142-t320 pages=142 -->
-Orientations par le parquet des affaires de fraude fiscale (NB : hors recel de fraude fiscale et blanchiment)
+- **Titre** : Orientations par le parquet des affaires de fraude fiscale (NB : hors recel de fraude fiscale et blanchiment)
 
 | Fraude fiscale | 2017 | 2018 | 2019 | 2020 | 2021 | % des orientations 2021 | % des poursuivables 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5135,9 +5112,9 @@ Orientations par le parquet des affaires de fraude fiscale (NB : hors recel de 
 | › dt CPPV | 7 | 10 | 7 | 13 | 10 | 1 % | 1 % |
 | › dt citations directes | 361 | 308 | 229 | 171 | 183 | 13 % | 17 % |
 | › dt autres | 1 | 6 | 3 | 4 | 8 | 1 % | 1 % |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 143 DPT -->
@@ -5151,7 +5128,7 @@ Ces données permettent de décrire précisément les décisions prononcées par
 En France, en 2021, 752 condamnations visant au moins une infraction de fraude fiscale ont été prononcées, dont 643 pour lesquelles l’infraction de fraude fiscale était l’infraction principale, c’est à dire la plus grave visée par la condamnation.
 
 <!-- tableau id=p143-t292 pages=143 -->
-Condamnations prononcées par les tribunaux judiciaires en matière de fraude fiscale entre 2015 et 2021
+- **Titre** : Condamnations prononcées par les tribunaux judiciaires en matière de fraude fiscale entre 2015 et 2021
 
 | Année | Condamnations visant au moins une infraction de fraude fiscale | Condamnations visant une infraction principale de fraude fiscale |
 | --- | --- | --- |
@@ -5162,12 +5139,12 @@ Condamnations prononcées par les tribunaux judiciaires en matière de fraude fi
 | 2019 | 641 | 543 |
 | 2020 | 434 | 362 |
 | 2021 | 752 | 643 |
+
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
 <!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
-
 <!-- tableau id=p143-t471 pages=143 -->
-Peines prononcées par les tribunaux judiciaires en matière de fraude fiscale pour des personnes physiques, lorsqu’elle constitue l’infraction principale entre 2015 et 2021
+- **Titre** : Peines prononcées par les tribunaux judiciaires en matière de fraude fiscale pour des personnes physiques, lorsqu’elle constitue l’infraction principale entre 2015 et 2021
 
 | Condamnatio ns pour au moins une infraction du champ | Condamnatio ns (infraction principale) | Emprison -nement | Taux d’emprison-nement | Emprison-nement ferme | Taux d’emprison-nement ferme | Quantum moyen d’emprison-ment ferme | Ensemble des amendes | Ensembl e des amendes fermes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5270,10 +5247,8 @@ De 2012 à 2021, le nombre d’affaires orientées concernant des infractions do
 
 Si le taux de réponse pénale a toujours été très élevé, 94,5 % en 2012, 98,4 % en 2019 et 95,9 % en 2021, c’est davantage l’évolution de la structure de la réponse pénale qui est significative. En effet, au début de la période étudiée, la réponse pénale consistait majoritairement en des procédures alternatives (57 % de la réponse pénale en 2012) pour laisser place en quelques années, aux poursuites qui représentent désormais 74,8 % de la réponse pénale en 2021 (83,5 % en 2019), les procédures alternatives ne concernant plus que 25,2 % de la réponse pénale apportée aux affaires douanières. Les poursuites engagées sont essentiellement des poursuites correctionnelles en comparution immédiate (45,4 % des poursuites en 2021).
 
-##### a) Structure de la réponse pénale et orientation pénale pour les infractions douanières de 2012 à 2021
-
 <!-- tableau id=p145-t504 pages=145-146 -->
-a) Structure de la réponse pénale et orientation pénale pour les infractions douanières de 2012 à 2021
+- **Titre** : a) Structure de la réponse pénale et orientation pénale pour les infractions douanières de 2012 à 2021
 
 | Unité de compte : Affaires | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5343,14 +5318,14 @@ Sont présentées ici les infractions ayant donné lieu à condamnation pour év
 Depuis 2015, les infractions douanières sanctionnées sont en hausse, passant de 5 938 en 2015 à 7 349 en 2021, soit plus de 23,7 %.
 
 <!-- tableau id=p146-t736 pages=146 -->
-Infractions douanières ayant donné lieu à condamnation des années 2015 à 2021
+- **Titre** : Infractions douanières ayant donné lieu à condamnation des années 2015 à 2021
 
 | Année | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Infractions ayant donné lieu à condamnation | 5 938 | 5 622 | 6 123 | 7 148 | 7 236 | 5 820 | 7 349 |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 147 DPT -->
@@ -5360,7 +5335,7 @@ Pour les peines, l’unité de compte sélectionnée correspond aux condamnation
 S’agissant des infractions douanières, les peines d’emprisonnement des personnes physiques sont en baisse et représentent 87,7 % des peines prononcées en 2021. Sur la période 2015-2020, le taux d’emprisonnement ferme en tout ou partie est également en hausse, passant de 64,5 % en 2015 à 68,9 % en 2020, il baisse à 59,6 % en 2021. Le quantum d’emprisonnement ferme tourne autour de 20 mois depuis 2015. Des peines d’amendes sont prononcées dans plus de 87 % des cas en 2021, avec un quantum moyen d’amende ferme de 143 980 €.
 
 <!-- tableau id=p147-t304 pages=147 -->
-Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions douanières pour des personnes physiques de 2015 à 2021
+- **Titre** : Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions douanières pour des personnes physiques de 2015 à 2021
 
 | Anné e | Condamnatio n (infraction principale) | Emprisonneme nt | Taux d’emp . | Emp. ferme | Taux d’emp . ferme | Quantu m emp. ferme | Ensembl e des amende s | Amende s fermes | Montant moyen de l’ensembl e des amendes fermes | Contraint e pénale, DDSE | Mesures de substitutio n | Mesures éducative s | Dispens e de peine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5371,16 +5346,14 @@ Condamnations et peines prononcées par les tribunaux judiciaires pour des infra
 | 2019 | 3 080 | 2 820 | 91,6 % | 2 141 | 69,5 % | 20,0 mois | 2 775 | 2 751 | 78 569 € | 0 | 27 | 10 | 2 |
 | 2020 | 2 443 | 2 238 | 91,6 % | 1 684 | 68,9 % | 19,6 mois | 2 160 | 2 153 | 96 800 € | 3 | 22 | 1 | 1 |
 | 2021 | 3 381 | 2 964 | 87,7 % | 2 013 | 59,6 % | 20,2 mois | 2 960 | 2 922 | 143 980 € | 5 | 69 | 12 | 7 |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 ##### - S’agissant des personnes morales
 
-##### Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions douanières pour des personnes morales de 2015 à 2021
-
 <!-- tableau id=p147-t613 pages=147 -->
-Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions douanières pour des personnes morales de 2015 à 2021
+- **Titre** : Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions douanières pour des personnes morales de 2015 à 2021
 
 | Année | Condamnation (infraction principale) | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes | Mesures de substitution | Dispense de peine |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5391,9 +5364,9 @@ Condamnations et peines prononcées par les tribunaux judiciaires pour des infra
 | 2019 | 20 | 30 | 26 | 203 894 € | 1 | 0 |
 | › 2020 | 6 | 9 | 8 | 8 086 € | 0 | 0 |
 | 2021 | 22 | 26 | 26 | 39 913 € | 1 | 1 |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
@@ -5421,7 +5394,7 @@ Les infractions constitutives du travail illégal sont définies à l’article 
 Le volume et la structure de la réponse pénale peuvent être estimés à l’enregistrement au parquet à partir de la nomenclature des natures affaires utilisées par les greffes et le bureau d’ordre (NATAFF), grâce aux données issues de l’infocentre SID. L’étude du travail illégal concerne les infractions regroupées dans trois NATAFF «  Travail dissimulé », « Infraction sur l’emploi d’étranger » et « Marchandage, prêt et placement de main d’œuvre, embauche ». Le nombre des affaires orientées est en diminution depuis 2016.
 
 <!-- tableau id=p148-t416 pages=148-149 -->
-Structure de la réponse pénale et orientation pénale pour les infractions de travail illégal de 2012 à 2021
+- **Titre** : Structure de la réponse pénale et orientation pénale pour les infractions de travail illégal de 2012 à 2021
 
 | Fraude fiscale | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | % des orientations 2021 | % des poursuivables 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5480,7 +5453,7 @@ Sont présentées ici les condamnations « infraction principale  » définies
 Depuis 2015, les condamnations pour travail illégal sont en baisse, passant de 3 472 condamnations en 2015 à 2 710 en 2021.
 
 <!-- tableau id=p149-t559 pages=149 -->
-Condamnations en infraction principale pour travail illégal des années 2015 à 2021
+- **Titre** : Condamnations en infraction principale pour travail illégal des années 2015 à 2021
 
 | Condamnations (infraction principale) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5497,7 +5470,7 @@ S’agissant des infractions délictuelles, les peines d’emprisonnement repré
 <!-- entete-page: 150 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales DPT Annexes PLF 2023 -->
 
 <!-- tableau id=p150-t138 pages=150 -->
-Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions délictuelles de travail illégal de 2015 à 2021 pour des personnes physiques
+- **Titre** : Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions délictuelles de travail illégal de 2015 à 2021 pour des personnes physiques
 
 | Anné e | Cond a | Emprit | Taux . | Emp. e | Taux d’emp . ferme | Quantu m emp. ferme | Ensembl e des amende s | Amend es fermes | Montant moyen de l’ensembl e des amendes fermes | Contraint e pénale, DDSE | Mesures de substitutio n | Mesures éducative s | Dispens e de peine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5508,18 +5481,16 @@ Condamnations et peines prononcées par les tribunaux judiciaires pour des infra
 | 2019 | 2 920 | 1 356 | 46,4 % | 221 | 7,6 % | 6,7 mois | 2 249 | 1 904 | 2 783 € | 0 | 259 | 1 | 47 |
 | 2020 | 1 928 | 889 | 46,1 % | 138 | 7,2 % | 7,1 mois | 1 396 | 1 179 | 2 983 € | 1 | 196 | 2 | 26 |
 | 2021 | 2 631 | 1 256 | 47,7 % | 191 | 7,3 % | 7,4 mois | 1 905 | 1 608 | 3 264 € | 5 | 250 | 0 | 21 |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 ##### - S’agissant des personnes morales
 
 Hormis l’année 2020 qui était atypique en raison des conditions sanitaires qui ont impliqué un fonctionnement ralenti des juridictions, le nombre d’amendes prononcées chaque année à l’égard des personnes morales est stable depuis 2015. En revanche, le montant moyen des amendes prononcées, quant à lui, augmente depuis 2016  ; en 2021, ce montant moyen était de 10 369 €.
 
-##### Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions délictuelles de travail illégal de 2015 à 2021 pour des personnes morales
-
 <!-- tableau id=p150-t531 pages=150 -->
-Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions délictuelles de travail illégal de 2015 à 2021 pour des personnes morales
+- **Titre** : Condamnations et peines prononcées par les tribunaux judiciaires pour des infractions délictuelles de travail illégal de 2015 à 2021 pour des personnes morales
 
 | Année | Condamnations (infraction principale) | Ensemble des amendes | Amendes fermes | Montant moyen de l’ensemble des amendes fermes | Mesures de substitution | Dispense de peine |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5530,9 +5501,9 @@ Condamnations et peines prononcées par les tribunaux judiciaires pour des infra
 | 2019 | 402 | 444 | 393 | 11 663 € | 7 | 3 |
 | 2020 | 269 | 275 | 233 | 8 820 € | 7 | 2 |
 | 2021 | 427 | 456 | 393 | 10 369 € | 9 | 7 |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2023 Lutte contre l'évasion fiscale et la fraude en matière d'impositions de toutes natures et de cotisations sociales Annexes 151 DPT -->

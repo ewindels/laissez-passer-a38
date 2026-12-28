@@ -257,7 +257,7 @@ Les crédits exécutés de la mission se montent à 1,15 Md€ en AE (soit une m
 Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de
 
 <!-- tableau id=p010-t260 pages=10 -->
-crédits et des crédits consommés
+- **Titre** : crédits et des crédits consommés
 
 | en M€ | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,9 +273,9 @@ crédits et des crédits consommés
 | Fonds de concours et attributions de produits | 26, 85 | 26,85 | 0 | 0 | 4,80 | 4,80 | 31,65 | 31,65 |
 | Total des crédits disponibles | 557,07 | 573,73 | 102,64 | 97,10 | 583,26 | 533,6 | 1 242,97 | 1 204,43 |
 | Crédits consommés | 503,68 | 522,26 | 98,23 | 92,80 | 503,88 | 525,45 | 1 105,79 | 1 140,51 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 #### 1.1 Une exécution des crédits de la mission en 2015 proche de la prévision
 
@@ -463,7 +463,7 @@ Chorus. Seuls les engagements ont pu être enregistrés. C’est le cas, notamme
 ###### 2.1.1 Le plafond d’emploi et le schéma d’emploi
 
 <!-- tableau id=p021-t291 pages=21 -->
-Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
+- **Titre** : Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
 
 | en ETPT | + | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -476,9 +476,9 @@ Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
 |  | Schéma d'emploi | -3 | -3 | -3 |
 | › Programme 333 | Plafond d'emploi (ETPT) | 837 | 840 | 837 |
 |  | Exécution du plafond d'emploi (ETPT) | 803 | 807 | 807 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 * Plafond initial de 2 504 ETPT au PLF 2015 minoré de 4 ETPT dans le cadre du rattachement de la Délégation interministérielle à la Méditerranée au ministère des affaires étrangères.
 
@@ -497,7 +497,7 @@ Pour le programme 333, comme en 2013 et 2014, la réalisation du schéma d’emp
 ###### 2.1.2 La gestion des crédits de titre 2
 
 <!-- tableau id=p023-t355 pages=23 -->
-Tableau n° 3 : Décomposition de l’évolution de la masse salariale
+- **Titre** : Tableau n° 3 : Décomposition de l’évolution de la masse salariale
 
 | en M€ | P. 129 | P. 308 | P. 333 |
 | --- | --- | --- | --- |
@@ -509,9 +509,9 @@ Tableau n° 3 : Décomposition de l’évolution de la masse salariale
 | › GVT positif (mesures individuelles) | 0,91 | 0,486 | 0,27 |
 | › Mesures diverses | 1,61 | 0,15 | 1,18 |
 | › Exécution 2015 | 195,56 | 36,62 | 102,14 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les dépenses de personnel sont apparues soutenables et maîtrisées sur les trois programmes de la mission. La consommation des crédits de titre 2 est, ainsi, restée en dessous, mais très proche, de la prévision en LFI (97,6 %) soit 334,32 M€ consommés en CP. En outre, sur l’ensemble de la mission, aucun mouvement entre crédits du compte d’affectation spécial (CAS) Pension et crédits hors CAS Pension n’a eu lieu, ni aucun mouvement de fongibilité asymétrique.
 
@@ -530,7 +530,7 @@ Pour le programme 333, les dépenses de personnel se sont élevées à 102,14 M�
 #### 2.2 Les autres dépenses de fonctionnement augmentent à cause de l’actualité sécuritaire
 
 <!-- tableau id=p025-t230 pages=25 -->
-Tableau n° 4 : Evolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 4 : Evolution des dépenses de fonctionnement
 
 | en CP et en € | Exéc.2013 | Exéc.2014 | LFI 2015 | Exéc.2015 |
 | --- | --- | --- | --- | --- |
@@ -542,9 +542,9 @@ Tableau n° 4 : Evolution des dépenses de fonctionnement
 | Programme 129 | 232,5 | 218,2 | 203,9 | 258,2 |
 | Programme 308 | 32,8 | 32,9 | 22,5 | 18,5 |
 | Programme 333 | 432,6 | 421,2 | 432,6 | 412,5 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les dépenses globales de la mission ont augmenté entre 2014 et 2015. Ces dernières sont, ainsi, passées, à périmètre constant, de 672,3 M€ en 2014 à 689,2 M€, soit une augmentation de 2,5 %. Cependant tous les programmes de la mission se sont inscrits dans une logique de maîtrise de leurs dépenses de fonctionnement courantes, hors dépenses exceptionnelles liées aux attentats.
 
@@ -563,7 +563,7 @@ Pour le programme 333 une diminution des dépenses a été observée. Les crédi
 #### 2.3 Les dépenses d’intervention en hausse à la suite d’un changement statutaire du CSA
 
 <!-- tableau id=p027-t248 pages=27 -->
-Tableau n° 5 : Evolution des dépenses d’intervention
+- **Titre** : Tableau n° 5 : Evolution des dépenses d’intervention
 
 | Programme 129 | Exec. 2013 | Exec. 2014 | LFI 2015 | Exec. 2015 |
 | --- | --- | --- | --- | --- |
@@ -575,9 +575,9 @@ Tableau n° 5 : Evolution des dépenses d’intervention
 | Dépenses discrétionnaires | 0,04 | 0,02 | 0,06 | 0,04 |
 | Dotations réglementées (*) |  |  | 37,80 | 37,80 |
 | Total des dépenses d'intervention 308 | 0,04 | 0,02 | 37,86 | 37,84 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 (*)Cette ligne correspond au changement de statut du CSA en API dotée de la personnalité morale. Le CSA bénéficie, à partir de l’exercice 2015, du versement d’une dotation réglementée et non plus de crédits budgétaires de titre 2 et 3.
 
@@ -597,7 +597,7 @@ En particulier, les subventions versées au titre de la réserve parlementaire (
 #### 2.4 Les dépenses d’investissement peu élevées
 
 <!-- tableau id=p028-t580 pages=28 -->
-Tableau n° 6 : Evolution des dépenses d’investissement
+- **Titre** : Tableau n° 6 : Evolution des dépenses d’investissement
 
 |  | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,9 +605,9 @@ Tableau n° 6 : Evolution des dépenses d’investissement
 | programme 308 | 0,68 | 0,76 | 0,07 | 0,03 | 0,04 | 0,04 | 0,00 | -0,13 |
 | programme 333 | 14,6 | 14,9 | 10,9 | 10,7 | 12,2 | 12,2 | 11,2 | 10,7 |
 | Total | 28,34 | 31,37 | 22,46 | 24,12 | 91,8 | 118,3 | 24,01 | 27,90 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 29 -->
@@ -640,7 +640,7 @@ L’article 17 de la loi n° 2012-1558 de programmation des finances publiques, 
 ###### 2.5.1 Les subventions versées
 
 <!-- tableau id=p030-t508 pages=30 -->
-Tableau n° 7 : Montant des subventions versées aux opérateurs
+- **Titre** : Tableau n° 7 : Montant des subventions versées aux opérateurs
 
 | Programme 129 | En Me | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -649,9 +649,9 @@ Tableau n° 7 : Montant des subventions versées aux opérateurs
 | Réserve constituée sur les SCSP | 1,19 | 3% |
 | Crédits versés aux opérateurs | 42,09 | 90% |
 | Crédits annulés | 4,72 | 10% |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 [^3]: 3 Ce montant est détaillé dans le paragraphe 3.2 de la présente NEB. Il est principalement constitué par les dépenses de loyers de l’ensemble Ségur Fontenoy qui vont courir jusqu’en 2029.
 
@@ -672,7 +672,7 @@ Sur le programme 129, les dépenses de fonctionnement évoluent comme suit de 20
 Tableau n° 8 : Evolution des dépenses de fonctionnement des
 
 <!-- tableau id=p032-t201 pages=32 -->
-opérateurs
+- **Titre** : opérateurs
 
 | Opérateur | 2013 exécution | 2014 exécution | 2015 Budget prévisionnel | Evolution 2013-2015 |
 | --- | --- | --- | --- | --- |
@@ -683,9 +683,9 @@ opérateurs
 | OFDT | 1,3 | 1,3 | 1,1 | -15% |
 | CIFAD | 0,4 | 0,4 | 0,4 | 2% |
 | Total | 13,8 | 15,2 | 15,5 | 12% |
-<!-- /tableau -->
 
-Source : DSAF (consommation réalisée en 2013 et 2014, budget prévisionnel en 2015)
+- **Source** : DSAF (consommation réalisée en 2013 et 2014, budget prévisionnel en 2015)
+<!-- /tableau -->
 
 Dans les budgets prévisionnels pour 2015, les dépenses de fonctionnement augmentent en moyenne de 12 % par rapport à l’exécution 2013. L’augmentation constatée pour les deux instituts sous la tutelle du SGDSN devrait s’atténuer avec la montée en puissance des mesures de mutualisation entre les instituts. En outre, s’agissant de l’INHESJ, l’année 2016 sera marquée par la fin du bail de l’immeuble occupé par l’opérateur à la Plaine-Saint-Denis. La fin du bail se traduira par une diminution significative des dépenses mais aussi par la fin du produit de sous-location de l’immeuble.
 
@@ -693,16 +693,17 @@ De manière anecdotique, l’ordre de la légion d’honneur et l’INHESJ perç
 
 ###### 2.5.2 La gestion des emplois
 
-<!-- tableau id=p032-t571 pages=32 unite="(en ETPT)" -->
-Tableau n° 9 : Evolution du plafond d’emploi et de son exécution
+<!-- tableau id=p032-t571 pages=32 -->
+- **Titre** : Tableau n° 9 : Evolution du plafond d’emploi et de son exécution
+- **Unité** : (en ETPT)
 
 | Opérateurs de la mission | Exéc.2014 | LFI 2015 | Exéc.2015 | LFI 2016 |
 | --- | --- | --- | --- | --- |
 | Emplois sous plafond à périmètre courant | 558 | 620 | 554 | 616 |
 | Emplois sous plafond à périmètre constant | 558 | 620 | 554 | 616 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 33 -->
@@ -746,16 +747,16 @@ Le programme 308 a, pour sa part, bénéficié de 15 115 € de rattachements de
 Quant au programme 333, il a bénéficié d’une attribution de produits qui lui a rattaché 3,38 M€ provenant des cessions de biens mobiliers, matériels et véhicules, bénéficiant aux administrations déconcentrées.
 
 <!-- tableau id=p035-t504 pages=35 -->
-Tableau n° 10 : Reports de crédits
+- **Titre** : Tableau n° 10 : Reports de crédits
 
 | Type de crédits | Titre 2 › AE=CP | FDC/ADP | FDC/ADP › Autres titres › AE | FDC/ADP › Autres titres › CP |
 | --- | --- | --- | --- | --- |
 | Reports crédits FDC |  | 0,00 | 12,92 | 13,28 |
 | Reports crédits ADP |  | 0,00 | 15,78 | 20,81 |
 | Total |  | 0,00 | 28,70 | 34,09 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Pour ce qui est des reports de crédits, les crédits ouverts par voie d’attributions de produits ou de fonds de concours et non consommés en 2015 ont fait l’objet d’une demande de report au titre de 2016 pour un montant de 28,7 M€ en AE et 34,09 M€ en CP hors titre 2.
 

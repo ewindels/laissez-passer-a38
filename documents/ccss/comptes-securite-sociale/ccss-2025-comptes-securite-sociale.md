@@ -127,7 +127,6 @@ transmis par les régimes à la mission comptable permanente.
 Le rapport n’est rendu possible que par la qualité de la collaboration apportée par l’ensemble des régimes de Sécurité sociale et des fonds dont les comptes sont présentés. Il a bénéficié d’importants échanges avec les directions du ministère de la santé et de la prévention et du ministère des comptes publics ainsi qu’avec les services et les agents comptables des caisses nationales de sécurité sociale et du FSV.
 
 <!-- p. 5 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 3 -->
 
 ## Table des matières
 
@@ -182,7 +181,6 @@ Le rapport n’est rendu possible que par la qualité de la collaboration apport
 
 <!-- p. 6 -->
 <!-- entete-page: Table des matières -->
-<!-- pied-page: 4 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 <!-- sommaire -->
   - 5.2 La compensation généralisée vieillesse — p. 208
@@ -199,7 +197,6 @@ Le rapport n’est rendu possible que par la qualité de la collaboration apport
 # SYNTHESE
 
 <!-- p. 8 -->
-<!-- pied-page: 6 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## Synthèse
 
@@ -225,12 +222,11 @@ Pour 2026, le projet de loi de financement de la sécurité sociale pour 2026 re
 
 <!-- p. 9 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 7 -->
 
 ###### Tableau 1 ● Principales hypothèses macroéconomiques du projet de loi de financement de la sécurité sociale pour 2026 avant mesures
 
 <!-- tableau id=p009-t094 pages=9 -->
-2022 2023 2024 2025 (p) 2026 (p)
+- **Titre** : 2022 2023 2024 2025 (p) 2026 (p)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -245,7 +241,7 @@ Pour 2026, le projet de loi de financement de la sécurité sociale pour 2026 re
 | Hausse des prix et taux de revalorisation |  |  |  |  |
 | › Prix hors tabac 5,3% Revalorisation de la BMAF en moyenne annuelle 3,4% Revalorisation des pensions en moyenne annuelle 3,1% | 4,8% 3,6% 2,8% | 1,8% 3,9% 5,3% | 1,0% 2,4% 2,2% | 1,3% 1,1% 1,0% |
 
-Sources : données constatées (2022, 2023 et 2024) et PLFSS pour 2026
+- **Source** : données constatées (2022, 2023 et 2024) et PLFSS pour 2026
 <!-- /tableau -->
 
 Dans son avis du 9 octobre 2025 relatif aux projets de loi de finances et de financement de la sécurité sociale pour 2026, le Haut conseil des finances publiques a estimé que, pour l’année 2025, « le scénario économique actualisé est réaliste » pour ce qui concerne les prévisions de croissance et d’inflation, celle de masse salariale étant « marginalement haute ».
@@ -257,7 +253,7 @@ Les incertitudes qui pèsent sur l’activité économique, l’inflation, l’e
 ###### Tableau 2 ● Sensibilité des résultats aux hypothèses de prévision
 
 <!-- tableau id=p009-t654 pages=9 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | CNAM maladie | CNAM AT-MP | CNAV | CNAF | CNSA | Régime général | Autres régimes vieillesse | Tous régimes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,7 +269,6 @@ Source : DSS/SD6/6A
 
 <!-- p. 10 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 8 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Un déficit reparti à la hausse en 2024 et qui augmentera encore en 2025 et en 2026, sous réserve des mesures de la loi de financement
 
@@ -327,7 +322,6 @@ pensions d’invalidité et rentes d’accidents du travail – maladies profess
 
 <!-- p. 11 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 9 -->
 
 ###### Des déficits 2024 et 2025 et un déficit 2026 spontané bien plus élevés que prévu
 
@@ -337,10 +331,8 @@ En 2025, le déficit (- 23,0 Md€) dépasserait la prévision de la loi de fina
 
 En 2026, avant mesures de la loi de financement, le déficit (- 28,7 Md€) dépasserait nettement la prévision de la loi de financement de la sécurité sociale pour 2025 (- 23,2 Md€), qui prenait pour hypothèses une croissance économique de 1,4 % et une progression de la masse salariale cotisée du secteur privé de 3,1 %. Les dépenses seraient légèrement moins élevées que prévu, malgré une prévision d’ONDAM pour 2026 revue à la hausse (de 2,3 Md€). Cette révision de la prévision pour 2026 est conventionnelle : la prévision d’ONDAM prise en compte par la CCSS correspond, pour l’année 2026 à venir, à l’évolution tendancielle des dépenses, avant mesures du PLFSS (estimée à 3,9 %), alors que la prévision pour 2026 de la LFSS 2025 retenait une prévision d’évolution de l’ONDAM de 2,9 %, conforme à la loi de programmation des finances publiques. .. Pour leur part, les recettes seraient en net retrait (- 6,1 Md€), en raison d’évolutions défavorables des recettes sociales comme fiscales.
 
-###### Tableau 3 ● Déficits réalisés (2024) ou prévus (2025 et 2026) par comparaison avec les prévisions des lois de financement de la sécurité sociale 2024 et 2025 (Md€)
-
 <!-- tableau id=p011-t353 pages=11 -->
-Tableau 3 ● Déficits réalisés (2024) ou prévus (2025 et 2026) par comparaison avec les prévisions des lois de financement de la sécurité sociale 2024 et 2025 (Md€)
+- **Titre** : Tableau 3 ● Déficits réalisés (2024) ou prévus (2025 et 2026) par comparaison avec les prévisions des lois de financement de la sécurité sociale 2024 et 2025 (Md€)
 
 |  | 2024 › Écart/LFSS Écart/LFSS 2024 2025 | 2025 (p) › Écart/LFSS 2025 | 2026 (p) › Écart/LFSS 2025 |
 | --- | --- | --- | --- |
@@ -348,9 +340,9 @@ Tableau 3 ● Déficits réalisés (2024) ou prévus (2025 et 2026) par comparai
 | Sous-total des recettes (2) dont recettes sur revenus d’activité Secteur privé Secteur public Secteur agricole Travailleurs indépendants Autres dont provisionnement des créances dont recettes fiscales dont CSG remplacement dont versements au titre PNRR Sous-total des dépenses (3) dont Ondam économique dont prestations hors Ondam dont transferts (dont charge de sous-compensation des AG Unédic et Agirc-Arrco) Solde financier Autres (y compris gestion administrative, recours contre tiers) | -4,2 2,0 -1,0 0,5 -1,0 0,4 0,9 -0,1 0,2 -0,2 -1,3 0,2 0,1 0,3 0,5 0,6 -3,9 1,1 0,2 -0,2 0,0 0,0 -0,6 0,9 -1,5 0,5 -0,7 -0,2 0,6 0,1 0,4 0,3 0,6 0,2 | -2,4 1,2 0,0 0,4 0,1 0,6 0,1 -1,4 -1,8 -0,2 -0,2 1,5 0,1 0,7 0,4 0,5 -0,2 | -6,1 -1,8 -2,3 -0,1 0,2 0,2 0,2 -0,4 -3,3 -0,4 -0,3 0,6 -2,3 1,6 0,4 0,9 0,0 |
 | Ensemble des révisions (4) = (2) + (3) | -4,8 2,9 | -0,9 | -5,5 |
 | Solde actualisé CCSS sept 2025 (1) + (4) | -15,3 -15,3 | -23,0 | -28,7 |
-<!-- /tableau -->
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
+<!-- /tableau -->
 
 ###### Une croissance du déficit malgré d’importantes mesures nouvelles en recettes
 
@@ -362,7 +354,6 @@ Le déficit croît malgré des mesures nouvelles en recettes importantes et croi
 
 <!-- p. 12 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 10 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 7 août 2020 relative à la dette sociale et à l’autonomie (+ 2,6 Md€ sur les recettes), du gel à sa valeur de décembre 2023 du montant du Smic pris en compte pour calculer le montant maximal du salaire auquel s’appliquent les taux réduits de cotisation d’assurance maladie de 7 % et de cotisations d’allocations familiales de 3,45 % (soit un effet de +0,4 Md€) et de l’assujettissement des indemnités de rupture conventionnelle à une nouvelle contribution au taux de 30 % au lieu du forfait social (avec un effet net de + 0,2 Md€) ;
 
@@ -378,10 +369,8 @@ En 2025, l’inflation a moins d’effets temporels décalés sur les dépenses 
 
 En 2026, avant les mesures de la loi de financement, les charges augmenteraient de nouveau plus que les produits, à hauteur de 0,7 point.
 
-###### Tableau 4 ● Croissance des produits nets et charges nettes des régimes de base et du FSV (2017-2026)
-
 <!-- tableau id=p012-t651 pages=12 -->
-Tableau 4 ● Croissance des produits nets et charges nettes des régimes de base et du FSV (2017-2026)
+- **Titre** : Tableau 4 ● Croissance des produits nets et charges nettes des régimes de base et du FSV (2017-2026)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021* | 2022 | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,7 +389,6 @@ de base et complémentaires, la réforme a un impact neutre en prévision sur le
 
 <!-- p. 13 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 11 -->
 
 ###### Des dépenses toujours dynamiques, avec de fortes disparités
 
@@ -431,7 +419,7 @@ Les mesures nouvelles en dépenses auraient un impact modeste sur l’évolution
 ###### Tableau 5 ● Dépenses des régimes de base et du FSV
 
 <!-- tableau id=p013-t565 pages=13 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -439,14 +427,13 @@ En millions d’euros
 | Prestations sociales nettes Prestations légales Prestations extralégales Transferts versés nets Transferts vers les régimes de base Transferts vers les fonds Transferts vers les départements Autres transferts Charges de gestion courante Charges financières Autres charges | 576 493 569 239 7 253 19 548 2 182 9 252 4 873 3 240 13 753 918 109 | 607 502 5,4 599 683 5,3 7 819 7,8 19 858 1,6 2 002 -8,2 9 401 1,6 5 409 11,0 3 045 -6,0 14 261 3,7 1 316 43,4 158 44,4 | 94% 93% 1% 3% 0% 1% 1% 0% 2% 0% 0% | 630 038 3,7 621 660 3,7 8 378 7,2 20 009 0,8 1 764 -11,9 9 358 -0,5 5 965 10,3 2 922 -4,1 14 808 3,8 1 120 -14,8 132 -16,1 | 650 681 3,3 641 853 3,2 8 828 5,4 20 347 1,7 1 607 -8,9 9 600 2,6 6 245 4,7 2 895 -0,9 14 520 -1,9 1 682 50,1 131 -0,7 |
 | Ensemble des charges nettes des ROBSS et du FSV | 610 821 | 643 094 5,3 | 100% | 666 108 3,6 | 687 361 3,2 |
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
 <!-- /tableau -->
 
 ### Synthèse
 
 <!-- p. 14 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 12 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Graphique 2 ● Facteurs d’évolution des dépenses de prestations légales - 2023-2026 (Md€)
 
@@ -459,7 +446,7 @@ Comme le montre le tableau ci-après, les dépenses de prestations des régimes 
 ###### Tableau 6 ● Dépenses de prestations de l’ensemble des régimes de base (M€)
 
 <!-- tableau id=p014-t412 pages=14 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -472,11 +459,10 @@ En millions d’euros
 | Prestations légales vieillesse nettes Droits propres Droits dérivés Autres prestations, provisions et pertes sur créances nettes | 269 388 246 502 23 067 -181 | 287 901 6,9 263 659 7,0 24 211 5,0 30 ++ | 297 871 3,5 273 075 3,6 24 653 1,8 143 ++ | 304 385 2,2 279 322 2,3 24 920 1,1 144 0,2 |
 | Prestations légales nettes autonomie | 31 441 | 32 865 4,5 | 34 693 5,6 | 35 851 3,3 |
 | Médico-social (ONDAM) Autres prestations (AEEH), provisions et pertes sur créances nettes | 29 946 1 495 | 31 244 4,3 1 620 8,4 | 33 007 5,6 1 686 4,1 | 34 104 3,3 1 747 3,6 |
+
+- **Source** : DSS/SD6/6A
+- **Note** : les montants de dépenses de prestations légales présentés dans ce tableau sont après neutralisations intra-branches.
 <!-- /tableau -->
-
-Source : DSS/SD6/6A
-
-Note : les montants de dépenses de prestations légales présentés dans ce tableau sont après neutralisations intra-branches.
 
 ###### L’atonie des prestations familiales sous l’effet de la baisse de la natalité
 
@@ -490,7 +476,6 @@ part de 40 % des indemnités journalières maternité, du congé paternité avan
 
 <!-- p. 15 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 13 -->
 
 En 2024 et 2025, l’augmentation des dépenses de prestations légales est ou serait donc moins élevée que l’effet prix. C’est là la conséquence de la chute des naissances, particulièrement marquée en 2023 (- 6,6 % par rapport à 2022, après - 2,2 % en 2022 et environ - 1,6 % en moyenne entre 2014 et 2019), qui s’est poursuivie en 2024 (- 2,2 %) et se renforcerait en 2025 (- 2,8 % selon l’hypothèse retenue par ce rapport). Au-delà des seules prestations versées à la naissance, les baisses successives de la natalité se diffusent à l’ensemble des prestations familiales (complément de libre choix du mode de garde et allocations familiales). Apparu en 2024 (- 0,6 point), l’effet volume négatif imputable à la baisse de la natalité se renforcerait en 2025 (- 0,8 point) et se reproduirait de nouveau en 2026 (- 0,9 point), malgré l’hypothèse d’une légère remontée de la natalité en 2026 (+ 0,4 %).
 
@@ -544,19 +529,16 @@ Comme le montre le graphique précédent, la revalorisation annuelle, soit 5,3 %
 
 <!-- p. 16 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 14 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
-
-###### Tableau 7 ● Revalorisation en moyenne annuelle des pensions de retraite (2023-2026)
 
 <!-- tableau id=p016-t084 pages=16 -->
-Tableau 7 ● Revalorisation en moyenne annuelle des pensions de retraite (2023-2026)
+- **Titre** : Tableau 7 ● Revalorisation en moyenne annuelle des pensions de retraite (2023-2026)
 
 | 2023 Inflation de novembre N-2 à octobre N-1 5,3% Revalorisation au 1er janvier 0,8% | 2024 2,2% 5,3% | 2025 (p) 2026 (p) 1,0% 1,3% 2,2% 1,0% |
 | --- | --- | --- |
 | Revalorisation en moyenne annuelle 2,8% | 5,3% | 2,2% 1,0% |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 La pension moyenne bénéficie tendanciellement d’un effet noria positif. L’évolution des prestations de droit propre en 2025 serait portée à hauteur de 0,4 point par celle de la pension moyenne en 2025, puis de 0,3 point en 2026. En 2024, la progression de la pension moyenne avait été exceptionnellement portée par la revalorisation de 100 € du barème du minimum contributif appliqué à l’ensemble du « stock » de retraités.
 
@@ -578,7 +560,6 @@ En l’absence de ces dépenses exceptionnelles, le montant des dépenses de l�
 
 <!-- p. 17 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 15 -->
 
 ###### Graphique 4 – Évolution du montant et taux d’évolution de l’ONDAM de 2017 à 2024
 
@@ -604,7 +585,6 @@ Dans son premier avis pour 20251, le comité d’alerte de l’ONDAM avait quali
 
 <!-- p. 18 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 16 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 destinés aux soins de ville, contrairement à tous les autres sous-objectifs, ne font pas l’objet de mises en réserve en début d’année afin de compenser un dépassement éventuel des dépenses de ce même sous-objectif ».
 
@@ -623,7 +603,7 @@ Comme le montre le tableau ci-après, les cotisations sociales, la CSG et les im
 ###### Tableau 8 ● Recettes des régimes obligatoires de base de sécurité sociale et du FSV (2023-2026)
 
 <!-- tableau id=p018-t553 pages=18 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,7 +620,7 @@ En millions d’euros
 | dont remises conventionnelles | 9 655 | 10 519 | 8,9 | 12 232 | 16,3 | 14 303 | 16,9 |
 | Total des produits nets des régimes de base et du FSV | 600 047 | 627 808 | 4,6 | 643 099 | 2,4 | 658 658 | 2,4 |
 
-Note : Les montants des cotisations sociales et de la CSG diffèrent de ceux présentés en fiche 1.2 et 1.3 car les prises en charge par la CNAF au
+- **Note** : Les montants des cotisations sociales et de la CSG diffèrent de ceux présentés en fiche 1.2 et 1.3 car les prises en charge par la CNAF au
 <!-- /tableau -->
 
 titre de la prestation d’accueil du jeune enfant sont ici consolidées.
@@ -653,7 +633,6 @@ Source : DSS/SD6/6A
 
 <!-- p. 19 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 17 -->
 
 En 2024, les recettes ont légèrement décéléré, augmentant de 4,6 % contre 4,8 % en 2023. Hors mesures nouvelles, leur progression se réduit à 3,8 %, contre 4,3 % en 2023. La progression des recettes est néanmoins restée soutenue en volume, après déduction de l’inflation (+ 2,8 points y compris mesures nouvelles en recettes et + 2,0 points hors mesures nouvelles contre un effet nul y compris mesures nouvelles et une baisse de - 0,5 point hors mesures nouvelles en 2023).
 
@@ -679,7 +658,6 @@ La croissance des impôts, taxes et contributions sociales (hors CSG) continuera
 
 <!-- p. 20 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 18 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 En 2026, avant les mesures de la loi de financement, les produits nets des régimes de base augmenteraient dans une mesure identique à 2024, soit 2,4 %.
 
@@ -709,7 +687,6 @@ Le coût correspondant pour le régime général a atteint 1,2 Md€ en 2024, co
 
 <!-- p. 21 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 19 -->
 
 ### Des déficits qui se concentrent sur la maladie et les retraites
 
@@ -718,7 +695,7 @@ Pour l’essentiel, le déficit de l’ensemble des régimes de base de sécurit
 ###### Tableau 9 ● Solde des régimes de base et du FSV (2022-2026)
 
 <!-- tableau id=p021-t196 pages=21 -->
-En milliards d’euros
+- **Titre** : En milliards d’euros
 
 |  | 2022 | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -744,9 +721,9 @@ En milliards d’euros
 | Ensemble des régimes de base | -21,0 | -11,9 | -16,4 | -23,5 | -28,7 |
 | FSV | 1,3 | 1,1 | 1,1 | 0,5 | 0,0 |
 | Ensemble des régimes de base + FSV | -19,7 | -10,8 | -15,3 | -23,0 | -28,7 |
-<!-- /tableau -->
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
+<!-- /tableau -->
 
 En 2024, comme le montre le tableau précédent, le déficit de la branche maladie du régime général a augmenté (de 2,7 Md€), alors que la LFSS pour 2024 prévoyait une stagnation. Le solde de l’ensemble formé par la branche vieillesse du régime général et le FSV1, presque à l’équilibre en 2023, est devenu nettement déficitaire (hausse du déficit de 2,4 Md€). Le déficit de la CNRACL (y compris FATIACL) a continué à croître (de 0,5 Md€).
 
@@ -766,7 +743,6 @@ Excédentaire sans discontinuer depuis 2013, la branche des accidents du travail
 
 <!-- p. 22 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 20 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 En 2026, avant mesures de la loi de financement de la sécurité sociale, le déficit de la branche maladie du régime général bondirait de 5,1 Md€. Celui de la branche vieillesse du régime général serait quant à lui stable par rapport au solde de cette même branche et du FSV en 2025.
 
@@ -804,7 +780,6 @@ En 2025, le déficit de la branche maladie continuerait à s’alourdir pour att
 
 <!-- p. 23 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 21 -->
 
 Les prestations de l’ONDAM seraient de nouveau très dynamiques (+ 4,0 %). Les prestations hors ONDAM augmenteraient (+ 1,8 %), sous l’effet notamment des pensions d’invalidité, revalorisées en fonction de l’inflation constante de 1,7 % au 1er avril 2025 (après + 4,6 % au 1er avril 2024), soit un effet de + 2,4 % en moyenne annuelle.
 
@@ -820,12 +795,11 @@ La croissance des produits nets accélèrerait (+ 2,8 %) par rapport à 2024. Le
 
 <!-- p. 24 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 22 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Tableau 10 ● Dépenses, recettes et solde de la branche maladie (2023-2026)
 
 <!-- tableau id=p024-t083 pages=24 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | 2023 % 2024 % Charges nettes 243 967 0,7 253 015 3,7 Prestations sociales 226 064 1,9 234 560 3,8 Prestations entrant dans le champ de l'ONDAM 211 090 1,9 218 867 3,7 Prestations hors ONDAM 14 974 2,7 15 693 4,8 Transferts 10 441 -21,3 10 522 0,8 Transferts vers les régimes de base 1 729 3,5 1 786 3,3 Fonds ONDAM 7 574 -30,1 7 555 -0,3 Transfert pour investissements des hôpitaux sur crédits versés par la CADES 1 053 42,8 1 083 2,9 Autres transferts (dont CMU, Soins urgents) 86 ++ 97 13,9 Charges de gestion courante 7 149 -0,2 7 391 3,4 Autres charges nettes 313 ++ 543 ++ Produits nets 232 823 5,2 239 190 2,7 Cotisations, impôts et taxes nets 212 569 2,6 218 858 3,0 Cotisations sociales brutes 84 381 3,3 87 930 4,2 Cotisations prises en charge par l'Etat 2 059 -11,3 2 137 3,8 CSG brute 54 028 4,1 55 898 3,5 Impôts, taxes et autres contributions sociales bruts 72 043 1,2 73 106 1,5 Majorations et pénalités 131 -- 141 7,7 Charges nettes liées au non recouvrement -72 -- -355 ++ Transferts nets 6 932 ++ 6 064 -12,5 Transferts des régimes de base 4 078 ++ 4 062 -0,4 Contribution PNRR 1 719 ++ 545 --Transfert pour investissements des hôpitaux sur crédits versés par la CADES 1 053 42,8 1 083 2,9 Autres transferts 83 0,1 375 ++ Autres produits nets 13 321 24,5 14 268 7,1 Résultat net -11 144 -13 825 S DSSSD66A | 2024 % 253 015 3,7 234 560 3,8 218 867 3,7 15 693 4,8 10 522 0,8 1 786 3,3 7 555 -0,3 1 083 2,9 97 13,9 7 391 3,4 543 ++ 239 190 2,7 | 2025(p) % 262 298 3,7 | 2026(p) % 274 341 4,6 255 080 4,7 238 664 4,8 16 416 2,8 10 793 3,5 1 951 5,3 7 301 1,1 1 441 14,9 99 0,0 7 493 -2,1 975 ++ 252 026 2,8 |
 | --- | --- | --- | --- |
@@ -847,7 +821,6 @@ Source : annexe 6 au PLFSS 2026
 
 <!-- p. 25 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 23 -->
 
 ###### La branche AT-MP : un déficit croissant lié aux transferts de recettes aux branches maladie et vieillesse Graphique 6 ● Évolution du solde de la branche AT-MP tous régimes de base (2005-2026)
 
@@ -881,14 +854,13 @@ En 2026, avant mesures de la loi de financement, le déficit de la branche AT-MP
 
 <!-- p. 26 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 24 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Les prestations sous ONDAM resteraient très dynamiques (+ 6,8 %), en lien avec la dynamique tendancielle des indemnités journalières (+ 7,3 %), tout comme les prestations hors ONDAM (+ 3,7 %), sous l’effet de l’achèvement de la montée en charge du FIPU, dont les dépenses atteindraient 0,2 Md€ après 0,1 Md€ en 2025. Les rentes pour incapacité permanente augmenteraient de 2,2 % en 2026, avant mesures du PLFSS, sous l’effet d’une revalorisation de 1,1 % en moyenne annuelle et de la montée en charge des mesures de la LFSS 2025 visant à améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et à clarifier le caractère dual de la rente (professionnel et fonctionnel), notamment en cas de faute inexcusable de l’employeur1. Dans un sens opposé, les cotisations reculeraient (- 2,2 %). Outre le contrecoup des recettes supplémentaires issues des contrôles de l’année précédente, cette évolution résulte d’une nouvelle baisse de 0,09 point du taux de cotisations décidée en LFRSS pour 2023, en contrepartie d’une hausse équivalente de taux de cotisations vieillesse, pour un montant prévisionnel de 0,7 Md€.
 
 ###### Tableau 11 ● Dépenses, recettes et solde de la branche AT-MP (2023-2026)
 
 <!-- tableau id=p026-t234 pages=26 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | Charges nettes | 2023 % 15 408 6,6 | 2024 % 16 257 5,5 | 2025 (p) % 17 465 7,4 | 2026 (p) % 18 103 3,7 |
 | --- | --- | --- | --- | --- |
@@ -902,7 +874,6 @@ En millions d’euros
 
 <!-- p. 27 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 25 -->
 
 ###### La branche famille : un excédent en dents de scie soutenu par la baisse de la natalité Graphique 6 ● Évolution du solde de la branche famille tous régimes de base (2005-2026)
 
@@ -946,7 +917,6 @@ compter de la rentrée 2025 induirait un surcroît de dépenses estimé à 0,3 M
 
 <!-- p. 28 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 26 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Les produits affectés à la branche augmenteraient modérément (+ 2,1 %), avec des évolutions contrastées selon la nature des recettes. La progression des cotisations demeurerait soutenue (+ 4,1 % après + 4,4 %), portée par le secteur privé malgré une croissance modérée de sa masse salariale (+ 1,8 %). La dynamique des cotisations du secteur privé serait en effet tirée par une nouvelle diminution spontanée de la réduction générale dégressive (- 0,5 %) et par l’impact favorable des mesures des LFSS sur les allègements généraux, estimé à 0,6 Md€ au total : gel du Smic pris en compte pour calculer le « point de sortie » de l’application du taux réduit de cotisations d’assurance maladie (LFSS pour 2024), abaissement de 3,5 à 3,3 Smic dudit « point de sortie » (LFSS pour 2025) et intégration de la prime de partage de valeur (PPV) dans l’assiette de la réduction générale dégressive jusqu’à 1,6 Smic (LFSS pour 2025). Par ailleurs, l’intensification des opérations de contrôle a conduit à appeler des recettes supplémentaires (+ 0,1 Md€ pour la CNAF), toutefois contrebalancées par une hausse de la provision pour non-recouvrement, qui contribue à expliquer la hausse des charges liées au non- recouvrement (- 0,4 Md€ en 2025 après - 0,1 Md€ en 2024) ; l’effet global est ainsi faible ou neutre sur le solde de la branche famille. Les recettes fiscales et les autres contributions sociales diminueraient de 2,2 %, en raison de la baisse de la quote-part de taxe sur les salaires affectée à la branche (de 15,8 % en 2024 à 10,7 % en 2025) afin de rétrocéder à la CNAV, d’une part, les recettes supplémentaires engendrées par la réduction de la plage de salaires à laquelle s’applique le taux réduit de cotisation famille et, d’autre part, l’augmentation des prélèvements sur les stock-options et attributions gratuites d’actions prévue par la LFSS 2025. Enfin, le recul significatif des autres produits nets résulte de la sensibilité des produits financiers au ralentissement du taux d’intérêt retenu en prévision.
 
@@ -964,12 +934,11 @@ sur les conventions d’assurance (+ 13,5 %), sous l’effet de la forte progres
 
 <!-- p. 29 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 27 -->
 
 ###### Tableau 12 ● Dépenses, recettes et solde de la branche famille (2023-2026)
 
 <!-- tableau id=p029-t117 pages=29 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1011,7 +980,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 30 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 28 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 En 2024, le déficit de l’ensemble des régimes vieillesse de base et du FSV a fortement augmenté pour s’établir à 4,5 Md€, soit une dégradation de 3,1 Md€ par rapport à 2023. Compte tenu de leur indexation sur l’inflation de l’année précédente, les dépenses de prestations ont subi les conséquences de l’inflation des années 2022-2023, tandis que les recettes intègrent les effets contemporains de sa décélération sur l’évolution des salaires.
 
@@ -1033,7 +1001,6 @@ L’agrégat des impôts, taxes et contributions sociales resterait dynamique (+
 
 <!-- p. 31 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 29 -->
 
 En 2026, avant mesures de la loi de financement, le déficit de l’ensemble des régimes vieillesse de base diminuerait de 1,2 Md€ pour s’élever à 4,6 Md€, sous l’effet d’une croissance des charges inférieure de 0,4 point à celle des recettes (respectivement + 2,2 % et + 2,7 %). En application de l’article 24 de la LFSS pour 2025, le FSV est supprimé au 1er janvier 2026 et ses missions et son financement seront transférées à la CNAV à la même date. Cette évolution est cependant sans impact sur le champ présenté ici, le FSV y étant intégré depuis 2023.
 
@@ -1047,12 +1014,11 @@ L’agrégat des impôts, taxes et contributions sociales serait très dynamique
 
 <!-- p. 32 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 30 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Tableau 13 ● Dépenses, recettes et solde de la branche vieillesse et du FSV (2023-2026)
 
 <!-- tableau id=p032-t080 pages=32 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1081,9 +1047,9 @@ En millions d’euros
 | Transfert avec complémentaires et autres | 1 499 | 1 618 | 8,0 | 1 711 | 5,8 | 1 767 | 3,2 |
 | Autres produits nets | 1 237 | 1 440 | 16,5 | 1 089 | -24,4 | 1 065 | -2,2 |
 | Résultat net | -1 437 | -4 517 |  | -5 847 |  | -4 640 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### La branche autonomie : une rechute immédiate dans le déficit Graphique 8 ● Évolution du solde de la branche autonomie tous régimes de base (2005-2026)
 
@@ -1107,7 +1073,6 @@ En 2024, la branche autonomie a enregistré un excédent de 1,3 Md€, grâce à
 
 <!-- p. 33 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 31 -->
 
 Les recettes affectées à la CNSA ont augmenté au total de 11,4 %, et de 4,3 % hors l’apport nouveau de recettes en provenance de la CADES. Les produits de la CSG ont progressé de 12,2 % (+ 4,2 % hors apport). La CSA a plus augmenté que la masse salariale du secteur privé (+ 4,2 % contre + 3,3 %), dans le contexte d’un ralentissement de l’évolution des allégements généraux. La croissance de la taxe sur les salaires (+ 15,1 %) a reflété la hausse de la quote-part de la branche (5,08 % en 2024, contre 4,57 % en 2023), au détriment de la CNAF, qui lui compense la charge nouvelle d’assurance vieillesse des parents au foyer (AVPF, 0,4 Md€ après 0,1 Md€ en 2023) et la création de l’assurance vieillesse des aidants (AVA). La CASA a été elle aussi dynamique (+ 4,5 %), sous l’effet de la revalorisation en 2024 (+ 5,3 %) de sa principale assiette, les pensions de retraite.
 
@@ -1129,14 +1094,13 @@ d’APA 2024 sur le champ des personnes âgées. 2 Ils comprennent la prestation
 
 <!-- p. 34 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 32 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Les prestations seraient dynamiques (+ 3,3 %), évoluant au même rythme que l’OGD. Les transferts aux départements, après fusion des concours, augmenteraient de 4,7 %. Les concours fusionnés atteindraient 4,9 Md€ en 2026 (+ 3,1 %), sous l’effet de la montée en charge progressive de l’instauration d’heures de convivialité dans les SAAD et du maintien de la couverture des dépenses départementales à hauteur du taux de couverture de 2024, pour un coût supplémentaire de 0,15 Md€, atténué par l’effet année pleine de l’expérimentation de la fusion des sections, induisant une reprise de concours aux départements, pour un montant supplémentaire de 0,125 Md€ transféré à l’OGD. Un complément d’APA au titre des résidents originaires d'un département non-expérimentateur résidant dans un département expérimentateur viendrait par ailleurs rehausser le niveau des concours de 25 M€ supplémentaires. Les recettes de CSG reculeraient sous l’effet de l’entrée en vigueur de la réforme de l’assiette sociale des travailleurs indépendants et du contrecoup des produits supplémentaires issus des contrôles de l’année précédente, avec un effet symétrique sur les charges liées au non-recouvrement, qui baisseraient de 40 % après une hausse équivalente en 2025. Les recettes de TSCA affectées à la CNSA doubleraient, conformément à la LFSS pour 2025, en contrepartie des dépenses supplémentaires liées à la fusion des sections en année pleine.
 
 ###### Tableau 14 ● Dépenses, recettes et solde de la branche autonomie (2023-2026)
 
 <!-- tableau id=p034-t270 pages=34 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 | % | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1185,7 +1149,6 @@ Ces transferts à la CADES couvrent ainsi :
 
 <!-- p. 35 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 33 -->
 
 - la couverture par ailleurs de dotations à la branche maladie au titre d’un soutien exceptionnel qui ne peut excéder 13 Md€ pour favoriser les investissements dans les établissements de santé assurant le service public hospitalier (en application de l’article 50 de la loi de financement de la sécurité sociale pour 2021).
 
@@ -1237,7 +1200,6 @@ L’acuité de ces risques confirme un double enjeu : la mise en œuvre d’une 
 
 <!-- p. 36 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 34 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 CADES de la dette sociale qui s’accumule à l’ACOSS afin d’allonger la maturité de son financement et d’en assurer le remboursement effectif.
 
@@ -1275,14 +1237,11 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 37 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 35 -->
 
 ### Annexe 1 : Tableaux des charges et produits
 
-###### Tableau 15 ● Charges nettes, produits nets et soldes du régime général et du FSV, par branche (2021-2026, en M€)
-
 <!-- tableau id=p037-t104 pages=37 -->
-Tableau 15 ● Charges nettes, produits nets et soldes du régime général et du FSV, par branche (2021-2026, en M€)
+- **Titre** : Tableau 15 ● Charges nettes, produits nets et soldes du régime général et du FSV, par branche (2021-2026, en M€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1335,19 +1294,16 @@ Tableau 15 ● Charges nettes, produits nets et soldes du régime général et d
 |  | 7,0% | 4,4% | 3,1% | 5,2% | 5,0% | 3,6% |
 | Solde | -24 370 | -18 789 | -9 512 | -13 306 | -22 288 | -29 184 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ### Synthèse
 
 <!-- p. 38 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 36 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
-
-###### Tableau 16 ● Charges nettes, produits nets et soldes des régimes de base, par branche (2021-2026, en M€)
 
 <!-- tableau id=p038-t090 pages=38 -->
-Tableau 16 ● Charges nettes, produits nets et soldes des régimes de base, par branche (2021-2026, en M€)
+- **Titre** : Tableau 16 ● Charges nettes, produits nets et soldes des régimes de base, par branche (2021-2026, en M€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1397,21 +1353,18 @@ Tableau 16 ● Charges nettes, produits nets et soldes des régimes de base, par
 |  | 5,7% | 4,4% | 3,1% | 5,3% | 3,6% | 3,2% |
 | Solde | -24 277 | -19 662 | -10 773 | -15 286 | -23 009 | -28 704 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ### Synthèse
 
 <!-- p. 39 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 37 -->
 
 ### Annexe 2 : Mosaïque des régimes
 
-###### Tableau 17 ● Population couverte par les régimes de base en 2024
-
 <!-- tableau id=p039-t090 pages=39 -->
-Tableau 17 ● Population couverte par les régimes de base en 2024
+- **Titre** : Tableau 17 ● Population couverte par les régimes de base en 2024
 
 | Régime › Régime général | Population couverte › Salariés du secteur privé › Employés de maison (EPM) › Agents non titulaires des fonctions publiques d'Etat, territoriale et hospita › Artistes auteurs | Maladie-invalidité › ● | AT/MP › ● | Vieillesse › ● |
 | --- | --- | --- | --- | --- |
@@ -1469,7 +1422,6 @@ Tableau 17 ● Population couverte par les régimes de base en 2024
 # 1. LES RECETTES
 
 <!-- p. 42 -->
-<!-- pied-page: 40 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 1.1 Vue d’ensemble des recettes
 
@@ -1487,12 +1439,9 @@ En 2025, le total des produits nets augmenterait de 2,4% pour atteindre 643,1 Md
 
 <!-- p. 43 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 41 -->
-
-###### Tableau 1 ● Ressources nettes des régimes de base et du FSV par catégorie de recettes
 
 <!-- tableau id=p043-t070 pages=43 -->
-Tableau 1 ● Ressources nettes des régimes de base et du FSV par catégorie de recettes
+- **Titre** : Tableau 1 ● Ressources nettes des régimes de base et du FSV par catégorie de recettes
 
 |  | 2023 | 2024 | % 2025 (p) | En millions d’euros › % 2026 (p) | En millions d’euros › % |
 | --- | --- | --- | --- | --- | --- |
@@ -1508,11 +1457,10 @@ Tableau 1 ● Ressources nettes des régimes de base et du FSV par catégorie de
 | Autres produits nets | 16 084 | 17 708 | 10,1 18 502 | 4,5 20 539 | 11,0 |
 | dont remises conventionnelles | 9 655 | 10 519 | 8,9 12 232 | 16,3 14 303 | 16,9 |
 | Total des produits nets des régimes de base et du FSV | 600 047 | 627 808 | 4,6 643 099 | 2,4 658 658 | 2,4 |
+
+- **Note** : Les montants des cotisations sociales et de la CSG diffèrent de ceux présentés en fiche 1.2 et 1.3 car les prises en charge par la CNAF au titre de la prestation d’accueil du jeune enfant sont ici consolidées.
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
-
-Note :  Les montants des cotisations sociales et de la CSG diffèrent de ceux présentés en fiche 1.2 et 1.3 car les prises en charge par la CNAF au titre de la prestation d’accueil du jeune enfant sont ici consolidées.
-
-Source : DSS/SDEPF/6A.
 
 ###### Graphique 1 ● Répartition des recettes des régimes de base et du FSV par catégorie de recettes (2024)
 
@@ -1602,7 +1550,6 @@ Note : La différence entre la contribution des rendements du secteur privé et 
 
 <!-- p. 44 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 42 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Les impôts, taxes et contributions sociales diverses ne progresseraient que de 0,9% en 2025, ralentissant de 2,1 points. L’évolution spontanée s’établirait à +0,4%, soit une évolution nettement plus faible qu’en 2024 (+2,2%), conséquence d’un ralentissement des différents sous-jacents économiques, notamment une croissance plus faible de 0,4 point (+0,7% de PIB en volume) et une inflation en recul de 0,8 point (+1,0% attendu au sens de l’IPCHT). La TVA serait ainsi en repli de -0,5% (-1,2% y compris mesures) et les taxes sur les produits du tabac poursuivraient leur baisse (-5,1%)
 
@@ -1624,12 +1571,9 @@ La chute des transferts (-43%) n’est que le reflet de l’effet de périmètre
 
 <!-- p. 45 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 43 -->
-
-###### Tableau 2 ● Principales mesures en 2024 (en Md€)
 
 <!-- tableau id=p045-t072 pages=45 -->
-Tableau 2 ● Principales mesures en 2024 (en Md€)
+- **Titre** : Tableau 2 ● Principales mesures en 2024 (en Md€)
 
 |  | CNAM | CNAM-AT | CNAF | CNAV | CNSA | FSV | Autres ROBSS | Total ROBSS+FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1642,29 +1586,25 @@ Tableau 2 ● Principales mesures en 2024 (en Md€)
 | › Simplification de l'organisation du recouvrement | 0,03 | 0,003 | 0,01 | 0,03 | 0,001 |  |  | 0,1 |
 | › Gel des bandeaux | 0,3 |  | 0,1 |  |  |  |  | 0,4 |
 | › Changement d'affectation de la taxe sur les salaires | -0,3 |  | -0,2 | 0,4 | 0,1 |  |  | 0,0 |
+
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A
-
-###### Tableau 3 ● Principales mesures en 2025 (en Md€)
-
 <!-- tableau id=p045-t300 pages=45 -->
-Tableau 3 ● Principales mesures en 2025 (en Md€)
+- **Titre** : Tableau 3 ● Principales mesures en 2025 (en Md€)
 
 |  | CNAM | CNAM-AT | CNAF | CNAV | CNSA | FSV | Autres ROBSS | Total ROBSS+FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total toutes mesures en recettes | 2,6 | -0,38 | 0,2 | 7,4 | 0,2 | 0,0 | -3,3 | 6,7 |
 | Mesures antérieures ayant un impact en 2025 Contrecoup de la baisse de taux ponctuelle de cotisations patronales maladie pour les employeurs FPT/FPH (CNRACL) Schéma de financement des régimes spéciaux fermés dont subvention d'équilibre de l'Etat dont compensation démographique dont affiliation des nouveaux entrants des régimes fermés Simplification de l'organisation du recouvrement Gel des bandeaux Mesures de la LFSS 2025 Hausse de 3 points du taux de cotisation de la CNRACL Hausse de 4 points de la contribution employeurs FPE Assujettissement à CSG/CRDS à partir de 50% du SMIC des contrats d’apprentissage conclus à compter du 01/03 Hausse des taux de l’évaluation forfaitaire de l’avantage en nature relative aux véhicules de fonction Accord sur les cotisations de retraite des travailleurs transfrontaliers AG : abaissement du point de sortie des réductions de cotistations patronales d'assurance maladie (à 2,25 smic) et d'allocations famiales (à 3,3 smic) Réduction des niches sociales (dont comptabilisation de la PPV dans l'assiette des AG) Impact de la fusion des sections à mi-année - affectation de TSCA Hausse de la taxe sur les jeux Hausse de la contribution sur les AGA Hausse de la taxe sur les boissons sucrées Moindre TVA - Compensation à l'Etat de la perte des effets retours IS en lien avec la refonte des bandeaux Hausse TVA - Récupération des économies générées par la réforme des retraites à la FPE Hausse du transfert de sous-déclaration AT Changement d'affectation de la taxe sur les salaires dont réaffectation pour répartir le gain de la mesure sur les allègements généraux dont affectation de la CNAF vers la CNAV pour lui affecter le gain de la mesure AGA dont affectation de la CNAF vers la CNAM pour lui affecter le gain de la hausse de la taxe sur les jeux dont affectation de la CNAM vers la CNAV pour réafectation du gain | 1,0 0,6 -0,02 0,5 1,6 0,04 0,08 0,01 1,6 0,2 -0,4 0,07 0,4 -0,5 0,1 -0,4 | 0,00 -0,002 -0,4 0,02 0,002 0,001 -0,4 | 0,1 -0,004 0,1 0,1 0,01 0,03 0,004 0,4 0,09 0,1 0,4 -0,9 -0,4 -0,5 -0,1 | 5,7 5,7 5,2 0,3 0,2 -0,02 1,8 0,1 0,003 0,3 1,4 0,4 0,5 0,4 | 0,0 0,2 0,0 0,008 0,1 | 0,0 0,0 | -5,7 -5,7 -5,4 -0,3 2,4 1,8 0,3 0,3 | 1,1 0,6 0,0 -0,2 0,0 0,2 -0,04 0,6 5,6 1,8 0,3 0,1 0,3 0,02 2,0 0,5 0,1 0,1 0,4 0,3 -0,4 0,07 0,0 0,0 0,0 0,0 0,0 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ### 1.1 • Vue d’ ensemble des recettes
 
-###### Tableau 4 ● Principales mesures en 2026 (en Md€)
-
 <!-- tableau id=p045-t593 pages=45 -->
-Tableau 4 ● Principales mesures en 2026 (en Md€)
+- **Titre** : Tableau 4 ● Principales mesures en 2026 (en Md€)
 
 |  | CNAM | CNAM-AT | CNAF | CNAV | CNSA | FSV | Autres ROBSS | Total ROBSS+FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1686,12 +1626,11 @@ Tableau 4 ● Principales mesures en 2026 (en Md€)
 | › Réforme de l'assiette des travailleurs indépendants | -0,5 |  | -0,4 | 0,2 | -0,9 |  | 0,2 | -1,4 |
 | dont mesures sur cotisations | 1,8 |  | 0,1 | 0,2 |  |  | 0,3 | 2,4 |
 | dont mesures sur CSG | -2,3 |  | -0,5 |  | -0,9 |  | -0,1 | -3,8 |
+
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A
-
 <!-- p. 46 -->
-<!-- pied-page: 44 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 1.2 Les cotisations
 
@@ -1715,12 +1654,11 @@ Les cotisations sociales des régimes de base sont assises quasi-intégralement 
 
 <!-- p. 47 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 45 -->
 
 ###### Tableau 1 ● Cotisations des régimes de base par catégorie de cotisants
 
 <!-- tableau id=p047-t079 pages=47 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1789,13 +1727,12 @@ Encadré 1 ● Les charges liées au non-recouvrement (CLNR) sur les cotisations
 | dont niveau des pertes sur créances irrécouvrables | -1 177 |  | -1 578 |  | -6 852 |  | -1 577 |  |
 | dont variation des provisions nettes | 399 |  | 436 |  | 4 170 |  | -44 |  |
 | Cotisations nettes | 292 509 | 4,5 | 305 307 | 4,4 | 316 067 | 3,5 | 328 059 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A Champ : hors majorations et pénalités et hors CSG.
+- **Source** : DSS/SDEPF/6A Champ : hors majorations et pénalités et hors CSG.
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 46 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### La croissance des cotisations sociales du secteur privé, bien que soutenue par la dynamique des allègements généraux, fléchirait en 2025 et 2026
 
@@ -1815,12 +1752,11 @@ En 2026, l’écart entre la croissance des cotisations (+2,7%) et celle de la m
 
 <!-- p. 49 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 47 -->
 
 ###### Tableau 2 ● Décomposition de la croissance des cotisations sur les salaires du secteur privé
 
 <!-- tableau id=p049-t083 pages=49 -->
-2024 2025 (p) 2026 (p)
+- **Titre** : 2024 2025 (p) 2026 (p)
 
 |  |
 | --- |
@@ -1874,9 +1810,9 @@ Encadré 2 ● Valeurs de point de cotisation des actifs des régimes de base Ce
 |  | 2025 |
 | Secteur privé Secteur public Travailleurs indépendants Salariés agricoles Exploitants agricoles Particuliers employeurs Autres actifs | 7 380 1 710 1 030 270 90 130 150 |
 | Total | 10 760 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### Graphique 3 ● Evolution de la masse salariale du secteur privé et de ses composantes en glissement annuel
 
@@ -1914,13 +1850,12 @@ Encadré 3 ● Revalorisation du plafond de la sécurité sociale L’évolution
 | Revalorisation du plafond | 2024 [PSS 2023] * [1+ A] * [1+B] | 2025 [PSS 2024] * [1+ A] * [1+B] | 2026 [PSS 2025] * [1+ A] * [1+B] |
 | › Taux de croissance yc PPV du SMPT N-1 [A] Correction du SMPT yc PPV N-2 (ou dernier SMPT utilisé) [B] SMPT N-2 prévu lors de la fixation du plafond N-1 SMPT N-2 | 5,3% 0,1% 5,5% 5,6% | 2,8% -1,2% 5,3% 4,1% | 2,2% -0,2% 2,8% 2,6% |
 | ›› Evolution PSS (nulle si négative) PSS mensuel PSS annuel | 5,4% 3 864 46 368 | 1,6% 3 925 47 100 | 2,0% 4 005 48 060 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 48 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Une progression hétérogène des cotisations sociales des autres secteurs en 2025 et en 2026
 
@@ -1948,7 +1883,6 @@ En 2025, la progression des cotisations sociales des TI ralentirait à 3,0% (apr
 
 <!-- p. 51 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 49 -->
 
 En 2026, la croissance des cotisations des travailleurs indépendants serait également très dynamique (+14,5%). Sa progression doit toutefois être mise en regard de la baisse des recettes de CSG sur les revenus d’activité assises sur leurs revenus (cf. fiche 1.3). Ces mouvements contraires sont la conséquence de l’entrée en vigueur au 1er janvier 2026, avec une régularisation portant sur l’exercice 2025, de la réforme de l’assiette des travailleurs non-salariés qui se traduit par une baisse des taux de CSG compensés – intégralement si l’on considère le champ y compris régimes complémentaires, partiellement si l’on considère le champ régimes de base uniquement – par une hausse des taux de cotisations. Pour les régimes de base, sur le champ des travailleurs indépendants (hors exploitants agricoles), cette réforme engendrerait une hausse de cotisations de 1,2 Md€ et une baisse de la CSG de 1,9 Md€, soit une perte nette de 0,6 Md€ de recettes, majorée de 0,5 Md€ en 2026 du fait de la régularisation au titre de 2025 pour les TI classiques.
 
@@ -1981,7 +1915,6 @@ En 2026, les cotisations des autres actifs s’élèveraient à 12,6 Md€ (+3,9
 Enfin, auprès une hausse notable en 2024 (+4,6%), les cotisations des inactifs, principalement composées de la cotisation d’assurance maladie sur les pensions de retraite complémentaire, augmenteraient en 2025 de 2,3% pour atteindre 1,0 Md€. En 2026, leur progression fléchirait de nouveau, à +1,5%.
 
 <!-- p. 52 -->
-<!-- pied-page: 50 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 1.3 La CSG
 
@@ -2015,7 +1948,6 @@ Sur le rendement total de la CSG, les revenus de remplacement apporteraient 0,4 
 
 <!-- p. 53 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 51 -->
 
 ###### Graphique 1 ● Répartition de la CSG par assiette, tous affectataires
 
@@ -2078,7 +2010,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 1 ● Rendement de la CSG par assiette, tous affectataires
 
 <!-- tableau id=p053-t420 pages=53 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | CSG sur les revenus d'activité CSG sur les revenus de remplacement CSG sur les revenus du capital CSG sur les revenus du patrimoine CSG sur les revenus du placement CSG sur les jeux CSG brute Consolidation de la CSG prise en charge dans le cadre de la PAJE | 2023 % 104 706 4,5 26 140 4,7 16 611 4,8 7 167 -0,5 9 444 9,1 601 6,7 148 058 4,6 - 432 4,7 | 2024 % 108 175 3,3 27 353 4,6 17 627 6,1 6 899 -3,7 10 728 13,6 646 7,5 153 800 3,9 - 440 2,0 | 2025 (p) % 110 453 2,1 27 953 2,2 17 942 1,8 7 732 12,1 10 210 -4,8 697 7,9 157 045 2,1 - 450 2,2 | 2026 (p) % 107 572 -2,6 29 028 3,8 18 238 1,7 7 138 -7,7 11 100 8,7 734 5,2 155 572 -0,9 - 468 4,1 |
 | --- | --- | --- | --- | --- |
@@ -2110,7 +2042,7 @@ CSG sur revenus d'activité 104 706 4,5 108 175 3,3 110 453 2,1 107 572 -2,6
 Secteur privé 69 555 5,4 72 183 3,8 73 761 2,2 75 422 2,3
 
 <!-- tableau id=p053-t635 pages=53 -->
-Contribution 3 577 3,6 2 627 2,5 1 579 1,5 1 661 1,5
+- **Titre** : Contribution 3 577 3,6 2 627 2,5 1 579 1,5 1 661 1,5
 
 |  |
 | --- |
@@ -2128,7 +2060,6 @@ Note de lecture : en 2024, la CSG sur les revenus de remplacement a augmenté de
 
 <!-- p. 54 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 52 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Les indemnités journalières et les pensions d’invalidité apporteraient 0,2 point en raison essentiellement du dynamisme des indemnités journalières, qui représentent les deux tiers de cette catégorie ; le chômage et l’activité partielle participeraient pour 0,1 point, comme en 2024 (cf. tableau 3).
 
@@ -2159,14 +2090,13 @@ Toutes les branches verraient leurs recettes de CSG diminuer mais comme l’Uné
 ### 1.3 • La CSG
 
 <!-- p. 55 -->
-<!-- pied-page: 53 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Graphique 3 ● Répartition de la CSG par affectataires, toutes assiettes
 
 ###### Tableau 4 ● Taux de CSG par risque et par assiette
 
 <!-- tableau id=p055-t096 pages=55 -->
-Taux en %
+- **Titre** : Taux en %
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2203,7 +2133,7 @@ Taux en %
 ###### Tableau 5 ● Rendement de la CSG par attributaire
 
 <!-- tableau id=p055-t472 pages=55 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Branche maladie Branche vieillesse Branche famille Branche autonomie › Régime général | 2023 % 53 996 4,1 0 13 943 4,9 32 596 4,6 › 100 535 4,4 | 2024 % 55 866 3,5 0 14 434 3,5 36 574 12,2 › 106 874 6,3 | 2025 (p) % 57 091 2,2 0 14 747 2,2 37 294 2,0 › 109 132 2,1 | 2026 (p) % 55 970 -2,0 22 779 14 571 -1,2 37 050 -0,7 › 130 370 19,5 |
 | --- | --- | --- | --- | --- |
@@ -2212,12 +2142,12 @@ en millions d’euros
 | Tous régimes brut 148 058 4,6 |  | 153 800 3,9 | 157 045 2,1 | 155 572 -0,9 |
 | › Provisions et reprises nettes et ANV | -206 | -259 | 57 | -270 |
 | Tous régimes net 147 852 4,5 |  | 153 541 3,8 | 157 102 2,3 | 155 302 -1,1 |
+
+- **Source** : DSS/SDEPF/6A * Les montants de CSG présentés ici ne sont pas consolidés des prises en charge par la CNAF au titre de la prestation d’accueil du jeune enfant (PAJE). Tableau 6 ● Valeur de point de la CSG par assiette
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A * Les montants de CSG présentés ici ne sont pas consolidés des prises en charge par la CNAF au titre de la prestation d’accueil du jeune enfant (PAJE). Tableau 6 ● Valeur de point de la CSG par assiette
-
 <!-- tableau id=p055-t659 pages=55 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -2236,7 +2166,6 @@ Source : DSS/SDEPF/6A Note de lecture : la valeur de point correspond, pour chaq
 
 <!-- p. 56 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 54 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 1.4 Les autres contributions, impôts et taxes
 
@@ -2270,7 +2199,6 @@ L’évolution spontanée s’établirait à +1,0%, soit une croissance nettemen
 
 <!-- p. 57 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 55 -->
 
 ###### Encadré 1 ● Présentation des principales contributions et taxes affectées à la sécurité sociale
 
@@ -2291,7 +2219,7 @@ L’évolution spontanée s’établirait à +1,0%, soit une croissance nettemen
 ###### Tableau 1 ● Décomposition de l’évolution des recettes fiscales et contributions affectées aux organismes de sécurité sociale
 
 <!-- tableau id=p057-t487 pages=57 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2322,7 +2250,7 @@ En millions d’euros
 | ›› Transfert de taxes alcools au RCO agricole (LFRSS 2023) | -14 | 0,0 | -33 | 0,0 |  |  |  |  |
 | › Evolution spontanée |  | 3,1 |  | 2,4 |  | 1,0 |  | 0,9 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ### 1.4 • Les autres contributions, impôts et taxes
@@ -2331,7 +2259,6 @@ Note : les organismes de sécurité sociale ne bénéficient pas toujours de l�
 
 <!-- p. 58 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 56 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Hors mesures nouvelles, la TVA,  baisserait de -0,5%, soit -0,2 Md€. L’évolution de la TVA en comptabilité budgétaire – assiette sur laquelle est assise la part affectée à la Sécurité sociale – serait grevée par une hausse attendue des demandes de remboursements de crédits de TVA par les entreprises et par une moindre évolution des emplois taxables (1,7% après 1,9% en 2024).
 
@@ -2357,12 +2284,9 @@ Les recettes de la branche famille diminueraient également (-1,0%), en raison p
 
 <!-- p. 59 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 57 -->
-
-###### Tableau 2 ● Contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale
 
 <!-- tableau id=p059-t084 pages=59 -->
-Tableau 2 ● Contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale
+- **Titre** : Tableau 2 ● Contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale
 
 | en millions d’euros | 2023 | % | 2024 | % | 2025 (p) | % | en millions d’euros › 2026 (p) | en millions d’euros › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2388,9 +2312,9 @@ Tableau 2 ● Contributions sociales (hors CSG), impôts et taxes bruts affecté
 | Droits de plaidoirie | 113 | -0,8 | 115 | 1,8 | 122 | 5,5 | 129 | 5,8 |
 | Recettes indéterminées pour financement des régimes de retraites fermés | - | - | - | - | - | - | 5 156 | - |
 | Autres contributions, impôts et taxes | 111 | 42,9 | 131 | 18,7 | 115 | -12,4 | 115 | 0,1 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### Encadré 2 ● Les taxes sur le tabac
 
@@ -2406,7 +2330,6 @@ Le rendement des droits de consommation sur le tabac (DCT) s’est établi à 12
 
 <!-- p. 60 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 58 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 par la croissance des prélèvements sur les stock-options et attributions gratuites d'actions (+8,5 points) portée par la mesure nouvelle de la LFSS 2025 (cf. supra), ainsi que par la progression de la taxe spéciale sur les conventions d'assurances (+6,2%, soit +1,2 point de contribution) et des taxes sur les émissions de dioxydes de carbone et des polluants atmosphériques (ex TVS ; +10%, soit +1,2 point de contribution).
 
@@ -2436,12 +2359,9 @@ Plus des trois-quarts de l’augmentation des recettes de la branche autonomie (
 
 <!-- p. 61 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 59 -->
-
-###### Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes, par affectataire des régimes de base et du FSV
 
 <!-- tableau id=p061-t087 pages=61 -->
-Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes, par affectataire des régimes de base et du FSV
+- **Titre** : Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes, par affectataire des régimes de base et du FSV
 
 | en millions d’euro | 2023 | % | 2024 | % | 2025 (p) | % | en millions d’euro › 2026 (p) | en millions d’euro › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2494,7 +2414,6 @@ Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes, par affectata
 Note : les montants présentés dans ce tableau 3 diffèrent de ceux présentés en tableaux 1 et 2 car ils portent uniquement sur le champ des régimes de base et du FSV. Le Fonds de la complémentaire santé solidaire en est notamment exclu.
 
 <!-- p. 62 -->
-<!-- pied-page: 60 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 1.5 Les prélèvements sociaux sur les revenus du capital
 
@@ -2526,14 +2445,11 @@ frais d’assiette et de recouvrement de 0,5%, pour les revenus du patrimoine, l
 
 <!-- p. 63 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 61 -->
 
 sociaux sur les produits de placement serait lui en hausse de 8,7%, porté essentiellement par le dynamisme des dividendes (+19%), et s’établirait à 11,7 Md€. Au total, la croissance des prélèvement sociaux sur les produits de placement excéderait légèrement la baisse des recettes assises sur les revenus du patrimoine, si bien que l’évolution nette demeurerait positive (+1,8%) et conduirait à procurer 18,9 Md€ de produits nets, dont 17,0 Md€ pour les régimes de base de sécurité sociale1 et 1,9 Md€ pour la CADES.
 
-###### Tableau 1 ● Évolution des clés de répartition du produit des prélèvements sociaux sur le capital
-
 <!-- tableau id=p063-t136 pages=63 -->
-Tableau 1 ● Évolution des clés de répartition du produit des prélèvements sociaux sur le capital
+- **Titre** : Tableau 1 ● Évolution des clés de répartition du produit des prélèvements sociaux sur le capital
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2546,13 +2462,13 @@ Tableau 1 ● Évolution des clés de répartition du produit des prélèvements
 |  | CADES | 0,50% | 0,50% 0,50% 0,50% |
 | Total ASSO |  | 9,70% | 9,70% 9,70% 9,70% |
 
-Source : DSS/SDFSS/5B
+- **Source** : DSS/SDFSS/5B
 <!-- /tableau -->
 
 ###### Tableau 2 ● Estimation de l’évolution à législation constante et de l’évolution due aux mesures nouvelles du produit des prélèvements sociaux (produit brut)
 
 <!-- tableau id=p063-t292 pages=63 -->
-En pourcentages
+- **Titre** : En pourcentages
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -2563,13 +2479,13 @@ En pourcentages
 | ÉVOLUTION GLOBALE | 4,8 | 6,1 | 1,7 | 1,7 |
 | dont produits du patrimoine dont produits de placement | -0,5 9,1 | -3,7 13,6 | 11,8 -4,8 | -7,7 8,7 |
 
-Source : DSS/SDFSS/5B
+- **Source** : DSS/SDFSS/5B
 <!-- /tableau -->
 
 ###### Tableau 3 ● Évolution des prélèvements sociaux sur les revenus du capital par attributaire depuis 2022 (hors prélèvement de solidarité, entièrement affecté à l’État, cf. tableau 1)
 
 <!-- tableau id=p063-t447 pages=63 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2599,7 +2515,6 @@ Note : Les données relatives aux prélèvements sur les revenus du patrimoine s
 [^1]: 1 Le FSV est supprimé au 1er janvier 2026.
 
 <!-- p. 64 -->
-<!-- pied-page: 62 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 1.6 Les dispositifs d’exonération en faveur de l’emploi
 
@@ -2621,27 +2536,25 @@ afin de les compenser pour la sécurité sociale et hors prise en compte des eff
 
 <!-- p. 65 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 63 -->
 
 ###### Tableau 1 ● Synthèse par branche de sécurité sociale et hors régimes de sécurité sociale
 
 <!-- tableau id=p065-t076 pages=65 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | MALADIE Allègements généraux Exonérations ciblées compensées Exonérations ciblées non compensées Aide au paiement de cotisations VIEILLESSE Allègements généraux Exonérations ciblées compensées Exonérations ciblées non compensées Aide au paiement de cotisations FAMILLE Allègements généraux Exonérations ciblées compensées Exonérations ciblées non compensées Aide au paiement de cotisations AT-MP Allègements généraux Exonérations ciblées compensées Exonérations ciblées non compensées Aide au paiement de cotisations CNSA Allègements généraux Exonérations ciblées compensées Exonérations ciblées non compensées Aide au paiement de cotisations Hors régimes de sécurité sociale (Unédic, Agric-Arrco, Ircantec, FNAL) | 2023 38 619 36 420 2 059 157 - 1 8 19 229 13 197 3 607 2 442 - 1 7 15 585 14 512 1 019 58 - 5 199 64 133 5 - 3 432 373 38 23 - 1 14 135 12 706 1 433 0 - 5 88 199 74 064 14 135 | 2024 % 38 940 0,8 36 613 0,5 2 137 3,8 180 14,9 8,4 - 19 373 0,8 13 119 -0,6 3 734 3,5 2 510 2,8 9,2 - 15 718 0,9 14 761 1,7 890 -12,7 64 10,2 3,1 - 213 7,1 64 -0,4 143 7,6 5 -0,7 1,9 - 441 2,1 370 -0,6 39 1,9 32 40,8 0 - 14 209 0,5 12 671 -0,3 1 535 7,1 0 2,9 2 - 88 894 0,8 74 685 0,8 14 209 0,5 | 2025 (p) % 36 884 -5,3 34 641 -5,4 2 071 -3,1 171 -5,3 1 - 19 039 -1,7 12 793 -2,5 3 713 -0,6 2 532 0,9 1 - 15 257 -2,9 14 326 -2,9 873 -1,9 59 -8,1 0 - 211 -1,0 63 -2,5 144 0,7 5 5,1 0 - 430 -2,5 361 -2,5 35 -8,0 33 4,9 0 - 13 908 -2,1 12 355 -2,5 1 552 1,1 0 0,7 0 - 85 729 -3,6 71 821 -3,8 13 908 -2,1 | 2026 (p) % 36 554 -0,9 34 293 -1,0 2 098 1,3 163 -4,6 - - 19 081 0,2 12 782 -0,1 3 718 0,1 2 581 1,9 - - 15 226 -0,2 14 289 -0,3 882 1,1 55 -5,9 - - 212 0,7 62 -0,1 145 1,0 5 5,0 - - 431 0,3 361 -0,1 36 2,3 34 2,6 - - 13 902 0,0 12 344 -0,1 1 557 0,4 0 2,3 - - 85 407 -0,4 71 506 -0,4 13 902 0,0 |
 | --- | --- | --- | --- | --- |
 | Allègements généraux Exonérations ciblées compensées Exonérations ciblées non compensées |  |  |  |  |
 | Aide au paiement de cotisations COUT TOTAL DES MESURES EN FAVEUR DE L'EMPLOI dont cotisations des régimes de base de sécurité sociale dont contributions hors régimes de base de sécurité sociale |  |  |  |  |
+
+- **Source** : DSS/SD6/6A sur données fournies par l'Urssaf Caisse nationale et les régimes de sécurité sociale
+- **Champ** : ensemble des attributaires (régimes de base, Agirc-Arrco, Unédic, Ircantec et FNAL)
 <!-- /tableau -->
-
-Source : DSS/SD6/6A sur données fournies par l'Urssaf Caisse nationale et les régimes de sécurité sociale
-
-Champ : ensemble des attributaires (régimes de base, Agirc-Arrco, Unédic, Ircantec et FNAL)
 
 ###### Tableau 2 ● Les dispositifs d’allégements généraux de sécurité sociale et hors sécurité sociale
 
 <!-- tableau id=p065-t397 pages=65 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | ALLEGEMENTS GENERAUX dont régimes de base Réduction générale unique de cotisations patronales sur les bas salaires (secteur privé + salariés agricoles) dont cotisations des régimes de base dont cotisations hors régime de base (FNAL, assurance chômage et retraite complémentaire) | 2023 77 273 64 567 39 548 26 841 12 706 9 391 26 048 756 1 244 286 | 2024 % 77 599 0,4 64 928 0,6 39 352 -0,5 26 681 -0,6 12 671 -0,3 9 591 2,1 26 437 1,5 832 10,0 1 145 -8,0 243 -15,0 | 2025 (p) % 74 540 -3,9 62 184 -4,2 38 373 -2,5 26 018 -2,5 12 355 -2,5 9 286 -3,2 24 725 -6,5 808 -2,8 1 092 -4,6 254 4,6 | 2025 proforma 74 540 62 184 72 384 60 029 12 355 | 2026 (p)* % 74 131 -0,5 61 787 -0,6 72 271 -0,2 59 927 -0,2 12 344 -0,1 |
 | --- | --- | --- | --- | --- | --- |
@@ -2660,7 +2573,7 @@ Champ : ensemble des attributaires (régimes de base, Agirc-Arrco, Unédic, Irca
 Encadré 1 ● Convention retenue pour la répartition de la régression dégressive unique en 2026 La suppression au 1er janvier 2026 des dispositifs de taux réduits de cotisations patronales d'assurance maladie et famille au profit d’une réduction générale dégressive unique, en application de la LFSS pour 2025, aura spontanément un impact massif sur la ventilation des cotisations par branche au bénéfice des branches maladie et famille et au détriment des autres branches (cf. tableau 3). Afin d’assurer la neutralité de cette réforme sur le solde des branches, des mesures correctives de réaffectation de recettes fiscales entre branches sont proposées par le PLFSS pour 2026. Aussi, afin de ne pas afficher dans le présent rapport le tendanciel des soldes artificiellement affectés par cette réforme, la répartition entre branches de la RGD unique retenue pour 2026 est supposée conventionnellement identique à celle des allègements généraux prévue pour 2025. Les évolutions des cotisations par branche présentées dans ce rapport sont donc artificiellement présentées comme inchangées par cette réforme. Le tableau ci-dessous présente cette répartition conventionnelle (colonne “RGDU CCSS octobre”), ainsi que la répartition réellement attendue de la RGDU (colonne “RGDU PLFSS”), dont les effets sur le solde des branches sont neutralisés par les mesures de réaffectation de recettes fiscales du PLFSS.
 
 <!-- tableau id=p065-t705 pages=65 -->
-Tableau 3 ● Effets sur les cotisations et la CSA du passage à la RGDU (secteur privé et salariés agricoles)
+- **Titre** : Tableau 3 ● Effets sur les cotisations et la CSA du passage à la RGDU (secteur privé et salariés agricoles)
 
 | Imputation par branche | RGDU CCSS octobre | RGDU PLFSS | Impact sur les cotisations |
 | --- | --- | --- | --- |
@@ -2669,7 +2582,6 @@ Tableau 3 ● Effets sur les cotisations et la CSA du passage à la RGDU (secteu
 
 <!-- p. 66 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 64 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Les exonérations ciblées devraient également décroître en 2025 sous l'effet des mesures adoptées en LFSS 2025, avant de légèrement repartir à la hausse en 2026
 
@@ -2697,12 +2609,11 @@ En 2026, le coût de exonérations en faveur de zones géographiques particuliè
 
 <!-- p. 67 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 65 -->
 
 ###### Tableau 4 ● Principales mesures d’exonérations ciblées entre 2023 et 2026
 
 <!-- tableau id=p067-t079 pages=67 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,7 +2667,7 @@ En millions d’euros
 | MESURES NON COMPENSEES | 2 684 | 2 791 | 4,0 | 2 800 | 0,3 | 2 839 | 1,4 |
 | TOTAL DES EXONERATIONS CIBLEES | 9 497 | 9 757 | 2,7 | 9 637 | -1,2 | 9 719 | 0,8 |
 
-Source : DSS/SDEPF/6A-6C sur données fournies par l’URSSAF caisse nationale et les régimes de sécurité sociale
+- **Source** : DSS/SDEPF/6A-6C sur données fournies par l’URSSAF caisse nationale et les régimes de sécurité sociale
 <!-- /tableau -->
 
 ### 1.6 • Les dispositifs d’ exonération en faveur de l’ emploi
@@ -2806,7 +2717,6 @@ Source : DSS/SD6/6A sur données fournies par l’Urssaf Caisse nationale et les
 # 2. LES DEPENSES
 
 <!-- p. 70 -->
-<!-- pied-page: 68 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 2.1 Vue d'ensemble des dépenses
 
@@ -2828,14 +2738,11 @@ En 2025, les prestations légales augmenteraient de 3,7%, en net ralentissement 
 
 <!-- p. 71 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 69 -->
 
 Encadré ● Précisions méthodologiques et présentation de la partie dépenses du rapport Les charges et produits sont présentés en termes nets. Ils sont obtenus à partir des charges et des produits comptabilisés par les caisses après neutralisation symétrique de certaines écritures (pour plus de précisions sur ces retraitements se référer à la fiche 5.4). Ces neutralisations, sans impact sur les soldes, visent à approcher une évolution économique des charges et des produits. Les charges et produits sont en outre consolidés des transferts entre régimes (AVPF, prise en charge des cotisations des PAM et des gardes d’enfants dans le cadre de la PAJE, et des transferts entre le FSV et la CNAV – cf. fiche 5.7 du présent rapport). Par ailleurs, la décomposition des charges présentées dans cette fiche s’avère différente de la présentation des transferts faite dans la fiche 5.7. Les prises en charge de cotisations et de CSG par la CNAF au titre du complément mode de garde versées au régime général et à d’autres organismes de sécurité sociale figurent ici comme prestations de la CNAF et non en tant que transferts. Ainsi, les dépenses de la branche maladie, de la branche AT-MP et de la nouvelle branche autonomie sont décrites dans plusieurs fiches. La fiche 2.2 apporte une analyse de l’évolution économique des dépenses de l’ensemble des régimes intégrés au champ de l’ONDAM. La fiche 2.3 présente les principaux déterminants de l’évolution des dépenses de soins de ville et la fiche 2.4 porte sur les dépenses n’entrant pas dans le champ de l’ONDAM. Certaines fiches de la partie « éclairages » apportent une analyse complémentaire et spécifique des dépenses. Ainsi, cette édition comporte des éclairages portant sur les dépenses de la complémentaire santé solidaire (fiche 3.1), l’évolution des dépenses remboursées des dispositifs médicaux (fiche 3.2), les pensions de retraite de base et les pensions de retraite complémentaire (fiche 3.3) et la prévention de la perte d’autonomie chez les personnes âgées (fiche 3.4). Les dépenses de la branche vieillesse sont abordées dans la fiche 2.5 qui présente les prestations de retraite de l’ensemble des régimes de base et les déterminants de leur évolution. Les dépenses de la branche famille sont plus spécifiquement étudiées dans la fiche 2.6 qui présente leur évolution que ce soit pour les prestations familiales d’entretien ou les aides à la garde d’enfants. L’effet des revalorisations présenté rapporte la revalorisation en moyenne annuelle (y compris la revalorisation anticipée de 4% au 1er juillet 2022) à la masse de prestations légales N-1. Les prestations maladie n’étant pour la plupart pas indexées sur l’inflation pour la plupart, l’effet « prix » présenté sur l’ensemble du champ des prestations légales est mécaniquement inférieur au coefficient de revalorisation des prestations en espèces. De même, l’effet des mesures est calculé en rapportant l’impact financier des mesures à la masse totale de prestations N-1. S’agissant du champ de l’ONDAM, sont considérées comme mesures les économies chiffrées ex-ante. Conventionnellement, le reste des mesures portant sur la dépense (vie conventionnelle, adaptation des moyens, etc.) est comptabilisé dans l’évolution spontanée, à l’exception notable, du fait de leur ampleur et leur caractère non récurrent, des mesures du « Ségur de la santé » à partir de 2020 et de la revalorisation du point d’indice de la fonction publique de 3,5% au 1er juillet 2022, puis de 1,5% au 1er juillet 2023. Enfin, aucun effet de périmètre ne vient affecter la croissance des dépenses sur la période 2023-2026.
 
-###### Graphique 1 ● Décomposition de la croissance des prestations légales par effet (en points)
-
 <!-- tableau id=p071-t435 pages=71 -->
-Graphique 1 ● Décomposition de la croissance des prestations légales par effet (en points)
+- **Titre** : Graphique 1 ● Décomposition de la croissance des prestations légales par effet (en points)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2851,7 +2758,6 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 72 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 70 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Les branches vieillesse et maladie contribueraient de manière équivalente à la hausse des dépenses en 2025
 
@@ -2879,14 +2785,13 @@ Les prestations familiales progresseraient de 1,2%, sous l’effet de la revalor
 
 <!-- p. 73 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 71 -->
 
 ###### Graphique 2 ● Répartition des dépenses en 2024
 
 ###### Tableau 2 ● Répartition des dépenses par branche
 
 <!-- tableau id=p073-t095 pages=73 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |
 | --- | --- |
@@ -2895,7 +2800,7 @@ En millions d’euros
 | ›› Consolidation des transferts entre régimes de base et le FSV | -36 216 -38 190 -39 890 -19 066 -52,2 5,5 4,5 |
 | › Dépenses consolidées du régime de base et du FSV | 610 821 643 094 666 108 687 361 5,3 3,6 3,2 |
 
-Source : DSS/SD EPF/6A.
+- **Source** : DSS/SD EPF/6A.
 <!-- /tableau -->
 
 ###### Graphique 3 ● Contribution à la croissance des dépenses par poste (en points)
@@ -2946,7 +2851,7 @@ Source : DSS/SD EPF/6A.
 Note de lecture : les prestations légales de la branche maladie ont contribué pour 1,4 point à la progression des dépenses des régimes de base et du FSV en 2024. Par ailleurs, les « autres charges » comprennent les prestations AT-MP, les transferts à la charge des régimes de base et du FSV, les prestations extralégales, les charges de gestion courante et les autres charges. Tableau 3 ● Répartition des prestations légales nettes par branche
 
 <!-- tableau id=p073-t496 pages=73 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2971,7 +2876,6 @@ Source: DSS/SD EPF/6A.
 Note : le total de dépenses de prestations légales présenté dans ce tableau diffère de celui présenté dans le tableau 1 en raison de neutralisations différentes ; le tableau 1 porte sur l’ensemble ROBSS+FSV sans distinction de branches, des neutralisations interbranches sont réalisées (notamment les dépenses de CMG sont réduites des recettes perçues par les différentes branches) ; à l’inverse, ce tableau présente les différents risques, seules les neutralisations intra-branches sont réalisées.
 
 <!-- p. 74 -->
-<!-- pied-page: 72 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 2.2 L’ONDAM en 2024, 2025 et 2026
 
@@ -2999,9 +2903,9 @@ La loi de financement de la sécurité sociale pour 2024 avait fixé à 254,9 Md
 | Constat 2024 (en Md€), actualisé septembre 2024 | ONDAM 2024 en LFSS 2024 | ONDAM 2024 en LFSS 2025 | Constat 2024 octobre 2025 | dont révision par rapport au constat de mars 2025 | Taux d'évolution | Ecarts à l'objectif en LFSS 2024 | Ecarts à l'objectif en LFSS 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ONDAM TOTAL Soins de ville Etablissements de santé Etablissements et services médico-sociaux Dépenses relatives aux établisements et services pour personnes âgées Dépenses relatives aux établisements et services pour personnes handicapées Dépenses relatives au Fonds d'intervention régional et Soutien national à l'investissement Autres prises en charges | 254,9 108,4 105,3 31,5 16,3 15,2 6,5 3,3 | 256,9 110,1 105,6 31,3 16,1 15,2 6,7 3,2 | 256,4 109,9 105,4 31,2 16,1 15,1 6,6 3,2 | -0,06 -0,04 -0,03 0,00 0,00 0,00 0,00 0,00 | 3,3% 4,0% 2,6% 3,8% 3,8% 3,8% 4,3% -6,8% | 1,5 1,5 0,2 -0,2 -0,1 -0,1 0,1 -0,1 | -0,6 -0,2 -0,2 -0,1 0,0 -0,1 -0,1 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6B
+- **Source** : DSS/SDEPF/6B
+<!-- /tableau -->
 
 clôture des comptes qui se déroule chaque année en mars de l’année N+1.
 
@@ -3009,7 +2913,6 @@ clôture des comptes qui se déroule chaque année en mars de l’année N+1.
 
 <!-- p. 75 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 73 -->
 
 Par rapport à l’objectif initial en LFSS pour 2024, le dépassement est de 1,5 Md€ et s’explique par :
 
@@ -3023,10 +2926,8 @@ Par rapport à l’objectif initial en LFSS pour 2024, le dépassement est de 1,
 
 Toutefois, la rectification de l’ONDAM 2024 en LFSS pour 2025 avait rehaussé l’objectif de 2,0 Md€ (+1,2 Md€ lors du dépôt du projet de loi de financement en octobre 2024, et +0,8 Md€ lors de l’examen du texte au Sénat en novembre 2024). Ainsi, l’ONDAM 2024 présente une sous-consommation de 0,6 Md€ par rapport à l’objectif rectifié, dont 0,1 Md€ s’explique par des dépenses en lien avec la crise sanitaire (cf. Tableau 2). Hors dépenses liées à la crise sanitaire, la sous-consommation est évaluée à 0,5 Md€ par rapport à l’objectif rectifié en LFSS pour 2025.
 
-###### Tableau 2 ● Décomposition du dépassement de l'ONDAM 2024 par rapport à l'objectif rectifié
-
 <!-- tableau id=p075-t365 pages=75 -->
-Tableau 2 ● Décomposition du dépassement de l'ONDAM 2024 par rapport à l'objectif rectifié
+- **Titre** : Tableau 2 ● Décomposition du dépassement de l'ONDAM 2024 par rapport à l'objectif rectifié
 
 | Constat 2024 (en Md€), actualisé septembre 2024 | ONDAM 2024 en LFSS 2025 | Constat 2024 octobre 2025 | Ecarts à l'objectif en LFSS 2025 | dont écart non lié à la crise sanitaire | dont écart lié à la crise sanitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -3056,7 +2957,6 @@ Les mesures exceptionnelles en lien avec la crise sanitaire ont atteint 0,4 Md�
 
 <!-- p. 76 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 74 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Des dépenses au titre du Ségur de la Santé atteignant 13,0 Md€
 
@@ -3088,7 +2988,6 @@ Les dépenses relatives aux autres prises en charge, qui regroupent les soins de
 
 <!-- p. 77 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 75 -->
 
 ###### Graphique 1 ● Taux d’évolution de l’ONDAM entre 2019 et 2024
 
@@ -3114,7 +3013,6 @@ La construction 2025 intégrait par ailleurs un quantum de 0,5 Md€ de dépense
 
 <!-- p. 78 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 76 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 2024 et 2025. Du fait de cette construction, les taux d’évolution de l’ONDAM 2025 y compris Covid ou hors Covid sont identiques.
 
@@ -3132,7 +3030,6 @@ Encadré 1 : Avis du comité d’alerte de juin 2025 – Impact sur l’ONDAM 20
 
 <!-- p. 79 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 77 -->
 
 ### L’ONDAM 2025 serait en ligne avec l’objectif voté en LFSS pour 2025
 
@@ -3144,18 +3041,16 @@ La stricte mise en œuvre des mesures annoncées par le Gouvernement à la suite
 
 - 0,1 Md€ de mesures de périmètre intervenues postérieurement à la LFSS pour 2025 sur le champ médico-social (transferts de crédits de l’OGD vers le budget de la CNSA hors ONDAM).
 
-###### Tableau 3 ● Synthèse de la prévision de l’ONDAM 2025
-
 <!-- tableau id=p079-t339 pages=79 -->
-Tableau 3 ● Synthèse de la prévision de l’ONDAM 2025
+- **Titre** : Tableau 3 ● Synthèse de la prévision de l’ONDAM 2025
 
 | Montant en Md€ | Objectifs 2025 en LFSS pour 2025 | Objectifs 2025 en LFSS pour 2026 | Ecart à la LFSS pour 2025 | dont mesures en lien avec le Comité d'alerte | dont opérations de périmètre | dont dépassement | évolution par rapport à la base actualisée |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ONDAM TOTAL Soins de ville Etablissements de santé Etablissements et services médico-sociaux Dépenses relatives aux établisements et services pour personnes âgées Dépenses relatives aux établisements et services pour personnes handicapées Dépenses relatives au Fonds d'intervention régional et Soutien national à l'investissement Autres prises en charges | 265,9 113,2 109,6 33,4 17,6 15,7 6,3 3,4 | 265,9 113,9 109,5 33,0 17,4 15,6 6,1 3,3 | 0,0 | -0,8 | -0,1 | 0,9 | 3,6% |
 |  |  |  | 0,7 -0,2 -0,4 -0,2 -0,2 -0,2 -0,1 | 0,0 -0,3 -0,2 -0,1 -0,1 -0,1 -0,1 | 0,0 0,0 -0,1 -0,1 0,0 0,0 0,0 | 0,8 0,1 0,0 0,0 0,0 0,0 0,0 | 3,7% 3,8% 4,5% 6,3% 2,6% -5,3% 3,7% |
-<!-- /tableau -->
 
-Source : DSS/6B
+- **Source** : DSS/6B
+<!-- /tableau -->
 
 ### 2.2 • L’ ONDAM en 2024, 2025 et 2026
 
@@ -3167,7 +3062,6 @@ d’évolution en construction. En effet, le taux d’évolution en construction
 
 <!-- p. 80 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 78 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Graphique 2 ● Evolution dans le champ de l’ONDAM depuis 2004
 
@@ -3191,7 +3085,6 @@ Un effet volume hors PdS super nets (+0,7 Md€) : d’après les dernières pr�
 
 <!-- p. 81 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 79 -->
 
 - Les honoraires médicaux et dentaires regroupant les médecins, les sage-femmes et les chirurgiens-dentistes seraient globalement cohérents avec les objectifs initiaux en termes d’évolution en volume (+ 0,01 Md€). Cette quasi-identité avec la prévision recouvre toutefois des dynamiques opposées entre les chirurgiens-dentistes et les médecins spécialistes d’une part (respectivement + 0,05 Md€ et + 0,05 Md€) et les généralistes et sage-femmes d’autre part (respectivement – 0,06 Md€ et – 0,02 Md€) ;
 
@@ -3219,7 +3112,6 @@ Concernant l’analyse des PdS super nets, il convient de rappeler que ce poste 
 
 <!-- p. 82 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 80 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Graphique 3 ● Décomposition du dépassement des soins de ville hors PDS nets
 
@@ -3245,7 +3137,6 @@ Les dépenses de dispositifs médicaux de ville nets des remises seraient presqu
 
 <!-- p. 83 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 81 -->
 
 ###### Des dépenses relatives aux établissements de santé inférieures de 0,2 Md€ à la LFSS pour 2025
 
@@ -3285,7 +3176,6 @@ la période étudiée. Il convient ainsi de neutraliser les effets liés aux cha
 
 <!-- p. 84 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 82 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 « personnes âgées » et 0,12 Md€ sur le champ « personnes handicapées (cf. encadré 1) et par deux mesures de périmètre, vers le budget hors-Ondam de la CNSA, intervenue après le vote de la LFSS visant à abonder l’enveloppe spécifique du fonds de financement des ESMS au titre du remboursement des départements expérimentateurs de la fusion des sections et du financement du concours dit « Ségur pour tous » pour 0,1 Md€. Ainsi les dépenses relatives aux établissements et services médico-sociaux pour personnes âgées s’élèveraient à 17,4 Md€ et celles relatives aux établissements et services médico-sociaux pour personnes handicapées à 15,6 Md€.
 
@@ -3305,7 +3195,6 @@ En ce qui concerne le 6ème sous-objectif, les dépenses seraient en sous-consom
 
 <!-- p. 85 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 83 -->
 
 ### Une hausse tendancielle de 3,9 % de l’ONDAM en 2026
 
@@ -3330,7 +3219,6 @@ Cette progression tient également compte de deux facteurs minorants :
 ### 2.2 • L’ ONDAM en 2024, 2025 et 2026
 
 <!-- p. 86 -->
-<!-- pied-page: 84 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 2.3 La consommation de soins de ville (SDV)
 
@@ -3338,10 +3226,8 @@ Il est estimé une progression des dépenses de prestations de Soins de Ville (S
 
 La croissance des dépenses de SDV est ainsi plus marquée depuis la crise du Covid-19 qu’entre 2015 et 2019, années qui ont connu une augmentation annuelle moyenne de 3,0%. Cette accélération est principalement portée par le dynamisme des produits de santé, exprimés en termes bruts, et des indemnités journalières. Ces deux postes représentant à eux deux un peu plus de la moitié de la dépense totale des SDV en 2025 (respectivement, 35,6% et 15,6%) et plus de la moitié de la contribution à la croissance des dépenses des SDV (respectivement 1,3 et 0,8 point).
 
-###### Tableau 1 ● Évolution des prestations de soins de ville y compris Covid
-
 <!-- tableau id=p086-t257 pages=86 -->
-Tableau 1 ● Évolution des prestations de soins de ville y compris Covid
+- **Titre** : Tableau 1 ● Évolution des prestations de soins de ville y compris Covid
 
 | RÉGIME GÉNÉRAL (yc anciens affiliés RSI) | 2015 | 2019 | 2024 | Prévision 2025 | Evolution 2025/2024 | TCAM 2019/2015 | TCAM 2024/2019 | Part dans la dépense 2025 | Contribution à la croissance de 2025 (en points de %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3380,7 +3266,6 @@ Encadré 1 ● Champs utilisés pour la fiche consommation Soins de Ville Le pé
 
 <!-- p. 87 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 85 -->
 
 ###### Des dépenses de produits de santé brutes en progression, avec une décélération observée pour les dispositifs médicaux
 
@@ -3406,7 +3291,6 @@ La forte dynamique des IJ s’explique en partie par des facteurs liés à la co
 
 <!-- p. 88 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 86 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 L’étude faite par la CNAM et la DREES en 20241 montre une déformation de la structure de l’âge des bénéficiaires des IJ induite par une augmentation de la population en emploi et à son vieillissement. Pour une part, l’augmentation des arrêts serait donc à relier à la progression de l’emploi et à l’allongement des durées d’activité des seniors. En effet, avec l’âge, le nombre moyen d’arrêts par bénéficiaire baisserait tandis que la durée moyenne d’un arrêt serait croissante (dégradation de l’état de santé/facultés de récupération). La forte augmentation du taux d’activité des seniors résulte en partie des récentes réformes des retraites (relèvement de l’âge de départ à la retraite et de la durée des cotisations pour bénéficier d’une retraite à taux plein).
 
@@ -3430,7 +3314,6 @@ Décembre 2024 2 DARES, SYNTHÈSE - STAT’ n° 37 : Chiffres clés sur les cond
 
 <!-- p. 89 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 87 -->
 
 ###### Les dépenses relatives aux honoraires médicaux sont en progression, tirées par un rythme plus soutenu des dépenses de généralistes et spécialistes
 
@@ -3454,7 +3337,6 @@ dentiers).
 
 <!-- p. 90 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 88 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 proches de leur croissance annuelle moyenne 2019/2025 (respectivement + 1,6% d’évolution contre un TCAM à 1,8% ; + 3,8%, soit une évolution identique au TCAM).
 
@@ -3484,7 +3366,6 @@ Sur les cinq premiers mois de l’année, l’effet prix est de -8,3 %. Il résu
 
 <!-- p. 91 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 89 -->
 
 ###### Les remboursements de transports sanitaires en 2025 sont en progression mais avec une dynamique moins soutenue que celle de l’an passé
 
@@ -3503,7 +3384,6 @@ sanitaires privés et l'assurance maladie signée le 26 décembre 2002 - Légifr
 [^1]: 1 Arrêté du 3 mai 2023 portant approbation de l'avenant n° 11 à la convention nationale organisant les rapports entre les transporteurs
 
 <!-- p. 92 -->
-<!-- pied-page: 90 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 2.4 Les prestations maladie, AT-MP et autonomie hors ONDAM
 
@@ -3537,12 +3417,11 @@ Concernant la branche AT-MP, la montée en charge du compte professionnel de pr�
 
 <!-- p. 93 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 91 -->
 
 ###### Tableau 1 ● Décomposition des prestations nettes hors ONDAM
 
 <!-- tableau id=p093-t076 pages=93 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | 2023 % 2024 % 2025 (p) % 2026 (p) % contrib PRESTATIONS SOCIALES HORS ONDAM 22 820 3,3 23 989 5,1 24 452 1,9 25 202 3,1 3,1 Prestations d'invalidité 8 875 5,1 9 415 6,1 9 821 4,3 10 160 3,4 1,4 Prestations d'incapacité permanente (AT-MP) 5 760 4,3 5 983 3,9 6 022 0,6 6 152 2,2 0,5 Préretraite amiante (ACAATA) 207 -3,0 223 8,1 233 4,4 238 2,2 0,0 IJ maternité et paternité 3 850 -0,7 3 883 0,9 3 912 0,8 4 023 2,8 0,5 Soins des étrangers (conventions internationales) 1 054 4,3 1 087 3,1 1 111 2,2 1 111 0,0 0,0 Actions de prévention (dont fonds addiction, C2P, FPUP et FIPU) 563 -4,3 577 2,6 660 14,3 806 22,2 0,6 Prestations légales décès 174 3,6 172 -0,8 176 2,1 178 1,1 0,0 Prestations extralégales 153 -11,4 161 5,5 167 3,4 158 -5,4 0,0 Allocation d'éducation de l'enfant handicapé (AEEH) 1 481 8,9 1 603 8,2 1 664 3,8 1 724 3,6 0,2 Aide aux aidants (AJPA) 12 ++ 13 8,4 18 ++ 18 1,3 0,0 Etablissements médico-sociaux PH hors OGD 45 9,9 44 -2,0 44 0,3 44 0 0,0 Autres prestations, provisions nettes et pertes sur créances 648 -5,0 827 27,6 625 -24,4 590 -6 -0,1 Source:DSS/SDEPF/6A | contrib 3,1 1,4 0,5 0,0 0,5 |
 | --- | --- |
@@ -3550,10 +3429,8 @@ En millions d’euros
 |  | 0,0 0,0 0,2 0,0 0,0 -0,1 |
 <!-- /tableau -->
 
-###### Tableau 2 ● Les prestations d’invalidité
-
 <!-- tableau id=p093-t288 pages=93 -->
-Tableau 2 ● Les prestations d’invalidité
+- **Titre** : Tableau 2 ● Les prestations d’invalidité
 
 | En millions d’euros | 2023 | 2024 | En millions d’euros › 2025(p) | En millions d’euros › 2026(p) |
 | --- | --- | --- | --- | --- |
@@ -3562,56 +3439,55 @@ Tableau 2 ● Les prestations d’invalidité
 | dont revalorisation | 3,6% | 3,9% | 2,4% | 1,1% |
 | dont effet volume * | 1,3% | 2,1% | 1,8% | 2,3% |
 | dont effet mesures ** | 0,1% |  |  |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 * Cet effet regroupe plusieurs composantes dont le salaire de référence pris en compte pour le calcul de la pension, l'évolution des entrées/sorties du dispositif et le taux d’invalidité. **Effet mesures 2022 porté par la LFSS 2020 qui autorise un cumul plus important des revenus d’activité avec la pension d’invalidité pour les salariés. Tableau 3 ● Les prestations d’incapacité permanente (rentes) servies par la branche AT-MP
 
 ### 2.4 • Les prestations maladie, AT-MP et autonomie hors ONDAM
 
 <!-- tableau id=p093-t436 pages=93 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 2024 2025(p) 2026(p) |
 | --- | --- |
 | MONTANTS NETS | 5 760 5 983 6 022 6 152 |
 | › Progression en valeur dont revalorisation dont effet volume* dont effet mesure LFSS 2025 dont effet exploitants agri | 4,3% 3,9% 0,6% 2,2% 3,6% 3,9% 2,4% 1,1% -0,9% -0,4% -0,7% -0,2% 1,2% 1,5% 0,5% -1,0% |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 * Cet effet regroupe plusieurs composantes dont le salaire moyen, l'évolution des entrées/sorties du dispositif de rentes de victimes AT-MP et le taux de gravité des incapacités permanentes.
 
 ###### Tableau 4 ● Les indemnités journalières pour congés maternité, paternité et pour accueil de l’enfant
 
 <!-- tableau id=p093-t592 pages=93 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | 2023 % | 2024 % | 2025(p) % | 2026(p) % |
 | TOTAL INDEMNITES JOURNALIERES | 3 850 -0,7 | 3 883 0,9 | 3 912 0,8 | 4 023 2,8 |
 | › IJ maternité IJ paternité et d'accueil de l'enfant | 3 247 -1,4 603 3,5 | 3 261 0,4 622 3,3 | 3 292 1,0 620 -0,3 | 3 385 2,8 639 3,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 5 ● L’allocation d’éducation de l’enfant handicapé
 
 <!-- tableau id=p093-t697 pages=93 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 2024 2025(p) 2026(p) |
 | --- | --- |
 | MONTANTS NETS Progression en valeur dont revalorisation dont effet volume | 1 481 1 603 1 664 1 724 8,9% 8,2% 3,8% 3,6% 3,6% 3,9% 2,4% 1,1% 5,0% 4,2% 1,3% 2,5% |
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 92 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 En 2025, les dépenses de prévention augmenteraient fortement (+14,3%) en raison de la poursuite de la montée en charge, dans la branche AT-MP, du fonds d’investissement pour la prévention de l’usure (FIPU), atteignant qui atteindrait 125 M€ après 86 M€ en 2024, et des dépenses  du Fonds national de prévention AT (FNPAT), qui progresseraient aussi fortement (+23%) atteignant 192 M€ après 156 M€ en 2024.
 
@@ -3645,14 +3521,13 @@ La contribution au FIVA augmenterait de nouveau pour s’élever à 472 M€.
 
 <!-- p. 95 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 93 -->
 
 Encadré 1 ● Le fonds de cessation anticipée d'activité des travailleurs de l'amiante (FCAATA) Les LFSS pour 1999, 2000 et 2001 ont mis en place un dispositif de cessation anticipée d’activité ouvert à partir de 50 ans aux salariés du régime général atteints de maladies professionnelles liées à l’amiante ou ayant travaillé dans des établissements de fabrication de matériaux contenant de l'amiante, du flocage et de calorifugeage à l'amiante ou de construction et de réparation navales. Le champ des salariés éligibles a été étendu en 2000 aux dockers professionnels et en 2002 aux personnels portuaires de manutention. Depuis 2003, il est également ouvert aux salariés agricoles atteints de maladies professionnelles liées à l’amiante. Depuis 2022 et 2023, de nouveaux ports et de nouvelles pathologies sont concernés par le dispositif. Les allocations de cessation anticipée d'activité sont financées par le fonds de cessation anticipée d'activité des travailleurs de l’amiante (FCAATA). Le fonds prend également en charge les cotisations au régime de l'assurance volontaire vieillesse ainsi que les cotisations aux régimes de retraite complémentaire dues par les bénéficiaires des allocations versées par le fonds. La loi portant réforme des retraites de 2010 a maintenu pour les allocataires l’âge minimal de départ à 60 ans et l’âge de départ au taux plein à 65 ans. Pour compenser ces départs dérogatoires, un nouveau transfert en faveur de la CNAV a été mis à la charge du fonds à compter de 2011. Depuis 2019, le fonds est exclusivement financé par une contribution de la branche AT-MP du régime général fixée chaque année par la LFSS, ainsi que par une contribution de la branche AT-MP du régime des salariés agricoles. À la suite d’observations de la Cour des comptes dans le cadre de sa mission de certification des comptes du régime général, le FCAATA, fonds sans personnalité morale, est consolidé depuis 2012 dans les comptes de la branche AT-MP. En raison des opérations de combinaison des comptes, la dotation de la branche AT-MP au FCAATA n’apparaît pas dans son compte de résultat. Les dépenses réelles du fonds sont directement retracées dans les comptes de la branche AT-MP.
 
 ###### Tableau 6 ● Les charges liées aux fonds amiante dans les comptes de la CNAM AT-MP
 
 <!-- tableau id=p095-t336 pages=95 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | CHARGES › Au titre du FCAATA | 2023 % 584 -1,5 › 364 -2,4 206 -2,9 42 -1,2 53 12,5 58 -11,8 0 -89,6 4 -1,6 220 0,0 | 2024 % 738 26,4 › 385 5,8 223 8,4 45 6,9 53 -1,3 59 2,1 0 11,4 5 6,6 353 60,5 | 2025(p) % 858 16,2 › 393 2,0 233 4,4 47 4,4 55 4,4 53 -11,3 0 0,0 5 4,3 465 31,7 | 2026(p) % 864 0,7 › 391 -0,3 238 2,2 48 2,2 56 2,2 44 -16,6 0 5 2,1 472 1,5 | ONDAM |
 | --- | --- | --- | --- | --- | --- |
@@ -3669,7 +3544,6 @@ Source : DSS/SDEPF/6A.
 Encadré 2 ● Le fonds d'indemnisation des victimes de l'amiante (FIVA) Le fonds d’indemnisation des victimes de l’amiante (FIVA) a été mis en place par la LFSS 2001 et le décret d'application du 23 octobre 2001 pour prendre en charge l'indemnisation (en réparation intégrale de leurs préjudices) des personnes atteintes de maladies liées à l’amiante, contractées ou non dans un cadre professionnel. Le fonds prend en charge les maladies d'origine professionnelle occasionnées par l'amiante reconnues par la sécurité sociale, les maladies spécifiques figurant dans l'arrêté du 5 mai 2002 (pour lesquelles le constat vaut justification de l'exposition à l'amiante) et enfin toute maladie pour laquelle le lien avec une exposition à l'amiante est reconnu par le FIVA après analyse par la commission d'examen des circonstances de l'exposition à l'amiante. Les personnes atteintes de maladies professionnelles ou de maladies spécifiques peuvent demander à recevoir des acomptes avant la fixation de l’indemnisation. Le fonds est un établissement public qui a commencé ses activités à partir du 1er juillet 2002. Il instruit les dossiers et verse les indemnisations selon un barème en deux parties : l’indemnisation des préjudices patrimoniaux (préjudice économique) et l’indemnisation des préjudices extrapatrimoniaux. Par décision du conseil d’administration du FIVA, la part extrapatrimoniale du barème du FIVA a été revalorisée de 8,7% pour les dossiers parvenant au FIVA après le 1er juin 2008. Le FIVA étant doté de la personnalité morale, ses comptes ne sont pas intégrés à ceux de la CNAM, qui finance le fonds par un transfert de dotation voté en LFSS. Ses prestations ne figurent donc pas dans le tableau 1.
 
 <!-- p. 96 -->
-<!-- pied-page: 94 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 2.5 Les prestations de retraite
 
@@ -3701,12 +3575,11 @@ Enfin, pour les régimes alignés, la liquidation unique pour les polypensionné
 
 <!-- p. 97 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 95 -->
 
 ###### Tableau 1 ● Prestations légales nettes de la branche vieillesse des régimes de base
 
 <!-- tableau id=p097-t083 pages=97 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | Régimes de base Dont droits propres Dont droits dérivés Autres prestations nettes Source : DSS/SDEPF/6A – Régimes de retraite | 2023 2024 % 269 686 287 982 6,8 244 421 261 500 7,0 25 067 26 278 4,8 199 204 2,5 | 2025 (p) % Structure 297 841 3,4 270 883 3,6 91% 26 750 1,8 9% 209 2,3 0% | Structure | 2026 (p) % 304 357 2,2 277 101 2,3 27 044 1,1 211 1,2 |
 | --- | --- | --- | --- | --- |
@@ -3782,19 +3655,19 @@ Source : DSS/SDEPF/6A – Régimes de retraite
 Note de lecture : en 2024, la pension moyenne a contribué pour 0,8 point sur les 7,0% de l’évolution des droits propres. Tableau 2 ● Contribution des droits propres et des droits dérivés à l’évolution des prestations
 
 <!-- tableau id=p097-t447 pages=97 -->
-En points
+- **Titre** : En points
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
 | Prestations | 4,7 | 6,8 | 3,4 | 2,2 |
 | › Droits propres | 4,4 | 6,3 | 3,3 | 2,1 |
 | › Droits dérivés | 0,3 | 0,4 | 0,2 | 0,1 |
+
+- **Source** : DSS/SDEPF/6A – Régimes de retraite
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A – Régimes de retraite
-
 <!-- tableau id=p097-t558 pages=97 -->
-Note de lecture : la contribution des droits propres à l’évolution des prestations de retraite servies par les régimes de base a été de 4,4 points en 2023 (sur +4,7% d’évolution).
+- **Titre** : Note de lecture : la contribution des droits propres à l’évolution des prestations de retraite servies par les régimes de base a été de 4,4 points en 2023 (sur +4,7% d’évolution).
 
 | Tableau 3 ● Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues | - Tableau 3<br>- Les retraites anticipées pour carrières longues |
 | --- | --- | --- | --- | --- |
@@ -3811,7 +3684,6 @@ Source : DSS/SDEPF/6A - régimes de retraite
 
 <!-- p. 98 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 96 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### La pension moyenne ralentirait en 2025 sous l’effet du contrecoup de la majoration exceptionnelle du minimum contributif de 2024
 
@@ -3835,7 +3707,6 @@ Au seul régime général, le ralentissement des dépenses de RACL connaîtrait 
 
 <!-- p. 99 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 97 -->
 
 Encadré 1 ● La revalorisation des pensions de retraite La date de revalorisation des pensions de retraite des régimes de base a été décalée du 1er janvier au 1er avril en 2009, puis au 1er octobre en 2014. L’article 41 de la LFSS pour 2018 a décalé la revalorisation des pensions de 3 mois qui a été appliquée au 1er janvier 2019 et non pas au 1er octobre 2018. Pour l’ASPA, la revalorisation a été anticipée du 1er avril au 1er janvier.
 
@@ -3848,7 +3719,7 @@ En 2023, la revalorisation de janvier s’est élevée à 0,8%, mais, en intégr
 En 2024, les pensions ont été revalorisées de 5,3% au 1er janvier, soit l’évolution de la valeur moyenne de l’indice des prix à la consommation hors tabac publiée par l’INSEE calculée sur la période de novembre 2022 à octobre 2023.
 
 <!-- tableau id=p099-t298 pages=99 -->
-Pour 2025 et toujours selon les mêmes règles, la revalorisation des pensions s’est élevée à 2,2% en moyenne annuelle et atteindrait 1,0% en 2026 avant mesures nouvelles du PLFSS.
+- **Titre** : Pour 2025 et toujours selon les mêmes règles, la revalorisation des pensions s’est élevée à 2,2% en moyenne annuelle et atteindrait 1,0% en 2026 avant mesures nouvelles du PLFSS.
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3861,7 +3732,7 @@ Pour 2025 et toujours selon les mêmes règles, la revalorisation des pensions s
 ###### Tableau 4 ● Contribution des régimes à l’évolution, hors revalorisation, de l’ensemble des prestations
 
 <!-- tableau id=p099-t406 pages=99 -->
-En points
+- **Titre** : En points
 
 | Ensemble des régimes de base (hors revalorisation) | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -3871,14 +3742,14 @@ En points
 | Fonction publique territoriale et hospitalière | 0,3 | 0,2 | 0,2 | 0,3 |
 | MSA exploitants | -0,1 | -0,1 | -0,1 | -0,1 |
 | Autres régimes de base | 0,0 | 0,0 | 0,0 | -0,1 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - Régimes de retraite
+- **Source** : DSS/SDEPF/6A - Régimes de retraite
+<!-- /tableau -->
 
 ###### Tableau 5 ● Prestations légales brutes des régimes de base
 
 <!-- tableau id=p099-t518 pages=99 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3902,7 +3773,6 @@ Source : DSS/SDEPF/6A -Régimes de retraite
 
 <!-- p. 100 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 98 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Une forte disparité d’évolution des prestations selon les régimes
 
@@ -3937,7 +3807,6 @@ de la CCSS de juin 2025 2 Pour l’essentiel des régimes spéciaux, ce recul co
 
 <!-- p. 101 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 99 -->
 
 Encadré 3 ● Principales mesures de la réforme des retraites de 2023 La loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 prévoit, à compter du 1er septembre 2023, les mesures suivantes : Un allongement de 62 à 64 ans de l'âge légal de départ à la retraite. À compter du 1er septembre 2023, cet âge est progressivement relevé, à raison de trois mois par génération, pour les assurés nés à partir du 1er septembre 1961. L'âge d'ouverture à la retraite sera porté à 63 ans et 3 mois en 2027 (génération 1965) et atteindra 64 ans en 2030 (générations 1968 et suivantes). Une durée d’assurance requise pour bénéficier d'une retraite à taux plein portée à 43 ans d’ici 2027, dès la génération 1965. L'application de loi retraites de 2014 dite « Touraine », qui prévoyait un allongement de la durée de cotisation jusqu’à 43 ans, est ainsi accélérée. L'âge d’annulation de la décote reste fixé à 67 ans. Le dispositif de retraite anticipée pour carrière longue (RACL) est adapté. Les assurés ayant commencé à travailler avant 16 ans et ayant cotisé la durée d’assurance requise pourront partir en retraite à compter de 58 ans ; avant 18 ans à partir de 60 ans ; avant 20 ans à partir de 62 ans ; et avant 21 ans à partir de 63 ans. Pour ces quatre bornes d’âge, il n’existe plus de durée cotisée supplémentaire exigée au-delà de la durée d’assurance requise de droit commun.
 
@@ -3962,14 +3831,13 @@ Relèvement progressif de l'âge de départ en retraite à compter du 1er septem
 | ›› 1978 | 62 ans 64 ans |  | 57 ans 59 ans |  | 52 ans | 54 ans | 172 trimestres 172 trimestres |  |
 | ›› 1979 | 62 ans 64 ans |  | 57 ans 59 ans |  | 52 ans 54 ans |  | 172 trimestres 172 trimestres |  |
 | › 1980 | 62 ans 64 ans |  | 57 ans 59 ans |  | 52 ans 54 ans |  | 172 trimestres 172 trimestres |  |
-<!-- /tableau -->
 
-Note de lecture : à la suite de la réforme, un assuré né en 1964 verra son âge l’égal de départ à la retraite passer de 62 ans à 63 ans et devra valider 171 trimestres pour une retraite à taux plein contre 169 auparavant. Les catégories « actifs » (aide soignants) et « super actifs » (personnel de surveillance pénitentiaire notamment), font référence à des emplois publics qui présentent un risque particulier ou des fatigues exceptionnelles conduisant à une usure prématurée justifiant un départ anticipé à la retraite. L’âge de départ au taux plein au titre de l’invalidité et de l’inaptitude est maintenu à 62 ans. L’invalidité et l’inaptitude deviennent ainsi une modalité de départ anticipé. Les victimes d'un accident du travail ou d'une maladie professionnelle pourront partir en retraite pour incapacité permanente à 62 ans. Les travailleurs handicapés pourront toujours partir à compter de 55 ans. La loi a par ailleurs prévu de revaloriser le barème du minimum contributif (MICO) de 100 €, afin d’assurer un niveau de pension à 85 % du SMIC net pour un salarié du secteur privé ayant une carrière complète cotisée à temps plein au SMIC. Par ailleurs, le minimum contributif majoré sera indexé sur le SMIC. Ce relèvement du barème concerne tant les retraités actuels que les nouveaux retraités. Par ailleurs, la réforme comprend un relèvement de même ampleur du barème de la pension majorée de référence (PMR) en faveur des non-salariés agricoles. Les décrets n°2025-680 et n°2025-681 du 15 juillet 2025 valident la possibilité d’accéder à la retraite progressive dès 60 ans pour les salariés du secteur privé et les agents de la fonction publique (fonctionnaires et contractuels) à compter du 1er septembre 2025. Avant ces décrets, il était possible partir en progressive entre 60 et 62 ans selon l’année de naissance (61 ans et 6 mois pour un assuré né en 1966 et 62 ans pour un assuré êtes né à partir de 1968).
+- **Lecture** : à la suite de la réforme, un assuré né en 1964 verra son âge l’égal de départ à la retraite passer de 62 ans à 63 ans et devra valider 171 trimestres pour une retraite à taux plein contre 169 auparavant. Les catégories « actifs » (aide soignants) et « super actifs » (personnel de surveillance pénitentiaire notamment), font référence à des emplois publics qui présentent un risque particulier ou des fatigues exceptionnelles conduisant à une usure prématurée justifiant un départ anticipé à la retraite. L’âge de départ au taux plein au titre de l’invalidité et de l’inaptitude est maintenu à 62 ans. L’invalidité et l’inaptitude deviennent ainsi une modalité de départ anticipé. Les victimes d'un accident du travail ou d'une maladie professionnelle pourront partir en retraite pour incapacité permanente à 62 ans. Les travailleurs handicapés pourront toujours partir à compter de 55 ans. La loi a par ailleurs prévu de revaloriser le barème du minimum contributif (MICO) de 100 €, afin d’assurer un niveau de pension à 85 % du SMIC net pour un salarié du secteur privé ayant une carrière complète cotisée à temps plein au SMIC. Par ailleurs, le minimum contributif majoré sera indexé sur le SMIC. Ce relèvement du barème concerne tant les retraités actuels que les nouveaux retraités. Par ailleurs, la réforme comprend un relèvement de même ampleur du barème de la pension majorée de référence (PMR) en faveur des non-salariés agricoles. Les décrets n°2025-680 et n°2025-681 du 15 juillet 2025 valident la possibilité d’accéder à la retraite progressive dès 60 ans pour les salariés du secteur privé et les agents de la fonction publique (fonctionnaires et contractuels) à compter du 1er septembre 2025. Avant ces décrets, il était possible partir en progressive entre 60 et 62 ans selon l’année de naissance (61 ans et 6 mois pour un assuré né en 1966 et 62 ans pour un assuré êtes né à partir de 1968).
+<!-- /tableau -->
 
 ### 2.5 • Les prestations de retraite
 
 <!-- p. 102 -->
-<!-- pied-page: 100 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 2.6 Les prestations familiales
 
@@ -3995,12 +3863,11 @@ En 2026, si l’augmentation globale attendue des prestations (+1,2%) semble cor
 
 <!-- p. 103 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 101 -->
 
 ###### Tableau 1 ● Dépenses de prestations financées par la CNAF
 
 <!-- tableau id=p103-t083 pages=103 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | Source : DSS/SDEPF/6A – CNAF. Champ : tous régimes, France entière, hors Mayotte. 2023 2024 % Prestations d'entretien en faveur de la famille 20 959 21 759 3,8 Allocations familiales 13 370 13 766 3,0 Complément familial 2 437 2 531 3,9 Allocation de soutien familial 3 045 3 265 7,2 Allocation de rentrée scolaire 2 107 2 197 4,3 Prestations d'accueil du jeune enfant (PAJE) 11 368 11 564 1,7 Primes à la naissance ou à l'adoption 514 519 1,0 Allocation de base et prime de naissance 2 994 3 030 1,2 Allocations versées pendant le congé parental (CLCA, Prepare) 745 715 -4,0 Complément mode de garde 7 115 7 300 2,6 Assistante maternelle 5 867 5 937 1,2 dont cotisations prises en charge 3 431 3 489 1,7 dont rémunérations prises en charge 2 436 2 449 0,5 Employé à domicile 310 318 2,7 dont cotisations prises en charge 169 173 2,5 dont rémunérations prises en charge 140 145 3,0 Structures (micro-cèches) 939 1 044 11,3 Autres prestations 400 467 16,9 Allocation journalière de présence parentale 210 261 24,3 Frais de tutelle des mineurs 65 66 1,7 Autres prestations 125 140 12,4 Total des prestations légales financées par la CNAF 32 727 33 790 3,2 Majorations pour enfants à charge 5 441 5 768 6,0 Prestations extralégales 6 526 7 075 8,4 Congé paternité 673 676 0,4 Prise en charge des IJ maternité post natales, adoption et accueil de l'enfant 2 076 2 037 -1,9 TOTAL PRESTATIONS* FINANCEES PAR LA CNAF 47 443 49 345 4,0 | Structure 2024 | 2025 (p) % 22 165 1,9 13 915 1,1 2 595 2,6 3 436 5,3 2 219 1,0 11 748 1,6 517 -0,4 2 951 -2,6 679 -5,0 7 601 4,1 5 982 0,7 3 487 -0,1 2 495 1,9 476 49,6 255 47,1 221 52,5 1 143 9,4 | 2026 (p) % 22 200 0,2 13 872 -0,3 2 608 0,5 3 528 2,7 2 193 -1,2 12 107 3,1 522 0,9 2 883 -2,3 656 -3,3 8 046 5,9 6 014 0,5 3 468 -0,5 2 546 2,0 809 70,0 426 66,8 383 73,7 1 223 7,0 |
 | --- | --- | --- | --- |
@@ -4081,7 +3948,6 @@ Champ : tous régimes, France entière hors Mayotte.
 
 <!-- p. 104 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 102 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 D’autre part, l’effet de la tendance démographique sur le volume des prestations, ainsi que la variation du nombre d’allocataires liée au plafonnement de certaines prestations, pèseraient de manière significative sur leur progression, avec des contributions respectives de -0,9 point et -0,3 point (cf. infra).
 
@@ -4107,21 +3973,17 @@ Hors prestations légales, les prestations extralégales connaîtraient une croi
 
 <!-- p. 105 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 103 -->
-
-###### Tableau 2 ● Contribution des différents types de prestations à l’évolution globale de la dépense
 
 <!-- tableau id=p105-t073 pages=105 -->
-Tableau 2 ● Contribution des différents types de prestations à l’évolution globale de la dépense
+- **Titre** : Tableau 2 ● Contribution des différents types de prestations à l’évolution globale de la dépense
 
 | En points › Prestations d'entretien Prestation d'accueil du jeune enfant (PAJE) Autres prestations | 2023 2024 4,4% 2,4% 1,0% 0,6% 0,2% 0,2% | 2025 (p) 1,2% 0,5% 0,0% | En points › 2026 (p) 0,1% 1,0% 0,1% |
 | --- | --- | --- | --- |
 | Evolution des prestations légales | 5,7% 3,2% | 1,8% | 1,2% |
+
+- **Source** : DSS/SDEPF/6A – CNAF.
+- **Champ** : tous régimes, France entière hors Mayotte.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A – CNAF.
-
-Champ : tous régimes, France entière hors Mayotte.
 
 Encadré 1 ● Méthodologie de la décomposition de l’évolution des prestations familiales L’évolution des masses de prestations familiales peut être décomposé en plusieurs effets. Les prestations familiales sont exprimées en proportion de la base mensuelle des allocations familiales (BMAF). L’effet revalorisation automatique, ou effet prix, mesure l’impact de la revalorisation de la BMAF, à l’exception des prises en charge des cotisations du complément de mode de garde, pour lesquelles l’évolution du Smic fournit une meilleure approximation de l’évolution des rémunérations des assistantes maternelles et gardes à domicile. La revalorisation de la BMAF est directement liée à l’indice des prix à la consommation hors tabac, calculé sur une période de 12 mois glissante, de février N-1 à janvier N. Le coefficient de revalorisation reflète ainsi l'évolution de la moyenne de cet indice, comparée à la période de février N-2 à janvier N-1. Cette revalorisation, appliquée chaque année au 1er avril, implique qu’entre janvier et mars, les prestations continuent d’être calculées sur la base du coefficient de revalorisation de l'année précédente. Par conséquent, l'impact moyen annuel de la revalorisation des prestations est déterminé par une moyenne pondérée : d'une part, le coefficient de revalorisation appliqué de janvier à mars, représentant 3/12 du coefficient de l'année N-1, et d'autre part, le coefficient appliqué d'avril à décembre, représentant 9/12 du coefficient de l'année N. Une exception notable concerne l'allocation de rentrée scolaire, versée en une seule fois durant l'été, pour laquelle l'effet de la revalorisation annuelle est directement égal au coefficient appliqué au 1er avril, sans pondération. En 2022, la revalorisation anticipée de 4,0% de la BMAF au 1er juillet a réduit l'ampleur de la revalorisation prévue pour le 1er avril 2023. Les prestations ont été augmentées de 5,6% en 2023 par rapport aux montants en vigueur en avril 2022, soit avant l’application de la revalorisation anticipée de juillet 2022. En 2024, la BMAF a connu une revalorisation de 4,6% au 1er avril, ajustée strictement en fonction de l’inflation hors tabac observée sur les 12 mois précédant janvier 2024. Pour l’année 2025, la BMAF a été revalorisée de 1,7%. Dans un contexte de poursuite de la désinflation, la BMAF serait revalorisée au 1er avril prochain de 0,9% (+1,1% en moyenne annuelle).
 
@@ -4139,7 +4001,6 @@ L’effet mesures nouvelles correspond à l’impact des réformes mises en œuv
 ### 2.6 • Les prestations familiales
 
 <!-- p. 106 -->
-<!-- pied-page: 104 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 2.7 La gestion administrative
 
@@ -4173,7 +4034,6 @@ L’objectif d'un haut niveau de qualité de service (voir tableau n°3) et la r
 
 <!-- p. 107 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 105 -->
 
 ###### Tableau 1 - Évolution 2022-2025 des dépenses de gestion (hors investissement) du régime général
 
@@ -4187,7 +4047,6 @@ Source : DSS/SD4/4A à partir de données CNAM, CNAV, CNAF, CNSA et ACOSS. L’�
 
 <!-- p. 108 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 106 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Les leviers de la performance de gestion
 
@@ -4211,12 +4070,9 @@ Les COG témoignent de l’implication des organismes de sécurité sociale dans
 
 <!-- p. 109 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 107 -->
-
-###### Tableau 3 - Évolution réelle des effectifs des branches du régime général
 
 <!-- tableau id=p109-t087 pages=109 -->
-Tableau 3 - Évolution réelle des effectifs des branches du régime général
+- **Titre** : Tableau 3 - Évolution réelle des effectifs des branches du régime général
 
 | ETP moyen annuel | 2020 | 2021 | 2022 | 2023 | 2024 | Evol. 23-24 | Evol. 20-24 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4226,11 +4082,10 @@ Tableau 3 - Évolution réelle des effectifs des branches du régime général
 | Recouvrement | 15 112 | 15 258 | 15 234 | 15 400 | 15 551 | 1,10% | 2,90% |
 | Autonomie | 116 | 125 | 137 | 175 | 206 | 28,12% | 77,59% |
 | Total régime général | 147 448 | 151 399 | 146 766 | 144 036 145 605 |  | 1,09% | -1,25% |
+
+- **Source** : données CIASSP et CNSA pour l’autonomie
+- **Lecture** : les chiffres de la branche maladie intègrent les effectifs du réseau UGECAM. Les effectifs de l’autonomie comportent seulement ceux de la CNSA.
 <!-- /tableau -->
-
-Source : données CIASSP et CNSA pour l’autonomie
-
-Note de lecture : les chiffres de la branche maladie intègrent les effectifs du réseau UGECAM. Les effectifs de l’autonomie comportent seulement ceux de la CNSA.
 
 ###### Graphique 2 - Répartition des dépenses de gestion du régime général (2024)
 
@@ -4240,7 +4095,6 @@ Source : DSS/SD4/4A à partir de données CNAM, CNAV, CNAF, CNSA et ACOSS.
 
 <!-- p. 110 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 108 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Une maîtrise des effectifs et des dépenses de personnel tout en améliorant l’attractivité des métiers de la sécurité sociale
 
@@ -4266,7 +4120,6 @@ En particulier, les COG 2023-2027 prévoient de consacrer une partie substantiel
 
 <!-- p. 111 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 109 -->
 
 ###### Graphique 3 - Evolution 2020-2025 (p) des dépenses de gestion du régime général (base 100 en 2020), hors investissements
 
@@ -4281,7 +4134,6 @@ Les indicateurs de délais de traitement suivis dans le cadre des COG 2023-2027 
 ### 2.7 • La gestion administrative
 
 <!-- p. 112 -->
-<!-- pied-page: 110 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 2.8 L’action sociale et la prévention
 
@@ -4325,7 +4177,6 @@ Dans le cadre de la COG 2023-2027, l’action sanitaire et sociale de la branche
 
 <!-- p. 113 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 111 -->
 
 MaPrimeAdapt’ piloté par l’agence nationale de l’habitat (ANAH), la CNAV a pour objectif d’élargir d’ici la fin de l’année 2025 les rendez-vous d’évaluation globale des besoins à domicile à l’ensemble des retraités du régime général qui déposent auprès de leur caisse une demande d’aide au maintien au domicile.
 
@@ -4337,19 +4188,17 @@ En 2025, les dépenses d’action sanitaire et sociale de la branche maladie dev
 
 Les dépenses d’action sanitaire et sociale relatives à des prestations spécifiques aux travailleurs indépendants sont suivies dans le cadre du budget afférent du Conseil de la protection sociale des travailleurs indépendants. En 2025, la prévision de dépenses se situe à 41 M€, en baisse par rapport à 2024.
 
-###### Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement en 2025
-
 <!-- tableau id=p113-t313 pages=113 -->
-Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement en 2025
+- **Titre** : Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement en 2025
 
 | en M€ | Dépenses hors investissements | Dépenses d'investissement | Total |
 | --- | --- | --- | --- |
 | Action sanitaire et sociale | 7940 | 405 | 8345 |
 | Prévention | 340 | 0 | 340 |
 | Total | 8280 | 405 | 8685 |
-<!-- /tableau -->
 
-Source : DSS/SD4/4A à partir de données CNAM, CNAV et CNAF Tableau 2 ● Évolution à périmètre courant des dépenses d’action sociale et de prévention
+- **Source** : DSS/SD4/4A à partir de données CNAM, CNAV et CNAF Tableau 2 ● Évolution à périmètre courant des dépenses d’action sociale et de prévention
+<!-- /tableau -->
 
 Source : DSS/SD4/4A à partir de données CNAM, CNAV et CNAF et CPSTI
 
@@ -4370,7 +4219,6 @@ La COG 2023-2027 a ainsi pour objectif de faire contribuer pleinement la CNAM au
 # 3. ECLAIRAGES
 
 <!-- p. 116 -->
-<!-- pied-page: 114 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 3.1 Les dépenses de la Complémentaire santé solidaire
 
@@ -4396,21 +4244,18 @@ Cette hausse des effectifs est liée notamment aux évolutions de la réglementa
 
 Active (RSA), et depuis juillet 2024, les allocataires de l’Allocation Supplémentaire Invalidité (ASI), bénéficient d’un accès facilité (les caisses d’assurance maladie transmettent systématiquement aux bénéficiaires l’ensemble des documents permettant de devenir bénéficiaire du dispositif)  à la C2S avec participation financière ; par ailleurs, afin de renforcer la convergence des droits sociaux à Mayotte, la C2S est mise en œuvre sur ce territoire depuis le 1er janvier 2024.
 
-###### Tableau 1 ● Dépense, effectifs et dépense moyenne par bénéficiaire pour la C2S, de 2021 à 2024
-
 <!-- tableau id=p116-t532 pages=116 -->
-Tableau 1 ● Dépense, effectifs et dépense moyenne par bénéficiaire pour la C2S, de 2021 à 2024
+- **Titre** : Tableau 1 ● Dépense, effectifs et dépense moyenne par bénéficiaire pour la C2S, de 2021 à 2024
 
 |  | 2021 | 2022 | 2023 | 2024 | 2021 / 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Dépense en millions d'euros | 3 150 | 3 211 | 3 545 | 3 835 | 22% |
 | Effectifs en milliers | 7 218 | 7 202 | 7 421 | 7 693 | 7% |
 | Dépense moyenne par bénéficiaire | 436 € | 446 € | 478 € | 499 € | 14% |
+
+- **Source** : URSSAF caisse nationale, CNAM, CCMSA, Régimes spéciaux, Sections locales mutualistes, OC gestionnaires de la C2S.
+- **Champ** : France entière, dépense engagée, sans prise en compte de la participation des assurés.
 <!-- /tableau -->
-
-Source : URSSAF caisse nationale, CNAM, CCMSA, Régimes spéciaux, Sections locales mutualistes, OC gestionnaires de la C2S.
-
-Champ : France entière, dépense engagée, sans prise en compte de la participation des assurés.
 
 par C2SG (complémentaire santé solidaire gratuite). 2 La dépense engagée ne tient pas compte des participations versées par les bénéficiaires de la C2SP (271 M€ en 2024) et des frais de gestions versé aux OC gestionnaires de la C2SP attribuée à certains bénéficiaires (11 M€ en 2024). 3 Calculée en appliquant aux effectifs totaux de bénéficiaires de la C2S de 2024 et aux dépenses moyennes respectives des bénéficiaires de la
 
@@ -4420,7 +4265,6 @@ C2SG et de la C2SP de 2024 la répartition de 2021 de la population des bénéfi
 
 <!-- p. 117 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 115 -->
 
 ###### Un quart de l’évolution de la dépense est liée à la hausse de la dépense moyenne pour les soins dentaires en 2024, en lien avec les évolutions tarifaires et de prise en charge des soins dentaires
 
@@ -4465,7 +4309,6 @@ assurés sociaux aux honoraires des chirurgiens-dentistes et actes relevant des 
 
 <!-- p. 118 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 116 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Graphique 4 ● Dépense pour la part du ticket modérateur en soins de ville au régime général, pour les ressortissants du régime, hors C2S, et les bénéficiaires de la C2S
 
@@ -4555,7 +4398,6 @@ des consommants relevant de la C2SP sont en ALD, contre 13 % pour la C2SG. 92% d
 
 <!-- p. 119 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 117 -->
 
 Le montant moyen pour les prestations hospitalières est presque égal, entre la C2SP et la C2SG (+ 2 %). En revanche, la prise en charge des forfaits journaliers
 
@@ -4586,7 +4428,6 @@ Encadré 2 ● L’échantillon de CPAM créé conjointement par la DSS et la CN
 - Sont exclus de l’échantillon les départements d’Alsace-Moselle (TM plus faible) et Mayotte (dépense transmise à part).
 
 <!-- p. 120 -->
-<!-- pied-page: 118 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 3.2 Evolution des dépenses remboursées des dispositifs médicaux
 
@@ -4601,7 +4442,7 @@ Un DM est directement remboursé par l’AMO s’il figure sur la Liste des Prod
 ### 3.2 • Evolution des dépenses remboursées des dispositifs médicaux
 
 <!-- tableau id=p120-t404 pages=120 -->
-Tableau 1 ● Evolution annuelle des dépenses de DM de la LPP remboursées par l’AMO 2015-2024 Montants remboursés AMO, BRSS et Dépense totale par titre de la LPP de 2015 à 2024
+- **Titre** : Tableau 1 ● Evolution annuelle des dépenses de DM de la LPP remboursées par l’AMO 2015-2024 Montants remboursés AMO, BRSS et Dépense totale par titre de la LPP de 2015 à 2024
 
 | Titre LPP | 2015 (Md€) | 2016 (Md€) | 2017 (Md€) | 2018 (Md€) | 2019 (Md€) | 2020 (Md€) | 2021 (Md€) | 2022 (Md€) | 2023 (Md€) | 2024 (Md€) | Evol. 2024/2023 | Part du TCAM TCAM total 2015 à 2019 à AMO en 2019(**) 2023 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4617,9 +4458,9 @@ Tableau 1 ● Evolution annuelle des dépenses de DM de la LPP remboursées par 
 | Total Dépense (a+d) | 15,9 | 16,6 | 16,9 | 17,6 | 18,5 | 17,7 | 20,1 | 20,6 | 21,5 | 22,4 | 4,2% | 3,8% 3,9% |
 | Total BRSS (b+d) | 9,1 | 9,6 | 9,9 | 10,3 | 10,8 | 10,5 | 11,6 | 12,0 | 12,5 | 13,2 | 5,1% | 4,4% 3,8% |
 | Total AMO (c+d) | 7,9 | 8,4 | 8,7 | 9,0 | 9,4 | 9,2 | 10,1 | 10,5 | 10,9 | 11,5 | 5,2% | 4,4% 3,9% |
-<!-- /tableau -->
 
-Source : Calculs DSS/SD6/6B ; données DCIR / SNDS et PMSI / ATIH en août 2025. Note : Données 2024 extraites en août 2025, pouvant s’écarter du constat comptable produit en mars 2025. - BRSS : base de remboursement de la sécurité sociale ; - AMO : assurance maladie obligatoire ; - TCAM : taux de croissance annuel moyen. (*) Y compris prestations qui ne sont pas ou qui sont partiellement codés : l’aérosolthérapie, les orthoprothèses et les orthèses. (**) À partir de 2017 pour le titre V.
+- **Source** : Calculs DSS/SD6/6B ; données DCIR / SNDS et PMSI / ATIH en août 2025. Note : Données 2024 extraites en août 2025, pouvant s’écarter du constat comptable produit en mars 2025. - BRSS : base de remboursement de la sécurité sociale ; - AMO : assurance maladie obligatoire ; - TCAM : taux de croissance annuel moyen. (*) Y compris prestations qui ne sont pas ou qui sont partiellement codés : l’aérosolthérapie, les orthoprothèses et les orthèses. (**) À partir de 2017 pour le titre V.
+<!-- /tableau -->
 
 En 2024, les dépenses totales de DM de la LPP s’élèvent à 22,4 Md€, dont 11,5 Md€ remboursées par l’AMO, soit une hausse de 5,2 % par rapport à 2023.
 
@@ -4629,7 +4470,6 @@ Cette évolution s’inscrit dans un rythme de croissance légèrement supérieu
 
 <!-- p. 121 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 119 -->
 
 Après une légère baisse en 2020 (- 1,7%) suivie d’un rebond marqué en 2021 (+9,1%), l’évolution des dépenses remboursées de la LPP semblent se consolider dans une dynamique de croissance soutenue, mais contrastée selon les secteurs ville/hôpital.
 
@@ -4673,7 +4513,6 @@ La visualisation de ces composantes permet de distinguer quatre périodes dans l
 
 <!-- p. 122 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 120 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 La deuxième période comprend les années 2020 et 2021, marquées par la crise. L’année 2020, contrairement aux années précédentes, se caractérise par une nette diminution des volumes, conséquence directe de la baisse d’activité en ville (dispensations, consultations, prescriptions) durant les périodes de confinement liées à la crise sanitaire et la baisse des remboursements AMO de l’optique en lien avec la réforme du 100% santé sur ce secteur1.
 
@@ -4719,10 +4558,8 @@ L’année 2021 marque ensuite un fort rebond avec un effet volume de +8,6% (cf.
 
 Enfin, la période 2022-2024 se distingue par un effet volume prédominant, un peu plus élevé qu’avant la crise. En 2024 l’effet volume (+5,5%) est principalement expliqué par les DM du titre I. Les dispositifs pour traitement des maladies respiratoires (1.1.1) restent très dynamiques (+6,1%, soit une contribution de 1,2 pt).
 
-###### Tableau 2 ● Top 5 des sous-chapitres ayant le plus contribué à la croissance des montants remboursés en ville en 2024
-
 <!-- tableau id=p122-t561 pages=122 -->
-Tableau 2 ● Top 5 des sous-chapitres ayant le plus contribué à la croissance des montants remboursés en ville en 2024
+- **Titre** : Tableau 2 ● Top 5 des sous-chapitres ayant le plus contribué à la croissance des montants remboursés en ville en 2024
 
 |  |
 | --- |
@@ -4784,7 +4621,7 @@ croissance
 23
 
 <!-- tableau id=p122-t425 pages=122 -->
-2024
+- **Titre** : 2024
 
 |  |
 | --- |
@@ -4803,7 +4640,6 @@ Depuis 2016, les remboursements de DM de la liste en sus étaient très dynamiqu
 
 <!-- p. 123 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 121 -->
 
 ###### Graphique 3 ● Décomposition de la croissance du montant de DM remboursé à l’hôpital
 
@@ -4916,7 +4752,7 @@ croissance
 (M€)
 
 <!-- tableau id=p123-t298 pages=123 -->
-2024
+- **Titre** : 2024
 
 |  |
 | --- |
@@ -4976,7 +4812,7 @@ croissance
 935 983 48 5,1% 2,06 pt 40,8%
 
 <!-- tableau id=p123-t618 pages=123 -->
-d'origine synthétique
+- **Titre** : d'origine synthétique
 
 |  |  |  |
 | --- | --- | --- |
@@ -4985,12 +4821,11 @@ d'origine synthétique
 | › 4 3.4.1 Stimulateurs cardiaques 246 221 -25 | -10,1% | -1,07 pt 9,2% |
 | › 3.4.2 Sondes de stimulation 5 53 50 -3 cardiaque implantables | -5,4% | -0,12 pt 2,1% |
 | › 3.4.4 Neurostimulateur medullaire 6 040 040 0 implantable Total top 6 part du remboursement 2 017 2 067 50 | 0,3% 2,5% | 0,01 pt 1,7% 2,13 pt 85,7% |
+
+- **Source** : Calculs DSS/SD6/6B ; données PMSI /ATIH en août 2025.
 <!-- /tableau -->
 
-Source : Calculs DSS/SD6/6B ; données PMSI /ATIH en août 2025.
-
 <!-- p. 124 -->
-<!-- pied-page: 122 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 3.3 Les pensions de retraite de base et les pensions de retraite complémentaire
 
@@ -5018,7 +4853,6 @@ Encadré 1 ● Le principe du calcul des pensions de base Au régime général c
 
 <!-- p. 125 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 123 -->
 
 Pour autant, tous les assurés ne cotisent pas à un régime complémentaire. Il existe en effet des régimes dits « intégrés » qui versent des pensions équivalentes à une pension de base et une pension complémentaire. Les plus importants sont ceux des fonctionnaires de l’Etat (Service des retraites de l’Etat ou SRE) et des fonctionnaires territoriaux et hospitaliers (Caisse Nationale de Retraites des Agents des Collectivités Locales ou CNRACL). Ces assurés cotisent néanmoins à la retraite additionnelle de la fonction publique (RAFP) sur leurs primes. Ce régime est souvent considéré comme un régime complémentaire, les pensions étant calculées par points et s’ajoutant à la base.
 
@@ -5076,7 +4910,6 @@ Les assurés dont les pensions sont les plus importants perçoivent proportionne
 
 <!-- p. 126 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 124 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Les hommes étant plus nombreux parmi les retraités les plus aisés, ils perçoivent davantage de pension complémentaire que les femmes. D’après la Drees, en 2020, plus de 75% des retraités de droit direct du dernier décile sont des hommes, alors qu’ils ne représentent que 36% du premier décile. Ainsi, en moyenne, les pensions des hommes sont constituées à 32% de pension complémentaire contre 21% pour les femmes. Avec l’arrivée à la retraite de femmes de mieux en mieux intégrées sur le marché du travail, cet écart se réduit progressivement. Si parmi les nouveaux retraités de l’année 2010, l’écart de pension complémentaire entre les hommes et les femmes était de 12 points, il n’était plus que de 9 points parmi ceux de l’année 2020.
 
@@ -5093,7 +4926,7 @@ Quel que soit le niveau de revenu d’activité des assurés, à même durée co
 ###### Graphique 6 ● Décomposition de la pension mensuelle selon le revenu et le régime d’affiliation, calculée sur des cas-types (en €2025)
 
 <!-- tableau id=p126-t556 pages=126 -->
-Pension mensuelle
+- **Titre** : Pension mensuelle
 
 |  |
 | --- |
@@ -5128,7 +4961,6 @@ Source : DSS, 6C.
 
 <!-- p. 127 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 125 -->
 
 Quel que soit le régime d’affiliation, pour les des cas-types retenus, la pension complémentaire est croissante avec les revenus d’activité perçus durant la carrière. Pour des niveaux de revenus inférieurs au SMIC, la cotisation minimale des chefs d’exploitation au RCO leur permet de percevoir des montants de complémentaire plus importants que les salariés. Les chefs d’exploitation avec des revenus plus élevés voient leur pension complémentaire augmenter moins vite que les salariés en raison d’une cotisation plus récente au RCO et plus faible que les autres affiliés. Les contractuels perçoivent quant à eux des niveaux de pensions complémentaires plus importants que les salariés affiliés aux régimes général et agricole, en raison des niveaux plus importants de cotisations à l’Ircantec, leur régime d’affiliation, qu’à l’AA (sur la part créatrice de droits– cf. infra) auquel sont affiliés les salariés précités.
 
@@ -5176,7 +5008,6 @@ Note : Le régime complémentaire des indépendants n’est pas intégré dans l
 
 <!-- p. 128 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 126 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Après la liquidation, les pensions évoluent selon une règle d’indexation ayant pour objectif de préserver le pouvoir d’achat des retraités. Ces revalorisations des pensions diffèrent toutefois selon les régimes : celles des régimes de base sont réalisées au 1er janvier en fonction de l’inflation observée au cours de l’année précédente, alors que les pensions de l’AA sont revalorisées en novembre, comme l’inflation minorée d’un coefficient de soutenabilité (cf. encadré 5).
 
@@ -5223,7 +5054,6 @@ Encadré 5 ● Les revalorisations des pensions Les régimes de base, l’Ircant
 
 <!-- p. 129 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 127 -->
 
 ###### Graphique 6 ● Evolution respective des prix à la consommation hors tabac et des pensions selon les régimes (base 100 en 2010)
 
@@ -5348,7 +5178,6 @@ Source : DSS, rapports de la CCSS.
 - Retraites complémentaires, Histoire et place des régimes Arrco et Agirc dans le système français, 75 ans de paritarisme, François Charpentier, 2014
 
 <!-- p. 130 -->
-<!-- pied-page: 128 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 3.4 La prévention de la perte d’autonomie chez les personnes âgées
 
@@ -5422,7 +5251,6 @@ Parmi les personnes de 60 ans et plus vivant à domicile, 88% sont classés en G
 
 <!-- p. 131 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 129 -->
 
 Graphique 3 : Répartition par GIR des individus en établissement et à domicile en 2019.
 
@@ -5494,7 +5322,6 @@ Les progrès technologiques jouent également un rôle croissant dans le suivi d
 
 <!-- p. 132 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 130 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### La prévention au service du maintien à domicile
 
@@ -5544,7 +5371,6 @@ aide MaPrimeAdapt’ gérée par l’ANAH.
 
 <!-- p. 133 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 131 -->
 
 d’autonomie des personnes âgées et leurs financements. En 2023, la commission a mobilisé 270 M€ pour financer 566 000 aides et actions de prévention (graphique 5). Ces interventions ont bénéficié à près de 3,1 millions de personnes âgées, ainsi qu’à leurs aidants.
 
@@ -5615,7 +5441,6 @@ Pour aller plus loin Ma Prime Adapt’ : https://france-renov.gouv.fr/aides/mapr
 [^0]: 0 M€
 
 <!-- p. 134 -->
-<!-- pied-page: 132 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 3.5 La taxe sur les salaires
 
@@ -5645,7 +5470,6 @@ Selon les paramètres en vigueur depuis 2014 prévus par l’article 1679 du CGI
 
 <!-- p. 135 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 133 -->
 
 ###### Graphique 1 ● Montant de la taxe nette selon les niveaux de rémunération
 
@@ -5685,10 +5509,8 @@ La non-indexation des seuils de 1957 à 1988 a conduit à une distorsion de l’
 
 Lorsque 0 % du chiffre d’affaires d’une entreprise est assujetti à la TVA, la taxe sur les salaires due pour un employé rémunéré au SMIC est calculée sur une assiette de 21 620 € (cf. tableau 1). Or, le seuil de la première tranche étant fixé à 9 147 € en 2025, et celui de la deuxième tranche étant fixé à 18 259 €, pour un salarié au SMIC, l’entreprise est assujettie au taux maximum sur au moins une partie de sa rémunération.
 
-###### Tableau 1 ● Exemple de calcul de la taxe sur les salaires, salarié à temps plein au SMIC
-
 <!-- tableau id=p135-t088 pages=135 -->
-Tableau 1 ● Exemple de calcul de la taxe sur les salaires, salarié à temps plein au SMIC
+- **Titre** : Tableau 1 ● Exemple de calcul de la taxe sur les salaires, salarié à temps plein au SMIC
 
 | Calcul Montant | Calcul Montant | Calcul Montant |
 | --- | --- | --- |
@@ -5705,10 +5527,8 @@ En revanche, lorsqu’une entreprise est assujettie à la TVA sur 50 % de son ch
 
 Par ailleurs, hors effets de décote et de franchise, une entreprise paiera davantage de taxe sur les salaires pour un salarié à temps plein rémunéré au SMIC que pour deux salariés à mi-temps au SMIC horaire (cf. tableau 2).
 
-###### Tableau 2 ● Cas d’un salarié à mi-temps
-
 <!-- tableau id=p135-t385 pages=135 -->
-Tableau 2 ● Cas d’un salarié à mi-temps
+- **Titre** : Tableau 2 ● Cas d’un salarié à mi-temps
 
 |  | Calcul | Montant |
 | --- | --- | --- |
@@ -5761,7 +5581,6 @@ En 2023, 54 % de l’assiette des rémunérations soumises à la taxe sur les sa
 
 <!-- p. 136 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 134 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Graphique 3 ● Montant de la taxe brute en fonction des taux de taxation
 
@@ -5857,7 +5676,6 @@ Le produit de la taxe sur les salaires est concentré sur deux secteurs : les ad
 
 <!-- p. 137 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 135 -->
 
 ###### Graphique 6 ● Répartition sectorielle du produit de la taxe sur les salaires en 2023
 
@@ -5997,7 +5815,6 @@ Note : Barèmes en vigueur avant application des mécanismes de franchise ou de 
 
 <!-- p. 138 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 136 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Evolution du rendement de la taxe sur les salaires et de son affectation
 
@@ -6093,7 +5910,6 @@ Depuis 2015, le nombre d’entreprises redevables de la taxe sur les salaires é
 
 <!-- p. 139 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 137 -->
 
 ###### La part des administrations dans le rendement de la taxe est passée de 53 % en 2015 à 58 % en 2023
 
@@ -6211,7 +6027,6 @@ Sources : rapports CCSS 2013 à 2025
 # BASE ET DU FSV
 
 <!-- p. 142 -->
-<!-- pied-page: 140 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.1 Vue d’ensemble des régimes de base
 
@@ -6241,7 +6056,6 @@ Le risque « décès » vise à couvrir les conséquences immédiates pour sa fa
 
 <!-- p. 143 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 141 -->
 
 -famille : bien que l’existence d’une famille ne soit pas un « risque » au sens habituel du terme, la naissance ou l’adoption d’un enfant engendre des coûts importants pour les parents concernés et a des répercussions sur les capacités de gains professionnels du fait de leur moindre disponibilité.
 
@@ -6269,7 +6083,6 @@ Ainsi, sur l’ensemble des dépenses consolidées des régimes de base, le rég
 
 <!-- p. 144 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 142 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Les autres régimes de base ne représentent que 19,3% des dépenses consolidées des régimes obligatoires de base mais 41,4% sur le champ des régimes vieillesse
 
@@ -6301,16 +6114,13 @@ La mosaïque présentée dans la synthèse de ce rapport précise le détail des
 
 <!-- p. 145 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 143 -->
 
 ###### Graphique 1 ● Répartition par risques des dépenses et recettes consolidées en 2024 pour l’ensemble des régimes de base, le seul régime général et les autres régimes de base (hors FSV)
 
 Source : DSS/SDEPF/6A
 
-###### Tableau 1 ● Effectifs de bénéficiaires et de cotisants des régimes de base hors régime général en 2024
-
 <!-- tableau id=p145-t461 pages=145 -->
-Tableau 1 ● Effectifs de bénéficiaires et de cotisants des régimes de base hors régime général en 2024
+- **Titre** : Tableau 1 ● Effectifs de bénéficiaires et de cotisants des régimes de base hors régime général en 2024
 
 |  | Branche vieillesse et invalidité › bénéficiaires bénéficiaires vieillesse invalidité | Branche vieillesse et invalidité › bénéficiaires bénéficiaires vieillesse invalidité | Branche vieillesse et invalidité › cotisants | Branche maladie et AT-MP › bénéficiaires | Branche maladie et AT-MP › cotisants |
 | --- | --- | --- | --- | --- | --- |
@@ -6355,7 +6165,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 146 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 144 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Les régimes du secteur agricole (MSA salariés agricoles et exploitants agricoles)
 
@@ -6373,7 +6182,6 @@ S’agissant des prestations, les récentes réformes du système de retraite s�
 
 <!-- p. 147 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 145 -->
 
 ### Les régimes spéciaux du secteur public (FPE, FSPOEIE et CNRACL)
 
@@ -6403,7 +6211,6 @@ loi de finances pour 2006 a créé un compte d’affectation spéciale (CAS) « 
 
 <!-- p. 148 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 146 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Le versement des prestations vieillesse est comparable dans ces trois régimes. Plusieurs réformes sont venues affecter l’évolution des retraites du FSPOEIE, de la CNRACL et du SRE et notamment celle de 2014, qui prévoyait en particulier l’augmentation progressive de la durée de services et des durées exigées pour bénéficier de bonifications, et celle de 2023 (dont le relèvement de l’âge légal et une hausse plus rapide de la durée d’assurance requise).
 
@@ -6446,7 +6253,6 @@ En dehors des cotisations salariales, la CNRACL et le FSPOEIE bénéficient auss
 
 <!-- p. 149 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 147 -->
 
 2025-86 du 30 janvier 2025 à compter du 1er janvier 2025. Ces hausses s’ajoutent à la précédente hausse de taux de cotisation de 1 point décidée en LFRSS pour 2023.
 
@@ -6472,7 +6278,6 @@ Que ce soit pour la SNCF ou la RATP, des prestations en espèces des assurances 
 
 <!-- p. 150 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 148 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Le régime spécial des industries électriques et gazières (IEG) couvre les risques maladie, maternité, accidents du travail et maladies professionnelles, vieillesse, invalidité et décès du personnel des industries électriques et gazières (IEG) depuis la loi du 8 avril 1946 de nationalisation de l’électricité et du gaz et le décret du 22 juin 1946 approuvant le statut national du personnel des IEG. Les prestations en nature maladie et maternité sont gérées par une caisse d’assurance maladie dédiée (CAMIEG) : la partie « base » de ces prestations, équivalentes à celles du régime général, sont retracées dans les comptes de ce dernier alors que la part complémentaire obligatoire, ainsi que les prestations en espèces qui sont à la charge des employeurs (maintien de salaire) ne sont pas repris dans ce rapport. Les prestations d’assurance vieillesse sont gérées par une caisse nationale (CNIEG). Pour les prestations d’invalidité et d’AT-MP, la CNIEG sert des capitaux décès ainsi que, pour le compte des entreprises de la branche, diverses prestations statutaires spécifiques. Par ailleurs, les employeurs servent des compléments d’avantages familiaux spécifiques (art. 26 du statut) mais, comme dans tous les autres régimes, les agents des IEG relèvent du régime général pour la branche famille et autonomie.
 
@@ -6490,7 +6295,6 @@ La CNIEG connaît un système de financement particulier en raison de son adosse
 
 <!-- p. 151 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 149 -->
 
 Cette distinction des pensions permet d’isoler trois sources de financement :
 
@@ -6500,10 +6304,8 @@ Cette distinction des pensions permet d’isoler trois sources de financement :
 
 -les droits spécifiques passés relatifs aux activités régulées ainsi qu’une part de la soulte versée à la CNAV dans le cadre de l’adossement sont financés par la contribution tarifaire d’acheminement (CTA) perçue sur les prestations de transport et de distribution de gaz naturel et d’électricité régulées par l’État.
 
-###### Schéma ● Flux financiers 2024 entre les différents acteurs de l’adossement
-
 <!-- tableau id=p151-t333 pages=151 -->
-Schéma ● Flux financiers 2024 entre les différents acteurs de l’adossement
+- **Titre** : Schéma ● Flux financiers 2024 entre les différents acteurs de l’adossement
 
 |  |
 | --- |
@@ -6558,7 +6360,6 @@ La protection sociale des mineurs a fait l’objet de mesures dès l’époque d
 
 <!-- p. 152 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 150 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 A la CANSSM, les salariés qui ont travaillé 20 ans dans les mines peuvent partir à 50 ans ; à 54 ans pour les salariés ayant travaillé 4 ans dans les mines. Contrairement aux trois autres régimes présentés ci-dessus, la CANSSM ne fait pas l’objet de réformes conduisant à la hausse de son âge de départ à la retraite. Ce régime étant proche de la fermeture, les différentes dispositions des réformes et lois sur les retraites de 2010 à 2014 n’ont pas fait l’objet d’une traduction.
 
@@ -6584,7 +6385,6 @@ Il convient cependant de préciser que l’ENIM bénéficie, à titre principal,
 
 <!-- p. 153 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 151 -->
 
 ### Les autres régimes des professions libérales (CNAVPL, CNBF)
 
@@ -6609,7 +6409,6 @@ Concernant la CNBF, le financement du régime retraite de base est assuré par t
 S’agissant des prestations, les récentes réformes du système de retraite s’appliquent à ces deux régimes : relèvement de l’âge légal de départ à partir de juillet 2011, élargissement de la retraite anticipée pour carrière longue ou encore décalage de la date de revalorisation des pensions d’avril à octobre puis à janvier (réforme de 2010, décret du 2 juillet 2012, loi du 20 janvier 2014 et LFSS pour 2018). Ainsi, depuis le 1er janvier 2024, la valeur du point s’élève à 0,6399 € à la CNAVPL.
 
 <!-- p. 154 -->
-<!-- pied-page: 152 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.2 Les comptes des régimes de base et du FSV
 
@@ -6633,12 +6432,11 @@ Les produits ralentiraient (+2,4% en 2025 après +4,6% en 2024) sous l’effet d
 
 <!-- p. 155 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 153 -->
 
 ###### Tableau 1 ● Principaux agrégats consolidés des régimes de base et du FSV (M€)
 
 <!-- tableau id=p155-t083 pages=155 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 610 821 576 493 246 873 20 873 269 690 30 311 1 493 7 253 19 548 13 753 1 027 600 047 290 313 6 861 105 139 15 318 106 910 11 843 95 067 46 338 12 756 16 413 | 2024 % 643 094 5,3 607 502 5,4 256 449 3,9 22 130 6,0 287 983 6,8 31 505 3,9 1 616 8,3 7 819 7,8 19 858 1,6 14 261 3,7 1 473 ++ 627 808 4,6 303 107 4,4 6 946 1,2 111 305 5,9 16 581 8,2 110 134 3,0 12 601 6,4 97 533 2,6 49 452 6,7 12 231 -4,1 18 052 10,0 | 2025 (p) % 666 108 3,6 630 038 3,7 267 533 4,3 22 633 2,3 297 843 3,4 31 969 1,5 1 682 4,1 8 378 7,2 20 009 0,8 14 808 3,8 1 253 -15,0 643 099 2,4 313 846 3,5 6 856 -1,3 113 440 1,9 16 865 1,7 111 083 0,9 13 696 8,7 97 387 -0,2 50 652 2,4 11 473 -6,2 18 884 4,6 | 2026 (p) % 687 361 3,2 650 681 3,3 280 071 4,7 23 331 3,1 304 358 2,2 32 351 1,2 1 742 3,6 8 828 5,4 20 347 1,7 14 520 -1,9 1 813 ++ 658 658 2,4 325 825 3,8 6 900 0,6 112 278 -1,0 17 153 1,7 117 924 6,2 14 119 3,1 103 805 6,6 51 135 1,0 6 542 --20 902 10,7 |
 | --- | --- | --- | --- | --- |
@@ -6649,7 +6447,7 @@ En millions d’euros
 ###### Tableau 2 ● Contributions à l’évolution des charges et produits nets
 
 <!-- tableau id=p155-t479 pages=155 -->
-En points
+- **Titre** : En points
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -6681,7 +6479,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 156 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 154 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 La hausse des cotisations sociales ralentirait à +4,0% (après +4,5%), portée par les cotisations des salariés du secteur privé (+4,1%, après +5,0%). Cette évolution resterait nettement supérieure à la croissance modérée de la masse salariale du secteur privé (+1,8%), stimulée par l’effet favorable du gel de la valeur du Smic de référence pris en compte pour le calcul des points de sortie des allègements de cotisations maladie et famille (LFSS 2024), puis par l’abaissement des points de sortie à 2,25 et 3,3 Smic (LFSS 2025) et l’intégration de la PPV dans l’assiette de la réduction générale, qui engendrerait un surcroît de cotisations de 3,1 Md€ au total (cf. fiche 1.6). Par ailleurs, les opérations de contrôle ont conduit à appeler des cotisations supplémentaires (+0,9 Md€), toutefois contrebalancées par une hausse de la provision pour non-recouvrement, qui contribue à expliquer la hausse des charges à ce titre (-+2,7 Md€ en 2025 après -1,1 Md€ en 2024), avec un effet global quasi- neutre sur le solde. Soutenues également par les mesures de la LFSS 2025, en particulier +3 points de taux de cotisations patronales des employeurs publics à la CNRACL, les cotisations du secteur public croîtraient de 4,4 %, après 3,6 % en 2024. La CSG brute connaîtrait un fort ralentissement, à +2,1% en 2025, après +6,2% en 2024, conséquence du contrecoup de la réaffectation des recettes de la CADES à la CNSA en 2024, de l’affaiblissement de la dynamique de la masse salariale et d’une moindre revalorisation des pensions (cf. fiche 1.3). La progression des contributions sociales diverses accélèrerait (+8,7% en 2025, après +6,4% en 2024), stimulée par l’augmentation des prélèvements sur les stock-options et les attributions gratuites d’actions au bénéfice de la CNAF prévue par la LFSS 2025. Par ailleurs, le rendement du forfait social bénéficierait de la fin de l’exonération et de l’assujettissement au taux de 10% des abondements des employeurs aux plans d’épargne entreprise, ainsi que par l’assujettissement de la prime de partage de valeur (PPV) au taux de 20 % pour les entreprises de plus de 250 salariés. Les impôts et taxes reculeraient légèrement, atteignant -0,2 % en 2025, après +2,6 % en 2024, en lien avec des prévisions économiques moins favorables. En particulier, la TVA affectée à la CNAM pâtirait d’une évolution spontanée négative (-0,5%) et d’une diminution destinée à compenser à l’Etat la baisse de rendement de l’impôt sur les sociétés liée à la réforme des allègements généraux. En revanche, les mesures nouvelles de la LFSS 2025 – principalement le relèvement du taux du prélèvement social sur les attributions d’actions gratuites, la réévaluation des barèmes de contribution sur les boissons sucrées et l’affectation à la CNSA d’une part supplémentaire de la taxe spéciale sur les conventions d’assurance – soutiendraient l’évolution des recettes de contributions (hors CSG), d’impôts et de taxes, mais dans une moindre mesure qu’en 2024 (cf. fiche 1.4).
 
@@ -6695,12 +6492,11 @@ Les produits nets augmenteraient en 2026 de +2,4% comme en 2025. Avec une augmen
 
 <!-- p. 157 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 155 -->
 
 ###### Tableau 3 ● Charges et produits consolidés des régimes de base et du FSV (M€)
 
 <!-- tableau id=p157-t084 pages=157 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -6748,7 +6544,6 @@ En millions d’euros
 Source : DSS/SDEPF/6A
 
 <!-- p. 158 -->
-<!-- pied-page: 156 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.3 Les comptes de la CNAM - Maladie
 
@@ -6778,14 +6573,13 @@ L’augmentation des cotisations (+6,0%) serait plus soutenue que celle de l’a
 
 <!-- p. 159 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 157 -->
 
 ###### Graphique 1 ● Évolution du déficit de la CNAM au regard des principaux déterminants macroéconomiques
 
 ###### Tableau 1 ● Contribution des principaux facteurs à l’évolution des charges et des produits nets
 
 <!-- tableau id=p159-t319 pages=159 -->
-En contributions en points de pourcentage
+- **Titre** : En contributions en points de pourcentage
 
 |  | 2023 | 2024 | 2025(p) | 2026(p) |
 | --- | --- | --- | --- | --- |
@@ -6838,7 +6632,6 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 160 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 158 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 La croissance des cotisations du secteur privé serait en effet portée par l’impact favorable des mesures des précédentes LFSS sur les allègements généraux, estimées à 2,3 Md€ au total, dont 0,5 Md€ au titre du gel du montant maximal de salaire en deçà duquel s’applique le taux réduit de cotisations d’assurance maladie (LFSS pour 2024), 1,6 Md€ au titre de l’abaissement du seuil de la réduction maladie de 2,5 à 2,25 SMIC (LFSS pour 2025) et 0,2 Md€ au titre de l’intégration de la prime de partage de valeur (PPV) dans l’assiette de la réduction générale dégressive. Par ailleurs, les opérations de contrôle ont conduit à appeler des recettes supplémentaires (+0,4 Md€ pour la CNAM) ; ces produits appelés sont toutefois contrebalancés par une hausse de la provision pour non-recouvrement, qui contribue à expliquer la hausse des charges liées au non-recouvrement (¬1,1 Md€ en 2025 après -0,4 Md€ en 2025) ; l’effet global est donc faible ou neutre sur le solde de la branche. En outre, les cotisations du secteur public rebondiraient (+0,6 Md€), sous l’effet du retour du taux de cotisation maladie à son niveau de 2023 après la baisse temporaire accordée en 2024 aux employeurs territoriaux et hospitaliers en contrepartie de la hausse du taux de cotisation de la CNRACL. Les recettes de TVA baisseraient (-1,2%), en raison d’une évolution spontanée défavorable (-0,5%) et d’un reversement à l’Etat (de 0,4 Md€) en compensation de la perte d’impôt sur les sociétés consécutive à la baisse des allègements généraux. La taxe sur les salaires diminuerait de 10,1%, sous l’effet d’un transfert de 0,4 Md€ à la CNAV voté en LFSS pour 2025 afin de la faire bénéficier d’une partie des gains de la refonte des allègements généraux. Les transferts nets reçus par la branche diminueraient (-1,9%) malgré le relèvement de 1,2 Md€ à 1,6 Md€ (+0,4 Md€) du transfert de la branche AT-MP au titre de la sous déclaration des accidents du travail et maladies professionnelles. La baisse des transferts résulterait du contrecoup du versement par l’Etat en 2024 de la compensation de la baisse d’un point du taux de cotisation maladie pour les employeurs territoriaux ainsi que du recul de la contribution de l’Etat au titre du Plan national de relance et de résilience (PNRR ; 0,2 Md€ en 2025 après 0,5 Md€ en 2024) en raison d’un rééchelonnement des versements. Les autres recettes (+10,6%) seraient tirées par les remises conventionnelles et la clause de sauvegarde à la charge des entreprises pharmaceutiques (+16,3%).
 
@@ -6858,12 +6651,11 @@ La dynamique des produits nets serait soutenue (+2,8%). Le premier moteur de cet
 
 <!-- p. 161 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 159 -->
 
 ###### Tableau 2 ● Charges et produits nets de la CNAM-Maladie
 
 <!-- tableau id=p161-t076 pages=161 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6944,7 +6736,6 @@ En millions d’euros
 Source : DSS/SDEPF/6A
 
 <!-- p. 162 -->
-<!-- pied-page: 160 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.4 Les comptes de la CNAM AT-MP
 
@@ -6972,14 +6763,13 @@ Avant mesures du PLFSS pour 2026, le déficit de la branche AT-MP se creuserait 
 
 <!-- p. 163 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 161 -->
 
 Dans un sens opposé, les cotisations reculeraient (-2,5%), conséquence d’une nouvelle réduction du taux de cotisations décidée en LFRSS pour 2023 (- 0,09 point, soit 0,7 Md€), en contrepartie d’une hausse équivalente de taux de cotisations vieillesse et du contrecoup des opérations exceptionnelles de contrôle de l’année précédente.
 
 ###### Tableau 1 ● Evolution des charges et des produits nets de la CNAM AT-MP
 
 <!-- tableau id=p163-t167 pages=163 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7030,7 +6820,7 @@ En millions d’euros
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et des produits nets
 
 <!-- tableau id=p163-t530 pages=163 -->
-En points
+- **Titre** : En points
 
 |  | 2023 | 2024 | 2025(p) | 2026(p) |
 | --- | --- | --- | --- | --- |
@@ -7064,7 +6854,6 @@ En points
 Source : DSS/SDEPF/6A.
 
 <!-- p. 164 -->
-<!-- pied-page: 162 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.5 Les comptes de la CNAV
 
@@ -7090,12 +6879,11 @@ La croissance attendue de 10,6% de l’agrégat des impôts, contributions socia
 
 <!-- p. 165 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 163 -->
 
 ###### Tableau 1 ● Évolution des charges et produits nets de la CNAV
 
 <!-- tableau id=p165-t079 pages=165 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7121,7 +6909,6 @@ Source: DSS/SDEPF/6A – CNAV *: Evolution attendue en 2026 par rapport à l’a
 
 <!-- p. 166 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 164 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Les transferts accéléraient (+18,9% après +6,6%, et +2,6% à champ constant) du fait de la dotation budgétaire de 5,2 Md€ reçue pour équilibrer le solde des régimes spéciaux : l’État est en effet tenu (article 24 de la LFSS pour 2025) de verser à la CNAV une compensation des sommes qu’il aurait dû verser s’il avait continué à équilibrer ces régimes. Enfin, les transferts reçus du FSV ralentiraient (+4,9% après +6,5% ; cf. fiche 4.18).
 
@@ -7147,12 +6934,11 @@ L’agrégat des impôts et taxes serait très dynamique en raison d’un effet 
 
 <!-- p. 167 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 165 -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
 <!-- tableau id=p167-t076 pages=167 -->
-En points
+- **Titre** : En points
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -7207,7 +6993,6 @@ sociales
 Source : DSS/SDEPF/6A – CNAV
 
 <!-- p. 168 -->
-<!-- pied-page: 166 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.6 Les comptes de la CNAF
 
@@ -7231,18 +7016,17 @@ L’année 2025 serait marquée par un ralentissement des dépenses de prestatio
 
 <!-- p. 169 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 167 -->
 
 ###### Tableau 1 ● Charges et produits nets de la CNAF
 
 <!-- tableau id=p169-t079 pages=169 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 55 734 39 114 32 588 20 959 11 208 190 231 6 526 13 488 4 984 5 441 2 076 673 214 100 3 082 50 56 750 55 732 34 726 32 951 1 775 1 019 13 886 10 768 3 034 84 6 050 1 393 1 173 2 841 642 49 2 2 0 0 190 829 1 016 | 2024 % 57 848 3,8 40 860 4,5 33 785 3,7 21 759 3,8 11 454 2,2 206 8,8 366 ++ 7 075 8,4 13 789 2,2 5 096 2,2 5 768 6,0 2 037 -1,9 676 0,4 112 --101 1,2 3 132 1,6 66 ++ 58 943 3,9 57 686 3,5 36 240 4,4 34 465 4,6 1 775 0,0 890 -12,7 14 377 3,5 11 116 3,2 3 170 4,5 91 8,3 6 251 3,3 1 488 6,8 1 255 7,0 2 756 -3,0 752 17,1 46 -6,2 -117 ---108 ---7 ++ -2 --202 6,3 1 055 27,3 1 095 | 2025 (p) % 59 345 2,6 41 857 2,4 34 267 1,4 22 165 1,9 11 662 1,8 190 -7,7 249 --7 590 7,3 14 156 2,7 5 090 -0,1 5 951 3,2 2 065 1,4 671 -0,6 277 ++ 101 0,0 3 286 4,9 46 --60 188 2,1 59 093 2,4 37 730 4,1 35 885 4,1 1 845 4,0 873 -1,9 14 688 2,2 11 348 2,1 3 264 3,0 77 -15,9 6 115 -2,2 2 059 ++ 1 333 6,2 1 895 --827 10,0 49 7,0 -361 ++ -324 ++ -36 ++ -1 --208 3,2 887 -15,9 843 | 2026 (p) % 60 326 1,7 42 680 2,0 34 664 1,2 22 200 0,2 12 028 3,1 193 1,3 244 -2,0 8 016 5,6 14 391 1,7 5 126 0,7 6 071 2,0 2 143 3,7 691 2,9 259 -6,5 101 0,0 3 209 -2,4 46 0,0 61 696 2,5 60 577 2,5 38 883 3,1 36 895 2,8 1 987 7,7 882 1,1 14 510 -1,2 11 039 -2,7 3 390 3,9 80 5,2 6 493 6,2 2 131 3,5 1 513 13,5 1 930 1,8 918 11,0 47 -3,3 -237 ---200 ---36 0,0 -1 0,0 208 0,0 911 2,7 1 371 |
 | --- | --- | --- | --- | --- |
 | CHARGES NETTES PRESTATIONS SOCIALES NETTES Prestations légales nettes Allocations en faveur de la famille (Prestations d'entretien) Prestations d'accueil du jeune enfant (PAJE) Autres prestations légales Provisions et ANV nettes des reprises sur prestations Prestations extralégales nettes/ action sociale TRANSFERTS VERSES NETS Prise en charge de cotisations au titre de l'AVPF Majorations pour enfants Prises en charge des IJ maternité, adoption et accueil enfant Congé paternité Sous-compensation Acoss des AG de l'Unédic Autres transferts nets CHARGES DE GESTION COURANTE AUTRES CHARGES NETTES PRODUITS NETS COTISATIONS, CONTRIBUTIONS, IMPOTS ET TAXES NETS Cotisations sociales brutes des actifs Cotisations sociales des salariés Cotisations sociales des non-salariés Cotisations prises en charge par l'Etat nettes CSG brute CSG sur revenus d'activité CSG sur revenus de remplacement Autres assiettes (capital et jeux) Impôts, taxes et autres contributions sociales Prélèvement sur les stock-options et les jeux et paris Taxe spéciale sur les contrats d'assurance (TSA) Taxe sur les salaires Taxe sur les véhicules de société (TVS) Majorations et pénalités nettes Charges liées au non-recouvrement Sur cotisations sociales Sur CSG Sur impôts, taxes et autres contributions TRANSFERTS RECUS NETS AUTRES PRODUITS NETS RESULTAT NET |  |  |  |  |
 
-Note : le montant des cotisations sociales des salariés ne correspond pas au montant affiché dans la fiche 1.2 en raison de la consolidation ici des
+- **Note** : le montant des cotisations sociales des salariés ne correspond pas au montant affiché dans la fiche 1.2 en raison de la consolidation ici des
 <!-- /tableau -->
 
 cotisations et des produits de CSG assis sur les revenus des employés et personnels de maison qui sont pris en charge par la CNAF au titre de la prestation d’accueil du jeune enfant (PAJE).
@@ -7250,7 +7034,7 @@ cotisations et des produits de CSG assis sur les revenus des employés et person
 ###### Tableau 2 ● Contribution des facteurs à l’évolution des charges et des produits nets de la CNAF
 
 <!-- tableau id=p169-t560 pages=169 -->
-en points
+- **Titre** : en points
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -7276,7 +7060,6 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 170 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 168 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Une hausse des produits modérée par le ralentissement de l’inflation
 
@@ -7296,14 +7079,12 @@ La hausse de cet agrégat proviendrait du dynamisme d’une part de la taxe spé
 
 <!-- p. 171 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 169 -->
 
 Encadré 1 ● Les modifications du financement de la CNAF depuis 2016 Dans le cadre de la seconde phase du pacte de responsabilité, la LFSS pour 2016 a étendu la baisse de taux de cotisations famille aux salaires compris entre 1,6 et 3,5 SMIC à compter du 1er avril 2016. Un nouveau transfert de charges vers l’Etat est venu compenser cette perte, mais également le tarissement de la recette des caisses de congés payés et les pertes relatives aux attributions gratuites d’actions, induites par la loi pour la croissance, l'activité et l'égalité des chances économiques. Les allocations logement à caractère familial ainsi que les dépenses afférentes à la protection juridique des majeurs ne font donc dorénavant plus partie du périmètre des dépenses de la CNAF. A l’instar de 2015, pour assurer la neutralité, des transferts internes à la sécurité sociale ont été prévus par la LFSS pour 2016 : la CNAF a ainsi rétrocédé tous les prélèvements assis sur les revenus du capital. Il était par ailleurs attendu de ces transferts qu’ils permettent d’assurer la mise en conformité avec le droit européen de l’affectation des recettes assises sur les revenus du capital à des prestations non-contributives. Elle a également vu sa quote-part de CSG assise sur les revenus d’activité et de remplacement diminuer d’un montant équivalent en prévision du surcroît de taxe sur les salaires dont sa part a été augmentée. En 2017, l’effet en année pleine de l’extension de la baisse de taux de cotisations aux salaires compris entre 1,6 et 3,5 SMIC et de la disparition de la recette issue des caisses de congés payés a été neutralisé via la compensation par l’Etat d’exonérations auparavant non compensées. De plus, la CNAF s’est vu réaffecter intégralement le rendement de la taxe sur les véhicules de société et a bénéficié de la modification du fait générateur de cette taxe. Sa part de taxe sur les salaires a été sensiblement augmentée en contrepartie du transfert à la CNAM de ses droits de consommation sur les tabacs, et d’une baisse de sa fraction de TSA en faveur de la CNAM et du fonds CMU. La LFSS pour 2018 a instauré une baisse de 2,15 points des cotisations famille assises sur les revenus des actifs non-salariés en contrepartie de la hausse de 1,7 point de la CSG. Cette baisse de recettes a été en partie compensée par une hausse de la fraction de la taxe sur les salaires affectée à la CNAF. A cette mesure s’ajoutent le « verdissement » du barème de la taxe sur les véhicules de société et la suppression de la quatrième tranche de la taxe sur les salaires, les effets de ces mesures se compensant globalement. Enfin, la CNAF a pâti de la non-compensation du crédit d’impôt sur la taxe sur les salaires (CITS), à hauteur de sa quote-part (-0,3 M€). La LFSS pour 2019 a effectué des réaffectations de recettes. Ainsi, une fraction de la taxe sur les salaires de la CNAF est transférée, d’une part, à la CNAV en compensation de la perte de recettes induite par les exonérations sur les heures supplémentaires, et d’autre part, à l’Acoss au titre de sa mission de compensation à l’Agirc-Arrco des pertes de recettes induites par le renforcement des allègements généraux. En contrepartie, la branche perçoit de la CSG assise sur les revenus d’activité et de remplacement en provenance de la CNAM. La LFSS pour 2021 a créé la 5ème branche de la Sécurité sociale en intégrant la CNSA au régime général. Cette création s’est accompagnée de réaffectations de dépenses et de recettes. Ainsi, les dépenses d’AEEH ne sont désormais plus à la charge de la CNAF ; en contrepartie, la fraction de taxe sur les salaires affectée à la CNAF a été réduite de 9,1 points en 2021 (cf. fiches 1.1, 2.1 et 4.7). La LFSS pour 2022 a instauré un transfert ponctuel, propre à l’année 2022, de taxe sur les salaires à la CNAM visant à compenser à celle-ci le coût des indemnités journalières dérogatoires pour garde d’enfants durant la période d’épidémie, pour environ 1,2 Md€. La LFSS pour 2023 a transféré à la CNAF de façon pérenne 60% du coût des indemnités journalières maternité, fraction représentative de celui du congé maternité post-natal, pour environ 2,1 Md€. La LFSS pour 2024 a instauré un gel du point de sortie en euros du « bandeau » de cotisations famille à taux réduit de 3,45%, engendrant 0,1 Md€ de cotisations supplémentaires sur le secteur privé en 2024. En contrepartie, la LFSS a réduit l’affectation de la taxe sur les salaires à la branche famille (de 16,9% à 15,8%) afin de transférer à la branche vieillesse l’intégralité de ce produit supplémentaire. La LFSS pour 2025 a introduit deux mesures visant à réduire le coût des allègements généraux (-0,5 Md€, en plus de la montée en charge de la mesure de gel de la LFSS 2024 qui s’élèverait à -0,2 Md€ en 2025) : l'intégration de la prime de partage de la valeur (PPV) au calcul de la réduction générale dégressive jusqu’à 1,6 SMIC et l'abaissement de 3,5 à 3,3 SMIC du point de sortie du « bandeau » de cotisations famille à taux réduit. Par ailleurs, deux autres mesures permettent à la branche de dégager des gains : l'augmentation de la contribution sur les attributions gratuites d’action (AGA ; +0,4 Md€) et la hausse de la taxe sur les jeux (+0,05 Md€). Comme dans la LFSS précédente, ces économies ont cependant été rétrocédées en grande partie à la CNAV (gains des mesures portant sur le « bandeau » de cotisations famille à taux réduit et les AGA) et à la CNAM (gain de la hausse de la taxe sur les jeux), via une réduction de la quote-part de la taxe sur les salaires affectée à la CNAF, qui passe de 15,8% en 2024 à 10,7% en 2025.
 
 ### 4.6 • Les comptes de la CNAF
 
 <!-- p. 172 -->
-<!-- pied-page: 170 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.7 Les comptes de la CNSA
 
@@ -7327,12 +7108,11 @@ Les dépenses les plus dynamiques seraient les prestations au titre de l’OGD (
 
 <!-- p. 173 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 171 -->
 
 ###### Tableau 1 ● Contributions des principaux facteurs à la croissance annuelle des charges et des produits nets
 
 <!-- tableau id=p173-t097 pages=173 -->
-En points
+- **Titre** : En points
 
 |  | 2023 | 2024 | 2024 pro forma | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -7384,7 +7164,6 @@ Encadré 2 ● Financement des établissements et services médico-sociaux (ESMS
 
 <!-- p. 174 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 172 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Les dépenses de prestations d’AEEH marqueraient le pas (+3,8% après 8,2% en 2024), après les fortes évolutions liées à la mise en place du dispositif.
 
@@ -7406,7 +7185,6 @@ Les recettes de CSG sur les revenus d’activité reculeraient (-2,4%) sous l’
 
 <!-- p. 175 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 173 -->
 
 ###### Graphique 1 ● Répartition des charges nettes de la CNSA en 2025
 
@@ -7419,7 +7197,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 2 ● Évolution des charges et des produits nets de la CNSA
 
 <!-- tableau id=p175-t321 pages=175 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 | 2024 | % | 2024 pro forma | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7462,7 +7240,6 @@ En millions d’euros
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- pied-page: 174 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.8 Régime agricole des salariés
 
@@ -7494,14 +7271,13 @@ Les produits ralentiraient également (+2,0% après +3,1% en 2025). La hausse at
 
 <!-- p. 177 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 175 -->
 
 ###### Tableau 1 ● Données générales – branche vieillesse du régime agricole des salariés
 
 Effectifs en moyenne annuelle et montants en millions d'euros
 
 <!-- tableau id=p177-t087 pages=177 -->
-2023 % 2024 % 2025 (p) % 2026 (p) %
+- **Titre** : 2023 % 2024 % 2025 (p) % 2026 (p) %
 
 |  |
 | --- |
@@ -7517,15 +7293,15 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 ###### Tableau 2 ● Branche vieillesse du régime agricole des salariés
 
 <!-- tableau id=p177-t234 pages=177 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | CHARGES NETTES (avant transfert d'équilibrage) PRESTATIONS SOCIALES NETTES Prestations légales nettes Prestations légales « vieillesse » Droits propres Avantages principaux hors majorations Minimum vieillesse Majorations Droits dérivés Avantages principaux hors majorations Minimum vieillesse Majorations Prestations légales « veuvage » Dotations nettes aux provisions et pertes sur créances Prestations extralégales nettes CHARGES DE GESTION COURANTE › PRODUITS NETS (avant transfert d'équilibrage) COTISATIONS, CONTRIBUTIONS ET IMPÔTS NETS › Cotisations sociales brutes Cotisations prises en charge par l’État Majorations et pénalités Charges liées au non recouvrement TRANSFERTS NETS Transferts entre régimes de base Compensation démographique Prises en charge de prestations Transferts des régimes de base avec les fonds Prises en charge de cotisations par le FSV (CNAV à partir de 2026) Prises en charge de prestations par le FSV (CNAV à partir de 2026) AUTRES PRODUITS NETS | 2023 › 6 955 6 840 6 831 6 805 5 903 5 563 132 208 902 839 6 56 2 24 9 114 › 6 809 3 569 › 3 348 7,0 241 -10,3 4 ++ - 2 4 --3 198 -0,4 2 606 6,6 2 597 6,6 9 17,1 593 -22,6 214 -47,3 379 5,3 42 48,0 | % › 5,3 5,3 5,4 4,9 5,8 5,7 11,3 4,0 -0,6 -0,5 -5,5 -1,6 -12,6 ++ -12,5 0,0 › 2,3 4,4 › 3 348 7,0 241 -10,3 4 ++ - 2 4 --3 198 -0,4 2 606 6,6 2 597 6,6 9 17,1 593 -22,6 214 -47,3 379 5,3 42 48,0 | 2024 › 7 460 7,3 7 333 7,2 7 324 7,2 7 338 7,8 6 423 8,8 5 964 7,2 151 14,0 308 47,9 915 1,5 852 1,6 6 -2,8 57 1,2 2 -10,9 - 1 6 --9 8,7 126 9,7 7 039 3,4 3 821 7,1 › 3 535 5,6 283 17,8 9 ++ - 5 ++ 3 176 -0,7 2 585 -0,8 2 573 -0,9 12 33,7 591 -0,2 1 81 -15,4 411 8,3 41 -1,2 | % › 7 460 7,3 7 333 7,2 7 324 7,2 7 338 7,8 6 423 8,8 5 964 7,2 151 14,0 308 47,9 915 1,5 852 1,6 6 -2,8 57 1,2 2 -10,9 - 1 6 --9 8,7 126 9,7 7 039 3,4 3 821 7,1 › 3 535 5,6 283 17,8 9 ++ - 5 ++ 3 176 -0,7 2 585 -0,8 2 573 -0,9 12 33,7 591 -0,2 1 81 -15,4 411 8,3 41 -1,2 | 2025 (p) › 7 711 3,4 7 585 3,4 7 576 3,4 7 571 3,2 6 688 4,1 6 291 5,5 166 10,1 231 -25,2 883 -3,6 822 -3,6 6 -3,7 55 -3,0 2 -3,4 4 ++ 9 -1,9 125 -0,2 7 257 3,1 3 962 3,7 › 3 678 4,0 291 2,7 9 4,0 - 1 6 --3 256 2,5 2 556 -1,1 2 547 -1,0 10 -21,6 700 18,4 260 44,0 440 7,2 39 -6,2 | % › 7 711 3,4 7 585 3,4 7 576 3,4 7 571 3,2 6 688 4,1 6 291 5,5 166 10,1 231 -25,2 883 -3,6 822 -3,6 6 -3,7 55 -3,0 2 -3,4 4 ++ 9 -1,9 125 -0,2 7 257 3,1 3 962 3,7 › 3 678 4,0 291 2,7 9 4,0 - 1 6 --3 256 2,5 2 556 -1,1 2 547 -1,0 10 -21,6 700 18,4 260 44,0 440 7,2 39 -6,2 | 2026 (p) › 7 895 2,4 7 768 2,4 7 759 2,4 7 754 2,4 6 893 3,1 6 464 2,7 188 13,5 240 4,3 861 -2,4 802 -2,5 6 -2,3 54 -2,2 2 -5,4 3 -8,4 9 -1,9 126 0,9 7 402 2,0 4 106 3,7 › 3 816 3,7 297 2,2 10 7,1 - 1 6 -1,5 3 259 0,1 2 523 -1,3 2 509 -1,5 13 38,4 736 5,2 266 2,3 470 6,9 37 -5,6 | % › 7 895 2,4 7 768 2,4 7 759 2,4 7 754 2,4 6 893 3,1 6 464 2,7 188 13,5 240 4,3 861 -2,4 802 -2,5 6 -2,3 54 -2,2 2 -5,4 3 -8,4 9 -1,9 126 0,9 7 402 2,0 4 106 3,7 › 3 816 3,7 297 2,2 10 7,1 - 1 6 -1,5 3 259 0,1 2 523 -1,3 2 509 -1,5 13 38,4 736 5,2 266 2,3 470 6,9 37 -5,6 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RÉSULTAT NET (avant transfert d'équilibrage) - 146 - 421 - 4 54 - 4 93 |  |  |  |  |  |  |  |  |
 | Transfert d'équilibrage | 146 |  | 421 |  | 454 |  | 493 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – CCMSA
+- **Source** : DSS/SDEPF/6A – CCMSA
+<!-- /tableau -->
 
 ### 4.8 • Régime agricole des salariés
 
@@ -7582,7 +7358,6 @@ Evolution des droits propres
 Source : DSS/SDEPF/6A – CCMSA
 
 <!-- p. 178 -->
-<!-- pied-page: 176 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.9 Régime des exploitants agricoles
 
@@ -7608,14 +7383,13 @@ Les recettes du régime seraient quasiment stables en 2026 (-0,2%). Les cotisati
 
 <!-- p. 179 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 177 -->
 
 ###### Tableau 1 ● Données générales du risque vieillesse du régime de base
 
 Effectifs en moyenne annuelle et montants en millions d'euros
 
 <!-- tableau id=p179-t089 pages=179 -->
-2023 % 2024 % 2025 (p) % 2026 (p) %
+- **Titre** : 2023 % 2024 % 2025 (p) % 2026 (p) %
 
 |  |  |
 | --- | --- |
@@ -7626,13 +7400,13 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 | › CHARGES NETTES | 6 802 -0,1 6 937 2,0 6 862 -1,1 6 721 -2,0 |
 | › RÉSULTAT NET | 192 113 246 372 |
 
-Source : DSS/SDEPF/6A – CCMSA
+- **Source** : DSS/SDEPF/6A – CCMSA
 <!-- /tableau -->
 
 ###### Tableau 2 ● Évolution des charges et produits nets du risque vieillesse du régime de base
 
 <!-- tableau id=p179-t230 pages=179 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 | % | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7645,9 +7419,9 @@ En millions d’euros
 | PRODUITS NETS COTISATIONS, CONTRIBUTIONS ET IMPÔTS NETS Cotisations sociales brutes Cotisations prises en charge par l’État Majoration et pénalités Contributions, impôts et taxes (taxes alcools et boissons non alc.) Charges liées au non recouvrement TRANSFERTS NETS Transferts entre régimes de base Compensation démographique Prises en charge de prestations Transferts des régimes de base avec les fonds |  |  |  |  |  |  |  |  |
 | › AUTRES PRODUITS NETS | 52 | 30,5 | 63 | 21,1 | 62 | -1,6 | 64 | 1,9 |
 | › RÉSULTAT NET | 192 |  | 113 |  | 246 |  | 372 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – CCMSA
+- **Source** : DSS/SDEPF/6A – CCMSA
+<!-- /tableau -->
 
 ##### Graphique 1 ● Décomposition de l’évolution des pensions de droit propre
 
@@ -7694,7 +7468,6 @@ Evolution des droits propres
 Source : DSS/SDEPF/6A – CCMSA
 
 <!-- p. 180 -->
-<!-- pied-page: 178 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.10 Régime des fonctionnaires civils et militaires de l’État (FPE)
 
@@ -7726,14 +7499,13 @@ Les cotisations diminueraient légèrement (-0,1%), sous l’effet du repli des 
 
 <!-- p. 181 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 179 -->
 
 ###### Tableau 1 ● Données générales du risque vieillesse
 
 Effectifs en moyenne annuelle et montants en millions d'euros
 
 <!-- tableau id=p181-t089 pages=181 -->
-2023 2024 % 2025 (p) % 2026 (p) %
+- **Titre** : 2023 2024 % 2025 (p) % 2026 (p) %
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7744,13 +7516,13 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 | Charges nettes | 60 220 63 702 | 5,8 | 65 203 | 2,4 | 65 759 | 0,9 |
 | Résultat net | 0 0 |  | 0 |  | 0 |  |
 
-Source : DSS/SDEPF/6A - SRE et Direction du budget
+- **Source** : DSS/SDEPF/6A - SRE et Direction du budget
 <!-- /tableau -->
 
 ###### Tableau 2 ● Évolution des charges et produits nets du risque vieillesse
 
 <!-- tableau id=p181-t226 pages=181 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7861,7 +7633,6 @@ Source : DSS/SDEPF/6A- SRE et Direction du budget Note de lecture : la hausse de
 Source : DSS/SDEPF/6A et SRE
 
 <!-- p. 182 -->
-<!-- pied-page: 180 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.11 Régime spécial des fonctionnaires territoriaux et hospitaliers (CNRACL)
 
@@ -7891,14 +7662,13 @@ La loi du 7 août 2020 relative à la dette sociale et à l’autonomie a organi
 
 <!-- p. 183 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 181 -->
 
 ###### Tableau 1 ● Données générales de la branche vieillesse de la CNRACL
 
 Effectifs en moyenne annuelle et montants en millions d'euros
 
 <!-- tableau id=p183-t089 pages=183 -->
-2023 2024 % 2025 (p) % 2026 (p) %
+- **Titre** : 2023 2024 % 2025 (p) % 2026 (p) %
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7907,13 +7677,13 @@ Effectifs en moyenne annuelle et montants en millions d'euros
 | Produits nets de la branche viellesse 24 440 Charges nettes de la branche vieillesse 26 963 | 25 921 28 943 | 6,1 7,3 | 27 851 30 162 | 7,4 4,2 | 29 559 31 034 | 6,1 2,9 |
 | Résultat net -2 523 | -3 022 |  | -2 310 |  | -1 475 |  |
 
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
 <!-- /tableau -->
 
 ###### Tableau 2 ● Évolution des charges et produits nets de la branche vieillesse
 
 <!-- tableau id=p183-t221 pages=183 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8020,7 +7790,6 @@ Effectifs Revalorisation Pension moyenne Droits propres
 Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
 
 <!-- p. 184 -->
-<!-- pied-page: 182 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.12 Régime spécial des agents de la SNCF
 
@@ -8048,12 +7817,9 @@ Les transferts reçus ont fortement augmenté en 2024 (+24%), conséquence de la
 
 <!-- p. 185 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 183 -->
-
-###### Tableau 1 ● Données générales
 
 <!-- tableau id=p185-t070 pages=185 -->
-Tableau 1 ● Données générales
+- **Titre** : Tableau 1 ● Données générales
 
 |  | 2023 | % | Effectifs en moyenne annuelle › 2024 |  | Effectifs en moyenne annuelle › % 2025 (p) | et montants en millions d’euros | et montants en millions d’euros › % 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8069,14 +7835,14 @@ Tableau 1 ● Données générales
 | RÉSULTAT NET (avant mécanismes d'équilibrage) | -3 245 |  | -3 322 |  | -3 586 |  | -3 539 |  |
 | Subvention / dotation d'équilibre viellesse | 3 245 | 0,2 | 3 322 | 2,4 | 3 586 | 7,9 | 3 539 | -1,3 |
 | RÉSULTAT NET (après mécanismes d'équilibrage) | 0 |  | 0 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CPRPSNCF
+- **Source** : DSS/SDEPF/6A et CPRPSNCF
+<!-- /tableau -->
 
 ###### Tableau 2 ●Branche vieillesse
 
 <!-- tableau id=p185-t294 pages=185 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8087,16 +7853,14 @@ En millions d’euros
 | ›› PRODUITS NETS (avant subventions d'équilibre) Cotisations, impôts et produits affectés - nets | 2 155 3,4 1 944 -0,6 | 2 268 5,2 2 015 3,7 | 2 040 -10,0 2 007 -0,4 | 2 052 0,6 2 019 0,6 |
 | › Cotisations sociales - brutes Cotisations patronales brutes Cotisations salariales brutes Cotisations prises en chage par l'etat - brutes Charges liées au non recouvrement | 1 944 -0,5 1 520 -1,7 424 3,8 0,0 --0 - | 2 015 3,7 1 571 3,4 444 4,7 0,0 --0 - | 2 007 -0,4 1 550 -1,4 457 3,1 0,0 - 0 - | 2 019 0,6 1 547 -0,2 472 3,2 0,0 - 0 - |
 | › Transferts Compensation démographique Transfert spécifique en provenance de la CNAV Transferts avec les régimes complémentaires Autres produits RÉSULTAT NET (avant subventions d'équilibre) Subventions d'équilibre RÉSULTAT NET (après subventions d'équilibre) | 181 ++ 86 37,6 53 ++ 42 ++ 31 7,2 -3 245 3 245 -2,7 0 | 224 24,0 86 0,3 78 47,1 60 43,5 29 -5,8 -3 322 3 322 2,4 0 | 0 --0 --0 --0 --33 13,7 -3 586 3 586 7,9 0 | 0 -1,1 0 - 0 - 0 - 33 0,2 -3 539 3 539 -1,3 0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CPRPSNCF.
+- **Source** : DSS/SDEPF/6A et CPRPSNCF.
+<!-- /tableau -->
 
 ### 4.12 • Régime spécial des agents de la SNCF
 
-###### Tableau 3 ●Taux de cotisations de la branche vieillesse depuis 2022
-
 <!-- tableau id=p185-t564 pages=185 -->
-Tableau 3 ●Taux de cotisations de la branche vieillesse depuis 2022
+- **Titre** : Tableau 3 ●Taux de cotisations de la branche vieillesse depuis 2022
 
 |  | 2022 | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -8110,7 +7874,6 @@ Tableau 3 ●Taux de cotisations de la branche vieillesse depuis 2022
 (*) Les taux T1 présentés sur cette ligne correspondent au taux en vigueur au moment de l’appel de cotisations. (**) Les taux T1 présentés ici sont les taux définitifs à la suite de l’arrêté du 9 décembre 2022 qui a fixé le taux définitif pour 2021 et établi le taux provisionnel de l’année 2022, l’arrêté du 6 décembre 2023 qui a fixé le taux définitif pour 2022 et établi le taux provisionnel de l’année 2023 et l’arrêté du 12 décembre 2024 qui a fixé le taux définitif pour 2023 et établi le taux provisionnel de l’année 2024.
 
 <!-- p. 186 -->
-<!-- pied-page: 184 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.13 Régime spécial des industries électriques et gazières (CNIEG)
 
@@ -8134,14 +7897,13 @@ Le fléchissement de l’augmentation des produits (+0,8% après +3,0%) serait l
 
 <!-- p. 187 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 185 -->
 
 ###### Tableau 1 ● Données générales du risque vieillesse
 
 Effectifs en moyenne annuelle et montants en millions
 
 <!-- tableau id=p187-t123 pages=187 -->
-2023 2024 % 2025 (p) % 2026 (p) %
+- **Titre** : 2023 2024 % 2025 (p) % 2026 (p) %
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8153,13 +7915,13 @@ Effectifs en moyenne annuelle et montants en millions
 | dont prestations légales vieillesse nettes Poids des prestations dans l'ensemble des charges | 5 558 64,4% | 5,8 5 880 65,3% | 2,9 6 050 69,8% | 6 106 0,9 70,2% |
 | Résultat net | 207 | 0,9 298 | 6,7 914 | 955 0,4 |
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
 <!-- /tableau -->
 
 ###### Tableau 2 ● Évolution des charges et produits nets du risque vieillesse de la CNIEG
 
 <!-- tableau id=p187-t299 pages=187 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2023 | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8198,10 +7960,8 @@ Source : DSS/SDEPF/6A et CNIEG
 
 ###### Graphique 1 ● Contribution des différents facteurs à l’évolution des droits propres
 
-###### Tableau 3 ● Évolution des pensions de retraite versées selon leur mode de financement
-
 <!-- tableau id=p187-t641 pages=187 -->
-Tableau 3 ● Évolution des pensions de retraite versées selon leur mode de financement
+- **Titre** : Tableau 3 ● Évolution des pensions de retraite versées selon leur mode de financement
 
 |  | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8252,7 +8012,6 @@ Effectifs Revalorisation Pension moyenne Droits propres
 Source : DSS/SDEPF/6A et CNIEG
 
 <!-- p. 188 -->
-<!-- pied-page: 186 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.14 Caisse nationale d’assurance vieillesse des professions libérales
 
@@ -8278,14 +8037,13 @@ En définitive, avec une croissance des produits (+8,7%) nettement supérieure �
 
 <!-- p. 189 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 187 -->
 
 ###### Tableau 1 ● CNAVPL - Données générales
 
 Effectif en moyenne annuelle et montants en millions d’euros
 
 <!-- tableau id=p189-t088 pages=189 -->
-2023 2024 % 2025 (p) % 2026 (p) %
+- **Titre** : 2023 2024 % 2025 (p) % 2026 (p) %
 
 |  |  |
 | --- | --- |
@@ -8298,13 +8056,13 @@ Effectif en moyenne annuelle et montants en millions d’euros
 | › dont prestations nettes dont droits propres dont droits dérivés dont transfert de compensation démographique Poids des prestations dans l'ensemble des charges | 2 172 2 398 10,4 2 582 7,6 2 749 6,5 2 042 2 263 10,8 2 442 7,9 2 607 6,8 130 136 4,3 139 2,6 141 1,4 351 320 -8,7 173 -46,0 58 -66,2 82,7% 84,8% 91,1% 95,2% |
 | › RÉSULTAT NET | 422 407 312 534 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Tableau 2 ● Régime de base de la CNAVPL
 
 <!-- tableau id=p189-t261 pages=189 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | CHARGES NETTES | 2023 2 627 | 2024 2 829 | % | 2025 (p) 2 833 | % 0,2 | 2026 (p) 2 887 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8330,10 +8088,8 @@ Source : DSS/SDEPF/6A
 
 Graphique 1 ● Évolution de la dynamique des prestations de droit propre et de ses principaux déterminants entre 2024 et 2026
 
-###### Tableau 3 ● Contribution des facteurs à l’augmentation des charges et des produits entre 2024 et 2026
-
 <!-- tableau id=p189-t557 pages=189 -->
-Tableau 3 ● Contribution des facteurs à l’augmentation des charges et des produits entre 2024 et 2026
+- **Titre** : Tableau 3 ● Contribution des facteurs à l’augmentation des charges et des produits entre 2024 et 2026
 
 |  | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- |
@@ -8384,20 +8140,17 @@ Source : DSS/SDEPF/6A
 
 Source : DSS/SDEPF/6A
 
-###### Tableau 4 ● Évolution du ratio cotisants / bénéficiaires sur la période 2022-2026
-
 <!-- tableau id=p189-t725 pages=189 -->
-Tableau 4 ● Évolution du ratio cotisants / bénéficiaires sur la période 2022-2026
+- **Titre** : Tableau 4 ● Évolution du ratio cotisants / bénéficiaires sur la période 2022-2026
 
 |  | 2022 | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- | --- |
 | Cotisants vieillesse (professions libéral Bénéficiaires vieillesse ratio cotisants/bénéficiaires | 685 372 457 465 1,50 | 686 400 484 649 1,42 | 680 693 515 646 1,32 | 679 151 543 810 1,25 | 677 656 573 993 1,18 |
+
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A
-
 <!-- p. 190 -->
-<!-- pied-page: 188 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.15 Les autres régimes de la branche vieillesse de base
 
@@ -8408,7 +8161,7 @@ En 2024, ces régimes ont représenté une dépense totale de 9,1 Md€ et compt
 ###### Tableau 1 ● Charges nettes, soldes et effectifs des autres régimes vieillesse de base en 2024
 
 <!-- tableau id=p190-t365 pages=190 -->
-effectifs en fin d’année
+- **Titre** : effectifs en fin d’année
 
 |  | Charges nettes (M€) | Solde (M€) | Branche vieillesse et invalidité bénéficiaires | cotisants |
 | --- | --- | --- | --- | --- |
@@ -8438,7 +8191,7 @@ effectifs en fin d’année
 ###### Tableau 2 ● Données générales des autres régimes vieillesse de base
 
 <!-- tableau id=p190-t657 pages=190 -->
-en millions d’euros et effectifs en fin d’année
+- **Titre** : en millions d’euros et effectifs en fin d’année
 
 |  | 2023 | % | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8453,12 +8206,11 @@ en millions d’euros et effectifs en fin d’année
 | Poids des prestations dans l'ensemble des charges | 95,8% |  | 95,0% |  | 96,3% |  | 96,3% |  |
 | Résultat net | 432 |  | 239 |  | 103 |  | 122 |  |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 191 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 189 -->
 
 ###### Tableau 3 ● Charges et produits nets des autres régimes vieillesse de base
 
@@ -8470,14 +8222,14 @@ en millions d’euros
 | Cotisations, impôts et produits affectés - nets Cotisations sociales - brutes Cotisations prises en charge par l'Etat - brutes Impôts, taxes et autres contributions sociales - brutes Contributions d'équilibre de l'employeur principal Charges liées au non recouvrement Transferts Compensations Transferts d'équilibrage Transferts des régimes de base avec fonds concourant au financement dont Prise en charge par le FSV du minimum vieillesse Contributions publiques Autres produits | 3 326 0,3 2 648 -0,1 50 30,1 121 -1,6 507 3,6 0 --5 494 1,7 397 0,8 65 -11,4 686 0,3 686 0,3 4 344 2,2 264 ++ | 3 201 -3,8 2 594 -2,0 47 -5,9 123 1,2 446 -11,9 -9 --5 693 3,6 422 6,4 66 2,5 732 6,6 731 6,6 4 470 2,9 439 ++ | 3 118 -2,6 2 553 -1,6 31 -33,3 129 5,2 412 -7,7 -8 -20,7 5 726 0,6 225 -46,6 2 162 ++ 752 2,7 751 2,7 2 587 -42,1 340 -22,6 | 3 108 -0,3 2 529 -0,9 31 -0,4 136 5,5 419 1,7 -8 0,1 5 767 0,7 239 5,9 2 141 -0,9 759 1,0 759 1,0 2 628 1,6 341 0,3 |
 | --- | --- | --- | --- | --- |
 | RESULTAT NET | 432 | 239 | 103 | 122 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 4 ● Montants des mécanismes d'équilibrage* des autres régimes vieillesse de base
 
 <!-- tableau id=p191-t480 pages=191 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) | eillesse de |
 | --- | --- | --- | --- | --- | --- |
@@ -8485,15 +8237,14 @@ en millions d’euros
 | Service de l’allocation de solidarité aux personnes âgées - SASPA Établissement national des invalides de la marine - ENIM Ex-SEITA Assemblée nationale Caisse d’assurance vieillesse, invalidité et maladie des cultes - CAVIMAC Caisse de retraites des personnels de l’Opéra national de Paris - CROP Régime d’indemnisation des sapeurs-pompiers volontaires - RISP Caisse de retraites des personnels de la Comédie Française - CRPCF Caisse de retraites des régies férroviares d'outre-mer - CRRFOM Préfecture du haut-Rhin - PREF HR Caisse de retraite du chemin de fer franco éthiopien - CRCFE Caisse nationale des barreaux français - CNBF Caisse de retraite et de prévoyance des clercs et employés de notaires - CRPCEN | 659 501 133 98 65 19 12 4,4 0,8 0,05 0,00 0 0 | 706 440 135 104 66 23 12 4,6 0,7 0,04 0,02 0 0 | 725 393 131 107 69 25 12 4,8 0,7 0,02 0,02 0 0 | 733 399 128 108 69 25 12 4,9 0,6 0,02 0,02 0 0 | utres régimes de la branche vi |
 | Montants total des mécanismes d'équilibrages * 5 569 5 682 5 867 5 901 |  |  |  |  |  |
 | Evolution | 1,9% | 2,0% | 3,3% | 0,6% |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 * Les mécanismes d'équilibrage consistent en une prise en charge des prestations par un organisme tiers (FSV puis la CNAV à partir de 2026 pour le SASPA), en une contribution de l'employeur (Banque de France), en une intégration financière au régime général (CAVIMAC), en un transfert d’équilibrage de la CNAV (à partir de 2025 pour la RATP, la CANSSM et l’ex. SEITA) ou en une subvention d'équilibre de l’État.
 
 <!-- p. 192 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 190 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### FSPOEIE : une contribution d’équilibre en voie de stabilisation
 
@@ -8519,7 +8270,6 @@ En 2026, la subvention d’équilibre de la CNAV serait en baisse de 47 M€ pou
 
 <!-- p. 193 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 191 -->
 
 ###### Tableau 5 ● FSPOEIE– Évolution des charges et produits nets
 
@@ -8560,7 +8310,7 @@ Source : DSS/SDEPF/6A.
 ###### Tableau 6 ● RATP– Évolution des charges et produits nets
 
 <!-- tableau id=p193-t287 pages=193 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2023 | % | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8590,7 +8340,7 @@ Source : DSS/SDEPF/6A.
 ###### Tableau 7 ● CANSSM– Évolution des charges et produits nets
 
 <!-- tableau id=p193-t516 pages=193 -->
-en millions d’euro
+- **Titre** : en millions d’euro
 
 |  | 2023 | % | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8619,7 +8369,6 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 194 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 192 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### ENIM : un besoin de financement qui continuerait de croître
 
@@ -8649,7 +8398,6 @@ En 2026, les dépenses augmenteraient plus modérément (+1,0%) à cause du rale
 
 <!-- p. 195 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 193 -->
 
 ###### Tableau 8 ● ENIM – Évolution des charges et produits nets
 
@@ -8704,7 +8452,7 @@ Source : DSS/SDEPF/6A.
 ###### Tableau 9 ● CRPCEN – Évolution des charges et produits nets
 
 <!-- tableau id=p195-t379 pages=195 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2023 | % | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8734,7 +8482,7 @@ Source : DSS/SDEPF/6A.
 ###### Tableau 10 ● SASPA – Évolution des charges et produits nets
 
 <!-- tableau id=p195-t619 pages=195 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2023 | % | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8749,13 +8497,12 @@ en millions d’euros
 | Au titre du minimum vieillesse | 659 | 0,6 | 706 | 7,0 | 725 | 2,8 | 733 | 1,0 |
 | Autres produits | 12 | 12,5 | 8 | -38,0 | 8 | 2,3 | 8 | 1,0 |
 | RESULTAT NET | 0 |  | 0 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 <!-- p. 196 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: 194 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Banque de France : une contribution d’équilibre de l’employeur qui diminue
 
@@ -8785,7 +8532,6 @@ En 2026, la contribution de la CNAV resterait stable. Les prestations vieillesse
 
 <!-- p. 197 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 195 -->
 
 ###### Tableau 11 ● Banque de France – Évolution des charges et produits nets
 
@@ -8860,7 +8606,7 @@ Source : DSS/SDEPF/6A.
 ###### Tableau 13 ● CAVIMAC – Évolution des charges et produits nets
 
 <!-- tableau id=p197-t552 pages=197 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2023 | % | 2024 | % | 2025 (p) | % | 2026 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8878,12 +8624,11 @@ en millions d’euros
 | Transferts des régimes de base avec fonds concourant au financement | 15 | -8,9 | 14 | -4,9 | 15 | 3,0 | 15 | 3,0 |
 | Autres produits | 1 | \++ | 1 | -- | 1 | 2,8 | 1 | 2,8 |
 | RESULTAT NET | 0 |  | 0 |  | 0 |  | 0 |  |
+
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
-
 <!-- p. 198 -->
-<!-- pied-page: 196 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.16 Les autres comptes maladie
 
@@ -8923,14 +8668,13 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 199 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 197 -->
 
 ###### Tableau 1 ● Les charges et les produits spécifiques des régimes autres que le régime général (en M€)
 
 En millions d’euros
 
 <!-- tableau id=p199-t092 pages=199 -->
-2023 2024 % 2025 (p) % 2026 (p) %
+- **Titre** : 2023 2024 % 2025 (p) % 2026 (p) %
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8950,7 +8694,7 @@ En millions d’euros
 | Transferts d'équilibrage CNMSS Régime des exploitants agricoles CAVIMAC ENIM CPRP SNCF CANSSM CRPCEN | 352 9 2 1 9 124 128 79 | 320 -9,2 9 3,0 -4 --1 11,1 11 23,7 128 2,8 96 -25,5 79 0,3 | 328 2,6 10 3,6 -7 ++ 1 -1,5 12 5,7 129 1,3 101 5,2 82 4,2 | 340 3,6 10 2,8 0 --1 3,0 12 0,0 129 0,1 103 2,4 84 2,4 |
 | RESULTAT NET (après transferts d'équilibrage) | -7 | -2 | 3 | 3 |
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
 ###### Graphique 1 ● Répartition des charges spécifiques par catégorie en 2025
@@ -8982,7 +8726,7 @@ Source : DSS/SDEPF/6A.
 Source : DSS/SDEPF/6A.
 
 <!-- tableau id=p199-t630 pages=199 -->
-Tableau 2 ● Charges PUMa et spécifiques des régimes d’assurance maladie autres que le régime général En millions d’euros
+- **Titre** : Tableau 2 ● Charges PUMa et spécifiques des régimes d’assurance maladie autres que le régime général En millions d’euros
 
 |  | Charges nettes › PUMA › 2023 | Charges nettes › PUMA › 2024 | Charges nettes › PUMA › 2025 (p) | Charges nettes › PUMA › 2026 (p) | Charges nettes › Spécifique › 2023 | Charges nettes › Spécifique › 2024 | Charges nettes › Spécifique › 2025 (p) | Charges nettes › Spécifique › 2026 (p) | Charges nettes › Total › 2023 | Charges nettes › Total › 2024 | Charges nettes › Total › 2025 (p) | Charges nettes › Total › 2026 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8998,12 +8742,11 @@ Tableau 2 ● Charges PUMa et spécifiques des régimes d’assurance maladie au
 | Assemblée nationale | 0 | 0 | 0 | 0 | 28 | 28 | 28 | 28 | 28 | 28 | 28 | 28 |
 | Sénat | 0 | 0 | 0 | 0 | 14 | 14 | 15 | 15 | 14 | 14 | 15 | 15 |
 | TOTAL CHARGES NETTES | 17 796 | 17 205 | 17 751 | 18 093 | 955 | 979 | 999 | 1 007 | 18 750 | 18 183 | 18 750 | 19 100 |
+
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
-
 <!-- p. 200 -->
-<!-- pied-page: 198 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.17 Le risque AT-MP des autres régimes de base
 
@@ -9031,7 +8774,6 @@ Les produits du FATIACL (CNRACL) sont composés à 97% de cotisations et ses dé
 
 <!-- p. 201 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 199 -->
 
 #### Tableau 1 ● Charges nettes, soldes et effectifs des branches AT-MP
 
@@ -9236,7 +8978,6 @@ CHARGES NETTES 1 10,0 1 3,2 1 -2,5 1 -1,8
 Source : DSS/SDEPF/6A et régimes de sécurité sociale
 
 <!-- p. 202 -->
-<!-- pied-page: 200 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 4.18 Les comptes du FSV
 
@@ -9268,12 +9009,11 @@ Le rendement de la CSG assise sur les revenus de remplacement ralentirait lui au
 
 <!-- p. 203 -->
 <!-- entete-page: 4 • Les comptes des régimes de base et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 201 -->
 
 ###### Tableau 1 ● Évolution des charges et produits nets du FSV
 
 <!-- tableau id=p203-t087 pages=203 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | 2023 2024 % 2025 (p) % 2026 (p) % CHARGES NETTES 19 281 20 457 6,1 21 493 5,1 0 --TRANSFERTS NETS 19 169 20 343 6,1 21 379 5,1 0 --Transferts des régimes de base avec les fonds 18 925 20 122 6,3 21 150 5,1 0 --Prises en charge de cotisations 14 519 15 254 5,1 15 997 4,9 0 --Au titre du chômage 11 974 12 581 5,1 13 188 4,8 0 --Au titre de la maladie 2 205 2 333 5,8 2 464 5,6 0 --Au titre de la formation professionnelle 249 241 -3,4 245 1,6 0 --Au titre du service national 38 46 22,0 47 1,6 0 --Au titre des périodes d'activité partielle 0 0 - 0 - 0 - Prises en charge de prestations au titre du minimum vieillesse 4 407 4 868 10,5 5 153 5,8 0 --Transferts avec les régimes complémentaires (au titre du chômage) 244 221 -9,3 228 3,2 0 --AUTRES CHARGES NETTES 112 113 1,3 114 0,8 0 --Frais d’assiette et de recouvrement (FAR) 60 64 6,1 65 1,5 0 --Autres 51 49 -4,4 49 0,0 0 --PRODUITS NETS 20 419 21 551 5,5 21 987 2,0 0 --CONTRIBUTIONS, IMPÔTS ET TAXES NETS 20 414 21 550 5,6 21 985 2,0 0 --CSG brute 20 610 21 730 5,4 22 180 2,1 0 --sur revenus d'activité -2 -1 -45,1 0 -- 0 - sur revenus de remplacement 8 567 8 948 4,5 9 180 2,6 0 --sur revenus du capital 12 045 12 782 6,1 13 000 1,7 0 --sur les revenus du patrimoine 5 199 5 005 -3,7 5 605 12,0 0 --sur les revenus des placements 6 847 7 777 13,6 7 394 -4,9 0 --Contributions sociales diverses 0 -3 ++ 0 -- 0 - Impôts et taxes bruts -1 0 -- 0 -- 0 - Charges liées au non-recouvrement -195 -176 -9,5 -194 10,4 0 --AUTRES PRODUITS NETS 5 2 -- 2 15,0 0 --RÉSULTAT NET 1 138 1 095 494 0 DSS/SDEPF/6A |
 | --- |
@@ -9282,7 +9022,7 @@ En millions d’euros
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
 <!-- tableau id=p203-t382 pages=203 -->
-En points
+- **Titre** : En points
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -9301,9 +9041,9 @@ En points
 | › Impôts et autres contributions | 0,1 | 0,0 | 0,0 | - |
 | › Charges liées au recouvrement | -0,1 | 0,1 | -0,1 | - |
 | › Autres produits nets dont avantages de retraite et de préretraite | 0,1 | 0,0 | 0,0 | - |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ### 4.18 • Les comptes du FSV
 
@@ -9312,7 +9052,6 @@ Source : DSS/SDEPF/6A
 # 5. ELEMENTS COMPLEMENTAIRES
 
 <!-- p. 206 -->
-<!-- pied-page: 204 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 5.1 Vue d’ensemble des transferts
 
@@ -9338,19 +9077,16 @@ financiers entre régimes de base, complémentaires et FSV, les prises en charge
 
 <!-- p. 207 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 205 -->
-
-###### Tableau 1 ● Panorama des flux financiers par catégorie en 2025, avant consolidations
 
 <!-- tableau id=p207-t070 pages=207 -->
-Tableau 1 ● Panorama des flux financiers par catégorie en 2025, avant consolidations
+- **Titre** : Tableau 1 ● Panorama des flux financiers par catégorie en 2025, avant consolidations
 
 | en milliards d'euros |  |  | en milliards d'euros |
 | --- | --- | --- | --- |
 | Transferts Prise en charge de prestations Prise en charge de cotisations Transfert de solidarité démographique Transfert pour participation au financement Equilibrage régime général Contribution de l'Etat Concours aux départements Financement des fonds (maladie, FIVA, etc.) Divers transferts entre régimes vieillesse Divers autres transferts dont transfert sous décalaration AT-MP dont transfert CADES hôpitaux dont sous-compensation des AG Unédic et AA Total Montant des transferts internes Montant des transferts externes Part des transferts externes dans les agrégats de charges et produits | Régimes de base de sécurité sociale versés reçus 11,3 16,4 12,3 27,2 6,3 6,3 6,9 15,0 6,9 6,9 8,1 6,0 8,1 1,3 1,3 7,4 5,1 1,6 1,6 1,3 1,3 0,9 59,5 71,3 20,0 20,0 39,5 51,3 5,9% 8,0% | Régimes complémentaires versés reçus 1,6 0,1 4,1 0,2 0,0 2,3 (*) 1,7 6,6 - - 1,7 6,6 1,3% 5,0% | Fonds de solidarité vieillesse versés reçus 5,2 16,0 0,2 21,4 0,0 - - 21,4 0,0 99,5% 0,0% |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 (*) : notamment transfert versé par la CNIEG à l’Agirc-Arrco au titre de l’adossement
 
@@ -9400,7 +9136,6 @@ Dans cette fiche, les flux présentés sont les flux financiers qu’échangent 
 
 <!-- p. 208 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: 206 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 La CNAM verse des dotations spécifiques aux régimes de la Puma afin d’équilibrer leur solde pour un montant qui s’élèverait à 0,3 Md€ en 2025 (cf. fiche 4.16).
 
@@ -9430,26 +9165,23 @@ Les transferts internes aux régimes de base progresseraient nettement plus en 2
 
 <!-- p. 209 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 207 -->
-
-###### Tableau 2 ● Montants des transferts versés et reçus, après consolidations, par les régimes de base
 
 <!-- tableau id=p209-t070 pages=209 -->
-Tableau 2 ● Montants des transferts versés et reçus, après consolidations, par les régimes de base
+- **Titre** : Tableau 2 ● Montants des transferts versés et reçus, après consolidations, par les régimes de base
 
 | en milliards d’euros › Transferts reçus par les régimes de base Prise en charge de prestations Prise en charge de cotisations Contributions de l'Etat Autres (complémentaires…) Transferts versés par les régimes de base Prise en charge de prestations Prise en charge de cotisations Financement à des fonds (FIVA, fonds maladie,...) Transfert CNSA Transfert sous-compensation Urssaf caisse nationale Autres | 2023 31,7 4,3 14,5 9,9 3,0 20,3 0,1 1,1 8,2 4,9 1,5 4,6 | 2024 % 32,4 2,1 4,6 7,6 15,2 5,1 9,2 -7,2 3,3 10,6 20,7 1,8 0,1 -22,3 0,8 -20,5 8,3 1,4 5,4 11,0 1,2 -16,8 4,8 4,7 | 2025 (p) % 32,7 0,9 4,9 6,5 16,0 4,9 8,1 -11,2 3,6 7,9 20,8 0,9 0,1 -0,5 0,9 3,7 8,1 -2,4 6,0 10,3 0,9 -24,5 4,9 2,0 | en milliards d’euros › 2026 (p) % 6,8 --0,0 --0,0 --3,0 --3,8 6,5 21,5 3,0 0,1 1,3 0,9 4,8 8,2 0,9 6,2 4,7 0,7 -22,8 5,3 8,8 |
 | --- | --- | --- | --- | --- |
 | Solde des transferts | 11,4 | 11,7 | 11,8 | -14,7 |
-<!-- /tableau -->
 
-Source : DSS/SD6A.
+- **Source** : DSS/SD6A.
+<!-- /tableau -->
 
 Dans ce tableau ne sont retracés que les transferts qu’échangent les régimes de base avec d’autres organismes. Le détail des transferts internes est présenté dans le tableau 3.
 
 ###### Tableau 3 ● Évolution des transferts internes aux régimes de base
 
 <!-- tableau id=p209-t319 pages=209 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9459,9 +9191,9 @@ en milliards d’euros
 | Branche vieillesse Compensation démographique Transfert d'équilibrage Autres Branche maladie Transfert d'équilibrage Prise en charge de cotisations maladie des PAM Branche AT-MP Branche Famille Cotisations et contributions Paje AVPF liée à la dépendance | 11,3 6,1 0,3 4,9 1,6 0,4 1,2 0,4 0,4 0,4 0,1 | 12,0 6,8 6,4 4,0 0,6 ++ 5,1 4,5 1,7 8,8 0,3 -6,8 1,4 13,2 0,4 -4,6 0,6 29,5 0,4 0,2 0,2 ++ | 17,3 43,4 6,3 -2,0 6,2 ++ 4,8 -5,6 1,8 2,8 0,3 4,1 1,4 2,5 0,4 -1,8 0,6 1,4 0,4 2,2 0,2 -0,1 | 18,6 7,7 6,3 0,3 6,2 -0,5 6,1 27,7 1,8 4,2 0,3 -0,6 1,5 5,3 0,4 -1,0 0,6 2,9 0,4 4,1 0,2 0,7 |
 | Transferts entre branches | 17,2 | 18,0 4,6 | 18,7 3,8 | 19,1 2,0 |
 | Pris en charge par la CNAF Prise en charge de cotisations Prise en charge de prestations Pris en charge par la CNAM-AT Pris en charge par la CNAM | 15,5 7,4 8,1 1,4 0,3 | 16,3 4,7 7,8 5,8 8,4 3,8 1,4 3,1 0,3 7,7 | 16,5 1,6 7,9 0,7 8,6 2,5 1,9 29,0 0,3 2,2 | 16,9 2,2 8,0 1,8 8,9 2,5 1,9 0,2 0,3 5,4 |
-<!-- /tableau -->
 
-Source : DSS/SD6A.
+- **Source** : DSS/SD6A.
+<!-- /tableau -->
 
 ### 5.1 • Vue d’ ensemble des transferts
 
@@ -9496,7 +9228,6 @@ en milliards d'euros
 Source : DSS/SD6A.
 
 <!-- p. 210 -->
-<!-- pied-page: 208 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 5.2 La compensation généralisée vieillesse
 
@@ -9532,12 +9263,11 @@ versés par certains régimes salariés dans le 2nd étage sont diminués de ceu
 
 <!-- p. 211 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 209 -->
 
 ###### Tableau 1 ● Les prévisions de transferts de compensation généralisée vieillesse
 
 <!-- tableau id=p211-t079 pages=211 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  |  |  |
 | --- | --- | --- |
@@ -9545,7 +9275,7 @@ En millions d'euros
 | Transferts entre régimes salariés Transferts entre bloc salariés et régimes non salariés | 3 681 3,5 3 897 5,9 3 950 1,4 3 995 2 608 -1,1 2 660 2,0 2 666 0,2 2 623 | 1,1 -1,6 |
 | Total | 6 156 2,3 6 467 5,1 6 555 1,4 6 585 | 0,5 |
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
 
 Les montants de transferts de compensation peuvent différer de ceux présentés en fiche 5.1. Dans la fiche 5.1, le volume des transferts de compensation par exercice comprend l’acompte au titre d’un exercice et la régularisation au titre de l’exercice antérieur.
@@ -9630,7 +9360,6 @@ Les régimes spéciaux contributeurs regroupent la RATP, la CNIEG et la CPRP-SNC
 
 <!-- p. 212 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: 210 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Au sein des régimes salariés, la CNAV et la CNRACL (fonctionnaires territoriaux et hospitaliers) ont une contribution particulièrement importante. Celle-ci est liée à l’importance de leur masse salariale ; à titre illustratif, ils représenteraient 87,8% du total de la masse salariale des régimes de salariés en 2024. Le régime agricole des salariés et celui des mines sont les principaux bénéficiaires du fait de leurs structures démographique et contributive défavorables. Le régime des retraités de l’État est bénéficiaire depuis 2021 : le volet « militaires » du régime resterait contributeur à hauteur de 0,1 Md€ en 2024 mais son volet « civils » bénéficierait d’un transfert de 0,7 Md€. L’ancien régime social des indépendants (ex-RSI) serait contributeur de la compensation démographique pour 1,4 Md€ en 2024. La compensation entre le bloc salarié et les non-salariés (second étage) bénéficie au régime des exploitants agricoles en lien avec leur situation démographique plus dégradée que celle des régimes de salariés et des professions libérales (cf. graphique 1).
 
@@ -9654,7 +9383,6 @@ Le régime général verrait le nombre de ses cotisants augmenter légèrement p
 
 <!-- p. 213 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 211 -->
 
 ###### Graphique 3 ● Évolution du ratio démographique des régimes contributeurs et des régimes bénéficiaires du second étage de la compensation démographique vieillesse
 
@@ -9701,7 +9429,7 @@ Le ratio démographique des régimes contributeurs correspond à la somme des b�
 ###### Tableau 2 ● Les prévisions de transferts de compensation généralisée vieillesse par régime
 
 <!-- tableau id=p213-t389 pages=213 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9733,7 +9461,6 @@ Source : Direction de la sécurité sociale (SDEPF/6A)
 
 <!-- p. 214 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: 212 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Encadré 2 ● Des transferts sensibles aux réformes récentes Bien que les transferts de compensation reflètent la situation démographique propre à chaque régime, les paramètres utilisés pour ces calculs reposent en partie sur des conventions : certaines modifications législatives constituent une modification exogène des paramètres entraînant des variations dans les transferts malgré l’absence de changement structurel de la situation démographique des régimes concernés. Jusqu’en 2015, les effectifs d’auto-entrepreneurs (AE) étaient comptabilisés comme cotisants dans la compensation dès que leurs revenus étaient supérieurs à 200 heures de SMIC : la règle de répartition des cotisations des AE par branche conduisait le risque vieillesse de base à être abondé en dernier. La réforme du régime micro social en 2016 s’est accompagnée d’un abandon de cette répartition : le risque vieillesse de base est ainsi abondé de la cotisation d’un AE dès le premier euro cotisé. Le décompte des effectifs de cotisants du régime général des non-salariés et de la CNAVPL inclut l’ensemble des cotisants avec un chiffre d’affaires non nul dès 2016 ; cette modification s’est traduite par une hausse de 0,3 Md€ du transfert à la charge du régime général en 2016 mais, in fine, par une amélioration de son solde (+30 M€ ; cf. tableau infra). Avant 2017, plusieurs dispositifs d’exonérations de cotisations constituaient une perte pour la sécurité sociale. Avec les lois financières pour 2017, certains d’entre eux sont désormais compensés. Cette nouvelle ressource conduit à comptabiliser les personnes faisant l’objet de ces exonérations dans les effectifs de cotisants des régimes concernés par ces dispositifs. Cette réforme a affecté le régime général, dont le solde est amélioré de 34 M€ en 2017, et la CNAVPL. Par ailleurs, les effectifs de cotisants du régime général des non-salariés et de la CNAVPL ont été concernés par une mesure de la LFSS pour 2017 qui a prévu, à partir du 1er janvier 2018, l’affiliation des auto-entrepreneurs au régime général et non plus à la CIPAV, rattachée à la CNAVPL. Tendanciellement, cette mesure va jouer de manière symétrique sur les ratios démographiques de ces deux régimes entraînant, toutes choses égales par ailleurs, une baisse de la charge de compensation de la CNAVPL et du produit perçu par l’ex-RSI (ce qui a pesé sur la CNAV pour 45 M€ en 2018, sous l’effet de l’intégration de l’ex-RSI). La réforme ferroviaire de 2018 a prévu la fermeture du statut de cheminot au 1er janvier 2020. Cela a conduit à l’affiliation à la CNAV des nouveaux agents de la SNCF, ce qui, toutes choses égales par ailleurs, améliore le ratio démographique de la CNAV et dégrade celui de la SNCF avec un faible l’impact financier à court terme mais qui augmente tendanciellement. Les prestations de référence peuvent aussi être affectées par des mesures exogènes provoquant des variations importantes des montants de transfert. D’une part, comme les prestations de référence étaient réduites des montants de prises en charge du FSV, les mesures successives redéfinissant la contribution du fonds (cf. fiche 4.18) ont affecté les montants de transfert. La modification réglementaire de 2018 a figé les montants de prestations de référence de 2017 pour les faire évoluer au même rythme que les prestations vieillesse, limitant ainsi l’impact de cette réforme ainsi que celui de la liquidation unique des régimes alignés (LURA). En effet, cette réforme entraîne une augmentation progressive de la prestation de référence car la pension moyenne de la MSA salariés et du régime général des non-salariés augmentera puisqu’ils deviendront le régime liquidateur unique de poly-pensionnés aux régimes alignés. La revalorisation anticipée de 4,0% de juillet 2022 a augmenté le niveau de transfert versé du régime général pour 82 M€. La réforme des retraites de septembre 2023 a acté la fermeture des régimes spéciaux pour les nouveaux embauchés relevant historiquement des régimes de la Banque de France, de la CNIEG, de la CRPCEN et de la RATP, qui sont désormais affiliés au régime général. Dans un premier temps, le régime général a ainsi dû supporter un transfert légèrement plus important– le ratio démographique de ce régime s’améliorant automatiquement. À compter de 2025, afin de tirer pleinement les conséquences de la fermeture des régimes qui ne bénéficient pas de réserves propres, il a été décidé d’intégrer les régimes de la SNCF et de la RATP au régime général dans le cadre de la compensation démographique ; par la même occasion, le régime déjà fermé des mines (CANSSM) a également été intégré à la CNAV. Ainsi, ces régimes recevront désormais directement un transfert d’équilibrage de la CNAV et ne seront plus affectataires d’un transfert de compensation démographique. Cette évolution affectera à la baisse le montant du transfert versé par la CNAV à hauteur de 0,3 Md€ en 2025 et 2026 Tableau ● Impact des évolutions législatives récentes sur le transfert brut versé par la CNAV et sur son solde financier (effet net, après prise en compte des régimes financièrement intégrés au RG)
 
@@ -9745,30 +9472,27 @@ En millions d’euros
 |  | Année chiffrée | Transfert versé | Solde financier |
 | --- | --- | --- | --- |
 | Évol. presta. de réf. (comme les pensions de vieillesse) Révalorisation anticipée des pensions de base au 1er juillet 2022 Fermeture des régimes spéciaux depuis le 1er septembre 2023 Intégration des régimes CANSSM , RATP et SNCF Intégration des régimes CANSSM , RATP et SNCF | 2021 2022 2024 2025 2026 | 10 82 4 -262 -264 | -10 - 37 - 4 - - |
-<!-- /tableau -->
 
-Note de lecture : l’intégration des régimes CANSSM, SNCF et RATP au régime général en 2025 au sens de la compensation conduirait à diminuer le transfert versé par la CNAV de 0,3 Md€. Le régime, devra néanmoins compenser financièrement les régimes concernés par cette intégration, ce qui explique que l’opération soit nulle sur le solde financier de la CNAV.
+- **Lecture** : l’intégration des régimes CANSSM, SNCF et RATP au régime général en 2025 au sens de la compensation conduirait à diminuer le transfert versé par la CNAV de 0,3 Md€. Le régime, devra néanmoins compenser financièrement les régimes concernés par cette intégration, ce qui explique que l’opération soit nulle sur le solde financier de la CNAV.
+<!-- /tableau -->
 
 <!-- p. 215 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 213 -->
-
-###### Tableau 3 ● Évolution du montant annuel des prestations de référence
 
 <!-- tableau id=p215-t081 pages=215 -->
-Tableau 3 ● Évolution du montant annuel des prestations de référence
+- **Titre** : Tableau 3 ● Évolution du montant annuel des prestations de référence
 
 |  | 2023 | % | 2024 % 2025 % | 2026 (p) % |
 | --- | --- | --- | --- | --- |
 | Prestation de référence salariés Prestation de référence non salariés | 2 313 3 519 | 2,8 2,8 | 2 436 5,3 2 490 2,2 3 705 5,3 3 787 2,2 | 2 514 1,0 3 825 1,0 |
-<!-- /tableau -->
 
-Note : les règles encadrant la définition de la prestation de référence ont évolué en 2018 et suivent désormais la revalorisation légale des pensions vieillesse. Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Note** : les règles encadrant la définition de la prestation de référence ont évolué en 2018 et suivent désormais la revalorisation légale des pensions vieillesse. Source : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 ###### Tableau 4 ● L’effet des transferts prévisionnels de compensation sur le solde de la CNAV et de l’État en 2024
 
 <!-- tableau id=p215-t227 pages=215 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 | Transfert |  |
 | --- | --- |
@@ -9804,7 +9528,6 @@ ENIM -77
 Note de lecture : l’impact financier se réfère à l’impact sur les comptes de l’organisme qui équilibre. Ainsi, les lignes « Régime général » et « État » correspondent à la somme des transferts affectant les soldes de la CNAV et les dépenses de l’État (compte tenu des subventions d’équilibre qu’il verse au FSPOEIE, à la CPRPSNCF, à la CANSSM, à la CRPRATP et à l’ENIM et de l’impact des transferts sur les comptes de la FPE). Compte tenu de l’équilibrage financier du régime agricole des salariés et de la suppression du RSI intégré au régime général depuis 2018, les transferts de compensation pèseraient sur le solde financier de la CNAV à hauteur de 2,9 Md€ en 2024 (soit un montant bien inférieur aux 4,1 Md€ versés par le régime).
 
 <!-- p. 216 -->
-<!-- pied-page: 214 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 5.3 Les mécanismes d’équilibrage
 
@@ -9832,14 +9555,11 @@ En dehors du régime général, les régimes de base qui ne bénéficient d’au
 
 <!-- p. 217 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 215 -->
 
 Encadré 1 ● Le cas particulier des branches famille et maladie (PUMa) Contrairement aux autres branches de la protection sociale qui sont éclatées entre de multiples régimes, les comptes de la branche famille, qui a un caractère universel, sont consolidés dans les comptes de la CNAF, bien que cette caisse partage la gestion de la branche avec d’autres régimes que le régime général. Depuis 2014, la branche famille de la MSA est totalement intégrée dans les comptes de la CNAF. Les charges de prestations extralégales et de gestion administrative, ainsi que les cotisations qui les financent, qui apparaissaient encore dans les comptes de la branche famille de la MSA en 2013 ont été intégrées au compte de la CNAF. La LFSS pour 2016 a profondément modifié la présentation des comptes de la branche maladie du régime général : elle est ainsi devenue une branche quasi-universelle sur le modèle de la branche famille. Elle retrace désormais les prestations de droit commun des autres régimes maladie (hors part spécifique) ainsi que leurs produits de cotisations, de CSG et de recettes fiscales qui assurent le financement de ces dépenses. Par ailleurs, le mécanisme de compensation bilatérale a été supprimé. Au total, la PUMa a donc profondément modifié les mécanismes d’équilibrage des régimes d’assurance maladie. Les flux financiers entre la CNAM et les autres régimes maladie – et notamment les mécanismes d’équilibrage – ont très fortement diminué. Ces mécanismes d’équilibrage ne concernent plus désormais que le financement des prestations spécifiques des régimes, à l’exception de la RATP (cf. fiche 4.16). Dans ce rapport, les comptes de la CNAM sont présentés sur le champ élargi de la PUMA.
 
-###### Tableau 1 ● L’équilibrage financier des régimes par branche attendu en 2025
-
 <!-- tableau id=p217-t281 pages=217 -->
-Tableau 1 ● L’équilibrage financier des régimes par branche attendu en 2025
+- **Titre** : Tableau 1 ● L’équilibrage financier des régimes par branche attendu en 2025
 
 | Branche Maladie/PUMa (1) | Branche AT | Branche Vieillesse |
 | --- | --- | --- |
@@ -9879,7 +9599,6 @@ Les zones bleues indiquent que le risque n’est pas couvert par le régime ; le
 
 <!-- p. 218 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: 216 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Suivant la dynamique de l’inflation, les flux financiers des mécanismes d’équilibrage ralentiraient en 2025 et 2026
 
@@ -9903,12 +9622,11 @@ Le régime général équilibre les comptes de nombreux régimes. Depuis 2016 et
 
 <!-- p. 219 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 217 -->
 
 ###### Tableau 2 ● Évolution des mécanismes d’équilibrage
 
 <!-- tableau id=p219-t084 pages=219 -->
-En milliards d’euros
+- **Titre** : En milliards d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9916,9 +9634,8 @@ En milliards d’euros
 | Transfert d'équilibrage de la CNAM Transfert d'équilibrage de la CNAV* Transfert d'équilibrage de la CNAM-AT Contribution d'équilibre à la charge de l'employeur principal Subvention d'équilibre de l'État Autres ** | 0,4 0,2 0,4 47,6 7,6 0,7 | 0,3 0,0 0,5 ++ 0,4 0,0 50,8 6,7 7,8 2,7 0,7 7,0 | 0,3 0,0 6,2 ++ 0,4 0,0 52,1 2,5 2,6 --0,7 2,8 | 0,3 0,0 6,2 -0,5 0,4 0,0 52,6 1,0 2,7 1,5 0,7 1,0 |
 | Total | 56,9 | 60,5 6,4 | 62,3 2,9 | 62,9 0,9 |
 
-Source : DSS/SDEPF/6A
-
-* Ces transferts, qui apparaissent à partir de 2025, correspondent à l’application d’une mesure de la réforme des retraites portant substitution des subventions versées par l’État visant à équilibrer les branches vieillesse des régimes SNCF, RATP, CANSSM et l’ex- SEITA par des charges supplémentaires, à ce même titre, au compte de la CNAV. ** La catégorie Autres regroupe la prise en charge par le FSV du minimum vieillesse versée par le service de l’allocation de solidarité aux personnes âgées (SASPA, cf. fiche 5.7).
+- **Source** : DSS/SDEPF/6A
+- **Note** : * Ces transferts, qui apparaissent à partir de 2025, correspondent à l’application d’une mesure de la réforme des retraites portant substitution des subventions versées par l’État visant à équilibrer les branches vieillesse des régimes SNCF, RATP, CANSSM et l’ex- SEITA par des charges supplémentaires, à ce même titre, au compte de la CNAV. ** La catégorie Autres regroupe la prise en charge par le FSV du minimum vieillesse versée par le service de l’allocation de solidarité aux personnes âgées (SASPA, cf. fiche 5.7).
 <!-- /tableau -->
 
 ###### Graphique 1 ● Répartition prévisionnelle des mécanismes d’équilibrage par type en 2025
@@ -9962,11 +9679,10 @@ En millions d’euros
 | SNCF FSPOEIE Mines Marins - ENIM RATP Ex-SEITA Assemblée nationale Rentes accidents du travail des ouvriers civils des établissements militaires - RATOCEM Opéra de Paris Régime d’indemnisation des sapeurs-pompiers volontaires - RISP Comédie française Caisse de retraites des régies férroviares d'outre-mer - CRRFOM Assistance publique de Paris | 3 245 1 551 925 792 810 133 98 55 19 12 4 1 1 | 3 322 2,4 1 634 5,4 921 -0,4 761 -3,8 875 8,0 135 1,5 104 6,8 58 5,0 22 18,8 12 -1,0 5 5,8 1 -11,7 1 3,2 | 0 --1 654 1,2 0 --779 2,3 0 --0 --107 2,6 54 -6,7 24 7,7 12 0,5 5 4,6 1 -8,5 1 -2,5 | 0 - 1 655 0,1 0 - 817 4,9 0 - 0 - 108 1,0 54 -0,4 24 2,6 12 -0,6 5 1,5 1 -11,7 1 -1,8 |
 | Total des subventions d'équilibre de l'État | 7 643 | 7 850 2,7 | 2 635 -- | 2 675 1,5 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- pied-page: 218 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 5.4 Le financement des besoins de trésorerie de l’ACOSS
 
@@ -9998,12 +9714,9 @@ Encadré 1 ● Les soldes de trésorerie utilisés par l’ACOSS Plusieurs notio
 
 <!-- p. 221 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 219 -->
-
-###### Tableau 1 ● Principales données de trésorerie de l’ACOSS depuis 2016 (besoin de financement du seul régime général)
 
 <!-- tableau id=p221-t085 pages=221 -->
-Tableau 1 ● Principales données de trésorerie de l’ACOSS depuis 2016 (besoin de financement du seul régime général)
+- **Titre** : Tableau 1 ● Principales données de trésorerie de l’ACOSS depuis 2016 (besoin de financement du seul régime général)
 
 | 2016 | + | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10012,11 +9725,10 @@ Tableau 1 ● Principales données de trésorerie de l’ACOSS depuis 2016 (beso
 | ›› Point bas annuel net | -33,4 Md€ | -27,3 Md€ | -26,8 Md€ | -25,5 Md€ | -60,4 Md€ | -57,0 Md€ | -36,9 Md€ | -16,6Md€ | -10,4 Md€ | -33,3 Md€ |
 | ››› Encours maximum mobilisé | 37,8 Md€ | 32,7 Md€ | 34,8 Md€ | 33,1 Md€ | 89,7 Md€ | 79,7 Md€ | 58,0 Md€ | 31,9 Md€ | 40,1 Md€ | 54,1 Md€ |
 | ›››› Résultat net de trésorerie | 91,7 M€ | 125,7 M€ | 118,9 M€ | 119,9 € | 143,4 M€ | 271,3 M€ | 70,4 M€ | -75.7 M€ | --101 M€ | -400 M€ à -450 M€ |
+
+- **Source** : DSS/ACOSS – Prévisions à octobre 2025
+- **Lecture** : L’encours maximum mobilisé ou point bas en « brut » comprend tous les financements mobilisés, y compris l’immobilisation de sommes sur des comptes de secours pour pallier d’éventuels incidents, ainsi que les sommes liées aux « surémissions », notamment en amont de l’échéance des pensions
 <!-- /tableau -->
-
-Source : DSS/ACOSS – Prévisions à octobre 2025
-
-Note de lecture : L’encours maximum mobilisé ou point bas en « brut » comprend tous les financements mobilisés, y compris l’immobilisation de sommes sur des comptes de secours pour pallier d’éventuels incidents, ainsi que les sommes liées aux « surémissions », notamment en amont de l’échéance des pensions
 
 ###### Graphique 1 ● Comparatif des profils nets de trésorerie de l’ACOSS de 2023 à 2025
 
@@ -10026,7 +9738,6 @@ Source : ACOSS – Prévisions à septembre
 
 <!-- p. 222 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: 220 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### Graphique 2 ● Évolution de la structure de financement de l’ACOSS de 2013 jusqu’à septembre 2025
 
@@ -10052,7 +9763,6 @@ Dans un contexte marqué par un recours prépondérant aux titres de créances n
 
 <!-- p. 223 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 221 -->
 
 Encadré 2 ● Les instruments de financement de l’ACOSS Avec un besoin moyen de financement prévisionnel de 46,3Md€, en hausse par rapport à l’exercice 2024, la structure de financement de l’ACOSS pour 2025 fait une large place, comme lors des exercices précédents, aux instruments de marché. Les concours de la Caisse des dépôts et consignations Les relations entre l’ACOSS et la CDC sont régies par une convention couvrant la période 2024-2028 qui prévoit une structuration en trois niveaux pour les prêts accordés à l’ACOSS :
 
@@ -10063,7 +9773,6 @@ Encadré 2 ● Les instruments de financement de l’ACOSS Avec un besoin moyen 
 ### 5.4 • Le financement des besoins de trésorerie de l’ ACOSS
 
 <!-- p. 224 -->
-<!-- pied-page: 222 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 5.5 Du résultat comptable à la variation de trésorerie
 
@@ -10093,7 +9802,6 @@ qui ne sont pas comptabilisés dans le résultat comptable. Au titre de ces repr
 
 <!-- p. 225 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 223 -->
 
 - le déblocage d’une partie de la dotation de soutien au service public hospitalier occasionnerait un surplus de tirages pour la branche maladie à hauteur de 1,0 Md€ en 2025. Ces dépenses visant à restaurer les capacités financières des établissements de santé et à accompagner des projets d’investissement sont financées par des versements de la Cades ayant eu lieu de 2020 à 2023 ;
 
@@ -10116,7 +9824,6 @@ Note : la méthode d’estimation a été modifiée par rapport au rapport de la
 (*) Hors reprise de dette par la CADES. Source : ACOSS.
 
 <!-- p. 226 -->
-<!-- pied-page: 224 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 5.6 La CADES
 
@@ -10144,12 +9851,9 @@ Deux conventions ont été conclues entre les deux entités : une convention de 
 
 <!-- p. 227 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 225 -->
-
-###### Tableau 1 ● Reprises de dettes par la CADES depuis l’origine
 
 <!-- tableau id=p227-t068 pages=227 -->
-Tableau 1 ● Reprises de dettes par la CADES depuis l’origine
+- **Titre** : Tableau 1 ● Reprises de dettes par la CADES depuis l’origine
 
 | Année de reprise de dette | Dette reprise cumulée | Amortissement annuel | Amortissement cumulé | Situation nette de l'année |
 | --- | --- | --- | --- | --- |
@@ -10184,9 +9888,9 @@ Tableau 1 ● Reprises de dettes par la CADES depuis l’origine
 | 2024 | 396 496 | 15 989 | 258 559 | -137 937 |
 | 2025 (P) | 396 496 | 16 195 | 274 754 | -121 742 |
 | 2026 (P) | 396 496 | 16 439 | 291 193 | -105 304 |
-<!-- /tableau -->
 
-Source : DSS/CADES
+- **Source** : DSS/CADES
+<!-- /tableau -->
 
 Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été, jusqu’en 2008, la ressource unique de la CADES. En application des dispositions de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles afin de ne pas allonger la durée d’amortissement de la dette sociale, à moins qu’une autre loi organique n’en dispose autrement, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de : - 0,28 point de CSG supplémentaire, auparavant affectée à la branche famille du régime général, portant le total de CSG affectée à la CADES à 0,48 point ; - 1,3 point du prélèvement social sur les revenus du capital, antérieurement affecté au FRR ; - un versement annuel par le FRR de 2,1 Md€ sur la période 2011-2024. La LFSS pour 2016 a simplifié la structure de financement de la CADES et supprimé l’affectation à la caisse du prélèvement social sur les revenus du capital en contrepartie d’une hausse de la fraction de CSG affectée à la caisse de 0,48 à 0,60 point. Les lois organique n° 2020-991 et ordinaire n° 2020-992 relatives à la dette sociale et à l’autonomie du 7 août 2020 ont modifié les ressources affectées à la caisse. La fraction de toutes les assiettes de CSG – à l’exception de celle sur le produit des jeux – est diminuée de 0,15 point (soit 0,45 point depuis 2024 contre 0,6 point auparavant) et le versement annuel par le FRR a été réduit pour s’élever à 1,45 Md€ dès 2025. En 2025, les ressources de la caisse s’élèveraient à 18,7 Md€ :
 
@@ -10196,7 +9900,6 @@ Encadré 1 ● Ressources de la CADES La contribution au remboursement de la det
 
 <!-- p. 228 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: 226 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ### Les dernières simulations permettent d’envisager un apurement de la dette sociale en 2032
 
@@ -10236,7 +9939,6 @@ CNRACL) à 10,4 Md€.
 
 <!-- p. 229 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 227 -->
 
 Encadré 2 ● Stratégie de financement de la CADES Pour faire face à ses engagements, la CADES est habilitée à contracter des emprunts selon une stratégie approuvée par son conseil d’administration dont les principes fondamentaux sont :
 
@@ -10259,7 +9961,6 @@ Source : CADES
 ### 5.6 • La CADES
 
 <!-- p. 230 -->
-<!-- pied-page: 228 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## 5.7 Le fonds de réserve pour les retraites
 
@@ -10291,7 +9992,6 @@ La performance annuelle – ou rendement – du FRR s’entend ici comme la vari
 
 <!-- p. 231 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 229 -->
 
 ###### Graphique 1 ● Évolution de la structure de l’actif du FRR
 
@@ -10300,7 +10000,7 @@ Source : FRR
 ###### Tableau 1 ● Évolution de la structure de l’actif du FRR
 
 <!-- tableau id=p231-t326 pages=231 -->
-2021 2022 2023 2024
+- **Titre** : 2021 2022 2023 2024
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10310,13 +10010,11 @@ Source : FRR
 | ››› Performance annualisée depuis l’origine | 4,1% | 3,4% | 3,6% | 3,7% |
 | ›››› Performance annualisée depuis fin 2010 | 4,7% | 3,6% | 3,9% | 4,0% |
 
-Source : DSS/FRR
+- **Source** : DSS/FRR
 <!-- /tableau -->
 
-###### Tableau 2 ● Comptes définitifs 2021-2024 et prévisionnels 2025 (M€)
-
 <!-- tableau id=p231-t429 pages=231 -->
-Tableau 2 ● Comptes définitifs 2021-2024 et prévisionnels 2025 (M€)
+- **Titre** : Tableau 2 ● Comptes définitifs 2021-2024 et prévisionnels 2025 (M€)
 
 | (en millions d’euros) | 2021 | 2022 | 2023 | 2024 | 2025 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -10337,7 +10035,6 @@ Source : FRR
 
 <!-- p. 232 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: 230 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 En 2024, le résultat financier a été excédentaire de 1,2 Md€, après un résultat financier 2023 de 1,07 Md€. L’analyse du résultat financier permet d’évaluer la contribution de chaque catégorie de produits ou de charges à la formation du résultat de l’exercice :
 
@@ -10363,12 +10060,9 @@ La performance estimée du 1er semestre 2025 s’élève à 1,8 %, ce qui porte 
 
 <!-- p. 233 -->
 <!-- entete-page: 5 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 231 -->
-
-###### Tableau 3 ● Résultat du FRR depuis 2020
 
 <!-- tableau id=p233-t080 pages=233 -->
-Tableau 3 ● Résultat du FRR depuis 2020
+- **Titre** : Tableau 3 ● Résultat du FRR depuis 2020
 
 | (en millions d’euros) | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -10388,11 +10082,10 @@ Tableau 3 ● Résultat du FRR depuis 2020
 | Frais de gestion administrative nets | -85 | -54 | -66 | -70 |
 | dont commissions de gestion | -61 | -63 | -68 | -58 |
 | Résultat exceptionnel | 0 | 0 | 0 | 0 |
+
+- **Source** : FRR
+- **Lecture** : Le résultat présenté ci-dessus ne prend en compte que les gains et pertes effectivement réalisés sur les cessions de titres. Il n’intègre donc pas les plus ou moins-values latentes.
 <!-- /tableau -->
-
-Source : FRR
-
-Note de lecture : Le résultat présenté ci-dessus ne prend en compte que les gains et pertes effectivement réalisés sur les cessions de titres. Il n’intègre donc pas les plus ou moins-values latentes.
 
 ###### Graphique 2 ● Évolution de la structure de l’actif du FRR
 
@@ -10405,7 +10098,6 @@ Source : FRR
 # 6. ANNEXES
 
 <!-- p. 236 -->
-<!-- pied-page: 234 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ## ANNEXE 1
 
@@ -10442,7 +10134,6 @@ Un décret détermine les modalités d'application du présent article et préci
 ### ANNEXE 1
 
 <!-- p. 237 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 235 -->
 
 ## ANNEXE 2
 
@@ -10510,7 +10201,6 @@ n) Un représentant désigné par la Fédération nationale de la mutualité fra
 
 <!-- p. 238 -->
 <!-- entete-page: 6 • Annexes -->
-<!-- pied-page: 236 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 Article D. 114-2
 
@@ -10549,7 +10239,6 @@ Le montant de l'indemnité allouée au Secrétaire général permanent et aux au
 ### ANNEXE 2
 
 <!-- p. 239 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 237 -->
 
 ## ANNEXE 3
 
@@ -10599,7 +10288,6 @@ M. Jean-Luc FULACHIER Conseiller maître à la Cour des comptes
 
 <!-- p. 240 -->
 <!-- entete-page: 6 • Annexes -->
-<!-- pied-page: 238 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### IV - ORGANISATIONS PROFESSIONNELLES, SYNDICALES ET SOCIALES
 
@@ -10629,12 +10317,9 @@ M. Jacques BUISSON Administrateur de l’Union nationale des associations famili
 
 <!-- p. 241 -->
 <!-- entete-page: 6 • Annexes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 239 -->
-
-###### V - ORGANISMES DE SÉCURITÉ SOCIALE
 
 <!-- tableau id=p241-t090 pages=241 -->
-V - ORGANISMES DE SÉCURITÉ SOCIALE
+- **Titre** : V - ORGANISMES DE SÉCURITÉ SOCIALE
 
 | M. Marc POISSON | Président du conseil d’administration de l’Agence centrale des | Président du conseil d’administration de l’Agence centrale des |
 | --- | --- | --- |
@@ -10657,7 +10342,6 @@ V - ORGANISMES DE SÉCURITÉ SOCIALE
 
 <!-- p. 242 -->
 <!-- entete-page: 6 • Annexes -->
-<!-- pied-page: 240 • Les Comptes de la Sécurité Sociale - octobre 2025 -->
 
 ###### VI - CENTRE NATIONAL DES PROFESSIONS DE SANTÉ
 
@@ -10707,7 +10391,6 @@ M. Jean-Pierre VIOLA Conseiller-maître à la Cour des comptes
 
 <!-- p. 243 -->
 <!-- entete-page: 6 • Annexes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - octobre 2025 • 241 -->
 
 ADMINISTRATIONS INVITÉES
 

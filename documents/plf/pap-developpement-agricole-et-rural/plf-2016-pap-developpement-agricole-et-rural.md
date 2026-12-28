@@ -254,7 +254,7 @@ L’objectif principal du programme consiste à fournir aux agriculteurs les él
 ### INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- tableau id=p016-t576 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -283,10 +283,8 @@ L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le pro
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -295,10 +293,8 @@ L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le pro
 | Total | 100 000 | 70 453 250 | 70 553 250 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t388 pages=18 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -312,10 +308,8 @@ L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le pro
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -324,10 +318,8 @@ L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le pro
 | Total | 100 000 | 70 453 250 | 70 553 250 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t387 pages=19 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -339,10 +331,8 @@ L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le pro
 <!-- p. 20 -->
 <!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -358,10 +348,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t224 pages=21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -405,10 +393,9 @@ Le ministre en charge de l’agriculture arrête chaque année la répartition d
 
 - le conseil scientifique de l'APCA et d’autres comités scientifiques en tant que de besoin.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p022-t291 pages=22 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p022-t291 pages=22 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -425,20 +412,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p023-t187 pages=23 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 12 350 648 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 71 245 888 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 79 312 161 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 4 284 375 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p023-t341 pages=23 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -448,10 +431,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 70 553 250 4 284 375
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p023-t564 pages=23 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -467,10 +448,8 @@ Les montants indiqués ci-dessus reposent sur une hypothèse de couverture de l�
 
 ACTION N° 01 99,9 %
 
-### Développement et transfert
-
 <!-- tableau id=p024-t222 pages=24 -->
-Développement et transfert
+- **Titre** : Développement et transfert
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -493,10 +472,8 @@ Cette action est structurée en cinq dispositifs :
 <!-- p. 25 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p025-t151 pages=25 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -519,10 +496,8 @@ Les crédits de l’action 1 : « développement et transfert » se répartissen
 
 ACTION N° 02 0,1 %
 
-### Fonction support
-
 <!-- tableau id=p025-t416 pages=25 -->
-Fonction support
+- **Titre** : Fonction support
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -532,10 +507,8 @@ Fonction support
 
 Cette action porte les crédits de fonctionnement afférents à l’action précédente. Ces crédits financent la logistique de fonctionnement (déplacements, réunions, stages, formations, communication) ainsi que l’ensemble des frais engagés pour les travaux d’évaluation des programmes et des projets (comités scientifiques, études…) ou pour le contrôle de l’utilisation des crédits par les corps de contrôle de l’État.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p025-t594 pages=25 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -644,7 +617,7 @@ La priorité est donnée à la qualité des projets, plutôt qu’à leur volume
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- tableau id=p030-t649 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,10 +655,8 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -694,10 +665,8 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 | Total | 400 000 | 76 546 750 | 76 946 750 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t388 pages=32 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -711,10 +680,8 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p033-t255 pages=33 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -723,10 +690,8 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 | Total | 400 000 | 76 546 750 | 76 946 750 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t387 pages=33 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -738,10 +703,8 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 <!-- p. 34 -->
 <!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p034-t237 pages=34 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -757,10 +720,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t224 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -769,10 +730,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 76 946 750 | 76 946 750 |  | 76 946 750 | 76 946 750 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p035-t381 pages=35 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p035-t381 pages=35 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -791,20 +751,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p036-t191 pages=36 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 40 682 389 |  | 78 200 296 | 111 382 526 | 41 832 389 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p036-t345 pages=36 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -815,10 +771,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 76 946 750 | 28 724 860 | 10 607 529 | 2 500 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p036-t564 pages=36 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -836,10 +790,8 @@ Pour mémoire, un écart persiste en 2015 entre la dotation disponible en crédi
 
 ACTION N° 01 99,5 %
 
-### Recherche appliquée et innovation
-
 <!-- tableau id=p037-t222 pages=37 -->
-Recherche appliquée et innovation
+- **Titre** : Recherche appliquée et innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -882,10 +834,8 @@ Les dossiers présentés aux appels à projets peuvent s’inscrire dans un ense
 
 Les dossiers retenus sont déclarés lauréats par décision du ministre en charge de l’agriculture, sur proposition d’un jury spécifique ou d’un conseil scientifique et technique ou, en ce qui concerne l’appel à projets « expérimentation » mis en œuvre par FranceAgriMer, par décision de son Directeur général. Chaque projet est suivi par un comité de pilotage et fait l’objet de rapports en cours de réalisation (annuels ou à mi-parcours) et d’un rapport final, systématiquement analysés par la direction générale de l’enseignement et de la recherche ou la direction générale de l’alimentation, dans leur domaine de compétence respective.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t735 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -909,10 +859,8 @@ Les crédits de l’action 1 : « Recherche appliquée et innovation » se répa
 
 ACTION N° 02 0,5 %
 
-### Fonction support
-
 <!-- tableau id=p039-t380 pages=39 -->
-Fonction support
+- **Titre** : Fonction support
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -922,10 +870,8 @@ Fonction support
 
 Cette action porte les crédits de fonctionnement afférents aux actions précédentes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t522 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

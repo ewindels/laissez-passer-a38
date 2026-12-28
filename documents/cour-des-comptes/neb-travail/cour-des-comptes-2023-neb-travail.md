@@ -445,19 +445,17 @@ Une part significative des crédits transférés en 2023 demeurent, comme en 202
 
 - un transfert entrant de - 3,9 M€ qui correspond à un retour de crédits en raison d’un projet en faveur des tiers-lieux non abouti sur le programme 103. récapitulatif des transferts entrants et sortants par programme sur la mission Travail et emploi (CP, en M€)
 
-###### Tableau n° 3 : ouverture des crédits sur le programme 103 en loi de finances de fin de gestion 2023
-
 <!-- tableau id=p023-t262 pages=23 -->
-Tableau n° 3 :  ouverture des crédits sur le programme 103 en loi de finances de fin de gestion 2023
+- **Titre** : Tableau n° 3 :  ouverture des crédits sur le programme 103 en loi de finances de fin de gestion 2023
 
 | P102 › Transfert de crédits sortant au profit du P177 P103 Transfert de crédits sortant au profit du P180 « Presse et médias » Transfert de crédits sortant au profit du P219 « Sport » Transfert de crédits entrant en provenance du P364 "Cohésion" | AE › -10 000 000 AE -16 000 000 -340 000 0 | CP › -10 000 CP -16 000 -340 97 039 | Référence du décret Objet destiné au financement du volet logement du contrat 000 Décret n° 2023-511 du 27 juin 2023 d'engagement jeune Référence du décret Objet aide exceptionnelle aux entreprises de presse particulièrement 000 Décret n° 2023-511 du 27 juin 2023 affectées par les conséquences économiques de la guerre en Ukraine 000 Décret n° 2023-511 du 27 juin 2023 financement de l'opération « du Stade vers l'emploi » 988 Décret n° 2023-1061 du 20 novembre 2023 financement de restes à payer PIC |
 | --- | --- | --- | --- |
 | Transfert de crédits sortant au profit du P364 "Cohésion" Transfert de crédits sortant au profit du P104 « Intégration et accès à la nationalité française » | -3 947 956 -5 815 912 | -5 815 | rétro-transfert de crédits lié à un appel à projet en faveur des 0 Décret n° 2023-1061 du 20 novembre 2023 tiers-lieux financement du programme d'accompagnement global et 912 Décret n° 2023-1061 du 20 novembre 2023 individualisé pour l'intégration des réfugiés |
 | Transfert de crédits entrant en provenance du P219 « Sport » P111 | 477 000 AE | 477 CP | 000 Décret n° 2023-1061 du 20 novembre 2023 financement du dispositif « Les clubs sportifs engagés » Référence du décret Objet |
 | Transfert de crédits sortant au profit du 162 « Interventions territoriales de l'Etat » | -84 200 | -84 | financement des mesures de lutte contre la pollution des sols au 200 Décret n° 2023-511 du 27 juin 2023 Chlordécone |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ### II - Une gestion qui demeure complexe
 
@@ -698,17 +696,15 @@ La DGEFP a mené tout au long de l’année 2023 un travail visant à générali
 
 Cette réforme est un succès. Au 31 décembre 2023, la trésorerie de l’opérateur s’élevait à 124,1 M€ sur le programme 102 et 122,6 M€ sur le programme 103, soit un total de 246,7 M€. En 2022, ce niveau était de 309,6 M€ sur le programme 102 et 690,6 M€ sur le programme 103, soit un total de près d’1 Md€. Au final, près de 750 M€ sont sorties de la trésorerie de l’opérateur, en remontée de crédits au sein du programme ou en décaissement effectif. La Cour estime sa recommandation sur ce point satisfaite.
 
-###### Tableau n° 5 : évolution de la trésorerie disponible de l’ASP au 31 décembre, pour les politiques du travail et de l’emploi (en M€)
-
 <!-- tableau id=p031-t568 pages=31 -->
-Tableau n° 5 :  évolution de la trésorerie disponible de l’ASP au 31 décembre, pour les politiques du travail et de l’emploi (en M€)
+- **Titre** : Tableau n° 5 :  évolution de la trésorerie disponible de l’ASP au 31 décembre, pour les politiques du travail et de l’emploi (en M€)
 
 | Mission | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Travail et emploi | 127 | 376 | 458 | 1 404 | 556 | 1 000 | 246,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données transmises par les administrations
+- **Source** : Cour des comptes, d’après données transmises par les administrations
+<!-- /tableau -->
 
 [^14]: 14 Cour des comptes, La gestion par l’Agence de services et de paiement (ASP) de dispositifs pour le compte du Ministère du Travail, 2021 ; Note d’analyse de l’exécution budgétaire, 2021 (recommandation 3) ; Note d’analyse de l’exécution budgétaire 2022 (recommandation 4).
 
@@ -873,10 +869,8 @@ Si le maintien du nombre d’ETP conventionnés et exécutés entre 2021 et 2023
 
 Depuis 2020, l’accroissement du nombre de postes devait être facilité par des projets de développement financés par le fonds de développement de l’inclusion (FDI). En 2022, la stratégie de croissance de l’offre était articulée autour du suivi par les Dreets de la mise en œuvre effective des créations d’emplois prévues via les appels à projets nationaux du FDI et d’une nouvelle doctrine de mise en œuvre des conventions (annuelle ou pluriannuelle, sans plafonnement ab initio des volumes d’ETP, etc.). Cette stratégie s’est poursuivie en 2023, sans texte ou dispositif nouveau, mais avec des moyens budgétaires toujours conséquents.
 
-###### Tableau n° 6 : évolution entre 2018 et 2023 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
-
 <!-- tableau id=p039-t316 pages=39 -->
-Tableau n° 6 : évolution entre 2018 et 2023 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
+- **Titre** : Tableau n° 6 : évolution entre 2018 et 2023 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
 
 |  | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022 › LFI | 2022 › réalisé | 2023 › LFI | 2023 › réalisé* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,7 +904,7 @@ Tableau n° 6 : évolution entre 2018 et 2023 des réalisations en matière d’
 | ETP conventionnés |  | 70 319 |  | 74 718 |  | 77 881 |  | 89 093 |  | 98 530 | 93 908 |  | 94 782 | 93 268 |
 | ETP réalisés |  | 68 691 |  | 70 970 |  | 63 206 |  | 79 430 |  |  | 75 431 |  |  | 85 065 |
 
-* Les données pour l’année 2023 correspondent aux données arrêtées en mars 2024. Source : Cour des comptes, d’après données de la DGEFP
+- **Note** : * Les données pour l’année 2023 correspondent aux données arrêtées en mars 2024. Source : Cour des comptes, d’après données de la DGEFP
 <!-- /tableau -->
 
 ###### 5 - Le maintien à un niveau élevé des dépenses en faveur de l’emploi des jeunes
@@ -986,10 +980,8 @@ par rapport à l’an passé pour l’ensemble des dispositifs de compensation, 
 
 Les principaux dispositifs ont été sous-budgétisés en LFI par rapport à l’exécution, et de façon plus importante qu’en 2022 (écart de 7,6 % en 2023 entre la LFI et l’exécution, contre 4 % l’année passée). Il est difficilement justifiable, en particulier en situation de relative stabilité du contexte économique, que de tels écarts apparaissent. La Cour avait recommandé en 2022 à la direction du budget, à la DGEFP et à la DSS de « prendre en compte, lors du débat parlementaire, les prévisions budgétaires actualisées en matière de compensation d’exonérations de charges sociales lorsque celles-ci s’éloignent significativement des prévisions prises en compte pour l’élaboration du projet de loi de finances ». La direction du budget a indiqué au cours de l’instruction qu’elle « s'efforce de prendre en compte ces prévisions actualisées » et que « les écarts se sont plutôt creusés lors de l'exécution 2023 ». Au regard de l’importance des écarts constatés, la Cour recommande d’améliorer les prévisions budgétaires en matière de compensation d’exonérations de charges sociales.
 
-###### Tableau n° 7 : écart entre prévision et exécution des crédits compensant des exonérations de cotisations sociales – hors alternance (CP, en M€)
-
 <!-- tableau id=p043-t378 pages=43 -->
-Tableau n° 7 : écart entre prévision et exécution des crédits compensant des exonérations de cotisations sociales – hors alternance (CP, en M€)
+- **Titre** : Tableau n° 7 : écart entre prévision et exécution des crédits compensant des exonérations de cotisations sociales – hors alternance (CP, en M€)
 
 | Dispositifs | 2022 › LFI | 2022 › Exéc. | 2022 › Écart | 2022 › en % | 2023 › LFI | 2023 › Exéc. | 2023 › Écart | 2023 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -999,9 +991,9 @@ Tableau n° 7 : écart entre prévision et exécution des crédits compensant de
 | Déduction forfaitaire services à la personne | 401 | 389 | - 12 | - 3 % | 407 | 382 | - 25 | - 6,1 % |
 | Exonérations territoriales | 116 | 113 | - 3 | - 3 % | 89 | 98 | - 3 | - 3,3 % |
 | Total | 3 422 | 3 555 | 133 | 4 % | 3 628 | 3 915 | 275 | 7,6 % |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ###### 2 - L’alternance
 
@@ -1012,10 +1004,8 @@ Cette aide est imputée sur le programme 103 depuis le 1er juillet 2022. Une fai
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 8 : dépenses totales d’alternance des programmes de la mission Travail et emploi et de la mission Plan de relance (en M€)
-
 <!-- tableau id=p044-t134 pages=44 -->
-Tableau n° 8 :  dépenses totales d’alternance des programmes de la mission Travail et emploi et de la mission Plan de relance (en M€)
+- **Titre** : Tableau n° 8 :  dépenses totales d’alternance des programmes de la mission Travail et emploi et de la mission Plan de relance (en M€)
 
 |  | AE | Exécution 2021 › AE | Exécution 2021 › CP | AE | Exécution 2022 | Exécution 2022 › CP | AE | Exécution 2023 | Exécution 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,9 +1025,9 @@ Tableau n° 8 :  dépenses totales d’alternance des programmes de la mission T
 | Dotation France compétences P364* |  | 750 | 750 |  | 0 | 0 |  | 0 | 0 |
 | TOTAL |  | 11 272 | 8 637 |  | 12 346 | 10 476 |  | 6 742 | 7 441 |
 | dont Relance |  | 7 420 | 5 130 |  | 2 296 | 3 428 |  | -74 | 362 |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des données DGEFP (référentiel budgétaire) et DB
+- **Source** : Cour des comptes, sur la base des données DGEFP (référentiel budgétaire) et DB
+<!-- /tableau -->
 
 <!-- p. 45 -->
 
@@ -1053,10 +1043,8 @@ Introduit par l’article 175 de la loi de finances pour 2018 sous la forme d’
 
 L’année 2023 a été marquée par un nouveau ralentissement des entrées en emplois francs, en particulier au second semestre. Depuis le lancement du dispositif, le nombre cumulé de demandes d’aides acceptées est de 119 286. Les entrées réalisées au 31 décembre 2023 atteignent 22 888 entrées,  contre 26 300 en 2022. Certaines demandes au titre de 2023 seront transmises en 2024, les entreprises disposant d’un délai de trois mois pour effectuer leur demande.
 
-###### Tableau n° 9 : nombre de demandes d’emplois francs acceptées depuis 2018
-
 <!-- tableau id=p045-t427 pages=45 -->
-Tableau n° 9 :  nombre de demandes d’emplois francs acceptées depuis 2018
+- **Titre** : Tableau n° 9 :  nombre de demandes d’emplois francs acceptées depuis 2018
 
 | Années | Nb de demandes acceptées selon l’adresse de l’employeur | Dont « emplois francs + »18 | Dont Plan Pétrel19 |
 | --- | --- | --- | --- |
@@ -1067,9 +1055,9 @@ Tableau n° 9 :  nombre de demandes d’emplois francs acceptées depuis 2018
 | 2022 | 27 020 | / | 175 |
 | 2023 | 22 888 | / | 18 |
 | Cumul | 119 286 | 5 016 | 621 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ###### 4 - Les autres dépenses
 
@@ -1151,10 +1139,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 La mission Travail et emploi a, à nouveau, respecté le plafond d’emplois défini en LFI, non modifié en LFR (7 767 ETPT) avec 7 717 ETPT exécutés. On constate en 2023 une nouvelle diminution du plafond d’emplois à hauteur de 194 ETPT.
 
-###### Tableau n° 10 : plafond d’emplois de 2019 à 2023, en ETPT
-
 <!-- tableau id=p049-t293 pages=49 -->
-Tableau n° 10 : plafond d’emplois de 2019 à 2023, en ETPT
+- **Titre** : Tableau n° 10 : plafond d’emplois de 2019 à 2023, en ETPT
 
 | en ETPT | 2019 | 2020 | 2021 | 2022 | 2023 | Evolution 2023/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1164,9 +1150,9 @@ Tableau n° 10 : plafond d’emplois de 2019 à 2023, en ETPT
 | Plafond d'emploi actualisé (LFI + LFR + gestion) | 8 865 | 8 692 | 8 250 | 7 896 | 7 775 | -121 |
 | Exécution du plafond d'emplois | 8 769 | 8 643 | 8 215 | 7 731 | 7 717 | - 14 |
 | Écart entre plafond et exécution | - 96 | - 49 | - 35 | - 165 | - 64 | 99 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DFAS
+- **Source** : Cour des comptes, données DFAS
+<!-- /tableau -->
 
 Une lecture pluriannuelle permet de constater que la réduction du plafond n’est que de 31 ETPT par rapport à l’année 2021. En effet, l’année 2022 avait été marquée par une correction technique de + 370 ETPT, pour tenir compte du maintien d’effectifs supplémentaires affectés à la mission en renfort pendant la crise sanitaire, et des sureffectifs temporaires supportés par le ministère dans le cadre de la mise en œuvre de l’organisation territoriale de l’État. Les transferts sortants, notamment vers le ministère de l’intérieur dans le cadre de la réforme de l’organisation territoriale de l’État (OTE), n’avaient pas compensé cette augmentation.
 
@@ -1251,10 +1237,8 @@ Les données relatives à l’exécution du schéma d’emplois20 permettent de 
 
 Surtout, elles permettront de constater dans quelle mesure les difficultés qui ont marqué l’exercice 2023 se vérifient à la clôture. En effet, l’année 2023 a été marquée par une gestion plus difficile que les années passées du schéma d’emploi, ce dont témoignent le compte rendu des CRG1 et CRG2 du programme 155, concernant le sujet de l’exécution du schéma d’emplois.
 
-###### Tableau n° 11 : schéma d’emplois de 2019 à 2023, en ETP - effectifs physiques
-
 <!-- tableau id=p051-t378 pages=51 -->
-Tableau n° 11 : schéma d’emplois de 2019 à 2023, en ETP - effectifs physiques
+- **Titre** : Tableau n° 11 : schéma d’emplois de 2019 à 2023, en ETP - effectifs physiques
 
 | Schéma d'emplois en ETP | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1262,9 +1246,9 @@ Tableau n° 11 : schéma d’emplois de 2019 à 2023, en ETP - effectifs physiqu
 | dont sorties pour retraite | 469 | 475 | 454 | 416 | 438 | 355 |
 | Entrées | 655 | 630 | 666 | 986 | 1 044 | 1 089 |
 | Variation des ETP (entrées moins sorties totales) | - 185 | - -274 | - 319 | - 78 | 60 | 190 |
-<!-- /tableau -->
 
-Source : DFAS et CBCM
+- **Source** : DFAS et CBCM
+<!-- /tableau -->
 
 Le CBCM a notamment souligné que les entrées étaient réalisées plus précocement dans l’année et les sorties retardées, créant un risque sur la soutenabilité budgétaire du programme. L’exécution s’établit à + 190 ETP soit un dépassement important de la cible sous-jacente à la LFI qui était de + 60 ETP, soir un dépassement de 130 ETP. Le responsable de programme met en avant deux explications principales :
 
@@ -1297,10 +1281,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 53
 
-###### Tableau n° 12 : ventilation par action des dépenses hors titre 2 du programme 155 (en €)22
-
 <!-- tableau id=p053-t133 pages=53 -->
-Tableau n° 12 :  ventilation par action des dépenses hors titre 2 du programme 155 (en €)22
+- **Titre** : Tableau n° 12 :  ventilation par action des dépenses hors titre 2 du programme 155 (en €)22
 
 |  |
 | --- |
@@ -1314,9 +1296,9 @@ Tableau n° 12 :  ventilation par action des dépenses hors titre 2 du programme
 | › 12- Etudes, statistiques, évaluation et 8 146 925 7 752 003 6 709 544 4 977 869 8 146 925 7 752 003 5 481 008 6 958 590 recherche |
 | 13 - Politique des ressources 27 852 596 26 923 354 25 444 857 25 597 991 28 647 124 27 717 882 26 640 266 27 096 368 humaines |
 | TOTAL 91 506 257 85 970 045 94 836 538 95 802 984 103 652 625 98 116 413 106 100 768 106 528 835 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Ces dépenses de l’action systèmes d’information représentent également l’essentiel des charges à payer (CAP), soit 3,7 M€ en 2023, contre 1,8 M€ en 2022 (hors Plan d’investissement dans les compétences), sur un total de 5,8 M€ de CAP en 2023 contre 4,9 en 2022. À l’inverse, ce même montant diminue sur les crédits statistiques de la direction de l'animation de la recherche, des études et des statistiques (Dares) (29 000 € en 2023 contre 400 000 € en 2022).
 
@@ -1354,10 +1336,8 @@ Le nombre de dépenses fiscales rattachées à la mission Travail et emploi est 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 13 : dépenses fiscales supprimées (2018-2023)
-
 <!-- tableau id=p056-t120 pages=56 -->
-Tableau n° 13 :  dépenses fiscales supprimées (2018-2023)
+- **Titre** : Tableau n° 13 :  dépenses fiscales supprimées (2018-2023)
 
 | N° de la dépense fiscale | Libellé | Référence légale de la suppression ou du bornage | Impôt | Base légale |
 | --- | --- | --- | --- | --- |
@@ -1365,9 +1345,9 @@ Tableau n° 13 :  dépenses fiscales supprimées (2018-2023)
 | › 210311 | Crédit d'impôt apprentissage | Article 27 (loi n° 2018-771) | IR/IS | Articles 244 quater G, 199 ter F, 220 H, 223 O (1 - h) du CGI |
 | › 120306 | Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an | 6° du I de l'article 30 (LFI pour 2019) | IR | Article 83 du CGI (3° - 3e alinéa) |
 | 210320 | Crédit d’impôt en faveur de l’intéressement | Périmé par Décret n°2019-559 du 6 juin 2019 - art. 1 | IR et IS | CGI, art. 244 quater T et 199 ter R |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DLF
+- **Source** : Cour des comptes, données DLF
+<!-- /tableau -->
 
 Une autre dépense fiscale, le crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise, a fait l’objet d’un bornage dans le temps, à fin 2024.
 
@@ -1436,15 +1416,15 @@ Source : Cour des comptes d’après données budgétaires
 0,0
 
 <!-- tableau id=p057-t622 pages=57 -->
-P. 155 P. 111 P. 102 P. 103
+- **Titre** : P. 155 P. 111 P. 102 P. 103
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 0,00 | 0,98 | 0,02 | 8,99 |
 | Dépenses budgétaires | 0,70 | 0,09 | 6,72 | 13,43 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données budgétaires
+- **Source** : Cour des comptes d’après données budgétaires
+<!-- /tableau -->
 
 Leur coût est en hausse de 5,5 % par rapport à 2022 (9 475 M€) et progresse de  6 % par rapport à 2021 (9 344 M€).
 
@@ -1606,10 +1586,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES DE L’EMPLOI, DE LA FORMATION PR
 
 n’a donc pas été l’occasion d’atténuer, au moins en partie, les hausses constatées depuis 2020, en s’appuyant sur la stabilisation de conditions favorables du marché de l’emploi. Cette hausse à venir de 300 ETPT porterait l’établissement à dépasser les 53 000 ETPT, et correspondrait entièrement à l’impact d’un schéma d’emplois dynamique traduisant la montée en charge du nouvel opérateur.
 
-###### Tableau n° 15 : programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT), 2019-2023
-
 <!-- tableau id=p065-t222 pages=65 -->
-Tableau n° 15 :  programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT), 2019-2023
+- **Titre** : Tableau n° 15 :  programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT), 2019-2023
 
 | en ETPT | 2019 | 2020 | 2021 | 2022 | 2023 | Evolution 2023/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1617,9 +1595,9 @@ Tableau n° 15 :  programmation et consommation des emplois hors plafond et sous
 | Exécution | 45 914 | 47 661 | 48 727 | 48 852 | 48 359 | - 1,0 % |
 | Écart | - 131 | 666 | - 701 | -26 | - 488 |  |
 | Hors plafond (exécution) | 2 208 | 2 183 | 3 690 | 4 055 | 3 990 | - 1,6 % |
-<!-- /tableau -->
 
-Source : DGEFP, d’après Pôle emploi
+- **Source** : DGEFP, d’après Pôle emploi
+<!-- /tableau -->
 
 Depuis quatre ans, des moyens humains très importants ont été attribués à Pôle emploi pour faire face à l’augmentation du nombre de demandeurs d’emploi pendant la crise sanitaire, comme désormais pour mettre en œuvre des dispositifs d’accompagnement renforcé vers les jeunes (qui relevaient précédemment des seules missions locales) et les demandeurs d’emploi de longue durée. La présente note ne se prononce pas sur la mobilisation de l’opérateur ou l’efficacité des dispositifs concernés ; elle alerte sur l’amplification de ses moyens, sans priorisation claire ni redéploiements majeurs de ressources.
 
@@ -1813,7 +1791,7 @@ Comme les années précédentes, le montant inscrit en LFI au titre de la SCSP s
 0,0
 
 <!-- tableau id=p074-t333 pages=74 -->
-2018 2019 2020 2021 2022 2023
+- **Titre** : 2018 2019 2020 2021 2022 2023
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1934,10 +1912,8 @@ Les dépenses mentionnées dans cette partie sont celles exclusivement destinée
 
 En 2022 les mesures en faveur des jeunes représentaient un montant de 1,9 Md€ en LFI et 1,6 M€ exécutés, contre 1,15 Md€ en 2021 et 0,83M€ en 2020 :
 
-###### Tableau n° 18 : dispositifs en 2022 faveur de l’emploi et de la formation des jeunes (CP en M€)
-
 <!-- tableau id=p077-t576 pages=77-78 -->
-Tableau n° 18 : dispositifs en 2022 faveur de l’emploi et de la formation des jeunes (CP en M€)
+- **Titre** : Tableau n° 18 : dispositifs en 2022 faveur de l’emploi et de la formation des jeunes (CP en M€)
 
 | Dispositifs 2022 | LFI 2022 | Exécutés 2022 |
 | --- | --- | --- |
@@ -1982,10 +1958,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES DE L’EMPLOI, DE LA FORMATION PR
 
 79 79
 
-###### Tableau n° 19 : dispositifs en faveur de l’emploi et de la formation des jeunes en 2023 (CP en M€)
-
 <!-- tableau id=p079-t133 pages=79 -->
-Tableau n° 19 :  dispositifs en faveur de l’emploi et de la formation des jeunes en 2023 (CP en M€)
+- **Titre** : Tableau n° 19 :  dispositifs en faveur de l’emploi et de la formation des jeunes en 2023 (CP en M€)
 
 | Dispositifs | LFI 2023 | Exécution 2023 |
 | --- | --- | --- |
@@ -2010,9 +1984,9 @@ Tableau n° 19 :  dispositifs en faveur de l’emploi et de la formation des jeu
 | PIC-Prog nat-Accomp (Repérage des "invisibles") | 30,8 | 17,7 |
 | Structures d'accompagnement des jeunes vers l'emploi et la formation (B) | 152,5 | 129,4 |
 | TOTAL 2023 – Périmètre P102 « mesures jeunes » (A + B) | 1 278,6 | 1 053,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEFP – « référentiel budgétaire »
+- **Source** : Cour des comptes, données DGEFP – « référentiel budgétaire »
+<!-- /tableau -->
 
 ###### 2 - Périmètre incluant les missions locales
 
@@ -2021,10 +1995,8 @@ Afin de retracer un périmètre de dépenses identiques aux années précédente
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-###### Tableau n° 20 : financement des missions locales en 2023 (CP en M€)
-
 <!-- tableau id=p080-t120 pages=80 -->
-Tableau n° 20 :  financement des missions locales en 2023 (CP en M€)
+- **Titre** : Tableau n° 20 :  financement des missions locales en 2023 (CP en M€)
 
 | En CP (M€) | LFI 2023 | Exécution 2023 |
 | --- | --- | --- |
@@ -2038,9 +2010,9 @@ Tableau n° 20 :  financement des missions locales en 2023 (CP en M€)
 | Actions de parrainage | 5,5 | 5,1 |
 | Autres financements mobilisables par les missions locales (comptabilisés tableau 21) (A) | 840,5 | 724,1 |
 | TOTAL (A+B) | 1 473,7 | 1 341,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEFP – « référentiel budgétaire »
+- **Source** : Cour des comptes, données DGEFP – « référentiel budgétaire »
+<!-- /tableau -->
 
 Au final, les dépenses relatives aux mesures exclusivement destinés aux jeunes représentent un total de 1 912 M€ en AE, un niveau proche de 2022 (1 907 M€).
 
@@ -2064,10 +2036,8 @@ Insertion par l’activité économique (IAE) – Travail alternatif payé à la
 
 Ce programme d’insertion globale à seuils adaptés (approche graduelle et globale) à destination des jeunes entre 16 et 25 ans en situation de très grande précarité, désocialisés et souffrant de problèmes d’addiction, est mis en place par des dispositifs médico-sociaux spécialisés en addictologie. En 2023, il a été déployé sur 70 territoires et concerne 1 117 jeunes. En 2023, l’exécution est de 1,16 M€ en AE et de 1 M€ en CP. Aucune mesure du nombre de jeunes bénéficiant des dispositifs IAE de droit commun n’est en revanche disponible à ce jour.
 
-###### Tableau n° 21 : total des dépenses mesurables en faveur des jeunes sur le programme 102 (CP en M€)
-
 <!-- tableau id=p081-t260 pages=81 -->
-Tableau n° 21 : total des dépenses mesurables en faveur des jeunes sur le programme 102 (CP en M€)
+- **Titre** : Tableau n° 21 : total des dépenses mesurables en faveur des jeunes sur le programme 102 (CP en M€)
 
 |  | en M€ | CP exécutés 2023 |
 | --- | --- | --- |
@@ -2075,9 +2045,9 @@ Tableau n° 21 : total des dépenses mesurables en faveur des jeunes sur le prog
 | Périmètre « missions locales » |  | 616,9 |
 | Périmètre élargi à l’ensemble des dépenses 102 |  | 130,2 |
 | TOTAL P 102 |  | 1 801,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 4 - Complément sur le programme 102 : les dépenses de Pôle emploi
 
@@ -2120,10 +2090,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES DE L’EMPLOI, DE LA FORMATION PR
 
 Les dépenses liées à l’apprentissage constituent, sans surprise, l’immense majorité des crédits en faveur de l’emploi des jeunes sur le programme 103. L’exonération de cotisations représentent un peu moins de la moitié du coût de l’aide exceptionnelle aux contrats d’apprentissage. Comme évoqué dans les développements précédents, la dynamique en tendance et la volonté d’atteindre l’objectif quantitatif d’un millions d’apprentis d’ici 2027 vont faire peser sur ce programme une dépense forte dont il conviendra d’analyser les effets à court et moyen terme sur les différents niveaux de qualifications de jeunes.
 
-###### Tableau n° 24 : dépenses en faveur de l’emploi et de la formation des jeunes sur le programme 103 en 2022 et 2023 (CP en M€)
-
 <!-- tableau id=p083-t271 pages=83 -->
-Tableau n° 24 :  dépenses en faveur de l’emploi et de la formation des jeunes sur le programme 103 en 2022 et 2023 (CP en M€)
+- **Titre** : Tableau n° 24 :  dépenses en faveur de l’emploi et de la formation des jeunes sur le programme 103 en 2022 et 2023 (CP en M€)
 
 | Dispositifs | LFI 2022 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- |
@@ -2144,9 +2112,9 @@ Tableau n° 24 :  dépenses en faveur de l’emploi et de la formation des jeune
 | › Prépa-apprentissage | 0,0 | 0,0 | 24,0 | 0,0 |
 | Total dépenses PIC en faveur de l’emploi des jeunes (C) | 0,5 | 17,2 | 74,6 | 29,2 |
 | TOTAL PROGRAMME 103 (A + B + C) | 1 445,0 | 2 636,2 | 4 763,8 | 3 497,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEFP – « référentiel budgétaire »
+- **Source** : Cour des comptes, données DGEFP – « référentiel budgétaire »
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
@@ -2241,10 +2209,8 @@ ANNEXES
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p088-t143 pages=88 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2258,7 +2224,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 ANNEXES
 
 <!-- tableau id=p089-t086 pages=89 -->
-89 89
+- **Titre** : 89 89
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 professionnelle des demandeurs d’emploi par voie de fonds de concours devait être maintenu, prendre les dispositions réglementaires permettant de moduler chaque année le montant de la contribution et de sécuriser sur le plan juridique, dès 2023, le reversement à l’opérateur des crédits non consommés. (nouvelle recommandation) | Réponse de l’administration › DB : Conformément aux recommandations de la Cour dans le cadre de la NEB 2022, le décret n° 2023-535 du 28 juin 2023 relatif à la dotation annuelle versée par France compétences pour la formation des demandeurs d'emploi, par son article 1er, a permis de renvoyer la fixation du montant de la dotation à une délibération du conseil d'administration de France compétences avant le 30 novembre de l'année précédant le versement. Concernant la sécurisation des reversements des crédits fonds de concours non-consommés, la direction du budget partage la recommandation de la Cour, comme indiqué dans sa réponse au relevé d’observations provisoires de la note d’exécution budgétaire 2022. Il convient toutefois de rappeler que le cadre légal et réglementaire existant impose déjà le remboursement des crédits devenus sans usage, en application de l’article 7 du décret n°2007-44 du 11 janvier 2007 pris pour l’application du II de l’article 17 de la LOLF. | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2315,10 +2281,8 @@ Concrètement, l’article 16 de la LFSS pour 2024 modifie le code de la sécuri
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
 
-###### Tableau n° 25 : montants de la minoration de la fraction de TVA versée à l’Acoss au titre des pertes de recettes liées aux exonération de cotisation sociales, fixés par l’arrêté du 27 décembre 2023 (en Md€)
-
 <!-- tableau id=p094-t214 pages=94 -->
-Tableau n° 25 :  montants de la minoration de la fraction de TVA versée à l’Acoss au titre des pertes de recettes liées aux exonération de cotisation sociales, fixés par l’arrêté du 27 décembre 2023 (en Md€)
+- **Titre** : Tableau n° 25 :  montants de la minoration de la fraction de TVA versée à l’Acoss au titre des pertes de recettes liées aux exonération de cotisation sociales, fixés par l’arrêté du 27 décembre 2023 (en Md€)
 
 | 2023 | Exercice budgétaire › 2023 | 2 ,00 | Montant prélevé › 2 ,00 |
 | --- | --- | --- | --- |
@@ -2326,9 +2290,9 @@ Tableau n° 25 :  montants de la minoration de la fraction de TVA versée à l�
 | 2025 |  |  | 3,35 |
 | 2026 |  |  | 4,10 |
 | Total sur la période |  |  | 12,05 |
-<!-- /tableau -->
 
-Source : Légifrance
+- **Source** : Légifrance
+<!-- /tableau -->
 
 Par ce prélèvement de plus de 12 Mds en quatre ans sur les ressources de l’Unédic, l’État ajoute un mécanisme budgétaire complexe au financement des politiques d’emploi et de formation, nuisant encore à lisibilité de l’ensemble.
 
@@ -2549,10 +2513,8 @@ Le présent schéma ne tient pas compte :
 
 <!-- p. 105 -->
 
-##### Annexe n° 7 : exécution du plafond d'emplois des opérateurs de la mission Travail et emploi, 2017-2023 (en ETPT)
-
 <!-- tableau id=p105-t118 pages=105 -->
-Annexe n° 7 :  exécution du plafond d'emplois des opérateurs de la mission Travail et emploi, 2017-2023 (en ETPT)
+- **Titre** : Annexe n° 7 :  exécution du plafond d'emplois des opérateurs de la mission Travail et emploi, 2017-2023 (en ETPT)
 
 |  | en ETPT | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Evolution 2023/22 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2596,6 +2558,6 @@ Annexe n° 7 :  exécution du plafond d'emplois des opérateurs de la mission Tr
 |  | Exécution | 47 732 | 54 782 | 53 853 | 54 947 | 56 232 | 55 794 | 55 509 | -0,5% |
 | Total | Ecart | -414 | -776 | -236 | 500 | -335 | -263 | -532 |  |
 |  | Hors plafond (exé) | 3 185 | 2 138 | 2 225 | 2 198 | 4 112 | 4 946 | 4 010 | -18,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes – (*) Pour Pôle emploi et l’Afpa, chiffres provisoires établis à partir de l’exécution des exercices antérieurs
+- **Source** : Cour des comptes – (*) Pour Pôle emploi et l’Afpa, chiffres provisoires établis à partir de l’exécution des exercices antérieurs
+<!-- /tableau -->

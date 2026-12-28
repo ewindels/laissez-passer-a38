@@ -272,8 +272,9 @@ Pour 2026, la mission se décompose en trois programmes :
 
 Les crédits des programmes de la mission « Solidarité, insertion
 
-<!-- tableau id=p016-t204 pages=16 unite="(en millions d’euros et en pourcentage)" -->
-et égalité des chances » en LFI 2025 et en PLF 2026
+<!-- tableau id=p016-t204 pages=16 -->
+- **Titre** : et égalité des chances » en LFI 2025 et en PLF 2026
+- **Unité** : (en millions d’euros et en pourcentage)
 
 | Programme | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP | Variation 2026/2025 › AE | Variation 2026/2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -281,9 +282,9 @@ et égalité des chances » en LFI 2025 et en PLF 2026
 | Programme 157 « Handicap et dépendance » | 16 062,4 | 16 057,6 | 16 262,8 | 16 265,3 | \+ 1,25 % | \+ 1,29 % |
 | Programme 137 « Égalité entre les femmes et les hommes » | 94,0 | 94,0 | 95,6 | 95,6 | \+ 1,73 % | \+ 1,73 % |
 | TOTAL | 30 312,3 | 30 308,7 | 29 478,5 | 29 482,3 | - 2,75 % | - 2,73 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 B. LES CRÉDITS DE LA MISSION ONT FORTEMENT AUGMENTÉ DEPUIS
 
@@ -345,8 +346,9 @@ Ce constat n’est plus valable en 2026 : on constate au contraire une étroite 
 <!-- p. 20 -->
 <!-- entete-page: - 20 - -->
 
-<!-- tableau id=p020-t137 pages=20 unite="(en millions d’euros et en pourcentage)" -->
-Évolution des crédits consacrés aux principaux dispositifs portés par la mission
+<!-- tableau id=p020-t137 pages=20 -->
+- **Titre** : Évolution des crédits consacrés aux principaux dispositifs portés par la mission
+- **Unité** : (en millions d’euros et en pourcentage)
 
 |  | PLF 2025 › AE | PLF 2025 › CP | PLF 2026 › AE | PLF 2026 › CP | Évolution 2026/2025 › AE | Évolution 2026/2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -372,9 +374,9 @@ Ce constat n’est plus valable en 2026 : on constate au contraire une étroite 
 | Lutte contre les violences et la prostitution | 45,8 | 45,8 | 44,8 | 44,8 | - 2,2 % | - 2,2 % |
 | dont allocation financière d'insertion sociale (AFIS) | 4,0 | 4,0 | 4,0 | 4,0 | - | - |
 | Aide universelle d'urgence pour les victimes de violences conjugales | 20,4 | 20,4 | 26,4 | 26,4 | \+ 29,4 % | \+ 29,4 % |
-<!-- /tableau -->
 
-Source : commission de finances du Sénat, d’après les documents budgétaires
+- **Source** : commission de finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: - 21 - -->
@@ -632,8 +634,9 @@ Elle résulte enfin de la refonte du cadre réglementaire régissant l’accueil
 <!-- p. 32 -->
 <!-- entete-page: - 32 - -->
 
-<!-- tableau id=p032-t207 pages=32 unite="(en millions d’euros et en pourcentage)" -->
-Évolution des dépenses de l’action n° 17 entre la LFI 2025 et le PLF 2026
+<!-- tableau id=p032-t207 pages=32 -->
+- **Titre** : Évolution des dépenses de l’action n° 17 entre la LFI 2025 et le PLF 2026
+- **Unité** : (en millions d’euros et en pourcentage)
 
 |  | LFI 2025 | PLF 2026 | Évolution 2026/2025 |
 | --- | --- | --- | --- |
@@ -648,9 +651,9 @@ Elle résulte enfin de la refonte du cadre réglementaire régissant l’accueil
 | GIP "France enfance protégée" | 4,9 | 4,9 | 0 % |
 | Autres dépenses | 0,0 | 4,9 | - |
 | Total | 418,8 | 421,6 | \+ 0,7 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 Ces hausses substantielles sont compensées par une baisse significative, par rapport à la budgétisation initiale pour 2025, des crédits dédiés au soutien aux départements pour la prise en charge des MNA. Ceux-ci diminuent en effet de 56,8 % par rapport à la LFI 2025, passant de 101,3 millions d’euros à 43,8 millions d’euros.
 
@@ -715,8 +718,9 @@ Le projet de loi de finances pour 2026 prévoit d’ouvrir 159,3 millions d’eu
 
 Évolution des crédits nationaux en faveur de l’aide alimentaire
 
-<!-- tableau id=p035-t314 pages=35 unite="(en millions d’euros)" -->
-entre la LFI 2025 et le PLF 2026
+<!-- tableau id=p035-t314 pages=35 -->
+- **Titre** : entre la LFI 2025 et le PLF 2026
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2025 | PLF 2026 | Évolution |
 | --- | --- | --- | --- |
@@ -728,9 +732,9 @@ entre la LFI 2025 et le PLF 2026
 | dont aide alimentaire déconcentrée | 19,3 | 29,3 | \+ 51,8 % |
 | dont subvention pour charge de service public à FranceAgriMer | 3,5 | 3,5 | 0,0 % |
 | dont Fonds pour les nouvelles solidarités alimentaires et Programme "Mieux manger pour tous" | 80,0 | 80,0 | 0,0 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 Cette hausse est supérieure à l’augmentation budgétée dans la LFI pour 2025 (+ 3,4 %). Surtout, alors que dans les PLF pour 2023 et 2024 une part significative de l’augmentation des crédits était captée par la participation de l’État aux refus d’apurement au titre du FEAD1, cette dépense a fortement diminué en 2025 (- 13,9 millions d’euros) et connaitrait une nouvelle baisse en 2026 (- 200 000 euros).
 

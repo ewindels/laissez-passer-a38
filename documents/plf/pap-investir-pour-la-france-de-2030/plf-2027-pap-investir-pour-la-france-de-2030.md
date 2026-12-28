@@ -273,10 +273,8 @@ Pour mémoire, à la différence des premiers PIA, dont les objectifs et les env
 <!-- p. 11 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
-##### PRINCIPALES RÉFORMES
-
 <!-- tableau id=p011-t136 pages=11 -->
-PRINCIPALES RÉFORMES
+- **Titre** : PRINCIPALES RÉFORMES
 
 | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Ventilation par objectifs et leviers FRANCE 2030 en M€ | Engagements au 30 juin 2026 | Décaissements au 30 juin 2026 * |
 | --- | --- | --- | --- | --- |
@@ -309,7 +307,7 @@ PRINCIPALES RÉFORMES
 ##### Indicateur 1.1 : Contribution de France 2030 à l'effort de R&D national
 
 <!-- tableau id=p011-t646 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -561,7 +559,7 @@ La maquette est inchangée.
 #### 1.1 – Part de la population étudiante et enseignante impliquée dans des projets financés par le PIA
 
 <!-- tableau id=p024-t363 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +597,7 @@ Les cibles sont calculées sur une évolution du nombre d’élèves impliqués 
 #### 2.1 – Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p025-t245 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -623,10 +621,8 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des 3 PIA ra
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p026-t267 pages=26 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -646,10 +642,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p026-t507 pages=26 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -672,10 +666,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 27 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p027-t236 pages=27 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -689,10 +681,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 |  |  | 66 401 834 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p027-t511 pages=27 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -711,10 +701,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p028-t254 pages=28 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -735,20 +723,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p029-t296 pages=29 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 663 774 747 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 0 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 196 112 305 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 467 662 442 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p029-t411 pages=29 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,10 +744,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 81 000 000 93 507 023 66 401 834 226 753 585
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p029-t640 pages=29 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,10 +759,8 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 
 ### Justification par action
 
-#### ACTION 01 – Nouveaux cursus à l'université
-
 <!-- tableau id=p031-t208 pages=31 -->
-ACTION 01 – Nouveaux cursus à l'université
+- **Titre** : ACTION 01 – Nouveaux cursus à l'université
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -804,10 +784,8 @@ L’appel à projets intitulé « Hybridation des formations de l’enseignement
 
 Au total, au 30 juin 2026, sur l’enveloppe de 280 M€, 264 M€ avaient été engagés sur l’action et 185 M€ décaissés aux bénéficiaires. Afin de couvrir les besoins de paiements aux bénéficiaires, 5 M€ de CP sont demandés en 2027, conformément à la trajectoire de dotations décennales.
 
-#### ACTION 02 – Programmes prioritaires de recherche
-
 <!-- tableau id=p032-t258 pages=32 -->
-ACTION 02 – Programmes prioritaires de recherche
+- **Titre** : ACTION 02 – Programmes prioritaires de recherche
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -870,10 +848,8 @@ Les 4 instituts 3IA sont labellisés pour une période initiale de quatre ans : 
 
 Au total, au 30 juin 2026, 276 M€ avaient été engagés sur l’action et 217 M€ décaissés aux bénéficiaires. Afin de couvrir les besoins de paiement aux bénéficiaires, 30 M€ sont demandés au titre de l’exercice 2027 conformément à la trajectoire de dotations décennales, intégrant notamment un PPR « enseignement et numérique » et la poursuite d’un PPR « sport de très haute performance ».
 
-#### ACTION 03 – Équipements structurants de recherche
-
 <!-- tableau id=p034-t448 pages=34 -->
-ACTION 03 – Équipements structurants de recherche
+- **Titre** : ACTION 03 – Équipements structurants de recherche
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -899,10 +875,8 @@ Enfin, il finance également le projet de coacquisition avec EuroHPC d’un supe
 
 Au 30 juin 2026, la totalité de l’enveloppe disponible était engagée, 329 M€ ont été versés aux bénéficiaires. Afin de couvrir les besoins de paiement aux bénéficiaires, 20 M € de CP sont demandés au titre de l’exercice 2027.
 
-#### ACTION 04 – Soutien des grandes universités de recherche
-
 <!-- tableau id=p035-t665 pages=35 -->
-ACTION 04 – Soutien des grandes universités de recherche
+- **Titre** : ACTION 04 – Soutien des grandes universités de recherche
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -938,10 +912,8 @@ Dans le cadre du PIA 3, la France a décidé d’appuyer cette initiative europ�
 
 Au total, au 30 juin 2026, 669 M€ ont été engagés dans le cadre de cette action et 411 M€ décaissés aux bénéficiaires. 6 M€ de CP sont demandés pour 2027 pour couvrir les besoins de paiement.
 
-#### ACTION 05 – Constitution d'écoles universitaires de recherche
-
 <!-- tableau id=p036-t647 pages=36 -->
-ACTION 05 – Constitution d'écoles universitaires de recherche
+- **Titre** : ACTION 05 – Constitution d'écoles universitaires de recherche
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -965,10 +937,8 @@ En moyenne, plus de 350 thèses sont initiées par an, 2600 publications sont ef
 
 Pour 296 M€ engagés sur 55 projets, 204 M€ avaient été versés aux bénéficiaires au 30 juin 2026. Les CP demandés pour l’exercice 2027 s’élèvent à 20 M€ en dotations décennales, conformément à la trajectoire initiale.
 
-#### ACTION 06 – Créations expérimentales de sociétés universitaires et scientifiques
-
 <!-- tableau id=p037-t438 pages=37 -->
-ACTION 06 – Créations expérimentales de sociétés universitaires et scientifiques
+- **Titre** : ACTION 06 – Créations expérimentales de sociétés universitaires et scientifiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -977,10 +947,8 @@ ACTION 06 – Créations expérimentales de sociétés universitaires et scienti
 
 L’action « Sociétés universitaires et de recherche », encadrée par la convention du 29 décembre 2017 entre l’État et la Caisse des dépôts et consignations, avait été dotée initialement de 400 M€ ouverts en crédits de fonctionnement qui ont transité par le compte d’affectation spéciale « Participations financières de l’État ». Cette action avait notamment vocation à soutenir un nombre limité de projets de grande ampleur, pour explorer de nouveaux modes d’intervention et de gestion, et diversifier de façon significative les ressources des établissements pour contribuer ainsi à financer leur développement dans la durée. L’appel à manifestation d’intérêt (AMI) ouvert depuis 2018 a été clôturé fin 2021 en l’absence de nouvelles candidatures enregistrées. L’enveloppe totale représente 10 M€ pour 2 projets actifs engagés en 2021 (« Villa Créative » porté par le CNRS et « Idylle »).
 
-#### ACTION 07 – Territoires d'innovation pédagogique
-
 <!-- tableau id=p037-t715 pages=37 -->
-ACTION 07 – Territoires d'innovation pédagogique
+- **Titre** : ACTION 07 – Territoires d'innovation pédagogique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1024,10 +992,8 @@ Tous les appels à projets et procédures prévus pour cette action sont à pré
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p040-t199 pages=40 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1041,10 +1007,8 @@ Cette section fait uniquement apparaître les subventions et les dotations déce
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p040-t473 pages=40 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1106,7 +1070,7 @@ Aucune évolution de la maquette n’est à signaler.
 #### 1.1 – Évolution du nombre d'essais cliniques réalisés par les écosystèmes de santé soutenus par le PIA
 
 <!-- tableau id=p043-t363 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1137,7 +1101,7 @@ La cible est fixée à un plancher d’évolution de 3 %. La cible a été attei
 #### 1.2 – Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres et à accompagner les start-ups
 
 <!-- tableau id=p044-t192 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1173,7 +1137,7 @@ S’agissant des indicateurs relatifs aux SATT, le premier sous-indicateur a pou
 #### 2.1 – Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- tableau id=p045-t258 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1199,10 +1163,8 @@ Un retour cumulé de 218 M€ a été déclaré au 30 juin 2026 pour les actions
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p046-t267 pages=46 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1214,10 +1176,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p046-t421 pages=46 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1232,10 +1192,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 47 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p047-t236 pages=47 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1253,10 +1211,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 |  |  | 10 881 023 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p047-t587 pages=47 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1281,10 +1237,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p048-t254 pages=48 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1303,20 +1257,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p049-t283 pages=49 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 106 833 872 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 0 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 31 427 511 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 75 406 361 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p049-t398 pages=49 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,10 +1278,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 25 200 000 32 389 840 10 881 023 6 935 498
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p049-t630 pages=49 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -1345,10 +1293,8 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 
 ### Justification par action
 
-#### ACTION 01 – Intégration des SATT, incubateurs et accélérateurs
-
 <!-- tableau id=p050-t208 pages=50 -->
-ACTION 01 – Intégration des SATT, incubateurs et accélérateurs
+- **Titre** : ACTION 01 – Intégration des SATT, incubateurs et accélérateurs
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1368,10 +1314,8 @@ L’intégralité de l’enveloppe a été souscrite en 2022 et a donné lieu, �
 
 Tous les CP ont déjà été versés sur cette action.
 
-#### ACTION 02 – Fonds national post-maturation "Frontier venture"
-
 <!-- tableau id=p051-t272 pages=51 -->
-ACTION 02 – Fonds national post-maturation "Frontier venture"
+- **Titre** : ACTION 02 – Fonds national post-maturation "Frontier venture"
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1389,10 +1333,8 @@ La dernière tranche de 100 M€ de CP a été versée à l’opérateur en 2025
 <!-- p. 52 -->
 <!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
-#### ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
-
 <!-- tableau id=p052-t172 pages=52 -->
-ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
+- **Titre** : ACTION 03 – Démonstrateurs et territoires d'innovation de grande ambition
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1460,10 +1402,8 @@ Ce volet de l’action vise à terminer la construction du réacteur Jules Horow
 
 Au titre de la présente action, il est proposé de verser 15 M€ de CP à l’ADEME en 2027.
 
-#### ACTION 04 – Nouveaux écosystèmes d'innovation
-
 <!-- tableau id=p054-t423 pages=54 -->
-ACTION 04 – Nouveaux écosystèmes d'innovation
+- **Titre** : ACTION 04 – Nouveaux écosystèmes d'innovation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1499,10 +1439,8 @@ Sur ce volet relatif aux SATT, au 30 juin 2026, tout a été engagé et décaiss
 
 Il n’est pas prévu de verser de CP en 2027 au titre de cette action.
 
-#### ACTION 05 – Accélération du développement des écosystèmes d'innovation performants
-
 <!-- tableau id=p055-t535 pages=55 -->
-ACTION 05 – Accélération du développement des écosystèmes d'innovation performants
+- **Titre** : ACTION 05 – Accélération du développement des écosystèmes d'innovation performants
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1543,10 +1481,8 @@ Au 30 juin 2026, l’action était engagée à hauteur de 121 M€ et décaissé
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p058-t198 pages=58 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1562,10 +1498,8 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p058-t506 pages=58 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1633,7 +1567,7 @@ La maquette est inchangée.
 #### 1.1 – Qualité du soutien à l'innovation
 
 <!-- tableau id=p062-t363 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1661,7 +1595,7 @@ France 2030 a pour ambition de sélectionner les meilleurs projets innovants, l�
 #### 1.2 – Investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p062-t712 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1688,7 +1622,7 @@ Cet indicateur permet de mesurer l’impact macro-économique des fonds PIA qui 
 #### 2.1 – Évolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC et I-DEMO)
 
 <!-- tableau id=p063-t477 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1714,10 +1648,8 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p064-t267 pages=64 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1731,10 +1663,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p064-t443 pages=64 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1751,10 +1681,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 65 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p065-t236 pages=65 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1767,10 +1695,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | PLF 2027 |  |  | 10 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p065-t587 pages=65 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1797,10 +1723,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p066-t254 pages=66 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1823,20 +1747,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p067-t283 pages=67 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 154 840 866 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 0 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 133 540 736 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 21 300 130 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p067-t398 pages=67 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1848,10 +1768,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 0 10 000 000 0 11 300 130
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p067-t630 pages=67 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -1865,10 +1783,8 @@ Les autorisations d’engagement correspondant à l’intégralité du PIA 3 ont
 
 ### Justification par action
 
-#### ACTION 01 – Soutien à l'innovation collaborative
-
 <!-- tableau id=p068-t208 pages=68 -->
-ACTION 01 – Soutien à l'innovation collaborative
+- **Titre** : ACTION 01 – Soutien à l'innovation collaborative
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1881,10 +1797,8 @@ Dans le cadre des appels à projets qui ont été lancés au titre de cette acti
 
 Au 30 juin 2026, la quasi-totalité de cette enveloppe a été engagée (554 M€) auprès de lauréats et de bénéficiaires, environ 82 % du montant des aides ont été décaissés. En 2027, aucun CP n’est demandé sur cette action.
 
-#### ACTION 02 – Accompagnement et transformation des filières
-
 <!-- tableau id=p068-t637 pages=68 -->
-ACTION 02 – Accompagnement et transformation des filières
+- **Titre** : ACTION 02 – Accompagnement et transformation des filières
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1906,10 +1820,8 @@ Elle comprend tout d’abord une partie subventionnelle dotée de 693,3 M€ (50
 
 Il a permis aussi de financer des infrastructures d’essai, de développement ou de fabrication de produits pour faire face à la crise née de la Covid-19, et particulièrement la production de médicaments ou de principes actifs impliqués dans la prise en charge des patients Covid-19. Au 30 juin 2026, tous les dispositifs était clos et les engagements s’élevaient à 620,5 M€, parmi lesquels 526 M€ avaient déjà été décaissés.
 
-#### ACTION 03 – Industrie du futur
-
 <!-- tableau id=p069-t617 pages=69 -->
-ACTION 03 – Industrie du futur
+- **Titre** : ACTION 03 – Industrie du futur
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1921,10 +1833,8 @@ L’action « Industrie du futur » était initialement dotée en LFI pour 2017 
 <!-- p. 70 -->
 <!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
-#### ACTION 04 – Adaptation et qualification de la main d'œuvre
-
 <!-- tableau id=p070-t167 pages=70 -->
-ACTION 04 – Adaptation et qualification de la main d'œuvre
+- **Titre** : ACTION 04 – Adaptation et qualification de la main d'œuvre
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1952,10 +1862,8 @@ Au terme des trois éditions, 609 projets ont été accompagnés pour un engagem
 <!-- p. 71 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
-#### ACTION 05 – Concours d'innovation
-
 <!-- tableau id=p071-t206 pages=71 -->
-ACTION 05 – Concours d'innovation
+- **Titre** : ACTION 05 – Concours d'innovation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1974,10 +1882,8 @@ Au total, au 30 juin 2026, les concours d’innovation ont permis de soutenir :
 
 - 214 projets pour un engagement total de 101 M€ dont 96 M€ déjà décaissés dans le cadre du volet opéré par l’ADEME.
 
-#### ACTION 06 – Fonds national d'amorçage n° 2
-
 <!-- tableau id=p071-t715 pages=71 -->
-ACTION 06 – Fonds national d'amorçage n° 2
+- **Titre** : ACTION 06 – Fonds national d'amorçage n° 2
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1993,10 +1899,8 @@ Le FNA 2 a vocation à renforcer les fonds d’investissement intervenant à l�
 
 Une troisième génération du Fonds national d’amorçage est désormais lancée via les des crédits du programme 424.
 
-#### ACTION 07 – Fonds à l'internationalisation des PME
-
 <!-- tableau id=p072-t399 pages=72 -->
-ACTION 07 – Fonds à l'internationalisation des PME
+- **Titre** : ACTION 07 – Fonds à l'internationalisation des PME
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2007,10 +1911,8 @@ L’action « Fonds à l’internationalisation des PME » était dotée initial
 
 Pour la mise en œuvre de cette action, il a été créé le Fonds pour la croissance par l’internationalisation, encadré par la convention du 29 novembre 2017 entre l’État et la Caisse des dépôts et consignations, destiné à accompagner les prises de position stratégiques des PME et ETI françaises à l’étranger, qui souhaitent passer par des acquisitions ciblées permettant soit d’acquérir une technologie spécifique, soit d’étendre une aire commerciale. Pour cela, une première tranche de 100 M€ avait été souscrite en 2018 et les CP versés à l’opérateur. Néanmoins, aucun projet n’était parvenu jusqu’au stade du comité d’engagement, dans un contexte de marché des opérations transfrontalières très ralenti par la crise sanitaire et ce pour une durée indéterminée. Constatant cette situation, il a été mis fin de manière anticipée au fonds. L’intégralité des crédits disponibles a été redéployée en 2020 et en 2021.
 
-#### ACTION 08 – Fonds de fonds "Multicap Croissance" n° 2
-
 <!-- tableau id=p072-t713 pages=72 -->
-ACTION 08 – Fonds de fonds "Multicap Croissance" n° 2
+- **Titre** : ACTION 08 – Fonds de fonds "Multicap Croissance" n° 2
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2030,10 +1932,8 @@ Au 30 juin 2026, le MC3 a souscrit 587 M€ dans 22 fonds. Il est engagé à hau
 
 Les fonds de MC3 ont levé un total de 8 989 M€, dont 567 M€ de France 2030. Ils ont à ce jour accompagné plus de 300 sociétés en croissance.
 
-#### ACTION 09 – Grands défis
-
 <!-- tableau id=p073-t540 pages=73 -->
-ACTION 09 – Grands défis
+- **Titre** : ACTION 09 – Grands défis
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2123,7 +2023,7 @@ La maquette du programme a profondément évolué pour mieux refléter l’avanc
 #### 1.1 – Faire de la France le leader de l'hydrogène vert
 
 <!-- tableau id=p078-t427 pages=78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2148,7 +2048,7 @@ Cet indicateur représente le taux d’avancement par rapport à la cible fixée
 #### 1.2 – Décarboner notre industrie
 
 <!-- tableau id=p079-t178 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2172,7 +2072,7 @@ La réduction d’émissions est comptabilisée pour chaque projet au moment de 
 #### 1.3 – Soutenir les mobilités décarbonées
 
 <!-- tableau id=p079-t534 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2201,7 +2101,7 @@ Un véhicule est produit en France si la majorité de sa valeur ajoutée est pro
 #### 2.1 – Innover pour une alimentation saine, durable et traçable
 
 <!-- tableau id=p080-t257 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2223,7 +2123,7 @@ Cet indicateur correspond à l’indicateur de résultat fixé pour l’Objectif
 #### 2.2 – Produire en France au moins 20 bio-médicaments
 
 <!-- tableau id=p080-t564 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2250,7 +2150,7 @@ La valeur de référence en 2025 est de 13 % et la cible à horizon 2030 de +15 
 #### 2.3 – Placer la France en tête de la production des contenus culturels et créatifs
 
 <!-- tableau id=p081-t269 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2276,7 +2176,7 @@ Un taux d’avancement en hausse indique que la France progresse dans la créati
 #### 3.1 – Prendre toute notre part à la nouvelle aventure spatiale
 
 <!-- tableau id=p081-t742 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2301,7 +2201,7 @@ Cet indicateur correspond à l’indicateur de résultat fixé pour l’objectif
 #### 3.2 – Investir le champ des fonds marins
 
 <!-- tableau id=p082-t370 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2326,7 +2226,7 @@ Cet indicateur représente le taux d’avancement par rapport à la cible fixée
 #### 3.3 – Renforcer le leadership scientifique français
 
 <!-- tableau id=p083-t178 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2350,10 +2250,8 @@ Cet indicateur rend compte du nombre de brevets déclarés par les porteurs de p
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p084-t267 pages=84 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2373,10 +2271,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p084-t507 pages=84 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2399,10 +2295,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 85 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p085-t236 pages=85 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2420,10 +2314,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 |  |  | 3 062 224 696 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p085-t549 pages=85 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2448,10 +2340,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p086-t254 pages=86 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2466,10 +2356,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p086-t551 pages=86 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 T2 Total T2 Hors Cas CAS pensions pensions | AE CP Hors T2 Hors T2 | Total AE Total CP |
 | --- | --- | --- | --- | --- |
@@ -2485,20 +2373,16 @@ TRANSFERTS EN CRÉDITS
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p087-t296 pages=87 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 22 978 334 430 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 1 634 984 122 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 2 593 300 312 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 20 385 034 118 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p087-t411 pages=87 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2510,10 +2394,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 3 238 670 000 3 274 996 327 3 062 224 696 10 809 143 095
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p087-t640 pages=87 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2527,10 +2409,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 ### Justification par action
 
-#### ACTION 01 – Programmes et équipements prioritaires de recherche
-
 <!-- tableau id=p088-t208 pages=88 -->
-ACTION 01 – Programmes et équipements prioritaires de recherche
+- **Titre** : ACTION 01 – Programmes et équipements prioritaires de recherche
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2582,10 +2462,8 @@ Au 30 juin 2026, plus de 2,64 Md€ ont donc été engagés sur l’action Progr
 <!-- p. 90 -->
 <!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
-#### ACTION 02 – Maturation de technologies, R&D, valorisation de la recherche
-
 <!-- tableau id=p090-t172 pages=90 -->
-ACTION 02 – Maturation de technologies, R&D, valorisation de la recherche
+- **Titre** : ACTION 02 – Maturation de technologies, R&D, valorisation de la recherche
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2661,10 +2539,8 @@ En CP pour 2027, 250,5 M€ sont proposés pour couvrir les besoins de décaisse
 <!-- p. 92 -->
 <!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
-#### ACTION 03 – Démonstration en conditions réelles, amorçage et premières commerciales
-
 <!-- tableau id=p092-t172 pages=92 -->
-ACTION 03 – Démonstration en conditions réelles, amorçage et premières commerciales
+- **Titre** : ACTION 03 – Démonstration en conditions réelles, amorçage et premières commerciales
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2734,7 +2610,7 @@ Au 30 juin 2026, près de 1500 projets ont été soutenus par l’action « Dém
 | Levier 6 | Excellence de nos écosystèmes ESRI | 20 000 000 | 11 780 000 |
 | Total général |  | 4 241 275 031 | 1 924 829 882 |
 
-* hors délégations de gestion et frais de gestion.
+- **Note** : * hors délégations de gestion et frais de gestion.
 <!-- /tableau -->
 
 Pour 2027, les CP proposés à hauteur de 514 M€ seront répartis par opérateur selon le rythme de déploiement et de décaissement prévu pour les bénéficiaires.
@@ -2742,10 +2618,8 @@ Pour 2027, les CP proposés à hauteur de 514 M€ seront répartis par opérate
 <!-- p. 94 -->
 <!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
-#### ACTION 04 – Soutien au déploiement
-
 <!-- tableau id=p094-t172 pages=94 -->
-ACTION 04 – Soutien au déploiement
+- **Titre** : ACTION 04 – Soutien au déploiement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2804,10 +2678,8 @@ Pour 2027, les CP proposés à hauteur de 1 143,9 M€ seront répartis par opé
 <!-- p. 96 -->
 <!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
-#### ACTION 05 – Accélération de la croissance (fonds propres)
-
 <!-- tableau id=p096-t172 pages=96 -->
-ACTION 05 – Accélération de la croissance (fonds propres)
+- **Titre** : ACTION 05 – Accélération de la croissance (fonds propres)
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2844,10 +2716,8 @@ Enfin, l’action 424.5 a servi de support pour engager et payer des dépenses n
 
 Au total, 155,1 M€ sont demandés en crédits de paiement sur l’action « Accélération de la croissance (fonds propres) » pour l’exercice 2027.
 
-#### ACTION 06 – Industrialisation et déploiement
-
 <!-- tableau id=p097-t681 pages=97 -->
-ACTION 06 – Industrialisation et déploiement
+- **Titre** : ACTION 06 – Industrialisation et déploiement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2870,7 +2740,7 @@ Cette action vise en particulier à soutenir la décarbonation de l’industrie,
 Au 30 juin 2026, presque 1200 projets sont soutenus pour un montant total d’engagements s’élevant à 9,3 Md€ sous la forme de subventions et d’avances remboursables, dont 2,74 Md€ décaissés.
 
 <!-- tableau id=p098-t373 pages=98 -->
-Les engagements et décaissements au 30 juin 2026 se répartissent comme suit par objectif et levier :
+- **Titre** : Les engagements et décaissements au 30 juin 2026 se répartissent comme suit par objectif et levier :
 
 |  |  | Engagements | Décaissements |
 | --- | --- | --- | --- |
@@ -2906,10 +2776,8 @@ Pour 2027, les CP proposés à hauteur de 745 M€ seront répartis par opérate
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p100-t199 pages=100 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2925,10 +2793,8 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p100-t507 pages=100 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -3007,7 +2873,7 @@ La maquette du programme a profondément évolué pour mieux refléter l’avanc
 #### 1.1 – Impact des publications françaises
 
 <!-- tableau id=p104-t414 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3036,7 +2902,7 @@ La réalisation 2024 est de 0,91, la cible 2026 est de 1 % et la cible à horizo
 #### 2.1 – Financement des start-ups Deep Tech
 
 <!-- tableau id=p105-t245 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3066,7 +2932,7 @@ Un indicateur en hausse reflète un dynamisme accru de l’écosystème deeptech
 #### 2.2 – Soutenir le capital humain
 
 <!-- tableau id=p105-t627 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3095,10 +2961,8 @@ La valeur de référence en 2025 est de 40,5 ETP/ M€, la cible reste identique
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p107-t267 pages=107 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3112,10 +2976,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p107-t441 pages=107 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3132,10 +2994,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 108 -->
 <!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p108-t236 pages=108 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3151,10 +3011,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 |  |  | 482 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p108-t549 pages=108 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3179,10 +3037,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p110-t254 pages=110 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3199,20 +3055,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p111-t296 pages=111 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 3 962 198 212 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 450 000 000 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 1 343 068 013 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 2 619 130 199 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p111-t411 pages=111 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3224,10 +3076,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 655 000 000 676 562 392 482 000 000 805 567 807
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p111-t640 pages=111 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3241,10 +3091,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 ### Justification par action
 
-#### ACTION 01 – Financements de l'écosystème ESRI et valorisation
-
 <!-- tableau id=p113-t208 pages=113 -->
-ACTION 01 – Financements de l'écosystème ESRI et valorisation
+- **Titre** : ACTION 01 – Financements de l'écosystème ESRI et valorisation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3299,10 +3147,8 @@ Au 30 juin 2026, sur l’ensemble de l’action, 2,44 Md€ ont été engagés e
 
 Les CP proposés pour 2027 s’élèvent à 370 M€ répartis comme suit : 355 M€ pour l’ANR et 15 M€ pour la CDC en fonction du rythme de décaissements des projets.
 
-#### ACTION 02 – Aides à l'innovation « bottom-up » (subventions et prêts)
-
 <!-- tableau id=p115-t526 pages=115 -->
-ACTION 02 – Aides à l'innovation « bottom-up » (subventions et prêts)
+- **Titre** : ACTION 02 – Aides à l'innovation « bottom-up » (subventions et prêts)
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3341,10 +3187,8 @@ En 2025, les dernières conventions régionales ont été signées (Nouvelle-Aqu
 
 Au total, les CP demandés au titre de l’action « Aides à l’innovation « bottom-up » (subventions et prêts) » s’élèvent à 285 M€ pour 2027 afin de couvrir les décaissements des projets engagés.
 
-#### ACTION 03 – Aides à l’innovation « bottom-up » (fonds propres)
-
 <!-- tableau id=p117-t679 pages=117 -->
-ACTION 03 – Aides à l’innovation « bottom-up » (fonds propres)
+- **Titre** : ACTION 03 – Aides à l’innovation « bottom-up » (fonds propres)
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3373,10 +3217,8 @@ Les instruments sont les suivants :
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p119-t199 pages=119 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3390,10 +3232,8 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p119-t473 pages=119 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |

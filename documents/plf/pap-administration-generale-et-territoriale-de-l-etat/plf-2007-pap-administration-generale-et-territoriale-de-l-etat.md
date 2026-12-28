@@ -247,10 +247,8 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -262,10 +260,8 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 | Totaux |  | 1 304 598 761 | 282 027 438 | 68 922 000 | 1 655 548 199 | 23 258 287 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t468 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -282,10 +278,8 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -297,10 +291,8 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 | Totaux |  | 1 268 502 068 | 334 488 826 | 139 287 976 | 1 742 278 870 | 20 046 451 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t468 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -315,10 +307,8 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- p. 18 -->
 <!-- entete-page: 18 Administration territoriale Programme n° 108 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -342,10 +332,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -514,10 +502,8 @@ Le développement de la prévention des risques en matière de sécurité civile
 
 - la prévention des risques technologiques L’indicateur choisi est le taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites ayant un PPI. Conformément à la réglementation, la notion de « site » a remplacé celle d’ « installation ». Les plans particuliers d’intervention (PPI) sont établis, en vue de la protection des populations, des biens et de l’environnement, pour faire face aux risques particuliers liés à l’existence ou au fonctionnement d’ouvrages et d’installations dont l’emprise est localisée et fixe. Ils mettent en œuvre les orientations de la politique de sécurité civile en matière de mobilisation de moyens, d’information et d’alerte, d’exercice et d’entraînement. Le PPI constitue un volet des dispositions spécifiques du plan ORSEC départemental. Le préfet étant chargé d’établir le programme des exercices de sécurité civile, cet indicateur mesure le respect par le préfet de l’obligation réglementaire (décret n°2005-31158 du 13 septembre 2005 art.11) d’organiser au moins une fois tous les trois ou cinq ans (en fonction du type d’installation) un exercice de sécurité civile.
 
-## INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés
-
 <!-- tableau id=p024-t758 pages=24 -->
-INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés
+- **Titre** : INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -529,10 +515,8 @@ INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approu
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Mode de calcul : sont comptabilisés au numérateur les PPRN approuvés et au dénominateur les PPRN prescrits ou approuvés. Cet indicateur est renseigné annuellement. Cet indicateur mesure la capacité du préfet à faire approuver les PPRN qui ont été prescrits.
 
-## INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
-
 <!-- tableau id=p025-t229 pages=25 -->
-INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
+- **Titre** : INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -542,10 +526,8 @@ INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligatio
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Cet indicateur mesure le respect du programme de visites périodiques établi pour l’année pour les établissements recevant du public (ERP) soumis à obligation de contrôle. Les ERP soumis à obligation de contrôle sont les ERP de 1ère, 2ème, 3ème et 4ème catégories ainsi que les locaux à sommeil de 5ème catégorie. Sont comptabilisés au numérateur les établissements recevant du public (ERP) soumis à obligation de contrôle ayant fait l’objet d’une visite périodique au cours de l’année (hors visites inopinées, d’ouverture, de réception de travaux et de visites de chantier) et au dénominateur les ERP soumis à obligation de contrôle qui auraient dû faire l’objet d’une telle visite au cours de l’année. Seules les visites périodiques de la commission de sécurité définies à l’article GE 4 de l’arrêté du 25 juin 1980 modifié relatif au règlement de sécurité contre les risques d’incendie et de panique dans les ERP sont prises en compte. Cet indicateur est renseigné annuellement. Un zoom spécifique est fait sur les ERP de 1ère catégorie. Le nombre total d’ERP de première catégorie visités en 2005 s’élève environ à 2 772 (hors Paris). * Les chiffres communiqués ne prennent pas en compte Paris car la sécurité préventive contre les risques d’incendie et de panique dans les établissements recevant du public relève dans ce département de la compétence du préfet de police. Or, les crédits de la préfecture de police ne sont pas dans le périmètre du programme Administration territoriale. Toutefois, afin de disposer à un moment donné de chiffres nationaux, le nécessaire sera fait pour que les résultats de la capitale soient affichés en 2008 dans le rapport annuel de performances du programme Administration territoriale.
 
-## INDICATEUR 1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
-
 <!-- tableau id=p025-t563 pages=25 -->
-INDICATEUR 1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
+- **Titre** : INDICATEUR 1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -577,10 +559,8 @@ Les services de délivrance de titres ont un triple objectif : garantir la fiabi
 
 - strate 4 : population supérieure à 1 000 001 habitants (20 préfectures). Le délai de délivrance à respecter est défini par « strate ».
 
-## INDICATEUR 2.1 : Nombre de dossiers de fraude documentaire reçus en administration centrale pour les CNI/passeports
-
 <!-- tableau id=p026-t464 pages=26 -->
-INDICATEUR 2.1 : Nombre de dossiers de fraude documentaire reçus en administration centrale pour les CNI/passeports
+- **Titre** : INDICATEUR 2.1 : Nombre de dossiers de fraude documentaire reçus en administration centrale pour les CNI/passeports
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -589,10 +569,8 @@ INDICATEUR 2.1 : Nombre de dossiers de fraude documentaire reçus en administrat
 
 Précisions méthodologiques : Sources des données : DLPAJ Cet indicateur mesure l’efficacité des contrôles exercés par les services de la préfecture sur les demandes de titres. Seront comptabilisés tous les dossiers de fraude transmis par les préfectures à l’administration centrale. Les titres concernés sont : les cartes nationales d’identité (CNI) et les passeports. Cet indicateur est renseigné annuellement par la DLPAJ. Sera également indiqué en commentaires le nombre de titres délivrés dans l’année. Une extension du périmètre de cet indicateur aux titres étrangers et aux permis de conduire sera envisagée dans les années à venir.
 
-## INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
-
 <!-- tableau id=p026-t674 pages=26-27 -->
-INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
+- **Titre** : INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,10 +585,8 @@ INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans les délais fix�
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Cet indicateur permet de mesurer l’efficacité des services et la qualité du service rendu à l’usager. Seront comptabilisées au numérateur les préfectures qui ont respecté les objectifs fixés pour le délai de délivrance des cartes grises au guichet et au dénominateur le nombre total de préfectures de la strate. Les objectifs de délai de délivrance des cartes grises au guichet fixés aux préfectures sont de : 15 mn pour la strate 1 ; 25 mn pour les strates 2 et 3 ; 45 mn pour la strate 4. Ces sous-indicateurs sont renseignés annuellement. La mise en place du nouveau système d’immatriculation des véhicules en 2008 entraînera une réduction des déplacements des usagers en préfecture et facilitera ainsi le respect par les services des objectifs fixés en matière de délais d’attente. * Les chiffres communiqués ne prennent pas en compte Paris car la mission de délivrance des titres relève dans ce département de la compétence du préfet de police. Or, les crédits de la préfecture de police ne sont pas dans le périmètre du programme Administration territoriale. Toutefois, afin de disposer à un moment donné de chiffres nationaux, le nécessaire sera fait pour que les résultats de la capitale soient affichés dans le rapport annuel de performances du programme Administration territoriale.
 
-## INDICATEUR 2.3 : Nombre de préfectures et sous-préfectures certifiées
-
 <!-- tableau id=p027-t390 pages=27 -->
-INDICATEUR 2.3 : Nombre de préfectures et sous-préfectures certifiées
+- **Titre** : INDICATEUR 2.3 : Nombre de préfectures et sous-préfectures certifiées
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -630,10 +606,8 @@ En vertu de l’article 72 de la Constitution, « le représentant de l’Etat, 
 
 - le taux d’actes budgétaires réformés après une intervention de la préfecture.
 
-## INDICATEUR 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture
-
 <!-- tableau id=p028-t229 pages=28 -->
-INDICATEUR 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture
+- **Titre** : INDICATEUR 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -646,10 +620,8 @@ Précisions méthodologiques : Sources des données : Préfectures / SDAT. Par c
 
 - des communes et de leurs établissements publics, - des établissements publics de coopération intercommunale (EPCI), - des départements et régions et de leurs établissements publics. * Attention : ce chiffre de 85% ne s’applique qu’aux préfectures ayant déjà élaboré en 2005, de leur propre initiative, un plan stratégique de contrôle de légalité. Avec la circulaire du ministre d’Etat du 17/01/06, cette procédure est désormais étendue à toutes les préfectures.
 
-## INDICATEUR 3.2 : Taux d’actes retirés ou réformés après une intervention de la préfecture
-
 <!-- tableau id=p028-t542 pages=28 -->
-INDICATEUR 3.2 : Taux d’actes retirés ou réformés après une intervention de la préfecture
+- **Titre** : INDICATEUR 3.2 : Taux d’actes retirés ou réformés après une intervention de la préfecture
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -658,10 +630,8 @@ INDICATEUR 3.2 : Taux d’actes retirés ou réformés après une intervention d
 
 Précisions méthodologiques Source de données : Préfectures / SDAT Mode de calcul : Sont comptabilisés au numérateur les actes retirés ou réformés après une quelconque intervention de la préfecture (sous forme de consultations téléphoniques, messages électroniques ou lettres d’observations ayant ou non valeur de recours gracieux) et au dénominateur toutes les interventions réalisées. Cet indicateur permet de mesurer l’efficacité des services préfectoraux en charge du contrôle de légalité pour obtenir la régularisation par la collectivité ou l’établissement public d’un acte non-conforme avant toute saisine du juge administratif (phase pré-contentieuse).
 
-## INDICATEUR 3.3 : Taux d’actes budgétaires réformés après une intervention de la préfecture
-
 <!-- tableau id=p028-t728 pages=28 -->
-INDICATEUR 3.3 : Taux d’actes budgétaires réformés après une intervention de la préfecture
+- **Titre** : INDICATEUR 3.3 : Taux d’actes budgétaires réformés après une intervention de la préfecture
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -677,10 +647,8 @@ Mode de calcul : sont comptabilisés au numérateur les actes budgétaires réfo
 
 La modernisation du contrôle de légalité revêt un enjeu fort. Elle se concrétise notamment à travers le développement des applications ACTES et HELIOS. Le projet ACTES, conduit par le ministère de l’intérieur et de l’aménagement du territoire, consiste en la dématérialisation des actes des collectivités territoriales soumis au contrôle de légalité. Il s’inscrit dans le contexte plus global des projets de dématérialisation des procédures administratives. Ce projet monte progressivement en puissance. A la suite du raccordement, au printemps 2005 de quatre premiers départements pilotes (Alpes-Maritimes, Rhône, Yvelines et Val d’Oise), une vingtaine d’autres départements a été raccordée depuis le début de l’année 2006. L’objectif du ministère de l’Intérieur et de l’aménagement du territoire est de poursuivre ce déploiement sur l’ensemble du territoire pour permettre aux collectivités territoriales qui le souhaitent de recourir à ce mode de transmission électronique d’ici au 31 décembre 2007. Il en résultera une suppression des tâches les plus répétitives de manipulation, d’enregistrement, de classement des actes pour recentrer le contrôle de légalité sur l’expertise des actes, le conseil aux collectivités locales, le tout pour leur offrir une plus grande sécurité juridique de leurs décisions. Le projet ACTES n’est qu’une composante du plus vaste chantier de l’administration électronique qui doit conduire l’Etat du parapheur électronique à l’archivage électronique. La coordination des projets doit s’effectuer prioritairement avec le ministère de l’économie, des finances et de l’industrie. Le projet HELIOS, intéressant également les collectivités territoriales et piloté par la direction générale de la comptabilité publique (DGCP), couvre le « champ budgétaire » : des complémentarités existent entre les deux projets et des synergies sont à rechercher entre les préfectures et le réseau des comptables du Trésor Public. Une convention de coopération a été signée entre le directeur général des collectivités locales, le secrétaire général du ministère de l’intérieur et de l’aménagement du territoire et le directeur général de la comptabilité publique. La programmation ACTES doit être compatible avec celle d’HELIOS. Un seul indicateur est retenu : le taux d’actes télétransmis par l’application ACTES. Il sera toutefois accompagné d’un autre indicateur (renseigné en commentaires) pour lequel aucune valeur-cible ne sera fixée : le taux de collectivités territoriales qui utilisent l’application ACTES. La télétransmission des actes étant facultative, cet indicateur, associé au taux d’actes télétransmis, mesurera la capacité de persuasion des préfets.
 
-## INDICATEUR 4.1 : Taux d’actes télétransmis par l’application ACTES
-
 <!-- tableau id=p029-t625 pages=29 -->
-INDICATEUR 4.1 : Taux d’actes télétransmis par l’application ACTES
+- **Titre** : INDICATEUR 4.1 : Taux d’actes télétransmis par l’application ACTES
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -696,10 +664,8 @@ Précisions méthodologiques : Cet indicateur mesure la part des actes des colle
 
 L’objectif illustre la volonté du ministère de l’intérieur et de l’aménagement du territoire d’optimiser ses coûts de fonctionnement. La déconcentration exige que le ratio « moyens de l’administration centrale / moyens de l’administration déconcentrée » soit maîtrisé. L’indicateur retenu est le rapport entre le coût de fonctionnement du service d’administration centrale chargé du pilotage et du contrôle et le coût global du programme (hors crédits d’intervention).
 
-## INDICATEUR 5.1 : Coût de l’action soutien / total des crédits du programme (hors crédits d’intervention)
-
 <!-- tableau id=p030-t262 pages=30 -->
-INDICATEUR 5.1 : Coût de l’action soutien / total des crédits du programme (hors crédits d’intervention)
+- **Titre** : INDICATEUR 5.1 : Coût de l’action soutien / total des crédits du programme (hors crédits d’intervention)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -710,10 +676,8 @@ Précisions méthodologiques : Sources des données : MIAT / SDAT. Cet indicateu
 
 L’affranchissement et la téléphonie sont parmi les postes de dépenses les plus importants du budget de fonctionnement des préfectures. La réduction des coûts d’affranchissement et de téléphonie revêt donc une importance majeure, au moment où les progrès de l’administration électronique sont susceptibles d’induire des économies réelles de fonctionnement des services. La dématérialisation et la télétransmission des actes administratifs ainsi que le nouveau marché de téléphonie fixe et le projet Opache pour la téléphonie mobile devraient favoriser la réduction de ces coûts. Ces deux indicateurs illustrent la capacité de l’administration à moderniser ses procédures, à rationaliser son organisation (mutualisation de certains services) et à optimiser ses politiques d’achat.
 
-## INDICATEUR 6.1 : Evolution des coûts d’affranchissement par habitant
-
 <!-- tableau id=p030-t576 pages=30 -->
-INDICATEUR 6.1 : Evolution des coûts d’affranchissement par habitant
+- **Titre** : INDICATEUR 6.1 : Evolution des coûts d’affranchissement par habitant
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +686,8 @@ INDICATEUR 6.1 : Evolution des coûts d’affranchissement par habitant
 
 Précisions méthodologiques : Sources des données : Préfectures / SDAT. Cet indicateur mesure l’évolution du ratio « coût d’affranchissement / nombre d’habitants dans le département » par rapport à sa valeur 2004 qui était de 0,28€. Les valeurs-cibles 2006, 2007 et 2009 ont été calculées à partir de ce résultat. Le résultat national de cet indicateur est une moyenne des ratios des départements.
 
-## INDICATEUR 6.2 : Coût de téléphonie par agent
-
 <!-- tableau id=p030-t734 pages=30 -->
-INDICATEUR 6.2 : Coût de téléphonie par agent
+- **Titre** : INDICATEUR 6.2 : Coût de téléphonie par agent
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -744,10 +706,8 @@ Source de données : Préfectures / SDAT Le résultat national est une moyenne d
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t221 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -759,10 +719,8 @@ Source de données : Préfectures / SDAT Le résultat national est une moyenne d
 | Totaux |  | 1 304 598 761 | 350 949 438 | 1 655 548 199 | 1 304 598 761 | 310 750 508 | 1 615 349 269 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p032-t448 pages=32 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -941,10 +899,8 @@ Une enveloppe globale de 18,17 M€ est prévue pour le programme au titre des m
 
 - les réformes statutaires décidées par l’accord du 25 janvier 2006 sur l’amélioration des carrières dans la fonction publique à hauteur de 3,12 M€.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p035-t334 pages=35 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1092,10 +1048,8 @@ Cette évolution a été décidée à des fins de simplification de la gestion c
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Coordination de la sécurité des personnes et des biens
-
 <!-- tableau id=p040-t231 pages=40 -->
-ACTION n° 01 : Coordination de la sécurité  des personnes et des biens
+- **Titre** : ACTION n° 01 : Coordination de la sécurité  des personnes et des biens
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1107,10 +1061,8 @@ ACTION n° 01 : Coordination de la sécurité  des personnes et des biens
 
 L’action n°1 « Coordination de la sécurité des personnes et des biens » correspond aux activités de sécurités publique et civile exercées par les préfectures et les sous-préfectures. La ventilation opérée à partir de l’outil ANAPREF conduit à rattacher 4 761 ETPT à cette action, dont 88 ETPT de hauts fonctionnaires (corps préfectoral), 3 854 ETPT de personnels administratifs et 819 ETPT de personnels techniques. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t474 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1119,10 +1071,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de fonctionnement de l'action n°1, qui atteignent 8,36 M€ en autorisations d'engagement et 7,38 M€ en crédits de paiement, couvrent, d'une part, des dépenses de fonctionnement courant, d'exploitation et de maintenance immobilière et, d'autre part, la maintenance des logiciels de gestion des établissements recevant du public intitulé ERP et de celui de gestion des crises intitulé SYNERGI (0,66M€). La baisse des crédits par rapport au projet annuel de performance pour 2006 (46,13 M€ en autorisations d'engagement et 35,69 M€ en crédits de paiement) tient à la modification de l'objet de l'action 5 expliquée dans la partie relative aux coûts transversaux.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p040-t666 pages=40 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1134,10 +1084,8 @@ Les dépenses d'investissement de l'action n°1, qui s'élèvent à 0,35 M€ en
 <!-- p. 41 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 108 Administration territoriale 41 -->
 
-## ACTION n° 02 : Garantie de l’identité et de la nationalité, délivrance de titres
-
 <!-- tableau id=p041-t151 pages=41 -->
-ACTION n° 02 : Garantie de l’identité et de la nationalité, délivrance de titres
+- **Titre** : ACTION n° 02 : Garantie de l’identité et de la nationalité, délivrance de titres
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1149,10 +1097,8 @@ ACTION n° 02 : Garantie de l’identité et de la nationalité, délivrance de 
 
 L’action n°2 « Garantie de l’identité et de la nationalité, délivrance des titres » recouvre les activités de délivrance des cartes d’identité, des passeports, des cartes grises et de la police des étrangers exercées par les préfectures et les sous-préfectures. La ventilation opérée à partir de l’outil ANAPREF conduit à rattacher 12 609 ETPT à cette action, dont 234 ETPT de hauts fonctionnaires (corps préfectoral), 10 203 ETPT de personnels administratifs et 2 172 ETPT de personnels techniques. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t406 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1184,10 +1130,8 @@ Enfin, il convient d’ajouter à ces dépenses celles relatives à la productio
 
 Outre les projets relatifs au passeport électronique (11,73 M€) et à INES (1 M€) décrits dans la rubrique « grands projets », l’action 2 porte les crédits relatifs au maintien en condition opérationnelle des applications nationales réglementaires (1,045 M€), à la maintenance des applications permettant la délivrance des passeports d'urgence (0,78 M€), ainsi qu’au fonctionnement du centre national de production des titres (16,08 M€). Au total les dépenses informatiques représentent 30 629 000 €.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p042-t314 pages=42 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1219,10 +1163,8 @@ L’action n°3 « Contrôle de légalité et conseil aux collectivités territo
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t171 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1242,10 +1184,8 @@ Les crédits de fonctionnement de l’action 3, soit 4,53 M€ en autorisations 
 
 L’action n°4 « Pilotage territorial des politiques gouvernementales » concerne les activités de coordination exercées par les préfectures et les sous-préfectures. La ventilation opérée à partir de l’outil ANAPREF conduit à rattacher 8 782 ETPT à cette action, dont 163 ETPT de hauts fonctionnaires (corps préfectoral), 7 105 ETPT de personnels administratifs et 1 514 ETPT de personnels techniques. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t655 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1270,10 +1210,8 @@ La baisse des crédits par rapport au projet annuel de performance pour 2006 (14
 
 L’action n°5, dont la dénomination nouvelle est « Soutien et animation du réseau des préfectures » se limite, pour les effectifs, aux seuls agents de la sous-direction de l’administration territoriale, soit 38 ETPT de personnels administratifs et 1 ETPT de personnels techniques. Les effectifs assurant des fonctions logistiques dans les préfectures sont ventilés dans les actions de politique. Seules les dépenses de fonctionnement à caractère logistique sont regroupées, à la faveur du PLF 2007, sur l’action 5, dans un but de simplification de la gestion courante des dépenses indivises. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p044-t482 pages=44 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1305,10 +1243,8 @@ L’action 5 recouvre les crédits informatiques liés aux applications national
 
 - la mise en place du plan de déploiement « appels » (0,07 M€ en AE et en CP).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p045-t264 pages=45 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1319,7 +1255,9 @@ DÉPENSES D’INVESTISSEMENT
 
 L’action 5 relative au soutien et à l’animation du réseau porte la totalité des crédits affectés au programme national d’équipement (PNE) immobilier des préfectures. En 2007, ce programme représente 50 M€ en autorisations d’engagement et en crédits de paiement. La ventilation de ces crédits par finalité est retracée dans le tableau ci-dessous :
 
-<!-- tableau id=p045-t426 pages=45 unite="(En miliers d’euros)" -->
+<!-- tableau id=p045-t426 pages=45 -->
+- **Unité** : (En miliers d’euros)
+
 |  | Prévisions 2006 › Ratio en AE | Prévisions 2006 › Ratio en CP | Prévisions 2006 › AE 2006 | Prévisions 2006 › CP 2006 | PLF 2007 › Ratio en AE | PLF 2007 › Ratio en CP | PLF 2007 › AE 2007 | PLF 2007 › CP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sécurité des biens et des personnes | 16,20% | 15,50% | 9 608 | 8 138 | 25,62% | 25,62% | 15 559 | 11 195 |
@@ -1346,10 +1284,8 @@ Sur le titre 5, aucune dépense relevant du domaine informatique n’est prévue
 <!-- p. 46 -->
 <!-- entete-page: 46 Administration territoriale Programme n° 108 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t185 pages=46 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1422,10 +1358,8 @@ L’INTÉRIEUR
 <!-- p. 48 -->
 <!-- entete-page: 48 Administration territoriale Programme n° 108 ANALYSE DES COÛTS PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p048-t147 pages=48 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1531,10 +1465,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t255 pages=53 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1546,10 +1478,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 | Totaux |  | 104 538 990 | 336 530 000 | 600 000 | 105 910 058 | 547 579 048 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t444 pages=53 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1566,10 +1496,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t255 pages=54 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1581,10 +1509,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 | Totaux |  | 58 003 944 | 15 926 587 | 600 000 | 77 022 058 | 151 552 589 |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t443 pages=54 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,10 +1525,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 232 Vie politique, cultuelle et associative 55 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p055-t237 pages=55 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1625,10 +1549,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p056-t236 pages=56 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1746,10 +1668,8 @@ Il s’agit de l’ensemble des moyens mobilisés pour la réalisation du progra
 
 L’action de l’administration porte sur la réduction du délai entre la publication du décret annuel portant répartition de l’aide publique entre les partis politiques qui y sont éligibles et le mandatement de l’aide, une fois que les données bancaires des partis ont été reçues. La publication du décret peut avoir lieu dès que les crédits relatifs à l’aide publique ont été ouverts en loi de finances initiale. Un indicateur a été retenu :  le délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique à compter de la publication de la loi de finances au Journal officiel.
 
-## INDICATEUR 1.1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances
-
 <!-- tableau id=p060-t399 pages=60 -->
-INDICATEUR 1.1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances
+- **Titre** : INDICATEUR 1.1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1760,10 +1680,8 @@ Précisions méthodologiques : Source des données : ministère de l’intérieu
 
 Pour chaque élection politique, l’Etat prend en charge les frais relatifs à l’organisation matérielle du scrutin, mais également le remboursement forfaitaire des dépenses électorales des candidats, le remboursement de la propagande officielle (affiches, bulletins et professions de foi) et, le cas échéant, le coût de la campagne audiovisuelle. Le coût d’une élection varie en fonction du nombre de candidats et des résultats qu’ils obtiennent, les remboursements dépendant du franchissement d’un seuil par un candidat. L’organisation des élections au meilleur coût suppose d’une part une maîtrise des coûts pour les postes les plus importants que sont le remboursement de la propagande aux candidats et les frais de diffusion de la propagande, d’autre part une réflexion sur les adaptations réglementaires susceptibles d’alléger les tâches préparatoires à chaque scrutin. L’indicateur retenu est le coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
-## INDICATEUR 2.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
-
 <!-- tableau id=p060-t728 pages=60-61 -->
-INDICATEUR 2.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
+- **Titre** : INDICATEUR 2.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,10 +1701,8 @@ Précisions méthodologiques : Dès lors qu’un type d’élection n’est pas 
 
 En 2006, les comptes de l’exercice 2004 déposés au 30 juin 2005 ont été transmis à la direction des journaux officiels le 21 mai et publiés le 29 juin 2006. L’objectif de la commission est de renforcer la transparence sur le financement de la vie politique grâce à une communication plus rapide et plus qualitative de l’analyse des comptes des partis et groupements politiques. A cette fin, la commission s’appuie sur l’amélioration de ses procédures internes pour accélérer la publication des documents au Journal officiel, et les assortir de notes d’observations ponctuelles ou globales à partir des informations recueillies dans les comptes.
 
-## INDICATEUR 3.1 : Délai de traitement des comptes
-
 <!-- tableau id=p061-t582 pages=61 -->
-INDICATEUR 3.1 : Délai de traitement des comptes
+- **Titre** : INDICATEUR 3.1 : Délai de traitement des comptes
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1802,10 +1718,8 @@ Précisions méthodologiques : Le délai est mesuré en prenant en compte la tra
 
 La reconnaissance d’utilité publique est accordée, par décret en Conseil d’Etat, à des associations qui satisfont à des critères définis par la loi de 1901 et à la doctrine administrative s’appuyant sur les avis du Conseil d’Etat. Le régime juridique des fondations reconnues d’utilité publique est précisé par la loi du 23 juillet 1987 modifiée relative au mécénat, et aussi par la pratique administrative, qui s’inspire essentiellement des principes fixés par le Conseil d’Etat. Cette reconnaissance constitue, pour les organismes concernés, outre l’octroi d’un label, une reconnaissance de la capacité à bénéficier de libéralités et de dispositions fiscales avantageuses. Toute demande est soumise, à l’initiative du ministère de l’intérieur, à une phase d’instruction interministérielle puis à l’avis du Conseil d’Etat, avant signature du décret portant reconnaissance d’utilité publique et publication au Journal officiel. L’importance de cet agrément et des décisions prises pour l’accorder suppose que soit maintenu un niveau élevé d’exigence en termes de qualité des organismes concernés. Cependant, la procédure ne doit pas apparaître dissuasive. C’est pourquoi il convient de l’accélérer en fixant à six mois maximum le délai d’instruction des demandes, comprenant la phase d’instruction propre au ministère de l’intérieur, la consultation interministérielle et celle du Conseil d’Etat. Ce délai est de nature à concilier l’exigence de qualité et le souci d’amélioration du service rendu par l’administration aux usagers. En 2005, 50% seulement des demandes ont été effectivement traitées dans un délai inférieur à 6 mois. Cette réalisation en retrait par rapport à la prévision s'explique par le temps consacré par le bureau des groupements et associations à la mise en oeuvre d'une réforme relative à la simplification du régime des libéralités consenties aux associations, fondations et congrégations, de certaines déclarations associatives et à la modification des obligations des associations et fondations relatives à leurs comptes annuels. L'année 2005 a également mis en lumière une difficulté plus structurelle à respecter le délai de 6 mois dans le traitement des demandes, compte tenu de la multiplicité des intervenants et des délais de circulation des dossiers entre eux. L'objectif d'amélioration des délais demeure, avec un taux cible de 80% des demandes traitées en moins de six mois. Le but est désormais d'y parvenir par paliers de 10 points entre 2006 et 2008.
 
-## INDICATEUR 4.1 : Taux de demandes traitées en moins de six mois
-
 <!-- tableau id=p062-t559 pages=62 -->
-INDICATEUR 4.1 : Taux de demandes traitées en moins de six mois
+- **Titre** : INDICATEUR 4.1 : Taux de demandes traitées en moins de six mois
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1819,10 +1733,8 @@ Précisions méthodologiques : Source des données : ministère de l’intérieu
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p063-t221 pages=63 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1834,10 +1746,8 @@ Précisions méthodologiques : Source des données : ministère de l’intérieu
 | Totaux |  | 104 538 990 | 443 040 058 | 547 579 048 | 104 538 990 | 276 548 491 | 381 087 481 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p063-t427 pages=63 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1891,10 +1801,8 @@ Une enveloppe globale de 52 600 € est prévue pour le programme au titre des m
 
 - les réformes statutaires décidées par l’accord du 25 janvier 2006 sur l’amélioration des carrières dans la fonction publique à hauteur de 6 000 €.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p065-t338 pages=65 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT |
 | --- | --- | --- |
@@ -1915,10 +1823,8 @@ Les prestations sociales (congés de fin d’activité, congés longue durée, a
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Financement des partis
-
 <!-- tableau id=p066-t227 pages=66 -->
-ACTION n° 01 : Financement des partis
+- **Titre** : ACTION n° 01 : Financement des partis
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1930,10 +1836,8 @@ ACTION n° 01 : Financement des partis
 
 Cette action ne comporte que les crédits relatifs au financement des partis politiques : elle ne compte aucun agent. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p066-t438 pages=66 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1968,7 +1872,7 @@ Cette action ne compte pas d’effectifs, la masse salariale du programme, hors 
 <!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
-La somme de 45 440 000 € se décompose comme suit entre les différents types de scrutins de l’année 2007 : Répartition des crédits Titre 2 (en M€)
+- **Titre** : La somme de 45 440 000 € se décompose comme suit entre les différents types de scrutins de l’année 2007 : Répartition des crédits Titre 2 (en M€)
 
 |  |  |
 | --- | --- |
@@ -1981,10 +1885,8 @@ La somme de 45 440 000 € se décompose comme suit entre les différents types 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p068-t303 pages=68 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2007,7 +1909,7 @@ Les dépenses de fonctionnement concernent les élections présidentielle et lé
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 69 -->
 
 <!-- tableau id=p069-t139 pages=69 -->
-Les autorisations d’engagement sont réparties comme suit entre les différents types de scrutins :
+- **Titre** : Les autorisations d’engagement sont réparties comme suit entre les différents types de scrutins :
 
 |  | Présidentielle | Législatives | Partielles | Dépenses communes | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2042,10 +1944,8 @@ Enfin, 156 000 € programmés en titre 3 seront consacrés au système d’info
 
 Aucune dépense d’investissement n’est prévue pour l’année 2007.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t621 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2057,10 +1957,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 70 -->
 <!-- entete-page: 70 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ACTION n° 03 : Commission nationale des comptes de campagne et des financements politiques
-
 <!-- tableau id=p070-t151 pages=70 -->
-ACTION n° 03 : Commission nationale des comptes de campagne et des financements politiques
+- **Titre** : ACTION n° 03 : Commission nationale des comptes de campagne et des financements politiques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2072,10 +1970,8 @@ ACTION n° 03 : Commission nationale des comptes de campagne et des financements
 
 Cette action comprend 43 ETPT. Les dépenses en personnel sont ventilées comme suit : 42 ETPT pour les personnels administratifs et un haut fonctionnaire. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p070-t366 pages=70 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2116,10 +2012,8 @@ L’action « Cultes » regroupe les 1 409 ETPT des ministres des cultes reconnu
 
 - décret n° 80-183 du 28 février 1980 pour les indemnités de binage dont les taux actuels sont fixés par l'arrêté interministériel du 25 février 2003. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p071-t356 pages=71 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2132,10 +2026,8 @@ Les crédits d’investissement immobilier de l’action cultes s’élèvent à
 
 - l’entretien du patrimoine rend compte de 52% des inscriptions d’autorisations d’engagement et 76% des crédits de paiement. Légèrement renforcé par rapport aux années précédentes, il vise des opérations de protection du patrimoine et est marqué par un effort contre la vétusté des bâtiments (réfection de façades et des toitures, menuiseries).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t560 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2158,10 +2050,8 @@ DÉPENSES D’INTERVENTION
 
 Les effectifs inscrits sur l’action « vie associative et soutien » (33 ETPT) sont les agents travaillant sur les missions de la sous-direction des affaires politiques et de la vie associative. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p072-t252 pages=72 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2238,10 +2128,8 @@ L’INTÉRIEUR
 <!-- p. 74 -->
 <!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p074-t171 pages=74 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2359,10 +2247,8 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p080-t255 pages=80 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2376,10 +2262,8 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 | Totaux |  | 222 446 103 | 264 662 437 | 29 320 100 | 660 071 | 517 088 711 | 2 308 928 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p080-t477 pages=80 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2398,10 +2282,8 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p081-t255 pages=81 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2415,10 +2297,8 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 | Totaux |  | 223 684 522 | 401 069 715 | 36 274 000 | 660 071 | 661 688 308 | 2 344 868 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p081-t476 pages=81 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2435,10 +2315,8 @@ Le développement du contrôle de gestion. Un réseau de 14 contrôleurs de gest
 <!-- p. 82 -->
 <!-- entete-page: 82 Conduite et pilotage des politiques de l’intérieur Programme n° 216 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p082-t237 pages=82 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2465,10 +2343,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p083-t236 pages=83 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2586,10 +2462,8 @@ L’action 7 « Libertés publiques » concerne l’activité d’élaboration d
 
 Cet objectif peut être rattaché à l’action 2 dans son ensemble. L’inspection générale de l’administration (IGA) assure une activité d’expertise, d’audit et de contrôle sur saisine des ministres de l’intérieur, de l’outre-mer, de la fonction publique et de la réforme de l’Etat, voire du Premier ministre. L’objectif répond à la volonté de renforcer la réactivité de l’IGA et le caractère opérationnel de ses travaux. Un indicateur est associé à cet objectif : le pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de six mois. Cet indicateur vise à mesurer l’impact à moyen terme (6 mois) des travaux réalisés par l’IGA, au-delà de leur appréciation immédiate. Il est renseigné sur la base d’un questionnaire rempli par les chefs de mission en liaison avec le commanditaire permettant de rendre compte des suites données aux rapports selon leur typologie (missions permanentes, missions de contrôle, missions d’évaluation et de conseil).
 
-## INDICATEUR 1.1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois
-
 <!-- tableau id=p087-t423 pages=87 -->
-INDICATEUR 1.1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois
+- **Titre** : INDICATEUR 1.1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2617,10 +2491,8 @@ L’indisponibilité, vue des utilisateurs, procède d’un certain nombre de fa
 
 L’indicateur s’appuie sur la disponibilité d’un panel d’applications transactionnelles constitué de trois applications de police (Fichier des Personnes Recherchées / Fichier des Véhicules Volés, Système de Traitement des Infractions Constatées et Système d’information Schengen National) et de quatre applications réglementaires (Fichier National des Automobiles, Fichier National des Immatriculations, Système National des Permis de Conduire et Application de Gestion des Ressortissants Etrangers en France). Ces applications sont utilisées par un très grand nombre d’agents de préfecture et de police, et échangent de nombreuses données entre elles. Ce taux d’indisponibilité est calculé à la sortie de la plate-forme et ne prend pas en compte les interruptions de service programmées pour traitements exceptionnels ou les mises à niveau des applications dont la fréquence et la durée échappent totalement à l’exploitation.
 
-## INDICATEUR 2.1 : Respect des échéances de livraison des études et des applications
-
 <!-- tableau id=p088-t502 pages=88 -->
-INDICATEUR 2.1 : Respect des échéances de livraison des études et des applications
+- **Titre** : INDICATEUR 2.1 : Respect des échéances de livraison des études et des applications
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2629,10 +2501,8 @@ INDICATEUR 2.1 : Respect des échéances de livraison des études et des applica
 
 Précisions méthodologiques : Numérateur : nombre d’échéances livrées dans l’année respectées à 10% près du délai contractuel Dénominateur : nombre total d’échéances livrées dans l’année
 
-## INDICATEUR 2.2 : Nombre d’heures d’indisponibilité
-
 <!-- tableau id=p088-t645 pages=88 -->
-INDICATEUR 2.2 : Nombre d’heures d’indisponibilité
+- **Titre** : INDICATEUR 2.2 : Nombre d’heures d’indisponibilité
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2653,10 +2523,8 @@ La direction des ressources humaines (DRH) du secrétariat général assure les 
 
 - rechercher une plus grande motivation des personnels par la reconnaissance de la valeur professionnelle. Deux indicateurs permettent de suivre la performance des services. Indicateur n° 1 : Taux de couverture des besoins de formation à la prise de poste. Cet indicateur mesure la capacité de la DRH à former chaque agent nouvellement affecté sur un poste. L’amélioration du résultat sera obtenue grâce à un ciblage de l’effort de formation sur les prises de poste. Indicateur n° 2 : Fiabilité des schémas d’emploi des responsables de programmes au regard de leur exécution en gestion. Cet indicateur mesure la capacité de la direction des ressources humaines, prestataire de services, à répondre aux besoins exprimés par les autorités d’emploi dans la limite des plafonds d’emplois qui leur sont alloués. Il s’appuie sur les processus de gestion et d’affectation mis en place dans le cadre de la globalisation des budgets des préfectures. Il a vocation à intégrer à terme les autres autorités d’emploi (telles que les directions d’administration centrale). Dans le cadre de la LOLF, les autorités d’emploi doivent définir leur schéma d’emplois prévisionnel, qui se traduit par une demande d’exécution d’un solde, exprimant la différence entre les entrées et les sorties (pouvant correspondre à une demande de recrutement net, à des départs à la retraite non remplacés, etc.). Les autorités d’emploi sont seules responsables de leurs demandes que la DRH doit exécuter, dans le cadre de sa prestation de services.
 
-## INDICATEUR 3.1 : Taux de couverture des besoins de formation à la prise de poste
-
 <!-- tableau id=p089-t500 pages=89 -->
-INDICATEUR 3.1 : Taux de couverture des besoins de formation à la prise de poste
+- **Titre** : INDICATEUR 3.1 : Taux de couverture des besoins de formation à la prise de poste
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2665,10 +2533,8 @@ INDICATEUR 3.1 : Taux de couverture des besoins de formation à la prise de post
 
 Précisions méthodologiques : Numérateur : nombre d’agents formés pour une prise de poste. Dénominateur : nombre total d’agents ayant changé de poste dans l’année. Sources des données : DRH.
 
-## INDICATEUR 3.2 : Fiabilité des schémas d’emplois des responsables de programmes au regard de leur exécution en gestion
-
 <!-- tableau id=p089-t661 pages=89 -->
-INDICATEUR 3.2 : Fiabilité des schémas d’emplois des responsables de programmes au regard de leur exécution en gestion
+- **Titre** : INDICATEUR 3.2 : Fiabilité des schémas d’emplois des responsables de programmes au regard de leur exécution en gestion
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2684,10 +2550,8 @@ Précisions méthodologiques Source de données : DRH Mode de calcul : Numérate
 
 Le calcul des deux premiers indicateurs (taux de livraisons dans les délais prévus et taux de livraisons ne dépassant pas le budget prévu) est réalisé en exploitant les fiches informatiques GESPRO de suivi des opérations, mises en place en 2005 en application de la circulaire du 13 décembre 2004 sur l’organisation de la maîtrise d’ouvrage immobilière au sein du ministère de l’intérieur. A la mi-année, la montée en charge de ce dispositif de suivi permet d’analyser 75 % des crédits immobiliers consommés pour l’administration territoriale et 37 % pour la police nationale. Ces fiches, actuellement au nombre de 95, retraceront d’ici la fin de l’année toutes les opérations d’un montant supérieur à 1 M€. Elles seront progressivement généralisées à toutes les opérations faisant l’objet d’une autorisation d’engagement nationale individualisée hors dotations déconcentrées (programme zonal de maintenance immobilière, programme de mise aux normes des gardes à vue…).
 
-## INDICATEUR 4.1 : Taux de livraisons dans les délais prévus, en indiquant le nombre d’opérations
-
 <!-- tableau id=p090-t334 pages=90 -->
-INDICATEUR 4.1 : Taux de livraisons dans les délais prévus, en indiquant le nombre d’opérations
+- **Titre** : INDICATEUR 4.1 : Taux de livraisons dans les délais prévus, en indiquant le nombre d’opérations
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2696,10 +2560,8 @@ INDICATEUR 4.1 : Taux de livraisons dans les délais prévus, en indiquant le no
 
 Précisions méthodologiques : Le délai prévu est formalisé dans  le contrat passé entre la direction d'investissement et la personne responsable des marchés. L’indicateur rapporte le nombre de livraisons effectuées dans les délais au nombre total de livraisons effectuées dans l’année. En 2005, 47 livraisons ont été effectuées dont 51 % dans les délais. Sources des données : sous-direction des affaires immobilières (DEPAFI).
 
-## INDICATEUR 4.2 : Taux de livraisons ne dépassant pas le budget prévu
-
 <!-- tableau id=p090-t492 pages=90 -->
-INDICATEUR 4.2 : Taux de livraisons ne dépassant pas le budget prévu
+- **Titre** : INDICATEUR 4.2 : Taux de livraisons ne dépassant pas le budget prévu
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2709,10 +2571,8 @@ INDICATEUR 4.2 : Taux de livraisons ne dépassant pas le budget prévu
 
 Précisions méthodologiques : L’indicateur rapporte le nombre de livraisons effectuées dans l’année et respectant le budget prévu, au nombre total de livraisons effectuées dans l’année, pondérées par le coût définitif des projets. Il est désormais également calculé par rapport au coût des livraisons respectant le budget prévu. Le budget prévu pour une opération immobilière donnée se calculait jusqu’ici par tranche et par type de dépenses (études, travaux). Il incluait des provisions pour aléas de gestion, techniques et économiques, pour un montant d’environ 8% du projet sur une période pluriannuelle. Compte tenu de l’évolution constatée de l’indice des prix à la construction, les opérations livrées récemment ont fréquemment donné lieu à des compléments de financement pour couvrir des revalorisations contractuellement dues. Le dépassement budgétaire constaté a été globalement d’environ 20 % sur l’ensemble des opérations. Le budget prévu est formalisé dans le contrat passé entre la direction d'investissement et la personne responsable des marchés. Source des données : sous-direction des affaires immobilières (DEPAFI).
 
-## INDICATEUR 4.3 : Coût de la construction au m²
-
 <!-- tableau id=p090-t715 pages=90 -->
-INDICATEUR 4.3 : Coût de la construction au m²
+- **Titre** : INDICATEUR 4.3 : Coût de la construction au m²
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2729,10 +2589,8 @@ Précisions méthodologiques : Pour l’immobilier de la police nationale, les c
 
 L’évolution du mode de traitement des dossiers en matière contentieuse ou pré-contentieuse nécessite, pour avoir une vision fine de ces activités par domaine d’intervention, un système d’information adapté. En l’absence d’un tel outil, il peut être recouru à l’indicateur suivant : nombre de règlements amiables des dossiers rapporté au nombre de dossiers traités.
 
-## INDICATEUR 5.1 : Taux de règlement amiable
-
 <!-- tableau id=p091-t381 pages=91 -->
-INDICATEUR 5.1 : Taux de règlement amiable
+- **Titre** : INDICATEUR 5.1 : Taux de règlement amiable
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2746,10 +2604,8 @@ Précisions méthodologiques : Cet indicateur mesure la part des règlements ami
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p092-t221 pages=92 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2763,10 +2619,8 @@ Précisions méthodologiques : Cet indicateur mesure la part des règlements ami
 | Totaux |  | 222 446 103 | 294 642 608 | 517 088 711 | 222 446 103 | 278 975 258 | 501 421 361 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p092-t474 pages=92 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2964,10 +2818,8 @@ Une enveloppe globale de 3,270 M€ est prévue pour le programme au titre des m
 <!-- p. 97 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 97 -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p097-t137 pages=97 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3000,10 +2852,8 @@ Le projet immobilier majeur de l’administration centrale lancé en 2006, à sa
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : État-major
-
 <!-- tableau id=p098-t227 pages=98 -->
-ACTION n° 01 : État-major
+- **Titre** : ACTION n° 01 : État-major
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3025,10 +2875,8 @@ L’action Etat-major comporte 273 ETPT, sans changement par rapport à 2006 : 3
 
 - la délégation à l’information et à la communication. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p098-t552 pages=98 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3054,10 +2902,8 @@ L’action « Etat-major » est dotée de 8 346 446 € d’AE et CP en crédits
 
 Le premier bloc de dépenses est très variable suivant le nombre et les attributions des membres du gouvernement rattachés au ministère de l’intérieur. Le deuxième est, en revanche, stable à environ 2 M€. Le troisième traduit la dynamique de la politique de communication du ministère. A eux trois, ces blocs de dépenses rendent compte de l’utilisation de l’essentiel des crédits de fonctionnement imputés sur l’action 1 « Etat-major ».
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p099-t216 pages=99 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3077,10 +2923,8 @@ Les crédits d’intervention ouverts sur l’action « Etat-major » couvrent d
 
 L’action 2 comporte 124 ETPT, sans changement par rapport à 2006, dont 56 hauts fonctionnaires, 49 personnels administratifs, 2 personnes techniques, 11 personnels relevant de la catégorie « hauts fonctionnaires, corps de conception et de direction, corps de commandement » de la police nationale et 6 agents du corps d’encadrement et d’application de la police nationale. Ces effectifs servent à l’inspection générale de l’administration (75 ETPT, membres du corps ou personnels administratifs), au centre d’études et de prospective (3 ETPT hors hauts fonctionnaires) et à l’institut national des hautes études de sécurité, opérateur du ministère de l’intérieur (46 ETPT). JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p099-t637 pages=99 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3097,10 +2941,8 @@ Les crédits de fonctionnement de l’action 2 « Expertise, audit, prévision, 
 
 - d’autre part, des dépenses de fonctionnement hors déplacements : documentation, communication, travaux d’impression, informatique, affranchissement, téléphone, mobilier, fournitures de bureau et autres matériels et prestations. Entre 40 et 50% des crédits alloués aux deux organismes sont ainsi consacrés aux dépenses liées aux déplacements. Le solde constitue leur budget de fonctionnement courant, pour un coût moyen par agent de l’ordre de 1 300 €. La subvention versée à l’INHES se monte à 5 616 950 €, soit une hausse de 266 000 € par rapport à 2006. Sur cette augmentation, 250 000 € sont des moyens nouveaux destinés au renforcement des activités de l’observatoire national de la délinquance. Les 16 000 € restants sont une mesure d’ordre liée au changement de taux de CAS pensions applicable aux opérateurs de l’Etat (passage de 33% à 39,5%). Enfin, concernant les crédits d’études, la dotation 2007 reste stable par rapport à 2006, à 855 140 € en AE et en CP.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p100-t290 pages=100 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3120,10 +2962,8 @@ Les crédits d’investissement inscrits sur l’action 2 « Expertise, audit, p
 
 L’action 3 « Système d’information et de communication » regroupe l’ensemble des personnels de la direction des systèmes d’information et de communication et des services zonaux du même nom, soit 1 373 ETPT. Ce positionnement répond à une logique de prestation de services en réseau, sur l’ensemble du territoire et au bénéfice de l’ensemble des programmes du ministère. La ventilation de ces effectifs par catégorie d’emplois est la suivante : 269 personnels administratifs, 1 016 personnels techniques, 3 ouvriers d’Etat, 29 personnels relevant de la catégorie « hauts fonctionnaires, corps de conception et de direction, corps de commandement » de la police nationale, 54 agents du corps d’encadrement et d’application de la police nationale et 2 adjoints de sécurité. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p100-t747 pages=100 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3140,7 +2980,7 @@ DÉPENSES DE FONCTIONNEMENT
 ## DÉPENSES D’INFORMATIQUE (Y COMPRIS INVESTISSEMENT)
 
 <!-- tableau id=p101-t247 pages=101 -->
-Ces dépenses sont présentées en briques techniques cohérentes dans le tableau suivant.
+- **Titre** : Ces dépenses sont présentées en briques techniques cohérentes dans le tableau suivant.
 
 |  | Titre 3 › AE | Titre 3 › CP | Titre 5 › AE | Titre 5 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3166,10 +3006,8 @@ Outre le coût prévisible des procédures de marché et des indemnités contrac
 <!-- p. 102 -->
 <!-- entete-page: 102 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p102-t141 pages=102 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3201,10 +3039,8 @@ L’action 4 « Fonction soutien de gestion des ressources humaines » compte 1 
 
 …), (147 ETPT). La répartition de ces agents est la suivante : 380 hauts fonctionnaires, 539 personnels administratifs, 92 personnels techniques et 5 ouvriers d’Etat JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p102-t640 pages=102 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3264,10 +3100,8 @@ En matière de politique médicale, l’objectif de 2007 sera de 54 000 visites,
 
 Par ailleurs, il est prévu la poursuite du programme pluriannuel de mise à niveau des parcs automobile et informatique du réseau des assistants sociaux et du réseau des inspecteurs d’hygiène et de sécurité. Dans le domaine de la restauration collective, l’objectif 2007 est, pour les restaurants inter-administratifs, de s’appuyer sur l’expérimentation conduite dans la région Centre, de mise en œuvre d’une plate-forme régionale et de l’étendre à l’ensemble du territoire. La rubrique loisirs comprend les dépenses suivantes : subventions aux organismes gestionnaires, subventions de fonctionnement des colonies de vacances, subventions d’installation, d’aménagement, d’équipement et d’entretien des centres de vacances, budgets déconcentrés d’initiative locale. En 2007, la mise aux normes des équipements dans les centres de vacances des partenaires sera poursuivie. Enfin, l’écart de 2 M€ entre les autorisations d’engagement et les crédits de paiement s’explique par l’arrivée à échéance de la convention triennale avec l’hôpital des gardiens de la paix. Le renouvellement de cette convention nécessite sa couverture pluriannuelle.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p104-t313 pages=104 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3276,10 +3110,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement de l’action 4 s’établissent pour 2007 à 1 911 376 € en autorisations de programme et 427 636 € en crédits de paiement. Cette ressource couvre les dépenses en matière d’immobilier pour l’action sociale. Ce secteur est en phase de réorientation stratégique. Le ministère recentre cette activité. Un programme de cessions des centres de vacances a été initié. A l’issue des deux dernières ventes en cours, seuls 4 centres de vacances, représentant un patrimoine de 13.429 m² SHON, seront conservés. La politique conduite vise à ne conserver que les sites présentant de réelles potentialités fonctionnelles. Les investissements à mettre en œuvre porteront sur la mise aux normes d’hygiène et de sécurité ainsi que sur l’atteinte d’un niveau d’équipement conforme aux normes du tourisme social européen propre à garantir l’attractivité de ces 4 centres. Dans cette perspective, un audit général commandé par la direction des ressources humaines est en cours de réalisation. Ses conclusions permettront d’établir les orientations retenues pour chacun des centres et de planifier le nouveau cycle d’investissement qui en découlera. La dotation 2007 est équivalente à celle obtenue en 2006, soit 2 000 000 € en autorisations de programme et 1 000 000 € en crédits de paiement, déduction faite du transfert vers le ministère de la fonction publique de 88 624 € en autorisations de programme et 572 364 € en crédits de paiement pour les opérations relatives à la restauration inter-administrative. Ce transfert découle de modifications de gestion à compter de 2007. Antérieurement, la quote-part de chaque ministère faisait l’objet d’un transfert. Désormais, le ministère de la fonction publique assurera directement la gestion de la restauration inter-administrative.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p104-t665 pages=104 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3291,10 +3123,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 105 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 105 -->
 
-## ACTION n° 05 : Affaires financières et immobilières
-
 <!-- tableau id=p105-t151 pages=105 -->
-ACTION n° 05 : Affaires financières et immobilières
+- **Titre** : ACTION n° 05 : Affaires financières et immobilières
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3306,10 +3136,8 @@ ACTION n° 05 : Affaires financières et immobilières
 
 Les effectifs de l’action 5 « Affaires financières et immobilières » sont ceux de la direction de l’évaluation de la performance, et des affaires financières et immobilières (276 ETPT) et du contrôle financier près le ministère de l’intérieur et de l’aménagement du territoire (12 ETPT). JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p105-t382 pages=105 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3330,10 +3158,8 @@ L’action 5 « Affaires financières et immobilières » est dotée de 64,79 M�
 
 - Nettoyage des locaux de l’administration centrale : 2,23 M€. S’ajoutent à ces dépenses réelles, 16,6 M€ de loyers budgétaires, introduits pour la première fois dans la construction budgétaire. Le périmètre de cette introduction étant limité à l’administration centrale, l’intégralité des loyers budgétaires 2007 ont vocation à s’imputer sur le seul programme « Conduite et pilotage des politiques de l’intérieur ». Le solde des crédits de fonctionnement, soit 3,17 M€, est destiné à couvrir à la fois les dépenses de fonctionnement courant des services rattachés à l’action et un certain nombre de dépenses indivises de l’administration centrale. Enfin, le montant d’autorisations d’engagement est supérieur de 1 M€ au montant des crédits de paiement afin que le ministère puisse couvrir les minima pluriannuels des nouveaux marchés qu’il devra passer en 2007 (mobilier et location de copieurs à haut volume).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p105-t716 pages=105 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3346,7 +3172,7 @@ DÉPENSES D’INVESTISSEMENT
 ## DÉPENSES D’IMMOBILIER
 
 <!-- tableau id=p106-t164 pages=106 -->
-La ventilation des crédits 2007 d’immobilier de l’administration centrale par finalité est retracée dans le tableau ci-dessous :
+- **Titre** : La ventilation des crédits 2007 d’immobilier de l’administration centrale par finalité est retracée dans le tableau ci-dessous :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -3376,10 +3202,8 @@ Beauvau (0.4M€), des travaux de rénovation engagés depuis 2 ans (0.45M€). 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p106-t644 pages=106 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3444,10 +3268,8 @@ Obligation légale et statutaire, la protection des fonctionnaires se concentre 
 <!-- p. 108 -->
 <!-- entete-page: 108 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ACTION n° 07 : Libertés publiques
-
 <!-- tableau id=p108-t151 pages=108 -->
-ACTION n° 07 : Libertés publiques
+- **Titre** : ACTION n° 07 : Libertés publiques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3459,10 +3281,8 @@ ACTION n° 07 : Libertés publiques
 
 Sont intégrés dans cette action les agents de la direction des libertés publiques et des affaires juridiques, soit 326 ETPT : 312 personnels administratifs, 8 personnels techniques et 6 personnels relevant de la catégorie « hauts fonctionnaires, corps de conception et de direction, corps de commandement » de la police nationale. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p108-t382 pages=108 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3470,7 +3290,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p108-t461 pages=108 -->
-Les crédits de fonctionnement de l’action 7 « Libertés publiques » sont répartis comme suit :
+- **Titre** : Les crédits de fonctionnement de l’action 7 « Libertés publiques » sont répartis comme suit :
 
 |  | Inducteur de coût | Nombre | Coût unitaire | Titre 3 › AE | Titre 3 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -3488,10 +3308,8 @@ Le budget prévisionnel 2006 avait prévu une forte montée en puissance des imm
 <!-- p. 109 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 109 -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p109-t147 pages=109 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3503,10 +3321,8 @@ Le budget prévisionnel 2006 avait prévu une forte montée en puissance des imm
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p110-t221 pages=110 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3551,10 +3367,9 @@ Missions : Créé par le décret n° 2004-750 du 27 juillet 2004, l’institut n
 
 - organiser la communication au public de ces données. L’INHES est rattaché à l’action 2 « Expertise, audit, prévision, études » du programme « Conduite et pilotage des politiques de l’intérieur ».
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p111-t585 pages=111 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p111-t585 pages=111 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3573,7 +3388,7 @@ Le montant de la subvention inscrite au PLF 2006 était de 5 350 951 € , dont 
 ## 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p112-t189 pages=112 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources Ressources fiscales propres et autres | Total |
 | --- | --- | --- | --- |
@@ -3581,7 +3396,7 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p112-t288 pages=112 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3590,10 +3405,8 @@ Dépenses de l’opérateur (En milliers  d’euros)
 
 Les indications sont issues du budget primitif pour 2006 de l’établissement adopté le 25 novembre 2005. Aucune décision modificative n’a été adoptée à ce jour. C’est notamment pour cette raison qu’apparaît à la lecture des tableaux un décalage entre le montant des subventions Etat dans le tableau des ressources de l’opérateur tiré de son budget 2006 d’une part et le chiffre indiqué pour le financement Etat au titre de la LFI 2006 (5 ,351 M€). Les ressources propres proviennent, entre autres, des inscriptions aux sessions, de la vente de publications et du produit de la location des salles de l’établissement. La différence entre ressources et dépenses (17 000 €) a été versée au fonds de roulement.
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p112-t506 pages=112 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3727,10 +3540,8 @@ COORDINATION DES MOYENS DE SECOURS
 <!-- p. 114 -->
 <!-- entete-page: 114 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p114-t147 pages=114 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

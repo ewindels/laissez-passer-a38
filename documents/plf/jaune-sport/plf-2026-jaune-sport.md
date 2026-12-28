@@ -31,7 +31,6 @@ errata: []
 # 2026
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ### SOMMAIRE
 
@@ -76,29 +75,23 @@ Chapitre 10 : Récapitulatif des crédits
 ### Cinquième partie : Les dépenses de sécurité sociale
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 # Présentation
 
 L’article 179 de la loi de finances initiale pour 2020 a créé le présent rapport « effort financier public dans le domaine du sport » qui fait ici l’objet de sa sixième édition, annexé au PLF 2026. Ce document, dont la réalisation a été coordonnée par la direction des sports du Ministère des sports, de la jeunesse et de la vie associative, compile l’ensemble des données relatives aux dépenses publiques consacrées à la mise en œuvre des politiques sportives. Il vise ainsi à retracer de la façon la plus exhaustive l’effort budgétaire public en faveur du sport et à valoriser ses différents champs. En effet, l’effort public lié au sport dépasse le seul périmètre des dépenses portées par les programmes 219 « Sport », 350 « Jeux olympiques et paralympiques de Paris 2024 » et 385 « Jeux olympiques et paralympiques d’hiver 2030 dans les Alpes » du ministère des sports, et pilotées par la direction des sports. L’investissement public lié au sport est fondamentalement interministériel, d’autres ministères y contribuent sous différentes formes. Les collectivités locales sont également des financeurs majeurs de cet investissement public d’ensemble. La réussite des Jeux olympiques et paralympiques de Paris 2024, due, entre autres aux performances exceptionnelles de nos athlètes et à la ferveur et l’engouement du public autour de cet évènement, constitue un atout dans le déploiement des politiques publiques en faveur du développement de la pratique sportive. Cet évènement à la portée universelle doit être un élan au développement du sport en France et faire de notre pays une nation sportive reconnue. La décision du Président de la République de faire de l’activité physique et sportive la Grande cause nationale 2024 témoigne de l’importance de la place accordée au sport et au rôle qu’il doit jouer en matière de santé et de renforcement de la cohésion sociale au sein de notre société. Cette initiative poursuit ainsi l’objectif de changer la place et le regard du sport dans notre société de façon durable, en l’inscrivant davantage dans les politiques publiques et du pacte républicain. Ces deux évènements ont sans nul doute contribué à la progression des prises de licences, avec 17 millions en 2024, soit le chiffre le plus important jamais atteint. L’année 2025 est marquée par l’ancrage de la « Fête du sport » qui devient un rendez-vous annuel poursuivant une double ambition : promouvoir la force sociétale du sport et inciter les Français à pratiquer davantage. Temps fort de la rentrée, cet évènement doit s’installer durablement, à l’instar de la fête de la musique, dans le calendrier national, tous les 14 septembre.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 Les actions qui seront mises en œuvre dans le cadre du volet héritage des JOP ainsi que la poursuite d’une politique de promotion et de développement de la pratique sportive soutenue traduisent l’ambition de faire de notre pays une grande nation sportive. Cette politique d’héritage doit nous amener à faire fructifier l’ensemble des efforts que nous avons déployés notamment dans l’organisation des Jeux. Ils ne sont pas un aboutissement mais une étape vers une nouvelle approche du sport qui s’inscrit dans un projet de société inclusif au service de l’ensemble de la population. La 2ème Stratégie nationale du sport-santé (SNSS) 2025-2030, annoncée en septembre 2025, témoigne de la détermination de l’Etat à faire de la pratique sportive un levier favorisant la santé des Français et le lien social. C’est justement en mobilisant toute la force de frappe de l’inter-ministérialité, des collectivités publiques, et des réseaux d’acteurs associatifs, sportifs, institutionnels que cet objectif sera atteint.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 # Première partie : Les crédits des missions et programmes du budget général de l’Etat– ventilation par ministère
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
-
-# Chapitre 1 : Ministère des outre-mer Programme 123 - Conditions de vie outre-mer
 
 <!-- tableau id=p007-t133 pages=7 -->
-Chapitre 1 : Ministère des outre-mer Programme 123 - Conditions de vie outre-mer
+- **Titre** : Chapitre 1 : Ministère des outre-mer Programme 123 - Conditions de vie outre-mer
 
 | En M€ | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -121,7 +114,6 @@ Vert : non disponible Le programme 123 « conditions de vie outre-mer » finance
 - en Guyane (1,03 M€ en CP). 7 M€ en AE et 1,78 M€ en CP sont inscrits en LFI 2025 au titre du volet sportif des CCT. L’action n°3 finance, quant à elle, le fonds d’échanges à but éducatif, culturel et sportif (FEBECS), créé par la loi n° 2000-1207 du 13 décembre d'orientation pour l'outre-mer (LODEOM). Le FEBECS est destiné à soutenir le déplacement des jeunes originaires de l’ensemble des territoires ultramarins (DROM et COM). Il couvre aujourd’hui l’ensemble des Outre-mer avec une extension progressive. Ce fonds bénéficie à des associations (fédérations sportives, associations culturelles et socio-éducatives) et des établissements scolaires et finance les déplacements de jeunes ultramarins de moins de 30 ans (scolaires, sportifs et artistes) hors de leur territoire de résidence vers la métropole ou hors de leur environnement géographique proche. Ces déplacements se font dans le cadre de compétitions, de manifestations ou d'échanges éducatifs, culturels et sportifs. Le montant exécuté en 2024 au titre du FEBECS s'élève à 1,33 M€ en AE et 1,32 M€ en CP. En 2024, le FEBECS a permis de financer plusieurs actions telles que :
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 -Le Comité Territorial de Rugby de Guadeloupe (CTRG) à hauteur de 6 600 € pour le tournoi Antilles-Guyane U16 de Cayenne ; - La Ligue Mahoraise de Handball à Mayotte à hauteur de 15 000 € pour la participation aux « intercomités Ultramarins et nationaux » ; - Le Comité Territorial de Rugby de Wallis et Futuna (CTRWF) de Wallis-et-Futuna pour la participation de l’élite régionale aux rencontres inter-ligues à hauteur de 5 000 € ; - La ligue d'échecs de Nouvelle-Calédonie pour le projet « Insertion des personnes en situation de handicap par la pratique du sport Fidji » à hauteur de 2 000 €. Le montant consommé en 2024 au titre du FEBECS est en hausse par rapport à 2023 en raison des Jeux Olympiques et Paralympiques 2024. Ont été financés les déplacements (en totalité) et une participation, parfois conséquente, aux frais de séjour des publics scolaires ultramarins dans le cadre de la billetterie populaire « Tous aux Jeux ». Le soutien public moyen dans le cadre de cette opération s’est élevé à 2 050 € par participant. L’action n° 4 a également financé en 2024 plusieurs projets associatifs tels que :
 
@@ -130,7 +122,6 @@ Vert : non disponible Le programme 123 « conditions de vie outre-mer » finance
 Enfin, l’action n°8 « Fonds exceptionnel d’investissement » (FEI) a pour objet d’apporter une aide financière aux départements et collectivités d’outre-mer qui souhaitent réaliser des investissements portant sur des équipements publics collectifs.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Concernant les actions dans le domaine du sport réalisées dans le cadre de ce fonds, le montant de l’exécution 2024 s’élève à 4,99 M€ en AE et à 3,82 M€ en CP.
 
@@ -139,12 +130,11 @@ Les principales opérations financées en 2024 concernaient :
 -L’extension du bassin de baignade de Grande Anse dans la commune de Petite-Île à La Réunion (1,93 M€ en AE) ; - La reconstruction du stade Louis Xercès dans la commune de Sainte-Marie en Martinique (1,47 M€ en AE) ; - La construction du stade municipal de Tsoundzou 1 dans la commune de Mamoudzou à Mayotte (0,87 M€ en CP).
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 # Chapitre 2 : Ministère de l’aménagement du territoire et de la décentralisation
 
 <!-- tableau id=p010-t180 pages=10 -->
-Programme 119 - Concours financiers aux collectivités territoriales et à leurs groupements
+- **Titre** : Programme 119 - Concours financiers aux collectivités territoriales et à leurs groupements
 
 | En M€ |  | Exécution 2024 › AE |  | Exécution 2024 › CP |  | LFI 2025 › AE |  | LFI 2025 › CP |  | PLF 2026 › AE |  | PLF 2026 › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -163,17 +153,13 @@ Le programme 119 « Concours financiers aux collectivités territoriales et à l
 Le programme 119 contribue à la promotion de la pratique physique et sportive à travers les dotations de soutien à l’investissement des collectivités territoriales (DETR, DPV, DSIL, DSID) : ainsi, en 2024, 1 860 projets d’investissement ont été soutenus par l’Etat dans le domaine du sport, pour un total de 207 M€ sous la forme de subventions. Les projets cofinancés en 2024 représenteront, dans les comptes des collectivités, une dépense d’investissement totale de 1,3 Md€, soit un effet de levier de 6,4. La majorité de ces crédits (200,6 M€, soit 97%) a soutenu les projets portés par des communes et des intercommunalités sur l’ensemble du territoire national (tous les départements couverts, 19 projets soutenus en moyenne dans chaque département). Ont ainsi été accordés 74 M€ de subventions au titre de la DSIL, 95,8 M€ au titre de la DETR, qui cible les collectivités rurales, et 30,8 M€ au titre de la DPV, qui soutient les collectivités dotées de QPV. Enfin, 6,2 M€ ont été accordés au titre de la DSID pour soutenir les projets d’investissement des départements. Parmi les opérations soutenues en 2024, on compte par exemple la création d’un stade d’eau vive à Mansle-les-Fontaines (Charente), la construction d’un gymnase polyvalent à Luc-en-Provence (Var) ou le réaménagement d’un pôle sportif à Clichy- sous-Bois (Seine-Saint-Denis). La liste complète des opérations financées par les dotations d’investissements est publiée sur le site data.gouv.fr1. Les décaissements de CP correspondant (244 M€) ont été estimés en appliquant aux crédits engagés depuis 2012 les clés de décaissement moyennes constatées pour les dotations d’investissement. En 2025, les crédits de ces dotations s’élèvent à près de 1,8 Md€ en autorisations d’engagement. La gestion de ces crédits étant complètement déconcentrée, les montants qui seront attribués à des projets participant à la promotion du sport en 2025 et en 2026 ne peuvent pas faire l’objet de prévisions. Par convention, les montants 2024 sont reportés sur ces deux exercices.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 [^1]: 1 https://www.data.gouv.fr/datasets/projets-finances-par-les-dotations-de-soutien-a-linvestissement-des-collectivites-territoriales/
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
-
-# Chapitre 3 : Ministère du travail, de la santé, des solidarités et des familles
 
 <!-- tableau id=p012-t134 pages=12 -->
-Chapitre 3 : Ministère du travail, de la santé, des solidarités et des familles
+- **Titre** : Chapitre 3 : Ministère du travail, de la santé, des solidarités et des familles
 
 | En M€ |  | Exécution 2024 › AE |  | Exécution 2024 › CP |  | LFI 2025 › AE |  | LFI 2025 › CP |  | PLF 2026 › AE |  | PLF 2026 › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -189,10 +175,8 @@ Chapitre 3 : Ministère du travail, de la santé, des solidarités et des famill
 
 nd : non disponible
 
-## SECTEUR TRAVAIL ET EMPLOI Programme 103 – Accompagnement des mutations économiques et développement de l'emploi
-
 <!-- tableau id=p012-t463 pages=12 -->
-SECTEUR TRAVAIL ET EMPLOI Programme 103 – Accompagnement des mutations économiques et développement de l'emploi
+- **Titre** : SECTEUR TRAVAIL ET EMPLOI Programme 103 – Accompagnement des mutations économiques et développement de l'emploi
 
 | En M€ | Exécution 2024 › AE |  | Exécution 2024 › CP |  | LFI 2025 › AE |  | LFI 2025 › CP |  | PLF 2026 › AE |  | PLF 2026 › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -206,7 +190,6 @@ SECTEUR TRAVAIL ET EMPLOI Programme 103 – Accompagnement des mutations économ
 La pratique du sport porte de nombreux atouts pour repérer, mobiliser, former et insérer dans l’emploi et notamment les personnes les plus éloignées de l’emploi. A cet égard, plusieurs projets mobilisant le sport ont été lauréats des appels à projet du Plan d’investissement dans les compétences (PIC) et bénéficient du soutien financier du ministère du travail et de l’emploi. La loi pour le plein emploi du 18 décembre 2023 a inscrit dans le droit commun ce type de démarche avec la conception et mise en œuvre de l’offre de repérage et de remobilisation qui s’est déployée en fin d’année 2024 et tout au long de l’année 2025.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 #### 1. Des appels à projet du PIC à l’offre de repérage et remobilisation (O2R)
 
@@ -225,7 +208,6 @@ Dans le cadre de l’appel à projets « 100 % inclusion – La fabrique de la r
 o Piloter des projets d’envergure financées par des fonds publics ;
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 o Rendre des comptes : les données, notamment financières, nécessaires au pilotage du projet sont parfois manquantes (cf. tableau ci-après) et ne permettent pas à l’Etat de savoir si le projet est opérant ni de formaliser la traçabilité des dépenses pour contrôler la bonne exécution des fonds alloués (le pilotage des consortiums s’est fait également de manière artisanale avec une dilution des responsabilités, ce qui a pu fragiliser, voire interrompre, la mise en œuvre de certains projets) ; o Se connecter à un écosystème (acteurs du RPE et sociaux) éloigné de leur
 
@@ -240,19 +222,15 @@ Constatant l’absence d’initiatives systémiques lien sport et emploi et de c
 -Renforcer la place du sport comme vecteur d’insertion professionnelle et d’accompagner les mutations économiques afin de réduire les tensions de recrutement sur certains emplois et d’adapter et de développer les compétences des professionnels du monde du sport ; - Accroître leur visibilité, accompagner leur passage à l’échelle et optimiser leur pilotage. A titre d’illustration, la feuille de route prévoit les conditions du passage à l’échelle des opérations « Du stade vers l’emploi » (DSVE), fondée sur l’organisation, par des fédérations sportives et France Travail, d’évènements de remobilisation et de mise en relation entre des demandeurs d’emploi et des employeurs couvrant l’ensemble du territoire national. Chaque événement est centré sur une journée de rencontre employeur-employé autour du sport, visant à réunir une centaine de demandeurs d’emploi et une vingtaine d’employeurs, avec une matinée d’activités sportives, un déjeuner commun et un après-midi d’entretiens de recrutement.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 L’objectif de ces opérations est, par la mobilisation de la pratique sportive, de faciliter la mise en mouvement, de mettre en valeur des savoir-être recherchés et faciliter les échanges dans le cadre d’un process d’une procédure de recrutement délibérément décalée, révélant les compétences transversales et transférables des participants. Impulsé en 2019, le programme s’est amplifié avec le soutien du ministère du travail et du ministère des sports :
 
 -100 opérations financées nationalement en 2022 ; - 200 opérations financées nationalement en 2023 et plus de 150 faisant l’objet de financement locaux ; - 300 opérations financées nationalement en 2024 et 200 faisant l’objet de financement locaux. En 2024, année de l’organisation des Jeux Olympiques et Paralympiques à Paris, l’ambition a été portée à 500 opérations. 509 opérations ont été réalisées, réunissant plus de 41 000 demandeurs d’emploi et 6 600 entreprises. 43 opérations DSVE ont été dédiées aux « métiers des JOP Paris 2024 » au 1er semestre 2024 sur les territoires accueillant des épreuves olympiques avec la participation de plus de 4 000 demandeurs d’emplois et près de 500 recruteurs. Le taux de retour à l’emploi ou en formation à 3 mois est de 44%. Il est de 58% à 6 mois. Forts de ces résultats, la programmation a été maintenue au même niveau en 2025 avec la poursuite de l’évolution du modèle économique pour augmenter la part des financements locaux et privés et diminuer la part du financement Etat. Le financement sur le budget de la mission « Travail, emploi et administration des ministères sociaux » est de 337 500 € sur un budget total de 2,7 M€. Les autres financeurs nationaux sont le ministère des sports (0,34 M€), l’Agence Nationale du Sport (0,2 M€), le GIP « Les entreprises s’engagent » (0,2 M€). Le département évaluation de France Travail a réalisé en 2023 une évaluation d’impact sur ce dispositif. L’étude a porté sur 2 000 demandeurs d’emploi ayant participé à des opérations DSVE au 1er semestre 2022. Les résultats (53% des participants ont accédé à l’emploi ou à la formation dans les 6 mois suivant l’action, 47% ont accédé à l’emploi quel que soit le type de contrat – CDI, CDD, intérim – et la durée de celui-ci) sont toutefois identiques à ce qui est obtenu lors d’une procédure de recrutement « classique » pour des demandeurs d’emploi aux profils comparables (le niveau de formation de 80% des bénéficiaires et inférieur ou égal au baccalauréat, 29% sont bénéficiaires du RSA). Les opérations DSVE apportent cependant des plus-values qualitatives, avec la remobilisation des demandeurs d’emploi, la dynamisation de la suite de leurs démarches et l’ouverture des recruteurs à d’autres profils de candidats, grâce à la mise en avant des savoir-être professionnels.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
-
-## SECTEUR SANTE Programme 204 - Prévention, sécurité sanitaire et offre de soins
 
 <!-- tableau id=p016-t148 pages=16 -->
-SECTEUR SANTE Programme 204 - Prévention, sécurité sanitaire et offre de soins
+- **Titre** : SECTEUR SANTE Programme 204 - Prévention, sécurité sanitaire et offre de soins
 
 | En M€ | Exécution 2024 › AE |  | Exécution 2024 › CP |  | LFI 2025 › AE |  | LFI 2025 › CP |  | PLF 2026 › AE |  | PLF 2026 › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -269,14 +247,12 @@ Le programme budgétaire 204 « Prévention, sécurité sanitaire et offre de so
 À l’échelon régional, les actions de prévention, de promotion de la santé et de veille et sécurité sanitaires relèvent de la compétence des agences régionales de santé (ARS). Ces actions sont prises en charge par le fonds d’intervention régional (FIR) prévu à l’article L. 1435-8 du code de la santé publique. Ce fonds est financé dans sa grande majorité par les régimes obligatoires d’assurance maladie (93% du FIR 2023), relevant d’un sous-objectif dédié de l’ONDAM, montants auxquels s’ajoutent des crédits de la Caisse nationale de solidarité pour l’autonomie (CNSA) et des crédits du Fonds de lutte contre les addictions (FLCA) ; à la marge, il peut être abondé par des crédits du budget de l’État.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Pour l’année 2025 le ministère chargé de la santé par l’intermédiaire de la DGS a fléché au sein du FIR une enveloppe de 10 M€ dédiée aux MSS, en complément du soutien du ministère chargé des sports. Selon une expertise de l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES) de février 2022, 95% de la population française adulte est exposée à un risque de détérioration de la santé par manque d’activité physique ou un temps trop long passé assis. Ces risques sont majorés lorsque le manque d’activité physique et l’excès de sédentarité sont cumulés. En outre, diverses études montrent chez les enfants une stabilisation du surpoids à 17 % de la population, depuis la moitié des années 2000 dont 3,9 % d’enfants obèses. Cependant les inégalités demeurent très prononcées, la prévalence du surpoids et de l’obésité étant 2,5 à 4 fois plus fréquente chez les enfants d’ouvriers que de cadres. Des études récentes montrent que seuls 28 % des garçons et 18 % des filles pratiquent une activité physique conforme aux recommandations de l’OMS. Concernant la sédentarité, en moyenne entre 2006 et 2015, le temps quotidien passé devant un écran a augmenté de près de 30 minutes chez les enfants de 6-10 ans, d’1h15 chez les enfants de 11-14 ans et de près de 2h chez les 15-17 ans. Les dispositifs relatifs au sport du programme 204 sont portés par l’action 15 « Prévention des risques liés à l’environnement, au travail et à l’alimentation ». Ils sont notamment traités à travers la nutrition, entendue comme comprenant l’alimentation et l’activité physique, qui est un déterminant majeur de la santé. Elle peut être un facteur de risque ou au contraire de prévention de pathologies chroniques majeures dont l’émergence, en règle générale, se situe à l’âge adulte. Le Programme National Nutrition Santé (PNNS), programme quinquennal inscrit dans le code de la santé publique, a pour objectif d’améliorer l’état de santé de la population en agissant sur la nutrition. Le PNNS 4 2019-2023, prolongé en 2024, répond à plusieurs objectifs définis par le Haut Conseil de la Santé Publique (HCSP), dont celui d’augmenter l’activité physique
 
 (AP) dans la population adulte, de sorte que 80 % de celle-ci atteigne un niveau d’activité physique au moins modéré (au moins 30 minutes d’activité physique d’endurance d’intensité modérée à élevée au moins 5 fois par semaine ou au moins 3 jours avec une activité physique intense d’au moins 25 minutes par jour). A ce titre, il comporte des actions participant au déploiement des activités physiques et sportives comme outil de prévention et outil de thérapeutique non médicamenteuse.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Le bilan du PNNS 4 ainsi que son évaluation sont en cours de finalisation. Le PNNS 5
 
@@ -285,7 +261,6 @@ Le bilan du PNNS 4 ainsi que son évaluation sont en cours de finalisation. Le P
 -« Promouvoir les interventions locales rendant la pratique d’activité physique facile, agréable, sécurisée » - « Favoriser les mobilités actives pour les déplacements au quotidien ». Depuis 2021, dans le cadre de la promotion des mobilités actives, la DGS soutient financièrement l’opération « Mai à vélo » (10 000 € en 2025). Cette action s’est concrétisée par près de 1 600 rendez-vous organisés en 2021, 3 000 en 2022, plus de 4 000 en 2023 et plus de 5 000 évènements et près de 9 millions de kilomètres parcourus à vélo en 2024, partout en France, afin de promouvoir et célébrer la pratique du vélo. Les projets à l’initiative de l’association rejoignent les objectifs de politique publique du ministère chargé de la santé. L’objectif 19 du PNNS est de développer l’offre et le recours à l’activité physique adaptée (APA) à des fins d’appui thérapeutique. L’activité physique montre ses effets bénéfiques, en première intention pour certaines pathologies ou complémentaires à une thérapeutique médicamenteuse, pour prévenir l’aggravation et/ou la récidive d’une grande partie des affections de longue durée (ALD) et maladies chroniques. Des guides et référentiels de la Haute autorité de santé (HAS) relatifs à la prescription d’activité physique fournissent des éléments utiles aux médecins pour orienter leurs patients vers une activité physique adaptée et un intervenant en APA en fonction de leurs besoins (des référentiels HAS de prescription de l’activité physique pour 22pathologies et situations sont parus depuis 2022). En application de la loi visant à démocratiser le sport en France du 2 mars 2022, l’accès à l’activité physique adaptée a été renforcé avec la parution le 30 mars 2023 de deux décrets avec deux évolutions importantes : l’élargissement des professionnels pouvant prescrire l’APA et l’élargissement du périmètre des patients pouvant bénéficier d’une prescription d’APA, au-delà des affections de longue durée, aux personnes atteintes de maladies chroniques, présentant des facteurs de risque (tels que le surpoids, l’obésité, l’hypertension artérielle, la dénutrition, la sédentarité, les dyslipidémies, les conduites addictives). L’APA s’ouvre aussi aux personnes en situation de perte d’autonomie due au handicap ou au vieillissement qui bénéficient à ce titre de certaines prestations sociales ou pour qui une fragilité (comme un risque élevé de chute par exemple) a été repérée. Concernant les prescripteurs, tout médecin (médecin généraliste, spécialiste) intervenant dans la prise en charge peut prescrire au patient éligible une APA, lorsque des effets bénéfiques de l’APA ont été démontrés, pour une durée de 3 à 6 mois renouvelable. Les masseurs-kinésithérapeutes peuvent renouveler ou adapter la prescription médicale initiale, sauf avis contraire du médecin, selon les conditions fixées par le décret. Par ailleurs les infirmiers en pratique avancée sont également désormais autorisés à prescrire des programmes d’APA par arrêté paru en avril 2025.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 - Décret n° 2023-234 du 30 mars 2023 relatif aux conditions de prescription et de
 
@@ -299,21 +274,17 @@ Le bilan du PNNS 4 ainsi que son évaluation sont en cours de finalisation. Le P
 - Des travaux relatifs à l’APA et inscrits dans une Feuille d’orientation relative à l’Activité physique adaptée (APA) sont en cours afin d’intégrer l’APA dans les parcours coordonnés renforcés (PCR) de certains patients atteints de maladies chroniques. La SNSS 2019-2024, copilotée par les ministères chargés des sports et de la santé, a pour objectif d’améliorer l’état de santé de la population en favorisant l’activité physique et sportive de chacun, au quotidien, avec ou sans pathologie, à tous les moments de la vie. La SNSS 2025-2030 est en cours d’élaboration par les ministères chargés des sports et de la santé avec l’appui de la Direction interministérielle à la transformation publique (DITP) autour de mesures resserrées et impactantes en vue d’une publication courant 2025. Plusieurs des actions qu’elle comporte sont menées conjointement avec celles du PNNS 4, avec lequel elle est articulée (favoriser le recours à l’APA, identifier les voies de solvabilisation de la pratique d’APA, favoriser les mobilités actives pour les déplacements au quotidien, …).
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Elle porte également un objectif de déploiement des Maisons sport santé (MSS) sur l’ensemble du territoire afin d’attirer et de s’adresser à des publics aujourd’hui éloignés de la pratique d’activité physique et sportive. La loi du 2 mars 2022 visant à démocratiser le sport en France a ancré légalement le dispositif dans le code de la santé publique. Les MSS relèvent d’un pilotage régional et d’une habilitation conjointe par les ARS et les DRAJES en application du décret n° 2023-170 du 8 mars 2023 relatif à l'habilitation des MSS. Leurs missions ont été renforcées par l’arrêté du 25 avril 2023 portant cahier des charges des MSS et contenu du dossier de demande d'habilitation et de renouvellement d’habilitation. Les MSS ont vocation à accompagner en proximité les populations vers une pratique durable d’activité physique, en particulier les personnes en précarité socio-économique, très sédentarisées, vivant en zones de géographie prioritaire, ainsi que les personnes présentant des pathologies ou facteurs de risque pour lesquelles une activité physique adaptée est prescrite. En 2025, 543 MSS sont habilitées sur l’ensemble du territoire. La DGS participe à l’organisation et au financement des Journées nationales des MSS qui se tiennent chaque année en juin (40 000 € en 2024 et 40 000 € en 2025). Ce rendez-vous national réuni chaque année plus de 500 professionnels au Palais des Congrès de Vichy et s’inscrit comme un temps fort pour tous les acteurs mobilisés en faveur de la santé par l’activité physique. En 2024, la DGS a financé à hauteur de 25 000 € (action cofinancée par le ministère en charge des sports), l’Observatoire national de l’activité physique et de la sédentarité (ONAPS) pour mener une mission d’évaluation des MSS visant à mesurer l’impact de ces structures sur les bénéficiaires accueillis en leur sein et bénéficiant d’un parcours d’activité physique adaptée (APA).
 
 La DGS soutient également la mesure n°1 de la SNSS relative à la communication sur les bienfaits de la pratique régulière d’une activité physique et sportive sur la condition physique et la santé. A ce titre, elle accompagne le développement de communications par Santé publique France, notamment la campagne « Faire bouger les ados, c’est pas évident. Mais les encourager c’est important » qui vise à promouvoir l’activité physique et lutter contre la sédentarité chez les adolescents de 11 à 14 ans lancée à la rentrée scolaire 2022. La campagne a été diffusée en 2022, avec deux volets successifs le premier à destination des parents, le second en direction des adolescents ; elle a fait l’objet d’une évaluation qui a permis d’adapter les diffusions en 2023 et 2024. Le coût du dispositif était de 11,1 M€ pour les 3 années (2022 à 2024). Elle n’a pas fait l’objet de diffusion en 2025. Une autre mesure de la SNSS et du PNNS vise à lutter contre les comportements sédentaires dans la vie quotidienne (pour tous et à tout âge / domicile, travail, école…) en adaptant les interventions aux différentes populations cibles. Dans ce cadre, la DGS appuie, en particulier, le déploiement sur le territoire d’interventions probantes telles que ICAPS (intervention centrée sur l’activité physique et la sédentarité, reconnue efficace par l’OMS) visant les jeunes en collège-lycée, en lien avec Santé Publique France qui a désigné en 2019 un centre national pour soutenir le déploiement d’ICAPS sur le territoire (CNDAPS) ; les interventions sont soutenues au niveau local par les ARS notamment. En 2022-2023, 23 projets ICAPS ont été déployés dans cinq régions (Bretagne, Bourgogne Franche-Comté, Grand-Est, Normandie, Pays de la Loire). En 2023-2024, une trentaine de projets ont vu le jour dans 7 régions (Bretagne, Bourgogne Franche-Comté, Grand-Est, Normandie, Nouvelle-Aquitaine, Pays de la Loire, PACA).
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 # Chapitre 4 : Ministère des armées
 
-## Programme 178 – Préparation et emploi des forces Programme 212 – Soutien de la politique de la défense
-
 <!-- tableau id=p022-t165 pages=22 -->
-Programme 178 – Préparation et emploi des forces Programme 212 – Soutien de la politique de la défense
+- **Titre** : Programme 178 – Préparation et emploi des forces Programme 212 – Soutien de la politique de la défense
 
 | En M€ | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -339,7 +310,6 @@ Au sein du ministère des Armées, la politique sportive est principalement sout
 - La reconstruction par le sport des blessés militaires, notamment dans le cadre du « Village des blessés - adjudant Géo André ». Ce nouvel ouvrage livré en février puis mis en service en mars 2025 permet d’accueillir des militaires blessés et leur famille dans un environnement adapté, à Fontainebleau dans le cadre des stages labellisés « reconstruction par le sport des blessés ». Le CNSD a participé aux Invictus games de Vancouver en février 2025 et a organisé en juin 2025 le challenge Fortius au Village adjudant Géo André sur le camp Guynemer. L’année 2026 verra la montée en puissance du Village adjudant Géo André.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Le CNSD organisera et participera à des championnats de dimension internationale pour le sport militaire :
 
@@ -370,12 +340,9 @@ Les enseignements tirés de cette opération soulignent l'importance d'un dialog
 [^4]: [4] Nucléaire, Radiologique, Biologique et Chimique (NRBC)
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
-
-# Chapitre 5 : Ministère de l’Europe et des Affaires étrangères (coopération)
 
 <!-- tableau id=p024-t129 pages=24 -->
-Chapitre 5 : Ministère de l’Europe et des Affaires étrangères (coopération)
+- **Titre** : Chapitre 5 : Ministère de l’Europe et des Affaires étrangères (coopération)
 
 | En M€ |  | Exécution 2024 › AE | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -403,7 +370,6 @@ Notre diplomatie sportive s’est progressivement renforcée pour devenir un axe
 a. Des financements globaux en baisse en 2025 sur le programme 185, après une année 2024 exceptionnelle, malgré la multiplication des sollicitations étrangères et la multiplication des coopérations en matière de sport depuis les Jeux olympiques et paralympiques de Paris 2024 Les ont JOP joué un rôle d’accélérateur dans le déploiement de notre diplomatie sportive. L’accueil des Jeux par la France a suscité des attentes croissantes et nous a offert à ce titre une opportunité remarquable en termes de rayonnement à l’international et d’influence sur notre territoire comme à l’étranger. Sous l’impulsion et la coordination de l’Ambassadeur pour le sport et son équipe, le réseau diplomatique français s’est ainsi mobilisé de manière inédite en amont, pendant mais aussi depuis la fin des Jeux pour faire de nos coopérations autour des enjeux sportifs un axe majeur de la politique étrangère de la France. Le Fonds olympique et paralympique (1,5 M€), lancé pour financer les projets du réseau diplomatique en lien avec les JOP en 2024 n’ayant pas été reconduit en 2025, la mobilisation du réseau diplomatique se poursuit à « budget constant ». Forte du rayonnement international des Jeux de Paris 2024, la coopération sportive reste très active, sous l’angle du renforcement des relations bilatérales par le sport. Cette coopération passe également par le partage d’expérience et de savoir-faire de la France dans l’organisation des grands événements sportifs internationaux avec nos partenaires, a fortiori, les pays hôtes ou candidats à l’organisation de GESI. La valorisation de notre expertise nécessite une démarche proactive de l’Ambassadeur pour le sport et son équipe, qui ont établi et coordonnent un mécanisme de coopération interministérielle, dans une logique d’héritage des Jeux de Paris 2024. Elle suscite enfin de nombreux échanges et déplacements internationaux, expliquant la légère hausse de l’enveloppe allouée au service Direction générale de la mondialisation/Délégation pour le Sport (DGM/SPO) sur le programme 185.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 b. Des projets « sport et développement » financés sur le programme 209 en forte hausse depuis 2022 avec à la mise à disposition progressive des moyens au profit d’une diversification et d’une intensification des liens qui nous unissent à nos partenaires étrangers grâce au Sport
 
@@ -412,7 +378,6 @@ Par ailleurs, des projets « sport et développement » dont l’impact et le su
 -Fonds Equipe France et Fonds Equipe France-rapide : depuis 2019, 27 projets (à date) relevant du Fonds Equipe France utilisant notamment le sport comme levier de développement, d’éducation, d’atteinte de l’égalité entre les femmes et les hommes ont été financés par le MEAE à hauteur de 0,65 M€ en moyenne (pour un montant entre 2022 et 2024 de plus de 10 M€) et près de 37 FEF-rapides ont été financés en 2023-début d’année 2024 dans le domaine du sport (pour un montant de 2,3 M€). Pour l’année 2024, 8 projets FEF « sport » et ont été validés par les comités de sélection de la DGM et 13 projets FEF-R ; - Coopération décentralisée : elle a également été déclinée sous l’angle du sport depuis la création en 2021 d’un appel à projet spécifique lancée par la Délégation pour les collectivités territoriales et la société civile (DCTCIV). A date, ce dispositif a permis de financer 42 projets de coopération entre collectivités territoriales françaises et étrangères pour un montant de total de 4,2 M€. Un nouvel appel à projets est prévu en 2025, avec une sélection des projets en juillet ; - Déploiement d’experts techniques internationaux : pour accroître l’influence et le rayonnement de la France en matière de la diplomatie sportive, le MEAE, via l’opérateur Expertise France, sollicite également l’expertise française en matière de sport pour renforcer les institutions sportives à travers notamment le déploiement d'experts techniques internationaux (ETI) spécialisés dans le sport en Afrique. A ce jour, 5 experts français sont placés dans des institutions régionales ou des ministères des sports au Sénégal (deux experts), au Gabon, en Tanzanie (poste supprimé à l’été 2025) et au Cameroun. A la rentrée 2025, un ETI sera également déployé au Kosovo pour accompagner l’organisation des Jeux méditerranéens de 2030 – conféré Direction du pilotage et de la stratégie – ETI-FEF. En appliquant un coût annuel moyen pour un ETI de 0,18 M€ pour une année pleine, nous avons 0,9 M€ consacrés aux ETI sport sur 2025 ; - Subvention à l’Agence française de développement (AFD) pour les projets « sport et développement » : en février 2018, l’AFD, en sa qualité d’opérateur du ministère de l’Europe et des Affaires étrangères, a été mandatée par le gouvernement français pour faire du sport un outil au service des objectifs de développement durable. Depuis, 230 M€ ont été mobilisés dans le secteur du sport dans tous les pays d'intervention de l'AFD, dont plus de 150 M€ en subventions. Parmi les enjeux figurent notamment la multiplication des recours aux prêts, à l’image des 80 M€ mobilisés au Sénégal en appui à la préparation des Jeux olympiques de la Jeunesse (automne 2026), premier événement olympique jamais organisé sur le continent africain. Au total, le MEAE finance sur fonds propres (hors subventions AFD) plus de 100 projets « sport et développement » depuis 2021 (FEF, FEF-R et projets de coopération décentralisée confondus). Plusieurs autres programmes existants du MEAE offrent des composantes sport, permettant ainsi de valoriser et d’exploiter le caractère transversal et protéiforme offert par ce domaine de coopération. C’est le cas par exemple :
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 - Du Fonds « innovation » de DGM/DDC ;
 
@@ -423,7 +388,6 @@ Par ailleurs, des projets « sport et développement » dont l’impact et le su
 - Du programme d’invitation des journalistes étrangers – DCP/PIJE. Si la gestion de ces différents outils est assurée par les services compétents du MEAE, l’Ambassadeur pour le sport et son équipe assurent la cohérence générale et le suivi de la mise en œuvre des différents projets en lien avec les directions et le réseau diplomatique, ainsi que le mouvement sportif français et international.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 ### II. Évaluation des besoins budgétaires pour maintenir les actions de notre diplomatie
 
@@ -436,7 +400,6 @@ sportive Malgré l’engagement et l’enthousiasme évident des postes, notre d
 - Comme en 2023, une enveloppe d’a minima 0,1 M€ à destination de certains postes du réseau culturel a permis aux postes sélectionnés (par DDI/RES et DGM/SPO) de monter des événements liés au Sport. Des actions de promotion ont été déployées en faveur du rayonnement et de l’attractivité dans le cadre des JOP 2024 (à hauteur de 0,68 M€), les formations à l’accueil sous forme de vidéos ont également été redéployées (0,20 M€). Des actions ont été conduites en marge du départ du Tour de France à Florence auprès des prescripteurs et de la presse (à hauteur de 30 k€).
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 A noter qu’il a également été réalisé une refonte du site France.fr, incluant une section dédiée aux JOP, qui a été financée par un report partiel des crédits issus des recettes des visas touristiques, pour un montant de 1,3 M€ (refonte technique, création et traduction des nouveaux contenus, développement des applicatifs cartographie, travel planner intégrant l’IA, bot conversationnel…).
 
@@ -455,7 +418,6 @@ Exécution 2024 - résumé des actions sport (liste non exhaustive) : Via la mes
 - Organisation d’un évènement auprès d’une vingtaine de décideurs du secteur du tourisme d’affaires, pendant les Jeux Olympiques à Paris du 2 au 4 août, avec un programme de visites de lieux évènementiels, de programmes d’hospitalité et de conférences, ainsi que d’une action d’accueil dans le cadre des Jeux Paralympiques ;
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 - Un dispositif de marketing 360° a été déployé afin de valoriser la pratique et l’offre cyclotouristique en France, en marge du départ du Tour de France (communications RS sur Facebook, conférence et dossier de presse dédié, ainsi qu’un atelier et cocktail de réseautage en lien avec Business France afin de présenter l’offre touristique française auprès des professionnels Loisirs et MICE). II LFI 2025
 
@@ -480,7 +442,6 @@ Le montant sur l’année 2026 n’est que prévisionnel et représente la deuxi
 -De soutien à la coopération décentralisée pour le pôle Collectivités territoriales (I);
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 -D’appui au programme EPS/Sport de la Conférence des ministres de la jeunesse et des sports de la francophonie (CONFEJES) pour le pôle Société civile (II).
 
@@ -503,7 +464,6 @@ Les initiatives/projets financés dans le domaine du sport sur l’enveloppe du 
 - En 2024, la contribution du pôle Société civile aux programmes EPS/Sport s’élevait à 50 000 €, les crédits ayant été fléchés de la manière suivante :
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 -30 000 € vers des activités de la composante « accès inclusif à la pratique sportive », plus précisément vers des actions de formation des responsables de suivi local des programmes de la CONFEJES ; - 20 000 € fléchés vers des actions de formation d’officiels techniques (badminton, breakdance, natation, handball, volleyball) au Sénégal dans la perspective de l’organisation des Jeux olympiques de la Jeunesse à Dakar en 2026.
 
@@ -514,12 +474,9 @@ Les initiatives/projets financés dans le domaine du sport sur l’enveloppe du 
 \5. Direction des Nations-Unis, Délégation aux affaires francophones – NUOI/FR Contrairement à 2024, aucune contribution n’a été effectuée par la Direction des Nations Unies dans cette thématique.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
-
-# Chapitre 6 : Ministère de la Justice (administration pénitentiaire et PJJ)
 
 <!-- tableau id=p032-t122 pages=32 -->
-Chapitre 6 : Ministère de la Justice (administration pénitentiaire et PJJ)
+- **Titre** : Chapitre 6 : Ministère de la Justice (administration pénitentiaire et PJJ)
 
 | En M€ | + | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -546,7 +503,6 @@ La direction de la protection judiciaire de la jeunesse (DPJJ) est chargée au s
 [^2]: 2 Tant en ce qui concerne les mineurs délinquants (avec l’entrée en vigueur le 30 septembre 2021, du code de justice pénale des mineurs, qui reprend les grands principes de l'ordonnance de 1945 et favorise l'efficacité des prises en charge au travers d'une refonte de la procédure pénale) que les mineurs en danger (articles 375 et suivants du code civil, articles L226-1 et suivants du code de l’action sociale et des familles). 3 Décret n° 2017-634 du 25 avril 2017 modifiant le décret n° 2008-689 du 9 juillet 2008 relatif à l'organisation du ministère de la justice.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 Les moyens alloués à la DPJJ visent à améliorer la qualité de l’action menée en veillant notamment à l’insertion sociale des jeunes confiés par l’autorité judiciaire. La DPJJ dispose, au 1er juin 2025, de 601 établissements, services et lieux de vie et d’accueil :
 
@@ -567,7 +523,6 @@ La politique d’inclusion par le sport conduite par la DPJJ place le sport comm
 [^4]: 4 Note d’orientation du 30 septembre 2014 complétée par les notes la déclinant. 5 Note du 22 septembre 2016 dite note « organisation territoriale ».
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 Pour ce faire, la DPJJ s’appuie, d’une part, sur le protocole interministériel « Sport-
 
@@ -580,7 +535,6 @@ Justice » et la stratégie nationale « Sport-Santé », et d’autre part, sur
 -Le dispositif « Fabreak ton slam » qui a permis de mobiliser près de 350 jeunes à travers neuf étapes mêlant sport, expression et insertion. Il ne sera pas reconduit, mais a ouvert de nouvelles dynamiques locales ;
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 -La Semaine Olympique et Paralympique qui a donné lieu à de nombreuses initiatives : regroupements multisports, parasport, prévention des violences et ateliers éducatifs ; - La billetterie populaire permettant l’attribution de plus de 2 400 places aux jeunes et professionnels de la PJJ. Un bilan été réalisé pour évaluer la pertinence des actions menées, identifier les axes nécessitant une refonte et prioriser les actions répondant le mieux aux besoins actuels. Le plan d’action « Sport et héritage 2025-2027 » s’inscrit ainsi dans la continuité du plan d’action « JOP 2024 et au-delà » de la DPJJ. Il ambitionne de développer une politique partenariale dédiée aux besoins des jeunes et de renforcer les compétences professionnelles des agents dans un cadre interministériel renouvelé. Cela se traduit notamment par l'actualisation d’un nouveau protocole interministériel « Sport-Justice » à compter de 2026 et la préparation d’une note interministérielle en déclinaison, incluant la direction de l’administration pénitentiaire (DAP) et la DPJJ.
 
@@ -599,7 +553,6 @@ Ainsi son offre de formation vise à :
 -Conforter la dominante sport comme média éducatif et promotion de la santé des mineurs pris en charge avec ses valeurs fortes impulsées par la DPJJ et à sécuriser les pratiques professionnelles de ses agents ;
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 -Rendre autonome les professionnels de la PJJ dans les gestes élémentaires de
 
@@ -620,7 +573,6 @@ Outre l'administration centrale, 185 établissements pénitentiaires et 103 serv
 [^6]: 6 Article L.311-12 du Code de l’action sociale et des familles.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 Au 1er janvier 2025, l’administration pénitentiaire a en charge 271 264 personnes, dont 174 341 en milieu ouvert et 96 923 sous écrou (80 669 personnes détenues et 16 254 écroués sous placement ou surveillance électronique).
 
@@ -637,7 +589,6 @@ Pour faire vivre cette priorité, la DAP mobilise des moyens financiers et humai
 \2. Une mobilisation renforcée dans le cadre des JOP 2024 et qui se poursuit dans une logique forte d’héritage en 2025 : Ainsi pour amplifier les actions en faveur de la pratique sportive des PPSMJ, le DAP a souhaité que soit construit un plan d’actions JOP 2024, porté en lien avec l’ATIGIP. Celui-ci s’est déployé en 2023 et 2024, avec l’engagement fort des délégations interrégionales des services pénitentiaires (DISP) qui ont chacune élaboré un plan d’actions interrégional, grâce notamment à des financements accrus :
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 -0,15 M€ ont été mobilisés par la DAP, en 2023 comme en 2024, pour étoffer ses dispositifs nationaux (appels à projets, partenariats nationaux, etc.) - 0,45 M€ ont été délégués aux 10 DISP, en 2023 comme en 2024, pour déployer des actions au bénéfice des PPSMJ, et ce au plus près des terrains. Cet engagement a permis de déployer des actions à un niveau jamais atteint en 2024 :
 
@@ -654,7 +605,7 @@ La DAP souhaitant faire perdurer cette mobilisation sportive, l’appel à proje
 Là encore, la DAP, souhaitant faire perdurer cette mobilisation sportive, poursuit le plan équipement en 2025 à travers une dotation de 0,93 M€ délégués.
 
 <!-- tableau id=p038-t624 pages=38 -->
-Enfin, dans une logique d’héritage forte, et pour continuer à développer des activités sportives au bénéfice des PPSMJ, 0,41 M€ sont de nouveau délégués aux DISP en 2025.
+- **Titre** : Enfin, dans une logique d’héritage forte, et pour continuer à développer des activités sportives au bénéfice des PPSMJ, 0,41 M€ sont de nouveau délégués aux DISP en 2025.
 
 | Budget - Héritage des JOP |  | Programmation 2025 |
 | --- | --- | --- |
@@ -665,7 +616,6 @@ Enfin, dans une logique d’héritage forte, et pour continuer à développer de
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 ### PROGRAMME 310 – CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
@@ -674,7 +624,6 @@ Crédits consacrés à la pratique sportive - hors titre 2 « hors dépenses de 
 -Les aides aux associations qui consistent en une aide financière et logistique apportée par l’ASMJ à des associations de site soucieuses de mettre en place des activités sportives ; - Les aides aux licences qui sont un remboursement forfaitaire de 30 € à l’agent qui en fait la demande et qui justifie d’une adhésion à un club sportif ou une salle de sport. En 2024, c’est plus de 6 000 aides aux licences qui ont été versées aux demandeurs soit un budget de 0,18 M€ ; - L’organisation ou la participation à 17 manifestations sportives dans de nombreux sports (football, tir, badminton, course à pied, randonnées, etc.), ouvertes pour la plupart sans condition de niveau requis. L’association poursuit, également, le développement d’un nouvel axe autour de séminaires santé par le sport. L’ASMJ a connu un développement constant grâce à l’activité de ses dirigeants et au soutien du ministère. Le niveau de subvention 2025 reste identique à celui de 2024 à savoir 0,45 M€. En parallèle de cette subvention, l’ASMJ renforce ses partenariats avec des enseignes sportives ou mutualistes afin de diversifier ses ressources en complément des participations des adhérents aux nombreux évènements qu’elle organise. L’association qui comptait 52 384 membres fin 2024, soit +14 % par rapport à 2023 (45 827), démontre chaque année par son essor grandissant, sa volonté de créer du lien entre les agents de toutes les directions à réseaux (direction administration pénitentiaire, direction des services judiciaires et direction de la protection judiciaire de la jeunesse). Elle œuvre également pour conserver le lien intergénérationnel en organisant, avec des niveaux adaptés, des actions sports et santé ciblés vers les séniors. Elle s’inscrit dans l’évolution du numérique et poursuit des cours de Zumba en ligne qui sont toujours plébiscités et considérés comme de réels moments de convivialité et de partage même à distance. Cet accès par voie numérique facilite l’accès à une séance de sport à moindre coût. Cette facilité d’accès numérique permet, en outre, aux agents de mieux concilier vie professionnelle et vie personnelle. Crédits consacrés à la pratique sportive - titre 2 « dépenses de personnel »
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 ### Les emplois
 
@@ -691,10 +640,9 @@ Le montant de la masse salariale initialement prévu pour 2024 était de 0,25 M�
 - Les primes spéciales JOP des agents mobilisés au-delà des effectifs JOP.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 <!-- tableau id=p041-t133 pages=41 -->
-Chapitre 7 : Ministères de l'Education nationale, et de l'Enseignement supérieur, de la Recherche et de l’Espace
+- **Titre** : Chapitre 7 : Ministères de l'Education nationale, et de l'Enseignement supérieur, de la Recherche et de l’Espace
 
 | En M€ |  | Exécution 2024 › AE |  | Exécution 2024 › CP |  | LFI 2025 › AE |  | LFI 2025 › CP |  | PLF 2026 › AE |  | PLF 2026 › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -724,7 +672,6 @@ I. Secteur Education nationale Programme 140 - Enseignement scolaire public du 1
 Les programmes 140 « enseignement scolaire public du premier degré » et 141 « enseignement scolaire public du second degré » regroupent l’ensemble des moyens affectés aux actions mises en place par l’État au profit des élèves des écoles maternelles et élémentaires publiques pour le programme 140 et des élèves des collèges et des lycées publics pour le programme 141. Le programme 230 « Vie de l’élève » regroupe l’ensemble des moyens affectés par l’État à l’accompagnement de l’élève pendant sa scolarité. Les actions du programme visent notamment à faire respecter l’école, promouvoir la santé des élèves, améliorer le climat scolaire et favoriser l’apprentissage de la responsabilité et de la citoyenneté.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 L’action du ministère de l’Education nationale (MEN) en matière d’éducation physique et sportive, est essentiellement prise en charge par des dépenses de titre 2, pour les rémunérations des enseignants, et par des dépenses hors titre 2 pour les subventions aux associations sportives scolaires. Contexte général : Le sport occupe aujourd’hui une place privilégiée à l’école. Il répond à des enjeux éducatifs et pédagogiques multiples, qu’il soit pratiqué dans le cadre de l’éducation physique et sportive (EPS) ou d’activités proposées par les associations sportives scolaires ou les fédérations sportives locales. Les pratiques physiques et sportives permettent l’épanouissement de chacun en offrant des espaces de sociabilité qui favorisent l’apprentissage de la responsabilité et de la citoyenneté. Elles offrent également une meilleure connaissance de son corps, améliorent l’hygiène de vie des élèves et préviennent les conduites addictives. La pratique d’un sport contribue enfin à l’égalité des chances et favorise l’intégration en valorisant les dynamiques collectives. Dans le cadre de l’héritage des Jeux olympiques et paralympiques de Paris 2024, le ministère en charge de l’éducation nationale poursuit les initiatives engagées pour valoriser la pratique sportive. En témoignent la collaboration étroite avec le ministère des sports, de la jeunesse et de la vie associative, le comité national olympique et sportif (CNOSF), le comité paralympique sportif français (CPSF), et la participation des écoles et établissements scolaires au programme Génération 2024.
 
@@ -737,7 +684,6 @@ L'EPS est une discipline d’enseignement qui s’adresse à tous les élèves. 
 Dans le premier degré, l’EPS vise le développement des capacités motrices et la pratique d’activités physiques, sportives et artistiques. Elle contribue à l’éducation à la santé en permettant aux élèves de mieux connaître leur corps, et à l’éducation à la sécurité, par des prises de risques contrôlées. Elle éduque à la responsabilité et à l’autonomie, en faisant accéder les élèves à des valeurs morales et sociales, telles que le respect de règles, le respect de soi-même et d’autrui.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 La pratique de l’EPS est organisée sur les trois cycles de l’école primaire, de la petite section au CM2. C’est le professeur des écoles de la classe qui l’enseigne au même titre que les autres disciplines. À l’école maternelle, les activités physiques et d’expression sont définies dans le domaine d’activité « agir, s’exprimer, comprendre à travers l’activité physique ». L’EPS en tant que domaine disciplinaire est introduite à l’école élémentaire dès le cycle 2, pour un horaire annualisé de 108 heures, soit 3 heures par semaine en moyenne. La fréquence et la durée des séances sont des éléments déterminants pour assurer la qualité des apprentissages. Le primaire est également le temps de l’apprentissage et de la maîtrise des savoirs fondamentaux que sont le « savoir rouler à vélo » (SRAV) et le « savoir nager ».
 
@@ -752,7 +698,6 @@ Ouvert aux lycéens de la voie générale dès la classe de première à la rent
 Il articule des apports pratiques (approfondissement et découverte de diverses activités physiques, sportives et artistiques), théoriques (les impacts de la pratique physique sur la santé, les enjeux de la pratique physique dans le monde contemporain) et méthodologiques (conception et conduite de projets). Il engage les élèves à la fois dans une pratique physique individuelle et collective, une réflexion sur leur pratique personnelle et une interrogation plus large sur les enjeux de la pratique physique. Cette spécialité permet d’accéder aux métiers du sport et à la diversité des secteurs professionnels de la pratique sportive.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 Lors de l’année scolaire 2024-2025, 7 984 élèves sont inscrits dans cet enseignement de spécialité en classe de première, et 5 735 en classe de terminale. Cet enseignement est dispensé dans 258 établissements publics et privés sous contrat.
 
@@ -767,7 +712,6 @@ En complément des enseignements d’EPS, le sport scolaire offre aux élèves v
 - Union sportive de l’enseignement du premier degré (USEP), au regard de sa mission de service public, regroupe, au sein de la Ligue de l’enseignement, des associations d’écoles de l’enseignement public. Co-animée par des enseignants bénévoles et des parents bénévoles, elle réunit plus de 600 000 licenciés au sein de plus de 7 000 associations.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 - Union Nationale du Sport Scolaire (U.N.S.S), au regard de sa mission de service public, regroupe l’ensemble des associations des collèges et des lycées publics, ainsi que celles des établissements privés sous contrat qui le souhaitent. Chaque établissement scolaire du secondaire possède une A.S. dont le président est le chef d’établissement. L’animation de l’A.S. est effectuée par les enseignants d’EPS de l’établissement à raison de 3h forfaitaires par semaine. L’UNSS réunit près de 1 200 000 licenciés au sein de de 9 239 associations.
 
@@ -790,7 +734,6 @@ Délivré par le MEN, le label « Génération 2024 » pour les écoles, les ét
 Le MEN a développé le programme 30 minutes d'activité physique quotidienne (« 30' APQ »). Expérimentée en 2020 et généralisée à la rentrée 2022, cette initiative a vocation à être mise en place tous les jours où l’EPS n’a pas lieu, afin que les enfants soient actifs au quotidien.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 La direction générale de l’enseignement scolaire (DGESCO) assure le suivi du dispositif par l’animation du réseau des référents « 30' APQ » au niveau des directions des services départementaux de l’éducation nationale (DSDEN). Chaque école a été dotée d’un kit de fonctionnement financé par Paris 2024 et l’ANS. Le ministère chargé de l’éducation nationale a, quant à lui, pris en charge le financement de l’acheminement des KIT JO entre les rectorats et les écoles. En partenariat avec les fédérations sportives et l’USEP et au travers de la plateforme M@gistère et du site Eduscol, la DGESCO propose aux professeurs des écoles des contenus de formation à une pratique physique adaptée au contexte des 30 min d’APQ. Par ailleurs, les académies ont organisé des formations de formateurs auprès des IEN et conseillers pédagogiques de circonscription et départementaux (CPC-CPD) d’EPS. Pour renforcer le déploiement des « 30'd’APQ », le MEN s’appuie sur la mesure « une école - un club » et favorise la mise en place de liens forts entre les écoles et les clubs sportifs de proximité. Ce partenariat est l’occasion de renforcer l’ouverture de l’école au monde sportif, d’envisager la continuité éducative et de favoriser la rencontre entre la communauté éducative et les talents sportifs de proximité. Il a vocation à être élargi à tous les temps de l’enfant, scolaire, périscolaire et extrascolaire. Durant l’année scolaire 2024-2025, l’équipe de France des « 30 min » constitue un levier mobilisable pour développer ou consolider la mise en œuvre du dispositif, pour expliciter les objectifs auprès des élèves et de leurs familles, pour inspirer par la pratique de l’activité physique d’éventuelles vocations. De nombreux sportifs de haut niveau ont, en effet, accepté de se mobiliser pour accompagner la généralisation de la mesure en offrant leur image et en s’investissant pour promouvoir le sport à l’école.
 
@@ -801,7 +744,6 @@ Expérimenté dans un peu plus de 150 collèges en 2022-2023, le dispositif, pil
 En partenariat avec le mouvement sportif de proximité du collège, le dispositif propose des activités physiques via les clubs et associations sportives partenaires et placées sous leur responsabilité. Ces activités se déroulent soit :
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 -Dans les installations des établissements en dehors des heures de pratique scolaire EPS et de l’association sportive scolaire ; - En dehors de l’établissement, en extérieur ou au sein des installations dédiées des collectivités territoriales, des clubs ou associations sportives, nécessitant un déplacement limité.
 
@@ -822,7 +764,6 @@ La réussite des élèves sportifs et sportives de haut niveau repose sur la mis
 Les sections sportives scolaires (SSS) contribuent à la formation de jeunes sportifs ainsi que de futurs éducateurs, arbitres, ou dirigeants. Elles permettent aux élèves d’atteindre un bon niveau de pratique sportive sans nécessairement viser la formation de sportifs de haut niveau. Les SSS se distinguent des structures des projets de performance fédéraux (PPF) établis par les fédérations sportives. Actuellement, 3 765 sections sportives scolaires bénéficient à près de 100 000 élèves
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 ### B) Le dispositif sport études (les classes sport études et l’accompagnement
 
@@ -839,7 +780,6 @@ Des conventions viennent renforcer le partenariat entre le ministère et les fé
 Le ministère de l’enseignement supérieur et de la recherche (MESR) est engagé dans une politique d’encouragement et de développement de la pratique physique et sportive des étudiants, et tout particulièrement d’accompagnement des étudiants sportifs de haut niveau (circulaire du 30 janvier 2023).
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 ### 1. Les étudiants sportifs de haut niveau dans l’enseignement supérieur
 
@@ -864,7 +804,6 @@ Pour améliorer la mise à disposition des informations, les établissements d�
 La DGESIP organise chaque année un séminaire avec l’ensemble des acteurs concernés pour promouvoir la mise en œuvre de cette circulaire et organiser le partage de pratiques. Une plateforme collaborative a été lancée pour faciliter les échanges entre établissements.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 ### D) Assurer un suivi des étudiants
 
@@ -883,7 +822,6 @@ Premier axe : le développement de l’offre sportive pour les étudiants, notam
 Cela passe par l’encouragement de établissements à organiser une 3ᵉ édition des Villages Sport à l’occasion de leur événement de rentrée. En 2024, 72 établissements ont participé à cette initiative, soit une progression significative par rapport à 2023 (17 établissements). L’objectif est de poursuivre cette mobilisation.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 La pratique libre, particulièrement adaptée aux contraintes des emplois du temps, est également encouragée. Enfin, le développement de partenariats avec des fédérations et clubs affiliés pour que les étudiants puissent bénéficier de leurs offres est une alternative intéressante à l’offre qui se fait sur les campus. Le déploiement des tests de forme, encore appelés tests santé, en collaboration avec les services de santé étudiante, STAPS APA (Activité Physique Adaptée) et les SUAPS permet de détecter au plus tôt les étudiants en souffrance et les accompagner avec une activité adaptée à leurs besoins, favorisant ainsi la lutte contre la sédentarité.
 
@@ -892,14 +830,12 @@ Deuxième axe : la valorisation de la pratique et l’aménagement du temps univ
 Il s’agit également d’encourager les cofinancements avec les fédérations sportives, les collectivités locales et l’ANS et de favoriser la mutualisation des équipements ; faire la promotion des campus promoteurs de santé sur les principes du design actif ; renforcer la compétence des conseils des sports, créer des référents sport uniques pour chaque établissement et renforcer la place du sport étudiant dans les travaux du mouvement sportif dont les Conférences Régionales du Sport de l’ANS. Une refonte de cette gouvernance avec l’ensemble des acteurs est en cours, afin de renforcer la structuration des activités sportives dans l’ensemble des établissements et valoriser l’implication de la communauté étudiante, ce qui pourra passer par une modification du décret SUAPS n° 2018-792 du 13 septembre 2018 relatif aux services communs universitaires
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 La mise en œuvre de cette feuille de route et l’activation de ces leviers visent à ce que les étudiants soient dans les meilleures conditions physiques et mentales pour réussir leurs études. Un groupe de travail réunissant tous les signataires est chargé du suivi de celle-ci. La publication d’un Vademecum sport-santé, un an après la finalisation de la feuille de route (juin 2024), a confirmé la nécessité d’un changement de paradigme et d’un travail de fond, afin de modifier sur le long terme le constat de l’OMS concernant la sédentarité en France. Cette mutation suppose notamment une réflexion sur les rythmes étudiants d’ores et déjà initiée par le ministère avec les acteurs des campus. Recueil de bonnes pratiques après un large constat des besoins et du manque d’offres, ce Vademecum constitue une véritable « boîte à outils » pour permettre à chaque établissement de s’emparer du sujet et d’adapter à son environnement les différentes idées qu’il contient. Le ministère a accompagné l’appropriation de ce Vademecum et la diffusion des bonnes pratiques auprès des personnels des établissements et têtes de réseau de l’enseignement supérieur, en organisant notamment en décembre dernier un webinaire sur la thématique sport-santé. Pour la rentrée 2025-2026, le MESR assurera la promotion du Pass’Sport auprès de tous ces réseaux. Ce dispositif porté par le Ministère des sports, de la Jeunesse et de la Vie associative (MSJVA) d’une déduction de 70 € pour l’inscription dans un club sportif à condition d’être boursier et avoir moins de 28 ans. Cette aide est cumulable à d’autres aides mises en place notamment par les collectivités. Le Pass’Sport peut être utilisé dans un club affilié aux fédérations sportives agréées par le MSJVA ainsi que dans les associations agréées Jeunesse Education Populaire (JEP) ou Sport, situées dans les QPV, et aussi pour l’inscription aux associations sportives des établissements d’enseignement supérieur. Depuis 2023, le Pass’Sport est accepté pour l’adhésion à une structure des loisirs sportifs marchands comme par exemple une salle de fitness, une salle d’escalade, un club de foot 5 ou une patinoire, qui proposerait une offre d’un minimum de 3 mois pour un abonnement et d’au moins 12 séances pour des « tickets ». Ces évolutions permettent de diversifier l’offre accessible et de favoriser ainsi pour le plus grand nombre la pratique d’une activité physique et sportive dont les bienfaits sur la santé et le bien-être sont reconnus.
 
 Une campagne de communication à destination des bénéficiaires est prévue au cours de l’été 2025. Une attention particulière sera portée aux étudiants boursiers et un partenariat est prévu entre le CNOUS et la direction des Sports du MSJVA pour l’échange des données permettant l’envoi d’un mail du ministère avec leur code unique, à présenter dès leur inscription dans la structure sportive de leur choix.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 ### 3. L’activité sportive des Crous et de la FFSU
 
@@ -926,7 +862,6 @@ Une convention d’objectifs et de performance entre la FFSU et le Ministère de
 La CVEC, créée en mars 2018, est une des mesures du « plan étudiants » lancé en octobre 2017 dans l’objectif de favoriser la réussite des étudiants par un meilleur accompagnement et une amélioration de leurs conditions de vie. Ce dispositif permet chaque année d’allouer de nouveaux moyens à l’ensemble des services proposés aux étudiants afin d’améliorer leur accompagnement social, de leur proposer des activités culturelles et sportives, de favoriser leurs initiatives et de soutenir les projets associatifs, de mettre en place des actions en faveur de la santé. La CVEC est un formidable levier à mobiliser pour financer de nouvelles offres et infrastructures sportives. En sus de la mobilisation de la CVEC par les Crous en faveur de la pratique sportive, 17% de son produit a été alloué en 2024 au sport par les établissements affectataires de la CVEC (création/rénovation d’infrastructures ; achat de matériel pédagogique ; organisation de cours ; subventions sur les licences, etc.).
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 Concernant les infrastructures sportives, un travail est mené avec l’ANS et les collectivités locales pour mieux mutualiser et utiliser les équipements sportifs existants, parfois peu utilisés en journée et pour s’appuyer sur le plan 5 000 équipements Génération 2024.
 
@@ -943,7 +878,6 @@ La coordination des certifications entre ministères et partenaires sociaux, à 
 De même, le MESR travaille à mettre en relation les formations APA (Activité Physique Adaptée), les MSS et les SSE (Service de Santé Etudiante).
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 La recherche, les sciences et l’innovation dans le sport sont des axes sur lesquels le ministère intervient également de façon importante. Le gouvernement est attentif à faire des JOP de Paris 2024 un levier de transformation durable de la place du sport dans la société et donc de la recherche et des sciences qui traitent du sujet.
 
@@ -964,7 +898,6 @@ En complément des 20 M€ de France 2030, le budget consolidé du PPR STHP est 
 Le ministère contribue enfin très activement à encourager l’engagement et à conserver l’héritage des JOP en mobilisant la communauté universitaire sous plusieurs formes. Il anime les réseaux académiques et des établissements pour mettre en œuvre le programme Génération 2024 porté par le mouvement sportif : le CNOSF et le CPSF dans les domaines de la promotion, célébration et sensibilisation (Semaine Olympique et Paralympique, journées olympiques et paralympiques, olympiade culturelle, etc.). Son action vise également à promouvoir les bonnes pratiques mises en œuvre dans les établissements. La démarche a été initiée à travers la plateforme ministérielle sur les équipements et les espaces innovants et est étendue à l’action des établissements dans tous leurs champs d’intervention. Près de 150 se sont inscrits à la Semaine Olympique et Paralympique 2024.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 Le ministère a participé également très directement à la bonne organisation des JOP 2024 dans le cadre de programmes comme la formation des étudiants aux métiers de la sécurité privée, le logement des personnes mobilisées lors de l’événement, l’attribution d’une billetterie populaire, etc.
 
@@ -973,14 +906,11 @@ Après Paris 2024, la dynamique se poursuit avec « Alpes Françaises 2030 ». L
 En 2025, près de 100 établissements ont participé à la Semaine Olympique et Paralympique, représentant environ un quart des effectifs tout public confondu.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 # Chapitre 8 : Ministère de l'action publique, de la fonction publique et de la simplification
 
-## Programme 148 – Fonction publique
-
 <!-- tableau id=p057-t147 pages=57 -->
-Programme 148 – Fonction publique
+- **Titre** : Programme 148 – Fonction publique
 
 | En M€ |  | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1015,17 +945,13 @@ Les financements accordés sont destinés à couvrir :
 - Les acteurs privés à but lucratif (La SAS « Air Montgolfière » à Lille par exemple).
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 Enfin, il convient de noter que dans le cadre des JOP de Paris 2024, la DGAFP a financé en 2024 sur le Programme 148, des places en colonies de vacances pour les séjours d’enfants et d’adolescents, pouvant comprendre des activités sportives. Les montants correspondants sont inclus dans le tableau présenté ci-dessus. Au total, la consommation s’est établie à 201 K€ en AE et 94 K€ en CP, dont une partie seulement a servi à financer des activités sportives pour les enfants et adolescents.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
-
-# Chapitre 9 : Ministère des Sports, de la jeunesse et de la vie associative
 
 <!-- tableau id=p059-t129 pages=59 -->
-Chapitre 9 : Ministère des Sports, de la jeunesse et de la vie associative
+- **Titre** : Chapitre 9 : Ministère des Sports, de la jeunesse et de la vie associative
 
 | En M€ | + | Exécution 2024 › AE | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,7 +990,6 @@ Chapitre 9 : Ministère des Sports, de la jeunesse et de la vie associative
 L’organisation réussie des Jeux olympiques et paralympiques 2024 (JOP), également année de la Grande cause nationale dédiée au sport, laisse un héritage durable pour faire de la France une nation sportive. C’est l’objectif du programme « Sport » de promouvoir et d’accompagner, dans un cadre sécurisé et de qualité, la pratique physique et sportive pour tous, à tout niveau et sur l’ensemble du territoire. La politique nationale du sport s’inscrit dans le cadre d’un partenariat étroit avec les collectivités territoriales, le mouvement sportif, les associations et le monde économique. Le ministère s’appuie sur son réseau de services territoriaux, d’établissements et de directeurs techniques nationaux/conseillers techniques sportifs qui exercent leurs missions auprès des fédérations sportives. L’ANS contribue également à la mise en œuvre des orientations ministérielles dans un objectif de rationalisation du soutien de l’Etat, de simplification pour les bénéficiaires et de mobilisation de partenariats financiers.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 Les orientations stratégiques pour 2026 sont les suivantes :
 
@@ -1083,7 +1008,6 @@ L’ANS, joue un rôle essentiel dans la mise en œuvre de cette stratégie au t
 Le soutien aux établissements publics du sport ainsi qu’aux cadres techniques sportifs dans la réussite pérenne du projet sportif de la France s’avère également indispensable. Enfin, l’amélioration des conditions matérielles des sportifs, la conciliation de leur projet sportif avec un suivi socio-professionnel grâce à des parcours et des aménagements scolaires jusqu’au supérieur ou encore la reconversion des sportifs de haut niveau sont essentielles.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 ### 2. Faire de la France une nation sportive
 
@@ -1092,7 +1016,6 @@ Après avoir enregistré 3,7 millions de pratiquants sportifs réguliers supplé
 En s’adressant à tous les publics, notamment les plus éloignés de la pratique sportive Seule la moitié des garçons et un tiers des filles âgés de 6 à 17 ans atteignent les recommandations de 60 minutes d’activité physique d’intensité modérée à vigoureuse par jour. En réponse à ces indicateurs de sédentarité alarmants, l’État se mobilise pour promouvoir une activité physique régulière chez les enfants et les jeunes et inscrire cette pratique dans un cadre éducatif en lien renforcé avec l’école. Le Pass’Sport, qui a bénéficié à près de 3,5 millions de jeunes depuis sa création, permet de réduire le coût de l’inscription d’un jeune dans un club ou un établissement sportif. Le dispositif, dont le montant est revalorisé à 70 €, est recentré en 2025 et 2026 sur les jeunes de 14 à 30 ans, qui représentent aujourd’hui les publics les plus éloignés d’une pratique sportive régulière, et pour qui les freins à l’inscription sont les plus marqués. Les bénéficiaires de l’AEEH de 6 à 13 ans restent éligibles au dispositif. La pratique régulière et occasionnelle du sport pour les personnes en situation de handicap a augmenté grâce à la Stratégie nationale sport et handicaps (SNSH), (+3 points entre 2018 et 2022 de pratiquants sportifs réguliers : 47 % et +4 points entre 2018 et 2022 de pratiquants sportifs y compris occasionnels : 58 % - INJEP 2024). Les Jeux paralympiques ont été l’occasion de promouvoir le sport pour tous, y compris pour les personnes en situation de handicap. Dans la continuité des mesures « 3 000 clubs inclusifs » et « 30 minutes d’activités physiques (APS) en ESMS », une SNSH 2 a vocation à se déployer en 2025-2030.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 S’agissant du sport féminin et alors que les JOP 2024 ont été les premiers Jeux paritaires de l’histoire, l’objectif est de poursuivre le développement de la pratique féminine à tous les âges de la vie (+5 points entre 2018 et 2024 sur la pratique régulière, avec 56 % de pratiquantes régulières contre 51 % en 2018 - INJEP). Les Jeux olympiques sont une occasion inédite d’accompagner les sportives de haut niveau et professionnelles tout en soutenant la médiatisation et le développement économique du sport féminin La Stratégie nationale sport sante (SNSS) 2025-2030, co-pilotée avec le ministère de la Santé, faisant suite à celle de 2019-2024, porte l’ambition de lutter contre les comportements sédentaires et (re)mettre les Français en mouvement. L’objectif est de faire de l’APS un levier d’amélioration de l’état de santé physique, mentale et sociale, pour toutes et tous, tout au long de la vie, en prévention comme en thérapeutique. En 2026, le réseau des 550 MSS sera conforté avec une attention particulière sur les territoires carencés en matière de santé et/ou sur les QPV.
 
@@ -1101,7 +1024,6 @@ Par une politique en faveur des équipements sportifs De 2022 à 2025, au traver
 Par le renforcement des ressources humaines et la structuration de l’offre sportive La qualité de l’accueil des nouveaux pratiquants passe par la structuration des clubs et le renforcement de leurs ressources humaines (un encadrement formé, un accès facilité aux formations aux métiers du sport et un soutien à l’emploi au sein des fédérations et des clubs sportifs), une priorité réaffirmée pour le ministère et pour l’ANS.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 Par le renforcement de la politique de formation et d’emploi dans le sport Les acteurs engagés dans le Grenelle de l’emploi et des métiers du sport organisé en juin 2023 ont dressé en juin 2025 le bilan et les perspectives d’une politique de formation et d’emploi renforcée dans le secteur du sport. Les enjeux sont la clarification des parcours de formation, l’accessibilité aux formations, aux diplômes et aux emplois et la promotion des métiers du sport. Dans ce cadre, le MSJVA se mobilise pour faciliter le recours au salariat, par la promotion des métiers du secteur sportif via la campagne « Le sport, des métiers, un avenir », par la valorisation des compétences des éducateurs sportifs via la validation des acquis de l’expérience (VAE) pour accélérer l’accès aux diplômes du secteur, et par la promotion de l’apprentissage (nombre d’apprentis multiplié par 6 depuis 2018 dans la branche du sport). Le nouveau dispositif des « emplois d’éducateurs socio-sportifs », vise à répondre à l’afflux de licenciés et à permettre aux clubs de déployer une action renforcée au niveau local pour participer à l’insertion par le sport. Pour mettre en avant la contribution du bénévolat et du volontariat, le ministère chargé des sports déploie une campagne de valorisation des compétences des bénévoles. Le soutien à la filière de l’économie du sport contribue à une transformation de l’offre sportive pour mieux répondre aux besoins de nouveaux publics. Il s’agit en particulier d’encourager l’innovation à travers les technologies numériques au service du développement des pratiques, y compris le e-sport. Par le renforcement des capacités d’adaptation du sport aux conséquences du changement climatique A cette fin, le MSJVA s’est doté de son premier plan national d’adaptation des pratiques sportives au changement climatique (PNACC sport), qui constitue la contribution du secteur sport au PNACC 3 intersectoriel piloté par le Ministère de la Transition Ecologique. Il présente un panorama des impacts et liste les 30 mesures à mettre en œuvre d’ici à 2030, conformément à la trajectoire de référence pour l’adaptation au changement climatique (TRACC).
 
@@ -1110,7 +1032,6 @@ Par le renforcement de la politique de formation et d’emploi dans le sport Les
 Le sport est un vecteur privilégié pour éduquer à la citoyenneté et transmettre les principes qui fondent le pacte républicain : le respect de l’autre, la fraternité et la tolérance, l’égalité, notamment entre les femmes et les hommes, la laïcité, le refus de toute forme de violence ou de discrimination, et plus généralement le respect des règles pour mieux vivre ensemble.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 Afin de lutter contre les écarts de comportements par rapport à ces valeurs cardinales, le ministère porte une politique volontariste qui se traduit notamment, dans son lien avec les fédérations sportives délégataires, par le contrôle du respect des obligations découlant du contrat d’engagement républicain. Des moyens humains supplémentaires affectés aux SDJES sont venus renforcer, ces dernières années, la lutte contre le séparatisme et toutes les formes de violences, notamment sexuelles, qu’il s’agisse du traitement des signalements, de la conduite des enquêtes administratives, du contrôle des établissements d’APS ou de la généralisation de stratégies de prévention.
 
@@ -1127,7 +1048,6 @@ Pour 2026, les crédits consacrés à la masse salariale des CTS s’élèvent �
 Les crédits HT2 inscrits au PLF 2026, pour un total de 433,6 M€ en AE et 420,1 M€ en CP, se répartissent par action comme suit :
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 01 – Promotion du sport pour le plus grand nombre : 106,7 M€ en AE et 106,8 M€ en CP
 
@@ -1144,14 +1064,12 @@ Ces dotations financent les politiques suivantes :
 Pour le reste, les crédits destinés à cette action serviront notamment à couvrir les charges du Musée national du sport (MNS), les outils de recensement des équipements sportifs, la promotion du sport de nature ou encore la conduite d’actions internationales, centrées sur le développement du sport et de ses valeurs éducatives et sociales, par le biais de programmes de coopération sportive bilatérale et des forums internationaux.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 - Action 2 : Développement du sport de haut niveau : une partie importante de la dotation en faveur du sport de haut niveau est destinée à l’ANS (106 M€) afin de promouvoir la haute performance, le sport de haut niveau, et pour couvrir ses dépenses de fonctionnement courant. En outre, dans le cadre d'un nouveau volet « optimisation de la performance », l'Agence est appelée à développer des programmes d'accompagnement transverses à destination des fédérations, de leurs sportifs et de leurs entraîneurs, permettant d'aller chercher un avantage concurrentiel pour progresser durablement et contribuer de manière significative au tableau des médailles, lors des grandes échéances olympiques et paralympiques, mondiales ou européennes. Le champ du sport de haut niveau repose sur des critères bien établis qui sont : la reconnaissance du caractère de haut niveau des disciplines sportives ; les compétitions de référence ; la liste des sportifs de haut niveau ; les Projets de performance fédéraux (PPF). En 2026, 15,6 M€ en AE=CP seront consacrés notamment au financement du partenariat public-privé (PPP) de l’INSEP et du loyer d’exploitation versé au prestataire chargé de la rénovation (gros entretien, renouvellement et maintenance pour la totalité des bâtiments livrés en 2010, gestion des services (hôtellerie/nettoyage, gardiennage/sécurité incendie, restauration, déchets, espaces verts), à couvrir les charges de fonctionnement de l’opérateur. Le reste des crédits couvre principalement les subventions de fonctionnement versées aux Centres de ressources, d’expertise et de performance sportives (CREPS) pour 74,7 M€, la subvention versée aux organismes nationaux du mouvement sportif (CNOSF et CPSF) pour 11,1 M€ en AE=CP, le financement par l’Etat de l'organisation de grands événements sportifs internationaux (9,3 M€ en AE et 7,1 M€ en CP), la protection sociale des sportifs de haut niveau (retraites : 2,5 M€ en AE=CP et dépenses d’accidents du travail et de maladies professionnelles : 3 M€ en AE=CP) et les primes aux médaillés olympiques et paralympiques des JOP d’hiver 2026 de Milano-Cortina (7,2 M€).
 
 - Action 3 : Prévention par le sport et protection des sportifs : les crédits concernent principalement le financement de l'Agence française de lutte contre le dopage (AFLD) pour 10,9 M€ et la contribution française à l'Agence mondiale antidopage (AMA) pour 1,3 M€.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 La politique du sport santé, à travers la SNSS 2025-2030, est dotée de 7,5 M€ dont 6 M€ en faveur du développement des MSS. Pour le reste, les crédits serviront principalement à financer les actions déconcentrées de promotion des activités physiques et sportives (APS), de prévention des sportifs, de la lutte contre les violences et les incivilités, le suivi médical des sportifs ou encore des actions de communication en matière de prévention des accidents.
 
@@ -1168,7 +1086,6 @@ Les crédits (0,50 M€ en AE=CP) de l’Ecole des cadres du sport sont recondui
 - Assurer le diagnostic des besoins de formation et l’évaluation de l’offre. Pour déployer une dynamique à la hauteur de ses ambitions, l’EDC doit s’assurer d’un contact permanent avec les acteurs sur les territoires. Elle se doit ainsi de développer des collaborations par un travail en réseau avec les cadres auxquels son action est destinée.
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 ### Les dépenses fiscales
 
@@ -1187,7 +1104,6 @@ Deux mesures ne sont pas reconduites en 2026 :
 - la déduction des dépenses exposées par les sportifs en vue de l'obtention d'un diplôme ou d'une qualification pour leur insertion ou conversion professionnelle ;
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 - l’étalement sur quatre ans de l'imposition du montant des primes versées par l'Etat aux sportifs médaillés aux Jeux olympiques et paralympiques et à leur guide.
 
@@ -1220,12 +1136,10 @@ La Société de livraison des ouvrages olympiques (SOLIDEO), établissement publ
 [^7]: 7 Une action 3, intitulée « Haute performance des Jeux olympiques et paralympiques », créée à l’origine, a été supprimée dans le projet de loi de finances pour 2021 car aucun crédit n’a jamais été inscrit au titre de cette action puisqu’elle relève aujourd’hui des compétences de l’Agence nationale du sport (ANS), elle-même principalement financée par une subvention du programme 219 « Sports » et par une ressource affectée. 8 La SOLIDEO est placée sous la tutelle de trois administrations relevant de ministères différents : la direction de l’habitat, de l’urbanisme et des paysages (DHUP – Ministère de la Transition écologique, de la Biodiversité, de la Forêt, de la Mer et de la Pêche), la direction des sports (Ministère, des Sports, de la Jeunesse et de la Vie Associative) et la direction du budget (Ministère chargé des Comptes publics). Elle entretient également des
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 relations de travail très étroites avec la Délégation interministérielle aux jeux Olympiques et Paralympiques (DIJOP), qui coordonne les tutelles.
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 ### Action 2
 
@@ -1236,7 +1150,6 @@ Le Comité d’Organisation des Jeux Olympiques et Paralympiques (COJO), a eu po
 L’Etat a également accru sa participation, tout d’abord de 44,5 M€ dans cette même temporalité, puis de 29,9 M€ prélevés sur les réserves de la SOLIDEO en juin 2024, portant à 154,4 M€ sa contribution au COJO dans le cadre des crédits du programme 350. Un montant complémentaire de 3,4 M€ issus de la « réserve pour aléas JOP » du programme budgétaire 219 a été attribué au même moment au comité d’organisation, pour un total s’établissant donc à 157,8 M€ au cours de l’ensemble des trois années 2022, 2023 et 2024.
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 Au total, les contributions publiques aux ressources du COJO se sont établies à 204,1 M€ pour un total de ses recettes, évaluées lors de son dernier conseil d’administration du 17 juin 2025, à 4494,2 M€. Elles représentaient ainsi 4,5 % de ce total. Ces efforts ont permis de relever à 35 % le niveau de subventions publiques pour l’organisation des Jeux Paralympiques. Toutefois, à l’issue des Jeux Olympiques et Paralympiques, le COJO a pu affiner ses prévisions de dépenses et réaliser des économies sur un certain nombre d’opérations pour lesquelles le comité avait constitué des provisions pour des risques qui ne se sont finalement pas concrétisés. La révision des dépenses ainsi que de certaines recettes, en définitive supérieures aux prévisions initiales (billetterie des jeux Paralympiques et revenus de placement, notamment), ont ainsi permis au comité d’organisation de dégager un excédent, évalué au conseil d’administration du 12 décembre 2024 à 26,8 M€, puis à celui du 17 juin 2025, à 75,7 M€. Le montant final de l’excédent sera annoncé à l’automne 2025 par la société chargée de sa liquidation. Conformément aux stipulations du contrat de ville hôte et aux statuts de Paris 2024, le boni de liquidation sera réparti comme suit :
 
@@ -1247,7 +1160,6 @@ Au total, les contributions publiques aux ressources du COJO se sont établies �
 - 20 % attribués au CIO. La gestion des 60 % du boni de liquidation sera assurée par le CNOSF dans le cadre du Fonds de dotation (FDD) créé dès 2019 pour financer les actions d’héritage de Paris 2024, sous le contrôle d’une gouvernance partagée entre le mouvement sportif (CNOSF, CPSF) et cinq acteurs publics : Etat, Ville de Paris, Région Ile-de-France, Département de la Seine-Saint-Denis et Métropole du Grand Paris. Le Fonds aura vocation à se pérenniser et à financer au fil du temps des projets liés à la célébration des Jeux de Paris 2024 (réinstallation de la vasque olympique dans le jardin des Tuileries au cours des étés 2025 à 2028, fête du sport le 14 septembre, …), au développement de la pratique sportive pour tous ou encore à l’accompagnement des athlètes de haut niveau.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 ### Action 4
 
@@ -1266,7 +1178,6 @@ Le gouvernement a en effet décidé de conduire et de financer un ensemble de 14
 -La mesure de la performance des équipes de France aux JOP et l’analyse de la réussite de la stratégie de très haute performance de l'ANS ; - La mesure de l’augmentation de la pratique sportive régulière de la population adulte en France, grâce à l’exploitation d’une série d’enquêtes quantitatives ;
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 -La mesure de l’effet net des JOP sur le PIB du pays et celui de la région Ile-de-
 
@@ -1277,12 +1188,10 @@ France en 2024-2030 ; - La quantification et la description des différents publ
 Les jeux Olympiques et Paralympiques d’hiver (JOPH) de 2030 ont été attribués à la France lors de la 142e session du Comité international olympique (CIO) qui s’est tenue à Paris le 24 juillet 2024, sur la base du dossier de candidature « Alpes françaises 2030 » présenté par deux Régions, Auvergne-Rhône-Alpes et Provence-Alpes-Côte d’Azur, aux côtés du Comité National Olympique et Sportif Français (CNOSF), du Comité Paralympique et Sportif Français (CPSF) et avec le soutien de l’Etat.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 Le Contrat Hôte Olympique (CHO) formalisant cette désignation et détaillant les droits et obligations des organisateurs, a été signé par le Président du CNOSF, par les deux Régions hôtes, puis par le Président du CIO le 9 avril 2025, après le vote par la France de la loi n°2025-127 du 14 février 2025, de finances pour 2025, qui prévoit dans son article 151 une garantie apportée par l’Etat de de la contribution financière versée par le CIO au Comité d’organisation des jeux Olympiques et Paralympiques des Alpes françaises 2030 (COJOP 2030) au titre des revenus découlant des accords de diffusion de l'édition 2030 des jeux olympiques et paralympiques d'hiver, en cas notamment d’annulation totale ou partielle des Jeux. Le programme budgétaire 385 relève du Ministère des Sports, de la Jeunesse et de la Vie Associative (MJSVA). Créé par la loi n°2025-127 du 14 février 2025, de finances pour 2025, il est placé sous la responsabilité de la directrice des sports. Il rassemble les crédits de l’Etat destinés au soutien à l’organisation des Jeux Olympiques et Paralympiques d’hiver des Alpes françaises de 2030. Tout au long de cette période, d’autres dépenses de l’Etat, notamment en matière de sécurité et de transport, contribueront au financement de cet événement, de même que des dépenses des collectivités territoriales, au premier rang desquelles les deux Régions hôtes. Comme pour les Jeux de 2024, le programme budgétaire dédié est essentiellement consacré aux subventions attribuées au COJOP 2030 et à la Société de livraison des ouvrages olympiques Alpes 2030 (SOLIDEO Alpes 2030). Les deux Régions hôtes accorderont à ces deux entités olympiques un niveau de subvention égal, au total, à celui de l’Etat, mais selon une répartition différente entre COJOP et SOLIDEO Alpes 2030. Par ailleurs, les collectivités locales infra-régionales seront amenées à contribuer au financement des ouvrages et aménagements pérennes placés sous la responsabilité de la SOLIDEO Alpes 2030 pour les sites qui les concernent, ces ouvrages constituant pour partie l’héritage matériel des Jeux. De même que pour les Jeux de 2024, la mobilisation de l’Etat en appui à l’organisation des Jeux de 2030 est assurée par la délégation interministérielle aux jeux Olympiques et Paralympiques (DIJOP), créée par le décret n°2024-932 du 14 octobre 2024, dans le prolongement des missions de celle qui l’avait été par le décret n°2017-1336 du 13 septembre 2017 pour les Jeux de Paris. La DIJOP anime et coordonne les activités des administrations et des établissements publics nationaux concourant à l’organisation de l’événement.
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 Elle veille à la réalisation du programme d’équipements publics au financement duquel l’Etat, les établissements publics nationaux et les entreprises publiques participent. A ce titre, elle s’assure en particulier de l’avancement des projets menés par la SOLIDEO Alpes 2030 et de la maîtrise des dépenses. La délégation interministérielle assure également les relations de l’Etat avec le Comité d’organisation des jeux Olympiques et Paralympiques 2030. Elle suscite et encourage les actions d’information relatives aux jeux Olympiques et Paralympiques. Elle coordonne les actions nécessaires à l’optimisation des impacts économiques, sociaux, environnementaux et culturels de la tenue de cette manifestation et œuvre à leur valorisation. Des référents ont été désignés dans les différents ministères concernés par l’organisation des Jeux d’hiver de 2030, notamment au sein du ministère de l’Intérieur, des ministères chargés de l’Economie et des Finances, de la Transition écologique, du Handicap, du Travail, de l’Enseignement supérieur et des Sports.
 
@@ -1299,7 +1208,6 @@ Régions hôtes à l’origine du projet :
 - Cluster de Savoie (Région Auvergne-Rhône-Alpes) : il comprendra les sites de ski alpin, de saut à ski et de combiné nordique, ainsi que ceux de luge, de skeleton et de bobsleigh ; le VOP sera situé à Bozel,
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 - Cluster des Hautes-Alpes (Région Provence-Alpes-Côte d’Azur) : il accueillera les épreuves de ski acrobatique et de snowboard à Serre-Chevalier et à Montgenèvre ; les athlètes devraient être hébergés à Briançon,
 
@@ -1320,7 +1228,6 @@ Le 18 février 2025 s’est tenue à Lyon l’Assemblée Générale constitutive
 Au titre du mouvement sportif, siègent également au conseil d’administration (CA) du COJOP des athlètes issus des disciplines olympiques et paralympiques d’hiver désignés respectivement par le CNOSF et par le CPSF, des représentants de la commission des athlètes de haut niveau du CNOSF et du CPSF, les membres français du CIO, y compris honoraires, ainsi que les présidents des fédérations françaises de ski, des sports de glace, de hockey sur glace et handisport ou leur représentant.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 Au titre des collectivités territoriales, outre les deux Régions hôtes, sont également membres du CA les présidents des quatre Départements hôtes ainsi que les maires des communes où sont implantés des sites officiels des Jeux. L’Etat est quant à lui représenté au CA par quatre autres ministères : celui de l’Intérieur et ceux en charge des personnes en situation de handicap, des comptes publics, du tourisme et des territoires. Le délégué interministériel aux jeux Olympiques et Paralympiques assiste également aux CA, sans voix délibérative. Les conseils d’administration du COJOP sont précédés de bureaux exécutifs (BE), instances où siègent les membres de droit, ainsi que, M. Michel BARNIER, chargé par le Premier ministre d’une mission visant à accompagner le COJOP dans sa mise en place. Ce même 18 février 2025, M. Edgar GROSPIRON, champion olympique du ski de Bosses aux JO d’Albertville en 1992, a été officiellement désigné président du COJOP Alpes 2030. Le COJOP a pour mission de planifier, organiser, livrer et financer les JOPH de 2030 ainsi que les événements associés, en particulier le relais de la flamme. Il contribuera à maximiser l’impact positif, l’éco-responsabilité et l’héritage des JOP. Le COJOP a déjà tenu trois conseils d’administration les 17 avril, 6 juin et 21 juillet 2025. Ces réunions statutaires ont été notamment marquées par :
 
@@ -1333,7 +1240,6 @@ o des Jeux à sensations pour faire vivre pleinement ce que les sports d’hiver
 époque marquée par les évolutions climatiques, les mutations économiques, la transformation des usages et les attentes nouvelles des jeunes générations.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 D’ici la fin du premier trimestre 2026, le COJOP devrait en outre finaliser la carte des sites olympiques de compétition ainsi que les propositions de sports additionnels qui seront soumises à l’approbation du CIO. La fin des Jeux d’hiver de Milan-Cortina marquera l’entrée dans l’olympiade d’hiver des jeux des Alpes françaises de 2030. Le COJOP mettra alors en œuvre son programme d’activités conformément à la planification qu’il aura arrêtée en fin d’année, mais dont il est toutefois possible de dégager dès à présent quelques grandes lignes. Pour le COJOP, les années qui viennent seront notamment consacrées à la signature de conventions pour la location et l’aménagement des sites, principalement avec les collectivités locales et les gestionnaires des domaines de ski, de même qu’à la construction des équipements temporaires nécessaires à la tenue des Jeux à partir de 2028/2029. Il organisera, avec le concours de ses partenaires publics, le programme des événements s’inscrivant dans le cadre de l’olympiade culturelle et mettra en place une démarche d’héritage et de mobilisation des territoires. Le COJOP engagera de plus les démarches en vue d’identifier les partenaires marketing nationaux qui accompagneront les Jeux en complément des partenaires internationaux du CIO et dont la contribution financière est nécessaire à l’équilibre budgétaire de l’association. Au cours des deux dernières années avant les Jeux, le COJOP établira sa politique tarifaire en matière de billetterie, puis lancera les ventes de billets. Il présentera les affiches officielles des Jeux, puis les médailles. Des événements test seront réalisés sur les sites de compétition. Enfin, à partir de la fin de l’automne 2029, il organisera le relais de la flamme.
 
@@ -1342,7 +1248,6 @@ D’ici la fin du premier trimestre 2026, le COJOP devrait en outre finaliser la
 Au printemps 2025, une mission composée de représentants des corps de l’inspection générale relevant des ministères chargés de l’économie, des sports et de l’écologie avait mis en évidence la nécessité d’ajuster le budget pluriannuel présenté dans le dossier de candidature des Alpes françaises 2030. Sur la base de ces préconisations, il revient au COJOP de proposer un budget sincère, en équilibre et situé autour 2 Mds €, lors de son conseil d’administration d’octobre. Concernant les dépenses, un effort d’économies est attendu. En outre, dans le cadre de la mise en œuvre de la matrice des responsabilités définie par le COJOP, certains services aux Jeux (transports de spectateurs, gestion de l’espace public : installation de barrières, damage des pistes, …) devraient être pris en charge par les collectivités sur les sites qui les concernent.
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 Par ailleurs, un accroissement des recettes sera recherché. L’Etat s’est engagé à financer le COJOP Alpes 2030 à hauteur de 362 M€ entre 2025 et 2030. Les contributions publiques atteindraient ainsi de l’ordre de 26 % des ressources du COJOP. Le besoin d’une participation des moyens publics à l’équilibre budgétaire des Jeux d’hiver est traditionnel et s’explique par une capacité plus faible de cet événement à générer des recettes privées, par comparaison aux Jeux d’été, dont la dimension est plus universelle (or, la contribution du CIO dépend du produit des ventes de diffusion audiovisuelle), l’attractivité pour des partenaires privés est plus forte et les recettes de billetteries sont beaucoup plus élevées (prévision de vente autour de 1,5 millions de billets pour les JOP 2030, contre 12,1 millions de billets vendus pour ceux de 2024). En 2025, le niveau de contribution de l’Etat et des deux Régions hôtes au budget du COJOP 2030 a été, pour chacun, le suivant :
 
@@ -1351,7 +1256,6 @@ Par ailleurs, un accroissement des recettes sera recherché. L’Etat s’est en
 - 500.000 € supplémentaires au titre d’une amorce pour le fonctionnement du COJOP. Au total, le niveau de subvention des collectivités publiques en faveur du COJOP Alpes 2030 s’est donc établi à 1,8 M€ en 2025. Pour 2026, s’agissant de l’Etat, le PLF prévoit une subvention de 41,6 M€ au COJOP Alpes 2030, dont les ressources privées seront encore limitées et incertaines : absence de recettes de billetterie à ce stade, premiers partenariats privés nationaux à initier, calendrier de versement de la subvention du CIO et de ses partenaires internationaux à préciser. L’effort de l’Etat sera encore en croissance en 2027 et surtout en 2028, afin de contribuer à couvrir les dépenses du COJOP 2030, qui atteindront alors un niveau élevé. Le rythme de versement de la contribution de l’État a été discuté avec le COJOP et défini de manière à limiter autant que possible les frais financiers du comité résultant du décalage entre l’évolution des dépenses et celle des recettes (subvention du CIO, concours publics, partenariats marketing, recettes de billetterie). La stabilisation des contributions publiques au cours des années 2027 à 2030 sera précisée à la suite de la présentation du budget du Comité d’organisation lors de son conseil d’administration (CA) d’octobre et en bonne coordination avec le calendrier de versement des subventions des Régions hôtes et de la contribution du CIO
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 ### 3. Les contributions publiques aux infrastructures pérennes nécessaires aux Jeux de 2030
 
@@ -1368,7 +1272,6 @@ Cet établissement public industriel et commercial placé sous la tutelle de l�
 - 9 autres membres, représentant le mouvement olympique et paralympique, le personnel de l’établissement ainsi que des personnalités qualifiées. La SOLIDEO Alpes 2030 a pour mission de veiller à la livraison des ouvrages pérennes et à la réalisation de l’ensemble des opérations d’aménagement nécessaires à l’organisation des JOPH de 2030 et de veiller à la destination de ces ouvrages et de ces opérations à l’issue des Jeux. A cet effet, l’établissement assurera lui-même la maîtrise d’ouvrage de certains équipements et d’opérations d’aménagement et supervise les maîtres d’ouvrage des autres chantiers olympiques dans le cadre de conventions d’objectifs passés avec eux.
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 La SOLIDEO est coprésidée par le Président de la Région Auvergne-Rhône-Alpes et celui de la Région Provence-Alpes-Côte d’Azur. Son directeur général, M. Damien ROBERT, a été nommé par décret du Président de la République le 26 février 2025. L’établissement a déjà tenu deux conseils d’administration, les 14 avril et 9 juillet. Au cours de ces réunions statutaires ont été approuvées les compositions du comité d’audit et du comité d’éthique de la SOLIDEO Alpes 2030. Les premières décisions opérationnelles qui ont été prises concernent les opérations suivantes :
 
@@ -1385,7 +1288,6 @@ La maquette budgétaire de la SOLIDEO Alpes 2030 sera présentée lors de son CA
 -L’évaluation de son budget d’investissement, encore en cours de finalisation, lui-même impacté par la stabilisation de la carte des sites par le COJOP, qui déterminera le partage entre les dépenses d’infrastructures qui relèvent de l’établissement (équipements pérennes) et celles qui seront prises en charge par le comité d’organisation (infrastructures temporaires) ;
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 -L’équilibre qui sera trouvé entre l’Etat et les Régions hôtes dans le partage des dépenses, le pacte des financeurs signé lors du Comité interministériel aux jeux Olympiques et Paralympiques (CIJOP) du 27 juin 2025 ayant acté un principe de parité entre les concours apportés globalement au COJOP Alpes 2030 et à la SOLIDEO Alpes 2030 par l’Etat et ceux de l’ensemble des deux Régions alloués à ces mêmes organismes ;
 
@@ -1406,7 +1308,6 @@ En 2025, l’Etat a attribué, conformément aux prévisions de la loi de financ
 Le niveau de contribution de chacune des deux Régions hôtes en 2025 aux ressources de l’établissement a été de 2,3 M€, dont 600.000 € au titre du fonctionnement et 1,7 M€ pour les investissements.
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 Au total, les contributions publiques à la SOLIDEO Alpes 2030 ont donc été cette année de 13,3 M€, dont 3,2 M€ en fonctionnement et 10,1 M€ en investissements.
 
@@ -1431,7 +1332,6 @@ Ainsi, à l’occasion du CIJOP du 27 juin 2025 ont été annoncés un certain n
 Le protocole d’accord pour le financement de la desserte du cluster olympique de Briançon aura pour enjeu d’améliorer durablement les conditions d’accès ferroviaires et routiers aux Alpes du Sud et de contribuer à l’héritage que les Jeux Olympiques et Paralympiques légueront à ce territoire montagnard. La diversité géographique des sites olympiques, répartis entre les Alpes du Nord et du Sud, impose une approche multimodale et à plusieurs échelles : les projets soutenus dans le cadre de ce protocole d’accord engendreront une amélioration significative de la desserte des Alpes du Sud par le train et une sécurisation des réseaux routiers nationaux et départementaux tout en améliorant leur résilience climatique.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 La modernisation et la fiabilisation des conditions d’accès des Alpes du Sud sont nécessaires pour faciliter et sécuriser l’accueil du flux de visiteurs engendré par les Jeux Olympiques et Paralympiques, mais aussi pour désenclaver durablement ces territoires. Il s’agit d’améliorer les réseaux existants en privilégiant les transports collectifs pour proposer une alternative à la voiture individuelle, d’assurer la desserte des sites olympiques et paralympiques et de les connecter aux communes qui offriront les hébergements et les bases arrière logistiques des Jeux Olympiques et Paralympiques. Le protocole a pour ambition de permettre la desserte fine des Alpes du Sud et des sites olympiques et paralympiques.
 
@@ -1442,7 +1342,6 @@ Les deux principaux volets d’investissement couverts par le protocole concerne
 - Amélioration des accès routiers au site olympique briançonnais et aux Alpes du Sud
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 Le protocole vise également à améliorer les accès routiers au cluster olympique et paralympique tout en renforçant la résilience du réseau existant face aux risques induits par le changement climatique et l’altitude. Les investissements prévus portent sur des axes structurants du réseau national et départemental et notamment :
 
@@ -1469,7 +1368,7 @@ Quinze mois après l’attribution par le CIO des JOPH 2030 à la candidature de
 Les budgets pluriannuels du COJOP et de la SOLIDEO Alpes 2030 restent à finaliser, mais leur adoption est prévue avant la fin de l’année 2025.
 
 <!-- tableau id=p086-t624 pages=86 -->
-Pour 2025 et 2026, la contribution de l’Etat dans le cadre du programme 385 sera la suivante :
+- **Titre** : Pour 2025 et 2026, la contribution de l’Etat dans le cadre du programme 385 sera la suivante :
 
 | Année › Programme budgétaire 385 | Exécution 2025 › AE | Exécution 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- |
@@ -1479,10 +1378,9 @@ Pour 2025 et 2026, la contribution de l’Etat dans le cadre du programme 385 se
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 <!-- tableau id=p087-t096 pages=87 -->
-S’agissant de l’effort des Régions hôtes, il peut être résumé comme suit pour 2025 :
+- **Titre** : S’agissant de l’effort des Régions hôtes, il peut être résumé comme suit pour 2025 :
 
 | Collectivités territoriales | 2025 › COJOP | 2025 › SOLIDEO |
 | --- | --- | --- |
@@ -1491,10 +1389,8 @@ S’agissant de l’effort des Régions hôtes, il peut être résumé comme sui
 | TOTAL | 1 000 000 | 4 600 000 |
 <!-- /tableau -->
 
-## 9.4 Le programme 163 – jeunesse et vie associative
-
 <!-- tableau id=p087-t225 pages=87 -->
-9.4 Le programme 163 – jeunesse et vie associative
+- **Titre** : 9.4 Le programme 163 – jeunesse et vie associative
 
 |  | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,7 +1408,6 @@ I. Jeunesse : le soutien aux associations sportives – Contribution du programm
 Le fonds pour le développement de la vie associative (FDVA) soutient les associations, d’une part, pour la formation des bénévoles et, d’autre part, les associations pour leur fonctionnement et leurs projets innovants (dans la suite de l’ancienne réserve parlementaire). Depuis sa création, de nombreuses associations sportives ont pu bénéficier des fonds alloués pour leur fonctionnement et leurs projets innovants. En effet, elles ne sont pas éligibles au soutien du FDVA pour la formation des bénévoles. En 2024, 6400 associations du secteur sportif ont été subventionnées par le FDVA pour leur fonctionnement et leurs projets innovants, soit près de 1300 associations de plus qu’en 2023, ce qui représente 30,2 % des associations soutenues dans le cadre du FDVA fonctionnement – innovation. Cela a représenté 15,64 M€ en 2024.
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 ### 2. Le développement du service civique
 
@@ -1523,12 +1418,9 @@ Le dispositif CLE, destiné aux élèves des classes de Seconde et de 1ère ann�
 Il s’adresse, après la classe de 3e, aux jeunes filles et garçons âgés de 15 à 17 ans. Le séjour est l’occasion pour les jeunes de pratiquer du sport, de tester des activités physiques, sportives et de cohésion ; de découvrir les valeurs du sport, de l’Olympisme et du Paralympisme ; de comprendre le fonctionnement des institutions, fédérations et associations ; de découvrir différentes formes d’engagement. Cela se traduit, durant le séjour, par l’encadrement d’activités physiques et sportives pour encourager la pratique du sport quotidienne ; la présentation et la valorisation du mouvement sportif et des valeurs du sport et de l’Olympisme et du Paralympisme ; l’animation d’événements sportifs autour du handicap, de l’Olympisme et du Paralympisme, du parasport, du sport-santé, de la lutte contre le dopage ; des interventions pour présenter le statut associatif, les missions d’une association, le statut de bénévoles, etc. A cet effet, une convention avec le CNOSF, le CPSF et Paris 2024 a été signée en 2023. Le séjour est aussi l’occasion pour les jeunes d’être sensibilisés aux bienfaits du sport-santé et de pratiquer des activités physiques, sportives, fédératrices et inclusives. A ce titre, il est important de souligner que le les clubs sportifs accueillent plus de 34% des missions d’intérêt générale (MIG). Les activités physiques et sportives constituent une thématique transversale du séjour de cohésion. Une heure au moins par jour doit y être consacrée, permettant de réaliser des activités fédératrices entre les jeunes volontaires, comme de faire la promotion du sport santé et d’entretenir la condition physique des bénéficiaires du dispositif. Cette thématique prend notamment la forme de sports collectifs et d’activités d’autodéfense où mixité et inclusion sont de mise. Elle est également l’occasion de découvrir de nouveaux sports olympiques, de pratiquer de l’handisport, de rencontrer des athlètes et de poursuivre avec des projets engagés comme la mission d’ambassadeurs de messages de sport-santé, l’animation d’ateliers sportifs à destination de publics éloignés du sport ou l’engagement dans le milieu du sport, etc.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
-
-# Chapitre 10 : Récapitulatif des crédits
 
 <!-- tableau id=p090-t090 pages=90-91 -->
-Chapitre 10 : Récapitulatif des crédits
+- **Titre** : Chapitre 10 : Récapitulatif des crédits
 
 | En M€ | + | Exécution 2024 › AE | Exécution 2024 › AE | Exécution 2024 › CP | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › AE | LFI 2025 › CP | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › AE | PLF 2026 › CP | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1607,10 +1499,8 @@ Chapitre 10 : Récapitulatif des crédits
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 <!-- tableau id=p092-t071 pages=92 -->
 |  |  |  |  |  |  |  |
@@ -1652,7 +1542,6 @@ Chapitre 10 : Récapitulatif des crédits
 Vert : non disponible
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 # Deuxième partie : Le soutien apporté par le Programme d’investissements d’avenir - Appel à projets Sport de très haute performance
 
@@ -1679,7 +1568,6 @@ Porté par l’Institut National du Sport, de l'Expertise et de la Performance (
 L’objectif est de comprendre les enjeux spécifiques de la très haute performance paralympique et de proposer des outils au service de l’encadrement des athlètes afin d’optimiser leur performance jusqu’au JO 2024.Des outils de visualisations ont été développés, des évaluations cliniques et biomécaniques du couple athlètes fauteuils, à l’aide d’outils embarqués, ont permis d’apporter des solutions d’optimisations. Les travaux menés ont également abouti à la rédaction d’un guide et de l’établissement de propositions de modifications du cadre réglementaire et législatif du « parasport ». Les évaluations réalisées ont également permis de définir les profils les plus adéquats pour l’accompagnement des athlètes.
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 ### Neptune
 
@@ -1700,7 +1588,6 @@ Projet porté par l’Ecole Supérieure de Physique et Chimie Industrielle
 Le projet de la fédération française de voile travail sur l’analyse systématique et catégorisation de  la sensation et perception des athlètes en liaison avec des mesures objectives effectuées en navigations ; le développement de capteurs spécifiques et d’instrumentation adaptés au embarcation à foil des séries olympiques ; la compréhension fine du fonctionnement des foils et leur interaction avec la surface de la mer en vue de l’optimisation de la surface ; la caractérisation et l’optimisation de la trainée aérodynamique de l’ensemble des embarcations avec athlètes en vue de l’optimisation de la propulsion aérodynamique. Le projet a permis d’établir une grille d’analyse et de catégorisation des sensations ; la simulation numérique des interactions foil/surface libre permettent l’analyse de l’impact des états de surface sur la ventilation de laboratoire, et enfin la caractérisation de la trainée de flotteurs de Kite et IQFoil permettent une optimisation de la trainée des athlètes en kitefoil. Ainsi, le projet « du carbone à l’or olympique » apporte une aide directe aux athlètes olympiques en développant des connaissances mais également des bancs de mesures, de l’instrumentations embarquées et des outils d’analyses. Il devient primordial de pérenniser ces acquis.
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 ### FULGUR
 
@@ -1721,7 +1608,6 @@ Porté par l’Université de Rennes 2
 Le tennis est un sport avec un haut potentiel de médailles aux Jeux Olympiques et Paralympiques (JOP) avec 9 épreuves au programme (simples hommes et dames, doubles hommes, dames et mixte, cette dernière épreuve ne concernant que les valides). La France est dans le top 3 des pays ayant remporté le plus de médailles en tennis aux Jeux depuis 1988. Le projet BEST - TENNIS a pour objectif d’optimiser la performance du service et du retour de service des joueuses et joueurs de la Fédération Française de Tennis (valides et en fauteuil) sous forme d’une approche systémique, capitalisant des données biomécaniques, cliniques et cognitives qui seront mises à la disposition des entraîneurs et des athlètes à travers des outils dédiés.
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 Le projet a été interrompu en juillet 2022 à l’issue de l’évaluation intermédiaire menée par le jury.
 
@@ -1744,7 +1630,6 @@ Porté par l’Université Rennes 2
 La réalité virtuelle offre une gamme de stimuli qui dépasse les limites de la réalité, comme par exemple affronter un adversaire aux capacités extraordinaires ou vivre une action (avec des perceptions visuelle, auditive et haptique dans un contexte immersif) non encore maîtrisée. Le projet REVEA soutenu par les fédérations d’Athlétisme, Boxe et Gymnastique, veut répondre aux besoins des sportifs et entraineurs en exploitant les propriétés uniques de la réalité virtuelle pour améliorer les performances motrices des athlètes grâce à l’optimisation des processus perceptivo-moteurs et cognitivo-moteurs sous-jacents, tout en permettant de réduire potentiellement les risques de blessures liés aux surcharges d’entraînement.
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 ### TrainYourBrain
 
@@ -1761,7 +1646,6 @@ L’objectif de ce projet est de souligner que pour repousser les limites de la 
 Face à un objectif de médaille clairement affiché, la bonne coopération interministérielle entre Recherche et Sport a été un enjeu important, ainsi que l’engagement des partenaires sportifs (fédérations, équipes, entraineurs et athlètes) auprès des chercheurs. Une journée de rencontres le 25 janvier 2023 a permis de rapprocher les projets de recherche et d’associer des fédérations sportives intéressées. Globalement, l’évaluation à mi-parcours en 2023 a montré des résultats très encourageants malgré les impacts de la Covid ; les projets ont dans l’ensemble amené les preuves d’une réelle valeur ajoutée pour les athlètes à haut potentiel et leurs écosystèmes. Les résultats encourageants des projets et leurs évaluations de mi-parcours ont mis en exergue un besoin de refinancement, et conduit à une première estimation de besoin de financement complémentaire pour cette année olympique. Suite à l’expertise des dossiers menée par le Président et la Vice-Présidente du jury, le CEERI de juillet 2023 a validé la prolongation des 11 projets jusqu’au 31 décembre 2024 (TEAM-SPORTS, D-Day, Train Your Brain, Paraperf, Hypoxperf, Fulgur, PerfAnalytics,
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 Du carbone à l’or olympique, THPCA, Neptune, REVEA) pour un montant total de 2
 
@@ -1782,19 +1666,17 @@ Le fil conducteur du stand du MESR était la recherche au bénéfice de la perfo
 Le Club France était co-organisé avec le SGPI et l’ANR. Il existe une forte interaction avec le ministère des sports et des JOP. Outre les projets issus du PPR, de nombreuses animations ont été menées par le CNRS, l’INRIA, l’INSERM, l’INSEP et des établissements d’enseignement supérieur. Ces séquences ont permis au public de vivre une véritable expérience immersive. A l’appui de supports vidéos et de récits, des spécialistes de la médiation scientifique ont expliqué au grand public l’impact des travaux de la recherche sur la santé, l’alimentation, le mieux-vieillir et finalement la vie quotidienne des citoyens en lien avec les activités physiques et sportives.
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 En plus de la recherche, les métiers autour du sport ont été présentés. Les filières de formation ont été déclinées afin de faire du stand un lieu d’orientation pour les plus jeunes et leur famille. Des spécialistes étaient présents sur le stand pour expliquer l’accès à la pratique sportive régulière des étudiants, l’aménagement d’études des sportifs de haut niveau ou encore par les métiers et les formations dans le sport et l’animation.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 # Troisième partie : Les dépenses des collectivités locales
 
 L’ensemble des données concaténées ci-dessous sont issues du « Poids économique du sport » national de la jeunesse et de l’éduction populaire (INJEP), sur la base de données fournies par la dir finances publiques (DGFiP).
 
 <!-- tableau id=p100-t193 pages=100 -->
-Dépenses en faveur du sport des administrations publiques locales (S1313) à prix courants
+- **Titre** : Dépenses en faveur du sport des administrations publiques locales (S1313) à prix courants
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1807,12 +1689,12 @@ Dépenses en faveur du sport des administrations publiques locales (S1313) à pr
 | Autres dépenses (1)(*) | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |
 | Total des dépenses (*) | 6,8 | 7,4 | 6,8 | 7,0 | 8,2 | 9,0 |
 | En milliards d'euros |  |  |  |  |  |  |
+
+- **Source** : Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 <!-- /tableau -->
 
-Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
-
 <!-- tableau id=p100-t464 pages=100 -->
-Dépenses en faveur du sport des communes à prix courants
+- **Titre** : Dépenses en faveur du sport des communes à prix courants
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1825,12 +1707,12 @@ Dépenses en faveur du sport des communes à prix courants
 | Autres dépenses (1)(*) | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 |
 | Total des dépenses (*) | 6,4 | 7,1 | 6,4 | 6,6 | 7,5 | 8,1 |
 | En milliards d'euros |  |  |  |  |  |  |
+
+- **Source** : Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 <!-- /tableau -->
 
-Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
-
 <!-- tableau id=p100-t727 pages=100-101 -->
-Évolutions des dépenses en faveur du sport des communes
+- **Titre** : Évolutions des dépenses en faveur du sport des communes
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,7 +1728,6 @@ Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 
@@ -1862,9 +1743,9 @@ Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des
 | Autres dépenses (1)(*) | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Total des dépenses (*) | 0,3 | 0,4 | 0,4 | 0,4 | 0,7 | 0,8 |
 | En milliards d'euros |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
+- **Source** : Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
+<!-- /tableau -->
 
 <!-- tableau id=p101-t544 pages=101 -->
 | Évolutions des dépenses en faveur du sport des régions › Rémunération des salariés (D1) › Consommations intermédiaires (P2) › Transferts courants (D7) (*) | Évolutions des dépenses en faveur du sport des régions › 2018 ns | et départements › 2019 ns | et départements › 2020 ns | et départements › 2021 ns | 2022 ns | 2023 ns |
@@ -1875,17 +1756,16 @@ Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des
 | Autres dépenses (1)(*) | ns | ns | ns | ns | ns | ns |
 | Total des dépenses (*) | -1,4 | 13,6 | 6,2 | 0,3 | 65,2 | 24,2 |
 | Évolution annuelle en % |  |  |  |  |  |  |
+
+- **Source** : Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital).
 <!-- /tableau -->
 
-Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital).
-
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 
 <!-- tableau id=p102-t155 pages=102 -->
-Évolutions des dépenses en faveur du sport des administrations publiques locales (S1313)
+- **Titre** : Évolutions des dépenses en faveur du sport des administrations publiques locales (S1313)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2022 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1897,12 +1777,11 @@ Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des
 | Autres dépenses (1)(*) | ns | ns | ns | ns | ns | ns |
 | Total des dépenses (*) | 2,6 | 9,9 | -8,2 | 2,5 | 16,7 | 9,7 |
 | Évolution annuelle en % |  |  |  |  |  |  |
+
+- **Source** : Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
 <!-- /tableau -->
 
-Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des données fournies par la DGFiP. (*) Hors flux internes du sous-secteur des administrations publiques locales (intérêts, transferts courants et en capital). (1) Autres dépenses : Impôts sur la production (D29) et le revenu (D51), Subventions (D3), Intérêts (D4), Prestations sociales (D62+D632)
-
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 # Quatrième partie : Le sport dans le milieu associatif et l’économie sociale et solidaire
 
@@ -1917,7 +1796,6 @@ Source: Poids économique du sport – Édition 2025, INJEP-MEDES, à partir des
 Source : MSA-URSAFF-ACOSS
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 - La moitié des associations sportives sont fédérées : 162 187 associations sportives appartiennent à un réseau affilié au CNOSF. Source : CRDLA Sport, Le sport en quelques chiffres, mars 2023
 
@@ -1936,7 +1814,6 @@ Ces 104 000 salariés associatifs représentent 55% des 189 000 salariés dans l
 - En comparaison à l’ensemble des associations employeuses, le secteur du sport se caractérise par :
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 o Une plus faible part de CDI (70% contre 77%) et davantage de CDD (30%
 
@@ -1957,7 +1834,6 @@ Source : INSEE-Enquête Emploi en continu 2023.
 - La pluriactivité est très fréquente dans le secteur du sport : nombreux sont les salariés qui ont plusieurs employeurs et qui, pour certains, peuvent aussi travailler sous statut de travailleur indépendant.
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 ### 2/ Zoom sur la feuille de route « Développement de l’emploi et de l’insertion par et dans le sport »
 
@@ -1972,14 +1848,12 @@ En cohérence avec la feuille de route et en suite du Grenelle, cités supra, au
 - SESAME (Sésame vers l’Emploi dans le Sport et l’Animation pour les Métiers de l’Encadrement. ✓ Ce dispositif a pour objectif d’accompagner vers un emploi d’éducateur sportif ou d’animateur socioculturel, des jeunes de 16 à 25 ans (jusqu’à 30 ans pour les personnes en situation de handicap ou résidant en outre-mer) rencontrant des difficultés d’insertion sociale et/ou professionnelle, résidant prioritairement au sein d’un quartier prioritaire de la politique de la ville (QPV) ou d’une zone de revitalisation rurale (ZRR). Le parcours proposé permet au bénéficiaire de suivre une formation qualifiante/professionnalisante et en alternance, débouchant sur une qualification permettant d’accéder à un emploi. Le déploiement de ce dispositif depuis 2015 a permis à plus de 20 000 jeunes d’être accompagnés. ✓ Le dispositif SESAME a été créé suite au Comité interministériel à l’égalité et à la citoyenneté (CIEC) du 6 mars 2015 et intégré dans les mesures du plan « Citoyens du sport » visant notamment à accompagner la professionnalisation des clubs sportifs. Initialement inscrit comme un dispositif triennal (2015-2017) avec l’objectif d’accompagner 2 500 jeunes vers une qualification et un emploi dans les métiers du sport ou de l’animation, cette politique publique pilotée par le ministère chargé des sports a été reconduite depuis au regard des résultats positifs observés. ✓ En réaction aux effets de la crise sanitaire COVID-19, le dispositif SESAME a été intégré dans le Plan #1jeune1solution (programme « France Relance »). Les crédits exceptionnels alloués (12 millions d’euros supplémentaires pour les années 2021 et 2022, pour une cible de 3 000 nouveaux jeunes bénéficiaires par an) ont été un vrai levier de déploiement et de montée en charge. ✓ En 2023 et 2024, SESAME a bénéficié de crédits liés à l’amendement parlementaire relatif aux « politiques sociales du sport » qui permettent partiellement de palier la fin des aides liées au plan France Relance. La cible de 3000 jeunes a ainsi pu être maintenue. ✓ Pour l’année 2025, une cible de 1 579 jeunes bénéficiaires a été retenue, eu
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 égard notamment à la baisse de crédits de l’ordre de 45 % par rapport à l’année précédente (5,6 M€ en 2024 et 3,1 M€ en 2025).
 
 - Du Stade vers l’emploi Les opérations « Du Stade vers l’emploi » sont des actions de Job Dating initialement créées par la Fédération française d’athlétisme et co-pilotées depuis 2023 par les Ministères en charge du travail (France Travail et DGEFP) et des sports (Direction des sports et ANS). Elles permettent de favoriser le retour à l’emploi de bénéficiaires pour lesquels les démarches habituelles de recrutement représentent un frein à l’accès à l’emploi, en mobilisant le sport comme levier de rencontre. Sur 366 opérations programmées sur 2023, 238 d’entre elles (65%) sont organisées dans un QPV, accueillant chacune en moyenne une centaine de demandeurs d’emplois et faisant l’objet d’un taux de retour à l’emploi évalué à 60% à 6 mois par France Travail qui assure l’organisation de ces opérations. Une montée en charge en 2024 est attendue pour atteindre 500 opérations en lien avec 12 fédérations sportives.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 - Les clubs sportifs engagés Cette initiative a été initiée en 2022 par le Haut-commissariat à l’emploi et à l’engagement des entreprises et valorisé dans le rapport Pôle emploi (France Travail) pour professionnaliser les clubs et les intervenants qui mettent en œuvre des actions d’insertion par le sport. Il a pour objectifs de développer et favoriser le maillage territorial entre les structures sportives et les structures de l’insertion. L’objectif de constitution d’un réseau de « 10 000 clubs de sport engagés » d’ici fin 2024 est visé.
 
@@ -1988,7 +1862,6 @@ En cohérence avec la feuille de route et en suite du Grenelle, cités supra, au
 La feuille de route « Développement de l’emploi et de l’insertion par et dans le sport » place les GEIQ au cœur des dispositifs favorisant l’accès à la qualification de publics non qualifiés. Avec un objectif de déploiement d’un à deux GEIQ sport par région (renforcement du maillage territorial avec l’optique que chaque région possède a minima une structure GEIQ sport), une aide financière du MSJOP est apportée sur la période 2023-2024 pour la création de postes de conseillers en développement ou en insertion professionnelle pour soutenir ce développement.
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 # Cinquième partie : Les dépenses de sécurité sociale
 
@@ -2011,7 +1884,6 @@ Aujourd’hui, dans ce parcours, seul le bilan d’activité physique est pris e
 [^9]: 9 Destinée aux personnes ayant besoin de pratiquer une activité physique à visée thérapeutique qui présentent des limitations nécessitant d'adapter l'activité physique et qui ont besoin d'une pratique encadrée par des professionnels de santé ou des professionnels formés.
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 La loi du 5 février 2025 visant à améliorer la prise en charge des soins et dispositifs spécifiques au traitement du cancer du sein par l’Assurance maladie permet aux personnes encore sous traitement pour un cancer de bénéficier de ce programme. Les textes permettant de traduire cette évolution devraient être pris dans le courant de l’année.
 
@@ -2026,7 +1898,6 @@ La prise en charge de chaque enfant est rémunérée par un forfait bilan et un 
 La prise en charge est prescrite par le médecin de l’enfant puis mise en œuvre au sein de centres de santé ou de maisons de santé pluriprofessionnelles. En avril 2025, 512 structures étaient référencées sur le territoire (455 MSS, 50 centres de santé, et 7 associations ex-expérimentatrices).
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 ### Les expérimentations issues de l’Article 51 de la loi de financement de la sécurité sociale pour 2018
 
@@ -2043,14 +1914,11 @@ A ce titre, l’article 46 de la loi de financement de la sécurité sociale pou
 [^10]: 10 Les bienfaits de l’activité physique adaptée ne seront évalués qu’à la marge, car chaque expérimentation a apporté au préalable la preuve, établie cliniquement, de l’intérêt de l’APA dans la prise en charge prévue.
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 Concrètement, les conditions d’entrée dans le droit commun de chacun des parcours validés seront définies par arrêté. Des travaux sont en cours pour la généralisation d’un premier parcours ayant fait ses preuves, qui concerne les patients en incapacité respiratoire sévère et très sévère et inclut de l’activité physique adaptée.
 
-## Expérimentations 51 intégrant de l’activité physique adaptée
-
 <!-- tableau id=p112-t271 pages=112 -->
-Expérimentations 51 intégrant de l’activité physique adaptée
+- **Titre** : Expérimentations 51 intégrant de l’activité physique adaptée
 
 | Expérimentations « article 51 » | Région | Population | Pathologie | Prise en charge |
 | --- | --- | --- | --- | --- |
@@ -2064,7 +1932,6 @@ Expérimentations 51 intégrant de l’activité physique adaptée
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 <!-- tableau id=p113-t071 pages=113 -->
 | WALK HOP – Télé-réadaptation cardiaque, un nouveau mode de réadaptation cardiaque hors les murs des SSR | National | Population générale | Maladies cardiovascu laires | Hôpital |

@@ -476,19 +476,17 @@ Le financement par l’État des mesures foncières décidées dans le cadre des
 <!-- p. 27 -->
 <!-- entete-page: MISSION DURABLES ECOLOGIE, DÉVELOPPEMENT ET AMENAGEMENT 27 -->
 
-##### Programmation et exécution des dépenses de titre 6 pour les PPRT
-
 <!-- tableau id=p027-t192 pages=27 -->
-Programmation et exécution des dépenses de titre 6 pour les PPRT
+- **Titre** : Programmation et exécution des dépenses de titre 6 pour les PPRT
 
 | Evolution PPRT 2010-2013 | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI (en M€) | 56 | 12 | 91,3 | 22,4 | 128,7 | 23,7 | 123,6 | 34,02 |
 | Exécution (en M€) | 41,1 | 0,01 | 35,64 | 5,8 | 1,75 | 13,73 | 10,33 | 14,43 |
 | % exécution/LFI | 73,4% | 0,08% | 39% | 25,9% | 1,4% | 57,9% | 8,4% | 42,4% |
-<!-- /tableau -->
 
-Sources : LFI, CHORUS et MEDDE
+- **Source** : LFI, CHORUS et MEDDE
+<!-- /tableau -->
 
 En 2013, les dépenses relatives aux PPRT croissent en AE (+83 %) et restent stables en CP (+5 %). Cette évolution pourrait être le premier signe de la mise en œuvre des dispositions relatives aux PPRT comportant des mesures foncières (environ 50 % des 420 PPRT), votées en LFI 2012. La mise en œuvre de mesures correctives au sein des sites industriels qui posent problème permet également d’éviter la prise de mesures foncières et de supprimer le risque contentieux, et ainsi de concrétiser le PPRT plus rapidement.
 
@@ -670,10 +668,8 @@ Les ressources totales de l’AFITF constatées en 2013 sont en retrait de près
 
 Malgré l’incidence favorable de l’augmentation du barème de la redevance domaniale (+101 M€) en 2013, les recettes non budgétaires de l’AFITF sont affectée par une moins-value sur le produit des amendes radar (- 102 M€), ainsi que par la décision de « suspension » du contrat relatif à la mise en œuvre de l’écotaxe poids lourds13. La subvention d’équilibre du programme 203, prévue à 658 M€ après mise en réserve, a été ramenée à 559,8 M€ en fin de gestion.
 
-##### Ressources de l’AFITF
-
 <!-- tableau id=p037-t361 pages=37 -->
-Ressources de l’AFITF
+- **Titre** : Ressources de l’AFITF
 
 | En M€ | 2012 | BP 2013 | 2013 |
 | --- | --- | --- | --- |
@@ -684,9 +680,9 @@ Ressources de l’AFITF
 | Subvention budgétaire (P 203) | 900 | 658 | 559,81 |
 | Autres produits | 1,53 | 0 | 0,02 |
 | Total | 1 907,08 | 2 082,31 | 1 568,24 |
-<!-- /tableau -->
 
-Source : ministère, AFITF, Cour des comptes
+- **Source** : ministère, AFITF, Cour des comptes
+<!-- /tableau -->
 
 b) Des dépenses et des engagements qui ont été insuffisamment
 
@@ -701,10 +697,8 @@ Les trois décisions modificatives en cours d’exercice 2013 ont ajusté la tra
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-##### Compte de résultat simplifié de l’AFITF 2012 – BP 2013 – 2013
-
 <!-- tableau id=p038-t258 pages=38 -->
-Compte de résultat simplifié de l’AFITF 2012 – BP 2013 – 2013
+- **Titre** : Compte de résultat simplifié de l’AFITF 2012 – BP 2013 – 2013
 
 | En M€ | 2012 | BP 2013 | 2013 |
 | --- | --- | --- | --- |
@@ -713,9 +707,9 @@ Compte de résultat simplifié de l’AFITF 2012 – BP 2013 – 2013
 | Recettes | 1 907,08 | 2 082,31 | 1 568,24 |
 | Solde | 33,56 | -151,28 | -360,72 |
 | › Prélèvement (-) / Apport (+) au fonds de roulement | \+33,56 | -151,28 | -360,72 |
-<!-- /tableau -->
 
-Source : ministère, AFITF, CBCM, Cour des comptes
+- **Source** : ministère, AFITF, CBCM, Cour des comptes
+<!-- /tableau -->
 
 Les dépenses de l’AFITF sont exécutées à hauteur de 62 % sous la forme de fonds de concours versés au budget général. L’éclatement des modalités d’exécution des crédits d’investissement alloués aux transports entre les crédits directement exécutés par l’AFITF, les crédits de l’AFITF rattachés par voie de fonds de concours et exécutés par le budget général et les crédits votés au budget général, nuit à la lisibilité de la politique de l’État de financement des infrastructures de transport, en contradiction avec les objectifs initiaux qui ont présidé à la création de l’AFITF.
 
@@ -735,7 +729,7 @@ Le volume d’engagements nouveaux pris en 2013 excède de 779 M€ le volume de
 Les restes à payer à fin 2013 s’établissent à 16,43 Md€. Depuis la création de l’AFITF en 2005, les restes à payer sont en croissance annuelle moyenne de 28 %.
 
 <!-- tableau id=p039-t232 pages=39 -->
-Restes à payer de l’AFITF
+- **Titre** : Restes à payer de l’AFITF
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 | TCAM 2005-2013 |
 | --- | --- | --- | --- | --- | --- | --- |

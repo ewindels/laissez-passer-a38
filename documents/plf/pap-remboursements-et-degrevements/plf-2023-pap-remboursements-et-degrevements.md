@@ -362,7 +362,7 @@ La réalisation de cet objectif s’appuie sur la bonne orientation des demandes
 #### 1.1 – Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d'IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours
 
 <!-- tableau id=p016-t484 pages=16 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -403,7 +403,7 @@ Dans ce contexte, la cible de l’indicateur 1.1 des exercices 2022 à 2024 deme
 #### 1.2 – Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l'objet d'un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p017-t384 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,7 +434,7 @@ Dans ce contexte, la cible de l’indicateur 1.2 des exercices 2022 à 2024 deme
 #### 1.3 – Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- tableau id=p018-t184 pages=18 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -470,10 +470,8 @@ Il est donc proposé de porter la cible de l’indicateur 1.3 du programme 200 �
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p019-t263 pages=19-20 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -536,10 +534,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 20 -->
 <!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p020-t314 pages=20-21 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -605,10 +601,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 22 -->
 <!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p022-t226 pages=22 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -626,10 +620,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 133 346 706 781 |  | 133 346 706 781 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p022-t517 pages=22 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -656,10 +648,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p023-t272 pages=23-24 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -703,20 +693,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p025-t305 pages=25 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | -4 849 352 | 0 | 126 819 078 950 | 126 819 078 950 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p025-t420 pages=25 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -728,10 +714,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux | 123 763 110 332 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p025-t649 pages=25 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -745,10 +729,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 #### ACTION (74,7 %)
 
-#### 11 – Remboursements et restitutions liés à la mécanique de l'impôt
-
 <!-- tableau id=p026-t213 pages=26 -->
-11 – Remboursements et restitutions liés à la mécanique de l'impôt
+- **Titre** : 11 – Remboursements et restitutions liés à la mécanique de l'impôt
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -791,10 +773,8 @@ Cette sous-action, créée en 2019, concerne essentiellement les remboursements 
 
 Cette sous-action, créée pour 2023, concerne les remboursements d’excédents de versements de prélèvement de solidarité. Avant 2023, ces remboursements étaient retracés dans la sous-action Remboursements d’impôt sur le revenu et de prélèvement à la source.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t242 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -872,10 +852,8 @@ La dépense de la sous-action 11-06 est estimée à 0,5 Md€ pour 2023.
 
 #### ACTION (15,1 %)
 
-#### 12 – Remboursements et dégrèvements liées à des politiques publiques
-
 <!-- tableau id=p029-t332 pages=29 -->
-12 – Remboursements et dégrèvements liées à des politiques publiques
+- **Titre** : 12 – Remboursements et dégrèvements liées à des politiques publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -885,10 +863,8 @@ La dépense de la sous-action 11-06 est estimée à 0,5 Md€ pour 2023.
 
 Cette action regroupe les dépenses relevant des politiques publiques, telles que les crédits d’impôts sur le revenu ou les crédits d’impôt sur les sociétés.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t514 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1010,10 +986,8 @@ La dépense est prévue à 0,3 Md€ en 2022 et 2,5 Md€ en 2023.
 
 #### ACTION (10,1 %)
 
-#### 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État
-
 <!-- tableau id=p032-t484 pages=32 -->
-13 – Remboursements et dégrèvements liés à la gestion des produits de l'État
+- **Titre** : 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1044,10 +1018,8 @@ Cette action retrace principalement les dégrèvements liés à la gestion des p
 
 - en sous-action 9, les dégrèvements contentieux occasionnés par la mise en œuvre du prélèvement à la source (sous-action créée en 2019).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t438 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1243,7 +1215,7 @@ La réalisation de cet objectif s’appuie sur le traitement efficace des décla
 #### 1.1 – Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- tableau id=p039-t425 pages=39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,10 +1245,8 @@ Dans ce contexte, il est donc envisagé de renoncer au suivi de l’indicateur 1
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p040-t263 pages=40 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1300,10 +1270,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 4 582 985 108 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p040-t548 pages=40 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1330,10 +1298,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 41 -->
 <!-- entete-page: PLF 2023 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 201 41 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p041-t226 pages=41 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1347,10 +1313,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 4 937 868 560 |  | 4 937 868 560 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p041-t479 pages=41 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1371,10 +1335,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p042-t258 pages=42 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1396,20 +1358,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p043-t305 pages=43 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | -306 297 | 0 | 7 159 985 108 | 7 159 985 108 | 0 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p043-t420 pages=43 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -1421,10 +1379,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux | 4 582 985 108 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p043-t649 pages=43 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -1438,10 +1394,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 #### ACTION (43,5 %)
 
-#### 01 – Contribution économique territoriale et autres impôts économiques
-
 <!-- tableau id=p044-t213 pages=44 -->
-01 – Contribution économique territoriale et autres impôts économiques
+- **Titre** : 01 – Contribution économique territoriale et autres impôts économiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1449,10 +1403,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 | Crédits de paiement | 0 | 1 992 000 000 | 1 992 000 000 | 0 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t369 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1498,10 +1450,8 @@ La CVAE est supprimée par moitié en 2023 et 2024, avec budgétisation des rece
 
 #### ACTION (40,8 %)
 
-#### 02 – Taxes foncières
-
 <!-- tableau id=p045-t629 pages=45 -->
-02 – Taxes foncières
+- **Titre** : 02 – Taxes foncières
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1512,10 +1462,8 @@ La CVAE est supprimée par moitié en 2023 et 2024, avec budgétisation des rece
 <!-- p. 46 -->
 <!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t156 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1534,10 +1482,8 @@ La dépense de l’action 02 s’est élevée à 1,9 Md€ en 2021. Elle est pr
 
 #### ACTION (5,0 %)
 
-#### 03 – Taxe d'habitation
-
 <!-- tableau id=p046-t506 pages=46 -->
-03 – Taxe d'habitation
+- **Titre** : 03 – Taxe d'habitation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1545,10 +1491,8 @@ La dépense de l’action 02 s’est élevée à 1,9 Md€ en 2021. Elle est pr
 | Crédits de paiement | 0 | 231 000 000 | 231 000 000 | 0 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t662 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1570,10 +1514,8 @@ L’article 16 de la loi de finances pour 2020 a supprimé de façon progressive
 
 #### ACTION (10,7 %)
 
-#### 04 – Admission en non valeur d'impôts locaux
-
 <!-- tableau id=p047-t352 pages=47 -->
-04 – Admission en non valeur d'impôts locaux
+- **Titre** : 04 – Admission en non valeur d'impôts locaux
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1581,10 +1523,8 @@ L’article 16 de la loi de finances pour 2020 a supprimé de façon progressive
 | Crédits de paiement | 0 | 491 985 108 | 491 985 108 | 0 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t508 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

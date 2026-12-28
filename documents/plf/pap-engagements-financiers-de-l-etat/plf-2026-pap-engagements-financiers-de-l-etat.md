@@ -168,7 +168,7 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ##### Indicateur 1.1 : Taux de couverture moyen des adjudications (P117)
 
 <!-- tableau id=p008-t333 pages=8 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -181,17 +181,15 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ##### Indicateur 2.1 : Efficience du fléchage de l'épargne réglementée vers le financement du logement social (P145)
 
 <!-- tableau id=p008-t516 pages=8 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume de prêts du Fonds d'épargne destiné au logement social et à la politique de la ville | Md€ | 168 | 180 | 180 | 201 | 207 | 213 |
 <!-- /tableau -->
 
-##### Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P145)
-
 <!-- tableau id=p008-t620 pages=8 -->
-Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P145)
+- **Titre** : Indicateur 2.2 : Prélèvement effectué par l'État sur le fonds d'épargne (P145)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -429,7 +427,7 @@ L’objectif principal de l’AFT est d’assurer, grâce aux adjudications, la 
 #### 1.1 – Adjudications non couvertes
 
 <!-- tableau id=p016-t469 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -451,7 +449,7 @@ L’AFT a toujours couvert ses adjudications. Les cibles sont donc fixées à z�
 #### 1.2 – Taux de couverture moyen des adjudications
 
 <!-- tableau id=p016-t721 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,7 +481,7 @@ Deux indicateurs mesurent l’atteinte de cet objectif. Le premier a trait au so
 #### 2.1 – Solde du compte de l'Etat à la Banque de France en fin de journée
 
 <!-- tableau id=p017-t600 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,7 +508,7 @@ Dans ce contexte, l’objectif de 85 % retenu l’an dernier pour 2025 est recon
 #### 2.2 – Rémunération des placements de trésorerie
 
 <!-- tableau id=p018-t244 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Rémunération des prêts de liquidité, des | Unité › % | 2023 › €STR + | 2024 › €STR + | 2025 (Cible PAP 2025) › €STR | 2026 (Cible) › €STR | 2027 (Cible) › €STR | 2028 (Cible) › €STR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -543,7 +541,7 @@ La qualité des annonces est mesurée en rapportant, pour les collectivités loc
 #### 3.1 – Taux d'annonce des correspondants du Trésor
 
 <!-- tableau id=p019-t229 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -572,7 +570,7 @@ Le contrôle des risques est un élément essentiel de sécurisation des opérat
 #### 4.1 – Qualité du système de contrôle
 
 <!-- tableau id=p020-t191 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -632,7 +630,7 @@ Source des données : Audit externe ; Agence France Trésor
 #### 4.2 – Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- tableau id=p021-t178 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,10 +662,8 @@ Si ces incidents opérationnels ont pu affecter la fluidité du déroulement des
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t268 pages=22 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -678,11 +674,9 @@ AUTORISATIONS D'ENGAGEMENT
 | Totaux | LFI 2025 | 54 207 000 000 | 0 |
 | + | PLF 2026 | 58 615 000 000 | 0 |
 <!-- /tableau -->
-
-##### CREDITS DE PAIEMENTS
 
 <!-- tableau id=p022-t421 pages=22 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 4 Charges de la dette de l’État | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -694,10 +688,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 58 615 000 000 | 0 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p022-t644 pages=22 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -714,10 +706,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 23 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p023-t209 pages=23 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -740,10 +730,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p024-t254 pages=24 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -829,20 +817,16 @@ Source : Insee ; AFT Source : Insee ; AFT
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p028-t245 pages=28 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 54 207 000 000 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 54 207 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p028-t360 pages=28 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -854,10 +838,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 58 615 000 000 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p028-t588 pages=28 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -871,10 +853,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (99,0 %)
 
-#### 01 – Dette
-
 <!-- tableau id=p029-t213 pages=29 -->
-01 – Dette
+- **Titre** : 01 – Dette
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -903,10 +883,8 @@ L’action « dette » retrace également les dépenses engagées au titre des f
 
 La gestion de la dette incluait également le suivi d’un portefeuille de swaps de taux, dont les résultats sont retracés dans la deuxième section du compte de commerce « Gestion de la dette et de la trésorerie de l’État ». Ce portefeuille de swaps est arrivé à échéance en octobre 2021 et les conditions de reprise de ce programme ne sont pas réunies.
 
-##### PRÉVISION BUDGÉTAIRE
-
 <!-- tableau id=p030-t577 pages=30 -->
-PRÉVISION BUDGÉTAIRE
+- **Titre** : PRÉVISION BUDGÉTAIRE
 
 | montants en millions d’euros | Exécution 2022 | Exécution 2023 | Exécution 2024 | 2025 LFI | 2025 (révision PLF 2026) | 2026 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -919,9 +897,8 @@ PRÉVISION BUDGÉTAIRE
 | Frais et commissions de gestion de la dette ** | 26 | 20 | 44 | 50 | 50 | 50 |
 | Dette non négociable | 0 | 0 | 0 | 0 | 0 | 0 |
 
-* intérêts versés moins recettes de coupons courus à l’émission
-
-** montant global, y compris ceux afférents à la trésorerie En 2026, la charge budgétaire de la dette (hors trésorerie) du programme 117 atteindrait, sous les hypothèses de financement, de taux et d’inflation présentées précédemment, 58,0 Md€, soit 7,2 Md€ de plus que la charge aujourd’hui prévue pour 2025.
+- **Note** : * intérêts versés moins recettes de coupons courus à l’émission
+- **Note** : ** montant global, y compris ceux afférents à la trésorerie En 2026, la charge budgétaire de la dette (hors trésorerie) du programme 117 atteindrait, sous les hypothèses de financement, de taux et d’inflation présentées précédemment, 58,0 Md€, soit 7,2 Md€ de plus que la charge aujourd’hui prévue pour 2025.
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -952,7 +929,7 @@ Charge budgétaire de la dette négociable évolution d’une année à l’autr
 ##### ÉVOLUTION DE L’ENCOURS DE LA DETTE NÉGOCIABLE
 
 <!-- tableau id=p031-t628 pages=31 -->
-L’encours de la dette négociable de l’État a progressé de +171,6 Md€ en valeur actualisée en 2024, après +152,2 Md€ en 2023.
+- **Titre** : L’encours de la dette négociable de l’État a progressé de +171,6 Md€ en valeur actualisée en 2024, après +152,2 Md€ en 2023.
 
 | encours en milliards d’euros | fin 2021 | fin 2022 | fin 2023 | fin 2024 |
 | --- | --- | --- | --- | --- |
@@ -963,7 +940,7 @@ L’encours de la dette négociable de l’État a progressé de +171,6 Md€ en
 | Ensemble de la dette – valeur actualisée * | 2 145,1 | 2 277,8 | 2 430,0 | 2 601,6 |
 | variation d’une année à l’autre | \+144,1 | \+132,7 | \+152,2 | \+171,6 |
 
-* nominal pour les titres à taux fixe ; nominal + supplément d’indexation à la date considérée pour les titres indexés
+- **Note** : * nominal pour les titres à taux fixe ; nominal + supplément d’indexation à la date considérée pour les titres indexés
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -984,10 +961,8 @@ S’agissant de l’inflation, une variation des indices de prix à la consommat
 
 #### ACTION (1,0 %)
 
-#### 03 – Trésorerie
-
 <!-- tableau id=p033-t434 pages=33 -->
-03 – Trésorerie
+- **Titre** : 03 – Trésorerie
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1011,10 +986,8 @@ L’optimisation de l’intérêt financier de l’État repose sur une gestion 
 
 L’impact budgétaire de la gestion de trésorerie de l’État correspond à la rémunération reçue des placements et à celle versée sur les fonds déposés au Trésor. La plupart des fonds déposés au Trésor ne sont pas rémunérés, en particulier ceux des collectivités locales. Depuis 2023, les produits des placements ont été substantiellement améliorés grâce à la remontée des taux d’intérêt et à la reprise de la gestion active.
 
-##### PRÉVISION BUDGÉTAIRE
-
 <!-- tableau id=p034-t343 pages=34 -->
-PRÉVISION BUDGÉTAIRE
+- **Titre** : PRÉVISION BUDGÉTAIRE
 
 | montants en millions d’euros | Exécution › 2022 | Exécution › 2023 | Exécution › 2024 | PLF 2026 › 2025 | PLF 2026 › 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -1023,7 +996,7 @@ PRÉVISION BUDGÉTAIRE
 | › Autres charges de trésorerie (dépenses) | 672 | 541 | 775 | 567 | 522 |
 | › Placements de trésorerie (recettes) | -197 | -1 822 | -1 643 | -817 | -442 |
 
-* fonds destinés au financement des investissements d’avenir La trésorerie laissée sur le compte du Trésor à la Banque de France est rémunérée depuis mai 2023 et à titre temporaire au taux des opérations à un jour du marché interbancaire moins 20 points de base (€STR-20bp). Les excédents de trésorerie placés sur les marchés financiers ou auprès d’autres Trésors de la zone euro permettent de dégager des recettes de trésorerie. Ces recettes seraient de 0,8 Md€ en 2025 et de 0,4 Md€ en 2026.
+- **Note** : * fonds destinés au financement des investissements d’avenir La trésorerie laissée sur le compte du Trésor à la Banque de France est rémunérée depuis mai 2023 et à titre temporaire au taux des opérations à un jour du marché interbancaire moins 20 points de base (€STR-20bp). Les excédents de trésorerie placés sur les marchés financiers ou auprès d’autres Trésors de la zone euro permettent de dégager des recettes de trésorerie. Ces recettes seraient de 0,8 Md€ en 2025 et de 0,4 Md€ en 2026.
 <!-- /tableau -->
 
 Par ailleurs, la charge des dépôts des correspondants (hors fonds non consommables destinés aux investissements d’avenir) diminuerait en 2025 sous l’effet de la baisse des taux d’intérêt et de la stabilité du volume des dépôts rémunérés. Ces dépenses seraient de 0,6 Md€ en 2025 et 0,5 Md€ en 2026.
@@ -1112,7 +1085,7 @@ Pour maîtriser le risque pris par l’État à moyen terme dans le cadre de l�
 #### 1.1 – Indice moyen pondéré du portefeuille des risques de l'assurance-crédit (risque pays)
 
 <!-- tableau id=p038-t481 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,7 +1125,7 @@ L’indicateur « nombre de petites et moyennes entreprises (PME) bénéficiant 
 #### 2.1 – Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année)
 
 <!-- tableau id=p039-t491 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1179,7 +1152,7 @@ La position nette réévaluée est de 1,5 M€ au 30 juin 2025.
 #### 2.2 – Nombre de PME ayant bénéficié d'une garantie de change
 
 <!-- tableau id=p040-t218 pages=40 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,7 +1183,7 @@ L’indicateur choisi est le taux de retour global. Cet indicateur permet de mes
 #### 3.1 – Taux de retour en fin de période de garantie
 
 <!-- tableau id=p041-t191 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,7 +1218,7 @@ Le « pourcentage des bons risques » n’est exprimé qu’en montants d’enga
 #### 4.1 – Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p042-t186 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,7 +1261,7 @@ Cet objectif permet de mesurer la qualité de la gestion des PGE opérée par Bp
 #### 5.1 – Part de dossiers PGE contrôlés
 
 <!-- tableau id=p043-t258 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1312,7 +1285,7 @@ Pour 2026 et les années suivantes, l’objectif est de revenir sur le taux cibl
 #### 5.2 – Délais d’indemnisation des banques
 
 <!-- tableau id=p043-t687 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1347,10 +1320,8 @@ Toutefois il est à noter que les fortes volumétries de demande d’indemnisati
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p045-t267 pages=45 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1374,10 +1345,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 790 362 961 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p045-t550 pages=45 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1404,10 +1373,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 46 -->
 <!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p046-t209 pages=46 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1421,10 +1388,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 391 487 386 |  | 391 487 386 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p046-t484 pages=46 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1443,10 +1408,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p047-t254 pages=47 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1473,20 +1436,16 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p048-t245 pages=48 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 985 272 597 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 985 272 597 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p048-t360 pages=48 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1498,10 +1457,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 790 362 961 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p048-t588 pages=48 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1515,10 +1472,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (0,0 %)
 
-#### 01 – Agriculture et environnement
-
 <!-- tableau id=p049-t208 pages=49 -->
-01 – Agriculture et environnement
+- **Titre** : 01 – Agriculture et environnement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1533,10 +1488,8 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 
 #### ACTION (2,7 %)
 
-#### 02 – Soutien au domaine social, logement, santé
-
 <!-- tableau id=p049-t466 pages=49 -->
-02 – Soutien au domaine social, logement, santé
+- **Titre** : 02 – Soutien au domaine social, logement, santé
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1568,10 +1521,8 @@ La sinistralité reste en tout état de cause très faible au regard de l’enco
 
 #### ACTION (68,1 %)
 
-#### 03 – Financement des entreprises et industrie
-
 <!-- tableau id=p050-t501 pages=50 -->
-03 – Financement des entreprises et industrie
+- **Titre** : 03 – Financement des entreprises et industrie
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1603,7 +1554,7 @@ L’État s’est engagé par la loi du 23 mars 2020 de finances rectificative p
 <!-- /tableau -->
 
 <!-- tableau id=p051-t268 pages=51 -->
-La répartition par secteur d’activité était la suivante :
+- **Titre** : La répartition par secteur d’activité était la suivante :
 
 |  | Nombre de bénéficiaires | Nombre de bénéficiaires | Montants accordés (en M€) | Montants accordés (en M€) |
 | --- | --- | --- | --- | --- |
@@ -1648,10 +1599,8 @@ La garantie accordée à SNPE par l’État dans le cadre de la cession de SNPE 
 
 #### ACTION (8,7 %)
 
-#### 04 – Développement international de l'économie française
-
 <!-- tableau id=p052-t322 pages=52 -->
-04 – Développement international de l'économie française
+- **Titre** : 04 – Développement international de l'économie française
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1760,10 +1709,8 @@ Aucune dépense depuis le programme 114 n’est donc anticipée à ce stade pour
 
 #### ACTION (20,5 %)
 
-#### 05 – Autres garanties
-
 <!-- tableau id=p056-t167 pages=56 -->
-05 – Autres garanties
+- **Titre** : 05 – Autres garanties
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1864,7 +1811,7 @@ Par ailleurs, cet objectif comprend également un indicateur relatif aux disposi
 #### 1.1 – Efficience du fléchage de l'épargne réglementée vers le financement du logement social
 
 <!-- tableau id=p062-t502 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1897,7 +1844,7 @@ Sur la période 2025-2028, le volume des prêts octroyés (toutes offres confond
 #### 1.2 – Prélèvement effectué par l'État sur le fonds d'épargne
 
 <!-- tableau id=p063-t498 pages=63 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1930,7 +1877,7 @@ Fortement dépendantes des évolutions conjoncturelles (évolution de l’enviro
 #### 1.3 – Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement
 
 <!-- tableau id=p064-t446 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1965,7 +1912,7 @@ L’indicateur cible la part des placements des assureurs vie et mixte investie 
 #### 2.1 – Rapport des placements finançant les entreprises européennes sur le total des placements des entreprises d’assurance vie et mixte
 
 <!-- tableau id=p065-t427 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1991,10 +1938,8 @@ La cible pour 2024 avait été fixée à 20 %, mais la réalisation s’en est f
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p066-t267 pages=66 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2005,11 +1950,9 @@ AUTORISATIONS D'ENGAGEMENT
 | Totaux | LFI 2025 | 1 320 000 | 111 845 287 | 113 165 287 | 0 |
 | + | PLF 2026 | 1 324 000 | 94 842 608 | 96 166 608 | 0 |
 <!-- /tableau -->
-
-##### CREDITS DE PAIEMENTS
 
 <!-- tableau id=p066-t420 pages=66 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2021,10 +1964,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 1 324 000 | 94 842 608 | 96 166 608 | 0 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p066-t618 pages=66 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2045,10 +1986,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 67 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p067-t209 pages=67 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2080,10 +2019,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2026, le montant pris en compte dans le total 2026 correspond au dernier chiffrage connu (montant 2025 ou 2024); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (32)
-
-<!-- tableau id=p067-t684 pages=67-70 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (32)
+<!-- tableau id=p067-t684 pages=67-70 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (32)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -2145,10 +2083,8 @@ Parmi les principales dépenses fiscales contribuant à la politique publique fi
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p072-t254 pages=72 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2173,7 +2109,7 @@ L’État encourage enfin les placements dans d’autres produits d’épargne, 
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t140 pages=73 -->
-Encours des produits d’épargne réglementée à fin décembre 2024 :
+- **Titre** : Encours des produits d’épargne réglementée à fin décembre 2024 :
 
 | (Unité : Md€) | Encours |
 | --- | --- |
@@ -2222,20 +2158,16 @@ Banque de France
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p074-t245 pages=74 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 544 449 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 106 941 196 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 106 941 196 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p074-t360 pages=74 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,10 +2179,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 96 166 608 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p074-t592 pages=74 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 | CP 2026 demandés sur AE nouvelles en 2026 / AE 2026 | CP 2027 sur AE nouvelles en 2026 / AE 2026 | CP 2028 sur AE nouvelles en 2026 / AE 2026 | CP au-delà de 2028 sur AE nouvelles en 2026 / AE 2026 |
 | --- | --- | --- | --- |
@@ -2270,10 +2200,8 @@ Les dépenses du programme 145 sont programmées annuellement en AE et CP de la 
 
 #### ACTION (99,7 %)
 
-#### 01 – Épargne logement
-
 <!-- tableau id=p075-t213 pages=75 -->
-01 – Épargne logement
+- **Titre** : 01 – Épargne logement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2358,10 +2286,8 @@ En conclusion, s’agissant des dépenses d’intervention, le montant prévisio
 
 #### ACTION (0,3 %)
 
-#### 02 – Instruments de financement du logement
-
 <!-- tableau id=p078-t172 pages=78 -->
-02 – Instruments de financement du logement
+- **Titre** : 02 – Instruments de financement du logement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2405,10 +2331,8 @@ La réforme du système ferroviaire décidée en 2018 s’était accompagnée de
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p081-t267 pages=81 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2417,11 +2341,9 @@ AUTORISATIONS D'ENGAGEMENT
 | Totaux | LFI 2025 | 692 000 000 | 0 |
 | + | PLF 2026 | 661 000 000 | 0 |
 <!-- /tableau -->
-
-##### CREDITS DE PAIEMENTS
 
 <!-- tableau id=p081-t398 pages=81 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 4 › Charges de la dette de l’État | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2431,10 +2353,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 661 000 000 | 0 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p081-t586 pages=81 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2451,10 +2371,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 82 -->
 <!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p082-t152 pages=82 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2473,10 +2391,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p083-t254 pages=83 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2497,20 +2413,16 @@ Les crédits portés par ce programme visent à enregistrer la charge de la dett
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p084-t245 pages=84 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 692 000 000 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 692 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p084-t360 pages=84 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2522,10 +2434,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 661 000 000 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p084-t588 pages=84 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2539,10 +2449,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (100,0 %)
 
-#### 01 – Charge de la dette de SNCF Réseau reprise par l'État
-
 <!-- tableau id=p085-t208 pages=85 -->
-01 – Charge de la dette de SNCF Réseau reprise par l'État
+- **Titre** : 01 – Charge de la dette de SNCF Réseau reprise par l'État
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2674,10 +2582,8 @@ L’encours de prêt total du MES au 31 décembre 2024 est de 77,9 Md€ et devr
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p091-t267 pages=91 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2686,11 +2592,9 @@ AUTORISATIONS D'ENGAGEMENT
 | Totaux | LFI 2025 | 0 | 0 |
 | + | PLF 2026 | 37 460 000 | 0 |
 <!-- /tableau -->
-
-##### CREDITS DE PAIEMENTS
 
 <!-- tableau id=p091-t398 pages=91 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2700,10 +2604,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 37 460 000 | 0 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p091-t586 pages=91 -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2719,10 +2621,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 92 -->
 <!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p092-t152 pages=92 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2741,10 +2641,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p093-t254 pages=93 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2759,20 +2657,16 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p094-t245 pages=94 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 1 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 0 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 0 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p094-t360 pages=94 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2784,10 +2678,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 37 460 000 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p094-t588 pages=94 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2801,10 +2693,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (100,0 %)
 
-#### 01 – Dotation du Mécanisme européen de stabilité
-
 <!-- tableau id=p095-t213 pages=95 -->
-01 – Dotation du Mécanisme européen de stabilité
+- **Titre** : 01 – Dotation du Mécanisme européen de stabilité
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2859,21 +2749,17 @@ Cependant, dans ses conclusions du 21 juillet 2020, le Conseil européen a appel
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p100-t267 pages=100 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | FdC et AdP attendus |
 | --- | --- | --- |
 | Totaux | LFI 2025 | 0 |
 | + | PLF 2026 | 0 |
 <!-- /tableau -->
-
-##### CREDITS DE PAIEMENTS
 
 <!-- tableau id=p100-t376 pages=100 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | FdC et AdP attendus |
 | --- | --- | --- |
@@ -2881,10 +2767,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 0 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p100-t543 pages=100 -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 |  | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2900,10 +2784,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 101 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p101-t152 pages=101 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2918,10 +2800,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p102-t254 pages=102 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2936,20 +2816,16 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p103-t245 pages=103 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 0 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 0 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p103-t360 pages=103 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2961,10 +2837,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 0 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p103-t592 pages=103 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 | CP 2026 demandés sur AE nouvelles en 2026 / AE 2026 | CP 2027 sur AE nouvelles en 2026 / AE 2026 | CP 2028 sur AE nouvelles en 2026 / AE 2026 | CP au-delà de 2028 sur AE nouvelles en 2026 / AE 2026 |
 | --- | --- | --- | --- |
@@ -2976,10 +2850,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 ### Justification par action
 
-#### ACTION 01 – Augmentation de capital de la Banque européenne d'investissement
-
 <!-- tableau id=p104-t208 pages=104 -->
-ACTION 01 – Augmentation de capital de la Banque européenne d'investissement
+- **Titre** : ACTION 01 – Augmentation de capital de la Banque européenne d'investissement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3054,7 +2926,7 @@ L’indicateur associé à l’objectif n° 1 doit ainsi permettre d’évaluer 
 #### 1.1 – Part (en nombre) des rejets de virement
 
 <!-- tableau id=p108-t535 pages=108 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3095,10 +2967,8 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p110-t267 pages=110 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3108,10 +2978,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 0 | 0 | 0 | 11 500 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p110-t398 pages=110 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3121,10 +2989,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 90 000 | 178 589 630 | 178 679 630 | 11 500 000 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p110-t586 pages=110 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3145,10 +3011,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 111 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p111-t152 pages=111 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3173,10 +3037,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p112-t254 pages=112 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3199,20 +3061,16 @@ En matière de crédits de paiement : Le montant de crédits de paiement de 178 
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p113-t296 pages=113 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 865 467 532 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 13 431 250 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 180 268 345 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 672 630 437 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p113-t411 pages=113 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3224,10 +3082,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 190 179 630 246 975 404 246 975 403 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p113-t640 pages=113 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3258,10 +3114,8 @@ Les crédits de paiement demandés en 2026 correspondent à 178 679 630 € ouve
 
 ### Justification par action
 
-#### ACTION 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
-
 <!-- tableau id=p115-t213 pages=115 -->
-ACTION 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
+- **Titre** : ACTION 01 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

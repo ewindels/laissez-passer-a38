@@ -24,7 +24,6 @@ errata: []
 Mars 2026
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 ##### 01 GRANDES TENDANCES DE LA CONSOMMATION ILLICITE
 
@@ -38,7 +37,6 @@ Mars 2026
 
 <!-- p. 3 -->
 <!-- entete-page: LES OUTILS DE LUTTE CONTRE LE PIRATAGE DÉVOLUS À L’ARCOM -->
-<!-- pied-page: 3 -->
 
 ##### Un dispositif de lutte contre le piratage reposant sur deux grands piliers
 
@@ -73,7 +71,6 @@ Sensibilisation
 des mesures judiciaires)
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 01
 
@@ -81,7 +78,6 @@ des mesures judiciaires)
 
 <!-- p. 5 -->
 <!-- entete-page: LES GRANDES TENDANCES DE LA CONSOMMATION ILLICITE -->
-<!-- pied-page: Source : Arcom, retraitement données Médiamétrie NetRatings 5 -->
 
 ##### Baisse constante de l’audience des services et applications illicites depuis 2021
 
@@ -105,7 +101,6 @@ Population internaute 52,6 53,0 53,0 53,4 54,3 55,1 56,0 56,5
 
 <!-- p. 6 -->
 <!-- entete-page: LES GRANDES TENDANCES DE LA CONSOMMATION ILLICITE -->
-<!-- pied-page: Source : Arcom, retraitement données Médiamétrie / NetRatings 6 -->
 
 #### L’audience diminue tous protocoles d’accès confondus depuis 2021
 
@@ -174,7 +169,6 @@ IPTV 12 % - 9 %
 2018 2019 2020 2021 2022 2023 2024 2025
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 02
 
@@ -182,7 +176,6 @@ IPTV 12 % - 9 %
 
 <!-- p. 8 -->
 <!-- entete-page: PROCÉDURE DE RÉPONSE GRADUÉE -->
-<!-- pied-page: 8 -->
 
 ###### Bilan de l’année 2025
 
@@ -210,7 +203,6 @@ Source : Données Arcom et baromètre de l’impact de la réponse graduée 2025
 
 <!-- p. 9 -->
 <!-- entete-page: PROCÉDURE DE RÉPONSE GRADUÉE -->
-<!-- pied-page: 9 -->
 
 #### Chiffres clés
 
@@ -254,12 +246,9 @@ A chaque phase de la procédure, près de 75 % des abonnés ne réitèrent pas
 
 <!-- p. 10 -->
 <!-- entete-page: PROCÉDURE DE RÉPONSE GRADUÉE -->
-<!-- pied-page: * Proportion de sanctions pécuniaires par rapport à l’ensemble des suites reçues. 10 -->
-
-##### Détail des suites judiciaires portées à la connaissance de l’Arcom en 2025
 
 <!-- tableau id=p010-t095 pages=10 -->
-Détail des suites judiciaires portées à la connaissance de l’Arcom en 2025
+- **Titre** : Détail des suites judiciaires portées à la connaissance de l’Arcom en 2025
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -301,7 +290,6 @@ Jugements – contravention (moyenne de 305 € d’amende) Ordonnances pénales
 Avertissements pénaux probatoires
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 03
 
@@ -309,12 +297,9 @@ Avertissements pénaux probatoires
 
 <!-- p. 12 -->
 <!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
-<!-- pied-page: Source : Arcom 12 -->
-
-##### Près de 15 200 noms de domaine bloqués à la demande de l’Arcom depuis 2022
 
 <!-- tableau id=p012-t118 pages=12 -->
-Près de 15 200 noms de domaine bloqués à la demande de l’Arcom depuis 2022
+- **Titre** : Près de 15 200 noms de domaine bloqués à la demande de l’Arcom depuis 2022
 
 | 2022-2025 | Sites miroirs | Sites sportifs | Total |
 | --- | --- | --- | --- |
@@ -349,7 +334,6 @@ Services sportifs notifiés Services culturels notifiés
 
 <!-- p. 13 -->
 <!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
-<!-- pied-page: 13 -->
 
 ##### Sites miroirs (culture) : Evolution mensuelle des saisines reçues et des services notifiés par l’Arcom
 
@@ -469,7 +453,6 @@ dont services IPTV notifiés
 
 <!-- p. 14 -->
 <!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
-<!-- pied-page: 14 -->
 
 ##### Sport : Evolution mensuelle des saisines reçues et des services notifiés par l’Arcom
 
@@ -591,7 +574,6 @@ dont services IPTV notifiés
 
 <!-- p. 15 -->
 <!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
-<!-- pied-page: janv.-25 févr.-25 mars-25 avr.-25 mai-25 juin-25 juil.-25 août-25 sept.-25 oct.-25 nov.-25 déc.-25 15 -->
 
 ###### Sport : implication accrue de l’ensemble des intermédiaires
 
@@ -663,7 +645,6 @@ FAI Moteurs de recherche DNS alternatifs VPN
 
 <!-- p. 16 -->
 <!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
-<!-- pied-page: * implication très récente (décision de moins de trois mois, demandes transmises depuis 2026 uniquement) 16 -->
 
 ###### Sport : une exécution variable selon les intermédiaires
 
@@ -691,12 +672,9 @@ injonctions de l’Arcom
 
 <!-- p. 17 -->
 <!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
-<!-- pied-page: 17 -->
-
-###### Sport : demandes d’actualisation et noms de domaine notifiés par ayant droit en 2025
 
 <!-- tableau id=p017-t105 pages=17 -->
-Sport : demandes d’actualisation et noms de domaine notifiés par ayant droit en 2025
+- **Titre** : Sport : demandes d’actualisation et noms de domaine notifiés par ayant droit en 2025
 
 | Evolution entre 2024 et 2025, en % | Canal + | BeIN SPORTS | LFP | FFT | DAZN (depuis novembre 2024) |
 | --- | --- | --- | --- | --- | --- |
@@ -734,7 +712,6 @@ Services reçus Services notifiés
 
 <!-- p. 18 -->
 <!-- entete-page: LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES (SPORT ET MIROIRS) -->
-<!-- pied-page: 18 -->
 
 ##### Temps forts et chiffres clés en 2025
 
@@ -769,13 +746,11 @@ de blocage en temps réel et soutenue par l’Arcom (Sport)
 Signature d’un avenant à l’accord FFT/APPS, sous l’égide de l’Arcom, en vue de la mise en place du blocage IP à partir de juin 2026 Mai 2025
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 # SOUTIEN À L’OFFRE LÉGALE 04
 
 <!-- p. 20 -->
 <!-- entete-page: SOUTIEN DE L’OFFRE LÉGALE -->
-<!-- pied-page: 20 -->
 
 ##### Evaluation des mesures techniques d’identification des œuvres (MTI) : enseignements clés
 
@@ -793,7 +768,6 @@ L. 137-1 (DeviantArt, Pearltrees, SnapChat, Twitch et X) ; ▶9 n’ont pas rép
 
 <!-- p. 21 -->
 <!-- entete-page: SOUTIEN DE L’OFFRE LÉGALE -->
-<!-- pied-page: * Le total additionné dépasse le total de 512 car un même service peut correspondre à plusieurs de ces catégories mois 21 -->
 
 ###### La promotion de l’offre légale (article L. 331-17 du CPI)
 
@@ -861,7 +835,6 @@ consultées
 
 <!-- p. 22 -->
 <!-- entete-page: SENSIBILISATION AU DROIT D’AUTEUR -->
-<!-- pied-page: 22 -->
 
 ###### L’Arcom a étendu en 2025 ses actions en matière d’éducation aux médias, à l’information et à la citoyenneté numérique
 

@@ -112,7 +112,7 @@ Pour les recettes non fiscales, dont les déterminants sont très variés, des d
 Pour chacune des recettes, le document comprend trois éléments : le retour sur l’exécution 2020, la révision de l’évaluation pour l’année 2021 et les prévisions associées au projet de loi de finances pour 2022.
 
 <!-- tableau id=p008-t464 pages=8 -->
-Les prévisions de recettes de l’État pour 2021 et 2022 s’établissent comme suit dans le présent PLF.
+- **Titre** : Les prévisions de recettes de l’État pour 2021 et 2022 s’établissent comme suit dans le présent PLF.
 
 | en Md€ | Exec 2020 | LFI 2021 | LFR 1 | Révisé 2021 | Écart à la LFI | Écart à la LFR1 | PLF 2022 (courant) | Ecart à 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -127,7 +127,7 @@ Les prévisions de recettes de l’État pour 2021 et 2022 s’établissent comm
 <!-- /tableau -->
 
 <!-- tableau id=p008-t680 pages=8 -->
-Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
+- **Titre** : Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
 
 |  | PIB en valeur | PIB en volume | IPC hors tabac* | Évolution spontanée des RFN (2) | Élasticité des RFN (2)/(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -218,7 +218,9 @@ En 2022, ces mesures concernent notamment :
 
 ## TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
-<!-- tableau id=p012-t212 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t212 pages=12 -->
+- **Unité** : (en millions d'euros)
+
 |  | Mesure de périmètre | Mesure Collectivités territoriales | de transfert Sécurité sociale | Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales |  | 577 |  |  | 577 |
@@ -242,7 +244,9 @@ En 2022, ces mesures concernent notamment :
 
 ## TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES AU PRÉSENT PLF
 
-<!-- tableau id=p013-t212 pages=13 unite="(en milliers d'euros)" -->
+<!-- tableau id=p013-t212 pages=13 -->
+- **Unité** : (en milliers d'euros)
+
 | Mesures nouvelles du présent PLF |  |
 | --- | --- |
 | Recettes fiscales | -125 000 |
@@ -263,7 +267,9 @@ En 2022, ces mesures concernent notamment :
 
 ## ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p014-t198 pages=14 unite="(en millions d'euros)" -->
+<!-- tableau id=p014-t198 pages=14 -->
+- **Unité** : (en millions d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A Recettes fiscales |  | 387 204 |  |  |  |  |  |  |
@@ -351,7 +357,9 @@ La ligne B6 correspond au programme 201.
 
 ## IMPÔT NET SUR LE REVENU
 
-<!-- tableau id=p016-t201 pages=16 unite="(en milliers d'euros)" -->
+<!-- tableau id=p016-t201 pages=16 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2021 et 2022 Mesures nouvelles du présent PLF | proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur le revenu * | 74 008 984 | 73 254 593 | 77 044 445 | 6 541 391 | -64 964 | -1 159 500 |  | 82 361 372 |
@@ -361,7 +369,7 @@ La ligne B6 correspond au programme 201.
 | Remboursements de prime pour l’emploi | 38 |  |  |  |  |  |  |  |
 | Autres remboursements et dégrèvements d’impôt sur le revenu | 23 768 055 | 19 580 546 | 19 855 000 | -392 200 | -36 800 | 1 072 000 |  | 20 498 000 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ##### Encadré méthodologique
@@ -398,7 +406,7 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 <!-- entete-page: PLF 2022 IMPÔT NET SUR LE REVENU Recettes fiscales Voies et Moyens I 17 -->
 
 <!-- tableau id=p017-t167 pages=17 -->
-Le barème proposé dans le cadre du présent PLF est le suivant (par rapport à 2021, les seuils des tranches sont revalorisés avec l’inflation) :
+- **Titre** : Le barème proposé dans le cadre du présent PLF est le suivant (par rapport à 2021, les seuils des tranches sont revalorisés avec l’inflation) :
 
 | Revenu imposable par part | Taux |
 | --- | --- |
@@ -526,7 +534,9 @@ L’évolution spontanée de l’impôt est évaluée à + 8,5 % du fait notam
 | Impôt net sur le revenu | 74,0 | 77,0 | 82,4 |
 <!-- /tableau -->
 
-<!-- tableau id=p020-t401 pages=20-23 unite="(en milliers d'euros)" -->
+<!-- tableau id=p020-t401 pages=20-23 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 6 149 191 |
@@ -627,7 +637,9 @@ L’évolution spontanée de l’impôt est évaluée à + 8,5 % du fait notam
 
 ## AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES
 
-<!-- tableau id=p024-t215 pages=24 unite="(en milliers d'euros)" -->
+<!-- tableau id=p024-t215 pages=24 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d'émission de rôles * | 2 904 677 | 2 944 000 | 2 502 000 | -79 809 |  |  | 40 809 | 2 463 000 |
@@ -635,7 +647,7 @@ L’évolution spontanée de l’impôt est évaluée à + 8,5 % du fait notam
 | › 1201 Autres impôts directs perçus par voie d'émission de rôles | 2 904 677 | 2 944 000 | 2 502 000 | -79 809 |  |  | 40 809 | 2 463 000 |
 | + |  | 2 294 500 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 Les autres impôts directs perçus par voie d’émission de rôles comprennent notamment les frais de gestion des impôts directs locaux sur rôle, ainsi que ceux des impôts locaux auto-liquidés.
@@ -652,7 +664,9 @@ La prévision retenue en LFI 2021 s’élevait à 2 944 M€ et à 2 295 M�
 
 La prévision s’établit à 2 463 M€ en 2022, soit une relative stabilité par rapport à la prévision pour 2021. Elle tient compte de la mesure de recentralisation du RSA Seine-St-Denis, par laquelle l’État diminue la fraction des frais de gestion de taxes foncières transférée aux administrations publiques locales.
 
-<!-- tableau id=p024-t707 pages=24 unite="(en milliers d'euros)" -->
+<!-- tableau id=p024-t707 pages=24 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -79 809 |
@@ -667,7 +681,9 @@ La prévision s’établit à 2 463 M€ en 2022, soit une relative stabilité
 
 ## IMPÔT NET SUR LES SOCIÉTÉS
 
-<!-- tableau id=p025-t201 pages=25 unite="(en milliers d'euros)" -->
+<!-- tableau id=p025-t201 pages=25 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2021 2022 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur les sociétés * | 36 329 434 | 30 965 737 | 36 406 766 | 2 098 795 | 1 023 545 | -37 500 |  | 39 491 606 |
@@ -676,7 +692,7 @@ La prévision s’établit à 2 463 M€ en 2022, soit une relative stabilité
 | + |  | 57 207 218 |  |  |  |  |  |  |
 | Remboursements et dégrèvements Impôt sur les sociétés | 29 292 005 | 32 019 148 | 29 185 309 | -2 902 731 | 10 000 |  |  | 26 292 579 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ##### Encadré méthodologique
@@ -779,7 +795,9 @@ Les recettes d’impôt sur les sociétés sont estimées à 36,4 Md€ en 2021
 
 En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md€ par rapport à 2021. Le bénéfice fiscal continuerait à être dynamique en 2022, avec une augmentation anticipée de + 11,0 %). Il est à noter que la prévision du cinquième acompte est rendue particulièrement difficile dans un contexte d’évolution très marquée du bénéfice fiscal, aussi bien en 2021 qu’en 2022. Cette prévision intègre la mesure d’amortissement des fonds commerciaux du plan indépendants pour 37,5 M€.
 
-<!-- tableau id=p028-t415 pages=28-29 unite="(en milliers d'euros)" -->
+<!-- tableau id=p028-t415 pages=28-29 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -803 936 |
@@ -834,7 +852,9 @@ En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md�
 <!-- p. 30 -->
 <!-- entete-page: 30 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2022 -->
 
-<!-- tableau id=p030-t125 pages=30-31 unite="(en milliers d'euros)" -->
+<!-- tableau id=p030-t125 pages=30-31 -->
+- **Unité** : (en milliers d'euros)
+
 | Modification puis abrogation de l'article 244 quater C du CGI. |  |
 | --- | --- |
 | Diminution du taux normal de l'IS: - en 2019, le taux normal est ramené à 31 % tandis que les 500 000 premiers euros de bénéfices continuent à être imposés à 28 %; - en 2020, le taux de 28 % est généralisé; - en 2021, les taux est ramené à 26,5 %; - à compter de 2022 il est ramené à 25 %. L'extension du champ du taux réduit d'IS de 15 % aux sociétés dont le chiffre d'affaires est compris entre 7,63 M€ et 50 M€ au 1er janvier 2019 est supprimée. Modification de l'article 219 du CGI. | -2 092 000 |
@@ -893,7 +913,9 @@ En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md�
 <!-- p. 32 -->
 <!-- entete-page: 32 Recettes fiscales Voies et Moyens I IMPÔT NET SUR LES SOCIÉTÉS PLF 2022 -->
 
-<!-- tableau id=p032-t125 pages=32 unite="(en milliers d'euros)" -->
+<!-- tableau id=p032-t125 pages=32 -->
+- **Unité** : (en milliers d'euros)
+
 | Dispositions applicables aux cotisations dues à compter du 1er décembre 2015. |  |
 | --- | --- |
 | Remboursements et dégrèvements Impôt sur les sociétés |  |
@@ -908,7 +930,9 @@ En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md�
 
 ## CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
-<!-- tableau id=p033-t215 pages=33 unite="(en milliers d'euros)" -->
+<!-- tableau id=p033-t215 pages=33 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution sociale nette sur les bénéfices des sociétés * | 1 170 997 | 1 148 735 | 950 806 | 262 673 |  |  |  | 1 213 479 |
@@ -917,7 +941,7 @@ En 2022, les recettes d’impôt sur les sociétés augmenteraient de +3,1 Md�
 | + |  | 1 356 200 |  |  |  |  |  |  |
 | Remboursements et dégrèvements contribution sociale sur les bénéfices des sociétés | 198 012 | 211 689 | 232 947 | -61 882 |  |  |  | 171 066 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 #### RETOUR SUR 2020
@@ -932,7 +956,9 @@ La prévision de la loi de finances initiale s’établit à 1 360  M€ en 202
 
 La prévision s’établit à 1 385 M€ en 2022, en hausse par rapport à la prévision révisée pour 2021. Cette hausse s’explique par le fait que l’assiette est décalée d’un an. Ainsi, les recettes 2022 sont fondées sur le rebond des entreprises en 2021.
 
-<!-- tableau id=p033-t616 pages=33 unite="(en milliers d'euros)" -->
+<!-- tableau id=p033-t616 pages=33 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 200 791 |
@@ -945,7 +971,9 @@ La prévision s’établit à 1 385 M€ en 2022, en hausse par rapport à la p
 
 ## CONTRIBUTION DE LA CAISSE DES DÉPÔTS ET CONSIGNATIONS REPRÉSENTATIVE DE L'IMPÔT SUR LES SOCIÉTÉS
 
-<!-- tableau id=p034-t215 pages=34 unite="(en milliers d'euros)" -->
+<!-- tableau id=p034-t215 pages=34 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés * |  | 60 300 | 371 000 | -71 000 |  |  |  | 300 000 |
@@ -953,7 +981,7 @@ La prévision s’établit à 1 385 M€ en 2022, en hausse par rapport à la p
 | › 1303 Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés |  | 60 300 | 371 000 | -71 000 |  |  |  | 300 000 |
 | + |  | 142 000 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 #### RETOUR SUR 2020
@@ -981,7 +1009,9 @@ La prévision s’établit à 300 M€ pour 2022, soit une baisse de 71 M€ p
 
 ## AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
-<!-- tableau id=p035-t201 pages=35 unite="(en milliers d'euros)" -->
+<!-- tableau id=p035-t201 pages=35 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs et taxes assimilées * | 18 474 798 | 24 886 801 | 27 534 834 | -697 996 | -2 952 500 |  | 50 000 | 23 934 338 |
@@ -1027,7 +1057,7 @@ La prévision s’établit à 300 M€ pour 2022, soit une baisse de 71 M€ p
 | › 1499 Recettes diverses | 765 663 | 1 030 324 | 894 136 | 1 851 | -61 000 |  | 50 000 | 884 987 |
 | + |  | 893 288 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1045,8 +1075,9 @@ En 2021, la prévision révisée s’élève à 1 006 M€, soit un niveau sta
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p036-t354 pages=36 unite="(en milliers d'euros)" -->
-La prévision s’établit à 950 M€ en 2022, en baisse de – 56 M€ par rapport à la prévision pour 2021.
+<!-- tableau id=p036-t354 pages=36 -->
+- **Titre** : La prévision s’établit à 950 M€ en 2022, en baisse de – 56 M€ par rapport à la prévision pour 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1063,10 +1094,8 @@ Les recettes se sont élevées à 3 238 M€ en 2020, contre une prévision à
 
 La prévision s’établit à 4 159 M€ en 2021, en plus-value de 173 M€ par rapport à la prévision de la LFI 2021 en raison du dynamisme des remontées comptables sur les sept premiers mois de l’année.
 
-#### L’ÉVALUATION PROPOSÉE POUR 2022
-
 <!-- tableau id=p036-t661 pages=36 -->
-L’ÉVALUATION PROPOSÉE POUR 2022
+- **Titre** : L’ÉVALUATION PROPOSÉE POUR 2022
 
 | La prévision s’établit à 4 159 M€ en 2022, stable par rapport à la prévision pour 2021. | (en milliers d'euros) |
 | --- | --- |
@@ -1125,7 +1154,9 @@ La prévision s’établit à 2 225 M€ en 2021, en plus-value de 79 M€ pa
 
 La prévision s’établit à 2 333 M€ en 2022, en hausse de + 108 M€ par rapport à la prévision pour 2021. Cette évolution est cohérente avec l’hypothèse d’une bonne tenue des prix de l’immobilier en 2021 malgré la crise sanitaire.
 
-<!-- tableau id=p038-t240 pages=38 unite="(en milliers d'euros)" -->
+<!-- tableau id=p038-t240 pages=38 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 108 000 |
@@ -1143,8 +1174,9 @@ La prévision révisée s‘établit à 80 M€ en 2021, en baisse de - 97 M�
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p038-t536 pages=38 unite="(en milliers d'euros)" -->
-La prévision s‘établit à 131 M€, en hausse de + 50 M€ par rapport à la prévision pour 2021.
+<!-- tableau id=p038-t536 pages=38 -->
+- **Titre** : La prévision s‘établit à 131 M€, en hausse de + 50 M€ par rapport à la prévision pour 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1221,8 +1253,9 @@ La prévision s’établit à 85 M€ en 2021, en baisse de 12 M€ par rappor
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p040-t360 pages=40 unite="(en milliers d'euros)" -->
-La prévision s’établit à 90 M€ en 2022, en cohérence avec le scénario macroéconomique.
+<!-- tableau id=p040-t360 pages=40 -->
+- **Titre** : La prévision s’établit à 90 M€ en 2022, en cohérence avec le scénario macroéconomique.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1260,8 +1293,9 @@ La prévision s’établit à 205 M€ en 2021, en légère baisse par rapport 
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p041-t314 pages=41 unite="(en milliers d'euros)" -->
-La prévision s’établit à 216 M€ en 2022, en légère hausse de 11 M€ par rapport à la prévision pour 2021, cohérente avec le scénario macroéconomique.
+<!-- tableau id=p041-t314 pages=41 -->
+- **Titre** : La prévision s’établit à 216 M€ en 2022, en légère hausse de 11 M€ par rapport à la prévision pour 2021, cohérente avec le scénario macroéconomique.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1280,8 +1314,9 @@ La prévision s’établit à 1 M€ en 2021, en légère baisse par rapport à
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p041-t612 pages=41 unite="(en milliers d'euros)" -->
-La prévision s’établit à 1 M€ en 2022, soit un niveau quasi-identique à celui de la prévision pour 2021.
+<!-- tableau id=p041-t612 pages=41 -->
+- **Titre** : La prévision s’établit à 1 M€ en 2022, soit un niveau quasi-identique à celui de la prévision pour 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1307,7 +1342,9 @@ La prévision s’établit à 11 406 M€ en 2021, en hausse de 1 203 M€ pa
 
 La prévision s’établit à 11 462 M€ en 2022, soit un niveau stable par rapport à la prévision pour 2021. Cette stabilité s’explique par la baisse anticipée sur les placements (baisse des intérêts versés en 2022) compensée par une hausse sur le volet patrimoine, qui intègre un scénario relativement soutenu sur les plus-values à taux proportionnel.
 
-<!-- tableau id=p042-t387 pages=42 unite="(en milliers d'euros)" -->
+<!-- tableau id=p042-t387 pages=42 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 229 976 |
@@ -1347,8 +1384,9 @@ La prévision s’établit à 518 M€ en 2022, en hausse de 75 M€ par rappo
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p043-t368 pages=43 unite="(en milliers d'euros)" -->
-La prévision s’établit à 3 064 M€ en 2022, en baisse de 2 342 M€ par rapport à la prévision pour 2021 en raison de la suppression progressive de cette taxe.
+<!-- tableau id=p043-t368 pages=43 -->
+- **Titre** : La prévision s’établit à 3 064 M€ en 2022, en baisse de 2 342 M€ par rapport à la prévision pour 2021 en raison de la suppression progressive de cette taxe.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1414,7 +1452,7 @@ La prévision révisée s’établit à 894 M€ pour 2021, en baisse de 136 M
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
 <!-- tableau id=p044-t654 pages=44 -->
-La prévision s’établit à 885 M€ pour 2022, soit un niveau relativement stable par rapport à la prévision pour 2021.
+- **Titre** : La prévision s’établit à 885 M€ pour 2022, soit un niveau relativement stable par rapport à la prévision pour 2021.
 
 | en M€ | Exécution › 2019 | Exécution › 2020 | Prévision › 2021 | Prévision › 2022 |
 | --- | --- | --- | --- | --- |
@@ -1430,7 +1468,9 @@ La prévision s’établit à 885 M€ pour 2022, soit un niveau relativement s
 <!-- p. 45 -->
 <!-- entete-page: PLF 2022 AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES Recettes fiscales Voies et Moyens I 45 -->
 
-<!-- tableau id=p045-t140 pages=45 unite="(en milliers d'euros)" -->
+<!-- tableau id=p045-t140 pages=45 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 1 851 |
@@ -1453,7 +1493,9 @@ La prévision s’établit à 885 M€ pour 2022, soit un niveau relativement s
 
 ## TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
-<!-- tableau id=p046-t215 pages=46 unite="(en milliers d'euros)" -->
+<!-- tableau id=p046-t215 pages=46 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure de consommation sur les produits énergétiques * | 6 864 226 | 17 075 858 | 17 460 984 | 343 463 | 327 269 |  | 234 000 | 18 365 716 |
@@ -1462,7 +1504,7 @@ La prévision s’établit à 885 M€ pour 2022, soit un niveau relativement s
 | + |  | 19 101 051 |  |  |  |  |  |  |
 | Remboursement et dégrèvement de taxe intérieure sur les produits énergétiques | 2 190 251 | 2 118 184 | 1 923 662 | 63 324 | 4 387 |  |  | 1 991 374 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ##### Encadré méthodologique
@@ -1547,7 +1589,9 @@ Après transferts, les recettes de TICPE nette atteindraient 18,4 Md€ en 2022
 | TICPE nette État | 6,9 | 17,5 | 18,4 |
 <!-- /tableau -->
 
-<!-- tableau id=p048-t515 pages=48-49 unite="(en milliers d'euros)" -->
+<!-- tableau id=p048-t515 pages=48-49 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 406 788 |
@@ -1600,7 +1644,9 @@ Après transferts, les recettes de TICPE nette atteindraient 18,4 Md€ en 2022
 
 ## TAXE SUR LA VALEUR AJOUTÉE
 
-<!-- tableau id=p050-t201 pages=50 unite="(en milliers d'euros)" -->
+<!-- tableau id=p050-t201 pages=50 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2021 2022 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe sur la valeur ajoutée * | 113 769 520 | 85 492 227 | 92 391 783 | 5 095 527 | -211 297 |  | 192 388 | 97 468 400 |
@@ -1609,7 +1655,7 @@ Après transferts, les recettes de TICPE nette atteindraient 18,4 Md€ en 2022
 | + |  | 149 464 119 |  |  |  |  |  |  |
 | Remboursements et dégrèvements Taxe sur la valeur ajoutée | 62 800 687 | 60 001 264 | 63 355 735 | 2 960 388 |  |  |  | 66 316 123 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ##### Encadré méthodologique
@@ -1684,7 +1730,9 @@ La prévision de TVA s’établit à 97,5 Md€, en hausse de + 5,1 Md€ par
 
 Enfin, la prévision tient compte de l’impact de l’article du présent projet de loi de finances relatif aux relations entre l’État et la Sécurité sociale.
 
-<!-- tableau id=p052-t396 pages=52-53 unite="(en milliers d'euros)" -->
+<!-- tableau id=p052-t396 pages=52-53 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 8 055 915 |
@@ -1723,7 +1771,9 @@ Enfin, la prévision tient compte de l’impact de l’article du présent proje
 
 ## ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
-<!-- tableau id=p054-t215 pages=54-55 unite="(en milliers d'euros)" -->
+<!-- tableau id=p054-t215 pages=54-55 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes * | 35 202 899 | 37 444 861 | 40 036 756 | 1 662 813 | 22 841 |  | 59 330 | 41 781 740 |
@@ -1800,7 +1850,7 @@ Enfin, la prévision tient compte de l’impact de l’article du présent proje
 | › 1799 Autres taxes | 529 757 | 576 597 | 798 511 | 180 489 |  |  |  | 979 000 |
 | + |  | 708 511 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1833,7 +1883,9 @@ La prévision s’établit à 735 M€ en 2021, en baisse de 38 M€ par rappo
 
 La prévision s’établit à 833 M€ en 2022, en hausse de + 98 M€ par rapport à 2021, en cohérence avec l’hypothèse de croissance de 2022. Par ailleurs, cette prévision prend en compte la compensation de la recentralisation du RSA Seine-St-Denis (59 M€).
 
-<!-- tableau id=p056-t259 pages=56 unite="(en milliers d'euros)" -->
+<!-- tableau id=p056-t259 pages=56 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 39 146 |
@@ -1855,7 +1907,9 @@ La prévision s’établit à 3 400 M€ pour 2021, en hausse de + 405 M€ 
 
 La prévision s’établit à 3 136 M€ en 2022, en baisse de - 264 M€ par rapport à la prévision pour 2021. Cette baisse par rapport à la prévision pour 2021 traduit un retour à la tendance d’avant crise des donations.
 
-<!-- tableau id=p056-t585 pages=56 unite="(en milliers d'euros)" -->
+<!-- tableau id=p056-t585 pages=56 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -264 000 |
@@ -1876,8 +1930,9 @@ La prévision s’établit à 14 219 M€ en 2021, en hausse de + 1 959 M�
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p057-t202 pages=57 unite="(en milliers d'euros)" -->
-La prévision s’établit à 14 459 M€ en 2022, à un niveau très proche de celui constaté en 2021.
+<!-- tableau id=p057-t202 pages=57 -->
+- **Titre** : La prévision s’établit à 14 459 M€ en 2022, à un niveau très proche de celui constaté en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1938,8 +1993,9 @@ La prévision s’établit à 549 M€ en 2021, en légère hausse de + 13 M�
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p058-t363 pages=58 unite="(en milliers d'euros)" -->
-La prévision s’établit à 579 M€ en 2022, en hausse de + 30 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p058-t363 pages=58 -->
+- **Titre** : La prévision s’établit à 579 M€ en 2022, en hausse de + 30 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1958,8 +2014,9 @@ La prévision s’établit à 359 M€ en 2021, en hausse de +67 M€ par rapp
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p058-t656 pages=58 unite="(en milliers d'euros)" -->
-La prévision s’établit à 379 M€ en 2022, soit une plus-value de + 20 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p058-t656 pages=58 -->
+- **Titre** : La prévision s’établit à 379 M€ en 2022, soit une plus-value de + 20 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1981,8 +2038,9 @@ La prévision s’établit à 150 M€ en 2021, en baisse de – 37 M€ par 
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p059-t359 pages=59 unite="(en milliers d'euros)" -->
-La prévision s’établit à 206 M€ en 2022, en hausse de +55 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p059-t359 pages=59 -->
+- **Titre** : La prévision s’établit à 206 M€ en 2022, en hausse de +55 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2028,8 +2086,9 @@ La prévision s’établit à 900 M€ en 2021, soit un niveau proche de celui 
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p060-t466 pages=60 unite="(en milliers d'euros)" -->
-La prévision s’établit à 950 M€ en 2022, en hausse de + 50 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p060-t466 pages=60 -->
+- **Titre** : La prévision s’établit à 950 M€ en 2022, en hausse de + 50 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2063,7 +2122,9 @@ La prévision s’établit à 10 463 M€ en 2022, en hausse de 405 M€ par 
 | Total autres taxes intérieures | 9 615 | 10 059 | 10 463 |
 <!-- /tableau -->
 
-<!-- tableau id=p061-t296 pages=61 unite="(en milliers d'euros)" -->
+<!-- tableau id=p061-t296 pages=61 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 409 472 |
@@ -2129,7 +2190,9 @@ La prévision s’établit à  756 M€ en 2021, en baisse de – 145 M€ p
 
 La prévision s’établit à 870 M€ en 2021, en hausse de + 114 M€ par rapport à la prévision pour 2021, en cohérence avec le scénario macroéconomique d’ensemble, et en particulier les prévisions d’activité en volume.
 
-<!-- tableau id=p062-t600 pages=62 unite="(en milliers d'euros)" -->
+<!-- tableau id=p062-t600 pages=62 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 6 000 |
@@ -2157,8 +2220,9 @@ La prévision s’établit à 72 M€ en 2021, soit un une augmentation de +24�
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p063-t336 pages=63 unite="(en milliers d'euros)" -->
-La prévision s’établit à 75 M€ en 2022, soit un niveau légèrement supérieur à celui prévu en 2021.
+<!-- tableau id=p063-t336 pages=63 -->
+- **Titre** : La prévision s’établit à 75 M€ en 2022, soit un niveau légèrement supérieur à celui prévu en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2180,8 +2244,9 @@ La prévision est nulle en 2021. En effet, la modification des modalités de pai
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p063-t661 pages=63 unite="(en milliers d'euros)" -->
-La prévision s’établit à 185 M€ en 2022, soit un niveau légèrement supérieur à celui de 2020.
+<!-- tableau id=p063-t661 pages=63 -->
+- **Titre** : La prévision s’établit à 185 M€ en 2022, soit un niveau légèrement supérieur à celui de 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2206,8 +2271,9 @@ La prévision s’établit à 12 M€ en 2021, soit une légère plus-value par
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p064-t335 pages=64 unite="(en milliers d'euros)" -->
-La prévision s’établit à 12 M€ en 2022, soit un niveau identique à celui prévu en 2021.
+<!-- tableau id=p064-t335 pages=64 -->
+- **Titre** : La prévision s’établit à 12 M€ en 2022, soit un niveau identique à celui prévu en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2226,8 +2292,9 @@ Les recettes se sont élevées à 10 M€ en 2020, presque en ligne avec la pr�
 
 #### LA RÉVISION DES ESTIMATIONS DE LA LOI DE FINANCES INITIALE POUR 2021
 
-<!-- tableau id=p064-t666 pages=64 unite="(en milliers d'euros)" -->
-Cette taxe étant supprimée en 2020, aucune recette n’est attendue pour 2021 et les années suivantes.
+<!-- tableau id=p064-t666 pages=64 -->
+- **Titre** : Cette taxe étant supprimée en 2020, aucune recette n’est attendue pour 2021 et les années suivantes.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2249,8 +2316,9 @@ La prévision s’établit à 54 M€ en 2021, soit un niveau quasiment identiq
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p065-t251 pages=65 unite="(en milliers d'euros)" -->
-La prévision s’établit à 56 M€ en 2022, soit un niveau quasiment identique à celui prévu en 2021.
+<!-- tableau id=p065-t251 pages=65 -->
+- **Titre** : La prévision s’établit à 56 M€ en 2022, soit un niveau quasiment identique à celui prévu en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2312,8 +2380,9 @@ La prévision s’établit à 27 M€ en 2021, soit un niveau légèrement sup�
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p066-t428 pages=66 unite="(en milliers d'euros)" -->
-La prévision s’établit à 28 M€ en 2022, soit un niveau légèrement supérieur à celui prévu en 2021.
+<!-- tableau id=p066-t428 pages=66 -->
+- **Titre** : La prévision s’établit à 28 M€ en 2022, soit un niveau légèrement supérieur à celui prévu en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2332,8 +2401,9 @@ La prévision s’établit à 2 770 M€ en 2021, soit une plus-value de +209�
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p066-t720 pages=66 unite="(en milliers d'euros)" -->
-La prévision s’établit à 2 916 M€ en 2022, en hausse de + 147 M€ par rapport à 2021, en lien avec la tendance du secteur ces dernières années.
+<!-- tableau id=p066-t720 pages=66 -->
+- **Titre** : La prévision s’établit à 2 916 M€ en 2022, en hausse de + 147 M€ par rapport à 2021, en lien avec la tendance du secteur ces dernières années.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2355,8 +2425,9 @@ La prévision s’établit à 479 M€ en 2021, soit une moins-value de – 32
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p067-t341 pages=67 unite="(en milliers d'euros)" -->
-La prévision s’établit à 641 M€ en 2022, en hausse de + 162 M€ par rapport à la prévision pour 2021en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p067-t341 pages=67 -->
+- **Titre** : La prévision s’établit à 641 M€ en 2022, en hausse de + 162 M€ par rapport à la prévision pour 2021en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2375,8 +2446,9 @@ La prévision s’établit à 404 M€ en 2021, soit un niveau légèrement inf
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p067-t639 pages=67 unite="(en milliers d'euros)" -->
-La prévision s’établit à 398 M€ en 2022, proche de celle prévue en 2021.
+<!-- tableau id=p067-t639 pages=67 -->
+- **Titre** : La prévision s’établit à 398 M€ en 2022, proche de celle prévue en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2398,8 +2470,9 @@ La prévision s’établit à 853 M€ en 2021, soit une plus-value de +284 M�
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p068-t252 pages=68 unite="(en milliers d'euros)" -->
-La prévision s’établit à 1 083 M€ en 2022, en hausse de +230 M€ par rapport à la prévision pour 2021, en prévision des compétitions sportives à venir.
+<!-- tableau id=p068-t252 pages=68 -->
+- **Titre** : La prévision s’établit à 1 083 M€ en 2022, en hausse de +230 M€ par rapport à la prévision pour 2021, en prévision des compétitions sportives à venir.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2418,8 +2491,9 @@ La prévision s’établit à 80 M€ en 2021, soit une plus-value de + 14 M�
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p068-t544 pages=68 unite="(en milliers d'euros)" -->
-La prévision s’établit à 84 M€ en 2022, en hausse de + 4 M€ par rapport à la prévision pour 2021 en cohérence avec le dynamisme du secteur ces dernières années.
+<!-- tableau id=p068-t544 pages=68 -->
+- **Titre** : La prévision s’établit à 84 M€ en 2022, en hausse de + 4 M€ par rapport à la prévision pour 2021 en cohérence avec le dynamisme du secteur ces dernières années.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2441,8 +2515,9 @@ La prévision s’établit à 1 210 M€ en 2021, en hausse de +166 M€ par 
 
 #### L’ÉVALUATION PROPOSÉE POUR 2022
 
-<!-- tableau id=p069-t166 pages=69 unite="(en milliers d'euros)" -->
-La prévision s’établit à 1 128 M€ en 2022, en baisse de – 82 M€ par rapport à 2021, en raison du retour vers le volume de transaction moyen des années antérieures à 2020.
+<!-- tableau id=p069-t166 pages=69 -->
+- **Titre** : La prévision s’établit à 1 128 M€ en 2022, en baisse de – 82 M€ par rapport à 2021, en raison du retour vers le volume de transaction moyen des années antérieures à 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2480,7 +2555,9 @@ La prévision s’établit à 979 M€ en 2022, en hausse de +180 M€ par rap
 
 ## RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
-<!-- tableau id=p072-t201 pages=72-73 unite="(en milliers d'euros)" -->
+<!-- tableau id=p072-t201 pages=72-73 -->
+- **Unité** : (en milliers d'euros)
+
 | Répartition des remboursements et dégrèvements | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et |  | 122 442 905 |  |  |  |  |  |  |
@@ -2587,8 +2664,9 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
-<!-- tableau id=p075-t668 pages=75 unite="(en milliers d'euros)" -->
-Impôts sur les sociétés (200-11-01)
+<!-- tableau id=p075-t668 pages=75 -->
+- **Titre** : Impôts sur les sociétés (200-11-01)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2607,8 +2685,9 @@ Impôts sur les sociétés (200-11-01)
 
 ### Remboursements et dégrèvements liées à des politiques publiques
 
-<!-- tableau id=p076-t156 pages=76 unite="(en milliers d'euros)" -->
-Prime pour l'emploi (200-12-01)
+<!-- tableau id=p076-t156 pages=76 -->
+- **Titre** : Prime pour l'emploi (200-12-01)
+- **Unité** : (en milliers d'euros)
 
 | Impôt sur le revenu (200-12-02) (en milliers d'euros) | Impôt sur le revenu (200-12-02) (en milliers d'euros) | Impôt sur le revenu (200-12-02) (en milliers d'euros) |
 | --- | --- | --- |
@@ -2636,8 +2715,9 @@ Prime pour l'emploi (200-12-01)
 | Report au 1er janvier 2023 de la suppression du tarif réduit de TICPE du GNR. Suppression précédemment prévue au 1er juillet 2021 (article 6 de la LFR 2020-3), puis au 1er juillet 2022 (AN-1ère lect.-479-507). Idem, report de la création des différents tarifs réduit sectoriels de TICPE (déneigement, ferroviaires, extractives, portuaires). Modifie le code des douanes (art. 265 B, 265 B bis, 265 octies A, 265 octies B, 265 octies C, etc). Modifie l'article 32 de la loi 2013-1278 du 29 décembre 2013 de finances pour 2014. Modifie l'article 60 de la loi 2019-1479 du 28 décembre 2019 de finances pour 2020. Taxe intérieure de consommation sur le gaz naturel (200-12-05) |  | 170 000 |
 <!-- /tableau -->
 
-<!-- tableau id=p076-t650 pages=76 unite="(en milliers d'euros)" -->
-(en milliers d'euros) Contribution pour l'audiovisuel public (200-12-06)
+<!-- tableau id=p076-t650 pages=76 -->
+- **Titre** : (en milliers d'euros) Contribution pour l'audiovisuel public (200-12-06)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2655,8 +2735,9 @@ Prime pour l'emploi (200-12-01)
 <!-- p. 77 -->
 <!-- entete-page: PLF 2022 REMBOURSEMENTS ET DÉGRÈVEMENTS D'IMPÔTS D'ÉTAT (CRÉDITS Remboursements et dégrèvements ÉVALUATIFS) Voies et Moyens I 77 -->
 
-<!-- tableau id=p077-t135 pages=77 unite="(en milliers d'euros)" -->
-Crédit d'impôt contemporain - Services aux particuliers (200-12-10)
+<!-- tableau id=p077-t135 pages=77 -->
+- **Titre** : Crédit d'impôt contemporain - Services aux particuliers (200-12-10)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2665,10 +2746,8 @@ Crédit d'impôt contemporain - Services aux particuliers (200-12-10)
 | › (Nouvelle) Contemporanéisation du CI-SAP pour les services à destination des personnes handicapées | 1 072 000 |
 <!-- /tableau -->
 
-### Remboursements et dégrèvements liés à la gestion des produits de l'État
-
 <!-- tableau id=p077-t227 pages=77 -->
-Remboursements et dégrèvements liés à la gestion des produits de l'État
+- **Titre** : Remboursements et dégrèvements liés à la gestion des produits de l'État
 
 | Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues (200-13-01) (en milliers d'euros) | Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues (200-13-01) (en milliers d'euros) |
 | --- | --- |
@@ -2724,8 +2803,9 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2022 
 
 ### Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle
 
-<!-- tableau id=p078-t770 pages=78-79 unite="(en milliers d'euros)" -->
-Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (201-01-01)
+<!-- tableau id=p078-t770 pages=78-79 -->
+- **Titre** : Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (201-01-01)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2768,7 +2848,9 @@ Admission en non valeur d'impôts locaux (201-04-01)
 
 ##### TABLEAU RÉCAPITULATIF
 
-<!-- tableau id=p082-t191 pages=82 unite="(en milliers d'euros)" -->
+<!-- tableau id=p082-t191 pages=82 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Dividendes et recettes assimilées |  | 4 788 421 |  |  |  |  |  |  |
@@ -2909,7 +2991,9 @@ Cette évolution s’explique par :
 
 ## DIVIDENDES ET RECETTES ASSIMILÉES
 
-<!-- tableau id=p085-t201 pages=85 unite="(en milliers d'euros)" -->
+<!-- tableau id=p085-t201 pages=85 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées * | 4 430 913 | 4 788 421 | 4 287 737 | -1 205 337 |  |  |  | 3 082 400 |
@@ -2921,7 +3005,7 @@ Cette évolution s’explique par :
 | › établissements publics non financiers |  |  |  |  |  |  |  |  |
 | › 2199 Autres dividendes et recettes assimilées | 34 147 | 29 400 | 849 900 | -800 900 |  |  |  | 49 000 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Produits des participations de l'État dans des entreprises financières (ligne 2110)
@@ -2953,7 +3037,9 @@ Le PLF pour 2022 prévoit un montant révisé de 2 556 M€ pour 2021. Cet éc
 
 En 2022, la prévision de la ligne s’établit à 1 603 M€, en baisse de 953 M€ par rapport à la prévision 2021. Cet écart s’explique notamment par un moindre versement de la Banque de France (-1,3 Md€) du fait de l’anticipation d’un résultat financier en baisse.
 
-<!-- tableau id=p086-t237 pages=86 unite="(en milliers d'euros)" -->
+<!-- tableau id=p086-t237 pages=86 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -953 110 |
@@ -3017,7 +3103,9 @@ Le PLF pour 2022 prévoit un montant de 49 M€.
 
 ## PRODUITS DU DOMAINE DE L'ÉTAT
 
-<!-- tableau id=p088-t201 pages=88 unite="(en milliers d'euros)" -->
+<!-- tableau id=p088-t201 pages=88 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l'État * | 1 466 205 | 1 469 987 | 1 113 819 | 11 786 |  |  |  | 1 125 605 |
@@ -3032,7 +3120,7 @@ Le PLF pour 2022 prévoit un montant de 49 M€.
 | › 2212 Autres produits de cessions d'actifs | 380 009 | 300 000 |  |  |  |  |  |  |
 | › 2299 Autres revenus du Domaine | 1 444 | 1 000 | 1 000 | 1 000 |  |  |  | 2 000 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Revenus du domaine public non militaire (ligne 2201)
@@ -3188,7 +3276,9 @@ Le PLF pour 2022 prévoit un rendement de 2 M€.
 
 ## PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
-<!-- tableau id=p093-t201 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t201 pages=93 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services * | 1 710 508 | 1 983 647 | 2 708 688 | -9 385 |  |  |  | 2 699 303 |
@@ -3203,7 +3293,7 @@ Le PLF pour 2022 prévoit un rendement de 2 M€.
 | › 2399 Autres recettes diverses | 316 074 | 303 000 | 1 031 000 | -69 000 |  |  |  | 962 000 |
 | + |  | 453 000 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Remboursement par l'Union européenne des frais d'assiette et de perception des impôts et taxes perçus au profit de son budget (ligne 2301)
@@ -3229,8 +3319,9 @@ La loi de finances pour 2021 prévoyait un rendement de 513 M€, montant maint
 
 #### Prévision pour 2022
 
-<!-- tableau id=p094-t254 pages=94 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un rendement de 531 M€ lié à l’anticipation d’une augmentation des droits de douane dans un contexte de reprise économique.
+<!-- tableau id=p094-t254 pages=94 -->
+- **Titre** : Le PLF pour 2022 prévoit un rendement de 531 M€ lié à l’anticipation d’une augmentation des droits de douane dans un contexte de reprise économique.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3282,8 +3373,9 @@ La loi de finances pour 2021 prévoyait un montant de 39 M€, prévision lég�
 
 #### Prévision pour 2022
 
-<!-- tableau id=p095-t448 pages=95 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 établit une prévision à 37 M€.
+<!-- tableau id=p095-t448 pages=95 -->
+- **Titre** : Le PLF pour 2022 établit une prévision à 37 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3323,8 +3415,9 @@ La loi de finances pour 2021 prévoyait un montant de 3 M€, maintenu en LFR 
 
 #### Prévision pour 2022
 
-<!-- tableau id=p096-t444 pages=96 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 3 M€.
+<!-- tableau id=p096-t444 pages=96 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 3 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3371,7 +3464,9 @@ Le PLF pour 2022 prévoit un montant à 962 M€. Cette prévision tient compte
 
 ## REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
-<!-- tableau id=p098-t215 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t215 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières * | 361 970 | 862 410 | 938 529 | -525 517 |  |  |  | 413 012 |
@@ -3389,7 +3484,7 @@ Le PLF pour 2022 prévoit un montant à 962 M€. Cette prévision tient compte
 | › 2499 Autres remboursements d'avances, de prêts et d'autres créances immobilisées | 42 384 | 182 200 | 179 500 | 11 000 |  |  |  | 190 500 |
 | + |  | 179 000 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Intérêts des prêts à des banques et à des États étrangers (ligne 2401)
@@ -3474,8 +3569,9 @@ La loi de finances initiale pour 2021 prévoyait un montant de 17 M€, révis�
 
 #### Prévision pour 2022
 
-<!-- tableau id=p100-t545 pages=100 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un rendement de 21 M€.
+<!-- tableau id=p100-t545 pages=100 -->
+- **Titre** : Le PLF pour 2022 prévoit un rendement de 21 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3572,8 +3668,9 @@ La loi de finances pour 2021 prévoyait un montant de 13 M€, maintenu lors de
 
 #### Prévision pour 2022
 
-<!-- tableau id=p102-t748 pages=102 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 12 M€.
+<!-- tableau id=p102-t748 pages=102 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 12 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3612,7 +3709,9 @@ Le PLF pour 2022 prévoit un montant de 191 M€ en raison des retours financie
 
 ## AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
-<!-- tableau id=p104-t201 pages=104 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t201 pages=104 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites * | 5 030 494 | 1 729 818 | 2 813 204 | -561 450 |  |  |  | 2 251 755 |
@@ -3631,7 +3730,7 @@ Le PLF pour 2022 prévoit un montant de 191 M€ en raison des retours financie
 | › 2512 Intérêts moratoires | -8 | 4 | 4 | 53 |  |  |  | 57 |
 | › 2513 Pénalités | 2 194 | 3 571 | 3 571 | -1 173 |  |  |  | 2 398 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Produits des amendes de la police de la circulation et du stationnement routiers (ligne 2501)
@@ -3794,8 +3893,9 @@ La loi de finances initiale pour 2021 prévoyait un montant de 12 M€, prévis
 
 #### Prévision pour 2021
 
-<!-- tableau id=p108-t316 pages=108 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 11 M€.
+<!-- tableau id=p108-t316 pages=108 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 11 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3818,8 +3918,9 @@ La loi de finances initiale pour 2021 prévoyait un montant de 10 M€, mainten
 
 #### Prévision pour 2022
 
-<!-- tableau id=p108-t674 pages=108 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 10 M€.
+<!-- tableau id=p108-t674 pages=108 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 10 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3882,7 +3983,9 @@ Le PLF pour 2022 prévoit un montant de 2 M€.
 
 ## DIVERS
 
-<!-- tableau id=p110-t201 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t201 pages=110 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers * | 1 682 675 | 14 474 129 | 10 336 187 | -1 004 134 |  |  |  | 9 332 052 |
@@ -3919,7 +4022,7 @@ Le PLF pour 2022 prévoit un montant de 2 M€.
 | › 2699 Autres produits divers | 237 501 | 409 038 | 285 351 | 109 930 |  |  |  | 395 282 |
 | + |  | 285 351 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 111 -->
@@ -3941,8 +4044,9 @@ La loi de finances initiale pour 2021 prévoyait un montant de 62 M€, prévis
 
 #### Prévision pour 2022
 
-<!-- tableau id=p111-t405 pages=111 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 62 M€, identique à celui prévu pour 2021.
+<!-- tableau id=p111-t405 pages=111 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 62 M€, identique à celui prévu pour 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3994,7 +4098,9 @@ La loi de finances initiale pour 2021 prévoyait un montant de 0 €, prévisio
 
 Le PLF pour 2022 prévoit un montant de 100 M€, en se fondant sur l’hypothèse d’une amélioration de la situation économique et ainsi d’un meilleur résultat du Fonds d’épargne sur l’année 2021.
 
-<!-- tableau id=p112-t558 pages=112 unite="(en milliers d'euros)" -->
+<!-- tableau id=p112-t558 pages=112 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 100 000 |
@@ -4074,8 +4180,9 @@ La loi de finances initiale pour 2021 prévoyait un montant de 7 M€, montant 
 
 #### Prévision pour 2022
 
-<!-- tableau id=p114-t523 pages=114 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 7 M€.
+<!-- tableau id=p114-t523 pages=114 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 7 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4308,8 +4415,9 @@ La loi de finances initiale pour 2021 prévoyait un montant de 10,0 Md€, mont
 
 #### Prévision pour 2022
 
-<!-- tableau id=p120-t274 pages=120 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 7,4 Md€, correspondant à la première demande de décaissement de la France au titre de la Facilité pour la Reprise et la Résilience.
+<!-- tableau id=p120-t274 pages=120 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 7,4 Md€, correspondant à la première demande de décaissement de la France au titre de la Facilité pour la Reprise et la Résilience.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4412,8 +4520,9 @@ La loi de finances initiale pour 2021 prévoyait un montant de 3 M€, montant 
 
 #### Prévision pour 2022
 
-<!-- tableau id=p122-t576 pages=122 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 3 M€.
+<!-- tableau id=p122-t576 pages=122 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 3 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4472,8 +4581,9 @@ Le PLF pour 2022 maintient cette prévision à 1 249 M€.
 
 #### Prévision pour 2022
 
-<!-- tableau id=p124-t192 pages=124 unite="(en milliers d'euros)" -->
-Le PLF pour 2022 prévoit un montant de 30 M€ correspondant au contrecoup des recettes exceptionnelles qui seraient perçues en 2021.
+<!-- tableau id=p124-t192 pages=124 -->
+- **Titre** : Le PLF pour 2022 prévoit un montant de 30 M€ correspondant au contrecoup des recettes exceptionnelles qui seraient perçues en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4519,7 +4629,9 @@ Le PLF pour 2022 prévoit un montant de 395 M€, moyenne observée ces derniè
 
 ## PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p126-t215 pages=126-127 unite="(en milliers d'euros)" -->
+<!-- tableau id=p126-t215 pages=126-127 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales * | 42 011 790 | 43 400 026 | 43 656 131 | -447 456 | 2 975 |  |  | 43 211 650 |
@@ -4559,7 +4671,7 @@ Le PLF pour 2022 prévoit un montant de 395 M€, moyenne observée ces derniè
 | › 3147 Prélèvement exceptionnel sur les recettes de l’État de compensation du Fonds national de péréquation des droits de mutation à titre onéreux (DMTO) |  | 60 000 |  |  |  |  |  |  |
 | › 3152 Prélèvement exceptionnel sur les recettes de l’État au profit des collectivités territoriales et des groupements de communes qui procèdent à l’abandon ou à la renonciation définitive de loyers |  | 10 000 | 10 000 | -10 000 |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 127 -->
@@ -4575,7 +4687,9 @@ Le montant de la DGF pour 2022 s’élève à 26,8 Md€ et a été évalué co
 
 - une majoration de 30 M€ de la dotation forfaitaire du département de La Réunion dans le cadre de de la recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA). Cette composante de la DGF avait fait l’objet d’une minoration en LFI 2021. La majoration en PLF 2022 résulte d’une actualisation du « droit à compensation » de l’État.
 
-<!-- tableau id=p127-t729 pages=127 unite="(en milliers d'euros)" -->
+<!-- tableau id=p127-t729 pages=127 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -2 000 |
@@ -4593,8 +4707,9 @@ La DSI est destinée à compenser aux communes les charges qu’elles supportent
 
 L’évaluation révisée pour l’année 2021 s’établit, à ce stade de l’année, en deçà de l’exécution 2020 et du montant prévu en LFI 2021.
 
-<!-- tableau id=p128-t310 pages=128 unite="(en milliers d'euros)" -->
-Le montant de la DSI en PLF 2022 est évalué à 5,7 M€, soit -1 M€ par rapport à la LFI 2021, tenant compte de la décroissance de cette dépense liée à la baisse mécanique du nombre de bénéficiaires.
+<!-- tableau id=p128-t310 pages=128 -->
+- **Titre** : Le montant de la DSI en PLF 2022 est évalué à 5,7 M€, soit -1 M€ par rapport à la LFI 2021, tenant compte de la décroissance de cette dépense liée à la baisse mécanique du nombre de bénéficiaires.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4626,8 +4741,9 @@ La prévision 2022 du FCTVA s’établit à 6 500 M€, soit un montant proche 
 
 En effet, compte tenu du cycle électoral à la suite des élections municipales de 2020, l’investissement local en 2021 est supposé diminuer entraînant une baisse du FCTVA en 2022. Cependant, le fort rebond de l’investissement constaté au 31 août 2021 et le soutien massif de l’État dont les effets perdureront en 2022 maintiendront probablement le FCTVA à un niveau très élevé. Par ailleurs, la réforme de l’automatisation qui a débuté à compter du 1 er janvier 2021 doit continuer son déploiement en 2022 en faveur des collectivités territoriales.
 
-<!-- tableau id=p129-t476 pages=129 unite="(en milliers d'euros)" -->
-Ainsi, pour le PLF 2022, le montant du  FCTVA est estimé à 6 500 M€, soit une baisse relative de -46 M€ par rapport à la LFI 2021.
+<!-- tableau id=p129-t476 pages=129 -->
+- **Titre** : Ainsi, pour le PLF 2022, le montant du  FCTVA est estimé à 6 500 M€, soit une baisse relative de -46 M€ par rapport à la LFI 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4667,7 +4783,9 @@ Enfin, l’article 29-III de la loi du 21 décembre 2006 de finances pour 2007 a
 
 Le montant de ce prélèvement sur recettes est estimé à 57 M€ en PLF 2022, en baisse de -5 M€ par rapport à la LFI 2021, du fait de recettes moindres attendues sur le niveau du produit de TICPE mise à la consommation sur ce territoire en 2021 et en 2022.
 
-<!-- tableau id=p130-t550 pages=130 unite="(en milliers d'euros)" -->
+<!-- tableau id=p130-t550 pages=130 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 2 557 |
@@ -4692,7 +4810,9 @@ La LFR 2006 a porté la dotation du fonds à 500 M€ par an en 2006, 2007, 200
 
 Le PLF 2022 diminue ce prélèvement sur recettes de -26,7 M€ par rapport à la LFI 2021 afin de tirer les conséquences de l’expérimentation de la recentralisation de la compétence de financement du revenu de solidarité active (RSA) dans le département de la Seine-Saint-Denis. Le montant inscrit en 2022 s’établit à 439 M€.
 
-<!-- tableau id=p131-t331 pages=131 unite="(en milliers d'euros)" -->
+<!-- tableau id=p131-t331 pages=131 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Mesures antérieures au présent PLF | -26 683 |
@@ -4729,8 +4849,9 @@ Il a été créé, à compter de 2011, un prélèvement sur les recettes de l’
 
 Dans le PLF pour 2022, la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) est minorée dans le cadre du mécanisme des variables d’ajustement afin de maîtriser la hausse tendancielle des concours financiers de l’État aux collectivités territoriales, hors FCTVA et hors TVA des régions, par rapport au niveau des crédits fixé par la loi de finances pour 2021. Cette minoration est de -25 M€ pour les régions.
 
-<!-- tableau id=p132-t538 pages=132 unite="(en milliers d'euros)" -->
-La DCRTP atteindra ainsi 2 880 M€ en PLF 2022.
+<!-- tableau id=p132-t538 pages=132 -->
+- **Titre** : La DCRTP atteindra ainsi 2 880 M€ en PLF 2022.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4939,7 +5060,9 @@ Ce PSR, évalué à 10 M€ en 2021, n’est pas reconduit en 2022.
 
 ## PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE
 
-<!-- tableau id=p140-t215 pages=140 unite="(en milliers d'euros)" -->
+<!-- tableau id=p140-t215 pages=140 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2020 | Évaluation initiale pour 2021 LFI LFI+LFR | Évaluation révisée pour 2021 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2022 Mesures nouvelles du présent PLF | 2021 et Mesures de périmètre et de transfert | Évaluation proposée pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au profit de l'Union européenne * | 23 691 255 | 27 200 000 | 26 485 000 | -80 667 |  | -4 333 |  | 26 400 000 |
@@ -4947,7 +5070,7 @@ Ce PSR, évalué à 10 M€ en 2021, n’est pas reconduit en 2022.
 | › 3201 Prélèvement sur les recettes de l'État au profit du budget de l'Union européenne | 23 691 255 | 27 200 000 | 26 485 000 | -80 667 |  | -4 333 |  | 26 400 000 |
 | + |  | 26 421 000 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 Le financement du budget de l’Union européenne est assuré par les ressources propres dites traditionnelles (RPT), constituées des droits de douane, collectés par les États pour le compte de l’Union européenne, et par des contributions assises, sur une assiette de TVA harmonisée, sur le revenu national brut (RNB) et – depuis 2021 – sur les déchets plastiques non recyclés de chaque État membre. Les États membres financent en outre les rabais dont bénéficient certains États membres comme l’Allemagne, les Pays-Bas et la Suède depuis 2007 et l’Autriche et le Danemark à compter de 2014.
@@ -4997,7 +5120,9 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 | Prélèvement total | 26 400 |
 <!-- /tableau -->
 
-<!-- tableau id=p141-t738 pages=141 unite="(en milliers d'euros)" -->
+<!-- tableau id=p141-t738 pages=141 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -80 667 |
@@ -5015,7 +5140,9 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 
 ## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
-<!-- tableau id=p144-t198 pages=144-147 unite="(en milliers d'euros)" -->
+<!-- tableau id=p144-t198 pages=144-147 -->
+- **Unité** : (en milliers d'euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2021 | Autorisations d’engagement › PLF 2022 | Crédits de paiement › LFI 2021 | Crédits de paiement › PLF 2022 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 10 069 | 10 708 | 10 069 | 10 708 |
@@ -5342,7 +5469,7 @@ Cette évolution s’explique notamment par :
 - la rebudgétisation d'une taxe et la suppression d'une affectation pour un montant de 0,1 Md€.
 
 <!-- tableau id=p153-t704 pages=153-154 -->
-Taxes dont le plafond augmente aux termes du PLF 2022
+- **Titre** : Taxes dont le plafond augmente aux termes du PLF 2022
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -5366,7 +5493,7 @@ Taxes dont le plafond augmente aux termes du PLF 2022
 <!-- entete-page: 154 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2022 -->
 
 <!-- tableau id=p154-t611 pages=154 -->
-Taxes dont le plafond diminue aux termes du PLF 2022
+- **Titre** : Taxes dont le plafond diminue aux termes du PLF 2022
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -5436,7 +5563,7 @@ Les montants figurant dans les tableaux sont arrondis au millier d’euros le pl
 Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
 
 <!-- tableau id=p156-t424 pages=156 -->
-(recettes nettes en milliers d'euros)
+- **Titre** : (recettes nettes en milliers d'euros)
 
 | Secteur / Catégorie juridique | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -5474,7 +5601,7 @@ Le tableau suivant est un extrait de la "Liste des taxes affectées" dématéria
 Chaque total partiel et le total général d'un produit cumulent le produit des taxes avec un plafond pour l'année (un produit sans plafond n'est pas totalisé).
 
 <!-- tableau id=p157-t265 pages=157-161 -->
-(recettes nettes en milliers d'euros)
+- **Titre** : (recettes nettes en milliers d'euros)
 
 | Loi fixant le plafonnement Taxe et bénéficiaire | + | Produit | 2021 Plafond | Reverse-ment | Produit | 2022 Plafond | Reverse-ment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5593,10 +5720,8 @@ Les symboles ou abréviations suivants signifient :
 
 Une case est grisée quand la taxe n'existe pas.
 
-### Organismes d'administration centrale
-
 <!-- tableau id=p162-t453 pages=162 -->
-Organismes d'administration centrale
+- **Titre** : Organismes d'administration centrale
 
 | Description | Exécution 2020 | (recettes nettes Prévision 2021 | en milliers d'euros) Prévision 2022 |
 | --- | --- | --- | --- |
@@ -5630,7 +5755,7 @@ Organismes d'administration centrale
 <!-- entete-page: 164 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
 <!-- tableau id=p164-t118 pages=164 -->
-(recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Droit de sécurité Art. L2221-6 du Code des transports et art 3.1 de la loi n°2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports
+- **Titre** : (recettes nettes en milliers d'euros) Exécution Prévision Prévision Description 2020 2021 2022 Droit de sécurité Art. L2221-6 du Code des transports et art 3.1 de la loi n°2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports
 
 | AFITF - Agence de financement des infrastructures de transport de France - Taxe de solidarité sur les billets d'avion art.... du code général des impôts - Fraction affectée du produit du relèvement du tarif de taxe intérieure de consommation sur les produits énergétiques (TICPE) sur le carburant gazole Art. 36 de la LFI 2015 - Taxe due par les concessionnaires d'autoroutes Art 302 bis ZB du CGI › OFB - Office français de la biodiversité - Droit d'examen du permis de chasse Art. L423-6 du Code l'environnement - Redevance pour délivrance initiale du permis de chasse Art. R423-11 du Code de l'environnement › ANDRA - Agence nationale pour la gestion des déchets radioactifs - Taxe additionnelle à la taxe sur les installations nucléaires de base - Recherche Art. 43 V de la LFI 2000 - Contribution spéciale pour la gestion des déchets radioactifs - Conception Art. 58 de la LFR 2013 | 2 045 347 Néant 1 586 700 458 647 › 9 600 600 9 000 › 212 815 64 155 148 660 | 1 941 667 90 000 1 285 000 566 667 › 9 600 600 9 000 › 212 815 64 155 148 660 | 1 942 667 91 000 1 285 000 566 667 › 9 600 600 9 000 › 145 772 65 072 80 700 |
 | --- | --- | --- | --- |
@@ -5688,10 +5813,8 @@ Fraction des Prélèvements sociaux sur les jeux prévus aux art. L137-20 à L13
 
 Contributions pour frais de contrôle Art. L612-20 du Code monétaire et financier (créé par l'art.1 de l'ordonnance n°2010-76 du 21 janvier 2010)
 
-### Secteur social
-
 <!-- tableau id=p166-t445 pages=166 -->
-Secteur social
+- **Titre** : Secteur social
 
 | Description | Exécution 2020 | (recettes Prévision 2021 | nettes en milliers d'euros) Prévision 2022 |
 | --- | --- | --- | --- |
@@ -5746,10 +5869,8 @@ Secteur social
 
 Cotisation au profit des caisses d’assurances d’accidents agricoles d’Alsace-Moselle -
 
-### Secteur local
-
 <!-- tableau id=p169-t316 pages=169 -->
-Secteur local
+- **Titre** : Secteur local
 
 | Description | Exécution 2020 | (recettes nettes Prévision 2021 | en milliers d'euros) Prévision 2022 |
 | --- | --- | --- | --- |
@@ -5821,10 +5942,8 @@ Art. 28 de la LFR-IV 2010 et art. L.331-35 et suiv. du Code de l'urbanisme
 | Chambres départementales d'agriculture Taxe additionnelle à la taxe foncière sur les propriétés non bâties, pour frais de chambres d'agriculture (TCA-TFPNB) Art. 1604 du CGI | 292 000 | 292 000 | 292 000 |
 <!-- /tableau -->
 
-### Autres bénéficiaires
-
 <!-- tableau id=p173-t316 pages=173 -->
-Autres bénéficiaires
+- **Titre** : Autres bénéficiaires
 
 | Description | Exécution 2020 | (recettes nettes Prévision 2021 | en milliers d'euros) Prévision 2022 |
 | --- | --- | --- | --- |
@@ -5944,7 +6063,9 @@ Autres bénéficiaires
 <!-- p. 180 -->
 <!-- entete-page: 180 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I TAXES AFFECTÉES PAR BÉNÉFICIAIRE PLF 2022 -->
 
-<!-- tableau id=p180-t136 pages=180 unite="(en milliers d'euros)" -->
+<!-- tableau id=p180-t136 pages=180 -->
+- **Unité** : (en milliers d'euros)
+
 | Impôt / Loi /Mesure fiscale | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 1101 Impôt sur le revenu |  |  |  |  |  |

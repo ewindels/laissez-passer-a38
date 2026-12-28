@@ -30,7 +30,6 @@ errata: []
 ##### Mars 2024
 
 <!-- p. 3 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -63,7 +62,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - III - Un empilement de dispositifs compensé par une simplification efficace des démarches — p. 55
@@ -97,7 +95,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédures et méthodes
 
@@ -117,7 +114,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le présent rapport est issu d’une enquête conduite par la cinquième chambre de la Cour des comptes sur le fondement de l’article L.143-6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
@@ -134,7 +130,6 @@ L’enquête de terrain a été complétée par un parangonnage sur les services
 Le projet de rapport a été délibéré le 19 janvier 2024, par la cinquième chambre, présidée par Mme Démier, et composée de M. Aulin et Mme de Coincy, conseillers maîtres, ainsi que, en tant que rapporteurs, MM. Suard et Gourdin, conseillers maîtres, Mme Mezbourian, vérificatrice des juridictions financières, et, en tant que contre-rapporteur, M. Duboscq, conseiller maître.
 
 <!-- p. 7 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -149,7 +144,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 9 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Synthèse
 
@@ -161,7 +155,6 @@ Source : Cour des comptes (données 2022, ou 2021 en cas de données 2022 non di
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans un contexte de tension croissante sur le niveau global des dépenses publiques, la Cour a examiné les soutiens de l’État aux services à la personne sous l’angle de la qualité de la dépense publique et propose des perspectives d’évolution qui, sans dégrader la réalisation des principaux objectifs de ces soutiens, sont porteuses d’économies.
 
@@ -180,7 +173,6 @@ Cela invite à mettre en perspective l’ampleur des moyens alloués à ce secte
 [^2]: 2 Loi du 26 juillet 2005 relative au développement des services à la personne.
 
 <!-- p. 11 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -200,7 +192,6 @@ La hausse non maîtrisée de la dépense publique (8,8 Md€ en 2022, en hausse 
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette hausse s’explique à la fois par le renforcement de certains dispositifs de soutien, par l’augmentation du coût horaire de ces activités, liée à la hausse du Smic, et à la montée en puissance des prestataires dont les tarifs sont plus élevés que le coût pour un particulier de l’emploi direct d’un salarié à son domicile.
 
@@ -213,7 +204,6 @@ La complexité de ces mécanismes, fruit d’une sédimentation progressive sans
 Pour le secteur lui-même, qu’il s’agisse de la régulation du nombre de prestataires, du contrôle de qualité ou des conditions de travail, les pouvoirs publics sont confrontés à une grande hétérogénéité des règles, par ailleurs difficilement applicables et contrôlables compte tenu des moyens humains et juridiques disponibles. En dépit du poids des soutiens financiers et des efforts des différentes parties prenantes du secteur, ce dernier demeure par ailleurs confronté à des difficultés de recrutement continues, auxquelles les politiques de rémunération et de formation professionnelle, encore à parfaire, n’apportent que des réponses partielles.
 
 <!-- p. 13 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -233,7 +223,6 @@ Au demeurant, les données et outils disponibles ne permettent pas de distinguer
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le secteur s’est transformé et l’offre s’est diversifiée, principalement du fait de la montée en puissance du secteur privé à but lucratif, sans que cette mutation puisse être mise au crédit des dispositifs de soutien, faute de stratégie claire en la matière. Enfin, la contribution du secteur aux objectifs sociaux (autonomie des personnes âgées ou handicapées, garde d’enfant, emploi féminin) est difficilement mesurable et l’articulation entre les soutiens aux services à la personne et les prestations sociales reste mal assurée.
 
@@ -246,7 +235,6 @@ Le crédit d’impôt doit, quant à lui, être repensé afin de permettre une m
 À cette fin, il pourrait être recentré, dans un premier scénario, sur les seules activités de la vie quotidienne, avec un taux et un plafond revus à la baisse ; les activités qui relèvent des politiques sociales (autonomie des personnes âgées ou en situation de handicap, accueil du jeune enfant) seraient désormais soutenues exclusivement à travers les dispositifs propres à ces politiques sociales qui pourraient être, le cas échéant, révisés grâce à la réallocation d’une fraction de la dépense fiscale. Une telle réforme implique des conséquences significatives sur les prestations sociales pour maintenir le même niveau de soutien aux personnes fragiles. Mais elle permettrait non seulement de réduire la dépense globale en faveur des services à la personne tout en maintenant un niveau de soutien suffisant pour lutter contre le recours au travail dissimulé, mais également de faciliter le pilotage des politiques sociales sectorielles en mettant fin à l’enchevêtrement des outils et des objectifs.
 
 <!-- p. 15 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -258,10 +246,8 @@ Enfin, l’avantage fiscal pourrait être différencié en fonction des modalit�
 
 La refonte des mécanismes de soutien suggérée par le présent rapport permettrait une économie globale pour les finances publiques comprise, selon le scénario retenu, entre 0,9 et 1,1 Md€, soit plus de 10 % de l’effort financier total, sous réserve de l’impact sur le recours aux services à la personne que les données disponibles ne permettent pas d’estimer.
 
-###### Tableau n° 1 : impact des scénarios proposés sur la dépense
-
 <!-- tableau id=p015-t452 pages=15 -->
-Tableau n° 1 : impact des scénarios proposés sur la dépense
+- **Titre** : Tableau n° 1 : impact des scénarios proposés sur la dépense
 
 | En M€ | Scénario 1 | Scénario 2 |
 | --- | --- | --- |
@@ -270,12 +256,11 @@ Tableau n° 1 : impact des scénarios proposés sur la dépense
 | Crédit d’impôt | - 1 702 | - 362 |
 | Prestations sociales | 1 468 | 333 |
 | Solde global | - 1 103 | - 898 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 17 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Récapitulatif des recommandations
 
@@ -299,7 +284,6 @@ d’ici la fin de l’année 2025 :
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Concernant la modification des soutiens au secteur, dans le cadre
 
@@ -322,7 +306,6 @@ ________________________
 * : recommandation visant les politiques publiques. ** : recommandation visant la gestion de ces politiques.
 
 <!-- p. 19 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -336,7 +319,6 @@ Dans sa précédente enquête sur le sujet en 20144, la Cour des comptes avait s
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le soutien public se distingue à la fois par son intensité, plus marquée que dans la plupart des pays comparables, et par sa complexité, liée à la multiplicité des mécanismes fiscaux et sociaux, qui interviennent à plusieurs niveaux distincts et qui diffèrent selon les activités concernées et les modalités d’emploi. La simplification des démarches facilite le recours des particuliers aux services à la personne et l’accès aux aides dont ils peuvent bénéficier, mais elle ne réduit pas la complexité pour les administrations, entravant le pilotage partagé entre une multiplicité d’acteurs. Celle-ci est le corollaire de la diversité des objectifs poursuivis et de l’hétérogénéité du secteur, au point de se demander s’il constitue un objet pertinent pour la construction d’une politique publique cohérente.
 
@@ -345,7 +327,6 @@ Le présent rapport est consacré aux dispositifs de soutien mis en œuvre par l
 Le premier chapitre du présent rapport vise à mettre en lumière les principales caractéristiques du secteur des services à la personne et à décrire l’évolution de son activité et des soutiens qui lui sont alloués (I). Le deuxième chapitre étudie les objectifs poursuivis par ces dispositifs de soutien, la manière dont ils sont pilotés et la façon dont ils s’articulent (II). Le troisième chapitre est consacré aux défis que le secteur rencontre : défi de l’attractivité, dans le contexte d’une aggravation des tensions de recrutement ; défi de la qualité, s’agissant notamment des activités exercées auprès de publics vulnérables (III). Le quatrième chapitre vise à mettre en balance les moyens déployés et les résultats obtenus au regard des différents objectifs, explicites ou implicites (IV). Sur cette base, il propose plusieurs scénarios de réforme susceptibles de renforcer l’efficacité des soutiens publics et de dégager des économies, sans nuire au développement du secteur.
 
 <!-- p. 21 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -367,7 +348,6 @@ Selon le code du travail, les services à la personne regroupent les tâches mé
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 2 : des activités diverses visant des publics variés
 
@@ -378,7 +358,6 @@ La partie réglementaire du même code détaille la liste des 26 activités corr
 [^5]: 5 Décret n° 2016-1895 du 28 décembre 2016 relatif aux activités de services à la personne.
 
 <!-- p. 23 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -404,7 +383,6 @@ Enfin, à la frontière du mode mandataire et du mode prestataire, le code du tr
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 3 : les modalités du recours aux services à la personne
 
@@ -413,7 +391,6 @@ Source : Cour des comptes
 Le recours à ces différentes modalités d’emploi varie sensiblement selon la nature des activités considérées. Bien que les limites de l’appareil statistique invitent à manier ces comparaisons avec précaution (cf. chapitre II / II - C), l’entretien de la maison et la garde d’enfant occupent une part nettement plus importante chez le particulier employeur que chez les prestataires. Ces derniers, à l’exception des micro-entrepreneurs, se consacrent majoritairement à l’assistance aux personnes âgées ou en situation de handicap.
 
 <!-- p. 25 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -433,7 +410,6 @@ Depuis 2011, les organismes prestataires et mandataires doivent déclarer leur a
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ils doivent développer exclusivement leur activité dans le champ des services à la personne6. Cette condition d’activité exclusive vise à prévenir la fraude et à empêcher que les soutiens bénéficient à d’autres activités que celles énumérées dans la définition réglementaire.
 
@@ -441,10 +417,8 @@ Ils doivent développer exclusivement leur activité dans le champ des services 
 
 Seules les activités exercées auprès de publics vulnérables (enfants, personnes âgées ou en situation de handicap) relèvent d’un régime administratif protecteur, reposant sur un agrément ou sur une autorisation. Plusieurs différences distinguent ces deux procédures.
 
-###### Tableau n° 2 : les régimes d’agrément et d’autorisation
-
 <!-- tableau id=p026-t350 pages=26 -->
-Tableau n° 2 :  les régimes d’agrément et d’autorisation
+- **Titre** : Tableau n° 2 :  les régimes d’agrément et d’autorisation
 
 |  | Agrément | Autorisation |
 | --- | --- | --- |
@@ -454,7 +428,7 @@ Tableau n° 2 :  les régimes d’agrément et d’autorisation
 | ›› Financement et tarification | Prix fixés librement, mais évolution encadrée par un arrêté annuel du ministre chargé de l’économie et des finances | Financé directement par le conseil départemental selon une tarification horaire arrêtée structure par structure |
 | ›› Contrôle ex post | N/A | Évaluation interne et externe obligatoire tous les cinq ans |
 
-* Direction départementale de l’emploi, du travail et des solidarités Source : Cour des comptes
+- **Note** : * Direction départementale de l’emploi, du travail et des solidarités Source : Cour des comptes
 <!-- /tableau -->
 
 Jusqu’en 2015, les activités d’assistance aux personnes âgées ou en situation de handicap relevaient à la fois du champ des établissements et services sociaux et médico-sociaux soumis à autorisation et du champ des organismes de services à la personne soumis à agrément ; elles
@@ -462,7 +436,6 @@ Jusqu’en 2015, les activités d’assistance aux personnes âgées ou en situa
 [^6]: 6 Certains prestataires sont exemptés de la condition d’exclusivité. Ces structures doivent cependant mettre en place une comptabilité séparée permettant de rendre compte des charges et des produits liés à leurs seules activités de services à la personne.
 
 <!-- p. 27 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -490,7 +463,6 @@ D’autre part, deux de ces trois conventions collectives couvrent un champ plus
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## II - Une stagnation de l’activité qui masque des tendances contradictoires
 
@@ -505,7 +477,6 @@ Le poids du secteur dans l’économie française est difficile à mesurer en l�
 [^7]: 7 L’OCDE estime à 41,3 milliards le nombre d’heures travaillées en France en 2021.
 
 <!-- p. 29 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -521,7 +492,6 @@ De même, les limites de l’appareil statistique ne permettent pas de suivre l�
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Des acteurs en mutation
 
@@ -542,7 +512,6 @@ Parmi les prestataires, la place occupée par les entreprises du secteur privé 
 [^10]: 10 Ibid.
 
 <!-- p. 31 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -562,7 +531,6 @@ Cette montée en puissance du secteur privé à but lucratif n’est pas une ten
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La situation reste contrastée selon le type d’activités considéré : le secteur privé à but lucratif représente plus de 90 % des organismes relevant d’un simple régime déclaratif, mais moins de la moitié des organismes agréés, qui restent majoritairement associatifs ou publics. Cependant, la part de l’activité des entreprises consacrée à l’assistance aux personnes âgées ou en situation de handicap progresse (49 % en 2020 contre 32 % en 2010).
 
@@ -581,7 +549,6 @@ Majoritaires en nombre de prestataires, les micro-entrepreneurs ne représentent
 Ils exercent presque exclusivement dans les services de la vie quotidienne relevant de la simple déclaration : en 2020, selon la Dares, la quasi-totalité de leurs interventions étaient concentrées dans l’entretien de la maison (39 %), le jardinage et le bricolage (29 %) et le soutien scolaire ou les cours à domicile (19 %).
 
 <!-- p. 33 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -603,7 +570,6 @@ Le soutien financier de l’État spécifiquement ciblé vers les services à la
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 4 : dépenses fiscales et sociales en faveur des services à la personne de 2012 à 2023
 
@@ -616,7 +582,6 @@ Dans son rapport de 2014, la Cour relevait que le coût brut des dépenses fisca
 Cette tendance s’est confirmée au cours de la dernière décennie : la dépense totale de l’État a crû de plus de 40 % en euros courants et de près de 25 % en euros constants entre 2012 et 2022. Cette augmentation est concentrée sur les cinq dernières années (+ 37 %), après une quasi-stabilité entre 2012 et 2017. Les effets de périmètre (cf. annexe n°2) ne l’expliquent que très partiellement.
 
 <!-- p. 35 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -636,7 +601,6 @@ L’augmentation du coût du crédit d’impôt pour l’emploi d’un salarié 
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les deux hausses les plus significatives intervenues ces dix dernières années s’expliquent ainsi par la généralisation du crédit d’impôt (2018)14 et la mise en place de l’avance immédiate du crédit d’impôt (2022)15.
 
@@ -657,7 +621,6 @@ Plusieurs dispositifs de droit commun bénéficient au secteur des services à l
 [^13]: 13 Il représentait, en 2022, 6 % des dépenses fiscales totales et 16 % de celles relatives à l’impôt sur le revenu. 14 Cette réforme s’est traduite par une augmentation de la dépense fiscale de 1,2 Md€ entre 2017 et 2018, qui explique à elle seule plus de la moitié de la hausse de la dépense publique entre 2012 et 2022. 15 Le coût est estimé à 255 M€ en 2022, 1 Md€ en 2023 et 1,9 Md€ en 2024.
 
 <!-- p. 37 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -679,7 +642,6 @@ On distingue en Europe quatre grands modèles concernant les services à la pers
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Parmi ces différents modèles, les politiques mises en place dans les pays nordiques et en Belgique sont celles qui offrent le plus de points de similitude avec la France.
 
@@ -690,7 +652,6 @@ Source : Cour des comptes
 Le modèle nordique (cf. schéma ci-dessous) repose sur une forte prévalence de l’offre publique pour la garde d’enfant et le maintien à domicile des personnes âgées ou dépendantes (qui sont donc exclus des dispositifs de type « services à la personne ») et sur le développement d’un système de réduction d’impôt pour les autres services. Les plafonds de crédit d’impôt y sont généralement un peu moins élevés qu’en France alors que le coût de la vie y est beaucoup plus élevé.
 
 <!-- p. 39 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -704,14 +665,12 @@ Le système mis en place en Belgique (cf. schéma ci-dessous) est centré sur l�
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 5 : les titres-services belges
 
 Source : Cour des comptes
 
 <!-- p. 41 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SECTEUR HÉTÉROCLITE DONT L’ACTIVITÉ STAGNE MALGRÉ UN SOUTIEN CROISSANT
 
@@ -726,7 +685,6 @@ Cet ensemble est traversé par de profondes mutations : recul de l’emploi dire
 Cette stagnation contraste avec la hausse de la dépense de l’État (+ 25 % en euros constants entre 2012 et 2022), particulièrement marquée depuis 2017 et liée principalement aux réformes du crédit d’impôt (généralisation, déploiement de l’avance immédiate). La dépense par heure travaillée (hors aides des collectivités territoriales et de la Sécurité sociale et dispositifs de droit commun) atteint 9,38 € en 2021, soit un montant proche du Smic brut, contre 6,73 € en 2012. D’autres pays européens ont développé une politique de soutien aux services à la personne, mais la France se distingue par la diversité et l’intensité des aides accordées.
 
 <!-- p. 43 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -746,7 +704,6 @@ Le soutien aux services à la personne poursuit deux séries d’objectifs : les
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La direction générale de entreprises (DGE), à l’occasion de la contradiction avec la Cour, a par ailleurs évoqué un objectif de solvabilisation de la demande, permettant de garantir un accès pour tous à cette offre de service. Le caractère réaliste de cet objectif, tant au regard des caractéristiques actuelles des foyers qui recourent aux services à la personne (très majoritairement les foyers les plus aisés), que du niveau de dépenses qui serait nécessaire pour permettre à l’ensemble des ménages d’y recourir, n’a pas été évalué. En tout état de cause, il ne figure aujourd’hui dans aucun texte de référence. Le présent rapport se concentre donc sur les objectifs sociaux et économiques classiques et officiellement affichés.
 
@@ -763,7 +720,6 @@ a) Le développement économique du secteur
 À partir de 1992, avec la création d’une réduction d’impôt, et surtout de 2005, avec le « plan Borloo », l’objectif de développement économique tend à prendre le pas sur la logique de solidarité. Il s’agit :
 
 <!-- p. 45 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -793,7 +749,6 @@ L’objectif de création d’emploi est indissociable de l’objectif de lutte 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La régularisation du travail dissimulé est encouragée par des dispositifs permettant d’alléger le coût du travail comme le reste à charge et par des mesures de simplification ciblées notamment vers les particuliers employeurs. Elle vise à la fois à garantir les droits des travailleurs et à accroître les recettes sociales et fiscales, ce deuxième objectif devant toutefois être mis en regard du coût des incitations.
 
@@ -808,7 +763,6 @@ La dernière formalisation de la stratégie remonte à la deuxième moitié des 
 [^18]: 18 Direction générale du Trésor, La politique de soutien aux services à la personne, Trésor-Éco n° 175, août 2016. 19 Lancement du « plan Borloo » (2005), rapport Debonneuil (2008), plan 2 (2009).
 
 <!-- p. 47 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -818,10 +772,8 @@ UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
 Les objectifs poursuivis, divers, impliquent des choix différents et donc des contradictions potentielles, en termes d’activités éligibles, de ciblage des bénéficiaires ou de types d’outils à mobiliser.
 
-###### Tableau n° 3 : ciblage des soutiens en fonction des objectifs
-
 <!-- tableau id=p047-t271 pages=47 -->
-Tableau n° 3 : ciblage des soutiens en fonction des objectifs
+- **Titre** : Tableau n° 3 : ciblage des soutiens en fonction des objectifs
 
 | Objectifs | Activités | Publics et modalités | Outils |
 | --- | --- | --- | --- |
@@ -830,9 +782,9 @@ Tableau n° 3 : ciblage des soutiens en fonction des objectifs
 | ›› Développement du secteur | Dépenses de confort (élasticité-prix en principe plus forte) | Tous, avec une préférence pour le mode prestataire | Crédit d’impôt, taux réduits de TVA |
 | ››› Création d’emploi |  |  |  |
 | ››› Lutte contre le travail dissimulé |  | Particuliers employeurs (risque de travail dissimulé plus élevé) | Exonérations de cotisations (baisse du coût du travail) |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En l’absence de stratégie formalisée, ces contradictions sont arbitrées au fil de l’eau, sans que la cohérence ni la continuité des choix soit assurée. Les administrations concernées soulignent, à juste titre, que la clarification des objectifs est un préalable indispensable à la modification des dispositifs.
 
@@ -846,7 +798,6 @@ L’ensemble des dispositifs de soutien sont ainsi rattachés, à de rares excep
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le tome II « voies et moyens » du projet de loi de finances (PLF) se borne à indiquer que le crédit d’impôt et les régimes de TVA visent à « développer les emplois de service à la personne ». Les niches sociales poursuivent, quant à elles, selon l’annexe 4 du projet de loi de financement de la sécurité sociale (PLFSS), deux objectifs : « favoriser le maintien à leur domicile des personnes en situation de dépendance » et « développer l’emploi [déclaré]21 dans le secteur des services à la personne » ; la déduction forfaitaire a, quant à elle, pour objectif de « diminuer le coût du travail pour développer l’emploi dans le secteur des services à la personne et lutter contre l’emploi dissimulé ».
 
@@ -861,7 +812,6 @@ La lutte contre le travail dissimulé est au cœur des législations belge22, su
 [^21]: 21 L’objectif affiché est le « développement de l’emploi » s’agissant des exonérations bénéficiant aux prestataires et le « développement de l’emploi déclaré » s’agissant des exonérations bénéficiant aux particuliers employeurs. 22 Chambre des représentants de Belgique, Projet de loi visant à favoriser le développement des services et de l’emploi de proximité, juin 2001. 23 Riksdag, Projet de loi pour une réduction d’impôt pour les services aux ménages (Skattelättnader för hushållstjänster), mars 2007. 24 Eurofound, Regulation of domestic work, Netherlands, 2009. 25 Eurostat, Statistics explained, How do women and men use their time, avril 2019.
 
 <!-- p. 49 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -887,12 +837,9 @@ Mais la DGE doit compter avec de nombreuses administrations exerçant des compé
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 4 : administrations compétentes en matière de services à la personne
 
 <!-- tableau id=p050-t295 pages=50 -->
-Tableau n° 4 : administrations compétentes en matière de services à la personne
+- **Titre** : Tableau n° 4 : administrations compétentes en matière de services à la personne
 
 | Administrations | Compétences principales |
 | --- | --- |
@@ -904,14 +851,13 @@ Tableau n° 4 : administrations compétentes en matière de services à la perso
 | ›› Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) | Protection des consommateurs Régulation tarifaire |
 | ›› Direction de l’animation de la recherche, des études et des statistiques (Dares) | Suivi statistique du secteur (particuliers employeurs, mandataires et prestataires) |
 | › Direction de la recherche, des études, de l'évaluation et des statistiques (Drees) | Suivi statistique des établissements et services sociaux ou médico-sociaux et des politiques d’autonomie et d’accueil du jeune enfant |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^27]: 27 Paje-CMG : prestation d’accueil du jeune enfant - complément du libre choix de mode de garde.
 
 <!-- p. 51 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -937,7 +883,6 @@ La présentation budgétaire des dépenses de soutien, aujourd’hui intégralem
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, le rôle de chef de file dévolu à la DGE est susceptible d’influer sur la priorisation des objectifs. Même si elle revendique une attitude neutre à l’égard des différentes modalités d’emploi, elle est par construction plus sensible aux enjeux du secteur privé à but lucratif qu’à ceux des associations ou des particuliers employeurs. Le transfert du pilotage à la DGE a été concomitant à la montée en puissance du secteur privé à but lucratif, sans qu’on puisse démontrer de lien entre les deux. Au demeurant, l’outil statistique sur lequel elle s’appuie ne couvre que les prestataires et mandataires, l’obligeant, pour les particuliers employeurs, à s’appuyer sur des sources externes qu’elle exploite peu.
 
@@ -954,7 +899,6 @@ Ces agents ne disposent pas du temps nécessaire pour se consacrer pleinement à
 Bien que ces agents relèvent administrativement et budgétairement du ministère chargé du travail, la DGE assume à leur égard un rôle de support et d’animation, en mettant à leur disposition divers outils et en organisant chaque année trois à quatre webinaires de formation.
 
 <!-- p. 53 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -980,7 +924,6 @@ En 2012, un groupe de travail du Conseil national de l’information statistique
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Commission « Emploi, qualifications et revenus du travail » du CNIS prévoit la réalisation d’un bilan de ces préconisations et invite la coordination des acteurs pour répertorier les sources mises à disposition par la statistique publique sur ce secteur. À terme, la Dares et la DGE souhaitent s’appuyer sur les données collectées par l’Urssaf – caisse nationale dans le cadre du déploiement de l’avance immédiate pour améliorer la connaissance des coûts horaires par activité.
 
@@ -1001,7 +944,6 @@ D’autre part, il est impossible de décomposer la dépense publique par nature
 [^30]: 30 Les exonérations de cotisations sociales permettent d’abaisser le coût de la prestation, les taux réduits de TVA de diminuer le prix payé par les clients bénéficiaires, tandis que le crédit d’impôt et les prestations sociales influent sur le reste à charge.
 
 <!-- p. 55 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1027,12 +969,9 @@ Le soutien aux services à la personne repose sur la combinaison de dispositifs 
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 5 : ciblage des principaux dispositifs de soutien
 
 <!-- tableau id=p056-t198 pages=56 -->
-Tableau n° 5 : ciblage des principaux dispositifs de soutien
+- **Titre** : Tableau n° 5 : ciblage des principaux dispositifs de soutien
 
 | Dispositifs | Activités éligibles | Modalités d’emploi | Publics éligibles |
 | --- | --- | --- | --- |
@@ -1042,9 +981,9 @@ Tableau n° 5 : ciblage des principaux dispositifs de soutien
 | ››› Associations : exonération de TVA | Activités éligibles aux taux réduits | Prestataire (association) | Personnes fragiles ou dépendantes |
 | ››› Déduction forfaitaire | Toutes | Particulier employeur | Tous |
 | ››› Exonérations « publics fragiles » | Aide à domicile | Toutes (mais règles de calcul différentes) | Publics « fragiles » |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le crédit d’impôt pour l’emploi d’un salarié à domicile, qui représente la majorité de l’effort public, est l’instrument dont la portée est la plus générale ; les autres dispositifs sont davantage ciblés sur certaines activités, certaines modalités d’emploi ou certains publics bénéficiaires, ces trois critères pouvant d’ailleurs se combiner.
 
@@ -1055,7 +994,6 @@ La complexité du dispositif est aggravée par l’instabilité des règles, ill
 Ces dix dernières années, les réformes ponctuelles se sont succédé, de manière souvent contradictoire (alternance de mesures d’économies et de renforcements des soutiens) et sans s’inscrire dans une stratégie d’ensemble ni dans une analyse globale des soutiens.
 
 <!-- p. 57 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1075,7 +1013,6 @@ De 1999 à 2010, l’ensemble des services à la personne bénéficiaient d’un
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 6 : taux de TVA applicables aux services à la personne
 
@@ -1086,7 +1023,6 @@ La liste des activités bénéficiant de taux réduits n’a pas été révisée
 Le champ d’application du taux de 5,5 % (les « prestations de services exclusivement liées aux gestes essentiels de la vie quotidienne des personnes handicapées et des personnes âgées dépendantes qui sont dans l'incapacité de les accomplir ») est cohérent et bien délimité. En revanche, la distinction entre le taux intermédiaire de 10 % et le taux normal de 20 %, qui relève du pouvoir réglementaire, repose sur des critères sinon arbitraires, du moins non explicités. De fait, si l’ensemble des services afférents à l’enfance bénéficient du taux intermédiaire, les « services de la vie quotidienne » relèvent soit du taux intermédiaire, soit du taux normal.
 
 <!-- p. 59 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1106,7 +1042,6 @@ Contrairement à la déduction forfaitaire, les exonérations de cotisations soc
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cependant, ni les textes ni le bulletin officiel de la sécurité sociale n’indiquent clairement, parmi les 26 activités de services à la personne, celles qui sont éligibles à ces exonérations. Afin d’améliorer la lisibilité du dispositif et de sécuriser les pratiques, une clarification de la notion d’aide à domicile, mieux articulée avec la liste réglementaire des services à la personne, serait souhaitable.
 
@@ -1125,7 +1060,6 @@ Les taux réduits de TVA ne s’appliquent qu’aux activités exercées par un 
 [^37]: 37 Le mode mandataire n’est pas une modalité de réalisation d’un service à la personne mais une prestation de service en tant que telle, ce qui suppose de lui appliquer le taux normal et non le taux attaché à l’activité offerte. 38 La Commission européenne avait, selon la DLF, informellement indiqué qu’elle ne considèrerait le contentieux clos qu’une fois que l’inapplicabilité des taux réduits de TVA aux mandataires aurait été clarifiée.
 
 <!-- p. 61 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1139,24 +1073,21 @@ b) Des exonérations de cotisations différentes entre les salariés des particu
 
 Quatre régimes de cotisations, dont trois sont propres aux services à la personne, coexistent (cf. annexe n° 5). Ces différents régimes sont le résultat d’un empilement de réformes ponctuelles plutôt que la traduction d’une stratégie d’ensemble. Les comparaisons directes sont rendues difficiles par leurs caractéristiques très différentes (exonérations sous forme de forfait ou de points, dégressives ou non).
 
-###### Tableau n° 6 : régimes de cotisations sociales applicables aux particuliers employeurs et aux prestataires
-
 <!-- tableau id=p061-t477 pages=61 -->
-Tableau n° 6 : régimes de cotisations sociales applicables aux particuliers employeurs et aux prestataires
+- **Titre** : Tableau n° 6 : régimes de cotisations sociales applicables aux particuliers employeurs et aux prestataires
 
 |  | Particuliers employeurs | Prestataires |
 | --- | --- | --- |
 | Cas général | Déduction forfaitaire : 2 € par heure, quel que soit le salaire | Allègements généraux, dégressifs de 1 à 1,6 Smic |
 | › Aide à domicile auprès de publics fragiles | Exonération de certaines cotisations, quel que soit le salaire | Exonération de toutes les cotisations, dégressive de 1,2 à 1,6 Smic |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Globalement, le régime des prestataires est plus favorable que celui des particuliers employeurs ; au sein de chaque catégorie, les publics fragiles sont avantagés. L’ampleur des écarts dépend toutefois fortement du niveau de salaire considéré : plus le salaire est proche du Smic, plus les prestataires sont avantagés par rapport aux particuliers employeurs. Le régime des particuliers employeurs devient plus favorable que celui des prestataires à partir de 1,5 Smic (cas général) ou 1,3 Smic (publics fragiles).
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 3 - Les critères tenant aux caractéristiques des bénéficiaires
 
@@ -1175,7 +1106,6 @@ Cette réforme a contribué à alléger le reste à charge des retraités qui re
 [^39]: 39 La réduction d’impôt vient en déduction de l’impôt calculé ; contrairement au crédit d’impôt, elle ne peut donner lieu à remboursement dans le cas où son montant est supérieur à celui de l’impôt dû. 40 Cf. exposé des motifs de la loi de finances pour 2017 (art. 47) : « Cette mesure s'inscrit dans un objectif de soutien au secteur des services à la personne. En effet, l'avantage fiscal, en permettant de solvabiliser la demande des particuliers qui y ont recours, contribue au développement d'une filière créatrice de nombreux emplois tout en évitant le recours au travail dissimulé ».
 
 <!-- p. 63 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1199,7 +1129,6 @@ Prenant acte de la multiplicité et de la complexité des dispositifs de soutien
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Le Cesu, Pajemploi et le déploiement des « services + »
 
@@ -1218,7 +1147,6 @@ a) L’acompte (2018) : un premier pas vers le versement en temps réel
 Les modalités de remboursement des réductions et crédits d’impôt constituaient l’une des principales difficultés rencontrées à l’occasion de l’introduction du prélèvement à la source, en 2018. Il a d’abord été décidé de maintenir le décalage d’un an entre le paiement de l’impôt sur le revenu et le versement de l’avantage fiscal. Les autres options envisageables ont été écartées compte tenu de leurs inconvénients économiques ou budgétaires.
 
 <!-- p. 65 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1242,7 +1170,6 @@ Toutefois, le retard concerne principalement les clients d’organismes prestata
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 c) … mais différé pour les bénéficiaires de prestations sociales
 
@@ -1261,7 +1188,6 @@ Surtout, la mise en œuvre de l’avance immédiate se traduit par une hausse de
 L’impact de la réforme sur la dépense fiscale s’élevait en 2022 à environ 255 M€ et devrait atteindre 1 Md€ en 2023 et 1,9 Md€ en 2024, soit un rythme de progression plus lent que celui initialement envisagé.
 
 <!-- p. 67 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1281,7 +1207,6 @@ Le crédit d’impôt concentre les enjeux financiers les plus significatifs, ma
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Des redressements en hausse mais encore peu nombreux
 
@@ -1289,26 +1214,23 @@ La programmation des contrôles fiscaux repose sur la production de listes cibl�
 
 Toutefois, les redressements ne concernent qu’environ un foyer fiscal sur 2 000 (2 504 redressements pour 4,29 millions de ménages bénéficiaires). Leur montant cumulé demeure très faible au regard de la dépense fiscale (0,3 % en 2022). Les rappels au titre du crédit d’impôt pour l’emploi d’un salarié à domicile représentent moins de 1 % des droits nets éludés au titre de l’impôt sur le revenu et moins de 0,5 % des crédits d’impôts et taxes non remboursés à la suite d’un contrôle fiscal.
 
-###### Tableau n° 7 : contrôles ayant donné lieu à un rappel au titre du crédit d’impôt pour l’emploi d’un salarié à domicile
-
 <!-- tableau id=p068-t434 pages=68 -->
-Tableau n° 7 : contrôles ayant donné lieu à un rappel au titre du crédit d’impôt pour l’emploi d’un salarié à domicile
+- **Titre** : Tableau n° 7 : contrôles ayant donné lieu à un rappel au titre du crédit d’impôt pour l’emploi d’un salarié à domicile
 
 |  | 2020 › Nombre | 2020 › Montant › (en €) | 2021 › Nombre | 2021 › Montant › (en €) | 2022 › Nombre | 2022 › Montant › (en €) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Contrôles sur place | 36 | 348 878 | 65 | 233 662 | 78 | 387 565 |
 | Contrôles sur pièces | 923 | 3 059 640 | 1 697 | 8 957 711 | 2 426 | 14 424 225 |
 | Total | 959 | 3 408 518 | 1 762 | 9 191 373 | 2 504 | 14 811 790 |
-<!-- /tableau -->
 
-Source : direction générale des finances publiques (DGFiP)
+- **Source** : direction générale des finances publiques (DGFiP)
+<!-- /tableau -->
 
 En l’absence de données sur le nombre total de contrôles opérés45, il est impossible de savoir si ces chiffres modestes témoignent d’une rareté de la fraude ou d’une insuffisance des contrôles.
 
 [^45]: 45 Le système d’informations de la DGFiP ne permet pas de connaître le nombre total de contrôles ayant porté sur un dispositif donné, mais uniquement le nombre de contrôles ayant abouti à une rectification.
 
 <!-- p. 69 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1328,12 +1250,10 @@ Le déploiement de l’avance immédiate expose l’Urssaf à de nouveaux risque
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De nouveaux travaux ont été lancés en 2023 pour améliorer la détection à partir d’indices et mettre en place des verrous permettant de limiter les risques. La loi de financement de la sécurité sociale pour 2024 prévoit ainsi de renforcer les critères d’éligibilité et de mettre en place un dépôt de garantie.
 
 <!-- p. 71 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DISPERSION DES OBJECTIFS, DU PILOTAGE ET DES INSTRUMENTS
 
@@ -1357,12 +1277,10 @@ La Cour formule donc les recommandations suivantes :
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \4. documenter les risques d’irrégularités et de fraudes afférents au crédit d’impôt pour l’emploi d’un salarié à domicile, et renforcer les actions de prévention dans ce domaine (ministère de l'économie, des finances et de la souveraineté industrielle et numérique, ministère du travail, de la santé et des solidarités).
 
 <!-- p. 73 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1380,7 +1298,6 @@ Dans le contexte de la crise sanitaire, mais aussi des défaillances relevées d
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - En amont de l’activité, une régulation formelle
 
@@ -1395,7 +1312,6 @@ Le contrôle de la création reste formel pour la déclaration et l’agrément,
 Seuls les organismes agréés ou autorisés font l’objet d’un contrôle qualitatif ex ante. S’agissant des organismes autorisés, les départements doivent pratiquer des visites de conformité permettant de s’assurer que les conditions requises sont respectées. Le contrôle des organismes agréés est plus léger, même si l’arrêté du 24 novembre 2023 renforce les exigences de qualité : les services de l’État, dotés de moyens extrêmement restreints, mettent l’accent sur la réponse aux questions des usagers plus que sur le contrôle proprement dit. A titre d’exemple, la dizaine de refus d’agréments annuels émis par la DDETS du Loiret correspond à des structures opérant hors du champ des 26 activités de services à la personne ou ne respectant pas la condition d’exclusivité.
 
 <!-- p. 75 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉFI DE LA QUALITÉ ET DE L’ATTRACTIVITÉ À RELEVER
 
@@ -1419,7 +1335,6 @@ Ces anomalies, parfois formelles, donnent lieu à un nombre réduit de suites50.
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Une intervention qui s’arrête à l’entrée du domicile
 
@@ -1436,7 +1351,6 @@ Elle représente cependant un défi pour le contrôle qualité, moins aisé à m
 [^51]: 51 La direction générale du travail a lancé en 2023 une campagne d’information et de contrôle spécifique, portant sur la durée du travail et le temps partiel. 52 Ernst and Young– Fedesap Estimation d’une prise en charge financière cible pour les prestations d’aide à domicile APA et PCH en 2020 et à horizon 2025, 2020. D’après l’étude, les coûts salariaux représentent 85 % du coût d’une prestation de Saad. 53 Xerfi, Le marché des services à la personne à l’horizon 2025, mars 2023. D’après l’étude, sur les 1116 points de vente des trois principaux groupes généralistes de services à la personne, 80 % sont des indépendants franchisés.
 
 <!-- p. 77 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉFI DE LA QUALITÉ ET DE L’ATTRACTIVITÉ À RELEVER
 
@@ -1462,7 +1376,6 @@ Les difficultés de recrutement ont fortement augmenté depuis 2019. L’indicat
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans l’enquête Besoin en main-d’œuvre 2023 (Pôle emploi) les employeurs établissaient à 84,5 % la part des projets de recrutements jugés difficiles pour le métier d’aide à domicile et d’aide-ménagère. Selon les projections de France Stratégie et de la Dares56, les tensions de recrutement pourraient s’aggraver d’ici 2030 : le vivier de recrutement semble insuffisant pour compenser les départs des seniors. Ces métiers représentent surtout des professions de seconde partie de carrière.
 
@@ -1481,7 +1394,6 @@ Pour les opérateurs de services d’aide et d’accompagnement à domicile (Saa
 [^55]: 55 Selon Pôle emploi, la part des offres non pourvues dans les métiers du maintien à domicile est passée de 9,5 % en 2019 à 21 % en 2022. Elle est passée pour les métiers des employés de maison de 7 % d’offres non pourvues en 2019 à 25 % en 2022. 56 France stratégie, Dares : Les métiers en 2030, 2022. 57Dares, Portraits statistiques des métiers sur la période 2021-2022. 58 D’après les données de recensement de la population 2018, Insee, traitement Dares.
 
 <!-- p. 79 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉFI DE LA QUALITÉ ET DE L’ATTRACTIVITÉ À RELEVER
 
@@ -1499,7 +1411,6 @@ Pour ce qui concerne les Saad non habilités, la loi de financement de la sécur
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Des métiers peu rémunérateurs malgré des augmentations récentes
 
@@ -1514,7 +1425,6 @@ Plusieurs facteurs contribuent à la pénibilité des métiers des services à l
 [^61]: 61 L’avenant n° 53-2022 du 8 juillet 2022 relatif aux salaires, étendu par arrêté du 18 avril 2023 dans la branche des aides à domicile, a précisé l’articulation entre les éléments complémentaires de rémunération (ECR), et le Smic. La branche du particulier employeur a également conclu des avenants. 62 Dares, Portraits statistiques des métiers, 8 septembre 2022. 63 Enquête Emploi, Insee, moyenne annuelle sur 2017 à 2019, traitement Dares.
 
 <!-- p. 81 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉFI DE LA QUALITÉ ET DE L’ATTRACTIVITÉ À RELEVER
 
@@ -1536,7 +1446,6 @@ Compte tenu de leurs caractéristiques, les emplois de services à la personne c
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Selon Pôle emploi, peu de demandeurs d’emploi envisagent une reconversion professionnelle dans les métiers du secteur. Les entrées en formation des demandeurs d’emploi dans l’une des professions du secteur des services à la personne augmentent, passant de 10 524 entrées en formation en 2015 à 20 288 en 2022. Mais le taux de retour à l’emploi après une formation est encore faible, passant de 49 % en 2015 à 56 % en 2022.
 
@@ -1551,7 +1460,6 @@ Les enjeux de qualité et d’attractivité sont étroitement liés à la questi
 [^68]: 68 Farida Belkhir, Christine Branchu, L'insertion par l'activité économique : état des lieux et perspectives, rapport n° 2022-048R, Igas, 2022.
 
 <!-- p. 83 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉFI DE LA QUALITÉ ET DE L’ATTRACTIVITÉ À RELEVER
 
@@ -1575,7 +1483,6 @@ Ce besoin de clarification concerne d’abord l’arbitrage entre l’emploi dir
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Clarifier l’approche du mode prestataire
 
@@ -1596,7 +1503,6 @@ Les surcoûts du mode prestataire (coûts de structure, marges, TVA), même comp
 À salaire net identique, le recours à un prestataire est plus coûteux que l’emploi direct d’un salarié. Pour encourager le développement des prestataires, les pouvoirs publics s’efforcent d’atténuer cet écart de coût. À cette fin, plutôt que de renchérir le coût de l’emploi direct, ce qui risquerait d’entraîner une résurgence du travail dissimulé, ils tendent à alléger encore davantage le coût du recours à un prestataire, via la baisse des cotisations et de la TVA.
 
 <!-- p. 85 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉFI DE LA QUALITÉ ET DE L’ATTRACTIVITÉ À RELEVER
 
@@ -1620,7 +1526,6 @@ Enfin, le mode prestataire constitue en principe un atout en termes de professio
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Sur tous ces points, la neutralité passive des pouvoirs publics est à l’origine de coûts supplémentaires, sans amélioration significative de l’attractivité du secteur. Un positionnement clair des pouvoirs publics à l’égard du mode prestataire, assorti d’exigences sur la formation et les conditions de travail permettrait de sortir de ce statu quo insatisfaisant.
 
@@ -1637,7 +1542,6 @@ Au sein des particuliers employeurs, la part du mode mandataire (cf. schéma n°
 Ce déclin peut s’expliquer par les progrès de la simplification administrative qui facilitent les démarches du particulier employeur et rendent le recours à un mandataire moins attractif. Il a pu être accru par la modification du régime de TVA, qui a rendu les prestations des mandataires inéligibles aux taux réduits à compter de 2013.
 
 <!-- p. 87 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉFI DE LA QUALITÉ ET DE L’ATTRACTIVITÉ À RELEVER
 
@@ -1659,7 +1563,6 @@ La condition d’activité exclusive en fournit un exemple : s’il est aisé po
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En outre, peu de plateformes sont agréées pour exercer dans le domaine de la garde d’enfants ou (en mode mandataire) de l’aide à domicile pour les personnes âgées ou handicapées. La réforme du cahier des charges de l’agrément70, qui supprime l’existence d’un local d’accueil et prévoit la possibilité d’un accueil en ligne, vise à mieux prendre en compte les spécificités des plateformes numériques et à faciliter leur insertion dans le cadre réglementaire des services à la personne.
 
@@ -1668,7 +1571,6 @@ La direction générale des entreprises (DGE) a engagé des travaux dans la base
 [^69]: 69 Art. 34 de la loi de finances pour 2024. 70 Arrêté du 24 novembre 2023 fixant le cahier des charges prévu à l’article R. 7232-6 du code du travail.
 
 <!-- p. 89 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉFI DE LA QUALITÉ ET DE L’ATTRACTIVITÉ À RELEVER
 
@@ -1687,7 +1589,6 @@ Au regard de ces constats, la Cour recommande de :
 \5. faire évoluer le statut de mandataire en le coordonnant avec celui du particulier employeur, et en intégrant notamment la formation des intervenants et les garanties de qualité de service (ministère de l'économie, des finances et de la souveraineté industrielle et numérique ).
 
 <!-- p. 91 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre IV
 
@@ -1703,7 +1604,6 @@ L’évaluation de l’efficacité des soutiens suppose une formalisation des ob
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Une absence de suivi de la création d’emplois
 
@@ -1720,7 +1620,6 @@ Au vu de la difficulté à mesurer le nombre d’emplois créés et de la modest
 [^71]: 71 Ministère de l’économie, de l’industrie et de l’emploi, Plan 2 de développement des services à la personne, dossier de presse, 24 mars 2009. 72 Pour sa part, la Dares évaluait l’augmentation à 187 millions d’heures, soit environ 111 235 ETP.
 
 <!-- p. 93 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -1738,7 +1637,6 @@ Ces travaux mesurent l’effet de réformes ponctuelles, qui permettent d’effe
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Des outils internes de suivi peu utilisés
 
@@ -1759,7 +1657,6 @@ Cet outil présente certes des limites méthodologiques, inhérentes à l’écl
 [^76]: 76 Cette enquête permet de décrire la consommation des ménages, et notamment le montant moyen dépensé pour les « services domestiques et autres services pour le logement », ainsi que l’évolution de la répartition de ces dépenses par décile de revenu.
 
 <!-- p. 95 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -1787,7 +1684,6 @@ Il est donc regrettable que la maquette n’ait pas été actualisée depuis sa 
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## II - Des résultats modestes au regard des objectifs affichés et des moyens mobilisés
 
@@ -1800,7 +1696,6 @@ Les revenus restent, bien davantage que l’âge, la principale variable explica
 Ainsi, parmi les 75 premiers centiles de revenu, le taux de recours aux services à la personne est inférieur à 10 %, alors qu’il est supérieur à 50 % parmi les 3 % de foyers les plus aisés.
 
 <!-- p. 97 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -1816,7 +1711,6 @@ Elle suggère, surtout, que l’effet incitatif des soutiens financiers est plus
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Un impact réel sur le travail dissimulé mais quasi-nul sur la création d’emplois
 
@@ -1837,7 +1731,6 @@ La prévalence de l’emploi informel dans le secteur des services à la personn
 [^79]: 79 Commissariat général à la stratégie et à la prospective, L’essentiel, Services à la personne : constats et enjeux, septembre 2013.
 
 <!-- p. 99 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -1859,7 +1752,6 @@ Un tel dispositif annule les gains pour les finances publiques de la déclaratio
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce constat doit conduire à s’interroger sur l’utilité de maintenir les aides au niveau actuel. Cette réflexion gagnerait à s’appuyer sur une analyse mieux documentée du lien entre incitation financière et progression du travail déclaré. En effet, les données Eurostat83 ne montrent pas de corrélation évidente entre le niveau de soutien et le taux de travail informel : en 2020, la France affichait un taux de travail informel plus bas que la moyenne européenne pour le ménage (10 % contre 16 %), mais plus élevé pour le jardinage (27 % contre 13 %). Il semble exister, dans la plupart des pays européens d’une part incompressible de travail informel (20 % à 25 %) peu dépendante du niveau de soutien de l’État.
 
@@ -1874,7 +1766,6 @@ En témoigne la relative indifférenciation du soutien de l’État qui bénéfi
 [^83]: 83 Commission européenne, Eurobaromètre spécial 498 : Travail non déclaré dans l’Union européenne, février 2020.
 
 <!-- p. 101 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -1898,7 +1789,6 @@ Source : Cour des comptes, à partir des données fiscales (déclarations d’im
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) L’aide au maintien à domicile appelle une réflexion globale
 
@@ -1913,7 +1803,6 @@ Or l’articulation des prestations sociales et des dispositifs de soutien aux s
 C’est dire que toute réforme de l’un de ces dispositifs doit s’inscrire dans une analyse globale de l’articulation des mécanismes de soutien et de leur impact combiné sur le reste à charge et le reste à vivre. Or, du fait de la dispersion des compétences entre les administrations, cette réflexion d’ensemble fait aujourd’hui défaut. La réforme de l’APA introduite en 2015 et la généralisation du crédit d’impôt adoptée en 2017 auraient, par exemple, mérité d’être étudiées conjointement.
 
 <!-- p. 103 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -1935,7 +1824,6 @@ Le présent rapport n’a pas pour objet d’étudier la pertinence respective d
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour rappelle donc aux pouvoirs publics la nécessité d’inclure la question de la garde à domicile et de son financement dans la réflexion sur la création d’un service public de la petite enfance, dans le prolongement des recommandations du rapport sur l’application des lois de financement de la sécurité sociale de 202285, qui recommandait une refonte du dispositif d’aides à l’accueil et à la garde du jeune enfant, en veillant à éviter tout surcroît de dépense pour la branche famille.
 
@@ -1950,7 +1838,6 @@ Enfin, la contribution des services à la personne au développement de l’empl
 [^85]: 85 Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2022, chapitre VIII « La prestation d’accueil du jeune enfant » 86 Claire Marbot, Thèse, Les services à la personne en France : étude descriptive de trois évaluations de politiques publiques, avril 2013.
 
 <!-- p. 105 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -1970,7 +1857,6 @@ Afin de préserver les activités qui relèvent des politiques sociales et qui c
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Comme la direction générale des entreprises et la directrion générale de la cohésion sociale le soulignent, ces activités peuvent aussi bénéficier aux personnes confrontées à une perte d’autonomie et contribuer ainsi à la stratégie dite du « virage domiciliaire ». Toute réforme doit donc être précédée d’une analyse fine de l’impact sur les différentes catégories de consommateurs. Les effets sur les publics les plus fragiles pourraient, le cas échéant, être compensés par une révision des prestations sociales (règles d’éligibilité, nature des dépenses prises en compte, taux de prise en charge), voire par une différenciation des soutiens au profit des personnes concernées.
 
@@ -1987,7 +1873,6 @@ Dans son rapport de 2014, la Cour recommandait déjà de revoir la liste des act
 Certes, comme le souligne la direction générale des entreprises dans sa réponse aux observations provisoires de la Cour, une révision de cette liste aboutirait probablement à exclure des activités représentant un faible volume d’heures et se traduirait donc par une économie limitée pour les finances publiques. Il n’en demeure pas moins qu’un tel réexamen , fondé sur des objectifs clarifiés, demeure souhaitable. Il pourrait être guidé par trois critères :
 
 <!-- p. 107 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -2013,7 +1898,6 @@ La remise à plat du dispositif d’exonérations de cotisations sociales, compl
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - d’abord de clarifier les intentions des pouvoirs publics à l’égard des modalités de recours aux services à la personne (cf. chapitre III) : la lutte contre le travail dissimulé, qui constitue la raison d’être principale de ces exonérations, pourrait inciter à les recentrer sur les particuliers employeurs ; à l’inverse, octroyer un avantage comparatif aux prestataires peut être justifié au nom de la professionnalisation du secteur et de la garantie de qualité des prestations ;
 
@@ -2030,7 +1914,6 @@ Au total, la réduction de la liste d’activités, la simplification des taux d
 - l’alignement des régimes d’exonération de cotisations sociales se traduirait par une hausse des cotisations patronales de 600 M€ et la simplification des taux de TVA par des recettes fiscales supplémentaires de 260 M€ ;
 
 <!-- p. 109 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -2054,7 +1937,6 @@ Cette réforme radicale se traduirait par une économie significative : le monta
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les inconvénients d’une telle réforme ne doivent toutefois pas être
 
@@ -2073,7 +1955,6 @@ Pour mettre fin à cet enchevêtrement préjudiciable, il pourrait être envisag
 [^87]: 87 Cf. le rapport sur les services à la personne aux Pays-Bas (Advanced personal and household services). 88 Le crédit d’impôt en faveur de la garde d’enfant, aujourd’hui réservé à l’accueil en crèche ou auprès d’une assistante maternelle, pourrait à ce titre être étendu, le cas échéant et selon des paramètres à définir, à la garde à domicile.
 
 <!-- p. 111 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -2097,7 +1978,6 @@ Ce scénario a la préférence de la direction générale du Trésor, qui relèv
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - une modulation du taux du crédit d’impôt, relevé à 60 % pour certaines activités (assistance aux personnes âgées, dépendantes ou en situation de handicap, garde d’enfants) ou pour certains contribuables (en fonction de critères d’âge, de dépendance ou de composition du foyer), et abaissé à 40 % dans les autres cas ; le taux majoré permettrait de compenser l’impact sur les publics fragiles des modifications proposées en matière de TVA et de cotisations, en complément du rôle joué par les prestations sociales ;
 
@@ -2105,10 +1985,8 @@ Ce scénario a la préférence de la direction générale du Trésor, qui relèv
 
 Un tel scénario permettrait une économie globale légèrement inférieure à celle résultant du scénario précédent et qui pourrait, comme le souligne la direction générale des entreprises, diminuer au fil du temps sous l’effet de l’accroissement du nombre de personnes dépendantes. En revanche, il compliquerait les règles de calcul de l’avantage fiscal, et ne permettrait pas de mettre fin à l’enchevêtrement des soutiens aux services à la personne et des politiques sociales.
 
-###### Tableau n° 8 : impact des scénarios proposés sur la dépense
-
 <!-- tableau id=p112-t507 pages=112 -->
-Tableau n° 8 : impact des scénarios proposés sur la dépense
+- **Titre** : Tableau n° 8 : impact des scénarios proposés sur la dépense
 
 | En M€ | Socle Réforme de la TVA et des cotisations sociales | Réforme du crédit d’impôt : Scénario 1 | Réforme du crédit d’impôt : Scénario 2 |
 | --- | --- | --- | --- |
@@ -2117,12 +1995,11 @@ Tableau n° 8 : impact des scénarios proposés sur la dépense
 | Crédit d’impôt | 253 | - 1 702 | - 362 |
 | Prestations sociales | 333 | 1 468 | 333 |
 | Solde global | - 282 | - 1 103 | - 898 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 113 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -2140,7 +2017,6 @@ Une telle différenciation, qui existe déjà pour la garde d’enfants dans les
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2159,7 +2035,6 @@ Au vu de ces constats, il est nécessaire, une fois la stratégie définie et le
 \9. harmoniser les régimes d’exonérations de cotisations sociales. À défaut, supprimer l’exonération automatique du fait de l’âge ou
 
 <!-- p. 115 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES RÉSULTATS PEU ÉVALUÉS ET MODESTES AU REGARD DE LA DÉPENSE
 
@@ -2174,7 +2049,6 @@ relever le seuil, et clarifier le périmètre des activités éligibles (minist�
 - à défaut, un crédit d’impôt modulé en fonction des activités concernées ou des caractéristiques des contribuables. (ministère de l'économie, des finances et de la souveraineté industrielle et numérique, ministère du travail, de la santé et des solidarités)
 
 <!-- p. 117 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -2182,14 +2056,12 @@ Acoss ............ Agence centrale des organismes de sécurité sociale ACTP ...
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Fepem ........... Fédération des particuliers employeurs de France Fesp .............. Fédération du service au particulier Insee ............. Institut national de la statistique et des études IAE ............... Insertion par l’activité économique Igas ............... Inspection générale des affaires sociales Ircem ............ Institution de prévoyance et retraite collective des employés de maison IGF ............... Inspection générale des finances Liepp ............ Laboratoire interdisciplinaire des politiques publiques MDSAP ........ Maison des services à la personne Paje ............... Prestation d’accueil du jeune enfant PCH .............. Prestation de compensation du handicap OCDE ........... Organisation de coopération et de développement économique Saad .............. Services d’aide et d’accompagnement à domicile Smic ............. Salaire minimum de croissance Spasad .......... Services polyvalents d'aide et de soins à domicile Ssiad ............. Services de soins infirmiers à domicile TVA ............. Taxe sur la valeur ajoutée Urssaf ........... Union de recouvrement des cotisations de sécurité sociale
 
 et d’allocations familiales
 
 <!-- p. 119 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
@@ -2204,16 +2076,13 @@ et d’allocations familiales
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : présentation des dispositifs de soutien aux services à la personne
 
 Cette annexe présente les dispositifs de soutien ciblés spécifiquement vers les services à la personne, leurs principales évolutions depuis 20 ans, ainsi que les autres dispositifs de portée plus générale bénéficiant au secteur.
 
-###### Tableau n° 9 : présentation synthétique des dispositifs de soutien
-
 <!-- tableau id=p120-t306 pages=120 -->
-Tableau n° 9 :  présentation synthétique des dispositifs de soutien
+- **Titre** : Tableau n° 9 :  présentation synthétique des dispositifs de soutien
 
 | Intitulé | Base juridique | Date de création | Dépense en 2022 (en M€) |
 | --- | --- | --- | --- |
@@ -2231,7 +2100,6 @@ Tableau n° 9 :  présentation synthétique des dispositifs de soutien
 CGI : code général des impôts / CSS : code de la sécurité sociale Source : Cour des comptes
 
 <!-- p. 121 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2275,7 +2143,6 @@ De 1999 à 2010, tous les services à la personne bénéficiaient d’un taux r�
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 TVA : taux de 5,5 %
 
@@ -2294,7 +2161,7 @@ Activités éligibles : « prestations de services exclusivement liées aux gest
 6° Accompagnement des personnes âgées ou handicapées dans leurs déplacements en dehors de leur domicile (promenades, transport, actes de la vie courante).
 
 <!-- tableau id=p122-t428 pages=122 -->
-(Les activités mentionnées aux 4°, 5° et 6° ne sont éligibles qu’à la condition d’être comprises dans une offre globale de services).
+- **Titre** : (Les activités mentionnées aux 4°, 5° et 6° ne sont éligibles qu’à la condition d’être comprises dans une offre globale de services).
 
 | Base juridique › Date de création | TVA : taux | de 10 % › CGI : art. 279-i et annexe 3, art. 86 › 2013 (décret n° 2013-510 du 17 juin 2013) |
 | --- | --- | --- |
@@ -2325,7 +2192,6 @@ Activités éligibles :
 10° Soins et promenades d'animaux de compagnie, à l'exception des soins vétérinaires et du toilettage, pour les personnes dépendantes ;
 
 <!-- p. 123 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2342,7 +2208,7 @@ Le régime fiscal des associations
 Les associations exerçant dans le champ des services à la personne bénéficient, sous certaines conditions, de deux avantages fiscaux : leurs résultats ne sont pas assujettis à l’impôt sur les sociétés et leurs prestations sont exonérées de TVA.
 
 <!-- tableau id=p123-t362 pages=123 -->
-Impôt sur les sociétés : non-assujettissement des résultats des associations
+- **Titre** : Impôt sur les sociétés : non-assujettissement des résultats des associations
 
 | Base juridique › Date de création | CGI, Art. 206 (5° bis) › 1987 |
 | --- | --- |
@@ -2361,7 +2227,6 @@ Les associations de services aux personnes agréées ou autorisées ne sont pas 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 TVA : exonération des services rendus par les associations agréées
 
@@ -2386,7 +2251,7 @@ Pour mémoire, les associations bénéficiant de l’exonération de TVA sont so
 ##### Les dispositifs sociaux
 
 <!-- tableau id=p124-t513 pages=124 -->
-La déduction forfaitaire du particulier employeur
+- **Titre** : La déduction forfaitaire du particulier employeur
 
 | Déduction forfaitaire du particulier employeur (métropole) › Base juridique › Date de création | Déduction forfaitaire du particulier employeur (métropole) › CSS, art. L241-10 (I bis) › 2013 |
 | --- | --- |
@@ -2397,7 +2262,6 @@ La déduction forfaitaire du particulier employeur
 [^89]: 89 Les associations à but non lucratif bénéficient, quant à elles, de l’exonération de droit commun prévue par le b du 1 du 7° de l’article 261 du CGI. Par ailleurs, les associations intermédiaires conventionnées bénéficient également d’une exonération prévue par le 1° bis du 7 du même article.
 
 <!-- p. 125 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2412,7 +2276,7 @@ Ce mécanisme a été supprimé en 2013 et remplacé par une déduction forfaita
 Le montant de cette déduction forfaitaire, fixé en 2013 à 0,75 € par heure travaillée, a été progressivement revalorisé : au 1er janvier 2015, il été porté à 1,5 € pour la garde d’enfant de 6 à 13 ans ; depuis le 1er décembre 2015, il est de 2 € quelle que soit la nature du service concerné (art. 99 de la loi n° 2015-1786 du 29 décembre 2015).
 
 <!-- tableau id=p125-t340 pages=125 -->
-Déduction forfaitaire du particulier employeur (outre-mer)
+- **Titre** : Déduction forfaitaire du particulier employeur (outre-mer)
 
 | Base juridique › Date de création | CSS, art. L241-10 (I bis) › 2013 |
 | --- | --- |
@@ -2436,12 +2300,11 @@ Les exonérations de cotisations sociales, réservées aux particuliers employeu
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Elles bénéficient uniquement aux activités relevant de « l’aide à domicile » (art. L.241-10 CSS, qui ne définit pas cette notion91), exercées auprès de « publics fragiles » (cf. encadré). Depuis 2019, les modalités de calcul de l’exonération diffèrent selon le mode de recours aux services à la personne.
 
 <!-- tableau id=p126-t295 pages=126 -->
-Exonération publics fragiles (particulier employeur)
+- **Titre** : Exonération publics fragiles (particulier employeur)
 
 | Base juridique › Date de création | CSS, art. L241-10 (I) › 1948 |
 | --- | --- |
@@ -2467,7 +2330,6 @@ Les organismes de droit privé relèvent d’un mécanisme dégressif inspiré d
 [^91]: 91 Selon le Bulletin officiel de la sécurité sociale, l’aide à domicile correspond à « l'accompagnement et de l'aide aux personnes dans les actes essentiels de la vie quotidienne à leur domicile » ; cela exclut notamment « les activités relevant des soins médicaux, les activités éducatives et les activités de travail social ». 92 À l’exception des salariés de personnes de plus de 70 ans non dépendantes, soumis à un plafonnement fixé à 65 fois le Smic horaire par mois.
 
 <!-- p. 127 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2497,12 +2359,9 @@ S’y ajoutent, lorsque l’activité est assurée par un organisme prestataire 
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-##### Principales évolutions des dispositifs de soutien depuis 2005
 
 <!-- tableau id=p128-t195 pages=128 -->
-Principales évolutions des dispositifs de soutien depuis 2005
+- **Titre** : Principales évolutions des dispositifs de soutien depuis 2005
 
 |  | Dispositifs fiscaux | Dispositifs sociaux | Cadre juridique |
 | --- | --- | --- | --- |
@@ -2520,12 +2379,11 @@ Principales évolutions des dispositifs de soutien depuis 2005
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p129-t176 pages=129 -->
-129
+- **Titre** : 129
 
 |  | Dispositifs fiscaux | Dispositifs sociaux | Cadre juridique |
 | --- | --- | --- | --- |
@@ -2534,9 +2392,9 @@ ANNEXES
 | 2020 |  |  |  |
 | 2021 |  |  |  |
 | 2022 | Début du déploiement de l’avance immédiate |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### Autres dispositifs de l’État bénéficiant aux services à la personne
 
@@ -2554,7 +2412,6 @@ La délégation générale à l’emploi et à la formation professionnelle esti
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les services à la personne sont par ailleurs concernés par l’expérimentation en cours du statut d’entreprise d’insertion par le travail indépendant (EITI), promu notamment par l’association « Lulu dans ma rue ». Ce statut expérimental, qui ouvre droit à des aides au poste d’environ 5 500 € par poste, est aujourd’hui reconnu à une dizaine de structures.
 
@@ -2577,7 +2434,6 @@ Au total, ces trois dispositifs représentent, en 2022, une dépense totale d’
 [^98]: 98 Article 244 quater F du CGI, dépense fiscale 210308. 99 Pour un abondement de 100 € (entreprise soumise à l’impôt sur les sociétés), la dépense est déductible, soit une économie d’impôt de 25 € (taux de 25 %) ; l’entreprise bénéficie d’un crédit d’impôt de 25 % des sommes versées, soit 25 € ; ce qui aboutit à un coût net pour l’entreprise de seulement 50 €, pour 100 € versés. 100 Article 81 (37°) du CGI. 101 Article L7233-4 du code du travail. 102 Fixé en 2008 à 1 830 € par année et par bénéficiaire (article D7233-8 du code du travail), il est révisé annuellement par arrêté ; le montant maximum est fixé à 2 301 € au 1er janvier 2023 (arrêté du 17 janvier 2023).
 
 <!-- p. 131 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2599,7 +2455,6 @@ En 2021, la mission d’évaluation du crédit d’impôt famille soulignait la 
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 2 : la dépense de l’État en faveur des services à la personne
 
@@ -2622,7 +2477,6 @@ Le coût des exonérations pour la sécurité sociale doit être distingué des 
 - d’une part, les exonérations en faveur des publics fragiles ne sont compensées par l’État que depuis 2017, contrairement à la déduction
 
 <!-- p. 133 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2644,7 +2498,6 @@ Ainsi, la part de l’exonération en faveur des prestataires d’aide à domici
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce changement de présentation, globalement neutre du point de vue du solde budgétaire, est bienvenu : il évite en effet de comptabiliser au titre du dispositif sectoriel un « coût » purement théorique qui ne correspond pas à un avantage spécifique accordé au secteur.
 
@@ -2657,7 +2510,6 @@ Il appelle cependant deux observations :
 [^107]: 107 Source : projets de loi de finances pour 2022 et 2023, programme 103, justification au premier euro.
 
 <!-- p. 135 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2677,7 +2529,6 @@ En 2014, le coût global de la prise en charge de la perte d’autonomie des per
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### L’allocation personnalisée d’autonomie (APA)
 
@@ -2690,7 +2541,6 @@ L’APA à domicile est affectée au paiement de dépenses préalablement identi
 [^112]: 112 Source : Drees, compte de la dépendance. 113 S’y ajoutent, pour des montants nettement moindres, l’aide-ménagère délivrée par les départements (pour les personnes âgées dont le niveau d’autonomie ne permet pas de bénéficier de l’APA et dont les revenus sont inférieurs à 917 € par mois), les aides liées au handicap (y compris PCH pour les personnes qui la percevaient avant leurs 60 ans et n’ont pas opté pour l’APA) et les aides des caisses de retraite. 114 En moyenne, en 2020, 92 % des montants versés sont mobilisés pour financer le recours à un intervenant à domicile (dont 77 % pour rémunérer un service prestataire, 3% un service mandataire, et 12 % un salarié recruté directement) ; les 8 % des restants servent, pour les trois quarts, à financer différentes aides à l’autonomie (aides techniques, portage de repas, téléalarme, transport, etc.) et, pour un quart, à financer un accueil temporaire ou de jour en établissement, ainsi que le règlement des services rendus par les accueillants familiaux rémunérés au titre de l’aide sociale.
 
 <!-- p. 137 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2724,12 +2574,9 @@ D’une part, la dépense effective moyenne des allocataires de l’APA (483 €
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 10 : dépenses liées à la dépendance à domicile en 2017 (en M€)
 
 <!-- tableau id=p138-t246 pages=138 -->
-Tableau n° 10 : dépenses liées à la dépendance à domicile en 2017 (en M€)
+- **Titre** : Tableau n° 10 : dépenses liées à la dépendance à domicile en 2017 (en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2741,9 +2588,9 @@ Tableau n° 10 : dépenses liées à la dépendance à domicile en 2017 (en M€
 | APA | 213 | 1082 | 974 | 1 364 | 3 633 |
 | Crédit d'impôt | 19 | 123 | 117 | 179 | 438 |
 | Reste à charge après crédit d'impôt | 20 | 124 | 117 | 179 | 440 |
-<!-- /tableau -->
 
-Source : Remontées individuelles sur l’APA et l’ASH 2017, enquête Aide sociale 2019, modèle Autonomix, Drees, in Aides à l’autonomie des personnes âgées, qui paie quoi ?
+- **Source** : Remontées individuelles sur l’APA et l’ASH 2017, enquête Aide sociale 2019, modèle Autonomix, Drees, in Aides à l’autonomie des personnes âgées, qui paie quoi ?
+<!-- /tableau -->
 
 D’autre part, les dépenses liées au financement des plans d’aide des allocataires de l’APA représentent selon la Drees environ 9 % de la dépense fiscale totale induite par le crédit d’impôt. Toutefois, ce chiffre ne concerne que les dépenses incluses dans les plans d’aide des allocataires de l’APA : il ne représente donc qu’une part de la contribution réelle du crédit d’impôt aux dépenses liées à l’autonomie, qui peuvent inclure des dépenses « de droit commun » non prises en compte dans le plan d’aide.
 
@@ -2752,7 +2599,6 @@ L’extension du crédit d’impôt au profit des inactifs en 2017 a permis d’
 [^116]: 116 Le reste à charge mensuel est de 89 € pour les personnes en GIR 1 (taux d’effort de 4,5 %) contre 33 € pour les personnes en GIR 4 (taux d’effort de 1,9 %). 117 Le reste à charge atteint 245 € pour les personnes dont les ressources sont supérieures à 2 579 €, soit un taux d’effort compris entre 5 % (GIR 4) et plus de 14 % (GIR 1).
 
 <!-- p. 139 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2763,7 +2609,6 @@ ANNEXES
 Source : Drees, Aides à l’autonomie des personnes âgées : qui paie quoi ?, juillet 2022
 
 <!-- p. 141 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2779,7 +2624,6 @@ La garde des enfants de moins de trois ans reste majoritairement assurée par le
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 9 : évolution du mode de garde ou d'accueil principal des enfants de moins de trois ans en semaine, entre 2002 et 2021
 
@@ -2792,7 +2636,6 @@ La capacité globale d’accueil a d’abord progressé (de 1 150 000 en 2008 à
 [^119]: 119 Source : Frédéric Lavenir, Philippe Vinçon, Christophe Hemous, Oumnia Alaoui, Jean Debeaupuis, Geneviève Gueydan, Revue des dépenses socio-fiscales en faveur de la politique familiale, juillet 2021.
 
 <!-- p. 143 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2810,12 +2653,9 @@ Selon le rapport de l’Igas et de l’IGF précité, les études tendent à pro
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 11 : mode de garde ou d’accueil principal des enfants de moins de trois ans, en journée et en semaine, en 2021
 
 <!-- tableau id=p144-t210 pages=144 -->
-Tableau n° 11 : mode de garde ou d’accueil principal des enfants de moins de trois ans, en journée et en semaine, en 2021
+- **Titre** : Tableau n° 11 : mode de garde ou d’accueil principal des enfants de moins de trois ans, en journée et en semaine, en 2021
 
 |  | Parents | Famille (autres) | Assistant es maternel les | EAJE | École | Garde à domicile | Autres* | Part des enfants de moins de 3 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2847,21 +2687,20 @@ Tableau n° 11 : mode de garde ou d’accueil principal des enfants de moins de 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p145-t176 pages=145 -->
-145
+- **Titre** : 145
 
 |  | Parents | Famille (autres) | Assistant es maternel les | EAJE | École | Garde à domicile | Autres* | Part des enfants de moins de 3 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Unité urbaine 200 000-1 999 999 habitants | 59 % | 1 % | 17 % | 20 % | 2 % | 1 % | 0 % | 28 % |
 | › Agglomération parisienne | 49 % | 4 % | 16 % | 26 % | 2 % | 3 % | 1 % | 21 % |
 | › Ensemble | 56 % | 3 % | 20 % | 18 % | 2 % | 1 % | 0 % | 100 % |
-<!-- /tableau -->
 
-Source : Drees, enquête Modes de garde et d’accueil des jeunes enfants 2021. Note : La semaine est comptabilisée du lundi au vendredi, de 8 heures à 19 heures. Champ : France métropolitaine, enfants de moins de trois ans. 1. Ami, voisin, baby-sitter ou autre personne extérieure à la famille, jardin d’enfants, garde périscolaire, centre de loisirs ou établissement spécialisé. 2. Si en couple, l’autre travaille soit à 50 % ou moins, soit à plus de 50 %, soit à temps complet. 3. Si en couple, l’autre travaille à plus de 50 % ou à temps complet. 4. Cette catégorie comprend les familles monoparentales dont le parent travaille à temps complet.
+- **Source** : Drees, enquête Modes de garde et d’accueil des jeunes enfants 2021. Note : La semaine est comptabilisée du lundi au vendredi, de 8 heures à 19 heures. Champ : France métropolitaine, enfants de moins de trois ans. 1. Ami, voisin, baby-sitter ou autre personne extérieure à la famille, jardin d’enfants, garde périscolaire, centre de loisirs ou établissement spécialisé. 2. Si en couple, l’autre travaille soit à 50 % ou moins, soit à plus de 50 %, soit à temps complet. 3. Si en couple, l’autre travaille à plus de 50 % ou à temps complet. 4. Cette catégorie comprend les familles monoparentales dont le parent travaille à temps complet.
+<!-- /tableau -->
 
 ##### Un mode de garde coûteux pour la collectivité et pour les familles
 
@@ -2875,7 +2714,6 @@ En deuxième lieu, elle est davantage aidée en valeur absolue, mais moins en te
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 10 : reste à charge mensuel en 2021 pour une famille biactive, selon le mode d’accueil (en €)
 
@@ -2884,7 +2722,6 @@ Source : Cnaf, rapport 2021 de l’Observatoire national de la petite enfance, p
 En troisième lieu, le crédit d’impôt représente une part importante de l’aide globale allouée aux familles qui recourent à la garde à domicile, contrairement aux autres modes de garde pour lesquels l’aide provient essentiellement des CAF (à travers le complément de libre choix du mode de garde -CMG- alloué aux parents ou la prestation de service unique - PSU- versée aux établissements).
 
 <!-- p. 147 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2902,14 +2739,11 @@ Ce montant se répartirait de la façon suivante : 4,6 Md€ pour l’accueil in
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au sein de cet ensemble, la dépense publique spécifiquement consacrée à la garde à domicile peut être estimée à 490 M€, soit environ 3 % de l’effort total consacré à l’accueil des enfants de moins de trois ans (et 758 M€, soit 2 % du total de la dépense en faveur de l’accueil des enfants de moins de six ans).
 
-###### Tableau n° 12 : effort financier global en faveur de la garde à domicile des enfants de moins de six ans en 2020 (en M€)
-
 <!-- tableau id=p148-t291 pages=148 -->
-Tableau n° 12 : effort financier global en faveur de la garde à domicile des enfants de moins de six ans en 2020 (en M€)
+- **Titre** : Tableau n° 12 : effort financier global en faveur de la garde à domicile des enfants de moins de six ans en 2020 (en M€)
 
 | Dispositif | Dépense (0 à 3 ans) | Dépense (3 à 6 ans) | Remarques méthodologiques |
 | --- | --- | --- | --- |
@@ -2920,14 +2754,13 @@ Tableau n° 12 : effort financier global en faveur de la garde à domicile des e
 |  |  |  | Montant correspondant à la moyenne entre : - un minorant fondé sur une estimation du reste à charge à partir des montants |
 | Crédit d’impôt | 139 | 82 | de prise en charge des cotisations sociales (données CAF)123 ; - un majorant fondé sur les dépenses déclarées au titre du crédit d’impôt par les foyers bénéficiant du CMG garde à domicile (isolées via l’enquête ERFS)124. |
 | Total | 490 | 268 |  |
-<!-- /tableau -->
 
-Source : Cnaf, rapport 2021 de l’Observatoire national de la petite enfance
+- **Source** : Cnaf, rapport 2021 de l’Observatoire national de la petite enfance
+<!-- /tableau -->
 
 [^122]: 122 Un coefficient de 0,94 est appliqué car 6 % des heures de garde concernent des enfants de plus de 6 ans. 123 Cette méthode sous-estime les dépenses car les cotisations sont plafonnées et les programmes utilisés ne permettent pas de recalculer l’ensemble des cotisations. 124 Cette méthode surestime les dépenses car les dépenses déclarées par ces contribuables au titre du crédit d’impôt peuvent inclure d’autres services à la personne.
 
 <!-- p. 149 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2949,22 +2782,19 @@ Au total, et sous réserve de ces limites méthodologiques :
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 5 : régimes de cotisations sociales applicables aux particulier employeur et le prestataire
 
-###### Tableau n° 13 : régimes de cotisations sociales applicables aux particuliers employeurs et aux prestataires
-
 <!-- tableau id=p150-t278 pages=150 -->
-Tableau n° 13 :  régimes de cotisations sociales applicables aux particuliers employeurs et aux prestataires
+- **Titre** : Tableau n° 13 :  régimes de cotisations sociales applicables aux particuliers employeurs et aux prestataires
 
 |  | Particuliers employeurs | Prestataires |
 | --- | --- | --- |
 | Cas général | Déduction forfaitaire : 2 € par heure, quel que soit le salaire | Allègements généraux, dégressifs de 1 à 1,6 Smic Réduction des cotisations famille (1,8 point) et maladie (6 point) |
 | › Aide à domicile auprès de publics fragiles | Exonération de certaines cotisations, quel que soit le salaire | Exonération de toutes les cotisations, dégressiv de 1,2 à 1,6 Smic |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### Cas général (publics non fragiles)
 
@@ -2979,7 +2809,6 @@ Ces allègements généraux, dont le coût n’est pas comptabilisé dans la dé
 S’agissant des publics fragiles, les exonérations de cotisations sociales, réservées aux particuliers employeurs lors de leur création en 1948, ont été étendues en 1993 aux associations puis en 2004 à l’ensemble
 
 <!-- p. 151 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3003,12 +2832,9 @@ Au total, le régime des prestataires est plus avantageux que celui des particul
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 14 : montant des cotisations patronales en fonction du salaire horaire et des modalités d’emploi
 
 <!-- tableau id=p152-t210 pages=152 -->
-Tableau n° 14 : montant des cotisations patronales en fonction du salaire horaire et des modalités d’emploi
+- **Titre** : Tableau n° 14 : montant des cotisations patronales en fonction du salaire horaire et des modalités d’emploi
 
 | En € par heure rémunérée | 1 Smic | 1,2 Smic | 1,4 Smic | 1,6 Smic | 2 Smic |
 | --- | --- | --- | --- | --- | --- |
@@ -3016,16 +2842,15 @@ Tableau n° 14 : montant des cotisations patronales en fonction du salaire horai
 | Prestataire (cas général) | 0,43 | 2,47 | 4,52 | 6,56 | 8,20 |
 | Particulier employeur (publics fragiles) | 1,73 | 2,07 | 2,42 | 2,76 | 3,46 |
 | Prestataire (publics fragiles) | 0,43 | 0,51 | 3,54 | 6,56 | 8,20 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des simulateurs en ligne
+- **Source** : Cour des comptes, à partir des simulateurs en ligne
+<!-- /tableau -->
 
 ###### Graphique n° 12 : taux global des cotisations patronales en fonction du salaire horaire et des modalités d’emploi
 
 Source : Cour des comptes, à partir des simulateurs en ligne
 
 <!-- p. 153 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3045,12 +2870,9 @@ Les recommandations de la Cour sont présentées sous forme de scénarios :
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 15 : scénarios de réforme du crédit d’impôt
 
 <!-- tableau id=p154-t198 pages=154 -->
-Tableau n° 15 :  scénarios de réforme du crédit d’impôt
+- **Titre** : Tableau n° 15 :  scénarios de réforme du crédit d’impôt
 
 | Activités couvertes par le crédit d’impôt | + | Règles actuelles › 26 activités (vie quotidienne, autonomie, garde d’enfants) | Règles actuelles › 26 activités (vie quotidienne, autonomie, garde d’enfants) | Scénario 1 › Liste resserrée (vie quotidienne uniquement) | Scénario 2 › Liste resserrée (vie quotidienne, autonomie, garde d’enfants) | Scénario 2 › Liste resserrée (vie quotidienne, autonomie, garde d’enfants) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3063,7 +2885,6 @@ Tableau n° 15 :  scénarios de réforme du crédit d’impôt
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3085,7 +2906,6 @@ L’Urssaf-caisse nationale a publié en décembre 2022 un bilan statistique sur
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Dares a fourni à la Cour les heures prestées en 2021, réparties entre modes prestataires et mandataires, et distinguant entreprises, micro-entrepreneurs, organismes publics et secteur non lucratif. La ventilation des heures entre les familles d’activités a été construite en appliquant au nombre d’heures total de 2021 la ventilation de 2020, en l’absence de données plus récentes. La Dares souligne toutefois que l’année 2020 n’est pas pleinement représentative compte tenu de l’impact de la crise sanitaire qui a pu modifier la structure de la consommation, au détriment des activités de la « vie quotidienne ».
 
@@ -3104,7 +2924,6 @@ Pour les activités pouvant être utilisées par tous les publics, un ratio forf
 Concernant le poids des salaires dans les structures de coût, l’étude Xerfi indique que ces derniers représentaient 75 % des coûts des prestataires à but lucratif.
 
 <!-- p. 157 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3130,7 +2949,6 @@ Les montants des prestations sociales perçues par certains des profils (cas n°
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cas n° 1 – personne âgée dépendante
 
@@ -3143,7 +2961,6 @@ Source : Calculs Cour des comptes
 Pour ce type d’utilisateur, pour qui le coût des services à la personne est essentiellement couvert par les prestations sociales, le scénario « socle » se traduit par une légère hausse du reste à charge qui ne modifie pas le taux d’effort (ratio reste à charge/ressources disponibles).
 
 <!-- p. 159 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3165,7 +2982,6 @@ Cette augmentation est légèrement accrue sous l’effet de la réforme du cré
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cas n° 3 – couple avec enfant gardé à domicile
 
@@ -3180,7 +2996,6 @@ L’alignement sur le régime général des allègements de cotisations fait bai
 Le scénario 1 conduit à rendre les dépenses de ménage éligibles au crédit d’impôt, alors qu’actuellement, elles en sont exclues, sous l’effet du plafond qui est intégralement saturé par les dépenses de garde. Ces dernières
 
 <!-- p. 161 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3199,7 +3014,6 @@ Caractéristiques de l’utilisateur : âgé de 70 ans, ne présentant pas de pe
 Source : Calculs Cour des comptes
 
 <!-- p. 162 -->
-<!-- pied-page: Le soutien de l’État aux services à la personne - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

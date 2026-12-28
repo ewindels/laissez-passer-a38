@@ -318,7 +318,7 @@ Programme 304 : Inclusion sociale et protection des personnes
 ### INDICATEUR 1.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) [Programme 304]
 
 <!-- tableau id=p016-t603 pages=16 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -411,7 +411,7 @@ Programme 166 : Justice judiciaire
 ### INDICATEUR 2.1 Taux d’alternatives aux poursuites (TGI)  [Programme 166]
 
 <!-- tableau id=p020-t649 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,7 +479,7 @@ Programme 182 : Protection judiciaire de la jeunesse
 ### INDICATEUR 3.1 Délais de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) [Programme 182]
 
 <!-- tableau id=p022-t380 pages=22 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -515,7 +515,7 @@ Cet indicateur mesure la réactivité dans la mise en œuvre des décisions judi
 ### INDICATEUR 3.2 Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation [Programme 182]
 
 <!-- tableau id=p023-t297 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -544,7 +544,7 @@ Il convient de noter que les données de parcours sont très peu renseignées pa
 ### INDICATEUR 3.3 Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi [Programme 182]
 
 <!-- tableau id=p024-t170 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,7 +602,7 @@ Programme 166 : Justice judiciaire
 ### INDICATEUR 4.1 Délai moyen de traitement des procédures civiles, hors procédures courtes  [Programme 166]
 
 <!-- tableau id=p026-t521 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -878,7 +878,7 @@ Sur la base d’une baisse régulière des affaires nouvelles, avec les marges d
 ### INDICATEUR 4.2 Délai moyen de traitement des procédures pénales [Programme 166]
 
 <!-- tableau id=p034-t543 pages=34 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -962,7 +962,7 @@ On note une augmentation régulière des affaires poursuivies devant le juge d�
 ### INDICATEUR 4.3 Nombre d'affaires pénales traitées par magistrat du siège et du parquet [Programme 166]
 
 <!-- tableau id=p036-t455 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1081,7 +1081,7 @@ Programme 182 : Protection judiciaire de la jeunesse
 ### INDICATEUR 5.1 Taux d’occupation et de prescription des établissements  [Programme 182]
 
 <!-- tableau id=p039-t452 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,7 +1121,7 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 ### INDICATEUR 5.2 Prix des mesures judiciaires par journée [Programme 182]
 
 <!-- tableau id=p040-t408 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1193,10 +1193,8 @@ L'évolution du dispositif de prise en charge (création de CEF, transformation 
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### ACCÈS AU DROIT ET À LA JUSTICE (101)
-
 <!-- tableau id=p043-t278 pages=43 -->
-ACCÈS AU DROIT ET À LA JUSTICE (101)
+- **Titre** : ACCÈS AU DROIT ET À LA JUSTICE (101)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1244,7 +1242,7 @@ Le programme 101 participe à la justice des mineurs :
 L’aide juridictionnelle s’adresse aux personnes physiques dont les ressources sont insuffisantes pour faire valoir leurs droits en justice. Les prestations sont versées directement aux auxiliaires de justice.
 
 <!-- tableau id=p044-t197 pages=44 -->
-En 2016 et 2017, les admissions à l’aide juridictionnelle prononcées au bénéfice de mineurs se décomposent ainsi :
+- **Titre** : En 2016 et 2017, les admissions à l’aide juridictionnelle prononcées au bénéfice de mineurs se décomposent ainsi :
 
 |  |  | 2017 | 2016 | Variation |
 | --- | --- | --- | --- | --- |
@@ -1308,10 +1306,8 @@ La loi n°2016-1541 du 18 novembre 2016 de modernisation de la justice dispose q
 
 En 2017, le ministère de la justice a subventionné au titre de cette politique 276 associations, 105 gérant exclusivement un service de médiation familiale, 69 gérant exclusivement un espace de rencontre parent(s) / enfants et 102 gérant les deux types d’activité. Les espaces de rencontre ont accueilli plus de 31 000 enfants en 2017.
 
-### ADMINISTRATION PÉNITENTIAIRE (107)
-
 <!-- tableau id=p046-t254 pages=46 -->
-ADMINISTRATION PÉNITENTIAIRE (107)
+- **Titre** : ADMINISTRATION PÉNITENTIAIRE (107)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1402,7 +1398,7 @@ La contribution des personnels de l’administration pénitentiaire s’exerce d
 Evolution du nombre de personnes placées sous écrou (flux) au cours de chaque année selon l’âge, depuis 2004 : Champ : France entière Source : 2006-2014 – Structure FND appliquée à la statistique trimestrielle (DAP-Me5)
 
 <!-- tableau id=p048-t524 pages=48 -->
-2015-2016 – Rupture statistique, Infocentre pénitentiaire (DAP-Me5)
+- **Titre** : 2015-2016 – Rupture statistique, Infocentre pénitentiaire (DAP-Me5)
 
 |  | Mineurs | Majeurs | Non déclarés | Total | Part des mineurs parmi les personnes placées sous écrou |
 | --- | --- | --- | --- | --- | --- |
@@ -1428,7 +1424,7 @@ Evolution du nombre de personnes placées sous écrou (flux) au cours de chaque 
 Evolution de la durée moyenne sous écrou des mineurs : Champ : France entière Source : 2006-2014 – Structure FND appliquée à la statistique trimestrielle (DAP-Me5)
 
 <!-- tableau id=p049-t180 pages=49 -->
-2015-2016 – Rupture statistique, Infocentre pénitentiaire (DAP-Me5)
+- **Titre** : 2015-2016 – Rupture statistique, Infocentre pénitentiaire (DAP-Me5)
 
 | Année | Population moyenne de mineurs | Placements sous écrou de mineurs | Durée moyenne sous écrou des mineurs (en mois)* |
 | --- | --- | --- | --- |
@@ -1449,7 +1445,7 @@ Evolution de la durée moyenne sous écrou des mineurs : Champ : France entière
 | 2016 | 752 | 3281 | 2,8 |
 | 2017 | 776 | 3376 | 2,8 |
 
-* Durée moyenne sous écrou (en mois) = [(population moyenne) / (placements sous écrou)] x 12
+- **Note** : * Durée moyenne sous écrou (en mois) = [(population moyenne) / (placements sous écrou)] x 12
 <!-- /tableau -->
 
 Evolution de la répartition des mineurs condamnés sous écrou selon la nature de la condamnation (correctionnelle/criminelle) : Champ : France entière Source : Structure Infocentre pénitentiaire appliquée à la statistique mensuelle (DAP-Me5)
@@ -1479,10 +1475,8 @@ Evolution de la répartition des mineurs condamnés sous écrou selon la nature 
 <!-- p. 50 -->
 <!-- entete-page: 50 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
-
 <!-- tableau id=p050-t164 pages=50 -->
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
+- **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,10 +1499,8 @@ Cette même année, les mineurs ont représenté 1,2 % de la population pénale,
 
 En général, sont également abordés l’éducation à la santé et à la sécurité routière ; pour les plus âgés, des projets à visée plus professionnelle sont élaborés.
 
-### GENDARMERIE NATIONALE (152)
-
 <!-- tableau id=p051-t636 pages=51 -->
-GENDARMERIE NATIONALE (152)
+- **Titre** : GENDARMERIE NATIONALE (152)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1586,10 +1578,8 @@ La gendarmerie s’inscrit dans une démarche partenariale pour améliorer la pr
 
 Enfin, la brigade numérique, inaugurée le 27 février 2018, permet de répondre à toutes les questions ayant trait à la sécurité du quotidien, 7 jours sur 7 et 24 heures sur 24. Elle permet ainsi de renseigner et d’orienter l’internaute dans ses démarches, de l’informer de ses droits et de délivrer des messages de prévention, notamment aux plus jeunes, dans l’ensemble des domaines habituels : harcèlement, cybersécurité, radicalisation, etc.
 
-### JUSTICE JUDICIAIRE (166)
-
 <!-- tableau id=p054-t403 pages=54 -->
-JUSTICE JUDICIAIRE (166)
+- **Titre** : JUSTICE JUDICIAIRE (166)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1675,10 +1665,8 @@ Concernant le PLF 2019, le montant consacré à la justice des mineurs s’étab
 <!-- p. 57 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Justice des mineurs DPT 57 -->
 
-### POLICE NATIONALE (176)
-
 <!-- tableau id=p057-t151 pages=57 -->
-POLICE NATIONALE (176)
+- **Titre** : POLICE NATIONALE (176)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1706,7 +1694,7 @@ Certaines formes de criminalité organisée sont susceptibles d’atteindre plus
 <!-- entete-page: 58 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p058-t152 pages=58 -->
-Entre 2016 et 2017, la délinquance des mineurs tend plutôt à évoluer en légère hausse (données SSMSI – France métropolitaine) :
+- **Titre** : Entre 2016 et 2017, la délinquance des mineurs tend plutôt à évoluer en légère hausse (données SSMSI – France métropolitaine) :
 
 | Mineurs | 2016 › Total des mis en cause | 2016 › Nombre de mineurs mis en cause | 2016 › Part des mineurs sur population des mis en cause (%) | 2017 › Total des mis en cause | 2017 › Nombre de mineurs mis en cause | 2017 › Part des mineurs sur population des mis en cause (%) | Variation du nombre de mineurs MEC 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,10 +1746,8 @@ Toutes ces formations concourent à une expertise de la police nationale reconnu
 <!-- p. 60 -->
 <!-- entete-page: 60 Justice des mineurs DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
-
 <!-- tableau id=p060-t204 pages=60 -->
-PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
+- **Titre** : PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2012,10 +1998,8 @@ Par ailleurs, la collaboration avec l’École nationale de la magistrature (ENM
 
 Enfin, des formations sont ouvertes à de nombreux agents du service public, dans le cadre du réseau des écoles de service public (RESP).
 
-### INCLUSION SOCIALE ET PROTECTION DES PERSONNES (304)
-
 <!-- tableau id=p067-t708 pages=67 -->
-INCLUSION SOCIALE ET PROTECTION DES PERSONNES (304)
+- **Titre** : INCLUSION SOCIALE ET PROTECTION DES PERSONNES (304)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2049,10 +2033,8 @@ La politique de protection de l’enfance s’appuie sur plusieurs instruments d
 
 Afin de mieux articuler les politiques de protection de l’enfance et d’adoption, le Gouvernement a décidé d’engager le rapprochement entre l’Agence Française de l’Adoption (AFA) et le GIPED. Un travail de préfiguration a été initié en 2016 et se poursuit dans une dynamique de recherche et d’élaboration de modalités de coopération plus souples. Un protocole d’accord cadre entre les deux GIP a ainsi été signé en mars 2017. Dans le cadre de la stratégie de lutte contre la pauvreté des enfants et des jeunes, un renforcement du soutien de l’État aux associations de prévention spécialisée accompagnant les 16-25 ans en grande difficulté sociale et d’insertion est également prévu.
 
-### CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (310)
-
 <!-- tableau id=p069-t276 pages=69 -->
-CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (310)
+- **Titre** : CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (310)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2392,7 +2374,7 @@ L’article 67 de la loi permet également de clarifier la question de la situat
 ### PRÉSENTATION DE L’ACTIVITÉ DE LA PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 <!-- tableau id=p083-t231 pages=83 -->
-Direction de la protection judiciaire de la jeunesse
+- **Titre** : Direction de la protection judiciaire de la jeunesse
 
 | 1 école nationale de protection judiciaire de la jeunesse (ENPJJ) composée d’un site central et de 9 pôles territoriaux de formation | 1 école nationale de protection judiciaire de la jeunesse (ENPJJ) composée d’un site central et de 9 pôles territoriaux de formation | 1 école nationale de protection judiciaire de la jeunesse (ENPJJ) composée d’un site central et de 9 pôles territoriaux de formation |
 | --- | --- | --- |
@@ -2402,12 +2384,12 @@ Direction de la protection judiciaire de la jeunesse
 | ›› Placement | 17 centres éducatifs fermés 64 établissements de placements éducatifs | 35 centres éducatifs fermés 48 centres éducatifs renforcés 625 établissements de placement |
 | ›› Établissements pénitentiaires pour mineurs | 6 services éducatifs en EPM 1 service éducatif au centre de jeunes détenus de Fleury-Mérogis |  |
 
+- **Source** : données PJJ au 31 mars 2018 NB : Les établissements et services du SAH peuvent avoir la double habilitation (État / Conseil départemental) pour la prise en charge des mineurs au civil et au pénal
+
 9 directions interrégionales
 
 55 directions territoriales (y compris Polynésie)
 <!-- /tableau -->
-
-Sources : données PJJ au 31 mars 2018 NB : Les établissements et services du SAH peuvent avoir la double habilitation (État / Conseil départemental) pour la prise en charge des mineurs au civil et au pénal
 
 <!-- tableau id=p083-t424 pages=83 -->
 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 | Activité de protection judiciaire de la jeunesse à la charge de l’État – DPJJ et confiée au Secteur public Secteur associatif Mesures suivies dans l'année 2015 2016 2015 2016 |
@@ -2438,8 +2420,8 @@ Sources : données PJJ au 31 mars 2018 NB : Les établissements et services du S
 | › Garçons | 77 225 | 78 615 |  | 30 528 | 30 586 |
 | › Filles | 17 626 | 17 404 |  | 18 402 | 18 257 |
 | › Ensemble | 94 851 | 96 019 | 48 | 930 | 48 843 |
-<!-- /tableau -->
 
-Sources : Les chiffres-clés de la Justice 2017
+- **Source** : Les chiffres-clés de la Justice 2017
+<!-- /tableau -->
 
 [^16]: 16 Le SAH assure uniquement des mesures de réparation, le SP exécutant toutes les catégories de mesures éducatives de milieu ouvert pénal.

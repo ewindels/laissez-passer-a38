@@ -240,10 +240,8 @@ Source : Cour des comptes, d’après les réponses au questionnaire.
 
 Précision méthodologique : Par « évolution tendancielle », on entend l’évolution des dépenses hors intervention volontaire pour réaliser des économies et hors mesures nouvelles. Sont considérées comme « pérennes », les dépenses nouvelles qui ont un impact sur plus d’un exercice. Pour le détail de chaque catégorie, voir 1.1.1 à 1.1.4.
 
-###### Tableau n° 1 : Principaux écarts entre la LFI 2015 et la LFI 2016
-
 <!-- tableau id=p014-t250 pages=14 -->
-Tableau n° 1 : Principaux écarts entre la LFI 2015 et la LFI 2016
+- **Titre** : Tableau n° 1 : Principaux écarts entre la LFI 2015 et la LFI 2016
 
 | en M€ | LFI 2015 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -265,9 +263,9 @@ Tableau n° 1 : Principaux écarts entre la LFI 2015 et la LFI 2016
 | programme 155 (hors T2) | 142 | - 0,11 | - 0,03 | - 2,6 | 139 |
 | Total mission | 11 368 | 134 | - 197 | 396 | 11 701 |
 | Total mission hors CAS | 11 180 | 134 | - 200 | 397 | 11 511 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 ##### 1.1.1 Les modifications de périmètre
 
@@ -485,10 +483,8 @@ MISSION TRAVAIL ET EMPLOI
 
 23
 
-###### Tableau n° 2 : Mouvements de crédits en gestion
-
 <!-- tableau id=p023-t203 pages=23 -->
-Tableau n° 2 : Mouvements de crédits en gestion
+- **Titre** : Tableau n° 2 : Mouvements de crédits en gestion
 
 | En M€ | Programme 102 › AE | CP | Programme 103 › AE | CP | Programme 111 › AE | CP | Programme 155 › AE | CP | Mission "Travail et emploi" › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,9 +506,9 @@ Tableau n° 2 : Mouvements de crédits en gestion
 | Annulation de crédits gelés (d) | - 30 | - 30 | 0 | 0 | - 1,4 | - 1,4 | - 9,7 | - 13 | - 41 | - 45 |
 | Crédits disponibles | 8 947 | 8 339 | 7 289 | 3 999 | 65 | 89 | 736 | 736 | 17 036 | 13 164 |
 | Crédits consommés | 8 893 | 8 332 | 7 089 | 3 892 | 59 | 85 | 723 | 717 | 16 764 | 13 026 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 <!-- p. 24 -->
 
@@ -696,10 +692,8 @@ Compte tenu principalement des mesures nouvelles précédemment détaillées, l�
 
 dans le contexte global du budget général de l’État. On notera toutefois que la débudgétisation des aides à l’apprentissage (nouvelles primes à l’apprentissage et aide à l’embauche d’un apprenti supplémentaire dans les TPE) (- 84 M€ par rapport à la LFI 2015) n’a pas été prise en compte au titre des mesures de périmètre retracées en LFI 2016, ce qui constitue un contournement de la norme de dépense.
 
-###### Tableau n° 3 : Ecart entre l’exécution 2016 et la norme de dépenses issue de la loi de programmation des finances publiques
-
 <!-- tableau id=p034-t293 pages=34 -->
-Tableau n° 3 : Ecart entre l’exécution 2016 et la norme de dépenses issue de la loi de programmation des finances publiques
+- **Titre** : Tableau n° 3 : Ecart entre l’exécution 2016 et la norme de dépenses issue de la loi de programmation des finances publiques
 
 | En CP (Md€) | 2016 |
 | --- | --- |
@@ -711,9 +705,9 @@ Tableau n° 3 : Ecart entre l’exécution 2016 et la norme de dépenses issue d
 | Contribution de la mission au CAS pensions (e) | 0,19 |
 | Exécution 2016 hors fonds de concours et pensions (II = c – d - e) | 12,81 |
 | Ecart Exécution - LPFP (III = I - II) | - 2,11 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 En net, la mission ne contribue pas aux objectifs d’économies exprimés par rapport à la LFI 2015 ; au contraire, elle a impliqué de dégager des marges de manœuvre supplémentaires (+ 1 582 M€13).
 
@@ -805,7 +799,7 @@ L’effort de maîtrise des effectifs de l’État s’est traduit, pour la miss
 ###### Tableau n° 4 : Évolution et exécution du plafond d'emplois
 
 <!-- tableau id=p039-t431 pages=39 -->
-2014-2016
+- **Titre** : 2014-2016
 
 | en ETPT | 2014 | 2015 | 2016 | Evolution 2016/2015 |
 | --- | --- | --- | --- | --- |
@@ -813,9 +807,9 @@ L’effort de maîtrise des effectifs de l’État s’est traduit, pour la miss
 | Transferts prévus en gestion | 13 | 9 | 9 | 0 |
 | Exécution du plafond d'emplois | 9 846 | 9 663 | 9 538 | - 125 |
 | Ecart entre plafond et exécution | - 67 | - 96 | - 172 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 La LFI 2016 prévoyait une diminution du plafond d’emplois de 49 ETPT par rapport à la LFI 2015. Cet objectif impliquait :
 
@@ -840,10 +834,8 @@ En sens inverse toutefois, le schéma d’emplois n’a été que partiellement 
 
 - - 132 ETPT au titre du schéma d’emplois 2016 (- 192 ETP).
 
-###### Tableau n° 5 : Schéma d'emplois 2014-2016
-
 <!-- tableau id=p040-t511 pages=40 -->
-Tableau n° 5 : Schéma d'emplois 2014-2016
+- **Titre** : Tableau n° 5 : Schéma d'emplois 2014-2016
 
 | Schéma d'emplois en ETP | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- |
@@ -851,9 +843,9 @@ Tableau n° 5 : Schéma d'emplois 2014-2016
 | dont sorties pour retraite | 310 | 347 | 381 | 340 |
 | Entrées | 484 | 452 | 442 | 537 |
 | Variation des ETP | - 128 | - 173 | - 192 | - 138 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 En exécution, l’exercice 2016 s’est conclu par un schéma d’emplois à - 135 ETPT (- 138 ETP). L’écart par rapport à la LFI 2016 inclut notamment :
 
@@ -959,10 +951,8 @@ Il s’agit majoritairement de dépenses discrétionnaires (5 712 M€ en 2016, 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Typologie des principaux dispositifs financés sur la mission « Travail et emploi »
-
 <!-- tableau id=p046-t206 pages=46 -->
-Tableau n° 6 : Typologie des principaux dispositifs financés sur la mission « Travail et emploi »
+- **Titre** : Tableau n° 6 : Typologie des principaux dispositifs financés sur la mission « Travail et emploi »
 
 | CP en M€ | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 | 2016 / 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1009,9 +999,9 @@ Tableau n° 6 : Typologie des principaux dispositifs financés sur la mission «
 | Programme 111 (études) | 4,6 | 4,1 | 4,7 | 4,0 | - 2,8% |
 | Dépenses réglementées (programme 111) | 34 | 34 | 34 | 34 | 0,0% |
 | Total | 8 918 | 9 688 | 9 261 | 10 618 | 9,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 47 -->
@@ -1065,10 +1055,8 @@ S’agissant des emplois d’avenir, les premières données communiquées à la
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Caractéristiques des entrées en contrats aidés
-
 <!-- tableau id=p050-t257 pages=50 -->
-Tableau n° 7 : Caractéristiques des entrées en contrats aidés
+- **Titre** : Tableau n° 7 : Caractéristiques des entrées en contrats aidés
 
 |  | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 › LFI | 2016 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1096,7 +1084,7 @@ Tableau n° 7 : Caractéristiques des entrées en contrats aidés
 | % bénéficiaires non qualifiés* | 80,0% | 83,0% | 82,5% | 83,1% |  | 84,3% |
 | Total | 397 934 | 442 093 | 404 746 | 461 612 | 295 000 | 456 723 |
 
-* Niveaux V et IV. Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Note** : * Niveaux V et IV. Source : Cour des comptes, d’après les réponses au questionnaire.
 <!-- /tableau -->
 
 Comme c’était déjà le cas en 2015, le coût des contrats aidés pour l’État a été minoré en 2016 par une participation de l’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (AGEFIPH) et du Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) versée directement à l’ASP. Ce financement de 29 M€ de la part de chacune des deux structures est justifié par le fait que les personnes en situation de handicap font partie des publics cibles des différents dispositifs. Leur part au sein des bénéficiaires de contrats aidés prescrits en 2016 est ainsi estimée à 11,3 % environ. La participation de l’AGEFIPH et du FIPHFP s’inscrit plus largement dans une démarche de réduction pluriannuelle du niveau de trésorerie de ces deux fonds. Elle est reconduite en 2017, étant précisé qu’une réflexion plus globale sur le modèle de financement de l’AGEFIPH et du FIPHFP a été annoncée lors du comité interministériel du handicap (CIH) du 2 décembre 2016.
@@ -1104,10 +1092,8 @@ Comme c’était déjà le cas en 2015, le coût des contrats aidés pour l’É
 <!-- p. 51 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 51 -->
 
-###### Tableau n° 8 : Charges, produits et trésorerie de l’AGEFIPH
-
 <!-- tableau id=p051-t269 pages=51 -->
-Tableau n° 8 : Charges, produits et trésorerie de l’AGEFIPH
+- **Titre** : Tableau n° 8 : Charges, produits et trésorerie de l’AGEFIPH
 
 | en M€ | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1115,14 +1101,12 @@ Tableau n° 8 : Charges, produits et trésorerie de l’AGEFIPH
 | Produits | 530,0 | 458,2 | 452,4 | 445,7 | 414,5 |
 | Résultats | 71,8 | - 24,7 | - 59,8 | - 53,8 | - 76,7 |
 | Trésorerie de fin d'année | 460,1 | 453,7 | 375,5 | 349,8 | n.c |
+
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
-
-###### Tableau n° 9 : Charges, produits et trésorerie du FIPHFP
-
 <!-- tableau id=p051-t371 pages=51 -->
-Tableau n° 9 : Charges, produits et trésorerie du FIPHFP
+- **Titre** : Tableau n° 9 : Charges, produits et trésorerie du FIPHFP
 
 | en M€ | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1130,9 +1114,9 @@ Tableau n° 9 : Charges, produits et trésorerie du FIPHFP
 | Produits | 287,5 | 280,3 | 200,9 | 218,6 | 205,4 |
 | Résultats | 92,1 | 8,5 | - 89,8 | - 59,4 | - 103,2 |
 | Trésorerie de fin d'année | 580,7 | 552,4 | 517,5 | 407,4 | 310,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 ###### 2.3.1.3 Le financement du service public de l’emploi
 
@@ -1141,10 +1125,8 @@ Le financement des acteurs du SPE combine des dépenses de fonctionnement (titre
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 10 : Crédits des missions locales et maisons de l’emploi
-
 <!-- tableau id=p052-t194 pages=52 -->
-Tableau n° 10 :  Crédits des missions locales et maisons de l’emploi
+- **Titre** : Tableau n° 10 :  Crédits des missions locales et maisons de l’emploi
 
 | En CP (M€) | 2014 › Prévu | 2014 › réalisé | 2015 › Prévu | 2015 › réalisé | 2016 › prévu | 2016 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,9 +1138,9 @@ Tableau n° 10 :  Crédits des missions locales et maisons de l’emploi
 | FIPJ | 18 | 10 | 17 | 8 | 81 | 4 |
 | Maisons de l’emploi | 49 | 37 | 26 | 23 | 21 | 19 |
 | › Subvention | 49 | 37 | 26 | 23 | 21 | 19 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 La progression des crédits en faveur des missions locales (+ 3,9 % par rapport à 2015) traduit notamment la montée en charge de la garantie jeunes. S’agissant de l’accompagnement des jeunes en emplois d’avenir, la dotation allouée aux missions locales présente un caractère forfaitaire et ne tient pas directement compte des effectifs suivis. Ainsi, la sur-exécution des enveloppes de contrats aidés en 2016 ne s’est pas traduite par une hausse sur cette ligne par rapport à la LFI.
 
@@ -1198,10 +1180,8 @@ Indexées sur le SMIC, les aides aux postes incluent une part forfaitaire (« mo
 
 Les dépenses effectivement exposées par l’ASP au titre des aides au poste en 2016 s’établissent à 688 M€, soit un montant inférieur de 6,1 % aux versements effectués à partir du budget de l’État. Cet écart s’explique principalement par les modalités de versement à l’ASP, avec un mécanisme d’avances : trimestrielles jusqu’en septembre 2016, celles-ci sont désormais mensuelles et devraient permettre un ajustement plus fin à l’avenir. Le déploiement par l’ASP d’un nouveau système d’information – en cours début 2017 – devrait également favoriser une meilleure connaissance des rythmes de consommation et une plus grande comparabilité entre structures.
 
-###### Tableau n° 11 : Evolution des financements au titre de l’insertion par l’activité économique depuis 2013
-
 <!-- tableau id=p054-t397 pages=54 -->
-Tableau n° 11 : Evolution des financements au titre de l’insertion par l’activité économique depuis 2013
+- **Titre** : Tableau n° 11 : Evolution des financements au titre de l’insertion par l’activité économique depuis 2013
 
 | CP (en M€) | 2013 › LFI | 2013 › Exé | 2014 › LFI | 2014 › Exé | 2015 › LFI | 2015 › Exé | 2016 › LFI | 2016 › Exé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,14 +1194,12 @@ Tableau n° 11 : Evolution des financements au titre de l’insertion par l’ac
 | › AI | 13 | 13 |  |  |  |  |  |  |
 | › FDI | 21 | 15 | 21 | 17 | 21 | 23 | 21 | 20 |
 | Total | 207 | 193 | 237 | 354 | 240 | 803 | 803 | 753 |
+
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
-
-###### Tableau n° 12 : Insertion professionnelle des personnes accompagnées au titre de l’insertion par l’activité économique
-
 <!-- tableau id=p054-t589 pages=54-55 -->
-Tableau n° 12 : Insertion professionnelle des personnes accompagnées au titre de l’insertion par l’activité économique
+- **Titre** : Tableau n° 12 : Insertion professionnelle des personnes accompagnées au titre de l’insertion par l’activité économique
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1242,7 +1220,7 @@ Tableau n° 12 : Insertion professionnelle des personnes accompagnées au titre 
 | Taux d’insertion dans l’emploi à la sortie | 33% | 38% | 43% | 41% | 46% |
 | ETP réalisés* | n.c | n.c | 8 316 | 8 461 | 9 105 |
 
-* Sur la base des déclarations des structures. Les ETP réalisés peuvent être supérieurs aux effectifs financés dans le cadre des conventions passées avec l’Etat. Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Note** : * Sur la base des déclarations des structures. Les ETP réalisés peuvent être supérieurs aux effectifs financés dans le cadre des conventions passées avec l’Etat. Source : Cour des comptes, d’après les réponses au questionnaire.
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1263,10 +1241,8 @@ Les aides au poste dans les entreprises adaptées (EA) ne sont pas modulées, ma
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Evolution des financements en faveur de l’insertion professionnelle des travailleurs handicapés depuis 2013
-
 <!-- tableau id=p056-t206 pages=56 -->
-Tableau n° 13 : Evolution des financements en faveur de l’insertion professionnelle des travailleurs handicapés depuis 2013
+- **Titre** : Tableau n° 13 : Evolution des financements en faveur de l’insertion professionnelle des travailleurs handicapés depuis 2013
 
 | CP (en M€) | 2013 LFI | 2013 Exé | 2014 LFI | 2014 Exé | 2015 LFI | 2015 LFI | 2016 Exé | 2016 LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1274,9 +1250,9 @@ Tableau n° 13 : Evolution des financements en faveur de l’insertion professio
 | Subventions | 40 | 40 | 40 | 41 | 40 | 41 | 40 | 40 |
 | PRITH | 7,0 | 4,9 | 7,0 | 4,3 | 7,0 | 4,0 | 7,0 | 3,5 |
 | Total | 337 | 333 | 337 | 364 | 358 | 339 | 364 | 361 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 Les dépenses effectivement exposées par l’ASP au titre des aides au poste en 2016 s’établissent à 305 M€, soit un montant inférieur de 3,8 % aux versements effectués à partir du budget de l’État. Elles ont permis le financement sur l’année de 21 704 ETP.
 
@@ -1408,10 +1384,8 @@ Sur le programme 103, l’exercice 2016 enregistre un rétablissement de crédit
 
 Les concours de la mission aux opérateurs de l’État s’établissent à 10 399 M€ en 2016. Ce montant concerne essentiellement Pôle emploi, le Fonds de solidarité et l’ASP – qui représentent 99,0 % du total. Il est en hausse de 7,4 % par rapport à 2015 et de 14,7 % par rapport à la LFI compte tenu principalement de l’impact des dispositifs nouveaux financés sur le programme 103 (voir ci-dessus) et dont la mise en œuvre est confiée à l’ASP ainsi qu’à Pôle emploi. Les subventions pour charges de service public versées s’inscrivent cependant en très légère baisse par rapport à 2015 (- 0,12 %).
 
-###### Tableau n° 14 : Concours de la mission aux opérateurs de l’État*
-
 <!-- tableau id=p062-t479 pages=62 -->
-Tableau n° 14 : Concours de la mission aux opérateurs de l’État*
+- **Titre** : Tableau n° 14 : Concours de la mission aux opérateurs de l’État*
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
@@ -1429,10 +1403,8 @@ Les effectifs sous plafond des opérateurs rattachés à titre principal à la m
 <!-- p. 63 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 63 -->
 
-###### Tableau n° 15 : Exécution du plafond d’emplois des opérateurs
-
 <!-- tableau id=p063-t219 pages=63 -->
-Tableau n° 15 : Exécution du plafond d’emplois des opérateurs
+- **Titre** : Tableau n° 15 : Exécution du plafond d’emplois des opérateurs
 
 | en ETPT | + | 2014 | 2015 | 2016 | 2016 /2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1457,7 +1429,7 @@ Tableau n° 15 : Exécution du plafond d’emplois des opérateurs
 | › * | Ecart | - 20 | - 27 | - 25 |  |
 |  | Hors plafond (exé) | 5 | 15 | 5 | - 10 |
 
-* Centre Inffo, INTEFP, CEE et ANACT. Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Note** : * Centre Inffo, INTEFP, CEE et ANACT. Source : Cour des comptes, d’après les réponses au questionnaire.
 <!-- /tableau -->
 
 ##### 2.5.1 Pôle emploi
@@ -1471,10 +1443,8 @@ Si la SCSP versée à Pôle emploi est bien incluse dans l’assiette de calcul 
 
 En 2016, une argumentation ad hoc a certes permis de minorer la SCSP versée à Pôle emploi de 30 M€ par rapport à la LFI (voir ci-dessus)17. Il s’agit toutefois d’une mesure a priori non reconductible.
 
-###### Tableau n° 16 : Concours de la mission à Pôle emploi
-
 <!-- tableau id=p064-t245 pages=64 -->
-Tableau n° 16 : Concours de la mission à Pôle emploi
+- **Titre** : Tableau n° 16 : Concours de la mission à Pôle emploi
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
@@ -1482,9 +1452,9 @@ Tableau n° 16 : Concours de la mission à Pôle emploi
 | Frais de gestion | 2,7 | 2,5 | 2,1 | 2,5 |
 | Transferts (dispositifs transparents) | 580 | 461 | 479 | 516 |
 | Concours de la mission | 2 101 | 1 971 | 1 988 | 1 996 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 Par ailleurs, le suivi du fonds de roulement de l’opérateur en fin d’exercice par la DGEFP doit tenir compte de la dette de l’État (ministère de l’Intérieur) au titre de l’allocation temporaire d’attente (ATA) versée aux demandeurs d’asile (jusqu’au 1er novembre 201518), ainsi qu’aux expatriés et aux apatrides (jusqu’au 1er septembre 201719). Fin 2016, la dette de l’État vis-à-vis de Pôle emploi à ce titre s’établit à 167 M€ compte tenu d’un remboursement partiel de 30 M€ prévu en LFR et intervenu avant la clôture de l’exercice.
 
@@ -1520,19 +1490,17 @@ Le montant de la contribution exceptionnelle de solidarité ne fait l’objet d�
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 17 : Concours de la mission au Fonds de solidarité
-
 <!-- tableau id=p066-t194 pages=66 -->
-Tableau n° 17 : Concours de la mission au Fonds de solidarité
+- **Titre** : Tableau n° 17 : Concours de la mission au Fonds de solidarité
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
 | Transferts (dispositifs transparents) | 1 695 | 1 767 | 1 601 | 1 473 |
 | CES | 1 123 | 1 191 | 1 148 | 1 400 |
 | Concours de la mission | 2 818 | 2 958 | 2 749 | 2 873 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 La LFR 201620 prévoit la suppression du Fonds de solidarité à compter du 1er janvier 2018, le transfert du recouvrement de la CES vers le réseau de l’ACOSS et l’affectation de son produit directement à Pôle emploi21. La DGEFP est chargée du pilotage de cette réforme, conformément au plan projet défini début 2017, en lien avec les différentes parties prenantes (direction de la sécurité sociale, ACOSS, direction du budget, DGAFP, DGFiP et Fonds de solidarité). Un décret en Conseil d’État doit intervenir pour prévoir notamment la nomination d'un liquidateur, l'abrogation des dispositions réglementaires sur le Fonds de solidarité, ainsi que les nouvelles modalités de recouvrement de la contribution exceptionnelle de solidarité.
 
@@ -1557,10 +1525,8 @@ En parallèle, le plafond d’emplois de l’opérateur a été relevé afin de 
 
 La SCSP versée à l’ASP fait l’objet de trois versements en année N, complétés le cas échéant d’une régularisation en N + 1 lorsque les coûts réellement exposés par l’opérateur le justifient. Ainsi, le montant exécuté en 2015 incluait un solde de facturation de 1,4 M€ au titre de l’exercice précédent. De même, un solde de 2,8 M€ a été versé en 2016 au titre de 2015. Ces montants sont justifiés notamment par la volumétrie élevée de contrats aidés gérés par l’ASP au cours des derniers exercices, la montée en charge de la garantie jeunes et les nouveaux dispositifs confiés à l’opérateur.
 
-###### Tableau n° 18 : Concours de la mission à l’ASP
-
 <!-- tableau id=p067-t477 pages=67 -->
-Tableau n° 18 : Concours de la mission à l’ASP
+- **Titre** : Tableau n° 18 : Concours de la mission à l’ASP
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
@@ -1573,9 +1539,9 @@ Tableau n° 18 : Concours de la mission à l’ASP
 | Dispositifs non transparents | 0 | 0 | 0 | 0,39 |
 | dont : fonds de concours PIA | 0 | 0 | 0 | 0,39 |
 | Concours de la mission | 3 932 | 4 659 | 4 233 | 5 430 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire
+- **Source** : Cour des comptes, d’après les réponses au questionnaire
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
@@ -1596,19 +1562,17 @@ Ainsi, l’augmentation de 5,8 M€ prévue en LFI pour 2016 inclut le coût en 
 
 En parallèle, le plafond d’emplois de cet opérateur a été porté de 924 ETPT en 2015 à 1 076 en 2016 (+ 152).
 
-###### Tableau n° 19 : Concours de la mission à l’EPIDe
-
 <!-- tableau id=p068-t608 pages=68 -->
-Tableau n° 19 : Concours de la mission à l’EPIDe
+- **Titre** : Tableau n° 19 : Concours de la mission à l’EPIDe
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
 | SCSP | 45 | 45 | 51 | 57 |
 | Concours de la mission | 45 | 45 | 51 | 57 |
 | P.m. concours du programme 147 « Politique de la ville » | 22 | 24 | 26 | 25 |
-<!-- /tableau -->
 
-Source : Cour des comptesn d’après les réponses au questionnaire.
+- **Source** : Cour des comptesn d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 69 -->
@@ -1756,10 +1720,8 @@ Sur le programme 102, dans le cadre du renouvellement de la convention tripartit
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
-###### Tableau n° 20 : Indicateurs de qualité de service
-
 <!-- tableau id=p076-t194 pages=76 -->
-Tableau n° 20 : Indicateurs de qualité de service
+- **Titre** : Tableau n° 20 : Indicateurs de qualité de service
 
 |  | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2014 | Cibles › 2015 | Cibles › 2016 | Résultats › 2014 | Résultats › 2015 | Résultats › 2016* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1772,9 +1734,9 @@ Tableau n° 20 : Indicateurs de qualité de service
 | 111 P |  |  |  |  |  |  |  |  |  |
 | › | Lutter efficacement contre le travail illégal | 5.1 |  |  |  |  |  |  |  |
 | › P 155 | Améliorer la qualité du service rendu dans les autres fonctions transversales | 3.2 | Notoriété des travaux d'études, statistiques, recherche et évaluation | 7 000 | 5 500 | 7 000 | 7 814 | 8 254 | 7 000 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire.
+<!-- /tableau -->
 
 <!-- p. 77 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 77 -->

@@ -19,7 +19,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
-<!-- pied-page: Sénat - 15, rue de Vaugirard - 75291 Paris Cedex 06 - www.senat.fr -->
 
 N O T E D E S Y N T H È S E
 

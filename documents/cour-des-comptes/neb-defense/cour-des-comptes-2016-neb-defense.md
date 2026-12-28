@@ -153,10 +153,8 @@ L’année 2016 a été marquée par une activité en opérations extérieures q
 
 En outre, les attentats de Nice le 14 juillet 2016 et de Saint Étienne du Rouvray le 26 juillet 2016 ont conduit à maintenir la mission Sentinelle à hauteur de 10 000 hommes en moyenne, alors que le retour à 7 000 hommes avait été annoncé pour l’été après l’Euro 2016.
 
-###### Tableau n° 1 : Bilan global de l’exécution 2016 de la mission Défense
-
 <!-- tableau id=p010-t360 pages=10 -->
-Tableau n° 1 :  Bilan global de l’exécution 2016 de la mission Défense
+- **Titre** : Tableau n° 1 :  Bilan global de l’exécution 2016 de la mission Défense
 
 | en Md€ | CP | CP hors CAS Pensions | REX | Total hors CAS Pensions |
 | --- | --- | --- | --- | --- |
@@ -168,9 +166,9 @@ Tableau n° 1 :  Bilan global de l’exécution 2016 de la mission Défense
 | Gel budgétaire |  | -0,67 |  |  |
 | Total des crédits disponibles | 41,22 | 33,36 |  |  |
 | Exécution | 41,15 | 33,32 | 0,12 | 33,44 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 A la fin de l’exercice  2016, le déploiement opérationnel1 des armées se chiffre à plus de 33 000 militaires : 13 000 sur le territoire national (engagement terrestre, sûreté aérienne et sauvegarde maritime), plus de 9 000 en opérations extérieures (dont Barkhane dans la bande sahélo-saharienne, Chammal au Levant), près de 1 000 dans des déploiements navals et internationaux (Golfe de Guinée, Méditerranée, Océan indien, République centrafricaine, Mali) et plus de 10 000 dans les forces de présence (pré-positionnées dans certains pays et de souveraineté Outre-mer).
 
@@ -192,9 +190,9 @@ Dans ce contexte et à la suite des décisions annoncées depuis novembre 2015, 
 |  |  | 0,16 | 0,76 |  |  |  |  |
 |  | 0,62 |  |  |  |  | 33,36 | 33,32 |
 | 31,83 |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 ##### 1.1.1 Un engagement intense qui dépasse les contrats opérationnels
 
@@ -341,10 +339,8 @@ L’hypothèse de la limitation des engagements à trois théâtres importants n
 
 L’opération Sentinelle, qui avait été lancée au lendemain des attentats de janvier 2015, a conduit à l’ajout d’un article 4-1 à la LPM, qui ouvre la voie à un financement interministériel des surcoûts associés. Ce mode de financement était compréhensible en 2015, alors que l’opération était lancée après l’adoption de la loi de finances. En revanche, la dotation de 26 M€ pour les missions intérieures (MISSINT) en loi de finances 2016 était volontairement sous-évaluée après une exécution 2015 de l’ordre de 182 M€. La hausse de 15 M€ de la dotation, passée de 11 à 26 M€, destinée à couvrir l’extension de l’AOPER13 aux militaires participant à Sentinelle décidée lors de l’actualisation de la LPM, va dans le sens d’une amélioration de la sincérité de la programmation budgétaire mais elle reste très insuffisante.
 
-###### Tableau n° 2 : Passage de la LFI 2015 à la LFI 2016
-
 <!-- tableau id=p018-t419 pages=18 -->
-Tableau n° 2 :  Passage de la LFI 2015 à la LFI 2016
+- **Titre** : Tableau n° 2 :  Passage de la LFI 2015 à la LFI 2016
 
 | en Md€ | CP | CP hors › CAS › Pensions | REX | Total hors CAS › Pensions |
 | --- | --- | --- | --- | --- |
@@ -629,10 +625,8 @@ Le report de charge s’établit à un niveau qui excède significativement le f
 <!-- p. 29 -->
 <!-- entete-page: MISSION DÉFENSE 29 -->
 
-###### Tableau n° 5 : Reports de charges22 hors titre 2 de la mission Défense sur 2013 à 2016, ventilées par programme budgétaire
-
 <!-- tableau id=p029-t206 pages=29 -->
-Tableau n° 5 :  Reports de charges22 hors titre 2 de la mission Défense sur 2013 à 2016, ventilées par programme budgétaire
+- **Titre** : Tableau n° 5 :  Reports de charges22 hors titre 2 de la mission Défense sur 2013 à 2016, ventilées par programme budgétaire
 
 | en M€ | au 31/12/2013 | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 |
 | --- | --- | --- | --- | --- |
@@ -641,9 +635,9 @@ Tableau n° 5 :  Reports de charges22 hors titre 2 de la mission Défense sur 20
 | P178 | 729,8 | 864,8 | 809 | 919,1 |
 | P212 | 209,4 | 116,7 | 102,9 | 209,2 |
 | Mission Défense | 3 451,8 | 3 498,1 | 3 088,9 | 3 099,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 Après un pic à 20,3 M€ en 2015, le montant des intérêts moratoires payés diminue en 2016 à 14,6 M€. Cette baisse résulte en partie de l’amélioration des conditions de fin de gestion 2015 et de la fluidification de la chaîne de paiement.
 
@@ -651,10 +645,8 @@ Après un pic à 20,3 M€ en 2015, le montant des intérêts moratoires payés 
 
 Les restes à payer de la mission Défense continuent leur croissance régulière et augmentent de plus de 10 % en quatre ans. Ils dépassent 50 Md€ fin 2016, soit 2,3 fois le montant annuel exécuté en HT2 par l’ensemble de la mission en 2016. Ces restes payer concernent pour plus de 70 % les engagements pris sur le programme 146, dont les programmes d’armement s’étalent sur des dizaines d’années.
 
-###### Tableau n° 6 : Restes à payer de la mission Défense sur 2013 à 2016, ventilés par programme budgétaire
-
 <!-- tableau id=p029-t508 pages=29 -->
-Tableau n° 6 :  Restes à payer de la mission Défense sur 2013 à 2016, ventilés par programme budgétaire
+- **Titre** : Tableau n° 6 :  Restes à payer de la mission Défense sur 2013 à 2016, ventilés par programme budgétaire
 
 | en M€ | au 31/12/2013 | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 |
 | --- | --- | --- | --- | --- |
@@ -663,9 +655,9 @@ Tableau n° 6 :  Restes à payer de la mission Défense sur 2013 à 2016, ventil
 | P178 | 6 680,6 | 6 570,4 | 7 847,3 | 9 423,5 |
 | P212 | 2 898,5 | 3 013,4 | 3 087,5 | 3 481,3 |
 | Mission Défense | 45 644,7 | 47 035,1 | 48 093,5 | 50 391,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 [^22]: 22 La notion de report de charge au ministère de la défense ajoute aux dépenses obligatoires les avances dues et non réglées. Le report de charge au sens du décret GBCP tel que modifié le 23 janvier 2017, c’est-à-dire sans les avances dues et non réglées, s’établissent à 3 010,0 M€ en 2016.
 
@@ -676,10 +668,8 @@ Les restes à payer sont nécessaires pour conduire des programmes de long terme
 
 Les autorisations d’engagement affectées non engagées connaissent une hausse importante depuis 2014. Cette hausse, principalement portée par le programme 146, est liée au fait que les différents programmes d’armement lancés depuis le début de la LPM rigidifient la gestion des années à venir.
 
-###### Tableau n° 7 : Autorisations d’engagement affectées non engagées (AEANE) de la mission Défense sur 2013 à 2016 ventilées par programme budgétaire
-
 <!-- tableau id=p030-t431 pages=30 -->
-Tableau n° 7 :  Autorisations d’engagement affectées non engagées (AEANE) de la mission Défense sur 2013 à 2016 ventilées par programme budgétaire
+- **Titre** : Tableau n° 7 :  Autorisations d’engagement affectées non engagées (AEANE) de la mission Défense sur 2013 à 2016 ventilées par programme budgétaire
 
 | en M€ | au 31/12/2013 | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 |
 | --- | --- | --- | --- | --- |
@@ -688,9 +678,9 @@ Tableau n° 7 :  Autorisations d’engagement affectées non engagées (AEANE) d
 | P178 | 1 251,9 | 1 169,1 | 1 040,7 | 1 117,3 |
 | P212 | 339,5 | 403,4 | 647,6 | 691,4 |
 | Mission Défense | 8 293,1 | 6 509,9 | 10 711,2 | 14 448,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 ##### 1.5.3 Une perte de visibilité de la trajectoire pluriannuelle
 
@@ -803,18 +793,16 @@ L’opération stratégique « FAS » comprend les dépenses de fonctionnement c
 
 Les dépenses de l’agrégat « fonctionnement » exécutées en 2016 atteignent 3,4 Md€, un niveau légèrement supérieur au montant prévu en LFI mais globalement stable par rapport aux années précédentes.
 
-###### Dépenses de l’agrégat « fonctionnement » de la mission Défense
-
 <!-- tableau id=p035-t562 pages=35 -->
-Dépenses de l’agrégat « fonctionnement » de la mission Défense
+- **Titre** : Dépenses de l’agrégat « fonctionnement » de la mission Défense
 
 | CP en M€ | Exec. 2013 | Exec. 2014 | LFI 2015 | Exec. 2015 | LFI 2016 | Exec. 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | À périmètre courant | 3 597,1 | 3 503,8 | 3 432,4 | 3 478,0 | 3388,26 | 3444,57 |
 | À périmètre constant | 3 607,2 | 3 503,8 | 3 432,4 | 3 478,0 | 3388,26 | 3444,57 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 Le ministère ne semble pas considérer que le transfert d’une partie des frais de fonctionnement du SEA sur le compte de commerce 901 (25,5 M€) constitue une mesure de périmètre, bien que ces dépenses soient désormais pour partie remboursées par les clients hors défense du SEA.
 
@@ -855,10 +843,8 @@ Cette sur-exécution couvre des différences importantes entre programmes, avec 
 
 Les opérations stratégiques dont l’exécution est supérieure à la programmation reflètent les priorités fixées par les Conseils de défense de 2015 et 2016 : 77,5 M€ pour l’OS « renseignement », 457,7 M€ pour l’EPM, 175,2 M€ pour l’EAC et 80,3 M€ sur l’OS « infrastructure » du programme 212.
 
-###### Tableau n° 8 : Principaux agrégats des dépenses d’investissement de la mission Défense entre 2014 et 2016
-
 <!-- tableau id=p038-t282 pages=38 -->
-Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mission Défense entre 2014 et 2016
+- **Titre** : Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mission Défense entre 2014 et 2016
 
 | (CP en M€) | + | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -875,9 +861,9 @@ Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mis
 | › | LFI | 708,1 | 867 | 878,3 |
 | Infrastructure (INFRA) |  |  |  |  |
 | › | exécution | 865,5 | 812,1 | 958,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense (1) La ligne AOA intègre les 950 M€ ayant servi à régler le contentieux BPC avec la Russie.
+- **Source** : Cour des comptes, d’après ministère de la défense (1) La ligne AOA intègre les 950 M€ ayant servi à régler le contentieux BPC avec la Russie.
+<!-- /tableau -->
 
 La cause principale des variations annuelles entre prévision et exécution en 2015 sur le programme 146 résulte des crédits budgétaires qui, mis en place à la fin de l’exercice 2015 pour pallier l’absence des ressources exceptionnelles, n’ont pas pu être totalement consommés et ont été partiellement gelés et reportés sur l’exercice 2016 (590 M€) : les 2,14 Md€ attendus sur le CAS Fréquences ont, en effet, été transformés en crédits budgétaires en LFR 2015 et partiellement reportés sur 2016.
 
@@ -1198,10 +1184,8 @@ La Cour maintient le suivi de sa recommandation.
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### Annexe n° 1 : Liste des abréviations
-
 <!-- tableau id=p056-t204 pages=56 -->
-Annexe n° 1 :  Liste des abréviations
+- **Titre** : Annexe n° 1 :  Liste des abréviations
 
 | ADP | : | Attribution de produits |
 | --- | --- | --- |

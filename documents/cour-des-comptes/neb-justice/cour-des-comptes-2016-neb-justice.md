@@ -197,10 +197,8 @@ Les crédits de paiement de la mission Justice sont en augmentation constante de
 
 L’augmentation des crédits de paiement est principalement due au financement des mesures du « plan de lutte anti-terroriste » (PLAT 2), voté le 2 novembre 2015 par amendement au projet de loi de finances.
 
-###### Tableau n° 1 : Tendanciel de la mission Justice hors « CAS Pension »
-
 <!-- tableau id=p015-t466 pages=15 -->
-Tableau n° 1 : Tendanciel de la mission Justice hors « CAS Pension »
+- **Titre** : Tableau n° 1 : Tendanciel de la mission Justice hors « CAS Pension »
 
 | en M€ | LFI 2015 | Mesures de périmètre et de transfert | Tendanciel et mesures nouvelles | LFI 2016 |
 | --- | --- | --- | --- | --- |
@@ -208,9 +206,9 @@ Tableau n° 1 : Tendanciel de la mission Justice hors « CAS Pension »
 | CAS pensions | 1 564 | 3 | 53 | 1 621 |
 | HT2 | 3 046 | 26 | 46 | 3 119 |
 | Total mission hors CAS | 6 330 | 31 | 212 | 6 573 |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les données du ministère de la justice
+- **Source** : Cour des comptes selon les données du ministère de la justice
+<!-- /tableau -->
 
 ###### 1.1.1.1 Mesures de périmètre et de transfert
 
@@ -246,10 +244,8 @@ A ces mesures s’ajoutent surtout le financement des deux plans de lutte contre
 
 Le tableau n° 2 récapitule les ouvertures de crédits votées lors de la discussion parlementaire du projet de loi de finances, par amendement du 25 novembre 2015.
 
-###### Tableau n° 2 : Ouvertures de crédits au PLF 2016 par amendement n° II-240 du 25 novembre au titre du deuxième plan de lutte antiterroriste
-
 <!-- tableau id=p017-t393 pages=17 -->
-Tableau n° 2 : Ouvertures de crédits au PLF 2016 par amendement n° II-240 du 25 novembre au titre du deuxième plan de lutte antiterroriste
+- **Titre** : Tableau n° 2 : Ouvertures de crédits au PLF 2016 par amendement n° II-240 du 25 novembre au titre du deuxième plan de lutte antiterroriste
 
 | Programmes | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -263,19 +259,17 @@ Tableau n° 2 : Ouvertures de crédits au PLF 2016 par amendement n° II-240 du 
 | P310 - Conduite et pilotage | 40 513 780 | 36 753 780 |
 | dont titre 2 | 4 643 780 | 4 643 780 |
 | SOLDE | \+ 348 104 390 | \+ 266 944 390 |
-<!-- /tableau -->
 
-Source : site internet du Sénat
+- **Source** : site internet du Sénat
+<!-- /tableau -->
 
 De fait, ces financements n’étaient pas prévus dans le projet de loi de finances pour 2016 et ni leur détail ni leur justification ne figurent dans le projet annuel de performance de chaque programme. Ces financements ont néanmoins fait l’objet, au premier bimestre 2016, d’une répartition plus ou moins fine au sein de chaque programme, à l’occasion de la programmation budgétaire annuelle de leurs crédits hors titre 2, effectuée en application du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP)12. Cette programmation, qui doit être réalisée activité par activité13, n’est malheureusement présentée que par action (ou brique budgétaire), soit à un degré de détail bien moindre et uniquement en hors titre 2. La répartition de ces mesures, effectuée par les responsables de programme, est récapitulée ci-dessous :
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Programmation par action ou brique des crédits HT2 ouverts au titre du Plan de lutte anti-terroriste n° 2
-
 <!-- tableau id=p018-t298 pages=18 -->
-Tableau n° 3 :  Programmation par action ou brique des crédits HT2 ouverts au titre du Plan de lutte anti-terroriste n° 2
+- **Titre** : Tableau n° 3 :  Programmation par action ou brique des crédits HT2 ouverts au titre du Plan de lutte anti-terroriste n° 2
 
 | Programme | Objet (action ou brique budgétaire) | M€ › AE | M€ › CP |
 | --- | --- | --- | --- |
@@ -302,9 +296,9 @@ Tableau n° 3 :  Programmation par action ou brique des crédits HT2 ouverts au 
 |  | Autre (ND) | 8,49 | 3,49 |
 |  | TOTAL | 35,87 | 32,11 |
 | TOTAL tous programmes hors titre 2 |  | 255,91 | 174,75 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des avis rendus par le CBCM sur la soutenabilité de la programmation budgétaire hors titre 2 des programmes de la mission Justice pour 2016.
+- **Source** : Cour des comptes, à partir des avis rendus par le CBCM sur la soutenabilité de la programmation budgétaire hors titre 2 des programmes de la mission Justice pour 2016.
+<!-- /tableau -->
 
 [^12]: 12 cf. articles 66 et 93 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. 13 Conformément à l’arrêté du 17 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de la justice pris en application de l'article 105 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
@@ -315,10 +309,8 @@ Au total, l’ensemble des crédits mis à la disposition du ministère de la ju
 
 Les tableaux ci-dessous comprennent également le montant et le taux de consommation de ces crédits au 31 décembre 201614. Il apparait que l’exécution moyenne des crédits PLAT est de 30 % inférieure aux montants ouverts, en raison notamment des difficultés de l’administration pénitentiaire à mettre en œuvre dans l’année les mesures financées (investissement immobilier pour les créations de places nouvelles en prison et mobilisation des associations).
 
-###### Tableau n° 4 : Montant total des AE contre le terrorisme, ouvertes et consommées
-
 <!-- tableau id=p019-t388 pages=19 -->
-Tableau n° 4 : Montant total des AE contre le terrorisme, ouvertes et consommées
+- **Titre** : Tableau n° 4 : Montant total des AE contre le terrorisme, ouvertes et consommées
 
 | En M€ › Programme | Plan | AE › LFI 2016 | AE › Reports › 2015 | AE › Total › 2016 | M€ | Consommation au 31/12/2016 › M€ | Consommation au 31/12/2016 › Taux (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -337,19 +329,17 @@ Tableau n° 4 : Montant total des AE contre le terrorisme, ouvertes et consommé
 | 310 | PLAT 2 | 35,87 |  | 35,87 |  | 30,31 |  |
 | Total 310 |  | 38,87 | 3,23 | 42,10 |  | 35,86 | 85 % |
 | Total mission |  | 296,73 | 10,87 | 307,60 |  | 214,44 | 70 % |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les données du ministère de la justice
+- **Source** : Cour des comptes selon les données du ministère de la justice
+<!-- /tableau -->
 
 [^14]: 14 Les informations sur la consommation des crédits PLAT 1 et 2 n’ont été transmises que très tardivement, sans qu’il soit possible à la Cour d’en instruire les sous-jacents.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Montant total des CP contre le terrorisme, ouverts et consommés
-
 <!-- tableau id=p020-t211 pages=20 -->
-Tableau n° 5 : Montant total des CP contre le terrorisme, ouverts et consommés
+- **Titre** : Tableau n° 5 : Montant total des CP contre le terrorisme, ouverts et consommés
 
 | En M€ | En M€ › Programme |  | Plan | CP | CP › LFI 2016 | CP › M€ | CP › M€ | Consommation au 31/12/2016 › M€ | Consommation au 31/12/2016 › Taux (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -368,9 +358,9 @@ Tableau n° 5 : Montant total des CP contre le terrorisme, ouverts et consommés
 |  |  | PLAT 2 |  |  | 32,11 |  | 32,11 | 12,77 |  |
 |  | Total 310 |  |  |  | 35,46 | 5,15 | 40,61 | 16,27 | 40 % |
 |  | Total mission |  |  |  | 224,92 | 16,62 | 241,54 | 171,38 | 71 % |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les données du ministère de la justice
+- **Source** : Cour des comptes selon les données du ministère de la justice
+<!-- /tableau -->
 
 ###### 1.1.1.3 Les économies attendues au titre de 2016
 
@@ -435,10 +425,8 @@ Toutefois, il est nécessaire de noter l’effort entrepris en 2016 par le contr
 
 Le tableau ci-dessous récapitule les différents mouvements de crédits par programme, depuis l’ouverture des crédits jusqu’à leur consommation finale.
 
-###### Tableau n° 6 : Des crédits initiaux aux crédits consommés
-
 <!-- tableau id=p023-t275 pages=23 -->
-Tableau n° 6 : Des crédits initiaux aux crédits consommés
+- **Titre** : Tableau n° 6 : Des crédits initiaux aux crédits consommés
 
 | En M€ | Prog 166 › AE | Prog 166 › CP | Prog 107 › AE | Prog 107 › CP | Prog 182 › AE | Prog 182 › CP | Prog 101 › AE | Prog 101 › CP | Prog 310 › AE | Prog 310 › CP | Prog 335 › AE | Prog 335 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -459,9 +447,9 @@ Tableau n° 6 : Des crédits initiaux aux crédits consommés
 | Crédits disponibles | 3 489 | 3 228 | 3 881 | 3 343 | 822 | 804 | 341 | 339 | 452 | 335 | 4 | 5 | 8 988 | 8 054 |
 | Crédits consommés | 3 227 | 3 225 | 3 042 | 3 341 | 803 | 798 | 339 | 339 | 345 | 335 | 4 | 4 | 7 760 | 8 042 |
 | Ecarts Disponible / exécuté 2016 | 261 | 3 | 840 | 2 | 19 | 6 | 2 | 0 | 106 | 0 | 1 | 1 | 1 228 | 12 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les différents textes législatifs et réglementaires de mouvements de crédits, les extractions Chorus et les données du ministère.
+- **Source** : Cour des comptes d’après les différents textes législatifs et réglementaires de mouvements de crédits, les extractions Chorus et les données du ministère.
+<!-- /tableau -->
 
 ##### 1.2.1 La réserve de précaution
 
@@ -553,10 +541,8 @@ Au total, le cumul de ces modifications (positives et négatives) traduit un éc
 <!-- p. 29 -->
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 29 -->
 
-###### Tableau n° 7 : Ouvertures et annulations de crédits (comparaison 2016/2015 en M€)
-
 <!-- tableau id=p029-t261 pages=29 -->
-Tableau n° 7 :  Ouvertures et annulations de crédits (comparaison 2016/2015 en M€)
+- **Titre** : Tableau n° 7 :  Ouvertures et annulations de crédits (comparaison 2016/2015 en M€)
 
 | En M€ | En M€ | crédits initiaux LFI | ouvertures › décrets | ouvertures › LFR | ouvertures › total | ouvertures › % LFI | annulations › décrets | annulations › LFR | annulations › total | annulations › % LFI | mvmts cumulés › cumul | mvmts cumulés › % LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -566,9 +552,9 @@ Tableau n° 7 :  Ouvertures et annulations de crédits (comparaison 2016/2015 en
 | CP | 2015 2016 | 7 894,2 | 115,54 | 0,0 | 115,5 | 1,5% | 143,3 | 7,0 | 150,3 | -1,9% | 265,9 | -3,4% |
 | + |  | 8 193,2 | 45,9 | 0,0 | 45,9 | 0,6% | 133,0 | 0,0 | 133,0 | -1,6% | 178,9 | -2,2% |
 |  | différence | 299,0 | -69,6 | 0,0 | -69,6 |  | -10,3 | -7,0 | -17,3 |  | -87,0 |  |
-<!-- /tableau -->
 
-Source : Rapports 2015 et 2016 de la Cour des comptes sur « Les crédits du budget de l’Etat ouverts par décret d’avance ».
+- **Source** : Rapports 2015 et 2016 de la Cour des comptes sur « Les crédits du budget de l’Etat ouverts par décret d’avance ».
+<!-- /tableau -->
 
 ### 1.3 L’évolution de la dépense
 
@@ -576,19 +562,17 @@ Source : Rapports 2015 et 2016 de la Cour des comptes sur « Les crédits du bud
 
 Qu’elle soit à périmètre constant ou courant, l’exécution des crédits de 2016 par rapport à 2015 est supérieure de 193 M€ en CP (+ 2,5 %) et inférieure de plus d’un demi-milliard d’euros en AE (- 6,2 %). Cet écart est à mettre en regard de l’évolution des crédits disponibles, lesquels ont varié de + 1,7 % en CP et – 8 % en AE. Les taux d’exécution des crédits de la mission Justice sont donc en progression.
 
-###### Tableau n° 8 : Exécution comparée des crédits 2015 et 2016 (en M€)
-
 <!-- tableau id=p029-t543 pages=29 -->
-Tableau n° 8 : Exécution comparée des crédits 2015 et 2016 (en M€)
+- **Titre** : Tableau n° 8 : Exécution comparée des crédits 2015 et 2016 (en M€)
 
 | Mission Justice (en M€) | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP | Différence › AE | Différence › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Périmètre courant (FdC et AdP inclus) | 8 270 | 7 850 | 7 759 | 8 042 | 511 | - 193 |
 | Périmètre constant (hors FdC et AdP) | 8 260 | 7 840 | 7 748 | 8 032 | 512 | - 192 |
 | Différence | 10 | 10 | 11 | 11 |  |  |
-<!-- /tableau -->
 
-Source : Loi de règlement pour 2015 et restitution Chorus au 03/02/2017
+- **Source** : Loi de règlement pour 2015 et restitution Chorus au 03/02/2017
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -597,10 +581,8 @@ Source : Loi de règlement pour 2015 et restitution Chorus au 03/02/2017
 
 La norme de dépense de la mission Justice est fixée à 6,27 milliards d’euros pour 2016 par la loi de programmation des finances publiques 2014-201934. L’exécution des crédits pour 2016 indique un dépassement de cette norme de 140 M€, ce qui révèle les limites de sa portée, considérée comme plus indicative que normative et sur laquelle priment les lois de finances annuelles.
 
-###### Tableau n° 9 : Exécution des crédits 2016 par rapport à la LPFP 2014 - 2019
-
 <!-- tableau id=p030-t305 pages=30 -->
-Tableau n° 9 : Exécution des crédits 2016 par rapport à la LPFP 2014 - 2019
+- **Titre** : Tableau n° 9 : Exécution des crédits 2016 par rapport à la LPFP 2014 - 2019
 
 | En CP (Md€) | 2016 |
 | --- | --- |
@@ -612,9 +594,9 @@ Tableau n° 9 : Exécution des crédits 2016 par rapport à la LPFP 2014 - 2019
 | Contribution de la mission au CAS pensions (e) | 1,59 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 6,44 |
 | Ecart Exécution-LPFP (III=I-II) | -0,14 |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les données de la LPFP 2014-2017 et du ministère de la justice.
+- **Source** : Cour des comptes selon les données de la LPFP 2014-2017 et du ministère de la justice.
+<!-- /tableau -->
 
 Ministère prioritaire, le ministère de la justice a disposé de crédits en LFI 2016 de près de 300 M€ supérieurs aux crédits de la LFI 2015. Le solde d’exécution 2016 de la mission Justice, au-delà de la norme de dépense de la loi de programmation, n’a donc pas contribué globalement à l’atteinte de l’objectif gouvernemental d’économies sur le triennal 2015-201735.
 
@@ -645,17 +627,15 @@ L’examen des reports de crédits de paiement en fin d’exercice et des charge
 
 ###### 1.4.1.1 Les reports de crédits de paiement sur l’exercice 2016
 
-###### Tableau n° 10 : Evolution des reports de CP entre 2015 et 2016
-
 <!-- tableau id=p031-t490 pages=31 -->
-Tableau n° 10 : Evolution des reports de CP entre 2015 et 2016
+- **Titre** : Tableau n° 10 : Evolution des reports de CP entre 2015 et 2016
 
 | Reports « entrants » de CP de l’année n-1 sur l’année n |  | 2015 (M€) |  | 2016 (M€) |  | Évolution (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 50,8 |  | 58 |  | \+ 7,2 M€ |  |
-<!-- /tableau -->
 
-Source : Arrêtés de report 2015 et 2016
+- **Source** : Arrêtés de report 2015 et 2016
+<!-- /tableau -->
 
 L’augmentation des reports de CP est important (+14 %) ; elle a permis de couvrir certaines charges à payer de 2015 (notamment sur les frais de justice). Cependant, seuls les reports de crédits portant sur les fonds de concours sont garantis, or ils ne constituent que 7 % (3,9 M€) du montant global. La progression des reports doit donc être maitrisée car un refus, ou un gel des crédits reportés, pourrait mettre en cause la soutenabilité de certains programmes.
 
@@ -664,19 +644,17 @@ Si le montant global des reports en CP est inférieur à 2 % des crédits ouvert
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Montant des reports de CP HT2 sur 2016 par programme
-
 <!-- tableau id=p032-t250 pages=32 -->
-Tableau n° 11 : Montant des reports de CP HT2 sur 2016 par programme
+- **Titre** : Tableau n° 11 : Montant des reports de CP HT2 sur 2016 par programme
 
 | (en M€) | P166 | P107 | P182 | P101 | P310 | P335 |
 | --- | --- | --- | --- | --- | --- | --- |
 | crédits LFI HT2 | 981 | 1 241 | 326 | 367 | 202 | 2 |
 | reports HT2 | 12 | 29 | 3 | - | 13 | 1 |
 | % reports/LFI HT2 | 1,19% | 2,33% | 1,03% | 0,00% | 6,52% | 50,79% |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les arrêtés de report 2016.
+- **Source** : Cour des comptes selon les arrêtés de report 2016.
+<!-- /tableau -->
 
 ###### 1.4.1.2 Charges à payer à fin 2016
 
@@ -740,10 +718,8 @@ Source : Arrêtés de report 2015 et 2016
 
 Comme pour ses crédits, la hausse du plafond des autorisations d’emplois (PAE) de la mission Justice confirme son caractère prioritaire. Dans le PLF, le montant du PAE dépassait pour la première fois le seuil des 80 000 emplois, avec 80 280 ETPT autorisés. L’amendement du plan de lutte anti-terroriste (PLAT2) a accordé 708 ETPT supplémentaires, pour atteindre en LFI 80 988 ETPT43.
 
-###### Tableau n° 13 : Répartition du PAE 2016 (PLF + PLAT2) par programme
-
 <!-- tableau id=p036-t391 pages=36 -->
-Tableau n° 13 : Répartition du PAE 2016 (PLF + PLAT2) par programme
+- **Titre** : Tableau n° 13 : Répartition du PAE 2016 (PLF + PLAT2) par programme
 
 | Mission Justice | PAE 2015 | 2016 › PLF | 2016 › PLAT2 | 2016 › total PAE | 2016 › % prog. |
 | --- | --- | --- | --- | --- | --- |
@@ -753,9 +729,9 @@ Tableau n° 13 : Répartition du PAE 2016 (PLF + PLAT2) par programme
 | P310 | 1 953 | 1 929 | 60 | 1 989 | 2,46% |
 | P335 | 22 | 22 | - | 22 | 0,03% |
 | Total | 78 941 | 80 280 | 708 | 80 988 | 100% |
-<!-- /tableau -->
 
-Source : document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) n° DCB/2016/57 du 1er avril 2016.
+- **Source** : document prévisionnel de gestion des emplois et des crédits de personnel (DPGECP) n° DCB/2016/57 du 1er avril 2016.
+<!-- /tableau -->
 
 La variation des emplois entre les LFI 2015 et 2016 est de + 2 047 ETPT. Cette comparaison doit néanmoins considérer les emplois ouverts en gestion 2015, à l’occasion du PLAT1 (+ 683 ETPT), qui avait déjà fait de l’exercice dernier une année record avec une hausse de près d’un millier d’emplois par rapport à 2014. L’écart entre la LFI 2016 et le PAE fin 2015 s’élève donc à 1 364 ETPT, ce qui reste une hausse très significative.
 
@@ -777,10 +753,8 @@ Le schéma d’emplois 2016 pour l’ensemble de la mission permet une très for
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Ecart entre schéma d’emplois et exécution, par catégorie (en ETP)
-
 <!-- tableau id=p038-t211 pages=38 -->
-Tableau n° 14 :  Ecart entre schéma d’emplois et exécution, par catégorie (en ETP)
+- **Titre** : Tableau n° 14 :  Ecart entre schéma d’emplois et exécution, par catégorie (en ETP)
 
 | Programmes | P107 | P166 | P182 | P310 | P335 | MISSION |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -791,9 +765,9 @@ Tableau n° 14 :  Ecart entre schéma d’emplois et exécution, par catégorie 
 | Surveillants | -375 |  |  | 0 |  | -375 |
 | Cat C | 319 | -87 | 16 | -9 |  | 239 |
 | TOTAL | 84 | 7 | 3 | -26 | 0 | 68 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 ###### 2.1.2.1 Pour l’administration pénitentiaire, l’atteinte du schéma d’emplois passe par des recrutements de substitution
 
@@ -844,10 +818,8 @@ Enfin, le programme 182 – Protection judiciaire de la jeunesse connait égalem
 
 Les crédits de titre 3 représentent plus d’un quart des crédits de la mission Justice, et plus des deux-tiers de ses crédits hors titre 254. Le montant des dépenses de fonctionnement exécutées en 2016 s’élève à 1 927 M€ en AE et 2 064 M€ en CP55. En hausse globale (38 M€ soit + 1,9 %) par rapport à 201556, l’exécution de ces dépenses reste inférieure de 57 M€ aux crédits ouverts en LFI, mais augmente sur certains postes particuliers comme les frais de justice.
 
-###### Tableau n° 15 : Comparaison des CP de Titre 3 (LFI et exécution)
-
 <!-- tableau id=p041-t500 pages=41 -->
-Tableau n° 15 : Comparaison des CP de Titre 3 (LFI et exécution)
+- **Titre** : Tableau n° 15 : Comparaison des CP de Titre 3 (LFI et exécution)
 
 | CP T3 en M€ | 2014 | 2015 | 2016 | PLF 2017 |
 | --- | --- | --- | --- | --- |
@@ -856,9 +828,9 @@ Tableau n° 15 : Comparaison des CP de Titre 3 (LFI et exécution)
 | écart exécution / LFI | - 5 | 18 | - 57 | - |
 | progression / LFI n-1 | -1,90% | 4,91% | 5,63% | -9,05% |
 | progression / exécution n-1 | nc | 6,13% | 1,88% | - |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les PAP 2013 à 2017 et extractions Chorus
+- **Source** : Cour des comptes selon les PAP 2013 à 2017 et extractions Chorus
+<!-- /tableau -->
 
 [^53]: 53 Le repyramidage des catégories C en greffiers a également un coût, évalué en année pleine à 0,8 M€. 54 Respectivement 25,9 % et 68 % des crédits totaux et des crédits HT2 ouverts en LFI 2016. 55 Dont 109 M€ de subventions pour charges de service public, soit 5 % du titre 3. 56 La forte hausse de ces crédits LFI 2016 par rapport aux crédits LFI 2015 doit être atténuée en partie par les crédits supplémentaires ouverts en gestion 2015, qui expliquent par ailleurs la surconsommation apparente de 18 M€ cette année-là, dans le tableau n° 14.
 
@@ -912,10 +884,8 @@ En effet, les deux principales dépenses de titre 6 de la mission Justice concer
 
 L’aide juridictionnelle, ou « aide juridique » dès lors qu’elle recouvre également les interventions non juridictionnelles des avocats et autres auxiliaires de justice, est en baisse légère mais continue ; ses versements passent de 328 M€ en 2014, à 313 M€ en 2015 et à 305 M€ en 201670. Toutefois, dans le même temps, les ressources extrabudgétaires dont bénéficient les avocats sont en constante augmentation. En effet, jusqu’en 2014, le Conseil national des barreaux (CNB) disposait, en complément des dotations budgétaires, de l’affectation du produit de la contribution pour l’aide juridique (CPAJ) qui lui a assuré près de 28 M€ en 2014. Ces sommes rétribuent les avocats par l’intermédiaire des caisses autonomes des règlements pécuniaires des avocats (CARPA). La LFI pour 2015 modifie le dispositif pour assurer 43 M€ de recettes extrabudgétaires71. Pour 2016 et 2017, le plafond de ces ressources est augmenté de 20 M€ par an72, pour atteindre 63 M€ en 2016 et 83 M€ en 2017. Le montant global du financement de l’aide juridique augmente donc significativement.
 
-###### Tableau n° 16 : Ressources globales au titre de l’aide juridictionnelle
-
 <!-- tableau id=p045-t490 pages=45 -->
-Tableau n° 16 :  Ressources globales au titre de l’aide juridictionnelle
+- **Titre** : Tableau n° 16 :  Ressources globales au titre de l’aide juridictionnelle
 
 | AJ | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -1009,10 +979,8 @@ La hausse inédite des AE de titre 5 correspond à la volonté d’engager de no
 
 Toutefois, la hausse des AE pour 2016 n’améliore pas pour autant le taux d’exécution du programme d’investissement, qui est resté, globalement, nettement inférieur aux crédits initialement ouverts.
 
-###### Tableau n° 18 : Exécution des crédits d’investissements par rapport à la LFI
-
 <!-- tableau id=p050-t315 pages=50 -->
-Tableau n° 18 : Exécution des crédits d’investissements par rapport à la LFI
+- **Titre** : Tableau n° 18 : Exécution des crédits d’investissements par rapport à la LFI
 
 | EN M€ | P166 › AE | P166 › CP | P107 › AE | P107 › CP | autres prog. › AE | autres prog. › CP | total › AE | total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1020,9 +988,9 @@ Tableau n° 18 : Exécution des crédits d’investissements par rapport à la L
 | Exécution | 148 | 119 | 161 | 251 | 52 | 40 | 361 | 410 |
 | Ecart en M€ | 28 | 1 | - 518 | - 71 | - 101 | - 34 | - 591 | - 103 |
 | Ecart en % | 23,25% | 1,19% | -76,33% | -21,96% | -65,75% | -45,54% | -62,08% | -20,04% |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les données du PLF 2017 et des extractions Chorus.
+- **Source** : Cour des comptes selon les données du PLF 2017 et des extractions Chorus.
+<!-- /tableau -->
 
 La sous-exécution atteint plus de 590 M€ d’AE et plus de 100 M€ de CP (soit 62 % et 20 % de la dotation initiale). Cette sous-exécution des CP est légèrement plus importante qu’en 2015 (qui était de - 95 M€, soit – 17 % des CP de T5), mais moins qu’en 2014, dont 153 M€ de crédits de paiement n’avaient pas été consommés (soit un quart des crédits ouverts). Cette sous-exécution est principalement due à la non-réalisation du programme d’investissement de l’administration pénitentiaire (moins d’un quart des engagements prévus ont été réalisés) et du secrétariat général (40 M€ d’AE d’engagés sur 140 M€ ouverts). L’ouverture de la totalité des AE pour un programme, et leur affectation sur une tranche fonctionnelle, peut expliquer en partie cette sous-consommation qui devrait en conséquence se réduite dans les années à venir. Le responsable du programme 166 – Justice judiciaire a, en revanche, sur-exécuté le montant de ses AE de l’année (notamment par l’engagement d’AE ouvertes et affectées les années antérieures) et respecté la programmation de ses paiements82.
 
@@ -1052,10 +1020,8 @@ Le ministère de la justice finance six grands projets informatiques, parfois in
 
 En 2016, l’avancée de ces projets, toujours en cours, ont nécessité les crédits suivants :
 
-###### Tableau n° 20 : Crédits consacrés aux six principaux projets informatiques
-
 <!-- tableau id=p052-t428 pages=52 -->
-Tableau n° 20 : Crédits consacrés aux six principaux projets informatiques
+- **Titre** : Tableau n° 20 : Crédits consacrés aux six principaux projets informatiques
 
 | (en M€) | AE | CP | Coût total prévisionnel* |
 | --- | --- | --- | --- |
@@ -1065,9 +1031,9 @@ Tableau n° 20 : Crédits consacrés aux six principaux projets informatiques
 | GENESIS | 2,39 | 2,09 | 47 |
 | PORTALIS | 3,64 | 1,48 | 52 |
 | ASTREA | 2,79 | 0,52 | 20 |
-<!-- /tableau -->
 
-Source : ministère de la justice. * montant total de chaque projet estimé à mi-2016 (source : PLF pour 2017).
+- **Source** : ministère de la justice. * montant total de chaque projet estimé à mi-2016 (source : PLF pour 2017).
+<!-- /tableau -->
 
 Le rapprochement entre les CP consommés annuellement et le montant total prévisionnel pour chaque projet fait apparaitre des durées de développement de 10 à 20 ans, généralement incompatibles avec la réussite d’un projet informatique dans les coûts et les délais prévus. La Cour souligne l’opportunité qu’il pourrait y avoir à concentrer les ressources disponibles au profit des projets les plus prioritaires.
 
@@ -1134,17 +1100,15 @@ Trois responsables de programme de la mission Justice exerce la tutelle de cinq 
 
 - le programme 310 - Conduite et pilotage de la politique de la justice dispose de l’agence publique pour l’immobilier de la justice (APIJ) et de l’établissement public du palais de justice de Paris (EPPJP), ainsi que du GIP « Mission de recherche Droit et Justice ».
 
-###### Tableau n° 21 : Montant des subventions pour charges de service public en 2016
-
 <!-- tableau id=p055-t471 pages=55 -->
-Tableau n° 21 : Montant des subventions pour charges de service public en 2016
+- **Titre** : Tableau n° 21 : Montant des subventions pour charges de service public en 2016
 
 | 2016 (en M€) | P107 (ENAP) | P166 (ENM) | P310 (APIJ) | P310 (EPPJP) | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | Montant SCSP exécuté | 26,5 | 31,1 | 10 | 2 | 69,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les données Chorus au 15 février 2017. Note de lecture : les flux financiers indiqués ne représentent que les subventions versées par les programmes de tutelle aux établissements, mais non les sommes que ceux-ci sont amenés à manipuler, notamment ceux relatifs aux investissements immobiliers conduits en compte de tiers par l’APIJ et l’EPPJP.
+- **Source** : Cour des comptes selon les données Chorus au 15 février 2017. Note de lecture : les flux financiers indiqués ne représentent que les subventions versées par les programmes de tutelle aux établissements, mais non les sommes que ceux-ci sont amenés à manipuler, notamment ceux relatifs aux investissements immobiliers conduits en compte de tiers par l’APIJ et l’EPPJP.
+<!-- /tableau -->
 
 Comme le budget de la mission Justice, les emplois des opérateurs (+45 ETPT) et leurs crédits (+ 9 M€) sont en nette hausse pour 2016 dans le cadre de la lutte antiterroriste, à la fois pour les écoles qui doivent recruter et former des cohortes de magistrats et de gardiens de prison en nombre plus élevé, ainsi que pour l’APIJ dont le nombre d’opérations immobilières à traiter augmente. Les crédits ouverts pour chaque opérateur ont fait l’objet d’une mise en réserve initiale, mais ceux des écoles (environ 1 M€ chacune) ont été entièrement « dégelés » et versés en cours de gestion.
 
@@ -1153,34 +1117,30 @@ Comme le budget de la mission Justice, les emplois des opérateurs (+45 ETPT) et
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 22 : Evolution des crédits ouverts et exécutés (SCSP en M€)
-
 <!-- tableau id=p056-t211 pages=56 -->
-Tableau n° 22 : Evolution des crédits ouverts et exécutés (SCSP en M€)
+- **Titre** : Tableau n° 22 : Evolution des crédits ouverts et exécutés (SCSP en M€)
 
 | En M€ | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
 | crédits budgétaires LFI | 59 | 62,9 | 72 |
 | crédits budgétaires exécutés | 57,8 | 60,8 | 69,6 |
-<!-- /tableau -->
 
-Source : Rapports annuels de performance et restitutions Chorus
+- **Source** : Rapports annuels de performance et restitutions Chorus
+<!-- /tableau -->
 
 Le périmètre d’activité des opérateurs augmente au titre de la lutte antiterroriste mais pas seulement. L’ENM a reçu + 10 ETPT et + 1,1 M€ pour préparer une nouvelle action de formation à échéance 2018 : celle de tous les conseillers prud'homaux (environ 10 000) ainsi que celle des juges consulaires, dont la formation n’était suivie jusqu’à présent que sur la base du volontariat.
 
-###### Tableau n° 23 : Plafond d’emplois des opérateurs et exécution
-
 <!-- tableau id=p056-t396 pages=56 -->
-Tableau n° 23 : Plafond d’emplois des opérateurs et exécution
+- **Titre** : Tableau n° 23 : Plafond d’emplois des opérateurs et exécution
 
 | en ETPT | 2014 | 2015 | 2016 | Evolution 2016/2015 |
 | --- | --- | --- | --- | --- |
 | plafond d'emplois opérateurs (LFI) | 513 | 509 | 556 | 45 |
 | Exécution du plafond d'emplois | 500 | 502 | 528 | 26 |
 | Ecart | - 13 | - 7 | - 28 |  |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Par ailleurs, au 1er janvier 2016, les nouvelles règles de comptabilité budgétaire et comptable s’appliquaient aux opérateurs concernés pour la première fois91. La nécessaire adaptation des systèmes d’information comptable devait être anticipée depuis 2012, date de publication du décret GBCP, mais seule l’ENM disposait en début d’année d’un système opérationnel92.
 
@@ -1205,17 +1165,15 @@ Enfin, comme indiqué dans les précédentes notes d’analyse budgétaire, la C
 
 Les avocats et les avocats au Conseil d'Etat et à la Cour de cassation dont le chiffre d’affaires annuel est inférieur à 42 600 € bénéficient d'une franchise en base qui les dispense du paiement de la taxe sur la valeur ajoutée95. Cette dépense de l’ordre de 29 M€ s’est stabilisée ces quatre dernières années.
 
-###### Tableau n° 24 : Evolution du coût de la franchise fiscale (en M€) :
-
 <!-- tableau id=p057-t495 pages=57 -->
-Tableau n° 24 : Evolution du coût de la franchise fiscale (en M€) :
+- **Titre** : Tableau n° 24 : Evolution du coût de la franchise fiscale (en M€) :
 
 | 2012 | 2013 | 2014 | 2015 | 2016 (*) |
 | --- | --- | --- | --- | --- |
 | 17 | 28 | 29 | 29 | 29 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du ministère de la justice.
+- **Source** : Cour des comptes d’après les données du ministère de la justice.
+<!-- /tableau -->
 
 (*) estimation.
 
@@ -1258,18 +1216,16 @@ Source : Cour des comptes
 
 En LFI pour 2016, le solde prévisionnel était de – 3 M€, mais, du fait de recettes supérieures de plus de 5 M€ aux prévisions, le solde réellement exécuté s’est avéré positif (+ 2,3 M€). Le solde cumulé de 30,6 M€ confère une marge de manœuvre importante au gestionnaire, qui permettrait d’améliorer au besoin le taux de remboursement par la RIEP du personnel affecté par l’administration pénitentiaire ou de financer les ouvertures d’éventuels nouveaux ateliers.
 
-###### Tableau n° 25 : Prévision et exécution 2016 du compte de commerce 909
-
 <!-- tableau id=p060-t518 pages=60 -->
-Tableau n° 25 : Prévision et exécution 2016 du compte de commerce 909
+- **Titre** : Tableau n° 25 : Prévision et exécution 2016 du compte de commerce 909
 
 | (en M€) | recettes | dépenses | solde |
 | --- | --- | --- | --- |
 | prévision LFI 2016 | 21,9 | 24,9 | -3 |
 | Exécution 2016 | 27,3 | 25 | 2,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes et ministère de la justice
+- **Source** : Cour des comptes et ministère de la justice
+<!-- /tableau -->
 
 En effet, à compter de 2016, deux modifications majeures sont intervenues par modification97 de la loi de création de ce compte de commerce98 :
 
@@ -1313,18 +1269,16 @@ La deuxième section retrace les opérations liées au travail des personnes dé
 
 L’autorisation de découvert du compte de commerce n° 912 s’élève à 23 M€, niveau qui parait excessif pour couvrir des décalages de trésorerie mensuels d’un montant moyen de 14,5 M€ en 2016. Certains pics hebdomadaires pourraient néanmoins justifier ce montant.
 
-###### Tableau n° 26 : Prévision et exécution 2016 du compte de commerce 912
-
 <!-- tableau id=p062-t374 pages=62 -->
-Tableau n° 26 : Prévision et exécution 2016 du compte de commerce 912
+- **Titre** : Tableau n° 26 : Prévision et exécution 2016 du compte de commerce 912
 
 | (en M€) | recettes | dépenses | solde |
 | --- | --- | --- | --- |
 | Prévision LFI 2016 | 165,5 | 165,5 | 0 |
 | Exécution 2016 | 161,8 | 160,2 | 1,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 L’exécution en 2016 est légèrement inférieure aux prévisions, en raison d’une baisse, en recettes comme en dépenses, de la section « cantine ». Il est important de noter qu’elle permet de recouvrer un équilibre budgétaire annuel, alors que le compte s’était soldé par un déficit de 6,2 M€ en 2015103. Toutefois, le déficit accumulé ces dernières années (solde cumulé de – 16,4 M€) demeure important et seule une gestion particulièrement efficace et dynamique sur les années à venir permettra de revenir à l’équilibre.
 
@@ -1361,10 +1315,8 @@ Dans la partie « mission » des projets et des rapports annuels de performance,
 <!-- p. 65 -->
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE N 909 ET 912 65 -->
 
-###### Tableau n° 27 : Objectifs et indicateurs réputés les plus représentatifs de la mission
-
 <!-- tableau id=p065-t211 pages=65 -->
-Tableau n° 27 : Objectifs et indicateurs réputés les plus représentatifs de la mission
+- **Titre** : Tableau n° 27 : Objectifs et indicateurs réputés les plus représentatifs de la mission
 
 |  | 166 – Justice judiciaire | 107 – Administration pénitentiaire | 182 – PJJ |
 | --- | --- | --- | --- |
@@ -1372,9 +1324,9 @@ Tableau n° 27 : Objectifs et indicateurs réputés les plus représentatifs de 
 | › Indicateur associé | Délai moyen de traitement des procédures civiles | % de personnes placées sous écrou bénéficiant d’un aménagement de peine | Absence de récidive dans l’année qui a suivi la clôture d’une mesure pénale |
 | ›› Objectif 2 |  | Améliorer les conditions de détention |  |
 | ›› Indicateur 2 |  | Taux d'occupation des places en maison d'arrêt |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le projet annuel de performance pour 2016
+- **Source** : Cour des comptes d’après le projet annuel de performance pour 2016
+<!-- /tableau -->
 
 Il est regretté que n’y figure pas un objectif d’efficacité de la justice pénale, avec ses indicateurs de performance mesurant notamment le taux de réponse pénale et le taux de récidive. Ainsi, depuis plusieurs années, l’objectif pourtant primordial « Rendre plus efficaces la réponse pénale, l’exécution et l’aménagement des peines » ne dispose pas des données relatives aux « taux de mise à exécution » et « délai moyen de mise à exécution » des peines, par catégorie. L’absence de données est justifiée par la mise en place prochaine, mais chaque année repoussée, du nouvel outil « Système d’information décisionnel » (SID).
 
@@ -1627,10 +1579,8 @@ M€ en AE et CP) ;
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-##### Annexe n° 2 : Répartition des dépenses d’intervention 2016 entre dépenses de guichet et dépenses discrétionnaires
-
 <!-- tableau id=p074-t233 pages=74 -->
-Annexe n° 2 : Répartition des dépenses d’intervention 2016 entre dépenses de guichet et dépenses discrétionnaires
+- **Titre** : Annexe n° 2 : Répartition des dépenses d’intervention 2016 entre dépenses de guichet et dépenses discrétionnaires
 
 | PROGRAMME | Liste | Montant 2016 (M€) prévisionnel | Montant 2016 (M€) réalisé |
 | --- | --- | --- | --- |
@@ -1676,6 +1626,6 @@ Annexe n° 2 : Répartition des dépenses d’intervention 2016 entre dépenses 
 | › Dépenses de guichet | S/Total | 397,86 | 390,89 |
 | › Dépenses discrétionnaires | S/Total | 56,73 | 53,49 |
 | Total des dépenses d’intervention |  | 454,59 | 444,38 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->

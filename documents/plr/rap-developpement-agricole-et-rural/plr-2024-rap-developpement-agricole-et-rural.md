@@ -248,7 +248,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 175 828 661 | 259 842 924 |  |
 | Total Exécution | 156 229 149 | 143 633 774 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -353,7 +353,7 @@ L’orientation stratégique essentielle du PNDAR 2022-2027 est de « contribuer
 #### 1.1 – Nombre de documents de diffusion de connaissances inscrits dans la base de données RD-Agri par le réseau des chambres d’agriculture, le réseau des ONVAR et les GIEE
 
 <!-- tableau id=p020-t434 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -378,7 +378,7 @@ L’indicateur « nombre de documents de diffusion de connaissances inscrits dan
 #### 1.2 – Nombre d'agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE- 30 000)
 
 <!-- tableau id=p021-t176 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -402,10 +402,8 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t244 pages=22 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -420,10 +418,8 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 | Total des AE consommées 0 66 382 527 |  |  |  | 66 382 527 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p022-t451 pages=22 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -443,10 +439,8 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p023-t175 pages=23 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -458,10 +452,8 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 | Total des AE consommées -21 318 63 663 664 |  |  |  |  | 63 642 346 |
 <!-- /tableau -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p023-t340 pages=23 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -473,10 +465,8 @@ Le nombre d’agriculteurs impliqués dans des groupes en transition agro-écolo
 | Total des CP consommés 18 682 62 126 484 |  |  |  |  | 62 145 166 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p023-t591 pages=23 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -490,7 +480,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+9 471 959 |  |  | \+34 827 435 |  |
 | Total* | 63 642 346 | 77 401 959 | 66 382 527 | 62 145 166 | 102 757 435 | 65 117 589 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -498,10 +488,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p024-t245 pages=24 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -509,10 +497,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 | Total |  | 9 471 959 |  | 34 827 435 |  |  |  |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p024-t374 pages=24 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,10 +512,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -543,13 +527,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 66 382 527 | 66 382 527 | 0 | 65 117 589 | 65 117 589 |
 | Crédits ouverts - crédits consommés |  |  | \+11 019 432 | \+11 019 432 |  | \+37 639 846 | \+37 639 846 |
 
-* hors FdC et AdP pour les montants de la LFI Les crédits ouverts en loi de finances initiales 2024 à hauteur de 67 930 000 € AE = CP ont été majorés par des reports de crédits 2023 sur 2024 pour 9 47 959 € en AE et 34 827 435 € en CP. Les crédits ouverts sur le programme se sont donc élevés à 77 401 959 € en AE et 102 757 435 € en CP. Par rapport aux ressources disponibles, on constate une sous-exécution de 11 019 432 € en AE et 37 639 846 € en CP. L’exécution s’établit à 66 382 527 € en AE et 65 117 589 € en CP.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Les crédits ouverts en loi de finances initiales 2024 à hauteur de 67 930 000 € AE = CP ont été majorés par des reports de crédits 2023 sur 2024 pour 9 47 959 € en AE et 34 827 435 € en CP. Les crédits ouverts sur le programme se sont donc élevés à 77 401 959 € en AE et 102 757 435 € en CP. Par rapport aux ressources disponibles, on constate une sous-exécution de 11 019 432 € en AE et 37 639 846 € en CP. L’exécution s’établit à 66 382 527 € en AE et 65 117 589 € en CP.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p025-t567 pages=25 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -563,10 +545,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p026-t200 pages=26 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -576,10 +556,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 11 019 432 | dont CP consommés en 2024 sur engagements 2024 (P4) | 51 947 456 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p026-t434 pages=26 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,10 +586,8 @@ Le montant du reste à payer du programme 775 au 31 décembre 2024 est de 24 592
 
 ### Justification par action
 
-#### ACTION 01 – Développement et transfert
-
 <!-- tableau id=p028-t208 pages=28 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Développement et transfert
+- **Titre** : ACTION 01 – Développement et transfert
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -638,10 +614,8 @@ Un retrait d’engagement juridique sur année antérieure a été opéré sur c
 <!-- p. 29 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p029-t157 pages=29 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -653,10 +627,8 @@ Un retrait d’engagement juridique sur année antérieure a été opéré sur c
 
 Il existe une erreur d’imputation sur les transferts aux autres collectivités. En effet, l’ensemble des dépenses d’intervention relève des transferts aux entreprises (Agence des services et de paiement et FranceAgriMer notamment).
 
-#### ACTION 02 – Fonction support
-
 <!-- tableau id=p029-t409 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Fonction support
+- **Titre** : ACTION 02 – Fonction support
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -673,10 +645,8 @@ Les crédits de cette sous-action financent habituellement les actions support d
 <!-- p. 30 -->
 <!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p030-t157 pages=30 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -692,10 +662,8 @@ Les crédits de cette sous-action financent habituellement les actions support d
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p031-t199 pages=31 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -710,9 +678,9 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 | Total | 49 107 741 | 47 738 806 | 49 931 708 | 49 931 708 | 51 928 230 | 51 366 337 |
 | Total des subventions pour charges de service public |  | 18 682 |  |  |  |  |
 | Total des transferts | 49 107 741 | 47 720 124 | 49 931 708 | 49 931 708 | 51 928 230 | 51 366 337 |
-<!-- /tableau -->
 
-Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. Les crédits du programme 775 ont été payés auprès des opérateurs dans le cadre suivant :
+- **Note** : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. Les crédits du programme 775 ont été payés auprès des opérateurs dans le cadre suivant :
+<!-- /tableau -->
 
 - Agence de Services et de Paiement pour la mise en œuvre :
 
@@ -782,7 +750,7 @@ L’effet levier constitué par le financement du programme 776 vise également 
 #### 1.1 – Capacité des instituts techniques agricoles à développer des partenariats multi-acteurs au niveau européen
 
 <!-- tableau id=p036-t392 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,7 +790,7 @@ Ces derniers constituent des cibles ambitieuses au regard de la moyenne des taux
 #### 1.2 – Capacité des ITA à diffuser leurs résultats auprès de différents publics (professionnel, grand public, français et international) via les médias traditionnels et numériques
 
 <!-- tableau id=p037-t422 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -853,7 +821,7 @@ On note également une augmentation de 26 % du nombre d’articles scientifiques
 #### 1.3 – Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- tableau id=p038-t267 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -880,10 +848,8 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t244 pages=39 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -898,10 +864,8 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 | Total des AE consommées 32 945 89 813 677 |  |  |  | 89 846 622 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p039-t451 pages=39 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -921,10 +885,8 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p040-t175 pages=40 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -936,10 +898,8 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 | Total des AE consommées 17 190 77 401 890 |  |  |  |  | 77 419 080 |
 <!-- /tableau -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p040-t340 pages=40 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -951,10 +911,8 @@ Ces indicateurs, qui reflètent la capacité du réseau ACTA-ITA à communiquer 
 | Total des CP consommés 6 842 79 601 673 |  |  |  |  | 79 608 515 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p040-t591 pages=40 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -969,7 +927,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+20 356 702 |  |  | \+79 015 489 |  |
 | Total* | 77 419 080 | 98 426 702 | 89 846 622 | 79 608 515 | 157 085 489 | 78 516 186 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -977,10 +935,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p041-t232 pages=41 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -988,10 +944,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 | Total |  | 20 356 702 |  | 79 015 489 |  |  |  |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p041-t360 pages=41 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1005,10 +959,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p042-t254 pages=42 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1022,13 +974,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 89 846 622 | 89 846 622 | 0 | 78 516 186 | 78 516 186 |
 | Crédits ouverts - crédits consommés |  |  | \+8 580 080 | \+8 580 080 |  | \+78 569 303 | \+78 569 303 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p042-t502 pages=42 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1044,10 +994,8 @@ Les crédits de la LFI 2024 d’un montant de 78 070 000 € en AE et en CP ont 
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p043-t200 pages=43 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -1057,10 +1005,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 8 580 080 | dont CP consommés en 2024 sur engagements 2024 (P4) | 61 063 617 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p043-t434 pages=43 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1093,10 +1039,8 @@ La part des soldes des programmes annuels dont les programmes Inter instituts de
 
 ### Justification par action
 
-#### ACTION 01 – Recherche appliquée et innovation
-
 <!-- tableau id=p045-t208 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Recherche appliquée et innovation
+- **Titre** : ACTION 01 – Recherche appliquée et innovation
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1112,10 +1056,8 @@ Ainsi, les ressources 2024 disponibles sur l’action 01 ont été initialement 
 
 La sous-exécution est de 7 249 988 € en AE et de 78 141 734 € en CP soit un taux de consommation respectif de 92,59 % en AE et de 50 % en CP. Les programmes des instituts techniques agricoles ainsi que les appels à projets et les actions transversales prévus dans la programmation du PNDAR 2024 ont été engagés dans leur quasi intégralité. S’agissant des projets commissionnés, seul le projet Vitilience a été engagé.
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p045-t650 pages=45 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1174,10 +1116,8 @@ Au titre des dispositifs engagés les années antérieures à 2024, il a été p
 
 - 6 303 423 € au titre des seconds versements et des soldes d’appels à projets.
 
-#### ACTION 02 – Fonction support
-
 <!-- tableau id=p047-t233 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Fonction support
+- **Titre** : ACTION 02 – Fonction support
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1193,10 +1133,8 @@ La sous-exécution est de 399 865 € en AE et de 427 570 € en CP soit un taux
 
 Le reliquat en AE et en CP correspond au retard pris dans la refonte du logiciel Darwin.
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p047-t584 pages=47 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1227,10 +1165,8 @@ L’exécution de 100 389 € en AE et de 72 430 € en CP couvre :
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p049-t199 pages=49 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,9 +1182,9 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 | Total | 34 348 773 | 32 313 109 | 23 747 498 | 20 987 498 | 42 523 669 | 26 094 816 |
 | Total des subventions pour charges de service public |  |  |  |  |  | 106 982 |
 | Total des transferts | 34 348 773 | 32 313 109 | 23 747 498 | 20 987 498 | 42 523 669 | 25 987 834 |
-<!-- /tableau -->
 
-Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. En gestion 2024, les transferts aux opérateurs ont été les suivants :
+- **Note** : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. En gestion 2024, les transferts aux opérateurs ont été les suivants :
+<!-- /tableau -->
 
 - FranceAgriMer : 37 310 254 € en AE et 20 598 905 € en CP Dans le cadre du PNDAR 2022-2027, FranceAgrimer (FAM) a été chargé de la mise en œuvre des trois appels à projets nationaux AAP « Connaissances », « Co-Innovation » et « Démultiplication ». La dotation pour ces appels à projet a été portée à 31 604 902 € en AE ce qui a permis de subventionner 56 projets déposés aux appels à projet 2024, ainsi que 15 projets sur listes complémentaires des appels à projet 2023. Un montant en CP de 15 580 553 € a été versé.
 

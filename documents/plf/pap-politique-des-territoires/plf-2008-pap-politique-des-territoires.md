@@ -211,10 +211,8 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t254 pages=14 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -224,10 +222,8 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 | Totaux |  | 9 516 000 | 16 450 000 | 400 000 | 261 150 000 | 287 516 000 | 350 000 |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t421 pages=14 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -242,10 +238,8 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -256,10 +250,8 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 | Totaux |  | 9 317 843 | 15 300 000 | 500 000 | 292 313 500 | 317 431 343 | 350 000 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t434 pages=15 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -275,10 +267,8 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -289,10 +279,8 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 | Totaux |  | 6 869 451 | 18 877 472 | 391 833 | 398 137 426 | 424 276 182 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t442 pages=16 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -306,10 +294,8 @@ total d’emplois associés aux décisions d’investissement étranger en Franc
 <!-- p. 17 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 112 Aménagement du territoire 17 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -342,7 +328,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p018-t321 pages=18-20 unite="(En millions d’euros)" -->
+<!-- tableau id=p018-t321 pages=18-20 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -440,10 +428,9 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 <!-- p. 20 -->
 <!-- entete-page: 20 Aménagement du territoire Programme n° 112 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p020-t596 pages=20-21 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p020-t596 pages=20-21 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -482,10 +469,9 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- p. 21 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 112 Aménagement du territoire 21 -->
 
-## DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p021-t524 pages=21-22 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p021-t524 pages=21-22 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -519,10 +505,8 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p023-t236 pages=23 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -637,7 +621,7 @@ Cet objectif correspond à la politique mise en œuvre par la DIACT pour accroî
 ## INDICATEUR 1.1 : Taux de réalisation des emplois effectivement créés par les bénéficiaires de la PAT
 
 <!-- tableau id=p029-t500 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,7 +636,7 @@ Précisions méthodologiques Source de données : Certification, par les service
 ## INDICATEUR 1.2 : Pourcentage des dossiers de demande PAT pour lesquels le délai d’instruction est inférieur à 90 jours
 
 <!-- tableau id=p030-t156 pages=30 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,7 +648,7 @@ Précisions méthodologiques : Source des données : DIACT Explications sur la c
 ## INDICATEUR 1.3 : Taux d’admission des projets labellisés par les gouvernances des pôles de compétitivité aux appels à projets du fonds interministériel commun hébergé par le fonds de compétitivité des entreprises
 
 <!-- tableau id=p030-t424 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,7 +663,7 @@ Précisions méthodologiques : Source des données : DIACT (grâce aux informati
 ## INDICATEUR 1.4 : Nombre d’emplois prévus associés aux projets aboutis traités par l’AFII rapporté au nombre total d’emplois associés aux décisions d’investissement étranger en France
 
 <!-- tableau id=p031-t156 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,7 +677,7 @@ L’objectif est destiné à souligner l’importance que revêt la création d�
 ## INDICATEUR 2.1 : Taux de réalisation des objectifs de créations d’emplois et d’emplois sauvegardés dans les contrats de sites ou de territoires
 
 <!-- tableau id=p031-t698 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -710,7 +694,7 @@ Source des données : DIACT – pôle mutations économiques Explications sur la
 ## INDICATEUR 2.2 : Comparaison du taux de création d’entreprises dans les zones prioritaires d’aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p032-t329 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -722,7 +706,7 @@ Précisions méthodologiques : Source des données : INSEE Explications sur la c
 ## INDICATEUR 2.3 : Nombre d’emplois directs créés et maintenus chez les maîtres d’ouvrage d’un pôle d’excellence rurale (PER)
 
 <!-- tableau id=p032-t585 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -741,7 +725,7 @@ Cet objectif tend à souligner la mission de prospective de la DIACT, au profit 
 ## INDICATEUR 3.1 : Taux de suivi dans PRESAGE des crédits d’Etat engagés au titre des CPER
 
 <!-- tableau id=p033-t377 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -753,7 +737,7 @@ Précisions méthodologiques : Indicateur créé en 2008 Source des données : D
 ## INDICATEUR 3.2 : Nombre de citations de rapports de la DIACT dans la presse et les rapports parlementaires
 
 <!-- tableau id=p033-t591 pages=33 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,7 +752,7 @@ Précisions méthodologiques : Source des données : DIACT et prestataire extér
 ## INDICATEUR 3.3 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires
 
 <!-- tableau id=p034-t156 pages=34 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -782,10 +766,8 @@ Précisions méthodologiques : Source des données : DIACT – Observatoire des 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t221 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -795,10 +777,8 @@ Précisions méthodologiques : Source des données : DIACT – Observatoire des 
 | Totaux |  | 9 516 000 | 278 000 000 | 287 516 000 | 9 516 000 | 368 000 000 | 377 516 000 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p035-t408 pages=35 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -831,10 +811,8 @@ Dans le cadre du rattachement du programme au Ministère de l’écologie, du d�
 
 Le GVT positif est estimé à 1,7%, ce qui représente une progression de la masse salariale de 13 789 €.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p036-t496 pages=36 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -844,10 +822,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 Le programme Aménagement du territoire comprend 148 ETPT répartis dans l’action « instruments de pilotage et d’étude » pour la masse salariale.
 
-## INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p036-t630 pages=36 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
 | --- | --- | --- | --- |
@@ -893,7 +869,7 @@ Le montant de l’allocation pour perte d’emploi est estimé à 109 956 €. L
 ## CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p037-t683 pages=37 -->
-Crédits de paiement de la génération CPER 2000-2006
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006
 
 | Action | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- |
@@ -908,7 +884,7 @@ Crédits de paiement de la génération CPER 2000-2006
 <!-- entete-page: 38 Aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p038-t132 pages=38 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2007 | AE demandées pour 2008 | CP demandés pour 2008 sur engagements antérieurs | CP demandés pour 2008 sur AE 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -920,7 +896,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p038-t300 pages=38 -->
-Totaux des crédits de paiement pour ce programme
+- **Titre** : Totaux des crédits de paiement pour ce programme
 
 | CP demandés pour 2008 | CP sur engagements à couvrir après 2008 |
 | --- | --- |
@@ -934,10 +910,8 @@ Les engagements CPER : En 2008, les AE prévues pour les engagements CPER corres
 <!-- p. 39 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 39 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t173 pages=39 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -953,7 +927,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 121 000 000 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 360 258 852 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision du solde des engagements non couverts par des CP au 31/12/2008 ne tient pas compte des AE reportées de 2006 sur 2007. En effet, ces AE, sont destinées à régulariser les engagements relatifs à des dossiers engagés avant 2002 mais dont les montants n’ont pas été repris dans l’application ACCORD LOLF au 1er janvier 2006.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision du solde des engagements non couverts par des CP au 31/12/2008 ne tient pas compte des AE reportées de 2006 sur 2007. En effet, ces AE, sont destinées à régulariser les engagements relatifs à des dossiers engagés avant 2002 mais dont les montants n’ont pas été repris dans l’application ACCORD LOLF au 1er janvier 2006.
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -961,10 +935,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Attractivité économique et compétitivité des territoires
-
 <!-- tableau id=p040-t207 pages=40 -->
-ACTION n° 01 : Attractivité économique et compétitivité des territoires
+- **Titre** : ACTION n° 01 : Attractivité économique et compétitivité des territoires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -974,10 +946,8 @@ ACTION n° 01 : Attractivité économique et compétitivité des territoires
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t346 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -996,10 +966,8 @@ Il est prévu une subvention pour charges de service public destinée à l’Age
 <!-- p. 41 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 41 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p041-t154 pages=41 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1085,10 +1053,8 @@ le programme de développement du littoral Languedoc-Roussillon en raison du car
 | Crédits de paiement à ouvrir après 2008 | 1 700 000 | 22 300 000 | 7 000 000 | 31 000 000 |
 <!-- /tableau -->
 
-## ACTION n° 02 : Développement solidaire et équilibré des territoires
-
 <!-- tableau id=p043-t452 pages=43 -->
-ACTION n° 02 : Développement solidaire et équilibré des territoires
+- **Titre** : ACTION n° 02 : Développement solidaire et équilibré des territoires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1098,10 +1064,8 @@ ACTION n° 02 : Développement solidaire et équilibré des territoires
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t591 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1143,10 +1107,8 @@ Réseau DIACT : Le soutien au réseau est prévu à hauteur de 2,4 M€ en AE et
 <!-- p. 45 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 112 Aménagement du territoire 45 -->
 
-## ACTION n° 04 : Instruments de pilotage et d’étude
-
 <!-- tableau id=p045-t164 pages=45 -->
-ACTION n° 04 : Instruments de pilotage et d’étude
+- **Titre** : ACTION n° 04 : Instruments de pilotage et d’étude
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1156,10 +1118,8 @@ ACTION n° 04 : Instruments de pilotage et d’étude
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t303 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1177,10 +1137,8 @@ Les crédits de cette action couvrent la totalité des dépenses de fonctionneme
 
 Les crédits de fonctionnement de cette action correspondent également aux crédits d’études et d’évaluation nécessaires à l’identification des enjeux d’aménagement du territoire ainsi qu’à la prospective et à l’observatoire. Ces crédits sont estimés à 3,6 M€ en autorisations d’engagement et en crédits de paiement, soit un niveau identique à la consommation constatée les années précédentes.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p046-t238 pages=46 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1189,10 +1147,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d’investissement correspondent aux quelques dépenses de fonctionnement qui atteignent le seuil prévu pour une intégration dans la comptabilité en tant qu’ investissement de l’Etat. Il s’agit notamment des acquisitions effectuées par lots (informatique en particulier).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t375 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1206,10 +1162,8 @@ Assistance technique des programmes européens : Les crédits nécessaires pour 
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p047-t221 pages=47 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1231,10 +1185,8 @@ L’AFII, opérateur principal du programme aménagement du territoire, reçoit 
 
 L’AFII dispose aussi jusqu’en 2007 de 7 emplois mis à disposition par l’Etat, rémunérés sur d’autres programmes.
 
-## EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p047-t616 pages=47 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1209,9 @@ L’ Agence française pour les investissements internationaux (AFII), créée p
 
 - le recentrage de l’AFII sur la prospection d’investisseurs étrangers par l’implantation de chargés d’affaires parisiens, la mobilisation des activités de veille concurrentielle sur la recherche de signaux anticipateurs d’investisseurs étrangers en France et la concentration des moyens dans les pays à fort potentiel (pays émergents et États-Unis) - la stabilisation du périmètre de communication sur l’attractivité française par l’intégration des suites de la campagne « Image de la France ». L’AFII est rattachée à titre d’opérateur principal au programme « Développement des entreprises, des services et de l’activité touristique » et au programme « Aménagement du territoire » dans lequel apparait un indicateur de performance la concernant. La subvention du MINEFE à l’AFII est inscrite dans l’action n°7 « Développement international et compétitivité des territoires» du programme n° 134 «Développement des entreprises, des services et de l’activité touristique».
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p048-t611 pages=48 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p048-t611 pages=48 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1277,7 +1228,7 @@ FINANCEMENT DE L’ÉTAT
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p049-t151 pages=49 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -1285,17 +1236,15 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p049-t244 pages=49 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 9 856 | 11 688 | 650 | 22 194 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p049-t332 pages=49 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -1365,10 +1314,8 @@ Instruments de pilotage et d’étude
 <!-- p. 51 -->
 <!-- entete-page: PLF 2008 ANALYSE DES COÛTS Programme n° 112 Aménagement du territoire 51 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p051-t171 pages=51 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1462,10 +1409,8 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t254 pages=57 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1479,10 +1424,8 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 | Totaux |  | 3 280 937 | 6 490 000 | 59 292 474 | 69 063 411 | 82 916 500 |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t495 pages=57 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1501,10 +1444,8 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1518,10 +1459,8 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 | Totaux |  | 3 206 760 | 6 258 000 | 38 708 651 | 48 173 411 | 82 510 000 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t496 pages=58 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1540,10 +1479,8 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1558,10 +1495,8 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 | Totaux |  | 7 788 239 | 16 618 374 | 142 343 363 | 166 749 976 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t516 pages=59 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1579,10 +1514,8 @@ Massif Central dans le cadre de la convention interrégionale Massif Central (CI
 <!-- p. 60 -->
 <!-- entete-page: 60 Interventions territoriales de l’État Programme n° 162 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1606,10 +1539,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p061-t236 pages=61 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1771,7 +1702,7 @@ La première priorité de l’action “ le Rhin et la bande rhénane ” est d�
 ## INDICATEUR 1.1 : Part du rail dans le pré-acheminement et le post-acheminement des conteneurs sur les plates-formes tri modales des ports alsaciens
 
 <!-- tableau id=p068-t374 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1785,7 +1716,7 @@ L’objectif général de reconquête de la qualité de l'eau se double, dans le
 ## INDICATEUR 2.1 : Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates
 
 <!-- tableau id=p068-t674 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1800,7 +1731,7 @@ Précisions méthodologiques : Numérateur : nombre de stations de mesure dont l
 ## INDICATEUR 2.2 : pourcentage de conformité des prises d’eau concernées par le contentieux européen
 
 <!-- tableau id=p069-t144 pages=69 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1814,7 +1745,7 @@ Deux actions du programme poursuivent, dans le cadre de stratégies globales et 
 ## INDICATEUR 3.1 : Pourcentage d’habitants résidant en zone inondable et ayant bénéficié d’une baisse d’aléas significative dans le bassin hydrographique de la Loire du fait d’un projet subventionné
 
 <!-- tableau id=p069-t535 pages=69 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1831,7 +1762,7 @@ Une pondération sera attribuée ultérieurement au renforcement des zones de ka
 ## INDICATEUR 3.2 : Pourcentage d’habitants résidant en zone inondable et ayant bénéficié d’une baisse d’aléas significative dans le bassin hydrographique de la Durance du fait d’un projet subventionné
 
 <!-- tableau id=p070-t246 pages=70 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1850,7 +1781,7 @@ Au-delà de l’objectif fixé par la loi, le P.E.I. s’est structuré autour d
 ## INDICATEUR 4.1 : Evolution des délais de réalisation des projets
 
 <!-- tableau id=p071-t144 pages=71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1864,7 +1795,7 @@ L'effet majeur recherché au travers de l’action  est la dynamisation de la r�
 ## INDICATEUR 5.1 : Evolution du chiffre d’affaire de la branche « exploitation forestière et première transformation du bois »
 
 <!-- tableau id=p071-t694 pages=71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1886,7 +1817,7 @@ L'objectif principal de l’action est de favoriser une agriculture conforme aux
 ## INDICATEUR 6.1 : Surface des prairies dans la zone du marais poitevin
 
 <!-- tableau id=p072-t393 pages=72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1900,10 +1831,8 @@ Précisions méthodologiques Source de données : déclaration annuelle de surfa
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p073-t221 pages=73 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1920,10 +1849,8 @@ Précisions méthodologiques Source de données : déclaration annuelle de surfa
 <!-- p. 74 -->
 <!-- entete-page: 74 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p074-t173 pages=74 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1939,7 +1866,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 36 666 788 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 25 885 384 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -1947,10 +1874,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Le Rhin et la bande rhénane - Alsace
-
 <!-- tableau id=p075-t207 pages=75 -->
-ACTION n° 01 : Le Rhin et la bande rhénane - Alsace
+- **Titre** : ACTION n° 01 : Le Rhin et la bande rhénane - Alsace
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1960,10 +1885,8 @@ ACTION n° 01 : Le Rhin et la bande rhénane - Alsace
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p075-t346 pages=75 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1980,10 +1903,8 @@ Dans ce volet, sont prévus 50 000 € en AE et 170 000 CP. Ces moyens sont dest
 
 Dans ce volet, 54 690 € en AE et 52 368 en CP sont prévus pour financer la poursuite des études sur le bilan écologique de l’évolution des forêts de protection rhénane et sur la protection des biotopes . En effet, les forêts rhénanes (7 500 ha) ont été classées dès 1990 comme forêt de protection pour une surface de 6 500 ha. Il apparaît indispensable d’établir un bilan de l’impact de ce classement tant en matière d’aménagement du territoire que sur un plan écologique en s’attachant prioritairement à l’approche de la question foncière. Il est également nécessaire d’évaluer les politiques mises en œuvre en matière de suivi de l’avifaune sur l’ensemble de la bande rhénane en concertation étroite avec les autorités allemandes.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p075-t729 pages=75 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1995,10 +1916,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement s’élèvent à 30 000 € en AE et 12 000 € en CP, ils viennent compléter les crédits de fonctionnement alloués au titre de la maîtrise des risques. Cette maîtrise s’inscrit dans une démarche cherchant à sortir d’une logique d’annonce des crues au profit d’une meilleure prévision des inondations par le développement de modèles d’écoulement des eaux et leur fiabilisation par des campagnes de mesures. Par ailleurs, l’Etat français est responsable des interventions de secours sur le Rhin, voie d’eau internationale et transfrontalière. Il lui appartient de tout mettre en œuvre pour éviter qu’une pollution accidentelle ne se propage vers l’aval du fleuve. Dans le domaine de la lutte contre la pollution par les hydrocarbures, les investissements concernent notamment les barrages antipollution.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t278 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2016,10 +1935,8 @@ Les crédits d’intervention pour un montant de 20 000 € en AE et en CP couvr
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t749 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2035,10 +1952,8 @@ L’axe 2 de l’action “ Eau et agriculture en Bretagne ” s’attache à me
 
 -la formation des inspecteurs ; - aux moyens matériels dont fournitures de bureau, informatiques et techniques ; - aux déplacements des agents ; - aux frais d’analyses, notamment pour la qualité des eaux, les coquillages et les eaux de baignade ; - à l’acquisition de logiciels de suivi et de préparation des contrôles, y compris des équipements spécifiques de type GPS. L’axe 3 poursuit un objectif d’évaluation de l’action des services. La réalisation de l’objectif stratégique de reconquête de la qualité des eaux fera l’objet de mesures sur le long terme grâce à des indicateurs d’obtention de résultats sur des paramètres et des usages prioritaires. Par ailleurs, les études scientifiques et les données des réseaux de mesure viendront compléter l’évaluation de la situation environnementale.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p077-t690 pages=77 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2050,10 +1965,8 @@ Les crédits d’équipement de cette action couvrent l’acquisition de matéri
 <!-- p. 78 -->
 <!-- entete-page: 78 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p078-t154 pages=78 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2080,10 +1993,8 @@ Les engagements pris par la France, pour les neufs bassins versants concernés, 
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p079-t626 pages=79 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2097,10 +2008,8 @@ Les crédits de fonctionnement s’élèvent à 2.000 000 € en autorisations d
 <!-- p. 80 -->
 <!-- entete-page: 80 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p080-t154 pages=80 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2109,10 +2018,8 @@ DÉPENSES D’INVESTISSEMENT
 
 S’agissant des crédits d’investissement, leur montant s’élève à 6 430 000 € en autorisations d’engagement et à 4 830 000 € en crédits de paiement. A cela, il convient d’ajouter les recettes de fonds de concours à hauteur de 3 900 000 € en autorisations d’engagement et 4 300 000 € en crédits de paiement. Ces moyens financiers mobilisés par l’Etat et les collectivités territoriales sont destinés aux réalisations prévues sur l’axe 1 de l’action (vivre et se développer dans les vallées inondables) dont l’objectif est de réduire la vulnérabilité et d’assurer la protection des personnes et des biens. Pour faire face à l’enjeu majeur que représente la prévention des inondations, l’Etat, propriétaire des levées, doit poursuivre le confortement de ces ouvrages notamment à l’aval du Bec d’Allier et la restauration du lit domanial. Les collectivités locales poursuivront au cours du contrat de projets 2007-2013 leur contribution à ces travaux prioritaires sous forme de fonds de concours, pour financer le renforcement des corps de levées et pieds de digues dans les sites qui présentent les plus forts risque de rupture et protègent les plus forts enjeux. Seront également engagées les premières études globales visant à améliorer le fonctionnement hydraulique du système de protection et la sécurité à l'échelle d'un val. Les enjeux de telles études impliquent directement les populations dans leur déroulement. Enfin, les moyens alloués spécifiquement à la sécurité civile sont budgétées à hauteur de 30 000 € en AE et en CP.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t465 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2142,10 +2049,8 @@ Les crédits d’intervention consacrés à cette orientation, soit 1 800 000 �
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p081-t443 pages=81 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2179,10 +2084,8 @@ Les crédits dévolus à cet axe représentent 10 976 850 € en AE et 3 060 380
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p083-t184 pages=83 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2210,7 +2113,7 @@ Pour cet objectif, 3 057 858 € en AE et 2 522 358 € en CP sont prévus afin 
 Pour cet axe, 321 693 € en AE et 304 272 € en CP sont prévus. Les forêts d’Auvergne et du Limousin, appartenant pour la plus grande partie à des propriétaires privés, offrent de réelles possibilités de valorisation sociale et touristique des parcelles forestières. En Limousin, les collectivités locales soutiennent une extension de la forêt publique, en particulier en zone péri-urbaine. Enfin, la prise en compte d’intérêts écologiques et sociaux doit être analysée et intégrée par l’ensemble des acteurs afin d’élaborer une vision partagée de ces enjeux. Ces préoccupations fondent tout à la fois la démarche des « chartes forestières de territoire » (six chartes en cours de réalisation en Auvergne) et l’approche globale des “ plans de développement de massif ”. Il convient donc de poursuivre cet effort avec deux priorités :
 
 <!-- tableau id=p084-t379 pages=84 -->
--préserver la qualité écologique des peuplements forestiers ; - valoriser le patrimoine forestier et l’accueil du public. ACTION n° 06 : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
+- **Titre** : -préserver la qualité écologique des peuplements forestiers ; - valoriser le patrimoine forestier et l’accueil du public. ACTION n° 06 : Plan gouvernemental sur le Marais Poitevin - Poitou Charentes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2220,10 +2123,8 @@ Pour cet axe, 321 693 € en AE et 304 272 € en CP sont prévus. Les forêts d
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t518 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2263,10 +2164,8 @@ Pour cet axe, sont prévus des crédits d’intervention dont le montant s’él
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p085-t568 pages=85 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2278,10 +2177,8 @@ Les crédits de fonctionnement, dont le montant en autorisations d’engagement 
 <!-- p. 86 -->
 <!-- entete-page: 86 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p086-t150 pages=86 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

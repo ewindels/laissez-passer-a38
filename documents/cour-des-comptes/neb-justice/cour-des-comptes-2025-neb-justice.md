@@ -237,10 +237,8 @@ Tous les programmes bénéficient en 2025 d’une hausse notable de leurs crédi
 
 -le programme 107 – Administration pénitentiaire augmente de 6,5 % (de 5 Md€ à 5,3 Md€) - le programme 101 – Accès au droit et à la justice augmente de 9 % (de 0,7 Md€ à 0,8 Md€) (cf. infra). En revanche, les crédits programmés en AE enregistrent une baisse sensible de -14,3 %, principalement en raison du report des investissements prévus, du fait, notamment, du retard pris dans l’exécution du plan 15 000 places de prisons.
 
-###### Tableau n° 1 : comparaison de la programmation des crédits de la mission justice entre la LFI 2024 et la LFI 2025, par programme
-
 <!-- tableau id=p012-t292 pages=12-13 -->
-Tableau n° 1 : comparaison de la programmation des crédits de la mission justice entre la LFI 2024 et la LFI 2025, par programme
+- **Titre** : Tableau n° 1 : comparaison de la programmation des crédits de la mission justice entre la LFI 2024 et la LFI 2025, par programme
 
 | en Md € | LFI 2024 › AE | LFI 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | Evol 24/25 › AE | Evol 24/25 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -284,10 +282,8 @@ Les mesures nouvelles correspondent dans les données transmises par le ministè
 
 Les économies intègrent un autre amendement minorant les crédits du ministère de 26,2 M€, d'une part au titre du passage à 90 % pour le remboursement des congés maladie ordinaires, et d'autre part au titre de la réforme des jours de carence (passage de 1 à 3 jours), les crédits n’ayant pas été ajustés à la hausse en dépit de l’abandon par le Gouvernement de sa mise en œuvre.
 
-###### Tableau n° 2 : construction de la LFI en 2025 pour la mission justice en CP, en M€
-
 <!-- tableau id=p013-t595 pages=13-14 -->
-Tableau n° 2 :  construction de la LFI en 2025 pour la mission justice en CP, en M€
+- **Titre** : Tableau n° 2 :  construction de la LFI en 2025 pour la mission justice en CP, en M€
 
 |  | en M€ |  | LFI 2024 |  | 12 161,9 |
 | --- | --- | --- | --- | --- | --- |
@@ -315,10 +311,8 @@ Le taux de consommation de crédits par rapport aux crédits disponibles est de 
 
 Ce taux de consommation est en hausse par rapport à 2024 pour les AE (91,4 %) et se maintient à un niveau élevé pour les CP (99,6 % en 2024).
 
-###### Tableau n° 3 : consommation des crédits par rapport aux crédits votés et disponibles en LFI, en M€
-
 <!-- tableau id=p014-t413 pages=14 -->
-Tableau n° 3 :  consommation des crédits par rapport aux crédits votés et disponibles en LFI, en M€
+- **Titre** : Tableau n° 3 :  consommation des crédits par rapport aux crédits votés et disponibles en LFI, en M€
 
 | en M€ | + | Crédits votés LFI 2025 | Crédits ouverts | Crédits consommés | Taux exé. conso/LFI | Taux exé. conso/ouverts |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -336,9 +330,9 @@ Tableau n° 3 :  consommation des crédits par rapport aux crédits votés et di
 | P335 | CP | 6,3 | 6,1 | 5,8 | 92,1 % | 94,3 % |
 | Total | AE | 12 202,1 | 12 564,4 | 11 701,0 | 95,9 % | 93,1 % |
 | Mission | CP | 12 682,9 | 12 455,1 | 12 380,3 | 97,6 % | 99,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – Chorus
+- **Source** : Cour des comptes – Chorus
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
@@ -347,10 +341,8 @@ Alors que la progression des crédits ouverts en CP en LFI 2025 traduisait la pr
 
 En effet, les mouvements en gestion ont fait évoluer la ressource disponible à la baisse de 227,8 M€ en CP. Cet ajustement correspond à environ 44 % de la progression allouée en LFI par le Parlement (+521 M€ de CP entre la LFI 2024 et la LFI 2025), réduisant significativement l’effort effectivement consenti en faveur de la mission.
 
-###### Tableau n° 4 : récapitulatif des mouvements intervenus sur la ressource de la mission Justice en 2025
-
 <!-- tableau id=p015-t278 pages=15 -->
-Tableau n° 4 : récapitulatif des mouvements intervenus sur la ressource de la mission Justice en 2025
+- **Titre** : Tableau n° 4 : récapitulatif des mouvements intervenus sur la ressource de la mission Justice en 2025
 
 | En M€ | Total mission justice › AE | Total mission justice › CP |
 | --- | --- | --- |
@@ -372,9 +364,9 @@ Tableau n° 4 : récapitulatif des mouvements intervenus sur la ressource de la 
 | Solde des crédits ouverts et annulés (hors reports vers 2026) (a)+(b)+(c)+(d)+(e)+(f) | 12 564,7 | 12 455,4 |
 | Exécution (crédits consommés) | 11 701,0 | 12 380,3 |
 | dont rétablissements de crédits | -24,0 | -24,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes - Chorus
+- **Source** : Cour des comptes - Chorus
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -391,10 +383,8 @@ Cependant, le vote de loi nouvelle loi de finances le 14 février 2025 a limité
 
 En dehors des services votés, la gestion budgétaire a été affectée par une première annulation de crédits intervenue au printemps6 à hauteur de 116,6 M€ en AE et de 139,1 M€ en CP. Cette annulation de crédits est cependant moins importante que celle intervenue en 20247 et épargne les dépenses de personnel. Ces annulations ont pesé sur l’ensemble des programmes à l’exception du programme 107 – administration pénitentiaire.
 
-###### Tableau n° 5 : montant des crédits mis en réserve et utilisation (en CP, M€)
-
 <!-- tableau id=p016-t502 pages=16-17 -->
-Tableau n° 5 : montant des crédits mis en réserve et utilisation (en CP, M€)
+- **Titre** : Tableau n° 5 : montant des crédits mis en réserve et utilisation (en CP, M€)
 
 | En M€ | Mission | P166 | P107 | P182 | P101 | P310 | P335 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,10 +466,8 @@ La LOPJ prévoyait sur la période 2023-2025 l’affectation d’un montant de 3
 <!-- p. 19 -->
 <!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
-###### Tableau n° 6 : comparatif entre la LOPJ10 et les montants exécutés sur la période 2023-2025
-
 <!-- tableau id=p019-t189 pages=19 -->
-Tableau n° 6 : comparatif entre la LOPJ10 et les montants exécutés sur la période 2023-2025
+- **Titre** : Tableau n° 6 : comparatif entre la LOPJ10 et les montants exécutés sur la période 2023-2025
 
 | en M€, hors CAS pensions | Prévision de la LOPJ | Loi de finances exécutée |
 | --- | --- | --- |
@@ -489,9 +477,9 @@ Tableau n° 6 : comparatif entre la LOPJ10 et les montants exécutés sur la pé
 | 2026 | 10 737 |  |
 | 2027 | 10 794 |  |
 | 2023-2025 | 30 380 | 29 434 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En dépit de cette sous exécution, la trajectoire demeure positive pour la mission justice : les crédits de paiement exécutés sont en hausse de 25,4 % en quatre ans, de 2021 à 2025.
 
@@ -601,19 +589,17 @@ Selon les données transmises par le ministère, le schéma d’emploi a été t
 
 ###### 1 - Le schéma d’emploi11 et les recrutements
 
-###### Tableau n° 7 : exécution du schéma d’emploi hors opérateurs 2023-2025 en ETP
-
 <!-- tableau id=p021-t418 pages=21 -->
-Tableau n° 7 : exécution du schéma d’emploi hors opérateurs 2023-2025 en ETP
+- **Titre** : Tableau n° 7 : exécution du schéma d’emploi hors opérateurs 2023-2025 en ETP
 
 | En ETP | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Schéma d'emploi voté | 2 253 | 1 925 | 1 543 |
 | Schéma d'emploi exécuté | 2 249 | 2 071 | 1 543 |
 | Écart voté / exécuté | - 4 | \+ 146 | 0 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Le schéma d’emploi de la mission en LFI 2025 est positif à hauteur de + 1 543 ETP : il a été saturé à hauteur de 100 %. Par comparaison, la LFI 2024 prévoyait un schéma positif de +1 925 ETP et a été sur-exécuté à hauteur de +146 ETP, soit une réalisation de 2 071 ETP.
 
@@ -624,19 +610,17 @@ Enfin, à l’échelle de la mission, le taux de rotation12 diminue sur les deux
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 8 : taux de rotation du personnel sur l’ensemble de la mission justice
-
 <!-- tableau id=p022-t136 pages=22 -->
-Tableau n° 8 :  taux de rotation du personnel sur l’ensemble de la mission justice
+- **Titre** : Tableau n° 8 :  taux de rotation du personnel sur l’ensemble de la mission justice
 
 | Mission justice | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Sorties | 9 051 | 8 367 | 8 240 |
 | Entrées | 11 293 | 10 438 | 9 783 |
 | Taux de rotation | 11,2 % | 10,1 % | 9,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le programme 166 – Justice judiciaire
 
@@ -667,10 +651,8 @@ Le programme 182 – Protection judiciaire de la jeunesse
 
 Le schéma d’emploi du programme exécuté en 2025 s’établit à +45 ETP, conformément à la LFI 2025. Dans le cadre des mesures de gestion des contractuels mises en œuvre par la protection judiciaire de la jeunesse (PJJ), la volumétrie de contractuels en 2025 a sensiblement diminué, même si elle demeure importante au regard des autres programmes de la mission (22 % des effectifs, cf. tableau infra). Seul le programme 310 a une proportion supérieure de contractuels.
 
-###### Tableau n° 9 : répartition entre fonctionnaires et contractuels en 2025, par programme
-
 <!-- tableau id=p023-t420 pages=23 -->
-Tableau n° 9 :  répartition entre fonctionnaires et contractuels en 2025, par programme
+- **Titre** : Tableau n° 9 :  répartition entre fonctionnaires et contractuels en 2025, par programme
 
 | ETPT consommés 2025 | titulaires | Contractuels | total | %age de contractuels |
 | --- | --- | --- | --- | --- |
@@ -680,9 +662,9 @@ Tableau n° 9 :  répartition entre fonctionnaires et contractuels en 2025, par 
 | Programme 310 | 1 571 | 1 187 | 2 758 | 43% |
 | Programme 335 | 23 | 2 | 25 | 10% |
 | Total | 84 341 | 9 298 | 93 639 | 10% |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 ###### 2 - Le plafond d’emplois15
 
@@ -791,10 +773,8 @@ Mais cette amélioration est aussi la conséquence du choix des agents pénitent
 
 En 2025, le montant des crédits exécutés s’élève à 7,3 Md€, soit une augmentation relativement importante de 3,4 % par rapport à 2024. L’évolution est moins marquée cependant que celle enregistrée en 2024 (+6,8 %).
 
-###### Tableau n° 11 : dépenses de personnel exécutées entre 2023 et 2025, par programme
-
 <!-- tableau id=p026-t322 pages=26 -->
-Tableau n° 11 :  dépenses de personnel exécutées entre 2023 et 2025, par programme
+- **Titre** : Tableau n° 11 :  dépenses de personnel exécutées entre 2023 et 2025, par programme
 
 | en M€ | 2023 | 2024 | 2025 | Évol. 2024/2025 |
 | --- | --- | --- | --- | --- |
@@ -804,18 +784,16 @@ Tableau n° 11 :  dépenses de personnel exécutées entre 2023 et 2025, par pro
 | Programme 310 | 216,0 | 234,6 | 245,2 | 4,5 % |
 | Programme 335 | 2,8 | 3,2 | 3,4 | 8,0 % |
 | Mission justice | 6 578,3 | 7 025,5 | 7264,5 | 3,4 % |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Par ailleurs, retraitée des dépenses affectées au CAS pensions, l’évolution est de +2 %. Les montants du CAS pensions évoluent en effet de manière beaucoup plus forte, à +6,8 % en 2025 (et 4,6 % entre 2023 et 2024).
 
 Cette hausse plus importante pour les dépenses affectées au CAS pensions s’explique par l’augmentation du taux de cotisation employeur des personnels civils de l’État au 1er janvier 2025, de 74,28 % à 78,28 %17.
 
-###### Tableau n° 12 : dépenses de personnel exécutées, CAS et hors CAS, entre 2023 et 2025
-
 <!-- tableau id=p026-t586 pages=26-27 -->
-Tableau n° 12 :  dépenses de personnel exécutées, CAS et hors CAS, entre 2023 et 2025
+- **Titre** : Tableau n° 12 :  dépenses de personnel exécutées, CAS et hors CAS, entre 2023 et 2025
 
 | en M€ | 2023 | 2024 | 2025 | Évol. |
 | --- | --- | --- | --- | --- |
@@ -868,10 +846,8 @@ Les mesures catégorielles mises en œuvre en 2025 sur le programme 166 se sont 
 
 Ceci ne reflète pas encore les revalorisations décidées en 2025 mais dont l’impact sur les rémunérations est différé en 2026. Ainsi, la réforme de la structure du corps judiciaire (mesure de revalorisation indiciaire des magistrats), entrée en vigueur au 1er décembre 2025 (décrets n°2025-1006 du 29 octobre 2025 et n°2025-1032 du 31 octobre 2025 fixant l'échelonnement indiciaire des magistrats de l'ordre judiciaire) aura un impact en paie en 2026. Enfin, la réforme concernant les directeurs des services de greffe judiciaires, publiée en décembre 2025, est entrée en vigueur au 1er janvier 2026.
 
-###### Tableau n° 13 : facteurs d’évolution de la masse salariale entre 2024 et 2025 (en M€)
-
 <!-- tableau id=p027-t648 pages=27-28 -->
-Tableau n° 13 : facteurs d’évolution de la masse salariale entre 2024 et 2025 (en M€)
+- **Titre** : Tableau n° 13 : facteurs d’évolution de la masse salariale entre 2024 et 2025 (en M€)
 
 |  | Total mission 2025 | P 166 | P 107 | P 182 | P 310 | P 335 | Pour mémoire :total mission 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,10 +892,8 @@ En 2025, la LFI a prévu des CP à hauteur de 3 089,8 M€, soit +4,1 % par rapp
 <!-- p. 29 -->
 <!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
-###### Tableau n° 14 : taux d’exécution des dépenses de fonctionnement en 2025 et taux d’évolution par rapport à 2024
-
 <!-- tableau id=p029-t149 pages=29 -->
-Tableau n° 14 :  taux d’exécution des dépenses de fonctionnement en 2025 et taux d’évolution par rapport à 2024
+- **Titre** : Tableau n° 14 :  taux d’exécution des dépenses de fonctionnement en 2025 et taux d’évolution par rapport à 2024
 
 | en CP, en M€ | Exéc. 2024 | LFI 2025 | Exéc. 2025 | Taux d'exé. 2025 | Taux d'évol2024-25 |
 | --- | --- | --- | --- | --- | --- |
@@ -930,9 +904,9 @@ Tableau n° 14 :  taux d’exécution des dépenses de fonctionnement en 2025 et
 | P310 | 406,2 | 416,3 | 431,5 | 104% | 6 % |
 | P335 | 2,1 | 2,6 | 2,3 | 88% | 11 % |
 | Total | 2 993,5 | 3 089,8 | 3 175,0 | 103% | 6 % |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Programme 107 :
 
@@ -1000,10 +974,8 @@ Les crédits d’investissements exécutés en 2025 sur la mission s’élèvent
 
 En dépit de l’engagement et de la conduite de programmes lourds de construction d’établissements pénitentiaires, les crédits d’AE exécutés du titre 5 de la mission justice ont connu une baisse de 48 % entre 2023 et 2025 en LFI, passant de 1 573,6 M€ à 823,3 M€.
 
-###### Tableau n° 15 : évolution des dépenses d’investissement en AE entre 2023 et 2025
-
 <!-- tableau id=p031-t449 pages=31 -->
-Tableau n° 15 : évolution des dépenses d’investissement en AE entre 2023 et 2025
+- **Titre** : Tableau n° 15 : évolution des dépenses d’investissement en AE entre 2023 et 2025
 
 | AE, en M€ | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 | Taux d'exé. 2025 | Taux d'évol2024-25 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1012,19 +984,17 @@ Tableau n° 15 : évolution des dépenses d’investissement en AE entre 2023 et
 | P 182 | 41,0 | 37,4 | 53,9 | 29,9 | 36,7 | 21,1 | 57 % | -30 % |
 | P 310 | 258,8 | 46,8 | 77,2 | 30,2 | 51,8 | 34,9 | 67 % | 15 % |
 | Total | 1 573,6 | 1 098,0 | 1 300,3 | 662,2 | 823,3 | 439,6 | 53 % | -34 % |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Par ailleurs, les crédits sont en forte sous-exécution en 2025 par rapport à la LFI, à hauteur de 53% en AE (423 M€ exécutés sur 823,3 M€ votés) et 66 % en CP.
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 16 : évolution des dépenses d’investissement en CP entre 2023 et 2025
-
 <!-- tableau id=p032-t136 pages=32 -->
-Tableau n° 16 : évolution des dépenses d’investissement en CP entre 2023 et 2025
+- **Titre** : Tableau n° 16 : évolution des dépenses d’investissement en CP entre 2023 et 2025
 
 | CP, en M€ | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 | Taux d'exé. 2025 | Taux d'évol2024-25 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1033,9 +1003,9 @@ Tableau n° 16 : évolution des dépenses d’investissement en CP entre 2023 et
 | P 182 | 33,0 | 28,6 | 33,3 | 21,3 | 38,2 | 22,3 | 59 % | 5 % |
 | P 310 | 183,1 | 38,7 | 83,5 | 42,7 | 88,4 | 34,0 | 38 % | -20 % |
 | Total | 1 136,0 | 782,5 | 997,3 | 735,3 | 1 125,0 | 742,3 | 66 % | 1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes et ministère de la justice
+- **Source** : Cour des comptes et ministère de la justice
+<!-- /tableau -->
 
 Les mesures prises en gestion en 2025 expliquent en partie cette sous-exécution, au profit des dépenses de fonctionnement (frais de justice notamment), mais en raison également des retards pris dans la conduite effective des opérations.
 
@@ -1083,10 +1053,8 @@ Ainsi, comme entre 2023 et 2024, l’exécution des crédits de paiement est en 
 
 Selon la même logique que celle constatée pour l’immobilier pénitentiaire, la brique « immobilier du propriétaire » a fait l’objet d’ajustements significatifs à la baisse en gestion : la fongibilité s’est exercée au sein du programme au détriment de l’immobilier du propriétaire et au bénéfice des frais de justice. Les annulations des mois d’avril et de décembre ont également eu un impact. Au total, la ressource disponible a baissé de 89 M€ en CP (mais a augmenté de 145 M€ en AE du fait des reports entrants d’AE affectées non engagées).
 
-###### Tableau n° 17 : état d’avancement des travaux du programme immobilier judiciaire
-
 <!-- tableau id=p034-t353 pages=34 -->
-Tableau n° 17 :  état d’avancement des travaux du programme immobilier judiciaire
+- **Titre** : Tableau n° 17 :  état d’avancement des travaux du programme immobilier judiciaire
 
 | en M€ | Budget total | Consommation des CP au 31.12.2025 | Taux de consommation |
 | --- | --- | --- | --- |
@@ -1095,9 +1063,9 @@ Tableau n° 17 :  état d’avancement des travaux du programme immobilier judic
 | Restructuration et remise aux normes du palais de justice historique de Paris sur l’île de la Cité | 397,6 | 0,0 | 0,0 % |
 | Construction du tribunal judiciaire de Saint-Laurent du Maroni | 56,2 | 7,6 | 13,5 % |
 | Construction de l'annexe du tribunal judiciaire de Nanterre | 15,0 | 2,3 | 15,0 % |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Aucun projet n’a été livré en 2025, et cinq projets sont en phase de travaux ou en marché global de performance, le projet du nouveau palais de justice de Lille étant le plus avancé. Le montant total des travaux pour ces cinq projets est estimé à 731,5 M€, le projet de rénovation du palais de justice historique de Paris grevant plus de la moitié du budget. Enfin, treize autres projets sont encore en phase d’étude, pour un montant estimé de 822,2 M€.
 
@@ -1118,10 +1086,8 @@ Les dépenses de fonctionnement en matière informatique subissent d’ailleurs 
 
 Les crédits du titre 6 de la mission Justice ont connu une hausse de 12 % entre 2024 et 2025, principalement portée par le dynamisme des dépenses d’aide juridictionnelle. Ces dépenses d’intervention sont des dépenses de guichet à hauteur de 91,4 % en 2025, c’est-à-dire très difficilement pilotables en gestion. Elles relèvent principalement du programme 101 (aide juridictionnelle, à hauteur de 65 %) et dans une moindre mesure du programme 182 (prise en charge des mineurs délinquants, 25 %).
 
-###### Tableau n° 18 : évolution des dépenses d’intervention par programme (CP en M€)
-
 <!-- tableau id=p035-t454 pages=35 -->
-Tableau n° 18 :  évolution des dépenses d’intervention par programme (CP en M€)
+- **Titre** : Tableau n° 18 :  évolution des dépenses d’intervention par programme (CP en M€)
 
 | en CP, en M€ | Exéc. 2024 | LFI 2025 | Exéc. 2025 | Taux d'exé. 2025 | Taux d'évol2024-25 |
 | --- | --- | --- | --- | --- | --- |
@@ -1131,9 +1097,9 @@ Tableau n° 18 :  évolution des dépenses d’intervention par programme (CP en
 | P101 | 717,1 | 789,4 | 773,2 | 98 % | 8 % |
 | P310 | 3,7 | 1,5 | 4,2 | 277 % | 15 % |
 | Total | 1 072,0 | 1 132,5 | 1 197,9 | 106 % | 12 % |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Programme 101 – Accès au droit et à la justice
 
@@ -1177,10 +1143,8 @@ Les charges à payer du programme 166 passent en effet de 137,5 M€ à 194,2 M�
 
 La baisse constatée sur le programme 310 correspond aux efforts engagés par le responsable de programme pour diminuer les charges à payer sur la brique informatique ministérielle, dans le prolongement des travaux conduits depuis 2024 pour apurer les factures anciennes qui venait grever une partie conséquente des crédits à chaque début d’exercice.
 
-###### Tableau n° 19 : charges à payer par programme (en M€)
-
 <!-- tableau id=p037-t386 pages=37 -->
-Tableau n° 19 : charges à payer par programme (en M€)
+- **Titre** : Tableau n° 19 : charges à payer par programme (en M€)
 
 | CAP, en M€ | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -1191,9 +1155,9 @@ Tableau n° 19 : charges à payer par programme (en M€)
 | Programme 310 | 52,4 | 49,8 | 44,5 |
 | Programme 335 |  |  | 0,0 |
 | Total mission | NC | 257,6 | 332 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Les restes à payer correspondent à la part des autorisations d’engagement engagées sur l’exercice n’ayant pas donné lieu à consommation de crédits avant la clôture de la gestion.
 
@@ -1208,10 +1172,8 @@ Le programme 166 comptabilise des restes à payer de 2,4 Md€ à fin 2025, dont
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 20 : restes à payer par programme (en M€)
-
 <!-- tableau id=p038-t203 pages=38 -->
-Tableau n° 20 : restes à payer par programme (en M€)
+- **Titre** : Tableau n° 20 : restes à payer par programme (en M€)
 
 | RAP, en M€ | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -1222,16 +1184,14 @@ Tableau n° 20 : restes à payer par programme (en M€)
 | Programme 310 |  | 403,0 | 360,1 |
 | Programme 335 |  |  | 5,6 |
 | Total mission | NC | NC | 10 777,9 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 #### B - Les reports entrants et sortants
 
-###### Tableau n° 21 : reports entrants et sortants, par programme
-
 <!-- tableau id=p038-t420 pages=38 -->
-Tableau n° 21 :  reports entrants et sortants, par programme
+- **Titre** : Tableau n° 21 :  reports entrants et sortants, par programme
 
 | reports FDC, AEANE, généraux, en M€ | 2024 (AE) | 2024 (CP) | 2025 (AE) prév | 2025 (CP) prév |
 | --- | --- | --- | --- | --- |
@@ -1242,9 +1202,9 @@ Tableau n° 21 :  reports entrants et sortants, par programme
 | Programme 310 | 54,34 | 3,17 | 35,41 | 2,15 |
 | Programme 335 |  |  | 0,00 | 0,00 |
 | Total mission | 551,6 | 7,4 | 730,7 | 3,5 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 ###### 1 - Les reports entrants
 
@@ -1281,10 +1241,8 @@ Au 31 décembre 2025, le ministère de la justice recense un montant total de 32
 
 2024).
 
-###### Tableau n° 22 : provisions pour risque et charges de la mission Justice au 31 décembre 2025 (données provisoires)
-
 <!-- tableau id=p039-t640 pages=39-40 -->
-Tableau n° 22 :  provisions pour risque et charges de la mission Justice au 31 décembre 2025 (données provisoires)
+- **Titre** : Tableau n° 22 :  provisions pour risque et charges de la mission Justice au 31 décembre 2025 (données provisoires)
 
 | en M€ | P107 | P166 | P182 | P310 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1327,10 +1285,8 @@ Chaque année, cette sous-budgétisation s’avère très conséquente : elle ex
 
 De surcroît, alors même que la programmation 2025 prévoyait une hausse substantielle de 11 % par rapport à la LFI 2024, ce poste de dépenses a largement été sur-exécuté à 110 % pour atteindre 76,6 M€ de dépassement, montant le plus élevé depuis 2018.
 
-###### Tableau n° 23 : évolution des crédits relatifs aux frais de justice (en CP et M€)
-
 <!-- tableau id=p043-t538 pages=43 -->
-Tableau n° 23 : évolution des crédits relatifs aux frais de justice (en CP et M€)
+- **Titre** : Tableau n° 23 : évolution des crédits relatifs aux frais de justice (en CP et M€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1339,9 +1295,9 @@ Tableau n° 23 : évolution des crédits relatifs aux frais de justice (en CP et
 | Crédits exécutés | 527,9 | 531,8 | 544,0 | 614,6 | 648,7 | 716,0 | 716,1 | 825,2 |
 | Évolution exécution 2024/2025 | 6,5% | 0,7% | 2,3% | 13,0% | 5,5% | 10,4% | 0,0% | 15,2% |
 | Écart voté/exécuté | 49,4 | 26,6 | 53,2 | - 3,6 | 0,3 | 55,6 | 41,8 | 76,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette progression a plusieurs causes. Si le nombre d’affaires poursuivables est pourtant orienté à la baisse depuis 2020, la progression des frais peut s’expliquer à la fois par la hausse du nombre d’actes réalisés par affaire et l’augmentation du coût moyen de ces actes. La complexité croissante des affaires poursuivies joue également un rôle, de même que l’orientation de la politique pénale : affaires de narcotrafics susceptibles de générer plus d’interceptions judiciaires ; violences intra-familiales qui nécessitent des enquêtes sociales ou psychiatriques ; saisies confiscatoires encouragées dans le cadre de la politique de sécurité routière ; etc.
 
@@ -1352,10 +1308,8 @@ Cependant, la forte hausse enregistrée en 2025 s’explique également et en gr
 
 En effet, dans le détail, l’augmentation de la dépense de frais d’enquêtes judiciaires, de +109 M€ en CP en 2025, s’explique par le paiement des cotisations sociales des collaborateurs occasionnels du service public (COSP), en hausse de 61,8 M€ par rapport à 2024, et par le dynamisme de la dépense constatée sur les opérations budgétaires « analyses et expertises médicales » et « traduction – interprétariat », en augmentation respective de +10,9 M€ et de +8,2 M€. S’agissant des COSP, la dépense a porté sur les cotisations URSSAF de l’année 2023 pour un montant de 45,8 M€, en complément du paiement de l’annuité des cotisations 2022 d’un montant de 39,9 M€, et des cotisations IRCANTEC pour 2024 d’un montant de 9,7 M€, soit au total 95,5 M€ (33,7 M€ en 2024).
 
-###### Tableau n° 24 : décomposition des dépenses de frais de justice par nature, 2021-2025
-
 <!-- tableau id=p044-t380 pages=44 -->
-Tableau n° 24 :  décomposition des dépenses de frais de justice par nature, 2021-2025
+- **Titre** : Tableau n° 24 :  décomposition des dépenses de frais de justice par nature, 2021-2025
 
 | en M€ | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1373,9 +1327,9 @@ Tableau n° 24 :  décomposition des dépenses de frais de justice par nature, 2
 | Traduction et interprétariat | 67,9 | 82,1 | 99,3 | 85,1 | 93,3 |
 | Total exécuté | 614,6 | 648,7 | 716,0 | 716,1 | 825,2 |
 | Coût réel annuel des mémoires déposés | 637,7 | 699,0 | 754,4 | 782,3 | 784,9 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 45 -->
 
@@ -1459,19 +1413,17 @@ Le responsable de programme a également mis en œuvre une série d’actions vi
 
 Au total sur l’année 2025, les recrutements par contrat ont représenté 54 % des entrées constatées sur l’année. Ceux relevant des concours ont quant à eux représenté 13 % des entrées, et les mobilités entrantes sur le programme ont correspondu à 33 % des entrées.
 
-###### Tableau n° 25 : taux de rotation des personnels sur le programme 182
-
 <!-- tableau id=p048-t282 pages=48 -->
-Tableau n° 25 : taux de rotation des personnels sur le programme 182
+- **Titre** : Tableau n° 25 : taux de rotation des personnels sur le programme 182
 
 | Programme 182 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Sorties | 1 444 | 1 433 | 1 553 |
 | Entrées | 1 536 | 1 520 | 1 598 |
 | Taux de rotation | 16,2 % | 16,1 % | 17,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Malgré ces efforts, le taux de rotation des personnels continue d’augmenter et s’établit en 2025 à 17,2 %, bien supérieur au taux de la mission justice (9,6 %) et de la fonction publique d’État (8,3 %).
 
@@ -1493,10 +1445,8 @@ LES POLITIQUES PUBLIQUES
 
 49
 
-###### Tableau n° 26 : évolution des dépenses du programme 182 entre 2017 et 2025
-
 <!-- tableau id=p049-t136 pages=49 -->
-Tableau n° 26 :  évolution des dépenses du programme 182 entre 2017 et 2025
+- **Titre** : Tableau n° 26 :  évolution des dépenses du programme 182 entre 2017 et 2025
 
 | Programme 101 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1506,9 +1456,9 @@ Tableau n° 26 :  évolution des dépenses du programme 182 entre 2017 et 2025
 | MFER | 5,2 | 6,4 | 7,7 | 8,6 | 9,6 | 11,0 | 12,1 | 13,1 | 13,9 |
 | Indemnisation des avoués | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 3,5 |
 | Total programme | 379,3 | 430,1 | 452,9 | 465,2 | 601,8 | 691,6 | 704,0 | 727,0 | 784,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Par ailleurs, il existe sur ce poste de dépenses (comme pour les frais de justice) un fort effet d’inertie dans l’exécution des dépenses qui en rend difficile le pilotage. En effet les admissions prononcées une année donnée donnent lieu à des missions dont l’achèvement s’étale sur plusieurs années, de manière variable suivant le type de contentieux, dont le total n’est pas égal à celui des admissions en raison de déperditions diverses (renoncement à ester en justice par exemple). Ces missions engendrent un certain nombre d’unités de valeur rétribuées, le nombre moyen d’UV par mission variant avec le type de contentieux, l’année d’admission et l’intervalle de temps entre l’admission et l’achèvement de la mission.
 
@@ -1638,10 +1588,8 @@ La circulaire du premier ministre relative à la gestion budgétaire du 23 avril
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 27 : ressources et dépenses cumulées des opérateurs, en M€
-
 <!-- tableau id=p056-t136 pages=56 -->
-Tableau n° 27 : ressources et dépenses cumulées des opérateurs, en M€
+- **Titre** : Tableau n° 27 : ressources et dépenses cumulées des opérateurs, en M€
 
 | en M€ | Exéc. 2023 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -1656,16 +1604,14 @@ Tableau n° 27 : ressources et dépenses cumulées des opérateurs, en M€
 | dont personnels (titre 2) | 62 | 69,3 | 76 | 74,5 |
 | dont autres (hors titre 2) | 57,5 | 58 | 62,7 | 60,2 |
 | Résultat | 0 | 2,3 | -7,4 | -9,7 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 De ce fait, les responsables de programme ont exercé un suivi étroit et opéré des prélèvements à hauteur de 8,3 M€ sur la trésorerie des opérateurs, ainsi qu’en attestent les résultats budgétaires (provisoires) pour 2025 (cf. tableau supra.)
 
-###### Tableau n° 28 : évolution de la trésorerie des opérateurs entre fin 2024 et fin 2025
-
 <!-- tableau id=p056-t464 pages=56 -->
-Tableau n° 28 : évolution de la trésorerie des opérateurs entre fin 2024 et fin 2025
+- **Titre** : Tableau n° 28 : évolution de la trésorerie des opérateurs entre fin 2024 et fin 2025
 
 | en M€ | FDR 2024 | Trésorerie 2024 | FDR 2025 | Trésorerie 2025 | Exprimée en jours de fonctionnement |
 | --- | --- | --- | --- | --- | --- |
@@ -1673,9 +1619,9 @@ Tableau n° 28 : évolution de la trésorerie des opérateurs entre fin 2024 et 
 | APIJ |  | 4,5 |  | 4,2 | 78 |
 | ENAP | 10,9 | non communiqué | 5,9 | non communiqué |  |
 | ENM | 6,9 | 10,9 | 6,9 | 10,9 | 78 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 #### A - Agence publique pour l’immobilier de la justice (APIJ)
 
@@ -1753,10 +1699,8 @@ ANNEXES
 
 61
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p061-t161 pages=61-62 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N°° | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Proposition de cotation |
 | --- | --- | --- | --- |

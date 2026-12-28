@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1/1 -->
 
 # DÉLIBÉRATION N°2025-180
 
@@ -28,10 +27,8 @@ errata: []
 
 Le tableau 1 présente l’historique d’évolution des charges de service public de l’énergie constatées au titre des années 2003-2024 et prévisionnelles au titre des années 2025 et 2026. Le total comprend les charges liées aux mesures exceptionnelles de protection des consommateurs (boucliers tarifaires et amortisseurs).
 
-# Tableau 1 : Historique d’évolution des charges de service public de l’énergie
-
 <!-- tableau id=p001-t258 pages=1 -->
-Tableau 1 : Historique d’évolution des charges de service public de l’énergie
+- **Titre** : Tableau 1 : Historique d’évolution des charges de service public de l’énergie
 
 | M€ | + | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 prév juil 2024 | 2025 reprév juil 2025 | 2026 prév juil 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

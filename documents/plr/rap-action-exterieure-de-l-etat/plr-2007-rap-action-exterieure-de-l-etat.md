@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 11:25:22
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -364,10 +363,8 @@ France.
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -390,10 +387,8 @@ France.
 | Totaux des AE consommées |  |  | 495 326 652 | 322 296 796 | 40 578 261 | 779 880 327 | 1 638 082 036 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t525 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -421,10 +416,8 @@ France.
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -444,10 +437,8 @@ France.
 | Totaux des AE consommées |  |  | 510 399 475 | 274 056 555 | 40 538 596 | 717 282 578 |  | 1 542 277 204 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t511 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -491,10 +482,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 20 -->
 <!-- entete-page: 20 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -519,10 +508,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p020-t648 pages=20 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -536,20 +523,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE DÉPENSES ACCIDENTELLES
-
 <!-- tableau id=p021-t274 pages=21 -->
-DÉCRET DE DÉPENSES ACCIDENTELLES
+- **Titre** : DÉCRET DE DÉPENSES ACCIDENTELLES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 14/12/2007 | 10 900 000 |  | 10 900 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p021-t369 pages=21 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -564,20 +547,16 @@ DÉCRET DE TRANSFERT
 | Totaux | 195 454 | 5 307 540 | 195 454 | 5 307 540 | 1 066 118 | 862 725 | 1 066 118 | 862 725 |
 <!-- /tableau -->
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p021-t570 pages=21 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/04/2007 |  |  |  |  |  | 3 623 143 |  | 650 647 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p021-t666 pages=21 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,10 +568,8 @@ ARRÊTÉ DE REPORT
 <!-- p. 22 -->
 <!-- entete-page: 22 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p022-t137 pages=22 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,20 +599,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Totaux | 0 | 12 965 687 | 0 | 12 965 687 |  |  |  |  |
 <!-- /tableau -->
 
-#### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p022-t518 pages=22 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  | 105 000 000 |  | 117 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p022-t613 pages=22 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -647,10 +620,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t236 pages=23 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -719,7 +690,7 @@ ACTION n° 07 : Réseau diplomatique
 #### INDICATEUR 1.1 : Nombre de consultations des sites internet du Département et des postes.
 
 <!-- tableau id=p026-t262 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -732,7 +703,7 @@ Source des données : DCI (Direction de la Communication et de l'Information) So
 #### INDICATEUR 1.2 : Présence des Français et usage du français dans les organisations internationales et l’Union européenne.
 
 <!-- tableau id=p026-t560 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -766,7 +737,7 @@ La diffusion de nos idées, la promotion de nos valeurs, la défense des intér�
 #### INDICATEUR 2.1 : Evaluation au sein des instances européennes du progrès des intérêts français concernant les principaux dossiers européens
 
 <!-- tableau id=p028-t221 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -811,7 +782,7 @@ La France a continué à jouer le rôle déterminant qu’elle a toujours tenu p
 #### INDICATEUR 3.1 : Evaluation du traitement des principales crises en fonction des objectifs poursuivis par la France.
 
 <!-- tableau id=p031-t456 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -853,7 +824,7 @@ Le monde est resté confronté en 2007 à des menaces toujours plus variées et 
 #### INDICATEUR 4.1 : Evaluation des principales négociations dans les enceintes multilatérales en fonction des objectifs poursuivis par la France.
 
 <!-- tableau id=p034-t694 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -933,7 +904,7 @@ Sous-indicateur 14 – « la lutte contre la prolifération des armes  classique
 #### INDICATEUR 4.2 : Evaluation des principales réformes apportées au fonctionnement et à l’architecture des organisations internationales en fonction des objectifs poursuivis par la France.
 
 <!-- tableau id=p038-t347 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -966,7 +937,7 @@ Conformément à un engagement ancien et profond, la France souhaite concourir a
 #### INDICATEUR 5.1 : Coefficient de gestion.
 
 <!-- tableau id=p040-t209 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -982,7 +953,7 @@ Source des données : DAF (Direction des Affaires financières) et MMCG (Mission
 #### INDICATEUR 5.2 : Coût moyen d’un envoi de la valise diplomatique
 
 <!-- tableau id=p040-t454 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -994,7 +965,7 @@ Source des données : LOG (Service de la logistique diplomatique) Commentaires t
 #### INDICATEUR 5.3 : Dispersion immobilière.
 
 <!-- tableau id=p040-t641 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,7 +987,7 @@ Commentaires techniques : les données concernant le Ministère des Affaires ét
 #### INDICATEUR 5.4 : Taux de dématérialisation des procédures
 
 <!-- tableau id=p041-t202 pages=41 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1043,10 +1014,8 @@ L’amélioration de la qualité, et de l’efficacité  et de l'efficience de l
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p042-t221 pages=42 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1091,10 +1060,8 @@ Ces crédits ont été pour partie annulés et pour partie dégelés en cours d�
 <!-- p. 44 -->
 <!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p044-t156 pages=44 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,7 +1107,7 @@ Le rapport entre la consommation et la répartition initiale du plafond d’empl
 MP : ministre plénipotentiaire CAE : conseiller des affaires étrangères SAE : secrétaire des affaires étrangères ASIC : attaché des systèmes d’information et de communication SCH : secrétaire de chancellerie SESIC : secrétaire des systèmes d’information et de communication ADJCH : adjoint de chancellerie ADJTEC : adjoint technique Par catégorie d’emplois : Les effectifs titulaires et CDI à l’administration centrale (catégorie G1) sont inférieurs de plus de 100 ETP à la répartition initiale du plafond d’emploi (soit une consommation de la dotation à hauteur de 96,8%), en particulier sur les programmes 105 et 151 ; en revanche, les programmes 185 et 209 emploient un nombre plus important de titulaires que ce qui était anticipé au moment de la construction du plafond d’emploi, et que ce qui figure dans la LFI 2007. La Direction des ressources humaines envoie des agents en renfort temporaire dans les postes à l’étranger pour pallier les vacances exceptionnelles de poste ou faire face à un surcroît temporaire de travail. Du fait de contraintes de gestion, ces ETPT sont décomptés en catégorie G1 (administration centrale). Un décompte dans la bonne catégorie accentuerait la sous-consommation de la catégorie G1 et la sur-consommation de la catégorie G2.
 
 <!-- tableau id=p045-t694 pages=45 -->
-Les missions de renfort à l’étranger effectuées en 2007 (tous programmes) se répartissent comme suit : ( en nombre de missions)
+- **Titre** : Les missions de renfort à l’étranger effectuées en 2007 (tous programmes) se répartissent comme suit : ( en nombre de missions)
 
 | Catégories d’agents | Congés de maternité | Congés maladie | Congés | Renforts consulaires | Postes vacants * | Renforts politiques | total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,10 +1125,8 @@ Les missions de renfort à l’étranger effectuées en 2007 (tous programmes) s
 
 En 2007, la DRH a envoyé 85 missions de renfort à l’étranger pour un total d’environ 200 mois, soit 16,59 ETP ; 7 missions ont été effectuées en administration centrale pour un total de 17 mois. Les missions ont été imputées sur les programmes 105, 151 ou 209, en fonction de l’objet de la mission effectuée à l’étranger. Les effectifs titulaires et CDI à l’étranger (catégorie G2) sont pour leur part supérieurs de près de 40 ETP à la répartition initiale du plafond d’emploi (soit une consommation de la dotation de 101,4%). Le programme 105 en consomme moins que sa dotation, le programme 151 en consomme plus que sa dotation, les deux autres programmes (185 et 209) s’équilibrent ; en effet, les effectifs des consulats à gestion simplifiée, dont l’imputation était initialement envisagée au programme 105, figurent depuis 2006 au programme 151. La surconsommation à l’échelle du plafond d’emploi équivaut à la surconsommation (par rapport aux dotations) au programme 209, dont l’encadrement titulaire a été progressivement renforcé ces dernières années. Les effectifs contractuels (administration centrale, étranger et vacations en centrale, constituent l’ensemble de la catégorie G3) sont inférieurs à la répartition initiale du plafond (soit une consommation de 96 % de la dotation), du fait de tous les programmes à l’exception du programme 151 (qui surconsomme sa dotation à hauteur de 20 ETP). Le principal facteur est celui du calibrage initial (ainsi, la sous-consommation de contractuels du programme 209 équivaut, en regard, à la surconsommation d’agents titulaires dans le réseau culturel et de coopération) ; s’y ajoute le transfert d’assistants techniques à l’AFD, initié dès 2005 et intervenu plus rapidement que ce que prévoyait la loi de finances. La consommation de militaires hors budget, catégorie G4, (coopération militaire et de défense, gendarmes gardes de sécurité) est extrêmement proche de la répartition initiale du plafond (soit une consommation de 99,8% de la dotation). Enfin, comme en 2006, la consommation d’agents de droit local (catégorie G5) est supérieure à la répartition initiale du plafond d’emploi (soit une consommation de 102,8% de la dotation) en raison d’une sur-évaluation de l’impact attendu du temps partiel. L’effectif permanent est cependant en nette décroissance au cours de l’année (de l’ordre de 110 ETP supprimés entre janvier et décembre). S’y ajoutent des vacations, partiellement saisonnières, qui représentent près de 4% de la consommation d’ETP de cette catégorie. La population d’ADL a diminué en 2007 en raison des externalisations de certains emplois et de la rationalisation du réseau (notamment en Amérique centrale et en Afrique). La surconsommation est plus marquée aux programmes 105 et 151, elle est inexistante au programme 185 et le programme 209 est en sous-consommation ; au-delà des questions de calibrage au moment du passage à la LOLF (et donc de l’intégration dans les effectifs budgétaires d’une population précédemment rémunérée sur des crédits de fonctionnement des services), des transferts sont intervenus à la faveur de mutualisations de moyens des services, le plus souvent vers le programme 105 (pool de chauffeurs, services administratifs et financiers uniques etc) depuis les autres programmes. Ce mouvement de transfert a vocation à se poursuivre. Certains agents (agents de service, d’accueil …) sont partagés entre les différents ministères au sein d’une même ambassade. Les quote-parts de ces personnels de droit local pris en charge par d’autres ministères sont de l’ordre d’une centaine en 2006 et d’environ 70 en 2007.
 
-#### Flux 2007
-
 <!-- tableau id=p046-t594 pages=46 -->
-Flux 2007
+- **Titre** : Flux 2007
 
 | Flux (agents 2007) | Départs | Arrivées | solde |
 | --- | --- | --- | --- |
@@ -1171,7 +1136,7 @@ Flux 2007
 | G5 | 600 | 500 | - 100 |
 | TOTAL |  |  | - 163 |
 
-* Les flux définitifs (recrutements, départ en retraite) d’agents titulaires sont intégralement imputés sur la catégorie G1. Commentaires : En l’état actuel des outils de gestion dont dispose le MAEE, il est difficile de présenter les flux par programme. Les flux sont présentés hors flux temporaires (vacations, congés de fin de campagne). Ils sont exprimés en nombre d’agents (l’effet calendrier est pris en compte dans le relevé mensuel de la consommation des ETP).
+- **Note** : * Les flux définitifs (recrutements, départ en retraite) d’agents titulaires sont intégralement imputés sur la catégorie G1. Commentaires : En l’état actuel des outils de gestion dont dispose le MAEE, il est difficile de présenter les flux par programme. Les flux sont présentés hors flux temporaires (vacations, congés de fin de campagne). Ils sont exprimés en nombre d’agents (l’effet calendrier est pris en compte dans le relevé mensuel de la consommation des ETP).
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1278,10 +1243,8 @@ La consommation des crédits du titre 2 s’établit à 95,95 % des crédits ouv
 <!-- p. 50 -->
 <!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p050-t150 pages=50 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1294,10 +1257,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 | Totaux Transferts de gestion |  | 8 732 | 8 485 |
 <!-- /tableau -->
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p050-t314 pages=50 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | + | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -1319,7 +1280,7 @@ Le ratio RH a été élaboré en 2006 dans le cadre d’un groupe de travail de 
 #### COUTS MOYENS PAR CATEGORIE D’EMPLOI
 
 <!-- tableau id=p051-t213 pages=51 -->
-Les coûts moyens d’emploi du programme (hors prestations sociales) sont les suivants :
+- **Titre** : Les coûts moyens d’emploi du programme (hors prestations sociales) sont les suivants :
 
 | Catégories d’emploi | Catégorie 21 | Catégorie 22 hors CAS | CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -1341,7 +1302,7 @@ Le montant de la cotisation employeur à la Caisse d’allocations familiales et
 Pour 2007, une enveloppe pour les mesures catégorielles de 3,8 M€ (hors CAS pensions) a été prévue pour le Ministère correspondant au retour de 50 % de la masse salariale des postes supprimés. Pour le programme 105, ces mesures s’élèvent à  2,49 M€. Le plan catégoriel de 2007 a permis, soit le financement de l’extension en année pleine de certaines mesures mises en œuvre en cours d’année 2006, soit le financement des mesures de 2007.
 
 <!-- tableau id=p051-t574 pages=51 -->
-2006 2007
+- **Titre** : 2006 2007
 
 | En M€ + 2 décimales | Exécution | Dont mesures nouvelles | Exécution | Dont mesures nouvelles |
 | --- | --- | --- | --- | --- |
@@ -1384,10 +1345,8 @@ Le montant de la contribution du programme 105 au CAS pensions s’élève à 72
 
 Le nombre de bénéficiaires de la prestation trajet domicile travail est en légère baisse, mais celle-ci est compensée par une légère hausse du coût moyen de la prestation. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-#### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p052-t564 pages=52 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 | Ratio d’efficience bureautique | Réalisation 2006 | Prévision 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -1426,10 +1385,8 @@ PDA : La DSI du MAEE a bien pris en considération que le nombre de PDA entre da
 <!-- p. 54 -->
 <!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t170 pages=54 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1461,10 +1418,8 @@ En l’absence d’un outil informatique de suivi, le montant des CP consommés 
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Coordination de l’action diplomatique
-
 <!-- tableau id=p055-t204 pages=55 -->
-ACTION n° 01 : Coordination de l’action diplomatique
+- **Titre** : ACTION n° 01 : Coordination de l’action diplomatique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,10 +1429,8 @@ ACTION n° 01 : Coordination de l’action diplomatique
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t353 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1507,7 +1460,7 @@ Les frais de réception connaissent une hausse liée à l’augmentation de l’
 Les frais de missions et de représentation s’établissent un niveau globalement conforme à la prévision de même que les autres frais liés au pilotage de l’action extérieure. Ainsi, les dépenses de la direction des Archives et de la Direction de la Communication et de l’Information restent contenues en dépit de l’accroissement des moyens consacrés au programme d’invitation des journalistes étrangers avec près de 200 journalistes invités en 2007. Les 15 % du « produit de la rémunération de certains services rendus par le MAE », revenant au programme 105, soit 15 467 €, ont été utilisés sur l’action 6 « soutien ».
 
 <!-- tableau id=p056-t241 pages=56 -->
-PAP 2007 Exécution 2007
+- **Titre** : PAP 2007 Exécution 2007
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1528,20 +1481,16 @@ PAP 2007 Exécution 2007
 
 A noter que les frais de justice, inscrits sur l’action 1, ont été exécutés sur l’action 6 pour un montant de 966 111 € en AE et en CP. En revanche, les actions d’information et de communication du Cabinet du Secrétaire d’Etat chargé des Affaires européennes, budgétées sur l’action 2, ont été exécutées sur l’action 1 pour un montant de 907 225 € en AE et 107 438 € en CP. Des marchés ont été lancés et engagés dans la perspective de la Présidence française de l’Union Européenne (1er juillet au 31 décembre 2008) qui donne déjà lieu à des campagnes et initiatives. En revanche, les CP utilisés en 2007 ne représentent que 107.438 €.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p056-t586 pages=56 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat |  | 1 |  |  |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p056-t682 pages=56 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1585,10 +1534,8 @@ Les subventions de la Direction de la Communication et de l’Information aux as
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t180 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1597,10 +1544,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les frais de mission du service de la PESC et de la direction de la coopération européenne qui, dans le PAP, étaient inclus dans l’action 1 ont été imputés sur l’action 2 pour 165 652 € en AE et 132 241 € en CP. Les frais de fonctionnement du secrétariat du conseil franco-allemand de sécurité et de défense représentent 24 066 € en AE et 23 751 € en CP. Les actions d’information et de communication du Cabinet du Secrétaire d’Etat chargé des Affaires européennes ont été exécutées sur l’action 1 pour un montant de 907 224 € en AE et de 107 438 € en CP alors que les crédits étaient prévus dans le PAP dans l’action 2.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t389 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1649,10 +1594,8 @@ Dans le PAP, 41.753.344 € ont été inscrits en AE et en CP pour les contribut
 | › Diverses autres contributions européennes | 556 094 | 655 494 |
 <!-- /tableau -->
 
-#### ACTION n° 04 : Contributions internationales
-
 <!-- tableau id=p059-t667 pages=59 -->
-ACTION n° 04 : Contributions internationales
+- **Titre** : ACTION n° 04 : Contributions internationales
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1665,10 +1608,8 @@ ACTION n° 04 : Contributions internationales
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t180 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1751,10 +1692,8 @@ Les crédits votés en LFI (192,79 M€) n’étaient pas suffisants pour faire 
 <!-- p. 62 -->
 <!-- entete-page: 62 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### ACTION n° 05 : Coopération militaire et de défense
-
 <!-- tableau id=p062-t328 pages=62 -->
-ACTION n° 05 : Coopération militaire et de défense
+- **Titre** : ACTION n° 05 : Coopération militaire et de défense
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1764,10 +1703,8 @@ ACTION n° 05 : Coopération militaire et de défense
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t478 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1781,7 +1718,7 @@ DÉPENSES DE FONCTIONNEMENT
 - les frais de fonctionnement de la Direction de la Coopération Militaire et de Défense (DCMD). L’exécution fait apparaître une consommation conforme à la prévision.
 
 <!-- tableau id=p062-t628 pages=62 -->
-PAP 2007 Exécution 2007
+- **Titre** : PAP 2007 Exécution 2007
 
 |  | AE = CP | AE | CP |
 | --- | --- | --- | --- |
@@ -1803,10 +1740,8 @@ En réalité, compte tenu de la réserve légale de 5%, la consommation en titre
 
 - d’une part, l’accroissement des dépenses de transport des coopérants militaires suite à la parution de l’arrêté du 20 décembre 2006 accordant à la majorité d’entre eux la prise en charge d’un voyage de congés administratifs, - d’autre part une évolution des postes d’attachés de défense dans quatre pays (Cambodge, Djibouti, Sénégal et Gabon) qui ont imposé la création de quatre postes de chefs de détachement de coopération militaire et de défense qu’il a fallu entièrement équiper.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p063-t225 pages=63 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1815,10 +1750,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Une dépense de 42 838 € a été imputée sur titre 5 (AE et CP). Elle correspond à l’achat de trois véhicules de service pour un coopérant militaire dans trois postes (Pologne, Bulgarie et Djibouti). L’immatriculation par l’armée locale du véhicule, destiné à être remis au pays partenaire à l’achèvement du projet, n’a pas pu être réalisée ; l’achat n’a donc pas pu être imputé sur titre 6.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p063-t371 pages=63 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1902,10 +1835,8 @@ Au Tchad, la création, au second semestre 2007, d’une unité de cavalerie –
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p066-t180 pages=66 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2029,7 +1960,7 @@ La sécurité active concerne les effectifs de gendarmes et de policiers mis en 
 Les dépenses consacrées à la sécurité active ont été fortement majorées par rapport à la prévision. Cet écart est justifié par la nécessité de renforcer les équipes de policiers et de gendarmes principalement dans quatre postes diplomatiques : Bagdad, Kaboul, Beyrouth et Alger. D’autres postes ont nécessité la mise en place de renforts soit pour tenir compte de l’évolution de la menace, soit pour renforcer la sécurité active pendant la période où sont réalisés des travaux de sécurité passive.
 
 <!-- tableau id=p068-t615 pages=68 -->
-DÉPENSES D’ACTION SOCIALE
+- **Titre** : DÉPENSES D’ACTION SOCIALE
 
 | Action sociale | PAP 2007 › AE | PAP 2007 › CP | Exécuté 2007 › AE | Exécuté 2007 › CP |
 | --- | --- | --- | --- | --- |
@@ -2140,10 +2071,8 @@ Applications : Le développement d’une application de contrôle de gestion a �
 | Total | 17 977 418 | 9 646 600 | 3 290 546 | 4 857 305 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p071-t396 pages=71 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2168,7 +2097,7 @@ La disponibilité de crédits prévus au titre des dépenses d’informatique a 
 <!-- entete-page: 72 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p072-t139 pages=72 -->
-Les principales opérations immobilières réalisées en France et surtout à l’étranger sont les suivantes :
+- **Titre** : Les principales opérations immobilières réalisées en France et surtout à l’étranger sont les suivantes :
 
 | Immobilier (titre 5) | PAP 2007 › AE | PAP 2007 › CP | Exécuté 2007 › AE | Exécuté 2007 › CP |
 | --- | --- | --- | --- | --- |
@@ -2243,10 +2172,8 @@ Les dépenses d’équipement de l’administration centrale (250 000 € en AE 
 | Crédits de paiement 308 787 330 125 456 295 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 434 243 625 | 283 268 917 | 121 087 829 | 404 356 746 |
 <!-- /tableau -->
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p073-t593 pages=73 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2284,7 +2211,7 @@ L’action 7 comprend à la fois des règlements relatifs au fonctionnement des 
 - 589 051 € : déplacements ministériels 3 723 501 € ont également été exécutés pour le compte des services extérieurs du Ministère de la Défense, dont 560 447 € en titre 5 (transfert depuis le programme 144 par décret n° 2007-1278 du 27 août 2007). L’exécution 2007 s’établit comme suit :
 
 <!-- tableau id=p074-t421 pages=74 -->
-PAP 2007 Exécution 2007
+- **Titre** : PAP 2007 Exécution 2007
 
 |  | AE= CP | AE | CP |
 | --- | --- | --- | --- |
@@ -2314,10 +2241,8 @@ Les frais de mises en route et de déménagement, initialement budgétés sur l�
 
 L’exécution des dépenses de fonctionnement a été globalement conforme à la prévision. La consommation des postes est difficile à prévoir car elle résulte pour partie de décisions politiques (ouvertures), réglementaires (voyages statutaires) ou de contingences locales (hausse des loyers dans les pays émergents, taxes locales..) intervenues tardivement, sans compter les accidents (incendie…) nécessitant de mobiliser immédiatement des moyens importants. En 2007, le taux de change favorable a toutefois permis de satisfaire l’essentiel des demandes des postes. Certains postes de dépenses ont été plus importants que prévu (sécurité, achats d’équipements < 10 000 €, fonctionnement courant, achat de matériels et de fournitures en centrale) tandis que d’autres ont été inférieurs à la prévision (entretien immobilier, locations, contrats de gardiennage) Les dépenses de fonctionnement courant (énergie, téléphone et internet, frais de bureau, charges de copropriété et charges locatives, journaux et documentation, frais de valise et transport de matériel..) ont été supérieures à la prévision, même si certaines dépenses initialement budgétées en titre 5 (entretien et fonctionnement du parc automobile) ont été exécutées en titre 3. Les achats d’équipement < 10 000 € (regroupant achat de matériel et de mobilier) dépassent de plus de 2 M€ les prévisions. Les restrictions budgétaires se reportent principalement sur cette rubrique variable lors de la préparation des budgets, mais la pratique montre que ce poste est très sollicité. Les dépenses de sécurité sont décidées et suivies par le service de la sécurité diplomatique qui a obtenu en cours d’année un abondement de sa dotation. Elles ont plus que doublé par rapport aux prévisions en raison de l’évolution du contexte sécuritaire de nos postes à l’étranger. L’exécution est légèrement supérieure aux prévisions pour les commandes en France, les dépenses de consommables informatiques ainsi que les dépenses de formation. En revanche, les coûts de gardiennage ont été inférieurs à ceux initialement budgétés, l’externalisation de cette fonction s’étant ralentie et surtout ayant concerné des zones géographiques où les prix pratiqués par les sociétés de gardiennage sont peu élevés. Pour partie également l’évolution favorable du taux du dollar a contribué à limiter cette hausse. De même, les travaux d’entretien ont été moins élevés que prévu. Il s’agit d’une rubrique difficile à budgéter car y sont imputées des dépenses souvent urgentes et non programmées. Les crédits alloués aux locations se sont établis à un niveau légèrement inférieur aux prévisions, en raison principalement de l’évolution favorable du taux du dollar. Enfin, les frais de représentation (qui n’intègrent en exécution ni les frais de tournées ni les frais de manifestations inclus dans la rubrique frais de fonctionnement) sont restés dans leur enveloppe et les voyages et missions estimés à 8 M€ ont été inférieurs à la prévision en raison du taux de change favorable du dollar qui a compensé le surcoût lié à la prise en charge de voyages pour concours. Les fonds de concours attendus (15% du produit des prélèvements effectués sur les émoluments des personnels du ministère et des établissements d’enseignement logés par l’Etat à l’étranger et 30% du produit des recettes perçues au titre de la location d’immeubles diplomatiques et consulaires situés à l’étranger) ont été en partie consommés sur l’action 6.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p075-t736 pages=75 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2419,10 +2344,8 @@ Réseau diplomatique
 <!-- p. 78 -->
 <!-- entete-page: 78 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2007 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p078-t147 pages=78 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2499,10 +2422,8 @@ L’écart total de +102,7 M€ entre la LFI 2007 (1 457 M€) et l’exécution
 <!-- p. 80 -->
 <!-- entete-page: 80 Action de la France en Europe et dans le monde Programme n° 105 ANALYSE DES COÛTS PLR 2007 -->
 
-#### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p080-t143 pages=80 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2672,10 +2593,8 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p089-t254 pages=89 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2694,10 +2613,8 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 | Totaux des AE consommées |  |  | 91 239 178 | 317 271 046 | 145 000 | 67 222 069 | 475 877 293 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t507 pages=89 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2721,10 +2638,8 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p090-t255 pages=90 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2740,10 +2655,8 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 | Totaux des AE consommées |  |  | 90 584 166 | 355 931 732 | 450 | 64 477 746 |  | 510 994 094 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p090-t470 pages=90 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2781,10 +2694,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 92 -->
 <!-- entete-page: 92 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p092-t237 pages=92 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2810,10 +2721,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p092-t653 pages=92 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2827,20 +2736,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE DÉPENSES ACCIDENTELLES
-
 <!-- tableau id=p093-t274 pages=93 -->
-DÉCRET DE DÉPENSES ACCIDENTELLES
+- **Titre** : DÉCRET DE DÉPENSES ACCIDENTELLES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 14/12/2007 | 3 200 000 |  | 3 200 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p093-t369 pages=93 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2850,20 +2755,16 @@ DÉCRET DE TRANSFERT
 | Totaux | 200 |  | 200 |  | 56 901 |  | 56 901 |  |
 <!-- /tableau -->
 
-#### DÉCRET DE VIREMENT
-
 <!-- tableau id=p093-t510 pages=93 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 19/11/2007 |  |  |  |  |  | 1 000 000 |  | 1 000 000 |
 <!-- /tableau -->
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p093-t606 pages=93 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2872,10 +2773,8 @@ DÉCRET D’AVANCE
 | Totaux |  |  |  |  |  | 2 535 558 |  | 2 209 758 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p093-t735 pages=93-94 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2887,10 +2786,8 @@ ARRÊTÉ DE REPORT
 <!-- p. 94 -->
 <!-- entete-page: 94 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p094-t218 pages=94 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2908,20 +2805,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Totaux | 395 624 | 439 292 | 395 624 | 439 292 |  |  |  |  |
 <!-- /tableau -->
 
-#### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p094-t455 pages=94 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  |  |  |  |  | 1 727 759 |  | 1 747 759 |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p094-t550 pages=94 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2933,10 +2826,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p095-t236 pages=95 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2982,7 +2873,7 @@ ACTION n° 05 : Service public d’enseignement à l’étranger
 #### INDICATEUR 1.1 : Nombre d’élèves et d’étudiants inscrits dans les sections scolaires bilingues, dans les filières universitaires francophones et dans les établissements culturels
 
 <!-- tableau id=p097-t274 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3004,7 +2895,7 @@ Dans les pays relevant du programme 185, sept établissements culturels ont ét�
 #### INDICATEUR 1.2 : Nombre de candidats aux certifications et tests de langue française
 
 <!-- tableau id=p098-t229 pages=98 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3023,7 +2914,7 @@ L’objectif 1 « Promouvoir la langue française » a pour but de développer l
 #### INDICATEUR 2.1 : Montant des ventes de programmes audiovisuels, de livres, de disques et de films français
 
 <!-- tableau id=p100-t221 pages=100 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3042,13 +2933,13 @@ Berlin peut illustrer les efforts menés par le réseau pour développer la pré
 #### INDICATEUR 3.1 : Nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français
 
 <!-- tableau id=p101-t503 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’étudiants étrangers inscrits en master et doctorat de l’enseignement supérieur français | Nombre | 29 580 | 30 395 | 31 200 | 31 150 | 31 250 * | 32 100 |
 
-* : extrapolation en attente des chiffres 2007 communiqués par le MESR en juin 2008. Commentaires techniques : Le réalisé 2007 sera transmis début juin 2008 par le Ministère de l’Enseignement Supérieur et de la Recherche. Le chiffre indiqué correspond donc à une extrapolation partant du principe que le nombre de diplômes de niveau Master progressera de 3% et le nombre de diplômes de niveau Doctorat de 2% par rapport à 2006. Pour l’année universitaire 2005-2006, les données communiquées par le MESR étaient, pour la première fois, présentées selon le nouveau système Licence/Master/Doctorat. Les effectifs des années précédentes étaient comptabilisés en 1er, 2ème et 3ème cycle, ce qui rendait difficile une estimation de l’évolution. C’est pourquoi, à présent que la comparaison entre 2005 et 2006 est possible, l’estimation à la mi-2007 est supérieure aux chiffres indiqués dans la colonne « prévision PAP 2007 ». Le Département a développé les outils suivants pour accroître la mobilité des étudiants étrangers de niveau Master et Doctorat :
+- **Note** : * : extrapolation en attente des chiffres 2007 communiqués par le MESR en juin 2008. Commentaires techniques : Le réalisé 2007 sera transmis début juin 2008 par le Ministère de l’Enseignement Supérieur et de la Recherche. Le chiffre indiqué correspond donc à une extrapolation partant du principe que le nombre de diplômes de niveau Master progressera de 3% et le nombre de diplômes de niveau Doctorat de 2% par rapport à 2006. Pour l’année universitaire 2005-2006, les données communiquées par le MESR étaient, pour la première fois, présentées selon le nouveau système Licence/Master/Doctorat. Les effectifs des années précédentes étaient comptabilisés en 1er, 2ème et 3ème cycle, ce qui rendait difficile une estimation de l’évolution. C’est pourquoi, à présent que la comparaison entre 2005 et 2006 est possible, l’estimation à la mi-2007 est supérieure aux chiffres indiqués dans la colonne « prévision PAP 2007 ». Le Département a développé les outils suivants pour accroître la mobilité des étudiants étrangers de niveau Master et Doctorat :
 <!-- /tableau -->
 
 - Mise en place de masters conjoints avec la Grèce, l’Espagne et prochainement avec l’Autriche, la Pologne et la République Tchèque,
@@ -3063,7 +2954,7 @@ Berlin peut illustrer les efforts menés par le réseau pour développer la pré
 #### INDICATEUR 3.2 : Qualité des projets éligibles aux programmes scientifiques bilatéraux
 
 <!-- tableau id=p102-t154 pages=102 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3075,7 +2966,7 @@ Commentaires techniques : L’indicateur est calculé en divisant le nombre de p
 #### INDICATEUR 3.3 : Part des jumelages institutionnels de la Commission européenne remportés par les opérateurs français
 
 <!-- tableau id=p102-t446 pages=102 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3099,7 +2990,7 @@ Les données transmises par le Ministère de l’enseignement Supérieur et de l
 #### INDICATEUR 4.1 : Nombre de visiteurs du site de l’ADIT dédié à la base de connaissances produites par les services scientifiques
 
 <!-- tableau id=p104-t221 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3111,7 +3002,7 @@ Sources des données : ADIT (Agence pour la diffusion de l'information technolog
 #### INDICATEUR 4.2 : Taux d’autofinancement des établissements culturels
 
 <!-- tableau id=p104-t476 pages=104 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3127,7 +3018,7 @@ Commentaires techniques : Numérateur : Le chiffre d'affaires, soit les Ventes d
 #### INDICATEUR 4.3 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
 <!-- tableau id=p105-t191 pages=105 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3150,7 +3041,7 @@ L’autofinancement global connaît en 2007 une augmentation de plus d’un poin
 #### INDICATEUR 5.1 : Nombre et répartition des élèves français (dont boursiers), nationaux et étrangers tiers dans les établissements d’enseignement français à l’étranger
 
 <!-- tableau id=p107-t599 pages=107-108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3171,7 +3062,7 @@ Sources des données : AEFE Commentaires techniques : Le périmètre des établi
 #### INDICATEUR 5.2 : Taux de réussite au baccalauréat
 
 <!-- tableau id=p108-t343 pages=108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3183,7 +3074,7 @@ Sources des données : AEFE Commentaires techniques : Analyse des résultats : N
 #### INDICATEUR 5.3 : Part des ressources propres dans les ressources des établissements français à l’étranger.
 
 <!-- tableau id=p108-t538 pages=108 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3195,7 +3086,7 @@ Sources des données : AEFE Commentaires techniques : La part des ressources pro
 #### INDICATEUR 5.4 : Coût moyen par élève pour l’Etat
 
 <!-- tableau id=p108-t719 pages=108 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3216,10 +3107,8 @@ Le nombre d’élèves scolarisés dans les établissements d’enseignement fra
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p110-t224 pages=110 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3237,13 +3126,11 @@ Le nombre d’élèves scolarisés dans les établissements d’enseignement fra
 | Totaux des crédits consommés |  |  | 91 239 178 | 384 638 115 | 475 877 293 | 91 239 178 | 384 831 630 | 476 070 808 |
 | Crédits consommés - crédits ouverts |  |  | -2 479 485 | -165 171 | -2 644 656 | -2 479 485 | -744 306 | -3 223 791 |
 
-(*) hors FDC et ADP pour les montants de la LFI
+- **Note** : (*) hors FDC et ADP pour les montants de la LFI
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p110-t522 pages=110 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3280,10 +3167,8 @@ Le programme 185 consomme en moyenne 1.316,71 ETP pour une dotation de 1.350 ETP
 
 La consommation des crédits du titre 2 s’établit à 97,35 % des crédits ouverts (LFI ajustée des ouvertures et annulations), en cohérence avec la consommation des ETPT à 97.5 %. La sous-consommation des crédits par rapport aux crédits ouverts s’élève à 2 479 485 €  (soit 2,65%). Elle résulte de la sous-consommation des crédits de rémunération des personnels de droit local (0,20 M€), et d’une sur-estimation de la prévision des dépenses hors-psop (hors ADL). La masse salariale des agents de droit local des EAF de la catégorie « établissements culturels » s’élève sur le programme 185 à 31,8 M€. Cette donnée n’est pas disponible pour les EAF de la catégorie « centres de recherche ».
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p111-t480 pages=111 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -3294,10 +3179,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 | Totaux Transferts de gestion |  | 1 350 | 1 317 |
 <!-- /tableau -->
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p111-t632 pages=111 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | + | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -3319,7 +3202,7 @@ Le ratio RH a été élaboré en 2006 dans le cadre d’un groupe de travail de 
 #### COUTS MOYENS PAR CATEGORIE D’EMPLOI
 
 <!-- tableau id=p112-t537 pages=112 -->
-Les coûts moyens d’emploi du programme (hors prestations sociales) sont les suivants :
+- **Titre** : Les coûts moyens d’emploi du programme (hors prestations sociales) sont les suivants :
 
 | Catégories d’emploi | Catégorie 21 | Catégorie 22 hors CAS | CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -3344,7 +3227,7 @@ Le montant de la cotisation employeur à la Caisse d’allocations familiales et
 Pour 2007, une enveloppe pour les mesures catégorielles de 3,8 M€ (hors CAS pensions) a été prévue pour le Ministère correspondant au retour de 50 % de la masse salariale des postes supprimés. Pour le programme 185, ces mesures s’élèvent à 0,67 M€. Le plan catégoriel de 2007 a permis, soit le financement de l’extension en année pleine de certaines mesures mises en œuvre en cours d’année 2006, soit le financement des mesures de 2007.
 
 <!-- tableau id=p113-t301 pages=113 -->
-2006 2007
+- **Titre** : 2006 2007
 
 | En M€ + 2 décimales | Exécution | Dont mesures nouvelles | Exécution | Dont mesures nouvelles |
 | --- | --- | --- | --- | --- |
@@ -3376,10 +3259,8 @@ Le montant de la contribution du programme 185 au CAS pensions s’élève à 11
 <!-- p. 114 -->
 <!-- entete-page: 114 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p114-t170 pages=114 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3409,10 +3290,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Animation du réseau
-
 <!-- tableau id=p115-t204 pages=115 -->
-ACTION n° 01 : Animation du réseau
+- **Titre** : ACTION n° 01 : Animation du réseau
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3422,10 +3301,8 @@ ACTION n° 01 : Animation du réseau
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p115-t353 pages=115 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3436,10 +3313,8 @@ Le différentiel entre AE et CP s’explique par des commandes passées en 2007 
 
 #### Les grands dispositifs
 
-##### La Communication
-
 <!-- tableau id=p115-t490 pages=115 -->
-La Communication
+- **Titre** : La Communication
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3482,10 +3357,8 @@ Au titre de l'année  2007, deux évaluations ont été réalisées sur le progr
 
 Les frais de voyage pour installation, les indemnités de changement de résidence (ICR), les frais de voyage pour congés annuels, ainsi que pour ruptures d’établissement des assistants techniques (AT) et personnels expatriés des alliances françaises et de leurs ayants-droit, initialement prévus pour un montant de 814 077 € sur les actions 2 et 4, ont tous été imputés en action1. Pour 2007, le montant des frais de missions, voyages, congés et ruptures d’établissement des Postes et des Directions centrales, s’élève à 1 291 526€. A cela s’ajoutent les indemnités de changement de résidence à hauteur de 362 035€. Le reste des crédits concerne le fonctionnement des postes et de l’administration Centrale (657 353€), ainsi que des dépenses informatiques (181 176€). L’écart entre la prévision LFI et la consommation s’explique principalement par l’imputation des ICR, congés et ruptures d’établissement sur l’action 1.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p116-t535 pages=116 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement |
 | --- | --- | --- |
@@ -3497,10 +3370,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Ces crédits concernent des prestations informatiques en faveur de l’AEFE, assurées par la Direction des Services Informatiques du MAEE.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p116-t694 pages=116 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3512,10 +3383,8 @@ Ce montant correspond à un retrait d’engagement sur une opération 2007 sold�
 <!-- p. 117 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 117 -->
 
-#### ACTION n° 02 : Langue et culture française, diversité linguistique et culturelle
-
 <!-- tableau id=p117-t147 pages=117 -->
-ACTION n° 02 : Langue et culture française, diversité linguistique et culturelle
+- **Titre** : ACTION n° 02 : Langue et culture française, diversité linguistique et culturelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3525,10 +3394,8 @@ ACTION n° 02 : Langue et culture française, diversité linguistique et culture
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p117-t297 pages=117 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement C › Prévision LFI | Autorisations d’engagement C › Consommation | rédits de paiement › Prévision LFI | rédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3541,10 +3408,8 @@ Le différentiel entre AE et CP s’explique par des commandes passées en 2007 
 
 #### Les grands dispositifs
 
-##### Les dotations de fonctionnement des EAF :
-
 <!-- tableau id=p117-t446 pages=117 -->
-Les dotations de fonctionnement des EAF :
+- **Titre** : Les dotations de fonctionnement des EAF :
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3566,10 +3431,8 @@ Les crédits ont été versés dans leur totalité pour les activités et le fon
 <!-- p. 118 -->
 <!-- entete-page: 118 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-##### Le soutien aux actions de coopération culturelle :
-
 <!-- tableau id=p118-t142 pages=118 -->
-Le soutien aux actions de coopération culturelle :
+- **Titre** : Le soutien aux actions de coopération culturelle :
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3579,10 +3442,8 @@ Le soutien aux actions de coopération culturelle :
 
 2 302 677€ au titre du soutien, non initialement budgété en LFI ont été consommés sur l’action 2. Ces crédits, utilisés principalement par les Postes, ont permis d’appuyer les actions culturelles par des publications, des achats de livres, des travaux d’impression, des achats d’études, des manifestations culturelles, etc. La très grande variété des opérations et le grand nombre des opérateurs concernés (postes et administration centrale) ne permettent pas de donner une information homogène et détaillée pour cette rubrique. Des opérations exemplaires sont données à titre d’illustration. Enfin, les frais de voyage pour installation, les indemnités de changement de résidence, les frais de voyage pour congés annuels, ainsi que pour ruptures d’établissement des assistants techniques (AT) et personnels expatriés des Alliances françaises et de leurs ayants-droit, initialement prévus sur l’action 2 pour un montant de 676 070€, ont tous été imputés en action1 (cf. supra).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p118-t388 pages=118 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3595,10 +3456,8 @@ Le différentiel entre AE et CP s’explique par des commandes passées en 2007 
 
 #### Les grands dispositifs Transferts aux ménages
 
-##### Bourses et stages
-
 <!-- tableau id=p118-t591 pages=118 -->
-Bourses et stages
+- **Titre** : Bourses et stages
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3622,10 +3481,8 @@ La totalité des crédits prévus pour les missions et les invitations a été c
 
 #### Transferts aux autres collectivités
 
-##### Transferts dans le domaine audiovisuel
-
 <!-- tableau id=p119-t191 pages=119 -->
-Transferts dans le domaine audiovisuel
+- **Titre** : Transferts dans le domaine audiovisuel
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3650,7 +3507,7 @@ Dans le cadre du plan pluriannuel pour le français, plusieurs actions ont été
 <!-- entete-page: 120 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p120-t194 pages=120 -->
-Les opérations dans le domaine culturel ont été principalement menées dans les postes avec les saisons françaises qui se sont tenues à travers le monde. Transferts aux entreprises
+- **Titre** : Les opérations dans le domaine culturel ont été principalement menées dans les postes avec les saisons françaises qui se sont tenues à travers le monde. Transferts aux entreprises
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3669,10 +3526,8 @@ Les subventions des postes à certaines institutions culturelles et des commande
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p120-t476 pages=120 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3684,10 +3539,8 @@ Le différentiel entre AE et CP s’explique par des commandes passées en 2007 
 
 #### Les grands dispositifs
 
-##### Les dotations de fonctionnement aux EAF :
-
 <!-- tableau id=p120-t624 pages=120 -->
-Les dotations de fonctionnement aux EAF :
+- **Titre** : Les dotations de fonctionnement aux EAF :
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3718,10 +3571,8 @@ En 2007, Campus France a reçu 1.590.000 euros du MAE comme subvention : il s’
 
 872 859€ au titre du soutien, non initialement budgétés en LFI ont été consommés sur l’action 4. Ces crédits concernent principalement des publications scientifiques, l’organisation de colloques et de séminaires ainsi que les honoraires d’interprètes. Les frais de voyage pour installation, les indemnités de changement de résidence, les frais de voyage pour congés annuels ainsi que pour les ruptures d’établissement des assistants techniques (AT) et des personnels expatriés des Alliances françaises et de leurs ayants-droit, initialement prévus pour un montant de 138 007€ sur l’action 4, ont été imputés en action1 (cf supra).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p121-t518 pages=121 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3735,10 +3586,8 @@ Le différentiel entre AE et CP s’explique par des commandes passées en 2007 
 
 #### Les grands dispositifs Transferts aux ménages
 
-##### Bourses et assimilés :
-
 <!-- tableau id=p121-t730 pages=121 -->
-Bourses et assimilés :
+- **Titre** : Bourses et assimilés :
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3772,7 +3621,7 @@ Moyen Orient
 Pays entrés dans l'UE après 2004
 
 <!-- tableau id=p122-t470 pages=122 -->
-N.B. La répartition ci-dessus inclut les boursiers des actions 2 et 4 du programme 185 Echanges d’expertises :
+- **Titre** : N.B. La répartition ci-dessus inclut les boursiers des actions 2 et 4 du programme 185 Echanges d’expertises :
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3796,10 +3645,8 @@ Les Programmes d’échanges scientifiques prévus initialement dans la rubrique
 
 #### Transferts aux autres collectivités
 
-##### Coopération avec les ONG:
-
 <!-- tableau id=p123-t165 pages=123 -->
-Coopération avec les ONG:
+- **Titre** : Coopération avec les ONG:
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3812,7 +3659,7 @@ Quatre programmes ont été financés par la Mission d’appui à l’action int
 - le programme concentré «enfance » Procopil, en Roumanie, pour 600 000€ , - le programme européen pour le développement d’initiatives locales pour l’inclusion des Roms et des voyageurs (Roumanie et Bulgarie) pour 155 000€, - le programme de renforcement du système médiation sanitaire rom en Roumanie pour 73 500€, - l’assistance technique pour l’amélioration de la participation des représentants syndicaux de Bulgarie et de Roumanie aux comités d’entreprises européens : 56 400 €.
 
 <!-- tableau id=p123-t371 pages=123 -->
-Les crédits non consommés ont été redéployés en faveur des postes. Autres transferts ( dont dotations pour opérations aux EAF) :
+- **Titre** : Les crédits non consommés ont été redéployés en faveur des postes. Autres transferts ( dont dotations pour opérations aux EAF) :
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3845,10 +3692,8 @@ La très grande variété des opérations et le grand nombre des opérateurs con
 
 #### Transferts aux collectivités territoriales
 
-##### Coopération avec les collectivités territoriales:
-
 <!-- tableau id=p124-t169 pages=124 -->
-Coopération avec les collectivités territoriales:
+- **Titre** : Coopération avec les collectivités territoriales:
 
 |  | Montant prévision LFI 2007 | Montant consommé en 2007 | Ecart |
 | --- | --- | --- | --- |
@@ -3884,10 +3729,8 @@ Certains crédits prévus dans la catégorie de « transferts aux autres collect
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p124-t693 pages=124 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3897,10 +3740,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 125 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 185 Rayonnement culturel et scientifique 125 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p125-t150 pages=125 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3914,10 +3755,8 @@ Entièrement consacrée à l’appui apporté à la présence française scolair
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p126-t221 pages=126 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3927,10 +3766,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 325 867 192 | 325 867 192 | 290 338 271 | 290 338 271 | 312 220 922 | 312 220 922 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p126-t396 pages=126 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 (RAP) | Prévision 2007 (Budget prévisionnel) | Réalisation 2007 (Compte financier) |
 | --- | --- | --- | --- |
@@ -3941,10 +3778,8 @@ CONSOLIDATION DES EMPLOIS
 
 Précisions méthodologiques : En prévisions 2007 : 6 638 dont 6 514 décomptés en ETP pour l’AEFE. En exécution 2007 : 6 410 dont 6 288 décomptés en ETP pour l’AEFE. La colonne « rémunérés par le programme » du tableau ci-dessous en réalisation 2007 comprend 1 MAD du MAEE pour CampusFrance (ex-Edufrance) et 5,46 MAD du MAEE pour CulturesFrance (ex-AFAA-ADPF).
 
-#### EMPLOIS DES OPERATEURS
-
 <!-- tableau id=p126-t587 pages=126 -->
-EMPLOIS DES OPERATEURS
+- **Titre** : EMPLOIS DES OPERATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3964,10 +3799,9 @@ EMPLOIS DES OPERATEURS
 
 #### AGENCE DE PROMOTION DES FORMATIONS ET DES ÉCHANGES ÉDUCATIFS ET SCIENTIFIQUES (EDUFRANCE)
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p127-t263 pages=127 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p127-t263 pages=127 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3989,7 +3823,7 @@ Le montant de la subvention indiquée dans la colonne LFI 2007 (313K€) ne tien
 #### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p127-t570 pages=127 -->
-Prévision 2007 (En milliers d’euros)
+- **Titre** : Prévision 2007 (En milliers d’euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -4018,10 +3852,8 @@ En ce qui concerne les ressources propres, l’écart avec le budget primitif ti
 
 Les 70 K€ restant en écart négatif avaient été anticipés par  DM pour 105 K€ sur les contrats internationaux (119 K€ en exécution).
 
-#### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p128-t212 pages=128 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévisions 2007 › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -4034,10 +3866,8 @@ Cette répartition ne comprend pas les comptes 681 et 687 Commentaires sur les �
 
 L'écart négatif de 944K€ sur les dépenses tient principalement à l'écart sur les programmes de sélection et d'accueil d'étudiants qui s'élève à 997K€ en concordance avec l'écart sur les recettes de ces programmes. Conformément également avec les écarts de recettes (recettes perçues des établissements et autres contributeurs aux manifestations et contrats internationaux), les dépenses de promotion présentent un écart positif de 126K€. Enfin, le dernier écart représentatif est celui négatif sur les frais de personnel s'élevant à 69K€. Il est dû pour 29 K€ à la non-utilisation de la ligne ajustement qu'il est demandé d'inscrire dans le budget des opérateurs, pour 15K€ à divers mouvements sur le personnel (taux de charges, absences maladie...), pour 10K€ au non versement de vacations en 2007 et pour 14K€ à des différences sur le hors-salaire (formation, médecine du travail…)
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p128-t462 pages=128 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -4059,10 +3889,9 @@ Emplois rémunérés par l’opérateur : Il convient de majorer la réalisation
 
 #### AGENCE POUR L’ENSEIGNEMENT FRANÇAIS À L’ÉTRANGER
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p129-t194 pages=129 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p129-t194 pages=129 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4079,10 +3908,8 @@ FINANCEMENT DE L’ÉTAT
 
 Précisions méthodologiques : sur le programme 185, le détail des transferts en titre 6 (363 k€) ont été effectués en action 02 pour 27 k€ ( qui correspond à des réserves parlementaires du Sénat) et en action 04 pour 336 k€ (qui correspond à une partie du transfert des bourses Major).
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p129-t460 pages=129 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -4093,10 +3920,8 @@ RESSOURCES DE L’OPÉRATEUR
 
 Données issues du BP 2007 après agrégation agence +EGD Commentaires sur les écarts : L’écart sur les ressources de l’Etat provient : pour + 5 M€, de l’abondement du programme 151 (bourses) afin de prendre en compte la gratuité en classe de terminale pour – 3,8 M€, d’une partie de la réserve légale non dégelée pour + 2,07 M€, du transfert à l’AEFE de la gestion des bourses Major pour + 368 K€, des réserves parlementaires (Sénat) pour + 235 K€, de remboursement de personnels mis à disposition de l’Ecole Centrale de Pékin pour – 145 K€,  de la participation de l’AEFE aux dépenses d’infrastructure et de communications téléphoniques du Département.
 
-#### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p129-t747 pages=129 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévisions 2007 › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -4109,7 +3934,7 @@ En prévision 2007, le compte 68 était comptabilisé dans cette ventilation
 <!-- entete-page: 130 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p130-t159 pages=130 -->
-Commentaires techniques : Les prévisions comprenaient 1,1 M€ de dépenses  d’investissement  pour le siège et 6,9 M€ pour les EGD
+- **Titre** : Commentaires techniques : Les prévisions comprenaient 1,1 M€ de dépenses  d’investissement  pour le siège et 6,9 M€ pour les EGD
 
 | Exécution 2007 › Personnel | Fonctionnement | Investissement | (en milliers d'euros) › Total |
 | --- | --- | --- | --- |
@@ -4122,10 +3947,8 @@ En exécution, cette répartition ne comprend plus le compte 68. Le montant des 
 
 - EGD : 13,1 M€ soit un écart de 7 M€ correspondant à des dépenses diverses pour des besoins identifiés en cours d’exercice répartis sur l’ensemble des établissements.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p130-t320 pages=130 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -4144,10 +3967,9 @@ Titulaires : Détachés sur des postes de contractuels Données restituées en E
 
 #### PENSÉE FRANÇAISE
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p130-t649 pages=130-131 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p130-t649 pages=130-131 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4170,7 +3992,7 @@ Commentaires techniques : L’action 01 « Animation du réseau »  de l’archi
 #### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p131-t550 pages=131 -->
-Prévision 2007 (En milliers d’euros)
+- **Titre** : Prévision 2007 (En milliers d’euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -4190,7 +4012,7 @@ La ventilation des ressources de l'opérateur n'a donc pas été effectuée selo
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p132-t274 pages=132 -->
-Prévisions 2007 (En milliers d’euros)
+- **Titre** : Prévisions 2007 (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -4207,10 +4029,8 @@ In ves tis se m ent
 
 5 92 7 22 70 8 2 8 7 7 5
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p132-t525 pages=132 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -4281,10 +4101,8 @@ Service public d’enseignement à l’étranger
 <!-- p. 134 -->
 <!-- entete-page: 134 Rayonnement culturel et scientifique Programme n° 185 ANALYSE DES COÛTS PLR 2007 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p134-t147 pages=134 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -4467,10 +4285,8 @@ délai de traitement d’une demande de visa.
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p145-t254 pages=145 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4487,10 +4303,8 @@ délai de traitement d’une demande de visa.
 | Totaux des AE consommées |  |  | 189 309 410 | 66 191 524 | 7 256 263 | 71 742 311 | 334 499 508 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p145-t479 pages=145 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4512,10 +4326,8 @@ délai de traitement d’une demande de visa.
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p146-t255 pages=146 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4529,10 +4341,8 @@ délai de traitement d’une demande de visa.
 | Totaux des AE consommées |  |  | 189 142 782 | 79 511 482 | 4 153 928 | 10 740 275 |  | 283 548 467 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p146-t441 pages=146 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4567,10 +4377,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 148 -->
 <!-- entete-page: 148 Français à l’étranger et étrangers en France Programme n° 151 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p148-t237 pages=148 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4595,10 +4403,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p148-t648 pages=148 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4612,20 +4418,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE DÉPENSES ACCIDENTELLES
-
 <!-- tableau id=p149-t274 pages=149 -->
-DÉCRET DE DÉPENSES ACCIDENTELLES
+- **Titre** : DÉCRET DE DÉPENSES ACCIDENTELLES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 14/12/2007 | 1 100 000 |  | 1 100 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p149-t369 pages=149 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4634,20 +4436,16 @@ DÉCRET DE TRANSFERT
 | Totaux | 34 056 | 2 115 339 | 34 056 | 2 115 339 | 80 145 |  | 80 145 |  |
 <!-- /tableau -->
 
-#### DÉCRET DE VIREMENT
-
 <!-- tableau id=p149-t498 pages=149 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 19/11/2007 |  | 2 000 000 |  | 2 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p149-t594 pages=149 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4656,10 +4454,8 @@ DÉCRET D’AVANCE
 | Totaux |  |  |  |  |  | 344 658 |  | 344 779 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p149-t723 pages=149 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4669,10 +4465,8 @@ ARRÊTÉ DE REPORT
 <!-- p. 150 -->
 <!-- entete-page: 150 Français à l’étranger et étrangers en France Programme n° 151 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p150-t137 pages=150 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4695,20 +4489,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Totaux | 0 | 106 677 | 0 | 106 677 |  |  |  |  |
 <!-- /tableau -->
 
-#### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p150-t434 pages=150 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  |  |  |  |  | 2 793 500 |  | 2 793 500 |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p150-t529 pages=150 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4720,10 +4510,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p151-t236 pages=151 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4783,7 +4571,7 @@ ACTION n° 04 : Garantie de l’exercice du droit d’asile
 #### INDICATEUR 1.1 : Evolution de la consultation du site "Conseils aux voyageurs"
 
 <!-- tableau id=p154-t262 pages=154 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4798,7 +4586,7 @@ L’effort de communication et les liens avec les différents partenaires (agenc
 #### INDICATEUR 2.1 : Délai de délivrance des passeports, des cartes nationales d’identité et des actes d’état civil ; délai de traitement d’une demande de visa.
 
 <!-- tableau id=p154-t634 pages=154 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4818,7 +4606,7 @@ Commentaires techniques : Passeports et CNIS : les applications informatiques du
 #### INDICATEUR 2.2 : Coût par type de document
 
 <!-- tableau id=p155-t247 pages=155 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4840,7 +4628,7 @@ Commentaires techniques : Instruction des passeports, CNIS et visas (réseau) : 
 #### INDICATEUR 2.3 : Proportion de décisions annulées par le juge (relatives à l’activité de traitement des demandes de visas).
 
 <!-- tableau id=p156-t166 pages=156 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4869,7 +4657,7 @@ Le taux de recours contre les décisions de refus de visas est en augmentation c
 #### INDICATEUR 3.1 : Délai de traitement d’un dossier de demande d’asile par l’OFPRA et d’un dossier de recours par la commission de recours des réfugiés.
 
 <!-- tableau id=p157-t640 pages=157 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4885,7 +4673,7 @@ Commentaires techniques : Source des données : tableaux de bord de l’OFPRA et
 #### INDICATEUR 3.2 : Coût de l’examen d’une demande d’asile par l’OFPRA et de traitement d’un dossier de recours par la commission de recours des réfugiés
 
 <!-- tableau id=p158-t166 pages=158 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4902,10 +4690,8 @@ La demande d'asile a augmenté en 2007 du fait de mesures gouvernementales. L'an
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p159-t221 pages=159 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4923,7 +4709,7 @@ La demande d'asile a augmenté en 2007 du fait de mesures gouvernementales. L'an
 <!-- /tableau -->
 
 <!-- tableau id=p159-t484 pages=159 -->
-(*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › LFI 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4959,10 +4745,8 @@ La consommation du programme 151 s’établit au total à 3.700,44 ETP pour une 
 
 La consommation des crédits du titre 2 s’établit à 99,36 % des crédits ouverts (LFI ajustée des ouvertures et annulations), alors qu’une sur-consommation des ETPT est constatée à 108,9 %. La sous-consommation des crédits par rapport aux crédits ouverts s’élève à 1 214 355 €  (soit 0,64%). Elle résulte principalement de la sous-consommation des crédits de rémunération des personnels de droit local (0,6 M€).
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p160-t486 pages=160 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -4973,10 +4757,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 | Totaux Transferts de gestion |  | 3 398 | 3 700 |
 <!-- /tableau -->
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p160-t638 pages=160 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | + | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -4998,7 +4780,7 @@ Le ratio RH a été élaboré en 2006 dans le cadre d’un groupe de travail de 
 #### COUTS MOYENS PAR CATEGORIE D’EMPLOI
 
 <!-- tableau id=p161-t546 pages=161 -->
-Les coûts moyens d’emploi du programme (hors prestations sociales) sont les suivants :
+- **Titre** : Les coûts moyens d’emploi du programme (hors prestations sociales) sont les suivants :
 
 | Catégories d’emploi | Catégorie 21 | Catégorie 22 hors CAS | CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -5023,7 +4805,7 @@ Le montant de la cotisation employeur à la Caisse d’allocations familiales et
 Pour 2007, une enveloppe pour les mesures catégorielles de 3,8 M€ (hors CAS pensions) a été prévue pour le Ministère correspondant au retour de 50 % de la masse salariale des postes supprimés. Pour le programme 151, ces mesures s’élèvent à 1,03 M€. Le plan catégoriel de 2007 a permis, soit le financement de l’extension en année pleine de certaines mesures mises en œuvre en cours d’année 2006, soit le financement des mesures de 2007.
 
 <!-- tableau id=p162-t222 pages=162 -->
-2006 2007
+- **Titre** : 2006 2007
 
 | En M€ + 2 décimales | Exécution | Dont mesures nouvelles | Exécution | Dont mesures nouvelles |
 | --- | --- | --- | --- | --- |
@@ -5073,7 +4855,7 @@ AE affectées non engagées au 31/12/2007 (*)
 CP ouverts en 2007 (**)
 
 <!-- tableau id=p163-t349 pages=163 -->
-822 977 338 832 970
+- **Titre** : 822 977 338 832 970
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 (1) | AE engagées en 2007 (2) | Total des engagements réalisés au 31/12/2007 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -5125,10 +4907,8 @@ sur 2008
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
-
 <!-- tableau id=p164-t204 pages=164 -->
-ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
+- **Titre** : ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5138,10 +4918,8 @@ ACTION n° 01 : Offre d’un service public de qualité aux Français à l’ét
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p164-t353 pages=164 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5188,10 +4966,8 @@ L’écart programmation/consommation s’explique par les directives du Présid
 
 - Elections présidentielles Dotation : 0 €, décret de transfert de 2 173 010 € Consommation : 2.173.010 € 1.370.506 € ont été délégués aux postes consulaires pour organiser le déroulement des deux tours de l’élection présidentielle. 802.504 € ont été utilisés en administration centrale, principalement pour la mise sous plis et l’envoi des professions de foi aux électeurs français résidant dans les pays de l’Union Européenne. Le Ministère de l’Intérieur et de l’Administration du Territoire a pris en charge l’essentiel de cette dépense par un transfert de crédits vers le programme 151. c/ - Pôle Télé-administration Dotation : 1.986.918 € pour l’administration consulaire Consommation AE : 1.124.423 € Consommation CP : 1.024.423 € Concernant l’administration consulaire hors biométrie, sont concernés des développements informatiques pour l’administration des français (195.000 €) et pour l’état civil (440 000 €), ainsi que des crédits destinés à financer de l’assistance à maîtrise d’ouvrage et au développement des réseaux informatiques (485.000 €) Dotation : 0 € pour les équipements et développements informatiques liés à l’introduction de la biométrie dans la délivrance des visas. Consommation en AE : 5.058.474 € au titre des équipements et des développements informatiques liés à la biométrie. Consommation en CP : 4.734.381 € L’ensemble des dépenses informatiques liées à l’introduction de la biométrie dans la délivrance des visas aurait dû impacter l’action 3 du programme 151. Il s’agit d’une erreur d’imputation consécutive à une nomenclature comptable non adaptée qui n’a pas pris en compte - au moment de sa mise en place - des questions informatiques liées à la biométrie. Cette anomalie a été corrigée au cours de la gestion 2007 et devrait permettre de positionner ces crédits à leur juste place tant en gestion qu’au moment de l’établissement du RAP 2008. Par souci de cohérence, les commentaires concernant l’utilisation de ces crédits sont portés à l’action 3 du programme.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p167-t719 pages=167 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5204,10 +4980,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d’investissement concernent les travaux réalisés dans les postes consulaires nécessitant un accueil adapté des demandeurs de visas en raison de la mise en place de la biométrie. Ces actions auraient dû être exécutées sur l’action 3. Par souci de cohérence, les commentaires concernant l’utilisation de ces crédits sont portés à l’action 3 du programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p168-t238 pages=168 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5256,10 +5030,8 @@ En 2007, l’Agence française de l’adoption a assuré la gestion des dossiers
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p171-t180 pages=171 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5276,10 +5048,8 @@ La dépense constatée à l’action 3 concerne la commande annuelle de vignette
 
 - la préparation du raccordement des différents réseaux nationaux des visas au réseau européen
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p171-t692 pages=171 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5302,10 +5072,8 @@ Travaux d'aménagement des locaux  (Crédits consommés dans l’action 1 du pro
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p172-t371 pages=172 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5314,10 +5082,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits inscrits à l’action 4, dépenses de fonctionnement, consistent en une subvention pour charge de service public à l’OFPRA. L’analyse de l’exécution figure donc à la rubrique « opérateurs ».
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p172-t505 pages=172 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5332,10 +5098,8 @@ Dotation LFI :  198.692 € Consommation : 350.700 € Les allocations versées 
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p173-t221 pages=173 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5345,10 +5109,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 46 000 000 | 46 000 000 | 45 257 095 | 45 257 095 | 41 600 000 | 41 600 000 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p173-t396 pages=173 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 (RAP) | Prévision 2007 (Budget prévisionnel) | Réalisation 2007 (Compte financier) |
 | --- | --- | --- | --- |
@@ -5357,10 +5119,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) |  | 608 | 610 |
 <!-- /tableau -->
 
-#### EMPLOIS DES OPERATEURS
-
 <!-- tableau id=p173-t538 pages=173 -->
-EMPLOIS DES OPERATEURS
+- **Titre** : EMPLOIS DES OPERATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5382,10 +5142,8 @@ La LFI 2007 prévoyait de doter le programme « Français à l’étranger et é
 
 Créé en 1952, l’Office français de protection des réfugiés et apatrides (OFPRA) est un établissement public administratif placé sous la tutelle du ministère des Affaires étrangères, financé par une subvention d’ةtat. Il est composé de deux entités : l’OFPRA proprement dit et la Commission des recours des réfugiés (CRR). Depuis l’entrée en vigueur de la loi n° 2003-1176 du 10 décembre 2003, l’OFPRA traite toutes les demandes d’asile (conventionnel, constitutionnel, protection subsidiaire, anciennement asile territorial), au cours d’une instruction unique et assure la protection des réfugiés. La Commission des recours des réfugiés est la juridiction administrative compétente pour examiner les recours formés contre les décisions de l'OFPRA sur les demandes d'asile. Les moyens mis en œuvre depuis 2002 ont pour finalité de traiter avec plus d'efficacité les demandes de protection légitimes. Ils ont permis de raccourcir la longueur excessive des délais de traitement des demandes. Ainsi l’office a-t-il réussi depuis 2002 à réduire ses délais d’instruction et le nombre de dossiers de demande d’asile en attente d’une décision (passés de près de 23.000 au 31 décembre 2003 à 11.700 au 31 décembre 2005).
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p174-t431 pages=174 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État › 45 260 Exécution 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total › 45 260 (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -5395,7 +5153,7 @@ RESSOURCES DE L’OPÉRATEUR
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p174-t606 pages=174 -->
-Prévision 2007 (budget prévisionnel) (En euros)
+- **Titre** : Prévision 2007 (budget prévisionnel) (En euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5411,7 +5169,7 @@ Commentaires techniques : Le budget 2007 intègre une réserve de crédits égal
 <!-- entete-page: PLR 2007 Français à l’étranger et étrangers en France OPÉRATEURS Programme n° 151 175 -->
 
 <!-- tableau id=p175-t127 pages=175 -->
-Exécution 2007 (En euros)
+- **Titre** : Exécution 2007 (En euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5422,10 +5180,8 @@ Exécution 2007 (En euros)
 
 Commentaires techniques : les dépenses de l’année 2007 sont en baisse de 2% par rapport à 2006 (43,5 M€), en adéquation avec l’activité.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p175-t304 pages=175 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -5486,10 +5242,8 @@ Garantie de l’exercice du droit d’asile
 
 Garantie de l’exercice du droit d’asile
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p176-t590 pages=176 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |

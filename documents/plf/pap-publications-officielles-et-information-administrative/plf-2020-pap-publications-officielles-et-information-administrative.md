@@ -133,8 +133,9 @@ Le projet de loi de finances (PLF) pour 2020 du BAPOIA vise à assurer la réuss
 
 #### ÉVOLUTION DES CRÉDITS
 
-<!-- tableau id=p008-t524 pages=8 unite="(en millions d'euros)" -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+<!-- tableau id=p008-t524 pages=8 -->
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+- **Unité** : (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -186,7 +187,7 @@ L’objectif général est de mieux informer l’usager et de faciliter sa mise 
 #### Indicateur :Accès aux informations et aux démarches administratives
 
 <!-- tableau id=p010-t158 pages=10 -->
-(du point de vu usager)
+- **Titre** : (du point de vu usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -234,7 +235,7 @@ Les prévisions des indicateurs visent donc à une amélioration en continue de 
 #### Indicateur :Diffusion de la norme juridique
 
 <!-- tableau id=p011-t561 pages=11 -->
-(du point de vu usager)
+- **Titre** : (du point de vu usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -399,10 +400,8 @@ Les autres activités concernent les recettes nouvelles liées aux démarches d�
 
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
-#### RÉCAPITULATION DES CRÉDITS
-
 <!-- tableau id=p016-t233 pages=16 -->
-RÉCAPITULATION DES CRÉDITS
+- **Titre** : RÉCAPITULATION DES CRÉDITS
 
 | Crédits par programme Crédits par action Crédits par section | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 | Emplois ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,7 +557,7 @@ Ce site repensé, fournira des contenus riches sur les politiques publiques, l�
 #### Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p023-t378 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -595,7 +594,7 @@ Par ailleurs, la DILA met à jour en continu les formulaires proposés sur le si
 #### Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p024-t158 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -629,7 +628,7 @@ En repensant l’organisation avec la maîtrise des risques au cœur des process
 #### Développer l'édition numérique
 
 <!-- tableau id=p024-t746 pages=24 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -690,10 +689,8 @@ Des panels test sont prévus dès l’ouverture du site et à horizon décembre 
 
 ### PRÉSENTATION DES CRÉDITS
 
-## 2020 / Présentation selon l'article 18-II de la LOLF
-
 <!-- tableau id=p026-t207 pages=26 -->
-2020 / Présentation selon l'article 18-II de la LOLF
+- **Titre** : 2020 / Présentation selon l'article 18-II de la LOLF
 
 | Crédits par section Dépenses Crédits du programme | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -712,10 +709,8 @@ Des panels test sont prévus dès l’ouverture du site et à horizon décembre 
 | 623 Édition et diffusion | 62 240 000 | 51 440 000 |  | 52 535 000 | 46 735 000 |  |
 <!-- /tableau -->
 
-## 2020 / Présentation par action et section
-
 <!-- tableau id=p026-t515 pages=26 -->
-2020 / Présentation par action et section
+- **Titre** : 2020 / Présentation par action et section
 
 | Crédits par action Crédits par section Crédits du programme | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -731,10 +726,8 @@ Des panels test sont prévus dès l’ouverture du site et à horizon décembre 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 27 -->
 
-### JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p027-t131 pages=27 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -742,10 +735,8 @@ JUSTIFICATION AU PREMIER EURO
 | SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2) |
 <!-- /tableau -->
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p027-t341 pages=27 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -784,10 +775,8 @@ Parmi les investissements, les CP 2020 sur engagements antérieurs à 2020 porte
 
 #### Action n° 01
 
-#### DIFFUSION LÉGALE
-
 <!-- tableau id=p029-t236 pages=29 -->
-DIFFUSION LÉGALE
+- **Titre** : DIFFUSION LÉGALE
 
 | Crédits par section Dépenses Crédits de l'action | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -821,10 +810,8 @@ De plus, s’agissant de la publication au BODACC réalisée dans le cadre de la
 
 #### Action n° 02
 
-#### INFORMATION ADMINISTRATIVE, ÉDITION PUBLIQUE ET PROMOTION
-
 <!-- tableau id=p030-t179 pages=30 -->
-INFORMATION ADMINISTRATIVE, ÉDITION PUBLIQUE ET PROMOTION
+- **Titre** : INFORMATION ADMINISTRATIVE, ÉDITION PUBLIQUE ET PROMOTION
 
 | Crédits par section Dépenses Crédits de l'action | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +1038,8 @@ Les indicateurs et objectifs de ce programme concernent l’optimisation des fon
 <!-- p. 37 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Pilotage et ressources humaines Programme n° 624 37 -->
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p037-t183 pages=37 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Objectif | Optimiser les fonctions soutien |
 | --- | --- |
@@ -1086,10 +1071,8 @@ Le troisième indicateur interministériel d’emploi de travailleurs handicapé
 
 #### Indicateur transversal Ratio d'efficience bureautique
 
-#### Ratio d'efficience bureautique
-
 <!-- tableau id=p038-t544 pages=38 -->
-Ratio d'efficience bureautique
+- **Titre** : Ratio d'efficience bureautique
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1125,10 +1108,8 @@ Une attention particulière continuera d’être portée sur les inventaires ann
 
 #### Indicateur transversal Efficience de la gestion des ressources humaines
 
-#### Ratio d'efficience de la gestion des ressources humaines
-
 <!-- tableau id=p039-t509 pages=39 -->
-Ratio d'efficience de la gestion des ressources humaines
+- **Titre** : Ratio d'efficience de la gestion des ressources humaines
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1163,7 +1144,7 @@ Pour rappel, la diminution des effectifs dépend d’événements prévisibles c
 #### Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p040-t310 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1215,10 +1196,8 @@ La maîtrise des dépenses immobilières reste un enjeu important pour la DILA q
 
 #### Indicateur transversal Efficience de la gestion immobilière
 
-#### Efficience de la gestion immobilière
-
 <!-- tableau id=p041-t401 pages=41 -->
-Efficience de la gestion immobilière
+- **Titre** : Efficience de la gestion immobilière
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1236,8 @@ La restructuration des surfaces de bureaux et la baisse continue des effectifs, 
 
 ### PRÉSENTATION DES CRÉDITS
 
-## 2020 / Présentation selon l'article 18-II de la LOLF
-
 <!-- tableau id=p043-t207 pages=43 -->
-2020 / Présentation selon l'article 18-II de la LOLF
+- **Titre** : 2020 / Présentation selon l'article 18-II de la LOLF
 
 | Crédits par section Dépenses Crédits du programme | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1279,10 +1256,8 @@ La restructuration des surfaces de bureaux et la baisse continue des effectifs, 
 | › 624 Pilotage et ressources humaines | 113 771 746 | 110 178 854 |  | 113 471 700 | 109 878 854 |  |
 <!-- /tableau -->
 
-## 2020 / Présentation par action et section
-
 <!-- tableau id=p043-t515 pages=43 -->
-2020 / Présentation par action et section
+- **Titre** : 2020 / Présentation par action et section
 
 | Crédits par action Crédits par section Crédits du programme | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1304,10 +1279,9 @@ La restructuration des surfaces de bureaux et la baisse continue des effectifs, 
 <!-- p. 44 -->
 <!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2020 -->
 
-## 2020 / Présentation des transferts en crédits
-
-<!-- tableau id=p044-t146 pages=44 unite="(en euros)" -->
-2020 / Présentation des transferts en crédits
+<!-- tableau id=p044-t146 pages=44 -->
+- **Titre** : 2020 / Présentation des transferts en crédits
+- **Unité** : (en euros)
 
 |  | Programme source | Programme cible | T2 hors CAS pensions | T2 CAS pensions | Total T2 | AE hors T2 | CP hors T2 | Total AE | total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1316,10 +1290,9 @@ La restructuration des surfaces de bureaux et la baisse continue des effectifs, 
 | Solde des transferts |  |  |  | - 143 892 | - 143 892 |  |  | - 143 892 |  |
 <!-- /tableau -->
 
-## 2020 / Présentation des transferts en ETPT
-
-<!-- tableau id=p044-t294 pages=44 unite="(en ETPT)" -->
-2020 / Présentation des transferts en ETPT
+<!-- tableau id=p044-t294 pages=44 -->
+- **Titre** : 2020 / Présentation des transferts en ETPT
+- **Unité** : (en ETPT)
 
 |  | Programme source | Programme cible | ETPT ministériels | ETPT hors Etat |
 | --- | --- | --- | --- | --- |
@@ -1331,10 +1304,8 @@ La restructuration des surfaces de bureaux et la baisse continue des effectifs, 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 45 -->
 
-### JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p045-t131 pages=45 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -1345,7 +1316,7 @@ JUSTIFICATION AU PREMIER EURO
 #### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 <!-- tableau id=p045-t304 pages=45 -->
-En ETPT
+- **Titre** : En ETPT
 
 | Catégorie d'emplois | Plafonds autorisés pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pou 2020 (3) | Effet des corrections techniques pou 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extention en année pleine des schémas d'emplois 2019 sur 2020 (7) | dont impact du schéma d'emploi 2020 sur 2020 (8) | Plafonds demandés pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1374,7 +1345,7 @@ Le plafond d’emplois pour 2020 de la direction de l’information légale et a
 #### EVOLUTION DES EMPLOIS
 
 <!-- tableau id=p045-t687 pages=45 -->
-En ETP
+- **Titre** : En ETP
 
 | Catégorie d'emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emploi du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1399,10 +1370,8 @@ Le schéma d’emplois représente une baisse des effectifs qui résulte :
 
 Il est à noter que le dispositif de cessation anticipée et volontaire d’activité (CAVA) applicable aux personnels de droit privé de la DILA nés avant 1964 est arrivé à son terme au 31/12/2019 ce qui a pour conséquence une baisse des effectifs sensiblement moins importante que les année précédentes.
 
-#### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p046-t292 pages=46 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2019 ETPT | PLF 2020 ETPT |
 | --- | --- | --- |
@@ -1415,10 +1384,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 663 | 620 |
 <!-- /tableau -->
 
-#### RÉPARTITION DES EMPLOIS PAR ACTION
-
 <!-- tableau id=p046-t457 pages=46 -->
-RÉPARTITION DES EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DES EMPLOIS PAR ACTION
 
 | Action | ETPT |
 | --- | --- |
@@ -1429,10 +1396,9 @@ RÉPARTITION DES EMPLOIS PAR ACTION
 | Total | 620 |
 <!-- /tableau -->
 
-#### ELEMENTS SALARIAUX
-
-<!-- tableau id=p046-t606 pages=46-47 unite="(en millions d’euros)" -->
-ELEMENTS SALARIAUX
+<!-- tableau id=p046-t606 pages=46-47 -->
+- **Titre** : ELEMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -1490,10 +1456,8 @@ Dans un contexte marqué par la baisse des effectifs qui se traduit par des éco
 
 Les perspectives d’économies dégagées par le schéma d’emplois seront moins fortes en 2020 (fin du dispositif de cessation anticipée et volontaire d’activité CAVA) : - 1,71 M€      (-1,30 M€ au titre de l’effet en année pleine du schéma d’emplois 2019 et – 0,40 M€ au titre du schéma d’emplois 2020). Pour rappel la prévision pour 2019 est de – 3,72 M€.
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p047-t684 pages=47 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût Coût d'entrée | moyen chargé hors Coût global | CAS Coût de sortie | dont Coût d'entrée | rémunérations Coût global | d'activité Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1509,10 +1473,8 @@ COÛTS ENTRÉE-SORTIE
 
 Des coûts de sortie inférieurs aux coûts globaux sont constatés pour les catégories B et C. Ces écarts s’expliquent par le fait que des agents quittant la DILA sont remplacés par des profils de catégorie A principalement dans le secteur du numérique.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p048-t198 pages=48 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie / mesure de la catégorie | ETP concernés | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombres de mois d'incidence sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1523,20 +1485,16 @@ MESURES CATÉGORIELLES
 
 Les montants prévues en 2020 correspondent à l'effet report de l’application des augmentations exécutées en 2019 dans le cadre des conventions collectives de la presse quotidienne dont relèvent les personnels contractuels de droit privé (1% au 1er mars 2019 soit 36 100,47€ sur 2020 et 0,7% au 1er décembre 2019 soit 139 277,62€ sur 2020)   pour un montant total de 175 378,09€.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p048-t375 pages=48 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
 | Contributions d'équilibre au CAS Pensions CAS Pensions (agents civils, y compris allocation temporaire d'invalidité) Militaires Régime des ouvriers de l'Etat (FSPOEIE) Autres (cultes et contribution exeptionnelle au CAS Pensions) | 4 477 098 4 477 098 | 3 977 098 3 977 098 |
 <!-- /tableau -->
 
-#### ACTION SOCIALE HORS TITRE 2
-
 <!-- tableau id=p048-t508 pages=48 -->
-ACTION SOCIALE HORS TITRE 2
+- **Titre** : ACTION SOCIALE HORS TITRE 2
 
 | Type de dépense | Public concerné | Dépense titre 3 | Dépense titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1593,10 +1551,8 @@ Certaines dépenses de santé (visites médicales, soins…) sont prises en char
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p050-t246 pages=50 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1624,10 +1580,8 @@ Par ailleurs, les CP 2020 demandés pour couvrir des AE antérieures à 2020 ser
 
 #### Action n° 01
 
-#### PILOTAGE, MODERNISATION ET ACTIVITÉS NUMÉRIQUES
-
 <!-- tableau id=p051-t236 pages=51 -->
-PILOTAGE, MODERNISATION ET ACTIVITÉS NUMÉRIQUES
+- **Titre** : PILOTAGE, MODERNISATION ET ACTIVITÉS NUMÉRIQUES
 
 | Crédits par section Dépenses Crédits de l'action | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1732,10 +1686,8 @@ Les frais financiers et les coûts relatifs aux pertes de change sont estimés �
 
 #### Action n° 03
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p053-t679 pages=53-54 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Crédits par section Dépenses Crédits de l'action | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1759,10 +1711,8 @@ DÉPENSES DE PERSONNEL
 
 #### Action n° 04
 
-#### CONVENTION ETAT - SOCIÉTÉ ANONYME DE COMPOSITION ET D'IMPRESSION DES JOURNAUX OFFICIELS
-
 <!-- tableau id=p054-t391 pages=54 -->
-CONVENTION ETAT - SOCIÉTÉ ANONYME DE COMPOSITION ET D'IMPRESSION DES JOURNAUX OFFICIELS
+- **Titre** : CONVENTION ETAT - SOCIÉTÉ ANONYME DE COMPOSITION ET D'IMPRESSION DES JOURNAUX OFFICIELS
 
 | Crédits par section Dépenses Crédits de l'action | Ouvertes en LFI pour 2019 | Autorisations d'engagement Demandés pour 2020 | FDC et ADP attendus en 2020 | Ouvertes en LFI pour 2019 | Crédits de paiement Demandés pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |

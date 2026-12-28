@@ -101,10 +101,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### INVESTISSEMENTS D'AVENIR
-
 <!-- tableau id=p007-t331 pages=7 -->
-INVESTISSEMENTS D'AVENIR
+- **Titre** : INVESTISSEMENTS D'AVENIR
 
 |  |  |
 | --- | --- |
@@ -163,10 +161,8 @@ Le Secrétariat général pour l’investissement rend compte régulièrement au
 | TOTAL | 10 000 | 1 079,5 | 1 049,5 | 1 880 | 5 991 |
 <!-- /tableau -->
 
-### Pour information, répartition du PIA 3 par opérateur
-
 <!-- tableau id=p009-t725 pages=9 -->
-Pour information, répartition du PIA 3 par opérateur
+- **Titre** : Pour information, répartition du PIA 3 par opérateur
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total AE pour 2017 | CP demandés en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -271,10 +267,8 @@ Guillaume BOUDY Secrétaire général pour l'investissement Responsable du progr
 
 La priorité du Grand plan d’investissement, dans le domaine de l’enseignement supérieur et de la recherche, est de soutenir à travers le PIA l’émergence d’acteurs répondant aux meilleurs standards internationaux, tant sur le plan académique que d’un point de vue organisationnel. Le caractère compétitif des procédures, le recours à des jurys à forte dimension internationale ainsi que le suivi rigoureux des projets soutenus garantissent la prise en compte de l’excellence et le caractère véritablement transformant de ces projets. Les Initiatives d’excellence (IDEX), Laboratoires d’excellence (LABEX), Équipements d’excellence (EQUIPEX) et les Initiatives d’excellence en formations innovantes (IDEFI et IDEFI numériques) financés dans le cadre du PIA se caractérisent par une démarche globale de soutien à l’excellence innovante et structurante. Le PIA a ainsi fortement contribué à faire évoluer les mentalités, en favorisant une différenciation du système d’enseignement supérieur et de recherche qui permette à chaque site, à chaque regroupement et à chaque établissement de valoriser ses atouts spécifiques et de renforcer son attractivité. Le PIA 3 vise ainsi un nouvel effet transformant sur le système d’enseignement supérieur et de recherche. Il contribue au renforcement du potentiel de recherche français, à la constitution de grandes universités de recherche de rang mondial et au développement, sur tout le territoire, d’initiatives associant programmes de recherche d’excellence et formations innovantes. Il soutient les établissements qui souhaitent expérimenter de nouveaux modes d’organisation et/ou de gestion leur permettant de créer des synergies en matière de formation et de recherche, d’accroître leur visibilité internationale et de valoriser l’ensemble de leurs compétences et de leurs actifs, en adaptant le cas échéant les cadres législatifs et réglementaires. Les actions « Territoires d'innovation pédagogiques » et « Nouveaux cursus à l'université » accompagnent par ailleurs la réforme du premier cycle des études supérieures, grâce à l’amélioration des dispositifs d’orientation, à la diversification et la professionnalisation des parcours au sein du cycle L et au renforcement de l'accompagnement pédagogique, afin de favoriser la réussite et l'insertion professionnelle des étudiants. Enfin, la constitution de pôles pilotes de recherche et de formation vise à la fois à développer et à structurer une recherche pluridisciplinaire de haut niveau dans le domaine de l’éducation et à assurer le transfert des résultats de cette recherche vers les Écoles supérieures du professorat et de l’éducation (ESPE), afin d’irriguer la formation initiale et continue des professeurs, et vers les écoles et les établissements scolaires, de façon à expérimenter de nouvelles organisations et de nouvelles pratiques pédagogiques. Le programme 421 « Soutien de l'enseignement et de la recherche » s'intègre ainsi pleinement au grand plan d'investissement, dont l'une des priorités vise le développement des compétences pour faciliter l'accès à l'emploi.
 
-### Tableau prévisionnel des interventions des différents opérateurs du PIA et grandes lignes des conventions ou avenants qui lieront l’État et les opérateurs
-
 <!-- tableau id=p014-t685 pages=14 -->
-Tableau prévisionnel des interventions des différents opérateurs du PIA et grandes lignes des conventions ou avenants qui lieront l’État et les opérateurs
+- **Titre** : Tableau prévisionnel des interventions des différents opérateurs du PIA et grandes lignes des conventions ou avenants qui lieront l’État et les opérateurs
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -317,7 +311,7 @@ Outre les objectifs stratégiques du programme, les conventions qui lieront l’
 ### INDICATEUR 1.1 Part des établissements scolaires/écoles impliqués dans des projets collaboratifs
 
 <!-- tableau id=p016-t290 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -347,7 +341,7 @@ La part des établissements augmente progressivement au fil du déploiement de l
 ### INDICATEUR 2.1 Evolution des établissements d’enseignement supérieur français les mieux classés dans le classement de l’Université de Leiden
 
 <!-- tableau id=p017-t245 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -364,7 +358,7 @@ Le premier indicateur correspond au classement moyen des 10 meilleurs établisse
 ### INDICATEUR 2.2 Evolution de la part de la production scientifique issue des IDEX et ISITE
 
 <!-- tableau id=p017-t626 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -387,7 +381,7 @@ Source des données : classement Leiden
 ### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p018-t233 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -409,10 +403,8 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -426,10 +418,8 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 | Total |  | 0 | 0 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t475 pages=19 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -448,10 +438,8 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -465,10 +453,8 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 | Total | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t474 pages=20 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -485,10 +471,8 @@ La prévision 2017 correspond au cofinancement des EQUIPEX des PIA 1 et 2 rappor
 <!-- p. 21 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 21 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -505,10 +489,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p022-t224 pages=22 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -522,10 +504,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 0 | 0 |  | 212 500 000 | 212 500 000 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p022-t480 pages=22 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p022-t480 pages=22 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -544,20 +525,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p023-t187 pages=23 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | 2 000 000 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | 900 000 000 | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | 142 500 000 | Évaluation des engagements non couverts par des paiements au 31/12/2018 | 2 757 500 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p023-t304 pages=23 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,10 +544,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 Totaux 212 500 000 355 000 000 390 000 000 1 800 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p023-t527 pages=23 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -584,10 +559,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 100 %
 
-### Nouveaux cursus à l'université
-
 <!-- tableau id=p024-t222 pages=24 -->
-Nouveaux cursus à l'université
+- **Titre** : Nouveaux cursus à l'université
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -602,10 +575,8 @@ L’action « Nouveaux cursus à l’université » prend un relief particulier 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2019 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 25 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p025-t156 pages=25 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -616,10 +587,8 @@ L’action « Nouveaux cursus à l’université » prend un relief particulier 
 
 ACTION N° 02 100 %
 
-### Programmes prioritaires de recherche
-
 <!-- tableau id=p025-t301 pages=25 -->
-Programmes prioritaires de recherche
+- **Titre** : Programmes prioritaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -653,10 +622,8 @@ L’action « Programmes prioritaires de recherche » contribuera par ailleurs a
 
 - proposer une organisation et des modalités de fonctionnement adaptées à ses missions. Plusieurs autres programmes seront financés dans le cadre de cette action. Deux d’entre eux seront ainsi consacrés en 2019 aux alternatives aux produits phytosanitaires (30 M€) et à la recherche dans le domaine du sport (20 M€).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p026-t444 pages=26 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -667,10 +634,8 @@ L’action « Programmes prioritaires de recherche » contribuera par ailleurs a
 
 ACTION N° 03 100 %
 
-### Équipements structurants de recherche
-
 <!-- tableau id=p026-t582 pages=26 -->
-Équipements structurants de recherche
+- **Titre** : Équipements structurants de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -684,10 +649,8 @@ L’utilisation d’équipements scientifiques de qualité, régulièrement reno
 
 Cette action apportera un soutien uniquement sous forme consommable et concernera l’acquisition des équipements et le cas échéant une contribution à leur maintenance, mais non à leur fonctionnement ; elle sera mise en œuvre sous la forme d’un appel à manifestations d’intérêts (AMI) lancé fin 2018 et auquel répondront les institutions de recherche et d’enseignement supérieur. Une fois définie la nature des équipements, ces derniers feront l’objet d’une évaluation détaillée par des experts de dimension internationale, en amont de la décision de financement. Le financement d’équipements structurants pour la recherche répond aux défis transversaux tels que le stockage et le traitement de données de masse à l’échelle nationale, et permet  le soutien d’équipements en lien direct avec la transition numérique et pour lesquels les enjeux de recherche dépendent directement de la mise à disposition d’équipements de pointe. Le couplage de cette action avec le volet thématique de l’action « Programmes prioritaires de recherche » du PIA3, sera recherché autant que possible afin de renforcer l’impact de ces deux actions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t356 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -698,10 +661,8 @@ Cette action apportera un soutien uniquement sous forme consommable et concerner
 
 ACTION N° 04 100 %
 
-### Soutien des grandes universités de recherche
-
 <!-- tableau id=p027-t501 pages=27 -->
-Soutien des grandes universités de recherche
+- **Titre** : Soutien des grandes universités de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -719,10 +680,8 @@ Au-delà du soutien apporté en 2017 et 2018 aux projets portés par les IDEX/I-
 
 - des projets transformant qui renforcent l’intégration des IDEX et des I-SITE, à travers la mise en œuvre d’une politique de site ambitieuse en matière de formation, de recherche, d’innovation, de partenariats avec des entreprises ou de partenariats européens ou internationaux. Ces projets pourront notamment porter sur le développement de la pluridisciplinarité, la transformation numérique, le développement d’une stratégie commune et d’une politique de diversification des ressources, la simplification du fonctionnement et de la gestion des activités de formation et de recherche, l’intégration des structures ou objets créés par le PIA (LABEX, EQUIPEX, Instituts Convergences, SATT, IRT, ITE), le développement de partenariat à l’international et le renforcement des liens entre universités, écoles et organismes de recherche ; Elle contribuera enfin, à hauteur de 100 M€, au financement de la participation française aux « Universités européennes » appelées de ses vœux par le président de la République dans son discours de la Sorbonne le 26 septembre 2017.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t392 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -733,10 +692,8 @@ Au-delà du soutien apporté en 2017 et 2018 aux projets portés par les IDEX/I-
 
 ACTION N° 05 100 %
 
-### Constitution d'écoles universitaires de recherche
-
 <!-- tableau id=p028-t537 pages=28 -->
-Constitution d'écoles universitaires de recherche
+- **Titre** : Constitution d'écoles universitaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -756,10 +713,8 @@ L'action « Écoles universitaires de recherche », dotée de 300 M€ de dotati
 
 - offrir un cadre d’intégration et, le cas échéant, des perspectives de plus long terme à des actions financées dans le cadre du PIA, en particulier les Laboratoires d’excellence (LABEX). La convention a été publiée le 14 février 2017 et le premier appel à projet lancé le 23 février. 192 projets ont été déposés et 29 sélectionnés le 20 octobre 2017, pour un montant total de 216 M€. L’examen des projets fait apparaître l’existence de deux types d’EUR, qui relèvent de deux logiques différentes, de différenciation dans un cas, de structuration d’un site dans l’autre : les unes, portées par des universités de taille moyenne, visent à renforcer l’attractivité de ces dernières en valorisant leurs atouts et en développant un ou deux pôle(s) d’excellence thématique(s) ; les autres, portées notamment par les IDEX/I-SITE, visent davantage à structurer les universités-cibles en cours de création aux niveaux master et doctorat. Ainsi, la seconde phase de l’action EUR donnera lieu à deux appels à projets, afin de répondre au mieux aux besoins des établissements : le premier, qui sera lancé en octobre 2018 et dont les résultats seront connus en mars-avril 2019, sera réservé aux universités non labellisées IDEX/I-SITE (sur les 100 M€ encore disponibles dans le cadre de l’action EUR proprement dite) ; le second soutiendra en 2019 le déploiement des EUR dans les IDEX/I-SITE dans le cadre de l’action « Grandes Universités de recherche » (GUR). Les Initiatives seront invitées à déposer à cette occasion un projet global de structuration de la formation par la recherche rassemblant leurs différents projets d’EUR.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t405 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -770,10 +725,8 @@ L'action « Écoles universitaires de recherche », dotée de 300 M€ de dotati
 
 ACTION N° 06 100 %
 
-### Créations expérimentales de sociétés universitaires et scientifiques
-
 <!-- tableau id=p029-t550 pages=29 -->
-Créations expérimentales de sociétés universitaires et scientifiques
+- **Titre** : Créations expérimentales de sociétés universitaires et scientifiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -791,10 +744,8 @@ L’action « Sociétés universitaire et de recherche » a notamment vocation �
 
 S’agissant de fonds propres et de quasi fonds propres, l’effet de levier maximum est recherché, notamment auprès d’investisseurs privés. Dans ce cadre, la part d’investissements privés indépendants dans le projet devra constituer au minimum 30% du financement. Les financements publics (dont la part PIA) devront intervenir concomitamment et dans les mêmes conditions que les financements privés. L’appel à manifestations d’intérêt est ouvert du 23 mars 2018 au 23 mars 2023.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t441 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -805,10 +756,8 @@ S’agissant de fonds propres et de quasi fonds propres, l’effet de levier max
 
 ACTION N° 07 100 %
 
-### Territoires d'innovation pédagogique
-
 <!-- tableau id=p030-t586 pages=30 -->
-Territoires d'innovation pédagogique
+- **Titre** : Territoires d'innovation pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -830,10 +779,8 @@ L’action « Territoires d’innovation pédagogique » (TIP), dotée de 250 M�
 
 - le renforcement des campus des métiers et des qualifications les plus innovants, afin de leur permettre de conforter leur rôle d'accélérateur des initiatives engagées pour répondre aux besoins de compétences des territoires et des entreprises, en articulant étroitement formation initiale et continue, emploi, innovation et recherche (septembre 2018). Ces deux derniers appels à projets seront lancés en octobre 2018. D’autres actions pourront être mises en œuvre, centrées sur la réussite des élèves. Il s’agira notamment d’exploiter le potentiel pédagogique des outils numériques et d’adapter les contenus et les pratiques d’enseignement aux mutations induites par ce nouvel environnement.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t523 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -909,7 +856,7 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 ### INDICATEUR 1.1 Part de brevets déposés par les SATT, les IRT et les ITE
 
 <!-- tableau id=p036-t290 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -927,7 +874,7 @@ Le nombre de brevets déposés par an en France est de l’ordre de 16 000, les 
 ### INDICATEUR 1.2 Capacité des Sociétés d’accélération du transfert de technologies (SATT) à générer leurs ressources propres
 
 <!-- tableau id=p036-t621 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -952,7 +899,7 @@ Le PIA3 a prévu une enveloppe de 200 M€ pour financer les SATT les plus perfo
 ### INDICATEUR 2.1 Taux de réussite commerciale des démonstrateurs
 
 <!-- tableau id=p037-t343 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -976,10 +923,8 @@ Les remboursements d’avance sont pour l’essentiel encore à venir compte ten
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -991,10 +936,8 @@ Les remboursements d’avance sont pour l’essentiel encore à venir compte ten
 | Total |  | 0 |  | 0 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t466 pages=38 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1011,10 +954,8 @@ Les remboursements d’avance sont pour l’essentiel encore à venir compte ten
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t255 pages=39 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1026,10 +967,8 @@ Les remboursements d’avance sont pour l’essentiel encore à venir compte ten
 | Total | 0 | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t466 pages=39 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1044,10 +983,8 @@ Les remboursements d’avance sont pour l’essentiel encore à venir compte ten
 <!-- p. 40 -->
 <!-- entete-page: 40 Valorisation de la recherche Programme n° 422 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1066,10 +1003,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t224 pages=41 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1081,10 +1016,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 0 | 0 |  | 433 000 000 | 433 000 000 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p041-t463 pages=41 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p041-t463 pages=41 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -1107,20 +1041,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p042-t191 pages=42 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 880 000 000 |  | 2 120 000 000 | 227 000 000 | 2 773 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p042-t308 pages=42 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -1131,10 +1061,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 433 000 000 | 655 000 000 | 605 000 000 | 1 080 000 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p042-t522 pages=42 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -1148,10 +1076,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 100 %
 
-### Intégration des SATT, incubateurs et accélérateurs
-
 <!-- tableau id=p043-t222 pages=43 -->
-Intégration des SATT, incubateurs et accélérateurs
+- **Titre** : Intégration des SATT, incubateurs et accélérateurs
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1169,10 +1095,8 @@ Les initiatives financées seront sélectionnés au travers d’appels à projet
 
 L’opérateur de cette action est Bpifrance. Il est prévu que la convention entre l’État et Bpifrance soit signé et publiée au dernier trimestre 2018.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t715 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1197,7 +1121,7 @@ Ce besoin, avant tout capitalistique, de financement n’est actuellement pas su
 L’originalité du dispositif repose sur un mécanisme d’apporteurs d’affaires «labellisés» et un mode d’intervention en fonds propres et quasi-fonds propres à travers des outils financiers «industrialisables». Ainsi Frontier venture sélectionnera les écosystèmes de valorisation qui souhaitent obtenir une labellisation en fonction de leur potentiel de projets, de leur expertise technologique et des liens tissés avec les financeurs privés. Les start-up accompagnées par les écosystèmes labellisés pourront alors bénéficier d’une prise de participation minoritaire par Frontier Venture aux côtés des premiers financeurs privés pour faciliter la couverture des coûts initiaux de l’entreprise en création.
 
 <!-- tableau id=p044-t533 pages=44 -->
-L’opérateur de cette action est Bpifrance. La convention du 28 décembre 2017 entre l’État et Bpifrance publiée le 30 décembre 2017 au Journal officiel.
+- **Titre** : L’opérateur de cette action est Bpifrance. La convention du 28 décembre 2017 entre l’État et Bpifrance publiée le 30 décembre 2017 au Journal officiel.
 
 | ÉLÉMENTS DE LA DÉPENSE PAR NATURE › Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1208,10 +1132,8 @@ L’opérateur de cette action est Bpifrance. La convention du 28 décembre 2017
 
 ACTION N° 03 100 %
 
-### Démonstrateurs et territoires d'innovation de grande ambition
-
 <!-- tableau id=p044-t736 pages=44 -->
-Démonstrateurs et territoires d'innovation de grande ambition
+- **Titre** : Démonstrateurs et territoires d'innovation de grande ambition
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1249,10 +1171,8 @@ En 2019, ce volet est doté de 170 M€ de crédits de subventions.
 
 L’ANR est l’opérateur de ce volet de l’action. La convention entre l’État et l'ANRa été publiée au JORF du 31 décembre 2017.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t569 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1270,10 +1190,8 @@ L’ANR est l’opérateur de ce volet de l’action. La convention entre l’É
 
 ACTION N° 04 100 %
 
-### Nouveaux écosystèmes d'innovation
-
 <!-- tableau id=p048-t164 pages=48 -->
-Nouveaux écosystèmes d'innovation
+- **Titre** : Nouveaux écosystèmes d'innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1284,10 +1202,8 @@ Il s’agit de compléter le dispositif des Instituts hospitalo-universitaires (
 
 La pertinence du modèle des IHU intégrant soins, recherche, formation et valorisation fait aujourd’hui l’objet d’un consensus. Au-delà de la pérennisation des 6 IHU existants souhaitée par l’ensemble des acteurs, se pose la question de la création de nouveaux IHU. Un appel à projets a été lancé au premier semestre 2017 en vue de créer au maximum trois nouveaux Instituts hospitalo-universitaires (IHU), futurs pôles d’excellence en matière de recherche, de soin, de formation et de transfert de technologies dans le domaine de la santé. Certains projets soutenus par les PIA 1 et 2 ainsi que d’autres structures ont le potentiel pour proposer un projet intégré répondant à la finalité de cette action. Les 14 SATT créées dans le cadre du PIA 1 apportent à leurs actionnaires universitaires des moyens pour financer l’étape de maturation de leurs inventions, étape très souvent indispensable pour permettre à une invention de rencontrer son marché. Elles interviennent pour valider la preuve de concept, anticiper les conséquences des changements d’échelle – notamment en termes de production – analyser le marché potentiel et la concurrence, garantir la propriété intellectuelle. Aujourd’hui, la totalité du territoire national est couvert par une SATT à l’exception de la Normandie et des territoires d’outre-mer. Au sein de l’action « Nouveaux écosystèmes d’innovation », 30 M€ permettent d'assurer une couverture plus large du territoire national, notamment les territoires d’outre-mer, par un nombre limité d’expérimentations complémentaires des SATT, portant à de 3 à 33 M€ l’enveloppe dévolue à ces dispositifs dans l’action « Valorisation - Fonds national de valorisation » du PIA 1. Les expérimentations ont aussi vocation à valoriser les technologies développées sur le territoire national à destination des pays du sud, dans la continuité de l’action du CVT Valorisation Sud. En parallèle, il convient d’envisager le regroupement de certaines SATT dont le périmètre d’intervention ne coïncide pas avec celui des nouvelles régions ou dont l’activité est limitée. L’avenant n° 5 à la convention du 29 juillet 2010 entre l'Etat et l'ANR relative au programme d'investissements d'avenir (action « Valorisation - Fonds national de valorisation ») a été signé le 27 décembre 2017 et publié au journal officiel le 29 décembre 2017. L’ANR est l’opérateur de cette action. La convention du 21 mars 2017 entre l’État et l'ANR prévoit 200 M€ au titre des IHU (150 M€ de dotations décennales et 50 M€ de subventions). En outre, un avenant à la convention entre l’État et l'ANR relative au Fonds national de valorisation afin de financer les expérimentations complémentaires des SATT a été publié au JORF le 31 décembre 2017.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t722 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1301,10 +1217,8 @@ La pertinence du modèle des IHU intégrant soins, recherche, formation et valor
 
 ACTION N° 05 100 %
 
-### Accélération du développement des écosystèmes d'innovation performants
-
 <!-- tableau id=p049-t177 pages=49 -->
-Accélération du développement des écosystèmes d'innovation performants
+- **Titre** : Accélération du développement des écosystèmes d'innovation performants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1318,10 +1232,8 @@ Depuis son lancement en 2010, le PIA a permis de financer des projets variés de
 
 Les crédits ouverts en 2019 permettront de financer le volet de l'action confié à la CDC à hauteur de 68 M€ et le volet confié à l'ADEME à hauteur de 10 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t205 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1402,7 +1314,7 @@ Comme dans les PIA précédents, les fonds d'investissement auront un fonctionne
 ### INDICATEUR 1.1 Taux de pérennité des entreprises soutenues
 
 <!-- tableau id=p054-t290 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1426,7 +1338,7 @@ Trois ans après leur création, 71,3 % des entreprises sont encore en activité
 ### INDICATEUR 1.2 Pour information : investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p054-t716 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1449,7 +1361,7 @@ Source des données : France Invest et INSEE
 ### INDICATEUR 2.1 Evolution du nombre de partenaires privés impliqués dans des projets d’innovation collaborative (PSPC)
 
 <!-- tableau id=p055-t356 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1471,10 +1383,8 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t255 pages=56 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1490,10 +1400,8 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 | Total |  | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t508 pages=56 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1514,10 +1422,8 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t255 pages=57 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1533,10 +1439,8 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 | Total | 0 | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t508 pages=57 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1555,10 +1459,8 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 <!-- p. 58 -->
 <!-- entete-page: 58 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p058-t237 pages=58 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1576,10 +1478,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p059-t224 pages=59 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1595,10 +1495,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 0 | 0 |  | 404 000 000 | 404 000 000 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p059-t492 pages=59 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p059-t492 pages=59 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -1617,20 +1516,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p060-t191 pages=60 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 2 200 000 000 |  | 1 900 000 000 | 710 000 000 | 3 390 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p060-t308 pages=60 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -1641,10 +1536,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 404 000 000 | 870 000 000 | 460 000 000 | 1 656 000 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p060-t522 pages=60 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -1658,10 +1551,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 100 %
 
-### Soutien à l'innovation collaborative
-
 <!-- tableau id=p061-t222 pages=61 -->
-Soutien à l'innovation collaborative
+- **Titre** : Soutien à l'innovation collaborative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1676,10 +1567,8 @@ L’innovation collaborative, facteur déterminant de croissance et compétitivi
 
 (PIPAA), aidé à hauteur de 19,3M€. Mené par un consortium rassemblant les sociétés Safran, Tronico, Ad Venta, Easyjet et les partenaires académiques CEA, INPT et ENAC, il vise à développer et qualifier un système de pile à combustible pour l’alimentation électrique de systèmes d’avions afin de réduire drastiquement les émissions polluantes sur les aéroports.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p062-t219 pages=62 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1692,10 +1581,8 @@ L’innovation collaborative, facteur déterminant de croissance et compétitivi
 
 ACTION N° 02 100 %
 
-### Accompagnement et transformation des filières
-
 <!-- tableau id=p062-t390 pages=62 -->
-Accompagnement et transformation des filières
+- **Titre** : Accompagnement et transformation des filières
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1709,10 +1596,8 @@ L'action « Accompagnement et transformation des filières » est encadrée par 
 
 Les champions du numérique ont démontré la prégnance des principes de la nouvelle économie numérique (le « passage à l’échelle » (scalability), la « longue traîne », la « puissance de la multitude ») et défini de nouvelles approches de l’innovation : priorité donnée à l’expérience utilisateur, aux processus itératifs par apprentissage, au levier des réseaux sociaux, etc. Le PIA 3 doit encourager l’adoption de ces nouvelles approches. Des actions structurantes en soutien aux entreprises, notamment ETI et grosses PME, qui cherchent à transformer leur métier seront mises en place à travers cette action pour favoriser l’atteinte de cet objectif. La coopération entre entreprises de tailles différentes sera recherchée, afin de permettre aux plus petites de bénéficier de la mutualisation des pratiques sur la définition et la mise en œuvre de formation par exemple. Cette transformation numérique concerne également les grands établissements publics, en particulier dans le domaine culturel. Des actions pourront ainsi être menées pour favoriser cette transformation, notamment au travers de la mise en place de nouveaux modèles économiques associant patrimoine culturel et numérique ou développement de solutions nouvelles par des partenariats d’innovation. L’année 2018 a permis d’actionner le volet régional de cette initiative, avec la mise en place d’appels à projets régionaux. Enfin, le fonds d’investissement SPI – société de projets industriels – dont la dotation a été portée à 700 M€ dans le cadre des PIA 1 et 2, a montré l’intérêt et l’efficacité d’un outil d’intervention en capital, positionné sur un créneau qui n’était jusqu’alors pas couvert par les fonds d’investissement de la place financière, à savoir la faculté de co-investir dans des sociétés de projets créées de manière ad hoc en vue de conduire un projet d’industrialisation. SPI accélère la transformation de projets innovants en unités de production industrielle, créatrices d’emplois et implantées sur le territoire national. Les moyens financiers du fonds SPI ont été complétés par une dotation de 100m€ en provenance de la Banque européenne d’investissements. L’action du fonds SPI peut également s’étendre dans des domaines d’investissement complémentaires, par exemple dans le domaine des services. La transformation des modèles d’affaires industriels amène en effet les industriels à proposer, de manière croissante, la commercialisation d’une offre de services, basée sur l’exploitation – par exemple à la demande – de leurs produits industriels. La mutation associée du modèle d’affaires exige un renforcement significatif de la capacité financière de l’entreprise, dont le risque pourrait être partagé dans le cadre d’un dispositif ad hoc. En 2018, le fonds SPI a annoncé la signature d’accords définitifs en vue de la création de la co-entreprise METEX Noovista dont l’objectif est d’industrialiser un procédé de fermentation innovant développé par METEX. L’usine de chimie verte sera construite à Carling (Moselle), participant ainsi à la réindustrialisation de la région, et produira du PDO et de l’acide butyrique, deux molécules biosourcées, traçables et non-OGM pour des applications dans les secteurs de la cosmétique, la chimie, l’agroalimentaire et le textile.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t625 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1745,10 +1630,8 @@ Ces trois tendances portent en germe des transformations significatives dans le 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2019 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 65 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t156 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1761,10 +1644,8 @@ Ces trois tendances portent en germe des transformations significatives dans le 
 
 ACTION N° 04 100 %
 
-### Adaptation et qualification de la main d'oeuvre
-
 <!-- tableau id=p065-t327 pages=65 -->
-Adaptation et qualification de la main d'oeuvre
+- **Titre** : Adaptation et qualification de la main d'oeuvre
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1790,10 +1671,8 @@ Ce soutien pourrait passer par un appui à la mise en place de manière très r�
 
 Avec plus de 500 000 entreprises créées en 2015 et un nombre de créations d’entreprise par les jeunes de moins de 30 ans qui a plus que triplé en 10 ans, la dynamique entrepreneuriale, en particulier chez les jeunes, est très positive. L’activité entrepreneuriale française est cependant inférieure à l’intention entrepreneuriale, alors que ces indicateurs sont d’un niveau équivalent en Allemagne, au Royaume-Uni ou aux Etats-Unis : un travail reste à conduire auprès de la population française pour permettre le passage à l’acte, comme l’ont montré en 2013 les travaux menés dans le cadre des Assises de l’entrepreneuriat. La démarche de soutien au développement de la culture et de l’écosystème entrepreneuriaux est engagée. Les acteurs sont en mesure de proposer des projets ambitieux et réalistes répondant aux besoins de l’écosystème. La problématique de l’esprit d’entreprendre au sein de la société française ne se limite pas aux jeunes : le développement de la culture et de l’écosystème entrepreneuriaux français doit être encouragé auprès de l’ensemble de la population, sur des thématiques telles que la reprise d’entreprises, le rebond, l’intrapreneuriat (émergences d’innovations et d’activités nouvelles au sein d’entreprises existantes) et l’attractivité des TPE/PME pour favoriser leur accès aux talents. Les programmes French Tech Ticket et French Tech Diversité, qui visent à soutenir les talents de tous horizons par l’accueil d’entrepreneurs dans les accélérateurs des métropoles French Tech, en seront les vecteurs privilégiés. Une convention entre l’Etat et Bpifrance a été conclue pour la mise en œuvre de ce volet en juillet 2018, pour un montant total de subventions de 15 M€ L’opérateur de cette action est la Caisse des dépôts et consignations. La convention entre l’État et la Caisse des dépôts et consignations a été signée le 29 décembre 2017. La mise en œuvre opérationnelle du volet régional de cette action nécessite une modification de nature législative portée dans le cadre de la loi PACTE en cours d’examen au Parlement.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t570 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1821,10 +1700,8 @@ Les nouveaux modèles de développement d’entreprises, notamment véhiculés p
 <!-- p. 68 -->
 <!-- entete-page: 68 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t156 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1841,10 +1718,8 @@ Les nouveaux modèles de développement d’entreprises, notamment véhiculés p
 
 Le FNA, doté de 600 M€, a effectivement permis de combler une sérieuse défaillance de marché (en 2014, le marché français du capital innovation est devenu le deuxième européen en nombre d’entreprises soutenues) ; il finance via des fonds d’amorçage des jeunes entreprises innovantes dès leurs premières levées de fonds. Ce fonds de fonds a dépassé ses objectifs d’effet de levier, de grossissement de la taille des fonds et de couverture territoriale. Ce segment d’investissement étant encore trop fragile en matière de levée de fonds privés pour se passer d’un engagement public important sur les cinq à six années à venir, le PIA 3 permet de créer un nouveau fonds de fonds d’amorçage, le FNA 2. Le FNA a déjà eu des impacts positifs sur la structure du marché du capital innovation tant du côté de l’offre que du côté de la demande. Il a permis l’émergence d’équipes spécialisées et crédibles dans le financement précoce de la création d’entreprise. Il a également accompagné l’évolution de la culture entrepreneuriale en soutenant des entrepreneurs qui ont acquis une véritable expérience de la création d’entreprises. En cas de succès, ces entreprises auront besoin de financements complémentaires plus conséquents dans les prochaines années, c’est l’un des enjeux du FNA 2 souscrit en 2018 à hauteur de 250 M€. Un autre enjeu du FNA 2 est de parfaire la structuration du marché tant dans ses acteurs que dans son champ d’action. Il permettra au secteur de trouver son modèle de rentabilité et de prendre son autonomie vis-à-vis des fonds publics. Pour se faire, le FNA 2 recherchera l’accroissement de l’effet de levier qu’il exerce à l’égard des fonds privés. En consolidant la dynamique du FNA 1, le FNA 2 permettra le changement d’échelle du capital innovation en France et donc la pérennité du financement des entreprises innovantes grâce à des tours de tables plus importants et donc de plus gros tickets. L’objectif de ce changement structurel est d’atteindre une part du capital innovation par rapport au PIB égale aux pays européens les plus performants (essentiellement, les pays scandinaves avec 0,07 % du PIB). L’opérateur de cette action est Bpifrance.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t640 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1862,10 +1737,8 @@ Le FNA, doté de 600 M€, a effectivement permis de combler une sérieuse défa
 
 L’adaptation de l’offre française aux marchés étrangers et à leurs évolutions est un facteur clé de développement économique. Même pour des PME et ETI, il n’est plus suffisant de raisonner par référence à un modèle commercial strictement hexagonal, la plupart du temps très mature, alors que les opportunités de croissance sont mondiales. L’accompagnement de prises de positions stratégiques à l’international, notamment en termes de croissance externe des PME et ETI, peut être dynamisé et pourrait représenter un axe de développement nouveau, qui s’appuierait sur une densification de l’offre en fonds propres ou quasi fonds propres. L’action « Internationalisation des PME » est un outil d’accélération permettant d’effectuer des interventions ponctuelles en capital développement voire en capital risque, jusqu’à une hauteur de plusieurs dizaines de millions d’euros, et ayant un effet de levier significatif sur la croissance de quelques projets dotés, dans l’idéal, d’une ambition mondiale. Ces prises de position stratégiques peuvent passer par des acquisitions ciblées qui visent une technologie particulière ou bien par des opérations de pénétration d’un marché à l’international (déploiement de forces commerciales et techniques). Pour la mise en œuvre de cette action, il est créé le Fonds pour la croissance par  l’internationalisation destiné à accompagner les prises de position stratégiques des PME et ETI françaises à l’étranger, qui souhaitent passer par des acquisitions ciblées permettant soit d’acquérir une technologie spécifique, soit étendre une aire commerciale. Dans tous les cas, le projet permet de trouver des relais de croissance à l’étranger qui doivent avoir un impact positif sur l’activité en France. La gestion du Fonds pour la croissance par l’Internationalisation, doté au total de 200 M€ et souscrit en 2018 à hauteur de 100 M€, est confiée à Bpifrance, il effectue une vingtaine d’opérations. Il investit en fonds propres et/ou quasi fonds-propres. L’effet de levier de l’action permet d’obtenir un plan d’investissement prévisionnel total de 600 M€. L’intervention de ce fonds permet de concrétiser des investissements viables dans des délais resserrés afin de leur permettre d’exprimer au mieux et au plus vite leur potentiel industriel, économique et commercial, qui se traduira dans son retour sur investissement. L’opérateur de cette action est la Caisse des dépôts et consignations.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t526 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1885,10 +1758,8 @@ L’action de fonds de fonds via les fonds Multicap Croissance consiste à parti
 
 Enfin, le changement d’échelle permettrait une indépendance de financement alors que la France fait l’objet d’un engouement croissant de la part d’investisseurs anglo-saxons et asiatiques et que les fonds français sont aujourd’hui d’une taille plus modeste que leurs principaux concurrents étrangers (300 M€ pour l’ensemble des fonds les plus importants en France contre 650 M€ aux RU et 10 fonds avec chacun une taille supérieure à 1 Md€ aux Etats-Unis). Les entreprises françaises risquent donc d’être rapidement distancées par des concurrentes mieux financées (le ratio entre le montant du ticket et le montant du fonds est en général compris entre 1/10 et 1/15). La poursuite de l’action du PIA en fonds de fonds via l’action MC2 ne vise pas seulement à apporter des fonds propres supplémentaires mais doit aussi permettre de consolider les acteurs privés du secteur. Le soutien aux investisseurs privés permet l’émergence d’équipes de gestion couvrant de façon intégrée l’ensemble des segments de financement. Ajouté aux volumes des tickets, l’action permet de suivre une entreprise sur plusieurs tours de table. Cette stratégie permettra un passage de relais complet aux acteurs privés à moyen terme. Une première souscription du nouveau fonds a été effectuée à hauteur de 200 M€ L’opérateur de cette action est Bpifrance.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t341 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1906,10 +1777,8 @@ Cette action destinée à relever de « grands défis » en mobilisant des capit
 <!-- p. 71 -->
 <!-- entete-page: PLF 2019 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 71 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t169 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

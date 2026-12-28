@@ -40,7 +40,6 @@ Les réductions et crédits d’impôt accordés ont aussi progressé fortement 
 
 <!-- p. 2 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 2 -->
 
 imposés augmenterait de 5,1 % (+ 900 000 foyers), atteignant 47,2 % de l’ensemble des foyers fiscaux. À l’inverse, les foyers non imposés diminueraient de 2,7 %.
 
@@ -84,7 +83,6 @@ Les revenus de capitaux mobiliers (RCM) enregistrent la plus forte progression, 
 
 <!-- p. 3 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 3 -->
 
 Les revenus des bénéfices non commerciaux (BNC) affichent également une forte croissance (+ 23,5 %), portée principalement par l’augmentation des bénéfices du régime réel d’imposition qui passent de 32 Md€ à 41 Md€, les déficits étant stables (0,3 Md€). Les RCM et les BNC, qui ne représentaient que 6,5 % des revenus en 2023, contribuent à plus d’un tiers de la progression annuelle totale. Les revenus divers progressent de 16,4 %, principalement sous l’effet de la hausse des plus-values de cession de valeurs mobilières, qui passent de 15 Md€ à 19 Md€ après deux années consécutives de baisse.
 
@@ -100,7 +98,6 @@ L’évolution du revenu fiscal de référence (RFR) par part fiscale est relati
 
 <!-- p. 4 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 4 -->
 
 ### Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, revenus 2024
 
@@ -125,9 +122,9 @@ L’évolution du revenu fiscal de référence (RFR) par part fiscale est relati
 | dernier dixième | 272,66 | 2,51 | 67,14 | 3,4 | 9,53 | 1,98 | 33,4 | 40,1 |
 | dont dernier centième | 88,90 | 1,36 | 24,01 | 0,7 | 8,08 | 1,98 | 29,4 | 40,1 |
 | dont dernier millième | 38,14 | 0,89 | 6,80 | 0,1 | 5,65 | 1,89 | 21,8 | 38,0 |
-<!-- /tableau -->
 
-Notes : Le RFR par part fiscale correspond au revenu fiscal de référence du foyer rapporté à son nombre de parts fiscales. (*) Contribution Exceptionnelle sur les Hauts Revenus (**) Non significatif : Le RFR n’inclut pas les prestations sociales non imposables qui jouent un rôle majeur dans la redistribution vers les revenus modestes. Celui des foyers sous le 1er décile de revenu est donc très faible. Source : DGFiP, fichier des déclarations de revenus (POTE), 3e émission.
+- **Note** : Le RFR par part fiscale correspond au revenu fiscal de référence du foyer rapporté à son nombre de parts fiscales. (*) Contribution Exceptionnelle sur les Hauts Revenus (**) Non significatif : Le RFR n’inclut pas les prestations sociales non imposables qui jouent un rôle majeur dans la redistribution vers les revenus modestes. Celui des foyers sous le 1er décile de revenu est donc très faible. Source : DGFiP, fichier des déclarations de revenus (POTE), 3e émission.
+<!-- /tableau -->
 
 Parmi les différents dixièmes de RFR, la plus forte évolution du produit de l’impôt au barème est due au montant total payé par les foyers situés dans le milieu de la distribution de revenus (jusqu’à + 54,9 % pour les foyers du 5e dixième). Ce phénomène s’explique principalement par le faible montant initial acquitté par les populations concernées (moins de 50 € pour les foyers du 5e dixième) ainsi que par l’augmentation du nombre de foyers imposés au sein de ces dixièmes. En effet, la hausse du barème de l’impôt (+ 1,8 %) étant plus faible que celle du revenu (+ 4,9 %), un nombre non négligeable de foyers anciennement non imposés ont alors basculé dans la première tranche d’imposition. À titre d’exemple le nombre de foyers imposés au sein du 5e dixième de revenu a augmenté de 63 % (0,8 M de foyers imposés en 2025 contre 0,5 M en 2024) et celui du 6e dixième de 44,5 % (2,8 M de foyers imposés en 2025 contre 2,4 M en 2024). À l’inverse, l’impôt au barème des foyers du dernier millième reste relativement stable (+ 0,3 %).
 
@@ -135,7 +132,6 @@ L’impôt hors barème croît de manière plus homogène entre les différents 
 
 <!-- p. 5 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 5 -->
 
 La CEHR, qui concerne exclusivement les foyers du dernier décile, atteint 2 Md€ en 2024, en progression de 40,1 %. Cette hausse de la CEHR est relativement similaire entre les foyers du dernier décile, du dernier centile et du dernier millième (autour de 38,5 %). Toutefois, le montant moyen acquitté par un foyer du dernier millième s’élève à 45 k€, soit près de 95 fois le montant moyen versé par l’ensemble des foyers du dernier dixième.
 
@@ -153,7 +149,6 @@ Cependant, 45 % des crédits d’impôt (4 Md€ en hausse de 0,5 Md€) prof
 
 <!-- p. 6 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 6 -->
 
 ### Tableau 3 : Principaux crédits et réductions d’impôt pour l'impôt sur revenu 2024
 
@@ -167,7 +162,6 @@ En valeur absolue, la hausse de l’IR versé par le dernier dixième de revenus
 
 <!-- p. 7 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 7 -->
 
 ### Tableau 4 : Impôt moyen après RICI, RICI moyens et part de l’impôt avant et après RICI dans le RFR, par décile de RFR par part, revenus 2024
 
@@ -181,7 +175,6 @@ Le montant moyen des RICI varie fortement selon le niveau de revenu : il atteint
 
 <!-- p. 8 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 8 -->
 
 ## Encadré 1 : Les mécanismes de calcul de l’IR
 
@@ -199,7 +192,6 @@ Ces modalités représentent plus de 99 % du montant final de l'impôt sur le 
 
 <!-- p. 9 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 9 -->
 
 ## Encadré 2 : Principaux changements législatifs pour les revenus perçus en 2024 et en 2025
 
@@ -219,7 +211,6 @@ Pour les autres changements législatifs voir la rubrique « Pour en savoir plu
 
 <!-- p. 10 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2024 N° 41 — NOVEMBRE 2025 -->
-<!-- pied-page: 10 -->
 
 ## Encadré 3 : Nouveau calendrier de publication
 

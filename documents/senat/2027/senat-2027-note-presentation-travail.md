@@ -149,8 +149,9 @@ Le poids budgétaire des deux principaux programmes de la mission – « Accès 
 
 Évolution par programmes des crédits de la mission « Travail et emploi »
 
-<!-- tableau id=p009-t150 pages=9 unite="(en millions d’euros)" -->
-entre la LFI pour 2026 et le PLF pour 2027
+<!-- tableau id=p009-t150 pages=9 -->
+- **Titre** : entre la LFI pour 2026 et le PLF pour 2027
+- **Unité** : (en millions d’euros)
 
 | N° et intitulé du programme | + | LFI 2026 | PLF 2027 | Évolution PLF 2027 / LFI 2026 (volume) | Évolution PLF 2027 / LFI 2026 ( %) |
 | --- | --- | --- | --- | --- | --- |
@@ -164,9 +165,9 @@ entre la LFI pour 2026 et le PLF pour 2027
 |  | CP | 2 053,3 | 2 055,9 | \+ 2,6 | \+ 0,1 % |
 | TOTAL MISSION | AE | 20 026,7 | 19 087,2 | - 939,5 | - 4,7 % |
 |  | CP | 20 820,6 | 18 852,0 | - 1 968,6 | - 9,5 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 B. UNE TENDANCE BAISSIÈRE DES CRÉDITS DE LA MISSION, RENDUE
 
@@ -349,8 +350,9 @@ Les dépenses de l’État soutenant l’alternance – et en premier lieu l’a
 
 Évolution du coût de l’alternance pour la mission
 
-<!-- tableau id=p018-t531 pages=18 unite="(en millions d’euros)" -->
-entre la LFI pour 2026 et le PLF pour 2027
+<!-- tableau id=p018-t531 pages=18 -->
+- **Titre** : entre la LFI pour 2026 et le PLF pour 2027
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2026 | LFI 2026 › AE | LFI 2026 › CP | PLF 2027 | PLF 2027 › AE | PLF 2027 › CP |  | Évolution › 2026/2025 › AE | Évolution › 2026/2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -359,9 +361,9 @@ entre la LFI pour 2026 et le PLF pour 2027
 | Exonération de cotisations sociales des contrats d’apprentissage |  | 1 360 | 1 360 |  | 1 229 | 1 229 |  | - 9,6 % | - 9,6 % |
 | Exonération IR du salaire des apprentis (perte de recette estimée V&M tome II) | 702 |  |  | 717 |  |  | \+ 2,1 % |  |  |
 | TOTAL |  | 4 833 | 4 340 |  | 4 340 | 3 232 |  | - 10,2 % | - 25,5 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 [^1]: 1 Décret n° 2026-776 du 14 août 2026.
 
@@ -430,16 +432,17 @@ Pour des raisons que ne partage pas la rapporteure spéciale, le principe d’un
 
 En 2023, le montant de cette reprise a été de 2 milliards d’euros ; il a ensuite été de 2,6 milliards d’euros en 2024, de 3,35 milliards d’euros en 2025 et de 4,1 milliards d’euros en 20262. Pour 2027, il serait de 2 milliards d’euros (- 2,1 milliards d’euros).
 
-<!-- tableau id=p021-t392 pages=21 unite="(en millions d’euros)" -->
-Reprise d’excédents de l’Unédic prévue et en cours de réalisation entre 2023 et 2027
+<!-- tableau id=p021-t392 pages=21 -->
+- **Titre** : Reprise d’excédents de l’Unédic prévue et en cours de réalisation entre 2023 et 2027
+- **Unité** : (en millions d’euros)
 
 |  | 2023 | 2024 | 2025 | 2026 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- |
 | Document de cadrage | 2 000 | 2 500 | 3 000 < x < 3 200 | 3 500 < x < 4 100 | - |
 | Lois de finances et PLF 2025 | 2 000 | 2 600 | 3 350 | 4 100 | 2 000 |
-<!-- /tableau -->
 
-Source : document de cadrage relatif à la négociation de la convention de l’assurance chômage et projet de loi de finances pour 2027
+- **Source** : document de cadrage relatif à la négociation de la convention de l’assurance chômage et projet de loi de finances pour 2027
+<!-- /tableau -->
 
 Cette trajectoire était, de 2023 à 2026, globalement conforme à la trajectoire du document de cadrage. Toutefois, dans la mesure cette dernière ne se poursuit pas après 2026, aucun prélèvement n’était prévu à ce titre pour 2027.
 
@@ -507,8 +510,9 @@ La quasi-totalité des dispositifs financés par la mission fait face à une dim
 
 Évolution des crédits des principaux dispositifs en faveur de l’emploi
 
-<!-- tableau id=p025-t276 pages=25 unite="(en millions d’euros)" -->
-et des compétences portés par la mission
+<!-- tableau id=p025-t276 pages=25 -->
+- **Titre** : et des compétences portés par la mission
+- **Unité** : (en millions d’euros)
 
 | Programme 102 | LFI 2026 › AE | LFI 2026 › CP | PLF 2027 › AE | PLF 2027 › CP | Évolution 2027/2026 › AE | Évolution 2027/2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -544,9 +548,9 @@ et des compétences portés par la mission
 | › dont aide aux créateurs et repreneurs d’entrprises (ACRE) | 321 | 321 | 91 | 91 | - 71,7 % | - 71,7 % |
 | › dont exonérations particulier-employeur | 205 | 205 | 366 | 366 | \+ 78,5 % | \+ 78,5 % |
 | › dont exonérations particulier-employeur fragile (mandataire et prestataire) | 2 260 | 2 260 | 2 298 | 2 298 | \+ 1,7 % | \+ 1,7 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: - 26 - -->
@@ -627,8 +631,9 @@ L’exception à cette règle concerne les entreprises d’insertion par le trav
 
 Évolution des crédits alloués aux structures d’insertion par l’activité économique
 
-<!-- tableau id=p030-t207 pages=30 unite="(en millions d’euros et en pourcentages)" -->
-entre la LFI 2026 et le PLF 2027
+<!-- tableau id=p030-t207 pages=30 -->
+- **Titre** : entre la LFI 2026 et le PLF 2027
+- **Unité** : (en millions d’euros et en pourcentages)
 
 |  | LFI 2026 › AE | LFI 2026 › CP | PLF 2027 › AE | PLF 2027 › CP | Évolution 2027/2026 › AE | Évolution 2027/2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -639,9 +644,9 @@ entre la LFI 2026 et le PLF 2027
 | Entreprises d’insertion par le travail indépendant (EITI) | 9,6 | 9,6 | 0,0 | 0,0 | - 100,0 % | - 100,0 % |
 | Autres dispositifs | 45,7 | 45,9 | 47,1 | 48,9 | \+ 3,1 % | \+ 6,6 % |
 | TOTAL | 1 396,4 | 1 413,8 | 1 314,6 | 1 317,1 | - 5,9 % | - 6,8 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 L’observation de l’exécution des crédits de la mission lors des derniers exercices clos (2024 et 2025) montre une tendance à la sous-consommation des crédits ouverts au titre de l’IAE.
 
@@ -654,8 +659,9 @@ En comparant les prévisions pour 2027 au réalisé en 2025, les moyens apparais
 
 Évolution des crédits et des effectifs de l’IAE entre le PLF 2027
 
-<!-- tableau id=p031-t150 pages=31 unite="(en millions d’euros, en EPTP et en pourcentage)" -->
-et les dernières exécutions connues
+<!-- tableau id=p031-t150 pages=31 -->
+- **Titre** : et les dernières exécutions connues
+- **Unité** : (en millions d’euros, en EPTP et en pourcentage)
 
 |  |  | 2024 | 2024 › Prévu | 2024 | 2024 › Réalisé | 2025 › Prévu | 2025 | 2025 › Réalisé | 2027 | 2027 › Prévu | Évolution PLF 2027 / réalisé 2025 › M € |  | Évolution PLF 2027 / réalisé 2025 | Évolution PLF 2027 / réalisé 2025 › % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -674,9 +680,9 @@ et les dernières exécutions connues
 | TOTAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | Crédits (CP) |  | 1 456,6 |  | 1 324,8 | 1 389,1 |  | 1 199,4 |  | 1 268,2 | 68,8 |  |  |  | 5,7 % |
 | › | Effectifs |  | 100 227 |  | 84 614 | 84 911 |  | 82 432 |  | 77 889 | - 4 543 |  |  |  | - 5,5 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires et la note d’exécution budgétaire 2025
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires et la note d’exécution budgétaire 2025
+<!-- /tableau -->
 
 Entendue par la rapporteure spéciale, la fédération des entreprises d’insertion (FEI) s’inquiète néanmoins de la diminution globale des crédits dédiés à l’IAE dans le contexte actuel de remontée du chômage. Toujours selon la FEI, cette baisse de budget aurait pour conséquence directe la suppression d’environ 4 000 emplois, auxquels s’ajoutent les permanents qui accompagnent les salariés en insertion.
 
@@ -763,9 +769,9 @@ RESSOURCES 12 723 Contributions 12 161 dont Cufpa et CSA 11 552 609 0 464 43 55 
 | Dépenses de fonctionnement |
 | Dépenses d’investissement |
 | Intérêt sur concours bancaires SOLDE PRÉVISIONNEL |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après France compétences
+- **Source** : commission des finances du Sénat, d’après France compétences
+<!-- /tableau -->
 
 Entre 2020 et 2025, comme l’a souligné la Cour des comptes1, la très forte dynamique des entrées en apprentissage, dispositif passé d’un fonctionnement contingenté à un fonctionnement en enveloppe ouverte avec la loi « Avenir professionnel »2 de 2018 et « dopé » par l’élargissement du bénéfice de l’aide exceptionnelle aux employeurs aux entreprises de plus de 250 salariés et aux apprentis de l’enseignement supérieur, a contribué à alourdir considérablement les charges de l’opérateur, sans que ses ressources ne bénéficient d’une évolution comparable.
 
@@ -782,17 +788,17 @@ Les budget 2025 et 2026, le financement de l’apprentissage et de la formation 
 
 La dotation à France compétences budgétée dans la LFI pour 2025 s’est ainsi établie à environ 913 millions d’euros. Elle s’est établie à 673 millions d’euros en 2026. En 2027, pour la première fois depuis 2022, aucune dotation de soutien à France compétences n’est inscrite sur les crédits de la mission « Travail, emploi et administration des ministères sociaux ».
 
-<!-- tableau id=p035-t519 pages=35 unite="(en millions d’euros)" -->
-Évolution du montant de la subvention versée à France Compétences
+<!-- tableau id=p035-t519 pages=35 -->
+- **Titre** : Évolution du montant de la subvention versée à France Compétences
+- **Unité** : (en millions d’euros)
 
 | 2021 | 2022 | 2023 | 2024 | 2025 | LFI 2026* | PLF 2027* |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 4 000 | 1 596 | 1 350 | 850 | 573 | 0 |
 
-* Selon les données du projet annuel de performances annexé au PLF 2027
+- **Note** : * Selon les données du projet annuel de performances annexé au PLF 2027
+- **Source** : commission des finances du Sénat
 <!-- /tableau -->
-
-Source : commission des finances du Sénat
 
 Au contraire, France compétences étant de nouveau à l’équilibre, depuis 2026, les économies que le présent projet de loi continue de faire porter à l’opérateur sont maintenant captées par l’État, qui propose à l’article 42 du PLF 2027 d’écrêter la Cufpa revenant à France compétences pour la reverser sur le budget général.
 
@@ -832,8 +838,9 @@ Source : rapport n° 887 d’Emmanuel Capus sur la régulation du CPF (2026)
 
 Ces mesures ont globalement atteint leurs objectifs d’économies budgétaires : selon le rapport récent remis par Emmanuel Capus, alors rapporteur spécial, sur la régulation du CPF1, leur impact cumulé s’établit en effet autour d’1 milliard d’euros.
 
-<!-- tableau id=p037-t445 pages=37 unite="(en millions d’euros)" -->
-Impact budgétaire des mesures de régulation instituées depuis 2024
+<!-- tableau id=p037-t445 pages=37 -->
+- **Titre** : Impact budgétaire des mesures de régulation instituées depuis 2024
+- **Unité** : (en millions d’euros)
 
 | Mesure de régulation | Impact budgétaire › Première année | Impact budgétaire › Année pleine |
 | --- | --- | --- |
@@ -844,9 +851,9 @@ Impact budgétaire des mesures de régulation instituées depuis 2024
 | Inéligibilité ACRE | 60 | 60 |
 | Restriction d’éligibilité et plafonnement permis de conduire | 252 | 302 |
 | TOTAL | 845 | 949 |
-<!-- /tableau -->
 
-Source : rapport n° 887 d’Emmanuel Capus sur la régulation du CPF (2026)
+- **Source** : rapport n° 887 d’Emmanuel Capus sur la régulation du CPF (2026)
+<!-- /tableau -->
 
 Le projet de loi de finances pour 2027 s’inscrit dans la même démarche, puisque son article 89 prévoit de nouvelles mesures d’économies. Il est d’abord prévu de soumettre, à quelques exceptions près, les demandeurs d’emploi au « ticket modérateur » du titulaire, dont le montant serait d’ailleurs porté par décret à 150 euros – il en est attendu une économie de 150 millions d’euros. Il est également prévu de permettre, dans de très nombreux cas, une majoration de ce ticket modérateur, à hauteur de 350 euros, pour les titulaires en emploi – il en est attendu un rendement de 200 millions d’euros.
 
@@ -936,7 +943,7 @@ Le PLF pour 2027 prévoit quant à lui une légère augmentation des AE (+ 6,2 %
 <!-- entete-page: - 42 - -->
 
 <!-- tableau id=p042-t133 pages=42 -->
-Régime des aides à l’embauche des apprentis
+- **Titre** : Régime des aides à l’embauche des apprentis
 
 | Avant 2023 – Juxtaposition de l’aide unique et de l’aide exceptionnelle | Avant 2023 – Juxtaposition de l’aide unique et de l’aide exceptionnelle | Avant 2023 – Juxtaposition de l’aide unique et de l’aide exceptionnelle |
 | --- | --- | --- |
@@ -956,9 +963,9 @@ Régime des aides à l’embauche des apprentis
 |  | À compter de 2025 – Révision du barème de l’aide fusionnée |  |
 | Contrats conclus après le 7 mars 2026 |  |  |
 | Uniquement la 1ère année du contrat Pour les entreprises de moins de 250 salariés : 4500 euros sous le niveau bac + 2 ; 2 000 euros à partir du niveau bac + 3 Pour les entreprises de plus de 250 salariés : 2 000 euros pour un niveau infra bac ; 1 500 euros pour un niveau entre bac et bac + 2 ; 750 euros à partir du niveau bac + 3 |  |  |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: - 43 - -->
@@ -1043,8 +1050,9 @@ Le financement des opérateurs rattachés à la mission « Travail, emploi et ad
 
 Évolution des subventions pour charges de service public (SCSP)
 
-<!-- tableau id=p047-t304 pages=47 unite="(en millions d’euros)" -->
-et des transferts versés aux opérateurs (CP)
+<!-- tableau id=p047-t304 pages=47 -->
+- **Titre** : et des transferts versés aux opérateurs (CP)
+- **Unité** : (en millions d’euros)
 
 | Opérateur (Programme de rattachement) | LFI 2026 | PLF 2027 | Variation 2027-2026 |
 | --- | --- | --- | --- |
@@ -1062,11 +1070,10 @@ et des transferts versés aux opérateurs (CP)
 | Agences régionales de santé (P124-155) | 625,9 | 630,4 | \+ 0,7 % |
 | INTEFP (P155) | 14,4 | 14,4 | - |
 | TOTAL | 4 727,4 | 4 141,1 | - 12,4 % |
+
+- **Note** : Établissement pour l’insertion dans l’emploi (EPIDE), Centre pour le développement de l’information sur la formation permanente (Centre INFFO), Agence nationale pour la formation professionnelle des adultes (AFPA), Agence nationale pour l’amélioration des conditions de travail (ANACT), Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP).
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
 <!-- /tableau -->
-
-Note : Établissement pour l’insertion dans l’emploi (EPIDE), Centre pour le développement de l’information sur la formation permanente (Centre INFFO), Agence nationale pour la formation professionnelle des adultes (AFPA), Agence nationale pour l’amélioration des conditions de travail (ANACT), Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP).
-
-Source : commission des finances du Sénat, d’après les documents budgétaires
 
 Cette diminution résulte essentiellement d’évolutions contrastées des principales subventions versées par la mission aux principaux opérateurs qui lui sont rattachés. En effet, alors que le financement par la mission de France Travail diminue (- 3,6 %), le soutien accordé à France compétences est supprimé à la faveur du retour à l’équilibre de cet opérateur (- 100 %).
 
@@ -1081,8 +1088,9 @@ Il en va de même pour les effectifs des opérateurs de la mission, France Trava
 
 Évolution des plafonds d’emplois des opérateurs
 
-<!-- tableau id=p048-t349 pages=48 unite="(en ETPT)" -->
-entre la LFI 2026 et le PLF 2027
+<!-- tableau id=p048-t349 pages=48 -->
+- **Titre** : entre la LFI 2026 et le PLF 2027
+- **Unité** : (en ETPT)
 
 | Opérateur (Programme de rattachement) | LFI 2026 | PLF 2027 | Variation 2027-2026 |
 | --- | --- | --- | --- |
@@ -1102,9 +1110,9 @@ entre la LFI 2026 et le PLF 2027
 | dont sous plafond | 91 | 91 | 0 |
 | dont hors plafond | 0 | 0 | 0 |
 | TOTAL | 67 664 | 62 921 | - 4 743 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: - 49 - -->

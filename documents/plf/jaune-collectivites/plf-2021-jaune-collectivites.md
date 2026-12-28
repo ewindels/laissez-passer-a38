@@ -1201,7 +1201,7 @@ L’adhésion des collectivités a donc été forte, d’autant plus que 17 autr
 Tableau 7 : Taux de signature des contrats de Cahors par catégorie de collectivité
 
 <!-- tableau id=p031-t298 pages=31 -->
-Source : Direction du budget Les 321 collectivités signataires représentent  116 Md€ de dépenses réelles de fonctionnement, soit 66 % de la dépense totale de fonctionnement des collectivités locales.
+- **Titre** : Source : Direction du budget Les 321 collectivités signataires représentent  116 Md€ de dépenses réelles de fonctionnement, soit 66 % de la dépense totale de fonctionnement des collectivités locales.
 
 | (Md€) | Dépenses réelles de fonctionnement des 321 collectivités en 2019 | Dépenses réelles de fonctionnement des collectivités en 2019 | Taux de couverture |
 | --- | --- | --- | --- |
@@ -1361,7 +1361,7 @@ Les finances du bloc communal sont globalement peu sensibles au contexte économ
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 35 -->
 
 <!-- tableau id=p035-t161 pages=35 -->
-Plus particulièrement, l’effet rebond anticipé par la direction générale du Trésor est estimé à +10% pour les DMTO et à un niveau supérieur à celui du PIB pour les recettes de TVA.
+- **Titre** : Plus particulièrement, l’effet rebond anticipé par la direction générale du Trésor est estimé à +10% pour les DMTO et à un niveau supérieur à celui du PIB pour les recettes de TVA.
 
 |  |
 | --- |
@@ -1887,7 +1887,7 @@ Les PSR se définissent comme la rétrocession directe au profit des collectivit
 Les PSR bénéficient de règles simplifiées tant au stade du vote des lois de finances qu’à celui de leur exécution. Ainsi, ils ne donnent pas lieu à une présentation sous forme de missions / programmes / actions dotés d’objectifs et d’indicateurs de performance, même si, en pratique, des indicateurs portant sur les PSR en faveur des collectivités territoriales sont présentés en annexe des projets et rapports annuels de performances de la mission « Relations avec les collectivités territoriales ». Par ailleurs, il n’existe pas de distinction entre autorisations d’engagement et crédits de paiement (les crédits des prélèvements sur recettes sont assimilables à des dotations en AE = CP). Enfin, ils ne se voient pas appliquer les règles de gestion propres aux crédits budgétaires (réserve de précaution, dégel, report).
 
 <!-- tableau id=p053-t360 pages=53 -->
-Dans le PLF pour 2021, les PSR au profit des collectivités territoriales s’élèvent à 43,2 Md€ (à périmètre courant), en augmentation d’un peu plus de + 2 Md€ par rapport à la LFI pour 2020 :
+- **Titre** : Dans le PLF pour 2021, les PSR au profit des collectivités territoriales s’élèvent à 43,2 Md€ (à périmètre courant), en augmentation d’un peu plus de + 2 Md€ par rapport à la LFI pour 2020 :
 
 | PLF 2021 Mesures de périmètre PLF 2021 AE=CP ; en € LFI 2020 (périmètre constant) du PLF 2021 (périmètre courant) | PLF 2021 Mesures de périmètre PLF 2021 AE=CP ; en € LFI 2020 (périmètre constant) du PLF 2021 (périmètre courant) | PLF 2021 Mesures de périmètre PLF 2021 AE=CP ; en € LFI 2020 (périmètre constant) du PLF 2021 (périmètre courant) | PLF 2021 Mesures de périmètre PLF 2021 AE=CP ; en € LFI 2020 (périmètre constant) du PLF 2021 (périmètre courant) | PLF 2021 Mesures de périmètre PLF 2021 AE=CP ; en € LFI 2020 (périmètre constant) du PLF 2021 (périmètre courant) |
 | --- | --- | --- | --- | --- |
@@ -2395,7 +2395,7 @@ Les dégrèvements et les admissions en non-valeur sont des prises en charge par
 <!-- entete-page: 76 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2021 -->
 
 <!-- tableau id=p076-t158 pages=76 -->
-Règles Contribuables Collectivités État
+- **Titre** : Règles Contribuables Collectivités État
 
 | Les dégrèvements n'affectent pas le produit de l'impôt versé aux collectivités. Les hausses de taux sont répercutées sur le montant des dégrèvements | Diminution partielle ou totale de la cotisation | Sans incidence. Perception de l'intégralité des produits attendus. Ces produits attendus sont déterminés lors du vote des taux par les collectivités après communication des bases taxables par les services de la DGFIP | Prise en charge du paiement de l'impôt dû par les contribuables afin de garantir aux collectivités les produits attendus |
 | --- | --- | --- | --- |
@@ -2517,7 +2517,7 @@ Communes EPCI Départements Régions Autres
 Figure 36 : Part de la fiscalité locale prise en charge par l’État par catégorie de collectivités de 2010 à 2019
 
 <!-- tableau id=p080-t476 pages=80 -->
-Source : Données d’exécution (DGFiP), calculs direction du budget
+- **Titre** : Source : Données d’exécution (DGFiP), calculs direction du budget
 
 | Catégories de collectivités | Communes | EPCI | Départements | Régions | Autres |
 | --- | --- | --- | --- | --- | --- |
@@ -2734,7 +2734,7 @@ Source : Direction du budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p087-t212 pages=87 -->
-Compensations versées au titre de l'exonération
+- **Titre** : Compensations versées au titre de l'exonération
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2758,7 +2758,7 @@ Source : Direction du budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p087-t579 pages=87 -->
-Compensations versées au titre de l'exonération
+- **Titre** : Compensations versées au titre de l'exonération
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2780,7 +2780,7 @@ Source : Direction du budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p088-t146 pages=88 -->
-Compensations versées au titre de l'exonération
+- **Titre** : Compensations versées au titre de l'exonération
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2826,7 +2826,7 @@ générations Taux 2005 pour 3ème génération
 EPCI
 
 <!-- tableau id=p088-t254 pages=88 -->
-2014.
+- **Titre** : 2014.
 
 |  |
 | --- |
@@ -2976,7 +2976,7 @@ Somme algébrique des écarts entre le panier réel de ressources fiscales 2010 
 Régions
 
 <!-- tableau id=p089-t519 pages=89 -->
-2010.
+- **Titre** : 2010.
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3000,7 +3000,7 @@ DEGREVEMENTS
 Allègements fiscaux
 
 <!-- tableau id=p090-t244 pages=90 -->
-Bénéficiaires Dispositifs
+- **Titre** : Bénéficiaires Dispositifs
 
 | Taxe professionnelle / Contribution économique territoriale | Plafonnement en fonction de la Valeur Ajoutée (PVA) | Art 1647 B sexies du Code Général des Impôts | Personnes physiques et morales | Le Plafonnement en fonction de la Valeur Ajoutée de la Contribution Economique Territoriale se substitue au PVA de la Taxe Professionnelle à/c de 2010. L'esprit du dispositif reste identique (seuil de plafonnement à 3% de la valeur ajoutée) et vise à adapter le montant de la contribution aux capacités contributives des contribuables. |
 | --- | --- | --- | --- | --- |
@@ -3023,7 +3023,7 @@ DEGREVEMENTS
 Allègements fiscaux
 
 <!-- tableau id=p091-t174 pages=91 -->
-Bénéficiaires Dispositifs
+- **Titre** : Bénéficiaires Dispositifs
 
 | Taxes foncières | Dégrèvement partiel de la taxe foncière sur les propriétés non bâties pour les pertes de recoltes | Art 1398 du Code Général des Impôts | Propriétaires fonciers | Dégrèvement accordé sur réclamation, en cas de pertes de récoltes ou de pertes de betails. |
 | --- | --- | --- | --- | --- |
@@ -3113,10 +3113,8 @@ CP exécutés) Source : Direction du budget
 <!-- p. 99 -->
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 99 -->
 
-### 1. La mission « Travail et emploi » PLF 2021 : 1,9 Md€ en AE et 1,6 Md€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p099-t177 pages=99 -->
-\1. La mission « Travail et emploi » PLF 2021 : 1,9 Md€ en AE et  1,6 Md€ en CP destinés aux collectivités territoriales.
+- **Titre** : 1. La mission « Travail et emploi » PLF 2021 : 1,9 Md€ en AE et  1,6 Md€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission Récapitulatif des crédits en exécution 2019 | Objet de la mission Récapitulatif des crédits en exécution 2019 | Objet de la mission Récapitulatif des crédits en exécution 2019 | Objet de la mission Récapitulatif des crédits en exécution 2019 |
 | --- | --- | --- | --- |
@@ -3139,10 +3137,8 @@ Le programme 102 contribue au financement des contrats aidés dans le secteur no
 <!-- p. 100 -->
 <!-- entete-page: 100 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2021 -->
 
-### 2. La mission « Enseignement scolaire » PLF 2021 : 243,4 M€ en AE et en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p100-t176 pages=100 -->
-\2. La mission « Enseignement scolaire » PLF 2021 : 243,4 M€ en AE et en CP destinés aux collectivités territoriales.
+- **Titre** : 2. La mission « Enseignement scolaire » PLF 2021 : 243,4 M€ en AE et en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -3176,10 +3172,8 @@ Les crédits relevant du programme 230 versés aux collectivités demeurent prin
 <!-- p. 102 -->
 <!-- entete-page: 102 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2021 -->
 
-### 3. La mission « Outre-mer » PLF 2021 : 476,4 M€ d’AE et 389,7 M€ de CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p102-t175 pages=102 -->
-\3. La mission « Outre-mer » PLF 2021 : 476,4 M€ d’AE et 389,7 M€ de CP destinés aux collectivités territoriales.
+- **Titre** : 3. La mission « Outre-mer » PLF 2021 : 476,4 M€ d’AE et 389,7 M€ de CP destinés aux collectivités territoriales.
 
 | Objet de la mission Récapitulatif des crédits en exécution 2019 | Objet de la mission Récapitulatif des crédits en exécution 2019 | Objet de la mission Récapitulatif des crédits en exécution 2019 | Objet de la mission Récapitulatif des crédits en exécution 2019 |
 | --- | --- | --- | --- |
@@ -3213,10 +3207,8 @@ enveloppe complétée par une ligne d'assistance à maîtrise d'ouvrage constitu
 <!-- p. 104 -->
 <!-- entete-page: 104 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2021 -->
 
-### 4. La mission « Cohésion des territoires » PLF 2021 : 386,7 M€ en AE et 428,6 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p104-t175 pages=104 -->
-\4. La mission « Cohésion des territoires » PLF 2021 : 386,7 M€ en AE et 428,6 M€ en CP destinés aux collectivités.
+- **Titre** : 4. La mission « Cohésion des territoires » PLF 2021 : 386,7 M€ en AE et 428,6 M€ en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -3280,10 +3272,8 @@ vulnérables » En 2019, 59,9 M€ en AE et en CP ont été versés aux collecti
 <!-- p. 107 -->
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 107 -->
 
-### 5. La mission « Financement des aides aux collectivités pour l'électrification rurale » PLF 2021 : 381,8 M€ en AE et en CP destinés aux collectivités.
-
 <!-- tableau id=p107-t190 pages=107 -->
-\5. La mission « Financement des aides aux collectivités pour l'électrification rurale » PLF 2021 : 381,8 M€ en AE et en CP destinés aux collectivités.
+- **Titre** : 5. La mission « Financement des aides aux collectivités pour l'électrification rurale » PLF 2021 : 381,8 M€ en AE et en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -3309,10 +3299,8 @@ d'électricité par des énergies renouvelables ou de production de proximité d
 <!-- p. 109 -->
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 109 -->
 
-### 6. La mission « Culture » PLF 2021 : 306,2 M€ en AE et 300,2 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p109-t175 pages=109 -->
-\6. La mission « Culture » PLF 2021 : 306,2 M€ en AE et  300,2 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 6. La mission « Culture » PLF 2021 : 306,2 M€ en AE et  300,2 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission › La mission « Culture » est consacrée à la protection, la conservation et la mise en valeur du patrimoine culturel, au soutien à la création artistique, l’enseignement et l’éducation artistiques et culturels et à la transmission des savoirs. | Récapitulatif des crédits en exécution 2019 › P224 › Programmes | Récapitulatif des crédits en exécution 2019 › P224 › Montants versés aux collectivités locales en 2019 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P131 P175 › Montants estimés des subventions en 2021 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P131 P175 › Part dans le total des crédits du programme prévus pour 2021 |
 | --- | --- | --- | --- | --- |
@@ -3343,10 +3331,8 @@ En 2019, 75,2 M€ d’AE et 57,7 M€ de CP ont été versés aux collectivité
 <!-- p. 111 -->
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 111 -->
 
-### 7. La mission « Solidarité, insertion et égalité des chances » PLF 2021 : 322,4 M€ en AE et en CP destinés aux collectivités.
-
 <!-- tableau id=p111-t175 pages=111 -->
-\7. La mission « Solidarité, insertion et égalité des chances » PLF 2021 : 322,4 M€ en AE et en CP destinés aux collectivités.
+- **Titre** : 7. La mission « Solidarité, insertion et égalité des chances » PLF 2021 : 322,4 M€ en AE et en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -3377,10 +3363,8 @@ Pour le programme 137 « Égalité entre les femmes et les hommes », 350 000 �
 <!-- p. 113 -->
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 113 -->
 
-### 8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2021 : 44,0 M€ en AE et 44,9 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p113-t176 pages=113 -->
-\8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2021 : 44,0 M€ en AE et 44,9 M€ en CP destinés aux collectivités.
+- **Titre** : 8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2021 : 44,0 M€ en AE et 44,9 M€ en CP destinés aux collectivités.
 
 | Objet de la mission › La mission « Agriculture, alimentation, forêt et affaires rurales » a pour finalité l’accompagnement de l'agriculture dans ses évolutions en conciliant cet objectif avec la viabilité économique des exploitations et le cadre communautaire dans lequel ce secteur s’insère, l'équilibre écologique et la vitalité des territoires ruraux, ainsi que le développement économique et qualitatif des filières agricole et agroalimentaire, le développement équilibré et durable des forêts et l’amélioration de la qualité des productions agricoles et de la santé des consommateurs. | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Programmes | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Montants versés aux collectivités locales en 2019 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Montants estimés des subventions en 2021 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Part dans le total des crédits du programme prévus pour 2021 |
 | --- | --- | --- | --- | --- |
@@ -3411,10 +3395,8 @@ Ainsi, en PLF 2021,  sur les 44,0 M€ en AE et 44,9 M€ en CP prévus sur la m
 <!-- p. 115 -->
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 115 -->
 
-### 9. La mission « Sécurités » PLF 2021 : 126 M€ en AE et 130,3 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p115-t176 pages=115 -->
-\9. La mission « Sécurités » PLF 2021 : 126 M€ en AE et 130,3 M€ en CP destinés aux collectivités.
+- **Titre** : 9. La mission « Sécurités » PLF 2021 : 126 M€ en AE et 130,3 M€ en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 | Récapitulatif des crédits en exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -3452,10 +3434,8 @@ En 2019, les collectivités ont reçu 2 M€ d’AE et de CP au titre du program
 <!-- p. 117 -->
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 117 -->
 
-### 10. La mission « Écologie, développement et mobilité durables » PLF 2021 : 296,9 M€ en AE et 331,1 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p117-t185 pages=117 -->
-\10.  La mission « Écologie, développement et mobilité durables » PLF 2021 : 296,9 M€ en AE et 331,1 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 10.  La mission « Écologie, développement et mobilité durables » PLF 2021 : 296,9 M€ en AE et 331,1 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission › La mission « Écologie, développement et mobilité durables » comprend les programmes relatifs aux transports, à l’écologie, à la météorologie, à l’information géographique et au soutien de la mission. | Récapitulatif des crédits en exécution 2019 › P205 P217 P113 P181 P203 › Programmes | Récapitulatif des crédits en exécution 2019 › P205 P217 P113 P181 P203 › Montants versés aux collectivités locales en 2019 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P205 P217 P113 P181 P203 › Montants estimés des subventions en 2021 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P205 P217 P113 P181 P203 › Part dans le total des crédits du programme prévus pour 2021 |
 | --- | --- | --- | --- | --- |
@@ -3695,7 +3675,7 @@ Source : Direction du budget Chaque année, le Gouvernement remet au Parlement u
 | › Pour 2017 | 71,4% | 73,9% | 64,7% |
 | › Pour 2018 | 71,4% | 74,4% | 77,3% |
 
-* Y compris la Métropole de Lyon pour 2015
+- **Note** : * Y compris la Métropole de Lyon pour 2015
 <!-- /tableau -->
 
 Tableau 36 : Evolution du ratio d’autonomie financière depuis 2003
@@ -3834,7 +3814,7 @@ Source : Direction du budget
 <!-- entete-page: 134 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2021 -->
 
 <!-- tableau id=p134-t140 pages=134 -->
-LFI PLF 2021 Evolution de la fiscalité transférée constant 2013 2014 2015 2016 2017 2018 2019 2020
+- **Titre** : LFI PLF 2021 Evolution de la fiscalité transférée constant 2013 2014 2015 2016 2017 2018 2019 2020
 
 | Droit départemental d'enregistrement et taxe de publicité foncière Fiscalité transférée au titre (Départements - Hors DMTO-RTP) de l'acte I de la décentralisation Cartes grises - (régions - décentralisation acte I) › TICPE - RMI/RSA (départements) TICPE - Acte II hors RSA (loi LRL de 2004 et compensation de la suppression de la "vignette") Fiscalité transférée au titre de l'acte II de la dont TICPE - régions décentralisation dont TICPE - départements dont TSCA - départements (article 52) › TSCA - article 77 (départements - réforme de la fiscalité directe locale) Fiscalité transférée au titre TASCOM (communes - réforme de la fiscalité directe locale) de la réforme de la fiscalité Droit départemental d'enregistrement et taxe de publicité foncière (DMTO-directe locale RTP) Rebasage des taux de frais de gestion (TH, TFPB, TFPNB) › TSCA - article 53 (départements - SDIS) Fiscalité transférée au titre du pacte de confiance et de responsabilité pour les départements Fiscalité transférée à des TSCA - article 11-II (Marseille - BMP) titres divers TICPE - Mayotte (départementalisation) TICPE - Maptam et NOTRe | 7 880 8 085 7 779 7 924 9 159 10 263 10 658 1 988 2 051 2 062 2 140 2 174 2 244 2 300 › 5 859 5 861 5 861 5 861 5 861 5 862 5 782 6 442 6 449 6 536 6 727 6 840 6 971 7 027 3 212 3 214 3 213 3 437 3 555 3 490 3 524 652 658 655 671 672 679 679 2 577 2 577 2 668 2 619 2 613 2 802 2 824 › 3 132 3 330 3 408 3 359 3 394 3 409 3 430 657 692 803 753 771 772 790 495 508 489 498 576 645 670 2 278 2 372 2 476 2 570 2 571 2 659 › 991 1 029 1 057 1 037 1 037 1 096 1 136 827 874 906 951 959 970 10 10 10 10 10 10 10 5 20 17 17 26 77 62 18 48 59 60 | 12 244 2 459 › 5 273 7 060 3 418 674 2 968 › 3 596 821 770 2 756 › 1 189 1 017 10 62 62 | 12 363 2 225 › 5 141 7 009 3 324 658 3 123 › 3 830 780 777 2 811 › 1 267 1 067 10 62 62 |
 | --- | --- | --- | --- |
@@ -3852,7 +3832,7 @@ Source : Direction du budget
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE 135 -->
 
 <!-- tableau id=p135-t156 pages=135 -->
-Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
+- **Titre** : Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
 
 | Evolution de la fiscalité transférée en exécution | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4042,7 +4022,7 @@ Source : OFGPL, Les finances des collectivités locales en 2020 La plupart des m
 <!-- entete-page: PLF 2021 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION 141 -->
 
 <!-- tableau id=p141-t164 pages=141 -->
-Les montants consacrés en 2019 et 2020 aux dispositifs de péréquation horizontale et verticale, pour chaque type de dispositif et dans l’ensemble, étaient les suivants :
+- **Titre** : Les montants consacrés en 2019 et 2020 aux dispositifs de péréquation horizontale et verticale, pour chaque type de dispositif et dans l’ensemble, étaient les suivants :
 
 | En millions d'euros | Montant 2019 | Montant 2020 | Part dans la péréquation totale en 2020 |
 | --- | --- | --- | --- |
@@ -4243,7 +4223,7 @@ L’État garantit aux collectivités territoriales le montant intégral des imp
 Mise en recouvrement Majoration
 
 <!-- tableau id=p152-t560 pages=152 -->
-Impôts
+- **Titre** : Impôts
 
 | 31 août 15 octobre Taxes foncières | 31 août 15 octobre Taxes foncières | 31 août 15 octobre Taxes foncières |
 | --- | --- | --- |
@@ -4620,7 +4600,7 @@ La dotation est majorée de + 8 M€ entre la LFI 2020 et le PLF 2021 au titre d
 Objet Compenser une partie des accroissements nets de charges de Saint-Martin à la suite des transferts de compétences effectués à leur profit. Bénéficiaires Collectivité de Saint-Martin Critères d'éligibilité N.A. Modalités de répartition Montants individuels fixes depuis 2009. Modalités d'évolution Montant fixé par l'article L. 6364-5 du CGCT.
 
 <!-- tableau id=p162-t325 pages=162 -->
-Principales évolutions proposées dans le PLF pour 2021 Aucune évolution proposée.
+- **Titre** : Principales évolutions proposées dans le PLF pour 2021 Aucune évolution proposée.
 
 |  | Fonds de mobilisation départemental pour l’insertion (FMDI) |
 | --- | --- |
@@ -4689,7 +4669,7 @@ A champ courant, le montant du PSR de l'Etat au titre de la compensation d'exon�
 <!-- entete-page: 164 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2021 -->
 
 <!-- tableau id=p164-t132 pages=164 -->
-Dotation de compensation de la réforme de la taxe professionnelle (DCRTP)
+- **Titre** : Dotation de compensation de la réforme de la taxe professionnelle (DCRTP)
 
 | Montant PLF 2021 › Montant LFI 2020 | 2,9 Md€ dont 1,1 Md€ pour le bloc communal, 1,3 Md€ pour les départements et 492 M€ pour les régions (en AE=CP) › 2,9 Md€ dont Md€ pour le bloc communal, Md€ pour les départements et M€ pour les régions (en AE=CP) |
 | --- | --- |
@@ -4839,7 +4819,7 @@ Compensation égale à la différence entre le produit de versement transport ef
 Modalités de répartition
 
 <!-- tableau id=p167-t380 pages=167 -->
-Principales évolutions proposées dans le PLF pour 2021 Aucune évolution proposée.
+- **Titre** : Principales évolutions proposées dans le PLF pour 2021 Aucune évolution proposée.
 
 | PSR de l’État au profit de la collectivité territoriale de Guyane |
 | --- |
@@ -4950,10 +4930,8 @@ Principales évolutions proposées dans le PLF pour 2021 Aucune évolution propo
 <!-- p. 170 -->
 <!-- entete-page: 170 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2021 -->
 
-### 2. La mission « Relations avec les collectivités territoriales »
-
 <!-- tableau id=p170-t166 pages=170 -->
-\2. La mission « Relations avec les collectivités territoriales »
+- **Titre** : 2. La mission « Relations avec les collectivités territoriales »
 
 |  | Dotation d’équipement des territoires ruraux (DETR) |
 | --- | --- |

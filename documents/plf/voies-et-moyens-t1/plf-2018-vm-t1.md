@@ -129,7 +129,7 @@ Les prévisions de recettes de l’État pour 2017 et 2018 s’établissent comm
 <!-- /tableau -->
 
 <!-- tableau id=p007-t619 pages=7 -->
-Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
+- **Titre** : Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
 
 |  | PIB en valeur PIB en volume (1) | PIB en valeur PIB en volume (1) | IPC hors tabac* | Évolution spontanée des RFN (2) | Élasticité des RFN (2)/(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -137,7 +137,7 @@ Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-
 | 2017 | 2,5% | 1,7% | 1,0% | 3,7% | 1,5 |
 | 2018 | 2,9% | 1,7% | 1,0% | 3,5% | 1,2 |
 
-* l’IPC hors tabac diffère du déflateur du PIB
+- **Note** : * l’IPC hors tabac diffère du déflateur du PIB
 <!-- /tableau -->
 
 L’élasticité des recettes fiscales, qui correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB, est de 1,5 pour 2017 et 1,2 pour 2018. L’élasticité des recettes fiscales nettes au PIB serait égale à 1,5 en 2017, le dynamisme étant porté notamment par la TVA et l’impôt sur les sociétés. En 2018, l’élasticité des recettes fiscales serait supérieure à l’unité, principalement portée par l’impôt sur les sociétés dans un contexte d’environnement macroéconomique favorable aux entreprises en 2017. Ces estimations sont cohérentes avec l’élasticité globale des prélèvements obligatoires, évaluée à 1,3 pour 2017 et 1,0 pour 2018.
@@ -210,7 +210,7 @@ Le présent projet de loi de finances pour 2018 prend par ailleurs en compte, su
 <!-- entete-page: 10 Évaluation des recettes du budget général Voies et Moyens I PRÉVISION DES RECETTES FISCALES ET NON FISCALES PLF 2018 -->
 
 <!-- tableau id=p010-t139 pages=10 -->
-L’évolution du coût des contentieux (hors recettes) est détaillée dans le tableau ci-dessous :
+- **Titre** : L’évolution du coût des contentieux (hors recettes) est détaillée dans le tableau ci-dessous :
 
 | en Md€ | 2016 › Exécution | 2017 › LFI | 2017 › Révisé | 2018 › PLF |
 | --- | --- | --- | --- | --- |
@@ -314,7 +314,9 @@ Consécutivement au changement de comptabilisation des restitutions de CVAE à c
 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
-<!-- tableau id=p013-t212 pages=13 unite="(en milliers d’euros)" -->
+<!-- tableau id=p013-t212 pages=13 -->
+- **Unité** : (en milliers d’euros)
+
 |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | -1 105 900 |  | 1 732 000 | -283 157 | 342 943 |
@@ -392,7 +394,9 @@ Consécutivement au changement de comptabilisation des restitutions de CVAE à c
 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p016-t199 pages=16 unite="(en millions d’euros)" -->
+<!-- tableau id=p016-t199 pages=16 -->
+- **Unité** : (en millions d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 387 422 | 401 182 | 398 320 | 9 527 | -819 | -3 393 | 343 | 403 978 |
@@ -436,7 +440,9 @@ Consécutivement au changement de comptabilisation des restitutions de CVAE à c
 
 ### IMPÔT NET SUR LE REVENU
 
-<!-- tableau id=p019-t186 pages=19 unite="(en milliers d’euros)" -->
+<!-- tableau id=p019-t186 pages=19 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur le revenu | 71 750 734 | 73 352 000 | 72 556 459 | 2 754 656 | -1 398 196 | -1 188 000 | 0 | 72 724 919 |
@@ -582,8 +588,9 @@ En 2018, les recettes d’impôt sur le revenu connaîtraient une évolution spo
 
 Les mesures nouvelles antérieures au présent PLF diminuent le rendement de l’IR de 1,4 Md€, et comprennent notamment la généralisation du crédit d'impôt pour l'emploi d'un salarié à domicile (- 1,0 Md€), le contrecoup de l'acompte de prélèvement forfaitaire obligatoire versé en 2017 (- 0,2 Md€) et la hausse de 6 à 7 % du taux du CICE (- 0,2 M€), votés en LFI pour 2017. La prévision d’impôt sur le revenu pour 2017 intègre également une diminution des recettes de lutte contre la fraude au titre du STDR (- 0,15 Md€).
 
-<!-- tableau id=p022-t336 pages=22-26 unite="(en milliers d'euros)" -->
-Les mesures nouvelles proposées par le présent PLF sont estimées à - 1,2 Md€, incluant notamment la mise en œuvre du prélèvement forfaitaire unique (- 1,3 Md€).
+<!-- tableau id=p022-t336 pages=22-26 -->
+- **Titre** : Les mesures nouvelles proposées par le présent PLF sont estimées à - 1,2 Md€, incluant notamment la mise en œuvre du prélèvement forfaitaire unique (- 1,3 Md€).
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -674,10 +681,8 @@ Les mesures nouvelles proposées par le présent PLF sont estimées à - 1,2 Md�
 <!-- p. 26 -->
 <!-- entete-page: 26 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LE REVENU PLF 2018 -->
 
-### Remboursements et dégrèvements liés à des politiques publiques
-
 <!-- tableau id=p026-t493 pages=26-27 -->
-Remboursements et dégrèvements liés à des politiques publiques
+- **Titre** : Remboursements et dégrèvements liés à des politiques publiques
 
 | Prime pour l’emploi : 01 |  | (en milliers d'euros) |
 | --- | --- | --- |
@@ -707,7 +712,9 @@ Remboursements et dégrèvements liés à des politiques publiques
 
 ### IMPÔT NET SUR LES SOCIÉTÉS
 
-<!-- tableau id=p028-t186 pages=28 unite="(en milliers d’euros)" -->
+<!-- tableau id=p028-t186 pages=28 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur les sociétés | 29 989 659 | 29 127 000 | 28 445 881 | 2 813 377 | -4 625 258 | -1 365 000 | 0 | 25 269 000 |
@@ -850,7 +857,9 @@ La prévision d’IS pour 2018 inclut également l’effet des mesures inscrites
 
 - l'effet sur l'IS des mesures relatives à la fiscalité énergétique d'accélération de la trajectoire de la composante carbone, estimé à - 0,2 Md€.
 
-<!-- tableau id=p031-t302 pages=31-35 unite="(en milliers d'euros)" -->
+<!-- tableau id=p031-t302 pages=31-35 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée de l'IS brut |  | 865 577 |
@@ -941,10 +950,9 @@ La prévision d’IS pour 2018 inclut également l’effet des mesures inscrites
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
-#### Impôts sur les sociétés : 01
-
-<!-- tableau id=p035-t353 pages=35 unite="(en milliers d'euros)" -->
-Impôts sur les sociétés : 01
+<!-- tableau id=p035-t353 pages=35 -->
+- **Titre** : Impôts sur les sociétés : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -960,10 +968,9 @@ Impôts sur les sociétés : 01
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
-#### Impôt sur les sociétés : 03
-
-<!-- tableau id=p035-t692 pages=35-36 unite="(en milliers d'euros)" -->
-Impôt sur les sociétés : 03
+<!-- tableau id=p035-t692 pages=35-36 -->
+- **Titre** : Impôt sur les sociétés : 03
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -979,10 +986,8 @@ Impôt sur les sociétés : 03
 <!-- p. 36 -->
 <!-- entete-page: 36 Recettes fiscales nettes Voies et Moyens I IMPÔT SUR LES SOCIÉTÉS PLF 2018 -->
 
-### Remboursements et dégrèvements liés à la gestion des produits de l’État
-
 <!-- tableau id=p036-t358 pages=36 -->
-Remboursements et dégrèvements liés à la gestion des produits de l’État
+- **Titre** : Remboursements et dégrèvements liés à la gestion des produits de l’État
 
 | Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues : 02 | (en milliers d'euros) |
 | --- | --- |
@@ -994,7 +999,9 @@ Remboursements et dégrèvements liés à la gestion des produits de l’État
 
 ### CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
-<!-- tableau id=p037-t186 pages=37 unite="(en milliers d’euros)" -->
+<!-- tableau id=p037-t186 pages=37 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution sociale nette sur les bénéfices des sociétés | 978 218 | 995 576 | 1 109 211 | 2 000 | 0 |  |  | 1 111 211 |
@@ -1016,8 +1023,9 @@ La LFI pour 2017 prévoyait un montant net de CSB de 1,00 Md€. Cette prévisio
 
 ##### ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p037-t622 pages=37 unite="(en milliers d'euros)" -->
-La prévision de CSB nette pour 2018 s’établit à 1,11 Md€ (dont 1,29 Md€ de CSB brute sur la ligne 1302).
+<!-- tableau id=p037-t622 pages=37 -->
+- **Titre** : La prévision de CSB nette pour 2018 s’établit à 1,11 Md€ (dont 1,29 Md€ de CSB brute sur la ligne 1302).
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1035,7 +1043,9 @@ La prévision de CSB nette pour 2018 s’établit à 1,11 Md€ (dont 1,29 Md€
 
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
-<!-- tableau id=p038-t200 pages=38 unite="(en milliers d’euros)" -->
+<!-- tableau id=p038-t200 pages=38 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure de consommation sur les produits énergétiques | 15 878 161 | 10 584 157 | 10 421 000 | 227 931 | 83 000 | 3 241 013 | -632 157 | 13 340 787 |
@@ -1159,7 +1169,9 @@ L’évolution spontanée de la TICPE État devrait s’établir à + 2,2 % en 2
 
 - une stabilisation de la consommation de fuel domestique et de gazole non routier par rapport à 2017.
 
-<!-- tableau id=p040-t580 pages=40 unite="(en milliers d'euros)" -->
+<!-- tableau id=p040-t580 pages=40 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 227 931 |
@@ -1188,7 +1200,9 @@ Mesures de la loi de finances rectificative pour 2015
 
 ### TAXE NETTE SUR LA VALEUR AJOUTÉE
 
-<!-- tableau id=p042-t186 pages=42 unite="(en milliers d’euros)" -->
+<!-- tableau id=p042-t186 pages=42 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe nette sur la valeur ajoutée | 144 438 518 | 149 265 988 | 150 480 923 | 4 365 568 | -16 000 | 363 000 | -2 389 600 | 152 803 891 |
@@ -1240,7 +1254,7 @@ La prévision économique des recettes de taxe sur la valeur ajoutée est effect
 | › Effets de structure [2] | \+ 0,1 % | 0,0 % |
 | › Emplois taxables y compris effets de structure [1] + [2] | \+ 3,5 % | \+ 2,9 % |
 
-* Prévisions
+- **Note** : * Prévisions
 <!-- /tableau -->
 
 ###### 2.2. Passage à la TVA nette budgétaire
@@ -1288,7 +1302,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 - une diminution de la fraction de TVA affectée aux organismes de Sécurité sociale (+ 1,7 Md€).
 
-<!-- tableau id=p044-t370 pages=44 unite="(en milliers d'euros)" -->
+<!-- tableau id=p044-t370 pages=44 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée de la TVA brute |  | 4 997 509 |
@@ -1311,7 +1327,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 #### Taxe sur la valeur ajoutée : 02
 
-<!-- tableau id=p044-t769 pages=44 unite="(en milliers d'euros)" -->
+<!-- tableau id=p044-t769 pages=44 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 831 941 |
@@ -1324,7 +1342,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 #### Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
 
-<!-- tableau id=p045-t159 pages=45 unite="(en milliers d'euros)" -->
+<!-- tableau id=p045-t159 pages=45 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -200 000 |
@@ -1335,7 +1355,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES
 
-<!-- tableau id=p046-t186 pages=46 unite="(en milliers d’euros)" -->
+<!-- tableau id=p046-t186 pages=46 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d'émission de rôles | 2 956 754 | 3 219 000 | 3 005 836 | 61 920 |  |  |  | 3 067 756 |
@@ -1358,7 +1380,9 @@ Cette prévision est revue en baisse de 0,2 Md€ par rapport à la LFI, à 3,0 
 
 Les autres impôts directs perçus par voie d’émission de rôles sont supposés évoluer comme les impôts locaux en 2018, sous l’hypothèse d’une stabilité des taux de recouvrement par rapport à 2017. Au total, l’estimation pour 2017 s’établirait ainsi à 3,1 Md€, soit une évolution spontanée de + 2,1 %.
 
-<!-- tableau id=p046-t637 pages=46 unite="(en milliers d'euros)" -->
+<!-- tableau id=p046-t637 pages=46 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 61 920 |
@@ -1369,7 +1393,9 @@ Les autres impôts directs perçus par voie d’émission de rôles sont suppos�
 
 ### AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
-<!-- tableau id=p047-t186 pages=47 unite="(en milliers d’euros)" -->
+<!-- tableau id=p047-t186 pages=47 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs et taxes assimilées | 12 966 904 | 13 078 059 | 12 808 207 | 685 392 | -359 000 | -5 034 000 | 2 601 100 | 10 701 699 |
@@ -1412,8 +1438,9 @@ La prévision est finalement révisée à 864 M€ dans le cadre du présent PLF
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p048-t317 pages=48 unite="(en milliers d'euros)" -->
-L’évaluation proposée pour 2018 s’établit à 681 M€, la baisse par rapport à 2018 s'expliquant par la non reconduction d'opérations exceptionnelles constatées en 2017.
+<!-- tableau id=p048-t317 pages=48 -->
+- **Titre** : L’évaluation proposée pour 2018 s’établit à 681 M€, la baisse par rapport à 2018 s'expliquant par la non reconduction d'opérations exceptionnelles constatées en 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1436,7 +1463,9 @@ Dans le cadre du présent PLF, il est proposé de revoir la prévision en baisse
 
 En 2018, une évolution spontanée de + 2,9 % de la recette par rapport à 2017 a été retenue. La prévision 2018 inclut également une baisse 0,1 Md€ des recettes encaissées en 2018, consécutive au contrecoup de l’extension de l’acompte du prélèvement forfaitaire sur les plans d’épargne logement aux revenus de capitaux mobiliers, qui avait conduit à majorer de 0,1 Md€ les recettes encaissées en 2017 sur cette ligne. La prévision s’élève ainsi à 3,6 Md€.
 
-<!-- tableau id=p048-t590 pages=48 unite="(en milliers d'euros)" -->
+<!-- tableau id=p048-t590 pages=48 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 103 875 |
@@ -1466,7 +1495,9 @@ En 2018, la prévision s’élève à 780 M€. Ce montant prend notamment en co
 
 Il est à noter que les recettes relatives aux contentieux fiscaux, tout comme les dépenses faites à ce titre, sont corrigées dans le calcul de l’évolution spontanée bien qu’elles ne soient pas inscrites en mesures nouvelles dans le présent document.
 
-<!-- tableau id=p049-t324 pages=49 unite="(en milliers d'euros)" -->
+<!-- tableau id=p049-t324 pages=49 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 780 000 |
@@ -1488,7 +1519,9 @@ Dans le cadre du présent PLF, les recettes d’impôt de solidarité sur la for
 
 En 2018, l’impôt sur la fortune immobilière se substituera à l'impôt de solidarité sur la fortune. Son montant s’établirait à 1,8 Md€. Cette évaluation prend en compte la substitution de l’IFI à l’ISF (- 3,2 Md€)et intègre par ailleurs une diminution supplémentaire des recettes d’impôt de solidarité sur la fortune perçues au titre du STDR en 2018, par rapport à 2017, consécutive à la fermeture du guichet de régularisation du STDR (- 0,24 Md€).
 
-<!-- tableau id=p049-t625 pages=49 unite="(en milliers d'euros)" -->
+<!-- tableau id=p049-t625 pages=49 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | -66 150 |
@@ -1532,8 +1565,9 @@ Cette prévision est réévaluée à 14 M€ dans le cadre du présent PLF, au r
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p050-t543 pages=50 unite="(en milliers d'euros)" -->
-En 2018, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2017.
+<!-- tableau id=p050-t543 pages=50 -->
+- **Titre** : En 2018, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1561,7 +1595,9 @@ La prévision du présent PLF a été révisée à la baisse et s’élève dés
 
 En 2018, une prévision de 78 M€ est retenue.
 
-<!-- tableau id=p051-t143 pages=51 unite="(en milliers d'euros)" -->
+<!-- tableau id=p051-t143 pages=51 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 2 166 |
@@ -1583,7 +1619,9 @@ Les prévisions de recettes en LFI 2017 s’élevaient à 300 M€, prenant en c
 
 En 2018, le produit de cette taxe est estimé à 194 M€. Cette prévision prend en compte le contrecoup de l'acompte versé en 2017, ce qui minore les recettes de TASCOM de 0,1 Md€ en 2018. L’évolution spontanée est par ailleurs estimée à 3,1 %.
 
-<!-- tableau id=p051-t453 pages=51 unite="(en milliers d'euros)" -->
+<!-- tableau id=p051-t453 pages=51 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 8 760 |
@@ -1606,8 +1644,9 @@ Les prévisions de la LFI 2017 estimaient un produit nul en 2017. Dans le cadre 
 
 ##### ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p051-t752 pages=51 unite="(en milliers d'euros)" -->
-En 2018, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer a été atteinte fin 2017.
+<!-- tableau id=p051-t752 pages=51 -->
+- **Titre** : En 2018, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer a été atteinte fin 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1627,8 +1666,9 @@ A compter de 2018, le rendement des prélèvements de solidarité sera affecté 
 
 Les prélèvements de solidarité, jusqu'à présent affectés au Fonds de solidarité vieillesse, sont assis sur les revenus du patrimoine et les produits de placement, au taux de 2 %.
 
-<!-- tableau id=p052-t246 pages=52 unite="(en milliers d'euros)" -->
-La prévision pour 2018 est établie à 2,6 Md€.
+<!-- tableau id=p052-t246 pages=52 -->
+- **Titre** : La prévision pour 2018 est établie à 2,6 Md€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1654,8 +1694,9 @@ Les prévisions de la LFI 2017 estimaient un produit nul en 2017. Dans le cadre 
 
 ##### ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p052-t656 pages=52 unite="(en milliers d'euros)" -->
-En 2018, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer a été atteinte fin 2017.
+<!-- tableau id=p052-t656 pages=52 -->
+- **Titre** : En 2018, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer a été atteinte fin 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1695,7 +1736,9 @@ L’estimation pour 2018 est de 0,8 Md€ et tient notamment compte des élémen
 
 - la suppression de la contribution additionnelle à l’IS de 3 % sur les dividendes, pour - 1,8 Md€.
 
-<!-- tableau id=p053-t422 pages=53 unite="(en milliers d'euros)" -->
+<!-- tableau id=p053-t422 pages=53 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 22 584 |
@@ -1716,7 +1759,9 @@ L’estimation pour 2018 est de 0,8 Md€ et tient notamment compte des élémen
 
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
-<!-- tableau id=p054-t200 pages=54-55 unite="(en milliers d’euros)" -->
+<!-- tableau id=p054-t200 pages=54-55 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 24 569 310 | 31 790 442 | 31 623 570 | -51 260 | 32 000 | 590 000 | 763 600 | 32 957 910 |
@@ -1804,7 +1849,9 @@ Cette prévision est revue à la hausse de 0,1 Md€ dans le cadre du présent P
 
 La prévision pour 2018 s’élève à 1,6 Md€. Elle inclut la non reprise en base des opérations exceptionnelles constatées en 2017. La prévision tient par ailleurs compte des recettes de lutte contre la fraude issues de l’action du STDR, estimées en baisse par rapport à 2017 compte tenu de la fermeture du guichet de régularisation.
 
-<!-- tableau id=p056-t364 pages=56 unite="(en milliers d'euros)" -->
+<!-- tableau id=p056-t364 pages=56 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | -437 000 |
@@ -1834,7 +1881,9 @@ La prévision pour 2018 intègre par ailleurs des recettes issues du STDR en bai
 <!-- p. 57 -->
 <!-- entete-page: PLF 2018 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 57 -->
 
-<!-- tableau id=p057-t116 pages=57 unite="(en milliers d'euros)" -->
+<!-- tableau id=p057-t116 pages=57 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | -13 000 |
@@ -1851,8 +1900,9 @@ La prévision initiale de la LFI 2017 s’établissait à 0,65 Md€, en légèr
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p057-t350 pages=57 unite="(en milliers d'euros)" -->
-La prévision pour l’année 2018 s’établit à 0,70 Md€, en augmentation de 2,9 % par rapport à la prévision révisée pour 2017 (en ligne avec la croissance du PIB en valeur).
+<!-- tableau id=p057-t350 pages=57 -->
+- **Titre** : La prévision pour l’année 2018 s’établit à 0,70 Md€, en augmentation de 2,9 % par rapport à la prévision révisée pour 2017 (en ligne avec la croissance du PIB en valeur).
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1873,8 +1923,9 @@ Dans le cadre du présent PLF, elle est révisée à 0,4 Md€ au vu des encaiss
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p057-t575 pages=57 unite="(en milliers d'euros)" -->
-En 2018, une prévision de 0,41 Md€ a été retenue, soit une évolution spontanée égale à l’évolution prévue du PIB valeur en 2018.
+<!-- tableau id=p057-t575 pages=57 -->
+- **Titre** : En 2018, une prévision de 0,41 Md€ a été retenue, soit une évolution spontanée égale à l’évolution prévue du PIB valeur en 2018.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1898,8 +1949,9 @@ Cette estimation est révisée à la hausse dans le cadre du présent PLF, au re
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p058-t158 pages=58 unite="(en milliers d'euros)" -->
-Les recouvrements sont estimés à 238 M€ pour 2018, en légère hausse par rapport au révisé 2017.
+<!-- tableau id=p058-t158 pages=58 -->
+- **Titre** : Les recouvrements sont estimés à 238 M€ pour 2018, en légère hausse par rapport au révisé 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1920,8 +1972,9 @@ Cette prévision tient compte de la rebudgétisation de taxes jusqu’alors affe
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p058-t419 pages=58 unite="(en milliers d'euros)" -->
-En 2018, le niveau des recettes devrait s’élever à 336 M€, soit une évolution spontanée de + 2,9 %, en ligne avec la prévision de croissance du PIB en valeur.
+<!-- tableau id=p058-t419 pages=58 -->
+- **Titre** : En 2018, le niveau des recettes devrait s’élever à 336 M€, soit une évolution spontanée de + 2,9 %, en ligne avec la prévision de croissance du PIB en valeur.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1955,8 +2008,9 @@ L’estimation pour 2017 est révisée à 9,3 Md€, en hausse de 0,1 Md€.
 
 L’évaluation proposée pour 2018 s’établit à 10,1 Md€. Elle prend en compte l’impact en 2018 de la hausse de la TICGN dans le cadre de la composante carbone (+ 0,2 Md€) telle que programmée par la loi de transition énergétique de 2015 et adoptée par la LFR pour 2015, ainsi que l'effet de l’accélération de la trajectoire de la composante carbone, introduite dans le présent PLF, sur la TICGN (+ 0,4 Md€).
 
-<!-- tableau id=p059-t222 pages=59 unite="(en milliers d'euros)" -->
-L’évolution spontanée serait de + 1,8 % en 2017, en lien avec les prévisions de consommation.
+<!-- tableau id=p059-t222 pages=59 -->
+- **Titre** : L’évolution spontanée serait de + 1,8 % en 2017, en lien avec les prévisions de consommation.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1978,8 +2032,9 @@ L’évaluation initiale pour 2017, d’un montant de 6 M€, est révisée à 1
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p059-t490 pages=59 unite="(en milliers d'euros)" -->
-En 2018, les recouvrements d’autres droits et recettes accessoires s’élèveraient à 3 M€.
+<!-- tableau id=p059-t490 pages=59 -->
+- **Titre** : En 2018, les recouvrements d’autres droits et recettes accessoires s’élèveraient à 3 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1998,8 +2053,9 @@ L’évaluation initiale pour 2017, d’un montant de 62 M€, est révisée à 
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p059-t713 pages=59 unite="(en milliers d'euros)" -->
-En 2018, les recouvrements d’autres droits et recettes accessoires s’élèveraient à 45 M€, soit un niveau équivalent à la prévision pour 2017.
+<!-- tableau id=p059-t713 pages=59 -->
+- **Titre** : En 2018, les recouvrements d’autres droits et recettes accessoires s’élèveraient à 45 M€, soit un niveau équivalent à la prévision pour 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2023,7 +2079,9 @@ L’évaluation initiale pour 2017, d’un montant de 293 M€, est révisée à
 
 En 2017, les recouvrements de taxe générale sur les activités polluantes (TGAP) s’élèveraient à 629 M€. La hausse constatée par rapport à 2017 résulte essentiellement de la rebudgétisation de la TGAP affectée à l'Agence de l’environnement et de la maîtrise de l’énergie (ADEME) pour un montant estimé à 449 M€.
 
-<!-- tableau id=p060-t338 pages=60 unite="(en milliers d'euros)" -->
+<!-- tableau id=p060-t338 pages=60 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 7 400 |
@@ -2067,8 +2125,9 @@ La prévision est révisée à 28 M€, prenant en compte la reprise en base de 
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p061-t144 pages=61 unite="(en milliers d'euros)" -->
-L’évaluation proposée pour 2018 est de 28 M€, soit un niveau équivalent à la prévision pour 2017.
+<!-- tableau id=p061-t144 pages=61 -->
+- **Titre** : L’évaluation proposée pour 2018 est de 28 M€, soit un niveau équivalent à la prévision pour 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2089,8 +2148,9 @@ La prévision est révisée à la hausse à 29 M€ au regard des encaissements 
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p061-t355 pages=61 unite="(en milliers d'euros)" -->
-Les recouvrements sont estimés à 29 M€ pour 2018, soit un niveau équivalent à celui prévu pour 2017.
+<!-- tableau id=p061-t355 pages=61 -->
+- **Titre** : Les recouvrements sont estimés à 29 M€ pour 2018, soit un niveau équivalent à celui prévu pour 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2111,8 +2171,9 @@ La prévision initiale pour 2017 s’élevait à 2,20 Md€. Dans le cadre du pr
 
 En 2018, le produit des jeux exploités par la Française des jeux est attendu à 2,29 Md€. Cette estimation comprend notamment l’impact de la modification du plafond du prélèvement sur les jeux de la Française des jeux affecté au centre national pour le développement du sport (+ 85 M€).
 
-<!-- tableau id=p061-t633 pages=61 unite="(en milliers d'euros)" -->
-L’évolution spontanée serait de - 0,7 % en 2018.
+<!-- tableau id=p061-t633 pages=61 -->
+- **Titre** : L’évolution spontanée serait de - 0,7 % en 2018.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2136,8 +2197,9 @@ L’évaluation de la LFI 2017 s’élevait à 0,72 Md€. Dans le cadre du pré
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p062-t198 pages=62 unite="(en milliers d'euros)" -->
-Pour 2018, la prévision proposée s'élève à 0,75 Md€.
+<!-- tableau id=p062-t198 pages=62 -->
+- **Titre** : Pour 2018, la prévision proposée s'élève à 0,75 Md€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2156,8 +2218,9 @@ L’évaluation initiale pour 2017 s’élevait à 0,43 Md€. Dans le cadre du 
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p062-t409 pages=62 unite="(en milliers d'euros)" -->
-Pour 2018, les recettes s’établiraient à 0,43 Md€, stables par rapport au révisé 2017.
+<!-- tableau id=p062-t409 pages=62 -->
+- **Titre** : Pour 2018, les recettes s’établiraient à 0,43 Md€, stables par rapport au révisé 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2180,7 +2243,9 @@ Les recouvrements en 2017 sont estimés à 0,31 Md€, en légèrebaisse par rap
 
 La prévision pour 2018s’établit à 0,40 Md€. Cette prévision tient notamment compte de la modification du plafond du prélèvement sur les paris sportifs (+ 0,01 Md€) et du prélèvement temporaire « Euro 2016 » sur les jeux hors paris sportifs de la Française des jeux (+ 0,03 Md€), introduits dans le présent PLF. Elle fait également l’hypothèse d’une croissance structurelle des mises.
 
-<!-- tableau id=p062-t727 pages=62 unite="(en milliers d'euros)" -->
+<!-- tableau id=p062-t727 pages=62 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 59 500 |
@@ -2204,8 +2269,9 @@ Les recouvrements devraient s’établir à 0,06 Md€ en 2017, en ligne avec la
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2018
 
-<!-- tableau id=p063-t304 pages=63 unite="(en milliers d'euros)" -->
-La prévision pour 2018 s’élève à 0,06 Md€, en légère progression par rapport à la prévision révisée pour 2017.
+<!-- tableau id=p063-t304 pages=63 -->
+- **Titre** : La prévision pour 2018 s’élève à 0,06 Md€, en légère progression par rapport à la prévision révisée pour 2017.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2230,7 +2296,9 @@ Cette prévision est révisée à 652 M€ dans le présent PLF, incluant notamm
 
 En 2018, les recettes de taxe sur les transactions financières devraient s’élever à 693 M€. La prévision tient compte d’une évolution spontanée  de + 6,3 % et d'un montant de transferts équivalent à celui inscrit en 2017 (via un transfert unique de 798 M€ à destination du FSD).
 
-<!-- tableau id=p063-t626 pages=63 unite="(en milliers d'euros)" -->
+<!-- tableau id=p063-t626 pages=63 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 41 000 |
@@ -2267,7 +2335,9 @@ La prévision de la LFI 2017 s’établissait à 325 M€ et est révisée à la
 
 En 2018, les recouvrements devraient s’élever à 579 M€. La prévision tient compte des baisses de plafond de pIusieurs taxes affectées (+ 194 M€), notamment la baisse de plafond des redevances sur l’eau pour 175 M€. L’évolution spontanée des recettes est estimée à + 2,9 %, en ligne avec la croissance du PIB en valeur.
 
-<!-- tableau id=p064-t376 pages=64 unite="(en milliers d'euros)" -->
+<!-- tableau id=p064-t376 pages=64 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 10 759 |
@@ -2288,7 +2358,9 @@ En 2018, les recouvrements devraient s’élever à 579 M€. La prévision tien
 
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
-<!-- tableau id=p067-t186 pages=67-68 unite="(en milliers d’euros)" -->
+<!-- tableau id=p067-t186 pages=67-68 -->
+- **Unité** : (en milliers d’euros)
+
 |  | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | Remboursements et dégrèvements d’impôts d’État | 90 617 687 | 96 960 105 | 95 871 944 | -1 505 270 | 5 464 800 | 324 000 | 0 | 100 155 474 |
@@ -2380,10 +2452,8 @@ Graphique 4. Remboursements et dégrèvements liés à la gestion des produits d
 <!-- p. 72 -->
 <!-- entete-page: 72 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2018 -->
 
-##### RETOUR SUR 2016
-
 <!-- tableau id=p072-t144 pages=72 -->
-RETOUR SUR 2016
+- **Titre** : RETOUR SUR 2016
 
 |  |
 | --- |
@@ -2424,10 +2494,8 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 
 Au total, la prévision 2018 de remboursements et dégrèvements liés à la gestion des produits de l’État intègre 1,5 Md€ de dépenses prévisionnelles de contentieux, dont 1,0 Md€ au titre du contentieux OPCVM et 0,3 Md€ au titre du contentieux « 3 % dividendes ».
 
-### Remboursements et restitutions liés à la mécanique de l'impôt
-
 <!-- tableau id=p073-t247 pages=73 -->
-Remboursements et restitutions liés à la mécanique de l'impôt
+- **Titre** : Remboursements et restitutions liés à la mécanique de l'impôt
 
 | Impôts sur les sociétés : 01 |  | (en milliers d'euros) |
 | --- | --- | --- |
@@ -2454,10 +2522,8 @@ Remboursements et restitutions liés à la mécanique de l'impôt
 <!-- p. 74 -->
 <!-- entete-page: 74 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2018 -->
 
-### Remboursements et dégrèvements liés à des politiques publiques
-
 <!-- tableau id=p074-t145 pages=74 -->
-Remboursements et dégrèvements liés à des politiques publiques
+- **Titre** : Remboursements et dégrèvements liés à des politiques publiques
 
 | Prime pour l’emploi : 01 |  | (en milliers d'euros) |
 | --- | --- | --- |
@@ -2490,10 +2556,9 @@ Remboursements et dégrèvements liés à des politiques publiques
 <!-- p. 75 -->
 <!-- entete-page: PLF 2018 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Remboursements et dégrèvements Voies et Moyens I 75 -->
 
-#### Taxe intérieure sur les produits pétroliers : 04
-
-<!-- tableau id=p075-t129 pages=75 unite="(en milliers d'euros)" -->
-Taxe intérieure sur les produits pétroliers : 04
+<!-- tableau id=p075-t129 pages=75 -->
+- **Titre** : Taxe intérieure sur les produits pétroliers : 04
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2505,7 +2570,9 @@ Taxe intérieure sur les produits pétroliers : 04
 | Enregistrement, timbre, autres contributions et taxes directes : 05 |  |  |
 <!-- /tableau -->
 
-<!-- tableau id=p075-t305 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t305 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 629 |
@@ -2513,7 +2580,9 @@ Taxe intérieure sur les produits pétroliers : 04
 
 #### Contribution à l'audiovisuel public : 06
 
-<!-- tableau id=p075-t373 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t373 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 8 400 |
@@ -2523,7 +2592,9 @@ Taxe intérieure sur les produits pétroliers : 04
 
 #### Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues : 01
 
-<!-- tableau id=p075-t466 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t466 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -48 000 |
@@ -2531,7 +2602,9 @@ Taxe intérieure sur les produits pétroliers : 04
 
 #### Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues : 02
 
-<!-- tableau id=p075-t533 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t533 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -1 467 000 |
@@ -2539,7 +2612,9 @@ Taxe intérieure sur les produits pétroliers : 04
 
 #### Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues : 03
 
-<!-- tableau id=p075-t130 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t130 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 0 |
@@ -2547,7 +2622,9 @@ Taxe intérieure sur les produits pétroliers : 04
 
 #### Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
 
-<!-- tableau id=p075-t680 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t680 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -200 000 |
@@ -2555,7 +2632,9 @@ Taxe intérieure sur les produits pétroliers : 04
 
 #### Enregistrement, timbre, autres contributions et taxes directes - Dégrèvements et restitution de sommes indûment perçues : 05
 
-<!-- tableau id=p075-t759 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t759 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -29 000 |
@@ -2571,7 +2650,7 @@ Taxe intérieure sur les produits pétroliers : 04
 <!-- /tableau -->
 
 <!-- tableau id=p076-t181 pages=76 -->
-Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Admissions en non
+- **Titre** : Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Admissions en non
 
 | valeur- Créances liées aux impôts : 07 | (en milliers d'euros) |
 | --- | --- |
@@ -2579,7 +2658,7 @@ Autres remboursements et dégrèvements liés à la gestion des produits de l'É
 <!-- /tableau -->
 
 <!-- tableau id=p076-t260 pages=76 -->
-Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Dations en
+- **Titre** : Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Dations en
 
 | paiement, intérêts moratoires, remises de débets : 08 | (en milliers d'euros) |
 | --- | --- |
@@ -2622,20 +2701,16 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2018 
 <!-- p. 78 -->
 <!-- entete-page: 78 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX PLF 2018 -->
 
-### Taxe professionnelle
-
 <!-- tableau id=p078-t169 pages=78 -->
-Taxe professionnelle
+- **Titre** : Taxe professionnelle
 
 | Autres dégrèvements : 01 | (en milliers d'euros) |
 | --- | --- |
 | Effet de l'évolution spontanée | -508 000 |
 <!-- /tableau -->
 
-### Taxes foncières
-
 <!-- tableau id=p078-t263 pages=78 -->
-Taxes foncières
+- **Titre** : Taxes foncières
 
 | Autres dégrèvements : 01 |  | (en milliers d'euros) |
 | --- | --- | --- |
@@ -2650,10 +2725,9 @@ Taxes foncières
 
 ### Taxe d'habitation
 
-#### Autres dégrèvements : 01
-
-<!-- tableau id=p078-t638 pages=78 unite="(en milliers d'euros)" -->
-Autres dégrèvements : 01
+<!-- tableau id=p078-t638 pages=78 -->
+- **Titre** : Autres dégrèvements : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2664,10 +2738,9 @@ Autres dégrèvements : 01
 
 ### Admission en non valeur d'impôt locaux
 
-#### Autres dégrèvements : 01
-
-<!-- tableau id=p078-t762 pages=78 unite="(en milliers d'euros)" -->
-Autres dégrèvements : 01
+<!-- tableau id=p078-t762 pages=78 -->
+- **Titre** : Autres dégrèvements : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2685,7 +2758,9 @@ Autres dégrèvements : 01
 
 ##### TABLEAU RÉCAPITULATIF
 
-<!-- tableau id=p081-t199 pages=81 unite="(en milliers d’euros)" -->
+<!-- tableau id=p081-t199 pages=81 -->
+- **Unité** : (en milliers d’euros)
+
 |  | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Dividendes et recettes assimilées |  | 3 989 633 | 4 586 600 | 5 078 684 | 192 175 |  |  | 5 270 859 |
@@ -2729,7 +2804,7 @@ La prévision révisée de recettes non fiscales pour 2018 s’élève à 13,2 M
 Ces évolutions sont expliquées de façon plus détaillée dans les descriptions des différentes lignes de recettes non fiscales (cf. infra).
 
 <!-- tableau id=p082-t381 pages=82 -->
-Le tableau ci-dessous récapitule les principaux mouvements de recettes non fiscales en 2017 (prévision révisée par rapport à la LFI 2017) et en 2018 (par rapport à la prévision révisée pour 2017).
+- **Titre** : Le tableau ci-dessous récapitule les principaux mouvements de recettes non fiscales en 2017 (prévision révisée par rapport à la LFI 2017) et en 2018 (par rapport à la prévision révisée pour 2017).
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2752,7 +2827,9 @@ Le tableau ci-dessous récapitule les principaux mouvements de recettes non fisc
 
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
-<!-- tableau id=p083-t186 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t186 pages=83 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 3 989 633 | 4 586 600 | 5 078 684 | 192 175 |  |  | 5 270 859 |
@@ -2778,7 +2855,9 @@ Pour 2018, la prévision de versement CDC s’établit à 0,5 Md€, en baisse p
 
 Au total, la contribution globale de la CDC (prélèvements sur les fonds d'épargne, contribution représentative de l'impôt sur les sociétés et versement) s'établit à 1,7 M€ en 2017 et 1,4 Md€ en 2018.
 
-<!-- tableau id=p083-t764 pages=83 unite="(en milliers d'euros)" -->
+<!-- tableau id=p083-t764 pages=83 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 688 |
@@ -2797,7 +2876,9 @@ Pour 2018, le montant prévisionnel de la contribution de la Caisse des dépôts
 
 Au total, la contribution globale de la CDC (prélèvements sur les fonds d’épargne, contribution représentative de l'impôt sur les sociétés et versement) s’établit à 1,7 M€ en 2017 et 1,4 Md€ en 2018.
 
-<!-- tableau id=p084-t359 pages=84 unite="(en milliers d'euros)" -->
+<!-- tableau id=p084-t359 pages=84 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -38 000 |
@@ -2811,7 +2892,9 @@ La prévision révisée pour 2017 s’établit à 1,6 Md€ (contre 1,9 Md€ en
 
 Pour 2018, la prévision de recettes s’établit à 1,8 Md€, en hausse par rapport à la prévision révisée pour 2017du fait notamment de la prévision d’un versement du dividende EDF en numéraire et non en action comme pour l’exercice 2017.
 
-<!-- tableau id=p084-t613 pages=84 unite="(en milliers d'euros)" -->
+<!-- tableau id=p084-t613 pages=84 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 229 487 |
@@ -2822,7 +2905,9 @@ Pour 2018, la prévision de recettes s’établit à 1,8 Md€, en hausse par ra
 
 ### PRODUITS DU DOMAINE DE L'ÉTAT
 
-<!-- tableau id=p085-t186 pages=85 unite="(en milliers d’euros)" -->
+<!-- tableau id=p085-t186 pages=85 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l'État | 3 190 665 | 2 464 797 | 2 298 000 | 142 000 |  |  | 2 440 000 |
@@ -2877,7 +2962,9 @@ Pour mémoire, la Cour des comptes avait identifié une surévaluation de la pr�
 
 Pour 2018, la prévision s'établit à 1 162 M€, du fait de l’encaissement du dernier quart du produit de cession de la bande des 700 MHz d’une part et de la poursuite de l’actualisation de la valorisation de la bande des 1800 MHz d’autre part.
 
-<!-- tableau id=p086-t717 pages=86 unite="(en milliers d'euros)" -->
+<!-- tableau id=p086-t717 pages=86 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 202 000 |
@@ -2908,7 +2995,9 @@ La prévision d’encaissements pour 2017 est stable par rapport à la LFI, à 6
 
 Pour 2018, il n’est pas prévu de contribution.
 
-<!-- tableau id=p087-t710 pages=87 unite="(en milliers d'euros)" -->
+<!-- tableau id=p087-t710 pages=87 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -60 000 |
@@ -2936,7 +3025,9 @@ Cette nouvelle prévision de 10 M€ est reconduite pour 2018.
 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
-<!-- tableau id=p089-t186 pages=89 unite="(en milliers d’euros)" -->
+<!-- tableau id=p089-t186 pages=89 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 846 631 | 1 059 395 | 1 081 576 | 31 490 |  |  | 1 113 066 |
@@ -2958,7 +3049,9 @@ Pour 2017, la prévision de recettes est révisée à 425 M€ (contre 444 M€ 
 
 Pour 2018, le montant des remboursements prévus est estimé à 437 M€, selon une hypothèse faite par la Commission européenne d’une croissance modérée du produit des échanges commerciaux.
 
-<!-- tableau id=p089-t713 pages=89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p089-t713 pages=89 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 12 450 |
@@ -2977,7 +3070,9 @@ La prévision de la LFI de 544 M€ pour 2017 est légèrement revue à la hauss
 
 Pour 2018, la prévision s’établit à 606 M€, au vu de l’évolution des années antérieures.
 
-<!-- tableau id=p090-t331 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t331 pages=90 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 17 085 |
@@ -2991,7 +3086,9 @@ La prévision de la LFI de 50 M€ pour 2017 est maintenue.
 
 Pour 2018, la prévision s'établit à 51 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p090-t583 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t583 pages=90 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 439 |
@@ -3003,7 +3100,9 @@ Cette ligne retrace les recettes des établissements pénitentiaires, les produi
 
 Les encaissements attendus sur cette ligne en 2017 et 2018 sont très faibles.
 
-<!-- tableau id=p090-t767 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t767 pages=90 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 |
@@ -3022,7 +3121,9 @@ La prévision de la LFI de 6 M€ pour 2017 est révisée à la baisse à 4 M€
 
 Pour 2018, la nouvelle prévision s'établit à 5 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p091-t422 pages=91 unite="(en milliers d'euros)" -->
+<!-- tableau id=p091-t422 pages=91 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 128 |
@@ -3038,7 +3139,9 @@ La prévision de LFI de 15 M€ pour 2017 est légèrement revue à la baisse à
 
 Pour 2018, la prévision s'établit à 14 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p091-t715 pages=91 unite="(en milliers d'euros)" -->
+<!-- tableau id=p091-t715 pages=91 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 387 |
@@ -3049,7 +3152,9 @@ Pour 2018, la prévision s'établit à 14 M€, au vu de l'évolution des année
 
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
-<!-- tableau id=p092-t200 pages=92 unite="(en milliers d’euros)" -->
+<!-- tableau id=p092-t200 pages=92 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 874 054 | 451 438 | 384 866 | 75 915 |  |  | 460 781 |
@@ -3084,7 +3189,9 @@ Pour 2017, il est prévu une recette de 95 M€ sur cette ligne, contre 118 M€
 
 Pour 2018, la prévision s’élève à 162 M€ dont 61,7 M€ pour le programme 851, 51,8 M€ pour le programme 852 et 49 M€ pour le programme 854 retraçant les prêts aux États membres de l'Union européenne dont la monnaie est l'euro. Cette prévision tient compte du calendrier de traitement des opérations de refinancement de dettes d’États étrangers.
 
-<!-- tableau id=p093-t152 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t152 pages=93 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 67 693 |
@@ -3106,7 +3213,9 @@ La prévision de LFI de 35 M€ pour 2017 est revue à la baisse à 23 M€.
 
 Cette nouvelle prévision de 23 M€ est reconduite pour 2018.
 
-<!-- tableau id=p093-t577 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t577 pages=93 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 488 |
@@ -3131,7 +3240,9 @@ La prévision de la LFI de 197 M€ pour 2017 est revue à la baisse à 164 M€
 
 Pour 2018, la prévision de recettes sur cette ligne s’établit à 171 M€.
 
-<!-- tableau id=p094-t327 pages=94 unite="(en milliers d'euros)" -->
+<!-- tableau id=p094-t327 pages=94 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 6 670 |
@@ -3151,7 +3262,9 @@ La prévision de la LFI de 13 M€ pour 2017 est maintenue.
 
 Pour 2018, la prévision s'établit à 14 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p094-t688 pages=94 unite="(en milliers d'euros)" -->
+<!-- tableau id=p094-t688 pages=94 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 384 |
@@ -3170,7 +3283,9 @@ La prévision de la LFI de 21 M€ pour 2017 est revue légèrement à la hausse
 
 Pour 2018, la prévision s'établit à 24 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p095-t432 pages=95 unite="(en milliers d'euros)" -->
+<!-- tableau id=p095-t432 pages=95 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 680 |
@@ -3181,7 +3296,9 @@ Pour 2018, la prévision s'établit à 24 M€, au vu de l'évolution des année
 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
-<!-- tableau id=p096-t186 pages=96 unite="(en milliers d’euros)" -->
+<!-- tableau id=p096-t186 pages=96 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 2 293 474 | 2 490 709 | 1 605 876 | -23 997 |  |  | 1 581 879 |
@@ -3206,7 +3323,9 @@ Cette prévision se décompose de la façon suivante : 477 M€ versés par le p
 
 Pour 2018, la prévision de recettes de la ligne s’établit à 532 M€.
 
-<!-- tableau id=p096-t713 pages=96 unite="(en milliers d'euros)" -->
+<!-- tableau id=p096-t713 pages=96 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 9 586 |
@@ -3248,7 +3367,9 @@ La prévision de la LFI de 15 M€ pour 2017 est légèrement revue à la baisse
 
 Pour 2018, la prévision s'établit à 15 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p098-t369 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t369 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 417 |
@@ -3264,7 +3385,9 @@ Le produit de cette ligne intègre en 2016 et en 2017 le reversement d’une par
 
 La prévision de la LFI de 945 M€ pour 2017 est révisée à la baisse, principalement du fait de la diminution des recettes issues de la lutte contre la fraude (STDR) reflétant la réduction du stock de dossiers. La nouvelle prévision s'établit à 485 M€ dont 70 M€ au titre de la lutte contre la fraude (STDR). Pour 2018, la prévision s’établit à 450 M€ dont 35 M€ au titre de la lutte contre la fraude (STDR).
 
-<!-- tableau id=p098-t702 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t702 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -35 000 |
@@ -3283,7 +3406,9 @@ La prévision de la LFI de 14 M€ est légèrement revue à la baisse à 10 M�
 
 Cette nouvelle prévision de 10 M€ est maintenue pour 2018.
 
-<!-- tableau id=p099-t330 pages=99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t330 pages=99 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 291 |
@@ -3295,8 +3420,9 @@ Cette ligne comprend l’ensemble des paiements sur frais de justice et d’inst
 
 La prévision de la LFI de 10 M€ pour 2017 est légèrement revue à la hausse à 12 M€.
 
-<!-- tableau id=p099-t544 pages=99 unite="(en milliers d'euros)" -->
-Pour 2018, la prévision s'établit à 13 M€, au vu de l'évolution des années antérieures.
+<!-- tableau id=p099-t544 pages=99 -->
+- **Titre** : Pour 2018, la prévision s'établit à 13 M€, au vu de l'évolution des années antérieures.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3320,7 +3446,9 @@ La prévision de la LFI de 3 M€ pour 2017 est revue à la hausse à 12 M€, p
 
 Cette nouvelle prévision de 12 M€ est maintenue pour 2018.
 
-<!-- tableau id=p100-t305 pages=100 unite="(en milliers d'euros)" -->
+<!-- tableau id=p100-t305 pages=100 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 348 |
@@ -3331,7 +3459,9 @@ Cette nouvelle prévision de 12 M€ est maintenue pour 2018.
 
 ### DIVERS
 
-<!-- tableau id=p101-t186 pages=101 unite="(en milliers d’euros)" -->
+<!-- tableau id=p101-t186 pages=101 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 5 043 876 | 3 452 323 | 2 564 161 | -198 978 |  |  | 2 365 183 |
@@ -3371,7 +3501,9 @@ Le montant prévisionnel du prélèvement de 2017 est revu à la baisse à 45 M�
 
 Pour 2018, la prévision de reversement s’établit à 50 M€. Cette hausse s’explique principalement par les anticipations relatives aux conditions de marché.
 
-<!-- tableau id=p102-t265 pages=102 unite="(en milliers d'euros)" -->
+<!-- tableau id=p102-t265 pages=102 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 5 000 |
@@ -3383,7 +3515,9 @@ Le montant prévisionnel du prélèvement sur le nouveau compte de commerce « S
 
 Pour 2018, la prévision de reversement s’établit à 588 M€. Cette hausse s’explique notamment par une hausse anticipée du niveau d’activité et par de moindres indemnisations qu’en 2017.
 
-<!-- tableau id=p102-t461 pages=102 unite="(en milliers d'euros)" -->
+<!-- tableau id=p102-t461 pages=102 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 284 650 |
@@ -3404,7 +3538,9 @@ Au total, la contribution globale de la CDC (prélèvements sur les fonds d’é
 <!-- p. 103 -->
 <!-- entete-page: PLF 2018 DIVERS Recettes non fiscales Voies et Moyens I 103 -->
 
-<!-- tableau id=p103-t115 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t115 pages=103 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -118 000 |
@@ -3420,7 +3556,9 @@ La prévision de la LFI de 241 M€ pour 2017 est revue à la baisse à 226 M€
 
 Pour 2018, la prévision de recettes sur cette ligne s’élève à 180 M€,en raison de la baisse de l'encours de garantie des émissions du CIF.
 
-<!-- tableau id=p103-t345 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t345 pages=103 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -46 000 |
@@ -3434,7 +3572,9 @@ La prévision pour 2017 est légèrement revue à la hausse au vu de la dynamiqu
 
 La prévision pour 2018 est fixée à 232 M€. Elle prend en compte le renforcement des actions de promotion de la destination France entrepris par le ministère de l’Europe et des affaires étrangères, ainsi que par l’opérateur Atout France.
 
-<!-- tableau id=p103-t580 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t580 pages=103 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 10 000 |
@@ -3449,8 +3589,9 @@ Les sommes enregistrées sur cette ligne correspondent notamment aux taxes, cont
 
 La prévision de la LFI de 11 M€ pour 2017 est revue à la baisse à 8 M€, principalement du fait de l'exécution de l'année passée.
 
-<!-- tableau id=p104-t197 pages=104 unite="(en milliers d'euros)" -->
-Cette nouvelle prévision de 8 M€ est maintenue pour 2018.
+<!-- tableau id=p104-t197 pages=104 -->
+- **Titre** : Cette nouvelle prévision de 8 M€ est maintenue pour 2018.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3475,7 +3616,9 @@ La prévision de la LFI de 48 M€ pour 2017 est revue à la baisse à 14 M€, 
 
 Pour 2018, la prévision s'établit à 15 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p104-t782 pages=104 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t782 pages=104 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 412 |
@@ -3490,7 +3633,9 @@ Cette ligne intègre notamment les produits résultant de commissions interbanca
 
 Cette ligne devrait percevoir des encaissements très faibles en 2017 et en 2018.
 
-<!-- tableau id=p105-t314 pages=105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p105-t314 pages=105 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 2 |
@@ -3504,7 +3649,9 @@ La prévision de la LFI de 8 M€ pour 2017 est  légèrement revue à la hausse
 
 Cette nouvelle prévision de 9 M€ est reconduite pour 2018.
 
-<!-- tableau id=p105-t566 pages=105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p105-t566 pages=105 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 258 |
@@ -3516,7 +3663,9 @@ La prévision de la LFI de 9,0 M€ pour 2017 est légèrement revue à la baiss
 
 Pour 2018, la prévision s'établit à 8,6 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p105-t768 pages=105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p105-t768 pages=105 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 243 |
@@ -3533,7 +3682,9 @@ Les remboursements de frais de scolarité, de pension et de trousseau, par les a
 
 La prévision de la LFI de 6 M€ pour 2017 est maintenue et reconduite pour 2018.
 
-<!-- tableau id=p106-t286 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t286 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 160 |
@@ -3551,7 +3702,9 @@ La prévision de la LFI de 50 M€ pour 2017 est revue à la hausse à 55 M€, 
 
 Pour 2018, la prévision s'établit à 56 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p106-t612 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t612 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 588 |
@@ -3566,8 +3719,9 @@ Les recettes enregistrées sur cette ligne correspondent aux recouvrements spont
 
 La prévision de la LFI de 141 M€ pour 2017 est revue à la hausse. La nouvelle prévision s’établit à 146 M€.
 
-<!-- tableau id=p107-t172 pages=107 unite="(en milliers d'euros)" -->
-Pour 2018, la prévision s’établit à 150 M€, au vu de l'évolution des années antérieures.
+<!-- tableau id=p107-t172 pages=107 -->
+- **Titre** : Pour 2018, la prévision s’établit à 150 M€, au vu de l'évolution des années antérieures.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3584,8 +3738,9 @@ Ces prêts, mis en œuvre par la BEI ou la Commission, sont consentis dans le ca
 
 La prévision de la LFI de 21 M€ pour 2017 est révisée à la baisse à 17 M€, principalement du fait de l’exécution de l'année passée.
 
-<!-- tableau id=p107-t482 pages=107 unite="(en milliers d'euros)" -->
-Pour 2018, la prévision s’établit à 18 M€, au vu de l'évolution des années antérieures.
+<!-- tableau id=p107-t482 pages=107 -->
+- **Titre** : Pour 2018, la prévision s’établit à 18 M€, au vu de l'évolution des années antérieures.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3600,7 +3755,9 @@ La prévision de la LFI de 25 M€ pour 2017 est révisée à la baisse à 22 M�
 
 Pour 2018, la prévision s'établit à 23 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p107-t712 pages=107 unite="(en milliers d'euros)" -->
+<!-- tableau id=p107-t712 pages=107 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 647 |
@@ -3617,7 +3774,9 @@ La prévision de la LFI de 18 M€ pour 2017 est révisée à la hausse à 22 M�
 
 Pour 2018, la prévision s'établit à 23 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p108-t281 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t281 pages=108 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 641 |
@@ -3631,7 +3790,9 @@ La prévision de la LFI de 13 M€ pour 2017 est révisée à la baisse, du fait
 
 Cette nouvelle prévision à 2 M€ est reconduite pour 2018.
 
-<!-- tableau id=p108-t527 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t527 pages=108 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 63 |
@@ -3645,7 +3806,9 @@ Ces dégrèvements de la taxe foncière sur les propriétés non bâties affére
 
 La prévision de la LFI de 3 M€ pour 2017 est maintenue et reconduite pour 2018.
 
-<!-- tableau id=p108-t784 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t784 pages=108 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 82 |
@@ -3679,7 +3842,9 @@ La prévision de la LFI de 350 M€ pour 2017 est légèrement revue à la hauss
 
 Pour 2018, la prévision s’établit à 30 M€, du fait de la non-reconduction des prélèvements sur fonds de roulement opérés en 2017.
 
-<!-- tableau id=p110-t160 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t160 pages=110 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -350 000 |
@@ -3697,7 +3862,9 @@ La prévision de la LFI de 253 M€ pour 2017 est révisée à la baisse, au vu 
 
 Pour 2018, la prévision s'établit à 224 M€, au vu de l'évolution des années antérieures.
 
-<!-- tableau id=p110-t520 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t520 pages=110 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 6 303 |
@@ -3714,7 +3881,9 @@ Pour 2018, la prévision s'établit à 224 M€, au vu de l'évolution des anné
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p113-t200 pages=113-114 unite="(en milliers d’euros)" -->
+<!-- tableau id=p113-t200 pages=113-114 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales | 46 461 266 | 44 374 340 | 44 500 290 | -4 173 692 |  |  |  | 40 326 598 |
@@ -3763,7 +3932,9 @@ Le montant de la DGF pour 2018 a été évalué comme suit à partir du montant 
 
 Ainsi, en projet de loi de finances pour 2017, la DGF s’élève à 27 050 M€.
 
-<!-- tableau id=p114-t639 pages=114 unite="(en milliers d'euros)" -->
+<!-- tableau id=p114-t639 pages=114 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -3 872 579 |
@@ -3780,7 +3951,9 @@ Le révisé 2017 s’établit au même montant que la LFI.
 
 Le montant de la DSI en PLF 2018 s’établit à 12,7 M€, soit -2,4 M€ par rapport à la LFI 2017.
 
-<!-- tableau id=p115-t169 pages=115 unite="(en milliers d'euros)" -->
+<!-- tableau id=p115-t169 pages=115 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -2 382 |
@@ -3796,7 +3969,9 @@ L’article 78 de la loi de finances pour 2010 (n° 2009-1673 du 30 décembre 20
 
 La dotation en PLF 2018 s’élève à 73,5 M€, contre 73,7 M€ en LFI 2017.
 
-<!-- tableau id=p115-t472 pages=115 unite="(en milliers d'euros)" -->
+<!-- tableau id=p115-t472 pages=115 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -196 |
@@ -3821,7 +3996,9 @@ Cette prévision est établie en tenant compte :
 
 - de l’élargissement en LFI pour 2016 de l’assiette des dépenses éligibles à un remboursement au titre du FCTVA aux dépenses d’entretien des bâtiments publics et de la voirie.
 
-<!-- tableau id=p116-t153 pages=116 unite="(en milliers d'euros)" -->
+<!-- tableau id=p116-t153 pages=116 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 24 874 |
@@ -3835,7 +4012,9 @@ Le périmètre de ce PSR a évolué en 2012. Il comprend désormais les montants
 
 Le montant ouvert en PLF 2018 s’élève à 2 019 M€, soit 35 M€ au-dessous du montant de la LFI 2017. Ce montant tient compte de l’évolution spontanée de ces allocations. Le PLF 2018 propose par ailleurs que ces allocations compensatrices voient leur taux de compensation figé au niveau de l’année 2017  Cette évolution est principalement due à la variation entre la LFI 2017 et le PLF 2018 du montant de la compensation aux collectivités de l’exonération de la taxe d’habitation pour les personnes de condition modeste prorogée et élargie par l’article 75 de la loi de finances pour 2016.
 
-<!-- tableau id=p116-t447 pages=116 unite="(en milliers d'euros)" -->
+<!-- tableau id=p116-t447 pages=116 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -34 913 |
@@ -3912,8 +4091,9 @@ Depuis la LFI 2017, la DCRTP des régions et des départements est incluse dans 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2018 Prélèvements sur les recettes de l'État au profit des collectivités Prélèvements sur les recettes de l'État territoriales Voies et Moyens I 119 -->
 
-<!-- tableau id=p119-t179 pages=119 unite="(en milliers d'euros)" -->
-Au regard du taux de minoration du PLF 2018, correspondant aux différents montants à gager au sein de l’enveloppe des concours financiers, la DCRTP s’élève en 2018 à 2 859 M€.
+<!-- tableau id=p119-t179 pages=119 -->
+- **Titre** : Au regard du taux de minoration du PLF 2018, correspondant aux différents montants à gager au sein de l’enveloppe des concours financiers, la DCRTP s’élève en 2018 à 2 859 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3928,7 +4108,9 @@ Depuis 2011, seules certaines allocations compensatrices composant la dotation p
 
 Au regard du taux de minoration du PLF 2018, correspondant aux différents montants à gager au sein de l’enveloppe des concours financiers, la dot² s’élève en 2018 à 530 M€.
 
-<!-- tableau id=p119-t430 pages=119 unite="(en milliers d'euros)" -->
+<!-- tableau id=p119-t430 pages=119 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -6 767 |
@@ -3944,7 +4126,9 @@ Depuis 2011, la DUCSTP fait partie du périmètre des variables d’ajustement s
 
 Au regard du taux de minoration du PLF 2018, correspondant aux différents montants à gager au sein de l’enveloppe des concours financiers, le montant de cette dotation s’élève à 42 M€.
 
-<!-- tableau id=p119-t713 pages=119 unite="(en milliers d'euros)" -->
+<!-- tableau id=p119-t713 pages=119 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -9 092 |
@@ -3967,8 +4151,9 @@ Cette dotation a été créée en LFI 2014 afin d’assurer la stabilité des re
 
 L’article 141 de la loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique a prévu que le montant de la dotation de compensation liée au processus de départementalisation de Mayotte, instituée par l’article 7 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014, est porté de 83 à 99 M€.
 
-<!-- tableau id=p120-t485 pages=120 unite="(en milliers d'euros)" -->
-En conséquence, le montant prévu en PLF 2018 s’élève à 99 M€.
+<!-- tableau id=p120-t485 pages=120 -->
+- **Titre** : En conséquence, le montant prévu en PLF 2018 s’élève à 99 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3992,8 +4177,9 @@ L’article 125 de la loi de finances pour 2011 a également prévu le maintien,
 
 Depuis la LFI 2017, les FDPTP sont inclus dans le périmètre des variables d’ajustement des concours financiers de l’État aux collectivités, et ainsi soumis à minoration.
 
-<!-- tableau id=p121-t179 pages=121 unite="(en milliers d'euros)" -->
-Au regard du taux de minoration du PLF 2018, correspondant aux différents montants à gager au sein de l’enveloppe des concours financiers, les FDPTP s’élève ainsi en 2018 à 324 M€.
+<!-- tableau id=p121-t179 pages=121 -->
+- **Titre** : Au regard du taux de minoration du PLF 2018, correspondant aux différents montants à gager au sein de l’enveloppe des concours financiers, les FDPTP s’élève ainsi en 2018 à 324 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4006,8 +4192,9 @@ Dans le cadre du plan d’actions en faveur des très petites et des moyennes en
 
 L’article 15 de la LFI 2016, modifié par l’article 2 de la LFR 2016, a prévu que la perte de recettes concomitante pour les autorités organisatrices de transport soit compensée au travers d’un prélèvement sur les recettes de l’État, versé selon une périodicité trimestrielle à compter de 2016.
 
-<!-- tableau id=p121-t411 pages=121 unite="(en milliers d'euros)" -->
-Le montant évalué en PLF 2018 est de 82 M€, soit 0,5 M€ au-dessus du montant prévu en LFI 2017 pour tenir compte de l’ajustement des évaluations de recettes.
+<!-- tableau id=p121-t411 pages=121 -->
+- **Titre** : Le montant évalué en PLF 2018 est de 82 M€, soit 0,5 M€ au-dessus du montant prévu en LFI 2017 pour tenir compte de l’ajustement des évaluations de recettes.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4018,8 +4205,9 @@ Le montant évalué en PLF 2018 est de 82 M€, soit 0,5 M€ au-dessus du monta
 
 L’article 141 de la loi n° 2017-256 du 28 février 2017 de programmation relative à l'égalité réelle outre-mer et portant autres dispositions en matière sociale et économique a institué un prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane. Ce nouveau prélèvement sur recettes est destiné à compenser les pertes de recettes résultant, pour cette collectivité, de la suppression de sa part de dotation globale garantie au profit des communes guyanaises.
 
-<!-- tableau id=p121-t609 pages=121 unite="(en milliers d'euros)" -->
-Ces mêmes dispositions ont précisé que, pour 2018, le montant de ce nouveau prélèvement s’élevait à 18 M€. Ce montant figure donc dans le PLF 2018.
+<!-- tableau id=p121-t609 pages=121 -->
+- **Titre** : Ces mêmes dispositions ont précisé que, pour 2018, le montant de ce nouveau prélèvement s’élevait à 18 M€. Ce montant figure donc dans le PLF 2018.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4031,7 +4219,9 @@ Ces mêmes dispositions ont précisé que, pour 2018, le montant de ce nouveau p
 
 ### PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE
 
-<!-- tableau id=p122-t200 pages=122 unite="(en milliers d’euros)" -->
+<!-- tableau id=p122-t200 pages=122 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2016 | Évaluation initiale pour 2017 | Évaluation révisée pour 2017 | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2017 et proposées pour 2018 › Mesures de périmètre et de transfert | Évaluation proposée pour 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au profit de l'Union européenne | 18 995 500 | 18 690 000 | 17 869 000 | 2 343 000 |  |  |  | 20 212 000 |
@@ -4055,10 +4245,9 @@ Néanmoins, deux incertitudes majeures pèsent encore à ce stade de l’année 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2018 Prélèvement sur les recettes de l'État au profit de l'Union Prélèvements sur les recettes de l'État européenne Voies et Moyens I 123 -->
 
-##### Ventilation du prélèvement pour 2017
-
-<!-- tableau id=p123-t147 pages=123 unite="(en M€)" -->
-Ventilation du prélèvement pour 2017
+<!-- tableau id=p123-t147 pages=123 -->
+- **Titre** : Ventilation du prélèvement pour 2017
+- **Unité** : (en M€)
 
 |  |  |
 | --- | --- |
@@ -4082,10 +4271,9 @@ En 2018, l’estimation de la contribution française intègre en outre, à haut
 
 Le prélèvement sur recettes au profit de l’Union européenne est évalué à 20 212 M€ en 2018. Cette estimation correspond à une augmentation de + 2 343 M€ par rapport à l’évaluation révisée pour 2017 (soit + 13 %).
 
-##### Ventilation du prélèvement pour 2018
-
-<!-- tableau id=p123-t487 pages=123 unite="(en M€)" -->
-Ventilation du prélèvement pour 2018
+<!-- tableau id=p123-t487 pages=123 -->
+- **Titre** : Ventilation du prélèvement pour 2018
+- **Unité** : (en M€)
 
 |  |  |
 | --- | --- |
@@ -4097,7 +4285,9 @@ Ventilation du prélèvement pour 2018
 
 (*) dont versement au titre de la facilité en faveur des réfugiés en Turquie.
 
-<!-- tableau id=p123-t603 pages=123 unite="(en milliers d'euros)" -->
+<!-- tableau id=p123-t603 pages=123 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 2 343 000 |
@@ -4359,7 +4549,7 @@ principalement les CCI et les agences de l’eau. Dans certains cas, ces abaisse
 principalement les ressources de l’Agence de financement des infrastructures de transport de France (AFITF).
 
 <!-- tableau id=p134-t643 pages=134 -->
-L’impact du plafonnement des taxes pour 2018
+- **Titre** : L’impact du plafonnement des taxes pour 2018
 
 |  |  |
 | --- | --- |
@@ -4399,10 +4589,8 @@ Les objectifs de renforcement de la gouvernance et du contrôle d’affectation 
 <!-- p. 136 -->
 <!-- entete-page: 136 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2018 -->
 
-##### DÉTAIL DES PLAFONNEMENTS POUR 2016, POUR 2017 ET POUR 2018
-
 <!-- tableau id=p136-t171 pages=136 -->
-DÉTAIL DES PLAFONNEMENTS POUR 2016, POUR 2017 ET POUR 2018
+- **Titre** : DÉTAIL DES PLAFONNEMENTS POUR 2016, POUR 2017 ET POUR 2018
 
 | En milliers d'euros › Taxe Affectataire | PLF 2018 - Prévision 2017 › Prévision Reversements du produit Plafond prévisionnels 2017 2017 | PLF 2018 - Prévision 2018 › Prévision Reversements du produit Plafond prévisionnels 2018 2018 |
 | --- | --- | --- |
@@ -4574,7 +4762,7 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 ### ORGANISMES D'ADMINISTRATION CENTRALE
 
 <!-- tableau id=p141-t186 pages=141-151 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2016 | Prévision 2017 | Prévision 2018 |
 | --- | --- | --- | --- |
@@ -4700,7 +4888,7 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 ### SECTEUR SOCIAL
 
 <!-- tableau id=p152-t186 pages=152-157 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2016 | Prévision 2017 | Prévision 2018 |
 | --- | --- | --- | --- |
@@ -4774,7 +4962,7 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 ### SECTEUR LOCAL
 
 <!-- tableau id=p158-t186 pages=158-166 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2016 | Prévision 2017 | Prévision 2018 |
 | --- | --- | --- | --- |
@@ -4881,7 +5069,7 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 ### DIVERS
 
 <!-- tableau id=p167-t186 pages=167-172 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2016 | Prévision 2017 | Prévision 2018 |
 | --- | --- | --- | --- |
@@ -4997,8 +5185,9 @@ Ces dispositions sont classées en fonction de l’affectataire des recettes con
 
 Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son objet, la période pendant laquelle il est prévu de l’appliquer et son effet, pour l’année de son entrée en vigueur et les trois années suivantes, sur les recettes.
 
-<!-- tableau id=p175-t311 pages=175-177 unite="(en millions d’euros)" -->
-Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+<!-- tableau id=p175-t311 pages=175-177 -->
+- **Titre** : Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+- **Unité** : (en millions d’euros)
 
 | Mesure | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -5057,10 +5246,8 @@ Il est précisé que :
 
 - les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l’année considérée à la suite du contrôle sur pièces des déclarations.
 
-##### 1. RÉSULTATS DU CONTRÔLE FISCAL
-
 <!-- tableau id=p180-t310 pages=180 -->
-\1. RÉSULTATS DU CONTRÔLE FISCAL
+- **Titre** : 1. RÉSULTATS DU CONTRÔLE FISCAL
 
 |  |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | % Evolution 2016/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5173,7 +5360,7 @@ Au total, les montants rectifiés proviennent pour 44,2 % de la vérification de
 <!-- entete-page: PLF 2018 Résultats du contrôle fiscal Voies et Moyens I 183 -->
 
 <!-- tableau id=p183-t157 pages=183 -->
-Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en milliers d’euros).
+- **Titre** : Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en milliers d’euros).
 
 | Par tranche de rappels | Directions Départementales de Finances Publiques | Directions Départementales de Finances Publiques | DIRCOFI | DIRCOFI | Directions nationales | Directions nationales | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5283,7 +5470,7 @@ Le maintien en 2016d’un pourcentage élevé (31 %) de contrôles réprimant le
 ##### 5. LE RECOUVREMENT DES SOMMES
 
 <!-- tableau id=p185-t508 pages=185 -->
-Le montant des sommes recouvrées régresse en 2016.
+- **Titre** : Le montant des sommes recouvrées régresse en 2016.
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | Variation 2015/2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5291,7 +5478,7 @@ Le montant des sommes recouvrées régresse en 2016.
 | Encaissements du STDR* | 0 | 116 | 1 914 | 2 654 | 2 476 | -0,07 |
 | Montant total des encaissements* | 9 002 | 10 067 | 10 435 | 12 243 | 11 088 | -0,09 |
 
-* (en millions d’euros)
+- **Note** : * (en millions d’euros)
 <!-- /tableau -->
 
 <!-- p. 186 -->
@@ -5304,7 +5491,7 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter-régions, dans l
 Les tableaux ci-après présentent les résultats 2016 par inter-région, selon le découpage en vigueur à cette période.
 
 <!-- tableau id=p186-t237 pages=186 -->
-(Nombres en unités et montants en millions d’euros)
+- **Titre** : (Nombres en unités et montants en millions d’euros)
 
 | INTERRÉGION | SUD-OUEST | NORD | RHÔNE-ALPES BOURGOGNE | SUD-EST RÉUNION | EST |
 | --- | --- | --- | --- | --- | --- |
@@ -5342,7 +5529,7 @@ Les tableaux ci-après présentent les résultats 2016 par inter-région, selon 
 <!-- entete-page: PLF 2018 Résultats du contrôle fiscal Voies et Moyens I 187 -->
 
 <!-- tableau id=p187-t141 pages=187 -->
-(Nombres en unités et montants en millions d’euros)
+- **Titre** : (Nombres en unités et montants en millions d’euros)
 
 | INTERRÉGION | CENTRE ANTILLES GUYANE | ÎLE DE FRANCE | OUEST | SUD PYRÉNÉES | BRIG. VERIF. NATIONALES |
 | --- | --- | --- | --- | --- | --- |
@@ -5379,10 +5566,8 @@ Les tableaux ci-après présentent les résultats 2016 par inter-région, selon 
 <!-- p. 188 -->
 <!-- entete-page: 188 Résultats du contrôle fiscal Voies et Moyens I PLF 2018 -->
 
-##### 7. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D’HABITANTS)
-
 <!-- tableau id=p188-t174 pages=188 -->
-\7. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D’HABITANTS)
+- **Titre** : 7. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D’HABITANTS)
 
 | Département | Nombre d’opérations (V.G. et E.S.F.P) | Total des droits nets (en millions d’euros) | Total des pénalités (en millions d’euros) |
 | --- | --- | --- | --- |
@@ -5418,8 +5603,9 @@ Les tableaux ci-après présentent les résultats 2016 par inter-région, selon 
 
 ##### 1. INDICATEUR DE RECOUVREMENT DES CRÉANCES DE CONTRÔLE SUR PLACE
 
-<!-- tableau id=p189-t273 pages=189 unite="(Montants en millions €)" -->
-Le tableau suivant restitue les taux de recouvrement au 31 décembre 2016 des impôts recouvrés par la DGFIP au titre du contrôle sur place (droits et pénalités d’assiette).
+<!-- tableau id=p189-t273 pages=189 -->
+- **Titre** : Le tableau suivant restitue les taux de recouvrement au 31 décembre 2016 des impôts recouvrés par la DGFIP au titre du contrôle sur place (droits et pénalités d’assiette).
+- **Unité** : (Montants en millions €)
 
 | Année de prise en charge | Sommes prises en charge IR, IS, TVA/autres impôts (1) | Recouvrement effectif IR, IS, TVA/autres impôts (1) | Taux commun de recouvrement (col. 3 / col. 2) x 100 |
 | --- | --- | --- | --- |
@@ -5433,10 +5619,8 @@ Le tableau suivant restitue les taux de recouvrement au 31 décembre 2016 des im
 
 ##### 2. IMPÔTS DIRECTS DES PARTICULIERS RECOUVRÉS PAR VOIE DE RÔLE
 
-##### ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2013-2014) ÉVOLUTION 2015-2016.
-
 <!-- tableau id=p189-t486 pages=189 -->
-ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2013-2014) ÉVOLUTION 2015-2016.
+- **Titre** : ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2013-2014) ÉVOLUTION 2015-2016.
 
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2015 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2016 | Autres impôts d’État › Situation au 31/12/2015 | Autres impôts d’État › Situation au 31/12/2016 | Total › Situation au 31/12/2015 | Total › Situation au 31/12/2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5490,10 +5674,8 @@ La fraction des émissions en suspension légale de poursuites représente au 31
 
 Ces impositions pour lesquelles le recouvrement est légalement suspendu s’élèvent à 733 M€ et représentent 49,6 % du total des restes à recouvrer.
 
-##### Situation des restes à recouvrer sur les émissions de 2013 et 2014 au 31 décembre 2016
-
 <!-- tableau id=p190-t467 pages=190 -->
-Situation des restes à recouvrer sur les émissions de 2013 et 2014 au 31 décembre 2016
+- **Titre** : Situation des restes à recouvrer sur les émissions de 2013 et 2014 au 31 décembre 2016
 
 |  | Impôt sur le revenu et prélèvements sociaux › % articles | Impôt sur le revenu et prélèvements sociaux › % montant | Autres impôts d’État › % articles | Autres impôts d’État › % montant | Total › % articles | Total › % montant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5592,7 +5774,7 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 - pour l’ensemble des émissions.
 
 <!-- tableau id=p193-t242 pages=193 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement 2013 I. Impôt sur le revenu et prélèvements sociaux 1re année 19,73 2e année 38,47 3e année 47,43 4e année 54,86 II. Autres impôts d’État 1re année 34,77 2e année 43,08 3e année 46,71 4e année 57,39 | 2014 2015 17,51 20,51 33,03 34,75 52,91 32,40 92,18 69,88 95,16 71,66 | 2016 18,31 47,11 |
 | --- | --- | --- |
@@ -5640,8 +5822,9 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 
 ##### RECOUVREMENT SELON L’ANNÉE DE MISE EN RECOUVREMENT DES RAPPELS DE TAXES SUR LE CHIFFRE D’AFFAIRES FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS)
 
-<!-- tableau id=p194-t268 pages=194 unite="(Montants en millions €)" -->
-Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2013 à 2016.
+<!-- tableau id=p194-t268 pages=194 -->
+- **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2013 à 2016.
+- **Unité** : (Montants en millions €)
 
 | Année de mise en recouvrement | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2013 | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5656,8 +5839,9 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 
 ##### RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS)
 
-<!-- tableau id=p194-t575 pages=194 unite="(Montants en millions €)" -->
-Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2013 à 2016.
+<!-- tableau id=p194-t575 pages=194 -->
+- **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2013 à 2016.
+- **Unité** : (Montants en millions €)
 
 | Année de mise en recouvrement | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2013 | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5684,7 +5868,7 @@ La commission des infractions fiscales a examiné, au cours de l’année 2016, 
 ##### RÉPARTITION PAR NATURE D’INFRACTIONS
 
 <!-- tableau id=p195-t343 pages=195 -->
-Suivant leur nature, les infractions ayant motivé en 2016 l’engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2016 l’engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre | Pourcentage |
 | --- | --- | --- |
@@ -5697,8 +5881,9 @@ Suivant leur nature, les infractions ayant motivé en 2016 l’engagement de pou
 
 ##### RÉPARTITION PAR CATÉGORIE SOCIOPROFESSIONNELLE
 
-<!-- tableau id=p195-t515 pages=195 unite="(Montants en millions €)" -->
-Les plaintes autorisées par la commission des infractions fiscales en 2016 sont réparties de la manière suivante :
+<!-- tableau id=p195-t515 pages=195 -->
+- **Titre** : Les plaintes autorisées par la commission des infractions fiscales en 2016 sont réparties de la manière suivante :
+- **Unité** : (Montants en millions €)
 
 | Catégorie socioprofessionnelle | Nombre de plaintes | Pourcentage | Droits fraudés › Montants | Droits fraudés › Montants moyens |
 | --- | --- | --- | --- | --- |
@@ -5723,8 +5908,9 @@ Les plaintes autorisées par la commission des infractions fiscales en 2016 sont
 
 ##### PLAINTES DÉPOSÉES
 
-<!-- tableau id=p196-t262 pages=196 unite="(Montants en millions €)" -->
-Le nombre de plaintes pour escroquerie fiscale déposées depuis 2010 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+<!-- tableau id=p196-t262 pages=196 -->
+- **Titre** : Le nombre de plaintes pour escroquerie fiscale déposées depuis 2010 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+- **Unité** : (Montants en millions €)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

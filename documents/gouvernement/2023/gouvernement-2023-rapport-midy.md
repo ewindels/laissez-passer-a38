@@ -630,10 +630,8 @@ Les start-ups, PME innovantes et de crois-sance peuvent assurer 30% de l’objec
 
 prises de moins de cinq ans avec plus de 20 employés sont responsables en moyenne de 37 % de la création d’emplois dans les pays de l’OCDE (Calvino, 2015)12. Ce rôle moteur des start-ups et PME innovantes dans la croissance de l’emploi est confirmé par l’étude France Stratégie sur L’emploi dans les start-ups françaises : la crois-sance des effectifs de ces entreprises est près de 2 à 6 fois supérieure à celle des entreprises traditionnelles.
 
-###### Part des ouvriers et employés dans les effectifs
-
 <!-- tableau id=p010-t517 pages=10 -->
-Part des ouvriers et employés dans les effectifs
+- **Titre** : Part des ouvriers et employés dans les effectifs
 
 |  |  |  |
 | --- | --- | --- |
@@ -900,10 +898,8 @@ Dans le cadre de Scale-up Europe, le Groupe BEI, composé de la Banque européen
 
 ###### « Ce qui fonctionne bien : le soutien avec des aides à l’investissement pour l’innovation, dans le cadre du plan France 2030 »
 
-###### a. Le Crédit d’Impôt Recherche (CIR)
-
 <!-- tableau id=p013-t632 pages=13 -->
-a. Le Crédit d’Impôt Recherche (CIR)
+- **Titre** : a. Le Crédit d’Impôt Recherche (CIR)
 
 | Coût 2022 | Nombre d’entreprises bénéficiaires |
 | --- | --- |
@@ -918,10 +914,8 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 <!-- p. 14 -->
 
-###### Répartition des entreprises bénéficiaires du CIR (2019)
-
 <!-- tableau id=p014-t086 pages=14 -->
-Répartition des entreprises bénéficiaires du CIR (2019)
+- **Titre** : Répartition des entreprises bénéficiaires du CIR (2019)
 
 | Taille de l’entreprise (#salariés) | Nombre d’entreprises bénéficiaires | Créance CIR (en M€) |
 | --- | --- | --- |
@@ -942,10 +936,8 @@ Le CIR consiste en un crédit d’impôt de 30% du montant des dépenses de R&D 
 
 ###### c. Jeunes Entreprises Innovantes « (JEI) »
 
-###### Annonce de la première promotion du French Tech Health20 au PariSanté Campus, le 24 mars 2023
-
 <!-- tableau id=p014-t386 pages=14 -->
-Annonce de la première promotion du French Tech Health20 au PariSanté Campus, le 24 mars 2023
+- **Titre** : Annonce de la première promotion du French Tech Health20 au PariSanté Campus, le 24 mars 2023
 
 | Coût 2022 | Nombre d’entreprises bénéficiaires |
 | --- | --- |
@@ -956,10 +948,8 @@ Plus de 20 000 entreprises sont bénéficiaires du CIR pour une dépense de 7,1 
 
 Le dispositif dit des « Jeunes Entreprises Inno-vantes » (JEI) vise les entreprises de moins de 8 ans, de moins de 250 salariés et pour lesquelles les dé-penses de R&D représentent 15% de leurs dépenses totales. Il exonère les rémunérations inférieures 4,5 fois le SMIC (soient 7 691,77 € au 1er janvier 2023) de cotisations patronales (assurances sociales et al-locations familiales).
 
-###### b. Le Crédit d’Impôt Innovation (CII)
-
 <!-- tableau id=p014-t524 pages=14 -->
-b. Le Crédit d’Impôt Innovation (CII)
+- **Titre** : b. Le Crédit d’Impôt Innovation (CII)
 
 | Coût 2022 | Nombre d’entreprises bénéficiaires |
 | --- | --- |
@@ -1018,10 +1008,8 @@ Il est aujourd’hui utilisé comme un outil de dé-fiscalisation à la disposit
 
 L’IR-PME permet à tous les particuliers ayant sous-crit directement au capital initial ou aux augmenta-tions de capital de petites et moyennes entreprises (PME) en phase d’amorçage, démarrage ou expan-sion, de bénéficier d’une réduction d’impôt sur le re-venu à hauteur de 18 % des sommes investies chaque année dans la limite d’un plafond de 50 000 € pour une personne seule et de 100 000 € pour un couple marié ou pacsé. Mais l’avantage fiscal ouvert par l’IR-PME est plafonné à 10 000 €, avec la possibilité d’échelonner l’exonération sur plusieurs années.
 
-###### Comparaison simplifiée France/Royaume-Uni selon le type de levier
-
 <!-- tableau id=p015-t398 pages=15 -->
-Comparaison simplifiée France/Royaume-Uni selon le type de levier
+- **Titre** : Comparaison simplifiée France/Royaume-Uni selon le type de levier
 
 | Dispositifs | France | R-U |
 | --- | --- | --- |
@@ -1035,10 +1023,8 @@ Comparaison simplifiée France/Royaume-Uni selon le type de levier
 
 Des incitations fiscales ont vocation à orienter les moyens privés vers start-ups, PME innovantes et PME de croissance, en particulier l’IR-PME, le 150 0 B Ter et antérieurement l’ISF-PME.
 
-###### a. L’ISF-PME
-
 <!-- tableau id=p015-t487 pages=15 -->
-a. L’ISF-PME
+- **Titre** : a. L’ISF-PME
 
 | Montants levés 2010-2016 | Dépenses fiscales 2010-2016 | Nombre d’entreprises bénéficiaires |
 | --- | --- | --- |
@@ -1100,10 +1086,8 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Emplois créés par les entreprises françaises accompagnées par le capital-investissement
 
-###### Source : Baromètre EY du capital risque en France | Bilan annuel 2022
-
 <!-- tableau id=p017-t302 pages=17 -->
-Source : Baromètre EY du capital risque en France | Bilan annuel 2022
+- **Titre** : Source : Baromètre EY du capital risque en France | Bilan annuel 2022
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1119,10 +1103,8 @@ Source : Baromètre EY du capital risque en France | Bilan annuel 2022
 
 ###### entreprises créées à plus de 1 M en 202223 en comp-tant les auto-entrepreneurs.
 
-###### Évolution des créations d'entreprises en France
-
 <!-- tableau id=p017-t376 pages=17 -->
-Évolution des créations d'entreprises en France
+- **Titre** : Évolution des créations d'entreprises en France
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1288,10 +1270,8 @@ Le montant moyen levé a également diminué pas-sant de 18,4 M€ en 2021 à 16
 
 Ces écarts s’expliquent en partie par l’absence de fonds de pension ou encore la petite taille des fondations universitaires par rapport aux pays anglo-saxons. À titre de comparaison, l’Université de Stanford levait 1,39 Md€ en 2021 et l’Université d’Harvard 1,38 Md€ tandis qu’en France, l’Université Pa-ris-Saclay, première université française dans le classement de Shanghai, levait seulement 87,3 M€31. Compte tenu de leur horizon d’investissement plus long et de leur capacité plus grande à prendre des risques, les fonds de pension et les fondations univer-sitaires sont les acteurs majeurs du financement de l’innovation dans les pays dans lesquels ils existent.
 
-###### Évolution récentes des levées de fonds
-
 <!-- tableau id=p021-t179 pages=21 -->
-Évolution récentes des levées de fonds
+- **Titre** : Évolution récentes des levées de fonds
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1872,10 +1852,8 @@ Une autre clé dans le développement de notre éco-système de jeunes entrepris
 
 ###### Stephen Kelly, CEO Tech Nation
 
-###### Répartition des volumes levés grâce au SEIS/EIS par montant
-
 <!-- tableau id=p032-t363 pages=32 -->
-Répartition des volumes levés grâce au SEIS/EIS par montant
+- **Titre** : Répartition des volumes levés grâce au SEIS/EIS par montant
 
 | Montants investis par particulier | Répartition du nombre de particuliers | Répartition en volume d’investissement |
 | --- | --- | --- |
@@ -1966,10 +1944,8 @@ La qualification JEIR pourrait intégrer des critères pour aussi soutenir en pr
 
 cibler : une exonération fiscale sur l’impôt sur le re-venu favorisant l’investissement, et un recentrage du report de fiscalité ouvert par l’article 150-0 B Ter. De plus, la mission propose de répondre aux 4 difficultés de ces jeunes entreprises identifiées par la Mission French Tech : la capacité à recruter, la capacité à lever des fonds, la gestion de sa trésorerie et l’accès à la commande publique. L’ensemble de ces mesures doit permettre de lever plus de 1,0 Md€ par an, de créer 100 000 emplois à horizon 2027 et  de générer des gains additionnels tant en géné-rant de la croissance qu’en contribuant à l’objectif de plein emploi.
 
-###### Performances annuelles sur 15 ans par type d'investissement
-
 <!-- tableau id=p036-t090 pages=36 -->
-Performances annuelles sur 15 ans par type d'investissement
+- **Titre** : Performances annuelles sur 15 ans par type d'investissement
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2136,10 +2112,8 @@ Proposition 1e : Jeunes Entreprises - Aide en trésorerie, rendre les JEIC et 
 
 Proposition 1f : Jeunes Entreprises - Aide pour accéder à la commande publique, rendre les JEIC et JEIR de facto éligibles à un mécanisme de commande publique simplifié et sans mise en concurrence, jusqu’à 200.000 € (à partir du dispositif dit « achats innovants »)
 
-###### Tableau récapitulatif du dispositif « Jeunes Entreprises » (mesures 1a à 1f)
-
 <!-- tableau id=p040-t085 pages=40 -->
-Tableau récapitulatif du dispositif « Jeunes Entreprises » (mesures 1a à 1f)
+- **Titre** : Tableau récapitulatif du dispositif « Jeunes Entreprises » (mesures 1a à 1f)
 
 |  | 100 000 Jeunes Entreprises | 10 - 20 000 JEIC Jeunes Entreprises d’Innovation et de Croissance | 5 000 JEIR Jeunes entreprises d’Innovation de Rupture |
 | --- | --- | --- | --- |
@@ -2189,10 +2163,8 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 ###### Proposition 1i : Supprimer l’avantage fiscal (exonération d’impôt sur les sociétés) du dispositif dit JEI
 
-###### Tableau synthétique des propositions de financement du dispositif « Jeunes Entreprises »
-
 <!-- tableau id=p041-t100 pages=41 -->
-Tableau synthétique des propositions de financement du dispositif « Jeunes Entreprises »
+- **Titre** : Tableau synthétique des propositions de financement du dispositif « Jeunes Entreprises »
 
 | Mesures | Détails | Dépense › 2024 | s Fiscales › 2025 | & Sociales › 2026 | (en M€) › 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -2468,10 +2440,8 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 <!-- p. 47 -->
 
-###### Budget pluriannuel - Programme InvestEU
-
 <!-- tableau id=p047-t086 pages=47 -->
-Budget pluriannuel - Programme InvestEU
+- **Titre** : Budget pluriannuel - Programme InvestEU
 
 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3078,10 +3048,8 @@ SOUTENIR L'INVESTISSEMENT DANS LES START-UPS, PME INNOVANTES ET PME DE CROISSANC
 
 <!-- p. 57 -->
 
-#### Horizon de mise en œuvre
-
 <!-- tableau id=p057-t179 pages=57 -->
-Horizon de mise en œuvre
+- **Titre** : Horizon de mise en œuvre
 
 | Blocs de mesures | Propositions | Vecteur | Date de début de mise en œuvre |
 | --- | --- | --- | --- |

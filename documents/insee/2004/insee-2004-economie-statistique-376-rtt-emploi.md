@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 25 -->
 
 ## EMPLOI
 
@@ -36,7 +35,6 @@ La différence la plus importante entre les analyses ex ante et les évaluations
 *  Alain Gubian, Stéphane Jugnot, Frédéric Lerais et Vladimir Passeron appartenaient à la Dares au moment de l’élabo-ration des travaux d’évaluation présentés dans cet article. Les noms et dates entre parenthèses renvoient à la bibliographie en fin d’article.
 
 <!-- p. 2 -->
-<!-- pied-page: 26 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 es débats sur l’impact des politiques de réduction de durée du travail ont largement été alimentés par les résultats de simulations issues des modèles macroéconométriques. Ce fut ainsi le cas à la fin des années 1970 et à nouveau en 1992-1993, au moment des travaux de prépa-ration du XIe Plan (CGP, 1993). À chaque fois, l’effet sur l’emploi de la réduction du temps de travail (RTT) apparaissait significatif au regard d’autres politiques d’emploi (en particulier de baisse du coût du travail) dès lors qu’un ensem-ble de conditions strictes, portant avant tout sur les coûts des entreprises, était respecté. Les ana-lyses d’impact d’une politique de réduction du temps de travail mettent ainsi d’abord l’accent sur les conditions qui font qu’une telle politique peut aboutir à des hausses d’emploi significa-tives et durables.
 
@@ -70,7 +68,6 @@ La première variante (cf. encadré 1) concerne l’ampleur effective de la réd
 
 <!-- p. 3 -->
 <!-- entete-page: Encadré 1 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 27 -->
 
 ##### LA RÉDUCTION DU TEMPS DE TRAVAIL COMME COMBINAISON DE VARIANTES ÉLÉMENTAIRES
 
@@ -91,7 +88,7 @@ Des hypothèses favorables aux salariés en matière de compensation salariale (
 \1.  Soit : effectifsv = effectifsc x (duréec/duréev) avec v indice de la variable en variante et c indice de la variable en compte cen-tral. 2.  La RTT peut aussi se traduire par une réduction des temps de pause intégrés explicitement dans le calcul de la durée du travail et ainsi influer sur la productivité horaire telle qu’elle est mesurée. Il ne s’agit alors pas d’une réduction effective de la durée du travail.
 
 <!-- tableau id=p003-t578 pages=3 -->
-Effets de cinq variantes élémentaires à l’horizon de 5 ans
+- **Titre** : Effets de cinq variantes élémentaires à l’horizon de 5 ans
 
 |  | PIB (en %) | Emploi (en milliers) | Prix à la consommation (en %) | Salaire horaire réel (en %) | Capacité de financement administrations (en points de PIB) |
 | --- | --- | --- | --- | --- | --- |
@@ -101,12 +98,11 @@ Effets de cinq variantes élémentaires à l’horizon de 5 ans
 | Réorganisations (DUE, etc.) (4) | 0,6 | 92 | - 0,6 | 0,2 | 0,2 |
 | Allégements de cotisations (5) | 0,4 | 56 | - 1,0 | 0,3 | - 0,1 |
 | 1. Impact d’une RTT d’une heure (2,5 %) sur les secteurs marchands non agricoles (13,5 millions de personnes). 2. Impact d’une élévation ex ante du salaire horaire de 2,5 % pour maintenir le salaire mensuel. 3. Impact de gains de productivité horaire du travail de 2,5 %. 4. Impact d’un accroissement de 2,5 % de la durée d’utilisation des équipements (DUE) dans l’industrie. 5. Impact d’une réduction d’un point des cotisations sociales employeurs. |  |  |  |  |  |
+
+- **Source** : modèle Mosaique, Dares-BDF-OFCE (1998).
 <!-- /tableau -->
 
-Source : modèle Mosaique, Dares-BDF-OFCE (1998).
-
 <!-- p. 4 -->
-<!-- pied-page: 28 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 Selon le modèle macroéconométrique Mosaï-que de l’OFCE (Dares-BDF-OFCE, 1998), l’effet « partage du travail » d’une seule baisse de la durée est en général favorable sur l’emploi à court terme. Il devient, par contre, très rapide-ment défavorable à la croissance de l’activité, du fait des hausses de coûts qui en résultent, ce qui amoindrit nettement les effets sur l’emploi à plus long terme (cf. encadré 1). Des gains de productivité supplémentaires ont, toutes choses égales par ailleurs, un effet favorable sur l’acti-vité et les prix, mais un impact négatif sur l’emploi, tout au moins à court ou moyen terme. Des évolutions salariales plus fortes que dans le scénario de référence entraînent des hausses de prix, des pertes de compétitivité, un freinage de l’activité et de l’emploi. Les réorganisations qui conduisent à un allongement de la durée d’utili-sation des équipements augmentent le potentiel productif et s’avèrent favorables à toutes les variables : PIB, emploi, prix. Enfin, les allége-ments de cotisations sociales des employeurs ont également un impact favorable sur l’acti-vité, l’emploi et les prix.
 
@@ -130,7 +126,6 @@ Ainsi, dans l’élaboration des différents scéna-rios de réduction du temps 
 
 <!-- p. 5 -->
 <!-- entete-page: Encadré 2 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 29 -->
 
 ##### NIVEAU DES SALAIRES ET AIDE D’ÉQUILIBRE EN CAS DE RTT
 
@@ -179,7 +174,6 @@ Sur la base de ces paramètres l’aide d’équilibre s’établit à : ∆t = 
 Dans l’équation (2), le premier terme correspond aux cotisations sociales employeurs supplémentaires ; le
 
 <!-- p. 6 -->
-<!-- pied-page: 30 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 lité économique de sa mise en œuvre sur les prix et la production ont généralement été recher-chées. Ces modèles supposent que soient défi-nies des hypothèses sur les gains de productivité induits par la RTT, l’ampleur des réorganisa-tions de l’appareil productif, l’aide de l’État et les évolutions salariales dont la combinaison permettra d’assurer la neutralité.
 
@@ -199,10 +193,8 @@ Les calculs menés ici pour fournir des ordres de gran-deur retiennent l’idée
 
 Le tableau ci-dessous fournit différents équilibres en matière d’aide et de salaire. Ces évaluations diffèrent légèrement de ce qu’indique la précédente maquette qui ne peut en toute rigueur s’appliquer que pour de faibles baisses de la durée du travail.
 
-##### Quelques exemples d’équilibre en matière d’aide et de salaire (Baisse de la durée du temps de travail de 10 %)
-
 <!-- tableau id=p006-t591 pages=6 -->
-Quelques exemples d’équilibre en matière d’aide et de salaire (Baisse de la durée du temps de travail de 10 %)
+- **Titre** : Quelques exemples d’équilibre en matière d’aide et de salaire (Baisse de la durée du temps de travail de 10 %)
 
 |  | Cas 1 | Cas 2 | Cas 3 | Cas 4 | Cas 5 |
 | --- | --- | --- | --- | --- | --- |
@@ -216,13 +208,12 @@ Quelques exemples d’équilibre en matière d’aide et de salaire (Baisse de l
 | › - allégement uniforme (baisse en points) | 3,9 | 5,8 | 3,2 | 3,5 | 7,7 |
 | › - abattement par salarié (en euros) (en francs) | 793 | 117 | 655 | 701 | 1 600 |
 | + | 5 200 | 7 700 | 4 300 | 4 600 | 10 500 |
-<!-- /tableau -->
 
-Lecture : dans le cas 1, hors modèle, à prix et production inchangés, sous les hypothèses d’une RTT de 10 %, de gains de pro-ductivité de 3,33 %, d'un coefficient de flexion de 20 % et d’un coût annuel moyen du chômeur de 6 860 euros (45 000 francs), une hausse des salaires de 6,2 % et une baisse du taux de cotisations sociales employeurs égale à 3,9 points laissent inchangés le compte des entreprise et celui des administrations publiques. Source : Dares-BDF-OFCE (1998).
+- **Lecture** : dans le cas 1, hors modèle, à prix et production inchangés, sous les hypothèses d’une RTT de 10 %, de gains de pro-ductivité de 3,33 %, d'un coefficient de flexion de 20 % et d’un coût annuel moyen du chômeur de 6 860 euros (45 000 francs), une hausse des salaires de 6,2 % et une baisse du taux de cotisations sociales employeurs égale à 3,9 points laissent inchangés le compte des entreprise et celui des administrations publiques. Source : Dares-BDF-OFCE (1998).
+<!-- /tableau -->
 
 <!-- p. 7 -->
 <!-- entete-page: Encadré 3 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 31 -->
 
 ##### VINGT ANS DE SIMULATIONS DE BAISSE DE LA DURÉE DU TRAVAIL
 
@@ -251,7 +242,6 @@ Oudiz, Raoul et Sterdyniak (1979) testent des scéna-rios comparables sur les mo
 Ces études retiennent des gains de productivité induits par la RTT relativement faibles, voire nuls. L’objet de ces travaux était surtout de montrer que l’effet mécanique (le pur partage du travail) n’est pas
 
 <!-- p. 8 -->
-<!-- pied-page: 32 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 ##### Encadré 3 (suite)
 
@@ -264,7 +254,7 @@ Enfin, les travaux réalisés au moment de la préparation de la première loi �
 Enfin, la Direction de la Prévision du ministère de l’Économie et des finances a proposé trois scénarios (Direction de la Prévision, 1998). Les effets sur l’emploi sont calculés à l’horizon 2002 sur la base des seules entreprises de plus de 20 salariés. Les scéna-rios sont fonction de l’adhésion des partenaires sociaux au processus mis en œuvre par le gouverne-ment et de la réaction des salaires à l’évolution du chômage. Dans un scénario favorable (« Pacte pour
 
 <!-- tableau id=p008-t372 pages=8 -->
-Dans les scénarios où la RTT n’est pas accompagnée de réorganisations et où la compensation salariale ex ante est totale, avec donc des coûts salariaux forte-
+- **Titre** : Dans les scénarios où la RTT n’est pas accompagnée de réorganisations et où la compensation salariale ex ante est totale, avec donc des coûts salariaux forte-
 
 | Principales simulations de la RTT depuis 1992 | Principales simulations de la RTT depuis 1992 | Principales simulations de la RTT depuis 1992 | Principales simulations de la RTT depuis 1992 | Principales simulations de la RTT depuis 1992 | Principales simulations de la RTT depuis 1992 |
 | --- | --- | --- | --- | --- | --- |
@@ -276,12 +266,11 @@ Dans les scénarios où la RTT n’est pas accompagnée de réorganisations et o
 | OFCE | Janvier 1998 | - 10,3 % (39 à 35 heures) | 450 000 à 3 ans | Entreprises de plus de 20 salariés (7,5 millions de salariés) | Idem (gains de productivité de 5,1 %). D’autres scénarios (230 à 120) sont possi-bles s’il y a de l’inflation par exemple. |
 | Direction de la Prévision | Printemps 1998 | - 10,3 % (39 à 35 heures) | 510 000 à 3 ans | Entreprises de plus de 20 salariés (7,5 millions) | Dans le cas favorable où toutes les entre-prises réduisent leur durée du travail et avec modération salariale. Divers scénarios nettement moins favora-bles si la RTT est moins diffusée et si la modération salariale est insuffisante. |
 | OCDE | Janvier 1999 | - 10,3 % (39 à 35 heures) | 0,3 % à 2,2 % à 5 ans (70 à 500 000) | Champ de la loi | Divers scénarios avec, en 2003, 80 % des salariés des entreprises de plus de 20 et 75 % des moins de 20 dans le cas le plus optimiste et 50 % et 33 % dans le cas le plus pessimiste. Divers hypothèses sur gains de productivité et salaires. |
+
+- **Source** : Dares.
 <!-- /tableau -->
 
-Source : Dares.
-
 <!-- p. 9 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 33 -->
 
 Dans ce scénario, le point d’équilibre de l’aide publique est de l’ordre de 1 point d’allégement de cotisations sociales par heure de réduction du temps de travail, soit 4 points pour quatre heures ou 760 euros par salarié (5 000 francs) en moyenne par an. Il s’agit d’une « aide d’équilibre » (cf. encadré 2) pour les comptes publics pris dans leur ensemble (État, collectivi-tés locales et organismes de Sécurité sociale). Le financement de la baisse de la durée du tra-vail dans les entreprises nécessite une moindre hausse des salaires réels pour les salariés rédui-sant leur durée du travail, de l’ordre de 0,3 à 0,6 point par an selon les modèles pendant cinq ans. Cette modération est à comparer à des hausses tendancielles de l’ordre de 1,5 à 2,0 % par an (compensation ex post de 55 % à 75 % selon les modèles) ; elle est donc compatible avec la poursuite d’une légère progression du pouvoir d’achat. Dans ce scénario, le cadrage macroéconomique est peu affecté par rapport à une situation sans RTT : faible variation du PIB, des prix et du solde des finances publiques. D’autres scénarios ont des effets beaucoup moins favorables sur l’emploi et des conditions macroéconomiques dégradées quand la com-pensation salariale ex ante est totale ou quand les réorganisations sont insuffisantes.
 
@@ -304,7 +293,6 @@ l’emploi »), toutes les entreprises réduisent la durée du travail (40 % ava
 Lors de cette dernière période, la mise en œuvre d’un projet de RTT a donc conduit à multiplier les scénarios et à affiner les hypothèses. En outre, il ressort claire-ment que l’essentiel du scénario est réalisé « hors modèle » et que ce dernier ne joue finalement que comme outil de cohérence.
 
 <!-- p. 10 -->
-<!-- pied-page: 34 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 nomique quant à l’efficacité en termes d’emploi de la réduction du temps de travail (Cahuc et Garnier, 1997). Toutefois, sous certaines condi-tions, certes restrictives, les politiques de réduc-tion du temps de travail peuvent retrouver une certaine efficacité. Les modèles de demande de travail mettent alors en évidence des conditions de réussite similaires à celles des approches macroéconomiques : existence et degré de la compensation salariale, gains de productivité, réorganisations du processus de production, nécessité de financer la baisse de la durée du tra-vail. L’apport principal des modèles avec fon-dements microéconomiques est de rendre la réaction des salaires et le niveau de compensa-tion salariale endogènes, alors qu’ils sont posés comme hypothèses, sous forme de scénarios, dans l’approche macroéconomique. De ce point de vue notamment, ils illustrent plutôt les effets de long terme plus que de court ou moyen terme de la réduction du temps de travail.
 
@@ -327,7 +315,6 @@ Par ailleurs, le type de déséquilibre du marché du travail influence fortemen
 Les modèles avec fondements microéconomi-ques apportent des résultats, notamment sur les conditions institutionnelles et structurelles de réussite d’une politique de réduction du temps de travail. Leur pessimisme résulte principale-ment de la difficulté à construire des situations où les agents acceptent, à l’équilibre, des salai- res plus faibles en contrepartie d’une durée du travail réduite. Leur caractère opérationnel demeure toutefois limité du fait des difficultés de calibrage et du raisonnement à long terme que ce type de modèles impose.
 
 <!-- p. 11 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 35 -->
 
 ## Les évaluations ex post des effets sur l’emploi
 
@@ -353,7 +340,6 @@ L’ampleur de la baisse de la durée du travail est cruciale pour l’estimatio
 
 <!-- p. 12 -->
 <!-- entete-page: Encadré 4 -->
-<!-- pied-page: 36 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 ##### SOURCES STATISTIQUES UTILISÉES ET MISES EN PLACE POUR L’ÉVALUATION DES 35 HEURES
 
@@ -388,7 +374,6 @@ Au sein de ce dispositif global, la production n’a pu faire l’objet d’un s
 Pour les travaux sur la réduction du temps de travail, la non-réponse est traitée par un calage sur marge des effectifs (source Sirene) par strate de taille d’établisse-ment et de secteur d’activité (NES 36). Parce que ces enquêtes ne permettent pas de distinguer les établis-sements suivant le type d’aides reçues, elles ont été rapprochées des fichiers des conventions (cf. infra). Les comparaisons entre les entreprises d’un dispositif de réduction du temps de travail donné et les entrepri-ses restées à 39 heures sont alors faites à structure identique en termes de répartition des effectifs totaux par taille d’entreprise et secteur d’activité en NES 36.
 
 <!-- p. 13 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 37 -->
 
 D’une part, si les dispositifs aidés « Robien » et « Aubry 1 » ont conditionné l’octroi des aides à une baisse effective d’au moins 10 % de la durée du travail, la loi « Aubry 2 » n’a pas imposé de condition quant à l’amplitude de la baisse. En contrepartie des allégements « Aubry 2 », une durée collective inférieure ou égale à 35 heures et un accord majoritaire au sein de l’entreprise étaient principalement exi-gés. Ainsi, certaines entreprises ayant déjà des durées collectives inférieures à 39 heures n’ont pas voulu réduire de 10 % la durée du travail pour passer en deçà de 35 heures. D’autres, en excluant des pauses ou des jours fériés du mode de décompte de la durée du travail, ont pu réduire la durée correspondant à l’horaire collectif affiché de 39 à 35 heures, sans que la baisse effective de la durée collective n’atteigne 4 heures (- 10,3 %). Par exemple, l’accord Peugeot a exclu les pauses de 1 h 45 par semaine de la durée effective. Contrairement aux dispo-sitifs aidés, la façon d’arriver aux 35 heures pouvait ainsi se faire en changeant de mode de calcul, compte tenu de la nouvelle définition du temps de travail effectif (3). Une première ana-lyse précise des accords conclus avant 2000 et la baisse de la durée légale, dans les entreprises éligibles aux aides incitatives mais qui ne les ont pas demandées, a fait ressortir une baisse de la durée effective estimée à 6,4 % (Passeron, 2000). D’autres études menées ultérieurement auprès des entreprises passées à 35 heures après 2000 recevant les seuls allégements « Aubry 2 » ont conduit à une estimation un peu supérieure (7,7 %) (Pham, 2002).
 
@@ -409,7 +394,6 @@ Au total, la durée effective a ainsi moins baissé que ne l’indique la durée
 \3.  La loi « Aubry 2 » du 19 janvier 2000 a défini le temps de tra-vail effectif comme le temps pendant lequel le salarié est à la dis-position de son employeur et doit se conformer à ses directives sans pouvoir vaquer à des occupations personnelles. À l’occa-sion de RTT, cette nouvelle définition permet d’exclure certaines pauses ou jours de congés auparavant intégrés dans le calcul de la durée collective du travail.
 
 <!-- p. 14 -->
-<!-- pied-page: 38 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 Les variables retenues pour définir les entrepri-ses comparables peuvent être plus ou moins nombreuses selon les études menées et la façon de corriger du biais de sélection. Toutes ont retenu au moins le secteur d’activité et la taille de l’établissement, ces deux critères étant tradi-tionnellement très discriminants pour compren-dre les évolutions de l’emploi. Les caractéristi-ques de la main-d’œuvre et les performances économiques ont aussi été prises en compte dans certaines études (Fiole, Passeron et Roger, 2000 ; Fiole et Roger, 2003 ; Crépon, Leclair et Roux, 2004). Moins il y a de variables de carac-térisation et de modalités, plus il est facile de trouver des établissements à 39 heures ayant les mêmes caractéristiques que les établissements passés à 35 heures. En contrepartie, il y a un ris-que plus fort de biaiser la comparaison, l’hétéro-généité inobservée devenant plus importante. A contrario, quand les critères de caractérisation sont trop nombreux, trouver des établissements « semblables » devient nettement plus difficile.
 
@@ -468,7 +452,6 @@ Lecture : selon les enquêtes trimestrielles Acemo, la baisse apparente de la du
 
 <!-- p. 15 -->
 <!-- entete-page: Encadré 5 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 39 -->
 
 ##### DEUX TYPES DE MODÈLES POUR LES ÉVALUATIONS EX POST
 
@@ -503,7 +486,6 @@ Les états associés à la mise en place ou l’absence de mise en place d’une
 \1.  Pour une présentation détaillée des problèmes de biais de sélectivité lors de l’évaluation des programmes de politiques de l’emploi, se reporter aux travaux de Heckman, Lalonde et Smith (1999) et ceux de Brodaty, Crépon et Fougère (2002).
 
 <!-- p. 16 -->
-<!-- pied-page: 40 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 ces seuils minimaux : notamment, fin 2001, le taux de croissance de l’emploi sur trois ans des entreprises « Aubry 1 » est de l’ordre de 15 %. Mais une partie de ces emplois auraient de toute façon été créés. Pour tenter de mesurer un effet « net », c’est-à-dire corrigé des emplois qu’elles auraient créés en l’absence de RTT, on les com-pare aux entreprises restées à « 39 heures » à structure de taille et secteur d’activité identiques. Le surplus net d’emploi estimé à la fin 2001 par rapport à l’échantillon témoin est alors d’un peu plus de 7 % sur trois ans. Mais la comparaison de l’emploi dans la période qui précède la mise en œuvre du dispositif « Aubry 1 » montre un dynamisme déjà plus fort dans ces entreprises,
 
@@ -530,7 +512,6 @@ L’estimateur est asymptotiquement normal et a pour variance asymptotique la va
 Bien qu’elles ne nécessitent pas d’expliciter des fonctions de production ou de résolution de programme particu-liers, ces méthodes et leur utilisation pour l’évaluation des effets de la RTT sur l’emploi reposent implicitement sur un certain nombre d’hypothèses interprétables du point de vue de l’entreprise : notamment que la RTT ne se fasse pas au détriment du chiffre d’affaires et que la variation des coûts des entreprises soit nulle.
 
 <!-- p. 17 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 41 -->
 
 Ces comparaisons statistiques pour tenir compte du biais de sélection ont le mérite de la simplicité mais nécessitent des hypothèses fortes : les effets du secteur, de la taille ou de la dynamique anté-
 
@@ -589,7 +570,6 @@ rieure sur l’évolution qui aurait été observée sans réduction du temps de
 Lecture : par rapport à fin 1996, l’emploi des établissements passés à 35 heures dans le cadre du dispositif « Aubry 1 » a augmenté de 18 % fin 2001. Dans le même temps, les effectifs des établissements restés à 39 heures, à structure de taille et de secteur d’activité identiques, ont progressé de 6 %. Source : Dares – enquêtes trimestrielles Acemo rapprochées aux fichiers des conventions « Robien » et « Aubry 1 » et à celui des demandes d’allégements « Aubry 2 ».
 
 <!-- p. 18 -->
-<!-- pied-page: 42 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 Les analyses utilisant des outils économétriques pour tenir compte d’un nombre élevé de carac-téristiques comparables des entreprises ont tou-tefois confirmé ces résultats jusqu’à présent.
 
@@ -614,7 +594,6 @@ Crépon, Leclair et Roux (2004), avec d’autres données, obtiennent des résul
 Ces résultats ne portent pas sur les plus petites entreprises en raison de l’absence de données sta-tistiques suffisantes. En effet, les travaux exis-tants ne portent pas, pour l’instant, au-delà de 2001 et les petites entreprises étaient encore peu nombreuses à être passées aux 35 heures à cette date, la nouvelle durée légale ne s’appliquant pour elles qu’à partir du 1er janvier 2002.
 
 <!-- p. 19 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 43 -->
 
 ### La nécessité de disposer d’un échantillon témoin d’entreprises restées à 39 heures
 
@@ -633,7 +612,7 @@ Sur le premier point, les travaux ex ante condui-sent plutôt à valider l’hyp
 ##### Tableau 1 Taux de création d’emploi selon les dispositifs
 
 <!-- tableau id=p019-t616 pages=19 -->
-En %
+- **Titre** : En %
 
 |  | Dispositif incitatif « Robien » | Dispositif incitatif « Aubry 1 » | Entreprises non aidées passées avant 2000 | Entreprises non aidées passées en 2000 | Entreprises non aidées passées en 2001 |
 | --- | --- | --- | --- | --- | --- |
@@ -642,12 +621,11 @@ En %
 | Effet net enquête Passages (4) | // | 6,6 | 3,7 | // | // |
 | Effet net analyse statistique (5) | 6,0 | 6,0 | 3,0 | // |  |
 | Effet net analyse économétrique (6) | 6,6 | 9,9 | 3,8 | 4,9 |  |
+
+- **Source** : (1) Dares – fichiers des conventions. (2) Dares-DGEFP. (3) Dares – fichier des demandes d’allégements « Aubry 2 » (1er février 2002). (4) Bunel (2003). (5) Analyse après contrôle statistique des caractéristiques observables : Passeron (2002), Jugnot (2002). (6) Analyse après contrôle économétrique des caractéristiques observables : Fiole Roger (2002) pour les dispositifs « Robien » puis Crépon et al. (2004).
 <!-- /tableau -->
 
-Sources : (1)  Dares – fichiers des conventions. (2)  Dares-DGEFP. (3)  Dares – fichier des demandes d’allégements « Aubry 2 » (1er février 2002). (4)  Bunel (2003). (5)  Analyse après contrôle statistique des caractéristiques observables : Passeron (2002), Jugnot (2002). (6)  Analyse après contrôle économétrique des caractéristiques observables : Fiole Roger (2002) pour les dispositifs « Robien » puis Crépon et al. (2004).
-
 <!-- p. 20 -->
-<!-- pied-page: 44 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 Sur le second point, en revanche, les modalités de la réduction du temps de travail peuvent avoir affecté les entreprises restées à 39 heures par deux canaux. D’une part, le Smic horaire a progressé plus vite car la baisse de la durée moyenne du travail avec maintien de la rémuné-ration mensuelle généralement accordée lors des RTT a augmenté mécaniquement le salaire horaire. D’autre part, le coût des heures tra-vaillées entre la 36e et la 39e heure a pu se ren-chérir de la majoration pour heures supplémen-taires. On peut cependant estimer que, sur la période d’observation, l’ampleur de ces deux effets est limitée (cf. encadré 6).
 
@@ -675,7 +653,6 @@ Sous l’hypothèse de neutralité de la production, les gains de productivité 
 
 <!-- p. 21 -->
 <!-- entete-page: Encadré 6 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 45 -->
 
 ##### LES ENTREPRISES « TÉMOINS » RESTÉES À 39 HEURES
 
@@ -726,7 +703,6 @@ Smic légal hors RTT Coup de pouce Effet RTT
 Lecture : il s’agit de l’augmentation du Smic au 1er janvier de chaque année. Source : Dares.
 
 <!-- p. 22 -->
-<!-- pied-page: 46 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 dispositifs incitatifs « Aubry 1 » et « Robien », la baisse d’un peu plus de 10 % de la durée effective du travail s’est accompagnée de créa-tions nettes d’emplois de l’ordre de 6 à 7 %. Les gains de productivité horaire induits seraient donc d’environ 4 à 5 %, à ce stade un peu supérieurs aux hypothèses retenues par les travaux d’évaluation ex ante (de l’ordre du tiers de la RTT, soit 3,4 %). Avec une baisse effec-tive de la durée de l’ordre de 7 % et des effets nets sur l’emploi de l’ordre de 2 à 3 %, les gains de productivité horaire dans les entreprises recevant les seuls allégements « Aubry 2 » semblent comparables en niveau (4 à 5 %), donc plus importants si l’on compare à la moin-dre baisse effective de la durée.
 
@@ -757,12 +733,11 @@ Régime des heures supplémentaires en 2000 et 2001
 | --- | --- | --- |
 | Taux de majoration entre la 36e et la 39e heure | 10 % | 25 % |
 | › Surcoût pour rester à 39 heures quand la majoration est payée | < 1 % | 2 % |
+
+- **Lecture** : en 2001, le contingent annuel de 130 heures était applicable aux établissements de 20 salariés ou plus, le calcul se faisant à partir de la 37e heure de travail hebdomadaire. Les semaines avec jours fériés ou de congés étant exclues du calcul relatif au contingent, environ 110 heures de ce contingent devaient être mobilisées pour rester à 39 heures. Lorsqu’un accord l’explicitait, le taux de majoration des heures supplémentaires étant de 25 % (sinon un repos compensateur était accordé par défaut), rester à 39 heures engendrait alors un surcoût de 2 % environ. Champ : établissements de 20 salariés ou plus. Source : Dares.
 <!-- /tableau -->
 
-Lecture : en 2001, le contingent annuel de 130 heures était applicable aux établissements de 20 salariés ou plus, le calcul se faisant à partir de la 37e heure de travail hebdomadaire. Les semaines avec jours fériés ou de congés étant exclues du calcul relatif au contingent, environ 110 heures de ce contingent devaient être mobilisées pour rester à 39 heures. Lorsqu’un accord l’explicitait, le taux de majoration des heures supplémentaires étant de 25 % (sinon un repos compensateur était accordé par défaut), rester à 39 heures engendrait alors un surcoût de 2 % environ. Champ : établissements de 20 salariés ou plus. Source : Dares.
-
 <!-- p. 23 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 47 -->
 
 35 heures à ceux dans les entreprises restées à 39 heures à structure de taille et de secteur d’activité comparables montre l’existence d’un différentiel de l’ordre d’un point sur deux ans pour les établissements « Robien » et de 0,7 point pour le dispositif incitatif « Aubry 1 ». Les premières analyses sur les « Aubry 2 » pas-sés à 35 heures avant le 1er janvier 2000 (y com-pris les « Aubry 2 précurseurs ») montrent une modération moyenne légèrement inférieure sur un an et demi (cf. graphique III).
 
@@ -789,7 +764,6 @@ Globalement, les évolutions salariales de l’ensemble des entreprises sont don
 \5.  Ce chiffre moyen se déduit d’un salaire annuel moyen de l’ordre de 22 000 euros et d’un taux de cotisations sociales employeurs de 42 % (1 300/(22 000*142 %).
 
 <!-- p. 24 -->
-<!-- pied-page: 48 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 estimés pour chaque dispositif en tenant compte d’un délai de mise en œuvre de la réduction du temps de travail et d’un délai d’embauche. En retenant un taux de création nette d’emploi de l’ordre de 6 % pour les entre-prises bénéficiaires de dispositifs incitatifs, et
 
@@ -856,7 +830,6 @@ Ensemble des entreprises                   "Aubry 2" avant 2000               Au
 Lecture : par rapport au début de l’année 1998, les salaires de base (hors primes et hors rémunération des heures supplémentaires) des établissements passés à 35 heures dans le cadre du dispositif « Aubry 1 » ont augmenté de 5 % fin 2001. Dans le même temps, les salai-res des établissements restés à 39 heures, à taille et secteur d’activité identiques, ont progressé de 6 %. Source : Dares – enquêtes Acemo rapprochées aux fichiers des conventions « Robien » et « Aubry 1 » et à celui des demandes d’allége-ments « Aubry 2 ».
 
 <!-- p. 25 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 49 -->
 
 ### Sans prise en compte d’effets sur l’emploi de la RTT, les équations macroéconomiques sous-estiment l’évolution de l’emploi
 
@@ -917,7 +890,7 @@ Par ailleurs, la France connaît depuis le début des années 1990 un nouveau ra
 ##### Tableau 2 Chronologie des estimations des effets emplois nets directs globaux de 1999 à 2002
 
 <!-- tableau id=p025-t654 pages=25 -->
-Effectifs en milliers au 31 décembre
+- **Titre** : Effectifs en milliers au 31 décembre
 
 |  | Taux de passage « aux 35 heures » (% du champ) | Dispositifs incitatifs › Effectifs concernés (1) | Dispositifs incitatifs › Effet « emploi cumulé » | Dispositifs non incitatifs › Effectifs concernés (1) | Dispositifs non incitatifs › Effet « emploi cumulé » | Total › Effectifs concernés (1) | Total › Effet « emploi cumulé » |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,13 +899,11 @@ Effectifs en milliers au 31 décembre
 | 2001 | 58 | 2 309 | 150 | 4 285 | 150 | 6 594 | 300 |
 | 2002 | 68 | 2 325 | 154 | 5 707 | 202 | 8 032 | 356 |
 
-(1) Avant effet emploi et croissance.
+- **Note** : (1) Avant effet emploi et croissance.
+- **Champ** : secteur concurrenciel non agricole. Source : Dares.
 <!-- /tableau -->
 
-Champ : secteur concurrenciel non agricole. Source : Dares.
-
 <!-- p. 26 -->
-<!-- pied-page: 50 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 travail. Passeron et Perez-Duarte (2003) mon-trent que la prise en compte d’effets sur l’emploi liés aux 35 heures comparables à ceux évoqués permet de rendre compte des évolutions macro-économiques de l’emploi. Ils utilisent ainsi une équation de volume horaire de travail avec des déterminants usuels (activité, coût du travail) et l’introduction d’effets estimés par ailleurs des différentes politiques de l’emploi : dispositifs spécifiques, allégements généraux de cotisa-tions sociales et effets estimés de la RTT sur la productivité horaire du travail. Les simulations de ces équations avec ces déterminants usuels et les déterminants de politiques de l’emploi sont conformes aux évolutions de l’emploi obser-vées sur la période 1998-2002.
 
@@ -977,7 +948,6 @@ En %
 Lecture : le rythme annuel de croissance de la productivité apparente du travail, c’est-à-dire du ratio entre valeur ajoutée et emploi (en personnes physiques) dans le champ concurrentiel non agricole était d’un peu plus de 2 % au cours des années 1980. De 1990 à 2003, la productivité a ralenti, la croissance passant en moyenne à 1 %. Champ : secteur concurrentiel non agricole. Source : comptabilité nationale.
 
 <!-- p. 27 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 51 -->
 
 les gains de productivité apparente du travail ont été de l’ordre de 40 à 50 % de la baisse de la durée du travail, au lieu d’un tiers dans les tra-vaux ex ante. Les gains de productivité horaires ont même vraisemblablement été un peu plus forts ex post si l’on considère que la baisse de la durée du travail mesurée par les comptes natio-naux n’est pas entièrement imputable à la réduc-tion du temps de travail (hausse du nombre de jours de congés maladie, progression tendan-cielle du travail à temps partiel ; cf. infra).
 
@@ -1006,7 +976,6 @@ La loi « Fillon » de janvier 2003 a organisé la conver-gence du système de g
 Enfin, le projet de loi de finances initiale pour 2005 a, par ailleurs, inscrit une nouvelle réduction du seuil maximal de salarié bénéficiant d’exonérations, le por-tant de 1,7 à 1,6 Smic au 1er janvier 2005.
 
 <!-- p. 28 -->
-<!-- pied-page: 52 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 retours financiers pour l’État (sociaux et fis-caux) dépendent étroitement de la structure des emplois créés. D’autre part, le système des pré-lèvements fiscaux et sociaux a fortement évolué sur la période 1998-2002 (baisse des taux d’imposition ou de taux de cotisations chô-mage) et il est très difficile de distinguer ce qui se serait passé sans les gains attribuables aux créations d’emplois liées aux 35 heures.
 
@@ -1033,7 +1002,6 @@ Ce résultat appelle deux remarques finales : quelle sera la pérennité des emp
 Aucouturier A.-L. et Coutrot T. (2000), « Prophètes en leurs pays. Les pionniers des 35 heures et les autres », Travail et Emploi, n˚ 82, Dares.
 
 <!-- p. 29 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 53 -->
 
 Bunel M. (2002a), « Les déterminants des embauches des établissements à 35 heures : aides incitatives, effet de sélection et modalité de mise en œuvre », Working Paper, 02-10, juin, Gate.
 
@@ -1084,7 +1052,6 @@ Fiole M., Passeron V. et Roger M. (2000), « Premières évaluations quantitativ
 #### Fiole M. et Roger M. (2002), « Les effets sur l’emploi de la loi du 11 juin 1996 sur la réduc- tion du temps de travail », Économie et Statistique, n˚ 357-358, pp. 3-22.
 
 <!-- p. 30 -->
-<!-- pied-page: 54 ÉCONOMIE ET STATISTIQUE N° 376-377, 2004 -->
 
 OFCE (2003), « L’évaluation des politiques économiques en débat : débat sur les allégements de cotisations sociales sur les bas salaires », Revue de l’OFCE, n˚ 85, pp. 210-234.
 

@@ -152,10 +152,8 @@ Les crédits exécutés de la mission se montent à 1,32 Md€ en AE (soit une m
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
-###### Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p011-t233 pages=11 -->
-Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 | en M€ | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -171,9 +169,9 @@ Synthèse des crédits initiaux, des mouvements de crédits et des crédits cons
 | Fonds de concours et attributions de produits | 16,75 | 16,75 | 0 | 0 | 3,8 | 3,8 | 20,54 | 20,54 |
 | Total des crédits disponibles | 639,36 | 627,43 | 94,95 | 100,17 | 656,37 | 587,11 | 1 390,67 | 1 314,71 |
 | Crédits consommés | 590,23 | 578,73 | 90,45 | 96,35 | 640,6 | 580,26 | 1 321,27 | 1 255,33 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -392,10 +390,8 @@ Pour le programme 333, les dépenses de nature incompressible à court terme, qu
 
 ##### 2.1.1 Le plafond d’emploi et le schéma d’emploi
 
-###### Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
-
 <!-- tableau id=p026-t326 pages=26 -->
-Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
+- **Titre** : Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
 
 | en ETPT | + | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -408,9 +404,9 @@ Tableau n° 2 : Evolution du plafond d’emploi et de son exécution
 |  | Schéma d'emploi | -3 | -3 | -8 |
 | › Programme 333 | Plafond d'emploi (ETPT) | 840 | 837 | 1976 |
 |  | Exécution du plafond d'emploi (ETPT) | 807 | 807 | 1910 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 * Plafond initial de 2 504 ETPT au PLF 2015 minoré de 4 ETPT dans le cadre du rattachement de la Délégation interministérielle à la Méditerranée au ministère des affaires étrangères.
 
@@ -481,10 +477,8 @@ Le schéma d’emplois (hors transferts) est de - 16,8 ETP. Le schéma d’emplo
 
 ##### 2.1.2 La gestion des crédits de titre 2
 
-###### Tableau n ° 3 : Décomposition de l’évolution de la masse salariale
-
 <!-- tableau id=p031-t527 pages=31 -->
-Tableau n ° 3 : Décomposition de l’évolution de la masse salariale
+- **Titre** : Tableau n ° 3 : Décomposition de l’évolution de la masse salariale
 
 | en M€ | P. 129 | P. 308 | P. 333 |
 | --- | --- | --- | --- |
@@ -495,9 +489,9 @@ Tableau n ° 3 : Décomposition de l’évolution de la masse salariale
 | Mesures catégorielles | 0,4 | 0,13 | 0,2 |
 | Mesures diverses | 0,9 | 0,03 | 0,87 |
 | Exécution 2016 | 204,66 | 39,49 | 174,93 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les dépenses de personnel sont apparues soutenables et maîtrisées sur les trois programmes de la mission. La consommation des crédits de titre 2 est, ainsi, restée en dessous, mais très proche, de la prévision en LFI (96,4 %) soit 419,08 M€ consommés en CP. En outre, sur l’ensemble de la mission, aucun mouvement entre crédits du compte d’affectation spéciale (CAS) Pension et crédits hors CAS Pension n’a eu lieu. Un mouvement de fongibilité asymétrique a eu lieu sur le programme 129 au titre du GIC pour un montant de 1,54 M€ afin de permettre le remboursement au ministère de la Défense des dépenses de rémunération des contractuels du GIC supportées par l’un de ces services jusqu’au 30 avril. En effet, ce remboursement a été réalisé sur les crédits de fonctionnement alors que les crédits correspondants avaient été ouverts en LFI pour 2016 sur les crédits de personnels du programme 129.
 
@@ -517,10 +511,8 @@ Pour le programme 333, les dépenses de personnel se sont élevées à 174,93 M�
 
 Les dépenses globales de la mission ont diminué entre 2015 et 2016. Ces dernières sont, ainsi, passées, à périmètre constant, de 742,6 M€ en 2015 à 703,2 M€, soit une diminution de 5,3 %. Tous les programmes de la mission se sont inscrits dans une logique de maîtrise de leurs dépenses de fonctionnement courantes.
 
-###### Tableau n° 1 : Dépenses de fonctionnement de l’Etat (périmètre constant)
-
 <!-- tableau id=p033-t306 pages=33 -->
-Tableau n° 1 :  Dépenses de fonctionnement de l’Etat (périmètre constant)
+- **Titre** : Tableau n° 1 :  Dépenses de fonctionnement de l’Etat (périmètre constant)
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2015 format 2016 | Exéc. 2015 format 2016 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -528,9 +520,9 @@ Tableau n° 1 :  Dépenses de fonctionnement de l’Etat (périmètre constant)
 | Programme 308 | 22,5 | 18,5 | 22,5 | 18,5 | 23,1 | 19,3 |
 | Programme 333 | 420,2 | 412,5 | 420,2 | 412,5 | 399,5 | 388,5 |
 | Total mission | 701,8 | 741,3 | 703,1 | 742,6 | 714,3 | 703,2 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 L’exécution 2016 des crédits de fonctionnement du programme 129 présente une baisse de 5% (16,3 M€ à périmètre constant 2016) qui s’explique notamment par une contribution de l’ensemble des services à la maîtrise des dépenses publiques, liée à la mise en œuvre de mesures de régulation budgétaire plus importantes en 2016 qu’en 2015 (- 29,8 M€ de décrets d’ouverture et d’annulation à titre d’avance au lieu de -14,5 M€ d’annulations en 2015 soit 15,3 M€ supplémentaires), une moindre consommation sur les fonds spéciaux (-24,2 M€), une consommation renforcée du Groupement interministériel de contrôle (+ 4,5 M€), la couverture des restes à payer de la fin de gestion 2015 du SIG à hauteur de 4,5 M€ et de nouvelles dépenses au titre de l’opération « Ségur Fontenoy » (+ 15,8 M€).
 
@@ -552,19 +544,17 @@ Concernant le programme 129, la quasi intégralité des dépenses d’interventi
 <!-- p. 35 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 35 -->
 
-###### Tableau n° 2 : Dépenses d’intervention du programme 129
-
 <!-- tableau id=p035-t194 pages=35 -->
-Tableau n° 2 :  Dépenses d’intervention du programme 129
+- **Titre** : Tableau n° 2 :  Dépenses d’intervention du programme 129
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2015 format 2016 | Exéc. 2015 format 2016 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 9,1 | 0,2 | 9,1 | 0,2 | 4,9 | 1,5 |
 | Dépenses discrétionnaires | 30,9 | 30,4 | 30,9 | 30,4 | 33,7 | 60,8 |
 | Total des dépenses d'intervention | 40,0 | 30,5 | 40,0 | 30,5 | 38,6 | 62,3 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Sur le programme 129, les dépenses de titre 6 s’élèvent à 62,4 M€ en 2016. La programmation et le montant des dépenses d’intervention respectent les conditions fixées par la lettre de cadrage du Premier ministre et, s’agissant des subventions versées au titre de la réserve parlementaire, sont conformes aux amendements. Il est noté plusieurs différences entre la LFI et la consommation exécutée en 2016. Ces différences proviennent d’une ouverture en LFR de fin de gestion de 24,6 M€ au titre d’une réallocation du PIA. Cette ouverture a permis d’effectuer un versement à la Caisse des dépôts du même montant en T6 depuis le BOP SGMAP. La commission des finances de l’Assemblée nationale a ouvert, par un amendement du 10 décembre 2016, 4,24 M€ de crédits issus de la réserve parlementaire au profit du programme 129. Enfin, la MILDECA a consommé 0,5 M€ de plus que prévu en LFI ainsi que le SGMAP qui a dépassé de 0,02 M€ son enveloppe.
 
@@ -575,10 +565,8 @@ L’exécution a été conforme à la programmation, la différence résultant n
 
 Par catégorie de dépenses, la répartition est la suivante :
 
-###### Tableau n° 3 : Répartition par catégorie de dépenses
-
 <!-- tableau id=p036-t221 pages=36 -->
-Tableau n° 3 :  Répartition par catégorie de dépenses
+- **Titre** : Tableau n° 3 :  Répartition par catégorie de dépenses
 
 | catégorie de dépenses | Consommation en CP (M€) |
 | --- | --- |
@@ -587,9 +575,9 @@ Tableau n° 3 :  Répartition par catégorie de dépenses
 | Transfert aux collectivités territoriales | 1,22 |
 | Transfert aux autres collectivités | 59,22 |
 | Total | 62,34 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les subventions relevant du Premier ministre sont décidées par un comité d’engagement présidé par le chef de cabinet du Premier ministre. Pour les subventions relevant de la MILDECA, une programmation par département est faite sur la base des projets déposés localement et de la ressource globale disponible. La programmation s’inscrit dans le cadre du plan gouvernemental de lutte contre les drogues et les conduites addictives. Le CGSP ne siège pas au conseil d’administration de l’IFRI et de l’IRIS et n’est donc pas partie prenante dans le choix des actions financées.
 
@@ -601,7 +589,7 @@ L’attribution de ces subventions est encadrée par une convention annuelle d�
 ### 2.4 Les dépenses d’investissement et d’opération financières
 
 <!-- tableau id=p037-t259 pages=37 -->
-Les dépenses d’investissement ont été peu importantes sur l’ensemble de la mission. Elles n’ont représenté que 24,5 M€ en AE et 24,4 M€ en CP.
+- **Titre** : Les dépenses d’investissement ont été peu importantes sur l’ensemble de la mission. Elles n’ont représenté que 24,5 M€ en AE et 24,4 M€ en CP.
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2015 format 2016 | Exéc. 2015 format 2016 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -613,9 +601,9 @@ Les dépenses d’investissement ont été peu importantes sur l’ensemble de l
 | Programme 333 (CP) | 12 | 10,7 | 12 | 10,7 | 9,5 | 10,9 |
 | Total (CP) | 91,8 | 23,5 | 91,8 | 23,5 | 125,7 | 24,5 |
 | Total 333 (CP) | 118,1 | 27,9 | 118,1 | 27,9 | 112,6 | 24,4 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 ##### 2.4.1 Les dépenses de l’exercice
 
@@ -659,9 +647,9 @@ Tableau n° 4 : Restes à payer au 31 décembre 2016
 | CIVEN | 541 | 0 |
 | CSIE | 5 567 477 | 0 |
 | Total | 464 187 481 | 3 899 802 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Il y a eu 1,9 M€ d’AEANE comptabilisées en 2016. Elles sont intégralement reportables car elles ne correspondent pas à des tranches fonctionnelles ne présentant pas de consommation depuis plus de deux ans.
 
@@ -678,10 +666,8 @@ Seul le programme 129 finance des opérateurs. Aucun opérateur n’est rattach�
 
 ##### 2.5.1 Les subventions versées
 
-###### Tableau n° 7 : Montant des subventions versées aux opérateurs
-
 <!-- tableau id=p040-t272 pages=40 -->
-Tableau n° 7 : Montant des subventions versées aux opérateurs
+- **Titre** : Tableau n° 7 : Montant des subventions versées aux opérateurs
 
 | Programme 129 | En Me | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -690,9 +676,9 @@ Tableau n° 7 : Montant des subventions versées aux opérateurs
 | Réserve constituée sur les SCSP | 2,9 | 6% |
 | Crédits versés aux opérateurs | 41,5 | 90% |
 | Crédits annulés | 1,8 | 4% |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les subventions notifiées aux opérateurs sont nettes de la mise en réserve. Celle-ci fait l’objet d’un calcul de réduction pour chaque opérateur, conformément aux modalités décrites dans la circulaire annuelle de la direction du budget relative au cadre budgétaire et comptable des opérateurs de l’État et des établissements publics nationaux et selon la maquette du document de répartition initiale des crédits et des emplois. Les subventions pour charges de service public, versées aux opérateurs sur le titre 3, catégorie de dépense 32, se voient ainsi appliquer un taux de mise en réserve réduit par rapport au taux de mise en réserve applicable aux crédits hors titre 2 prévu dans l’exposé des motifs du projet de loi de finances. Le montant total versé, en 2016, a été de 41,5 M€.
 
@@ -707,10 +693,8 @@ Aucune évolution du périmètre n’est intervenue sur la période 2014-2016. N
 
 Sur le programme 129, les dépenses de fonctionnement évoluent comme suit de 2014 à 2016 :
 
-###### Tableau n° 8 : Evolution des dépenses de fonctionnement des opérateurs
-
 <!-- tableau id=p041-t390 pages=41 -->
-Tableau n° 8 : Evolution des dépenses de fonctionnement des opérateurs
+- **Titre** : Tableau n° 8 : Evolution des dépenses de fonctionnement des opérateurs
 
 | Opérateur | 2014 - exécution | 2015 - exécution | 2016 - budget prévisionnel | Évolution 2014-2016 |
 | --- | --- | --- | --- | --- |
@@ -721,9 +705,9 @@ Tableau n° 8 : Evolution des dépenses de fonctionnement des opérateurs
 | OFDT | 1,3 | 1,4 | 1,0 | -20% |
 | CIFAD | 0,4 | 0,4 | 0,4 | -12% |
 | Total | 15,2 | 16,3 | 13,6 | -11% |
-<!-- /tableau -->
 
-Source : DSAF (consommation réalisée en 2014 et 2015, budget prévisionnel en 2016)
+- **Source** : DSAF (consommation réalisée en 2014 et 2015, budget prévisionnel en 2016)
+<!-- /tableau -->
 
 Les dépenses de fonctionnement diminuent de 11 % sur la période 2014 à 2016 (consommation réalisée en 2014 et 2015, budget prévisionnel en 2016). L’augmentation constatée dans le budget prévisionnel 2016 pour le CNCCL s’explique par les amortissements comptabilisés dans le cadre des travaux de rénovation du Musée de l’Ordre de la Libération (travaux à présent achevés). L’augmentation constatée pour l’IHEDN s’explique par le volume d’activité en hausse de l’opérateur (formations, etc.) et est en partie compensée par une majoration des ressources propres (droits d’inscription, etc.). S’agissant de l’INHESJ, l’année 2016 a été marquée par la fin du bail de l’immeuble occupé par l’opérateur à la Plaine-Saint-Denis. La fin du bail se traduit par une nette diminution des dépenses de fonctionnement de l’opérateur mais aussi par la fin du produit de sous-location de l’immeuble. Les dépenses de fonctionnement des opérateurs de la MILDECA diminuent sur le triennal 2015-2017, compte tenu de la baisse des subventions pour charge de service public et ce, malgré l’augmentation structurelle des dépenses de masse salariale. La stabilisation des crédits de fonctionnement et l’objectif de diminution intégré aux budgets initiaux 2016 et 2017 (respectivement 4,9 et 4,8 M€) s’expliquent par la refonte de la politique d’achats de la Grande chancellerie mise en œuvre depuis 2015.
 
@@ -734,18 +718,16 @@ La Grande chancellerie de la Légion d’honneur et le Conseil national des comm
 
 ##### 2.5.2 La gestion des emplois
 
-###### Tableau n ° 9 : Evolution du plafond d’emploi et de son exécution (en ETPT)
-
 <!-- tableau id=p042-t542 pages=42 -->
-Tableau n ° 9 : Evolution du plafond d’emploi et de son exécution (en ETPT)
+- **Titre** : Tableau n ° 9 : Evolution du plafond d’emploi et de son exécution (en ETPT)
 
 | Opérateurs de la mission | Exéc. 2015 | LFI 2016 | Exéc. 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- |
 | Emplois sous plafond à périmètre courant | 552 | 616 | 543 | 611 |
 | Emplois sous plafond à périmètre constant | 552 | 616 | 543 | 611 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 43 -->

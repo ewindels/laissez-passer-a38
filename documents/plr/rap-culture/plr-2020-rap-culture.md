@@ -236,7 +236,7 @@ En 2020, un plan de relance pour la culture, doté de 2 milliards d’euros a é
 ### Indicateur 1.1 : Fréquentation des institutions patrimoniales et architecturales (P175)
 
 <!-- tableau id=p010-t454 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -250,7 +250,7 @@ En 2020, un plan de relance pour la culture, doté de 2 milliards d’euros a é
 ### Indicateur 2.1 : Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture (P224)
 
 <!-- tableau id=p010-t680 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@ En 2020, un plan de relance pour la culture, doté de 2 milliards d’euros a é
 ### Indicateur 3.1 : Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle (P224)
 
 <!-- tableau id=p011-t234 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -314,7 +314,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 3 312 922 201 | 3 231 794 781 | 9 585 |
 | Total Exécution | 3 160 914 160 | 3 163 089 584 | 9 388 |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -364,10 +364,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- p. 14 -->
 <!-- entete-page: 14 Culture Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2020 -->
 
-### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
-
 <!-- tableau id=p014-t217 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 | Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -567,7 +565,7 @@ Dans ce cadre, la restitution au Bénin de 26 œuvres du trésor royal d’Abome
 ### INDICATEUR 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p022-t290 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -591,7 +589,7 @@ Pour l’année 2020, les données ont été retraitées pour neutraliser les d�
 ### INDICATEUR 1.2 – Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p022-t600 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -623,7 +621,7 @@ N2 = nombre de dossiers d’aménagement reçus dans les DRAC pour instruction a
 ### INDICATEUR 1.3 – Qualité de la maîtrise d'ouvrage État
 
 <!-- tableau id=p023-t238 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,7 +662,7 @@ Concernant la qualité de la maîtrise d’ouvrage État (indicateur 1.3), l’i
 ### INDICATEUR mission 2.1 – Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p024-t225 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,7 +701,7 @@ I2 = somme des visites (payantes et gratuites) dans l’année des collections p
 ### INDICATEUR 2.2 – Accessibilité des collections au public
 
 <!-- tableau id=p025-t163 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -748,7 +746,7 @@ Pour l’année 2020, les taux d'ouverture des salles ont été calculés en neu
 ### INDICATEUR 2.3 – Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p025-t584 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -796,7 +794,7 @@ La part des visiteurs très satisfaits de leur visite atteint 79 % en 2020 dép
 ### INDICATEUR 3.1 – Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p027-t226 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -820,7 +818,7 @@ N2 = montant total des participations financières apportées par le ministère 
 ### INDICATEUR 3.2 – Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p027-t477 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -887,10 +885,8 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p029-t262 pages=29 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -913,10 +909,8 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 | Total des AE consommées |  | 594 683 970 | 88 842 846 | 253 464 677 | 151 537 315 | 1 088 528 807 |  |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t559 pages=29 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -944,10 +938,8 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p030-t262 pages=30 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -967,10 +959,8 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 | Total des AE consommées |  | 468 397 177 | 129 075 812 | 252 688 920 | 212 905 033 |  | 1 063 066 942 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t518 pages=30 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -993,10 +983,8 @@ concernant le taux de ressources propres des institutions patrimoniales (indicat
 <!-- p. 31 -->
 <!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 31 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p031-t226 pages=31 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2019 | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Consommées* en 2020 | Crédits de paiement › Consommés* en 2019 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Consommés* en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1017,13 +1005,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+238 780 510 |  |  | \+183 027 918 |  |
 | Total* | 1 063 066 942 | 1 210 685 847 | 1 088 528 807 | 946 761 166 | 1 154 922 128 | 1 108 552 166 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p031-t596 pages=31 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2019 | Autorisations d'engagement › Prévues en LFI pour 2020 | Autorisations d'engagement › Ouvertes en 2020 | Crédits de paiement › Ouverts en 2019 | Crédits de paiement › Prévus en LFI pour 2020 | Crédits de paiement › Ouverts en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1037,10 +1023,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p032-t263 pages=32 -->
-ARRÊTÉS DE RATTACHEMENT DE ADP
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE ADP
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,10 +1043,8 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 | Total |  | 1 143 023 |  | 1 143 023 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p032-t539 pages=32 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1083,10 +1065,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 <!-- p. 33 -->
 <!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 33 -->
 
-### ARRÊTÉS DE REPORT D'AENE
-
 <!-- tableau id=p033-t136 pages=33 -->
-ARRÊTÉS DE REPORT D'AENE
+- **Titre** : ARRÊTÉS DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,10 +1074,8 @@ ARRÊTÉS DE REPORT D'AENE
 | Total |  | 49 024 529 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p033-t264 pages=33 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1105,10 +1083,8 @@ ARRÊTÉS DE REPORT DE FDC
 | Total |  | 70 808 926 |  | 61 465 907 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION DE FDC OU DE ADP
-
 <!-- tableau id=p033-t392 pages=33 -->
-DÉCRETS D'ANNULATION DE FDC OU DE ADP
+- **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,10 +1092,8 @@ DÉCRETS D'ANNULATION DE FDC OU DE ADP
 | Total |  |  |  |  |  | 68 750 |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p033-t520 pages=33 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,10 +1102,8 @@ DÉCRETS DE TRANSFERT
 | Total |  | 30 189 959 |  | 30 189 959 |  | 75 000 |  | 75 000 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p033-t661 pages=33 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1143,10 +1115,8 @@ DÉCRETS DE VIREMENT
 <!-- p. 34 -->
 <!-- entete-page: 34 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p034-t136 pages=34 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,10 +1124,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 27 400 000 |  | 27 400 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p034-t264 pages=34 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1181,10 +1149,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
-
-<!-- tableau id=p035-t407 pages=35-37 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
+<!-- tableau id=p035-t407 pages=35-37 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2019 | Chiffrage initial 2020 | Chiffrage actualisé 2020 |
 | --- | --- | --- | --- |
@@ -1216,10 +1183,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p038-t272 pages=38 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,13 +1206,11 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
 | Total des crédits consommés |  | 0 | 1 088 528 807 | 1 088 528 807 | 0 | 1 108 552 166 | 1 108 552 166 |
 | Crédits ouverts - crédits consommés |  |  | \+122 157 040 | \+122 157 040 |  | \+46 369 961 | \+46 369 961 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p038-t611 pages=38 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1306,10 +1269,8 @@ Les crédits du programme ont également fait l’objet d’une ouverture en LFR
 <!-- p. 40 -->
 <!-- entete-page: 40 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p040-t136 pages=40 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1335,7 +1296,7 @@ L’intégralité de la réserve a été levée en cours de gestion au titre des
 ### CONTRATS DE PLAN ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p041-t249 pages=41 -->
-Génération 2015 - 2020
+- **Titre** : Génération 2015 - 2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2020 › Autorisations d'engagement | Prévision 2020 › Crédits de paiement | Consommation 2020 › Autorisations d'engagement | Consommation 2020 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1348,7 +1309,7 @@ Génération 2015 - 2020
 <!-- /tableau -->
 
 <!-- tableau id=p041-t450 pages=41 -->
-Génération 2007 - 2014
+- **Titre** : Génération 2007 - 2014
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2020 › Autorisations d'engagement | Prévision 2020 › Crédits de paiement | Consommation 2020 › Autorisations d'engagement | Consommation 2020 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1415,10 +1376,8 @@ Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet
 <!-- p. 44 -->
 <!-- entete-page: 44 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p044-t157 pages=44 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -1428,10 +1387,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 65 518 006 | dont CP consommés en 2020 sur engagements 2020 (P4) | 811 012 315 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p044-t372 pages=44 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1493,10 +1450,8 @@ Les restes à payer sur les crédits gérés par les DRAC concernent essentielle
 
 ### ACTION
 
-### 01 – Monuments Historiques et patrimoine monumental
-
 <!-- tableau id=p046-t230 pages=46 -->
-01 – Monuments Historiques et patrimoine monumental
+- **Titre** : 01 – Monuments Historiques et patrimoine monumental
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,10 +1654,8 @@ Ce poste de dépense intègre par ailleurs la subvention de fonctionnement vers�
 
 Ces subventions, versées aux associations sur l’ensemble du territoire, visent à soutenir et à promouvoir le patrimoine monumental.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p053-t432 pages=53 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1727,10 +1680,8 @@ Ces subventions, versées aux associations sur l’ensemble du territoire, visen
 
 ### ACTION
 
-### 02 – Architecture et espaces protégés
-
 <!-- tableau id=p054-t164 pages=54 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-02 – Architecture et espaces protégés
+- **Titre** : 02 – Architecture et espaces protégés
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,10 +1689,8 @@ Ces subventions, versées aux associations sur l’ensemble du territoire, visen
 | + | Réalisation |  | 31 130 038 | 31 130 038 |  | 31 030 957 | 31 030 957 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t308 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1838,10 +1787,8 @@ L’écart à la LFI, d’un montant de 0,57 M€ en AE=CP, s’explique par un
 
 ### ACTION
 
-### 03 – Patrimoine des musées de France
-
 <!-- tableau id=p056-t268 pages=56 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-03 – Patrimoine des musées de France
+- **Titre** : 03 – Patrimoine des musées de France
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1849,10 +1796,8 @@ L’écart à la LFI, d’un montant de 0,57 M€ en AE=CP, s’explique par un
 | + | Réalisation |  | 397 661 605 | 397 661 605 |  | 387 216 380 | 387 216 380 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p056-t399 pages=56 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2072,10 +2017,8 @@ L’écart entre la LFI et l’exécution constatée s’élève à 4,10 M€ e
 
 ### ACTION
 
-### 04 – Patrimoine archivistique et célébrations nationales
-
 <!-- tableau id=p062-t164 pages=62 -->
-04 – Patrimoine archivistique et célébrations nationales
+- **Titre** : 04 – Patrimoine archivistique et célébrations nationales
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2083,10 +2026,8 @@ L’écart entre la LFI et l’exécution constatée s’élève à 4,10 M€ e
 | célébrations nationales |  | 23 373 035 | 23 373 035 |  | 24 693 319 | 24 693 319 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p062-t308 pages=62 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2168,10 +2109,8 @@ Ces crédits ont principalement contribué au financement de la construction ou 
 
 ### ACTION
 
-### 08 – Acquisition et enrichissement des collections publiques
-
 <!-- tableau id=p064-t164 pages=64 -->
-08 – Acquisition et enrichissement des collections publiques
+- **Titre** : 08 – Acquisition et enrichissement des collections publiques
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2179,10 +2118,8 @@ Ces crédits ont principalement contribué au financement de la construction ou 
 | collections publiques |  | 8 874 968 | 8 874 968 |  | 8 834 083 | 8 834 083 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p064-t308 pages=64 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2274,10 +2211,8 @@ Au total et toutes natures de dépenses confondues, le Fonds du patrimoine a per
 
 ### ACTION
 
-### 09 – Patrimoine archéologique
-
 <!-- tableau id=p066-t412 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-09 – Patrimoine archéologique
+- **Titre** : 09 – Patrimoine archéologique
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2296,10 +2231,8 @@ Au total, l’exécution de l’action 9 s’élève à 153,78 M€ en AE et 15
 <!-- p. 67 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 67 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t145 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2400,10 +2333,8 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p069-t226 pages=69-71 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2506,10 +2437,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p071-t454 pages=71 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2570,19 +2499,17 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | 494 | 9 880 | 392 | 0 | 120 | 0 |
 | + | 469 | 9 327 | 345 | 38 | 121 | 3 |
 
-* Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
+- **Note** : * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p072-t448 pages=72 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
 | Emplois sous plafond 2020 * | 9 880 | 9 327 |
 
-* Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
+- **Note** : * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
 
 <!-- tableau id=p072-t524 pages=72 -->
@@ -2594,10 +2521,8 @@ SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'
 <!-- p. 73 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
-
 <!-- tableau id=p073-t169 pages=73 -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -2654,10 +2579,9 @@ Le travail sur la modernisation du DSA de l’École de Chaillot a été entrepr
 <!-- p. 75 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 75 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p075-t150 pages=75 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p075-t150 pages=75 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2698,10 +2622,9 @@ Enfin, l’établissement a bénéficié en gestion d’un transfert de 22 k€ 
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p076-t214 pages=76 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p076-t214 pages=76 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2718,13 +2641,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 451 | 366 |
 | Total : équilibre du CR | 23 195 | 20 842 | Total : équilibre du CR | 23 195 | 20 842 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p076-t522 pages=76 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p076-t522 pages=76 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2736,7 +2658,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 866 | 1 203 | Total des ressources Diminution du fonds de roulement | 872 | 1 373 |
 | Augmentation du fonds de roulement | 7 | 170 |  |  |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le résultat de l’année 2020 est déficitaire (-366 k€) mais en amélioration de +85 k€ par rapport aux prévisions initiales qui l’établissaient à -451 k€. Cette amélioration du résultat procède principalement de la diminution des charges (-2,35 M€) et principalement des charges de fonctionnement autre que les charges de personnel (-1, 9 M€) du fait de la fermeture de l’établissement pendant plusieurs mois. De plus, la diminution des produits (-2,27  M€) est légèrement inférieure à la diminution des charges ; elle repose principalement sur la diminution des ressources propres (-2,1 M€) qui ont été affectées par la crise sanitaire (-925 k€ de recettes issues de la valorisation du domaine, -781 k€ de recettes de mécénats et parrainage et -350 k€ de recettes de billetterie). Un écart de 187 k€ est constaté en fin d’exercice sur la subvention pour charge de service public, du fait de la non-comptabilisation en fin d’exercice de la compensation de la gratuité pour les personnels de l’éducation nationale (95 k€), qui en altère son montant à la baisse, mais également de l’assimilation à la SCSP de versements de collectivités (72 k€) et au titre de la saison culturelle « Africa 2020 » dans le cadre de Kinshasa Chroniques (30 k€) en budget initial, qui en avait alors altéré son niveau à la hausse. En conséquence, l’insuffisance d’autofinancement initialement prévue (-101 k€) s’améliore et s’établit à -99 k€.
@@ -2746,10 +2668,9 @@ Le résultat de l’année 2020 est déficitaire (-366 k€) mais en améliorati
 
 Compte tenu de l’octroi, par le ministère, d’une dotation complémentaire de 500 k€ pour soutenir la poursuite des investissements de l’établissement, et de la hausse des investissements réalisés par rapport aux prévisions (+339 k€, soit un total d’1,1 M€), l’apport au fonds de roulement s’élève à 170 k€ (+163 k€ par rapport aux prévisions initiales). Le niveau du fonds de roulement est ainsi porté à 4,9 M€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p077-t289 pages=77 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p077-t289 pages=77 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -2760,10 +2681,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 20 475 | 23 060 | 24 230 | 20 566 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p077-t449 pages=77 unite="(en milliers d'euros)" -->
+<!-- tableau id=p077-t449 pages=77 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 22 060 | 19 708 |
@@ -2780,13 +2703,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 7 | 515 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p077-t704 pages=77-78 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p077-t704 pages=77-78 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2805,16 +2727,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 10 215 | 8 844 | 12 080 | 0 | 0 | 1 416 | 765 | 20 475 | 23 060 |
 | + | Compte financier * | 9 745 | 12 912 | 9 766 | 0 | 0 | 1 574 | 1 055 | 24 230 | 20 566 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p078-t339 pages=78 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p078-t339 pages=78 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -2828,10 +2749,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 7 | 525 |
 | Total des besoins | 7 | 1 183 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p078-t530 pages=78 unite="(en milliers d'euros)" -->
+<!-- tableau id=p078-t530 pages=78 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 7 | 515 |
@@ -2844,7 +2767,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 7 | 1 183 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le solde budgétaire s’établit à 515 k€ et est supérieur de 508 k€ aux prévisions initiales. Cette amélioration résulte d’une diminution des dépenses (-2,5 M€) supérieure à la diminution des recettes (-2 M€). La diminution des dépenses (-11 % par rapport à 2019) réside principalement dans la diminution des dépenses de fonctionnement (à hauteur de -2,3 M€, soit -19 % par rapport à 2019) et dans celle des dépenses de personnel (en baisse de -470 k€, soit -5  %) du fait de la fermeture de l’établissement pendant plusieurs mois compte tenu du contexte de crise sanitaire. Les dépenses d’investissement progressent de 38 % (+290 k€) compte tenu de la mise en œuvre du projet du centre des collections et archives d’architecture (2C2A).
@@ -2870,10 +2793,8 @@ La répartition des dépenses est relativement stable : les dépenses liées aux
 
 Fin 2020, la trésorerie est abondée de 1 M€. Le niveau de trésorerie s’établit ainsi à 7,8 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p079-t534 pages=79 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -2932,10 +2853,9 @@ Désormais, de plus en plus d’opérations de travaux pilotées par l’établi
 
 Enfin, la Cour des comptes a conduit un audit de l’établissement dont le rapport devrait être rendu public à l’été 2021. Le précédent rapport remonte à 2010.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p081-t357 pages=81 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p081-t357 pages=81 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2995,10 +2915,9 @@ Le CMN a par ailleurs bénéficié de transferts en gestion de 80 k€ en AE et 
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p082-t511 pages=82 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p082-t511 pages=82 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3015,16 +2934,15 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 5 375 | 42 817 |
 | Total : équilibre du CR | 160 797 | 135 237 | Total : équilibre du CR | 160 797 | 135 237 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 83 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 83 -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p083-t142 pages=83 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p083-t142 pages=83 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3036,7 +2954,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 120 002 | 90 596 | Total des ressources | 76 710 | 79 836 |
 |  |  |  | Diminution du fonds de roulement | 43 292 | 10 761 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 En comptabilité générale, le résultat de l’année 2020 est déficitaire (-42,8 M€) et inférieur de 37,4 M€ aux prévisions initiales. Cette dégradation du résultat résulte principalement d’une très forte diminution des produits (à hauteur de -63 M€) compte tenu de la fermeture de l’établissement aux publics pendant plusieurs mois du fait du contexte de crise sanitaire. Cette importante diminution des produits est liée à la chute des ressources propres (-64,3  M€) et principalement à la diminution des recettes de billetterie (-47,9 M€), à celle des recettes issues des activités commerciales (-10,4 M€) et à celle des recettes issues de la valorisation domaniale (-1,3 M€) que nuancent légèrement la hausse des reprises sur amortissements et provisions (+966 k€) ainsi que la hausse des subventions de l’État (+966 k€). Les autres subventions diminuent de 190 k€.
@@ -3054,10 +2972,9 @@ Au terme de l’exercice, le fonds de roulement de l’établissement s’élèv
 <!-- p. 84 -->
 <!-- entete-page: 84 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p084-t144 pages=84 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p084-t144 pages=84 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3068,10 +2985,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 230 094 | 260 196 | 253 023 | 192 532 |
 | dont contributions employeur au CAS pensions | 9 910 | 9 910 | 9 553 | 9 553 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p084-t303 pages=84 unite="(en milliers d'euros)" -->
+<!-- tableau id=p084-t303 pages=84 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 130 520 | 70 997 |
@@ -3088,13 +3007,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 49 812 | 41 735 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p084-t568 pages=84 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p084-t568 pages=84 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3109,16 +3027,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 82 290 | 64 919 | 57 924 | 0 | 0 | 82 886 | 119 982 | 230 094 | 260 196 |
 | + | Compte financier * | 75 846 | 48 558 | 36 912 | 0 | 0 | 128 619 | 79 774 | 253 023 | 192 532 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 85 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 85 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p085-t142 pages=85 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p085-t142 pages=85 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -3132,10 +3049,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 49 812 | 50 968 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p085-t334 pages=85 unite="(en milliers d'euros)" -->
+<!-- tableau id=p085-t334 pages=85 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -3148,7 +3067,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 49 812 | 34 634 |
 | Total des financements | 49 812 | 50 968 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le solde budgétaire s’élève à -41,7 M€, ce qui représente une amélioration de +8 M€ par rapport aux prévisions inscrites dans le budget initial. Cette amélioration procède d’une diminution des dépenses (-67,6  M€ en CP, soit une baisse de -26 %) supérieure à la diminution des recettes (-59,6 M€, soit -28 %).
@@ -3176,10 +3095,8 @@ En 2020, la répartition des dépenses est la suivante : 49 % des dépenses son
 
 La trésorerie est prélevée de 40 M€ au terme de l’exercice 2020. La trésorerie de l’établissement s’élève à 97,1 M€ (contre 137,1 M€ en 2019) alors qu’elle est fléchée à hauteur de 112,4 M€ (soit -15,3 M€ de trésorerie libre).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p086-t406 pages=86 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -3243,10 +3160,9 @@ L’établissement a engagé, en 2019, une réflexion en matière de développem
 <!-- p. 88 -->
 <!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p088-t150 pages=88 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p088-t150 pages=88 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3294,10 +3210,9 @@ En outre, l’établissement a reçu une subvention du programme 131 « Créati
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p089-t205 pages=89 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p089-t205 pages=89 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3314,13 +3229,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 1 415 | Résultat : perte | 1 802 |  |
 | Total : équilibre du CR | 134 568 | 119 869 | Total : équilibre du CR | 134 568 | 119 869 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p089-t499 pages=89 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p089-t499 pages=89 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3332,7 +3246,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 25 983 | 28 335 | Total des ressources | 15 510 | 45 778 |
 | Augmentation du fonds de roulement |  | 17 443 | Diminution du fonds de roulement | 10 473 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 est bénéficiaire et s’établit à 1,4 M€ alors qu’il était initialement prévu en déficit à hauteur de -1,8 M€, ce qui constitue donc une amélioration de 3,2 M€ principalement due à une diminution des charges par rapport au budget initial (-16,2 M€, soit -12 %), dont les charges de personnel (-4,1 M€), du fait d’économies liées à la fermeture de l’établissement pendant plusieurs mois, qui l’emporte sur l’évolution négative des produits (-13  M€, soit -10 %) qui traduit malgré tout l’impact de la crise sanitaire sur les ressources de l’établissement.
@@ -3350,10 +3264,9 @@ Retraitées des acquisitions à titre gratuit le niveau des dépenses d’inves
 
 Il en résulte un abondement du fonds de roulement de 17,4 M€ alors qu’il était prévu un prélèvement sur fonds de roulement à hauteur de 10,5 M€ au budget initial, ce qui porte le niveau du fonds de roulement à 55,6 M€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p090-t419 pages=90 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p090-t419 pages=90 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3364,10 +3277,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 125 811 | 136 635 | 105 095 | 102 959 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p090-t579 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t579 pages=90 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 114 853 | 103 574 |
@@ -3384,16 +3299,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 27 264 |
 | Solde budgétaire (déficit) (D2 = B – C) | 8 546 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 91 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 91 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p091-t142 pages=91 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p091-t142 pages=91 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3410,13 +3324,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 64 599 | 43 925 | 49 411 | 0 | 0 | 17 288 | 22 626 | 125 811 | 136 635 |
 | + | Compte financier * | 60 559 | 34 465 | 32 960 | 0 | 0 | 10 071 | 9 440 | 105 095 | 102 959 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p091-t402 pages=91 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p091-t402 pages=91 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -3430,10 +3343,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 6 222 |
 | Total des besoins | 12 781 | 29 791 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p091-t593 pages=91 unite="(en milliers d'euros)" -->
+<!-- tableau id=p091-t593 pages=91 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 27 264 |
@@ -3446,7 +3361,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 9 904 | 0 |
 | Total des financements | 12 781 | 29 791 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 92 -->
@@ -3472,10 +3387,8 @@ La répartition des dépenses est relativement stable malgré l’impact de la c
 
 Fin 2020, la trésorerie est abondée de 17,2 M€. Elle s’établit ainsi à 49,3 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p092-t718 pages=92-93 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -3539,10 +3452,9 @@ Le musée disposait d’un contrat d’objectifs et de performance (COP) portant
 
 Dans le cadre de la démarche transversale pilotée par la direction de l’immobilier de l’État (DIE), le Mucem est en cours d’élaboration de son schéma pluriannuel de stratégie immobilière (SPSI).
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p094-t629 pages=94-95 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p094-t629 pages=94-95 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3577,10 +3489,9 @@ De plus, une subvention a été versée depuis le programme 224 "Transmission de
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p095-t559 pages=95 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p095-t559 pages=95 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3597,16 +3508,15 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 262 | Résultat : perte | 1 491 |  |
 | Total : équilibre du CR | 64 071 | 57 846 | Total : équilibre du CR | 64 071 | 57 846 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p096-t165 pages=96 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p096-t165 pages=96 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3618,7 +3528,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 8 651 | 6 013 | Total des ressources | 6 866 | 7 482 |
 | Augmentation du fonds de roulement |  | 1 469 | Diminution du fonds de roulement | 1 785 |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le résultat de l’année 2020 (262 k€) est nettement supérieur (de 1,7 M€) aux prévisions initiales (-1,5 M€). Cette amélioration est principalement due à une sous-exécution des charges de 6,5 M€ (dont 1 M€ sur l’enveloppe de personnel) supérieure à la sous-exécution des produits de 4,7 M€, laquelle est principalement liée à l’encaissement de moindres ressources propres compte tenu de la fermeture de l’établissement aux visiteurs dans le contexte de crise sanitaire.
@@ -3629,10 +3539,9 @@ En investissement, le relèvement de la CAF permet de porter le total des ressou
 
 Il en résulte un apport au fonds de roulement de 1,5 M€, ce qui porte son niveau au 31/12/2020 à 32,8 M€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p096-t576 pages=96 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p096-t576 pages=96 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3643,13 +3552,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 46 744 | 59 722 | 37 059 | 37 098 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 97 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 97 -->
 
-<!-- tableau id=p097-t130 pages=97 unite="(en milliers d'euros)" -->
+<!-- tableau id=p097-t130 pages=97 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 54 988 | 49 984 |
@@ -3666,13 +3577,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 15 984 |
 | Solde budgétaire (déficit) (D2 = B – C) | 1 785 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p097-t384 pages=97 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p097-t384 pages=97 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3689,13 +3599,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 17 192 | 18 597 | 18 718 | 0 | 0 | 7 867 | 8 451 | 43 656 | 44 361 |
 | + | Compte financier * | 16 530 | 16 001 | 14 970 | 0 | 0 | 4 529 | 5 599 | 37 059 | 37 098 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p097-t640 pages=97 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p097-t640 pages=97 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -3709,13 +3618,15 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 16 050 |
 | Total des besoins | 1 785 | 16 616 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-<!-- tableau id=p098-t141 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t141 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 15 984 |
@@ -3728,7 +3639,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 1 785 | 0 |
 | Total des financements | 1 785 | 16 616 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Devenant excédentaire, le solde budgétaire de l’année 2020 (1,7 M€) est nettement supérieur (de 3,5 M€) aux prévisions initiales (-1,8 M€).
@@ -3756,10 +3667,8 @@ Fin 2020, la trésorerie est abondée de 1,8 M€. Elle s’établit ainsi à 3
 <!-- p. 99 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p099-t136 pages=99 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -3847,10 +3756,9 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) a été approuvé par l
 <!-- p. 101 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 101 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p101-t150 pages=101 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p101-t150 pages=101 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3901,10 +3809,9 @@ Il a également bénéficié d’un transfert à partir du programme 224 à haut
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p102-t205 pages=102 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p102-t205 pages=102 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3921,13 +3828,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 644 |  | Résultat : perte |  | 30 689 |
 | Total : équilibre du CR | 118 223 | 112 803 | Total : équilibre du CR | 118 223 | 112 803 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p102-t499 pages=102 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p102-t499 pages=102 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3939,7 +3845,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 44 393 | 51 443 | Total des ressources | 29 454 | 32 717 |
 |  |  |  | Diminution du fonds de roulement | 14 938 | 18 726 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 est déficitaire (-30,7 M€) et nettement inférieur aux prévisions initiales de léger bénéfice à 644 k€ (soit une baisse de -31,3 M€). La dégradation du résultat est principalement liée aux conséquences de la crise sanitaire sur l’activité de l’établissement, qui se traduit par une importante diminution des produits (de l’ordre de -36,1 M€) principalement liée à la chute des ressources propres (-47,6 M€) et notamment la chute des recettes de billetterie (-45,1 M€) et des recettes issues de la valorisation du domaine (-5,9 M€), et malgré la hausse des subventions versées par l’État (+11,4 M€) pour soutenir l’établissement (+6 M€) et sa filiale « Château de Versailles Spectacles » (+5 M€).
@@ -3957,10 +3863,9 @@ Les dépenses d’investissement sont de 31,6 M€. Elles diminuent de 12,8 M�
 
 Le niveau d’insuffisance d’autofinancement conduit à un prélèvement sur le fonds de roulement de 18,7 M€ (contre 14,9 dans les prévisions), ce qui porte le niveau du fonds de roulement à 49,1 M€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p103-t411 pages=103 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p103-t411 pages=103 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3971,10 +3876,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 137 340 | 144 702 | 125 349 | 123 532 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p103-t571 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t571 pages=103 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 122 599 | 63 228 |
@@ -3991,16 +3898,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 703 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 31 148 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p104-t142 pages=104 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p104-t142 pages=104 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4015,13 +3921,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 56 561 | 45 103 | 43 749 | 0 | 0 | 35 677 | 44 393 | 137 340 | 144 702 |
 | + | Compte financier * | 52 738 | 40 828 | 38 794 | 0 | 0 | 31 783 | 32 000 | 125 349 | 123 532 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p104-t388 pages=104 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p104-t388 pages=104 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -4035,10 +3940,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 703 | 0 |
 | Total des besoins | 703 | 33 182 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p104-t579 pages=104 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t579 pages=104 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 703 | 0 |
@@ -4051,7 +3958,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 20 903 |
 | Total des financements | 703 | 33 182 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le solde budgétaire de l’établissement est nettement inférieur aux prévisions, passant d’un déficit de 14,3 M€ au budget initial à un déficit de 31,1 M€ en fin d’exercice.
@@ -4077,10 +3984,8 @@ La répartition des dépenses évolue quelque peu compte tenu de l’importante 
 
 Fin 2020, la trésorerie est prélevée de 28,8 M€. Elle s’établit ainsi à 32 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p105-t692 pages=105-106 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -4135,10 +4040,9 @@ Le schéma pluriannuel de stratégie immobilière de l’établissement a été 
 
 L’établissement a par ailleurs présenté, au conseil d’administration du 23 juin 2020, plusieurs documents structurants pour son activité : sa stratégie éducative et de diversification des publics, sa stratégie commerciale, sa stratégie numérique ainsi que sa stratégie en matière de mécénat.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p107-t463 pages=107 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p107-t463 pages=107 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4181,10 +4085,9 @@ L’établissement a également bénéficié d’une subvention du programme 224
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p108-t344 pages=108 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p108-t344 pages=108 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4201,13 +4104,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 189 | 1 073 | Résultat : perte |  |  |
 | Total : équilibre du CR | 8 043 | 7 924 | Total : équilibre du CR | 8 043 | 7 924 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p108-t638 pages=108 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p108-t638 pages=108 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4219,7 +4121,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 15 539 | 6 672 | Total des ressources | 13 730 | 15 216 |
 | Augmentation du fonds de roulement |  | 8 544 | Diminution du fonds de roulement | 1 809 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 109 -->
@@ -4235,10 +4137,9 @@ Les investissements (6 M€ en CP) diminuent (-8,9 M€, soit -57 %) par rapp
 
 Il en résulte un apport au fonds de roulement de près de 9 M€, ce qui porte le niveau du fonds de roulement à 23,5 M€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p109-t435 pages=109 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p109-t435 pages=109 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -4249,10 +4150,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 20 379 | 22 382 | 15 553 | 10 694 |
 | dont contributions employeur au CAS pensions | 75 | 75 | 66 | 66 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p109-t595 pages=109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p109-t595 pages=109 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 18 708 | 17 443 |
@@ -4269,16 +4172,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 8 721 | 9 956 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p110-t165 pages=110 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p110-t165 pages=110 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4295,13 +4197,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 575 | 6 741 | 6 268 | 0 | 0 | 13 063 | 15 539 | 20 379 | 22 383 |
 | + | Compte financier * | 401 | 4 809 | 4 332 | 0 | 0 | 10 343 | 5 961 | 15 553 | 10 694 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p110-t433 pages=110 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p110-t433 pages=110 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -4315,10 +4216,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 8 721 | 0 |
 | Total des besoins | 8 721 | 10 595 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p110-t624 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t624 pages=110 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 8 721 | 9 956 |
@@ -4331,7 +4234,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 30 |
 | Total des financements | 8 721 | 10 595 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 111 -->
@@ -4357,10 +4260,8 @@ La répartition des dépenses évolue quelque peu compte tenu de l’importante 
 
 Fin 2020, la trésorerie est abondée de 10,2 M€. Elle s’établit ainsi à 23,2 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p111-t618 pages=111 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | Réalisation 2019 (1) › 5 5 | Prévision 2020 (2) › 6 6 | Réalisation 2020 › 6 6 |
 | --- | --- | --- | --- |
@@ -4418,10 +4319,9 @@ L’établissement est doté d’un plan d’action achat pour l’année 2020, 
 
 Le schéma pluriannuel de stratégie immobilière 2019-2023 a été approuvé par le conseil d’administration de mars 2019, après l’avoir été par les préfets de Région et la direction de l’immobilier de l’État.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p113-t229 pages=113 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p113-t229 pages=113 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4464,10 +4364,9 @@ L’établissement a également bénéficié d’un transfert du programme 224 �
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p114-t214 pages=114 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p114-t214 pages=114 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4484,13 +4383,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 6 443 | Résultat : perte | 14 256 |  |
 | Total : équilibre du CR | 160 771 | 175 014 | Total : équilibre du CR | 160 771 | 175 014 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p114-t508 pages=114 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p114-t508 pages=114 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4502,7 +4400,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 14 331 | 1 554 | Total des ressources | 1 564 | 21 075 |
 | Augmentation du fonds de roulement |  | 19 521 | Diminution du fonds de roulement | 12 767 |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Depuis la LFI 2016, la redevance d’archéologie préventive (RAP) n’est plus affectée à l’Inrap dont le financement est désormais budgétisé. L’établissement a ainsi reçu une subvention de fonctionnement de l’État de 96,7 M€ (dont 14,5 M€ au titre du soutien apporté dans le contexte de crise sanitaire) pour financer la réalisation des activités non concurrentielles, notamment les diagnostics ainsi que les charges de structure découlant des missions de service public assignées à l’établissement par la loi.
@@ -4520,10 +4418,9 @@ La capacité d’autofinancement s’élève à 19,5 M€ alors qu’il était
 
 Le niveau du fonds de roulement s’établit à 110,2 M€ (contre 90,7 M€ fin 2019).
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p115-t387 pages=115 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p115-t387 pages=115 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -4534,10 +4431,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 181 068 | 171 290 | 160 862 | 161 883 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p115-t547 pages=115 unite="(en milliers d'euros)" -->
+<!-- tableau id=p115-t547 pages=115 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 149 481 | 155 681 |
@@ -4554,16 +4453,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 21 808 | 6 202 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p116-t142 pages=116 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p116-t142 pages=116 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4578,13 +4476,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 104 403 | 74 390 | 64 612 | 0 | 0 | 2 275 | 2 275 | 181 068 | 171 290 |
 | + | Compte financier * | 100 076 | 58 703 | 59 799 | 0 | 0 | 2 082 | 2 009 | 160 862 | 161 883 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p116-t380 pages=116 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p116-t380 pages=116 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -4598,10 +4495,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 5 764 | 13 397 |
 | Total des besoins | 27 572 | 31 742 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p116-t571 pages=116 unite="(en milliers d'euros)" -->
+<!-- tableau id=p116-t571 pages=116 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -4614,7 +4513,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 27 572 | 31 742 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le solde budgétaire affiche un déficit de 6,2 M€, soit une amélioration de 15,6 M€ par rapport au budget initial. Cette amélioration résulte de l’effet conjugué de la diminution des dépenses (-9,4 M€ en CP, soit -5 %) et de la hausse des recettes (+6,2 M€, soit +4 %).
@@ -4642,10 +4541,8 @@ La répartition des dépenses est la suivante : 43 % sont dédiées aux fonctio
 
 Le niveau de trésorerie à fin 2020 s’élève à 35,4 M€, avec un abondement de trésorerie de +13,4 M€. La trésorerie intègre les encaissements en 2020 du CIR 2016 (11,5 M€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p117-t596 pages=117 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -4695,10 +4592,9 @@ La délégation de service public liant l'Association des Arts décoratifs et l'
 <!-- p. 119 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 119 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p119-t176 pages=119 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p119-t176 pages=119 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4731,10 +4627,9 @@ L’établissement a également bénéficié d’une subvention du programme 224
 
 Avertissement Le compte financier de l’opérateur n’a pas pu être voté par son Conseil d’Administration avant la date de rédaction du présent RAP. Les données sont donc provisoires. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p120-t214 pages=120 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p120-t214 pages=120 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4751,13 +4646,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte |  | 3 504 |
 | Total : équilibre du CR |  | 30 438 | Total : équilibre du CR |  | 30 438 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p120-t508 pages=120 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p120-t508 pages=120 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4769,13 +4663,11 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement |  | 5 584 | Total des ressources |  | 3 785 |
 |  |  |  | Diminution du fonds de roulement |  | 1 800 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p120-t720 pages=120-121 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -4858,10 +4750,9 @@ Dans le cadre de la démarche transversale pilotée par la direction de l’immo
 <!-- p. 123 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 123 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p123-t150 pages=123 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p123-t150 pages=123 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4889,10 +4780,9 @@ Enfin, plusieurs transferts d’un total de 133 k€ à partir du programme 224 
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p124-t214 pages=124 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p124-t214 pages=124 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4909,13 +4799,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 2 028 | Résultat : perte | 705 |  |
 | Total : équilibre du CR | 24 272 | 30 158 | Total : équilibre du CR | 24 272 | 30 158 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p124-t508 pages=124 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p124-t508 pages=124 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4927,7 +4816,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 3 830 | 3 095 | Total des ressources | 2 450 | 4 506 |
 | Augmentation du fonds de roulement |  | 1 410 | Diminution du fonds de roulement | 1 380 |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le résultat de l’année 2020 s’établit à 2 M€ et est nettement supérieur (de 2,7 M€) aux prévisions initiales (qui anticipaient une perte de 705 k€). Cette amélioration résulte d’une hausse des produits (+6,6 M€) plus importante que la hausse des charges (+3,9 M€). Ces hausses sont notamment liées à la hausse des dotations aux amortissement du fait de la prise en compte, à partir de 2020, de l’amortissement du parc immobilier (bâtiment dit "J4" et Centre de Conservation et de Ressources) et, en miroir, à la hausse de la quote-part reprise au résultat des financements rattachés à des actifs.
@@ -4943,10 +4832,9 @@ En investissement, les ressources augmentent de 2,1 M€ sous l’effet de la h
 
 Il en résulte un apport au fonds de roulement de 1,4 M€, le niveau du fonds de roulement étant ainsi porté à 10,2 M€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p125-t295 pages=125 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p125-t295 pages=125 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -4957,10 +4845,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 28 384 | 26 002 | 23 862 | 20 161 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p125-t455 pages=125 unite="(en milliers d'euros)" -->
+<!-- tableau id=p125-t455 pages=125 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 23 762 | 21 244 |
@@ -4977,13 +4867,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 1 743 |
 | Solde budgétaire (déficit) (D2 = B – C) | 1 380 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p125-t720 pages=125-126 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p125-t720 pages=125-126 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5000,16 +4889,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 5 369 | 20 254 | 16 803 | 0 | 0 | 2 760 | 3 830 | 28 384 | 26 002 |
 | + | Compte financier * | 4 904 | 16 649 | 12 406 | 0 | 0 | 2 309 | 2 851 | 23 862 | 20 161 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p126-t369 pages=126 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p126-t369 pages=126 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -5023,10 +4911,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 2 043 |
 | Total des besoins | 1 380 | 2 159 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p126-t561 pages=126 unite="(en milliers d'euros)" -->
+<!-- tableau id=p126-t561 pages=126 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 1 743 |
@@ -5039,7 +4929,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 1 380 | 0 |
 | Total des financements | 1 380 | 2 159 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le solde budgétaire positif (1,7 M€) était prévu négatif lors de l’élaboration du budget initial (-1,4 M€). Il s’améliore de +3,1 M€ sous l’effet d’une importante baisse des dépenses (-22 %, soit -5,8 M€) et principalement des dépenses de fonctionnement (-26 %, soit -4,4 M€) et dans une moindre mesure des dépenses de d’investissement (-26 %, soit -979 k€) et des dépenses de personnel (-9 %, soit -465 k€). Cette diminution des dépenses est en partie liée aux économies réalisées du fait de la fermeture de l’établissement aux visiteurs.
@@ -5065,10 +4955,8 @@ La ventilation des dépenses par destination évolue compte tenu de la forte dim
 
 Fin 2020, la trésorerie est abondée de 2,1 M€. Elle s’établit ainsi à 10,9 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p127-t524 pages=127 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -5123,10 +5011,9 @@ L’établissement dispose d’un plan pluriannuel d’investissement, annexé a
 <!-- p. 129 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 129 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p129-t176 pages=129 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p129-t176 pages=129 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5168,10 +5055,9 @@ L’établissement a également bénéficié d’un transfert du programme 186 "
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p130-t205 pages=130 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p130-t205 pages=130 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5188,13 +5074,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 7 554 | 1 920 | Résultat : perte |  |  |
 | Total : équilibre du CR | 76 954 | 60 720 | Total : équilibre du CR | 76 954 | 60 720 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p130-t499 pages=130 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p130-t499 pages=130 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5206,7 +5091,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 19 900 | 13 322 | Total des ressources | 14 054 | 10 303 |
 |  |  |  | Diminution du fonds de roulement | 5 846 | 3 019 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat en fin de gestion de l’année 2020 (1,9 M€) est bénéficiaire mais demeure très inférieur par rapport aux prévisions initiales (de -5,6 M€, donc inférieur de 75 % aux prévisions du budget initial 2020). Cette dégradation résulte de la perte de recettes liée aux deux périodes de fermeture de l’établissement dans le contexte de crise sanitaire. La capacité d’autofinancement (CAF), qui s’établit à 4,6 M€, est ainsi inférieure de plus de moitié aux prévisions (10,1 M€ en BI 2020, soit une baisse de -5,5 M€). En effet, la diminution des produits (-16,2 M€) liée à la crise sanitaire est plus importante que la baisse des charges (-10,6 M€) résultant des économies réalisées en dépenses du fait de la fermeture de l’établissement, et ce malgré le soutien apporté par l’État en cours de gestion (+10,5 M€).
@@ -5218,10 +5103,9 @@ En investissement, les ressources diminuent fortement (-5,5 M€) compte tenu d
 
 Il en résulte un prélèvement sur fonds de roulement de 4,8 M€ alors qu’il était initialement prévu un prélèvement à hauteur de 5,8 M€. Le niveau du fonds de roulement ne s’en trouve pas moins diminué, à 18,5 M€ contre 23,3 M€ en 2019.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p131-t277 pages=131 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p131-t277 pages=131 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -5232,10 +5116,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 83 300 | 85 900 | 68 668 | 69 461 |
 | dont contributions employeur au CAS pensions | 8 485 | 8 485 | 7 718 | 7 718 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p131-t437 pages=131 unite="(en milliers d'euros)" -->
+<!-- tableau id=p131-t437 pages=131 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 77 049 | 57 959 |
@@ -5252,13 +5138,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 6 661 | 8 741 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p131-t702 pages=131-132 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p131-t702 pages=131-132 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5275,16 +5160,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 39 870 | 25 830 | 26 130 | 0 | 0 | 17 600 | 19 900 | 83 300 | 85 900 |
 | + | Compte financier * | 35 535 | 21 951 | 20 333 | 0 | 0 | 11 182 | 13 594 | 68 668 | 69 461 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 132 -->
 <!-- entete-page: 132 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p132-t318 pages=132 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p132-t318 pages=132 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -5298,10 +5182,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 2 553 |
 | Total des besoins | 6 961 | 11 236 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p132-t510 pages=132 unite="(en milliers d'euros)" -->
+<!-- tableau id=p132-t510 pages=132 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -5314,7 +5200,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 5 095 | 0 |
 | Total des financements | 6 961 | 11 236 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Fin 2020, la trésorerie est prélevée de 9,3 M€. Elle s’établit ainsi à 15,3 M€.
@@ -5322,10 +5208,8 @@ Fin 2020, la trésorerie est prélevée de 9,3 M€. Elle s’établit ainsi à
 <!-- p. 133 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 133 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p133-t136 pages=133 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -5412,10 +5296,9 @@ Le musée du Louvre présente annuellement un bilan et un plan d’action achats
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) 2018-2023 a été approuvé lors du conseil d’administration du 26 juin 2019.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p135-t619 pages=135-136 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p135-t619 pages=135-136 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5480,10 +5363,9 @@ Enfin, l’établissement a bénéficié en cours de gestion d’une dotation en
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p137-t205 pages=137 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p137-t205 pages=137 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5500,13 +5382,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 2 506 | 69 455 |
 | Total : équilibre du CR | 232 789 | 215 190 | Total : équilibre du CR | 232 789 | 215 190 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p137-t499 pages=137 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p137-t499 pages=137 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5518,7 +5399,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 75 890 | 115 104 | Total des ressources | 29 536 | 31 976 |
 |  |  |  | Diminution du fonds de roulement | 46 354 | 83 128 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020, déficitaire à hauteur de 69,4 M€, est dégradé par rapport aux prévisions initiales qui l’établissaient à -2,5 M€ (soit -66,9 M€). Cette dégradation du résultat résulte principalement de la crise sanitaire qui a entraîné une diminution des produits (-84,5 M€) plus importante que la diminution des charges enregistrée du fait de la fermeture de l’établissement aux publics (-17,6 M€).
@@ -5536,10 +5417,9 @@ En investissement, les ressources diminuent de 2,5 M€ sous l’effet de l’a
 
 Il en résulte un prélèvement du fonds de roulement de 83,1 M€, ce qui porte le niveau du fonds de roulement à 85 M€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p138-t347 pages=138 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p138-t347 pages=138 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -5550,10 +5430,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 293 007 | 281 938 | 259 871 | 241 506 |
 | dont contributions employeur au CAS pensions | 24 095 | 24 095 | 23 468 | 23 468 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p138-t507 pages=138 unite="(en milliers d'euros)" -->
+<!-- tableau id=p138-t507 pages=138 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 204 210 | 119 018 |
@@ -5570,16 +5452,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 38 876 | 87 365 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 139 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 139 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p139-t142 pages=139 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p139-t142 pages=139 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5596,13 +5477,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 122 204 | 77 299 | 86 350 | 0 | 0 | 93 505 | 73 384 | 293 007 | 281 938 |
 | + | Compte financier * | 116 425 | 78 579 | 75 228 | 0 | 0 | 64 867 | 49 853 | 259 871 | 241 506 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p139-t410 pages=139 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p139-t410 pages=139 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -5616,10 +5496,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 38 876 | 88 777 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p139-t601 pages=139 unite="(en milliers d'euros)" -->
+<!-- tableau id=p139-t601 pages=139 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -5632,7 +5514,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 38 876 | 1 778 |
 | Total des financements | 38 876 | 88 777 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 140 -->
@@ -5663,10 +5545,8 @@ Fin 2019, la trésorerie est prélevée de 87,8 M€. Elle s’établit ainsi a
 <!-- p. 141 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 141 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p141-t136 pages=141 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -5714,10 +5594,9 @@ Les grands chantiers du projet d’établissement (qui vise principalement sa tr
 
 Compte-tenu du contexte sanitaire, l’établissement a fait le choix, en accord avec sa tutelle, de ne pas couvrir l’année 2020 par un contrat d’objectif et de performance, le précédent COP couvrant la période 2017-2019 et n’étant pas prolongé. Le prochain COP s’établira donc pour la période 2021-2023.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p142-t347 pages=142 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p142-t347 pages=142 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5751,10 +5630,9 @@ L’établissement a également bénéficié de versements du programme 224 "Tra
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p143-t214 pages=143 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p143-t214 pages=143 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5771,13 +5649,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 1 324 | Résultat : perte |  |  |
 | Total : équilibre du CR |  | 7 742 | Total : équilibre du CR |  | 7 742 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p143-t508 pages=143 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p143-t508 pages=143 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5789,16 +5666,15 @@ COMPTE DE RÉSULTAT
 | Total des emplois |  | 2 305 | Total des ressources Diminution du fonds de roulement |  | 4 681 |
 | Augmentation du fonds de roulement |  | 2 377 |  |  |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p144-t144 pages=144 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p144-t144 pages=144 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -5816,13 +5692,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 10 345 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p144-t419 pages=144 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p144-t419 pages=144 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -5836,10 +5711,12 @@ AUTORISATIONS BUDGÉTAIRES
 | › Abondement de la trésorerie non fléchée | 0 | 10 345 |
 | Total des besoins | 0 | 10 345 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p144-t610 pages=144 unite="(en milliers d'euros)" -->
+<!-- tableau id=p144-t610 pages=144 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 10 345 |
@@ -5852,16 +5729,14 @@ AUTORISATIONS BUDGÉTAIRES
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 0 | 10 345 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 145 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 145 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p145-t161 pages=145 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -5909,10 +5784,9 @@ Le parc informatique est progressivement renouvelé ; des investissements impor
 
 L’établissement ne dispose pas à l’heure actuelle d’un contrat d’objectifs et de performance.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p146-t403 pages=146 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p146-t403 pages=146 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5942,10 +5816,9 @@ L’établissement a également bénéficié en gestion d’une subvention du pr
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p147-t214 pages=147 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p147-t214 pages=147 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5961,13 +5834,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 609 | Résultat : perte |  |  |
 | Total : équilibre du CR |  | 872 | Total : équilibre du CR |  | 872 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p147-t508 pages=147 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p147-t508 pages=147 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -5979,16 +5851,15 @@ COMPTE DE RÉSULTAT
 | Total des emplois |  | 184 | Total des ressources Diminution du fonds de roulement |  | 850 |
 | Augmentation du fonds de roulement |  | 666 |  |  |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p148-t144 pages=148 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p148-t144 pages=148 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -6006,13 +5877,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 1 203 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p148-t419 pages=148 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p148-t419 pages=148 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -6026,10 +5896,12 @@ AUTORISATIONS BUDGÉTAIRES
 | › Abondement de la trésorerie non fléchée | 0 | 1 203 |
 | Total des besoins | 0 | 1 203 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p148-t610 pages=148 unite="(en milliers d'euros)" -->
+<!-- tableau id=p148-t610 pages=148 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 1 203 |
@@ -6042,16 +5914,14 @@ AUTORISATIONS BUDGÉTAIRES
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 0 | 1 203 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 149 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 149 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p149-t161 pages=149 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | Réalisation 2019 (1) › 7 7 | Prévision 2020 (2) › 4 4 | Réalisation 2020 › 7 7 |
 | --- | --- | --- | --- |
@@ -6092,10 +5962,9 @@ Le renouvellement du COP pour la période 2021-2023 a été entamé fin 2019 et 
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement pour la période 2019-2022 a été approuvé par le conseil d’administration du 23 novembre 2020 après avoir été validé par le ministère de la culture, la préfecture de la région Île-de-France et la Direction de l’Immobilier de l’État.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p150-t437 pages=150 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p150-t437 pages=150 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6127,10 +5996,9 @@ L’établissement a également bénéficié de subventions du programme 224 "Tr
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p151-t205 pages=151 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p151-t205 pages=151 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6147,13 +6015,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte |  | 1 449 |
 | Total : équilibre du CR |  | 11 963 | Total : équilibre du CR |  | 11 963 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p151-t499 pages=151 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p151-t499 pages=151 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6165,16 +6032,15 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement |  | 1 162 | Total des ressources |  | 114 |
 |  |  |  | Diminution du fonds de roulement |  | 1 048 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p152-t144 pages=152 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p152-t144 pages=152 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -6192,13 +6058,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 11 341 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p152-t419 pages=152 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p152-t419 pages=152 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -6212,10 +6077,12 @@ AUTORISATIONS BUDGÉTAIRES
 | › Abondement de la trésorerie non fléchée | 0 | 11 495 |
 | Total des besoins | 0 | 11 841 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p152-t610 pages=152 unite="(en milliers d'euros)" -->
+<!-- tableau id=p152-t610 pages=152 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 11 341 |
@@ -6228,16 +6095,14 @@ AUTORISATIONS BUDGÉTAIRES
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 0 | 11 841 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 153 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 153 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p153-t161 pages=153 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -6295,10 +6160,9 @@ Depuis le 1er janvier 2019, Chris Dercon occupe les fonctions de président de l
 
 Le contrat d’objectifs et de performance (COP) couvrant la période 2017-2020 et approuvé par le Conseil d’administration du 29 juin 2017, s’est achevé. Un nouveau contrat d’objectifs et de performance couvrant la période 2021-2025 a été présenté au Conseil d’administration du 16 mars 2021. Il fixe pour objectif de réussir la transformation de la Rmn-GP afin qu’elle devienne une plateforme de coopération au service des publics, des musées et des territoires et celle du Grand Palais pour en faire une plateforme de dialogue entre les arts, les industries et les sciences, afin d’appréhender les enjeux du monde contemporain et de tracer des perspectives d’avenir. Ces objectifs sont conformes à la lettre de mission du président de la Rmn-GP, en date du 16 mai 2019.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p154-t715 pages=154-155 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p154-t715 pages=154-155 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6358,10 +6222,9 @@ L’établissement a par ailleurs bénéficié de 625 k€ de transferts depuis 
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p156-t240 pages=156 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p156-t240 pages=156 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6378,13 +6241,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 4 092 | 34 103 |
 | Total : équilibre du CR | 144 888 | 129 324 | Total : équilibre du CR | 144 888 | 129 324 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p156-t534 pages=156 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p156-t534 pages=156 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6396,7 +6258,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 43 212 | 44 969 | Total des ressources | 17 669 | 23 111 |
 |  |  |  | Diminution du fonds de roulement | 25 543 | 21 859 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le résultat net de la Rmn-GP, déficitaire, s’établit à -34,1 M€. Il est en dégradation de 30 M€ par rapport aux prévisions initiales et de 34,3 M€ par rapport à la réalisation 2019.
@@ -6414,10 +6276,8 @@ Compte tenu de l’insuffisance d’autofinancement (23,5 M€) les emplois pro
 
 Il en résulte un prélèvement du fonds de roulement de 21,2 M€, ce qui porte le niveau du fonds de roulement à 43,8 M€ fin 2020. Retraité des encaissements de financements au titre du schéma directeur de restauration du Grand Palais, qui donneront lieu à des décaissements sur les exercices ultérieurs, il s’établirait à 15,1 M€ en 2020.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p157-t526 pages=157 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -6468,10 +6328,9 @@ L’établissement s’est doté d’un projet scientifique et culturel (PSC) co
 <!-- p. 159 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 175 Patrimoines 159 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p159-t176 pages=159 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p159-t176 pages=159 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6513,10 +6372,9 @@ Depuis le programme 224 "Transmission des savoirs et démocratisation de la cult
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p160-t205 pages=160 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p160-t205 pages=160 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6533,13 +6391,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 528 | Résultat : perte | 481 |  |
 | Total : équilibre du CR | 11 805 | 11 069 | Total : équilibre du CR | 11 805 | 11 069 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p160-t499 pages=160 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p160-t499 pages=160 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6551,7 +6408,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 5 876 | 3 108 | Total des ressources | 731 | 1 812 |
 |  |  |  | Diminution du fonds de roulement | 5 145 | 1 296 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 est bénéficiaire (527 k€) alors qu’il était prévu un résultat déficitaire de 461 k€ au budget initial. Cette amélioration du résultat de 988 k€ résulte de la diminution des charges à hauteur de -1,3  M€, dont une diminution de 268 k€ des charges de personnel et de 996 k€ des charges de fonctionnement hors personnel. Les économies de charges de fonctionnement, en partie dues à la fermeture de l’établissement pendant plusieurs mois dans le contexte de crise sanitaire, permettent de compenser la diminution des produits (-276 k€) liées à la baisse des ressources propres (-431 k€) malgré le soutien renforcé apporté par l’État (+300 k€).
@@ -6565,10 +6422,9 @@ Le niveau des dépenses d’investissement (3,1 M€) est plus élevé que pré
 
 Compte tenu de l’augmentation des ressources, l’établissement ne prélève que 1,3 M€ sur son fonds de roulement pour la réalisation de ses investissements, soit un niveau inférieur de 369 k€ aux prévisions initiales. Ce prélèvement porte le niveau du fonds de roulement à 9,7 M€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p161-t291 pages=161 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p161-t291 pages=161 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -6579,10 +6435,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 13 891 | 16 950 | 11 081 | 13 482 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p161-t451 pages=161 unite="(en milliers d'euros)" -->
+<!-- tableau id=p161-t451 pages=161 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 10 957 | 10 745 |
@@ -6599,13 +6457,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 4 895 | 1 634 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p161-t716 pages=161-162 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p161-t716 pages=161-162 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6624,16 +6481,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 5 100 | 4 799 | 6 455 | 0 | 0 | 3 992 | 5 395 | 13 891 | 16 950 |
 | + | Compte financier * | 4 924 | 3 559 | 4 905 | 0 | 0 | 2 598 | 3 652 | 11 081 | 13 482 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 162 -->
 <!-- entete-page: 162 Patrimoines Programme n° 175 OPÉRATEURS PLR 2020 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p162-t361 pages=162 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p162-t361 pages=162 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -6647,10 +6503,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 847 |
 | Total des besoins | 4 895 | 1 831 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p162-t553 pages=162 unite="(en milliers d'euros)" -->
+<!-- tableau id=p162-t553 pages=162 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -6663,7 +6521,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 4 895 | 0 |
 | Total des financements | 4 895 | 1 831 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le déficit budgétaire de l’année 2020 (-1,6 M€) est proche des prévisions initiales avec un écart de +31 k€. Cette légère amélioration résulte d’une diminution des dépenses (-258 k€, soit -2 %) légèrement supérieure à la diminution des recettes (-227 k€, soit -2 %). La diminution des dépenses repose sur les économies réalisées sur les dépenses de fonctionnement compte tenu de la fermeture de l’établissement au public pendant plusieurs mois (-1,5€ en CP, soit -24 %) ainsi que sur les dépenses de personnels (-176 k€, soit -3 %) malgré la hausse des dépenses d’investissement
@@ -6687,10 +6545,8 @@ En exécution 2020, la répartition des dépenses traduit l’avancement des tra
 
 Fin 2020, la trésorerie est prélevée de 1 753 k€. Elle s’établit ainsi à 9,3 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p163-t496 pages=163 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -6814,7 +6670,7 @@ Enfin, le ministère a continué d’être mobilisé en 2020 afin de renforcer l
 ### INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p169-t274 pages=169 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6855,7 +6711,7 @@ Le taux de création des trois dernières saisons des institutions dites de rép
 ### INDICATEUR 2.1 – Équilibre financier des opérateurs
 
 <!-- tableau id=p170-t214 pages=170 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6890,7 +6746,7 @@ Il faut noter que les recettes propres intègrent notamment les dons, legs et m�
 ### INDICATEUR 2.2 – Promotion de l'emploi artistique
 
 <!-- tableau id=p170-t580 pages=170 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6951,7 +6807,7 @@ A noter que les chiffres de réalisation 2017 et 2018 ont été retraités afin 
 ### INDICATEUR 3.1 – Fréquentation des lieux subventionnés
 
 <!-- tableau id=p172-t260 pages=172 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7029,7 +6885,7 @@ Quant à la part du public jeune dans le spectacle vivant, elle augmente d’un 
 ### INDICATEUR 4.1 – Effort de diffusion territoriale
 
 <!-- tableau id=p174-t214 pages=174 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7062,7 +6918,7 @@ N2 = Nombre total d’expositions réalisées par les FRAC (dans et hors les mur
 ### INDICATEUR 4.2 – Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p174-t581 pages=174 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7105,10 +6961,8 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p176-t262 pages=176 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7125,10 +6979,8 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 | Total des AE consommées |  | 290 172 030 | 19 710 878 | 586 578 600 | 23 140 760 | 919 602 269 |  |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p176-t494 pages=176 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7150,10 +7002,8 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p177-t263 pages=177 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7167,10 +7017,8 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 | Total des AE consommées |  | 297 888 020 | 8 458 385 | 442 505 723 | 41 832 198 |  | 790 684 326 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p177-t454 pages=177 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7187,10 +7035,8 @@ Le sous-indicateur 4.2.2 mesure quant à lui la durée d’exploitation moyenne 
 <!-- p. 178 -->
 <!-- entete-page: 178 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p178-t225 pages=178 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2019 | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Consommées* en 2020 | Crédits de paiement › Consommés* en 2019 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Consommés* en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7211,13 +7057,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+78 443 194 |  |  | \+76 993 998 |  |
 | Total* | 790 684 326 | 931 435 692 | 919 602 269 | 779 464 324 | 902 432 773 | 899 558 212 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p178-t587 pages=178 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2019 | Autorisations d'engagement › Prévues en LFI pour 2020 | Autorisations d'engagement › Ouvertes en 2020 | Crédits de paiement › Ouverts en 2019 | Crédits de paiement › Prévus en LFI pour 2020 | Crédits de paiement › Ouverts en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7231,10 +7075,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p179-t248 pages=179 -->
-ARRÊTÉS DE RATTACHEMENT DE ADP
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE ADP
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7249,10 +7091,8 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 | Total |  | 1 366 435 |  | 1 366 435 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p179-t470 pages=179 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7260,10 +7100,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 | Total |  | 30 000 |  | 30 000 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT D'AENE
-
 <!-- tableau id=p179-t598 pages=179 -->
-ARRÊTÉS DE REPORT D'AENE
+- **Titre** : ARRÊTÉS DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7271,10 +7109,8 @@ ARRÊTÉS DE REPORT D'AENE
 | Total |  | 1 449 195 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p179-t726 pages=179 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7285,10 +7121,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 <!-- p. 180 -->
 <!-- entete-page: 180 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
-### DÉCRETS DE DÉPENSES ACCIDENTELLES
-
 <!-- tableau id=p180-t164 pages=180 -->
-DÉCRETS DE DÉPENSES ACCIDENTELLES
+- **Titre** : DÉCRETS DE DÉPENSES ACCIDENTELLES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7297,10 +7131,8 @@ DÉCRETS DE DÉPENSES ACCIDENTELLES
 | Total |  | 21 000 000 |  | 21 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p180-t305 pages=180 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7309,10 +7141,8 @@ DÉCRETS DE VIREMENT
 | Total |  | 328 820 |  | 328 820 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p180-t446 pages=180 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7321,10 +7151,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 48 000 000 |  | 48 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p180-t588 pages=180 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7348,10 +7176,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
-
-<!-- tableau id=p181-t407 pages=181-182 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
+<!-- tableau id=p181-t407 pages=181-182 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2019 | Chiffrage initial 2020 | Chiffrage actualisé 2020 |
 | --- | --- | --- | --- |
@@ -7371,10 +7198,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
 <!-- p. 182 -->
 <!-- entete-page: 182 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p182-t584 pages=182-183 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p182-t584 pages=182-183 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif 2019 | Chiffrage initial 2020 | Chiffrage actualisé 2020 |
 | --- | --- | --- | --- |
@@ -7395,10 +7221,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p184-t272 pages=184 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7414,13 +7238,11 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | Total des crédits consommés |  | 0 | 919 602 269 | 919 602 269 | 0 | 899 558 212 | 899 558 212 |
 | Crédits ouverts - crédits consommés |  |  | \+11 833 423 | \+11 833 423 |  | \+2 874 561 | \+2 874 561 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p184-t546 pages=184 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7448,10 +7270,8 @@ Le montant des crédits ouverts en LFI s’élève donc à 852,99 M€ en AE et
 
 78,4 M€ en AE et 76,9 M€ en CP de crédits complémentaires ont été ouverts au total en 2021 sur le programme 131, dont 48 M€ par LFR et 21 M€ par décret de dépenses accidentelles, soit 69 M€ de crédits complémentaires pour renforcer le soutien au secteur de la création artistique fragilisé par la crise sanitaire.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p185-t240 pages=185 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7471,7 +7291,7 @@ Une levée totale des crédits mis en réserve, à hauteur de 28,24 M€ en AE 
 ### CONTRATS DE PLAN ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p186-t249 pages=186 -->
-Génération 2015 - 2020
+- **Titre** : Génération 2015 - 2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2020 › Autorisations d'engagement | Prévision 2020 › Crédits de paiement | Consommation 2020 › Autorisations d'engagement | Consommation 2020 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7481,7 +7301,7 @@ Génération 2015 - 2020
 <!-- /tableau -->
 
 <!-- tableau id=p186-t418 pages=186 -->
-Génération 2007 - 2014
+- **Titre** : Génération 2007 - 2014
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2020 › Autorisations d'engagement | Prévision 2020 › Crédits de paiement | Consommation 2020 › Autorisations d'engagement | Consommation 2020 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7518,7 +7338,7 @@ Les CP ont permis de clôturer les opérations du Centre régional de la Photogr
 ### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p187-t368 pages=187 -->
-Génération 2019 - 2022
+- **Titre** : Génération 2019 - 2022
 
 | Action / Opérateur Territoire | Rappel du montant contractualisé | Prévision 2020 › Autorisations d'engagement | Prévision 2020 › Crédits de paiement | Consommation 2020 › Autorisations d'engagement | Consommation 2020 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7535,10 +7355,8 @@ Une seule opération a donné lieu à une consommation de crédits en 2020, il s
 <!-- p. 188 -->
 <!-- entete-page: 188 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p188-t157 pages=188 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -7548,10 +7366,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 10 552 554 | dont CP consommés en 2020 sur engagements 2020 (P4) | 876 802 040 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p188-t372 pages=188 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7625,10 +7441,8 @@ L’estimation des CP sur engagements non couverts au 31 décembre 2020 s’él�
 
 ### ACTION
 
-### 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p190-t242 pages=190 -->
-01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7656,10 +7470,8 @@ Les crédits de l’action 1 ont été abondés en cours de gestion par :
 
 Au total, le montant des crédits ouverts au titre de l’action 01 pour 2020 s’élevait à 803,27  M€ en AE et 779,16 M€ en CP. Une partie des crédits ouverts a fait l’objet d’un redéploiement vers les actions 2 et 6 pour financer des mesures d’urgence dans le cadre de la crise sanitaire
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p190-t709 pages=190-191 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7979,10 +7791,8 @@ Les dépenses de dotation en fonds propres versées aux opérateurs s’élèven
 
 ### ACTION
 
-### 02 – Soutien à la création, à la production et à la diffusion des arts visuels
-
 <!-- tableau id=p201-t709 pages=201 -->
-02 – Soutien à la création, à la production et à la diffusion des arts visuels
+- **Titre** : 02 – Soutien à la création, à la production et à la diffusion des arts visuels
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8011,10 +7821,8 @@ Au total, le montant des crédits ouverts au titre de l’action 02 pour 2020 s�
 
 17,53 M€ en AE et 4,7 M€ en CP de l’action 01 ont été redéployés vers l’action 02.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p202-t446 pages=202 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8243,10 +8051,8 @@ Les dépenses exécutées sur cette catégorie, d’un montant de 0,29 M€ en 
 
 ### ACTION
 
-### 06 – Soutien à l'emploi et structurations des professions
-
 <!-- tableau id=p209-t328 pages=209 -->
-06 – Soutien à l'emploi et structurations des professions
+- **Titre** : 06 – Soutien à l'emploi et structurations des professions
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8262,10 +8068,8 @@ Au total, le montant des crédits ouverts au titre de l’action 06 pour 2020 s�
 
 Par ailleurs, 6,92 M€ en AE et 6,77 M€ en CP ont été redéployés de l’action 01 vers l’action 06.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p209-t604 pages=209 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8361,10 +8165,8 @@ Les dépenses se répartissent ainsi :
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p212-t226 pages=212-213 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8451,10 +8253,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p214-t190 pages=214 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8501,19 +8301,17 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | Prévision 2020 | 241 | 3 360 | 13 | 0 | 5 | 0 |
 | + | Réalisation 2020 | 233 | 3 229 | 236 | 79 | 17 | 0 |
 
-* Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
+- **Note** : * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p214-t651 pages=214 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
 | Emplois sous plafond 2020 * | 3 360 | 3 229 |
 
-* Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
+- **Note** : * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
 
 <!-- tableau id=p214-t726 pages=214 -->
@@ -8556,10 +8354,9 @@ L’action du CND s’est inscrite dans le contrat de performance conclu pour la
 
 En termes de politique immobilière, l’établissement est toujours confronté à une problématique complexe au regard de la détérioration croissante de ses façades en béton sur le site de Pantin. L’établissement a notamment collaboré avec la DDFIP Seine Saint-Denis en vue de l’évaluation de la valeur vénale du bâtiment, propriété de la Ville de Pantin, en vue d’une potentielle acquisition par l’État en amont des travaux de réhabilitation des façades. De nouvelles réunions de négociations se sont tenues avec la Ville de Pantin au cours de l’année. De nouveaux filets de protection ont été installés sur les façades en fin d’année.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p216-t303 pages=216 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p216-t303 pages=216 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8601,10 +8398,8 @@ Enfin, sur le programme 224 « Transmission des savoirs et démocratisation de 
 
 Plusieurs transferts de crédits d’intervention ont enfin été réalisés par la DRAC Auvergne Rhône-Alpes au titre du financement de plusieurs événements et programmes de formation, pour un montant global de 36 k€ en AE=CP.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p217-t254 pages=217 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -8655,10 +8450,9 @@ Patricia Barbizet a été nommée le 24 mars 2016 présidente du Conseil d’adm
 
 Le contrat d’objectifs et de performance de l’établissement couvre la période 2017-2020. Le prochain contrat d’objectifs et de performance devra intégrer des indicateurs propres à l’Orchestre de Paris.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p218-t695 pages=218-219 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p218-t695 pages=218-219 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8716,10 +8510,9 @@ Enfin, un transfert de crédits d’intervention pour 28 k€ en AE=CP a par ail
 
 Avertissement Le compte financier de l’opérateur n’a pas pu être voté par son Conseil d’Administration avant la date de rédaction du présent RAP. Les données sont donc provisoires. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p220-t214 pages=220 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p220-t214 pages=220 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -8736,13 +8529,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 935 | 2 336 | Résultat : perte |  |  |
 | Total : équilibre du CR | 114 794 | 100 203 | Total : équilibre du CR | 114 794 | 100 203 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p220-t508 pages=220 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p220-t508 pages=220 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -8754,7 +8546,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 15 223 | 18 006 | Total des ressources | 14 867 | 22 277 |
 | Augmentation du fonds de roulement |  | 4 270 | Diminution du fonds de roulement | 356 |  |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
 Le résultat de l’année 2020 s’établit à 2,336 M€. Malgré la crise sanitaire, il s’avère supérieur de +1,401 M€ aux prévisions initiales.
@@ -8774,10 +8566,9 @@ Il est à noter que l’écart entre les données figurant dans la section « F
 
 - Dans la section « Financement abrégé », par l’inscription de financements complémentaires, dont ceux issus de l’appel à projet TIGRE.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p221-t371 pages=221 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p221-t371 pages=221 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -8788,10 +8579,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 95 974 | 113 611 | 74 158 | 93 138 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-<!-- tableau id=p221-t531 pages=221 unite="(en milliers d'euros)" -->
+<!-- tableau id=p221-t531 pages=221 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 89 927 | 77 534 |
@@ -8808,16 +8601,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 1 061 | 8 029 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 0 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
 <!-- p. 222 -->
 <!-- entete-page: 222 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p222-t142 pages=222 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p222-t142 pages=222 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8836,13 +8628,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 50 460 | 42 745 | 49 728 | 0 | 0 | 2 569 | 13 223 | 95 774 | 113 411 |
 | + | Compte financier * | 46 106 | 25 210 | 32 773 | 0 | 0 | 2 841 | 14 258 | 74 158 | 93 138 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p222-t439 pages=222 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p222-t439 pages=222 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -8856,10 +8647,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 1 061 | 4 902 |
 | Total des besoins | 1 061 | 123 423 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-<!-- tableau id=p222-t630 pages=222 unite="(en milliers d'euros)" -->
+<!-- tableau id=p222-t630 pages=222 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 1 061 | 8 029 |
@@ -8872,7 +8665,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 1 061 | 123 423 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
 <!-- p. 223 -->
@@ -8902,10 +8695,8 @@ L’écart entre les données figurant dans la section « Financement de l’É
 
 - Par l’inscription en compte de tiers de la participation au remboursement de l’avance Pleyel.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p223-t578 pages=223 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -8969,10 +8760,9 @@ Le conseil d’administration du Cnap a également été renouvelé par arrêté
 
 Un quatrième contrat d’objectifs et de performance a été adopté par le conseil d’administration le 28 juin 2019. Il décline les nouvelles orientations du Centre, fixées par le décret statutaire du 23 avril 2015. La période couverte (2019-2022) en fait néanmoins un contrat de transition qui vise à l’installation de l’ensemble des bureaux et réserves d’œuvres de l’établissement sur le futur site de Pantin (93).
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p225-t239 pages=225 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p225-t239 pages=225 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9027,10 +8817,8 @@ Sur le programme 175 « Patrimoine », l’établissement a bénéficié d’u
 
 Enfin, sur le programme 224 « Transmission des savoirs et démocratisation de la culture », l’établissement a bénéficié d’un transfert pour la mise en œuvre de deux projets en faveur de la généralisation de l’éducation artistique et culturelle (+25 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p226-t304 pages=226 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -9072,10 +8860,9 @@ Afin de trouver les conditions de sa diffusion, l’établissement s’est par a
 
 Eric Ruf a été nommé administrateur général de la Comédie-Française en conseil des ministres le 16 juillet 2014, sur proposition de la ministre de la Culture. Il a été renouvelé pour un second mandat, le 19 juillet 2020, par décret du président de la République.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p227-t457 pages=227 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p227-t457 pages=227 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9111,10 +8898,9 @@ Enfin, il a bénéficié de transferts de crédits issus du dispositif « Pacte
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p228-t336 pages=228 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p228-t336 pages=228 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -9131,13 +8917,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 333 | Résultat : perte |  |  |
 | Total : équilibre du CR | 37 169 | 35 429 | Total : équilibre du CR | 37 169 | 35 429 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p228-t630 pages=228 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p228-t630 pages=228 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -9149,7 +8934,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 6 376 | 5 166 | Total des ressources | 677 | 1 435 |
 |  |  |  | Diminution du fonds de roulement | 5 699 | 3 731 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 229 -->
@@ -9179,10 +8964,9 @@ Il est à noter que l’écart entre les données de financements figurant dans 
 
 - Sur le tableau de financement abrégé, et la ligne financement de l’actif, par la comptabilisation des seuls financements destinés à l’EPIC, et par l’inscription des 317 k€ issus de l’appel à projets TIGRE.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p229-t583 pages=229 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p229-t583 pages=229 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -9193,13 +8977,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 43 804 | 45 017 | 36 092 | 36 291 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 113 | 113 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 230 -->
 <!-- entete-page: 230 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
-<!-- tableau id=p230-t130 pages=230 unite="(en milliers d'euros)" -->
+<!-- tableau id=p230-t130 pages=230 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 35 180 | 29 152 |
@@ -9216,13 +9002,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 8 123 | 4 538 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p230-t395 pages=230 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p230-t395 pages=230 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9239,13 +9024,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 30 264 | 9 432 | 8 944 | 0 | 0 | 4 107 | 5 808 | 43 804 | 45 017 |
 | + | Compte financier * | 28 039 | 4 831 | 4 878 | 0 | 0 | 3 223 | 3 374 | 36 092 | 36 291 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p230-t642 pages=230 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p230-t642 pages=230 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -9259,13 +9043,15 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 10 569 | 10 694 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 231 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 231 -->
 
-<!-- tableau id=p231-t128 pages=231 unite="(en milliers d'euros)" -->
+<!-- tableau id=p231-t128 pages=231 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -9278,7 +9064,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 9 775 | 8 197 |
 | Total des financements | 10 569 | 10 694 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Les dépenses ont été exécutées à hauteur de 82 % en AE et 81 % en CP. Si les destinations EAC et monuments historiques connaissent une exécution proche du prévisionnel (respectivement -4 et -3 k€), la crise conduit à une sous-exécution :
@@ -9293,10 +9079,8 @@ Ces dernières couvrent pour partie une baisse de recettes propres de -6,618 M�
 
 Avec un solde -4,538 M€ malgré les efforts de l’ensemble du théâtre, la comptabilité budgétaire rend davantage compte de la situation de l’établissement en 2020. Ce déficit, ainsi qu’un solde d’opérations pour compte de tiers de -2,5 M€ conduisent ainsi à un prélèvement sur trésorerie de -7 M€. Celle-ci s’établit à 17 M€, à mettre en regard des 15 M€ d’investissements à prévoir entre 2022 et 2024.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p231-t620 pages=231 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -9339,10 +9123,9 @@ Olivier Leymarie a été nommé directeur général de l’association en décem
 
 Le quatrième contrat de performance de l’ensemble a été signé le 3 juin 2019 et couvre la période 2019-2022.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p232-t706 pages=232-233 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p232-t706 pages=232-233 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9365,10 +9148,8 @@ En investissement, sur ce même programme, l’écart entre les crédits votés 
 
 Enfin, sur le programme 224 « Transmission des savoirs et démocratisation de la culture », l’établissement a bénéficié de crédits d’intervention visant à soutenir ses actions éducatives et culturelles (+40 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p233-t444 pages=233 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -9416,10 +9197,9 @@ Didier Fusillier, nommé président de l’EPPGHV en juin 2015, a été renouvel
 
 En parallèle du processus de renouvellement, un nouveau contrat d’objectifs et de performance (COP) couvrant la période 2020-2024 a été élaboré, approuvé par le conseil d’administration du 2 décembre 2020. En lien, un nouvel accord d’intéressement couvrant la période 2020-2022 a été signé le 3 septembre 2020.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p235-t227 pages=235 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p235-t227 pages=235 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9463,10 +9243,9 @@ Par ailleurs, sur le programme 224 « Transmission des savoirs et démocratisat
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p236-t205 pages=236 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p236-t205 pages=236 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -9483,13 +9262,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 334 | Résultat : perte | 190 |  |
 | Total : équilibre du CR | 47 044 | 41 039 | Total : équilibre du CR | 47 044 | 41 039 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p236-t499 pages=236 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p236-t499 pages=236 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -9501,7 +9279,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 7 118 | 3 808 | Total des ressources | 5 324 | 6 066 |
 | Augmentation du fonds de roulement |  | 2 258 | Diminution du fonds de roulement | 1 794 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 s’établit à +334 k€. Il s’avère, contre toute attente, supérieur de 523 k€ aux prévisions initiales et surtout largement positif, malgré les incertitudes liées aux évolutions de la situation sanitaire et les contraintes de sécurité qui faisaient anticiper à l’établissement un résultat de -5,083 M€ au stade du BR1 en juillet 2020 puis de -472 k€ au stade du BR2 en décembre 2020.
@@ -9521,10 +9299,9 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 
 - Sur le financement de l’actif par l’État, par une fongibilité interne du fonctionnement vers l’investissement de +1 M€ sur la subvention pour le programme Micro-Folie, et l’inscription des financements de la préfecture d’Île-de-France au titre du FNADT pour 607 k€.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p237-t441 pages=237 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p237-t441 pages=237 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -9535,10 +9312,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 46 387 | 47 073 | 34 792 | 34 165 |
 | dont contributions employeur au CAS pensions | 81 | 81 | 89 | 89 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p237-t601 pages=237 unite="(en milliers d'euros)" -->
+<!-- tableau id=p237-t601 pages=237 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 46 718 | 36 673 |
@@ -9555,16 +9334,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 2 507 |
 | Solde budgétaire (déficit) (D2 = B – C) | 354 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 238 -->
 <!-- entete-page: 238 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p238-t176 pages=238 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p238-t176 pages=238 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9581,13 +9359,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 12 852 | 27 265 | 27 292 | 0 | 0 | 6 270 | 6 929 | 46 387 | 47 073 |
 | + | Compte financier * | 12 990 | 17 206 | 17 404 | 0 | 0 | 4 596 | 3 771 | 34 792 | 34 165 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p238-t435 pages=238 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p238-t435 pages=238 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -9601,10 +9378,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 2 540 |
 | Total des besoins | 354 | 4 170 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p238-t626 pages=238 unite="(en milliers d'euros)" -->
+<!-- tableau id=p238-t626 pages=238 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 2 507 |
@@ -9617,7 +9396,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 354 | 0 |
 | Total des financements | 354 | 4 170 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 239 -->
@@ -9643,10 +9422,8 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 
 - Sur les autres financements de l’État, par l’inscription des dotations en fonds propre du programme 131, de l’ensemble des crédits du programme 224, et du financement de la préfecture d’Ile-de-France au titre du FNADT.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p239-t596 pages=239 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -9689,10 +9466,9 @@ Romane Sarfati a été renouvelée dans ses fonctions de directrice générale d
 
 Le COP de l’établissement, qui couvre la période 2019-2021, a été validé par le conseil d’administration du 14 décembre 2018 et est en cours d’exécution.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p240-t703 pages=240-241 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p240-t703 pages=240-241 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9727,10 +9503,9 @@ Enfin, l’établissement a bénéficié d’une subvention d’investissement d
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p241-t546 pages=241 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p241-t546 pages=241 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -9747,16 +9522,15 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 116 |  | Résultat : perte |  | 520 |
 | Total : équilibre du CR | 7 781 | 6 926 | Total : équilibre du CR | 7 781 | 6 926 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 242 -->
 <!-- entete-page: 242 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p242-t142 pages=242 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p242-t142 pages=242 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -9768,7 +9542,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 1 468 | 2 208 | Total des ressources | 922 | 1 352 |
 |  |  |  | Diminution du fonds de roulement | 547 | 856 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 s’établit à -520 k€. Il est inférieur aux prévisions initiales (-636 k€) en raison de la crise sanitaire. En effet, la baisse des charges (-739 k€) et le versement de subventions exceptionnelles pour 540 k€ au global ne parviennent pas à compenser les pertes importantes (-1,9 M€) liées à la mise en arrêt de l’activité, notamment de production.
@@ -9783,10 +9557,9 @@ Il est à noter que l’écart entre les données de financements figurant dans 
 
 - Sur le tableau de financement abrégé, et la ligne financement de l’actif, par la valorisation des œuvres acquises par l’établissement pour le compte de l’État (+709 k€).
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p242-t581 pages=242 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p242-t581 pages=242 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -9797,13 +9570,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 8 814 | 8 463 | 7 945 | 7 848 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 38 | 38 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 243 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 243 -->
 
-<!-- tableau id=p243-t130 pages=243 unite="(en milliers d'euros)" -->
+<!-- tableau id=p243-t130 pages=243 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 6 934 | 5 845 |
@@ -9820,13 +9595,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 547 | 1 111 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p243-t382 pages=243 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p243-t382 pages=243 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9845,13 +9619,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 3 028 | 4 346 | 3 968 | 0 | 0 | 1 441 | 1 468 | 8 814 | 8 463 |
 | + | Compte financier * | 2 887 | 3 862 | 3 708 | 0 | 0 | 1 196 | 1 253 | 7 945 | 7 848 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p243-t645 pages=243 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p243-t645 pages=243 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -9865,13 +9638,15 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 1 047 | 1 687 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 244 -->
 <!-- entete-page: 244 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
-<!-- tableau id=p244-t141 pages=244 unite="(en milliers d'euros)" -->
+<!-- tableau id=p244-t141 pages=244 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -9884,7 +9659,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 1 299 |
 | Total des financements | 1 047 | 1 687 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Les dépenses ont été exécutées à hauteur de 90 % en AE et 93 % en CP. On note ainsi :
@@ -9907,10 +9682,8 @@ Ce solde budgétaire de -1,111 M€ contribue pour grande partie au prélèveme
 
 Il est à noter que l’écart entre les données de financements figurant dans la section «  Financement de l’État » et celles dans la section « Autorisations budgétaires », notamment sur le montant de SCSP, s’explique par le retard pris dans le titrage de la prime Covid.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p244-t715 pages=244-245 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -9963,10 +9736,9 @@ Jean-Yves Larrouturou a été nommé président du conseil d’administration de
 
 La réouverture de l’établissement au printemps 2017 et la stabilisation de son nouveau modèle économique et artistique au cours des dernières années vont permettre la rédaction d’un premier contrat d’objectifs et de performance qui devrait être adopté début 2021 pour le prochain mandat de direction.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p246-t345 pages=246 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p246-t345 pages=246 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10012,10 +9784,9 @@ Des transferts de crédits d’intervention (pour 295 k€ en AE=CP) permettront
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p247-t245 pages=247 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p247-t245 pages=247 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -10032,13 +9803,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 1 229 | Résultat : perte | 283 |  |
 | Total : équilibre du CR | 20 554 | 16 772 | Total : équilibre du CR | 20 554 | 16 772 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p247-t539 pages=247 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p247-t539 pages=247 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -10050,7 +9820,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 1 633 | 317 | Total des ressources | 318 | 2 445 |
 | Augmentation du fonds de roulement |  | 2 128 | Diminution du fonds de roulement | 1 315 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 s’établit à 1,229 M€. Malgré la crise sanitaire, il s’avère très supérieur (+1,512 M€) aux prévisions initiales qui envisageaient un déficit de -0,28 M€.
@@ -10066,10 +9836,9 @@ Il passe ainsi de 374 k€ au BI à 3,694 M€. Après retraitement des crédit
 
 Il est à noter que l’écart entre les données de financement figurant dans la section «  Financement de l’État » et celles dans la section « Compte financier de l’opérateur » s’explique sur le compte de résultat, et la ligne SCSP, par l’inscription des seuls crédits de fonctionnement du programme 131 après déduction de la TVA, les autres crédits étant comptabilisés dans les autres ressources, hors des 290 k€ d’ « été culturel et apprenant » rattachés à l’exercice visé.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p248-t359 pages=248 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p248-t359 pages=248 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -10080,10 +9849,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 20 935 | 21 174 | 16 097 | 15 834 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p248-t519 pages=248 unite="(en milliers d'euros)" -->
+<!-- tableau id=p248-t519 pages=248 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 19 808 | 17 877 |
@@ -10100,16 +9871,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 2 543 |
 | Solde budgétaire (déficit) (D2 = B – C) | 1 335 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 249 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 249 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p249-t142 pages=249 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p249-t142 pages=249 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10126,13 +9896,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 30 264 | 9 432 | 8 944 | 0 | 0 | 4 107 | 5 808 | 43 804 | 45 016 |
 | + | Compte financier * | 9 950 | 5 679 | 5 573 | 0 | 0 | 468 | 311 | 16 097 | 15 834 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p249-t402 pages=249 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p249-t402 pages=249 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -10146,10 +9915,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 2 774 |
 | Total des besoins | 1 335 | 4 451 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p249-t593 pages=249 unite="(en milliers d'euros)" -->
+<!-- tableau id=p249-t593 pages=249 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 2 543 |
@@ -10162,7 +9933,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 1 335 | 0 |
 | Total des financements | 1 335 | 4 451 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 250 -->
@@ -10194,10 +9965,8 @@ Il est à noter que l’écart entre les données de financement figurant dans l
 
 - Sur la ligne Financements fléchés de l’État, par l’inscription de la dotation exceptionnelle de fonctionnement du programme 131.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p250-t628 pages=250 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -10245,10 +10014,9 @@ Un contrat de performance couvrant la période 2019-2021 a été présenté et a
 <!-- p. 252 -->
 <!-- entete-page: 252 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p252-t150 pages=252 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p252-t150 pages=252 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10284,10 +10052,9 @@ Enfin, l’établissement a bénéficié de crédits exceptionnels d’intervent
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p253-t205 pages=253 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p253-t205 pages=253 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -10304,13 +10071,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 685 | 6 258 |
 | Total : équilibre du CR | 228 732 | 183 154 | Total : équilibre du CR | 228 732 | 183 154 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p253-t499 pages=253 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p253-t499 pages=253 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -10322,7 +10088,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 28 011 | 11 912 | Total des ressources | 12 400 | 10 488 |
 |  |  |  | Diminution du fonds de roulement | 15 610 | 1 423 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 La crise sanitaire constitue le fait caractéristique majeur de cet exercice, en dépit d’un déficit comptable qui semble contenu à hauteur de -6,258 M€, grâce à l’inscription en produits à recevoir de la dotation consentie par l’État au titre du plan de Relance 2021, pour un montant de 41 M€ TTC.
@@ -10340,10 +10106,9 @@ Le fonds de roulement se trouve donc abondé à hauteur de +1,423 M€ pour s�
 
 Il est à noter que l’écart entre les données de financements figurant dans la section «  Financement de l’État » et celles dans la section « Compte financier de l’opérateur » s’explique sur le compte de résultat, et la ligne SCSP, par l’application de la TVA micro-réduite et l’inscription des crédits Relance 2021 en produits à recevoir.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p254-t359 pages=254 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p254-t359 pages=254 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -10354,10 +10119,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 274 734 | 234 261 | 192 763 | 178 793 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p254-t519 pages=254 unite="(en milliers d'euros)" -->
+<!-- tableau id=p254-t519 pages=254 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 218 836 | 105 784 |
@@ -10374,16 +10141,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 15 360 | 70 183 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 255 -->
 <!-- entete-page: PLR 2020 OPÉRATEURS Programme n° 131 Création 255 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p255-t142 pages=255 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p255-t142 pages=255 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10398,13 +10164,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 152 500 | 84 315 | 54 632 | 0 | 0 | 37 919 | 27 129 | 274 734 | 234 261 |
 | + | Compte financier * | 127 506 | 46 846 | 38 473 | 0 | 0 | 18 412 | 12 814 | 192 763 | 178 793 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p255-t380 pages=255 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p255-t380 pages=255 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -10418,10 +10183,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 34 903 | 119 312 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p255-t571 pages=255 unite="(en milliers d'euros)" -->
+<!-- tableau id=p255-t571 pages=255 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -10434,7 +10201,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 12 950 | 70 399 |
 | Total des financements | 34 903 | 119 312 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Au plan budgétaire, les dépenses ont été exécutées à hauteur de 70 % en AE et 76 % en CP. On note ainsi :
@@ -10458,10 +10225,8 @@ Le solde budgétaire présente ainsi un déficit record de -70,183 M€ qui con
 
 Il est cependant à noter que la variation de trésorerie, pour un montant de 119,312 M€, rend compte de l’année exceptionnelle qu’a connu l’établissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p256-t482 pages=256 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -10513,10 +10278,9 @@ En vue du renouvellement de la direction en 2021, différentes actions ont été
 
 Enfin, après trois années de travail entre l’établissement et le ministère de la Culture, un nouveau décret statutaire a été pris en Conseil d’État le 10 novembre 2020. Les apports principaux de ce nouveau décret statutaire sont les suivants : il priorise désormais la mission de soutien à la création chorégraphique et entérine le nom de l’établissement, appelé Chaillot – Théâtre national de la Danse.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p258-t279 pages=258 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p258-t279 pages=258 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10546,10 +10310,8 @@ En investissement sur ce même programme, l’écart de +421 k€ s’explique p
 
 Enfin, l’établissement a bénéficié d’une subvention exceptionnelle du programme 224 « Transmission des savoirs et démocratisation de la culture » au titre de l’été culturel et apprenant (+200 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p258-t721 pages=258-259 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -10601,10 +10363,9 @@ Il inscrit par ailleurs son action dans le cadre d’un contrat d’objectifs et
 <!-- p. 260 -->
 <!-- entete-page: 260 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p260-t176 pages=260 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p260-t176 pages=260 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10631,10 +10392,8 @@ Par ailleurs, sur le programme 224 « Transmission des savoirs et démocratisa
 
 L’établissement a par ailleurs bénéficié de transferts de crédits d’intervention du programme 224 «  Transmission des savoirs et démocratisation de la culture » en soutien au projet d’éducation artistique et culturelle « Mise au jardin » (+30 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p260-t635 pages=260 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -10682,10 +10441,9 @@ Le contrat d’objectifs et de performance (COP) couvre la période 2017-2020, c
 <!-- p. 262 -->
 <!-- entete-page: 262 Création Programme n° 131 OPÉRATEURS PLR 2020 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p262-t150 pages=262 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p262-t150 pages=262 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10709,10 +10467,8 @@ En investissement sur ce même programme, l’écart de +762 k€ entre les cré
 
 Par ailleurs, l’établissement a bénéficié de subventions de fonctionnement du programme 224 « Transmission des savoirs et démocratisation de la culture » d’un montant total de 200 k€ au titre de « l’été culturel et apprenant ».
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p262-t533 pages=262 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -10757,10 +10513,9 @@ L’établissement est dirigé par Stanislas Nordey, nommé par décret du prés
 
 Enfin, l’établissement inscrivait son action dans le cadre d’un contrat d’objectifs et de performance couvrant la période 2016-2019, dont le renouvellement a été suspendu par la crise sanitaire et qui sera relancé courant 2021.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p263-t660 pages=263 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p263-t660 pages=263 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10804,10 +10559,8 @@ Par ailleurs, sur le programme 224 « Transmission des savoirs et démocratisati
 
 - Des bourses du Fonds national d’aides d’urgence annuelles Culture (+4 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p264-t494 pages=264 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -11069,7 +10822,7 @@ Enfin, le ministère de la Culture mène par ailleurs des actions concrètes en 
 ### INDICATEUR    mission 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p274-t274 pages=274 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11127,7 +10880,7 @@ Cependant, ces taux d’insertion cachent des disparités de situations d’empl
 ### INDICATEUR mission 2.1 – Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle
 
 <!-- tableau id=p275-t520 pages=275 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11156,7 +10909,7 @@ Le mode de calcul de cet indicateur s'appuie sur l'enquête nationale quantitati
 ### INDICATEUR 2.2 – Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p276-t158 pages=276 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11213,7 +10966,7 @@ Dans le contexte de la crise sanitaire, la mesure de cet indicateur pour l’ann
 ### INDICATEUR 3.1 – Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p277-t209 pages=277 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11231,7 +10984,7 @@ NB : avant 2016, les données relatives aux effectifs gérés étaient précis�
 ### INDICATEUR 3.2 – Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p277-t448 pages=277 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11267,7 +11020,7 @@ Sources des données : service des ressources humaines
 ### INDICATEUR 3.3 – Ratio d'efficience bureautique
 
 <!-- tableau id=p278-t182 pages=278 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11298,7 +11051,7 @@ Conformément au mode de calcul interministériel, ne sont pas pris en compte le
 ### INDICATEUR 3.4 – Efficience de la gestion immobilière
 
 <!-- tableau id=p278-t489 pages=278 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11327,7 +11080,7 @@ En 2018 et 2019, le ratio est calculé sur la base des dépenses d’entretien �
 ### INDICATEUR 3.5 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p279-t163 pages=279 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11345,7 +11098,7 @@ Source des données : service des ressources humaines. NB : le résultat de cet 
 ### INDICATEUR 3.6 – Indicateur transversal d'efficience de la fonction achats
 
 <!-- tableau id=p279-t401 pages=279 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11423,10 +11176,8 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p282-t262 pages=282 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11447,10 +11198,8 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 | Total des AE consommées |  | 650 091 504 | 215 097 201 | 2 414 500 | 273 834 854 | 11 345 026 | 1 152 783 084 |  |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p282-t570 pages=282-283 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11476,10 +11225,8 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p283-t347 pages=283 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11497,10 +11244,8 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 | Total des AE consommées |  | 707 330 283 | 221 260 873 | 43 446 384 | 255 046 989 | 7 826 266 |  | 1 234 910 795 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p283-t598 pages=283 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11521,10 +11266,8 @@ Compte tenu des circonstances particulières liées de la crise sanitaire, la DA
 <!-- p. 284 -->
 <!-- entete-page: 284 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p284-t225 pages=284 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2019 | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Consommées* en 2020 | Crédits de paiement › Consommés* en 2019 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Consommés* en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11550,13 +11293,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+10 842 012 |  |  | \+20 450 523 |  |
 | Total* | 1 234 910 795 | 1 170 800 663 | 1 152 783 084 | 1 189 050 053 | 1 174 439 881 | 1 154 979 206 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p284-t658 pages=284 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2019 | Autorisations d'engagement › Prévues en LFI pour 2020 | Autorisations d'engagement › Ouvertes en 2020 | Crédits de paiement › Ouverts en 2019 | Crédits de paiement › Prévus en LFI pour 2020 | Crédits de paiement › Ouverts en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11570,10 +11311,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p285-t263 pages=285 -->
-ARRÊTÉS DE RATTACHEMENT DE ADP
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE ADP
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11592,10 +11331,8 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 | Total | 27 576 | 195 746 | 27 576 | 195 746 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p285-t539 pages=285 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11612,10 +11349,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 <!-- p. 286 -->
 <!-- entete-page: 286 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2020 -->
 
-### ARRÊTÉS DE REPORT D'AENE
-
 <!-- tableau id=p286-t136 pages=286 -->
-ARRÊTÉS DE REPORT D'AENE
+- **Titre** : ARRÊTÉS DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11623,10 +11358,8 @@ ARRÊTÉS DE REPORT D'AENE
 | Total |  | 345 228 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p286-t264 pages=286 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11634,10 +11367,8 @@ ARRÊTÉS DE REPORT DE FDC
 | Total | 32 068 | 1 771 885 | 32 068 | 5 940 380 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p286-t392 pages=286 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11645,10 +11376,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 10 196 002 |  | 11 328 674 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p286-t520 pages=286 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11657,10 +11386,8 @@ DÉCRETS DE TRANSFERT
 | Total |  | 1 094 350 |  | 808 150 | 1 133 538 |  | 1 133 538 |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p286-t661 pages=286 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11672,10 +11399,8 @@ DÉCRETS DE VIREMENT
 <!-- p. 287 -->
 <!-- entete-page: PLR 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 287 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p287-t136 pages=287 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11684,10 +11409,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 10 000 000 |  | 10 000 000 | 6 719 876 | 13 563 030 | 6 719 876 | 13 324 258 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p287-t277 pages=287 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11701,10 +11424,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p288-t272 pages=288 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11724,15 +11445,13 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 650 091 504 | 502 691 580 | 1 152 783 084 | 650 091 504 | 504 887 702 | 1 154 979 206 |
 | Crédits ouverts - crédits consommés |  | \+1 120 335 | \+16 897 244 | \+18 017 578 | \+1 120 335 | \+18 340 340 | \+19 460 675 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 Total des autorisations de fongibilité asymétrique délivrées au programme : 524 337 €.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p288-t626 pages=288 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11829,10 +11548,8 @@ La loi de finances rectificative n° 2020-1473 du 30 novembre 2020 de finances r
 
 - l’arrêté du 7 février 2020 portant report de crédits a ouvert 32 068 € en AE et en CP au titre du report des crédits de fonds de concours.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p290-t444 pages=290 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11844,10 +11561,9 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p290-t664 pages=290 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p290-t664 pages=290 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2019 (1) | Réalisation 2019 (2) | LFI +LFR 2020 (3) | Transferts de gestion 2020 (4) | Réalisation 2020 (5) | Écart à LFI +LFR 2020 (après transferts de gestion) (5 - (3 +4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11861,7 +11577,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- p. 291 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 291 -->
 
-<!-- tableau id=p291-t128 pages=291 unite="(en ETPT)" -->
+<!-- tableau id=p291-t128 pages=291 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2020 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2019 sur 2020 | dont impact du schéma d'emplois 2020 sur 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1005 – Filière administrative | 0,00 | -79,00 | -31,92 | -27,74 | \+28,03 | -55,77 |
@@ -11873,10 +11591,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 La colonne 4 "Transferts de gestion 2020" inclut le transfert sortant de 12 ETPT vers le programme 217 «  Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » correspondant aux agents du ministère de la transition écologique et solidaire (MTES) mis à disposition au sein de la mission interministérielle pour la qualité des constructions publiques (MIQCP) en grande partie et de façon résiduelle dans les unités départementales de l'architecture et du patrimoine (UDAP) et Écoles d’architecture.
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p291-t393 pages=291 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p291-t393 pages=291 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11893,10 +11610,8 @@ Cette sur-exécution est essentiellement liée au contexte de la crise sanitaire
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
 <!-- tableau id=p291-t695 pages=291 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | ETP au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11939,10 +11654,8 @@ Focus MAD CAPA et RMN GP
 
 Ce travail de fiabilisation a débouché sur une rectification pérenne des emplois inscrits au projet annuel de performance du projet de loi de finance pour 2021. L’exécution 2021 sera donc cohérente avec les plafonds inscrits en LFI 2021
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p292-t533 pages=292 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -11958,10 +11671,8 @@ Nombre d’apprentis pour l’année scolaire 2019-2020 :  158
 <!-- p. 293 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 293 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p293-t136 pages=293 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2019 | Prévision LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- |
@@ -11980,10 +11691,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FdC et AdP prévus en titre 2 |  |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p293-t406 pages=293 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p293-t406 pages=293 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -12041,10 +11751,8 @@ Le rebasage des dépenses au profil atypique de l’année 2020 – hors GIPA �
 
 - remboursements de mises à disposition sortantes et d’indus sur rémunérations (-4 290 066 euros).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p294-t420 pages=294 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12056,10 +11764,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts moyens d'entrée et de sortie indiqués ci-dessus correspondent aux coûts réalisés lors de l'exercice budgétaire 2020 dans chacune des catégories d'emplois.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p294-t608 pages=294-295 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2020 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12082,10 +11788,8 @@ L’enveloppe de crédits catégoriels de 8,37 M€ demandée en LFI 2020 a ét
 
 Sur cette enveloppe globale, 1,3 M€ de crédits catégoriels ont été réservés et transférés en gestion aux établissements publics rémunérant des fonctionnaires sur T3 afin de permettre la prise en charge du coût des remontées de socles dans ces établissements. Ce transfert a été consolidé en base dans le PLF 2021.
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p295-t432 pages=295 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -12139,7 +11843,7 @@ Les achats de prestations hors T2 destinés à compléter l’infrastructure ont
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p297-t152 pages=297 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2017 et années précédentes › AE | 2017 et années précédentes › CP | 2018 Exécution › AE | 2018 Exécution › CP | 2019 Exécution › AE | 2019 Exécution › CP | 2020 Prévision › AE | 2020 Prévision › CP | 2020 Exécution › AE | 2020 Exécution › CP | 2021 Prévision PAP 2021 › AE | 2021 Prévision PAP 2021 › CP | 2022 et années suivantes › AE | 2022 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12149,7 +11853,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p297-t286 pages=297 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -12160,7 +11864,7 @@ Coût détaillé par nature (en millions d'euros)
 ### GAINS DU PROJET
 
 <!-- tableau id=p297-t419 pages=297 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -12176,7 +11880,7 @@ Des gains sont attendus sur ce projet à partir de 2021. L’évaluation des gai
 ### CONTRATS DE PLAN ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p297-t646 pages=297 -->
-Génération 2015 - 2020
+- **Titre** : Génération 2015 - 2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2020 › Autorisations d'engagement | Prévision 2020 › Crédits de paiement | Consommation 2020 › Autorisations d'engagement | Consommation 2020 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12212,7 +11916,7 @@ Sur l’action 2 :
 ### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p298-t428 pages=298 -->
-Génération 2019 - 2022
+- **Titre** : Génération 2019 - 2022
 
 | Action / Opérateur Territoire | Rappel du montant contractualisé | Prévision 2020 › Autorisations d'engagement | Prévision 2020 › Crédits de paiement | Consommation 2020 › Autorisations d'engagement | Consommation 2020 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12233,10 +11937,8 @@ En 2020, plusieurs opérations au titre des contrats de convergence et de transf
 <!-- p. 299 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 299 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p299-t157 pages=299 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -12246,10 +11948,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 16 928 938 | dont CP consommés en 2020 sur engagements 2020 (P4) | 475 101 813 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p299-t372 pages=299 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12305,10 +12005,8 @@ Les restes à payer s’élèvent à 108,41 M€. A titre d’exemples, les res
 
 ### ACTION
 
-### 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p301-t242 pages=301 -->
-01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
+- **Titre** : 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12316,10 +12014,8 @@ Les restes à payer s’élèvent à 108,41 M€. A titre d’exemples, les res
 | d'enseignement supérieur et insertion professionnelle |  | 256 141 152 | 256 141 152 |  | 230 889 801 | 230 889 801 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p301-t395 pages=301 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -12405,7 +12101,7 @@ L’exécution de la subvention pour charges de service public par établissemen
 Après ré-imputation des 5,8 M€ en CP exécutés à tort sur l’action 7, les dépenses d’investissement de catégorie 51 sur l’action 1 s’élèvent en réalité à 25,22 M€ en AE et 7,69 M€ en CP.
 
 <!-- tableau id=p303-t236 pages=303 -->
-La répartition est la suivante :
+- **Titre** : La répartition est la suivante :
 
 | Dépenses d'investissement (cat. 51) (en €) | Exécution 2020 › AE | Exécution 2020 › CP |
 | --- | --- | --- |
@@ -12460,7 +12156,7 @@ Dans le même temps, les circonstances et ces dispositifs exceptionnels explique
 En revanche : 6 400 € en AE et en CP ont été exécutés en dépenses de catégorie 32 alors qu’il s’agissait de dépenses de catégorie 61 ; et 1,75 M€ en AE et en CP ont été exécutés à tort en dépenses d’intervention hors bourses alors qu’il s’agissait de dépenses de catégorie 61.
 
 <!-- tableau id=p304-t416 pages=304 -->
-Après retraitements des erreurs d’imputations comptables, le montant des dépenses de transferts aux ménages (catégorie 61) s’élève en réalité à 34 M€ en AE et en CP. La répartition est la suivante :
+- **Titre** : Après retraitements des erreurs d’imputations comptables, le montant des dépenses de transferts aux ménages (catégorie 61) s’élève en réalité à 34 M€ en AE et en CP. La répartition est la suivante :
 
 | Dépenses d'intervention de catégorie 61 en € | LFI 2020 › AE=CP | Exécution 2020 › AE | Exécution 2020 › CP |
 | --- | --- | --- | --- |
@@ -12503,7 +12199,7 @@ Il convient de retrancher 1,75 M€ en AE et en CP exécutés par erreur en dé
 Par ailleurs, -6,49 M€ en AE et en CP ont été exécutés par erreur en dépenses de catégorie 61 alors qu’il s’agissait de dépenses d’intervention hors bourses. Ce montant en négatif correspond au reversement en 2020 de la part de Maison des artistes (MDA) et de l’association pour la gestion de la sécurité sociale des auteurs (AGESSA) des crédits non consommés en 2019 au titre de la compensation de la hausse de la CSG pour les artistes-auteurs.
 
 <!-- tableau id=p305-t504 pages=305 -->
-Le montant réel des dépenses d’intervention hors bourses s’élève ainsi 47,19 M€ en AE et 44,91 M€ en CP. La répartition est la suivante :
+- **Titre** : Le montant réel des dépenses d’intervention hors bourses s’élève ainsi 47,19 M€ en AE et 44,91 M€ en CP. La répartition est la suivante :
 
 | Dépenses d'intervention hors bourses en € | LFI 2020 › AE | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP |
 | --- | --- | --- | --- | --- |
@@ -12579,7 +12275,7 @@ A l’échelle déconcentrée, le ministère de la Culture soutient les opérati
 ### Dotations en fonds propres : 10,5 M€ en AE et 10,34 M€ en CP
 
 <!-- tableau id=p307-t358 pages=307 -->
-La subvention versée aux Écoles d’ESC s’élève à 10,50 M€ en AE et 10,34 M€ en CP. La répartition est la suivante :
+- **Titre** : La subvention versée aux Écoles d’ESC s’élève à 10,50 M€ en AE et 10,34 M€ en CP. La répartition est la suivante :
 
 | Dépenses d'opérations financières (en €) | LFI 2020 › AE = CP | Exécution 2020 › AE | Exécution 2020 › CP |
 | --- | --- | --- | --- |
@@ -12603,10 +12299,8 @@ La subvention versée aux Écoles d’ESC s’élève à 10,50 M€ en AE et 10
 
 ### ACTION
 
-### 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
-
 <!-- tableau id=p308-t164 pages=308 -->
-02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
+- **Titre** : 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12614,10 +12308,8 @@ La subvention versée aux Écoles d’ESC s’élève à 10,50 M€ en AE et 10
 | l'éducation artistique et culturelle |  | 198 265 506 | 198 265 506 |  | 198 676 396 | 198 676 396 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p308-t308 pages=308 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -12668,7 +12360,7 @@ Sur les 184,2 M€ en AE et 183,79 M€ en CP, 0,16 M€ en AE et en CP ont �
 Le montant réel des dépenses d’intervention s’élève ainsi à 194,45 M€ en AE et 194 M€ en CP. Ces dépenses comptabilisent également les crédits mis en place dans le cadre de l’été culturel pour un montant de 20  M€, soit 13,53 M€ délégués en DRAC, 3,72 M€ délégués aux opérateurs et 2,75 M€ attribués aux projets nationaux. Par ailleurs, en fin de gestion 2020, 3,90 M€ ont été versés au titre de l’avance été culturel 2021, principalement aux opérateurs du ministère.
 
 <!-- tableau id=p309-t406 pages=309 -->
-La répartition de ces crédits d’intervention est présentée dans le tableau ci-dessous :
+- **Titre** : La répartition de ces crédits d’intervention est présentée dans le tableau ci-dessous :
 
 | Dépenses d'intervention de l'action 2 ( M€) | LFI 2020 › AE | CP | Exécution 2020 › AE | Exécution 2020 › CP |
 | --- | --- | --- | --- | --- |
@@ -12788,10 +12480,8 @@ Au titre de l’entreprenariat culturel, 1,06 M€ en AE et CP ont contribué, 
 
 ### ACTION
 
-### 06 – Action culturelle internationale
-
 <!-- tableau id=p313-t387 pages=313 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-06 – Action culturelle internationale
+- **Titre** : 06 – Action culturelle internationale
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12826,10 +12516,8 @@ Le ministère s’est attaché en outre à poursuivre le développement, engagé
 
 Parmi les sujets transversaux qu’il est amené à suivre, la francophonie et la langue française ont continué d’être des priorités pour le ministère qui a veillé à mettre en œuvre les actions qui relèvent de sa compétence dans le plan présidentiel pour la langue française, comme par exemple la préparation des États généraux du livre en langue française.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p314-t562 pages=314 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -12890,10 +12578,8 @@ Le soutien aux industries françaises à l’étranger s’opère notamment dans
 
 ### ACTION
 
-### 07 – Fonctions de soutien du ministère
-
 <!-- tableau id=p316-t550 pages=316 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-07 – Fonctions de soutien du ministère
+- **Titre** : 07 – Fonctions de soutien du ministère
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12914,10 +12600,8 @@ Hors titre 2, la sous-exécution en AE s’explique notamment par :
 <!-- p. 317 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 317 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p317-t168 pages=317 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -12952,7 +12636,7 @@ Il s’agit de dépenses contraintes et obligatoires car réglementaires ou cont
 Par ailleurs, 0,23 M€ en AE et CP ont été exécutés en dépenses de catégorie 31 alors qu’il s’agissait de dépenses d’investissement de catégorie 51 relatives au plan de rénovation des logements de fonction.
 
 <!-- tableau id=p317-t695 pages=317-318 -->
-Le montant réel des dépenses de fonctionnement de catégorie 31 s’élève à 48,94 M€ en AE et 47,21 M€ en CP et se répartit comme suit :
+- **Titre** : Le montant réel des dépenses de fonctionnement de catégorie 31 s’élève à 48,94 M€ en AE et 47,21 M€ en CP et se répartit comme suit :
 
 | en € | Crédits centraux › LFI 2020 › AE | Crédits centraux › LFI 2020 › CP | Crédits déconcentrés › LFI 2020 › AE | Crédits déconcentrés › LFI 2020 › CP | Total › LFI 2020 › AE | Total › LFI 2020 › CP | Total › Exécution 2020 › AE | Total › Exécution 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13091,10 +12775,8 @@ Après retraitements, ces dépenses s’élèvent en réalité, après neutralis
 
 ### ACTION
 
-### 09 – Langue française et langues de France
-
 <!-- tableau id=p322-t164 pages=322 -->
-09 – Langue française et langues de France
+- **Titre** : 09 – Langue française et langues de France
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13102,10 +12784,8 @@ Après retraitements, ces dépenses s’élèvent en réalité, après neutralis
 | France |  | 3 418 630 | 3 418 630 |  | 3 425 047 | 3 425 047 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p322-t308 pages=322 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -13175,10 +12855,8 @@ Plusieurs régions sont concernées, par exemple Nouvelle Aquitaine (0,3 M€),
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p324-t226 pages=324-327 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13367,10 +13045,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p328-t219 pages=328 lignes="Réalisation 2019|Prévision 2020|Réalisation 2020" -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13420,22 +13096,20 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | Prévision 2020 | 2 447 | 2 237 | 77 | 0 | 25 | 0 |
 | + | Réalisation 2020 | 2 403 | 2 180 | 43 | 6 | 9 | 0 |
 
-* Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
+- **Note** : * Les emplois sous plafond 2020 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
 
 <!-- p. 329 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 329 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p329-t136 pages=329 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
 | Emplois sous plafond 2020 * | 2 237 | 2 180 |
 
-* Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
+- **Note** : * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2020 ou, le cas échéant, en lois de finances rectificatives 2020
 <!-- /tableau -->
 
 <!-- tableau id=p329-t211 pages=329 -->
@@ -13444,10 +13118,8 @@ SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'
 | Schéma d'emplois 2020 en ETP | 0 | 0 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
-
 <!-- tableau id=p329-t319 pages=329 -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -13506,10 +13178,9 @@ Enfin, l’année 2020 a marqué l’ultime année de mise en œuvre du contrat 
 <!-- p. 331 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 331 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p331-t150 pages=331 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p331-t150 pages=331 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13537,10 +13208,8 @@ En investissement, l’écart de +131 k€ en AE=CP s’explique par :
 
 - Le versement d’une subvention exceptionnelle pour la rénovation des logements de fonction (+148 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p331-t584 pages=331 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -13579,10 +13248,9 @@ L’établissement est dirigé par Gérard Fasoli. Il est placé sous la présid
 
 Un contrat d’objectifs et de performance a été signé le 2 décembre 2020 pour couvrir les exercices 2020-2024.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p332-t611 pages=332 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p332-t611 pages=332 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13621,10 +13289,8 @@ Des transferts pour 95 k€ ont par ailleurs été effectués sur ce programme a
 
 Enfin, l’établissement a bénéficié de transferts de crédits provenant du programme 186 « Recherche culturelle et scientifique », destinés à la Chaire ICima (15 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p333-t474 pages=333 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -13669,10 +13335,9 @@ La présidence de l’établissement est assurée par Hortense Archambault, nomm
 
 L’établissement disposait d’un contrat de performance pour la période 2017-2019, adopté par le conseil d’administration le 14 mars 2017. Son renouvellement, qui devait aboutir en 2020, a été retardé par le contexte de crise sanitaire.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p334-t694 pages=334-335 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p334-t694 pages=334-335 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13704,10 +13369,8 @@ Enfin, l’établissement a bénéficié de transferts de crédits, pour un mont
 
 - De son action sur les territoires d’Outre-Mer (+14 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p335-t476 pages=335 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -13755,10 +13418,9 @@ Depuis le 1er décembre 2019, l’établissement est placé sous la présidence 
 
 Le contrat d’objectifs et de performance a fait l’objet d’un dialogue régulier avec la tutelle en 2020 permettant d’aboutir à une version quasi achevée malgré le contexte sanitaire. L’adoption définitive de ce document sera proposée au conseil d’administration lors du premier semestre 2021.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p336-t640 pages=336 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p336-t640 pages=336 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13806,10 +13468,9 @@ Enfin, sur le programme 131 « Création » l’établissement a bénéficié 
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p337-t538 pages=337 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p337-t538 pages=337 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -13826,16 +13487,15 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 1 734 | Résultat : perte | 524 |  |
 | Total : équilibre du CR | 15 386 | 16 299 | Total : équilibre du CR | 15 386 | 16 299 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 338 -->
 <!-- entete-page: 338 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p338-t142 pages=338 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p338-t142 pages=338 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -13847,7 +13507,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 2 836 | 565 | Total des ressources | 705 | 2 802 |
 | Augmentation du fonds de roulement |  | 2 237 | Diminution du fonds de roulement | 2 131 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 est très supérieur aux prévisions initiales (+2,258 M€) sous les effets de plusieurs facteurs conjoncturels.
@@ -13860,10 +13520,9 @@ L’établissement génère ainsi une CAF de 1,875 M€, alors qu’une insuffi
 
 Le report de différentes opérations d’investissement conduit en outre à réduire considérablement les emplois, d’où un abondement du fonds de roulement à hauteur de +2,23 M€. Il s’établit en fin d’exercice à 13,71 M€, permettant d’aborder avec plus de visibilité les importants travaux d’extension.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p338-t581 pages=338 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p338-t581 pages=338 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -13874,13 +13533,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 17 088 | 17 033 | 14 593 | 14 278 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 618 | 618 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 339 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 339 -->
 
-<!-- tableau id=p339-t130 pages=339 unite="(en milliers d'euros)" -->
+<!-- tableau id=p339-t130 pages=339 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 14 068 | 14 017 |
@@ -13897,13 +13558,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 1 976 |
 | Solde budgétaire (déficit) (D2 = B – C) | 2 121 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p339-t395 pages=339 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p339-t395 pages=339 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13918,13 +13578,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 11 600 | 2 926 | 2 896 | 0 | 0 | 2 562 | 2 537 | 17 088 | 17 033 |
 | + | Compte financier * | 11 395 | 2 628 | 2 329 | 0 | 0 | 570 | 555 | 14 593 | 14 278 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p339-t640 pages=339 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p339-t640 pages=339 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -13938,13 +13597,15 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 1 537 |
 | Total des besoins | 2 134 | 2 028 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 340 -->
 <!-- entete-page: 340 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-<!-- tableau id=p340-t141 pages=340 unite="(en milliers d'euros)" -->
+<!-- tableau id=p340-t141 pages=340 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 1 976 |
@@ -13957,7 +13618,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 316 | 0 |
 | Total des financements | 2 134 | 2 028 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Les dépenses ont été exécutées à hauteur de 85 % en AE et 84 % en CP. On note ainsi :
@@ -13974,10 +13635,8 @@ Ces baisses de dépenses atteignent un montant de -2,75 M€ au global. Leurs e
 
 La trésorerie s’établit ainsi à 14,192 M€ suite à un abondement de +2 M€. La trésorerie fléchée est quant à elle portée à 10,24 M€ pour couvrir une partie des besoins nécessaires au vaste projet immobilier de campus musical.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p340-t625 pages=340 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -14033,10 +13692,9 @@ Le projet d’établissement a été présenté au conseil d’administration du
 <!-- p. 342 -->
 <!-- entete-page: 342 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p342-t150 pages=342 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p342-t150 pages=342 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14080,10 +13738,9 @@ Enfin, sur le programme 186 « Recherche », l’établissement a bénéficié
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p343-t205 pages=343 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p343-t205 pages=343 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -14100,13 +13757,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 1 179 | 3 434 | Résultat : perte |  |  |
 | Total : équilibre du CR | 31 830 | 31 561 | Total : équilibre du CR | 31 830 | 31 561 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p343-t499 pages=343 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p343-t499 pages=343 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -14118,7 +13774,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 12 070 | 6 785 | Total des ressources | 1 371 | 1 826 |
 |  |  |  | Diminution du fonds de roulement | 10 699 | 4 959 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 s’établit à +3,434 M€, soit une amélioration de +2,256 M€ par rapport aux prévisions. En effet, la fermeture administrative de l’établissement a conduit à une baisse des charges (-2,524 M€), qu’il s’agisse de celles de personnel (-1,120 M€) ou de fonctionnement (-1,405 M€). Cela permet d’absorber une perte de recettes propres pesant pour plus de -546 k€ dans la baisse de produits globale (-269 k€).
@@ -14134,10 +13790,9 @@ Cela permet de limiter l’important prélèvement sur fonds de roulement prévu
 
 Il est à noter que l’écart entre le compte financier de l’établissement et le tableau de financement de l’État s’explique par l’inscription des financements hors subvention pour charges de service public au titre des autres financements publics.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p344-t319 pages=344 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p344-t319 pages=344 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -14148,10 +13803,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 36 695 | 40 491 | 30 918 | 32 224 |
 | dont contributions employeur au CAS pensions | 320 | 320 | 268 | 268 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p344-t479 pages=344 unite="(en milliers d'euros)" -->
+<!-- tableau id=p344-t479 pages=344 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 26 750 | 26 450 |
@@ -14168,16 +13825,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 11 635 | 4 244 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 345 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 345 -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p345-t142 pages=345 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p345-t142 pages=345 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14192,13 +13848,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 20 936 | 7 047 | 7 485 | 0 | 0 | 8 712 | 12 070 | 36 695 | 40 491 |
 | + | Compte financier * | 19 816 | 6 105 | 5 731 | 0 | 0 | 4 997 | 6 677 | 30 918 | 32 224 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p345-t388 pages=345 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p345-t388 pages=345 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -14212,10 +13867,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 11 635 | 4 244 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p345-t579 pages=345 unite="(en milliers d'euros)" -->
+<!-- tableau id=p345-t579 pages=345 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -14228,7 +13885,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 4 366 | 237 |
 | Total des financements | 11 635 | 4 244 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 346 -->
@@ -14248,10 +13905,8 @@ Ces baisses, qui sont donc particulièrement localisées sur l’investissement,
 
 L’amélioration du solde budgétaire de +7,391 M€ permet de limiter le prélèvement sur trésorerie initialement prévu. Le montant final de trésorerie de 23,026 M€ (incluant 793 k€ d’encaissement en attente de titrage) doit néanmoins être apprécié au regard de la trésorerie effectivement disponible (6,074 M€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p346-t480 pages=346 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -14326,10 +13981,9 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) 2018-2022 a été appro
 <!-- p. 348 -->
 <!-- entete-page: 348 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p348-t150 pages=348 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p348-t150 pages=348 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14358,10 +14012,8 @@ En investissement, l’écart s’explique par le versement complémentaire d’
 
 Par ailleurs, l’établissement a bénéficié de plusieurs transferts d’un montant total de 46 k€, dont 21 k€ au titre du Fonds National d’Aide d’Urgence (FNAU) au bénéfice de plusieurs étudiants, 21 k€ au titre de l’aide à la mobilité et 4 k€ au titre du soutien aux actions d’éducation artistique et culturelle.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p348-t584 pages=348 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -14434,10 +14086,9 @@ S’agissant de la politique immobilière, les trois principaux projets de l’a
 
 - le projet de desserrement de l’ENSA Paris la Villette, localisé dans le XIX e arrondissement de Paris, a reçu un avis favorable du Responsable régional de la politique immobilière de l’État d’Île-de-France (RRPIE).
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p350-t533 pages=350-351 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p350-t533 pages=350-351 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14531,10 +14182,9 @@ Par ailleurs, en cours de gestion, les établissements ont bénéficié de créd
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p352-t541 pages=352 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p352-t541 pages=352 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -14551,16 +14201,15 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 3 412 | 1 342 |
 | Total : équilibre du CR | 78 204 | 76 134 | Total : équilibre du CR | 78 204 | 76 134 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 353 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 353 -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p353-t142 pages=353 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p353-t142 pages=353 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -14572,7 +14221,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 11 294 | 12 636 | Total des ressources | 1 059 | 1 010 |
 |  |  |  | Diminution du fonds de roulement | 10 235 | 11 626 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le résultat cumulé de l’année 2020, excédentaire à hauteur de 2,5 M€, est amélioré par rapport aux prévisions initiales qui l’établissaient déficitaire à un peu moins de -2 M€ -soit une amélioration quantifiable à hauteur de +4,5 M, qui résulte principalement d’une augmentation des produits (+4,74 M€) plus importante que hausse des charges (+0,27 M€).
@@ -14583,10 +14232,9 @@ En investissement, les ressources augmentent de +7,2 M€ sous l’effet de la 
 
 Il en résulte un prélèvement du fonds de roulement de -4 M€, ce qui amène son niveau à 33,5 M€ (contre 21,9 M€ en BI 2020).
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p353-t565 pages=353 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p353-t565 pages=353 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -14597,13 +14245,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 79 498 | 78 466 | 84 837 | 81 227 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 354 -->
 <!-- entete-page: 354 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-<!-- tableau id=p354-t130 pages=354 unite="(en milliers d'euros)" -->
+<!-- tableau id=p354-t130 pages=354 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 60 497 | 60 251 |
@@ -14620,13 +14270,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 10 081 | 12 452 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p354-t395 pages=354 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p354-t395 pages=354 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14635,13 +14284,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 33 340 | 34 162 | 32 787 | 920 | 920 | 11 076 | 11 419 | 79 498 | 78 466 |
 | + | Compte financier * | 31 738 | 38 074 | 36 711 | 0 | 0 | 15 025 | 12 778 | 84 837 | 81 227 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p354-t568 pages=354 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p354-t568 pages=354 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -14655,13 +14303,15 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 11 190 | 14 325 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 355 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 355 -->
 
-<!-- tableau id=p355-t128 pages=355 unite="(en milliers d'euros)" -->
+<!-- tableau id=p355-t128 pages=355 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -14674,7 +14324,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 10 023 | 12 416 |
 | Total des financements | 11 190 | 14 325 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le solde budgétaire de l’exécution 2020 est négatif et s’établit à -4,9 M€ alors qu’il était prévu un solde budgétaire négatif de -13,6 M€ au budget initial. Cette amélioration de 8,7 M€ résulte d’une hausse des recettes (+3,9 M€ soit +6 %) et d’un recul des dépenses (-4,8 M€ soit -6 %).
@@ -14683,10 +14333,8 @@ En ce qui concerne la ventilation des dépenses par destination, en 2020, les d�
 
 Fin 2020, la trésorerie cumulée des ENSA s’établit à 35,9 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p355-t496 pages=355 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -14753,10 +14401,9 @@ L’École nationale supérieure d’art et de design de Nancy est dirigée par 
 
 Enfin, Sylvain Lizon a pris la direction de la Villa Arson le 13 septembre 2018. Sa présidente, Sandra Hegedus, a été nommée pour un premier mandat le 5 décembre 2019.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p357-t241 pages=357 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p357-t241 pages=357 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14836,10 +14483,8 @@ Enfin, sur le programme 131, la consommation de crédits de 60 k€ en AE=CP s�
 
 - Sur la ligne transferts, par le versement à l’École de Cergy d’aides au projet de la Drac Île-de-France (+22,5 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p358-t524 pages=358 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -14898,10 +14543,9 @@ La composition des deux instances statutaires de l’établissement a été reno
 <!-- p. 360 -->
 <!-- entete-page: 360 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p360-t150 pages=360 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p360-t150 pages=360 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14946,10 +14590,8 @@ Des transferts pour un montant global de 85 k€ ont par ailleurs été effectu�
 
 - De l’accompagnement des étudiants boursiers (10 k€ en AE=CP).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p360-t714 pages=360-361 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -14998,10 +14640,9 @@ Eléonore Ladreit de Lacharrière a été nommée présidente du conseil d’adm
 
 Jean de Loisy a été nommé directeur de l’ENSBA par arrêté du ministre de la Culture en date du 20 décembre 2018, à compter du 2 janvier 2019. Sa lettre de mission a été signée en février 2019. Le contrat de performance portant sur les années 2017-2020 a été approuvé en comité technique le 6 juin 2017 et voté au conseil d’administration du 6 juillet 2017.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p362-t307 pages=362 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p362-t307 pages=362 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15045,10 +14686,9 @@ Enfin, l’établissement a bénéficié d’une dotation en fonds propres de +7
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p363-t205 pages=363 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p363-t205 pages=363 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -15065,13 +14705,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 323 | Résultat : perte | 529 |  |
 | Total : équilibre du CR | 12 287 | 11 501 | Total : équilibre du CR | 12 287 | 11 501 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p363-t499 pages=363 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p363-t499 pages=363 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -15083,7 +14722,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 2 544 | 1 598 | Total des ressources | 466 | 1 158 |
 |  |  |  | Diminution du fonds de roulement | 2 078 | 440 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat de l’année 2020 s’établit à +0,323 M€, soit une amélioration de +0,852 M€ par rapport aux prévisions. En effet, la fermeture administrative de l’établissement a conduit à une baisse des charges (-1,109  M€), en particulier de fonctionnement (-0,907 M€). Elle permet d’absorber une perte de ressources d’exploitation pesant pour plus de 0,780 M€ dans l’écart de -0,257 M€ sur les autres produits prévus en début d’exercice.
@@ -15097,10 +14736,9 @@ Il s’établit donc à 3,961 M€, soit une amélioration de +1,668 M€ par 
 
 Il est à noter que l’écart entre le tableau des financements consentis par l’État et le compte financier de l’établissement s’explique par l’inscription de la seule subvention pérenne sur la ligne dédiée à la SCSP.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p364-t189 pages=364 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p364-t189 pages=364 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -15111,10 +14749,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 13 287 | 13 530 | 11 813 | 11 892 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p364-t349 pages=364 unite="(en milliers d'euros)" -->
+<!-- tableau id=p364-t349 pages=364 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 11 183 | 10 385 |
@@ -15131,13 +14771,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 2 015 | 700 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p364-t604 pages=364 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p364-t604 pages=364 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15152,16 +14791,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 5 993 | 5 376 | 5 485 | 0 | 0 | 1 918 | 2 053 | 13 287 | 13 530 |
 | + | Compte financier * | 5 901 | 4 165 | 4 388 | 0 | 0 | 1 747 | 1 603 | 11 813 | 11 892 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 365 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 365 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p365-t142 pages=365 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p365-t142 pages=365 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -15175,10 +14813,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 2 015 | 742 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p365-t334 pages=365 unite="(en milliers d'euros)" -->
+<!-- tableau id=p365-t334 pages=365 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -15191,7 +14831,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 2 015 | 764 |
 | Total des financements | 2 015 | 742 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Les dépenses ont été exécutées à hauteur de 89 % en AE et 88 % en CP. On note ainsi :
@@ -15213,10 +14853,8 @@ Il est à noter que les financements de l’État dédiés au monitorat, à la m
 <!-- p. 366 -->
 <!-- entete-page: 366 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p366-t136 pages=366 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -15266,10 +14904,9 @@ Madame Sanran Diakité a été nommée présidente du conseil d’administration
 
 Un projet stratégique d’établissement a été rédigé en 2018 dans le cadre de la procédure d’accréditation. Il reviendra à la nouvelle direction de travailler à la rédaction d’un COP dans l’année qui suivra sa nomination à la tête de l’établissement.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p367-t344 pages=367 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p367-t344 pages=367 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15309,10 +14946,8 @@ Des transferts, ont par ailleurs été effectués sur ce programme au titre :
 <!-- p. 368 -->
 <!-- entete-page: 368 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p368-t161 pages=368 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -15365,10 +15000,9 @@ Le Conseil d’administration a en outre été tenu informé de la situation et 
 
 L’École a poursuivi par ailleurs ses réflexions sur la réforme pédagogique de l’École et l’organisation des cursus, l’apprentissage, ainsi que la préparation du COP. Elle a travaillé également sur deux projets structurants  : le projet DATADoc pour le suivi de l’insertion professionnelle et le projet de CRM/ERP. L’année a par ailleurs été intense d’un point de vue des ressources humaines avec, outre la mise en œuvre des consignes sanitaires et leur adaptation permanente, la signature d’un accord de télétravail fin 2020, l’utilisation des outils collaboratifs pour le travail à distance, l’accompagnement des salariés et managers pour le télétravail, etc.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p369-t669 pages=369 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p369-t669 pages=369 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15391,10 +15025,8 @@ L’écart entre les crédits votés en LFI 2020 et l’exécution 2020 sur le p
 
 - Le programme « Artiste intervenant en milieu scolaire » au titre du pacte républicain (32 k€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p370-t256 pages=370 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |
@@ -15460,10 +15092,9 @@ L’INP a poursuivi la mise en œuvre de sa stratégie numérique 2020-2022 (dé
 <!-- p. 372 -->
 <!-- entete-page: 372 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p372-t176 pages=372 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p372-t176 pages=372 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15501,10 +15132,8 @@ L’établissement a également bénéficié en cours de gestion de transferts �
 <!-- p. 373 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 373 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p373-t161 pages=373 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | Réalisation 2019 (1) › 43 43 | Prévision 2020 (2) › 47 47 | Réalisation 2020 › 44 44 |
 | --- | --- | --- | --- |
@@ -15549,10 +15178,9 @@ Malgré un contexte largement atypique en raison de la crise sanitaire, une gran
 
 - poursuivre la modernisation de l’Oppic et son investissement dans la compétence des équipes.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p374-t317 pages=374 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p374-t317 pages=374 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2019 › Autorisations d'engagement | Réalisation 2019 › Crédits de paiement | Prévision LFI 2020 › Autorisations d'engagement | Prévision LFI 2020 › Crédits de paiement | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15582,10 +15210,9 @@ Sur le programme 212, les 8,478 M€  en AE=CP  correspondent au versement du
 
 Avertissement Le compte financier de l’opérateur a été certifié par un commissaire aux comptes.
 
-### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p375-t205 pages=375 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p375-t205 pages=375 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2020 | Compte financier 2020 * | Produits | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -15602,13 +15229,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 28 | 1 493 | Résultat : perte |  |  |
 | Total : équilibre du CR | 12 329 | 12 715 | Total : équilibre du CR | 12 329 | 12 715 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p375-t499 pages=375 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p375-t499 pages=375 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2020 | Compte financier 2020 * | Ressources | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- | --- | --- | --- |
@@ -15620,7 +15246,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 135 | 56 | Total des ressources | 75 | 1 649 |
 | Augmentation du fonds de roulement |  | 1 593 | Diminution du fonds de roulement | 60 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le résultat patrimonial de l’année 2020 s’établit à 1,493 M€, supérieur aux prévisions inscrites au budget initial (28 k€), procédant d’une baisse des charges et d’une augmentation nette des ressources propres qui résulte notamment d'un versement exceptionnel de l'Agence France Museum de 396 k€. La consommation moindre que prévue des enveloppes de dépenses s’explique par la difficulté à recruter en année pleine en 2020 ainsi que par les mesures de confinement successives intervenues en cours d’exercice et qui ont provoqué un décalage dans le temps de certains projets et une réduction de l’activité présentielle de l’OPPIC.
@@ -15632,10 +15258,9 @@ Grâce à ce résultat excédentaire, l’exercice 2020 permet de dégager une c
 
 Le niveau de la trésorerie liée aux comptes de tiers s’explique en grande partie par les versements anticipés sur les prévisions de décaissement, du décalage opérationnel de certaines opérations ainsi que des versements très concentrés en fin d’année. Par ailleurs, l’année 2020 a vu un ralentissement du rythme d’engagements et de mandatements en conséquence de la crise sanitaire et de l’arrêt des chantiers durant la période de confinement puis de leur reprise à un rythme moins soutenu compte tenu des nécessaires ajustements sanitaires.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p376-t215 pages=376 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p376-t215 pages=376 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2020 › AE | Budget initial 2020 › CP | Compte financier 2020 * › AE | Compte financier 2020 * › CP |
 | --- | --- | --- | --- | --- |
@@ -15646,10 +15271,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 10 855 | 12 391 | 9 887 | 11 119 |
 | dont contributions employeur au CAS pensions | 400 | 400 | 401 | 401 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p376-t374 pages=376 unite="(en milliers d'euros)" -->
+<!-- tableau id=p376-t374 pages=376 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Recettes globalisées | 12 291 | 12 734 |
@@ -15666,13 +15293,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 1 615 |
 | Solde budgétaire (déficit) (D2 = B – C) | 99 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p376-t629 pages=376 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p376-t629 pages=376 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15687,16 +15313,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 9 232 | 1 588 | 3 024 | 0 | 0 | 35 | 135 | 10 855 | 12 391 |
 | + | Compte financier * | 8 721 | 1 116 | 2 342 | 0 | 0 | 50 | 56 | 9 887 | 11 119 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 377 -->
 <!-- entete-page: PLR 2020 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 377 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p377-t165 pages=377 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p377-t165 pages=377 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
@@ -15710,10 +15335,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 209 763 | 125 187 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p377-t357 pages=377 unite="(en milliers d'euros)" -->
+<!-- tableau id=p377-t357 pages=377 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2020 | Compte financier 2020 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 1 615 |
@@ -15726,7 +15353,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 32 445 | 6 136 |
 | Total des financements | 209 763 | 125 187 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 L’exécution 2020 permet de dégager un solde budgétaire positif de 1,615 M€, supérieur aux prévisions initiales, dû principalement à une diminution des dépenses de personnel et de fonctionnement lié aux impacts internes à l’établissement de la crise sanitaire ainsi qu’au versement de recettes exceptionnelles par l’Agence France Museum (400k€).
@@ -15738,10 +15365,8 @@ Le haut niveau de trésorerie s’explique par la déconnexion observée entre l
 <!-- p. 378 -->
 <!-- entete-page: 378 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2020 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p378-t175 pages=378 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2019 (1) | Prévision 2020 (2) | Réalisation 2020 |
 | --- | --- | --- | --- |

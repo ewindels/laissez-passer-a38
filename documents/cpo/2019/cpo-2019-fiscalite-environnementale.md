@@ -26,7 +26,6 @@ errata: []
 Septembre 2019
 
 <!-- p. 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE I
 
@@ -45,7 +44,6 @@ Le CPO peut être chargé, à la demande du Premier ministre ou des commissions 
 Le CPO est indépendant. À cette fin, les membres du Conseil jouissent d’un mandat de deux ans, renouvelable une fois. Ils « ne peuvent solliciter ou recevoir aucune instruction du Gouvernement ou de toute autre personne publique ou privée » (article L.351-11 du code des juridictions financières). Le secret professionnel s’impose à eux (article L.351-11 du CJF).
 
 <!-- p. 4 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 II CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -64,7 +62,6 @@ Chaque étude ou enquête est réalisée par un ou deux rapporteurs généraux, 
 Le rapport général comme les rapports particuliers, sont rendus publics et sont consultables sur le site internet www.ccomptes.fr/CPO. Seul le rapport général engage le CPO.
 
 <!-- p. 5 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE        III
 
@@ -101,10 +98,9 @@ Octobre 2009 Les prélèvements obligatoires des entreprises dans une économie 
 Mars 2009 Le patrimoine des ménages
 
 <!-- p. 6 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p006-t179 pages=6 -->
-IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
+- **Titre** : IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
 |  |  |
 | --- | --- |
@@ -115,7 +111,6 @@ IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE        V
 
@@ -162,7 +157,6 @@ M. Benjamin FERRAS, inspecteur des affaires sociales.
 Le secrétariat du Conseil des prélèvements obligatoires est assuré par Mme Catherine PÉRIN, conseillère maître à la Cour des comptes, secrétaire générale du Conseil des prélèvements obligatoires.
 
 <!-- p. 8 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -195,7 +189,6 @@ Mme Isabelle VINCENT, ingénieur en chef du corps des Ponts, des eaux et des for
 Les rapports particuliers sont des documents de travail qui ont été débattus en détail par le Conseil des prélèvements obligatoires mais ne l’engagent pas.
 
 <!-- p. 9 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE        VII
 
@@ -224,7 +217,6 @@ M. Christian de PERTHUIS, économiste, chargé de la chaire « Économie du clim
 Toutes les organisations syndicales représentatives, ainsi que le Mouvement des entreprises de France (MEDEF) et l’Association française des entreprises privées (AFEP) ont été sollicités par le rapporteur général et le rapporteur général adjoint et invités à produire des contributions.
 
 <!-- p. 10 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 VIII CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -237,7 +229,6 @@ Ces simulations ont été réalisées avec le modèle ThreeME pour le volet macr
 Les résultats de ces simulations sont utilisés et présentés dans le présent rapport. Ils sont exposés de manière plus détaillée dans les rapports particuliers 4 et 5 relatifs respectivement aux effets macroéconomiques et environnementaux de la fiscalité carbone et aux effets économiques de la fiscalité environnementale sur les ménages et les entreprises, qui sont disponibles comme les trois autres rapports particuliers sur le site internet www.ccomptes.fr/CPO.
 
 <!-- p. 11 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Sommaire
 
@@ -272,7 +263,6 @@ Les résultats de ces simulations sont utilisés et présentés dans le présent
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
   - X CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES Des enjeux d’équité à prendre en compte dans l’utilisation des recettes — p. 106
@@ -294,7 +284,6 @@ Les résultats de ces simulations sont utilisés et présentés dans le présent
 
 <!-- p. 13 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 1 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Introduction
 
@@ -314,7 +303,6 @@ Dans le cadre de ce rapport, l’hétérogénéité des dispositifs que ce péri
 
 <!-- p. 14 -->
 <!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les enjeux de la fiscalité environnementale ont changé de nature et d’intensité, tant la réduction des émissions de gaz à effet de serre a pris une place croissante dans le débat public et dans les initiatives de la France.
 
@@ -330,7 +318,6 @@ Le premier rapport du Haut conseil pour le climat, publié en juin 2019, documen
 
 <!-- p. 15 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 *
 
@@ -350,7 +337,6 @@ L’intégration, en 2014, d’une composante carbone dans le calcul des tarifs 
 
 <!-- p. 16 -->
 <!-- entete-page: 4 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 *
 
@@ -368,7 +354,6 @@ Pour élaborer ce rapport, le Conseil des prélèvements obligatoires s’est ap
 
 <!-- p. 17 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 5 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Chapitre I
 
@@ -382,12 +367,9 @@ Le constat d’hétérogénéité de la fiscalité environnementale tient ensuit
 
 <!-- p. 18 -->
 <!-- entete-page: 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 1 : Principaux instruments de fiscalité en fonction des objectifs environnementaux en France et dans les pays de l’OCDE
 
 <!-- tableau id=p018-t206 pages=18-19 -->
-Tableau n° 1 : Principaux instruments de fiscalité en fonction des objectifs environnementaux en France et dans les pays de l’OCDE
+- **Titre** : Tableau n° 1 : Principaux instruments de fiscalité en fonction des objectifs environnementaux en France et dans les pays de l’OCDE
 
 | Objectif environnemental principal | Instrument | Champ taxé | Application en France | Application au sein de l’OCDE |
 | --- | --- | --- | --- | --- |
@@ -404,7 +386,6 @@ Tableau n° 1 : Principaux instruments de fiscalité en fonction des objectifs e
 
 <!-- p. 19 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 7 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Source : CPO. SEQE : système européen de quotas d’émissions de gaz à effet de serre ; TICPE : taxe intérieure de consommation sur les produits énergétiques ; TICGN : taxe intérieure de consommation sur le gaz naturel ; TICC : taxe intérieure de consommation sur les charbons ; HFC : hydrofluorocarbures ; HCFC : hydrochlorofluorocarbures ; TGAP : taxe générale sur les activités polluantes ; TEOM : taxe d’enlèvement des ordures ménagères ; REOM : redevance d’enlèvement des ordures ménagères ; TEOMi : taxe d’enlèvement des ordures ménagères incitative ; REOMi : redevance d’enlèvement des ordures ménagères incitative.
 
@@ -416,7 +397,6 @@ Le manque de cohérence et de lisibilité tient aussi à la dispersion de l’in
 
 <!-- p. 20 -->
 <!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Enfin, la complexité tient à la dénomination des instruments utilisés, tantôt qualifiés d’environnementaux en raison de la nature de leur assiette, tantôt ne recevant pas cette qualification bien qu’ayant une finalité environnementale. Certaines redevances peuvent ainsi avoir une assiette et/ou une finalité environnementale.
 
@@ -430,7 +410,6 @@ La notion extensive de finalité environnementale doit également prendre en com
 
 <!-- p. 21 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 9 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## I - Une part modeste dans les prélèvements obligatoires
 
@@ -450,7 +429,6 @@ En décomposant notamment les impositions forfaitaires sur les entreprises de r�
 
 <!-- p. 22 -->
 <!-- entete-page: 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 En comptabilité nationale, la fiscalité environnementale représente un produit de 55,95 Md€ en 2018, constitué de taxes sur l’énergie à hauteur de 83 % (46,57 Md€). Elle représente 4,94 % des prélèvements obligatoires (PO), loin derrière les cotisations sociales ou la TVA.
 
@@ -488,7 +466,6 @@ Cette croissance est essentiellement due aux différentes mesures affectant la T
 
 <!-- p. 23 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 11 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Part de la fiscalité environnementale dans le PIB en France
 
@@ -516,7 +493,6 @@ Parmi les grands pays d’Europe occidentale, la France fait partie désormais d
 
 <!-- p. 24 -->
 <!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution comparée de la part de la fiscalité environnementale en France et dans l’Union européenne
 
@@ -584,7 +560,6 @@ Source : CPO, à partir de données Eurostat.
 
 <!-- p. 25 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 13 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ### Des enjeux financiers plus significatifs en intégrant les dépenses fiscales
 
@@ -602,7 +577,6 @@ Le défaut de consolidation des instruments de fiscalité environnementale dans 
 
 <!-- p. 26 -->
 <!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 b) Des dépenses fiscales atteignant près de 9 Md€ en 2018
 
@@ -614,12 +588,9 @@ L’essentiel des dépenses fiscales en nombre comme en montant est concentré s
 
 <!-- p. 27 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 15 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 2 : Dépenses fiscales et mesures fiscales dérogatoires relatives à l’environnement
 
 <!-- tableau id=p027-t206 pages=27 -->
-Tableau n° 2 : Dépenses fiscales et mesures fiscales dérogatoires relatives à l’environnement
+- **Titre** : Tableau n° 2 : Dépenses fiscales et mesures fiscales dérogatoires relatives à l’environnement
 
 |  |  |  | Par impôt et nature de mesure fiscale dérogatoire | Nombre | Nombre |  | Montant › 2018 (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -651,9 +622,9 @@ Tableau n° 2 : Dépenses fiscales et mesures fiscales dérogatoires relatives �
 | › | Autres mesures déclassées | Taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 3 |  | 4 320 |  |
 | › |  | Exonération |  | 3 |  | 4 320 |  |
 |  | Total dépenses fiscales + autres mesures déclassées |  |  |  | 41 |  | 13 227 |
-<!-- /tableau -->
 
-Source : CPO, à partir de l’Évaluation des voies et moyens, tome II.
+- **Source** : CPO, à partir de l’Évaluation des voies et moyens, tome II.
+<!-- /tableau -->
 
 c) Des dépenses fiscales majoritairement défavorables à
 
@@ -663,7 +634,6 @@ La qualification des dépenses fiscales, selon qu’elles sont favorables ou dé
 
 <!-- p. 28 -->
 <!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 L’essentiel des dépenses fiscales défavorables à l’environnement est concentré sur la TICPE (15 mesures pour un total de 5,3 Md€). À l’inverse, la TVA et l’impôt sur le revenu supportent des dépenses fiscales majoritairement favorables à l’environnement : le crédit d’impôt transition énergétique (impôt sur le revenu : 1,68 Md€) et le taux réduit de TVA applicable aux travaux de rénovation énergétique (1,10 Md€).
 
@@ -685,7 +655,6 @@ Pour les produits exonérés ou soumis à un taux réduit de taxe intérieure de
 
 <!-- p. 29 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 17 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 En revanche, les taux réduits imposés par la directive du 27 octobre 2003 constituent la norme fiscale de référence dès lors qu’ils s’imposent aux États membres.
 
@@ -699,7 +668,6 @@ C’est aussi la TICPE qui porte le plus de mesures déclassées22. En intégran
 
 <!-- p. 30 -->
 <!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution du coût des dépenses fiscales afférentes à la TICPE
 
@@ -733,7 +701,6 @@ En France, les taxes à vocation purement comportementale ne font l’objet d’
 
 <!-- p. 31 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 19 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Pour autant, comme l’avait fait le Conseil des impôts dans son rapport de 2005, d’autres instruments peuvent être assimilés à la fiscalité environnementale, au-delà du périmètre retenu par la comptabilité nationale24 : c’est le cas notamment du versement transport (8,5 Md€) et des taxes et redevances d’enlèvement des ordures ménagères (7,66 Md€). L’ensemble de ces instruments assimilables à la fiscalité environnementale représente environ 17,9 Md€ en 2018.
 
@@ -781,7 +748,6 @@ Ce montant intègre les taxes environnementales au sens de la comptabilité nati
 
 <!-- p. 32 -->
 <!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## II - La place prépondérante des taxes sur l’énergie
 
@@ -793,10 +759,8 @@ En France, la fiscalité environnementale (au périmètre de la comptabilité na
 
 Les taxes sur les transports représentent, quant à elles, 11 % des recettes des taxes environnementales, et comprennent notamment la taxe sur les certificats d’immatriculation, la taxe additionnelle sur les assurances automobiles, la taxe de l’aviation civile et la taxe sur les véhicules de société. Les taxes sur les pollutions et les ressources représentent près de 6 % de la fiscalité environnementale (taxes pour pollution de l’eau et la taxe générale sur les activités polluantes (TGAP) notamment).
 
-##### Tableau n° 3 : Répartition du produit des principaux instruments de fiscalité environnementale en 2018
-
 <!-- tableau id=p032-t517 pages=32 -->
-Tableau n° 3 :  Répartition du produit des principaux instruments de fiscalité environnementale en 2018
+- **Titre** : Tableau n° 3 :  Répartition du produit des principaux instruments de fiscalité environnementale en 2018
 
 |  | Montant en M€ | en % |
 | --- | --- | --- |
@@ -809,13 +773,12 @@ Tableau n° 3 :  Répartition du produit des principaux instruments de fiscalit�
 | Taxes sur la pollution | 2 757 | 4,9% |
 | Taxes sur les ressources | 304 | 0,5% |
 | Total | 55 949 | 100% |
-<!-- /tableau -->
 
-Source : CPO, à partir de données Eurostat et DGDDI. Données retraitées aux conventions de la comptabilité nationale. Données provisoires.
+- **Source** : CPO, à partir de données Eurostat et DGDDI. Données retraitées aux conventions de la comptabilité nationale. Données provisoires.
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 21 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les taxes sur l’énergie se décomposent en deux ensembles principaux25. Le premier est assis sur la consommation de l’électricité et atteint 10,21 Md€ en 2018, composé essentiellement de la taxe sur la consommation finale d’électricité (TCFE) pour 2,13 Md€ et de la contribution au service de public de l’électricité (CSPE) pour 7,71 Md€. La CSPE est le fruit de la fusion en 2015 de l’ancienne CSPE (qui avait vocation à financer le développement des énergies renouvelables) et de la taxe intérieure sur la consommation finale d’électricité (TICFE)26.
 
@@ -825,7 +788,6 @@ Le deuxième ensemble regroupe des taxes sur les énergies fossiles27, au premie
 
 <!-- p. 34 -->
 <!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution du rendement total de la TICPE en euros constants
 
@@ -859,7 +821,6 @@ Le taux de taxation implicite de l’énergie en France32 connaît la même dyna
 
 <!-- p. 35 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 23 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution du taux de taxation implicite de l’énergie
 
@@ -897,7 +858,6 @@ Les produits énergétiques sont soumis à un double régime de taxation, l’un
 
 <!-- p. 36 -->
 <!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 a) Le cadre juridique européen
 
@@ -911,14 +871,11 @@ Dans la perspective de l’achèvement du marché unique en 1992, les directives
 
 <!-- p. 37 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 25 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La directive 2008/118/CE39 fixe le régime général des accises applicables aux produits énergétiques, aux alcools et aux tabacs. Elle prévoit ainsi l’exigibilité et le redevable de la taxe ainsi que les régimes d’exonération ou de suspension des droits.
 
-##### Tableau n° 4 : Tarifs minimaux de taxation de l’énergie
-
 <!-- tableau id=p037-t339 pages=37 -->
-Tableau n° 4 : Tarifs minimaux de taxation de l’énergie
+- **Titre** : Tableau n° 4 : Tarifs minimaux de taxation de l’énergie
 
 |  | Unité | Carburants › Niveaux min. généraux | Carburants › Niveaux min. usages non routiers | Combustibles et électricité › Niveaux min. consommation professionnelle | Combustibles et électricité › Niveaux min. consommation non professionnelle |
 | --- | --- | --- | --- | --- | --- |
@@ -931,9 +888,9 @@ Tableau n° 4 : Tarifs minimaux de taxation de l’énergie
 | Fioul lourd | €/hl | - | - | 15 | 15 |
 | Houille et coke | €/Gj | - | - | 0,15 | 0,3 |
 | Électricité | €/MWh | - | - | 0,5 | 1 |
-<!-- /tableau -->
 
-Source : directive 2003/96/CE du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l’électricité.
+- **Source** : directive 2003/96/CE du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l’électricité.
+<!-- /tableau -->
 
 Alors que la Commission européenne avait envisagé, dès octobre 1991, de créer une taxe carbone européenne par inclusion d’une assiette spécifique carbone dans les tarifs minimaux de la fiscalité de l’essence, ce projet n’a pas prospéré dans la directive du 27 octobre 2003. La proposition de révision de cette directive, publiée par la Commission européenne en avril 2011, introduisait une distinction explicite entre une assiette carbone liée aux émissions de CO2 et la taxation de l’énergie fondée sur le contenu énergétique des produits. Mais la Commission a dû retirer sa proposition en 2015, faute d’accord de certains États membres (cf. infra, chapitre III).
 
@@ -941,7 +898,6 @@ Alors que la Commission européenne avait envisagé, dès octobre 1991, de crée
 
 <!-- p. 38 -->
 <!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Jusqu’à présent, le cadre juridique européen de taxation de l’énergie n’a donc pas été spécifiquement orienté vers la réduction des émissions de gaz à effet de serre et des pollutions. Il n’offre donc pas, par lui-même, des moyens de « verdir » la fiscalité énergétique, sans pour autant empêcher les États membres de le faire. La fixation de tarifs plancher par la directive du 27 octobre 2003 laisse aux États membres des marges de manœuvre pour instaurer des mesures de taxation de l’énergie ayant spécifiquement une finalité environnementale. Cependant, plusieurs contraintes issues des directives et précisées par la CJUE s’imposent aux États.
 
@@ -955,7 +911,6 @@ Si les États membres peuvent fixer librement les tarifs des accises sous réser
 
 <!-- p. 39 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 27 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Sous ces réserves qui sont loin d’être négligeables, les États membres demeurent libres de respecter les niveaux minimaux de taxation européens en cumulant les effets d’une ou plusieurs taxes indirectes, y compris sous une forme incitative.
 
@@ -971,7 +926,6 @@ Dans sa décision n° 2009-599 DC du 29 décembre 2009 relative à la loi de fin
 
 <!-- p. 40 -->
 <!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Fiscalité environnementale et Constitution
 
@@ -985,12 +939,11 @@ Le juge constitutionnel s’assure aussi que l’avantage fiscal consenti ne fai
 
 <!-- p. 41 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 29 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Le contrôle d’une taxe de rendement et d’une taxe comportementale au
 
 <!-- tableau id=p041-t206 pages=41 -->
-regard du principe d’égalité
+- **Titre** : regard du principe d’égalité
 
 | Critère de contrôle | Taxe de rendement | Taxe comportementale |
 | --- | --- | --- |
@@ -1010,7 +963,6 @@ La TICPE porte sur les différents produits pétroliers (fioul, essence, etc.) p
 
 <!-- p. 42 -->
 <!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La TICGN est collectée par les fournisseurs de gaz naturel auprès des consommateurs finaux. Jusqu’au 1er avril 2014, le gaz naturel utilisé pour la consommation des particuliers était exonéré de TICGN. Aujourd’hui, toutes les livraisons destinées à des particuliers, qu’il s’agisse de consommation individuelle ou collective, sont soumises à cette taxe.
 
@@ -1030,7 +982,6 @@ Si le tarif réel de la TIPP est resté assez stable au cours des années 1960 e
 
 <!-- p. 43 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 31 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La TIPP a également été mobilisée à des fins d’allègement de la fiscalité au tournant des années 2000 : ainsi, le rattrapage du différentiel de taxation entre le gazole et l’essence engagé en 1998 a été supprimé en 2000, de même que les tarifs de TIPP sur le fioul domestique ont été abaissés et un mécanisme de TIPP flottante a été introduit53.
 
@@ -1048,7 +999,6 @@ Ayant fait débat lors de la campagne pour l’élection présidentielle de 2012
 
 <!-- p. 44 -->
 <!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Outre son coût, la mesure est peu efficace, car elle rend la consommation insensible au prix, puisque celui-ci est administré par l’État et que les pays producteurs sont incités à maintenir des prix élevés au détriment des pays importateurs.
 
@@ -1064,7 +1014,6 @@ Le produit des trois taxes nationales sur les énergies fossiles (TICPE, TICGN, 
 
 <!-- p. 45 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 33 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Répartition du bénéfice du rendement de la fiscalité énergétique fossile nationale en 2018
 
@@ -1104,7 +1053,6 @@ Le compte d’affectation spéciale (CAS) « Transition énergétique » a été
 
 <!-- p. 46 -->
 <!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 À compter de 2017, les règles d’affectation du CAS « Transition énergétique » ont été modifiées pour se conformer au régime européen des aides d’État58. En 2017, les fractions du produit de la TICFE59 et de la TICGN ont été remplacées par l’affectation d’une fraction de TICPE et d’une fraction du produit de la TICC plafonnée à 1 M€, auxquels ont été ajoutés les revenus tirés par l’État de la mise aux enchères des certificats d’origine (32 M€ prévus en 2019). La fraction de TICPE affectée au CAS a été de 6,9 Md€ en 2017 et de 6,6 Md€ en 2018. 7,2 Md€ sont prévus en 2019.
 
@@ -1116,7 +1064,6 @@ Instrument de rendement, la TIPP/TICPE a été mobilisée comme vecteur budgéta
 
 <!-- p. 47 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 35 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution de l’utilisation du rendement de la TICPE (2000-2018)
 
@@ -1152,7 +1099,6 @@ Les affectations aux collectivités territoriales ont vocation à compenser des 
 
 <!-- p. 48 -->
 <!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La part versée à l’Agence de financement des infrastructures de France (AFITF), mise en place en 2015, vise à compenser l’impact financier de l’abandon de l’écotaxe poids lourds sur la trajectoire de recettes de l’établissement et à assurer le paiement des indemnités de sortie du contrat de partenariat relatif à la mise en place de cette écotaxe.
 
@@ -1170,7 +1116,6 @@ Après le protocole de Montréal de 1987 relatif aux substances qui appauvrissen
 
 <!-- p. 49 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 37 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 L’accord de Rio trouve sa concrétisation dans le protocole de Kyoto, signé le 11 décembre 1997 et entré en vigueur le 16 février 2005, aux termes duquel les États parties souscrivent des engagements chiffrés en termes de réduction des émissions de gaz à effet de serre (- 5 % en 2012 par rapport au niveau de 1990). Pour aider les pays développés à atteindre leurs objectifs, le protocole prévoit la création d’un marché carbone international reposant sur l’attribution, à partir de 2008, de quotas de carbone par pays. Si les émissions réelles d’un pays sont supérieures ou inférieures à son objectif, le pays peut racheter ou revendre des quotas.
 
@@ -1190,7 +1135,6 @@ Ce système couvre environ 45 % des émissions de l’Espace économique europé
 
 <!-- p. 50 -->
 <!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Entre 2008 et 2017, le prix de la tonne de CO2 est passé de 20 € à 5 €. En 2019, il se rapproche de 25 €. On estime souvent qu’un signal-prix de 30 € est nécessaire pour que les industriels modifient leur façon de produire pour la rendre plus propre.
 
@@ -1200,7 +1144,6 @@ Pour la phase 3 (2013-2020), la mise aux enchères est la méthode par défaut p
 
 <!-- p. 51 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 39 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La phase 4 (2021-2030) prévoit notamment une baisse du nombre total de quotas de de 2,2 % par an à partir de 2021, contre 1,74 % actuellement, ainsi qu’une augmentation du nombre de quotas mis en réserve et un meilleur ciblage des secteurs exposés à des fuites de carbone.
 
@@ -1218,7 +1161,6 @@ D’autres outils peuvent être mobilisés pour inciter aux investissements perm
 
 <!-- p. 52 -->
 <!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Dans son rapport de 2009 sur La valeur tutélaire du carbone, la commission présidée par Alain Quinet avait préconisé une valeur de la tonne de carbone de 100 € en 2030, montant par la suite repris par la loi de transition énergétique pour la croissance verte du 17 août 2015.
 
@@ -1232,7 +1174,6 @@ fossiles est aussi à l’origine d’externalités négatives non liées au cli
 
 <!-- p. 53 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 41 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Tableau n° 5 : Répartition des émissions mondiales de CO2
 
@@ -1244,7 +1185,6 @@ Dans l’ensemble, les instruments de tarification du carbone n’assurent qu’
 
 <!-- p. 54 -->
 <!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Part des émissions mondiales de carbones couvertes par des instruments de tarification du carbone
 
@@ -1295,7 +1235,6 @@ Les taux appliqués dans les différents pays présentent aussi de fortes dispar
 
 <!-- p. 55 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 43 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Taux nominaux de la tarification carbone, montant des recettes et part des émissions couvertes
 
@@ -1303,7 +1242,6 @@ Note de lecture : la taille de cercles est proportionnelle aux recettes de la ta
 
 <!-- p. 56 -->
 <!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La composante carbone française apparaît volontariste puisque le taux nominal compte parmi les plus élevés et les recettes fiscales recouvrées sont substantielles, au regard des comparaisons étrangères.
 
@@ -1321,7 +1259,6 @@ En 2009, le projet de loi de finances pour 2010 prévoyait la création d’une 
 
 <!-- p. 57 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 45 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Le choix d’inclure une composante carbone dans la fiscalité énergétique préexistante et de définir une trajectoire de hausse progressive
 
@@ -1335,7 +1272,6 @@ La loi de finances pour 2014 a fixé une valeur initiale du carbone incorporé a
 
 <!-- p. 58 -->
 <!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ### Le moratoire intervenu fin 2018
 
@@ -1369,7 +1305,6 @@ L’évaluation préalable des articles du projet de loi de finances pour 2018 n
 
 <!-- p. 59 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 47 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Surplus de recettes attendu de la révision des tarifs de la TICPE, de la TICGN et de la TICC prévue par le PLF 2018
 
@@ -1411,7 +1346,6 @@ En premier lieu, la hausse des prix mondiaux a été forte.
 
 <!-- p. 60 -->
 <!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution du cours du brent (mai 2018-juillet 2019)
 
@@ -1425,7 +1359,6 @@ La Suède a inscrit en effet sa trajectoire sur une période de plus de 20 ans, 
 
 <!-- p. 61 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 49 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Trajectoires comparées de la tonne carbone en Suède et en France (1991-2022)
 
@@ -1467,7 +1400,6 @@ Les enjeux fiscaux totaux excèdent néanmoins ce périmètre et s’élèvent �
 
 <!-- p. 62 -->
 <!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Si la fiscalité environnementale a longtemps été moins élevée en France que dans la plupart des pays européens, la tendance s’est inversée depuis 2014 avec la montée en charge du rendement de la TICPE, de telle sorte que, hors Italie, la France est aujourd’hui, parmi les grands pays d’Europe occidentale, un de ceux dont la part de la fiscalité environnementale est la plus élevée dans le PIB (2,4 % du PIB en 2018).
 
@@ -1483,7 +1415,6 @@ Présentée comme une taxe incitative, la composante carbone a été assortie à
 
 <!-- p. 63 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 51 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Chapitre II
 
@@ -1503,7 +1434,6 @@ L’utilisation de ressources collectées doit prendre en compte l’érosion de
 
 <!-- p. 64 -->
 <!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## I - Des objectifs environnementaux plus ambitieux, inatteignables sans changements de comportements
 
@@ -1543,7 +1473,6 @@ Ce constat global n’en masque pas moins des disparités importantes dans les t
 
 <!-- p. 65 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 53 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 1 - Des objectifs nationaux définis en cohérence avec l’accord de Paris sur le climat
 
@@ -1557,7 +1486,6 @@ Dans la continuité de ces engagements, la France a procédé en 2018-2019 à la
 
 <!-- p. 66 -->
 <!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Figure 1 : Articulation entre les différents documents de programmation environnementale
 
@@ -1571,7 +1499,6 @@ Ces nouveaux objectifs sont d’ores et déjà inscrits dans le projet de loi re
 
 <!-- p. 67 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 55 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 2 - La nécessité d’une réduction forte des émissions pour l’ensemble des secteurs
 
@@ -1587,7 +1514,6 @@ Le bilan provisoire du premier budget carbone 2015-2018 indique un dépassement 
 
 <!-- p. 68 -->
 <!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Source : projet de Stratégie nationale bas carbone, décembre 2018.
 
@@ -1601,7 +1527,6 @@ Si la France a réussi à engager une dynamique de baisse des émissions de gaz 
 
 <!-- p. 69 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 57 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 1 - Un découplage entre croissance économique et émissions depuis 1990
 
@@ -1641,7 +1566,6 @@ Ces résultats traduisent une diminution de l’intensité carbone de l’écono
 
 <!-- p. 70 -->
 <!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Des retards sur les objectifs, en particulier sur les transports et le bâtiment
 
@@ -1663,7 +1587,6 @@ Pour le bâtiment, les émissions ont diminué de 8 % entre 1990 et 2018, sous l
 
 <!-- p. 71 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 59 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Pour le transport, les émissions ont augmenté de 10 % entre 1990 et 2018 car les gains d’efficacité énergétique des véhicules ou de contenu carbone de l’énergie finale n’ont pas suffi face à la croissance de la demande et à la baisse du taux d’occupation des véhicules. En dehors de la période 1995-2010, durant laquelle la part modale du train a crû de trois points pour les voyageurs, les reports modaux ont été en faveur des modes très carbonés, notamment les deux-roues motorisés et les poids lourds78.
 
@@ -1675,7 +1598,6 @@ Le transport aérien intérieur représentait 2,8 % des émissions de CO2 (4,8 M
 
 <!-- p. 72 -->
 <!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## II - Un effet limité sur les équilibres macroéconomiques, mais une contribution significative à la réduction des émissions de gaz à effet de serre
 
@@ -1695,7 +1617,6 @@ Un second ensemble de travaux analyse les effets spécifiques de la mise en œuv
 
 <!-- p. 73 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 61 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 En orientant les investissements vers la recherche d’une meilleure efficacité énergétique (isolation d’un bâtiment, remplacement des passoires énergétiques) ou vers le développement des énergies propres (installation d’une chaudière fonctionnant aux énergies renouvelables), la fiscalité carbone cherche à créer des effets de substitution. L’impact de la fiscalité carbone sur les émissions de gaz à effet de serre doit être évalué en tenant compte à la fois des possibilités de substitution au niveau microéconomique et des risques d’effet rebond86. Il est aussi dépendant du bouclage macroéconomique, puisque les émissions sur le territoire national demeurent liées au niveau d’activité économique et à la structure sectorielle de l’économie, tant que celle-ci n’est pas totalement découplée des émissions de gaz à effet de serre.
 
@@ -1707,7 +1628,6 @@ L’analyse de l’impact macroéconomique se mesure en écart par rapport à un
 
 <!-- p. 74 -->
 <!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 L’analyse des impacts macroéconomiques de la fiscalité carbone est aussi fortement influencée par la situation de l’économie. De même, les hypothèses concernant la flexibilité des salaires et l’élasticité de la demande de travail des entreprises aux salaires réels sont importantes dans l’évaluation macroéconomique de long terme88.
 
@@ -1723,7 +1643,6 @@ Du côté de la demande, une hausse de la taxe carbone réduit le pouvoir d’ac
 
 <!-- p. 75 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 63 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Les principaux canaux de transmission de la fiscalité carbone sur les équilibres macroéconomiques
 
@@ -1767,14 +1686,11 @@ Afin de mesurer les effets macroéconomiques de la fiscalité carbone, le Consei
 
 <!-- p. 76 -->
 <!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 En retenant comme hypothèse une augmentation progressive de la fiscalité carbone à 100 €2030 /tCO2 à l’horizon 2030 sans recyclage des recettes, que ce soit sous forme de compensations ciblées et/ou de baisse d’autres prélèvements93, l’impact macroéconomique est légèrement négatif, de l’ordre de 0,1 point de PIB à l’horizon 2030.
 
-##### Tableau n° 6 : Résultats macroéconomiques d’une fiscalité carbone portée à 100€2030 / tCO2 en 2030 sans recyclage des recettes
-
 <!-- tableau id=p076-t285 pages=76 -->
-Tableau n° 6 : Résultats macroéconomiques d’une fiscalité carbone portée à 100€2030 / tCO2 en 2030 sans recyclage des recettes
+- **Titre** : Tableau n° 6 : Résultats macroéconomiques d’une fiscalité carbone portée à 100€2030 / tCO2 en 2030 sans recyclage des recettes
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2030 | 2050 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1791,9 +1707,9 @@ Tableau n° 6 : Résultats macroéconomiques d’une fiscalité carbone portée 
 | Emploi (en milliers) | 0 | -1 | -3 | -6 | -9 | -13 | -36 | -14 |
 | Balance commerciale (en point de PIB) | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,2 | 0,1 |
 | Facture énergétique (en point de PIB) | 0,0 | 0,0 | 0,0 | 0,0 | -0,1 | -0,1 | -0,2 | -0,1 |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle ThreeME.
+- **Source** : CPO, à partir des résultats du modèle ThreeME.
+<!-- /tableau -->
 
 Cependant, ces résultats ne tiennent pas compte de l’effet potentiellement positif d’une consolidation budgétaire sur la croissance à moyen terme, ni des effets positifs liés à l’utilisation des nouvelles marges de manœuvre budgétaires résultant de la réduction du déficit.
 
@@ -1805,7 +1721,6 @@ Lorsque les recettes sont recyclées, il est en revanche possible d’obtenir un
 
 <!-- p. 77 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 65 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Selon le dispositif retenu, la réutilisation des recettes permet de compenser les effets négatifs initiaux en favorisant un regain d’investissement ou de consommation et, par suite, en stimulant l’emploi.
 
@@ -1823,7 +1738,6 @@ En retenant comme hypothèse une augmentation progressive de la fiscalité carbo
 
 <!-- p. 78 -->
 <!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Le gain de PIB s’expliquerait, à parts égales, par une hausse de l’investissement et de la consommation des ménages, en partie annulée par une dégradation des exportations nettes. La hausse des investissements des ménages serait sensible en début de période, tandis que la hausse des investissements des entreprises serait plus progressive.
 
@@ -1835,7 +1749,6 @@ En alignant la trajectoire de fiscalité carbone sur la valeur de l’action pou
 
 <!-- p. 79 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 67 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Effets sur le PIB d’une fiscalité carbone portée à 250€2018 / tCO2 en 2030 avec recyclage des recettes
 
@@ -1851,7 +1764,6 @@ Le choix des modalités d’utilisation des recettes supplémentaires de la fisc
 
 <!-- p. 80 -->
 <!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 -un recyclage intégral sous forme de transfert direct aux ménages est plus favorable qu’un recyclage intégral sous forme d’une baisse d’impôt sur les sociétés à moyen terme, tant en termes de PIB que d’emploi. Le gain s’estompe toutefois à long terme ;
 
@@ -1865,12 +1777,9 @@ Ces impacts sont donc modestes, alors même que selon les projections européenn
 
 <!-- p. 81 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 69 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 7 : Effets macroéconomiques simulés d’une augmentation progressive de la trajectoire de la fiscalité carbone
 
 <!-- tableau id=p081-t206 pages=81 -->
-Tableau n° 7 : Effets macroéconomiques simulés d’une augmentation progressive de la trajectoire de la fiscalité carbone
+- **Titre** : Tableau n° 7 : Effets macroéconomiques simulés d’une augmentation progressive de la trajectoire de la fiscalité carbone
 
 | Impact économique | Scénario à 100€2030 / t CO2 en 2030 › Moyenne 2020-2022 | Scénario à 100€2030 / t CO2 en 2030 › 2030 | Scénario à 100€2030 / t CO2 en 2030 › 2050 | Scénario à 250€2018 / t CO2 en 2030 › Moyenne 2020-2022 | Scénario à 250€2018 / t CO2 en 2030 › 2030 | Scénario à 250€2018 / t CO2 en 2030 › 2050 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1878,9 +1787,9 @@ Tableau n° 7 : Effets macroéconomiques simulés d’une augmentation progressi
 | Impact sur l’investissement (% d’écart au tendanciel) | 0,1 | 0,6 | 0,5 | 0,2 | 2,7 | 3,1 |
 | Impact sur la consommation (% d’écart au tendanciel) | 0 | 0,2 | 0,2 | 0 | 0,7 | 1,2 |
 | Impact sur l’emploi (écart au tendanciel en milliers d’emplois) | 3 | 35 | 21 | 3 | 121 | 125 |
-<!-- /tableau -->
 
-Source : CPO, à partir du modèle ThreeME. Les présents résultats sont fondés sur une hypothèse commune de recyclage mixte des recettes (50 % des recettes prélevées sur les ménages redistribuées sous la forme de compensations aux ménages ; le reste utilisé sous forme de baisse de l’impôt sur les sociétés).
+- **Source** : CPO, à partir du modèle ThreeME. Les présents résultats sont fondés sur une hypothèse commune de recyclage mixte des recettes (50 % des recettes prélevées sur les ménages redistribuées sous la forme de compensations aux ménages ; le reste utilisé sous forme de baisse de l’impôt sur les sociétés).
+<!-- /tableau -->
 
 ### Une baisse des émissions de gaz à effet de serre à nuancer au regard du poids du carbone importé
 
@@ -1890,7 +1799,6 @@ Les émissions totales de gaz à effet de serre de la France en 2015 étaient d�
 
 <!-- p. 82 -->
 <!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 1 - La capacité de la fiscalité carbone à réduire les émissions de gaz à effet de serre dépend fortement de son niveau
 
@@ -1898,18 +1806,16 @@ Les émissions concernées par la composante carbone sur la base de son assiette
 
 Une trajectoire de fiscalité carbone progressivement relevée à 100 €2030/tCO2 en 2030 permettrait de réduire les émissions annuelles du secteur soumis à composante carbone de 11 Mt environ aux horizons 2030 et 2050 (-3 % par rapport au tendanciel).
 
-##### Tableau n° 8 : Estimation de la réduction des émissions de gaz à effet de serre avec fiscalité carbone portée à 100€2030 / tCO2 en 2030
-
 <!-- tableau id=p082-t454 pages=82 -->
-Tableau n° 8 :  Estimation de la réduction des émissions de gaz à effet de serre avec fiscalité carbone portée à 100€2030 / tCO2 en 2030
+- **Titre** : Tableau n° 8 :  Estimation de la réduction des émissions de gaz à effet de serre avec fiscalité carbone portée à 100€2030 / tCO2 en 2030
 
 | Par rapport au tendanciel (champ des émissions liées à la production d’énergie ou aux procédés industriels) | -11 Mt | Horizon 2030 › -11 Mt | -11 Mt | Horizon 2050 › -11 Mt |
 | --- | --- | --- | --- | --- |
 |  | -3 % |  | -3 % |  |
 | › Par rapport aux émissions soumises à composante carbone en 2019 |  | -5 % |  | -5 % |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle ThreeME.
+- **Source** : CPO, à partir des résultats du modèle ThreeME.
+<!-- /tableau -->
 
 Sur le champ des émissions soumises à la composante carbone, cela représenterait en 2030 une baisse de 3 % en 2030 et de 5 % en 2050 par rapport au tendanciel pour ces deux années.
 
@@ -1917,24 +1823,21 @@ Sur le champ des émissions soumises à la composante carbone, cela représenter
 
 <!-- p. 83 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 71 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Selon les résultats du modèle ThreeME, cette baisse progressive des émissions serait liée à la montée en puissance de la composante carbone et au temps d’adaptation des ménages et des entreprises à cette hausse de composante carbone. Pour l’ensemble de l’économie, les investissements d’efficacité énergétique, et plus largement les changements de comportement, réduiraient la consommation d’énergie de 3 % par rapport au tendanciel, en 2030 comme en 2050. Les baisses d’émissions seraient également dues à des investissements dans la production d’énergie décarbonée (+ 1 Md€ en cumulé sur 2020-2050) et à la baisse des investissements dans la production d’énergie carbonée, en particulier jusqu’en 2030 (- 4,2 Md€ en cumulé sur 2020-2050).
 
 En retenant une hypothèse de progression beaucoup plus rapide de la trajectoire de la fiscalité carbone alignée sur la valeur de l’action pour le climat en 2030 (250 €2018/t en 203098), la réduction des émissions serait de près de 40 Mt à l’horizon 2030 (-11 % par rapport au tendanciel) et de 56 Mt à l’horizon 2050 (-16 % par rapport au tendanciel).
 
-##### Tableau n° 9 : Estimation de la réduction des émissions de gaz à effet de serre avec fiscalité carbone portée à 250 €2018 / tCO2 en 2030
-
 <!-- tableau id=p083-t424 pages=83 -->
-Tableau n° 9 :  Estimation de la réduction des émissions de gaz à effet de serre avec fiscalité carbone portée à 250 €2018 / tCO2 en 2030
+- **Titre** : Tableau n° 9 :  Estimation de la réduction des émissions de gaz à effet de serre avec fiscalité carbone portée à 250 €2018 / tCO2 en 2030
 
 | Par rapport au tendanciel (champ des émissions liées à la production d’énergie ou aux procédés industriels) | -39 Mt | Horizon 2030 › -39 Mt | -56 Mt | Horizon 2050 › -56 Mt |
 | --- | --- | --- | --- | --- |
 |  | -11 % |  | -16 % |  |
 | › Par rapport aux émissions soumises à composante carbone en 2019 |  | -18 % |  | -26 % |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle ThreeME.
+- **Source** : CPO, à partir des résultats du modèle ThreeME.
+<!-- /tableau -->
 
 Les réductions d’émissions permises par une taxation plus élevée sont nettement plus importantes que dans l’hypothèse d’une trajectoire de fiscalité carbone à 100 €2030/tCO2 en 2030. Cet effet est notamment dû à des investissements additionnels cumulés dans la rénovation thermique des logements susceptibles d’atteindre 80 Md€ sur 2020-2050 par rapport à l’hypothèse d’une fiscalité carbone à 100 €/tCO2 en 2030, soit un triplement de ces investissements par rapport au tendanciel.
 
@@ -1944,7 +1847,6 @@ D’autres travaux de modélisation des baisses d’émission de gaz à effet de
 
 <!-- p. 84 -->
 <!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Une fiscalité carbone ayant une prise limitée sur l’empreinte carbone totale de la France en raison du poids des importations carbonées
 
@@ -1958,7 +1860,6 @@ Cette situation caractérise toutes les économies avancées. Les pays membres d
 
 <!-- p. 85 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 73 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Estimation de l’évolution de l’empreinte carbone de la France métropolitaine entre 1995 et 2016
 
@@ -1978,7 +1879,6 @@ On peut parler de fuites directes et indirectes. La littérature économique mon
 
 <!-- p. 86 -->
 <!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les premiers travaux sur les pertes de compétitivité dues à l’accroissement des coûts de production des entreprises des pays régulés en raison de la taxation des émissions polluantes donnaient à penser qu’elles étaient faibles105, notamment en raison de l’effet dit « de Porter » lié à l’effort d’innovation des firmes confrontées à la taxation de leurs émissions. Des travaux plus récents mettent cependant en évidence la réalité des havres de pollution106.
 
@@ -1992,7 +1892,6 @@ Voir également les travaux de Böhringer C., E.J. Balistreri et T.F. Rutherford
 
 <!-- p. 87 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 75 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Estimation de l’évolution de l’empreinte carbone de la France dans l’hypothèse d’une fiscalité carbone portée à 250 €2018 / tCO2 en 2030
 
@@ -2024,7 +1923,6 @@ La contribution de la fiscalité carbone pour réduire l’empreinte carbone de 
 
 <!-- p. 88 -->
 <!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## III - Des effets hétérogènes sur les ménages et sur les entreprises
 
@@ -2042,7 +1940,6 @@ L’analyse du budget des ménages sur longue période montre une parfaite stabi
 
 <!-- p. 89 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 77 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Au sein du budget des ménages, le poste « logement » a fortement progressé et est devenu le premier poste de dépense des ménages, passant de 11 % en 1960 à 26 % en 2017. Cependant, la facture énergétique TTC liée aux énergies domestiques consommées ne s’élève qu’à 4,2 %. Cette part de la facture énergétique du logement est restée stable depuis 30 ans, autour de 4 %110. C’est donc la part « hors énergie » du poste logement qui a augmenté de plus d’un tiers (16,2 % en 1990 contre 22,5 % en 2017)111 avec la hausse des loyers imputés et réels.
 
@@ -2054,7 +1951,6 @@ Cette proportion est globalement stable depuis 30 ans, soit entre 2,8 % et 3,5 %
 
 <!-- p. 90 -->
 <!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Postes de consommation des ménages en 1960, 1990 et 2017
 
@@ -2140,7 +2036,6 @@ La facture énergétique du logement par unité de consommation (UC) a, en moyen
 
 <!-- p. 91 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 79 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Facture énergétique « réelle » et pouvoir d’achat des ménages par unité de consommation depuis 1990
 
@@ -2178,7 +2073,6 @@ L’évolution comparée du prix (hors toutes taxes) du pétrole et des taxes mo
 
 <!-- p. 92 -->
 <!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution de la structure du prix de l’essence SP95 et du gazole
 
@@ -2229,7 +2123,6 @@ La création, puis la hausse, de la composante carbone depuis 2014, ont contribu
 
 <!-- p. 93 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 81 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La fiscalité sur l’électricité a aussi augmenté depuis 2010. En 2018, la fiscalité hors TVA représente une part quasi identique du prix TTC pour l’électricité (17,6 %) et pour le fioul (17,4 %). Cette part est néanmoins plus faible pour le gaz de ville (12,2 %).
 
@@ -2243,7 +2136,6 @@ Le parc de véhicules particuliers des ménages s’est profondément transform�
 
 <!-- p. 94 -->
 <!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution du parc de voitures particulières
 
@@ -2284,7 +2176,6 @@ Le nombre de kilomètres parcourus annuellement par véhicule est stable depuis 
 
 <!-- p. 95 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 83 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution de la consommation de carburant pour le transport
 
@@ -2320,7 +2211,6 @@ Deux phénomènes ont principalement soutenu la hausse de la mobilité moyenne d
 
 <!-- p. 96 -->
 <!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution des prix de l’immobilier en centre-ville et en zone périurbaine
 
@@ -2329,7 +2219,7 @@ En se fondant sur les données mobilisées par François Cusin dans son article 
 Écart de prix des logements entre le centre-ville et les zones périurbaines
 
 <!-- tableau id=p096-t337 pages=96 -->
-en 1990, 2007 et 2010
+- **Titre** : en 1990, 2007 et 2010
 
 | Agglomération | 10% des logements les › 1990 | 10% des logements les › 2007 | moins chers › 2010 | 10% des logements les › 1990 | 10% des logements les › 2007 | plus chers › 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2345,9 +2235,9 @@ en 1990, 2007 et 2010
 | › Strasbourg | -41% | -20% | -24% | -31% | -27% | -31% |
 | › Orléans | -37% | -14% | -10% | -35% | -29% | -37% |
 | › Nice | -56% | -50% | -57% | -45% | -55% | -48% |
-<!-- /tableau -->
 
-Source : à partir des données de François Cusin « Les prix immobiliers dans les métropoles françaises, un révélateur de la pénurie de logements ? », Revue de l’OFCE, n° 218, 2013. Lecture : une valeur négative indique que les logements en zone périurbaine sont moins chers qu’en centre-ville ; une valeur positive indique à l’inverse que les prix de centre-ville sont moins chers.
+- **Source** : à partir des données de François Cusin « Les prix immobiliers dans les métropoles françaises, un révélateur de la pénurie de logements ? », Revue de l’OFCE, n° 218, 2013. Lecture : une valeur négative indique que les logements en zone périurbaine sont moins chers qu’en centre-ville ; une valeur positive indique à l’inverse que les prix de centre-ville sont moins chers.
+<!-- /tableau -->
 
 De manière symétrique à la stabilité de la consommation de carburant, les émissions de gaz à effet de serre des voitures particulières sont restées stables sur longue période, représentant entre 53 et 55 % des émissions de gaz à effet de serre du secteur des transports, et entre 55 et 58 % des émissions du secteur routier.
 
@@ -2355,7 +2245,6 @@ De manière symétrique à la stabilité de la consommation de carburant, les é
 
 <!-- p. 97 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 85 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Répartition des émissions de gaz à effet de serre dans le secteur des transports et contribution des voitures particulières
 
@@ -2395,23 +2284,20 @@ Hors taxes, la facture moyenne des énergies domestiques est, en revanche, près
 
 <!-- p. 98 -->
 <!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 (respectivement 1 050 € et 590 € en 2019). La différence tient à la fiscalité totale, qui est en moyenne deux fois plus élevée sur les carburants que sur les énergies du logement : en 2019, les taxes représentent 61 % de la facture de carburant, contre 31 % pour les énergies du logement. La composante carbone, qui s’applique à tous les carburants et combustibles fossiles mais pas à l’ensemble des énergies domestiques (elle ne s’applique pas à l’électricité), représente un poids deux fois plus important pour le transport que pour le logement (8 % contre 4 % hors TVA en moyenne).
 
-##### Tableau n° 10 : Composition des factures énergétiques moyennes des ménages pour le logement et le transport en 2019
-
 <!-- tableau id=p098-t315 pages=98 -->
-Tableau n° 10 : Composition des factures énergétiques moyennes des ménages pour le logement et le transport en 2019
+- **Titre** : Tableau n° 10 : Composition des factures énergétiques moyennes des ménages pour le logement et le transport en 2019
 
 |  | Facture annuelle moyenne par ménage | Facture TTC (en €) | Facture HTT (en €) | Taxes (en €) | Part fiscalité | TVA | Composante carbone | Taxes hors TVA et composante carbone |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Énergies du logement | 1 530 | 1 050 | 480 | 31% | 15% | 4% | 12% |
 |  | Carburant | 1 520 | 590 | 930 | 61% | 17% | 8% | 37% |
 | Total |  | 3 050 | 1 640 | 1 410 | 46% | 16% | 6% | 24% |
-<!-- /tableau -->
 
-Source : CPO, à partir du modèle Prometheus (MTES-CGDD, actualisé 2017, prix et législation janvier 2019, revenus 2018).
+- **Source** : CPO, à partir du modèle Prometheus (MTES-CGDD, actualisé 2017, prix et législation janvier 2019, revenus 2018).
+<!-- /tableau -->
 
 Les comportements de consommation énergétique des ménages étant bien plus différenciés pour les déplacements que pour le logement, il en résulte mécaniquement une hétérogénéité bien plus grande de la facture énergétique pour les carburants que pour le logement.
 
@@ -2421,7 +2307,6 @@ En effet, le coefficient de dispersion des factures au sein de la population des
 
 <!-- p. 99 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 87 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Hétérogénéité des factures énergétiques des ménages et de la part de la fiscalité
 
@@ -2511,7 +2396,6 @@ La facture en énergie du logement dépend de l’énergie de chauffage123. La f
 
 <!-- p. 100 -->
 <!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les paramètres qui pèsent sur la facture de chauffage sont la taille du logement ( les ménages chauffés au fioul paient une facture 50 % plus élevée en moyenne que ceux chauffés au gaz de ville, mais occupent un logement d’une surface 30 % plus grande), la zone climatique (le « Sud-Est », où les besoins de chauffage sont plus faibles en moyenne, recourt en majorité au chauffage électrique), enfin les performances énergétiques et, dans une moindre mesure, le temps de présence dans le logement en journée, le degré d’équipement électroménager et le niveau de revenus.
 
@@ -2548,7 +2432,6 @@ Concernant la facture de carburant, la charge fiscale liée à la consommation e
 
 <!-- p. 101 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 89 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Facture énergétique moyenne de carburants et mobilité des ménages, selon les véhicules possédés
 
@@ -2630,7 +2513,6 @@ En 2015, 14 % de l’ensemble des salariés prennent chaque jour leur voiture po
 
 <!-- p. 102 -->
 <!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Proportion des salariés se déplaçant principalement en voiture dont le lieu de travail se situe à plus de 25 km de leur domicile parmi l’ensemble
 
@@ -2646,7 +2528,6 @@ La voiture est le moyen de transport le plus utilisé pour aller travailler, mê
 
 <!-- p. 103 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 91 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La voiture concerne moins de 45 % des salariés à Grenoble, Strasbourg et Bordeaux, les trois villes où l’usage du vélo pour aller travailler est le plus développé, ainsi qu’à Lille, troisième ville après Lyon et Paris où les transports en commun sont les plus utilisés.
 
@@ -2656,7 +2537,6 @@ Près d’un tiers des français pratiquent régulièrement ou occasionnellement
 
 <!-- p. 104 -->
 <!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Au total, la facture énergétique des ménages et la fiscalité qu’ils supportent varient d’abord en fonction de la taille du ménage (plus il y a de personnes qui composent le ménage, plus les déplacements et la surface du logement augmentent et plus la facture énergétique est importante). Elle varie aussi en fonction du degré de mobilité du ménage, de la taille du logement occupé, et de la zone d’habitation (plus on s’éloigne des centres urbains, plus le logement est spacieux, plus les contraintes de déplacement en voiture sont fortes et les distances parcourues élevées).
 
@@ -2674,7 +2554,6 @@ Les factures énergétiques augmentent avec les revenus des ménages, plus vite 
 
 <!-- p. 105 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 93 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Factures, taux d’effort énergétique et taux d’effort de la fiscalité énergétique selon les revenus du ménage
 
@@ -2754,23 +2633,22 @@ Cette substitution obéissait à un souci d’équité pour tous les ménages en
 
 <!-- p. 106 -->
 <!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Le chèque est destiné à payer une partie de la facture au fournisseur d’électricité, de gaz, de chaleur, de fioul domestique, ou d’autres combustibles de chauffage, des charges de chauffage pour les ménages logés dans un logement-foyer conventionné à l’APL, ou certaines dépenses de rénovation énergétique du logement. Son montant est fonction des revenus du ménage et du nombre de personnes qui le composent.
 
 Montant du chèque énergie en 2019 selon le revenu et la
 
 <!-- tableau id=p106-t333 pages=106 -->
-composition du ménage
+- **Titre** : composition du ménage
 
 |  | Revenu fiscal › RFR inférieur à 5 600 € par UC | de référence (RFR) › RFR de 5 600 € à 6 700 € par UC | par unité de consommation (UC) › RFR de 6 700 € à 7 700 € par UC | par unité de consommation (UC) › RFR de 7 700 € à 10 700 € par UC |
 | --- | --- | --- | --- | --- |
 | 1 UC | 194 € | 146 € | 98 € | 48 € |
 | › Entre 1 et 2 UC | 240 € | 176 € | 113 € | 63 € |
 | › 2 UC et plus | 277 € | 202 € | 126 € | 76 € |
-<!-- /tableau -->
 
-Source : service-public.fr. Lecture : les unités de consommations qui servent au calcul du chèque dont ainsi définies : une personne constitue 1 UC, la 2e personne du ménage constitue 0,5 UC, et chaque personne supplémentaire constitue 0,3 UC.
+- **Source** : service-public.fr. Lecture : les unités de consommations qui servent au calcul du chèque dont ainsi définies : une personne constitue 1 UC, la 2e personne du ménage constitue 0,5 UC, et chaque personne supplémentaire constitue 0,3 UC.
+<!-- /tableau -->
 
 En 2018, 3,6 millions de ménages ont touché ce chèque. En 2019, la cible a été élargie à 5,8 millions de ménages, soit 20 % des ménages les plus modestes, et les montants distribués ont été revalorisés de 50 € pour les bénéficiaires dans chacune des tranches. Le coût total est estimé à 850 M€ pour 2019 (contre 539,7 M€ en 2018).
 
@@ -2784,7 +2662,6 @@ En rapportant le poids relatif de la TVA à la TICPE, la TVA serait donc légèr
 
 <!-- p. 107 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 95 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 TVA (courbe bleue), tandis que la diminution du poids de la TICPE dans le revenu disponible est plus rapide que la TVA à partir du 6e décile.
 
@@ -2800,7 +2677,6 @@ Plus la zone d’habitation est rurale131, plus la facture énergétique du mén
 
 <!-- p. 108 -->
 <!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La fiscalité énergétique pèse davantage sur les ménages ruraux et périurbains, en raison de l’importance des déplacements routiers, que sur ceux habitant dans des grands centres urbains. Les simulations du modèle Prometheus montrent que le taux d’effort atteint 4,5 % du revenu en moyenne pour les ménages habitant en zone rurale, 3,9 % pour les unités urbaines de moins de 20 000 habitants, 3,5 % pour les unités urbaines moyennes de moins de 200 000 habitants, mais n’est que de 2,1 % pour l’unité urbaine de Paris.
 
@@ -2872,7 +2748,6 @@ Le croisement de l’approche par les revenus avec celle par la localisation met
 
 <!-- p. 109 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 97 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ### Des effets variables pour les entreprises selon les secteurs et activités économiques
 
@@ -2886,7 +2761,6 @@ Par acteurs :
 
 <!-- p. 110 -->
 <!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Par type d’instrument :
 
@@ -2902,7 +2776,6 @@ Les transports sont le principal secteur contributeur à la fiscalité énergét
 
 <!-- p. 111 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 99 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Répartition des émissions de CO2 et de la fiscalité sur les énergies fossiles par grands secteurs et activités (hors SEQE)
 
@@ -2942,7 +2815,6 @@ La fiscalité est l’instrument exclusif de tarification des émissions de CO2 
 
 <!-- p. 112 -->
 <!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Le niveau de tarification effective du carbone résulte à la fois de l’instrument économique mobilisé (taxe ou marché de quotas), du produit énergétique consommé et du niveau de la fiscalité qui y est associée, ainsi que des exonérations ou réductions de taxes. La combinaison de l’ensemble de ces paramètres aboutit à un niveau de tarification effective très hétérogène par secteur, comme par type d’énergie fossile.
 
@@ -2982,7 +2854,6 @@ Le secteur des transports138 supporte le niveau de tarification effective du car
 
 <!-- p. 113 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 101 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 L’hétérogénéité des tarifs implicites du carbone résulte également des dépenses fiscales, essentiellement rattachées à la TICPE (cf. supra).
 
@@ -3018,7 +2889,6 @@ Dans l’industrie manufacturière, l’essentiel des secteurs jugés exposés e
 
 <!-- p. 114 -->
 <!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Pour les secteurs non couverts par les mécanismes de protection, l’Ademe139 a cherché à identifier les installations industrielles potentiellement « sensibles » à la fiscalité énergétique fossile140. Elle a trouvé 29 sous-secteurs industriels pour lesquels le montant de composante carbone 2019 est supérieur à 0,5 % de la valeur ajoutée de 2014141. Pour 11 d’entre eux, ce montant est supérieur à 1 % de la valeur ajoutée, ce qui est le signe d’une éventuelle vulnérabilité au prix de l’énergie et à l’évolution de sa fiscalité.
 
@@ -3030,7 +2900,6 @@ De manière globale et à moyen terme, les simulations macroéconomiques réalis
 
 <!-- p. 115 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 103 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Impact sur la valeur ajoutée par secteur d’une trajectoire d’augmentation progressive de la fiscalité carbone à 100€/tCO2 en 2030
 
@@ -3042,7 +2911,6 @@ Le secteur des services est exposé à la composante carbone, mais voit tout de 
 
 <!-- p. 116 -->
 <!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## IV - Un « double dividende » incertain
 
@@ -3060,7 +2928,6 @@ La littérature économique différencie généralement la notion de deuxième d
 
 <!-- p. 117 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 105 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Le deuxième dividende dans la littérature économique
 
@@ -3080,7 +2947,6 @@ Certaines études académiques estiment que la recherche du bénéfice climatiqu
 
 <!-- p. 118 -->
 <!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Mireille Chiroleu-Assouline148  et Mouez Fodha estiment, pour leur part, que le deuxième dividende peut seulement apparaître s’il existe d’importantes distorsions fiscales affectant d’autres produits ou d’autres facteurs de production (capital ou travail). Ses conditions d’obtention dépendent, en outre, de l’existence d’un facteur de production ou d’une catégorie d’agents sur lesquels le fardeau de la taxe environnementale peut être reporté. L’obtention du deuxième dividende est plus probable : si l’assiette de la taxe carbone est initialement soumise à de faibles distorsions (assiette large) ; s’il existe des défaillances sur le marché du travail, et notamment une situation de chômage involontaire, ainsi qu’une concurrence imparfaite ; s’il y a une hétérogénéité des acteurs, qui permet de reporter le poids de la fiscalité préexistante d’un groupe vers un autre moins affecté par les distorsions, ce qui pose néanmoins des questions d’équité ; enfin, si la taxe porte sur des consommations ou des facteurs de production importés.
 
@@ -3096,7 +2962,6 @@ Dans son rapport de 2005 sur Fiscalité et environnement, le Conseil des impôts
 
 <!-- p. 119 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 107 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 1 - Concilier efficacité et équité
 
@@ -3110,7 +2975,6 @@ En outre, la littérature économique semble estimer que les ménages modestes e
 
 <!-- p. 120 -->
 <!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Plusieurs économistes estiment que les mesures d’utilisation qu’ils considèrent les plus efficaces économiquement (baisse des prélèvements sur le travail ou sur l’activité économique) ne sont pas nécessairement les plus acceptables pour les contribuables qui ont une préférence pour les transferts (lesquels sont souvent considérés comme moins efficaces économiquement)154.
 
@@ -3122,7 +2986,6 @@ Pour lever ces réticences, plusieurs leviers sont mobilisables : pédagogie de 
 
 <!-- p. 121 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 109 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Les exemples d’utilisation des recettes de la fiscalité carbone tirés des expériences étrangères
 
@@ -3146,16 +3009,13 @@ Le mécanisme de tarification du carbone a entraîné, entre 2012 et 2014, une h
 
 <!-- p. 122 -->
 <!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Une part importante des revenus de la taxe carbone australienne (40 %) a également été utilisée pour soutenir le secteur industriel dans la transition énergétique, avec des plans d’aide pour l’industrie intensive en émissions de gaz à effet de serre et exposée au commerce international.
 
 Compte tenu de la visée essentiellement budgétaire des accises sur les carburants dans la plupart des pays qui la pratiquent, les recettes affectées sont le plus souvent fléchées sur le secteur des transports (« benefit principle » : paiement d’un service utilisé), sans volonté de soutien à la transition énergétique. Ainsi, la taxe fédérale sur les carburants aux États-Unis est intégralement affectée à un fonds (highway trust fund) qui finance l’entretien du réseau autoroutier. Les mêmes types d’affectation se retrouvent en Inde ou en Corée du Sud. On peut citer aussi quelques cas isolés d’usage des revenus des taxes d’accise sur les carburants en direction de la transition environnementale (Luxembourg, Portugal, Pays-Bas).
 
-##### Tableau n° 11 : Modalités d’utilisation des recettes de la tarification du carbone au sein de 40 pays de l’OCDE et du G20 en 2016
-
 <!-- tableau id=p122-t438 pages=122 -->
-Tableau n° 11 :  Modalités d’utilisation des recettes de la tarification du carbone au sein de 40 pays de l’OCDE et du G20 en 2016
+- **Titre** : Tableau n° 11 :  Modalités d’utilisation des recettes de la tarification du carbone au sein de 40 pays de l’OCDE et du G20 en 2016
 
 |  | Recettes totales | Recettes fléchées › Affectation Engagements juridique politiques (%) (%) | Recettes fléchées › Affectation Engagements juridique politiques (%) (%) |  | Recettes non fléchées | Type de dépenses fléchées (%) › Réforme fiscale | Type de dépenses fléchées (%) › Transferts entre | Type de dépenses fléchées (%) › Transport s | Type de dépenses fléchées (%) › Environneme nt énergie | Type de dépenses fléchées (%) › Transferts ménages | Type de dépenses fléchées (%) › Autre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3166,9 +3026,9 @@ Tableau n° 11 :  Modalités d’utilisation des recettes de la tarification du 
 | Taxe carbone | 14,2 | 43 | 22 |  | 35 | 85,2 | 0 | 0 | 4,9 | 3,3 | 6,6 |
 | Marché ETS |  |  |  | 14 |  | 0 | 0 | 21,8 | 51,7 | 25,3 | 1,1 |
 | + | 6,9 | 78 | 8 |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : d’après OCDE, « The use of revenues from carbon pricing », février 2019.
+- **Source** : d’après OCDE, « The use of revenues from carbon pricing », février 2019.
+<!-- /tableau -->
 
 a) La baisse d’autres prélèvements obligatoires
 
@@ -3178,7 +3038,6 @@ Plusieurs pays du nord de l’Europe dans les années 1990 et la Slovénie en 20
 
 <!-- p. 123 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 111 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Le « green tax shift » suédois
 
@@ -3196,7 +3055,6 @@ La Finlande, les Pays-Bas, la Norvège (via son fonds souverain) et le Royaume-U
 
 <!-- p. 124 -->
 <!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### La mobilisation de la fiscalité carbone à des fins de consolidation budgétaire : l’exemple irlandais
 
@@ -3214,7 +3072,6 @@ Dès l’introduction de la taxe carbone en 2008, la Suisse a mis en place un sy
 
 <!-- p. 125 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 113 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Le débat sur la redistribution du dividende carbone aux États-Unis
 
@@ -3232,7 +3089,6 @@ Ainsi, en Allemagne, les recettes de la taxe sur l’énergie (carburants) et la
 
 <!-- p. 126 -->
 <!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 En Californie les recettes du système d’échanges de droits d’émission en Californie sont intégralement affectées au fonds pour la réduction des gaz à effet de serre (GGCR). Dans la province canadienne de l’Alberta, 60 % des recettes de la taxe carbone sont fléchées vers le soutien à la transition environnementale au sein du budget général.
 
@@ -3248,7 +3104,6 @@ Il peut en effet y avoir un conflit entre l’objectif environnemental (« premi
 
 <!-- p. 127 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 115 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les deux objectifs ne sont pas, néanmoins, inconciliables dès lors que le premier dividende environnemental est clairement assumé comme un objectif de premier rang. Cependant, la perspective d’atteindre le second objectif est conditionné à la dynamique d’érosion de l’assiette et à l’ampleur de la trajectoire d’augmentation de la fiscalité carbone.
 
@@ -3264,7 +3119,6 @@ Cette différence entre le court et le long terme s’explique par une certaine 
 
 <!-- p. 128 -->
 <!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Des travaux récents de Thomas Douenne ont permis de déterminer des coefficients d’élasticité de court terme selon la nature de l’énergie, le décile de revenu et la localisation du ménage167.
 
@@ -3278,7 +3132,6 @@ En effet, la baisse de la recette totale de TIPP/TICPE de 5,6 Md€ entre 2000 e
 
 <!-- p. 129 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 117 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Plusieurs mécanismes contribuant au phénomène d’érosion de l’assiette de la fiscalité pétrolière semblent donc, d’ores et déjà, en action. À défaut d’étude économétrique, il est difficile d’en quantifier les origines. Certaines relèvent des politiques publiques spécifiques en faveur de l’environnement déjà engagées (niveau de tarification de la consommation et effets de long terme de cette tarification170 ; durcissement des normes ; aides fiscales ou budgétaires en faveur de la performance énergétique ; réduction des subventions aux énergies fossiles ; politique de quotas ; etc.). D’autres sont liées à des éléments exogènes plus ou moins directs (prix hors toutes taxes de l’énergie, démographie, structure productive de l’économie, etc.).
 
@@ -3290,7 +3143,6 @@ Les simulations conduites avec le modèle ThreeME pour le Conseil des prélèvem
 
 <!-- p. 130 -->
 <!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution des recettes tendancielles de fiscalité sur les énergies fossiles (M€2015)
 
@@ -3304,7 +3156,6 @@ Autrement dit, toutes choses étant égales par ailleurs, l’augmentation des t
 
 <!-- p. 131 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 119 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution des recettes de fiscalité sur les énergies fossiles en portant la valeur du CO2 à 100€2030/t en 2030 (en M€ constants 2015)
 
@@ -3318,7 +3169,6 @@ Si une composante carbone fixée à 100 €2030/tCO2 à l’horizon 2030 a juste
 
 <!-- p. 132 -->
 <!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 317 €2030)172. Selon les résultats obtenus du modèle ThreeME, la recette supplémentaire nette des taxes sur les énergies fossiles serait de l’ordre de 26 Md€ à l’horizon 2030 par rapport à 2019.
 
@@ -3326,18 +3176,16 @@ Dans ce cas de figure, l’augmentation du rendement de la composante carbone (d
 
 Toutes choses égales par ailleurs, les résultats de la modélisation de cette hypothèse alignée sur la valeur du carbone préconisée par le rapport Quinet de 2019 semblent indiquer qu’un double dividende pourrait être constitué, sauf redistribution intégrale du produit de la taxe.
 
-##### Tableau n° 12 : Comparaison des résultats des simulations de baisse des émissions et de recettes supplémentaires en fonction de la trajectoire de composante carbone retenue à horizon 2030
-
 <!-- tableau id=p132-t375 pages=132 -->
-Tableau n° 12 :  Comparaison des résultats des simulations de baisse des émissions et de recettes supplémentaires en fonction de la trajectoire de composante carbone retenue à horizon 2030
+- **Titre** : Tableau n° 12 :  Comparaison des résultats des simulations de baisse des émissions et de recettes supplémentaires en fonction de la trajectoire de composante carbone retenue à horizon 2030
 
 | Hypothèse de tarif de composante carbone en 2030 | 100 €2030 / tCO2 | 250 €2018 / tCO2 |
 | --- | --- | --- |
 | Réduction des émissions de CO2 en 2030 par rapport au tendanciel (1er dividende) | -3 % | -11 % |
 | Recettes nettes supplémentaires mobilisables en 2030, en Md€2019 (2e dividende) | 0 | 26 |
-<!-- /tableau -->
 
-Source : CPO, à partir du modèle ThreeME. Note de lecture : le calcul des recettes nettes supplémentaires mobilisables en 2030 est la différence entre les recettes de fiscalité énergétique constatées en 2030 avec celles de 2018. Dans l’hypothèse de tarif de composante carbone à 100€2030 /tCO2, les recettes supplémentaires de la composante carbone ne compensent pas la contraction des recettes de la fiscalité énergétique fossile en raison de l’érosion de son assiette.
+- **Source** : CPO, à partir du modèle ThreeME. Note de lecture : le calcul des recettes nettes supplémentaires mobilisables en 2030 est la différence entre les recettes de fiscalité énergétique constatées en 2030 avec celles de 2018. Dans l’hypothèse de tarif de composante carbone à 100€2030 /tCO2, les recettes supplémentaires de la composante carbone ne compensent pas la contraction des recettes de la fiscalité énergétique fossile en raison de l’érosion de son assiette.
+<!-- /tableau -->
 
 Cependant, une telle hypothèse rendrait plus aigües la problématique de distribution pour les ménages et de soutenabilité pour les entreprises, ainsi que la question d’un dispositif de compensation. Elle augmenterait en effet plus significativement les tarifs de fiscalité énergétique, entre 75 et 87 centimes d’euros/ litre (c€/l), y compris TVA pour les carburants en 2030 par rapport à 2019, sans compter l’évolution du prix du pétrole hors taxes.
 
@@ -3345,7 +3193,6 @@ Cependant, une telle hypothèse rendrait plus aigües la problématique de distr
 
 <!-- p. 133 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 121 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### ______________ CONCLUSION INTERMEDIAIRE _____________
 
@@ -3363,7 +3210,6 @@ Au plan macroéconomique, la composante carbone n’a qu’un impact très modes
 
 <!-- p. 134 -->
 <!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 S’agissant des ménages, la taxe carbone, à l’instar d’autres impôts indirects comme la TVA, est une imposition régressive qui pèse proportionnellement davantage sur les ménages modestes et les ménages ruraux ou habitant dans des aires urbaines de moins de 200 000 habitants. La part des dépenses d’énergie des ménages liées au logement ou au transport dans le budget global des ménages présente néanmoins une grande stabilité sur longue période, autour de 3 % (1 530 € en moyenne par ménage) s’agissant de la facture énergétique liée au logement et de 3 % également pour la fiscalité énergétique liée au transport (1 520 € en moyenne par ménage). La part de la fiscalité dans les dépenses énergétiques de transport (61 %) est néanmoins beaucoup plus élevée que pour les dépenses énergétiques du logement (31 %).
 
@@ -3373,7 +3219,6 @@ Enfin, l’utilisation des recettes générées par la taxe carbone constitue un
 
 <!-- p. 135 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 123 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Chapitre III
 
@@ -3393,7 +3238,6 @@ Les enjeux visés par la fiscalité carbone étant mondiaux, il est essentiel en
 
 <!-- p. 136 -->
 <!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## I - Une fiscalité carbone à placer dans une stratégie d’ensemble
 
@@ -3411,7 +3255,6 @@ La première retiendrait une trajectoire d’augmentation relativement modérée
 
 <!-- p. 137 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 125 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La seconde hypothèse constitue la borne extrême d’augmentation de la fiscalité carbone, en s’appuyant sur la valeur de l’action pour le climat calculée par le rapport Quinet de 2019, en retenant une cible de valeur du carbone de 250 €2018 /tCO2 à l’horizon 2030 (soit 317 €2030 /tCO2), soit un quasi sextuplement en dix ans. Les « pas » d’augmentation annuelle seraient plus conséquents, de l’ordre de 25 € /tCO2 en moyenne tous les ans174 (soit une augmentation annuelle de l’ordre de 5,6 à 6,5 c€ courants par litre de carburant).
 
@@ -3452,7 +3295,6 @@ Par rapport à une baisse tendancielle des émissions de -25 % en 2030 avec les 
 
 <!-- p. 138 -->
 <!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 par rapport à 1990175. Même avec une trajectoire très ambitieuse de progression, la fiscalité carbone devrait être complétée par d’autres instruments pour espérer atteindre la baisse de 40 % des émissions en 2030. De 6 à 11 points de baisse des émissions devraient être procurés par ces autres instruments, dans les deux hypothèses. En cas de maintien durable du gel, il faudrait trouver 15 points de baisse des émissions ailleurs.
 
@@ -3474,12 +3316,9 @@ Le tableau ci-dessous donne la chronique des surcoûts de facture énergétique 
 
 <!-- p. 139 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 127 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 13 : Surcoûts de court terme de la facture énergétique annuelle moyenne des ménages selon deux hypothèses d’augmentation de la fiscalité carbone
 
 <!-- tableau id=p139-t218 pages=139 -->
-Tableau n° 13 :  Surcoûts de court terme de la facture énergétique annuelle moyenne des ménages selon deux hypothèses d’augmentation de la fiscalité carbone
+- **Titre** : Tableau n° 13 :  Surcoûts de court terme de la facture énergétique annuelle moyenne des ménages selon deux hypothèses d’augmentation de la fiscalité carbone
 
 | En écart par rapport à 2019 | + | 2020 › En €2019 | 2020 › en % | 2021 › En €2019 | 2021 › en % | 2022 › En €2019 | 2022 › en % | 2023 › En €2019 | 2023 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3491,15 +3330,14 @@ Tableau n° 13 :  Surcoûts de court terme de la facture énergétique annuelle 
 | › Trajectoire cible 250€2018 | - dont effet fiscalité carbone sur énergies domestiques | \+25 | \+1,7% | \+50 | \+3,3% | \+74 | \+5,0% | \+97 | \+6,5% |
 | › /tCO2 en 2030 | - dont effet fiscalité carbone sur carburant | \+31 | \+2,0% | \+59 | \+3,9% | \+83 | \+5,5% | \+108 | \+7,1% |
 |  | Total effet fiscalité carbone | \+57 | \+1,9% | \+109 | \+3,6% | \+157 | \+5,2% | \+205 | \+6,8% |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle Prometheus (MTES/CGDD). Montants calculés après prise en compte des élasticités. En 2019, la facture énergétique moyenne s’élève à 3 017 € TTC, dont 1 520 € pour les carburants et 1 497 € pour les énergies domestiques après effet du chèque énergie.
+- **Source** : CPO, à partir des résultats du modèle Prometheus (MTES/CGDD). Montants calculés après prise en compte des élasticités. En 2019, la facture énergétique moyenne s’élève à 3 017 € TTC, dont 1 520 € pour les carburants et 1 497 € pour les énergies domestiques après effet du chèque énergie.
+<!-- /tableau -->
 
 Il en ressort que la hausse brute de la facture énergétique due à l’alourdissement de la fiscalité carbone est en partie absorbée par une réduction des consommations, traduisant le jeu des élasticités de court terme176. Les ménages sont donc globalement plus prompts à baisser à court terme leur consommation de carburant que leur consommation de combustibles du logement. La réduction de la facture est cinq fois plus élevée pour les carburants que pour les énergies domestiques177.
 
 <!-- p. 140 -->
 <!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Décomposition du surcoût de facture énergétique totale liée à la hausse de la fiscalité carbone en 2023 par rapport à 2019
 
@@ -3575,12 +3413,9 @@ Ainsi, avec une cible de 100 €2030 /tCO2 à l’horizon 2030, la hausse de la 
 
 <!-- p. 141 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 129 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 14 : Surcoûts liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, selon le quintile de revenus
 
 <!-- tableau id=p141-t302 pages=141 -->
-Tableau n° 14 :  Surcoûts liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, selon le quintile de revenus
+- **Titre** : Tableau n° 14 :  Surcoûts liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, selon le quintile de revenus
 
 | Trajectoire cible | En % du revenu total du ménage › 10 % les plus affectés | 1er quintile › >0,6 | 2e quintile › >0,3 | 3e quintile › >0,3 | 4e quintile › >0,2 | 5e quintile › >0,2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3599,20 +3434,17 @@ Tableau n° 14 :  Surcoûts liés à une hausse de la fiscalité carbone en 2023
 | Trajectoire cible | 10 % les plus affectés | >300 | >345 | >405 | >485 | >550 |
 | 250€2018 | Moyenne | 140 | 170 | 200 | 245 | 280 |
 | /tCO2 en 2030 | 10 % les moins affectés | <0 | <15 | <30 | <40 | <45 |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle Prometheus (MTES/CGDD). Résultats avec élasticités.
+- **Source** : CPO, à partir des résultats du modèle Prometheus (MTES/CGDD). Résultats avec élasticités.
+<!-- /tableau -->
 
 Les différences en fonction de la taille de l’unité urbaine d’habitation sont, en revanche, moins marquées.
 
 <!-- p. 142 -->
 <!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 15 : Surcoûts liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, selon la taille de l’unité urbaine d’habitation
 
 <!-- tableau id=p142-t218 pages=142 -->
-Tableau n° 15 :  Surcoûts liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, selon la taille de l’unité urbaine d’habitation
+- **Titre** : Tableau n° 15 :  Surcoûts liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, selon la taille de l’unité urbaine d’habitation
 
 | Trajectoire | En % du revenu total du ménage › 10 % les plus affectés | Com-munes rurales › >0,3 | UU < 20 000 hab. › >0,3 | UU 20 000 - 200 000 hab. › >0,3 | UU 200 000 – 2 M hab. › >0,3 | UU de Paris › >0,3 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3631,22 +3463,19 @@ Tableau n° 15 :  Surcoûts liés à une hausse de la fiscalité carbone en 2023
 | Trajectoire | 10 % les plus affectés | >430 | >400 | >400 | >440 | >485 |
 | cible 250€2018 | Moyenne | 210 | 195 | 200 | 215 | 215 |
 | /tCO2 en 2030 | 10 % les moins affectés | <30 | <25 | <35 | <25 | <0 |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle Prometheus (MTES/CGDD). Résultats avec élasticités.
+- **Source** : CPO, à partir des résultats du modèle Prometheus (MTES/CGDD). Résultats avec élasticités.
+<!-- /tableau -->
 
 L’hétérogénéité de la distribution dépend essentiellement des pratiques de déplacements par la route et notamment de la grande variété des besoins de mobilité contrainte des ménages, avec une sensibilité particulière des prix à la pompe.
 
 <!-- p. 143 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 131 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 En retenant l’hypothèse de prix HT stables des carburants et des autres déterminants de la facture de carburant178, y compris les certificats d’économie d’énergie, l’impact sur les prix à la pompe peut être calculé.
 
-##### Tableau n° 16 : Impact sur les prix à la pompe des carburants de deux hypothèses de hausse de la fiscalité carbone
-
 <!-- tableau id=p143-t254 pages=143 -->
-Tableau n° 16 :  Impact sur les prix à la pompe des carburants de deux hypothèses de hausse de la fiscalité carbone
+- **Titre** : Tableau n° 16 :  Impact sur les prix à la pompe des carburants de deux hypothèses de hausse de la fiscalité carbone
 
 | Gazole › En € courants | + | 2023 › par litre | 2023 › pour un plein de 40 litres | 2030 › par litre | 2030 › pour un plein de 40 litres |
 | --- | --- | --- | --- | --- | --- |
@@ -3667,15 +3496,14 @@ Tableau n° 16 :  Impact sur les prix à la pompe des carburants de deux hypoth�
 | ››› Trajectoire cible | Surcoût fiscalité énergétique | \+0,23 € | \+9,06 € | \+0,62 € | \+24,92 € |
 | ››› 250€2018 | Surcoût TVA | \+0,05 € | \+1,81 € | \+0,12 € | \+4,98 € |
 | ›› /tCO2 en 2030 | Surcoût total | \+0,27 € | \+10,87 € | \+0,75 € | \+29,90 € |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 [^178]: 178 Le prix du carburant est également déterminé par la marge brute de raffinage et par la marge brute de transport-distribution, qui couvre également le coût des obligations supportées par les carburants : certificats d’économie d’énergie (CEE), incorporation des biocarburants (taxe incitative à l’incorporation de biocarburant - TIRIB), obligation de recours au pavillon français, obligation de stocks stratégiques.
 
 <!-- p. 144 -->
 <!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Avec une cible de 100€ /tCO2 en 2030, la hausse des prix à la pompe se situerait entre 6 et 8c€/l en 2023 et entre 27 et 32c€/l en 2030 respectivement pour l’essence et pour le gazole. Le surcoût cumulé en euros courants (+ 18,5 % pour l’essence et + 25 % pour le gazole en 2030 par rapport à 2018) semble limité si on le rapporte aux prévisions d’inflation sur la même période (+18,5 %)179.
 
@@ -3693,7 +3521,6 @@ Peu d’études sont disponibles sur les effets microéconomiques de la hausse d
 
 <!-- p. 145 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 133 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les récents travaux de Damien Dussaux181, conduits dans le cadre de l’OCDE, apportent néanmoins des éclairages sur le secteur manufacturier. Ils tendent à conclure que l’accroissement des prix de l’énergie en France se traduit par une baisse des consommations énergétiques avec un coefficient d’élasticité de 0,5, et une baisse des émissions de CO2 avec un coefficient d’élasticité de 0,8. Les entreprises françaises sont considérées comme plus sensibles à une augmentation du prix des énergies fossiles que de l’électricité, ce qui se répercute sur l’emploi avec un coefficient d’élasticité de 0,15182. Cet effet négatif sur l’emploi serait néanmoins variable selon la taille des entreprises : les PME auraient tendance à privilégier la réduction de l’intensité énergétique davantage que les grandes entreprises et à ne pas réduire l’emploi à court terme183.
 
@@ -3705,7 +3532,6 @@ Cette même étude a simulé les effets à court terme sur l’emploi et sur les
 
 <!-- p. 146 -->
 <!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ### Une nécessaire remise en cause des dépenses fiscales affectant l’efficacité de la fiscalité du carbone
 
@@ -3725,7 +3551,6 @@ Pour les autres dépenses fiscales, les autorités françaises disposent de marg
 
 <!-- p. 147 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 135 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Quelques principes peuvent guider ce réexamen.
 
@@ -3739,7 +3564,6 @@ Plusieurs dépenses fiscales relatives à la TICPE présentent un taux de soutie
 
 <!-- p. 148 -->
 <!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Tableau n° 17 : Montants et émissions de CO2 associés aux mesures fiscale de soutien sectoriel par détaxe de carburant en 2014
 
@@ -3751,7 +3575,6 @@ Bien que le constat de l’orientation défavorable à l’environnement des dé
 
 <!-- p. 149 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 137 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Des rapports d’évaluation restés sans suite
 
@@ -3771,7 +3594,6 @@ C’est ainsi que les bénéficiaires des exonérations de TICPE, prévues par l
 
 <!-- p. 150 -->
 <!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Il en est de même pour les dépenses fiscales qui prennent la forme de remboursements partiels de TICPE, pour le transport routier de marchandises (1,10 Md€ en 2018190, contre 357 M€ en 2014), le transport routier de voyageurs (167 M€ en 2018), les taxis ( 43 M€ en 2018) et le gazole agricole (240 M€ en 2018, avantage qui s’ajoute au tarif réduit de TICPE).
 
@@ -3809,7 +3631,6 @@ La stagnation (voire la légère augmentation récente) des émissions de gaz à
 
 <!-- p. 151 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 139 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Une suppression, même progressive, de cette dépense fiscale poserait néanmoins la question de la compétitivité du pavillon français et de la fuite d’assiette en raison de l’écart de fiscalité pétrolière avec les pays européens voisins. Force est cependant de constater que la fuite d’assiette est déjà constatée, 75 % des poids lourds étrangers circulant en France ne s’avitaillant pas en carburant en France191, et que le remboursement de TICPE bénéficie également aux poids lourds étrangers.
 
@@ -3823,7 +3644,6 @@ Le maintien du dispositif de remboursement de TICPE pour le transport routier de
 
 <!-- p. 152 -->
 <!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 3 - Remettre en cause certaines exonérations pour inclure une composante carbone
 
@@ -3841,12 +3661,9 @@ Pour les autres secteurs, l’impact sur les coûts de revient serait de 659 M�
 
 <!-- p. 153 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 141 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 18 : Synthèse des dépenses fiscales relatives à la TICPE pouvant être remises en cause ou aménagées
 
 <!-- tableau id=p153-t288 pages=153 -->
-Tableau n° 18 : Synthèse des dépenses fiscales relatives à la TICPE pouvant être remises en cause ou aménagées
+- **Titre** : Tableau n° 18 : Synthèse des dépenses fiscales relatives à la TICPE pouvant être remises en cause ou aménagées
 
 | Dépense fiscale › Tarif de remboursement de | Montant (en Md€) | Commentaire › Pourrait être supprimé ou a minima resserré pour ne pas permettre le remboursement de la composante |
 | --- | --- | --- |
@@ -3858,9 +3675,9 @@ Tableau n° 18 : Synthèse des dépenses fiscales relatives à la TICPE pouvant 
 | Total | 2,46 |  |
 | (Pour mémoire : exonération de TICPE pour le carburant des aéronefs, hors tourisme) | 3,41 |  |
 | (Pour mémoire : exonération de TICPE pour le carburant des bateaux, hors plaisance) | 0,58 |  |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 ### Une fiscalité carbone à conjuguer avec d’autres instruments
 
@@ -3868,7 +3685,6 @@ La fiscalité des énergies fossiles est déjà très sollicitée pour assurer l
 
 <!-- p. 154 -->
 <!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 1 - Une meilleure articulation avec les autres instruments de fiscalité environnementale, notamment dans le secteur des transports
 
@@ -3886,10 +3702,9 @@ Il ressortait de cette étude que le coût des circulations routières n’étai
 
 <!-- p. 155 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 143 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p155-t176 pages=155 -->
-la couverture des externalités par les recettes, il existait une très grande hétérogénéité pour les poids lourds selon que la circulation routière interurbaine s’effectuait sur le réseau concédé (sur-couverture des externalités en raison des péages) ou sur le réseau non concédé – national ou local – avec une sous-couverture très importante pour ce dernier. Elle concluait également que la TIPP (désormais TICPE) méritait d’être complétée par une taxation du CO2 s’appliquant à l’ensemble des carburants routiers. Bilan de couverture des coûts de la circulation routière en France en 2005
+- **Titre** : la couverture des externalités par les recettes, il existait une très grande hétérogénéité pour les poids lourds selon que la circulation routière interurbaine s’effectuait sur le réseau concédé (sur-couverture des externalités en raison des péages) ou sur le réseau non concédé – national ou local – avec une sous-couverture très importante pour ce dernier. Elle concluait également que la TIPP (désormais TICPE) méritait d’être complétée par une taxation du CO2 s’appliquant à l’ensemble des carburants routiers. Bilan de couverture des coûts de la circulation routière en France en 2005
 
 |  | Total des coûts externes (Md€2005) | Total des recettes (Md€2005) | Taux de couverture | Taux de couverture par la TIPP/TICPE |
 | --- | --- | --- | --- | --- |
@@ -3911,9 +3726,9 @@ la couverture des externalités par les recettes, il existait une très grande h
 | VP Essence | 12,3 | 3,8 | 30,9% | 13,8% |
 | VP Diesel | 19,0 | 3,6 | 18,9% | 7,9% |
 | Total | 50,0 | 11,3 | 22,6% | 9,6% |
-<!-- /tableau -->
 
-Source : Laurent Meunier, « La circulation routière est-elle bien tarifée ? », Revue du CGDD, novembre 2009.
+- **Source** : Laurent Meunier, « La circulation routière est-elle bien tarifée ? », Revue du CGDD, novembre 2009.
+<!-- /tableau -->
 
 Malgré la montée en charge de la composante carbone et de la convergence entre le gazole et l’essence dans les tarifs de la TICPE depuis le bilan réalisé en 2009, le taux de couverture des externalités routières tend à se dégrader légèrement195. Mais c’est surtout en milieu urbain que le taux de couverture est manifestement très insuffisant.
 
@@ -3921,7 +3736,6 @@ Malgré la montée en charge de la composante carbone et de la convergence entre
 
 <!-- p. 156 -->
 <!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Même si une augmentation de la trajectoire de la fiscalité carbone pouvait contribuer à améliorer le taux de couverture de ces externalités, elle ne constituerait pas l’instrument fiscal le plus efficient.
 
@@ -3957,7 +3771,6 @@ Le développement d’autres instruments permettrait, tout en maintenant une tra
 
 <!-- p. 157 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 145 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 a) Le renforcement de la couverture des externalités liées à
 
@@ -3979,7 +3792,6 @@ A minima, un « verdissement » de la taxe à l’essieu pourrait être mis en �
 
 <!-- p. 158 -->
 <!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La directive européenne du 17 juin 1999 impose la mise en place d’un mécanisme de taxation des poids lourds pour l’usage de certaines infrastructures197, tout en laissant ouverte la possibilité d’instaurer une taxe forfaitaire (vignette) ou une taxe proportionnelle aux kilomètres parcourus. Les révisions successives de la directive Eurovignette ont progressivement étendu l’assiette de tarification aux externalités environnementales, en plus des externalités d’usage de l’infrastructure.
 
@@ -3993,7 +3805,6 @@ L’écotaxe poids lourds était l’un des grands projets issus du « Grenelle 
 
 <!-- p. 159 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 147 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La mise en œuvre et le recouvrement198 de l’écotaxe poids lourds avaient été confiés en octobre 2011 au consortium Écomouv, par un contrat de partenariat public-privé. Le début de la collecte de la taxe, initialement prévu en juillet 2013, avait été reporté au 1er janvier 2014. Elle devait rapporter près de 890 M€ par an de recettes nettes aux administrations publiques, dont 684 M€ en faveur du financement des infrastructures nationales de transport (affectation à l’Agence de financement des infrastructures de transport de France – AFITF).
 
@@ -4007,7 +3818,6 @@ Source : d’après Cour des comptes, « L’écotaxe poids lourds : un échec s
 
 <!-- p. 160 -->
 <!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Compte tenu du précédent que constitue l’abandon de l’écotaxe poids lourds, la relance souhaitable d’une taxe kilométrique nationale sur les poids lourds devrait s’accompagner de contreparties sectorielles199, notamment la suppression de la taxe à l’essieu qui désavantage le pavillon français par rapport aux poids lourds étrangers circulant en France. On peut estimer qu’à prélèvements constants sur les entreprises françaises de transport routier de marchandises (avec suppression de la taxe à l’essieu et maintien du tarif de remboursement), le gain net pour les finances publiques serait de l’ordre de 500 M€, exclusivement payés par les entreprises étrangères. Une telle taxe kilométrique devrait être modulée en fonction des émissions des poids lourds.
 
@@ -4023,7 +3833,6 @@ Cependant les véhicules diesel sont la source d’environ 90 % des émissions d
 
 <!-- p. 161 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 149 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Évolution des émissions de NOx en Ile-de-France
 
@@ -4039,7 +3848,6 @@ Ces émissions émanent, notamment, des véhicules particuliers diesel (40 % des
 
 <!-- p. 162 -->
 <!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 l’équipement automobile, etc. Il renchérirait, en outre, le coût de déplacements en zone rurale (là où la facture énergétique est en moyenne plus élevée – cf. supra), où il n’existe souvent pas d’alternative de transport collectif et où la criticité des pollutions atmosphériques locales est bien moindre.
 
@@ -4055,7 +3863,6 @@ D’autres options qui peuvent être combinées entre elles présenteraient une 
 
 <!-- p. 163 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 151 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Décidée initialement dès 1990, la convergence de la fiscalité du diesel sur celle de l’essence n’a finalement été mise en œuvre qu’à partir de 2015, en même temps qu’était créée la composante carbone en 2014.
 
@@ -4071,20 +3878,17 @@ Les modalités ont beaucoup varié d’une année sur l’autre : augmentation �
 
 <!-- p. 164 -->
 <!-- entete-page: 152 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 19 : Évolution des tarifs de TICPE dans le cadre de la convergence des taux et de l’augmentation de la composante carbone
 
 <!-- tableau id=p164-t206 pages=164 -->
-Tableau n° 19 :  Évolution des tarifs de TICPE dans le cadre de la convergence des taux et de l’augmentation de la composante carbone
+- **Titre** : Tableau n° 19 :  Évolution des tarifs de TICPE dans le cadre de la convergence des taux et de l’augmentation de la composante carbone
 
 | En c€/l › Rattrapage diesel-essence(*) | 2014 | 2015 › \+2 ; 0 (**) | 2016 › \+1 ; -1 | 2017 › \+1 ; -1 | 2018 › \+2,6 ; 0 | 2019 › 0 ; 0 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Tarif TICPE essence E5 | 60,69 | 62,41 | 64,12 | 65,07 | 68,29 | 68,29 |
 | Tarif TICPE gazole | 42,84 | 46,82 | 49,81 | 53,07 | 59,4 | 59,4 |
-<!-- /tableau -->
 
-Source : CPO, à partir des documents budgétaires et de l’article 265 du code des douanes. (*) Le premier chiffre correspond à la variation de TICPE sur le diesel, le second à la variation de TICPE sur l’essence. (**) Mesure de compensation de l’abandon de l’écotaxe poids lourds.
+- **Source** : CPO, à partir des documents budgétaires et de l’article 265 du code des douanes. (*) Le premier chiffre correspond à la variation de TICPE sur le diesel, le second à la variation de TICPE sur l’essence. (**) Mesure de compensation de l’abandon de l’écotaxe poids lourds.
+<!-- /tableau -->
 
 Dans ses travaux de modélisation, le Conseil des prélèvements obligatoires a simulé une hypothèse d’augmentation « sèche » plus modérée que celle qui avait été retenue en loi de finances pour 2018, de +1c€/ litre par an pendant sept ans (+ 0,4c€/ la 8e année) à partir de 2020, permettant une convergence en 2027. Cela représenterait un surcoût de 12 c€/l de gazole à horizon 2030204.
 
@@ -4098,7 +3902,6 @@ Les péages urbains sont un outil de tarification qui consiste à faire payer l�
 
 <!-- p. 165 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 153 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les expériences étrangères de péages urbains
 
@@ -4120,7 +3923,6 @@ Récemment, l’État de New-York a approuvé le 1er avril 2019, la mise en plac
 
 <!-- p. 166 -->
 <!-- entete-page: 154 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 (« spitsmildenproject ») : les conducteurs reçoivent 2,5 €/jour/heure de congestion évitée s’ils acceptent de ne pas utiliser une voiture individuelle aux moments des heures de pointe.
 
@@ -4134,7 +3936,6 @@ L’avant-projet de loi d’orientation des mobilités retenait, en octobre 2018
 
 <!-- p. 167 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 155 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 c) L’orientation vers un parc automobile plus sobre
 
@@ -4156,12 +3957,9 @@ Pour les contribuables optant pour les frais réels dans le cadre du calcul de l
 
 <!-- p. 168 -->
 <!-- entete-page: 156 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 20 : Barème kilométrique 2019 de l’impôt sur le revenu
 
 <!-- tableau id=p168-t194 pages=168 -->
-Tableau n° 20 : Barème kilométrique 2019 de l’impôt sur le revenu
+- **Titre** : Tableau n° 20 : Barème kilométrique 2019 de l’impôt sur le revenu
 
 | Puissance administrative (en CV) | Distance (d) jusqu'à 5 000 km | Distance (d) de 5 001 à 20 000 km | Distance (d) au-delà de 20 000 km |
 | --- | --- | --- | --- |
@@ -4170,9 +3968,9 @@ Tableau n° 20 : Barème kilométrique 2019 de l’impôt sur le revenu
 | ›› 5CV | d x 0,543 | (d x 0,305) + 1 188 | d x 0,364 |
 | ››› 6CV | d x 0,568 | (d x 0,32) + 1 244 | d x 0,382 |
 | ››› 7CV et plus | d x 0,595 | (d x 0,337) + 1 288 | d x 0,401 |
-<!-- /tableau -->
 
-Source : Arrêté du 11 mars 2019 fixant le barème forfaitaire permettant l’évaluation des frais de déplacement relatifs à l’utilisation d’un véhicule par les bénéficiaires de traitements et salaires optant pour le régime des frais réels déductibles (JORF du 16 mars 2019).
+- **Source** : Arrêté du 11 mars 2019 fixant le barème forfaitaire permettant l’évaluation des frais de déplacement relatifs à l’utilisation d’un véhicule par les bénéficiaires de traitements et salaires optant pour le régime des frais réels déductibles (JORF du 16 mars 2019).
+<!-- /tableau -->
 
 Plusieurs options existent. Les réévaluations successives du barème pour les petits véhicules (4 CV et moins) peuvent être poursuivies, comme l’a fait l’arrêté du 11 mars 2019. Il peut être intéressant, comme le Gouvernement l’envisage à l’horizon 2020-2022, de retenir une seule classe de véhicule et un barème simplifié. Il est aussi possible, comme l’ont préconisé les ateliers des Assises de la mobilité en décembre 2017, d’aligner le barème sur le coût d’usage du véhicule211 et de tenir compte des émissions polluantes du véhicule dans le calcul du remboursement, ce qui reviendrait à aligner le barème sur les véhicules les plus propres.
 
@@ -4188,7 +3986,6 @@ La modification des comportements des citoyens soulève des enjeux complexes qui
 
 <!-- p. 169 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 157 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 a) Fiscalité carbone et normes réglementaires
 
@@ -4206,7 +4003,6 @@ Outre les normes directement liées aux émissions de gaz à effet de serre, l�
 
 <!-- p. 170 -->
 <!-- entete-page: 158 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 b) Fiscalité carbone et marchés de permis
 
@@ -4222,7 +4018,6 @@ Une meilleure articulation entre les deux systèmes de tarification pourrait uti
 
 <!-- p. 171 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 159 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La recherche d’une plus grande cohérence peut également se faire en rapprochant le prix de marché de la valeur tutélaire du carbone, grâce à une taxe additionnelle. Ainsi, les Pays-Bas ont récemment présenté un projet visant à ajouter une taxe différentielle au système SEQE (pour les centrales électriques au charbon par exemple) au 1er janvier 2020. Le montant de cette taxe permettra de renchérir le prix de marché du carbone pour l’amener à un prix plancher jugé acceptable. Une évaluation de la pertinence de ce type de taxe différentielle fondée sur un prix plancher du carbone mériterait d’être menée dans le cas de la France.
 
@@ -4242,7 +4037,6 @@ Le système de bonus-malus automobile est budgétairement porté, depuis 2012, p
 
 <!-- p. 172 -->
 <!-- entete-page: 160 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 d) Fiscalité carbone et incitations comportementales
 
@@ -4252,19 +4046,16 @@ Encourager le développement du recours aux transports en commun exige en effet 
 
 <!-- p. 173 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 161 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 21 : Facteurs influant sur la décision d’achat d’un véhicule électrique
 
 <!-- tableau id=p173-t206 pages=173 -->
-Tableau n° 21 : Facteurs influant sur la décision d’achat d’un véhicule électrique
+- **Titre** : Tableau n° 21 : Facteurs influant sur la décision d’achat d’un véhicule électrique
 
 | Le contexte individuel | Le contexte social | Le contexte matériel |
 | --- | --- | --- |
 | Valeurs, croyances, attitudes : - peur de la panne - manque de praticité Coûts et bénéfices: - prix d’achat élevé - coût de maintenance faible - pris sur le le marché d’occasion Compétences: - savoir conduire une voiture automatique - savoir quand et où recharger Habitudes: - habitudes d’achat (marque ou modèle) | Leaders d’opinion: - représentation dans les médias - conducteurs de taxis Normes sociales: - ne pas contrevenir à des normes sociales établies Représentations: - goût pour les technologies nouvelles Réseaux et relations: - connaître quelqu’un qui conduit un véhicule électrique | Règles et régulations: - aides à l’achat Technologie: - autonomie des batteries Infrastructures: - densité des points de recharge - bâtiments pouvant accueillir des points de recharge Temporalité: - adoption de nouvelles routines (recharge la nuit) - prévoir des pauses pour recharger les véhicules |
-<!-- /tableau -->
 
-Source : Changer les comportements, faire évoluer les pratiques sociales vers plus de durabilité, L'apport des sciences humaines et sociales pour comprendre et agir, Ademe, 2016.
+- **Source** : Changer les comportements, faire évoluer les pratiques sociales vers plus de durabilité, L'apport des sciences humaines et sociales pour comprendre et agir, Ademe, 2016.
+<!-- /tableau -->
 
 Différentes initiatives vont dans ce sens : le recours aux émulations écologiques (« green nudges »), comme la RATP l’a engagé pour améliorer la propreté de ses stations de métro ; l’affichage environnemental sur les produits de consommation et sur les factures ; la mobilisation de la commande publique pour encourager le recours aux technologies propres.
 
@@ -4278,7 +4069,6 @@ En la matière, les pouvoirs publics présentent un bilan perfectible. Comme la 
 
 <!-- p. 174 -->
 <!-- entete-page: 162 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 L’échec de la stratégie industrielle dans le photovoltaïque
 
@@ -4294,7 +4084,6 @@ La fiscalité carbone n’est donc pas la seule réponse aux enjeux de la lutte 
 
 <!-- p. 175 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 163 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## II - Les enjeux d’acceptabilité
 
@@ -4312,7 +4101,6 @@ Plusieurs éléments rendent compte de ce sentiment d’injustice. Tout d’abor
 
 <!-- p. 176 -->
 <!-- entete-page: 164 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Un second aspect, qui peut se combiner au précédent, est que la charge de la fiscalité carbone est inégalement répartie entre les ménages ruraux, périurbains et urbains (cf. supra chapitre II). Les deux premiers se trouvent souvent dans l’incapacité, au moins à court terme, de modifier leurs comportements compte tenu des coûts que cela engendrerait (déménagement, changement de travail, changement de mode de transport, de mode de chauffage, etc.), et ont le sentiment d’être piégés.
 
@@ -4330,7 +4118,6 @@ Un troisième facteur, déjà évoqué, est le sentiment d’absence d’utilit�
 
 <!-- p. 177 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 165 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Un quatrième facteur est lié au fait que, malgré la hausse de la composante carbone entre 2014 et 2018, les émissions de CO2 ont progressé en 2015 et 2016216. De la même manière, les efforts consentis donnent le sentiment de produire des effets inverses (augmentation du carbone importé et de l’empreinte carbone), voire même durablement négatifs (désindustrialisation).
 
@@ -4342,7 +4129,6 @@ Un sixième facteur, lié au précédent, est relatif à l’illisibilité de l�
 
 <!-- p. 178 -->
 <!-- entete-page: 166 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ### Des conditions d’acceptabilité à retrouver
 
@@ -4368,7 +4154,6 @@ Cette taxation serait compensée partiellement selon des critères sociaux et g�
 
 <!-- p. 179 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 167 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Au vu de ces constats, plusieurs mesures pourraient permettre aux pouvoirs publics de  retrouver une forme d’acceptabilité et d’envisager le développement de la fiscalité carbone. Elles relèvent de plusieurs ressorts, si bien que certains auteurs ont pu parler de la nécessité de conclure un nouveau « contrat social » ou un nouveau « pacte fiscal »218 autour de la politique climatique et de la fiscalité carbone.
 
@@ -4388,7 +4173,6 @@ Pour le consommateur, la perception est le prix TTC payé, voire le différentie
 
 <!-- p. 180 -->
 <!-- entete-page: 168 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Cette absence de compréhension est d’autant plus problématique que l’augmentation de la trajectoire de la composante carbone est supérieure à la simple application d’une indexation des tarifs de fiscalité énergétique, ce qui a été le cas depuis 2014. Elle l’est également lorsque l’augmentation du prix TTC « à la pompe » est exclusivement due au prix de marché hors taxes, comme à l’été et à l’automne 2018.
 
@@ -4412,7 +4196,6 @@ Sur plusieurs griefs soulevés en 2009, il semble que le contexte ait profondém
 
 <!-- p. 181 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 169 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Par ailleurs, les constats qui avaient conduit le Conseil constitutionnel à conclure à une rupture d’égalité caractérisée devant les charges publiques se sont atténués. Alors que l’intégralité des quotas carbone était attribuée gratuitement en 2009, ils sont désormais majoritairement mis aux enchères et ne sont donc plus exemptés de toute tarification. Quant aux griefs tirés des exemptions, des taux réduits ou des mécanismes de compensation, il conviendrait à tout le moins que le législateur justifie la proportionnalité des dépenses fiscales et compensations proposées au regard des finalités de la taxe et des motifs d’intérêt général qui peuvent être avancés.
 
@@ -4430,7 +4213,6 @@ Le Parlement, en 2017 comme en 2009 ou en 2013, avait pris en compte l’exigenc
 
 <!-- p. 182 -->
 <!-- entete-page: 170 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les projets de lois de finances respectifs mettant en œuvre cette fiscalité avaient intégré une approche pluriannuelle, fondée sur une tarification du carbone croissant à moyen terme, avec une cible de long terme220.
 
@@ -4444,7 +4226,6 @@ mobiliser et orienter les comportements de tous, ce que seul peut susciter un pr
 
 <!-- p. 183 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 171 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 S’agissant des objectifs de moyen terme, l’articulation de la trajectoire de fiscalité carbone avec les budgets carbone de la France est pertinente, mais perfectible222.
 
@@ -4464,7 +4245,6 @@ Des conclusions du grand débat national, il est ressorti une attente forte de t
 
 <!-- p. 184 -->
 <!-- entete-page: 172 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 a) Transparence n’est pas nécessairement affectation
 
@@ -4482,7 +4262,6 @@ L’exigence de transparence dans l’utilisation des recettes doit chercher à 
 
 <!-- p. 185 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 173 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Malgré les bénéfices (en termes de désendettement des comptes publics et de baisse de la charge d’intérêts) susceptibles d’être tirés d’une utilisation de la recette de fiscalité carbone à des fins de consolidation budgétaire, les résultats des modèles indiquent qu’un recyclage des recettes de fiscalité carbone présente davantage de bénéfices économiques (cf. supra chapitre II). Plusieurs modalités d’utilisation du surplus de rendement de la fiscalité carbone peuvent être mobilisées et combinées à cet effet.
 
@@ -4494,7 +4273,6 @@ Tout d’abord, les utilisations en faveur du financement d’une réforme fisca
 
 <!-- p. 186 -->
 <!-- entete-page: 174 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Un autre mode d’utilisation est le fléchage en faveur du financement de la transition environnementale et énergétique, que cette utilisation résulte d’une affectation juridique ou non. Ce mode d’utilisation n’a pas pour effet de réduire le taux de prélèvements obligatoires et le taux de dépenses publiques. Il est largement mobilisé en droit positif, que ce soit à travers l’affectation d’une fraction importante de TICPE en faveur du CAS « Transition énergétique »226, ou en faveur de l’AFITF227. La simple addition de ces deux affectations formelles laisse à penser que le surplus du produit de la composante carbone de la TICPE est déjà budgétairement « surconsommé ». Cependant, le programme 765 de ce CAS, qui couvre des dépenses de remboursement du capital de dettes de l’État auprès d’EDF
 
@@ -4502,7 +4280,6 @@ Un autre mode d’utilisation est le fléchage en faveur du financement de la tr
 
 <!-- p. 187 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 175 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 (1,84 Md€ prévus en 2019), ne correspond pas nécessairement à l’objectif poursuivi.
 
@@ -4518,7 +4295,6 @@ Si la dissociation entre fiscalité carbone et fiscalité énergétique était c
 
 <!-- p. 188 -->
 <!-- entete-page: 176 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ### Des dispositifs d’accompagnement à mettre en œuvre
 
@@ -4534,7 +4310,6 @@ En toute hypothèse, la question du pilotage de la variation du prix hors taxe d
 
 <!-- p. 189 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 177 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 1 - Une compensation de la hausse de la fiscalité carbone à apprécier selon plusieurs paramètres
 
@@ -4568,16 +4343,13 @@ Source : CPO, d’après Insee-Drees-Cnaf, modèle INES 2017, calculs Insee. Le 
 
 <!-- p. 190 -->
 <!-- entete-page: 178 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Selon les données qui ressortent du portail social de l’Insee et qu’il faut prendre avec précuation, la structure de la redistribution monétaire, y compris TVA et TICPE, montre une progressivité en fonction du revenu de l’impôt sur le revenu (en gris clair), des contributions et cotisations sociales (en bleu clair et orange) et des prestations (en bleu foncé, marron et gris foncé). Les taxes indirectes (TVA et TICPE) sont quant à elles régressives en fonction du revenu. Toutefois les ménages du premier quintile restent bénéficiaires nets, y compris en intégrant les effets de la TVA et de la TICPE.
 
 Certains dispositifs de compensation directement liés à la transition énergétique déjà existants sont d’ores et déjà modulés en fonction des revenus du ménage (chèque énergie, aides de l’Anah, prime à la conversion, etc.).
 
-##### Tableau n° 22 : Principaux dispositifs existants d’aides aux ménages en faveur de la transition énergétique
-
 <!-- tableau id=p190-t381 pages=190 -->
-Tableau n° 22 :  Principaux dispositifs existants d’aides aux ménages en faveur de la transition énergétique
+- **Titre** : Tableau n° 22 :  Principaux dispositifs existants d’aides aux ménages en faveur de la transition énergétique
 
 | Dispositifs | Montant (en M€) | Prise en compte des revenus |
 | --- | --- | --- |
@@ -4592,13 +4364,12 @@ Tableau n° 22 :  Principaux dispositifs existants d’aides aux ménages en fav
 | Bonus automobile | 132 | Non |
 | Prime à la conversion | 596 | Partielle |
 | Total | 5 023 |  |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 <!-- p. 191 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 179 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Dans son étude publiée en mars 2019 sur les effets des réformes des prélèvements sociaux sur le pouvoir d’achat des ménages231, l’Insee relève que l’impact sur l’ensemble des ménages de la hausse de la fiscalité carbone en 2018 (hors effet de la hausse des prix pétroliers hors taxes) est en moyenne inférieure à l’effet favorable des réaménagements de prélèvements sociaux (baisse de cotisation sociales, hausse de la CSG).
 
@@ -4618,7 +4389,6 @@ En outre, ils ne sont pas nécessairement vérifiables pour tous, en particulier
 
 <!-- p. 192 -->
 <!-- entete-page: 180 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 En résumé, et sous réserve d’une analyse détaillée, les effets d’une hausse de la fiscalité carbone sur le pouvoir d’achat des ménages semblent être inférieurs , à court et moyen terme, aux gains induits par la réforme de la taxe d’habitation, encore que la compensation semble moins certaine pour les ménages ruraux modestes ayant une mobilité contrainte importante.
 
@@ -4634,7 +4404,6 @@ Le choix d’un dispositif de compensation ne doit pas être décidé en fonctio
 
 <!-- p. 193 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 181 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Les critères à prendre en compte pour un dispositif de compensation
 
@@ -4650,7 +4419,6 @@ Ceci suggèrerait donc, dans la définition de la compensation, de cumuler une p
 
 <!-- p. 194 -->
 <!-- entete-page: 182 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 b) Caractère temporaire ou pérenne
 
@@ -4670,7 +4438,6 @@ Trois travaux récents produits, postérieurement au mouvement de contestation s
 
 <!-- p. 195 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 183 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La littérature économique suggère de concilier les objectifs d’efficacité économique et de redistribution en affectant une partie de la ressource supplémentaire à une enveloppe budgétaire de compensation. Cette analyse est confirmée par les simulations réalisées pour le Conseil des prélèvements obligatoires à partir du modèle ThreeME239.
 
@@ -4684,7 +4451,6 @@ Pour appuyer son analyse sur les caractéristiques d’une compensation aux mén
 
 <!-- p. 196 -->
 <!-- entete-page: 184 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Les hypothèses de modélisations de compensations réalisées à partir du
 
@@ -4714,49 +4480,41 @@ Cette première modalité de compensation, qui peut s’assimiler à une composa
 
 <!-- p. 197 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 185 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 a) Les montants de compensation
 
 Les montants des compensations selon chacune des trois modalités peuvent être comparés au surcoût moyen constaté en 2023 par rapport à 2019, en se concentrant sur les trois premiers quintiles de revenus puisque la compensation est ciblée sur les cinq premiers déciles.
 
-##### Tableau n° 23 : Surcoûts moyens liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, pour les trois premiers quintiles de revenus
-
 <!-- tableau id=p197-t296 pages=197 -->
-Tableau n° 23 :  Surcoûts moyens liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, pour les trois premiers quintiles de revenus
+- **Titre** : Tableau n° 23 :  Surcoûts moyens liés à une hausse de la fiscalité carbone en 2023 par rapport à 2019, pour les trois premiers quintiles de revenus
 
 |  | En euros | Moyenne tous ménages | 1er quintile | 2e quintile | 3e quintile |
 | --- | --- | --- | --- | --- | --- |
 | Surcoûts moyens en | En euros | 49 | 35 | 40 | 50 |
 | 2023 par rapport à 2019 | En % du revenu total des ménages | 0,1 | 0,2 | 0,2 | 0,1 |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle Prometheus. Surcoûts constatés pour une trajectoire de fiscalité carbone à 100 € /tCO2 à horizon 2030, avec élasticités.
+- **Source** : CPO, à partir des résultats du modèle Prometheus. Surcoûts constatés pour une trajectoire de fiscalité carbone à 100 € /tCO2 à horizon 2030, avec élasticités.
+<!-- /tableau -->
 
 La comparaison des montants de compensation selon les différentes modalités fait apparaître des montants légèrement supérieurs au surcoût moyen pour les deux premiers déciles, de manière à prendre en compte l’hétérogénéité des effets au sein même des déciles de revenus.
 
-##### Tableau n° 24 : Montant de la compensation selon la modalité fondée sur le revenu seul (compensation n° 1)
-
 <!-- tableau id=p197-t503 pages=197 -->
-Tableau n° 24 :  Montant de la compensation selon la modalité fondée sur le revenu seul (compensation n° 1)
+- **Titre** : Tableau n° 24 :  Montant de la compensation selon la modalité fondée sur le revenu seul (compensation n° 1)
 
 | En € par UC par an | décile de revenu total par unité de consommation (UC) › 1er décile | décile de revenu total par unité de consommation (UC) › 2e décile | décile de revenu total par unité de consommation (UC) › 3e décile | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la compensation | 60 | 46 | 33 | 21 | 10 | 0 |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle Prometheus. Compensations calculés sur la base d’une trajectoire de fiscalité carbone à 100 € /tCO2 à horizon 2030 et d’une redistribution de 50 % des recettes prélevées sur les ménages en faveur des compensations aux ménages. Compensation dégressive sur les cinq premiers déciles.
+- **Source** : CPO, à partir des résultats du modèle Prometheus. Compensations calculés sur la base d’une trajectoire de fiscalité carbone à 100 € /tCO2 à horizon 2030 et d’une redistribution de 50 % des recettes prélevées sur les ménages en faveur des compensations aux ménages. Compensation dégressive sur les cinq premiers déciles.
+<!-- /tableau -->
 
 Pour le calcul de la modalité de compensation n° 2 fondée sur le revenu et la taille de l’unité urbaine, les montants sont dégressifs selon la taille de l’unité urbaine, en fonction des écarts de surcoûts moyens mesurés entre chacune des cinq zones.
 
 <!-- p. 198 -->
 <!-- entete-page: 186 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 25 : Montant de la compensation selon la modalité fondée sur le revenu et la taille de l’unité urbaine (compensation n° 2)
 
 <!-- tableau id=p198-t206 pages=198 -->
-Tableau n° 25 :  Montant de la compensation selon la modalité fondée sur le revenu et la taille de l’unité urbaine (compensation n° 2)
+- **Titre** : Tableau n° 25 :  Montant de la compensation selon la modalité fondée sur le revenu et la taille de l’unité urbaine (compensation n° 2)
 
 | En € par UC par an | 1er décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 2e décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 3e décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) | décile de revenu total par unité de consommation (UC) › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4765,16 +4523,14 @@ Tableau n° 25 :  Montant de la compensation selon la modalité fondée sur le r
 | UU 20 000 - 200 000 hab. |  |  |  |  |  |  |  |  |  |  |  |  |
 | UU 200 000 - 2 millions hab. |  | 52,5 |  | 40 |  | 29 |  | 18,5 |  | 9 |  | 0 |
 | UU de Paris |  | 40 |  | 31 |  | 22 |  | 14 |  | 7 |  | 0 |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle Prometheus. Compensations calculés sur la base d’une trajectoire de fiscalité carbone à 100 € /tCO2 à horizon 2030 et d’une redistribution de 50 % des recettes prélevées sur les ménages en faveur des compensations aux ménages. Compensation dégressive sur les cinq premiers déciles.
+- **Source** : CPO, à partir des résultats du modèle Prometheus. Compensations calculés sur la base d’une trajectoire de fiscalité carbone à 100 € /tCO2 à horizon 2030 et d’une redistribution de 50 % des recettes prélevées sur les ménages en faveur des compensations aux ménages. Compensation dégressive sur les cinq premiers déciles.
+<!-- /tableau -->
 
 Pour le calcul de la compensation n° 3 associant le revenu et la mobilité contrainte routière, un tiers de l’enveloppe est réservée à la compensation des seuls ménages ayant une mobilité routière contrainte (déplacements domicile-travail notamment), soit en moyenne 58 % des ménages. Pour ces ménages, une compensation supplémentaire s’ajoute à la part de base, sous forme de compensation kilométrique dégressive.
 
-##### Tableau n° 26 : Montant de la compensation selon la modalité fondée sur le revenu et la mobilité routière contrainte (compensation n° 3)
-
 <!-- tableau id=p198-t508 pages=198 -->
-Tableau n° 26 : Montant de la compensation selon la modalité fondée sur le revenu et la mobilité routière contrainte (compensation n° 3)
+- **Titre** : Tableau n° 26 : Montant de la compensation selon la modalité fondée sur le revenu et la mobilité routière contrainte (compensation n° 3)
 
 | En € par UC par an | décile de revenu total par unité de consommation › 1er décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 2e décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 3e décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 4e décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › 5e décile | décile de revenu total par unité de consommation | décile de revenu total par unité de consommation › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4784,13 +4540,12 @@ Tableau n° 26 : Montant de la compensation selon la modalité fondée sur le re
 | › Pour les ménages ayant des déplacements-véhicule contraints |  |  |  |  |  |  |  |  |  |  |  |
 | › Compensation unitaire (c€ par km/personne | 0,32 | 0,25 |  | 0,18 |  | 0,12 |  | 0,06 |  | 0 |  |
 | › "contrainte") |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle Prometheus. Compensations calculés sur la base d’une trajectoire de fiscalité carbone à 100 € /tCO2 à horizon 2030 et d’une redistribution de 50 % des recettes prélevées sur les ménages en faveur des compensations aux ménages. Compensation dégressive sur les cinq premiers déciles.
+- **Source** : CPO, à partir des résultats du modèle Prometheus. Compensations calculés sur la base d’une trajectoire de fiscalité carbone à 100 € /tCO2 à horizon 2030 et d’une redistribution de 50 % des recettes prélevées sur les ménages en faveur des compensations aux ménages. Compensation dégressive sur les cinq premiers déciles.
+<!-- /tableau -->
 
 <!-- p. 199 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 187 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 b) Les effets des compensations
 
@@ -4829,7 +4584,6 @@ Les résultats sur les distributions d’impacts et les ménages « grands perda
 
 <!-- p. 200 -->
 <!-- entete-page: 188 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Impacts moyens en termes d’effort énergétique selon la taille de l’unité urbaine, dans chacune des modalités de compensation
 
@@ -4864,7 +4618,6 @@ La modalité de compensation n° 3 permet en revanche de diminuer l’hétérog�
 
 <!-- p. 201 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 189 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Illustration des effets des modalités de compensation sur un ménage
 
@@ -4873,7 +4626,7 @@ Chacune des modalités de compensation est évaluée en prenant en compte la sit
 Illustration des effets des différentes modalités de compensation sur un
 
 <!-- tableau id=p201-t278 pages=201 -->
-ménage-type
+- **Titre** : ménage-type
 
 | En € par an | décile de revenu total par unité de consommation (UC) › 1er décile | décile de revenu total par unité de consommation (UC) › 2e 3e décile décile | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) › >5e décile |
 | --- | --- | --- | --- | --- | --- |
@@ -4882,9 +4635,9 @@ ménage-type
 | - résidence unité urbaine 20 000 - 200 | 132,3 | 100,8 72,45 | 46,2 | 22,05 | 0 |
 | 000 hab. - résidence unité urbaine de Paris | 84 | 65,1 46,2 | 29,4 | 14,7 | 0 |
 | Compensation n° 3 | 180 | 138 100,2 | 65,4 | 32,7 | 0 |
-<!-- /tableau -->
 
-Source : CPO, à partir des résultats du modèle Prometheus.
+- **Source** : CPO, à partir des résultats du modèle Prometheus.
+<!-- /tableau -->
 
 c) Conclusions sur les enseignements de modélisations de compensations réalisées à partir du modèle Prometheus
 
@@ -4896,7 +4649,6 @@ Une compensation sur la taille d’unité urbaine n’a pas d’impact sur l’h
 
 <!-- p. 202 -->
 <!-- entete-page: 190 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Le croisement des critères de revenu et de mobilité contrainte permet de réduire les écarts d’impact entre les ménages d’un même groupe de revenu, d’une même taille d’unité urbaine, ou d’un même groupe de revenu dans une taille d’unité urbaine donnée.
 
@@ -4918,7 +4670,6 @@ L’article 2 de la loi de programme relative à la mise en œuvre du Grenelle d
 
 <!-- p. 203 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 191 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 L’exposé des motifs de l’article 6 du projet de loi de finances pour 2010 précisait qu’un crédit d’impôt sur le revenu forfaitaire était instauré afin de redistribuer, à l’ensemble des ménages, la taxe carbone et la taxe sur la valeur ajoutée induite qu’ils allaient supporter. Forfaitairement fixé à 46 € pour un contribuable célibataire ou assimilé, et à 92 € pour un couple soumis à imposition commune, le crédit d’impôt était porté respectivement à 61 € et 122 € pour les contribuables qui sont domiciliés dans une commune qui n’est pas intégrée à un périmètre de transports urbains. Ces montants étaient majorés de 10 € par personne à charge ».
 
@@ -4932,7 +4683,6 @@ Le projet de loi d’orientation des mobilités a prévu la création d’un « 
 
 <!-- p. 204 -->
 <!-- entete-page: 192 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Un autre vecteur de compensation, serait d’alléger les tarifs de TICPE « socle » du montant de l’enveloppe budgétaire redistribuée rapportée à la consommation prévisionnelle totale. C’est le choix qu’a fait la Suède à plus grande échelle, puisque la hausse de la taxe carbone sur le carburant était intégralement gagée sur une baisse de la fiscalité de base sur les carburants. Ce vecteur de compensation serait proportionnel aux consommations, mais abaisserait le coût TTC de la facture et dégraderait l’effet incitatif de la fiscalité carbone. Sa mobilisation ne serait donc pertinente que si la baisse de la TICPE « socle » était inférieure à la seule hausse de la fiscalité carbone.
 
@@ -4942,7 +4692,6 @@ La prise en compte, dans la définition de la modalité de compensation, d’un 
 
 <!-- p. 205 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 193 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ## III - Des choix fiscaux à intégrer dans les débats européens et internationaux
 
@@ -4958,7 +4707,6 @@ En premier lieu, le régime actuel ne permet pas d’inciter de manière optimal
 
 <!-- p. 206 -->
 <!-- entete-page: 194 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### Minimas existants exprimés en euros par Giga Joule
 
@@ -4985,7 +4733,6 @@ Souhaitant corriger ces dysfonctionnements, la Commission européenne a introdui
 
 <!-- p. 207 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 195 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 L’échec du verdissement de la directive 2003/96/CE
 
@@ -5003,7 +4750,6 @@ La relance de cette initiative au niveau européen paraît aujourd’hui souhait
 
 <!-- p. 208 -->
 <!-- entete-page: 196 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### 2 - Un cadre pour la taxation des émissions du secteur des transports à définir
 
@@ -5017,7 +4763,6 @@ Une étude commandée par l’Union européenne et publiée en juin 2019 a démo
 
 <!-- p. 209 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 197 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Des initiatives récentes ont été lancées afin d’inciter le secteur à mieux prendre en compte les externalités qu’il génère. D’une part, le secteur de l’aviation a été intégré en 2012 au périmètre du marché européen d’échanges SEQE, mais bénéficie d’un régime favorable puisque la moitié encore des quotas est attribuée gratuitement. D’autre part, une initiative pilotée par l’Organisation de l’aviation civile internationale (OACI) a abouti à la mise en place du programme CORSIA, dispositif d’échange de crédits carbone devant débuter en 2023 afin de maîtriser la croissance des émissions carbone. Enfin, s’agissant du transport maritime, très en retard en matière de maîtrise des émissions polluantes par rapport au transport routier, l’OMI a engagé plusieurs initiatives importantes, notamment depuis la négociation, en 2015, de l’accord de Paris sur le climat.
 
@@ -5029,7 +4774,6 @@ Si l’instrument fiscal devait être mobilisé pour améliorer la tarification 
 
 <!-- p. 210 -->
 <!-- entete-page: 198 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Cependant, la règle de vote à l’unanimité au Conseil en matière fiscale (article 113 du TFUE) ne semble pas permettre d’espérer, malgré des initiatives récentes de la Commission européenne249, de pouvoir déboucher rapidement sur un régime de taxation des émissions carbonées du transport aérien et du transport maritime.
 
@@ -5045,7 +4789,6 @@ Pour limiter ce risque et préserver le tissu industriel local, il est possible 
 
 <!-- p. 211 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 199 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Un tel mécanisme de protection peut prendre la forme d’une taxe sur les importations de produits intensifs en gaz à effet de serre. Une telle voie pourrait néanmoins présenter des difficultés de mise en œuvre.
 
@@ -5059,7 +4802,6 @@ Une autre voie consisterait à se passer d’une analyse du contenu carbone des 
 
 <!-- p. 212 -->
 <!-- entete-page: 200 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 ##### ______________ CONCLUSION INTERMEDIAIRE _____________
 
@@ -5075,7 +4817,6 @@ Le transport international aérien et maritime devrait être assujetti à une ta
 
 <!-- p. 213 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 201 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Une meilleure articulation entre la fiscalité carbone et les autres instruments de politique environnementale devrait être recherchée. C’est le cas en matière de transports, dont les pollutions autres que celles liées aux émissions de gaz à effet de serre pourraient être appréhendées via d’autres instruments.
 
@@ -5093,7 +4834,6 @@ La pollution climatique étant par définition un enjeu dépassant le cadre nati
 
 <!-- p. 214 -->
 <!-- entete-page: 202 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Conclusion et orientations
 
@@ -5113,7 +4853,6 @@ Sans nécessairement recourir à une affectation juridique du produit de la taxe
 
 <!-- p. 215 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 203 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 La taxe carbone devrait aussi être mieux insérée dans une stratégie d’ensemble, articulant efficacement l’ensemble des instruments fiscaux ainsi que les différents outils de la politique en faveur du climat : marchés de permis, normes, subventions.
 
@@ -5141,7 +4880,6 @@ Les exemptions de fiscalité des carburants dont bénéficient les secteurs du t
 
 <!-- p. 216 -->
 <!-- entete-page: 204 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 \4. En fonction de la trajectoire retenue de fiscalité carbone, associer des mécanismes de compensation en direction des ménages les plus affectés, notamment les ménages modestes, de manière à favoriser l’acceptation de la fiscalité carbone et l’adaptation des comportements.
 
@@ -5155,7 +4893,6 @@ Les exemptions de fiscalité des carburants dont bénéficient les secteurs du t
 
 <!-- p. 217 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 205 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Annexes
 
@@ -5165,7 +4902,6 @@ Annexe n° 2 : Récapitulatif des scénarios et variantes simulés
 
 <!-- p. 218 -->
 <!-- entete-page: 206 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Annexe n° 1 Recettes de fiscalité environnementale au périmètre de la comptabilité nationale
 
@@ -5203,11 +4939,9 @@ Annexe n° 2 : Récapitulatif des scénarios et variantes simulés
 
 <!-- p. 220 -->
 <!-- entete-page: 208 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 <!-- p. 221 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 209 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p221-t162 pages=221-223 -->
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
@@ -5243,22 +4977,18 @@ Annexe n° 2 : Récapitulatif des scénarios et variantes simulés
 
 <!-- p. 223 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 211 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 Source : Eurostat, Insee.
 
 <!-- p. 224 -->
 <!-- entete-page: 212 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 # Annexe n° 2 Récapitulatif des scénarios et variantes simulés
 
 Les scénarios et variantes testés dans le présent rapport sont reproduits dans le tableau ci-dessous.
 
-##### Tableau n° 27 : Récapitulatif des scénarios et variantes simulés
-
 <!-- tableau id=p224-t340 pages=224 -->
-Tableau n° 27 : Récapitulatif des scénarios et variantes simulés
+- **Titre** : Tableau n° 27 : Récapitulatif des scénarios et variantes simulés
 
 | Scénario | Composante carbone en 2030 | Hypothèses d’évolutions complémentaires | Utilisation des recettes |
 | --- | --- | --- | --- |
@@ -5270,12 +5000,11 @@ Tableau n° 27 : Récapitulatif des scénarios et variantes simulés
 
 <!-- p. 225 -->
 <!-- entete-page: LA FISCALITÉ ENVIRONNEMENTALE AU DÉFI DE L’URGENCE CLIMATIQUE 213 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo La fiscalité environnementale au défi de l’urgence climatique - septembre 2019 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p225-t176 pages=225 -->
 | Variante 1 : scénario « composante carbone haute » | Niveaux de taxe carbone alignés sur la trajectoire de valeur tutélaire du carbone issue du rapport Quinet 2019 (250€ en 2030 en euros constants, 317€ en 2030 en euros courants) |  | 50 % des recettes supplémentaires acquittées par les ménages reversées aux ménages, le reste recyclé en baisse de l’impôt sur les sociétés |
 | --- | --- | --- | --- |
 | Variante 2 : scénario « central + rattrapage » | 2019-2030 : niveaux taxe carbone augmente linéairement jusqu’à 100 € en 2030 en euros courants. | Rattrapage du gazole sur l’essence : +1 c€ de TIC sur le gazole pendant 7 ans + 0,4c€ la dernière année en euros courants. | 50 % des recettes supplémentaires acquittées par les ménages reversées aux ménages, le reste recyclé en baisse de l’impôt sur les sociétés |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->

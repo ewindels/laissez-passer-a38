@@ -217,10 +217,8 @@ La mission interministérielle Enseignement scolaire (MIES) est composée de six
 
 Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission interministérielle Enseignement scolaire.
 
-###### Tableau n° 1 : plafond de crédits en M€ et plafond d’emplois en ETPT adoptés en loi de finances initiale pour 2023
-
 <!-- tableau id=p013-t498 pages=13 -->
-Tableau n° 1 :  plafond de crédits en M€ et plafond d’emplois en ETPT adoptés en loi de finances initiale pour 2023
+- **Titre** : Tableau n° 1 :  plafond de crédits en M€ et plafond d’emplois en ETPT adoptés en loi de finances initiale pour 2023
 
 |  | Crédits › AE | Crédits › CP | Crédits › dont titre 2 | Crédits › T2/Total des crédits | Plafond d’emplois › Effectifs en ETPT | Plafond d’emplois › % du total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -232,9 +230,9 @@ Tableau n° 1 :  plafond de crédits en M€ et plafond d’emplois en ETPT adop
 | s/ total MENJ | 80 955,3 | 80 801,6 | 75 158,2 | 93,0% | 1 037 783 | 98,6% |
 | P 143 | 1 595,4 | 1 595,5 | 1 069,4 | 67,0% | 15 215 | 1,4% |
 | Total mission | 82 550,7 | 82 397,1 | 76 227,6 | 92,5% | 1 052 998 | 100% |
-<!-- /tableau -->
 
-Source : LFI 2023
+- **Source** : LFI 2023
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -259,10 +257,8 @@ Par ailleurs, les 1 052 998 ETPT de la mission représentent 53,7 % du total du 
 
 Le budget de la mission Enseignement scolaire ouvert en LFI 2023 est en hausse de 4,61 Md€ en CP par rapport au budget ouvert en LFI 2022, soit une augmentation de 5,9 %. Les crédits du titre 2 progressent de 6,5 % (+ 4,64 Md€) alors que ceux du HT2 baissent de 0,6 % en CP (- 0,04 Md€). Une mesure de périmètre interne à la mission affecte le titre 2 puisque le transfert prévisionnel de 8 565 AESH (ETP) sous plafond d’emplois et de 5 500 AED (ETP) conduit à accroître les crédits de personnel du programme 230 de 410 M€ et ceux du programme 143 de 0,5 M€ (18 ETP).
 
-###### Tableau n° 2 : la loi de finances initiale pour 2023, en M€
-
 <!-- tableau id=p015-t480 pages=15 -->
-Tableau n° 2 :  la loi de finances initiale pour 2023, en M€
+- **Titre** : Tableau n° 2 :  la loi de finances initiale pour 2023, en M€
 
 | Programmes | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | T2+HT2 › AE | T2+HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -345,10 +341,8 @@ En conséquence, la CBCM a émis un avis favorable sur le caractère soutenable 
 
 Les crédits ouverts en LFI ont été abondés en gestion par de nombreux mouvements, qui s’élèvent à 336,5 M€ en AE (soit 0,4 % des crédits LFI) et 255,9 M€ en CP (0,3 %) dont 14,7 M€ en titre 2. Les mouvements positifs sont de 463,2 M€ en AE et de 372,9 M€ en CP ; les mouvements négatifs sont de 126,7 M€ en AE et de 117 M€ en CP. La Cour n’a pas relevé d’irrégularités dans ces mouvements.
 
-###### Tableau n° 3 : des crédits initiaux aux crédits consommés, en M€
-
 <!-- tableau id=p019-t309 pages=19 -->
-Tableau n° 3 :  des crédits initiaux aux crédits consommés, en M€
+- **Titre** : Tableau n° 3 :  des crédits initiaux aux crédits consommés, en M€
 
 |  | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -386,10 +380,8 @@ Au cours de la gestion 2023, les AE ont été abondées de 336,52 M€ (soit 0,4
 
 Le montant total des reports de crédits s’élève à 281,37 M€ en AE et 178,43 M€ en CP. Par rapport à 2022, le montant des crédits reportés est moindre en ce qui concerne les AE (- 85,9 M€), mais plus élevé en CP (+ 34,9 M€). Les reports concernent majoritairement des crédits de HT2.
 
-###### Tableau n° 4 : les reports de crédits effectués en 2023, en M€
-
 <!-- tableau id=p020-t287 pages=20 -->
-Tableau n° 4 :  les reports de crédits effectués en 2023, en M€
+- **Titre** : Tableau n° 4 :  les reports de crédits effectués en 2023, en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -398,9 +390,9 @@ Tableau n° 4 :  les reports de crédits effectués en 2023, en M€
 | Dont T2 | 3,38 | 3,38 |
 | Crédits généraux | 73,10 | 83,63 |
 | Total reports | 281,37 | 178,43 |
-<!-- /tableau -->
 
-Source : MENJ et MASA
+- **Source** : MENJ et MASA
+<!-- /tableau -->
 
 ###### 1 - Les reports d’AE
 
@@ -446,10 +438,8 @@ Deux décrets de virement ont permis de basculer 37,8 M€ de crédits de titre 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 5 : montant des transferts et virements intervenus en gestion, en M€
-
 <!-- tableau id=p022-t185 pages=22 -->
-Tableau n° 5 :  montant des transferts et virements intervenus en gestion, en M€
+- **Titre** : Tableau n° 5 :  montant des transferts et virements intervenus en gestion, en M€
 
 |  | T2 › AE=CP | HT2 › AE | HT2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -460,9 +450,9 @@ Tableau n° 5 :  montant des transferts et virements intervenus en gestion, en M
 | 214 | 6,63 | 9,41 | -0,64 | 48,05 | 37,99 |
 | 143 | 16,28 | -0,31 | -0,31 | 15,97 | 15,97 |
 | Total | -2,85 | 105,25 | 95,20 | 102,41 | 92,35 |
-<!-- /tableau -->
 
-Source : MENJ et MASA
+- **Source** : MENJ et MASA
+<!-- /tableau -->
 
 ###### 4 - Les fonds de concours et attributions de produits
 
@@ -489,10 +479,8 @@ Sur le programme 214, un mouvement de fongibilité de 2,3 M€ a été réalisé
 
 D’autres mouvements sont intervenus pour un montant de 2,5 M€, notamment au titre de conventions de mises à disposition de personnels. Le CBCM ne s’est pas opposé aux mouvements de fongibilité asymétrique souhaités par le ministère. En revanche, en ce qui concerne les mouvements examinés au niveau local par les contrôleurs budgétaires en région (CBR), il a préconisé un avis défavorable lorsqu’il a été consulté sur le sujet, compte tenu de l’excès de dépenses prévisionnel du titre 2 affiché par le ministère dès la programmation initiale9. Le détail des mesures de fongibilité asymétrique figure en Annexe n° 6 :.
 
-###### Tableau n° 6 : mouvements de fongibilité asymétrique, en M€
-
 <!-- tableau id=p023-t411 pages=23 -->
-Tableau n° 6 :  mouvements de fongibilité asymétrique, en M€
+- **Titre** : Tableau n° 6 :  mouvements de fongibilité asymétrique, en M€
 
 |  | Programmes | Montant |
 | --- | --- | --- |
@@ -503,9 +491,9 @@ Tableau n° 6 :  mouvements de fongibilité asymétrique, en M€
 | 214 - Soutien |  | 4,34 |
 | 143 - Enseignement technique agricole |  | 21,81 |
 | Total |  | 92,36 |
-<!-- /tableau -->
 
-Source : MENJ et MASA
+- **Source** : MENJ et MASA
+<!-- /tableau -->
 
 [^8]: 8 Le remboursement aux collectivités est financé à partir des crédits correspondant aux retenues opérées au titre du service non fait sur le salaire des enseignants grévistes dont 15,9 M€ pour le P 140 et 29 555 € pour le P139. Ces mouvements de fongibilité asymétrique sont opérés au niveau des académies. La dépense qui était de 12,7 M€ en 2020 avait chuté à 2,1 M€ en 2021 avant de remonter à 4,4 M€ en 2022. 9 Cela concerne principalement les demandes de remboursements des communes ou établissements intercommunaux au titre du service d’accueil en cas de grève des personnels enseignants.
 
@@ -516,10 +504,8 @@ En ce qui concerne l’enseignement technique agricole, le mouvement de fongibil
 
 #### C - La réserve de précaution
 
-###### Tableau n° 7 : mise en réserve de crédits pour 2023, en M€
-
 <!-- tableau id=p024-t281 pages=24 -->
-Tableau n° 7 :  mise en réserve de crédits pour 2023, en M€
+- **Titre** : Tableau n° 7 :  mise en réserve de crédits pour 2023, en M€
 
 |  | Titre 2 › AE = CP | Hors titre 2 › AE | Hors titre 2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -529,9 +515,9 @@ Tableau n° 7 :  mise en réserve de crédits pour 2023, en M€
 | Dégels | 379,9 | 89,1 | 89,1 | 469,1 | 469,1 |
 | Annulations de crédits gelés |  | 72,1 | 82,1 | 72,1 | 82,1 |
 | Réserve en fin de gestion | 1,2 | 0,0 | 0,0 | 1,2 | 1,2 |
-<!-- /tableau -->
 
-Source : ministères La présentation détaillée des crédits mis en réserve figure en Annexe n° 7 :.
+- **Source** : ministères La présentation détaillée des crédits mis en réserve figure en Annexe n° 7 :.
+<!-- /tableau -->
 
 ###### 1 - La réserve de précaution sur les programmes relevant du MENJ
 
@@ -603,10 +589,8 @@ La dépense en faveur de l’école inclusive continue de croître (+ 16 % en 20
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 8 : exécution de la dépense, en M€
-
 <!-- tableau id=p028-t138 pages=28 -->
-Tableau n° 8 :  exécution de la dépense, en M€
+- **Titre** : Tableau n° 8 :  exécution de la dépense, en M€
 
 |  | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | T2+HT2 › AE | T2+HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -636,10 +620,8 @@ Le plafond d’emplois représente un contingent de personnels rémunérés par 
 
 Le plafond d’emplois de la mission Enseignement scolaire pour 2023 adopté en loi de finances initiale est de 1 052 997 ETPT, en hausse de 1,4 % (+ 14 732 ETPT) par rapport au plafond voté en 2022.
 
-###### Tableau n° 9 : plafond d’emplois 2023 par programme, en ETPT
-
 <!-- tableau id=p029-t218 pages=29 -->
-Tableau n° 9 :  plafond d’emplois 2023 par programme, en ETPT
+- **Titre** : Tableau n° 9 :  plafond d’emplois 2023 par programme, en ETPT
 
 |  | 140 - 1er degré public | 141 - 2nd degré public | 230 - Vie de l'élève | 139 - Ens privé 1er & 2nd degrés | 214 - Soutien | S/total MENJ | 143 - Ens.tech. agricole | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -653,9 +635,9 @@ Tableau n° 9 :  plafond d’emplois 2023 par programme, en ETPT
 | Plafond d'emploi LFI 2023 | 344 278 | 452 033 | 79 608 | 133 461 | 28 403 | 1 037 782 | 15 215 | 1 052 997 |
 | Écart plafond LFI 2022 / LFI 2023 | -370 | -408 | 15 676 | -167 | -9 | 14 722 | 10 | 14 732 |
 | Evol. plafond LFI 2022 / LFI 2023 | -0,1% | -0,1% | 24,5% | -0,1% | 0,0% | 1,4% | 0,1% | 1,4% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 ###### Graphique n° 5 : plafond d’emplois et exécution de la mission, en ETPT
 
@@ -670,10 +652,8 @@ Concernant les programmes d’enseignement, on remarque une légère tendance à
 
 L’exécution est de nouveau marquée par une sous-réalisation du plafond d’emplois adopté en LFI, à hauteur de 18 412 ETPT, en augmentation par rapport à 2022 (14 157 ETPT) et 2021 (11 400 ETPT). Celui-ci a été consommé à hauteur de 98,2 % de la prévision en LFI.
 
-###### Tableau n° 10 : consommation du plafond d’emplois, en ETPT
-
 <!-- tableau id=p030-t348 pages=30 -->
-Tableau n° 10 :  consommation du plafond d’emplois, en ETPT
+- **Titre** : Tableau n° 10 :  consommation du plafond d’emplois, en ETPT
 
 | Programmes | 2022 › LFI + mouveme nts en gestion | 2022 › Réalisation | 2023 › LFI | 2023 › Mouve -ments en gestion | 2023 › LFI + mouve-ments en gestion | 2023 › Réalisation | 2023 › Écart à la LFI | 2023 › Taux de consom -mation | Évolution 2022-2023 › Prévisions | Évolution 2022-2023 › Réalisa -tion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -685,9 +665,9 @@ Tableau n° 10 :  consommation du plafond d’emplois, en ETPT
 | S/total MENJ | 1 023 106 | 1 008 954 | 1 037 783 | 40 | 1 037 823 | 1 019 376 | -18 407 | 98,2% | 1,4% | 1,0% |
 | P 143 | 15 205 | 15 154 | 15 215 | 0 | 15 215 | 15 210 | -5 | 100,0% | 0,1% | 0,4% |
 | Total MIES | 1 038 311 | 1 024 108 | 1 052 998 | 40 | 1 053 038 | 1 034 586 | -18 412 | 98,2% | 1,4% | 1,0% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 La sous-consommation du plafond d’emplois de la mission est essentiellement portée par le MENJ qui affiche une sous-réalisation de 18 407 ETPT par rapport à la LFI. C’est le programme 230 qui connait le taux d’exécution le plus bas (91,6%) en raison des difficultés de recrutement des métiers médico-sociaux et d’un décalage intervenu dans le transfert des AESH et AED vers le titre 2 ayant entrainé des reports sur 2024.
 
@@ -708,10 +688,8 @@ Le schéma d’emplois réalisé à l’échelle de la mission s’établit à +
 
 Dans le cadre du transfert des effectifs AESH du hors titre 2 vers le titre 2, la LFI prévoyait le basculement de 4 000 ETP d’AESH sur le P230. La réalisation est légèrement supérieure à la LFI (+ 97). Toutefois, ces ETP ne représentent pas des créations nettes de postes.
 
-###### Tableau n° 11 : évolution du schéma d’emplois de la MIES, en ETP
-
 <!-- tableau id=p031-t454 pages=31 -->
-Tableau n° 11 :  évolution du schéma d’emplois de la MIES, en ETP
+- **Titre** : Tableau n° 11 :  évolution du schéma d’emplois de la MIES, en ETP
 
 |  | Exécution 2021 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- |
@@ -721,9 +699,9 @@ Tableau n° 11 :  évolution du schéma d’emplois de la MIES, en ETP
 | Schéma d’emplois réalisé | - 4 059 | -4 424 |  | 6 092 |
 | Schéma d’emploi prévu en LFI | - 80 | \+ 34 | 2 015 |  |
 | Schéma d’emploi 2023 hors transfert AESH |  |  | -1 985 | 1 995 |
-<!-- /tableau -->
 
-Note : personnels enseignants et non enseignants des programmes du MENJ et du programme 143. Le détail du schéma d’emplois figure en Annexe n° 9 :. Source : ministères
+- **Note** : personnels enseignants et non enseignants des programmes du MENJ et du programme 143. Le détail du schéma d’emplois figure en Annexe n° 9 :. Source : ministères
+<!-- /tableau -->
 
 [^18]: 18 Pour son pilotage, le ministère de l’éducation nationale a adopté un rythme calé essentiellement sur l’année scolaire, les départs et les arrivées intervenant majoritairement au mois de septembre. De ce fait, l’évolution de la consommation du plafond d’emplois d’une année donnée N résulte aux deux-tiers de la réalisation du schéma d’emplois N-1 et pour le tiers restant de la réalisation du schéma d’emplois à la rentrée de septembre de l’année en cours.
 
@@ -734,10 +712,8 @@ C’est le MENJ qui porte l’essentiel d’exécution du schéma d’emploi ave
 
 Il convient de noter que le MENJ a bénéficié d’une autorisation de reporter en 2023 4 500 ETP au titre de la sous exécution de 2022. Cette autorisation a été acquise au tout début de l’année 2023 mais l’inversion de la trajectoire des emplois n’a été constatée qu’à partir de l’été 2023 et s’est confirmée en début d’année scolaire 2023-2024. Fin 2023, hors transfert AESH, le schéma d’emplois constaté est de 1 930 , soit 3 930 ETP de plus que le sous-jacent de la LFI 2023, ce qui permet quasiment de compenser la sous exécution de 2022.
 
-###### Tableau n° 12 : exécution du schéma d’emplois du MENJ par programme, en ETP (hors transfert AESH)
-
 <!-- tableau id=p032-t288 pages=32 -->
-Tableau n° 12 :  exécution du schéma d’emplois du MENJ par programme, en ETP (hors transfert AESH)
+- **Titre** : Tableau n° 12 :  exécution du schéma d’emplois du MENJ par programme, en ETP (hors transfert AESH)
 
 |  | Entrées | Sorties | Dont départs en retraite | Schéma d'emplois exécuté (a) | Schéma d'emplois prévu (b) | Écart schéma d'emplois (a) - (b) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -747,19 +723,17 @@ Tableau n° 12 :  exécution du schéma d’emplois du MENJ par programme, en ET
 | 139 | 8 803 | 8 769 | 3 149 | 34 | - 502 | 536 |
 | 214 | 1 929 | 1 299 | 562 | 630 | 0 | 630 |
 | Total MENJ | 57 508 | 55 578 | 20 855 | 1 930 | - 2 000 | 3 930 |
-<!-- /tableau -->
 
-Source : MENJ Note :  Le schéma d’emploi du P230 est de + 248 ETP à champ constant. A champ courant, compte tenu du passage en titre 2 d’une partie des AESH, le schéma d’emploi exécuté est de + 4 345 ETP (contre + 4 100 ETP en prévision), ce qui porte le schéma d’emploi total du MENJ à + 6 027 ETP en 2024 (contre + 2 000 ETP en prévision).
+- **Source** : MENJ Note : Le schéma d’emploi du P230 est de + 248 ETP à champ constant. A champ courant, compte tenu du passage en titre 2 d’une partie des AESH, le schéma d’emploi exécuté est de + 4 345 ETP (contre + 4 100 ETP en prévision), ce qui porte le schéma d’emploi total du MENJ à + 6 027 ETP en 2024 (contre + 2 000 ETP en prévision).
+<!-- /tableau -->
 
 La sur-réalisation du schéma d’emplois porte essentiellement sur les programmes d’enseignement, au premier rang desquels le programme 141 marqué par un écart particulièrement important à la LFI (+ 2 141 ETP). Cela signifie que le rattrapage de la sous-exécution du schéma 2022 a essentiellement profité au second degré. Le programme 214 présente également une sur-réalisation non négligeable (+ 630 ETP) engendrée, selon le ministère, par des transferts de personnels (gestionnaires et renforts fonctions RH) depuis les EPLE vers les académies afin de gérer la population d’AESH et d’AED nouvellement rattachée au titre 2.
 
 <!-- p. 33 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
-###### Tableau n° 13 : exécution du schéma d’emplois des personnels enseignants, en ETP
-
 <!-- tableau id=p033-t138 pages=33 -->
-Tableau n° 13 :  exécution du schéma d’emplois des personnels enseignants, en ETP
+- **Titre** : Tableau n° 13 :  exécution du schéma d’emplois des personnels enseignants, en ETP
 
 | Program-mes | ENSEIGNANTS (titulaires et contractuels) › Entrées (a) | ENSEIGNANTS (titulaires et contractuels) › Sorties (b) | ENSEIGNANTS (titulaires et contractuels) › dont départs en retraite | ENSEIGNANTS (titulaires et contractuels) › Schéma d'emplois réalisé (a) - (b) | ENSEIGNANTS (titulaires et contractuels) › Schéma d'emplois prévu en LFI | ENSEIGNANTS (titulaires et contractuels) › Écarts au schéma d'emplois | ENSEIGNANTS STAGIAIRES › Entrées (a) | ENSEIGNANTS STAGIAIRES › Sorties (b) | ENSEIGNANTS STAGIAIRES › Schéma d'emplois réalisé (a) - (b) | ENSEIGNANTS STAGIAIRES › Schéma d'emplois prévu en LFI | ENSEIGNANTS STAGIAIRES › Écarts au schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -771,9 +745,9 @@ Tableau n° 13 :  exécution du schéma d’emplois des personnels enseignants, 
 | S/total MENJ | 30 699 | 30 511 | 17 350 | 188 | -2 100 | 2 288 | 19 056 | 18 875 | 181 | 0 | 181 |
 | 143 | 927 | 902 | 126 | 25 | - | 25 | nd | nd | nd | nd | nd |
 | Total MIES | 31 626 | 31 413 | 17 476 | 213 | -2 100 | 2 313 | 19 056 | 18 875 | 181 | 0 | 181 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Le schéma d’emplois prévisionnel pour les enseignants s’établit à - 2 100 ETP pour l’ensemble de la mission. Le schéma réalisé présente un solde de + 213 ETP, donnant ainsi à voir un écart positif de 2 313 ETP par rapport aux prévisions. C’est surtout, le programme 141 qui explique ce niveau de sur-réalisation, le nombre d’emplois enseignants effectivement pourvus étant supérieur de 1 701 ETP par rapport à la prévision, alors que le programme 140 présente un écart de 134 ETP. Le schéma d’emploi des enseignants stagiaires connait également une légère surconsommation au niveau du premier degré (+ 366 ETP) et sous-consommation dans le second degré (- 268 ETP).
 
@@ -794,10 +768,8 @@ La tension observée à la rentrée scolaire 2022 sur les ressources humaines d�
 
 En 2023, le montant des crédits de titre 2 consommés sur le périmètre de la mission a été de 75,696 Md€, soit un taux d’exécution au regard des crédits disponibles de 99,4 %. Le montant des crédits T2 disponibles mais non consommés est de 454,08 M€, dont 418,88 M€ sur le seul périmètre du MENJ.
 
-###### Tableau n° 14 : prévision et consommation des crédits T2, en M€
-
 <!-- tableau id=p034-t401 pages=34 -->
-Tableau n° 14 :  prévision et consommation des crédits T2, en M€
+- **Titre** : Tableau n° 14 :  prévision et consommation des crédits T2, en M€
 
 |  | P 140 | P 141 | P 230 | P 139 | P 214 | S / total MENJ | P 143 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -814,7 +786,7 @@ Tableau n° 14 :  prévision et consommation des crédits T2, en M€
 | Taux d'exécution CAS | 98,3% | 98,6% | 95,0% | 104,6% | 96,4% | 98,4% | 97,4% | 98,3% |
 | Taux d'exécution T2 hors CAS | 99,6% | 100,3% | 98,6% | 99,6% | 100,9% | 99,9% | 96,5% | 99,8% |
 
-* dont 3,4 M€ de reports de FDC sur 2023 Source : ministères
+- **Note** : * dont 3,4 M€ de reports de FDC sur 2023 Source : ministères
 <!-- /tableau -->
 
 La dépense de T2 de la MIES (CAS Pensions compris) est en croissance accélérée : elle a augmenté de 3,49 Md€ (+ 4,8 %) en 202321, quand elle n’avait progressé que 2,27 Md€ en
@@ -826,26 +798,22 @@ La dépense de T2 de la MIES (CAS Pensions compris) est en croissance accélér�
 
 2022 (+ 3,2 %), et de 1,38 Md€ en 2021 (+ 2 %). Cette croissance de la dépense s’accompagne en 2023 d’une baisse du niveau d’exécution (99,4 %), qui s’avère inférieur à ceux constatés en 2022 (99,9 %) et en 2021 (99,6 %), et ce malgré des dépenses non prévues en LFI.
 
-###### Tableau n° 15 : évolution des crédits T2 de la mission, en Md€
-
 <!-- tableau id=p035-t185 pages=35 -->
-Tableau n° 15 :  évolution des crédits T2 de la mission, en Md€
+- **Titre** : Tableau n° 15 :  évolution des crédits T2 de la mission, en Md€
 
 |  | Exécution 2021 | Exécution 2022 | Evol. 21/22 en Md€ | Evol. en % | Exécution 2023 | Evol. 22/23 en Md€ | Evol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | 69,93 | 72,20 | 2,27 | 3,2% | 75,69 | 3,49 | 4,8% |
 | T2 hors CAS Pensions | 49,04 | 50,94 | 1,90 | 3,9% | 53,92 | -29,16 | 5,9% |
 | CAS Pensions | 20,89 | 21,27 | 0,38 | 1,8% | 21,77 | 32,66 | 2,4% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 L’évolution de la masse salariale est supérieure à celle des emplois consommés, illustrant une augmentation du niveau de rémunération de l’emploi moyen, correspondant notamment aux revalorisations opérées en 2023.
 
-###### Tableau n° 16 : évolution des emplois et de la masse salariale en exécution
-
 <!-- tableau id=p035-t367 pages=35 -->
-Tableau n° 16 :  évolution des emplois et de la masse salariale en exécution
+- **Titre** : Tableau n° 16 :  évolution des emplois et de la masse salariale en exécution
 
 |  | Emplois en ETPT › 2022 | Emplois en ETPT › 2023 | Emplois en ETPT › Evol. | Emplois en ETPT › % | Masse salariale hors CAS Pensions, en M€ › 2022 | Masse salariale hors CAS Pensions, en M€ › 2023 | Masse salariale hors CAS Pensions, en M€ › Evol. | Masse salariale hors CAS Pensions, en M€ › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -857,9 +825,9 @@ Tableau n° 16 :  évolution des emplois et de la masse salariale en exécution
 | S/total MENJ | 1 008 954 | 1 019 376 | 10 420 | 1,0% | 50 183,12 | 53 126,52 | 2 943,40 | 5,9% |
 | P 143 | 15 154 | 15 210 | 56 | 0,4% | 752,75 | 796,74 | 43,99 | 5,8% |
 | Total MIES | 1 024 108 | 1 034 586 | 10 476 | 1,0% | 50 935,87 | 53 923,27 | 2 987,40 | 5,9% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 L’augmentation de la dépense de T2 peut être décomposée en quatre volets principaux :
 
@@ -876,10 +844,8 @@ Comme en 2022, les mouvements structurels et de périmètre ont eu un impact tr�
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 17 : les composantes de l’évolution de la masse salariale hors CAS Pensions, en M€
-
 <!-- tableau id=p036-t152 pages=36 -->
-Tableau n° 17 :  les composantes de l’évolution de la masse salariale hors CAS Pensions, en M€
+- **Titre** : Tableau n° 17 :  les composantes de l’évolution de la masse salariale hors CAS Pensions, en M€
 
 |  | MENJ | MASA | Total |
 | --- | --- | --- | --- |
@@ -961,10 +927,8 @@ La dépense en heures supplémentaires25 s’est élevée à 1 569,9 M€ (hors 
 <!-- p. 39 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
-###### Tableau n° 18 : les heures supplémentaires au MENJ
-
 <!-- tableau id=p039-t138 pages=39 -->
-Tableau n° 18 :  les heures supplémentaires au MENJ
+- **Titre** : Tableau n° 18 :  les heures supplémentaires au MENJ
 
 | Heures | 2021 › Dépenses en M€* | 2021 › Évaluation des contingents | 2022 › Dépenses en M€* | 2022 › Évaluation des contingents | 2023 › Dépenses en M€* | 2023 › Évaluation des contingents | Évolution des dépenses 2021/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,7 +938,7 @@ Tableau n° 18 :  les heures supplémentaires au MENJ
 | Autres | 8,54 | 320 464 | 8,34 | 307 655 | 9,37 | 336 261 | 9,8% |
 | Total | 1 423,41 |  | 1 511,91 |  | 1 569,90 |  | 10,3% |
 
-* hors charges Périmètre : programmes 140, 141, 230 et 139 Source : MENJ
+- **Note** : * hors charges Périmètre : programmes 140, 141, 230 et 139 Source : MENJ
 <!-- /tableau -->
 
 Les HSA, prédominantes, contribuent majoritairement à l’augmentation de la dépense (48,8 M€ sur 57,1 M€). Cette hausse est liée à l’accroissement du contingent, qui s’explique notamment par la nécessité de compenser la sous-exécution du schéma d’emploi.
@@ -994,10 +958,8 @@ Les heures supplémentaires rétribuant uniquement les tâches effectuées en pr
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 19 : évolution des indemnités pour missions particulières (IMP)
-
 <!-- tableau id=p040-t138 pages=40 -->
-Tableau n° 19 :  évolution des indemnités pour missions particulières (IMP)
+- **Titre** : Tableau n° 19 :  évolution des indemnités pour missions particulières (IMP)
 
 | Programmes | 2021 › Dépenses en M€* | 2022 › Dépenses en M€* | 2023 › Dépenses en M€* | 2023 › Nombre | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -1007,7 +969,7 @@ Tableau n° 19 :  évolution des indemnités pour missions particulières (IMP)
 | 230 | 11,93 | 12,59 | 4,64 | 3 712 | -61,1% |
 | Total | 151,00 | 154,47 | 161,57 | 129 259 | 7,0% |
 
-* hors charges Périmètre : hors Mayotte Source : MENJ
+- **Note** : * hors charges Périmètre : hors Mayotte Source : MENJ
 <!-- /tableau -->
 
 Un CAS Pensions en forte sous-exécution, malgré des mesures non prévues
@@ -1031,10 +993,8 @@ Les accompagnants des élèves en situation de handicap (AESH) sont des personne
 
 La situation des AESH est, à ce jour, l’enjeu financier principal pour les ministères en matière de dépense à destination des élèves en situation de handicap. Cette fonction est marquée une augmentation massive et continue des effectifs, à l’œuvre ces dernières années. En effet, leur nombre (exprimé en ETPT30) a connu une progression de 90,2% entre 201331 et 2023, tous statuts confondus.
 
-###### Tableau n° 20 : évolution des effectifs et dépenses des AESH du MENJ (T2 et HT2)
-
 <!-- tableau id=p041-t246 pages=41 -->
-Tableau n° 20 :   évolution des effectifs et dépenses des AESH du MENJ (T2 et HT2)
+- **Titre** : Tableau n° 20 :   évolution des effectifs et dépenses des AESH du MENJ (T2 et HT2)
 
 |  | Effectifs en ETPT 2022 | Effectifs en ETPT 2023 | Montant en M€ | Solde entrées/sorties 2023/2022 |
 | --- | --- | --- | --- | --- |
@@ -1043,9 +1003,9 @@ Tableau n° 20 :   évolution des effectifs et dépenses des AESH du MENJ (T2 et
 | Sous-total T2 | 35 106 | 43 634 | 1 463,2 | 8 528 |
 | AESH HT2 | 41 056 | 35 182 | 1 152,5 | -5 874 |
 | Total général | 76 162 | 78 816 | 2 615,7 | 2 654 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 En 2023, au sein du MENJ, on dénombre un total de 78 816 ETPT d’AESH, soit 2 654 ETPT supplémentaire par rapport à 2022, pour une dépense de rémunération totale qui s’établit à 2 615,7 M€. Au sein de cette population, on compte une moyenne annuelle de 43 634 ETPT rémunérés sur le T2 (CDD et CDI) pour 35 106 ETPT en 2022, soit 8528 ETPT supplémentaires en un an. 35 182 ETPT, soit 45 %, restent toujours rémunérés sur le HT2.
 
@@ -1075,10 +1035,8 @@ Les assistants d’éducation (AED) exercent des fonctions d’assistance auprè
 
 Le passage sur le titre 2 des assistants d’éducation (AED) dès lors qu’ils signent un contrat à durée indéterminée avec le rectorat (les AED en CDD demeurant rémunérés par les EPLE sur les crédits hors titre 2) a été initié en 202334.
 
-###### Tableau n° 21 : évolution des effectifs et dépenses des AED du MENJ (T2 et HT2)
-
 <!-- tableau id=p043-t185 pages=43 -->
-Tableau n° 21 :  évolution des effectifs et dépenses des AED du MENJ (T2 et HT2)
+- **Titre** : Tableau n° 21 :  évolution des effectifs et dépenses des AED du MENJ (T2 et HT2)
 
 | Exécution 2023 | Effectifs en ETPT | Montant en M€ | Solde entrées/sorties 2023/2022 |
 | --- | --- | --- | --- |
@@ -1086,9 +1044,9 @@ Tableau n° 21 :  évolution des effectifs et dépenses des AED du MENJ (T2 et H
 | AED en CDD (HT2) | 46 382 | 1 530,9 | -3 007 |
 | AED prépro (HT2) | 3 331 | 102,9 | 369 |
 | Total | 52 654 | 1732,1 | 303 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 Concernant le MENJ, le nombre d’AED qui sont passés du HT2 vers le plafond d’emplois s’élève à 4 835 ETP et 2 934 ETPT35. La différence entre ces deux chiffres s’explique par le décalage entre le rythme de recrutement des AED, principalement calqué sur l’année scolaire, et la moyenne annuelle d’activité comptabilisée de janvier à décembre en ETPT. Ainsi, un AED recruté en septembre ne sera comptabilisé que pour quatre mois d’activité dans la moyenne annuelle.
 
@@ -1124,10 +1082,8 @@ Le montant de sous-consommation est donc en nette augmentation cette année et p
 
 Il convient également de noter que les consommations de crédits T2 ne rendent pas compte de l’intégralité de l’effort du ministère au titre de la formation des personnels. En effet, il conviendrait d’y ajouter les dépenses indirectes liées aux décharges des formateurs et aux absences des enseignants formés afin d’obtenir le coût complet de la formation des personnels. Cela nécessiterait d’agréger des données de gestion RH aux données budgétaires issues de bases de gestion différentes et gérées au niveau déconcentré. Le ministère n’est pas en mesure à l’heure actuelle d’effectuer ce calcul complexe.
 
-###### Tableau n° 22 : évolution des dépenses de personnel (T2) à destination de la formation depuis 2017, en M€
-
 <!-- tableau id=p045-t254 pages=45 -->
-Tableau n° 22 :  évolution des dépenses de personnel (T2) à destination de la formation depuis 2017, en M€
+- **Titre** : Tableau n° 22 :  évolution des dépenses de personnel (T2) à destination de la formation depuis 2017, en M€
 
 |  |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,16 +1096,14 @@ Tableau n° 22 :  évolution des dépenses de personnel (T2) à destination de l
 | Formation des personnels | Écart | 82,19 | 116,43 | 161,57 | 211,57 | 219,84 | 275,0 | 445,4 |
 | enseignants et d'orientation | Taux de consommation | 87 % | 82 % | 75 % | 68 % | 67 % | 59 % | 37 % |
 | TOTAL T2 non consommé |  | 77,76 | 178,98 | 328,24 | 382,12 | 434,19 | 611,8 | 1 022,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP et Chorus pour 2023
+- **Source** : Cour des comptes d’après RAP et Chorus pour 2023
+<!-- /tableau -->
 
 Cette moindre consommation des crédits T2 s’additionne à la sous-consommation également récurrente des crédits HT2 ouverts pour la formation.
 
-###### Tableau n° 23 : évolution des dépenses hors T2 à destination de la formation depuis 2017, en M€
-
 <!-- tableau id=p045-t517 pages=45-46 -->
-Tableau n° 23 :  évolution des dépenses hors T2 à destination de la formation depuis 2017, en M€
+- **Titre** : Tableau n° 23 :  évolution des dépenses hors T2 à destination de la formation depuis 2017, en M€
 
 |  |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1192,10 +1146,8 @@ Les dépenses sur le hors titre 2 s’élèvent à 5,8 Md€ pour les programmes
 
 Les crédits de titre 3 ouverts en LFI 2023 se sont élevés à 916,9 M€ en AE et 862,14 M€ en CP (+ 22 % pour les AE et + 12,5 % pour les CP par rapport à la LFI 2022).
 
-###### Tableau n° 24 : les dépenses de fonctionnement, CP en M€
-
 <!-- tableau id=p047-t198 pages=47 -->
-Tableau n° 24 :  les dépenses de fonctionnement, CP en M€
+- **Titre** : Tableau n° 24 :  les dépenses de fonctionnement, CP en M€
 
 | Programmes | LFI 2022 | Exécution 2022 | LFI 2023 | Exécution 2023 | Évolution 2022/2023 | Évolution 2022/2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1207,9 +1159,9 @@ Tableau n° 24 :  les dépenses de fonctionnement, CP en M€
 | S/total MENJ | 750,25 | 779,36 | 844,72 | 781,40 | 2,04 | 0,3% |
 | P143 | 15,89 | 11,33 | 17,42 | 9,64 | -1,69 | -14,9% |
 | Total mission | 766,14 | 790,69 | 862,14 | 791,04 | 0,35 | 0,04% |
-<!-- /tableau -->
 
-Source : NEB 2022 et Chorus pour 2023
+- **Source** : NEB 2022 et Chorus pour 2023
+<!-- /tableau -->
 
 En exécution, les dépenses de fonctionnement en CP s’élèvent à 791,6 M€ en AE et à 791 M€ en CP. Le montant des engagements augmente plus fortement (+ 33 M€) que celui des paiements (+ 0,35 M€). L’évolution de la consommation des crédits est variable selon les programmes.
 
@@ -1240,19 +1192,17 @@ Les dépenses de fonctionnement du programme 143 diminuent de 1,7 M€ par rappo
 
 En 2023, les dépenses d’intervention, qui se répartissent entre dépenses dites « de guichet » et dépenses discrétionnaires, se sont élevées à 5 366,5 M€, dont 4 854,9 M€ pour les dépenses relevant du MENJ et 511,6 M€ pour celles relevant du MASA. Elles sont en hausse de 0,4 % sur l’ensemble de la mission (+ 23,7 M€) contre + 8,3 % en 2022. Celles de l’éducation nationale progressent de 0,9 % (+ 45,2 M€), tandis que celles du programme 143 reculent de 4,2 %. La faible hausse des dépenses d’intervention est en partie due à la mesure de périmètre qui affecte le programme. Depuis 2019, les dépenses d’intervention de la mission ont augmenté de près de 1,1 Md€ (+ 25,4 %). Les dépenses du programme 230 – Vie de l’élève, qui représente 72 % des dépenses d’intervention, sont stables par rapport à 2022 (3 869 M€).
 
-###### Tableau n° 25 : les dépenses d’intervention par catégories, en M€
-
 <!-- tableau id=p048-t442 pages=48 -->
-Tableau n° 25 :  les dépenses d’intervention par catégories, en M€
+- **Titre** : Tableau n° 25 :  les dépenses d’intervention par catégories, en M€
 
 |  | MENJ | P143 | Total | Évolution 2022/2023 | Évolution 2022/2023 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 1 607,2 | 500,3 | 2 107,5 | -2,7 M€ | -0,1% |
 | Dépenses | 3 247,7 | 11,3 | 3 258,9 | 26,4 M€ | 0,8% |
 | Total | 4 854,9 | 511,6 | 5 366,5 | 23,7 M€ | 0,4% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Au sein des crédits d’intervention, le principal poste de dépense demeure la rémunération des assistants d’éducation (AED) et des accompagnants d’élèves en situation de handicap (AESH)42 qui continuent d’augmenter en 2023 (voir partie C -). Les crédits versés aux EPLE permettent de rémunérer les AED et les AESH employés en CDD par les établissements. Les établissements emploient aussi des contrats aidés en outre-mer (810 ETPT en 2023 pour une dépense de 12,1 M€) et des volontaires en service civique (14 595 ETPT pour une dépense de 14,7 M€).
 
@@ -1317,10 +1267,8 @@ Le dépenses d’investissement relèvent presque exclusivement du programme 214
 
 Le montant des AE consommées en 2023 (160,4 M€) est en recul de 108,6 M€ par rapport à 2022 et très en deçà des crédits ouverts en LFI (264,6 M€) en raison d’une consommation plus faible qu’attendue des AE affectées au sein des tranches fonctionnelles finançant les projets immobiliers et les constructions scolaires. La dépense en CP progresse quant à elle de 14,8 M€ (+ 9,5 %) pour atteindre 170,8 M€.
 
-###### Tableau n° 26 : les dépenses d’investissement, en M€
-
 <!-- tableau id=p051-t360 pages=51 -->
-Tableau n° 26 :  les dépenses d’investissement, en M€
+- **Titre** : Tableau n° 26 :  les dépenses d’investissement, en M€
 
 |  | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Évolution 2022/2023 › AE | Évolution 2022/2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1331,9 +1279,9 @@ Tableau n° 26 :  les dépenses d’investissement, en M€
 | Grands projets informatiques | 20,7 | 24,8 | 22,5 | 28,2 | 1,9 | 3,4 |
 | Autres immobilisations | 1,7 | 1,3 | 2,8 | 3,0 | 1,1 | 1,7 |
 | Total | 269,0 | 156,0 | 160,4 | 170,8 | -108,6 | 14,8 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 Plusieurs projets immobiliers importants sont en cours comme le regroupement des services du rectorat de l’académie de Créteil, de la DSDEN du Val-de-Marne, du Crous et du GIP FCIP (80,5 M€ en AE) ou le regroupement des services du rectorat de l’académie de Versailles, de la DSDEN des Yvelines et du Crous (129,3 M€ en AE). Les dépenses d’investissement concernent également de nouveaux projets de construction (rectorat de Corse et de Mayotte) et la rénovation des locaux du ministère chargé de l’enseignement supérieur (site Descartes).
 
@@ -1482,10 +1430,8 @@ Source : Cour des comptes
 
 La loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques (LPFP) pour les années 2023 à 2027 a défini une trajectoire de dépense pour chacune des missions du budget général de l’État. Le plafond de CP a été fixé à 60,3 Md€ en 2023 pour la mission MIES.
 
-###### Tableau n° 27 : évolution des plafonds de crédits de paiements de la mission Enseignement scolaire 2024-2026 (hors CAS Pensions), en Md€
-
 <!-- tableau id=p058-t627 pages=58 -->
-Tableau n° 27 :  évolution des plafonds de crédits de paiements de la mission Enseignement scolaire 2024-2026 (hors CAS Pensions), en Md€
+- **Titre** : Tableau n° 27 :  évolution des plafonds de crédits de paiements de la mission Enseignement scolaire 2024-2026 (hors CAS Pensions), en Md€
 
 |  | LFI 2023 (format 2023) | LFI 2023 (format 2024) | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -1493,9 +1439,9 @@ Tableau n° 27 :  évolution des plafonds de crédits de paiements de la mission
 | LFI votée | 54,1 |  |  |  |  |
 | Écart LPFP / LFI | -6,2 |  |  |  |  |
 | Exécution | 53,9 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données LPFP 2023-2027
+- **Source** : Cour des comptes d’après données LPFP 2023-2027
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 59 -->
@@ -1916,10 +1862,8 @@ Les dépenses fiscales subsidiaires concernent les exonérations d’impôt sur 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-###### Tableau n° 28 : dépenses fiscales depuis 2021, en M€
-
 <!-- tableau id=p082-t138 pages=82 -->
-Tableau n° 28 :  dépenses fiscales depuis 2021, en M€
+- **Titre** : Tableau n° 28 :  dépenses fiscales depuis 2021, en M€
 
 |  | de manière principale › 2021 | Dépenses fiscales contribuant au programme | Dépenses fiscales contribuant au programme › de manière principale › 2022 | Dépenses fiscales contribuant au programme › de manière principale › 2023 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2021 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2022 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1932,9 +1876,9 @@ Tableau n° 28 :  dépenses fiscales depuis 2021, en M€
 | › 730207 – Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, et taux de 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du 1er et 2nd degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  |  | 330 | 159 | 149 |
 | Total programme 230 |  | 213 | 220 | 222 | 330 | 159 | 149 |
 | Ensemble |  | 213 | 220 | 222 | 893 | 838 | 891 |
-<!-- /tableau -->
 
-Source : réponses du MENJ Note : chiffrage définitif pour 2021, estimations pour 2022 et 2023. * La réduction d’impôt pour frais de scolarité dans l’enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n’est pas connu.
+- **Source** : réponses du MENJ Note : chiffrage définitif pour 2021, estimations pour 2022 et 2023. * La réduction d’impôt pour frais de scolarité dans l’enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n’est pas connu.
+<!-- /tableau -->
 
 Les dépenses fiscales ont fortement diminué depuis 2013, passant de 1 680 M€ à 1 113 M€ en 2023 (cf. Erreur ! Source du renvoi introuvable.). La baisse est particulièrement m arquée pour les dépenses fiscales du programme 230 (- 694 M€) en raison d’un changement de périmètre. En revanche, la dépense fiscale relative à l’exonération de l’impôt sur le revenu des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires a connu une forte augmentation (+ 146 M€) en raison de la hausse du nombre de bénéficiaires. De même, le dispositif d’exonération relatif aux apprentis et stagiaires a augmenté de 21 M€ en raison d’une part, par le développement de l’apprentissage soutenu par les pouvoirs publics et, d’autre part, par son élargissement en 2015 aux gratifications versées aux stagiaires.
 
@@ -1991,10 +1935,8 @@ France Éducation international (FEi) a élaboré un nouveau COP (2023-2026) qui
 
 Les opérateurs sont majoritairement financés par le MENJ qui leur verse une subvention pour charge de service public (SCSP) destinée à couvrir les dépenses de personnel et de fonctionnement. Le total des SCSP versées en 2023 s’élève à 152,1 M€.
 
-###### Tableau n° 29 : subventions pour charge de service public attribuées aux opérateurs, en M€
-
 <!-- tableau id=p085-t506 pages=85 -->
-Tableau n° 29 :  subventions pour charge de service public attribuées aux opérateurs, en M€
+- **Titre** : Tableau n° 29 :  subventions pour charge de service public attribuées aux opérateurs, en M€
 
 | Opérateurs | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
@@ -2004,9 +1946,9 @@ Tableau n° 29 :  subventions pour charge de service public attribuées aux opé
 | ONISEP | 23,2 | 22,9 | 22,2 | 22,1 |
 | Réseau Canopé | 83,9 | 82,7 | 86,3 | 84,8 |
 | Total | 151,0 | 148,8 | 154,2 | 152,1 |
-<!-- /tableau -->
 
-Source : RAP et MENJ
+- **Source** : RAP et MENJ
+<!-- /tableau -->
 
 [^114]: 114 Le dispositif d'enquêtes Génération permet d'étudier l'accès à l'emploi des jeunes sortis du système éducatif la même année, quel que soit le niveau ou le domaine de formation atteint. 115 Le dispositif d’enquêtes sur les formations et itinéraires des salariés (DEFIS) met en relation les actions de formation suivies par les salariés et les parcours professionnels. 116 Ce projet est développé dans le cadre du Plan d’investissement dans les compétences géré par la DARES. 117 Outil de professionnalisation du français langue étrangère.
 
@@ -2019,10 +1961,8 @@ La contribution des opérateurs à la maîtrise des dépenses de l’État s’e
 
 Le plafond d’emplois s’élevait à 2 998 ETPT en LFI, en diminution de 25 ETPT par rapport à 2022 en raison d’un abattement technique appliqué à l’ONISEP. En exécution, il devrait s’établir à 2 723 ETPT.
 
-###### Tableau n° 30 : emplois sous plafond législatif des opérateurs, en ETPT
-
 <!-- tableau id=p086-t342 pages=86 -->
-Tableau n° 30 :  emplois sous plafond législatif des opérateurs, en ETPT
+- **Titre** : Tableau n° 30 :  emplois sous plafond législatif des opérateurs, en ETPT
 
 | Opérateurs | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
@@ -2032,9 +1972,9 @@ Tableau n° 30 :  emplois sous plafond législatif des opérateurs, en ETPT
 | ONISEP | 354 | 314 | 329 | 306 |
 | Réseau Canopé | 1 328 | 1 201 | 1 328 | 1 206 |
 | Total | 3 023 | 2 724 | 2 998 | 2 723 |
-<!-- /tableau -->
 
-Source : RAP et MENJ
+- **Source** : RAP et MENJ
+<!-- /tableau -->
 
 ###### Graphique n° 8 : plafond d’emplois des opérateurs et exécution depuis 2019, en ETPT
 
@@ -2046,18 +1986,16 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE
 
 87
 
-###### Tableau n° 31 : emplois des opérateurs, en ETPT
-
 <!-- tableau id=p087-t138 pages=87 -->
-Tableau n° 31 :  emplois des opérateurs, en ETPT
+- **Titre** : Tableau n° 31 :  emplois des opérateurs, en ETPT
 
 |  | 2021 | 2022 | 2023 | Variation 2021-2023 |
 | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 2 740 | 2 724 | 2 724 | -17 |
 | Emplois hors plafond | 50 | 93 | 120 | \+ 70 |
-<!-- /tableau -->
 
-Source : RAP et MENJ
+- **Source** : RAP et MENJ
+<!-- /tableau -->
 
 Les emplois hors plafond ont fortement augmenté depuis 2021. Cette hausse s’explique par les contractuels recrutés pour la réalisation de plusieurs projets financés par les crédits du PIA 4 – France 2030 : le programme Avenir(s) de l’ONISEP, le projet Académie Numérique du CNED et le projet Territoires Numériques Éducatifs de Réseau Canopé.
 
@@ -2154,10 +2092,8 @@ LFFG .......... Loi de finances de fin de gestion LOLF .......... Loi organique 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p096-t161 pages=96 -->
-Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 | Titre de la publication |  | Date de la |
 | --- | --- | --- |
@@ -2184,10 +2120,8 @@ ANNEXES
 
 97
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p097-t161 pages=97 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -2215,10 +2149,8 @@ ANNEXES
 
 99
 
-##### Annexe n° 3 : la loi de finances initiale pour 2023, en M€
-
 <!-- tableau id=p099-t145 pages=99 -->
-Annexe n° 3 : la loi de finances initiale pour 2023, en M€
+- **Titre** : Annexe n° 3 : la loi de finances initiale pour 2023, en M€
 
 | Programmes | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Évolution 22/23 › AE | Évolution 22/23 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2248,10 +2180,8 @@ Annexe n° 3 : la loi de finances initiale pour 2023, en M€
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
 
-##### Annexe n° 4 : les reports de crédits
-
 <!-- tableau id=p100-t144 pages=100 -->
-Annexe n° 4 : les reports de crédits
+- **Titre** : Annexe n° 4 : les reports de crédits
 
 | Programme 140 | FDC › Crédits généraux Total reports P140 FDC Crédits généraux Total reports P141 FDC Crédits généraux | Total reports AE CP 2 515 256 2 556 051 25 522 750 27 045 281 28 038 006 29 601 332 5 455 825 5 479 760 | Total reports AE CP 2 515 256 2 556 051 25 522 750 27 045 281 28 038 006 29 601 332 5 455 825 5 479 760 › 27 045 281 29 601 332 5 479 760 | dont T2 AE CP 476 051 476 051 › 0 476 051 2 430 986 0 2 430 986 30 000 | dont T2 AE CP 476 051 476 051 › 0 476 051 2 430 986 |
 | --- | --- | --- | --- | --- | --- |
@@ -2273,7 +2203,7 @@ Annexe n° 4 : les reports de crédits
 |  | Total reports P143 | 2 567 771 | 5 249 795 | 0 | 0 |
 | Total MIES |  | 281 365 234 | 178 428 447 | 3 376 994 | 3 376 994 |
 
-Source:Courdesco
+- **Source** : Courdesco
 <!-- /tableau -->
 
 <!-- p. 101 -->
@@ -2282,10 +2212,8 @@ ANNEXES
 
 101
 
-##### Annexe n° 5 : les décrets de transfert et de virement, en milliers d’euros
-
 <!-- tableau id=p101-t145 pages=101-102 -->
-Annexe n° 5 : les décrets de transfert et de virement, en milliers d’euros
+- **Titre** : Annexe n° 5 : les décrets de transfert et de virement, en milliers d’euros
 
 | Transferts entrants | Prog. | T2 | HT2 | ETPT |
 | --- | --- | --- | --- | --- |
@@ -2373,9 +2301,9 @@ ANNEXES
 | Virement de crédits de T2 du programme 141 "Enseignement scolaire public du second degré" à destination du programme 214 "Soutien de la | 141 | -32 000 |  |  |
 | politique de l’éducation nationale" | 214 | 32 000 |  |  |
 | Total virements |  | -3 946,4 | -173,0 | 0 |
-<!-- /tableau -->
 
-Sources : Cour des comptes d’après décret n° 2023-511 du 27/06/23, décret n° 2022-1061 du 21/11/23 et décret n° 2023-1159 du 9/12/23
+- **Source** : Cour des comptes d’après décret n° 2023-511 du 27/06/23, décret n° 2022-1061 du 21/11/23 et décret n° 2023-1159 du 9/12/23
+<!-- /tableau -->
 
 <!-- p. 105 -->
 
@@ -2383,10 +2311,8 @@ ANNEXES
 
 105
 
-##### Annexe n° 6 : les mouvements de fongibilité asymétrique
-
 <!-- tableau id=p105-t145 pages=105 -->
-Annexe n° 6 : les mouvements de fongibilité asymétrique
+- **Titre** : Annexe n° 6 : les mouvements de fongibilité asymétrique
 
 | Programmes | Montant en k€ | Motif |
 | --- | --- | --- |
@@ -2411,10 +2337,8 @@ Annexe n° 6 : les mouvements de fongibilité asymétrique
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
 
-##### Annexe n° 7 : la gestion des crédits mis en réserve
-
 <!-- tableau id=p106-t145 pages=106 -->
-Annexe n° 7 : la gestion des crédits mis en réserve
+- **Titre** : Annexe n° 7 : la gestion des crédits mis en réserve
 
 | AE › Prog. | Titre 2 › Crédits LFI | Titre 2 › Réserve initiale | Titre 2 › Dégels | Titre 2 › Annulations de crédits gelés | Titre 2 › Réserve en fin de gestion | Autres titres › Crédits LFI | Autres titres › Réserve initiale | Autres titres › Surgels | Autres titres › Dégels | Autres titres › Annulations de crédits gelés | Autres titres › Réserve en fin de gestion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2436,9 +2360,9 @@ Annexe n° 7 : la gestion des crédits mis en réserve
 | s/total MENJ | 75 158,2 | 375,8 | 375,8 | 0,0 | 0,0 | 5 643,3 | 125,6 | 26,4 | 89,1 | 62,9 | 0,0 |
 | P 143 | 1 069,4 | 5,3 | 4,2 | 0,0 | 1,2 | 526,1 | 10,1 | 9,1 |  | 19,2 | 0,0 |
 | Total MIES | 76 227,6 | 381,1 | 379,9 | 0,0 | 1,2 | 6 169,5 | 135,7 | 35,5 | 89,1 | 82,1 | 0,0 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 107 -->
 
@@ -2448,10 +2372,8 @@ ANNEXES
 
 ##### Annexe n° 8 : l’exécution de la loi de finances
 
-###### Tableau n° 32 : évolution de la dépense en AE, en M€
-
 <!-- tableau id=p107-t174 pages=107 -->
-Tableau n° 32 :  évolution de la dépense en AE, en M€
+- **Titre** : Tableau n° 32 :  évolution de la dépense en AE, en M€
 
 | Programmes | 2022 › Crédits disponibles (a) | 2022 › Exécution (b) | 2022 › Taux d'exécution | 2023 › Crédits disponibles (a) | 2023 › Exécution (b) | 2023 › Taux d'exécution | Évol. crédits consommés 2022/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2483,10 +2405,8 @@ Tableau n° 32 :  évolution de la dépense en AE, en M€
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
 
-###### Tableau n° 33 : évolution de la dépense en CP, en M€
-
 <!-- tableau id=p108-t138 pages=108 -->
-Tableau n° 33 :  évolution de la dépense en CP, en M€
+- **Titre** : Tableau n° 33 :  évolution de la dépense en CP, en M€
 
 | Programmes | 2022 › Crédits disponibles (a) | 2022 › Exécution (b) | 2022 › Taux d'exécution | 2023 › Crédits disponibles (a) | 2023 › Exécution (b) | 2023 › Taux d'exécution | Évol. crédits consommés 2022/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2553,10 +2473,8 @@ Source : Chorus
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
 
-##### Annexe n° 9 : le schéma d’emplois de la MIES
-
 <!-- tableau id=p112-t145 pages=112 -->
-Annexe n° 9 : le schéma d’emplois de la MIES
+- **Titre** : Annexe n° 9 : le schéma d’emplois de la MIES
 
 | Total (prévision) › Prévision LFI (a) | Total (prévision) › Entrées prévues | Total (prévision) › Sorties prévues | Total (prévision) › dont départs en retraite | Total (prévision) › Schéma prévu | Dont enseignants › Entrées prévues | Dont enseignants › Sorties prévues | Dont enseignants › dont départs en retraite | Dont enseignants › Schéma prévu | Dont enseignants stagiaires › Entrées prévues | Dont enseignants stagiaires › Sorties prévues | Dont enseignants stagiaires › Schéma prévu | Dont autres personnels › Entrées prévues | Dont autres personnels › Sorties prévues | Dont autres personnels › Schéma prévu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2591,9 +2509,9 @@ Annexe n° 9 : le schéma d’emplois de la MIES
 | S/total MENJ | -5 143 | -1 116 | 611 | 4 027 | -6 255 | -3 967 | 274 | 2 288 | 3 707 | 3 788 | 81 | -2 595 | -937 | 1 658 |
 | P 143 | -181 | -131 | 19 | 50 | -149 | -124 | 0 | 25 | nd | nd | nd | -32 | -7 | -25 |
 | Total MIES | -5 324 | -1 247 | 630 | 4 077 | -6 404 | -4 091 | 274 | 2 313 | 3 707 | 3 788 | 81 | -2 627 | -944 | 1 633 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 113 -->
 
@@ -2652,10 +2570,8 @@ ANNEXES
 
 ##### Annexe n° 11 : les dépenses fiscales
 
-###### Tableau n° 34 : évolution des dépenses fiscales de 2013 à 2023, en M€
-
 <!-- tableau id=p115-t174 pages=115 -->
-Tableau n° 34 :  évolution des dépenses fiscales de 2013 à 2023, en M€
+- **Titre** : Tableau n° 34 :  évolution des dépenses fiscales de 2013 à 2023, en M€
 
 | Nom du dispositif | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,9 +2583,9 @@ Tableau n° 34 :  évolution des dépenses fiscales de 2013 à 2023, en M€
 | Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5 % par des prestataires dans les établissements publics ou privés d'enseignement 1er et 2nd degrés (n°730207) | 830 | 768 | 770 | 880 | 983 | 909 | 423 | 385 | 330 | 364 | 149 |
 | Sous-total P230 | 1 065 | 964 | 942 | 1 050 | 1 108 | 1 082 | 593 | 589 | 543 | 584 | 371 |
 | TOTAL MIES | 1 680 | 1 634 | 1 612 | 1 815 | 1 883 | 1 879 | 1 483 | 1 469 | 1 106 | 1 259 | 1113 |
-<!-- /tableau -->
 
-Notes : données prévisionnelles pour 2022 et 2023 Source : MENJ
+- **Note** : données prévisionnelles pour 2022 et 2023 Source : MENJ
+<!-- /tableau -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
@@ -2697,10 +2613,8 @@ Source : MENJ
 
 ##### Annexe n° 12 : les données relatives aux fonds de concours
 
-###### Tableau n° 35 : crédits de fonds de concours rattachés en 2023, en euros
-
 <!-- tableau id=p118-t174 pages=118 -->
-Tableau n° 35 :  crédits de fonds de concours rattachés en 2023, en euros
+- **Titre** : Tableau n° 35 :  crédits de fonds de concours rattachés en 2023, en euros
 
 | Prog. | Titre | Code fonds | Libellé | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2746,9 +2660,9 @@ ANNEXES
 |  |  |  | Total MIES T2 | 1 131 742 | 1 131 742 |
 |  |  |  | Total MIES HT2 | 18 977 461 | 19 467 945 |
 |  |  |  | Total MIES | 20 109 204 | 20 599 688 |
-<!-- /tableau -->
 
-Note : données au 15 décembre 2023 Source : MENJ
+- **Note** : données au 15 décembre 2023 Source : MENJ
+<!-- /tableau -->
 
 Les principales opérations réalisées en 2023 avec des crédits issus de fonds de concours (reports compris) concernent :
 
@@ -2859,10 +2773,8 @@ Les financements PIA à hauteur de 20 M€ et des cofinancements des partenaires
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
 
-###### Tableau n° 36 : crédits versés en 2023 au titre des actions INEE, en euros
-
 <!-- tableau id=p124-t138 pages=124 -->
-Tableau n° 36 :  crédits versés en 2023 au titre des actions INEE, en euros
+- **Titre** : Tableau n° 36 :  crédits versés en 2023 au titre des actions INEE, en euros
 
 | Programme | Actions | CP 2023 |
 | --- | --- | --- |
@@ -2874,9 +2786,9 @@ Tableau n° 36 :  crédits versés en 2023 au titre des actions INEE, en euros
 |  | Écoles numériques innovantes et ruralité (ENIR) | 1 246 633 |
 |  | Studios médias | 158 169 |
 |  | TOTAL | 9 249 118 |
-<!-- /tableau -->
 
-Note : consommation au 14 décembre 2023 Source : MENJ
+- **Note** : consommation au 14 décembre 2023 Source : MENJ
+<!-- /tableau -->
 
 <!-- p. 125 -->
 
@@ -2886,10 +2798,8 @@ ANNEXES
 
 ##### Annexe n° 15 : les projets portés au titre du PIA 3 par les opérateurs ONISEP et Réseau Canopé (numérique éducatif)
 
-###### Tableau n° 37 : Les projets de l’ONISEP (projets en cours et niveau de financements)
-
 <!-- tableau id=p125-t189 pages=125 -->
-Tableau n° 37 : Les projets de l’ONISEP (projets en cours et niveau de financements)
+- **Titre** : Tableau n° 37 : Les projets de l’ONISEP (projets en cours et niveau de financements)
 
 | Projet | Objet | Source de financemen t | Durée du projet Début | Fin | Montant total | 2019 | 2020 | 2021 | Périodicité de reversement 2022 | 2023 | 2024 et au-dèla |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2906,17 +2816,15 @@ Tableau n° 37 : Les projets de l’ONISEP (projets en cours et niveau de financ
 | › CAMPUS | imprimée, Production |  |  |  |  |  |  |  |  |  |  |
 | › FRANCE 2030 - Programme AVENIR(s) | Programme AVENIR(s) : Développer ses compétences et construire ses projets d’avenir | PIA 4 | 2021 | 2031 | 19 714 026 |  |  |  | 1 499 996 | 1 870 995 | 16 343 035 |
 |  | Total |  |  |  | 21 704 774 | 124 842 | 61 829 | 163 340 | 1 859 097 | 2 205 967 | 17 289 698 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
 
-###### Tableau n° 38 : les projets de Réseau Canopé (projets en cours et niveau de financements)
-
 <!-- tableau id=p126-t151 pages=126 -->
-Tableau n° 38 :  les projets de Réseau Canopé (projets en cours et niveau de financements)
+- **Titre** : Tableau n° 38 :  les projets de Réseau Canopé (projets en cours et niveau de financements)
 
 | Montant global du projet › Année de début du projet | Montant global du projet › Durée du projet | Montant global du projet › Dispositif › PIA 3 | Montant global du projet › Nom du projet | Montant global du projet › Objet du projet | Montant global du projet › Financement | Montant global du projet › Co-financement opérateur | Suivi budgétaire par année en CP › Total 2023 en CP › Financement | Suivi budgétaire par année en CP › Total 2023 en CP › Co-financement opérateur |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2936,9 +2844,9 @@ Tableau n° 38 :  les projets de Réseau Canopé (projets en cours et niveau de 
 |  |  | PIA 3 |  | Former les enseignants au et avec le numérique, leur permettre un accès facilité à des ressources |  |  |  |  |
 | 2022 | 4 ans | France Relance | TNE 2 | et des solutions numériques pédagogiques, réduire la fracture numérique en équipant les classes et accompagner les parents aux enjeux du numérique (10 nouveaux départements) | 32 000 000 | 4 708 153 | 0 | 0 |
 |  |  |  |  | TOTAL | 60 677 269 | 6 104 673 | 1 917 660 | 129 721 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 <!-- p. 127 -->
 
@@ -2946,10 +2854,8 @@ ANNEXES
 
 127
 
-##### Annexe n° 16 : lauréats des concours du second degré, session 2023 (par discipline)
-
 <!-- tableau id=p127-t161 pages=127-128 -->
-Annexe n° 16 : lauréats des concours du second degré, session 2023 (par discipline)
+- **Titre** : Annexe n° 16 : lauréats des concours du second degré, session 2023 (par discipline)
 
 | Disciplines | Postes 2023 | LC (Liste complé-mentaire) | Nombre d'admis LP (Liste principale) | Nombre d'admis LP +LC |
 | --- | --- | --- | --- | --- |

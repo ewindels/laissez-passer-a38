@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# N°2021-1485
-
 <!-- tableau id=p001-t001 feuille=N°2021-1485 plage=A1:U3 -->
-N°2021-1485
+- **Titre** : N°2021-1485
 
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -34,10 +32,8 @@ N°2021-1485
 
 * P : Permanente / T : Temporaire
 
-# N°2021-1520
-
 <!-- tableau id=p002-t001 feuille=N°2021-1520 plage=A1:U3 -->
-N°2021-1520
+- **Titre** : N°2021-1520
 
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,10 +43,8 @@ N°2021-1520
 
 * P : Permanente / T : Temporaire
 
-# N°2021-1549 (LFR (2) 2021)
-
 <!-- tableau id=p003-t001 feuille="N°2021-1549 (LFR (2) 2021)" plage=A1:U3 -->
-N°2021-1549 (LFR (2) 2021)
+- **Titre** : N°2021-1549 (LFR (2) 2021)
 
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -60,10 +54,8 @@ N°2021-1549 (LFR (2) 2021)
 
 * P : Permanente / T : Temporaire
 
-# N°2021-1754 (LFSS 2022)
-
 <!-- tableau id=p004-t001 feuille="N°2021-1754 (LFSS 2022)" plage=A1:U3 -->
-N°2021-1754 (LFSS 2022)
+- **Titre** : N°2021-1754 (LFSS 2022)
 
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -73,10 +65,8 @@ N°2021-1754 (LFSS 2022)
 
 * P : Permanente / T : Temporaire
 
-# N°2021-1900 (LFI 2022)
-
 <!-- tableau id=p005-t001 feuille="N°2021-1900 (LFI 2022)" plage=A1:U86 -->
-N°2021-1900 (LFI 2022)
+- **Titre** : N°2021-1900 (LFI 2022)
 
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | Etat › 2022 | Etat › 2023 | Etat › 2024 | Etat › 2025 | Collectivités territoriales › 2022 | Collectivités territoriales › 2023 | Collectivités territoriales › 2024 | Collectivités territoriales › 2025 | Autres (hors Sécurité sociale) › 2022 | Autres (hors Sécurité sociale) › 2023 | Autres (hors Sécurité sociale) › 2024 | Autres (hors Sécurité sociale) › 2025 | Autres (hors Sécurité sociale) › Tiers concernés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -168,10 +158,8 @@ N°2021-1900 (LFI 2022)
 
 * P : Permanente / T : Temporaire
 
-# N°2022-217
-
 <!-- tableau id=p006-t001 feuille=N°2022-217 plage=A1:U9 -->
-N°2022-217
+- **Titre** : N°2022-217
 
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | Etat › 2022 | Etat › 2023 | Etat › 2024 | Etat › 2025 | Collectivités territoriales › 2022 | Collectivités territoriales › 2023 | Collectivités territoriales › 2024 | Collectivités territoriales › 2025 | Autres (hors Sécurité sociale) › 2022 | Autres (hors Sécurité sociale) › 2023 | Autres (hors Sécurité sociale) › 2024 | Autres (hors Sécurité sociale) › 2025 | Autres (hors Sécurité sociale) › Tiers concernés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,10 +174,8 @@ N°2022-217
 
 * P : Permanente / T : Temporaire
 
-# N°2022-229
-
 <!-- tableau id=p007-t001 feuille=N°2022-229 plage=A1:U3 -->
-N°2022-229
+- **Titre** : N°2022-229
 
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -199,10 +185,8 @@ N°2022-229
 
 * P : Permanente / T : Temporaire
 
-# N°2022-269
-
 <!-- tableau id=p008-t001 feuille=N°2022-269 plage=A1:W4 -->
-N°2022-269
+- **Titre** : N°2022-269
 
 | Article | Texte | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | Etat › 2022 | Etat › 2023 | Etat › 2024 | Etat › 2025 | Collectivités territoriales › 2022 | Collectivités territoriales › 2023 | Collectivités territoriales › 2024 | Collectivités territoriales › 2025 | Autres (hors Sécurité sociale) › 2022 | Autres (hors Sécurité sociale) › 2023 | Autres (hors Sécurité sociale) › 2024 | Autres (hors Sécurité sociale) › 2025 | Autres (hors Sécurité sociale) › Tiers concernés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -212,10 +196,8 @@ N°2022-269
 
 * P : Permanente / T : Temporaire
 
-# N°2022-1157 (LFR 2022)
-
 <!-- tableau id=p009-t001 feuille="N°2022-1157 (LFR 2022)" plage=A1:U18 -->
-N°2022-1157 (LFR 2022)
+- **Titre** : N°2022-1157 (LFR 2022)
 
 | Article | Texte | Objet | Impôt(s) concerné(s) | Texte modifié | Dépense fiscale | Durée* | Dernière année d'impact | Etat › 2022 | Etat › 2023 | Etat › 2024 | Etat › 2025 | Collectivités territoriales › 2022 | Collectivités territoriales › 2023 | Collectivités territoriales › 2024 | Collectivités territoriales › 2025 | Autres (hors Sécurité sociale) › 2022 | Autres (hors Sécurité sociale) › 2023 | Autres (hors Sécurité sociale) › 2024 | Autres (hors Sécurité sociale) › 2025 | Autres (hors Sécurité sociale) › Tiers concernés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -239,10 +221,8 @@ N°2022-1157 (LFR 2022)
 
 * P : Permanente / T : Temporaire
 
-# N°2022-1158 (MUPPA)
-
 <!-- tableau id=p010-t001 feuille="N°2022-1158 (MUPPA)" plage=A1:U3 -->
-N°2022-1158 (MUPPA)
+- **Titre** : N°2022-1158 (MUPPA)
 
 |  |  |  |  |  |  |  |  | Etat | Etat | Etat | Etat | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Collectivités territoriales | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) | Autres (hors Sécurité sociale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

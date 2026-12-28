@@ -537,10 +537,8 @@ Subventions Avances remboursables Prêts Fonds propres Dotations non consommable
 <!-- p. 20 -->
 <!-- entete-page: 20 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
-### TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
-
 <!-- tableau id=p020-t135 pages=20 -->
-TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
+- **Titre** : TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
 
 | ACTIONS PIA 1 | Opérateurs L | FR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | au 01/01/2 017 | Au 01/01/2 018 | Au 30/06/2 019 | Au 30/06/2 020 | AU 30/06/2 021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -591,16 +589,14 @@ TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M�
 | Recherche dans le domaine aéronautique | ONERA | 1 500 | 1 500 | 1 500 | 1 500 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 |
 | TOTAL |  | 34 640 | 34 640 | 34 967 | 34 967 | 34 684 | 34 002 | 34 262 | 34 262 | 34 229 | 33 857 | 33 608 | 33 524 |
 
-* y compris intérêts redéployés en 2012 et 2016
+- **Note** : * y compris intérêts redéployés en 2012 et 2016
 <!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 21 -->
 
-### TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
-
 <!-- tableau id=p021-t135 pages=21 -->
-TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
+- **Titre** : TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 
 | ACTIONS PIA 2 | Opérateur | LFI 2014 | Fin 2014 | Fin 2015 | Mi 2016 | au 01/01/2017 | Au 01/01/2018 | Au 30/06/2019 | Au 30/06/2020 | Au 30/06/2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -637,16 +633,14 @@ TABLEAU 2 : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 | Démonstrateurs technologiques aéronautiques | ONERA | 1 220 | 1 009 | 1 009 | 1 009 | 1 009 | 1 009 | 1 009 | 679 | 679 |
 | TOTAL |  | 12 000 | 12 282 | 12 964 | 12 864 | 12 779 | 12 813 | 12 851 | 12 537 | 12 583 |
 
-* y compris intérêts redéployés en 2012 et 2016
+- **Note** : * y compris intérêts redéployés en 2012 et 2016
 <!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA PLF 2022 -->
 
-### TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
-
 <!-- tableau id=p022-t124 pages=22 -->
-TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
+- **Titre** : TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
 
 | PIA 1 et 2 - missions et programmes | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,7 +755,7 @@ Les enveloppes du PIA 3 n’ont évolué qu’à la marge et n’ont pas connu d
 Les redéploiements effectués depuis 2018 ont été de trois natures : des redéploiements internes au PIA 1 et 2, des redéploiements des PIA 1 et 2 vers le PIA 3 ainsi que des redéploiements internes au PIA 3.
 
 <!-- tableau id=p024-t206 pages=24 -->
-La liste complète figure infra.
+- **Titre** : La liste complète figure infra.
 
 | Redéploiements 2018 › Ressource › PIA | Redéploiements 2018 › Ressource › Actions | Redéploiements 2018 › Ressource › Opérateur | Redéploiements 2018 › Ressource › Programme | Redéploiements 2018 › Destination › PIA | Redéploiements 2018 › Destination › Actions | Redéploiements 2018 › Destination › Opérateur | Redéploiements 2018 › Destination › Programme | Redéploiements 2018 › en M€ › Subventions Dotations décennales | Redéploiements 2018 › en M€ › Avances remboursables | Redéploiements 2018 › en M€ › Fonds propres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -890,7 +884,6 @@ La répartition exhaustive par action et par catégorie figure dans le tableau c
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 29 -->
-<!-- pied-page: Véhicule du futur (1 & 2 ) 0 0 1784 113 1897 -->
 
 <!-- tableau id=p029-t113 pages=29 -->
 | En M€ | Etat (hors PIA) | Opérateur | Privé | Public | Total |
@@ -1117,7 +1110,7 @@ Certains projets pour lesquels l’État attendait des retours financiers ont d�
 #### 2.3.2.1. Pertes
 
 <!-- tableau id=p033-t590 pages=33 -->
-Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul) :
+- **Titre** : Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul) :
 
 | Opérateur | Date | Pertes (en M€) |
 | --- | --- | --- |
@@ -1162,7 +1155,7 @@ La CDC bénéficie d’un objectif de plafond de frais de gestion défini dans l
 Bpifrance et l’ONERA11 bénéficient également de frais de gestion, plafonnés pour l’ensemble des postes de dépenses (personnels et autres frais) et définis dans les conventions pour chaque action.
 
 <!-- tableau id=p034-t597 pages=34 -->
-Les dispositions relatives aux frais de gestion des fonds d’investissement directs et des fonds de fonds figurent dans les règlements des fonds et ne sont donc pas présentées dans le présent rapport.
+- **Titre** : Les dispositions relatives aux frais de gestion des fonds d’investissement directs et des fonds de fonds figurent dans les règlements des fonds et ne sont donc pas présentées dans le présent rapport.
 
 | En K€ | Enveloppe totale des 3 PIA au 30 juin 2021 (1) | Définition du plafond de frais de gestion | Frais de gestion réalisés 2018 | Frais de gestion réalisés 2019 | Frais de gestion réalisés 2020 | Frais de gestion prévisionnels 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1174,7 +1167,7 @@ Les dispositions relatives aux frais de gestion des fonds d’investissement dir
 | ONERA | 2 363 500 | 0,2% | 291 | 270 | 299 | 299 |
 | Total | 42 506 380 |  | 25 754 | 29 359 | 17 086 | 17 658 |
 
-* en cours de validation par le SGPI (1) les enveloppes BPI et CDC correspondent à la somme des actions concernées par la facturation des frais de gestion (2) yc axe 2 "ville durable et solidaire"
+- **Note** : * en cours de validation par le SGPI (1) les enveloppes BPI et CDC correspondent à la somme des actions concernées par la facturation des frais de gestion (2) yc axe 2 "ville durable et solidaire"
 <!-- /tableau -->
 
 1111 L’ASP a également facturé des frais de gestion jusqu’à l’extinction de l’action en 2017.
@@ -1279,10 +1272,8 @@ Cette première section distingue les actions relevant de l’enseignement scola
 
 À titre liminaire, le tableau infra récapitule les aspects financiers (hors frais de gestion) au 30 juin 2021 des actions de cette partie.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p039-t569 pages=39 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateu r | Enveloppe | Engagements | Contractualisations | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1492,10 +1483,8 @@ Tous les projets seront soldés d’ici 2022.
 <!-- p. 45 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 45 -->
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p045-t131 pages=45 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateu r | Enveloppe | Engagements | Contractualisations | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,7 +1501,7 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 - les IDEFI visent à soutenir des initiatives ambitieuses, à la hauteur des standards internationaux, et emblématiques d’une offre d’enseignement supérieur renouvelée, ainsi qu’à promouvoir de véritables démonstrateurs qui préfigurent, à tous les niveaux de formation, les formations universitaires de demain par de nouvelles démarches de formation, de nouveaux contenus et de nouvelles méthodes ;
 
 <!-- tableau id=p045-t372 pages=45 -->
-• les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
+- **Titre** : • les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
 | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements | Engagements › Montant engagé › DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations | Contractualisations › Montant contractualisé › DC | Montant décaissé DC | Montant décaissé DC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,7 +1545,7 @@ Les projets sélectionnés sont financés pour une durée maximale de 10 ans sur
 Deux vagues d’appels à projets ont été lancées en 2017 et 2018 (clôturées fin mars 2018). Sur les 114 projets déposés, 36 projets (dont une partie est financée par GUR) ont été sélectionnés pour un montant total de l’aide s’élevant à 325,9 M€. Tous les projets sont actuellement en cours de décaissement.
 
 <!-- tableau id=p046-t535 pages=46 -->
-Le tableau infra présente les valeurs cumulées à fin décembre 2020 de mise en œuvre de l’action.
+- **Titre** : Le tableau infra présente les valeurs cumulées à fin décembre 2020 de mise en œuvre de l’action.
 
 | Indicateur | Valeur mesurée au 31/12/2020 |
 | --- | --- |
@@ -1641,7 +1630,7 @@ L'action « Territoires d'innovation pédagogique » (TIP), encadrée en partie 
 Cette action vise à financer des innovations dans le domaine éducatif, principalement pour l’enseignement scolaire et la transition avec l’enseignement supérieur. Elle se compose de plusieurs volets détaillés infra.
 
 <!-- tableau id=p048-t506 pages=48 -->
-Au 30 juin 2021, l’action est presque entièrement engagée (264 M€). Tous les appels à projets et procédures prévus pour cette action sont à présent clôturés et en cours de mise en œuvre.
+- **Titre** : Au 30 juin 2021, l’action est presque entièrement engagée (264 M€). Tous les appels à projets et procédures prévus pour cette action sont à présent clôturés et en cours de mise en œuvre.
 
 | Actions En M€ | PIA | Opérateu r | Enveloppe | Engagements | Contractualisations | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1710,10 +1699,8 @@ Cette deuxième section détaille les actions ayant vocation à restructurer le 
 
 Les aspects financiers généraux (hors frais de gestion) de ces actions sont résumés dans le tableau infra au 30 juin 2021. Les enveloppes et aspects financiers relatifs aux Initiatives et aux laboratoires d’excellence peuvent varier des éléments détaillés ci-après selon le périmètre choisi. Par convention, les IDEFI sont intégrés dans les enveloppes des IDEX de même que certains LABEX.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p050-t579 pages=50 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisations › Crédits non consommables | Contractualisations › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1829,10 +1816,8 @@ Les projets d’Instituts Convergences réunissent trois conditions. La premièr
 <!-- p. 54 -->
 <!-- entete-page: 54 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
-### Liste des « Instituts Convergences »
-
 <!-- tableau id=p054-t131 pages=54 -->
-Liste des « Instituts Convergences »
+- **Titre** : Liste des « Instituts Convergences »
 
 | Acronyme du Projet | Intitulé de l’Institut Convergences | Porteur du projet | Montant en M€ (DC+intérêts DNC) |
 | --- | --- | --- | --- |
@@ -1932,10 +1917,8 @@ Les projets sélectionnés dans le cadre des 2 AAP mentionnés sont en cours de 
 
 ### 1.3. Soutien à la recherche
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p057-t160 pages=57 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateu r | Enveloppe | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisations › Crédits non consommable s | Contractualisations › Crédits consommable s | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2218,16 +2201,14 @@ L’action est décomposée en trois actions spécifiques :
 
 - Tremplin Carnot
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)*
-
 <!-- tableau id=p064-t668 pages=64 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)*
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)*
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisations › Crédits non consommables | Contractualisations › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Instituts Carnot | 1 | ANR | 600 | 0 | 4 | 0 | 4 | 121 |
 
-* ’
+- **Note** : * ’
 <!-- /tableau -->
 
 *les crédits non consommables n’apparaissent plus dans le tableau, les projets étant arrivés à terme.
@@ -2246,7 +2227,7 @@ Huit projets filières ont été conventionnés fin 2015 à hauteur de 71 M€ d
 Depuis 2014, s’y ajoute le financement, pour les 3 premières années, de la plate-forme régionale du CEA en région Lorraine à hauteur de 15 M€. Après évaluation des résultats et perspectives au-delà des trois premières années de fonctionnement, il a été décidé par les parties de prolonger la durée des aides allouées au CEA en Lorraine à 5 ans pour un montant maximum de 12 M€. Ainsi, les deux prochaines années seront consacrées au suivi standard des projets avant la phase de clôture prévue en 2021.
 
 <!-- tableau id=p065-t328 pages=65 -->
-L’année 2020 est essentiellement consacrée au suivi standard des projets avant la phase de clôture prévue à partir de 2021.
+- **Titre** : L’année 2020 est essentiellement consacrée au suivi standard des projets avant la phase de clôture prévue à partir de 2021.
 
 | Indicateur | Valeur mesurée au 31/12/2019 | Valeur mesurée au 31/12/2020 |
 | --- | --- | --- |
@@ -2280,10 +2261,8 @@ Les neuf « Tremplins » ont été évalués à mi-parcours en 2018 par le comit
 
 « France Brevets » (FB), géré par l’ANR, est une structure d’investissement dont l’une des missions est d’acquérir des droits sur les brevets et les autres titres de propriété intellectuelle issus de la recherche publique et privée, de les regrouper en grappes technologiques cohérentes et de les licencier, à des conditions de marché, auprès des entreprises, France Brevets est également en charge d’une mission d’accompagnement des petites et moyennes entreprises dans le cadre de la mise en œuvre de leur stratégie de protection de leur propriété intellectuelle. L’objectif est autant d’augmenter les revenus issus de la propriété intellectuelle que d’apporter aux entreprises les moyens de sécuriser leurs droits d’exploitation.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p066-t287 pages=66 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2317,10 +2296,8 @@ L’objectif des 8 IRT, créés dans le PIA 1 et pilotés par l’ANR, est, en s
 <!-- p. 67 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 67 -->
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p067-t131 pages=67 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateu r | Enveloppe | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisations › Crédits non consommables | Contractualisations › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2340,7 +2317,7 @@ Outre ce complément de financement, ces avenants instaurent les nouvelles règl
 Quant aux indicateurs d’impact, on observe une légère augmentation du nombre de partenaires privés (539 à fin 2019 contre 473 à fin 2018). Les différentes mesures de réalisation montrent une nette progression depuis 2018, que ce soit les publications (1988 cumulés fin 2020 contre 1822 fin 2019), les dépôts de brevets (441 cumulés fin 2020 contre 368 fin 2019) et les dépôts de logiciels (225 cumulés fin 2020 contre 200 cumulés fin 2019). On constate depuis 2019 une forte accélération des brevets acceptés (186 fin 2020 contre 144 fin 2019) et des licences sur les brevets (41 fin 2020 contre 32 fin 2019) ainsi que sur les logiciels (547 fin 2020 contre 391 fin 2019).
 
 <!-- tableau id=p067-t478 pages=67 -->
-Ils figurent dans le tableau infra.
+- **Titre** : Ils figurent dans le tableau infra.
 
 | Indicateur | Valeur mesurée au 31/12/2020 |
 | --- | --- |
@@ -2385,10 +2362,8 @@ L’action « Instituts pour la transition énergétique »17 (ITE), dont l’op
 
 Ils regroupent des établissements de formation, des laboratoires de recherche appliquée publics et privés, des moyens de prototypage et de démonstration industrielle le cas échéant, et des acteurs économiques, pour l’essentiel sur un même site. Ces instituts renforcent les écosystèmes constitués par les pôles de compétitivité.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p068-t512 pages=68 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisations › Crédits non consommables | Contractualisations › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2470,10 +2445,8 @@ Il s’agit de renforcer leur compétitivité internationale sur le plan scienti
 
 Cette action, opérée par l’ANR depuis 2010, se prolonge dans le cadre du PIA 3 via le volet « IHU 2 » de l’action « Nouveaux écosystèmes d’innovation » avec pour objectif de sélectionner de nouveaux IHU. L’enveloppe de cette action s’élève à 95 M€.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p070-t728 pages=70 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateu r | Enveloppe | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisations › Crédits non consommables | Contractualisations › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2497,7 +2470,7 @@ Dans le cadre du PIA 3, à l’issue du processus de sélection en 2018, seul le
 Pour chaque IHU et type d’IHU, 20 à 30 indicateurs ont été définis. Les données présentées ci-dessous ne présentent pas un caractère exhaustif mais permettent d’illustrer l’activité des IHU en 2020, suivie par l’ANR.
 
 <!-- tableau id=p071-t479 pages=71 -->
-Valeur mesurée au IHU Indicateur 31/12/2020
+- **Titre** : Valeur mesurée au IHU Indicateur 31/12/2020
 
 | IHUA | Articles publiés en 2020 | 22 769 (3 325 en 2020) |
 | --- | --- | --- |
@@ -2546,10 +2519,8 @@ Une deuxième édition, lancée à l'été 2021, vise à ouvrir le programme à 
 
 Ce volet French Tech correspond à la fois à de la valorisation de la recherche (programme 422) et de la modernisation des entreprises (programme 423). De ce fait, un renvoi est effectué dans la parte 3.1.1.4 du présent document.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p073-t225 pages=73 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2581,10 +2552,8 @@ L’action « démonstrateurs de la transition écologique et énergétique » c
 
 Elle finance des projets de démonstration de solutions et technologies innovantes dans le domaine de la transition écologique et énergétique : énergies renouvelables, réseaux intelligents et stockage de l’énergie, efficacité énergétique (bâtiment, industrie, agriculture), économie circulaire, écosystèmes et biodiversité. Les démonstrateurs ont vocation à démontrer, en conditions réelles d'utilisation, les technologies et leur usage permettant d'économiser de l'énergie ou des ressources naturelles et de réduire les émissions de CO2 à pouvoir énergétique équivalent et leur usage. L'objectif est de permettre que ces technologies aboutissent à des produits commercialisables offrant des prix de l'énergie compétitifs. Les solutions proposées doivent apporter une plus-value environnementale étayée, répondre à la demande d’un marché (le niveau de maturité doit permettre une commercialisation ou industrialisation à l’issue du projet), être réplicables rendant ainsi possible leur diffusion dans des contextes similaires. La présente section couvre également le « fonds écotechnologies » du PIA 1 et le fonds « first of a kind » (FOAK) du PIA 3 qui vise à accompagner, de façon minoritaire, des infrastructures de production d'énergie et plus largement de décarbonation de l'économie qui présentent une innovation technologique ou organisationnelle non encore commercialisée.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p074-t321 pages=74 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2630,7 +2599,7 @@ Enfin, dans le cadre de la stratégie nationale Hydrogène (H2) et à la suite d
 - le fonds Écotechnologies a été abondé par 75 M€ supplémentaires dans le cadre des redéploiements opérés en LFR 2018, portant ainsi la capacité d’investissement à 225 M€. Depuis 2012, 18 investissements ont été réalisés par l’équipe de gestion du FPCI Fonds Écotechnologies et 172 M€ ont été appelés. La période d’investissement doit prendre fin le 31/12/2021. Dès lors à compter de cette date l’activité du fonds sera tournée exclusivement vers le refinancement des participations existantes ainsi que sur la recherche de liquidité sur les participations.
 
 <!-- tableau id=p075-t339 pages=75 -->
-Les indicateurs figurent dans le tableau infra.
+- **Titre** : Les indicateurs figurent dans le tableau infra.
 
 | Valeur mesurée Valeur mesurée au Indicateur au 31/12/2020 30/06/2021 | Valeur mesurée Valeur mesurée au Indicateur au 31/12/2020 30/06/2021 | Valeur mesurée Valeur mesurée au Indicateur au 31/12/2020 30/06/2021 |
 | --- | --- | --- |
@@ -2668,10 +2637,8 @@ Le volet « Transport et mobilité durable » (TMD) , régi par la convention du
 
 Cette action s’inscrit dans la continuité des actions « Véhicules du futur » des PIA 1 et 2 [cf. partie 3.2.3.2]
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p076-t400 pages=76 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2697,10 +2664,8 @@ La phase d’instruction des projets de l’édition 2020 est toujours en cours.
 
 ##### 2.1.9. Promouvoir le nucléaire de demain
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p077-t242 pages=77 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2799,10 +2764,8 @@ L’évaluation ex-post sera à prévoir à partir de 2022, la plupart des proje
 
 ##### 2.1.10. Financer les technologies de pointe dans le numérique
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p079-t550 pages=79 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2836,10 +2799,8 @@ Au 30 juin 2021, la contribution du PIA a été intégralement versée au projet
 
 ##### 2.1.11. Dynamiser les territoires
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p080-t426 pages=80 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3005,7 +2966,7 @@ En conséquence, il a été décidé de créer 6 sous-actions à l’action « S
 A ce jour, tous les appels à projets de l’action « Santé et biotechnologies » ont été lancés et sont désormais clos. La totalité des crédits de l’action a été engagée sur décision du Premier ministre. Les 70 projets sélectionnés ont été contractualisés.
 
 <!-- tableau id=p085-t644 pages=85 -->
-Le bilan financier au 30 juin 2021 de l’ensemble de l’action figure dans le tableau ci-dessous :
+- **Titre** : Le bilan financier au 30 juin 2021 de l’ensemble de l’action figure dans le tableau ci-dessous :
 
 | PIA | Opérateur | Enveloppe | Engagements › Crédits non consommables | Engagements › Crédits consommables | Contractualisations › Crédits non consommables | Contractualisations › Crédits consommables | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3055,10 +3016,8 @@ Une analyse d’impact des équipements de recherche et infrastructures national
 
 ###### 2.1.12.2. Recherche Hospitalo-universitaire (RHU)
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p086-t728 pages=86 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3084,7 +3043,7 @@ Dans le cadre des 3 premières vagues, le PIA finance 24 projets RHU (avec l’a
 Les projets des vagues 1 et 3 ont fait l’objet d’un suivi annuel classique avec visite sur site des représentants de l'ANR et remise par l’établissement coordinateur d’un rapport annuel financier et scientifique. La présentation des 15 projets de la vague 4 devant les partenaires institutionnels lors des réunions de lancement avec participation de l’ANR s’est poursuivie en 2020. Les dix projets financés de la vague 3 ont bénéficié d’une évaluation scientifique par un jury international à mi-parcours.
 
 <!-- tableau id=p087-t484 pages=87 -->
-Les objectifs intermédiaires mesurés à fin 2020 sont repris dans le tableau infra (ils ne reflètent pas l’intégralité des projets financés).
+- **Titre** : Les objectifs intermédiaires mesurés à fin 2020 sont repris dans le tableau infra (ils ne reflètent pas l’intégralité des projets financés).
 
 | Valeur mesurée au 31/12/2020 (flux) RHU 4 Indicateur RHU 1 RHU 2 RHU 3 | Valeur mesurée au 31/12/2020 (flux) RHU 4 Indicateur RHU 1 RHU 2 RHU 3 | Valeur mesurée au 31/12/2020 (flux) RHU 4 Indicateur RHU 1 RHU 2 RHU 3 | Valeur mesurée au 31/12/2020 (flux) RHU 4 Indicateur RHU 1 RHU 2 RHU 3 | Valeur mesurée au 31/12/2020 (flux) RHU 4 Indicateur RHU 1 RHU 2 RHU 3 |
 | --- | --- | --- | --- | --- |
@@ -3142,10 +3101,8 @@ Le soutien à la demande peut se traduire par l’adaptation de l’offre de for
 
 À titre liminaire, les aspects financiers (hors frais de gestion) au 30 juin 2021 des actions correspondantes figurent dans le tableau infra.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p089-t501 pages=89 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3233,10 +3190,8 @@ Les années 2021 et 2022 seront consacrées à la finalisation de la sélection 
 
 Les aspects financiers (hors frais de gestion) au 30 juin 2021 des prêts du PIA figurent dans le tableau infra.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p091-t549 pages=91 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3343,10 +3298,8 @@ Les actions présentées ci-après visent à aider l’entreprise à innover en 
 
 ##### 3.2.1. Soutien à l’innovation de l’entreprise
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p094-t235 pages=94 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3422,10 +3375,8 @@ Elle a donné lieu à l’instruction d’une quinzaine de dossiers entre fin 20
 
 A ce jour, seuls 3 projets poursuivent leur mise en œuvre, et par conséquent seuls des impacts prévisionnels (cf infra) peuvent être présentés à ce stade. Les fonds ont ou vont être consommés pour payer à la fois le génie civil, le cœur des installations (méthanisateur, turbine électrique…) ainsi que les autres éléments permettant à la centrale de fonctionner. Un des projets a été remboursé volontairement en mars 2020 (rachat de la société par le Groupe ENGIE).
 
-### Indicateurs d’impact au 30 juin 2021
-
 <!-- tableau id=p096-t482 pages=96 -->
-Indicateurs d’impact au 30 juin 2021
+- **Titre** : Indicateurs d’impact au 30 juin 2021
 
 | Indicateur |  | Valeurs cibles pour les 3 projets restants à compter de 2020 |
 | --- | --- | --- |
@@ -3472,10 +3423,8 @@ L'action « Industrie du futur » est encadrée par la convention du 29 décembr
 
 ##### 3.2.2. Soutien à l’innovation collaborative
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p097-t686 pages=97 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3559,10 +3508,8 @@ La mise en œuvre des projets récemment sélectionnés se poursuivra en 2021 et
 <!-- p. 100 -->
 <!-- entete-page: 100 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2022 -->
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion
-
 <!-- tableau id=p100-t131 pages=100 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3864,7 +3811,7 @@ Le programme poursuit trois objectifs complémentaires : le développement des d
 A ce jour, la majorité des dispositifs lancés dans le cadre de cette action sont achevés.
 
 <!-- tableau id=p108-t230 pages=108 -->
-Le tableau récapitulatif infra présente l’état de mise en œuvre des procédures toujours en cours de mise en œuvre au 30 juin 2021.
+- **Titre** : Le tableau récapitulatif infra présente l’état de mise en œuvre des procédures toujours en cours de mise en œuvre au 30 juin 2021.
 
 | Projets | État de mise en œuvre et réalisation |
 | --- | --- |
@@ -3879,10 +3826,8 @@ Le programme « Habiter Mieux » mis en place dans le cadre de l’action « Ré
 
 La prime exceptionnelle créée en 2013 est par ailleurs gérée par l’Agence de services et de paiements (ASP), pour un montant de 37 M€ après redéploiements en 2018.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion)
-
 <!-- tableau id=p108-t605 pages=108 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3999,7 +3944,7 @@ Les instruments financiers du PIA ESS (contrat d’apport associatif et prêt pa
 Par son mode d’intervention, le PIA ESS a fortement renforcé des acteurs majeurs du financement de l’ESS en France, de manière très ciblée (réseau France active et PARGEST notamment). Il a en revanche eu un effet moins significatif sur l’ouverture effective d’autres partenaires financiers à l’ESS.
 
 <!-- tableau id=p111-t253 pages=111 -->
-Les données issues des indicateurs au 30 juin 2021 figurent dans le tableau infra.
+- **Titre** : Les données issues des indicateurs au 30 juin 2021 figurent dans le tableau infra.
 
 | Indicateur | Valeur mesurée 30/06/2020 | Valeur mesurée 30/06/2021 |
 | --- | --- | --- |
@@ -4048,10 +3993,8 @@ D’importants travaux ont été réalisés en 2020. De nombreux fonds cotés et
 
 Le soutien public aux filières a pour objectif de garantir la pérennité du tissu industriel par la consolidation ou le renouvellement de ses activités, de répondre aux besoins du marché national et de conquérir des positions fortes à l’exportation tout en favorisant la prise en compte de la transition écologique et énergétique.
 
-### Aspects financiers au 30 juin 2021 (hors frais de gestion
-
 <!-- tableau id=p112-t608 pages=112 -->
-Aspects financiers au 30 juin 2021 (hors frais de gestion
+- **Titre** : Aspects financiers au 30 juin 2021 (hors frais de gestion
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4160,10 +4103,8 @@ Sa doctrine d’action comporte désormais trois volets :
 <!-- p. 119 -->
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 119 -->
 
-### Mission « Économie »
-
 <!-- tableau id=p119-t160 pages=119 -->
-Mission « Économie »
+- **Titre** : Mission « Économie »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

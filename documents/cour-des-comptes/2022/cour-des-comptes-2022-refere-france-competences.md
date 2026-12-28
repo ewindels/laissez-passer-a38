@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Le 5 avril 2022
 
@@ -50,7 +49,6 @@ Ce contrôle s’est déroulé parallèlement à une enquête des juridictions f
 
 <!-- p. 2 -->
 <!-- entete-page: Cour des comptes – Référé n°S2022-0729 2 / 6 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 En vue de leur publication, ces observations définitives sont adressées parallèlement, pour réponse, sous la forme d’une lettre de la présidente de la cinquième chambre, aux autorités administratives concernées : le président du conseil d’administration et le directeur général de France compétences, le délégué général à l’emploi et à la formation professionnelle et la directrice du budget.
 
@@ -76,7 +74,6 @@ Compte tenu de la place centrale de France compétences dans le financement et l
 
 <!-- p. 3 -->
 <!-- entete-page: Cour des comptes – Référé n°S2022-0729 3 / 6 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Enfin, la gouvernance de l’établissement nécessite une attention particulière. Si le conseil d’administration et les commissions internes, qui comprennent des représentants de l’État, des partenaires sociaux et des régions, sont le lieu d’une riche activité, les administrateurs disposent de fait d’un pouvoir limité pour agir sur la situation financière de l’établissement et pour contribuer à la réflexion sur les enjeux stratégiques de la formation professionnelle et de l’alternance. Un point d’équilibre reste à trouver par l’État entre ce qui devrait relever respectivement du conseil d’administration de France compétences et du dialogue entre le Gouvernement et les partenaires sociaux.
 
@@ -98,7 +95,6 @@ Ainsi, malgré des subventions exceptionnelles versées par l’État pour 2,75 
 
 <!-- p. 4 -->
 <!-- entete-page: Cour des comptes – Référé n°S2022-0729 4 / 6 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Face à une telle situation, France compétences ne dispose pas seul des moyens propres à atteindre l’équilibre financier. Certains de ses outils de régulation sont insuffisants voire inopérants ; d’autres ont été mis en œuvre tardivement ou ne produiront d’effets que progressivement. Ainsi les marges de réallocation de moyens entre les différents dispositifs financés par France compétences sont sans commune mesure avec les besoins de financement de l’apprentissage.
 
@@ -120,7 +116,6 @@ Cette baisse ne permettra toutefois pas, à elle seule, d’équilibrer le finan
 
 <!-- p. 5 -->
 <!-- entete-page: Cour des comptes – Référé n°S2022-0729 5 / 6 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Plusieurs pistes, susceptibles d’être combinées, sont envisageables, comme la suppression des exonérations de taxe d’apprentissage dont bénéficient certains employeurs6, le recours à des contributions conventionnelles définies par accord collectif de branche, la mise à contribution de certains employeurs d’apprentis. Une augmentation de la contribution des entreprises, comme une subvention annuelle de l’État à France compétences, écartées jusqu’à présent, pourraient aussi être envisagées dès lors qu’elles seraient justifiées par un effort national massif en faveur du développement de l’apprentissage.
 
@@ -140,7 +135,6 @@ Recommandation n° 1 : (ministère du travail, de l’emploi et de l’insertion
 
 <!-- p. 6 -->
 <!-- entete-page: Cour des comptes – Référé n°S2022-0729 6 / 6 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Recommandation n° 2 : (ministère du travail, de l’emploi et de l’insertion) : recentrer les financements au titre du compte personnel de formation sur les formations les plus qualifiantes pour répondre à l’objectif initial du dispositif ;
 

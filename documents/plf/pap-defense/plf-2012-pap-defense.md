@@ -35,7 +35,6 @@ errata: []
 # DÉFENSE
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -169,17 +168,18 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » du budget pluriannuel votés dans la loi n°2010-1645 de programmation des finances publiques pour la période 2011 à 2014 du 28 décembre 2010 (LPFP), en intégrant les conséquences du débat parlementaire sur le PLF 2011, ainsi que l’actualisation des transferts et mesures de périmètre pris en compte dans la LPFP.
 
-<!-- tableau id=p010-t341 pages=10 unite="(en millions d’euros)" -->
+<!-- tableau id=p010-t341 pages=10 -->
+- **Unité** : (en millions d’euros)
+
 |  | LFI 2011 hors CAS Pensions | LPFP 2012 hors CAS Pensions | LPFP 2013 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 34 715 | 30 518 | 31 017 |
 | Plafond des crédits de paiement | 30 151 | 30 518 | 31 017 |
 <!-- /tableau -->
 
-### 2012 / PLAFONDS DE LA MISSION
-
-<!-- tableau id=p010-t465 pages=10 unite="(en millions d’euros)" -->
-2012 / PLAFONDS DE LA MISSION
+<!-- tableau id=p010-t465 pages=10 -->
+- **Titre** : 2012 / PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | LPFP 2012 hors CAS Pensions | PLF 2012 au format LPFP (1) hors CAS Pensions | PLF 2012 (2) hors CAS Pensions | PLF 2012 |
 | --- | --- | --- | --- | --- |
@@ -204,10 +204,8 @@ performance réalisée dans la progression des jalons prévus marquant l'avancé
 
 ### OBJECTIF : Assurer la fonction stratégique intervention
 
-### Indicateur 178-5.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
-
 <!-- tableau id=p011-t286 pages=11 -->
-Indicateur 178-5.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
+- **Titre** : Indicateur 178-5.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 5 du programme n° 178) › Armée de terre › Marine › Armée de l’air | Unité › % | Prévision 2012 › 98,5/100/82,5 › 70/66/64/50 › 65/65/65/60 |
 | --- | --- | --- |
@@ -218,10 +216,8 @@ Indicateur 178-5.1 : Capacité des armées à intervenir dans une situation mett
 
 ### OBJECTIF : Mettre les infrastructures à la disposition des forces armées en maîtrisant les coûts et les délais.
 
-### Indicateur 212-1.1 : Taux d’évolution des opérations d’infrastructure programmées
-
 <!-- tableau id=p011-t469 pages=11 -->
-Indicateur 212-1.1 : Taux d’évolution des opérations d’infrastructure programmées
+- **Titre** : Indicateur 212-1.1 : Taux d’évolution des opérations d’infrastructure programmées
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 212) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -231,10 +227,8 @@ Indicateur 212-1.1 : Taux d’évolution des opérations d’infrastructure prog
 
 ### OBJECTIF : Mettre à la disposition des armées les armements et matériels nécessaires au succès des opérations des forces armées
 
-### Indicateur 146-1.1 : Taux de réalisation des équipements
-
 <!-- tableau id=p011-t610 pages=11 -->
-Indicateur 146-1.1 : Taux de réalisation des équipements
+- **Titre** : Indicateur 146-1.1 : Taux de réalisation des équipements
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 146) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -251,10 +245,8 @@ Indicateur 146-1.1 : Taux de réalisation des équipements
 
 ### OBJECTIF : Assurer une efficience maximale de la dépense d’équipement des forces
 
-### Indicateur 146-2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
-
 <!-- tableau id=p012-t188 pages=12 -->
-Indicateur 146-2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
+- **Titre** : Indicateur 146-2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 146) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -406,10 +398,8 @@ Dans le domaine de la prospective des systèmes de force, l'accent sera mis sur 
 <!-- p. 20 -->
 <!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p020-t150 pages=20 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -434,10 +424,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -454,10 +442,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 597 491 095 | 1 106 831 192 | 152 068 548 | 56 948 786 | 1 913 339 621 | 432 210 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t502 pages=21 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,10 +465,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -499,10 +483,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 569 087 651 | 1 071 921 031 | 142 330 354 | 57 569 851 | 1 840 908 887 | 334 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t502 pages=22 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,10 +504,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 23 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 144 Environnement et prospective de la politique de défense 23 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -552,10 +532,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p024-t236 pages=24 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -767,7 +745,7 @@ La prospective – partant de l'analyse stratégique (prospective géostratégiq
 ### INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective, de recherche et de technologie
 
 <!-- tableau id=p034-t160 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,7 +815,7 @@ Outre le suivi de la montée en puissance de la fonction «connaissance et antic
 ### INDICATEUR 2.1 : Taux de réalisation de la montée en puissance de la fonction connaissance et anticipation (effectifs dédiés)
 
 <!-- tableau id=p036-t356 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -859,7 +837,7 @@ Service responsable de la synthèse des données : DGSE.
 ### INDICATEUR 2.2 : Taux d’avis émis dans les délais prescrits
 
 <!-- tableau id=p036-t582 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -882,7 +860,7 @@ Service responsable de la synthèse des données : DPSD.
 ### INDICATEUR 2.3 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 <!-- tableau id=p037-t255 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,7 +887,7 @@ Par ailleurs, pour veiller au maintien des capacités industrielles nécessaires
 ### INDICATEUR 3.1 : Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p038-t244 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,7 +909,7 @@ Ce contrôle des transferts des biens et technologies sensibles est suivi au moy
 ### INDICATEUR 4.1 : Délai de traitement des dossiers d’exportation de matériels de guerre
 
 <!-- tableau id=p038-t682 pages=38 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -959,7 +937,7 @@ La diplomatie de défense est définie comme la participation des forces armées
 ### INDICATEUR 5.1 : Atteinte des objectifs fixés par les accords de coopération en matière de défense
 
 <!-- tableau id=p039-t589 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -981,10 +959,8 @@ Service responsable de la synthèse des données : EMA/RI.
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p040-t221 pages=40 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,10 +977,8 @@ Service responsable de la synthèse des données : EMA/RI.
 | Total |  | 597 491 095 | 1 315 848 526 | 1 913 339 621 | 597 491 095 | 1 201 957 139 | 1 799 448 234 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p040-t504 pages=40 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -1040,10 +1014,9 @@ AE = CP
 <!-- p. 41 -->
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p041-t137 pages=41 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p041-t137 pages=41 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1095,10 +1068,8 @@ Les flux retranscrits ci-après s'appuient sur les prévisions issues de l'annui
 | Totaux | 667 | 625 | 706 | 713 |
 <!-- /tableau -->
 
-### 1 - Prévisions de sorties en 2012
-
 <!-- tableau id=p042-t436 pages=42 -->
-1 - Prévisions de sorties en 2012
+- **Titre** : 1 - Prévisions de sorties en 2012
 
 | Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,10 +1097,8 @@ S'agissant du personnel civil, le volume des départs à la retraite correspond 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
-### 2 - Prévisions d’entrées en 2012
-
 <!-- tableau id=p043-t139 pages=43 -->
-2 - Prévisions d’entrées en 2012
+- **Titre** : 2 - Prévisions d’entrées en 2012
 
 | Personnes physiques | Recrutements › PAP 2011 | Recrutements › PAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2011 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1150,10 +1119,8 @@ S'agissant du personnel civil, le volume des départs à la retraite correspond 
 
 ### COÛTS MOYENS PRÉVISIONNELS
 
-### 1 – Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2012
-
 <!-- tableau id=p043-t474 pages=43 -->
-1 – Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2012
+- **Titre** : 1 – Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2012
 
 |  | Catégorie 21 Rémunération et indemnités | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (1) | Coût moyen per capita 2012 | Coût moyen hors pensions per capita 2012 | Rappel du coût moyen hors pensions per capita du PAP 2011 (2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,10 +1145,8 @@ Au niveau ministériel, le GVT solde est de - 47 M€.
 <!-- p. 44 -->
 <!-- entete-page: 44 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### REFERENTIEL D'ACTIVITÉ
-
 <!-- tableau id=p044-t135 pages=44-45 -->
-REFERENTIEL D'ACTIVITÉ
+- **Titre** : REFERENTIEL D'ACTIVITÉ
 
 | OPERATION STRATEGIQUE (OS) | OPERATION PROGRAMMEE (OP) | OPERATION BUDGETAIRE (OB) | ACTIVITE | PAP 2011 | PAP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1248,10 +1213,8 @@ Les crédits destinés au financement des mesures d'accompagnement du personnel 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p046-t323 pages=46 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -1266,10 +1229,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les périmètres d'administration centrale (définis par le décret modifié n°2000-1178 du 4 décembre 2000) et de l'étranger (personnel permanent à l'étranger – attachés de défense et unités prépositionnées) du ministère de la défense et des anciens combattants ne correspondent à aucun budget opérationnel de programme (BOP), ni même à une action/sous action. Dès lors, la détermination d’un PMEA sur ces deux périmètres ne peut être qu’indicative et résulte d’un suivi manuel.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p046-t571 pages=46 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1287,10 +1248,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 47 -->
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 47 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p047-t137 pages=47 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -1326,10 +1285,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 369 796 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p047-t613 pages=47 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1363,10 +1320,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts entrants ne comprennent pas uniquement les primo-recrutés au ministère, de même que les coûts sortants ne recouvrent pas seulement les départs en fin de carrière. C‘est pourquoi les coûts sortants peuvent être inférieurs aux coûts moyens du même programme. Ces coûts diffèrent des coûts GVT, qui n'intègrent pas l'impact des mesures générales et catégorielles.
 
-### MESURES GÉNÉRALES
-
 <!-- tableau id=p048-t430 pages=48 -->
-MESURES GÉNÉRALES
+- **Titre** : MESURES GÉNÉRALES
 
 |  | Mesures générales | Prévision 2012 |
 | --- | --- | --- |
@@ -1375,10 +1330,8 @@ MESURES GÉNÉRALES
 | Total |  | - 23 987 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p048-t541 pages=48 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1404,10 +1357,8 @@ Les mesures statutaires inscrites dans le projet de loi de finances pour 2012 pe
 
 Concernant le personnel civil, l’harmonisation des régimes indemnitaires entre filières et la réduction de l’écart entre administration centrale et services déconcentrés seront poursuivies. Par ailleurs, un effort financier soutiendra l’extension de la prime de fonctions et de résultats (PFR) à de nouveaux corps, la revalorisation de l’encadrement supérieur administratif et celle de la rémunération des ingénieurs et techniciens du cadre technico-commercial. S’agissant du personnel militaire, le programme 144 bénéficiera, au titre de la réforme de l’indemnité de résidence à l’étranger, d’une enveloppe pour le financement, d’une part de la mise en œuvre décalée du reclassement des militaires dans les groupes de grades et, d’autre part, de la poursuite de la revalorisation de cette indemnité. Sera également financée l’indemnité d’activité opérationnelle pour le personnel chargé de missions de recherches, d’inspections et de contrôles. Comme pour les autres programmes, la fidélisation des militaires du rang sera confortée grâce au dispositif de revalorisation de la prime d’engagement ultérieur. La montée en puissance de l’indemnité proportionnelle de reconversion sera accompagnée par une enveloppe nouvelle. Enfin, l’année 2012 permettra la poursuite de la mise en œuvre des recommandations du Haut Comité d’évaluation de la condition militaire en matière de refondation du système indemnitaire des militaires.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p049-t658 pages=49 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -1437,10 +1388,8 @@ La subvention d’équilibre au fonds spécial des pensions des ouvriers des ét
 
 - 1,07 M€ au fonds national d’aide au logement (FNAL), - 10,49 M€ à la caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p050-t439 pages=50 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -1490,7 +1439,7 @@ Dissuasion  10,8 %
 66,7 %
 
 <!-- tableau id=p051-t671 pages=51 -->
-SYNTHESE PROGRAMME
+- **Titre** : SYNTHESE PROGRAMME
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1522,10 +1471,8 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- p. 53 -->
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 53 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t173 pages=53 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1551,9 +1498,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 356 191 275 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 750 113 183 |
 | + |  | 750 113 183 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L'échéancier supra exclut les recettes exceptionnelles attendues et les reports prévisionnels en 2011 comme en 2012, ainsi que les fonds de concours et les attributions de produit en 2012. C’est pourquoi il convient de se référer aux échéanciers linéaires des paragraphes « Coûts synthétiques » pour disposer de la plus juste estimation de la dépense attendue hors titre 2, au niveau du programme, de l’action ou de chaque sous action. Concernant l'engagement sur années antérieures non couverts par des paiements au 31/12/2010, une erreur matérielle s'est glissée dans le RAP 2010. Pour rester en cohérence avec le RAP 2009 et le PAP 2011 tout en disposant de la plus juste estimation, le reste à payer à fin 2010 est évalué à 1 507,28 M€ conformément à l’échéancier linéaire.
 
@@ -1562,10 +1509,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Analyse stratégique
-
 <!-- tableau id=p054-t204 pages=54 -->
-ACTION n° 01 : Analyse stratégique
+- **Titre** : ACTION n° 01 : Analyse stratégique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1577,20 +1522,16 @@ ACTION n° 01 : Analyse stratégique
 
 Les effectifs de l’action 1 sont portés par le programme 212. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p054-t415 pages=54 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 5 083 792 | 4 650 536 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p054-t503 pages=54 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1649,7 +1590,7 @@ Pour l’année 2012, la politique de mise en œuvre des EPS conforte l’action
 | OB | Recherche stratégique | 270 000 | 270 000 | Nombre de subventions | 16 | 16 875 |
 | TOTAL |  | 5 353 792 | 4 920 536 |  |  |  |
 
-* avec un objectif de 30 invités financés, le cas échéant, par un transfert de gestion OB - EPS
+- **Note** : * avec un objectif de 30 invités financés, le cas échéant, par un transfert de gestion OB - EPS
 <!-- /tableau -->
 
 Par rapport au PAP 2011, le budget en autorisations d'engagement (AE) alloués à l'OB EPS est en augmentation de 0,751 M€, celui en crédits de paiement (CP) est en hausse de 0,321 M€, la priorité donnée à la fonction stratégique connaissance et anticipation trouvant là sa traduction concrète. Le volume et le ratio en CP de l’OB EPS ne peuvent être renseignés de manière pertinente. En effet, le coût unitaire d’une EPS, moyenne globale, ne refléterait pas la dispersion des montants attribués aux différentes études. Aux côtés de quelques grands contrats triennaux regroupant plusieurs thèmes connexes et dont le montant peut atteindre 0,5 M€ sur trois ans, les montants des contrats peuvent aller de 4 000 € (recours à des consultants) à 50 000 € environ selon le thème et la complexité des études. OB - Programmes personnalités d’avenir et post-doctorat
@@ -1663,10 +1604,8 @@ L’OB « recherche stratégique » supporte les crédits alloués aux subventio
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 1
-
 <!-- tableau id=p057-t187 pages=57 -->
-SYNTHÈSE ACTION 1
+- **Titre** : SYNTHÈSE ACTION 1
 
 | Opérations stratégiques | AE (€) › Titre 3 | AE (€) › Titre 5 | AE (€) › Titre 6 | AE (€) › Total | CP (€) › Titre 3 | CP (€) › Titre 5 | CP (€) › Titre 6 | CP (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1674,10 +1613,8 @@ SYNTHÈSE ACTION 1
 | Total | 5,08 | 0 | 0,27 | 5,35 | 4,65 | 0 | 0,27 | 4,92 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p057-t342 pages=57 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1687,10 +1624,8 @@ SYNTHÈSE ACTION 1
 | Total | 4,43 | 4,54 | 5,35 | 4,94 | 4,92 | 2,38 | 0,67 | 1,41 | 14,33 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Prospective des systèmes de forces
-
 <!-- tableau id=p057-t529 pages=57 -->
-ACTION n° 02 : Prospective des systèmes de forces
+- **Titre** : ACTION n° 02 : Prospective des systèmes de forces
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1700,10 +1635,8 @@ ACTION n° 02 : Prospective des systèmes de forces
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t668 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1713,10 +1646,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 58 -->
 <!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t154 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1739,7 +1670,7 @@ Les EOTO prévues d'être engagées en 2012 correspondent aux orientations qui r
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 59 -->
 
 <!-- tableau id=p059-t140 pages=59 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1779,7 +1710,7 @@ Ces crédits couvrent notamment les formations techniques spécifiques destinée
 <!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p060-t166 pages=60 -->
-\2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1804,10 +1735,8 @@ Ces crédits couvrent notamment les formations techniques spécifiques destinée
 
 La ventilation par système de force des prévisions de crédits 2012 des EOTO est conforme aux orientations et aux propositions d'études présentées lors du dernier comité des études technico-opérationnelles (CETO du 31 mars 2011). COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 2
-
 <!-- tableau id=p060-t636 pages=60 -->
-SYNTHÈSE ACTION 2
+- **Titre** : SYNTHÈSE ACTION 2
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1820,10 +1749,8 @@ SYNTHÈSE ACTION 2
 <!-- p. 61 -->
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 61 -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p061-t146 pages=61 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1839,10 +1766,8 @@ SYNTHÈSE ACTION 2
 | Total | 26,53 | 25,95 | 24,83 | 27,75 | 27,53 | 16,62 | 5,41 | 0 | 77,31 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
-
 <!-- tableau id=p061-t427 pages=61 -->
-ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
+- **Titre** : ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1854,20 +1779,16 @@ ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécu
 
 La ventilation des effectifs figure dans la présentation des éléments transversaux au programme. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p061-t635 pages=61 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 85 211 891 | 84 652 810 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p061-t723 pages=61 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1902,7 +1823,7 @@ Conformément aux conclusions du Livre blanc sur la défense et la sécurité na
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 63 -->
 
 <!-- tableau id=p063-t165 pages=63 -->
-\2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2043,10 +1964,8 @@ L’exercice du métier du renseignement exige de disposer de moyens de haute te
 
 Les fonds de concours proviennent du produit attendu des cessions de véhicules. COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 3
-
 <!-- tableau id=p067-t655 pages=67 -->
-SYNTHÈSE ACTION 3
+- **Titre** : SYNTHÈSE ACTION 3
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,20 +1976,16 @@ SYNTHÈSE ACTION 3
 <!-- p. 68 -->
 <!-- entete-page: 68 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (M€)
-
 <!-- tableau id=p068-t147 pages=68 -->
-AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (M€)
+- **Titre** : AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (M€)
 
 | Opération stratégique | AEANE fin 2011 | AE Affectées 2012 | AE engagées hors TF | TOTAL | Engagement 2012 |
 | --- | --- | --- | --- | --- | --- |
 | ADM | 0 | 34,5 | 202,78 | 237,28 | 237,28 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p068-t252 pages=68 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2080,10 +1995,8 @@ AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (M€)
 | Total | 159,06 | 265,62 | 237,31 | 296,26 | 222,90 | 102,06 | 28,62 | 12,15 | 661,99 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Maîtrise des capacités technologiques et industrielles
-
 <!-- tableau id=p068-t434 pages=68 -->
-ACTION n° 04 : Maîtrise des capacités technologiques et industrielles
+- **Titre** : ACTION n° 04 : Maîtrise des capacités technologiques et industrielles
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2095,10 +2008,8 @@ ACTION n° 04 : Maîtrise des capacités technologiques et industrielles
 
 La ventilation des effectifs figure dans la présentation des éléments transversaux au programme. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p068-t642 pages=68 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2109,10 +2020,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 69 -->
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 69 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t154 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2347,7 +2256,7 @@ Au total, la sous-action 44 a ainsi bénéficié de transferts de crédits pour 
 Depuis 2010, les dépenses indivises de fonctionnement (entretien et maintenance des locaux et du matériel informatique) de la direction de la stratégie sont totalement réalisées par le service parisien de soutien de l’administration centrale (SPAC) et imputées, en fonction de leur nature, sur le programme 212 (action 3 « Gestion centrale et organismes extérieurs »). 2. Aspects financiers :
 
 <!-- tableau id=p074-t415 pages=74 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2385,7 +2294,7 @@ Le montant de cette OB (0,02 M€) diminue de 0,12 M€ par rapport au PAP 2011 
 ### OPÉRATION STRATÉGIQUE : PROSPECTIVE ET PRÉPARATION DE L’AVENIR
 
 <!-- tableau id=p075-t342 pages=75 -->
-\2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : 2. Aspects financiers : Autorisations d’engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2431,10 +2340,8 @@ Ces crédits correspondent :
 
 - pour 1,2 M€, aux subventions destinées à soutenir les actions des PME-PMI stratégiques pour la Défense, lancées notamment dans le cadre de partenariats avec les organisations professionnelles, les acteurs locaux du développement économique (directions régionales de l’environnement, de l’aménagement et du logement (DREAL), agences de développement régionales) et le comité Richelieu, dans le cadre du pacte PME. COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 4
-
 <!-- tableau id=p076-t687 pages=76 -->
-SYNTHÈSE ACTION 4
+- **Titre** : SYNTHÈSE ACTION 4
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2466,10 +2373,8 @@ Les échéanciers de paiement ci-dessous associés aux hypothèses d'engagements
 | Total | 1 316,81 | 843,57 | 1 004,42 | 985,37 | 947,32 | 668,73 | 321,50 | 241,87 | 3 164,80 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Soutien aux exportations
-
 <!-- tableau id=p077-t493 pages=77 -->
-ACTION n° 05 : Soutien aux exportations
+- **Titre** : ACTION n° 05 : Soutien aux exportations
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2481,10 +2386,8 @@ ACTION n° 05 : Soutien aux exportations
 
 La ventilation des effectifs figure dans la présentation des éléments transversaux au programme. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p077-t701 pages=77 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2547,10 +2450,8 @@ L’OB retrace les dépenses liées à la documentation étatique et comprend d�
 
 Les attributions de produits attendues sont destinées à la couverture de prestations de service assurées par la Défense dans le cadre d'activités d'exportation au profit de gouvernements étrangers. COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 5
-
 <!-- tableau id=p079-t469 pages=79 -->
-SYNTHÈSE ACTION 5
+- **Titre** : SYNTHÈSE ACTION 5
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2558,10 +2459,8 @@ SYNTHÈSE ACTION 5
 | Total | 6,14 | 0 | 0 | 6,14 | 6,58 | 0 | 0 | 6,58 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p079-t608 pages=79 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2574,10 +2473,8 @@ SYNTHÈSE ACTION 5
 <!-- p. 80 -->
 <!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 06 : Diplomatie de défense
-
 <!-- tableau id=p080-t151 pages=80 -->
-ACTION n° 06 : Diplomatie de défense
+- **Titre** : ACTION n° 06 : Diplomatie de défense
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2589,20 +2486,16 @@ ACTION n° 06 : Diplomatie de défense
 
 Cette action constitue le support des postes permanents à l’étranger (PPE) de la diplomatie de défense. La ventilation des effectifs figure dans la présentation des éléments transversaux au programme. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p080-t379 pages=80 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 5 450 000 | 5 450 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t470 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2724,7 +2617,7 @@ L’opération budgétaire (OB) « Accords internationaux » de l’action 6 « 
 | + |  |  | 8,60* |  | 8,60* | 0 | 0 | 0 | 8,60 |
 | Total | 0 | 34,60 | 40,85 | 34,60 | 40,85 | 0 | 0 | 0 | 75,45 |
 
-* Ces montants intègrent le transfert du ministère des affaires étrangères et européennes mentionnés supra (2,86 M€ en AE et CP versés en cours de gestion par le programme 105 « Action de la France en Europe et dans le monde »).
+- **Note** : * Ces montants intègrent le transfert du ministère des affaires étrangères et européennes mentionnés supra (2,86 M€ en AE et CP versés en cours de gestion par le programme 105 « Action de la France en Europe et dans le monde »).
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -2732,10 +2625,8 @@ L’opération budgétaire (OB) « Accords internationaux » de l’action 6 « 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p084-t221 pages=84 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2747,10 +2638,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p084-t423 pages=84 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2775,10 +2664,9 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 L'école nationale supérieure des ingénieurs des études et techniques d'armement (ENSIETA) est un établissement public national à caractère administratif placé sous la tutelle du ministre de la défense et des anciens combattants. L'école dispense à ses élèves un enseignement supérieur ayant pour objet la formation d'ingénieurs des études et techniques d'armement et d'ingénieurs civils français et étrangers dans les domaines naval, mécanique, chimique et électronique et les domaines connexes. Elle dispense également à des personnes titulaires de certains diplômes des enseignements de spécialisation ainsi que des enseignements de perfectionnement et de mise à jour des connaissances. L'école conduit des travaux de recherche scientifique et technique dans des installations et laboratoires qui lui sont propres ou qui sont mis à sa disposition ou bien encore qui relèvent d'organismes avec lesquels elle a conclu des accords de coopération. Elle concourt, par l'ensemble de ses activités, organisées en collaboration avec les milieux scientifiques et professionnels nationaux, étrangers ou internationaux, à l'effort national de formation, de recherche et de développement technologique dans le cadre d'une politique d'information scientifique et technique. Elle peut passer, à cet effet, des contrats ou conventions avec tout organisme public ou privé, français, étranger ou international. En tant qu’opérateur, l’ENSIETA est rattachée à l’action 4 « Maîtrise des capacités technologiques et industrielles » du programme 144 « Environnement et prospective de la politique de défense ». Les principaux objectifs et indicateurs de l’opérateur ENSIETA seront définis par le contrat d’objectifs et de performance pluriannuel 2012-2016 qui sera entériné fin 2011.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p085-t574 pages=85 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p085-t574 pages=85 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2795,7 +2683,7 @@ La subvention pour charges de service public prend en compte les économies dema
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p086-t155 pages=86 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2812,7 +2700,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p086-t345 pages=86 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2828,18 +2716,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p086-t561 pages=86 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p086-t561 pages=86 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action n°4 | 11 568 | 5 534 |  | 2 440 | 19 542 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p086-t647 pages=86 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -2858,10 +2745,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 L'école nationale supérieure de techniques avancées (ENSTA) est un établissement public national à caractère administratif, placé sous la tutelle du ministre de la défense et des anciens combattants. L'école dispense un enseignement supérieur ayant pour objet la formation d'ingénieurs de l'armement et d'ingénieurs civils français et étrangers, dans les domaines naval, mécanique, chimique, nucléaire et électronique et les domaines connexes. Elle dispense également à des personnes titulaires de certains diplômes des enseignements de spécialisation ainsi que des enseignements de perfectionnement et de mise à jour des connaissances. L'école conduit des travaux de recherche scientifique et technique dans des installations et laboratoires qui lui sont propres ou qui sont mis à sa disposition ou qui relèvent d'organismes avec lesquels elle a conclu des accords de coopération. Elle concourt, par l'ensemble de ses activités, organisées en collaboration avec les milieux scientifiques et professionnels nationaux, étrangers ou internationaux, à l'effort national de formation, de recherche et de développement technologique dans le cadre d'une politique d'information scientifique et technique. Elle peut passer, à cet effet, des contrats ou conventions avec tout organisme public ou privé, français, étranger ou international. En tant qu’opérateur, l’ENSTA est rattachée à l’action 4 « Maîtrise des capacités technologiques et industrielles » du programme 144 « Environnement et prospective de la politique de défense ». Les principaux objectifs et  indicateurs de l’opérateur ENSTA seront définis par le contrat d’objectifs et de performance pluriannuel 2012-2016 qui sera entériné fin 2011.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p087-t435 pages=87 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p087-t435 pages=87 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2875,7 +2761,7 @@ La subvention pour charges de service public prend en compte les économies dema
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p087-t632 pages=87 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2895,7 +2781,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 88 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2012 -->
 
 <!-- tableau id=p088-t144 pages=88 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2911,18 +2797,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p088-t360 pages=88 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p088-t360 pages=88 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action n°4 | 13 684 | 5 919 |  | 3 513 | 23 116 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p088-t446 pages=88 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -2938,10 +2823,9 @@ L’institut supérieur de l’aéronautique et de l’espace (ISAE), établisse
 <!-- p. 89 -->
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 89 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p089-t144 pages=89 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p089-t144 pages=89 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2955,7 +2839,7 @@ La subvention pour charges de service public prend en compte les économies dema
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p089-t342 pages=89 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2972,7 +2856,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p089-t532 pages=89 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2988,8 +2872,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p089-t749 pages=89 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p089-t749 pages=89 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2999,10 +2884,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 <!-- p. 90 -->
 <!-- entete-page: 90 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2012 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p090-t163 pages=90 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3018,10 +2901,9 @@ L’office national d’études et de recherches aérospatiales (ONERA), établi
 <!-- p. 91 -->
 <!-- entete-page: PLF 2012 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 91 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p091-t144 pages=91 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p091-t144 pages=91 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3038,7 +2920,7 @@ La subvention pour charges de service public diminue compte tenu de l'évolution
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p091-t368 pages=91 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3055,7 +2937,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p091-t558 pages=91 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3074,18 +2956,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p092-t182 pages=92 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p092-t182 pages=92 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action n°4 | 154 962 | 73 401 |  | 35 445 | 263 808 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p092-t268 pages=92 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3099,7 +2980,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p092-t434 pages=92 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) › AE | Crédits reçus en 2010 au titre des dépenses d’avenir (1) › CP | Consommation réalisée en 2010 › AE | Consommation réalisée en 2010 › CP | Prévision de consommation en 2011 › AE | Prévision de consommation en 2011 › CP | Prévision de consommation en 2012 › AE | Prévision de consommation en 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3115,10 +2996,9 @@ En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 L'école polytechnique, établissement public à caractère administratif, a pour mission de donner à ses élèves une culture scientifique et générale les rendant aptes à occuper, après formation spécialisée, des emplois de haute qualification ou de responsabilité à caractère scientifique, technique ou économique, dans les corps civils et militaires de l'État et dans les services publics et, de façon plus générale, dans l'ensemble des activités de la Nation. Pour l'accomplissement de cette mission, à vocation nationale et internationale, l'école dispense des formations de toute nature et organise des activités de recherche. Elle assure une formation de troisième cycle à des étudiants diplômés de l'école ou titulaires d'un diplôme de deuxième cycle ou équivalent. Elle peut engager des actions de coopération avec des établissements français et étrangers d'enseignement ou de recherche. En tant qu’opérateur, l’école polytechnique est rattachée à l’action 4 « Maîtrise des capacités technologiques et industrielles » du programme 144 « Environnement et prospective de la politique de défense ». Les principaux objectifs de l’école polytechnique seront définis par le contrat d’objectifs et de performance pluriannuel 2012-2016 qui sera entériné fin 2011.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p093-t390 pages=93 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p093-t390 pages=93 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3132,7 +3012,7 @@ La subvention pour charges de service public prend en compte les économies dema
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p093-t588 pages=93 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3152,7 +3032,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 94 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2012 -->
 
 <!-- tableau id=p094-t131 pages=94 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3168,18 +3048,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p094-t347 pages=94 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p094-t347 pages=94 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action n°4 | 58 596 | 22 340 |  | 7 830 | 88 766 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p094-t433 pages=94 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3262,10 +3141,8 @@ Diplomatie de défense
 
 Diplomatie de défense
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p095-t562 pages=95 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3424,7 +3301,7 @@ La recherche de coopérations à divers niveaux constitue un moyen de résoudre 
 <!-- entete-page: 104 Préparation et emploi des forces Programme n° 178 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 <!-- tableau id=p104-t152 pages=104 -->
-Le tableau suivant décrit le lien entre les orientations stratégiques, les objectifs déclinés et les indicateurs associés.
+- **Titre** : Le tableau suivant décrit le lien entre les orientations stratégiques, les objectifs déclinés et les indicateurs associés.
 
 | Axes stratégiques | Objectifs | Indicateurs |
 | --- | --- | --- |
@@ -3492,10 +3369,8 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p106-t254 pages=106-107 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3562,10 +3437,8 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 <!-- p. 108 -->
 <!-- entete-page: 108 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p108-t254 pages=108-109 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3634,10 +3507,8 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p110-t255 pages=110-111 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3709,10 +3580,8 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 <!-- p. 112 -->
 <!-- entete-page: 112 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p112-t254 pages=112-113 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3784,10 +3653,8 @@ Le tableau suivant décrit le lien entre les orientations stratégiques, les obj
 <!-- p. 114 -->
 <!-- entete-page: 114 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p114-t237 pages=114 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -3819,10 +3686,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p115-t342 pages=115 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p115-t342 pages=115 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -3841,10 +3707,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p116-t236 pages=116 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4139,7 +4003,7 @@ Cet objectif porte exclusivement sur la fonction connaissance-anticipation, dont
 ### INDICATEUR 1.1 : Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p128-t414 pages=128 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4179,7 +4043,7 @@ L'objectif 2 et l'indicateur associé concernent ce troisième levier, le premie
 ### INDICATEUR 2.1 : Efficacité du pré positionnement des forces
 
 <!-- tableau id=p129-t389 pages=129 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4199,7 +4063,7 @@ Les fondements de notre dissuasion nucléaire, garantie ultime de la sécurité 
 ### INDICATEUR 3.1 : Taux de satisfaction de la posture de dissuasion nucléaire
 
 <!-- tableau id=p130-t148 pages=130 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4240,7 +4104,7 @@ Le Livre blanc précise les volumes globaux maxima qui sont consacrés à cette 
 ### INDICATEUR 4.1 : Taux de satisfaction des contrats opérationnels permettant d’assurer la fonction stratégique de protection
 
 <!-- tableau id=p131-t160 pages=131 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4348,7 +4212,7 @@ Pour la flotte de transport, la couverture du besoin de projection n'est que par
 ### INDICATEUR 5.2 : Taux de satisfaction des contrats opérationnels permettant de circonscrire les crises
 
 <!-- tableau id=p134-t474 pages=134 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4395,7 +4259,7 @@ Cet objectif porte sur les trois leviers de la préparation opérationnelle : l�
 ### INDICATEUR 6.1 : Niveau de réalisation des activités et de l’entraînement
 
 <!-- tableau id=p136-t148 pages=136 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4442,7 +4306,7 @@ Source des données : Les données chiffrées proviennent des états-majors d'ar
 ### INDICATEUR 6.2 : Niveau de réalisation de la composante RH nécessaire à l’engagement opérationnel
 
 <!-- tableau id=p137-t148 pages=137 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4468,7 +4332,7 @@ Les données chiffrées proviennent des directions des ressources humaines des a
 ### INDICATEUR 6.3 : Disponibilité des matériels par rapport aux exigences des contrats opérationnels
 
 <!-- tableau id=p137-t465 pages=137 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4526,7 +4390,7 @@ Deux indicateurs portant sur les leviers d'action de l'interopérabilité de la 
 ### INDICATEUR 7.1 : Taux d’interopérabilité OTAN / UE
 
 <!-- tableau id=p139-t335 pages=139 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4544,7 +4408,7 @@ Source des données : Les données proviennent de l’EMA et sont extraites des 
 ### INDICATEUR 7.2 : Taux d’influence de la France dans l’OTAN et l’UE
 
 <!-- tableau id=p139-t588 pages=139 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4581,7 +4445,7 @@ La mise en œuvre de la réforme globale du ministère est une priorité du resp
 ### INDICATEUR 8.1 : Efficience des fonctions de soutien
 
 <!-- tableau id=p140-t536 pages=140 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4622,7 +4486,7 @@ Source des données : Les données proviennent des armées, directions et servic
 ### INDICATEUR 8.2 : Évolution du coût de la fonction maintien en condition opérationnelle
 
 <!-- tableau id=p141-t419 pages=141 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4646,10 +4510,8 @@ Source des données : les données proviennent de l’état-major des armées.
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p142-t221 pages=142-143 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4716,10 +4578,8 @@ Source des données : les données proviennent de l’état-major des armées.
 <!-- p. 144 -->
 <!-- entete-page: 144 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p144-t143 pages=144 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -4743,10 +4603,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 40 714 214 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p144-t462 pages=144 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p144-t462 pages=144 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4766,10 +4625,8 @@ Le schéma d'emplois présenté est en ETP et hors transferts; a contrario le so
 <!-- p. 145 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 145 -->
 
-### SCHÉMA D’EMPLOIS
-
 <!-- tableau id=p145-t135 pages=145 -->
-SCHÉMA D’EMPLOIS
+- **Titre** : SCHÉMA D’EMPLOIS
 
 | Catégories | Effectifs exprimés en ETPT › Plafond d'emplois 2012 | Effectifs exprimés en ETPT › Hors titre 2 du programme (1) | Effectifs exprimés en ETPT › Titre 2 | Crédits demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -4825,10 +4682,8 @@ Le plafond des emplois autorisés du programme 178 en 2012 s’élève à 257 69
 <!-- p. 146 -->
 <!-- entete-page: 146 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### Répartition des personnels militaires du programme par armée, direction ou service
-
 <!-- tableau id=p146-t137 pages=146 -->
-Répartition des personnels militaires du programme par armée, direction ou service
+- **Titre** : Répartition des personnels militaires du programme par armée, direction ou service
 
 |  | Prévision 2012 ETPT | % des effectifs de l'armée ou du service concourant au programme 178 | % des effectifs de l'armée ou du service concourant aux autres programmes du ministère |
 | --- | --- | --- | --- |
@@ -4866,10 +4721,8 @@ Si les prévisions du PAP 2012 témoignent d'une augmentation globale du nombre 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 147 -->
 
-### 1 - Prévisions de sorties en 2012
-
 <!-- tableau id=p147-t135 pages=147 -->
-1 - Prévisions de sorties en 2012
+- **Titre** : 1 - Prévisions de sorties en 2012
 
 | Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4921,10 +4774,8 @@ S'agissant du personnel militaire, l'augmentation des recrutements est à relier
 
 Pour le personnel civil, l’évolution repose notamment sur l’augmentation des recrutements prévus en catégorie C et une progression importante des « autres entrées » dans la catégorie A, qui s'explique par la transformation de 600 techniciens supérieurs d’études et de fabrication (TSEF) en ingénieurs d’études et de fabrication (IEF) dans le cadre du plan de mesures catégorielles.
 
-### COÛTS MOYENS PRÉVISIONNELS ANNUEL PAR CATÉGORIE D’EMPLOI PER CAPITA 2012
-
 <!-- tableau id=p148-t224 pages=148 -->
-COÛTS MOYENS PRÉVISIONNELS ANNUEL PAR CATÉGORIE D’EMPLOI PER CAPITA 2012
+- **Titre** : COÛTS MOYENS PRÉVISIONNELS ANNUEL PAR CATÉGORIE D’EMPLOI PER CAPITA 2012
 
 | € | Catégorie 21 Rémunération et indemnités | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (1) | Coût moyen per capita 2012 | Coût moyen hors pensions per capita 2012 | Rappel du coût moyen hors pensions per capita du PAP 2011 (2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4946,10 +4797,8 @@ COÛTS MOYENS PRÉVISIONNELS ANNUEL PAR CATÉGORIE D’EMPLOI PER CAPITA 2012
 
 Au niveau ministériel, le GVT solde est de – 47 M€.
 
-### REFERENTIEL D’ACTIVITE
-
 <!-- tableau id=p148-t493 pages=148-150 -->
-REFERENTIEL D’ACTIVITE
+- **Titre** : REFERENTIEL D’ACTIVITE
 
 | OPERATION STRATEGIQUE (OS) | OPERATION PROGRAMMEE (OP) | OPERATION BUDGETAIRE (OB) | ACTIVITE | PAP 2011 | PAP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -5044,10 +4893,8 @@ Ne sont présentés ci-dessous que les crédits prévus pour les restructuration
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p152-t162 pages=152 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -5062,10 +4909,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Ce tableau correspond au seul PMEA T2. Les périmètres d'administration centrale (définis par le décret modifié n°2000-1178 du 4 décembre 2000) et des services à l'étranger (personnel permanent à l'étranger – attachés de défense et unités pré positionnées) du ministère de la défense et des anciens combattants ne correspondent à aucun budget opérationnel de programme (BOP), ni même à une action/sous action. Dès lors, la détermination d'un PMEA sur ces deux périmètres ne peut être qu'indicative et résulte d'un suivi manuel.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p152-t462 pages=152-153 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -5125,10 +4970,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Ce tableau correspond au PMEA 2012.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p153-t572 pages=153 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -5168,10 +5011,8 @@ Ce tableau correspond au PMEA 2012.
 | TOTAL AUTRES | 6 678 189 |
 <!-- /tableau -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p154-t359 pages=154 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -5186,7 +5027,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p154-t537 pages=154 -->
-(1) y compris charges sociales hors CAS Pensions.
+- **Titre** : (1) y compris charges sociales hors CAS Pensions.
 
 | € | Coûts entrants | Coûts entrants | Coûts entrants | Coûts sortants | Coûts sortants | Coûts sortants |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5206,10 +5047,8 @@ Les coûts entrants ne comprennent pas uniquement les primo-recrutés au minist�
 <!-- p. 155 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 155 -->
 
-### MESURES GÉNÉRALES
-
 <!-- tableau id=p155-t135 pages=155 -->
-MESURES GÉNÉRALES
+- **Titre** : MESURES GÉNÉRALES
 
 | Mesures générales | Prévision 2012 (€) |
 | --- | --- |
@@ -5219,10 +5058,8 @@ MESURES GÉNÉRALES
 | Total | 16 410 572 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p155-t263 pages=155 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5258,10 +5095,8 @@ En outre, des dotations sont prévues pour le financement, d’une part de la se
 
 Enfin, l’année 2012 permettra la poursuite de la mise en œuvre des recommandations du Haut Comité d’évaluation de la condition militaire en matière de refondation du système indemnitaire des militaires.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p156-t271 pages=156 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -5290,10 +5125,8 @@ La subvention d’équilibre au Fonds spécial des pensions des ouvriers des ét
 <!-- p. 157 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 157 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p157-t150 pages=157 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -5354,10 +5187,8 @@ Equipement d'accompagnement  10,08
 <!-- p. 158 -->
 <!-- entete-page: 158 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### SYNTHESE PROGRAMME
-
 <!-- tableau id=p158-t135 pages=158 -->
-SYNTHESE PROGRAMME
+- **Titre** : SYNTHESE PROGRAMME
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5373,10 +5204,8 @@ SYNTHESE PROGRAMME
 
 Le tableau de synthèse ci-dessus tient compte des attributions de produits du service de santé des armées. En revanche, il n'intègre pas les autorisations d'engagement supplémentaires (97 M€) accordées au service pour lui permettre d'amorcer, dès le début de la gestion, des opérations qui ont vocation à être couvertes ultérieurement par des attributions de produits.
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p158-t341 pages=158 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › > 2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5427,10 +5256,8 @@ En 2012, tous les programmes de la mission « Défense » contribuent au verseme
 <!-- p. 160 -->
 <!-- entete-page: 160 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p160-t173 pages=160 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -5456,9 +5283,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 1 512 380 000 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 4 497 091 324 |
 | + |  | 4 497 091 324 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échéancier ci-dessus aboutit à une estimation maximale du reste à payer à fin 2012. En effet, celui-ci prend pour hypothèse que toutes les AE disponibles en 2011 (case 1) et demandées pour 2012 (case 4) seraient engagées. Or, une partie de ces AE sont simplement affectées sans pour autant donner lieu à engagement. Par ailleurs, l’échéancier exclut les recettes exceptionnelles attendues et les reports prévisionnels en 2011 comme en 2012 ainsi que les fonds de concours et les attributions de produit en 2012.
 
@@ -5469,10 +5296,8 @@ C’est pourquoi il convient de se référer aux échéanciers linéaires des pa
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Planification des moyens et conduite des opérations
-
 <!-- tableau id=p161-t207 pages=161 -->
-ACTION n° 01 : Planification  des moyens et conduite des opérations
+- **Titre** : ACTION n° 01 : Planification  des moyens et conduite des opérations
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5482,20 +5307,16 @@ ACTION n° 01 : Planification  des moyens et conduite des opérations
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p161-t346 pages=161 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 304 387 578 | 124 387 578 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p161-t434 pages=161 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5503,10 +5324,8 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations incorporelles de l’État | 2 050 000 | 2 050 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p161-t531 pages=161 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5650,7 +5469,7 @@ Les crédits d’activité et de fonctionnement de la sous-action 10 financent p
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p163-t612 pages=163 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5707,7 +5526,7 @@ Les crédits d’équipements d’accompagnement de la sous-action 10 correspond
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p165-t162 pages=165 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5772,7 +5591,7 @@ La DRM dirige la fonction interarmées du renseignement (FIR) dans les domaines 
 L’ensemble des crédits de la DRM relève de la seule opération stratégique « Autres dépenses du ministère ». 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p166-t398 pages=166 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5886,7 +5705,7 @@ Aucune mesure significative n’est à mentionner sur le périmètre de la sous-
 L’opération stratégique AFA de la DIRISI est recentrée sur sa mission liée à la disponibilité du matériel des entités du ministère de la défense, les crédits liés à l’administration générale et au soutien commun (AGSC) ayant été transférés aux bases de défense. 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p168-t639 pages=168 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5944,7 +5763,7 @@ Les activités liées à cette opération stratégique permettent à la DIRISI d
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p170-t161 pages=170 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6096,7 +5915,7 @@ Cette opération budgétaire est le reflet d’un des éléments essentiels des 
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p173-t162 pages=173 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6124,7 +5943,7 @@ Cette activité concerne plus particulièrement :
 Un complément de ressources provenant de recettes exceptionnelles versées sur le compte d’affectation spéciale « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien », estimé à 10 M€, est attendu en 2012. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p173-t551 pages=173 -->
-SYNTHESE ACTION 1
+- **Titre** : SYNTHESE ACTION 1
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6139,7 +5958,7 @@ SYNTHESE ACTION 1
 <!-- entete-page: 174 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p174-t156 pages=174 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › > 2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6158,10 +5977,8 @@ SYNTHESE ACTION 1
 | Total | 225,74 | 416,25 | 630,56 | 468,30 | 460,56 | 157,36 | 32,45 | 153,88 | 1 272,56 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Préparation des forces terrestres
-
 <!-- tableau id=p174-t475 pages=174 -->
-ACTION n° 02 : Préparation des forces terrestres
+- **Titre** : ACTION n° 02 : Préparation des forces terrestres
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6171,20 +5988,16 @@ ACTION n° 02 : Préparation des forces terrestres
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p174-t614 pages=174 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 1 226 728 080 | 1 236 633 202 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p174-t702 pages=174 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6195,10 +6008,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 175 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 175 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p175-t154 pages=175 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6269,7 +6080,7 @@ Cette sous-action regroupe les organismes et unités de la maintenance terrestre
 #### Activités principales des forces prévues en 2012
 
 <!-- tableau id=p176-t622 pages=176 -->
-Les organismes de la sous-action 28 soutiennent 3,9 millions de matériels terrestres, parmi lesquels 31 754 matériels majeurs à finalité opérationnelle.
+- **Titre** : Les organismes de la sous-action 28 soutiennent 3,9 millions de matériels terrestres, parmi lesquels 31 754 matériels majeurs à finalité opérationnelle.
 
 | Matériel soutenu | Parc | Age moyen |
 | --- | --- | --- |
@@ -6299,7 +6110,7 @@ Cette sous-action regroupe la composante terre de la SIMMAD (structure intégré
 #### c. Activités principales des forces prévues en 2012
 
 <!-- tableau id=p177-t309 pages=177 -->
-Les organismes de cette sous-action soutiennent les matériels majeurs suivants :
+- **Titre** : Les organismes de cette sous-action soutiennent les matériels majeurs suivants :
 
 | Matériels majeurs soutenus | Parc en unités | Age moyen (ans) |
 | --- | --- | --- |
@@ -6430,7 +6241,7 @@ Les états-majors de la sous-action 25 participeront à des exercices interalli�
 L’opération stratégique « Activités et fonctionnement des armées » regroupe l’ensemble des crédits liés à la préparation opérationnelle des forces (y compris les carburants opérationnels) et les crédits nécessaires au fonctionnement de l’armée de terre. La majorité des dépenses de fonctionnement courant (dont les carburants opérationnels) correspondant au périmètre des soutiens communs est assurée par les bases de défense et financée par le BOP Soutien. Seules subsistent sur cet agrégat les ressources qui couvrent les dépenses de fonctionnement courant relatives aux besoins spécifiques de l’armée de terre. 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p180-t348 pages=180 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6503,7 +6314,7 @@ L’enveloppe des carburants attribuée à l’armée de terre lui permet d’ac
 - Mobilité des personnels : Cette OB finance les frais de déplacement liés aux changements de résidence (transport de personnes, transport de mobilier, frais d’hébergement et de restauration). A l’instar de 2010 et 2011, les redéploiements d’unités dans le cadre des restructurations accroissent les dépenses liées aux changements de résidence. En effet, le nombre d’ordres de mutation estimé pour 2012 atteint 19 000 (environ 20% de plus qu’avant le début des restructurations).
 
 <!-- tableau id=p182-t637 pages=182 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 |  | OB | Prévisions de crédits 2012 AE = CP |
 | --- | --- | --- |
@@ -6533,7 +6344,7 @@ Les crédits d'entretien programmé du matériel permettent d'acquérir les rech
 Dans le domaine terrestre, la part des marchés pluriannuels de maintien en condition opérationnelle croît progressivement afin d'anticiper, d’une part, l'arrivée de nouveaux équipements plus performants pour lesquels la maintenance s'avère plus onéreuse et, d’autre part, la réduction de l’effectif des maintenanciers. Ce sera le cas en 2012 pour le soutien du CAESAR.
 
 <!-- tableau id=p183-t307 pages=183 -->
-Dans le domaine aéronautique, les ressources doivent permettre d'effectuer 74 300  heures de vol pour l'ensemble du parc aéronef. Ce potentiel est réparti comme suit :
+- **Titre** : Dans le domaine aéronautique, les ressources doivent permettre d'effectuer 74 300  heures de vol pour l'ensemble du parc aéronef. Ce potentiel est réparti comme suit :
 
 | Matériels majeurs soutenus | Heures de vol |
 | --- | --- |
@@ -6555,7 +6366,7 @@ Cette répartition correspond à une moyenne de 160 heures de vol par pilote d�
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p183-t626 pages=183 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Descri tion p | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio(enCP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6568,9 +6379,8 @@ Autorisations d'engagement et crédits de paiement (en €)
 | ACT | EPM aéroterrestre : TIGRE | 0 | 51 793 000 | 51 793 000 | 51 536 000 | Nb d’engins | 42 | 1 227 056 |
 | Total |  |  |  | 576 125 080 | 580 578 202 |  |  |  |
 
-* Hors Leclerc,
-
-** Hors NH90, TIGRE
+- **Note** : * Hors Leclerc,
+- **Note** : ** Hors NH90, TIGRE
 <!-- /tableau -->
 
 <!-- p. 184 -->
@@ -6634,7 +6444,7 @@ Matériels de projection : Les crédits attribués permettent d’acquérir l’
 Les crédits destinés à cette sous-action font l’objet d’une attention particulière de la part du chef d’état-major de l’armée de terre. Ils conditionnent les nécessaires améliorations du paquetage au regard du durcissement des engagements auxquels sont confrontées les unités déployées sur les théâtres d’opérations extérieures (Afghanistan en particulier). 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p185-t668 pages=185 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6689,7 +6499,7 @@ Le périmètre des équipements d’accompagnement et de cohérence (EAC) recouv
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p187-t153 pages=187 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AEengagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6723,7 +6533,7 @@ OPEX. Ces équipements sont destinés au « combat de contact » (équipements d
 <!-- entete-page: 188 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p188-t140 pages=188 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires est la suivante :
 
 |  | OP | Prévisions de crédits 2012 AE = CP |
 | --- | --- | --- |
@@ -6732,7 +6542,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- /tableau -->
 
 <!-- tableau id=p188-t218 pages=188 -->
-Ce montant correspond au produit attendu de cessions de véhicules. Autorisations d’engagement affectées sur tranches fonctionnelles
+- **Titre** : Ce montant correspond au produit attendu de cessions de véhicules. Autorisations d’engagement affectées sur tranches fonctionnelles
 
 | Niveau | Description | AE ANE fin 2011 | AE affectées 2012 | TOTAL | Engagement 2012 | AE ANE fin 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6742,7 +6552,7 @@ Ce montant correspond au produit attendu de cessions de véhicules. Autorisation
 Cette tranche fonctionnelle à pour objet la réalisation de 50 camions-citernes polyvalents tactiques aérotransportables. Le montant total de l’opération est de 8,2 M€. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p188-t405 pages=188 -->
-SYNTHESE ACTION 2
+- **Titre** : SYNTHESE ACTION 2
 
 | Opérations stratégiques AFA | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6754,7 +6564,7 @@ SYNTHESE ACTION 2
 <!-- /tableau -->
 
 <!-- tableau id=p188-t551 pages=188 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › > 2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6777,7 +6587,7 @@ SYNTHESE ACTION 2
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 189 -->
 
 <!-- tableau id=p189-t142 pages=189 -->
-AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
+- **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
 
 | EPM › Niveau | Description | AE ANE fin 2011 | AE affectées 2012 | TOTAL | Engagement 2012 | AE ANE fin 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6787,10 +6597,8 @@ AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
 | ACT | Matériel divers des services | 3 000 000 | 0 | 3 000 000 | 3 000 000 | 0 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Préparation des forces navales
-
 <!-- tableau id=p189-t294 pages=189 -->
-ACTION n° 03 : Préparation des forces navales
+- **Titre** : ACTION n° 03 : Préparation des forces navales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6800,10 +6608,8 @@ ACTION n° 03 : Préparation des forces navales
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p189-t433 pages=189 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6811,10 +6617,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p189-t533 pages=189 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6917,7 +6721,7 @@ Cette sous-action a pour vocation d'assurer la disponibilité des sous-marins et
 #### b. Unités et effectifs concernés
 
 <!-- tableau id=p192-t573 pages=192 -->
-Les unités soutenues dans le périmètre couvert par cette sous-action sont les sous-marins.
+- **Titre** : Les unités soutenues dans le périmètre couvert par cette sous-action sont les sous-marins.
 
 | Bâtiments majeurs soutenus | Nombre | Age moyen |
 | --- | --- | --- |
@@ -7151,7 +6955,7 @@ L’opération stratégique « Activités et fonctionnement des armées » regro
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p197-t521 pages=197 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7242,7 +7046,7 @@ L’opération stratégique « dissuasion » regroupe les ressources destinées 
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p199-t663 pages=199 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7266,7 +7070,7 @@ L’opération stratégique « EPM » regroupe les ressources destinées aux op�
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p200-t329 pages=200 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7281,7 +7085,7 @@ Autorisations d'engagement et crédits de paiement (en €)
 | ACT | EPM aéronautique navale : RAFALE |  | 48 103 000 | 48 103 000 | 79 238 000 | ND | ND | ND |
 | Total |  | 163 000 000 | 1 069 007 000 | 1 232 007 000 | 1 035 767 000 |  |  |  |
 
-* Hors FREMM et porte-avions ** Hors NH90 et RAFALE La dotation en AE 2012 inclut près de 268 M€ d’AE pour la passation de marchés pluriannuels de MCO (FREMM, SNA, A69 PHM et FSAF).
+- **Note** : * Hors FREMM et porte-avions ** Hors NH90 et RAFALE La dotation en AE 2012 inclut près de 268 M€ d’AE pour la passation de marchés pluriannuels de MCO (FREMM, SNA, A69 PHM et FSAF).
 <!-- /tableau -->
 
 - Démantèlement : Cette opération budgétaire couvre les opérations de démantèlement des navires et des aéronefs. L’essentiel des ressources prévues en 2012 concerne l’engagement de marchés en vue du traitement des coques prioritaires.
@@ -7352,7 +7156,7 @@ L’opération stratégique « EPP » regroupe les ressources destinées à l’
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p202-t266 pages=202 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2011 › AE | Prévision de crédits 2011 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7402,7 +7206,7 @@ Météo-France.
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p203-t150 pages=203 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7438,7 +7242,7 @@ Les ressources de cette opération sont réparties entre les principaux postes d
 Ces ressources proviennent de la cession de matériel au profit d’autres organismes ainsi que des formations particulières dispensées à d’autres armées et/ou nations. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p203-t656 pages=203 -->
-SYNTHESE ACTION 3
+- **Titre** : SYNTHESE ACTION 3
 
 | Opérations stratégiques AFA | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7454,7 +7258,7 @@ SYNTHESE ACTION 3
 <!-- entete-page: 204 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p204-t148 pages=204 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › > 2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7477,17 +7281,15 @@ SYNTHESE ACTION 3
 <!-- /tableau -->
 
 <!-- tableau id=p204-t424 pages=204 -->
-AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
+- **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
 
 | EPM › Niveau | Description | AE ANE fin 2011 | AE affectées 2012 | TOTAL | Engagement 2012 | AE ANE fin 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM flottes de l'aéronautique navale | 244 758 000 | 163 000 000 | 407 758 000 | 163 000 000 | 244 758 000 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Préparation des forces aériennes
-
 <!-- tableau id=p204-t543 pages=204 -->
-ACTION n° 04 : Préparation des forces aériennes
+- **Titre** : ACTION n° 04 : Préparation des forces aériennes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7497,10 +7299,8 @@ ACTION n° 04 : Préparation des forces aériennes
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p204-t682 pages=204 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7510,10 +7310,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 205 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 205 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p205-t154 pages=205 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7862,7 +7660,7 @@ L’opération stratégique « Activités et fonctionnement des armées » regro
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p215-t179 pages=215 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7945,7 +7743,7 @@ OPÉRATION STRATÉGIQUE : DISSUASION
 Cette opération stratégique regroupe les crédits consacrés à l’entretien programmé des matériels des forces aériennes stratégiques, c'est-à-dire les Mirage 2000N et leurs ravitailleurs C135. 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p217-t409 pages=217 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7964,7 +7762,7 @@ OPÉRATION STRATÉGIQUE : EPM (ENTRETIEN PROGRAMME DES MATERIELS)
 Voir commentaires ci-après. 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p217-t655 pages=217 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AEengagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8033,7 +7831,7 @@ Voir commentaires ci-après.
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p219-t253 pages=219 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8060,7 +7858,7 @@ Voir commentaires ci-après.
 ### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p219-t746 pages=219 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8115,7 +7913,7 @@ Cette opération stratégique regroupe les équipements suivants :
 - entraînement des forces : (3,20 M€ d’AE et 3,73 M€ de CP) Cette activité concerne les prestations fournies par la direction des essais dans les centres d'essais et de lancement des missiles dans le cadre des campagnes de tir air-air, air-sol et sol-air. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p221-t317 pages=221 -->
-SYNTHESE ACTION 4
+- **Titre** : SYNTHESE ACTION 4
 
 | Opérations stratégiques AFA | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8128,7 +7926,7 @@ SYNTHESE ACTION 4
 <!-- /tableau -->
 
 <!-- tableau id=p221-t465 pages=221 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › > 2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8151,7 +7949,7 @@ SYNTHESE ACTION 4
 <!-- /tableau -->
 
 <!-- tableau id=p221-t745 pages=221 -->
-AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
+- **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
 
 | EPM › Niveau | Description | AE ANE fin 2011 | AE Affectées 2012 | TOTAL | Engagement 2012 | AE ANE fin 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8161,10 +7959,8 @@ AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
 <!-- p. 222 -->
 <!-- entete-page: 222 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 05 : Logistique et soutien interarmées
-
 <!-- tableau id=p222-t164 pages=222 -->
-ACTION n° 05 : Logistique et soutien interarmées
+- **Titre** : ACTION n° 05 : Logistique et soutien interarmées
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8174,30 +7970,24 @@ ACTION n° 05 : Logistique et soutien interarmées
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p222-t299 pages=222 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 939 765 333 | 890 140 333 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p222-t390 pages=222 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 72 606 667 | 41 131 667 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p222-t474 pages=222 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8270,7 +8060,7 @@ Les attributions de produit sont constituées des postes suivants :
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p224-t280 pages=224 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8398,7 +8188,7 @@ OPERATION STRATEGIQUE: ADM (AUTRES DÉPENSES DU MINISTÈRE)
 ### ASPECTS FINANCIERS
 
 <!-- tableau id=p229-t627 pages=229 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8456,7 +8246,7 @@ De plus, en 2012, le SEA lancera les projets majeurs suivants :
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 231 -->
 
 <!-- tableau id=p231-t152 pages=231 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OB | Prévisions de crédits 2012 AE = CP |
 | --- | --- |
@@ -8465,10 +8255,8 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 | Total | 300 000 |
 <!-- /tableau -->
 
-### Autorisation d’engagement affectées sur tranches fonctionnelles
-
 <!-- tableau id=p231-t261 pages=231 -->
-Autorisation d’engagement affectées sur tranches fonctionnelles
+- **Titre** : Autorisation d’engagement affectées sur tranches fonctionnelles
 
 | Niveau | Description | AE ANE fin 2011 | AE affectées 2012 | TOTAL | Engagement 2012 | AE ANE fin 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8519,7 +8307,7 @@ OPERATION STRATEGIQUE : ACTIVITÉS ET FONCTIONNEMENT DES ARMÉES
 L’ensemble des crédits de l’action 5, sous-action 82 s’inscrit dans le cadre de cette opération stratégique. 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p232-t616 pages=232 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8642,7 +8430,7 @@ L’action 5, sous-action 83, permet de couvrir les besoins liés au fonctionnem
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p236-t158 pages=236 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8677,7 +8465,7 @@ L’écart entre les AE et les CP est lié d'une part au marché pluriannuel d�
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 237 -->
 
 <!-- tableau id=p237-t152 pages=237 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OB | Prévisions de crédits 2012 AE = CP |
 | --- | --- |
@@ -8696,7 +8484,7 @@ Depuis la gestion 2011, la bureautique de l’ensemble du ministère de la défe
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p237-t507 pages=237 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8735,7 +8523,7 @@ Cette opération stratégique regroupe l’intégralité des dépenses de la sou
 ### ASPECTS FINANCIERS
 
 <!-- tableau id=p238-t530 pages=238 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i ti escrp on | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8771,7 +8559,7 @@ Cette opération stratégique (OS) regroupe l’ensemble des dépenses « métie
 ### ASPECTS FINANCIERS
 
 <!-- tableau id=p239-t597 pages=239 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unitéd’œuvre | Volume | Ratio (en › CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8827,7 +8615,7 @@ Fonctionnement courant Cette OB recouvre les activités suivantes :
 - à la nouvelle organisation interarmées. Ces dépenses concernent également l’organisation du concours de recrutement des commissaires des armées. De plus elles concernent à partir de 2012, la formation et l’instruction des aumôniers militaires. Soutien des matériels communs La dotation couvrira les dépenses de soutien des ateliers « chaud et froid ». Elle couvrira également les dépenses relatives aux missions de transports spécifiques du SCA : distribution du paquetage commun des soldats des armées et transport frigorifique au profit des centres de production alimentaire (CPA) de Satory, Coëtquidan et Mérignac. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p241-t666 pages=241 -->
-SYNTHESE ACTION 5
+- **Titre** : SYNTHESE ACTION 5
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8841,7 +8629,7 @@ SYNTHESE ACTION 5
 <!-- entete-page: 242 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p242-t148 pages=242 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › > 2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8858,17 +8646,15 @@ SYNTHESE ACTION 5
 <!-- /tableau -->
 
 <!-- tableau id=p242-t379 pages=242 -->
-AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
+- **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES
 
 | ADM › Niveau | Description | AE ANE fin 2011 | AE Affectées 2012 | TOTAL | Engagement 2012 | AE ANE fin 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Act | Fabrication du matériel spécifique SEA | 7 550 000 | 0 | 7 550 000 | 7 550 000 | 0 |
 <!-- /tableau -->
 
-### ACTION n° 06 : Surcoûts liés aux opérations extérieures
-
 <!-- tableau id=p242-t500 pages=242 -->
-ACTION n° 06 : Surcoûts liés aux opérations extérieures
+- **Titre** : ACTION n° 06 : Surcoûts liés aux opérations extérieures
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8878,20 +8664,16 @@ ACTION n° 06 : Surcoûts liés aux opérations extérieures
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p242-t639 pages=242 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 270 000 000 | 270 000 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p242-t727 pages=242 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8918,7 +8700,7 @@ L’ensemble des crédits de l’action 6 relève de la seule opération straté
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p243-t511 pages=243 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8933,7 +8715,7 @@ Autorisations d'engagement et crédits de paiement (en €)
 |  |  |  |  | transport |  | ND |
 |  | Total | 320 000 000 | 320 000 000 |  |  |  |
 
-* Effectifs moyens estimés sur les théâtres du Tchad, du Kosovo et de l'Afghanistan.
+- **Note** : * Effectifs moyens estimés sur les théâtres du Tchad, du Kosovo et de l'Afghanistan.
 <!-- /tableau -->
 
 <!-- p. 244 -->
@@ -8949,7 +8731,7 @@ Externalisation : Cette opération budgétaire concerne essentiellement les pres
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 245 -->
 
 <!-- tableau id=p245-t166 pages=245 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 |  | OB | Prévisions de crédits 2012 AE = CP |
 | --- | --- | --- |
@@ -8960,7 +8742,7 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 Les fonds de concours sont à plus de 90 % issus des versements de l’ONU en fonction des effectifs engagés et des matériels déployés dans les opérations sous l’égide de l’organisation. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p245-t386 pages=245 -->
-SYNTHESE ACTION 06
+- **Titre** : SYNTHESE ACTION 06
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8968,7 +8750,7 @@ SYNTHESE ACTION 06
 <!-- /tableau -->
 
 <!-- tableau id=p245-t488 pages=245 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › > 2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8978,10 +8760,8 @@ SYNTHESE ACTION 06
 | Total | 0,00 | 398,01 | 375,80 | 398,01 | 375,80 | 0,00 | 0,00 | 0,00 | 773,81 |
 <!-- /tableau -->
 
-### ACTION n° 07 : Surcoûts liés aux opérations intérieures
-
 <!-- tableau id=p245-t654 pages=245 -->
-ACTION n° 07 : Surcoûts liés aux opérations intérieures
+- **Titre** : ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9081,10 +8861,8 @@ GENDARMERIE NATIONALE
 
 GENDARMERIE NATIONALE
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p247-t642 pages=247 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -9307,10 +9085,8 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p256-t254 pages=256 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9343,10 +9119,8 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 <!-- p. 257 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 212 Soutien de la politique de la défense 257 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p257-t254 pages=257 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9381,10 +9155,8 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p258-t255 pages=258 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9417,10 +9189,8 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 <!-- p. 259 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 212 Soutien de la politique de la défense 259 -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p259-t254 pages=259 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9453,10 +9223,8 @@ Les objectifs portent également sur l'efficience et la maîtrise des coûts. Ai
 <!-- p. 260 -->
 <!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p260-t237 pages=260 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -9490,10 +9258,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (3)
-
-<!-- tableau id=p261-t342 pages=261 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+<!-- tableau id=p261-t342 pages=261 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -9518,10 +9285,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- p. 262 -->
 <!-- entete-page: 262 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (1)
-
-<!-- tableau id=p262-t137 pages=262 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+<!-- tableau id=p262-t137 pages=262 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -9538,10 +9304,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p263-t236 pages=263 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -9727,7 +9491,7 @@ La politique du logement familial accompagne la manœuvre immobilière et vise �
 ### INDICATEUR 2.1 : Taux de vacance des logements familiaux en métropole
 
 <!-- tableau id=p271-t565 pages=271 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9748,7 +9512,7 @@ Cet objectif vise à rationaliser le nombre d’applications informatiques au se
 ### INDICATEUR 3.1 : Nombre d’applications informatiques par fonction
 
 <!-- tableau id=p272-t608 pages=272 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9767,7 +9531,7 @@ Une occurrence d’application : une même application informatique peut instrum
 ### INDICATEUR 3.2 : Taux d’évolution du coût initial des projets
 
 <!-- tableau id=p273-t215 pages=273 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9790,7 +9554,7 @@ Cet objectif vise à l'amélioration de la qualité du service rendu aux ressort
 ### INDICATEUR 4.1 : Proportion des aides accordées dans les délais fixés
 
 <!-- tableau id=p274-t148 pages=274 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9841,7 +9605,7 @@ Sans attendre la loi du 11 février 2005 pour l’égalité des droits et des ch
 ### INDICATEUR 5.1 : Taux de reclassement du personnel militaire
 
 <!-- tableau id=p276-t148 pages=276 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9863,7 +9627,7 @@ Sources des données : jusqu’au début 2011, les données étaient enregistré
 ### INDICATEUR 5.2 : Coût annuel de la reconversion par personnel reclassé
 
 <!-- tableau id=p276-t460 pages=276 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9925,7 +9689,7 @@ En pleine transformation, le ministère souhaite asseoir sa communication sur l�
 ### INDICATEUR 6.1 : Ressources propres des trois musées rapportées à leur coût de fonctionnement
 
 <!-- tableau id=p278-t348 pages=278 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9962,7 +9726,7 @@ Sources des données : ordonnateur (musée national de la marine et musée de l'
 ### INDICATEUR 6.2 : Fréquentation du site internet de la défense
 
 <!-- tableau id=p279-t148 pages=279 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10001,7 +9765,7 @@ La politique immobilière de l’État répond à une triple préoccupation : as
 ### INDICATEUR 7.1 : Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p280-t456 pages=280 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10052,10 +9816,8 @@ Commentaires techniques : Indicateur introduit au PLF 2011, complété au PLF 20
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p282-t221 pages=282 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10088,10 +9850,8 @@ Commentaires techniques : Indicateur introduit au PLF 2011, complété au PLF 20
 <!-- p. 283 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 283 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p283-t143 pages=283 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -10115,10 +9875,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 252 922 362 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p283-t450 pages=283 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p283-t450 pages=283 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10138,10 +9897,8 @@ Le schéma d’emplois est présenté en ETP et hors transferts; a contrario le 
 <!-- p. 284 -->
 <!-- entete-page: 284 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### SCHÉMA D’EMPLOIS
-
 <!-- tableau id=p284-t152 pages=284 -->
-SCHÉMA D’EMPLOIS
+- **Titre** : SCHÉMA D’EMPLOIS
 
 | Catégories | Effectifs exprimés en ETPT › PMEA 2012 | Effectifs exprimés en ETPT › Hors T2 du programme (1) | Effectifs exprimés en ETPT › T2 | Crédits demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -10211,10 +9968,8 @@ Les flux retranscrits ci-après s'appuient sur les prévisions issues de l'annui
 | Totaux | 1 078 | 785 | 1 916 | 1 339 |
 <!-- /tableau -->
 
-### 1 - Prévisions de sorties en 2012.
-
 <!-- tableau id=p285-t492 pages=285 -->
-1 - Prévisions de sorties en 2012.
+- **Titre** : 1 - Prévisions de sorties en 2012.
 
 | Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10242,10 +9997,8 @@ Les flux retranscrits ci-après s'appuient sur les prévisions issues de l'annui
 
 Au global, les prévisions de sorties sont inférieures à celles du PAP 2011. Cette diminution porte essentiellement sur les « autres sorties » du personnel civil, par nature difficilement prévisibles et qui, pour 2012, ne tiennent pas compte des mouvements entre programmes. Le volume des départs à la retraite correspond au nombre de départ d'agents sans considération de temps partiel. S'agissant des personnels militaires, les prévisions de sorties demeurent stables.
 
-### 2 - Prévisions d’entrées en 2012.
-
 <!-- tableau id=p286-t267 pages=286 -->
-2 - Prévisions d’entrées en 2012.
+- **Titre** : 2 - Prévisions d’entrées en 2012.
 
 | Personnes physiques | Recrutements › PAP 2011 | Recrutements › PAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2011 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10264,10 +10017,8 @@ Au global, les prévisions de sorties sont inférieures à celles du PAP 2011. C
 
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non rémunérés et des transferts entre les programmes. Les prévisions de recrutements civils augmentent en 2012, notamment sur les catégories C. Si les « autres entrées » demeurent élevées, compte tenu du solde positif des transferts, elles sont néanmoins inférieures aux prévisions de l'année précédente du fait de la non prise en compte des mouvements entre programmes dans le PAP 2012. Aucun recrutement militaire n'est prévu en 2012, comme en 2011.
 
-### COÛTS MOYENS PRÉVISIONNELS ANNUEL PAR CATÉGORIE D’EMPLOI PER CAPITA 2012
-
 <!-- tableau id=p286-t596 pages=286 -->
-COÛTS MOYENS PRÉVISIONNELS ANNUEL PAR CATÉGORIE D’EMPLOI PER CAPITA 2012
+- **Titre** : COÛTS MOYENS PRÉVISIONNELS ANNUEL PAR CATÉGORIE D’EMPLOI PER CAPITA 2012
 
 | € | Catégorie 21 Rémunération et indemnités | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (1) | Coût moyen per capita 2012 | Coût moyen hors pensions per capita 2012 | Rappel du coût moyen hors pensions per capita du PAP 2011(2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10292,10 +10043,8 @@ COÛTS MOYENS PRÉVISIONNELS ANNUEL PAR CATÉGORIE D’EMPLOI PER CAPITA 2012
 
 Au niveau ministériel, le GVT solde est de – 47 M€.
 
-### REFERENTIEL D’ACTIVITE
-
 <!-- tableau id=p287-t197 pages=287-288 -->
-REFERENTIEL D’ACTIVITE
+- **Titre** : REFERENTIEL D’ACTIVITE
 
 | OPERATION STRATEGIQUE (OS) | OPERATION PROGRAMMEE (OP) | OPERATION BUDGETAIRE (OB) | ACTIVITE | PAP 2011 | PAP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -10373,10 +10122,8 @@ Afin de permettre l'adaptation du ministère de la défense et des anciens comba
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p289-t568 pages=289 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 |  | Service | ETPT |
 | --- | --- | --- |
@@ -10398,10 +10145,8 @@ Dès lors, la détermination d’un PMEA sur ces deux périmètres ne peut être
 <!-- p. 290 -->
 <!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p290-t135 pages=290 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -10425,10 +10170,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Ce tableau correspond au PMEA 2012.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p290-t428 pages=290 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -10466,10 +10209,8 @@ Ce tableau correspond au PMEA 2012.
 <!-- p. 291 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 291 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p291-t159 pages=291 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -10484,7 +10225,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p291-t338 pages=291 -->
-(1) y compris charges sociales hors CAS Pensions.
+- **Titre** : (1) y compris charges sociales hors CAS Pensions.
 
 | € | Coûts entrants | Coûts entrants | Coûts entrants | Coûts sortants | Coûts sortants | Coûts sortants |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10501,10 +10242,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts entrants ne comprennent pas uniquement les primo-recrutés au ministère, de même que les coûts sortants ne recouvrent pas seulement les départs en fin de carrière. C'est pourquoi les coûts sortants peuvent être inférieurs aux coûts moyens du même programme. Ces coûts diffèrent des coûts GVT qui n'intègrent pas l'impact des mesures générales et catégorielles.
 
-### MESURES GÉNÉRALES
-
 <!-- tableau id=p291-t612 pages=291 -->
-MESURES GÉNÉRALES
+- **Titre** : MESURES GÉNÉRALES
 
 | Mesures générales | Prévision 2012 |
 | --- | --- |
@@ -10517,10 +10256,8 @@ MESURES GÉNÉRALES
 <!-- p. 292 -->
 <!-- entete-page: 292 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p292-t135 pages=292 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10546,10 +10283,8 @@ Concernant le personnel civil, l’harmonisation des régimes indemnitaires entr
 <!-- p. 293 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 293 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p293-t150 pages=293 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -10575,10 +10310,8 @@ Par ailleurs, le montant prévisionnel de la cotisation employeur est de :
 
 - 1,81 M€ au Fonds national d’aide au logement (FNAL), - 19,09 M€ à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p293-t511 pages=293 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -10684,7 +10417,7 @@ Au bilan, le ministère finance le PPP « Balard » sur la totalité de son pér
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p297-t165 pages=297 -->
-Crédits de paiement de la génération CPER 2000-2006
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006
 
 | Action | CP demandés pour 2012 | CP sur engagements à couvrir après 2012 |
 | --- | --- | --- |
@@ -10693,7 +10426,7 @@ Crédits de paiement de la génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p297-t240 pages=297 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2011 | CP réalisés au 31/12/2011 | AE demandées pour 2012 | CP demandés pour 2012 | CP sur engage-ments à couvrir après 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10703,7 +10436,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p297-t343 pages=297 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2012 | CP sur engagements à couvrir après 2012 |  |
 | --- | --- | --- |
@@ -10856,7 +10589,7 @@ La procédure des marchés de « facilities management » (FM) permet d'external
 Le tableau infra décrit les prévisions relatives aux marchés de Saint-Thomas d’Aquin et du fort de Vanves.
 
 <!-- tableau id=p302-t163 pages=302 -->
-Tableau des prévisions (Marchés FM de Saint-Thomas d’Aquin et du fort de Vanves)
+- **Titre** : Tableau des prévisions (Marchés FM de Saint-Thomas d’Aquin et du fort de Vanves)
 
 | Consommations (en millions d’Euros) | 2008 (réalisé) | 2009 (réalisé) | 2010 (réalisé) | 2011 | 2012 | 2013 et après | Coût de l’opération |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11001,7 +10734,7 @@ défense
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 305 -->
 
 <!-- tableau id=p305-t137 pages=305 -->
-SYNTHESE PROGRAMME (ENM€)
+- **Titre** : SYNTHESE PROGRAMME (ENM€)
 
 | Opérations stratégiques | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11016,7 +10749,7 @@ SYNTHESE PROGRAMME (ENM€)
 Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) associés aux hypothèses d'engagements 2011 et 2012 sont construits sur la base de crédits issus des ressources budgétaires et des reports de la gestion précédente, complétés de ressources extrabudgétaires provenant de fonds de concours et d’attributions de produits. Ces échéanciers ne préjugent pas de l'exécution effective des années concernées.
 
 <!-- tableau id=p305-t416 pages=305 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11042,10 +10775,8 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- p. 306 -->
 <!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p306-t173 pages=306 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -11071,9 +10802,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 466 324 891 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 1 601 673 312 |
 | + |  | 1 601 673 312 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échéancier ci-dessus aboutit à une estimation maximale du reste à payer à fin 2012. En effet, celui-ci prend pour hypothèse que toutes les AE disponibles en 2011 (case 1) et demandées pour 2012 (case 4) seraient engagées. Or, une partie de ces AE sont simplement affectées sans pour autant donner lieu à engagement. Par ailleurs, l’échéancier exclut les recettes exceptionnelles attendues et les reports prévisionnels en 2011 comme en 2012 ainsi que les fonds de concours et les attributions de produit en 2012. C’est pourquoi il convient de se référer aux échéanciers linéaires des paragraphes « Coûts synthétiques » pour disposer de la plus juste estimation de la dépense attendue hors titre 2, au niveau du programme, de l’action ou de chaque sous action.
 
@@ -11082,10 +10813,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Direction et pilotage
-
 <!-- tableau id=p307-t207 pages=307 -->
-ACTION n° 01 : Direction et pilotage
+- **Titre** : ACTION n° 01 : Direction et pilotage
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11097,10 +10826,8 @@ ACTION n° 01 : Direction et pilotage
 
 L'effectif plafond des cabinets et organismes rattachés est de 720 ETPT dont 428 militaires, y compris les 50 militaires de la gendarmerie spécialisée en charge de la mission de contrôle gouvernemental de l’arme nucléaire (GSAN). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p307-t425 pages=307 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11126,7 +10853,7 @@ Un montant de 1,46 M€ sera versé au CEA à compter de 2012, en contrepartie d
 ### OPERATION STRATEGIQUE : ADM (AUTRES DEPENSES DU MINISTERE)
 
 <!-- tableau id=p308-t198 pages=308 -->
-L’opération stratégique « Autres dépenses du ministère » comprend les crédits destinés au soutien des cabinets et organismes rattachés. Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : L’opération stratégique « Autres dépenses du ministère » comprend les crédits destinés au soutien des cabinets et organismes rattachés. Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11155,7 +10882,7 @@ L’opération stratégique « Dissuasion » comprend les crédits relatifs aux 
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 309 -->
 
 <!-- tableau id=p309-t152 pages=309 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11168,10 +10895,8 @@ Autorisations d'engagement et crédits de paiement (en €)
 
 - Etudes du DSND Au même titre, une dotation (0,43 M€) est attribuée pour le recours par le DSND à des experts indépendants, autres que l’IRSN, pour répondre à des besoins spécifiques en matière d’expertise. COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 1
-
 <!-- tableau id=p309-t424 pages=309 -->
-SYNTHESE ACTION 1
+- **Titre** : SYNTHESE ACTION 1
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11180,10 +10905,8 @@ SYNTHESE ACTION 1
 | Total | 14,95 |  |  | 14,95 | 14,95 |  |  | 14,95 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p309-t567 pages=309 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11199,10 +10922,8 @@ SYNTHESE ACTION 1
 <!-- p. 310 -->
 <!-- entete-page: 310 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 02 : Fonction de contrôle
-
 <!-- tableau id=p310-t151 pages=310 -->
-ACTION n° 02 : Fonction de contrôle
+- **Titre** : ACTION n° 02 : Fonction de contrôle
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11214,10 +10935,8 @@ ACTION n° 02 : Fonction de contrôle
 
 Cette action regroupe les effectifs du contrôle général des armées (CGA), civils et militaires, dont les membres du corps du CGA. L'effectif plafond du contrôle général des armées représente 198 ETPT dont 113 militaires. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p310-t366 pages=310 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11237,7 +10956,7 @@ L’action 2 est concernée par un transfert sortant de 0,02 M€ à destination
 Ces crédits doivent permettre au CGA d’accomplir sa mission de contrôle et de s’acquitter, depuis 2011, de sa responsabilité en matière de sécurité et d’environnement, avec le rattachement de l’inspection technique pour la prévention incendie, celui de l’inspection pour la radioprotection et l’entrée en phase active de la rédaction des plans de prévention des risques technologiques (PPRT). Ces missions nécessitent de nombreux déplacements, une formation permanente du personnel chargé d’effectuer les contrôles et le maintien à jour de la documentation.
 
 <!-- tableau id=p310-t694 pages=310 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE | CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11262,10 +10981,8 @@ Autorisations d'engagement et crédits de paiement (en €)
 
 - Mobilité des personnels Cette catégorie comprend les dépenses liées aux changements de résidence. Pour 2012, aucune dépense n’est prévue sur ce poste. COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 2
-
 <!-- tableau id=p311-t743 pages=311 -->
-SYNTHESE ACTION 2
+- **Titre** : SYNTHESE ACTION 2
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11276,10 +10993,8 @@ SYNTHESE ACTION 2
 <!-- p. 312 -->
 <!-- entete-page: 312 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p312-t164 pages=312 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11290,10 +11005,8 @@ SYNTHESE ACTION 2
 |  | Somme des engagements 2,74 |  |  | Somme des paiements 2,74 |  |  |  |  |  |
 <!-- /tableau -->
 
-### ACTION n° 03 : Gestion centrale et organismes extérieurs
-
 <!-- tableau id=p312-t334 pages=312 -->
-ACTION n° 03 : Gestion centrale et organismes extérieurs
+- **Titre** : ACTION n° 03 : Gestion centrale et organismes extérieurs
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11305,10 +11018,8 @@ ACTION n° 03 : Gestion centrale et organismes extérieurs
 
 Cette action regroupe les effectifs du secrétariat général pour l'administration (SGA), dont ceux des centres ministériels de gestion (CMG), et des organismes qui lui sont rattachés, à l'exception des effectifs de l’action sociale (action 6 du programme 212), du service d’infrastructure de la Défense (SID, action 4 du programme 212), du service historique de la Défense (SHD, action 8 du programme 212), de la direction du service national (DSN, action 1 du programme 167). Y sont en outre rattachés les effectifs civils et militaires de la délégation aux affaires stratégiques (DAS). L'effectif de l’action 3 est de 4 544 ETPT dont 3 972 civils (767 dans les CMG). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p312-t613 pages=312 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11316,10 +11027,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 42 681 156 | 42 681 156 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p312-t713 pages=312 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11329,10 +11038,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 313 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 313 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p313-t150 pages=313 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11389,7 +11096,7 @@ précédemment soutenus par le SPAC, regroupés au Fort d’Issy-les-Moulineaux.
 ### OPERATION STRATEGIQUE : ADM (AUTRES DÉPENSES DU MINISTÈRE)
 
 <!-- tableau id=p314-t334 pages=314 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11486,7 +11193,7 @@ Ces crédits ont pour finalité le financement des dépenses de fonctionnement d
 ### OPERATION STRATEGIQUE : ADM (AUTRES DÉPENSES DU MINISTÈRE)
 
 <!-- tableau id=p317-t161 pages=317 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11496,10 +11203,8 @@ Autorisations d'engagement et crédits de paiement (en €)
 
 Le financement des activités « cœur de métier » des CMG se répartit entre les frais de déplacement (0,47 M€), les abonnements (0,03 M€) et les locations (salles de réunion et de concours notamment pour 0,11 M€). COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 3
-
 <!-- tableau id=p317-t373 pages=317 -->
-SYNTHESE ACTION 3
+- **Titre** : SYNTHESE ACTION 3
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11507,10 +11212,8 @@ SYNTHESE ACTION 3
 | Total | 202,06 | 2,71 |  | 204,77 | 257,04 | 2,71 | 2,64 | 262,38 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p317-t536 pages=317 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11524,10 +11227,8 @@ SYNTHESE ACTION 3
 <!-- p. 318 -->
 <!-- entete-page: 318 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 04 : Politique immobilière
-
 <!-- tableau id=p318-t151 pages=318 -->
-ACTION n° 04 : Politique immobilière
+- **Titre** : ACTION n° 04 : Politique immobilière
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11542,7 +11243,7 @@ ACTION n° 04 : Politique immobilière
 Catégorie Autorisations d’engagement
 
 <!-- tableau id=p318-t311 pages=318 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 |  |  |  |
 | --- | --- | --- |
@@ -11617,7 +11318,7 @@ Les dépenses de réalisation de logements familiaux Elles comprennent les const
 L’année 2012 permettra l’achèvement des travaux de construction de logements familiaux outre-mer et en Afrique engagés en 2011. Les opérations concernées sont d’un montant supérieur à 1,5 M€
 
 <!-- tableau id=p320-t541 pages=320 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par OP/OB/activité est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par OP/OB/activité est la suivante :
 
 | OP/OB | Prévisions de crédits 2012 AE = CP |
 | --- | --- |
@@ -11689,7 +11390,7 @@ Dans le cadre de la mise en œuvre de la politique immobilière du ministère de
 Le budget de fonctionnement du SID hors titre 2 augmente de 1,57 M€ par rapport au PAP 2011 ce qui établit un budget global de 12,26 M€. Cette hausse résulte notamment des transferts inter-programmes.
 
 <!-- tableau id=p322-t321 pages=322 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11827,7 +11528,7 @@ Longue (4,5 M€ de CP) ;
 - le financement de la première tranche de travaux de réhabilitation des bâtiments d'habitation du fort de Crozon
 
 <!-- tableau id=p325-t632 pages=325 -->
-(2,6 M€ de CP). Pour le reste, il s'agit de diverses petites opérations d'entretien et de maintenance lourde. Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : (2,6 M€ de CP). Pour le reste, il s'agit de diverses petites opérations d'entretien et de maintenance lourde. Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -11845,7 +11546,7 @@ L’opération stratégique « Infrastructures de défense » comprend les créd
 <!-- entete-page: 326 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p326-t150 pages=326 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -11880,7 +11581,7 @@ Autorisations d'engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p326-t630 pages=326-327 -->
-Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -11909,7 +11610,7 @@ Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 327 -->
 
 <!-- tableau id=p327-t336 pages=327 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par OB/activité est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par OB/activité est la suivante :
 
 | OP/OB/activité | Prévisions de crédits 2012 AE = CP |
 | --- | --- |
@@ -12003,7 +11704,7 @@ La société DCNS est le concepteur du navire, l’opérateur industriel des zon
 <!-- entete-page: 330 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p330-t157 pages=330 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Evénements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -12018,7 +11719,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p330-t346 pages=330 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12026,7 +11727,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p330-t451 pages=330 -->
-5.2 – Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 – Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12034,7 +11735,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p330-t525 pages=330 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Libellé | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12100,7 +11801,7 @@ Avec la rénovation et le renforcement de ses aires aéronautiques, la base aér
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p332-t149 pages=332 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Evénements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -12117,7 +11818,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le retard dans la livraison du centre de formation s'explique par un décalage de la livraison des simulateurs et par une actualisation de l'expression de besoins.
 
 <!-- tableau id=p332-t386 pages=332 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12125,7 +11826,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p332-t478 pages=332 -->
-5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12133,7 +11834,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p332-t555 pages=332 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Libellé | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12193,7 +11894,7 @@ Les marchés de travaux sont lancés selon un allotissement optimisé en fonctio
 <!-- entete-page: 334 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p334-t179 pages=334 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12201,7 +11902,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p334-t270 pages=334 -->
-5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12209,7 +11910,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p334-t348 pages=334 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Libellé | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12334,7 +12035,7 @@ Pour la BA 118 de Mont-de-Marsan :
 <!-- /tableau -->
 
 <!-- tableau id=p336-t488 pages=336 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12342,7 +12043,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p336-t580 pages=336 -->
-5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12350,7 +12051,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p336-t668 pages=336 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Libellé | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12411,7 +12112,7 @@ Les principales opérations d’infrastructure (bâtiment de maintenance et de r
 Opérations Evénements Dates Références initiales livraison des hélicoptères site de Phalsbourg 2013 2013 NH 90 livraison des hélicoptères site de Pau 2016 2016
 
 <!-- tableau id=p338-t611 pages=338 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12419,7 +12120,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p338-t703 pages=338 -->
-5.2 - Tableau du suivi des autorisations d’engagement sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau du suivi des autorisations d’engagement sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12430,7 +12131,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 339 -->
 
 <!-- tableau id=p339-t139 pages=339 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Libellé | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12493,7 +12194,7 @@ Maître d’ouvrage : EMAT Direction de programme : DCSID/SDOT/BCO Officier de p
 <!-- /tableau -->
 
 <!-- tableau id=p340-t490 pages=340 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12501,7 +12202,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p340-t570 pages=340 -->
-5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12509,7 +12210,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p340-t647 pages=340 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Libellé | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12594,7 +12295,7 @@ Les performances attendues permettront l'accueil échelonné du personnel démé
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p342-t443 pages=342 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12602,7 +12303,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p342-t522 pages=342 -->
-5.2 – Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 – Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12610,7 +12311,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p342-t597 pages=342 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Libellé | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12674,7 +12375,7 @@ La conduite d’opération et la fonction de représentant du pouvoir adjudicate
 <!-- entete-page: 344 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p344-t166 pages=344 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12682,7 +12383,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p344-t256 pages=344 -->
-5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12690,7 +12391,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p344-t346 pages=344 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau › ACT | Libellé › Rénovation des réseaux | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12743,7 +12444,7 @@ Les travaux d'infrastructure sont essentiellement liés à l’implantation d’
 <!-- /tableau -->
 
 <!-- tableau id=p345-t698 pages=345 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Prévision de crédits 2012 › Total | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12754,7 +12455,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- entete-page: 346 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p346-t139 pages=346 -->
-5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau du suivi des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total AE affectées | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12762,7 +12463,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p346-t216 pages=346 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Libellé | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12794,10 +12495,8 @@ Quatre grandes catégories d'opérations ont été retenues en 2009, qui concern
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 4
-
 <!-- tableau id=p347-t174 pages=347 -->
-SYNTHESE ACTION 4
+- **Titre** : SYNTHESE ACTION 4
 
 | OS | AE › Titre 3 | Titre 5 | Titre 6 | Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12808,10 +12507,8 @@ SYNTHESE ACTION 4
 | Total | 362,90 | 958,64 | 3,00 | 1 324,53 | 362,90 | 572,73 | 3,00 | 938,63 |
 <!-- /tableau -->
 
-### TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p347-t335 pages=347 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 
 | OS | AEANE | Affectations AE 2012 | AE engagées hors TF | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -12822,10 +12519,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 | Total | 177,94 | 685,69 | 638,85 | 1 502,48 | 1 344,04 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
-
 <!-- tableau id=p347-t468 pages=347 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (EN M€)
 
 | OS | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12850,10 +12545,8 @@ Cet échéancier prend en compte comme ressources les crédits budgétaires, les
 <!-- p. 348 -->
 <!-- entete-page: 348 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 05 : Systèmes d’information, d’administration et de gestion
-
 <!-- tableau id=p348-t147 pages=348 -->
-ACTION n° 05 : Systèmes d’information, d’administration et de gestion
+- **Titre** : ACTION n° 05 : Systèmes d’information, d’administration et de gestion
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12865,20 +12558,16 @@ ACTION n° 05 : Systèmes d’information, d’administration et de gestion
 
 L’action 5 « Systèmes d’information, d’administration et de gestion » ne comporte aucune ressource sur le titre 2 (les emplois sont financés sur l’action 3 du programme 212). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p348-t370 pages=348 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 69 314 832 | 69 314 832 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p348-t458 pages=348 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12961,7 +12650,7 @@ La structure arborescente du référentiel de l'action 5, fondée sur le POS, pe
 <!-- entete-page: 350 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p350-t239 pages=350 -->
-Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -13036,17 +12725,15 @@ MINISTERIEL) ;
 ### SYNTHESE ACTION 5
 
 <!-- tableau id=p353-t344 pages=353 -->
-AE CP
+- **Titre** : AE CP
 
 | OS | Titre 3 | Titre 5 | Titre 6 | Total | Titre 3 | Titre 5 | Titre 6 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EAC | 69,31 | 46,21 |  | 115,52 | 69,31 | 46,21 |  | 115,52 |
 <!-- /tableau -->
 
-### TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p353-t440 pages=353 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 
 | OS | AEANE | Affectations AE 2012 | AE engagées hors TF | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -13054,10 +12741,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 | Total | 9,17 |  | 115,52 | 124,69 | 124,69 |
 <!-- /tableau -->
 
-### TABLEAU DES ENGAGEMENTS ET DES PAIEMENTS
-
 <!-- tableau id=p353-t549 pages=353 -->
-TABLEAU DES ENGAGEMENTS ET DES PAIEMENTS
+- **Titre** : TABLEAU DES ENGAGEMENTS ET DES PAIEMENTS
 
 | OS | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13071,10 +12756,8 @@ TABLEAU DES ENGAGEMENTS ET DES PAIEMENTS
 <!-- p. 354 -->
 <!-- entete-page: 354 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 06 : Accompagnement de la politique des ressources humaines
-
 <!-- tableau id=p354-t151 pages=354 -->
-ACTION n° 06 : Accompagnement de la politique des ressources humaines
+- **Titre** : ACTION n° 06 : Accompagnement de la politique des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13084,20 +12767,16 @@ ACTION n° 06 : Accompagnement de la politique des ressources humaines
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p354-t290 pages=354 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 126 581 754 | 126 581 754 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p354-t377 pages=354 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13148,7 +12827,7 @@ Les crédits de l’action sociale recouvrent les dépenses suivantes :
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p355-t640 pages=355-356 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13274,7 +12953,7 @@ L'année 2012 est marquée par un transfert sortant de crédits au profit du pro
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p359-t271 pages=359 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau › OB | D i ti escrp on › Action RH pour l’insertion des personnes handicapées (*) | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13309,7 +12988,7 @@ L’OB « Formation et instruction » couvre les actions de ressources humaines 
 <!-- entete-page: 360 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p360-t150 pages=360 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus par catégorie de coûts est la suivante :
 
 |  | OB | Prévisions de crédits 2012 AE = CP |
 | --- | --- | --- |
@@ -13350,7 +13029,7 @@ La dotation allouée au titre du PLF 2012 (soit 20,30 M€) concerne la mise en 
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p361-t256 pages=361 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13401,10 +13080,8 @@ Défense Mobilité seront également réalisés pour un montant prévu de 0,16 M
 
 - Réalisation et maintien en condition des matériels techniques Cette OB concerne le centre militaire de formation professionnelle (CMFP) : 0,41 M€ (titre 5) sont dédiés à des marchés annuels d'équipement des ateliers de formation en machines-outils et 0,34 M€ (titre 3) concernent la maintenance des équipements et diverses opérations d'aménagement pédagogique des ateliers de formation. COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 6
-
 <!-- tableau id=p362-t386 pages=362 -->
-SYNTHESE ACTION 6
+- **Titre** : SYNTHESE ACTION 6
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13412,10 +13089,8 @@ SYNTHESE ACTION 6
 | Total | 126,58 | 0,51 |  | 127,09 | 126,58 | 0,51 |  | 127,09 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p362-t485 pages=362 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13426,10 +13101,8 @@ SYNTHESE ACTION 6
 |  | Somme des engagements : 266,69 |  |  | Somme des paiements : 266,69 |  |  |  |  |  |
 <!-- /tableau -->
 
-### ACTION n° 08 : Promotion et valorisation du patrimoine culturel
-
 <!-- tableau id=p362-t645 pages=362 -->
-ACTION n° 08 : Promotion et valorisation du patrimoine culturel
+- **Titre** : ACTION n° 08 : Promotion et valorisation du patrimoine culturel
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13446,10 +13119,8 @@ L’effectif plafond de l’action 8 est 735 ETPT dont 625 civils.
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p363-t197 pages=363 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13457,20 +13128,16 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 17 557 436 | 17 557 436 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p363-t294 pages=363 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Transferts aux autres collectivités | 160 000 | 160 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p363-t379 pages=363 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13501,7 +13168,7 @@ Les principales mesures de l’année sont :
 ### ASPECTS FINANCIERS
 
 <!-- tableau id=p364-t188 pages=364 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | niveau | Libellé | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13548,7 +13215,7 @@ En 2011, en partenariat avec les archives nationales et l'association des Amis d
 <!-- entete-page: 366 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p366-t152 pages=366 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus par catégorie de coûts est la suivante :
 
 |  | OP/OB/activité | Prévisions de crédits 2012 AE = CP |
 | --- | --- | --- |
@@ -13591,7 +13258,7 @@ L’écart entre les AE et les CP (0,4 M€) est lié à la première annuité d
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p367-t166 pages=367 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE | Prévision de crédits 2012 | Prévision de crédits 2012 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13652,7 +13319,7 @@ Cette OB finance la politique d’acquisition du service : archives, ouvrages et
 Ces dépenses couvrent principalement les dépenses d’habillement pour les personnels pouvant en bénéficier en raison de leur statut (100 ETP). Sont également imputées sur cette OB les dépenses liées aux décorations, à la médecine de prévention, aux analyses microbiologiques et à toute dépense liée à la sécurité des personnes. Les personnels de l’ex-BCAAM seront soutenus par la GSBdD de Pau en ce qui concerne ces dépenses particulières.
 
 <!-- tableau id=p368-t734 pages=368 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus par opération budgétaire est la suivante :
 
 |  | OB | Prévisions de crédits 2012 AE = CP |
 | --- | --- | --- |
@@ -13666,10 +13333,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 8
-
 <!-- tableau id=p369-t187 pages=369 -->
-SYNTHESE ACTION 8
+- **Titre** : SYNTHESE ACTION 8
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13677,10 +13342,8 @@ SYNTHESE ACTION 8
 | Total | 22,97 | 0,16 | 8,87 | 32,00 | 23,36 | 0,16 | 8,87 | 32,39 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p369-t320 pages=369 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13691,10 +13354,8 @@ SYNTHESE ACTION 8
 |  | Somme des engagements : 62,25 |  |  | Somme des paiements : 62,25 |  |  |  |  |  |
 <!-- /tableau -->
 
-### ACTION n° 09 : Communication
-
 <!-- tableau id=p369-t501 pages=369 -->
-ACTION n° 09 : Communication
+- **Titre** : ACTION n° 09 : Communication
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13706,10 +13367,8 @@ ACTION n° 09 : Communication
 
 L’effectif plafond de l’action 9 est de 172 ETPT dont 95 militaires. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p369-t696 pages=369 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13720,10 +13379,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 370 -->
 <!-- entete-page: 370 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p370-t154 pages=370 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13747,7 +13404,7 @@ Les principales mesures de l’année positionnées dans l’OB « Communication
 ### ASPECTS FINANCIERS
 
 <!-- tableau id=p370-t574 pages=370 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité doeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13829,10 +13486,8 @@ Les crédits de cette OB sont en baisse de 0,03 M€ par rapport au PAP 2011. Ce
 
 Ces fonds de concours proviennent des recettes liées à la revue « Armées d’aujourd’hui » (ADA) au titre des abonnements, des ventes en kiosque, des petites annonces et des recettes publicitaires. Cette ressource contribue à financer des dépenses liées à cette même revue. COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 9
-
 <!-- tableau id=p373-t475 pages=373 -->
-SYNTHESE ACTION 9
+- **Titre** : SYNTHESE ACTION 9
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13840,10 +13495,8 @@ SYNTHESE ACTION 9
 | Total | 27,41 | 0,05 |  | 27,46 | 27,41 | 0,05 |  | 27,46 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p373-t582 pages=373 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Description | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13857,10 +13510,8 @@ SYNTHESE ACTION 9
 <!-- p. 374 -->
 <!-- entete-page: 374 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 10 : Restructurations
-
 <!-- tableau id=p374-t151 pages=374 -->
-ACTION n° 10 : Restructurations
+- **Titre** : ACTION n° 10 : Restructurations
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13870,30 +13521,24 @@ ACTION n° 10 : Restructurations
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p374-t290 pages=374 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 13 082 058 | 13 082 058 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p374-t377 pages=374 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 359 180 000 | 393 000 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p374-t465 pages=374 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13938,7 +13583,7 @@ OPERATION STRATEGIQUE : ADM (AUTRES DÉPENSES DU MINISTÈRE)
 Dans le cadre du plan d'accompagnement des restructurations, l'ARD dispose d'un budget de 3,82 M€ répartis sur les OB « Accompagnement de la reconversion » (3,12 M€), « Soutien du dispositif de reconversion » (0,2 M€) et « Accompagnement de la réorientation professionnelle » (0,5 M€). 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p375-t624 pages=375 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Ni veau | D i i escrpton | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | U iéd’ nt œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13999,7 +13644,7 @@ L’opération stratégique, qui recouvre l’intégralité de cette sous-action
 <!-- /tableau -->
 
 <!-- tableau id=p377-t568 pages=377 -->
-Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -14112,7 +13757,7 @@ Cette opération stratégique comprend les crédits relatifs au volet accompagne
 ### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p380-t482 pages=380 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP |
 | --- | --- | --- | --- |
@@ -14122,10 +13767,8 @@ Autorisations d'engagement et crédits de paiement (en €)
 
 Sur les 62,35 M€ d'AE portés par l’OB « Accompagnement des restructurations », 61,35 M€ seront destinés aux entreprises, collectivités territoriales et autres collectivités, et 1 M€ à des diagnostics territoriaux ; ces crédits seront principalement engagés dans le cadre des CRSD et des PLR. COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 10
-
 <!-- tableau id=p380-t676 pages=380 -->
-SYNTHESE ACTION 10
+- **Titre** : SYNTHESE ACTION 10
 
 | Opérations stratégiques | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14137,10 +13780,8 @@ SYNTHESE ACTION 10
 <!-- p. 381 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 381 -->
 
-### TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES
-
 <!-- tableau id=p381-t135 pages=381 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES
 
 | OS | AEANE | Affectations AE 2012 | AE engagées hors TF | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -14149,10 +13790,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES
 | Total | 17,39 | 359,18 | 74,43 | 451,00 | 433,61 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
-
 <!-- tableau id=p381-t239 pages=381 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 
 | OS | Engagements › Eng restant à payer à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14171,10 +13810,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p382-t221 pages=382 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14186,10 +13823,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les crédits de subvention pour charges de service public comprennent le financement des opérateurs du programme 212 que sont le service hydrographique et océanographique de la marine (SHOM), l’établissement de communication et de production audiovisuelle de la défense (ECPAD), le musée de l’armée, le musée national de la marine et le musée de l’air et l’espace. Ils comprennent aussi le financement partiel d’opérateurs de l’État (commissariat à l’énergie atomique et aux énergies alternatives – CEA, et institut de radioprotection et de sûreté nucléaire – IRSN) au titre du soutien de missions relevant du délégué à la sûreté nucléaire et à la radioprotection pour les activités et installations intéressant la défense (DSND). CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p382-t531 pages=382 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14208,10 +13843,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- p. 383 -->
 <!-- entete-page: PLF 2012 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 383 -->
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p383-t150 pages=383 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs (3) › sous | LFI 2011 › ETP rémunérés par les opérateurs (3) › hors | LFI 2011 › ETP rémunérés par les opérateurs (3) › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs (3) › sous | PLF 2012 › ETP rémunérés par les opérateurs (3) › hors | PLF 2012 › ETP rémunérés par les opérateurs (3) › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14233,10 +13866,9 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 L'action 1 comprend principalement les crédits destinés au soutien des cabinets et organismes rattachés (dont la sous-direction des bureaux des cabinets, la direction générale des systèmes d’information et de communication, le bureau des officiers généraux, etc.) et les subventions versées au profit de certaines fondations ou associations. Cette action comprend en outre les crédits relevant du délégué à la sûreté nucléaire et à la radioprotection pour les activités et installations intéressant la défense (DSND). Ces crédits permettent notamment de rembourser à  l’Autorité de sûreté nucléaire de défense (ASND), via le CEA, les dépenses de soutien qu’elle avance au profit du DSND. Par ailleurs, à compter de 2012, cette action intègre également les crédits versés au CEA en contrepartie de son soutien à la direction déléguée du contrôle gouvernemental (DDCG) en charge de la mise en œuvre effective de la chaîne de sécurité du contrôle gouvernemental de la dissuasion nucléaire.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p384-t385 pages=384 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p384-t385 pages=384 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14250,10 +13882,8 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 385 -->
 <!-- entete-page: PLF 2012 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 385 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p385-t137 pages=385 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -14282,10 +13912,9 @@ cette activité se traduit par des coéditions de livres historiques et par la c
 
 Le contrat d’objectifs et de performance de l’ECPAD est en cours de renouvellement pour la période 2012-2014.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p385-t615 pages=385 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p385-t615 pages=385 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14302,7 +13931,7 @@ La subvention pour charges de service public est destinée à couvrir les dépen
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p386-t155 pages=386 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14319,7 +13948,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p386-t345 pages=386 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14344,8 +13973,9 @@ Enfin, les recettes propres de l’établissement ont été réduites en 2011 po
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p387-t271 pages=387 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p387-t271 pages=387 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -14354,10 +13984,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 
 Les montants liés aux conventions de ressources affectées passées ou en cours d’examen par l’établissement ne sont pas intégrés dans ce tableau. Les investissements réalisés en 2011 s’élèvent à 1 52 M€. Des crédits de 2010 évalués à 1,82 M€ seront reportés sur 2011 par décision modificative pour deux projets importants que l’établissement n’a pas pu mener en 2010. Il s’agit de la mutualisation des réseaux informatique et téléphonique grâce à la technologie internet protocole et du projet «Médiathèque de la défense 2 » destiné à terme à mettre sur Internet les images audiovisuelles de la défense.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p387-t455 pages=387 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -14373,10 +14001,9 @@ L'action 1 comprend principalement les crédits destinés au soutien des cabinet
 <!-- p. 388 -->
 <!-- entete-page: 388 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2012 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p388-t144 pages=388 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p388-t144 pages=388 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14388,10 +14015,8 @@ FINANCEMENT DE L’ÉTAT
 
 Compte tenu de l’obligation pour le ministère de la défense et des anciens combattants d’atteindre les objectifs de sûreté concernant ses activités et installations nucléaires de défense, dans le cadre de la réglementation en vigueur, le ministère participe financièrement à l’appui technique de l’IRSN au DSND en lui versant une subvention, laquelle s’élève à 3,5 M€ pour 2012.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p388-t344 pages=388 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -14407,10 +14032,9 @@ Le musée de l'air et de l'espace est un établissement public à caractère adm
 <!-- p. 389 -->
 <!-- entete-page: PLF 2012 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 389 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p389-t144 pages=389 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p389-t144 pages=389 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14425,7 +14049,7 @@ La subvention pour charges de service public 2012 du musée de l'air et de l'esp
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p389-t435 pages=389 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14442,7 +14066,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p389-t625 pages=389 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14463,18 +14087,17 @@ Budget prévisionnel 2011 : selon le budget primitif 2011 voté au conseil d'adm
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p390-t483 pages=390 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p390-t483 pages=390 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action n° 08 : Promotion et valorisation du patrimoine culturel | 5 447 | 2 008 |  | 4 100 | 11 555 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p390-t603 pages=390 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -14493,10 +14116,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 Né en 1905 de la fusion du musée de l’artillerie et du musée historique de l’armée, ce musée dispose d'un espace de 13 000 m2 à l’Hôtel national des Invalides et présente l'histoire militaire française et européenne en quatre départements : le département ancien, le département moderne, le département des deux guerres mondiales et l’Historial Charles de Gaulle. Il a la responsabilité de l’église du Dôme, qui abrite notamment le tombeau de Napoléon 1er, et de la cathédrale Saint-Louis. Ses réserves sont situées sur le plateau de Satory, près de Versailles, au sein d’une enceinte militaire. Doté du label « Musée de France », il regroupe sur un seul site l'ensemble des collections de l'histoire militaire, ce qui en fait le plus grand musée d’histoire militaire en France. Ses collections sont centrées sur l’histoire de l’armée terrestre permanente. Il est chargé d’une mission spécifique : « maintenir et développer l'esprit de défense dans la nation et contribuer à l'éveil des vocations au service des armes » (article R.3413-1 à R.3413-34 du code de la défense). Le musée de l’armée réunit de très importantes collections d’armures, armes anciennes, pièces d‘artillerie, uniformes, peintures, sculptures, figurines historiques et estampes diverses. Il achève actuellement son programme de modernisation et de rénovation baptisé ATHENA, afin de mieux répondre aux attentes des publics français et étrangers. En sa qualité d'opérateur du ministère de la défense et des anciens combattants, le musée de l'armée est rattaché à l'action 8 « Promotion et valorisation du patrimoine culturel » dont les crédits associés ont pour objectif de favoriser la transmission de l'esprit de défense en développant la politique culturelle du ministère et en communicant plus efficacement. Dans le cadre du contrat d’objectifs et de performance (COP) 2012-2014 en cours de renouvellement, le musée poursuivra en 2012 la mise en œuvre du programme de modernisation ATHENA. Ainsi devraient être entrepris les travaux nécessaires à la rénovation de l'aile « Monaco » avec la réalisation d'un centre documentaire et la seconde tranche du chantier des collections dans la perspective de leur récolement global en 2014. Ces opérations permettront au musée d'améliorer l'accessibilité des ressources iconographiques et documentaires auprès du grand public, ainsi que celui du monde scolaire et universitaire. Cette consolidation de la politique scientifique et culturelle devrait participer au développement de la fréquentation et des ressources propres. Le taux d'autofinancement est l'indicateur qui a été retenu pour mesurer la contribution du musée à la valorisation du patrimoine et la politique culturelle de la défense. Par ailleurs, le contrat d'objectifs devrait maintenir d'autres indicateurs tels le taux de croissance des ressources propres et la fréquentation payante.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p391-t544 pages=391 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p391-t544 pages=391 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14515,7 +14137,7 @@ La subvention pour charges de service public 2012 du musée de l'armée intègre
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p392-t181 pages=392 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14532,7 +14154,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p392-t371 pages=392 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14551,18 +14173,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p393-t222 pages=393 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p393-t222 pages=393 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action n° 08 : Promotion et valorisation du patrimoine culturel | 8 904 | 5 803 |  | 2 850 | 17 557 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p393-t341 pages=393 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -14581,10 +14202,9 @@ Le musée national de la marine est un établissement public à caractère admin
 
 Dans le cadre du contrat d’objectifs et de performance (COP) 2012-2014 en cours de renouvellement, le musée poursuivra en 2012 la mise en œuvre du plan pluriannuel d'investissement avec la conduite des études de maîtrise d'œuvre d'architecte, requises par l'élaboration du projet architectural de rénovation des espaces consacrés aux collections permanentes au Palais de Chaillot. Seront également réalisées les opérations nécessaires à la préparation des travaux des bâtiments. Par ailleurs, le développement de programmes multimédia et l'intensification de la politique d'événements culturels devraient permettre d'adapter l'offre culturelle aux attentes des visiteurs. Le taux d'autofinancement est l'indicateur qui a été retenu pour mesurer la contribution du musée national de la marine à la valorisation du patrimoine et la politique culturelle de la défense. Le contrat d'objectifs devrait maintenir d'autres indicateurs tels le taux de croissance des ressources propres et la fréquentation globale et payante.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p394-t279 pages=394 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p394-t279 pages=394 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14600,7 +14220,7 @@ La subvention pour charges de service public 2012 du musée de la marine intègr
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p394-t594 pages=394 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14620,7 +14240,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2012 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 395 -->
 
 <!-- tableau id=p395-t131 pages=395 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14636,18 +14256,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p395-t587 pages=395 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p395-t587 pages=395 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action n° 08 : Promotion et valorisation du patrimoine culturel | 4 610 | 2 699 |  | 2 770 | 10 079 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p395-t681 pages=395 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -14676,10 +14295,9 @@ Les principaux objectifs et indicateurs de l’opérateur qui concourent à la r
 
 - Mission de soutien des politiques publiques maritimes et littorales. L'objectif général poursuivi est de construire, sur la base des outils et méthodes développés pour les deux premières missions, une offre reconnue et pérenne des données les plus partagées sous forme de produits et services aisément accessibles, utilisables et bénéficiant d'un entretien régulier. Les directives européennes (dont Inspire, Stratégie pour le milieu marin), et les orientations nationales (construction avec l'Institut géographique national (IGN) du référentiel littoral demandé par le comité interministériel de la mer en 2003, aires marines protégées, lieux de refuge) confortent cette nécessité de disposer d'une connaissance physique validée, réutilisable et entretenue.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p396-t705 pages=396 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p396-t705 pages=396 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14696,7 +14314,7 @@ Depuis 2010, le SHOM dispose d’une dotation d’un million d’euros en qualit
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p397-t202 pages=397 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14713,7 +14331,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p397-t392 pages=397 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -14744,8 +14362,9 @@ avec une participation de fonds européens et du conseil régional de Bretagne ;
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p398-t405 pages=398 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p398-t405 pages=398 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -14758,10 +14377,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 
 Les destinations retenues sont celles figurant dans le contrat d’objectifs et de performance (COP) 2010-2012.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p398-t572 pages=398 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -14894,10 +14511,8 @@ GENDARMERIE NATIONALE ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- p. 400 -->
 <!-- entete-page: 400 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p400-t147 pages=400 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -15185,10 +14800,8 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p409-t254 pages=409-411 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15271,10 +14884,8 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 <!-- p. 412 -->
 <!-- entete-page: 412 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p412-t254 pages=412-414 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15359,10 +14970,8 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p415-t255 pages=415-417 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15449,10 +15058,8 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 <!-- p. 418 -->
 <!-- entete-page: 418 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p418-t254 pages=418-420 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15539,10 +15146,8 @@ Dans le prolongement des actions d’autres programmes, en particulier le progra
 <!-- p. 421 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 421 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p421-t237 pages=421 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -15566,10 +15171,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p422-t236 pages=422 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -15985,7 +15588,7 @@ Explications sur la construction de l'indicateur : l’indicateur s’appuie sur
 ### INDICATEUR 1.2 : Indice de préservation des opérations autres que principales
 
 <!-- tableau id=p433-t148 pages=433 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15999,7 +15602,7 @@ Explications sur la construction de l'indicateur : l’indicateur compare le rat
 ### INDICATEUR 1.3 : Evolution annuelle moyenne des délais de réalisation des opérations d’armement principales
 
 <!-- tableau id=p433-t338 pages=433 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16013,7 +15616,7 @@ Explications sur la construction de l'indicateur : sur la gestion considérée, 
 ### INDICATEUR 1.4 : Taux moyen de réalisation des performances techniques des opérations d’armement principales
 
 <!-- tableau id=p433-t568 pages=433 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16030,7 +15633,7 @@ Explications sur la construction de l'indicateur : cet indicateur traduit l'évo
 ### INDICATEUR 1.5 : Taux de réalisation des livraisons valorisées
 
 <!-- tableau id=p434-t148 pages=434 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16050,7 +15653,7 @@ Pour atteindre cet objectif, le ministère de la défense fait porter ses effort
 ### INDICATEUR 2.1 : Efficience du processus de paiement
 
 <!-- tableau id=p434-t467 pages=434 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16086,10 +15689,8 @@ Explications sur la construction de l'indicateur : l’indicateur permet d'ident
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p436-t221 pages=436-438 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16169,10 +15770,8 @@ Explications sur la construction de l'indicateur : l’indicateur permet d'ident
 <!-- p. 438 -->
 <!-- entete-page: 438 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p438-t589 pages=438 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -16199,10 +15798,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 3 661 931 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p439-t236 pages=439 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p439-t236 pages=439 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16219,10 +15817,8 @@ DÉPENSES DE PERSONNEL
 
 Le schéma d'emplois est présenté en ETP et hors transferts ; a contrario le solde des entrées / sorties du programme 144 intègre les transferts. Les entrées prévues cumulent les recrutements et les autres entrées. De même, les sorties prévues regroupent les départs définitifs et l’ensemble des autres sorties. En ce qui concerne le personnel civil, les primo-recrutements retranscrits correspondent aux recrutements de contractuels et aux recrutements issus de concours externes directs (hors écoles). A contrario, sont exclus de cette catégorie les recrutements effectués par la procédure prévue à l’article L4139-1 à 4 du code de la défense et les recrutements via les écoles (ENA et IRA) quel que soit le concours passé par les lauréats recrutés.
 
-### SCHEMA D'EMPLOI
-
 <!-- tableau id=p439-t608 pages=439 -->
-SCHEMA D'EMPLOI
+- **Titre** : SCHEMA D'EMPLOI
 
 | Catégories | Effectifs exprimés en ETPT › PMEA 2012 | Effectifs exprimés en ETPT › Hors titre 2 du programme | Effectifs exprimés en ETPT › Titre 2 | Crédits demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -16285,10 +15881,8 @@ Les flux retranscrits ci-après s'appuient sur les prévisions issues de l'annui
 <!-- p. 441 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 441 -->
 
-### 1 - Prévisions de sorties en 2012
-
 <!-- tableau id=p441-t131 pages=441 -->
-1 - Prévisions de sorties en 2012
+- **Titre** : 1 - Prévisions de sorties en 2012
 
 | Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › PAP 2012 | Total › PAP 2011 | Total › PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16338,10 +15932,8 @@ Les prévisions d'entrées doublent par rapport à celles du PAP 2011. Cette sit
 
 ### COÛTS MOYENS PRÉVISIONNELS
 
-### 1 - Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2012
-
 <!-- tableau id=p442-t161 pages=442 -->
-1 - Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2012
+- **Titre** : 1 - Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2012
 
 | € | Catégorie 21 Rémunération et indemnités | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (1) | Coût moyen per capita 2012 | Coût moyen hors pensions per capita 2012 | Rappel du coût moyen hors pensions per capita du PAP 2011 (2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16363,10 +15955,8 @@ Les prévisions d'entrées doublent par rapport à celles du PAP 2011. Cette sit
 
 Au niveau ministériel, le GVT solde est de – 47 M€.
 
-### REFERENTIEL D’ACTIVITE
-
 <!-- tableau id=p442-t490 pages=442-444 -->
-REFERENTIEL D’ACTIVITE
+- **Titre** : REFERENTIEL D’ACTIVITE
 
 | OPERATION STRATEGIQUE (OS) | OPERATION PROGRAMMEE (OP) | OPERATION BUDGETAIRE (OB) | ACTIVITE | PAP 2011 | PAP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -16453,10 +16043,8 @@ Outre les besoins inhérents à la mobilité « ordinaire », ces mesures ont é
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p445-t646 pages=445 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 |  | Service | ETPT |
 | --- | --- | --- |
@@ -16476,10 +16064,8 @@ Ce tableau correspond au seul PMEA T2.
 
 Les périmètres d'administration centrale (définis par le décret modifié n°2000-1178 du 4 décembre 2000) et de l'étranger (personnel permanent à l'étranger – attachés de défense et unités pré positionnées) du ministère de la défense et des anciens combattants ne correspondent à aucun budget opérationnel de programme (BOP), ni même à une action/sous action. Dès lors, la détermination d’un plafond ministériel d’emplois autorisés (PMEA) sur ces deux périmètres ne peut être qu’indicative et résulte d’un suivi manuel.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p446-t245 pages=446 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -16494,10 +16080,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Ce tableau correspond au PMEA 2012.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p446-t444 pages=446 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -16532,10 +16116,8 @@ Ce tableau correspond au PMEA 2012.
 <!-- p. 447 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 447 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p447-t135 pages=447 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -16550,7 +16132,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p447-t301 pages=447 -->
-(1) y compris charges sociales hors CAS Pensions.
+- **Titre** : (1) y compris charges sociales hors CAS Pensions.
 
 | € | Coûts entrants | Coûts entrants | Coûts entrants | Coûts sortants | Coûts sortants | Coûts sortants |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16567,10 +16149,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts entrants ne comprennent pas uniquement les primo-recrutés au ministère, de même que les coûts sortants ne recouvrent pas seulement les départs en fin de carrière. C‘est pourquoi les coûts sortants peuvent être inférieurs aux coûts moyens du même programme. Ces coûts diffèrent des coûts GVT, qui n'intègrent pas l'impact des mesures générales et catégorielles.
 
-### MESURES GÉNÉRALES
-
 <!-- tableau id=p447-t572 pages=447 -->
-MESURES GÉNÉRALES
+- **Titre** : MESURES GÉNÉRALES
 
 | Mesures générales | Prévision 2012 |
 | --- | --- |
@@ -16582,10 +16162,8 @@ MESURES GÉNÉRALES
 <!-- p. 448 -->
 <!-- entete-page: 448 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p448-t135 pages=448 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16617,10 +16195,8 @@ Enfin, l’année 2012 permettra la poursuite de la mise en œuvre des recommand
 <!-- p. 449 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 449 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p449-t150 pages=449 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -16646,10 +16222,8 @@ La subvention d'équilibre au fonds spécial des pensions des ouvriers des étab
 
 - 2,05 M€ au Fonds national d’aide au logement (FNAL), - 22,58 M€ à la Caisse nationale d’allocations familiales pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %).
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p449-t577 pages=449 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -16706,7 +16280,7 @@ PEM 56,6 %
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 451 -->
 
 <!-- tableau id=p451-t127 pages=451 -->
-AE (M€) CP (M€)
+- **Titre** : AE (M€) CP (M€)
 
 | Opérations stratégiques | Titre 3 | Titre 5 | Titre 6 | Total | Titre 3 | Titre 5 | Titre 6 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16734,10 +16308,8 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- p. 452 -->
 <!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p452-t173 pages=452 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -16763,9 +16335,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 6 971 980 015 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 29 984 173 652 |
 | + |  | 29 984 173 652 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L'échéancier ci-dessus aboutit à une estimation maximale du reste à payer à fin 2012. En effet, celui-ci prend pour hypothèse que toutes les AE disponibles en 2011 (case 1) et demandées pour 2012 (case 4) seraient engagées. Or, une partie de ces AE sont simplement affectées sans pour autant donner lieu à engagement. Par ailleurs, l’échéancier exclut les recettes exceptionnelles attendues, les reports prévisionnels et l’optimisation des paiements en 2011 comme en 2012 ainsi que les fonds de concours et les attributions de produits en 2012.
 
@@ -16774,10 +16346,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 06 : Dissuasion
-
 <!-- tableau id=p453-t207 pages=453 -->
-ACTION n° 06 : Dissuasion
+- **Titre** : ACTION n° 06 : Dissuasion
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -16785,20 +16355,16 @@ ACTION n° 06 : Dissuasion
 | Crédits de paiement |  | 2 666 579 021 | 2 666 579 021 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p453-t303 pages=453 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 427 033 297 | 379 742 835 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p453-t391 pages=453 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16808,7 +16374,7 @@ DÉPENSES D’INVESTISSEMENT
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p453-t500 pages=453 -->
-SYNTHESE ACTION 6
+- **Titre** : SYNTHESE ACTION 6
 
 | Opération stratégique | Titre 3 | AE (M€) › Titre 5 Titre 6 |  | Total | Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16819,7 +16385,7 @@ SYNTHESE ACTION 6
 <!-- /tableau -->
 
 <!-- tableau id=p453-t675 pages=453 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE
 
 | Opération stratégique | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16842,7 +16408,7 @@ SYNTHESE ACTION 6
 I - BESOINS OPERATIONNELS 1.1 - Nature
 
 <!-- tableau id=p454-t327 pages=454 -->
-Cette sous-action regroupe les travaux et opérations visant à assurer la crédibilité technique de la dissuasion en renouvelant les sous-marins nucléaires lanceurs d’engins. 1.2 - Cible
+- **Titre** : Cette sous-action regroupe les travaux et opérations visant à assurer la crédibilité technique de la dissuasion en renouvelant les sous-marins nucléaires lanceurs d’engins. 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16883,7 +16449,7 @@ Le maître d'œuvre industriel est DCNS. Les entreprises représentant au moins 
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 455 -->
 
 <!-- tableau id=p455-t137 pages=455 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16893,7 +16459,7 @@ Le maître d'œuvre industriel est DCNS. Les entreprises représentant au moins 
 <!-- /tableau -->
 
 <!-- tableau id=p455-t255 pages=455 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16903,7 +16469,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p455-t398 pages=455 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 |
 | --- | --- | --- | --- |
@@ -16917,7 +16483,7 @@ Total Engagements 2012
 2,90 2,90
 
 <!-- tableau id=p455-t502 pages=455 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16970,7 +16536,7 @@ Le concept de la TNO a été validé lors des dernières campagnes d’essais et
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p457-t161 pages=457 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16982,7 +16548,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p457-t289 pages=457 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16995,7 +16561,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p457-t444 pages=457 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | AE | CP |
 | --- | --- | --- | --- |
@@ -17004,7 +16570,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p457-t557 pages=457 -->
-5.2 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.2 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 |  | Engagements › Eng 2011 | Engagements › Eng 2012 |  | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17054,7 +16620,7 @@ Maîtrise d'œuvre DCNS avec sous-traitance à la société CNIM.
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p459-t161 pages=459 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17067,7 +16633,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p459-t320 pages=459 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17086,7 +16652,7 @@ Les données portent sur la réalisation des adaptations et ne retracent pas les
 <!-- /tableau -->
 
 <!-- tableau id=p459-t536 pages=459 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -17096,7 +16662,7 @@ Les données portent sur la réalisation des adaptations et ne retracent pas les
 <!-- /tableau -->
 
 <!-- tableau id=p459-t618 pages=459 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17159,7 +16725,7 @@ Mirage 2000N K3 Première capacité opérationnelle significative Mirage 2000N K
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 461 -->
 
 <!-- tableau id=p461-t137 pages=461 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17168,7 +16734,7 @@ Mirage 2000N K3 Première capacité opérationnelle significative Mirage 2000N K
 <!-- /tableau -->
 
 <!-- tableau id=p461-t286 pages=461 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17178,7 +16744,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p461-t399 pages=461 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -17188,7 +16754,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p461-t499 pages=461 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17235,7 +16801,7 @@ Maître d'œuvre industriel : MBDA France. Principaux sous-traitants et coopéra
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p463-t161 pages=463 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17247,7 +16813,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p463-t271 pages=463 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17256,7 +16822,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p463-t405 pages=463 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17265,7 +16831,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p463-t515 pages=463 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -17274,7 +16840,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p463-t607 pages=463 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17307,7 +16873,7 @@ La sous-action concerne le programme « Simulation » conduit par le commissaria
 Les travaux sont confiés au CEA/DAM. IV – ASPECTS FINANCIERS
 
 <!-- tableau id=p464-t539 pages=464 -->
-4.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : 4.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total |
 | --- | --- | --- | --- |
@@ -17322,7 +16888,7 @@ CP
 OB 647 690 440
 
 <!-- tableau id=p464-t668 pages=464 -->
-4.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€) Sans objet. 4.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 4.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€) Sans objet. 4.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17386,7 +16952,7 @@ Le maintien en état de vol des C-135 jusqu'à leur retrait de service, en atten
 Pour les infrastructures dédiées à la composante aéroportée, les travaux sont réalisés sous maîtrise d’ouvrage du service d’infrastructure de la défense. Pour le domaine de la composante océanique, les industriels concernés sont principalement les sociétés Astrium-ST et DCNS. Les travaux relevant des techniques nucléaires sont confiés au CEA/DAM. Les travaux de rénovation des C135 sont réalisés pour la phase 1 par SABENA Technics et pour la phase 2 par Air France Industries. IV – ASPECTS FINANCIERS
 
 <!-- tableau id=p466-t291 pages=466 -->
-4.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : 4.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17398,7 +16964,7 @@ Pour les infrastructures dédiées à la composante aéroportée, les travaux so
 <!-- /tableau -->
 
 <!-- tableau id=p466-t415 pages=466 -->
-4.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 4.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -17409,7 +16975,7 @@ Pour les infrastructures dédiées à la composante aéroportée, les travaux so
 <!-- /tableau -->
 
 <!-- tableau id=p466-t513 pages=466 -->
-4.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 4.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17484,7 +17050,7 @@ Les performances concernent essentiellement la disponibilité opérationnelle de
 <!-- entete-page: 468 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p468-t135 pages=468 -->
-4.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 4.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17556,7 +17122,7 @@ Ineo Défense ;
 <!-- /tableau -->
 
 <!-- tableau id=p469-t491 pages=469 -->
-4.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 4.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -17565,7 +17131,7 @@ Ineo Défense ;
 <!-- /tableau -->
 
 <!-- tableau id=p469-t575 pages=469 -->
-4.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 4.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17584,10 +17150,8 @@ Les principaux engagements prévus en 2012 couvrent le maintien en condition op�
 <!-- p. 470 -->
 <!-- entete-page: 470 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 07 : Commandement et maîtrise de l’information
-
 <!-- tableau id=p470-t151 pages=470 -->
-ACTION n° 07 : Commandement et maîtrise de l’information
+- **Titre** : ACTION n° 07 : Commandement et maîtrise de l’information
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -17597,20 +17161,16 @@ ACTION n° 07 : Commandement et maîtrise de l’information
 
 ### EFFECTIFS
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p470-t299 pages=470 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 460 117 606 | 121 922 525 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p470-t387 pages=470 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17620,7 +17180,7 @@ DÉPENSES D’INVESTISSEMENT
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p470-t538 pages=470 -->
-SYNTHESE ACTION 7
+- **Titre** : SYNTHESE ACTION 7
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17641,7 +17201,7 @@ SYNTHESE ACTION 7
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 471 -->
 
 <!-- tableau id=p471-t161 pages=471 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE
 
 | Opération stratégique | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17668,7 +17228,7 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Le SCCOA dote les forces d'une capacité 
 #### 1.2 - Cible
 
 <!-- tableau id=p471-t696 pages=471 -->
-Etape 3
+- **Titre** : Etape 3
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17682,7 +17242,7 @@ Etape 3
 <!-- entete-page: 472 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p472-t126 pages=472 -->
-Etape 4 phase 1
+- **Titre** : Etape 4 phase 1
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17741,7 +17301,7 @@ Maîtrise d'œuvre système SCCOA : groupement industriel (Thales, CASSIDIAN, CS
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 473 -->
 
 <!-- tableau id=p473-t165 pages=473 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17782,7 +17342,7 @@ L’évolution des calendriers de mise en service des derniers sites CLA 2000 et
 <!-- /tableau -->
 
 <!-- tableau id=p473-t608 pages=473 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17793,7 +17353,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p473-t714 pages=473 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -17806,7 +17366,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- entete-page: 474 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p474-t139 pages=474 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17891,7 +17451,7 @@ L’évolution du calendrier de l’opération SI TERRE résulte des travaux de 
 <!-- entete-page: 476 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p476-t152 pages=476 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17901,7 +17461,7 @@ L’évolution du calendrier de l’opération SI TERRE résulte des travaux de 
 <!-- /tableau -->
 
 <!-- tableau id=p476-t274 pages=476 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17911,7 +17471,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p476-t401 pages=476 -->
-5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -17920,7 +17480,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p476-t500 pages=476 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17995,7 +17555,7 @@ La maîtrise d'œuvre du développement est assurée par THALES avec DCNS et CAP
 <!-- /tableau -->
 
 <!-- tableau id=p478-t446 pages=478 -->
-La modification des échéances de livraison des sites est due notamment à l’évolution de la cible. 4.2 - Echéancier commandes-livraisons
+- **Titre** : La modification des échéances de livraison des sites est due notamment à l’évolution de la cible. 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18007,7 +17567,7 @@ La modification des échéances de livraison des sites est due notamment à l’
 <!-- /tableau -->
 
 <!-- tableau id=p478-t603 pages=478 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18016,7 +17576,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p478-t706 pages=478 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -18028,7 +17588,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 479 -->
 
 <!-- tableau id=p479-t139 pages=479 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18072,7 +17632,7 @@ La production des données géographiques dites « TopoBase Defense » est confi
 #### GEODE 4D
 
 <!-- tableau id=p480-t661 pages=480 -->
-La stratégie d’acquisition de l’opération sera arrêtée à l’issue du stade d’orientation. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : La stratégie d’acquisition de l’opération sera arrêtée à l’issue du stade d’orientation. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18089,7 +17649,7 @@ Le décalage de la livraison Kheper résulte d’un retard industriel sur la ré
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 481 -->
 
 <!-- tableau id=p481-t152 pages=481 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18098,7 +17658,7 @@ Le décalage de la livraison Kheper résulte d’un retard industriel sur la ré
 <!-- /tableau -->
 
 <!-- tableau id=p481-t301 pages=481 -->
-L’échéancier commandes-livraisons du programme GEODE 4D sera défini à l’issue du stade d’élaboration. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : L’échéancier commandes-livraisons du programme GEODE 4D sera défini à l’issue du stade d’élaboration. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18107,7 +17667,7 @@ L’échéancier commandes-livraisons du programme GEODE 4D sera défini à l’
 <!-- /tableau -->
 
 <!-- tableau id=p481-t417 pages=481 -->
-5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -18116,7 +17676,7 @@ L’échéancier commandes-livraisons du programme GEODE 4D sera défini à l’
 <!-- /tableau -->
 
 <!-- tableau id=p481-t516 pages=481 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18163,7 +17723,7 @@ PSP) pour le commandement interarmées et les systèmes SCIPIO et CENTAURE pour 
 #### 3.2 – Aspects industriels et commerciaux
 
 <!-- tableau id=p482-t732 pages=482 -->
-La stratégie d’acquisition de l’opération OMEGA sera définie à l’issue du stade d’orientation. IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : La stratégie d’acquisition de l’opération OMEGA sera définie à l’issue du stade d’orientation. IV – CALENDRIER – DATES CLES – ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événement | Date | Référence initiale |
 | --- | --- | --- | --- |
@@ -18176,7 +17736,7 @@ La stratégie d’acquisition de l’opération OMEGA sera définie à l’issue
 #### 4.2 – Echéancier commandes-livraisons
 
 <!-- tableau id=p483-t230 pages=483 -->
-La cible et l’échéancier commandes-livraisons seront établis à l’issue du stade d’élaboration. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : La cible et l’échéancier commandes-livraisons seront établis à l’issue du stade d’élaboration. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18186,7 +17746,7 @@ La cible et l’échéancier commandes-livraisons seront établis à l’issue d
 <!-- /tableau -->
 
 <!-- tableau id=p483-t347 pages=483 -->
-5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -18195,7 +17755,7 @@ La cible et l’échéancier commandes-livraisons seront établis à l’issue d
 <!-- /tableau -->
 
 <!-- tableau id=p483-t433 pages=483 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 |  | Engagements › Eng 2011 |  | Engagements › Eng 2012 |  | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18279,7 +17839,7 @@ Le calendrier de réalisation sera consolidé avec le lancement du stade de réa
 #### 4.2 - Echéancier commandes-livraisons
 
 <!-- tableau id=p485-t447 pages=485 -->
-L’échéancier des commandes et livraisons sera déterminé lors du stade d’élaboration. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : L’échéancier des commandes et livraisons sera déterminé lors du stade d’élaboration. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18288,7 +17848,7 @@ L’échéancier des commandes et livraisons sera déterminé lors du stade d’
 <!-- /tableau -->
 
 <!-- tableau id=p485-t549 pages=485 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -18297,7 +17857,7 @@ L’échéancier des commandes et livraisons sera déterminé lors du stade d’
 <!-- /tableau -->
 
 <!-- tableau id=p485-t635 pages=485 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18380,7 +17940,7 @@ Segment spatial : maîtrise d'œuvre industrielle assurée par Thales Alenia Spa
 <!-- /tableau -->
 
 <!-- tableau id=p487-t670 pages=487 -->
-Le calendrier est cohérent avec la LPM 2009-2014. 4.2 - Echéancier commandes-livraisons
+- **Titre** : Le calendrier est cohérent avec la LPM 2009-2014. 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18396,7 +17956,7 @@ Le calendrier est cohérent avec la LPM 2009-2014. 4.2 - Echéancier commandes-l
 <!-- entete-page: 488 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p488-t178 pages=488 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18406,7 +17966,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p488-t310 pages=488 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -18415,7 +17975,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p488-t410 pages=488 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 |  | Engagements › Eng 2012 |  | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18472,7 +18032,7 @@ Maître d’œuvre industriel : THALES Communications SA
 <!-- entete-page: 490 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p490-t165 pages=490 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opération | Événement | Date | Référence initiale |
 | --- | --- | --- | --- |
@@ -18492,7 +18052,7 @@ La réorientation de la démarche de réalisation des SIOC de l’armée de terr
 <!-- /tableau -->
 
 <!-- tableau id=p490-t452 pages=490 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18501,7 +18061,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p490-t552 pages=490 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -18510,7 +18070,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p490-t635 pages=490 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18539,7 +18099,7 @@ Cette sous-action regroupe l’ensemble des opérations du domaine « communicat
 L’amélioration de la capacité d’échanges opérationnels pour tous les acteurs de la Défense passe par la généralisation de la mise en réseau et l’augmentation de l’interopérabilité. Les systèmes objet de cette sous-action y contribuent. Ils concernent aussi bien les moyens de communication d’infrastructure et de théâtre que les moyens d’élongation et de desserte.
 
 <!-- tableau id=p491-t492 pages=491 -->
-L’opération PR4G VS4-IP, initialement suivie au titre de la sous-action n°34 a été intégrée à cette sous-action au titre du PAP 2012. 1.2 - Cible
+- **Titre** : L’opération PR4G VS4-IP, initialement suivie au titre de la sous-action n°34 a été intégrée à cette sous-action au titre du PAP 2012. 1.2 - Cible
 
 | Matériel | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18626,7 +18186,7 @@ La maîtrise d’œuvre industrielle de l’opération ASTRIDE a été confiée 
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 495 -->
 
 <!-- tableau id=p495-t165 pages=495 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opération | Événements | Dates | Référence initiales |
 | --- | --- | --- | --- |
@@ -18715,7 +18275,7 @@ SSI : prise en compte uniquement des commandes-livraisons financées par le prog
 <!-- /tableau -->
 
 <!-- tableau id=p496-t545 pages=496 -->
-5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -18737,7 +18297,7 @@ SSI : prise en compte uniquement des commandes-livraisons financées par le prog
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 497 -->
 
 <!-- tableau id=p497-t139 pages=497 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18815,7 +18375,7 @@ CONTACT fournira une famille de radios sécurisées destinées à équiper diff�
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p498-t700 pages=498 -->
-L’organisation industrielle pour la réalisation sera définie à l’issue des travaux du stade d’élaboration. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : L’organisation industrielle pour la réalisation sera définie à l’issue des travaux du stade d’élaboration. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18829,7 +18389,7 @@ L’organisation industrielle pour la réalisation sera définie à l’issue de
 #### 4.2 - Echéancier commandes-livraisons
 
 <!-- tableau id=p499-t256 pages=499 -->
-Les cibles CONTACT seront définies à l’issue du stade d’élaboration. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : Les cibles CONTACT seront définies à l’issue du stade d’élaboration. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18838,7 +18398,7 @@ Les cibles CONTACT seront définies à l’issue du stade d’élaboration. V �
 <!-- /tableau -->
 
 <!-- tableau id=p499-t372 pages=499 -->
-5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -18847,7 +18407,7 @@ Les cibles CONTACT seront définies à l’issue du stade d’élaboration. V �
 <!-- /tableau -->
 
 <!-- tableau id=p499-t471 pages=499 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18917,7 +18477,7 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Cette sous-action regroupe les affaires p
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 501 -->
 
 <!-- tableau id=p501-t139 pages=501 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels › HELIOS II › SSO | Initiale › 2 satellites › 3 segments sol, 66 stations d’exploitation | Actuelle › 2 satellites › 3 segments sol, 82 stations d’exploitation et 1 système de fédération | Raison de la modification › Mise en cohérence avec les travaux de programmation |
 | --- | --- | --- | --- |
@@ -19050,7 +18610,7 @@ La rénovation du système de communications a été confiée à Air France Indu
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 505 -->
 
 <!-- tableau id=p505-t165 pages=505 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19147,7 +18707,7 @@ La livraison du segment sol Pléiades du programme SSO a été reportée suite a
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 507 -->
 
 <!-- tableau id=p507-t131 pages=507 -->
-5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -19167,7 +18727,7 @@ La livraison du segment sol Pléiades du programme SSO a été reportée suite a
 <!-- /tableau -->
 
 <!-- tableau id=p507-t370 pages=507-508 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19300,7 +18860,7 @@ L’organisation industrielle pour la réalisation des satellites optiques repos
 <!-- entete-page: 510 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p510-t139 pages=510 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19312,7 +18872,7 @@ L’organisation industrielle pour la réalisation des satellites optiques repos
 <!-- /tableau -->
 
 <!-- tableau id=p510-t304 pages=510 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19321,7 +18881,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p510-t419 pages=510 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -19330,7 +18890,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p510-t518 pages=510 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19346,10 +18906,8 @@ Les principaux engagements prévus en 2012 portent sur la réalisation du segmen
 <!-- p. 511 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 511 -->
 
-### ACTION n° 08 : Projection - mobilité - soutien
-
 <!-- tableau id=p511-t151 pages=511 -->
-ACTION n° 08 : Projection - mobilité - soutien
+- **Titre** : ACTION n° 08 : Projection - mobilité - soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -19366,7 +18924,7 @@ ACTION n° 08 : Projection - mobilité - soutien
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p511-t543 pages=511 -->
-SYNTHESE ACTION 8
+- **Titre** : SYNTHESE ACTION 8
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19387,7 +18945,7 @@ SYNTHESE ACTION 8
 <!-- entete-page: 512 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p512-t161 pages=512 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE
 
 | Opération stratégique | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19433,7 +18991,7 @@ La réalisation du programme, selon une approche de type commercial, est confié
 Un avenant au contrat d’acquisition de 2003, définissant de nouvelles conditions pour la poursuite du programme, a été signé le 7 avril 2011.
 
 <!-- tableau id=p513-t489 pages=513 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19448,7 +19006,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p513-t668 pages=513 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19461,7 +19019,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- entete-page: 514 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p514-t165 pages=514 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19470,7 +19028,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p514-t268 pages=514 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -19479,7 +19037,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p514-t354 pages=514 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19552,7 +19110,7 @@ III - DESCRIPTION TECHNIQUE 3.1 - Performances TLRA : les aéronefs sont capable
 Le contrat TLRA a été notifié à la société Ingepar (Céline Aviation et Margaux Aviation suite à la cession des parts détenues par la Caisse d’Epargne) et à la compagnie aérienne TAP. Le contrat AUG-Falcon a été notifié à la société Dassault Aviation. Le contrat AUG-Long Courrier a été notifié à la société Sabena Technics, le développement et la réalisation du système COMGOUV étant confié à la société Thales. Une coopération franco-allemande est recherchée pour la conduite des études sur le DIRCM. Le contrat CASA a été notifié à la société EADS. Le contrat EPC a été notifié à la société Airborne Systems.
 
 <!-- tableau id=p516-t677 pages=516 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19567,7 +19125,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 517 -->
 
 <!-- tableau id=p517-t139 pages=517 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19585,7 +19143,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p517-t355 pages=517 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19599,7 +19157,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p517-t529 pages=517 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -19612,7 +19170,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p517-t672 pages=517-518 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19661,7 +19219,7 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Les hélicoptères de manœuvre COUGAR as
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 519 -->
 
 <!-- tableau id=p519-t139 pages=519 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -19682,7 +19240,7 @@ La rénovation des COUGAR consiste à :
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p519-t572 pages=519 -->
-La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19694,7 +19252,7 @@ La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIE
 <!-- /tableau -->
 
 <!-- tableau id=p519-t701 pages=519 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19710,7 +19268,7 @@ La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIE
 <!-- entete-page: 520 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p520-t165 pages=520 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19719,7 +19277,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p520-t268 pages=520 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -19728,7 +19286,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p520-t354 pages=520 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19782,7 +19340,7 @@ Le programme est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO
 <!-- entete-page: 522 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p522-t139 pages=522 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19795,7 +19353,7 @@ Le programme est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO
 <!-- /tableau -->
 
 <!-- tableau id=p522-t286 pages=522 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19804,7 +19362,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p522-t388 pages=522 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -19813,7 +19371,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p522-t474 pages=522 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 |  | Engagements › Eng 2011 |  | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19909,7 +19467,7 @@ Le maître d’œuvre industriel est la société Panhard General Defense.
 PUMA : les travaux sont réalisés par le SIAé.
 
 <!-- tableau id=p524-t645 pages=524 -->
-Hélicoptères SECMAR : le maître d’œuvre industriel est Eurocopter. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : Hélicoptères SECMAR : le maître d’œuvre industriel est Eurocopter. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -19927,7 +19485,7 @@ Le décalage de la dernière livraison du SPRAT est lié à des difficultés ind
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 525 -->
 
 <!-- tableau id=p525-t131 pages=525 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19945,7 +19503,7 @@ Le décalage de la dernière livraison du SPRAT est lié à des difficultés ind
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p525-t277 pages=525 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -19957,7 +19515,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p525-t402 pages=525 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -19968,7 +19526,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p525-t500 pages=525 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20043,7 +19601,7 @@ La maitrise d’œuvre a été confiée aux cotraitants IVECO S.p.A et SOFRAME. 
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 527 -->
 
 <!-- tableau id=p527-t165 pages=527 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20055,7 +19613,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p527-t277 pages=527 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20065,7 +19623,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p527-t395 pages=527 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20074,7 +19632,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p527-t498 pages=527 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20083,7 +19641,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p527-t584 pages=527 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20176,7 +19734,7 @@ Les calendriers de livraison des opérations Flotte Logistique et MRTT seront pr
 <!-- entete-page: 530 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p530-t165 pages=530 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20187,7 +19745,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p530-t296 pages=530 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20197,7 +19755,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p530-t396 pages=530 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20257,7 +19815,7 @@ La réalisation du bâtiment armé est confiée au groupement STX France et DCNS
 <!-- entete-page: 532 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p532-t165 pages=532 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opération | Événement | Date | Référence initiale |
 | --- | --- | --- | --- |
@@ -20267,7 +19825,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p532-t276 pages=532 -->
-L’acquisition et la livraison de ce BPC ont été avancées à 2012 dans le cadre du plan de relance de l’économie. 4.2 - Echéancier commandes-livraisons
+- **Titre** : L’acquisition et la livraison de ce BPC ont été avancées à 2012 dans le cadre du plan de relance de l’économie. 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20277,7 +19835,7 @@ L’acquisition et la livraison de ce BPC ont été avancées à 2012 dans le ca
 <!-- /tableau -->
 
 <!-- tableau id=p532-t400 pages=532 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20286,7 +19844,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p532-t524 pages=532 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20295,7 +19853,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p532-t628 pages=532 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20309,10 +19867,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- p. 533 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 533 -->
 
-### ACTION n° 09 : Engagement et combat
-
 <!-- tableau id=p533-t151 pages=533 -->
-ACTION n° 09 : Engagement et combat
+- **Titre** : ACTION n° 09 : Engagement et combat
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -20329,7 +19885,7 @@ ACTION n° 09 : Engagement et combat
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p533-t550 pages=533 -->
-SYNTHESE ACTION 9
+- **Titre** : SYNTHESE ACTION 9
 
 | Opération stratégique | Titre 3 | AE (M€) › Titre 5 Titre 6 | Total Titre 3 |  | CP (M€) › Titre 5 | CP (M€) › Titre 6 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20346,7 +19902,7 @@ SYNTHESE ACTION 9
 <!-- entete-page: 534 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p534-t137 pages=534 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opération stratégique | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20390,7 +19946,7 @@ III - DESCRIPTION TECHNIQUE 3.1 - Performances La portée recherchée est de 100
 La société MBDA assure la maîtrise d'œuvre pour le développement et la production du MDCN.
 
 <!-- tableau id=p535-t344 pages=535 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20401,7 +19957,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p535-t477 pages=535 -->
-L’évolution du calendrier de l’opération résulte des travaux de programmation et de difficultés industrielles. 4.2 - Echéancier commandes-livraisons
+- **Titre** : L’évolution du calendrier de l’opération résulte des travaux de programmation et de difficultés industrielles. 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20412,7 +19968,7 @@ L’évolution du calendrier de l’opération résulte des travaux de programma
 <!-- /tableau -->
 
 <!-- tableau id=p535-t623 pages=535 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20421,7 +19977,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p535-t726 pages=535 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20433,7 +19989,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- entete-page: 536 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p536-t139 pages=536 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20484,7 +20040,7 @@ III - DESCRIPTION TECHNIQUE 3.1 - Performances Il existe trois kits de guidage o
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p537-t332 pages=537 -->
-Maître d'œuvre industriel : SAFRAN pour le développement et la production des kits. L’AASM est proposé à l’export. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : Maître d'œuvre industriel : SAFRAN pour le développement et la production des kits. L’AASM est proposé à l’export. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20498,7 +20054,7 @@ Maître d'œuvre industriel : SAFRAN pour le développement et la production des
 <!-- /tableau -->
 
 <!-- tableau id=p537-t482 pages=537 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20508,7 +20064,7 @@ Maître d'œuvre industriel : SAFRAN pour le développement et la production des
 <!-- /tableau -->
 
 <!-- tableau id=p537-t606 pages=537 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20517,7 +20073,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p537-t709 pages=537 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20529,7 +20085,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- entete-page: 538 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p538-t139 pages=538 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20579,7 +20135,7 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p539-t594 pages=539 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20602,7 +20158,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: 540 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p540-t139 pages=540 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20613,7 +20169,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p540-t271 pages=540 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20625,7 +20181,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p540-t383 pages=540 -->
-5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20636,7 +20192,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p540-t475 pages=540 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20713,7 +20269,7 @@ La maîtrise d’œuvre du système est assurée par NEXTER Systems. Renault Tru
 <!-- entete-page: 542 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p542-t191 pages=542 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20725,7 +20281,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p542-t303 pages=542 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20735,7 +20291,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p542-t421 pages=542 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20744,7 +20300,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p542-t524 pages=542 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20753,7 +20309,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p542-t610 pages=542 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20832,7 +20388,7 @@ d’agence contractante. La maîtrise d’œuvre industrielle a été confié à
 #### ATM2 CDG
 
 <!-- tableau id=p544-t638 pages=544 -->
-L’organisation industrielle sera définie à l’issue du stade d’élaboration. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : L’organisation industrielle sera définie à l’issue du stade d’élaboration. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20853,7 +20409,7 @@ Le calendrier du LRU a été perturbé par le délai de consolidation de la coop
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 545 -->
 
 <!-- tableau id=p545-t139 pages=545 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20864,7 +20420,7 @@ Le calendrier du LRU a été perturbé par le délai de consolidation de la coop
 <!-- /tableau -->
 
 <!-- tableau id=p545-t266 pages=545 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20875,7 +20431,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p545-t368 pages=545 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20885,7 +20441,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p545-t449 pages=545 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20957,7 +20513,7 @@ La maîtrise d'œuvre est assurée par la société SAGEM DEFENSE SECURITE (grou
 Le programme est mené dans un cadre national ; des versions export de tout ou partie du système peuvent intéresser divers pays à l’intérieur ou en dehors de l’OTAN. Des échanges d’information visant notamment à assurer l’interopérabilité des systèmes du combattant sont entretenus avec nos partenaires au sein de l’OTAN.
 
 <!-- tableau id=p547-t232 pages=547 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -20967,7 +20523,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p547-t351 pages=547 -->
-Les évolutions du calendrier résultent de difficultés industrielles et des travaux de programmation. 4.2 - Echéancier commandes-livraisons
+- **Titre** : Les évolutions du calendrier résultent de difficultés industrielles et des travaux de programmation. 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20977,7 +20533,7 @@ Les évolutions du calendrier résultent de difficultés industrielles et des tr
 <!-- /tableau -->
 
 <!-- tableau id=p547-t464 pages=547 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -20986,7 +20542,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p547-t546 pages=547 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -20995,7 +20551,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p547-t616 pages=547 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21050,7 +20606,7 @@ La maîtrise d’œuvre est assurée par un groupement momentané d’entreprise
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 549 -->
 
 <!-- tableau id=p549-t165 pages=549 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21061,7 +20617,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p549-t274 pages=549 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21074,7 +20630,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p549-t422 pages=549 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21083,7 +20639,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p549-t530 pages=549 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -21092,7 +20648,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p549-t621 pages=549 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 |  | Engagements › Eng 2011 |  | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21135,7 +20691,7 @@ Vitesse élevée et manœuvrabilité optimale pour le vol tactique. Haut niveau 
 Programme réalisé en coopération avec l’Allemagne et à partir de 2004 avec l’Espagne (version HAD) dans le cadre de l’organisation conjointe de coopération en matière d’armement (OCCAr). Maître d’œuvre industriel : Eurocopter TIGER Gmbh.
 
 <!-- tableau id=p550-t692 pages=550 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21147,7 +20703,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 551 -->
 
 <!-- tableau id=p551-t139 pages=551 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21157,7 +20713,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p551-t309 pages=551 -->
-Le calendrier de livraisons a été décalé compte tenu des difficultés industrielles. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : Le calendrier de livraisons a été décalé compte tenu des difficultés industrielles. V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21166,7 +20722,7 @@ Le calendrier de livraisons a été décalé compte tenu des difficultés indust
 <!-- /tableau -->
 
 <!-- tableau id=p551-t430 pages=551 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -21175,7 +20731,7 @@ Le calendrier de livraisons a été décalé compte tenu des difficultés indust
 <!-- /tableau -->
 
 <!-- tableau id=p551-t534 pages=551 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21225,7 +20781,7 @@ Les industriels concernés sont Thales et DCNS qui assure la maîtrise d’œuvr
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 553 -->
 
 <!-- tableau id=p553-t190 pages=553 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21235,7 +20791,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p553-t317 pages=553 -->
-Le décalage du calendrier de développement résulte de difficultés dans l’organisation industrielle. 4.2 - Echéancier commandes-livraisons
+- **Titre** : Le décalage du calendrier de développement résulte de difficultés dans l’organisation industrielle. 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21245,7 +20801,7 @@ Le décalage du calendrier de développement résulte de difficultés dans l’o
 <!-- /tableau -->
 
 <!-- tableau id=p553-t433 pages=553 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21254,7 +20810,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p553-t538 pages=553 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -21263,7 +20819,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p553-t630 pages=553 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21314,7 +20870,7 @@ Ce programme est conduit en coopération avec l'Italie. La maîtrise d'œuvre in
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 555 -->
 
 <!-- tableau id=p555-t139 pages=555 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21324,7 +20880,7 @@ Ce programme est conduit en coopération avec l'Italie. La maîtrise d'œuvre in
 <!-- /tableau -->
 
 <!-- tableau id=p555-t283 pages=555 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21333,7 +20889,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p555-t402 pages=555 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -21342,7 +20898,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p555-t506 pages=555 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21386,7 +20942,7 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA. La soci�
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 557 -->
 
 <!-- tableau id=p557-t165 pages=557 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -21399,7 +20955,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p557-t311 pages=557 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21418,7 +20974,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p557-t498 pages=557 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21427,7 +20983,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p557-t588 pages=557 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau Libellé | + | AEANE fin 2011 | AEANE fin 2011 | Affectations AE 2012 | Affectations AE 2012 | Total | Engagements 2012 | Engagements 2012 | Engagements 2012 | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21457,7 +21013,7 @@ Les principaux engagements prévus en 2012 couvrent à la fois des prestations d
 I - BESOINS OPERATIONNELS 1.1 - Nature
 
 <!-- tableau id=p558-t347 pages=558 -->
-Le VHM a pour objectif de contribuer au combat des forces sur terrain difficile. 1.2 - Cible
+- **Titre** : Le VHM a pour objectif de contribuer au combat des forces sur terrain difficile. 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -21473,7 +21029,7 @@ Le véhicule est adapté aux terrains montagneux, enneigés, par grand froid. Il
 La société suédoise BAE Systems Hägglunds est titulaire du marché d’acquisition et de soutien des véhicules. Elle compte parmi ses sous-traitants la société française Panhard General Defense.
 
 <!-- tableau id=p558-t704 pages=558 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21487,7 +21043,7 @@ Le calendrier a été mis en cohérence avec les travaux de programmation.
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 559 -->
 
 <!-- tableau id=p559-t131 pages=559 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21497,7 +21053,7 @@ Le calendrier a été mis en cohérence avec les travaux de programmation.
 <!-- /tableau -->
 
 <!-- tableau id=p559-t235 pages=559 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21506,7 +21062,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p559-t314 pages=559 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -21515,7 +21071,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p559-t381 pages=559 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21573,7 +21129,7 @@ Le programme est conduit au sein de l’OCCAr en coopération avec l’Italie. L
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 561 -->
 
 <!-- tableau id=p561-t165 pages=561 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21586,7 +21142,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p561-t294 pages=561 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21596,7 +21152,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p561-t412 pages=561 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21605,7 +21161,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p561-t520 pages=561 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau |  |  | Libellé |  | AEANE | fin 2011 | fin 2011 | Affectations AE 2012 | Total |  | Engagements 2012 | Engagements 2012 | Engagements 2012 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21665,7 +21221,7 @@ DCNS et AREVA TA sont regroupés au sein d’un groupement momentané d’entrep
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p563-t161 pages=563 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21678,7 +21234,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p563-t281 pages=563 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21690,7 +21246,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p563-t392 pages=563 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21699,7 +21255,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p563-t497 pages=563 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -21708,7 +21264,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p563-t588 pages=563 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 |  | Engagements › Eng 2011 |  | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21824,7 +21380,7 @@ ATL2 : Outre le SIAé, les principaux industriels concernés par la rénovation 
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 567 -->
 
 <!-- tableau id=p567-t165 pages=567 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21842,7 +21398,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p567-t371 pages=567 -->
-(*) L’opération « ATL2 : Rénovation phase 1 » a été décalée dans le cadre des travaux de programmation et son périmètre a évolué. 4.2 - Echéancier commandes-livraisons
+- **Titre** : (*) L’opération « ATL2 : Rénovation phase 1 » a été décalée dans le cadre des travaux de programmation et son périmètre a évolué. 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21876,7 +21432,7 @@ Les calendriers de commandes et livraisons des missiles MMP (par la capacité pr
 <!-- entete-page: 568 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p568-t139 pages=568 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -21890,7 +21446,7 @@ Les calendriers de commandes et livraisons des missiles MMP (par la capacité pr
 <!-- /tableau -->
 
 <!-- tableau id=p568-t295 pages=568 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21957,7 +21513,7 @@ Cette sous-action comporte essentiellement l’acquisition de cinq EC725 Caracal
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p569-t717 pages=569 -->
-Le maître d’œuvre industriel est Eurocopter. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : Le maître d’œuvre industriel est Eurocopter. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -21971,7 +21527,7 @@ Les 2 premiers appareils seront livrés dans une configuration opérationnelle i
 <!-- entete-page: 570 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p570-t139 pages=570 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21981,7 +21537,7 @@ Les 2 premiers appareils seront livrés dans une configuration opérationnelle i
 <!-- /tableau -->
 
 <!-- tableau id=p570-t244 pages=570 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -21990,7 +21546,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p570-t338 pages=570 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau › ACT EC 725 CARACAL 16,17 0,00 | Libellé › ACT EC 725 CARACAL 16,17 0,00 | ACT EC 725 CARACAL 16,17 0,00 | AEANE fin 2011 › ACT EC 725 CARACAL 16,17 0,00 | AEANE fin 2011 › ACT EC 725 CARACAL 16,17 0,00 | Affectations AE 2012 › ACT EC 725 CARACAL 16,17 0,00 | Affectations AE 2012 › ACT EC 725 CARACAL 16,17 0,00 | Total › 16,17 5,35 | Total › 16,17 5,35 | Engagements 2012 › 16,17 5,35 | Engagements 2012 › 16,17 5,35 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22071,7 +21627,7 @@ Le stade d’élaboration en cours a pour objectif de :
 <!-- entete-page: 572 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p572-t165 pages=572 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22080,7 +21636,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p572-t271 pages=572 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -22089,7 +21645,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p572-t355 pages=572 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22101,7 +21657,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p572-t558 pages=572 -->
-Les principaux engagements prévus en 2012 couvrent des travaux d'architecture. ACTION n° 10 : Protection et sauvegarde
+- **Titre** : Les principaux engagements prévus en 2012 couvrent des travaux d'architecture. ACTION n° 10 : Protection et sauvegarde
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -22109,20 +21665,16 @@ Les principaux engagements prévus en 2012 couvrent des travaux d'architecture. 
 | Crédits de paiement |  | 435 491 040 | 435 491 040 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p572-t654 pages=572 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 24 603 834 | 26 755 798 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p572-t742 pages=572 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -22135,7 +21687,7 @@ DÉPENSES D’INVESTISSEMENT
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p573-t214 pages=573 -->
-SYNTHESE ACTION 10
+- **Titre** : SYNTHESE ACTION 10
 
 | Opération stratégique | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22153,7 +21705,7 @@ SYNTHESE ACTION 10
 <!-- /tableau -->
 
 <!-- tableau id=p573-t571 pages=573 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opération stratégique | Engagements (M€) › Eng restant à payer à fin 2010 | Engagements (M€) › Eng 2011 | Engagements (M€) › Eng 2012 | Paiements (M€) › 2011 | Paiements (M€) › 2012 | Paiements (M€) › 2013 | Paiements (M€) › 2014 | Paiements (M€) › >2014 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22196,7 +21748,7 @@ Le MICA est un missile air-air à ailes longues, d'une longueur de 3,1 m, d'une 
 Le MICA confère au porteur une capacité multicibles « tire et oublie ». La portée est très supérieure à 50 km en haute altitude et le missile peut opérer dans une ambiance sévère de contre-mesures. 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p574-t734 pages=574 -->
-Le maître d'œuvre industriel est MBDA France. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : Le maître d'œuvre industriel est MBDA France. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -22210,7 +21762,7 @@ Le maître d'œuvre industriel est MBDA France. IV - CALENDRIER - DATES CLES - E
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 575 -->
 
 <!-- tableau id=p575-t152 pages=575 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22223,7 +21775,7 @@ Le maître d'œuvre industriel est MBDA France. IV - CALENDRIER - DATES CLES - E
 <!-- /tableau -->
 
 <!-- tableau id=p575-t315 pages=575 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22232,7 +21784,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p575-t431 pages=575 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -22241,7 +21793,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p575-t529 pages=575 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22322,7 +21874,7 @@ SECOIA : Le site d’élimination de chargements d’objets identifiés anciens 
 MIDE : programme mené en coopération avec l’Allemagne, l’Italie, la Suède, l’Espagne et le Royaume-Uni (pilote). La maîtrise d’œuvre industrielle est assurée par MDBA-UK en liaison avec MDBA-FR, MBDA-IT, INMIZE et SAAB. Mirage 2000D Rénovation à mi-vie : l’organisation industrielle sera définie lors du lancement de la réalisation. AVSIMAR : Thales et Dassault Aviation sont co-traitants pour la transformation des Falcon 50 en version SURMAR. SECOIA : Le maître d’œuvre industriel retenu pour la réalisation de l’installation SECOIA est la société ASTRIUM-ST du groupe EADS, avec pour sous-traitants principaux les sociétés KOBE STEEL et TREDI. Bâtiments de Soutien et d’Assistance Hauturier (BSAH) : l’acquisition de cette capacité est envisagée sous la forme d’un Contrat de Partenariat de l'Etat (CPE), avec mise en compétition. Bâtiment multi missions (B2M) : l’organisation industrielle reste à déterminer. Rénovation Fennec : le maître d’œuvre industriel est THALES. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p578-t569 pages=578 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -22347,7 +21899,7 @@ AVSIMAR : Le décalage de la livraison du premier Falcon 50 SURMAR est lié nota
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 579 -->
 
 <!-- tableau id=p579-t139 pages=579 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22378,7 +21930,7 @@ Le calendrier commandes-livraisons de l’opération « M2000D-rénovation à mi
 <!-- /tableau -->
 
 <!-- tableau id=p579-t579 pages=579 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -22395,7 +21947,7 @@ Le calendrier commandes-livraisons de l’opération « M2000D-rénovation à mi
 <!-- entete-page: 580 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p580-t139 pages=580 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22444,7 +21996,7 @@ I - BESOINS OPERATIONNELS 1.1 - Nature La famille de systèmes sol-air futurs a 
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 581 -->
 
 <!-- tableau id=p581-t139 pages=581 -->
-1.2 - Cible
+- **Titre** : 1.2 - Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification › Les études (réorganisation sol-air) menées en 2006 |
 | --- | --- | --- | --- |
@@ -22484,7 +22036,7 @@ Un traitement des obsolescences des munitions est planifié en 2012. Il induira 
 <!-- entete-page: 582 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p582-t139 pages=582 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22500,7 +22052,7 @@ Un traitement des obsolescences des munitions est planifié en 2012. Il induira 
 <!-- /tableau -->
 
 <!-- tableau id=p582-t327 pages=582 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22509,7 +22061,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p582-t443 pages=582 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -22518,7 +22070,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p582-t542 pages=582 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22561,7 +22113,7 @@ Le programme RMV Mistral comprend le développement, la production du missile r�
 Les performances opérationnelles principales du missile MISTRAL rénové sont caractérisées par une efficacité accrue face aux cibles équipées de contre-mesure infrarouge et aux cibles de petites tailles et faiblement rayonnantes. Sa portée cinématique sera au moins égale à celle du MISTRAL 2. 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p583-t721 pages=583 -->
-La maîtrise d’œuvre industrielle est confiée à la société MBDA. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : La maîtrise d’œuvre industrielle est confiée à la société MBDA. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -22574,7 +22126,7 @@ L’évolution de calendrier résulte des travaux de programmation.
 <!-- entete-page: 584 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p584-t139 pages=584 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22584,7 +22136,7 @@ L’évolution de calendrier résulte des travaux de programmation.
 <!-- /tableau -->
 
 <!-- tableau id=p584-t283 pages=584 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22593,7 +22145,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p584-t399 pages=584 -->
-5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -22602,7 +22154,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p584-t498 pages=584 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22676,7 +22228,7 @@ FINMECCANICA regroupés dans ORIZZONTE, côté italien ;
 <!-- entete-page: 586 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p586-t165 pages=586 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -22688,7 +22240,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p586-t284 pages=586 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22697,7 +22249,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p586-t405 pages=586 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22706,7 +22258,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p586-t513 pages=586 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -22715,7 +22267,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p586-t604 pages=586 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22768,7 +22320,7 @@ La maîtrise d’œuvre industrielle est assurée par Europaams, société anony
 <!-- entete-page: 588 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p588-t165 pages=588 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -22778,7 +22330,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 <!-- /tableau -->
 
 <!-- tableau id=p588-t288 pages=588 -->
-Le décalage de la qualification du système résulte de difficultés industrielles. 4.2 - Echéancier commandes-livraisons
+- **Titre** : Le décalage de la qualification du système résulte de difficultés industrielles. 4.2 - Echéancier commandes-livraisons
 
 | Opérations | Années | Avant 2011 | 2011 | 2012 | Après 2012 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22791,7 +22343,7 @@ Le décalage de la qualification du système résulte de difficultés industriel
 <!-- /tableau -->
 
 <!-- tableau id=p588-t432 pages=588 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22800,7 +22352,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p588-t534 pages=588 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -22809,7 +22361,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p588-t620 pages=588 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22892,7 +22444,7 @@ DETECBIO : les maîtres d’œuvres industriels de chacune des composantes du pr
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 591 -->
 
 <!-- tableau id=p591-t165 pages=591 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -22914,7 +22466,7 @@ Le décalage du lancement de la réalisation de DETECBIO est consécutif à un r
 <!-- /tableau -->
 
 <!-- tableau id=p591-t504 pages=591 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | Niveau | Libellé | Prévision de crédits 2012 › AE affectées | Prévision de crédits 2012 › AE engagées hors TF | Total | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -22926,7 +22478,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- /tableau -->
 
 <!-- tableau id=p591-t661 pages=591 -->
-5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 | Niveau | Libellé | AEANE fin 2011 | Affectations AE 2012 | Total | Engagements 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -22940,7 +22492,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d’engagement et crédits de paiem
 <!-- entete-page: 592 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p592-t139 pages=592 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22973,20 +22525,16 @@ Les principaux engagements prévus en 2012 couvrent :
 | Crédits de paiement | 1 894 615 239 | 213 570 068 | 2 108 185 307 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p592-t623 pages=592 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 153 962 948 | 164 006 106 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p592-t711 pages=592 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -22996,10 +22544,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 593 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 593 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p593-t150 pages=593 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -23011,7 +22557,7 @@ DÉPENSES D’INTERVENTION
 SYNTHESE ACTION 11
 
 <!-- tableau id=p593-t279 pages=593 -->
-AE (M€) CP (M€)
+- **Titre** : AE (M€) CP (M€)
 
 | Opérations stratégiques | Titre 3 | Titre 5 | Titre 6 | Total | Titre 3 | Titre 5 | Titre 6 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23029,7 +22575,7 @@ AE (M€) CP (M€)
 <!-- /tableau -->
 
 <!-- tableau id=p593-t548 pages=593 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23086,7 +22632,7 @@ Les crédits de paiements sont supérieurs aux autorisations d’engagement en r
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 595 -->
 
 <!-- tableau id=p595-t139 pages=595 -->
-2.2 - Tableau des engagements  et des paiements (en M€)
+- **Titre** : 2.2 - Tableau des engagements  et des paiements (en M€)
 
 | Opérations stratégiques | Engagements › Reste à Payer | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23207,7 +22753,7 @@ Le financement de la refonte de la tourelle optronique pour essais missiles sera
 5.2 - Tableau des autorisations d’engagements sur tranches fonctionnelles (en M€)
 
 <!-- tableau id=p598-t202 pages=598 -->
-Sans objet. 5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : Sans objet. 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2010 | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23289,7 +22835,7 @@ En l'absence de tranche fonctionnelle au sein de cette sous-action, il n'y a pas
 <!-- entete-page: 600 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p600-t139 pages=600 -->
-2.2 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 2.2 - Tableau des engagements et des paiements (en M€)
 
 | Opérations stratégiques | Engagements › Reste à Payer | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23413,7 +22959,7 @@ En 2012, la CPPE prévoit de réaliser les opérations suivantes :
 - les engins et embarcations (EDA-R, ECUME, RP30, bâtiments de soutien et d'assistance hauturiers
 
 <!-- tableau id=p602-t394 pages=602 -->
-(BSAH), chalands multi-missions (CMM), etc.). II- ASPECTS FINANCIERS 2.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : (BSAH), chalands multi-missions (CMM), etc.). II- ASPECTS FINANCIERS 2.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | niveau | Libellé | Prévision de crédits 2012 › AE | Prévision de crédits 2012 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23422,7 +22968,7 @@ En 2012, la CPPE prévoit de réaliser les opérations suivantes :
 <!-- /tableau -->
 
 <!-- tableau id=p602-t521 pages=602 -->
-En l'absence de tranche fonctionnelle au sein de cette sous-action, il n'y a pas d'affectation. 2.2 - Tableau des engagements et des paiements (en M€)
+- **Titre** : En l'absence de tranche fonctionnelle au sein de cette sous-action, il n'y a pas d'affectation. 2.2 - Tableau des engagements et des paiements (en M€)
 
 | Opérations stratégiques | Reste à Payer | Eng 2011 | Eng 2012 | 2011 | 2012 | 2013 | 2014 | >2014 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23475,7 +23021,7 @@ Le centre d’expériences aériennes militaires (CEAM) est un organisme extéri
 - les travaux liés à l’acquisition de nouveaux radars dans le cadre de la nouvelle phase du programme système de commandement et de conduite des opérations aériennes (SCCOA) II- ASPECTS FINANCIERS
 
 <!-- tableau id=p603-t577 pages=603 -->
-2.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
+- **Titre** : 2.1 - Autorisations d’engagement et crédits de paiement année 2012 (en €)
 
 | niveau | Libellé | Prévisiondecrédits2012 › AE | Prévisiondecrédits2012 › CP | Unité d’oeuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -23491,7 +23037,7 @@ En l'absence de tranche fonctionnelle au sein de cette sous-action, il n'y a pas
 <!-- entete-page: 604 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p604-t139 pages=604 -->
-2.2 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 2.2 - Tableau des engagements et des paiements (en M€)
 
 | Opérations stratégiques | Engagements › Reste à Payer | Engagements › Eng 2011 | Engagements › Eng 2012 | Paiements › 2011 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23520,7 +23066,7 @@ En l'absence de tranche fonctionnelle au sein de cette sous-action, il n'y a pas
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p604-t671 pages=604 -->
-SYNTHESE ACTION 12
+- **Titre** : SYNTHESE ACTION 12
 
 |  |  |  |  | AE (M€) | AE (M€) | AE (M€) |  |  |  |  |  |  |  | CP (M€) | CP (M€) | CP (M€) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23630,10 +23176,8 @@ LIENS ENTRE LA NATION ET SON ARMÉE
 <!-- p. 607 -->
 <!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 146 Équipement des forces 607 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p607-t168 pages=607 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

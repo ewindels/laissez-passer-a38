@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 17 -->
 
 # La régulation des prix des alcools en France : quel scénario de réforme pour une politique proportionnée aux objectifs de santé publique et d’équité fiscale ?
 
@@ -43,7 +42,6 @@ Reçu en avril 2023, accepté en septembre 2023. Les jugements et opinions expri
 Citation: Lecocq, S., Orozco, V., Boizot‑Szantai, C., Bonnet, C. & Etilé, F. (2023). Alcohol Price Regulation in France: Choosing a Reform Scenario to Achieve Public Health and Tax Fairness Objectives. Economie et Statistique / Economics and Statistics, 541, 17–32. doi: 10.24187/ecostat.2023.541.2105
 
 <!-- p. 2 -->
-<!-- pied-page: 18 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 -->
 
 # B
 
@@ -59,7 +57,6 @@ Une réforme fiscale devrait permettre de cibler de manière différentielle les
 
 <!-- p. 3 -->
 <!-- entete-page: La régulation des prix des alcools en France -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 19 -->
 
 Il n’existe pas à notre connaissance d’études documentant pour la France, à partir de données de marché détaillées, les avantages potentiels de ces politiques de régulation des prix des alcools. Nous proposons de combler cette lacune par une analyse descriptive exploitant les données de scanner du panel de ménages Kantar WorldPanel  (KWP) 2014. Ces données sont utilisées par les entreprises privées et certaines institutions publiques (INRAE, France Agrimer) pour suivre les évolutions et les déterminants des achats alimentaires de la population fran­ çaise pour la consommation à domicile. Elles présentent l’avantage, par rapport aux données des enquêtes Budget  de  famille, de fournir des informations à la fois sur les quantités, les dépenses et les caractéristiques précises des produits achetés, en particulier sur leur degré d’alcool. Cet élément est crucial pour analyser la fiscalité des alcools, qui est en partie constituée de taxes d’accises (i.e. portant sur le volume acheté, et non pas sur le montant de l’achat) pouvant varier avec le degré alcoolique du produit. Cependant, ces données ne donnent pas d’informations sur les consommations hors domicile, plus importantes pour les plus jeunes et les plus aisés. Ces consommations ne sont pas renseignées précisément dans des sources alter­ natives comme les enquêtes Budget de famille. Nous en discutons les conséquences potentielles en conclusion.
 
@@ -72,7 +69,6 @@ Dans un second temps, nous proposons des simulations de l’impact de plusieurs 
 Nos résultats indiquent qu’une politique de prix minimum présenterait des avantages certains par rapport à des scénarios de réforme de la fiscalité. En effet, l’implémentation d’un prix minimum entraînerait nécessairement une hausse des prix des alcools (et en particulier du vin) d’entrée de gamme, prisés par les consommateurs abusifs, et donc une baisse de leur consommation ; l’impact sur les prix serait a priori limité ou nul pour les filières de qualité, importantes pour le secteur vitivinicole. Par contraste, une réforme de la fiscalité conduirait en première instance à une augmentation du prix de tous les vins et à une diminution massive du prix des alcools forts, pouvant donc conduire de manière inattendue à une hausse de la consommation d’alcool pur. Seule une taxe progressive et très élevée sur le contenu en alcool des produits permettrait d’augmenter l’ensemble des prix. Enfin, la charge fiscale augmenterait avec une réforme fiscale, plus ou moins selon l’objectif fixé, et diminuerait légèrement avec une politique de prix minimum. Ces effets varient assez peu selon les niveaux de vie, suggérant qu’aucune de ces
 
 <!-- p. 4 -->
-<!-- pied-page: 20 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 -->
 
 ### réformes n’accentuerait le caractère régressif de la fiscalité actuelle.
 
@@ -96,7 +92,6 @@ Nous exploitons les données de scanner collec­ tées par Kantar WorldPanel (KW
 
 <!-- p. 5 -->
 <!-- entete-page: La régulation des prix des alcools en France -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 21 -->
 
 ### Encadré – Quel est le bénéfice d’utiliser des données de scanner pour l’étude ?
 
@@ -112,10 +107,8 @@ actes d’achat, loin devant les bières (23 % des achats) et les alcools forts
 
 Le tableau 1 présente la répartition des actes d’achat par catégorie d’alcools, ainsi que les quartiles des valeurs unitaires de ces achats et le pourcentage d’alcool moyen dans les variétés achetées. Les variétés les plus achetées sont les vins tranquilles, avec plus de 41 % des
 
-#### Tableau 1 – Distribution des actes d’achat par catégorie d’alcools
-
 <!-- tableau id=p005-t643 pages=5 -->
-Tableau 1 – Distribution des actes d’achat par catégorie d’alcools
+- **Titre** : Tableau 1 – Distribution des actes d’achat par catégorie d’alcools
 
 |  | Actes d’achat › N % | VU (en €/L), quartiles › Q(25) | VU (en €/L), quartiles › Q(50) | VU (en €/L), quartiles › Q(75) | Min. | % d’alcool › Q(50) | Max. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -125,12 +118,11 @@ Tableau 1 – Distribution des actes d’achat par catégorie d’alcools
 | › Alcools forts | 35 391 16.31 | 14.36 | 16.87 | 19.86 | 0.0 | 40.0 | 47.0 |
 | › Vins tranquilles | 90 944 41.91 | 2.42 | 3.23 | 4.24 | 11.9 | 12.0 | 13.0 |
 | › Vins mousseux | 13 671 6.30 | 6.00 | 8.11 | 22.76 | 0.0 | 12.0 | 12.5 |
+
+- **Note** : valeurs unitaires (VU) obtenues en rapportant, pour chaque variété, somme dépensée et quantité achetée pondérées par les poids d’échan­ tillonnage des ménages et des achats fournis par Kantar WorldPanel. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
 <!-- /tableau -->
 
-Note : valeurs unitaires (VU) obtenues en rapportant, pour chaque variété, somme dépensée et quantité achetée pondérées par les poids d’échan­ tillonnage des ménages et des achats fournis par Kantar WorldPanel. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
-
 <!-- p. 6 -->
-<!-- pied-page: 22 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 -->
 
 catégories sont positivement corrélées au degré alcoolique médian de la catégorie d’alcools. Les prix unitaires des vins montrent également un différentiel de prix peu important avec la bière, contrairement à ce qui est observé dans les pays à tradition plus brassicole que viticole.
 
@@ -142,10 +134,8 @@ Le tableau 2 présente la répartition des achats entre grandes catégories d�
 
 Étant donné les enjeux économiques et cultu­ rels associés au marché des vins tranquilles, il est important de préciser sa segmentation. Le tableau 3 distingue les achats de vins tranquilles en volume et fréquence selon leur qualité.
 
-#### Tableau 2 – Quantités achetées et part (%) par catégorie d’alcools, par ménage par an
-
 <!-- tableau id=p006-t488 pages=6 -->
-Tableau 2 – Quantités achetées et part (%) par catégorie d’alcools, par ménage par an
+- **Titre** : Tableau 2 – Quantités achetées et part (%) par catégorie d’alcools, par ménage par an
 
 |  | Litres | % (vol. en L) | Verres standards | % (vol. en a.p.) |
 | --- | --- | --- | --- | --- |
@@ -156,14 +146,12 @@ Tableau 2 – Quantités achetées et part (%) par catégorie d’alcools, par 
 | › Vins tranquilles | 34.01 | 46.12 | 327.06 | 47.40 |
 | ›› Vins mousseux | 3.79 | 5.14 | 35.70 | 5.17 |
 | Total | 73.75 | 100.00 | 690.06 | 100.00 |
+
+- **Note** : 1 verre standard = 10 g d’alcool pur (a.p) ; valeurs pondérées par les poids d’échantillonnage des ménages et des achats fournis par Kantar WorldPanel. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
 <!-- /tableau -->
 
-Note : 1 verre standard = 10 g d’alcool pur (a.p) ; valeurs pondérées par les poids d’échantillonnage des ménages et des achats fournis par Kantar WorldPanel. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
-
-#### Tableau 3 – Quantités achetées et part (%) des achats de vin par segment, par ménage par an
-
 <!-- tableau id=p006-t651 pages=6 -->
-Tableau 3 – Quantités achetées et part (%) des achats de vin par segment, par ménage par an
+- **Titre** : Tableau 3 – Quantités achetées et part (%) des achats de vin par segment, par ménage par an
 
 |  | Litres | Part des volumes | Part des achats (%) |
 | --- | --- | --- | --- |
@@ -174,13 +162,12 @@ Tableau 3 – Quantités achetées et part (%) des achats de vin par segment, p
 | › 3 €/L < Prix ≤ 5 €/L | 11.04 | 32.46 | 41.18 |
 | ›› Prix > 5 €/L | 6.38 | 18.74 | 24.32 |
 | Total | 34.01 | 100.00 | 100.00 |
-<!-- /tableau -->
 
-Note : moyennes (part en %) ; valeurs pondérées par les poids d’échantillonnage. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
+- **Note** : moyennes (part en %) ; valeurs pondérées par les poids d’échantillonnage. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
+<!-- /tableau -->
 
 <!-- p. 7 -->
 <!-- entete-page: La régulation des prix des alcools en France -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 23 -->
 
 ### part importante des volumes de vins mis sur le marché est de piètre qualité8.
 
@@ -283,7 +270,6 @@ Consommation d’alcool pur (rang centile, %)
 Note : le graphique de gauche représente la courbe de concentration de la consommation habituelle d’alcool pur des ménages (en g/adulte) ; le graphique de droite représente le prix unitaire moyen payé par verre standard (€/10 g d’alcool pur – courbe en trait plein, ordonnée à gauche) et le prix unitaire moyen par bouteille de vin (€/75 cL – courbe en pointillés, ordonnée à droite), en fonction du rang dans la distribution de la consommation habituelle d’alcool pur. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
 
 <!-- p. 8 -->
-<!-- pied-page: 24 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 -->
 
 # 2. Efficacité et régressivité de la fiscalité actuelle
 
@@ -297,10 +283,8 @@ Les alcools sont soumis à plusieurs taxes spécifiques et volumétriques prése
 
 ### La fiscalité des alcools, qui a peu varié entre 2022 et 2014, présente trois caractéristiques saillantes. Tout d’abord, les accises sur le vin ne
 
-#### Tableau 4 – Fiscalité spécifique des alcools en 2022 et 2014
-
 <!-- tableau id=p008-t438 pages=8 -->
-Tableau 4 – Fiscalité spécifique des alcools en 2022 et 2014
+- **Titre** : Tableau 4 – Fiscalité spécifique des alcools en 2022 et 2014
 
 |  | 2022 | 2014 |
 | --- | --- | --- |
@@ -324,13 +308,12 @@ Tableau 4 – Fiscalité spécifique des alcools en 2022 et 2014
 | ›› Autres produits intermédiaires (€/hLap) | 48.97 | 46.59 |
 | ›› Bières, petite brasserie (2022 = €/hL, 2014 = €/hL/degré) | 19.60 | 1.47 |
 | › Bières, grande brasserie (2022 = €/hL, 2014 = €/hL/degré) | 48.97 | 2.93 |
-<!-- /tableau -->
 
-Note : hL = hectolitre, hLap = hectolitre d’alcool pur ; petite brasserie = production ≤ 200 000 hL/an ; pour plus de détails sur 2022, voir https://www. douane.gouv.fr/fiche/droits-des-alcools-et-boissons-alcooliques ; la page https://www.service-public.fr/professionnels-entreprises/vosdroits/F32101 présente l’essentiel des textes de référence sur la taxation à date des boissons alcoolisées. La catégorie des autres produits intermédiaires inclue les alcools titrant moins de 22 degrés, qui ne sont ni des bières, ni des vins, par exemple les Vermouths ou les Gentianes. Source : les données pour 2014 sont issues de l’Arrêté du 29 décembre 2013 fixant pour 2014 le tarif des droits d'accises sur les alcools et les boissons alcooliques prévus aux articles 317, 402 bis, 403, 438 et 520 A du code général des impôts, le tarif des contributions prévues aux articles 1613 ter et 1613 quater du code général des impôts, ainsi que le tarif de la cotisation prévue à l'article L. 245-9 du code de la sécurité sociale.
+- **Note** : hL = hectolitre, hLap = hectolitre d’alcool pur ; petite brasserie = production ≤ 200 000 hL/an ; pour plus de détails sur 2022, voir https://www. douane.gouv.fr/fiche/droits-des-alcools-et-boissons-alcooliques ; la page https://www.service-public.fr/professionnels-entreprises/vosdroits/F32101 présente l’essentiel des textes de référence sur la taxation à date des boissons alcoolisées. La catégorie des autres produits intermédiaires inclue les alcools titrant moins de 22 degrés, qui ne sont ni des bières, ni des vins, par exemple les Vermouths ou les Gentianes. Source : les données pour 2014 sont issues de l’Arrêté du 29 décembre 2013 fixant pour 2014 le tarif des droits d'accises sur les alcools et les boissons alcooliques prévus aux articles 317, 402 bis, 403, 438 et 520 A du code général des impôts, le tarif des contributions prévues aux articles 1613 ter et 1613 quater du code général des impôts, ainsi que le tarif de la cotisation prévue à l'article L. 245-9 du code de la sécurité sociale.
+<!-- /tableau -->
 
 <!-- p. 9 -->
 <!-- entete-page: La régulation des prix des alcools en France -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 25 -->
 
 La charge fiscale apparente, i.e. la part des taxes (droits et TVA) dans la dépense consacrée par les ménages à l’achat de boissons alcoolisées, est de 36 % en moyenne, avec de fortes disparités entre groupes : 17 % pour le cidre et les vins (tranquilles et mousseux), 33 % pour les bières, 38 % pour les apéritifs, 68 % pour les alcools forts. Il existe donc un décalage entre répartition des quantités achetées et répartition de la charge fiscale. Les vins (tranquilles et mousseux) représentent 51.3 % des volumes d’achat pour 23.0 % des recettes fiscales, alors que les alcools forts représentent 8.3 % des volumes pour 55.7 % des recettes.
 
@@ -350,10 +333,8 @@ La partie supérieure du tableau 5 fournit une estimation, à partir de nos don
 
 12.  Fiscalité et santé publique : état des lieux des taxes comportemen­ tales, Rapport du Sénat, 2014, https://www.senat.fr/notice-rapport/2013/ r13-399-notice.html. Sur la déconnexion entre fiscalité et enjeux sanitaires, voir les contributions récentes de Spach (2016) ou Mété (2017), ainsi que Nourrisson (1990) pour une étude historique.
 
-#### Tableau 5 – Recettes fiscales et décomposition du prix (€/L et €/10 g d’alcool pur) par catégorie d’alcools
-
 <!-- tableau id=p009-t510 pages=9 -->
-Tableau 5 – Recettes fiscales et décomposition du prix (€/L et €/10 g d’alcool pur) par catégorie d’alcools
+- **Titre** : Tableau 5 – Recettes fiscales et décomposition du prix (€/L et €/10 g d’alcool pur) par catégorie d’alcools
 
 |  | Cidres | Bières | Apéritifs | Alcools forts | Vins › tranquilles | Vins › mousseux | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -374,12 +355,11 @@ Tableau 5 – Recettes fiscales et décomposition du prix (€/L et €/10 g d�
 | ›› Taxes hors TVA (%) | 0.66 | 20.39 | 26.79 | 62.46 | 1.28 | 1.01 |  |
 | ›› Prix brut (€/L) | 1.98 | 1.39 | 3.67 | 5.00 | 2.87 | 8.80 |  |
 | › Prix brut (€/10 g) | 0.69 | 0.36 | 0.37 | 0.16 | 0.30 | 0.93 |  |
+
+- **Note** : quantités pondérées par les poids d’échantillonnage et ramenées à la population française ; charge fiscale apparente = 100 x recette fiscale / chiffre d’affaires ; prix pondérés par les quantités et par les poids d’échantillonnage ; TVA exprimée en pourcentage du prix TTC et taxes hors TVA exprimées en pourcentage du prix hors TVA. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
 <!-- /tableau -->
 
-Note : quantités pondérées par les poids d’échantillonnage et ramenées à la population française ; charge fiscale apparente = 100 x recette fiscale / chiffre d’affaires ; prix pondérés par les quantités et par les poids d’échantillonnage ; TVA exprimée en pourcentage du prix TTC et taxes hors TVA exprimées en pourcentage du prix hors TVA. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
-
 <!-- p. 10 -->
-<!-- pied-page: 26 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 -->
 
 vigueur en France ne privilégient ni un objectif de rendement fiscal, ni des considérations de santé publique. Si leur objectif était de maximiser les recettes fiscales, elles devraient s’appliquer en priorité aux boissons les plus consommées (ou générant le plus gros chiffre d’affaires). Or le vin représente plus de la moitié des quantités d’alcool achetées, et ne contribue que pour 2.4 % du total des droits indirects. Si l’objectif était de minimiser les risques sur la santé, les taxes devraient être liées au degré d’alcool. Or, les vins (tranquilles et mousseux) sont peu taxés au regard de leur contenu en alcool et en compa­ raison avec les bières.
 
@@ -395,10 +375,8 @@ La fiscalité actuelle favorise les vins par rapport notamment aux alcools forts
 
 ### La régressivité de la fiscalité actuelle est révélée par les différences de taux d’effort fiscal des
 
-#### Tableau 6 – Taux d'effort et de taxation implicite par catégorie de ménages (%)
-
 <!-- tableau id=p010-t606 pages=10 -->
-Tableau 6 – Taux d'effort et de taxation implicite par catégorie de ménages (%)
+- **Titre** : Tableau 6 – Taux d'effort et de taxation implicite par catégorie de ménages (%)
 
 |  | Total | Classe › Aisée Modeste | Nombre de verres par jour › ≤ 1 ]1;2] | Nombre de verres par jour › >2 |
 | --- | --- | --- | --- | --- |
@@ -411,13 +389,12 @@ Tableau 6 – Taux d'effort et de taxation implicite par catégorie de ménages
 | Taux de taxation implicite |  |  |  |  |
 | › Non ajusté | 59.61 | 67.77 51.31 | 55.52 63.05 | 72.36 |
 | › Ajusté | 59.61 | 65.27 53.76 | 55.58 62.67 | 72.48 |
-<!-- /tableau -->
 
-Note : valeurs pondérées par les poids d’échantillonnage ; les taux sont calculés par rapport au revenu auto-déclaré par le ménage dans KWP. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
+- **Note** : valeurs pondérées par les poids d’échantillonnage ; les taux sont calculés par rapport au revenu auto-déclaré par le ménage dans KWP. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: La régulation des prix des alcools en France -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 27 -->
 
 ajusté des différences sociodémographiques est de 65.27 % pour les ménages modestes, contre 53.71 % pour les ménages aisés, ce qui pose une question d’équité horizontale, un euro dépensé en alcool n’étant pas taxé identiquement selon le niveau de vie du ménage.
 
@@ -440,7 +417,6 @@ Hormis le cas du prix unitaire minimum considéré seul, c’est‑à‑dire non
 ### Finalement, la régressivité observée dans les taux d’effort s’explique d’une part par des inégalités
 
 <!-- p. 12 -->
-<!-- pied-page: 28 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 -->
 
 Dans le cas d’une taxe progressive, t augmente avec le degré d’alcool. Considérons pour le degré d’alcool les 6 intervalles suivants : [0 ; 5[, [5 ; 10[, [10 ; 15[, [15 ; 25[, [25 ; 45[ et [45 ; 100]. La valeur de t est différente pour chaque intervalle. Nous avons supposé qu’elle serait deux fois plus élevée dans le second intervalle que dans le premier, trois fois plus élevée dans le troisième, etc., et marginalement croissante. Avec une taxa­ tion progressive, la taxe t varie pour chaque degré d’alcool d’une boisson : un vin titrant d =13 degrés se verra appliquer une taxe t x = sur ses 5 premiers degrés, une taxe t x = × 2 sur les 5 suivants, et une autre t x = × 3 sur les 3 derniers, soit au total τ = × + × + × ( )× = × − ( )× 1 5 2 5 3 3 3 15 x d x  euros par litre. Le tableau S4‑1 de l’Annexe en ligne S4 résume ces éléments.
 
@@ -463,7 +439,7 @@ Enfin, pour ce qui est du prix unitaire minimum, nous avons considéré tout d�
 ### Nous pouvons simuler de manière purement comptable l’impact attendu de ces scénarios sur les prix et les recettes fiscales en supposant que
 
 <!-- tableau id=p012-t728 pages=12 -->
-Tableau 7 – Scénarios
+- **Titre** : Tableau 7 – Scénarios
 
 | Taxe uniforme Taxe progressive | Taxe uniforme Taxe progressive | Taxe uniforme Taxe progressive |
 | --- | --- | --- |
@@ -472,35 +448,30 @@ Tableau 7 – Scénarios
 
 <!-- p. 13 -->
 <!-- entete-page: La régulation des prix des alcools en France -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 29 -->
 
 ne varie pas. En revanche, le tableau S4‑2 de l’Annexe en ligne S4 montre que la répartition de la recette entre groupes d’alcools varie beaucoup. La contribution des vins est en forte hausse, compensant la baisse de celle des alcools forts, et augmentant la recette globale
 
 dans les scénarios de prix minimum S5 et S6. L’adoption de taux élevés (S2 et S4) amplifie encore les impacts sur les vins, et atténue plutôt les impacts sur les recettes fiscales provenant des alcools forts. Étant donné que les quantités sont fixées, ces variations reflètent uniquement
 
-#### Tableau 8 – Prix unitaires moyens avant et après réforme en €/L (variation relative en %)
-
 <!-- tableau id=p013-t175 pages=13 -->
-Tableau 8 – Prix unitaires moyens avant et après réforme en €/L (variation relative en %)
+- **Titre** : Tableau 8 – Prix unitaires moyens avant et après réforme en €/L (variation relative en %)
 
 | Cidres Bières › Apéritifs Alcools forts Vins tranquilles | Fiscalité actuelle › 2.40 2.08 › 5.59 16.12 3.49 | Taxe uniforme › Taux bas Taux élevé (S1) (S2) › 2.69 (+12.1) 3.01 (+25.4) 2.08 (0.0) 2.51 (+20.7) › 5.45 (−2.5) 6.55 (+17.2) 9.33 (−42.1) 12.71 (−21.2) 4.49 (+28.7) 5.54 (+58.7) | Taxe progressive › Taux bas Taux élevé (S3) (S4) › 2.54 (+5.8) 2.67 (+11.2) 1.90 (−8.7) 2.10 (+1.0) › 5.46 (−2.3) 6.37 (+14.0) 12.15 (−24.6) 17.27 (+7.1) 4.37 (+25.2) 5.15 (+47.6) | Prix minimum › Droits actuels Taxe progressive (S5) (S6) › 2.40 (0.0) 2.54 (+5.8) 2.26 (+8.7) 2.19 (+5.3) › 6.13 (+9.7) 6.05 (+8.2) 17.38 (+7.8) 16.40 (+1.7) 4.95 (+41.8) 5.23 (+49.9) |
 | --- | --- | --- | --- | --- |
 | Vins mousseux | 10.66 | 11.57 (+8.5) 12.61 (+18.3) | 11.46 (+7.5) 12.21 (+14.5) | 10.91 (+2.3) 11.53 (+8.2) |
+
+- **Note** : prix pondérés par les quantités et par les poids d’échantillonnage. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
 <!-- /tableau -->
 
-Note : prix pondérés par les quantités et par les poids d’échantillonnage. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
-
-#### Tableau 9 – Prix unitaires moyens avant et après réforme en €/verre standard (variation relative en %)
-
 <!-- tableau id=p013-t379 pages=13 -->
-Tableau 9 – Prix unitaires moyens avant et après réforme en €/verre standard (variation relative en %)
+- **Titre** : Tableau 9 – Prix unitaires moyens avant et après réforme en €/verre standard (variation relative en %)
 
 | Cidres Bières › Apéritifs Alcools forts Vins tranquilles | Fiscalité actuelle › 0.83 0.53 › 0.56 0.52 0.36 | Taxe uniforme › Taux bas Taux élevé (S1) (S2) › 0.94 (+13.3) 1.05 (+26.5) 0.54 (+1.9) 0.65 (+22.6) › 0.55 (−1.8) 0.66 (+17.9) 0.30 (−42.3) 0.41 (−21.2) 0.47 (+30.6) 0.57 (+58.3) | Taxe progressive › Taux bas Taux élevé (S3) (S4) › 0.88 (+6.0) 0.93 (+12.0) 0.49 (−7.5) 0.54 (+1.9) › 0.55 (−1.8) 0.64 (+14.3) 0.40 (−23.1) 0.56 (+7.7) 0.45 (+25.0) 0.54 (+50.0) | Prix minimum › Droits actuels Taxe progressive (S5) (S6) › 0.83 (0.0) 0.88 (+6.0) 0.58 (+9.4) 0.56 (+5.7) › 0.61 (+8.9) 0.61 (+8.9) 0.57 (+9.6) 0.53 (+1.9) 0.52 (+44.4) 0.54 (+50.0) |
 | --- | --- | --- | --- | --- |
 | Vins mousseux | 1.13 | 1.23 (+8.8) 1.34 (+18.6) | 1.22 (+8.0) 1.30 (+15.0) | 1.16 (+2.7) 1.22 (+8.0) |
-<!-- /tableau -->
 
-Note : prix pondérés par les quantités et par les poids d’échantillonnage. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
+- **Note** : prix pondérés par les quantités et par les poids d’échantillonnage. Source et champ : données Kantar WorldPanel 2014 ; ménages non abstinents du panel constant (N = 6 353).
+<!-- /tableau -->
 
 ### des différences dans les variations de charges fiscales entre catégories d’alcools.
 
@@ -513,7 +484,6 @@ Le tableau S4‑3 de l’Annexe en ligne S4 permet de détailler un peu plus p
 19.  Dans les quatre premiers scénarios, l’impact sur les prix est à peu près identique quelle que soit la valeur unitaire (environ +1.00, +2.06, +0.89 et +1.66 €/litre, respectivement).
 
 <!-- p. 14 -->
-<!-- pied-page: 30 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 -->
 
 ### * * *
 
@@ -537,7 +507,6 @@ Les travaux d’évaluation ex post de transmis­ sion de variations de taxe au
 
 <!-- p. 15 -->
 <!-- entete-page: La régulation des prix des alcools en France -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 31 -->
 
 évaluations proposent également des résultats qui convergent vers deux conclusions importantes. Premièrement, les variations de taxes d’accises sont généralement mieux transmises aux prix que les variations de taxe ad valorem (Carbonnier, 2013 ; Shrestha & Markowitz, 2016 ; Ardalan & Kessing, 2021). Deuxièmement, il existe une hétérogénéité des taux de transmission en fonc­ tion, d’une part du positionnement en qualité des produits, d’autre part des caractéristiques du marché (segments de consommateurs, structure de la concurrence ; voir Shang et al., 2020 ; Hindriks & Serse, 2019). En particulier, certaines hausses de taxes (d’accises et ad valorem) ont été sous‑transmises aux prix des produits d’entrée de gamme et sur‑transmises aux prix des produits plus haut de gamme, sans que les taux de transmission soient très éloignés de 100 % (Ally et al., 2014 ; Wilson et al., 2021). Cette sous‑transmission pourrait légèrement atténuer l’efficacité de réformes fiscales, les groupes à risque privilégiant l’achat d’alcool bon marché.
 
@@ -554,12 +523,10 @@ Quel peut être l’impact final sur la consommation d’alcool pur ? Une polit
 Ally, A. K, Meng, Y., Chakraborty, R., Dobson, P. W., Seaton, J. S., Holmes, J., Angus, C., Guo, Y., Hill‑McManus, D., Brennan, A. & Meier, P. S. (2014). Alcohol tax pass‑through across the product and price range: do retailers treat cheap alcohol differently? Addiction, 109(12), 1994–2002. https://doi.org/10.1111/add.12590 Arnaud, C., Giraud‑Heraud, E. & Hammoudi, H. (2002). Barrières fiscales et commerce international : l’exemple des vins et spiritueux. Économie rurale, 267, 79–90. https://doi.org/10.3406/ecoru.2002.5296 Ardalan, A. & Kessing, S. G. (2021). Tax pass‑through in the European beer market. Empirical Economics, 60, 919–940. https://doi.org/10.1007/s00181-019-01767-5 Asplund, M., Richard, F. & Wilander, F. (2007). Demand and distance: Evidence on cross‑border shopping. Journal of Public Economics, 91(1‑2), 141–157. https://doi.org/10.1016/j.jpubeco.2006.05.006
 
 <!-- p. 16 -->
-<!-- pied-page: 32 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 -->
 
 Beatty, T. K. M., Larsen, E. R. & Sommervoll, D. E. (2009). Driven to drink: Sin taxes near a border. Journal of Health Economics, 28, 1175–1184. https://doi.org/10.1016/j.jhealeco.2009.08.002 Bègue, L. (2012). Conduites agressives et alcoolisation. Economie et Statistique, 448‑449, 177–190. https://doi.org/10.3406/estat.2011.9757 Bonaldi, C. & Hill, C. (2019). La mortalité attribuable à l’alcool en France en 2015. Bulletin Épidémiologique Hebdomadaire, 5‑6, 97–108. http://invs.santepubliquefrance.fr/beh/2019/5-6/2019_5-6_2.html Byrnes, J., Shakeshaft, A., Petrie, D & Doran, C. M. (2016). Is response to price equal for those with higher alcohol consumption? European Journal of Health Economics, 17, 23–29. https://doi.org/10.1007/s10198-014-0651-z Caillavet, F., Darmon, N., Létoile, F. & Nichèle, V. (2019). Quatre décennies d’achats alimentaires : évolu­ tions des inégalités de qualité nutritionnelle en France, 1971‑2010. Economie et Statistique, 513, 69–89. https://doi.org/10.24187/ecostat.2019.513.2003 Calcott, P. (2019). Minimum unit prices for alcohol. Journal of Health Economics, 66, 18–26. https://doi.org/10.1016/j.jhealeco.2019.04.007 Carbonnier, C. (2013). Pass‑through of per unit and ad valorem consumption taxes: evidence from alcoholic beverages in France. The BE Journal of Economic Analysis & Policy, 13, 837–863. https://doi.org/10.1515/bejeap-2013-0047 Cubertafond, M. (2015). Entreprendre dans le vin : stratégies 360° pour réussir sur le marché mondial du vin. Paris: Eyrolles. Diamond, P. A. (1973). Consumption Externalities and Imperfect Corrective Pricing. The Bell Journal of Economics and Management Science, 526–538. https://doi.org/10.2307/3003052 Dubois, P., Griffith, R. & O’Connell, M. (2022). The Use of Scanner Data for Economics Research. Annual Review of Economics, 14, 723–745. https://doi.org/10.1146/annurev-economics-051520-024949 Gallet, C. A. (2007). The demand for alcohol: A meta‑analysis of elasticities. The Australian Journal of Agricultural and Resource Economics, 51, 121–135. https://doi.org/10.1111/j.1467-8489.2007.00365.x Griffith, R., O’Connell, M. & Smith, K. (2019). Tax design in the alcohol market. Journal of Public Economics, 172, 20–35. https://doi.org/10.1016/j.jpubeco.2018.12.005 Hindriks, J. & Serse, V. (2019). Heterogeneity in the tax pass‑through to spirit retail prices: Evidence from Belgium. Journal of Public Economics, 176, 142–160. https://doi.org/10.1016/j.jpubeco.2019.06.009 Inserm (2021). Réduction des dommages associés à la consommation d’alcool. Collection Expertise collective. Montrouge : EDP Sciences, XII–723. https://www.ipubli.inserm.fr/handle/10608/10638 Jusot, F., Tubeuf, S. & Trannoy, A. (2013). Circumstances and efforts: How important is their correlation for the measurement of inequality of opportunity in health? Health Economics, 22, 1470–1495. https://doi.org/10.1002/hec.2896 Kopp, P. (2015). Le coût social des drogues en France. Saint‑Denis: Observatoire Français des Drogues et des Toxicomanies. https://www.ofdt.fr/publications/collections/etudes-et-recherches/2015/le-cout-social-des-drogues-en-france-decembre-2015/ Kopp, P. (2023). Le coût social des drogues : estimation en France en 2019. Saint‑Denis: Observatoire Français des Drogues et des Tendances addictives. https://www.ofdt.fr/publications/collections/methode/le-cout-social-des-drogues-estimation-en-france-en-2019/ Llopis, E. J., O’Donnell, A. & Anderson, P. (2021). Impact of price promotion, price, and minimum unit price on household purchases of low and no alcohol beers and ciders: Descriptive analyses and interrupted time series analysis of purchase data from 70,303 British households, 2015–2018 and first half of 2020. Social Science & Medicine, 270, 113690. https://doi.org/10.1016/j.socscimed.2021.113690 Mété, D. (2017). Fiscalité des rhums traditionnels en outre‑mer et santé publique : l’exemple de l’île de La Réunion. Revue d’Épidémiologie et de Santé Publique, 65, 443–452. https://doi.org/10.1016/j.respe.2017.06.003 Nelson, J. P. (2013). Meta‑analysis of alcohol price and income elasticities with corrections for publication bias. Health Economics Review, 3, 17. https://doi.org/10.1186/2191-1991-3-17 Nelson, J. P. (2014). Estimating the price elasticity of beer: Meta‑analysis of data with heterogeneity, dependence, and publication bias. Journal of Health Economics, 33, 180–187. https://doi.org/10.1016/j.jhealeco.2013.11.009 Nelson, J. P. (2015). Binge drinking and alcohol prices: A systematic review of age‑related results from econo­ metric studies, natural experiments and field studies. Health Economics Review, 5, 6. https://doi.org/10.1186/s13561-014-0040-4 Nourrisson, D. (1990). Le buveur du XIXe siècle. Paris: Albin Michel.
 
 <!-- p. 17 -->
 <!-- entete-page: La régulation des prix des alcools en France -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 541, 2023 33 -->
 
 OCDE (2021). Preventing Harmful Alcohol Use. Paris: OCDE, collection OECD Health Policy Studies. https://doi.org/10.1787/6e4b4ffb-en OMS (2010). Global Strategy to Reduce the Harmful Use of Alcohol. Genève: Organisation Mondiale de la Santé. https://www.who.int/publications/i/item/9789241599931 Palle, C. (2013). Le poids économique de l’alcool. In: OFDT (Ed.), Drogues et addictions, données essen­ tielles, Ch. 7. Paris: OFDT. http://www.ofdt.fr/BDD/publications/docs/da13tra.pdf Pryce, R., Hollingsworth, B. & Walker, I. (2019). Alcohol quantity and quality price elasticities: Quantile regression estimates. European Journal of Health Economics, 20, 439–454. https://doi.org/10.1007/s10198-018-1009-8 Ren, Y., Chase, E., d’Almeida, T., Allègre, J., Latino‑Martel, P., Deschamps, V., Arwidson, P., Etilé, F., Hercberg, S., Touvier, M. & Julia, C. (2021). Modelling the number of avoidable new cancer cases in France attributable to alcohol consumption by following official recommendations: a simulation study. Addiction, 116, 2316–2325. https://doi.org/10.1111/add.15426 Richard, J.‑B., Palle, C., Guignard, R., Nguyen‑Thanh, V., Beck, F. & Arwidson, P. (2015). La consomma­ tion d’alcool en France en 2014. Évolutions, 32, 1–6. https://www.santepubliquefrance.fr/determinants-de-sante/ alcool/documents/article/la-consommation-d-alcool-en-france-en-2014 Ruhm, C. J., Jones, A. S., McGeary, K. A., Kerr, W. C., Terza, J. V., Greenfield, T. K. & Pandian, R. S. (2012). What U.S. data should be used to measure the price elasticity of demand for alcohol? Journal of Health Economics, 31, 851–862. https://doi.org/10.1016/j.jhealeco.2012.08.002 Ruiz, N. & Trannoy, A. (2008). Le caractère régressif des taxes indirectes : les enseignements d’un modèle de micro‑simulation. Economie et Statistique, 413, 21–46. https://doi.org/10.3406/estat.2008.7034 Shang, C., Ngo, A. & Chaloupka, F. J. (2020). The pass‑through of alcohol taxes to prices in OECD countries. European Journal of Health Economics, 21, 855–867. https://doi.org/10.1007/s10198-020-01177-w Sharma, A., Etilé, F. & Sinha, K. (2016). The effect of introducing a minimum price on the distribution of alco­ hol purchase: a counterfactual analysis. Health Economics, 25, 1182–1200. https://doi.org/10.1002/hec.3388 Shrestha, V. (2015). Estimating the price elasticity of demand for different levels of alcohol consumption among young adults. American Journal of Health Economics, 1, 224–254. https://doi.org/10.1162/AJHE_a_00013 Shrestha, V. & Markowitz, S. (2016). The pass‑through of beer taxes to prices: Evidence from state and fede­ ral tax changes. Economic Inquiry, 54, 1946–1962. https://doi.org/10.1111/ecin.12343 Spach, M. (2016). Enjeux économiques et politiques publiques de lutte contre la consommation nocive d’al­ cool en France. Santé Publique, 28, 461–470. https://doi.org/10.3917/spub.164.0461 Wagenaar, A. C., Salois, M. J. & Komro, K. A. (2009). Effects of beverage alcohol price and tax levels on drinking: A meta‑analysis of 1003 estimates from 112 studies. Addiction, 104, 179–190. https://doi.org/10.1111/j.1360-0443.2008.02438.x Wilson, L. B., Pryce, R., Angus, C., Hiscock, R., Brennan, A. & Gillespie, D. (2021). The effect of alco­ hol tax changes on retail prices: how do on‑trade alcohol retailers pass through tax changes to consumers? European Journal of Health Economics, 22, 381–392. https://doi.org/10.1007/s10198-020-01261-1 Xuan, Z., Babor, T. F., Naimi, T.S., Blanchette, J. G. & Chaloupka, F. J. (2016). Comment on “binge drin­ king and alcohol prices. Health Economics Review, 6, 4. https://doi.org/10.1186/s13561-016-0082-x Zhen, C., Taylor, J. L., Muth, M. K. & Leibtag, E. (2009). Understanding differences in self‑reported expen­ ditures between household scanner data and diary survey data: A comparison of Homescan and consumer expenditure survey. Applied Economic Perspectives and Policy, 31, 470–492. https://doi.org/10.1111/j.1467-9353.2009.01449.x

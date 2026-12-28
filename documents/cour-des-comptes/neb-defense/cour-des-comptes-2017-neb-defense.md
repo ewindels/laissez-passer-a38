@@ -266,7 +266,7 @@ Par ailleurs, certaines mesures salariales (mesures indemnitaires annoncées dev
 L’exécution des crédits de la mission Défense est présentée dans le tableau n°1 ci-dessous.
 
 <!-- tableau id=p016-t363 pages=16 -->
-Tableau n° 1 :  Bilan global de l’exécution 2017 de la mission Défense
+- **Titre** : Tableau n° 1 :  Bilan global de l’exécution 2017 de la mission Défense
 
 | en Md€ | CP | CP hors CAS Pensions | REX | Total hors CAS Pensions |
 | --- | --- | --- | --- | --- |
@@ -278,9 +278,9 @@ Tableau n° 1 :  Bilan global de l’exécution 2017 de la mission Défense
 | LFR 2017 |  | 0,07 |  |  |
 | Total des crédits disponibles | 42,34 | 34,18 |  |  |
 | Exécution | 42,26 | 34,14 | 0,17 | 34,31 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 En excluant le CAS Pensions, les ressources exceptionnelles, les attributions de produits et fonds de concours et les transferts, le graphique 2 ci-dessous indique les montants de CP qui ont été rendus disponibles et exécutés (hors transferts). Ces crédits exécutés (33,22 Md€) n’atteignent pas le montant correspondant aux crédits de la LFI, augmenté des besoins de financements additionnels pour les OPEX-MISSINT (33,45 d€), laissant 0,23 Md€ à la charge de la mission Défense.
 
@@ -371,15 +371,15 @@ La comparaison du solde résultant des ouvertures, annulations, reports entrants
 Tableau n° 2 :  Besoins de financements additionnels OPEX-MISSINT et montants restant à la charge de la mission Défense après
 
 <!-- tableau id=p020-t218 pages=20 -->
-financements interministériels
+- **Titre** : financements interministériels
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Besoins de financements additionnels OPEX - MISSINT | 555 | 204 | 575 | 625 | 791 | 828 | 1008 |
 | Reste à charge de la mission Défense | 230 | 150 | 542 | 1046 | 460 | 113 | 226 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 Une programmation plus sincère de ces surcoûts, telle qu’elle est amorcée en 2018 avec une dotation de 650 M€ pour les OPEX, devrait contribuer à sortir de cette situation paradoxale où l’ouverture de crédits interministériels pour les OPEX-MISSINT pénalise l’exécution de la mission Défense et tout particulièrement le programme 146 qui supporte la quasi-totalité de ces annulations.
 
@@ -405,7 +405,7 @@ Graphique n° 4 : Utilisation des montants mis en réserve et gelés
 de la mission Défense (montants en M€ d’AE et de CP)
 
 <!-- tableau id=p021-t256 pages=21 -->
-Réserve en fin de
+- **Titre** : Réserve en fin de
 
 |  |  |
 | --- | --- |
@@ -417,9 +417,9 @@ Réserve en fin de
 | › 1745 | 1883 |
 |  | Dégel initial |
 | Réserve | 8 Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 Le graphique n°5 ci-dessous illustre l’évolution des montants gelés par programme au cours de l’exercice.
 
@@ -586,7 +586,7 @@ Ces constats plaident à nouveau pour limiter au maximum le recours à ce type d
 Tableau n° 3 : Historique de la consommation des crédits du CAS
 
 <!-- tableau id=p029-t245 pages=29 -->
-Immobilier
+- **Titre** : Immobilier
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -594,9 +594,9 @@ Immobilier
 | Exécution | 200 | 164 | 186 | 124 | 112 |  |
 | dont des dépenses ayant fait l'objet d'un engagement préalable sur le P212 | 180 | 125 | 95 | 0 | 0 |  |
 | Taux d'utilisation hors rétablissement de crédits | 10 % | 19 % | 40 % | 62 % | 56 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 S’agissant des recettes20, leur montant et leur calendrier restent incertains :
 
@@ -618,7 +618,7 @@ Recettes issues de cessions
 Le ministère des armées bénéficie de recettes issues de cessions de matériels, rattachées au P178 en tant que fonds de concours. La cible de 50 M€ prévue pour 2017 a été atteinte grâce à une cession réalisée en fin d’année.
 
 <!-- tableau id=p030-t462 pages=30 -->
-Tableau n° 4 :  Prévisions et exécution des ressources exceptionnelles
+- **Titre** : Tableau n° 4 :  Prévisions et exécution des ressources exceptionnelles
 
 | En M€ |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -628,9 +628,9 @@ Tableau n° 4 :  Prévisions et exécution des ressources exceptionnelles
 |  | Exécution | 8 | 54 |  |
 |  | Prévision | 250 | 250 | 190 |
 | Total | Exécution | 132 | 166 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées Note : les montants indiqués dans les lignes « prévisions » correspondent aux ressources exceptionnelles prévues dans le cadre des LFI. Pour 2018, le ministère des armées indique que le document prévisionnel de gestion prévoit 176,7 M€ pour le CAS immobilier et 53,6 M€ pour les recettes issues de cessions.
+- **Source** : Cour des comptes d’après données du ministère des armées Note : les montants indiqués dans les lignes « prévisions » correspondent aux ressources exceptionnelles prévues dans le cadre des LFI. Pour 2018, le ministère des armées indique que le document prévisionnel de gestion prévoit 176,7 M€ pour le CAS immobilier et 53,6 M€ pour les recettes issues de cessions.
+<!-- /tableau -->
 
 Le tableau n° 4 ci-dessus présente le bilan d’exécution de l’ensemble des ressources exceptionnelles de la mission Défense en 2017.
 
@@ -768,7 +768,7 @@ Source : Cour des comptes d’après documentation budgétaire (RAP 2009 à 2015
 Les restes à payer de la mission Défense ont augmenté de 3,4 % depuis fin 2016 pour atteindre 52,1 Md€. L’annulation des 850 M€ de CP, sans annulation d’AE associés, contribuera à augmenter ces restes à payer. En effet, l’intégralité des AE ouvertes ont bien été soit engagées soit affectées, malgré les reports d’engagements de certains programmes qui ont été nécessaires en raison de l’annulation de CP.
 
 <!-- tableau id=p035-t570 pages=35 -->
-Tableau n° 5 :  Restes à payer de la mission Défense
+- **Titre** : Tableau n° 5 :  Restes à payer de la mission Défense
 
 | Restes à payer en M€ | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 | au 31/12/2017 |
 | --- | --- | --- | --- | --- |
@@ -777,9 +777,9 @@ Tableau n° 5 :  Restes à payer de la mission Défense
 | P178 | 6 570 | 7 847 | 9 424 | 9 575 |
 | P212 | 3 013 | 3 087 | 3 481 | 3 612 |
 | Mission Défense | 47 035 | 48 093 | 50 400 | 52 108 |
-<!-- /tableau -->
 
-Source : données du ministère des armées
+- **Source** : données du ministère des armées
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -817,7 +817,7 @@ Les cibles de report de charges, associées à la trajectoire des crédits de pa
 <!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t206 pages=38 -->
-Tableau n° 6 :  Reports de charges28 hors titre 2 de la mission Défense sur 2014 à 2017, ventilées par programme budgétaire
+- **Titre** : Tableau n° 6 :  Reports de charges28 hors titre 2 de la mission Défense sur 2014 à 2017, ventilées par programme budgétaire
 
 | en M€ | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 | au 31/12/2017 |
 | --- | --- | --- | --- | --- |
@@ -826,9 +826,9 @@ Tableau n° 6 :  Reports de charges28 hors titre 2 de la mission Défense sur 20
 | P178 | 821 | 778 | 904 | 932 |
 | P212 | 112 | 98 | 204 | 211 |
 | Mission Défense | 3 362 | 2 986 | 3 010 | 3 149 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées (données CBCM du 26 février 2018)
+- **Source** : Cour des comptes d’après données du ministère des armées (données CBCM du 26 février 2018)
+<!-- /tableau -->
 
 Le maintien du report de charges à un niveau significatif (3,1 Md€ hors titre 2, soit 14,9 % des montants hors titre 2 de la mission) et en légère hausse par rapport à celui de fin 2016 (3 Md€) pose la question des conditions d’entrée dans la future période de programmation. Le rapport annexé à la LPM prévoit en effet une trajectoire prévisionnelle de maîtrise puis de réduction du report de charges. Exprimé en pourcentage de crédits hors masse salariale, l’objectif est ainsi de contenir le report de charges à 16 % en 2019 et 10 % d’ici 2025. Le montant de report de charges fin 2018 sera déterminant pour le respect des trajectoires de programmation de la LPM.
 
@@ -846,7 +846,7 @@ L’analyse des dettes fournisseurs29, qui sont l’une des deux composantes du 
 Tableau n° 7 : Dettes fournisseurs hors titre 2 de la mission Défense
 
 <!-- tableau id=p039-t206 pages=39 -->
-sur 2014 à 2017, ventilées par programme budgétaire
+- **Titre** : sur 2014 à 2017, ventilées par programme budgétaire
 
 | en M€ | au 31/12/2014 | au 31/12/2015 | au 31/12/2016 | au 31/12/201730 |
 | --- | --- | --- | --- | --- |
@@ -855,9 +855,9 @@ sur 2014 à 2017, ventilées par programme budgétaire
 | P178 | 407 | 303 | 391 | 314 |
 | P212 | 45 | 31 | 115 | 112 |
 | Mission Défense | 2294 | 1764 | 1615 | 1483 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 En tendance opposée à l’augmentation constatée des charges à payer, les dettes fournisseurs présentent une tendance à la baisse, qui semble cohérente avec le dégel des 700 M€ ayant permis de solder des engagements en toute fin d’année.
 
@@ -946,9 +946,9 @@ Les évolutions de périmètre ne peuvent expliquer seules cet écart. Les princ
 | Plafond d'emplois (LFI) | 271 510 | 273 280 | \+1 770 |
 | Exécution du plafond d'emplois | 265 764 | 267 263 | \+ 1 499 |
 | Écart entre plafond et exécution | -5 746 | -6 017 | -271 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 La sous-exécution du plafond d’emplois est principalement portée par les effectifs militaires (-428 ETP), notamment les sous-officiers (-201 ETP) et les volontaires (-139 ETP), en raison de départs supérieurs aux prévisions auxquels s’additionnent de moindres recrutements. Pour le personnel civil, le sous-effectif résulte principalement des départs constatés dans la catégorie des ouvriers de l’État (1375 sorties prévues pour 2017 contre 418 recrutements).
 
@@ -1149,7 +1149,7 @@ La mission Défense comporte les dépenses fiscales suivantes :
 <!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t194 pages=52 -->
-Tableau n° 8 :  Dépenses fiscales de la mission Défense
+- **Titre** : Tableau n° 8 :  Dépenses fiscales de la mission Défense
 
 | N° DF | 2016 › Montant en M€ | 2016 › Nombre de bénéficiaires | 2017 › Montant en M€ | 2017 › Nombre de bénéficiaires |
 | --- | --- | --- | --- | --- |
@@ -1160,9 +1160,9 @@ Tableau n° 8 :  Dépenses fiscales de la mission Défense
 | 230605 (P212) | 7 | 900 | 7 | 900 |
 | 090201 (P212) | 3 | 254 | 3 | 254 |
 | Total | 74 |  | 110 |  |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 La Cour rappelle sa recommandation d’évaluer les dépenses fiscales de manière plus précise.
 
@@ -1262,7 +1262,7 @@ La trésorerie de l’OCCAR est présentée dans le tableau n°10 ci-après.
 <!-- entete-page: MISSION DÉFENSE 57 -->
 
 <!-- tableau id=p057-t194 pages=57 -->
-Tableau n° 9 : Montant de la trésorerie française à l’OCCAR
+- **Titre** : Tableau n° 9 : Montant de la trésorerie française à l’OCCAR
 
 | En M€ | Balance au 1er janvier | Contributions et autres encaissements | Décaissements | Balance au 31 décembre |
 | --- | --- | --- | --- | --- |
@@ -1272,9 +1272,9 @@ Tableau n° 9 : Montant de la trésorerie française à l’OCCAR
 | 2015 | 694 | 520 | 1 002 | 212 |
 | 2016 | 212 | 1 896 | 1 014 | 1 094 |
 | 2017 | 1094 | 797 | 1061 | 830 |
-<!-- /tableau -->
 
-Source : données du ministère des armées
+- **Source** : données du ministère des armées
+<!-- /tableau -->
 
 La trésorerie française à l’OCCAR est en décroissance en 2017 par rapport à 2016 mais reste importante. Le niveau atteint interroge sur les modalités de programmation et de pilotage de la part française. Une programmation au plus juste suppose toutefois d’être en mesure d’honorer de façon réactive les demandes d’appels de fonds, ce que les mesures de régulation infra-annuelles rendent difficile.
 

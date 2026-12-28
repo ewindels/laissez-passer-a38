@@ -46,7 +46,7 @@ errata: []
 ## Programme 121 – Concours financiers aux régions
 
 <!-- tableau id=p002-t405 pages=2 -->
-Programme 122 – Concours spécifiques et administration
+- **Titre** : Programme 122 – Concours spécifiques et administration
 
 |  | LFI | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -148,10 +148,8 @@ A droit constant et à pratique inchangée, des économies ne semblent pas possi
 
 ## crédits
 
-##### Programmation et exécution des crédits en AE
-
 <!-- tableau id=p007-t495 pages=7 -->
-Programmation et exécution des crédits en AE
+- **Titre** : Programmation et exécution des crédits en AE
 
 | Autorisations d'engagement (en M€) | Programme 119 | Programme 120 | Programme 121 | Programme 122 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -218,10 +216,8 @@ finances. Des crédits ont ainsi été annulés par les deux lois de finances re
 
 Le contrôleur budgétaire et comptable ministériel s’interrogeait, dans son avis sur les programmes de la mission Relations avec les collectivités territoriales, « sur la fiabilité de [la] programmation qui [lui apparaissait] pour partie surévaluée »8. Dès le premier suivi de gestion de 2014, la direction générale des collectivités locales a réduit, de plus d’un tiers, son estimation des besoins au titre de la dotation de développement urbain (DDU). Pour la DETR, la prévision de dépense inscrite dans le document de répartition initiale des crédits et des emplois pour 2014 était supérieure de 12,4 M€ à l’exécution. Toutefois, l’écart entre les besoins exprimés, les crédits votés et l’exécution en CP tend à se réduire compte tenu d’une meilleure programmation, conformément aux recommandations de la Cour.
 
-##### Crédits en AE et CP dédiés à la DETR et à la DDU
-
 <!-- tableau id=p009-t390 pages=9 -->
-Crédits en AE et CP dédiés à la DETR et à la DDU
+- **Titre** : Crédits en AE et CP dédiés à la DETR et à la DDU
 
 | M€ | DETR › AE | DETR › CP | DDU › AE | DDU › CP |
 | --- | --- | --- | --- | --- |
@@ -235,9 +231,9 @@ Crédits en AE et CP dédiés à la DETR et à la DDU
 | Crédits disponibles 2014 | 615,8 | 558,9 | 100,0 | 54,0 |
 | Exécution 2014 | 610,6 | 557,6 | 99,7 | 54,1 |
 | LFI 2015 | 815,7 | 610,4 | 100,0 | 70,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Une sous-budgétisation d’autres dépenses
 
@@ -392,9 +388,9 @@ Enfin, les subventions pour travaux divers d’intérêt local, au sein du progr
 | Crédits disponibles | 94,3 | 113,2 | 41,6 | 26,7 | 3,9 | 3,9 |
 | Exécution 2014 | 93,8 | 113,1 | 41,2 | 26,2 | 3,9 | 3,9 |
 | LFI 2015 | 104,8 | 104,8 | 0,0 | 24,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### C - Les dépenses d’investissement de la DGCL
 

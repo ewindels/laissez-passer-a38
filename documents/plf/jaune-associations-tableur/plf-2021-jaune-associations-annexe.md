@@ -53,7 +53,7 @@ Crédits attribués au monde associatif en 2019
 # colonne L
 
 <!-- tableau id=p002-t002 feuille="colonne L" plage=A2:B270 -->
-Pour le jaune associations : utilisation dans la colonne nomenclaure juridique Utilisation du niveau 3 de la nomenclature INSEE définie par le comité interministériel SIRENE
+- **Titre** : Pour le jaune associations : utilisation dans la colonne nomenclaure juridique Utilisation du niveau 3 de la nomenclature INSEE définie par le comité interministériel SIRENE
 
 | code | libellé |
 | --- | --- |
@@ -342,7 +342,7 @@ Intitulés NAF rév. 2, en 65 caractères
 Intitulés NAF rév. 2, en 40 caractères
 
 <!-- tableau id=p003-t004 feuille="colonne O" plage=A4:E2111 -->
-1
+- **Titre** : 1
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |

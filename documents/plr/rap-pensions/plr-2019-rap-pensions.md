@@ -297,19 +297,17 @@ Concernant le programme 741, les dépenses de pensions des fonctionnaires civils
 
 Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d'augmentation des dépenses, les taux de contributions ont nettement progressé depuis la création du CAS « Pensions ». Les taux civils ont progressé en effet de 3,05 points de pourcentage par an en moyenne entre 2006 et 2014 et les taux militaires de 3,26  points. Ils n’ont plus évolué depuis 2014.
 
-### Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2018
-
 <!-- tableau id=p014-t330 pages=14 -->
-Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2018
+- **Titre** : Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2018
 
 | Année | 2006 | / | 2010 | 2011 | 2012 | 2013 | 2014 | / | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | au titre des pensions civiles | 49,90 % | / | 62,14 % | 65,39 % | 68,59 % | 71,78 % * | 74,28 % | / | 74,28 % |
 | › au titre des pensions militaires | 100,00 % | / | 108,63 % | 114,14 % | 121,55 % | 126,07 % | 126,07 % | / | 126,07 % |
 | › au titre des allocations temporaire d’invalidité (civils) | 0,30 % | / | 0,33 % | 0,33 % | 0,33 % | 0,32 % | 0,32 % | / | 0,32 % |
-<!-- /tableau -->
 
-Note : * Le taux pour 2013 est présenté en moyenne annuelle (74,28 % sur les 11 premiers mois et 40,28 % en décembre). L’historique des taux depuis 2006 est disponible dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé chaque année au PLF.
+- **Note** : * Le taux pour 2013 est présenté en moyenne annuelle (74,28 % sur les 11 premiers mois et 40,28 % en décembre). L’historique des taux depuis 2006 est disponible dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé chaque année au PLF.
+<!-- /tableau -->
 
 ### Graphique : Progression des dépenses de pensions civiles et militaires de l’État et du régime des ouvriers d’État entre 1990 et 2019 (et en moyenne par an)
 
@@ -324,10 +322,8 @@ Concernant le programme 742, l’augmentation des dépenses de pensions des ouvr
 
 La subvention de l’État au Fonds spécial des pensions des ouvriers des établissements industriels d’État est également dynamique. De 2006 à 2019, elle progresse de 3,4 % par an en moyenne, soit une augmentation de 496 M€ sur la période. Cette subvention a toutefois connu entre 2018 et 2019 une baisse de 2,6 %, la subvention initialement prévue (1 447 M€) ayant été ajustée en cours d'année, via une moindre contribution du ministère des armées, afin d'optimiser la trésorerie du fonds spécial dans un contexte de taux bas.
 
-### Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
-
 <!-- tableau id=p015-t247 pages=15 -->
-Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
+- **Titre** : Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
 
 | Année | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -336,17 +332,15 @@ Tableau : Montant de la subvention d’équilibre du budget de l’État au FSP
 
 Outre la subvention, la participation de l’État au financement des dépenses du FSPOEIE prend la forme d’une contribution patronale lorsqu’il est juridiquement l’employeur. Le taux de cette contribution a été fixé à 35,01 % à compter du 1er janvier 2019. Malgré l’augmentation tendancielle des taux de la contribution employeur et de la cotisation salariale, la diminution massive des effectifs de cotisants (21 705 au 31 décembre 2019 contre 93 147 au 31 décembre 1990, soit -5 % par an) engendre une baisse des recettes de cotisations, ce qui explique une partie de la progression de la subvention d’équilibre.
 
-### Tableau : Taux de la contribution employeur au FSPOEIE (en %)
-
 <!-- tableau id=p015-t381 pages=15 -->
-Tableau : Taux de la contribution employeur au FSPOEIE (en %)
+- **Titre** : Tableau : Taux de la contribution employeur au FSPOEIE (en %)
 
 | Année | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux | 24,00 | 24,00 | 24,00 | 27,00 | 30,00 | 33,00 | 33,04* | 33,23 | 33,87 | 34,28 | 34,51 | 34,63 | 34,63 | 35,01 |
-<!-- /tableau -->
 
-Note : * Le taux pour 2012 est présenté en moyenne annuelle (33,0 % sur les 10 premiers mois et 33,23 % en novembre-décembre).
+- **Note** : * Le taux pour 2012 est présenté en moyenne annuelle (33,0 % sur les 10 premiers mois et 33,23 % en novembre-décembre).
+<!-- /tableau -->
 
 Depuis 2015, les taux tiennent compte de la combinaison des augmentations prévues par le décret n°  2012-847 du 2 juillet 2012 (financement de l’élargissement des départs anticipés pour carrière longue), par la réforme des retraites de 2013-2014 (décrets n°2013-1290 du 27 décembre 2013 et n° 2014-1531 du 17 décembre 2014 concrétisant l’augmentation de la cotisation déplafonnée à la Cnav de 0,05 point prévue pour 2015, 2016 et 2017) et par les accords Agirc-Arrco du 13 mars 2013 et du 30 octobre 2015.
 
@@ -403,10 +397,8 @@ La loi de finances initiale pour 2019 amenait le solde comptable cumulé du CAS 
 
 Le solde cumulé du compte s’élève à 7,9 Md€ à fin 2019, après 6,6 Md€ constaté en fin d’exercice 2018. Le montant correspondant au niveau du solde cumulé ne traduit par une immobilisation de trésorerie sur un compte de l’État (pas d’effet « cagnotte ») et ne peut pas non plus être utilisé pour financer d’autres types de dépenses, dans la mesure où il n’ouvre pas droit à la consommation de crédits budgétaires supplémentaires mais permet seulement d’assurer à chaque instant que toutes les dépenses du CAS Pensions auront été financées par des recettes préalables en lien direct avec la dépense, comme requis par la LOLF (l’objet du CAS Pensions étant de retracer exclusivement les dépenses et les recettes concourant au financement du régime de retraite de la fonction publique d’État et assimilés).
 
-### Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
-
 <!-- tableau id=p017-t247 pages=17 -->
-Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
+- **Titre** : Tableau : Solde cumulé du CAS « Pensions » en fin d’année (en Md€)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -754,7 +746,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 60 297 007 531 | 60 297 007 531 |  |
 | Total Exécution | 59 021 145 646 | 59 021 212 235 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -939,7 +931,7 @@ Enfin, dans le cadre du renouvellement du label « statistique publique » obt
 ### INDICATEUR 1.1 Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p032-t277 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,7 +956,7 @@ Source des données : Direction du budget / DGFiP - Service des retraites de l�
 ### INDICATEUR 1.2 Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p032-t638 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,7 +994,7 @@ La réalisation de l’année 2019 sera communiquée au titre du PAP 2021.
 ### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p033-t455 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1028,10 +1020,8 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p034-t262 pages=34 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,10 +1038,8 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 | Total des AE consommées |  | 55 346 220 723 | -6 990 | 1 412 166 | 55 347 625 898 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t494 pages=34 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1073,10 +1061,8 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t189 pages=35 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1076,8 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 | Total des AE consommées |  | 54 741 146 151 | 120 233 | 1 486 795 |  | 54 742 753 179 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t380 pages=35 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1125,7 +1109,7 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 | Ouvertures et annulations* hors titre 2 |  | \+3 539 079 |  |  | \+3 539 079 |  |
 | Total* | 54 742 753 179 | 56 488 726 413 | 55 347 625 898 | 54 742 682 389 | 56 488 726 413 | 55 347 696 689 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1133,10 +1117,8 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
-
 <!-- tableau id=p036-t442 pages=36 -->
-ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1144,10 +1126,8 @@ ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 | Total | 1 124 887 334 | 3 539 079 | 1 124 887 334 | 3 539 079 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p036-t570 pages=36 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1161,10 +1141,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p037-t264 pages=37 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1180,13 +1158,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 55 346 220 723 | 1 405 175 | 55 347 625 898 | 55 346 220 723 | 1 475 966 | 55 347 696 689 |
 | Crédits ouverts - crédits consommés |  | \+1 136 416 611 | \+4 683 904 | \+1 141 100 515 | \+1 136 416 611 | \+4 613 113 | \+1 141 029 724 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p037-t523 pages=37 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1206,10 +1182,8 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 <!-- p. 38 -->
 <!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p038-t157 pages=38 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -1219,10 +1193,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 4 683 904 | dont CP consommés en 2019 sur engagements 2019 (P4) | 1 475 966 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p038-t400 pages=38 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1248,10 +1220,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p039-t218 pages=39 -->
-Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
+- **Titre** : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1259,10 +1229,8 @@ Fonctionnaires civils relevant du code des pensions civiles et militaires de ret
 | Crédits de paiement | 45 160 200 000 | 2 400 000 | 45 162 600 000 | 45 165 518 520 | 1 449 514 | 45 166 968 034 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t361 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1284,7 +1252,7 @@ Les dépenses de pensions civiles s’élèvent à 44 603 M€ et restent en l
 Les tableaux suivants détaillent les écarts entre prévision et réalisation relatifs à la démographie (entrées et sorties de pensions), ainsi qu’au bilan financier inhérent. Ces impacts budgétaires tiennent compte à la fois des écarts de flux annuels (effet volume), des écarts de répartitions mensuelles des flux dans l'année, ainsi que des écarts sur les pensions moyennes des flux (effet prix).
 
 <!-- tableau id=p039-t706 pages=39 -->
-Comparaison des entrées et sorties de pensions civiles entre la prévision LFI et l’exécution :
+- **Titre** : Comparaison des entrées et sorties de pensions civiles entre la prévision LFI et l’exécution :
 
 | Nombre › Flux dans l’année | LFI › 2018 | Exécution › 2018 | LFI › 2019 | Exécution › 2019 |
 | --- | --- | --- | --- | --- |
@@ -1300,7 +1268,7 @@ Comparaison des entrées et sorties de pensions civiles entre la prévision LFI 
 <!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p040-t140 pages=40 -->
-Comparaison des dépenses de pensions civiles entre la prévision LFI et l’exécution
+- **Titre** : Comparaison des dépenses de pensions civiles entre la prévision LFI et l’exécution
 
 | En M€ | Civils › N=2019 › LFI | Civils › N=2019 › Exécution |
 | --- | --- | --- |
@@ -1338,10 +1306,8 @@ Les autres dépenses s’élèvent à 6 M€ et correspondent à des remboursem
 
 ### Action 02
 
-### Militaires relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p041-t162 pages=41 -->
-Militaires relevant du code des pensions civiles et militaires de retraite
+- **Titre** : Militaires relevant du code des pensions civiles et militaires de retraite
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,10 +1315,8 @@ Militaires relevant du code des pensions civiles et militaires de retraite
 | Crédits de paiement | 10 060 200 000 | 100 000 | 10 060 300 000 | 10 043 859 373 | 19 060 | 10 043 878 433 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t304 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1371,7 +1335,7 @@ Les dépenses de pensions militaires sont en ligne avec la prévision et s’él
 Les tableaux suivants détaillent les écarts entre prévision et réalisation relatifs à la démographie (entrées et sorties de pensions), ainsi qu’au bilan financier inhérent. Ces impacts budgétaires tiennent compte à la fois des écarts de flux annuels (effet volume), des écarts de répartitions mensuelles des flux dans l'année, ainsi que des écarts sur les pensions moyennes des flux (effet prix).
 
 <!-- tableau id=p041-t635 pages=41 -->
-Comparaison des entrées et sorties de pensions civiles entre la prévision LFI et l’exécution :
+- **Titre** : Comparaison des entrées et sorties de pensions civiles entre la prévision LFI et l’exécution :
 
 | Nombre › Flux dans l’année | LFI › 2018 | Exécution › 2018 | LFI › 2019 | Exécution › 2019 |
 | --- | --- | --- | --- | --- |
@@ -1387,7 +1351,7 @@ Comparaison des entrées et sorties de pensions civiles entre la prévision LFI 
 <!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p042-t126 pages=42 -->
-Comparaison des dépenses de pensions civiles entre la prévision LFI et l’exécution
+- **Titre** : Comparaison des dépenses de pensions civiles entre la prévision LFI et l’exécution
 
 | En M€ | Civils › N=2019 › LFI | Civils › N=2019 › Exécution |
 | --- | --- | --- |
@@ -1420,10 +1384,8 @@ Les autres dépenses de l’action 2 s’élèvent à 65 k€ et correspondent 
 
 ### Action 03
 
-### Allocations temporaires d'invalidité
-
 <!-- tableau id=p042-t706 pages=42 -->
-Allocations temporaires d'invalidité
+- **Titre** : Allocations temporaires d'invalidité
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1434,10 +1396,8 @@ Allocations temporaires d'invalidité
 <!-- p. 43 -->
 <!-- entete-page: PLR 2019 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 43 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t155 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1547,7 +1507,7 @@ De plus, les cotisations salariales s’établissent à 89,1 M€ fin 2019, cont
 ### INDICATEUR 1.1 Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p048-t272 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1569,7 +1529,7 @@ L’indicateur est établi en droit constaté.
 ### INDICATEUR 1.2 Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p048-t554 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1624,7 +1584,7 @@ La mise en œuvre du contrôle de liquidation dépend structurellement des dossi
 ### INDICATEUR 2.1 Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p051-t208 pages=51 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1657,7 +1617,7 @@ La prévision retient un taux de 90 % en raison de l’existence de certaines cr
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p052-t224 pages=52 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1687,10 +1647,8 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p053-t262 pages=53 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1709,10 +1667,8 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 | Total des AE consommées |  | 1 915 125 466 | 6 368 219 | 1 921 493 685 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t515 pages=53 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -1736,10 +1692,8 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p054-t189 pages=54 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1755,10 +1709,8 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 | Total des AE consommées |  | 1 909 762 971 | 8 499 180 |  | 1 918 262 151 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t401 pages=54 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -1792,15 +1744,13 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 | Ouvertures et annulations* hors titre 2 |  | \+1 654 820 |  |  | \+1 654 820 |  |
 | Total* | 1 918 262 151 | 1 980 205 848 | 1 921 493 685 | 1 918 262 151 | 1 980 205 848 | 1 921 493 685 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
-
 <!-- tableau id=p055-t524 pages=55 -->
-ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1808,10 +1758,8 @@ ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 | Total | 43 651 028 | 1 654 820 | 43 651 028 | 1 654 820 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p055-t652 pages=55 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1825,10 +1773,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p056-t258 pages=56 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,13 +1792,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 1 915 125 466 | 6 368 219 | 1 921 493 685 | 1 915 125 466 | 6 368 219 | 1 921 493 685 |
 | Crédits ouverts - crédits consommés |  | \+55 555 562 | \+3 156 601 | \+58 712 163 | \+55 555 562 | \+3 156 601 | \+58 712 163 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p056-t547 pages=56 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1870,10 +1814,8 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 <!-- p. 57 -->
 <!-- entete-page: PLR 2019 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 57 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p057-t167 pages=57 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -1883,10 +1825,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 3 156 601 | dont CP consommés en 2019 sur engagements 2019 (P4) | 6 368 219 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p057-t410 pages=57 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,10 +1852,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### Prestations vieillesse et invalidité
-
 <!-- tableau id=p058-t218 pages=58 -->
-Prestations vieillesse et invalidité
+- **Titre** : Prestations vieillesse et invalidité
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1923,10 +1861,8 @@ Prestations vieillesse et invalidité
 | Crédits de paiement | 1 870 200 000 |  | 1 870 200 000 | 1 859 122 022 |  | 1 859 122 022 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p058-t361 pages=58 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1943,10 +1879,8 @@ L’exécution est inférieure à la LFI en raison d’un montant moyen des pens
 
 ### Action 03
 
-### Autres dépenses spécifiques
-
 <!-- tableau id=p058-t641 pages=58 -->
-Autres dépenses spécifiques
+- **Titre** : Autres dépenses spécifiques
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1957,10 +1891,8 @@ Autres dépenses spécifiques
 <!-- p. 59 -->
 <!-- entete-page: PLR 2019 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 59 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p059-t145 pages=59 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1980,10 +1912,8 @@ Les dépenses de fonctionnement de cette action regroupent en 2019 les frais d�
 
 ### Action 04
 
-### Gestion du régime
-
 <!-- tableau id=p059-t498 pages=59 -->
-Gestion du régime
+- **Titre** : Gestion du régime
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1991,10 +1921,8 @@ Gestion du régime
 | Crédits de paiement |  | 7 300 000 | 7 300 000 |  | 5 803 579 | 5 803 579 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p059-t640 pages=59 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2010,10 +1938,8 @@ Les crédits consommés au titre de cette action correspondent aux dépenses dé
 
 ### Action 05
 
-### Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
-
 <!-- tableau id=p060-t176 pages=60 -->
-Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
+- **Titre** : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2021,10 +1947,8 @@ Rentes accidents du travail des ouvriers civils des établissements militaires (
 | Crédits de paiement | 55 130 000 | 570 000 | 55 700 000 | 54 998 698 | 560 504 | 55 559 202 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t318 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2124,10 +2048,8 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p064-t262 pages=64 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2155,10 +2077,8 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 <!-- p. 65 -->
 <!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 65 -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p065-t164 pages=65 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2185,10 +2105,8 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p065-t580 pages=65 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2213,10 +2131,8 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 <!-- p. 66 -->
 <!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p066-t164 pages=66 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2254,7 +2170,7 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 | Ouvertures et annulations* hors titre 2 |  | \+105 177 885 |  |  | \+105 177 885 |  |
 | Total* | 1 844 147 233 | 1 828 075 270 | 1 752 026 063 | 1 844 136 386 | 1 828 075 270 | 1 752 021 861 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -2262,10 +2178,8 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
-
 <!-- tableau id=p067-t189 pages=67 -->
-ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2273,10 +2187,8 @@ ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
 | Total | 3 057 385 | 105 177 885 | 3 057 385 | 105 177 885 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p067-t317 pages=67 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2290,10 +2202,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p068-t264 pages=68 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2317,7 +2227,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 16 008 147 | 1 736 017 915 | 1 752 026 063 | 16 008 147 | 1 736 013 714 | 1 752 021 861 |
 | Crédits ouverts - crédits consommés |  | \+3 049 238 | \+72 999 970 | \+76 049 207 | \+3 049 238 | \+73 004 171 | \+76 053 409 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 Les seules dépenses du programme 743 imputées en titre 2 concernent les pensions d'Alsace-Moselle (action 3). Toutes les autres dépenses du programme sont classées hors titre 2.
@@ -2329,10 +2239,8 @@ Les dépenses de fonctionnement concernent les intérêts moratoires et frais de
 <!-- p. 69 -->
 <!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 69 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p069-t136 pages=69 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2352,10 +2260,8 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 <!-- p. 70 -->
 <!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p070-t157 pages=70 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -2365,10 +2271,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 72 999 970 | dont CP consommés en 2019 sur engagements 2019 (P4) | 1 736 013 714 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p070-t400 pages=70 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2394,10 +2298,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### Reconnaissance de la Nation
-
 <!-- tableau id=p071-t218 pages=71 -->
-Reconnaissance de la Nation
+- **Titre** : Reconnaissance de la Nation
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2405,10 +2307,8 @@ Reconnaissance de la Nation
 | Crédits de paiement |  | 709 300 000 | 709 300 000 |  | 713 382 895 | 713 382 895 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t361 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2436,10 +2336,8 @@ La justification des crédits consommés afférents à cette action est dévelop
 
 ### Action 02
 
-### Réparation
-
 <!-- tableau id=p072-t162 pages=72 -->
-Réparation
+- **Titre** : Réparation
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2447,10 +2345,8 @@ Réparation
 | Crédits de paiement |  | 965 300 000 | 965 300 000 |  | 990 655 496 | 990 655 496 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t304 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2475,10 +2371,8 @@ https://retraitesdeletat.gouv.fr/portal/rest/jcr/repository/collaboration/sites/
 
 ### Action 03
 
-### Pensions d'Alsace-Lorraine
-
 <!-- tableau id=p072-t709 pages=72 -->
-Pensions d'Alsace-Lorraine
+- **Titre** : Pensions d'Alsace-Lorraine
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2489,10 +2383,8 @@ Pensions d'Alsace-Lorraine
 <!-- p. 73 -->
 <!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p073-t168 pages=73 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2513,10 +2405,8 @@ https://retraitesdeletat.gouv.fr/portal/rest/jcr/repository/collaboration/sites/
 
 ### Action 04
 
-### Allocations de reconnaissance des anciens supplétifs
-
 <!-- tableau id=p073-t523 pages=73 -->
-Allocations de reconnaissance des anciens supplétifs
+- **Titre** : Allocations de reconnaissance des anciens supplétifs
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2524,10 +2414,8 @@ Allocations de reconnaissance des anciens supplétifs
 | Crédits de paiement |  | 16 520 000 | 16 520 000 |  | 19 706 618 | 19 706 618 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p073-t665 pages=73 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2547,10 +2435,8 @@ Les dépenses 2019 sont supérieures de 19,3 % au montant prévu en LFI du fait
 
 ### Action 05
 
-### Pensions des anciens agents du chemin de fer franco-éthiopien
-
 <!-- tableau id=p074-t312 pages=74 -->
-Pensions des anciens agents du chemin de fer franco-éthiopien
+- **Titre** : Pensions des anciens agents du chemin de fer franco-éthiopien
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2558,10 +2444,8 @@ Pensions des anciens agents du chemin de fer franco-éthiopien
 | Crédits de paiement |  | 50 000 | 50 000 |  | 49 933 | 49 933 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t455 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2583,10 +2467,8 @@ La justification des crédits consommés relatifs à la présente action est dé
 
 ### Action 06
 
-### Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
-
 <!-- tableau id=p075-t162 pages=75 -->
-Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
+- **Titre** : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2594,10 +2476,8 @@ Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes 
 | Crédits de paiement |  | 12 530 000 | 12 530 000 |  | 12 097 302 | 12 097 302 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p075-t304 pages=75 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2616,10 +2496,8 @@ La justification des crédits consommés relatifs à la présente action est dé
 
 ### Action 07
 
-### Pensions de l'ORTF
-
 <!-- tableau id=p075-t624 pages=75 -->
-Pensions de l'ORTF
+- **Titre** : Pensions de l'ORTF
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2630,10 +2508,8 @@ Pensions de l'ORTF
 <!-- p. 76 -->
 <!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p076-t145 pages=76 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2655,10 +2531,8 @@ La justification des crédits consommés relatifs à la présente action est dé
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p077-t203 pages=77 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 | Opérateur financé (Programme chef de file) | Prévision LFI › Autorisations d'engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d'engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |

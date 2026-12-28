@@ -169,10 +169,8 @@ La loi de finances initiale (LFI) pour 2022 fixait les autorisations d’engagem
 
 Les crédits de paiement suivent une évolution similaire, à 675,2 M€ en 2022, en progression de 12 %, par rapport à la LFI 2021 (604,3 M€).
 
-###### Tableau n° 1 : évolution entre la LFI 2021 et la LFI 2022 (CP, M€)
-
 <!-- tableau id=p011-t364 pages=11 -->
-Tableau n° 1 : évolution entre la LFI 2021 et la LFI 2022 (CP, M€)
+- **Titre** : Tableau n° 1 : évolution entre la LFI 2021 et la LFI 2022 (CP, M€)
 
 |  | LFI 2021 | Mesures de périmètre et de transfert | Tendanciel | Économies | Mesures nouvelles | LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -180,9 +178,9 @@ Tableau n° 1 : évolution entre la LFI 2021 et la LFI 2022 (CP, M€)
 | dt prog. 180 | 287,36 | 62,3 | 0,00 | 0,00 | 1,1 | 350,76 |
 | dt prog. 334 | 316,93 | -5,65 | 0,00 | -8,07 | 21,17 | 324,39 |
 | Total mission hors CAS | 604,29 | 56,66 | 0,00 | -8,07 | 22,27 | 675,15 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 La mission est constituée de deux programmes :
 
@@ -360,10 +358,8 @@ Pour le programme 334 – Livre et industries culturelles, les mouvements interv
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
-###### Tableau n° 2 : crédits disponibles et exécution 2022 (M€)
-
 <!-- tableau id=p019-t133 pages=19 -->
-Tableau n° 2 : crédits disponibles et exécution 2022 (M€)
+- **Titre** : Tableau n° 2 : crédits disponibles et exécution 2022 (M€)
 
 | AE |  | P180 |  | P334 |  | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -383,9 +379,9 @@ Tableau n° 2 : crédits disponibles et exécution 2022 (M€)
 | Exécution 2022 |  | 290,48 |  | 335,43 |  | 625,90 |
 | Reliquat 2022 |  | 12,31 |  | 5,65 |  | 17,96 |
 | Taux d'exécution crédits disponibles | 95,9% |  | 98,3% |  | 97,2% |  |
-<!-- /tableau -->
 
-Source : DGMIC - réponse au questionnaire
+- **Source** : DGMIC - réponse au questionnaire
+<!-- /tableau -->
 
 À l’échelle de la mission, le taux de consommation 2022 des crédits de la mission atteint 95 % pour les AE et 97 % pour les CP, niveau stable par rapport aux exercices précédents : 95% en 2021, 96% en 2020, 99 % en 2019, 98,4 % en 2018 et 98 % en 2017.
 
@@ -411,10 +407,8 @@ Le ministère n’a fait état d’aucune dépense au titre de l’exercice 2023
 
 Après deux exercices 2020 et 2021 marqués par une croissance soutenue des dépenses d’intervention, l’exercice 2022 se caractérise par une proportion équivalente de dépenses d’intervention et de fonctionnement. Cette évolution reflète à la fois le reflux des dépenses d’intervention déployées en réponse à la crise sanitaire, ainsi que le poids croissant dans les dépenses de la mission des subventions versées aux opérateurs. Les dépenses d’investissement et d’opérations financières restent marginales.
 
-###### Tableau n° 3 : répartition des crédits de la mission par titre
-
 <!-- tableau id=p021-t499 pages=21 -->
-Tableau n° 3 : répartition des crédits de la mission par titre
+- **Titre** : Tableau n° 3 : répartition des crédits de la mission par titre
 
 | % du total des CP | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -422,9 +416,9 @@ Tableau n° 3 : répartition des crédits de la mission par titre
 | › T5 - Investissement | 3% | 1,26% | 2,2% | 1,5% |
 | › T6 - Intervention | 50% | 65% | 57,5% | 46,3% |
 | › T7- Opérations financières | 4% | 2,25% | 3,8% | 5,5% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données budgétaires.
+- **Source** : Cour des comptes à partir des données budgétaires.
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -461,10 +455,8 @@ L’exécution 2022, à hauteur de 289,9 M€ est inférieure de 59,1 M€ au mo
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 4 : dépenses d’intervention (CP – M€)
-
 <!-- tableau id=p024-t133 pages=24 -->
-Tableau n° 4 : dépenses d’intervention (CP – M€)
+- **Titre** : Tableau n° 4 : dépenses d’intervention (CP – M€)
 
 | En CP, en M€ | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- |
@@ -477,9 +469,9 @@ Tableau n° 4 : dépenses d’intervention (CP – M€)
 | TOTAL MISSION | 296,85 | 428,60 | 349,09 | 289,93 |
 | dont P 180 | 265,58 | 254,05 | 328,98 | 268,3 |
 | dont P 334 | 31,27 | 174,55 | 20,11 | 21,63 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 ###### 1 - Les dépenses d’intervention du P 180 – Presse et médias
 
@@ -556,10 +548,8 @@ Le projet est principalement financé par le ministère de la culture à hauteur
 
 L’échéancier actualisé de l’opération Richelieu, concernant les crédits du programme 334 est le suivant :
 
-###### Tableau n° 5 : échéancier de l’opération Richelieu pour le P 334
-
 <!-- tableau id=p027-t591 pages=27 -->
-Tableau n° 5 : échéancier de l’opération Richelieu pour le P 334
+- **Titre** : Tableau n° 5 : échéancier de l’opération Richelieu pour le P 334
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -567,9 +557,9 @@ Tableau n° 5 : échéancier de l’opération Richelieu pour le P 334
 | 2022 (y compris fonds de concours BnF) | 3,17 | 9,27 |
 | Après 2022 (y compris fonds de concours BnF) | 1,13 | 1,31 |
 | Total | 178,45 | 178,45 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DGMIC
+- **Source** : Cour des comptes à partir des données DGMIC
+<!-- /tableau -->
 
 [^23]: 23 Seule l’opération Richelieu est imputée en investissement, les deux autres sont classées en opérations financières. 24 À compter de l’exercice 2023, la SCI (cat. 53) prend la suite de la dotation en fonds propres (DFP - cat. 72) et devient le vecteur de financement de l’investissement des opérateurs par l’Etat. 25 Budget prévisionnel TTC inscrit dans la convention de mandat initiale de 2006, valeur décembre 2002.
 
@@ -588,10 +578,8 @@ Le montant de ces travaux, estimé à 19,3 M€ fin 202026, est financé sur les
 
 Sur la période 2016-2021, un total de 16,05 M€ d’AE ont été ouvertes sur le programme 334 et 13,99 M€ de CP ont été versés. Fin 2021, 2,1 M€ restaient à verser à la Bpi. En vue du surcoût induit par la nouvelle configuration des travaux, la Bpi a obtenu en LFI 2022, + 3,45 M€ en AE et + 2,3 M€ en CP.
 
-###### Tableau n° 6 : échéancier de l’opération de rénovation de la Bpi pour le P 334
-
 <!-- tableau id=p028-t510 pages=28 -->
-Tableau n° 6 : échéancier de l’opération de rénovation de la Bpi pour le P 334
+- **Titre** : Tableau n° 6 : échéancier de l’opération de rénovation de la Bpi pour le P 334
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -599,9 +587,9 @@ Tableau n° 6 : échéancier de l’opération de rénovation de la Bpi pour le 
 | 2022 | 3,45 | 5,51 |
 | Après 2022 | - | - |
 | Total | 19,5 | 19,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DGMIC
+- **Source** : Cour des comptes à partir des données DGMIC
+<!-- /tableau -->
 
 Elle a également obtenu en LFI 2022 des crédits nécessaires à son relogement temporaire (32,33 M€ en AE et 2,99 M€ en CP28). En LFI 2023, sont prévus 1,82 M€ en CP. Partant de cette hypothèse, la Bpi a entamé la recherche d’un site en vue d’aboutir à la signature d’un bail prévue au mois d’avril 2023.
 
@@ -610,19 +598,17 @@ Elle a également obtenu en LFI 2022 des crédits nécessaires à son relogement
 <!-- p. 29 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
-###### Tableau n° 7 : échéancier de l’opération de relogement de la Bpi pour le P 334
-
 <!-- tableau id=p029-t134 pages=29 -->
-Tableau n° 7 : échéancier de l’opération de relogement de la Bpi pour le P 334
+- **Titre** : Tableau n° 7 : échéancier de l’opération de relogement de la Bpi pour le P 334
 
 |  | AE | CP |
 | --- | --- | --- |
 | 2022 | 32,33 | 2,99 |
 | Après 2022 | - | 29,34 |
 | Total | 32,33 | 32,33 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DGMIC
+- **Source** : Cour des comptes à partir des données DGMIC
+<!-- /tableau -->
 
 Dans un contexte actuel de hausse des coûts, la Cour réitère son appel à la vigilance de la part du ministère et de la Bpi concernant les risques de dépassements de l’enveloppe prévisionnelle.
 
@@ -638,10 +624,8 @@ Le plan de financement du pôle de conservation repose sur différentes contribu
 
 Une enveloppe de 30 M€ d’AE a été ouverte en 2021 sur le programme 334. Une première dotation de CP, à hauteur de 4 M€, a été versée en 2022. La couverture en CP est programmée selon le rythme suivant : 4 M€ en 2023, 4 M€ en 2024, 6 M€ en 2025, 6 M€ en 2026 et 6 M€ en 2027.
 
-###### Tableau n° 8 : échéancier de l’opération Centre de conservation BnF d’Amiens pour le P 334
-
 <!-- tableau id=p029-t617 pages=29 -->
-Tableau n° 8 : échéancier de l’opération Centre de conservation BnF d’Amiens pour le P 334
+- **Titre** : Tableau n° 8 : échéancier de l’opération Centre de conservation BnF d’Amiens pour le P 334
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -649,9 +633,9 @@ Tableau n° 8 : échéancier de l’opération Centre de conservation BnF d’Am
 | 2022 | - | 4 |
 | Après 2022 | - | 26 |
 | Total | 30 | 30 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 [^29]: 29 Le schéma directeur immobilier prévoit la libération de 8 sites actuellement occupés par la BnF, dont 3 situés dans le 1er arrondissement de Paris.
 
@@ -674,10 +658,8 @@ Par ailleurs, les opérateurs ont également dû prendre en charge par redéploi
 
 Pour 2023, en dépit de leur caractère pérenne, les dépenses supplémentaires liées à la revalorisation du point d’indice n’ont pas été soclées dans la LFI 2023. Les crédits correspondants (3,8 M€ en année pleine pour l’ensemble des opérateurs du programme 334 dont 3,5 pour la seule BnF) ont été ouverts par la LFR2 de décembre 2022 et ont fait l’objet d’un report sur 2023.
 
-###### Tableau n° 9 : financement des opérateurs
-
 <!-- tableau id=p030-t608 pages=30 -->
-Tableau n° 9 : financement des opérateurs
+- **Titre** : Tableau n° 9 : financement des opérateurs
 
 | CP (M€) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | LFI 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,9 +670,9 @@ Tableau n° 9 : financement des opérateurs
 | Total P334 | 207,4 | 206,8 | 214,7 | 213,4 | 237,0 | 432,2 | 306,1 | 295,1 | 298,3 |
 | Taxes affectées CNC | 671 | 689 | 684 | 681 | 690,2 | 584,4 | 630,8 | 710,3 | 719,6 |
 | Taxes affectés CNM | - | - | - | - | - | 12,3 | 3,1 | 32,8 | 25,7 |
-<!-- /tableau -->
 
-Source : rapports annuels de performance, DGMIC, CNC et CNM
+- **Source** : rapports annuels de performance, DGMIC, CNC et CNM
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
@@ -765,10 +747,8 @@ L’appréciation des effets des dépenses budgétaires sur l’environnement ga
 
 L’accompagnement à la reprise des secteurs relevant de la mission a été financé par le plan de relance pour la période 2021-2023. Le tableau ci-après propose une vue d’ensemble de l’état du déploiement, à fin 2022, des 587 M€ que représentent au total ces mesures pour le champ de la MLIC.
 
-###### Tableau n° 10 : consommation des crédits plan de relance - programme 363 « compétitivité » de la mission « Plan de relance » (M€)
-
 <!-- tableau id=p035-t426 pages=35-36 -->
-Tableau n° 10 : consommation des crédits plan de relance - programme 363 « compétitivité » de la mission « Plan de relance » (M€)
+- **Titre** : Tableau n° 10 : consommation des crédits plan de relance - programme 363 « compétitivité » de la mission « Plan de relance » (M€)
 
 | Mesures | AE 2021-2022 et+ | CP 2021 | Consom-mation CP 2021 | Taux de consom-mation 2021 | CP 2022 | Consom-mation CP 2022 | Taux de consom-mation 2022 | Consom-mation totale CP 2021-2022 | Taux consom-mation totale 2021-2022 (CP/AE) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -984,10 +964,8 @@ Les dépenses fiscales relevant du programme 180 – Presse et médias poursuive
 
 Elles représentaient 165 M€ en 2019 (pour 6 dépenses fiscales) puis 491 M€ en 2020 (pour 8), 499 M€ en 2021, et 542 M€ en 2022.
 
-###### Tableau n° 11 : dépenses fiscales du programme 180 (en M€)
-
 <!-- tableau id=p045-t265 pages=45 -->
-Tableau n° 11 : dépenses fiscales du programme 180 (en M€)
+- **Titre** : Tableau n° 11 : dépenses fiscales du programme 180 (en M€)
 
 | Intitulé (n° de dépense fiscale) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (prév.) | Date d’échéance |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1000,9 +978,9 @@ Tableau n° 11 : dépenses fiscales du programme 180 (en M€)
 | Réduction d'impôt souscription en capital des sociétés de presse (320131) |  |  |  |  |  | ε | ε | ε | 31/12/2024 |
 | CI premier abonnement (110267) |  |  |  |  |  | 0 | 3 | 3 | 31/12/2022 |
 | Total | 165 | 232 | 195 | 165 | 491 | 499 | 542 | 563 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après VEM 2
+- **Source** : Cour des comptes d’après VEM 2
+<!-- /tableau -->
 
 L’augmentation constatée depuis 2020 résulte principalement du classement parmi les dépenses fiscales rattachées au programme 180 du taux de TVA à 10 % applicable aux abonnements souscrits pour recevoir des services de télévision. Cette mesure, estimée à 375 M€ en 2022 (69 % des dépenses fiscales du programme) pour 82 entreprises bénéficiaires, permet de disposer d’une information plus complète sur les aides apportées au secteur audiovisuel, ce taux réduit ayant pour objet de permettre aux opérateurs télévisuels qui participent au financement du cinéma français de dégager des marges de manœuvre financières.
 
@@ -1056,10 +1034,8 @@ Le CNC est doté d’un observatoire des crédits d’impôts et la LFI 2020 a i
 
 En 2022, les cinq dépenses fiscales relatifs aux secteurs cinéma et audiovisuel, dont quatre sont administrées et suivies par le CNC47, ont représenté un coût total estimé à 507 M€ (343 M€ en 2021).
 
-###### Tableau n° 12 : dépenses fiscales du programme 334 – secteurs cinéma et audiovisuel (M€)
-
 <!-- tableau id=p048-t340 pages=48 -->
-Tableau n° 12 : dépenses fiscales du programme 334 – secteurs cinéma et audiovisuel (M€)
+- **Titre** : Tableau n° 12 : dépenses fiscales du programme 334 – secteurs cinéma et audiovisuel (M€)
 
 | Intitulé (n° DF) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (Prév.) | Date d’échéance |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,9 +1045,9 @@ Tableau n° 12 : dépenses fiscales du programme 334 – secteurs cinéma et aud
 | SOFICA (110244) | 21 | 21 | 30 | 30 | 29 | 29 | 34,9 | 35 | 31/12/2023 |
 | CIAC redevance organismes gestion collective (320144) |  |  |  |  | NC | 0 | 4 | NC | 31/12/2020 |
 | Total | 152 | 345 | 372 | 346 | 363 | 331 | 506,9 | 556 |  |
-<!-- /tableau -->
 
-Source : 2018-2022 chiffrage CNC données relatives aux agréments ; VEM 2 pour les années antérieures et 2023
+- **Source** : 2018-2022 chiffrage CNC données relatives aux agréments ; VEM 2 pour les années antérieures et 2023
+<!-- /tableau -->
 
 Après une année 2020 marquée par l’arrêt des tournages entre mars et mai, et leur reprise rapide grâce à la mise en place du fonds d’indemnisation pour la reprise des tournages, 2021 a été marquée, en raison d’un effet de rattrapage, par une forte croissance des dépenses éligibles aux crédits d’impôt : près de 2,8 milliards d’euros ont été dépensés en France pour des œuvres cinématographiques et audiovisuelles, soit une augmentation de 34 % par rapport à 2019, la dernière année de référence pré-crise (+702 M€).
 
@@ -1120,17 +1096,15 @@ Le CNM opère, depuis le 1er octobre 2020, l’instruction et la délivrance au 
 
 Seul le CIPP est rattaché au programme 334, les deux autres étant rattachés au programme 131 - Création de la mission Culture.
 
-###### Tableau n° 13 : dépenses fiscales du programme 334 – secteur musique (M€)
-
 <!-- tableau id=p050-t403 pages=50 -->
-Tableau n° 13 : dépenses fiscales du programme 334 – secteur musique (M€)
+- **Titre** : Tableau n° 13 : dépenses fiscales du programme 334 – secteur musique (M€)
 
 | Intitulé (n° DF) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (Prév.) | Date d’échéance |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CIPP (320128) | 11 | 11 | 11 | 11 | 17 | 12 | 13 | 13 | 31/12/2024 |
-<!-- /tableau -->
 
-Source : 2019-2022 chiffrage CNM données relatives aux agréments ; VEM 2 pour les années antérieures et 2023.
+- **Source** : 2019-2022 chiffrage CNM données relatives aux agréments ; VEM 2 pour les années antérieures et 2023.
+<!-- /tableau -->
 
 Le crédit d’impôt en faveur de la création phonographique (CIPP) est destiné à encourager la diversité musicale, la préservation de la création francophone ainsi qu’à soutenir le tissu des PME/TPE du secteur de la musique enregistrée. Son montant était stable à 11 M€ depuis 2015, après une montée en puissance dans la première moitié de la décennie (8,1 M€ en 2013). Prolongé jusqu’en 2024, le dispositif a été assoupli en 2019 et 2020 et, en réponse à la crise sanitaire, ses taux et plafonds ont été relevés. La dépense fiscale a augmenté jusqu’à 17 M€ en 2020 avant de se stabiliser entre 12 et 13 M€ en 2021 et 2022, au bénéfice de 350 entreprises. Un retour au niveau de 2019 est attendu pour les années 2021 (12 M€), 2022 et 2023 (13 M€).
 
@@ -1156,16 +1130,14 @@ Si ce produit élevé de taxes en 2022 est la résultante d’un effet conjonctu
 
 Le CNM bénéficie du produit de la taxe sur les spectacles de variétés (TSV)53, antérieurement collectée par le CNV (sur le programme 131). Le produit de cette taxe est plafonné à 50 M€ par an. Collectée à hauteur de 36 M€ en 2019, elle n’a représenté que 12,3 M€ en 2020 et 3,1 M€ en 2021. En effet, les périodes de fermeture des salles de spectacle ont conduit à mettre en place une annulation de cette taxe entre le 17 mars 2020 et le 31 décembre 2022.
 
-###### Tableau n° 14 : Recettes fiscales du CNM (M€)
-
 <!-- tableau id=p051-t357 pages=51 -->
-Tableau n° 14 :  Recettes fiscales du CNM (M€)
+- **Titre** : Tableau n° 14 :  Recettes fiscales du CNM (M€)
 
 |  | 2019 | 2020 | 2021 | 2022* | LFI 2023 | 2023 (Prév.)** |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taxe sur les spectacles de variétés (TSV) | 36 | 12,3 | 3,1 | 32,8 | 25,7 | 30 |
 
-* Les données 2022 correspondent au montant perçu au 31 décembre 2022 par le Service taxe du CNC (contre 35,3 M€ facturés). ** Les données de la colonne « 2023 Prév. » résultent des prévisions mises à jour par le CNM. Source : CNM pour les années 2022-2023, VEM 1 pour les exercices antérieurs
+- **Note** : * Les données 2022 correspondent au montant perçu au 31 décembre 2022 par le Service taxe du CNC (contre 35,3 M€ facturés). ** Les données de la colonne « 2023 Prév. » résultent des prévisions mises à jour par le CNM. Source : CNM pour les années 2022-2023, VEM 1 pour les exercices antérieurs
 <!-- /tableau -->
 
 En 2022, année de reprise du recouvrement de la TSV, la perception réalisée s’est élevée à 32,8 M€54, soit un niveau proche de 2019. Selon les estimations du CNM, la reprise progressive de la fréquentation des salles de spectacles devrait permettre une collecte à hauteur de 30 M€ en 2023.
@@ -1185,10 +1157,8 @@ La taxe sur la diffusion en vidéo physique et en ligne de contenus audiovisuels
 
 La structure de financement du CNC a été bouleversée par la crise sanitaire. Ainsi, en 2020, les recettes des taxes affectées au CNC étaient en retrait de plus de 100 M€ par rapport aux perceptions 2019. Le montant collecté en 2021 (630,8 M€) reste en retrait de près de 10% par rapport au niveau d’avant crise (690,2 M€ en 2019).
 
-###### Tableau n° 15 : recettes fiscales du CNC (M€)
-
 <!-- tableau id=p052-t268 pages=52 -->
-Tableau n° 15 : recettes fiscales du CNC (M€)
+- **Titre** : Tableau n° 15 : recettes fiscales du CNC (M€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022* | LFI 2023 | 2023 (Prév.)** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,7 +1170,7 @@ Tableau n° 15 : recettes fiscales du CNC (M€)
 | Taxe sur les services vidéo | 18 | 16 | 26 | 34,2 | 87,3 | 111,6 | 114,7 | 107,5 | 115 |
 | Total | 689 | 684 | 681 | 690,3 | 584,4 | 630,8 | 710,3 | 719,6 | 726 |
 
-* Les données 2022 résultent des prévisions du BR4 / 2022 adopté par le conseil d’administration du CNC le 8 décembre 2022, et non celles de l’exécution définitive des taxes 2022 qui sera formalisée dans le compte financier de l’établissement. ** Les données de la colonne « 2023 Prév. » résultent des prévisions mises à jour par le CNC dans le cadre de l’élaboration de son budget initial 2023 approuvé par son conseil d’administration le 8 décembre 2022. Source : CNC pour les années 2019 à 2023, VEM 1 pour les exercices antérieurs
+- **Note** : * Les données 2022 résultent des prévisions du BR4 / 2022 adopté par le conseil d’administration du CNC le 8 décembre 2022, et non celles de l’exécution définitive des taxes 2022 qui sera formalisée dans le compte financier de l’établissement. ** Les données de la colonne « 2023 Prév. » résultent des prévisions mises à jour par le CNC dans le cadre de l’élaboration de son budget initial 2023 approuvé par son conseil d’administration le 8 décembre 2022. Source : CNC pour les années 2019 à 2023, VEM 1 pour les exercices antérieurs
 <!-- /tableau -->
 
 Le produit des cotisations professionnelles des entreprises du secteur devrait retrouver en 2022 (7,8 M€) son niveau de 2020 (7,5 M€), tout en restant inférieur au niveau de 2019 (9,2 M€), qui devrait être atteint en 2023 (est. 9,6 M€).
@@ -1250,10 +1220,8 @@ Dans le cadre de l’enveloppe complémentaire de 600 M€, les volets du plan d
 
 Au total, 578 M€ de crédits ont été ouverts (AE) en 2021 et 2022, soit 58% de l’enveloppe de 1 Md€. Le taux de consommation de crédits de paiement s’établit à 13%, avec 76,9 M€ décaissés.
 
-###### Tableau n° 16 : consommation des crédits du plan d’investissement France 2030 (M€)
-
 <!-- tableau id=p054-t260 pages=54 -->
-Tableau n° 16 : consommation des crédits du plan d’investissement France 2030 (M€)
+- **Titre** : Tableau n° 16 : consommation des crédits du plan d’investissement France 2030 (M€)
 
 | Dispositifs | AE 2021 et suiv. | Consommation CP 2022 | Taux de consommation 2022 |
 | --- | --- | --- | --- |
@@ -1284,9 +1252,9 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES MÉDIAS, DU LIVRE ET DES IND
 | Total Grande fabrique de l'image | 350 | 0,173 | 0,05% |
 | Applications culturelles des technologies immersives : dispositifs en cours de conception | / | / | / |
 | Total France 2030 | 578,3 | 76,9 | 13% |
-<!-- /tableau -->
 
-Source : données DGMIC, CNC
+- **Source** : données DGMIC, CNC
+<!-- /tableau -->
 
 ### IV - L’évolution de la dépense totale sur moyenne période
 
@@ -1313,10 +1281,8 @@ Conformément à la recommandation précédemment formulée par la Cour, un tabl
 
 En ce qui concerne les aides à la presse, 54 M€ d’aides au transport postal de la presse ont été transférés, à titre transitoire en 2022, du programme 180 vers le programme 134 - Développement des entreprises et régulations de la mission Économie. La dépense totale sur ce programme s’élève à 84 M€. Aux aides à la presse, s’ajoute le déficit résiduel du compte de l’opérateur postal dont le montant 2022 n’est pas encore disponible59.
 
-###### Tableau n° 17 : récapitulatif aides à la presse (toutes missions)
-
 <!-- tableau id=p056-t376 pages=56 -->
-Tableau n° 17 : récapitulatif aides à la presse (toutes missions)
+- **Titre** : Tableau n° 17 : récapitulatif aides à la presse (toutes missions)
 
 | Réalisé (CP en M€) | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -1329,9 +1295,9 @@ Tableau n° 17 : récapitulatif aides à la presse (toutes missions)
 | Dispositifs fiscaux | 190,0 | 157 | 162 | 167 |
 | Dispositifs sociaux | NC | NC | NC | NC |
 | TOTAL | 540,8 | 630,3 | 531,7 | 504,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes et DGMIC
+- **Source** : Cour des comptes et DGMIC
+<!-- /tableau -->
 
 Concernant le soutien au livre et à la lecture, une partie significative des crédits d’intervention de l’État ne relève pas du programme 334 – Livre et industries culturelles mais du programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements. Au sein de ce programme, la dotation particulière « bibliothèque » (88,4 M€ depuis 2018) permet d’attribuer des subventions à des collectivités territoriales en soutien à leurs projets d’investissement ou d’élargissement des horaires d’ouverture des bibliothèques de lecture. Dans le cadre du plan de relance, cette dotation a été augmentée de 15 M€ par an en 2021 et 2022 (cf. point 2.1. supra).
 
@@ -1345,10 +1311,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES MÉDIAS, DU LIVRE ET DES IND
 
 57
 
-###### Tableau n° 18 : récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)60
-
 <!-- tableau id=p057-t134 pages=57 -->
-Tableau n° 18 : récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)60
+- **Titre** : Tableau n° 18 : récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)60
 
 | Réalisé (CP en M€) | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -1356,9 +1320,9 @@ Tableau n° 18 : récapitulatif des crédits consacrés au livre et à la lectur
 | P361 – EAC Livre et lecture | 15,89 | 17,23 | 20,15 |
 | P119 – DGD Concours particulier pour les bibliothèques | 88,42 | 88,42 | 88,42 |
 | TOTAL | 432,61 | 411,02 | 444 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 ###### Schéma n° 1 : dépenses contribuant à la mission en 2022
 
@@ -1420,15 +1384,13 @@ ANNEXES
 
 61
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p061-t156 pages=61 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | (nouvelle) : (Ministère de la Culture) Assurer la concordance entre le calibrage de l’enveloppe et la dépense effectivement constatée au titre de l’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires. | Il n’avait pas été acté en LFI 2022 de majorer à due concurrence la dotation, ce qui a néanmoins été fait en LFI 2023. | L’enveloppe inscrite au PLF 2023 sur cette aide intègre désormais en base la subvention versée au journal L’Opinion au titre de ce dispositif. | Totalement mise en œuvre |
 | 2 | (réitérée) : (DGFiP et ministère de la culture) Conditionner toute reconduction de dépense fiscale de faible montant en faveur de la presse à une évaluation de son efficacité | Malgré un chiffrage de ces dispositifs difficiles à évaluer, il est apparu important de maintenir ces leviers pour soutenir, d’une part, les investissements des entreprises de presse, et d’autre part, les initiatives citoyennes et entrepreneuriales en faveur des médias écrits, dans un contexte économique et social très tendu pour la filière, pouvant affecter le pluralisme de la presse. En outre, ces dispositifs existant depuis de nombreuses années, leur maintien permet d’envoyer un signal aux acteurs du secteur et d’assurer une stabilité fiscale, indispensable aux actions de long terme. Des réunions sont prévues au 1er trimestre 2023 avec les syndicats d’éditeurs afin d’évaluer l’efficacité des dispositifs. | Le crédit d’impôt à un titre de presse d’information politique et générale a fait l’objet d’une suppression en 2022. La réduction d’impôt des entreprises pour souscription en numéraire au capital des sociétés de presse (article 220 undecies du CGI – DF 320131) qui arrive à échéance également au 31 décembre 2024, n’a bénéficié à aucune entreprise en 2021. | Mise en œuvre incomplète |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

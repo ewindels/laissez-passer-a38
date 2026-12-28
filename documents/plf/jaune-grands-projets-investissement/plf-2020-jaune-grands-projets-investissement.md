@@ -348,10 +348,8 @@ Les projets peuvent être réalisés :
 
 - en maîtrise d’ouvrage publique (MOP), en substitution de plusieurs contrats de partenariat abandonnés en 2013 ; pour les sites bénéficiant d’une dotation non consomptible, le financement est assuré grâce à la souscription d’un emprunt auprès de la Banque européenne d’investissement et de la Caisse des dépôts et consignation.
 
-#### Tableau 1 : Répartition des CP destinés à l’investissement ouverts en PLF 20205
-
 <!-- tableau id=p013-t277 pages=13 -->
-Tableau 1 : Répartition des CP destinés à l’investissement ouverts en PLF 20205
+- **Titre** : Tableau 1 : Répartition des CP destinés à l’investissement ouverts en PLF 20205
 
 | Mission › Défense Justice Sécurités Action et transformation publiques Culture Autres | CP ouverts en PLF Proportion des 2020 (Md€) investissements du BG › 12,37 79% 0,77 5% 0,46 3% 0,24 3% 0,14 1% 1,71 11% |
 | --- | --- |
@@ -526,7 +524,7 @@ Les projets d’investissements ne concernent pas tous les ministères dans les 
 #### Tableau 2 : Nombre de projets d’investissement par ministère
 
 <!-- tableau id=p020-t310 pages=20 -->
-(Inventaire 2019 du SGPI)
+- **Titre** : (Inventaire 2019 du SGPI)
 
 | Ministère pilote |  | Nombre de fiches de l’inventaire › 2014 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2015 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2016 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2017 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2018 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -563,7 +561,7 @@ L’interprétation des tableaux et graphiques qui suivent doit intégrer le fai
 #### Tableau 3 : Nombre de projets d’investissement par région
 
 <!-- tableau id=p021-t186 pages=21 -->
-(Inventaire 2019 du SGPI)
+- **Titre** : (Inventaire 2019 du SGPI)
 
 |  | Coût total des projets | Financement de l’État | Nombre de projets | Aménagement | Autre immobilier | Culture | Energie | Hôpitaux | Immobilier ESR | Justice | Modernisation de l'État | Recherche | THD | transport | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -662,7 +660,7 @@ S’il est légitime qu’une part importante des projets à l’étude ne fasse
 #### Tableau 4 : Nombre et types d’études pour les projets d’investissement à l’étude ou approuvés
 
 <!-- tableau id=p024-t285 pages=24 -->
-(Inventaire 2019 du SGPI)
+- **Titre** : (Inventaire 2019 du SGPI)
 
 | Grand domaine | Evaluation financière | Evaluation socio-économique | Evaluation environnementale | Nombre de projets |
 | --- | --- | --- | --- | --- |
@@ -801,7 +799,7 @@ Ces projets se trouvent essentiellement dans le domaine du transport (40), des h
 #### Tableau 6 : Nombre de projets susceptibles de faire l’objet d’une contre-expertise
 
 <!-- tableau id=p030-t148 pages=30 -->
-(Inventaire 2019 du SGPI)
+- **Titre** : (Inventaire 2019 du SGPI)
 
 |  |  |
 | --- | --- |
@@ -913,10 +911,8 @@ Le tableau ci-après caractérise les projets dont l’évaluation socio-économ
 <!-- p. 33 -->
 <!-- entete-page: PLF 2019 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES Évaluation des grands projets d’investissements publics 33 -->
 
-#### Tableau 7 : Les contre-expertises organisées par le SGPI de juillet 2018 à juillet 2019
-
 <!-- tableau id=p033-t112 pages=33 -->
-Tableau 7 : Les contre-expertises organisées par le SGPI de juillet 2018 à juillet 2019
+- **Titre** : Tableau 7 : Les contre-expertises organisées par le SGPI de juillet 2018 à juillet 2019
 
 | Projet › Projet de construction du village olympique et paralympique › Projet de prolongement de la ligne 11 du métro parisien › Projet de cluster des médias pour les JOP 2024 | Domaine › Aménagement › Transport › Aménagement | Dossier adressé au SGPI par SOLIDEO 18 › IDF Mobilité › SOLIDEO | Selon le dossier déposé › Mode de réalisation › MOP | Selon le dossier déposé › Valeur actuelle nette › 1 M€ (2016) › -876 M€ (2015) › 127 M€ (2016) | Selon le dossier déposé › Financement public* (M€) › 264 (HT) › 375 (HT) › 194 TTC | Selon le dossier déposé › Coût total (M€) › 466 (HT) › 1534 (HT) › 145 TTC | Après contre-expertise indépendante › Nombre d’experts sollicités et compétences mobilisées › 2 (Economie, Aménagement) › 3 (Economie, Economie des transports) › 2 (Economie, Aménagement) | Après contre-expertise indépendante › Date de rendu de la contre-expertise › 29 novembre 2018 › 7 décembre2 018 › 31 janvier 2019 | Après contre-expertise indépendante › Avis du SGPI › Favorable avec recommandatio ns › Réservé avec recommandatio ns › Favorable |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -925,7 +921,7 @@ Tableau 7 : Les contre-expertises organisées par le SGPI de juillet 2018 à jui
 | Projet de la ligne 3 de Métro à Toulouse | Transport | TISSEO19 | MOP Infra/ CREM System | 1.500 M€ (2017) | ND | 2 700 | 3 (Aménagement, Transport, modélisation de traffic) | 10 mai 2019 | Lettre accompagnem ent |
 | Projet du franchissement urbain à Pleyel | Aménagement | Plaine Commune | Appel d’offre conception réalisation | 138 M€ (2015) | 103 HT | 198 HT | 3 (Economie des transports, Aménagement) | 18 juillet 2019 | Favorable avec recommandatio ns |
 
-* par financement public, on entend financement cumulé de l’État, de ses établissements publics, des établissements publics de santé et des structures de coopération sanitaire.
+- **Note** : * par financement public, on entend financement cumulé de l’État, de ses établissements publics, des établissements publics de santé et des structures de coopération sanitaire.
 <!-- /tableau -->
 
 [^18]: 18 SOLIDEO : Société de Livraison des Ouvrages Olympiques 19 TISSEO : Autorité organisatrice des transports urbains de l’agglomération de Toulouse (Tisséo-Collectivité)

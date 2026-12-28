@@ -260,7 +260,7 @@ En toute hypothèse, l’affectation directe de certaines recettes à certaines 
 En LFI, le compte d’affectation spéciale représente près de 2 % du volume des comptes d’affectation spéciale et 7,7 % hors CAS Pensions. Les trois programmes opérationnels (n°751, 752, 753) ne portent que 19 % des crédits ; les deux autres programmes en concentrent 81 %.
 
 <!-- tableau id=p013-t409 pages=13 -->
-LFI 2013 – crédits et structure (€ et %)
+- **Titre** : LFI 2013 – crédits et structure (€ et %)
 
 |  | AE | CP | Structure |
 | --- | --- | --- | --- |
@@ -273,9 +273,9 @@ LFI 2013 – crédits et structure (€ et %)
 | 754 Collectivités territoriales | 687 024 545 | 687 024 545 | 48,5 % |
 | 755 État | 458 493 464 | 458 493 464 | 32,4 % |
 | Total | 1 417 000 000 | 1 417 000 000 | 100 % |
-<!-- /tableau -->
 
-Source : LFI 2013
+- **Source** : LFI 2013
+<!-- /tableau -->
 
 [^13]: 13 « L'ensemble des recettes assurant l'exécution de l'ensemble des dépenses, toutes les recettes et toutes les dépenses sont retracées sur un compte unique, intitulé budget général. »
 
@@ -289,7 +289,7 @@ a) Le produit des amendes
 Comme les années précédentes, la LFI ne donne pas de prévision de recettes pour l’ensemble du produit des amendes, les affectations directes de produit n’étant pas décrites au budget de l’Etat, ni en recettes, ni en dépenses. Des estimations sont désormais fournies dans le document budgétaire annexé au projet de loi de finances. Le montant du produit des amendes affecté à l’ACSé/FIPD est fixé par les lois de finances. Une estimation de celui versé à l’AFITF, qui est un solde, est, depuis 2013, fournie dans les documents budgétaires.
 
 <!-- tableau id=p014-t343 pages=14 -->
-Produit des amendes – prévision et exécution (M€)
+- **Titre** : Produit des amendes – prévision et exécution (M€)
 
 |  | LFI | Exécution | En % |
 | --- | --- | --- | --- |
@@ -300,9 +300,9 @@ Produit des amendes – prévision et exécution (M€)
 | dont affecté à l’ACSé/FIPD | 45 | 45 | 2,8 |
 | dont affecté au CAS | 1 008 | 973 | 61 |
 | Produit total des amendes | 1 666 | 1 597 | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses aux questionnaires CBCM, DB, DEPAFI, DGCL, DSCR.
+- **Source** : Cour des comptes à partir des réponses aux questionnaires CBCM, DB, DEPAFI, DGCL, DSCR.
+<!-- /tableau -->
 
 Les évolutions du produit des amendes sont, en 2013, inverses à celles de 2012 (voir infra). Le produit des AF radars, après une progression continue depuis l’origine en 2006, diminue pour la première fois : ayant atteint 620 M€ en 2012, il n’est que de 579,3 M€ en 2013. Le produit des autres AF diminue, passant de 588,6 M€ à 568,3 M€, contrairement aux recettes des AFM qui progressent pour leur part de 415,4 à 449,9 M€ (voir infra).
 
@@ -314,7 +314,7 @@ En LFI, la prévision de recettes affectées au CAS s’établissait à 1 417 M�
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 15 -->
 
 <!-- tableau id=p015-t191 pages=15 -->
-Produit des amendes affecté au CAS– prévision et exécution (M€)
+- **Titre** : Produit des amendes affecté au CAS– prévision et exécution (M€)
 
 |  | AF radar › LFI | AF radar › Exécu -tion | AF + AFM › LFI | AF + AFM › LFR | AF + AFM › Exé-cution | LFI+ LFR | Exé-cution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -326,9 +326,9 @@ Produit des amendes affecté au CAS– prévision et exécution (M€)
 | 754 -Collectivités territoriales | 170 | 170 | 517 | \+2 | 500 | 689 | 670 |
 | n°755 –Etat |  |  | 458 | \+2 | 444 | 460 | 444 |
 | Totaux | 409 | 409 | 1 008 | 0 | 973 | 1 417 | 1 382 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses aux questionnaires CBCM, DB, DMAT, DEPAFI, DGCL, DSCR
+- **Source** : Cour des comptes à partir des réponses aux questionnaires CBCM, DB, DMAT, DEPAFI, DGCL, DSCR
+<!-- /tableau -->
 
 #### 2 - Les dépenses
 
@@ -407,7 +407,7 @@ En 2012, les recettes du programme avaient été exceptionnellement majorées pa
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 19 -->
 
 <!-- tableau id=p019-t209 pages=19 -->
-Autorisations d’engagement (M€)
+- **Titre** : Autorisations d’engagement (M€)
 
 |  | LFI | Crédits disponibles | Crédits disponibles après recettes* | Crédits consommés | Crédits disponibles en fin d’exercice |
 | --- | --- | --- | --- | --- | --- |
@@ -418,11 +418,11 @@ Autorisations d’engagement (M€)
 | 755 –État | 458,49 | 539,25*** | 524,60*** | 446,57 | 78,03**** |
 | Total | 1 417,00 | 2 038,97 | 2 009,71 | 1 306,00 | 703,71 |
 
-* Au vu des recettes réellement encaissées ** Non comprises les AE désengagées sur années antérieures *** Avec le reliquat de recettes de 2012 non versé en 2012 **** Reliquat de recettes de 2013 non versé en 2013 - Source: DEPAFI, budget
+- **Note** : * Au vu des recettes réellement encaissées ** Non comprises les AE désengagées sur années antérieures *** Avec le reliquat de recettes de 2012 non versé en 2012 **** Reliquat de recettes de 2013 non versé en 2013 - Source: DEPAFI, budget
 <!-- /tableau -->
 
 <!-- tableau id=p019-t462 pages=19 -->
-Crédits de paiement (en M€)
+- **Titre** : Crédits de paiement (en M€)
 
 |  | LFI | Crédits disponibles | Crédits disponibles après recettes* | Crédits consommés | Crédits disponibles en fin d’exercice |
 | --- | --- | --- | --- | --- | --- |
@@ -433,7 +433,7 @@ Crédits de paiement (en M€)
 | 755 État | 458,49 | 539,25** | 524,60** | 446,57 | 78,03*** |
 | Total | 1 417,00 | 2 112,47 | 2 083,21 | 1 315,12 | 768,09 |
 
-* Au vu des recettes réellement encaissées ** Avec le reliquat de recettes de 2012 non versé en 2012 *** Reliquat de recettes de 2013 non versé en 2013 - Source: DEPAFI, budget
+- **Note** : * Au vu des recettes réellement encaissées ** Avec le reliquat de recettes de 2012 non versé en 2012 *** Reliquat de recettes de 2013 non versé en 2013 - Source: DEPAFI, budget
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -448,7 +448,7 @@ Le solde comptable s’élève à 771,85 M€. Il traduit les écarts cumulés e
 Les dispositions des articles 48 à 56 de la loi organique relative aux lois de finances (LOLF) ne prévoient pas d’obligation d’information du Parlement relative au solde des comptes spéciaux. S’agissant cependant du compte d’affectation spéciale Pensions, les documents budgétaires annexés aux projets de lois de finances précisent le solde cumulé. Il serait donc souhaitable que cette information soit également disponible pour le CAS Contrôle de la circulation et du stationnement routiers, du moins dans les rapports annuels de performances annexés aux projets de lois de règlement.
 
 <!-- tableau id=p020-t499 pages=20 -->
-Trésorerie du CAS (en M€)
+- **Titre** : Trésorerie du CAS (en M€)
 
 |  | 2013 |
 | --- | --- |
@@ -457,9 +457,9 @@ Trésorerie du CAS (en M€)
 | Dépenses (3) | 1315,12 |
 | Solde de l’exercice (4) = (2) – (3) | 67,22 |
 | Solde en fin d’exercice (1) + (4) | 771,85 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 [^16]: 16 Fraction destinée aux départements et répartie par le comité des finances locales du mois de novembre de l’année en cours.
 
@@ -594,10 +594,8 @@ Mais parallèlement, les dépenses de l’ANTAI pour 2013 ont été revues à la
 
 ### B - Les dépenses par titre
 
-###### Exécution 2013 - CP par titre et action (M€)
-
 <!-- tableau id=p027-t375 pages=27 -->
-Exécution 2013 - CP par titre et action (M€)
+- **Titre** : Exécution 2013 - CP par titre et action (M€)
 
 |  | Titre 3 | Titre 5 | Titre 6 | Titre 7 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -610,9 +608,9 @@ Exécution 2013 - CP par titre et action (M€)
 | 754 Collectivités territoriales |  |  | 598,12 |  | 598,12 |
 | 755 État | 446,57 |  |  |  | 446,57 |
 | Total mission | 659,88 | 36,09 | 598,30 | 20,85 | 1 315,12 |
-<!-- /tableau -->
 
-Source : DEPAFI, direction du budget
+- **Source** : DEPAFI, direction du budget
+<!-- /tableau -->
 
 Comme expliqué ci-dessus, la fongibilité entre titres a été, en 2013, largement utilisée pour ajuster la dépense aux besoins.
 
@@ -626,7 +624,7 @@ Comme expliqué ci-dessus, la fongibilité entre titres a été, en 2013, largem
 Le poids total de l’opérateur ( M€) dans les dépenses de la mission (121,34 M€) est en hausse à 9 % (8 % en 2011 et 2012). Apprécié par rapport aux seuls programmes « opérationnels », il est près de 45 %.
 
 <!-- tableau id=p028-t272 pages=28 -->
-Subventions versées à l’ANTAI de 2011 à 2013 (M€)
+- **Titre** : Subventions versées à l’ANTAI de 2011 à 2013 (M€)
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -634,10 +632,10 @@ Subventions versées à l’ANTAI de 2011 à 2013 (M€)
 | Imputée sur le programme 751-Radars | 92,37* | 64,70 | 92,34 |
 | Total | 113,59* | 108,05 | 121,34 |
 
+- **Source** : DEPAFI, retraité Cour des comptes
+
 *Dont 28,55 M€ au titre d’une subvention exceptionnelle pour transferts de marchés qui n’a pas été reconduite en 2012.
 <!-- /tableau -->
-
-Source : DEPAFI, retraité Cour des comptes
 
 ## III - Régularité, performance, soutenabilité budgétaires
 

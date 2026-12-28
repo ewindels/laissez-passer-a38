@@ -36,7 +36,6 @@ errata: []
 Mission interministérielle de lutte contre les drogues et les conduites addictives
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Introduction
 
@@ -118,7 +117,6 @@ La politique de lutte contre les drogues et les conduites addictives nécessite,
 # conduites addictives
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ## Dix raisons de se mobiliser contre les Dix raisons de se mobiliser contre les
 
@@ -149,7 +147,6 @@ Les professionnels de santé portent une attention croissante au tabagisme penda
 [^1]: 1 Enquête périnatale nationale 2021
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 ###### Casser les chaînes de transmission inter-générationnelle
 
@@ -176,7 +173,6 @@ Quant à l’usage des écrans, il est très largement répandu et ancré dans l
 [^2]: 2 Fédération Addiction : Rapport d’état des lieux relatif à la prise en compte de la dimension parentale des usagers chez les professionnels de l’addictologie, 2022. 3 RECAP_Tableaux_Statistiques_2019_Diff.pdf (ofdt.fr) 4https://www.ofdt.fr/BDD/publications/docs/Comparaisons-internationales-consommations-HBSC-EnCLASS-2018-note.pdf 5 https://www.ofdt.fr/publications/collections/periodiques/lettre-tendances/representations-motivations-et-trajectoires-du­ sage-de-drogues-ladolescence-tendances-122-janvier-2018/ 6 J.Monge. La drogue à la maison : quand parents et enfants consomment « en chœur ». Psychotropes, 3, 197-211, 2013. 7 « La pratique des jeux d’argent et de hasard des mineurs en 2021 (ENJEU-Mineurs) », Marie-Line Tovar, Jean-Michel Costes, SEDAP, Février 2022. https://anj.fr/mineurs-et-jeux-dargent-et-de-hasard-des-pratiques-risque-en-progression
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Or si l’adolescence est une période propice aux expérimentations, lorsque celles-ci sont précoces et dès lors que certains usages s’installent, les effets sur la performance scolaire et ensuite l’insertion sociale et professionnelle peuvent être durables, et les risques de dépendance et les problèmes sanitaires majorés. La maturation cérébrale se poursuit jusqu’à 25 ans environ et les effets neurotoxiques des substances psychoactives, en particulier de l’alcool et du cannabis, sont avérés. L’adolescence constitue ainsi à plusieurs égards une étape clé du développement et exige de ce fait une intervention forte des pouvoirs publics pour réduire l’exposition des adolescents aux multiples incitations à consommer.
 
@@ -197,12 +193,9 @@ Le renforcement des CPS présente des bénéfices attestés sur le plan aussi bi
 [^8]: 8 https://www.ofdt.fr/publications/collections/periodiques/lettre-tendances/ecrans-et-jeux-video-ladolescence-tendances-97-decembre-2014/ 9 ESPAD Report 2019 | www.espad.org 10 Les drogues à 17 ans, analyse de l'ensuête ESCAPAD 2022, Tendances n°155, OFDT, Mars 2023 11 https://presse.inserm.fr/consommation-precoce-de-cannabis-et-influence-sur-les-resultats-scolaires-le-lien-se-precise/28377/ 12 https://presse.inserm.fr/la-consommation-de-cannabis-des-ladolescence-serait-associee-a-un-risque-plus-eleve-de-chom­ age-a-lage-adulte/44432/
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
-
-###### Les 9 compétences psycho-sociales
 
 <!-- tableau id=p012-t084 pages=12 -->
-Les 9 compétences psycho-sociales
+- **Titre** : Les 9 compétences psycho-sociales
 
 |  |
 | --- |
@@ -228,7 +221,6 @@ En ce qui concerne les victimes, le lien est double : la conduite addictive peu
 [^13]: 13 Les compétences psychosociales : un référentiel pour un déploiement auprès des enfants et des jeunes. Synthèse de l'état des connaissances scientifiques et théoriques réalisé en 2021 (santepubliquefrance.fr) 14 C.Rizk, L’emprise de l’alcool ou de la drogue sur les auteurs d’actes de violences, de menaces ou d’injures décrites par les personnes d’étant déclarées victimes lors des enquêtes Cadre de vie et sécurité, de 2009 à 2012 (2012) 15 Étude nationale sur les morts violentes au sein du couple 2021, Ministère de l'Intérieur, 26 août 2022
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Ces exigences concernent également les enfants victimes ou témoins de ces violences.
 
@@ -259,12 +251,11 @@ Alors que 40% des cancers sont considérés comme évitables, atteindre l’obje
 [^16]: 16 Santé publique France / BEH, Prévalence des épisodes dépressifs en France chez les 18-85 ans : résultats du Baromètre santé 2021, Christophe Léon (Santé publique France, Saint-Maurice) et coll.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 L’alcool est aussi un cancérigène avéré. Le risque de développer certains cancers augmente à partir d’un verre (standard) d’alcool quotidien quel que soit l’alcool consommé. L’expertise collective de l’Inserm sur la réduction des risques liés à l’alcool, publiée au printemps 2021, met définitivement fin à la fausse idée, parfois qualifiée de French paradox, selon laquelle une faible consommation d’alcool pourrait être bénéfique pour la santé18. Même sans être un très gros consommateur ou alcoolo-dépendant, la consommation d’alcool a une influence sur le développement de nombreuses pathologies  :  cancers,  maladies cardiovasculaires  et digestives, maladies du système nerveux et troubles psychiques.... Plus spécifiquement, près de 12 000 nouveaux cas de cancer du sein seraient liés à la consommation d’alcool. Le slogan déployé par l’Inca "Pour éviter les cancers de demain, c’est aujourd’hui qu’il faut agir" prend ainsi tout son sens.
 
 <!-- tableau id=p014-t248 pages=14 -->
-Le tabagisme actif peut par ailleurs être à l’origine des maladies cardio-vasculaires : fumer est un des principaux facteurs de risque d’infarctus du myocarde. Les accidents vasculaires cérébraux,
+- **Titre** : Le tabagisme actif peut par ailleurs être à l’origine des maladies cardio-vasculaires : fumer est un des principaux facteurs de risque d’infarctus du myocarde. Les accidents vasculaires cérébraux,
 
 | L'exposition à la | l’artérite des membres inférieurs, les anévrismes, l’hypertension artérielle sont également liés, en partie, à la fumée de tabac. |
 | --- | --- |
@@ -290,7 +281,6 @@ La consommation de produits psychoactifs (alcool, tabac, drogues) comporte des r
 [^17]: 17 Attitudes et comportements des Français face au cancer : 4e Baromètre cancer - Dossiers et communiqués de presse (e-cancer.fr) 18 Réduction des dommages associés à la consommation d’alcool - Inserm, La science pour la santé 19 Catherine Hill. Les effets sur la santé du tabagisme passif. Bulletin épidémiologique 2011 ; (20-21) : 233-5
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 les toxicomanes, la politique de réduction des risques et des dommages en direction des usagers de drogues est inscrite dans la loi (article L3411-8 du code de la santé publique). Elle se fonde sur des résultats scientifiques solides et participe d’un ensemble de réponses visant à prévenir les consommations, accompagner et soigner les usagers et réduire les conséquences des usages de substances psycho- actives, pour l’individu comme pour la soiété.
 
@@ -317,7 +307,6 @@ En particulier, l’usage du tabac doit être débanalisé et une proposition de
 [^21]: 21 Bulletin épidémiologique hebdomadaire, 13 décembre 2022, n°26 (santepubliquefrance.fr)
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 ##### Arrêter de fumer permet d'augmenter son
 
@@ -338,7 +327,6 @@ Dans certains milieux festifs particulièrement concernés par les usages de sub
 S’il convient de permettre, en application de la loi, les actions de RDRD lors des rassemblements festifs, leur bon déroulement, en particulier lors que les événements sont illicites, nécessite une coopération effective entre acteurs de la RDRD, organisateurs de l’événement et autorités publiques locales.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ###### AMÉLIORER LA SÉCURITÉ DU QUOTIDIEN SUR TOUT LE TERRITOIRE ET LUTTER CONTRE LA CRIMINALITÉ ORGANISÉE
 
@@ -365,7 +353,6 @@ Une attention particulière doit être accordée aux plus jeunes. Depuis les ann
 [^22]: 22 C.Rizk, L’emprise de l’alcool ou de la drogue sur les auteurs d’actes de violences, de menaces ou d’injures décrites par les personnes d’étant déclarées victimes lors des enquêtes Cadre de vie et sécurité, de 2009 à 2012 (2012) 23 Théma 2019, p.7 et suivantes
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ###### FOCUS 3 : La cocaïne et le crack de plus en plus accessibles
 
@@ -392,7 +379,6 @@ La conduite en état d’ivresse est la deuxième cause de mortalité sur les 
 [^24]: 24 https://www.onisr.securite-routiere.gouv.fr/sites/default/files/2022-09/ONISR_Bilan_Accidentalit%C3%A9_2021_0.pdf
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ###### SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES ET LE BIEN ÊTRE DES SALARIÉS
 
@@ -417,7 +403,6 @@ Le tabac par exemple est classé parmi les produits licites et pourtant sa comme
 [^25]: 25 Etilé. F., et al. (2022) Effets économiques et épidémiologiques de politiques de prix des boissons alcoolisées. Rapport de recherche à destination de l’InCA et de la MILDECA. Ecole d’Economie de Paris, INRAE. Non publié. Protocole méthodologique : Bonnet, C., Julia, C., Lecocq, S., Orozco, V., Boizot, C., Touvier, M., Etilé, F. (2022), Combining empirical industrial organisation methods, consumer demand systems and epidemiological risk modelling to compare the impacts of alcohol price policies on alcohol markets, alcohol consumption and cancer incidence in France, Open Science Framework registries, https://doi.org/10.17605/OSF.IO/TAYQ6 . Annexe technique: https://osf.io/z3ad5
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Ces dispositifs limitent la liberté d’entreprendre et ont un coût  ; ils doivent être périodiquement réévalués au regard de leur capacité à atteindre les objectifs de santé et d’ordre publics mais n’être modifiés que pour améliorer la situation de ce point de vue.
 
@@ -444,7 +429,6 @@ La culture intensive de cannabis sous serres, du fait de l’énergie nécessair
 [^26]: 26 ASTRACAN : pour une Analyse stratégique des politiques de régulation du cannabis - OFDT 27 Rapport final sur le modèle international de simulation des politiques de lutte contre la consommation nocive d’alcool (drogues.gouv.fr) 28 Déguilhem A, Leclerc A, Goldberg M, Lemogne C, Roquelaure Y, Zins M and Airagnes G (2022) Cannabis Use Increases the Risk of Sickness Absence: Longitudinal Analyses From the CONSTANCES Cohort. Front. Public Health 10:869051
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 ##### 4 000 milliards de mégots de cigarettes
 
@@ -469,7 +453,6 @@ Enfin, les élus locaux sont désormais confrontés quotidiennement au problème
 # Les objectifs cibles
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ## Les objectifs cibles Les objectifs cibles
 
@@ -522,7 +505,6 @@ Une réduction des consommations de produits psychoactifs et des conduites addic
 # les principes d’action
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 ## Les principes d’action Les principes d’action
 
@@ -551,7 +533,6 @@ s’agit de faire évoluer des représentations et des comportements, chacun a u
 Dans un domaine particulièrement marqué par des représentations fortes, des idéologies excessives, des idées fausses et des intérêts économiques, les pouvoirs publics doivent pouvoir prendre appui sur des données scientifiques robustes, étoffées au gré de l’évolution de l’offre de produits et des pratiques d’usage. Il convient donc de promouvoir et de diffuser auprès des décideurs et des citoyens les connaissances disponibles, de favoriser l’implication de la communauté scientifique et de poursuivre dans la durée le soutien à la recherche, de renforcer la culture de l’évaluation des politiques publiques (nationales et territoriales). Ces exigences permettront de :
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 X Construire un discours clair, à distance des positions idéologiques ou des intérêts financiers, pour favoriser une culture commune et de lutter contre les préjugés et autres idées reçues ;
 
@@ -574,7 +555,6 @@ Il convient au cours des prochaines années de préserver le cadre international
 Concernant le tabac et l’alcool, les organisations et instances de niveaux européen et international offrent des cadres d’échanges sur l’observation des phénomènes, l’appréciation des conséquences des consommations sur les individus et la société et les mesures de politique publique jugées efficaces par la littérature scientifique. L’Organisation mondiale de la santé (OMS) et l’Organisation de coopération et de développement économiques (OCDE) ont ainsi publié au cours des dernières années des rapports approfondis sur les politiques de lutte contre les consommations à risque d’alcool. Le Cadre d’actions européen en matière d’alcool 2022-2025 recense les domaines d’actions prioritaires, afin d’atteindre la cible mondiale d’une réduction de 20 % de la consommation d’alcool par habitant d’ici 2030 (par rapport à la base de référence 2010), fixée dans le plan d’action mondial contre l’alcool 2022-2030.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Les instances de la Convention cadre de l’OMS pour la lutte anti-tabac, ratifiée par plus de 170 pays et couvrant plus de 90 % de la population mondiale, permettent par ailleurs de travailler de concert aux mesures de réduction de la demande et de l’offre de tabac, fondées sur les évidences scientifiques. Au niveau communautaire, deux directives sont en cours de révision : la directive 2011/64/UE sur la structure et les taux des accises applicables aux tabacs manufacturés et l’article 32 de la directive 2008/118/CE sur les quantités de tabacs / alcools pouvant être achetées dans un autre État-membre.
 
@@ -591,7 +571,6 @@ Par ailleurs, la MILDECA soutient l’implication des communes. Le Guide du Mair
 Les plans d’actions des communes s’inscrivent dans les dynamiques territoriales en cours, en s’articulant, selon les configurations locales, avec les contrats locaux de santé, les contrats locaux de sécurité et de prévention de la délinquance, les contrats locaux de sécurité intégrée, les contrats de ville ainsi que les cités éducatives. Ils peuvent également s’appuyer sur des dispositifs relevant de stratégies nationales déclinées localement, telles que la stratégie nationale de prévention et de lutte contre la pauvreté, la stratégie nationale de prévention et de protection de l’enfance et le Service public de l’insertion et de l’emploi. Le dispositif TAPAJ, conçu pour l’insertion globale de jeunes en très grande précarité, désocialisés et souffrant d’addictions, est emblématique à cet égard.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Ce soutien aux acteurs territoriaux sera renforcé, afin qu’ils consolident et développent ces alliances, indispensables à l’efficacité de l’action. C’est en particulier à l’échelle du territoire d’une inter-communalité, d’une commune ou parfois d’un quartier que peuvent se définir des plans d’action, basés sur des diagnostics précis et partagés, visant des objectifs immédiatement tangibles pour les citoyens, et faisant participer l’ensemble des autorités locales, les partenaires associatifs et opérateurs économiques ainsi que les habitants eux-mêmes. C’est à cette échelle aussi que se structurent les cadres de vie des personnes, qui constituent des déterminants de santé essentiels, aussi en matière de conduites addictives.
 
@@ -604,7 +583,6 @@ Pour être pleinement comprise par les partenaires publics et privés, mais auss
 # Les orientations stratégiques
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 ## Les orientations stratégiques Les orientations stratégiques
 
@@ -649,7 +627,6 @@ Modéliser et déployer des stratégies d’intervention dans d’autres milieux
 [^30]: 30 Bulletin officiel Santé - Protection sociale - Solidarité n° 2022/18 du 31 août 2022 (solidarites-sante.gouv.fr) (pages 83 à 101).
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 ###### Informer sur les risques, en adaptant le contenu et le vecteur de l’information aux différents publics cibles
 
@@ -670,7 +647,6 @@ Enfin, dès lors qu’il n’est pas en situation de dépendance, la responsabil
 Informer ne conduit pas systématiquement à un changement de comportement. L’application des enseignements des sciences comportementales à la politique de lutte contre les conduites addictives a permis au cours des dernières années de développer des outils ou des interventions complémentaires à la simple diffusion de l’information, à partir d’une analyse précise des freins au changement de comportement ainsi que des facteurs les favorisant. Ces démarches doivent être amplifiées, afin de parvenir à des évolutions des comportements qui soient tangibles et d’obtenir ainsi les bénéfices escomptés.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 Les opérations de marketing social s’inspirent des techniques du marketing marchand. Elles cherchent à minimiser les coûts d’adoption d’un comportement plus favorable à la santé et de le faciliter par une communication adaptée et la sollicitation de nombreux partenaires, jugés crédibles par le public cible. C’est sur ces bases que Santé publique France élabore et déploie des opérations de marketing social sur tabac, alcool, cannabis et jeux d’argent et de hasard, dont l’efficacité dépend aussi de leur réitération dans la durée. Parmi les ressorts favorisant le changement de comportement, les défis collectifs, à l’instar de l’opération Moi(s) sans tabac, se révèlent particulièrement intéressants.
 
@@ -699,7 +675,6 @@ Elaborer et diffuser des campagnes d’information et de prévention sur les ris
 [^31]: 31 Le nudge, "coup de pouce" en anglais, se définit comme une méthode d’incitation douce et peu coûteuse pour inspirer la bonne décision, et tend à encourager un individu à faire de meilleurs choix et par extension, à adopter des comportements "vertueux" pour l’intérêt général et/ou l’individu lui-même.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 2
 
@@ -732,7 +707,6 @@ L’amélioration de la qualité de prise en charge des patients implique aussi 
 [^32]: 32 Bulletin de l’OMS 2004;82:858-866 33 e-Santé et addictions : La révolution de l’e-santé pour la prévention, le diagnostic et la prise en charge (drogues.gouv. fr)
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 Les transformations en cours du système de santé sont donc autant d’opportunités pour intégrer la prévention et la prise en charge des addictions dans une approche territoriale de la santé, par le développement notamment des maisons de santé pluri professionnelles, des communautés professionnelles de territoire de santé (CPTS) et l’inscription de cette problématique dans les projets territoriaux de santé mentale. L’amélioration des prises en charge passe aussi par des dispositifs innovants tels que les infirmiers de pratique avancée (IPA) formés à l’addictologie ou l’évaluation de la pérennisation des microstructures médicales addictions.
 
@@ -761,7 +735,6 @@ Renforcer la prévention, le repérage et la prise en charge pendant la grossess
 Intégrer le repérage et la prise en charge des TSAF dans la stratégie nationale autisme.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 ###### ENCADRER STRICTEMENT LA PUBLICITÉ ET LA VENTE DES PRODUITS À RISQUE
 
@@ -798,7 +771,6 @@ Instaurer des zones physiques (abords des établissements scolaires) et en ligne
 Compte tenu de l’enjeu majeur que représentent les conduites addictives des enfants, l’enjeu principal consiste à enfin obtenir des avancées significatives en matière de respect de l’interdiction de vente aux mineurs du tabac, de l’alcool, des produits du vapotage et des jeux d’argent et de hasard. Une telle interdiction de vente a par ailleurs été mise en place pour le protoxyde d’azote à l’été 2021.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 ###### PISTES D'ACTION
 
@@ -810,10 +782,8 @@ Intensifier la lutte contre la contrebande de tabac et l’offre illégale de je
 
 Mettre en place un encadrement de la vente des fleurs de chanvre à fumer à faible teneur en THC, à la suite de la décision du Conseil d’Etat du 29 décembre 2022.
 
-###### MESURE PHARE 3
-
 <!-- tableau id=p041-t254 pages=41 -->
-MESURE PHARE 3
+- **Titre** : MESURE PHARE 3
 
 |  |
 | --- |
@@ -835,7 +805,6 @@ Il faut garder à l’esprit que pour le fumeur, l’arrêt de consommation de t
 [^34]: 34 Etilé. F., et al. (2022) Effets économiques et épidémiologiques de politiques de prix des boissons alcoolisées. Rapport de recherche à destination de l’InCA et de la MILDECA. Ecole d’Economie de Paris, INRAE. Non publié. 35 Le détail de l’argumentaire de la Cour de justice de l’Union européenne peut être consulté à partir de ce lien : https://cu­ ria.europa.eu/jcms/upload/docs/application/pdf/2015-12/cp150155fr.pdf
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 Par ailleurs, la pratique des gratifications financières dans le secteur des jeux d’argent et de hasard en ligne, facteur d’incitation au jeu, fait l’objet d’une surveillance étroite par les pouvoirs publics dans un contexte d’essor de ce secteur et de développement du jeu problématique. L’Autorité nationale des jeux a fait adopter en octobre 2022 des lignes directrices et des recommandations relatives aux offres commerciales comportant des gratifications financières.
 
@@ -874,7 +843,6 @@ Au regard de l’état de la menace générée par les trafics de stupéfiants, 
 Continuer à promouvoir sur la scène européenne et internationale une politique équilibrée en matière de drogues, incluant prévention des usages et répression des trafics, dans le respect des droits de l’Homme.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 7
 
@@ -907,7 +875,6 @@ Passer d’un sujet considéré comme extérieur à l’entreprise et tabou à u
 Les liens entre santé, bien-être des travailleurs et performance des organisations apparaissent par ailleurs plus évidents depuis la période de crise sanitaire. La prévention est moins perçue comme une contrainte ; elle apparaît comme une nécessité, un investissement utile au bon fonctionnement des organisations et à la qualité du travail. S’intéresser à la santé des salariés, créer un environnement de travail protecteur qui ne génère pas de pratiques addictives (liées au stress, au harcèlement, à la perte de sens du travail, aux risques psycho-sociaux…) peut au contraire améliorer l’image de l’entreprise et contribuer à faire face aux difficultés de recrutement de certains secteurs d’activité.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 La prévention des conduites addictives tend à devenir un des paramètres du management de l’entreprise et un enjeu de responsabilité sociale, comme souligné dans le plan de santé au travail 4 (2021-2025).
 
@@ -932,7 +899,6 @@ Pour l’apprentissage et la formation professionnelle, il convient d’agir dan
 Susciter et soutenir les projets globaux relatifs aux conduites addictives, incluant des démarches de prévention et de réduction des risques, portés par les établissements d’enseignement supérieur et de formation en faveur des publics accueillis et de leurs personnels.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 ###### Intégrer la prévention des conduites addictives dans les projets des établissements et services du social et du médico-social
 
@@ -961,7 +927,6 @@ En détention, la situation est aggravée par les conditions de vie. Ainsi, les 
 [^36]: 36 https://www.has-sante.fr/jcms/p_3218478/fr/prevention-des-addictions-et-reduction-des-risques-et-des-dommages-rdrd-dans-les-etablissements-et-services-sociaux-et-medico-sociaux-essms
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 ###### FAIRE DES FÊTES ET DES GRANDS ÉVÉNEMENTS DES OPPORTUNITÉS DE MOBILISATION
 
@@ -988,7 +953,6 @@ La limitation de l’exposition publicitaire et de l’accessibilité des boisso
 Mettre à profit la coupe du monde de rugby 2023 et les Jeux olympiques 2024 pour favoriser la prévention des conduites addictives.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 10
 
@@ -1013,7 +977,6 @@ Par ailleurs, pour conforter la lutte contre les stupéfiants, une attention par
 Enfin, la prise en charge des addictions à certains produits reste aujourd’hui très difficile, en raison de l’absence de traitement qui soit éprouvé et mobilisable pour un nombre important d’usagers. Il n’existe en particulier pas de traitement médicamenteux, notamment avec des produits de substitution, pour les addictions à l’alcool et à la cocaïne. C’est donc un investissement ambitieux dans la recherche clinique qu’il faut prévoir, afin de développer de nouveaux traitements efficaces.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 De tels travaux seront également favorisés par une meilleure coordination entre les équipes hospitalo-universitaires et le secteur médico-social afin de pouvoir faire peser certains protocoles expérimentaux sur des files actives de patients plus importantes.
 
@@ -1032,7 +995,6 @@ D’autres domaines restent cependant insuffisamment couverts par de telles éva
 # à l’action opérationnelle
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 ## Des orientations stratégiques à l’action Des orientations stratégiques à l’action
 

@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 12:38:58
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -305,10 +304,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -323,10 +320,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux des AE consommées |  |  | 48 450 | 727 453 021 | 727 501 471 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t456 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -346,10 +341,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -361,10 +354,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux des AE consommées |  |  | 3 436 277 | 786 770 027 |  | 790 206 304 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t418 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -396,10 +387,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 19 -->
 <!-- entete-page: PLR 2007 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 19 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -423,20 +412,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p020-t274 pages=20 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2007 |  | 5 710 395 |  | 7 859 797 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p020-t369 pages=20 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -448,10 +433,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -487,7 +470,7 @@ ACTION n° 02 : Dotation générale de décentralisation
 ### INDICATEUR 1.1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF.
 
 <!-- tableau id=p023-t274 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,7 +484,7 @@ ACTION n° 02 : Dotation générale de décentralisation
 ### INDICATEUR 1.2 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%.
 
 <!-- tableau id=p023-t444 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -568,10 +551,8 @@ L’objectif de réalisation des opérations dans un délai moyen inférieur à 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p026-t221 pages=26 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -593,10 +574,8 @@ La principale caractéristique de la mission « Relations avec les collectivité
 <!-- p. 28 -->
 <!-- entete-page: 28 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t170 pages=28 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -627,10 +606,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Soutien aux projets des communes et groupements de communes
-
 <!-- tableau id=p029-t204 pages=29 -->
-ACTION n° 01 : Soutien aux projets des communes et groupements de communes
+- **Titre** : ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -640,10 +617,8 @@ ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p029-t353 pages=29 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -651,10 +626,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 330 |  |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p029-t462 pages=29 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -701,20 +674,16 @@ L’article 102 de la loi de finances rectificative pour 2004 prévoit que les c
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p031-t587 pages=31 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 47 340 |  |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t683 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -808,10 +777,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -826,10 +793,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux des AE consommées |  |  | 568 021 442 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t456 pages=37 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -849,10 +814,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -864,10 +827,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux des AE consommées |  |  | 17 181 041 | 933 292 310 |  | 950 473 351 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t418 pages=38 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -899,10 +860,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 40 -->
 <!-- entete-page: 40 Concours financiers aux départements Programme n° 120 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -924,40 +883,32 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p041-t274 pages=41 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/10/2007 |  |  |  |  |  | 3 500 000 |  | 3 220 000 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p041-t369 pages=41 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2007 |  | 29 616 089 |  | 18 161 339 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p041-t465 pages=41 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  | 4 834 842 |  | 4 834 842 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p041-t560 pages=41 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -969,10 +920,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p042-t236 pages=42 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1012,7 +961,7 @@ ACTION n° 02 : Dotation générale de décentralisation
 ### INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la DGE comparée à l’évolution de la FBCF.
 
 <!-- tableau id=p044-t274 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,10 +979,8 @@ L’indicateur fait apparaître pour 2007 une baisse de – 3,52% des investisse
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p045-t221 pages=45 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1089,7 +1036,7 @@ AE affectées non engagées au 31/12/2007 (*)
 CP ouverts en 2007 (**)
 
 <!-- tableau id=p047-t349 pages=47 -->
-804 297 663
+- **Titre** : 804 297 663
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 (1) | AE engagées en 2007 (2) | Total des engagements réalisés au 31/12/2007 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -1141,10 +1088,8 @@ sur 2008
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aides à l’équipement des départements
-
 <!-- tableau id=p048-t204 pages=48 -->
-ACTION n° 01 : Aides à l’équipement des départements
+- **Titre** : ACTION n° 01 : Aides à l’équipement des départements
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,10 +1099,8 @@ ACTION n° 01 : Aides à l’équipement des départements
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t353 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1210,10 +1153,8 @@ Depuis 1986, la compensation des dépenses d’équipement et d’investissement
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p051-t424 pages=51 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1275,10 +1216,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t254 pages=57 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1293,10 +1232,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux des AE consommées |  |  | -5 225 978 | 1 021 160 745 | 1 015 934 767 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t456 pages=57 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1316,10 +1253,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1331,10 +1266,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux des AE consommées |  |  | 75 903 193 | 1 319 401 516 |  | 1 395 304 709 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t418 pages=58 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1366,10 +1299,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 60 -->
 <!-- entete-page: 60 Concours financiers aux régions Programme n° 121 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1390,40 +1321,32 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p061-t274 pages=61 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25/10/2007 |  |  |  |  |  | 1 200 000 |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p061-t369 pages=61 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2007 |  | 24 634 058 |  | 12 282 323 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p061-t465 pages=61 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  | 1 040 481 |  |  |  |  |  | 159 519 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p061-t560 pages=61 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1435,10 +1358,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p062-t236 pages=62 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1473,10 +1394,8 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p064-t221 pages=64 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1515,10 +1434,8 @@ La circulaire n°1BRE/2MPAP-06-4089 du 7 décembre 2006 du ministre de l’écon
 <!-- p. 66 -->
 <!-- entete-page: 66 Concours financiers aux régions Programme n° 121 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p066-t170 pages=66 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1549,10 +1466,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aides à l’équipement des régions
-
 <!-- tableau id=p067-t204 pages=67 -->
-ACTION n° 01 : Aides à l’équipement des régions
+- **Titre** : ACTION n° 01 : Aides à l’équipement des régions
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1562,10 +1477,8 @@ ACTION n° 01 : Aides à l’équipement des régions
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p067-t353 pages=67 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1573,10 +1486,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | -182 142 |  |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p067-t462 pages=67 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1601,10 +1512,8 @@ pour 17 647 643 euros à des opérations antérieures à 2005 devenues sans obje
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p068-t734 pages=68 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1714,10 +1623,8 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2007 s’élève 
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p076-t254 pages=76 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1734,10 +1641,8 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2007 s’élève 
 | Totaux des AE consommées |  |  | 9 063 780 | 19 012 204 | 662 739 | 379 009 988 | 407 748 711 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p076-t479 pages=76 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1759,10 +1664,8 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2007 s’élève 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p077-t255 pages=77 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1774,10 +1677,8 @@ Le montant de la DGD « STIF » ouvert en loi de finances pour 2007 s’élève 
 | Totaux des AE consommées |  |  | 7 797 008 | 6 924 175 | 299 559 | 256 432 397 |  | 271 453 139 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p077-t418 pages=77 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1810,10 +1711,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 79 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 79 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p079-t237 pages=79 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1841,10 +1740,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p079-t686 pages=79 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1858,10 +1755,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p080-t274 pages=80 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,10 +1767,8 @@ ARRÊTÉ DE REPORT
 | Totaux | 448 772 | 126 385 319 | 448 772 | 81 982 128 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p080-t427 pages=80 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1893,10 +1786,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Totaux | 501 120 | 192 267 | 501 120 | 192 267 |  |  |  |  |
 <!-- /tableau -->
 
-### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p080-t663 pages=80 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1906,10 +1797,8 @@ PROJET LOI DE FINANCES RECTIFICATIVE
 <!-- p. 81 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 81 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p081-t137 pages=81 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1921,10 +1810,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p082-t236 pages=82 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1965,7 +1852,7 @@ ACTION n° 03 : Dotation générale de décentralisation
 ### INDICATEUR 1.1 : Délai de réalisation des opérations subventionnées
 
 <!-- tableau id=p084-t274 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1985,7 +1872,7 @@ Le délai moyen de réalisation des opérations achevées en 2007 au titre de l�
 ### INDICATEUR 2.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL.
 
 <!-- tableau id=p085-t233 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2010,7 +1897,7 @@ Le délai moyen d’élaboration des textes réglementaires pilotés par la DGCL
 ### INDICATEUR 3.1 : Nombre, montant moyen et volume total des rectifications opérées en cours d’année.
 
 <!-- tableau id=p086-t209 pages=86 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2022,7 +1909,7 @@ Le délai moyen d’élaboration des textes réglementaires pilotés par la DGCL
 ### INDICATEUR 3.2 : Nombre de rectifications liées à la prise en compte d’une donnée erronée dans les calculs (pour les principaux critères de répartition utilisés).
 
 <!-- tableau id=p086-t349 pages=86 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2032,7 +1919,7 @@ Le délai moyen d’élaboration des textes réglementaires pilotés par la DGCL
 ### INDICATEUR 3.3 : Dates de communication des dotations.
 
 <!-- tableau id=p086-t476 pages=86 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2060,7 +1947,7 @@ L’objectif relatif aux dates de publication sur le site internet de la DGCL de
 ### INDICATEUR 4.1 : Réponses aux pouvoirs publics (Parlement, Cour des comptes, préfectures…).
 
 <!-- tableau id=p087-t511 pages=87 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2073,7 +1960,7 @@ L’objectif relatif aux dates de publication sur le site internet de la DGCL de
 ### INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
 
 <!-- tableau id=p087-t680 pages=87 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2099,10 +1986,8 @@ Après la hausse très importante de la fréquentation des sites de la DGCL obse
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p089-t221 pages=89 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2179,10 +2064,8 @@ En 2007, l’effectif de référence de la DGCL était de 173 ETPT. Il a augment
 
 - 3 agents de catégorie C. En 2007, 32 départs ont été enregistrés pour 30 prévus dans le PAP. Ces sorties correspondent à 6 mouvements au sein de l’administration centrale du ministère de l’intérieur, 5 départs en préfecture, 6 départs vers la fonction publique territoriale, 2 détachements dans d’autres ministères, 3 retours dans les administrations d’origine, 2 départs à la retraite, 1 disponibilité, 4 réussites à des concours de la fonction publique d’Etat (dont 2 au tour extérieur d’administration civil) et 3 départs dans le privé. Ces sorties ont été compensées par 29 entrées, alors que 28 étaient prévues au PAP.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p092-t481 pages=92 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -2211,10 +2094,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 <!-- p. 94 -->
 <!-- entete-page: 94 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p094-t170 pages=94 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2250,10 +2131,8 @@ Les données précises ne sont pas disponibles pour ce programme en 2007, l’ap
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
-
 <!-- tableau id=p095-t204 pages=95 -->
-ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
+- **Titre** : ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2263,10 +2142,8 @@ ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p095-t353 pages=95 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2274,10 +2151,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 63 323 |  |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p095-t462 pages=95 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2344,7 +2219,7 @@ L’action 1 porte aussi les crédits d’intervention consacrés aux subvention
 <!-- entete-page: 98 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p098-t212 pages=98 -->
-181 744 668 € d’AE et 128 037 659 € de CP ont été consommés en 2007 sur cette ligne. ACTION n° 02 : Administration des relations avec les collectivités territoriales
+- **Titre** : 181 744 668 € d’AE et 128 037 659 € de CP ont été consommés en 2007 sur cette ligne. ACTION n° 02 : Administration des relations avec les collectivités territoriales
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2356,10 +2231,8 @@ L’action 1 porte aussi les crédits d’intervention consacrés aux subvention
 
 L’exécution du titre 2 fait apparaître un solde positif de 291 722 €. En effet, outre la vacance frictionnelle déjà constatée sur l’année 2006, la non consommation de l’ensemble des crédits de titre 2 était prévisible en raison de la vacance liée à l’intégration et à la montée en puissance progressive du Pôle interrégional d’appui au contrôle de légalité et du rattachement de deux fonds de concours Comité des Finances Locales (CFL). Sur ce dernier point, 448 772 € en AE et en CP ont fait l’objet d’un report sur 2007 en raison de l’ouverture tardive en 2006 de l’attribution de produits dédiée à la rémunération des agents contractuels du CFL. A ce montant, est venue s’ajouter l’attribution de produits au titre de 2007, également tardive, d’un montant de 501 120 € en AE et en CP. Une opération de fongibilité asymétrique a été effectuée sur le solde, pour un montant de 200 000 € en AE et CP, destiné à abonder les subventions exceptionnelles aux communes en difficultés. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p098-t528 pages=98 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2446,10 +2319,8 @@ Le marché lancé à l’été 2007, d’un montant de 155 061 €, a permis d�
 
 Après la phase d’audit et de diagnostic effectuée en 2006 sur l’application de calcul et la base de données utilisées pour la répartition des dotations, le projet Colbert Central a parachevé sa modernisation en 2007 par la migration de la pile logicielle de l’application, permettant ainsi de bénéficier de versions plus récentes des logiciels servant de base à la répartition et garantissant ainsi la faisabilité d’un double calcul pour le calcul des dotations, conformément aux exigences de la Cour des Comptes. Le projet Colbert départemental, qui vise à fiabiliser les échanges de données entre les préfectures et la DGCL, a fait l’objet d’évolutions fonctionnelles assurées tant en régie par les développeurs de la direction des systèmes d’information et de communication qu’avec un prestataire lequel a en particulier eu à sa charge la mise au point d’un système de vérification des données de base servant au calcul et à la notification des dotations de la dotation globale de fonctionnement. Compte tenu du retard évoqué ci-dessus pris dans la notification des marchés informatiques, une opération de fongibilité de crédits issus du titre 3 et du titre 5 a été effectuée au sein du programme 122 et a en particulier permis de satisfaire les demandes de certaines préfectures portant sur le programme de sécurité des établissements scolaires et d’accorder, dans le cadre d’une convention, une subvention à l’association Mission Opérationnelle Transfrontalière d’un montant de 30 000 €.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p101-t472 pages=101 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2459,20 +2330,16 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement de l’action sont destinés à couvrir des dépenses informatiques. Ils sont présentés ci-dessus avec les crédits de fonctionnement, en raison du caractère mixte des dépenses à réaliser sur chaque application, ce qui permet un meilleur suivi de l’avancement de ces projets.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p101-t618 pages=101 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux collectivités territoriales | 20 000 | 1 049 524 | 20 000 |  |
 <!-- /tableau -->
 
-### ACTION n° 03 : Dotation générale de décentralisation
-
 <!-- tableau id=p101-t724 pages=101 -->
-ACTION n° 03 : Dotation générale de décentralisation
+- **Titre** : ACTION n° 03 : Dotation générale de décentralisation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2485,10 +2352,8 @@ ACTION n° 03 : Dotation générale de décentralisation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p102-t180 pages=102 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2572,10 +2437,8 @@ DE L’INTÉRIEUR
 <!-- p. 105 -->
 <!-- entete-page: PLR 2007 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 105 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p105-t171 pages=105 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2600,10 +2463,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 379 294 729 |  | 379 294 729 | \+60 672 148 | \+133 739 822 |
 <!-- /tableau -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p105-t627 pages=105 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2678,7 +2539,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 ### INDICATEUR 1.1 : Niveau du coefficient d’intégration fiscale (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle).
 
 <!-- tableau id=p111-t288 pages=111 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2694,7 +2555,7 @@ Le coefficient d’intégration fiscale (CIF) permet de mesurer l’intégration
 ### INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI
 
 <!-- tableau id=p111-t664 pages=111 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2711,7 +2572,7 @@ En 2007, la cible fixée par le législateur a été atteinte : plus de 77% de l
 ### INDICATEUR 2.1 : Proportion de la population et des communes couvertes par l’intercommunalité
 
 <!-- tableau id=p112-t290 pages=112 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2726,7 +2587,7 @@ Les cibles fixées par le législateur pour 2007 concernant la proportion de com
 ### INDICATEUR 3.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p112-t576 pages=112 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2743,7 +2604,7 @@ La cible fixée à l’horizon 2009 est d’arriver à consacrer 25% des crédit
 ### INDICATEUR 3.2 : Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre communes
 
 <!-- tableau id=p113-t166 pages=113 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2001 Réalisation | 2002 Réalisation | 2003 Réalisation | 2004 Réalisation | 2005 Réalisation | 2006 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2768,7 +2629,7 @@ Les premiers résultats de l’étude quinquennale ont été communiqués à la 
 ### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p114-t276 pages=114 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2782,7 +2643,7 @@ En 2007, la cible fixée par le législateur au gouvernement a été dépassée 
 ### INDICATEUR 1.2 : Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre départements
 
 <!-- tableau id=p114-t529 pages=114 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2001 Réalisation | 2002 Réalisation | 2003 Réalisation | 2004 Réalisation | 2005 Réalisation | 2006 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2807,7 +2668,7 @@ Les premiers résultats de l’étude quinquennale ont ainsi été communiqués 
 ### INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 <!-- tableau id=p116-t276 pages=116 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2821,7 +2682,7 @@ En matière d’effort financier consacré à la péréquation entre les région
 ### INDICATEUR 1.2 : Étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions
 
 <!-- tableau id=p116-t460 pages=116 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2001 Réalisation | 2002 Réalisation | 2003 Réalisation | 2004 Réalisation | 2005 Réalisation | 2006 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2852,7 +2713,9 @@ Les premiers résultats de l’étude quinquennale ont ainsi été communiqués 
 
 ### DÉPENSES INCOMBANT ANTÉRIEUREMENT AUX COLLECTIVITÉS LOCALES ET PRISES EN CHARGE PAR L’ÉTAT SOUS FORME D’AJUSTEMENT DE LA DOTATION GÉNÉRALE DE DÉCENTRALISATION (DGD)
 
-<!-- tableau id=p120-t195 pages=120 unite="(en milliers d’euros)" -->
+<!-- tableau id=p120-t195 pages=120 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature des charges transférées | LFI 2003 | LFI 2004 | LFI 2005 | LFI 2006 | LFI 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Éducation nationale |  |  |  |  |  |
@@ -2880,7 +2743,9 @@ Ce tableau retrace des mouvements impactant les relations financières entre l'�
 
 ### EFFORT FINANCIER DE L’ÉTAT EN FAVEUR DES COLLECTIVITÉS LOCALES
 
-<!-- tableau id=p121-t182 pages=121 unite="(En millions d’euros)" -->
+<!-- tableau id=p121-t182 pages=121 -->
+- **Unité** : (En millions d’euros)
+
 | Prélèvements sur recettes et autorisations d’engagement (AE – données : restitutions infocentre INDIA) | LFI pour 2007 | Montant total ouvert en 2007 | Exécution 2007 |
 | --- | --- | --- | --- |
 | Dotations sous enveloppe |  |  |  |
@@ -2940,9 +2805,9 @@ Ce tableau retrace des mouvements impactant les relations financières entre l'�
 | dont TIPP | 2.321 | 2.877 |
 | dont TSCA | 1.227 | 1264 |
 | Total | 18.879 | 19.625 |
-<!-- /tableau -->
 
-NB : certaines estimations sont provisoires à la date de mise sous presse de ce document et susceptibles d’évoluer dans des documents budgétaires postérieurs.
+- **Note** : certaines estimations sont provisoires à la date de mise sous presse de ce document et susceptibles d’évoluer dans des documents budgétaires postérieurs.
+<!-- /tableau -->
 
 <!-- p. 123 -->
 <!-- entete-page: PLR 2007 Collectivités locales et collectivité territoriale de Corse Annexe 2 123 -->
@@ -2950,7 +2815,7 @@ NB : certaines estimations sont provisoires à la date de mise sous presse de ce
 ### RESSOURCES SPÉCIFIQUES ATTRIBUÉES À LA COLLECTIVITÉ TERRITORIALE DE CORSE
 
 <!-- tableau id=p123-t195 pages=123 -->
-(Application des lois n°91-428 du 13 mai 1991, n°94-1131 du 27 décembre 1994 et n°2002-92 du 22 janvier 2002).
+- **Titre** : (Application des lois n°91-428 du 13 mai 1991, n°94-1131 du 27 décembre 1994 et n°2002-92 du 22 janvier 2002).
 
 |  | (En milliers LFI pour 2007 | d’euros) Exécution 2007 |
 | --- | --- | --- |
@@ -2980,10 +2845,8 @@ En application de la loi du 7 janvier 1983 précitée, les collectivités locale
 
 ### TABLEAU 1
 
-### RENDEMENT PREVISIONNEL 2007 DE LA TAXE SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES] 3
-
 <!-- tableau id=p124-t536 pages=124-125 -->
-RENDEMENT PREVISIONNEL 2007 DE LA TAXE SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES] 3
+- **Titre** : RENDEMENT PREVISIONNEL 2007 DE LA TAXE SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES] 3
 
 | Régions (et départements) | Rendement effectif pour 2006 | Rendement prévisionnel pour 2007 |
 | --- | --- | --- |
@@ -3031,10 +2894,8 @@ RENDEMENT PREVISIONNEL 2007 DE LA TAXE SUR LES CERTIFICATS D'IMMATRICULATION DES
 <!-- p. 126 -->
 <!-- entete-page: 126 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2007 -->
 
-### TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2007 4
-
 <!-- tableau id=p126-t182 pages=126 -->
-TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2007 4
+- **Titre** : TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2007 4
 
 | Département | Rendement effectif | Département | Rendement effectif |
 | --- | --- | --- | --- |
@@ -3120,10 +2981,9 @@ TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE,
 <!-- p. 128 -->
 <!-- entete-page: 128 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLR 2007 -->
 
-### TABLEAU 3 MONTANT POUR 2007 DU PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS LOCALES
-
-<!-- tableau id=p128-t183 pages=128 unite="(En millions d’euros)" -->
-TABLEAU 3 MONTANT POUR 2007 DU PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS LOCALES
+<!-- tableau id=p128-t183 pages=128 -->
+- **Titre** : TABLEAU 3 MONTANT POUR 2007 DU PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS LOCALES
+- **Unité** : (En millions d’euros)
 
 | Impôt | Collectivité bénéficiaire | Montant prévisionnel 2007 (PAP 2008) | Montant exécuté 2007 |
 | --- | --- | --- | --- |

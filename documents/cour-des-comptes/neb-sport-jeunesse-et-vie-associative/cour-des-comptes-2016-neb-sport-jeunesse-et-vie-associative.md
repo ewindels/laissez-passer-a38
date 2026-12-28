@@ -173,10 +173,8 @@ Le Centre national de développement du sport (CNDS) ne bénéficie pas de subve
 
 ###### 1.1.1.1 Les changements de périmètre de la mission
 
-###### Tableau n° 1 : Programmation initiale (en M€)
-
 <!-- tableau id=p011-t314 pages=11 -->
-Tableau n° 1 : Programmation initiale (en M€)
+- **Titre** : Tableau n° 1 : Programmation initiale (en M€)
 
 | en M€ | LFI 2015 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -186,9 +184,9 @@ Tableau n° 1 : Programmation initiale (en M€)
 | dont Service civique | 148,59 | 1,16 | 151,88 |  | 294,63 |
 | dont Fédérations sportives | 61,91 | -2,70 | 0,00 |  | 59,20 |
 | Total mission hors CAS | 468,05 | -0,36 | 145,46 | 15,20 | 616,87 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 L’architecture de la mission est restée inchangée en 2016 tout comme au PLF pour 2017. Toutefois, au titre du programme 163, le statut de l’Institut de la jeunesse et de l’éducation populaire (INJEP) a été révisé. Ses activités relevant de l’Observatoire de la jeunesse ont été rattachées à la DJEPVA sous la forme d’un service à compétence nationale (SCN), et un opérateur unique a été constitué, l’Agence du service civique (ASC), et chargé de la mise en œuvre du service civique et du programme européen « Erasmus+Jeunesse et Sport ».
 
@@ -260,10 +258,8 @@ En effet, une minoration à hauteur de 0,32 € a été appliquée à l’Agence
 
 ### 1.2 La gestion des crédits
 
-###### Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p015-t267 pages=15 -->
-Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ LFI | Programme 163 AE CP 392,21 392,21 | Programme 163 AE CP 392,21 392,21 | Programme 219 AE CP 218,03 224,66 | Programme 219 AE CP 218,03 224,66 | Total mission AE CP 610,24 616,87 | Total mission AE CP 610,24 616,87 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -284,9 +280,9 @@ Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
 | Annulation de crédits gelés ( d ) | -7,50 | -7,50 | -10,29 | -10,82 | -17,79 | -18,32 |
 | Crédits disponibles | 436,34 | 436,04 | 227,43 | 233,88 | 663,77 | 669,93 |
 | Crédits consommés | 433,13 | 433,56 | 224,99 | 232,19 | 657,80 | 665,75 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 #### 1.2.1 Fongibilité et auto-assurance
 
@@ -431,10 +427,8 @@ L’exécution des deux programmes peut être synthétisé de la manière suivan
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Facteurs explicatifs de l'exécution (en M€)
-
 <!-- tableau id=p022-t194 pages=22 -->
-Tableau n° 4 : Facteurs explicatifs de l'exécution (en M€)
+- **Titre** : Tableau n° 4 : Facteurs explicatifs de l'exécution (en M€)
 
 |  | Programme 163 | Programme 219 |
 | --- | --- | --- |
@@ -447,9 +441,9 @@ Tableau n° 4 : Facteurs explicatifs de l'exécution (en M€)
 | › Economies structurelles | 0 | 0 |
 | Reports de charges sortants (****) | -1,75 | 0,8 |
 | › Ecart exécution-LFI | 41,3 | 1,7 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Le fait marquant reste, pour ce qui est du programme 163, la montée en charge du service civique au cours de l'année 2016 et les nouvelles dépenses pérennes qui en résultent.
 
@@ -470,10 +464,8 @@ Concernant le programme 219 - Sport, le taux d’exécution a augmenté entre 20
 
 La loi de programmation des finances publiques a fixé le plafond de l’annualité 2016 de la mission Sport, jeunesse et vie associative à 501 M€ au format du PLF 2016. Le montant des crédits consommés de la mission s’élève à 665,75 M€.
 
-###### Tableau n° 5 : Comparaison LPFP / exécution 2016 (en M€) - CP
-
 <!-- tableau id=p023-t314 pages=23 -->
-Tableau n° 5 : Comparaison LPFP / exécution 2016 (en M€) - CP
+- **Titre** : Tableau n° 5 : Comparaison LPFP / exécution 2016 (en M€) - CP
 
 |  | Programme 163 | Programme 219 |
 | --- | --- | --- |
@@ -485,9 +477,9 @@ Tableau n° 5 : Comparaison LPFP / exécution 2016 (en M€) - CP
 | Contribution de la mission au CAS pensions (e) |  |  |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 425,99 | 212,37 |
 | Ecart Exécution-LPFP (I-II) | -152,95 | 17,81 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 L’exécution est présentée hors réserve parlementaire.
 
@@ -498,10 +490,8 @@ La LPFP 2014-2019 prévoyait pour l’exercice 2016 un montant de 273,05 M€ (c
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Programme 163 – Mouvements intervenus entre la LPFP et la LFI
-
 <!-- tableau id=p024-t245 pages=24 -->
-Tableau n° 6 : Programme 163 – Mouvements intervenus entre la LPFP et la LFI
+- **Titre** : Tableau n° 6 : Programme 163 – Mouvements intervenus entre la LPFP et la LFI
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -517,9 +507,9 @@ Tableau n° 6 : Programme 163 – Mouvements intervenus entre la LPFP et la LFI
 | dont réserves parlementaires | 8 644 610 | 8 644 610 |
 | dont annulation service civique | -7 500 000 | -7 500 000 |
 | LFI | 392 209 662 | 392 209 662 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 S’agissant du programme 219 –Sport, le plafond de la LPFP actualisé pour 2016 était fixé à 230,18 M€. L’arbitrage a fixé le plafond du PLF 2016 à 230,49 M€, soit + 0,31 M€, cet ajustement se faisant essentiellement sur la masse salariale des opérateurs.
 
@@ -557,32 +547,28 @@ Les dépenses obligatoires sont estimées à 0,6 M€. Il s’agit de factures n
 
 ###### 1.4.1.2 Les restes à payer et les AE non engagées (AENE)
 
-###### Tableau n° 7 : Montant des restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p026-t383 pages=26 -->
-Tableau n° 7 : Montant des restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 7 : Montant des restes à payer en fin d’exercice (en M€)
 
 |  | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
 | Programme 163 | 2,06 | 1,76 | 1,30 |
 | Programme 219 | 67,39 | 64,04 | 51,30 |
 | TOTAL | 69,46 | 65,80 | 52,61 |
+
+- **Source** : DFAS
 <!-- /tableau -->
 
-Source : DFAS
-
-###### Tableau n° 8 : Montant des AE non engagées (en M€)
-
 <!-- tableau id=p026-t494 pages=26 -->
-Tableau n° 8 : Montant des AE non engagées (en M€)
+- **Titre** : Tableau n° 8 : Montant des AE non engagées (en M€)
 
 |  | 2014 | 2015 | 2016 (*) |
 | --- | --- | --- | --- |
 | Programme 163 | 0 | 0 | 0 |
 | Programme 219 | 4 426 247 | 3 562 016 | 2 234 183 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 S’agissant du programme 163 – Jeunesse et vie associative, le montant des restes à payer (0,94 M€) reste estimatif, en l’absence de restitutions disponibles à date par l’outil Chorus. Pour l’essentiel ces restes à payer proviennent des commandes concernant le marché de communication de l’Agence du service civique et les marchés d’études pluriannuels de l’INJEP. Seuls les restes à payer non structurels seront demandés en report. Par ailleurs, il n’y a pas d’autorisations d’engagement affectées non engagées sur ce programme.
 
@@ -723,19 +709,17 @@ Les crédits de personnel et de fonctionnement concourant à la mise en œuvre d
 
 Ces dépenses5 sont peu élevées : elles représentent 21,87 M€ en 2016, soit 3,28 % des crédits consommés de la mission. Entre 2014 et 2015, elles avaient progressé de 4,02 %. Entre 2015 et 2016, cette progression est de + 20,8 %.
 
-###### Tableau n° 9 : Evolution des dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p035-t458 pages=35 -->
-Tableau n° 9 : Evolution des dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 9 : Evolution des dépenses de fonctionnement (en M€)
 
 |  | Exec. 2013 | Exec. 2014 | LFI 2015 | Exec. 2015 | LFI 2016 | Exec. 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 163 |  | 2,37 | 1,22 | 3,23 | 1,66 | 5,30 |
 | Programme 219 |  |  | 15,66 | 14,87 | 15,60 | 16,57 |
 | Total Mission | 17,72 | 17,40 | 16,87 | 18,10 | 17,26 | 21,87 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Une large part des dépenses de fonctionnement du programme 163 - Jeunesse et vie associative consiste en une participation de l’Etat au fonctionnement du GIP Agence du service civique. L’augmentation sensible des dépenses de fonctionnement depuis trois ans (2,37 M€ en 2014 ; 3,23 M€ en 2015 ; 5,30 M€ en 2016) s’explique en grande partie par la progression des dépenses de l’agence pour réussir la montée en charge du service civique.
 
@@ -750,10 +734,8 @@ Quant au programme 219 – Sport, la consommation des crédits de fonctionnement
 
 Les dépenses d’intervention représentent 270,5 M€ en 2016 dont 102 M€ pour le programme 163 et 168,5 M€ pour le programme 219. Après une progression de 8,97 % en 2015, elles marquent à nouveau une nette progression de 35,90 % par rapport à l’exécution 2015 pour la mission. Cette évolution concerne surtout le programme 219 dont les dépenses d’intervention progressent de 50,4 % par rapport à 2015, et dans une moindre mesure le programme 163 (+ 17,24 %).
 
-###### Tableau n° 10 : Evolution des dépenses d'intervention (en M€)
-
 <!-- tableau id=p036-t498 pages=36 -->
-Tableau n° 10 : Evolution des dépenses d'intervention (en M€)
+- **Titre** : Tableau n° 10 : Evolution des dépenses d'intervention (en M€)
 
 | Catégorie | 2013 | 2014 | LFI 2015 | 2015 | LFI 2016 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -767,9 +749,9 @@ Tableau n° 10 : Evolution des dépenses d'intervention (en M€)
 | dont programme 163 | 32,3 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | dont programme 219 | 0,0 | 1,2 | 0,0 | 0,1 | 5,0 | 3,4 |
 | TOTAL | 242,9 | 182,8 | 181,5 | 199,2 | 253,1 | 270,5 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Ces crédits concernent, pour les dispositifs les plus importants : le soutien aux fédérations sportives (78,71 M€ en 2016, 78,4 M€ en 2015,
 
@@ -806,19 +788,17 @@ L’analyse de l’exécution des dépenses d’investissement en 2016 confirme 
 <!-- p. 39 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 39 -->
 
-###### Tableau n° 11 : Dépenses d’investissement (en M€)
-
 <!-- tableau id=p039-t194 pages=39 -->
-Tableau n° 11 : Dépenses d’investissement (en M€)
+- **Titre** : Tableau n° 11 : Dépenses d’investissement (en M€)
 
 |  | Exéc. 2013 › AE | Exéc. 2013 › CP | Exéc. 2014 › AE | Exéc. 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exéc. 2015 › AE | Exéc. 2015 › CP | LFI 2016 › AE | LFI 2016 › CP | Exéc. 2016 › AE | Exéc. 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 163 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |  |
 | Programme 219 | 10,66 | 14,30 | 14,30 | 18,63 | 6, 99 | 18,56 | 8,14 | 17,55 | 0,69 | 8,00 | - 0,63 | 6,32 |
 | Total | 10,66 | 14,30 | 14,30 | 18,63 | 6,99 | 18,56 | 8,14 | 17,55 | 0,69 | 8,00 | - 0,63 | 6,32 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 La perspective de la décentralisation du patrimoine des CREPS, à compter de janvier 2016, a conduit à limiter dès 2014 le lancement d’opérations nouvelles dont la prise en charge doit désormais être assurée par les régions après le transfert de compétences, y compris les travaux en cours. La valeur domaniale des CREPS appartenant exclusivement à l’État a été estimée à 214,35 M€ par France domaine en février 2014.
 
@@ -848,10 +828,8 @@ En prenant en compte les taxes affectées et les différentes catégories de sub
 <!-- p. 41 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 41 -->
 
-###### Tableau n°7 : Financement des opérateurs (en M€)
-
 <!-- tableau id=p041-t195 pages=41 -->
-Tableau n°7 : Financement des opérateurs (en M€)
+- **Titre** : Tableau n°7 : Financement des opérateurs (en M€)
 
 | Tous opérateurs de la mission | 2014 | 2015 | LFI 2016 | 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -859,9 +837,9 @@ Tableau n°7 : Financement des opérateurs (en M€)
 | Prog 219 Subventions pour charge de service public | 96,29 | 98,95 | 43,77 | 40,44 | 46,13 |
 | Autres financements : Taxes affectées | 272,20 | 259,20 | 253,77 | 253,70 | 259,20 |
 | TOTAL | 507,19 | 544,13 | 660,91 | 620,39 | 695,33 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Cette évolution s’explique par une augmentation de la subvention versée à partir du programme 163 – Jeunesse et vie associative au bénéfice de l’Agence du service civique (ASC), en dépit de la dissolution de l’INJEP. L’ASC a en effet vu sa subvention pour charges de service public progresser de 87,6 % par rapport à 2015 (après avoir progressé de 28,4 % entre 2014 et 2015). Le financement du dispositif du service civique par le programme 163 atteint désormais 326,30 M€ en exécution 2016 contre 173,9 M€ en 2015.
 
@@ -924,18 +902,16 @@ Le responsable du programme 219 a souligné que le modèle économique des étab
 
 La LPFP fixe aux opérateurs l’objectif d’une « maîtrise » de leurs effectifs, avec un taux moyen d’effort de 0,7 %.
 
-###### Tableau n°8 : Emplois des opérateurs sous plafond (ETP)
-
 <!-- tableau id=p044-t242 pages=44 -->
-Tableau n°8 : Emplois des opérateurs sous plafond (ETP)
+- **Titre** : Tableau n°8 : Emplois des opérateurs sous plafond (ETP)
 
 |  | 2012 | 2013 | 2014 | 2015 | LFI 2016 | 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 163 | 54 | 56 | 54 | 63 | 46 | 46 | 51 |
 | Programme 219 | 1 600 | 1 568 | 1 608 | 1 548 | 535 | NC | 529 |
-<!-- /tableau -->
 
-Source : PAP et RAP - DFAS
+- **Source** : PAP et RAP - DFAS
+<!-- /tableau -->
 
 Pour le programme 219- Sport, la sortie des CREPS du périmètre des opérateurs a pour effet une baisse importante du plafond en 2016, ramené à 535 ETP (contre 1 608 ETP en 2015). A ce jour, le responsable du programme ne disposait pas encore des données relatives à l’exécution 2016.
 
@@ -952,10 +928,8 @@ Pour le programme 163 - Jeunesse et vie associative, les effectifs sous plafond 
 
 L’importance des dépenses fiscales de la mission Sport, jeunesse et vie associative et leur disproportion par rapport au budget global de celle-ci ont été régulièrement relevées dans les précédentes notes d’exécution budgétaire de la Cour.
 
-###### Tableau n°9 : Evolution des dépenses fiscales
-
 <!-- tableau id=p045-t299 pages=45 -->
-Tableau n°9 : Evolution des dépenses fiscales
+- **Titre** : Tableau n°9 : Evolution des dépenses fiscales
 
 |  | Dépenses fiscales rattachées au programme 163 › Nombre de dispositifs | Dépenses fiscales rattachées au programme 163 › Montant total (M€) | Dépenses fiscales rattachées au programme 219 › Nombre de dispositifs | Dépenses fiscales rattachées au programme 219 › Montant total (M€) | Dépenses fiscales rattachées à la mission › Nombre de dispositifs | Dépenses fiscales rattachées à la mission › Montant total (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -964,9 +938,9 @@ Tableau n°9 : Evolution des dépenses fiscales
 | 2016 | 13 | 2 541 | 5 | 59 | 18 | 2 600 |
 | Evolution sur 3 ans | = | \+ 95 | \+ 3 | \+ 42 | \+ 3 | \+ 137 |
 | LFI 2017 | 12 | 2 574 | 6 | 95 | 18 | 2 669 |
-<!-- /tableau -->
 
-Source : RAP et PAP
+- **Source** : RAP et PAP
+<!-- /tableau -->
 
 Le coût total des dépenses fiscales s’élevait à 1 457 M€ en 2009 et est estimé à 2 600 M€ en 2016, soit une hausse de 78 % en huit ans. C’est le programme 163- Jeunesse et Vie associative qui concentre l’essentiel des dépenses fiscales associées à la mission (97,7 %), soit près de six fois les crédits ouverts sur le programme 163 (437 M€).
 

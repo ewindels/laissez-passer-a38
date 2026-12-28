@@ -530,7 +530,7 @@ La cible 2022 serait de 17,45% pour les communes soumises au taux de 20% et de 2
 ### INDICATEUR P135-1006-2593
 
 <!-- tableau id=p022-t359 pages=22 -->
-Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS, PLS) par zone (du point de vue du contribuable)
+- **Titre** : Pourcentage de logements locatifs sociaux agréés (PLAI, PLUS, PLS) par zone (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,7 +652,7 @@ Le programme « Habiter Mieux » permet également, pour un gain énergétique
 ### INDICATEUR P135-1009-14837
 
 <!-- tableau id=p025-t158 pages=25 -->
-Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé (du point de vue de l'usager)
+- **Titre** : Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -791,7 +791,7 @@ Les régimes spécifiques d’exonérations fiscales et sociales applicables dan
 ### INDICATEUR DPT-143-3147
 
 <!-- tableau id=p030-t238 pages=30 -->
-DPT-Taux de retour à l’emploi des personnes résidant en ZUS/QPV (du point de vue du citoyen)
+- **Titre** : DPT-Taux de retour à l’emploi des personnes résidant en ZUS/QPV (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,7 +928,7 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 ### INDICATEUR DPT-146-5236
 
 <!-- tableau id=p034-t323 pages=34 -->
-DPT-Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie dans les communes comptant au moins un QPV (du point de vue du citoyen)
+- **Titre** : DPT-Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie dans les communes comptant au moins un QPV (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,7 +1006,7 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 ### INDICATEUR DPT-146-8892
 
 <!-- tableau id=p035-t497 pages=35 -->
-DPT-Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police dans les communes comptant au moins un QPV (du point de vue du citoyen)
+- **Titre** : DPT-Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police dans les communes comptant au moins un QPV (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,7 +1111,7 @@ Les multi-victimations, caractérisées à partir des déclarations des collégi
 ### INDICATEUR P230-11408-347
 
 <!-- tableau id=p038-t158 pages=38 -->
-Proportion d'actes de violence grave signalés (du point de vue du citoyen)
+- **Titre** : Proportion d'actes de violence grave signalés (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1283,7 +1283,7 @@ Les collèges des réseaux de l’éducation prioritaire (REP+ et REP) bénéfic
 ### INDICATEUR P147-992-3123
 
 <!-- tableau id=p044-t229 pages=44 -->
-Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
+- **Titre** : Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,7 +1328,7 @@ A l'horizon 2020, la cible fixée est ambitieuse puisqu'elle vise une réduction
 ### INDICATEUR P141-325-329
 
 <!-- tableau id=p045-t259 pages=45 -->
-Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP (du point de vue du citoyen)
+- **Titre** : Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1386,7 +1386,7 @@ Les indicateurs mesurant les écarts de taux d’encadrement à l’école prima
 ### INDICATEUR P141-345-330
 
 <!-- tableau id=p046-t659 pages=46 -->
-Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d'ancienneté et plus en EP (du point de vue du citoyen)
+- **Titre** : Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d'ancienneté et plus en EP (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1438,7 +1438,7 @@ Ces mesures soutiennent l’augmentation de la « proportion d’enseignants a
 ### INDICATEUR P140-314-309
 
 <!-- tableau id=p047-t717 pages=47-48 -->
-Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP (du point de vue du citoyen)
+- **Titre** : Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1516,7 +1516,7 @@ En revanche, pour 2020, avec la généralisation des Projets Sportifs Fédéraux
 ### INDICATEUR DPT-165-8653
 
 <!-- tableau id=p050-t170 pages=50 -->
-DPT-Proportion des crédits de la part territoriale de l'ANS affectée aux quartiers prioritaires de la politique de la ville (QPV) (du point de vue du citoyen)
+- **Titre** : DPT-Proportion des crédits de la part territoriale de l'ANS affectée aux quartiers prioritaires de la politique de la ville (QPV) (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1567,7 +1567,7 @@ Dans un contexte marqué par une forte incertitude sur les effets de la généra
 ### INDICATEUR DPT-165-8654
 
 <!-- tableau id=p051-t269 pages=51 -->
-DPT-Pratique sportive des publics prioritaires (du point de vue du citoyen)
+- **Titre** : DPT-Pratique sportive des publics prioritaires (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1613,7 +1613,7 @@ Au-delà de la politique de l'éducation artistique et culturelle (EAC) qui vise
 ### INDICATEUR P224-155-159
 
 <!-- tableau id=p052-t542 pages=52 -->
-Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires (du point de vue de l'usager)
+- **Titre** : Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1658,7 +1658,7 @@ Le sous-indicateur 14.1 permet de vérifier que la part des jeunes résidant dan
 ### INDICATEUR P163-2289-12357
 
 <!-- tableau id=p053-t527 pages=53 -->
-Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
+- **Titre** : Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1805,10 +1805,8 @@ P204 Prévention, sécurité sanitaire et offre de soins
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### P147 POLITIQUE DE LA VILLE
-
 <!-- tableau id=p058-t269 pages=58 -->
-P147 POLITIQUE DE LA VILLE
+- **Titre** : P147 POLITIQUE DE LA VILLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1827,10 +1825,8 @@ Les crédits du programme 147 sont répartis entre le niveau central et le nivea
 
 CRÉDITS CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
-### Action 1 : Actions territorialisées et Dispositifs spécifiques de la politique de la ville (417.6 M€ en PLF 2020)
-
 <!-- tableau id=p058-t678 pages=58 -->
-Action 1 : Actions territorialisées et Dispositifs spécifiques de la politique de la ville (417.6 M€ en PLF 2020)
+- **Titre** : Action 1 : Actions territorialisées et Dispositifs spécifiques de la politique de la ville (417.6 M€ en PLF 2020)
 
 | Numéro et intitulé de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1856,10 +1852,8 @@ Prévus à l’article 6 de la loi n° 2014-173 du 21 février 2014 de programma
 
 Trois priorités transversales sont déclinées dans chacun des trois piliers du contrat : la jeunesse, l’égalité femmes-hommes et la lutte contre les discriminations liées à l’origine et à l’adresse.
 
-### Action 2 : Revitalisation économique et emploi (46.8 M€ en PLF 2020)
-
 <!-- tableau id=p059-t452 pages=59 -->
-Action 2 : Revitalisation économique et emploi (46.8 M€ en PLF 2020)
+- **Titre** : Action 2 : Revitalisation économique et emploi (46.8 M€ en PLF 2020)
 
 | Numéro et intitulé de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1868,10 +1862,8 @@ Action 2 : Revitalisation économique et emploi (46.8 M€ en PLF 2020)
 
 L’action 02 regroupe la subvention de l’Établissement public d’insertion de la défense (EPIDe), ainsi que les crédits dédiés à la compensation auprès des régimes de sécurité sociale des exonérations de charges sociales en zones franches urbaines (ZFU). Les dispositifs portés dans le cadre des contrats de ville en faveur du développement économique et de l’insertion professionnelle sont, quant à eux, rattachés à l’action 01 de ce programme.
 
-### Action 3 : Stratégie, ressources et évaluation (18.8 M€ en PLF 2020)
-
 <!-- tableau id=p059-t647 pages=59 -->
-Action 3 : Stratégie, ressources et évaluation (18.8 M€ en PLF 2020)
+- **Titre** : Action 3 : Stratégie, ressources et évaluation (18.8 M€ en PLF 2020)
 
 | Numéro et intitulé de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1887,10 +1879,8 @@ L'action 03 comprenait également certains crédits de fonctionnement spécifiqu
 
 Les crédits relatifs aux dépenses locales  portant sur les études, les formations ou encore d’évaluation sont repris dans l’action 01 pilotage et ingénierie.
 
-### Action 4 : Rénovation urbaine et amélioration du cadre de vie (25 M€ en PLF 2020)
-
 <!-- tableau id=p060-t256 pages=60 -->
-Action 4 : Rénovation urbaine et amélioration du cadre de vie (25 M€ en PLF 2020)
+- **Titre** : Action 4 : Rénovation urbaine et amélioration du cadre de vie (25 M€ en PLF 2020)
 
 | Numéro et intitulé de l’action | Exécution 2018 › Autorisations d’engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1899,10 +1889,8 @@ Action 4 : Rénovation urbaine et amélioration du cadre de vie (25 M€ en PLF 
 
 Cette action porte la contribution apportée par l’État au financement du nouveau programme national de renouvellement urbain (NPNRU) mis en place par l’Agence nationale de rénovation urbaine. L'État contribue au doublement du programme, à hauteur de 1 milliard d'euros.
 
-### P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
-
 <!-- tableau id=p060-t442 pages=60 -->
-P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
+- **Titre** : P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2021,10 +2009,8 @@ Cette politique mobilise traditionnellement, d’une part, les moyens de l’AFI
 
 Le projet de loi d’orientation sur les mobilités, résultante de l’intense réflexion participative menée dans le cadre des Assises de la Mobilité clôturées le 13 décembre 2017 et des travaux du conseil d’orientation des infrastructures, est en cours d’examen par le Parlement. Mobilisant l’énergie de l’ensemble des acteurs, publics ou privés, nationaux et locaux, utilisant les nouveaux leviers de la technologie, la politique des transports devient une politique globale de la Mobilité. L’objectif est de définir les mobilités de demain qui devront mieux satisfaire les besoins des populations et des territoires, et d’identifier les leviers, afin que ces mobilités du futur soient notamment plus solidaires et permettent de réduire les fractures territoriales.
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p064-t268 pages=64 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2140,10 +2126,8 @@ SERVICES MINISTERIELS ET OPERATEURS PARTICIPANT A L’AMENAGEMENT DU TERRITOIRE
 
 La DGOM est chargée des deux programmes. Les remontées d’informations viennent essentiellement des DEAL, pour l'action 1 et des SGAR et SG pour les contrats.
 
-### P102 ACCÈS ET RETOUR À L'EMPLOI
-
 <!-- tableau id=p067-t384 pages=67 -->
-P102 ACCÈS ET RETOUR À L'EMPLOI
+- **Titre** : P102 ACCÈS ET RETOUR À L'EMPLOI
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2250,10 +2234,8 @@ L’expérimentation vise le déploiement d’entreprises à but d’emploi pour
 
 Fin juin 2019, 11 entreprises à but d’emploi ont été créées au total sur les dix territoires expérimentateurs; elles comptent 744 salariés (656 ETP contractuels).
 
-### P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
-
 <!-- tableau id=p071-t607 pages=71 -->
-P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
+- **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2325,10 +2307,8 @@ La transformation du système de formation professionnelle initié par la loi du
 
 Afin de simplifier et rendre plus transparent le système de formation professionnelle, y compris dans la répartition et l’usage des fonds, l’établissement public France compétences a été créé au 1er janvier 2019. C’est un nouvel acteur important dans le système de formation professionnelle. Au-delà de ses missions de répartition des fonds, France compétences est d’abord une autorité de régulation, et un acteur en charge de canaliser la réflexion sur les évolutions des besoins de formation et les comportements des acteurs, notamment des financeurs. Son pouvoir de recommandations a déjà été exercé avec succès pour réduire des écarts constatés dans la fixation des niveaux de prise en charge des contrats d’apprentissage par les branches professionnelles. France compétences a aussi vocation à développer des missions d’observation et d’évaluation, et à contribuer ainsi à la stratégie nationale de développement des compétences.
 
-### P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p074-t349 pages=74 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2359,10 +2339,8 @@ Action 3 (fusionnée au sein de l’action 23 « Industrie et services » à com
 
 Cette mesure vise à simplifier les dispositifs publics de soutien à l’entrepreneuriat, avec un interlocuteur public unique, en particulier pour le soutien des entrepreneurs issus des QPV. L’objectif est de construire une offre globale qui réponde dans la durée aux besoins des porteurs de projet et des entreprises en matière d’information, d’orientation, d’accompagnement et de financement.
 
-### P101 ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- tableau id=p075-t298 pages=75 -->
-P101 ACCÈS AU DROIT ET À LA JUSTICE
+- **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2440,10 +2418,8 @@ Le programme 101, qui ne dispose pas de crédits de rémunération de personnel,
 
 - pour l’action 04 « médiation familiale et espaces de rencontre », 35 % du montant des crédits en faveur des associations locales de médiation familiale et d’espaces de rencontre.
 
-### P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p077-t712 pages=77-78 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2607,10 +2583,8 @@ L’investissement des personnels éducatifs intervenant dans les MJD et les dis
 
 Les rémunérations des délégués du préfet, étant remboursées par le programme 124, ne sont pas comptabilisées dans ces crédits.
 
-### P107 ADMINISTRATION PÉNITENTIAIRE
-
 <!-- tableau id=p083-t496 pages=83 -->
-P107 ADMINISTRATION PÉNITENTIAIRE
+- **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2674,7 +2648,7 @@ Cette 10ème promotion, composée de 15 auditeurs, a passé les différents conc
 En 2020, la contribution financière du programme 107 inclut d’une part les crédits nécessaires à la rémunération des personnels d’encadrement de la filière des personnels d’insertion et de probation aux différentes instances concourant à la politique de la ville. Les crédits de personnel nécessaires à cette participation sont estimés à partir d’un taux forfaitaire de 10% de la masse salariale de cette filière (4 183 011 M€).
 
 <!-- tableau id=p085-t625 pages=85 -->
-D'autre part, la contribution du programme inclut à partir de 2020 les dépenses de fonctionnement concourant à la formation de la 10ème promotion de la classe préparatoire intégrée (CPI) de l'ENAP.
+- **Titre** : D'autre part, la contribution du programme inclut à partir de 2020 les dépenses de fonctionnement concourant à la formation de la 10ème promotion de la classe préparatoire intégrée (CPI) de l'ENAP.
 
 | Nature de dépense | Montant (euros) |
 | --- | --- |
@@ -2691,10 +2665,8 @@ D'autre part, la contribution du programme inclut à partir de 2020 les dépense
 <!-- p. 86 -->
 <!-- entete-page: 86 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P176 POLICE NATIONALE
-
 <!-- tableau id=p086-t152 pages=86 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2788,10 +2760,8 @@ D’autres dispositifs bénéficient d’un bilan positif et permettent d’appu
 
 - les partenariats avec les bailleurs sociaux, qui permettent d’améliorer la sécurité dans les quartiers d’habitat social ; ceux-ci portent notamment sur la retransmission aux services de police d'images filmées dans les parties communes d'immeubles d'habitation en cas d'événements graves affectant la sécurité des personnes et des biens.
 
-### P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p089-t313 pages=89 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2855,7 +2825,7 @@ Au-delà du dispositif des intervenants sociaux dans les unités, la gendarmerie
 ### Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) :
 
 <!-- tableau id=p091-t270 pages=91 -->
-Droit commun de base
+- **Titre** : Droit commun de base
 
 | Exécution 2018 › Autorisation d’engagement | Crédits de paiement | LFI 2019 › Autorisation d’engagement | Crédits de paiement | PLF 2020 › Autorisation d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -2895,10 +2865,8 @@ Enfin, le service militaire volontaire (SMV), service à compétence nationale r
 
 Forte de résultats prometteurs et d’un taux conforté d’insertion (72 %), l’expérimentation a laissé place à la pérennisation de ce service, intégrée dans la LPM 2019-2025 à iso-structure et iso-effectifs. Six centres SMV sont opérationnels en métropole, auxquels contribuent l’armée de terre, la marine nationale et l’armée de l’air, donnant ainsi une dimension interarmées à cette structure marquant également l’engagement de l’ensemble des acteurs du ministère des armées au profit de l’insertion sociale des jeunes les plus en difficulté. Le SMV est ainsi garant de la cohésion nationale.
 
-### P178 PRÉPARATION ET EMPLOI DES FORCES
-
 <!-- tableau id=p092-t573 pages=92 -->
-P178 PRÉPARATION ET EMPLOI DES FORCES
+- **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2938,10 +2906,8 @@ Par sa contribution à l’encadrement et à l’organisation des dispositifs du
 <!-- p. 94 -->
 <!-- entete-page: 94 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p094-t152 pages=94 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2973,10 +2939,8 @@ En 2018, les dépenses liées au soutien apporté à certains élèves des lycé
 <!-- p. 95 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville DPT 95 -->
 
-### P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
 <!-- tableau id=p095-t152 pages=95 -->
-P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
+- **Titre** : P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3014,10 +2978,8 @@ Les modalités de calcul de la contribution de l’éducation nationale à la po
 
 - de dépenses spécifiques relatives à l’accompagnement éducatif.
 
-### P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p096-t305 pages=96 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3084,10 +3046,8 @@ Les modalités de calcul de la contribution de l'éducation nationale à la poli
 <!-- p. 98 -->
 <!-- entete-page: 98 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
-
 <!-- tableau id=p098-t152 pages=98 -->
-P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
+- **Titre** : P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3108,10 +3068,8 @@ Comme dans l’enseignement public, l’enseignement privé sous contrat accueil
 
 Depuis 2011, l’enseignement privé a été en partie associé à la politique d’éducation prioritaire du ministère. A la rentrée 2014, 10 établissements scolaires privés (2 écoles et 8 collèges) participaient ainsi au programme « ECLAIR ». Depuis la rentrée 2015, les dispositifs de l’éducation prioritaire ont été revus et le programme ECLAIR a disparu. Néanmoins, les personnels enseignants des secteurs publics comme privés, qui continuent d’exercer dans les établissements précédemment inscrits dans ce programme, se voient maintenir le bénéfice de l’indemnité spécifique ECLAIR tant qu’ils remplissent les conditions et au plus tard jusqu’au 31 août 2020 selon les dispositions prévues par le décret 2015-1087 du 28 août 2015 portant régime indemnitaire spécifique en faveur des personnels exerçant dans les écoles ou établissements relevant des programmes « REP+ » et « REP».
 
-### P230 VIE DE L'ÉLÈVE
-
 <!-- tableau id=p098-t666 pages=98 -->
-P230 VIE DE L'ÉLÈVE
+- **Titre** : P230 VIE DE L'ÉLÈVE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3154,10 +3112,8 @@ Les modalités de calcul de la contribution de l'éducation nationale à la poli
 <!-- p. 100 -->
 <!-- entete-page: 100 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
 <!-- tableau id=p100-t152 pages=100 -->
-P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
+- **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3424,10 +3380,8 @@ La redéfinition de deux filières de formation (design et métiers d’art et d
 <!-- p. 109 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 109 DPT -->
 
-### P148 FONCTION PUBLIQUE
-
 <!-- tableau id=p109-t208 pages=109 -->
-P148 FONCTION PUBLIQUE
+- **Titre** : P148 FONCTION PUBLIQUE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3484,10 +3438,8 @@ Il s’agit d’allocations de 2 000 € annuels permettant à des demandeurs d�
 
 Le PLF 2020 prévoit  le financement des allocations pour la diversité dans la fonction publique à hauteur de 3 000 000 €, portant ainsi le nombre d’allocations à 1 500 (contre 1203 allocations attribuées en 2016-2017 et 1 124 en 2015-2016). Par ailleurs, 400 000 € permettront de financer les 26 instituts et centres de préparation à l’administration générale (IPAG/CPAG) dans le cadre de la formation interministérielle. Le partenariat avec les IPAG/CPAG revêt une importance croissante au regard de l’ouverture de places supplémentaires en CPI et dans la perspective dans le monde universitaire.
 
-### P224 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
 <!-- tableau id=p110-t664 pages=110 -->
-P224 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
+- **Titre** : P224 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3682,10 +3634,8 @@ Le ministère chargé de la culture poursuit une politique active dans ce domain
 
 - un encouragement au développement de dispositifs de médiation à destination des familles dans les établissements patrimoniaux. Afin d’encourager la visite des patrimoines des familles éloignées de la culture, un projet d’action culturelle d’incitation et de médiation pour la visite familiale des lieux patrimoniaux est à l’étude avec différents partenaires (CAF, Comités d’entreprise, Centres sociaux, foyers ruraux, etc.).
 
-### P219 SPORT
-
 <!-- tableau id=p117-t258 pages=117 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3747,10 +3697,8 @@ Au total, toutes enveloppes confondues 14,8 M€ ont été attribués à 79 proj
 
 Avec la création de l’ANS, l’ensemble des acteurs intéressés par les politiques sportives (mouvement sportif, État, collectivités locales, monde de l’entreprise…) vont pouvoir définir conjointement les objectifs de soutien des fédérations, des collectivités territoriales et leurs groupements ou autres acteurs non fédéraux. Les objectifs visant à soutenir le développement de la pratique sportive dans les quartiers relevant de la politique de la ville feront l’objet de travaux fin 2019 pour une mise en œuvre dès 2020.
 
-### P163 JEUNESSE ET VIE ASSOCIATIVE
-
 <!-- tableau id=p119-t541 pages=119 -->
-P163 JEUNESSE ET VIE ASSOCIATIVE
+- **Titre** : P163 JEUNESSE ET VIE ASSOCIATIVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4149,10 +4097,8 @@ L’évolution du nombre de centres et maisons de santé implantés dans et à p
 <!-- p. 134 -->
 <!-- entete-page: 134 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
-
 <!-- tableau id=p134-t184 pages=134 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4197,10 +4143,8 @@ PLF 2019 : Dans le cadre des mesures de simplification engagées au titre de la 
 
 La responsable du programme 124 est Valérie DELAHAYE-GUILLOCHEAU, directrice des finances, des achats et des services (DFAS) au secrétariat général des ministères sociaux.
 
-### P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p135-t438 pages=135 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4231,10 +4175,8 @@ Dans ce contexte, la MILDECA a réévalué la part des crédits concourant à l
 
 La MILDECA et le CGET poursuivent des échanges réguliers, afin d’assurer la cohérence de leur action territoriale, en particulier par l’appui proposé aux préfectures et aux collectivités territoriales en vue de la mise en œuvre d’actions locales de prévention des conduites addictives.
 
-### P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- tableau id=p136-t503 pages=136 -->
-P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
+- **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4291,10 +4233,8 @@ Au sein du CGET, la direction de la ville et de la cohésion urbaine est chargé
 
 Le CGET, s’appuie, au plan territorial, sur l’action des préfets de région et de département, des secrétaires généraux pour les affaires régionales (SGAR) et des délégués du préfet pour la politique de la ville.
 
-### P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
 <!-- tableau id=p138-t313 pages=138 -->
-P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
+- **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4673,10 +4613,8 @@ Enfin sur le volet de la transition énergétique, deux outils locaux (la SEM g�
 <!-- p. 152 -->
 <!-- entete-page: 152 Ville DPT ANNEXES PLF 2020 -->
 
-### Tableau récapitulatif des engagements en fonds propres de la Caisse des Dépôts
-
 <!-- tableau id=p152-t147 pages=152 -->
-Tableau récapitulatif des engagements en fonds propres de la Caisse des Dépôts
+- **Titre** : Tableau récapitulatif des engagements en fonds propres de la Caisse des Dépôts
 
 | Convention 2014 – 2020 En M€ | Accompagnement Politique de la Ville | Développement Economique et Economie Sociale et Solidaire | Investissements immobiliers | Total période |
 | --- | --- | --- | --- | --- |
@@ -4792,7 +4730,7 @@ Parmi les 686 communes éligibles, 24 sont nouvellement éligibles à la DSU en 
 En revanche, 10 communes perdent cette année leur éligibilité à la DSU contre 6 en 2017. Le montant des garanties de sortie attribuées à ces 6 communes s’élève à 2 764 618 €.
 
 <!-- tableau id=p155-t526 pages=155 -->
-La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de plus de 10 000 habitants est la suivante :
+- **Titre** : La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de plus de 10 000 habitants est la suivante :
 
 | DONNEES 2018 | Potentiel financier par habitant | Part des logements sociaux dans les logements TH | Part des bénéficiaires d'allocations logements dans les logements TH | Revenu par habitant | Valeur de l’indice synthétique |
 | --- | --- | --- | --- | --- | --- |
@@ -4819,7 +4757,7 @@ Parmi les 124 communes éligibles, 4 sont nouvellement éligibles à la DSU en 2
 En revanche, 4 communes perdent cette année leur éligibilité à la DSU (toutes en raison de leur changement de strate démographique à la baisse) contre 3 en 2018. Ces 4 communes perçoivent néanmoins des garanties de sortie  pour une somme totale de 726 658 €.
 
 <!-- tableau id=p156-t394 pages=156 -->
-La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de 5 000 à 9 999 habitants est la suivante :
+- **Titre** : La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de 5 000 à 9 999 habitants est la suivante :
 
 | DONNEES 2018 | Potentiel financier par habitant | Part des logements sociaux dans les logements TH | Part des bénéficiaires d'allocations logements dans les logements TH | Revenu par habitant | Valeur de l’indice synthétique |
 | --- | --- | --- | --- | --- | --- |
@@ -4952,10 +4890,8 @@ Afin de garantir aux communes éligibles avant la réforme du FSRIF une certaine
 
 Une commune peut être à la fois contributrice et bénéficiaire. A ce titre, 6 communes en 2018 sont à la fois contributrices et bénéficiaires.
 
-### Tableau récapitulatif des crédits au titre de 2017 et 2018
-
 <!-- tableau id=p160-t300 pages=160 -->
-Tableau récapitulatif des crédits au titre de 2017 et 2018
+- **Titre** : Tableau récapitulatif des crédits au titre de 2017 et 2018
 
 | Dotation ou fonds de péréquation (en M€) | 2018 | 2019 | Variation 2017-2018 | Prévisions PLF 2019 | Prévision d'évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -5064,10 +5000,8 @@ La politique de cohésion, et les fonds FEDER (Fonds européen de développement
 
 Le FEDER est intervenu ainsi dans le champ de la politique de la ville essentiellement par le biais d’appels à projets régionaux ciblés sur les Contrats urbains de cohésion sociale (CUCS), qui avaient été lancés pour la plupart courant 2008. En France métropolitaine, une soixantaine de projets urbains intégrés (PUI) avaient ainsi été sélectionnés, pour un montant FEDER d’environ 575 M€ sur la totalité de la période de programmation 2007-2013.
 
-### État des paiements des crédits FEDER 2007-2013 (exécution au 09/08/2017) pour Volet urbain de la politique européenne de cohésion 2007-2013 Projets urbains intégrés et volets urbains DOM
-
 <!-- tableau id=p164-t601 pages=164 -->
-État des paiements des crédits FEDER 2007-2013 (exécution au 09/08/2017) pour Volet urbain de la politique européenne de cohésion 2007-2013 Projets urbains intégrés et volets urbains DOM
+- **Titre** : État des paiements des crédits FEDER 2007-2013 (exécution au 09/08/2017) pour Volet urbain de la politique européenne de cohésion 2007-2013 Projets urbains intégrés et volets urbains DOM
 
 | FEDER maquetté | FEDER Programmé | % | FEDER payé | % |
 | --- | --- | --- | --- | --- |
@@ -5252,10 +5186,8 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 
 - 0 M€ au titre de la TFPB.
 
-### Régime des différentes aides ainsi que les montants estimés des exonérations
-
 <!-- tableau id=p170-t274 pages=170 -->
-Régime des différentes aides ainsi que les montants estimés des exonérations
+- **Titre** : Régime des différentes aides ainsi que les montants estimés des exonérations
 
 |  |  |
 | --- | --- |
@@ -5271,9 +5203,9 @@ Régime des différentes aides ainsi que les montants estimés des exonérations
 | ›› | - sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ;<br>- dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu'au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
 | › | Coût estimé pour l’État |
 | › | Exonération d’impôt sur les bénéfices :<br>- 44 octies : 28 M€ en 2018, 25 M€ en 2019 et 15 M€ 2020.<br>- 44 octies A : 175 M€ en 2018, 176 M€ en 2019 et 183 M€ en 2020. |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 171 -->
 <!-- entete-page: PLF 2020 ANNEXES Ville 171 DPT -->
@@ -5285,7 +5217,7 @@ Source : DGFIP
 - Pour la CFE :
 
 <!-- tableau id=p171-t210 pages=171 -->
-sur un total de 22 884 entreprises bénéficiaires représentant un coût de 10,7 M€, les activités concernées sont les suivantes1 :
+- **Titre** : sur un total de 22 884 entreprises bénéficiaires représentant un coût de 10,7 M€, les activités concernées sont les suivantes1 :
 
 | Secteur d’activité (A21) | Gain entreprise (en k€) | Nombre d'entreprises bénéficiaires |
 | --- | --- | --- |
@@ -5314,7 +5246,7 @@ sur un total de 22 884 entreprises bénéficiaires représentant un coût de 10,
 - Pour la CVAE :
 
 <!-- tableau id=p171-t614 pages=171-172 -->
-sur un total de 1 761 entreprises bénéficiaires représentant un coût de 1,15 M€, les principales activités concernées sont les suivantes:
+- **Titre** : sur un total de 1 761 entreprises bénéficiaires représentant un coût de 1,15 M€, les principales activités concernées sont les suivantes:
 
 | Secteur d’activité (A21) | Gain entreprise (en k€) | Nombre d'entreprises bénéficiaires |
 | --- | --- | --- |
@@ -5345,7 +5277,7 @@ sur un total de 1 761 entreprises bénéficiaires représentant un coût de 1,15
 - Pour l’article 44 octies du CGI (DFI n°220101)
 
 <!-- tableau id=p172-t318 pages=172 -->
-Montants en millions d'euros
+- **Titre** : Montants en millions d'euros
 
 | Secteurs d'activité A10 | Nombre d'entreprises bénéficiaires | Déduction ZFU pour les entreprises bénéficiaires | Coût IS - IR (BIC-BNC) | Effectif total de personnel |
 | --- | --- | --- | --- | --- |
@@ -5534,10 +5466,8 @@ De même, tant pour les établissements qui font l’objet d’une création que
 
 ### MONTANT DES EXONÉRATIONS FISCALES ET RÉPARTITIONS PAR TYPE D’IMPÔT
 
-### RÉGIME DES DIFFÉRENTES AIDES AINSI QUE LES MONTANTS ESTIMÉS DES EXONÉRATIONS
-
 <!-- tableau id=p177-t456 pages=177 -->
-RÉGIME DES DIFFÉRENTES AIDES AINSI QUE LES MONTANTS ESTIMÉS DES EXONÉRATIONS
+- **Titre** : RÉGIME DES DIFFÉRENTES AIDES AINSI QUE LES MONTANTS ESTIMÉS DES EXONÉRATIONS
 
 |  |  |
 | --- | --- |

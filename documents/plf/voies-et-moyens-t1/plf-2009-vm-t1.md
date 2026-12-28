@@ -279,7 +279,9 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
-<!-- tableau id=p012-t200 pages=12 unite="(En milliers d’euros)" -->
+<!-- tableau id=p012-t200 pages=12 -->
+- **Unité** : (En milliers d’euros)
+
 |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | -264 000 | -838 000 | -580 000 | -80 000 | -1 762 000 |
@@ -319,7 +321,9 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 <!-- p. 13 -->
 <!-- entete-page: PLF 2009 TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT Voies et Moyens I Évaluation des recettes du budget général 13 -->
 
-<!-- tableau id=p013-t125 pages=13 unite="(En milliers d’euros)" -->
+<!-- tableau id=p013-t125 pages=13 -->
+- **Unité** : (En milliers d’euros)
+
 |  |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État |  | 135 000 |  |  |  | 135 000 |
@@ -360,7 +364,9 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p015-t198 pages=15 unite="(En millions d’euros)" -->
+<!-- tableau id=p015-t198 pages=15 -->
+- **Unité** : (En millions d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 353 263 | 360 117 | 362 220 | 10 017 | -2 880 | -1 830 | -1 762 | 365 765 |
@@ -403,7 +409,9 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 
 ### IMPÔT SUR LE REVENU
 
-<!-- tableau id=p017-t198 pages=17 unite="(En milliers d’euros)" -->
+<!-- tableau id=p017-t198 pages=17 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu | 56 304 000 | 60 455 000 | 59 430 000 | 3 972 000 | -1 830 000 | -1 917 000 | 0 | 59 655 000 |
@@ -478,7 +486,7 @@ Les recouvrements d’impôt nets sur le revenu prévus pour 2009 à législatio
 L’évaluation pour 2009 des recettes nettes d’IR comprend notamment l’impact des mesures d’exonération des heures supplémentaires (670 M€) et du crédit d’impôt intérêt d’emprunt (940 M€ - mesure de la loi TEPA, renforcée par de la LF 2008). Par ailleurs, les autres mesures de la LF 2008 ont un coût de 500 M€.
 
 <!-- tableau id=p018-t739 pages=18-19 -->
-Par ailleurs, l’évolution de l’impôt net sur le revenu est marqué par la non-indexation de la prime pour l’emploi, ce qui conduit à majorer les recettes d’impôt sur le revenu de 400 M€.
+- **Titre** : Par ailleurs, l’évolution de l’impôt net sur le revenu est marqué par la non-indexation de la prime pour l’emploi, ce qui conduit à majorer les recettes d’impôt sur le revenu de 400 M€.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -616,7 +624,9 @@ Mesures du DDOEF de 1996
 
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES
 
-<!-- tableau id=p024-t198 pages=24 unite="(En milliers d’euros)" -->
+<!-- tableau id=p024-t198 pages=24 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d’émission de rôles | 6 227 000 | 6 360 000 | 6 660 000 | -210 000 |  |  |  | 6 450 000 |
@@ -628,7 +638,7 @@ Mesures du DDOEF de 1996
 ##### LES ÉMISSIONS DE RÔLES
 
 <!-- tableau id=p024-t400 pages=24 -->
-(milliers d’euros)
+- **Titre** : (milliers d’euros)
 
 | Émissions de rôles | LFI 2008 | Évaluations révisées pour 2008 | PLF 2009 |
 | --- | --- | --- | --- |
@@ -670,7 +680,9 @@ En 2009, il est fait l’hypothèse d’une baisse des recouvrements d’impôts
 
 ### IMPÔT SUR LES SOCIÉTÉS
 
-<!-- tableau id=p026-t198 pages=26 unite="(En milliers d’euros)" -->
+<!-- tableau id=p026-t198 pages=26 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur les sociétés | 63 263 000 | 63 725 000 | 65 020 000 | -1 016 000 | -559 000 | -336 000 | 0 | 63 109 000 |
@@ -865,7 +877,9 @@ Au total, la CSB est à présent intégralement affectée à d’autres entités
 
 ### AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
-<!-- tableau id=p033-t198 pages=33 unite="(En milliers d’euros)" -->
+<!-- tableau id=p033-t198 pages=33 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs et taxes assimilées | 12 917 000 | 13 409 000 | 13 871 000 | 48 000 | -95 000 | 379 000 | 0 | 14 203 000 |
@@ -886,10 +900,8 @@ Au total, la CSB est à présent intégralement affectée à d’autres entités
 | 1499 Recettes diverses | 8 000 | 8 000 | 68 000 | -3 000 | 0 | 379 000 | 0 | 444 000 |
 <!-- /tableau -->
 
-### Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu (ligne 1401)
-
 <!-- tableau id=p033-t724 pages=33 -->
-Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu (ligne 1401)
+- **Titre** : Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu (ligne 1401)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -981,10 +993,8 @@ Pour 2009, la recette prévue s’élève à 0,62 Md€, en hausse (+2,5%) par r
 | ♦ | Modification du barème de la TACA Relèvement de 1 500 €/m² à 3 000 €/m² du seuil de la première tranche. Diminution de 15 % du taux de cette première tranche. Majoration de 30 % du montant de la taxe pour les établissements dont la superficie est supérieure à 5000 m² et dont le chiffre d’affaires est supérieur à 3 000 €/m². Pour les établissements appartenant à une même entité juridique et gérés sous une même enseigne commerciale, non prise en compte de la condition du seuil minimum de superficie de 400 m2 lorsque la surface de vente cumulée de l’ensemble de ces établissements excède un certain seuil. (article 99) | -25 000 |
 <!-- /tableau -->
 
-### Recettes diverses (ligne 1499)
-
 <!-- tableau id=p035-t728 pages=35 -->
-Recettes diverses (ligne 1499)
+- **Titre** : Recettes diverses (ligne 1499)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -998,7 +1008,9 @@ Recettes diverses (ligne 1499)
 
 ### TAXE INTÉRIEURE SUR LES PRODUITS PÉTROLIERS
 
-<!-- tableau id=p036-t198 pages=36 unite="(En milliers d’euros)" -->
+<!-- tableau id=p036-t198 pages=36 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure sur les produits pétroliers | 17 288 000 | 16 514 000 | 16 400 000 | -6 000 | 38 000 | 0 | -838 000 | 15 594 000 |
@@ -1070,7 +1082,9 @@ Le produit de la TIPP (hors transfert de recettes) se décomposerait de la faço
 
 ### TAXE SUR LA VALEUR AJOUTÉE
 
-<!-- tableau id=p038-t198 pages=38 unite="(En milliers d’euros)" -->
+<!-- tableau id=p038-t198 pages=38 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe sur la valeur ajoutée | 173 923 000 | 179 381 000 | 180 600 000 | 6 911 000 | -120 000 | 0 | -264 000 | 187 127 000 |
@@ -1147,7 +1161,9 @@ Mesures de la loi portant engagement national pour le logement
 
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
-<!-- tableau id=p040-t212 pages=40-41 unite="(En milliers d’euros)" -->
+<!-- tableau id=p040-t212 pages=40-41 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 23 341 000 | 20 273 000 | 20 239 000 | 318 000 | -314 000 | 44 000 | -660 000 | 19 627 000 |
@@ -1189,10 +1205,8 @@ Mesures de la loi portant engagement national pour le logement
 <!-- p. 41 -->
 <!-- entete-page: PLF 2009 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 41 -->
 
-### Mutations à titre onéreux de fonds de commerce (ligne 1702)
-
 <!-- tableau id=p041-t310 pages=41 -->
-Mutations à titre onéreux de fonds de commerce (ligne 1702)
+- **Titre** : Mutations à titre onéreux de fonds de commerce (ligne 1702)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1274,7 +1288,7 @@ Le montant révisé pour 2008 dans le présent PLF est de 2,8 Md€ et est donc 
 ##### L’ÉVALUATION PROPOSÉE POUR 2009
 
 <!-- tableau id=p043-t263 pages=43 -->
-Hors mesure de périmètre, l’évaluation pour 2009 du montant total de la taxe spéciale sur les conventions d’assurance est de 2,9 Md€, en progression de + 3,2 % par rapport à la base du révisé 2008.
+- **Titre** : Hors mesure de périmètre, l’évaluation pour 2009 du montant total de la taxe spéciale sur les conventions d’assurance est de 2,9 Md€, en progression de + 3,2 % par rapport à la base du révisé 2008.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -1290,10 +1304,8 @@ Hors mesure de périmètre, l’évaluation pour 2009 du montant total de la tax
 | ♦ | Passeports : durée de validité portée de 5 à 10 ans à compter du 01/03/2001. Pour les mineurs de moins de 15 ans, la durée est maintenue à 5 ans mais le tarif abaissé à 200F. Pour les passeports délivrés en urgence tarif de 200F. (article 24) | -11 000 |
 <!-- /tableau -->
 
-### Taxe sur les véhicules de société (ligne 1722)
-
 <!-- tableau id=p043-t478 pages=43 -->
-Taxe sur les véhicules de société (ligne 1722)
+- **Titre** : Taxe sur les véhicules de société (ligne 1722)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1302,10 +1314,8 @@ Taxe sur les véhicules de société (ligne 1722)
 | ♦ | Transfert du reliquat de la taxe sur les véhicules de société à la sécurité sociale dans le cadre de l’intégration financière du FFIPSA au sein du régime général. | -580 000 |
 <!-- /tableau -->
 
-### Autres taxes intérieures (ligne 1753)
-
 <!-- tableau id=p043-t594 pages=43 -->
-Autres taxes intérieures (ligne 1753)
+- **Titre** : Autres taxes intérieures (ligne 1753)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1315,10 +1325,8 @@ Autres taxes intérieures (ligne 1753)
 | ♦ | Exonération de TICGN pour l’année 2008 de la consommation des autorités régionales et locales ou les autres organismes de droit public pour les activités ou opérations qu’ils accomplissent en tant qu’autorités publiques (modification de l’article 266 quinquies du Code des Douanes (article 62) | 20 000 |
 <!-- /tableau -->
 
-### Taxe générale sur les activités polluantes (ligne 1756)
-
 <!-- tableau id=p043-t733 pages=43 -->
-Taxe générale sur les activités polluantes (ligne 1756)
+- **Titre** : Taxe générale sur les activités polluantes (ligne 1756)
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -1340,10 +1348,8 @@ Taxe générale sur les activités polluantes (ligne 1756)
 | ♦ | Prélèvement supplémentaire de TGAP visant à la réduction de émission de gaz à effet de serre (article 32). | -24 000 |
 <!-- /tableau -->
 
-### Taxe spéciale sur certains véhicules routiers (ligne 1768)
-
 <!-- tableau id=p044-t266 pages=44 -->
-Taxe spéciale sur certains véhicules routiers (ligne 1768)
+- **Titre** : Taxe spéciale sur certains véhicules routiers (ligne 1768)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1352,10 +1358,8 @@ Taxe spéciale sur certains véhicules routiers (ligne 1768)
 | ♦ | Abaissement aux minimas communautaires de la taxe spéciale sur certains véhicules routiers ("taxe à l’essieu"). | -50 000 |
 <!-- /tableau -->
 
-### Taxe spéciale sur la publicité télévisée (ligne 1774)
-
 <!-- tableau id=p044-t382 pages=44 -->
-Taxe spéciale sur la publicité télévisée (ligne 1774)
+- **Titre** : Taxe spéciale sur la publicité télévisée (ligne 1774)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1365,10 +1369,8 @@ Taxe spéciale sur la publicité télévisée (ligne 1774)
 | ♦ | Création d’une taxe sur la publicité diffusée sur les chaînes de télévision (projet de loi audiovisuel). | 94 000 |
 <!-- /tableau -->
 
-### Taxe de l’aviation civile (ligne 1780)
-
 <!-- tableau id=p044-t513 pages=44 -->
-Taxe de l’aviation civile (ligne 1780)
+- **Titre** : Taxe de l’aviation civile (ligne 1780)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1460,7 +1462,9 @@ Pour 2009, il est fait l’hypothèse d’une croissance modérée de l’ordre 
 
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
-<!-- tableau id=p049-t198 pages=49-50 unite="(En milliers d’euros)" -->
+<!-- tableau id=p049-t198 pages=49-50 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 Remboursements et dégrèvements d’impôts d’État | 67 509 000 | 67 187 000 | 74 133 000 | -279 000 | -483 000 | -257 000 | -400 000 | 72 714 000 |
@@ -1568,10 +1572,8 @@ Au total, les remboursements et dégrèvements d’impôts d’État prévus pou
 
 ### Prime pour l’emploi
 
-#### PPE : 01
-
 <!-- tableau id=p052-t528 pages=52 -->
-PPE : 01
+- **Titre** : PPE : 01
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1582,10 +1584,8 @@ PPE : 01
 
 ### Impôt sur le revenu
 
-#### Impôt sur le revenu et contributions sociales : 01
-
 <!-- tableau id=p052-t650 pages=52 -->
-Impôt sur le revenu et contributions sociales : 01
+- **Titre** : Impôt sur le revenu et contributions sociales : 01
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1632,10 +1632,8 @@ Impôt sur le revenu et contributions sociales : 01
 
 ### Impôt sur les sociétés
 
-##### LES TENDANCES RÉCENTES
-
 <!-- tableau id=p054-t150 pages=54 -->
-LES TENDANCES RÉCENTES
+- **Titre** : LES TENDANCES RÉCENTES
 
 |  |
 | --- |
@@ -1645,10 +1643,8 @@ LES TENDANCES RÉCENTES
 
 Pour 2009, il est fait l’hypothèse que le niveau des restitutions diminue. Cette hypothèse prend en compte le fait que les acomptes versés en 2008 par les entreprises (financières notamment) auront été calculés sur la base de résultats dégradés par l’impact de la crise financière. Le montant prévu pour 2009 s’élève ainsi à 11,1 Md€.
 
-#### Impôt sur les sociétés - Restitutions de crédits d’impôt, ou de taxe déductible : 01
-
 <!-- tableau id=p054-t399 pages=54 -->
-Impôt sur les sociétés - Restitutions de crédits d’impôt, ou de taxe déductible : 01
+- **Titre** : Impôt sur les sociétés - Restitutions de crédits d’impôt, ou de taxe déductible : 01
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1674,10 +1670,8 @@ Impôt sur les sociétés - Restitutions de crédits d’impôt, ou de taxe déd
 
 ### Autres produits directs, indirects et divers
 
-#### R et D Douanes : Non répartis dans ce document entre les sous actions TIPP, sous action "Contributions indirectes, impositions assimilées et droits de garanties" et sous-action "Droits divers DGDDI" : 06
-
 <!-- tableau id=p055-t180 pages=55 -->
-R et D Douanes : Non répartis dans ce document entre les sous actions TIPP, sous action "Contributions indirectes, impositions assimilées et droits de garanties" et sous-action "Droits divers DGDDI" : 06
+- **Titre** : R et D Douanes : Non répartis dans ce document entre les sous actions TIPP, sous action "Contributions indirectes, impositions assimilées et droits de garanties" et sous-action "Droits divers DGDDI" : 06
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1688,10 +1682,8 @@ R et D Douanes : Non répartis dans ce document entre les sous actions TIPP, sou
 | ♦ | Prorogation pour les consommations 2007 du remboursement partiel de la TIPP et de la TICGN en faveur des agriculteurs (article 35, I) | -140 000 |
 <!-- /tableau -->
 
-#### Redevance audiovisuelle - Dégrèvements et restitutions de sommes indûment perçues : 31
-
 <!-- tableau id=p055-t332 pages=55 -->
-Redevance audiovisuelle - Dégrèvements et restitutions de sommes indûment perçues : 31
+- **Titre** : Redevance audiovisuelle - Dégrèvements et restitutions de sommes indûment perçues : 31
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1740,10 +1732,8 @@ L’évaluation pour 2009 est de 17,2 Md€, en progression de + 1 Md€ par rap
 
 ### Taxe professionnelle
 
-#### Autres dégrèvements : 01
-
 <!-- tableau id=p057-t157 pages=57 -->
-Autres dégrèvements : 01
+- **Titre** : Autres dégrèvements : 01
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1762,10 +1752,9 @@ Autres dégrèvements : 01
 <!-- p. 59 -->
 <!-- entete-page: PLF 2009 Recettes non fiscales Voies et Moyens I 59 -->
 
-##### TABLEAU RÉCAPITULATIF
-
-<!-- tableau id=p059-t186 pages=59 unite="(En milliers d’euros)" -->
-TABLEAU RÉCAPITULATIF
+<!-- tableau id=p059-t186 pages=59 -->
+- **Titre** : TABLEAU RÉCAPITULATIF
+- **Unité** : (En milliers d’euros)
 
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1838,7 +1827,9 @@ Les produits du domaine connaissent une légère hausse (23 M€) avec une prév
 
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
-<!-- tableau id=p061-t198 pages=61 unite="(En milliers d’euros)" -->
+<!-- tableau id=p061-t198 pages=61 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 8 644 765 | 7 469 000 | 8 834 000 | -173 000 | 0 | 90 000 | 8 751 000 |
@@ -1884,7 +1875,7 @@ La baisse des résultats de la Caisse des dépôts et consignations conduit à u
 La contribution de la Caisse des dépôts et consignations représentative de l’impôt sur les sociétés est révisée à la baisse de 52 M€, ce qui porte la prévision pour 2008 à 498 M€.
 
 <!-- tableau id=p062-t354 pages=62 -->
-En 2009, cette ligne de recette s’inscrirait également à la baisse, pour atteindre 400 M€.
+- **Titre** : En 2009, cette ligne de recette s’inscrirait également à la baisse, pour atteindre 400 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -1919,7 +1910,7 @@ Le mécanisme global de cette dissolution d’Erap conduit à une recette de 90 
 <!-- entete-page: PLF2009 DIVIDENDES ET RECETTES ASSIMILÉES Voies et Moyens I Recettes non fiscales 63 -->
 
 <!-- tableau id=p063-t158 pages=63 -->
-Le montant de 90 M€ est traité en mesure de périmètre d’après la nouvelle charte de budgétisation compte tenu de la dissolution de la structure concernée.
+- **Titre** : Le montant de 90 M€ est traité en mesure de périmètre d’après la nouvelle charte de budgétisation compte tenu de la dissolution de la structure concernée.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1941,7 +1932,9 @@ Aucun produit n’est attendu sur cette ligne en 2008 ni en 2009.
 
 ### PRODUITS DU DOMAINE DE L’ÉTAT
 
-<!-- tableau id=p064-t198 pages=64 unite="(En milliers d’euros)" -->
+<!-- tableau id=p064-t198 pages=64 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l’État | 994 562 | 1 399 000 | 1 365 000 | 41 000 | 0 | -18 000 | 1 388 000 |
@@ -1962,7 +1955,7 @@ Cette nouvelle ligne retrace les produits de l’ancienne ligne 2206, à l’exc
 Elle comptabilise ainsi notamment les redevances progressives dues par les titulaires d’exploitations de mines d’hydrocarbures liquides ou gazeux, les redevances relatives au droit de pêche et de chasse sur le canal de la Sauldre, le produit des concessions de ports de plaisance sur le domaine maritime et fluvial, le produit des concessions d’outillage public (ports de commerce, ports de pêche), le produit des autorisations d’exploitation des cultures marines, des autorisations de chasse et de pêche sur les dépendances du domaine public, le produit des droits de passage accordés sur le domaine public aux exploitants de réseaux de télécommunications, des licences de pêche, des produits des concessions, des droits liés à l’utilisation de l’énergie hydraulique.
 
 <!-- tableau id=p064-t648 pages=64 -->
-Le bon dynamisme de ces recettes permet une révision à la hausse de la prévision pour 2008 et une augmentation de l’ordre de 4% pour 2009.
+- **Titre** : Le bon dynamisme de ces recettes permet une révision à la hausse de la prévision pour 2008 et une augmentation de l’ordre de 4% pour 2009.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -1999,7 +1992,7 @@ Cette ligne est nouvelle et a vocation à mieux retracer dans les recettes de l�
 Cette ligne comptabilise notamment des recettes liées à des loyers ou indemnités d‘occupation ou affectation provisoire de biens immobiliers du domaine privé non militaire. Elle intègre également les produits des locations et affectations provisoires de biens meubles; ainsi que des recettes perçues par l’État en contrepartie des dépenses de reconstruction.
 
 <!-- tableau id=p065-t550 pages=65 -->
-Une légère hausse du produit attendu sur cette ligne est anticipée, tant en gestion 2008 qu’en prévision pour 2009.
+- **Titre** : Une légère hausse du produit attendu sur cette ligne est anticipée, tant en gestion 2008 qu’en prévision pour 2009.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2038,7 +2031,7 @@ Aucun changement n’est apporté à ce périmètre pour 2009. Cependant, une me
 Le cadre d’application restant inchangé, l’évaluation de cette ligne de recette s’établit à 680 M€ pour 2008.
 
 <!-- tableau id=p066-t571 pages=66 -->
-Après prise en compte d’une mesure de périmètre de -22 M€, la prévision de recettes s’établit à 675 M€ pour 2009.
+- **Titre** : Après prise en compte d’une mesure de périmètre de -22 M€, la prévision de recettes s’établit à 675 M€ pour 2009.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -2083,7 +2076,7 @@ Les prévisions de recettes sont faibles, de l’ordre de 1 M€. Toutefois, à 
 Cette ligne correspond à une fraction des anciennes lignes 2207 et 2299.
 
 <!-- tableau id=p067-t454 pages=67 -->
-Les recettes enregistrées sur le premier semestre 2008 permettent de revoir à la hausse le produit de cette ligne, à 34 M€ pour l’ensemble de l’année et à anticiper 35 M€ de recettes en 2009.
+- **Titre** : Les recettes enregistrées sur le premier semestre 2008 permettent de revoir à la hausse le produit de cette ligne, à 34 M€ pour l’ensemble de l’année et à anticiper 35 M€ de recettes en 2009.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2095,7 +2088,9 @@ Les recettes enregistrées sur le premier semestre 2008 permettent de revoir à 
 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
-<!-- tableau id=p068-t198 pages=68 unite="(En milliers d’euros)" -->
+<!-- tableau id=p068-t198 pages=68 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 4 717 771 | 4 983 000 | 4 966 000 | 196 000 | 0 | 47 000 | 5 209 000 |
@@ -2158,7 +2153,7 @@ Les sommes enregistrées sur cette ligne correspondent à la rémunération des 
 En 2008, la prévision intègre notamment les conséquences d’une probable modification des possibilités de placement des établissements publics. La recette devrait s’établir à 89 M€.
 
 <!-- tableau id=p069-t726 pages=69 -->
-Pour 2009, la prévision s’établit à 90 M€
+- **Titre** : Pour 2009, la prévision s’établit à 90 M€
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2189,7 +2184,7 @@ En dehors des prestations réalisées au profit des services de l'État, des pre
 Un fonds de concours permettait de rattacher aux CETE le produit des prestations qu’ils réalisaient. A compter de 2009, il est prévu une budgétisation du fonctionnement des CETE. Cette budgétisation conduit à une mesure de périmètre correspondant au montant évalué des recettes pour 2009.
 
 <!-- tableau id=p070-t579 pages=70 -->
-Pour 2009, en intégrant les recettes issues des CETE (47 M€), il est prévu un rétablissement du produit de cette ligne et la prévision s’établit à 220 M€.
+- **Titre** : Pour 2009, en intégrant les recettes issues des CETE (47 M€), il est prévu un rétablissement du produit de cette ligne et la prévision s’établit à 220 M€.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -2208,7 +2203,9 @@ Dans le cadre des mesures d'allègement du coût du dédouanement, il a été d�
 
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
-<!-- tableau id=p071-t212 pages=71 unite="(En milliers d’euros)" -->
+<!-- tableau id=p071-t212 pages=71 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 581 909 | 861 000 | 542 000 | 447 000 |  |  | 989 000 |
@@ -2311,7 +2308,9 @@ Au vu de l’exécution 2007 et des résultats des premiers mois de 2008, la pr�
 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
-<!-- tableau id=p074-t198 pages=74 unite="(En milliers d’euros)" -->
+<!-- tableau id=p074-t198 pages=74 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 1 734 524 | 1 834 000 | 2 176 000 | -42 000 |  |  | 2 134 000 |
@@ -2358,7 +2357,7 @@ En effet, à la suite d’un jugement en date du 16 janvier 2008, le Tribunal co
 A la suite de cette condamnation, un protocole transactionnel a été signé entre l’État et Total en vue de mettre fin aux contestations nées du naufrage de l’Erika. La signature de cette transaction permet à l’État d’obtenir réparation de l’intégralité de son préjudice résultant de la pollution de l’Erika.
 
 <!-- tableau id=p075-t351 pages=75 -->
-La prévision pour 2009 s’établit, hors affaire exceptionnelle, à 25 M€.
+- **Titre** : La prévision pour 2009 s’établit, hors affaire exceptionnelle, à 25 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2370,7 +2369,7 @@ La prévision pour 2009 s’établit, hors affaire exceptionnelle, à 25 M€.
 Cette ligne reprend l’essentiel du produit retracé sur l’ancienne ligne 2313.
 
 <!-- tableau id=p075-t482 pages=75 -->
-Elle comprend également les amendes forfaitaires majorées de la circulation.
+- **Titre** : Elle comprend également les amendes forfaitaires majorées de la circulation.
 
 | La prévision revue pour 2008 s’établit à 909 M€ et à 956 M€ pour 2009. | En milliers d'euros |
 | --- | --- |
@@ -2384,7 +2383,7 @@ Cette ligne «intérêts moratoires» n’existait pas dans la nomenclature en v
 La refonte de la nomenclature mise en place à compter de 2009 regroupera désormais ces recettes, de même nature, mais qui étaient jusqu’à présent enregistrées sur des lignes différentes.
 
 <!-- tableau id=p075-t640 pages=75 -->
-Dès lors, il n’est pas possible d’établir une prévision 2008 et la prévision 2009 constituera une estimation initiale.
+- **Titre** : Dès lors, il n’est pas possible d’établir une prévision 2008 et la prévision 2009 constituera une estimation initiale.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2396,7 +2395,9 @@ Dès lors, il n’est pas possible d’établir une prévision 2008 et la prévi
 
 ### DIVERS
 
-<!-- tableau id=p076-t198 pages=76 unite="(En milliers d’euros)" -->
+<!-- tableau id=p076-t198 pages=76 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 6 418 607 | 6 228 000 | 5 033 000 | -835 000 |  |  | 4 198 000 |
@@ -2441,7 +2442,7 @@ En raison d’une conjoncture économique défavorable, la prévision initiale d
 Cette ligne correspond à la ligne 2812 de l’ancienne nomenclature.
 
 <!-- tableau id=p077-t337 pages=77 -->
-L’évaluation du prélèvement prévu en LFI pour 2008 est revue à la baisse à 2 500 M€. Pour 2009, il est prévu un prélèvement limité à 1 500 M€.
+- **Titre** : L’évaluation du prélèvement prévu en LFI pour 2008 est revue à la baisse à 2 500 M€. Pour 2009, il est prévu un prélèvement limité à 1 500 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2482,7 +2483,7 @@ Compte tenu des perspectives de dématérialisation, le montant de ces dernière
 La prévision pour 2008, s’appuyant sur une exécution 2007 meilleure que prévue, est de ce fait revue à la hausse à 115 M€ (au lieu de 85 M€ en LFI).
 
 <!-- tableau id=p078-t287 pages=78 -->
-Pour 2009 la prévision 2008 est légèrement actualisée à la hausse, pour s’établir à 116 M€.
+- **Titre** : Pour 2009 la prévision 2008 est légèrement actualisée à la hausse, pour s’établir à 116 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2496,7 +2497,7 @@ Cette ligne correspond à l’ancienne ligne 2505.
 Les évolutions des marchés immobiliers (niveaux et volume des transactions) déterminent l’essentiel de cette recette. Les évaluations pour 2008 et 2009 s’appuient essentiellement sur la tendance observée en gestion.
 
 <!-- tableau id=p078-t470 pages=78 -->
-La prévision pour 2008 de cette recette est revue en légère hausse par rapport à la prévision associée à la LFI. Son montant s’établirait à 580 M€ en 2009.
+- **Titre** : La prévision pour 2008 de cette recette est revue en légère hausse par rapport à la prévision associée à la LFI. Son montant s’établirait à 580 M€ en 2009.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2533,7 +2534,7 @@ La prévision révisée pour 2008 et celle pour 2009 ont été déterminées en 
 Cette ligne correspond intégralement à l’ancienne ligne 2499.
 
 <!-- tableau id=p079-t351 pages=79 -->
-L’estimation pour 2008 est maintenue à 42 M€ et portée à 44 M€ pour 2009.
+- **Titre** : L’estimation pour 2008 est maintenue à 42 M€ et portée à 44 M€ pour 2009.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2547,7 +2548,7 @@ Cette ligne reprend une fraction importante de l’ancienne ligne 2805.
 L’estimation pour 2008 est fortement revue à la baisse du fait notamment de la probable non réalisation en 2008 de la consolidation de créances du Trésor avec la Côte d’Ivoire (+750 M€) qui était prise en compte par la LFI.
 
 <!-- tableau id=p079-t506 pages=79 -->
-En contrepartie, la prévision 2009 est portée à 1 150 M€ pour intégrer notamment cette consolidation de créances qui devrait se réaliser durant l’année.
+- **Titre** : En contrepartie, la prévision 2009 est portée à 1 150 M€ pour intégrer notamment cette consolidation de créances qui devrait se réaliser durant l’année.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2561,7 +2562,7 @@ Cette ligne créée à titre transitoire a vocation à fusionner avec la ligne 2
 Elle intègre des éléments de recettes issus des lignes 2129, 2403, 2504, 2899, 2341.
 
 <!-- tableau id=p079-t662 pages=79 -->
-Cette ligne, évaluée en LFI 2008 à 26,55 M€ (à périmètre identique) est réévaluée à 33 M€ pour les deux années 2008 et 2009.
+- **Titre** : Cette ligne, évaluée en LFI 2008 à 26,55 M€ (à périmètre identique) est réévaluée à 33 M€ pour les deux années 2008 et 2009.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2600,7 +2601,9 @@ Pour 2009, la recette est évaluée en hausse légère à 200 M€.
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p083-t212 pages=83 unite="(En milliers d’euros)" -->
+<!-- tableau id=p083-t212 pages=83 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 49 605 000 | 51 209 000 | 51 623 000 | 304 000 | 331 000 | 0 | 135 000 | 52 393 000 |
@@ -2679,7 +2682,7 @@ Il convient d’ouvrir de ce fait 31,914 millions d’euros de plus qu’en 2008
 L’article 53 de la loi de finances pour 2004 (n°2003-1311 du 30 décembre 2003) institue un prélèvement sur les recettes de l’Etat permettant de verser une compensation aux communes et groupements qui enregistrent d’une année sur l’autre une perte importante de bases d’imposition à la taxe professionnelle ou de ressources de redevances des mines. EN 2008, cette compensation devrait être supérieure de 30 M€ au montant prévu en LFI 2008 en raison notamment de la prise en charge en 2008, à titre exceptionnel, des dépenses occasionnelles au titre de deux annuités (2007 et 2008) du dispositif de compensation de la perte de recettes de taxe professionnelle liée à la restructuration des établissements de France Télécom.
 
 <!-- tableau id=p085-t561 pages=85 -->
-L’inscription budgétaire de cette compensation a été reconduite en PLF 2009 à hauteur des crédits inscrits en LFI 2008, soit 164 millions €.
+- **Titre** : L’inscription budgétaire de cette compensation a été reconduite en PLF 2009 à hauteur des crédits inscrits en LFI 2008, soit 164 millions €.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2871,7 +2874,7 @@ Cette dotation fait de même l’objet en 2009, comme la DCTP, d’un ajustement
 Le fonds de compensation des baisses de la dotation de compensation de la taxe professionnelle a été créé à titre exceptionnel pour la seule année 2008 par l’article 36 de la loi de finances pour 2008. Doté de 60 millions €, il est réparti entre les communes au prorata de leurs baisses de DCTP.
 
 <!-- tableau id=p090-t308 pages=90 -->
-Ce fonds n’est pas reconduit en 2009.
+- **Titre** : Ce fonds n’est pas reconduit en 2009.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2893,7 +2896,9 @@ Ce fonds est doté de 20 millions d’euros par an, prélevés sur la dotation d
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COMMUNAUTÉS EUROPÉENNES
 
-<!-- tableau id=p091-t212 pages=91 unite="(En milliers d’euros)" -->
+<!-- tableau id=p091-t212 pages=91 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit des Communautés européennes | 17 176 000 | 18 400 000 | 18 714 000 | 186 000 |  |  |  | 18 900 000 |
@@ -2908,10 +2913,9 @@ Le financement du budget des Communautés européennes est assuré par des resso
 
 Pour 2008, la prévision d’exécution s’établit à ce stade de l’année à 18,7 milliards d’euros. Ce montant représente une augmentation de 314 millions d’euros par rapport à la LFI (cf. également l’annexe au projet de loi de finances « Relations financières avec l’Union européenne » (partie 3.2.). Plusieurs effets, de sens contraires, viennent modifier l’évaluation du prélèvement sur recettes en cours d’année. Il s’agit notamment d’une restitution aux Etats membres, en janvier 2008, du trop-versé au titre de l’exercice 2007, qui a réduit au total, la contribution de la France de 917 millions d’euros. Par ailleurs, la contribution française a diminué de 244 millions d’euros au titre du budget rectificatif n°5/2008, traduisant l’effet du report de solde excédentaire de 1 529 millions d’euros du budget communautaire 2007 vers 2008. L’actualisation des assiettes TVA et RNB de 2008, effectuée en mai 2008, a entraîné, pour sa part, une majoration de +245 millions d’euros pour le RNB et de +37 millions pour la TVA. Enfin, la prévision tient compte du montant que la France est susceptible de verser en décembre 2008, au titre des corrections d’assiette sur la TVA et le RNB sur les exercices antérieurs à 2008, pour un montant estimé à +346 millions d’euros.
 
-##### Ventilation du prélèvement pour 2008
-
-<!-- tableau id=p091-t655 pages=91 unite="(en M €)" -->
-Ventilation du prélèvement pour 2008
+<!-- tableau id=p091-t655 pages=91 -->
+- **Titre** : Ventilation du prélèvement pour 2008
+- **Unité** : (en M €)
 
 |  |  |
 | --- | --- |
@@ -2931,10 +2935,9 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 <!-- p. 92 -->
 <!-- entete-page: 92 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COMMUNAUTÉS EUROPÉENNES PLF 2009 -->
 
-##### Ventilation du prélèvement pour 2009
-
-<!-- tableau id=p092-t215 pages=92 unite="(en M €)" -->
-Ventilation du prélèvement pour 2009
+<!-- tableau id=p092-t215 pages=92 -->
+- **Titre** : Ventilation du prélèvement pour 2009
+- **Unité** : (en M €)
 
 | Total des ressources propres traditionnelles | 1943 |
 | --- | --- |
@@ -2946,10 +2949,8 @@ Ventilation du prélèvement pour 2009
 | Prélèvement total | 18 900 |
 <!-- /tableau -->
 
-##### PRÉVISIONS DU PRÉLÈVEMENT POUR 2010 ET 2011
-
 <!-- tableau id=p092-t348 pages=92 -->
-PRÉVISIONS DU PRÉLÈVEMENT POUR 2010 ET 2011
+- **Titre** : PRÉVISIONS DU PRÉLÈVEMENT POUR 2010 ET 2011
 
 | En milliards € | 2010 | 2011 |
 | --- | --- | --- |
@@ -3167,7 +3168,7 @@ Les symboles ou abréviations suivants signifient :
 ##### TABLEAU RÉCAPITULATIF
 
 <!-- tableau id=p102-t174 pages=102 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3217,7 +3218,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR SOCIAL
 
 <!-- tableau id=p103-t198 pages=103-107 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3281,7 +3282,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### EMPLOI ET FORMATION PROFESSIONNELLE
 
 <!-- tableau id=p108-t198 pages=108-109 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3315,7 +3316,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### ORGANISMES CONSULAIRES
 
 <!-- tableau id=p110-t198 pages=110 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3332,7 +3333,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L’URBANISME
 
 <!-- tableau id=p111-t212 pages=111-114 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3377,7 +3378,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR AGRICOLE
 
 <!-- tableau id=p115-t198 pages=115-116 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3406,7 +3407,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR DE L’INDUSTRIE, DE LA RECHERCHE, DU COMMERCE ET DE L’ARTISANAT
 
 <!-- tableau id=p117-t212 pages=117-118 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3439,7 +3440,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### COLLECTIVITÉS TERRITORIALES
 
 <!-- tableau id=p119-t198 pages=119-124 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3512,7 +3513,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR CULTUREL
 
 <!-- tableau id=p125-t198 pages=125-126 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3539,7 +3540,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### ENVIRONNEMENT
 
 <!-- tableau id=p127-t198 pages=127-128 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3569,7 +3570,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### DIVERS
 
 <!-- tableau id=p129-t198 pages=129-131 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3622,7 +3623,7 @@ Ces dispositions sont classées en fonction de l’affectataire des recettes imp
 Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son objet, la période pendant laquelle il est prévu de l’appliquer et son effet, pour l’année de son entrée en vigueur et les trois années suivantes, sur les recettes.
 
 <!-- tableau id=p133-t312 pages=133-138 -->
-Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+- **Titre** : Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
 
 | Mesure | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -3899,7 +3900,7 @@ La part des directions nationales - qui contrôlent les grandes entreprises et l
 <!-- entete-page: 148 Les résultats du contrôle fiscal Voies et Moyens I PLF 2009 -->
 
 <!-- tableau id=p148-t151 pages=148 -->
-Le tableau suivant présente la répartition des rappels d’impôts de 2007  en fonction de l’importance du rappel et de la direction de contrôle (montants en milliers d’euros) :
+- **Titre** : Le tableau suivant présente la répartition des rappels d’impôts de 2007  en fonction de l’importance du rappel et de la direction de contrôle (montants en milliers d’euros) :
 
 | Par tranche de rappels (droits nets) | Directions des services fiscaux nombre Montant |  | DIRCOFI nombre Montant |  | Directions nationales nombre montant |  | Total nombre montant |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4000,7 +4001,7 @@ L’impact de la nouvelle législation en matière de plus-values des particulie
 Le contrôle fiscal externe est organisé depuis 2000 par inter régions, dans lesquelles les contrôles sont assurés par les Directions des services fiscaux et les DIRCOFI (directions interrégionales de contrôle fiscal), dans le cadre des plans interrégionaux de contrôle fiscal. Les tableaux ci-après présentent les résultats par inter région.
 
 <!-- tableau id=p150-t416 pages=150 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 | INTERRÉGION | SUD OUEST | NORD | RHÔNE-ALPES BOURGOGNE | SUD EST RÉUNION | EST |
 | --- | --- | --- | --- | --- | --- |
@@ -4036,7 +4037,7 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter régions, dans l
 <!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 151 -->
 
 <!-- tableau id=p151-t122 pages=151 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 | INTERRÉGION | CENTRE ANTILLES GUYANE | ÎLE DE FRANCE | OUEST | SUD PYRÉNÉES | BRIG. VERIF. NATIONALES |
 | --- | --- | --- | --- | --- | --- |
@@ -4069,10 +4070,8 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter régions, dans l
 
 (1) Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits
 
-##### 5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES SERVICES FISCAUX (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
-
 <!-- tableau id=p151-t505 pages=151 -->
-\5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES SERVICES FISCAUX (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
+- **Titre** : 5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES SERVICES FISCAUX (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
 
 | Département | Nombre d'opérations (V.G. et E.S.F.P) | Total des droits nets (en millions d'euros) | Total des pénalités (en millions d'euros) |
 | --- | --- | --- | --- |
@@ -4123,7 +4122,7 @@ DGI : TVA et autres impôts (droits d’enregistrement, …) 2. IMPÔTS DIRECTS 
 ##### ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2003-2005) EVOLUTION 2006-2007.
 
 <!-- tableau id=p152-t512 pages=152 -->
-Impôt sur le revenu Impôt sur les sociétés Total
+- **Titre** : Impôt sur le revenu Impôt sur les sociétés Total
 
 |  | Situation au 31/12/06 | Situation au 31/12/07 | Situation au 31/12/06 | Situation au 31/12/07 | Situation au 31/12/06 | Situation au 31/12/07 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4177,10 +4176,8 @@ La fraction des émissions en suspension légale de poursuites représente envir
 
 Ces impositions pour lesquelles le recouvrement est légalement suspendu s’élèvent à  1 519 M€ et représentent près de 71 % du total des restes à recouvrer.
 
-#### Situation des restes à recouvrer sur les émissions de 2003 à 2005 au 31 décembre 2007 :
-
 <!-- tableau id=p153-t476 pages=153 -->
-Situation des restes à recouvrer sur les émissions de 2003 à 2005 au 31 décembre 2007 :
+- **Titre** : Situation des restes à recouvrer sur les émissions de 2003 à 2005 au 31 décembre 2007 :
 
 |  | Impôt sur le revenu › % articles | Impôt sur le revenu › % montant | Impôt sur les sociétés › % articles | Impôt sur les sociétés › % montant | Total › % articles | Total › % montant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4207,7 +4204,7 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 ##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2006 ET 2007.
 
 <!-- tableau id=p154-t147 pages=154 -->
-♦ Les émissions de 2006
+- **Titre** : ♦ Les émissions de 2006
 
 |  | Impôt sur le revenu › Situation au 31/12/06 | Impôt sur le revenu › Situation au 31/12/07 | Autres impôts d'Etat * › Situation au 31/12/06 | Autres impôts d'Etat * › Situation au 31/12/07 | Total › Situation au 31/12/06 | Total › Situation au 31/12/07 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4228,7 +4225,7 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 | E. Taux de recouvrement effectif C1/(A-C2) (rapport entre les paiements effectifs et les prises en charge nettes des dégrèvements) [%] | 12,59 | 23,38 | 61,16 | 88,01 | 17,02 | 29,49 |
 | F. Taux de recouvrement net des prises en charge dont le recouvrement n'est pas légalement suspendu C/(A-B) [%] | 21,40 | 69,65 | 66,78 | 98,62 | 26,01 | 72,89 |
 
-* y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau.
+- **Note** : * y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau.
 <!-- /tableau -->
 
 Le taux brut, apprécié au 31/12/N+1, a globalement augmenté de 32,09 points par rapport au 31/12/N : + 32,49 points pour l’impôt sur le revenu et + 28,63 points pour les autres impôts d'Etat.
@@ -4243,7 +4240,7 @@ La proportion du montant des suspensions légales de poursuites représente 26,3
 <!-- entete-page: PLF 2009 Les résultats du contrôle fiscal Voies et Moyens I 155 -->
 
 <!-- tableau id=p155-t161 pages=155 -->
-♦ Les émissions de 2007. Situation au 31/12/07 Total
+- **Titre** : ♦ Les émissions de 2007. Situation au 31/12/07 Total
 
 |  | Impôt sur le revenu * | Autres impôts d'Etat ** | Montant | En % |
 | --- | --- | --- | --- | --- |
@@ -4264,7 +4261,7 @@ La proportion du montant des suspensions légales de poursuites représente 26,3
 | E. Taux de recouvrement effectif C1/(A-C2) (rapport entre les paiements effectifs et les prises en charge nettes des dégrèvements) [%] | 16,38 | 57,99 |  | 19,66 |
 | F. Taux de recouvrement net des prises en charge dont le recouvrement n'est pas légalement suspendu C/(A-B) [%] | 24,77 | 65,22 |  | 28,37 |
 
-* y compris les contributions sociales. ** y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau
+- **Note** : * y compris les contributions sociales. ** y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau
 <!-- /tableau -->
 
 Les prises en charge d’impôt sur le revenu, en 2007, ont diminué par rapport à celles de 2006 : 1 231 M€ contre 1 265 M€, soit une baisse de 2,7 %.
@@ -4287,7 +4284,7 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 - pour l’ensemble des émissions
 
 <!-- tableau id=p156-t229 pages=156 -->
-EMISSION
+- **Titre** : EMISSION
 
 | Recouvrement | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -4323,7 +4320,7 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 - par catégorie d’impôt (impôt sur le revenu, impôt sur les sociétés).
 
 <!-- tableau id=p157-t205 pages=157 -->
-EMISSION
+- **Titre** : EMISSION
 
 | Recouvrement | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -4352,7 +4349,9 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 
 Les résultats en matière de mise en recouvrement des créances issues du contrôle fiscal comprennent  les droits simples et les pénalités. Les créances concernées sont globales (brutes), elles comprennent les créances faisant l’objet de procédures collectives (redressement ou liquidation judiciaires) et contestées.
 
-<!-- tableau id=p158-t267 pages=158 unite="(Montants en millions €)" -->
+<!-- tableau id=p158-t267 pages=158 -->
+- **Unité** : (Montants en millions €)
+
 | Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
@@ -4395,7 +4394,7 @@ Ainsi, la Commission des infractions fiscales a autorisé le dépôt de 972 plai
 ##### RÉPARTITION PAR NATURE D'INFRACTIONS
 
 <!-- tableau id=p159-t372 pages=159 -->
-Suivant leur nature, les infractions ayant motivé en 2007 l'engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2007 l'engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre | Pourcentage |
 | --- | --- | --- |
@@ -4408,8 +4407,9 @@ Suivant leur nature, les infractions ayant motivé en 2007 l'engagement de pours
 
 ##### RÉPARTITION PAR CATÉGORIE SOCIOPROFESSIONNELLE
 
-<!-- tableau id=p159-t531 pages=159 unite="(Montants en millions €)" -->
-Les 917 plaintes autorisées par la Commission des infractions fiscales en 2007 sont réparties de la manière suivante :
+<!-- tableau id=p159-t531 pages=159 -->
+- **Titre** : Les 917 plaintes autorisées par la Commission des infractions fiscales en 2007 sont réparties de la manière suivante :
+- **Unité** : (Montants en millions €)
 
 | Catégorie socioprofessionnelle | Nombre de plaintes | Pourcentage | Droits fraudés › Montants | Droits fraudés › Montants moyens |
 | --- | --- | --- | --- | --- |
@@ -4429,7 +4429,7 @@ Les 917 plaintes autorisées par la Commission des infractions fiscales en 2007 
 ##### 2. DÉCISIONS DE JUSTICE RENDUES DEPUIS 2000
 
 <!-- tableau id=p160-t174 pages=160 -->
-La répartition des décisions de justice est présentée dans le tableau ci-dessous :
+- **Titre** : La répartition des décisions de justice est présentée dans le tableau ci-dessous :
 
 | Nature des décisions | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4454,8 +4454,9 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 
 ##### 1. PLAINTES DÉPOSÉES
 
-<!-- tableau id=p161-t265 pages=161 unite="(Montants en millions €)" -->
-Le nombre de plaintes pour escroquerie fiscale déposées depuis 2003 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+<!-- tableau id=p161-t265 pages=161 -->
+- **Titre** : Le nombre de plaintes pour escroquerie fiscale déposées depuis 2003 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+- **Unité** : (Montants en millions €)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -4467,7 +4468,7 @@ Le nombre de plaintes pour escroquerie fiscale déposées depuis 2003 et le tota
 ##### 2. DÉCISIONS DE JUSTICE RENDUES DEPUIS 2003
 
 <!-- tableau id=p161-t403 pages=161 -->
-La répartition des décisions de justice est présentée dans le tableau ci-dessous :
+- **Titre** : La répartition des décisions de justice est présentée dans le tableau ci-dessous :
 
 | Nature des décisions | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -4484,7 +4485,7 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 ##### 3. DOMMAGES-INTÉRÊTS ACCORDÉS À L'ÉTAT
 
 <!-- tableau id=p161-t575 pages=161 -->
-Les montants des dommages et intérêts accordés à l'État depuis 2003 sont présentés dans le tableau ci-dessous :
+- **Titre** : Les montants des dommages et intérêts accordés à l'État depuis 2003 sont présentés dans le tableau ci-dessous :
 
 |  |  | 2003 | 2004 | 2005 | 2006 | Montants en millions € 2007 |
 | --- | --- | --- | --- | --- | --- | --- |

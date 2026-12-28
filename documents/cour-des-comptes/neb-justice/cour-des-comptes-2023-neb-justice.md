@@ -209,10 +209,8 @@ En 2023, le budget voté en loi de finances initiale s’élevait à 12,5 Md€ 
 
 Tous les programmes ont connu une augmentation de leurs crédits en AE et en CP par rapport à 2023, à l’exception notable des AE du programme 107 – Administration pénitentiaire qui a connu une baisse de 17 % de ses AE. Le renouvellement des marchés pluriannuels de gestion délégués sur ce programme avait en effet entraîné un besoin important en 2022. En 2023, la progression la plus forte est celle des crédits attribués au programme 166 – Justice judiciaire.
 
-###### Tableau n° 1 : tendanciel en CP de la mission Justice en M€.
-
 <!-- tableau id=p011-t512 pages=11 -->
-Tableau n° 1 :  tendanciel en CP de la mission Justice en M€.
+- **Titre** : Tableau n° 1 :  tendanciel en CP de la mission Justice en M€.
 
 | En CP | LFI 2022 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -221,17 +219,15 @@ Tableau n° 1 :  tendanciel en CP de la mission Justice en M€.
 | Hors titre 2 | 4 613,5 | 6,87 | 4 625,6 | 259,59 | 4 892,1 |
 | Total mission hors CAS pensions | 8 861,8 | 5,37 | 9 210,1 | 363,26 | 9 578,7 |
 | Total mission | 10 741,4 | 4,5 | 11 108,1 | 456,8 | 11 570,3 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 2 : crédits ouverts en LFI compte d’affectation spéciale (CAS) pensions compris pour 2023 par programme à périmètre constant en Md€
-
 <!-- tableau id=p012-t151 pages=12 -->
-Tableau n° 2 :  crédits ouverts en LFI compte d’affectation spéciale (CAS) pensions compris pour 2023 par programme à périmètre constant en Md€
+- **Titre** : Tableau n° 2 :  crédits ouverts en LFI compte d’affectation spéciale (CAS) pensions compris pour 2023 par programme à périmètre constant en Md€
 
 | Programme En Md€ | AE | Évolution › LFI 2023 › /LFI 2022 | CP | Évolution LFI 2023/LFI 2022 |
 | --- | --- | --- | --- | --- |
@@ -242,9 +238,9 @@ Tableau n° 2 :  crédits ouverts en LFI compte d’affectation spéciale (CAS) 
 | P310 - Conduite et pilotage sa politique de la justice | 0,8 | 23,5% | 0,7 | 6,5% |
 | P335 -Conseil supérieur de la magistrature | 0,004 | 70,5% | 0,004 | 5,5% |
 | Mission Justice | 12,5 | - 2% | 11,5 | 7,7% |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 #### Les mesures de transfert
 
@@ -263,10 +259,8 @@ Le ministère bénéficie d’un partenariat d’expertise4 avec les services de
 
 La CBCM alertait, d’une part, sur l’évolution très dynamique des frais de justice qui ont nécessité de mobiliser des crédits de la réserve de précaution dès le début de l’année. D’autre part, elle appelait à améliorer la programmation immobilière sur la durée de la loi de programmation judiciaire de façon à mieux en faire apparaître la soutenabilité. L’exécution budgétaire a confirmé la pertinence de ce diagnostic s’agissant notamment des frais de justice (voir infra).
 
-###### Tableau n° 3 : construction de la LFI 2023 - détail des mesures nouvelles en 2023
-
 <!-- tableau id=p013-t240 pages=13 -->
-Tableau n° 3 :  construction de la LFI 2023 - détail des mesures nouvelles en 2023
+- **Titre** : Tableau n° 3 :  construction de la LFI 2023 - détail des mesures nouvelles en 2023
 
 |  |  |  |
 | --- | --- | --- |
@@ -280,9 +274,9 @@ Tableau n° 3 :  construction de la LFI 2023 - détail des mesures nouvelles en 
 | › Détails mesures nouvelles 2023 | Économies structurelles | 0 |
 |  | Économies non reconductibles | 0 |
 |  | LFI 2023 | 11 570 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -308,10 +302,8 @@ En 2023, la mission Justice a consommé 11,8 Md€ d’AE (soit - 6,8 % par rapp
 
 Sur les crédits hors titre 2, le taux de consommation des AE est de 89,9 % par rapport aux crédits votés en LFI et de 84 % par rapport aux crédits disponibles. Le taux de consommation des CP reste élevé. Il atteint 96,8 % par rapport aux crédits votés en LFI et 97,8 % par rapport aux crédits disponibles. Les mouvements intervenus en gestion ont consolidé la ressource en AE hors titre 2 à hauteur de 400 M€ et de 50 M€ de CP hors titre 2.
 
-###### Tableau n° 4 : crédits hors titre 2 consommés par rapport aux crédits votés en LFI et aux crédits disponibles en M€
-
 <!-- tableau id=p015-t380 pages=15 -->
-Tableau n° 4 :  crédits hors titre 2 consommés par rapport aux crédits votés en LFI et aux crédits disponibles en M€
+- **Titre** : Tableau n° 4 :  crédits hors titre 2 consommés par rapport aux crédits votés en LFI et aux crédits disponibles en M€
 
 | Programmes Mission justice › En M€ | LFI › AE | LFI › CP | Disponible › AE | Disponible › CP | Exécuté › AE | Exécuté › CP | % - Exécuté/LFI › AE | % - Exécuté/LFI › CP | % - Exécuté/Disponible › AE | % - Exécuté/Disponible › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -322,9 +314,9 @@ Tableau n° 4 :  crédits hors titre 2 consommés par rapport aux crédits voté
 | 101 | 713 | 641 | 704 | 704 | 704 | 704 | 98,6 | 109,83 | 109,7 | 99,9 |
 | 335 | 0,9 | 1,8 | 1 | 1,9 | 0,9 | 1,8 | 100,0 | 100,00 | 180,0 | 94,7 |
 | Mission hors titre 2 | 5 838 | 4 890 | 6 249 | 4 840 | 5 246 | 4 733 | 89,9 | 96,8 | 84 | 97,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le programme 107 – Administration pénitentiaire sous-exécute son budget par rapport à la LFI à hauteur de - 208 M€ d’AE et -107,7 M€ de CP. Cette sous exécution par rapport à la LFI est comparable à celle constatée en 2022 (- 228 M€ d’AE et -102 M€ de CP). Pour les AE, elle s’explique par l’annulation partielle de la réserve de précaution (40,1 M€) mais surtout par le décalage d’opérations immobilières (à hauteur de 142,2 M€ d’AE et 109,1 M€ de CP (cf. infra). De plus, des crédits reportés sur l’exercice 2024 contribuent à hauteur de 44,5 M€ à cette sous exécution.
 
@@ -341,10 +333,8 @@ Le programme 310 - Conduite et pilotage de la politique de justice sous exécute
 
 En 2023, comme lors des exercices précédents, une réserve ministérielle de 4 %, réhaussée à 5 % durant le premier semestre a été mise en place (soit 314 M€ en CP) et pilotée par le responsable de la fonction financière ministérielle (RFFiM). Le complément de réserve interne représentant 1 % des crédits HT2 de la LFI, soit 48 M€ en crédits de paiement, a été utilisé dès le stade du DPU au profit du programme 166 afin de couvrir la charge liée aux des frais de justice et, en mai, pour couvrir le surgel de 1 %.
 
-###### Tableau n° 5 : montants des crédits mis en réserve et utilisation (en CP, en M€)
-
 <!-- tableau id=p016-t347 pages=16 -->
-Tableau n° 5 :  montants des crédits mis en réserve et utilisation (en CP, en M€)
+- **Titre** : Tableau n° 5 :  montants des crédits mis en réserve et utilisation (en CP, en M€)
 
 | CP/en M€ | Mission | Prog 101 | Prog 107 | Prog 166 | Prog 182 | Prog310 | Prog 335 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -358,9 +348,9 @@ Tableau n° 5 :  montants des crédits mis en réserve et utilisation (en CP, en
 | Annulations | 71 | 8 | 25 | 0 | 24 | 15 | 0 |
 | Réserve en fin de gestion | 0 |  |  |  |  |  |  |
 | Contrôle (doit être 0) | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 ###### Décrets de virement et de transfert hors titre 2
 
@@ -589,31 +579,27 @@ Le plafond d’emplois de la mission Justice a évolué dans le sens d’une aug
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 6 : évolution du plafond d’emplois au cours de l’année 2022 (en ETPT)
-
 <!-- tableau id=p022-t185 pages=22 -->
-Tableau n° 6 :  évolution du plafond d’emplois au cours de l’année 2022 (en ETPT)
+- **Titre** : Tableau n° 6 :  évolution du plafond d’emplois au cours de l’année 2022 (en ETPT)
 
 |  | PAP 2022 | LFI 2022 | LFI 2022 + LFG 2022 | Transfert de gestion | Total autorisation pour l’annuité 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Montant du plafond d’emplois | 90 970 | 90 667 | 91 358 | 16 | 91 374 |
 | Delta par rapport à l’étape précédente |  | -303 | 691 |  | 16 |
+
+- **Source** : Cour des comptes, d’après ministère de la justice
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la justice
-
-###### Tableau n°7 : évolution du plafond d’emplois au cours de l’année 2023 (en ETPT)
-
 <!-- tableau id=p022-t381 pages=22 -->
-Tableau n°7 : évolution du plafond d’emplois au cours de l’année 2023 (en ETPT)
+- **Titre** : Tableau n°7 : évolution du plafond d’emplois au cours de l’année 2023 (en ETPT)
 
 |  | PAP 2023 | LFI 2023 | LFI 2023 + LFG 2023 | Transfert de gestion | Total autorisation pour 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Montant du plafond d’emplois | 92 061 | 92 753 | 92 748 | 29 | 92 777 |
 | Delta par rapport à l’étape précédente |  | 692 | -5 |  | 29 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la justice
+- **Source** : Cour des comptes, d’après ministère de la justice
+<!-- /tableau -->
 
 Le plafond d’emplois de la mission, tel qu’approuvé par le Parlement et défini par la LFG, a ainsi bénéficié en 2023 de 1 390 ETPT supplémentaires (soit + 1,5 % en un an), constituant une nouvelle hausse après celle déjà enregistrée l’année précédente (+ 1 469 ETPT en 2022).
 
@@ -669,10 +655,8 @@ C’est principalement le programme 107 qui sous-exécute son plafond d’emploi
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 7 : évolution du plafond d’emplois en ETPT
-
 <!-- tableau id=p024-t138 pages=24 -->
-Tableau n° 7 :  évolution du plafond d’emplois en ETPT
+- **Titre** : Tableau n° 7 :  évolution du plafond d’emplois en ETPT
 
 |  | 2021 | 2022 | 2023 | Évolution 2023/2022 |
 | --- | --- | --- | --- | --- |
@@ -680,9 +664,9 @@ Tableau n° 7 :  évolution du plafond d’emplois en ETPT
 | Transferts prévus en gestion | 23 | 5 | 1 | -4 |
 | Exécution du plafond d'emplois | 89 488 | 90 223 | 91 175 | 952 |
 | Écart entre plafond d’emplois et exécution | -390 | -1 135 | - 1 573 | -438 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Cette sous-exécution régulière pour l’ensemble des programmes du ministère ne s’est pas traduite par une application des dispositions de l’article 11 de la LPFP 2018-2022 (voir encadré). L’application de cet article s’apprécie en effet au niveau de la mission et non des programmes. Or, en 2022, seul le programme 107 était concerné par une forte sous-exécution de son plafond d’emplois. La sous-exécution, récurrente, du programme 107 a été ainsi neutralisée par la bonne exécution du plafond d’emplois des autres programmes de sorte que le niveau d’exécution constaté en 2022 n’a pas justifié un ajustement automatique en LFI 2023. En revanche, la sous-exécution significative du plafond d’emplois constatée au niveau de la mission Justice pendant l’année 2023 s’est traduite automatiquement, pour la première fois, par l’application de l’article 11 de la LPFP 2018-2022 dans le cadre de la LFI 2024.
 
@@ -699,10 +683,8 @@ Cette situation montre que l’attractivité de l’administration pénitentiair
 
 ###### Le schéma d’emplois
 
-###### Tableau n° 8 : exécution du schéma d’emplois hors opérateurs 2021-2023
-
 <!-- tableau id=p025-t172 pages=25 -->
-Tableau n° 8 :  exécution du schéma d’emplois hors opérateurs 2021-2023
+- **Titre** : Tableau n° 8 :  exécution du schéma d’emplois hors opérateurs 2021-2023
 
 | En ETP | Exécution 2021 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- |
@@ -710,9 +692,9 @@ Tableau n° 8 :  exécution du schéma d’emplois hors opérateurs 2021-2023
 | dont sorties pour retraite | 1 957 | 2 036 | 2 044 | 2 083 |
 | Entrées | 9 867 | 9 838 | 9 272 | 11 340 |
 | Variation des ETP (entrées moins sorties totales) | 1 817 | 1 334 | 2 253 | 2 249 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Le schéma d’emplois de la mission programmé dans la LFI prévoyait une hausse de 919 ETP par rapport à 2022 soit 2 253 ETP pour l’année 2023. Ce schéma d’emplois a été réalisé à hauteur de 2 249 ETP soit moins 4 ETP par rapport à la LFI.
 
@@ -761,10 +743,8 @@ Source : données Chorus
 
 En 2023, le ministère indique une exécution du titre 2 (hors CAS pensions) à hauteur de 4 639 M€ correspondant à 98,9 % du montant programmé (soit une augmentation de 6,5 % par rapport à 2022). Le montant des crédits exécutés en intégrant le CAS pension s’élève à 6,58 Md€.
 
-###### Tableau n° 9 : facteurs d’évolution de la masse salariale hors CAS pension entre 2022 et 2023 (en M€)
-
 <!-- tableau id=p026-t226 pages=26 -->
-Tableau n° 9 :  facteurs d’évolution de la masse salariale hors CAS pension entre 2022 et 2023 (en M€)
+- **Titre** : Tableau n° 9 :  facteurs d’évolution de la masse salariale hors CAS pension entre 2022 et 2023 (en M€)
 
 | Facteurs | Montants |
 | --- | --- |
@@ -780,9 +760,9 @@ Tableau n° 9 :  facteurs d’évolution de la masse salariale hors CAS pension 
 | › Rebasages de dépenses au profil atypique | 35,3 |
 | › Autres variations de dépenses* | 25,4 |
 | › Dépenses de personnel 2023 | 4 639,1 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Les mesures générales s’élèvent à 106,5M€ pour l’ensemble de la mission et concernent notamment :
 
@@ -805,19 +785,17 @@ L’exercice 2023 a par ailleurs été marqué, pour le programme 107, par la pr
 
 En 2023, bien que la LFI ait prévu des crédits de paiement à hauteur de 2 713 M€ (+194 M€ par rapport à la LFI de 2022), l’exécution est supérieure à la programmation à hauteur de 210 M€. L’augmentation de la consommation des crédits traduit des réalités différentes selon les programmes.
 
-###### Tableau n° 10 : évolution des dépenses de fonctionnement de la mission Justice (CP)
-
 <!-- tableau id=p027-t569 pages=27 -->
-Tableau n° 10 :  évolution des dépenses de fonctionnement de la mission Justice (CP)
+- **Titre** : Tableau n° 10 :  évolution des dépenses de fonctionnement de la mission Justice (CP)
 
 | En M€ | LFI 2022 | Exéc. 2022 | LFI 2022 format 2023 | Exéc 2021 format 2023 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement de l'État | 2 429,4 | 2 496,9 | 2 429,4 | 2 496,9 | 2 614,6 | 2 824,4 |
 | Subventions pour charge de service public | 90,3 | 89,4 | 90,3 | 89,4 | 99,1 | 99,3 |
 | Total dépenses de fonctionnement de l'État | 2 519,7 | 2 586,3 | 2 519,7 | 2 586,3 | 2 713,7 | 2 923,7 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -857,30 +835,26 @@ Le programme 182 s’élève en exécution à 32,4 M€ en AE et 28,6 M€ en CP
 
 Le programme 310 s’élève en exécution à 46,8 M€ en AE et 38,7 M€ en CP (contre 258,8 M€ en AE et 183,1 M€ en CP prévus en LFI). Cet écart s’explique également, s’agissant des AE comme des CP, par les crédits non-consommés de l’« immobilier propriétaire » du fait de décalage d’opérations et d’un pilotage des AE par les CP pour les dépenses informatiques.
 
-###### Tableau n° 11 : dépenses d’investissement
-
 <!-- tableau id=p029-t486 pages=29 -->
-Tableau n° 11 :  dépenses d’investissement
+- **Titre** : Tableau n° 11 :  dépenses d’investissement
 
 | En CP, en M€ | LFI 2022 | Exéc. 2022 | LFI 2022 format 2023 | LFI 2023 | Exéc.2023 |
 | --- | --- | --- | --- | --- | --- |
 | Investissements (AE) | 1 511 | 1 383 | 1 511 | 1 573 | 1 093 |
 | Investissements (CP) | 1 103 | 864 | 1 103 | 1 136 | 782 |
+
+- **Source** : ministère de la justice et Chorus pour l’exécution
 <!-- /tableau -->
 
-Source : ministère de la justice et Chorus pour l’exécution
-
-###### Tableau n° 12 : évolution des dépenses d’investissement en CP- 2022-2023
-
 <!-- tableau id=p029-t626 pages=29 -->
-Tableau n° 12 :  évolution des dépenses d’investissement  en CP- 2022-2023
+- **Titre** : Tableau n° 12 :  évolution des dépenses d’investissement  en CP- 2022-2023
 
 | Titre 5 en M€ | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 350 | 825 | 1 093 | 782 | -19,07% | -5,14% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Les données relatives au titre 5 de la mission justice produites à la Cour par le ministère de la justice ont été significativement différentes des montants issus de l’application Chorus, en particulier pour le programme 166. Cette situation témoigne tout à la fois d’un pilotage insuffisant des investissements et d’une fiabilisation insuffisante des données en fin d’exercice.
 
@@ -948,7 +922,7 @@ Comme la Cour l’a déjà relevé pour les exercices précédents, les contrats
 Tableau n° 13 :   exécution des crédits relatifs aux opérations immobilières réalisées dans le
 
 <!-- tableau id=p032-t429 pages=32 -->
-cadre des PPP en 2023 (en M€)
+- **Titre** : cadre des PPP en 2023 (en M€)
 
 | PPP - Année 2023 › Exécution | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Financement › AE | Financement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,9 +930,9 @@ cadre des PPP en 2023 (en M€)
 | Prog 166 – Tribunal judiciaire de Paris (Batignolles) | 27,2 | 27,2 | 26,5 | 27,4 | -6,4 | 20,1 | 47,3 | 74,7 |
 | Prog 166 – Caen | 1,7 | 1,7 | 1,5 | 1,5 | -0,2 | 0,9 | 3 | 4,1 |
 | Total | 147,3 | 154 | 87,4 | 88,3 | 33 | 62,4 | 267,7 | 304,7 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Comme lors des exercices précédents, le ministère effectue sa programmation annuelle des dépenses de fonctionnement et de financement relatives aux PPP en AE=CP, en vertu des prescriptions de la direction du budget7.
 
@@ -994,19 +968,17 @@ Les dépenses d’intervention relèvent aussi, pour 14,9 M€, du programme 107
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 14 : évolution des dépenses d’intervention (CP en M€)
-
 <!-- tableau id=p034-t138 pages=34 -->
-Tableau n° 14 :  évolution des dépenses d’intervention (CP en M€)
+- **Titre** : Tableau n° 14 :  évolution des dépenses d’intervention (CP en M€)
 
 | En CP, en M€ | LFI 2022 | Exéc. 2022 | LFI 2022 format 2023 | Exéc. 2022 format 2023 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 897,4 | 933,6 | 897,4 | 933,6 | 934,8 | 930,1 |
 | Dépenses discrétionnaires | 90,7 | 88,6 | 90,7 | 88,6 | 108,8 | 93,7 |
 | Total des dépenses d'intervention | 990,2 | 1 024,7 | 990,2 | 1 046,2 | 1 024,1 | 1 027,4 |
-<!-- /tableau -->
 
-Source : données – Chorus - LFI - ministère de la justice
+- **Source** : données – Chorus - LFI - ministère de la justice
+<!-- /tableau -->
 
 ###### Programme 101 : Accès au droit et à la justice
 
@@ -1188,10 +1160,8 @@ Le schéma d’emplois du programme 107 a ainsi été sous-exécuté de façon q
 
 S’agissant des surveillants, l’écart cumulé entre 2018 et 2022 par rapport au schéma d’emplois s’est élevé à - 283 ETP. En conséquence, les effectifs de surveillants en activité sont restés stables entre 2021 et 2024 malgré la volonté de les renforcer.
 
-###### Tableau n° 15 : répartition des surveillants brigadiers en effectifs réels entre le 1er janvier 2021 et le 1er janvier 2024 (ETPT)
-
 <!-- tableau id=p043-t260 pages=43 -->
-Tableau n° 15 :  répartition des surveillants brigadiers en effectifs réels entre le 1er janvier 2021 et le 1er janvier 2024 (ETPT)
+- **Titre** : Tableau n° 15 :  répartition des surveillants brigadiers en effectifs réels entre le 1er janvier 2021 et le 1er janvier 2024 (ETPT)
 
 | Décompte PAE | Position administrative | 1er janvier 2021 | 1er janvier 2022 | 1er janvier 2023 | 1er janvier 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1215,10 +1185,8 @@ Cette situation s’explique par des difficultés persistantes de recrutement. E
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 16 : résultats du concours de surveillant 2022-2023
-
 <!-- tableau id=p044-t138 pages=44 -->
-Tableau n° 16 :  résultats du concours de surveillant 2022-2023
+- **Titre** : Tableau n° 16 :  résultats du concours de surveillant 2022-2023
 
 | Année de recrutement | Emplois offerts | Candidats inscrits | Postes pourvus Liste principale | Nommés (après tirage Liste complémentaire) | Écart nommés / emplois offerts |
 | --- | --- | --- | --- | --- | --- |
@@ -1379,10 +1347,8 @@ Les trois autres mesures fiscales sont négligeables et ne font pas l’objet d�
 
 ### Les opérateurs
 
-###### Tableau n° 17 : ressources et dépenses des opérateurs
-
 <!-- tableau id=p051-t546 pages=51 -->
-Tableau n° 17 :  ressources et dépenses des opérateurs
+- **Titre** : Tableau n° 17 :  ressources et dépenses des opérateurs
 
 | En CP, en M€ | LFI 2022 | Exéc. 2022 | LFI 2022 format 2023 | Exéc. 2022 format 2023 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1396,19 +1362,17 @@ Tableau n° 17 :  ressources et dépenses des opérateurs
 | Dépenses | 111,3 | 108,9 | 111,3 | 108,9 | 123,8 | 122 |
 | dont personnels (titre 2) | 56,6 | 56,5 | 56,6 | 56,5 | 65,1 | 62,5 |
 | dont autres (hors titre 2) | 54,7 | 52,4 | 54,7 | 52,4 | 58,7 | 59,4 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
 Le ministère de la justice exerce une tutelle directe sur cinq opérateurs : l’APIJ, l’agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC), le groupement d’intérêt public Institut des études et de la recherche sur le droit et la justice (IERDJ). L’école nationale de la magistrature (ENM), et l’ENAP.
 
-###### Tableau n° 18 : dotation pour charge de service public par opérateur exécutée en M€
-
 <!-- tableau id=p052-t213 pages=52 -->
-Tableau n° 18 :  dotation pour charge de service public par opérateur exécutée en M€
+- **Titre** : Tableau n° 18 :  dotation pour charge de service public par opérateur exécutée en M€
 
 | En CP/M€ | 2022 | 2023 |
 | --- | --- | --- |
@@ -1418,9 +1382,9 @@ Tableau n° 18 :  dotation pour charge de service public par opérateur exécut�
 | ENAP | 32,8 | 36,39 |
 | ENM | 32,8 | 35,8 |
 | Total | 92,2 | 102,2 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 #### Agence de gestion et de recouvrement des avoirs saisis et confisqués
 
@@ -1474,10 +1438,8 @@ Aucun fonds sans personnalité juridique n’est rattaché à la mission justice
 
 <!-- p. 56 -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p056-t161 pages=56 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 |  | N° |  | Recommandation |  | Réponse de l’administration |  | Cotation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1554,10 +1516,8 @@ ANNEXES
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Annexe n° 2 : PLF 2023 – Mission justice – maquette des indicateurs de performance
-
 <!-- tableau id=p062-t144 pages=62 -->
-Annexe n° 2 : PLF 2023 – Mission justice – maquette des indicateurs de performance
+- **Titre** : Annexe n° 2 : PLF 2023 – Mission justice – maquette des indicateurs de performance
 
 |  |
 | --- |
@@ -1573,7 +1533,7 @@ Administration pénitentiaire
 1 .2 Evolution du TIG citoyen P166. 1 .2 Délai moyen de traitement des procédures pénales usager
 
 <!-- tableau id=p062-t233 pages=62 -->
-1 .3 Mesure de l’activité des services pénitentiaires d’insertion et de probation citoyen P166. 1 .3 Délai théorique d’écoulement du stock des procédures citoyen
+- **Titre** : 1 .3 Mesure de l’activité des services pénitentiaires d’insertion et de probation citoyen P166. 1 .3 Délai théorique d’écoulement du stock des procédures citoyen
 
 |  |
 | --- |
@@ -1653,7 +1613,7 @@ e
 2 .1 Taux d’occupation et de prescription des établissements contribuable P101. 3 – Améliorer l’accompagnement des victimes d’infraction(s)
 
 <!-- tableau id=p063-t305 pages=63 -->
-P101. 3 .1 Taux de prise en charge des victimes d'infractions pénales usager
+- **Titre** : P101. 3 .1 Taux de prise en charge des victimes d'infractions pénales usager
 
 |  |
 | --- |

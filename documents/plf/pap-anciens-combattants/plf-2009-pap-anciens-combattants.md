@@ -37,7 +37,6 @@ errata: []
 Version du 29/09/2008 à 16:11:10
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -113,10 +112,8 @@ Récapitulation des crédits 10
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
-### François FILLON Premier ministre
-
 <!-- tableau id=p008-t196 pages=8 -->
-François FILLON Premier ministre
+- **Titre** : François FILLON Premier ministre
 
 |  |
 | --- |
@@ -151,7 +148,7 @@ En conséquence, le programme 169 « Mémoire, reconnaissance et réparation en 
 Avertissement
 
 <!-- tableau id=p010-t272 pages=10 -->
-La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
+- **Titre** : La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
 
 | Mission / Programme |  | PLF 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -276,10 +273,8 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -288,10 +283,8 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 | Totaux |  | 126 540 070 | 51 586 236 | 4 190 000 | 1 485 000 | 183 801 306 | 287 964 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t392 pages=18 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -305,10 +298,8 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -317,10 +308,8 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 | Totaux |  | 127 107 281 | 29 233 215 | 3 400 000 | 6 283 160 | 166 023 656 | 307 764 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t393 pages=19 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -332,10 +321,8 @@ Le programme « Liens entre la nation et son armée » couvre les politiques con
 <!-- p. 20 -->
 <!-- entete-page: 20 Liens entre la nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -360,10 +347,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -437,7 +422,7 @@ La JAPD constitue la mission principale de la DSN. L'objectif consistant à sens
 ### INDICATEUR 1.1 : Taux de satisfaction de l’"usager" de la JAPD
 
 <!-- tableau id=p025-t535 pages=25 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -452,7 +437,7 @@ Cet indicateur permet de mesurer la satisfaction de l’usager et donc d’appr�
 ### INDICATEUR 1.2 : Coût moyen par participant
 
 <!-- tableau id=p026-t144 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -466,10 +451,8 @@ Précisions méthodologiques : Il s'agit du coût JAPD (coût DSN hors coût de 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -478,10 +461,8 @@ Précisions méthodologiques : Il s'agit du coût JAPD (coût DSN hors coût de 
 | Totaux |  | 126 540 070 | 57 261 236 | 183 801 306 | 126 540 070 | 36 962 031 | 163 502 101 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p027-t372 pages=27 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -507,10 +488,8 @@ DÉPENSES DE PERSONNEL
 
 ### ÉVOLUTION DES EMPLOIS
 
-### 1- Schéma d’emplois
-
 <!-- tableau id=p027-t683 pages=27-28 -->
-1- Schéma d’emplois
+- **Titre** : 1- Schéma d’emplois
 
 | Catégories | Effectifs exprimés en ETPT › PMEA 2009 | Effectifs exprimés en ETPT › Hors T2 | Effectifs exprimés en ETPT › T2 | Crédits en euros › Crédits demandés pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -638,10 +617,8 @@ Le personnel civil du programme 167 représente 2,2% des effectifs du personnel 
 <!-- p. 30 -->
 <!-- entete-page: 30 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 4 – 1 Prévisions de sorties en 2009.
-
 <!-- tableau id=p030-t139 pages=30 -->
-4 – 1 Prévisions de sorties en 2009.
+- **Titre** : 4 – 1 Prévisions de sorties en 2009.
 
 | Personnes physiques | Sorties définitives (1) › Prévision › PAP 2008 | Sorties définitives (1) › Prévision › PAP 2009 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2009 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2009 | Autres sorties (2) › Prévision › PAP 2008 | Autres sorties (2) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,10 +641,8 @@ Le personnel civil du programme 167 représente 2,2% des effectifs du personnel 
 
 (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. Les flux présentés au titre de 2009 concernent la seule DSN, tandis que ceux présentés au titre de 2008 incluent également la délégation à l'information et à la communication de défense (DICOD) et le service historique de la défense (SHD), dont les effectifs sont transférés au programme 212 à compter du 1er janvier 2009. S’agissant du personnel civil, les autres sorties comprennent 21 départs au titre de la requalification du personnel de catégorie B et C en catégorie A et B. Pour le personnel militaire comme pour le personnel civil, les sorties prévues seront nettement supérieures aux entrées. Ce solde négatif des flux d’effectifs résulte de la réorganisation de la DSN, qui devrait s’achever en 2012, décidée dans le cadre de la révision générale des politiques publiques (RGPP).
 
-### 4 – 2 Prévisions d’entrées en 2009.
-
 <!-- tableau id=p030-t584 pages=30 -->
-4 – 2 Prévisions d’entrées en 2009.
+- **Titre** : 4 – 2 Prévisions d’entrées en 2009.
 
 | Personnes physiques | Recrutements Prévision › PAP 2008 | Recrutements Prévision › PAP 2009 | Autres entrées (1) Prévision › PAP 2008 | Autres entrées (1) Prévision › PAP 2009 | Total Prévision › PAP 2008 | Total Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -689,10 +664,8 @@ Le personnel civil du programme 167 représente 2,2% des effectifs du personnel 
 
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non rémunérés et des transferts entre les programmes. Les flux présentés au titre de 2009 concernent la seule DSN, tandis que ceux présentés au titre de 2008 incluent également la DICOD et le SHD, dont les effectifs sont transférés au programme 212 à compter du 1er janvier 2009. S’agissant du personnel civil, les autres entrées comprennent 21 arrivées au titre de la requalification du personnel de catégorie B et C en catégorie A et B. Le recrutement prévu correspond à l’affectation d’un lauréat du concours de secrétaire administratif, initialement prévue sur 2008.
 
-### 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
-
 <!-- tableau id=p031-t270 pages=31 -->
-5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
+- **Titre** : 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
 
 |  | Catégorie 21 Rémunération et indemnités (1) | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (2) | Coût moyen per capita 2009 | Coût moyen hors pensions per capita 2009 | Rappel du coût moyen hors pensions per capita du RAP 2007 (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -710,10 +683,8 @@ Le personnel civil du programme 167 représente 2,2% des effectifs du personnel 
 
 (3) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses.
 
-### 5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
-
 <!-- tableau id=p031-t505 pages=31 -->
-5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
+- **Titre** : 5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
 
 |  | Recrutements › Coût moyen per capita cat. 21 (1) | Recrutements › Coût HP et hors cat. 23 (2) | Sorties définitives › Coût moyen per capita cat.21 (1) | Sorties définitives › Coût HP et hors cat. 23 (2) |
 | --- | --- | --- | --- | --- |
@@ -738,10 +709,8 @@ Le personnel civil du programme 167 représente 2,2% des effectifs du personnel 
 
 Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT négatif (effet de noria, évalué sur la prévision de sorties définitives avec l’hypothèse d’un remplacement intégral) à – 272 M€. La ventilation par programme a été réalisée au prorata de la masse salariale de chaque catégorie de personnels (civils et militaires). Pour le programme 167, « Liens entre la nation et son armée », l’impact du GVT est évalué respectivement à + 1,14 M€ pour le GVT positif et à – 1,52 M€ pour le GVT négatif.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p032-t247 pages=32 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -755,10 +724,8 @@ Les effectifs du programme se concentrent désormais dans une action unique : l�
 
 ### ÉLÉMENTS SALARIAUX
 
-### 1 - Mesures générales
-
 <!-- tableau id=p032-t452 pages=32 -->
-1 - Mesures générales
+- **Titre** : 1 - Mesures générales
 
 | Mesures générales | Prévision 2009 |
 | --- | --- |
@@ -772,7 +739,7 @@ Les effectifs du programme se concentrent désormais dans une action unique : l�
 Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point fonction publique de 54,8474 € le 1er janvier 2009. L’impact en 2009 de la hausse du point fonction publique intervenue le 1er mars 2008 (0,5%) et le 1er octobre 2008 (0,3%) est estimé à 0,242 M€ au titre de l’extension en année pleine. Les hausses du point fonction publique de 0,5% au 1er juillet 2009 et de 0,3% au 1er octobre 2009 sont évaluées à 0,252 M€. 2 - Mesures catégorielles
 
 <!-- tableau id=p032-t642 pages=32 -->
-2.1 - Mesures statutaires
+- **Titre** : 2.1 - Mesures statutaires
 
 | Mesures catégorielles liées aux évolutions statutaires | Prévision 2009 |
 | --- | --- |
@@ -811,10 +778,8 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
-### 1- Cotisations au CAS Pensions
-
 <!-- tableau id=p033-t711 pages=33 -->
-1- Cotisations au CAS Pensions
+- **Titre** : 1- Cotisations au CAS Pensions
 
 |  | Réalisation 2007 | Prévision PAP 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -880,7 +845,7 @@ Il s’agit de dépenses, qui n’étant pas directement liées aux effectifs en
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p035-t346 pages=35 -->
-Crédits de paiement de la génération CPER 2000-2006 :
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006 :
 
 | Action | CP demandés pour 2009 | CP sur engagements à couvrir après 2009 |
 | --- | --- | --- |
@@ -888,7 +853,7 @@ Crédits de paiement de la génération CPER 2000-2006 :
 <!-- /tableau -->
 
 <!-- tableau id=p035-t420 pages=35 -->
-Génération CPER 2007-2013 :
+- **Titre** : Génération CPER 2007-2013 :
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2008 | CP réalisés au 31/12/2008 |
 | --- | --- | --- | --- |
@@ -995,7 +960,7 @@ Reste à payer fin 2007 *
 Total 16,32
 
 <!-- tableau id=p036-t693 pages=36 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1018,7 +983,7 @@ Total 31,78 Après 2011 Total
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 37 -->
 
 <!-- tableau id=p037-t151 pages=37 -->
-AU TITRE DE L’EXERCICE 2009 Engagements 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009 Engagements 2009
 
 | Total Paiements associés | 57,55 2009 2010 2011 Après 2011 Total | 57,55 2009 2010 2011 Après 2011 Total | 57,55 2009 2010 2011 Après 2011 Total | 57,55 2009 2010 2011 Après 2011 Total | 57,55 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1032,10 +997,8 @@ Les informations relatives à l’indicateur bureautique seront fournies dans le
 <!-- p. 38 -->
 <!-- entete-page: 38 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t173 pages=38 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1051,7 +1014,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 9 170 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 19 495 597 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1059,10 +1022,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Journée d’appel de préparation à la défense
-
 <!-- tableau id=p039-t207 pages=39 -->
-ACTION n° 01 : Journée d’appel de préparation à la défense
+- **Titre** : ACTION n° 01 : Journée d’appel de préparation à la défense
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1078,10 +1039,8 @@ PRINCIPALES MESURES DE L’ANNÉE
 
 L'année 2009 verra le début de la phase de réorganisation de la DSN, suite aux décisions prises par le conseil de modernisation des politiques publiques. Cette réorganisation vise à l’optimisation des structures déconcentrées de la chaîne service national (SN) et à un recentrage de la DSN sur la mission « appel de préparation à la défense » élargie à la sécurité nationale. La réorganisation sera également l’occasion d’optimiser le fonctionnement de la DSN, en réformant la fonction d’administration et de soutien. Cette action est principalement concernée par un redéploiement en construction budgétaire de 440 000 € vers le programme 178 pour la prise en charge de l'alimentation des personnels militaires de la DSN. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p039-t599 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1090,10 +1049,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p039-t710 pages=39-40 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1216,10 +1173,8 @@ Ces crédits correspondent au produit des cessions de véhicules de la DSN.
 <!-- p. 44 -->
 <!-- entete-page: 44 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 4. Crédits spécifiques
-
 <!-- tableau id=p044-t139 pages=44 -->
-\4. Crédits spécifiques
+- **Titre** : 4. Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1231,20 +1186,16 @@ Ces crédits correspondent au produit des cessions de véhicules de la DSN.
 
 L’enveloppe en crédits de paiement est justifiée par le marché pluriannuel des opérations relatives à des marchés de certification (démarche qualité) des organismes de la chaîne du service national, en voie de finalisation.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p044-t293 pages=44 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 690 000 | 975 000 |
 <!-- /tableau -->
 
-### CORPORELLES DE L’ETAT (CATÉGORIE 51)
-
 <!-- tableau id=p044-t376 pages=44 -->
-CORPORELLES DE L’ETAT (CATÉGORIE 51)
+- **Titre** : CORPORELLES DE L’ETAT (CATÉGORIE 51)
 
 | Catégories de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP |
 | --- | --- | --- |
@@ -1283,10 +1234,8 @@ Il s’agit des prévisions de ventes des matériels divers de la chaîne SN.
 <!-- p. 45 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 45 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p045-t150 pages=45 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1294,7 +1243,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p045-t227 pages=45 -->
-TRANSFERT AUX AUTRES COLLECTIVITÉS (CATEGORIE 64)
+- **Titre** : TRANSFERT AUX AUTRES COLLECTIVITÉS (CATEGORIE 64)
 
 | Catégorie de coûts | AE | CP | Volume | Unité d’œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1305,10 +1254,8 @@ Total 45 000 45 000
 
 Les crédits de la catégorie de coût interventions correspondent à la subvention de 45 000 € qui est versée à l’agence nationale de lutte contre l’illettrisme (ANLCI)  en vertu du protocole relatif aux contributions des membres de l’agence pour la période 2006-2010. COÛTS SYNTHÉTIQUES
 
-### SYNTHESE – ACTION 1
-
 <!-- tableau id=p045-t426 pages=45 -->
-SYNTHESE – ACTION 1
+- **Titre** : SYNTHESE – ACTION 1
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,7 +1274,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009 Reste à payer fin 2007 *
 Total 15,05
 
 <!-- tableau id=p045-t657 pages=45 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1337,7 +1284,7 @@ Total 15,05
 Engagements 2008
 
 <!-- tableau id=p045-t744 pages=45 -->
-Total 22,26
+- **Titre** : Total 22,26
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,17 +1297,15 @@ Total 22,26
 AU TITRE DE L’EXERCICE 2009 Engagements 2009
 
 <!-- tableau id=p046-t174 pages=46 -->
-Total 51,04
+- **Titre** : Total 51,04
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 27,80 | 8,27 | 7,43 | 7,54 | 51,04 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Politique de mémoire
-
 <!-- tableau id=p046-t261 pages=46 -->
-ACTION n° 02 : Politique de mémoire
+- **Titre** : ACTION n° 02 : Politique de mémoire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1386,10 +1331,8 @@ La politique de mémoire conduite par l'Etat vise à conserver le souvenir des c
 
 - l'entretien et la rénovation muséographique des lieux de mémoire. La politique de mémoire comporte un volet international, afin de promouvoir les échanges avec les pays et les peuples dont l'histoire militaire a croisé celle de la France. La mise en œuvre de la politique de mémoire est du ressort de la direction de la mémoire, du patrimoine et des archives (DMPA), sous l’autorité du secrétaire général pour l’administration. À l'échelon local, cette politique est relayée par l'Office national des anciens combattants et victimes de guerre (ONAC) dans le cadre d'un partenariat avec les services du ministère. Cette activité mémoire de l'ONAC va être réorganisée dans le cadre de la RGPP autour de pôles géographiques de mémoire qui viendront en soutien des services départementaux de l’office. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p046-t746 pages=46 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1411,10 +1354,8 @@ Les crédits de fonctionnement de cette action financent les actions de mémoire
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à la structure
-
 <!-- tableau id=p047-t327 pages=47 -->
-\1. Crédits liés à la structure
+- **Titre** : 1. Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,7 +1415,7 @@ Outre les cérémonies légales et l'hommage traditionnel à Jean Moulin au Pant
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 49 -->
 
 <!-- tableau id=p049-t153 pages=49 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -1484,20 +1425,16 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 
 Ces fonds de concours sont issus du produit de la vente ou de la location de documents de toute nature concernant les anciens combattants, les victimes civiles de la guerre et les handicapés, ainsi que le produit des entrées dans les expositions.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p049-t296 pages=49 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 3 500 000 | 3 500 000 |
 <!-- /tableau -->
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
-
 <!-- tableau id=p049-t382 pages=49 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
 
 | Catégorie / catégories de coûts | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1525,10 +1462,8 @@ Les crédits d’investissement sont consacrés aux travaux d'entretien des sép
 
 Ces crédits proviennent du remboursement par la Belgique des dépenses d’entretien des sépultures militaires belges en France.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t192 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1537,7 +1472,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p050-t278 pages=50 -->
-TRANSFERT AUX COLLECTIVITÉS TERRITORIALES (CATÉGORIE 63)
+- **Titre** : TRANSFERT AUX COLLECTIVITÉS TERRITORIALES (CATÉGORIE 63)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP |
 | --- | --- | --- |
@@ -1547,10 +1482,8 @@ TRANSFERT AUX COLLECTIVITÉS TERRITORIALES (CATÉGORIE 63)
 
 Certaines actions culturelles et de mémoire sont incluses par défaut dans la catégorie de coût « Infrastructure » mais ne sont pas au sens strict des opérations d’infrastructure. Ces crédits sont destinés aux paiements sur les contrats de plan Etat-régions résiduels et notamment les projets d'investissement de Verdun (304 400 €). Ces investissements, dans le cadre du contrat de projet Etat - Région Lorraine, porteront sur la rénovation de l'ossuaire de Douaumont.
 
-### TRANSFERT AUX AUTRES COLLECTIVITÉS (CATÉGORIE 64)
-
 <!-- tableau id=p050-t445 pages=50 -->
-TRANSFERT AUX AUTRES COLLECTIVITÉS (CATÉGORIE 64)
+- **Titre** : TRANSFERT AUX AUTRES COLLECTIVITÉS (CATÉGORIE 64)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1571,10 +1504,8 @@ Les dépenses d'intervention, matérialisées par  les crédits de transferts au
 
 L'accent sera mis sur l'actualisation, en liaison avec la DMPA de l’exposition « La Citoyenneté » diffusée dans tous les services départementaux pour être présentée aux scolaires et au grand public, ainsi que sur la nouvelle édition du concours Les petits artistes de la mémoire. Des partenariats ont été établis avec les principales fondations qui, à terme, auront la charge de suppléer les nombreuses associations d'anciens combattants, résistants, internés ou déportés : Fondation de la France Libre, Fondation de la Résistance, Fondation pour la mémoire de la Déportation, Fondation Charles de Gaulle, Fondation pour la mémoire de la Shoah, Fondation Maréchal de Lattre. COÛTS SYNTHÉTIQUES
 
-### SYNTHESE – ACTION 2
-
 <!-- tableau id=p051-t299 pages=51 -->
-SYNTHESE – ACTION 2
+- **Titre** : SYNTHESE – ACTION 2
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1650,10 +1581,8 @@ Politique de mémoire
 
 Politique de mémoire
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p052-t575 pages=52 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1771,10 +1700,8 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t254 pages=58 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1802,10 +1729,8 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- p. 59 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Mémoire, reconnaissance et réparation en faveur du monde combattant 59 -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t254 pages=59 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1835,10 +1760,8 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t255 pages=60 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1866,10 +1789,8 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- p. 61 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Mémoire, reconnaissance et réparation en faveur du monde combattant 61 -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p061-t254 pages=61 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1897,10 +1818,8 @@ Le second objectif stratégique porte sur la qualité du service. Il a notamment
 <!-- p. 62 -->
 <!-- entete-page: 62 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p062-t237 pages=62 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1930,10 +1849,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (5)
-
-<!-- tableau id=p063-t318 pages=63 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
+<!-- tableau id=p063-t318 pages=63 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -1970,10 +1888,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p064-t236 pages=64 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2106,7 +2022,7 @@ L'objectif fixé porte sur l'instruction des dossiers de pensions militaires d'i
 ### INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent
 
 <!-- tableau id=p070-t471 pages=70 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2122,7 +2038,7 @@ Précisions méthodologiques : l'indicateur est mesuré trimestriellement et con
 ### INDICATEUR 1.2 : Nombre moyen de dossiers de retraite du combattant traités par agent
 
 <!-- tableau id=p070-t721 pages=70 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2141,7 +2057,7 @@ Précisions méthodologiques : L'indicateur est mesuré trimestriellement et con
 ### INDICATEUR 1.3 : Délai moyen de traitement d’un dossier de pension
 
 <!-- tableau id=p071-t317 pages=71 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2162,7 +2078,7 @@ L’objectif porte sur le règlement des soins médicaux gratuits et les prestat
 ### INDICATEUR 2.1 : Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p072-t144 pages=72 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2178,7 +2094,7 @@ Précisions méthodologiques : l'indicateur est mesuré trimestriellement et con
 ### INDICATEUR 2.2 : Nombre moyen de dossiers d’appareillage traités par agent
 
 <!-- tableau id=p072-t377 pages=72 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2194,7 +2110,7 @@ Précisions méthodologiques : L'indicateur est mesuré trimestriellement et con
 ### INDICATEUR 2.3 : Délai moyen de traitement d’un dossier d’appareillage
 
 <!-- tableau id=p072-t610 pages=72 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2215,7 +2131,7 @@ L’objectif de performance fixé à l’ONAC est de concilier maîtrise des co�
 ### INDICATEUR 3.1 : Coût moyen (RCS et fonctionnement) par acte de solidarité
 
 <!-- tableau id=p073-t418 pages=73 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2227,7 +2143,7 @@ Précisions méthodologiques : les actes de solidarité revêtent une grande div
 ### INDICATEUR 3.2 : Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p073-t650 pages=73 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2250,7 +2166,7 @@ L’objectif de performance fixé à l'Institution nationale des Invalides (INI)
 ### INDICATEUR 4.1 : Coût de la journée d’un pensionnaire de l’INI
 
 <!-- tableau id=p074-t370 pages=74 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2268,10 +2184,8 @@ La cible fixée prend en compte l'évolution des rémunérations et charges soci
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p075-t221 pages=75 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2299,10 +2213,8 @@ La cible fixée prend en compte l'évolution des rémunérations et charges soci
 <!-- p. 76 -->
 <!-- entete-page: 76 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p076-t143 pages=76 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2331,7 +2243,7 @@ DÉPENSES DE PERSONNEL
 ### 1- Schéma d’emplois
 
 <!-- tableau id=p076-t461 pages=76 -->
-Effectifs exprimés en ETPT Crédits en euros
+- **Titre** : Effectifs exprimés en ETPT Crédits en euros
 
 | Catégories | PMEA 2009 | Hors T2 du programme | T2 | Crédits demandés pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -2389,10 +2301,8 @@ Répartition des personnels en activité (effectifs exprimés en ETPE)
 
 Le personnel civil du programme 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant », composé exclusivement d'agents affectés à la Direction des Statuts, des Pensions et de la Réinsertion Sociale (DSPRS), représente 1,63% des effectifs civils du ministère de la défense. La moyenne d'âge du programme est de 52 ans et 1 mois, au-dessus de la moyenne ministérielle de 46 ans et 6 mois. 64,5% des effectifs du programme se situent au-delà de 50 ans, la tranche d'âge des 51-55 ans ayant un poids relatif supérieur (29,5% des effectifs du programme) à cette même tranche d'âge des effectifs civils de l’ensemble du ministère de la défense (20,6%).
 
-### 4 : Flux prévisionnels de sorties et d’entrées -
-
 <!-- tableau id=p077-t600 pages=77 -->
-4 : Flux prévisionnels de sorties et d’entrées -
+- **Titre** : 4 : Flux prévisionnels de sorties et d’entrées -
 
 | Personnes physiques | Sorties › Prévision PAP 2008 | Sorties › Prévision PAP 2009 | Entrées › Prévision PAP 2008 | Entrées › Prévision PAP 2009 |
 | --- | --- | --- | --- | --- |
@@ -2407,7 +2317,7 @@ Le personnel civil du programme 169 « Mémoire, reconnaissance et réparation e
 <!-- entete-page: 78 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p078-t131 pages=78 -->
-4 – 1 Prévisions de sorties en 2009.
+- **Titre** : 4 – 1 Prévisions de sorties en 2009.
 
 | Personnes physiques | Sorties définitives (1) › Prévision | Sorties définitives (1) › Prévision | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) › Prévision | Autres sorties (2) › Prévision | Total › Prévision | Total › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2436,7 +2346,7 @@ Il est prévu des sorties nettement supérieures aux entrées. Cette évolution 
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non rémunérés et des transferts entre les programmes. Parmi les « autres entrées » figurent 10 arrivées au titre de la requalification du personnel de catégorie B et C en catégorie A et B évoquée supra. Le transfert progressif des missions de la DSPRS justifie l’absence de recrutement. 5 - Coûts moyens prévisionnels
 
 <!-- tableau id=p078-t650 pages=78 -->
-5 – 1 - Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
+- **Titre** : 5 – 1 - Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
 
 |  | Catégorie 21 Rémunération et indemnités (1) | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (2) | Coût moyen per capita 2009 | Coût moyen hors pensions per capita 2009 | Rappel du coût moyen hors pensions per capita du RAP 2007 (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2452,7 +2362,7 @@ Il est prévu des sorties nettement supérieures aux entrées. Cette évolution 
 <!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 79 -->
 
 <!-- tableau id=p079-t131 pages=79 -->
-5 – 2 - Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
+- **Titre** : 5 – 2 - Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
 
 |  | Recrutements › Coût moyen per capita cat. 21 (1) | Recrutements › Coût HP et hors cat. 23 (2) | Sorties définitives › Coût moyen per capita cat.21 (1) | Sorties définitives › Coût HP et hors cat. 23 (2) |
 | --- | --- | --- | --- | --- |
@@ -2468,10 +2378,8 @@ Il est prévu des sorties nettement supérieures aux entrées. Cette évolution 
 
 Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT négatif (effet de noria, évalué sur la prévision de sorties définitives avec l’hypothèse d’un remplacement intégral) à – 272 M€. La ventilation par programme a été réalisée au prorata de la masse salariale de chaque catégorie de personnels (civils et militaires). Pour le programme 169, Mémoire, reconnaissance et réparation en faveur du monde combattant, l’impact du GVT est nul, le GVT positif (+ 0,44 M€) compensant strictement le GVT négatif (- 0,44 M€) en raison de la présence de civils uniquement.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p079-t396 pages=79 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2486,10 +2394,8 @@ Le programme 169 regroupe le personnel de la direction des statuts, des pensions
 
 ### ÉLÉMENTS SALARIAUX
 
-### 1 - Mesures générales
-
 <!-- tableau id=p079-t624 pages=79 -->
-1 - Mesures générales
+- **Titre** : 1 - Mesures générales
 
 | Mesures générales | Prévision 2009 |
 | --- | --- |
@@ -2508,7 +2414,7 @@ Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point foncti
 ### 2 - Mesures catégorielles
 
 <!-- tableau id=p080-t153 pages=80 -->
-2.1 - Mesures statutaires
+- **Titre** : 2.1 - Mesures statutaires
 
 | Mesures catégorielles liées aux évolutions statutaires (Personnel civil) | Prévision 2009 |
 | --- | --- |
@@ -2533,10 +2439,8 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
-### 1- Cotisations au CAS Pensions
-
 <!-- tableau id=p080-t617 pages=80 -->
-1- Cotisations au CAS Pensions
+- **Titre** : 1- Cotisations au CAS Pensions
 
 |  | Réalisation 2007 (1) | Prévision PAP 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2641,7 +2545,7 @@ Dette viagère (action 1)
 84 %
 
 <!-- tableau id=p082-t534 pages=82 -->
-Evolution des effectifs des P MI et des RC de 1997 à 2009 (au 1er janvier)
+- **Titre** : Evolution des effectifs des P MI et des RC de 1997 à 2009 (au 1er janvier)
 
 |  |
 | --- |
@@ -2651,7 +2555,7 @@ Evolution des effectifs des P MI et des RC de 1997 à 2009 (au 1er janvier)
 0
 
 <!-- tableau id=p082-t697 pages=82 -->
-Effectifs RC Effectifs PMI
+- **Titre** : Effectifs RC Effectifs PMI
 
 | Année | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2728,7 +2632,7 @@ Les informations relatives à l'indicateur bureautique sont fournies dans le PAP
 |  |  |  |  |  |  |  | (11) = (8) - (9) - (10) |
 |  |  |  |  |  |  |  | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 85 -->
@@ -2736,10 +2640,8 @@ Les informations relatives à l'indicateur bureautique sont fournies dans le PAP
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Administration de la dette viagère
-
 <!-- tableau id=p085-t207 pages=85 -->
-ACTION n° 01 : Administration de  la dette viagère
+- **Titre** : ACTION n° 01 : Administration de  la dette viagère
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2749,10 +2651,8 @@ ACTION n° 01 : Administration de  la dette viagère
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p085-t343 pages=85 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2769,10 +2669,8 @@ La sous-action 10 recouvre les dépenses relatives au paiement des pensions mili
 
 ### DEPENSES D’INTERVENTION
 
-### TRANSFERT AUX MENAGES (CATÉGORIE 61)
-
 <!-- tableau id=p085-t563 pages=85 -->
-TRANSFERT AUX MENAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MENAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2786,7 +2684,7 @@ Les prévisions reposent sur une diminution des effectifs des pensionnés, estim
 <!-- entete-page: 86 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p086-t143 pages=86 -->
-Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de la guerre : (consommation et nombre de pensionnés prévisionnels pour 2008 et 2009)
+- **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de la guerre : (consommation et nombre de pensionnés prévisionnels pour 2008 et 2009)
 
 | Année | LFI (PLF en 2008) | Evolution crédits ouverts LFI par rapport à n-1 (en %) | Crédits consommés | Evolution crédits consommés par rapport à n-1 (en %) | Nombre de pensionnés | Evolution effectifs (en %) | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2813,10 +2711,8 @@ Diminution de 46 M€ pour tenir compte de la diminution du nombre de bénéfici
 
 ### DÉPENSES D’INTERVENTION
 
-### TRANSFERT AUX MENAGES (CATÉGORIE 61)
-
 <!-- tableau id=p086-t574 pages=86 -->
-TRANSFERT AUX MENAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MENAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2830,7 +2726,7 @@ L'année 2007 a été marquée par l'arrivée à l'âge de 65 ans des appelés d
 <!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 87 -->
 
 <!-- tableau id=p087-t143 pages=87 -->
-Évolution des effectifs et des crédits consacrés à la retraite du combattant: (consommation et nombre de pensionnés prévisionnels pour 2008 et 2009)
+- **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant: (consommation et nombre de pensionnés prévisionnels pour 2008 et 2009)
 
 | Année | LFI (PLF en 2008) | Evolution en % | Crédits consommés | Evolution en % | Effectif au 31 décembre | Evolution en % | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2847,10 +2743,8 @@ L'année 2007 a été marquée par l'arrivée à l'âge de 65 ans des appelés d
 
 Les coûts unitaires sont obtenus en divisant les crédits consommés par les effectifs moyens de l'année (moyenne sur deux ans). COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 1
-
 <!-- tableau id=p087-t372 pages=87 -->
-SYNTHESE ACTION 1
+- **Titre** : SYNTHESE ACTION 1
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2871,7 +2765,7 @@ AU TITRE DES EXERCICES ANTÉRIEURS A 2009
 <!-- /tableau -->
 
 <!-- tableau id=p087-t685 pages=87 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total Paiements associés | 2 636 000 000 2009 2010 2011 Après 2011 Total | 2 636 000 000 2009 2010 2011 Après 2011 Total | 2 636 000 000 2009 2010 2011 Après 2011 Total | 2 636 000 000 2009 2010 2011 Après 2011 Total | 2 636 000 000 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2881,10 +2775,8 @@ AU TITRE DE L’EXERCICE 2009
 <!-- p. 88 -->
 <!-- entete-page: 88 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 02 : Gestion des droits liés aux pensions militaires d’invalidité
-
 <!-- tableau id=p088-t151 pages=88 -->
-ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidité
+- **Titre** : ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2894,10 +2786,8 @@ ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidit�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p088-t286 pages=88 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2914,10 +2804,8 @@ L'article L.115 du Code des pensions militaires d’invalidité et des victimes 
 
 ### DÉPENSES D’INTERVENTION
 
-### TRANSFERT AUX MENAGES (CATÉGORIE 61)
-
 <!-- tableau id=p088-t516 pages=88 -->
-TRANSFERT AUX MENAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MENAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2928,7 +2816,7 @@ TRANSFERT AUX MENAGES (CATÉGORIE 61)
 Pour suivre l'évolution des coûts de santé, la dotation prend en compte une revalorisation de 4% en 2008 traduite dans le ratio, qui s'établit à 853 € la même année. A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT Évolution des effectifs et des crédits consacrés aux soins médicaux gratuits et au suivi sanitaire des anciens militaires
 
 <!-- tableau id=p088-t679 pages=88 -->
-( * consommation prévisionnelle pour 2008 et 2009, nombre de bénéficiaires prévisionnels pour 2009)
+- **Titre** : ( * consommation prévisionnelle pour 2008 et 2009, nombre de bénéficiaires prévisionnels pour 2009)
 
 | Année | LFI (PLF en 2008) | Evolution en % | Crédits consommés | Evolution en % | Effectif au 31 décembre N-1 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2956,10 +2844,8 @@ L'article L. 128 du CPMIVG dispose que les invalides pensionnés au titre du cod
 
 ### DEPENSES D’INTERVENTION
 
-### TRANSFERT AUX MENAGES (CATÉGORIE 61)
-
 <!-- tableau id=p089-t330 pages=89 -->
-TRANSFERT AUX MENAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MENAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2986,7 +2872,7 @@ Les directions interdépartementales des anciens combattants et, à l'étranger,
 Le CERAH est financé également par des attributions de produits résultant de son activité. Celles-ci concernent le produit des cessions de travaux d'études ou de recherche et de résultats d'essais, des concessions de licences ou des cessions de droits de propriété industrielle, et la rémunération d'actions de formation. Pour 2009 elles sont estimées à 350 000 €. Evolution des crédits consacrés à l'appareillage des mutilés (y compris les crédits dédiés au CERAH)
 
 <!-- tableau id=p090-t200 pages=90 -->
-(Consommation prévisionnelle pour 2008 et 2009)
+- **Titre** : (Consommation prévisionnelle pour 2008 et 2009)
 
 | Année | LFI (PLF en 2008) | Evolution en % | Crédits consommés | Evolution en % |
 | --- | --- | --- | --- | --- |
@@ -2998,7 +2884,7 @@ Le CERAH est financé également par des attributions de produits résultant de 
 | 2008 | 9 775 000 | 0,0% | 9 975 000* | 15,45% |
 | 2009 | 9 525 000 | -2,6 | 9 525 000* | -4,50% |
 
-* : prévision
+- **Note** : * : prévision
 <!-- /tableau -->
 
 ### SOUS-ACTION n° 22 : Remboursement des réductions de transport
@@ -3011,10 +2897,8 @@ Reconduction de la dotation de 2008.
 
 ### DÉPENSES D’INTERVENTION
 
-### TRANSFERT AUX MENAGES (CATÉGORIE 61)
-
 <!-- tableau id=p090-t488 pages=90 -->
-TRANSFERT AUX MENAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MENAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3025,7 +2909,7 @@ TRANSFERT AUX MENAGES (CATÉGORIE 61)
 Les réductions accordées par la SNCF représentent 50 % ou 75 % des tarifs de transport du réseau. Les bénéficiaires potentiels, pensionnés d'Afrique du Nord, victimes civiles de guerre, réformés pensionnés hors guerre, doivent être pensionnés au moins à 25 % et être titulaires d'une carte d'invalidité délivrée par l'ONAC. La reconduction des crédits permet de prendre en compte l'augmentation des coûts de transport. A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
 
 <!-- tableau id=p090-t668 pages=90 -->
-(consommations prévisionnelles pour 2008 et 2009, effectifs prévisionnels pour 2009)
+- **Titre** : (consommations prévisionnelles pour 2008 et 2009, effectifs prévisionnels pour 2009)
 
 | Année | LFI (PLF en 2008) | Evolution en % | Crédits consommés | Evolution en % | Effectif au 31 décembre N-1 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3051,10 +2935,8 @@ Diminution de la dotation budgétaire de 8,132 M€ pour tenir compte de la bais
 
 ### DÉPENSES D’INTERVENTION
 
-### TRANSFERT AUX MENAGES (CATÉGORIE 61)
-
 <!-- tableau id=p091-t333 pages=91 -->
-TRANSFERT AUX MENAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MENAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3065,7 +2947,7 @@ TRANSFERT AUX MENAGES (CATÉGORIE 61)
 La situation déficitaire des exercices précédents ayant été apurée, la dotation de cette sous-action enregistre une diminution de ses crédits de 8,132 M€ en relation directe avec la diminution des effectifs. A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
 
 <!-- tableau id=p091-t491 pages=91 -->
-(consommation et nombre de bénéficiaires prévisionnels pour 2008 et 2009)
+- **Titre** : (consommation et nombre de bénéficiaires prévisionnels pour 2008 et 2009)
 
 | Année | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3078,14 +2960,12 @@ La situation déficitaire des exercices précédents ayant été apurée, la dot
 | Evolution | 7,94% | -8,04% | 8,51% | -9,36% | 3,47% | -19,50% | 17,70 |
 | Effectifs (n-1) | 33 074 | 30 335 | 28 268 | 25 758 | 23 338 | 20 200 | 19 000 |
 | Evolution | -4,74% | -8,28% | -6,81% | -8,88% | -9,40% | -13,45% | -5,94% |
+
+- **Note** : L'effectif au 31 décembre 2007 n'est pas encore connu. Le nombre de 20 200 est une estimation. * : prévision COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
-NB : L'effectif au 31 décembre 2007 n'est pas encore connu. Le nombre de 20 200 est une estimation. * : prévision COÛTS SYNTHÉTIQUES
-
-### SYNTHÈSE ACTION 2
-
 <!-- tableau id=p091-t729 pages=91 -->
-SYNTHÈSE ACTION 2
+- **Titre** : SYNTHÈSE ACTION 2
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3109,17 +2989,15 @@ AU TITRE DES EXERCICES ANTÉRIEURS A 2009 Reste à payer fin 2007 *
 <!-- /tableau -->
 
 <!-- tableau id=p092-t352 pages=92 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total Paiements associés | 246 580 000 2009 2010 2011 Après 2011 Total | 246 580 000 2009 2010 2011 Après 2011 Total | 246 580 000 2009 2010 2011 Après 2011 Total | 246 580 000 2009 2010 2011 Après 2011 Total | 246 580 000 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 246 580 000 | 0 | 0 | 0 | 246 580 000 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Solidarité
-
 <!-- tableau id=p092-t474 pages=92 -->
-ACTION n° 03 : Solidarité
+- **Titre** : ACTION n° 03 : Solidarité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3129,20 +3007,16 @@ ACTION n° 03 : Solidarité
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p092-t613 pages=92 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Subventions pour charges de service public | 50 922 119 | 50 922 119 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p092-t700 pages=92 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3167,10 +3041,8 @@ Diminution de la dotation de 1,790 M€ pour tenir compte de la baisse des effec
 
 ### DÉPENSES D'INTERVENTION
 
-### TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
-
 <!-- tableau id=p093-t396 pages=93 -->
-TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio mensuel (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3183,7 +3055,7 @@ TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
 Les crédits du fonds de solidarité sont en diminution de 1,790 M€, soit de près de 81,36 %, compte tenu des sorties prévisibles du dispositif. En effet, l’âge des allocataires s’échelonne de 63 à 65 ans, une très large majorité (82%) des allocataires de l’APR ayant 64 ans, 10 % ayant 63 ans et 8% ayant 65 ans. Les derniers bénéficiaires quitteront le dispositif en 2010. A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT. Évolution des effectifs et des crédits consacrés au fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine
 
 <!-- tableau id=p093-t622 pages=93 -->
-(consommation et nombre de bénéficiaires prévisionnels pour 2008 et 2009)
+- **Titre** : (consommation et nombre de bénéficiaires prévisionnels pour 2008 et 2009)
 
 | Année | LFI (PLF en 2008) | Evolution en % | Crédits consommés | Evolution en % | Effectif au 31 décembre | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3211,10 +3083,8 @@ Augmentation de la dotation budgétaire de 15 525 000 €.
 
 ### DÉPENSES D'INTERVENTION
 
-### TRANSFERT AUX MENAGES (CATÉGORIE 61)
-
 <!-- tableau id=p094-t268 pages=94 -->
-TRANSFERT AUX MENAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MENAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3225,7 +3095,7 @@ TRANSFERT AUX MENAGES (CATÉGORIE 61)
 Les titulaires de la carte du combattant ou du titre de reconnaissance de la Nation ont la possibilité d'adhérer à un dispositif particulier de rente viagère mutualiste. Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d'un plafond fixé par la loi de finances, au bénéfice d'une majoration spécifique variable selon l'âge et le délai de souscription (entre 12,5 % et 60 %) après la date de délivrance de la carte ou du titre. Le plafond donnant lieu à majoration de la retraite mutualiste du combattant est fixé à 125 points d'indice des pensions militaires d'invalidité, soit 1 672,5 €  au 1er janvier 2008. Les mutuelles et les sociétés mutualistes versent les majorations aux souscripteurs et sont remboursées l'année suivante par l'État. La prévision 2009 repose en conséquence sur les montants prévisionnels qui seront servis en 2008 par les organismes débiteurs. Le projet de loi de finances pour 2009 prévoit une augmentation de 15,525 M€ (soit + 6,86 %) au titre des majorations de rentes mutualistes. Cette dotation prend en compte l'entrée dans le dispositif de nouveaux bénéficiaires issus de la quatrième génération du feu. A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT. Évolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
 
 <!-- tableau id=p094-t554 pages=94 -->
-(consommation et nombre de bénéficiaires prévisionnels pour 2008 et 2009)
+- **Titre** : (consommation et nombre de bénéficiaires prévisionnels pour 2008 et 2009)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3253,10 +3123,8 @@ Reconduction de la dotation 2008.
 
 ### DÉPENSES D'INTERVENTION
 
-### TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
-
 <!-- tableau id=p095-t162 pages=95 -->
-TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
+- **Titre** : TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3280,10 +3148,8 @@ Diminution des crédits budgétaires de 35 224 € pour tenir compte de la baiss
 
 ### DÉPENSES D'INTERVENTION
 
-### TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
-
 <!-- tableau id=p095-t493 pages=95 -->
-TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3314,10 +3180,8 @@ Augmentation de la dotation 2009 de 500 000 €.
 
 ### DÉPENSES D'INTERVENTION
 
-### TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
-
 <!-- tableau id=p096-t309 pages=96 -->
-TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERT AUX MÉNAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3348,7 +3212,7 @@ La subvention attribuée à l’Office national des anciens combattants et victi
 <!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 97 -->
 
 <!-- tableau id=p097-t164 pages=97 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT.
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante : NEANT.
 
 | Année | Nombre de veuves aidées | Montant des dépenses (en M€) |
 | --- | --- | --- |
@@ -3371,10 +3235,8 @@ Augmentation de la subvention de 1,33 M€.
 
 ### DÉPENSES DE FONCTIONNEMENT
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
-
 <!-- tableau id=p097-t446 pages=97 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3403,10 +3265,8 @@ Cette sous-action finance la subvention pour charges de service public allouée 
 
 ### DÉPENSES DE FONCTIONNEMENT
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
-
 <!-- tableau id=p098-t162 pages=98 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3421,10 +3281,8 @@ La subvention globale pour charges de service public attribuée à l'Institution
 
 - Subvention d'investissement : La subvention d'investissement est destinée à financer les travaux de sécurité de l'Institution nationale des Invalides. La dotation 2009 permettra la poursuite des travaux. COÛTS SYNTHÉTIQUES
 
-### SYNTHÈSE ACTION 3
-
 <!-- tableau id=p098-t469 pages=98 -->
-SYNTHÈSE ACTION 3
+- **Titre** : SYNTHÈSE ACTION 3
 
 | Attributs/Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3441,7 +3299,7 @@ AU TITRE DES EXERCICES ANTÉRIEURS A 2009 Reste à payer fin 2007 *
 Total 701 000
 
 <!-- tableau id=p098-t666 pages=98 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3451,7 +3309,7 @@ Total 701 000
 Engagements 2008
 
 <!-- tableau id=p098-t740 pages=98 -->
-Total 298 585 106
+- **Titre** : Total 298 585 106
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3469,10 +3327,8 @@ Le décalage constaté entre engagements 2008 et paiements associés résulte de
 | Total | 312 892 119 | 0 | 0 | 0 | 312 892 119 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Entretien des lieux de mémoire
-
 <!-- tableau id=p099-t302 pages=99 -->
-ACTION n° 04 : Entretien des lieux de mémoire
+- **Titre** : ACTION n° 04 : Entretien des lieux de mémoire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3484,10 +3340,8 @@ ACTION n° 04 : Entretien des lieux de mémoire
 
 Les effectifs concourant à la mise en œuvre de cette action sont détaillés dans la justification des dépenses de personnel. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p099-t522 pages=99 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3505,10 +3359,8 @@ Les crédits de l'action 4 recouvrent l'ensemble des dépenses opérationnelles 
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p100-t153 pages=100 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3525,10 +3377,8 @@ Les crédits de l'action 4 recouvrent l'ensemble des dépenses opérationnelles 
 
 Les crédits liés à l'homme représentent 12,9 % des dépenses de l'action 4. Les dépenses de 2008 sont globalement reconduites, sous réserve d'une majoration de crédits de 3 000 € au titre des transports et frais de déplacement. Les dépenses liées à l'entretien du personnel représentent 30,48 % des dépenses liées à l'homme. Hors frais de déplacement, la formation reste, avec un taux de 22 % des dépenses liées à l'homme, le 2ème poste de dépenses de cette catégorie de coûts. Le nombre de personnes à former est de 218. La rubrique "habillement" concerne les vêtements et les chaussures de sécurité des agents d'entretien des nécropoles et des Hauts-lieux de mémoire, en France et à l'étranger. La diminution du coût unitaire provient de l'intégration dans le périmètre du volume d'unité d'œuvre des agents d'entretien recrutés localement à l'étranger. Les dépenses de télématique, informatique et bureautique ne concernent que les agents affectés dans les directions interdépartementales et les services d'Afrique du Nord, y compris les agents de recrutement local. A l'étranger, sauf exception, ces dépenses sont prises en charge par les ambassades. Les transports et déplacements constituent le poste de dépenses le plus important des dépenses liées à l'homme puisqu'il représente 31,53 % de ces dépenses. Il fait l'objet d'une augmentation de 3 000 €, en corrélation avec l'accroissement de l'activité liée à la majoration de crédits prévue sur le poste d'entretien des sépultures de guerre et Hauts-lieux (cf. autres crédits de fonctionnement ci-dessous).
 
-### 2. Crédits liés à la structure
-
 <!-- tableau id=p100-t615 pages=100 -->
-\2. Crédits liés à la structure
+- **Titre** : 2. Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3542,10 +3392,8 @@ Les coûts d'infrastructure de l'action 4 représentent 3,40 % de l'action 4. Il
 <!-- p. 101 -->
 <!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 101 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p101-t131 pages=101 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3586,10 +3434,8 @@ Il s'agit des fonds de concours et attributions de produits suivants :
 
 -"Produit des cessions de biens mobiliers (programme 169)" dont les rattachements prévisionnels sont de 1 500 € en 2009.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p102-t285 pages=102 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3598,10 +3444,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Une dotation de titre 5 est créée en 2009. Elle s'élève à 110 000 €. Elle a pour objet notamment de financer l'achat de gros matériels et véhicules d'entretien non externalisés tels que des camions ou tracteurs.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p102-t407 pages=102 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3610,10 +3454,8 @@ DÉPENSES D’INTERVENTION
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 04
-
 <!-- tableau id=p102-t532 pages=102 -->
-SYNTHESE ACTION 04
+- **Titre** : SYNTHESE ACTION 04
 
 | Attributs/Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3630,7 +3472,7 @@ AU TITRE DES EXERCICES ANTÉRIEURS A 2009 Reste à payer fin 2007 *
 Total 0
 
 <!-- tableau id=p102-t741 pages=102-103 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3646,17 +3488,15 @@ AU TITRE DE L’EXERCICE 2009
 Engagements 2009
 
 <!-- tableau id=p103-t227 pages=103 -->
-Total
+- **Titre** : Total
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 2 477 000 | 0 | 0 | 0 | 2 477 000 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Soutien
-
 <!-- tableau id=p103-t314 pages=103 -->
-ACTION n° 05 : Soutien
+- **Titre** : ACTION n° 05 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3668,10 +3508,8 @@ ACTION n° 05 : Soutien
 
 Les effectifs concourant à la mise en œuvre de cette action sont détaillés dans la justification des dépenses de personnel. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p103-t534 pages=103 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3693,10 +3531,8 @@ Les dépenses de fonctionnement de l'action 5 s'élèvent pour 2009 à 4 560 000
 <!-- p. 104 -->
 <!-- entete-page: 104 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p104-t131 pages=104 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3736,10 +3572,8 @@ Les crédits de structure représentent près de la moitié (49,7 %) des crédit
 <!-- p. 105 -->
 <!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 105 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p105-t131 pages=105 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3768,10 +3602,8 @@ Deux fonds de concours alimentent les autres crédits de fonctionnement de l’a
 
 -"produit des cessions de biens mobiliers (programme 169)" dont les rattachements prévisionnels sont de 8 500 € en 2009.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p105-t711 pages=105 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3785,10 +3617,8 @@ Une dotation de titre 5 est créée en 2009. Elle s'élève à 10 000 €. Elle 
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 05
-
 <!-- tableau id=p106-t187 pages=106 -->
-SYNTHESE ACTION 05
+- **Titre** : SYNTHESE ACTION 05
 
 | Attributs/Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3811,7 +3641,7 @@ AU TITRE DES EXERCICES ANTÉRIEURS A 2009 Reste à payer fin 2007 *
 <!-- /tableau -->
 
 <!-- tableau id=p106-t538 pages=106 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total Paiements associés | 4 621 000 2009 2010 2011 Après 2011 Total | 4 621 000 2009 2010 2011 Après 2011 Total | 4 621 000 2009 2010 2011 Après 2011 Total | 4 621 000 2009 2010 2011 Après 2011 Total | 4 621 000 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3823,10 +3653,8 @@ AU TITRE DE L’EXERCICE 2009
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p107-t221 pages=107 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3841,7 +3669,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p107-t427 pages=107 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3852,7 +3680,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 1 128 | 1 113 |
 | dont hors plafond d'emplois opérateurs |  |  |  |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. L'Office national des anciens combattants et victimes de guerre (ONAC) engage à partir de 2009 une phase de réduction de ses effectifs : à périmètre constant des missions exercées (c'est-à-dire hors transfert futur - prévu dans le cadre de la revue générale des politiques publiques - des missions de la DSPRS), il doit réduire ses effectifs à hauteur de 150 ETP sur la période 2009-2013. Le calendrier d'évolution pluriannuelle de ses effectifs sera précisé dans le deuxième contrat d'objectifs et de moyen de l'établissement, en cours d'élaboration. La baisse des effectifs prévisionnels à l'Institution nationale des Invalides (INI) (-2 ETP: médecins anesthésistes) fait suite à la décision, prise en 2007, de fermer le bloc opératoire.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. L'Office national des anciens combattants et victimes de guerre (ONAC) engage à partir de 2009 une phase de réduction de ses effectifs : à périmètre constant des missions exercées (c'est-à-dire hors transfert futur - prévu dans le cadre de la revue générale des politiques publiques - des missions de la DSPRS), il doit réduire ses effectifs à hauteur de 150 ETP sur la période 2009-2013. Le calendrier d'évolution pluriannuelle de ses effectifs sera précisé dans le deuxième contrat d'objectifs et de moyen de l'établissement, en cours d'élaboration. La baisse des effectifs prévisionnels à l'Institution nationale des Invalides (INI) (-2 ETP: médecins anesthésistes) fait suite à la décision, prise en 2007, de fermer le bloc opératoire.
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -3860,10 +3688,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p108-t165 pages=108 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3898,10 +3724,9 @@ La tutelle de l'ONAC est assurée par le ministère de la défense. Le contrat d
 
 Cet opérateur est financé par le programme 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant », action 3, sous-actions 34 (transferts au titre de l’action sociale en faveur du monde combattant) et 35 (subvention pour charges de service public). Il est également mentionné qu’en vertu des décrets instituant les trois dispositifs d’indemnisations retracés au sein du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale », l’ONAC assure le paiement de ces indemnisations et bénéficie de crédits mis à disposition par l’État au titre de ressources affectées.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p110-t256 pages=110 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p110-t256 pages=110 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3914,7 +3739,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p110-t422 pages=110 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3934,7 +3759,7 @@ Compte de résultat (En milliers d’euros)
 <!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 111 -->
 
 <!-- tableau id=p111-t131 pages=111 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3946,10 +3771,8 @@ Tableau de financement abrégé (En milliers d’euros)
 | Apport au fonds de roulement |  |  | Prélèvement sur le fonds de roulement | 2 711 | 6 579 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p111-t289 pages=111 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3957,7 +3780,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Emplois (ETP) rémunérés par l'opérateur |  | 723 | 710 |
 | dont emplois sous plafond opérateurs |  | 723 | 710 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Les prévisions correspondent aux plafonds d'emplois soumis au vote du conseil d'administration de l'opérateur pour les services central et départementaux, emplois rémunérés sur des crédits pour charges de service publics (710 ETP en prévision 2009). N’apparaissent pas les effectifs des établissements (écoles de reconversion et des maisons de retraite : 781 ETP en prévision 2009), érigés en budgets annexes et rémunérés à partir de financements conventionnés mis en place par les partenaires locaux (DDASS et conseils généraux).
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Les prévisions correspondent aux plafonds d'emplois soumis au vote du conseil d'administration de l'opérateur pour les services central et départementaux, emplois rémunérés sur des crédits pour charges de service publics (710 ETP en prévision 2009). N’apparaissent pas les effectifs des établissements (écoles de reconversion et des maisons de retraite : 781 ETP en prévision 2009), érigés en budgets annexes et rémunérés à partir de financements conventionnés mis en place par les partenaires locaux (DDASS et conseils généraux).
 <!-- /tableau -->
 
 <!-- p. 112 -->
@@ -4038,10 +3861,8 @@ SECONDE GUERRE MONDIALE
 <!-- p. 113 -->
 <!-- entete-page: PLF 2009 Mémoire, reconnaissance et réparation en faveur du monde combattant ANALYSE DES COÛTS Programme n° 169 113 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p113-t171 pages=113 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4149,10 +3970,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p119-t254 pages=119 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4161,10 +3980,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 | Totaux |  | 1 900 000 | 1 200 000 | 104 300 000 | 107 400 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p119-t432 pages=119 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4178,10 +3995,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p120-t255 pages=120 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4190,10 +4005,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 | Totaux |  | 2 590 000 | 289 910 | 138 899 693 | 141 779 603 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p120-t433 pages=120 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4205,10 +4018,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 121 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p121-t237 pages=121 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4228,10 +4039,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p122-t236 pages=122 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4292,7 +4101,7 @@ Après instruction des demandes par la Commission pour l’indemnisation des vic
 ### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français) après émission de la recommandation
 
 <!-- tableau id=p125-t460 pages=125 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4309,7 +4118,7 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne so
 ### INDICATEUR 1.2 : Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (non résidents) après émission de la recommandation
 
 <!-- tableau id=p126-t156 pages=126 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4325,10 +4134,8 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne so
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p127-t221 pages=127 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4337,10 +4144,8 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne so
 | Totaux |  | 1 900 000 | 105 500 000 | 107 400 000 | 1 900 000 | 104 900 000 | 106 800 000 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p127-t415 pages=127 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4372,7 +4177,7 @@ Le programme 158 comprend 37 ETPT dont 9 agents titulaires et 28 agents contract
 <!-- /tableau -->
 
 <!-- tableau id=p128-t283 pages=128 -->
-Ancienneté moyenne dans la catégorie :
+- **Titre** : Ancienneté moyenne dans la catégorie :
 
 | A+ | A | B | C | Contractuels |
 | --- | --- | --- | --- | --- |
@@ -4380,7 +4185,7 @@ Ancienneté moyenne dans la catégorie :
 <!-- /tableau -->
 
 <!-- tableau id=p128-t360 pages=128 -->
-Coûts moyens en euros :
+- **Titre** : Coûts moyens en euros :
 
 |  | A+ | A | B | C | Contractuels |
 | --- | --- | --- | --- | --- | --- |
@@ -4391,10 +4196,8 @@ Coûts moyens en euros :
 
 Coûts calculés sur les données statistiques observées les années précédentes. Entrées et sorties : 6 CDD viendront à échéance dans le courant de l’année 2009. Ils devraient, en partie, être remplacés par des agents titulaires afin d’éviter que le nombre d’agents contractuels devant bénéficier d’un accompagnement à la réinsertion ne soit trop élevé lorsque la commission aura achevé ses travaux. GVT positif : non significatif GVT négatif : non significatif
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p128-t649 pages=128 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -4424,10 +4227,8 @@ Les prestations sociales sont budgétées pour un montant de 10 569 €. La gest
 <!-- p. 130 -->
 <!-- entete-page: 130 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p130-t170 pages=130 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4465,10 +4266,8 @@ non couverts par des paiements au 31/12/2007
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
-
 <!-- tableau id=p131-t219 pages=131 -->
-ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
+- **Titre** : ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4479,7 +4278,7 @@ ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes d
 ### EFFECTIFS
 
 <!-- tableau id=p131-t356 pages=131 -->
-Cette action regroupe les effectifs de la CIVS. Le plafond d’emplois demandé en 2008 est de 37, répartis en 9 titulaires et 28 contractuels.
+- **Titre** : Cette action regroupe les effectifs de la CIVS. Le plafond d’emplois demandé en 2008 est de 37, répartis en 9 titulaires et 28 contractuels.
 
 | Catégorie | A+ | A | B | C | Contractuels |
 | --- | --- | --- | --- | --- | --- |
@@ -4488,10 +4287,8 @@ Cette action regroupe les effectifs de la CIVS. Le plafond d’emplois demandé 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p131-t494 pages=131 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4544,10 +4341,8 @@ Les crédits de fonctionnement de l’antenne de la CIVS à Berlin comprennent n
 | TOTAL | 65 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p132-t624 pages=132 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4559,10 +4354,8 @@ Les crédits demandés au titre de l’exercice 2009 sont inférieurs de 38,23 %
 <!-- p. 133 -->
 <!-- entete-page: PLF 2009 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 133 -->
 
-### Justification des éléments de la dépense par nature (en AE = CP)
-
 <!-- tableau id=p133-t139 pages=133 -->
-Justification des éléments de la dépense par nature (en AE = CP)
+- **Titre** : Justification des éléments de la dépense par nature (en AE = CP)
 
 | Catégorie de coûts | Destination | Crédits demandés | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -4583,10 +4376,8 @@ La dernière fraction du protocole transactionnel conclu entre l’Etat françai
 <!-- p. 134 -->
 <!-- entete-page: 134 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
-
 <!-- tableau id=p134-t151 pages=134 -->
-ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
+- **Titre** : ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4596,10 +4387,8 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p134-t286 pages=134 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4681,10 +4470,8 @@ FAVEUR DU MONDE COMBATTANT
 <!-- p. 136 -->
 <!-- entete-page: 136 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 ANALYSE DES COÛTS PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p136-t171 pages=136 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

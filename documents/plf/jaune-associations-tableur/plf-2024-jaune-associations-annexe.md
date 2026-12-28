@@ -57,7 +57,7 @@ Catégories juridiques
 Dernière mise à jour le 1er septembre 2022
 
 <!-- tableau id=p002-t004 feuille="Catégories juridiques" plage=A4:B264 -->
-Niveau III
+- **Titre** : Niveau III
 
 | Code | Libellé |
 | --- | --- |

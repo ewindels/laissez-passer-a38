@@ -169,7 +169,7 @@ Les principaux déterminants de cette forte progression sont les suivants :
 ##### Indicateur 1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM (P138)
 
 <!-- tableau id=p009-t481 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -181,7 +181,7 @@ Les principaux déterminants de cette forte progression sont les suivants :
 ##### Indicateur 2.1 : Taux d'insertion des volontaires du SMA en fin de contrat (P138)
 
 <!-- tableau id=p009-t683 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Les principaux déterminants de cette forte progression sont les suivants :
 ##### Indicateur 3.1 : Fluidité du parc de logements sociaux (P123)
 
 <!-- tableau id=p010-t178 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -394,7 +394,7 @@ L’indicateur compare la performance du dispositif ultramarin par rapport aux e
 #### 1.1 – Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p018-t425 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -449,7 +449,7 @@ L’action du SMA se caractérise par deux démarches complémentaires concouran
 #### 2.1 – Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p019-t667 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -508,7 +508,7 @@ Le SMA s’était fixé, comme objectif d’accueillir a minima 30 % de jeunes 
 #### 2.2 – Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p021-t188 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -547,10 +547,8 @@ Pour 2022 à 2025, les cibles d’insertion professionnelle des jeunes sont croi
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t263 pages=22 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -566,10 +564,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 197 873 288 | 53 247 074 | 30 647 500 | 1 476 346 579 | 1 758 114 441 | 35 000 000 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p022-t462 pages=22 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,10 +584,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 23 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Emploi outre-mer Programme n° 138 23 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p023-t226 pages=23 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -617,10 +611,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 1 823 449 035 | 20 000 000 | 1 800 908 612 | 20 000 000 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p023-t592 pages=23-24 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -676,10 +668,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2023, le montant pris en compte dans le total 2023 correspond au dernier chiffrage connu (montant 2022 ou 2021); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
-
-<!-- tableau id=p025-t415 pages=25 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+<!-- tableau id=p025-t415 pages=25 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
@@ -738,10 +729,8 @@ Le dispositif s’accompagne d’un volet en matière de fiscalité directe loca
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p028-t258 pages=28 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -754,10 +743,8 @@ Le dispositif s’accompagne d’un volet en matière de fiscalité directe loca
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### MESURES DE PÉRIMÈTRE
-
 <!-- tableau id=p028-t531 pages=28 -->
-MESURES DE PÉRIMÈTRE
+- **Titre** : MESURES DE PÉRIMÈTRE
 
 |  | T2 T2 Total T2 Hors Cas CAS pensions pensions | AE CP Hors T2 Hors T2 | Total AE Total CP |
 | --- | --- | --- | --- |
@@ -775,10 +762,9 @@ Ainsi, comme cela a été fait dès 2022 pour les exonérations ciblées du mini
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p029-t204 pages=29 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p029-t204 pages=29 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2022 (1) | Effet des mesures de périmètre pour 2023 (2) | Effet des mesures de transfert pour 2023 (3) | Effet des corrections techniques pour 2023 (4) | Impact des schémas d’emplois pour 2023 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2022 sur 2023 | dont impact des schémas d'emplois 2023 sur 2023 | Plafond demandé pour 2023 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -806,10 +792,9 @@ La correction technique des militaires (-4 ETPT) comprend :
 
 - une correction de +2,5 ETPT afin de prendre en compte l’extension en année pleine des cadres militaires affectés à Hao de 2022 sur 2023.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p029-t666 pages=29 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p029-t666 pages=29 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -842,10 +827,9 @@ Le projet SMA 2025+ se décline en 2023 en trois mesures nouvelles impactant le 
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p030-t538 pages=30 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p030-t538 pages=30 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2022 | PLF 2023 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -855,7 +839,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 5 744,00 | 6 049,00 | 0,00 | 0,00 | 131,00 | \+174,00 | \+101,00 | \+73,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p030-t669 pages=30 unite="(en ETP)" -->
+<!-- tableau id=p030-t669 pages=30 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2023 |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 43,00 |
@@ -879,10 +865,8 @@ La correction technique en services régionaux correspond à une correction de 
 
 Les volontaires stagiaires ne sont désormais plus suivis dans le schéma d’emplois, leur variation de 120  ETPT est inscrite dans la rubrique « correction technique » de la ligne « autres », ainsi que +15 ETPT afin de prendre en compte l’extension en année pleine de 2022 sur 2023 des volontaires d’Hao.
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p031-t374 pages=31 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -899,10 +883,8 @@ Le plafond d’emplois ministériel de la mission outre-mer correspond exclusive
 
 Le SMA n’accueillera pas d’apprentis en 2023.
 
-##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p031-t664 pages=31 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -920,23 +902,20 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 Compte-tenu de l’augmentation des effectifs gérés, le ratio est en baisse par rapport à 2022. Les effectifs consacrés à la gestion des ressources humaines (RH), à l’organisation de la formation et aux conditions de travail sont définis par des référentiels en organisation (REO) des formations militaires du SMA, bâtis sur les plafonds d’emplois en  ETPT autorisés dans la loi de finances.
 
 <!-- tableau id=p032-t202 pages=32 -->
-Il est précisé que le pilotage et la gestion des compétences RH sont effectués en majorité par le ministère des armées (direction des ressources humaines de l’armée de terre).
+- **Titre** : Il est précisé que le pilotage et la gestion des compétences RH sont effectués en majorité par le ministère des armées (direction des ressources humaines de l’armée de terre).
 
 | Effectifs inclus dans le plafond d’emplois › intégralement gérés | Effectifs inclus dans le plafond d’emplois › partiellement gérés (agents en détachement, en MAD) (1) | Effectifs hors plafond d’emplois › gérés pour un autre ministère | Effectifs hors plafond d’emplois › gérés pour des organismes autres que les ministères | Effectifs hors plafond d’emplois › gérés pour le ministère (CLD, CFA) (2) |
 | --- | --- | --- | --- | --- |
 | 81,20 % | 18,80 % | 0 % | 0 % | 0 % |
 
-(1) mise à disposition (MAD)
-
-(2) congé de longue durée (CLD), congé de fin d’activité (CFA)
+- **Note** : (1) mise à disposition (MAD)
+- **Note** : (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 <!-- /tableau -->
 
 Cet indicateur permet de singulariser la gestion et l’administration RH directement effectuées en régie par le SMA (engagés volontaires et volontaires du SMA) de celles partiellement et indirectement partagées avec le ministère des armées (cadres et personnel civil). Ces ratios sont plutôt stables par rapport à 2022.
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p032-t433 pages=32 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2022 | PLF 2023 |
 | --- | --- | --- |
@@ -970,10 +949,9 @@ La cotisation employeur au fond spécial des pensions des ouvriers des établiss
 
 Aucun crédit destiné à l’allocation d’aide au retour à l’emploi (ARE) n’est consommé sur ce programme car elle est portée par le programme 212 « Soutien de la politique de défense » du ministère des armées.
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p033-t317 pages=33 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p033-t317 pages=33 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -1023,10 +1001,8 @@ Les principaux facteurs d’évolution de la masse salariale en 2023 sont :
 
 - les autres variations telles que les « variations de prestations sociales et allocation diverses – catégorie 23 » pour 0,61 M€. Cette rubrique prend aussi en compte la variation de l’indemnité d’installation dans les DOM (+0,54 M€) ainsi que l’impact de la variation des effectifs de volontaires stagiaires (+0,81 M€) et la revalorisation indiciaire de ces derniers (+0,38 M€).
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p034-t314 pages=34 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1041,10 +1017,8 @@ Ces coûts moyens ont été déterminés à partir des restitutions de solde et 
 
 Pour des raisons d’emplois fonctionnels, le personnel qui entre et sort des formations du SMA détient en moyenne le même niveau de grade et d’ancienneté. Les coûts moyens d’entrée et de sortie sont donc identiques.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p034-t568 pages=34-35 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2023 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1102,7 +1076,7 @@ Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L�
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p036-t259 pages=36 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2022 › Autorisations d'engagement | Consommation au 31/12/2022 › Crédits de paiement | Prévision 2023 › Autorisations d'engagement | Prévision 2023 › Crédits de paiement | 2024 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,20 +1090,16 @@ Contrat de convergence et de transformation 2019-2022
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p037-t194 pages=37 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 50 055 123 | 0 | 1 650 076 516 | 1 641 850 183 | 46 168 579 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p037-t308 pages=37 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -1141,10 +1111,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux | 1 588 623 911 | 36 783 738 | 14 441 842 | 1 560 241 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p037-t538 pages=37 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -1164,10 +1132,8 @@ Les restes à payer attendus portent pour l’essentiel sur les opérations d’
 
 #### ACTION (80,6 %)
 
-#### 01 – Soutien aux entreprises
-
 <!-- tableau id=p038-t213 pages=38 -->
-01 – Soutien aux entreprises
+- **Titre** : 01 – Soutien aux entreprises
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1185,10 +1151,8 @@ Ces modifications visent à renforcer l’aide apportée aux entreprises les plu
 
 Une mesure de périmètre relative au « bandeau maladie » (correspondant à 6 points de cotisation employeur au titre de l’assurance maladie, pour les salaires de moins de 2,5 SMIC) vers la sécurité sociale pour un montant de 264,5  M€ est intégrée en 2023, sans modification du dispositif d’exonérations sur le fond.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t663 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1241,10 +1205,8 @@ Les montants alloués pour 2023 aux compensations des exonérations de charges s
 
 #### ACTION (17,9 %)
 
-#### 02 – Aide à l'insertion et à la qualification professionnelle
-
 <!-- tableau id=p040-t731 pages=40 -->
-02 – Aide à l'insertion et à la qualification professionnelle
+- **Titre** : 02 – Aide à l'insertion et à la qualification professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1302,10 +1264,8 @@ Par ailleurs, la participation au fonctionnement et à l’investissement de l�
 
 Enfin, le ministère chargé des outre-mer pilote également une politique publique en faveur de l’inclusion dans l’emploi des jeunes ultramarins, par des mesures spécifiques dans les collectivités du Pacifique.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t406 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1575,10 +1535,8 @@ Enfin, le ministère chargé des outre-mer et l’agence nationale de lutte cont
 
 #### ACTION (0,2 %)
 
-#### 03 – Pilotage des politiques des outre-mer
-
 <!-- tableau id=p050-t331 pages=50 -->
-03 – Pilotage des politiques des outre-mer
+- **Titre** : 03 – Pilotage des politiques des outre-mer
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1590,10 +1548,8 @@ Cette dotation de fonctionnement des services est inscrite au budget de la missi
 
 Le ministère de l’intérieur et des outre-mer prend en charge plusieurs catégories de dépenses (immobilières, personnels, fluides, développement de solutions numériques).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t565 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1623,10 +1579,8 @@ Ces données de thématiques diverses (exemples : population, éducation, condi
 
 #### ACTION (1,4 %)
 
-#### 04 – Financement de l'économie
-
 <!-- tableau id=p051-t395 pages=51 -->
-04 – Financement de l'économie
+- **Titre** : 04 – Financement de l'économie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1651,10 +1605,8 @@ Par ailleurs, une aide au fret spécifique aux entreprises situées en Guadeloup
 <!-- p. 52 -->
 <!-- entete-page: 52 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t156 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1721,10 +1673,8 @@ Le ministère chargé des outre-mer a impulsé une démarche de rapprochement de
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p055-t208 pages=55 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1740,10 +1690,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p055-t499 pages=55 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2022 › ETPT rémunérés par d’autres programme s (1) | LFI 2022 › ETPT rémunérés par ce programm e (1) | LFI 2022 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2022 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2022 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2023 › ETPT rémunérés par d’autres programme s (1) | PLF 2023 › ETPT rémunérés par ce programm e (1) | PLF 2023 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2023 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2023 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2023 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1756,10 +1704,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 56 -->
 <!-- entete-page: 56 Emploi outre-mer Programme n° 138 Justification au premier euro PLF 2023 -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p056-t140 pages=56 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -1839,10 +1785,9 @@ En effet, les missions actuelles de l’établissement n’ont pas été revues 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2023 Opérateurs Emploi outre-mer Programme n° 138 59 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p059-t178 pages=59 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p059-t178 pages=59 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1878,7 +1823,9 @@ La différence entre les transferts inscrits en LFI 22 et ceux inscrits au BI 22
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p060-t167 pages=60 unite="(en ETPT)" -->
+<!-- tableau id=p060-t167 pages=60 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 142 | 142 |
@@ -1974,7 +1921,7 @@ Pour apprécier l’atteinte de l’objectif, un nouveau sous-indicateur, prése
 #### 1.1 – Fluidité du parc de logements sociaux
 
 <!-- tableau id=p064-t660 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2031,7 +1978,7 @@ L’aménagement et le développement durable des territoires soutenu par ses ac
 #### 2.1 – Taux de réalisation des projets d'investissement du programme 123
 
 <!-- tableau id=p066-t194 pages=66 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2086,10 +2033,8 @@ La cible 2023 du taux d’avancement des projets financés par les contrats de c
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p067-t263 pages=67 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2113,10 +2058,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 2 106 585 | 1 187 559 | 904 186 526 | 907 480 670 | 431 500 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p067-t548 pages=67 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2143,10 +2086,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 68 -->
 <!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p068-t211 pages=68 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2168,10 +2109,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 855 762 670 | 431 500 | 716 519 083 | 431 500 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p068-t524 pages=68 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2214,10 +2153,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2023, le montant pris en compte dans le total 2023 correspond au dernier chiffrage connu (montant 2022 ou 2021); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (20)
-
-<!-- tableau id=p069-t425 pages=69-71 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (20)
+<!-- tableau id=p069-t425 pages=69-71 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (20)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
@@ -2250,10 +2188,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (20)
 <!-- p. 72 -->
 <!-- entete-page: 72 Conditions de vie outre-mer Programme n° 123 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
-
-<!-- tableau id=p072-t150 pages=72 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
+<!-- tableau id=p072-t150 pages=72 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
@@ -2265,10 +2202,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 | Total |  | 51 | 52 | 59 |
 <!-- /tableau -->
 
-##### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
-
-<!-- tableau id=p072-t574 pages=72-73 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
+<!-- tableau id=p072-t574 pages=72-73 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
@@ -2416,10 +2352,8 @@ Ces divers dispositifs sont destinés à ne pas faire peser une charge trop impo
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p078-t258 pages=78 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2436,10 +2370,8 @@ Ces divers dispositifs sont destinés à ne pas faire peser une charge trop impo
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p078-t587 pages=78 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2457,7 +2389,7 @@ TRANSFERTS EN CRÉDITS
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p079-t259 pages=79 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2022 › Autorisations d'engagement | Consommation au 31/12/2022 › Crédits de paiement | Prévision 2023 › Autorisations d'engagement | Prévision 2023 › Crédits de paiement | 2024 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2478,20 +2410,16 @@ Contrat de convergence et de transformation 2019-2022
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p080-t194 pages=80 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 1 936 911 208 | 0 | 885 676 228 | 735 592 664 | 1 955 676 475 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p080-t308 pages=80 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -2503,10 +2431,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux | 738 420 475 | 515 323 287 | 458 065 143 | 1 151 779 740 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p080-t538 pages=80 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -2521,7 +2447,7 @@ En effet, ainsi que cela a pu être constaté au cours des exercices antérieurs
 <!-- entete-page: PLF 2023 Justification au premier euro Conditions de vie outre-mer Programme n° 123 81 -->
 
 <!-- tableau id=p081-t146 pages=81 -->
-Les restes à payer inscrits au programme 123 « Conditions de vie outre-mer » se répartissent comme suit :
+- **Titre** : Les restes à payer inscrits au programme 123 « Conditions de vie outre-mer » se répartissent comme suit :
 
 | Action | Restes à payer à fin 2021 | Part dans le programme |
 | --- | --- | --- |
@@ -2555,10 +2481,8 @@ Les actions qui comptent le plus de restes à payer sont celles qui financent le
 
 #### ACTION (26,3 %)
 
-#### 01 – Logement
-
 <!-- tableau id=p082-t213 pages=82 -->
-01 – Logement
+- **Titre** : 01 – Logement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2628,10 +2552,8 @@ Les DROM se caractérisent par un double phénomène de prévalence de l’habit
 
 L’État est par conséquent particulièrement engagé dans la lutte contre l’habitat insalubre, dans le cadre des politiques d’accession à la propriété ou d’amélioration de l’habitat privé et la résorption des poches d’habitat illégal, notamment à travers des emprises foncières nécessaires à la réalisation de programmes d’infrastructures publiques et de logement.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p084-t242 pages=84 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2742,10 +2664,8 @@ Dans tous les cas, ce sont les conditions objectives d’insalubrité, de danger
 
 #### ACTION (23,3 %)
 
-#### 02 – Aménagement du territoire
-
 <!-- tableau id=p088-t201 pages=88 -->
-02 – Aménagement du territoire
+- **Titre** : 02 – Aménagement du territoire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2774,10 +2694,8 @@ b) d’autre part, le contrat de développement de la Nouvelle-Calédonie qui re
 <!-- p. 89 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Conditions de vie outre-mer Programme n° 123 89 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p089-t156 pages=89 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2975,10 +2893,8 @@ Les crédits inscrits en PLF 2023, soit 1,19 M€ en AE et 0,5 M€ en CP, vien
 
 #### ACTION (5,0 %)
 
-#### 03 – Continuité territoriale
-
 <!-- tableau id=p094-t717 pages=94 -->
-03 – Continuité territoriale
+- **Titre** : 03 – Continuité territoriale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3003,10 +2919,8 @@ Au-delà de la politique nationale de continuité territoriale, il peut s’avé
 
 Le dispositif d’aide a évolué en 2021 suite à une réflexion initiée par le ministère chargé des outre-mer. Notamment, les montants de l’aide à la continuité territoriale ont été révisés et la gradation de l’aide en fonction des ressources a été supprimée. Les aides à vocation funéraire (ACT obsèques et aide au transport de corps) ont été améliorées et le dispositif pour les cadres de Mayotte, un volet particulier du PME, a intégré des améliorations issues du retour d’expérience des deux premières années de fonctionnement.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t646 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3053,7 +2967,7 @@ Cette aide permet également aux résidents ultramarins de se présenter aux ép
 <!-- entete-page: PLF 2023 Justification au premier euro Conditions de vie outre-mer Programme n° 123 97 -->
 
 <!-- tableau id=p097-t154 pages=97 -->
-Le tableau ci-dessous recense les différents critères d’éligibilité du fonds de continuité territoriale :
+- **Titre** : Le tableau ci-dessous recense les différents critères d’éligibilité du fonds de continuité territoriale :
 
 | Aide à la continuité territoriale (ACT) | Passeport pour la mobilité des études (PME) | Passeport pour la mobilité de la formation professionnelle (PMFP) | Passeport pour la mobilité en stage professionnel (PMSP) |
 | --- | --- | --- | --- |
@@ -3149,10 +3063,8 @@ Le dispositif rencontre chaque année un franc succès sur l’ensemble des terr
 
 #### ACTION (1,1 %)
 
-#### 04 – Sanitaire, social, culture, jeunesse et sports
-
 <!-- tableau id=p099-t393 pages=99 -->
-04 – Sanitaire, social, culture, jeunesse et sports
+- **Titre** : 04 – Sanitaire, social, culture, jeunesse et sports
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3201,10 +3113,8 @@ Dans ces domaines, cette action recouvre principalement :
 
 - l’organisation de manifestations nationales, locales ou des événements internationaux.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p100-t418 pages=100 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3267,10 +3177,8 @@ Le ministère chargé des outre-mer accorde des subventions à certaines associa
 
 #### ACTION (26,3 %)
 
-#### 06 – Collectivités territoriales
-
 <!-- tableau id=p101-t735 pages=101 -->
-06 – Collectivités territoriales
+- **Titre** : 06 – Collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3297,10 +3205,8 @@ L’action recouvre donc trois types de crédits concernant :
 
 - les actions de défense et de sécurité civile.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p102-t378 pages=102 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3450,10 +3356,8 @@ La signature d’un accord structurel en 2021 entre l’État et la Collectivit�
 
 #### ACTION (0,1 %)
 
-#### 07 – Insertion économique et coopération régionales
-
 <!-- tableau id=p106-t733 pages=106 -->
-07 – Insertion économique et coopération régionales
+- **Titre** : 07 – Insertion économique et coopération régionales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3472,10 +3376,8 @@ Les compétences internationales des collectivités ultramarines sont inscrites 
 
 Afin de favoriser le développement des liens entre les collectivités ultramarines et leur environnement régional, la loi n° 2016-1657 du 5 décembre 2016 relative à l’action extérieure des collectivités territoriales et à la coopération des outre-mer dans leur environnement régional permet ainsi aux présidents des exécutifs locaux de définir une politique de coopération régionale sur cinq ans.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p107-t470 pages=107 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3505,10 +3407,8 @@ Pour l’année 2023, au-delà des secteurs traditionnels d’intervention (cult
 
 #### ACTION (12,1 %)
 
-#### 08 – Fonds exceptionnel d'investissement
-
 <!-- tableau id=p108-t343 pages=108 -->
-08 – Fonds exceptionnel d'investissement
+- **Titre** : 08 – Fonds exceptionnel d'investissement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3533,10 +3433,8 @@ La dématérialisation vise à faciliter l’accès pour tous à l’ensemble de
 <!-- p. 109 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Conditions de vie outre-mer Programme n° 123 109 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p109-t156 pages=109 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3559,10 +3457,8 @@ Ainsi, les crédits inscrits sur le FEI s’élèvent en 2023 à 110 M€ en A
 
 #### ACTION (5,9 %)
 
-#### 09 – Appui à l'accès aux financements bancaires
-
 <!-- tableau id=p109-t560 pages=109 -->
-09 – Appui à l'accès aux financements bancaires
+- **Titre** : 09 – Appui à l'accès aux financements bancaires
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3579,10 +3475,8 @@ Enfin, les crédits issus du programme 123 alloués à l’AFD permettront de so
 <!-- p. 110 -->
 <!-- entete-page: 110 Conditions de vie outre-mer Programme n° 123 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p110-t177 pages=110 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3660,10 +3554,8 @@ Au début de l’été 2022, l’intégralité des AE issues de la contribution 
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p113-t208 pages=113 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3682,10 +3574,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p113-t553 pages=113 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |

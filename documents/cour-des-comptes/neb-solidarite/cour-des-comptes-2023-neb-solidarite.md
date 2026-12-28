@@ -187,10 +187,8 @@ P.124 P.157 P.304 Total mission
 
 Source : Cour des comptes, d’après Chorus
 
-###### Tableau n° 1 : parts des programmes au sein de la mission Solidarité (en M€)
-
 <!-- tableau id=p010-t521 pages=10 -->
-Tableau n° 1 : parts des programmes au sein de la mission Solidarité (en M€)
+- **Titre** : Tableau n° 1 : parts des programmes au sein de la mission Solidarité (en M€)
 
 |  | LFI 2023 | Part des CP LFI | Exécution 2023 | Part des CP exécutés |
 | --- | --- | --- | --- | --- |
@@ -199,9 +197,9 @@ Tableau n° 1 : parts des programmes au sein de la mission Solidarité (en M€)
 | Programme 157 | 14 086,47 | 47,8 % | 14 221,60 | 47,4 % |
 | Programme 304 | 13 987,38 | 47,5 % | 14 415,61 | 48,1 % |
 | Total mission | 29 477,72 | 100,0 % | 29 990,89 | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et Chorus
+- **Source** : Cour des comptes d’après LFI et Chorus
+<!-- /tableau -->
 
 <!-- p. 11 -->
 
@@ -331,10 +329,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Les programmes 304, 157 et 137 ont toutes vue leur gel levé en fin de gestion. Le programme 124 a pour sa part, fait l’objet d’un dégel pour 6,34 M€ et d’annulations de crédits pour 21,05 M€ en CP dans la loi de fin de gestion de décembre 2023.
 
-###### Tableau n° 2 : mise en réserve et utilisation des crédits de la mission (en CP, en M€)
-
 <!-- tableau id=p017-t199 pages=17 -->
-Tableau n° 2 : mise en réserve et utilisation des crédits de la mission (en CP, en M€)
+- **Titre** : Tableau n° 2 : mise en réserve et utilisation des crédits de la mission (en CP, en M€)
 
 |  | Mission | programme 304 | programme 157 | programme 137 | programme 124 |
 | --- | --- | --- | --- | --- | --- |
@@ -347,9 +343,9 @@ Tableau n° 2 : mise en réserve et utilisation des crédits de la mission (en C
 | › Dégels en gestion | 178,71 | 83,92 | 84,52 | 3,92 | 6,34 |
 | › Annulations | 21,05 | 0,00 |  |  | 21,05 |
 | › Réserve en fin de gestion | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-<!-- /tableau -->
 
-Source : DGCS / DFAS
+- **Source** : DGCS / DFAS
+<!-- /tableau -->
 
 #### B - Des reports et des ouvertures de crédits en gestion moins importants que lors des exercices précédents
 
@@ -500,10 +496,8 @@ interministériel de catégorie B et par des lauréats de concours qui étaient 
 
 Par ailleurs, deux évolutions sont à noter : d’une part, la réforme des retraites (qui concerne les agents nés après le 1er septembre 1961) a produit des effets dès 2023 avec une baisse des départs à la retraite par rapport aux prévisions initiales de l’année 2023 (baisse de 14 % par rapport à 2022) et, d’autre part, les recrutements de contractuels demeurent très dynamiques (1 059 ETPT).
 
-###### Tableau n° 3 : le schéma d’emplois 2018-2023
-
 <!-- tableau id=p021-t232 pages=21 -->
-Tableau n° 3 : le schéma d’emplois 2018-2023
+- **Titre** : Tableau n° 3 : le schéma d’emplois 2018-2023
 
 | Exécution du Schéma d'emplois (ETP) | 2018 | 2019 | 2020 | 2021 | 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -511,9 +505,9 @@ Tableau n° 3 : le schéma d’emplois 2018-2023
 | dont sorties pour retraite | 390 | 367 | 323 | 237 | 213 | 222 | 183 |
 | Entrées | 980 | 952 | 980 | 792 | 1 009 | 948 | 997 |
 | Variation des ETP (entrées-sorties totales) | - 274 | - 270 | - 264 | - 79 | 151 | 54 | 30 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### 3 - Les dépenses de personnel
 
@@ -521,19 +515,17 @@ Les dépenses de personnel (titre II) au titre de l’année 2023 sont essentiel
 
 La dépense du titre II est exécutée à un niveau légèrement supérieur à la dotation initiale (422,9 M€, soit 5,3 M€ de plus que la LFI).
 
-###### Tableau n° 4 : les dépenses de personnel 2022/2023
-
 <!-- tableau id=p021-t557 pages=21 -->
-Tableau n° 4 :  les dépenses de personnel 2022/2023
+- **Titre** : Tableau n° 4 :  les dépenses de personnel 2022/2023
 
 | En M€ (AE=CP) | LFI 2022 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- |
 | Total Titre 2 | 385,2 | 402,6 | 422,9 | 428,2 |
 | dont crédits hors CAS Pensions | 290,4 | 311,2 | 320,1 | 333 |
 | dont crédits CAS Pensions | 94,9 | 91,4 | 102,9 | 95,2 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Le taux d’exécution s’explique notamment par les mesures relatives au pouvoir d’achat (hausse du point d’indice de la fonction publique à compter du
 
@@ -548,10 +540,8 @@ Le taux d’exécution s’explique notamment par les mesures relatives au pouvo
 
 Les dépenses de fonctionnement de la mission se sont élevées à 859,56 M€ en CP. Elles sont concentrées au sein du programme 124 (782,62 M€ en AE et 805,98 M€ en CP) qui assure notamment le versement de la subvention pour charges de service public aux ARS (612,21 M€).
 
-###### Tableau n° 5 : les dépenses de fonctionnement du programme 124
-
 <!-- tableau id=p022-t283 pages=22 -->
-Tableau n° 5 :  les dépenses de fonctionnement du programme 124
+- **Titre** : Tableau n° 5 :  les dépenses de fonctionnement du programme 124
 
 | (en M€) | Exécution 2022 › AE | Exécution 2022 › CP | Exécution 2023 › AE | Exécution 2023 › CP | 2022 / 2023 › AE | 2022 / 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -564,9 +554,9 @@ Tableau n° 5 :  les dépenses de fonctionnement du programme 124
 | Financement des ARS | 582,87 | 582,87 | 612,21 | 612,21 | 5 % | 5 % |
 | Politique des RH | 20,57 | 21,44 | 21,27 | 20,02 | 3 % | -7 % |
 | Total | 861,19 | 796,41 | 782,62 | 805,98 | - 9 % | 1 % |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 La consommation est en baisse de 9 % en AE et en hausse de 1 % sur le programme 124 par rapport à 2022.
 
@@ -596,10 +586,8 @@ Deux dispositifs dominent, en montant, les dépenses d’intervention : l’allo
 
 Comme chaque année, la quasi-totalité des crédits de la mission est consommée. Concernant les charges à payer automatiques constatées au 31 décembre, il est constaté une légère diminution globale des charges à payer entre les clôtures des gestions 2022 et 2023 qui passent respectivement de 18,1 M€ à 16,2 M€. Elles relèvent essentiellement du programme support de la mission et portent pour plus de la moitié sur les systèmes d’information.
 
-###### Tableau n° 6 : les charges à payer automatiques de la mission
-
 <!-- tableau id=p023-t617 pages=23 -->
-Tableau n° 6 :  les charges à payer automatiques de la mission
+- **Titre** : Tableau n° 6 :  les charges à payer automatiques de la mission
 
 | Programmes | Charges à payer automatiques au 31 décembre en € › 2022 | Charges à payer automatiques au 31 décembre en € › 2023 (provisoire) |
 | --- | --- | --- |
@@ -608,9 +596,9 @@ Tableau n° 6 :  les charges à payer automatiques de la mission
 | 157 | 353 629 | 84 213 |
 | 304 | 3 659 366 | 4 242 692 |
 | Total | 18 150 913 | 16 256 703 |
-<!-- /tableau -->
 
-Source : DFAS et DGCS
+- **Source** : DFAS et DGCS
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -639,10 +627,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 25
 
-###### Tableau n° 7 : les restes à payer de la mission
-
 <!-- tableau id=p025-t110 pages=25 -->
-Tableau n° 7 : les restes à payer de la mission
+- **Titre** : Tableau n° 7 : les restes à payer de la mission
 
 | Programmes | Restes à payer au 31 décembre en € et en CP › 2022 | Restes à payer au 31 décembre en € et en CP › 2023 |
 | --- | --- | --- |
@@ -651,9 +637,9 @@ Tableau n° 7 : les restes à payer de la mission
 | 157 | 2 458 706 | 1 192 686 |
 | 304 | 45 274 924 | 31 479 481 |
 | Total | 539 293 293 | 475 566 434 |
-<!-- /tableau -->
 
-Source : SCBCM, Chorus
+- **Source** : SCBCM, Chorus
+<!-- /tableau -->
 
 ### V - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -770,10 +756,8 @@ En LFI pour 2023 ont ainsi été inscrits 552,5 M€ pour le département de Sei
 
 La dépense exécutée pour le RSA en métropole (739,32 M€) est également supérieure aux crédits ouverts en LFI (736,026 M€).
 
-###### Tableau n° 8 : les dépenses par département au titre du RSA recentralisé (en €)
-
 <!-- tableau id=p032-t270 pages=32 -->
-Tableau n° 8 :  les dépenses par département au titre du RSA recentralisé (en €)
+- **Titre** : Tableau n° 8 :  les dépenses par département au titre du RSA recentralisé (en €)
 
 |  | LFI 2023 | Exécution 2023 |
 | --- | --- | --- |
@@ -786,9 +770,9 @@ Tableau n° 8 :  les dépenses par département au titre du RSA recentralisé (e
 | TOTAL | 1 545 487 760 | 1 588 514 759 |
 | Sous total outre-mer | 809 461 172 | 849 186 091 |
 | Sous-total métropole | 736 026 588 | 739 328 668 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 Afin de financer cette augmentation des dépenses par rapport à la LFI 2023, 43 M€ ont été ouverts en loi de fin de gestion 2023, dont 39,7 M€ au titre du RSA recentralisé en outre-mer et 3,3 M€ au titre du RSA recentralisé métropole.
 
@@ -1041,10 +1025,8 @@ L’aide alimentaire consiste en la mise à disposition de produits aux personne
 
 AE/CP, dont 40 M€ pour le volet national et 20 M€ pour le volet local. Le volet national, ouvert aux associations têtes de réseau, vise l'achats de denrées afin d'accroître l'offre alimentaire de qualité et favoriser l'accès à des denrées plus saines, plus durables et privilégiant les approvisionnements locaux. Le volet local, mis en œuvre par les services déconcentrés sur la base d'un appel à projets, a vocation à favoriser le développement d'alliances locales de solidarité alimentaire « producteurs-associations-collectivités » ou en améliorant la couverture des zones blanches, actuellement peu couvertes en aide alimentaire.
 
-###### Tableau n° 9 : les dépenses d’aide d’alimentaire en LFI /exécution en €
-
 <!-- tableau id=p041-t292 pages=41 -->
-Tableau n° 9 :  les dépenses d’aide d’alimentaire en LFI /exécution en €
+- **Titre** : Tableau n° 9 :  les dépenses d’aide d’alimentaire en LFI /exécution en €
 
 |  | LFI 2023 › AE | LFI 2023 › CP | Exécution 2023 › AE | Exécution 2023 › CP |
 | --- | --- | --- | --- | --- |
@@ -1061,9 +1043,9 @@ Tableau n° 9 :  les dépenses d’aide d’alimentaire en LFI /exécution en �
 | Part technique FSE+ | 513 228 | 513 228 |  |  |
 | Programme Mieux manger pour tous | 60 000 000 | 60 000 000 | 60 252 941 | 58 691 404 |
 | Total action 14 | 118 095 855 | 118 095 855 | 160 254 422 | 159 892 320 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 ###### 1 - Un niveau d’exécution en hausse annuelle et une nouvelle fois supérieure aux crédits initialement ouverts
 
@@ -1497,18 +1479,16 @@ Pour le financement de leurs dépenses de personnel et de fonctionnement, les AR
 
 En augmentation de 31 M€ par rapport à son montant de 2022 (593,1 M€ en AE/CP), la subvention pour charge de service public s’élève à 624,1 M€ en AE/CP en LFI 2023 et représente 50,4 % des dépenses du programme. Cette majoration s’explique notamment pour assurer le financement de la revalorisation du point d’indice de la fonction publique intervenue au 1er juillet 2022 ainsi que par l’extension en année pleine du financement des renforts d’emplois à hauteur de 60 ETPT pour l’inspection contrôle des EHPAD.
 
-###### Tableau n° 10 : subvention pour charges de service public aux ARS
-
 <!-- tableau id=p061-t512 pages=61 -->
-Tableau n° 10 : subvention pour charges de service public aux ARS
+- **Titre** : Tableau n° 10 : subvention pour charges de service public aux ARS
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 594,8 | 590 | 562,1 | 594,2 | 593,1 | 624,1 | 630,2 |
 | Exécution | 584,1 | 567 | 574,9 | 592,7 | 582,8 | 612,2 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Après retrait de la réserve de précaution (6,5 M€) et des mouvements certains (9,2 M€ transférés à la direction du numérique des ministères sociaux pour le financement annuel des systèmes d’information mutualisés des ARS), les besoins supplémentaires de 5,2 M€ pour le financement des mesures de revalorisations salariales74 ont été couverts par un dégel partiel de la réserve de précaution à hauteur de 75 %, soit 3,8 M€, le solde de 1,4 M€ ayant été financé par la trésorerie des agences. L’exécution 2023 s’élève ainsi à 612,2 M€75.
 
@@ -1523,10 +1503,8 @@ Le montant de la subvention s’élèvera à 630,2 M€ en 2024, à un niveau su
 
 ###### 2 - Une légère diminution du plafond d’emplois suite au retrait des renforts de la crise COVID
 
-###### Tableau n° 11 : plafond et schéma d’emplois des ARS
-
 <!-- tableau id=p062-t378 pages=62 -->
-Tableau n° 11 : plafond et schéma d’emplois des ARS
+- **Titre** : Tableau n° 11 : plafond et schéma d’emplois des ARS
 
 | En ETPT | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1536,9 +1514,9 @@ Tableau n° 11 : plafond et schéma d’emplois des ARS
 | Corrections et transferts | - 100 | 42 | - 14 |  | 101 | 134,5 |
 | Plafond d'emplois année n | 8 338 | 8 168 | 8 122 | 8 473 | 8 349 | 8 298 |
 | Exécution | 8 245 | 8 032 | 8 029 | 8 299 | 8 153 | - |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^74]: 74 Revalorisation de 1,5 % du point d’indice des fonctionnaires à compter du 1er juillet 2023. 75 612,2 M€ (exécution 2023) = 624,1 M€ (LFI 2023) – réserve de précaution (6,5 M€) – 9,2 M€ (transfert SI mutualisé) + 3,8 M€ (dégel partiel pour revalorisations salariales). Conformément à la loi organique n° 2021-1836 du 298 décembre 2021 relative à la modernisation des finances publiques de l’État, les ARS doivent bénéficier à compter de 2023 d’une subvention pour charges d’investissement (SCI) distincte de la subvention pour charge de service public (SCSP) afin de mieux identifier les dépenses d’investissement de l’État. Le montant inscrit en LFI 2023 s’élève à 8,8 M€ et est valorisé à partir des dépenses d’investissement inscrites aux budgets initiaux des ARS sur les trois dernières années. Il est compris dans les 612,2 M€ présentés ci-dessus.
 
@@ -1717,10 +1695,8 @@ ANNEXES
 
 71
 
-##### Annexe n° 2 : la gestion 2023 des programmes de la mission Solidarité, insertion et égalité des chances
-
 <!-- tableau id=p071-t152 pages=71 -->
-Annexe n° 2 : la gestion 2023 des programmes de la mission Solidarité, insertion et égalité des chances
+- **Titre** : Annexe n° 2 : la gestion 2023 des programmes de la mission Solidarité, insertion et égalité des chances
 
 | Montants des crédits ouverts et des crédits consommés - Exercice AE CP LFI (a) 29 378,51 29 477,72 LFR (b) 0,00 0,00 dont ouvertures 0,00 0,00 dont annulations 0,00 0,00 Reports de crédits de -1 (c) 75,05 140,40 dont hors FDC et ADP 67,13 125,10 dont FDC et ADP 7,91 15,30 FDC & ADP (hors reports) (d) 26,29 26,29 N° de programme ou de dotation : N° de programme ou de dotation : En M€ N° de programme ou de dotation : N° de programme ou de dotation : Total des programmes et dotations |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1739,10 +1715,8 @@ Source : LFI, infocentre Chorus
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-##### Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p072-t143 pages=72 -->
-Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |

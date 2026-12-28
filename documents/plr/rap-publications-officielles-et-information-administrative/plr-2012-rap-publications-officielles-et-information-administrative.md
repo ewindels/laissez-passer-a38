@@ -159,7 +159,7 @@ En 2012 a été également décidée l’externalisation d’une partie des acti
 Dépenses
 
 <!-- tableau id=p009-t422 pages=9 -->
-AE CP
+- **Titre** : AE CP
 
 |  | Crédits disponibles | Exécution | Taux d’exécution | Crédits disponibles | Exécution | Taux d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -217,10 +217,8 @@ L’efficience de ce résultat est amplifiée par un effort supplémentaire port
 
 ## RECETTES CONSTATÉES
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p011-t186 pages=11 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -236,10 +234,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total recettes de fonctionnement |  | 200 290 794 | 210 746 065 | \+10 455 271 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p011-t400 pages=11 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -331,7 +327,7 @@ Elles rassemblent  des recettes telles que les frais de port et frais accessoire
 ##### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p014-t296 pages=14 -->
-Avertissement Les montants en autorisations d’engagement et crédits de paiement sont présentés hors résultat d’exploitation et hors variation du fonds de roulement.
+- **Titre** : Avertissement Les montants en autorisations d’engagement et crédits de paiement sont présentés hors résultat d’exploitation et hors variation du fonds de roulement.
 
 | Programme Crédits | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
 | --- | --- | --- | --- |
@@ -356,10 +352,8 @@ Avertissement Les montants en autorisations d’engagement et crédits de paieme
 
 ##### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p015-t260 pages=15 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -368,10 +362,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 161 741 442 | 167 294 410 | 164 482 894 | 161 680 447 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p015-t380 pages=15 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -407,10 +399,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p017-t260 pages=17 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -428,10 +418,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 167 294 410 | 161 680 447 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p017-t513 pages=17 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -485,7 +473,7 @@ L’organisation de la nouvelle sous-direction des publics et des produits repos
 - la mission « Imprimerie » et ses départements des impressions et de la maintenance et des travaux. La sous-direction « Publics et produits » assure ainsi la diffusion du droit et la transparence économique et financière, effectue les travaux d’édition ou d’impression, que la DILA réalise pour son compte propre ou pour le compte d’administrations et d’organismes publics, et qui peuvent donner lieu à publication sous la marque « La Documentation française » ou « Les éditions des Journaux officiels ». En outre, elle rassemble et valorise un fonds documentaire accessible au public, informe et renseigne les usagers et les citoyens sur leurs droits et obligations, ainsi que sur les institutions et la vie publique, facilite leurs démarches administratives. À cet effet, la sous-direction « Publics et produits » met en œuvre des partenariats permettant de renforcer la coopération interministérielle, dans le cadre des orientations proposées par le conseil d’orientation de l’édition publique et de l’information administrative, notamment en matière d’édition publique, de publication et d’information administrative. Enfin, elle conçoit des services, produit des contenus et met à disposition des ressources documentaires par l’internet. La traduction de ces missions en 2012 en termes d’exécution budgétaire sur le programme 623 est la suivante :
 
 <!-- tableau id=p020-t601 pages=20 -->
-AE CP
+- **Titre** : AE CP
 
 |  | Crédits disponibles | Exécution | Taux exécution | Crédits disponibles | Exécution | Taux exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -536,7 +524,7 @@ Parmi les faits marquants en 2012, le programme 623 a enregistré l’arrêt de 
 ##### INDICATEUR 1.1 : Progression du nombre de visiteurs uniques sur les nouveaux sites internet créés en 2009 (sites « BOAMP » et « Circulaires »)
 
 <!-- tableau id=p022-t280 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,7 +543,7 @@ Commentaires : L’outil ne permet pas de mesurer le nombre total de visiteurs u
 ##### INDICATEUR 1.2 : Satisfaction des visiteurs du portail "service-public.fr"
 
 <!-- tableau id=p022-t491 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -575,7 +563,7 @@ Commentaires : L’enquête statistique est complétée par des questions et des
 ##### INDICATEUR 1.3 : Nombre de téléchargements de documents numériques
 
 <!-- tableau id=p022-t714 pages=22 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,7 +594,7 @@ La DILA a franchi en 2012 une nouvelle étape de modernisation de la diffusion l
 ##### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public »
 
 <!-- tableau id=p024-t215 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,7 +614,7 @@ Commentaires : Les améliorations apportées aux sites avec de nouvelles fonctio
 ##### INDICATEUR 2.2 : Coût unitaire du renseignement téléphonique sur le "39-39"
 
 <!-- tableau id=p024-t446 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,7 +632,7 @@ Commentaires : Le marché avec le prestataire du niveau 1 a été renouvelé fin
 ##### INDICATEUR 2.3 : Pourcentage d’annonces traitées en moins de cinq jours
 
 <!-- tableau id=p024-t645 pages=24 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -665,7 +653,7 @@ Commentaires : Le délai inclut les samedis, dimanches et jours fériés.
 ##### INDICATEUR 2.4 : Coût moyen de traitement de la page PDF
 
 <!-- tableau id=p025-t153 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -683,7 +671,7 @@ Commentaires : Le coût moyen peut varier sous l’effet d’une hausse ou d’u
 ##### INDICATEUR 2.5 : Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- tableau id=p025-t344 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision mi 2012 | 2012 Réalisation | 2013 Cible PAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +710,8 @@ L’indicateur (2. 5) de l’attractivité commerciale des publications permet d
 
 ##### 2012 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-##### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p027-t254 pages=27 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -742,10 +728,8 @@ L’indicateur (2. 5) de l’attractivité commerciale des publications permet d
 | Total y.c. FDC et ADP ouverts | 32 310 533 | 65 822 930 | 98 133 463 |
 <!-- /tableau -->
 
-##### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t473 pages=27 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -767,10 +751,8 @@ L’indicateur (2. 5) de l’attractivité commerciale des publications permet d
 
 ##### 2012 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-##### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t255 pages=28 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -779,10 +761,8 @@ L’indicateur (2. 5) de l’attractivité commerciale des publications permet d
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 90 280 222 | 3 920 279 | 94 200 501 |
 <!-- /tableau -->
 
-##### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t387 pages=28 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -813,10 +793,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 
 ##### 2011 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-##### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t255 pages=30 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -825,10 +803,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 86 437 213 | 6 866 006 | 93 303 219 |
 <!-- /tableau -->
 
-##### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t387 pages=30 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -842,10 +818,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 
 ##### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p031-t252 pages=31 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2011 | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées pour 2012 | Crédits de paiement › Consommés en 2011 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -860,10 +834,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP prévus | 86 437 213 | 92 271 077 | 90 280 222 | 88 350 239 | 92 343 598 | 86 660 274 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p031-t510 pages=31 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2011 | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées pour 2012 | Crédits de paiement › Consommés en 2011 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -877,30 +849,24 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### DÉCRET DE VIREMENT
-
 <!-- tableau id=p032-t274 pages=32 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20/11/2012 | 500 000 |  | 500 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p032-t390 pages=32 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2012 |  | 2 582 386 |  | 2 293 475 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p032-t506 pages=32 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,10 +876,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- p. 33 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 33 -->
 
-## JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p033-t127 pages=33 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -938,10 +902,9 @@ Précisions méthodologiques
 
 La réalisation des dépenses de personnel 2012 est CAS Pensions incluse. En outre, les dépenses situées hors du plafond d’emplois ne figurent pas dans ce tableau et représentent les indemnités versés aux stagiaires (27 450 €) et aux agents mis à disposition du centre d’appel interministériel de Metz (290 413 €).
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p033-t591 pages=33 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p033-t591 pages=33 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -959,10 +922,8 @@ Les mouvements entre programmes concernent 13 agents sortants du programme 624 e
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p034-t162 pages=34 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
@@ -975,10 +936,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 436 | 411 | 408 |
 <!-- /tableau -->
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p034-t327 pages=34 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -987,10 +946,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total Transferts de gestion |  | 436 | 411 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p034-t449 pages=34 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1033,10 +990,8 @@ Quotidienne Nationale :
 
 - 0,7% au 1er mai 2012, – 0,4% au 1er novembre 2012.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p035-t290 pages=35 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1045,10 +1000,8 @@ COÛTS ENTRÉE-SORTIE
 
 (*) y compris charges sociales hors CAS Pensions. Les coûts d’entrée et de sortie pour les contractuels du programme 623 sont moins élevés que prévus au PAP en raison d’une baisse importants du nombre de CDD durant l’année 2012 (48,31 ETPT en janvier et 24,96 ETPT en décembre) Le coût des entrées est plus élevé que le coût des sorties en raison d’embauche sur des poste spécialisés.
 
-##### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p035-t468 pages=35 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2012 | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,10 +1013,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Total |  |  |  |  |  | 660 592 | 660 592 |
 <!-- /tableau -->
 
-##### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p035-t659 pages=35 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2011 | LFI 2012 | Réalisation 2012 |
 | --- | --- | --- | --- |
@@ -1080,10 +1031,8 @@ Le taux de CAS Pensions est passé de 65,72 % à 68,92 % entre 2011 et 2012.
 <!-- p. 36 -->
 <!-- entete-page: 36 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-##### PRESTATIONS SOCIALES
-
 <!-- tableau id=p036-t150 pages=36 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1103,10 +1052,8 @@ Les dépenses d’action sociale de la DILA sont regroupées au sein du programm
 <!-- p. 37 -->
 <!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 37 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p037-t170 pages=37 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1117,7 +1064,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p037-t409 pages=37 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,10 +1103,8 @@ Les engagements non couverts par des paiements au 31 décembre 2012 se chiffrent
 
 ##### JUSTIFICATION PAR ACTION
 
-##### ACTION n° 01 : Diffusion légale
-
 <!-- tableau id=p039-t204 pages=39 -->
-ACTION n° 01 : Diffusion légale
+- **Titre** : ACTION n° 01 : Diffusion légale
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1344,10 +1289,9 @@ Pilotage, modernisation et activités numériques
 
 Promotion et distribution des publications
 
-##### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
-<!-- tableau id=p043-t670 pages=43 unite="(en milliers d’euros)" -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+<!-- tableau id=p043-t670 pages=43 -->
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2012 Crédits directs y.c. FDC et ADP | LFI 2012 après ventilation interne | LFI 2012 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1365,7 +1309,9 @@ Note explicative
 
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
-<!-- tableau id=p044-t260 pages=44 unite="(en milliers d’euros)" -->
+<!-- tableau id=p044-t260 pages=44 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Diffusion légale | 34 358 |  | 34 358 | -1 799 | \+1 980 |
@@ -1386,10 +1332,9 @@ L'écart constaté entre les éléments portés au PAP 2012  et au RAP 2012 sur 
 <!-- p. 45 -->
 <!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 623 Edition et diffusion 45 -->
 
-##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
-<!-- tableau id=p045-t144 pages=45 unite="(en milliers d’euros)" -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+<!-- tableau id=p045-t144 pages=45 -->
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1470,7 +1415,7 @@ La structure organisationnelle sur laquelle repose le programme 624 a connu en 2
 Le secrétariat général est également assisté d’une cellule juridique et d’un conseiller technique. En 2012, l’exécution budgétaire du programme 624 a été la suivante :
 
 <!-- tableau id=p048-t581 pages=48 -->
-AE CP
+- **Titre** : AE CP
 
 |  | Crédits disponibles | Exécution | Taux exécution | Crédits disponibles | Exécution | Taux exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1625,10 +1570,8 @@ La DILA est implantée sur 4 sites distincts (cf. commentaires ci-dessus). Si se
 
 ##### 2012 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-##### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t254 pages=53 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1645,10 +1588,8 @@ La DILA est implantée sur 4 sites distincts (cf. commentaires ci-dessus). Si se
 | Total y.c. FDC et ADP ouverts | 43 880 294 | 43 455 818 | 87 336 112 |
 <!-- /tableau -->
 
-##### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t481 pages=53 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1670,10 +1611,8 @@ La DILA est implantée sur 4 sites distincts (cf. commentaires ci-dessus). Si se
 
 ##### 2012 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-##### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t255 pages=54 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1682,10 +1621,8 @@ La DILA est implantée sur 4 sites distincts (cf. commentaires ci-dessus). Si se
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 77 014 188 | 5 641 089 | 82 655 277 |
 <!-- /tableau -->
 
-##### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t395 pages=54 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1716,10 +1653,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 
 ##### 2011 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-##### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t255 pages=56 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1728,10 +1663,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 | Total hors résultat d’exploitation et variation du fonds de roulement |  | 75 304 229 | 6 515 683 | 81 819 912 |
 <!-- /tableau -->
 
-##### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t395 pages=56 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1745,10 +1678,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 
 ##### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-##### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p057-t252 pages=57 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2011 | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées pour 2012 | Crédits de paiement › Consommés en 2011 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1763,10 +1694,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP prévus | 75 304 229 | 79 801 571 | 77 014 188 | 76 132 655 | 80 913 645 | 75 020 173 |
 <!-- /tableau -->
 
-##### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p057-t494 pages=57 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2011 | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Consommées pour 2012 | Crédits de paiement › Consommés en 2011 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Consommés pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1780,30 +1709,24 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### DÉCRET DE VIREMENT
-
 <!-- tableau id=p058-t274 pages=58 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20/11/2012 |  |  |  |  | 500 000 |  | 500 000 |  |
 <!-- /tableau -->
 
-##### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p058-t390 pages=58 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2012 |  | 1 789 541 |  | 1 276 543 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p058-t506 pages=58 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1813,10 +1736,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- p. 59 -->
 <!-- entete-page: PLR 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 59 -->
 
-## JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p059-t127 pages=59 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -1846,10 +1767,9 @@ Les allocations et indemnités liées au plan CAAPAT pour 5 378 661 € Les inde
 <!-- p. 60 -->
 <!-- entete-page: 60 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p060-t149 pages=60 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p060-t149 pages=60 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1865,10 +1785,8 @@ Les mouvements entre programmes concernent 4 agents sortants du programme 623 et
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p060-t388 pages=60 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
@@ -1881,10 +1799,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 398 | 349 | 323 |
 <!-- /tableau -->
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p060-t553 pages=60 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2012 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -1893,10 +1809,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total Transferts de gestion |  | 398 | 349 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p060-t675 pages=60-61 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1957,10 +1871,8 @@ Quotidienne Nationale (74 755 €) :
 
 - les cotisations des diverses mutuelles et caisses de prévoyance. Pour compléter cette rubrique, il faut y ajouter le différentiel entre 2011 et 2012 des dépenses de restauration administrative et de subventions qui est de -72 087 €.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p061-t684 pages=61 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1972,10 +1884,8 @@ COÛTS ENTRÉE-SORTIE
 <!-- p. 62 -->
 <!-- entete-page: 62 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
-##### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p062-t162 pages=62 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2012 | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1987,10 +1897,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Total |  |  |  |  |  | 497 584 | 497 584 |
 <!-- /tableau -->
 
-##### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p062-t370 pages=62 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2011 | LFI 2012 | Réalisation 2012 |
 | --- | --- | --- | --- |
@@ -2004,10 +1912,8 @@ CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 Le taux de CAS Pensions est passé de 65,72 % à 68,92 % entre 2011 et 2012.
 
-##### PRESTATIONS SOCIALES
-
 <!-- tableau id=p062-t537 pages=62 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -2025,10 +1931,8 @@ Les revenus de remplacement de congé de fin d’activité sont constitués des 
 <!-- p. 63 -->
 <!-- entete-page: PLR 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 63 -->
 
-##### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p063-t150 pages=63 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2182,10 +2086,8 @@ Les engagements non couverts par des paiements au 31 décembre 2012 s’élèven
 
 ##### JUSTIFICATION PAR ACTION
 
-##### ACTION n° 01 : Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p066-t204 pages=66 -->
-ACTION n° 01 : Pilotage, modernisation et activités numériques
+- **Titre** : ACTION n° 01 : Pilotage, modernisation et activités numériques
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2358,10 +2260,8 @@ Le projet ETALAB consistant en la réalisation d’un portail unique (datagouv.f
 <!-- p. 69 -->
 <!-- entete-page: PLR 2012 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 69 -->
 
-##### ACTION n° 02 : Promotion et distribution des publications
-
 <!-- tableau id=p069-t160 pages=69 -->
-ACTION n° 02 : Promotion et distribution des publications
+- **Titre** : ACTION n° 02 : Promotion et distribution des publications
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2440,10 +2340,9 @@ Edition et information administratives
 
 Edition et information administratives
 
-##### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
-<!-- tableau id=p070-t641 pages=70 unite="(en milliers d’euros)" -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+<!-- tableau id=p070-t641 pages=70 -->
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2012 Crédits directs y.c. FDC et ADP | LFI 2012 après ventilation interne | LFI 2012 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2461,7 +2360,9 @@ Note explicative
 
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
-<!-- tableau id=p071-t260 pages=71 unite="(en milliers d’euros)" -->
+<!-- tableau id=p071-t260 pages=71 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage, modernisation et activités numériques | 72 503 | -1 455 | 71 047 | -5 309 | -2 138 |
@@ -2490,7 +2391,9 @@ L'écart constaté entre les éléments portés au PAP 2012  et au RAP 2012 sur 
 
 Si on intègre cette variable, le schéma de répartition de ces dépenses est quant à lui identique entre le PAP et le RAP sauf pour le total des déversements externes au programme 624 dont la ventilation entre action de ce même programme diffère légèrement. Cet écart se justifie par la diminution des dépenses du département de la distribution dont l'activité a été externalisée mi-2012 impactant la ventilation des dépenses entre action de ce programme ainsi que les déversements CAC. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-<!-- tableau id=p072-t534 pages=72 unite="(en milliers d’euros)" -->
+<!-- tableau id=p072-t534 pages=72 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage, modernisation et activités numériques | 71 047 | -31 381 | 39 667 | -1 194 | -33 519 |

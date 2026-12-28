@@ -1370,10 +1370,8 @@ Sources : GECIR juillet 2018, MESRI-DGRI-SITTAR et Enquêtes RD, MESRI-DGRI/DGES
 <!-- p. 49 -->
 <!-- entete-page: PLF 2019 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPÉRIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 49 -->
 
-##### Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et créances afférentes selon le type de dépenses déclarées en 2015
-
 <!-- tableau id=p049-t279 pages=49 -->
-Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et créances afférentes selon le type de dépenses déclarées en 2015
+- **Titre** : Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et créances afférentes selon le type de dépenses déclarées en 2015
 
 | Type de dépenses déclarées | Nombre de déclarants (a) | Nombre de bénéficiaires (a) | Dépenses déclarées (en M€) | % des dépenses | Créance (en M€) | % de créance |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1385,9 +1383,9 @@ Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et cré
 | dont collection uniquement (b) | 979 | 870 | 181 | 0,8 | 39 | 0,6 |
 | Ensemble | 25 597 | 20 179 | 22 576 | 100 | 6 296 | 100 |
 |  | ( c ) | ( c ) |  |  |  |  |
-<!-- /tableau -->
 
-Source : base GECIR juillet 2018 chiffres provisoires, MESRI-DGRI-Sittar Champs : Recherche : Entreprises déclarant des dépenses de recherche (ligne 1 à 30 de la déclaration CIR 2069A au titre des dépenses déclarées au CIR de 2015), Collection : Entreprises déclarant des dépenses de collection (lignes 32 à 37), Innovation : Entreprises déclarant des dépenses d'innovation (L70 à 81).
+- **Source** : base GECIR juillet 2018 chiffres provisoires, MESRI-DGRI-Sittar Champs : Recherche : Entreprises déclarant des dépenses de recherche (ligne 1 à 30 de la déclaration CIR 2069A au titre des dépenses déclarées au CIR de 2015), Collection : Entreprises déclarant des dépenses de collection (lignes 32 à 37), Innovation : Entreprises déclarant des dépenses d'innovation (L70 à 81).
+<!-- /tableau -->
 
 (a) Bénéficiaire :  Entreprise bénéficiant effectivement du CIR. Il s'agit de l'entreprise déclarante lorsque l'entreprise est indépendante, et de la mère du groupe lorsque le groupe est fiscalement intégré. Dans ce dernier cas, les filiales du groupe déclarent le CIR chacune de leur côté et la mère bénéficie du CIR consolidé de l'ensemble du groupe.
 
@@ -1406,10 +1404,8 @@ Le CIR est une mesure très accessible aux petites et moyennes entreprises puisq
 <!-- p. 50 -->
 <!-- entete-page: 50 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPÉRIEUR PLF 2019 -->
 
-##### Tableau 2a. Distribution par taille des bénéficiaires au titre de dépenses de recherche en 2015
-
 <!-- tableau id=p050-t132 pages=50 -->
-Tableau 2a. Distribution par taille des bénéficiaires au titre de dépenses de recherche en 2015
+- **Titre** : Tableau 2a. Distribution par taille des bénéficiaires au titre de dépenses de recherche en 2015
 
 | Effectif salarié de l'entreprise bénéficiaire (a) | Nombre d'entreprises bénéficaires CIR-recherche | % d'entreprises | Dépenses déclarées (en M€) CIR-recherche | % des dépenses | Créance (en M€) CIR-recherche | % de créance | Créance moyenne (en K€) | CIR | Taux moyen |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1427,17 +1423,14 @@ Tableau 2a. Distribution par taille des bénéficiaires au titre de dépenses de
 | (a) L'effectif utilisé est celui déclaré par l'entreprise dans sa déclaration. Pour les effectifs manquants, la variable a été complétée par le service statistique du MESRI . |  |  |  |  |  |  |  |  |  |
 | (b) D'après la déclaration de l'entreprise |  |  |  |  |  |  |  |  |  |
 
-Source : base GECIR juillet 2018 chiffres provisoires, MESRI-DGRI-Sittar
-
-Champs : Dépenses de recherche (lignes 1 à 30 de la déclaration 2069A au titre des dépenses de l'année 2015)
+- **Source** : base GECIR juillet 2018 chiffres provisoires, MESRI-DGRI-Sittar
+- **Champ** : Dépenses de recherche (lignes 1 à 30 de la déclaration 2069A au titre des dépenses de l'année 2015)
 <!-- /tableau -->
 
 Les entreprises de moins de 250 salariés bénéficiant du CIR recherche représentent 93 % des 20 180 bénéficiaires (tableau 2a). Elles représentent 31 % du total des dépenses déclarées et reçoivent 33 % de la créance. Le taux moyen de CIR (ratio dépenses déclarées / créance) est de 30 % pour toutes les tailles d’entreprises bénéficiaires, sauf pour celles de plus de 5 000 salariés, pour lesquelles ce ratio est de 24 % du fait du taux réduit au-delà de 100 millions d’euros de dépenses (5 % eu lieu de 30 %). La créance moyenne, croissante avec la taille de l’entreprise bénéficiaire, est de 302 000 euros pour l’ensemble des entreprises, et de 40 000 euros pour les entreprises de moins de dix salariés. Le crédit d’impôt innovation (CII), qui ne concerne que les P.M.E. au sens communautaire, bénéficie à près de 5 360 entreprises (tableau 2b). Près de 90 % des bénéficiaires ont moins de cinquante salariés. En moyenne, les dépenses d’innovation déclarées sont de 144 000 euros et la créance est de 29 000 euros. En moyenne, les bénéficiaires n’atteignent donc pas le plafond de 400 000 euros de dépenses éligibles au C.I.I. Les entreprises de 100 à 249 salariés déclarent en moyenne de 336 000 euros.
 
-##### Tableau 2b. Distribution par taille des bénéficiaires au titre de dépenses d’innovation en 2015
-
 <!-- tableau id=p050-t573 pages=50 -->
-Tableau 2b. Distribution par taille des bénéficiaires au titre de dépenses d’innovation en 2015
+- **Titre** : Tableau 2b. Distribution par taille des bénéficiaires au titre de dépenses d’innovation en 2015
 
 | Effectif salarié de l'entreprise bénéficiaire (a) | Nombre d'entreprises bénéficaires CII | % d'entrepri ses | Dépenses déclarées (en M€) CII | % des dépenses | Créance (en M€) CII | % de créance | Créance moyenne (en K€) | Taux moyen CIR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1448,9 +1441,8 @@ Tableau 2b. Distribution par taille des bénéficiaires au titre de dépenses d�
 | Total général | 5 358 | 100% | 770 | 100% | 155 | 100% | 29 | 20% |
 | (a) L'effectif utilisé est celui déclaré par l'entreprise dans sa déclaration. Pour les effectifs manquants, la variable a été complétée. |  |  |  |  |  |  |  |  |
 
-Source : base GECIR juillet 2018 chiffres provisoires, MESRI-DGRI-Sittar
-
-Champs : Dépenses d'innovation (lignes 70 à 81 de la déclaration 2069A au titre des dépenses de l'année 2015)
+- **Source** : base GECIR juillet 2018 chiffres provisoires, MESRI-DGRI-Sittar
+- **Champ** : Dépenses d'innovation (lignes 70 à 81 de la déclaration 2069A au titre des dépenses de l'année 2015)
 <!-- /tableau -->
 
 ### 3.2. Le transfert de technologie
@@ -1599,19 +1591,17 @@ Au total, entre 2000 et fin 2017, les incubateurs de la recherche publique ont a
 
 Le statut de « jeune entreprise innovante » (JEI), mis en place par la loi de finances pour 2004, a vocation à apporter un soutien significatif à des jeunes entreprises très actives en R&D, pour leur permettre de passer le cap difficile des premières années de leur développement. Le bénéfice de ce statut est réservé aux P.M.E. de moins de huit ans, indépendantes et nouvelles qui réalisent des dépenses de R&D représentant au moins 15 % des charges fiscalement déductibles. Le statut de JEI ouvre droit à des exonérations sociales pour certains salariés affectés, à titre principal, à des opérations de recherche ou des travaux d’innovation (chercheurs, techniciens, gestionnaires de projet de R&D, juristes chargés de la protection industrielle et des accords de technologie liés au projet, personnels chargés de tests pré - concurrentiels) et les mandataires sociaux relevant du régime général de sécurité sociale. Entre le 1er janvier 2011 et le 31 décembre 2013, ces avantages ont fait l’objet de deux plafonnements et d’une sortie dégressive. À partir du 1 er janvier 2014, les exonérations de cotisation sociale sont de nouveau à taux plein, avec deux plafonnements, par salarié et par établissement. Le tableau suivant présente le nombre d’entreprises, les effectifs concernés et les exonérations de charges sociales depuis 2004, date de mise en œuvre de la mesure. On observe que le nombre d’établissements et le montant des cotisations exonérées est stable entre 2012 et 2013. Depuis 2014, le montant des cotisations exonérées a fortement augmenté du fait de la réforme mentionnée ci-dessus. Ce montant a ainsi augmenté de 32 % entre 2013 et 2014. Il s’élève à 189 millions d’euros en 2017, ce qui correspond à une augmentation de 71 % depuis 2013.
 
-##### Jeunes entreprises innovantes (JEI) : bilan 2004-2017
-
 <!-- tableau id=p056-t510 pages=56 -->
-Jeunes entreprises innovantes (JEI) : bilan 2004-2017
+- **Titre** : Jeunes entreprises innovantes (JEI) : bilan 2004-2017
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'établissements | 1 427 | 1 808 | 1 952 | 2 183 | 2 283 | 2 122 | 2 407 | 3 195 | 3 250 | 3 402 | 3 616 | 3 663 | 3 818 | 4 134 |
 | Cotisations exonérées (en M€) | 67,7 | 84,1 | 99,2 | 114,4 | 118,0 | 131,3 | 143,1 | 92,8 | 108,0 | 110,8 | 146,8 | 158,0 | 170,7 | 189,0 |
 | Effectifs exonérés (fin d'année) | 5 909 | 8 218 | 9 640 | 11 029 | 11 573 | 10 816 | 12 032 | 12 057 | 12 663 | 13 000 | 13 855 | 14 225 | ND | ND |
-<!-- /tableau -->
 
-Source : ACOSS juillet 2018, ND : non disponible Le statut de JEI ouvre également droit à des exonérations fiscales (exonération totale d’impôt sur les bénéfices la première année, suivie d’une exonération partielle de 50 % la seconde année, exonération de la cotisation foncière des entreprises (contribution économique territoriale) et de la taxe foncière sur les propriétés bâties pendant sept ans sur délibération des collectivités territoriales). Les aides fiscales accordées aux entreprises placées sous le régime de JEI ne peuvent excéder le plafond des aides de minimas fixé par la Commission européenne, soit un montant de 200 000 euros par période de trente-six mois pour chaque entreprise. Les textes prévoient que le dispositif s’applique jusqu’au 31 décembre 2019.
+- **Source** : ACOSS juillet 2018, ND : non disponible Le statut de JEI ouvre également droit à des exonérations fiscales (exonération totale d’impôt sur les bénéfices la première année, suivie d’une exonération partielle de 50 % la seconde année, exonération de la cotisation foncière des entreprises (contribution économique territoriale) et de la taxe foncière sur les propriétés bâties pendant sept ans sur délibération des collectivités territoriales). Les aides fiscales accordées aux entreprises placées sous le régime de JEI ne peuvent excéder le plafond des aides de minimas fixé par la Commission européenne, soit un montant de 200 000 euros par période de trente-six mois pour chaque entreprise. Les textes prévoient que le dispositif s’applique jusqu’au 31 décembre 2019.
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2019 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPÉRIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 57 -->
@@ -1624,19 +1614,17 @@ Le statut de JEU a vocation à encourager la création d’entreprises par les p
 
 - avoir pour activité principale la valorisation de travaux de recherche auxquels ses dirigeants ou ses associés ont participé au sein d’un établissement d’enseignement supérieur. Le tableau ci-dessous présente le nombre d’entreprises, les effectifs concernés et les exonérations de charges sociales depuis 2009, date de mise en œuvre effective de la mesure. Le dispositif JEU a mis quelques années pour monter en charge. Il a atteint un niveau particulièrement élevé en 2012 et 2013, avec une centaine d’établissements et des cotisations exonérées de 1,9 millions d’euros en 2013. Depuis 2014, le dispositif s’est stabilisé autour d’une cinquantaine d’établissements. En 2017, le montant des cotisations exonérées s’élève à 0,9 millions d’euros pour 35 établissements.
 
-##### Jeunes entreprises universitaires : bilan 2009 – 2017
-
 <!-- tableau id=p057-t352 pages=57 -->
-Jeunes entreprises universitaires : bilan 2009 – 2017
+- **Titre** : Jeunes entreprises universitaires : bilan 2009 – 2017
 
 | Statut de JEU | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'établissements | 4 | 5 | 49 | 84 | 104 | 51 | 55 | 53 | 35 |
 | Cotisations exonérées (en K€) | 24,4 | 60,6 | 766,6 | 1 791,0 | 1 904,6 | 1 216,5 | 1 123,2 | 914,4 | 913,7 |
 | Effectifs exonérés (fin d'année) | 34 | 16 | 128 | 199 | 294 | 126 | 122 | ND | ND |
-<!-- /tableau -->
 
-Source : ACOSS, juillet 2018, ND : non disponible Si le nombre d’établissements est resté faible jusqu’en 2010, on remarque une augmentation significative de 2011 à 2013, puis une baisse depuis 2014. En 2014, le nombre d’établissements bénéficiant du statut de JEU a ainsi diminué de 51 % par rapport à 2013. Les effectifs exonérés ont diminué de 57 % par rapport à 2013, pour un montant total de cotisations exonérées d’environ 1,2 millions d’euros (-36 %).
+- **Source** : ACOSS, juillet 2018, ND : non disponible Si le nombre d’établissements est resté faible jusqu’en 2010, on remarque une augmentation significative de 2011 à 2013, puis une baisse depuis 2014. En 2014, le nombre d’établissements bénéficiant du statut de JEU a ainsi diminué de 51 % par rapport à 2013. Les effectifs exonérés ont diminué de 57 % par rapport à 2013, pour un montant total de cotisations exonérées d’environ 1,2 millions d’euros (-36 %).
+<!-- /tableau -->
 
 ### 3.5. La recherche partenariale
 
@@ -1947,10 +1935,8 @@ Le montant de 205,8 millions d’euros est à rapprocher du montant de 365 milli
 <!-- p. 70 -->
 <!-- entete-page: 70 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPÉRIEUR PLF 2019 -->
 
-##### État d’avancement des engagements des crédits CPER
-
 <!-- tableau id=p070-t140 pages=70 -->
-État d’avancement des engagements des crédits CPER
+- **Titre** : État d’avancement des engagements des crédits CPER
 
 |  | Contrats 2015/2020 | AE 2015 | AE 2016 | AE 2017 | AE 2018 (prévisionnel) |
 | --- | --- | --- | --- | --- | --- |
@@ -2659,7 +2645,7 @@ En France, au cours de l’année 2015, les activités de R&D mobilisent 428 640
 Effectifs de l'emploi scientifique par secteur et type d'établissement en 2015
 
 <!-- tableau id=p107-t258 pages=107 -->
-en ETP recherche en %
+- **Titre** : en ETP recherche en %
 
 |  | Chercheurs * | Personnels de soutien | Ensemble = effectif total de R&D | Chercheurs * | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -2681,15 +2667,12 @@ en ETP recherche en %
 | TOTAL SECTEUR DES ADMINISTRATIONS | 111 787 | 65 412 | 177 199 | 40,3 | 41,3 |
 | TOTAL FRANCE | 277 631 | 151 011 | 428 643 | 100,0 | 100,0 |
 
-* yc ingénieurs de recherche et doctorants financés
-
-** Institutions sans but lucratif Source : MESRI-SIES (enquête R&D).
+- **Note** : * yc ingénieurs de recherche et doctorants financés
+- **Note** : ** Institutions sans but lucratif Source : MESRI-SIES (enquête R&D).
 <!-- /tableau -->
 
-##### Emploi scientifique public (hors entreprises publiques) par catégorie d'emploi en 2015
-
 <!-- tableau id=p107-t556 pages=107 -->
-Emploi scientifique public (hors entreprises publiques) par catégorie d'emploi en 2015
+- **Titre** : Emploi scientifique public (hors entreprises publiques) par catégorie d'emploi en 2015
 
 |  | ETP Recherche | % |
 | --- | --- | --- |
@@ -2702,9 +2685,9 @@ Emploi scientifique public (hors entreprises publiques) par catégorie d'emploi 
 | Administratifs et autres |  |  |
 | Total personnels de soutien | 65 412 | 37 |
 | Ensemble | 177 199 | 100 |
-<!-- /tableau -->
 
-Source : MESRI-SIES (enquête R&D)
+- **Source** : MESRI-SIES (enquête R&D)
+<!-- /tableau -->
 
 En 2016, d’après les données encore provisoires et partielles, l’emploi affecté à la recherche en France augmenterait de 1,5 %, après une croissance de 1,9 % en moyenne annuelle entre 2009 et 2015. La croissance en 2016 est portée par les entreprises et les universités et autres établissements publics d'enseignement supérieur et de recherche sous tutelle du MESRI19, avec des hausses de 2 %. Cependant, l’emploi scientifique poursuit son recul dans les huit EPST (- 1,3 %20) et stagne dans les principaux EPIC21 (+ 0,4 %).
 
@@ -2854,7 +2837,7 @@ La filière des personnels des bibliothèques regroupe 6 119 agents dont 2/3 exe
 <!-- entete-page: PLF 2019 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPÉRIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 115 -->
 
 <!-- tableau id=p115-t139 pages=115 -->
-Au titre de l’année 2018, la mobilité s’est analysée ainsi qu’il suit (en personnes physiques) :
+- **Titre** : Au titre de l’année 2018, la mobilité s’est analysée ainsi qu’il suit (en personnes physiques) :
 
 | Corps | Postes › PV | Postes › PSV | Postes › Total offre | Candidatures › Demandes | Candidatures › Réintégrations | Candidatures › Total demandes | Mutations › H | Mutations › F | Mutations › Total mutés | Mutations › % satisfaction | Mutations › % Hommes | dont mutations MESR › Sorties | dont mutations MESR › Entrées | dont mutations MESR › Réintégrations | dont mutations MESR › Total entrées |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3057,7 +3040,7 @@ Les bourses sur critères sociaux sont l’élément central du dispositif. Elle
 Les effectifs de boursiers représentent 38% des étudiants inscrits dans une formation ouvrant droit à bourses .
 
 <!-- tableau id=p123-t450 pages=123 -->
-Évolution du montant annuel des bourses sur critères sociaux
+- **Titre** : Évolution du montant annuel des bourses sur critères sociaux
 
 |  | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3069,7 +3052,7 @@ Les effectifs de boursiers représentent 38% des étudiants inscrits dans une fo
 <!-- /tableau -->
 
 <!-- tableau id=p123-t641 pages=123 -->
-Évolution des effectifs BCS*
+- **Titre** : Évolution des effectifs BCS*
 
 | Types de bourses | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3112,10 +3095,8 @@ Enfin dans le cadre des aides spécifiques, un bachelier, qui dans le cadre de l
 
 En 2017, les CROUS ont attribué 72 010 aides ponctuelles. Les motifs d’attribution sont les suivants : le logement (32 %), l’aide alimentaire (20 %), les frais d’études (14 %) et les aides pour difficultés particulières (11 %). Au titre de l’année 2017-2018, 5 571 allocations annuelles ont été accordées. Par ordre d’importance les motifs d’attribution d’une aide d’urgence annuelle sont la rupture familiale (44 %), l’indépendance avérée et les difficultés particulières (21 %).
 
-###### Évolution du budget consacré aux bourses et aides de l'enseignement supérieur (en M€)
-
 <!-- tableau id=p125-t360 pages=125 -->
-Évolution du budget consacré aux bourses et aides de l'enseignement supérieur (en M€)
+- **Titre** : Évolution du budget consacré aux bourses et aides de l'enseignement supérieur (en M€)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3546,7 +3527,7 @@ Objectifs Principaux
 0
 
 <!-- tableau id=p145-t383 pages=145 -->
-Source MESRI - SIES - Enquête sur la ventilation des crédits budgétaires MIRES par objectif socio-économique
+- **Titre** : Source MESRI - SIES - Enquête sur la ventilation des crédits budgétaires MIRES par objectif socio-économique
 
 | Avancement général des connaissances - Recherche fondamentale en M€ - 2018 | Objectifs Principaux | Objectifs Liés |
 | --- | --- | --- |
@@ -3705,10 +3686,8 @@ Millions d'euros
 
 Cf. annexe méthodologique II. Source : DEPP, Compte de l’éducation Les moyens alloués aux programmes 150 et 231 (voir annexe 1), seuls programmes de la MIRES retenus dans le champ de la DIE, sont en hausse de 2,8 % en 2017 après trois ans de croissance très ralentie (+ 0,4 % en 2016 après + 0,7 % en 2015, + 0,5 % en 2014). En 2017 le MESR finance ainsi 49,7 % (programmes 150 et 231) de la DIE de l’enseignement supérieur, le MEN 10,6 % à travers les moyens alloués aux STS et aux CPGE. En tenant compte du financement apporté par les autres ministères, l’État assure plus des deux tiers du financement de la DIE. Les collectivités locales participent pour 10,7 %, les ménages pour 8,7 % et les entreprises pour 9,4 %.
 
-##### Tableau 1 : Financeurs de la DIE pour l’enseignement supérieur
-
 <!-- tableau id=p152-t567 pages=152 -->
-Tableau 1 : Financeurs de la DIE pour l’enseignement supérieur
+- **Titre** : Tableau 1 : Financeurs de la DIE pour l’enseignement supérieur
 
 |  | 2007 (en %) | 2014 (en%) | 2015 (en %) | 2016 (en %) | 2017 p (en %) | 2017 p (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3733,10 +3712,8 @@ Source : DEPP, Compte de l’éducation
 
 La croissance de la DIE peut être décomposée en la somme des contributions de ses différentes composantes : dépenses du MESR, du MEN, des autres ministères, des collectivités territoriales, des autres administrations, des entreprises et des ménages. La contribution d'un financeur est égale au produit du taux de croissance de ses dépenses d’éducation par son poids dans la DIE à la période précédente. En 2017, la plus forte contribution à la hausse de la DIE du supérieur est celle du MESR. Sur plus longue période, entre 2007 et 2017, l’ensemble des financements de l’État représentent plus de la moitié de la contribution à la croissance. Dans cette décennie, la DIE de l’enseignement supérieur progresse de 29,5 %, soit plus que les financements du MESR (+ 26,2 %).
 
-##### Tableau 2 : Évolution des différents financeurs et contributions à la croissance
-
 <!-- tableau id=p153-t275 pages=153 -->
-Tableau 2 : Évolution des différents financeurs et contributions à la croissance
+- **Titre** : Tableau 2 : Évolution des différents financeurs et contributions à la croissance
 
 |  | Evol 2017/2007 | Evol 2015/2014 | Evol 2016/2015 | Evol 2017p/2016 | contrib. Évol 2017p/2007 (points) | contrib. Évol 2015/2014 (points) | contrib. Évol 2016/2015 (points) | contrib. Évol 2017 p/2016 (points) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3779,10 +3756,8 @@ La croissance de la DIE en 2017 (+2,6 %) est plus forte que celle des effectifs 
 
 Source : DEPP, Compte de l’éducation
 
-##### Tableau 3 – Décomposition de l’évolution de la dépense moyenne par étudiant
-
 <!-- tableau id=p154-t418 pages=154 -->
-Tableau 3 – Décomposition de l’évolution de la dépense moyenne par étudiant
+- **Titre** : Tableau 3 – Décomposition de l’évolution de la dépense moyenne par étudiant
 
 |  | DIE Sup. Total. (millions €) (1) | Effectifs étudiants Total : (**) (2) | Dépense moyenne (euros courants) (3)=(1)/(2) | Hausse du prix du PIB Dépense moyenne au (entre l'année prix 2017(5)=(3)x(4) considérée et 2017) (4) |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3983,9 +3958,9 @@ En 2016, la part de la DIRDE financée par les administrations s’élève à 8,
 |  | Unité | 1995 | 2000 | 2005 | 2006(r) | 2007 | 2008 | 2009(r) | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016(sd) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DIRDE / PIB | % | 1,37 | 1,31 | 1,27 | 1,29 | 1,28 | 1,29 | 1,36 | 1,38 | 1,40 | 1,44 | 1,44 | 1,45 | 1,44 | 1,44 |
-<!-- /tableau -->
 
-Source : MESRI-SIES. (sd) semi-défintif En 2016, la dépense intérieure de recherche des entreprises s’établit à 1,44 % du PIB. Ce niveau est le même depuis 2012.
+- **Source** : MESRI-SIES. (sd) semi-défintif En 2016, la dépense intérieure de recherche des entreprises s’établit à 1,44 % du PIB. Ce niveau est le même depuis 2012.
+<!-- /tableau -->
 
 Cet indicateur est dans la moyenne des pays de l’OCDE. Cependant, en France, l’investissement privé dans la R&D reste un point faible. Cette faiblesse est liée, notamment, à la structure du tissu économique français, dominé par des activités économiques à faible intensité de recherche et par la faiblesse (en nombre) du tissu de grosses PME et ETI. À titre de comparaison, en Corée du Sud, au Japon, en Suède et en Autriche, où l’effort total de recherche excède 3 % du PIB, l’investissement privé dans la R&D est au moins égal à 1,70 % du PIB.
 
@@ -4006,7 +3981,7 @@ Après une décennie d’érosion, la part européenne et la part mondiale des d
 <!-- entete-page: PLF 2019 Rapport sur les politiques nationales de recherche et de formations supérieures LES OBJECTIFS ET LES INDICATEURS DE PERFORMANCE DE LA MIRES 161 -->
 
 <!-- tableau id=p161-t152 pages=161 -->
-Le tableau suivant indique qu’en 2016, dernière année disponible, la France dépose relativement plus de demandes de brevets à l’OEB en électronique-électricité et en chimie-matériaux.
+- **Titre** : Le tableau suivant indique qu’en 2016, dernière année disponible, la France dépose relativement plus de demandes de brevets à l’OEB en électronique-électricité et en chimie-matériaux.
 
 | Part de la France dans la production technologique européenne par domaine | Unité | 1995 | 2000 | 2005 | 2010 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4019,7 +3994,7 @@ Le tableau suivant indique qu’en 2016, dernière année disponible, la France 
 <!-- /tableau -->
 
 <!-- tableau id=p161-t325 pages=161 -->
-Données OEB - Patstat (avril 2017), OCDE - Regpat, calculs OST - Hcéres
+- **Titre** : Données OEB - Patstat (avril 2017), OCDE - Regpat, calculs OST - Hcéres
 
 | Part de la France dans les brevets délivrés par l’USPTO tous domaines | Unité | 1995 | 2000 | 2005 | 2010 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4037,7 +4012,7 @@ Après près une décennie d’érosion, la part européenne des brevets améric
 ### Objectif n°3 : participer activement à la construction de l’espace européen de la recherche.
 
 <!-- tableau id=p162-t192 pages=162 -->
-Indicateur 3-1 : taux de participation aux projets de recherche financés par les PCRDT et PCRI
+- **Titre** : Indicateur 3-1 : taux de participation aux projets de recherche financés par les PCRDT et PCRI
 
 | Taux de participation aux projets de recherche financés par les PCRI (calculé en nombre de participations) | Unité | 5e PCRD | 6e PCRD | 7e PCRD | H2020 (actualisation juillet 2015) | H2020 (actualisation juillet 2016) | H2020 (actualisation novembre 2016) | H2020 (actualisation juin 2018) uniquement beneficiary |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4070,7 +4045,7 @@ L’indicateur de coordination est le taux de coordination, par les laboratoires
 <!-- entete-page: PLF 2019 Rapport sur les politiques nationales de recherche et de formations supérieures LES OBJECTIFS ET LES INDICATEURS DE PERFORMANCE DE LA MIRES 163 -->
 
 <!-- tableau id=p163-t149 pages=163 -->
-Indicateur 3-3 : part des articles co-publiés avec uniquement des pays membres de l’Union européenne (UE 28), pour la France, l’Allemagne et le Royaume-Uni
+- **Titre** : Indicateur 3-3 : part des articles co-publiés avec uniquement des pays membres de l’Union européenne (UE 28), pour la France, l’Allemagne et le Royaume-Uni
 
 | Part des articles co-publiés avec uniquement un pays membre de l’UE 28 (toutes disciplines) | Unité | 2005 | 2010 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- |
@@ -4189,7 +4164,7 @@ Les financements reçus de l’étranger et des organisations internationales s�
 <!-- entete-page: 168 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2019 -->
 
 <!-- tableau id=p168-t134 pages=168 -->
-Les flux avec le secteur de l'étranger de 2005 à 2016 par acteur français
+- **Titre** : Les flux avec le secteur de l'étranger de 2005 à 2016 par acteur français
 
 | en millions d'euros courants | 2005 | 2006 (r) | 2007 | 2008 | 2009 (r) | 2010 | 2011 | 2012 | 2013 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4200,9 +4175,9 @@ Les flux avec le secteur de l'étranger de 2005 à 2016 par acteur français
 | Solde ressources - dépenses | -427 | -834 | -803 | -1 162 | -1 653 | -1 372 | -1 362 | -2 018 | -2 015 -3 356 | -3 648 | -3 493 |
 | Solde pour les administrations | -1 316 | -1 471 | -1 467 | -1 669 | -1 770 | -1 434 | -1 415 | -1 546 | -1 826 -1 335 (1) | -1 731 | -1 798 |
 | Solde pour les entreprises | 889 | 637 | 664 | 507 | 116 | 62 | 53 | -473 | -189 - 2 021 (2) | -1 917 | -1 696 |
-<!-- /tableau -->
 
-Source : MESRI-SIES
+- **Source** : MESRI-SIES
+<!-- /tableau -->
 
 (r) Ruptures de série : à partir de 2006, les entreprises employant moins de 1 chercheur en ETP sont incluses dans les résultats. A compter de 2009, les dépenses de R&D des ministères et de certains organismes publics financeurs de R&D font l’objet d’une nouvelle méthode d’estimation.
 
@@ -4227,10 +4202,8 @@ La rupture de séries en 2014 est due, pour les CHU, à une meilleure prise en c
 <!-- p. 169 -->
 <!-- entete-page: PLF 2019 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 169 -->
 
-## 15. Les activités de R&D dans le monde et la place de la France
-
 <!-- tableau id=p169-t181 pages=169 -->
-\15. Les activités de R&D dans le monde et la place de la France
+- **Titre** : 15. Les activités de R&D dans le monde et la place de la France
 
 | Dépenses de R&D et effectifs de chercheurs des principaux pays et zones économiques Dépenses intérieures de R&D Chercheurs Année M$ (*) effort de recherche (%) (**) Année ETP (***) pour mille actifs OCDE 2016 1 266 135 c 2,34 2015 4 770 739 c 7,7 États-Unis 2016 511 089 dp 2,74 2015 1 379 977 e 8,7 Chine 2016 451 201 2,11 2016 1 692 176 2,1 Union européenne à 28 2016 391 953 c 1,93 2016 1 889 183 c 7,7 Japon 2016 168 645 3,14 2016 665 566 d 10,0 Allemagne 2016 118 159 2,93 2016 400 821 e 9,3 Corée du Sud 2016 79 354 4,23 2016 361 292 13,3 France 2016 61 456 2,22 2016 284 766 9,6 Royaume-Uni 2016 47 245 p 1,69 2016 291 416 p 8,8 Fédération de Russie 2016 39 882 1,10 2016 428 884 5,6 Taipei 2016 35 757 3,16 2016 147 710 12,6 Italie 2016 29 916 p 1,29 2016 126 674 p 4,9 Canada 2016 26 072 p 1,60 2014 162 090 8,4 Australie 2015 21 199 e 1,88 2010 100 414 e 8,6 Espagne 2016 20 007 1,19 2016 126 633 d 5,5 Turquie 2016 18 963 0,94 2016 100 158 3,3 Suisse 2015 17 788 3,37 2015 43 740 8,4 Pays-Bas 2016 17 493 p 2,03 2016 82 264 p 9,1 Suède 2016 15 796 p 3,25 2016 70 372 p 13,3 Autriche 2016 13 625 p 3,09 2016 44 933 dp 10,0 Israël 2016 13 536 de 4,25 2012 63 521 de 17,6 Belgique 2016 13 088 p 2,49 2016 53 771 p 10,8 Sources : OCDE (PIST 2018-1), MESRI-SIES (*) A la parité des pouvoirs d'achat (PPA) courante. (**) Dépenses intérieures de R&D rapportées au PIB, (***) Evalué en équivalent temps plein (ETP) et y compris les ingénieurs de recherche. b) Rupture de série | Dépenses de R&D et effectifs de chercheurs des principaux pays et zones économiques Dépenses intérieures de R&D Chercheurs Année M$ (*) effort de recherche (%) (**) Année ETP (***) pour mille actifs OCDE 2016 1 266 135 c 2,34 2015 4 770 739 c 7,7 États-Unis 2016 511 089 dp 2,74 2015 1 379 977 e 8,7 Chine 2016 451 201 2,11 2016 1 692 176 2,1 Union européenne à 28 2016 391 953 c 1,93 2016 1 889 183 c 7,7 Japon 2016 168 645 3,14 2016 665 566 d 10,0 Allemagne 2016 118 159 2,93 2016 400 821 e 9,3 Corée du Sud 2016 79 354 4,23 2016 361 292 13,3 France 2016 61 456 2,22 2016 284 766 9,6 Royaume-Uni 2016 47 245 p 1,69 2016 291 416 p 8,8 Fédération de Russie 2016 39 882 1,10 2016 428 884 5,6 Taipei 2016 35 757 3,16 2016 147 710 12,6 Italie 2016 29 916 p 1,29 2016 126 674 p 4,9 Canada 2016 26 072 p 1,60 2014 162 090 8,4 Australie 2015 21 199 e 1,88 2010 100 414 e 8,6 Espagne 2016 20 007 1,19 2016 126 633 d 5,5 Turquie 2016 18 963 0,94 2016 100 158 3,3 Suisse 2015 17 788 3,37 2015 43 740 8,4 Pays-Bas 2016 17 493 p 2,03 2016 82 264 p 9,1 Suède 2016 15 796 p 3,25 2016 70 372 p 13,3 Autriche 2016 13 625 p 3,09 2016 44 933 dp 10,0 Israël 2016 13 536 de 4,25 2012 63 521 de 17,6 Belgique 2016 13 088 p 2,49 2016 53 771 p 10,8 Sources : OCDE (PIST 2018-1), MESRI-SIES (*) A la parité des pouvoirs d'achat (PPA) courante. (**) Dépenses intérieures de R&D rapportées au PIB, (***) Evalué en équivalent temps plein (ETP) et y compris les ingénieurs de recherche. b) Rupture de série |
 | --- | --- |
@@ -4299,7 +4272,7 @@ Dans le domaine de l’emploi scientifique, la France emploie 284 800 chercheurs
 En 2016, 65,0 % de l’activité de R&D en France est exécutée par les entreprises. Cette proportion est légèrement supérieure à celle de l’ensemble des pays de l’Union européenne à 28 (64,2 %), mais inférieure à celle de l’ensemble des pays de l’OCDE (69,2 %). En 2016, avec une dépense de 40 Md$ (en parité de pouvoir d’achat courante), la R&D des entreprises françaises se maintient au cinquième rang des pays de l’OCDE, derrière celle des États-Unis (364 Md$ en 2016), du Japon (133 Md$), de l’Allemagne (81 Md$), de la Corée du Sud (62 Md$), et devant celle du Royaume-Uni (32 Md$). Relativement à la valeur ajoutée des branches marchandes - mesure du potentiel économique, hors services financiers et non marchands, harmonisée au niveau international par l'OCDE - la France, avec 2,52 % en 2016, se situe derrière la Corée du Sud (4,83 %), le Japon (3,42 %), l'Allemagne (3,14 %) et les États-Unis (3,09 %). Au sein de l’Union européenne, d’autres pays comme la Suède et l’Autriche ont des dépenses intérieures de R&D dans le secteur des entreprises qui représentent une part de la valeur ajoutée des branches marchandes supérieure à la France avec respectivement 3,67 % et 3,42 %.
 
 <!-- tableau id=p171-t517 pages=171 -->
-Dépenses intérieures de R&D des entreprises dans les principaux pays en 2016
+- **Titre** : Dépenses intérieures de R&D des entreprises dans les principaux pays en 2016
 
 |  | en M$ (*) |  | en % de la DIRD | en % de la DIRD | en % de la VA des branches marchandes | en % de la VA des branches marchandes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4338,9 +4311,9 @@ Le financement public de la R&D couvre à la fois les subventions et les soutien
 | Corée du Sud | 2016 | 75,4 | 23,6 | 0,94 | 4,2 | 7,2 |
 | France | 2016 | 55,5 | 36,7 | 7,72 | 8,4 | 5,1 |
 | Royaume-Uni | 2015 | 49,0 | 33,9 | 17,09 | 9,3 | 3,9 |
-<!-- /tableau -->
 
-Sources : OCDE (PIST 2018-1) et MESRI-SIES
+- **Source** : OCDE (PIST 2018-1) et MESRI-SIES
+<!-- /tableau -->
 
 (*) Le secteur public recouvre l'Etat, l'enseignement supérieur et les ISBL
 
@@ -4438,7 +4411,7 @@ En 2016, la dépense intérieure de recherche et développement des entreprises 
 | Taux de croissance annuel en % (en volume *) | 1,7% 2,5% 2,8% 4,1% | 2,9% 1,0% | 1,2% | 0,6% | 1,4% 0,6% |
 |  |  |  |  | Sources : MESRI-SIES et Insee |  |
 
-* Calculé selon l'indice implicite du prix du PIB (base 2014)
+- **Note** : * Calculé selon l'indice implicite du prix du PIB (base 2014)
 <!-- /tableau -->
 
 (sd) données semi-définitives (p) estimations
@@ -4490,10 +4463,8 @@ En 2016, les entreprises françaises emploient 255 000 personnes en équivalent 
 
 En 2016, 83 % des entreprises qui mènent des travaux de R&D en interne emploient moins de 5 chercheurs et ingénieurs de R&D. Ces entreprises ont engagé 3,4 Md€ de dépenses intérieures de R&D en 2016, soit 11 % de l’ensemble de la DIRD des entreprises. Elles bénéficient de 11 % des financements publics (hors crédits d'impôt) et emploient 13 % des chercheurs et ingénieurs de R&D du secteur privé. À l’opposé, seules 2 % des entreprises qui réalisent des travaux de R&D en interne emploient au moins 50 chercheurs et ingénieurs de R&D. Elles engagent 70 % des dépenses intérieures de R&D des entreprises et emploient 65 % des 170 000 chercheurs et ingénieurs travaillant en entreprise. Elles obtiennent 77 % des financements publics.
 
-##### Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs
-
 <!-- tableau id=p177-t666 pages=177 -->
-Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs
+- **Titre** : Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs
 
 | Nombre de chercheurs en ETP | Nombre d'entreprises en % du total | (en ETP) en 2016 › Effectif de chercheurs en ETP en % du total | Dépenses intérieures › en M€ | Dépenses intérieures › en % du total | Financements publics › en M€ | Financements publics › en % du total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4504,9 +4475,9 @@ Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs
 | de 50 à 99 chercheurs | 1,2 | 16 101 9,5 | 3 209 | 10,0 | 207 | 7,6 |
 | 100 chercheurs et plus | 1,1 | 94 850 55,7 | 19 397 | 60,3 | 1 911 | 69,5 |
 | Total entreprises | 100 | 170 310 100 | 32 181 | 100 | 2 748 | 100 |
-<!-- /tableau -->
 
-Source : MESRI-SIES
+- **Source** : MESRI-SIES
+<!-- /tableau -->
 
 <!-- p. 178 -->
 <!-- entete-page: 178 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2019 -->
@@ -4829,7 +4800,7 @@ En moyenne sur les exercices 2015 et 2016, six régions ont dédié au moins 10 
 ### 19.1. La R&D en France
 
 <!-- tableau id=p186-t216 pages=186 -->
-Financement et exécution de la R&D en France entre 1980 et 2017
+- **Titre** : Financement et exécution de la R&D en France entre 1980 et 2017
 
 |  | 1980 | 1985 | 1990 | 1995 | 2000 | 2005 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4865,9 +4836,9 @@ Financement et exécution de la R&D en France entre 1980 et 2017
 | › Exécution par les administrations(en M€ courants) (**) | 16 772 16 786 | 17 794 18 083 | 17 295 | 17 352 | 17 580 |
 | › Exécution par les entreprises(en M€ courants) | 30 590 31 133 | 31 133 31 665 | 31 665 | 32 181 | 32 579 |
 | › Exécution par les administrations (en % de la DIRD) | 35,4 35,0 | 36,4 36,3 | 35,3 | 35,0 | 35,0 |
-<!-- /tableau -->
 
-Sources : MESRI-SIES et Insee
+- **Source** : MESRI-SIES et Insee
+<!-- /tableau -->
 
 * Evalué sur la base de l'évolution du prix du PIB, en moyenne annuelle par période de cinq ans entre 1980 et 2010
 
@@ -4918,7 +4889,7 @@ Concernant les dépenses extérieures des entreprises, les données de 2014 int�
 | Autres activités non comprises ailleurs | 230 | 0,7 | s s |  | 5 | 0,2 |
 | Ensemble | 32 181 | 100 | 11 653 | 100 | 2 748 | 100 |
 
-Source : MESRI-SIES (s) Secret statistique
+- **Source** : MESRI-SIES (s) Secret statistique
 <!-- /tableau -->
 
 <!-- p. 188 -->
@@ -5378,10 +5349,8 @@ Les écoles d’enseignement supérieur du MTES conduisent une politique d’ouv
 
 ## Présentation des différents établissements supérieurs
 
-##### 1. La structure juridique des établissements :
-
 <!-- tableau id=p210-t403 pages=210 -->
-\1. La structure juridique des établissements :
+- **Titre** : 1. La structure juridique des établissements :
 
 | Établissement | Statut | Part des élèves fonctionnaires | Opérateur | Programme de rattachement |
 | --- | --- | --- | --- | --- |
@@ -5400,10 +5369,8 @@ Les établissements sont placés sous des tutelles différentes au sein du minis
 <!-- p. 211 -->
 <!-- entete-page: PLF 2019 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 211 -->
 
-##### 2. L’activité des établissements : formations dispensées et diplômes délivrés (à caractère généraliste ou à finalité professionnelle, durée de la formation et niveau du diplôme, habilitation…), évolutions significatives.
-
 <!-- tableau id=p211-t180 pages=211 -->
-\2. L’activité des établissements : formations dispensées et diplômes délivrés  (à caractère généraliste ou à finalité professionnelle, durée de la formation et niveau du diplôme, habilitation…), évolutions significatives.
+- **Titre** : 2. L’activité des établissements : formations dispensées et diplômes délivrés  (à caractère généraliste ou à finalité professionnelle, durée de la formation et niveau du diplôme, habilitation…), évolutions significatives.
 
 | ECOLE | DIPLÔMES | THEMATIQUES | DEBOUCHES PROFESSIONNELS |
 | --- | --- | --- | --- |
@@ -6111,10 +6078,8 @@ En augmentation de plus de 1000 stagiaires par rapport à 2016, 21 519 stagiaire
 <!-- p. 245 -->
 <!-- entete-page: PLF 2019 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 245 -->
 
-##### Enquête annuelle sur l'activité des établissements - Année civile 2016 Formations aux diplômes de tous niveaux du ministère des sports, se déroulant dans les établissements.
-
 <!-- tableau id=p245-t292 pages=245 -->
-Enquête annuelle sur l'activité des établissements - Année civile 2016 Formations aux diplômes de tous niveaux du ministère des sports, se déroulant dans les établissements.
+- **Titre** : Enquête annuelle sur l'activité des établissements - Année civile 2016 Formations aux diplômes de tous niveaux du ministère des sports, se déroulant dans les établissements.
 
 | Établissements | Nombre de stagiaires inscrits en 2017 › Niveau 5 & 6 | Nombre de stagiaires inscrits en 2017 › Niveau 4 | Nombre de stagiaires inscrits en 2017 › Niveau post-bac (3, 2,1). | Nombre de stagiaires inscrits en 2017 › Totaux |
 | --- | --- | --- | --- | --- |
@@ -6672,10 +6637,8 @@ Source des données : LADOM, GIP Cadre Avenir, Services déconcentrés de l'Éta
 <!-- p. 269 -->
 <!-- entete-page: PLF 2019 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 269 -->
 
-## Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2017 et prévision / LFI 2018
-
 <!-- tableau id=p269-t171 pages=269-270 -->
-Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2017 et prévision / LFI 2018
+- **Titre** : Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2017 et prévision / LFI 2018
 
 | Missions-Programmes | Exécution 2017 (M€) › AE | Exécution 2017 (M€) › CP | LFI 2018 (M€) › AE | LFI 2018 (M€) › CP | ETPT › 2017 | ETPT › 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6962,10 +6925,8 @@ Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exéc
 <!-- p. 276 -->
 <!-- entete-page: 276 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2019 -->
 
-## Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
-
 <!-- tableau id=p276-t171 pages=276-279 -->
-Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
+- **Titre** : Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
 
 | Nom de l'établissement | Sigle | Statut |
 | --- | --- | --- |
@@ -7003,10 +6964,8 @@ Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les po
 <!-- p. 282 -->
 <!-- entete-page: 282 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2019 -->
 
-## Annexe 5 : Vague contractuelle D (2019-2023)
-
 <!-- tableau id=p282-t155 pages=282 -->
-Annexe 5 : Vague contractuelle D (2019-2023)
+- **Titre** : Annexe 5 : Vague contractuelle D (2019-2023)
 
 |  | Vague D (2019-2023) |  |
 | --- | --- | --- |
@@ -7239,10 +7198,8 @@ Activité transversale par nature, le design ne constitue pas un champ de recher
 <!-- p. 296 -->
 <!-- entete-page: 296 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2019 -->
 
-## Annexe 7 : La liste des organismes de recherche (principaux organismes sous la tutelle du MESRI)
-
 <!-- tableau id=p296-t171 pages=296 -->
-Annexe 7 : La liste des organismes de recherche (principaux organismes sous la tutelle du MESRI)
+- **Titre** : Annexe 7 : La liste des organismes de recherche (principaux organismes sous la tutelle du MESRI)
 
 | Nom de l’établissement | Sigle | Statut |
 | --- | --- | --- |
@@ -7277,10 +7234,8 @@ Annexe 7 : La liste des organismes de recherche (principaux organismes sous la t
 
 ## Annexe 8 : Liste des TGIR
 
-## Infrastructures de recherche 2018 : liste des OI, TGIR, IR, Projets
-
 <!-- tableau id=p297-t171 pages=297 -->
-Infrastructures de recherche 2018 : liste des OI, TGIR, IR, Projets
+- **Titre** : Infrastructures de recherche 2018 : liste des OI, TGIR, IR, Projets
 
 | Sciences Humaines et Sociales | Sciences Humaines et Sociales | Sciences Humaines et Sociales | Sciences Humaines et Sociales |
 | --- | --- | --- | --- |
@@ -7452,10 +7407,8 @@ Infrastructures de recherche 2018 : liste des OI, TGIR, IR, Projets
 
 ## Glossaire des sigles
 
-## A
-
 <!-- tableau id=p301-t188 pages=301-305 -->
-A
+- **Titre** : A
 
 |  |  |
 | --- | --- |
@@ -7771,10 +7724,8 @@ A
 <!-- p. 306 -->
 <!-- entete-page: 306 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2019 -->
 
-## L
-
 <!-- tableau id=p306-t131 pages=306-308 -->
-L
+- **Titre** : L
 
 |  |  |
 | --- | --- |

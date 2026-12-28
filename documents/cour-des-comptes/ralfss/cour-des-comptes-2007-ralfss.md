@@ -34,7 +34,7 @@ errata: []
 <!-- p. 2 -->
 
 <!-- tableau id=p002-t173 pages=2 -->
-SOMMAIRE I
+- **Titre** : SOMMAIRE I
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -68,7 +68,7 @@ SOMMAIRE I
 <!-- p. 3 -->
 
 <!-- tableau id=p003-t173 pages=3 -->
-COUR DES COMPTES II
+- **Titre** : COUR DES COMPTES II
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -105,7 +105,7 @@ COUR DES COMPTES II
 <!-- p. 4 -->
 
 <!-- tableau id=p004-t173 pages=4 -->
-SOMMAIRE III
+- **Titre** : SOMMAIRE III
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -140,7 +140,7 @@ SOMMAIRE III
 <!-- p. 5 -->
 
 <!-- tableau id=p005-t173 pages=5 -->
-COUR DES COMPTES IV
+- **Titre** : COUR DES COMPTES IV
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -171,7 +171,7 @@ COUR DES COMPTES IV
 <!-- p. 6 -->
 
 <!-- tableau id=p006-t173 pages=6 -->
-SOMMAIRE V
+- **Titre** : SOMMAIRE V
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -203,7 +203,7 @@ SOMMAIRE V
 <!-- p. 7 -->
 
 <!-- tableau id=p007-t173 pages=7 -->
-COUR DES COMPTES VI
+- **Titre** : COUR DES COMPTES VI
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -234,7 +234,7 @@ COUR DES COMPTES VI
 <!-- p. 8 -->
 
 <!-- tableau id=p008-t173 pages=8 -->
-SOMMAIRE VII
+- **Titre** : SOMMAIRE VII
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -268,7 +268,7 @@ SOMMAIRE VII
 <!-- p. 9 -->
 
 <!-- tableau id=p009-t173 pages=9 -->
-COUR DES COMPTES VIII
+- **Titre** : COUR DES COMPTES VIII
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -299,7 +299,7 @@ COUR DES COMPTES VIII
 <!-- p. 10 -->
 
 <!-- tableau id=p010-t173 pages=10 -->
-SOMMAIRE IX
+- **Titre** : SOMMAIRE IX
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -610,7 +610,7 @@ a)  Tableau d’équilibre 2006 (en loi de financement)
 Le tableau d’équilibre du régime général établi par la direction de la sécurité sociale au titre de 2006 est présenté ci-dessous. Les soldes réalisés au titre de 2005, prévisionnels initiaux (LFSS 2006), prévisionnels révisés (LFSS 2007) sont rappelés à titre de comparaison.
 
 <!-- tableau id=p027-t389 pages=27 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Réalisé 2006 › Recettes | Réalisé 2006 › Dépenses | Réalisé 2006 › Solde | Solde 2005 | Prévisions initiales 2006 LFSS 2006 | Prévisions révisées 2006 LFSS 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -619,9 +619,9 @@ En Md€
 | Famille | 52,5 | 53,4 | -0,9 | -1,3 | -1,2 | -1,3 |
 | Accidents du travail et maladies professionnelles | 9,8 | 9,9 | -0,1 | -0,4 | -0,2 | 0,0 |
 | Total (après neutralisation des transferts entre branches) | 277,8 | 286,6 | -8,7 | -11,6 | -8,9 | -9,7 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (données 2006), LFSS 2006 et 2007 (données prévisionnelles et 2005)
+- **Source** : Direction de la sécurité sociale (données 2006), LFSS 2006 et 2007 (données prévisionnelles et 2005)
+<!-- /tableau -->
 
 b)  Résultats comptables consolidés (établis par la Cour)
 
@@ -631,7 +631,7 @@ Le tableau ci-dessous présente les données consolidées du régime général �
 <!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t186 pages=28 -->
-En Md€
+- **Titre** : En Md€
 
 | Exercice 2006 | Produits | Charges | Résultat net |
 | --- | --- | --- | --- |
@@ -650,7 +650,7 @@ Source Cour des comptes
 a)  Tableau d’équilibre 2006 (en loi de financement)
 
 <!-- tableau id=p028-t386 pages=28 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Réalisé 2006 › Recettes | Réalisé 2006 › Dépenses | Réalisé 2006 › Solde | Solde 2005 | Prévisions initiales 2006 LFSS 2006 | Prévisions révisées 2006 LFSS 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -675,7 +675,7 @@ AVIS SUR LES TABLEAUX D’EQUILIBRE
 b)  Résultats comptables consolidés (établis par la Cour)
 
 <!-- tableau id=p029-t211 pages=29 -->
-En Md€
+- **Titre** : En Md€
 
 | Exercice 2006 | Produits | Charges | Résultat net |
 | --- | --- | --- | --- |
@@ -694,7 +694,7 @@ Ce tableau, comme le précédent, n’intègre pas les déficits qui proviennent
 #### 3 – Tableau d’équilibre des organismes concourant au financement des régimes de base de sécurité sociale
 
 <!-- tableau id=p029-t460 pages=29 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Réalisé 2006 › Recettes | Réalisé 2006 › Dépenses | Réalisé 2006 › Solde | Solde 2005 | Prévisions initiales 2006 LFSS 2006 | Prévisions révisées 2006 LFSS 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -755,7 +755,7 @@ En 2006, les comptes sociaux ont été affectés à divers degrés par des mesur
 Le schéma suivant, présenté dans le RALFSS 2005, actualise l’architecture de la sécurité sociale, ainsi que l’étendue des risques pris en charge par les différents régimes et organismes.
 
 <!-- tableau id=p032-t232 pages=32 -->
-Les régimes de base : schéma d’organisation des branches en 2006
+- **Titre** : Les régimes de base : schéma d’organisation des branches en 2006
 
 |  |
 | --- |
@@ -878,7 +878,7 @@ b)  Evolution des produits des régimes de sécurité sociale
 Les produits des régimes de base en 2006. Prévisions et réalisations (en droits constatés)
 
 <!-- tableau id=p034-t438 pages=34 -->
-En Md€
+- **Titre** : En Md€
 
 | Catégories de produits | Réalisations 2005 (1) | LFSS 2006 initiale (2) | Agrégats révisés LFSS 2007 | Réalisations 2006 (3) | 2006/2005 (3)/(1) | Ecart entre réalisation et LFSS initiale (3)-(2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -911,7 +911,7 @@ D'après les estimations transmises début juillet par le ministère de l’éco
 Les produits du régime général en 2006. Prévisions et réalisations (en droits constatés)
 
 <!-- tableau id=p035-t381 pages=35 -->
-En Md€
+- **Titre** : En Md€
 
 | Catégories de produits | Réalisations 2005 (1) | LFSS 2006 initiale (2) | Agrégats 2006 révisés LFSS 2007 | Réalisations 2006 (3) | 2006/2005 (3)/(1) | Ecart entre réalisation et LFSS initiale (3)-(2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -944,7 +944,7 @@ Données issues des tableaux d’équilibre
 Tableaux d’équilibre de la branche maladie en 2006
 
 <!-- tableau id=p036-t365 pages=36 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Réalisations 2005 (1) | LFSS 2006 initiale (2) | Agrégats 2006 révisés LFSS 2007 | Réalisations 2006 (3) | 2006/2005 (3)/(1) | Ecart entre réalisation et LFSS initiale (3)- |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -979,7 +979,7 @@ Les données reprises dans le tableau ci-après ont été révisées par la Cour
 Comptes de la branche maladie du régime général
 
 <!-- tableau id=p037-t334 pages=37 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2005 | 2006 | Evolution en % |
 | --- | --- | --- | --- |
@@ -1018,7 +1018,7 @@ b)  La branche AT-MP15
 Tableaux d’équilibre de la branche AT-MP en 2006
 
 <!-- tableau id=p038-t458 pages=38 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Réalisations 2005 (1) | LFSS 2006 initiale 2) | Agrégats 2006 révisés LFSS 2007 | Réalisations 2006 (3) | 2006/2005 (3)/(1) | Ecart entre réalisation et LFSS initiale 3)-(2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,7 +1051,7 @@ c)  La branche retraite
 Tableaux d’équilibre de la branche retraite en 2006
 
 <!-- tableau id=p039-t322 pages=39 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Réalisations 2005 (1) | LFSS 2006 initiale (2) | Agrégats 2006 révisés LFSS 2007 | Réalisations 2006 (3) | 2006/2005 (3)/(1) | Ecart entre réalisation et LFSS initiale (3)-(2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1085,7 +1085,7 @@ Analyse des principales évolutions constatées en 200617
 Charges de la branche retraite du régime général
 
 <!-- tableau id=p040-t356 pages=40 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2005 | 2006 | Evolution en % |
 | --- | --- | --- | --- |
@@ -1107,7 +1107,7 @@ En Md€
 | Charges exceptionnelles | 0,26 | 0,01 | -98,0 % |
 | Charges totales | 81 429,6 | 85 626,6 | 5,2 % |
 
-* salariés agricoles et cultes **chemins de fer secondaires. Source comptes combinés
+- **Note** : * salariés agricoles et cultes **chemins de fer secondaires. Source comptes combinés
 <!-- /tableau -->
 
 La hausse des pensions de droits propres (+6 %) traduit notamment la revalorisation des pensions au 1er janvier 2006 (+1,8 %), l’augmentation du nombre moyen de bénéficiaires (+3,3%) et celle de la
@@ -1142,7 +1142,7 @@ d)  La branche famille
 Tableaux d’équilibre de la branche famille en 2006
 
 <!-- tableau id=p042-t354 pages=42 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Réalisations 2005 (1) | LFSS 2006 initiale (2) | Agrégats 2006 révisés LFSS 2007 | Réalisations 2006 (3) | 2006/2005 (3)/(1) | Ecart entre réalisation et LFSS initiale (3)- |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1183,7 +1183,7 @@ Evolution des principaux postes de dépenses de la branche famille
 du régime général en 2006
 
 <!-- tableau id=p043-t344 pages=43 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2005 | 2006 | Evolution |
 | --- | --- | --- | --- |
@@ -1253,7 +1253,7 @@ Le déficit de l’exercice 2006 s’établit à 1,3 Md€ contre 2,0 Md€ en 2
 Comptes simplifiés du FSV
 
 <!-- tableau id=p046-t201 pages=46 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1294,7 +1294,7 @@ En 2006, le FFIPSA a été déficitaire de 1,3 Md€ contre 1,4 Md€ en 2005. C
 Les comptes du FFIPSA
 
 <!-- tableau id=p047-t293 pages=47 -->
-En M€ et en %
+- **Titre** : En M€ et en %
 
 | Branches |  | 2005 | 2006 | 2006/2005 |
 | --- | --- | --- | --- | --- |
@@ -1383,7 +1383,7 @@ Le déficit du régime général tel qu’il ressort des comptes combinés des b
 Résultats des branches du régime général
 
 <!-- tableau id=p051-t546 pages=51 -->
-En M€
+- **Titre** : En M€
 
 |  | 2005 | 2006 |
 | --- | --- | --- |
@@ -1408,7 +1408,7 @@ Le résultat combiné du régime général et du FSV passe alors de -8,7 Md€ �
 Le déficit de l’ensemble des régimes obligatoires de base s’établit en 2006 à 8 Md€ contre 11 Md€ en 2005 et le besoin de financement des régimes sociaux (y compris FSV et FFIPSA) à 10,2 Md€ contre 14,4 Md€ en 2005.
 
 <!-- tableau id=p052-t387 pages=52 -->
-En M€
+- **Titre** : En M€
 
 |  | 2005 | 2006 |
 | --- | --- | --- |
@@ -1459,7 +1459,7 @@ Ces dettes se décomposent comme suit :
 Les dettes de l’Etat envers la sécurité sociale au 31 décembre 2006
 
 <!-- tableau id=p054-t201 pages=54 -->
-En M€
+- **Titre** : En M€
 
 |  | Régime général | Autres régimes | Total |
 | --- | --- | --- | --- |
@@ -1519,7 +1519,7 @@ La loi de financement de la sécurité sociale pour 2006 (article 33) a autoris�
 Plafonds d’avances votés
 
 <!-- tableau id=p056-t453 pages=56 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2005 | 2006 |
 | --- | --- | --- |
@@ -1724,7 +1724,7 @@ Besoins de financement cumulés du régime général
 et des fonds de financement à fin 2006
 
 <!-- tableau id=p062-t212 pages=62 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2004 | 2005 | 2006 | Besoins de financement cumulés |
 | --- | --- | --- | --- | --- |
@@ -1733,7 +1733,7 @@ En Md€
 | FFIPSA | -3,2 (dette BAPSA) | -1,4 | -1,3 | -3,4** |
 | Total |  |  |  | -15,4 |
 
-* Les besoins de financement du régime général sont exprimés après reprise de dettes par la CADES ; en outre ce chiffre ne tient pas compte de l’excédent de 0,3 Md€ de la CNAVTS affecté au FRR. ** Le total de 3,4 Md€ rend compte de la reprise d’une partie du déficit du FFIPSA à hauteur de 2,5 Md€ par le budget de l’Etat en loi de finances rectificative pour 2005. Source LFSS pour 2006 pour la colonne 2006. Tableau Cour des comptes
+- **Note** : * Les besoins de financement du régime général sont exprimés après reprise de dettes par la CADES ; en outre ce chiffre ne tient pas compte de l’excédent de 0,3 Md€ de la CNAVTS affecté au FRR. ** Le total de 3,4 Md€ rend compte de la reprise d’une partie du déficit du FFIPSA à hauteur de 2,5 Md€ par le budget de l’Etat en loi de finances rectificative pour 2005. Source LFSS pour 2006 pour la colonne 2006. Tableau Cour des comptes
 <!-- /tableau -->
 
 ### B – Les scénarii 2007-2009 annexés aux projets de lois de financement
@@ -1773,7 +1773,7 @@ De même, le FFIPSA présente une dégradation sensible de ses résultats prévi
 Soldes prévisionnels 2007-2009
 
 <!-- tableau id=p063-t485 pages=63 -->
-En Md€
+- **Titre** : En Md€
 
 |  | FSV › 2007 | FSV › 2008 | FSV › 2009 | FSV › 2007-009 | FFIPSA › 2007 | FFIPSA › 2008 | FFIPSA › 2009 | FFIPSA › 2007-2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1800,7 +1800,7 @@ En application de la loi sur l’assurance maladie du 13 août 2004, la CADES a 
 Passifs repris par la CADES depuis 1996
 
 <!-- tableau id=p064-t381 pages=64 -->
-En Md€
+- **Titre** : En Md€
 
 | Année de reprise de dette | 1996 | 1998 | 2003 | 2004 | 2005 | 2006 | Total au 31/12/2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1831,7 +1831,7 @@ l’Etat à la fin de 199340. Comme le montre le tableau ci-dessous, cette dimin
 Résultats de la CADES 2000-2006
 
 <!-- tableau id=p065-t245 pages=65 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1910,7 +1910,7 @@ Certes, la gestion des placements a généré un résultat de 2,1 Md€ en 2006 
 Les ressources, les résultats et les capitaux propres du FRR*
 
 <!-- tableau id=p067-t337 pages=67 -->
-En M€
+- **Titre** : En M€
 
 |  | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- |
@@ -2022,7 +2022,7 @@ Le taux de progression en valeur de l’ONDAM induit par le vote de la LFSS à l
 ONDAM : base, taux d’évolution et montants votés
 
 <!-- tableau id=p072-t415 pages=72 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs | Base | Taux d’évolution | Montants votés |
 | --- | --- | --- | --- |
@@ -2059,7 +2059,7 @@ L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM) 67
 ONDAM – comparaison entre les taux d’évolution initiaux et les taux
 
 <!-- tableau id=p074-t212 pages=74 -->
-d’évolution compte tenu des réalisations effectives de 2005
+- **Titre** : d’évolution compte tenu des réalisations effectives de 2005
 
 | Sous-objectifs | Taux d’évolution initiaux | Taux d’évolution compte tenu des réalisations effectives |
 | --- | --- | --- |
@@ -2097,7 +2097,7 @@ Le code de la sécurité sociale 54 continue par ailleurs à faire mention d’u
 Enfin, complexité supplémentaire, un arrêté détermine le montant de la dotation nationale de développement des réseaux sans pour autant que soit prévu un objectif en la matière.
 
 <!-- tableau id=p075-t381 pages=75 -->
-Distribution des objectifs entre les sous-objectifs
+- **Titre** : Distribution des objectifs entre les sous-objectifs
 
 | Sous-objectifs définis par la LFSS de 2006 | Objectifs fixés par arrêté |
 | --- | --- |
@@ -2135,7 +2135,7 @@ Ce transfert s’inscrit dans une série de modifications opérées par les serv
 #### 3 – Les réalisations de 2006
 
 <!-- tableau id=p077-t226 pages=77 -->
-ONDAM 2006 – Réalisations
+- **Titre** : ONDAM 2006 – Réalisations
 
 | Sous-objectifs | Réalisations en Md€ | Taux d’évolution 56 constatés |
 | --- | --- | --- |
@@ -2221,7 +2221,7 @@ Un bilan des économies en matière de maîtrise médicalisée a été établi p
 Maîtrise médicalisée – économies attendues et réalisées
 
 <!-- tableau id=p081-t201 pages=81 -->
-En M€
+- **Titre** : En M€
 
 |  | Economies attendues (1) | Economies réalisées (2) | Différence (1-2) |
 | --- | --- | --- | --- |
@@ -2251,7 +2251,7 @@ L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM) 75
 ### C – Les principaux postes de dépenses
 
 <!-- tableau id=p082-t228 pages=82 -->
-Principaux postes de dépense – régime général
+- **Titre** : Principaux postes de dépense – régime général
 
 |  | Montants en 2006 en Md€ | Evolution par rapport à 2005 |
 | --- | --- | --- |
@@ -2317,7 +2317,7 @@ Les dépenses d’assurance maladie en direction des établissements de santé p
 <!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p085-t199 pages=85 -->
-Les composantes des deux sous-objectifs hospitaliers votés
+- **Titre** : Les composantes des deux sous-objectifs hospitaliers votés
 
 | Sous-objectifs votés dans la LFSS | Objectifs définis dans le code de la sécurité sociale | 70 Ecarts entre les agrégats |
 | --- | --- | --- |
@@ -2361,7 +2361,7 @@ Les estimations successives du dépassement 2005 et sa répartition entre
 les deux secteurs d’établissements
 
 <!-- tableau id=p087-t212 pages=87 -->
-En M€
+- **Titre** : En M€
 
 |  | Juillet 2005 | Juin 2006 comptes | Juillet 2006 | Septembre 2006 | Mars 2007 comptes revus |
 | --- | --- | --- | --- | --- | --- |
@@ -2391,7 +2391,7 @@ L’OBJECTIF NATIONAL DES DEPENSES D’ASSURANCE MALADIE (ONDAM) 81
 Bases, objectifs et taux de l’ONDAM hospitalier
 
 <!-- tableau id=p088-t201 pages=88 -->
-En M€
+- **Titre** : En M€
 
 |  | Premier cadrage › base | Premier cadrage › objectif | Premier cadrage › taux | Second cadrage après vote de la LFSS › base | Second cadrage après vote de la LFSS › objectif | Second cadrage après vote de la LFSS › taux |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2461,7 +2461,7 @@ Déclinés à partir du taux général de progression de 3,5 % (3,43 % pour les 
 Les fluctuations des objectifs et des taux
 
 <!-- tableau id=p091-t305 pages=91 -->
-En M€
+- **Titre** : En M€
 
 |  | LFSS › Montant | LFSS › Taux | Ventilation correspondant au 2ème cadrage › Montant | Ventilation correspondant au 2ème cadrage › Taux |
 | --- | --- | --- | --- | --- |
@@ -2471,9 +2471,9 @@ En M€
 | Sous-objectif | 17 900,1 | 4,0% | 17 800,5 | 4,2% |
 | ODAM | 15 024,6 | 3,7% | 14 902,5 | 3,9% |
 | OQN | 1 789,5 | 3,2% | 1 816,0 | 4,6% |
-<!-- /tableau -->
 
-NB : Ne figurent dans la dernière colonne que les chiffres qui diffèrent de la colonne précédente. Source Cour des comptes (informations recueillies auprès de la DSS et de la
+- **Note** : Ne figurent dans la dernière colonne que les chiffres qui diffèrent de la colonne précédente. Source Cour des comptes (informations recueillies auprès de la DSS et de la
+<!-- /tableau -->
 
 DHOS)
 
@@ -2494,16 +2494,16 @@ Cette harmonisation n’est cependant qu’apparente, puisqu’elle engendre en 
 Incidence par secteur de l’évolution de l’ODMCO
 
 <!-- tableau id=p092-t334 pages=92 -->
-En M€
+- **Titre** : En M€
 
 |  | LFSS › Montant | LFSS › Taux | Ventilation correspondant au 2ème cadrage › Montant | Ventilation correspondant au 2ème cadrage › Taux | Ventilation finalement mise en oeuvre › Montant | Ventilation finalement mise en oeuvre › Taux |
 | --- | --- | --- | --- | --- | --- | --- |
 | ODMCO total | 40 353,6 | 2,2% | 40 161,3 | 2,0% |  |  |
 | dont ODMCO public* | 31 677,0 | 1,9% | 31 618,4 | 2,0% | 31 450,8 | 1,5% |
 | dont ODMCO privé* | 8 676,6 | 3,3% | 8 542,8 | 2,0% | 8 710,5 | 4,0% |
-<!-- /tableau -->
 
-NB : Ne figurent dans la dernière colonne que les chiffres qui diffèrent de la colonne précédente. Source Cour des comptes (informations recueillies auprès de la DSS et de la DHOS)
+- **Note** : Ne figurent dans la dernière colonne que les chiffres qui diffèrent de la colonne précédente. Source Cour des comptes (informations recueillies auprès de la DSS et de la DHOS)
+<!-- /tableau -->
 
 La Cour constate qu’il existe une divergence entre la présentation faite par les pouvoirs publics de la LFSS pour 2006, supposée introduire une pause dans la démarche de convergence tarifaire entre les secteurs public et privé, et la réalité des transferts financiers opérés, similaires dans leur logique à ceux effectués en 2005.
 
@@ -2523,7 +2523,7 @@ Le plan comptable des caisses et la nomenclature des tableaux de centralisation 
 Les dépenses constatées en 2005 et 2006
 
 <!-- tableau id=p093-t430 pages=93 -->
-En M€
+- **Titre** : En M€
 
 |  | 2005 Comptes de mars 2006 | 2005 Comptes révisés en mars 2007 | 2006 Comptes de mars 2007 |
 | --- | --- | --- | --- |
@@ -3104,7 +3104,7 @@ Cette diminution s’explique par :
 <!-- entete-page: 122 COUR DES COMPTES -->
 
 <!-- tableau id=p125-t197 pages=125 -->
-Les organismes recensés au 1er janvier 2007
+- **Titre** : Les organismes recensés au 1er janvier 2007
 
 |  | Organismes de sécurité sociale › 2006 | Organismes de sécurité sociale › 2007 | Organismes de regroupement de caisse › 2006 | Organismes de regroupement de caisse › 2007 | Organismes conventionnés › 2006 | Organismes conventionnés › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3145,7 +3145,7 @@ c) On note en revanche un premier effort sensible dans la branche recouvrement d
 ### B – Les contrôles réalisés
 
 <!-- tableau id=p126-t331 pages=126 -->
-Le tableau ci-après indique le nombre de contrôles effectués par catégorie (approfondis ou intermédiaires).
+- **Titre** : Le tableau ci-après indique le nombre de contrôles effectués par catégorie (approfondis ou intermédiaires).
 
 | Contrôles approfondis des comptes et de la gestion | 2002 (comptes 2001) › 252 (46 %) | 2003 (comptes 2002) › 215 (41 %) | 2004 (comptes 2003) › 92 (50 %) | 2005 (comptes 2004) › 83 (61%) | 2006 (comptes 2005) › 101 (73%) |
 | --- | --- | --- | --- | --- | --- |
@@ -3167,7 +3167,7 @@ L’analyse des durées de contrôle conduit à estimer à environ 40 auditeurs 
 ### C – Le sens des avis rendus
 
 <!-- tableau id=p127-t222 pages=127 -->
-Répartition des avis par type de contrôle et par campagne
+- **Titre** : Répartition des avis par type de contrôle et par campagne
 
 |  | 2003 | 2003 | 2004 | 2004 | 2005 | 2005 | 2006 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3579,7 +3579,7 @@ Evaluation des pertes de recettes résultant des stock-options consenties
 en 2005 en fonction de la durée de détention
 
 <!-- tableau id=p148-t516 pages=148 -->
-En M€
+- **Titre** : En M€
 
 | Durée de conservation | 4 ans | 5 ans | 6 ans | 7 ans | 8 ans | 9 ans | 10 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3604,7 +3604,7 @@ Environ 100 000 personnes ont reçu des stock-options en 2005 soit 3 % des effec
 Montant individuel des avantages consentis en 2005
 
 <!-- tableau id=p149-t510 pages=149 -->
-En €
+- **Titre** : En €
 
 |  | Tous bénéficiaires | 142 10 000 premiers bénéficiaires | 143 1 000 premiers bénéficiaires | 144 50 premiers bénéficiaires |
 | --- | --- | --- | --- | --- |
@@ -3897,7 +3897,7 @@ Un point particulier a été fait pour estimer l’incidence de ces différents 
 Le tableau résumé suivant permet de mettre en évidence les enjeux financiers globaux pour le seul régime général, et pour chaque catégorie de mesures. Pour les dispositifs d’entreprise, il a été indiqué le maximum et le minimum en jeu.
 
 <!-- tableau id=p163-t494 pages=163 -->
-En Md€
+- **Titre** : En Md€
 
 | Dispositif | Enjeu pour le régime général |
 | --- | --- |
@@ -3925,7 +3925,7 @@ L’ASSIETTE DES PRELEVEMENTS SOCIAUX FINANÇANT LE REGIME GENERAL
 Montant estimé des exonérations par bénéficiaire
 
 <!-- tableau id=p164-t255 pages=164 -->
-En €
+- **Titre** : En €
 
 | Mesures | Montant estimé par bénéficiaire |
 | --- | --- |
@@ -4553,7 +4553,7 @@ médicales208 » et la discipline « spécialités chirurgicales ») regroupant 
 Ce système ne permet pas de réguler la répartition entre spécialités en raison d’un nombre de postes offerts aux étudiants toujours supérieur au nombre de postes choisis même si, comme cela a été le cas en 2006 contrairement aux années précédentes, le nombre de candidats inscrits aux épreuves était supérieur au nombre de postes offerts. Ainsi en 2006, il y avait 5 176 candidats inscrits aux ECN pour 4 760 postes ouverts, mais en raison de l’absence des étudiants aux épreuves (276) ou de la non validation de leur deuxième cycle d’études médicales (375) permise par la pratique des redoublements de complaisance ou de démissions (95), seuls 4 430 postes ont été pourvus. 330 postes sont ainsi restés vacants, quasi exclusivement en médecine générale209 alors même que le nombre de postes offerts dans cette spécialité avoisinait les 50 % du total des postes offerts.
 
 <!-- tableau id=p197-t384 pages=197 -->
-Postes pourvus à l’issue des ECN
+- **Titre** : Postes pourvus à l’issue des ECN
 
 | ECN | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- |
@@ -4757,7 +4757,7 @@ En conséquence, la DREES calcule le revenu moyen par spécialité tous secteurs
 <!-- entete-page: 208 COUR DES COMPTES -->
 
 <!-- tableau id=p207-t188 pages=207 -->
-Nombre de médecins pris en compte dans les bases de référence
+- **Titre** : Nombre de médecins pris en compte dans les bases de référence
 
 |  | CNAMTS | DGI | DREES |
 | --- | --- | --- | --- |
@@ -4964,7 +4964,7 @@ LES MEDECINS LIBERAUX : DEMOGRAPHIE, REVENUS ET PARCOURS DE SOINS 215
 Evolution du revenu et de ses composantes
 
 <!-- tableau id=p214-t192 pages=214 -->
-En milliers d’euros 2005
+- **Titre** : En milliers d’euros 2005
 
 |  | Omnipraticiens 1 | TCAM | 14 spécialités | TCAM | Ecart en |
 | --- | --- | --- | --- | --- | --- |
@@ -5192,7 +5192,7 @@ Les dépassements en chirurgie sont plus fréquents pour les actes cliniques (76
 LES MEDECINS LIBERAUX : DEMOGRAPHIE, REVENUS ET PARCOURS DE SOINS 223
 
 <!-- tableau id=p222-t191 pages=222 -->
-Dépassements supérieurs à 200 % (plus de 3 fois le tarif opposable)
+- **Titre** : Dépassements supérieurs à 200 % (plus de 3 fois le tarif opposable)
 
 |  | Ho Libéraux | Ho Libéraux | spitaliers à temps plein activité privée |
 | --- | --- | --- | --- |
@@ -5201,9 +5201,9 @@ Dépassements supérieurs à 200 % (plus de 3 fois le tarif opposable)
 | Entre 50 et 80 % des actes | 107 | 3 % | 57 11 % |
 | plus de 80 % des actes | 30 | 1 % | 85 17 % |
 | Total des médecins concernés | 3 736 | 100 % | 498 100 % |
-<!-- /tableau -->
 
-Note de lecture : 1 % des chirurgiens libéraux et 17 % des HTP facturent plus de 80 % de leurs actes avec un dépassement supérieur à trois fois le tarif opposable. Source CNAMTS
+- **Lecture** : 1 % des chirurgiens libéraux et 17 % des HTP facturent plus de 80 % de leurs actes avec un dépassement supérieur à trois fois le tarif opposable. Source CNAMTS
+<!-- /tableau -->
 
 Les disparités géographiques sont également très importantes et s’expliquent en partie par une corrélation intéressante qui suggère un effet d’entraînement redoutable : plus la part de médecins en secteur 2 dans un département est importante, plus le taux de dépassement pratiqué est élevé.
 
@@ -5346,7 +5346,7 @@ Au total ce dispositif asymétrique et contraire au principe de redistribution i
 Application de la CCAM dans le temps
 
 <!-- tableau id=p229-t436 pages=229 -->
-En M€
+- **Titre** : En M€
 
 | CCAM cible | CCAM cible › Montants constatés en 2004 | CCAM cible › Objectif cible | CCAM cible › Objectif cible % | CCAM mars 2005 › 1ère étape CCAM | CCAM mars 2005 › % | Avenant n°12 mars 2006 › Montants | Avenant n°12 mars 2006 › % | Avenant n°23 avril 2007 › Montants CCAM V6 | Avenant n°23 avril 2007 › 2ème étape CCAM | Avenant n°23 avril 2007 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5357,9 +5357,9 @@ En M€
 | perdantes258 |  |  |  |  |  |  |  |  |  | 1,8% |
 | dont radiologie (y compris forfaits techniques) | 2597 | -200,0 | -7,7% | 0 | 0% |  |  | 2914,99 | -69,4 | - 2,4% |
 | Total | 6 359 | 32,5 | 0,5% | 180,9 | 2,80% | 23,1 | 0,4% | 7 088,60 | 63,8 | 0,9% |
-<!-- /tableau -->
 
-Note de lecture : dans la ligne « total », les montants de 6 359 M€ et de 7 088,6 M€ correspondent au total en base des honoraires de disciplines gagnantes et perdantes. Les autres montants indiquent l’impact sur ces bases des hausses et des baisses de tarifs. Source CNAMTS 257. Ce chiffrage n’intègre pas l’avenant n° 24 à la convention nationale entre les médecins et l’assurance maladie conclu au cours de l’été 2007, pris dans le cadre du plan d’économies consécutif à l’alerte déclenchée le 29 juin 2007. Ce plan prévoit notamment une mesure de baisse des tarifs de radiologie. 258. Compte non tenu de la radiothérapie et de la médecine nucléaire.
+- **Lecture** : dans la ligne « total », les montants de 6 359 M€ et de 7 088,6 M€ correspondent au total en base des honoraires de disciplines gagnantes et perdantes. Les autres montants indiquent l’impact sur ces bases des hausses et des baisses de tarifs. Source CNAMTS 257. Ce chiffrage n’intègre pas l’avenant n° 24 à la convention nationale entre les médecins et l’assurance maladie conclu au cours de l’été 2007, pris dans le cadre du plan d’économies consécutif à l’alerte déclenchée le 29 juin 2007. Ce plan prévoit notamment une mesure de baisse des tarifs de radiologie. 258. Compte non tenu de la radiothérapie et de la médecine nucléaire.
+<!-- /tableau -->
 
 <!-- p. 230 -->
 
@@ -5819,7 +5819,7 @@ Sans prendre en compte les mesures intervenues en 2006 (notamment en vertu de l�
 Coût du dispositif du parcours de soins et gains pour les médecins
 
 <!-- tableau id=p252-t316 pages=252 -->
-En M€
+- **Titre** : En M€
 
 |  | Coût assurance maladie | Organismes complémentaires | Ménages |
 | --- | --- | --- | --- |
@@ -5848,7 +5848,7 @@ En intégrant les principales mesures de l’avenant annuel de mars 2006, les re
 Recettes accordées aux médecins
 
 <!-- tableau id=p253-t193 pages=253 -->
-En M€
+- **Titre** : En M€
 
 |  | Coût assurance maladie | Généralistes | Spécialistes |
 | --- | --- | --- | --- |
@@ -7480,7 +7480,7 @@ Dans le même temps le poids des prestations ciblées s’est accru, qu’il s�
 Evolution de poids relatif des prestations familiales
 
 <!-- tableau id=p335-t334 pages=335 -->
-En M€
+- **Titre** : En M€
 
 |  | Montant 1990 |  | Montant 2005 |  |
 | --- | --- | --- | --- | --- |
@@ -7660,7 +7660,7 @@ LES AIDES PUBLIQUES AUX FAMILLES
 Incidence des transferts sociaux sur la pauvreté des familles
 
 <!-- tableau id=p345-t204 pages=345 -->
-En %
+- **Titre** : En %
 
 | 378 Taux de pauvreté | Avant transferts | Après transferts |
 | --- | --- | --- |
@@ -7775,16 +7775,16 @@ Comparaison du complément mode de garde de la PAJE par rapport à
 l’aide à l’emploi d’une assistante maternelle agrée (AFEAMA)
 
 <!-- tableau id=p351-t215 pages=351 -->
-En €
+- **Titre** : En €
 
 | Montants 2004 › Tranches de revenus AFEAMA (€/an) | Tranche de revenu inférieur/aide maximale › <13 131 | Tranche de revenu intermédiaire/aide médiane › <18 055 | Tranche de revenu supérieure/aide minimale › >18 055 |
 | --- | --- | --- | --- |
 | Montant de l’aide (€/mois) | 207 | 163 | 135 |
 | Tranches de revenus CMG –PAJE (€/an) | <14 349 | <31 887 | >31 887 |
 | Montant de l’aide (€/mois) | 354 | 253 | 152 |
-<!-- /tableau -->
 
-Source : CNAF (pour un couple avec un enfant de moins de trois ans)
+- **Source** : CNAF (pour un couple avec un enfant de moins de trois ans)
+<!-- /tableau -->
 
 La réforme de la PAJE a en outre étendu le complément mode de garde (CMG) aux allocataires de l’aide à la garde à domicile (AGED) qui jusqu’alors ne bénéficiaient que de la prise en charge d’une partie des cotisations patronales dans la limite d’un plafond. Cette réforme s’est traduite par une revalorisation du montant total de l’aide (prise en charge des cotisations sociales et complément cumulés) pour tous les ménages. Le montant maximal de l’aide par trimestre était de 535 € sous l’empire de l’ancien dispositif ; ce montant est désormais un plancher, servi à tous les ménages et le montant de l’aide peut aller jusqu’à 736 € par mois pour les ménages situés dans la tranche inférieure de revenus.
 
@@ -7795,7 +7795,7 @@ Comparaison du complément de mode de garde de la PAJE par rapport
 cotisations sociales)
 
 <!-- tableau id=p351-t531 pages=351 -->
-En €
+- **Titre** : En €
 
 | Montants 2004 › Plafond de ressources | Plafond de ressources/aide maximale | Plafond de ressources/aide médiane | Plafond de ressources/aide minimale sans (en cas de |
 | --- | --- | --- | --- |
@@ -7815,7 +7815,7 @@ La croissance des prestations d’aide à la garde (effet prix et effet volumes 
 Evolution du montant des aides à la garde
 
 <!-- tableau id=p352-t201 pages=352 -->
-En M€
+- **Titre** : En M€
 
 |  | 2001 | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -7842,7 +7842,7 @@ LES AIDES PUBLIQUES AUX FAMILLES
 Evolution du montant des dépenses d’action sociale
 
 <!-- tableau id=p353-t201 pages=353 -->
-En M€
+- **Titre** : En M€
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7874,7 +7874,7 @@ Taux d’effort selon le niveau de revenu en cas de garde par une
 assistante maternelle
 
 <!-- tableau id=p354-t267 pages=354 -->
-En %
+- **Titre** : En %
 
 |  | 1 SMIC | 2 SMIC | 3 SMIC | 5 SMIC |
 | --- | --- | --- | --- | --- |
@@ -7926,7 +7926,7 @@ Le niveau de financement public de l’ensemble des modes de garde (établisseme
 Il semble rationnel de tenir compte du coût relatif pour la collectivité des différents modes de garde dans l’affectation des fonds publics consacrés à la garde des enfants, même s’il est aussi légitime de tenir compte des préférences des familles pour tel ou tel mode de garde. De ce point de vue, le libre choix du mode de garde ne saurait constituer un objectif raisonnable, si l’on entend par là que le taux d’effort des familles devrait être égalisé pour tous les modes de garde, indépendamment de leur coût respectif pour la collectivité.
 
 <!-- tableau id=p356-t497 pages=356 -->
-Coût pour la collectivité des différents modes de garde
+- **Titre** : Coût pour la collectivité des différents modes de garde
 
 | Mode de garde | Coût total mensuel (€) | Coût mensuel pour la collectivité › 1 SMIC | Coût mensuel pour la collectivité › 3 SMIC | Coût mensuel pour la collectivité › 5 SMIC |
 | --- | --- | --- | --- | --- |
@@ -8058,7 +8058,7 @@ La compensation concerne les risques maladie et vieillesse des exploitants agric
 Produits et prévisions – compensation démographique
 
 <!-- tableau id=p364-t414 pages=364 -->
-En M€
+- **Titre** : En M€
 
 |  | 2003 | 2004 | 2005 | Prév. 2006 | Prév. 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -8103,7 +8103,7 @@ Ces modifications ont entraîné des pertes de ressources fiscales qui n’ont p
 Impôts (hors CSG), taxes et subventions de l’Etat
 
 <!-- tableau id=p366-t295 pages=366 -->
-En M€
+- **Titre** : En M€
 
 |  | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- |
@@ -9784,10 +9784,8 @@ Le Cour ne peut méconnaître que tel n'est pas le cas dans l'organisation en vi
 
 <!-- p. 458 -->
 
-##### GLOSSAIRE
-
 <!-- tableau id=p458-t209 pages=458-459 -->
-GLOSSAIRE
+- **Titre** : GLOSSAIRE
 
 |  |  |
 | --- | --- |
@@ -9869,7 +9867,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p460-t173 pages=460-461 -->
-473
+- **Titre** : 473
 
 |  |  |
 | --- | --- |
@@ -9951,7 +9949,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p462-t173 pages=462-463 -->
-475
+- **Titre** : 475
 
 |  |  |
 | --- | --- |
@@ -10035,7 +10033,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p464-t173 pages=464 -->
-477
+- **Titre** : 477
 
 |  | d'information |
 | --- | --- |

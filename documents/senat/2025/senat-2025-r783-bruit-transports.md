@@ -1048,7 +1048,7 @@ Les plans de gêne sonore (PGS) ouvrent aux riverains se trouvant à l’intéri
 Ces instruments ont fait preuve de leur efficacité. Selon le DGAC, entre 2004 et 2023, 78 246 locaux de natures diverses (logements, établissements d’enseignement et locaux à caractère sanitaire et social) situés dans un des PGS des 11 plus grands aéroports français ont bénéficié d’une aide à l’insonorisation pour un montant de plus de 777 millions d’euros. Parmi ces locaux, 58 000 se situent en région parisienne.
 
 <!-- tableau id=p050-t313 pages=50 -->
-Logements restant à insonoriser dans les PGS en vigueur
+- **Titre** : Logements restant à insonoriser dans les PGS en vigueur
 
 | Aérodromes | Nombre théorique de locaux restant à insonoriser |
 | --- | --- |
@@ -1062,9 +1062,9 @@ Logements restant à insonoriser dans les PGS en vigueur
 | Paris-Orly | 8 773 |
 | Toulouse-Blagnac | 2 370 |
 | Total | 43 618 |
-<!-- /tableau -->
 
-Source : DGAC
+- **Source** : DGAC
+<!-- /tableau -->
 
 Il resterait encore environ 45 000 locaux potentiellement éligibles à l’insonorisation pour un montant d’aide approchant 675 M€, dont 27 500 logements en région parisienne. Cependant, paradoxalement, les recettes de la taxe sur les nuisances sonores aériennes (TNSA) versées par les compagnies aériennes pour financer l’insonorisation sont supérieures au coût actuel des travaux d’insonorisation à cause d’une demande durablement faible de prise en charge des travaux. Il en résulte un excédent de trésorerie de TNSA estimé à 110,5 millions d’euros.
 
@@ -1072,7 +1072,7 @@ Il resterait encore environ 45 000 locaux potentiellement éligibles à l’inso
 <!-- entete-page: - 51 - -->
 
 <!-- tableau id=p051-t119 pages=51 -->
-Excédent de trésorerie de TNSA des aéroports
+- **Titre** : Excédent de trésorerie de TNSA des aéroports
 
 | Montant de trésorerie déduction faite des engagements déjà réalisés au 1er janvier 2025 | M€ |
 | --- | --- |
@@ -1086,10 +1086,10 @@ Excédent de trésorerie de TNSA des aéroports
 | Toulouse-Blagnac | 6,3 |
 | Total | 110,5 |
 
+- **Source** : DGAC
+
 *Trésorerie commune CDG/LBG
 <!-- /tableau -->
-
-Source : DGAC
 
 Cette situation s’explique par plusieurs facteurs. D’une part, les montants maximums de prise en charge des travaux ont longtemps constitué un frein, car ils n’avaient pas été revus entre 2011 et 2023 en dépit de l’évolution du coût des travaux. Ils ont été augmentés de 25 % le 26 décembre 2023. Dans le rapport d’information sur la modernisation de Nantes Atlantique, le rapporteur Didier Mandelli avait recommandé une hausse de 33 %, plus proche de l’augmentation réelle des coûts. La DGAC a d’ailleurs confirmé aux rapporteurs que les effets de cette augmentation de 25 % « ne se font pas encore sentir, le flux des nouveaux dossiers de demande d’aide est pour le moment sensiblement égal ». Une nouvelle augmentation des plafonds des aides pour les rendre cohérents avec les coûts réels des travaux pourrait être bienvenue. Des augmentations plus ciblées des plafonds de prise en charge seraient par ailleurs souhaitables, notamment pour certains logements atypiques (avec des surfaces vitrées importantes) ou situés dans un périmètre protégé soumis à l’avis des architectes des bâtiments de France.
 
@@ -2406,10 +2406,8 @@ Mercredi 30 avril 2025 - Table ronde Mairie de Ramatuelle et Mairie de Villeneuv
 <!-- p. 127 -->
 <!-- entete-page: - 127 - -->
 
-# TABLEAU DE MISE EN OEUVRE ET DE SUIVI DES PRINCIPALES PROPOSITIONS
-
 <!-- tableau id=p127-t160 pages=127 -->
-TABLEAU DE MISE EN OEUVRE ET DE SUIVI DES PRINCIPALES PROPOSITIONS
+- **Titre** : TABLEAU DE MISE EN OEUVRE ET DE SUIVI DES PRINCIPALES PROPOSITIONS
 
 |  | N° de la proposition | Proposition |  |  | Acteurs concernés | Calendrier prévisionnel | Support |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2469,7 +2467,7 @@ La Cour de justice de l’Union européenne (CJUE) a rendu trois arrêts6 en 202
 La présente note dresse un état des lieux plus détaillé de la situation concernant cinq États membres : l’Allemagne, l’Espagne, la Grèce, la Pologne et le Portugal.
 
 <!-- tableau id=p132-t217 pages=132 -->
-État des lieux des procédures d’infraction dans cinq États membres
+- **Titre** : État des lieux des procédures d’infraction dans cinq États membres
 
 |  | Procédures d’infraction | Manquements à la directive 2002/49/CE reprochés |  | En |
 | --- | --- | --- | --- | --- |
@@ -2582,16 +2580,16 @@ L’Organisation mondiale de la santé (OMS) a conduit une étude scientifique �
 <!-- entete-page: - 138 - -->
 
 <!-- tableau id=p138-t125 pages=138 -->
-Seuils de bruit environnemental définis par l’OMS
+- **Titre** : Seuils de bruit environnemental définis par l’OMS
 
 |  | Bruit durant la journée, le soir et la nuit (Lden) | Bruit durant la nuit (Lnight) |
 | --- | --- | --- |
 | Axes routiers | 53 | 45 |
 | Axes ferroviaires | 54 | 44 |
 | Axes aériens | 45 | 40 |
-<!-- /tableau -->
 
-Source : OMS, Lignes directrices concernant le bruit environnemental pour la région européenne, 2018.
+- **Source** : OMS, Lignes directrices concernant le bruit environnemental pour la région européenne, 2018.
+<!-- /tableau -->
 
 Les dispositions de la directive 2002/49/CE relative à la gestion du bruit dans l’environnement s’inspirent de cette étude mais envisagent des seuils plus hauts : ainsi l’obligation de l’article 10 selon laquelle les États membres doivent rapporter à la Commission les données relatives à l’exposition des personnes aux nuisances sonores ne vaut qu’à partir de 55 Lden et 50 Lnight1.
 
@@ -2637,7 +2635,7 @@ Le Conseil fédéral a adopté l’ordonnance RS 814.41 sur la protection sur le
 <!-- entete-page: - 141 - -->
 
 <!-- tableau id=p141-t125 pages=141 -->
-Valeurs limites de bruit environnemental en Suisse
+- **Titre** : Valeurs limites de bruit environnemental en Suisse
 
 | Degré de sensibilité | Valeurs de planification (Lden et Lnight en dB) › Jour | Valeurs de planification (Lden et Lnight en dB) › Nuit | Valeurs limites d’immission (Lden et Lnight en dB) › Jour | Valeurs limites d’immission (Lden et Lnight en dB) › Nuit | Valeurs d’alarme (Lden et Lnight en dB) › Jour | Valeurs d’alarme (Lden et Lnight en dB) › Nuit |
 | --- | --- | --- | --- | --- | --- | --- |

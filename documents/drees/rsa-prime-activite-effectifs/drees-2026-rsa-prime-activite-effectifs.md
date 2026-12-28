@@ -36,7 +36,7 @@ errata:
 # Sommaire
 
 <!-- tableau id=p001-t003 feuille=Sommaire plage=A3:B5 -->
-RSA et prime d'activité : données nationales
+- **Titre** : RSA et prime d'activité : données nationales
 
 |  |  |
 | --- | --- |
@@ -50,7 +50,7 @@ RSA et prime d'activité : données nationales
 Tableau 1 Nombre d'allocataires du RSA et de la prime d'activité au 31 décembre de chaque année en France depuis 2009
 
 <!-- tableau id=p002-t005 feuille="Tableau 1" plage=B5:U22 -->
-Nombre d'allocataires du RSA et de la prime d'activité au 31 décembre de chaque année en France métropolitaine depuis 2009
+- **Titre** : Nombre d'allocataires du RSA et de la prime d'activité au 31 décembre de chaque année en France métropolitaine depuis 2009
 
 |  | 2009 | 2010 (1) | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (2) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ Champ : France métropolitaine.
 Sources : CNAF ; MSA.
 
 <!-- tableau id=p002-t034 feuille="Tableau 1" plage=B34:S51 -->
-Nombre d'allocataires du RSA  et de la prime d'activité au 31 décembre de chaque année en France depuis 2011
+- **Titre** : Nombre d'allocataires du RSA  et de la prime d'activité au 31 décembre de chaque année en France depuis 2011
 
 |  | 2011 | 2012 (1) | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (2) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -128,7 +128,7 @@ Sources : CNAF ; MSA.
 Tableau 2 Nombre d'adultes bénéficiaires (allocataires+conjoints) du RSA et de la prime d'activité au 31 décembre de chaque année en France depuis 2009
 
 <!-- tableau id=p003-t005 feuille="Tableau 2" plage=B5:U9 -->
-Nombre d'adultes bénéficiaires (allocataires+conjoints) du RSA et de la prime d'activité au 31 décembre de chaque année en France métropolitaine depuis 2009
+- **Titre** : Nombre d'adultes bénéficiaires (allocataires+conjoints) du RSA et de la prime d'activité au 31 décembre de chaque année en France métropolitaine depuis 2009
 
 |  | 2009 | 2010 (1) | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (2) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -151,7 +151,7 @@ Champ : France métropolitaine.
 Sources : CNAF ; MSA.
 
 <!-- tableau id=p003-t021 feuille="Tableau 2" plage=B21:S25 -->
-Nombre d'adultes bénéficiaires (allocataires+conjoints) du RSA et de la prime d'activité au 31 décembre chaque année en France depuis 2011
+- **Titre** : Nombre d'adultes bénéficiaires (allocataires+conjoints) du RSA et de la prime d'activité au 31 décembre chaque année en France depuis 2011
 
 |  | 2011 | 2012 (1) | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (2) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -180,7 +180,7 @@ Sources : CNAF ; MSA.
 Tableau 3 Nombre de personnes couvertes par le RSA et la prime d'activité au 31 décembre de chaque année en France depuis 2009
 
 <!-- tableau id=p004-t005 feuille="Tableau 3" plage=B5:U22 -->
-Nombre de personnes couvertes par le RSA et la prime d'activité au 31 décembre de chaque année en France métropolitaine depuis 2009
+- **Titre** : Nombre de personnes couvertes par le RSA et la prime d'activité au 31 décembre de chaque année en France métropolitaine depuis 2009
 
 |  | 2009 | 2010 (1) | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (2) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -218,7 +218,7 @@ Champ : France métropolitaine.
 Sources : CNAF ; MSA.
 
 <!-- tableau id=p004-t035 feuille="Tableau 3" plage=B35:S52 -->
-Nombre de personnes couvertes par le RSA et la prime d'activité au 31 décembre de chaque année en France depuis 2011
+- **Titre** : Nombre de personnes couvertes par le RSA et la prime d'activité au 31 décembre de chaque année en France depuis 2011
 
 |  | 2011 | 2012 (1) | 2013 | 2014 | 2015 | 2016 | 2017 | 2016 (2) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

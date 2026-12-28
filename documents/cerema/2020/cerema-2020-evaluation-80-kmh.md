@@ -76,7 +76,6 @@ Contact Presse Cerema
 Géraldine Squenel –  Directrice des relations publiques et relations presse Tel : 06.12.73.55.56 Mail : geraldine.squenel@cerema.fr
 
 <!-- p. 3 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 1 – juillet 2020 -->
 
 # Conclusion
 
@@ -107,7 +106,6 @@ L’impact de la mesure est plus mesuré sur le nombre d’accidents corporels. 
 En termes de circulation, l’observatoire Cerema n’a pas relevé d’impact de la mesure sur l’écoulement du trafic. En effet, il n’y a pas eu de création supplémentaire de pelotons de véhicules, ni de réduction du temps entre les véhicules qui se suivent.
 
 <!-- p. 4 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 2 – juillet 2020 -->
 
 En revanche, un allongement moyen des temps de parcours de 1 seconde par kilomètre a été calculé, par analyse comparée d’un historique de données de véhicules flottants sur trois mois en 2017 et en 2019.
 
@@ -138,7 +136,6 @@ La mesure n’a pas encore pleinement atteint les effets escomptés. En effet, e
 Des marges de progrès sur le respect de la vitesse demeurent donc. La progression constante de l’adhésion à la mesure permet d’espérer une amélioration de son respect.
 
 <!-- p. 5 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 3 – juillet 2020 -->
 
 # Sommaire
 
@@ -181,7 +178,6 @@ Des marges de progrès sur le respect de la vitesse demeurent donc. La progressi
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 4 – juillet 2020 -->
 
 <!-- sommaire -->
 - 4.3 - L’évolution des vitesses pratiquées pour les poids lourds — p. 36
@@ -225,7 +221,6 @@ Des marges de progrès sur le respect de la vitesse demeurent donc. La progressi
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 5 – juillet 2020 -->
 
 <!-- sommaire -->
 - Annexe 1 - Questions évaluatives de la mission — p. 84
@@ -267,7 +262,6 @@ Des marges de progrès sur le respect de la vitesse demeurent donc. La progressi
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 6 – juillet 2020 -->
 
 # Préambule : la mission d’évaluation
 
@@ -288,7 +282,6 @@ Ce rapport présente les résultats de l’évaluation de la mesure 80 km/h.
 1L’ensemble des mesures sont consultables avec le lien suivant : https://www.gouvernement.fr/sites/default/files/document/document/2018/01/dossier_de_presse_-_comite_interministeriel_de_la_securite_routiere_-_mardi_9_janvier_2018.pdf
 
 <!-- p. 9 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 7 – juillet 2020 -->
 
 # 1 - Contexte et objectifs de la mesure 80 km/h
 
@@ -305,7 +298,6 @@ les événements sociaux récents
 Ces actions portent leurs fruits avec une forte baisse du nombre de tués au cours de la décennie 2000. Par contre, depuis 2013, une stagnation voire une légère augmentation du nombre de tués sur la route est constatée.
 
 <!-- p. 10 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 8 – juillet 2020 -->
 
 En novembre 2012, le ministre de l’Intérieur annonce l’objectif pour la France de passer à moins de 2 000 tués d’ici 2020, soit une baisse de 50 % des tués.
 
@@ -328,7 +320,6 @@ L’objectif principal de la mesure est de faire baisser le nombre de tués et d
 2L’ensemble des mesures sont consultables avec le lien suivant : https://www.gouvernement.fr/sites/default/files/document/document/2018/01/dossier_de_presse_-_comite_interministeriel_de_la_securite_routiere_-_mardi_9_janvier_2018.pdf
 
 <!-- p. 11 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 9 – juillet 2020 -->
 
 Deux objectifs stratégiques lui étaient également assignés3 :
 
@@ -363,7 +354,6 @@ En mars 2019, un amendement adopté par la chambre haute du parlement, donne la 
 3Ces objectifs sont précisés dans la lettre de mission de la DSR au Cerema du 27 avril 2018.
 
 <!-- p. 12 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 10 – juillet 2020 -->
 
 routes nationales) pour relever la vitesse maximale autorisée sur les routes concernées par la mesure 80 km/h. Leur décision doit être prise après un avis de la commission départementale de la sécurité routière. Cet amendement a été étudié puis retenu dans le cadre de la Loi d’Orientation des Mobilités, promulguée en décembre 2019. Début 2020, quelques départements ont commencé à remonter la vitesse maximale autorisée à 90 km/h sur certains tronçons. Le département de la Haute-Marne fut le premier en janvier 2020.
 
@@ -384,7 +374,6 @@ Le transport terrestre de marchandises est toujours en hausse mais celle-ci est 
 Selon les comptes nationaux des transports, les émissions de gaz à effet de serre (GES) des transports diminuent en 2018 après trois années consécutives de hausse du fait de l'amélioration des performances énergétiques des véhicules et de la stabilisation de la circulation en véhicules particuliers.
 
 <!-- p. 13 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 11 – juillet 2020 -->
 
 Tableau 2 : Evolution des véhicules.km entre 2017 et 2019 sur le réseau routier national (ie hors réseau départemental)
 
@@ -407,7 +396,6 @@ La structure même des trafics a été fortement impactée, par exemple :
 4Ce site intègre des données issues du réseau routier national non concédé (sources : Bison Futé, Directions Interdépartementales des Routes, Stations de pesage dynamique) et de la Métropole de Bordeaux
 
 <!-- p. 14 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 12 – juillet 2020 -->
 
 - le trafic des véhicules utilitaires et des poids lourds, dédiés en particulier aux livraisons de marchandises de première nécessité, a diminué dans des proportions bien moindres que celle du trafic général (de l’ordre de -30 % en moyenne sur un point d’observation du réseau national en Nouvelle-Aquitaine par exemple).
 
@@ -416,7 +404,6 @@ Ainsi, sur l’ensemble de la France métropolitaine, la circulation routière a
 ###### Sur les routes nationales dont une partie est impactée par la mesure 80 km/h, la circulation a connu la même tendance : croissance régulière jusqu’en 2017 puis stagnation en 2018. En 2019, la circulation a baissé de 0,5 %.
 
 <!-- p. 15 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 13 – juillet 2020 -->
 
 # 2 - Littérature scientifique en lien avec la mesure 80 km/h
 
@@ -453,7 +440,6 @@ L’étude de Elvik (2013) a montré que la relation entre la vitesse et la séc
 En effet, plus la vitesse d'impact est élevée, plus les conséquences en termes de blessures et de dégâts matériels sont graves. Ceci est lié à la dissipation de l'énergie cinétique du véhicule ou des véhicules juste avant l'impact. Cela dépend de la masse des véhicules et du carré de leur vitesse. Ainsi, les collisions à des vitesses plus élevées et avec un véhicule plus lourd peuvent avoir des conséquences plus graves (Finch et al., 1994).
 
 <!-- p. 16 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 14 – juillet 2020 -->
 
 De plus, un conducteur a besoin d’un temps de réaction constant pour réagir à des événements imprévus et plus la vitesse est élevée, plus la distance parcourue pendant ce laps de temps sera grande et donc la vitesse lors du choc sera élevée (Elvik, 2012 ; OECD, 2018). L’annexe 2 présente de façon plus détaillée les lois physiques sous-jacentes.
 
@@ -482,7 +468,6 @@ La relation entre la vitesse maximale autorisée et les vitesses pratiquées n�
 À partir d’une meta-analyse, Elvik a ainsi modélisé la variation de vitesses pratiquées selon le différentiel de la vitesse maximale autorisée sur autoroutes. Il apparaît clairement que les vitesses pratiquées évoluent dans le même sens que la VMA. Ainsi pour une baisse de la VMA, les vitesses pratiquées seront réduites. Cependant il est constaté qu’une augmentation de la VMA a moins d’impact sur les vitesses pratiquées qu’une baisse de la VMA. De plus, la méta-analyse a montré qu’une baisse de
 
 <!-- p. 17 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 15 – juillet 2020 -->
 
 10 km/h de la VMA entraîne une réduction de 3 km/h de la vitesse moyenne avec cependant une variabilité qui peut être importante (Elvik, 2012).
 
@@ -511,7 +496,6 @@ Lorsqu’une politique publique est annoncée puis mise en œuvre, il existe dif
 De nombreuses études ont porté sur l’acceptabilité des limitations de vitesse et montrent que différents éléments ont un impact. En premier lieu, les caractéristiques des conducteurs influent : ceux ayant un score élevé sur l’échelle de “recherche de sensations” (Zuckerman, 1979) sont ceux ayant une forte appétence pour la vitesse (Sartre, 2004). Cette caractéristique intra-individuelle est liée à l’âge des répondants. Ainsi, les jeunes conducteurs ont tendance à davantage rechercher les sensations fortes au volant (Delhomme et al., 2012). En revanche, les femmes trouvent moins acceptable que les hommes le fait de dépasser la limitation de vitesse et cela quel que soit le réseau ou le pays de résidence (Granié et al., 2020).
 
 <!-- p. 18 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 16 – juillet 2020 -->
 
 La littérature s’intéressant au respect des limitations de vitesse porte souvent sur un des volets de l’acceptabilité ou de l’acceptation de la mesure et apporte de nombreux enseignements.
 
@@ -528,7 +512,6 @@ En revanche, un impact positif en termes de réduction du nombre d’accidents m
 Certaines des normes légales peuvent être considérées comme arbitraires, et ne répondant pas à un besoin, en tout cas du point de vue des usagers, en termes de sécurité routière. Dans certaines situations, cette règle n’étant pas considérée comme légitime, n’est pas internalisée et seule la peur de la sanction fait que les usagers la respectent. Ainsi, concernant les limitations de vitesse, le respect de la limitation de vitesse à 50km/h est considérée comme une règle « perverse » alors que l’interdiction de la conduite en état d’ébriété semble légitime  (Havârneanu & Golita, 2010 in Granié, 2016).
 
 <!-- p. 19 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 17 – juillet 2020 -->
 
 ### 2.4 - Les effets d’une limitation de vitesse sur l’environnement
 
@@ -553,7 +536,6 @@ L’association régionale de surveillance de la qualité de l'air en Auvergne-R
 - (i) une diminution systématique des émissions de polluants, la valeur de la baisse variant avec la proportion des poids lourds, pour lesquels la limitation de vitesse est inchangée ;
 
 <!-- p. 20 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 18 – juillet 2020 -->
 
 - (ii) une diminution plus importante pour le dioxyde d'azote et les particules PM2,5 (jusqu'à moins 7 %) pour les plus faibles taux de poids lourds ;
 
@@ -574,7 +556,6 @@ Toutes choses étant égales par ailleurs, le passage d'une vitesse maximale aut
 D’un point de vue physiologique, une telle diminution n’est pas perceptible par l’oreille humaine, qui commence à détecter une variation de niveau sonore à partir de 2 dB(A) (Setra, Certu, 2001). Ce seuil de 2 dB(A) est repris par la réglementation française pour expliciter la notion de modification significative d’une infrastructure routière ou ferroviaire existante.
 
 <!-- p. 21 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 19 – juillet 2020 -->
 
 Illustration 5 : valeurs d’émission sonore (Lamax) d’un véhicule léger (diagramme de gauche) et d’un poids lourd (diagramme de
 
@@ -597,7 +578,6 @@ Des dispositions officielles ont attribué une valorisation monétaire dite « v
 Le développement d’une approche économique des enjeux de sécurité routière reste toutefois peu pratiqué en France, alors qu’il ouvrirait des perspectives pour l’évaluation des politiques publiques et permettrait de mieux saisir les enjeux autour du calcul économique (Carnis et Mignot, 2012).
 
 <!-- p. 22 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 20 – juillet 2020 -->
 
 Longtemps, l’économie de la sécurité routière s’est ainsi réduite à une évaluation qualitative et quantitative des coûts en jeu dans la sécurité routière (Le Net, 1992 ; Boiteux et al., 1994 ; Quinet, 2000 ; Boiteux et Baumstark, 2001 ; Circulaires et instructions ministérielles dont celle de 2019). À l’exception de quelques travaux réalisés pour la plupart au sein de l’Ifsttar (par exemple Jaeger, 1997 ; Carnis, 2001 ; Dahchour, 2002 ; Lahatte et al., 2007), l’essentiel des travaux en matière d’économie de la sécurité routière réalisés en France jusque récemment ont porté sur le dénombrement du nombre de tués et de blessés et sur la valorisation de la vie humaine et des blessés (graves ou légers) afin d’intégrer cette dimension dans les analyses de rentabilité des infrastructures de transport. Il s’agit d’une approche en termes de calcul économétrique appliqué notamment à la rentabilité économique des projets d’infrastructures (Maurice et Crozet, 2007). Depuis 2017, le projet VASEM (valorisation socio-économique de la morbidité routière – projet Ifsttar soutenu par la Délégation à la sécurité Routière) a pour objectif d’améliorer la connaissance du coût de la morbidité routière en étudiant de nouvelles estimations de certaines composantes des coûts des accidents.
 
@@ -614,7 +594,6 @@ Ces travaux s’appuient sur une analyse économétrique du lien entre vitesse p
 5MODEV : Modèle national des Flux de Transport
 
 <!-- p. 23 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 21 – juillet 2020 -->
 
 # 3 - Méthode d’évaluation
 
@@ -639,7 +618,6 @@ Par ailleurs, comme évoqué dans la partie Contexte et objectifs de la mesure 8
 Il n’existait pas de données historiques des vitesses pratiquées en France permettant de constituer une référence satisfaisante pour réaliser l'évaluation. En effet, l'observatoire national des vitesses de l'ONISR délivre des indicateurs agrégés annuels qui ne permet pas la mise en évidence de phénomène de rupture et le suivi mensuel d'indicateurs sites par sites. De même, l'accès à des mesures de vitesses historiques délivrées par les systèmes de recueil de données de trafic n’apparaissait pas adapté pour plusieurs raisons  : multiplicité d'acteurs rendant difficile l’agrégation des données, absence de procédure qualité, difficulté à qualifier des sites de mesures adaptés, contrainte temporelle incompatible avec la mise en œuvre de la mesure VMA80.
 
 <!-- p. 24 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 22 – juillet 2020 -->
 
 Le Cerema a donc mis en œuvre un observatoire des vitesses afin d'évaluer l'impact de l'abaissement de la vitesse maximale autorisée à 80 km/h sur les vitesses pratiquées par les conducteurs (dénommé ci-dessous observatoire VMA80).
 
@@ -664,7 +642,6 @@ L’observatoire recueille en continu les données de vitesse de tous les usager
 Les temps inter-véhiculaires (TIV) sont aussi relevés afin d'identifier les interactions entre véhicules. Ainsi, les véhicules sont dits "libres" lorsque leur vitesse n'est pas contrainte par le véhicule qui les précéde. Les véhicules sont « libres » lorsque le TIV est supérieur à 5 secondes selon Aron et Durrande (2000) et OECD (2018). Cela permet de distinguer différentes populations pour l'analyse des indicateurs, notamment l’ensemble des véhicules, les véhicules légers, les véhicules légers libres, les poids lourds.
 
 <!-- p. 25 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 23 – juillet 2020 -->
 
 L’observatoire ne procède pas par échantillonnage. Des vérifications sont faites régulièrement pour veiller à la qualité et à la continuité du recueil de données. Ainsi l’incertitude de mesure de la vitesse moyenne en chaque point est inférieure à 1 %.
 
@@ -701,7 +678,6 @@ Les traitements ont été effectués à partir de TRAxy, le nouveau système d�
 L’évaluation de l’accidentalité devrait porter sur le réseau concerné par la mesure en France métropolitaine.
 
 <!-- p. 26 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 24 – juillet 2020 -->
 
 Pour ce faire, le périmètre d’étude a été défini selon les caractéristiques de localisation dans le BAAC, à partir des variables « hors agglomération » et « hors autoroute ». Il ne concerne que le réseau en France métropolitaine. Un accident est pris en compte au titre de ce réseau si au moins un des véhicules impliqués circule sur une route non autoroutière hors agglomération. Ainsi, un accident à l’intersection entre une bretelle autoroutière et une route bidirectionnelle hors agglomération est pris en compte.
 
@@ -738,7 +714,6 @@ Cette information figure dans le BAAC, mais depuis fin 2017 et pour une raison q
 C’est pourquoi les données BH et BL ne sont pas labellisées par l’ASP. Et c’est pourquoi aussi le taux BH/BL de 2017 sera utilisé comme référence pour le volet socio-économique.
 
 <!-- p. 27 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 25 – juillet 2020 -->
 
 ##### 3.2.4 - Choix de la période de référence : 2013-2017
 
@@ -809,7 +784,6 @@ L’examen des courbes des données d’accident (par exemple, illustration 7) m
 Il ressort aussi que le phénomène de saisonnalité est compensé sur une année complète.
 
 <!-- p. 28 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 26 – juillet 2020 -->
 
 Ainsi, si l’on veut valablement comparer des données :
 
@@ -846,7 +820,6 @@ SXm est le coefficient saisonnier au mois m rXm est la composante résiduelle au
 Grâce à la désaisonnalisation, il est possible notamment d’analyser, de décrire et d’expliquer la chronologie des événements survenus dans le passé en, s’affranchissant des aléas saisonniers.
 
 <!-- p. 29 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 27 – juillet 2020 -->
 
 ##### 3.2.6 - Évaluation de l’impact de la mesure sur l’accidentalité : calcul de l’odds-ratio
 
@@ -893,7 +866,6 @@ Et l’estimation de l’erreur par E = (OR) x √( 1
 Comme il l’a été rappelé en 2.3, l’acceptabilité renvoie à l’étude d’une politique publique avant sa mise en place tandis que l’acceptation porte sur la perception de la politique publique considérée une fois qu’elle est effective, une fois que les usagers y ont été confrontés.
 
 <!-- p. 30 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 28 – juillet 2020 -->
 
 L’objectif de ce volet est donc d’analyser l’acceptabilité puis l’acceptation des usagers vis-à-vis de la mesure selon différentes dimensions étudiées et selon les caractéristiques des répondants : mode de transport principal, classes d’âge, catégories socio-professionnelles, milieux de résidence (urbain, rural, semi-urbain…). Il s’agit également d’étudier l’évolution de cette acceptation au cours des deux années de l’évaluation.
 
@@ -926,7 +898,6 @@ La mesure d’abaissement de la vitesse n’est pas un projet de transport stric
 La méthodologie proposée s’inscrit donc dans le cadre du référentiel d’évaluation des projets de transport du MTES, comme dans l’évaluation ex-ante menée par le CGDD (2018).
 
 <!-- p. 31 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 29 – juillet 2020 -->
 
 ##### 3.4.1 - L’analyse de multiples effets : accidents, temps de parcours, environnement, acceptabilité
 
@@ -969,14 +940,12 @@ Au regard de la littérature (voir la partie 2) et du cadre réglementaire du r�
 Ce calcul socio-économique est effectué en comparant les années pleines 2017 (« avant » la mise en œuvre de la mesure) et 2019 (« après » la mise en œuvre).
 
 <!-- p. 32 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 30 – juillet 2020 -->
 
 Certaines contraintes méthodologiques ont été prises en compte dans ce calcul, comme la difficulté à préciser la longueur du réseau concerné par la mesure. Elle est estimée à environ 400 000 kilomètres, mais il n’est pas possible d’avoir une valeur exacte. Les contraintes sont détaillées dans les chapitres correspondants.
 
 Les données de trafics ne sont pas connues de façon fine et exhaustive. Elles ne sont pas disponibles sur l’ensemble des réseaux et des départements de France, ce qui génère des difficultés à connaître le volume de véhicules.km sur le réseau concerné. Une estimation basse et haute du volume de circulation a donc été proposée.
 
 <!-- p. 33 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 31 – juillet 2020 -->
 
 # 4 - Vitesses pratiquées
 
@@ -1001,7 +970,6 @@ Il est à noter que la variabilité des vitesses moyennes journalières sur l’
 Au cours des 18 mois après la mise en œuvre de la mesure, l’évolution mensuelle des vitesses pour l’ensemble des usagers montre une forte baisse en juillet 2018, une légère remontée des vitesses jusqu’en juin 2019 puis une stabilisation voire une légère inflexion (illustration 9). Cette tendance avait été observée lors de l’expérimentation menée entre 2015 et 2017 (Cerema, 2017).
 
 <!-- p. 34 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 32 – juillet 2020 -->
 
 Illustration 9 : Evolution des vitesses moyennes mensuelles de l’ensemble des véhicules de juin 2018 à décembre 2019,
 
@@ -1020,7 +988,6 @@ L’évolution de la vitesse moyenne peut s’accompagner d’une évolution de 
 [^6]: 6 La distribution des vitesses est assimilée à une loi Normale.
 
 <!-- p. 35 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 33 – juillet 2020 -->
 
 Illustration 10 : représentation des V15 (en bleu) et V85 (en orange) de l’ensemble des véhicules de juin 2018 à décembre
 
@@ -1045,7 +1012,6 @@ L’évolution mensuelle des vitesses moyennes des véhicules légers suit la m�
 La baisse de la vitesse moyenne des véhicules légers sur la période de 18 mois après la mise en œuvre de la mesure est de 3,5 km/h par rapport à juin 2018. La vitesse moyenne pratiquée est de 87,0 km/h avant la mise en œuvre (juin 2018) et de 83,5 km/h après la mise en œuvre (juillet 2018 à décembre 2019). Sur la période « après », la vitesse moyenne semestrielle est de 83,1 km/h au second semestre 2018, de 83,9 km/h au premier semestre 2019 puis de 83,5 km/h au second semestre 2019.
 
 <!-- p. 36 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 34 – juillet 2020 -->
 
 Illustration 11 : Evolution des vitesses moyennes mensuelles des véhicules légers de juin 2018 à décembre 2019, données de
 
@@ -1066,7 +1032,6 @@ L’illustration 12 montre l’évolution de la distribution des vitesses sur le
 [^7]: 7 Les véhicules sont dits "libres" lorsque leur vitesse n'est pas contrainte par le véhicule qui les précède. Le paramètre utilisé est le temps inter-véhiculaire (TIV). Les véhicules sont « libres » lorsque le TIV est supérieur à 5 secondes selon Aron et Durrande (2000) et OECD (2018).
 
 <!-- p. 37 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 35 – juillet 2020 -->
 
 Illustration 12 : Comparaison de la distribution moyenne des vitesses des véhicules légers de juillet 2018 à décembre 2019
 
@@ -1089,7 +1054,6 @@ En décembre 2019, 58 % des conducteurs de véhicules légers circulent au-dessu
 Cette forte proportion de véhicules légers circulant à une vitesse plus élevée que la VMA peut avoir des incidences sur l’impact de la mesure en termes d’accidents, dans la mesure où des recherches (Taylor et al., 2000 ; Kloeden et al., 2002 ; Brenac et al., 2016) ont montré que les conducteurs roulant plus vite que la vitesse moyenne avaient un risque plus élevé d’être impliqués dans un accident et que les excès de vitesse de moins de 10 km/h jouaient un rôle important dans la mortalité routière (Viallon et Laumon, 2013).
 
 <!-- p. 38 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 36 – juillet 2020 -->
 
 Le changement insuffisant de comportement d’une partie des conducteurs ne permet pas à la mesure d’atteindre le maximum de son potentiel. En effet, si tous les véhicules enregistrés par l’observatoire VMA80 circulaient à une vitesse inférieure ou égale à 80 km/h, la baisse de la vitesse moyenne serait trois fois plus importante en décembre 2019, soit 9,7 km/h au lieu de 3,5 km/h.
 
@@ -1112,7 +1076,6 @@ Les véhicules légers conservent donc en proportion le même écart de temps pa
 La mesure d’abaissement de la VMA ne concerne pas les poids lourds (hors autocars), puisque leur VMA était déjà limitée à 80 km/h avant juillet 2018. Néanmoins une baisse de la vitesse moyenne des poids lourds de 1,8 km/h est constatée sur la période de 18 mois après la mise en œuvre de la mesure par rapport à juin 2018 (illustration 14).
 
 <!-- p. 39 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 37 – juillet 2020 -->
 
 Illustration 14 : Evolution des vitesses moyennes mensuelles des poids lourds de juin 2018 à décembre 2019, données de
 
@@ -1137,7 +1100,6 @@ L’analyse des pelotons de véhicules permet de vérifier l’impact sur l’é
 Un véhicule peut être considéré comme appartenant à un peloton lorsque son TIV avec le véhicule précédent et/ou le véhicule suivant est inférieur ou égal à 3 secondes (Al-Kaisy et Durbin, 2011). L’analyse est réalisée sur une comparaison du mois de juin 2019 avec le mois de juin 2018 afin de minimiser les effets de trafic et d’usage auxquels les indicateurs pourraient être sensibles. Les effectifs de l’observatoire VMA80 donnent des valeurs de trafic similaires en juin 2018 et juin 2019, tant en trafic moyen journalier (de l’ordre de 7 700 véhicules/jour) qu’en proportion de poids lourds (de l’ordre de 5%).
 
 <!-- p. 40 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 38 – juillet 2020 -->
 
 <!-- tableau id=p040-t106 pages=40 -->
 | Pelotons | Juin 2018 | Juin 2019 |
@@ -1175,7 +1137,6 @@ Le tableau 4 montre aussi que la mesure n’a pas eu pour effet d’augmenter le
 Pour un VL en tête de peloton et suivi par un PL, il n’a pas plus de pression en respectant la VMA 80 km/h qu’il n’en avait en respectant la VMA 90 km/h.
 
 <!-- p. 41 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 39 – juillet 2020 -->
 
 # 5 - Accidentalité
 
@@ -1212,7 +1173,6 @@ En revanche, sur le reste du réseau, l’évolution est plus défavorable :
 11la valeur de 631 tués est très supérieure des 607 tués constituant la borne supérieure de l’intervalle de confiance à 99 %.
 
 <!-- p. 42 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 40 – juillet 2020 -->
 
 Premiers semestres Seconds semestres
 
@@ -1375,7 +1335,6 @@ Travailler sur les bilans annuels de la sécurité routière permet d’analyser
 Sur le réseau considéré (illustration 16), les baisses observées par rapport à la moyenne de référence de 132 tués de moins sur l’ensemble de l’année 2018 et 206 de moins pour l’année entière 2019 sont statistiquement très significatives12. Comme vu dans la partie 3.2.4, elles ne peuvent pas être imputées à une variation aléatoire autour de la moyenne dans la mesure où la période de référence est stable.
 
 <!-- p. 43 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 41 – juillet 2020 -->
 
 Ce résultat ne se retrouve absolument pas sur le reste du réseau (illustration 17), où la tendance est une baisse de 28 tués pour l’ensemble de l’année 2018 et une hausse de 42 tués pour l’année 2019. Ces fluctuations, qui conduisent globalement à une très légère augmentation par rapport à la moyenne observée 2013-2017, ne sont pas statistiquement significatives13.
 
@@ -1500,7 +1459,6 @@ reste du réseau,  par année (Sources : BAAC officiel)
 13Les 1 229 tués de 2018 appartiennent à l’intervalle de confiance à 95 % de la loi de Poisson de moyenne de référence. Quant aux 1 299 tués de 2019, ils correspondent à la borne supérieure de l’intervalle à 99 %.
 
 <!-- p. 44 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 42 – juillet 2020 -->
 
 L’année 2019, avec 1 945 tués apparaît comme l’année avec le minimum historique du nombre de tués sur le réseau considéré. Cette valeur est statistiquement plus faible que les résultats de 2013 (qui comptait 2 078 tués).
 
@@ -1527,7 +1485,6 @@ Pour ce faire, la comparaison est menée en prenant pour base 100 les valeurs de
 Le graphique comparé des deux réseaux (Illustration 18) confirme la tendance vue dans l’approche par semestre, cette fois à la précision du mois.
 
 <!-- p. 45 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 43 – juillet 2020 -->
 
 110
 
@@ -1920,7 +1877,6 @@ Cela signifie que, depuis juillet 2018 date de mise en œuvre de la mesure, le n
 [^85]: 85 %
 
 <!-- p. 46 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 44 – juillet 2020 -->
 
 Ainsi, au bout de 18 mois de l’application de la mesure, l’odds-ratio montre une baisse de l’ordre de 12 % de la mortalité routière observée sur le réseau considéré par rapport au reste du réseau routier de France métropolitaine (avec une estimation maximale de l’erreur de 3,6 %).Ce ratio permet d’estimer l’impact de la mesure sur la mortalité.
 
@@ -1963,7 +1919,6 @@ L’examen des données brutes « estimées » de ces deux mois conduit aux obse
 18les 102 tués estimés en février sont supérieurs de 16 tués à la moyenne observée, écart significatif (l’intervalle de confiance, autour de la moyenne observée de 86 tués pour les mois de février est en effet de [78,1;94,5]).
 
 <!-- p. 47 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 45 – juillet 2020 -->
 
 190
 
@@ -2018,7 +1973,7 @@ estimées ONISR pour 2020
 Il a été possible d’intégrer les données de janvier et de février afin d’obtenir, à l’instar de ce qui a été fait précédemment avec les données définitives, une tendance à 20 mois de la mesure.
 
 <!-- tableau id=p047-t498 pages=47 -->
-De la même façon, une nouvelle désaisonnalisation des données a été menée (voir l’annexe 5.4) pour conduire au tableau de référence suivant :
+- **Titre** : De la même façon, une nouvelle désaisonnalisation des données a été menée (voir l’annexe 5.4) pour conduire au tableau de référence suivant :
 
 |  |  | 2nd semestres 2013-2017 | Année moyenne 2013-2017 | Janvier moyen 2013-2017 | Février moyen 2013-2017 | Total période de référence 20 mois |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2030,7 +1985,6 @@ De la même façon, une nouvelle désaisonnalisation des données a été menée
 Le nouvel odds-ratio sur 20 mois s’établit à 87 % en février 2020 avec une estimation de l’erreur à 3,5 % : le gain du réseau considéré, toutes choses égales par ailleurs, est alors de 13 %.
 
 <!-- p. 48 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 46 – juillet 2020 -->
 
 Cette approche permet d’affirmer que sur le réseau considéré, sur la période juillet 2018-février 2020 :
 
@@ -2167,7 +2121,6 @@ reste du réseau,  par année (Sources : BAAC officiel)
 2013 % de 3 603 tués CVS de référence, avec une erreur estimée de 3,5 %
 
 <!-- p. 49 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 47 – juillet 2020 -->
 
 En effet, sur le réseau considéré, la période 2013-2017 traduisait une croissance régulière, l’année 2018 et plus encore 2019 marquent une baisse par rapport à cette tendance. Cependant par rapport à la moyenne de référence 2013-2017, le nombre d’accidents corporels en 2018 et en 2019 est stable (illustration 21).
 
@@ -2202,7 +2155,6 @@ Les données relatives à ce type d’accident évoluent de façon similaire à 
 Il ne semble pas y avoir, par conséquent, de changement induit par la mesure sur l’accidentalité liée aux dépassements autre que le changement observé sur l’accidentalité en général.
 
 <!-- p. 50 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 48 – juillet 2020 -->
 
 ##### 5.4.2 - Des collisions par l’arrière et en chaîne plus meurtrières, sauf avec un poids lourd
 
@@ -2246,7 +2198,6 @@ Tout d’abord, il apparaît que les poids lourds ne sont impliqués que dans 11
 Le nombre de ce type d’accidents se stabilise en 2018 et 2019, en dessous de la valeur de 2017 mais au-dessus de la moyenne de référence sur 2013-2017.
 
 <!-- p. 51 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 49 – juillet 2020 -->
 
 ###### En revanche, le nombre de tués dans des accidents avec collision arrière impliquant au moins un poids lourd baisse fortement en 2018 et en 2019 (Illustration 24), baisse significative21.
 
@@ -2282,7 +2233,6 @@ année - Source : BAAC officiel
 21Avec 18 et 20 tués annuels en 2018 puis 2019 (soit respectivement 9 tués et 7 tués de moins que la moyenne de référence), ces accidents présentent un bilan très favorable, en-deçà de la borne inférieure du seuil de confiance de l’espérance à 95 % ([22,6;32]).
 
 <!-- p. 52 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 50 – juillet 2020 -->
 
 Le résultat, consigné dans le Tableau 7, montre qu’il n’y a eu aucun changement de tendance : dans 52 % des accidents de type collision arrière ou en chaîne impliquant un poids lourd, ce sont les poids lourds qui sont les véhicules qui percutent, alors que dans 41 % ce sont eux qui sont percutés. La mesure n’a pas influé sur cette répartition de façon significative.
 
@@ -2301,7 +2251,6 @@ Le résultat, consigné dans le Tableau 7, montre qu’il n’y a eu aucun chang
 Cela ne fait que confirmer les conclusions de l’approche de la partie 4.3.3 où il a été montré que les poids lourds ne circulent pas plus près qu’avant du véhicule qui les précèdent.
 
 <!-- p. 53 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 51 – juillet 2020 -->
 
 # 6 - Temps de parcours
 
@@ -2324,7 +2273,6 @@ mesure 80 km/h en France continentale (Source : Cerema)
 Les relevés ont porté sur 297 itinéraires d’une longueur comprise entre 25 et 30 kilomètres, répartis sur l’ensemble des départements de la France métropolitaine. Ils représentent un linéaire cumulé de 7 551 kilomètres.
 
 <!-- p. 54 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 52 – juillet 2020 -->
 
 Ces itinéraires privilégient des trajets pendulaires (c’est-à-dire des trajets quotidiens entre le domicile et le travail). Selon une enquête de l’Insee, trois quarts des salariés parcourent en voiture moins de 26 kilomètres pour atteindre leur lieu de travail (Coudène et Levy, 2016).
 
@@ -2373,7 +2321,6 @@ Entre juin 2018 et juin 2019, il s’avère que :
 - Pour 19 % des itinéraires, il est mesuré un gain de temps. Celui-ci est majoritairement inférieur à 1 seconde.
 
 <!-- p. 55 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 53 – juillet 2020 -->
 
 ### 6.2 - La seconde au kilomètre confirmée par les traces GPS sur des trajets quotidiens
 
@@ -2418,7 +2365,6 @@ Pour la totalité du recueil, les temps de parcours de 1 458 000 véhicules ont 
 22Un itinéraire, même trans-départemental, n’est référencé que dans un seul département
 
 <!-- p. 56 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 54 – juillet 2020 -->
 
 Les volumes de déplacements cumulés pour l’ensemble des itinéraires, mesurés par l’indicateur des véhicules.km, sont, par hypothèse, identiques pour les deux années 2017 et 2019 et s’établissent à 5,50 milliards de véhicules kilomètres.
 
@@ -2456,7 +2402,6 @@ Pour des trajets « réguliers » de l’ordre de 30km, l’allongement moyen du
 Pour des trajets de l’ordre de 80km, qui correspondent à la traversée d’un département par exemple, l’allongement moyen du temps de parcours est de l’ordre de la minute en semaine et de moins de 2 minutes le week-end.
 
 <!-- p. 57 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 55 – juillet 2020 -->
 
 # 7 - Impacts environnementaux
 
@@ -2489,7 +2434,6 @@ A la différence du Lw/m, ces indicateurs (Laeq et Lden) caractérisent le nivea
 Pour modéliser les impacts acoustiques de l’abaissement de la vitesse, le Cerema a sélectionné 4 tronçons le long de la N31, N79, N94 et D612, représentant des caractéristiques tranchées en termes de flux routiers, pourcentages de poids lourds et fonction de la voie (tableau 10). Il n’était en effet pas possible de réaliser une modélisation sur l'ensemble du réseau routier français concerné par l'abaissement de la VMA à 80 km/h.
 
 <!-- p. 58 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 56 – juillet 2020 -->
 
 <!-- tableau id=p058-t119 pages=58 -->
 | Voie localisation du tronçon | N31 entre Beauvais et Compiègne | N79 entre Paray-le-Monial et Mâcon | N94 entre Gap et Embrun | D612 entre Saint-Chinian et Béziers |
@@ -2518,7 +2462,6 @@ L’utilisation de cartes de bruit et de courbes isophones permet de disposer d�
 ###### Il apparaît clairement que le paysage sonore pour les riverains reste inchangé.
 
 <!-- p. 59 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 57 – juillet 2020 -->
 
 Illustration 26 : Comparaison de l’effet de la mesure VMA80 le long de la N94 à Montgardin. Carte de Bruit (carte de type A ; période diurne 6h-22h) – courbes isophones matérialisant les zones de même niveau sonore
 
@@ -2527,7 +2470,6 @@ Illustration 27 : Comparaison de l’effet de la mesure VMA80 le long de la RD61
 sonore.
 
 <!-- p. 60 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 58 – juillet 2020 -->
 
 ##### 7.1.2 - Pas d’impact significatif sur les mesures de bruit in situ
 
@@ -2560,7 +2502,6 @@ L’analyse consiste à estimer les émissions de polluants atmosphériques avan
 L’échantillon retenu comporte 6 itinéraires répartis sur le territoire métropolitain et présentant des caractéristiques diverses en termes de vitesses pratiquées, taux de poids-lourds et pente de l’itinéraire (tableau 11). Ce sont en effet ces 3 facteurs qui peuvent expliquer des différences relatives dans les émissions estimées entre deux situations avant et après mise en place de la mesure (voir la partie 2.4, retraçant la littérature sur le sujet). Le pourcentage des poids lourds varie de 4 à 43 % selon les itinéraires étudiés.
 
 <!-- p. 61 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 59 – juillet 2020 -->
 
 Les vitesses pratiquées varient pour les situations avant et après mise en place de la mesure. Tous les itinéraires sélectionnés ont des vitesses moyennes pratiquées supérieures à 70km/h. Par rapport à ce seuil, sur les 6 itinéraires, 2 itinéraires ont des vitesses moyennes pratiquées élevées (entre 80 et 90 km/h) et 4 itinéraires ont des vitesses moyennes modérées (entre 70 et 80 km/h).
 
@@ -2592,7 +2533,6 @@ Les critères pris en compte pour estimer les émissions tiennent compte :
 23La version 4 de COPCETE (octobre 2016) intègre les modifications de la version v9.0 du logiciel COPERT 4, tient compte de la modification de la structure et mise à jour du parc automobile roulant français 1990-2030 de l’IFSTTAR (parc IFSTTAR mars 2013).
 
 <!-- p. 62 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 60 – juillet 2020 -->
 
 Les résultats sur les 6 itinéraires tendent globalement à une diminution des principaux polluants (illustration 28).
 
@@ -2609,7 +2549,6 @@ En revanche, pour les itinéraires sur lesquels la vitesse pratiquée est proche
 En synthèse, les résultats tendent globalement à une diminution des principaux polluants. Cependant, cette baisse est très faible et ne peut être considérée, à ce stade, comme significative.
 
 <!-- p. 63 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 61 – juillet 2020 -->
 
 # 8 - Acceptabilité / Acceptation de la mesure
 
@@ -2636,7 +2575,6 @@ Pour chaque vague d’enquête, les femmes sont plus favorables à la mesure que
 Quelque soit le genre (homme/femme), le taux d’adhésion à la mesure augmente (illustration 30). Parmi les hommes, la proportion de répondants défavorables à la mesure diminue ainsi de 72 % en avril 2018 à 65 % en mars 2019, 64 % en octobre 2019 et enfin 56 % en juin 2020.
 
 <!-- p. 64 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 62 – juillet 2020 -->
 
 Illustration 30 : Pourcentages de répondants sur leur niveau d’adhésion à la mesure, en fonction du genre et des vagues
 
@@ -2649,7 +2587,6 @@ Cette évolution positive des personnes les plus opposées à la mesure est nota
 Pour les répondants habitant en zone rurale (illustration 31), la proportion de personnes tout à fait opposées à la mesure passe de 50 % en vague 1 à 34 % en vague 2 , 29 % en vague 3 et 25 % en vague 4 (vague 1/vague 2, Chi 2=57,01 ; p=2,55 e-12 ; vague 1/vague 3  Chi 2=40,03 ; p=2,50 e-10 ).
 
 <!-- p. 65 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 63 – juillet 2020 -->
 
 Illustration 31 : Pourcentages de répondants habitant en zone rurale en fonction de leur niveau d’adhésion à la mesure et des
 
@@ -2666,7 +2603,6 @@ d’adhésion à la mesure et des vagues d’enquête : vague 1 (avril 2018), va
 En octobre 2019, 75% des répondants déclarent respecter la mesure « systématiquement » ou « le plus souvent ». Avant la mise en œuvre de la mesure, ils étaient 77 % à donner le même type de réponse (illustration 33).
 
 <!-- p. 66 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 64 – juillet 2020 -->
 
 Illustration 33 : Proportion des déclarations de niveau de respect de la mesure (systématiquement, le plus souvent, parfois,
 
@@ -2681,7 +2617,6 @@ mesure selon leur niveau d’adhésion à la mesure et selon les vagues d’enqu
 Il est intéressant de noter que les répondants « plutôt opposés » et « plutôt favorables » à la mesure sont respectivement 55 % et 51 % à déclarer la respecter le plus souvent. Cet écart est statistiquement significatif (Chi2=5,66 ; p=0,02), ce qui signifie que les « plutôt opposés » sont plus nombreux à déclarer respecter le plus souvent la mesure par rapport aux « plutôt favorables ».
 
 <!-- p. 67 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 65 – juillet 2020 -->
 
 Ainsi les personnes qui se déclarent « plutôt opposées » à la mesure disent la respecter systématiquement ou le plus souvent à 80 %.
 
@@ -2696,7 +2631,6 @@ Illustration 35 : Identification des comportements à l’approche des radars va
 Une question ajoutée dans les vagues 2 (mars 2019) et 3 (octobre 2019) d’enquêtes concernaient le comportement des répondants aux abords des radars vandalisés (illustration 35). Une très petite minorité déclare que le fait que les radars soient vandalisés les incitent à ne pas respecter la limitation de vitesse
 
 <!-- p. 68 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 66 – juillet 2020 -->
 
 (6,9 % en vague 2 et 6,6% en vague 3). En revanche, une large majorité déclare respecter la limitation indépendamment de cela (65,11 % en vague 2 et 65,9% en vague 3) et un quart qu’ils ralentissent à l’approche des radars vandalisés (25,9 % en vague 2 et 27,5% en vague 3).
 
@@ -2735,7 +2669,6 @@ Sept arguments apparaissent comme ayant un impact positif sur l’adhésion à l
 Il est intéressant de relever que le risque d’augmenter les dépassements dangereux était vu comme ayant un impact négatif sur l’adhésion à la mesure dans les vagues 1 et 2 d’enquête. Par contre, cet argument n’a pas d’impact dans la vague 3. Il est possible que les répondants aient constaté que l’abaissement de la vitesse sur les routes bi-directionnelles sans séparateur central n’avait pas d’incidence sur l’accidentalité liée aux dépassements, comme le confirment les résultats de l’analyse accidentologique (partie 5.4.1).
 
 <!-- p. 69 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 67 – juillet 2020 -->
 
 Illustration 36 : Pourcentage des répondants pensant que les excès de vitesse constituent un facteur d’accident, selon leur
 
@@ -2758,7 +2691,6 @@ En termes d’évolution entre les vagues, tous les répondants sauf les répond
 Pour les répondants « opposés » à la mesure, ils estiment en moyenne que la mesure leur fait perdre au mieux moins de 2 minutes, au pire entre 2 et 5 minutes sur leur trajet habituel. Avant la mise en œuvre de la mesure, ils estimaient qu’ils perdraient au mieux moins de 5 minutes, au pire entre 5 et 10 minutes.
 
 <!-- p. 70 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 68 – juillet 2020 -->
 
 Illustration 37 : temps de trajet estimé par l’ensemble des répondants pour chacune des vagues
 
@@ -2767,7 +2699,6 @@ d’enquête : vague 1 (avril 2018), vague 2 (mars 2019), vague 3 (octobre 2019)
 Cependant le temps perdu estimé reste encore supérieur à la réalité. En effet, la majorité des usagers, déclarant perdre plus de 2 minutes de temps de trajet, parcourent des trajets quotidiens de moins de 50 kilomètres. Si l’on considère l’évolution moyenne estimée au travers des relevés de temps de parcours de 1 seconde par kilomètre, les temps de trajet devraient être augmentés de 50 secondes environ, ce qui est bien inférieur aux « plus de 2 minutes » déclarées.
 
 <!-- p. 71 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 69 – juillet 2020 -->
 
 # 9 - Le calcul socio-économique
 
@@ -2800,7 +2731,6 @@ En s’appuyant sur la répartition des vitesses par type de réseau (CGDD, 2018
 25Les données ne sont pas disponibles dans un découpage plus fin.
 
 <!-- p. 72 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 70 – juillet 2020 -->
 
 agglomération au trafic RN, RD et « autres » routes, une première hypothèse de circulation sur le réseau considéré de 220 milliards de kilomètres parcourus peut être définie.
 
@@ -2821,7 +2751,7 @@ Les données sont celles du BAAC, données validées pour les deux années (part
 Comme évoqué dans la partie 3.2.3, la répartition entre blessés hospitalisés (BH) et blessés légers (BL) ne peut pas être issue directement des données validées du BAAC. Le taux BH/BL de 2017 est utilisé comme référence et appliqué au nombre réel de blessés en 2019. Ce taux est de 55,2 % de blessés hospitalisés et de 44,8 % de blessés légers.
 
 <!-- tableau id=p072-t578 pages=72 -->
-Le tableau 12 récapitule l’évolution du nombre de tués, blessés hospitalisés et blessés légers entre 2017 et 2019, calculés selon les hypothèses décrites précédemment.
+- **Titre** : Le tableau 12 récapitule l’évolution du nombre de tués, blessés hospitalisés et blessés légers entre 2017 et 2019, calculés selon les hypothèses décrites précédemment.
 
 |  | Écart entre 2017 et 2019 |
 | --- | --- |
@@ -2837,7 +2767,6 @@ officiel et calcul pour le taux BH/BL)
 26Les blessés légers sont les victimes ayant reçu des soins médicaux mais non hospitalisées ou hospitalisées moins de 24 h.
 
 <!-- p. 73 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 71 – juillet 2020 -->
 
 L’effet sur la sécurité routière est monétarisé par application de la valeur tutélaire définie comme la Valeur de la Vie humaine Statistique (VVS).
 
@@ -2856,7 +2785,7 @@ Les blessés légers sont les victimes ayant reçu des soins médicaux mais non 
 Les résultats présentés dans le tableau montrent un gain monétaire annuel de 1,2 milliards €2015 à l’année 2018 pour le volet sécurité routière.
 
 <!-- tableau id=p073-t356 pages=73 -->
-Avantages annuels liés à la sécurité routière (Millions €2015)
+- **Titre** : Avantages annuels liés à la sécurité routière (Millions €2015)
 
 |  |
 | --- |
@@ -2889,7 +2818,6 @@ Pour chaque période horaire, est considéré le temps perdu. Par exemple, sur l
 27fiche « valeurs de référence prescrites pour le calcul économique, version du 03 mai 2019
 
 <!-- p. 74 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 72 – juillet 2020 -->
 
 Le trafic HPM est calculé à partir du trafic moyen journalier et la part des traces GPS sur la tranche horaire par rapport aux traces GPS journalières totales.
 
@@ -2921,7 +2849,6 @@ La monétarisation des allongements de temps de parcours s’obtient en appliqua
 28Hypothèse établie à partir d’une exploitation de la base unifiée des enquêtes de mobilités certifiées Cerema (EMC²) nationales de 2017 qui montre que le taux d’occupation est en moyenne de 1,36 quel que soit le motif du déplacement et pour les trajets Multipolaire <-> Couronnes, il est de 1,3.
 
 <!-- p. 75 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 73 – juillet 2020 -->
 
 La valeur du temps (VdT) proposée est la valeur de référence en milieu interurbain29, tous motifs, calculée pour les distances de 20 km – 80 km soit :   VdT = = 0.096x d + 6.5
 
@@ -2930,7 +2857,7 @@ La distance d est égale à la longueur moyenne des itinéraires sélectionnés 
 La valeur du temps des voyageurs évolue dans le temps comme le PIB par habitant. Aussi les gains monétaires prennent-ils en compte l’évolution du PIB par habitant.
 
 <!-- tableau id=p075-t227 pages=75 -->
-Les résultats présentés dans le tableau 15 montrent une perte monétaire annuelle entre 721 et 917 millions €2015 à l’année 2018 pour les temps de parcours.
+- **Titre** : Les résultats présentés dans le tableau 15 montrent une perte monétaire annuelle entre 721 et 917 millions €2015 à l’année 2018 pour les temps de parcours.
 
 |  | Hypothèse basse de circulation (220 Mds de km parcourus) | Hypothèse haute de circulation (280 Mds de km parcourus) |
 | --- | --- | --- |
@@ -2954,7 +2881,6 @@ En prenant les caractéristiques du parc roulant 2018 et en les considérant con
 29en €2015/h par voyageur en 2015 (fiche « valeurs de référence prescrites pour le calcul économique, version du 03 mai 2019)
 
 <!-- p. 76 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 74 – juillet 2020 -->
 
 Les variations de carburant consommé, calculées sur la base du linéaire recueilli par traitement des FCD, sont ensuite redressées sur le nombre de véhicules.kilomètres parcourus selon les hypothèses de circulation basse et haute. Le tableau 16 présente les résultats.
 
@@ -2971,7 +2897,7 @@ Tableau 16 : Evolution de la quantité de carburant consommé entre 2017 et 2019
 Par application des prix unitaires 2018 des carburants proposés dans la fiche-outil « Cadrage du scénario de référence », la quantité de carburant économisée entre 2017 et 2019 est monétarisée.
 
 <!-- tableau id=p076-t365 pages=76 -->
-Les résultats présentés dans le tableau 17 montrent un gain monétaire annuel entre 251 et 320 millions €2015 pour le carburant consommé.
+- **Titre** : Les résultats présentés dans le tableau 17 montrent un gain monétaire annuel entre 251 et 320 millions €2015 pour le carburant consommé.
 
 |  | Hypothèse basse de circulation (220 Mds de km parcourus) | Hypothèse haute de circulation (280 Mds de km parcourus) |
 | --- | --- | --- |
@@ -2989,7 +2915,6 @@ La variation de la quantité annuelle de GES émise, exprimée en kg/an, est cal
 Les variations de quantité annuelle d’émission de GES sont calculées sur la base du linéaire recueilli par traitement des FCD. Elles doivent ensuite être redressées à l’échelle du réseau d’application de la mesure, sur le nombre de véhicules.kilomètres parcourus selon les hypothèses de circulation basse et haute. Le tableau 18 présente les résultats.
 
 <!-- p. 77 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 75 – juillet 2020 -->
 
 <!-- tableau id=p077-t119 pages=77 -->
 | Écart entre 2017 et 2019 | Hypothèse basse de circulation (220 Mds de km parcourus) | Hypothèse haute de circulation (280 Mds de km parcourus) |
@@ -3004,7 +2929,7 @@ Tableau 18 : Evolution de la quantité de GES émise entre 2017 et 2019 selon le
 La monétarisation de la variation de quantité de GES émise est obtenue par application du coût de la tonne de CO2, valeur de référence préconisée par le référentiel d’évaluation et fixée à 53 €2015 la tonne de CO2 en 2018.
 
 <!-- tableau id=p077-t353 pages=77 -->
-Les résultats présentés dans le tableau 19 montrent un gain monétaire annuel entre 54 et 65 millions €2015 pour les GES.
+- **Titre** : Les résultats présentés dans le tableau 19 montrent un gain monétaire annuel entre 54 et 65 millions €2015 pour les GES.
 
 |  | Hypothèse basse de circulation (220 Mds de km parcourus) | Hypothèse haute de circulation (280 Mds de km parcourus) |
 | --- | --- | --- |
@@ -3028,7 +2953,6 @@ Ainsi, le coût relatif aux panneaux changés s’élève à 2,30 Millions €20
 Les coûts d’étude et de communication sont estimés par l’ONISR à 6 Millions €.
 
 <!-- p. 78 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 76 – juillet 2020 -->
 
 ### 9.7 - Un bilan socio-économique global positif de l’ordre de 700 millions €
 
@@ -3059,7 +2983,6 @@ Illustration 38 : Représentation des poids des différents postes étudiés dan
 de circulation (série 1) et l’hypothèse haute de circulation (série 2) (Source : calcul Cerema, 2020)
 
 <!-- p. 79 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 77 – juillet 2020 -->
 
 Le poste des pertes de temps de parcours est le principal coût social de la mesure (entre 720 et 920 millions €), il est largement compensé par la réduction de l’accidentalité avec un solde positif (entre 280 et 480 millions €).
 
@@ -3068,7 +2991,6 @@ Ce bilan positif est conforté par des bénéfices liés à la moindre consommat
 Le bilan met ainsi en évidence une efficience certaine de la mesure qui présente un faible coût d’investissement ainsi que des résultats positifs en termes d’atteinte des bénéfices sociétaux par rapport aux coûts sociaux.
 
 <!-- p. 80 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 78 – juillet 2020 -->
 
 # Références bibliographiques
 
@@ -3109,7 +3031,6 @@ BruitParif (2014) Impact acoustique de la baisse de la vitesse limite de circula
 Buttignol, V., Long, M., Troullioud, O. (2019) Réduction de vitesse de 90 à 80 km/h en France : quelle approche pour évaluer les effets socio-économiques ? Proceedings of the 26th World Road Congress, Abu Dhabi, October 2019
 
 <!-- p. 81 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 79 – juillet 2020 -->
 
 Cameron, M. (2013) Use of Kloeden et al’s relative risk curves and confidence limits to estimate crashes attributable to low and high level speeding. Journal of the Australasian College of Road Safety – Volume 24 No.3, 40-52
 
@@ -3148,7 +3069,6 @@ Delhomme, P., Chaurand, N. et Paran, F. (2012). Personality predictors of speedi
 Deregnaucourt, J. (2008) Méthodologie des études économiques réalisées dans SARI. In : Actes du séminaire économie de la sécurité routière 2008. MIGNOT D (ed). Rapport Inrets pour le Predit, Paris, 123-126
 
 <!-- p. 82 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 80 – juillet 2020 -->
 
 DGITM (2014) Instruction du Gouvernement du 16 juin 2014 relative à l’évaluation des projets de transport. 5 p.
 
@@ -3187,7 +3107,6 @@ Goldenberg, Van Schagen, I. (2007). The credibility of speed limits on 80 km/h r
 Gonçalves, M., Jimenez-Guerrero, P., Lopez, E., Baldasano, J.M. (2008) Air quality models sensitivity to on-road traffic speed representation: Effects on air quality of 80 km/h speed limit in the Barcelona Metropolitan area, Atmospheric Environment 42, 8389–8402
 
 <!-- p. 83 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 81 – juillet 2020 -->
 
 Haglund, M., Aberg, L. (2000) Speed choice in relation to speed limit and influences from other drivers. Transport. Res. Part F 3, 39–51
 
@@ -3224,7 +3143,6 @@ Millot, M., Le Lez, C., Violette, E., Duchamp, G., Mompart, N., Eyssartier, C., 
 Millot, M., Le Lez, C., Violette, E., Duchamp, G., Mompart, N., Eyssartier, C., Buttignol, V., Ledoux, V. (2020) Impacts on the reduction of speed limits on speed practiced, accident rates, variations in travel time, effects on the environment. TRB 99th Annual Meeting, Washington, January 12–16
 
 <!-- p. 84 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 82 – juillet 2020 -->
 
 Ministère de l’écologie, du développement durable, et de l’énergie (2014) Note technique du gouvernement du 27 juin 2014 relative à l’évaluation des projets de transport de la DGITM
 
@@ -3269,7 +3187,6 @@ SWOW (2012) Headway times and road safety, Swow fact sheets, december 2012
 Taylor, M.C., Lynam, D. A., Baruya, A. (2000). The effects of drivers' speed on the frequency of road accidents. TRL Report, No. 421. Transport Research Laboratory TRL, Crowthorne, Berkshire
 
 <!-- p. 85 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 83 – juillet 2020 -->
 
 Taylor, M., Baruya, A., Kennedy, J.V. (2002) The relationship between speed and accidents on rural single carriageway roads. TRL Report TRL511. Transport Research Laboratory, Crowthorne
 
@@ -3286,7 +3203,6 @@ Viallon, V., Laumon, B. (2013) Fractions of fatal crashes attributable to speedi
 Zuckerman, M. (1979) Sensation seeking and risk taking. In C. E. Izard (Ed.), Emotions in personality and psychopathology. New York: Plenum Press
 
 <!-- p. 86 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 84 – juillet 2020 -->
 
 # Annexe 1 - Questions évaluatives de la mission
 
@@ -3331,7 +3247,6 @@ Le Cerema avait annoncé au DSR le 2 octobre 2018 qu’il ne pourrait traiter qu
 - le comportement de conduite des usagers est modifié (conduite apaisée).
 
 <!-- p. 87 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 85 – juillet 2020 -->
 
 # Annexe 2 - Dynamique élémentaire et conséquences pratiques
 
@@ -3388,7 +3303,6 @@ Il en va ainsi de l’énergie cinétique longitudinale E d’un mobile de masse
 Il en va de même avec la force transversale F que subit un véhicule de masse m dans un virage de rayon R incliné d’un dévers δ qui correspond à l’énergie nécessaire à absorber par les suspensions  et les forces de frottement des pneus pour le maintenir sur la route :
 
 <!-- p. 88 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 86 – juillet 2020 -->
 
 ##### F=m v
 
@@ -3423,7 +3337,6 @@ Le temps de réaction du conducteur (tr) lui-même a deux composantes : tr=td+ti
 - ti est le temps de l'"initiation" : le cerveau du conducteur a bien compris qu'il faut faire quelque chose, ordonner de le faire et le faire. "Je dois freiner, je déplace le pied vers la pédale, mon pied appuie maintenant sur la pédale de frein". Ce temps est influencé par les performances du cerveau, qui dépendent de plusieurs paramètres tels que l'âge, la santé, la consommation d'alcool ou les médicaments, les autres stimuli externes (téléphone ou appareils de divertissement à bord) et l'expérience (un conducteur expérimenté commandera plus vite qu'un nouveau conducteur). On peut considérer que cette composante ne dépend que du conducteur.
 
 <!-- p. 89 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 87 – juillet 2020 -->
 
 Plusieurs études comportementales ont permis de mieux connaître les réactions, principalement sur la base d'études en laboratoire, de bases de simulation ou de mesures à bord de véhicules, comme la recherche sur la conduite en milieu naturel. De telles références sont par exemple citées par une étude australienne (Trigg et al., 1982). Après un large état des connaissances, l'auteur mène ses propres expériences et obtient des résultats qui montrent comment le temps de réaction peut être très variable, comme le montre le tableau suivant :
 
@@ -3460,7 +3373,6 @@ En fait, plusieurs paramètres différents ont un impact sur le coefficient f :
 - tout d'abord la vitesse initiale elle-même ;
 
 <!-- p. 90 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 88 – juillet 2020 -->
 
 - ensuite l'état du contact pneu-chaussée, fortement influencé par le revêtement routier, les conditions météorologiques ou les caractéristiques des pneumatiques (gonflage, surface de contact, sculpture, gomme, ...)
 
@@ -3505,7 +3417,6 @@ La distance d’arrêt se compose de :
 - la distance parcourue pendant le temps d'action ta, c'est-à-dire la distance de freinage df. Cela correspond à l'équation suivante selon le modèle habituel :
 
 <!-- p. 91 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 89 – juillet 2020 -->
 
 ##### s=v0x tr+df=v0 xt r+ v0
 
@@ -3562,7 +3473,6 @@ Cette vitesse résiduelle est un évaluateur crucial des effets sur la sécurit�
 Toutes les notions introduites peuvent être illustrées comme le montre la figure suivante.
 
 <!-- p. 92 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 90 – juillet 2020 -->
 
 Illustration 40 : Distance de sécurité et vitesse résiduelle sur obstacle
 
@@ -3587,7 +3497,6 @@ A titre d’illustration, si l’usager qui roule à 90km/h rencontre à son arr
 De la même façon, le véhicule roulant à 90km/h ne gagnera 1/4 d’heure qu’au bout de ... 180 km !
 
 <!-- p. 93 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 91 – juillet 2020 -->
 
 #### A 2.4.3 - Effet en virage
 
@@ -3616,21 +3525,17 @@ Il en ressort :
 Supposons que l’obstacle est un véhicule sortant d’un carrefour.
 
 <!-- p. 94 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 92 – juillet 2020 -->
 
 Si l’on suppose que le carrefour est situé à 69 m, cela signifie que le conducteur roulant à 80 km/h s’arrêtera juste avant la collision alors que celui qui roule à 90 km/h percutera le véhicule à une vitesse de 50 km/h, qui correspond à une vitesse de crash test latéral : le véhicule sera détruit.
 
 Pire encore : si le carrefour se situe à 54m, le véhicule initialement à 80 km/h percutera l’autre véhicule à 50 km/h, vitesse d’un crash test latéral. Mais le véhicule initialement à 90 km/h percutera l’autre véhicule à ... 71 km/h ! A cette vitesse, le risque de décès est de 30 % pour les occupants, et de plus de 90 % si le véhicule percute un autre véhicule par le côté (Richards, 2010).
 
 <!-- p. 95 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 93 – juillet 2020 -->
 
 # Annexe 3 - Données de l’observatoire Vitesse VMA80 Cerema
 
-###### Effectifs mensuels de l’observatoire :
-
 <!-- tableau id=p095-t169 pages=95 -->
-Effectifs mensuels de l’observatoire :
+- **Titre** : Effectifs mensuels de l’observatoire :
 
 |  | Nombre Tous véhicules | Trafic/jour/site | Nombre de Véhicules légers | Nombre de Poids lourds |
 | --- | --- | --- | --- | --- |
@@ -3662,12 +3567,9 @@ Tableau 21 : Nombre de passages de véhicules enregistrés sur les sites à 2 vo
 Le tableau ci-dessus donne les effectifs mensuels des vitesses sur les routes bidirectionnelles à 2 voies de l’observatoire VMA80 du Cerema. L’évolution des effectifs n’est pas révélatrice de l’évolution du trafic sur les sites de l’observatoire puisqu’elle est sensible également aux aléas d’exploitation de l’observatoire. En revanche, la taille de l’échantillonnage reste proche de la totalité de la population, ce qui permet de rendre compte de l’évolution des vitesses.
 
 <!-- p. 96 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 94 – juillet 2020 -->
-
-###### Evolution des vitesses moyennes mensuelles :
 
 <!-- tableau id=p096-t102 pages=96 -->
-Evolution des vitesses moyennes mensuelles :
+- **Titre** : Evolution des vitesses moyennes mensuelles :
 
 |  | Moyenne des vitesses pratiquées pour tous les usagers (km/h) | Moyenne des vitesses pratiquées pour les véhicules légers (km/h) | Moyenne des vitesses pratiquées pour les poids lourds (km/h) |
 | --- | --- | --- | --- |
@@ -3697,12 +3599,9 @@ Tableau 22 : Vitesses moyennes mensuelles de juin 2018 à décembre 2019, donné
 VMA80  (Source : Cerema)
 
 <!-- p. 97 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 95 – juillet 2020 -->
-
-###### Evolution des percentiles de vitesse :
 
 <!-- tableau id=p097-t111 pages=97 -->
-Evolution des percentiles de vitesse :
+- **Titre** : Evolution des percentiles de vitesse :
 
 |  | V15 (km/h) | V85 (km/h) | V85-V15 (km/h) |
 | --- | --- | --- | --- |
@@ -3732,12 +3631,9 @@ Tableau 23 : V15 et V85 mensuelles de l’ensemble des véhicules de juin 2018 �
 2019, données de l’observatoire VMA80 (Source : Cerema)
 
 <!-- p. 98 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 96 – juillet 2020 -->
-
-###### Evolution des taux de dépassement des seuils de vitesse par les véhicules légers :
 
 <!-- tableau id=p098-t119 pages=98 -->
-Evolution des taux de dépassement des seuils de vitesse  par les véhicules légers :
+- **Titre** : Evolution des taux de dépassement des seuils de vitesse  par les véhicules légers :
 
 | Véhicules légers | > 80 km/h | > 90 km/h | > 100 km/h | >110 km/h |
 | --- | --- | --- | --- | --- |
@@ -3765,12 +3661,9 @@ Evolution des taux de dépassement des seuils de vitesse  par les véhicules lé
 Tableau 24 : Taux mensuels de dépassement de seuils de vitesse par les VL de juin 2018 à décembre 2019, données de l’observatoire VMA80 (Source : Cerema)
 
 <!-- p. 99 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 97 – juillet 2020 -->
-
-###### Evolution des taux de dépassement des seuils de vitesse par les poids lourds :
 
 <!-- tableau id=p099-t119 pages=99 -->
-Evolution des taux de dépassement des seuils de vitesse  par les poids lourds :
+- **Titre** : Evolution des taux de dépassement des seuils de vitesse  par les poids lourds :
 
 | Poids lourds | > 80 km/h | > 90 km/h |
 | --- | --- | --- |
@@ -3802,12 +3695,9 @@ seuils de vitesse par les PL de juin 2018 à décembre 2019, données de l’obs
 VMA80 (Source : Cerema)
 
 <!-- p. 100 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 98 – juillet 2020 -->
-
-###### Evolution des temps inter-véhiculaires pour les véhicules légers :
 
 <!-- tableau id=p100-t129 pages=100 -->
-Evolution des temps inter-véhiculaires pour les véhicules légers :
+- **Titre** : Evolution des temps inter-véhiculaires pour les véhicules légers :
 
 | Véhicules légers | TIV < 2 s | TIV < 1 s |
 | --- | --- | --- |
@@ -3837,12 +3727,9 @@ Tableau 26 : Proportion des TIV courts et très courts des véhicules légers vi
 VMA80 (Source : Cerema)
 
 <!-- p. 101 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 99 – juillet 2020 -->
-
-###### Evolution des temps inter-véhiculaires pour les poids lourds :
 
 <!-- tableau id=p101-t129 pages=101 -->
-Evolution des temps inter-véhiculaires pour les poids lourds :
+- **Titre** : Evolution des temps inter-véhiculaires pour les poids lourds :
 
 | Poids lourds | TIV < 2 s | TIV < 1 s |
 | --- | --- | --- |
@@ -3874,16 +3761,13 @@ courts des poids lourds vis-à-vis du véhicule précédent de juin 2018 à déc
 de l’observatoire VMA80 (Source : Cerema)
 
 <!-- p. 102 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 100 – juillet 2020 -->
 
 # Annexe 4 - Données d’accidents – Données brutes
 
 ### A 4.1 - Nombre de tués
 
-###### Réseau considéré
-
 <!-- tableau id=p102-t159 pages=102 -->
-Réseau considéré
+- **Titre** : Réseau considéré
 
 |  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires (estimation ONISR) Ecart à la 2020 moyenne | BAAC données provisoires (estimation ONISR) Ecart à la 2020 moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3905,10 +3789,8 @@ Réseau considéré
 | Tableau 28 - Nombre de tués mensuels sur le réseau considéré, par année - Source : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020 |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-###### Reste du réseau
-
 <!-- tableau id=p102-t450 pages=102 -->
-Reste du réseau
+- **Titre** : Reste du réseau
 
 | Tableau 29 - Nombre de tués mensuels sur le reste du réseau, par année - Source : BAAC officiel pour 2013-2019 – ONISR données estimées pour 2020 |  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires (estimation ONISR) Ecart à la 2020 moyenne | BAAC données provisoires (estimation ONISR) Ecart à la 2020 moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3930,7 +3812,6 @@ Reste du réseau
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 101 – juillet 2020 -->
 
 ### A 4.2 - Nombre d’accidents corporels
 
@@ -3963,7 +3844,7 @@ Mai 1006 1127 1242 1269 1444 1218 1282 64 1132 -86 941 -277
 Juin 1273 1325 1464 1282 1645 1398 1398 0 1360 -38 ND
 
 <!-- tableau id=p103-t256 pages=103 -->
-Total premier semestre 5728 6267 6605 6544 7922 6613 6628 15 6576 -37 ND
+- **Titre** : Total premier semestre 5728 6267 6605 6544 7922 6613 6628 15 6576 -37 ND
 
 |  |
 | --- |
@@ -4000,7 +3881,7 @@ Mai 3497 3831 3499 3698 3668 3639 3592 -47 3532 -107 2135 -1504
 Juin 4103 4110 4064 3900 4102 4056 4022 -34 3875 -181 ND
 
 <!-- tableau id=p103-t561 pages=103 -->
-Total premier semestre 20472 22300 20560 20925 21127 21077 19881 -1196 20184 -893 ND
+- **Titre** : Total premier semestre 20472 22300 20560 20925 21127 21077 19881 -1196 20184 -893 ND
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4013,7 +3894,6 @@ Tableau 31 - Nombre d’accidents corporels mensuels sur le reste du réseau, pa
 2019  – ONISR données estimées pour 2020
 
 <!-- p. 104 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 102 – juillet 2020 -->
 
 ### A 4.3 - Nombre de blessés
 
@@ -4046,7 +3926,7 @@ Mai 1403 1593 1651 1783 1945 1675 1803 128 1558 -117 1137 -538
 Juin 1708 1838 1969 1827 2296 1928 1871 -57 1914 -14 ND
 
 <!-- tableau id=p104-t248 pages=104 -->
-Total premier semestre 7849 8648 9016 9069 10792 9075 9113 38 8933 -142 ND
+- **Titre** : Total premier semestre 7849 8648 9016 9069 10792 9075 9113 38 8933 -142 ND
 
 |  |
 | --- |
@@ -4083,7 +3963,7 @@ Mai 4275 4723 4317 4490 4422 4445 4452 7 4296 -149 2567 -1878
 Juin 4868 5012 4888 4800 4897 4893 4844 -49 4757 -136 ND
 
 <!-- tableau id=p104-t554 pages=104 -->
-Total premier semestre 24535 26979 24821 25398 25363 25419 24102 -1317 24460 -959 ND
+- **Titre** : Total premier semestre 24535 26979 24821 25398 25363 25419 24102 -1317 24460 -959 ND
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4096,14 +3976,11 @@ Tableau 33 - Nombre de blessés mensuels sur le reste du réseau, par année –
 données estimées pour 2020
 
 <!-- p. 105 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 103 – juillet 2020 -->
 
 ### A 4.4 - Taux de tués et de victimes par accident
 
-###### Réseau considéré
-
 <!-- tableau id=p105-t121 pages=105 -->
-Réseau considéré
+- **Titre** : Réseau considéré
 
 |  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4147,12 +4024,9 @@ Réseau considéré
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 104 – juillet 2020 -->
-
-###### Reste du réseau
 
 <!-- tableau id=p106-t094 pages=106 -->
-Reste du réseau
+- **Titre** : Reste du réseau
 
 |  | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne | BAAC données provisoires – BAAC+PREBAAC Ecart à la 2020 moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4196,12 +4070,9 @@ Reste du réseau
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 105 – juillet 2020 -->
-
-### A 4.5 - Réseau considéré : accidents impliquant un véhicule dépassant à gauche
 
 <!-- tableau id=p107-t131 pages=107 -->
-A 4.5 - Réseau considéré : accidents impliquant un véhicule dépassant à gauche
+- **Titre** : A 4.5 - Réseau considéré : accidents impliquant un véhicule dépassant à gauche
 
 |  | 2013 | 2014 | BAAC – 2015 | Accidents 2016 | 2017 | moyenne 2013-2017 | 2018 | BAAC-Accidents Ecart à la moyenne | BAAC-Accidents 2019 | Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4224,10 +4095,8 @@ gauche – Source : BAAC officiel
 
 ### A 4.6 - Réseau considéré : accidents avec collision arrière
 
-###### Données globales
-
 <!-- tableau id=p107-t419 pages=107 -->
-Données globales
+- **Titre** : Données globales
 
 |  | 2013 | 2014 | BAAC – 2015 | Accidents 2016 | 2017 | moyenne 2013-2017 | 2018 | BAAC-Accidents Ecart à la moyenne | BAAC-Accidents 2019 | Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4249,12 +4118,9 @@ Tableau 39 - Nombre d’accidents et nombre de tués mensuels dans des accidents
 Source : BAAC officiel
 
 <!-- p. 108 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 106 – juillet 2020 -->
-
-###### Données concernant les accidents impliquant au moins un poids lourd
 
 <!-- tableau id=p108-t109 pages=108 -->
-Données concernant les accidents impliquant au moins un poids lourd
+- **Titre** : Données concernant les accidents impliquant au moins un poids lourd
 
 |  | 2013 | 2014 | BAAC – 2015 | Accidents 2016 | 2017 | moyenne 2013-2017 | 2018 | BAAC-Accidents Ecart à la moyenne | BAAC-Accidents 2019 | Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4275,7 +4141,7 @@ Données concernant les accidents impliquant au moins un poids lourd
 Tableau 40-Nombre d’accidents et nombre de tués mensuels dans des accidents de type collision arrière ou en chaîne
 
 <!-- tableau id=p108-t332 pages=108 -->
-impliquant au moins un poids lourd– Source : BAAC officiel
+- **Titre** : impliquant au moins un poids lourd– Source : BAAC officiel
 
 |  | BAAC – Accidents moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC – Accidents moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC – Accidents moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC – Accidents moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC – Accidents moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC – Accidents moyenne 2013 2014 2015 2016 2017 2013-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4285,7 +4151,7 @@ impliquant au moins un poids lourd– Source : BAAC officiel
 <!-- /tableau -->
 
 <!-- tableau id=p108-t342 pages=108 -->
-BAAC-Accidents
+- **Titre** : BAAC-Accidents
 
 | 2018 | Ecart à la 2019 moyenne | Ecart à la moyenne |
 | --- | --- | --- |
@@ -4311,7 +4177,7 @@ BAAC-Accidents
 Tableau 41-Nombre d’accidents et nombre de tués mensuels dans des accidents de type collision arrière ou en chaîne
 
 <!-- tableau id=p108-t513 pages=108 -->
-impliquant au moins un poids lourd qui percute un autre véhicule – Source : BAAC officiel
+- **Titre** : impliquant au moins un poids lourd qui percute un autre véhicule – Source : BAAC officiel
 
 |  | 2013 | 2014 | BAAC – 2015 | Accidents 2016 | 2017 | moyenne 2013-2017 | 2018 | BAAC-Accidents Ecart à la moyenne | BAAC-Accidents 2019 | Ecart à la moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4333,7 +4199,6 @@ Tableau 42-Nombre d’accidents et nombre de tués mensuels dans des accidents d
 impliquant au moins un poids lourd percuté par un autre véhicule – Source : BAAC officiel
 
 <!-- p. 109 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 107 – juillet 2020 -->
 
 # Annexe 5 - Désaisonnalisation des données d’accidents
 
@@ -4380,7 +4245,6 @@ Par exemple, la valeur de la tendance au mois de juillet 2015 sera prise comme l
 [^30]: 30 Cela provient du fait qu’une composante saisonnière d’ordre P affecte les entités k, k+P, k+2P …etc. Ainsi, dans une moyenne mobile d’ordre P, une et une seule de ces entités est prise en compte puisque la « longueur » de la moyenne mobile est justement P. Tout saisonnalité d’ordre P est donc prise en compte identiquement par toute moyenne mobile d’ordre P : entre elles, les moyennes mobiles d’ordre P n’ont donc plus de saisonnalité d’ordre P.
 
 <!-- p. 110 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 108 – juillet 2020 -->
 
 ### A 5.2 - Calcul des coefficients saisonniers
 
@@ -4415,7 +4279,6 @@ Il est à ce stade possible d’obtenir pour chaque donnée mensuelle X la donn�
 L’observation de cette variable corrigée permet de savoir, au-delà des variations mensuelles observées, si la donnée sous-jacente est spécifique au mois considéré. En comparant cette donnée à la tendance, affectée d’un intervalle de confiance, elle permet de répondre à la question : le mois considéré est-il meilleur ou moins bon que le mois habituel.
 
 <!-- p. 111 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 109 – juillet 2020 -->
 
 ### A 5.4 - Application aux données brutes 2013-2020
 
@@ -4424,7 +4287,7 @@ L’observation de cette variable corrigée permet de savoir, au-delà des varia
 Pour le cas qui nous concerne, le calcul des coefficients saisonniers s’effectuera sur la période de janvier 2013 à décembre 2019 à partir des données définitives concernant les tués. Les moyennes centrées seront donc calculées pour tous les mois entre juillet 2013 et juin 2019.
 
 <!-- tableau id=p111-t202 pages=111 -->
-Le calcul des coefficients de variations saisonniers mensuels conduit aux valeurs du tableau 43.
+- **Titre** : Le calcul des coefficients de variations saisonniers mensuels conduit aux valeurs du tableau 43.
 
 |  | CVS réseau considéré | CVS Reste du réseau |
 | --- | --- | --- |
@@ -4449,7 +4312,6 @@ la période janvier 2013-décembre 2019 - Source : BAAC officiel pour 2013-2019
 Grâce à ces coefficients, on peut donc dresser les tableaux des valeurs des tués corrigées des variations saisonnières.
 
 <!-- p. 112 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 110 – juillet 2020 -->
 
 <!-- tableau id=p112-t071 pages=112 -->
 |  | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC corrigé des variations saisonnières Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC corrigé des variations saisonnières Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC corrigé des variations saisonnières Ecart à la Ecart à la 2018 2019 moyenne moyenne |
@@ -4500,10 +4362,9 @@ Si l’on souhaite intégrer les deux mois supplémentaires de janvier et févri
 Pour cette nouvelle période, le calcul des coefficients saisonniers s’effectuera sur la période janvier 2013-février 2020. Les moyennes centrées seront donc calculées pour tous les mois entre juillet 2013 et août 2019. Le fait que les données de janvier et février soient connues de façon provisoire influera peu, d’autant que les précédents rapports intermédiaires du Cerema ont montré que les données provisoires approchaient les données définitives de 1 à 2 unités mensuelles au grand maximum.
 
 <!-- p. 113 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 111 – juillet 2020 -->
 
 <!-- tableau id=p113-t129 pages=113 -->
-Le calcul des coefficients de variations saisonniers mensuels 20 mois conduit aux valeurs du tableau 46.
+- **Titre** : Le calcul des coefficients de variations saisonniers mensuels 20 mois conduit aux valeurs du tableau 46.
 
 |  | CVS réseau considéré | CVS Reste du réseau |
 | --- | --- | --- |
@@ -4528,7 +4389,6 @@ période janvier 2013-Février 2020 - Source : BAAC officiel pour 2013-2019  –
 Grâce à ces coefficients, on peut donc dresser les tableaux des valeurs des tués corrigées des variations saisonnières sur l’ensemble de la période (données définitives et données estimées).
 
 <!-- p. 114 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 112 – juillet 2020 -->
 
 <!-- tableau id=p114-t071 pages=114 -->
 |  | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières moyenne 2013 2014 2015 2016 2017 2013-2017 | BAAC corrigé des variations saisonnières Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC corrigé des variations saisonnières Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC corrigé des variations saisonnières Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC corrigé des variations saisonnières Ecart à la Ecart à la 2018 2019 moyenne moyenne | BAAC données provisoires (estimation ONISR) – CVS Ecart à la 2020 moyenne | BAAC données provisoires (estimation ONISR) – CVS Ecart à la 2020 moyenne |
@@ -4572,7 +4432,6 @@ Grâce à ces coefficients, on peut donc dresser les tableaux des valeurs des tu
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 113 – juillet 2020 -->
 
 # Annexe 6 - Intervalles de confiance des données d’accidents
 
@@ -4605,7 +4464,6 @@ L’espérance serait Np et la variance Np(1-p).
 Or, dans la pratique, N (=ensemble des automobilistes) n’est pas connu. Ce qui est en revanche estimé, c’est le nombre d’occurrences des événements au cours du temps, qui n’est autre qu’un estimateur de Np, avec N grand (=nombre de véhicules concernés) et p petit (=probabilité d’avoir un accident, d’être tué ou blessé).
 
 <!-- p. 116 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 114 – juillet 2020 -->
 
 On rappelle qu’un processus poissonien (ou processus de Poisson31) est un modèle probabiliste des situations qui voient un flux d’évènements se produire les uns à la suite des autres de façon aléatoire (dans le temps et dans l’espace), obéissant aux conditions suivantes :
 
@@ -4646,7 +4504,6 @@ ICminα et ICmaxα sont appelés limites de confiance associées à α.
 [^31]: 31 de Siméon Denis Poisson (21 juin 1781 à Pithiviers - 25 avril 1840 à Sceaux), mathématicien, géomètre et physicien français.
 
 <!-- p. 117 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 115 – juillet 2020 -->
 
 #### A 6.3.2 - Calcul en accidentologie
 
@@ -4703,7 +4560,6 @@ où :
 - ) 1 ( 2 ) 1 ( 2 α χ − + S est le quantile d’ordre 1-α de la loi du χ2 à 2(S+1) degrés de libertés, c’est à dire que 2 / ) ( 2 ) 1 ( 2 α χ = > + S X P , X suivant une loi du χ2 à 2(S+1) degrés de libertés
 
 <!-- p. 118 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 116 – juillet 2020 -->
 
 Pour de grandes valeurs de S, on démontre qu’il est possible d’approcher la loi du χ2  à 2S degrés de liberté (resp. 2(S+1)) par une loi normale d’espérance 2S (resp.2(S+1)) et de variance 4S (resp. 4(S+1)) :
 
@@ -4716,7 +4572,7 @@ L’application de cette méthode pour les valeurs de S correspondant à la sini
 On ne peut valablement se prononcer sur la significativité d’une différence entre une valeur annuelle et la moyenne que si cette valeur se situe en dehors de l’intervalle correpondant au seuil de confiance choisi, parce que l’espérance « vraie » peu se situer n’importe où dans l’intervalle de confiance autour de la moyenne observée qui n’en est qu’un estimateur.
 
 <!-- tableau id=p118-t335 pages=118 -->
-Il est considéré que l’écart situé en-dehors de l’intervalle de confiance de 99 % est très significatif et de l’intervalle de confiance de 95 % significatif.
+- **Titre** : Il est considéré que l’écart situé en-dehors de l’intervalle de confiance de 99 % est très significatif et de l’intervalle de confiance de 95 % significatif.
 
 |  |  |  | Intervalle de confiance de l’espérance au seuils de | Intervalle de confiance de l’espérance au seuils de | Intervalle de confiance de l’espérance au seuils de | Intervalle de confiance de l’espérance au seuils de | Intervalle de confiance de l’espérance au seuils de | Intervalle de confiance de l’espérance au seuils de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4750,14 +4606,11 @@ Il est considéré que l’écart situé en-dehors de l’intervalle de confianc
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 117 – juillet 2020 -->
 
 # Annexe 7 - Données pour les temps de parcours
 
-###### L’échantillon de traces GPS :
-
 <!-- tableau id=p119-t163 pages=119 -->
-L’échantillon de traces GPS :
+- **Titre** : L’échantillon de traces GPS :
 
 | Année | Heure de pointe du matin – Jour Ouvré | Heure Creuse - Jour Ouvré | Heure de Pointe du Soir - Jour Ouvré | Nuit 19h-7h Jour Ouvré | Samedi 10h -19h | Dimanche 10h -19h | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4777,7 +4630,6 @@ Illustration 42 : Représentation géographique des 154 itinéraires analysés p
 œuvre de la mesure VMA80 en France continentale (Source : Cerema, 2020, exploitation de données FCD)
 
 <!-- p. 120 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 118 – juillet 2020 -->
 
 # Annexe 8 - Données pour les nuisances sonores
 
@@ -4792,7 +4644,6 @@ La route nationale 79 (N79) est une section de la Route Centre Europe Atlantique
 La section étudiée se situe dans le département de la Saône-et-Loire entre Mâçon et Paray-le-Monial.
 
 <!-- p. 121 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 119 – juillet 2020 -->
 
 La route nationale 94 (N94) située dans le département des Hautes-Alpes, est une voirie bidirectionnelle à 2X1 voies. Elle relie Gap, chef-lieu de département à la frontière franco-italienne, au niveau de la commune de Montgenèvre. Elle constitue un axe de communication vital pour la desserte de la haute Durance.
 
@@ -4801,7 +4652,6 @@ La section étudiée dans le cadre de cette évaluation se situe entre Embrun et
 Le tronçon retenu sur la route départementale 612 (D612) se situe dans le département de l’Hérault. Long de 23 kilomètres, il relie Saint Chinian à l’ouest à Béziers à l’est. Son tracé actuel, une bidirectionnelle à 2X1 voie fait partie de l’ex-nationale 112 qui reliait Albi à Toulouse. Le trafic est principalement local ; il permet de desservir Béziers Ouest qui accueille des parcs d’activités et zones industrielles.
 
 <!-- p. 122 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 120 – juillet 2020 -->
 
 ###### Résultats des mesures in situ le long de la RN85
 
@@ -4814,14 +4664,11 @@ Illustration 43 : Comparaison de l’effet de la mesure VMA80 sur les niveaux so
 en 2013 et 2019 le long de la RN85
 
 <!-- p. 123 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 121 – juillet 2020 -->
 
 # Annexe 9 - Données des enquêtes Acceptabilité / Acceptation
 
-###### Présentation des panels étudiés au cours des 3 vagues d’enquête
-
 <!-- tableau id=p123-t176 pages=123 -->
-Présentation des panels étudiés au cours des 3 vagues d’enquête
+- **Titre** : Présentation des panels étudiés au cours des 3 vagues d’enquête
 
 |  | Vague 1 (avril 2018) | Vague 2 (mars 2019) | Vague 3 (octobre 2019) |
 | --- | --- | --- | --- |
@@ -4838,7 +4685,6 @@ Tableau 51 : Présentation des panels de personnes interrogées pour les 3 vague
 (mars 2019) et vague 3 (octobre 2019)
 
 <!-- p. 124 -->
-<!-- pied-page: Évaluation mesure 80 km/h – 122 – juillet 2020 -->
 
 Cerema 25, avenue François Mitterrand 69500 Bron
 

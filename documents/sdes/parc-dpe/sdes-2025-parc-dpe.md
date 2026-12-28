@@ -48,7 +48,6 @@ Une simulation de l’impact de la modification du facteur de conversion en éne
 
 <!-- p. 2 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
-<!-- pied-page: 2 -->
 
 ## 3,9 MILLIONS DE RÉSIDENCES PRINCIPALES SONT DES PASSOIRES ÉNERGÉTIQUES*
 
@@ -144,7 +143,6 @@ Note : passoires = logements classés F ou G ; statut d’occupation au 1er janv
 
 <!-- p. 3 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
-<!-- pied-page: 3 -->
 
 Au total, sur les 37,4 millions de logements de l’ensemble du parc (résidences principales, résidences secondaires, logements vacants), le nombre de passoires énergétiques au 1er  janvier 2025 est estimé à environ 5,4 millions (14,4 % du parc) contre 5,8 millions (15,6 %) en 2024, soit une baisse d’environ 7,5 %.
 
@@ -214,7 +212,6 @@ Champ : ensemble des résidences principales au 1er janvier 2025, France métrop
 
 <!-- p. 4 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
-<!-- pied-page: 4 -->
 
 ### Encadré 1 – ÉVOLUTION DES PASSOIRES ÉNERGÉTIQUES ENTRE LE 1ER JANVIER 2023 ET LE 1ER JANVIER 2025
 
@@ -223,7 +220,7 @@ Au 1er janvier 2025, le taux de passoires énergétiques dans le parc des résid
 Au-delà de la modification des seuils d’étiquettes des petites surfaces, l’interprétation de l’évolution à la baisse du nombre de passoires énergétiques reste délicate. Elle peut refléter une amélioration réelle de la performance énergétique du parc (augmentation des logements neufs peu énergivores, destruction ou travaux de rénovation énergétique dans les logements anciens) mais aussi d’éventuels effets de comportement tant des diagnostiqueurs que des propriétaires, ce qui ajoute à l’incertitude inhérente à tout travail de modélisation statistique.
 
 <!-- tableau id=p004-t440 pages=4 -->
-Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2023, au 1er janvier 2024 et au 1er janvier 2025 selon les caractéristiques du logement
+- **Titre** : Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2023, au 1er janvier 2024 et au 1er janvier 2025 selon les caractéristiques du logement
 
 |  | Parc au 1er janvier 2023 › Nombre de passoires en milliers | Parc au 1er janvier 2023 › Taux de passoires en % | Parc au 1er janvier 2024 › Nombre de passoires en milliers | Parc au 1er janvier 2024 › Taux de passoires en % | Parc au 1er janvier 2025 (avec réforme des petites surfaces) › Nombre de passoires en milliers | Parc au 1er janvier 2025 (avec réforme des petites surfaces) › Taux de passoires en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -241,13 +238,12 @@ Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er jan
 | dont maison | 2 358 | 17,4 | 2 130 | 15,6 | 2 080 | 15,2 |
 | Résidences secondaires | 1 087 | 29,5 | 975 | 26,6 | 942 | 25,6 |
 | Logements vacants | 731 | 24,1 | 601 | 20,4 | 523 | 18,4 |
-<!-- /tableau -->
 
-Note : statuts d’occupation aux 1er janvier 2021 et 2022. Sources : Fidéli 2021-2022 ; Ademe, base des DPE octobre 2022-mars 2023, octobre 2023-mars 2024 et octobre 2024-mars 2025. Calculs SDES
+- **Note** : statuts d’occupation aux 1er janvier 2021 et 2022. Sources : Fidéli 2021-2022 ; Ademe, base des DPE octobre 2022-mars 2023, octobre 2023-mars 2024 et octobre 2024-mars 2025. Calculs SDES
+<!-- /tableau -->
 
 <!-- p. 5 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
-<!-- pied-page: 5 -->
 
 La révision à la baisse, de 2,3 à 1,9, du coefficient de conversion en énergie primaire de l’électricité, dont la mise en œuvre sera effective au 1er janvier 2026, conduirait à une baisse du nombre de passoires énergétiques d’environ 700 000 logements au sein des résidences principales, le taux de passoires énergétiques au 1er janvier 2025 passant alors à 10,4 % - (encadré 2).
 
@@ -263,9 +259,9 @@ Graphique 6 : part des passoires énergétiques (F et G) dans les résidences pr
 |  |
 | --- |
 | Ensemble Appartement Maison Ensemble Locataire (parc privé) Locataire (parc social) Propriétaire |
-<!-- /tableau -->
 
-Lecture : parmi les appartements du parc locatif privé, 12 % sont des passoires énergétiques. Note : statut d’occupation au 1er janvier 2022. Champ : résidences principales au 1er janvier 2025, France métropolitaine. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2024-mars 2025. Calculs SDES
+- **Lecture** : parmi les appartements du parc locatif privé, 12 % sont des passoires énergétiques. Note : statut d’occupation au 1er janvier 2022. Champ : résidences principales au 1er janvier 2025, France métropolitaine. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2024-mars 2025. Calculs SDES
+<!-- /tableau -->
 
 La réforme du calcul du DPE pour les petites surfaces bénéficie fortement au parc locatif dont les logements sont en moyenne plus petits que ceux occupés par leurs propriétaires. La part de passoires énergétiques y diminue de 2,1 points contre 0,6 point pour le parc des propriétaires occupants. Le nombre de logements très énergivores (consommation conventionnelle en énergie finale supérieure à 450 kWh/m²) est estimé à 105 000 dans le parc locatif privé, 23 000 dans le parc locatif social et 292 000 parmi les logements occupés par leurs propriétaires, contre respectivement 119 000, 25 000 et 329 000 logements très énergivores au 1er janvier 2024.
 
@@ -309,7 +305,6 @@ Champ : résidences principales au 1er janvier 2025, France métropolitaine. Sou
 
 <!-- p. 6 -->
 <!-- entete-page: ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025 -->
-<!-- pied-page: 6 -->
 
 ### Encadré 2 – IMPACT DE LA RÉVISION DU CŒFFICIENT DE CONVERSION DE L'ÉLECTRICITÉ
 
@@ -346,14 +341,13 @@ Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er jan
 | › Gaz |  |  | 993 |  | 9,1 |  | 950 |  | 8,7 |
 | › Fioul |  |  | 1 098 |  | 41,8 |  | 1 083 |  | 41,3 |
 | › Bois et autres |  |  | 543 |  | 10,4 |  | 488 |  | 9,4 |
-<!-- /tableau -->
 
-Note : statut d’occupation au 1er janvier 2022. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2024-mars 2025. Calculs SDES
+- **Note** : statut d’occupation au 1er janvier 2022. Sources : Fidéli 2022 ; Ademe, base des DPE octobre 2024-mars 2025. Calculs SDES
+<!-- /tableau -->
 
 [^1]: 1 Il est à noter que l’évaluation ex-ante de la réforme avait été estimée sur la base du parc au 1er janvier 2023, ce qui conduisait à environ 850 000 passoires en moins.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ## ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025
 
@@ -445,7 +439,6 @@ Champ : résidences principales aux 1er janvier 2024 et 2025, France métropolit
 # >>>
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## ONRE – Le parc de logements par classe de performance énergétique au 1er janvier 2025
 

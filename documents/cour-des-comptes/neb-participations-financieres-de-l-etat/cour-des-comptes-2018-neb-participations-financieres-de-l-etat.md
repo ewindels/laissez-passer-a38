@@ -226,18 +226,16 @@ L’APE compte 6 holdings10 au sein de son périmètre : CGMF, FDPITMA, Sogepa, 
 <!-- p. 15 -->
 <!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 15 -->
 
-###### Tableau n° 1 : Participation de l’État dans les holdings
-
 <!-- tableau id=p015-t230 pages=15 -->
-Tableau n° 1 : Participation de l’État dans les holdings
+- **Titre** : Tableau n° 1 : Participation de l’État dans les holdings
 
 |  | CGMF (SAS) | FDPITMA | SOGEPA | TSA | FSI Équation | GIAT Industries |
 | --- | --- | --- | --- | --- | --- | --- |
 | % de détention par l’État | 100 % | EPA | 100 % | 1 action de préférence | 100 % | 100 % |
 | › Détient | 25% de SNCM11 | 99,9 % de SFTRF et 67,3 % d’ATMB | 11 % d’Airbus | 26 % de Thales | 25,66 % d’Eramet | 50 % de KNDS et 100 % de SNPE |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 ###### Une possibilité de s’affranchir de la séparation entre opérations en capital et dividendes
 
@@ -284,17 +282,15 @@ Les versements effectués à partir du CAS PFE ont abondé des fonds créés par
 
 Le compte alimente également des fonds hors PIA16, pour des montants cependant beaucoup plus modestes.
 
-###### Tableau n° 2 : Montants versés par le CAS PFE pour l’abondement de fonds sans personnalité juridique hors PIA (en M€)
-
 <!-- tableau id=p018-t240 pages=18 -->
-Tableau n° 2 :  Montants versés par le CAS PFE pour l’abondement de fonds sans personnalité juridique hors PIA (en M€)
+- **Titre** : Tableau n° 2 :  Montants versés par le CAS PFE pour l’abondement de fonds sans personnalité juridique hors PIA (en M€)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonds hors PIA | 8 | 10 | 3 | 5 | 3 | 4 | 0 | 1 | 10 | 43 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 S’y ajoutent en 2018 les versements sur le fonds pour l’innovation et l’industrie (Cf. partie 2.4).
 
@@ -360,19 +356,17 @@ Depuis la création du compte, les prévisions de recettes et les crédits ouver
 
 La programmation 2018 faisait apparaître une prévision de recettes de 5 Md€, composée presque intégralement de produits de cessions ou assimilés (99,6 % des recettes escomptées) complétés de remboursements de créances (20 M€)23 et d’un versement du budget général (0,8 M€). En dépenses, les crédits votés en LFI ont été ouverts pour 4 Md€ sur le programme 731 et pour 1 Md€ sur le programme 732.
 
-###### Tableau n° 3 : Programmation des recettes et des dépenses du CAS PFE en LFI 2018 (en M€)
-
 <!-- tableau id=p022-t453 pages=22 -->
-Tableau n° 3 :  Programmation des recettes et des dépenses du CAS PFE en LFI 2018 (en M€)
+- **Titre** : Tableau n° 3 :  Programmation des recettes et des dépenses du CAS PFE en LFI 2018 (en M€)
 
 | Programme | Prévisions de recettes LFI 2018 | Prévisions de dépenses LFI 2018 |
 | --- | --- | --- |
 | Programme 731 | 5 000 | 4 000 |
 | Programme 732 |  | 1 000 |
 | TOTAL | 5 000 | 5 000 |
-<!-- /tableau -->
 
-Source : Projet annuel de performances du CAS PFE
+- **Source** : Projet annuel de performances du CAS PFE
+<!-- /tableau -->
 
 L’APE comme la direction du budget s’appuient sur deux arguments pour justifier le caractère notionnel de la programmation : d’une part, l’impossibilité de préjuger lors de la préparation des lois de finances des options, du calendrier et des montants des opérations de cessions ou d’acquisition telles qu’elles pourraient être décidées et mises en œuvre ; d’autre part, l’obligation de bonne gestion des deniers publics, qui suppose de ne pas révéler ses intentions aux marchés.
 
@@ -406,10 +400,8 @@ Présenté à l’équilibre en LFI, le solde annuel du CAS PFE a été revu à 
 
 Suite à l’encaissement de recettes complémentaires liées à la cession de titres Safran, le solde 2018 du CAS PFE a été révisé à - 1,5 Md€ en LFR pour 2018. Il s’établit finalement à -1,4 Md€ au 31 décembre 2018.
 
-###### Tableau n° 4 : Synthèse exécution CAS PFE (AE et CP en M€)
-
 <!-- tableau id=p024-t470 pages=24 -->
-Tableau n° 4 : Synthèse exécution CAS PFE (AE et CP en M€)
+- **Titre** : Tableau n° 4 : Synthèse exécution CAS PFE (AE et CP en M€)
 
 | En M€ | Prévision LFI | Prévision 2018 révisée PLF 2019 | Prévision LFR 2018 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -418,9 +410,9 @@ Tableau n° 4 : Synthèse exécution CAS PFE (AE et CP en M€)
 | Solde 2018 | 0 | -2 700 | -1 500 | -1 380 |
 | Solde cumulé n-1 | 2 924 | 2 924 | 2 924 | 2 924 |
 | Solde cumulé au 31 décembre 2018 | 2 924 | 224 | 1 424 | 1 544 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après APE
+- **Source** : Cour des comptes d’après APE
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 25 -->
@@ -751,33 +743,29 @@ Les indicateurs sont utilisés dans une discussion de long terme entre la direct
 
 Le caractère synthétique des indicateurs existants rend leur interprétation difficile pour apprécier la performance de 93 entreprises différentes (88 depuis l’actualisation résultant du décret du 1er mars 2019), appartenant à des secteurs hétérogènes, de tailles très variées, certaines cotées, la majorité d’entre elles ne l’étant pas, exerçant pour les unes sur des marchés complètement ouverts, pour d’autres bénéficiant de monopoles ou de commandes publiques.
 
-###### Tableau n° 5 : Indicateur de rentabilité opérationnelle des capitaux employés (ROCE)
-
 <!-- tableau id=p045-t343 pages=45 -->
-Tableau n° 5 : Indicateur de rentabilité opérationnelle des capitaux employés (ROCE)
+- **Titre** : Tableau n° 5 : Indicateur de rentabilité opérationnelle des capitaux employés (ROCE)
 
 | Indicateur 1.1 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Résultat opérationnel/capitaux employés | 4,60% | -2,10% | 5,20% | 5,10% | à renseigner |
-<!-- /tableau -->
 
-Source : PAP pour 2017, 2018, 2019
+- **Source** : PAP pour 2017, 2018, 2019
+<!-- /tableau -->
 
 L’indicateur ROCE porte sur les 62 entreprises du périmètre des comptes combinés de l’APE40. S’il donne une bonne approche de la performance économique d’une entreprise, le résultat opérationnel ne peut réellement se comparer qu’entre entreprises d’un même secteur. Par ailleurs, afficher un ratio de rentabilité opérationnelle des capitaux employés impliquerait de définir un objectif de rentabilité.
 
-###### Tableau n° 6 : Indicateurs de suivi et de maîtrise de l’endettement
-
 <!-- tableau id=p045-t513 pages=45 -->
-Tableau n° 6 : Indicateurs de suivi et de maîtrise de l’endettement
+- **Titre** : Tableau n° 6 : Indicateurs de suivi et de maîtrise de l’endettement
 
 | Indicateur 1.2 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Poids de la dette (ratio dette nette/capitaux propres) | 1,22 | 1,5 | 1,5 | 1,06 | à renseigner |
 | Soutenabilité de l'endettement (ratio dette nette/EBITDA) | 4,27 | 4,41 | 5,17 | 4,42 | id. |
 | Dynamique de la dette sur 4 ans | \+0,22 | \+30,0 | \+17,6 | \+3,3 | id. |
-<!-- /tableau -->
 
-Source : PAP 2017, 2018, 2019
+- **Source** : PAP 2017, 2018, 2019
+<!-- /tableau -->
 
 L’indicateur de poids de la dette donne une information financière qu’il convient de compléter avec des données sur la performance et les besoins d’investissement, une entreprise faiblement endettée pouvant se révéler moins performante qu’une entreprise qui s’endette pour financer un développement rentable. L’indicateur de soutenabilité de l’endettement prend en compte cette relation entre le financement par la dette et la performance des entreprises. L’indicateur sur la dynamique de la dette est intéressant sur un plan conceptuel, mais son évolution erratique, malgré son lissage sur quatre années, rend son interprétation délicate41. Au-delà du choix de mode de financement, qui peut être indifférent en analyse financière, il est important d’évaluer la valeur créée susceptible de couvrir le coût de la dette ou des capitaux propres. C’est l’objet de l’indicateur « taux de rendement de l’actionnaire » ou « total shareholder return » (TSR)
 
@@ -786,18 +774,16 @@ L’indicateur de poids de la dette donne une information financière qu’il co
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Indicateur TSR
-
 <!-- tableau id=p046-t312 pages=46 -->
-Tableau n° 7 : Indicateur TSR
+- **Titre** : Tableau n° 7 : Indicateur TSR
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | TSR portefeuille APE | \+2,78% | -9,82% | -6,78% | \+18,25% | \+12,9% |
 | › Indice CAC 40 GR | \+4,38% | \+12,48% | \+11,64% | \+12,26% | -7,58% |
-<!-- /tableau -->
 
-Source : PAP 2017, 2018, 2019 pour le TSR, et site markedwatch.com pour le CAC 40 GR
+- **Source** : PAP 2017, 2018, 2019 pour le TSR, et site markedwatch.com pour le CAC 40 GR
+<!-- /tableau -->
 
 Si cet indicateur n’est pas dénué d’intérêt, il ne concerne que les participations cotées. Par ailleurs, il ne présenterait de réelle signification que s’il était comparé à un indice de marché. Il est possible d’utiliser l’indice CAC 40 GR (gross return) ou « Gross total index » qui mesure la performance d’une action dividendes réinvestis.
 
@@ -838,32 +824,28 @@ La performance de l’APE du point de vue de l’efficacité et de l’efficienc
 <!-- p. 49 -->
 <!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 49 -->
 
-###### Tableau n° 8 : Écart entre les recettes de cessions et la valeur boursière des participations cédées
-
 <!-- tableau id=p049-t203 pages=49 -->
-Tableau n° 8 : Écart entre les recettes de cessions et la valeur boursière des participations cédées
+- **Titre** : Tableau n° 8 : Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 | indicateur 2.1 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre les recettes de cessions et la valeur boursière moyenne sur les 6 mois de bourse précédant et suivant chaque opération (en M€) | \+100,0 | \+127,0 | -14,1 | \+22,0 | \+123,0 |
 | Ratio écart/recettes de cession | \+3,0% | \+6,4% | -3,9% | \+0,4% | \+9,9% |
-<!-- /tableau -->
 
-Source : PAP pour 2019
+- **Source** : PAP pour 2019
+<!-- /tableau -->
 
 Cet indicateur permet de mesurer la capacité de l’APE à procéder aux opérations de cessions au bon moment. Il donne une indication intéressante, même s’il convient de l’interpréter avec prudence, dans la mesure où le calendrier des cessions subit également des contraintes de différentes natures qui ne relèvent pas de l’APE. Par ailleurs, il serait utile de compléter cet indicateur par une information figurant dans le compte général de l’État sur les plus-values (ou le cas échéant les moins-values) de cession47.
 
-###### Tableau n° 9 : Taux des commissions versées par l’État à ses conseils
-
 <!-- tableau id=p049-t436 pages=49 -->
-Tableau n° 9 : Taux des commissions versées par l’État à ses conseils
+- **Titre** : Tableau n° 9 : Taux des commissions versées par l’État à ses conseils
 
 | indicateur 2,2 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Rémunération des conseils de l'État lors d'opérations de marché | 0,030 % | 0,030 % | 0,008 % | 0,100 % | 0,007 %. |
-<!-- /tableau -->
 
-Source : PAP pour 2017, 2018, 2019
+- **Source** : PAP pour 2017, 2018, 2019
+<!-- /tableau -->
 
 Les coûts incluent les frais de conseils pour le compte de l’État préalablement à une opération de marché et les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations. Le ratio est calculé en rapportant le montant total des coûts et le montant total des recettes de cessions. Cet indicateur, sans être dénué d’intérêt, se focalise lui aussi sur les opérations en capital (cession de titres, augmentation de capital, etc.) et sur le seul portefeuille coté. Il ne permet pas d’apprécier la performance globale de gestion de l’APE. Des informations figurent toutefois dans le rapport annuel sur l’État actionnaire.
 
@@ -1024,10 +1006,8 @@ Si la valorisation globale des participations cotées (76,7 Md€ au 31/12/2018)
 
 En premier lieu, la loi fixe des seuils de détention minimaux pour plusieurs participations : 70 % pour EDF52, 33,3 % pour Engie53 et 50 % pour ADP. La valeur des participations cotées cessibles représente 32 Md€ au 31 décembre 2018. Ce chiffre devrait toutefois évoluer avec la suppression des seuils pour ADP et pour Engie prévue dans la loi PACTE (« plan d’action pour la croissance et la transformation des entreprises »)54.
 
-###### Tableau n° 10 : Valeur de marché des participations légalement cessibles
-
 <!-- tableau id=p055-t290 pages=55 -->
-Tableau n° 10 : Valeur de marché des participations légalement cessibles
+- **Titre** : Tableau n° 10 : Valeur de marché des participations légalement cessibles
 
 | au 31 décembre 2018 (en M€) | part détenue par l'État | valeur de la participation | % non cessible | valeur cessible |
 | --- | --- | --- | --- | --- |
@@ -1046,9 +1026,9 @@ Tableau n° 10 : Valeur de marché des participations légalement cessibles
 | Thales | 25,76% | 5 588 | 0,00% | 5 599 |
 | dont FII | 25,76% | 5 588 |  |  |
 | Total |  | 76 708 |  | 32 384 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Deux autres contraintes, de nature financière cette fois, doivent également être prises en considération.
 
@@ -1059,10 +1039,8 @@ Deux autres contraintes, de nature financière cette fois, doivent également ê
 
 Le choix des participations susceptibles d’être cédées sur le marché devrait dépendre de la connaissance de la valeur de chacune d’elle par rapport à sa valeur inscrite dans les comptes de l’État. L’intérêt patrimonial de l’État, comme de tout détenteur de patrimoine financier, est de vendre une participation en plus-value, sauf dans des cas particuliers. Cela implique de pouvoir comparer en permanence les deux valeurs. Pour information, les valeurs de chacune des 12 participations cotées dans le compte général de l’État au 31 décembre 2017 sont les suivantes, à comparer aux valeurs boursières aux 31 décembre 2017 et au 31 décembre 2018 (cf. tableau n°11).
 
-###### Tableau n° 11 : Valeurs comptables et boursières des participations cotées de l’État
-
 <!-- tableau id=p056-t336 pages=56 -->
-Tableau n° 11 : Valeurs comptables et boursières des participations cotées de l’État
+- **Titre** : Tableau n° 11 : Valeurs comptables et boursières des participations cotées de l’État
 
 | en M€ | valeur de marché › Au 31/12/18 | valeur de marché › % de détention | valeur de marché › Au 31/12/17 | valeur comptable au 31/12/2017 › valeur nette | valeur comptable au 31/12/2017 › valeur brute | valeur comptable au 31/12/2017 › % de détention |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1079,9 +1057,9 @@ Tableau n° 11 : Valeurs comptables et boursières des participations cotées de
 | Safran | 5 057 | 10,8% | 5 017 | 12 | 12 | 14,0% |
 | Thales | 5 588 | 25,8% | 4 924 | 1 099 | 1 099 | 25,8% |
 | Total | 76 708 |  | 69 424 | 59 891 |  |  |
-<!-- /tableau -->
 
-Source : APE et compte général de l’État de 2017 (les valeurs de chacune des participations sont indiquées en lecture directe dans ce dernier qui est un document public sauf Airbus, CNP assurances, Eramet, Safran et Thales) Valeur d’équivalence pour entités contrôlées, coût d’acquisition déprécié pour entités non contrôlées (différence entre valeur brute et valeur nette = provision pour dépréciation) ‐ mise en équivalence des titres de Thales dans les comptes de TSA
+- **Source** : APE et compte général de l’État de 2017 (les valeurs de chacune des participations sont indiquées en lecture directe dans ce dernier qui est un document public sauf Airbus, CNP assurances, Eramet, Safran et Thales) Valeur d’équivalence pour entités contrôlées, coût d’acquisition déprécié pour entités non contrôlées (différence entre valeur brute et valeur nette = provision pour dépréciation) ‐ mise en équivalence des titres de Thales dans les comptes de TSA
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 57 -->
@@ -1170,10 +1148,8 @@ Certification des comptes 2017 de l’État, mai 2018 https://www.ccomptes.fr/fr
 
 61 Annexe n° 2 :  Suivi des recommandations formulées au titre de
 
-###### l’exécution budgétaire 2017
-
 <!-- tableau id=p061-t202 pages=61 -->
-l’exécution budgétaire 2017
+- **Titre** : l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1181,5 +1157,5 @@ l’exécution budgétaire 2017
 | 2 | Engager dès que possible la liquidation de la Compagnie générale maritime et financière (CGMF), qui ne détient plus de titres valorisés depuis 2015. | Accord L’APE précise que la mise en œuvre de cette recommandation ne sera possible qu'après transfert ou solde des engagements sociaux résiduels portés par la CGMF. | Non mise en œuvre |
 | 3 | Remplacer à terme rapproché les indicateurs actuels par les trois indicateurs suivants : évolution de la valeur économique des entreprises, plus-values et moins-values de cessions, et dividendes. | Accord partiel L’APE précise que sa priorité est d’inclure des indicateurs de performance extra-financiers dans le cadre de toute refonte de ses indicateurs. La DB est par ailleurs en désaccord avec cette recommandation concernant l’indicateur sur les dividendes, qui peuvent inciter à des distributions contraires à l’intérêt des entreprises. | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

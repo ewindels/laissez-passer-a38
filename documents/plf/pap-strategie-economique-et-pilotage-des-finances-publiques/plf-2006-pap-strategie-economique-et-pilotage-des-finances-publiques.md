@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -101,18 +100,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Stratégie économique et pilotage des finances publiques -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Stratégie économique et pilotage des finances publiques -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -124,12 +119,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Stratégie économique et pilotage des finances publiques -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -151,12 +143,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Stratégie économique et pilotage des finances publiques -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -184,7 +173,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 9 -->
 
 # Programme 221 :
 
@@ -192,16 +180,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -213,10 +198,8 @@ Autorisations d’engagement
 | Totaux |  | 112.958.403 | 199.865.119 | 210.000.000 | 522.823.522 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t454 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -230,14 +213,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -249,10 +229,8 @@ Autorisations d’engagement
 | Totaux |  | 95.979.183 | 208.168.948 | 138.000.000 | 442.148.131 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t384 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -266,12 +244,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -290,14 +265,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 13 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p013-t180 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p013-t180 pages=13 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -314,14 +287,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 14 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p014-t222 pages=14 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -347,7 +317,6 @@ Action n°05 (43,05%)
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 15 -->
 
 ### Présentation du programme
 
@@ -385,7 +354,6 @@ Le programme est structuré en 5 actions :
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 16 -->
 
 - Systèmes d’information financière de l’État, qui correspond aux moyens alloués à l’AIFE pour financer les systèmes d’information budgétaire, financière et comptable de l’État.
 
@@ -425,7 +393,6 @@ L’objectif qui dicte l’action de la DGTPE est de stimuler la croissance de l
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 17 -->
 
 Dans ce cadre, la DGTPE contribue ainsi plus particulièrement :
 
@@ -485,7 +452,6 @@ Cette action retrace les moyens en personnel et de fonctionnement nécessaires �
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 18 -->
 
 Les politiques d’interventions et celles faisant l’objet de dispositions spécifiques de la LOLF (crédits évaluatifs et comptes spéciaux) sont retracées par ailleurs au sein d’autres programmes.
 
@@ -515,7 +481,6 @@ Clairement distinguées dans leurs finalités, leurs modalités d’action et le
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 19 -->
 
 ##### Action n° 03 : Elaboration de la législation fiscale
 
@@ -553,7 +518,6 @@ juillet 2005. Cette direction sera constituée par restructuration de la délég
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 20 -->
 
 La modernisation de l’État comporte deux axes principaux :
 
@@ -605,7 +569,6 @@ Le projet « Palier 2006 » lancé en juin 2004, doit permettre, avec les applic
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 21 -->
 
 Le « Palier 2006 » permettra :
 
@@ -665,7 +628,6 @@ L’AIFE conduit ses travaux sous l’autorité du Comité d’orientation strat
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 22 -->
 
 L‘ensemble des directeurs des affaires financières participent au comité directeur, présidé par le Directeur de
 
@@ -717,12 +679,9 @@ Cet objectif sera évalué à l’aide de deux indicateurs :
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 23 -->
-
-###### Indicateur n° 1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
 
 <!-- tableau id=p023-t107 pages=23 -->
-Indicateur n° 1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
+- **Titre** : Indicateur n° 1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -736,10 +695,8 @@ Précisions méthodologiques :
 
 Source des données : rapport économique social et financier, consensus forecast. A l’heure d’impression des projets annuels de performances, les prévisions 2006 du Gouvernement en matière de croissance et d’inflation n’ont pas encore été arrêtées.
 
-###### Indicateur n° 2 : Fiabilité des prévisions de recettes fiscales.
-
 <!-- tableau id=p023-t326 pages=23 -->
-Indicateur n° 2 : Fiabilité des prévisions de recettes fiscales.
+- **Titre** : Indicateur n° 2 : Fiabilité des prévisions de recettes fiscales.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,12 +720,9 @@ Le second sous-indicateur retient le pourcentage de textes d’application publi
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 24 -->
-
-###### Indicateur n° 1 : Délais de codification et de production des textes d’application.
 
 <!-- tableau id=p024-t097 pages=24 -->
-Indicateur n° 1 : Délais de codification et de production des textes d’application.
+- **Titre** : Indicateur n° 1 : Délais de codification et de production des textes d’application.
 
 | Unités date | 2003 › Réalisation › 2 avril 2003 | 2004 › Prévision | 2004 › Réalisation › 30 mars 2004 | 2005 › Réalisation › 8 avril 2005 | 2006 › Prévision › 1er avril 2006 | 2007 cible › 1er avril 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -797,12 +751,9 @@ Le premier indicateur mesure la réduction du flux de directives non transposée
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 25 -->
-
-###### Indicateur n° 1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
 
 <!-- tableau id=p025-t107 pages=25 -->
-Indicateur n° 1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
+- **Titre** : Indicateur n° 1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,10 +769,8 @@ Précisions méthodologiques :
 
 L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le flux est constitué par l’ensemble des directives dont la date de transposition arrive à échéance l’année considérée.
 
-###### Indicateur n° 2 : Nombre de directives restant à transposer et dont la date de transposition est dépassée.
-
 <!-- tableau id=p025-t410 pages=25 -->
-Indicateur n° 2 : Nombre de directives restant à  transposer et dont la date de transposition est dépassée.
+- **Titre** : Indicateur n° 2 : Nombre de directives restant à  transposer et dont la date de transposition est dépassée.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -843,7 +792,6 @@ L’indicateur est construit à partir d’un tableau de bord des textes de tran
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 26 -->
 
 publique : simplification du droit, simplification des relations des usagers avec l’administration, réflexion sur le mode de fonctionnement des services de l’État et la manière dont les procédures sont mises en œuvre, développement de la démarche de « contrats de performance », renforcement du pilotage des politiques publiques, amélioration de la gestion des fonctions de soutien et pilotage des travaux de ré-ingénierie des processus.
 
@@ -855,10 +803,8 @@ Cet indicateur sera élargi dans le PAP 2007 à l’ensemble du champ d’activi
 
 La valeur de l’indicateur en juin 2005 était de 56 %. Il convient cependant de tenir compte du fait que 21 % des personnes ayant répondu ne se prononcent pas, ce qui porte à 75 %, la part des personnes, parmi celles qui se prononcent, qui considèrent que la DRB apporte un appui efficace. Une nouvelle enquête sera réalisée d’ici la fin de l’année 2005.
 
-###### Indicateur n° 1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DRB apporte un appui efficace dans la mise en oeuvre de la réforme budgétaire, à travers ses actions
-
 <!-- tableau id=p026-t339 pages=26 -->
-Indicateur n° 1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DRB apporte un appui efficace dans la mise en oeuvre de la réforme budgétaire, à travers ses actions
+- **Titre** : Indicateur n° 1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DRB apporte un appui efficace dans la mise en oeuvre de la réforme budgétaire, à travers ses actions
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -889,12 +835,9 @@ Au-delà de l'existence même d'une offre nombreuse et attractive, il convient d
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 27 -->
-
-###### Indicateur n° 1 : Etat d’avancement du programme ADELE
 
 <!-- tableau id=p027-t149 pages=27 -->
-Indicateur n° 1 : Etat d’avancement du programme ADELE
+- **Titre** : Indicateur n° 1 : Etat d’avancement du programme ADELE
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -911,10 +854,8 @@ L’observatoire de l’administration électronique a pour objectifs :
 
 -la veille sur les bonnes pratiques de l’administration électronique en France et à l’étranger en matière de services aux usagers.
 
-###### Indicateur n° 2 : Taux de dématérialisation des échanges avec les usagers.
-
 <!-- tableau id=p027-t355 pages=27 -->
-Indicateur n° 2 : Taux de dématérialisation des échanges avec les usagers.
+- **Titre** : Indicateur n° 2 : Taux de dématérialisation des échanges avec les usagers.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -940,12 +881,9 @@ L’A.I.F.E. fera procéder à compter de 2006 à une enquête semestrielle de s
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 28 -->
-
-###### Indicateur n° 1 : Indice de satisfaction des bénéficiaires des prestations de l’A.I.F.E.
 
 <!-- tableau id=p028-t097 pages=28 -->
-Indicateur n° 1 : Indice de satisfaction des bénéficiaires des prestations de l’A.I.F.E.
+- **Titre** : Indicateur n° 1 : Indice de satisfaction des bénéficiaires des prestations de l’A.I.F.E.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -960,16 +898,13 @@ Définition et source de l’indicateur : note en points sur la base d’une enq
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 29 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p029-t240 pages=29 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,10 +920,8 @@ Définition et source de l’indicateur : note en points sur la base d’une enq
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p029-t515 pages=29 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -998,7 +931,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  | 299 | 315 | \+16 | 14.677.881 |
 | Total |  | 1.381 | 1.528 | \+147 | 109.804.767 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -1011,7 +944,6 @@ La colonne « variation 2006/2005 » du tableau ci-dessus comprend :
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 30 -->
 
 Ce schéma d’emplois se traduit par une augmentation des crédits du programme de 11,34 M€ dont 9,2 M€ au titre du transfert précité.
 
@@ -1024,7 +956,7 @@ Pour l’année 2006, l’évolution des emplois du programme, hors transfert de
 HYPOTHÈSES DE SORTIES
 
 <!-- tableau id=p030-t257 pages=30 -->
-Les hypothèses de sorties sont les suivantes :
+- **Titre** : Les hypothèses de sorties sont les suivantes :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -1039,7 +971,7 @@ Il est précisé que le schéma retenu pour les prévisions de départ prend en 
 ##### HYPOTHÈSES D’ENTRÉES
 
 <!-- tableau id=p030-t432 pages=30 -->
-Les hypothèses d’entrées sont, quant à elles, détaillées dans le tableau ci-après :
+- **Titre** : Les hypothèses d’entrées sont, quant à elles, détaillées dans le tableau ci-après :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -1053,7 +985,7 @@ Au total, les flux d’entrées sont donc estimés à 75 ETPT en dehors de l’a
 Compte tenu du caractère prioritaire de la mise en place du programme CHORUS, des créations d’emplois ont été prévues pour « l’agence pour l’informatique financière de l’Etat » (SCN AIFE) pour 30 ETPT (A+ et contractuels de niveau A).
 
 <!-- tableau id=p030-t608 pages=30 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 | Coût moyen annuel non chargé en € | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -1067,7 +999,6 @@ Le résultat obtenu par l’application des coûts d’entrée et de sortie diff
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 31 -->
 
 ##### AUTRES EFFETS DE STRUCTURE
 
@@ -1091,10 +1022,8 @@ Il est également prévu la mise en œuvre d'un plan de requalification des empl
 
 Enfin, cette enveloppe permettra le financement en année pleine de la revalorisation de 1,8% de l'allocation complémentaire de fonctions (ACF) et de l'indemnité mensuelle de technicité (IMT) décidée au titre de l'année 2005. Le coût de ces mesures s'établit à 0,156 M€.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p031-t534 pages=31 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1114,7 +1043,6 @@ Concernant la répartition des effectifs de l’AIFE, tous les agents actuelleme
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 32 -->
 
 La mise en chantier de CHORUS nécessitera un renforcement des moyens en expertise fonctionnelle et en conception pour lequel l’AIFE envisage le recrutement de 30 ETPT contractuels de niveau A+ et A.
 
@@ -1142,10 +1070,8 @@ Les crédits qui lui sont consacrés sont inscrits sur le titre 3 du programme �
 
 ##### Action n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p032-t519 pages=32 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1161,7 +1087,6 @@ Sur ces 649 ETPT, 60 sont affectés à l’Agence des participations de l’Etat
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 33 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1209,7 +1134,6 @@ L’Etat devrait par ailleurs être amené à compenser les charges de l’Insti
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 34 -->
 
 ###### Audits, études économiques et financières (5,3 M€ en AE et en CP) :
 
@@ -1223,10 +1147,8 @@ Ces crédits correspondent principalement au coût des abonnements de l’agence
 
 ##### Action n° 02 : Politique des finances publiques et analyse de la performance des politiques publiques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p034-t359 pages=34 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1256,14 +1178,11 @@ Sur le présent programme est inscrite une dotation de modernisation des outils 
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 35 -->
 
 ##### Action n° 03 : Elaboration de la législation fiscale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p035-t147 pages=35 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1279,10 +1198,8 @@ Crédits demandés pour 2006
 | Action n° 04 : Modernisation de l’Etat |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p035-t464 pages=35 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1298,7 +1215,6 @@ Cette action supporte 161 ETPT affectés à la direction générale de la modern
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 36 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1322,10 +1238,8 @@ La dotation de fonctionnement prévue pour 2006, d’un montant de 42,887 M€ e
 
 ##### Action n° 05 : Systèmes d’information financière de l’Etat
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p036-t567 pages=36 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1339,7 +1253,6 @@ Cette action supporte 200 ETPT affectés au Service à compétence nationale « 
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 37 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1387,7 +1300,6 @@ Ainsi, l’AIFE, dans le cadre de la mise en œuvre de la LOLF au 1er janvier 20
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 38 -->
 
 Par ailleurs, le projet CHORUS, destiné à remplacer à partir de 2008-2009, l’ensemble des applications existantes (ACCORD-LOLF, NDL, et centralisation comptable notamment) a été lancé à la fin du premier semestre 2005.
 
@@ -1417,10 +1329,8 @@ La procédure de dialogue compétitif en cours a démarré en septembre 2005 en 
 
 La cible attendue de ce dispositif est la mise en œuvre opérationnelle d’un pilote en 2007 pour un déploiement à compter de 2008.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p038-t601 pages=38 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1428,12 +1338,11 @@ La cible attendue de ce dispositif est la mise en œuvre opérationnelle d’un 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 174.922.000 |  | 73.870.000 | 101.052.000 |
 |  | Total pour le programme | 697.745.522 |  | 412.103.522 | 285.642.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 39 -->
 
 Il est précisé que :
 
@@ -1475,16 +1384,13 @@ Enfin, il est précisé que les dépenses de personnel (titre 2) ont été budg�
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 40 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p040-t241 pages=40 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,10 +1401,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 L’autorité des marchés financiers (AMF) et la Commission de contrôle des assurances, des mutuelles et des institutions de prévoyance (CCAMIP) fonctionnent avec des ressources propres.
 
-### Consolidation des emplois
-
 <!-- tableau id=p040-t452 pages=40 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1511,10 +1415,8 @@ L’AMF est une autorité publique indépendante qui a succédé à la Commissio
 
 La modification du statut de la CCAMIP a impliqué une adaptation de la situation réglementaire des agents fonctionnaires : ces derniers sont en position de détachement à compter du 1er janvier 2005.
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p040-t658 pages=40 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -1525,7 +1427,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 41 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1575,12 +1476,9 @@ DÉVELOPPEMENT
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 42 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p042-t136 pages=42 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1625,7 +1523,6 @@ Elle concentre ainsi les activités nécessitant une expertise financière pour 
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 221 : Stratégie économique et financière et réforme de l’État -->
-<!-- pied-page: 43 -->
 
 ainsi que les moyens budgétaires qui y sont associés.
 
@@ -1709,7 +1606,6 @@ Soit :
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 45 -->
 
 # Programme 220 :
 
@@ -1717,16 +1613,13 @@ Soit :
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 46 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p046-t244 pages=46 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,10 +1631,8 @@ Autorisations d’engagement
 | Totaux |  | 382.759.916 | 56.866.273 | 2.888.000 | 18.623.727 | 461.137.916 | 20.810.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p046-t413 pages=46 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1755,14 +1646,11 @@ Crédits de paiement
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 47 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p047-t174 pages=47 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1774,10 +1662,8 @@ Autorisations d’engagement
 | Totaux | 360.306.342 | 46.461.281 | 2.880.000 | 18.244.320 | 427.891.943 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p047-t343 pages=47 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1791,12 +1677,9 @@ Crédits de paiement
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 48 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p048-t131 pages=48 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1821,14 +1704,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 49 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p049-t222 pages=49 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1854,7 +1734,6 @@ Action n°05 (24,19%)
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 50 -->
 
 ### Présentation du programme
 
@@ -1906,7 +1785,6 @@ Enfin, l’action Soutien regroupe les fonctions de direction, de gestion des mo
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 51 -->
 
 ### Présentation des actions
 
@@ -1958,7 +1836,6 @@ Elle mobilise pendant trois mois, pour la phase de collecte, l’intervention d�
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 52 -->
 
 ##### Action n° 02 : Information sur les entreprises et synthèses économiques
 
@@ -2012,7 +1889,6 @@ Cette composante regroupe trois types de travaux d’étude et d’enquête, men
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 53 -->
 
 - les enquêtes auprès des ménages à périodicité de quatre à dix ans relatives à des politiques publiques : santé, éducation, logement, budget des familles, etc. ;
 
@@ -2060,7 +1936,6 @@ Enfin, la communication générale de l’Institut et l’activité de formation
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 54 -->
 
 ##### Objectifs et indicateurs
 
@@ -2106,7 +1981,6 @@ Le délai de fourniture des données économiques globales relatives à la Franc
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 55 -->
 
 - Pour une part, cet objectif vise la qualité et la rapidité de la production des informations de comptabilité nationale (indicateur n° 1).
 
@@ -2120,10 +1994,8 @@ Afin de concilier les exigences de délai et de fiabilité, trois versions succe
 
 En matière d’indicateurs conjoncturels, la fraîcheur de l’information est un critère important de qualité. Une norme internationalement reconnue fixe les délais dans lesquels chacun des six indices retenus doit être envoyé à Eurostat. On observe chaque mois la date de cet envoi, qui peut être légèrement antérieure à la mise à disposition du public des indices, l’envoi à Eurostat étant fait sous embargo pour le calcul des indices agrégés européens.
 
-###### Indicateur n° 1 : Signe de l’écart entre les délais de fourniture des résultats macroéconomiques et ceux prévus par les engagements européens, en termes de délai de publication.
-
 <!-- tableau id=p055-t307 pages=55 -->
-Indicateur n° 1 : Signe de l’écart entre les délais de fourniture des résultats macroéconomiques et ceux prévus par les engagements européens, en termes de délai de publication.
+- **Titre** : Indicateur n° 1 : Signe de l’écart entre les délais de fourniture des résultats macroéconomiques et ceux prévus par les engagements européens, en termes de délai de publication.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2140,10 +2012,8 @@ Sources des données :
 
 - Publication des Press-release d’Eurostat. Délais dans les règlements et plan d’action de l’UEM.
 
-###### Indicateur n° 2 : Ecart (retards cumulés en jours) entre les délais de fourniture des résultats sectoriels et ceux prévus dans les engagements européens de la France
-
 <!-- tableau id=p055-t503 pages=55 -->
-Indicateur n° 2 : Ecart (retards cumulés en jours) entre les délais de fourniture des résultats sectoriels et ceux prévus dans les engagements européens de la France
+- **Titre** : Indicateur n° 2 : Ecart (retards cumulés en jours) entre les délais de fourniture des résultats sectoriels et ceux prévus dans les engagements européens de la France
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2165,16 +2035,13 @@ Source des données :
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 56 -->
 
 ###### Objectif n° 2 (du point de vue de l’usager) : Améliorer, d’ici 2008, la précision des estimations de population par commune.
 
 Le recensement de la population a deux principaux objectifs : la détermination de la population légale de toutes les communes et la description des caractéristiques démographiques et sociales de la population et des logements. La population légale ne sera produite chaque année qu’à partir de fin 2008 pour toutes les communes. Entre 2004 et 2008, l’augmentation de la quantité d’information collectée permettra d’accroître progressivement la précision des estimations de population, ce qui rendra possible la publication de ces résultats pour un nombre croissant de communes, à raison de + 20 % par an.
 
-###### Indicateur n° 1 : Pourcentage cumulé de communes ayant bénéficié depuis 2004 d’une estimation de population de qualité suffisante pour permettre sa publication.
-
 <!-- tableau id=p056-t244 pages=56 -->
-Indicateur n° 1 : Pourcentage cumulé de communes ayant bénéficié depuis 2004 d’une estimation de population de qualité suffisante pour permettre sa publication.
+- **Titre** : Indicateur n° 1 : Pourcentage cumulé de communes ayant bénéficié depuis 2004 d’une estimation de population de qualité suffisante pour permettre sa publication.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2191,10 +2058,8 @@ Source des données : INSEE-fichiers de résultats.
 
 La rapidité d’immatriculation au répertoire SIRENE est essentielle pour le démarrage d’une entreprise. L’entreprise communique son dossier de création au centre de formalités des entreprises, qui en envoie copie à l’INSEE pour inscription. L’indicateur recouvre le seul délai de traitement imputable à l’INSEE. L’amélioration de ce délai dépend pour partie de l’INSEE, pour partie du développement de l’emploi des télé-procédures par les centres de formalités des entreprises. L’indicateur ne vise pas à rendre compte des délais extrêmes. Ces délais correspondent généralement à des dossiers non automatisés qui comportent des anomalies bloquantes au regard de la qualité (incertitude sur les données d’identification transmises pouvant entraîner l’attribution de deux numéros SIREN à une même entreprise ou l’attribution d’informations concernant une entreprise à une autre entreprise).
 
-###### Indicateur n° 1 : Taux de rotation des stocks de création d’entreprises.
-
 <!-- tableau id=p056-t562 pages=56 -->
-Indicateur n° 1 : Taux de rotation des stocks de création d’entreprises.
+- **Titre** : Indicateur n° 1 : Taux de rotation des stocks de création d’entreprises.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2213,14 +2078,11 @@ L’objectif consiste à fournir à un très large public des analyses permettan
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 57 -->
 
 L’indicateur montre comment les études publiées couvrent les problématiques identifiées d’évolution de l’industrie française et contribuent au diagnostic des enjeux économiques. Sa qualité suppose une bonne identification des attentes des utilisateurs ; son amélioration (à définition constante) témoignera de la capacité des services concernés à répondre aux attentes prioritaires des utilisateurs de ces analyses.
 
-###### Indicateur n° 1 : Part des études économiques sur l’industrie française consacrées à des problématiques prioritaires
-
 <!-- tableau id=p057-t164 pages=57 -->
-Indicateur n° 1 : Part des études économiques sur l’industrie française consacrées à des problématiques prioritaires
+- **Titre** : Indicateur n° 1 : Part des études économiques sur l’industrie française consacrées à des problématiques prioritaires
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2241,10 +2103,8 @@ Pour autant, cet allégement ne doit se faire au détriment ni de la mise à dis
 
 L'effort pour alléger la charge de réponse des entreprises sera suivi à l'aide d'un indicateur mesurant la propension des entreprises à utiliser les sites Internet pour leurs réponses. Plus le site facilite réellement la réponse de l'entreprise, plus il pourra être utilisé.
 
-###### Indicateur n° 1 : Pourcentage de variables-entreprises transmises par les entreprises via Internet dans le cadre du suivi mensuel et annuel de la production et des entrées de commandes
-
 <!-- tableau id=p057-t507 pages=57 -->
-Indicateur n° 1 : Pourcentage de variables-entreprises transmises par les entreprises via Internet dans le cadre du suivi mensuel et annuel de la production et des entrées de commandes
+- **Titre** : Indicateur n° 1 : Pourcentage de variables-entreprises transmises par les entreprises via Internet dans le cadre du suivi mensuel et annuel de la production et des entrées de commandes
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2263,12 +2123,9 @@ La fiabilité des résultats obtenus à partir des enquêtes par sondage réalis
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 58 -->
-
-###### Indicateur n° 1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages.
 
 <!-- tableau id=p058-t107 pages=58 -->
-Indicateur n° 1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages.
+- **Titre** : Indicateur n° 1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2291,10 +2148,8 @@ La satisfaction des employeurs peut être appréhendée à travers le niveau rel
 
 L’enquête « premier emploi » réalisée dans le cadre de la Conférence des grandes écoles, mesure les salaires des jeunes diplômés sortis depuis les trois dernières années. Elle permet d’élaborer un indice de salaire de premier emploi pour les élèves non fonctionnaires de l’ENSAE et de l’ENSAI.
 
-###### Indicateur n° 1 : Indice du salaire moyen des jeunes diplômés (employés hors administration) ramené à celui des diplômés des autres grandes écoles comparables
-
 <!-- tableau id=p058-t471 pages=58 -->
-Indicateur n° 1 : Indice du salaire moyen des jeunes diplômés (employés hors administration) ramené à celui des diplômés des autres grandes écoles comparables
+- **Titre** : Indicateur n° 1 : Indice du salaire moyen des jeunes diplômés (employés hors administration) ramené à celui des diplômés des autres grandes écoles comparables
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2310,16 +2165,13 @@ Source des données : enquête « premier emploi ».
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 59 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p059-t240 pages=59 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2335,10 +2187,8 @@ Source des données : enquête « premier emploi ».
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p059-t483 pages=59 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2348,7 +2198,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  | 2.737 | 2.536 | -201 | 102.244.010 |
 | Total |  | 7.122 | 6.483 | -639 | 354.759.916 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -2363,7 +2213,6 @@ La colonne « variation 2006/2005 (-639 ETPT) du tableau ci-dessus comprend :
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 60 -->
 
 - le transfert d’emplois vers les juridictions financières (-5 ETPT) et les services de statistiques ministériels (-510 ETPT) ventilés comme suit :
 
@@ -2377,10 +2226,8 @@ L’écart entre le montant total du titre 2 et le montant des « crédits deman
 
 ##### HYPOTHESES DE SORTIES
 
-###### Les hypothèses de sorties sont les suivantes :
-
 <!-- tableau id=p060-t420 pages=60 -->
-Les hypothèses de sorties sont les suivantes :
+- **Titre** : Les hypothèses de sorties sont les suivantes :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -2396,7 +2243,7 @@ Au total, les flux de sorties sont donc estimés à 855 ETPT. Les personnels tra
 ##### HYPOTHÈSES D’ENTRÉES
 
 <!-- tableau id=p060-t628 pages=60 -->
-Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
+- **Titre** : Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -2410,10 +2257,9 @@ Les réformes conduites au sein du programme et les gains de productivité résu
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 61 -->
 
 <!-- tableau id=p061-t107 pages=61 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 |  | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -2449,12 +2295,9 @@ Le PLF 2006 prévoit également une provision pour la mise en place d’un dispo
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 62 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p062-t122 pages=62 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -2470,10 +2313,8 @@ Le programme est constitué des effectifs de l’institut national de la statist
 
 ##### Autres éléments
 
-###### Les prestations sociales et allocations diverses prises en charge par l’État (hors Famille).
-
 <!-- tableau id=p062-t345 pages=62 -->
-Les prestations sociales et allocations diverses prises en charge par l’État (hors Famille).
+- **Titre** : Les prestations sociales et allocations diverses prises en charge par l’État (hors Famille).
 
 | CLD | Effectifs | Masse indiciaire |
 | --- | --- | --- |
@@ -2512,7 +2353,6 @@ L'action sociale ministérielle est mise en œuvre dans le cadre d'une politique
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 63 -->
 
 Les crédits qui lui sont consacrés sont inscrits au Titre 3 du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
@@ -2520,10 +2360,8 @@ Les crédits qui lui sont consacrés sont inscrits au Titre 3 du programme « Co
 
 ##### Action n° 01 : Infrastructure statistique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p063-t225 pages=63 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2531,10 +2369,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 37.247.424 | 151.177.678 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p063-t333 pages=63 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2565,7 +2401,6 @@ Hors crédits relatifs au personnel, le coût annuel des recensements de populat
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 64 -->
 
 Ce montant n’inclut pas les 1,15 M€ de dépenses de personnel permettant de rémunérer des enquêteurs, des vacataires manutentionnaires et 46 superviseurs externes recrutés spécifiquement.
 
@@ -2597,10 +2432,8 @@ La dotation globale à verser aux communes au titre du recensement annuel s’é
 
 ##### Action n° 02 : Information sur les entreprises et synthèses économiques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p064-t569 pages=64 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2610,12 +2443,9 @@ Crédits demandés pour 2006
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 65 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p065-t110 pages=65 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2654,14 +2484,11 @@ La dotation de fonctionnement de cette action s’élève au global à 4,04 M€
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 66 -->
 
 ##### Action n° 03 : Information démographique et sociale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p066-t147 pages=66 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2669,10 +2496,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 6.019.095 | 97.843.017 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p066-t255 pages=66 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2713,7 +2538,6 @@ Les dépenses relatives à l’action sont consacrées principalement à des enq
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 67 -->
 
 -enquête Changement organisationnel et informatisation : 0,61 M€ ;
 
@@ -2729,10 +2553,8 @@ Enfin, les enquêtes auprès de ménages sont le plus souvent réalisées en par
 
 ##### Action n° 04 : Formation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p067-t300 pages=67 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2740,10 +2562,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 2.902.771 | 16.401.342 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p067-t408 pages=67 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2766,7 +2586,6 @@ L’action Formation regroupe les deux écoles supérieures de statisticiens-éc
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 68 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -2786,10 +2605,8 @@ Les dépenses informatiques du Groupe des Écoles nationales de l’économie et
 
 ##### Action n° 05 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p068-t417 pages=68 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2797,10 +2614,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 21.373.206 | 107.830.759 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p068-t526 pages=68 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2817,7 +2632,6 @@ Remarque : les dépenses hors titre 2 du programme sont couvertes pour une parti
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 69 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2855,12 +2669,9 @@ Les dépenses immobilières du programme s’élèvent à 2,89 M€ en AE et 2,5
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 70 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p070-t125 pages=70 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2868,7 +2679,7 @@ Les dépenses immobilières du programme s’élèvent à 2,89 M€ en AE et 2,5
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 14.788.800 |  | 8.190.000 | 6.598.800 |
 |  | Total pour le programme | 475.926.716 |  | 452.949.916 | 22.976.800 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
 
 - l'incidence des autorisations de programme engagées avant 2006 a été calculée au 1er août 2005, les montants mentionnés sont donc susceptibles d'évoluer d'ici au 31 décembre 2005 ;
@@ -2913,7 +2724,6 @@ Pour cette première année de budgétisation des AE, les dépenses courantes on
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 71 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2945,12 +2755,9 @@ Soutien
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 72 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p072-t130 pages=72 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -3013,7 +2820,6 @@ Placé sous la responsabilité du directeur du personnel, de la modernisation et
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 220 : Statistiques et études économiques -->
-<!-- pied-page: 73 -->
 
 Les modalités de déversement correspondant à ce programme sont détaillées dans le fascicule de la mission « Gestion et contrôle des finances publiques ».
 

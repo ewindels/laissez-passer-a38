@@ -28,7 +28,6 @@ errata: []
 Direction générale du Trésor
 
 <!-- p. 3 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.3 -->
 
 # PLANS DE LUTTE CONTRE L’INFLATION DANS LES GRANDS PAYS EUROPEENS : EFFETS MACROÉCONOMIQUES ET EFFETS DE DÉBORDEMENT INTERNATIONAUX
 
@@ -43,7 +42,6 @@ Ce document de travail n’engage que ses auteurs. L’objet de sa diffusion est
 tristan.gantois@dgtresor.gouv.fr (+33-1-44-87-73-09)
 
 <!-- p. 4 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.4 Direction générale du Trésor -->
 
 # Table des matières
 
@@ -84,7 +82,6 @@ tristan.gantois@dgtresor.gouv.fr (+33-1-44-87-73-09)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.5 -->
 
 # Résumé
 
@@ -101,7 +98,6 @@ Mots clés : Documents de travail, Inflation, Politique budgétaire, Politique m
 Les auteurs remercient particulièrement Louis Adjiman, Sixtine Bigot, Juliette Flament, Laure Noël, et Nina Ganchou, de la Direction générale du Trésor, pour leur recensement rigoureux des plans de lutte contre l’inflation dans les pays analysés.
 
 <!-- p. 6 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.6 Direction générale du Trésor -->
 
 # Synthèse
 
@@ -116,14 +112,12 @@ Les analyses portant sur les conséquences macroéconomiques des plans de lutte 
 [^1]: 1 Deutsche Bundesbank, (2022), “Outlook for the German economy for 2023 to 2025”, Monthly Report. 2 FMI (2023), “Spain: 2022 Article IV”, IMF Staff Country Reports, n° 2023/033. 3 Langot F., Malmberg S., Tripier F. et Hairault J.-O. (2022), « Loi de finance 2023 : quel impact a eu le bouclier tarifaire sur la croissance, l’inflation, la dette publique et les inégalités ? », Note de l’Observatoire Macro n° 2022-05. 4 Bourgeois A., Lafrogne-Joussier R. (2022), « La flambée des prix de l’énergie : un effet de l’inflation réduit de moitié par le bouclier tarifaire », Insee Analyses n° 75. 5 Dao M. C., Dizioli A., Jackson C., Gourinchas P.O. & Leigh D. (2023), “Unconventional fiscal policy in times of high inflation”, présenté au Forum de Sintra de la BCE de juin 2023. 6 26 juin 2023 précisément.
 
 <!-- p. 7 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.7 -->
 
 À l’horizon 2023, les plans ont contribué à limiter les hausses de prix dans les grands pays européens, grâce aux mesures abaissant les prix de l’énergie. Par rapport à un scénario contrefactuel sans mesures et en tenant compte de leurs effets de débordement (spillovers), les plans se traduisent par une baisse des prix à la consommation à court terme de −3,0 pts en zone euro et −2,8 pts au Royaume-Uni en cumul 2022-2023. En France, l’effet cumulé du plan sur l’indice des prix à la consommation s’élève à −4,7 pts, et s’explique principalement par les mesures domestiques portant sur les prix de l’électricité (bouclier tarifaire). Par ailleurs, les plans de lutte contre l’inflation stimulent l’activité économique à court terme des pays qui les mettent en œuvre ainsi que celle de leurs partenaires européens. Au global, les paquets budgétaires contribuent à augmenter significativement l’activité par rapport à un contrefactuel sans mesures budgétaires, entre 2,0 pts (Italie) et 3,2 pts de PIB (Allemagne) en 2022-2023. La France voit son activité soutenue à hauteur de 2,5 pts de PIB. Les effets de débordement des mesures mises en œuvre chez leurs voisins (spillovers) représentent jusqu’à 0,6 pt de PIB de soutien supplémentaire dans la zone euro, soit 27 % des effets totaux enregistrés par la région. Enfin, les plans de lutte contre l’inflation contribuent à soutenir la compétitivité des pays qui les mettent en œuvre à court terme, en abaissant les coûts relatifs de leur industrie (de −3,4 pts en Espagne à −7,5 pts en France en 2022-2023). Les mesures abaissant les prix énergétiques allègent particulièrement les coûts de production pour l’industrie car elles influencent directement le prix de leurs intrants le long des chaînes de valeur.
 
 La première partie propose un recensement des mesures prises pour lutter contre l’inflation dans les grandes économies européennes, sur la base des informations publiques. Cette catégorisation permet de distinguer les mesures de soutien au revenu des ménages, les aides aux entreprises, et les mesures abaissant les prix domestique de l’électricité, du gaz et des produits pétroliers. La seconde partie détaille l’utilisation faite du modèle Oxford Economics et propose une description qualitative des canaux de diffusion des différentes mesures identifiées. La troisième partie présente les résultats issus des estimations faites sur les principales variables macroéconomiques des pays concernés et de la zone euro, à savoir le PIB, le niveau des prix à la consommation et la compétitivité.
 
 <!-- p. 8 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.8 Direction générale du Trésor -->
 
 # 1. Plans de soutien par pays
 
@@ -154,7 +148,6 @@ On distingue cinq catégories de mesures :
 [^7]: 7 Pour l’Allemagne, le Royaume-Uni, l’Espagne et l’Italie, le chiffrage des mesures annoncées pour lutter contre l’inflation est arrêté au 26 juin 2023. Pour la France, la liste des mesures est celle du Programme de stabilité 2023-27 publié en avril 2023. 8 Le recensement des mesures de ce document de travail met à jour celui produit dans le cadre du Trésor-Éco n° 312, « Perspectives mondiales à l’automne 2022 : l’économie plie mais ne rompt pas ». 9 À l’image des prêts garantis par l’État en France ou des prêts de la KfW en Allemagne. 10 Comme le sauvetage d’Uniper en Allemagne.
 
 <!-- p. 9 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.9 -->
 
 ### (iii) les mesures sur les prix :
 
@@ -168,10 +161,8 @@ Lorsqu’il n’est pas évident qu’une mesure concerne le gaz, le pétrole ou
 
 Les mesures retenues pour la France correspondent au champ des mesures du Programme de stabilité 2023-2027. Par rapport au champ du Programme de stabilité, la ligne « Autre » n’est pas prise en compte (0,9 Md€ en 2023). La revalorisation du point d’indice des agents de la fonction publique en 2022 (3,8 Md€ en 2022, 7,7 Md€ par an à partir de 2023) et les annonces salariales de juin 2023 pour les agents de la fonction publique (3,1 Md€ en 2023, 5,8 Md€ par an à partir de 2024) sont également prises en compte dans le chiffrage. Les mesures pour la France s’élèvent ainsi à 47,3 Md€ en 2022 et 55,2 Md€ en 2023 (soit 3,9 % du PIB 2022 en cumulé sur 2022-2023) (cf. Tableau 1). Ces mesures se composent d’une part importante de mesures agissant sur les prix de l’énergie (boucliers tarifaires notamment), complétées par du soutien aux ménages et une part d’aides aux entreprises.
 
-### Tableau 1 : Montants pris en compte pour les chocs pour la France
-
 <!-- tableau id=p009-t458 pages=9 -->
-Tableau 1 : Montants pris en compte pour les chocs pour la France
+- **Titre** : Tableau 1 : Montants pris en compte pour les chocs pour la France
 
 | Catégorie | Montant total (Md€) › 2022 | Montant total (Md€) › 2023 | Mesures |
 | --- | --- | --- | --- |
@@ -181,12 +172,11 @@ Tableau 1 : Montants pris en compte pour les chocs pour la France
 | Prix du gaz | 6,7 | 2,3 | Compensation aux fournisseurs de gaz (« bouclier gaz ») |
 | Prix de l’électricité | 18,2 | 33,2 | Boucliers électricité : Blocage TICFE et de la TCCFE et manque à gagner des fournisseurs d'électricité, amortisseur électricité %, aide aux TPE (« aide boulanger ») |
 | Total | 47,3 | 55,2 |  |
+
+- **Source** : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
 <!-- /tableau -->
 
-Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
-
 <!-- p. 10 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.10 Direction générale du Trésor -->
 
 ### 1.2.2 Allemagne
 
@@ -194,10 +184,8 @@ Pour l’Allemagne, les mesures retenues correspondent à l’essentiel des troi
 
 La mesure de report de l’augmentation du prix du CO2 est ventilée au prorata du mix énergétique entre le gaz et le pétrole.
 
-### Tableau 2 : Montants pris en compte pour les chocs pour l’Allemagne
-
 <!-- tableau id=p010-t384 pages=10 -->
-Tableau 2 : Montants pris en compte pour les chocs pour l’Allemagne
+- **Titre** : Tableau 2 : Montants pris en compte pour les chocs pour l’Allemagne
 
 | Catégorie | Montant total (Md€) › 2022 | Montant total (Md€) › 2023 | Mesures |
 | --- | --- | --- | --- |
@@ -207,14 +195,13 @@ Tableau 2 : Montants pris en compte pour les chocs pour l’Allemagne
 | Prix du gaz | 11,3 | 22,9 | Baisse temporaire de la TVA sur le gaz de 19 à 7 %, frein à la hausse des prix du gaz, report de l’augmentation du prix du CO2 |
 | Prix de l’électricité | 9,9 (6,6) | 25,8 (13,2) | Suppression avancée de la réduction de la surtaxe sur l’électricité (Erneuerbare-Energien-Gesetz, EEG) , stabilisation des tarifs de réseau de l'électricité, frein à la hausse des prix de l'électricité |
 | Total | 49,8 | 97,1 |  |
-<!-- /tableau -->
 
-Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
+- **Source** : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
+<!-- /tableau -->
 
 [^11]: 11 Le Wirtschaftsstabilisierungsfonds, ou Fonds de stabilisation économique, déjà utilisé pendant la crise de la Covid, a été alimenté en septembre 2022 de 200 Md€ sous forme d’un plafond de dépenses jusqu’en 2024. Une partie des mesures financées par le WSF est retenue (frein sur les prix du gaz, baisse de la TVA pour les réseaux urbains, aides aux entreprises), le reste étant soit hors champ, soit insuffisamment documenté. 12 Sous l’hypothèse que les restaurants ont répercuté sur les prix aux consommateurs la baisse de la TVA dont ils ont bénéficié. 13 La revalorisation du barème de l’impôt sur le revenu en Allemagne a été prise en compte dans le chiffrage des mesures étant donné son caractère discrétionnaire. En France, une mesure similaire a également été mise en œuvre pendant la crise mais n’est pas considérée comme exceptionnelle car le barème de l’impôt sur le revenu est conventionnellement modifié à l’occasion de chaque PLF.
 
 <!-- p. 11 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.11 -->
 
 ### 1.2.3 Italie
 
@@ -222,10 +209,8 @@ Les mesures prises en compte pour l’Italie recensent les différents chiffrage
 
 Les mesures de baisse de TVA sur l’électricité et le gaz, de baisse des accises et de réduction des frais de système sont ventilées en fonction du mix énergétique.
 
-### Tableau 3 : Montants pris en compte pour les chocs pour l’Italie
-
 <!-- tableau id=p011-t252 pages=11 -->
-Tableau 3 : Montants pris en compte pour les chocs pour l’Italie
+- **Titre** : Tableau 3 : Montants pris en compte pour les chocs pour l’Italie
 
 | Catégorie | Montant total (Md€) › 2022 | Montant total (Md€) › 2023 | Mesures |
 | --- | --- | --- | --- |
@@ -235,9 +220,9 @@ Tableau 3 : Montants pris en compte pour les chocs pour l’Italie
 | Prix du gaz | 4,2 | 1,4 | Baisse de la TVA sur le gaz, baisse des accises, réduction des frais de système |
 | Prix de l’électricité | 10,7 | 3,6 | Baisse de la TVA sur l'électricité, baisse des accises, réduction des frais de système |
 | Total | 55,1 | 21,4 |  |
-<!-- /tableau -->
 
-Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
+- **Source** : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
+<!-- /tableau -->
 
 ### 1.2.4 Espagne
 
@@ -246,12 +231,9 @@ Les mesures retenues pour l’Espagne totalisent 20,6 Md€ en 2022 et 26,3 Md�
 La mesure de réduction d’impôt sur l’énergie est ventilée en fonction du mix énergétique.
 
 <!-- p. 12 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.12 Direction générale du Trésor -->
-
-### Tableau 4 : Montants pris en compte pour les chocs pour l’Espagne
 
 <!-- tableau id=p012-t083 pages=12 -->
-Tableau 4 : Montants pris en compte pour les chocs pour l’Espagne
+- **Titre** : Tableau 4 : Montants pris en compte pour les chocs pour l’Espagne
 
 | Catégorie | Montant total (Md€) › 2022 | Montant total (Md€) › 2023 | Mesures |
 | --- | --- | --- | --- |
@@ -261,9 +243,9 @@ Tableau 4 : Montants pris en compte pour les chocs pour l’Espagne
 | Prix du gaz | 5,6 | 3,8 | Réduction des impôts sur l'énergie, régulation des prix du gaz pour la production d'électricité |
 | Prix de l’électricité | 3,8 | 5,2 | Réduction des impôts sur l'énergie |
 | Total | 20,6 | 26,3 |  |
-<!-- /tableau -->
 
-Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
+- **Source** : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
+<!-- /tableau -->
 
 ### 1.2.5 Royaume-Uni
 
@@ -272,12 +254,9 @@ Les mesures prises en compte pour le Royaume-Uni s’élèvent à 55,6 Md£ en 2
 Les mesures de réduction de TVA sur les matériaux énergétiques et de plafonnement de prix pour les ménages et les entreprises sont ventilées en fonction du mix énergétique.
 
 <!-- p. 13 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.13 -->
-
-### Tableau 5 : Montants pris en compte pour les chocs pour le Royaume-Uni
 
 <!-- tableau id=p013-t083 pages=13 -->
-Tableau 5 : Montants pris en compte pour les chocs pour le Royaume-Uni
+- **Titre** : Tableau 5 : Montants pris en compte pour les chocs pour le Royaume-Uni
 
 | Catégorie | Montant total (Md£) › 2022 | Montant total (Md£) › 2023 | Mesures |
 | --- | --- | --- | --- |
@@ -287,9 +266,9 @@ Tableau 5 : Montants pris en compte pour les chocs pour le Royaume-Uni
 | Prix du gaz | 4,8 | 7,6 | Réduction de TVA sur les matériaux économisant de l'énergie, plafonnement des prix de l'énergie pour les ménages, plafonnement du prix de l'énergie pour les entreprises pour 6 mois |
 | Prix de l’électricité | 10,2 | 16,3 | Réduction de TVA sur les matériaux économisant de l'énergie, plafonnement des prix de l'énergie pour les ménages, plafonnement du prix de l'énergie pour les entreprises pour 6 mois |
 | Total | 55,6 | 52,6 |  |
-<!-- /tableau -->
 
-Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
+- **Source** : Sources nationales, calculs DG Trésor. Montant des mesures pérennes entre parenthèses.
+<!-- /tableau -->
 
 ## 1.3 Synthèse
 
@@ -298,7 +277,6 @@ Source : Sources nationales, calculs DG Trésor. Montant des mesures pérennes e
 Source : Sources nationales, calculs DG Trésor.
 
 <!-- p. 14 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.14 Direction générale du Trésor -->
 
 ### Graphique 2 : Répartition des mesures (cumul 2022-2023, en % des montants totaux des plans)
 
@@ -317,7 +295,6 @@ Pour chaque mesure analysée, six scénarios sont simulés : un scénario pour c
 L’ensemble des résultats présentés s’interprète comme l’écart en niveau par rapport au scénario contrefactuel sans choc c’est-à-dire sans les mesures budgétaires de lutte contre l’inflation, qui découle du cumul des chocs jusqu’à un horizon de moyen terme (2025). Les résultats sont présentés toutes choses égales par ailleurs, c’est-à-dire qu’ils étudient les effets de plans en Europe en supposant que le reste du monde ne prend pas de mesures.
 
 <!-- p. 15 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.15 -->
 
 ## Encadré 1 : Présentation générale du modèle Oxford Economics14
 
@@ -334,7 +311,6 @@ Par défaut, l’autorité monétaire suit une règle de Taylor standard dans la
 [^14]: 14 Cet encadré reprend « Évaluation de l’impact macroéconomique de la transition écologique : revue des modèles macro-environnementaux, usages et limites », Document de Travail n° 2022/2 de la Direction générale du Trésor. 15 Pour la France par exemple, le modèle distingue 19 secteurs d’activité : agriculture et sylviculture, industrie extractive, secteur manufacturier, utilities 1 (électricité, gaz, vapeur et air conditionné), utilities 2 (eau, gestion des déchets, assainissement), construction, distribution de services, services de transport et de stockage, services aux ménages (hôtellerie et restauration), services de communication, services financiers, immobilier, services professionnels, services administratifs, administration publique, éducation, santé, services culturels et créatifs, autres services. Le nombre de secteurs varie selon les pays.
 
 <!-- p. 16 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.16 Direction générale du Trésor -->
 
 ## 2.2 Canaux de transmission des effets domestiques et de débordement
 
@@ -351,7 +327,6 @@ Les effets de débordement du choc sur l’activité des économies partenaires 
 [^16]: 16 La variable de taux d’imposition sur le revenu des ménages (variable « Tax rate, income ») aurait également pu être choisie pour refléter un choc de soutien aux ménages. Calibrée pour le même montant des transferts aux ménages ex ante, elle aurait conduit à des effets légèrement plus forts : un choc ex ante sur les transferts aux ménages est en partie absorbé car le supplément de revenu est éventuellement imposable, ce qui n’est pas le cas lorsqu’on impacte directement le taux d’imposition sur le revenu. La variable de transferts aux ménages a été retenue afin de simplifier la lecture des résultats. 17 Oxford Economics s’inscrit dans un cadre keynésien à court terme (supposant une certaine rigidité des prix et une élasticité de l’offre) : une hausse des transferts se traduit par une hausse de la production sans impact majeur sur les prix. De plus, l’emploi est défini en fonction du PIB, avec une élasticité inférieure à 1. Face à un choc stimulant l’activité, l’emploi augmente relativement moins que le PIB, ce qui induit une hausse de la productivité apparente du travail à court terme. 18 Pour l’ensemble des chocs envisagés, le modèle Oxford Economics ne permet pas d’apprécier le rôle joué par la position de l’économie domestique et de l’économie partenaire dans le cycle économique sur l’impact domestique et les spillovers des mesures, bien que cela soit mis en lumière par la littérature académique (Auerbach et Gorodnichenko, 2013).
 
 <!-- p. 17 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.17 -->
 
 ### 2.2.2 Mesures de soutien aux entreprises
 
@@ -366,7 +341,6 @@ Les effets de débordement du choc sur le PIB et les prix à la consommation des
 [^19]: 19 La variable de taux d’imposition sur les profits (variable « Tax rate, corporate ») n’a pas été retenue pour simuler un choc assimilable à un soutien aux entreprises car ses effets sur l’économie tardent à se matérialiser et sont limités. Un choc sur cette variable affecte l’économie domestique via la cible d’investissement de long terme des entreprises (et soutient faiblement l’investissement à court terme) et via la valorisation des actions des entreprises (et soutient faiblement l’investissement et la consommation privée à court terme). La variable de subventions aux entreprises (variable « Subsidies paid by General Government ») a également été écartée car elle affecte le revenu des ménages (donc la consommation privée) mais n’influence pas directement les entreprises. La variable de taux de cotisation sociales acquittées par les employeurs (variable « Tax rate, payroll ») a donc été retenue pour refléter les mesures adoptées par les gouvernements. À noter qu’elle induit un soutien aux entreprises biaisé en faveur du facteur travail plutôt que des autres facteurs de production (capital et énergie). 20 Dans Oxford Economics, les coûts relatifs de l’industrie d’un pays sont déterminés par le ratio des coûts totaux unitaires (énergie et coûts salariaux unitaires) de l’industrie du pays rapportés aux coûts unitaires de l’industrie d’un panier de pays partenaires. Les pondérations retenues pour les pays partenaires sont données par leurs poids dans les importations de biens manufacturés du pays considéré.
 
 <!-- p. 18 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.18 Direction générale du Trésor -->
 
 ### 2.2.3 Mesures abaissant le prix de l’énergie : l’exemple du prix du gaz
 
@@ -381,7 +355,6 @@ Les effets domestiques du choc varient selon plusieurs caractéristiques propres
 [^21]: 21 La variable de taxe domestique sur le gaz (variable « Taxes on gas ») n’a pas été retenue pour effectuer le choc en raison de contraintes techniques liées au modèle Oxford Economics. À défaut, la variable de prix du gaz (variable « Gas price, before carbon tax ») a été préférée, bien qu’elle ne permette pas d’apprécier directement l’effet des mesures abaissant le prix du gaz sur les comptes publics. En d’autres termes, une baisse de la taxe domestique sur le gaz aurait été équivalente à un transfert de l’État en faveur des ménages et des entreprises domestiques et aurait pesé sur les finances publiques. Par opposition, une baisse du prix domestique du gaz est équivalente à un transfert des distributeurs d’énergie (qui n’existent pas dans le modèle) en faveur des ménages et entreprises domestiques et n’influence pas les finances publiques. 22 L’augmentation de la demande des ménages est à l’origine de pressions haussières sur les prix à la consommation. Elle est toutefois très modeste car une partie de la hausse du revenu réel des ménages entraîne une hausse de l’épargne.
 
 <!-- p. 19 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.19 -->
 
 Les effets de débordement du choc sur le PIB et les prix à la consommation des économies partenaires sont quasi-nuls et principalement influencés par deux facteurs : (i) l’élasticité du PIB au prix domestique du gaz dans l’économie expansionniste et (ii) leur perte de compétitivité relative qui détermine l’évolution de leurs exportations et importations en volume. Le rôle joué par le poids du pays expansionniste dans les exportations des pays partenaires européens n’influence pas les effets de débordement, en l’absence d’augmentation significative de la demande étrangère hors biens énergétiques. En revanche, les effets de débordement du choc sur les coûts relatifs de l’industrie sont positifs. En effet, la baisse des coûts de production dans un pays accroît mécaniquement les coûts de production relatifs de ses partenaires économiques23. Cette hausse des coûts de production relatifs des partenaires augmente avec le poids du pays considéré dans leurs importations de biens manufacturés,
 
@@ -398,16 +371,13 @@ En cumulé sur 2022-2023, la semi-élasticité de l’IPC aux paquets de mesures
 [^23]: 23 Dans Oxford Economics, les coûts relatifs de l’industrie d’un pays sont déterminés par le ratio des coûts totaux unitaires (énergie et coûts salariaux unitaires) de l’industrie du pays à un panier de pays partenaires. Les pondérations retenues pour les pays partenaires sont données par leurs poids dans les importations de biens manufacturés du pays considéré. 24 La semi-élasticité de l’indice des prix à la consommation aux mesures est donnée par l’écart en points de l’indice des prix domestiques suite à la mise en œuvre d’une mesure domestique (ou de tout le paquet budgétaire) en 2022 et en 2023, rapporté aux montants engagés pour cette mesure (ou tout le paquet budgétaire) en 2022 et en 2023 (en % du PIB 2022). 25 L’effet domestique des mesures destinées aux ménages en France n’intègre pas les effets de débordement des mesures ménages mises en œuvre par les voisins européens.
 
 <!-- p. 20 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.20 Direction générale du Trésor -->
 
 ### Graphique 3 : Plans de lutte contre l’inflation – effets sur l’IPC domestique (cumul 2022-2023, en pt)
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les résultats détaillés des effets par année sont donnés dans l’Annexe 2. Les spillovers enregistrés dans un pays concernent l’ensemble des mesures mises en œuvre dans l’ensemble de ses 4 partenaires européens. Le modèle ne permet pas de présenter la décomposition de l’effet sur l’IPC de la zone euro. Les mesures engagées pour l’agrégat zone euro sont celles mises en œuvre dans les quatre pays d’intérêt, rapportées au PIB de la zone dans son intégralité.
 
-### Tableau 6 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2023)
-
 <!-- tableau id=p020-t411 pages=20 -->
-Tableau 6 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2023)
+- **Titre** : Tableau 6 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2023)
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- |
@@ -417,17 +387,14 @@ Tableau 6 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC
 | Mesures gaz | −2,0 | −1,7 | −0,9 | −1,1 | −1,7 |
 | Mesures électricité | −3,0 | −1,4 | −2,3 | −1,6 | −1,4 |
 | Total des mesures engagées | −1,4 | −0,7 | −1,2 | −0,5 | −0,6 |
+
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
 <!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
-
 <!-- p. 21 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.21 -->
-
-### Tableau 7 : Plans de lutte contre l’inflation – Effets des paquets budgétaires totaux sur l’IPC (cumul 2022-2023, écart en pt)
 
 <!-- tableau id=p021-t095 pages=21 -->
-Tableau 7 : Plans de lutte contre l’inflation – Effets des paquets budgétaires totaux sur l’IPC (cumul 2022-2023, écart en pt)
+- **Titre** : Tableau 7 : Plans de lutte contre l’inflation – Effets des paquets budgétaires totaux sur l’IPC (cumul 2022-2023, écart en pt)
 
 |  | Effet sur l'IPC › Zone euro | Effet sur l'IPC › France | Effet sur l'IPC › Espagne | Effet sur l'IPC › Allemagne | Effet sur l'IPC › Italie | Effet sur l'IPC › UK |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -441,9 +408,9 @@ Tableau 7 : Plans de lutte contre l’inflation – Effets des paquets budgétai
 | › Individuel | − | −4,8 | −2,6 | −5,5 | −1,8 | −2,8 |
 | › Spillovers | − | 0,1 | 0,1 | 0,1 | 0,2 | 0,0 |
 | › Global | −3,0 | −4,7 | −2,5 | −5,3 | −1,7 | −2,8 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 3.
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 3.
+<!-- /tableau -->
 
 ### 3.1.2 Effets sur le PIB
 
@@ -454,14 +421,11 @@ Les plans européens de lutte contre l’inflation soutiennent aussi l’activit
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les résultats détaillés des effets par année sont donnés dans l’Annexe 2. Les spillovers enregistrés dans un pays concernent l’ensemble des mesures mises en œuvre dans l’ensemble de ses 4 partenaires européens. Les mesures engagées pour l’agrégat zone euro sont celles mises en œuvre dans les quatre pays d’intérêt, rapportées au PIB de la zone dans son intégralité.
 
 <!-- p. 22 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.22 Direction générale du Trésor -->
 
 Pris dans leur ensemble, les plans de lutte contre l’inflation affichent des multiplicateurs budgétaires positifs et inférieurs à 1 (cf. Tableau 8). En cumulé sur 2022-2023, les multiplicateurs budgétaires domestiques agrégés des paquets budgétaires26 sont compris entre 0,4 (Italie) et 0,7 (Allemagne, Royaume-Uni). En zone euro, le multiplicateur budgétaire domestique des mesures mises en œuvre chez les quatre principaux pays de la région s’élève à 0,6.
 
-### Tableau 8 : Plans de lutte contre l’inflation – multiplicateurs budgétaires domestiques des mesures individuelles et des paquets totaux de mesures (cumul 2022-2023)
-
 <!-- tableau id=p022-t179 pages=22 -->
-Tableau 8 : Plans de lutte contre l’inflation – multiplicateurs budgétaires domestiques des mesures individuelles et des paquets totaux de mesures (cumul 2022-2023)
+- **Titre** : Tableau 8 : Plans de lutte contre l’inflation – multiplicateurs budgétaires domestiques des mesures individuelles et des paquets totaux de mesures (cumul 2022-2023)
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni | Zone euro |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -471,9 +435,9 @@ Tableau 8 : Plans de lutte contre l’inflation – multiplicateurs budgétaires
 | Mesures gaz | 0,6 | 0,7 | 0,2 | 0,4 | 0,8 | 0,5 |
 | Mesures électricité | 0,9 | 0,6 | 0,6 | 0,6 | 0,7 | 0,7 |
 | Total des mesures engagées | 0,7 | 0,5 | 0,5 | 0,4 | 0,7 | 0,6 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+<!-- /tableau -->
 
 Les multiplicateurs budgétaires agrégés domestiques des plans de lutte contre l’inflation varient d’un pays à l’autre en fonction (i) du mix des paquets budgétaires (cf. Section 1) et (ii) des multiplicateurs budgétaires domestiques associés à chaque type de mesure prise isolément. L’Allemagne et le Royaume-Uni affichent des multiplicateurs budgétaires agrégés plus élevés car ils ont privilégié les mesures destinées aux ménages et celles qui abaissent le prix du gaz, dont les effets sur l’activité sont les plus importants dans ces pays. L’Italie affiche quant à elle le multiplicateur le plus faible car elle a favorisé les mesures destinées aux entreprises, dont les effets sont relativement faibles à court terme et tardent à se diffuser dans le modèle Oxford Economics (cf. Section 2.2). La France et l’Espagne se situent entre les deux cas extrêmes, étant donné le ciblage plus adapté de leur paquet budgétaire.
 
@@ -482,7 +446,6 @@ Dans l’ensemble, le PIB est principalement soutenu par l’effet domestique de
 [^26]: 26 Le multiplicateur budgétaire agrégé domestique du plan de lutte contre l’inflation en France représente l’ensemble des gains domestiques (en pt de PIB) entraînés par les 5 types de mesures françaises en 2022 et en 2023 (soit les points rouges dans le Graphique 4 moins les spillovers, ou les valeurs en rouge dans le Tableau 10), rapporté à la somme des montants engagés pour ces 5 types de mesures en 2022 et en 2023 (en % du PIB 2022). En zone euro, le multiplicateur budgétaire agrégé domestique intègre uniquement la somme des effets domestiques enregistrés dans les quatre grands pays de la zone monétaire, et exclut donc les spillovers. Les multiplicateurs dépendent notamment de la période sur laquelle ils sont calculés. 27 L’effet domestique des mesures destinées aux ménages en France n’intègre pas les effets de débordement des mesures ménages mises en œuvre par les voisins européens.
 
 <!-- p. 23 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.23 -->
 
 Le PIB des grands pays européens est aussi soutenu par les effets de débordement des mesures mises en œuvre chez leurs voisins en 2022-2023, estimés entre 0,2 pt (Royaume-Uni) et 0,6 pt (Allemagne). Les spillovers représentent jusqu’à 0,6 pt dans la zone euro, soit 27 % des effets totaux enregistrés par la région28 et agrègent (i) les effets de débordement entre grands pays européens dont nous avons modélisé les plans de lutte contre l’inflation et (ii) les répercussions sur les autres pays de la zone euro, dont nous n’avons pas modélisé les mesures domestiques de lutte contre l’inflation. Ces effets de débordement sont principalement le fait des mesures destinées aux ménages (cf. Graphique 5). L’Allemagne et la France ont davantage bénéficié des mesures mises en œuvre par leurs voisins que l’Espagne, l’Italie et le Royaume-Uni car elles pèsent davantage dans les exportations de leurs partenaires commerciaux européens (cf. Tableau 9).
 
@@ -493,12 +456,9 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : En cumulé sur 
 [^28]: 28 L’effet agrégé total des plans de lutte contre l’inflation en France représente l’ensemble des gains domestiques (en pt de PIB) entraînés par les 5 types de mesures françaises en 2022 et en 2023, ainsi que les gains suscités par les mesures mises en œuvre chez les partenaires (en % du PIB 2022). Les effets totaux sont représentés par les points rouges dans le Graphique 4. En zone euro, le multiplicateur budgétaire agrégé domestique intègre la somme des effets domestiques dans les quatre grands pays de la zone monétaire, ainsi que les spillovers.
 
 <!-- p. 24 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.24 Direction générale du Trésor -->
-
-### Tableau 9 : Plans de lutte contre l’inflation – Effets des paquets budgétaires globaux sur le PIB (cumul 2022-2023, écart en pt)
 
 <!-- tableau id=p024-t095 pages=24 -->
-Tableau 9 : Plans de lutte contre l’inflation – Effets des paquets budgétaires globaux sur le PIB (cumul 2022-2023, écart en pt)
+- **Titre** : Tableau 9 : Plans de lutte contre l’inflation – Effets des paquets budgétaires globaux sur le PIB (cumul 2022-2023, écart en pt)
 
 |  | Effet sur le PIB › Zone euro | Effet sur le PIB › France | Effet sur le PIB › Espagne | Effet sur le PIB › Allemagne | Effet sur le PIB › Italie | Effet sur le PIB › UK |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -512,9 +472,9 @@ Tableau 9 : Plans de lutte contre l’inflation – Effets des paquets budgétai
 | › Individuel | - | 2,0 | 1,8 | 2,7 | 1,7 | 2,9 |
 | › Spillovers | - | 0,5 | 0,4 | 0,6 | 0,3 | 0,2 |
 | › Global | 2,2 | 2,5 | 2,2 | 3,2 | 2,0 | 3,1 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 4.
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 4.
+<!-- /tableau -->
 
 ### 3.1.3 Effets sur la compétitivité
 
@@ -525,16 +485,13 @@ Individuellement, chaque plan national de lutte contre l’inflation contribue �
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les résultats détaillés des effets par année sont donnés dans l’Annexe 2. Les spillovers enregistrés dans un pays concernent l’ensemble des mesures mises en œuvre dans l’ensemble de ses 4 partenaires européens.
 
 <!-- p. 25 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.25 -->
 
 En cumulé sur 2022-2023, la semi-élasticité des coûts relatifs de l’industrie aux paquets de mesures29 est comprise entre −1,6 (Royaume-Uni) et −2,5 (France) (cf. Tableau 10). Elle varie d’un pays à l’autre en fonction (i) du mix des paquets budgétaires (cf. Section 1) et (ii) des semi-élasticités associées à chaque type de mesure prise isolément. Dans les cinq pays étudiés, les mesures de prix énergétiques et les mesures destinées aux entreprises tirent fortement les coûts de production à la baisse. La France affiche une semi-élasticité plus élevée car elle privilégie les mesures abaissant le prix de l’électricité, qui pèse le plus dans le mix énergétique des entreprises et ce davantage que dans les autres pays européens (cf. annexe 1), et dont les effets sur les coûts relatifs de l’industrie sont les plus importants.
 
 La mise en œuvre simultanée des mesures de soutien dans les grands pays européens contribue toutefois à modérer l’amélioration de la compétitivité relative des pays qui les mettent en œuvre. En effet, bien que chaque pays mette en œuvre des mesures réduisant ses coûts de production vis-à-vis de ses partenaires commerciaux, l’amélioration de sa compétitivité relative est neutralisée pour peu que ses principaux partenaires commerciaux aient pris des mesures aux effets comparables. Les spillovers des paquets budgétaires modèrent donc la baisse des coûts relatifs de l’industrie, de 1,4 pt (Allemagne) à 2,7 pts (Espagne), et leur ampleur varie selon la taille des paquets budgétaires des voisins ainsi que les mix de mesures – avec un effet particulièrement prononcé pour les mesures abaissant les prix de l’énergie (cf. Graphique 7). La compétitivité de l’Allemagne a été la moins pénalisée par les mesures mises en œuvre chez ses voisins, car ses partenaires européens (qui ont mise en œuvre des plans de lutte contre l’inflation) pèsent moins dans ses relations commerciales qu’il ne pèse dans les leurs (cf. Tableau 11) et ont mis en œuvre des plans de lutte contre l’inflation moins importants. L’Espagne a quant à elle davantage pâti des mesures de ses voisins.
 
-### Tableau 10 : Plans de lutte contre l’inflation – semi-élasticités des coûts relatifs de l’industrie aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2023)
-
 <!-- tableau id=p025-t435 pages=25 -->
-Tableau 10 : Plans de lutte contre l’inflation – semi-élasticités des coûts relatifs de l’industrie aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2023)
+- **Titre** : Tableau 10 : Plans de lutte contre l’inflation – semi-élasticités des coûts relatifs de l’industrie aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2023)
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- |
@@ -544,23 +501,20 @@ Tableau 10 : Plans de lutte contre l’inflation – semi-élasticités des coû
 | Mesures gaz | −2,6 | −3,2 | −1,7 | −2,2 | −3,8 |
 | Mesures électricité | −3,8 | −2,7 | −4,2 | −3,1 | −3,3 |
 | Total des mesures engagées | −2,0 | −1,7 | −2,5 | −1,8 | −1,6 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+<!-- /tableau -->
 
 [^29]: 29 La semi-élasticité des coûts relatifs de l’industrie aux mesures est donnée par l’écart en pt de l’indice des coûts relatifs de l’industrie (coûts totaux industriels domestiques rapportés aux coûts totaux industriels des partenaires commerciaux) suite à la mise en œuvre d’une mesure domestique (ou de tout le paquet budgétaire domestique) en 2022 et en 2023, rapporté aux montants engagés pour cette mesure (ou tout le paquet budgétaire) en 2022 et en 2023 (en % du PIB 2022).
 
 <!-- p. 26 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.26 Direction générale du Trésor -->
 
 ### Graphique 7 : Plans de lutte contre l’inflation – effet de débordement des voisins européens sur les coûts relatifs de l’industrie (cumul 2022-2023)
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : En cumulé sur 2022-2023, les coûts relatifs de l’industrie de la France augmentent de 2,2 pts sous l’effet de l’ensemble des mesures mises en œuvre par les quatre autres grands pays européens, ce qui traduit une baisse de compétitivité relative. Les mesures abaissant le prix de l’électricité des partenaires européens ont dégradé les coûts relatifs de l’industrie de la France de 1,1 pt. Les résultats détaillés des effets par année sont donnés dans l’Annexe 2.
 
-### Tableau 11 : Plans de lutte contre l’inflation – Effets des paquets budgétaires globaux sur les coûts relatifs de l’industrie (cumul 2022-2023, écart en pt)
-
 <!-- tableau id=p026-t401 pages=26 -->
-Tableau 11 : Plans de lutte contre l’inflation – Effets des paquets budgétaires globaux sur les coûts relatifs de l’industrie (cumul 2022-2023, écart en pt)
+- **Titre** : Tableau 11 : Plans de lutte contre l’inflation – Effets des paquets budgétaires globaux sur les coûts relatifs de l’industrie (cumul 2022-2023, écart en pt)
 
 |  | Effet sur les coûts relatifs de l’industrie › France | Effet sur les coûts relatifs de l’industrie › Espagne | Effet sur les coûts relatifs de l’industrie › Allemagne | Effet sur les coûts relatifs de l’industrie › Italie | Effet sur les coûts relatifs de l’industrie › UK |
 | --- | --- | --- | --- | --- | --- |
@@ -574,9 +528,9 @@ Tableau 11 : Plans de lutte contre l’inflation – Effets des paquets budgéta
 | › Individuel | −9,7 | −6,2 | −7,6 | −7,4 | −7,0 |
 | › Spillovers | 2,2 | 2,7 | 1,4 | 2,0 | 1,5 |
 | › Global | −7,5 | −3,4 | −6,1 | −5,4 | −5,5 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 6.
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs reportées dans les lignes « effet total » et « effet spillovers » correspondent aux points rouges et aux rectangles verts du Graphique 6.
+<!-- /tableau -->
 
 ## 3.2 Effets en 2022-2025
 
@@ -585,7 +539,6 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les valeurs rep
 À moyen terme, les effets des paquets budgétaires sur l’indice des prix des grands pays européens s’atténuent significativement. En cumulé sur 2022-2025, ils induisent une baisse de l’IPC comprise entre −0,9 pt (Italie) et −5,6 pts (Allemagne) (cf. Graphique 8). Ces estimations suggèrent des semi-élasticités des indices de prix à la consommation comprises entre −0,4 (Italie) et −1,1 (Allemagne) (cf. Tableau 12). À partir de 2024, l’hypothèse de retrait de l’intégralité des mesures sur les prix énergétiques induit une augmentation de l’IPC dans les pays concernés par rapport au contrefactuel sans mesures budgétaires, car les consommateurs et entreprises seront de nouveau confrontés à des prix domestiques énergétiques plus élevés30.
 
 <!-- p. 27 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.27 -->
 
 ### Graphique 8. Plans de lutte contre l’inflation – effets sur l’IPC domestique (cumul 2022-2025, en pt)
 
@@ -593,10 +546,8 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les résultats 
 
 Les conséquences d’un arrêt des mesures gouvernementales sur les prix de l’énergie dépendront du niveau des prix énergétiques domestiques (hors subventions) qui prévaudra en 202431,32. Cet effet sera d’autant plus fort que les prix de marché de l’énergie seront élevés par rapport à leur niveau de l’automne 2021, en particulier ceux de l’électricité pour lesquels la France a engagé des montants significatifs. Si la situation prévalant sur le marché de l’électricité et les autres marchés énergétiques s’est en partie normalisée début 2024, un retour des prix énergétiques à un niveau élevé ne peut être exclu.
 
-### Tableau 12 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2025)
-
 <!-- tableau id=p027-t506 pages=27 -->
-Tableau 12 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2025)
+- **Titre** : Tableau 12 : Plans de lutte contre l’inflation – semi-élasticité de l’IPC aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2025)
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- |
@@ -606,14 +557,13 @@ Tableau 12 : Plans de lutte contre l’inflation – semi-élasticité de l’IP
 | Mesures gaz | −1,6 | −2,1 | −0,8 | −1,0 | −1,6 |
 | Mesures électricité | −2,7 | −1,8 | −1,9 | −1,4 | −1,4 |
 | Total des mesures engagées | −1,1 | −0,8 | −0,7 | −0,4 | −0,5 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+<!-- /tableau -->
 
 [^30]: 30 Cet effet est sensible au scénario contrefactuel retenu et au niveau de subventions gouvernementales sur les prix énergétiques. D’après nos scénarios de mesures, les mesures énergétiques ont réduit les prix énergétiques en 2022 et 2023 à des niveaux inférieurs aux prévisions de leur niveau pour 2024 et 2025 dans le contrefactuel sans mesure. Le retrait des mesures en 2024 induit donc une hausse des prix positive de 2023 à 2024. 31 L’arrêt ou la réduction des mesures à partir de 2024 est précisé dans la section 1. Les mesures pérennes conservées à partir de 2024 sont données dans les tableaux 1 à 5 entre parenthèses. 32 En février 2024, le prix de l’électricité atteint en moyenne 57 €/MWh en France, contre 40 €/MWh en moyenne en 2019. Le prix spot du gaz européen (TTF néerlandais) atteint 26 €/MWh en moyenne en février 2024, contre 15 €/MWh en moyenne en 2019 et, 73 €/MWh en moyenne aux troisième et quatrième trimestres 2021.
 
 <!-- p. 28 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.28 Direction générale du Trésor -->
 
 ### 3.2.2 Effets sur le PIB
 
@@ -623,10 +573,8 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers 
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les résultats détaillés des effets par année sont donnés dans l’Annexe 2. Les spillovers enregistrés dans un pays concernent l’ensemble des mesures mises en œuvre dans l’ensemble de ses 4 partenaires européens. Les mesures engagées pour l’agrégat zone euro sont celles mises en œuvre dans les quatre pays d’intérêt, rapportées au PIB de la zone dans son intégralité.
 
-### Tableau 13 : Plans de lutte contre l’inflation – multiplicateurs budgétaires domestiques des mesures individuelles et des paquets totaux de mesures (cumul 2022-2025)
-
 <!-- tableau id=p028-t519 pages=28 -->
-Tableau 13 : Plans de lutte contre l’inflation – multiplicateurs budgétaires domestiques des mesures individuelles et des paquets totaux de mesures (cumul 2022-2025)
+- **Titre** : Tableau 13 : Plans de lutte contre l’inflation – multiplicateurs budgétaires domestiques des mesures individuelles et des paquets totaux de mesures (cumul 2022-2025)
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni | ZE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -636,14 +584,13 @@ Tableau 13 : Plans de lutte contre l’inflation – multiplicateurs budgétaire
 | Mesures gaz | 0,3 | 0,3 | 0,1 | 0,2 | 0,5 | 0,3 |
 | Mesures électricité | 0,6 | 0,2 | 0,3 | 0,3 | 0,4 | 0,5 |
 | Total des mesures engagées | 0,5 | 0,2 | 0,3 | 0,2 | 0,4 | 0,3 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+<!-- /tableau -->
 
 [^33]: 33 La réaction du PIB à l’arrêt des mesures est d’autant plus forte en 2024 que la majorité des mesures sont réduites à 0 à partir du T1 2024. Pour des montants équivalents des mesures en 2022 et 2023, une réduction plus graduelle des décaissements atténuerait la baisse du PIB en 2024, d’après le modèle Oxford Economics. Une telle option pourrait être privilégiée dans l’optique de modérer les fluctuations du PIB face aux chocs.
 
 <!-- p. 29 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.29 -->
 
 ### 3.2.3 Effets sur la compétitivité
 
@@ -653,10 +600,8 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les spillovers 
 
 Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les résultats détaillés des effets par année sont donnés dans l’Annexe 2. Les spillovers enregistrés dans un pays concernent l’ensemble des mesures mises en œuvre dans l’ensemble de ses 4 partenaires européens.
 
-### Tableau 14 : Plans de lutte contre l’inflation – semi-élasticité des coûts relatifs de l’industrie aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2025)
-
 <!-- tableau id=p029-t486 pages=29 -->
-Tableau 14 : Plans de lutte contre l’inflation – semi-élasticité des coûts relatifs de l’industrie aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2025)
+- **Titre** : Tableau 14 : Plans de lutte contre l’inflation – semi-élasticité des coûts relatifs de l’industrie aux mesures individuelles et aux paquets totaux de mesures (cumul 2022-2025)
 
 |  | Allemagne | Espagne | France | Italie | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- |
@@ -666,14 +611,13 @@ Tableau 14 : Plans de lutte contre l’inflation – semi-élasticité des coût
 | Mesures gaz | −2,0 | −3,3 | −1,6 | −2,0 | −3,5 |
 | Mesures électricité | −3,2 | −2,8 | −3,7 | −2,8 | −3,1 |
 | Total des mesures engagées | −1,6 | −1,7 | −1,7 | −1,7 | −1,3 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : les spillovers ne sont pas pris en considération dans le calcul des semi-élasticités. Le Royaume-Uni ne met pas en œuvre de mesures de soutien aux entreprises en dehors de celles jouant sur les prix de l’énergie, d’après notre taxonomie des mesures (cf. Section 1).
+<!-- /tableau -->
 
 Les résultats présentés avec le modèle Oxford Economics ne permettent pas de capter l’effet d’annonce d’un arrêt des mesures dès 2024. La prise en compte des anticipations des agents vis-à-vis des annonces gouvernementales modérerait vraisemblablement l’effet cumulé des mesures à court terme et accroîtrait leur effet cumulé à moyen terme sur les variables d’intérêt (IPC, PIB et compétitivité), par rapport aux résultats affichés d’Oxford Economics. Au moment de la rédaction de cette étude (septembre 2023), les gouvernements des pays étudiés n’avaient pas annoncé reconduire en 2024 les mesures mises en œuvre pour lutter contre l’inflation. Par effet d’anticipation, ces annonces sont susceptibles d’inciter les agents économiques à modifier leur comportement dès le court terme pour lisser leur consommation intertemporelle et atténuer le coût économique anticipé de l’arrêt des mesures de soutien, en particulier la hausse des prix de l’énergie. Une telle modification du comportement des agents pourrait par exemple se traduire par une hausse de l’épargne de précaution des ménages ou une reconstitution des stocks avant l’arrêt des mesures, ce qui conduirait à une baisse de l’effet des mesures en cumulé sur 2022-2023 mais à une hausse de leur effet sur 2022-2025 par rapport aux résultats affichés par Oxford Economics. Le modèle Oxford Economics ne permet toutefois pas de capturer de tels effets, car il repose sur l’hypothèse d’anticipations adaptatives des agents (i.e. les agents fondent leur opinion uniquement sur l’évolution passée des variables économiques).
 
 <!-- p. 30 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.30 Direction générale du Trésor -->
 
 ## Encadré 2 : Variante au scénario central – Ciblage des ménages modestes
 
@@ -692,12 +636,9 @@ Cet encadré présente une variante au scénario central, dans laquelle nous sup
 [^34]: 34 Dans le cadre des plans de lutte contre l’inflation, un ciblage visant à protéger les ménages les plus vulnérables à la hausse des prix énergétiques devrait probablement reposer sur d’autres déterminants que le revenu (produits énergétiques consommés, mode de transport pour aller au travail, etc.). 35 Le Royaume-Uni n’est pas concerné par le ciblage des mesures dans cette variante, faute de données homogènes et comparables avec les autres pays. 36 Un scénario reprenant des estimations de propension marginale à consommer des ménages les plus modestes d’Ampudia et al. (2018) est également présenté dans le tableau 15 (κ réaliste). La valeur de l’élasticité obtenue à partir des estimations d’Ampudia et al. étant très sensible à quelques paramètres-clefs (propension marginale à consommer des bas salaire notamment), une élasticité plus forte a été retenue dans les circonstances actuelles. La Covid-19 puis la guerre en Ukraine peuvent justifier de propensions marginales à consommer plus élevées au bas de la distribution du fait d’une masse plus élevée d’agents financièrement contraints, et simultanément d’une hausse de l’épargne de précaution dans le haut de la distribution (chez les agents non-financièrement contraints). Cf. Ampudia, Miguel,Cooper, Russell, Le Blanc, Julia et Zhu, Guozhong (2018), “Mpc Heterogeneity in Europe: Sources and Policy Implications”, NBER Working Paper No. w25082.
 
 <!-- p. 31 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.31 -->
-
-### Tableau 15 : Paramètres du recalibrage du choc sur la consommation agrégée des ménages suite au ciblage des mesures de soutien au revenu
 
 <!-- tableau id=p031-t122 pages=31 -->
-Tableau 15 : Paramètres du recalibrage du choc sur la consommation agrégée des ménages suite au ciblage des mesures de soutien au revenu
+- **Titre** : Tableau 15 : Paramètres du recalibrage du choc sur la consommation agrégée des ménages suite au ciblage des mesures de soutien au revenu
 
 |  | France | Espagne | Allemagne | Italie |
 | --- | --- | --- | --- | --- |
@@ -707,9 +648,9 @@ Tableau 15 : Paramètres du recalibrage du choc sur la consommation agrégée de
 | Part du revenu des ménages du premier quartile dans le revenu total en 2019 (%) | 12,1 | 9,4 | 10,8 | 9,4 |
 | κ réaliste | 4,1 | 2,4 | 3,0 | 3,9 |
 | κ maximaliste | 11,7 | 7,5 | 10,0 | 7,4 |
-<!-- /tableau -->
 
-Source : Eurostat, Ampudia et al. (2018), Calculs DG Trésor. Note de lecture : Le paramètre κ traduit la sensibilité de la consommation agrégée à la distribution des revenus et s’interprète de la manière suivante : si les revenus des ménages les plus modestes en France dans Oxford Economics (à forte propension marginale à consommer, ou PMC) augmentent de 1 % de plus que les autres (à faible PMC en moyenne), alors la consommation agrégée est sous-estimée de 4,1 % (alternativement 11,7 %) sous l’hypothèse que la PMC des ménages modestes soit de 0,52 (alternativement 1). Pour la variante présentée, le κ maximaliste a été retenu pour recalibrer le choc sur la consommation privée.
+- **Source** : Eurostat, Ampudia et al. (2018), Calculs DG Trésor. Note de lecture : Le paramètre κ traduit la sensibilité de la consommation agrégée à la distribution des revenus et s’interprète de la manière suivante : si les revenus des ménages les plus modestes en France dans Oxford Economics (à forte propension marginale à consommer, ou PMC) augmentent de 1 % de plus que les autres (à faible PMC en moyenne), alors la consommation agrégée est sous-estimée de 4,1 % (alternativement 11,7 %) sous l’hypothèse que la PMC des ménages modestes soit de 0,52 (alternativement 1). Pour la variante présentée, le κ maximaliste a été retenu pour recalibrer le choc sur la consommation privée.
+<!-- /tableau -->
 
 ### Résultats qualitatifs :
 
@@ -724,7 +665,6 @@ Plusieurs raisons invitent à interpréter les résultats obtenus avec prudence.
 Le champ des mesures retenues et la taxonomie reposent sur des hypothèses parfois simplistes qui réduisent la portée de l’analyse et occultent l’hétérogénéité des mesures qui ont pu être mises en œuvre. Tout d’abord, le chiffrage des mesures repose sur les annonces faites par les autorités, si bien que les estimations peuvent être considérées comme des majorants pour certaines mesures. De surcroît, trois caractéristiques du modèle Oxford Economics ont contraint la ventilation des mesures. Premièrement, si le modèle permet de distinguer les mesures visant à soutenir les ménages de celles visant à soutenir les entreprises, il ne permet pas d’affiner les résultats en fonction de différentes catégories de ménages (notamment selon leur niveau de revenu)37 ou d’entreprises (notamment selon leur taille ou leur secteur d’activité)38. Deuxièmement, si le modèle distingue les différents prix domestiques des produits énergétiques présents dans le mix énergétique des pays, il n’est pas possible de les différencier dans les fonctions de consommation des ménages et de production des entreprises car il n’y a qu’un seul prix agrégé domestique de l’énergie qui les influence et ce prix agrégé de l’énergie est identique pour les consommateurs et les producteurs. Cela contraint donc les possibilités de substitution entre énergies pour les agents face à des chocs différenciés des prix de l’énergie. De surcroît, les prix domestiques de l’énergie d’une économie européenne dépendent des cours internationaux de l’énergie mais sont indépendants des prix domestiques fixés chez ses partenaires, ce qui constitue une représentation excessivement simplifiée des marchés du gaz et surtout de l’électricité en Europe susceptible de minorer les effets de spillovers des mesures abaissant le prix des énergies. Troisièmement, l’exclusion des programmes de prêts garantis, de participations en fonds propres de l’État et des mesures de taxes sur les surprofits des entreprises du secteur de l’énergie réduit la portée de l’analyse des paquets budgétaires de lutte contre l’inflation. Ces limites renvoient aux limites des modèles macroéconomiques, comme le ciblage des ménages modestes dont la propension à consommer est supérieur à la moyenne (cf. Encadré 2), qui ne reproduisent pas certains mécanismes nécessaires pour étudier plus finement les implications macroéconomiques des plans de lutte contre l’inflation39.
 
 <!-- p. 32 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.32 Direction générale du Trésor -->
 
 Le scénario contrefactuel sans choc à partir duquel ont été calibrés les plans de lutte contre l’inflation est celui de février 2022 si bien qu’il ne peut pas être interprété directement. Ce scénario comprend l’ensemble de l’information économique connue à cette date ainsi que les prévisions d’Oxford Economics à partir du T1 202240. Ce scénario n’intègre pas encore les mesures budgétaires mises en œuvre à partir du T1 2022 par les gouvernements européens, qui sont simulées dans le scénario central. Il n’intègre pas non plus les évolutions de variables économiques qui ont effectivement eu lieu en 2022 (e.g. profil des prix énergétiques, inflation, croissance économique, etc.), mais il intègre des prévisions de variables économiques produites par les économistes d’Oxford Economics en février 2022. Si ce contrefactuel affiche en 2022 des trajectoires haussières de prix énergétiques et de prix à la consommation dans l’ensemble des pays étudiés, ces trajectoires sont moins haussières que ce que les pays ont réellement enregistré en 2022. La comparaison du scénario central au contrefactuel sans choc permet donc d’apprécier l’effet des mesures budgétaires européennes uniquement. En revanche, elle ne reflète pas intégralement l’effet de la détérioration de la conjoncture (hausse des prix énergétiques et des prix à la consommation, ralentissement de l’activité, etc.).
 
@@ -733,7 +673,6 @@ La modélisation retenue fait l’hypothèse d’absence de réaction à court t
 [^37]: 37 En l’absence d’une fonction de consommation distincte selon la position des ménages dans la distribution des revenus, le modèle est susceptible de sous-estimer les mesures qui ciblent davantage les ménages les plus modestes, dont la propension marginale à consommer est relativement élevée. Il est donc nécessaire d’effectuer un choc supplémentaire sur la consommation pour raffiner les résultats en fonction du ciblage des mesures (cf. Encadré 2). 38 En dépit de son caractère multi-sectoriel, Oxford Economics ne permet pas d’apprécier l’impact des chocs sur les chaînes de valeur car les secteurs d’activité ne sont pas reliés les uns aux autres par leurs consommations intermédiaires. 39 Cf. « Évaluation de l’impact macroéconomique de la transition écologique : revue des modèles macro-environnementaux, usages et limites », Document de Travail n° 2022/2 de la Direction générale du Trésor. 40 La France et l’Italie avaient déjà mis en œuvre certaines mesures de soutien dès le T4 2021, pour 0,2 pt et 0,3 pt de PIB de 2021 respectivement. Ces mesures n’ont pas été intégrées à l’analyse.
 
 <!-- p. 33 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.33 -->
 
 L’analyse des plans de lutte contre l’inflation porte sur leurs conséquences macroéconomiques et leurs effets de débordement internationaux (ou « spillovers ») mais pas sur leurs conséquences budgétaires pour les États qui les mettent en œuvre. En effet, l’étude porte essentiellement sur trois variables macroéconomiques clés : le PIB, le niveau de l’indice des prix à la consommation (IPC) et les coûts relatifs de l’industrie – une mesure de la compétitivité des économies. Les conséquences des mesures sur les variables budgétaires des États ne sont pas affichées faute d’une maturité suffisante du modèle Oxford Economics sur cet aspect des économies41. A fortiori, les mesures budgétaires sont étudiées sans contrepartie budgétaire. Néanmoins, le financement de telles mesures par le biais d’une hausse de l’endettement des souverains, d’une hausse de l’imposition ou d’une baisse de dépenses publiques apporterait des estimations différentes des résultats présentés dans ce document de travail.
 
@@ -742,7 +681,6 @@ L’interprétation des variables du scénario central construit à partir de no
 [^41]: 41 À titre illustratif, l’absence de règle budgétaire dans Oxford Economics peut conduire à un impact exponentiel de mesures budgétaires pérennes ayant un impact sur le solde public, faute d’ajustement automatique d’autres variables budgétaires pour garantir le respect de la contrainte budgétaire intertemporelle du gouvernement. Cette hypothèse forte présente l’intérêt de pouvoir isoler l’effet de mesures évaluées, de l’effet des variations fiscales automatiques prévues pour en assurer le financement, ce qui facilite l’interprétation des résultats. Elle est toutefois susceptible de conduire à des résultats aberrants à moyen terme.
 
 <!-- p. 34 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.34 Direction générale du Trésor -->
 
 # Conclusion
 
@@ -759,7 +697,6 @@ Les plans de lutte contre l’inflation ont également contribué à soutenir la
 Les estimations quantitatives sont à interpréter avec prudence. Les chiffrages des mesures sont incertains étant donné l’absence d’informations exhaustives sur les décaissements des mesures qui a conduit à retenir les montants annoncés par les gouvernements. A fortiori, l’évolution future des prix demeure très incertaine et influencera l’effet à moyen terme des plans de lutte contre l’inflation.
 
 <!-- p. 35 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.35 -->
 
 # Annexe 1 : Calibrage des chocs énergétiques après taxes dans Oxford Economics
 
@@ -796,12 +733,9 @@ Avec cette construction de l’équation du prix agrégé de l’énergie, nous 
 [^42]: 42 La fixation du prix de l’électricité dans Oxford Economics ne reflète pas le prix de gros de l’électricité en vigueur, qui est déterminé par les coûts de la dernière centrale appelée pour assurer l’équilibre entre l’offre et la demande.
 
 <!-- p. 36 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.36 Direction générale du Trésor -->
-
-### Tableau 16 : Mix énergétique apparent des grands pays européens en 2019 (% du total de l’énergie consommée par les ménages et les entreprises)
 
 <!-- tableau id=p036-t094 pages=36 -->
-Tableau 16 : Mix énergétique apparent des grands pays européens en 2019 (% du total de l’énergie consommée par les ménages et les entreprises)
+- **Titre** : Tableau 16 : Mix énergétique apparent des grands pays européens en 2019 (% du total de l’énergie consommée par les ménages et les entreprises)
 
 |  | Mix énergétique de vente en volume (%) › Gaz* | Mix énergétique de vente en volume (%) › Pétrole* | Mix énergétique de vente en volume (%) › Charbon | Mix énergétique de vente en volume (%) › Électricité |
 | --- | --- | --- | --- | --- |
@@ -810,14 +744,12 @@ Tableau 16 : Mix énergétique apparent des grands pays européens en 2019 (% du
 | Allemagne | 18 | 30 | 4 | 49 |
 | Italie | 20 | 29 | 1 | 51 |
 | UK | 21 | 32 | 2 | 45 |
+
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : Les mix énergétiques sont relatifs à la consommation des ménages et des entreprises de chaque pays. *Consommation hors production d’électricité.
 <!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : Les mix énergétiques sont relatifs à la consommation des ménages et des entreprises de chaque pays. *Consommation hors production d’électricité.
-
-### Tableau 17 : Mix électrique apparent des grands pays européens en 2019 (% du total de l’électricité produite)
-
 <!-- tableau id=p036-t315 pages=36 -->
-Tableau 17 : Mix électrique apparent des grands pays européens en 2019 (% du total de l’électricité produite)
+- **Titre** : Tableau 17 : Mix électrique apparent des grands pays européens en 2019 (% du total de l’électricité produite)
 
 |  | Production électrique en volume (%) › Gaz | Production électrique en volume (%) › Pétrole | Production électrique en volume (%) › Charbon | Production électrique en volume (%) › Renouvelable | Production électrique en volume (%) › Nucléaire |
 | --- | --- | --- | --- | --- | --- |
@@ -826,9 +758,9 @@ Tableau 17 : Mix électrique apparent des grands pays européens en 2019 (% du t
 | Allemagne | 15 | 1 | 30 | 41 | 12 |
 | Italie | 49 | 3 | 7 | 41 | 0 |
 | UK | 41 | 0 | 2 | 39 | 17 |
-<!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor.
+- **Source** : Oxford Economics, Calculs DG Trésor.
+<!-- /tableau -->
 
 Néanmoins, le prix agrégé de l’énergie est un indice de prix construit de telle sorte qu’il soit basé à 100 en 2019, et son calcul est obtenu par la transformation des prix énergétiques en base 100 en 2019. Cette transformation statistique entraîne une distorsion de l’effet des prix énergétiques sur le prix agrégé de l’énergie car nous assistons à une évolution des prix énergétiques relatifs dans le temps. Les chocs de prix énergétiques sont donc calibrés de manière à ce qu’ils ne reflètent pas l’évolution de la structure des prix dans le temps en trois étapes :
 
@@ -839,7 +771,6 @@ Néanmoins, le prix agrégé de l’énergie est un indice de prix construit de 
 (3) Simulation du choc de prix agrégé de l’énergie récupéré en (2).
 
 <!-- p. 37 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.37 -->
 
 # Annexe 2 : Effets détaillés des paquets budgétaires
 
@@ -874,12 +805,11 @@ Néanmoins, le prix agrégé de l’énergie est un indice de prix construit de 
 | › (4) Mesures gaz | 0,1 | 0,6 | 0,3 | 0,3 | 0,4 | 0,2 | 0,1 | 0,4 | 0,0 | 0,1 | 0,5 | 0,1 | - | - | - | - | - | - | - | - | - | - | - | - |
 | › (5) Mesures électricité | 0,3 | 0,3 | 0,7 | 0,6 | 0,4 | 0,3 | 1,0 | 0,4 | 1,3 | 0,2 | 0,7 | 0,6 | 0,3 | - | - | - | - | 0,1 | 0,3 | - | - | - | - | 0,1 |
 | › (6) Total des mesures engagées | 1,3 | 1,6 | 1,8 | 2,9 | 2,2 | 1,3 | 2,5 | 2,0 | 2,1 | 1,1 | 2,1 | 1,5 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 |
+
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro.
 <!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro.
-
 <!-- p. 38 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.38 Direction générale du Trésor -->
 
 ### Tableau 19 : Plans de lutte contre l’inflation – montants engagés/annoncés (en % du PIB 2022) et effets sur l’IPC domestique
 
@@ -912,17 +842,14 @@ Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne 
 | › (4) Mesures gaz | 0,1 | 0,6 | 0,3 | 0,3 | 0,4 | 0,2 | 0,1 | 0,4 | 0,0 | 0,1 | 0,5 | 0,1 | - | - | - | - | - | - | - | - | - | - | - | - |
 | › (5) Mesures électricité | 0,3 | 0,3 | 0,7 | 0,6 | 0,4 | 0,3 | 1,0 | 0,4 | 1,3 | 0,2 | 0,7 | 0,6 | 0,3 | - | - | - | - | 0,1 | 0,3 | - | - | - | - | 0,1 |
 | › (6) Total des mesures engagées | 1,3 | 1,6 | 1,8 | 2,9 | 2,2 | 1,3 | 2,5 | 2,0 | 2,1 | 1,1 | 2,1 | 1,5 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 |
+
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro. Le modèle ne permet pas de distinguer les effets domestiques des mesures et les spillovers pour l’agrégat zone euro.
 <!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro. Le modèle ne permet pas de distinguer les effets domestiques des mesures et les spillovers pour l’agrégat zone euro.
-
 <!-- p. 39 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.39 -->
-
-### Tableau 20 : Plans de lutte contre l’inflation – montants engagés/annoncés (en % du PIB 2022) et effets sur les coûts relatifs de l’industrie domestique
 
 <!-- tableau id=p039-t082 pages=39 -->
-Tableau 20 : Plans de lutte contre l’inflation – montants engagés/annoncés (en % du PIB 2022) et effets sur les coûts relatifs de l’industrie domestique
+- **Titre** : Tableau 20 : Plans de lutte contre l’inflation – montants engagés/annoncés (en % du PIB 2022) et effets sur les coûts relatifs de l’industrie domestique
 
 |  | 2022 › DE | 2022 › ES | 2022 › FR | 2022 › IT | 2022 › UK | 2022 › ZE | 2023 › DE | 2023 › ES | 2023 › FR | 2023 › IT | 2023 › UK | 2023 › ZE | 2024 › DE | 2024 › ES | 2024 › FR | 2024 › IT | 2024 › UK | 2024 › ZE | 2025 › DE | 2025 › ES | 2025 › FR | 2025 › IT | 2025 › UK | 2025 › ZE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -952,12 +879,11 @@ Tableau 20 : Plans de lutte contre l’inflation – montants engagés/annoncés
 | › (4) Mesures gaz | 0,1 | 0,6 | 0,3 | 0,3 | 0,4 | 0,2 | 0,1 | 0,4 | 0,0 | 0,1 | 0,5 | 0,1 | - | - | - | - | - | - | - | - | - | - | - | - |
 | › (5) Mesures électricité | 0,3 | 0,3 | 0,7 | 0,6 | 0,4 | 0,3 | 1,0 | 0,4 | 1,3 | 0,2 | 0,7 | 0,6 | 0,3 | - | - | - | - | 0,1 | 0,3 | - | - | - | - | 0,1 |
 | › (6) Total des mesures engagées | 1,3 | 1,6 | 1,8 | 2,9 | 2,2 | 1,3 | 2,5 | 2,0 | 2,1 | 1,1 | 2,1 | 1,5 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 | 0,8 | 0,2 | 0,6 | 0,0 | 0,2 | 0,4 |
+
+- **Source** : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro. Le modèle ne permet pas d’estimer les coûts relatifs de l’industrie pour l’agrégat zone euro.
 <!-- /tableau -->
 
-Source : Oxford Economics, Calculs DG Trésor. Note de lecture : DE : Allemagne ; ES : Espagne ; FR : France ; IT : Italie ; Royaume-Uni ; ZE : zone euro. Le modèle ne permet pas d’estimer les coûts relatifs de l’industrie pour l’agrégat zone euro.
-
 <!-- p. 40 -->
-<!-- pied-page: #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.40 Direction générale du Trésor -->
 
 # Annexe 3 : Maquette externe permettant d’apprécier les effets de ciblage des ménages modestes
 
@@ -1016,7 +942,6 @@ Où 𝑌= ∑𝑌𝑖 𝑖 .
 [^43]: 43 Il est implicitement supposé dans la maquette que les deux agents font face à un même niveau général des prix. Une divergence des prix à la consommation entre les agents à faible et forte propension marginale à consommation (PMC) pourrait conduire à renforcer les effets de composition si les agents à forte PMC font face à des prix plus faibles et/ou moins dynamiques.
 
 <!-- p. 41 -->
-<!-- pied-page: Direction générale du Trésor #DocumentsdeTravail ⚫ n° 2024/3 ⚫ Avril 2024 ⚫ p.41 -->
 
 Suite à un choc de revenu :
 

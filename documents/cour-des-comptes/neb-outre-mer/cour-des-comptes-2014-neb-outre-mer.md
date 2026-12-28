@@ -194,10 +194,8 @@ Dans le PLF 2015, les crédits de la mission « Outre-mer » représentent 14,7 
 
 ###### Tableau n° 1 : Part de la mission outre-mer dans les crédits
 
-###### de l’Etat en faveur des outre-mer (en M€)
-
 <!-- tableau id=p009-t382 pages=9 -->
-de l’Etat en faveur des outre-mer (en M€)
+- **Titre** : de l’Etat en faveur des outre-mer (en M€)
 
 |  | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | PLF 2015 › AE | PLF 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -206,7 +204,7 @@ de l’Etat en faveur des outre-mer (en M€)
 | dont dépenses de la mission Outre-mer | 2 209,0 | 2 102,5 | 2 145,1 | 2 057,6 | 2 094,9 | 2 064,3 |
 | dont dépenses fiscales | 3 858,0 | 3 858,0 | 3 822,0 | 3 822,0 | 3 867,0 | 3 867,0 |
 
-Sources : DPT OM 2015 Les montants sont exprimés en millions d'euros
+- **Source** : DPT OM 2015 Les montants sont exprimés en millions d'euros
 <!-- /tableau -->
 
 En termes de crédits d’intervention, la mission « Outre-mer » représente 31,2 % des AE et 32,6 % des CP de cet effort, ce qui en fait la deuxième mission contributrice en titre 6, juste derrière la mission « Relations avec les collectivités territoriales ».
@@ -222,10 +220,8 @@ Le tableau ci-dessous présente les montants des crédits initiaux alloués à l
 
 ###### Tableau n° 2 : Montants des crédits disponibles et
 
-###### consommés en 2014 (en M€)
-
 <!-- tableau id=p010-t209 pages=10 -->
-consommés en 2014 (en M€)
+- **Titre** : consommés en 2014 (en M€)
 
 | Crédits de paiement (en M€) | Programme 138 " Emploi outre-mer " › AE | Programme 138 " Emploi outre-mer " › CP | Programme 123 "Conditions de vie outre-mer" › AE | Programme 123 "Conditions de vie outre-mer" › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -242,9 +238,9 @@ consommés en 2014 (en M€)
 | Fonds de concours et att. produits | 21,80 | 21,80 | 1,90 | 1,90 | 23,70 | 23,70 |
 | Total des crédits disponibles | 1 413,00 | 1 399,50 | 717,00 | 688,70 | 2 130,00 | 2 088,20 |
 | Crédits consommés | 1 385,10 | 1 370,70 | 712,30 | 667,40 | 2 097,30 | 2 038,10 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 #### A - L’exécution des crédits de la mission
 
@@ -446,19 +442,17 @@ Le tableau ci-dessous présente les écarts constatés chaque année entre les b
 
 ###### Tableau n° 3 : Charges à payer aux organismes sociaux
 
-###### (en M€)
-
 <!-- tableau id=p020-t440 pages=20 -->
-(en M€)
+- **Titre** : (en M€)
 
 |  | Besoins exprimés | Versements effectués par le MOM | Dette annuelle |
 | --- | --- | --- | --- |
 | 2012 | 1 143,7 | 1 083,9 | 59,8 |
 | 2013 | 1 206,8 | 1 208,3 | -1,4 |
 | 2014 | 1 184,1 | 1 124,7 | 59,4 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 La réforme10 du dispositif de compensations des exonérations de charges sociales en 2014 ainsi que les mesures de recentrage qu’elle prévoit devraient permettre de minorer cette dette, sachant que leur plein effet ne sera appréciable qu’à production des liquidations des caisses, soit au début du second trimestre de l’exercice 2015.
 
@@ -502,19 +496,17 @@ Le projet SMA 6000 inscrit le SMA dans une dynamique de montée en puissance, au
 
 ###### Tableau n° 4 : Evolution des effectifs du SMA en ETPT de
 
-###### 2010 à 2015
-
 <!-- tableau id=p022-t516 pages=22 -->
-2010 à 2015
+- **Titre** : 2010 à 2015
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | (en ETPT) | 2 010 | 2 011 | 2 012 | 2 013 | 2 014 | 2 015 |
 | Effectif total du SMA | 3 789 | 4 176 | 4 886 | 5 086 | 5 296 | 5 309 |
 | dont Effectif des volontaires | 2 954 | 3 238 | 3 811 | 4 007 | 4 205 | 4 204 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 S’agissant des crédits de titre 2, le programme 138 disposait de 144  874  683 € de crédits utilisables avant la mise en réserve de 0,5% de la LFI 2014. Les crédits utilisables après l’application de la réserve gouvernementale s’élevaient à 144 150 309 €. Ces crédits ont été consommés à 96,7%  pour atteindre 139 358 355 € en exécution.
 
@@ -537,18 +529,16 @@ Une mesure de correction technique a été opérée au PLF  2013 afin d’exclur
 
 A périmètre constant, les montants des dépenses de fonctionnement (titre 3 - catégorie 31), pour l’ensemble de la mission, s’élèvent en 2014  à 59 254 390 € en AE et à 55 474 360 € en CP. Ces montants sont en diminution de 3,9% en AE et de 4,5% en CP par rapport à l’exercice 2013.
 
-###### Tableau n° 5 : Evolution des dépenses de fonctionnement
-
 <!-- tableau id=p023-t603 pages=23 -->
-Tableau n° 5 :  Evolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 5 :  Evolution des dépenses de fonctionnement
 
 |  | Exec. 2012 › AE | Exec. 2012 › CP | Exec. 2013 › AE | Exec. 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exec. 2014 › AE | Exec. 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 55 521 470 | 56 390 072 | 61 666 508 | 58 069 068 | 46 688 884 | 45 688 884 | 59 254 390 | 55 474 360 |
 | Dépenses à périmètre constant | 55 521 470 | 56 390 072 | 61 666 508 | 58 069 068 | 46 688 884 | 45 688 884 | 59 254 390 | 55 474 360 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Pour 2014, les dépenses relatives au changement de résidence du personnel militaire d’encadrement sont en diminution. Le contrôle accru des devis fournis par les sociétés de déménagement par rapport au prix moyen du marché est à l’origine de cette diminution. Pour les autres dépenses de fonctionnement, le niveau de consommation est constant par rapport à 2013.
 
@@ -563,19 +553,17 @@ La mission outre-mer est essentiellement composée de crédits d’intervention 
 
 Le périmètre des interventions qui comprend onze dispositifs pour le programme 138 et dix-sept pour le programme 123 est resté inchangé par rapport à 201311.
 
-###### Tableau n° 6 : Crédits de titre 6 consommés en 2014
-
 <!-- tableau id=p024-t413 pages=24 -->
-Tableau n° 6 :  Crédits de titre 6 consommés en 2014
+- **Titre** : Tableau n° 6 :  Crédits de titre 6 consommés en 2014
 
 | en € | AE | CP |
 | --- | --- | --- |
 | Programme 123 | 710 440 147 | 665 656 186 |
 | Programme 138 | 1 161 815 389 | 1 153 575 844 |
 | Total mission | 1 872 255 536 | 1 819 232 030 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ##### 2 - La nature des dépenses d’intervention de la mission
 
@@ -588,19 +576,17 @@ Pour l’exécution 2014, les montants respectifs  des dépenses de guichet et d
 <!-- p. 25 -->
 <!-- entete-page: MISSION OUTRE-MER 25 -->
 
-###### Tableau n° 7 : Dépenses d’intervention par catégorie en 2014
-
 <!-- tableau id=p025-t199 pages=25 -->
-Tableau n° 7 :  Dépenses d’intervention par catégorie en 2014
+- **Titre** : Tableau n° 7 :  Dépenses d’intervention par catégorie en 2014
 
 | (en €) | Montants 2014 en AE › Programme 123 Conditions de vie outre-mer | Montants 2014 en AE › Programme 138 Emploi outre-mer | Montants 2014 en AE › Total mission outre-mer |
 | --- | --- | --- | --- |
 | Dépenses de guichet | 55 848 765 | 1 124 749 559 | 1 180 598 324 |
 | Dépenses discrétionnaires | 462 538 614 | 29 950 379 | 492 488 993 |
 | Total des dépenses d'intervention | 518 387 379 | 1 154 699 938 | 1 673 087 317 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Le programme 138 est composé à 97,4% de dépenses de guichet tandis que le programme 123 est composé à 89,2% de dépenses discrétionnaires.
 
@@ -612,10 +598,8 @@ Le tableau ci-dessous présente la nature des dépenses de guichet de la mission
 
 ###### Tableau n° 8 : Montants des dépenses de
 
-###### guichet consommées en 2014
-
 <!-- tableau id=p025-t552 pages=25 -->
-guichet consommées en 2014
+- **Titre** : guichet consommées en 2014
 
 | Liste des dépenses de guichet | AE exécutées en € |
 | --- | --- |
@@ -624,9 +608,9 @@ guichet consommées en 2014
 | Programme 138 Emploi outre-mer |  |
 | Compensation des exonérations | 1 124 749 559 |
 | Total mission outre-mer | 1 180 598 324 |
-<!-- /tableau -->
 
-Source : DGOM b) Les dépenses discrétionnaires
+- **Source** : DGOM b) Les dépenses discrétionnaires
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -637,10 +621,8 @@ Le tableau ci-après présente la nature des dépenses discrétionnaires de la m
 
 ###### Tableau n° 9 : Montants des dépenses discrétionnaires
 
-###### consommées en 2014
-
 <!-- tableau id=p026-t352 pages=26 -->
-consommées en 2014
+- **Titre** : consommées en 2014
 
 | Liste des dépenses discrétionnaires AE exécutées en € |
 | --- |
@@ -654,9 +636,9 @@ consommées en 2014
 | Fonds exceptionnel d'investissement (FEI) 52 187 677 462 538 614 sous-total Programme 123 Programme 138  Emploi outre-mer Aide à l'insertion et à l'emploi dans les COM 9 005 962 |
 | Passeport mobilité-Formation professionnelle 14 469 315 |
 | Abaissement du coût du fret 6 475 102 29 950 379 sous-total Programme 138 Total mission outre-mer 492 488 993 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ##### 3 - Certaines dépenses difficilement contenues
 
@@ -671,10 +653,8 @@ La réforme des dispositifs d’exonérations de cotisations patronales dans les
 
 Pour le programme 123, Les dépenses afférentes au fonds de continuité territoriale (FCT) se sont élevées à 41 856 228 € en AE en 2012, et à 50 016 796 € en 2013. Au 31 décembre 2014, le montant des AE consommées sur ce dispositif s’est élevé à 55 848 765 €, soit une augmentation d’environ 12 %. Afin de contenir cette évolution à la hausse, l’aide à la continuité territoriale inhérente au FCT est réformée en PLF 2015 par l’instauration d’un droit triennal et par une révision des plafonds d’aide.
 
-###### Tableau n° 10 : Evolution des dépenses de guichet
-
 <!-- tableau id=p027-t411 pages=27 -->
-Tableau n° 10 : Evolution des dépenses de guichet
+- **Titre** : Tableau n° 10 : Evolution des dépenses de guichet
 
 | Liste des dépenses de guichet en AE (en €) | Exécution 2012 | Exécution 2013 | Exécution 2014 |
 | --- | --- | --- | --- |
@@ -683,9 +663,9 @@ Tableau n° 10 : Evolution des dépenses de guichet
 | › Programme 138 Emploi outre-mer |  |  |  |
 | › Compensation des exonérations | 1 088 934 431 | 1 208 255 920 | 1 124 749 559 |
 | Total mission outre-mer | 1 130 790 659 | 1 258 267 246 | 1 180 598 324 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 b) Les dépenses discrétionnaires
 
@@ -727,19 +707,17 @@ A ces dépenses d’infrastructures, s’ajoutent des dépenses d’équipement 
 
 Par rapport à 2013, les crédits d’investissement augmentent de 26,7% en AE et de 11,42% en CP, ce qui s’explique par la montée en puissance du programme SMA 6000.
 
-###### Tableau n° 11 : Evolution des dépenses d’investissement
-
 <!-- tableau id=p029-t554 pages=29 -->
-Tableau n° 11 : Evolution des dépenses d’investissement
+- **Titre** : Tableau n° 11 : Evolution des dépenses d’investissement
 
 | Programme 138 - Emploi outre-mer action n°2 Aide à l'insertion et à la qualification professionnelle en € | Exécution 2012 (en €) › AE | Exécution 2012 (en €) › CP | Exécution 2013 (en €) › AE | Exécution 2013 (en €) › CP | LFI 2014 (en €) › AE | LFI 2014 (en €) › CP | Exécution 2014 (en €) › AE | Exécution 2014 (en €) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l'Etat | 17 050 741 | 38 893 447 | 18 643 228 | 20 404 991 | 26 707 304 | 18 573 991 | 24 386 110 | 21 338 538 |
 | Dépenses pour immobilisations incorporelles de l'Etat | 8 970 | 8 970 | 1 325 843 | 171 923 | 2 292 696 | 2 627 509 | 912 771 | 1 586 757 |
 | Total immobilisations | 17 059 711 | 38 902 417 | 19 969 071 | 20 576 914 | 29 000 000 | 21 201 500 | 25 298 881 | 22 925 295 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -752,10 +730,8 @@ Les écarts à la prévision correspondent à des crédits d’engagement affect
 
 S’agissant des crédits de paiement (CP), une partie des crédits (2,21 M€) a été réaffectée, dans le cadre d’un ajustement de fin de gestion, au profit du titre 3. Les crédits concernés s’élèvent à 1 016 396 €, ils ont été réaffectés à diverses dépenses de titre 3.
 
-###### Tableau n° 12 : Evolution des écarts à la prévision
-
 <!-- tableau id=p030-t415 pages=30 -->
-Tableau n° 12 : Evolution des écarts à la prévision
+- **Titre** : Tableau n° 12 : Evolution des écarts à la prévision
 
 | en € | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -766,9 +742,9 @@ Tableau n° 12 : Evolution des écarts à la prévision
 | Report AENE | 1 213 744 |  | 5 368 153 | 0 | 9 832 093 | 0 |
 | Exécution consolidée | 18 283 255 |  | 25 337 224 |  | 35 103 431 | 22 897 752 |
 | % consommation avec report | 95% | 0% | 95% | 0% | 98% | 96% |
-<!-- /tableau -->
 
-Source : DGOM * : AE initiales + AE non disponibles car affectées sur tranches fonctionnelles. Sur l’ensemble des opérations d’investissement programmées en 2014, seule une opération a été annulée. Il s’agit de la construction d’un bâtiment d’hébergement pour les cadres au RSMA de Nouvelle-Calédonie pour un montant de 1,13M€. Cette annulation est consécutive à la diminution des effectifs cadres arrêtée dans le triennal. Entre 2012 et 2014, les AENE ont régulièrement progressé, passant de 1,21 M€ en 2012, à 3,6 M€ en 2013 pour atteindre  9,83 M€ en 2014. Cette progression est liée aux nouveaux marchés de construction  de bâtiments passés pour le SMA pour accompagner le programme SMA 6000.
+- **Source** : DGOM * : AE initiales + AE non disponibles car affectées sur tranches fonctionnelles. Sur l’ensemble des opérations d’investissement programmées en 2014, seule une opération a été annulée. Il s’agit de la construction d’un bâtiment d’hébergement pour les cadres au RSMA de Nouvelle-Calédonie pour un montant de 1,13M€. Cette annulation est consécutive à la diminution des effectifs cadres arrêtée dans le triennal. Entre 2012 et 2014, les AENE ont régulièrement progressé, passant de 1,21 M€ en 2012, à 3,6 M€ en 2013 pour atteindre 9,83 M€ en 2014. Cette progression est liée aux nouveaux marchés de construction de bâtiments passés pour le SMA pour accompagner le programme SMA 6000.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION OUTRE-MER 31 -->
@@ -798,9 +774,9 @@ L’opérateur ne perçoit pas de taxes affectées.
 | Subventions pour charges de service public (titre 3) | 8,10 | 7,89 | 7,72 |
 | Transferts (titre 6) | 59,32 | 65,63 | 51,22 |
 | Total dotations du budget de l'Etat | 67,42 | 73,53 | 58,94 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ##### 1 - Les charges de service public : une maîtrise confirmée
 
@@ -808,33 +784,29 @@ Après une diminution de 3,5 % entre 2012 et 2013, le montant de la subvention p
 
 ###### Tableau n° 14 : Evolution de la subvention pour charges de
 
-###### service public - Période 2012-2014
-
 <!-- tableau id=p032-t394 pages=32 -->
-service public - Période 2012-2014
+- **Titre** : service public - Période 2012-2014
 
 | (en €) | Exécution 2012 | Exécution 2013 | Exécution 2014 |
 | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3) | 8 618 555 | 8 316 326 | 7 894 827 |
 | Variation annuelle | -1,0% | -3,5% | -5,1% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Le plafond d’emploi reste par ailleurs maîtrisé sur le triennal 2012-2014 (voir supra II.A.2). Ce résultat est obtenu à la suite d’une démarche de reconstruction et de restructuration  actuellement menée au sein de l’agence.
 
-###### Tableau n° 15 : Evolution du plafond d’emplois
-
 <!-- tableau id=p032-t600 pages=32 -->
-Tableau n° 15 :  Evolution du plafond d’emplois
+- **Titre** : Tableau n° 15 :  Evolution du plafond d’emplois
 
 | en ETP | Exécution 2012 | Exécution 2013 | Exécution 2014 | LFI 2015 |
 | --- | --- | --- | --- | --- |
 | Plafond d'emplois en LFI | 149 | 134 | 131 | 129 |
 | Emplois exécutés | 157 | 135 | 123 |  |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION OUTRE-MER 33 -->
@@ -849,18 +821,16 @@ Cette surconsommation n’a pu être compensée par la réserve gouvernementale 
 
 ###### Tableau n° 16 : Evolution des crédits de transfert
 
-###### Période 2012-2014
-
 <!-- tableau id=p033-t449 pages=33 -->
-Période 2012-2014
+- **Titre** : Période 2012-2014
 
 | en M€ | Exécution 2012 | Exécution 2013 | Exécution 2014 |
 | --- | --- | --- | --- |
 | Crédits de transferts exécutés | 54,17 | 62,10 | 73,52 |
 | Variation annuelle en exécution |  | 14,6% | 35,7% |
-<!-- /tableau -->
 
-Source : RAP 2013 et PAP 2014
+- **Source** : RAP 2013 et PAP 2014
+<!-- /tableau -->
 
 Les dispositifs gérés par LADOM dans le cadre des crédits de transfert en provenance du programme 123 sont des dépenses de guichet sur lesquels l’opérateur ne dispose pas de marge de manœuvre.
 
@@ -869,19 +839,17 @@ Aussi, une réforme de l’aide à la continuité territoriale a-t-elle été ad
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 17 : Budget triennal de LADOM 2013-2015
-
 <!-- tableau id=p034-t197 pages=34 -->
-Tableau n° 17 :  Budget triennal de LADOM 2013-2015
+- **Titre** : Tableau n° 17 :  Budget triennal de LADOM 2013-2015
 
 | AE/CP en M€ | Exécution 2013 | LFI 2014 | Exécution 2014 | PLF 2015 |
 | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3) | 8,3 | 8,10 | 7,89 | 7,72 |
 | Transferts (titre 6) | 48,1 | 59,32 | 65,63 | 51,22 |
 | Total dotations du budget de l'Etat | 56,4 | 67,42 | 73,53 | 58,94 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 #### F - Les dépenses fiscales
 
@@ -908,19 +876,17 @@ Les montants des dépenses fiscales sont présentés dans le tableau suivant.
 
 ###### Tableau n° 18 : Evolution des dépenses fiscales sur le
 
-###### triennal 2012-2014
-
 <!-- tableau id=p035-t456 pages=35 -->
-triennal 2012-2014
+- **Titre** : triennal 2012-2014
 
 | en M€ | Exécutés en 2012 | Exécuté en 2013 | LFI 2014 | PLF 2015 |
 | --- | --- | --- | --- | --- |
 | Programme 123 | 3 502 | 3 486 | 3 458 | 3 504 |
 | Programme 138 | 369 | 372 | 364 | 364 |
 | Total mission outre-mer | 3 858 | 3 858 | 3 858 | 3 858 |
-<!-- /tableau -->
 
-Source : DGOM et PAP 2014
+- **Source** : DGOM et PAP 2014
+<!-- /tableau -->
 
 Selon la DGOM cette stabilité liée au comportement des investisseurs économiques reste difficile à expliquer.
 
@@ -1079,10 +1045,8 @@ Le tableau ci-après dresse les résultats en 2012, 2013 et 2014 pour les indica
 
 ###### Tableau n° 19 : Résultats des trois indicateurs emblématiques
 
-###### de la mission
-
 <!-- tableau id=p044-t245 pages=44 -->
-de la mission
+- **Titre** : de la mission
 
 | Indicateur › N° › 138-1.1 | Indicateur › Intitulé › 138-1.1 Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolurion des effectif salariés dans les DOM | Cibles › 2012 | Cibles › 2013 | Cibles › 2014 | Résultats › 2012 | Résultats › 2013 | Résultats › 2014* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,9 +1058,9 @@ de la mission
 | 123-1.1 | 123-1.1 Fluidité du parc de logements sociaux |  |  |  |  |  |  |
 | › | ss-indicateur 1 : ratio du nombre de demandeurs de logements sociaux en fin d'année N rapporté au nombre de relogements de demandeurs au cours de l'année N en OM | 17 | 14 | 10 | 15,3 | 9 | 9 |
 | + | ss-indicateur 2 : Taux de mobilité dans le parc social | 6,4 | 6,8 | 8 | 7,8 | 7,6 | 8 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 *Il s’agit de prévisions actualisées en cours de consolidation.
 
@@ -1134,19 +1098,17 @@ a) Une tendance à l’augmentation des AENE
 
 Les autorisations d’engagement affectées non engagées (AENE) doublent en 2014. Cette situation est principalement liée aux opérations d’investissement du SMA pour 9,81 M€.
 
-###### Tableau n° 20 : Evolution des AENE sur le triennal 2012-2014
-
 <!-- tableau id=p046-t471 pages=46 -->
-Tableau n° 20 : Evolution des AENE sur le triennal  2012-2014
+- **Titre** : Tableau n° 20 : Evolution des AENE sur le triennal  2012-2014
 
 | en M€ | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | P123 | 4,6 | 1,8 | 1,3 |
 | P138 | 1,21 | 3,6 | 9,81 |
 | Total mission | 5,81 | 5,4 | 11,11 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Pour le programme 123, la DGOM a entrepris avec la direction du budget, une démarche d’apurement des AENE à hauteur de 1,3 M€. Elles concernent diverses tranches fonctionnelles de la LBU. Un solde d’AE non consommées, d’un montant de 3,2 M€,  fera l’objet d’une demande de report. S’agissant du programme 138, le montant des AE non engagées reportées sur l’exercice 2015 est de 9,81M€. Il s’agit d’AE essentiellement destinées :
 
@@ -1186,10 +1148,8 @@ Les recommandations de la Cour relatives à l’exécution 2013 étaient au nomb
 
 Les trois autres actions ont été partiellement mises en œuvre et sont donc maintenues pour 2014.
 
-###### Tableau n° 21 : Suivi des recommandations de la NEB 2013
-
 <!-- tableau id=p048-t453 pages=48 -->
-Tableau n° 21 :  Suivi des recommandations de la NEB 2013
+- **Titre** : Tableau n° 21 :  Suivi des recommandations de la NEB 2013
 
 | n° de la recommandation | Recommandations de la NEB 2013 | statut |
 | --- | --- | --- |
@@ -1197,9 +1157,9 @@ Tableau n° 21 :  Suivi des recommandations de la NEB 2013
 | 2 | Poursuivre les travaux d’évaluation des dépenses fiscales et le cibler sur des sujets non traités. | Partiellement mise en oeuvre |
 | 3 | Pérenniser le travail de fiabilisation et suivi des AE en lien avec la réalisation des projets, notamment dans le domaine de la politique contractuelle et du logement. | Partiellement mise en oeuvre |
 | 4 | Au sein du programme 123, mettre en place les crédits budgétaires permettant à l’Etat de couvrir ses engagements pour la desserte maritime de Saint-Pierre-et-Miquelon. | Non mise en œuvre |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 S’agissant de la desserte maritime de Saint-Pierre-et-Miquelon, des crédits ont été prévus pour l’exercice 2015 à hauteur de 6 M€. La recommandation la concernant devient donc sans objet pour l’exercice à venir.
 

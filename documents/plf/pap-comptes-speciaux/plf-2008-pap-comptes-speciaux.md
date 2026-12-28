@@ -411,10 +411,8 @@ La dernière section retrace principalement :
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p021-t233 pages=21 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Section / Programme |  | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
@@ -434,10 +432,8 @@ La dernière section retrace principalement :
 <!-- p. 22 -->
 <!-- entete-page: 22 Cinéma, audiovisuel et expression radiophonique locale RECETTES ET CRÉDITS PLF 2008 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
-
 <!-- tableau id=p022-t233 pages=22 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -481,10 +477,8 @@ Le barème de la taxe sur la publicité radiophonique et télévisée a conduit 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2008 Cinéma, audiovisuel et expression radiophonique locale RECETTES ET CRÉDITS 23 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
-
 <!-- tableau id=p023-t233 pages=23 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
 | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -509,10 +503,8 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 <!-- p. 24 -->
 <!-- entete-page: 24 Cinéma, audiovisuel et expression radiophonique locale RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
-
 <!-- tableau id=p024-t233 pages=24 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 | Section / Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -612,10 +604,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t254 pages=30 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -626,10 +616,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 | Totaux |  | 13 478 000 | 267 331 000 | 280 809 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t409 pages=30 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -645,10 +633,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t255 pages=31 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -659,10 +645,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 | Totaux |  | 12 951 000 | 256 865 000 | 269 816 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t410 pages=31 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -678,10 +662,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -692,10 +674,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 | Totaux |  | 12 133 000 | 249 600 000 | 261 733 000 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t410 pages=32 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -709,10 +689,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 <!-- p. 33 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 33 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t237 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -732,7 +710,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p034-t321 pages=34 unite="(En millions d’euros)" -->
+<!-- tableau id=p034-t321 pages=34 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -756,10 +736,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p035-t236 pages=35 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -913,7 +891,7 @@ L’objectif premier de la politique en faveur du cinéma est d’assurer à la 
 ## INDICATEUR 1.1 : Part de marché des films nationaux, en salle, au sein du marché domestique
 
 <!-- tableau id=p041-t346 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -922,21 +900,21 @@ L’objectif premier de la politique en faveur du cinéma est d’assurer à la 
 | Royaume-uni | % | 33,0 | 19,0 | - | - | - | - |
 | Allemagne | % | 13,9 | 25,8 | - | - | - | - |
 | Espagne | % | 16,7 | 15,4 | - | - | - | - |
-<!-- /tableau -->
 
-Sources : Service des études, des statistiques et de la prospective du CNC et dossier « Actualités internationales » de décembre 2006 - janvier 2007. Commentaires techniques : Cet indicateur mesure la part des recettes en salle réalisées annuellement par les principaux cinémas européens sur leur marché domestique (part de marché du film français en France, italien en Italie, etc.).
+- **Source** : Service des études, des statistiques et de la prospective du CNC et dossier « Actualités internationales » de décembre 2006 - janvier 2007. Commentaires techniques : Cet indicateur mesure la part des recettes en salle réalisées annuellement par les principaux cinémas européens sur leur marché domestique (part de marché du film français en France, italien en Italie, etc.).
+<!-- /tableau -->
 
 ## INDICATEUR 1.2 : Nombre de films français montrés en salle à l’étranger
 
 <!-- tableau id=p041-t578 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de films français montrés en salle à l’étranger | Nombre | 322 | 298 | 340-370 | 300-320 | 300-320 | 320-350 |
-<!-- /tableau -->
 
-Sources : Direction des affaires européennes et internationales (DAEI) / Unifrance. Commentaires techniques : Ces données portent sur les films français au sens de l’agrément du CNC. Les informations sont collectées par la DAEI auprès d’Unifrance. Unifrance est une association loi 1901 financée, en 2006, à hauteur de 72,9 % par le CNC, et dont l’objet est la promotion des films français sur les marchés étrangers. A noter : la réalisation 2005 a été modifiée, suite à la stabilisation de la méthode de calcul et de la collecte d’information dans le temps. Elle est bien de 322 films et non de 352, comme indiqué dans le RAP 2006 et dans le PAP 2007.
+- **Source** : Direction des affaires européennes et internationales (DAEI) / Unifrance. Commentaires techniques : Ces données portent sur les films français au sens de l’agrément du CNC. Les informations sont collectées par la DAEI auprès d’Unifrance. Unifrance est une association loi 1901 financée, en 2006, à hauteur de 72,9 % par le CNC, et dont l’objet est la promotion des films français sur les marchés étrangers. A noter : la réalisation 2005 a été modifiée, suite à la stabilisation de la méthode de calcul et de la collecte d’information dans le temps. Elle est bien de 322 films et non de 352, comme indiqué dans le RAP 2006 et dans le PAP 2007.
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
@@ -944,16 +922,16 @@ Sources : Direction des affaires européennes et internationales (DAEI) / Unifra
 ## INDICATEUR 1.3 : Part des films français parmi les films montrés dans les principaux festivals internationaux
 
 <!-- tableau id=p042-t177 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Films français sélectionnés | Nombre | 27 | 23 | - | - | - | - |
 | Films sélectionnés | Nombre | 120 | 118 | - | - | - | - |
 | Ratio | % | 22,5 | 19,5 | 20-22 | 20-22 | 20-22 | 20-22 |
-<!-- /tableau -->
 
-Source : Direction des affaires européennes et internationales. Commentaires techniques : N1/N2 où N1 : nombre de films français sélectionnés et N2 : nombre total de films sélectionnés. Les festivals internationaux retenus sont : Cannes, Berlin, Venise, Locarno, Toronto, San Sebastian. Seules les sélections officielles des festivals sont prises en compte (pour Toronto, il s’agit de la sélection « Vision »). A noter : la réalisation 2005 a été modifiée, suite à la stabilisation de la méthode de calcul et de la collecte d’information dans le temps. Elle s’établit à 27 films français sélectionnés sur 120, et non à 30 films français sur 111 (chiffres indiqués dans le RAP 2006 et dans le PAP 2007). OBJECTIF n° 2 : Contribuer à la qualité et à la diversité de la création cinématographique
+- **Source** : Direction des affaires européennes et internationales. Commentaires techniques : N1/N2 où N1 : nombre de films français sélectionnés et N2 : nombre total de films sélectionnés. Les festivals internationaux retenus sont : Cannes, Berlin, Venise, Locarno, Toronto, San Sebastian. Seules les sélections officielles des festivals sont prises en compte (pour Toronto, il s’agit de la sélection « Vision »). A noter : la réalisation 2005 a été modifiée, suite à la stabilisation de la méthode de calcul et de la collecte d’information dans le temps. Elle s’établit à 27 films français sélectionnés sur 120, et non à 30 films français sur 111 (chiffres indiqués dans le RAP 2006 et dans le PAP 2007). OBJECTIF n° 2 : Contribuer à la qualité et à la diversité de la création cinématographique
+<!-- /tableau -->
 
 Le soutien au renouvellement de la création est un gage de qualité de la production cinématographique. La politique du CNC repose sur de nombreux mécanismes, dont les principaux sont :
 
@@ -967,42 +945,42 @@ Le soutien au renouvellement de la création est un gage de qualité de la produ
 ## INDICATEUR 2.1 : Part des premiers et deuxièmes films parmi l’ensemble des films ayant fait l’objet d’un avis favorable au titre de l’avance sur recettes avant réalisation
 
 <!-- tableau id=p043-t182 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Projets de premiers et deuxièmes films | Nombre | 28 | 32 | 28 | 32 | 32 | 32 |
 | Ensemble des films | Nombre | 53 | 51 | 51 | 51 | 51 | 51 |
 | Ratio | % | 53 | 63 | 55 | 63 | 63 | 63 |
-<!-- /tableau -->
 
-Source : Direction du cinéma, Service des aides sélectives à la production et à la distribution. Commentaire technique : N1/N2 où N1 : projets de premiers et de deuxièmes films ayant reçu un avis favorable pour bénéficier de l’avance sur recettes et N2 : total des films ayant reçu un avis favorable pour bénéficier de l’avance sur recettes.
+- **Source** : Direction du cinéma, Service des aides sélectives à la production et à la distribution. Commentaire technique : N1/N2 où N1 : projets de premiers et de deuxièmes films ayant reçu un avis favorable pour bénéficier de l’avance sur recettes et N2 : total des films ayant reçu un avis favorable pour bénéficier de l’avance sur recettes.
+<!-- /tableau -->
 
 ## INDICATEUR 2.2 : Nombre de sélections et de prix obtenus dans les principaux festivals par les films ayant bénéficié de l’avance sur recettes
 
 <!-- tableau id=p043-t401 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Films sélectionnés | Nombre | 11 | 13 | 12 | 15 | 15 | 15 |
 | Prix obtenus | Nombre | 2 | 5 | 2 | 6 | 6 | 6 |
-<!-- /tableau -->
 
-Source : Direction du cinéma, Service des aides sélectives à la production et à la distribution et Direction des affaires européennes et internationales. Commentaire technique : Les festivals internationaux retenus sont : Cannes, Berlin, Venise, Locarno, Toronto et San Sebastian. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »).
+- **Source** : Direction du cinéma, Service des aides sélectives à la production et à la distribution et Direction des affaires européennes et internationales. Commentaire technique : Les festivals internationaux retenus sont : Cannes, Berlin, Venise, Locarno, Toronto et San Sebastian. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »).
+<!-- /tableau -->
 
 ## INDICATEUR 2.3 : Part des films d’animation, documentaires ou expérimentaux, parmi les films de court métrage soutenus
 
 <!-- tableau id=p043-t608 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Films de court métrage aidés par le CNC | Nombre | 114 | 113 | 110 | 110 | 110 | 110 |
 | Part des films d’animation, documentaires ou expérimentaux | % | 35 | 39 | 37-40 | 37-40 | 37-40 | 37-40 |
-<!-- /tableau -->
 
-Source : Direction de la création, des territoires et des publics / Service de la création / Département réalisation et production. Commentaires techniques : N1/N2 où N1 : nombre de films de court métrage d’animation, de documentaires ou expérimentaux soutenus et N2 : nombre total de films de court métrage aidés par le CNC. Les aides retenues sont les suivantes : l’aide avant réalisation, en direction des auteurs, l’aide au programme d’entreprise de production dont l’objectif est l’accompagnement de la croissance des entreprises les plus expérimentées et les plus dynamiques du secteur, et l’aide après réalisation dite « prix de qualité » dont l’objectif est de primer des films de qualité qui n’ont pas bénéficié des deux aides aux projets précédentes et de récompenser ainsi la prise de risque du producteur.
+- **Source** : Direction de la création, des territoires et des publics / Service de la création / Département réalisation et production. Commentaires techniques : N1/N2 où N1 : nombre de films de court métrage d’animation, de documentaires ou expérimentaux soutenus et N2 : nombre total de films de court métrage aidés par le CNC. Les aides retenues sont les suivantes : l’aide avant réalisation, en direction des auteurs, l’aide au programme d’entreprise de production dont l’objectif est l’accompagnement de la croissance des entreprises les plus expérimentées et les plus dynamiques du secteur, et l’aide après réalisation dite « prix de qualité » dont l’objectif est de primer des films de qualité qui n’ont pas bénéficié des deux aides aux projets précédentes et de récompenser ainsi la prise de risque du producteur.
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
@@ -1016,30 +994,30 @@ Certains mécanismes influent indirectement sur les choix opérés par les acteu
 ## INDICATEUR 3.1 : Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants rapportée à la fréquentation totale
 
 <!-- tableau id=p044-t392 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants | Million d’entrées | 25,7 | 30,2 | - | - | - | - |
 | Fréquentation totale | Million d’entrées | 174,1 | 188,7 | - | - | - | - |
 | Ratio | % | 14,8 | 16 | 17 | 17 | 18 | 20 |
-<!-- /tableau -->
 
-Source : Service des études, des statistiques et de la prospective du CNC. Commentaire technique : N1/N2 où N1 : nombre d’entrées des salles en zones rurales et dans les unités urbaines de moins de 30 000 habitants et N2 : fréquentation totale des salles.
+- **Source** : Service des études, des statistiques et de la prospective du CNC. Commentaire technique : N1/N2 où N1 : nombre d’entrées des salles en zones rurales et dans les unités urbaines de moins de 30 000 habitants et N2 : fréquentation totale des salles.
+<!-- /tableau -->
 
 ## INDICATEUR 3.2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants
 
 <!-- tableau id=p044-t635 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet de levier |  | 4,2 | 6,8 | 4,5 | 6,5 | 6,5 | 6,5 |
 | Montant total des travaux | M€ | 19 | 18,2 | 25 | 27 | 27 | 30 |
 | Projets financés | Nombre | 36 | 28 | 35 | 40 | 40 | 35 |
-<!-- /tableau -->
 
-Source : Direction du cinéma / Service de l’exploitation. Commentaire technique : Le seuil de population retenu (30 000 habitants) correspond à l’un des seuils du dispositif d’aide sélective (qui revêt un caractère dégressif). L’effet de levier est calculé en rapportant le montant des aides sélectives dans les zones rurales et les unités urbaines de moins de 30 000 habitants au montant total des travaux réalisés par les salles dans cette même zone géographique. Le nombre de projets financés est indicatif.
+- **Source** : Direction du cinéma / Service de l’exploitation. Commentaire technique : Le seuil de population retenu (30 000 habitants) correspond à l’un des seuils du dispositif d’aide sélective (qui revêt un caractère dégressif). L’effet de levier est calculé en rapportant le montant des aides sélectives dans les zones rurales et les unités urbaines de moins de 30 000 habitants au montant total des travaux réalisés par les salles dans cette même zone géographique. Le nombre de projets financés est indicatif.
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 45 -->
@@ -1059,16 +1037,16 @@ L’indicateur n° 2 vise à évaluer l’impact de ces mesures sur la part des 
 ## INDICATEUR 4.1 : Part du temps de tournage réalisé en France
 
 <!-- tableau id=p045-t560 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Semaines de tournage en France des films français | Nombre | 863 | 900 | - | - | - | - |
 | Semaines de tournage | Nombre | 1 191 | 1 147 | - | - | - | - |
 | Ratio | % | 72,5 | 78,5 | 72 | 72 | 72 | 72 |
-<!-- /tableau -->
 
-Source : Direction financière et juridique / Service des financements. Commentaires techniques : Périmètre : les films d’initiative française. Au PLF 2008, un changement de périmètre intervient : les données sont établies à partir des informations fournies par les producteurs lors de la demande d’agrément d’investissement (l’année où la production débute) et de production (l’année où la production s’est achevée), et non plus seulement à partir de la demande d’agrément de production. Ce nouveau périmètre permet d’avoir une vision plus complète et donc plus juste du temps de tournage réalisé en France. Les données présentées ont donc été révisées en conséquence et sont différentes de celles inscrites au PAP 2007.
+- **Source** : Direction financière et juridique / Service des financements. Commentaires techniques : Périmètre : les films d’initiative française. Au PLF 2008, un changement de périmètre intervient : les données sont établies à partir des informations fournies par les producteurs lors de la demande d’agrément d’investissement (l’année où la production débute) et de production (l’année où la production s’est achevée), et non plus seulement à partir de la demande d’agrément de production. Ce nouveau périmètre permet d’avoir une vision plus complète et donc plus juste du temps de tournage réalisé en France. Les données présentées ont donc été révisées en conséquence et sont différentes de celles inscrites au PAP 2007.
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
@@ -1076,7 +1054,7 @@ Source : Direction financière et juridique / Service des financements. Commenta
 ## INDICATEUR 4.2 : Part des dépenses effectuées en France, pour les films d’initiative française
 
 <!-- tableau id=p046-t175 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1101,19 +1079,19 @@ S'agissant de la vidéo à la demande, l'incitation au développement d'une offr
 ## INDICATEUR 5.1 : Part de marché des films français édités sur support vidéo
 
 <!-- tableau id=p047-t170 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de marché des films français édités sur support vidéo | % | 22,8 | 22,6 | 25 | 25 | 25 | 25 |
-<!-- /tableau -->
 
-Sources : Service des études, des statistiques et de la prospective du CNC, Observatoire vidéo GFK. Commentaires techniques : Sont prises en compte les œuvres ayant fait l’objet d’une exploitation en salle de cinéma. Le chiffre d’affaires considéré est issu des ventes réalisées dans les grandes surfaces alimentaires et les grandes surfaces spécialisées, de la vente par correspondance et des ventes sur Internet et en librairies. Ces chiffres n’incluent pas les ventes en kiosque et dans les stations services, ils excluent également le marché de la location vidéo. A noter : la réalisation 2005 a été modifiée, suite à la stabilisation de la méthode de calcul et de la collecte d’information dans le temps. Elle s’établit à 22,8 % et non à 22,5 % (chiffre du RAP 2006 et du PAP 2007).
+- **Source** : Service des études, des statistiques et de la prospective du CNC, Observatoire vidéo GFK. Commentaires techniques : Sont prises en compte les œuvres ayant fait l’objet d’une exploitation en salle de cinéma. Le chiffre d’affaires considéré est issu des ventes réalisées dans les grandes surfaces alimentaires et les grandes surfaces spécialisées, de la vente par correspondance et des ventes sur Internet et en librairies. Ces chiffres n’incluent pas les ventes en kiosque et dans les stations services, ils excluent également le marché de la location vidéo. A noter : la réalisation 2005 a été modifiée, suite à la stabilisation de la méthode de calcul et de la collecte d’information dans le temps. Elle s’établit à 22,8 % et non à 22,5 % (chiffre du RAP 2006 et du PAP 2007).
+<!-- /tableau -->
 
 ## INDICATEUR 5.2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains
 
 <!-- tableau id=p047-t399 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,10 +1106,8 @@ Source des données : Service des études, des statistiques et de la prospective
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p048-t221 pages=48 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,10 +1123,8 @@ Source des données : Service des études, des statistiques et de la prospective
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Production et création
-
 <!-- tableau id=p049-t207 pages=49 -->
-ACTION n° 01 : Production et création
+- **Titre** : ACTION n° 01 : Production et création
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1160,10 +1134,8 @@ ACTION n° 01 : Production et création
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p049-t346 pages=49 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1214,10 +1186,8 @@ Commentaire technique : l’identité du bénéficiaire est modifiée au PAP 200
 
 4°/  au financement d’un fonds de garantie de crédits destinés au financement des productions cinématographiques de sociétés indépendantes, géré par l’Institut pour le financement du cinéma et des industries culturelles (IFCIC), pour un montant de 2,32 millions €.
 
-## ACTION n° 02 : Distribution et promotion
-
 <!-- tableau id=p050-t393 pages=50 -->
-ACTION n° 02 : Distribution et promotion
+- **Titre** : ACTION n° 02 : Distribution et promotion
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1227,10 +1197,8 @@ ACTION n° 02 : Distribution et promotion
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t532 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1271,7 +1239,7 @@ Commentaire : les bénéficiaires sont les sociétés de distribution (moyenne d
 - le CNC finance également une part importante du budget de l’association UNIFRANCE Film International, structure chargée de la promotion du cinéma français dans le monde. Les autres ressources de l’association proviennent des recettes de fonctionnement et d’une subvention du ministère des Affaires étrangères.
 
 <!-- tableau id=p051-t367 pages=51 -->
-Les crédits mobilisés pour ces entreprises et ces associations s’élèvent à 16,53 millions €.
+- **Titre** : Les crédits mobilisés pour ces entreprises et ces associations s’élèvent à 16,53 millions €.
 
 | Bénéficiaires : | Nb : | Moyenne unitaire | Montant global : |
 | --- | --- | --- | --- |
@@ -1283,10 +1251,8 @@ Les crédits mobilisés pour ces entreprises et ces associations s’élèvent �
 <!-- p. 52 -->
 <!-- entete-page: 52 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 03 : Diffusion
-
 <!-- tableau id=p052-t180 pages=52 -->
-ACTION n° 03 : Diffusion
+- **Titre** : ACTION n° 03 : Diffusion
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1296,10 +1262,8 @@ ACTION n° 03 : Diffusion
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p052-t319 pages=52 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1335,7 +1299,7 @@ Commentaire technique : les bénéficiaires sont les établissements et non les 
 <!-- /tableau -->
 
 <!-- tableau id=p052-t657 pages=52 -->
-4°/  aux aides sélectives à la vidéo : elles encouragent le travail éditorial autour de programmes présentant un intérêt culturel particulier et s’élèvent à 4,88 millions €.
+- **Titre** : 4°/  aux aides sélectives à la vidéo : elles encouragent le travail éditorial autour de programmes présentant un intérêt culturel particulier et s’élèvent à 4,88 millions €.
 
 | Bénéficiaires : | Nb : | Moyenne unitaire : | Montant global : |
 | --- | --- | --- | --- |
@@ -1349,10 +1313,8 @@ Bénéficiaires : Montant global : Entreprises pour le tirage de copies et assoc
 <!-- p. 53 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 53 -->
 
-## ACTION n° 04 : Fonction support
-
 <!-- tableau id=p053-t178 pages=53 -->
-ACTION n° 04 : Fonction support
+- **Titre** : ACTION n° 04 : Fonction support
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1362,10 +1324,8 @@ ACTION n° 04 : Fonction support
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t317 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1443,10 +1403,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t254 pages=57 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1457,10 +1415,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 | Totaux |  | 11 891 000 | 235 830 000 | 247 721 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t434 pages=57 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1476,10 +1432,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -1490,10 +1444,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 | Totaux |  | 11 316 000 | 224 437 000 | 235 753 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t434 pages=58 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -1509,10 +1461,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1523,10 +1473,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 | Totaux |  | 10 661 000 | 211 580 000 | 222 241 000 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t434 pages=59 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1540,10 +1488,8 @@ Pour atteindre ces objectifs, outre le renforcement de ses moyens et la poursuit
 <!-- p. 60 -->
 <!-- entete-page: 60 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1563,7 +1509,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p061-t321 pages=61 unite="(En millions d’euros)" -->
+<!-- tableau id=p061-t321 pages=61 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -1576,10 +1524,9 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 |  | PLF: Non - Année de création de la dépense: 2006 - Année de dernière modification substantielle de la dépense : 2006 |  |  |  |
 <!-- /tableau -->
 
-## DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p061-t528 pages=61-62 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p061-t528 pages=61-62 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -1608,10 +1555,8 @@ DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SO
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p063-t236 pages=63 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1741,7 +1686,7 @@ La consolidation de l’industrie de programmes passe également par un élargis
 ## INDICATEUR 1.1 : Pourcentage du COSIP notifié aux dix premières sociétés
 
 <!-- tableau id=p067-t386 pages=67 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1753,7 +1698,7 @@ Source des données : Direction de l’audiovisuel. Commentaire technique : La r
 ## INDICATEUR 1.2 : Chiffre d’affaires à l’export de l’industrie de programmes
 
 <!-- tableau id=p067-t576 pages=67 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1772,28 +1717,28 @@ Le CNC veille à ce que la production indépendante, au sens d’une absence de 
 ## INDICATEUR 2.1 : Pourcentage en volume et en montant des aides attribuées aux producteurs indépendants rapportées à la production aidée totale
 
 <!-- tableau id=p068-t339 pages=68 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Volume (heures) | % | 91 | 91 | 95 | 91 | 92 | 95 |
 | Montant | M€ | 88 | 88 | 90 | 90 | 90 | 90 |
-<!-- /tableau -->
 
-Source : Direction de l’audiovisuel. Commentaire technique : Sont considérés comme producteurs dépendants ceux dont un actionnaire ou un groupe d’actionnaires qui détient au moins 15 % du capital ou des droits de vote est également actionnaire d’un ou plusieurs diffuseurs hertziens, du câble ou du satellite.
+- **Source** : Direction de l’audiovisuel. Commentaire technique : Sont considérés comme producteurs dépendants ceux dont un actionnaire ou un groupe d’actionnaires qui détient au moins 15 % du capital ou des droits de vote est également actionnaire d’un ou plusieurs diffuseurs hertziens, du câble ou du satellite.
+<!-- /tableau -->
 
 ## INDICATEUR 2.2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
 
 <!-- tableau id=p068-t545 pages=68 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fiction | % | 21,7 | 20,5 | 27 | 23 | 23 | 25 |
 | Animation | % | 6,9 | 10,3 | 9 | 8 | 8 | 8-10 |
-<!-- /tableau -->
 
-Source : Service des études, des statistiques et de la prospective du CNC. Commentaire technique : Sont retenus dans l’indicateur les genres dont le CNC souhaite voir le poids relatif augmenter dans la production aidée totale. Les données 2005 concernant la fiction ont été corrigées en raison d’un effet calendaire lié à des demandes de soutien très en amont de la mise en production de deux séries importantes (« Plus belle la vie » et « Sous le soleil »). Une partie de la mise en production ayant finalement été réalisée en 2006, il a été nécessaire de corriger les chiffres de 2005.
+- **Source** : Service des études, des statistiques et de la prospective du CNC. Commentaire technique : Sont retenus dans l’indicateur les genres dont le CNC souhaite voir le poids relatif augmenter dans la production aidée totale. Les données 2005 concernant la fiction ont été corrigées en raison d’un effet calendaire lié à des demandes de soutien très en amont de la mise en production de deux séries importantes (« Plus belle la vie » et « Sous le soleil »). Une partie de la mise en production ayant finalement été réalisée en 2006, il a été nécessaire de corriger les chiffres de 2005.
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 712 Industries audiovisuelles 69 -->
@@ -1811,7 +1756,7 @@ L’indicateur n° 1, qui rend compte du nombre de jours de tournages réalisés
 ## INDICATEUR 3.1 : Part du temps de tournage réalisé en France
 
 <!-- tableau id=p069-t530 pages=69 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1827,10 +1772,8 @@ Source de données : Direction financière et juridique / Service des financemen
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p070-t221 pages=70 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,10 +1789,8 @@ Source de données : Direction financière et juridique / Service des financemen
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Production et création audiovisuelles
-
 <!-- tableau id=p071-t207 pages=71 -->
-ACTION n° 01 : Production et création audiovisuelles
+- **Titre** : ACTION n° 01 : Production et création audiovisuelles
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1859,10 +1800,8 @@ ACTION n° 01 : Production et création audiovisuelles
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t346 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1888,7 +1827,7 @@ Le fonds d’innovation audiovisuelle, mis en place en 2005, a pour objectif de 
 Enfin, des « subventions de réinvestissement complémentaire » peuvent être attribuées aux entreprises qui ont épuisé leur soutien automatique et qui peuvent ainsi bénéficier d’avances sur le soutien automatique dont elles disposeront les années suivantes.
 
 <!-- tableau id=p071-t721 pages=71 -->
-La dotation budgétaire de l’ensemble de ces aides s’élève à 48,74 millions €.
+- **Titre** : La dotation budgétaire de l’ensemble de ces aides s’élève à 48,74 millions €.
 
 |  | Bénéficiaires : | Nb : | Moyenne unitaire : | Montant global : |
 | --- | --- | --- | --- | --- |
@@ -1914,10 +1853,8 @@ Commentaire technique : l’identité du bénéficiaire est modifiée au PAP 200
 
 4°/  financement d’un fonds de garantie de crédits destinés au financement des productions audiovisuelles géré par l’Institut pour le financement du cinéma et des industries culturelles (IFCIC), pour un montant de 2,45 millions €.
 
-## ACTION n° 02 : Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers
-
 <!-- tableau id=p072-t383 pages=72 -->
-ACTION n° 02 : Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers
+- **Titre** : ACTION n° 02 : Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1927,10 +1864,8 @@ ACTION n° 02 : Promotion et vente de programmes audiovisuels en France et sur l
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p072-t522 pages=72 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1958,10 +1893,8 @@ Ces crédits sont destinés :
 <!-- p. 73 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 73 -->
 
-## ACTION n° 03 : Soutien aux industries techniques
-
 <!-- tableau id=p073-t196 pages=73 -->
-ACTION n° 03 : Soutien aux industries techniques
+- **Titre** : ACTION n° 03 : Soutien aux industries techniques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1971,10 +1904,8 @@ ACTION n° 03 : Soutien aux industries techniques
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t335 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1992,10 +1923,8 @@ La totalité des crédits concernés sont des crédits d’intervention destiné
 <!-- p. 74 -->
 <!-- entete-page: 74 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 04 : Fonction support
-
 <!-- tableau id=p074-t196 pages=74 -->
-ACTION n° 04 : Fonction support
+- **Titre** : ACTION n° 04 : Fonction support
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2005,10 +1934,8 @@ ACTION n° 04 : Fonction support
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t335 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2074,10 +2001,8 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p079-t254 pages=79 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2086,10 +2011,8 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 | Totaux |  | 100 000 | 24 900 000 | 25 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p079-t392 pages=79 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2103,10 +2026,8 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p080-t255 pages=80 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2115,10 +2036,8 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 | Totaux |  | 96 400 | 24 003 600 | 24 100 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p080-t393 pages=80 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2132,10 +2051,8 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p081-t255 pages=81 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -2144,10 +2061,8 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 | Totaux |  | 25 066 | 25 926 930 | 25 951 996 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p081-t393 pages=81 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -2159,10 +2074,8 @@ Parallèlement, la mise en œuvre de télé-procédures apportera au FSER un fon
 <!-- p. 82 -->
 <!-- entete-page: 82 Soutien à l’expression radiophonique locale Programme n° 713 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p082-t237 pages=82 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2179,10 +2092,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p083-t236 pages=83 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2249,7 +2160,7 @@ Le soutien aux radios associatives tel que prévu à l’article 80 de la loi du
 ## INDICATEUR 1.1 : Part des radios bénéficiant d’une subvention sélective
 
 <!-- tableau id=p086-t423 pages=86 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,7 +2172,7 @@ Précisions méthodologiques : jusqu’en 2006 inclus, l’indicateur représent
 ## INDICATEUR 1.2 : Part des subventions sélectives au sein du Fonds de soutien à l’expression radiophonique
 
 <!-- tableau id=p086-t606 pages=86 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2280,7 +2191,7 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 ## INDICATEUR 2.1 : Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- tableau id=p087-t304 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2294,10 +2205,8 @@ Précisions méthodologiques : l’indicateur est calculé en rapportant le mont
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p088-t221 pages=88 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2311,10 +2220,8 @@ Précisions méthodologiques : l’indicateur est calculé en rapportant le mont
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Soutien à l’expression radiophonique locale
-
 <!-- tableau id=p089-t207 pages=89 -->
-ACTION n° 01 : Soutien à l’expression radiophonique locale
+- **Titre** : ACTION n° 01 : Soutien à l’expression radiophonique locale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2324,10 +2231,8 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p089-t346 pages=89 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2363,10 +2268,8 @@ Plusieurs types de subvention sont attribués :
 
 Le financement du fonds par un prélèvement fiscal sur les ressources commerciales des autres médias audiovisuels (régies des radios et télévisions) répond à une logique de redistribution des produits du marché publicitaire auquel les radios associatives n’ont que très peu accès pour le financement de leur activité, du fait de la limitation par la loi de la part de leurs recettes publicitaires à 20 % de leurs recettes totales. De fait, cette quasi-exclusion des radios associatives du marché publicitaire garantit aux médias commerciaux l’absence de concurrence des radios associatives auprès de leurs annonceurs nationaux ou locaux.
 
-## ACTION n° 02 : Fonction support
-
 <!-- tableau id=p090-t410 pages=90 -->
-ACTION n° 02 : Fonction support
+- **Titre** : ACTION n° 02 : Fonction support
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2376,10 +2279,8 @@ ACTION n° 02 : Fonction support
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p090-t553 pages=90 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2412,10 +2313,8 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p092-t233 pages=92 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
@@ -2432,10 +2331,8 @@ Objet : Ce compte d’affectation spéciale retrace principalement :
 <!-- p. 93 -->
 <!-- entete-page: PLF 2008 Contrôle et sanction automatisés des infractions au code de la route RECETTES ET CRÉDITS 93 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
-
 <!-- tableau id=p093-t233 pages=93 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -2451,10 +2348,8 @@ Le produit des amendes résultant des infractions au code la route, perçu par l
 <!-- p. 94 -->
 <!-- entete-page: 94 Contrôle et sanction automatisés des infractions au code de la route RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
-
 <!-- tableau id=p094-t233 pages=94 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2467,10 +2362,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- p. 95 -->
 <!-- entete-page: PLF 2008 Contrôle et sanction automatisés des infractions au code de la route RECETTES ET CRÉDITS 95 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
-
 <!-- tableau id=p095-t233 pages=95 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2548,10 +2441,8 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p100-t254 pages=100 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2559,10 +2450,8 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 | Totaux |  | 93 030 000 | 98 945 000 | 191 975 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p100-t372 pages=100 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2575,10 +2464,8 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p101-t255 pages=101 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2586,10 +2473,8 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 | Totaux |  | 62 000 000 | 54 000 000 | 116 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p101-t372 pages=101 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2602,10 +2487,8 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p102-t255 pages=102 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -2614,10 +2497,8 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 | Totaux |  | 72 366 386 | 56 506 919 | -32 785 | 128 840 520 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p102-t393 pages=102 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -2629,10 +2510,8 @@ Ces objectifs seront poursuivis en confortant l’intérêt du recours à une ch
 <!-- p. 103 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 751 Radars 103 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p103-t237 pages=103 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,10 +2530,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p104-t236 pages=104 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2708,7 +2585,7 @@ Les dépenses de l’action recouvrent :
 ## INDICATEUR 1.1 : Évolution des vitesses moyennes
 
 <!-- tableau id=p107-t274 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2751,7 +2628,7 @@ A LIAISON A Dégagement RN 2x2 voies (110 km/h) RN 2 ou 3 voies (90km/h) Départ
 ## INDICATEUR 1.2 : Évolution des excès de vitesse de plus de 30 km/h et de plus de 40 km/h
 
 <!-- tableau id=p108-t188 pages=108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2791,7 +2668,7 @@ Dépassements > 40 km/h
 ## INDICATEUR 1.3 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashes des radars
 
 <!-- tableau id=p109-t186 pages=109 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2804,7 +2681,7 @@ Source des données : DPICA. Précisions méthodologiques : Il s’agit de l’�
 ## INDICATEUR 1.4 : Disponibilité des radars
 
 <!-- tableau id=p109-t523 pages=109 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2818,10 +2695,8 @@ Source des données : DPICA. Précisions méthodologiques : Il s’agit du ratio
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p110-t221 pages=110 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2834,10 +2709,8 @@ Source des données : DPICA. Précisions méthodologiques : Il s’agit du ratio
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Radars
-
 <!-- tableau id=p111-t207 pages=111 -->
-ACTION n° 01 : Radars
+- **Titre** : ACTION n° 01 : Radars
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2847,10 +2720,8 @@ ACTION n° 01 : Radars
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p111-t346 pages=111 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2911,10 +2782,8 @@ Fonctionnement des structures de pilotage et d’encadrement du CNT : 0,5 millio
 
 Communication : 4 millions € : L’une des composantes essentielles de la politique de développement des systèmes automatiques de contrôle et de sanction est l’acceptabilité sociale d’un tel dispositif et de la règle qu’il contrôle : le respect des vitesses. Ainsi, le développement du contrôle sanction automatisé suppose une large communication pédagogique d’accompagnement sur la vitesse et les radars. Une enveloppe de 4 millions € en AE = CP répond à ce besoin.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p113-t301 pages=113 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3013,10 +2882,8 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p119-t254 pages=119 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -3024,10 +2891,8 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 | Totaux |  | 12 025 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p119-t380 pages=119 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -3040,10 +2905,8 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p120-t255 pages=120 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -3051,10 +2914,8 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 | Totaux |  | 9 000 000 | 15 000 000 | 24 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p120-t380 pages=120 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -3067,10 +2928,8 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p121-t255 pages=121 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -3078,10 +2937,8 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 | Totaux |  | 7 142 342 | 7 142 342 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p121-t380 pages=121 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -3092,10 +2949,8 @@ Outre le programme de financement des radars, le compte spécial intègre, par l
 <!-- p. 122 -->
 <!-- entete-page: 122 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p122-t237 pages=122 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3111,10 +2966,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p123-t236 pages=123 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3194,7 +3047,7 @@ La nouvelle application doit permettre de satisfaire l’ensemble des besoins de
 ## INDICATEUR 1.1 : Taux de réalisation du programme de modernisation du système informatique du FNPC
 
 <!-- tableau id=p126-t262 pages=126 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3208,10 +3061,8 @@ Modalités de calcul : engagements juridiques de l’année, rapportés au coût
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p127-t221 pages=127 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3224,10 +3075,8 @@ Modalités de calcul : engagements juridiques de l’année, rapportés au coût
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Fichier national du permis de conduire
-
 <!-- tableau id=p128-t207 pages=128 -->
-ACTION n° 01 : Fichier national du permis de conduire
+- **Titre** : ACTION n° 01 : Fichier national du permis de conduire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3237,10 +3086,8 @@ ACTION n° 01 : Fichier national du permis de conduire
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p128-t346 pages=128 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3273,10 +3120,8 @@ Objet : Ce compte d’affectation spéciale retrace :
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p130-t233 pages=130 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
@@ -3293,10 +3138,8 @@ Objet : Ce compte d’affectation spéciale retrace :
 <!-- p. 131 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Développement agricole et rural 131 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
-
 <!-- tableau id=p131-t233 pages=131 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -3314,10 +3157,8 @@ Le niveau de collecte de la taxe constaté annuellement est étroitement lié à
 <!-- p. 132 -->
 <!-- entete-page: 132 Développement agricole et rural RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
-
 <!-- tableau id=p132-t233 pages=132 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3332,10 +3173,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- p. 133 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Développement agricole et rural 133 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
-
 <!-- tableau id=p133-t233 pages=133 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3410,10 +3249,8 @@ Les actions mises en œuvre par les organismes ont pour objet notamment :
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p137-t254 pages=137 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3423,10 +3260,8 @@ Les actions mises en œuvre par les organismes ont pour objet notamment :
 | Totaux |  | 400 000 | 90 000 000 | 90 400 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p137-t429 pages=137 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3441,10 +3276,8 @@ Les actions mises en œuvre par les organismes ont pour objet notamment :
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p138-t255 pages=138 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -3454,10 +3287,8 @@ Les actions mises en œuvre par les organismes ont pour objet notamment :
 | Totaux |  | 200 000 | 87 750 000 | 87 950 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p138-t429 pages=138 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -3472,10 +3303,8 @@ Les actions mises en œuvre par les organismes ont pour objet notamment :
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p139-t255 pages=139 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -3486,10 +3315,8 @@ Les actions mises en œuvre par les organismes ont pour objet notamment :
 | Totaux |  | 95 922 | 124 658 988 | 124 754 910 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p139-t442 pages=139 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -3503,10 +3330,8 @@ Les actions mises en œuvre par les organismes ont pour objet notamment :
 <!-- p. 140 -->
 <!-- entete-page: 140 Développement agricole et rural pluriannuel Programme n° 775 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p140-t237 pages=140 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3523,10 +3348,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p141-t236 pages=141 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3619,7 +3442,7 @@ L’objectif principal du programme vise à fournir aux agriculteurs les éléme
 ## INDICATEUR 1.1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable
 
 <!-- tableau id=p144-t358 pages=144 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3633,10 +3456,8 @@ Précision méthodologique : le nombre d’exploitations engagées dans une dém
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p145-t221 pages=145 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3651,10 +3472,8 @@ Précision méthodologique : le nombre d’exploitations engagées dans une dém
 <!-- p. 146 -->
 <!-- entete-page: 146 Développement agricole et rural pluriannuel Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p146-t173 pages=146 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3670,7 +3489,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 5 687 962 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 147 -->
@@ -3678,10 +3497,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Développement agricole et rural pluriannuel
-
 <!-- tableau id=p147-t207 pages=147 -->
-ACTION n° 01 : Développement agricole et rural pluriannuel
+- **Titre** : ACTION n° 01 : Développement agricole et rural pluriannuel
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3691,10 +3508,8 @@ ACTION n° 01 : Développement agricole et rural pluriannuel
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p147-t346 pages=147 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3716,10 +3531,8 @@ La différence en CP, soit 8 millions €, résulte de l'ouverture en PLF 2008 d
 <!-- p. 148 -->
 <!-- entete-page: 148 Développement agricole et rural pluriannuel Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 02 : Fonction support
-
 <!-- tableau id=p148-t196 pages=148 -->
-ACTION n° 02 : Fonction support
+- **Titre** : ACTION n° 02 : Fonction support
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3729,10 +3542,8 @@ ACTION n° 02 : Fonction support
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p148-t335 pages=148 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3796,10 +3607,8 @@ Il est essentiel que l’information obtenue à l’occasion des appels à proje
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p153-t254 pages=153 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3808,10 +3617,8 @@ Il est essentiel que l’information obtenue à l’occasion des appels à proje
 | Totaux |  | 100 000 | 12 000 000 | 12 100 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p153-t384 pages=153 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3825,10 +3632,8 @@ Il est essentiel que l’information obtenue à l’occasion des appels à proje
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p154-t255 pages=154 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -3837,10 +3642,8 @@ Il est essentiel que l’information obtenue à l’occasion des appels à proje
 | Totaux |  | 300 000 | 9 750 000 | 10 050 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p154-t385 pages=154 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -3852,10 +3655,8 @@ Il est essentiel que l’information obtenue à l’occasion des appels à proje
 <!-- p. 155 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 776 Innovation et partenariat 155 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p155-t237 pages=155 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3871,10 +3672,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p156-t236 pages=156 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3966,7 +3765,7 @@ L’objectif ici proposé vise à apprécier la cohérence entre les différents
 ## INDICATEUR 1.1 : Financements impliquant une unité mixte technologique (UMT) ou un réseau mixte thématique (RMT), rapportés aux financements du programme « Innovation et prospective »
 
 <!-- tableau id=p160-t214 pages=160 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3980,10 +3779,8 @@ Observation : l’indicateur rend compte, notamment, de la cohérence des action
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p161-t221 pages=161 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3997,10 +3794,8 @@ Observation : l’indicateur rend compte, notamment, de la cohérence des action
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Innovation et partenariat
-
 <!-- tableau id=p162-t207 pages=162 -->
-ACTION n° 01 : Innovation et partenariat
+- **Titre** : ACTION n° 01 : Innovation et partenariat
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4010,10 +3805,8 @@ ACTION n° 01 : Innovation et partenariat
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p162-t346 pages=162 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4029,10 +3822,8 @@ Le montant des crédits désormais affectés au financement des appels à projet
 <!-- p. 163 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 776 Innovation et partenariat 163 -->
 
-## ACTION n° 02 : Fonction support
-
 <!-- tableau id=p163-t196 pages=163 -->
-ACTION n° 02 : Fonction support
+- **Titre** : ACTION n° 02 : Fonction support
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4042,10 +3833,8 @@ ACTION n° 02 : Fonction support
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p163-t335 pages=163 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4107,10 +3896,8 @@ Chaque produit de cession donne lieu à un traitement différencié, selon que l
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p167-t233 pages=167 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Programme › Contribution au désendettement de l’État | Ministre intéressé › Ministre du budget, des comptes publics et de la fonction publique | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement › 90 000 000 90 000 000 | Solde |
 | --- | --- | --- | --- | --- |
@@ -4124,10 +3911,8 @@ Chaque produit de cession donne lieu à un traitement différencié, selon que l
 <!-- p. 168 -->
 <!-- entete-page: 168 Gestion du patrimoine immobilier de l’État RECETTES ET CRÉDITS PLF 2008 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
-
 <!-- tableau id=p168-t233 pages=168 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -4152,10 +3937,8 @@ Enfin, l’élargissement du compte aux opérations immobilières relatives à d
 <!-- p. 169 -->
 <!-- entete-page: PLF 2008 Gestion du patrimoine immobilier de l’État RECETTES ET CRÉDITS 169 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
-
 <!-- tableau id=p169-t233 pages=169 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4168,10 +3951,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- p. 170 -->
 <!-- entete-page: 170 Gestion du patrimoine immobilier de l’État RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
-
 <!-- tableau id=p170-t233 pages=170 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4221,10 +4002,8 @@ Le programme étant alimenté par une partie du produit des cessions, sa perform
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p175-t254 pages=175 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -4232,10 +4011,8 @@ Le programme étant alimenté par une partie du produit des cessions, sa perform
 | Totaux |  | 90 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p175-t380 pages=175 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -4248,10 +4025,8 @@ Le programme étant alimenté par une partie du produit des cessions, sa perform
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p176-t255 pages=176 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -4259,10 +4034,8 @@ Le programme étant alimenté par une partie du produit des cessions, sa perform
 | Totaux |  | 75 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p176-t380 pages=176 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -4275,10 +4048,8 @@ Le programme étant alimenté par une partie du produit des cessions, sa perform
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p177-t255 pages=177 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -4287,10 +4058,8 @@ Le programme étant alimenté par une partie du produit des cessions, sa perform
 | Totaux |  | 117 930 334 | 278 793 567 | 396 723 901 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p177-t393 pages=177 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -4302,10 +4071,8 @@ Le programme étant alimenté par une partie du produit des cessions, sa perform
 <!-- p. 178 -->
 <!-- entete-page: 178 Contribution au désendettement de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p178-t237 pages=178 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4323,10 +4090,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p179-t236 pages=179 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4373,10 +4138,8 @@ La présentation du programme, à la page précédente, vaut pour l’unique act
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p182-t221 pages=182 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4389,10 +4152,8 @@ La présentation du programme, à la page précédente, vaut pour l’unique act
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Contribution au désendettement de l’État
-
 <!-- tableau id=p183-t207 pages=183 -->
-ACTION n° 01 : Contribution au désendettement de l’État
+- **Titre** : ACTION n° 01 : Contribution au désendettement de l’État
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4402,10 +4163,8 @@ ACTION n° 01 : Contribution au désendettement de l’État
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p183-t346 pages=183 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4500,10 +4259,8 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p188-t254 pages=188 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -4511,10 +4268,8 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 | Totaux |  | 510 000 000 | 300 000 |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p188-t372 pages=188 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -4527,10 +4282,8 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p189-t255 pages=189 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -4538,10 +4291,8 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 | Totaux |  | 425 000 000 | 300 000 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p189-t372 pages=189 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 5 Dépenses d’investissement | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -4552,10 +4303,8 @@ Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût i
 <!-- p. 190 -->
 <!-- entete-page: 190 Dépenses immobilières Programme n° 722 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p190-t237 pages=190 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4571,10 +4320,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p191-t236 pages=191 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4640,7 +4387,7 @@ L’indicateur 1.2  vise à évaluer le respect par France Domaine du programme 
 ## INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle de France Domaine
 
 <!-- tableau id=p194-t414 pages=194 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4652,7 +4399,7 @@ Source des données : France Domaine.
 ## INDICATEUR 1.2 : Pourcentage du nombre d’immeubles vendus par rapport au nombre d’immeubles recensés en fin d’année précédente
 
 <!-- tableau id=p194-t596 pages=194 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4675,7 +4422,7 @@ S’agissant de la réalisation 2006, le nombre de dossiers de remploi (produits
 ## INDICATEUR 2.1 : Pourcentage des opérations immobilières de relogement de services agréées par France Domaine ayant induit une réduction prévisionnelle d’au moins 10 % du coût immobilier par agent
 
 <!-- tableau id=p195-t391 pages=195 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4698,7 +4445,7 @@ La prévision du PAP 2007 consistait à limiter l’écart à 30 % ; pour 2008, 
 ## INDICATEUR 3.1 : Écart moyen entre valeur vénale et prix réalisé à la vente, au titre des ventes d’un montant supérieur à 2 millions d’euros
 
 <!-- tableau id=p196-t401 pages=196 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4712,10 +4459,8 @@ Source de données : France Domaine. Mode de calcul : moyenne des rapports prix 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p197-t221 pages=197 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4728,10 +4473,8 @@ Source de données : France Domaine. Mode de calcul : moyenne des rapports prix 
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Dépenses immobilières
-
 <!-- tableau id=p198-t207 pages=198 -->
-ACTION n° 01 : Dépenses immobilières
+- **Titre** : ACTION n° 01 : Dépenses immobilières
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4741,10 +4484,8 @@ ACTION n° 01 : Dépenses immobilières
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p198-t346 pages=198 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4816,10 +4557,8 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p201-t233 pages=201 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
@@ -4834,10 +4573,8 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 <!-- p. 202 -->
 <!-- entete-page: 202 Participations financières de l’État RECETTES ET CRÉDITS PLF 2008 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
-
 <!-- tableau id=p202-t233 pages=202 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -4869,10 +4606,8 @@ Les recettes du compte ne font pas l’objet d’une affectation ex ante entre l
 <!-- p. 203 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Participations financières de l’État 203 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
-
 <!-- tableau id=p203-t233 pages=203 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4888,10 +4623,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- p. 204 -->
 <!-- entete-page: 204 Participations financières de l’État RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
-
 <!-- tableau id=p204-t233 pages=204 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4956,10 +4689,8 @@ Les emplois des produits des cessions de participations financières qui sont d�
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p209-t254 pages=209 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -4971,10 +4702,8 @@ Les emplois des produits des cessions de participations financières qui sont d�
 | Totaux |  | 800 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p209-t489 pages=209 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -4991,10 +4720,8 @@ Les emplois des produits des cessions de participations financières qui sont d�
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p210-t255 pages=210 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -5006,10 +4733,8 @@ Les emplois des produits des cessions de participations financières qui sont d�
 | Totaux |  | 1 400 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p210-t489 pages=210 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -5026,10 +4751,8 @@ Les emplois des produits des cessions de participations financières qui sont d�
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p211-t255 pages=211 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -5042,10 +4765,8 @@ Les emplois des produits des cessions de participations financières qui sont d�
 | Totaux |  | 24 345 302 | 17 145 870 824 | 17 170 216 126 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p211-t510 pages=211 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -5061,10 +4782,8 @@ Les emplois des produits des cessions de participations financières qui sont d�
 <!-- p. 212 -->
 <!-- entete-page: 212 Opérations en capital intéressant les participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p212-t237 pages=212 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5081,10 +4800,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p213-t236 pages=213 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -5244,7 +4961,7 @@ Quatre indicateurs permettent de mesurer la performance globale des participatio
 ## INDICATEUR 1.1 : Rentabilité opérationnelle des capitaux employés
 
 <!-- tableau id=p218-t744 pages=218 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5259,7 +4976,7 @@ Explication sur la construction de l’indicateur : le résultat net et les capi
 ## INDICATEUR 1.2 : Rentabilité financière des capitaux propres
 
 <!-- tableau id=p219-t203 pages=219 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5271,7 +4988,7 @@ Explication sur la construction de l’indicateur : le résultat net et les capi
 ## INDICATEUR 1.3 : Marge opérationnelle
 
 <!-- tableau id=p219-t352 pages=219 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5283,7 +5000,7 @@ Explication sur la construction de l’indicateur : les charges et produits d’
 ## INDICATEUR 1.4 : Soutenabilité de l’endettement
 
 <!-- tableau id=p219-t500 pages=219 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5296,7 +5013,7 @@ Explication sur la construction de l’indicateur : la dette nette et la trésor
 ## INDICATEUR 1.5 : Distribution de dividendes
 
 <!-- tableau id=p219-t671 pages=219 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Exercice comptable (1) | Unité | 2005 Réalisation › 2005 | 2006 Réalisation › 2006 | 2007 Prévision PAP 2007 › 2007 | 2007 Prévision actualisée › 2007 | 2008 Prévision › 2008 | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5321,7 +5038,7 @@ Le succès des opérations de cessions résulte en second lieu de l’intérêt 
 ## INDICATEUR 2.1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
 <!-- tableau id=p220-t452 pages=220 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5359,7 +5076,7 @@ Source des données : Avis publiés par la Commission des participations et des 
 ## INDICATEUR 2.2 : Taux des commissions versées par l’État à ses conseils
 
 <!-- tableau id=p221-t210 pages=221 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5386,10 +5103,8 @@ Source des données : contrats d’études préalables aux placements et contrat
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p222-t221 pages=222 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5405,10 +5120,8 @@ Source des données : contrats d’études préalables aux placements et contrat
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
-
 <!-- tableau id=p223-t219 pages=223 -->
-ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
+- **Titre** : ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5418,10 +5131,8 @@ ACTION n° 01 : Augmentations de capital, dotations en fonds propres, avances d�
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p223-t356 pages=223 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5438,10 +5149,8 @@ Ces opérations intéressent principalement les entreprises suivantes :
 
 Une réserve de 85 millions € est prévue pour permettre, le cas échéant, l’intervention de l’État actionnaire dans les meilleurs délais.
 
-## ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
-
 <!-- tableau id=p223-t649 pages=223 -->
-ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
+- **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5458,10 +5167,8 @@ Pour 2008, aucune opération relevant de cette action n’est envisagée.
 <!-- p. 224 -->
 <!-- entete-page: 224 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 04 : Autres investissements financiers de nature patrimoniale
-
 <!-- tableau id=p224-t173 pages=224 -->
-ACTION n° 04 : Autres investissements financiers de nature patrimoniale
+- **Titre** : ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5470,10 +5177,8 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p224-t314 pages=224 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5491,10 +5196,8 @@ Il s’agit du versement maximal au Fonds technologique n° 3 (FFT 3), dans le c
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p224-t623 pages=224 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5546,10 +5249,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p229-t254 pages=229 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -5557,10 +5258,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 | Totaux |  | 4 200 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p229-t387 pages=229 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -5573,10 +5272,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p230-t255 pages=230 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -5584,10 +5281,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 | Totaux |  | 3 600 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p230-t387 pages=230 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -5598,10 +5293,8 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 <!-- p. 231 -->
 <!-- entete-page: PLF 2008 Désendettement de l’État et d’établissements publics de l’État CRÉDITS DU PROGRAMME Programme n° 732 231 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p231-t237 pages=231 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5615,10 +5308,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p232-t236 pages=232 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -5670,7 +5361,7 @@ Les deux indicateurs permettent de mesurer la contribution des dotations du prog
 ## INDICATEUR 1.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
 
 <!-- tableau id=p235-t486 pages=235 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2014 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5734,7 +5425,7 @@ Dette nette après dotation
 ## INDICATEUR 1.2 : Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- tableau id=p236-t532 pages=236 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5757,10 +5448,8 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p237-t221 pages=237 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5773,10 +5462,8 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
-
 <!-- tableau id=p238-t207 pages=238 -->
-ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
+- **Titre** : ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l’État
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5786,10 +5473,8 @@ ACTION n° 01 : Désendettement de l’État ou d’établissements publics de l
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p238-t344 pages=238 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5861,10 +5546,8 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p241-t233 pages=241 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Section / Programme |  | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
@@ -5886,10 +5569,8 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 <!-- p. 242 -->
 <!-- entete-page: 242 Pensions RECETTES ET CRÉDITS PLF 2008 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
-
 <!-- tableau id=p242-t233 pages=242-244 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -6090,10 +5771,8 @@ Lignes n°s 95, 96 et 97 : Ces recettes ne proviennent pas de versements du budg
 <!-- p. 248 -->
 <!-- entete-page: 248 Pensions RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
-
 <!-- tableau id=p248-t233 pages=248 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
 | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6123,10 +5802,8 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 <!-- p. 249 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Pensions 249 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
-
 <!-- tableau id=p249-t233 pages=249 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 | Section / Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6203,10 +5880,8 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p253-t254 pages=253 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -6216,10 +5891,8 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 | Totaux |  | 43 439 010 000 | 500 000 | 43 439 510 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p253-t429 pages=253 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -6234,10 +5907,8 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p254-t255 pages=254 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -6247,10 +5918,8 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 | Totaux |  | 42 098 208 548 | 0 | 42 098 208 548 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p254-t429 pages=254 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -6265,10 +5934,8 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p255-t255 pages=255 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -6278,10 +5945,8 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 | Totaux |  | 40 920 855 697 | 487 160 | 2 528 136 091 | 43 449 478 948 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p255-t429 pages=255 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -6294,10 +5959,8 @@ En raison des règles édictées par l’article 20-I de la loi organique relati
 <!-- p. 256 -->
 <!-- entete-page: 256 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p256-t237 pages=256 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6316,10 +5979,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p257-t236 pages=257 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6528,7 +6189,7 @@ L'indicateur est établi comme suit : [Coût SP lu dans la CAC + Coût Trésor P
 ## INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
 <!-- tableau id=p263-t604 pages=263 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6559,7 +6220,7 @@ Trois indicateurs sont proposés, afin de mesurer les effets de la réforme du 2
 ## INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
 <!-- tableau id=p264-t497 pages=264 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6572,7 +6233,7 @@ Précisions méthodologiques : cet indicateur est établi sur la base des seuls 
 ## INDICATEUR 2.2 : Durée moyenne de cotisation
 
 <!-- tableau id=p264-t672 pages=264 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6588,7 +6249,7 @@ Précisions méthodologiques : l’indicateur est établi sur les mêmes bases d
 ## INDICATEUR 2.3 : Part des agents concernés par la décote et par la surcote
 
 <!-- tableau id=p265-t144 pages=265 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6609,7 +6270,7 @@ L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue ent
 ## INDICATEUR 3.1 : Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution
 
 <!-- tableau id=p265-t606 pages=265 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6623,10 +6284,8 @@ Précisions méthodologiques : en ce qui concerne la prévision, les données du
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p266-t221 pages=266 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6636,10 +6295,8 @@ Précisions méthodologiques : en ce qui concerne la prévision, les données du
 | Totaux |  | 43 439 010 000 | 500 000 | 43 439 510 000 | 43 439 010 000 | 500 000 | 43 439 510 000 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p266-t420 pages=266 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6704,10 +6361,8 @@ La dépense pour 2008 est estimée à 138 millions € soit une augmentation de 
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p268-t207 pages=268 -->
-ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6719,10 +6374,8 @@ ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et m
 
 Les dépenses inscrites sous cette action s’imputent en quasi-totalité sur le titre 2. Leur justification est développée plus haut. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p268-t438 pages=268 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6734,10 +6387,8 @@ L'expérience de l'exécution 2006 permet d'estimer à 430 000 € en 2008 les f
 <!-- p. 269 -->
 <!-- entete-page: PLF 2008 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 269 -->
 
-## ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p269-t190 pages=269 -->
-ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6749,10 +6400,8 @@ ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires d
 
 Les dépenses inscrites sous cette action s’imputent en quasi-totalité sur le titre 2. Leur justification est développée plus haut. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p269-t420 pages=269 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6831,10 +6480,8 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p273-t254 pages=273 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -6846,10 +6493,8 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 | Totaux |  | 1 746 971 324 | 8 738 676 | 1 755 710 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p273-t438 pages=273 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -6866,10 +6511,8 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p274-t255 pages=274 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -6881,10 +6524,8 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 | Totaux |  | 1 699 719 000 | 8 660 000 | 1 708 379 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p274-t438 pages=274 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -6901,10 +6542,8 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p275-t255 pages=275 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -6916,10 +6555,8 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 | Totaux |  | 1 696 772 567 | 8 977 954 | 1 705 750 521 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p275-t438 pages=275 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -6934,10 +6571,8 @@ Les objectifs poursuivis par le programme sont identiques à ceux des autres ré
 <!-- p. 276 -->
 <!-- entete-page: 276 Ouvriers des établissements industriels de l’État Programme n° 742 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p276-t237 pages=276 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6954,10 +6589,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p277-t236 pages=277 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -7088,7 +6721,7 @@ Les dépenses de pensions sont ainsi appelées à croître plus rapidement que l
 ## INDICATEUR 1.1 : Âge moyen de la radiation des cadres
 
 <!-- tableau id=p281-t426 pages=281 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7100,7 +6733,7 @@ Précisions méthodologiques : l’indicateur est calculé à partir des départ
 ## INDICATEUR 1.2 : Durée moyenne de cotisation
 
 <!-- tableau id=p281-t599 pages=281 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7117,7 +6750,7 @@ Précisions méthodologiques : les départs à la retraite pour ancienneté et p
 ## INDICATEUR 2.1 : Coût du contrôle de liquidation
 
 <!-- tableau id=p282-t198 pages=282 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7129,7 +6762,7 @@ Précisions méthodologiques : les premières opérations de liquidation des pen
 ## INDICATEUR 2.2 : Rapport entre la rémunération versée par l’État et le montant des prestations servies
 
 <!-- tableau id=p282-t387 pages=282 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7143,7 +6776,7 @@ Précisions méthodologiques : le niveau de la rémunération de la CDC évolue,
 ## INDICATEUR 3.1 : Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p282-t636 pages=282 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7157,10 +6790,8 @@ Précisions méthodologiques : les applications informatiques ne permettent pas 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p283-t221 pages=283 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7172,10 +6803,8 @@ Précisions méthodologiques : les applications informatiques ne permettent pas 
 | Totaux |  | 1 746 971 324 | 8 738 676 | 1 755 710 000 | 1 746 971 324 | 8 738 676 | 1 755 710 000 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p283-t437 pages=283 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7238,10 +6867,8 @@ Total des CHARGES 53,7 Total des PRODUITS 53,7
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Prestations vieillesse et invalidité
-
 <!-- tableau id=p285-t204 pages=285 -->
-ACTION n° 01 : Prestations vieillesse et invalidité
+- **Titre** : ACTION n° 01 : Prestations vieillesse et invalidité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7253,10 +6880,8 @@ ACTION n° 01 : Prestations vieillesse et invalidité
 
 Les dépenses inscrites sous cette action s’imputent en totalité sur le titre 2. Leur justification est développée plus haut.
 
-## ACTION n° 02 : Cessations anticipées d’activité
-
 <!-- tableau id=p285-t449 pages=285 -->
-ACTION n° 02 : Cessations anticipées d’activité
+- **Titre** : ACTION n° 02 : Cessations anticipées d’activité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7271,10 +6896,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- p. 286 -->
 <!-- entete-page: 286 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 03 : Autres dépenses spécifiques
-
 <!-- tableau id=p286-t173 pages=286 -->
-ACTION n° 03 : Autres dépenses spécifiques
+- **Titre** : ACTION n° 03 : Autres dépenses spécifiques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7283,10 +6906,8 @@ ACTION n° 03 : Autres dépenses spécifiques
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p286-t316 pages=286 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7295,10 +6916,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Cette action regroupe les prestations diverses et les allocations supplémentaires au titre de la vieillesse et de l’invalidité, telles les transferts de cotisations réalisés avec le régime général d’assurance vieillesse (CNAVTS) et le régime complémentaire des agents non titulaires des collectivités publiques (IRCANTEC), au titre des titulaires sans droit, les charges financières, ainsi que les charges techniques correspondant aux pertes sur créances irrécouvrables et aux excédents de cotisation sur validations.
 
-## ACTION n° 04 : Gestion du régime
-
 <!-- tableau id=p286-t539 pages=286 -->
-ACTION n° 04 : Gestion du régime
+- **Titre** : ACTION n° 04 : Gestion du régime
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7308,10 +6927,8 @@ ACTION n° 04 : Gestion du régime
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p286-t678 pages=286 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7325,10 +6942,8 @@ Ce montant est stable par rapport aux prévisions pour 2007.
 <!-- p. 287 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 287 -->
 
-## ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
-
 <!-- tableau id=p287-t176 pages=287 -->
-ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
+- **Titre** : ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7343,10 +6958,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- p. 289 -->
 <!-- entete-page: PLF 2008 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 289 -->
 
-## PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
-
 <!-- tableau id=p289-t157 pages=289 -->
-PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
+- **Titre** : PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
 | MINISTRE CONCERNÉ : |  |
 | --- | --- |
@@ -7363,10 +6976,8 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p290-t254 pages=290 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -7380,10 +6991,8 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 | Totaux |  | 13 700 000 | 2 790 729 643 | 2 804 429 643 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p290-t479 pages=290 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -7402,10 +7011,8 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p291-t255 pages=291 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -7419,10 +7026,8 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 | Totaux |  | 13 700 000 | 2 959 766 889 | 2 973 466 889 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p291-t480 pages=291 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -7441,10 +7046,8 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p292-t255 pages=292 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -7458,10 +7061,8 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 | Totaux |  | 21 905 629 | 16 140 283 | 3 071 593 037 | 3 109 638 949 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p292-t480 pages=292 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -7478,10 +7079,8 @@ PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET
 <!-- p. 293 -->
 <!-- entete-page: PLF 2008 Pensions militaires d’invalidité et des victimes de guerre et autres pensions CRÉDITS DU PROGRAMME Programme n° 743 293 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p293-t237 pages=293 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7500,10 +7099,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p294-t236 pages=294 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -7732,10 +7329,8 @@ Le financement de ces deux catégories de pensions s’effectue à partir de cr�
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p301-t221 pages=301 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7749,10 +7344,8 @@ Le financement de ces deux catégories de pensions s’effectue à partir de cr�
 | Totaux |  | 13 700 000 | 2 790 729 643 | 2 804 429 643 | 13 700 000 | 2 790 729 643 | 2 804 429 643 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p301-t462 pages=301 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7774,10 +7367,8 @@ Et c’est au programme du budget général que se trouve développée la justif
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Reconnaissance de la Nation
-
 <!-- tableau id=p302-t207 pages=302 -->
-ACTION n° 01 : Reconnaissance de la Nation
+- **Titre** : ACTION n° 01 : Reconnaissance de la Nation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7787,10 +7378,8 @@ ACTION n° 01 : Reconnaissance de la Nation
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p302-t346 pages=302 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7806,10 +7395,8 @@ Les crédits du budget général alimentent les recettes inscrites en regard de 
 <!-- p. 303 -->
 <!-- entete-page: PLF 2008 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 303 -->
 
-## ACTION n° 02 : Réparation
-
 <!-- tableau id=p303-t196 pages=303 -->
-ACTION n° 02 : Réparation
+- **Titre** : ACTION n° 02 : Réparation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7819,10 +7406,8 @@ ACTION n° 02 : Réparation
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p303-t335 pages=303 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7833,10 +7418,8 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 
 Et c’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
-## ACTION n° 03 : Pensions d’Alsace-Lorraine
-
 <!-- tableau id=p303-t580 pages=303 -->
-ACTION n° 03 : Pensions d’Alsace-Lorraine
+- **Titre** : ACTION n° 03 : Pensions d’Alsace-Lorraine
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7851,10 +7434,8 @@ Les dépenses inscrites sous cette action s’imputent en totalité sur le titre
 <!-- p. 304 -->
 <!-- entete-page: 304 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
-
 <!-- tableau id=p304-t196 pages=304 -->
-ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
+- **Titre** : ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7864,10 +7445,8 @@ ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p304-t335 pages=304 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7881,10 +7460,8 @@ Et c’est au programme du budget général que se trouve développée la justif
 <!-- p. 305 -->
 <!-- entete-page: PLF 2008 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 305 -->
 
-## ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
-
 <!-- tableau id=p305-t196 pages=305 -->
-ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
+- **Titre** : ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7894,10 +7471,8 @@ ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p305-t335 pages=305 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7908,10 +7483,8 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 
 Et c’est au programme du budget général que se trouve développée la justification des crédits de la présente action.
 
-## ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
-
 <!-- tableau id=p305-t542 pages=305 -->
-ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
+- **Titre** : ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7921,10 +7494,8 @@ ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense p
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p305-t681 pages=305 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7938,10 +7509,8 @@ Et c’est au programme du budget général que se trouve développée la justif
 <!-- p. 306 -->
 <!-- entete-page: 306 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 07 : Pensions de l’ORTF
-
 <!-- tableau id=p306-t197 pages=306 -->
-ACTION n° 07 : Pensions de l’ORTF
+- **Titre** : ACTION n° 07 : Pensions de l’ORTF
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7951,10 +7520,8 @@ ACTION n° 07 : Pensions de l’ORTF
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p306-t336 pages=306 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8019,10 +7586,8 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p312-t233 pages=312 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
@@ -8041,10 +7606,8 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- p. 313 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Accords monétaires internationaux 313 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
-
 <!-- tableau id=p313-t233 pages=313 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -8061,10 +7624,8 @@ La nature des opérations retracées par ce compte, en recettes comme en dépens
 <!-- p. 314 -->
 <!-- entete-page: 314 Accords monétaires internationaux RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
-
 <!-- tableau id=p314-t233 pages=314 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8079,10 +7640,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- p. 315 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Accords monétaires internationaux 315 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
-
 <!-- tableau id=p315-t233 pages=315 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8132,10 +7691,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p319-t254 pages=319 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8143,10 +7700,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p319-t380 pages=319 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8159,10 +7714,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p320-t255 pages=320 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -8170,10 +7723,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p320-t380 pages=320 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -8189,7 +7740,7 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 ## 2006 / AUTORISATIONS D’ENGAGEMENT
 
 <!-- tableau id=p321-t295 pages=321 -->
-Numéro et intitulé de l’action / sous-action Total y.c. FDC et ADP
+- **Titre** : Numéro et intitulé de l’action / sous-action Total y.c. FDC et ADP
 
 |  |
 | --- |
@@ -8202,10 +7753,8 @@ Numéro et intitulé de l’action / sous-action Total y.c. FDC et ADP
 <!-- p. 322 -->
 <!-- entete-page: 322 Relations avec l’Union monétaire ouest-africaine Programme n° 811 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p322-t237 pages=322 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8219,10 +7768,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p323-t236 pages=323 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -8291,10 +7838,8 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p326-t221 pages=326 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8307,10 +7852,8 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Relations avec l’Union monétaire ouest-africaine
-
 <!-- tableau id=p327-t204 pages=327 -->
-ACTION n° 01 : Relations avec l’Union monétaire ouest-africaine
+- **Titre** : ACTION n° 01 : Relations avec l’Union monétaire ouest-africaine
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8320,10 +7863,8 @@ ACTION n° 01 : Relations avec l’Union monétaire ouest-africaine
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p327-t343 pages=327 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8370,10 +7911,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p331-t254 pages=331 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8381,10 +7920,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p331-t380 pages=331 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8397,10 +7934,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p332-t255 pages=332 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -8408,10 +7943,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p332-t380 pages=332 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -8422,10 +7955,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- p. 333 -->
 <!-- entete-page: PLF 2008 Relations avec l’Union monétaire d’Afrique centrale CRÉDITS DU PROGRAMME Programme n° 812 333 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p333-t237 pages=333 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8439,10 +7970,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p334-t236 pages=334 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -8513,10 +8042,8 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p337-t221 pages=337 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8529,10 +8056,8 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Relations avec l’Union monétaire d’Afrique centrale
-
 <!-- tableau id=p338-t204 pages=338 -->
-ACTION n° 01 : Relations avec l’Union monétaire d’Afrique centrale
+- **Titre** : ACTION n° 01 : Relations avec l’Union monétaire d’Afrique centrale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8542,10 +8067,8 @@ ACTION n° 01 : Relations avec l’Union monétaire d’Afrique centrale
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p338-t343 pages=338 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8592,10 +8115,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p343-t254 pages=343 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8603,10 +8124,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p343-t380 pages=343 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8619,10 +8138,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p344-t255 pages=344 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -8630,10 +8147,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p344-t380 pages=344 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -8644,10 +8159,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 <!-- p. 345 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 813 Relations avec l’Union des Comores 345 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p345-t237 pages=345 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8661,10 +8174,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p346-t236 pages=346 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -8735,10 +8246,8 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p349-t221 pages=349 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8751,10 +8260,8 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Relations avec l’Union des Comores
-
 <!-- tableau id=p350-t204 pages=350 -->
-ACTION n° 01 : Relations avec l’Union des Comores
+- **Titre** : ACTION n° 01 : Relations avec l’Union des Comores
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8764,10 +8271,8 @@ ACTION n° 01 : Relations avec l’Union des Comores
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p350-t343 pages=350 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8808,10 +8313,8 @@ Il est débité du montant des avances accordées et crédité des remboursement
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p352-t233 pages=352 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
@@ -8831,10 +8334,8 @@ Il est débité du montant des avances accordées et crédité des remboursement
 <!-- p. 353 -->
 <!-- entete-page: PLF 2008 Avances à divers services de l’État ou organismes gérant des services publics RECETTES ET CRÉDITS 353 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
-
 <!-- tableau id=p353-t233 pages=353 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -8865,10 +8366,8 @@ Le remboursement des avances consenties en 2005 et 2006 au budget annexe « Cont
 <!-- p. 354 -->
 <!-- entete-page: 354 Avances à divers services de l’État ou organismes gérant des services publics RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
-
 <!-- tableau id=p354-t233 pages=354 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8883,10 +8382,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- p. 355 -->
 <!-- entete-page: PLF 2008 Avances à divers services de l’État ou organismes gérant des services publics RECETTES ET CRÉDITS 355 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
-
 <!-- tableau id=p355-t233 pages=355 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8941,10 +8438,8 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p359-t254 pages=359 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8952,10 +8447,8 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 | Totaux |  | 7 500 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p359-t395 pages=359 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -8968,10 +8461,8 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p360-t255 pages=360 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -8979,10 +8470,8 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 | Totaux |  | 14 000 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p360-t395 pages=360 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -8995,10 +8484,8 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p361-t255 pages=361 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -9007,10 +8494,8 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 | Totaux |  | 12 073 320 783 | 12 073 320 783 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p361-t432 pages=361 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -9029,10 +8514,8 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 | › Programme n° 821 | CRÉDITS DU PROGRAMME |
 <!-- /tableau -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p362-t237 pages=362 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9046,10 +8529,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p363-t236 pages=363 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -9134,7 +8615,7 @@ Les avances mises en œuvre en 2003, 2004 et 2005 se sont de fait pliées à cet
 ## INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p367-t183 pages=367 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9155,10 +8636,8 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p368-t221 pages=368 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9171,10 +8650,8 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de la politique agricole commune
-
 <!-- tableau id=p369-t219 pages=369 -->
-ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de la politique agricole commune
+- **Titre** : ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de la politique agricole commune
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9184,10 +8661,8 @@ ACTION n° 01 : Avances au titre du préfinancement des aides communautaires de 
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p369-t353 pages=369 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9239,10 +8714,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p373-t254 pages=373 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -9250,10 +8723,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 | Totaux |  | 50 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p373-t395 pages=373 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -9266,10 +8737,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p374-t255 pages=374 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -9277,10 +8746,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 | Totaux |  | 50 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p374-t395 pages=374 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -9291,10 +8758,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- p. 375 -->
 <!-- entete-page: PLF 2008 Avances à des organismes distincts de l’État et gérant des services publics CRÉDITS DU PROGRAMME Programme n° 823 375 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p375-t237 pages=375 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9308,10 +8773,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p376-t236 pages=376 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -9406,7 +8869,7 @@ L'objectif reste celui du strict respect des règles de durée.
 ## INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p380-t316 pages=380 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9418,7 +8881,7 @@ Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation
 ## INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- tableau id=p380-t534 pages=380 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9437,10 +8900,8 @@ Source des données : DGTPE.
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p381-t221 pages=381 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9453,10 +8914,8 @@ Source des données : DGTPE.
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des services publics
-
 <!-- tableau id=p382-t207 pages=382 -->
-ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des services publics
+- **Titre** : ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des services publics
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9466,10 +8925,8 @@ ACTION n° 01 : Avances à des organismes distincts de l’État et gérant des 
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p382-t341 pages=382 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9523,10 +8980,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p387-t254 pages=387 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -9535,10 +8990,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 | Totaux |  | 103 700 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p387-t387 pages=387 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -9552,10 +9005,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p388-t255 pages=388 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -9564,10 +9015,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 | Totaux |  | 103 700 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p388-t387 pages=388 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -9579,10 +9028,8 @@ Dans le cadre des règles financières applicables en matière d'avances, fixée
 <!-- p. 389 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 824 Avances à des services de l’État 389 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p389-t237 pages=389 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9596,10 +9043,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p390-t236 pages=390 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -9690,7 +9135,7 @@ L'objectif reste celui du strict respect des règles de durée.
 ## INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p394-t316 pages=394 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9702,7 +9147,7 @@ Précision méthodologique : l'article 24 de la LOLF prévoit qu'un décret en C
 ## INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- tableau id=p394-t524 pages=394 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9719,10 +9164,8 @@ Précision méthodologique : l'article 24 de la LOLF prévoit qu'un décret en C
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p395-t221 pages=395 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9735,10 +9178,8 @@ Précision méthodologique : l'article 24 de la LOLF prévoit qu'un décret en C
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Avances au budget annexe « Contrôle et exploitation aériens »
-
 <!-- tableau id=p396-t207 pages=396 -->
-ACTION n° 01 : Avances au budget annexe « Contrôle et exploitation aériens »
+- **Titre** : ACTION n° 01 : Avances au budget annexe « Contrôle et exploitation aériens »
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -9748,10 +9189,8 @@ ACTION n° 01 : Avances au budget annexe « Contrôle et exploitation aériens �
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p396-t341 pages=396 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9811,10 +9250,8 @@ Cette nouvelle structuration, souhaitée par le Parlement, permet de mieux rendr
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p399-t233 pages=399 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Programme › France Télévisions | Ministre intéressé › Ministre du budget, des comptes publics et de la fonction publique | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement › 1 985 845 000 1 985 845 000 | Solde |
 | --- | --- | --- | --- | --- |
@@ -9831,10 +9268,8 @@ Cette nouvelle structuration, souhaitée par le Parlement, permet de mieux rendr
 <!-- p. 400 -->
 <!-- entete-page: 400 Avances à l’audiovisuel public RECETTES ET CRÉDITS PLF 2008 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
-
 <!-- tableau id=p400-t233 pages=400 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -9871,10 +9306,8 @@ Dès lors, l’ensemble des ressources du service public de l’audiovisuel pour
 
 Ces moyens supplémentaires permettront notamment de poursuivre le déploiement de la télévision numérique terrestre (TNT), de développer la télévision en haute définition, d’enrichir les grilles des programmes, de développer le sous-titrage des programmes pour les personnes sourdes et malentendantes, de commencer les travaux effectifs de réhabilitation de la Maison de la Radio et d’accélérer le plan de sauvegarde et de numérisation de l’INA.
 
-## Tableau récapitulatif des ressources du service public de l'audiovisuel :
-
 <!-- tableau id=p401-t255 pages=401 -->
-Tableau récapitulatif des ressources du service public de l'audiovisuel :
+- **Titre** : Tableau récapitulatif des ressources du service public de l'audiovisuel :
 
 | En millions € | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -9892,10 +9325,8 @@ Tableau récapitulatif des ressources du service public de l'audiovisuel :
 <!-- p. 402 -->
 <!-- entete-page: 402 Avances à l’audiovisuel public RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
-
 <!-- tableau id=p402-t233 pages=402 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 | Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9914,10 +9345,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 <!-- p. 403 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Avances à l’audiovisuel public 403 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
-
 <!-- tableau id=p403-t233 pages=403 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 | Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10021,10 +9450,8 @@ Télévisions
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p408-t254 pages=408 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -10032,10 +9459,8 @@ Télévisions
 | Totaux |  | 1 985 845 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p408-t379 pages=408 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -10048,10 +9473,8 @@ Télévisions
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p409-t255 pages=409 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -10059,10 +9482,8 @@ Télévisions
 | Totaux |  | 1 918 990 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p409-t379 pages=409 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -10073,10 +9494,8 @@ Télévisions
 <!-- p. 410 -->
 <!-- entete-page: 410 France Télévisions Programme n° 841 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p410-t237 pages=410 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10094,7 +9513,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p411-t321 pages=411 unite="(En millions d’euros)" -->
+<!-- tableau id=p411-t321 pages=411 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -10112,10 +9533,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p412-t236 pages=412 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -10205,7 +9624,7 @@ Une partie de l’audience de France Télévisions n’est pas mesurée sur la t
 ## INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique, pour le groupe France Télévisions
 
 <!-- tableau id=p417-t175 pages=417 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10236,7 +9655,7 @@ Précisions méthodologiques : part des programmes de création française dans 
 ## INDICATEUR 1.2 : Audience des chaînes du groupe France Télévisions
 
 <!-- tableau id=p417-t558 pages=417 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10259,7 +9678,7 @@ Source : Médiamétrie.
 <!-- entete-page: 418 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2008 -->
 
 <!-- tableau id=p418-t144 pages=418 -->
-Indicateur de contexte 1-2-2 : Structure de l’audience du groupe France Télévisions
+- **Titre** : Indicateur de contexte 1-2-2 : Structure de l’audience du groupe France Télévisions
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation |
 | --- | --- | --- | --- |
@@ -10271,7 +9690,7 @@ Précisions méthodologiques : part d’audience de FTV sur les 4-49 ans / part 
 ## INDICATEUR 1.3 : Part des programmes de France Télévisions adaptés au public sourd et malentendant, hors publicité et habillage antenne
 
 <!-- tableau id=p418-t313 pages=418 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10283,7 +9702,7 @@ Précisions méthodologiques : pourcentage des programmes produits ou achetés q
 ## INDICATEUR 1.4 : Taux de pénétration des sites Internet du groupe France Télévisions
 
 <!-- tableau id=p418-t511 pages=418 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10304,7 +9723,7 @@ L’indicateur retenu pour mesurer la réalisation de cet objectif est défini p
 ## INDICATEUR 2.1 : Part des dépenses de programmes dans les dépenses totales, pour les chaînes du groupe France Télévisions
 
 <!-- tableau id=p419-t354 pages=419 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10331,7 +9750,7 @@ Un indicateur permet de mesurer la performance dans ce domaine :
 ## INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation, pour le groupe France Télévisions
 
 <!-- tableau id=p420-t585 pages=420 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10346,7 +9765,7 @@ Précision méthodologique : charges de personnel de diffuseur (France 2, France
 ## INDICATEUR 3.2 : Part de l’emploi précaire dans l’emploi total, pour le groupe France Télévisions
 
 <!-- tableau id=p421-t184 pages=421 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10358,7 +9777,7 @@ Précision méthodologique : ETP moyen non permanent (France 2, France 3, France
 ## INDICATEUR 3.3 : Part des ressources propres rapportées aux ressources totales, pour le groupe France Télévisions
 
 <!-- tableau id=p421-t377 pages=421 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10372,10 +9791,8 @@ Précisions méthodologiques : (publicité + recettes diverses des diffuseurs + 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p422-t221 pages=422 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10388,10 +9805,8 @@ Précisions méthodologiques : (publicité + recettes diverses des diffuseurs + 
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : France Télévisions
-
 <!-- tableau id=p423-t207 pages=423 -->
-ACTION n° 01 : France Télévisions
+- **Titre** : ACTION n° 01 : France Télévisions
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10401,10 +9816,8 @@ ACTION n° 01 : France Télévisions
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p423-t341 pages=423 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10443,7 +9856,7 @@ Au total, les charges de France Télévisions devraient augmenter de 2,9 %, soit
 Le résultat opérationnel du groupe devrait atteindre 4,2 millions € et le résultat net sera maintenu à l’équilibre, ce qui, compte tenu de besoins en investissement importants, devrait amener France Télévisions à consommer une part importante de sa trésorerie.
 
 <!-- tableau id=p424-t330 pages=424 -->
-Le budget 2008 devrait donc se composer comme suit (avec pour mémoire le réalisé 2006 et le budget 2007) :
+- **Titre** : Le budget 2008 devrait donc se composer comme suit (avec pour mémoire le réalisé 2006 et le budget 2007) :
 
 | COMPTE DE RÉSULTAT de FTV (France 2, France 3, France 4 et RFO) En millions € hors taxes | Réalisé 2006 | Budget 2007 | Évolution 2007 / 2006 | PLF 2008 | PLF 2008 / Budget 2007 › Écart | PLF 2008 / Budget 2007 › Évol. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10559,10 +9972,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p430-t254 pages=430 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -10570,10 +9981,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 | Totaux |  | 223 333 540 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p430-t379 pages=430 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -10586,10 +9995,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p431-t255 pages=431 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -10597,10 +10004,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 | Totaux |  | 214 328 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p431-t379 pages=431 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -10611,10 +10016,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 <!-- p. 432 -->
 <!-- entete-page: 432 ARTE-France Programme n° 842 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p432-t237 pages=432 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10632,7 +10035,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-<!-- tableau id=p433-t333 pages=433 unite="(En millions d’euros)" -->
+<!-- tableau id=p433-t333 pages=433 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -10650,10 +10055,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p434-t236 pages=434 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -10730,7 +10133,7 @@ Conformément à la loi du 11 février 2005 pour l’égalité des chances, la p
 ## INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique, pour ARTE France
 
 <!-- tableau id=p438-t413 pages=438 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10769,7 +10172,7 @@ Précisions méthodologiques : part des œuvres européennes (fiction, cinéma, 
 ## INDICATEUR 1.2 : Audience d’ARTE France
 
 <!-- tableau id=p439-t193 pages=439 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10789,7 +10192,7 @@ Précisions méthodologiques : cet indicateur mesure le poids des 25-49 ans dans
 ## INDICATEUR 1.3 : Part des programmes d’ARTE France adaptés au public sourd et malentendant, hors publicité et habillage antenne
 
 <!-- tableau id=p439-t468 pages=439 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10810,7 +10213,7 @@ L’indicateur défini ci-après contribue à ce titre à la mesure de la perfor
 ## INDICATEUR 2.1 : Part des dépenses de programmes dans les dépenses totales d’ARTE France
 
 <!-- tableau id=p440-t328 pages=440 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10826,7 +10229,7 @@ Un indicateur permet de suivre cette évolution pour ARTE France : la part des c
 ## INDICATEUR 3.1 : Part des charges de personnel dans les dépenses totales d’ARTE France
 
 <!-- tableau id=p440-t661 pages=440 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10840,10 +10243,8 @@ Précision méthodologique : budget permanent + budget renfort et remplacement /
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p441-t221 pages=441 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10856,10 +10257,8 @@ Précision méthodologique : budget permanent + budget renfort et remplacement /
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : ARTE-France
-
 <!-- tableau id=p442-t207 pages=442 -->
-ACTION n° 01 : ARTE-France
+- **Titre** : ACTION n° 01 : ARTE-France
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10869,10 +10268,8 @@ ACTION n° 01 : ARTE-France
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p442-t341 pages=442 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10901,7 +10298,7 @@ Au total, les charges d’Arte France devraient augmenter de 4,2 %, soit de 9 mi
 L’équilibre du budget sera obtenu comme les années précédentes par un prélèvement sur le fond de roulement de 1,4 million €, la situation financière (trésorerie, capitaux propres) de la société étant suffisamment saine pour l’absorber. ARTE France s’est engagée à reconstituer ce fond de roulement au moment où les économies liées à l’extinction de l’analogique porteront leur fruit.
 
 <!-- tableau id=p443-t211 pages=443 -->
-Le budget 2008 devrait donc se décomposer comme suit (avec pour mémoire le réalisé 2006 et le budget 2007) :
+- **Titre** : Le budget 2008 devrait donc se décomposer comme suit (avec pour mémoire le réalisé 2006 et le budget 2007) :
 
 | Demande budgétaire* de ARTE FRANCE En millions € hors taxes | Réalisé 2006 | Budget 2007 | PLF 2008 | PLF 2008 / Budget 2007 › Écart | PLF 2008 / Budget 2007 › Évol. | Rappel de l’évolution de la ressource publique 2007 / 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10931,7 +10328,7 @@ Le budget 2008 devrait donc se décomposer comme suit (avec pour mémoire le ré
 | Total des charges | 207,3 | 213,3 | 222,2 | \+ 9,0 | \+ 4,2 % |  |
 | Résultat budgétaire | 0,3 | 0 | 0 |  |  |  |
 
-* Compte tenu de la part de la redevance d’équipement dans le financement public d’ARTE France (42 %), les besoins de la société sont présentés non en compte de résultat mais en tableau budgétaire.
+- **Note** : * Compte tenu de la part de la redevance d’équipement dans le financement public d’ARTE France (42 %), les besoins de la société sont présentés non en compte de résultat mais en tableau budgétaire.
 <!-- /tableau -->
 
 <!-- p. 445 -->
@@ -11048,10 +10445,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p448-t254 pages=448 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -11059,10 +10454,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 | Totaux |  | 539 455 560 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p448-t379 pages=448 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -11075,10 +10468,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p449-t255 pages=449 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -11086,10 +10477,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 | Totaux |  | 518 872 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p449-t379 pages=449 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -11100,10 +10489,8 @@ Pour tenir compte des travaux menés sur la stratégie et la mesure des performa
 <!-- p. 450 -->
 <!-- entete-page: 450 Radio France Programme n° 843 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p450-t237 pages=450 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11121,7 +10508,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-<!-- tableau id=p451-t333 pages=451 unite="(En millions d’euros)" -->
+<!-- tableau id=p451-t333 pages=451 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -11139,10 +10528,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p452-t236 pages=452 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -11241,7 +10628,7 @@ Les cibles des indicateurs par chaîne sur le contenu musical de leur programmat
 ## INDICATEUR 1.1 : Audience des antennes de Radio France
 
 <!-- tableau id=p456-t186 pages=456 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11285,7 +10672,7 @@ Précisions méthodologiques : part d’audience de Radio France sur les 13-34 a
 ## INDICATEUR 1.2 : Diversité de la programmation musicale sur les antennes de Radio France
 
 <!-- tableau id=p457-t184 pages=457 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11317,7 +10704,7 @@ Cet indicateur a pour objet la mesure de l’évolution de la productivité appa
 ## INDICATEUR 2.1 : Volume d’heures produites et diffusées par Radio France, rapporté au total des effectifs permanents
 
 <!-- tableau id=p458-t461 pages=458 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11329,7 +10716,7 @@ Précisions méthodologiques : pour la prévision 2008 et la cible 2009, les hyp
 ## INDICATEUR 2.2 : Coût de l’heure produite et diffusée par Radio France
 
 <!-- tableau id=p458-t650 pages=458 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11360,7 +10747,7 @@ L’objectif est de maintenir le ratio au-dessus de 11 %.
 ## INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation, pour Radio France
 
 <!-- tableau id=p459-t468 pages=459 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11372,7 +10759,7 @@ Précision méthodologique : l’évolution prévisionnelle de cet indicateur es
 ## INDICATEUR 3.2 : Part des ressources propres dans les ressources totales, pour Radio France
 
 <!-- tableau id=p459-t659 pages=459 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11386,10 +10773,8 @@ Précision méthodologique : (ressources publicitaires + vente et prestations de
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p460-t221 pages=460 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11402,10 +10787,8 @@ Précision méthodologique : (ressources publicitaires + vente et prestations de
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Radio France
-
 <!-- tableau id=p461-t207 pages=461 -->
-ACTION n° 01 : Radio France
+- **Titre** : ACTION n° 01 : Radio France
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11415,10 +10798,8 @@ ACTION n° 01 : Radio France
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p461-t341 pages=461 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11467,7 +10848,7 @@ Enfin, Radio France poursuivra des objectifs d'amélioration de sa gestion, dans
 L’évolution de + 1,9 % des charges opérationnelles de la société en 2008 intègre une hausse de 2,6 % des charges de personnels et une progression maîtrisée des dépenses d’activité courante.
 
 <!-- tableau id=p462-t257 pages=462 -->
-Le budget 2008 devrait donc se composer comme suit (avec pour mémoire le budget 2007) :
+- **Titre** : Le budget 2008 devrait donc se composer comme suit (avec pour mémoire le budget 2007) :
 
 | Budget PLF 2008 2007 En millions d’euros Redevance de fonctionnement 502,0 514,1 Publicité de parrainage 45,1 46,5 Autres produits d’exploitation 21,3 21,9 | Budget PLF 2008 2007 En millions d’euros Redevance de fonctionnement 502,0 514,1 Publicité de parrainage 45,1 46,5 Autres produits d’exploitation 21,3 21,9 | Budget PLF 2008 2007 En millions d’euros Redevance de fonctionnement 502,0 514,1 Publicité de parrainage 45,1 46,5 Autres produits d’exploitation 21,3 21,9 › 514,1 46,5 21,9 | PLF 2008 / Budget 2007 › Écart › \+ 12,0 + 1,4 + 0,6 | PLF 2008 / Budget 2007 › Évolution › \+ 2,4 % + 3,0 % + 2,8 % |
 | --- | --- | --- | --- | --- |
@@ -11484,7 +10865,7 @@ Le budget 2008 devrait donc se composer comme suit (avec pour mémoire le budget
 <!-- /tableau -->
 
 <!-- tableau id=p462-t466 pages=462 -->
-Financement de la réhabilitation de la Maison de la Radio :
+- **Titre** : Financement de la réhabilitation de la Maison de la Radio :
 
 | En millions d’euros | Budget 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -11496,7 +10877,7 @@ Financement de la réhabilitation de la Maison de la Radio :
 <!-- /tableau -->
 
 <!-- tableau id=p462-t567 pages=462 -->
-Évolution de la ressource publique de Radio France :
+- **Titre** : Évolution de la ressource publique de Radio France :
 
 | En millions d’euros, hors taxes | Budget 2007 | PLF 2008 | Écart | Évolution |
 | --- | --- | --- | --- | --- |
@@ -11566,10 +10947,8 @@ Internationale (RFI) - INDICATEUR 2.2 : Part de l’emploi non permanent dans l�
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p467-t254 pages=467 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -11577,10 +10956,8 @@ Internationale (RFI) - INDICATEUR 2.2 : Part de l’emploi non permanent dans l�
 | Totaux |  | 58 717 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p467-t379 pages=467 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -11593,10 +10970,8 @@ Internationale (RFI) - INDICATEUR 2.2 : Part de l’emploi non permanent dans l�
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p468-t255 pages=468 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -11604,10 +10979,8 @@ Internationale (RFI) - INDICATEUR 2.2 : Part de l’emploi non permanent dans l�
 | Totaux |  | 57 717 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p468-t379 pages=468 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -11618,10 +10991,8 @@ Internationale (RFI) - INDICATEUR 2.2 : Part de l’emploi non permanent dans l�
 <!-- p. 469 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 844 Radio France Internationale 469 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p469-t237 pages=469 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11639,7 +11010,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-<!-- tableau id=p470-t333 pages=470 unite="(En millions d’euros)" -->
+<!-- tableau id=p470-t333 pages=470 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -11657,10 +11030,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p471-t236 pages=471 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -11712,7 +11083,7 @@ L’indicateur présenté dans le programme « Audiovisuel extérieur » (budget
 ## INDICATEUR 1.1 : Nombre de visiteurs uniques du site Internet de Radio France Internationale (RFI)
 
 <!-- tableau id=p474-t414 pages=474 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11743,7 +11114,7 @@ Ces deux indicateurs complètent celui inscrit au programme n° 115 du budget g�
 ## INDICATEUR 2.1 : Part des charges de personnel dans les charges d’exploitation, pour Radio France Internationale (RFI)
 
 <!-- tableau id=p475-t475 pages=475 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11755,7 +11126,7 @@ Précision méthodologique : la prévision actualisée 2007 est en augmentation 
 ## INDICATEUR 2.2 : Part de l’emploi non permanent dans l’emploi total, pour Radio France Internationale (RFI)
 
 <!-- tableau id=p475-t657 pages=475 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11769,10 +11140,8 @@ Précision méthodologique : masse salariale des non permanents / masse salarial
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p476-t221 pages=476 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11785,10 +11154,8 @@ Précision méthodologique : masse salariale des non permanents / masse salarial
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Radio France Internationale
-
 <!-- tableau id=p477-t207 pages=477 -->
-ACTION n° 01 : Radio France Internationale
+- **Titre** : ACTION n° 01 : Radio France Internationale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11798,10 +11165,8 @@ ACTION n° 01 : Radio France Internationale
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p477-t341 pages=477 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11925,10 +11290,8 @@ En contrepartie des engagements de l'établissement public, l'État s'engage sur
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p484-t254 pages=484 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -11936,10 +11299,8 @@ En contrepartie des engagements de l'établissement public, l'État s'engage sur
 | Totaux |  | 83 313 600 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p484-t379 pages=484 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -11952,10 +11313,8 @@ En contrepartie des engagements de l'établissement public, l'État s'engage sur
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p485-t255 pages=485 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -11963,10 +11322,8 @@ En contrepartie des engagements de l'établissement public, l'État s'engage sur
 | Totaux |  | 80 455 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p485-t379 pages=485 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- |
@@ -11977,10 +11334,8 @@ En contrepartie des engagements de l'établissement public, l'État s'engage sur
 <!-- p. 486 -->
 <!-- entete-page: 486 Institut national de l’audiovisuel Programme n° 845 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p486-t237 pages=486 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11998,7 +11353,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-<!-- tableau id=p487-t333 pages=487 unite="(En millions d’euros)" -->
+<!-- tableau id=p487-t333 pages=487 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -12016,10 +11373,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p488-t236 pages=488 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -12129,7 +11484,7 @@ L’objectif est de restituer au public, dans le respect des ayants droit, les i
 ## INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p491-t607 pages=491 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12144,7 +11499,7 @@ Précision méthodologique : nombre d’heures sauvegardées sur support numéri
 ## INDICATEUR 1.2 : Part du chiffre d’affaires de l’Institut national de l’audiovisuel (INA) résultant des cessions de droits, au sein de son chiffre d’affaires total
 
 <!-- tableau id=p492-t196 pages=492 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12156,7 +11511,7 @@ Précision méthodologique : chiffre d’affaires des directions « Marketing ve
 ## INDICATEUR 1.3 : Nombre d’heures accessibles en ligne pour le grand public (INA)
 
 <!-- tableau id=p492-t376 pages=492 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12187,7 +11542,7 @@ Cet indicateur doit permettre de vérifier que l’intensification et la diversi
 ## INDICATEUR 2.1 : Frais de personnels rapportés aux dépenses totales (INA)
 
 <!-- tableau id=p493-t186 pages=493 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12199,7 +11554,7 @@ Précision méthodologique : coût du personnel permanent / (coût de personnel 
 ## INDICATEUR 2.2 : Frais généraux rapportés aux charges d’exploitation (INA)
 
 <!-- tableau id=p493-t358 pages=493 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12211,7 +11566,7 @@ Source des données : INA : COM 2005-2009 et rapport d’exécution du COM 2005-
 ## INDICATEUR 2.3 : Part des ressources propres rapportées aux ressources totales (INA)
 
 <!-- tableau id=p493-t520 pages=493 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12225,10 +11580,8 @@ Précision méthodologique : recettes commerciales / recettes totales. Source de
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p494-t221 pages=494 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12241,10 +11594,8 @@ Précision méthodologique : recettes commerciales / recettes totales. Source de
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Institut national de l’audiovisuel
-
 <!-- tableau id=p495-t207 pages=495 -->
-ACTION n° 01 : Institut national de l’audiovisuel
+- **Titre** : ACTION n° 01 : Institut national de l’audiovisuel
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12254,10 +11605,8 @@ ACTION n° 01 : Institut national de l’audiovisuel
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p495-t341 pages=495 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12346,10 +11695,8 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p499-t233 pages=499 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Section / Programme |  | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
@@ -12370,10 +11717,8 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 <!-- p. 500 -->
 <!-- entete-page: 500 Avances aux collectivités territoriales RECETTES ET CRÉDITS PLF 2008 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
-
 <!-- tableau id=p500-t233 pages=500 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -12419,10 +11764,8 @@ Cet excédent est dû à plusieurs facteurs :
 <!-- p. 502 -->
 <!-- entete-page: 502 Avances aux collectivités territoriales RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
-
 <!-- tableau id=p502-t233 pages=502 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
 | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12441,10 +11784,8 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 <!-- p. 503 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Avances aux collectivités territoriales 503 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
-
 <!-- tableau id=p503-t233 pages=503 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 | Section / Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12492,10 +11833,8 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p507-t254 pages=507 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -12511,10 +11850,8 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 | Totaux |  | 6 800 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p507-t497 pages=507 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -12535,10 +11872,8 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p508-t255 pages=508 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -12554,10 +11889,8 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 | Totaux |  | 6 800 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p508-t497 pages=508 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -12578,10 +11911,8 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p509-t255 pages=509 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -12597,10 +11928,8 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 | Totaux |  | 45 735 | 45 735 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p509-t497 pages=509 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -12619,10 +11948,8 @@ La stratégie du programme consiste à traiter les demandes dans des délais ré
 <!-- p. 510 -->
 <!-- entete-page: 510 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p510-t237 pages=510 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12636,10 +11963,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p511-t236 pages=511 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -12734,10 +12059,8 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 million
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p515-t221 pages=515 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12753,10 +12076,8 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 million
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales
-
 <!-- tableau id=p516-t219 pages=516 -->
-ACTION n° 01 : Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales
+- **Titre** : ACTION n° 01 : Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12766,10 +12087,8 @@ ACTION n° 01 : Avances de l’article 70 de la loi du 31 mars 1932 et de l’ar
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p516-t353 pages=516 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12791,10 +12110,8 @@ Le solde de ces crédits, qui s'élève à 1 289 295 €, est réservé à la pr
 <!-- p. 517 -->
 <!-- entete-page: PLF 2008 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 517 -->
 
-## ACTION n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales
-
 <!-- tableau id=p517-t208 pages=517 -->
-ACTION n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales
+- **Titre** : ACTION n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12804,10 +12121,8 @@ ACTION n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p517-t342 pages=517 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12816,10 +12131,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 La provision inscrite en 2007 est reconduite en 2008, afin de pouvoir donner satisfaction dans les meilleurs délais à une éventuelle demande d'utilisation de ce dispositif par une ou plusieurs collectivités.
 
-## ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
-
 <!-- tableau id=p517-t546 pages=517 -->
-ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
+- **Titre** : ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12836,10 +12149,8 @@ ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 
 <!-- p. 518 -->
 <!-- entete-page: 518 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
-
 <!-- tableau id=p518-t196 pages=518 -->
-ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
+- **Titre** : ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12916,10 +12227,8 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p523-t254 pages=523 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -12928,10 +12237,8 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 | Totaux |  | 80 794 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p523-t448 pages=523 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -12945,10 +12252,8 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p524-t255 pages=524 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -12957,10 +12262,8 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 | Totaux |  | 78 341 824 606 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p524-t448 pages=524 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -12974,10 +12277,8 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p525-t255 pages=525 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12985,10 +12286,8 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 | Totaux |  | 6 575 503 255 | 2 233 951 819 | 3 788 352 409 | 61 209 272 224 | 73 807 079 707 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p525-t411 pages=525 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13006,10 +12305,8 @@ Aussi, la performance du programme s’apprécie principalement à l’aune du r
 | › Programme n° 833 | CRÉDITS DU PROGRAMME |
 <!-- /tableau -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p526-t237 pages=526 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13031,10 +12328,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p527-t236 pages=527 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -13123,7 +12418,7 @@ Il convient d’observer qu’au titre d’un mois donné les versements d’ava
 ## INDICATEUR 1.1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue
 
 <!-- tableau id=p531-t414 pages=531 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13146,7 +12441,7 @@ Il convient d’observer, qu’au titre d’un mois donné, les versements d’a
 ## INDICATEUR 2.1 : Pourcentage des opérations de versement réalisées par le comptable à la date prévue
 
 <!-- tableau id=p532-t393 pages=532 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13179,7 +12474,7 @@ A titre indicatif, pour 2006, le montant versé en janvier 2007 au titre des ava
 ## INDICATEUR 3.1 : Écart entre le montant des avances versées par l’État aux collectivités et le montant des émissions sur rôles
 
 <!-- tableau id=p533-t577 pages=533 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13208,7 +12503,7 @@ La régularisation du compte 463.444 est habituellement opérée par prélèveme
 ## INDICATEUR 4.1 : Pourcentage des trop-perçus constatés au cours de l’année n-1 et apurés au 31 décembre de l’année n
 
 <!-- tableau id=p534-t454 pages=534 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13222,10 +12517,8 @@ Source des données : DGCP / Comptabilité générale de l’État (Infocentre c
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p535-t221 pages=535 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13239,10 +12532,8 @@ Source des données : DGCP / Comptabilité générale de l’État (Infocentre c
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
-
 <!-- tableau id=p536-t219 pages=536 -->
-ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
+- **Titre** : ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13252,10 +12543,8 @@ ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, d�
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p536-t353 pages=536 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13271,10 +12560,8 @@ Observation relative à la consommation des AE en 2006 présentée douze pages p
 <!-- p. 537 -->
 <!-- entete-page: PLF 2008 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 537 -->
 
-## ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
-
 <!-- tableau id=p537-t224 pages=537 -->
-ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
+- **Titre** : ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13284,10 +12571,8 @@ ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure 
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p537-t358 pages=537 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13353,10 +12638,8 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p541-t233 pages=541 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Section / Programme |  | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
@@ -13378,10 +12661,8 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 <!-- p. 542 -->
 <!-- entete-page: 542 Prêts à des États étrangers RECETTES ET CRÉDITS PLF 2008 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
-
 <!-- tableau id=p542-t233 pages=542 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -13411,10 +12692,8 @@ Provenant uniquement de remboursements sur des prêts à taux fixe et dix ans de
 <!-- p. 543 -->
 <!-- entete-page: PLF 2008 RECETTES ET CRÉDITS Prêts à des États étrangers 543 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
-
 <!-- tableau id=p543-t233 pages=543 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
 | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13432,10 +12711,8 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 <!-- p. 544 -->
 <!-- entete-page: 544 Prêts à des États étrangers RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
-
 <!-- tableau id=p544-t233 pages=544 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 | Section / Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13497,10 +12774,8 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p549-t254 pages=549 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -13509,10 +12784,8 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 | Totaux |  | 350 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p549-t403 pages=549 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -13526,10 +12799,8 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p550-t255 pages=550 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -13538,10 +12809,8 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 | Totaux |  | 300 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p550-t403 pages=550 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -13555,10 +12824,8 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p551-t255 pages=551 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -13567,10 +12834,8 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 | Totaux |  | 539 808 110 | 539 808 110 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p551-t403 pages=551 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -13582,10 +12847,8 @@ La répartition des projets par secteur confirme l’importance accordée à l�
 <!-- p. 552 -->
 <!-- entete-page: 552 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p552-t237 pages=552 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13599,10 +12862,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p553-t236 pages=553 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -13656,7 +12917,7 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 ## INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
 
 <!-- tableau id=p556-t466 pages=556 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13671,9 +12932,9 @@ Nombre de protocoles de prêts pris en compte par l’indicateur :
 | 2005 | 2006 | 2007 |
 | --- | --- | --- |
 | 8 | 5 | 9 |
-<!-- /tableau -->
 
-NB : l’indicateur pour 2005 (col. « 2005 Réalisation ») a été corrigé par rapport à celui donné dans le cadre du PLF pour 2007, afin de prendre en compte l’imputation d’un contrat sur un protocole avec le Maroc dans les deux ans après la signature, l’information ayant été signalée avec retard à Natixis (Direction des activités institutionnelles) dans le cadre du transfert à cet organisme de la gestion de certains protocoles.
+- **Note** : l’indicateur pour 2005 (col. « 2005 Réalisation ») a été corrigé par rapport à celui donné dans le cadre du PLF pour 2007, afin de prendre en compte l’imputation d’un contrat sur un protocole avec le Maroc dans les deux ans après la signature, l’information ayant été signalée avec retard à Natixis (Direction des activités institutionnelles) dans le cadre du transfert à cet organisme de la gestion de certains protocoles.
+<!-- /tableau -->
 
 Source des données : Secrétariat du Comité interministériel d’examen des projets.
 
@@ -13682,10 +12943,8 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p557-t221 pages=557 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13698,10 +12957,8 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
-
 <!-- tableau id=p558-t219 pages=558 -->
-ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
+- **Titre** : ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13711,10 +12968,8 @@ ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents,
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p558-t353 pages=558 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13787,10 +13042,8 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p563-t254 pages=563 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -13798,10 +13051,8 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 | Totaux |  | 1 822 296 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p563-t411 pages=563 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -13814,10 +13065,8 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p564-t255 pages=564 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -13825,10 +13074,8 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 | Totaux |  | 731 250 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p564-t411 pages=564 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -13841,10 +13088,8 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p565-t255 pages=565 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -13852,10 +13097,8 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 | Totaux |  | 89 301 561 | 89 301 561 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p565-t411 pages=565 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -13866,10 +13109,8 @@ A cet effet, la France, en tant que créancier public bilatéral important des p
 <!-- p. 566 -->
 <!-- entete-page: 566 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p566-t237 pages=566 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13883,10 +13124,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p567-t236 pages=567 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -13948,7 +13187,7 @@ L’indicateur permet de mesurer la progression de la part des pays ayant franch
 ## INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p570-t478 pages=570 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13962,10 +13201,8 @@ Précisions méthodologiques : la soutenabilité de la dette du pays considéré
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p571-t221 pages=571 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13978,10 +13215,8 @@ Précisions méthodologiques : la soutenabilité de la dette du pays considéré
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
-
 <!-- tableau id=p572-t219 pages=572 -->
-ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
+- **Titre** : ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -13991,10 +13226,8 @@ ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p572-t353 pages=572 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14051,10 +13284,8 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p577-t254 pages=577 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -14062,10 +13293,8 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 | Totaux |  | 269 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p577-t403 pages=577 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -14078,10 +13307,8 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p578-t255 pages=578 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -14089,10 +13316,8 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 | Totaux |  | 163 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p578-t403 pages=578 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -14105,10 +13330,8 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p579-t255 pages=579 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -14116,10 +13339,8 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 | Totaux |  | 103 200 000 | 103 200 000 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p579-t403 pages=579 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -14130,10 +13351,8 @@ D’autre part, les modalités de comptabilisation des crédits de ce programme 
 <!-- p. 580 -->
 <!-- entete-page: 580 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p580-t237 pages=580 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14147,10 +13366,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p581-t236 pages=581 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -14215,10 +13432,8 @@ On notera que, dans le deuxième cadre d'emploi, les crédits du programme sont 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p584-t221 pages=584 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14231,10 +13446,8 @@ On notera que, dans le deuxième cadre d'emploi, les crédits du programme sont 
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
-
 <!-- tableau id=p585-t219 pages=585 -->
-ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
+- **Titre** : ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14244,10 +13457,8 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p585-t353 pages=585 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14325,10 +13536,8 @@ La seconde section correspond aux « Prêts pour le développement économique e
 
 ## ÉQUILIBRE DU COMPTE, ÉVALUATION DES RECETTES ET RÉCAPITULATION DES CRÉDITS
 
-## ÉQUILIBRE DU COMPTE
-
 <!-- tableau id=p589-t233 pages=589 -->
-ÉQUILIBRE DU COMPTE
+- **Titre** : ÉQUILIBRE DU COMPTE
 
 | Section / Programme |  | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
@@ -14347,10 +13556,8 @@ La seconde section correspond aux « Prêts pour le développement économique e
 <!-- p. 590 -->
 <!-- entete-page: 590 Prêts et avances à des particuliers ou à des organismes privés RECETTES ET CRÉDITS PLF 2008 -->
 
-## ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
-
 <!-- tableau id=p590-t233 pages=590 -->
-ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
+- **Titre** : ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -14381,10 +13588,8 @@ La baisse des recettes par rapport à 2007 est due à la diminution des encours 
 <!-- p. 591 -->
 <!-- entete-page: PLF 2008 Prêts et avances à des particuliers ou à des organismes privés RECETTES ET CRÉDITS 591 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
-
 <!-- tableau id=p591-t233 pages=591 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
 | Section / Programme / Action | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14402,10 +13607,8 @@ RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 <!-- p. 592 -->
 <!-- entete-page: 592 Prêts et avances à des particuliers ou à des organismes privés RECETTES ET CRÉDITS PLF 2008 -->
 
-## RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
-
 <!-- tableau id=p592-t233 pages=592 -->
-RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
 | Section / Programme / Titre | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Autorisations d’engagement › FDC et ADP attendus en 2008 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 | Crédits de paiement › FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14458,10 +13661,8 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p597-t254 pages=597 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -14472,10 +13673,8 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 | Totaux |  | 800 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p597-t473 pages=597 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -14491,10 +13690,8 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p598-t255 pages=598 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -14505,10 +13702,8 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 | Totaux |  | 930 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p598-t473 pages=598 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -14524,10 +13719,8 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p599-t255 pages=599 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -14539,10 +13732,8 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 | Totaux |  | 2 668 | 1 067 | 2 647 076 | 2 650 811 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p599-t494 pages=599 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -14557,10 +13748,8 @@ Ce programme a pour objet de garantir à des particuliers ou à des associations
 <!-- p. 600 -->
 <!-- entete-page: 600 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p600-t237 pages=600 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14578,10 +13767,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p601-t236 pages=601 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -14694,7 +13881,7 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 ## INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- tableau id=p605-t458 pages=605 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14717,10 +13904,8 @@ Source des données : Ministère du budget : DGCP.
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p606-t221 pages=606 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14736,10 +13921,8 @@ Source des données : Ministère du budget : DGCP.
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
-
 <!-- tableau id=p607-t207 pages=607 -->
-ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
+- **Titre** : ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14749,10 +13932,8 @@ ACTION n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de 
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p607-t341 pages=607 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14761,10 +13942,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Les demandes d’avances formulées par les fonctionnaires de l’État sont en nette diminution depuis plusieurs années.
 
-## ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
-
 <!-- tableau id=p607-t503 pages=607 -->
-ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
+- **Titre** : ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14774,10 +13953,8 @@ ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’ha
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p607-t637 pages=607 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14789,10 +13966,8 @@ Les demandes d’avances formulées par les agents de l’État au titre de l’
 <!-- p. 608 -->
 <!-- entete-page: 608 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
-
 <!-- tableau id=p608-t213 pages=608 -->
-ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
+- **Titre** : ACTION n° 03 : Avances aux associations participant à des tâches d’intérêt général
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14806,10 +13981,8 @@ ACTION n° 03 : Avances aux associations participant à des tâches d’intérê
 
 Depuis plusieurs années, aucun crédit n’a été inscrit ni aucune opération constatée.
 
-## ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
-
 <!-- tableau id=p608-t477 pages=608 -->
-ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
+- **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14819,10 +13992,8 @@ ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise e
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p608-t611 pages=608 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14872,10 +14043,8 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p613-t254 pages=613 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -14883,10 +14052,8 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 | Totaux |  | 10 000 000 |  |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p613-t387 pages=613 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- |
@@ -14899,10 +14066,8 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p614-t255 pages=614 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -14910,10 +14075,8 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 | Totaux |  | 10 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p614-t387 pages=614 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- |
@@ -14924,10 +14087,8 @@ Le programme autorise une participation publique, par le moyen d’un prêt, au 
 <!-- p. 615 -->
 <!-- entete-page: PLF 2008 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 615 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p615-t237 pages=615 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14941,10 +14102,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p616-t236 pages=616 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -15010,7 +14169,7 @@ S’agissant des modalités de construction de l’indicateur relatif à la pér
 ## INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
 
 <!-- tableau id=p619-t468 pages=619 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15022,7 +14181,7 @@ Mode de calcul : montant des prêts publics rapporté au montant des financement
 ## INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- tableau id=p619-t660 pages=619 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15036,10 +14195,8 @@ Précisions méthodologiques : l'indicateur est élaboré sur la base du suivi d
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p620-t221 pages=620 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15052,10 +14209,8 @@ Précisions méthodologiques : l'indicateur est élaboré sur la base du suivi d
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Prêts pour le développement économique et social
-
 <!-- tableau id=p621-t207 pages=621 -->
-ACTION n° 01 : Prêts pour le développement économique et social
+- **Titre** : ACTION n° 01 : Prêts pour le développement économique et social
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -15065,10 +14220,8 @@ ACTION n° 01 : Prêts pour le développement économique et social
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p621-t341 pages=621 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15149,10 +14302,8 @@ Textes constitutifs : Loi de finances pour 1985, n° 84-1208 du 29 décembre 198
 <!-- p. 626 -->
 <!-- entete-page: 626 Comptes spéciaux APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p626-t233 pages=626 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15163,10 +14314,8 @@ Textes constitutifs : Loi de finances pour 1985, n° 84-1208 du 29 décembre 198
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p626-t418 pages=626 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -15199,10 +14348,8 @@ Pour 2008, il est proposé de reconduire cette même autorisation de découvert.
 <!-- p. 628 -->
 <!-- entete-page: 628 Comptes spéciaux APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p628-t233 pages=628 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15217,10 +14364,8 @@ Ligne 11 : la prévision de recettes est portée à 595 millions € en raison d
 
 Ligne 12 : le même motif conduit à estimer les recettes de cette ligne à 100 millions €.
 
-## DÉPENSES
-
 <!-- tableau id=p628-t544 pages=628 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15248,10 +14393,8 @@ Textes constitutifs : Loi n° 2006-1666 du 21 décembre 2006 de finances pour 20
 <!-- p. 630 -->
 <!-- entete-page: 630 Comptes spéciaux CANTINE ET TRAVAIL DES DÉTENUS DANS LE CADRE PÉNITENTIAIRE PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p630-t233 pages=630 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15262,10 +14405,8 @@ Textes constitutifs : Loi n° 2006-1666 du 21 décembre 2006 de finances pour 20
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p630-t418 pages=630 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -15292,10 +14433,8 @@ Les taux de consommation et de recouvrement constatés depuis le début 2007, do
 <!-- p. 632 -->
 <!-- entete-page: 632 Comptes spéciaux CANTINE ET TRAVAIL DES DÉTENUS DANS LE CADRE PÉNITENTIAIRE PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p632-t233 pages=632 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15342,10 +14481,8 @@ Ces versements permettent l’apurement des créances irrécouvrables auprès de
 <!-- p. 633 -->
 <!-- entete-page: PLF 2008 CANTINE ET TRAVAIL DES DÉTENUS DANS LE CADRE PÉNITENTIAIRE Comptes spéciaux 633 -->
 
-## DÉPENSES
-
 <!-- tableau id=p633-t211 pages=633 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15401,10 +14538,8 @@ Textes constitutifs : Loi n° 2005-1719 du 30 décembre 2005 de finances pour 20
 <!-- p. 636 -->
 <!-- entete-page: 636 Comptes spéciaux COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p636-t233 pages=636 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15415,10 +14550,8 @@ Textes constitutifs : Loi n° 2005-1719 du 30 décembre 2005 de finances pour 20
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p636-t418 pages=636 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -15457,10 +14590,8 @@ Le montant du découvert proposé pour 2008 s’élève à 953 millions €, qui
 <!-- p. 638 -->
 <!-- entete-page: 638 Comptes spéciaux COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p638-t233 pages=638 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15471,10 +14602,8 @@ RECETTES
 | Totaux | 1 570 000 000 | 1 906 000 000 |
 <!-- /tableau -->
 
-## DÉPENSES
-
 <!-- tableau id=p638-t483 pages=638 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15495,10 +14624,8 @@ Textes constitutifs : Loi de finances pour 1953 (n° 52-1402 du 30 décembre 195
 <!-- p. 640 -->
 <!-- entete-page: 640 Comptes spéciaux EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p640-t233 pages=640 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15509,10 +14636,8 @@ Textes constitutifs : Loi de finances pour 1953 (n° 52-1402 du 30 décembre 195
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p640-t418 pages=640 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -15568,10 +14693,8 @@ Les prévisions de recettes et de dépenses pour 2008 reposent sur :
 <!-- p. 643 -->
 <!-- entete-page: PLF 2008 EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT Comptes spéciaux 643 -->
 
-## RECETTES
-
 <!-- tableau id=p643-t233 pages=643 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15625,10 +14748,8 @@ Cette ligne correspond :
 
 Les autres recettes, estimées à 5,3 millions €, comprennent le montant du dégrèvement de la taxe professionnelle et la cession, à EDF, d’électricité produite par le système de cogénération de l'atelier de Clermont-Ferrand.
 
-## DÉPENSES
-
 <!-- tableau id=p644-t369 pages=644 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15709,10 +14830,8 @@ Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, arti
 <!-- p. 648 -->
 <!-- entete-page: 648 Comptes spéciaux GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p648-t233 pages=648 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15722,7 +14841,7 @@ Loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, arti
 <!-- /tableau -->
 
 <!-- tableau id=p648-t418 pages=648 -->
-(+ : excédent ;   - : charge) DÉCOUVERT
+- **Titre** : (+ : excédent ;   - : charge) DÉCOUVERT
 
 |  | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- | --- |
@@ -15764,10 +14883,8 @@ Considérant que cette section ne fait pas l'objet d'abondement en provenance du
 <!-- p. 651 -->
 <!-- entete-page: PLF 2008 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 651 -->
 
-## RECETTES
-
 <!-- tableau id=p651-t233 pages=651 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15801,10 +14918,8 @@ Le compte de commerce retrace en outre les recettes issues de la gestion active 
 
 Le compte de commerce retrace enfin les recettes perçues au titre des contrats d’échange de taux d’intérêt, conclus dans le cadre de la politique de swaps. L’estimation de 1,95 milliard € résulte des prévisions de taux, ainsi que du portefeuille de swaps existants.
 
-## DÉPENSES
-
 <!-- tableau id=p652-t348 pages=652 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Section / Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15873,10 +14988,8 @@ Le compte est débité du montant des avances consenties ; il est crédité des 
 <!-- p. 656 -->
 <!-- entete-page: 656 Comptes spéciaux LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p656-t233 pages=656 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15911,10 +15024,8 @@ Historique : A la création de la procédure, les avances « article 90 » ont s
 <!-- p. 658 -->
 <!-- entete-page: 658 Comptes spéciaux LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p658-t233 pages=658 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15928,10 +15039,8 @@ Les demandes de constat d’insuccès acceptées en 2006 par la commission conce
 
 L’évaluation des recettes 2008 est faite sur la base des données historiques de remboursement et dépendra du chiffre d’affaires effectif qui sera réalisé par les sociétés auxquelles des avances ont été consenties.
 
-## DÉPENSES
-
 <!-- tableau id=p658-t516 pages=658 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15961,10 +15070,8 @@ Textes constitutifs : Loi de finances pour 1965, article 65 ; Loi de finances po
 <!-- p. 660 -->
 <!-- entete-page: 660 Comptes spéciaux LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p660-t233 pages=660 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -15975,10 +15082,8 @@ Textes constitutifs : Loi de finances pour 1965, article 65 ; Loi de finances po
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p660-t418 pages=660 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -15999,10 +15104,8 @@ Le compte ne retrace actuellement que des opérations de liquidation en phase te
 <!-- p. 662 -->
 <!-- entete-page: 662 Comptes spéciaux LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p662-t233 pages=662 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16021,10 +15124,8 @@ RECETTES
 
 Les recettes encore constatées sur le compte, qui correspondent au recouvrement de créances détenues à l’égard de tiers, sont d’un montant négligeable ; elles concernent essentiellement la liquidation de l’activité d’épargne des trésoriers-payeurs généraux.
 
-## DÉPENSES
-
 <!-- tableau id=p662-t556 pages=662 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16070,10 +15171,8 @@ Ces différentes catégories d’opérations font chacune l’objet d’une subd
 <!-- p. 664 -->
 <!-- entete-page: 664 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p664-t233 pages=664 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16084,10 +15183,8 @@ Ces différentes catégories d’opérations font chacune l’objet d’une subd
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p664-t418 pages=664 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -16108,10 +15205,8 @@ Le compte de commerce « Opérations commerciales des domaines » comporte sept 
 <!-- p. 666 -->
 <!-- entete-page: 666 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p666-t233 pages=666 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16175,10 +15270,8 @@ La diminution par rapport à la prévision initiale 2007 résulte du fait qu’i
 <!-- p. 668 -->
 <!-- entete-page: 668 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLF 2008 -->
 
-## DÉPENSES
-
 <!-- tableau id=p668-t227 pages=668 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16255,10 +15348,8 @@ Textes constitutifs : Loi de finances pour 1990, n° 89-935 du 29 décembre 1989
 <!-- p. 672 -->
 <!-- entete-page: 672 Comptes spéciaux OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p672-t233 pages=672 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16269,10 +15360,8 @@ Textes constitutifs : Loi de finances pour 1990, n° 89-935 du 29 décembre 1989
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p672-t418 pages=672 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -16299,10 +15388,8 @@ La périodicité des versements vers le budget général au titre des rémunéra
 <!-- p. 674 -->
 <!-- entete-page: 674 Comptes spéciaux OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p674-t233 pages=674 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16314,10 +15401,8 @@ RECETTES
 
 L’augmentation prévue des recettes pour 2008 résulte de l’augmentation du prix des matières premières (carburant et acier).
 
-## DÉPENSES
-
 <!-- tableau id=p674-t539 pages=674 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16369,10 +15454,8 @@ Textes constitutifs : Loi n° 50-1615 du 31 décembre 1950, article 23 ; Loi de 
 <!-- p. 678 -->
 <!-- entete-page: 678 Comptes spéciaux RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p678-t233 pages=678 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16383,10 +15466,8 @@ Textes constitutifs : Loi n° 50-1615 du 31 décembre 1950, article 23 ; Loi de 
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p678-t418 pages=678 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -16415,10 +15496,8 @@ L’autorisation de découvert est fixée à 609 800 €, comme en loi de financ
 <!-- p. 680 -->
 <!-- entete-page: 680 Comptes spéciaux RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p680-t233 pages=680 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16452,10 +15531,8 @@ La part de ces recettes s’élève, en prévision, à 30 % du montant total, au
 <!-- p. 681 -->
 <!-- entete-page: PLF 2008 RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES Comptes spéciaux 681 -->
 
-## DÉPENSES
-
 <!-- tableau id=p681-t163 pages=681 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16541,10 +15618,8 @@ Textes constitutifs : Loi de finances rectificative pour 1960, n° 60-1356 du 17
 <!-- p. 686 -->
 <!-- entete-page: 686 Comptes spéciaux ÉMISSION DES MONNAIES MÉTALLIQUES PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p686-t233 pages=686 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16555,10 +15630,8 @@ Textes constitutifs : Loi de finances rectificative pour 1960, n° 60-1356 du 17
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p686-t418 pages=686 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -16581,10 +15654,8 @@ Les recettes et dépenses du compte retracent donc lesdites opérations d’émi
 <!-- p. 688 -->
 <!-- entete-page: 688 Comptes spéciaux ÉMISSION DES MONNAIES MÉTALLIQUES PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p688-t233 pages=688 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16598,10 +15669,8 @@ Pour la métropole, sur la base de la moyenne des recettes observées au cours d
 
 Pour les DOM, les recettes liées à l’augmentation de la circulation monétaire sont estimées à 25 millions €.
 
-## DÉPENSES
-
 <!-- tableau id=p688-t541 pages=688 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16664,10 +15733,8 @@ Textes constitutifs : Loi de finances rectificative pour 1962, n° 62-643 du 7 j
 <!-- p. 692 -->
 <!-- entete-page: 692 Comptes spéciaux OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p692-t233 pages=692 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16678,10 +15745,8 @@ Textes constitutifs : Loi de finances rectificative pour 1962, n° 62-643 du 7 j
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p692-t418 pages=692 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -16718,10 +15783,8 @@ Le solde consolidé des deux sections du compte présente l'évolution de la cr�
 <!-- p. 694 -->
 <!-- entete-page: 694 Comptes spéciaux OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p694-t233 pages=694 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16729,10 +15792,8 @@ RECETTES
 | Totaux | 0 | 0 |
 <!-- /tableau -->
 
-## DÉPENSES
-
 <!-- tableau id=p694-t470 pages=694 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16756,10 +15817,8 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 20. Ministère gest
 <!-- p. 696 -->
 <!-- entete-page: 696 Comptes spéciaux PERTES ET BÉNÉFICES DE CHANGE PLF 2008 -->
 
-## ÉVALUATION DU SOLDE
-
 <!-- tableau id=p696-t233 pages=696 -->
-ÉVALUATION DU SOLDE
+- **Titre** : ÉVALUATION DU SOLDE
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16770,10 +15829,8 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 20. Ministère gest
 
 (+ : excédent ;   - : charge)
 
-## DÉCOUVERT
-
 <!-- tableau id=p696-t418 pages=696 -->
-DÉCOUVERT
+- **Titre** : DÉCOUVERT
 
 | Découvert autorisé par la LFI 2007 | Proposition de découvert autorisé en PLF 2008 |
 | --- | --- |
@@ -16804,10 +15861,8 @@ Il est proposé de reconduire en 2008 le montant du découvert autorisé en 2007
 <!-- p. 698 -->
 <!-- entete-page: 698 Comptes spéciaux PERTES ET BÉNÉFICES DE CHANGE PLF 2008 -->
 
-## RECETTES
-
 <!-- tableau id=p698-t233 pages=698 -->
-RECETTES
+- **Titre** : RECETTES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -16819,10 +15874,8 @@ Le compte retrace les recettes liées à des bénéfices constatés dans les éc
 
 Compte tenu du caractère imprévisible de ces fluctuations, le montant retenu est la moyenne arithmétique des recettes constatées au cours des dix-sept dernières années, soit 30 millions €.
 
-## DÉPENSES
-
 <!-- tableau id=p698-t526 pages=698 -->
-DÉPENSES
+- **Titre** : DÉPENSES
 
 | Ligne | LFI 2007 | PLF 2008 |
 | --- | --- | --- |

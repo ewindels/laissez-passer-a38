@@ -415,10 +415,8 @@ Ce versement au budget général s'élève à 60 109 032 €.
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- |
@@ -431,10 +429,8 @@ Ce versement au budget général s'élève à 60 109 032 €.
 | Total des AE consommées | 60 109 032 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t443 pages=21 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- |
@@ -452,10 +448,8 @@ Ce versement au budget général s'élève à 60 109 032 €.
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- |
@@ -465,10 +459,8 @@ Ce versement au budget général s'élève à 60 109 032 €.
 | Total des AE consommées | 180 897 344 | 180 897 344 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t398 pages=22 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- |
@@ -481,10 +473,8 @@ Ce versement au budget général s'élève à 60 109 032 €.
 <!-- p. 23 -->
 <!-- entete-page: PLR 2017 Contributions des cessions immobilières à l'étranger au désendettement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 l'État 23 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -502,20 +492,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p024-t274 pages=24 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2017 |  | 1 721 229 |  | 1 721 229 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p024-t382 pages=24 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -527,10 +513,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p025-t224 pages=25 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -545,10 +529,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p025-t433 pages=25 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -560,10 +542,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 26 -->
 <!-- entete-page: 26 Contributions des cessions immobilières à l'étranger au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p026-t161 pages=26 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -574,7 +554,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p026-t403 pages=26 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,10 +587,8 @@ Les dépenses du programme 721 s'exécutent annuellement en AE égales aux CP.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Contribution au désendettement de l'État
-
 <!-- tableau id=p028-t220 pages=28 -->
-ACTION N° 01 Contribution au désendettement de l'État
+- **Titre** : ACTION N° 01 Contribution au désendettement de l'État
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -620,10 +598,8 @@ ACTION N° 01 Contribution au désendettement de l'État
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p028-t375 pages=28 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -712,7 +688,7 @@ Les principales opérations immobilières financées sur le programme 723 en 201
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en central
 
 <!-- tableau id=p032-t308 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,10 +739,8 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -785,10 +759,8 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 | Total des AE consommées |  | 156 767 422 | 217 697 146 | 11 527 265 | 86 771 182 | 472 763 015 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t524 pages=34 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -812,10 +784,8 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t255 pages=35 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -825,10 +795,8 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 | Total des AE consommées |  | 64 635 189 | 165 154 727 | 2 983 041 | 9 222 682 |  | 241 995 639 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t405 pages=35 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -841,10 +809,8 @@ Cependant l’allongement de la durée de vente ne remet pas en cause la qualit�
 <!-- p. 36 -->
 <!-- entete-page: 36 Opérations immobilières nationales et des administrations centrales Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p036-t237 pages=36 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -870,10 +836,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p036-t659 pages=36 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2016 | Autorisations d’engagement › Prévues en LFI pour 2017 | Autorisations d’engagement › Ouvertes en 2017 | Crédits de paiement › Ouverts en 2016 | Crédits de paiement › Prévus en LFI pour 2017 | Crédits de paiement › Ouverts en 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -887,20 +851,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p037-t274 pages=37 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 23/02/2017 |  | 29 350 488 |  | 30 359 740 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p037-t382 pages=37 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,10 +869,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 343 255 199 |  | 506 590 809 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p037-t514 pages=37 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,10 +888,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 38 -->
 <!-- entete-page: 38 Opérations immobilières nationales et des administrations centrales Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p038-t138 pages=38 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -945,10 +901,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p039-t224 pages=39 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1003,10 +957,8 @@ Ainsi, les crédits consommés représentent 78 % des AE et 92 % des CP à dispo
 
 Les deux principaux ministères (armées ; enseignement supérieur, recherche et innovation) représentent 64 % du total des engagements d'AE et 56 % des CP consommés. Le ministère des armées a disposé de l'enveloppe la plus importante (233 349 293 € d'AE, et 118 681 869 € de CP). Le taux d'engagement des AE mises à disposition est de 94 % et le taux de consommation des CP s'établit à 95 %. Le ministère de l'enseignement supérieur, de la recherche et de l'innovation a bénéficié d'une enveloppe de 85 392 941 € d'AE et de 85 405 000 € de CP, utilisés principalement pour des dépenses de subvention au profit d'opérateur dans le cadre de l'opération d'intérêt national de Paris-Saclay.
 
-### Répartition de la dépense par nature
-
 <!-- tableau id=p040-t415 pages=40 -->
-Répartition de la dépense par nature
+- **Titre** : Répartition de la dépense par nature
 
 | Nature de la dépense | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1023,10 +975,8 @@ Répartition de la dépense par nature
 
 Les deux tiers des AE et 56 % des CP ont été consommés en 2017pour le financement d'opérations de restructuration ou d’entretien lourd du parc immobilier de l’État piloté par les directions immobilières des ministères ; la part restante correspond à des dépenses d'opérations financières (dans « autres dépenses », prise en compte notamment du versement pour l'opération d'intérêt national Saclay » du produit encaissé pour la cession de l'ECP Chatenay Malabry) et des prestations accessoires liées à la mise en œuvre de ces acquisitions et marchés de travaux.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p040-t702 pages=40 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,10 +988,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 41 -->
 <!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 41 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p041-t161 pages=41 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1052,7 +1000,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p041-t403 pages=41 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1079,7 +1027,7 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 ### ANALYSE DES RÉSULTATS
 
 <!-- tableau id=p042-t176 pages=42 -->
-Les restes à payer au 31 décembre 2017 du programme s’élèvent à 355 838 969 euros et se répartissent comme suit :
+- **Titre** : Les restes à payer au 31 décembre 2017 du programme s’élèvent à 355 838 969 euros et se répartissent comme suit :
 
 | BOP | Restes à payer au 31 décembre 2017 (en €) | Part représentée par chaque BOP ( %) |
 | --- | --- | --- |
@@ -1116,10 +1064,8 @@ La part des CP sur les engagements antérieurs à 2017 (R4 : 101 423 851 €) et
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 11 Opérations structurantes et cessions
-
 <!-- tableau id=p043-t220 pages=43 -->
-ACTION N° 11 Opérations structurantes et cessions
+- **Titre** : ACTION N° 11 Opérations structurantes et cessions
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1129,10 +1075,8 @@ ACTION N° 11 Opérations structurantes et cessions
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t375 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1142,10 +1086,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement (titre 3) réalisées sur l'action 11 sont directement liées à des dépenses immobilières ; en 2017, elles représentent 22,5 % des dépenses totales en CP sur l'action.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p043-t535 pages=43 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1155,10 +1097,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d'investissement (titre 5) représentent la part la plus importante (43 %) des CP consommés en 2017 sur l'action 11. Cette proportion est en baisse par rapport aux années précédentes compte tenu de la part élevée des dépenses d'opérations financières au cours de cet exercice.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t707 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1173,10 +1113,8 @@ DÉPENSES D’INTERVENTION
 
 Les dépenses d'intervention (titre 6) représentent 4 % de la consommation de CP sur l'action 11 en 2017 (3 % en 2016).
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p044-t202 pages=44 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1187,10 +1125,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 Les dépenses constatées en titre 7 sont en très forte augmentation, à 30,5 %, compte tenu du financement avec le produit de la cession de l’École centrale Paris (ECP) de l'opération d'intérêt national Paris-Saclay.
 
-### ACTION N° 12 Contrôles règlementaires, audits, expertises et diagnostiques
-
 <!-- tableau id=p044-t403 pages=44 -->
-ACTION N° 12 Contrôles règlementaires, audits, expertises et diagnostiques
+- **Titre** : ACTION N° 12 Contrôles règlementaires, audits, expertises et diagnostiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,10 +1136,8 @@ ACTION N° 12 Contrôles règlementaires, audits, expertises et diagnostiques
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p044-t559 pages=44 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1213,10 +1147,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de l'action 12 constituent quasi exclusivement des dépenses de fonctionnement (98,5 %)
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p044-t707 pages=44 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1228,10 +1160,8 @@ Les dépenses d'investissement représentent 1,5 % de la consommation de CP sur 
 <!-- p. 45 -->
 <!-- entete-page: PLR 2017 Opérations immobilières nationales et des administrations centrales JUSTIFICATION AU PREMIER EURO Programme n° 723 45 -->
 
-### ACTION N° 13 Maintenance à la charge du propriétaire
-
 <!-- tableau id=p045-t175 pages=45 -->
-ACTION N° 13 Maintenance à la charge du propriétaire
+- **Titre** : ACTION N° 13 Maintenance à la charge du propriétaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,10 +1171,8 @@ ACTION N° 13 Maintenance à la charge du propriétaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t331 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1253,10 +1181,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de l'action 13 s'inscrivent dans des contrats et prestations de maintenance préventive et de maintenance corrective. Elles relèvent donc très majoritairement (88 %) de la catégorie des dépenses de fonctionnement.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p045-t478 pages=45 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1265,10 +1191,8 @@ DÉPENSES D’INVESTISSEMENT
 
 La part des dépenses d'investissement est de 1,5 % du total des CP consommés sur l'action 13.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p045-t613 pages=45 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1280,10 +1204,8 @@ Les dépenses d'opérations financières représentent 10,5 % de la consommation
 <!-- p. 46 -->
 <!-- entete-page: 46 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en état
-
 <!-- tableau id=p046-t162 pages=46 -->
-ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en état
+- **Titre** : ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en état
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1293,10 +1215,8 @@ ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p046-t318 pages=46 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1305,10 +1225,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de l'action 14 se répartissent entre dépenses de fonctionnement (53 %) et dépenses d'investissement (47 %).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p046-t465 pages=46 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1384,7 +1302,7 @@ Les principales opérations immobilières financées sur le programme 724 en 201
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en déconcentré
 
 <!-- tableau id=p049-t308 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée PAP 2018 | 2017 Réalisation | 2017 Cible PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1439,10 +1357,8 @@ L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées d
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t255 pages=51 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1461,10 +1377,8 @@ L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées d
 | Total des AE consommées |  | 46 833 349 | 43 828 677 | -44 902 |  | 90 617 124 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t524 pages=51 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1486,10 +1400,8 @@ L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées d
 <!-- p. 52 -->
 <!-- entete-page: 52 Opérations immobilières déconcentrées Programme n° 724 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p052-t237 pages=52 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2016 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Consommées en 2017 (*) | Crédits de paiement › Consommés en 2016 (*) | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Consommés en 2017 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1510,10 +1422,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p052-t596 pages=52 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2016 | Autorisations d’engagement › Prévues en LFI pour 2017 | Autorisations d’engagement › Ouvertes en 2017 | Crédits de paiement › Ouverts en 2016 | Crédits de paiement › Prévus en LFI pour 2017 | Crédits de paiement › Ouverts en 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1527,10 +1437,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p053-t274 pages=53 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1539,10 +1447,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 82 479 973 |  | 124 000 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p053-t405 pages=53 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1555,10 +1461,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 1 115 120 | 0 | 1 115 120 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p053-t585 pages=53 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,10 +1474,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p054-t224 pages=54 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1640,10 +1542,8 @@ En 2017, quatre BOP régionaux consomment plus de 51 % des AE du programme 724 (
 
 Quatre BOP régionaux représentent 49 % des CP consommés (Île-de-France, Nouvelle Aquitaine, Occitanie, Auvergne-Rhône-Alpes). Le taux de consommation des CP mises à disposition est de 95 % en moyenne pour ces quatre BOP (de 90 % pour Auvergne-Rhône-Alpes à plus de 98 % pour Nouvelle Aquitaine).
 
-### Répartition de la dépense par nature
-
 <!-- tableau id=p055-t553 pages=55 -->
-Répartition de la dépense par nature
+- **Titre** : Répartition de la dépense par nature
 
 | Nature de la dépense | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1663,10 +1563,8 @@ Répartition de la dépense par nature
 <!-- p. 56 -->
 <!-- entete-page: 56 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p056-t150 pages=56 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1678,10 +1576,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 57 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 57 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p057-t161 pages=57 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1692,7 +1588,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p057-t403 pages=57 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1718,7 +1614,7 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 ### ANALYSE DES RÉSULTATS
 
 <!-- tableau id=p058-t176 pages=58 -->
-Les restes à payer au 31 décembre 2017 du programme s’élèvent à 77 163 420 euros et se ventilent comme suit :
+- **Titre** : Les restes à payer au 31 décembre 2017 du programme s’élèvent à 77 163 420 euros et se ventilent comme suit :
 
 | BOP | Restes à payer au 31 décembre 2017 (en €) | Part représentée par chaque BOP ( %) |
 | --- | --- | --- |
@@ -1761,10 +1657,8 @@ Les CP sur les engagements antérieurs à 2017 (R4 : 25 827 914 €) et sur les 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 11 Opérations structurantes et cessions
-
 <!-- tableau id=p059-t220 pages=59 -->
-ACTION N° 11 Opérations structurantes et cessions
+- **Titre** : ACTION N° 11 Opérations structurantes et cessions
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1774,10 +1668,8 @@ ACTION N° 11 Opérations structurantes et cessions
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t375 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1786,10 +1678,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement (titre 3) réalisées sont directement liées à des dépenses immobilières ; en 2017, elles représentent 18 % des dépenses totales en CP sur l'action 11.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p059-t522 pages=59 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1798,10 +1688,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d'investissement (titre 5) représentent la part prépondérante (81,5 %) des CP consommés en 2017 sur l'action 11.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t670 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1813,20 +1701,16 @@ Les dépenses d'intervention (titre 6) représentent 0,5 % du total des CP conso
 <!-- p. 60 -->
 <!-- entete-page: 60 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p060-t150 pages=60 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dotations en fonds propres | 2 083 000 |  | 1 877 000 |  |
 <!-- /tableau -->
 
-### ACTION N° 12 Contrôles règlementaires, audits, expertises et diagnostiques
-
 <!-- tableau id=p060-t289 pages=60 -->
-ACTION N° 12 Contrôles règlementaires, audits, expertises et diagnostiques
+- **Titre** : ACTION N° 12 Contrôles règlementaires, audits, expertises et diagnostiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1836,10 +1720,8 @@ ACTION N° 12 Contrôles règlementaires, audits, expertises et diagnostiques
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t445 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1848,10 +1730,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de l'action 12 sont constituées à 80 % par des dépenses de fonctionnement.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p060-t580 pages=60 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1863,10 +1743,8 @@ Les dépenses d'investissement représentent 20 % de la consommation de CP sur l
 <!-- p. 61 -->
 <!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Opérations immobilières déconcentrées Programme n° 724 61 -->
 
-### ACTION N° 13 Maintenance à la charge du propriétaire
-
 <!-- tableau id=p061-t181 pages=61 -->
-ACTION N° 13 Maintenance à la charge du propriétaire
+- **Titre** : ACTION N° 13 Maintenance à la charge du propriétaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1876,10 +1754,8 @@ ACTION N° 13 Maintenance à la charge du propriétaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p061-t337 pages=61 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1888,10 +1764,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de l'action 13 s'inscrivent dans des contrats et prestations de maintenance préventive et de maintenance corrective. Elles relèvent dont de manière prépondérante de la catégorie des dépenses de fonctionnement (87,5 %).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p061-t484 pages=61 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1903,10 +1777,8 @@ La part des dépenses d'investissement sur l'action 13 représente 12,5 % du tot
 <!-- p. 62 -->
 <!-- entete-page: 62 Opérations immobilières déconcentrées Programme n° 724 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
-### ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en état
-
 <!-- tableau id=p062-t181 pages=62 -->
-ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en état
+- **Titre** : ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en état
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1916,10 +1788,8 @@ ACTION N° 14 Gros entretien, réhabilitation, mise en conformité et remise en 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t337 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1928,10 +1798,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement de l'action 14 représentent 34,8 % du total des CP consommés.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p062-t472 pages=62 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1941,10 +1809,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d'investissement (gros entretien – renouvellement) représentent 65 % du total des CP consommés sur l'action 14.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t632 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

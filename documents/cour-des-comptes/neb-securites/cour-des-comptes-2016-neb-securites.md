@@ -245,10 +245,8 @@ Les crédits ouverts en loi de finances initiale pour 2016 étaient significativ
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau 1 : Incidence des mesures nouvelles en loi de finances initiale pour 2016
-
 <!-- tableau id=p018-t211 pages=18 -->
-Tableau 1 : Incidence des mesures nouvelles en loi de finances initiale pour 2016
+- **Titre** : Tableau 1 : Incidence des mesures nouvelles en loi de finances initiale pour 2016
 
 | En M€ et en CP | LFI 2015 | Mesures de périmètre et de transfert30 | Evolution tendancielle | Mesures nouvelles | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -281,10 +279,8 @@ L’administration n’a pas été en mesure de restituer à la Cour une évalua
 
 En effet, un certain nombre de mesures de rationalisation mises en œuvre en 2016 au sein de la mission, comme la poursuite de la réorganisation du maillage territorial31 ou la préfiguration du projet NEOGEND32 pour la gendarmerie, la réorganisation des fonctions de soutien logistique ou des implantations des bases d’hélicoptères pour la sécurité civile, ne donnent pas lieu à une évaluation des économies susceptibles d’être réalisées et qui seraient présentées en atténuation du coût des mesures nouvelles.
 
-###### Tableau 2 : Crédits ouverts par programme en loi de finances initiale
-
 <!-- tableau id=p019-t324 pages=19 -->
-Tableau 2 : Crédits ouverts par programme en loi de finances initiale
+- **Titre** : Tableau 2 : Crédits ouverts par programme en loi de finances initiale
 
 | En Md€ | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP | Evolution 2016/2015 › AE | Evolution 2016/2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -398,10 +394,8 @@ A la suite de l’arbitrage interministériel évoqué ci-dessus, le responsable
 
 Les montants rendus libres pour emploi se sont établis, pour la gendarmerie nationale, à 42% des crédits de paiement mis en réserve et à 59% de ceux-ci pour la police nationale.
 
-###### Tableau 3 : Evolution 2016 de la réserve de précaution de la mission Sécurités
-
 <!-- tableau id=p025-t252 pages=25 -->
-Tableau 3 : Evolution 2016 de la réserve de précaution de la mission Sécurités
+- **Titre** : Tableau 3 : Evolution 2016 de la réserve de précaution de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -442,10 +436,8 @@ Les reports (134,4 M€ en AE) représentent, en 2016, 0,7% des autorisations d�
 
 MISSION SÉCURITÉS                                                                                                                                                                                                                                                                                             27
 
-###### Tableau 4 : Mouvements 2016 des crédits de la mission
-
 <!-- tableau id=p027-t203 pages=27 -->
-Tableau 4 : Mouvements 2016 des crédits de la mission
+- **Titre** : Tableau 4 : Mouvements 2016 des crédits de la mission
 
 | En M€ | 176 AE | 176 CP | AE | 152 CP | AE | 161 CP | 207 AE | 207 CP | AE | Mission CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -509,10 +501,8 @@ Néanmoins, le décret d’avance du 2 décembre 201649 a ouvert 12,8 M€ (en A
 
 Enfin, la loi de finances rectificative pour 2016 n°2016-1938 du 29 décembre 2016 a annulé respectivement 42,5 M€ et 16,5 M€ de crédits de rémunération sur les programmes 152- Gendarmerie nationale, et 176-Police nationale.
 
-###### Tableau 5 : Ouvertures et annulations de crédits de la mission Sécurités
-
 <!-- tableau id=p030-t417 pages=30 -->
-Tableau 5 : Ouvertures et annulations de crédits de la mission Sécurités
+- **Titre** : Tableau 5 : Ouvertures et annulations de crédits de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,10 +541,8 @@ Le taux d’exécution des crédits disponibles est de 99% des autorisations d�
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau 6 : Consommation des crédits de la mission Sécurités
-
 <!-- tableau id=p032-t211 pages=32 -->
-Tableau 6 : Consommation des crédits de la mission Sécurités
+- **Titre** : Tableau 6 : Consommation des crédits de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +576,7 @@ Alors que le schéma d’emplois de la mission pour 2016 (+ 4 764 ETP) n’a pas
 ###### Tableau 7 : Comparaison de l’exécution 2016 avec l’objectif de dépenses pour la mission Sécurités fixé par la LPFP pour 2014-2019
 
 <!-- tableau id=p033-t269 pages=33 -->
-En CP
+- **Titre** : En CP
 
 |  |  |
 | --- | --- |
@@ -611,10 +599,8 @@ Les crédits de la mission Sécurités exécutés en 2016, hors contributions au
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau 8 : Evolution 2015 – 2016 des dépenses de la mission Sécurités
-
 <!-- tableau id=p034-t211 pages=34 -->
-Tableau 8 : Evolution 2015 – 2016 des dépenses de la mission Sécurités
+- **Titre** : Tableau 8 : Evolution 2015 – 2016 des dépenses de la mission Sécurités
 
 | En CP en M€ | Exécution CAS compris › 2015 | Exécution CAS compris › 2016 | Exécution CAS compris › Evolution | Exécution hors CAS et attributions de produits et fonds de concours54 › 2015 | Exécution hors CAS et attributions de produits et fonds de concours54 › 2016 | Exécution hors CAS et attributions de produits et fonds de concours54 › Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -638,10 +624,8 @@ Les charges à payer à la clôture de l’exercice progressent de 67 % à 194 M
 <!-- p. 35 -->
 <!-- entete-page: MISSION SÉCURITÉS 35 -->
 
-###### Tableau 9 : Charges à payer à la clôture de l’exercice
-
 <!-- tableau id=p035-t194 pages=35 -->
-Tableau 9 : Charges à payer à la clôture de l’exercice
+- **Titre** : Tableau 9 : Charges à payer à la clôture de l’exercice
 
 | En M€ | P 152 | P 176 | P 161 | P 207 | Mission | Rappel 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -657,10 +641,8 @@ Données : CBCM ministère de l’intérieur
 
 Les reports de charges sur l’exercice suivant, motivés, notamment, par l’insuffisante disponibilité des crédits budgétaires, comme cela peut être le cas pour les dépenses de communication du programme 207-Sécurité et éducation routières, ou les loyers du programme 152-Gendarmerie nationale, augmentent également de 18,4% à 115,7 M€.
 
-###### Tableau 10 : Reports de charges à la clôture de l’exercice
-
 <!-- tableau id=p035-t440 pages=35 -->
-Tableau 10 : Reports de charges à la clôture de l’exercice
+- **Titre** : Tableau 10 : Reports de charges à la clôture de l’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -678,10 +660,8 @@ Les engagements à moyen terme de la mission progressent de près de 16% s’agi
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau 11 : Montant des AENE en fin d’exercice
-
 <!-- tableau id=p036-t211 pages=36 -->
-Tableau 11 : Montant des AENE en fin d’exercice
+- **Titre** : Tableau 11 : Montant des AENE en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -692,10 +672,8 @@ Tableau 11 : Montant des AENE en fin d’exercice
 
 Données : CBCM ministère de l’intérieur
 
-###### Tableau 12 : Montant des restes à payer en fin d’exercice
-
 <!-- tableau id=p036-t314 pages=36 -->
-Tableau 12 : Montant des restes à payer en fin d’exercice
+- **Titre** : Tableau 12 : Montant des restes à payer en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -713,10 +691,8 @@ Mais le principal risque pesant sur la soutenabilité des dépenses de la missio
 <!-- p. 37 -->
 <!-- entete-page: MISSION SÉCURITÉS 37 -->
 
-###### Tableau 13 : Estimation du coût59 2016 – 2022 des mesures salariales et de carrière en faveur des policiers et des gendarmes
-
 <!-- tableau id=p037-t206 pages=37 -->
-Tableau 13 : Estimation du coût59 2016 – 2022 des mesures salariales et de carrière en faveur des policiers et des gendarmes
+- **Titre** : Tableau 13 : Estimation du coût59 2016 – 2022 des mesures salariales et de carrière en faveur des policiers et des gendarmes
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +715,8 @@ Le risque d’une insuffisance de crédits n’est pas uniquement théorique pui
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau 14 : Estimation du coût annuel cumulé des mesures salariales et de carrière accordées en 2015 et 2016 aux policiers et aux gendarmes
-
 <!-- tableau id=p038-t223 pages=38 -->
-Tableau 14 : Estimation du coût annuel cumulé des mesures salariales et de carrière accordées en 2015 et 2016 aux policiers et aux gendarmes
+- **Titre** : Tableau 14 : Estimation du coût annuel cumulé des mesures salariales et de carrière accordées en 2015 et 2016 aux policiers et aux gendarmes
 
 | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -772,10 +746,8 @@ Enfin, ces dépenses de rémunération doivent être majorées du coût supplém
 
 Le plan de lutte contre le terrorisme (PLAT), annoncé en avril 2015, le plan de lutte contre l’immigration clandestine (présenté en septembre 2015) et le pacte de sécurité (PDS), annoncé en novembre 2015, ont été les éléments structurants de l’exécution de la mission Sécurités en 2016. Deux de ces plans, le PLAT et le PDS, font l’objet d’axes de suivi spécifiques des dépenses (hors titre 2) dans le système d’information financier de l’Etat, CHORUS.
 
-###### Tableau 15 : Suivi des crédits du PLAT, du PLIC et du PDS en 2016
-
 <!-- tableau id=p040-t381 pages=40 -->
-Tableau 15 : Suivi des crédits du PLAT, du PLIC et du PDS en 2016
+- **Titre** : Tableau 15 : Suivi des crédits du PLAT, du PLIC et du PDS en 2016
 
 | En CP et en M€ | + | PLAT › T2** | PLAT › HT2 | PLIC › T2** | PLIC › HT2 | PDS › T2** | PDS › HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -809,10 +781,8 @@ Les dépenses de rémunération représentent 85,3 % des crédits de la mission 
 
 Les plans gouvernementaux prévoyaient le recrutement de près de 4 500 policiers, gendarmes et personnels de la sécurité civile en 2016.
 
-###### Tableau 16 : Répartition des recrutements prévus en 2016 par les plans de renfort
-
 <!-- tableau id=p041-t414 pages=41 -->
-Tableau 16 : Répartition des recrutements prévus en 2016 par les plans de renfort
+- **Titre** : Tableau 16 : Répartition des recrutements prévus en 2016 par les plans de renfort
 
 | En ETP | P 152 | P 176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
@@ -836,10 +806,8 @@ Dès le début de l’année 2016, les recrutements de policiers ont dû être r
 
 Le schéma d’emplois réalisé en 2016 par la mission Sécurités (4 764 ETP), en nette rupture avec les schémas d’emplois antérieurs, est supérieur de 26 emplois à celui prévu en LFI (4 738 ETP).
 
-###### Tableau 17 : Evolution 2013-2016 de l’exécution des schémas d’emplois de la mission Sécurités74
-
 <!-- tableau id=p042-t341 pages=42 -->
-Tableau 17 : Evolution 2013-2016 de l’exécution des schémas d’emplois de la mission Sécurités74
+- **Titre** : Tableau 17 : Evolution 2013-2016 de l’exécution des schémas d’emplois de la mission Sécurités74
 
 | En ETP | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -860,10 +828,8 @@ En 2016, celui-ci a été réalisé à parts équivalentes par les programmes 15
 <!-- p. 43 -->
 <!-- entete-page: MISSION SÉCURITÉS 43 -->
 
-###### Tableau 18 : Réalisation du schéma d’emplois de la mission Sécurités
-
 <!-- tableau id=p043-t194 pages=43 -->
-Tableau 18 : Réalisation du schéma d’emplois de la mission Sécurités
+- **Titre** : Tableau 18 : Réalisation du schéma d’emplois de la mission Sécurités
 
 |  | P161 › LFI | P161 › Exécution | P152 › LFI | P152 › Exécution | P176 › LFI | P176 › Exécution | Mission › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -888,10 +854,8 @@ La forte concurrence à laquelle se livrent les institutions (ministère de la d
 
 Le plafond d’emplois de la mission Sécurités exécuté, de 243 985 ETPT, reste inférieur de plus de 5 200 ETPT à celui fixé en loi de finances initiale pour 2016. L’accroissement de cet écart en 2016 était prévisible dès lors que l’augmentation du plafond d’emplois de la mission Sécurités fixée en LFI par rapport à 2015, de 4 452 ETPT, ne pouvait être honorée par la réalisation d’un schéma d’emplois fixé à 4 738 ETP et alors qu’une majorité des recrutements intervient en cours d’année.
 
-###### Tableau 19 : Evolution du plafond d’emplois
-
 <!-- tableau id=p044-t358 pages=44 -->
-Tableau 19 : Evolution du plafond d’emplois
+- **Titre** : Tableau 19 : Evolution du plafond d’emplois
 
 | En ETPT | + | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -939,10 +903,8 @@ Cette insuffisance de crédits, ainsi que les autres dépenses non budgétées r
 <!-- p. 47 -->
 <!-- entete-page: MISSION SÉCURITÉS 47 -->
 
-###### Tableau 20 : Structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2016
-
 <!-- tableau id=p047-t206 pages=47 -->
-Tableau 20 : Structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2016
+- **Titre** : Tableau 20 : Structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2016
 
 | En M€ | P152 | P176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
@@ -971,10 +933,8 @@ En 2015, 4 555 fonctionnaires étaient mis à la disposition d’organismes tier
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau 21 : Effectifs de la mission mis à la disposition
-
 <!-- tableau id=p048-t211 pages=48 -->
-Tableau 21 : Effectifs de la mission mis à la disposition
+- **Titre** : Tableau 21 : Effectifs de la mission mis à la disposition
 
 |  | P161 › Payantes | P161 › Gratuites | P152 › Payantes | P152 › Gratuites | P176 › Payantes | P176 › Gratuites | Mission › Gratuites |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,10 +967,8 @@ En exécution, les dépenses de fonctionnement et d’équipement de la police n
 
 Pour le programme 207- Sécurité et éducation routières, les crédits exécutés diminuent de 21 % du fait d’annulations de crédits, essentiellement supportées par les crédits des campagnes de prévention. Une partie significative de ces dépenses a été déplacée vers le programme 751- Radars94 dont les dépenses de communication (en CP) augmentent de 5,3 M€ en 2015 à 14,9 M€ en 2016.
 
-###### Tableau 22 : Exécution des crédits de fonctionnement de la mission Sécurités
-
 <!-- tableau id=p049-t576 pages=49 -->
-Tableau 22 : Exécution des crédits de fonctionnement de la mission Sécurités
+- **Titre** : Tableau 22 : Exécution des crédits de fonctionnement de la mission Sécurités
 
 | En CP et en M€ | P 207 | P 161 | P 152 | P176 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -1028,10 +986,8 @@ Données : CHORUS
 
 Certaines dépenses, en nombre limité, diminuent en raison de facteurs externes, tels que la baisse du prix de l’énergie ou des cours du pétrole, créant un effet d’aubaine. Des baisses résultent également de décisions de gestion contestables, comme celle consistant à reporter des charges échues, telles que les loyers, sur les exercices suivants. Simultanément, les dépenses liées au niveau élevé d’emploi des moyens et des forces progressent significativement.
 
-###### Tableau 23 : Dépenses de fonctionnement stables ou en diminution
-
 <!-- tableau id=p050-t317 pages=50 -->
-Tableau 23 : Dépenses de fonctionnement stables ou en diminution
+- **Titre** : Tableau 23 : Dépenses de fonctionnement stables ou en diminution
 
 | En CP et en M€ | Nature | Montant 2015 | Montant 2016 | Variation |
 | --- | --- | --- | --- | --- |
@@ -1050,10 +1006,8 @@ Données : CHORUS
 <!-- p. 51 -->
 <!-- entete-page: MISSION SÉCURITÉS 51 -->
 
-###### Tableau 24 : Dépenses de fonctionnement en augmentation
-
 <!-- tableau id=p051-t194 pages=51 -->
-Tableau 24 : Dépenses de fonctionnement en augmentation
+- **Titre** : Tableau 24 : Dépenses de fonctionnement en augmentation
 
 | En CP et en M€ | Nature | Montant 2015 | Montant 2016 | Variation |
 | --- | --- | --- | --- | --- |
@@ -1073,10 +1027,8 @@ Données : CHORUS
 
 Les plans de renfort ont permis l’acquisition des matériels suivants :
 
-###### Tableau 25 : Principales dépenses d’équipement de la police et de la gendarmerie nationales au titre des plans de renfort
-
 <!-- tableau id=p051-t477 pages=51 -->
-Tableau 25 : Principales dépenses d’équipement de la police et de la gendarmerie nationales au titre des plans de renfort
+- **Titre** : Tableau 25 : Principales dépenses d’équipement de la police et de la gendarmerie nationales au titre des plans de renfort
 
 | En CP et en M€ | Nature | Montant |
 | --- | --- | --- |
@@ -1102,10 +1054,8 @@ En loi de finances initiale, les crédits d’intervention ouverts au profit de 
 
 En exécution, ces dépenses représentent un peu moins de 6%, soit 163 M€, des crédits exécutés de la mission (hors titre 2). Elles sont majoritairement supportées par le programme 161- Sécurité civile (pour 105,1 M€ en CP). L’exécution est supérieure aux crédits ouverts en loi de finances initiale, mais inférieure à l’exécution de 2015.
 
-###### Tableau 26 : Exécution des crédits d’intervention de la mission
-
 <!-- tableau id=p052-t358 pages=52 -->
-Tableau 26 : Exécution des crédits d’intervention de la mission
+- **Titre** : Tableau 26 : Exécution des crédits d’intervention de la mission
 
 | En CP en M€ | Exécution 2016 | LFI pour 2016 | Exécution 2015 |
 | --- | --- | --- | --- |
@@ -1138,10 +1088,8 @@ Les dépenses d’investissement ne constituent qu’une faible part (2,3 %)95 d
 
 Les taux d’exécution s’élèvent, pour la mission, à 78 % pour les autorisations d’engagement (369,5 M€ engagés) et à 84 % pour les crédits de paiement (432 M€ exécutés). Les montants engagés et exécutés sont en croissance, par rapport à 2015, de 14,6 % pour les autorisations d’engagement et de 48,5 % pour les crédits de paiement, attestant de la réalité de l’effort de renouvellement et de modernisation des équipements les plus structurants de la police et de la gendarmerie nationales.
 
-###### Tableau 27 : Exécution des crédits d’investissement
-
 <!-- tableau id=p054-t300 pages=54 -->
-Tableau 27 : Exécution des crédits d’investissement
+- **Titre** : Tableau 27 : Exécution des crédits d’investissement
 
 | En M€ | Exécution 2015 › AE | Exécution 2015 › CP | LFI pour 2016 › AE | LFI pour 2016 › CP | Exécution 2016 › AE | Exécution 2016 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,7 +1118,7 @@ Cela étant, la gendarmerie nationale n’a pas été en mesure de préciser à 
 ###### Tableau 28 : Principaux investissements de la gendarmerie nationale
 
 <!-- tableau id=p055-t446 pages=55 -->
-En CP et en M€
+- **Titre** : En CP et en M€
 
 | Nature | Montant | En % des crédits d’investissement exécutés |
 | --- | --- | --- |
@@ -1193,7 +1141,7 @@ progresse par rapport à 2015102. Si, en montant, les engagements reculent de 20
 ###### Tableau 29 : Principaux investissements de la police nationale
 
 <!-- tableau id=p056-t275 pages=56 -->
-En CP et en M€
+- **Titre** : En CP et en M€
 
 | Nature | Montant | En % des crédits d’investissement exécutés |
 | --- | --- | --- |
@@ -1230,7 +1178,7 @@ Pour des raisons techniques, mais également faute de ressources budgétaires su
 ###### Tableau 30 : Principaux investissements de la sécurité civile
 
 <!-- tableau id=p058-t226 pages=58 -->
-En CP et en M€
+- **Titre** : En CP et en M€
 
 | Nature | Montant | En % des crédits d’investissement exécutés |
 | --- | --- | --- |
@@ -1258,10 +1206,8 @@ Deux opérateurs, l’école nationale supérieure de police (ENSP) et l’insti
 
 Parmi ces organismes, l’ENSP et l’ENSOSP sont soumis à un plafond d’emplois111, qui est respecté. Les effectifs de l’INPS, en croissance par rapport à 2015112, ainsi que la masse salariale correspondante sont supportés par le programme 176- Police nationale.
 
-###### Tableau 31 : Exécution des plafonds d’emplois
-
 <!-- tableau id=p059-t247 pages=59 -->
-Tableau 31 : Exécution des plafonds d’emplois
+- **Titre** : Tableau 31 : Exécution des plafonds d’emplois
 
 | En ETPT | Exécution 2015 | Plafond 2016 | Exécution 2016 |
 | --- | --- | --- | --- |
@@ -1273,10 +1219,8 @@ Données : responsables de programmes
 
 Le budget alloué à ces organismes diminue de 6,3% par rapport à 2015, de 36,6 M€ à 34,3 M€.
 
-###### Tableau 32 : Subventions attribuées
-
 <!-- tableau id=p059-t376 pages=59 -->
-Tableau 32 : Subventions attribuées
+- **Titre** : Tableau 32 : Subventions attribuées
 
 | En M€ | 2015 | 2016 |
 | --- | --- | --- |
@@ -1302,10 +1246,8 @@ A l’issue de l’examen de l’exécution budgétaire des exercices 2014 et 20
 
 Le projet annuel de performance pour 2016 recense quatre dépenses fiscales pour un montant global de 95 M€, représentant 0,5% des dépenses116 de la mission.
 
-###### Tableau 33 : Evolution des dépenses fiscales de la mission Sécurités
-
 <!-- tableau id=p060-t432 pages=60 -->
-Tableau 33 : Evolution des dépenses fiscales de la mission Sécurités
+- **Titre** : Tableau 33 : Evolution des dépenses fiscales de la mission Sécurités
 
 |  | Nature | N° de dépense | Fondement | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1314,9 +1256,9 @@ Tableau 33 : Evolution des dépenses fiscales de la mission Sécurités
 | P152 | Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | 120 127 | Décision ministérielle | 41 M€ | 41 M€ | 42 M€ |
 | P161 | Exonération d’impôt sur les revenus des vacations et des avantages retraites servies aux sapeurs-pompiers volontaires | 120 123 | CGI art 81-29 | 53 M€ | 53 M€ | 53 M€ |
 | Total |  |  |  | 94 M€ | 94 M€ | 95 M€ |
-<!-- /tableau -->
 
-Source : Rapports annuels de performances 2014 et 2015 et projet annuel de performances 2016 de la mission Sécurités
+- **Source** : Rapports annuels de performances 2014 et 2015 et projet annuel de performances 2016 de la mission Sécurités
+<!-- /tableau -->
 
 [^116]: 116 Appréciées en CP. 117 non significatif (inférieur à 0,5 M€).
 
@@ -1372,10 +1314,8 @@ Dans le cadre de la rationalisation du suivi de la performance, le nombre d’ob
 
 20 indicateurs, inchangés par rapport à 2015, permettent de rendre compte de la qualité de service de la mission. Ils représentent la moitié des indicateurs des programmes 161- Sécurité civile, et 207- Education et sécurité routières. Leur part est proche quoique légèrement inférieure s’agissant des programmes 176- Police nationale, et 152- Gendarmerie nationale.
 
-###### Tableau 34 : Evolution de la maquette de performance de la mission Sécurités entre 2015 et 2016
-
 <!-- tableau id=p064-t384 pages=64 -->
-Tableau 34 : Evolution de la maquette de performance de la mission Sécurités entre 2015 et 2016
+- **Titre** : Tableau 34 : Evolution de la maquette de performance de la mission Sécurités entre 2015 et 2016
 
 |  |  | P 152 | P 176 | P 161 | P 207 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1400,10 +1340,8 @@ Ainsi, dans le cadre de la lutte contre les filières, le nombre de personnes mi
 
 De même, si les taux d’élucidation des vols avec violence et des cambriolages progressent légèrement pour le programme 176- Police nationale, ils diminuent en zone gendarmerie, les moyens ayant été affectés prioritairement à la lutte contre le terrorisme et au contrôle des flux migratoires.
 
-###### Tableau 35 : Indicateurs de qualité de service représentatifs de la mission en progrès
-
 <!-- tableau id=p065-t271 pages=65 -->
-Tableau 35 : Indicateurs de qualité de service représentatifs de la mission en progrès
+- **Titre** : Tableau 35 : Indicateurs de qualité de service représentatifs de la mission en progrès
 
 | Prog. | N° | Nature | Réalisé en 2015 | Objectif 2016 | Réalisé en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1422,10 +1360,8 @@ Données : RAP 2015, PAP 2016 et responsables de programme
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau 36 : Indicateurs de qualité de service représentatifs de la mission dont l’objectif n’est pas atteint
-
 <!-- tableau id=p066-t255 pages=66 -->
-Tableau 36 : Indicateurs de qualité de service représentatifs de la mission dont l’objectif n’est pas atteint
+- **Titre** : Tableau 36 : Indicateurs de qualité de service représentatifs de la mission dont l’objectif n’est pas atteint
 
 | Prog. | N° | Nature |  | Réalisé en 2015 |  | Objectif › 2016 |  | Réalisé en 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1488,10 +1424,8 @@ Néanmoins, les dépenses fiscales dont bénéficie la mission Sécurités appar
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-##### Annexe n° 1 : Evolution 2014 -2016 de l’exécution de la mission Sécurités par programme et par titre
-
 <!-- tableau id=p070-t116 pages=70-71 -->
-Annexe n° 1 : Evolution 2014 -2016 de l’exécution de la mission Sécurités par programme et par titre
+- **Titre** : Annexe n° 1 : Evolution 2014 -2016 de l’exécution de la mission Sécurités par programme et par titre
 
 |  |  | Exécution AE | 2014 CP | Exécution AE | 2015 CP | Exécution AE | 2016 CP | Montants AE | ouverts en LFI CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

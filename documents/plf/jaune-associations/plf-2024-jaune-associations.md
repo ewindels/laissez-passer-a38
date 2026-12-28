@@ -107,10 +107,8 @@ Les résultats présentés ci-après s’appuient sur les données de l’année
 
 Un peu plus de 109 500 versements aux associations au niveau des programmes constituent le périmètre des versements décrit plus haut, qu’il s’agisse de subventions ou d’autres crédits dont notamment les prestations de service. Au total, les versements représentent 11 milliards d’euros, soit une moyenne de 100 600 € par versement d’un programme au siège d’une association ou à un de ses établissements. Le montant médian est, quant à lui, égal à 6000 euros (pour la moitié des versements, le montant est inférieur ou égal à 6000 euros).
 
-#### Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
-
 <!-- tableau id=p008-t531 pages=8 -->
-Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
+- **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
 
 | Type de flux financier | Nombre de versements | Répartition en % | Montant en M€ | Montant en % du total | Montant moyen en € |
 | --- | --- | --- | --- | --- | --- |
@@ -125,10 +123,8 @@ Répartition des versements des programmes aux sièges des associations ou à le
 <!-- p. 9 -->
 <!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 9 -->
 
-#### Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant verse
-
 <!-- tableau id=p009-t162 pages=9 -->
-Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant verse
+- **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant verse
 
 | Montant versé | Nombre de versements › Ensemble | Nombre de versements › Subventions | Répartition en % › Ensemble | En % cumulé › Ensemble | Montant en M€ › Ensemble | Montant en M€ › Subventions | Montant en % du total › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -156,10 +152,8 @@ Répartition des versements des programmes aux sièges des associations ou à le
 <!-- p. 11 -->
 <!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Orientations stratégiques 11 -->
 
-#### Répartition des montants versés par politique publique
-
 <!-- tableau id=p011-t148 pages=11-12 -->
-Répartition des montants versés par politique publique
+- **Titre** : Répartition des montants versés par politique publique
 
 |  | Montant en M€ - Ensemble | Montant en M€ - Subventions | Montant en % - Ensemble | Nombre versements - Ensemble | Nombre versements - Subventions | Répartition en % - Ensemble | Montant moyen en k€ - Ensemble | Montant moyen en k€ - Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -286,8 +280,9 @@ La répartition territoriale est la suivante :
 
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste.
 
-<!-- tableau id=p018-t276 pages=18-21 unite="(en millions d'euros)" -->
-Les informations sont extraites de l’annexe « Évaluation des voies et moyens» (tome 2).
+<!-- tableau id=p018-t276 pages=18-21 -->
+- **Titre** : Les informations sont extraites de l’annexe « Évaluation des voies et moyens» (tome 2).
+- **Unité** : (en millions d'euros)
 
 | Dépense fiscale | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- |
@@ -710,10 +705,8 @@ Les établissements situés dans les collectivités d'outre-mer et à l’étran
 <!-- p. 35 -->
 <!-- entete-page: PLF 2024 Effort financier de l’État en faveur des associations Description de la liste des crédits attribués 35 -->
 
-##### Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
-
 <!-- tableau id=p035-t138 pages=35 -->
-Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
+- **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
 
 | Nom de la colonne | Description du contenu |
 | --- | --- |

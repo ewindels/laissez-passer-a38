@@ -108,7 +108,7 @@ Pour les recettes fiscales, la prévision consiste essentiellement à simuler le
 Pour les recettes non fiscales, dont les déterminants sont très variés, des données spécifiques sont nécessaires : hypothèses conjoncturelles dans certains cas (produits de participation, résultat de procédures gérées pour le compte de l’État), échéanciers conventionnels de versements et évolutions du cadre juridique.
 
 <!-- tableau id=p006-t454 pages=6 -->
-Les prévisions de recettes de l’État pour 2025 et 2026 s’établissent comme suit dans le présent PLF :
+- **Titre** : Les prévisions de recettes de l’État pour 2025 et 2026 s’établissent comme suit dans le présent PLF :
 
 | En Md€ | Exécution 2024 | LFI 2025 | Révisé 2025 | Écart révisé 2025 / LFI 2025 | PLF 2026 | Écart PLF 2026 / révisé 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -249,7 +249,7 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 - bénéfices agricoles.
 
 <!-- tableau id=p012-t497 pages=12 -->
-Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2025) est le suivant ; il est identique à celui de l’impôt sur les revenus 2024 :
+- **Titre** : Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2025) est le suivant ; il est identique à celui de l’impôt sur les revenus 2024 :
 
 | Revenu imposable par part | Taux |
 | --- | --- |
@@ -2107,7 +2107,9 @@ Les opérations enregistrées sur cette ligne correspondent à des soultes sur r
 
 ## Prélèvements sur les recettes de l'État au profit des collectivités territo-riales
 
-<!-- tableau id=p076-t218 pages=76-77 unite="(en milliers d'euros)" -->
+<!-- tableau id=p076-t218 pages=76-77 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2024 | Évaluation initiale pour 2025 | Évaluation révisée pour 2025 | Évaluation proposée pour 2026 |
 | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales | 45 456 845 | 45 231 898 | 46 156 960 | 49 514 697 |
@@ -2459,7 +2461,9 @@ En application de l’article 110 de la loi de finances pour 2025, il a été in
 
 ## Prélèvement sur les recettes de l'État au profit de l'Union européenne
 
-<!-- tableau id=p089-t198 pages=89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p089-t198 pages=89 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2024 | Évaluation initiale pour 2025 | Évaluation révisée pour 2025 | Évaluation proposée pour 2026 |
 | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au profit de l'Union européenne | 22 276 394 | 23 098 098 | 22 972 980 | 28 781 025 |
@@ -2520,7 +2524,9 @@ Sur ces bases, le prélèvement sur recettes au profit de l’Union européenne 
 
 ## Fonds de concours et attributions de produits
 
-<!-- tableau id=p092-t198 pages=92-96 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t198 pages=92-96 -->
+- **Unité** : (en milliers d'euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2025 | Autorisations d’engagement › PLF 2026 | Crédits de paiement › LFI 2025 | Crédits de paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 5 260 | 16 916 | 5 260 | 16 916 |
@@ -2746,7 +2752,7 @@ Cette évolution s’explique notamment par :
 - la création d’une taxe affectée plafonnée pour un montant de 45 M€.
 
 <!-- tableau id=p100-t613 pages=100-101 -->
-Taxes dont le plafond augmente en PLF 2026
+- **Titre** : Taxes dont le plafond augmente en PLF 2026
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2786,7 +2792,7 @@ Taxes dont le plafond augmente en PLF 2026
 <!-- entete-page: 102 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 <!-- tableau id=p102-t130 pages=102 -->
-Taxes dont le plafond diminue en PLF 2026
+- **Titre** : Taxes dont le plafond diminue en PLF 2026
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2800,7 +2806,7 @@ Taxes dont le plafond diminue en PLF 2026
 <!-- /tableau -->
 
 <!-- tableau id=p102-t377 pages=102 -->
-Création de taxe affectée plafonnée en PLF 2026
+- **Titre** : Création de taxe affectée plafonnée en PLF 2026
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |

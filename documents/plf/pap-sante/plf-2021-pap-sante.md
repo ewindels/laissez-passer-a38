@@ -200,7 +200,7 @@ Elle intègre également depuis 2008 des estimations de revenus financiers gén�
 ### Indicateur 1.1 : État de santé perçue - Pourcentage de la population de 16 ans et plus se déclarant en bonne ou très bonne santé générale
 
 <!-- tableau id=p010-t430 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -237,7 +237,7 @@ L’écart entre hommes et femmes est constaté avec une grande régularité, ma
 ### Indicateur 1.2 : Espérance de vie
 
 <!-- tableau id=p011-t173 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -435,10 +435,8 @@ Ces évolutions devront s’appuyer sur l’expertise développée par l’admin
 
 Une attention particulière sera également prêtée aux spécificités des Outre-mer, notamment en matière d’amélioration de la performance de l’offre de soins, afin que les outils de modernisation de l’offre soient adaptés aux besoins des populations ultra-marines. Dans ce contexte, le Ségur de la santé offre de nouvelles perspectives au travers du développement de l’attractivité de l’exercice médical à l’hôpital et le soutien à l’investissement.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p018-t610 pages=18 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -475,7 +473,7 @@ En effet, le tabagisme est l’un des déterminants majeurs des maladies chroniq
 ### INDICATEUR 1.1 – Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p019-t595 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -516,7 +514,7 @@ Afin de renforcer le réflexe de vaccination, il convient d’améliorer l’inf
 ### INDICATEUR 1.2 – Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p020-t508 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -557,7 +555,7 @@ L’INCa a mené une étude médico-économique sur ce dépistage organisé en 2
 ### INDICATEUR 1.3 – Prévalence du tabagisme quotidien en population de 18 ans à 75 ans
 
 <!-- tableau id=p021-t494 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,7 +602,7 @@ La mesure du délai de prise en compte des signalements s’inscrit dans le cadr
 ### INDICATEUR 2.1 – Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique
 
 <!-- tableau id=p022-t513 pages=22 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -641,7 +639,7 @@ Les leviers d’action permettant d’obtenir cette amélioration reposent princ
 ### INDICATEUR 2.2 – Pourcentage de signalements traités en 1h
 
 <!-- tableau id=p023-t412 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,10 +677,8 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p024-t262 pages=24 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -697,10 +693,8 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 | Total | 1 442 239 | 96 735 967 | 156 768 397 | 254 946 603 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t494 pages=24 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -720,10 +714,8 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t263 pages=25 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -737,10 +729,8 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 | Total | 1 442 239 | 86 373 644 | 109 808 290 | 197 624 173 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t481 pages=25 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -757,10 +747,8 @@ Ce maintien de la cible respecte le cadre de la politique de qualité mise en œ
 <!-- p. 26 -->
 <!-- entete-page: 26 Prévention sécurité sanitaire et offre de soins Programme n° 204 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t226 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -794,10 +782,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
-
-<!-- tableau id=p027-t407 pages=27-28 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
+<!-- tableau id=p027-t407 pages=27-28 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -821,10 +808,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p029-t286 pages=29 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -850,10 +835,8 @@ Par ailleurs, les crédits perçus en 2020 par l'Agence nationale de sécurité 
 <!-- p. 30 -->
 <!-- entete-page: 30 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### MESURES DE PÉRIMÈTRE
-
 <!-- tableau id=p030-t136 pages=30 -->
-MESURES DE PÉRIMÈTRE
+- **Titre** : MESURES DE PÉRIMÈTRE
 
 |  | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,20 +852,16 @@ MESURES DE PÉRIMÈTRE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p031-t318 pages=31 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 28 718 167 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 228 382 165 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 232 422 412 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 32 190 488 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p031-t434 pages=31 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -894,10 +873,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 258 804 364 5 620 667 3 328 448 17 941 373
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p031-t669 pages=31 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -911,10 +888,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 ### ACTION 28,3 %
 
-### 11 – Pilotage de la politique de santé publique
-
 <!-- tableau id=p032-t242 pages=32 -->
-11 – Pilotage de la politique de santé publique
+- **Titre** : 11 – Pilotage de la politique de santé publique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -926,10 +901,8 @@ L’action 11 vise à structurer, rationaliser et mieux piloter les actions de s
 
 Cette action recouvre d’abord le soutien aux politiques de santé publique, avec d’une part le développement et l’exploitation des systèmes d’information en santé publique et d’autre part des actions d’information et de communication auprès du public et des professionnels de la santé. Elle contribue également à l’organisation et au financement du partenariat associatif ainsi qu’au développement de la démocratie sanitaire avec le financement de la conférence nationale de santé. Elle permet de développer les études et la recherche dans le domaine de la santé publique ainsi qu’à renforcer la veille, la surveillance, l’évaluation et l’expertise. L’action 11 supporte l’ensemble des frais liés aux actions juridiques et contentieuses.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t483 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1066,10 +1039,8 @@ En outre, l'État verse une dotation à l'office national d'indemnisation des ac
 
 ### ACTION 0,5 %
 
-### 12 – Santé des populations
-
 <!-- tableau id=p037-t482 pages=37 -->
-12 – Santé des populations
+- **Titre** : 12 – Santé des populations
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1081,10 +1052,8 @@ Corriger les inégalités et garantir pour tous les meilleures chances face à l
 
 Les actions menées concourent à la mise en œuvre de la Stratégie nationale de santé (SNS) 2018-2022 et du Plan « priorité prévention ». L'objectif est de créer un environnement favorable à la santé tout au long de la vie, avec une politique incluant la prévention dans tous les milieux et tout au long de la vie. Il s'agit également de lutter contre les inégalités sociales et territoriales d’accès à la santé, en particulier pour les populations en situation de précarité, les gens du voyage ou les personnes migrantes, ainsi que les personnes placées sous main de justice.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t725 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1135,10 +1104,8 @@ Des crédits sont prévus pour soutenir des associations nationales œuvrant à 
 
 ### ACTION 19,9 %
 
-### 14 – Prévention des maladies chroniques et qualité de vie des malades
-
 <!-- tableau id=p039-t382 pages=39 -->
-14 – Prévention des maladies chroniques et qualité de vie des malades
+- **Titre** : 14 – Prévention des maladies chroniques et qualité de vie des malades
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1150,10 +1117,8 @@ Cette action rassemble les crédits du programme dédiés aux politiques publiqu
 
 Les orientations des différents plans mis en œuvre dans ce cadre (stratégie nationale de santé sexuelle, stratégie décennale de lutte contre le cancer, programme national de lutte contre le tabac 2018-2022, etc.) s’inscrivent pleinement dans la stratégie nationale de santé (SNS). Ils mettent en avant la priorité donnée à la prévention, la réduction des inégalités sociales et des pertes de chances, ainsi que l’amélioration du dépistage et de l’accès aux soins.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t649 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1314,10 +1279,8 @@ b) les actions de la feuille de route tuberculose
 
 ### ACTION 10,3 %
 
-### 15 – Prévention des risques liés à l'environnement et à l'alimentation
-
 <!-- tableau id=p044-t462 pages=44 -->
-15 – Prévention des risques liés à l'environnement et à l'alimentation
+- **Titre** : 15 – Prévention des risques liés à l'environnement et à l'alimentation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1334,10 +1297,8 @@ Ils sont constitués, dans une moindre mesure, de dépenses de fonctionnement de
 <!-- p. 45 -->
 <!-- entete-page: PLF 2021 Prévention sécurité sanitaire et offre de soins JUSTIFICATION AU PREMIER EURO Programme n° 204 45 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t150 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1422,10 +1383,8 @@ En application de l’ordonnance n° 2010-18 du 7 janvier et le décret n° 2010
 
 ### ACTION 0,6 %
 
-### 16 – Veille et sécurité sanitaire
-
 <!-- tableau id=p046-t674 pages=46 -->
-16 – Veille et sécurité sanitaire
+- **Titre** : 16 – Veille et sécurité sanitaire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1440,10 +1399,8 @@ Les crédits alloués à l’action 16 « Veille et sécurité sanitaire » pe
 
 Une attention particulière est également apportée à la démarche qualité du Centre opérationnel de réception et de régulation des urgences sanitaires et sociales (CORRUSS) et à la base de données du système d’alerte des établissements de santé.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t200 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1486,10 +1443,8 @@ Enfin, la DGS a été certifiée ISO9001 en 2015 sur ses activités de réceptio
 
 ### ACTION 1,6 %
 
-### 17 – Politique des produits de santé et de la qualité des pratiques et des soins
-
 <!-- tableau id=p048-t382 pages=48 -->
-17 – Politique des produits de santé et de la qualité des pratiques et des soins
+- **Titre** : 17 – Politique des produits de santé et de la qualité des pratiques et des soins
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1509,10 +1464,8 @@ Cette action rassemble les crédits dédiés à l’amélioration de la qualité
 
 - la conception des politiques relatives à la qualité et à la sécurité des éléments et produits du corps humain ainsi que les règles éthiques et les modalités d’encadrement des activités liées à ces éléments et produits.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t679 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1542,10 +1495,8 @@ Les crédits seront alloués au département de santé publique du centre hospit
 
 ### ACTION 0,0 %
 
-### 18 – Projets régionaux de santé
-
 <!-- tableau id=p049-t652 pages=49 -->
-18 – Projets régionaux de santé
+- **Titre** : 18 – Projets régionaux de santé
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1558,10 +1509,8 @@ Les crédits seront alloués au département de santé publique du centre hospit
 
 ### ACTION 38,8 %
 
-### 19 – Modernisation de l'offre de soins
-
 <!-- tableau id=p050-t164 pages=50 -->
-19 – Modernisation de l'offre de soins
+- **Titre** : 19 – Modernisation de l'offre de soins
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1577,10 +1526,8 @@ Il se doit donc de porter son attention sur l’amélioration constante des perf
 
 Cette action, qui finance notamment l’Agence de santé du territoire des îles Wallis-et-Futuna et le groupement d’intérêt public « Agence du Numérique en Santé » (ANS), lequel est essentiellement porté par des crédits inscrits dans la loi de financement de la sécurité sociale (LFSS), participe ainsi à la réalisation de ces divers objectifs.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t472 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1644,10 +1591,9 @@ Il est précisé que 1,4 M€ en AE et CP relevant de ce dispositif est imputé 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p053-t240 pages=53 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p053-t240 pages=53 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1666,10 +1612,8 @@ La suppression de la taxe sur les produits de tabac a fait l'objet d'une compens
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p053-t577 pages=53 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2020 › ETPT rémunérés par d’autres programmes (1) | LFI 2020 › ETPT rémunérés par ce programme (1) | LFI 2020 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2020 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2020 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2021 › ETPT rémunérés par d’autres programmes (1) | PLF 2021 › ETPT rémunérés par ce programme (1) | PLF 2021 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2021 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2021 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1686,10 +1630,8 @@ En 2021, l’Institut prévoit 20 ETPT hors plafond, dont 15 déjà existants en
 <!-- p. 54 -->
 <!-- entete-page: 54 Prévention sécurité sanitaire et offre de soins Programme n° 204 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p054-t140 pages=54 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -1745,10 +1687,9 @@ Le contrat d’objectifs et de performance (COP) de l’Institut National du Can
 <!-- p. 56 -->
 <!-- entete-page: 56 Prévention sécurité sanitaire et offre de soins Programme n° 204 OPÉRATEURS PLF 2021 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p056-t178 pages=56 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p056-t178 pages=56 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1767,7 +1708,9 @@ En 2021, le montant de la SCSP est de 40,52 M€.
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p056-t497 pages=56 unite="(en ETPT)" -->
+<!-- tableau id=p056-t497 pages=56 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 149 | 151 |
@@ -1832,7 +1775,7 @@ Cette politique est menée en étroite collaboration avec les différents parten
 Cet objectif vise à garantir l’accès aux soins des personnes éligibles à l’AME dans des délais raisonnables afin d’éviter une éventuelle dégradation de leur État de santé ou des refus de soins. Il vise également à assurer une bonne gestion du dispositif en promouvant la mise en place de contrôles approfondis pour éviter les fraudes. INDICATEUR 1.1 – Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p059-t356 pages=59 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1859,7 +1802,7 @@ S’agissant de l’instruction des demandes en Outre-Mer, pour la CGSS de Guyan
 ### INDICATEUR 1.2 – Pourcentage des dossiers d'aide médicale de l'État contrôlés
 
 <!-- tableau id=p060-t163 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1895,7 +1838,7 @@ Toutefois, l’activité de contrôle ayant été suspendue durant le confinemen
 ### INDICATEUR 2.1 – Pourcentage des décisions présentées aux victimes de pathologies graves dans le délai légal de six mois
 
 <!-- tableau id=p060-t722 pages=60 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1930,7 +1873,7 @@ Toutefois, plusieurs facteurs exogènes contribuent à limiter l’amélioration
 ### INDICATEUR 2.2 – Pourcentage des offres payées dans le délai réglementaire de deux mois
 
 <!-- tableau id=p061-t693 pages=61 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1966,10 +1909,8 @@ Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p063-t262 pages=63 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -1978,10 +1919,8 @@ Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de 
 | Total | 1 069 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t397 pages=63 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -1995,10 +1934,8 @@ Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p064-t263 pages=64 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -2007,10 +1944,8 @@ Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de 
 | Total | 927 350 938 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t398 pages=64 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -2022,10 +1957,8 @@ Au-delà, il demeure toujours un aléa correspondant aux cas où l’absence de 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection maladie Programme n° 183 65 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t226 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2051,10 +1984,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p066-t407 pages=66 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p066-t407 pages=66 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -2071,10 +2003,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p067-t286 pages=67 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2085,10 +2015,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE PÉRIMÈTRE
-
 <!-- tableau id=p067-t515 pages=67 -->
-MESURES DE PÉRIMÈTRE
+- **Titre** : MESURES DE PÉRIMÈTRE
 
 |  | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2106,10 +2034,8 @@ Une mesure de périmètre est inscrite à hauteur de 30 M€ pour tenir compte d
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p068-t321 pages=68 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
@@ -2125,10 +2051,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 | Totaux | 1 069 000 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p068-t674 pages=68 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -2142,10 +2066,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 ### ACTION 99,3 %
 
-### 02 – Aide médicale de l'État
-
 <!-- tableau id=p069-t242 pages=69 -->
-02 – Aide médicale de l'État
+- **Titre** : 02 – Aide médicale de l'État
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2211,10 +2133,8 @@ En offrant également à ses bénéficiaires un accès aux soins de ville, l’A
 
 Sur 106 CPAM ou CGSS, dix seulement concentrent 64,7 % de la dépense : la CPAM de Paris finance 20,3 % de la dépense d’AME totale (France entière), les autres caisses d’Île-de-France représentent 29 % de la dépense totale, celle de Cayenne 8,5 % et celle de Marseille 5,5 %.
 
-### Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
-
 <!-- tableau id=p071-t239 pages=71 -->
-Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
+- **Titre** : Évolution du nombre d’usagers concernés par l’AME (pour la France entière)
 
 |  | Nombre de bénéficiaires de l'AME |
 | --- | --- |
@@ -2319,10 +2239,8 @@ Par ailleurs, le service du contrôle médical de l’assurance maladie pourra �
 
 Il convient de préciser que deux mesures décidées dans le cadre du comité interministériel à l’immigration et à l’intégration du 6 novembre 2019 modifient les conditions d’accès des étrangers à la protection universelle maladie et peuvent conduire à augmenter le recours à l’AME et aux soins urgents. En effet, depuis le 1er janvier 2020, les droits à l’assurance maladie sont maintenus sur une période de six mois après l’expiration des titres de séjour et attestations de demande d’asile des assurés, au lieu de douze mois auparavant. Les personnes qui demeurent sur le territoire au-delà de ces 6 mois deviennent donc potentiellement éligibles à l’AME. En outre, les demandeurs d’asile sont désormais soumis à un délai de carence de trois mois pour l’accès à la prise en charge de leurs frais de santé, à l’instar du délai applicable aux personnes résidant en France depuis moins de trois mois et qui n’exercent pas d’activité professionnelle. Durant ce délai, les demandeurs d’asile peuvent le cas échéant voir leur frais de santé pris en charge dans le cadre des soins urgents.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t386 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2364,10 +2282,8 @@ Le montant des crédits prévus pour 2020 au titre de ce dernier poste de dépen
 
 ### ACTION 0,7 %
 
-### 03 – Fonds d'indemnisation des victimes de l'amiante
-
 <!-- tableau id=p075-t420 pages=75 -->
-03 – Fonds d'indemnisation des victimes de l'amiante
+- **Titre** : 03 – Fonds d'indemnisation des victimes de l'amiante
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2402,10 +2318,8 @@ Le fonds est administré par un conseil d’administration composé de vingt-deu
 
 Le conseil d’administration a notamment pour rôle de définir la politique d’indemnisation du fonds en fixant les orientations relatives aux procédures, aux conditions de reconnaissance de l’exposition à l’amiante, d’indemnisation et de versement des provisions aux victimes et aux conditions d’action en justice du fonds. Il adopte également le budget du fonds.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p076-t582 pages=76 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2414,10 +2328,8 @@ Le conseil d’administration a notamment pour rôle de définir la politique d�
 | Total |  | 8 000 000 | 8 000 000 |
 <!-- /tableau -->
 
-### Tableau des charges et des produits du FIVA de 2017 à 2020 :
-
 <!-- tableau id=p076-t681 pages=76-77 -->
-Tableau des charges et des produits du FIVA de 2017 à 2020 :
+- **Titre** : Tableau des charges et des produits du FIVA de 2017 à 2020 :
 
 | En millions d'euros | 2018 | 2019 | 2020 (p) | 2021 (p) |
 | --- | --- | --- | --- | --- |

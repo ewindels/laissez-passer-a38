@@ -168,10 +168,8 @@ Simple et rapide, sans plafond autre que les crédits ouverts au sein des progra
 
 ## I - La programmation initiale
 
-###### Tableau n° 1 : exécution 2018 et programmation 2019 de la mission Crédits non répartis
-
 <!-- tableau id=p010-t341 pages=10 -->
-Tableau n° 1 : exécution 2018 et programmation 2019 de la mission Crédits non répartis
+- **Titre** : Tableau n° 1 : exécution 2018 et programmation 2019 de la mission Crédits non répartis
 
 | En M€ | + | PLF 2018 | LFI 2018 | Exéc. 2018 | PLF 2019 | LFI 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -183,9 +181,9 @@ Tableau n° 1 : exécution 2018 et programmation 2019 de la mission Crédits non
 | › | CP | 124 | 124 | 113,35 | 124 | 124 |
 | › Total mission | AE | 714,5 | 424 | 113,35 | 503 | 476,75 |
 | ›› | CP | 414,5 | 124 | 113,35 | 203 | 176,75 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Avec 476,75 M€ en AE et 176,75 M€ en CP en loi de finances initiale (LFI), le montant des crédits de la mission Crédits non répartis pour l’année 2019 dépasse ceux de l’année 2018, qui marquaient déjà un plus haut depuis 2006.
 
@@ -383,10 +381,8 @@ En 2019, 13,64 M€ en AE=CP ont été annulés au sein du programme 552 pour un
 
 La sollicitation de la DDAI représente 74 % des 18,4 M€ nécessaires à l’exécution des crédits des fonds spéciaux, supérieure de 27,5 % à la programmation initiale. En 2017 et 2018, cette sous-budgétisation représentait déjà respectivement 18,1 et 21,1 M€, pour des niveaux d’exécution proches de celui de 2019, comme le montre le tableau ci-dessous qui retrace le budget des fonds spéciaux au sein du programme 129.
 
-###### Tableau n° 2 : exécution des fonds spéciaux 2017-2019 (CP, M€)
-
 <!-- tableau id=p018-t299 pages=18 -->
-Tableau n° 2 : exécution des fonds spéciaux 2017-2019 (CP, M€)
+- **Titre** : Tableau n° 2 : exécution des fonds spéciaux 2017-2019 (CP, M€)
 
 |  | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -394,9 +390,9 @@ Tableau n° 2 : exécution des fonds spéciaux 2017-2019 (CP, M€)
 | Total en exécution | 86 | 88,3 | 85,2 |
 | Sous-budgétisation | 18,1 | 21,1 | 18,4 |
 | Crédits issus de la DDAI | 17,2 | 8,84 | 13,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La Cour recommande depuis 2015 de diminuer le recours à la DDAI par les fonds spéciaux en ajustant les crédits du programme 129. Après avoir longtemps opposé à cette recommandation l’imprévisibilité de ces dépenses, la direction du budget a annoncé en 2018 envisager une rebudgétisation des fonds spéciaux, à hauteur de 8 à 10 M€, si le recours au programme 552 devait perdurer. Cette condition de temps était liée à l’augmentation significative des crédits des fonds spéciaux de 20 M€ en 2017, dont les effets sur l’exécution devaient être évalués.
 
@@ -563,14 +559,12 @@ L’emploi de la DDAI pour financer les rétrocessions au MES (cf. 1.2.2.2), qui
 
 26 COUR DES COMPTES
 
-### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p026-t183 pages=26 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Ajuster les crédits du programme 129 – Coordination du travail gouvernemental pour réduire le recours à la mission Crédits non répartis (recommandation 2015 reformulée). | Des crédits du programme 552 « Dépenses accidentelles et imprévisibles » abondent effectivement chaque année, en cours de gestion, les crédits de fonds spéciaux du programme 129, et ce afin de répondre à des besoins spécifiques opérationnels. Il est toutefois difficile d’anticiper le besoin exact de ces crédits, qui sont liés à l’activité des services et à des circonstances conjoncturelles. Le rehaussement du niveau des crédits de fonds spéciaux pourrait en outre être interprété, à tort, comme une anticipation à la hausse de l’activité des services. Si cette tendance à abonder les crédits de fonds spéciaux par le programme 552 venait à perdurer, la direction du budget pourrait néanmoins envisager une rebudgétisation de ces crédits à hauteur de 8 à 10 M€. | La LFI pour 2020 dote les fonds spéciaux de 9,5 M€ supplémentaires par rapport à ceux des années précédentes. Le besoin en exécution, stable depuis trois années à environ 20 M€, est comblé de moitié. Cette hausse des crédits des fonds spéciaux va dans le sens de la recommandation de la Cour dès lors que les crédits de la DDAI continuent d’être sollicités en dernier recours, après le concours éventuel d’autres programmes. | Totalement mise en œuvre |  |
 
-* Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017
+- **Note** : * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017
 <!-- /tableau -->

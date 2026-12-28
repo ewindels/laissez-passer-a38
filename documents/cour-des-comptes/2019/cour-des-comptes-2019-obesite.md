@@ -26,7 +26,6 @@ errata: []
 ##### Novembre 2019
 
 <!-- p. 3 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -66,7 +65,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - CHAPITRE IV UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS — p. 77
@@ -85,7 +83,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -103,7 +100,6 @@ L’enquête a été confiée à la 6ème chambre. Elle a été notifiée au sec
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des notifications complémentaires ont été adressées à la direction générale des douanes et des
 
@@ -124,7 +120,6 @@ Le présent rapport, qui constitue la synthèse définitive de l’enquête de l
 Le projet de rapport a été examiné et approuvé le 29 octobre 2019 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Migaud, Premier président, Mme Moati, M. Morin, Mme Pappalardo, rapporteure générale du comité, MM. Andréani et Terrien, Mme Podeur, M. Charpy, présidents de chambre, et Mme Hirsch de Kersauson, procureure générale, entendue en ses avis.
 
 <!-- p. 7 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -138,7 +133,6 @@ Source : OCDE (2018), Health Statistics 2018 (données 2016 ou année la plus pr
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Une stabilisation globale de l’obésité, mais de fortes disparités sociales
 
@@ -157,7 +151,6 @@ Parmi les bénéficiaires de l’aide alimentaire, la prévalence de l’obésit
 [^4]: 4 Cette enquête, cofinancée par les laboratoires Roche, menée à partir d’un échantillon de la population issus de la base permanente de Kantar Health, a été menée tous les trois ans par l’Inserm pendant 15 ans.
 
 <!-- p. 9 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -177,7 +170,6 @@ Pour tenter de relever le défi de l’obésité, véritable enjeu de santé pub
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le ministère de la santé a ainsi mis en œuvre une politique nutritionnelle construite sur trois programmes nationaux nutrition santé (PNNS) successifs, placés sous le pilotage de la direction générale de la santé (DGS). De 2010 à 2013, s’y est ajouté un plan obésité (PO) axé sur l’amélioration des soins. Le programme national nutrition santé 3 (2011-2015) et le plan obésité ont été déclinés en direction des populations d’outre-mer, avec des mesures spécifiques à chacun des départements concernés. Initialement prévu pour se terminer en 2015, le PNNS 3 s’est prolongé jusqu’en 2019, englobant le plan obésité à compter de 2013. Le programme national nutrition santé 4 (2019-2023)10 a été présenté par la ministre de la santé et des solidarités le 20 septembre 2019. Il fixe comme objectif d’atteindre en 5 ans les objectifs déterminés par le Haut Conseil de la santé publique (HCSP), parmi lesquels figurent la diminution de 15 % de la prévalence de l’obésité chez les adultes et la diminution de 20 % de la prévalence du surpoids et de l’obésité chez les enfants et les adolescents. Un volet spécifique en direction de l’outre-mer est aussi prévu.
 
@@ -192,7 +184,6 @@ Au niveau régional, la coordination interministérielle dans le domaine de la p
 [^10]: 10 https://solidarites-sante.gouv.fr/IMG/pdf/pnns4_2019-2023. 11 Cette notion est associée au premier plan d’action mobilités actives (dit PAMA), mis en œuvre en 2014, qui a fait évoluer le partage de l’espace public. La loi de transition énergétique pour la croissance verte a encouragé l’usage du vélo pour les déplacements domicile travail en créant une indemnité kilométrique vélo.
 
 <!-- p. 11 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -214,7 +205,6 @@ De actions de communication ont été mises en place le 22 octobre 2019 pour ass
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’impact de actions d’information et de communication est cependant difficile à mesurer avec précision et ce pour plusieurs raisons. D’une part, l’efficacité de ces actions n’est mesurable qu’à long terme, d’autre part, l’impact d’une mesure particulière par rapport à une autre est difficile à évaluer et les changements de comportements sont difficilement mesurables. Dans ces conditions, les indicateurs d’impact sont rares.
 
@@ -233,7 +223,6 @@ L’information du consommateur de produits alimentaires a fait des progrès gr�
 [^13]: 13 Loi du 20 décembre 2016 relative à la suppression de la publicité commerciale dans les programmes jeunesse de la télévision publique, dite « loi Gattolin ».
 
 <!-- p. 13 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -263,7 +252,6 @@ La difficulté à suivre un nombre important et croissant de patients devrait co
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’amélioration de l’accès aux soins et de la prise en charge précoce de l’obésité nécessiterait d’intégrer des interventions pluridisciplinaires dans le parcours de soins : consultations de diététiciens et de psychologues, qui interviennent en complément de la prise en charge médicale, et accompagnement à l’activité physique adaptée.
 
@@ -274,7 +262,6 @@ Ainsi, deux expérimentations nationales sont en cours pour les enfants. La prem
 Une action plus volontariste, passant par la généralisation rapide de parcours de soins intégrant des interventions pluridisciplinaires et adaptés aux enfants en risque d’obésité et leur prise en charge par l’assurance maladie, permettrait une meilleure prévention de l’obésité et de ses conséquences morbides, financières et économiques. Le coût pour l’assurance maladie devrait être mis en regard des bénéfices attendus pour les populations concernées et du coût indirect de l’obésité et de ses comorbidités.
 
 <!-- p. 15 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Recommandations
 
@@ -295,7 +282,6 @@ Une action plus volontariste, passant par la généralisation rapide de parcours
 \8. Mettre en place pour les adultes atteints d’obésité sévère une expérimentation nationale de prise en charge au parcours incluant des consultations de diététicien et de psychologue ainsi qu’un bilan d’activité physique destiné à une orientation du patient vers un dispositif d’activité physique adaptée (DGOS, DGS, DSS, CNAM).
 
 <!-- p. 17 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -309,7 +295,6 @@ Si l’obésité est une maladie en soi, elle est également associée à de nom
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’obésité concerne aujourd’hui la quasi-totalité de la planète, y compris de nombreux pays émergents. La part de l’obésité et de la sédentarité est ainsi déterminante dans la « charge mondiale de morbidité »19, selon laquelle 63 % du total des décès dans le monde sont liés à quatre principaux facteurs de risque : tabac, alcool, surpoids et sédentarité. La prévalence de l’obésité a doublé depuis 1980, ce que l’Organisation mondiale de la santé (OMS) qualifie d’« épidémie mondiale », et est à l’origine d’une augmentation considérable des maladies chroniques associées, responsables de 2,8 millions de décès chaque année. Parmi les adultes, en 2016, 1,9 milliard de personnes étaient en surpoids, dont 650 millions d’obèses. Parmi les enfants, 41 millions des moins de 5 ans étaient en surpoids ou obèses, ainsi que plus de 340 millions d’enfants et d’adolescents âgés de 5 à 19 ans.  L’organisation estime qu’en 2015 le surpoids a contribué à 4 millions de décès dans le monde.
 
@@ -330,7 +315,6 @@ Dans le cadre de l’enquête demandée à la Cour par l’Assemblée nationale,
 [^19]: 19 La « charge mondiale de morbidité » est évaluée à intervalles réguliers par l’OMS. Ce dispositif de surveillance est actuellement la référence internationale pour les maladies chroniques. 20 Cf. annexe n° 9. 21 Étude de SanTé sur l’Environnement, la Biosurveillance, l’Activité physique et la Nutrition (Esteban), Santé Publique France, Université Paris 13, juin 2017. 22 Fédération française de cardiologie, 2018. 23 Les cancers attribuables au mode de vie et à l’environnement en France métropolitaine, Centre international de recherche sur le cancer, Lyon, 2018.
 
 <!-- p. 19 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -345,7 +329,6 @@ INTRODUCTION
 Répondant à ces demandes, l’enquête de la Cour s’est attachée à examiner la politique nutritionnelle mise en place en France dès le début des années 2000 pour faire face au problème majeur de santé publique que représente l’obésité. Aujourd’hui, la prévalence globale de l’obésité est relativement stable, mais cette situation masque des disparités sociales et territoriales qui s’aggravent (I).  Les pouvoirs publics ont mis en place une politique volontariste, cependant mal coordonnée tant au plan national que régional (II). Si la politique de prévention a bénéficié des efforts réalisés en matière de promotion de la santé, les actions visant à réguler l’offre et la demande de produits de mauvaise qualité nutritionnelle sont restées timides et limitées le plus souvent à des mesures non contraignantes (III). Le parcours de soins des patients reste marqué par des difficultés de prise en charge en ville et un recours excessif à la chirurgie bariatrique (IV).
 
 <!-- p. 21 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -369,7 +352,6 @@ La première, l’étude nationale nutrition santé (ENNS), réalisée en 2006 p
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La seconde, l’Étude de SanTé sur l’Environnement, la Biosurveillance, l’Activité physique et la Nutrition (Esteban), conduite dix ans plus tard dans le cadre de l’évaluation du PNNS 2, a porté sur les mêmes tranches d’âge et associé trois thématiques de santé : l’exposition à certaines substances de l’environnement ; la nutrition et l’activité physique et la sédentarité ; l’étude de plusieurs maladies chroniques ou facteurs de risque de santé.
 
@@ -386,7 +368,6 @@ Chez les enfants, la prévalence du surpoids (obésité incluse) n’a pas signi
 Source : Santé Publique France
 
 <!-- p. 23 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE STABILISATION GLOBALE DE L’OBÉSITÉ MAIS DE FORTES DISPARITÉS SOCIALES
 
@@ -396,10 +377,8 @@ D’autres enquêtes avec mesures de l’IMC ont été menées en France par l�
 
 Les deux enquêtes (ANSES et SPF) renseignent également sur plusieurs aspects des consommations alimentaires et de leurs évolutions, ainsi que sur l’activité physique et la sédentarité. Les consommations alimentaires ont globalement peu évolué, bien que les différences selon le niveau de diplôme se soient creusées pour certains groupes, les catégories socio-professionnelles supérieures ayant dans l’ensemble des pratiques plus proches des recommandations du PNNS. L’activité physique a connu en revanche des évolutions importantes : elle a significativement baissé chez les femmes et les enfants, tandis que le temps passé devant les écrans, toutes classes d’âge confondues, a considérablement augmenté, passant de 3h10 par jour à 5h07 pour les adultes entre 2006 et 2015, et augmentant de 26 minutes à plus de deux heures selon la tranche d’âge parmi les enfants.
 
-###### Tableau n° 1 : les différentes enquêtes avec mesures menées en métropole
-
 <!-- tableau id=p023-t384 pages=23 -->
-Tableau n° 1 : les différentes enquêtes avec mesures menées en métropole
+- **Titre** : Tableau n° 1 : les différentes enquêtes avec mesures menées en métropole
 
 | Enquête | Année | Hommes › Surpoids | Hommes › Obésité | Femmes › Surpoids | Femmes › Obésité | Ensemble › Surpoids | Ensemble › Obésité |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,7 +399,6 @@ Si le dispositif de surveillance a permis d’apprécier une tendance nationale 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les enquêtes nationales présentent deux inconvénients majeurs : elles ne permettent pas d’analyses régionales ou infrarégionales, bien que l’enquête INCA 3 comporte des données agrégées par groupes de régions28, et les départements ultramarins – particulièrement touchés – en sont exclus.
 
@@ -435,7 +413,6 @@ Les enquêtes nationales de santé en milieu scolaire sont pilotées par la Dire
 [^28]: 28 Île-de-France, Nord-Ouest, Nord-Est, Sud-Est, Sud-Ouest. 29 Pendant cette enquête, il était demandé aux personnes de se peser et de mesurer leur taille et leur tour de taille. 30 Inserm, Kantar, Roche, ObEpi 2012, enquête épidémiologique nationale sur le surpoids et l’obésité, 2012. 31 Dans le cadre de l’enquête, un questionnaire portant sur leurs actions de prévention et prise en charge de l’obésité a été soumis à l’ensemble des ARS. Toutes l’ont renseigné, sauf la Martinique et la région Grand Est. 32 Constances est une cohorte épidémiologique mise en place par la Caisse nationale de l'Assurance Maladie (Cnam) et l'Institut national de la santé : elle est constituée d’un échantillon cible de 200 000 adultes âgés de 18 à 69 ans, affiliés principalement au régime général de l’Assurance maladie (RG). Elle couvre 16 départements. 33 « Prévalence du surpoids, de l’obésité et des facteurs de risque cardio-métaboliques dans la cohorte Constances », BEH 35-36, Santé publique France, 25 octobre 2016.
 
 <!-- p. 25 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE STABILISATION GLOBALE DE L’OBÉSITÉ MAIS DE FORTES DISPARITÉS SOCIALES
 
@@ -459,7 +436,6 @@ L’enquête a été étendue au périmètre de l’ensemble de la région Bourg
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au niveau de l’enseignement secondaire, il existe une enquête européenne, « Health Behaviour in School-aged Children »37, menée tous les trois ans et déclarative.
 
@@ -480,7 +456,6 @@ Parmi les adultes, les dernières données Esteban 2015 montrent, comme dans l�
 [^37]: 37 L’enquête Health Behaviour in School-aged Children (HBSC) a pour objectif d’appréhender les attitudes, les comportements et les opinions des jeunes de 11, 13 et 15 ans en France métropolitaine relatifs à leur consommation de substances psychoactives mais comporte également des questions sur leur santé et leurs modes de vie. 38 Direction générale de l’offre de soins, direction générale de la santé, caisse nationale d’assurance maladie, Feuille de route prise en charge des personnes en situation d’obésité, 2019-2022, 8 octobre 2019.
 
 <!-- p. 27 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE STABILISATION GLOBALE DE L’OBÉSITÉ MAIS DE FORTES DISPARITÉS SOCIALES
 
@@ -502,16 +477,13 @@ Les dernières enquêtes biennales réalisées en milieu scolaire montrent, elle
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces différences s’accompagnent de temps de présence devant les écrans également très dépendants du niveau socio-économique des parents : ils ont augmenté entre deux enquêtes en grande section (2005-2006 et 2012-2013), la proportion d’enfants passant plus d’une heure devant un écran les jours sans classe croissant de 78 % à 83 %. Mais les temps passés devant les écrans varient considérablement : 9 % d’enfants de cadres ont un écran dans leur chambre, contre 33 % parmi les enfants d’ouvriers ; 25 % des enfants de cadres passent plus d’une heure devant un écran les jours de classe, contre 59 % d’enfants d’ouvriers.
 
 Sur le plan de l’activité physique, les personnes qui déclarent faire au moins l’équivalent de 30 minutes de marche rapide par jour au moins 5 fois par semaine correspondent à celles ayant une activité physique modérée. Cette proportion varie selon le sexe et la profession et la catégorie socioprofessionnelle : elle est plus importante parmi les CSP +, 71,4 % des personnes diplômées de l’enseignement supérieur déclarant la pratique habituelle d’une activité sportive en 2014, contre 30,2 % parmi celles n’ayant aucun diplôme.
 
-###### Tableau n° 2 : prévalences du surpoids et de l’obésité selon le groupe socioprofessionnel des parents
-
 <!-- tableau id=p028-t357 pages=28 -->
-Tableau n° 2 : prévalences du surpoids et de l’obésité selon le groupe socioprofessionnel des parents
+- **Titre** : Tableau n° 2 : prévalences du surpoids et de l’obésité selon le groupe socioprofessionnel des parents
 
 | GSP des parents* | Maternelle (GS) 2012-2013 › Surpoids (obésité incluse) | Maternelle (GS) 2012-2013 › Obésité | CM2 2014-2015 › Surpoids (obésité incluse) | CM2 2014-2015 › Obésité |
 | --- | --- | --- | --- | --- |
@@ -521,9 +493,9 @@ Tableau n° 2 : prévalences du surpoids et de l’obésité selon le groupe soc
 | Employés | 14,3 | 4,8 | 20,2 | 4 |
 | Ouvriers | 15,6 | 5,8 | 21,5 | 5,5 |
 | Ensemble | 11,9 | 3,5 | 18,1 | 3,6 |
-<!-- /tableau -->
 
-Source : DREES, à partir d’enquêtes DREES DGESCO. France entière, hors Mayotte *  Combine le groupe socioprofessionnel du père et de la mère
+- **Source** : DREES, à partir d’enquêtes DREES DGESCO. France entière, hors Mayotte * Combine le groupe socioprofessionnel du père et de la mère
+<!-- /tableau -->
 
 Les facteurs sociaux se combinent avec des spécificités régionales, les deux se confondant en partie, bien que l’on manque de données récentes depuis l’arrêt de l’enquête ObEpi. Sa dernière édition, en 2012, a également mis en évidence les disparités des taux de prévalence et des évolutions à la hausse particulièrement marquées dans l’Est de la France et en Île-de-France.
 
@@ -532,7 +504,6 @@ Des données complémentaires sont disponibles pour les régions ayant réalisé
 [^42]: 42 L’enquête sur la santé et les consommations lors de l’appel de préparation à la Défense a lieu tous les trois ans.
 
 <!-- p. 29 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE STABILISATION GLOBALE DE L’OBÉSITÉ MAIS DE FORTES DISPARITÉS SOCIALES
 
@@ -556,7 +527,6 @@ L’association entre l’implantation des fast food et la précarité est en re
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En France, une étude a recensé les méthodes possibles pour mesurer l’implantation des fast
 
@@ -577,7 +547,6 @@ Des données plus récentes sont néanmoins disponibles depuis l’analyse des b
 [^47]: 47 CHARRIERE Hélène & al., « Measuring the food environment using geographical information systems: a methodological review », Public Health Nutrition: 13(11), 1773–1785. 48 FROUIN Capucine, Urbanisme, insécurité alimentaires et organisation commerciale dans les quartiers prioritaires de la politique de la ville, cas de trois quartiers en Île-de-France, Master 2 Environnements Urbains mention Recherche, 2017-2018. 49 La santé dans les outre-mer, une responsabilité de la République, juin 2014, disponible sur www.ccomptes.fr. 50 Baromètre santé DOM 2014 : une santé déclarée moins bonne qu’en métropole, notamment parmi les femmes, Santé Publique France, 2016.
 
 <!-- p. 31 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE STABILISATION GLOBALE DE L’OBÉSITÉ MAIS DE FORTES DISPARITÉS SOCIALES
 
@@ -587,19 +556,17 @@ particulier pour la Guyane et la Martinique. D’une manière générale, on tro
 
 À La Réunion, les données du baromètre santé DOM de 2014 (données déclaratives) et, pour les enfants, celles de l’enquête réalisée en 2012-2013 avec la santé scolaire, parmi les classes de grande section de maternelle et de 6ème (avec mesure de l’IMC), ont permis d’établir un état des lieux préoccupant, notamment pour les femmes et les enfants51.
 
-###### Tableau n° 3 : prévalence du surpoids et de l’obésité chez l’adulte dans les DOM
-
 <!-- tableau id=p031-t246 pages=31 -->
-Tableau n° 3 : prévalence du surpoids et de l’obésité chez l’adulte dans les DOM
+- **Titre** : Tableau n° 3 : prévalence du surpoids et de l’obésité chez l’adulte dans les DOM
 
 |  | Guyane › Hommes | Guyane › Femmes | Mayotte › Hommes | Mayotte › Femmes | Martinique › Hommes | Martinique › Femmes | Guadeloupe › Hommes | Guadeloupe › Femmes | La Réunion › Hommes | La Réunion › Femmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Obésité | 13 % | 23 % |  |  | 12 % | 21 % | 11 % | 22 % | 8 % | 14 % |
 | › Surpoids (obésité exclue) | 38 % | 30 % |  |  | 39 % | 30 % | 37 % | 27 % | 30 % | 24 % |
 | › Obésité |  |  | 17 % 2008 | 47 % 2008 |  |  | 12 % 2013 | 31 % 2013 |  |  |
-<!-- /tableau -->
 
-Source : baromètre santé DOM 2014, INPES, sauf Mayotte (Maydia), et Antilles (Kannari).
+- **Source** : baromètre santé DOM 2014, INPES, sauf Mayotte (Maydia), et Antilles (Kannari).
+<!-- /tableau -->
 
 À Mayotte, les données de l’enquête Maydia 2008 ont montré des taux très élevés de surpoids et d’obésité parmi les 30-69 ans, avec près de 79,2 % des femmes en surpoids, et 47 % d’obèses52. Une nouvelle enquête est actuellement en cours53 : les premiers résultats semblent indiquer une aggravation des taux de surpoids et d’obésité pour les adultes, notamment les femmes, coexistant avec des situations de malnutrition chez les enfants.
 
@@ -611,7 +578,6 @@ Le surpoids et l’obésité sont à l’origine de coûts importants pour le sy
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’unique référence disponible est une étude réalisée par la direction générale du Trésor en 2016, à partir de données de l’année 2012. Elle faisait état d’un coût social de la surcharge pondérale avoisinant 20 Md€, soit 1 % du produit intérieur brut (PIB). L’actualisation de ces données pour l’année 2014 porte ce coût à 21,9 Md€55. Reposant pour l’essentiel sur un modèle de calcul des surcoûts générés par les patients obèses datant de 2002, ses conclusions doivent toutefois être prises avec prudence. Elles donnent cependant un ordre de grandeur de l’importance du coût de l’épidémie.
 
@@ -634,7 +600,6 @@ Une actualisation de l’étude du Trésor a été réalisée par la Cour à l�
 [^55]: 55 Annexe n° 4. 56 Public Health England, NHS. Health matters, obesity and the food environment, 31 mars 2017. 57 DG Trésor (2016), « Obésité : quelles conséquences pour l'économie et comment les limiter ? », Lettre Trésor-éco n° 179. 58 Selon l’étude Enquête Santé et Itinéraire Professionnel de la DREES et de la DARES (2006 et 2010), le taux d’emploi des femmes obèses est inférieur de 10 %. 59 Cf. annexe n° 4.
 
 <!-- p. 33 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE STABILISATION GLOBALE DE L’OBÉSITÉ MAIS DE FORTES DISPARITÉS SOCIALES
 
@@ -661,7 +626,6 @@ En conséquence, la Cour formule la recommandation suivante :
 [^60]: 60 Public Health England, NHS, Health matters, obesity and the food environment, 31 mars 2017. 61 Cette méthode consister à identifier la part de pathologies pour lesquelles l’obésité est un facteur de risque (diabète, maladies cardiovasculaires…) qui sont dues à l’obésité et à en évaluer le coût des soins pour le système de santé. En 2015, sur cette base, le coût de l’obésité pour le NHS était de 6,1 Md£, soit 6,8 Md€.
 
 <!-- p. 35 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -683,7 +647,6 @@ Conçu sur le même format que le premier programme, il présentait de nouvelles
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Selon les données de l’étude nationale nutrition santé de 2006, parues au démarrage du deuxième PNNS, plusieurs objectifs ont été atteints, comme la réduction de la prévalence du surpoids et de l’obésité chez l’enfant, la réduction de la consommation de sel ou de sucre et l’augmentation de la consommation de fruits chez l’adulte. Ces améliorations n’ont cependant pas concerné toutes les populations et tous les territoires de manière uniforme. De plus, le plan, malgré un volet portant sur le dépistage et la prise en charge de l’obésité infantile, adolescente et adulte, comportait peu de mesures relatives aux soins, comme le soulignait l’évaluation conduite par l’inspection générale des affaires sociales et le Conseil général de l’alimentation, de l’agriculture et des espaces ruraux64.
 
@@ -712,7 +675,6 @@ Le volet transversal « Formation, surveillance, évaluation et recherche » dev
 [^64]: 64 IGAS, CGAAER, Evaluation du programme national nutrition santé PNNS 2 2006-2010, avril 2010. 65 Les inégalités sociales de santé (ISS), sont définies par l’OMS comme « toute relation entre la santé et l’appartenance à une catégorie sociale ». Elles sont la résultante d’une répartition inégale des déterminants de la santé dans la population : conditions de vie (scolarisation et éducation, emploi, habitat, accès aux soins…), comportements et styles de vie (consommation d’alcool et de tabac, exercices physique, nutrition…).
 
 <!-- p. 37 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE VOLONTARISTE MAIS MAL COORDONNÉE
 
@@ -734,7 +696,6 @@ Le quatrième et dernier plan en date, le PNNS 4 (2019-2023), a été présenté
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En complément du PNNS, le dernier plan cancer (2014-2019) a également prévu des actions de prévention touchant à l’alimentation et à la promotion de l’activité physique.
 
@@ -751,7 +712,6 @@ Le développement de projets alimentaires territoriaux (PAT)71, sur la base d’
 [^71]: 71 III de l’article L. 1 du code rural et de la pêche maritime. Les projets alimentaires territoriaux ont été créés par l’article 39 de la loi d’avenir pour l’agriculture, l’alimentation et la forêt du 13 octobre 2014.
 
 <!-- p. 39 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE VOLONTARISTE MAIS MAL COORDONNÉE
 
@@ -775,7 +735,6 @@ Néanmoins, dans le premier degré, si les élèves doivent en théorie bénéfi
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À cela s’ajoutent d’autres facteurs compromettant l’atteinte des objectifs du PES en matière
 
@@ -798,7 +757,6 @@ Ce n’est que par le décret du 18 juin 2014 portant création du comité inter
 [^78]: 78 Cour des comptes, Rapport public thématique : L’école et le sport. Une ambition à concrétiser, La Documentation française, septembre 2019. Disponible sur https://www.ccomptes.fr/fr/publications/. 79 IGAS – CGAAER, Évaluation du programme national nutrition santé PNNS 2 2006-2010, avril 2010. 80 Décret n° 2012-531 du 19 avril 2012. Le comité de pilotage comprend les représentants de 15 administrations centrales, de la CNAMTS, de la HAS, de l’ANSES et de huit autres agences ou instituts, soit 29 membres. 81 Examen des comptes rendus des comités de suivi et de pilotage 2012-2017. 82 Décret n°2015-1469 du 13 novembre 2015.
 
 <!-- p. 41 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE VOLONTARISTE MAIS MAL COORDONNÉE
 
@@ -822,7 +780,6 @@ L’évaluation prévue à la fin du plan a été réalisée par l’IGAS, qui a
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Du point de vue épidémiologique, l’enquête Esteban a permis néanmoins de mesurer l’impact du programme sur la prévalence du surpoids et de l’obésité, grâce à la mesure de l’évolution de la prévalence survenue entre 2005-2006 (enquête ENNS à la fin du PNNS 1) et la fin du PNNS 3 (2015).
 
@@ -832,10 +789,8 @@ Dans le champ dépendant du ministère de la santé, on dispose de données fina
 
 La répartition des crédits se modifie dans le temps entre les deux PNNS : les crédits attribués aux services déconcentrés augmentent au cours des années tandis que ceux attribués à l’INPES diminuent, comme l’illustrent les tableaux suivants.
 
-###### Tableau n° 4 : PNNS 2 (2006-2010)
-
 <!-- tableau id=p042-t381 pages=42 -->
-Tableau n° 4 : PNNS 2 (2006-2010)
+- **Titre** : Tableau n° 4 : PNNS 2 (2006-2010)
 
 | Programme 204 | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -843,14 +798,12 @@ Tableau n° 4 : PNNS 2 (2006-2010)
 | Services déconcentrés | 2,45 | 2,5 | 2,8 | 3,8 | 3,8 |
 | INPES* | 5,9 | 10,4 | 10,9 | 10,9 | 10,9 |
 | Total | 9,09 | 13,8 | 14,99 | 16,32 | 15,82 |
+
+- **Source** : DGS, crédits engagés. Retraitement par la Cour ; * Institut national de prévention et d’éducation à la santé (intégré à Santé publique France depuis 2016).
 <!-- /tableau -->
 
-Source : DGS, crédits engagés. Retraitement par la Cour ; * Institut national de prévention et d’éducation à la santé (intégré à Santé publique France depuis 2016).
-
-###### Tableau n° 5 : les crédits du PNNS 3 (2011-2015 et prolongation 2016 2017)
-
 <!-- tableau id=p042-t556 pages=42 -->
-Tableau n° 5 : les crédits du PNNS 3  (2011-2015 et prolongation 2016 2017)
+- **Titre** : Tableau n° 5 : les crédits du PNNS 3  (2011-2015 et prolongation 2016 2017)
 
 | Programmes | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -858,14 +811,13 @@ Tableau n° 5 : les crédits du PNNS 3  (2011-2015 et prolongation 2016 2017)
 | Services déconcentrés | 6,96 | 8,58 | 9,89 | 6,3 | 8,2 | 10 | 15,6 |
 | INPES | 8,34 | 9,64 | 6,2 | 6,3 | 3,63 | 1,7 (ANSP) | 1,7 (ANSP) |
 | Total | 15,92 | 19,32 | 17,12 | 13,31 | 12,46 | 12,74 | 17,81 |
-<!-- /tableau -->
 
-Source : DGS, crédits engagés. Retraitement par la Cour
+- **Source** : DGS, crédits engagés. Retraitement par la Cour
+<!-- /tableau -->
 
 Les crédits délégués directement par l’administration centrale financent essentiellement l’observatoire de la qualité de l’alimentation (OQALI) à hauteur de 300 000 € par an, des enquêtes (cofinancement INCA, enquêtes menées dans les DOM) et des actions d’animation (villes PNNS) et de formation.
 
 <!-- p. 43 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE VOLONTARISTE MAIS MAL COORDONNÉE
 
@@ -891,7 +843,6 @@ Le ministère des sports a consacré, en 2018, au titre de la part territoriale 
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le programme national pour l’alimentation du ministère de l’agriculture, de l’alimentation et de la forêt a bénéficié de 4,5 à 5 M€ par an au niveau national et de 2 M€ pour des actions déconcentrées. Du côté de l’éducation nationale, depuis 2017, le programme « Un fruit pour la récré » étendu aux produits laitiers bénéficie de financements européens à hauteur de 35 M€ chaque année.
 
@@ -910,7 +861,6 @@ Les autres mesures communes visaient à favoriser la participation des collectiv
 [^88]: 88 La santé dans les outre-mer, une responsabilité de la République, 2014. Disponible sur https://www.ccomptes.fr/fr/publications. 89 Note d’information du 18 mars 2014 DGS/EA3/n°34 concernant la mise en œuvre de l’actions 12-3 du PNNS 3 relative au renforcement des messages de santé publique et à la réduction des effets de la pression publicitaire par la sensibilisation des producteurs de programmes télédiffusés à la relation nutrition et santé par les ARS dans les territoires d’outre-mer.
 
 <!-- p. 45 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE VOLONTARISTE MAIS MAL COORDONNÉE
 
@@ -940,7 +890,6 @@ La DGS a diffusé une instruction précisant la marche à suivre90 pour les ARS 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les actions engagées présentent une importante hétérogénéité qui résulte de la diversité des parties prenantes. La mobilisation des ARS dépend du degré de priorité qu’elles ont accordé à la prévention du surpoids et de l’obésité dans leurs projets régionaux de santé (PRS), des ressources humaines affectées à ce programme (très inégales d’une agence à l’autre) et de l’engagement des autres partenaires, qu’il s’agisse des services déconcentrés d’autres ministères, des collectivités territoriales, ou des opérateurs de projet, le plus souvent associatifs. La plupart des ARS ont en effet mis en œuvre des projets nombreux et divers, le plus souvent en partenariat avec d’autres acteurs. La multiplicité de ces derniers, le fait qu’ils portent souvent sur plusieurs thèmes en même temps (par exemple prévention et diabète, ou surpoids et sur santé des jeunes, ou surpoids et précarité), explique l’absence de lisibilité et de suivi au niveau national.
 
@@ -953,7 +902,6 @@ Ce dispositif, malgré quelques limites, notamment l’insuffisante maitrise en 
 [^93]: 93 Ministère de la santé, Villes et nutrition : améliorer la nutrition et la santé de la population par l’alimentation et l’activité physique. Guide à l’usage des élus et des services communaux et intercommunaux, https://solidarites-sante.gouv.fr/IMG/pdf/guide_pnns_ville_new.pdf. 94 « Le réseau des villes actives du PNNS », in Collectivités territoriales et santé, ADSP n° 82, mars 2013.
 
 <!-- p. 47 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE VOLONTARISTE MAIS MAL COORDONNÉE
 
@@ -971,7 +919,6 @@ Cet objectif a été rempli de manière inégale97 : à La Réunion, l’intégr
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les investigations effectuées par la Cour à La Réunion dans le cadre de l’enquête100 ont permis
 
@@ -986,7 +933,6 @@ Il existe aujourd’hui deux types d’instances de coordination de la politique
 [^100]: 100 Cf. annexe n° 5. 101 Axe III du volet II du schéma régional de santé, PRS 2018-2023. 102 Les premiers résultats de cette expertise collective, à paraitre en janvier 2020, ont été publiés le 19 novembre 2019 : ils confirment des prévalences de surpoids, d’obésité, et de diabète bien supérieures dans les DOM par rapport à la métropole ainsi que le rôle néfaste d’une alimentation plus sucrée. Cf. MÉJEAN C., dir., 2020 – Alimentation et nutrition dans les départements et régions d’Outre-mer, Marseille, IRD Éditions, coll. Expertise collégiale, bilingue français-anglais, IRD, 2020 ISSN : 1633-9924. 103 Le décret n° 2010-346 du 31 mars relatif aux commissions de coordination des politiques publiques de santé a prévu la création, auprès de chaque ARS, de deux commissions : celle de la prévention, de la santé scolaire, de la santé au travail et de la protection maternelle et infantile d’une parte, celle des prises en charge et des accompagnements médico-sociaux d’autre part. 104 Loi n° 2019-774 du 24 juillet 2019 relative à l'organisation et à la transformation du système de santé.
 
 <!-- p. 49 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE VOLONTARISTE MAIS MAL COORDONNÉE
 
@@ -1015,7 +961,6 @@ En conséquence, la Cour formule la recommandation suivante :
 [^105]: 105 Réponse adressée à la Cour des comptes par le SGMAS dans un courrier en date du 17 septembre 2019. 106 Article L. 1432. Loi ° 2019-774 du 24 juillet 2019 relative à l'organisation et à la transformation du système de santé.
 
 <!-- p. 51 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1033,7 +978,6 @@ Pour mieux protéger la population de la consommation de produits alimentaires d
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### I - Une politique de promotion de la santé nutritionnelle mieux ciblée
 
@@ -1050,7 +994,6 @@ Le premier volet a été essentiellement couvert par l’élaboration et la diff
 [^109]: 109 Santé publique France (encore appelée Agence nationale de santé publique), réunissant l’INPES, l’InVS et l’EPRUS, a été créée le 1er mai 2016 par l’ordonnance n° 2016-462 et le décret 2016-523. 110 ANSES, Santé Publique France, chapitre 8.3 « Connaissance des repères du PNNS », in Étude individuelle nationale des consommations alimentaires (INCA 3), rapport d’expertise collective, juin 2017. À titre d’exemple l’étude INCA 3 montre ainsi que 74 % des adolescents connaissent les repères sur les 5 fruits et légumes dont la consommation journalière est recommandée. 111 Définies par l’OMS comme « la capacité d’une personne à répondre avec efficacité aux exigences et aux épreuves de la vie quotidienne ».
 
 <!-- p. 53 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1072,7 +1015,6 @@ Intégré au service internet Santé Active et accessible à tous les assurés, 
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Si l’objectif initial était de deux millions d’utilisateurs (avec un coût individuel de 2 €), le coût
 
@@ -1097,7 +1039,6 @@ Dans son rapport sur la prévention de 2011118, la Cour constatait déjà la dif
 [^117]: 117 Réponse de la CNAM au questionnaire complémentaire de la Cour reçue en date du 16 juin 2019. 118 Cour des comptes, La prévention sanitaire, octobre 2011. Disponible sur https://www.ccomptes.fr/fr/publications.
 
 <!-- p. 55 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1119,7 +1060,6 @@ Alors que les campagnes nationales de communication ont rarement été évaluée
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des actions probantes et évaluées
 
@@ -1138,7 +1078,6 @@ La régulation de l’offre alimentaire est un facteur reconnu de prévention de
 [^121]: 121 http://inpes.santepubliquefrance.fr/registre_interventions/liste.asp. 122 SIMON Chantal, SCHWEITZER Brigitte, PLATAT Carine, TRIBY Emmanuel, La Santé de l'homme, 2007, n° 387. 123 Le terme de « marketing alimentaire » recouvre quatre leviers d’action : le prix de vente, la publicité, le produit et son packaging et le lieu de distribution. CHANDON, Pierre, ANDRÉ, Quentin, « Les effets du marketing sur les comportements alimentaires », Cahiers de nutrition et diététique (2015) 50, 6S69-6S74.
 
 <!-- p. 57 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1162,7 +1101,6 @@ D’autre part, ses procédures internes de validation des données sont longues
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, s’agissant de l’exploitation des données sur la composition des produits, l’OQALI rencontrait jusqu’à présent des difficultés de nature juridique. Ces informations lui étaient adressées par les industriels aux termes d’une convention stipulant que leur diffusion était subordonnée à leur anonymisation par effacement des marques, limitant ainsi la qualité de l’information fournie aux consommateurs. Avec le soutien de ses ministères de tutelle, l’OQALI s’efforce d’améliorer l’accès aux informations en les « dés-anonymisant ». Une décision de son comité de pilotage en date du 5 juillet 2019 a disposé qu’à l’avenir, les données reçues seraient considérées comme publiques et diffusées sur le site Internet dans le cadre d’une mise à jour annuelle128. La « dés-anonymisation » des données de l’OQALI a été présentée aux industriels les 20 juin 2019 (FCD) et 12 juillet 2019 (Ania). À la date de l’instruction, les industriels étaient favorables à cette décision. Si celle-ci est confirmée, tous les produits et toutes les informations accessibles sur l’étiquetage seront « dés-anonymisés ».
 
@@ -1177,7 +1115,6 @@ Les chartes d’engagement volontaire de progrès nutritionnel valident les enga
 [^128]: 128 Dès lors qu’elles auront fait l’objet des traitements pour lesquels elles ont été recueillies (publication du rapport sectoriel correspondant ou du bilan semestriel pour les données servant au suivi du Nutri-Score). 129 Le NHS a montré dans une étude de juillet 2019 que l’obésité causait 13 sortes de cancers. 130 Voir le plan d’action pour la lutte contre les maladies non transmissibles 2013-2010 de l’OMS.
 
 <!-- p. 59 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1195,7 +1132,6 @@ Les accords collectifs sont validés après avis de deux comités d’experts in
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de la charcuterie, du secteur de la boulangerie artisanale, ou encore l’accord collectif Herta. À la différence du suivi des chartes d’engagement volontaire de progrès nutritionnel, le référentiel ne prévoit pas explicitement de suivi de l’impact des accords volontaires sur la composition nutritionnelle des produits.
 
@@ -1212,7 +1148,6 @@ Par ailleurs, l’OMS a adopté, le 14 mai 2018, un guide, qui présente, étape
 [^136]: 136 Cette feuille de route a inspiré la loi EGALIM. 137 Loïc PRUD’HOMME et Michèle CROUZET, rapport d’information n° 1266 fait au nom de la commission d’enquête sur l’alimentation industrielle, Assemblée nationale, septembre 2018. 138 Saturated fats. American Heart Association (janvier 2015) et Avis de l’Agence française de sécurité sanitaire des aliments sur l’estimation des apports en acides gras trans de la population française du 20 février 2009 confirmé par l’ANSES le 25 mai 2016 (https://www.anses.fr/fr/content/les-acides-gras-trans).
 
 <!-- p. 61 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1234,7 +1169,6 @@ L’impact des stratégies de distribution consistant par exemple à augmenter l
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 18 janvier 2017 relatif à l'interdiction de la mise à disposition de boissons à volonté, gratuites ou pour un prix forfaitaire, avec ajout de sucres ou d'édulcorants de synthèse. Il s’agit d’éviter les fontaines à sodas, qui contribuent, à l’instar de la stratégie du supersize, à inciter à la surconsommation de produits de mauvaise qualité nutritionnelle.
 
@@ -1251,7 +1185,6 @@ Il convient de veiller au respect de la loi Lurel dans les DOM, le cas échéant
 [^142]: 142 Du nom de M. Victorin Lurel, alors ministre des Outre-mer. 143 Ces données sont issues d’une étude citée par le rapport n° 824 fait au nom de la commission des affaires sociales de l’Assemblée nationale sur la proposition de loi tendant à prohiber la différence de taux de sucre entre la composition des produits manufacturés et vendus dans les régions d’outre-mer et celle des mêmes produits vendus dans l’hexagone, 20 mars 2013.
 
 <!-- p. 63 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1273,7 +1206,6 @@ Une expérimentation avait été tentée par le secteur de la distribution autom
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - La distribution alimentaire devrait être mieux encadrée
 
@@ -1292,7 +1224,6 @@ L’impact des stratégies commerciales et de la publicité, quels que soient le
 [^144]: 144 Organisation mondiale de la santé, Report of the Commission on Ending Childhood Obesity, Genève, 2016. 145 Pour une politique nationale nutrition santé (PNNS) 2017-2012, septembre 2017. 146 Voir la liste des publications OMS Europe, Le marketing des aliments à haute teneur en matières grasses, en sel et en sucre ciblant les enfants : bilan pour 2012-2013. 147 CAIRNS, G, ANGUS, K, et al. (2009), The extent, nature and effects of food promotion to children: a review of the evidence, Organisation mondiale de la santé, Genève, décembre 2008. CARTER, M.A, EDWARDS, R, et al. (2012), « Availability and marketing of food and beverages to children through sports settings: a systematic review », in Public health nutrition 15(8): 1373-1379. 148 Publicités alimentaires à destination des enfants et des adolescents. Canaux utilisés, investissements et ressorts publicitaires, aliments promus, impact sur les préférences alimentaires et les requêtes d’achats des enfants, perception d’une réglementation par les parents. Institut national de prévention et d’éducation pour la santé, Direction des affaires scientifiques, mai 2014.
 
 <!-- p. 65 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1314,7 +1245,6 @@ Il est néanmoins prévu, depuis l’adoption de l’arrêté du 27 février 200
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le dispositif législatif est complété par des mesures d’autorégulation qui résultent de l’adoption de la  « Charte d’engagement visant à promouvoir une alimentation et une activité physique favorables à la santé dans les programmes et les publicités diffusés à la télévision » signée le 18 février 2009, sous l’égide du conseil supérieur de l’audiovisuel (CSA) par les ministres de la santé et des sports, la ministre de la culture et de la communication, et par les professionnels des médias télévisés et de l’industrie agroalimentaire et renouvelée en 2014 : la deuxième version est un peu plus exigeante que la première puisque les engagements ont été légèrement accrus en volume (davantage d’heures d’émissions, évaluation de l’impact des missions diffusées par les chaines, extension de la charte aux sites internet relayant les émissions de télévision) mais son efficacité est jugée faible par l’ensemble des associations de consommateurs.
 
@@ -1331,7 +1261,6 @@ Si la télévision reste le média privilégié par les marques pour leurs inves
 L’adoption de la proposition de loi n° 2016-1771 du 20 décembre 2016 relative à la suppression de la publicité commerciale dans les programmes jeunesse de la télévision publique, dite loi Gattolin, prévoit, pour la première fois en droit de l’audiovisuel en France, la suppression de la publicité, qu’elle concerne ou non l’alimentation, dans les programmes télévisés destinés à la jeunesse pour les enfants de moins de 12 ans, et ce uniquement sur des chaînes du service public (France 2, France 3, France 5, France O). La loi, d’application directe, est entrée en vigueur le 1er janvier 2018 ; elle prévoit que les émissions ne pourront plus être précédées ni suivies d’annonces commerciales un quart d’heure avant et un quart d’heure après leur diffusion, elles ne seront pas non plus entrecoupées de publicité. Cette suppression est applicable aux sites internet et aux plateformes numériques liées aux émissions et programmes visés par cette même loi. La loi n’a pas encore été évaluée du point de vue du manque à gagner pour France Télévision, mais les recettes publicitaires de la chaine visée par l’interdiction sont estimées par le CSA globalement à 19 M€.
 
 <!-- p. 67 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1349,7 +1278,6 @@ En Australie, il est interdit de faire de la publicité à la télévision sur l
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En Grande Bretagne, l’Office of communications (Ofcom), autorité régulatrice dont les
 
@@ -1368,7 +1296,6 @@ L’article 14 de la loi de modernisation de notre système de santé du 26 janv
 [^151]: 151 Ofcom, HFSS (high fat salt or sugar) advertising restrictions Final Review, 26 juillet 2010.
 
 <!-- p. 69 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1388,7 +1315,6 @@ Selon un sondage mené par Santé publique France sur des échantillons allant d
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - L’enjeu de l’obligation de l’étiquetage nutritionnel
 
@@ -1407,7 +1333,6 @@ La question de la mention de la liste des ingrédients contenus dans les boisson
 [^154]: 154 Directive 79/112/CEE du Conseil relative au rapprochement des législations des États membres concernant l’étiquetage et la présentation des denrées alimentaires destinées au consommateur final ainsi que la publicité faite à leur égard. 155 Règlement nº 1169/2011 relatif à l’obligation de déclaration nutritionnelle.
 
 <!-- p. 71 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1425,7 +1350,6 @@ Actuellement, la question de l’information du consommateur sur les boissons al
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - La généralisation des outils numériques, une perspective prometteuse pour mieux protéger le consommateur
 
@@ -1444,7 +1368,6 @@ La loi de finances pour 2012 a instauré deux taxes159 : une première taxe fix�
 [^159]: 159 Cf. annexes n° 7 et n° 8.
 
 <!-- p. 73 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1466,7 +1389,6 @@ Selon la revue de la littérature effectuée par le HCSP en préparation du PNNS
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Si la taxation de produits très ciblés tels que les sodas semble avoir fait ses preuves et pourrait
 
@@ -1489,7 +1411,6 @@ En outre, le principe de l’autorégulation en matière de publicité alimentai
 L’information du consommateur de produits alimentaires a fait des progrès grâce à la mise en place du Nutri-Score, mais demeure insuffisante, d’autant que la généralisation du logo se heurte encore à l’opposition d’une partie des industriels.
 
 <!-- p. 75 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE POLITIQUE DE PROMOTION DE LA SANTÉ PLUS DYNAMIQUE MAIS UNE RÉGULATION DE L’OFFRE ALIMENTAIRE INSUFFISANTE
 
@@ -1504,7 +1425,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 \5.  inciter les associations de consommateurs ou d’intérêt général à partager gratuitement et avec le public des bases de données labellisées par Santé publique France permettant d’éclairer le choix du consommateur sur la qualité nutritionnelle des aliments (DGCCRF, DGS, DGAl, SPF).
 
 <!-- p. 77 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre IV
 
@@ -1522,7 +1442,6 @@ En 2010, le plan obésité a défini dans son axe 1165 trois niveaux de recours 
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - La prise en charge des enfants a fait l’objet d’un effort d’organisation
 
@@ -1541,7 +1460,6 @@ Une autre visite a lieu pour les enfants scolarisés en maternelle (en moyenne s
 [^166]: 166 HAS, Surpoids et obésité de l’enfant et de l’adolescent, septembre 2011. 167 Si de la naissance à un an, l’enfant prend progressivement du poids, la corpulence diminue ensuite jusqu'à l'âge de 6 ans. Inversement, au-delà de 6 ans, survient ce qu'on appelle un « rebond d'adiposité ». Le rebond d’adiposité est le point le plus bas de la courbe d’évolution de l’IMC chez un enfant, cette courbe redevenant ensuite ascendante. Si ce rebond survient avant, on parle de rebond précoce : plus il est précoce, plus le risque d’obésité à l’âge adulte est élevé. 168 La dernière édition du carnet de santé date de 2018 : elle introduit notamment les nouvelles courbes de suivi de la croissance et les nouvelles recommandations vaccinales. 169 Ceux-ci doivent être remplis au 8ème jour, au 9ème mois et au 24ème mois : si ce dernier comporte l’IMC, la survenue de problèmes de surpoids et d’obésité est généralement plus tardive.
 
 <!-- p. 79 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1559,7 +1477,6 @@ Il convient par ailleurs de veiller à l’amélioration de la diffusion des rec
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une autre mesure introduite en janvier 2017 incite au suivi des enfants à risque d’obésité. La consultation de suivi de l’obésité, dont le tarif conventionnel est de 46 €, peut être utilisée deux fois par an par le médecin traitant pour tout enfant à risque d’obésité âgé de 3 à 12 ans. La consultation est prise en charge par l’assurance maladie dans les conditions de droit commun. Ces mesures étant très récentes, il est encore difficile d’en mesurer l’impact. Dans sa réponse à la Cour, la CNAM indique qu’en 2018, près de 22 700 consultations de suivi de l’obésité ont été remboursées, pour un total de 756 000 € ; elles ont été effectuées par près de 4 700 médecins (73 % de médecins généralistes et 27 % de pédiatres), ce qui est limité au regard des données épidémiologiques. Concernant la rémunération sur objectifs de santé publique (ROSP), dans le cas des médecins traitants de l’enfant, 90,7 % des généralistes et 94,9 % des pédiatres déclarent avoir renseigné au moins une fois par an, dans leur carnet de santé, l’IMC des enfants de moins de 16 ans suivis, pour un objectif cible fixé par la CNAM à 95 % des praticiens.
 
@@ -1574,7 +1491,6 @@ Une étude récente178, portant sur près de 7 000 enfants inclus dans les rése
 [^177]: 177 La plupart des réseaux se dénomment Réseau de Prévention de l’Obésité Pédiatrique (REPOP) ou Réseau de Prévention et de prise en charge de l’Obésité Pédiatrique (REPPOP). Ils ont été mis en place à partir de 2003, dans le cadre du PNNS 1, en tant que réseaux ville-hôpital, avec l’appui de la direction des hôpitaux et de l’offre de soins (DHOS), en vue d’une prise en charge multidisciplinaire, personnalisée et de proximité. Financés au départ par le fonds d’intervention pour la qualité et la coordination des soins (FIQCS), ils le sont maintenant par le FIR. Ils sont fédérés par une coordination nationale des réseaux pédiatriques, qui ne couvre cependant pas l’ensemble des réseaux pédiatriques. 178 CARRIERE Caroline, THIBAULT Hélène & al. Short‐term and long‐term positive outcomes of the multidisciplinary care implemented by the French health networks for the prevention and care of paediatric overweight and obesity. Pediatric Obesity. 2019;12522. https://doi.org/10.1111/ijpo.12522
 
 <!-- p. 81 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1596,7 +1512,6 @@ Si les réseaux ont permis de promouvoir une prise en charge plus intégrée, il
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les prises en charge spécialisées, dites « de 3ème recours » ont, comme pour les adultes, bénéficié des apports du plan obésité et de la mise en place des centres spécialisés de l’obésité pédiatriques. Ceux-ci peinent cependant à faire face aux besoins, avec des délais de première consultation souvent très longs, et l’impossibilité de traiter l’ensemble des demandes. Dans ces conditions, la plupart des centres spécialisés de l’obésité priorisent les cas sévères et essayent de réorienter les autres cas vers les réseaux.
 
@@ -1613,7 +1528,6 @@ Dans le cadre du plan obésité, les ARS devaient identifier un service de soins
 [^182]: 182 HAS, Critères d’éligibilité pour la réalisation d’une chirurgie bariatrique chez les moins de 18 ans, janvier 2016. La HAS recommande de n’envisager la chirurgie chez les mineurs que dans des situations exceptionnelles, et après une analyse approfondie, incluant deux réunions de concertation pluriprofessionnelle (RCP) dans un centre spécialisé de l’obésité (CSO) à compétence pédiatrique. 183 Instruction DGOS/R4 n° 2016-13 du 11 janvier 2016. 184 Le syndrome de Prader Willi est une maladie génétique rare liée à une anomalie sur le chromosome 15. Elle se caractérise notamment par le besoin d’un apport calorique bien moins important que la normale et un manque de sensation de satiété, ainsi que des troubles du comportement. L’obésité est fréquente parmi les enfants atteints.
 
 <!-- p. 83 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1649,7 +1563,6 @@ Ces interventions, pour efficaces qu’elles soient, comportent des risques opé
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La HAS a initié au second semestre 2019 un état des lieux des nouvelles techniques de chirurgie
 
@@ -1657,10 +1570,8 @@ bariatrique. Elle définira également en 2019-2020 un parcours obésité en s�
 
 La situation de la France est caractérisée par une forte croissance du nombre d’interventions en chirurgie bariatrique : leur nombre a été multiplié par vingt depuis 1997, et par trois depuis dix ans, atteignant près de 57 000 interventions en 2017. Le taux d’intervention (5,65 / 10 000 hab. / an) est plus élevé que dans la plupart des pays d’Europe et de l’OCDE186: en 2013, le taux français était six fois supérieur à celui de l’Allemagne (0,88) ou du Royaume-Uni (0,87), où la prévalence de l’obésité est pourtant plus importante.
 
-###### Tableau n° 6 : taux annuels d’interventions de chirurgie bariatrique / 10 000 hab. (2013)
-
 <!-- tableau id=p084-t350 pages=84 -->
-Tableau n° 6 : taux annuels d’interventions de chirurgie bariatrique / 10 000 hab. (2013)
+- **Titre** : Tableau n° 6 : taux annuels d’interventions de chirurgie bariatrique / 10 000 hab. (2013)
 
 | Pays | Taux | Pays | Taux | Pays | Taux |
 | --- | --- | --- | --- | --- | --- |
@@ -1670,9 +1581,9 @@ Tableau n° 6 : taux annuels d’interventions de chirurgie bariatrique / 10 000
 | France | 5,65 | Autriche | 2,78 | Allemagne | 0,88 |
 | USA/Canada | 4,40 | Islande | 2,69 | Royaume-Uni | 0,87 |
 | Brésil | 4,33 | Portugal | 2,31 | Espagne | 0,52 |
-<!-- /tableau -->
 
-Source: International Federation for the Surgery of Obesity and Metabolic Diseases (données 2013)187
+- **Source** : International Federation for the Surgery of Obesity and Metabolic Diseases (données 2013)187
+<!-- /tableau -->
 
 Le rapport de l’IGAS consacré à la chirurgie bariatrique188 a largement documenté les problèmes soulevés par ce recours excessif à la chirurgie (indications trop larges pour des patients qui auraient pu relever d’une prise en charge médicale, suivi pré et post opératoire insuffisant, prise en charge insuffisante des complications nutritionnelles à distance de l’intervention). Ses conclusions et ses recommandations sont partagées par les professionnels, comme l’enquête de la Cour a pu le confirmer. Les principales conclusions soulignent la croissance d’une offre peu régulée, principalement portée par le secteur privé, tandis que le respect des règles de bonnes pratiques laisse à désirer. L’IGAS a proposé une quarantaine de recommandations visant à mieux encadrer l’activité, dont l’instauration d’un régime d’autorisation avec un seuil d’activité.
 
@@ -1681,7 +1592,6 @@ Avant l’IGAS, la CNAM avait également constaté l’essor de la chirurgie bar
 [^185]: 185 Haute autorité de santé, Traitement chirurgical de l’obésité sévère et massive par court-circuit (bypass) gastrojéjunal avec anse en oméga, septembre 2019. 186 Cf. annexe n° 6. 187 Angrisani, L. et al. (2015), « Bariatric Surgery Worldwide 2013 », Obesity Surgery, 25, 1822-1832, avril 2015. 188 IGAS, Situation de la chirurgie de l'obésité, septembre 2018.
 
 <!-- p. 85 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1705,7 +1615,6 @@ Dans sa réponse à la Cour, la DGOS déclare qu’elle s’attache à mettre en
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La CNAM, pour sa part, estime que la mise en place de son nouveau dispositif de gestion des demandes d’accord préalable (DAP) devrait permettre d’améliorer la conformité des indications aux bonnes pratiques.
 
@@ -1720,7 +1629,6 @@ En 2016, une mission d’inspection de l’IGAS et de l’IGF a souligné l’in
 [^193]: 193 Jusqu’à présent, la facturation des prestations en hospitalisation de jour s’appuie sur une instruction ministérielle, dite « circulaire frontière », datant de 2010, qui précise dans quels cas il s’agit de séjours, par opposition à des actes de consultations externes. Instruction N° DGOS/R/2010/201 du 15 juin 2010 relative aux conditions de facturation d’un groupe homogène de séjour (GHS) pour les prises en charge hospitalières de moins d’une journée ainsi que pour les prises en charge dans une unité d’hospitalisation de courte durée (UHCD). 194 Cour des comptes, Rapport annuel sur l’application des lois de financement de la sécurité sociale, octobre 2018, chapitre V - Le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital, p. 169-202. Rapport annuel sur l’application des lois de financement de la sécurité sociale, octobre 2019, chapitre VII - Les actes et consultations externes à l’hôpital : une activité à intégrer à la définition de l’offre de soins. Disponibles sur https://www.ccomptes.fr/fr/publications. 195 Développement des prises en charge hospitalières ambulatoires en médecine, rapport IGF n°2015-M-053 / IGAS n°2015-117R, février 2016.
 
 <!-- p. 87 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1742,7 +1650,6 @@ Les missions dévolues aux centres spécialisés de l’obésité ont été déf
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les centres spécialisés de l’obésité (CSO)
 
@@ -1761,7 +1668,6 @@ Face à ce constat, il est prévu, dans le cadre de la feuille de route obésit�
 [^200]: 200 L’IGAS relevait toutefois que la coordination extrahospitalière et l’animation territoriale n’étaient pas encore pleinement assurées par les CSO et notait que les CSO contribuaient à la régulation de l’offre de soins sans que la délimitation de leurs compétences avec l’ARS n’apparaisse toujours clairement, en prenant notamment l’exemple des transports bariatriques.
 
 <!-- p. 89 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1783,7 +1689,6 @@ Surtout, ces programmes restent, à de rares exceptions près, très difficiles 
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### E - Des délégations de tâches à encourager davantage
 
@@ -1798,7 +1703,6 @@ Dans le champ hospitalier, un protocole de coopération intitulé « consultatio
 [^203]: 203 Ces protocoles doivent être soumis à l’ARS et autorisés par la HAS, qui peut en étendre certains au niveau national. 204 ASALEE (action de santé libérale en équipe) est issu d’une expérience initiée en 2004, dans le département des Deux-Sèvres, à l’initiative de médecins généralistes. Son principe repose sur une coopération médecin infirmière, celle-ci assurant, sur la base d’un protocole bien défini, des actes de dépistage et de suivi ainsi que des activités d’éducation thérapeutique. 205 ASALEE a fait l’objet de plusieurs travaux d’évaluations confiées à l’IRDES par la direction de la sécurité sociale (DSS), et la caisse nationale de l’Assurance maladie (CNAM), positives en termes de qualité de suivi des patients et satisfaction des professionnels. « La coopération médecins généralistes/infirmières améliore le suivi des patients diabétiques de type 2. Principaux résultats de l’expérimentation ASALEE », IRDES, Questions d’économie de la santé n° 136, novembre 2008. 206 Dans le cadre des missions de la CNAM prévues par l’article L. 221-1 du code de la sécurité sociale « participer au financement des dispositifs qui organisent le travail en équipe entre professionnels de santé ». 207 Entretien avec le président de l’association ASALEE et note fournie à la Cour.
 
 <!-- p. 91 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1820,7 +1724,6 @@ Malgré les améliorations apportées en matière de dépistage et de prise en c
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Un accompagnement diététique, psychologique et à l’activité physique adaptée peu accessible aux patients
 
@@ -1839,7 +1742,6 @@ Le diététicien se distingue du médecin nutritionniste qui, après ses études
 [^213]: 213 Haute Autorité de Santé, Recommandation de bonne pratique, surpoids et obésité de l’enfant et de l’adolescent, septembre 2011. Surpoids et obésité de l’adulte, prise en charge de premier recours, septembre 2011.
 
 <!-- p. 93 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1863,7 +1765,6 @@ Récemment, la loi de modernisation de notre système de santé219 a donné un c
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les critiques tiennent tout d’abord à l’absence de prise en charge financière, à la fois de la dispensation mais également de la consultation médicale spécifique nécessaire pour réaliser un bilan médico-sportif. Elles portent ensuite sur le manque de formation du médecin, alors que la présentation des aides à la prescription par phénotype fonctionnel222 n’est familière qu’aux éducateurs sportifs. Enfin, les praticiens manquent d’information sur la mesure elle-même et surtout sur l’offre de sport santé existante dans leur périmètre d’intervention. Ces facteurs ont freiné le développement des activités physiques et sportives dans un but de santé publique223.
 
@@ -1876,7 +1777,6 @@ La direction de la sécurité sociale n’est pas favorable à une prise en char
 [^220]: 220 Instruction interministérielle n° DGS/EA3/DGESIP/DS/SG/2017/81 du 3 mars 2017. 221Décret n° 2016-1990 du 30 décembre 2016. Instruction interministérielle n° DGS/EA3/DGESIP/DS/SG/ 2017/81 du 3 mars 2017. 222 Profils fonctionnels des patients atteints d’une ALD. 223 Mission flash relative à la prescription d’activités physiques, Assemblée nationale, 2018. IGAS/IGJS, Évaluation des actions menées en matière d’APS à des fins de santé, 2018 224 CMOSF, Médicosport santé, dictionnaire à visée médicale des disciplines sportives, avril 2017. 225 DRJSCS Île-de-France, La santé par le sport. 226 11 millions de patients.
 
 <!-- p. 95 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1904,7 +1804,6 @@ L’expérimentation « Mission retrouve ton cap » vise à dépister des enfant
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Seine-Saint-Denis pour l’Île-de-France, et département/région de La Réunion), elle est désormais intégrée aux expérimentations sur la base de l’article 51 de la LFSS 2018229.
 
@@ -1921,7 +1820,6 @@ Les premiers retours font apparaître d’emblée une forte utilisation des forf
 [^229]: 229 Compte tenu des nombreux supports législatifs progressivement mis en place pour des expérimentations ces dernières années, l’article 51 de la LFSS 2018 a prévu la possibilité de les intégrer dans un même cadre sur avis du comité technique de l’innovation en santé, qui avait jusqu’au 30 septembre 2018 pour se prononcer sur leur poursuite. 230Arrêtés du 10 août 2016 fixant la liste des zones géographiques sélectionnées pour participer aux expérimentations prévues par l’article 68 de la loi de financement de la sécurité sociale pour 2016 ; du 10 février 2017 fixant le cahier des charges relatif aux expérimentations prévues par l’article 68 de la loi de financement de la sécurité sociale pour 2016 destinées à prévenir l’obésité chez l’enfant de trois à huit ans ; du 20 décembre 2018 relatif à l’expérimentation visant à prévenir le surpoids et l’obésité chez les enfants de 3 à 8 ans.
 
 <!-- p. 97 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1945,7 +1843,6 @@ Face au retentissement psychique fréquent de l’obésité chez l’enfant, la 
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### OBEPEDIA
 
@@ -1964,7 +1861,6 @@ Au regard du nombre d’enfants inclus et des moyens qui paraissent faibles, il 
 [^233]: 233 TAUBER, Maïthé, ZIEGLER, Olivier, BASDEVANT, Arnaud, Séquence de prise en charge d’un enfant /adolescent présentant une obésité complexe à partir de sa venue dans une unité pédiatrique de CSO, 2014. 234 Données 2013 pour les 6-18 ans en France. Il y a également 2 millions d’enfants et d’adolescents en surpoids. 235 Instruction N° DGOS/R4/2017/28 du 26 janvier 2017 relative à la sélection de 5 centres spécialisés de l’obésité (CSO) pour l’expérimentation du parcours OBEPEDIA (obésité pédiatrique sévère). 236 La parution de l’arrêté est prévue avant la fin de l’année 2019.
 
 <!-- p. 99 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -1988,7 +1884,6 @@ D’autres projets d’expérimentation régionale concernant l’obésité ont 
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’approche retenue, qui vise à évaluer l’opportunité d’une meilleure coordination entre les intervenants et de prestations qui ne font pas encore l’objet d’une prise en charge (psychologue, diététicien), mais sont pourtant déjà intégrées aux recommandations de bonne pratique de la HAS comme de celles d’autres pays, soulève les mêmes objections que celles exposées dans les développements précédents. Le ministère reconnaît à cet égard que « les résultats ne seront visibles que de manière différée dans le temps et largement au-delà de la durée maximale d’une expérimentation »238, ce qui imposera le recours à des indicateurs qualitatifs et intermédiaires dont l’interprétation restera dans tous les cas difficiles.
 
@@ -2003,7 +1898,6 @@ Il conviendrait d’y ajouter d’autres leviers, notamment la mise en place d�
 [^238]: 238 Note de synthèse des projets d’expérimentation concernant la prise en charge de l’obésité soumis dans le cadre de l’article 51 de la LFSS 2018 transmise à la Cour par le SGMAS en date du 06 juin 2019. 239 Note de synthèse des projets d’expérimentation concernant la prise en charge de l’obésité soumis dans le cadre de l’article 51 de la LFSS 2018 transmise à la Cour par le SGMAS en date du 06 juin 2019.
 
 <!-- p. 101 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE PRISE EN CHARGE LIMITÉE, MALGRÉ LES EFFORTS ENGAGÉS
 
@@ -2030,7 +1924,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 [^240]: 240 Sur la base de la prévalence de l’obésité morbide (IMC supérieur ou égal à 40) chez les adultes dans Esteban (1,55 %). La prévalence de l’obésité sévère est de 3 %.
 
 <!-- p. 103 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Conclusion générale
 
@@ -2048,14 +1941,12 @@ Ces limites ont de longue date été soulignées par les études internationales
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En matière de prise en charge des patients, l’amélioration de l’accès à des soins spécialisés, un meilleur encadrement de la chirurgie bariatrique et la mise en place, encore expérimentale, des parcours de soins offrent des perspectives de progrès bien identifiées. À cet égard, dès lors que les parcours reposent sur des prestations, reconnues internationalement pour leur efficacité, notamment pour les enfants à risque, la Cour préconise leur généralisation et leur prise en charge rapides sans attendre la fin des expérimentations. Le surcoût potentiel, limité, pourrait être partiellement compensé par la réduction des interventions de chirurgie bariatrique, sans compter les gains importants à long terme de la prévention et de la réduction de l’obésité, notamment chez les jeunes.
 
 L’obésité, qualifiée d’épidémie mondiale par l’OMS, est à l’origine d’un coût sanitaire, social et financier considérable pour la collectivité. C’est pourquoi les pouvoirs publics doivent se mobiliser sans plus tarder comme ils l’ont fait pour la lutte contre le tabagisme. La priorité donnée à ce sujet a été réaffirmée par le Premier ministre dans sa déclaration de politique générale du 12 juin 2019, au cours de laquelle il a également fait état de la volonté de la France de défendre auprès de la Commission européenne la possibilité de rendre le Nutri-Score obligatoire, étape indispensable pour fonder des politiques d’encadrement progressif de la production, du marketing, de la distribution et de la publicité des aliments.
 
 <!-- p. 105 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations
 
@@ -2063,12 +1954,10 @@ AFFSA :  ....... Agence française de sécurité sanitaire des aliments ALD :  .
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 HPST :  .......... Loi hôpital, patient, santé et territoires IMC :  ............ Indice de masse corporelle INCA :  .......... Enquêtes individuelle nationale des consommations alimentaires INCA :  .......... Institut du cancer INPES : ......... Institut de prévention et d’éducation pour la santé Inserm : ......... Institut national de la santé et de la recherche médicale InVS :  ........... Institut national de veille sanitaire IPA :  ............. Infirmière de pratique avancée IQSS :  ........... Indicateurs de qualité et de sécurité des soins LFSS :  .......... Loi de financement de la sécurité sociale MSAP :  ......... Mise sous accord préalable OQALI :  ....... Observatoire de la qualité des aliments OMS :  ........... Organisation mondiale de la santé OCDE :  ......... Organisation de coopération et de développement économique OTSS :  .......... Loi d’organisation et de transformation du système de santé PAT :  ............ Programme d’alimentation territorial PES :  ............. Parcours éducatif de santé PLFSS :  ........ Projet de loi de financement de la sécurité sociale PMI :  ............ Protection maternelle et infantile PMIPNSE :  ... Plan national santé environnement PNA :  ............ Programme national pour l’alimentation PNAN :  ......... Programme national alimentation nutrition PNNS :   ........ Programmes national nutrition santé PNSSBE :  ..... Plan national sport, santé, bien-être PRSSBE :  ..... Plan régional sport, santé, bien-être PO :  .............. Plan obésité PMSI :  .......... Programme de médicalisation des systèmes d'information médicalisé REPOP :  ....... Réseau pédiatrique de prévention, dépistage et prise en charge de l’obésité en pédiatrie SG MAS :  ..... Secrétariat général des ministères chargés des affaires sociales SPF :  ............. Santé publique France SSR :  ............ Soins de suite et de réadaptation UNSS :  ......... Union nationale du sport scolaire
 
 <!-- p. 107 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -2087,13 +1976,11 @@ HPST :  .......... Loi hôpital, patient, santé et territoires IMC :  .........
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : échanges de courriers avec l’Assemblée nationale
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 2 : définitions et concepts
 
@@ -2103,10 +1990,8 @@ L’indice de masse corporelle (IMC) correspond au poids (en kg) divisé par le 
 
 Toutefois, pour un même IMC, la composition corporelle peut varier d’un individu à l’autre. Ainsi, une femme enceinte ou un sportif de haut niveau auront un IMC élevé sans pour autant présenter d’excès de masse grasse. Un autre critère est également pris en compte pour estimer si un patient est atteint d’obésité : le tour de taille. L’excès de masse grasse localisé autour du ventre est en effet associé à un risque accru de diabète et de maladies cardiovasculaires, indépendamment de l’IMC. Lorsque le tour de taille est supérieur à 100 cm chez l’homme et à 88 cm chez la femme, on parle d’obésité abdominale.
 
-###### Tableau n° 7 : la classification de l’IMC
-
 <!-- tableau id=p110-t420 pages=110 -->
-Tableau n° 7 : la classification de l’IMC
+- **Titre** : Tableau n° 7 : la classification de l’IMC
 
 |  | IMC en kg/m2 |  | Classification de l’OMS |
 | --- | --- | --- | --- |
@@ -2117,9 +2002,9 @@ Tableau n° 7 : la classification de l’IMC
 | › 30,00 – 34,99 |  | Obésité modérée |  |
 | ›› 35,00 – 39,99 |  | Obésité sévère |  |
 | › ≥ 40,00 |  | Obésité massive |  |
-<!-- /tableau -->
 
-Source : OMS
+- **Source** : OMS
+<!-- /tableau -->
 
 La nutrition au sens de l’OMS (définition reprise par le PNNS) englobe les questions relatives à l’alimentation (nutriments, aliments, déterminants sociaux, culturels, économiques, sensoriels et cognitifs des comportements alimentaires) et à l’activité physique.
 
@@ -2129,7 +2014,6 @@ La prévalence est le nombre de cas d’une maladie dans une population à un mo
 
 <!-- p. 111 -->
 <!-- entete-page: ANNEXES 111 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### L’ACTIVITÉ PHYSIQUE
 
@@ -2147,7 +2031,6 @@ La sédentarité n’est pas seulement l’absence d’activité physique : elle
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### LES NOUVELLES RECOMMANDATIONS NUTRITIONNELLES
 
@@ -2175,7 +2058,6 @@ Ces recommandations ne portent pas seulement sur les consommations alimentaires,
 
 <!-- p. 113 -->
 <!-- entete-page: ANNEXES 113 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 3 : les PNNS et les autres plans nationaux
 
@@ -2211,7 +2093,6 @@ Il instaurait d’autre part de nouvelles modalités de gouvernance nationale (a
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Le PNNS 3
 
@@ -2249,7 +2130,6 @@ Il comportait 4 volets, portant sur l’organisation des soins, la prévention e
 
 <!-- p. 115 -->
 <!-- entete-page: ANNEXES 115 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale (PPLPIS), adopté le 21 janvier 2013 par le comité interministériel de lutte contre l’exclusion à la suite du rapport 2012 de l’UNICEF, a comporté plusieurs leviers en lien avec l’éducation alimentaire dans un cadre scolaire : accès à la restauration scolaire, aide alimentaire, démarches d’insertion sociale. La ministre de la santé a présenté le 13 mars 2018 le futur plan pauvreté 2018. Il s’est concentré sur les jeunes à qui il s’agissait de donner dès le plus jeune âge toutes les chances de s’en sortir par l’éducation et l’accès aux droits essentiels comme la santé ou une alimentation saine.
 
@@ -2263,7 +2143,6 @@ Plus récemment, dans le cadre du plan pauvreté, l’État va financer à haute
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 4 : les coûts de l’obésité
 
@@ -2291,14 +2170,11 @@ Parmi les coûts externes, les plus importants sont liés à la perte de product
 
 <!-- p. 117 -->
 <!-- entete-page: ANNEXES 117 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une actualisation de l’étude du Trésor de 2016, basée sur des données plus récentes (données de l’ESPS 2014 contre celles de 2012 pour l’étude de la DG Trésor), mais prenant en compte exactement les mêmes variables, conduit à des résultats proches de ceux de 2012, avec un coût social de 21,9 Md€.
 
-###### Tableau n° 8 : coût social de l’obésité et du surpoids (en Md€ en 2014)
-
 <!-- tableau id=p117-t218 pages=117 -->
-Tableau n° 8 : coût social de l’obésité et du surpoids (en Md€ en 2014)
+- **Titre** : Tableau n° 8 : coût social de l’obésité et du surpoids (en Md€ en 2014)
 
 | Nature du coût | Montant lié à l'obésité | Montant lié au surpoids | Montant total |
 | --- | --- | --- | --- |
@@ -2318,9 +2194,9 @@ Tableau n° 8 : coût social de l’obésité et du surpoids (en Md€ en 2014)
 | Coût social = (1+a) × G + CE | 13,3 | 8,6 | 21,9 |
 | Surcoût total en soins de ville | 4,0 | 3,7 | 7,7 |
 | Surcoût total en soins hospitaliers | 4,2 | 3,8 | 8,0 |
-<!-- /tableau -->
 
-Source : Calculs Cour des comptes d’après méthodologie DG Trésor.
+- **Source** : Calculs Cour des comptes d’après méthodologie DG Trésor.
+<!-- /tableau -->
 
 Ces estimations (pour les années 2012 et 2014) sont les seules qui ont été faites en France à ce jour : elles ont l’intérêt de fournir un ordre de grandeur du coût social de l’obésité. Par comparaison, avec une méthodologie différente, prenant cependant également en compte les coûts directs et les coûts externes, le coût social du tabac et de l’alcool ont été évalués respectivement à 27,6 Md€ et 16,8 Md€247. Cette estimation du coût de l’obésité doit cependant être prise avec beaucoup de précautions, pour plusieurs raisons tenant aux difficultés méthodologiques majeures de ce type d’étude.
 
@@ -2328,7 +2204,6 @@ Ces estimations (pour les années 2012 et 2014) sont les seules qui ont été fa
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### L’estimation des dépenses de soins fait l’objet de nombreuses approximations et sont probablement sous évaluées
 
@@ -2350,7 +2225,6 @@ L’estimation des coûts évités grâce aux retraites économisées du fait de
 
 <!-- p. 119 -->
 <!-- entete-page: ANNEXES 119 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les pertes de production liées à l’obésité sont estimées en supposant l’exclusion d’une partie de la population obèse du marché du travail (dont l’existence semble corroborée pour les femmes par les données de l’enquête Santé et itinéraire professionnel250) et l’absentéisme plus important des personnes obèses. Sur cette base, l’estimation repose sur l’hypothèse d’un trouvent un emploi payé au SMIC, nécessairement réductrice.
 
@@ -2358,7 +2232,6 @@ Les pertes de production liées à l’obésité sont estimées en supposant l�
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 5 : synthèses régionales
 
@@ -2382,7 +2255,6 @@ Chez les jeunes de 17 ans, en 2017, la prévalence de l’excès de poids (surpo
 
 <!-- p. 121 -->
 <!-- entete-page: ANNEXES 121 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 4 : prévalences du surpoids et de l’obésité chez les jeunes de 17 ans en 2014 (en %)
 
@@ -2396,7 +2268,6 @@ En matière de prévention, le schéma régional de prévention citait l’obés
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une partie des actions déployées passe par les contrats locaux de santé. Une logique de priorisation adossée à l’indice de développement humain 2 (IDH2)254 des communes a été mise en place, les contrats ayant d’abord été réservés aux communes à faible IDH2, en coordination avec la politique de la ville. Sur les 63 CLS en cours fin 2018, 43 comportent un volet nutrition. Des populations très précaires sont prioritairement visées, notamment les enfants en situation de pauvreté : l’ARS a soutenu, pour mieux connaitre cette population, une étude sur les familles et enfants hébergés en hôtels, menée par l’Observatoire du Samu Social (environ 40 000 nuitées payées par l’État chaque nuit).
 
@@ -2416,7 +2287,6 @@ Plus récemment, l’expérimentation « mission retrouve ton cap » (MRTC), fin
 
 <!-- p. 123 -->
 <!-- entete-page: ANNEXES 123 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le troisième recours est organisé autour des centres spécialisés de l’obésité franciliens, au nombre de 4, dont 3 portés par l’APHP, tous créés en 2012.
 
@@ -2434,7 +2304,6 @@ Pour la période du projet régional de santé (PRS) 2018-2022 qui vient de déb
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Hauts-de-France (HDF)
 
@@ -2450,7 +2319,6 @@ Chez les enfants, l’enquête menée auprès des élèves de cours préparatoir
 
 <!-- p. 125 -->
 <!-- entete-page: ANNEXES 125 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Prévention et prise en charge
 
@@ -2470,19 +2338,16 @@ Parmi les contrats locaux de santé, celui de la communauté urbaine d’Arras p
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 9 : actions de prévention nutrition (dotation FIR en €) hors éducation thérapeutique et hors actions PRAPS et santé des enfants et des jeunes
 
 <!-- tableau id=p126-t165 pages=126 -->
-Tableau n° 9 : actions de prévention nutrition (dotation FIR en €) hors éducation thérapeutique et hors actions PRAPS et santé des enfants et des jeunes
+- **Titre** : Tableau n° 9 : actions de prévention nutrition (dotation FIR en €) hors éducation thérapeutique et hors actions PRAPS et santé des enfants et des jeunes
 
 |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
 | ALAP* | 595 000 | 1 062 000 | 1 066 000 |
 | Obésité | 16 500 | 0 | 56 500 |
 
-* ALAP : Alimentation activité physique
+- **Note** : * ALAP : Alimentation activité physique
 <!-- /tableau -->
 
 Des actions d’éducation thérapeutique du patient ont également été réalisées. Au 31 mars 2019, 82 programmes d’éducation thérapeutique dans le domaine de l’obésité avaient été autorisés en Hauts-de-France, soit 20 % des programmes d’éducation thérapeutique. Ces programmes sont portés par des professionnels de santé de 1er recours en structures d’exercice coordonné ou équipes de soins primaires, des associations de prévention ou des établissements de santé MCO ou SSR. Les moyens alloués à l’éducation thérapeutique dans le domaine de l’obésité ont évolué selon l’offre et se montent à plus de 2,5 M€ par an.
@@ -2499,7 +2364,6 @@ Depuis juin 2013, sur proposition des centres intégrés obésité, les centres 
 
 <!-- p. 127 -->
 <!-- entete-page: ANNEXES 127 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En ce qui concerne le bilan d’activité des centres spécialisés de l’obésité, celui-ci est d’analyse difficile car certains résultats ne sont pas répertoriés selon les sites et un centre spécialisé de l’obésité n’avait pas transmis ses éléments. Il n’y avait pas de comparaison possible avec les relevés des années antérieures du fait de la modification de certains items des comptes rendus. Toutefois, on pouvait noter que l’activité de consultations était très conséquente en médecine et en chirurgie avec un nombre de plus en plus important de patients obèses avec un IMC > 50. Les séjours privilégiaient la prise en charge en hôpital de jour et à moindre titre en semaine. L’activité chirurgicale était en légère augmentation de 5 % avec une baisse de la pose d’anneaux gastriques. Enfin, en pédiatrie, on observait une progression de 8 % de l’activité de suivi des enfants obèses.
 
@@ -2519,7 +2383,6 @@ Chez les enfants, les taux de surpoids sont plus élevés que les taux nationaux
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le taux régional de l’obésité (3,5 % en 2013) est plus élevé que le taux national chez les élèves de grande section maternelle, et en 6ème, les dernières données de 2012-2013 indiquent que 8 % des élèves présentent une obésité (3,6 % des élèves de CM2 au niveau national en 2015). Ces taux coexistent avec des situations de maigreur plus fréquentes qu’en métropole chez les enfants (10 % des enfants de 5-6 ans) et surtout les personnes âgées (14 % des personnes de 65 ans).
 
@@ -2541,7 +2404,6 @@ Parmi les dispositifs visités par les rapporteurs de la Cour, le contrat local 
 
 <!-- p. 129 -->
 <!-- entete-page: ANNEXES 129 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 C’est également à Saint Paul qu’est expérimenté un dispositif sport sur ordonnance. La commune fait partie du réseau national des villes « sport santé sur ordonnance » des villes santé de l’Organisation Mondiale de la Santé (OMS). Le dispositif, financé par la commune, l’ARS Océan Indien, la DJSCS, le CNDS, la Fondation de France et le Fond Muta, permet de proposer à des patients de bénéficier d’une activité physique modérée, adaptée et régulière, sur prescription médicale. Gratuit la 1ère année, l’accès est soumis à une cotisation annuelle forfaitaire de 10 € depuis la 2ème année. Près de 800 bénéficiaires ont été accompagnés sur 3 ans.
 
@@ -2565,7 +2427,6 @@ La recours aux soins pour les patients en état d’obésité sévère, longtemp
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### La situation particulière de Mayotte
 
@@ -2579,7 +2440,6 @@ En effet, alors que la population adulte a connu des évolutions vers le surpoid
 
 <!-- p. 131 -->
 <!-- entete-page: ANNEXES 131 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 6 : les données hospitalières
 
@@ -2601,7 +2461,6 @@ L’interprétation de ces différences dans les taux de recours est toutefois d
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 6 : taux annuels bruts d’interventions de chirurgie bariatrique pour 10 000 habitants (2013)
 
@@ -2613,10 +2472,8 @@ Source: International Federation for the Surgery of Obesity and Metabolic Diseas
 
 Le nombre d’interventions de chirurgie bariatrique a été multiplié par plus de 20, passant de 2 800 en 1997265 à 56 816 en 2017. L’augmentation de l’activité a été continue, sauf entre 2002 et 2003, et entre 2016 et 2017. La croissance a été la plus forte entre 2008 et 2016, la part de la chirurgie bariatrique au sein de l’ensemble des interventions digestives passant, selon la DREES, de 3,1 % en 2006 à 4,3 % en 2016. La baisse des tarifs des groupes homogènes de séjours (GHS) intervenue depuis 2012 n’a pas empêché l’augmentation de l’activité. Cette tendance est à mettre en lien avec l’augmentation du nombre de personnes atteintes par l’obésité et par le renforcement de l’offre et de l’attractivité de la chirurgie bariatrique, ses indications et contre-indications n’étant par ailleurs pas toujours respectées.
 
-###### Graphique n° 7 : évolution du nombre de séjours de chirurgie bariatrique (2008-2017)
-
 <!-- tableau id=p132-t520 pages=132 -->
-Graphique n° 7 : évolution du nombre de séjours de chirurgie bariatrique (2008-2017)
+- **Titre** : Graphique n° 7 : évolution du nombre de séjours de chirurgie bariatrique (2008-2017)
 
 |  |
 | --- |
@@ -2650,7 +2507,6 @@ Source : PMSI / ATIH
 
 <!-- p. 133 -->
 <!-- entete-page: ANNEXES 133 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De 2010 à 2017, des évolutions majeures sont observées dans le choix des techniques opératoires : le nombre d’interventions pour la pose d’un anneau gastrique connaît une diminution continue (de 32,1 % du total annuel des interventions de chirurgie bariatrique, à 3,0 % en 2017), de même que le recours au bypass dans une moindre mesure (de 32,4 % en 2010 à 28,4 % en 2017), au profit de la sleeve gastrectomie (de 6,3 % en 2010 à 67,5 % en 2017). L’activité de chirurgie bariatrique est essentiellement réalisée dans le secteur privé à but lucratif
 
@@ -2677,7 +2533,7 @@ Malgré une augmentation légère de la part de marché du secteur public sur la
 2010 2011 2012 2013 2014 2015 2016 2017
 
 <!-- tableau id=p133-t571 pages=133 -->
-Public Privé non lucratif Privé
+- **Titre** : Public Privé non lucratif Privé
 
 |  |
 | --- |
@@ -2692,7 +2548,6 @@ Au titre de l’année 2017, les tarifs des groupes homogènes de séjours (GHS)
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### De nombreux établissements réalisent des actes de chirurgie bariatrique mais seuls ceux où sont réalisées plus de 200 interventions sont responsables de la croissance de l’activité
 
@@ -2710,7 +2565,6 @@ L’analyse des taux standardisés de recours à la chirurgie bariatrique fait a
 
 <!-- p. 135 -->
 <!-- entete-page: ANNEXES 135 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 1 : taux de recours départemental standardisé (par sexe et âge)
 
@@ -2734,7 +2588,6 @@ Dans les établissements de santé privés, les données fournies par l’ATIH a
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### L’activité de médecine
 
@@ -2754,7 +2607,6 @@ Cette condition n’est remplie que dans un nombre restreint de situations, et e
 
 <!-- p. 137 -->
 <!-- entete-page: ANNEXES 137 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une difficulté d’analyse supplémentaire est liée à l’incertitude sur les modalités de facturation de l’activité réalisée en hôpital de jour résultant de la circulaire « frontière » 271 et à l’interprétation divergente par les caisses locales d’assurance maladie. Cette incertitudes a été soulignées par plusieurs missions d’inspection272, dont, récemment, la mission IGAS sur la chirurgie bariatrique, qui souligne la « situation empreinte d’incertitudes et de tensions », suite aux contrôles de l’assurance maladie ayant conduit au déclassement des facturations de GHS établies par certains services, ainsi que les risques créés par cette situation (moindre qualité du suivi, réalisation d’interventions de chirurgie bariatrique qui auraient pu être évitées, détournement vers des modalités alternatives moins performantes et plus coûteuses – par exemple l’hospitalisation complète). Elle avait conclu que les « établissements qui accueillent des personnes obèses doivent pouvoir assurer la prise en charge des patients qui en ont besoin en hôpital de jour et recevoir les financements correspondants sans risquer de voir ces derniers remis en cause lors des contrôles de l’assurance maladie » et recommandé par ailleurs un moratoire sur ces contrôles dans les centres spécialisés de l’obésité afin de leur permettre d’assurer leur mission de prise en charge de recours. Ce moratoire est toujours en cours, dans l’attente de l’aboutissement des travaux menées par la DGOS sur la refonte de la circulaire.
 
@@ -2770,7 +2622,6 @@ Les séjours de médecine chirurgie obésité pour lesquels l’obésité appara
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 2017, versus 108 603 en 2013). En excluant les séjours de chirurgie bariatrique, près de 70 % sont réalisés dans le secteur ex-DGF dont plus de la moitié (42,0 % du total en 2017) étaient réalisés en centre hospitalo-universitaire.
 
@@ -2794,7 +2645,6 @@ Le nombre de séjours en soins de suite et de réadaptation pour obésité affic
 
 <!-- p. 139 -->
 <!-- entete-page: ANNEXES 139 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutefois, le nombre total de journées reste stable sur la période (+ 0,4 %). En 2017, il représentait 2,4 % du nombre total de journées en SSR.
 
@@ -2834,7 +2684,6 @@ Le recours au SSR pour obésité présente par ailleurs des variations régional
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 10 : répartition des séjours de SSR pour obésité par région (2017)
 
@@ -2875,7 +2724,6 @@ Parmi les différents actes codés, une bonne partie des patients bénéficient 
 
 <!-- p. 141 -->
 <!-- entete-page: ANNEXES 141 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 11 : répartition des séjours par modalité et par type d’établissement (2013-2017)
 
@@ -2923,7 +2771,6 @@ La distribution de l’activité de SSR pour obésité montre là aussi une conc
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Conclusion
 
@@ -2937,14 +2784,11 @@ La place du SSR dans le parcours de soins mérité d’être mieux définie, not
 
 <!-- p. 143 -->
 <!-- entete-page: ANNEXES 143 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 7 : les taux de taxation des boissons sucrées
 
-###### Tableau n° 10 : taux de taxation, montants perçus et affectations des contributions sur les boissons sucrées et édulcorées
-
 <!-- tableau id=p143-t188 pages=143 -->
-Tableau n° 10 : taux de taxation, montants perçus et affectations des contributions sur les boissons sucrées et édulcorées
+- **Titre** : Tableau n° 10 : taux de taxation, montants perçus et affectations des contributions sur les boissons sucrées et édulcorées
 
 |  | Année de taxation | Taux de taxation | Montant perçu › sucrées | Montant perçu › édulcorées |  | Affectation des contributions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2957,13 +2801,11 @@ Tableau n° 10 : taux de taxation, montants perçus et affectations des contribu
 | 2017 |  | 7,53 €/hl | 343 403 834 € | 55 032 704 € | 2° de l’article L. 722-8 code rural |  |
 | 2018 |  | 7,55 €/hl* | 364 867 484 € | 46 467 754 € | 2° de l’article L. 722-8 code rural |  |
 
-* Jusqu’au 30 juin puis progressive pour sucrées et 3 €/hl pour édulcorées (Source : DGDDI) Source : DGDDI
+- **Note** : * Jusqu’au 30 juin puis progressive pour sucrées et 3 €/hl pour édulcorées (Source : DGDDI) Source : DGDDI
 <!-- /tableau -->
 
-###### Tableau n° 11 : taxation applicable aux boissons sucrées à compter du 1er juillet 2018
-
 <!-- tableau id=p143-t515 pages=143 -->
-Tableau n° 11 : taxation applicable aux boissons sucrées à compter du 1er juillet 2018
+- **Titre** : Tableau n° 11 : taxation applicable aux boissons sucrées à compter du 1er juillet 2018
 
 |  | QUANTITE DE SUCRE › (en kg de sucres ajoutés par hl de boisson) | TARIF APPLICABLE › (en euros par hl de boisson) |
 | --- | --- | --- |
@@ -2982,13 +2824,12 @@ Tableau n° 11 : taxation applicable aux boissons sucrées à compter du 1er jui
 |  | 13 | 19,5 |
 |  | 14 | 21,5 |
 |  | 15 | 23 |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les autres taxes nutritionnelles
 
@@ -2996,10 +2837,8 @@ Les autres taxes nutritionnelles
 
 La taxe « prémix » a été instituée par la loi de financement de la sécurité sociale pour 1997 par voie d’amendement parlementaire. L’objectif poursuivi était de lutter contre la consommation excessive d’alcool, particulièrement par les jeunes (cocktail type rhum-coca ou vodka-jus de fruit).
 
-###### Tableau n° 12 : évolution des taxes « prémix » de 2000 à 2018
-
 <!-- tableau id=p144-t256 pages=144 -->
-Tableau n° 12 : évolution des taxes « prémix » de 2000 à 2018
+- **Titre** : Tableau n° 12 : évolution des taxes « prémix » de 2000 à 2018
 
 | Année | Montant (€) | Année | Montants (€) |
 | --- | --- | --- | --- |
@@ -3013,9 +2852,9 @@ Tableau n° 12 : évolution des taxes « prémix » de 2000 à 2018
 | 2007 | 117 291 | 2017 | 780 991 |
 | 2008 | 117 430 | 2018 | 876 309 |
 | 2009 | 124 260 | 2019 | - |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 ###### Taxe sur les boissons énergisantes
 
@@ -3027,16 +2866,13 @@ Les prévisions établies lors de l’étude d’impact, préalable à l’entr�
 
 <!-- p. 145 -->
 <!-- entete-page: ANNEXES 145 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En effet, le principal redevable de la contribution sur les boissons en contenant, RED BULL, a informé les services des douanes que la recette de leurs boissons avait été modifiée afin qu’elles ne soient pas assujetties à la contribution. Les boissons commercialisées par RED BULL contiennent désormais 210 mg de caféine pour 1000 ml. La taxation s’appliquait sur les boissons à partir de 220 mg de caféine pour 1000 ml.
 
 La taxe a donc eu un effet positif sur la consommation, car le taux de caféine a été abaissé par les fabricants afin d’éviter la taxation, ce qui explique la perte de recette générées par cette contribution.
 
-###### Tableau n° 13 : taxes sur les boissons énergisantes
-
 <!-- tableau id=p145-t311 pages=145 -->
-Tableau n° 13 : taxes sur les boissons énergisantes
+- **Titre** : Tableau n° 13 : taxes sur les boissons énergisantes
 
 | Année de taxation | Taux de perception | Montant perçu (€)* | Affectation |
 | --- | --- | --- | --- |
@@ -3044,12 +2880,11 @@ Tableau n° 13 : taxes sur les boissons énergisantes
 | 2015 | 101,90 € | 4 048 438,00 € | CNAMTS |
 | 2016 | 102,61 € | 2 263 359,00 € | CNAMTS |
 
-* Ces montants tiennent compte également des droits d’accises perçus sur les boissons sucrées et édulcorées importées sur le territoire national et donc liquidées sur le document administratif unique (DAU). Source : DGDDI
+- **Note** : * Ces montants tiennent compte également des droits d’accises perçus sur les boissons sucrées et édulcorées importées sur le territoire national et donc liquidées sur le document administratif unique (DAU). Source : DGDDI
 <!-- /tableau -->
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 8 : la fiscalité des produits alimentaires au niveau international
 
@@ -3073,7 +2908,6 @@ Des droits spécifiques existent au Danemark sur le chocolat et les confiseries.
 
 <!-- p. 147 -->
 <!-- entete-page: ANNEXES 147 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Taxes abandonnées
 
@@ -3097,7 +2931,6 @@ Le Portugal a instauré à compter du 1er janvier 2017 des droits d’accise sur
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Royaume-Uni
 
@@ -3111,7 +2944,6 @@ Les États-Unis se distinguent par une situation préoccupante, au regard de leu
 
 <!-- p. 149 -->
 <!-- entete-page: ANNEXES 149 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 9 : les comparaisons internationales
 
@@ -3127,7 +2959,6 @@ Source : OCDE (2018), Health Statistics 2018 (données 2016 ou année la plus pr
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Royaume-Uni
 
@@ -3149,7 +2980,6 @@ Les données sont renseignées par voie informatique (via le système d’inform
 
 <!-- p. 151 -->
 <!-- entete-page: ANNEXES 151 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les données sont traitées par PHE qui produit des analyses nationales, régionales, et locales : ces dernières sont restituées aux autorités locales qui peuvent disposer de données par école, afin de mettre en place le cas échéant des actions ciblées sur un établissement. Ces analyses se doublent d’analyses menées par groupe ethnique, ces données étant jugées indispensables pour repérer les groupes d’enfants les plus à risque (en l’occurrence les enfants issus des communautés noires (Caraïbes et Afrique) qui présentent des taux de surpoids et d’obésité très supérieurs aux enfants blancs. Les données sont également analysées en fonction d’un score de pauvreté (deprivation) qui met en évidence des taux très supérieurs pour les indices de pauvreté les plus élevés, tant pour le surpoids que pour l’obésité285.
 
@@ -3163,7 +2993,6 @@ La situation épidémiologique de l’obésité infantile au Royaume-Uni a justi
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une campagne marketing, « Change4Life », a été lancée en 2009 afin d’améliorer les comportements alimentaires. Ciblant principalement les familles avec un enfant à l’école primaire, elle a fait l’objet d’une déclinaison à l’ensemble des médias (télévision, presse, y compris internet et les réseaux sociaux, affichage dans les espaces publics) et associe les autorités et les partenaires locaux (notamment les écoles). Elle met principalement l’accent sur l’objectif de réduction de la consommation de sucre en encourageant la substitution par des produits moins sucrés ; la campagne 2019 (« Sugar Swap ») utilise des représentations concrètes du contenu en sucre des aliments. Des outils digitaux (les applications ont fait l’objet de plus de 5 millions de téléchargements) ont été développées, dont une application « sucre » permettant de visualiser la charge en sucre en scannant le code barre des produits. L’évaluation des campagnes en conditions réelles montre des résultats encourageants.
 
@@ -3176,16 +3005,13 @@ Les coûts des soins médicaux liés à l’obésité et à ses complications on
 [^291]: 291 Public Health England, Calorie reduction: The scope and ambition for action, mars 2018. 292 Ce travail a été réalisé dans le cadre de la révision des standards qualité pour la restauration collective gouvernementale (Government Buying Standards for Food and Catering Services) qui sont intégrés au sein du Plan for Public Procurement. 293 HM Government, Introducing further advertising restrictions on TV and online for products high in fat, sugar and salt, mars 2019. 294 Scarborough, P. et al. (2011), « The economic burden of ill health due to diet, physical inactivity, smoking, alcohol and obesity in the UK: an update to 2006-07 NHS costs », Journal of Public Health, 33(4), pp. 527-535.
 
 <!-- p. 154 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 154 COUR DES COMPTES
 
 ##### Annexe n° 10 : les crédits du PNNS 3
 
-###### Tableau n° 14 : crédits du PNNS engagés au niveau central pour la période 2011-2014
-
 <!-- tableau id=p154-t135 pages=154 -->
-Tableau n° 14 : crédits du PNNS engagés au niveau central pour la période 2011-2014
+- **Titre** : Tableau n° 14 : crédits du PNNS engagés au niveau central pour la période 2011-2014
 
 | Catégories | AE 2011 | CP 2011 | AE 2012 | CP 2012 | AE 2013 | CP 2013 | AE 2014 | CP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3204,12 +3030,9 @@ Tableau n° 14 : crédits du PNNS engagés au niveau central pour la période 20
 
 <!-- p. 155 -->
 <!-- entete-page: ANNEXES 155 -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 15 : crédits du PNNS engagés au niveau central pour la période 2015-2017
 
 <!-- tableau id=p155-t114 pages=155 -->
-Tableau n° 15 : crédits du PNNS engagés au niveau central pour la période 2015-2017
+- **Titre** : Tableau n° 15 : crédits du PNNS engagés au niveau central pour la période 2015-2017
 
 | Catégories | AE 2015 | CP 2015 | AE 2016 | CP 2016 | AE 2017 | CP 2017 | AE 2013-2017 | CP 2013-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3224,18 +3047,15 @@ Tableau n° 15 : crédits du PNNS engagés au niveau central pour la période 20
 | ››››› Formateurs PNNS | 120,0 K€ | 120,0 K€ | 100,0 K€ | 100,0 K€ | 100,0 K€ | 50,0 K€ | 711,4 K€ | 661,4 K€ |
 | ›››› Malnutrition | 50,0 K€ | 50,0 K€ |  |  |  |  | 65,0 K€ | 65,0 K€ |
 | ››››› Total | 635,0 K€ | 785,0 K€ | 1 042,9 K€ | 946,3 K€ | 519,9 K€ | 535,5 K€ | 5 695,8 K€ | 5 614,8 K€ |
-<!-- /tableau -->
 
-Source : Les crédits du PNNS 3 engagés au niveau national ont été communiqués par la DGS, un retraitement a été fait par la Cour pour regrouper les actions par grandes catégories. Les crédits du FIR sont issus des rapports annuels du FIR.
+- **Source** : Les crédits du PNNS 3 engagés au niveau national ont été communiqués par la DGS, un retraitement a été fait par la Cour pour regrouper les actions par grandes catégories. Les crédits du FIR sont issus des rapports annuels du FIR.
+<!-- /tableau -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: La prévention et la prise en charge de l'obésité - novembre 2019 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 16 : crédits du fonds régional d’intervention consacrés à la nutrition de 2012 à 2017
 
 <!-- tableau id=p156-t114 pages=156 -->
-Tableau n° 16 : crédits du fonds régional d’intervention consacrés à la nutrition de 2012 à 2017
+- **Titre** : Tableau n° 16 : crédits du fonds régional d’intervention consacrés à la nutrition de 2012 à 2017
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3250,6 +3070,6 @@ Tableau n° 16 : crédits du fonds régional d’intervention consacrés à la n
 | ›››› Total obésité dans total missions 1-1 et 1-2 | - | - | - | 4,3 % | 4,9 % | 5,1 % |
 | ›››› CSO | N.A | N.A | N.A | N.A | 1,0 M€ | 1,7 M€ |
 | ››››› Total FIR nutrition/obésité | 5,0 M€ | 6,1 M€ | 15,4 M€ | 16,6 M€ | 13,5 M€ | 15,6 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après rapports annuels d’activité du FI
+- **Source** : Cour des comptes d’après rapports annuels d’activité du FI
+<!-- /tableau -->

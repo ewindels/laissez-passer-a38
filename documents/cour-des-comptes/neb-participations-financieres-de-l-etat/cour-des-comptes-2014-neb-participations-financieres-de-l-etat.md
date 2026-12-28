@@ -40,10 +40,8 @@ errata: []
 
 #### Programme 731 – Opérations en capital intéressant les participations financières de l’Etat
 
-#### Programme 732 – Désendettement de l’Etat et d’établissements publics de l’Etat
-
 <!-- tableau id=p002-t388 pages=2 -->
-Programme 732 – Désendettement de l’Etat et d’établissements publics de l’Etat
+- **Titre** : Programme 732 – Désendettement de l’Etat et d’établissements publics de l’Etat
 
 | Report 2013 | Crédits LFI ouverts (AE = CP) | Recettes | Exécution | Solde 2014 | Solde cumulé 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -294,10 +292,8 @@ L’ensemble de ces observations a donné lieu à des engagements de l’APE qui
 
 Bien que reposant en recettes sur d’importantes dotations budgétaires, le budget 2014 du CAS PFE a été construit pour partie de manière conventionnelle en raison des incertitudes pesant sur le montant des produits de cession.
 
-###### Tableau 1 : Prévision de recettes et de crédits en 2014 (en €)
-
 <!-- tableau id=p015-t323 pages=15 -->
-Tableau 1 : Prévision de recettes et de crédits en 2014 (en €)
+- **Titre** : Tableau 1 : Prévision de recettes et de crédits en 2014 (en €)
 
 | Programme/Action | Crédits reportés en 2014 | Recettes LFI 2014 | Recettes LFR 2014 | Recettes totales | Dépenses LFI 2014 | Dépenses totales |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -307,9 +303,9 @@ Tableau 1 : Prévision de recettes et de crédits en 2014 (en €)
 | remboursements dont cessions et |  | 4 500 000 000 |  |  |  |  |
 | Désendettements de l'Etat et d'établissements publics de l'Etat |  | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 | 1 500 000 000 |
 | Total |  | 11 010 744 000 | - | 11 010 744 000 | 10 011 744 000 | 10 011 744 000 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 En recettes, le montant inscrit de 10,01 Md€ se décomposait pour 5,01 Md€ d’un versement du budget général et pour 5 Md€ de produits de cession et remboursements. Ce montant est en baisse de 23,8 % par rapport à la programmation 2013 (13,14 Md€). Le montant prévisionnel de produits de cessions demeurant inchangé, cette évolution est entièrement imputable à la réduction des versements du budget général, passé de 8,14 Md€ à 5,01 Md€.
 
@@ -326,10 +322,8 @@ Aucun mouvement budgétaire n’a enfin été opéré en loi de finances rectifi
 
 #### II - Une exécution marquée par des dépenses importantes, financées par des dotations budgétaires, et une reprise de l’effort de désendettement
 
-###### Tableau 2 : Exécution et solde du CAS PFE de 2009 à 2014
-
 <!-- tableau id=p016-t370 pages=16 -->
-Tableau 2 : Exécution et solde du CAS PFE de 2009 à 2014
+- **Titre** : Tableau 2 : Exécution et solde du CAS PFE de 2009 à 2014
 
 | (en M€) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -339,9 +333,9 @@ Tableau 2 : Exécution et solde du CAS PFE de 2009 à 2014
 | Solde de |  |  |  |  |  |  |
 | l'exercice | 1 657 | -3 727 | -82 | -494 | 1 220 | -418 |
 | Solde cumulé | 5 870 | 2 143 | 2 061 | 1 567 | 2 787 | 2 369 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Sur l’exercice 2014, le CAS PFE affiche un solde négatif de 418 M€ et un solde cumulé, de 2 369 M€, faisant l’objet d’un report sur 2015. Les montants des recettes et des dépenses, quoiqu’en forte baisse (respectivement -38 % et 26,2 %), demeurent importants pour la troisième année consécutive.
 
@@ -350,10 +344,8 @@ Cette évolution est au demeurant amplifiée par l’absence, en recettes, du mo
 <!-- p. 17 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 17 -->
 
-###### Tableau 3 : Programmation et exécution des crédits en 2014
-
 <!-- tableau id=p017-t193 pages=17 -->
-Tableau 3 : Programmation et exécution des crédits en 2014
+- **Titre** : Tableau 3 : Programmation et exécution des crédits en 2014
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -433,10 +425,8 @@ Il est à noter que le financement des actions du PIA 2 est intégralement assur
 
 Les dépenses totales du CAS se sont élevées à 7 286 M€. Elles se décomposent en 5 786 M€ sur le programme 731, pour une prévision de 8 511 M€ en LFI, et 1 500 M€ sur le programme 732 pour une prévision équivalente en LFI. Elles sont supérieures de 418 M€ aux recettes du compte.
 
-###### Tableau 4 : Répartition des recettes et des dépenses (en €)
-
 <!-- tableau id=p020-t293 pages=20 -->
-Tableau 4 : Répartition des recettes et des dépenses (en €)
+- **Titre** : Tableau 4 : Répartition des recettes et des dépenses (en €)
 
 | Recettes Dépenses | Recettes Dépenses | Recettes Dépenses | Recettes Dépenses |
 | --- | --- | --- | --- |
@@ -502,10 +492,8 @@ Les dépenses liées au PIA 2 sont affectées conformément aux conventions sign
 <!-- p. 23 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ETAT 23 -->
 
-###### Tableau 5 : Affectation des crédits du PIA 2 par programme d’origine, convention et montants ressortant du CAS PFE
-
 <!-- tableau id=p023-t233 pages=23 -->
-Tableau 5 : Affectation des crédits du PIA 2 par programme d’origine, convention et montants ressortant du CAS PFE
+- **Titre** : Tableau 5 : Affectation des crédits du PIA 2 par programme d’origine, convention et montants ressortant du CAS PFE
 
 | Montant dédié aux prises Programme Texte de participation (en M€) | Montant dédié aux prises Programme Texte de participation (en M€) | Montant dédié aux prises Programme Texte de participation (en M€) |
 | --- | --- | --- |
@@ -606,10 +594,8 @@ Toutefois, concernant l’objectif 1- Veiller à l’augmentation de la valeur d
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau 6 : Mesure de la performance des entreprises du périmètre (objectif 1) et du succès des opérations de cession de participations financières (objectif 2)
-
 <!-- tableau id=p028-t215 pages=28 -->
-Tableau 6 : Mesure de la performance des entreprises du périmètre (objectif 1) et du succès des opérations de cession de participations financières (objectif 2)
+- **Titre** : Tableau 6 : Mesure de la performance des entreprises du périmètre (objectif 1) et du succès des opérations de cession de participations financières (objectif 2)
 
 |  |  | Unité | 2012 | 2013 | LFI 2014 | Révisé 2014 | PLF 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

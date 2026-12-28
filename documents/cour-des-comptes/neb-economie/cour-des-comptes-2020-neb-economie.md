@@ -167,10 +167,8 @@ Les dépenses liées à la crise se sont élevées à 1,5 Md€ en AE et 0,8 Md�
 
 Par rapport à 2019, les crédits de la mission Économie en LFI ont été en progression tant en AE (+ 7,3 %) qu’en CP (+ 21,5%).
 
-##### Tableau n° 1 : comparaison LFI 2019 à LFI 2020 (périmètre courant)
-
 <!-- tableau id=p010-t351 pages=10 -->
-Tableau n° 1 : comparaison LFI 2019 à LFI 2020 (périmètre courant)
+- **Titre** : Tableau n° 1 : comparaison LFI 2019 à LFI 2020 (périmètre courant)
 
 | AE | 2019 | 2020 | Variation % | CP | 2019 | 2020 | 2020 Variation % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -179,9 +177,9 @@ Tableau n° 1 : comparaison LFI 2019 à LFI 2020 (périmètre courant)
 | P220 | 443,0 | 430,7 | -2,8 % | P220 | 441,5 | 433,2 | -1,9 % |
 | P305 | 427,0 | 401,1 | -6,1 % | P305 | 422,5 | 403,5 | -4,5 % |
 | Total | 1 773,2 | 1 901,9 | 7,3 % | Total | 1 939,6 | 2 357,0 | 21,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires
+- **Source** : Cour des comptes d’après les documents budgétaires
+<!-- /tableau -->
 
 Cette hausse est le fait des programmes 134 – Développement des entreprises et régulations et 343 –  Plan France Très haut débit, dont les dotations représentent respectivement 56 % et 65 % de la masse budgétaire en AE et en CP.
 
@@ -280,10 +278,8 @@ En LFR n°3, l’adoption d’un amendement parlementaire a permis de doter le p
 <!-- p. 17 -->
 <!-- entete-page: MISSION ÉCONOMIE 17 -->
 
-##### Tableau n° 2 : utilisation de la réserve de la mission Économie
-
 <!-- tableau id=p017-t196 pages=17 -->
-Tableau n° 2 : utilisation de la réserve de la mission Économie
+- **Titre** : Tableau n° 2 : utilisation de la réserve de la mission Économie
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -292,9 +288,9 @@ Tableau n° 2 : utilisation de la réserve de la mission Économie
 | › Surgel des reports | - | Dégels en gestion | 25,2 |
 | › Autres surgels | 0,1 | Annulations | 30,9 |
 | › Surgels techniques | 27,97 | Réserve en fin de gestion | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du CBCM
+- **Source** : Cour des comptes d’après les données du CBCM
+<!-- /tableau -->
 
 #### 1.2.2 Les autres mouvements de crédits
 
@@ -325,18 +321,16 @@ Source : Cour des comptes d’après CBCM
 
 Les dépenses budgétaires de la mission Économie atteignent 3,3 Md€ en AE et 2,9 Md€ en CP en 2020. Ils connaissent une augmentation très importante par rapport à 2019, respectivement de 1,6 Md€ (+95,7 %) et 1,1 Md€ (+63,4%) par rapport à 2019.
 
-##### Tableau n° 3 : évolution des dépenses de la mission Économie de 2019 à 2020 (en M€)
-
 <!-- tableau id=p018-t613 pages=18 -->
-Tableau n° 3 : évolution des dépenses de la mission Économie de 2019 à 2020 (en M€)
+- **Titre** : Tableau n° 3 : évolution des dépenses de la mission Économie de 2019 à 2020 (en M€)
 
 |  | 2019 | 2020 | Évolution | Évolution |
 | --- | --- | --- | --- | --- |
 | AE | 1 732,8 | 3 390,9 | 1 658,1 | 95,7% |
 | CP | 1 786,3 | 2 919,7 | 1 133,4 | 63,4% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION ÉCONOMIE 19 -->
@@ -358,19 +352,17 @@ En 2020, les dépenses d’intervention de la mission Économie ont atteint 1 53
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-##### Tableau n° 4 : exécution des crédits de titre 6 (dépenses d’intervention) ouverts en lien avec la crise sanitaire et économique sur la mission en 2020 (en M€)
-
 <!-- tableau id=p020-t280 pages=20 -->
-Tableau n° 4 : exécution des crédits de titre 6 (dépenses d’intervention) ouverts en lien avec la crise sanitaire et économique sur la mission en 2020 (en M€)
+- **Titre** : Tableau n° 4 : exécution des crédits de titre 6 (dépenses d’intervention) ouverts en lien avec la crise sanitaire et économique sur la mission en 2020 (en M€)
 
 |  | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP | Taux d’exécution › AE | Taux d’exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mesures du plan de relance | 951,3 | 366,3 | 891,1 | 279,2 | 94% | 81% |
 | Mesures hors plan de relance | 233,0 | 233,0 | 169,0 | 138,4 | 72,5% | 59,4% |
 | Total | 1184,2 | 599,2 | 1060,1 | 417,6 | 90% | 70% |
-<!-- /tableau -->
 
-Source : DGE, DGT, Cour des comptes.
+- **Source** : DGE, DGT, Cour des comptes.
+<!-- /tableau -->
 
 Décidées en cours d’année, les mesures du plan de relance ont été mises en œuvre avec rapidité en 2020 (cf. encadré). L’exécution dynamique de ces crédits a conduit à la consommation anticipée d’autorisations d’engagement de l’année 2021 dès 202016. Les AE exécutées au titre du plan de relance en 2020 s’établissent ainsi à 1 134 M€, dont 891 M€ d’AE 2020 et 243 M€ d’AE 2021.
 
@@ -578,10 +570,8 @@ Depuis 2018, ces pôles sont en effet regroupés au sein de nouveaux services é
 
 Au sein du programme 305, le schéma d’emploi de la DGT s’établit à 1 262 ETPT, en diminution de 13,2 % depuis 2014, en lien notamment avec la restructuration de son réseau international (cf. 2.4.2). De même, les emplois de l’Insee s’établissent à 5 151 ETPT, soit une diminution de 57 ETPT (88 ETP) par rapport à 2020.
 
-##### Tableau n° 5 : évolution des emplois de la mission entre 2014 et 2020
-
 <!-- tableau id=p030-t296 pages=30 -->
-Tableau n° 5 : évolution des emplois de la mission entre 2014 et 2020
+- **Titre** : Tableau n° 5 : évolution des emplois de la mission entre 2014 et 2020
 
 | Mission Économie (en ETPT) | 2014 | 2019 | 2020 | ETPT | Évolution 2014/2020 › ETPT | Évolution 2014/2020 › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -597,9 +587,9 @@ Tableau n° 5 : évolution des emplois de la mission entre 2014 et 2020
 | DG Trésor | 1 454 | 1 279 | 1 262 |  | -192 | -13,2% |
 | DLF | 181 | 188 | 196 |  | 15 | 8,4% |
 | Total des emplois de la mission | 12 234 | 11 379 | 11 126 |  | -1 108 | -9,1% |
-<!-- /tableau -->
 
-Source : RFFiM. Note : l’évolution est présentée à périmètre courant.
+- **Source** : RFFiM. Note : l’évolution est présentée à périmètre courant.
+<!-- /tableau -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -620,10 +610,8 @@ S’agissant du programme 305 – Stratégie économique et fiscale, le montant 
 
 S’agissant du programme 220 – Statistiques et études économiques, le montant des restes à payer s’établit à 44,15 M€ et concerne les baux d’occupation des locaux.
 
-##### Tableau n° 6 : évolution des restes à payer 2017-2020 (en M€)
-
 <!-- tableau id=p031-t516 pages=31 -->
-Tableau n° 6 : évolution des restes à payer 2017-2020 (en M€)
+- **Titre** : Tableau n° 6 : évolution des restes à payer 2017-2020 (en M€)
 
 | En M€ | 2017 | 2018 | 2019 | 2020 | Évolution 2019/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -633,9 +621,9 @@ Tableau n° 6 : évolution des restes à payer 2017-2020 (en M€)
 | P 343 | 2 225,33 | 2 394,75 | 2 364,75 | 2 139,75 | -9,5% |
 | TOTAL | 2 329,08 | 2 555,97 | 2 502,60 | 2 295,14 | -8,3 % |
 | dont hors programme 343 | 103,75 | 161,22 | 137,85 | 155,39 | 12,7 % |
-<!-- /tableau -->
 
-Source : RFFIM et projet annuel de performance du PLF 2021
+- **Source** : RFFIM et projet annuel de performance du PLF 2021
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -687,10 +675,8 @@ Il conviendra donc de rester attentif au suivi du coût pluriannuel des mesures 
 
 Quatre dépenses fiscales et une dépense budgétaire ont été instaurées en faveur des entreprises et des sites électro-intensifs depuis 2015. Ces mesures ont connu une progression particulièrement dynamique et leur coût cumulé s’établit à 1,7 Md€ en 2020, contre 1 Md€ en 2016. Si le coût des dépenses fiscales diminue en lien avec la crise économique, celui de la compensation carbone progresse d’un montant sensiblement égal à cette baisse. Le coût cumulé de ces différents dispositifs est donc stable en 2020 malgré le ralentissement de l’activité économique.
 
-##### Tableau n° 7 : évolution du coût des mesures de taux réduits de taxe intérieure sur la consommation finale d’électricité (TICFE) et de compensation carbone entre 2016 et 2021 (en M€)
-
 <!-- tableau id=p035-t360 pages=35 -->
-Tableau n° 7 : évolution du coût des mesures de taux réduits de taxe intérieure sur la consommation finale d’électricité (TICFE) et de compensation carbone entre 2016 et 2021 (en M€)
+- **Titre** : Tableau n° 7 : évolution du coût des mesures de taux réduits de taxe intérieure sur la consommation finale d’électricité (TICFE) et de compensation carbone entre 2016 et 2021 (en M€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -701,9 +687,9 @@ Tableau n° 7 : évolution du coût des mesures de taux réduits de taxe intéri
 | Total des dépenses fiscales (TICFE) | 968 | 1316 | 1320 | 1615 | 1467 | 1602 |
 | Compensation carbone des sites électro-intensifs | 94 | 135 | 99 | 102 | 266 | 403 |
 | Total des dépenses fiscales et budgétaires | 1 062 | 1 451 | 1 419 | 1 717 | 1 733 | 2 005 |
-<!-- /tableau -->
 
-Source : Cour des comptes et PLF 2018 à 2021
+- **Source** : Cour des comptes et PLF 2018 à 2021
+<!-- /tableau -->
 
 Tandis que les taux réduits de TICFE varient selon l’électro-intensivité des différents secteurs, la compensation carbone s’applique selon des paramètres identiques à toutes les entreprises concernées. De plus, si le coût des dépenses fiscales relatives aux entreprises électro-intensives évolue en lien avec leur consommation électrique, le dynamisme de la compensation carbone est également lié à l’augmentation du prix de la tonne de CO2 sur le marché européen du carbone, le système d'échange de quotas d'émission de gaz à effet de serre (SEQE).
 
@@ -793,10 +779,8 @@ Le rapport concernant la gestion 2019, établi en février 2020, et les données
 <!-- p. 41 -->
 <!-- entete-page: MISSION ÉCONOMIE 41 -->
 
-##### Tableau n° 8 : évolution des emplois et des dépenses de masse salariale de l’Insee
-
 <!-- tableau id=p041-t243 pages=41 -->
-Tableau n° 8 : évolution des emplois et des dépenses de masse salariale de l’Insee
+- **Titre** : Tableau n° 8 : évolution des emplois et des dépenses de masse salariale de l’Insee
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -807,9 +791,9 @@ Tableau n° 8 : évolution des emplois et des dépenses de masse salariale de l�
 | Exécution des dépenses de T2 HCAS (en M€) | 264,3 | 271 | 270,1 | 269 | 266,7 | 269,4 | 268,1 |
 | Évolution des effectifs |  | 0,9% | -2,2% | -1,0% | -1,1% |  |  |
 | Évolution de la masse salariale |  | 2,5% | -0,3% | -0,4% | -0,9% |  |  |
-<!-- /tableau -->
 
-Source : Insee, Chorus.
+- **Source** : Insee, Chorus.
+<!-- /tableau -->
 
 De même, la crise sanitaire n’a pas remis en cause la progression des différents projets de modernisation suivis dans le cadre du contrat. Une nouvelle méthode d’identification des entreprises et des établissements au répertoire Sirene a ainsi été mise en œuvre, permettant des gains d’automatisation équivalent à 8 ETPT. De même, l’équipe du programme Sirene 4 a été renforcée conformément au calendrier du projet. Par ailleurs, l’application Tourisme 3 a été mise en œuvre pour la réalisation des enquêtes mensuelles de fréquentation touristique (EFT). La dématérialisation des réponses fournies par les hébergements touristiques devrait ainsi poursuivre sa progression en 2021.
 
@@ -839,19 +823,17 @@ Concernant le second objectif, (« développer la dématérialisation des enquê
 
 ##### Tableau n° 9 : programme 220, indicateur de performance n° 2 :
 
-##### taux de dématérialisation des enquêtes
-
 <!-- tableau id=p043-t243 pages=43 -->
-taux de dématérialisation des enquêtes
+- **Titre** : taux de dématérialisation des enquêtes
 
 |  | 2017 | 2018 | 2019 | Cible PAP 2020 | Réalisation RAP 2020 | Prévision PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de réponse par Internet au recensement de la population | 46 | 48 | 52 | 50 | 54 | 58 |
 | Pourcentage d’enquêtes auprès des entreprises (Insee ou SSM) utilisant le dispositif Coltrane | 33 | 59 | 85 | 90 | 85 | 85 |
 | Pourcentage des enquêtes auprès des ménages intégrant une collecte ou une expérimentation internet | 50 | 55 | 70 | 67 | 67 | 70 |
-<!-- /tableau -->
 
-Source : Insee, PLF 2021
+- **Source** : Insee, PLF 2021
+<!-- /tableau -->
 
 Concernant l’objectif n°3 (« faire parler les chiffres de l'Insee et aller au-devant de tous les publics »), l’indicateur mesure « la pertinence » de l’Insee du point de vue des utilisateurs de son site internet, via une enquête annuelle auprès d’au moins 4 000 visiteurs. Il mesure la proportion d’utilisateurs qui considèrent l’Insee « produit et diffuse des informations indispensables à l’analyse de la situation économique et sociale de la France »42. L’objectif est atteint dès lors qu’un seuil de 86 % est dépassé, ce qui est le cas en 2020 comme chaque année depuis 2016.
 
@@ -956,10 +938,8 @@ Parmi elles, 13 dépenses fiscales ont un coût inférieur à 10 M€ pour un to
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-##### Tableau n° 10 : dépenses fiscales de la mission Économie (en M€)
-
 <!-- tableau id=p050-t192 pages=50 -->
-Tableau n° 10 : dépenses fiscales de la mission Économie (en M€)
+- **Titre** : Tableau n° 10 : dépenses fiscales de la mission Économie (en M€)
 
 |  | Nombre de mesures | Coût cumulé (M€) | Part dans les dépenses fiscales totales |
 | --- | --- | --- | --- |
@@ -970,9 +950,9 @@ Tableau n° 10 : dépenses fiscales de la mission Économie (en M€)
 | 100 M€ - 500 M€ | 8 | 1 236 | 10,7 % |
 | > 500 M€ | 6 | 14 540 | 89 % |
 | Total | 66 | 16 325 | 100 % |
-<!-- /tableau -->
 
-Source : PAP 2021 et Cour des comptes.
+- **Source** : PAP 2021 et Cour des comptes.
+<!-- /tableau -->
 
 Le constat établi par la Cour54 concernant l’ensemble des dépenses fiscales du budget de l’État demeure ainsi pleinement valable pour la mission Économie en 2020, et la concentration de la dépense sur quelques dispositifs « ne doit pas occulter la multitude de dispositifs de moindre ampleur, dont l’efficacité, la pertinence ou l’impact ne sont pas établis, qui ajoutent à la complexité de l’impôt et aux coûts de gestion ».
 
@@ -1002,10 +982,8 @@ Ainsi, les crédits d’impôts acquis au titre des années 2013 à 2015 n’aur
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-##### Tableau n° 11 : échéances de liquidation des créances acquises au titre de CICE entre 2016 et 2019
-
 <!-- tableau id=p052-t204 pages=52 -->
-Tableau n° 11 : échéances de liquidation des créances acquises au titre de CICE entre 2016 et 2019
+- **Titre** : Tableau n° 11 : échéances de liquidation des créances acquises au titre de CICE entre 2016 et 2019
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1013,9 +991,9 @@ Tableau n° 11 : échéances de liquidation des créances acquises au titre de C
 | › crédit 2017 |  | 57% | 6% | 2% | 28% | 4% | 1% |  |  | 98% |
 | › crédit 2018 |  |  | 59% | 10% | 1% | 24% | 4% | 1% |  | 98% |
 | › crédit 2019 |  |  |  | n.c. | n.c. | n.c. | n.c. | n.c. | n.c. | n.c. |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale, Cour des comptes
+- **Source** : Direction de la législation fiscale, Cour des comptes
+<!-- /tableau -->
 
 En 2020 ont été versés 28% des créances relatives à 2016, 2% des créances relatives à 2017, 10 % des créances relatives à 2018, et une part importante, mais non précisée à ce stade, de créances relatives à 2019, pour un montant total de 8 523 M€. En 2021, la dépense fiscale relative au CICE devrait s’établir à 8 027 M€ selon la Direction de la législation fiscale.
 
@@ -1110,10 +1088,8 @@ Les crédits de paiement ouverts en LFI 2020 s’élevaient à 130,17 M€. Ce m
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-##### Tableau n° 12 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulations
-
 <!-- tableau id=p058-t204 pages=58 -->
-Tableau n° 12 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulations
+- **Titre** : Tableau n° 12 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulations
 
 | (en M€) | LFI | 2019 | 2019 › Exéc. | LFI | 2020 | 2020 › Exéc. | LFI › 2020/ › 2019 | Exécution 2020/ 2019 | Taux d’exécution › 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,9 +1098,9 @@ Tableau n° 12 : ressources budgétaires des opérateurs au titre du programme 1
 | Dont plan de relance |  | - | - |  | - | 6,5 | - | - | 100 % |
 | ANFr |  | 39,5 | 38,8 |  | 40,05 | 39,27 | 1,39% | 1,21% | 98,05% |
 | Total |  | 132,3 | 131,1 |  | 130,17 | 135,47 | -1,61% | 3,31 % | 104,07% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Hors plan de relance, le taux d’exécution s’élève à 99,1 % confirmant la réduction de l’écart entre la prévision et l’exécution observée depuis plusieurs années : il s’élevait par exemple à – 5,2 % en 2017.
 
@@ -1181,18 +1157,16 @@ Le financement public, majoritairement porté par le programme 134, est en dimin
 
 S’agissant de la SCSP allouée au titre du programme 134, le COM prévoit qu’elle passe à 87,6 M€ en 2021 puis à 85,1 M€ en 2022 en lien avec des efforts d’optimisation de la dépense.
 
-##### Tableau n° 13 : subvention du P. 134 à Business France (en M€)
-
 <!-- tableau id=p061-t320 pages=61 -->
-Tableau n° 13 : subvention du P. 134 à Business France (en M€)
+- **Titre** : Tableau n° 13 : subvention du P. 134 à Business France (en M€)
 
 | Subvention P. 134 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2020/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 108,8 | 101,4 | 97,8 | 95,1 | 92,8 | 90,1 | - 16,5% |
 | Exécution | 105,4 | 96,2 | 92,1 | 93,8 | 92,3 | 89,7 | - 14,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes. Pour 2020, montant hors plan de relance
+- **Source** : Cour des comptes. Pour 2020, montant hors plan de relance
+<!-- /tableau -->
 
 Cependant, la crise économique a conduit l’agence à réviser fortement sa prévision de ressources propres pour 2020 à 79,4 M€ au premier budget rectificatif 2020 contre 107,8 M€ escomptés en budget initial. Le taux de couverture des charges de l’opérateur par ses ressources propres, en légère augmentation en 2019 (55,1 % contre 54,4 % en 2018) devrait donc connaître une détérioration liée à la crise. Cette dernière a par ailleurs amené les tutelles à neutraliser pour 2020 13 indicateurs sur les 30 prévus par le COM considérant qu’ils étaient impossibles à atteindre. Les cibles seront par ailleurs réajustées à la baisse en 2021 pour tenir compte de l’effet prolongé de la crise.
 
@@ -1213,10 +1187,8 @@ Pour la mission Économie, les principaux bénéficiaires des taxes affectées s
 
 Les CTI et organismes assimilés rattachés à la mission sont financés essentiellement par des taxes affectées. Celles-ci, qui étaient plafonnées à 139,4 M€ en 2020, ont eu un rendement de 110 M€ (contre 137,8 M€ en 2019) traduisant les effets de la crise sanitaire sur les secteurs industriels concernés. Certains organismes continuent toutefois à percevoir des dotations budgétaires (7,9 M€ en LFI 2020)80.
 
-##### Tableau n° 14 : évolution des dotations budgétaires et des plafonds des taxes affectées pour les centres techniques industriels (1)
-
 <!-- tableau id=p062-t460 pages=62 -->
-Tableau n° 14 : évolution des dotations budgétaires et des plafonds des taxes affectées pour les centres techniques industriels (1)
+- **Titre** : Tableau n° 14 : évolution des dotations budgétaires et des plafonds des taxes affectées pour les centres techniques industriels (1)
 
 | Montants en M€ | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -1376,10 +1348,8 @@ Rapport demandé par le comité d’évaluation et de contrôle des politiques p
 
 72 COUR DES COMPTES
 
-#### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p072-t201 pages=72 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1427,7 +1397,7 @@ Une réflexion est parallèlement en cours pour compléter l’indicateur de per
 <!-- p. 75 -->
 
 <!-- tableau id=p075-t175 pages=75 -->
-MISSION ÉCONOMIE 75
+- **Titre** : MISSION ÉCONOMIE 75
 
 |  |  | d’une part par la fixation de nouveaux indicateurs assis sur le moteur de recherche « ma connexion internet » développé par l’ARCEP d’une part. L’ANCT propose enfin de publier sur son site internet des données par porteur de projet concernant les engagements et les versements accordés par l’État, quelle qu’en soit la ressource (PIA, P343, P364) afin d’améliorer la lisibilité sur les projets financés. |  |  |
 | --- | --- | --- | --- | --- |
@@ -1439,7 +1409,7 @@ MISSION ÉCONOMIE 75
 <!-- p. 76 -->
 
 <!-- tableau id=p076-t175 pages=76 -->
-76 COUR DES COMPTES
+- **Titre** : 76 COUR DES COMPTES
 
 |  |  |  | majeure à l’évaluation d’ensemble des moyens de la mission Économie. Les objectifs des dépenses fiscales ne figurent ni dans le PAP 2020 ni dans le PAP 2021 de la mission. Cela limite grandement leur lisibilité. Celle-ci gagnerait à ce que les dépenses soient présentées de façon groupée en fonction des objectifs qu’elles poursuivent. |  |
 | --- | --- | --- | --- | --- |
@@ -1453,10 +1423,8 @@ MISSION ÉCONOMIE 75
 
 #### Annexe n° 3 : exécution des principales dépenses liées à la crise sanitaire et économique en 2020
 
-##### Tableau n° 15 : exécution des principales dépenses liées à la crise sanitaire et économique en 2020 concernant la mission Économie
-
 <!-- tableau id=p077-t247 pages=77 -->
-Tableau n° 15 : exécution des principales dépenses liées à la crise sanitaire et économique en 2020 concernant la mission Économie
+- **Titre** : Tableau n° 15 : exécution des principales dépenses liées à la crise sanitaire et économique en 2020 concernant la mission Économie
 
 | (M€) | Crédits ouverts en lien avec la crise › AE | Crédits ouverts en lien avec la crise › CP | Crédits consommés › AE | Crédits consommés › CP | Taux d’exécution › AE | Taux d’exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1470,9 +1438,9 @@ Tableau n° 15 : exécution des principales dépenses liées à la crise sanitai
 | Total des crédits disponibles | 499,9 | 501,5 | 461,6 | 397,8 | 92,3% | 79,3% |
 | Total titre 3 | 499,9 | 501,5 | 461,6 | 397,8 | 92,3% | 79,3% |
 | Total | 1684,2 | 1100,8 | 1521,7 | 815,4 | 90,4% | 74,1% |
-<!-- /tableau -->
 
-Source : Cour des comptes. Note : ces montants n’incluent pas les autorisations d’engagement 2021 engagées en gestion anticipée pour un montant de 243 M€ (cf. 1.3.1).
+- **Source** : Cour des comptes. Note : ces montants n’incluent pas les autorisations d’engagement 2021 engagées en gestion anticipée pour un montant de 243 M€ (cf. 1.3.1).
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
@@ -1539,10 +1507,8 @@ Comme souligné dans la NEB 2019, le volume des CP à décaisser en 2020 n’a p
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-#### Annexe n° 6 : Dépenses d’intervention du programme 134 – Développement des entreprises et régulations
-
 <!-- tableau id=p082-t214 pages=82 -->
-Annexe n° 6 :  Dépenses d’intervention du programme 134 – Développement des entreprises et régulations
+- **Titre** : Annexe n° 6 :  Dépenses d’intervention du programme 134 – Développement des entreprises et régulations
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | variation 2019-2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1581,10 +1547,8 @@ Annexe n° 6 :  Dépenses d’intervention du programme 134 – Développement d
 
 #### Annexe n° 7 : Évolution de la rémunération de la Banque de France au regard des prestations effectuées
 
-##### Tableau n° 17 : Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
-
 <!-- tableau id=p083-t263 pages=83 -->
-Tableau n° 17 : Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
+- **Titre** : Tableau n° 17 : Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
 
 | Prestations | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,19 +1563,17 @@ Tableau n° 17 : Coûts engagés par la Banque de France pour les missions effec
 | Montant remboursé par l’État | 316,6 | 316,7 | 304,6 | 290,0 | 272,7 | 250,0 | 249,2 | 244,0 | 240,7 | 229,6 |
 | Déficit de compensation | 14,3 | 1,9 | 5,3 | 14,9 | 31,2 | 51,1 | 34,5 | 8,1 | 0 | 0 |
 | Minoration du dividende | - | - | 0,7 | 2,8 | 5,8 | 9,5 | 6,8 | 1,62 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction générale du Trésor
+- **Source** : Cour des comptes d’après les données de la direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
 #### Annexe n° 8 : Les taxes affectées relatives à la mission Économie
 
-##### Tableau n° 18 : Taxes affectées aux CCI et CRMA, plafonds et reversements au budget général (en M€)
-
 <!-- tableau id=p084-t264 pages=84 -->
-Tableau n° 18 : Taxes affectées aux CCI et CRMA, plafonds et reversements au budget général (en M€)
+- **Titre** : Tableau n° 18 : Taxes affectées aux CCI et CRMA, plafonds et reversements au budget général (en M€)
 
 | Taxes– prévisions 2020 et exécution 2019 | Produit | Plafond | Rever-sement |
 | --- | --- | --- | --- |
@@ -1626,19 +1588,17 @@ Tableau n° 18 : Taxes affectées aux CCI et CRMA, plafonds et reversements au b
 | En 2019 | 869,9 | 675,1 | 194,8 |
 | Fraction de la taxe additionnelle à la CFE | 248 | 243,0 | 13,8 |
 | des entreprises pour frais de CRMA + participation au financement de la formation | 261,8 | 243,0 | 27,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données des annexes du PLF 2020 et du PLF 2021 « Voies et moyens »
+- **Source** : Cour des comptes, d’après données des annexes du PLF 2020 et du PLF 2021 « Voies et moyens »
+<!-- /tableau -->
 
 <!-- p. 85 -->
 <!-- entete-page: MISSION ÉCONOMIE 85 -->
 
 #### Annexe n° 9 : Évolution des enveloppes des actions PIA 1 et 2 en lien avec la mission Économie depuis 2010
 
-##### Tableau n° 19 : Dépenses réalisées au titre du PIA en 2020 au titre du fonds de concours rattaché au programme 134 – Développement des entreprises et régulations (en K€)
-
 <!-- tableau id=p085-t259 pages=85 -->
-Tableau n° 19 : Dépenses réalisées au titre du PIA en 2020 au titre du fonds de concours rattaché au programme 134 – Développement des entreprises et régulations (en K€)
+- **Titre** : Tableau n° 19 : Dépenses réalisées au titre du PIA en 2020 au titre du fonds de concours rattaché au programme 134 – Développement des entreprises et régulations (en K€)
 
 | Service concerné | Exécution 2020 AE CP | Exécution 2020 AE CP | Projets et descriptifs |
 | --- | --- | --- | --- |
@@ -1649,9 +1609,9 @@ Tableau n° 19 : Dépenses réalisées au titre du PIA en 2020 au titre du fonds
 |  | 0,0 | 27,2 | Projet Freq Lab : Valorisation du savoir-faire de l’Agence nationale des Fréquences au sein de la station F |
 |  | 102,0 | 120,0 | Projet Data Tourisme : projet de mise à disposition des données touristiques en open data. Le budget 2020 alloué à DATA tourisme a permis de financer les premières évolutions plébiscitées (simplification d’usage de la plateforme, traduction et enrichissement des données notamment), tout en couvrant les traditionnelles dépenses inhérentes au fonctionnement et à la maintenance du dispositif. En 2021, les dépenses seront axées sur le développement de la plateforme et porteront sur l’amélioration de la qualité des données. |
 |  | 0,0 | 22,0 | Déploiement d’une plateforme collaborative pour le réseau des chambres de métiers et de l’artisanat de Nouvelle-Aquitaine |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 (*) L’Agence du numérique ayant été rattachée à l’Agence nationale de cohésion des territoires, les crédits non utilisés ont fait l’objet d’un remboursement à la Caisse des dépôts et des consignations.
 

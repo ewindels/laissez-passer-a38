@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -106,18 +105,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Administration générale et territoriale de l’État -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Administration générale et territoriale de l’État -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -130,12 +125,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Administration générale et territoriale de l’État -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -165,12 +157,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Administration générale et territoriale de l’État -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -204,7 +193,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 9 -->
 
 # Programme 108 :
 
@@ -212,16 +200,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -233,10 +218,8 @@ Autorisations d’engagement
 | Totaux |  | 1.267.864.976 | 333.225.918 | 139.287.976 | 1.740.378.870 | 20.046.451 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t438 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -250,14 +233,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -269,10 +249,8 @@ Autorisations d’engagement
 | Totaux | 1.326.265.191 | 244.200.969 | 42.968.655 | 1.613.434.815 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t367 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -286,12 +264,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -312,14 +287,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -345,7 +317,6 @@ Action n°05 (3,87%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -393,7 +364,6 @@ La sécurité des biens et des personnes est une notion large qui recouvre des s
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 15 -->
 
 - les expulsions locatives : cette mission comprend notamment la gestion du concours de la force publique par le préfet ;
 
@@ -437,7 +407,6 @@ Il se traduit notamment par :
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 16 -->
 
 la rédaction, l’animation et le suivi des projets stratégiques de l’Etat (PASE) en région et en département ;
 
@@ -485,7 +454,6 @@ Enfin, deux objectifs de gestion ont été retenus : l’un sur le niveau de dé
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 17 -->
 
 La globalisation des crédits de fonctionnement et de rémunération des préfectures, initiée depuis 2000, s’est accompagnée de la mise en place d’un contrôle de gestion, contrepartie nécessaire de la plus grande liberté de gestion laissée aux responsables locaux. INFOPREF est la base de données, accessible sur le site du secrétariat général depuis 2002, qui regroupe l’ensemble des indicateurs de gestion nécessaires au pilotage de l’activité des préfectures et qui leur permet d’évaluer leurs performances en se référant à un système commun d’indicateurs.
 
@@ -523,10 +491,8 @@ Un PPI est un document qui définit l’organisation des secours et de l’inter
 
 Le préfet étant chargé d’établir le programme des exercices de sécurité civile, cet indicateur mesure le respect par le préfet de l’obligation réglementaire (décret n°2002-367 du 13 mars 2002 art. 7 transposant en droit français une directive européenne) d’organiser au moins une fois tous les trois ou cinq ans (en fonction du type d’installation) un exercice de sécurité civile.
 
-###### Indicateur n° 1 : Taux de plans de prévention des risques naturels (PPRN) approuvés.
-
 <!-- tableau id=p017-t715 pages=17 -->
-Indicateur n° 1 : Taux de plans de prévention des risques naturels (PPRN) approuvés.
+- **Titre** : Indicateur n° 1 : Taux de plans de prévention des risques naturels (PPRN) approuvés.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -536,7 +502,6 @@ Indicateur n° 1 : Taux de plans de prévention des risques naturels (PPRN) appr
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 18 -->
 
 ###### Précisions méthodologiques :
 
@@ -550,10 +515,8 @@ Cet indicateur est renseigné annuellement.
 
 Cet indicateur sera intégré dans INFOPREF au cours de l’année 2005. Sans recul sur sa valeur actuelle, il n’est pas possible de fixer à ce jour de valeur cible.
 
-###### Indicateur n° 2 : Taux d’ERP soumis à obligation de contrôle visités par la commission de sécurité.
-
 <!-- tableau id=p018-t214 pages=18 -->
-Indicateur n° 2 : Taux d’ERP soumis à obligation de contrôle visités par la commission de sécurité.
+- **Titre** : Indicateur n° 2 : Taux d’ERP soumis à obligation de contrôle visités par la commission de sécurité.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -578,10 +541,8 @@ Seules les visites périodiques de la commission de sécurité définies à l’
 
 Un zoom spécifique est fait sur les ERP de 1ère catégorie. Le nombre total d’ERP de première catégorie visités au cours de l’année s’élève à 2 962 (hors Paris).
 
-###### Indicateur n° 3 : Taux d’avis défavorables levés pour les ERP soumis à obligation de contrôle
-
 <!-- tableau id=p018-t586 pages=18 -->
-Indicateur n° 3 : Taux d’avis défavorables levés pour les ERP soumis à obligation de contrôle
+- **Titre** : Indicateur n° 3 : Taux d’avis défavorables levés pour les ERP soumis à obligation de contrôle
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -597,7 +558,6 @@ Précisions méthodologiques :
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 19 -->
 
 Cet indicateur permet de connaître la proportion d’avis défavorables levés dans l’année consécutivement à la réalisation de travaux de nature à remédier aux anomalies qui ont fondé les avis défavorables.
 
@@ -611,10 +571,8 @@ Un zoom spécifique est fait sur les ERP de 1ère catégorie.
 
 L’objectif final doit être la levée de tous les avis défavorables. Or, l’instruction de ces dossiers se traduit par l’énoncé de prescriptions dont la mise en œuvre fait souvent l’objet d’un échéancier négocié avec le maître d’ouvrage. Aussi, dès lors que la méthode de calcul est basée sur le nombre de dossiers « en stock » (auquel s’ajoutent les nouveaux dossiers de l’année), un objectif fixé à 100 % n’est pas opérationnel. Il convient donc d’être vigilant sur l’interprétation de cet indicateur, un résultat affiché de 50 % ne signifiant pas que seule la moitié des dossiers ferait l’objet d’un suivi ou qu’ils se concluraient par un arrêté de fermeture.
 
-###### Indicateur n° 4 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les installations soumises à PPI
-
 <!-- tableau id=p019-t297 pages=19 -->
-Indicateur n° 4 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les installations soumises à PPI
+- **Titre** : Indicateur n° 4 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les installations soumises à PPI
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,7 +610,6 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 20 -->
 
 - un sur le respect des délais de délivrance (proportion des préfectures qui délivrent dans les délais fixés les cartes grises) qui mesure l’efficacité des services et la rapidité de traitement des demandes.
 
@@ -668,10 +625,8 @@ Le second indicateur est décliné en quatre sous-indicateurs, correspondant aux
 
 Le délai de délivrance à respecter est défini par strate.
 
-###### Indicateur n° 1 : Nombre de délivrances indues évitées et d’annulations de titres signalées à l’administration centrale.
-
 <!-- tableau id=p020-t231 pages=20 -->
-Indicateur n° 1 : Nombre de délivrances indues évitées et d’annulations de titres signalées à l’administration centrale.
+- **Titre** : Indicateur n° 1 : Nombre de délivrances indues évitées et d’annulations de titres signalées à l’administration centrale.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -695,10 +650,8 @@ Sera également indiqué en commentaires le nombre de titres délivrés dans l�
 
 Cet indicateur sera intégré dans INFOPREF au cours de l’année 2005. Sans recul sur sa valeur actuelle, il n’est pas possible de fixer à ce jour de valeur cible. Il sera renseigné à compter du PLF 2007.
 
-###### Indicateur n° 2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
-
 <!-- tableau id=p020-t498 pages=20 -->
-Indicateur n° 2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
+- **Titre** : Indicateur n° 2 : Proportion de préfectures qui délivrent dans les délais fixés les cartes grises en temps réel
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -716,7 +669,6 @@ Sources des données : Préfectures / SDAT.
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 21 -->
 
 Administration territoriale. Toutefois, afin de disposer à un moment donné de chiffres nationaux, le nécessaire sera fait pour que les résultats de la capitale soient affichés dans le rapport annuel de performances du programme Administration territoriale.
 
@@ -750,10 +702,8 @@ Pour illustrer cet objectif, trois indicateurs ont été retenus :
 
 Aucun indicateur ne porte sur le rôle de conseil aux collectivités locales, cette mission étant par nature difficilement quantifiable.
 
-###### Indicateur n° 1 : Taux de contrôle des actes prioritaires reçus par la préfecture et les sous-préfectures.
-
 <!-- tableau id=p021-t548 pages=21 -->
-Indicateur n° 1 : Taux de contrôle des actes prioritaires reçus par la préfecture et les sous-préfectures.
+- **Titre** : Indicateur n° 1 : Taux de contrôle des actes prioritaires reçus par la préfecture et les sous-préfectures.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -777,7 +727,6 @@ Les actes comptabilisés sont : les actes de commande publique, les actes d’ur
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 22 -->
 
 Ces actes proviennent :
 
@@ -789,10 +738,8 @@ Ces actes proviennent :
 
 Cet indicateur sera intégré dans INFOPREF en fin d’année 2005. Sans recul sur sa valeur actuelle, il n’est pas possible de fixer de valeur intermédiaire à atteindre en 2006. Il sera renseigné à compter du PLF 2007.
 
-###### Indicateur n° 2 : Taux de déférés préfectoraux gagnés par le préfet.
-
 <!-- tableau id=p022-t216 pages=22 -->
-Indicateur n° 2 : Taux de déférés préfectoraux gagnés par le préfet.
+- **Titre** : Indicateur n° 2 : Taux de déférés préfectoraux gagnés par le préfet.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -809,10 +756,8 @@ Sont prises en compte toutes les décisions juridictionnelles rendues, qu’elle
 
 Cet indicateur est renseigné annuellement.
 
-###### Indicateur n° 3 : Taux de saisines de la chambre régionale des comptes jugées recevables.
-
 <!-- tableau id=p022-t396 pages=22 -->
-Indicateur n° 3 : Taux de saisines de la chambre régionale des comptes jugées recevables.
+- **Titre** : Indicateur n° 3 : Taux de saisines de la chambre régionale des comptes jugées recevables.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -842,7 +787,6 @@ La coordination des projets doit s’effectuer prioritairement avec le ministèr
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 23 -->
 
 ###### Un seul indicateur est retenu : le taux d’actes télétransmis par l’application ACTES. Il sera toutefois accompagné de deux autres indicateurs (renseignés en commentaires) pour lesquels aucune valeur-cible ne sera fixée :
 
@@ -850,10 +794,8 @@ La coordination des projets doit s’effectuer prioritairement avec le ministèr
 
 - la proportion de départements ayant signé une convention partenariale avec le comptable public.
 
-###### Indicateur n° 1 : Taux d’actes télétransmis par l’application ACTES
-
 <!-- tableau id=p023-t193 pages=23 -->
-Indicateur n° 1 : Taux d’actes télétransmis par l’application ACTES
+- **Titre** : Indicateur n° 1 : Taux d’actes télétransmis par l’application ACTES
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -875,10 +817,8 @@ L’objectif illustre la volonté du ministère de l’intérieur et de l’amé
 
 L’indicateur retenu est le rapport entre le coût de fonctionnement du service d’administration centrale chargé du pilotage et du contrôle et le coût global du programme (hors crédits d’intervention).
 
-###### Indicateur n° 1 : Coût de l’action soutien / total des crédits du programme (hors crédits d’intervention).
-
 <!-- tableau id=p023-t476 pages=23 -->
-Indicateur n° 1 : Coût de l’action soutien / total des crédits du programme (hors crédits d’intervention).
+- **Titre** : Indicateur n° 1 : Coût de l’action soutien / total des crédits du programme (hors crédits d’intervention).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -895,10 +835,8 @@ Cet indicateur rapporte le coût du service chargé de l’animation du réseau 
 
 L’affranchissement est un des postes de dépenses les plus importants du budget de fonctionnement des préfectures. La réduction du coût d’affranchissement revêt donc une importance majeure, au moment où les progrès de l’administration électronique sont susceptibles d’induire des économies réelles de fonctionnement des services. La dématérialisation et la télétransmission des actes administratifs devraient favoriser la réduction des coûts d’affranchissement.
 
-###### Indicateur n° 1 : Coût d’affranchissement par habitant.
-
 <!-- tableau id=p023-t706 pages=23 -->
-Indicateur n° 1 : Coût d’affranchissement par habitant.
+- **Titre** : Indicateur n° 1 : Coût d’affranchissement par habitant.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -909,7 +847,6 @@ Indicateur n° 1 : Coût d’affranchissement par habitant.
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 24 -->
 
 Sources des données : Préfectures / SDAT.
 
@@ -917,16 +854,13 @@ Le résultat national est une moyenne des ratios des départements (coût d’af
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 25 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p025-t240 pages=25 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -942,10 +876,8 @@ Le résultat national est une moyenne des ratios des départements (coût d’af
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p025-t499 pages=25 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -954,7 +886,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Personnels techniques |  | 5.115 | 5.115 | 0 | 178.409.410 |
 | Total |  | 30.570 | 30.384 | -186 | 1.267.864.976 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -965,7 +897,6 @@ Le programme « Administration territoriale » comprend 30 384 ETPT, dont 560 ha
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 26 -->
 
 La répartition des personnels administratifs et techniques entre les catégories A, B et C et les agents non titulaires (« divers ») est la suivante :
 
@@ -1015,7 +946,6 @@ Femme Homme
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 27 -->
 
 Pyramide des âges - Juin 2005 Agents techniques affectés en préfectures (hors hauts fonctionnaires et vacataires)
 
@@ -1083,7 +1013,6 @@ Prévisions de départs à la retraite (y compris CFA) des personnels des préfe
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 28 -->
 
 Après un pic en 2003 lié à la mise en œuvre de la réforme des retraites, le nombre de départs annuels est redescendu en dessous de 340. Il devrait recommencer à croître à partir de 2006, pour des raisons démographiques.
 
@@ -1131,14 +1060,11 @@ Cette enveloppe vise, notamment, à financer la mise en œuvre des réformes sta
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 29 -->
 
 Elle doit permettre l’engagement d’une première tranche du plan de requalification et de repyramidage prévu dans le plan de gestion pluriannuelle des ressources humaines (plan GPRH). Ce plan est présenté de façon détaillée dans le programme « Conduite et pilotage des politiques de l’intérieur ». Programmé sur la période 2006-2010, il s’articule avec les suppressions d’emplois prévues dans le cadre de la directive nationale d’orientation des préfectures. L’objectif poursuivi, pour l’année 2006, est la requalification de 616 postes au sein du programme « Administration territoriale ».
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p029-t227 pages=29 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1192,7 +1118,6 @@ Globalement, le cadre d'action des préfectures devrait peu varier entre 2005 et
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 30 -->
 
 Enfin, l’action 5, relative à l’animation du réseau, ne concerne que les personnels affectés à la sous-direction de l’administration territoriale en charge de l’animation du réseau des préfectures au regard de la performance et de l’exécution budgétaire.
 
@@ -1239,7 +1164,7 @@ L'investissement prévu est de 13,14 M€ entre 2005 et 2009 dont 7,38 M€ en A
 Des coûts de fonctionnement incluant la production des titres, le maintien en condition opérationnelle du produit seront à prévoir à partir de la mise en exploitation du système (leur évaluation n’est pas stabilisée).
 
 <!-- tableau id=p030-t585 pages=30 -->
-L’échéancier indicatif en AE /CP est le suivant (en M€) :
+- **Titre** : L’échéancier indicatif en AE /CP est le suivant (en M€) :
 
 | Titre 5 | 2005 › AE | 2005 › CP | 2006 › AE | 2006 › CP | 2007 › AE | 2007 › CP | 2008 › AE | 2008 › CP | 2009 › AE | 2009 › CP | Après 2009 › AE | Après 2009 › CP | Total › AE/CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1260,7 +1185,6 @@ Le calendrier prévisionnel de réalisation est le suivant :
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 31 -->
 
 Pour des raisons de sécurité, les États-Unis exigent, à partir d’octobre 2005, des passeports avec photographie numérisée. A compter d’octobre 2006, les États-Unis et l’Union européenne imposeront des passeports dotés d’une puce électronique (incluant la photographie du titulaire) ; enfin, en octobre 2008, la puce électronique des passeports devra contenir, outre la photographie du détenteur, ses empreintes digitales.
 
@@ -1311,16 +1235,13 @@ Les deux premiers blocs, relatifs aux dépenses de fonctionnement courant des pr
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 32 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Coordination de la sécurité des personnes et des biens
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p032-t201 pages=32 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1335,10 +1256,8 @@ Crédits demandés pour 2006
 | Action n° 02 : Garantie de l’identité et de la nationalité, délivrance de titres |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p032-t429 pages=32 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1366,7 +1285,6 @@ En ce qui concerne l’activité de production des titres réglementaires, l’i
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 33 -->
 
 - 13 315 736 cartes grises délivrées, pour un coût unitaire de 0,23 €, soit une dépense de 3 127 000 € ;
 
@@ -1396,10 +1314,8 @@ Le volume des crédits correspondant est de 73,580 M€ en autorisations d’eng
 
 ##### Action n° 03 : Contrôle de légalité et conseil aux collectivités territoriales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p033-t568 pages=33 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1415,14 +1331,11 @@ Les crédits de fonctionnement de l’action 3, soit 36,2 M€ en autorisations 
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 34 -->
 
 ##### Action n° 04 : Pilotage territorial des politiques gouvernementales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p034-t147 pages=34 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1437,10 +1350,8 @@ Crédits demandés pour 2006
 | Action n° 05 : Animation du réseau des préfectures |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p034-t374 pages=34 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1468,7 +1379,6 @@ Les applications nationales sont l’infocentre territorial (INFOPREF) et l’ou
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 35 -->
 
 Enfin, sont imputés aussi sur cette action les crédits concernant une application de gestion du fichier départemental des établissements recevant du public (0,080 M€) ainsi qu’un logiciel de gestion des crises intitulé SYNERGI (0,013 M€).
 
@@ -1481,7 +1391,7 @@ Les crédits d’investissement de l’action 5 (65,7 M€ en autorisations d’
 L’action 5 relative à l’animation de réseau porte la totalité des crédits affectés au programme national d’équipement (PNE) immobilier des préfectures. En 2006, ce programme représente 59,325 M€ en autorisations d’engagement, dont 13,500 M€ de couverture des opérations déjà lancées, et 52,500 M€ en crédits de paiement.
 
 <!-- tableau id=p035-t320 pages=35 -->
-La ventilation de ces crédits par finalité est retracée dans le tableau ci-dessous :
+- **Titre** : La ventilation de ces crédits par finalité est retracée dans le tableau ci-dessous :
 
 |  | Prévision d’exécution 2005 › Ratio en AE | Prévision d’exécution 2005 › Ratio en CP | Prévision d’exécution 2005 › AE 2005 En K€ | Prévision d’exécution 2005 › CP 2005 En K€ | PLF 2006 › Ratio en AE | PLF 2006 › Ratio en CP | PLF 2006 › AE 2006 En K€ (y compris AE de couverture) | PLF 2006 › CP 2006 En K€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1514,14 +1424,13 @@ Les dépenses d’informatique prévues au PLF 2006 en titre 5 sur l’action d�
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 36 -->
 
 ###### PRINCIPALE MESURE DE L’ANNÉE
 
 La principale mesure concerne l’investissement immobilier avec l’inscription de 14,175 M€ d’autorisations d’engagement et de 7,5 M€ de crédits de paiement supplémentaires par rapport à 2005 (hors couverture des engagements passés).
 
 <!-- tableau id=p036-t135 pages=36 -->
-Programme national d’équipement  (titre 5) (en millions d’euros)
+- **Titre** : Programme national d’équipement  (titre 5) (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -1530,10 +1439,8 @@ Programme national d’équipement  (titre 5) (en millions d’euros)
 | dont crédits de paiement au titre des engagements nouveaux | 39,000 |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p036-t268 pages=36 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1541,12 +1448,11 @@ Programme national d’équipement  (titre 5) (en millions d’euros)
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 58.403.400 |  | 35.605.001 | 22.798.399 |
 |  | Total pour le programme | 1.798.782.270 |  | 1.586.615.255 | 212.167.015 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 37 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1610,12 +1516,9 @@ L’INTÉRIEUR
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 38 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p038-t106 pages=38 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1665,7 +1568,6 @@ Ces fonctions de soutien portées par le programme « Police nationale » relèv
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 108 : Administration territoriale -->
-<!-- pied-page: 39 -->
 
 ###### RÉSULTATS DE LA COMPTABILITÉ D’ANALYSE DES COÛTS
 
@@ -1673,7 +1575,6 @@ Après application du schéma et des règles de déversement analytique du progr
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 41 -->
 
 # Programme 232 :
 
@@ -1681,16 +1582,13 @@ Après application du schéma et des règles de déversement analytique du progr
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 42 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p042-t244 pages=42 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1702,10 +1600,8 @@ Autorisations d’engagement
 | Totaux |  | 58.003.944 | 17.922.382 | 600.000 | 76.989.058 | 153.515.384 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p042-t421 pages=42 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1719,14 +1615,11 @@ Crédits de paiement
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 43 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p043-t174 pages=43 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,10 +1631,8 @@ Autorisations d’engagement
 | Totaux | 60.462.677 | 31.628.416 | 500.000 | 81.329.058 | 173.920.151 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p043-t351 pages=43 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1755,12 +1646,9 @@ Crédits de paiement
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 44 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p044-t131 pages=44 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1782,14 +1670,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 45 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p045-t222 pages=45 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1815,7 +1700,6 @@ Action n°05 (1,59%)
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 46 -->
 
 ### Présentation du programme
 
@@ -1861,7 +1745,6 @@ Il revient à compter de cette date au ministre de l’intérieur de reconduire 
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 47 -->
 
 rattachement des parlementaires au cours de l’année passée.
 
@@ -1878,10 +1761,8 @@ La publication du décret peut avoir lieu dès que les crédits relatifs à l’
 
 Un indicateur a été retenu :  Le délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique à compter de la publication de la loi de finances au Journal officiel.
 
-###### Indicateur n° 1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances.
-
 <!-- tableau id=p047-t361 pages=47 -->
-Indicateur n° 1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances.
+- **Titre** : Indicateur n° 1 : Délai d’envoi au Premier ministre du projet de décret portant répartition de l’aide publique, à compter de la publication de la loi de finances.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1920,7 +1801,6 @@ L’organisation des élections associe un grand nombre d’acteurs, sous l’au
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 48 -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -1934,10 +1814,8 @@ L’organisation des élections au meilleur coût suppose d’une part une maît
 
 L’indicateur retenu est le coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
-###### Indicateur n° 1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
-
 <!-- tableau id=p048-t361 pages=48 -->
-Indicateur n° 1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
+- **Titre** : Indicateur n° 1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1965,7 +1843,6 @@ Créée par la loi n° 90-55 du 15 janvier 1990 relative à la limitation des d�
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 49 -->
 
 - Contrôler les comptes de campagne des candidats aux élections dont les scrutins sont soumis à cette législation (circonscription de plus de 9.000 habitants hormis les élections présidentielles et sénatoriales), arrêter le montant du remboursement des dépenses de campagne par l’État, ordonner pour tout dépassement du plafond des dépenses le versement à l’État d’une somme équivalente à ce dépassement et enfin, saisir le cas échéant le juge de l’élection (tribunal administratif, Conseil d’État ou Conseil constitutionnel) de tout rejet, non dépôt ou arrivée tardive de compte, afin de prononcer l’inéligibilité du candidat ou la démission d’office de l’élu ;
 
@@ -1983,10 +1860,8 @@ Deux causes ont été sélectionnées : le non respect du délai de dépôt (à 
 
 NB. : Depuis l’ordonnance du 8 décembre 2003, le visa de l’expert comptable n’est plus obligatoire pour les comptes à zéro recette - zéro dépense. Il est remplacé par une attestation sur l’honneur du mandataire financier. Pour des raisons de comparabilité, l’absence d’attestation est à assimiler à l’absence de visa de l’expert comptable.
 
-###### Indicateur n° 1 : Pourcentage des comptes rejetés l’ayant été pour des causes substantielles mais purement matérielles.
-
 <!-- tableau id=p049-t527 pages=49 -->
-Indicateur n° 1 : Pourcentage des comptes rejetés l’ayant été pour des causes substantielles mais purement matérielles.
+- **Titre** : Indicateur n° 1 : Pourcentage des comptes rejetés l’ayant été pour des causes substantielles mais purement matérielles.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2003,7 +1878,6 @@ Source des données : état statistique annuel interne des décisions et des mot
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 50 -->
 
 ###### Objectif n° 4 (du point de vue du citoyen) : Réduire les délais de publication après analyse des éléments d’information sur le respect des obligations légales faites, en matière comptable, aux partis et groupements politiques.
 
@@ -2013,10 +1887,8 @@ L’objectif de la commission est de profiter des années 2005 et 2006, sans scr
 
 Les réflexions seront menées dans trois directions : premièrement, le développement d’une analyse critique de l’application pratique de la législation actuelle, deuxièmement le renforcement du dialogue avec l’ordre des commissaires aux comptes et avec les trésoriers des principaux partis politiques pour une présentation plus claire, plus homogène et plus explicite des données chiffrées produites dans les comptes et troisièmement, une amélioration des procédures internes à la commission et de l’utilisation de l’informatique, permettant d’accélérer la publication des documents au Journal officiel, assortie de notes d’observations ponctuelles ou globales et si possible d’analyses statistiques significatives, à partir des informations recueillies dans les comptes.
 
-###### Indicateur n° 1 : Délai de traitement des comptes.
-
 <!-- tableau id=p050-t307 pages=50 -->
-Indicateur n° 1 : Délai de traitement des comptes.
+- **Titre** : Indicateur n° 1 : Délai de traitement des comptes.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2045,7 +1917,6 @@ L’approbation du Gouvernement français à la désignation des évêques consi
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 51 -->
 
 Cette action rassemble les activités liées au respect de la réglementation relative aux associations et aux établissements reconnus d’utilité publique et les activités de soutien du programme.
 
@@ -2080,10 +1951,8 @@ C’est pourquoi il convient de l’accélérer en fixant à six mois maximum le
 
 Ce délai est de nature à concilier l’exigence de qualité et le souci d’amélioration du service rendu par l’administration aux usagers.
 
-###### Indicateur n° 1 : Taux de demandes traitées en moins de six mois.
-
 <!-- tableau id=p051-t524 pages=51 -->
-Indicateur n° 1 : Taux de demandes traitées en moins de six mois.
+- **Titre** : Indicateur n° 1 : Taux de demandes traitées en moins de six mois.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2096,16 +1965,13 @@ Source des données : ministère de l’intérieur et de l’aménagement du ter
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 52 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p052-t240 pages=52 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2121,10 +1987,8 @@ Source des données : ministère de l’intérieur et de l’aménagement du ter
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p052-t483 pages=52 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2134,7 +1998,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Personnels des cultes |  |  | 1.429 | 1.429 | 0 | 52.855.536 |
 |  | Total |  | 1.495 | 1.495 | 0 | 56.453.944 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -2145,7 +2009,6 @@ Les effets de structure (pyramides des âges en administration centrale, hypoth�
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 53 -->
 
 Le programme comprend 1 495 ETPT, dont 1 429 ministres des cultes exerçant dans les départements d’Alsace et de Moselle. Cette catégorie d’emplois très spécifique, concentrée uniquement sur le programme « Vie politique, cultuelle et associative », représente près de 96 % des effectifs de ce programme.
 
@@ -2187,12 +2050,9 @@ Les personnels administratifs et techniques, soit 65 ETPT, bénéficient des ré
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 54 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p054-t122 pages=54 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -2208,10 +2068,8 @@ Effectifs et activité des services
 
 ##### Action n° 01 : Financement des partis
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p054-t358 pages=54 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2243,7 +2101,6 @@ Les règles de répartition
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 55 -->
 
 La répartition de cette première fraction de l'aide publique entre les partis bénéficiaires s'effectue proportionnellement au nombre des suffrages obtenus au premier tour des élections législatives de référence par les candidats s’y rattachant.
 
@@ -2275,10 +2132,8 @@ C’est la raison pour laquelle en 2006, l’inscription demandée est de 73 479
 
 ##### Action n° 02 : Organisation des élections
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p055-t633 pages=55 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2292,12 +2147,11 @@ Cette action ne compte pas d’effectifs, la masse salariale du programme, hors 
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 56 -->
 
 1 550 000 € sont néanmoins inscrits sur le titre 2 dans cette action. Il s’agit du montant prévisionnel des indemnités versées dans le cadre de la préparation et du déroulement des opérations électorales. En l’absence d’élection générale en 2006, le montant inscrit est particulièrement faible. Pour mémoire, le montant de la dépense exécuté en 2004 à ce titre était de près de 63 M€.
 
 <!-- tableau id=p056-t144 pages=56 -->
-La somme de 1 550 000 € se décompose comme suit :
+- **Titre** : La somme de 1 550 000 € se décompose comme suit :
 
 |  |  | AE | CP |
 | --- | --- | --- | --- |
@@ -2318,7 +2172,6 @@ Les dépenses de fonctionnement concernent également les élections partielles 
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 57 -->
 
 <!-- tableau id=p057-t078 pages=57 -->
 | Elections partielles |  | Titre 3 › CP |
@@ -2364,14 +2217,11 @@ Les investissements concernent uniquement, au titre des dépenses communes, l’
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 58 -->
 
 ##### Action n° 03 : Commission nationale des comptes de campagne et des financements politiques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p058-t147 pages=58 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2403,10 +2253,8 @@ Les autorisations d’engagement sont chiffrées à 1 468 190 €.
 
 ##### Action n° 04 : Cultes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p058-t580 pages=58 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2426,7 +2274,6 @@ Le principe de la rémunération des ministres des cultes par l'Etat résulte de
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 59 -->
 
 - article organique 7 du culte protestant de la loi du 18 germinal an 10 ;
 
@@ -2452,10 +2299,8 @@ Les crédits d’investissement immobilier de l’action cultes s’élèvent à
 
 ##### Action n° 05 : Vie associative et soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p059-t514 pages=59 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2469,7 +2314,6 @@ Les effectifs inscrits sur l’action « vie associative et soutien » (33,48 ET
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 60 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2487,10 +2331,8 @@ Les principales échéances sont les suivantes :
 
 - décembre 2006 : déploiement dans 50 départements (environ 200 sites).
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p060-t404 pages=60 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2498,12 +2340,11 @@ Les principales échéances sont les suivantes :
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 153.515.384 |  | 151.315.384 | 2.200.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 61 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2563,12 +2404,9 @@ L’INTÉRIEUR
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 62 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p062-t106 pages=62 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2624,7 +2462,6 @@ Le programme « Vie politique, cultuelle et associative » ne bénéficie d’au
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 232 : Vie politique, cultuelle et associative -->
-<!-- pied-page: 63 -->
 
 ###### Reversements de l’action de soutien du programme « Police nationale »
 
@@ -2636,7 +2473,6 @@ Après application du schéma et des règles de déversement analytique du progr
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 65 -->
 
 # Programme 216 :
 
@@ -2644,16 +2480,13 @@ Après application du schéma et des règles de déversement analytique du progr
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 66 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p066-t244 pages=66 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,10 +2500,8 @@ Autorisations d’engagement
 | Totaux |  | 223.684.522 | 401.806.863 | 36.874.000 | 660.071 | 663.025.456 | 2.344.868 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p066-t456 pages=66 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2686,14 +2517,11 @@ Crédits de paiement
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 67 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p067-t174 pages=67 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2707,10 +2535,8 @@ Autorisations d’engagement
 | Totaux | 257.943.763 | 217.176.681 | 26.517.000 | 907.071 | 502.544.515 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p067-t385 pages=67 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2726,12 +2552,9 @@ Crédits de paiement
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 68 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p068-t131 pages=68 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,14 +2579,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 69 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p069-t222 pages=69 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2795,7 +2615,6 @@ Action n°07 (2,70%)
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 70 -->
 
 ### Présentation du programme
 
@@ -2829,7 +2648,6 @@ Elle comprend la direction des systèmes d’information et de communication et 
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 71 -->
 
 ##### Action n° 04 : Fonction soutien de gestion des ressources humaines
 
@@ -2875,7 +2693,6 @@ L’action est déclinée en :
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 72 -->
 
 - une activité contentieuse qui comprend les dépenses faisant suite à une décision de justice. Il s’agit quasi-exclusivement de contentieux administratif ;
 
@@ -2919,12 +2736,9 @@ L’indicateur associé à cet objectif est le ratio «coût du programme CPPI /
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 73 -->
-
-###### Indicateur n° 1 : Coût du programme / budget du ministère (hors crédits d’intervention).
 
 <!-- tableau id=p073-t097 pages=73 -->
-Indicateur n° 1 : Coût du programme / budget du ministère (hors crédits d’intervention).
+- **Titre** : Indicateur n° 1 : Coût du programme / budget du ministère (hors crédits d’intervention).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2953,10 +2767,8 @@ Un indicateur est associé à cet objectif : le pourcentage de travaux de l’IG
 
 Cet indicateur vise à mesurer l’impact à moyen terme (6 mois) des travaux réalisés par l’IGA, au-delà de leur appréciation immédiate. Il est renseigné sur la base d’un questionnaire rempli par les chefs de mission en liaison avec le commanditaire permettant de rendre compte des suites données aux rapports selon leur typologie (missions permanentes, missions de contrôle, missions d’évaluation et de conseil).
 
-###### Indicateur n° 1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois.
-
 <!-- tableau id=p073-t456 pages=73 -->
-Indicateur n° 1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois.
+- **Titre** : Indicateur n° 1 : Pourcentage de travaux de l’IGA n’ayant pas donné lieu à des suites dans un délai de 6 mois.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2980,7 +2792,6 @@ Trois indicateurs illustrent la réalisation de cet objectif :
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 74 -->
 
 ###### Indicateur n°1 : Respect des échéances de livraison des études et des applications
 
@@ -3004,10 +2815,8 @@ L’indicateur s’appuie sur la disponibilité d’un panel d’applications tr
 
 La valeur moyenne de disponibilité calculée sur l’année 2003 est de 99,6 % ce qui représente moins de 3 heures d’arrêt par mois. Ce taux est calculé à la sortie de la plate-forme et ne prend pas en compte les interruptions de service programmées pour traitements exceptionnels ou les mises à niveau des applications dont la fréquence et la durée échappent totalement à l’exploitation.
 
-###### Indicateur n° 1 : Respect des échéances de livraison des études et des applications.
-
 <!-- tableau id=p074-t536 pages=74 -->
-Indicateur n° 1 : Respect des échéances de livraison des études et des applications.
+- **Titre** : Indicateur n° 1 : Respect des échéances de livraison des études et des applications.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3020,10 +2829,8 @@ Précisions méthodologiques :
 
 ###### Dénominateur : nombre total d’échéances livrées dans l’année
 
-###### Indicateur n° 2 : Disponibilité du réseau général de transport (RGT).
-
 <!-- tableau id=p074-t698 pages=74 -->
-Indicateur n° 2 : Disponibilité du réseau général de transport (RGT).
+- **Titre** : Indicateur n° 2 : Disponibilité du réseau général de transport (RGT).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3032,12 +2839,9 @@ Indicateur n° 2 : Disponibilité du réseau général de transport (RGT).
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 75 -->
-
-###### Indicateur n° 3 : Disponibilité des applications
 
 <!-- tableau id=p075-t097 pages=75 -->
-Indicateur n° 3 : Disponibilité des applications
+- **Titre** : Indicateur n° 3 : Disponibilité des applications
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3078,12 +2882,9 @@ Cet indicateur mesure la capacité de la DRH à former chaque agent nouvellement
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 76 -->
-
-###### Indicateur n° 1 : Taux de satisfaction de la demande en personnel exprimée par les autorités d’emploi pour l’exécution de leur schéma d’emplois.
 
 <!-- tableau id=p076-t107 pages=76 -->
-Indicateur n° 1 : Taux de satisfaction de la demande en personnel exprimée par les autorités d’emploi pour l’exécution de leur schéma d’emplois.
+- **Titre** : Indicateur n° 1 : Taux de satisfaction de la demande en personnel exprimée par les autorités d’emploi pour l’exécution de leur schéma d’emplois.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3098,10 +2899,8 @@ Dénominateur : nombre total d’autorités d’emploi.
 
 ###### Sources des données : DRH.
 
-###### Indicateur n° 2 : Taux de réalisation des demandes de mobilité des agents.
-
 <!-- tableau id=p076-t264 pages=76 -->
-Indicateur n° 2 : Taux de réalisation des demandes de mobilité des agents.
+- **Titre** : Indicateur n° 2 : Taux de réalisation des demandes de mobilité des agents.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3116,10 +2915,8 @@ Dénominateur : nombre de mouvements demandés.
 
 ###### Sources des données : DRH.
 
-###### Indicateur n° 3 : Taux de couverture des besoins de formation à la prise de poste.
-
 <!-- tableau id=p076-t409 pages=76 -->
-Indicateur n° 3 : Taux de couverture des besoins de formation à la prise de poste.
+- **Titre** : Indicateur n° 3 : Taux de couverture des besoins de formation à la prise de poste.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3144,12 +2941,9 @@ L’indicateur n° 2 (taux de livraisons ne dépassant pas le budget prévu ) re
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 77 -->
-
-###### Indicateur n° 1 : Taux de livraisons hors délais.
 
 <!-- tableau id=p077-t097 pages=77 -->
-Indicateur n° 1 : Taux de livraisons hors délais.
+- **Titre** : Indicateur n° 1 : Taux de livraisons hors délais.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3164,10 +2958,8 @@ Le délai prévu est formalisé dans  le contrat passé entre la direction d'inv
 
 L’indicateur rapporte le nombre de livraisons effectuées dans les délais, dans l’année, au nombre total de livraisons effectuées dans l’année, pondérées par le coût définitif des projets.
 
-###### Indicateur n° 2 : Taux de livraisons ne dépassant pas le budget prévu .
-
 <!-- tableau id=p077-t253 pages=77 -->
-Indicateur n° 2 : Taux de livraisons ne dépassant pas le budget prévu .
+- **Titre** : Indicateur n° 2 : Taux de livraisons ne dépassant pas le budget prévu .
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3188,10 +2980,8 @@ L’indicateur rapporte le nombre de livraisons effectuées dans l’année et r
 
 Source des données : Sous-direction des affaires immobilières.
 
-###### Indicateur n° 3 : Coût de la construction au m²
-
 <!-- tableau id=p077-t507 pages=77 -->
-Indicateur n° 3 : Coût de la construction au m²
+- **Titre** : Indicateur n° 3 : Coût de la construction au m²
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3201,7 +2991,6 @@ Indicateur n° 3 : Coût de la construction au m²
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 78 -->
 
 *ces chiffres tiennent compte d’un phasage des opérations pour les préfectures de Lille et d’Avignon dans lesquelles les études ont été intégralement réalisées en première phase.
 
@@ -3225,10 +3014,8 @@ nombre de règlement amiable des dossiers rapporté au nombre de dossiers trait�
 
 délai moyen d’exécution d’une décision de justice, l’intérêt premier de la mise en œuvre de cet indicateur étant la limitation des dépenses relatives au règlement d’intérêts moratoires.
 
-###### Indicateur n° 1 : Délai moyen de traitement des dossiers.
-
 <!-- tableau id=p078-t462 pages=78 -->
-Indicateur n° 1 : Délai moyen de traitement des dossiers.
+- **Titre** : Indicateur n° 1 : Délai moyen de traitement des dossiers.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3245,10 +3032,8 @@ Il permet d’apprécier l’évolution de l’activité et la réponse apporté
 
 ###### Sources des données : DLPAJ, préfectures et SGAP
 
-###### Indicateur n° 2 : Taux de règlement amiable.
-
 <!-- tableau id=p078-t652 pages=78 -->
-Indicateur n° 2 : Taux de règlement amiable.
+- **Titre** : Indicateur n° 2 : Taux de règlement amiable.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3262,16 +3047,13 @@ Il mesure la part des règlements amiables intervenus en nombre de dossiers sur 
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 79 -->
 
 Cet indicateur est en cours de construction : les premières données, relatives à l’année 2005 (comparaison 2004/2005) seront disponibles dans le PAP annexé au PLF 2007.
 
 ###### Sources des données : DLPAJ, préfectures et SGAP
 
-###### Indicateur n° 3 : Délai moyen d’exécution d’une décision de justice.
-
 <!-- tableau id=p079-t165 pages=79 -->
-Indicateur n° 3 : Délai moyen d’exécution d’une décision de justice.
+- **Titre** : Indicateur n° 3 : Délai moyen d’exécution d’une décision de justice.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3296,10 +3078,8 @@ Cet objectif correspond à la volonté de mettre à disposition des différents 
 
 Cet objectif est représenté par un indicateur qui mesure la capacité de la DLPAJ à répondre aux demandes en matière de libertés publiques : « taux de réponse aux différents services du MIAT en matière de libertés publiques ».
 
-###### Indicateur n° 1 : Taux de réponse aux différents services du MIAT en matière de libertés publiques.
-
 <!-- tableau id=p079-t518 pages=79 -->
-Indicateur n° 1 : Taux de réponse aux différents services du MIAT en matière de libertés publiques.
+- **Titre** : Indicateur n° 1 : Taux de réponse aux différents services du MIAT en matière de libertés publiques.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3318,16 +3098,13 @@ Si en l'absence de recul sur la valeur actuelle de l'indicateur, il n'est pas po
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 80 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p080-t240 pages=80 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3345,10 +3122,8 @@ Si en l'absence de recul sur la valeur actuelle de l'indicateur, il n'est pas po
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p080-t516 pages=80 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3361,12 +3136,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Adjoints de sécurité (police nationale) |  |  | 4 | 4 |  | 0 |  | 117.445 |
 |  | Total |  | 3.681 | 3.638 |  | -43 |  | 219.476.931 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 81 -->
 
 ##### Éléments sur les effets de structure
 
@@ -3381,7 +3155,7 @@ Remarque méthodologique : les données générales qui suivent (ventilation par
 ###### Effets de structure communs aux corps administratifs et techniques hors police de l’administration centrale
 
 <!-- tableau id=p081-t356 pages=81 -->
-La ventilation des personnels administratifs et techniques par catégorie statutaire est la suivante pour l’ensemble de l’administration centrale :
+- **Titre** : La ventilation des personnels administratifs et techniques par catégorie statutaire est la suivante pour l’ensemble de l’administration centrale :
 
 |  | Personnels administratifs | Personnels techniques |
 | --- | --- | --- |
@@ -3407,7 +3181,6 @@ Femme Homme
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 82 -->
 
 Pyramide des âges - Juin 2005
 
@@ -3492,7 +3265,6 @@ La catégorie des hauts fonctionnaires enregistre une centaine de sorties par an
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 83 -->
 
 Parmi les personnels administratifs, 38 sorties ne donneront pas lieu à remplacement :
 
@@ -3542,7 +3314,6 @@ Par ailleurs, les personnels sous statut de policier bénéficieront de la mise 
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 84 -->
 
 ###### Éléments de cadrage de la politique de ressources humaines du secrétariat général du MIAT
 
@@ -3572,12 +3343,9 @@ La réforme de la filière des services techniques du matériel (STM), qui entre
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 85 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p085-t122 pages=85 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -3592,7 +3360,7 @@ Effectifs et activité des services
 <!-- /tableau -->
 
 <!-- tableau id=p085-t313 pages=85 -->
-Le programme CPPI comprend 3 638 ETPT, répartis comme indiqué dans le tableau entre les actions. L’action « Conseil juridique et traitement du contentieux » ne comporte aucun ETPT.
+- **Titre** : Le programme CPPI comprend 3 638 ETPT, répartis comme indiqué dans le tableau entre les actions. L’action « Conseil juridique et traitement du contentieux » ne comporte aucun ETPT.
 
 | Autres éléments |
 | --- |
@@ -3622,16 +3390,13 @@ Dans le cadre du projet de loi de finances, un montant de 162,760 M€ est ouver
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 86 -->
 
 ### Justification par action
 
 ##### Action n° 01 : État-major
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p086-t201 pages=86 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3681,7 +3446,6 @@ A eux trois, ces blocs de dépenses rendent compte de l’utilisation de 88% des
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 87 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -3689,10 +3453,8 @@ Les crédits d’intervention ouverts sur l’action « Etat-major » couvrent d
 
 ##### Action n° 02 : Expertise, audit, prévision, études
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p087-t216 pages=87 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3728,14 +3490,11 @@ Les crédits d’investissement inscrits sur l’action 2 « Expertise, audit, p
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 88 -->
 
 ##### Action n° 03 : Système d’information et de communication
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p088-t147 pages=88 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3760,7 +3519,7 @@ Le coût moyen par agent s’établit à 1 972 €. L’importance des déplacem
 ##### DÉPENSES D’INFORMATIQUE (Y COMPRIS INVESTISSEMENT)
 
 <!-- tableau id=p088-t553 pages=88 -->
-Ces dépenses sont présentées par briques techniques cohérentes dans le tableau suivant.
+- **Titre** : Ces dépenses sont présentées par briques techniques cohérentes dans le tableau suivant.
 
 |  | Titre 3 › AE | Titre 3 › CP | Titre 5 › AE | Titre 5 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3777,7 +3536,6 @@ Ces dépenses sont présentées par briques techniques cohérentes dans le table
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 89 -->
 
 *Les autorisations d’engagement dites « de couverture » sont des ouvertures d’AE répondant à deux logiques : en titre 3, il s’agit d’AE destinées à assurer la couverture pluriannuelle des engagements nouveaux que le ministère contractera en 2006 ; en titre 5, il s’agit de la conversion en AE du montant prévisionnel au 31/12/05 des autorisations de programme affectées mais non engagées sur le chapitre informatique 57-60 de l’ordonnance de 1959.
 
@@ -3805,10 +3563,8 @@ Enfin, la brique « pilotage, outils communs et soutien » regroupe des projets 
 
 ##### Action n° 04 : Fonction soutien de gestion des ressources humaines
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p089-t586 pages=89 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3828,7 +3584,6 @@ L’action 4 « Fonction soutien de gestion des ressources humaines » comprend 
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 90 -->
 
 - du réseau territorial de la sous-direction de l’action sociale de la DRH (263 ETPT).
 
@@ -3852,10 +3607,8 @@ Pour les secondes (26 689 201 € en AE et CP), la DRH est dotée d’une compé
 
 L’action est également dotée de 1 260 934 € en AE et en CP pour le fonctionnement courant de la direction des ressources humaines et de la sous-direction du corps préfectoral et des administrateurs civils de la direction de la modernisation et de l’action territoriale (539 934 €), ainsi que du service des rapatriés (89 000 €), positionné par convention sur cette action. Le complément est destiné au financement des frais de changement de résidence et de congés bonifiés (632 000 €).
 
-###### Dépenses de formation
-
 <!-- tableau id=p090-t436 pages=90 -->
-Dépenses de formation
+- **Titre** : Dépenses de formation
 
 |  | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Observations | Prévision d’exécution (3) = (1) x (2) › AE | Prévision d’exécution (3) = (1) x (2) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3884,12 +3637,9 @@ En 2006, deux tiers des crédits de formation seront consacrés au plan pluriann
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 91 -->
-
-###### Dépenses d’action sociale
 
 <!-- tableau id=p091-t124 pages=91 -->
-Dépenses d’action sociale
+- **Titre** : Dépenses d’action sociale
 
 |  | Inducteur de coût | Nombre | Coût unitaire | Titre 3 › AE | Titre 3 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -3927,7 +3677,6 @@ Les crédits d’investissement de l’action 4, soit 2 000 000 € en autorisat
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 92 -->
 
 <!-- tableau id=p092-t078 pages=92 -->
 |  |  | PLF2006 | PLF2006 |
@@ -3955,10 +3704,8 @@ Les principales opérations pour 2006 sont :
 
 ##### Action n° 05 : Affaires financières et immobilières
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p092-t462 pages=92 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3980,7 +3727,6 @@ L’action est dotée de 37 148 784 € en CP, dont 35 351 454 € destinés à 
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 93 -->
 
 \1. location du site du pôle renseignement en 2006 : 10 000 000 € ;
 
@@ -3995,7 +3741,7 @@ Sur le solde, soit 1 797 330 € de CP, 430 450 € correspondent aux crédits d
 ##### DÉPENSES D’IMMOBILIER
 
 <!-- tableau id=p093-t311 pages=93 -->
-La ventilation des crédits 2006 d’immobilier de l’administration centrale par finalité est retracée dans le tableau ci-dessous :
+- **Titre** : La ventilation des crédits 2006 d’immobilier de l’administration centrale par finalité est retracée dans le tableau ci-dessous :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4020,10 +3766,8 @@ Au-delà de cette typologie des opérations, le programme des travaux pour l'ann
 
 ##### Action n° 06 : Conseil juridique et traitement du contentieux
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p093-t671 pages=93 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4033,7 +3777,6 @@ Crédits demandés pour 2006
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 94 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -4085,7 +3828,6 @@ La protection des fonctionnaires est une obligation légale et statutaire prévu
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 95 -->
 
 - Règlement des frais d’huissiers exposés par les fonctionnaires ou leurs avocats au cours des procédures judiciaires : frais de citations à comparaître, de significations d’actes, frais de constats effectués pour servir de preuve devant le juge.
 
@@ -4101,10 +3843,8 @@ La protection des fonctionnaires est une obligation légale et statutaire prévu
 
 ##### Action n° 07 : Libertés publiques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p095-t345 pages=95 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4121,7 +3861,7 @@ Sont intégrés dans cette action les agents de la direction des libertés publi
 ##### DÉPENSES DE FONCTIONNEMENT
 
 <!-- tableau id=p095-t593 pages=95 -->
-Les crédits de fonctionnement de l’action 7 « Libertés publiques » se décomposent comme suit :
+- **Titre** : Les crédits de fonctionnement de l’action 7 « Libertés publiques » se décomposent comme suit :
 
 |  | I d t d ût n uceur e co | N b om re | C ût it i o un are | Titre 3 › AE | Titre 3 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -4135,7 +3875,6 @@ Les crédits de fonctionnement de l’action 7 « Libertés publiques » se déc
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 96 -->
 
 Le budget de la cellule "immatriculation des cyclomoteurs" 2005 a été estimé sur la base d'un volume d'environ 200 000 titres pour l'année 2005. Le budget prévisionnel 2006 prévoit une forte montée en puissance des immatriculations de cyclomoteurs (+68%) en raison notamment de l'évolution concernant les cyclomoteurs d'occasion, dont l'immatriculation va considérablement impacter le volume global des titres.
 
@@ -4143,10 +3882,8 @@ Ce budget tient aussi compte du nombre croissant des rééditions de titres. Cel
 
 Enfin, les crédits de fonctionnement courant de la direction des libertés publiques et des affaires juridiques se montent à 412 480 €, soit un coût moyen par agent de 1 265 €.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p096-t272 pages=96 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4154,21 +3891,18 @@ Enfin, les crédits de fonctionnement courant de la direction des libertés publ
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 13.616.000 |  | 11.974.027 | 1.641.973 |
 |  | Total pour le programme | 676.641.456 |  | 475.343.108 | 201.298.348 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 97 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p097-t241 pages=97 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4177,10 +3911,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 4.450.547 | 4.450.547 | 5.350.951 | 5.350.951 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p097-t419 pages=97 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -4209,7 +3941,6 @@ participer à l’élaboration de normes et de modèles ;
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 98 -->
 
 alerter les autorités publiques responsables sur l’émergence et les conséquences de tout phénomène susceptible d’influer sur la gestion publique ou privée de la sécurité ;
 
@@ -4258,7 +3989,9 @@ Le transfert vers l’établissement de 15 équivalents temps plein travaillés 
 
 #### Budget prévisionnel de l’opérateur (2005)
 
-<!-- tableau id=p098-t710 pages=98 unite="(en euros)" -->
+<!-- tableau id=p098-t710 pages=98 -->
+- **Unité** : (en euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel de l’opérateur (2005)
@@ -4270,14 +4003,14 @@ Budget prévisionnel de l’opérateur (2005)
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 99 -->
 
 Commentaires : Les indications (en ressources et en dépenses) sont issues du budget primitif de l’établissement adopté le 21 février 2005. Aucune décision modificative n’a été adoptée à ce jour.
 
 Les ressources propres proviennent des inscriptions aux cessions et de la vente de publications.
 
-<!-- tableau id=p099-t178 pages=99 unite="(en euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p099-t178 pages=99 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -4286,10 +4019,8 @@ Dépenses de l’opérateur
 
 Commentaires : La différence entre ressources et dépenses (209 922 €) correspond à l’objectif décidé par l’établissement de constituer un fonds de roulement.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p099-t346 pages=99 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -4302,7 +4033,6 @@ Commentaires : En 2005, 60 ETPT sont dans le plafond d’emplois du ministère d
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 100 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4432,12 +4162,9 @@ POLICE NATIONALE
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 101 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p101-t120 pages=101 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -4497,7 +4224,6 @@ Ces trois programmes (« Concours financiers aux communes et aux groupements de 
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 102 -->
 
 Ces fonctions exigent peu de prestations de soutien, le versement de ces dotations étant assuré par un nombre d’agents très limité (moins d’une dizaine). Le seuil de significativité d’un reversement inter-programmes n’étant pas atteint, il a été décidé d’orienter tous les reversements au bénéfice de la mission « Relations avec les collectivités territoriales » vers le seul programme « Concours spécifiques et administration ». Ce programme porte, en effet, l’ensemble des effectifs et des moyens de fonctionnement et d’investissement de la direction générale des collectivités locales, responsable des quatre programmes qui composent la mission.
 
@@ -4543,7 +4269,6 @@ Sur l’action « Affaires financières et immobilières », un préciput de 10 
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Programme 216 : Conduite et pilotage des politiques de l’intérieur -->
-<!-- pied-page: 103 -->
 
 Le reste des crédits de l’action  a été ventilé en fonction des effectifs (ETPT) des actions de politique, des clefs de surface ne paraissant pas suffisamment fiables aujourd’hui.
 

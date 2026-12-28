@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 # Troisième partie
 
@@ -48,7 +47,6 @@ Cour, en fixant dans le nouvel article L. 143-10-1, introduit dans le code des j
 
 <!-- p. 2 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 - les destinataires des observations définitives de la Cour rendues publiques sont tenus de lui fournir des comptes rendus des suites qu’ils leur ont données ;
 
@@ -67,7 +65,6 @@ Elle prévoit que « les auditeurs doivent veiller à formuler des recommandatio
 Cette norme a été transposée dans les normes professionnelles de la Cour des comptes.
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 # Chapitre I
 
@@ -89,7 +86,6 @@ Le degré de mise en œuvre des recommandations formulées par la Cour constitue
 
 <!-- p. 4 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 Cet indicateur synthétique rend compte des suites données par leurs destinataires aux recommandations les plus significatives formulées par la Cour dans ses communications publiées : les rapports publics annuels et thématiques et les rapports sur les finances et les comptes publics prévus par les lois organiques du 1er août 2001 relative aux lois de finances (LOLF) et du 2 août 2005 aux lois de financement de la sécurité sociale (LOLFSS), ainsi que dans ses communications au Parlement, au Premier ministre ou aux ministres (les référés).
 
@@ -97,23 +93,20 @@ Quant aux recommandations formulées par les chambres régionales et territorial
 
 L’indicateur de suivi est défini comme la part, dans les recommandations les plus significatives formulées au cours de la période, de celles qui ont été suivies d’une mise en œuvre effective. Pour être considérée comme effective, elle peut être cotée, soit totalement suivie, soit partiellement suivie.
 
-##### Tableau n° 21 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
-
 <!-- tableau id=p004-t496 pages=4 -->
-Tableau n° 21 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
+- **Titre** : Tableau n° 21 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
 
 |  | 2013 (suivi des recommandations formulées en 2010, 2011 et 2012) | 2014 (suivi des recommandations formulées en 2011, 2012 et 2013) | 2015 (suivi des recommandations formulées en 2012, 2013 et 2014) |
 | --- | --- | --- | --- |
 | Nombre de recommandations faisant l’objet d’un suivi | 1 671 | 1 924 | 1 792 |
 | dont recommandations partiellement ou totalement mises en œuvre | 1 033 | 1 343 | 1 256* |
 | soit | 62 % | 69,8 % | 70 % |
-<!-- /tableau -->
 
-Source : Cour des comptes *Dont mises en œuvre en cours et incomplètes.
+- **Source** : Cour des comptes *Dont mises en œuvre en cours et incomplètes.
+<!-- /tableau -->
 
 <!-- p. 5 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 Après une augmentation significative du nombre de recommandations formulées et suivies par la Cour jusqu’en 2014, ce nombre a baissé en 2015 (1 792 recommandation suivies en 2015, contre 1 924 en 2014). En effet, si les années 2012 et 2013 ont été marquées par un nombre particulièrement élevé de publications, ce qui a eu une forte incidence sur celui des recommandations à suivre en 2014, le nombre de publications a diminué depuis.
 
@@ -133,12 +126,9 @@ Ces deux nouvelles cotations permettent de refléter le plus étroitement possib
 
 <!-- p. 6 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
-
-##### Tableau n° 22 : cotation des recommandations suivies en 2015
 
 <!-- tableau id=p006-t198 pages=6 -->
-Tableau n° 22 : cotation des recommandations suivies en 2015
+- **Titre** : Tableau n° 22 : cotation des recommandations suivies en 2015
 
 | Cotation | Nombre de recommandations | En % du nombre de recommandations |
 | --- | --- | --- |
@@ -149,9 +139,9 @@ Tableau n° 22 : cotation des recommandations suivies en 2015
 | Devenue sans objet | 27 | 1,5 % |
 | Refus de mise en œuvre | 142 | 7,9 % |
 | Total | 1 792 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Parmi les 1 256 recommandations totalement mises en œuvre ou dont la mise en œuvre est en cours ou incomplète et les 142 recommandations que les ministères ou les établissements ont refusé de mettre en œuvre, quelques exemples ayant une portée symbolique forte ou ayant donné lieu à des débats dans l’opinion publique peuvent être cités.
 
@@ -163,7 +153,6 @@ Inversement, d’autres recommandations, nécessitant des réformes structurelle
 
 <!-- p. 7 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 #### 1 - Des recommandations d’amélioration de la gestion souvent rapidement mises en œuvre
 
@@ -183,7 +172,6 @@ Cette recommandation a été totalement suivie. Le décret du 20 mai 2015 a rét
 
 <!-- p. 8 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 c) La restructuration du réseau des centres régionaux
 
@@ -203,7 +191,6 @@ Ces recommandations ont été largement appliquées dans la mesure où vingt pr�
 
 <!-- p. 9 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 e) Les frais de gestion des retraites complémentaires des salariés
 
@@ -223,7 +210,6 @@ Le groupement a largement mis en œuvre ces recommandations dans la mesure où s
 
 <!-- p. 10 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 g) La réforme du régime de retraite des conseillers membres du
 
@@ -243,7 +229,6 @@ Ainsi, au-delà de l’instantané que donne le calcul d’un taux de mise en œ
 
 <!-- p. 11 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 Certaines évolutions en cours sont annonciatrices de mesures plus concrètes, d’autres illustrent des mises en œuvre encore incomplètes comme le montrent les sept cas détaillés ci-après.
 
@@ -255,7 +240,6 @@ Quatre des six recommandations contenues dans l’insertion au rapport public an
 
 <!-- p. 12 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 b) Le rétablissement du caractère maritime du Mont Saint-Michel :
 
@@ -273,7 +257,6 @@ Par ailleurs, une circulaire du 8 avril 2015 adressée aux préfets de région l
 
 <!-- p. 13 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 d) Les impôts et taxes affectés au financement de la sécurité sociale :
 
@@ -291,7 +274,6 @@ En revanche, la plupart des principaux ITAF demeurent répartis entre une plural
 
 <!-- p. 14 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 De surcroît, la répartition des impôts et des taxes continue à connaître des mouvements incessants qui affectent la comparabilité des résultats de leurs affectataires d’une année à l’autre (modification quasi-annuelle de la répartition du droit de consommation sur les tabacs, modalités retenues pour affecter à la branche famille les recettes supplémentaires d’impôt sur le revenu liées à l’abaissement du plafond du quotient familial et pour compenser auprès de cette branche les allègements de cotisations du pacte de responsabilité et de croissance).
 
@@ -311,7 +293,6 @@ Sur la question de l’amélioration de l’organisation de la DGFiP et de la co
 
 <!-- p. 15 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 #### 3 - Des recommandations qui font l’objet d’un refus de mise en œuvre
 
@@ -333,7 +314,6 @@ Dans sa réponse à la Cour, la direction générale des douanes et droits indir
 
 <!-- p. 16 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 b) L’absence de programmation d’engagements pluriannuels dans le budget de l’État pour le Centre national d’études spatiales (CNES), afin de financer les engagements européens
 
@@ -353,7 +333,6 @@ Dans son rapport public thématique sur les soutiens à la production cinématog
 
 <!-- p. 17 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 d) Les liaisons aériennes ministérielles spécifiques
 
@@ -369,7 +348,6 @@ Au stade de sa formulation, dès lors qu’une recommandation vise à réduire l
 
 <!-- p. 18 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 Le suivi annuel permet à la Cour, lorsqu’une recommandation s’y prête, de chiffrer les effets plus ou moins directs de ses interventions antérieures. Dans certains cas, la Cour peut ainsi apprécier les économies potentielles ou effectivement réalisées résultant de la mise en œuvre d’une recommandation qu’elle a formulée. Ces estimations se révèlent difficiles à réaliser et doivent donc être appréciées avec prudence, dans la mesure où un chiffrage fiable suppose souvent un recul de plusieurs années.
 
@@ -385,7 +363,6 @@ Le ministère chargé de la santé indique que les campagnes tarifaires 2014 et 
 
 <!-- p. 19 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 S’agissant des urgences hospitalières, la Cour a relevé l’importance des passages susceptibles d’être considérés comme relevant en fait d’une consultation en médecine de ville. La réorientation des patients concernés vers des médecins libéraux permettrait une économie potentielle de 500 M€ par an.
 
@@ -399,7 +376,6 @@ La progression des dépenses de soins infirmiers et de masso-kinésithérapie en
 
 <!-- p. 20 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 S’agissant des dépenses de transport de patients à la charge de l’assurance maladie (4,1 Md€ de charges en 2014), tendanciellement très dynamiques, une action ferme sur la prescription, notamment hospitalière, une redéfinition stricte de certaines modalités de prise en charge, un contingentement global de l’offre d’ambulances, de véhicules sanitaires et de taxis conventionnés plus rigoureux, une lutte plus décidée contre les abus et les fraudes et une réorganisation du système de garde permettraient au moins 450 M€ d’économies par an.
 
@@ -409,7 +385,6 @@ En matière de dépenses d’analyses médicales (3,4 Md€ de charges en 2014),
 
 <!-- p. 21 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 Par ailleurs, une gestion directe par l’assurance maladie des tâches de gestion des droits à l’assurance maladie obligatoire de base des fonctionnaires et des étudiants, aujourd’hui assurées dans des conditions de qualité et de coûts insuffisamment rigoureuses par des mutuelles, autoriserait la réalisation d’économies portant sur une part prépondérante des remises de gestion que leur verse l’assurance maladie, soit 270 M€ au total pour l’année 2014.
 
@@ -419,7 +394,6 @@ Par ailleurs, un alignement des coûts de gestion des 30 CAF, des 25 CPAM et des
 
 <!-- p. 22 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 #### 2 - La mise en œuvre de certaines recommandations dans le domaine de l’enseignement supérieur a conduit à des économies
 
@@ -437,7 +411,6 @@ Dans un référé de 2013, la Cour recommandait d’analyser les effets d’auba
 
 <!-- p. 23 -->
 <!-- entete-page: LE SUIVI DES RECOMMANDATIONS 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 b) L’amélioration de la gestion de l’office national des forêts (ONF)
 
@@ -449,7 +422,6 @@ Enfin, la cession recommandée par la Cour des participations de l’ONF dans se
 
 <!-- p. 24 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2016 – février 2016 -->
 
 #### 4 - Les économies permises par l’abandon d’un projet non rentable sur la ligne grande vitesse (LGV) Est
 

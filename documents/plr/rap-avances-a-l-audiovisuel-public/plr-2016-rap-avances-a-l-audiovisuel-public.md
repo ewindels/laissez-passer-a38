@@ -159,7 +159,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 #### OBJECTIF MZD.1 (P841.2) : S'adresser au public le plus large dans un environnement numérique
 
 <!-- tableau id=p009-t281 pages=9 -->
-Indicateur P841.2.1 : Audiences de France Télévisions (du point de vue du citoyen)
+- **Titre** : Indicateur P841.2.1 : Audiences de France Télévisions (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -170,7 +170,7 @@ Indicateur P841.2.1 : Audiences de France Télévisions (du point de vue du cito
 #### OBJECTIF MZD.2 (P843.2) : S'adresser au public le plus large dans un environnement numérique
 
 <!-- tableau id=p009-t426 pages=9 -->
-Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du citoyen)
+- **Titre** : Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,7 +186,7 @@ Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du 
 | France Culture | % | 9,6 | 9,6 | 9,6 | 2,1* | 2,1* | ND |
 | France Musique | % | 11,2 | 11,2 | 11,5 | 1,6* | 1,6* | ND |
 
-* Audience de France Culture et France Musique calculée sur l’ensemble de l’année et non plus sur deux vagues de 3 semaines ; audience de FIP calculée sur toute la France et non plus sur sa zone de diffusion (cf. infra). ** 0.5% sur le total mais 1.1 % sur la cible des 13-34 ans.
+- **Note** : * Audience de France Culture et France Musique calculée sur l’ensemble de l’année et non plus sur deux vagues de 3 semaines ; audience de FIP calculée sur toute la France et non plus sur sa zone de diffusion (cf. infra). ** 0.5% sur le total mais 1.1 % sur la cible des 13-34 ans.
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -347,10 +347,8 @@ Ce contrat d’objectifs et de moyens prévoit également d’inscrire la strat�
 
 En 2016, avec un résultat net de 2,4 M€, supérieur de 2,1 M€ au résultat prévu au budget (0,3 M€), France Télévisions stabilise les comptes à l’équilibre pour la deuxième année consécutive. Le résultat d’exploitation de +8,8 M€, positif pour la première fois depuis 2012, est en amélioration de 38,9 M€ par rapport à 2015. Ces résultats ont été permis par la hausse de 28,8 M€ de la contribution publique, par des ressources publicitaires conformes au budget et par des économies plus importantes que prévu sur les charges opérationnelles hors programme.
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p016-t637 pages=16 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -375,7 +373,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 #### INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p017-t320 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +391,7 @@ Source des données : France Télévisions.
 #### INDICATEUR 1.2 Part de l'offre proposée en délinéarisé
 
 <!-- tableau id=p017-t538 pages=17 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,7 +411,7 @@ Source des données : France Télévisions.
 #### INDICATEUR 1.3 Nombre de programmes audiodécrits diffusés
 
 <!-- tableau id=p017-t746 pages=17 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -475,7 +473,7 @@ La disponibilité de l’audio-description en télévision de rattrapage est ég
 #### INDICATEUR 2.1 mission Audiences de France Télévisions
 
 <!-- tableau id=p019-t556 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -489,7 +487,7 @@ Commentaires techniques audiences des chaînes Mode de calcul : Pourcentage des 
 <!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p020-t124 pages=20 -->
-Indicateur de suivi 2-1-1 : Part de l’audience des chaînes de France Télévisions dans celle des chaînes du même univers
+- **Titre** : Indicateur de suivi 2-1-1 : Part de l’audience des chaînes de France Télévisions dans celle des chaînes du même univers
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -574,7 +572,7 @@ Par ailleurs, Médiamétrie NetRatings mesure l’audience 3 écrans (ordinateur
 #### INDICATEUR 3.1 Maîtrise des charges et des effectifs
 
 <!-- tableau id=p022-t486 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -600,7 +598,7 @@ Mode de calcul : L'emploi non-permanent recouvre les contrats à durée détermi
 #### INDICATEUR 3.2 Part des ressources propres rapportées aux ressources totales
 
 <!-- tableau id=p023-t171 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,7 +612,7 @@ Mode de calcul :
 Les ressources propres (publicité, parrainage, recettes diverses des diffuseurs et recettes nettes des autres activités) sont rapportées au total des ressources brutes du diffuseur (redevance, subvention budgétaire, publicité et “ parrainage et recettes diverses ”). Les recettes nettes des autres activités comprennent le résultat opérationnel du producteur, le résultat opérationnel de gestion de droits, le résultat opérationnel des autres activités et le résultat financier. À compter de 2016, la présentation du compte de résultat de France Télévisions évolue (cf. justification au premier euro) et les recettes publicitaires du numérique sont désormais intégrées dans la ligne « publicité et parrainage ». Par souci de continuité méthodologique, le réalisé 2016 de cet indicateur est cependant calculé sur l’ancien périmètre, qui exclut par conséquent les recettes publicitaires numériques. Source des données : France Télévisions.
 
 <!-- tableau id=p023-t376 pages=23 -->
-Indicateur de suivi 3-2-1 : Ressources propres hors publicité
+- **Titre** : Indicateur de suivi 3-2-1 : Ressources propres hors publicité
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -665,10 +663,8 @@ Les ressources propres hors publicité et parrainage s’élèvent à 11,7 M€ 
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -680,10 +676,8 @@ Les ressources propres hors publicité et parrainage s’élèvent à 11,7 M€ 
 | Total des AE consommées |  | 2 559 611 113 |  |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t443 pages=25 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -700,10 +694,8 @@ Les ressources propres hors publicité et parrainage s’élèvent à 11,7 M€ 
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -713,10 +705,8 @@ Les ressources propres hors publicité et parrainage s’élèvent à 11,7 M€ 
 | Total des AE consommées |  | 2 369 360 683 | 2 369 360 683 |
 <!-- /tableau -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t405 pages=26 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -729,10 +719,8 @@ Les ressources propres hors publicité et parrainage s’élèvent à 11,7 M€ 
 <!-- p. 27 -->
 <!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 27 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p027-t237 pages=27 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -755,10 +743,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2016.
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p028-t352 pages=28 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p028-t352 pages=28 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -777,10 +764,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t224 pages=29 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -795,10 +780,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-#### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p029-t433 pages=29 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -824,10 +807,8 @@ Au total, la hausse de 64,9 M€ de l’affectation de TOCE entre le PLF et la L
 <!-- p. 30 -->
 <!-- entete-page: 30 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p030-t161 pages=30 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -838,7 +819,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p030-t403 pages=30 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -864,10 +845,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION N° 01 France Télévisions
-
 <!-- tableau id=p031-t220 pages=31 -->
-ACTION N° 01 France Télévisions
+- **Titre** : ACTION N° 01 France Télévisions
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -877,10 +856,8 @@ ACTION N° 01 France Télévisions
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p031-t375 pages=31 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1098,7 +1075,7 @@ Note : vous sont présentées ci-dessous les données prévisionnelles d’arrê
 #### INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p040-t320 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1119,7 +1096,7 @@ d/ Part des œuvres de création européenne (fiction, cinéma, animation, docum
 Sources des données : ARTE France et COM 2012-2016 et ARTE GEIE
 
 <!-- tableau id=p040-t615 pages=40 -->
-Indicateur de suivi 1-1-1 : Évolution des investissements dans la création
+- **Titre** : Indicateur de suivi 1-1-1 : Évolution des investissements dans la création
 
 |  | Unité | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1136,7 +1113,7 @@ Sources des données : ARTE France et COM 2012-2016.
 #### INDICATEUR 1.2 Part des films de la filiale ARTE France Cinéma pourvus d'une version en audiodecription
 
 <!-- tableau id=p041-t171 pages=41 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1168,7 +1145,7 @@ Les résultats des indicateurs relatifs aux films de la filiale ARTE France Cin�
 #### INDICATEUR 2.1 Audiences
 
 <!-- tableau id=p042-t220 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1217,7 +1194,7 @@ Cette offre représente un relais de croissance important pour la chaîne notamm
 #### INDICATEUR 3.1 Maîtrise des charges et des effectifs
 
 <!-- tableau id=p043-t322 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1253,10 +1230,8 @@ Sur la période 2017-2021, cette démarche de maîtrise des coûts de gestion se
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t255 pages=44 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1268,10 +1243,8 @@ Sur la période 2017-2021, cette démarche de maîtrise des coûts de gestion se
 | Total des AE consommées |  | 269 801 969 |  |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t443 pages=44 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -1288,10 +1261,8 @@ Sur la période 2017-2021, cette démarche de maîtrise des coûts de gestion se
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t255 pages=45 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -1301,10 +1272,8 @@ Sur la période 2017-2021, cette démarche de maîtrise des coûts de gestion se
 | Total des AE consommées |  | 267 249 469 | 267 249 469 |
 <!-- /tableau -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t405 pages=45 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -1317,10 +1286,8 @@ Sur la période 2017-2021, cette démarche de maîtrise des coûts de gestion se
 <!-- p. 46 -->
 <!-- entete-page: 46 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p046-t237 pages=46 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1339,10 +1306,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p047-t224 pages=47 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1357,10 +1322,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-#### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p047-t433 pages=47 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1372,10 +1335,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 48 -->
 <!-- entete-page: 48 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p048-t161 pages=48 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1386,7 +1347,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p048-t403 pages=48 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1412,10 +1373,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION N° 01 ARTE France
-
 <!-- tableau id=p049-t220 pages=49 -->
-ACTION N° 01 ARTE France
+- **Titre** : ACTION N° 01 ARTE France
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1423,10 +1382,8 @@ ACTION N° 01 ARTE France
 | Crédits de paiement |  | 269 801 969 | 269 801 969 |  | 269 801 969 | 269 801 969 |
 <!-- /tableau -->
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p049-t331 pages=49 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1770,7 +1727,7 @@ Selon les données prévisionnelles d’arrêté des comptes, le résultat net d
 #### INDICATEUR 1.1 Diversité de la programmation musicale sur les antennes de Radio France
 
 <!-- tableau id=p059-t320 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1791,7 +1748,7 @@ Les prévisions 2016 ont été actualisées dans la cadre du PAP 2017 pour corre
 #### INDICATEUR 1.2 Part de l'offre des antennes proposée en délinéarisé
 
 <!-- tableau id=p059-t589 pages=59 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1835,7 +1792,7 @@ L’augmentation du volume de programmes disponibles en téléchargement (« pod
 #### INDICATEUR 2.1 mission Audience des antennes de Radio France
 
 <!-- tableau id=p060-t634 pages=60-61 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,7 +1829,7 @@ Mode de calcul : En raison des différents formats radiophoniques et environneme
 -pour FIP, l’audience cumulée est calculée sur les 13 ans et plus, sur un jour moyen, du lundi au vendredi, de 5h à 24h. Les chiffres de l’année n sont calculés sur une période de référence de septembre de l’année n-1 à juin de l’année n ; à partir de la reprévision 2015, l’audience est calculée sur toute la France, comme les autres chaînes du groupe, et non plus sur la seule zone de diffusion (Nantes, Bordeaux, Strasbourg, Montpellier, Marseille, Rennes, Toulouse, Île-de-France).
 
 <!-- tableau id=p061-t423 pages=61 -->
-Indicateur de contexte 2-1-1 : Part de l’audience des stations généralistes de Radio France au sein de l’audience des stations généralistes
+- **Titre** : Indicateur de contexte 2-1-1 : Part de l’audience des stations généralistes de Radio France au sein de l’audience des stations généralistes
 
 |  | Unité | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1885,7 +1842,7 @@ Sources des données : Médiamétrie étude 126 000 radio.
 Mode de calcul : Part de l’audience de France Inter et de France Bleu au sein de l’audience des stations généralistes (RTL, France Inter, Europe 1, France Bleu, RMC et Sud Radio) sur un jour moyen (sur les 13 ans et plus, de 5h à 24h, du lundi au vendredi). La période de référence est de janvier à décembre.
 
 <!-- tableau id=p061-t564 pages=61 -->
-Indicateur de contexte 2-1-2 : Structure de l’audience
+- **Titre** : Indicateur de contexte 2-1-2 : Structure de l’audience
 
 |  | Unité | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1903,7 +1860,7 @@ Mode de calcul : Cet indicateur permet de rendre compte de l’évolution de la 
 #### INDICATEUR 2.2 Audience des offres numériques
 
 <!-- tableau id=p062-t171 pages=62 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1921,7 +1878,7 @@ Mode de calcul : le nombre de téléchargements comptabilise le nombre de fois o
 #### INDICATEUR 2.3 Fréquentation des concerts des formations musicales
 
 <!-- tableau id=p062-t364 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1995,7 +1952,7 @@ Cette progression notable est le reflet des efforts entrepris par Radio France p
 #### INDICATEUR 3.1 Part des charges de personnel dans les charges d'exploitation
 
 <!-- tableau id=p064-t312 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2018,7 +1975,7 @@ La valeur de référence pour le COM 2015-2019, à partir de laquelle sont retra
 #### INDICATEUR 3.2 Volume d'heures produites et diffusées, rapporté au total des effectifs permanents
 
 <!-- tableau id=p064-t604 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2039,7 +1996,7 @@ Depuis 2015, les chiffres retenus ne tiennent compte que du volume de production
 #### INDICATEUR 3.3 Part des ressources propres dans les ressources totales
 
 <!-- tableau id=p065-t171 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2087,10 +2044,8 @@ Radio France a augmenté la part de ses ressources propres en 2016 au-delà de l
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p066-t255 pages=66 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -2102,10 +2057,8 @@ Radio France a augmenté la part de ses ressources propres en 2016 au-delà de l
 | Total des AE consommées |  | 619 497 236 |  |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p066-t443 pages=66 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -2122,10 +2075,8 @@ Radio France a augmenté la part de ses ressources propres en 2016 au-delà de l
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p067-t255 pages=67 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -2135,10 +2086,8 @@ Radio France a augmenté la part de ses ressources propres en 2016 au-delà de l
 | Total des AE consommées |  | 614 392 236 | 614 392 236 |
 <!-- /tableau -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p067-t405 pages=67 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -2151,10 +2100,8 @@ Radio France a augmenté la part de ses ressources propres en 2016 au-delà de l
 <!-- p. 68 -->
 <!-- entete-page: 68 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p068-t237 pages=68 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2177,10 +2124,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2016.
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p069-t352 pages=69 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p069-t352 pages=69 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -2197,10 +2143,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p070-t224 pages=70 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2215,10 +2159,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-#### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p070-t433 pages=70 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2230,10 +2172,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 71 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p071-t161 pages=71 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -2244,7 +2184,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p071-t403 pages=71 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2270,10 +2210,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION N° 01 Radio France
-
 <!-- tableau id=p072-t220 pages=72 -->
-ACTION N° 01 Radio France
+- **Titre** : ACTION N° 01 Radio France
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2281,10 +2219,8 @@ ACTION N° 01 Radio France
 | Crédits de paiement |  | 619 497 236 | 619 497 236 |  | 619 497 236 | 619 497 236 |
 <!-- /tableau -->
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p072-t331 pages=72 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2344,7 +2280,7 @@ La trésorerie nette au 31 décembre 2016 s'établit à 0,8 M€, contre -5,5 M�
 <!-- entete-page: 74 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p074-t153 pages=74 -->
-Les principales données financières issues du projet de comptes 2016 sont présentées ci-après :
+- **Titre** : Les principales données financières issues du projet de comptes 2016 sont présentées ci-après :
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2384,7 +2320,7 @@ Les investissements hors réhabilitation (moyens techniques, développements num
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 75 -->
 
 <!-- tableau id=p075-t152 pages=75 -->
-S’agissant du financement de l’investissement nécessaire à la réhabilitation de la Maison de la radio, le tableau ci-dessous présente le budget et le réalisé 2016 :
+- **Titre** : S’agissant du financement de l’investissement nécessaire à la réhabilitation de la Maison de la radio, le tableau ci-dessous présente le budget et le réalisé 2016 :
 
 | Financement de l'investissement nécessaire à la réhabilitation de la Maison de la radio | Budget 2016 | Réalisé 2016 |
 | --- | --- | --- |
@@ -2478,7 +2414,7 @@ Enfin, la conclusion de l’accord d’entreprise le 31 décembre 2015 permet un
 #### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p080-t320 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2527,7 +2463,7 @@ Dans le détail, l’évolution du coût des grilles de programmes entre 2015 et
 #### INDICATEUR 2.1 Audience réelle
 
 <!-- tableau id=p081-t548 pages=81-82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2581,7 +2517,7 @@ RFI : Kantar TNS / Africascope pour l’Afrique francophone / Médiamétrie pour
 MCD : Ipsos Moyen-Orient pour le Proche et le Moyen-Orient.
 
 <!-- tableau id=p082-t694 pages=82-83 -->
-Indicateur de suivi 2-1-1 : Evolution de la notoriété de France 24 et RFI
+- **Titre** : Indicateur de suivi 2-1-1 : Evolution de la notoriété de France 24 et RFI
 
 | Notoriété totale – Populations leaders d’opinion | Unité | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2623,7 +2559,7 @@ Sources des données :
 #### INDICATEUR 2.2 Audience des offres numériques
 
 <!-- tableau id=p083-t490 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2649,7 +2585,7 @@ Source des données : Digital Analytix de ComScore.
 <!-- entete-page: 84 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p084-t134 pages=84 -->
-Indicateur de suivi 2-2-1 : Consommation de l’offre de programmes délinéarisés (tous environnements confondus)
+- **Titre** : Indicateur de suivi 2-2-1 : Consommation de l’offre de programmes délinéarisés (tous environnements confondus)
 
 | Consommation de l’offre de programmes délinéarisés (nombre de démarrages par mois) | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2746,7 +2682,7 @@ MCD continue également de progresser en matière de consultation des sons et de
 #### INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation
 
 <!-- tableau id=p087-t232 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2766,7 +2702,7 @@ Source des données : France Médias Monde
 #### INDICATEUR 3.2 Maîtrise des charges et des effectifs
 
 <!-- tableau id=p087-t488 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2798,7 +2734,7 @@ Les frais généraux ainsi calculées sont rapportées aux charges d’exploitat
 Source des données : France Médias Monde
 
 <!-- tableau id=p088-t159 pages=88 -->
-Indicateur de suivi 3-2-1 : Part de l’emploi non permanent dans l’emploi total
+- **Titre** : Indicateur de suivi 3-2-1 : Part de l’emploi non permanent dans l’emploi total
 
 |  | Unité | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2810,7 +2746,7 @@ Précisions méthodologiques : La part de l’emploi non permanent dans l’empl
 Sources de données : France Médias Monde
 
 <!-- tableau id=p088-t274 pages=88 -->
-Indicateur de suivi 3-2-2 : Nombre d'ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-2-2 : Nombre d'ETP permanents et non permanents
 
 |  |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2879,10 +2815,8 @@ Cet effet favorable est en partie compensé par l’augmentation des coûts d’
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p090-t255 pages=90 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -2894,10 +2828,8 @@ Cet effet favorable est en partie compensé par l’augmentation des coûts d’
 | Total des AE consommées |  | 249 124 000 |  |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p090-t443 pages=90 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -2914,10 +2846,8 @@ Cet effet favorable est en partie compensé par l’augmentation des coûts d’
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p091-t255 pages=91 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -2927,10 +2857,8 @@ Cet effet favorable est en partie compensé par l’augmentation des coûts d’
 | Total des AE consommées |  | 247 082 000 | 247 082 000 |
 <!-- /tableau -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p091-t405 pages=91 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -2943,10 +2871,8 @@ Cet effet favorable est en partie compensé par l’augmentation des coûts d’
 <!-- p. 92 -->
 <!-- entete-page: 92 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p092-t237 pages=92 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2965,10 +2891,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p093-t224 pages=93 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2983,10 +2907,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-#### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p093-t433 pages=93 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2998,10 +2920,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 94 -->
 <!-- entete-page: 94 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p094-t161 pages=94 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3012,7 +2932,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p094-t403 pages=94 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3038,10 +2958,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION N° 01 France Médias Monde
-
 <!-- tableau id=p095-t220 pages=95 -->
-ACTION N° 01 France Médias Monde
+- **Titre** : ACTION N° 01 France Médias Monde
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3138,10 +3056,8 @@ Au total, avec une augmentation de la Contribution à l’Audiovisuel Public (CA
 
 Le compte de résultat analytique 2016 de France Médias Monde se présente comme suit :
 
-## France Médias Monde Compte de résultat analytique - réel 2016 (Conseil d'administration du 25 avril 2017)
-
 <!-- tableau id=p098-t190 pages=98 -->
-France Médias Monde Compte de résultat analytique - réel 2016 (Conseil d'administration du 25 avril 2017)
+- **Titre** : France Médias Monde Compte de résultat analytique - réel 2016 (Conseil d'administration du 25 avril 2017)
 
 | (montants en millions d'euros) › fav/(défav) | 2016 2016 budget budget › CA 15.12.15 retraité (*) | (A) › 2015 réel retraité (*) | (B) › 2016 réel | (B) - › Evolution R2015 - R2016 › M€ fav/(défav) | (A) › Evolution R2015 - R2016 › % fav/(défav) |
 | --- | --- | --- | --- | --- | --- |
@@ -3205,10 +3121,8 @@ Par rapport au budget 2016 (après neutralisation des litiges et transactions), 
 
 Les effectifs moyens de France Médias Monde en 2016 s’élèvent à 1836 équivalent temps plein (dont 1 334 ETP permanents et 502 ETP non permanents) versus 1808 ETP en 2015 (dont 1310 permanents et 498 non permanents), soit une augmentation globale de 28 ETP d’une année sur l’autre, mais un nombre total d’effectifs inférieur à la trajectoire prévue dans le budget 2016 qui était de 1845 ETP (cf. objectif 3.2. de la partie performance).
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p100-t444 pages=100 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3280,7 +3194,7 @@ Les objectifs du COM 2015-2019 ont été traduits dans les indicateurs du rappor
 #### INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p103-t308 pages=103 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3298,7 +3212,7 @@ Mode de calcul : Cumul des fonds audiovisuels sauvegardés en numérique (y comp
 #### INDICATEUR 1.2 Nombre d'heures accessibles en ligne pour le grand public
 
 <!-- tableau id=p103-t546 pages=103 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3329,7 +3243,7 @@ En 2009, une étude a précisé les volumes restant à traiter sur ce périmètr
 Par ailleurs, au cours de la réalisation du plan de sauvegarde numérique, l’INA a identifié de nouveaux besoins de numérisation non prévus dans le périmètre initial du PSN. Il s’agit de fonds collectés récemment ou certaines archives déjà numérisées qui devront faire l’objet d’une migration sur des supports de conservation plus récents en raison des risques d’obsolescence des supports utilisés initialement. Une partie de ce travail de numérisation supplémentaire a déjà été réalisée par l’établissement au cours du COM 2010-2014. Il se poursuivra tout au long du COM 2015-2019 et devrait prendre fin, dans son périmètre actuel, en 2021.
 
 <!-- tableau id=p104-t332 pages=104 -->
-Au regard de ces besoins complémentaires, l’INA a défini un nouveau périmètre de fonds à numériser, qui est présenté dans le tableau ci-dessous.
+- **Titre** : Au regard de ces besoins complémentaires, l’INA a défini un nouveau périmètre de fonds à numériser, qui est présenté dans le tableau ci-dessous.
 
 | Fonds audiovisuels menacés de dégradation, sauvegardés en numérique | Volume total révisé en 2009 | Volume théorique global identifié au 01/01/2016 | Volume traité en 2016 | Part de fonds traités au 31/12/2016 |
 | --- | --- | --- | --- | --- |
@@ -3400,7 +3314,7 @@ Au cœur d’un écosystème numérique en mutation rapide, l’Institut s’eff
 #### INDICATEUR 2.1 Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p106-t220 pages=106 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3451,7 +3365,7 @@ Cette organisation couplée à une politique d’animation des cursus, reposant 
 #### INDICATEUR 3.1 Maîtrise des charges et des effectifs
 
 <!-- tableau id=p107-t232 pages=107 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3470,7 +3384,7 @@ Mode de calcul :
 - Les frais généraux correspondent aux dépenses d’énergie, charges locatives et de copropriété, locations mobilières, frais de mission, frais de réception, transport collectif du personnel, téléphonie, fournitures administratives, documentations et photocopies.
 
 <!-- tableau id=p107-t434 pages=107 -->
-Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents.
+- **Titre** : Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents.
 
 |  | Unité | 2011 (réalisé) | 2012 (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (réalisé) | 2016 (réalisé) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3483,7 +3397,7 @@ Source des données : INA.
 #### INDICATEUR 3.2 Part des ressources propres rapportées aux ressources totales
 
 <!-- tableau id=p107-t570 pages=107 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3497,7 +3411,7 @@ Source des données :INA, rapports d’exécution du COM 2010-2014 et du COM4 20
 Mode de calcul : Recettes commerciales rapportées aux recettes totales (recettes d’exploitation et contribution à l’audiovisuel public d’exploitation).
 
 <!-- tableau id=p107-t706 pages=107 -->
-Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et de cessions des droits.
+- **Titre** : Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et de cessions des droits.
 
 |  | Unité | 2011 (réalisé) | 2012 (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (réalisé) | 2016 (réalisé) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3575,10 +3489,8 @@ Au sein de ce CA, les activités de formation progressent fortement de près de 
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p110-t255 pages=110 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -3590,10 +3502,8 @@ Au sein de ce CA, les activités de formation progressent fortement de près de 
 | Total des AE consommées |  | 90 869 000 |  |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p110-t443 pages=110 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -3610,10 +3520,8 @@ Au sein de ce CA, les activités de formation progressent fortement de près de 
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p111-t255 pages=111 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -3623,10 +3531,8 @@ Au sein de ce CA, les activités de formation progressent fortement de près de 
 | Total des AE consommées |  | 90 869 000 | 90 869 000 |
 <!-- /tableau -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p111-t405 pages=111 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -3639,10 +3545,8 @@ Au sein de ce CA, les activités de formation progressent fortement de près de 
 <!-- p. 112 -->
 <!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p112-t237 pages=112 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3665,10 +3569,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2016 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2016.
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p113-t352 pages=113 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p113-t352 pages=113 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2015 | Chiffrage initial pour 2016 | Chiffrage actualisé pour 2016 |
 | --- | --- | --- | --- |
@@ -3685,10 +3588,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p114-t224 pages=114 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3703,10 +3604,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-#### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p114-t433 pages=114 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3718,10 +3617,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 115 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 115 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p115-t161 pages=115 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3732,7 +3629,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p115-t403 pages=115 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3758,10 +3655,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION N° 01 Institut national de l'audiovisuel
-
 <!-- tableau id=p116-t220 pages=116 -->
-ACTION N° 01 Institut national de l'audiovisuel
+- **Titre** : ACTION N° 01 Institut national de l'audiovisuel
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3818,7 +3713,7 @@ Le tableau suivant synthétise l’avancement des différentes actions de numér
 | › Fonds photo Ina (en nb de reportages) | 34 230 | 34 230 | 2 499 | 21 386 | 62,50% | 100,00% |
 | › Indicateur TV+radio+Migration | 2 011 335 | 1 841 363 | 164 505 | 1 396 601 | 69,00% | 91,00% |
 
-* Correspond au cumul réalisé fin 2016 par rapport au volume initial révisé =S/C ** Rappel de l'objectif fixé dans le COM, soit le cumul fin 2019 par rapport au volume initial révisé =E/C
+- **Note** : * Correspond au cumul réalisé fin 2016 par rapport au volume initial révisé =S/C ** Rappel de l'objectif fixé dans le COM, soit le cumul fin 2019 par rapport au volume initial révisé =E/C
 <!-- /tableau -->
 
 ##### La valorisation des fonds audiovisuels
@@ -3961,7 +3856,7 @@ La durée de 10 ans correspond à la durée d’amortissement de la numérisatio
 <!-- entete-page: 122 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p122-t148 pages=122 -->
-Au final, le résultat de l’INA avant impôt et intéressement s’élève à 1,940 M€.
+- **Titre** : Au final, le résultat de l’INA avant impôt et intéressement s’élève à 1,940 M€.
 
 | En K€ › Chiffre d'affaires Charges d'exploitation Intermittents | 31/12/2015 › -853 906 875 36 221 38 089 37 236 1 015 37 554 39 878 38 727 -1 151 1 173 2 338 2 307 3 213 -4 096 -4 705 | Budget 2016 31/12/2016 | Variation K€ Variation K€ 2016 vs 2016 vs budget 2015 |
 | --- | --- | --- | --- |
@@ -4030,10 +3925,8 @@ Les écarts budgétaires sont essentiellement liés à des prestations non réal
 
 Les investissements des Directions Supports comprennent essentiellement la mise en place du TAD (travail à distance), la refonte du Système d’Information Ressources Humaines, la stabilisation de l’ERP Qualiac (comptabilité et achats) et la refonte du site corporate.
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p124-t238 pages=124 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4112,7 +4005,7 @@ Note : sont présentées ci-dessous les données prévisionnelles d’arrêté d
 #### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p128-t320 pages=128 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4147,7 +4040,7 @@ Ceci explique que l'accroissement de la part des dépenses de programmes dans le
 #### INDICATEUR 2.1 Audience réelle
 
 <!-- tableau id=p129-t232 pages=129 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4171,7 +4064,7 @@ Afrique du Nord/PMO : Kantar TNS Maghreboscope/Ipsos Lebanon
 Asie : Gallup/TAM India
 
 <!-- tableau id=p129-t629 pages=129 -->
-Indicateur de suivi 2-1-1 : notoriété totale
+- **Titre** : Indicateur de suivi 2-1-1 : notoriété totale
 
 | Notoriété totale | Unité | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4201,7 +4094,7 @@ Europe : Ipsos Affluent Europe. Cible : cadres et dirigeants
 #### INDICATEUR 2.2 Audience des offres numériques
 
 <!-- tableau id=p130-t254 pages=130 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4274,7 +4167,7 @@ La mise en place sur Facebook de directs événementiels (« Facebook live ») e
 #### INDICATEUR 3.1 Part des ressources propres dans les produits d'exploitation
 
 <!-- tableau id=p132-t310 pages=132 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4288,7 +4181,7 @@ Mode de calcul :
 Les ressources propres sont constituées des recettes publicitaires et de parrainage, et des recettes de distribution (abonnements auprès de câblo-opérateurs, droits voisins du diffuseur, etc. Ces ressources propres n’intègrent pas le financement complémentaire provenant des partenaires francophones, ni les subventions européennes ou de l’Organisation Internationale de la Francophonie pour le financement de programmes, lesquelles sont directement défalquées du coût des programmes. Les produits d’exploitation prennent en compte outre les ressources propres, les subventions de l’État, la redevance, les subventions des États francophones et les autres produits d’exploitation. Depuis 2014, ne sont plus pris en compte les échanges de marchandises et les échanges médias.
 
 <!-- tableau id=p132-t490 pages=132 -->
-Indicateur de suivi 3-1-1 : Part des “ ressources propres élargies ”   :
+- **Titre** : Indicateur de suivi 3-1-1 : Part des “ ressources propres élargies ”   :
 
 |  | Unité | Réalisation 2014 | Réalisation 2015 | Prévision PAP 2016 | Prévision actualisée 2016 | Réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4302,7 +4195,7 @@ Source des données : TV5 Monde.
 #### INDICATEUR 3.2 Maîtrise des charges et des effectifs
 
 <!-- tableau id=p132-t668 pages=132 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée PAP 2017 | 2016 Réalisation | 2017 Cible PAP 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4328,7 +4221,7 @@ Le ratio présenté par l’indicateur est égal au montant des frais généraux
 Source des données : TV5 Monde.
 
 <!-- tableau id=p133-t264 pages=133 -->
-Indicateur de suivi 3-2-1 : Part de l’emploi non permanent dans l’emploi total :
+- **Titre** : Indicateur de suivi 3-2-1 : Part de l’emploi non permanent dans l’emploi total :
 
 |  | Unité | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4348,7 +4241,7 @@ TV5 Monde : la part de l’emploi non-permanent dans l’emploi total a connu un
 Sources des données : TV5 Monde.
 
 <!-- tableau id=p133-t482 pages=133 -->
-Indicateur de suivi 3-2-2 : Nombre d'ETP permanents et non permanents :
+- **Titre** : Indicateur de suivi 3-2-2 : Nombre d'ETP permanents et non permanents :
 
 |  |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4414,10 +4307,8 @@ En 2015, la part des frais généraux rapportés aux charges d’exploitation av
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p136-t255 pages=136 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -4429,10 +4320,8 @@ En 2015, la part des frais généraux rapportés aux charges d’exploitation av
 | Total des AE consommées |  | 78 548 905 |  |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p136-t443 pages=136 lignes="Prévision LFI 2016|Consommation 2016" -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -4449,10 +4338,8 @@ En 2015, la part des frais généraux rapportés aux charges d’exploitation av
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p137-t255 pages=137 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -4462,10 +4349,8 @@ En 2015, la part des frais généraux rapportés aux charges d’exploitation av
 | Total des AE consommées |  | 77 834 205 | 77 834 205 |
 <!-- /tableau -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p137-t405 pages=137 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -4478,10 +4363,8 @@ En 2015, la part des frais généraux rapportés aux charges d’exploitation av
 <!-- p. 138 -->
 <!-- entete-page: 138 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p138-t237 pages=138 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2015 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Consommées en 2016 (*) | Crédits de paiement › Consommés en 2015 (*) | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Consommés en 2016 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4500,10 +4383,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p139-t224 pages=139 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4518,10 +4399,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-#### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p139-t433 pages=139 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4533,10 +4412,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 140 -->
 <!-- entete-page: 140 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p140-t161 pages=140 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -4547,7 +4424,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p140-t403 pages=140 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4573,10 +4450,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION N° 01 TV5 Monde
-
 <!-- tableau id=p141-t220 pages=141 -->
-ACTION N° 01 TV5 Monde
+- **Titre** : ACTION N° 01 TV5 Monde
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4794,10 +4669,8 @@ NB : À la suite du changement de méthode de comptabilisation des programmes et
 <!-- p. 147 -->
 <!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 147 -->
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p147-t150 pages=147 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

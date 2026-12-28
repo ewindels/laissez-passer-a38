@@ -344,7 +344,7 @@ Les crédits budgétaires consacrés au développement des PME par le ministère
 ### COMMERCE, ARTISANAT, SERVICES ET TOURISME
 
 <!-- tableau id=p016-t328 pages=16 -->
-•  COMMERCE, ARTISANAT, SERVICES ET TOURISME   
+- **Titre** : •  COMMERCE, ARTISANAT, SERVICES ET TOURISME
 
 | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -358,7 +358,7 @@ Les crédits budgétaires consacrés au développement des PME par le ministère
 ### INDUSTRIE
 
 <!-- tableau id=p016-t532 pages=16 -->
-•  INDUSTRIE   
+- **Titre** : •  INDUSTRIE
 
 | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -428,7 +428,7 @@ Dans ce contexte rénové, la Région devient l’interlocutrice principale du p
 D’après l’enquête trimestrielle de la Banque de France auprès des entreprises, les très petites entreprises (TPE : 0 - 9 salariés), les petites et moyennes entreprises (PME : 10 - 249 salariés) et les entreprises de taille intermédiaire (ETI : 250 - 4 999 salariés) bénéficient de conditions d’accès au crédit bancaire satisfaisantes au vu du taux d’obtention de nouveaux crédits (en totalité ou à plus de 75 %). Les taux d’obtention de nouveaux crédits de trésorerie et d’investissement progressent entre 2017 et 2019, avant le déclenchement de la crise Covid-19. Le taux d'obtention de ces nouveaux crédits en proportion des demandes demeure comparable aux niveaux d'avant crise. Le crédit paraît d’autant plus facile à obtenir que la taille de l’entreprise croît :
 
 <!-- tableau id=p018-t756 pages=18-19 -->
-Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
+- **Titre** : Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
 
 | % | + | 2018 | 2019 | 2020 | T1 2021 | T2 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -446,7 +446,7 @@ Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
 Source : Banque de France, enquêtes trimestrielles auprès des entreprises sur leur accès au financement bancaire. À fin mars 2021, selon la Banque de France, les crédits mobilisés par les entreprises atteignent 1 201,3 milliards d'euros en hausse de +10,1 % sur un an, après une hausse de +13,2 % à fin février. Cette moindre hausse reflète un effet de base, lié à la forte augmentation des encours à compter de mars 2020. Sur deux ans (par rapport à mars 2019), le taux de croissance s'établit à 17,6 %, soit un rythme proche de celui enregistré en février (par rapport à février 2019).
 
 <!-- tableau id=p019-t230 pages=19 -->
-Encours de crédits aux entreprises résidentes
+- **Titre** : Encours de crédits aux entreprises résidentes
 
 |  | Nombre d'entreprises › Mars 2021 | Encours (Md€) › Mars 2021 | Taux de croissance annuel des crédits mobilisés (%) › Mars 2021/Mars 2020 | Taux de croissance annuel des crédits mobilisés (%) › Fév 2021/ Fév 2020 |
 | --- | --- | --- | --- | --- |
@@ -456,22 +456,22 @@ Encours de crédits aux entreprises résidentes
 | Ensemble (hors SCI) | 1 327 287 | 1 000,5 | 10,4 % | 14,3 % |
 | SCI et divers | 632 790 | 200,7 | 8,6 % | 8,2 % |
 | Total | 1 960 077 | 1 201,3 | 10,1 % | 13,2 % |
-<!-- /tableau -->
 
-Source : Banque de France, enquêtes mensuelle sur les crédits par taille d’entreprises.
+- **Source** : Banque de France, enquêtes mensuelle sur les crédits par taille d’entreprises.
+<!-- /tableau -->
 
 2.Les demandes de crédits de trésorerie se stabilisent à leurs niveaux d’avant crise tandis que les demandes de nouveaux crédits d’investissement n'ont pas encore retrouvé leur niveau d'avant-crise Selon l’enquête trimestrielle de la Banque de France auprès d'entreprises sur leur accès au financement bancaire, un an après le pic atteint au T2 2020, les demandes de nouveaux crédits de trésorerie se stabilisent à leurs niveaux d'avant crise : 5 % des TPE, 6 % des PME ainsi que 7 % des ETI ont fait une demande au cours des trois derniers mois. Le taux d'obtention de ces nouveaux crédits en proportion des demandes (en totalité ou à plus de 75 %) demeure élevé à 79 % pour les TPE, très au-dessus des niveaux d'avant crise, à 87 % pour les PME et à 83 % pour les ETI. Les demandes de nouveaux crédits d'investissement restent en deçà de leurs niveaux d'avant crise, avec 6 % des TPE, 18 % des PME et 21 % des ETI ayant fait une demande. Dans ce contexte, le taux d'obtention demeure élevé à 85 % de demandes satisfaites (en totalité ou à plus de 75 %) pour les TPE, 97 % pour les PME et 96 % pour les ETI. La part des PME ayant demandé des lignes de crédit au cours des 12 derniers mois diminue de nouveau et s'établit à 31 %. Parmi les ETI, 38 % ont effectué des demandes, contre 45 % au trimestre précédent. Ces demandes sont toujours largement satisfaites (en totalité ou à plus de 75 %), dans 96 % des cas pour les PME et 97 % pour les ETI. 45 % des PME ont mobilisé des lignes de crédit ce trimestre, une proportion inférieure de 9 points à celle de l'an dernier à la même période. Parmi les ETI, 50 % ont tiré sur leurs lignes de crédit (+ 7 points par rapport au trimestre précédent). Enfin, le financement à taux bas des entreprises se poursuit.
 
 <!-- tableau id=p019-t587 pages=19 -->
-Taux moyen des crédits nouveaux des sociétés non financières (hors découverts)
+- **Titre** : Taux moyen des crédits nouveaux des sociétés non financières (hors découverts)
 
 |  | Mars-20 | Oct-20 | Nov-20 | Déc-20 | Janv-21 | Févr-21 | Mars-21 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | crédits < ou = 1 million d'euros | 1,58 % | 1,33 % | 1,29 % | 1,28 % | 1,28 % | 1,27 % | 1,32 % |
 | › crédits > 1 million d'euro | 1,18 % | 1,30 % | 1,30 % | 1,22 % | 1,25 % | 1,25 % | 1,38 % |
-<!-- /tableau -->
 
-Source : Banque de France, enquêtes mensuelle sur les crédits par taille d’entreprises.
+- **Source** : Banque de France, enquêtes mensuelle sur les crédits par taille d’entreprises.
+<!-- /tableau -->
 
 #### II.L’accès au crédit bancaire des TPE et des PME est facilité par les actions menées par la SIAGI, Bpifrance, la Médiation du crédit, les correspondants TPE-PME de la Banque de France, et la mise en place des prêts garantis par l’Etat
 
@@ -557,7 +557,7 @@ Pour les aides à l’innovation non deep tech, Bpifrance a bénéficié d’une
 | État (hors FUI) | 454 | 448 | 422 | 437 | 386 | 370 | 375 | 385 | 373 | 363 | 335 | 407* |
 | Partenaires | 106 | 121 | 89 | 67 | 69 | 74 | 92 | 122 | 86 | 118 | 128 | 132 |
 
-* dont 67,6 M€ de prêt « PI R&D Covid » Plus de 2 800 projets ont été soutenus par l’intermédiaire d’un des dispositifs d’aide à l’innovation en 2020. La majorité des bénéficiaires était des entreprises de moins de 10 salariés (85 % de dossiers de subvention ont été accordés à des TPE, 67 % des avances remboursables et 52 % des prêts innovation). Sur l’année 2020, les subventions ont concerné, par secteur économique et en montants, les technologies de l’information et de la communication (43 %), l’industrie (22 %), la santé (7 %) et les écotechnologies (6 %). Les avances remboursables et les prêts ont bénéficié aux secteurs des technologies de l’information et de la communication (respectivement 44 % et 48 %), de l’industrie (24 % et 20 %), de la santé (13 et 8 % chacun) et des écotechnologies (9 % et 6 %).
+- **Note** : * dont 67,6 M€ de prêt « PI R&D Covid » Plus de 2 800 projets ont été soutenus par l’intermédiaire d’un des dispositifs d’aide à l’innovation en 2020. La majorité des bénéficiaires était des entreprises de moins de 10 salariés (85 % de dossiers de subvention ont été accordés à des TPE, 67 % des avances remboursables et 52 % des prêts innovation). Sur l’année 2020, les subventions ont concerné, par secteur économique et en montants, les technologies de l’information et de la communication (43 %), l’industrie (22 %), la santé (7 %) et les écotechnologies (6 %). Les avances remboursables et les prêts ont bénéficié aux secteurs des technologies de l’information et de la communication (respectivement 44 % et 48 %), de l’industrie (24 % et 20 %), de la santé (13 et 8 % chacun) et des écotechnologies (9 % et 6 %).
 <!-- /tableau -->
 
 Pour les aides à l’innovation deep tech, Bpifrance a bénéficié en 2020 de 56,5 M€ de revenus du FII. Ces revenus ont permis de distribuer 11 M€ de Bourse French Tech Emergence (aide à l’innovation sous forme de subvention) et 57 M€ d’Aide au développement deep tech (mélange de subventions et d’avances remboursables).
@@ -676,10 +676,8 @@ Par l’intermédiaire de ses divisions chargées de l’expertise et de l’act
 <!-- p. 28 -->
 <!-- entete-page: 28 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2022 -->
 
-### ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
-
 <!-- tableau id=p028-t155 pages=28 -->
-ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
+- **Titre** : ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
 
 | En M€ | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -761,10 +759,8 @@ Pharma, Nanobiotix, Plant Advanced Technologies Pat, Erytech Pharma et Cellectis
 <!-- p. 31 -->
 <!-- entete-page: PLF 2022 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 31 -->
 
-### TRAVAIL
-
 <!-- tableau id=p031-t167 pages=31 -->
-TRAVAIL
+- **Titre** : TRAVAIL
 
 | En M€ | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +1000,8 @@ En 2021, 2 nouveaux appels à projets sont programmés, qui concernent : -La pr�
 <!-- p. 39 -->
 <!-- entete-page: PLF 2022 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 39 -->
 
-### MINISTERE DES SOLIDARITES ET DE LA SANTE
-
 <!-- tableau id=p039-t167 pages=39 -->
-MINISTERE DES SOLIDARITES ET DE LA SANTE
+- **Titre** : MINISTERE DES SOLIDARITES ET DE LA SANTE
 
 | En M€ | + | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,10 +1023,8 @@ Les crédits de la mission « Solidarité, insertion et égalité des chances »
 <!-- p. 41 -->
 <!-- entete-page: PLF 2022 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 41 -->
 
-### ARMÉES
-
 <!-- tableau id=p041-t166 pages=41 -->
-ARMÉES
+- **Titre** : ARMÉES
 
 | En M€ |  | Exécution 2020 | Exécution 2020 › AE | Exécution 2020 | Exécution 2020 › CP | LFI 2021 | LFI 2021 › AE | LFI 2021 | LFI 2021 › CP | PLF 2022 | PLF 2022 › AE | PLF 2022 | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1386,7 +1378,7 @@ En application des dispositions prévues à l’article 39 de la loi n° 2012-15
 #### Budgets consolidés du réseau des établissements consulaires
 
 <!-- tableau id=p056-t672 pages=56-57 -->
-■ Budgets consolidés du réseau des établissements consulaires
+- **Titre** : ■ Budgets consolidés du réseau des établissements consulaires
 
 | (en M€) | 2013 | 2014 | 2015* | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1403,7 +1395,7 @@ En application des dispositions prévues à l’article 39 de la loi n° 2012-15
 <!-- entete-page: PLF 2022 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 57 -->
 
 <!-- tableau id=p057-t218 pages=57 -->
-Le résultat net, de 89 M€ en 2020, se décompose ainsi (l’IS n’est pas mentionné):
+- **Titre** : Le résultat net, de 89 M€ en 2020, se décompose ainsi (l’IS n’est pas mentionné):
 
 | en M€ | Exploitation | Financier | Exceptionnel | Total |
 | --- | --- | --- | --- | --- |
@@ -1514,10 +1506,8 @@ Le budget du réseau est, en 2019 (dernière année disponible en données agré
 
 La structure du budget de chaque composante du réseau est particulière : ainsi, la tête de réseau (CMA France), les CRMA et les CM d’Alsace et de Moselle sont financées principalement à partir de la taxe pour frais de chambres de métiers (TFCM), tandis que les CMAD, les CMAI ou les CMAR ont un budget constitué majoritairement de subventions d’exploitation, en provenance notamment des conseils régionaux, la taxe pour frais de chambres de métiers étant proportionnellement relativement faible. Le budget de CMA France représente 2 % du budget total du réseau, les chambres régionales et infrarégionales (y compris les chambres de métiers d’Alsace et de Moselle) représentant, quant à elles, respectivement 37 % et 60 % de ce budget. Les charges du réseau sont essentiellement constituées de charges de personnel (effectifs : 9 5 6 9 , dont 6 1 1 5 titulaires et 3 453 non titulaires, en 2019). La masse salariale, qui comprend les charges de personnel, les frais de personnel extérieurs aux établissements et la taxe sur les salaires, représente l’essentiel des charges des établissements (hormis le cas des CRMA, dont la faible part des charges de personnel s’explique par un nombre moyen d’agents limité – une dizaine par chambre – le reste des charges résultant de leur rôle important de redistribution de subventions d’exploitation vers les chambres départementales et interdépartementales). Les autres charges concernent notamment les missions de représentation, l’appel à des services extérieurs et l’amortissement du matériel et des immeubles.
 
-##### Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2009 à 2019)
-
 <!-- tableau id=p060-t646 pages=60 -->
-Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2009 à 2019)
+- **Titre** : Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2009 à 2019)
 
 | (en M€) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1632,10 +1622,8 @@ Les organismes sous tutelle du ministre chargé de l’industrie ont bénéfici�
 | Taxe pour le développement des industries de fabrication du papier, du carton et de la pâte de cellulose | Art. 71I bis de la LFR pour 2003 n° 2003-1312 du 30/12/03 | CTP (Centre technique de l’industrie des papiers, cartons et celluloses) | CTP (Centre technique de l’industrie des papiers, cartons et celluloses) |
 <!-- /tableau -->
 
-#### Montants des taxes collectées et reversés
-
 <!-- tableau id=p064-t273 pages=64 -->
-Montants des taxes collectées et reversés
+- **Titre** : Montants des taxes collectées et reversés
 
 | Taxes (en €) | Collectée 2019 (conservé après plafonnement) | Reversé 2019 (écrêtement) | Plafond 2020 * | Collectée et conservée 2020 | Reversé 2020 (écrêtement) | Plafond 2021 |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -59,10 +59,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # TABLE DES MATIÈRES
 
-## LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p005-t200 pages=5 -->
-LA POLITIQUE TRANSVERSALE
+- **Titre** : LA POLITIQUE TRANSVERSALE
 
 |  |  |
 | --- | --- |
@@ -338,7 +336,7 @@ OBJECTIF DPT-3140 : Améliorer la qualité des services favorisant le développe
 ## INDICATEUR P302-12089-13996
 
 <!-- tableau id=p019-t425 pages=19 -->
-Taux de réponse aux demandes de rescrit dans les délais réglementaires (du point de vue de l'usager)
+- **Titre** : Taux de réponse aux demandes de rescrit dans les délais réglementaires (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -369,7 +367,7 @@ La prévision établie pour l'année 2021 marque une nette amélioration par rap
 ## INDICATEUR P114-295-3690
 
 <!-- tableau id=p020-t164 pages=20 -->
-Taux de retour en fin de période de garantie (du point de vue du contribuable)
+- **Titre** : Taux de retour en fin de période de garantie (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -389,7 +387,7 @@ En 2020, le taux de retour devrait mécaniquement baisser sur le second semestre
 ## INDICATEUR P114-11576-13120
 
 <!-- tableau id=p020-t427 pages=20 -->
-Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur (du point de vue du citoyen)
+- **Titre** : Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -426,7 +424,7 @@ Cette évolution traduit une volonté de rééquilibrer progressivement le pilot
 ## INDICATEUR P134-12187-14174
 
 <!-- tableau id=p021-t160 pages=21 -->
-Efficience du soutien public de Business France en matière d'internationalisation des entreprises (du point de vue du contribuable)
+- **Titre** : Efficience du soutien public de Business France en matière d'internationalisation des entreprises (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -452,7 +450,7 @@ Compte tenu des répercussions de la crise sanitaire sur les échanges mondiaux 
 ## INDICATEUR P851-3221-3713
 
 <!-- tableau id=p021-t607 pages=21 -->
-Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. (du point de vue du citoyen)
+- **Titre** : Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature. (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -485,7 +483,7 @@ La prévision 2021 est fixée à 75 % compte tenu de l’avancée des négociat
 ## INDICATEUR P185-12593-15007
 
 <!-- tableau id=p022-t274 pages=22 -->
-Accompagnement des acteurs économiques (du point de vue du citoyen)
+- **Titre** : Accompagnement des acteurs économiques (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -539,7 +537,7 @@ Ces changements comprennent notamment les modification de réglementations local
 ## INDICATEUR P302-12089-12150
 
 <!-- tableau id=p023-t408 pages=23 -->
-Taux de dématérialisation des formalités déclaratives (du point de vue de l'usager)
+- **Titre** : Taux de dématérialisation des formalités déclaratives (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -568,7 +566,7 @@ L'ensemble des travaux menés par la DGDDI ces dernières années ont permis d'a
 ## INDICATEUR P302-12089-14834
 
 <!-- tableau id=p024-t158 pages=24 -->
-Taux de satisfaction des opérateurs du commerce international (du point de vue de l'usager)
+- **Titre** : Taux de satisfaction des opérateurs du commerce international (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +586,7 @@ L'amélioration significative du taux de satisfaction des opérateurs du commerc
 ## INDICATEUR P144-2035-2037
 
 <!-- tableau id=p024-t463 pages=24 -->
-Délai de traitement des dossiers d'exportation de matériels de guerre (du point de vue de l'usager)
+- **Titre** : Délai de traitement des dossiers d'exportation de matériels de guerre (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,10 +637,8 @@ Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, d
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
-
 <!-- tableau id=p026-t269 pages=26 -->
-P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
+- **Titre** : P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -709,10 +705,8 @@ En 2020, les produits de l’agence s’élèvent à 433 M€ (Compte de résult
 
 Expertise France, Agence créée en 2015 pour rassembler au sein d’une même entité les opérateurs spécialisés dans la coopération technique, est placé sous la triple tutelle du  MEAE, du ministère de l’économie, des finances et de la relance et du ministère des solidarités et de la santé. Afin de poursuivre l’effort de rationalisation du paysage de la coopération française, le gouvernement a décidé lors du comité interministériel de la coopération internationale et du développement (CICID) du 8 février 2018 de procéder à l’intégration d’Expertise France au sein du groupe Agence française de développement (AFD) élargi à horizon mi-2019.
 
-## P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
-
 <!-- tableau id=p028-t399 pages=28 -->
-P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
+- **Titre** : P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -746,10 +740,8 @@ La sous-direction pour la politique des visas participe à la détermination et 
 
 À l’étranger, le traitement des visas est assuré par les 207 postes consulaires qui instruisent notamment les demandes de visas des étrangers.
 
-## P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
-
 <!-- tableau id=p029-t260 pages=29 -->
-P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
+- **Titre** : P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -841,10 +833,8 @@ Le PRCC propose une grande flexibilité thématique (s’articulant principaleme
 
 Pour le PLF 2021, aucune nouvelle Autorisation d’engagement (AE)  n’a été octroyé, le niveau des CP est quant à lui, de à 4,5 M€.
 
-## P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p032-t487 pages=32 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -938,10 +928,8 @@ Suite à la crise sanitaire et économique liée à la covid-19 fortement pertur
 
 En 2021, Business France prendra une part active au plan de relance. Ce plan comporte un volet export dont une partie de la mise en œuvre incombe à l’agence, portant création i) de nouveaux services de veille et de prospection sur les marchés, ii) d’un dispositif de soutien financier aux PME souhaitant repartir à l’export (chèques relance export et chèque VIE), (iii) de campagnes de communication et de promotion de la marque France. Le renforcement des outils digitaux de soutien à l’export fera également partie de ce plan de relance.
 
-## P305 STRATÉGIES ÉCONOMIQUES
-
 <!-- tableau id=p035-t321 pages=35 -->
-P305 STRATÉGIES ÉCONOMIQUES
+- **Titre** : P305 STRATÉGIES ÉCONOMIQUES
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -997,10 +985,8 @@ La gestion du parc immobilier (bureaux et logements) étant transférée à ce m
 
 Les crédits maintenus sur l’action 2 du programme 305 couvrent principalement les dépenses gérées par l’administration centrale de la DG Trésor : frais de changement de résidence des agents, dépenses informatiques, paiement de prestations de la Banque de France, prise en charge de la couverture sociale des Volontaires internationaux en administration (VIA) et dépenses de formation spécifiques aux agents des services économiques.
 
-## P114 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
-
 <!-- tableau id=p036-t691 pages=36 -->
-P114 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
+- **Titre** : P114 APPELS EN GARANTIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS)
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1039,10 +1025,8 @@ L’augmentation des crédits au titre de l’export entre 2020 et 2021 s’expl
 <!-- p. 38 -->
 <!-- entete-page: 38 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P851 PRÊTS DU TRÉSOR À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
-
 <!-- tableau id=p038-t184 pages=38 -->
-P851 PRÊTS DU TRÉSOR À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
+- **Titre** : P851 PRÊTS DU TRÉSOR À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,10 +1078,8 @@ Les décisions de financement sont prises par les ministres chargés de l’éco
 
 Ces accords inter-gouvernementaux sont mis en œuvre par la Direction des activités institutionnelles de Natixis, agissant au nom et pour le compte de l’État français, dans le cadre d’une convention avec l’emprunteur.
 
-## P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- tableau id=p039-t617 pages=39 -->
-P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
+- **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,10 +1122,8 @@ Dans le cadre de la stratégie du gouvernement en matière de commerce extérieu
 
 Enfin, la DGDDI continuera de jouer un rôle clé dans le suivi des résultats du commerce extérieur français puisqu’elle est en charge, via son Département des statistiques et des études du commerce extérieur (DSECE), de la production du chiffre du commerce extérieur de la France.
 
-## P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
-
 <!-- tableau id=p041-t223 pages=41 -->
-P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
+- **Titre** : P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1179,10 +1159,8 @@ Les crédits du programme 144 correspondant au développement international de l
 <!-- p. 42 -->
 <!-- entete-page: 42 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P219 SPORT
-
 <!-- tableau id=p042-t172 pages=42 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1216,10 +1194,8 @@ Une dotation de 0,2 M€ en AE et en CP en PLF 2021 permettra de financer la r�
 <!-- p. 43 -->
 <!-- entete-page: PLF 2021 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 43 -->
 
-## P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- tableau id=p043-t152 pages=43 -->
-P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
+- **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1233,8 @@ Ce programme s’appuie sur plusieurs services ou organismes liés à la DGCL. L
 
 La coopération au niveau régional fait l’objet d’une convention pluriannuelle avec chaque région. L’agence s’appuie sur un réseau de partenaires territoriaux parmi lesquels figurent notamment les agences régionales de développement, afin de proposer une chaîne de compétences aux investisseurs.
 
-## P146 ÉQUIPEMENT DES FORCES
-
 <!-- tableau id=p044-t334 pages=44 -->
-P146 ÉQUIPEMENT DES FORCES
+- **Titre** : P146 ÉQUIPEMENT DES FORCES
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

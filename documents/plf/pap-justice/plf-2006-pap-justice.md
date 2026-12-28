@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -119,18 +118,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Justice -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Justice -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -145,12 +140,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Justice -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -192,12 +184,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Justice -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -243,7 +232,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 9 -->
 
 # Programme 166 :
 
@@ -251,16 +239,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -274,10 +259,8 @@ Autorisations d’engagement
 | Totaux |  | 1.664.483.717 | 694.925.234 | 306.040.000 | 6.060.378 | 2.671.509.329 | 510.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t456 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -293,14 +276,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -314,10 +294,8 @@ Autorisations d’engagement
 | Totaux | 1.381.147.832 | 668.594.524 | 109.712.000 | 9.812.004 | 2.169.266.360 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t385 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -333,12 +311,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -363,14 +338,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -402,7 +374,6 @@ Action n°07 (2,43%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -446,7 +417,6 @@ Le programme se décline en sept actions :
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 15 -->
 
 \3. Cassation ;
 
@@ -496,7 +466,6 @@ Le premier président de la Cour de cassation est ordonnateur secondaire de ces 
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 16 -->
 
 ##### Action n° 04 : Conseil supérieur de la magistrature
 
@@ -534,7 +503,6 @@ Un opérateur de l’État lui est rattaché : l’Établissement Public du Nouv
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 17 -->
 
 ##### Action n° 07 : Formation
 
@@ -578,7 +546,6 @@ La Cour de cassation est associée à certains de ces objectifs. Il est importan
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 18 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen / de l’usager / du contribuable) : Rendre des décisions de qualité dans des délais raisonnables en matière civile.
 
@@ -590,10 +557,8 @@ Le décret n° 2004-836 du 20 août 2004 portant réforme de la procédure civil
 
 La qualité des décisions rendues sera appréhendée par un indicateur relatif au taux de requêtes en interprétation, en rectification d’erreur matérielle et en omission de statuer. Les articles 461 et suivants du nouveau code de procédure civile, permettent en effet aux parties de saisir par simple requête la juridiction ayant rendu une décision, aux fins d’interprétation, de rectification d’une erreur matérielle ou d’une omission de statuer. L’indicateur permet de mesurer la proportion de décisions de justice faisant l’objet d’une telle demande, sans pour autant faire l’objet d’un appel ou d’un pourvoi. Il s’agit d’un indicateur de qualité du service rendu à l’usager. En effet, l’effort de productivité demandé aux juridictions judiciaires ne doit pas se traduire par des décisions juridictionnelles de moindre qualité. L’indicateur relatif au taux d’infirmation en appel n’a pas été retenu, puisque l’affaire pouvant évoluer entre la première instance et l’appel, les juges d’appel peuvent apporter au litige une solution différente, sans que cela traduise pour autant un dysfonctionnement.
 
-###### Indicateur n° 1 : Délai moyen de traitement des procédures, par type de juridiction.
-
 <!-- tableau id=p018-t365 pages=18 -->
-Indicateur n° 1 : Délai moyen de traitement des procédures, par type de juridiction.
+- **Titre** : Indicateur n° 1 : Délai moyen de traitement des procédures, par type de juridiction.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,14 +591,11 @@ Les données sont disponibles en août n+1 (sauf pour les Tribunaux de Commerce 
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 19 -->
 
 L’évolution de la durée moyenne des affaires terminées doit s’interpréter en parallèle avec l’évolution du stock. Une durée moyenne en baisse alors que le stock augmente peut être le signe que la juridiction privilégie les affaires simples et laisse s’accumuler les affaires complexes. Inversement, une hausse de la durée (pendant un an ou deux) alors que le stock diminue peut signifier que la juridiction assainit la situation en terminant des affaires très anciennes.
 
-###### Indicateur n° 2 : Dispersion de la durée moyenne de traitement des affaires, par type de juridiction
-
 <!-- tableau id=p019-t170 pages=19 -->
-Indicateur n° 2 : Dispersion de la durée moyenne de traitement des affaires, par type de juridiction
+- **Titre** : Indicateur n° 2 : Dispersion de la durée moyenne de traitement des affaires, par type de juridiction
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,10 +612,8 @@ Source des données : les données sont issues du Registre Général Civil (TI e
 
 Explications sur la construction de l’indicateur : les données sont disponibles en juillet N+1 ; pour l’instant, il n’est pas possible d’avoir des données provisoires.
 
-###### Indicateur n° 3 : Ancienneté moyenne du stock par type de juridiction.
-
 <!-- tableau id=p019-t390 pages=19 -->
-Indicateur n° 3 : Ancienneté moyenne du stock par type de juridiction.
+- **Titre** : Indicateur n° 3 : Ancienneté moyenne du stock par type de juridiction.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -680,12 +640,9 @@ Cet indicateur mesure l’ancienneté du stock au 31 décembre, par type de juri
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 20 -->
-
-###### Indicateur n° 4 : Délai moyen de délivrance de la copie revêtue de la formule exécutoire.
 
 <!-- tableau id=p020-t097 pages=20 -->
-Indicateur n° 4 : Délai moyen de délivrance de la copie revêtue de la formule exécutoire.
+- **Titre** : Indicateur n° 4 : Délai moyen de délivrance de la copie revêtue de la formule exécutoire.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,10 +664,8 @@ Pour les autres juridictions, cet indicateur mesure le délai moyen entre la dat
 
 L’indicateur ne sera disponible pour les tribunaux d’instance et les tribunaux de commerce qu’au plus tôt en 2008.
 
-###### Indicateur n° 5 : Taux de requêtes en interprétation, en rectification d’erreurs matérielles et en omission de statuer.
-
 <!-- tableau id=p020-t377 pages=20 -->
-Indicateur n° 5 : Taux de requêtes en interprétation, en rectification d’erreurs matérielles et en omission de statuer.
+- **Titre** : Indicateur n° 5 : Taux de requêtes en interprétation, en rectification d’erreurs matérielles et en omission de statuer.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -731,10 +686,8 @@ Source des données : Les données sont issues des tableaux de bord (CA, TGI et 
 
 -L’indicateur est disponible pour les Cours d’appel et en cours de construction pour les Tribunaux de grande instance et les Conseils de prud’hommes.
 
-###### Indicateur n° 6 : Taux de cassation des affaires civiles
-
 <!-- tableau id=p020-t606 pages=20 -->
-Indicateur n° 6 : Taux de cassation des affaires civiles
+- **Titre** : Indicateur n° 6 : Taux de cassation des affaires civiles
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -747,12 +700,9 @@ Explication sur la construction de l’indicateur : il s’agit du nombre de dé
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 21 -->
-
-###### Indicateur n° 7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein).
 
 <!-- tableau id=p021-t107 pages=21 -->
-Indicateur n° 7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein).
+- **Titre** : Indicateur n° 7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -774,10 +724,8 @@ Explications sur la construction de l’indicateur : Pour la Cour de Cassation, 
 
 Pour les autres juridictions, le numérateur correspond au nombre total d’affaires terminées devant les Cours d’appel ou devant les Tribunaux de grande instance ou devant les tribunaux d’instance (procédure au fond + procédures de référés). L’indicateur doit être construit en ce qui concerne le dénominateur. En effet, les effectifs en ETPT ne seront disponibles que pour le PAP annexé au PLF 2008. L’effectif budgétaire ne peut être actuellement retenu dans la mesure où il ne distingue pas les effectifs travaillant au civil et ceux travaillant au pénal.
 
-###### Indicateur n° 8 : Nombre d’affaires traitées par fonctionnaire (en emplois équivalent temps plein).
-
 <!-- tableau id=p021-t400 pages=21 -->
-Indicateur n° 8 : Nombre d’affaires traitées par fonctionnaire (en emplois équivalent temps plein).
+- **Titre** : Indicateur n° 8 : Nombre d’affaires traitées par fonctionnaire (en emplois équivalent temps plein).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -805,12 +753,9 @@ La réalisation de cet objectif sera évaluée grâce à l’évolution de l’i
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 22 -->
-
-###### Indicateur n° 1 : Délai moyen de traitement des procédures pénales.
 
 <!-- tableau id=p022-t153 pages=22 -->
-Indicateur n° 1 : Délai moyen de traitement des procédures pénales.
+- **Titre** : Indicateur n° 1 : Délai moyen de traitement des procédures pénales.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,10 +776,8 @@ Les sources des données n’étant pas homogènes, le point de départ du déla
 
 Les données de l’année n sont disponibles fin septembre n + 1.
 
-###### Indicateur n° 2 : Taux de rejet par le Casier judiciaire national.
-
 <!-- tableau id=p022-t383 pages=22 -->
-Indicateur n° 2 : Taux de rejet par le Casier judiciaire national.
+- **Titre** : Indicateur n° 2 : Taux de rejet par le Casier judiciaire national.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -847,10 +790,8 @@ Source des données : Casier judiciaire national.
 
 Explications sur la construction de l’indicateur : il se construit de la manière suivante : au numérateur, la somme des décisions pénales rejetées et, au dénominateur, la somme des décisions pénales enregistrées et des décisions pénales rejetées. Il s’agit d’une moyenne nationale qui masque d’importantes disparités au plan local. Moins que des décisions « illégales », ce taux est surtout dû à la mauvaise mise en forme de décisions juridiquement correctes, qui empêche leur enregistrement informatique.
 
-###### Indicateur n° 3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national
-
 <!-- tableau id=p022-t541 pages=22 -->
-Indicateur n° 3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national
+- **Titre** : Indicateur n° 3 : Délai moyen de transmission des fiches de condamnation pénale au Casier judiciaire national
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -869,12 +810,9 @@ La réalisation 2004 n’est pas encore disponible statistiquement.
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 23 -->
-
-###### Indicateur n° 4 : Taux de cassation des affaires pénales
 
 <!-- tableau id=p023-t097 pages=23 -->
-Indicateur n° 4 : Taux de cassation des affaires pénales
+- **Titre** : Indicateur n° 4 : Taux de cassation des affaires pénales
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -885,10 +823,8 @@ Précisions méthodologiques : les données sont enregistrées par le greffe de 
 
 Explication sur la construction de l’indicateur : il s’agit du nombre de décisions de cassation partielle ou totale rapporté au nombre total de décisions de cassation et de rejet en matière pénale.
 
-###### Indicateur n° 5 : Nombre d’affaires poursuivables traitées par magistrat du parquet (en emplois équivalent temps plein).
-
 <!-- tableau id=p023-t244 pages=23 -->
-Indicateur n° 5 : Nombre d’affaires poursuivables traitées par magistrat du parquet (en emplois équivalent temps plein).
+- **Titre** : Indicateur n° 5 : Nombre d’affaires poursuivables traitées par magistrat du parquet (en emplois équivalent temps plein).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -909,10 +845,8 @@ L’indicateur doit être construit en ce qui concerne le dénominateur. En effe
 
 Cet indicateur d’efficience paraît avoir atteint un niveau satisfaisant.
 
-###### Indicateur n° 6 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein)
-
 <!-- tableau id=p023-t524 pages=23 -->
-Indicateur n° 6 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein)
+- **Titre** : Indicateur n° 6 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -933,14 +867,11 @@ Pour les autres juridictions, concernant le numérateur, il s’agit du nombre t
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 24 -->
 
 L’indicateur doit être construit en ce qui concerne le dénominateur. En effet, les effectifs en ETPT ne seront disponibles que pour le PAP annexé au PLF 2008. L’effectif budgétaire ne peut être actuellement retenu, dans la mesure où il ne distingue pas les effectifs travaillant au civil et ceux travaillant au pénal.
 
-###### Indicateur n° 7 : Nombre d’affaires pénales traitées par magistrat à l’instruction (TGI)
-
 <!-- tableau id=p024-t159 pages=24 -->
-Indicateur n° 7 : Nombre d’affaires pénales traitées par magistrat à l’instruction (TGI)
+- **Titre** : Indicateur n° 7 : Nombre d’affaires pénales traitées par magistrat à l’instruction (TGI)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -969,10 +900,8 @@ Le taux de réponse pénale correspond à la part des affaires faisant l’objet
 
 Le taux d’alternatives aux poursuites permet de mesurer la part des affaires faisant l’objet d’une procédure alternative réussie dans l’ensemble des affaires poursuivables.
 
-###### Indicateur n° 1 : Taux de réponse pénale (TGI)
-
 <!-- tableau id=p024-t535 pages=24 -->
-Indicateur n° 1 : Taux de réponse pénale (TGI)
+- **Titre** : Indicateur n° 1 : Taux de réponse pénale (TGI)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -985,10 +914,8 @@ Source des données : Cadres du Parquet et Cassiopée à partir de 2008.
 
 La mesure de l’indicateur est annuelle : une mesure évaluative est faite en janvier n + 1, une mesure provisoire en avril n + 1 et une mesure définitive en juin n + 1.
 
-###### Indicateur n° 2 : Taux d’alternatives aux poursuites (TGI)
-
 <!-- tableau id=p024-t671 pages=24 -->
-Indicateur n° 2 : Taux d’alternatives aux poursuites (TGI)
+- **Titre** : Indicateur n° 2 : Taux d’alternatives aux poursuites (TGI)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,7 +929,6 @@ Source des données : Cadres du Parquet et Cassiopée à partir de 2008.
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 25 -->
 
 La mesure de l’indicateur est annuelle : une mesure évaluative est faite en janvier n + 1, une mesure provisoire en avril n + 1 et une mesure définitive en juin n + 1.
 
@@ -1014,10 +940,8 @@ Cet objectif figurait déjà partiellement dans la loi d’orientation et de pro
 
 Le bureau de l’exécution immédiate des peines évitant toute discontinuité entre le prononcé de l’audience et la mise en œuvre de la sanction est de nature à améliorer le taux de mise à exécution des peines. Après une expérimentation dans huit juridictions durant l’année 2004, cette exécution immédiate des peines a été intégrée dans l’article 24 du décret du 13 novembre 2004 relatif à l’application des peines.
 
-###### Indicateur n° 1 : Taux de mise à exécution.
-
 <!-- tableau id=p025-t279 pages=25 -->
-Indicateur n° 1 : Taux de mise à exécution.
+- **Titre** : Indicateur n° 1 : Taux de mise à exécution.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,10 +959,8 @@ Explications sur la construction de l’indicateur : Le taux de mise à exécuti
 
 Cet indicateur n’est pour l’instant disponible que partiellement, pour les juridictions parisiennes. Il sera disponible à partir de 2008 pour les autres juridictions. Cela explique l’année cible retenue.
 
-###### Indicateur n° 2 : Délai moyen de mise à exécution.
-
 <!-- tableau id=p025-t519 pages=25 -->
-Indicateur n° 2 : Délai moyen de mise à exécution.
+- **Titre** : Indicateur n° 2 : Délai moyen de mise à exécution.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1058,7 +980,6 @@ Cet indicateur n’est pour l’instant disponible que partiellement, pour les j
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 26 -->
 
 ###### Objectif n° 5 (du point de vue du contribuable) : Maîtriser la croissance des frais de justice pénale.
 
@@ -1080,10 +1001,8 @@ er
 
 août 2001, développe actuellement, avec l’appui de l’administration centrale, un outil de suivi budgétaire des frais de justice, permettant, outre une comptabilisation des engagements juridiques et des paiements, d’avoir une connaissance fine du coût en frais de justice d’une affaire (FRAIJUS). Cet outil permettra de mettre en évidence les facteurs coûts/avantages des mesures prescrites.
 
-###### Indicateur n° 1 : Dépense moyenne de frais de justice par affaire faisant l’objet d’une réponse pénale.
-
 <!-- tableau id=p026-t370 pages=26 -->
-Indicateur n° 1 : Dépense moyenne de frais de justice par affaire faisant l’objet d’une réponse pénale.
+- **Titre** : Indicateur n° 1 : Dépense moyenne de frais de justice par affaire faisant l’objet d’une réponse pénale.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,12 +1028,9 @@ Les délais d’inscription au Casier sont actuellement trop longs, ce qui nuit 
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 27 -->
-
-###### Indicateur n° 1 : Délai de saisie à partir de la réception des fiches de jugement.
 
 <!-- tableau id=p027-t097 pages=27 -->
-Indicateur n° 1 : Délai de saisie à partir de la réception des fiches de jugement.
+- **Titre** : Indicateur n° 1 : Délai de saisie à partir de la réception des fiches de jugement.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1125,10 +1041,8 @@ Précisions méthodologiques : il s’agit de la moyenne des délais qui s’éc
 
 Source des données : Casier judiciaire national.
 
-###### Indicateur n° 2 : Taux d’informatisation des demandes de bulletin
-
 <!-- tableau id=p027-t217 pages=27 -->
-Indicateur n° 2 : Taux d’informatisation des demandes de bulletin
+- **Titre** : Indicateur n° 2 : Taux d’informatisation des demandes de bulletin
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1143,16 +1057,13 @@ Source des données : Casier judiciaire national.
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 28 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p028-t240 pages=28 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,10 +1081,8 @@ Source des données : Casier judiciaire national.
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p028-t516 pages=28 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1184,7 +1093,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | C administratifs et techniques |  |  | 11.280 | 11.265 | -15 | 408.963.037 |
 |  | Total |  | 29.392 | 29.475 | \+83 | 1.664.483.717 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -1193,7 +1102,6 @@ Remarque méthodologique : La ventilation des crédits par catégorie d’emploi
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 29 -->
 
 Le programme comprend 30 882 agents, soit 29 475 ETPT, dont 7 600 magistrats (magistrats du siège et magistrats du parquet confondus), 1 992 agents de catégorie A+ ou A, 8 618 agents de catégorie B dont 99% sont des greffiers, et 11 265 agents de catégorie C.
 
@@ -1227,7 +1135,6 @@ Au final, les hypothèses de sorties concernent 428,78 ETPT lesquels représente
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 30 -->
 
 ##### HYPOTHÈSES D’ENTRÉES
 
@@ -1263,12 +1170,9 @@ Une enveloppe pour les mesures catégorielles de 8,42 MEUR a été prévue pour 
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 31 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p031-t122 pages=31 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1305,7 +1209,6 @@ Il s’agit de toutes les affaires traitant de contentieux civils, commerciaux e
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 32 -->
 
 En 2004 , 3 140 216 jugements et arrêts en matière civile ont été rendus en 1ère instance et en appel, toutes juridictions confondues.
 
@@ -1341,7 +1244,6 @@ Il est question ici d’une part de l’enregistrement des décisions devant êt
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 33 -->
 
 L’enregistrement des décisions implique systématiquement l’intervention d’un opérateur tandis que les demandes de bulletin font l’objet soit d’un traitement informatique automatisé soit d’un traitement atelier nécessitant l’intervention d’un agent.
 
@@ -1375,16 +1277,13 @@ En 2004 , 4 350  agents ont été formés à l’ENG.
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 34 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Traitement et jugement des contentieux civils
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p034-t179 pages=34 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1414,7 +1313,6 @@ Les effectifs de fonctionnaires représentent 8 053 ETPT répartis dans 5 grande
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 35 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1436,10 +1334,8 @@ Les crédits inscrits au PLF 2006 à ce titre s’élèvent à 63 014 893 euros.
 
 ##### Action n° 02 : Conduite de la politique pénale et jugement des affaires pénales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p035-t450 pages=35 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1457,7 +1353,6 @@ Pour les magistrats : les présidents de chambres de l’instruction, les consei
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 36 -->
 
 ###### Services et personnels de ces services contribuant partiellement à cette action mais y étant rattachés à hauteur de leur concours en prévision et en restitution :
 
@@ -1489,14 +1384,11 @@ Les crédits inscrits en PLF 2006 à ce titre s’élèvent à 251 745 633 euros
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 37 -->
 
 ##### Action n° 03 : Cassation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p037-t147 pages=37 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1530,14 +1422,11 @@ La nouvelle nomenclature budgétaro - comptable devrait permettre d’affiner ce
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 38 -->
 
 ##### Action n° 04 : Conseil supérieur de la magistrature
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p038-t147 pages=38 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1567,10 +1456,8 @@ Les dépenses informatiques se sont élevées en 2004 à 31 069 euros soit une d
 
 ##### Action n° 05 : Enregistrement des décisions judiciaires
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p038-t696 pages=38 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1580,7 +1467,6 @@ Crédits demandés pour 2006
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 39 -->
 
 ##### Ventilation des effectifs
 
@@ -1606,10 +1492,8 @@ Les crédits d’équipement hors entretien immobilier et agencements et install
 
 ##### Action n° 06 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p039-t568 pages=39 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1625,7 +1509,6 @@ Ainsi, cette action comprend les divers personnels, magistrats et fonctionnaires
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 40 -->
 
 L’action « Soutien » bénéficie de 251 magistrats ETPT dont les chefs de cour et les secrétaires généraux pour la totalité de leur activité ; d’autres magistrats dont notamment les chefs de juridictions et  les magistrats délégués à l’équipement, son rattachés à l’action « soutien » à hauteur de leur concours.
 
@@ -1661,7 +1544,6 @@ Les crédits inscrits à ce titre en PLF 2006 s’élèvent à 54 954 081 euros.
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 41 -->
 
 20 000 000  € seront consacrés aux opérations de maintenance lourde et de rénovation, suivies en mode déconcentré par les antennes régionales d’équipement (plusieurs centaines d’opérations en cours ou à lancer) ;
 
@@ -1697,7 +1579,6 @@ Une partie de ces crédits est gérée par l’opérateur principal « Etablisse
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 42 -->
 
 ###### Autorisations d’engagement : 4 029 297 €
 
@@ -1713,10 +1594,8 @@ Une partie de ces crédits est gérée par l’opérateur principal « Etablisse
 
 ##### Action n° 07 : Formation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p042-t361 pages=42 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1746,16 +1625,13 @@ Les dépenses d’activité de l’ENG (fournitures, imprimés, affranchissement
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 43 -->
 
 Les dépenses de structure de l’ENG en 2004 (fluides, nettoyage, maintenance multi - technique, loyers et gardiennage) représentaient 770 093 € soit une dépense moyenne de 47 euros par mètre carré de surface totale.
 
 Les dépenses informatiques se sont élevées en 2004, pour l’ENG, à 332 379 euros.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p043-t214 pages=43 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1763,21 +1639,18 @@ Les dépenses informatiques se sont élevées en 2004, pour l’ENG, à 332 379 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.060.710.000 |  | 111.500.000 | 1.949.210.000 |
 |  | Total pour le programme | 4.732.219.329 |  | 2.476.269.329 | 2.255.950.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 44 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p044-t241 pages=44 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,10 +1659,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 200.483.946 | 51.103.946 | 47.554.763 | 47.554.763 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p044-t409 pages=44 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1798,10 +1669,8 @@ Consolidation des emplois
 | Total général |  | 30.333 | 30.435 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p044-t540 pages=44 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT |
 | --- | --- |
@@ -1820,7 +1689,6 @@ L’établissement public a pour mission, dans le respect de l’indépendance d
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 45 -->
 
 -De concevoir, d’acquérir, de faire construire, d’aménager de nouveaux locaux pour les besoins des juridictions de l’ordre judiciaire et des organismes installés sur le site du palais de justice de Paris ;
 
@@ -1842,10 +1710,8 @@ La tutelle de l’établissement est exercée par le ministère de la justice.
 
 Le budget de l’établissement est rattaché à l’action “ Soutien ” du programme “ Justice Judiciaire ”.
 
-#### Financements de l’État
-
 <!-- tableau id=p045-t323 pages=45 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense (en milliers d’euros) | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1860,7 +1726,9 @@ PLF 2006 : autorisations d'engagement au titre de l'opération de construction d
 
 #### Budget prévisionnel de l’opérateur (budget de fonctionnement)
 
-<!-- tableau id=p045-t530 pages=45 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p045-t530 pages=45 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel de l’opérateur (budget de fonctionnement)
@@ -1870,8 +1738,9 @@ Budget prévisionnel de l’opérateur (budget de fonctionnement)
 | 2 177 | 0 | 0 | 0 | 2 177 |
 <!-- /tableau -->
 
-<!-- tableau id=p045-t631 pages=45 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p045-t631 pages=45 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -1880,12 +1749,9 @@ Dépenses de l’opérateur
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 46 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p046-t102 pages=46 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1922,16 +1788,13 @@ L’établissement public fait le constat que la spécificité de son statut au 
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 47 -->
 
 -la connaissance précise des coûts de l’établissement, dans le cadre d’une responsabilisation des acteurs, d’une démarche de résultat, et d’une crédibilisation de la relation financière qui s’établit entre l’École, ses partenaires, et ses bailleurs de fonds ; - le recrutement de compétences adaptées à la spécificité des postes, quels que soient les origines et les statuts. Ce recrutement exigeant est une nécessité dans le cadre d’une certification. S’agissant de la cohérence du système d’information : Sur l’optimisation et la mesure des coûts, l’École a pris l’initiative d’automatiser la gestion d’un poste de dépense qui représente près de 50% de sa masse de fonctionnement :
 
 les frais de déplacement par l’acquisition d’un progiciel spécialisé. La rédaction du cahier des charges a fait l’objet d’une collaboration avec le RESP. En 2005, l’École a lancé un appel d’offres européen pour l’acquisition d’un progiciel pédagogique financé en partie par la mesure accordée en LFI 2005 par le ministère (169 000 €). En 2006, la cohérence du système d’information nécessitera que soit engagée sans attendre l’acquisition du progiciel de gestion des ressources humaines, la gestion des inventaires et des immobilisations, et l’archivage électronique et la recherche documentaire.
 
-#### Financements de l’État
-
 <!-- tableau id=p047-t286 pages=47 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1945,7 +1808,7 @@ Financements de l’État
 (en milliers  d’euros)
 
 <!-- tableau id=p047-t449 pages=47 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -1958,10 +1821,8 @@ Ressources de l’opérateur
 
 L’exécution du budget 2005 est prévue à l’équilibre.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p047-t630 pages=47 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1974,7 +1835,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 48 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2014,12 +1874,9 @@ Formation (ENM, ENG)
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 49 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p049-t129 pages=49 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2063,7 +1920,6 @@ Enfin, les crédits d’intervention (titre 6) sont re-ventilés sur les actions
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 166 : Justice judiciaire -->
-<!-- pied-page: 50 -->
 
 Action « Formation ».
 
@@ -2099,7 +1955,6 @@ La part de ces crédits est évaluée à hauteur de 1.033.011 euros. La réparti
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 51 -->
 
 # Programme 107 :
 
@@ -2107,16 +1962,13 @@ La part de ces crédits est évaluée à hauteur de 1.033.011 euros. La réparti
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 52 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p052-t244 pages=52 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2128,10 +1980,8 @@ Autorisations d’engagement
 | Totaux |  | 1.356.898.699 | 1.054.940.935 | 370.993.608 | 40.313.019 | 2.823.146.261 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p052-t430 pages=52 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,14 +1995,11 @@ Crédits de paiement
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 53 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p053-t174 pages=53 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2164,10 +2011,8 @@ Autorisations d’engagement
 | Totaux | 1.143.773.580 | 459.099.926 | 479.890.766 | 48.999.096 | 2.131.763.368 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p053-t359 pages=53 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2181,12 +2026,9 @@ Crédits de paiement
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 54 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p054-t131 pages=54 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2212,14 +2054,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 55 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p055-t222 pages=55 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2245,7 +2084,6 @@ Action n°05 (1,52%)
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 56 -->
 
 ### Présentation du programme
 
@@ -2305,7 +2143,6 @@ Cette action est composée de différentes fonctions :
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 57 -->
 
 -les alternatives à l’incarcération ;
 
@@ -2355,7 +2192,6 @@ II.L’accès aux soins constitue une seconde priorité de l’Administration p�
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 58 -->
 
 Toutes les personnes détenues sont affiliées à la sécurité sociale et l’Administration Pénitentiaire finance le ticket modérateur. Dans ce cadre, la mission de l’Administration Pénitentiaire est de permettre aux services de santé d’intervenir dans de bonnes conditions, de permettre le transfert de détenus dans des établissements de santé adaptés en cas d’urgence ou de besoins de soins particuliers et de gérer l’affiliation des détenus et de leurs ayant droits à la sécurité sociale.
 
@@ -2403,7 +2239,6 @@ Cette action regroupe les personnels gestionnaires et spécialistes (informatiqu
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 59 -->
 
 ##### Action n° 05 : Formation (ENAP)
 
@@ -2445,7 +2280,6 @@ Le coût d’une journée de détention est un indicateur qui doit être utilis�
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 60 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Renforcer la sécurité des établissements pénitentiaires.
 
@@ -2469,10 +2303,8 @@ La courbe des incidents de nature collective progresse de manière continue mais
 
 La projection sur 2010 est très difficile à fixer compte tenu de la survenance dans les 5 ans de facteurs à effets contradictoires : prévision en théorie de l’encellulement individuel, forte hausse très vraisemblable du nombre de personnes incarcérées, création de nouvelles places de détention, ouverture des UHSA,… Un maintien à l‘étale serait donc déjà une réussite. Enfin, l’ouverture de nouveaux établissements, très souvent génératrice d’incidents collectifs et de réclamations diverses les premiers temps de la mise en fonctionnement, ne facilitera pas la baisse de ce chiffre durant cette période 2007-2011 environ.
 
-###### Indicateur n° 1 : Nombre d’évasions (sous garde pénitentiaire/hors de l’établissement).
-
 <!-- tableau id=p060-t474 pages=60 -->
-Indicateur n° 1 : Nombre d’évasions (sous garde pénitentiaire/hors de l’établissement).
+- **Titre** : Indicateur n° 1 : Nombre d’évasions (sous garde pénitentiaire/hors de l’établissement).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2503,7 +2335,6 @@ Cet indicateur sera décliné en cinq sous indicateurs :
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 61 -->
 
 - nombre d’évasions lors d’hospitalisation d’office,
 
@@ -2517,10 +2348,8 @@ Sources de données : Sous-direction de l’état major de sécurité.
 
 ###### Fréquence : annuelle.
 
-###### Indicateur n° 2 : Taux d’incidents.
-
 <!-- tableau id=p061-t246 pages=61 -->
-Indicateur n° 2 : Taux d’incidents.
+- **Titre** : Indicateur n° 2 : Taux d’incidents.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2563,7 +2392,6 @@ Un programme de construction d’établissements pénitentiaires est actuellemen
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 62 -->
 
 ###### Commentaires sur le choix de l’indicateur :
 
@@ -2571,10 +2399,8 @@ Un programme de construction d’établissements pénitentiaires est actuellemen
 
 Cet indicateur permet de mesurer l’efficience de la dépense publique. Cet indicateur sera une mesure de l’évolution du coût complet d’une journée de détention (y compris la dotation à l’amortissement). Il reprendra donc les charges de garde, d’entretien et de fonctionnement au regard du taux d’occupation moyen par structure.
 
-###### Indicateur n° 1 : Coût de la journée de détention
-
 <!-- tableau id=p062-t176 pages=62 -->
-Indicateur n° 1 : Coût de la journée de détention
+- **Titre** : Indicateur n° 1 : Coût de la journée de détention
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2619,7 +2445,6 @@ Il s’agit à la fois, grâce à un dispositif de transition, de lutter contre 
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 63 -->
 
 Cet indicateur dépend de l’évolution du nombre de personnes condamnées sous écrou et du nombre de personnes éligibles à un aménagement de peine ; les aménagements de peines étant accordés au regard de la durée de la condamnation pour du reliquat de peine.
 
@@ -2627,10 +2452,8 @@ Cet indicateur traduit l’impact de la politique poursuivie qui est de voir dim
 
 Pour cet indicateur, la valeur 2006 consiste à prévoir une augmentation de 3 % de personnes bénéficiant d’un aménagement de peines. Le pourcentage d’évolution est volontairement peu élevé puisque la décision d’aménagement de peine dépend de l’autorité judiciaire.
 
-###### Indicateur n° 1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine (Placements sous surveillance électronique/Placements extérieurs/Semi-liberté)
-
 <!-- tableau id=p063-t217 pages=63 -->
-Indicateur n° 1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine (Placements sous surveillance électronique/Placements extérieurs/Semi-liberté)
+- **Titre** : Indicateur n° 1 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine (Placements sous surveillance électronique/Placements extérieurs/Semi-liberté)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,10 +2490,8 @@ Il est primordial que l’enfant conserve des relations régulières et satisfai
 
 Ces indicateurs restent soumis à des contraintes spatiales, comme la possibilité d’installation d’un local proche de l’établissement pénitentiaire ou l’existence d’un local répondant à des normes de superficie et de confort. (sanitaires jeux pour enfant). Mais ils doivent surtout être appréciés au regard de critères qualitatifs, tels que la présence de partenaires associatifs assurant l’animation des locaux, l’information des familles et la prévention.
 
-###### Indicateur n° 1 : Pourcentage d’établissements dotés de locaux d’accueil des familles
-
 <!-- tableau id=p063-t724 pages=63 -->
-Indicateur n° 1 : Pourcentage d’établissements dotés de locaux d’accueil des familles
+- **Titre** : Indicateur n° 1 : Pourcentage d’établissements dotés de locaux d’accueil des familles
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2679,7 +2500,6 @@ Indicateur n° 1 : Pourcentage d’établissements dotés de locaux d’accueil 
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 64 -->
 
 ###### Précisions méthodologiques :
 
@@ -2689,10 +2509,8 @@ Sources de données : Sous-direction des personnes placées sous main de justice
 
 Fréquence : annuelle au 31 décembre - Les données seront disponibles à partir du premier trimestre 2005.
 
-###### Indicateur n° 2 : Pourcentage d’établissements dotés d’espaces aménagés pour les enfants dans le cadre des parloirs traditionnels
-
 <!-- tableau id=p064-t202 pages=64 -->
-Indicateur n° 2 : Pourcentage d’établissements dotés d’espaces aménagés pour les enfants dans le cadre des parloirs traditionnels
+- **Titre** : Indicateur n° 2 : Pourcentage d’établissements dotés d’espaces aménagés pour les enfants dans le cadre des parloirs traditionnels
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2721,10 +2539,8 @@ L’accès aux soins en milieu pénitentiaire (unité de consultations et de soi
 
 Cet indicateur mesure la capacité d’organisation de l’administration pénitentiaire afin de permettre aux détenus d’accéder aux soins et en particulier à des consultations à l’extérieur de l’établissement. Les données utiles à la construction de cet indicateur sont intégralement maîtrisées par l’administration pénitentiaire et non par les services médicaux.
 
-###### Indicateur n° 1 : Nombre d’extractions médicales à l’extérieur, y compris affectation en UHSI
-
 <!-- tableau id=p064-t592 pages=64 -->
-Indicateur n° 1 : Nombre d’extractions médicales à l’extérieur, y compris affectation en UHSI
+- **Titre** : Indicateur n° 1 : Nombre d’extractions médicales à l’extérieur, y compris affectation en UHSI
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2744,7 +2560,6 @@ Fréquence : annuelle au 31 décembre.
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 65 -->
 
 L’indicateur est en construction. Les premières données, relatives à l’année 2005, seront disponibles dans le PAP joint au PLF 2007.
 
@@ -2778,10 +2593,8 @@ Les dispositifs de préparation à la sortie visent à créer un sas entre le mi
 
 Le projet de préparation à la sortie est ici plus axé sur les personnes bénéficiant d’une promesse d’embauche et mesurera donc plus particulièrement le dynamisme de la politique de partenariat entre l’ANPE et l’administration pénitentiaire.
 
-###### Indicateur n° 1 : Pourcentage de détenus bénéficiant d’une formation générale et professionnelle (avec un nombre d’heures plancher).
-
 <!-- tableau id=p065-t542 pages=65 -->
-Indicateur n° 1 : Pourcentage de détenus bénéficiant d’une formation générale et professionnelle (avec un nombre d’heures plancher).
+- **Titre** : Indicateur n° 1 : Pourcentage de détenus bénéficiant d’une formation générale et professionnelle (avec un nombre d’heures plancher).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2800,7 +2613,6 @@ Le numérateur comptabilise le nombre de détenus présents aux cours d’enseig
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 66 -->
 
 L'administration pénitentiaire donnera la répartition des personnes détenues en formation (1er indicateur) en deux catégories mentionnées ci-dessus (formation professionnelle sous indicateur 1 et enseignement général sous indicateur 2) et il sera fixé un nombre d’heures plancher en dessous duquel une personne n’est pas considérée comme scolarisée.
 
@@ -2826,10 +2638,8 @@ Sous-direction des personnes placées sous main de justice - bureau du travail, 
 
 ###### Fréquence : annuelle.
 
-###### Indicateur n° 2 : Pourcentage de détenus bénéficiant d’une activité rémunérée (travail et formation professionnelle).
-
 <!-- tableau id=p066-t408 pages=66 -->
-Indicateur n° 2 : Pourcentage de détenus bénéficiant d’une activité rémunérée (travail et formation professionnelle).
+- **Titre** : Indicateur n° 2 : Pourcentage de détenus bénéficiant d’une activité rémunérée (travail et formation professionnelle).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2854,10 +2664,8 @@ Sous-direction des personnes placées sous main de justice - bureau du travail, 
 
 Fréquence : L’indicateur sera la moyenne des 12 relevés.
 
-###### Indicateur n° 3 : Pourcentage de détenus bénéficiant d’un projet de préparation à la sortie.
-
 <!-- tableau id=p066-t654 pages=66 -->
-Indicateur n° 3 : Pourcentage de détenus bénéficiant d’un projet de préparation à la sortie.
+- **Titre** : Indicateur n° 3 : Pourcentage de détenus bénéficiant d’un projet de préparation à la sortie.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2872,7 +2680,6 @@ Indicateur n° 3 : Pourcentage de détenus bénéficiant d’un projet de prépa
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 67 -->
 
 dans une formation conventionnée ou dans une prestation agréée par l’ANPE. Le dénominateur est le nombre total de sortants de prison pour une année donnée.
 
@@ -2920,14 +2727,11 @@ Le schéma précise la période que l’on souhaite mesurer. Cet indicateur comp
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 68 -->
 
 On remarquera également que ce délai de traitement des dossiers dépend de la rapidité du juge d’application des peines à communiquer les éléments du dossier.
 
-###### Indicateur n° 1 : Délai moyen entre la notification par le juge d’application des peines et la date du premier entretien avec un travailleur social.
-
 <!-- tableau id=p068-t143 pages=68 -->
-Indicateur n° 1 : Délai moyen entre la notification par le juge d’application des peines et la date du premier entretien avec un travailleur social.
+- **Titre** : Indicateur n° 1 : Délai moyen entre la notification par le juge d’application des peines et la date du premier entretien avec un travailleur social.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2954,16 +2758,13 @@ Sources de données : L’application informatique APPI (Application des Peines,
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 69 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p069-t240 pages=69 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2979,10 +2780,8 @@ Sources de données : L’application informatique APPI (Application des Peines,
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p069-t491 pages=69 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2994,7 +2793,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | C administratifs et techniques |  | 2.825 | 2.828 | \+3 | 82.566.471 |
 | Total |  | 30.905 | 31.020 | \+115 | 1.356.898.699 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -3003,7 +2802,6 @@ Remarque méthodologique : La ventilation des crédits par catégorie d’emploi
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 70 -->
 
 ##### HYPOTHÈSES DE SORTIES
 
@@ -3048,7 +2846,6 @@ Les prévisions d’entrées des personnels titulaires  sont estimées à 2 358 
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 71 -->
 
 <!-- tableau id=p071-t078 pages=71 -->
 | Effectifs | A | B/CII | B | C' | C | TOTAL |
@@ -3100,12 +2897,9 @@ Une enveloppe pour les mesures catégorielles de 5,84 M€ a été prévue pour 
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 72 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p072-t122 pages=72 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -3127,10 +2921,8 @@ Le coût des prestations sociales et des allocations diverses prévues au titre 
 
 ##### Action n° 01 : Garde et contrôle des personnes placées sous main de justice
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p072-t462 pages=72 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3143,7 +2935,7 @@ Crédits demandés pour 2006
 La garde et la surveillance des personnes détenues constitue la fonction essentielle des personnels de l’administration pénitentiaire. Cette action comprend 21 413 ETPT au sein de la sous-action n°01 «  Personnels ».
 
 <!-- tableau id=p072-t609 pages=72 -->
-A l’occasion de cette mission, différents corps appartenant à la DAP sont appelés à agir.
+- **Titre** : A l’occasion de cette mission, différents corps appartenant à la DAP sont appelés à agir.
 
 |  |  |
 | --- | --- |
@@ -3162,7 +2954,6 @@ La majorité est constituée  des personnels de surveillance dont :
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 73 -->
 
 Déterminant : nombre de personnes placées sous main de justice.
 
@@ -3208,7 +2999,6 @@ La dotation comprend 561 M€ d’AE au titre des établissements pénitentiaire
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 74 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3276,7 +3066,6 @@ Opérations directes : 127,3 M€  AE/ 48,44 M€ en CP
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 75 -->
 
 - 3 M€ AE seront destinés à permettre une meilleure qualité des relations parents-enfant(s) à l’occasion des visites aux parloirs ;
 
@@ -3298,10 +3087,8 @@ Le montant des crédits d’intervention de cette action s’élèvent à 6 000 
 
 ##### Action n° 02 : Accueil des personnes en détention
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p075-t359 pages=75 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3335,7 +3122,6 @@ Le montant des crédits de fonctionnement de cette action s’élèvent à 349 3
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 76 -->
 
 ###### Sous-action n°02: Entretien des détenus
 
@@ -3403,7 +3189,6 @@ Cotisation payée par l’administration pénitentiaire par détenu : 1149,61€
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 77 -->
 
 Légère hausse due à l’augmentation de la durée moyenne d’incarcération, le désengagement de la part de remboursement de la sécurité sociale, ainsi qu’une présence de plus en plus importante de détenus indigents qui n’étaient pas suivi médicalement avant leur incarcération.
 
@@ -3463,14 +3248,11 @@ Par ailleurs, quelques subventions d’investissement sont versées aux collecti
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 78 -->
 
 ##### Action n° 03 : Accompagnement et réinsertion des personnes placées sous main de justice
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p078-t147 pages=78 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3526,7 +3308,6 @@ Travail dans le cadre du service de l’emploi pénitentiaire
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 79 -->
 
 Ces activités représentent 11 000 000 d’heures de travail.
 
@@ -3578,7 +3359,6 @@ Le coût , pour l’administration, est constitué par la rémunération des dé
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 80 -->
 
 Classe 1 : 12,55 € / jour
 
@@ -3608,10 +3388,8 @@ Des aides directes sont accordées aux PPSMJ par l’administration pénitentiai
 
 ##### Action n° 04 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p080-t424 pages=80 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3639,7 +3417,6 @@ Cette action regroupe, au sein de la sous-action n°01 « Personnels », les per
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t078 pages=81 -->
 |  |  |
@@ -3706,7 +3483,6 @@ Le montant des crédits d’investissement de cette action s’élève à 7 578 
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 82 -->
 
 ###### Sous-action n°02: Gestion
 
@@ -3718,10 +3494,8 @@ Il s’agit des dépenses des sièges des directions régionales et de l’admin
 
 ##### Action n° 05 : Formation (ENAP)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p082-t209 pages=82 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3765,7 +3539,6 @@ Des éléments de justification complémentaires figurent dans la parie « Opér
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 83 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3775,10 +3548,8 @@ Le montant des crédits d’investissement de cette action s’élève à 1 844 
 
 Il s’agit de dépenses de matériel et de mobilier immobilisé.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p083-t223 pages=83 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3786,21 +3557,18 @@ Il s’agit de dépenses de matériel et de mobilier immobilisé.
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.719.706.000 |  | 211.250.000 | 2.508.456.000 |
 |  | Total pour le programme | 5.542.852.261 |  | 2.134.836.260 | 3.408.016.001 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 84 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p084-t241 pages=84 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3809,10 +3577,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 26.754.891 | 26.754.891 | 26.754.891 | 26.754.891 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p084-t419 pages=84 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3823,18 +3589,16 @@ Consolidation des emplois
 
 En 2004, l’effectif attendu était de 241. L’ENAP bénéficiait pour cette période de 20 mises à disposition.
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p084-t572 pages=84 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
 | ENAP | XX | 233 |
 | Total général | XX | 233 |
-<!-- /tableau -->
 
-N.B. : sur les 233 effectifs employés par l’ENAP, 4 sont des emplois jeunes et 6 sont des contractuels.
+- **Note** : sur les 233 effectifs employés par l’ENAP, 4 sont des emplois jeunes et 6 sont des contractuels.
+<!-- /tableau -->
 
 ### Présentation des principaux opérateurs
 
@@ -3846,7 +3610,6 @@ La formation des personnels regroupe la formation initiale et les formations d�
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 85 -->
 
 (ENAP) ainsi que les actions de formation continue à caractère national.
 
@@ -3878,10 +3641,8 @@ Le décret n°2000-1328 du 26 décembre 2000 prévoit les modalités de cette tu
 
 - un arrêté du garde des Sceaux et du ministre chargé du budget détermine les conditions d’affectation à l’établissement des biens meubles et immeubles nécessaires à son fonctionnement.
 
-#### Financements de l’État
-
 <!-- tableau id=p085-t410 pages=85 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits d paiemen | e t |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3893,7 +3654,9 @@ Financements de l’État
 
 #### Budget prévisionnel de l’opérateur en 2005
 
-<!-- tableau id=p085-t570 pages=85 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p085-t570 pages=85 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel de l’opérateur en 2005
@@ -3903,8 +3666,9 @@ Budget prévisionnel de l’opérateur en 2005
 | 26 755 | 5 688 | 0 | 140 | 32 583 |
 <!-- /tableau -->
 
-<!-- tableau id=p085-t656 pages=85 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p085-t656 pages=85 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3915,21 +3679,18 @@ Le financement prévisionnel de l’extension définitive des bâtiments de l’
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 86 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p086-t102 pages=86 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
 | Emplois (ETPT) rémunérés par l’opérateur |  | 246 | 246 |
 | Autres emplois (ETPT) en fonction dans l’opérateur |  | 4 | 1 |
 | Total |  | 250 | 247 |
-<!-- /tableau -->
 
-N.B. : en prévision 2005 : 234 emplois budgétaires, 4 emplois jeunes et 8 contractuels (art 6). 4 agents sont mis à disposition auprès de l’opérateur. En prévision 2006 : 234 ETP, 4 emplois jeunes et 8 contractuels (art 6). 1 agent  est mis à disposition auprès de l’opérateur.
+- **Note** : en prévision 2005 : 234 emplois budgétaires, 4 emplois jeunes et 8 contractuels (art 6). 4 agents sont mis à disposition auprès de l’opérateur. En prévision 2006 : 234 ETP, 4 emplois jeunes et 8 contractuels (art 6). 1 agent est mis à disposition auprès de l’opérateur.
+<!-- /tableau -->
 
 L’augmentation des personnels à former et la mise en œuvre de nouvelles méthodes pédagogiques par simulation ainsi que la nouvelle formation des personnels administratifs a justifié les créations d’emplois réalisées en 2003, 2004 et 2005 dans le cadre de la loi de programmation et d’orientation pour la Justice (LOPJ).
 
@@ -3937,7 +3698,6 @@ Les élèves ne sont pas rémunérés par l’ENAP mais par les directions régi
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 87 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3973,12 +3733,9 @@ Formation (ENAP)
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 88 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p088-t129 pages=88 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -4050,7 +3807,6 @@ Coût par poste de travail : 1.000€.
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 107 : Administration pénitentiaire -->
-<!-- pied-page: 89 -->
 
 Tous les personnels exploitent un poste de travail, à l’exception des personnels de surveillance qui disposent d’une borne Internet pour accéder aux applications de l’administration pénitentiaire.
 
@@ -4112,7 +3868,6 @@ Les crédits correspondants ont été répartis avec la même clé que les dépe
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 91 -->
 
 # Programme 182 :
 
@@ -4120,16 +3875,13 @@ Les crédits correspondants ont été répartis avec la même clé que les dépe
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 92 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p092-t244 pages=92 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4140,10 +3892,8 @@ Autorisations d’engagement
 | Totaux |  | 372.714.426 | 339.047.454 | 26.900.000 | 3.074.173 | 741.736.053 | 238.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p092-t424 pages=92 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4156,14 +3906,11 @@ Crédits de paiement
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 93 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p093-t174 pages=93 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4174,10 +3921,8 @@ Autorisations d’engagement
 | Totaux | 321.191.231 | 336.695.645 | 24.670.034 | 3.074.173 | 685.631.083 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p093-t354 pages=93 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4190,12 +3935,9 @@ Crédits de paiement
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 94 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p094-t131 pages=94 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4218,14 +3960,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 95 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p095-t222 pages=95 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4248,7 +3987,6 @@ Action n°04 (4,54%)
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 96 -->
 
 ### Présentation du programme
 
@@ -4318,7 +4056,6 @@ La plupart des services éducatifs (PJJ et secteur associatif) peuvent se voir c
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 97 -->
 
 ### Présentation des actions
 
@@ -4368,7 +4105,6 @@ La loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités 
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 98 -->
 
 ##### Action n° 03 : Soutien
 
@@ -4408,7 +4144,6 @@ Par ailleurs il convient de noter que plusieurs objectifs et indicateurs déclin
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 99 -->
 
 La liste des objectifs et des indicateurs retenue pour le PLF 2006 complète et modifie la première ébauche présentée pour le PLF 2005, compte tenu d’une part des retours d’expériences et d’une concertation approfondie menée avec les professionnels de l’action éducative et d’autre part de la montée en charge de la construction des outils de suivi et de pilotage qui accompagne la modernisation du dialogue de gestion. Elle intègre la performance du secteur associatif habilité (SAH) de la PJJ (un logiciel d’activité venant d’être créé pour ce dernier) et permet donc des éléments de comparaison avec le secteur public (SP).
 
@@ -4428,10 +4163,8 @@ La présentation des objectifs et indicateurs s’articule successivement autour
 
 Cet objectif répond à l’obligation qu’a la PJJ de développer et de diversifier les réponses en mutualisant tous les moyens utiles dans leur diversité et leur spécificité (secteur public, secteur associatif, dispositifs partenariaux) pour favoriser la construction de parcours adaptés et individualisés pour les jeunes, y compris pendant l’incarcération, en organisant la complémentarité et la cohérence des prestations des différents services et établissements ainsi que leur réactivité Le respect de cette obligation impose la mise en place d’une articulation efficace entre les services afin d’assurer la cohérence des parcours tout en évitant le fractionnement des prises en charges. Il s’agit de mettre en place un suivi éducatif en continu englobant les temps d’incarcération (c’est à cette fin que des éducateurs assurent une présence quotidienne dans les quartiers mineurs et les établissements pénitentiaires pour mineurs) et de garantir que les différentes mesures ou fonctions mises en œuvre bénéficient d’une réelle complémentarité des compétences professionnelles. Parallèlement, il est nécessaire d’assurer la présence de la PJJ sur l’ensemble du territoire en lien avec les besoins locaux et les ressources de l’environnement. C’est dans cette optique que les projets départementaux et de services doivent être régulièrement réactualisés, qu’une articulation doit être prévue et rendue fonctionnelle avec les services de police et de gendarmerie, les services de l’Etat et les collectivités locales. C’est également avec cet objectif que la PJJ organise sa participation dans différents organismes locaux destinés à la prévention de la délinquance et à l’aide aux publics en difficulté (veille éducative, comité local de sécurité et de prévention de la délinquance…) et que des protocoles et des conventions sont établis avec les partenaires dans le cadre d’une complémentarité d’objectifs, de moyens et d’actions. La réactivité des services doit garantir des délais de prise en charge courts ainsi que la capacité à se mobiliser dans un contexte d’urgence. Les critères de performance retenus pour mesurer la réactivité sont les délais de prise en charge (dès lors que le service a été saisi par un magistrat). Cet indicateur doit se compléter avec un indicateur miroir dans les services judiciaires. En effet, c’est le délai global de réponse de la « mission justice » qui importe. Le second enjeu est plus spécifiquement, l’existence de dispositif d’accueil urgence qui permette de répondre à un besoin particulier lié aux situations de crise (dans lesquelles le jeune est en danger, se met en danger ou met les autres en danger).
 
-###### Indicateur n° 1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs)
-
 <!-- tableau id=p099-t660 pages=99 -->
-Indicateur n° 1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs)
+- **Titre** : Indicateur n° 1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4440,7 +4173,6 @@ Indicateur n° 1 : Taux de suivi éducatif continu auprès des mineurs incarcér
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 100 -->
 
 Cet indicateur décrit  la proportion des places en quartiers mineurs où s’exerce une intervention éducative continue des services de la PJJ sur le nombre total de places en quartiers mineurs. L’objectif est de couvrir, par l’intervention continue d’éducateurs PJJ, toutes les places de quartiers mineurs.
 
@@ -4450,10 +4182,8 @@ Sources des données : La direction de l’administration pénitentiaire fournit
 
 Explications sur la construction de l’indicateur n° 1 : L’objectif de la loi de programmation étant de couvrir en 2007 l’ensemble des quartiers mineurs par une intervention éducative continue en recensant le nombre de places en quartiers mineurs faisant l’objet d’une prise en charge éducative continue sur nombre total de places occupées en quartiers mineurs.
 
-###### Indicateur n° 2 : Délais de prise en charge (secteur public)
-
 <!-- tableau id=p100-t324 pages=100 -->
-Indicateur n° 2 : Délais de prise en charge (secteur public)
+- **Titre** : Indicateur n° 2 : Délais de prise en charge (secteur public)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4481,12 +4211,9 @@ Précision méthodologique : le réalisé pour l’ année 2003 ne figure pas da
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 101 -->
-
-###### Indicateur n° 3 : Taux de départements ayant mis en place un dispositif d’accueil d’urgence
 
 <!-- tableau id=p101-t138 pages=101 -->
-Indicateur n° 3 : Taux de départements ayant mis en place un dispositif d’accueil d’urgence
+- **Titre** : Indicateur n° 3 : Taux de départements ayant mis en place un dispositif d’accueil d’urgence
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4503,10 +4230,8 @@ Sources des données :  recensement régulier opéré par l’administration cen
 
 Mode de calcul : ratio entre le nombre de départements ayant mis en place un projet d’accueil d’urgence sur le nombre total de départements. Par projet d’accueil d’urgence, il faut entendre formalisation par un protocole d’accueil d’urgence ou mise en place d’une cellule opérationnelle avec les partenaires.
 
-###### Indicateur n° 4 : Taux de pluridisciplinarité des services et établissements (secteur public)
-
 <!-- tableau id=p101-t467 pages=101 -->
-Indicateur n° 4 : Taux de pluridisciplinarité des services et établissements (secteur public)
+- **Titre** : Indicateur n° 4 : Taux de pluridisciplinarité des services et établissements (secteur public)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4520,7 +4245,6 @@ Il s’agit dans un premier temps de se donner un objectif minimal de garantie d
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 102 -->
 
 Mode de calcul : Nombre de services de milieu ouvert et investigation (SP) qui comportent,  au sein de leurs effectifs réels, au moins une fonction santé (physique ou psychologique) et sociale en support de la fonction éducative / Nombre total de services et établissements de MO et  investigations.
 
@@ -4546,10 +4270,8 @@ Le critère de performance retenu est le suivi par le magistrat de la préconisa
 
 De façon complémentaire, évaluer la qualité des mesures d’investigations terminées permet de vérifier l'adéquation de la prestation aux attentes du magistrat.
 
-###### Indicateur n° 1 : Taux de suivi par les magistrats des préconisations PJJ formulées dans le cadre des investigations (secteur public et secteur associatif habilité)
-
 <!-- tableau id=p102-t474 pages=102 -->
-Indicateur n° 1 : Taux de suivi par les magistrats des préconisations PJJ formulées dans le cadre des investigations (secteur public et secteur associatif habilité)
+- **Titre** : Indicateur n° 1 : Taux de suivi par les magistrats des préconisations PJJ formulées dans le cadre des investigations (secteur public et secteur associatif habilité)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4571,12 +4293,9 @@ Le prévisionnel 2006 et la cible 2009 ne peuvent être fournis pour le PAP 2006
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 103 -->
-
-###### Indicateur n° 2 : Indice de qualité des mesures d’investigations réalisées par la PJJ (secteur public et secteur associatif habilité)
 
 <!-- tableau id=p103-t107 pages=103 -->
-Indicateur n° 2 : Indice de qualité des mesures d’investigations réalisées par la PJJ (secteur public et secteur associatif habilité)
+- **Titre** : Indicateur n° 2 : Indice de qualité des mesures d’investigations réalisées par la PJJ (secteur public et secteur associatif habilité)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4612,12 +4331,9 @@ En second lieu, il convient de comparer, par l’instauration de normes national
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 104 -->
-
-###### Indicateur n° 1 : Taux d’occupation des établissements
 
 <!-- tableau id=p104-t097 pages=104 -->
-Indicateur n° 1 : Taux d’occupation des établissements
+- **Titre** : Indicateur n° 1 : Taux d’occupation des établissements
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4640,10 +4356,8 @@ Actuellement les données relatives aux journées CER-CPI (journées financées)
 
 Sources des données : Logiciel d’activité PJJ SP (GAME (journées réalisées), données d’inventaire sur les capacités théoriques des établissements ; logiciel d’activité IMAGES mis en place en 2005 avec premiers résultats début 2006 .
 
-###### Indicateur n° 2 : Taux d’activité par catégorie de personnel pour chaque type de mesure (secteur public)
-
 <!-- tableau id=p104-t527 pages=104 -->
-Indicateur n° 2 : Taux d’activité par catégorie de personnel pour chaque type de mesure (secteur public)
+- **Titre** : Indicateur n° 2 : Taux d’activité par catégorie de personnel pour chaque type de mesure (secteur public)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4664,12 +4378,9 @@ Source de données : Logiciel MICADO, croisement GAME et SIRH.
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 105 -->
-
-###### Indicateur n° 3 : Coût complet des mesures judiciaires par journée ou par acte
 
 <!-- tableau id=p105-t097 pages=105 -->
-Indicateur n° 3 : Coût complet des mesures judiciaires par journée ou par acte
+- **Titre** : Indicateur n° 3 : Coût complet des mesures judiciaires par journée ou par acte
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4707,7 +4418,6 @@ Les charges indirectes (action soutien et formation continue) sont ajoutées au 
 
 <!-- p. 106 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 106 -->
 
 Equipement : coût moyen par catégorie de service sur 10 ans.
 
@@ -4749,7 +4459,6 @@ L’hétérogénéité des dispositifs de placement, tant dans le secteur public
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 107 -->
 
 D’autre part les contraintes immobilières posent actuellement une double difficulté pour le secteur public :
 
@@ -4777,10 +4486,8 @@ Le critère d'efficacité finale retenu est l'évolution favorable de la situati
 
 Le dernier cas de figure devra conduire à construire une échelle de gravité des motifs des décisions judiciaires au civil.
 
-###### Indicateur n° 1 : Taux d’évolution favorable de la situation des mineurs en danger (secteur public)
-
 <!-- tableau id=p107-t542 pages=107 -->
-Indicateur n° 1 : Taux d’évolution favorable de la situation des mineurs en danger (secteur public)
+- **Titre** : Indicateur n° 1 : Taux d’évolution favorable de la situation des mineurs en danger (secteur public)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4794,7 +4501,6 @@ Mode de calcul : Nombre de mesures prononcées en application de l’article 375
 
 <!-- p. 108 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 108 -->
 
 Source de données : Panel mineurs, à partir de la détermination d’indicateurs d’évolution de la situation de danger (échelle de gravité) puis travail sur un échantillon.
 
@@ -4804,10 +4510,8 @@ Le prévisionnel 2006 et la cible 2009 ne peuvent être fournis pour le PAP 2006
 
 ###### Objectif n° 5 (du point de vue du citoyen) : Favoriser par l’action éducative l’intégration sociale, l’insertion scolaire et professionnelle des jeunes sous mandat judiciaire.
 
-###### Indicateur n° 1 : Taux d’inscription dans des dispositifs de droit commun en fin de mesure
-
 <!-- tableau id=p108-t283 pages=108 -->
-Indicateur n° 1 : Taux d’inscription dans des dispositifs de droit commun en fin de mesure
+- **Titre** : Indicateur n° 1 : Taux d’inscription dans des dispositifs de droit commun en fin de mesure
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4837,7 +4541,6 @@ En revanche, la réitération s’entend d’une personne qui, alors qu’elle n
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 109 -->
 
 Pour la mesure de cet objectif, il paraît nécessaire de ne tenir compte que des condamnations devenues définitives, tant pour la réitération que pour la récidive. En effet, il importe de ne pas tenir compte de la réitération de faits qui n’aboutiraient pas à une condamnation, pour tenir compte de la présomption d’innocence.
 
@@ -4845,10 +4548,8 @@ Un critère d'efficacité retenu consiste à mesurer la part des jeunes qui n'on
 
 Un second critère d'efficacité consiste à évaluer une amélioration du respect des personnes et des règles par le jeune pris en charge à l'issue de l'intervention éducative.
 
-###### Indicateur n° 1 : Part des jeunes pris en charge au pénal qui n’ont ni récidivé ni réitéré dans l’année qui suit la clôture de la mesure
-
 <!-- tableau id=p109-t206 pages=109 -->
-Indicateur n° 1 : Part des jeunes pris en charge au pénal qui n’ont ni récidivé ni réitéré dans l’année qui suit la clôture de la mesure
+- **Titre** : Indicateur n° 1 : Part des jeunes pris en charge au pénal qui n’ont ni récidivé ni réitéré dans l’année qui suit la clôture de la mesure
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4878,7 +4579,6 @@ La réparation pénale est une mesure éducative prononcée à l’égard d’un
 
 <!-- p. 110 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 110 -->
 
 Le travail d’intérêt général est une peine consistant pour le condamné à effectuer un travail non rémunéré au profit d’une collectivité publique ou d’une association agréée. Elle est prononcée à l’encontre de mineurs délinquants âgés de 16 à 18 ans, à titre principal ou comme obligation assortissant une peine d’emprisonnement avec sursis.
 
@@ -4900,10 +4600,8 @@ Afin d’évaluer les réponses à ce besoin de justice et de prise de conscienc
 
 Il convient de noter que cet indicateur est interdépendant entre les services judiciaires et PJJ. En effet, si celle-ci doit favoriser les modalités de mise en œuvre de ces différentes mesures, sanctions et peines, la prescription de celle ci dépend de la souveraineté du magistrat.
 
-###### Indicateur n° 1 : Part des jeunes pris en charge au pénal pour lesquels une démarche envers la victime ou la société a été mise en oeuvre (secteur public)
-
 <!-- tableau id=p110-t500 pages=110 -->
-Indicateur n° 1 : Part des jeunes pris en charge au pénal pour lesquels une démarche envers la victime ou la société a été mise en oeuvre (secteur public)
+- **Titre** : Indicateur n° 1 : Part des jeunes pris en charge au pénal pour lesquels une démarche envers la victime ou la société a été mise en oeuvre (secteur public)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4918,16 +4616,13 @@ Les résultats obtenus pour le secteur public en 2003-2005 peuvent d’ores et d
 
 <!-- p. 111 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 111 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p111-t240 pages=111 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4942,10 +4637,8 @@ Les résultats obtenus pour le secteur public en 2003-2005 peuvent d’ores et d
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p111-t486 pages=111 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -4956,7 +4649,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | C administratifs et techniques |  | 2.423 | 2.429 | \+6 | 78.681.185 |
 | Total |  | 8.699 | 8.730 | \+31 | 372.714.426 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -4967,7 +4660,6 @@ Le plafond d’emplois du programme est de 8.730 personnels en équivalents temp
 
 <!-- p. 112 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 112 -->
 
 - 12 ETPT dans la catégorie magistrats,
 
@@ -5025,7 +4717,6 @@ Le solde entre les entrées et les sorties correspond à 61 entrées nettes. Il 
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 113 -->
 
 ##### AUTRES EFFETS DE STRUCTURE
 
@@ -5051,10 +4742,8 @@ Ce budget 2006 intègre une partie de la rémunération des agents de justice, a
 
 Une enveloppe pour les mesures catégorielles de 1,761 M€ a été prévue pour le programme « Protection judiciaire de la jeunesse » dont 0,59 M€ au titre de transformations d’emplois. Le reste des crédits, soit 1,17 M€, sera notamment consacré à des mesures de revalorisations indemnitaires.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p113-t472 pages=113 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -5077,7 +4766,6 @@ Les personnels des structures éducatives ( établissements d’hébergement col
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 114 -->
 
 ##### LES EFFECTIFS RÉMUNÉRÉS ET L’ACTIVITÉ DES SERVICES Actions 1 et 2 ( services opérationnels )
 
@@ -5117,7 +4805,6 @@ Cette 2nde méthode aboutit au même montant global pour 2006 et permet d’esti
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 115 -->
 
 Hormis ces 2 exceptions, il a été décidé de justifier la demande de crédits de fonctionnement au moyen du seul coût global de fonctionnement à la journée, et ce, dans un souci de cohérence avec le secteur associatif habilité (SAH). C’est en effet la méthode de justification de la demande budgétaire utilisée depuis de nombreuses années pour le SAH.
 
@@ -5129,10 +4816,8 @@ Cette dépense ne concerne pas particulièrement l’une des actions de la PJJ, 
 
 ##### Action n° 01 : Mise en oeuvre des mesures judiciaires : mineurs délinquants
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p115-t305 pages=115 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5164,16 +4849,13 @@ Pour les dispositifs spécialisés sur les mineurs délinquants (centres éducat
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 116 -->
 
 Pour les autres dispositifs, les crédits de fonctionnement sont imputés sur l’action 1 au prorata de l’activité répartie au plan national entres les mesures pénales et les mesures civiles.
 
 Les crédits utilisés par les centres de jour sont, au préalable, répartis à parts égales sur le milieu ouvert et le placement. En effet, les centres de jour exercent une activité d’accompagnement au bénéfice des jeunes faisant l’objet d’une mesure éducative de placement ou de milieu ouvert.
 
-###### Exécution 2004
-
 <!-- tableau id=p116-t167 pages=116 -->
-Exécution 2004
+- **Titre** : Exécution 2004
 
 | Récapitulatif mineurs délinquants | Unité | Volume 2004 | Prix 2004 | Coûts 2004 |
 | --- | --- | --- | --- | --- |
@@ -5189,10 +4871,8 @@ Exécution 2004
 
 Les besoins en crédits sont établis en fonction de l’évolution de l’activité, dans les différents dispositifs, avec notamment un ajustement des dotations pour l’ouverture des CEF et en tenant compte de l’évolution des prix et charges locatives sur une base forfaitaire.
 
-###### Prévisions 2005 et 2006
-
 <!-- tableau id=p116-t373 pages=116 -->
-Prévisions 2005 et 2006
+- **Titre** : Prévisions 2005 et 2006
 
 | Récapitulatif mineurs délinquants | Unité | 2005 Evolution volume en % sur 2004 | 2006 Puis évolution volume en % sur 2005 | 2005 Evolution prix en % sur 2004 | 2006 Puis évolution prix en % sur 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -5224,12 +4904,9 @@ Ces crédits correspondent aux prestations réalisées par les établissements e
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 117 -->
-
-###### Exécution de l'activité 2004
 
 <!-- tableau id=p117-t090 pages=117 -->
-Exécution de l'activité 2004
+- **Titre** : Exécution de l'activité 2004
 
 | Récapitulatif mineurs délinquants | Unité | Volume | Prix | Exécution 2004 |
 | --- | --- | --- | --- | --- |
@@ -5245,10 +4922,8 @@ Exécution de l'activité 2004
 
 La création des centres éducatifs fermés produit à l’ouverture des prix de journée forts, les prix de journée moyens vont se stabiliser dans les années à venir.
 
-###### Prévision de charges rattachées à l'exercice 2006
-
 <!-- tableau id=p117-t310 pages=117 -->
-Prévision de charges rattachées à l'exercice 2006
+- **Titre** : Prévision de charges rattachées à l'exercice 2006
 
 | Récapitulatif mineurs délinquants | Unité | Volume 2006 | Prix 2006 | Coût 2006 |
 | --- | --- | --- | --- | --- |
@@ -5263,7 +4938,7 @@ Prévision de charges rattachées à l'exercice 2006
 <!-- /tableau -->
 
 <!-- tableau id=p117-t450 pages=117 -->
-Prévision du besoin en autorisations d'engagement pour 2006 en millions d'Euros
+- **Titre** : Prévision du besoin en autorisations d'engagement pour 2006 en millions d'Euros
 
 | Récapitulatif mineurs délinquants | Charge 2006 | 11/12 de la charge 2006 | Report habituel 2005 sur 2006 (1/12 de la charge 2005) | Répartition de l'autorisation d'engagement 2006 |
 | --- | --- | --- | --- | --- |
@@ -5281,7 +4956,6 @@ Par convention, le montant des autorisations d’engagement est égal aux crédi
 
 <!-- p. 118 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 118 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT LIEES AU CONTENTIEUX
 
@@ -5295,10 +4969,8 @@ Les acquisitions immobilières pour les établissements éducatifs, actions n°0
 
 ##### Action n° 02 : Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p118-t376 pages=118 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5326,7 +4998,6 @@ Les crédits de fonctionnement courant de cette action couvrent les dépenses d�
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 119 -->
 
 Les crédits justifiés sous cette rubrique concernent également les dépenses immobilières et de logistiques inscrites au titre 5. Ils concernent les frais de grosses réparations et l’acquisition des véhicules. Ces crédits correspondent à 1.936.830 € d’autorisations d’engagement et à 1.936.830 € de crédits de paiement sur le titre 5.
 
@@ -5336,10 +5007,8 @@ Il n’existe pas de dispositif spécialisé pour les mesures civiles, les créd
 
 Les crédits utilisés par les centres de jour sont, au préalable, répartis à parts égales sur le milieu ouvert et le placement. En effet les centres de jour exercent une activité d’accompagnement au bénéfice des jeunes faisant l’objet d’une mesure éducative de placement ou de milieu ouvert.
 
-###### Exécution 2004
-
 <!-- tableau id=p119-t215 pages=119 -->
-Exécution 2004
+- **Titre** : Exécution 2004
 
 | Récapitulatif mineurs en danger et jeunes majeurs | Unité | Volume 2004 | Prix 2004 | Coûts 2004 |
 | --- | --- | --- | --- | --- |
@@ -5353,10 +5022,8 @@ Exécution 2004
 
 Les besoins en crédits sont établis en fonction de l’évolution de l’activité, dans les différents dispositifs, et en tenant compte de l’évolution des prix et charges locatives sur une base forfaitaire.
 
-###### Prévisions 2005 et 2006
-
 <!-- tableau id=p119-t385 pages=119 -->
-Prévisions 2005 et 2006
+- **Titre** : Prévisions 2005 et 2006
 
 | Récapitulatif mineurs en danger et jeunes majeurs | Unité | 2005 Evolution volume en % sur 2004 | 2006 Puis évolution volume en % sur 2005 | 2005 Evolution prix en % sur 2004 | 2006 Puis évolution prix en % sur 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -5384,12 +5051,9 @@ Ces crédits correspondent aux prestations réalisées par les établissements e
 
 <!-- p. 120 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 120 -->
-
-###### Exécution de l'activité 2004
 
 <!-- tableau id=p120-t090 pages=120 -->
-Exécution de l'activité 2004
+- **Titre** : Exécution de l'activité 2004
 
 | Récapitulatif mineurs en danger ou jeunes majeurs | Unité | Volume | Prix | Exécution 2004 |
 | --- | --- | --- | --- | --- |
@@ -5403,10 +5067,8 @@ Exécution de l'activité 2004
 
 La direction de la protection judiciaire de la jeunesse a  mené une réflexion sur la prise en charge des jeunes majeurs qui l'a amenée, en lien avec les magistrats et les associations, à trouver des réponses pédagogiques plus  diversifiées, mieux adaptées et moins onéreuses.
 
-###### Prévision de charges rattachées à l'exercice 2006
-
 <!-- tableau id=p120-t293 pages=120 -->
-Prévision de charges rattachées à l'exercice 2006
+- **Titre** : Prévision de charges rattachées à l'exercice 2006
 
 | Récapitulatif mineurs en danger ou jeunes majeurs | Unité | Volume 2006 | Prix 2006 | Coût 2006 |
 | --- | --- | --- | --- | --- |
@@ -5418,10 +5080,8 @@ Prévision de charges rattachées à l'exercice 2006
 | Total titre 3 |  |  |  | 136 564 048 |
 <!-- /tableau -->
 
-###### Prévision du besoin en autorisations d'engagement pour 2006 en millions d'Euros
-
 <!-- tableau id=p120-t445 pages=120 -->
-Prévision du besoin en autorisations d'engagement pour 2006 en millions d'Euros
+- **Titre** : Prévision du besoin en autorisations d'engagement pour 2006 en millions d'Euros
 
 | Récapitulatif mineurs en danger ou jeunes majeurs | Charge 2006 | 11/12 de la charge 2006 | Report habituel 2005 sur 2006 (1/12 de la charge 2005) | Répartition de l'autorisation d'engagement 2006 |
 | --- | --- | --- | --- | --- |
@@ -5441,7 +5101,6 @@ Les dépenses de fonctionnement liées au contentieux sont prévues à hauteur d
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 121 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -5451,10 +5110,8 @@ Les acquisitions immobilières pour les établissements éducatifs, action n°01
 
 ##### Action n° 03 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p121-t311 pages=121 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5482,7 +5139,6 @@ L’évolution des dépenses de l’action soutien est proportionnelle à l’é
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 122 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT LIEES AU CONTENTIEUX
 
@@ -5522,10 +5178,8 @@ Par convention, les dépenses d’équipement correspondant aux opérations immo
 
 1 M € est employé au lancement des opérations nouvelles inscrites en 2006.
 
-###### Echéancier des crédits de paiement associés aux autorisations d'engagement
-
 <!-- tableau id=p122-t632 pages=122 -->
-Echéancier des crédits de paiement associés aux autorisations d'engagement
+- **Titre** : Echéancier des crédits de paiement associés aux autorisations d'engagement
 
 | en euros | Autorisations d’engagement › En cours après reports | Autorisations d’engagement › Inscrites pour 2006 | Crédits de paiement › Inscrits pour 2006 Sur AE Sur AE 2006 antérieures | Crédits de paiement › Inscrits pour 2006 Sur AE Sur AE 2006 antérieures | Crédits de paiement › A ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5534,7 +5188,6 @@ Echéancier des crédits de paiement associés aux autorisations d'engagement
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 123 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -5548,10 +5201,8 @@ Les subventions ne contribuant pas directement à la réalisation des mesures ju
 
 ##### Action n° 04 : Formation (Centre national de formation et d’études)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p123-t372 pages=123 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5579,12 +5230,9 @@ L’ensemble des dépenses de fonctionnement courant pour 2004 est ramenée au n
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 124 -->
-
-###### Exécution 2004
 
 <!-- tableau id=p124-t104 pages=124 -->
-Exécution 2004
+- **Titre** : Exécution 2004
 
 | Récapitulatif formation | Unité | Volume 2004 | Prix 2004 | Coûts 2004 |
 | --- | --- | --- | --- | --- |
@@ -5617,10 +5265,8 @@ Les crédits d’équipement en dépenses immobilières et de logistique, inscri
 
 6 M € sont affectés à l’opération de délocalisation du Centre National de Formation des Educateurs à Roubaix
 
-###### Echéancier des crédits de paiement associés aux autorisations d'engagement
-
 <!-- tableau id=p124-t551 pages=124 -->
-Echéancier des crédits de paiement associés aux autorisations d'engagement
+- **Titre** : Echéancier des crédits de paiement associés aux autorisations d'engagement
 
 | en euros | Autorisations d’engagement › En cours après reports | Autorisations d’engagement › Inscrites pour 2006 | Crédits de paiement › Inscrits pour 2006 Sur AE Sur AE 2006 antérieures | Crédits de paiement › Inscrits pour 2006 Sur AE Sur AE 2006 antérieures | Crédits de paiement › A ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5629,12 +5275,9 @@ Echéancier des crédits de paiement associés aux autorisations d'engagement
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 125 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p125-t125 pages=125 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5642,12 +5285,11 @@ Echéancier des crédits de paiement associés aux autorisations d'engagement
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 96.008.000 |  | 15.098.000 | 80.910.000 |
 |  | Total pour le programme | 837.744.053 |  | 737.736.053 | 100.008.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 126 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -5681,12 +5323,9 @@ Formation (CNFE)
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 127 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p127-t130 pages=127 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -5736,7 +5375,6 @@ L’action formation est d’abord répartie sur les actions « Mise en œuvre d
 
 <!-- p. 128 -->
 <!-- entete-page: PLF 2006 Programme 182 : Protection judiciaire de la jeunesse -->
-<!-- pied-page: 128 -->
 
 ##### LES FONCTIONS DE SOUTIEN
 
@@ -5766,7 +5404,6 @@ Le montant de l’action soutien du programme PJJ est réparti au prorata des d�
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 129 -->
 
 # Programme 101 :
 
@@ -5774,16 +5411,13 @@ Le montant de l’action soutien du programme PJJ est réparti au prorata des d�
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 130 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p130-t244 pages=130 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5793,10 +5427,8 @@ Autorisations d’engagement
 | Totaux |  | 27.719.589 | 4.157.960 | 313.963.336 | 345.840.885 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p130-t387 pages=130 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5808,14 +5440,11 @@ Crédits de paiement
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 131 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p131-t174 pages=131 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -5825,10 +5454,8 @@ Autorisations d’engagement
 | Totaux | 21.227.902 | 4.156.315 | 307.970.509 | 333.354.726 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p131-t317 pages=131 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -5840,12 +5467,9 @@ Crédits de paiement
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 132 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p132-t131 pages=132 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5866,14 +5490,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 133 -->
 
 #### Évaluation des dépenses fiscales2
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p133-t180 pages=133 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p133-t180 pages=133 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -5885,14 +5507,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 134 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 134 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p134-t222 pages=134 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5912,7 +5531,6 @@ Action n°03 (3,12%)
 
 <!-- p. 135 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 135 -->
 
 ### Présentation du programme
 
@@ -5950,7 +5568,6 @@ Le programme est structuré en trois actions : aide juridictionnelle, développe
 
 <!-- p. 136 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 136 -->
 
 ### Présentation des actions
 
@@ -5988,7 +5605,6 @@ La maîtrise de la dépense constitue un enjeu de l’action ; elle est rendue d
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 137 -->
 
 ##### Action n° 02 : Développement de l’accès au droit et du réseau judiciaire de proximité
 
@@ -6026,7 +5642,6 @@ Cette mission de l’institution judiciaire s’inscrit dans le cadre d’une so
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: 138 -->
 
 - Le troisième objectif vise enfin à développer l’assistance aux victimes par le réseau spécialisé des associations d’aide aux victimes conventionnées par les cours d’appel et le ministère de la justice. Dans ce cadre, il est prévu une identification de l’évolution du nombre de victimes reçues, et suivies, ainsi qu’une évaluation de la dépense de subvention versée aux associations tant locales que nationales. L’évolution de cet indicateur permettra d’évaluer le dynamisme des associations, leur capacité à aller au-devant des usagers et leur présence sur le terrain. Cette action mobilise de nombreux acteurs de terrain (environ 170 associations et plus de 1.200 agents dont près de 800 sont salariés) et fait l’objet de partenariats financiers locaux.
 
@@ -6064,7 +5679,6 @@ Situés principalement au siège des Tribunaux de grande instance, les bureaux d
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 139 - -->
 
 L’admission conditionne l’ouverture du droit à la prise en charge de la représentation ou de l’assistance ainsi qu’aux frais de procédure. Il conditionne par là même le déroulement de l’instance. Ainsi un trop long délai d’instruction peut constituer pour le justiciable un motif de non poursuite des procédures auxquelles il a droit. L’amélioration des délais de traitement facilite donc l’accès à la justice.
 
@@ -6080,10 +5694,8 @@ Corollaire de l’indicateur précédent, cet indicateur doit permettre de compa
 
 L’évaluation des résultats de cet indicateur pourra se traduire par la mise en œuvre de redéploiements internes en matière de ressources humaines et logistiques.
 
-###### Indicateur n° 1 : Délai moyen national de traitement des demandes d’admissions à l’aide juridictionnelle.
-
 <!-- tableau id=p139-t361 pages=139 -->
-Indicateur n° 1 : Délai moyen national de traitement des demandes d’admissions à l’aide juridictionnelle.
+- **Titre** : Indicateur n° 1 : Délai moyen national de traitement des demandes d’admissions à l’aide juridictionnelle.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6100,10 +5712,8 @@ La valeur cible de 2 mois correspond à un délai considéré comme raisonnable 
 
 Source des données : Ministère de la Justice ; Direction de l’administration générale et de l’équipement ; sous direction de la statistique, des études et de la documentation - Répertoire de l’aide juridictionnelle.
 
-###### Indicateur n° 2 : Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen d’instruction est supérieur à deux mois.
-
 <!-- tableau id=p139-t671 pages=139 -->
-Indicateur n° 2 : Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen d’instruction est supérieur à deux mois.
+- **Titre** : Indicateur n° 2 : Pourcentage de bureaux d’aide juridictionnelle dont le délai moyen d’instruction est supérieur à deux mois.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6116,7 +5726,6 @@ Cet indicateur est en cours de construction. Il ressort des bilans d’activité
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 140 - -->
 
 La valeur cible de 10% représente donc un objectif de réduction de plus de 50% par rapport à l’estimation 2004 du pourcentage de bureaux d’aide juridictionnelle dont le délai moyen d’instruction est supérieur à 60 jours.
 
@@ -6128,10 +5737,8 @@ L’indicateur retenu (dépense de traitement par le bureau d’aide juridiction
 
 Il comprend la dépense budgétaire quelle que soit sa nature (dont masse salariale, fonctionnement du bureau d’aide juridictionnelle, vacations des magistrats honoraires, etc.).
 
-###### Indicateur n° 1 : Dépense de traitement d’une décision d’aide juridictionnelle par le bureau d’aide juridictionnelle.
-
 <!-- tableau id=p140-t316 pages=140 -->
-Indicateur n° 1 : Dépense de traitement d’une décision d’aide juridictionnelle par le bureau d’aide juridictionnelle.
+- **Titre** : Indicateur n° 1 : Dépense de traitement d’une décision d’aide juridictionnelle par le bureau d’aide juridictionnelle.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6162,14 +5769,11 @@ La mesure de la qualité du service rendu aux usagers dans ce domaine et de l’
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 141 - -->
 
 Cet indicateur traduit la performance des CDAD dans la mesure où l’institution d’un CDAD permet  d’organiser un système de permanences juridiques qui se caractérise par une amélioration de la couverture du département en structures et dispositifs permettant au plus grand nombre d’habitants d’avoir accès à de l’information juridique et à une aide aux démarches, et d’autre part par une offre plus adaptée aux besoins de publics fragilisés.
 
-###### Indicateur n° 1 : Enquête de satisfaction.
-
 <!-- tableau id=p141-t206 pages=141 -->
-Indicateur n° 1 : Enquête de satisfaction.
+- **Titre** : Indicateur n° 1 : Enquête de satisfaction.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6185,10 +5789,8 @@ L’indicateur est en cours de construction ; le taux de satisfaction retenu com
 
 Les premières données, relatives à l’année 2006, seront disponibles dans le PAP joint au PLF 2008.
 
-###### Indicateur n° 2 : Nombre de personnes ayant accès aux permanences juridiques organisées par les CDAD/population couverte par les CDAD.
-
 <!-- tableau id=p141-t420 pages=141 -->
-Indicateur n° 2 : Nombre de personnes ayant accès aux permanences juridiques organisées par les CDAD/population couverte par les CDAD.
+- **Titre** : Indicateur n° 2 : Nombre de personnes ayant accès aux permanences juridiques organisées par les CDAD/population couverte par les CDAD.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6213,14 +5815,11 @@ Près de la moitié des requêtes présentées devant les CIVI sont traitées en
 
 <!-- p. 142 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 142 - -->
 
 La valeur cible a été fixée à 4 mois en 2009 compte tenu d'une part de l'étiage très important des délais actuels des CIVI (de 2 mois à 1 an) et d'autre part de la diversité des contentieux soumis à ces juridictions (les délais sont notablement allongés en cas d'expertise).
 
-###### Indicateur n° 1 : Durée moyenne de traitement des requêtes des commissions d’indemnisations des victimes d’infraction
-
 <!-- tableau id=p142-t143 pages=142 -->
-Indicateur n° 1 : Durée moyenne de traitement des requêtes des commissions d’indemnisations des victimes d’infraction
+- **Titre** : Indicateur n° 1 : Durée moyenne de traitement des requêtes des commissions d’indemnisations des victimes d’infraction
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6243,10 +5842,8 @@ Une enquête nationale effectuée tous les deux ans permettra de suivre des vict
 
 Les opinions exprimées par les victimes porteront sur les délais, les modalités de recouvrement de l’indemnisation et du suivi par l’institution judiciaire de l’exécution des indemnisations.
 
-###### Indicateur n° 1 : Indice de satisfaction des victimes d’infractions.
-
 <!-- tableau id=p142-t453 pages=142 -->
-Indicateur n° 1 : Indice de satisfaction des victimes d’infractions.
+- **Titre** : Indicateur n° 1 : Indice de satisfaction des victimes d’infractions.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6268,7 +5865,6 @@ Il est en cours de construction; les premières données, recueillies au cours d
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 143 - -->
 
 ###### Objectif n° 6 (du point de vue du contribuable) : Développer l’assistance aux victimes par le réseau spécialisé d’associations d’aide aux victimes.
 
@@ -6284,10 +5880,8 @@ Cet indicateur est subdivisé en deux sous-indicateurs (nombre de victimes reçu
 
 - Evolution de la dépense de subvention versée à l’INAVEM pour le 08VICTIMES : il s’agit d’un indicateur d’efficience portant sur le rapport entre le coût de ce dispositif intégralement supporté par le ministère de la justice et le nombre de personnes appelantes, écoutées et orientées.
 
-###### Indicateur n° 1 : Evolution N/N-1 du nombre de victimes accueillies par les associations et du nombre de dossiers suivis par les associations.
-
 <!-- tableau id=p143-t439 pages=143 -->
-Indicateur n° 1 : Evolution N/N-1 du nombre de victimes accueillies par les associations et du nombre de dossiers suivis par les associations.
+- **Titre** : Indicateur n° 1 : Evolution N/N-1 du nombre de victimes accueillies par les associations et du nombre de dossiers suivis par les associations.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6301,10 +5895,8 @@ Source des données : Le questionnaire annuel de la Chancellerie appelé « donn
 
 La donnée s’apprécie en évolution. Elle pourra être corrélée au montant annuel de subvention déléguée.
 
-###### Indicateur n° 2 : Coût par victime appelante, écoutée et orientée au Numéro National d’aide aux victimes, géré par l’INAVEM.
-
 <!-- tableau id=p143-t608 pages=143 -->
-Indicateur n° 2 : Coût par victime appelante, écoutée et orientée au Numéro National d’aide aux victimes, géré par l’INAVEM.
+- **Titre** : Indicateur n° 2 : Coût par victime appelante, écoutée et orientée au Numéro National d’aide aux victimes, géré par l’INAVEM.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6319,22 +5911,18 @@ Les premières données relatives à l’année 2005 seront disponibles en 2006.
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 144 - -->
 
 Source des données : Bilan annuel de fonctionnement du 08VICTIMES et réunions du comité de pilotage mis en place dans le cadre de la convention pluriannuelle d’objectifs avec l’INAVEM.
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 145 - -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p145-t240 pages=145 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6348,10 +5936,8 @@ Source des données : Bilan annuel de fonctionnement du 08VICTIMES et réunions 
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p145-t450 pages=145 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -6362,7 +5948,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | C administratifs et techniques |  | 397 | 397 | 0 | 14.622.083 |
 | Total |  | 660 | 660 | 0 | 27.719.589 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -6377,7 +5963,6 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement (ta
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 146 - -->
 
 Le montant de la cotisation employeur au compte d’affectation spéciale des pensions au titre des personnels civils (49,9%) et ATI (0,3%) est de 5,35M€.
 
@@ -6385,10 +5970,8 @@ Pour les emplois localisés en administration centrale, les éléments relatifs 
 
 Pour les emplois déconcentrés, les éléments relatifs aux effets de structure, à la masse salariale et à l’action sociale, ont été appréhendés globalement pour l’ensemble des fonctionnaires des services judiciaires et peuvent être appréciés au regard de ceux décrits pour les fonctionnaires dans le programme 166 « Justice judiciaire».
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p146-t243 pages=146 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -6404,8 +5987,9 @@ Effectifs et activité des services
 
 ##### CRÉDITS CONTRACTUALISÉS DANS LE CADRE DES CONTRATS DE PLAN ÉTAT-RÉGIONS
 
-<!-- tableau id=p146-t445 pages=146 unite="(en millions  d’euros)" -->
-l
+<!-- tableau id=p146-t445 pages=146 -->
+- **Titre** : l
+- **Unité** : (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -6419,10 +6003,8 @@ La génération des CPER 2000-2006 a permis de sensibiliser les régions à la r
 
 ##### Action n° 01 : Aide juridictionnelle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p146-t700 pages=146 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6432,7 +6014,6 @@ Crédits demandés pour 2006
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 147 - -->
 
 ##### Ventilation des effectifs
 
@@ -6454,10 +6035,8 @@ L’aide juridictionnelle, l’aide à l’intervention de l’avocat au cours d
 
 Par ailleurs, l’Etat majore la dotation  accordée au titre de certaines de ces aides aux barreaux qui concluent des protocoles d’amélioration de la défense avec les juridictions.
 
-###### 1. L’aide juridictionnelle le nombre de bénéficiaires
-
 <!-- tableau id=p147-t454 pages=147 -->
-\1. L’aide juridictionnelle le nombre de bénéficiaires
+- **Titre** : 1. L’aide juridictionnelle le nombre de bénéficiaires
 
 | Nombre d’admissions /Année | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 (p) | 2006 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6483,7 +6062,6 @@ En 2006 la dépense moyenne prévue par admission civile  correspond à  500 €
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 148 - -->
 
 ###### 2. Aide à l’intervention de l’avocat au cours de la garde à vue nombre de bénéficiaires
 
@@ -6537,14 +6115,11 @@ En 2006, l’augmentation de la dépense correspond à la hausse de l’assiette
 
 <!-- p. 149 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 149 - -->
 
 ##### Action n° 02 : Développement de l’accès au droit et du réseau judiciaire de proximité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p149-t147 pages=149 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6582,7 +6157,6 @@ Il s’agit, pour l’Etat, d’une contribution qui répond à un double object
 
 <!-- p. 150 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 150 - -->
 
 - dans la perspective d’une déclinaison locale de la politique publique d’accès au droit, soutenir financièrement la mise en œuvre annuelle du programme d’action du CDAD déterminé par les membres de droit composant le GIP.
 
@@ -6624,14 +6198,11 @@ Soutien à l’action d’associations nationales oeuvrant dans le domaine de l�
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 151 - -->
 
 ##### Action n° 03 : Aide aux victimes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p151-t147 pages=151 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6667,7 +6238,6 @@ Cette même année, 832 salariés sont intervenus, dont 42,7 % sont des juristes
 
 <!-- p. 152 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 152 - -->
 
 <!-- tableau id=p152-t078 pages=152 -->
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 Prévisions (B) | 2006 Prévisions (B) |
@@ -6716,7 +6286,6 @@ Parallèlement,  les associations sont confrontées, alors que les co-financemen
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 153 - -->
 
 Enfin, compte tenu de la mise en place du 08VICTIMES et des campagnes d’information menées en 2005, la tendance de progression d’activité en volume devrait être maintenue.
 
@@ -6761,12 +6330,9 @@ Le ministère de la justice entend poursuivre, pour la quatrième année conséc
 
 <!-- p. 154 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 154 - -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p154-t125 pages=154 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -6774,21 +6340,18 @@ Le ministère de la justice entend poursuivre, pour la quatrième année conséc
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 345.840.885 |  | 345.840.885 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 155 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 155 - -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p155-t241 pages=155 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6797,10 +6360,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 3.973.355 | 3.973.355 | 3.975.000 | 3.975.000 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p155-t408 pages=155 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -6811,7 +6372,6 @@ Consolidation des emplois
 
 <!-- p. 156 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 156 - -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6841,10 +6401,8 @@ Aide aux victimes
 
 JUSTICE JUDICIAIRE
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p156-t535 pages=156 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -6864,7 +6422,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2006 Programme 101 : Accès au droit et à la justice -->
-<!-- pied-page: - 157 - -->
 
 ##### Observations
 
@@ -6906,7 +6463,6 @@ Les crédits relatifs au programme 213 « Conduite et pilotage de la politique d
 
 <!-- p. 159 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 159 -->
 
 # Programme 213 :
 
@@ -6916,16 +6472,13 @@ Les crédits relatifs au programme 213 « Conduite et pilotage de la politique d
 
 <!-- p. 160 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 160 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p160-t244 pages=160 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6940,10 +6493,8 @@ Autorisations d’engagement
 | Totaux |  | 100.071.727 | 193.108.177 | 28.930.000 | 600.176 | 322.710.080 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p160-t477 pages=160 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6960,14 +6511,11 @@ Crédits de paiement
 
 <!-- p. 161 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 161 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p161-t174 pages=161 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6982,10 +6530,8 @@ Autorisations d’engagement
 | Totaux | 78.526.104 | 136.809.923 | 18.750.000 | 3.600.176 | 237.686.203 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p161-t406 pages=161 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7002,12 +6548,9 @@ Crédits de paiement
 
 <!-- p. 162 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 162 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p162-t131 pages=162 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7031,14 +6574,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 163 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 163 -->
 
 #### Évaluation des dépenses fiscales3
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p163-t180 pages=163 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p163-t180 pages=163 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -7049,14 +6590,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 164 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 164 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p164-t222 pages=164 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7091,7 +6629,6 @@ Action n°08 (0,25%)
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 165 -->
 
 ### Présentation du programme
 
@@ -7153,7 +6690,6 @@ Ses moyens sont constitués :
 
 <!-- p. 166 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 166 -->
 
 ##### Action n° 02 : Activité normative
 
@@ -7205,7 +6741,6 @@ Cette action regroupe les fonctions transversales de soutien et l’activité de
 
 <!-- p. 167 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 167 -->
 
 -préparation et suivi de l'exécution du budget ;
 
@@ -7271,7 +6806,6 @@ Les crédits de fonctionnement qui lui sont nécessaires sont inscrits au budget
 
 <!-- p. 168 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 168 -->
 
 ##### Action n° 07 : Ordre de la Légion d’honneur
 
@@ -7327,12 +6861,9 @@ L’objectif de performance s’applique pour les textes d’initiative Chancell
 
 <!-- p. 169 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 169 -->
-
-###### Indicateur n° 1 : Taux de publication des décrets d’application des lois.
 
 <!-- tableau id=p169-t097 pages=169 -->
-Indicateur n° 1 : Taux de publication des décrets d’application des lois.
+- **Titre** : Indicateur n° 1 : Taux de publication des décrets d’application des lois.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7354,10 +6885,8 @@ L’objectif est d’améliorer la réactivité des services de l’administrati
 
 L’indicateur permet de mettre en lumière les éventuelles difficultés dues au traitement des dossiers par les services de la direction de l'administration générale et de l'équipement et sur lesquels celle-ci a une réelle responsabilité.
 
-###### Indicateur n° 1 : Délai moyen d’affectation d’un agent par type de recrutement.
-
 <!-- tableau id=p169-t399 pages=169 -->
-Indicateur n° 1 : Délai moyen d’affectation d’un agent par type de recrutement.
+- **Titre** : Indicateur n° 1 : Délai moyen d’affectation d’un agent par type de recrutement.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7379,10 +6908,8 @@ Dans une perspective d'amélioration de la maîtrise des coûts de gestion des p
 
 L’indicateur choisi permet d’adosser l’objectif à la dépense budgétaire réelle.
 
-###### Indicateur n° 1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale
-
 <!-- tableau id=p169-t678 pages=169 -->
-Indicateur n° 1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale
+- **Titre** : Indicateur n° 1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7394,7 +6921,6 @@ Indicateur n° 1 : Dépense moyenne, pour le bureau du personnel, de la gestion 
 
 <!-- p. 170 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 170 -->
 
 ###### Précisions méthodologiques sur l’indicateur :
 
@@ -7408,10 +6934,8 @@ L’objectif poursuivi doit être atteint grâce à une meilleure maîtrise des 
 
 Des d’indicateurs simples et facilement mesurables, au nombre de trois, permettront d’évaluer l’amélioration de l’efficience dans la gestion des projets immobiliers.
 
-###### Indicateur n° 1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€)
-
 <!-- tableau id=p170-t285 pages=170 -->
-Indicateur n° 1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€)
+- **Titre** : Indicateur n° 1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7431,10 +6955,8 @@ Valeurs 2005 = 9 opérations (7 judiciaires, 2 pénitentiaires) : durée de réa
 
 Valeurs 2006 = 30 opérations (25 judiciaires et 5 pénitentiaires) pour un montant supérieur à 1 000 000 € sur les 210 opérations en cours (180 judiciaires et 30 pénitentiaires). Un dépassement cumulé de 39 mois est attendu toutes opérations confondues, soit + 5,28 %.
 
-###### Indicateur n° 2 : Coût du m2 judiciaire et pénitentiaire construit et rénové des opérations supérieures à 1 M€
-
 <!-- tableau id=p170-t617 pages=170 -->
-Indicateur n° 2 : Coût du m2 judiciaire et pénitentiaire construit et rénové des opérations supérieures à 1 M€
+- **Titre** : Indicateur n° 2 : Coût du m2 judiciaire et pénitentiaire construit et rénové des opérations supérieures à 1 M€
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7452,7 +6974,6 @@ Les bâtiments judiciaires et pénitentiaires se distinguent au travers de plusi
 
 <!-- p. 171 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 171 -->
 
 - Les établissements pénitentiaires sont des lieux d’hébergement et d’activité surveillée bénéficiant d’une protection active (systèmes de détection automatique, anti-intrusion, biométrie, filins….) et passive (béton renforcé, miradors…) en adéquation avec la population pénale.
 
@@ -7468,10 +6989,8 @@ Valeurs 2005 = 7 opérations de construction (5 judiciaires, 2 pénitentiaires) 
 
 Valeurs 2006 = 30 opérations (25 judiciaires et 5 pénitentiaires) représentant un cumul de 89 334 m2 et un coût global de 176 074 960 € soit un ratio de 1 971 €/m2.
 
-###### Indicateur n° 3 : Dépassement du coût pour les opérations livrées dans l’année en valeur absolue et en pourcentage.
-
 <!-- tableau id=p171-t325 pages=171 -->
-Indicateur n° 3 : Dépassement du coût pour les opérations livrées dans l’année en valeur absolue et en pourcentage.
+- **Titre** : Indicateur n° 3 : Dépassement du coût pour les opérations livrées dans l’année en valeur absolue et en pourcentage.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7499,12 +7018,9 @@ Dans une optique de plus grande efficacité de la gestion des moyens des service
 
 <!-- p. 172 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 172 -->
-
-###### Indicateur n° 1 : Dépense de soutien logistique par agent d’administration centrale.
 
 <!-- tableau id=p172-t097 pages=172 -->
-Indicateur n° 1 : Dépense de soutien logistique par agent d’administration centrale.
+- **Titre** : Indicateur n° 1 : Dépense de soutien logistique par agent d’administration centrale.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7527,10 +7043,8 @@ En attendant la mise en exploitation des projets actuels, les indicateurs pertin
 
 La mesure de ces indicateurs sur les projets passés est en cours.
 
-###### Indicateur n° 1 : Pourcentage de respect de la durée de livraison des opérations (> à 1 M€) pour les opérations livrées dans l’année.
-
 <!-- tableau id=p172-t438 pages=172 -->
-Indicateur n° 1 : Pourcentage de respect de la durée de livraison des opérations (> à 1 M€) pour les opérations livrées dans l’année.
+- **Titre** : Indicateur n° 1 : Pourcentage de respect de la durée de livraison des opérations (> à 1 M€) pour les opérations livrées dans l’année.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7553,10 +7067,8 @@ Le schéma directeur informatique prévoit le développement de nouveaux projets
 
 La cible correspond à l'horizon du schéma directeur. Compte tenu de l'incertitude pesant tant sur les dates de notification des marchés que sur les budgets, il n'est pas possible de connaître en cible le nombre de projets qui seront livrés à la maîtrise d'ouvrage au delà de l'année qui vient.
 
-###### Indicateur n° 2 : Pourcentage de dépassement du coût contractuel. pour les projets d’un montant > à 3 M€
-
 <!-- tableau id=p172-t698 pages=172 -->
-Indicateur n° 2 : Pourcentage de dépassement du coût contractuel. pour les projets d’un montant > à 3 M€
+- **Titre** : Indicateur n° 2 : Pourcentage de dépassement du coût contractuel. pour les projets d’un montant > à 3 M€
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7565,7 +7077,6 @@ Indicateur n° 2 : Pourcentage de dépassement du coût contractuel. pour les pr
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 173 -->
 
 ###### Précisions méthodologiques :
 
@@ -7585,16 +7096,13 @@ La cible affichée constitue un objectif raisonnable (et poursuivi avec constanc
 
 <!-- p. 174 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 174 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p174-t240 pages=174 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7613,10 +7121,8 @@ La cible affichée constitue un objectif raisonnable (et poursuivi avec constanc
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p174-t536 pages=174 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7627,7 +7133,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | C administratifs et techniques |  |  | 526 | 540 | \+14 | 21.245.994 |
 |  | Total |  | 1.556 | 1.590 | \+34 | 100.071.727 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -7636,7 +7142,6 @@ Remarque méthodologique : La ventilation des crédits par catégorie d’emploi
 
 <!-- p. 175 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 175 -->
 
 Le programme “ conduite et pilotage de la politique de la justice ” comprend 1.500 ETPT (hors CNIL), dont la répartition s’établit comme suit : 12,93 % de magistrats de l'ordre judiciaire, 34,8 % de personnels d’encadrement y compris 19 agents mis à disposition), 3,8 % de personnels de catégorie B métiers du greffe, de l’insertion et de l’éducatif, 13,6% de personnels de catégorie B administratifs et technique et 34,87 % de personnels de catégorie C administratifs et techniques.
 
@@ -7668,7 +7173,6 @@ Le coût moyen indiciaire et indemnitaire hors charges sociales d’un agent du 
 
 <!-- p. 176 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 176 -->
 
 ##### AUTRES EFFETS DE STRUCTURE
 
@@ -7688,10 +7192,8 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement (ta
 
 Une enveloppe pour les mesures catégorielles de 0,88 M€ a été prévue pour le programme 213 dont 0,72 M€ de revalorisations indemnitaires. Le reste des crédits inscrits sera consacré à des transformations d’emplois et des repyramidages ainsi qu’à l’extension de la nouvelle bonification indiciaire (encadrement supérieur…).
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p176-t442 pages=176 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -7712,7 +7214,6 @@ Le programme comprend 1.590 ETPT (hors opérateurs) La répartition des ETPT en 
 
 <!-- p. 177 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 177 -->
 
 <!-- tableau id=p177-t078 pages=177 -->
 | Actions du programme 213 | Répartition en % des ETPT |
@@ -7751,7 +7252,6 @@ Le budget de l’informatique nationale se décompose autour de trois axes:
 
 <!-- p. 178 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 178 -->
 
 La consolidation des crédits de l’informatique nationale s’établit comme suit :
 
@@ -7812,10 +7312,9 @@ En titre V : Deux projets vivent en 2006 :
 
 <!-- p. 179 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 179 -->
 
 <!-- tableau id=p179-t109 pages=179 -->
-Les principales mesures de l’année
+- **Titre** : Les principales mesures de l’année
 
 | Informatique – hors grands projets- (titre 3) | (en millions d’euros) |
 | --- | --- |
@@ -7853,15 +7352,18 @@ Ces 45,82 M€ se répartissent en : 3,34 M€ de rémunération de personnels (
 | CP | 2,31 | 2,47 | 3,49 | 9,22 | 8,11 | 8,21 | 8,67 | 42,48 |
 <!-- /tableau -->
 
-<!-- tableau id=p179-t593 pages=179 unite="(en millions  d’euros)" -->
-Crédits de paiement pour l’exercice 2006
+<!-- tableau id=p179-t593 pages=179 -->
+- **Titre** : Crédits de paiement pour l’exercice 2006
+- **Unité** : (en millions d’euros)
 
 |  | Intitulé du grand projet : Cassiopée | Dépenses de personnel › Titre 2 |
 | --- | --- | --- |
 | Autorisations d’engagement et crédits de paiement |  | 0,49 |
 <!-- /tableau -->
 
-<!-- tableau id=p179-t673 pages=179 unite="(en millions  d’euros)" -->
+<!-- tableau id=p179-t673 pages=179 -->
+- **Unité** : (en millions d’euros)
+
 | Intitulé du grand projet : Cassiopée | Crédits hors dépenses de personnel › Titre 3 | Crédits hors dépenses de personnel › Titre 5 | Crédits hors dépenses de personnel › Total |
 | --- | --- | --- | --- |
 | Autorisations d’engagement | 12,86 | 0 | 12,86 |
@@ -7871,7 +7373,6 @@ Crédits de paiement pour l’exercice 2006
 
 <!-- p. 180 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 180 -->
 
 Nota : Les crédits de paiement éventuels en titre V sont inclus à ce stade dans les 9,22 M€  de CP de fonctionnement (opération d’équipement des plate-forme centrales de Cassiopée dotée de 2,74 M€. en AP et CP en 2005).
 
@@ -7886,7 +7387,7 @@ Le projet SIRH a pour objet de doter le ministère – hors Conseil d’Etat- d�
 - la dépense totale initialement prévue pour ce projet est de 22 M€ (de 2004 à 2008).;
 
 <!-- tableau id=p180-t294 pages=180 -->
-Les 22 M€ du projet se répartissent en : - Etudes : 2,26 M€, Acquisition-paramétrage : 7,02 M€, Déploiement : 11,11 M€, Personnel : env. 1 M€, Logiciels et divers : 0,4 M€.
+- **Titre** : Les 22 M€ du projet se répartissent en : - Etudes : 2,26 M€, Acquisition-paramétrage : 7,02 M€, Déploiement : 11,11 M€, Personnel : env. 1 M€, Logiciels et divers : 0,4 M€.
 
 | Crédits hors personnel | 2004 | 2005 | 2006 | 2007 | 2008 | Total (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7906,15 +7407,18 @@ Le calendrier de réalisation est le suivant :
 
 - 2007 – 2008 déploiement opérationnel
 
-<!-- tableau id=p180-t510 pages=180 unite="(en millions  d’euros)" -->
-Crédits de paiement pour l’exercice 2006
+<!-- tableau id=p180-t510 pages=180 -->
+- **Titre** : Crédits de paiement pour l’exercice 2006
+- **Unité** : (en millions d’euros)
 
 |  | Intitulé du grand projet : SIRH | Dépenses de personnel › Titre 2 |
 | --- | --- | --- |
 | Autorisations d’engagement et crédits de paiement |  | 0,25 |
 <!-- /tableau -->
 
-<!-- tableau id=p180-t566 pages=180 unite="(en millions  d’euros)" -->
+<!-- tableau id=p180-t566 pages=180 -->
+- **Unité** : (en millions d’euros)
+
 | Intitulé du grand projet : SIRH | Crédits hors dépenses de personnel › Titre 3 | Crédits hors dépenses de personnel › Titre 5 | Crédits hors dépenses de personnel › Total |
 | --- | --- | --- | --- |
 | Autorisations d’engagement | 0,24 | 18,00 | 18,24 |
@@ -7924,16 +7428,13 @@ Crédits de paiement pour l’exercice 2006
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 181 -->
 
 ### Justification par action
 
 ##### Action n° 01 : État major : ministres, cabinets, bureau du cabinet, communication
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p181-t179 pages=181 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7941,10 +7442,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 3.495.266 | 11.650.622 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p181-t282 pages=181 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 | Catégorie | ETPT |
 | --- | --- |
@@ -7980,7 +7479,6 @@ La loi d’orientation et de programmation pour la justice du 9 septembre 2002 a
 
 <!-- p. 182 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 182 -->
 
 - Le suivi des médias et accompagnement des relations presse :
 
@@ -7996,10 +7494,8 @@ Il a par ailleurs été décidé la mise en place d’un outil de mesure de l’
 
 ##### Action n° 02 : Activité normative
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p182-t396 pages=182 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8007,10 +7503,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 0 | 20.709.001 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p182-t499 pages=182 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 | Catégorie | ETPT |
 | --- | --- |
@@ -8034,14 +7528,11 @@ L’action « activité normative » a pour finalité de regrouper les fonctions
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 183 -->
 
 ##### Action n° 03 : Évaluation, contrôle, études et recherche
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p183-t147 pages=183 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8049,10 +7540,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 1.898.295 | 11.430.855 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p183-t250 pages=183 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 | Catégorie | ETPT |
 | --- | --- |
@@ -8090,7 +7579,6 @@ On distingue deux catégories :
 
 <!-- p. 184 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 184 -->
 
 ###### 24 % du budget est destiné aux études sous-traitées
 
@@ -8109,7 +7597,7 @@ Par ailleurs, 251.541 € sont affectés au Centre national de recherche scienti
 ###### PRINCIPALES MESURES DE L’ANNÉE
 
 <!-- tableau id=p184-t363 pages=184 -->
-[Intitulé de la mesure]  (titre 3) (en millions d’euros)
+- **Titre** : [Intitulé de la mesure]  (titre 3) (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -8120,10 +7608,8 @@ Par ailleurs, 251.541 € sont affectés au Centre national de recherche scienti
 
 ##### Action n° 04 : Gestion administrative commune
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p184-t496 pages=184 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8131,10 +7617,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 131.330.380 | 186.899.386 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p184-t599 pages=184 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 | Catégorie | ETPT |
 | --- | --- |
@@ -8150,7 +7634,6 @@ Les personnels de l’action n°04 se répartissent entre ceux des sous-directio
 
 <!-- p. 185 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 185 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -8206,7 +7689,6 @@ Les fluides représentent 450.000 €, le nettoyage des locaux est estimé 600.0
 
 <!-- p. 186 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 186 -->
 
 ###### Dépenses de fonctionnement courant
 
@@ -8260,7 +7742,6 @@ D’un montant de 21.646.554 € en 2006 (21.337.738 € hors handicap), son bud
 
 <!-- p. 187 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 187 -->
 
 Le ratio par agent (effectif budgétaire) en 2005 est de 293,22 € (hors crédits d’investissement), il était de 251,11 € en 2000. En 2006, le ratio par agent (ETPT) est de 302,90 €  (hors crédits d’investissement).
 
@@ -8296,7 +7777,6 @@ En ministériel, une subvention à la fondation d’Aguesseau qui permet à cell
 
 <!-- p. 188 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 188 -->
 
 ###### 4) La mutuelle
 
@@ -8340,14 +7820,13 @@ Soit un ratio par agent de 8,27 €.
 
 <!-- p. 189 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 189 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 Il est prévu une subvention pour charges de service public à l’agence de maîtrise d’ouvrage des travaux du ministère de la Justice d’un montant de 8.002.795 euros en autorisations d’engagement et de 8.002.795 euros en crédits de paiement. Des éléments complémentaires figurent dans la partie « opérateurs » du projet annuel de performance.
 
 <!-- tableau id=p189-t195 pages=189 -->
-[Intitulé de la mesure]  (titre 3) (en millions d’euros)
+- **Titre** : [Intitulé de la mesure]  (titre 3) (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -8358,10 +7837,8 @@ Il est prévu une subvention pour charges de service public à l’agence de ma�
 
 ##### Action n° 05 : Commission nationale informatique et libertés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p189-t328 pages=189 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8372,7 +7849,7 @@ Crédits demandés pour 2006
 ##### Ventilation des effectifs
 
 <!-- tableau id=p189-t458 pages=189 -->
-La commission nationale informatique et libertés comprend en 2006, 90 équivalents temps plein travaillés (ETPT) répartis comme suit :
+- **Titre** : La commission nationale informatique et libertés comprend en 2006, 90 équivalents temps plein travaillés (ETPT) répartis comme suit :
 
 | Catégorie | ETPT |
 | --- | --- |
@@ -8383,7 +7860,7 @@ La commission nationale informatique et libertés comprend en 2006, 90 équivale
 <!-- /tableau -->
 
 <!-- tableau id=p189-t566 pages=189 -->
-Eléments d’activité de la commission nationale informatique et libertés :
+- **Titre** : Eléments d’activité de la commission nationale informatique et libertés :
 
 |  | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8395,7 +7872,6 @@ Eléments d’activité de la commission nationale informatique et libertés :
 
 <!-- p. 190 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 190 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -8461,7 +7937,6 @@ Ces dépenses se répartissent pour 62% dans les loyers, 36 % dans les dépenses
 
 <!-- p. 191 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 191 -->
 
 ##### DÉPENSES D’INFORMATIQUE
 
@@ -8475,10 +7950,8 @@ Les principales mesures pour la Cnil en 2006 concernent notamment son projet de 
 
 ##### Action n° 06 : Haut Conseil au commissariat aux comptes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p191-t414 pages=191 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8486,10 +7959,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 300.000 | 1.075.861 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p191-t517 pages=191 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 | Catégorie | ETPT |
 | --- | --- |
@@ -8507,14 +7978,11 @@ Il s’agit des crédits nécessaires au fonctionnement du Haut Conseil au commi
 
 <!-- p. 192 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 192 -->
 
 ##### Action n° 07 : Ordre de la Légion d’honneur
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p192-t147 pages=192 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8532,10 +8000,8 @@ Il est prévu une subvention pour charges de service public à la Grande Chancel
 
 ##### Action n° 08 : Ordre de la Libération
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p192-t424 pages=192 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8553,12 +8019,9 @@ Il est prévu une subvention pour charges de service public à la Chancellerie d
 
 <!-- p. 193 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 193 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p193-t125 pages=193 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -8566,21 +8029,18 @@ Il est prévu une subvention pour charges de service public à la Chancellerie d
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 29.580.000 |  | 2.000.000 | 27.580.000 |
 |  | Total pour le programme | 352.290.080 |  | 264.688.790 | 87.601.290 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 194 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 194 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p194-t241 pages=194 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8589,10 +8049,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 26.050.992 | 26.050.992 | 32.961.345 | 32.961.345 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p194-t409 pages=194 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -8601,10 +8059,8 @@ Consolidation des emplois
 | Total général |  | 2.032 | 2.074 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p194-t561 pages=194 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -8617,7 +8073,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 195 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 195 -->
 
 ### Présentation des principaux opérateurs
 
@@ -8635,10 +8090,8 @@ Enfin, l'Agence peut exercer à l'étranger une activité de conseil, après acc
 
 Dans le programme conduite et pilotage des politiques publiques, n'est comprise que la subvention permettant le financement des dépenses de fonctionnement de l'AMOTMJ. Les autorisations d'engagement et les crédits de paiement liés à la réalisation des opérations d'investissement sont inscrites dans les programmes "services judiciaires" et "administration pénitentiaire".
 
-#### Financements de l’État
-
 <!-- tableau id=p195-t430 pages=195 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8651,7 +8104,9 @@ L'Agence gère, hors budget, sur la classe 4 du PCG, des autorisations de progra
 
 #### Budget prévisionnel de l’opérateur
 
-<!-- tableau id=p195-t630 pages=195 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p195-t630 pages=195 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel de l’opérateur
@@ -8663,7 +8118,6 @@ Budget prévisionnel de l’opérateur
 
 <!-- p. 196 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 196 -->
 
 <!-- tableau id=p196-t088 pages=196 -->
 Dépenses de l’opérateur
@@ -8677,10 +8131,8 @@ en milliers  d’euros)
 
 (1) hors dotation aux amortissements : 143
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p196-t212 pages=196 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -8707,10 +8159,8 @@ Il lui appartient de favoriser la constitution et la mobilisation d’un potenti
 
 -pourcentage de dépassement du coût contractuel pour les recherches terminées en 2004 : + 0,90 %
 
-#### Financements de l’État
-
 <!-- tableau id=p196-t587 pages=196 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action n° 3 Mission de recherche › "Droit et Justice" | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8720,12 +8170,10 @@ Financements de l’État
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 197 -->
 
-#### Budget prévisionnel de l’opérateur
-
-<!-- tableau id=p197-t105 pages=197 unite="(en milliers d’euros)" -->
-Budget prévisionnel de l’opérateur
+<!-- tableau id=p197-t105 pages=197 -->
+- **Titre** : Budget prévisionnel de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 |  | Subventions de l’État | Autres subventions et dotations | Ressources de | Ressources de › Ressources fiscales | l’opérateur | l’opérateur › Ressources propres et autres |  | Total |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8738,10 +8186,8 @@ Budget prévisionnel de l’opérateur
 |  | Total |  |  | 66 |  | 94 |  | 1 002 |  | 1 162 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p197-t329 pages=197 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -8768,7 +8214,6 @@ Les objectifs de la grande chancellerie, du musée national et des maisons d’�
 
 <!-- p. 198 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 198 -->
 
 fondés, non pas sur la sélection des meilleures élèves, mais sur la qualité de l’éducation et de l’enseignement qui y sont prodigués.
 
@@ -8782,10 +8227,8 @@ fondés, non pas sur la sélection des meilleures élèves, mais sur la qualité
 | › B.T.S. | 95 % | 85 % | 100 % |
 <!-- /tableau -->
 
-#### Financements de l’État
-
 <!-- tableau id=p198-t293 pages=198 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action n° 7 Grande Chancellerie de la Légion d’Honneur | LFI 2005 › Autorisations d’engagement |  | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8800,7 +8243,7 @@ En 2006, la subvention comprend l’impact des pensions pour les personnels.
 (en milliers  d’euros)
 
 <!-- tableau id=p198-t476 pages=198 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -8812,10 +8255,8 @@ Ressources de l’opérateur
 12 559 4 432 1 280 18 270
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p198-t643 pages=198 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -8826,7 +8267,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 199 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 199 -->
 
 ##### Chancellerie de l’Ordre de la Libération
 
@@ -8862,10 +8302,8 @@ Des visites de groupes ayant fait la demande d’un conférencier, se chiffrent 
 
 L’Ordre de la Libération a attribué au cours de l’année 2004, 27 secours aux Compagnons ou familles de Compagnons de la Libération et Médaillés de la Résistance Française. Le montant moyen d’un secours annuel s’élève à 2 309 euros.
 
-#### Financements de l’État
-
 <!-- tableau id=p199-t526 pages=199 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action 8 Chancellerie de l’Ordre de la Libération | LFI 2005 › Autorisations d’engagement |  | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8877,7 +8315,9 @@ En 2006, la subvention comprend l’impact des pensions pour les personnels.
 
 #### Budget prévisionnel de l’opérateur
 
-<!-- tableau id=p199-t694 pages=199 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p199-t694 pages=199 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel de l’opérateur
@@ -8889,20 +8329,18 @@ Budget prévisionnel de l’opérateur
 
 <!-- p. 200 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 200 -->
 
-<!-- tableau id=p200-t101 pages=200 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p200-t101 pages=200 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 548 | 138 | 141 | 827 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p200-t200 pages=200 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -8913,7 +8351,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 201 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 201 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -8961,12 +8398,9 @@ Ordre de la Libération
 
 <!-- p. 202 -->
 <!-- entete-page: PLF 2006 Programme 213 : Conduite et pilotage de la politique de la justice et organismes rattachés -->
-<!-- pied-page: 202 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p202-t129 pages=202 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |

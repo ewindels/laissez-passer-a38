@@ -116,10 +116,8 @@ La mission Crédits non répartis regroupant deux programmes différents dans le
 
 ### 1.1 La programmation initiale
 
-###### Tableau n° 1 : Exécution 2017 et programmation 2018 de la mission Crédits non répartis
-
 <!-- tableau id=p008-t364 pages=8 -->
-Tableau n° 1 :  Exécution 2017 et programmation 2018 de la mission Crédits non répartis
+- **Titre** : Tableau n° 1 :  Exécution 2017 et programmation 2018 de la mission Crédits non répartis
 
 | En M€ |  | PLF 2017 | LFI 2017 | Exéc. 2017 | PLF 2018 | LFI 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -468,15 +466,15 @@ La dotation pour dépenses accidentelles et imprévisibles dispose en LFI 2019, 
 ###### Tableau n° 2 : La mission Crédits non répartis au sein de la LPFP
 
 <!-- tableau id=p023-t275 pages=23 -->
-2018-2022
+- **Titre** : 2018-2022
 
 | Crédits de paiement (en Md€) | LFI 2017 | LFI 2017 (format 2018) | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Projet de LPFP | 0,02 | 0,02 | 0,41 | 0,52 | 1,36 |
 | LPFP | 0,02 | 0,02 | 0,12 | 0,12 | 0,85 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La loi de programmation des finances publiques pour les années 2018 à 2022 prévoit une augmentation conséquente des crédits de paiement de la mission à l’horizon 2020, multipliant par 7 les montants de l’année 2018, et par 35 ceux de l’année 2017.
 
@@ -516,10 +514,8 @@ L’augmentation envisagée des crédits alloués au programme par la loi de pro
 
 26 COUR DES COMPTES
 
-#### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p026-t232 pages=26 -->
-Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |

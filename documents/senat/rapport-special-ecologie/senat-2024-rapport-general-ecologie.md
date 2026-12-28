@@ -410,7 +410,7 @@ Cette progression des CP est toutefois inférieure à l’inflation, évaluée �
 <!-- entete-page: - 23 - -->
 
 <!-- tableau id=p023-t147 pages=23 -->
-Évolution des crédits de la mission « Écologie, mobilité et développement durables »
+- **Titre** : Évolution des crédits de la mission « Écologie, mobilité et développement durables »
 
 | Programmes | LFI 2023 › AE | LFI 2023 › CP | PLF pour 2024 › AE | PLF pour 2024 › CP | Évolution PLF 2024/ LFI 2023 › AE | Évolution PLF 2024/ LFI 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -507,7 +507,7 @@ Le schéma d’emploi prévu en lettre-plafond est de 250 ETPT. Le relèvement s
 Le rapporteur spécial avait exprimé à plusieurs reprises sa crainte d’une « perte de compétence » du ministère de la transition écologique et de la cohésion des territoires, en réduisant le nombre de postes de catégories A et B par rapport à ceux de catégorie C. Sur ce point, les évolutions prévues dans le projet de loi de finances et pour les années à venir vont dans le bon sens.
 
 <!-- tableau id=p027-t563 pages=27 -->
-Solde du schéma d’emplois du programme 217
+- **Titre** : Solde du schéma d’emplois du programme 217
 
 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -515,11 +515,10 @@ Solde du schéma d’emplois du programme 217
 | Cat. B | - 414 | - 124 | 0 | \+ 83 |
 | Cat. C | - 299 | - 184 | 0 | 0 |
 | Total | - 745 | - 314 | 0 | \+ 307 |
+
+- **Note** : les chiffres pour 2023 et 2024 sont prévisionnels.
+- **Source** : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
 <!-- /tableau -->
-
-Note : les chiffres pour 2023 et 2024 sont prévisionnels.
-
-Source : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
 
 Le programme 217 bénéficie de 3 100,1 millions d’euros en CP pour 2024, contre 2 995,4 millions d’euros en 2023, ce qui représente une augmentation de 3,5 %. Sur les 104,7 millions d’euros de CP supplémentaires, 77,4 millions d’euros relèvent du titre 2.
 
@@ -531,7 +530,7 @@ L’impact de la revalorisation du point d’indice de 3,5 % du 1er juillet 2022
 Les opérateurs de la mission continuent de voir leurs effectifs augmenter. Le plafond d’emploi des opérateurs de la mission (hors transports) s’élève à 7 316 ETPT contre 7 068 ETPT en 2023.
 
 <!-- tableau id=p028-t263 pages=28 -->
-Plafond des ETPT des opérateurs de la mission Écologie, développement et mobilités durables (hors transports)
+- **Titre** : Plafond des ETPT des opérateurs de la mission Écologie, développement et mobilités durables (hors transports)
 
 |  |  | LFI 2017 | LFI 2018 | LFI 2019 | LFI 2020 | LFI 2021 | LFI 2022 | PLF 2023 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -556,7 +555,7 @@ Plafond des ETPT des opérateurs de la mission Écologie, développement et mobi
 Plafond des ETPT des autorités administratives indépendantes rattachées à la
 
 <!-- tableau id=p028-t583 pages=28 -->
-mission Écologie, développement et mobilités durables (hors transports)
+- **Titre** : mission Écologie, développement et mobilités durables (hors transports)
 
 |  | LFI 2017 | LFI 2018 | LFI 2019 | LFI 2020 | LFI 2021 | LFI 2022 | LFI 2023 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -581,8 +580,9 @@ Le programme 217 hors titre 2 est doté de 272,5 millions d’euros en AE et de 
 
 La sous-action 3, portant les dépenses d’immobilier de l’administration centrale, de l’inspection générale de l’environnement et du développement durable (CGEDD) au sein du MTE, du MCTRCT et du ministère de la mer, voit ses AE augmenter de 40,5 millions d’euros entre 2023 et 2024. La hausse des AE provient essentiellement du poste de dépense « Loyers : bail emphytéotique et crédit-bail », comme l’indique le tableau suivant.
 
-<!-- tableau id=p029-t464 pages=29 unite="(en millions d’euros)" -->
-Postes de dépenses de la sous-action « dépenses d’immobilier de l’administration centrale »
+<!-- tableau id=p029-t464 pages=29 -->
+- **Titre** : Postes de dépenses de la sous-action « dépenses d’immobilier de l’administration centrale »
+- **Unité** : (en millions d’euros)
 
 | Poste de dépenses | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- |
@@ -593,9 +593,9 @@ Postes de dépenses de la sous-action « dépenses d’immobilier de l’adminis
 | Énergie et fluides | 14,2 | 4,2 | 2,7 | 6,6 |
 | Autres dépenses | 17,7 | 12,6 | 8,3 | 13,8 |
 | Total | 59,5 | 82,4 | 100 | 94,9 |
-<!-- /tableau -->
 
-Source : réponses au questionnaire budgétaire du rapporteur spécial
+- **Source** : réponses au questionnaire budgétaire du rapporteur spécial
+<!-- /tableau -->
 
 La forte progression des AE pour le poste de dépense « bail emphytéotique et crédit-bail » entre 2023 et 2024 était attendue. Elle correspond au financement de la réfection de la façade de la tour Séquoia, qui sera engagée à partir de cette année.
 
@@ -644,8 +644,9 @@ La majeure partie de la progression des crédits du programme ne résulte toutef
 <!-- p. 32 -->
 <!-- entete-page: - 32 - -->
 
-<!-- tableau id=p032-t137 pages=32 unite="(en millions d’euros)" -->
-Évolution des crédits du programme 113 entre 2023 et 2024
+<!-- tableau id=p032-t137 pages=32 -->
+- **Titre** : Évolution des crédits du programme 113 entre 2023 et 2024
+- **Unité** : (en millions d’euros)
 
 | Programme 113 – Paysages, eau et biodiversité | LFI 2023 › AE | LFI 2023 › CP | PLF pour 2024 › AE | PLF pour 2024 › CP | Évolution PLF 2024/ LFI 2023 › AE | Évolution PLF 2024/ LFI 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -653,9 +654,9 @@ La majeure partie de la progression des crédits du programme ne résulte toutef
 | Action 02 – Innovation, territorialisation et contentieux | 11,2 | 9,9 | 9,6 | 9,6 | - 14,3 % | - 3 % |
 | Action 07 – Gestion des milieux et biodiversité | 257,6 | 258,7 | 558,2 | 493 | \+ 116,7 % | \+ 90,6 % |
 | Total | 274,5 | 274,5 | 578 | 512 | \+ 110,6 % | \+ 86,5 % |
-<!-- /tableau -->
 
-Source : réponse de la DGALN au questionnaire du rapporteur spécial
+- **Source** : réponse de la DGALN au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Ce transfert de crédit était nécessaire. Le rapporteur spécial avait en effet dénoncé l’année dernière l’incohérence de l’intégration de la stratégie nationale biodiversité dans le programme 380, alors que le programme 113 finance exactement les mêmes politiques. Ce rattachement ne servait qu’à gonfler artificiellement les crédits du fonds vert, au détriment de la lisibilité budgétaire. Le PLF pour 2024 vient heureusement corriger cette anomalie.
 
@@ -669,7 +670,7 @@ Le tableau suivant présente, au 31 août 2023, le nombre de dossiers déposés 
 <!-- entete-page: - 33 - -->
 
 <!-- tableau id=p033-t125 pages=33 -->
-Exécution de la Stratégie nationale biodiversité au 31 août 2023
+- **Titre** : Exécution de la Stratégie nationale biodiversité au 31 août 2023
 
 |  | Nombre de dossiers | Montant de l’aide demandés au fonds vert (en millions d’euros) | Coût total des projets (en millions d’euros) |
 | --- | --- | --- | --- |
@@ -685,9 +686,9 @@ Exécution de la Stratégie nationale biodiversité au 31 août 2023
 | Restauration des fonds marins | 26 | 10,8 | 10,8 |
 | Appui sur la démarche paysagère | 124 | 38,6 | 154 |
 | Total | 1 507 | 256,8 | 543,5 |
-<!-- /tableau -->
 
-Source : commission des finances, réponses au questionnaire du rapporteur spécial
+- **Source** : commission des finances, réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Les mesures liées au SNB comptent pour 264 millions d’euros dans le projet de loi de finances pour 2024, et sont réparties de cette manière :
 
@@ -725,8 +726,9 @@ La loi de finances pour 2021 a intégré dans le plafond de redevances affectée
 
 Les 11e programmes pluriannuels d’intervention des agences de l’eau 2019-2024, adoptés à l’automne 2018, ont fait l’objet d’une révision de leurs dépenses par un arrêté du 24 juin 2022. Le plafond pluriannuel des autorisations d’engagement des agences de l’eau sur les cinq ans est désormais fixé à 12,595 milliards d’euros, hors contributions aux autres opérateurs de l’eau et de la biodiversité, et hors plan de relance. Cette révision intègre 100 millions d’euros dont ont bénéficié les agences de l’eau dans le cadre du plan de résilience.
 
-<!-- tableau id=p035-t294 pages=35 unite="(en millions d’euros)" -->
-Montant pluriannuel des dépenses du 11e programme d’intervention des agences de l’eau
+<!-- tableau id=p035-t294 pages=35 -->
+- **Titre** : Montant pluriannuel des dépenses du 11e programme d’intervention des agences de l’eau
+- **Unité** : (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -736,9 +738,9 @@ Montant pluriannuel des dépenses du 11e programme d’intervention des agences 
 | Domaine 3 : Mesures générales de gestion de l’eau et de la biodiversité | 5 364 |
 | Primes versées pour la réalisation d’actions ou de travaux d’intérêts communs au bassin ou au groupement de bassins1 | 914 |
 | Total | 12 595 |
-<!-- /tableau -->
 
-Source : réponses au questionnaire du rapporteur spécial
+- **Source** : réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Le plafond d’emplois des agences de l’eau est fixé pour 2023 à 1 563 ETPT, en augmentation de 66 ETPT par rapport à 2022. Ce relèvement du plafond doit permettre aux agences de l’eau de mettre en œuvre le « plan eau ».
 
@@ -774,16 +776,17 @@ Les contributions des agences de l’eau restent le principal moyen de financeme
 
 La création de l’OFB à compter du 1er janvier 2020 s’est accompagnée de la mise en place d’une subvention du programme 113 qui en 2022 était de 53 millions d’euros, et elle est prévue pour être de 102,7 millions d’euros en 2024.
 
-<!-- tableau id=p037-t289 pages=37 unite="(en millions d’euros)" -->
-Évolution de la subvention du programme 113 à l’OFB depuis sa création
+<!-- tableau id=p037-t289 pages=37 -->
+- **Titre** : Évolution de la subvention du programme 113 à l’OFB depuis sa création
+- **Unité** : (en millions d’euros)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2023/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 41,4 | 51,2 | 53,2 | 78,8 | 102,7 | \+ 30,3 % |
 | CP | 41,5 | 51,3 | 53,2 | 79,0 | 102,7 | \+ 30 % |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires
+- **Source** : commission des finances, d’après les documents budgétaires
+<!-- /tableau -->
 
 Les 23,9 millions d’euros de subventions supplémentaires par rapport à 2023 sont justifiés de la manière suivante :
 
@@ -830,7 +833,7 @@ Le budget initial de l’OFB pour 2023, rectifié en cours d’année, comprend 
 <!-- entete-page: - 39 - -->
 
 <!-- tableau id=p039-t119 pages=39 -->
-Répartition des dépenses de l’OFB de 2021 à 2023
+- **Titre** : Répartition des dépenses de l’OFB de 2021 à 2023
 
 |  | Exécution en 2021 (CP) › Millions d’euros | Exécution en 2021 (CP) › % | Exécution en 2022 (CP) › Millions d’euros | Exécution en 2022 (CP) › % | Exécution en 2023 (CP) Budget rectificatif n° 1 › Millions d’euros | Exécution en 2023 (CP) Budget rectificatif n° 1 › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -841,16 +844,15 @@ Répartition des dépenses de l’OFB de 2021 à 2023
 | Connaissance et expertise | 37,1 | 8,1 % | 79,6 | 16,2 % | 46,9 | 8,1 % |
 | Personnel, soutien et management | 226,7 | 49,3 % | 79,8 | 16,2 % | 286,5 | 49,3 % |
 | Total | 460 | 100,0 % | 492,7 | 100,0 % | 580,7 | 100,0 % |
+
+- **Note** : la différence de répartition entre 2022 et 2023 s’explique par le fait que les crédits de personnel sont ventilés en exécution à chaque destination. Ainsi, dans le budget rectificatif de 2023, sur l’ensemble des financements du poste « Personnel, soutien et management », 210 millions d’euros sont des dépenses de personnel.
+- **Source** : commission des finances, d’après les réponses au questionnaire budgétaire du rapporteur spécial
 <!-- /tableau -->
-
-Note : la différence de répartition entre 2022 et 2023 s’explique par le fait que les crédits de personnel sont ventilés en exécution à chaque destination. Ainsi, dans le budget rectificatif de 2023, sur l’ensemble des financements du poste « Personnel, soutien et management », 210 millions d’euros sont des dépenses de personnel.
-
-Source : commission des finances, d’après les réponses au questionnaire budgétaire du rapporteur spécial
 
 S’agissant des moyens humains, l’opérateur connaît une augmentation de son plafond d’emploi de 48 ETPT pour atteindre 2 775 ETPT en 2024.
 
 <!-- tableau id=p039-t699 pages=39 -->
-Emplois sous plafond de l’OFB
+- **Titre** : Emplois sous plafond de l’OFB
 
 |  | LFI 2020 | LFI 2021 | LFI 2022 | LFI 2023 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -873,8 +875,9 @@ Un ETPT est transféré du ministère de la transition écologique (programme 21
 
 Évolution des crédits du programme 181 « Prévention des risques »
 
-<!-- tableau id=p041-t194 pages=41 unite="(en millions d’euros)" -->
-entre 2023 et 2024
+<!-- tableau id=p041-t194 pages=41 -->
+- **Titre** : entre 2023 et 2024
+- **Unité** : (en millions d’euros)
 
 | Programme 181 – Prévention des risques | LFI 2023 › AE | LFI 2023 › CP | PLF pour 2024 › AE | PLF pour 2024 › CP | Évolution PLF 2024/ LFI 2023 › AE | Évolution PLF 2024/ LFI 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -886,9 +889,9 @@ entre 2023 et 2024
 | Action 13 – Institut national de l’environnement industriel et des risques (INERIS) | 30,1 | 30,1 | 32,1 | 32,1 | \+ 6,7 % | \+ 6,7 % |
 | Action 14 – Fonds de prévention des risques naturels majeurs | 205 | 200 | 205 | 200 | 0 % | 0 % |
 | Total | 1141,5 | 1143,2 | 1326,6 | 1328,2 | \+ 16,2 % | \+ 16,2 % |
-<!-- /tableau -->
 
-Source : réponse au questionnaire du rapporteur spécial
+- **Source** : réponse au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: - 42 - -->
@@ -1011,9 +1014,9 @@ Répartition de l’intervention1 du FPRNM par type de risque de 2019 à 2022
 | Séisme | 40 002 825 | 24 186 768 | 33 401 153 | 39 243 299 |
 | Volcanisme | - | - | - | 544 075 |
 | TOTAL | 202 525 748 | 264 307 160 | 338 743 781 | 229 914 197 |
-<!-- /tableau -->
 
-Source : réponse au questionnaire budgétaire du rapporteur spécial
+- **Source** : réponse au questionnaire budgétaire du rapporteur spécial
+<!-- /tableau -->
 
 Le financement du fonds Barnier dans le projet de loi de finances pour 2024, identique à ce qu’il était en 2023, apparaît insuffisant au regard des dégâts provoqués par les deux tempêtes Ciarán et Domingos qui ont frappé la façade atlantique. Les dégâts sont estimés à ce stade à 1,3 milliard d’euros, ce qui est déjà supérieur au coût des dommages de la tempête Alex (environ 1 milliard d’euros).
 
@@ -1249,29 +1252,31 @@ Le budget du Fonds Chaleur adopté initialement pour 2022 était de 370 millions
 
 ## Pour 2024, le fonds chaleur voit ses financements fortement augmenter : il gagne 300 millions d’euros, pour atteindre 820 millions d’euros.
 
-<!-- tableau id=p059-t207 pages=59 unite="(en millions d’euros)" -->
-Évolution des montants engagés par le fonds « chaleur » de l’ADEME
+<!-- tableau id=p059-t207 pages=59 -->
+- **Titre** : Évolution des montants engagés par le fonds « chaleur » de l’ADEME
+- **Unité** : (en millions d’euros)
 
 | Fonds « chaleur » | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 168 | 263 | 249 | 231 | 206 | 165 | 216 | 213 | 197 | 259 |
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |  |  |  |  |
 |  | 295 | 350 | 350 | 522 | 520 | 820 |  |  |  |  |
-<!-- /tableau -->
 
-Note : les chiffres jusqu’en 2022 correspondent à l’exécution constatée du fonds chaleur, tandis que les chiffres pour 2023 et 2024 sont des prévisions. Source : réponses au questionnaire budgétaire
+- **Note** : les chiffres jusqu’en 2022 correspondent à l’exécution constatée du fonds chaleur, tandis que les chiffres pour 2023 et 2024 sont des prévisions. Source : réponses au questionnaire budgétaire
+<!-- /tableau -->
 
 Il est prévu que le fonds chaleur connaisse une forte augmentation de ses crédits dans les années à venir. Dans la dernière trajectoire présentée par la direction générale de l’énergie et du climat dans le cadre de la programmation pluriannuelle de l’énergie, le fonds chaleur est censé atteindre 1,2 milliard d’euros en 2025, puis augmenter de 200 millions d’euros par an, jusqu’en 2029 où il progressera de 300 millions d’euros.
 
-<!-- tableau id=p059-t536 pages=59 unite="(en millions d’euros)" -->
-Trajectoire pluriannuelle du fonds chaleur
+<!-- tableau id=p059-t536 pages=59 -->
+- **Titre** : Trajectoire pluriannuelle du fonds chaleur
+- **Unité** : (en millions d’euros)
 
 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- |
 | 1200 | 1400 | 1600 | 1800 | 2000 | 2300 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: - 60 - -->
@@ -1297,19 +1302,19 @@ Le dispositif de soutien a été adapté au budget alloué et à ce contexte exc
 
 L’année dernière, 301 millions d’euros ont été consacrés au fonds « économie circulaire »1. Cette somme était en augmentation de 133 millions d’euros par rapport aux financements du fonds en 2022 par le budget incitatif de l’ADEME, mais elle venait surtout compenser la fin du plan de relance. Pour 2024, il est prévu que ces 300 millions d’euros soient reconduits.
 
-<!-- tableau id=p061-t333 pages=61 unite="(en millions d’euros)" -->
-Financements du fonds économie circulaire
+<!-- tableau id=p061-t333 pages=61 -->
+- **Titre** : Financements du fonds économie circulaire
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fonds Économie circulaire | 164,0 | 164,0 | 163,0 | 167,0 | 300 | 300 |
 | Plan de relance, volet économie circulaire | - | 16,0 | 221,8 | 274 | 1,0 | - |
 | Total | 164,0 | 180,0 | 384,8 | 431 | 301,0 | 300 |
+
+- **Note** : les valeurs pour 2022 et 2023 sont prévisionnelles.
+- **Source** : commission des finances
 <!-- /tableau -->
-
-Note : les valeurs pour 2022 et 2023 sont prévisionnelles.
-
-Source : commission des finances
 
 Ce fonds ne doit pas être confondu avec le bonus réparation, prévu par la loi anti-gaspillage pour une économie circulaire (AGEC). Le financement de ce dernier repose entièrement sur les contributions versées par les producteurs aux éco-organismes agréés par l’État, tels qu’Ecosystem ou Refashion, en accord avec le principe de responsabilité élargie du producteur (REP).
 
@@ -1349,8 +1354,9 @@ Enfin, l’action 03 « Amélioration du cadre de vie » comprend des politiques
 
 Pour 2024, le fonds vert est doté de 2,5 milliards d’euros en AE et 1,125 milliard d’euros en CP, ce qui représente une hausse de 25 % en AE et de 125 % en CP.
 
-<!-- tableau id=p063-t399 pages=63 unite="(en millions d’euros)" -->
-Évolution des crédits du programme 380 entre 2023 et 2024
+<!-- tableau id=p063-t399 pages=63 -->
+- **Titre** : Évolution des crédits du programme 380 entre 2023 et 2024
+- **Unité** : (en millions d’euros)
 
 | Programme 380 – Fonds d’accélération de la transition écologique dans les territoires | LFI 2023 › AE | LFI 2023 › CP | PLF pour 2024 › AE | PLF pour 2024 › CP | Évolution PLF 2024/ LFI 2023 › AE | Évolution PLF 2024/ LFI 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1358,9 +1364,9 @@ Pour 2024, le fonds vert est doté de 2,5 milliards d’euros en AE et 1,125 mil
 | Action 02 – Adaptation des territoires au changement climatique | 611,7 | 152,9 | 425 | 199 | - 30,5 % | \+ 30,2 % |
 | Action 03 – Amélioration du cadre de vie | 706,7 | 176,7 | 865 | 436,4 | \+ 22,4 % | \+ 147 % |
 | Total | 2000 | 500 | 2500 | 1125 | \+ 25 % | \+ 125 % |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires
+- **Source** : commission des finances, d’après les documents budgétaires
+<!-- /tableau -->
 
 L’arrivée d’AE nouvelles est notable, dans la mesure où le fonds devait originellement se limiter aux 2 milliards d’euros inscrits sur le programme l’année dernière, qui devaient être engagés sur quatre ans. Le programme 380 ne devait donc plus comporter d’AE, ou sinon de manière résiduelle, les années suivantes.
 
@@ -1408,7 +1414,7 @@ La lisibilité budgétaire ne doit pas être négligée. Elle est indispensable 
 Recoupement des politiques menées au sein
 
 <!-- tableau id=p066-t132 pages=66 -->
-du programme 380 et du programme 362
+- **Titre** : du programme 380 et du programme 362
 
 | Programme 380 | Programme 362 |
 | --- | --- |
@@ -1418,9 +1424,9 @@ du programme 380 et du programme 362
 | › Restructuration des locaux d’activité | Fonds de restructuration des locaux d’activité au sein de l’action 02 |
 | › Recul du trait de côte et renforcement de la protection des bâtiments des collectivités d’outre-mer contre les vents cycloniques | Lutte contre l’érosion du littoral, gestion du trait de côte, et renforcement des bâtiments publics au risque cyclonique au sein de l’action 02 |
 | › Soutien au tri à la source et valorisation des biodéchets | Sous-action consacrée au développement du tri et à la valorisation des déchets au sein de l’action 04 « Économie circulaire et circuits courts » |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
+- **Source** : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 ## 2. Une absence de répartition prévisionnelle des crédits dans le projet annuel de performances
 
@@ -1523,7 +1529,7 @@ Ce fonds avait été initialement doté de 300 millions d’euros en AE dans la 
 Au total, 750 millions d’euros ont été engagés dans le cadre du plan de relance, qui ont vocation à financer 1 382 projets lauréats. Ces sommes doivent permettre de recycler 3 375 hectares de friches pour la fin de l’année 2024.
 
 <!-- tableau id=p072-t205 pages=72 -->
-Bilan du fonds friches en 2021 et 2022
+- **Titre** : Bilan du fonds friches en 2021 et 2022
 
 |  | Nombres de lauréats | Subventions attribuées (en millions d’euros) | Surface de friches recyclées (en hectares) |
 | --- | --- | --- | --- |
@@ -1535,9 +1541,9 @@ Bilan du fonds friches en 2021 et 2022
 | › AAP régionaux | 245 | 100 | 613 |
 | › AAP ADEME | 21 | 21,5 | 93 |
 | Total | 264 | 121,5 | 675 |
-<!-- /tableau -->
 
-Note : le total des surfaces de friches recyclées est retraité des dossiers communs à l’ADEME et aux appels à projets (AAP) régionaux. Source : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
+- **Note** : le total des surfaces de friches recyclées est retraité des dossiers communs à l’ADEME et aux appels à projets (AAP) régionaux. Source : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Le fonds vert a mis en commun le fonds « ADEME » et les fonds régionaux. La procédure d’octroi des subventions a également évolué. Le dépôt des dossiers est ouvert à tous les moments de l’année, et le traitement des dossiers fait désormais « au fil de l’eau », et non plus sur des périodes d’appel à projets. Le fonds vert a également inclus la renaturation totale ou partielle d’une friche, dans la liste des opérations pouvant faire l’objet d’un accompagnement financier, dans les mêmes conditions que les opérations de recyclage foncier.
 
@@ -1691,8 +1697,9 @@ B. LES RECETTES EXCEPTIONNELLES EN PROVENANCE DES PRODUCTEURS D’ÉNERGIE RENOU
 
 Crédits inscrits au programme 345 « Service public de l’énergie »
 
-<!-- tableau id=p080-t202 pages=80 unite="(en millions d’euros)" -->
-en 2023 et en 2024 (CP)
+<!-- tableau id=p080-t202 pages=80 -->
+- **Titre** : en 2023 et en 2024 (CP)
+- **Unité** : (en millions d’euros)
 
 |  | 2023 (LFI) | 2024 (LFI) | Variation 2023-2024 |
 | --- | --- | --- | --- |
@@ -1706,9 +1713,9 @@ en 2023 et en 2024 (CP)
 | 17-Mesures exceptionnelles de protection des consommateurs | 17 921,6 | 2 154,3 | -88,0 % |
 | 18-Soutien hydrogène | - | 25,0 | \+ 100,0 % |
 | Total programme | 21 000,0 | 5 500,0 | -73,8 % |
-<!-- /tableau -->
 
-Source : projet annuel de performances annexé au projet de loi de finances pour 2024
+- **Source** : projet annuel de performances annexé au projet de loi de finances pour 2024
+<!-- /tableau -->
 
 [^1]: 1 La diminution des crédits relatifs aux frais divers en 2024 s’explique par les intérêts dus par les fournisseurs pour lesquels les acomptes de CSPE versés au titre d’une année se trouvent être en réalité supérieurs aux CSPE effectives. Ces écarts dus aux fluctuations des prix de gros de l’énergie sont amplifiés dans le contexte actuel.
 
@@ -2057,7 +2064,7 @@ Ainsi, en tenant compte des amendements retenus par le Gouvernement dans le text
 Crédits prévus au titre du programme 174 « Énergie, climat et après-mines » en
 
 <!-- tableau id=p100-t144 pages=100 -->
-2024 (CP) (en millions d’euros)
+- **Titre** : 2024 (CP) (en millions d’euros)
 
 |  | 2023 (LFI) | 2024 (PLF initial) | 2024 (PLF issu de la première lecture à l’Assemblée nationale) | Variation LFI 2023-PLF 2024 issu de la première lecture à l’Assemblée nationale |
 | --- | --- | --- | --- | --- |
@@ -2068,9 +2075,9 @@ Crédits prévus au titre du programme 174 « Énergie, climat et après-mines �
 | 05- Lutte contre le changement climatique et pour la qualité de l’air | 58,7 | 63,7 | 63,7 | \+ 8,5 % |
 | 06- Soutien | 1,4 | 1,4 | 1,4 | - |
 | Total programme | 5563,8 | 4888,2 | 5444,2 | -2,1 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat d’après les documents budgétaires
+- **Source** : commission des finances du Sénat d’après les documents budgétaires
+<!-- /tableau -->
 
 A. POUR QUE LA FIN DU « QUOI QU’IL EN COÛTE » NE SOIT PAS QU’UN
 
@@ -2088,16 +2095,16 @@ Le chèque énergie est un titre spécial de paiement conçu pour aider les mén
 L’aide moyenne est d’environ 150 euros. Son montant, calculé en fonction du revenu fiscal de référence et de la situation familiale (évaluée en fonction du nombre d’unités de consommation2) varie de 48 à 277 euros.
 
 <!-- tableau id=p101-t256 pages=101 -->
-Barème du chèque énergie 2023
+- **Titre** : Barème du chèque énergie 2023
 
 |  | RFR/UC<5 700€ | 5 700€<RFR/UC<6 800€ | 6 800€<RFR/UC<7 850€ | 7 850€<RFR/UC<11 000€ |
 | --- | --- | --- | --- | --- |
 | 1 UC | 194 € | 146 € | 98 € | 48 € |
 | › 1 <UC<2 | 240 € | 176 € | 113 € | 63 € |
 | › 2 UC ou + | 277 € | 202 € | 126 € | 76 € |
-<!-- /tableau -->
 
-Source : réponses de la DGEC au questionnaire budgétaire
+- **Source** : réponses de la DGEC au questionnaire budgétaire
+<!-- /tableau -->
 
 La distribution par montants du nombre de chèques émis au titre de la compagne 2023 est présentée dans le graphique ci-après.
 
@@ -2239,17 +2246,18 @@ Afin d’accélérer et amplifier la dynamique de rénovation énergétique des 
 
 En 2024, le dispositif MaPrimeRénov’ inscrit sur le programme 174 est prévu pour être doté de 2,3 milliards d’euros en AE et 2,02 milliards d’euros en CP.
 
-<!-- tableau id=p109-t508 pages=109 unite="(en millions d’euros)" -->
-Crédits consacrés à MaPrimeRénov
+<!-- tableau id=p109-t508 pages=109 -->
+- **Titre** : Crédits consacrés à MaPrimeRénov
+- **Unité** : (en millions d’euros)
 
 |  | Budget 2020 › AE | Budget 2020 › CP | Budget 2021 › AE | Budget 2021 › CP | Budget 2022 › AE | Budget 2022 › CP | Budget 2023 › AE | Budget 2023 › CP | Budget 2024 › AE | Budget 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 174 | 575 | 575 | 740 | 740 | 2 100 | 1 419 | 2 450 | 2 300 | 2 297 | 2 025 |
 | Programme 362 | - | - | 2 000 | 1 115 | 260 | 1 092 | - | - | - | - |
 | Total | 575 | 575 | 2 740 | 1 855 | 2 360 | 2 511 | 2 450 | 2 300 | 2 297 | 2 025 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat.
+- **Source** : commission des finances du Sénat.
+<!-- /tableau -->
 
 Les chiffres pour 2024 présentés dans le tableau précédant prennent en compte le transfert de 400 millions d’euros en AE et 40 millions d’euros en CP du programme 174 au programme 135 « Urbanisme, territoires et amélioration de l’habitat » de la mission « Cohésion des territoires », pour le financement d’un fonds au profit des bailleurs sociaux dans le texte considéré comme adopté à la suite de l’application de l’article 49 alinéa 3 de la Constitution. Par ailleurs, il est étonnant que cette modification des ouvertures de crédits soit présentée comme un « transfert », alors que MaPrimeRénov’ n’a pas vocation à financer le logement social.
 
@@ -2322,7 +2330,7 @@ Le parcours « Efficacité » sera composé d’aides forfaitaires définies par
 <!-- entete-page: - 113 - -->
 
 <!-- tableau id=p113-t119 pages=113 -->
-Restructuration de MaPrimeRénov’
+- **Titre** : Restructuration de MaPrimeRénov’
 
 | Piliers dans le cadre de la refonte | Dispositifs Anah actuels | Public éligible |
 | --- | --- | --- |
@@ -2330,9 +2338,9 @@ Restructuration de MaPrimeRénov’
 | › Performance (programme 135) | Forfait MaPrimeRénov’ « Rénovation globale » (programme 174) | Ménages aux revenus intermédiaires et supérieurs |
 | ›› | MaPrimeRénov’ « Sérénité » (programme 135) | Ménages aux revenus très modestes et modestes |
 | ›› | MaPrimeRénov’ « Copropriétés » (programme 135) | Syndicats de copropriétaires |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 La distinction des deux piliers de MaPrimeRénov’ permet de clarifier les objectifs de la prime de transition énergétique. En effet, MaPrimeRénov’, hors MaPrimeRénov’ Sérénité et Copropriété, était présentée comme une prime favorisant la réduction de la consommation d’énergie, alors qu’elle finance en très grande majorité des rénovations « monogestes » (86 %), qui consistent pour l’essentiel en un changement d’appareil de chauffage.
 
@@ -2375,17 +2383,18 @@ La consommation énergétique du secteur résidentiel dans le scénario de réno
 
 Économies d’énergies théoriques permises par les rénovations financées
 
-<!-- tableau id=p116-t150 pages=116 unite="(en GWh/an)" -->
-par le programme « MaPrimeRénov’ »
+<!-- tableau id=p116-t150 pages=116 -->
+- **Titre** : par le programme « MaPrimeRénov’ »
+- **Unité** : (en GWh/an)
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | MaPrimeRénov’ | 973,92 | 4328,30 | 4197,12 |
 | MaPrimeRénov’ Sérénité | 647,86 | 779,98 | 666,52 |
 | MaPrimeRénov’ Copropriétés | 60,25 | 104,62 | 232,40 |
-<!-- /tableau -->
 
-Source : rapport de la commission d’enquête sur l’efficacité. Il s’agit d’un chiffrage réalisé par l’ANAH.
+- **Source** : rapport de la commission d’enquête sur l’efficacité. Il s’agit d’un chiffrage réalisé par l’ANAH.
+<!-- /tableau -->
 
 En outre, les économies présentées sont théoriques, c’est-à-dire qu’elles n’incluent pas les effets d’aubaine, le phénomène d’effet rebond (consommation accrue d’énergie résultant de la diminution des prix), et d’autres facteurs de variation. La comparaison avec d’autres méthodologies a révélé une surestimation possible de 10 à 15 % des économies d’énergie. Les économies d’énergie réelles sont donc possiblement moins importantes que celles présentées dans le tableau précédent.
 
@@ -2557,7 +2566,7 @@ Le montant de l’aide pour l’acquisition ou la location longue durée d’un 
 Plafonds de l’aide publique par type de véhicule dans le cadre de l’appel à
 
 <!-- tableau id=p125-t132 pages=125 -->
-projets 2023 « écosystème véhicules lourds »
+- **Titre** : projets 2023 « écosystème véhicules lourds »
 
 | Type de véhicule | Montant plafonné de l’aide publique |
 | --- | --- |
@@ -2642,8 +2651,9 @@ Depuis 2018 le montant de crédits ouverts en loi de finances sur le CAS est sta
 <!-- p. 130 -->
 <!-- entete-page: - 130 - -->
 
-<!-- tableau id=p130-t137 pages=130 unite="(en milliers d’euros et en %)" -->
-Les crédits du CAS par programme en 2024
+<!-- tableau id=p130-t137 pages=130 -->
+- **Titre** : Les crédits du CAS par programme en 2024
+- **Unité** : (en milliers d’euros et en %)
 
 | Programme | + | Exécution 2022 | LFI 2023 | PLF 2024 | Variation 2024/2023 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -2654,9 +2664,9 @@ Les crédits du CAS par programme en 2024
 |  | AE | 392,7 | 360,0 | 360,0 | - |
 | Total |  |  |  |  |  |
 | › | CP | 347,7 | 360,0 | 360,0 | - |
-<!-- /tableau -->
 
-Source : projets et rapports annuels de performances du CAS-FACÉ
+- **Source** : projets et rapports annuels de performances du CAS-FACÉ
+<!-- /tableau -->
 
 Le CAS FACÉ se compose de deux programmes, qui se décomposent en actions qui correspondent aux différents types de travaux financés :
 
@@ -2746,16 +2756,16 @@ La prime de transition énergétique finance les travaux de rénovation thermiqu
 Catégories de revenus utilisées dans le cadre
 
 <!-- tableau id=p136-t458 pages=136 -->
-du programme « MaPrimeRénov’ » en 2023
+- **Titre** : du programme « MaPrimeRénov’ » en 2023
 
 | Composition du foyer › Une personne › Deux personnes › Trois personnes › Quatre personnes | Ménages aux revenus très modestes (bleu) › 16 229 22 461 › 23 734 32 967 › 28 545 39 591 › 33 346 46 226 | Ménages aux revenus modestes (jaune) › 20 805 27 343 › 30 427 40 130 › 36 591 48 197 › 42 748 56 277 | Ménages aux revenus intermédiaires (violet) › 29 148 38 184 › 42 848 56 130 › 51 592 67 585 › 60 336 79 041 | Ménages aux revenus supérieurs (rose) › > 29 148 > 38 184 › > 42 848 > 56 130 › > 51 592 > 67 585 › > 60 336 > 79 041 |
 | --- | --- | --- | --- | --- |
 | Cinq personnes | 38 169 52 886 | 48 930 64 380 | 69 081 90 469 | > 69 081 > 90 469 |
 | Personne | \+ 4 813 | \+ 6 165 | \+ 8 744 | > + 8 744 |
 | supplémentaire | \+ 6 650 | \+ 8 097 | \+ 11 555 | > + 11 555 |
-<!-- /tableau -->
 
-Note : les nombres en italiques sont les catégories de revenus applicables en Île-de-France. Les catégories de revenus présentées sont également applicables pour les forfaits ainsi que pour MaPrimeRénov’ Sérénité. Source : Commission des finances, d’après la Commission d’enquête sur l’efficacité des politiques publiques en matière de rénovation énergétique, et d’après le ministère de la transition écologique et de la cohésion des territoires
+- **Note** : les nombres en italiques sont les catégories de revenus applicables en Île-de-France. Les catégories de revenus présentées sont également applicables pour les forfaits ainsi que pour MaPrimeRénov’ Sérénité. Source : Commission des finances, d’après la Commission d’enquête sur l’efficacité des politiques publiques en matière de rénovation énergétique, et d’après le ministère de la transition écologique et de la cohésion des territoires
+<!-- /tableau -->
 
 <!-- p. 137 -->
 <!-- entete-page: - 137 - -->
@@ -2861,19 +2871,19 @@ En 2023, les ménages des catégories de revenus supérieurs sont exclus pour le
 Plafonds de MaPrimeRénov’ selon les revenus d’un ménage
 
 <!-- tableau id=p141-t133 pages=141 -->
-pour l’installation d’une chaudière à granulés
+- **Titre** : pour l’installation d’une chaudière à granulés
 
 | Une personne › Jusqu’à 15 262 euros › Jusqu’à 19 565 euros › Jusqu’à 29 148 euros | Deux personnes › Jusqu’à 22 320 euros › Jusqu’à 28 614 euros › Jusqu’à 42 411 euros | Plafond de l’aide › 10 000 euros › 8 000 euros › 4 000 euros |
 | --- | --- | --- |
 | Au-dessus de 29 148 euros | Au-dessus de 42 411 euros | - |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Ces ménages ne peuvent plus bénéficier que du forfait de rénovation globale, d’un montant de 5 000 euros, et des bonus « sortie de passoire énergétique » et « bâtiment basse consommation », tous les deux de 500 euros.
 
 <!-- tableau id=p141-t406 pages=141 -->
-Aides aux travaux de rénovation globale
+- **Titre** : Aides aux travaux de rénovation globale
 
 | Catégorie de revenus | Montant de l’aide |
 | --- | --- |
@@ -2883,9 +2893,9 @@ Aides aux travaux de rénovation globale
 | MaPrimeRénov’ Sérénité |  |
 | › Modestes | Travaux pris en charge à hauteur de 35 % dans la limite de 12 250 euros |
 | › Très modestes | Travaux pris en charge à hauteur de 55 % dans la limite de 17 500 euros |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Les financements de MaPrimeRénov’ pour les ménages aisés représentent de ce fait une part minoritaire du coût de la prime. D’après le Gouvernement, il est évalué que les subventions accordées aux ménages aisés représenteraient 19 millions d’euros en autorisations d’engagement, sur les 2 milliards d’euros consacrés à MaPrimeRénov’ sur le programme 174.
 

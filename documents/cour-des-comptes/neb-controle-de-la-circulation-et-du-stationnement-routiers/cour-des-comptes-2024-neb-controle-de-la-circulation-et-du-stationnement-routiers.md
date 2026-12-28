@@ -230,9 +230,9 @@ Source : Cour des comptes
 | 1387,1 | 1326,3 |  |  |  |  |
 |  |  | 1232,9 |  |  |  |
 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -547,7 +547,7 @@ Le tableau n°1 retrace les éléments qui concourent aux hypothèses de prévis
 ###### Tableau n° 1 : hypothèses de recettes des amendes forfaitaires radars non majorées
 
 <!-- tableau id=p024-t272 pages=24 -->
-2020-2024
+- **Titre** : 2020-2024
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -560,9 +560,9 @@ Le tableau n°1 retrace les éléments qui concourent aux hypothèses de prévis
 | Taux de paiement ACO immatriculations étrangères | 65% | 65 % | 73 % | 77% | 68% |
 | Recettes prévues en LFI en M€ | 729 | 809 | 714 | 755 | 769 |
 | Évolution par rapport à l’année précédente |  | \+11% | - 12 % | \+5,7% | \+1,88% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de la Délégation à la sécurité routière
+- **Source** : Cour des comptes d’après données de la Délégation à la sécurité routière
+<!-- /tableau -->
 
 Toutefois, ces prévisions n’ont en principe que peu d’effet sur les dépenses du CAS, puisque, selon la loi, c’est l’AFITF qui sert de variable d’ajustement une fois les crédits attribués aux programmes 751 (340 M€), 754 et 755 (170 M€) et au FMIS (26 M€).
 
@@ -580,18 +580,16 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 
 En 2023, la LFI prévoyait des recettes d’un montant de 1 176 M€, en hausse de 10 % par rapport à la LFI 2022. En 2024, les prévisions de recettes sont plus prudentes, en hausse de +1,62 %.
 
-###### Tableau n° 2 : recettes votées en LFI autres que les amendes forfaitaires radars entre 2020 et 2023
-
 <!-- tableau id=p025-t183 pages=25 -->
-Tableau n° 2 :  recettes votées en LFI autres que les amendes forfaitaires radars entre 2020 et 2023
+- **Titre** : Tableau n° 2 :  recettes votées en LFI autres que les amendes forfaitaires radars entre 2020 et 2023
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Total en M€ | 1108 | 1151 | 1070 | 1176 | 1195 |
 | Evolution par rapport à l’année précédente |  | \+4% | -7 % | \+ 10% | \+1,62% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -786,19 +784,17 @@ Source : Délégation à la sécurité routière, DGFip et Cour des comptes. N.B
 
 Concernant les amendes relevées par PVe, le taux de paiement au stade de l’amende forfaitaire - incluant la France et les pays étrangers partenaires et non partenaires - s’élève à 53,7 % sur la période juillet 2023-juin 2024 (arrêté au 1er janvier 2025) : il est en augmentation de 0,6 points par rapport à la période juillet 2022-juin 2023 (53,1 %). Ce taux moyen reflète néanmoins de plus grandes disparités selon les familles d’infractions. En effet le taux de paiement varie de 27 % pour les ACO envoyés relatifs aux nuisances (tapage et dépôt d’ordure) à 74,5 % pour les ACO envoyés relatifs à la vitesse sur la période juillet 2023-juin 2024. Le taux de paiement est de façon générale plus élevé lorsqu’il s’agit d’ACO relatifs au périmètre routier (54,2 %) que non-routier (28,4 %).
 
-###### Tableau n° 3 : nombre d’ACO PVe envoyés et taux de paiement de 2020 à 2024
-
 <!-- tableau id=p028-t547 pages=28 -->
-Tableau n° 3 :  nombre d’ACO PVe envoyés et taux de paiement de 2020 à 2024
+- **Titre** : Tableau n° 3 :  nombre d’ACO PVe envoyés et taux de paiement de 2020 à 2024
 
 | Familles d'infractions | Nombre d’ACO PVe envoyés › juil 2020-juin 2021 | Nombre d’ACO PVe envoyés › juil 2021-juin 2022 | Nombre d’ACO PVe envoyés › juil 2022-juin 2023 | Nombre d’ACO PVe envoyés › juil 2023- juin 2024 | Taux d’ACO PVe payés › juil 2020-juin 2021 | Taux d’ACO PVe payés › juil 2021-juin 2022 | Taux d’ACO PVe payés › juil 2022-juin 2023 | Taux d’ACO PVe payés › juil 2023- juin 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Périmètre routier | 12 116 996 | 12 604 004 | 12 888 478 | 11 735 951 | 53,20% | 53,50% | 53,60% | 54,20% |
 | Périmètre non-routier | 2 055 789 | 397 251 | 283 359 | 259 532 | 28,70% | 27,90% | 29,20% | 28,40% |
 | Total | 14 172 785 | 13 001 255 | 13 171 837 | 11 995 483 | 49,70% | 52,70% | 53,10% | 53,70% |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Au stade de l’AFM, à la date du 31 décembre 2024, le taux de recouvrement des amendes dressées par PVe est de 34 % pour les amendes dressées sur l’année civile 2022 (et 32,3 % pour les amendes dressées en 2023).
 
@@ -882,10 +878,8 @@ Les recettes encaissées par le programme 754 en 2024 s’élèvent à 782 M€,
 
 Les décaissements du programme 754, c’est-à-dire les montants effectivement versés aux collectivités en 2024 (au titre des amendes collectées en 2023 pour l’essentiel) sont de 736 M€ en CP, soit en baisse de 11 M€ de CP par rapport à la prévision d’exécution en fin de gestion, en raison principalement d’une légère sous-consommation de l’enveloppe de répartition des amendes police allouée aux communes de -10 000 habitants.
 
-###### Tableau n° 4 : évolution des dépenses du CAS par programme 2019-2024 (CP en M€)
-
 <!-- tableau id=p032-t258 pages=32 -->
-Tableau n° 4 :  évolution des dépenses du CAS par programme 2019-2024 (CP en M€)
+- **Titre** : Tableau n° 4 :  évolution des dépenses du CAS par programme 2019-2024 (CP en M€)
 
 | CAS | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -894,18 +888,16 @@ Tableau n° 4 :  évolution des dépenses du CAS par programme 2019-2024 (CP en 
 | P754 | 571,4 | 655,8 | 413,7 | 555,7 | 646,3 | 735,7 | 14 % |
 | P755 | 495,3 | 342,7 | 459,0 | 611,7 | 690,8 | 715,1 | 4 % |
 | Total | 1387,1 | 1326,3 | 1232,9 | 1526,4 | 1729,3 | 1818,2 | 5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – direction du budget
+- **Source** : Cour des comptes – direction du budget
+<!-- /tableau -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
 #### A - Soldes budgétaires et cumulés
 
-###### Tableau n° 5 : soldes budgétaires et comptables du CAS 2017-2024 en M€
-
 <!-- tableau id=p032-t502 pages=32 -->
-Tableau n° 5 :  soldes budgétaires et comptables du CAS 2017-2024 en M€
+- **Titre** : Tableau n° 5 :  soldes budgétaires et comptables du CAS 2017-2024 en M€
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -913,9 +905,9 @@ Tableau n° 5 :  soldes budgétaires et comptables du CAS 2017-2024 en M€
 | Total dépenses du CAS | 1362 | 1466 | 1387 | 1326 | 1233 | 1526 | 1729 | 1818 |
 | Solde budgétaire annuel | 166 | - 4 | - 40 | - 182 | 149 | 99 | 65 | 59 |
 | Solde comptable au 31.12 | 1043 | 1039 | 999 | 817 | 966 | 1065 | 1131 | 1190 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le résultat du CAS pour 2024 (différence entre les recettes du CAS et les dépenses du CAS) est positif, et est arrêté à + 59 M€. Le solde cumulé depuis la création du CAS au 31 décembre 2024 est de de +1,2 Md€, et devrait être reporté à la gestion 2025.
 
@@ -1026,10 +1018,8 @@ Les dépenses du programme 751 – Structures et dispositifs de sécurité routi
 
 L’action 1 - Dispositif de contrôle, dont l’objet est de maintenir et de moderniser le parc d’équipements de contrôle, porte 59 % des crédits totaux du programme. La construction budgétaire en AE=CP ne se justifie pas au regard des marchés pluriannuels portés par cette action et des délais entre commandes et livraisons qui occasionnent chaque année des écarts significatifs entre engagements juridiques et crédits de paiement.
 
-###### Tableau n° 6 : LFI / Consommation (2024)
-
 <!-- tableau id=p037-t606 pages=37 -->
-Tableau n° 6 : LFI / Consommation (2024)
+- **Titre** : Tableau n° 6 : LFI / Consommation (2024)
 
 |  | LFI › AE | LFI › CP | Consommation › AE | Consommation › CP |
 | --- | --- | --- | --- | --- |
@@ -1038,19 +1028,17 @@ Tableau n° 6 : LFI / Consommation (2024)
 | Action 3 | 6,09 | 6,09 | 9,4 | 8,5 |
 | Action 4 | 42,60 | 42,60 | 43,3 | 46,6 |
 | Total | 339,64 | 339,64 | 339,7 | 341,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^18]: 18 Arrêté du 12 mars 2024 portant report de crédits - Légifrance
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 7 : évolution des dépenses du programme 751 (2022-2024)
-
 <!-- tableau id=p038-t120 pages=38 -->
-Tableau n° 7 :  évolution des dépenses du programme 751 (2022-2024)
+- **Titre** : Tableau n° 7 :  évolution des dépenses du programme 751 (2022-2024)
 
 |  | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,9 +1047,9 @@ Tableau n° 7 :  évolution des dépenses du programme 751 (2022-2024)
 | Action 3 | 10,4 | 14,6 | 6,55 | 8,06 | 9,4 | 8,5 |
 | Action 4 | 49,7 | 48,7 | 57,63 | 57,54 | 43,3 | 46,6 |
 | Total | 326,6 | 332,8 | 339,76 | 365,97 | 339,7 | 341,2 |
-<!-- /tableau -->
 
-Source : délégation à la sécurité routière
+- **Source** : délégation à la sécurité routière
+<!-- /tableau -->
 
 #### A - Des dépenses en hausse du fait de l’augmentation du nombre de radars
 
@@ -1079,10 +1067,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 39
 
-###### Tableau n° 8 : nombre de radars par type et évolution 2023-2024
-
 <!-- tableau id=p039-t120 pages=39 -->
-Tableau n° 8 :  nombre de radars par type et évolution 2023-2024
+- **Titre** : Tableau n° 8 :  nombre de radars par type et évolution 2023-2024
 
 | Types de radars | 2023 | 2024 | Évolution 23-24 |
 | --- | --- | --- | --- |
@@ -1098,9 +1084,9 @@ Tableau n° 8 :  nombre de radars par type et évolution 2023-2024
 | autonomes (ou |  | 396 |  |
 | « chantiers ») | 444 |  | -48 |
 | Total | 4 661 | 4 753 | \+ 92 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Le parc atteint 4 753 appareils fin 2024, contre 4 530 en 2022 et 4 661 en 2023. Il s’agit du volume de radars automatiques déployé le plus important depuis la création du contrôle automatisé. Les radars tourelles, dont le nombre a été augmenté de 135, constituent à présent 31 % des radars déployés opérationnels (contre 29 % en 2023).
 
@@ -1111,10 +1097,8 @@ Concernant la conduite de voiture radars, le dispositif d’externalisation a é
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 9 : coûts moyens de maintenance par type de radars en € (2022-2024)
-
 <!-- tableau id=p040-t134 pages=40 -->
-Tableau n° 9 :  coûts moyens de maintenance par type de radars en € (2022-2024)
+- **Titre** : Tableau n° 9 :  coûts moyens de maintenance par type de radars en € (2022-2024)
 
 | Types radars | 2022 | 2023 | 2024 | Evol. 23-24 |
 | --- | --- | --- | --- | --- |
@@ -1129,9 +1113,9 @@ Tableau n° 9 :  coûts moyens de maintenance par type de radars en € (2022-20
 | › Radars "vitesse moyenne" | 17 761,2 € | 18 122,58 € | 16 853,34 € | -7 % |
 | › Radars chantiers | 7 932,9 € | 8 236,7 € | 9 339,53 € | \+13 % |
 | › Radars pédagogiques | 512,7 € | 624,5 € | 631,77 € | NS |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Les coûts de maintenance (hors vandalisme) sont évalués par la Cour à 45 M€20 pour l’année 2024 contre 47 M€ en 2023 et 46 M€ en 2022. Si le coût unitaire de maintenance des radars tourelles est en augmentation sensible (+6%), la baisse conjuguée du nombre de voitures radars et de leur coût unitaire de maintenance permet toutefois de contenir le poste des dépenses de maintenance.
 
@@ -1206,10 +1190,8 @@ Plusieurs répartitions de crédits sont mises en œuvre au cours d’un même e
 
 L’exécution en 2024 s’élève à 736 M€ (dont 64 M€ au bénéfice des départements), contre 646 M€ en 2023. Du fait des modalités de gestion du programme, les reports de 2023 sur 2024 se sont élevés à 521 M€ d’AE et de CP (crédits non consommés au titre des exercices antérieurs).
 
-###### Tableau n° 10 : dépenses 2024 du programme 754
-
 <!-- tableau id=p043-t302 pages=43 -->
-Tableau n° 10 :  dépenses 2024 du programme 754
+- **Titre** : Tableau n° 10 :  dépenses 2024 du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1223,9 +1205,9 @@ Tableau n° 10 :  dépenses 2024 du programme 754
 | Total consommation réelle | 737 689 065 € | 735 841 277 € |
 | › Crédits restitués en 2024 en AE et CP | -175 855 € | -175 855 € |
 | Total restitution Chorus | 737 513 210 € | 735 665 422 € |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales (DGCL)
+- **Source** : direction générale des collectivités locales (DGCL)
+<!-- /tableau -->
 
 La différence entre la restitution Chorus et la consommation réelle des crédits en AE et en CP s’explique par :
 
@@ -1240,10 +1222,8 @@ La différence entre la restitution Chorus et la consommation réelle des crédi
 
 Au 31/12/2024, les crédits non consommés et dus aux collectivités locales du programme 754 s’élevaient à 450 794 404 € en AE et 452 642 192 € en CP, correspondant aux éléments suivants :
 
-###### Tableau n° 11 : crédits non consommés et dus aux collectivités territoriales du programme 754
-
 <!-- tableau id=p044-t216 pages=44 -->
-Tableau n° 11 :  crédits non consommés et dus aux collectivités territoriales du programme 754
+- **Titre** : Tableau n° 11 :  crédits non consommés et dus aux collectivités territoriales du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1254,9 +1234,9 @@ Tableau n° 11 :  crédits non consommés et dus aux collectivités territoriale
 | LFG 2024 + reversement de crédits - |  |  |
 | › consommation des amendes radars 2024 - consommation au titre de répartitions antérieures non couvertes – consommation des reversements de crédits) | 440 599 317 € | 440 599 317 € |
 | Total | 450 794 404 € | 452 642 192 € |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales (DGCL)
+- **Source** : direction générale des collectivités locales (DGCL)
+<!-- /tableau -->
 
 Ce montant de 450 794 404 € en AE et en 452 642 192 € en CP comprend néanmoins 5 494 348 € de recettes 2023 prévues mais finalement non constatées, et qui n’ont pas fait l’objet d’une annulation en 2024 en LFR ou en loi de règlement. La demande de report est donc minorée de 5 494 348 €. Le montant total des crédits demandés en report sur 2025 s’élève ainsi à 445 300 056 € en AE et 447 147 844 € en CP.
 
@@ -1282,10 +1262,8 @@ Le COP définitif 2024-2027 a été adopté à l’occasion du conseil d’admin
 
 #### B - Les ressources de l’ANTAI
 
-###### Tableau n° 12 : les ressources de l’ANTAI 2022- 2024
-
 <!-- tableau id=p045-t519 pages=45 -->
-Tableau n° 12 :  les ressources de l’ANTAI 2022- 2024
+- **Titre** : Tableau n° 12 :  les ressources de l’ANTAI 2022- 2024
 
 | En CP, en M€ | Exécution 2022 | Exécution 2023 | Exécution 2024 |
 | --- | --- | --- | --- |
@@ -1296,9 +1274,9 @@ Tableau n° 12 :  les ressources de l’ANTAI 2022- 2024
 | Ressources propres B (FPS) | 19,4 | 19 | 25,3 |
 | Autres ressources propres C | 5,2 | 3,1 | 3,5 |
 | TOTAL (A+B+C) | 134,2 | 138,6 | 148,5 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 [^22]: 22 Loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles. 23 Loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIème siècle.
 
@@ -1325,18 +1303,16 @@ En LFI 2024, le plafond d’emplois a été relevé à 60 ETPT, soit + 6 ETPT pa
 
 L’effectif réel au 31 décembre 2024 est de 75,8 ETP (sous plafond et hors plafond), contre 63,8 ETP fin 2023. L’année 2024 s’est caractérisée par un nombre important de recrutements (17 dont le recrutement sur l’emploi de la filière numérique obtenu en gestion 2024 à mi-année) contre 5 départs. Le plafond d’emplois de l’ANTAI a été exécuté à hauteur de 54,5 ETPT.
 
-###### Tableau n° 13 : exécution des plafonds d’emplois de l’ANTAI 2021-2024
-
 <!-- tableau id=p046-t576 pages=46 -->
-Tableau n° 13 :  exécution des plafonds d’emplois de l’ANTAI 2021-2024
+- **Titre** : Tableau n° 13 :  exécution des plafonds d’emplois de l’ANTAI 2021-2024
 
 | En ETPT | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Plafond en LFI | 47 | 50 | 54 | 60 | 61 |
 | Exécution | 42,3 | 44,7 | 47,0 | 54,5 |  |
-<!-- /tableau -->
 
-Source : ANTAI et Cour des Comptes
+- **Source** : ANTAI et Cour des Comptes
+<!-- /tableau -->
 
 [^24]: 24 La LOPMI a prévu l’augmentation du plafond d’emploi de 18 ETP sur la période 2023-2027 selon la chronique suivante : +4 ETP en 2023, +6 ETP en 2024, +2 ETP en 2025, +2 ETP en 2026, +4 ETP en 2027.
 
@@ -1350,10 +1326,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 ###### Tableau n° 14 : évolution des dépenses de l’ANTAI (2020-2024)
 
-###### (CP, M€)
-
 <!-- tableau id=p047-t158 pages=47 -->
-(CP, M€)
+- **Titre** : (CP, M€)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | évolution 2023/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1361,9 +1335,9 @@ POINTS D’ATTENTION PAR PROGRAMME
 | Fonctionnement | 75 ,6 | 91,3 | 99,1 | 120,8 | 115,5 | % |
 | Investissement | 10 | 38,5 | 19,3 | 21,7 | 26,1 | % |
 | Total | 89,7 | 134,5 | 123,6 | 148,6 | 148,4 | % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du ministère de l’intérieur et des outre-mer
+- **Source** : Cour des comptes d’après les données du ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 L’exécution des dépenses s’élève à 148,4 M€, un niveau stable par rapport à 2023 (148,6 M€).
 
@@ -1400,18 +1374,16 @@ Les dépenses de personnel représentent 4 % des dépenses de l’ANTAI. Si ce r
 
 #### E - Un fonds de roulement et une trésorerie toujours élevés
 
-###### Tableau n° 15 : évolution du fonds de roulement 2018-2024 (en M€)
-
 <!-- tableau id=p048-t418 pages=48 -->
-Tableau n° 15 :  évolution du fonds de roulement 2018-2024 (en M€)
+- **Titre** : Tableau n° 15 :  évolution du fonds de roulement 2018-2024 (en M€)
 
 | Exercices (au 31/12) | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 | Exécution 2023 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Niveau du fonds de roulement | 68,325 | 84,8 | 64,625 | 76,1 | 70,1 | 69,8 |
 | Niveau de la trésorerie | 65,6 | 80,1 | 61,2 | 71,7 | 61,1 | 61,1 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 L’exécution 2024 fait apparaître un résultat à l’équilibre (+0,1 M€), alors que le budget initial 2024 prévoyait un résultat déficitaire de -26,6 M€ (147,3 M€ de recettes contre 173,9 M€ de dépenses), financé par la trésorerie de l’ANTAI qui correspondait fin 2023 à un ratio de 5 mois d’activité.
 
@@ -1509,14 +1481,12 @@ ANNEXES
 
 55
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p055-t143 pages=55 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | DB-DSR-DGCL Supprimer le CAS et présenter, dans une annexe budgétaire unique, l’ensemble des dépenses de sécurité routière et les recettes issues des amendes de sécurité routière | La direction du budget est favorable à la suppression du CAS. | Recommandation reconduite dans la neb 2024 | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

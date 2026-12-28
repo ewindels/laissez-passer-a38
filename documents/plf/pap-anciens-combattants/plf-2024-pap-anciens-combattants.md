@@ -175,7 +175,7 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 ##### Indicateur 1.1 : Taux de satisfaction des jeunes au regard de la JDC (P169)
 
 <!-- tableau id=p009-t574 pages=9 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -188,7 +188,7 @@ L’INI bénéficiera d’une subvention pour charges d’investissement (SCI) �
 ##### Indicateur 2.1 : Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité (P169)
 
 <!-- tableau id=p009-t736 pages=9 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -446,7 +446,7 @@ L’objectif qui consiste à sensibiliser chaque classe d’âge par une journé
 #### 1.1 – Taux de satisfaction des jeunes au regard de la JDC
 
 <!-- tableau id=p017-t524 pages=17 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,7 +490,7 @@ En conséquence, il est proposé un retour aux taux respectifs de 84 % (intér�
 #### 1.2 – Coût moyen par participant
 
 <!-- tableau id=p018-t501 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -537,7 +537,7 @@ L’estimation de la cible 2024 est effectuée sur la base du nouveau modèle de
 #### 1.3 – Intérêt des jeunes pour les métiers de la défense
 
 <!-- tableau id=p019-t361 pages=19 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +588,7 @@ Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une 
 #### 2.1 – Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité
 
 <!-- tableau id=p020-t432 pages=20 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -641,7 +641,7 @@ L’objectif porté par le service militaire volontaire (SMV), service à compé
 #### 3.1 – Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- tableau id=p021-t543 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,7 +684,7 @@ La CNMSS est en charge de régler aux professionnels de santé ou aux assurés/p
 #### 4.1 – Coût moyen de gestion d'un dossier de soins
 
 <!-- tableau id=p022-t490 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -727,7 +727,7 @@ L’objectif de performance de l’Office national des combattants et victimes d
 #### 5.1 – Nombre de titres/cartes anciens combattants traités et délai moyen des dossiers
 
 <!-- tableau id=p023-t578 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,7 +761,7 @@ Les cibles 2023 et 2024 sont respectivement de 27 300 et 26 700 dossiers. La f
 #### 5.2 – Délai moyen de traitement des dossiers
 
 <!-- tableau id=p024-t298 pages=24 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -798,7 +798,7 @@ La population étant relativement stable, l’évolution de cet indicateur a pou
 #### 6.1 – Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p025-t192 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,10 +838,8 @@ Afin de maîtriser ces augmentations, l’institution a mis en œuvre une compta
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p026-t265 pages=26 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -888,10 +886,8 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- p. 27 -->
 <!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Présentation des crédits et des dépenses fiscales liens avec la Nation Programme n° 169 27 -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p027-t179 pages=27 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -938,10 +934,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 28 -->
 <!-- entete-page: 28 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p028-t227 pages=28 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -962,10 +956,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 1 574 223 214 |  | 1 574 223 214 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p028-t508 pages=28 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1009,10 +1001,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2024, le montant pris en compte dans le total 2024 correspond au dernier chiffrage connu (montant 2023 ou 2022); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
-
-<!-- tableau id=p029-t446 pages=29-30 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+<!-- tableau id=p029-t446 pages=29-30 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
@@ -1034,10 +1025,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p031-t261 pages=31 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1067,10 +1056,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p032-t190 pages=32 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1088,10 +1075,8 @@ Le transfert sortant de 3773 € correspond au financement de l’adhésion de 
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p033-t275 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -1107,10 +1092,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 | Totaux | 1 857 190 624 | 8 707 999 | 66 889 | 15 134 557 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p033-t620 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -1124,10 +1107,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 #### ACTION (45,2 %)
 
-#### 02 – PMI, droits et soutien aux invalides
-
 <!-- tableau id=p034-t215 pages=34 -->
-02 – PMI, droits et soutien aux invalides
+- **Titre** : 02 – PMI, droits et soutien aux invalides
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1147,10 +1128,8 @@ Concernant les droits accessoires ouverts aux titulaires de PMI, il s’agit :
 
 Les principaux intervenants dans la gestion des droits liés aux pensions militaires d’invalidité sont la Caisse nationale militaire de sécurité sociale (CNMSS) et l’Office national des combattants et des victimes de guerre (ONaCVG) pour les soins médicaux gratuits et l’appareillage, ainsi que la Caisse nationale d’assurance maladie (CNAM) pour le régime de sécurité sociale des pensionnés de guerre.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t622 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1181,10 +1160,8 @@ Un nouveau dispositif issu de la LPM a été créé : il s’agit du droit à r
 
 ##### PRINCIPALES MESURES DE L’ANNÉE
 
-##### LES MESURES SUIVANTES SONT PRISES EN COMPTE AU TITRE DU PLAN BLESSÉS :
-
 <!-- tableau id=p035-t427 pages=35 -->
-LES MESURES SUIVANTES SONT PRISES EN COMPTE AU TITRE DU PLAN BLESSÉS :
+- **Titre** : LES MESURES SUIVANTES SONT PRISES EN COMPTE AU TITRE DU PLAN BLESSÉS :
 
 | Mesures nouvelles impactant le BOP REPARATION (P169-0072) | AE | CP |
 | --- | --- | --- |
@@ -1202,7 +1179,7 @@ LES MESURES SUIVANTES SONT PRISES EN COMPTE AU TITRE DU PLAN BLESSÉS :
 Autorisations d’engagement et crédits de paiement (en €)
 
 <!-- tableau id=p035-t626 pages=35 -->
-Description AE CP AE - T3 AE - T6 CP - T3 CP - T6
+- **Titre** : Description AE CP AE - T3 AE - T6 CP - T3 CP - T6
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1221,7 +1198,7 @@ Description AE CP AE - T3 AE - T6 CP - T3 CP - T6
 ###### 1) Soins médicaux gratuits
 
 <!-- tableau id=p036-t171 pages=36 -->
-Évolution des effectifs et des crédits consacrés aux soins médicaux gratuits et suivi sanitaire des anciens militaires
+- **Titre** : Évolution des effectifs et des crédits consacrés aux soins médicaux gratuits et suivi sanitaire des anciens militaires
 
 | Année | LFI | Évolution % | Crédits consommés | Évolution % | Effectif au 31 décembre N-1 Bénéficiaires actifs | Évolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,7 +1218,7 @@ Description AE CP AE - T3 AE - T6 CP - T3 CP - T6
 ###### 2) Appareillage des mutilés
 
 <!-- tableau id=p036-t397 pages=36 -->
-Évolution des crédits consacrés à l’appareillage des mutilés (y compris les crédits dédiés au CERAH jusqu’en 2009)
+- **Titre** : Évolution des crédits consacrés à l’appareillage des mutilés (y compris les crédits dédiés au CERAH jusqu’en 2009)
 
 | Année | LFI | Évolution % | Crédits consommés | Évolution % |
 | --- | --- | --- | --- | --- |
@@ -1313,7 +1290,7 @@ Le PLF 2024 consacre 2 M € de crédits à ce dispositif.
 ##### Fonds de concours et attribution de produits
 
 <!-- tableau id=p038-t198 pages=38 -->
-À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
+- **Titre** : À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
 
 | ACT | Prévisions de crédits 2024 › AE | Prévisions de crédits 2024 › CP |
 | --- | --- | --- |
@@ -1338,7 +1315,7 @@ Pas de mesure nouvelle au titre des anciens combattants.
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p038-t613 pages=38 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | AE | CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1364,7 +1341,7 @@ La sous-action ne fait pas l’objet de mesure nouvelle cette année.
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p039-t347 pages=39 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE | CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1375,7 +1352,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 Dans un contexte de décroissance constante des effectifs (3 784 au 31 décembre 2022), le montant du remboursement à la CNAM des prestations versées aux ressortissants relevant du régime d’assurance-maladie des grands invalides de guerre a connu des évolutions contrastées ces trois dernières années. La facture établie en 2023 au titre des dépenses du régime en 2022 a connu une hausse inattendue et sert de base à la demande de crédits pour 2024. Par conséquent, les crédits augmentent de 9 M€ par rapport à la LFI 2023.
 
 <!-- tableau id=p039-t500 pages=39 -->
-Évolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
+- **Titre** : Évolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
 
 | Année | LFI | Évolution % | Dépenses d’exercice * | Évolution % | Dépenses exécutées | Évolution % | Effectifs (N-1) | Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1389,7 +1366,7 @@ Dans un contexte de décroissance constante des effectifs (3 784 au 31 décembr
 | 2023** | 71 830 010 | -6,1 % | 80 349 642 | -5,1 % | 84 228 084 | 0,6 % | 3 784 | -9,7 % |
 | 2024** | 80 849 642 | 12,6 % | 80 849 642 | 22 % | 76 921 056 | -8,7 % | 3 379 | -10,7 % |
 
-* Les dépenses d’exercice correspondent aux dépenses N-1 facturées en année N par la CNAMTS
+- **Note** : * Les dépenses d’exercice correspondent aux dépenses N-1 facturées en année N par la CNAMTS
 
 **Consommation et effectifs prévisionnels
 <!-- /tableau -->
@@ -1407,10 +1384,8 @@ La sous-action 24 recouvre les dépenses relatives au paiement des pensions mili
 
 La dotation au PLF 2024 s’établit à 690,35 M€, soit une diminution de – 64,5 M€ par rapport à la loi de finances pour 2023 (754,85 M€). Cette évolution résulte de la diminution des effectifs pensionnés. Le PLF 2024 prévoit un assouplissement des règles d’ouverture de la majoration tierce personne dont bénéficient certains titulaires de PMI (estimation 0,62 M€).
 
-##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
-
 <!-- tableau id=p040-t240 pages=40 -->
-OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
+- **Titre** : OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 | N° CHORUS | Niveau | Description | Prévision de crédits 2024 › AE | Prévision de crédits 2024 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1422,7 +1397,7 @@ OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 Les effectifs prévisionnels pour 2023 et 2024 sont établis par rapport à l’évolution constatée les années précédentes (de 2019 à 2022), soit une diminution de -6,2 % par an.
 
 <!-- tableau id=p040-t382 pages=40 -->
-Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
+- **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1455,7 +1430,7 @@ Pour 2024, la subvention pour charges de service public (SCSP) en T3 de l’INI 
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p041-t165 pages=41 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | TBF1r Niveau | Description | Prévisions de crédits 2024 › AE | Prévisions de crédits 2024 › CP |
 | --- | --- | --- | --- |
@@ -1466,10 +1441,8 @@ Autorisations d’engagement et crédits de paiement (en €) :
 
 En 2024, la subvention pour charge d’investissement (SCI) en T5 de l’établissement s’établit à 9,16 M€ uniquement en crédits en paiement au titre de la participation financière de l’État au programme de travaux d’infrastructure. Ces CP correspondent à l’écoulement de crédits engagés en 2017 et 2019 (40 M€ en AE) pour la réalisation des opérations prévues au schéma directeur d’infrastructure (SDI).
 
-##### SYNTHÈSE ACTION 02
-
 <!-- tableau id=p041-t383 pages=41 -->
-SYNTHÈSE ACTION 02
+- **Titre** : SYNTHÈSE ACTION 02
 
 | TBF1t OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1477,10 +1450,8 @@ SYNTHÈSE ACTION 02
 | Total | 18,84 | - | 807,23 | - | 826,07 | 18,84 | - | 807,23 | 9,16 | 835,23 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p041-t513 pages=41 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2022 | Engagements › Eng 2023 | Engagements › Eng 2024 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › 2026 | Paiements › >2026 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1493,10 +1464,8 @@ SYNTHÈSE ACTION 02
 
 #### ACTION (44,9 %)
 
-#### 03 – Reconnaissance envers le monde combattant
-
 <!-- tableau id=p041-t726 pages=41 -->
-03 – Reconnaissance envers le monde combattant
+- **Titre** : 03 – Reconnaissance envers le monde combattant
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1507,10 +1476,8 @@ SYNTHÈSE ACTION 02
 <!-- p. 42 -->
 <!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t175 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1541,7 +1508,7 @@ Pas de mesure nouvelle.
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p042-t651 pages=42 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévision de crédits 2024 › AE | Prévision de crédits 2024 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1555,7 +1522,7 @@ La dotation 2024, fixée à 194,96 M€, est en diminution de 16,46 M€ par r
 <!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 43 -->
 
 <!-- tableau id=p043-t124 pages=43 -->
-Évolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
+- **Titre** : Évolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
 
 | Année | LFI | Évolution % | Dépenses d’exercice * | Évolution % | Dépenses exécutées | Évolution % | Effectifs (N-1) | Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1569,7 +1536,7 @@ La dotation 2024, fixée à 194,96 M€, est en diminution de 16,46 M€ par r
 | 2023** | 211 414 058 | -5,0 % | 203 018 111 | -3,8 % | 203 018 111 | -3,8 % | 263 351 | -6,1 % |
 | 2024** | 194 955 926 | -7,8 % | 194 955 926 | -4,0 % | 194 955 926 | -4,0 % | 253 927 | -3,6 % |
 
-* Les dépenses d’exercice correspondent aux dépenses N-1 facturées en année N par les sociétés mutualistes
+- **Note** : * Les dépenses d’exercice correspondent aux dépenses N-1 facturées en année N par les sociétés mutualistes
 
 **Consommation et effectifs prévisionnels
 <!-- /tableau -->
@@ -1668,7 +1635,7 @@ La hausse des crédits entre 2023 et 2024 alors que les effectifs sont en diminu
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p046-t438 pages=46 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévision de crédits 2024 › AE | Prévision de crédits 2024 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1679,7 +1646,7 @@ Autorisations d’engagement et crédits de paiement (en €) :
 Le ratio est impacté par la mesure technique décrite plus haut.
 
 <!-- tableau id=p046-t561 pages=46 -->
-Évolution des effectifs et des crédits consacrés à l’allocation de reconnaissance du combattant
+- **Titre** : Évolution des effectifs et des crédits consacrés à l’allocation de reconnaissance du combattant
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1700,7 +1667,7 @@ Le ratio est impacté par la mesure technique décrite plus haut.
 <!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 47 -->
 
 <!-- tableau id=p047-t127 pages=47 -->
-Synthèse ACTION 03
+- **Titre** : Synthèse ACTION 03
 
 | TBF1t OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Tota |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1709,7 +1676,7 @@ Synthèse ACTION 03
 <!-- /tableau -->
 
 <!-- tableau id=p047-t227 pages=47 -->
-échéancier des paiements associés aux engagements par opération stratégique
+- **Titre** : échéancier des paiements associés aux engagements par opération stratégique
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2022 | Engagements › Eng 2023 | Engagements › Eng 2024 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › 2026 | Paiements › >2026 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1722,10 +1689,8 @@ Synthèse ACTION 03
 
 #### ACTION (6,1 %)
 
-#### 07 – Actions en faveur des rapatriés
-
 <!-- tableau id=p047-t426 pages=47 -->
-07 – Actions en faveur des rapatriés
+- **Titre** : 07 – Actions en faveur des rapatriés
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1733,10 +1698,8 @@ Synthèse ACTION 03
 | Crédits de paiement | 0 | 112 202 301 | 112 202 301 | 0 |
 <!-- /tableau -->
 
-##### SYNTHÈSE ACTION 07
-
 <!-- tableau id=p047-t528 pages=47 -->
-SYNTHÈSE ACTION 07
+- **Titre** : SYNTHÈSE ACTION 07
 
 | TBF1t OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,10 +1708,8 @@ SYNTHÈSE ACTION 07
 | Total | - | - | 112,20 | - | 112,20 | - | - | 112,20 | - | 112,20 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p047-t667 pages=47 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2022 | Engagements › Eng 2023 | Engagements › Eng 2024 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › 2026 | Paiements › >2026 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1762,10 +1723,8 @@ SYNTHÈSE ACTION 07
 <!-- p. 48 -->
 <!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t157 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1795,7 +1754,7 @@ La décision du Gouvernement d’étendre la liste des structures pouvant donner
 ##### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p048-t656 pages=48 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1r Niveau | Description | Prévisions de crédits 2024 › AE | Prévisions de crédits 2024 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1825,10 +1784,8 @@ Le droit à réparation : les crédits consacrés en hausse de 9,8 M€ par ra
 
 #### ACTION (1,4 %)
 
-#### 08 – Liens armées-jeunesse
-
 <!-- tableau id=p049-t478 pages=49 -->
-08 – Liens armées-jeunesse
+- **Titre** : 08 – Liens armées-jeunesse
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1887,7 +1844,7 @@ Les crédits de l’OB « Autres actions en faveur de la jeunesse » s’élè
 <!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 51 -->
 
 <!-- tableau id=p051-t183 pages=51 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1r Niveau | Description | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1905,7 +1862,7 @@ Les crédits de l’OB « Formation et soutien formation » s’élèvent à 2
 Les crédits de l’OB « Rayonnement et recrutement » s’élèvent à 1,12 M€ et sont destinés à financer l’ensemble des actions de représentation et de promotion du service militaire volontaire auprès des jeunes, des organisations privées ainsi que des organismes publics. Ces actions ont pour finalité d’assurer un niveau de recrutement conforme à la cible de volontaires définie par le ministre des Armées.
 
 <!-- tableau id=p051-t538 pages=51 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | TBF1r Niveau | Description | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1919,7 +1876,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 Depuis 2021, le fonds de concours dédié aux subventions de la formation professionnelle accueille les contributions des régions Grand Est et Nouvelle Aquitaine. À ce titre, au titre de 2024, le SMV devrait bénéficier de 1,65 M€ au profit du 1er régiment SMV de Montigny-lès-Metz et du 3e régiment SMV de La Rochelle.
 
 <!-- tableau id=p051-t747 pages=51 -->
-En 2024, le fonds de concours dédié aux subventions européennes (FSE) devrait bénéficier d’un montant de 15 M€.
+- **Titre** : En 2024, le fonds de concours dédié aux subventions européennes (FSE) devrait bénéficier d’un montant de 15 M€.
 
 | TBF1n OS | Prévisions de crédits PLF › AE | Prévisions de crédits PLF › CP |
 | --- | --- | --- |
@@ -1930,10 +1887,8 @@ En 2024, le fonds de concours dédié aux subventions européennes (FSE) devrait
 <!-- p. 52 -->
 <!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation Programme n° 169 Justification au premier euro PLF 2024 -->
 
-##### SYNTHÈSE ACTION 08
-
 <!-- tableau id=p052-t164 pages=52 -->
-SYNTHÈSE ACTION 08
+- **Titre** : SYNTHÈSE ACTION 08
 
 | Opérations stratégique s | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1944,10 +1899,8 @@ SYNTHÈSE ACTION 08
 
 ##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t596 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1965,10 +1918,8 @@ SYNTHÈSE ACTION 08
 
 #### ACTION (2,3 %)
 
-#### 09 – Politique de mémoire
-
 <!-- tableau id=p053-t161 pages=53 -->
-09 – Politique de mémoire
+- **Titre** : 09 – Politique de mémoire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1976,10 +1927,8 @@ SYNTHÈSE ACTION 08
 | Crédits de paiement | 0 | 42 429 366 | 42 429 366 | 75 000 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p053-t289 pages=53 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2037,7 +1986,7 @@ L’année 2024 sera largement marquée par le 80e anniversaire des débarquemen
 Le budget de la politique de mémoire permettra également de poursuivre le programme de restauration et de valorisation du patrimoine mémoriel de pierre de l’État (sépultures de guerre et HLMN) : augmentation de la ressource de 3,13 M€ dont 2,93 M€ pour des travaux sur les HLMN et les nécropoles nationales, mis en œuvre par l’ONaCVG, 0,1 M€ pour les opérations sur les lieux de mémoire réalisées outre-mer via les commandements supérieurs des forces armées et 0,1 M€ pour la valorisation du patrimoine.
 
 <!-- tableau id=p054-t658 pages=54 -->
-Opération stratégique : mémoire
+- **Titre** : Opération stratégique : mémoire
 
 | TBF1rNiveau | Description | Description |  | Prévisions de crédits PLF (€) AE CP | Prévisions de crédits PLF (€) AE CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2102,7 +2051,7 @@ Le budget des subventions et transferts s’élève à 3,52 M€ (2,40 M€ en
 - 0,10 M€ permettront de piloter une nouvelle commission de subventions dans le cadre du développement de l’enseignement de défense où seront présentés des projets pédagogiques exceptionnels durables et pérennes. Les projets de fin d’étude, dits « chef d’œuvre », réalisés par les classes des lycées professionnels sont particulièrement visés.
 
 <!-- tableau id=p056-t213 pages=56 -->
-Opération stratégique : Sépultures de guerre et lieux de mémoire
+- **Titre** : Opération stratégique : Sépultures de guerre et lieux de mémoire
 
 | TBF1r Niveau | Description |  | Prévisions de crédits AE | PLF(€) CP |
 | --- | --- | --- | --- | --- |
@@ -2148,7 +2097,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 57 -->
 
 <!-- tableau id=p057-t148 pages=57 -->
-Prévisions de crédits PLF (€)
+- **Titre** : Prévisions de crédits PLF (€)
 
 | TBF1n OS | AE | CP |
 | --- | --- | --- |
@@ -2170,10 +2119,8 @@ Cette sous-action retrace les crédits versés à l’Ordre de la Libération, C
 | Total |  | 1 739 366 | 1 739 366 |
 <!-- /tableau -->
 
-##### SYNTHÈSE ACTION 09
-
 <!-- tableau id=p057-t483 pages=57 -->
-SYNTHÈSE ACTION 09
+- **Titre** : SYNTHÈSE ACTION 09
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2183,10 +2130,8 @@ SYNTHÈSE ACTION 09
 | Total | 24,36 | - | 18,07 | - | 42,43 | 24,36 | - | 18,07 | - | 42,43 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE
-
 <!-- tableau id=p057-t617 pages=57 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPERATION STRATÉGIQUE
 
 | TBF3 Opérations stratégiques | Engagements › RàP à fin 2022 | Engagements › Eng 2023 | Engagements › Eng 2024 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › 2026 | Paiements › >2026 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2208,10 +2153,8 @@ SYNTHÈSE ACTION 09
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p058-t205 pages=58 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2232,10 +2175,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p058-t568 pages=58 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2023 › ETPT rémunérés par d’autres programmes (1) | LFI 2023 › ETPT rémunérés par ce programme (1) | LFI 2023 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2023 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2023 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2023 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2024 › ETPT rémunérés par d’autres programmes (1) | PLF 2024 › ETPT rémunérés par ce programme (1) | PLF 2024 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2024 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2024 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2250,10 +2191,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 59 -->
 <!-- entete-page: PLF 2024 Reconnaissance et réparation en faveur du monde combattant, mémoire et Justification au premier euro liens avec la Nation Programme n° 169 59 -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p059-t140 pages=59 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2327,10 +2266,9 @@ En qualité de personne qualifiée, le président du conseil scientifique du mus
 
 La maquette du programme 169 évolue afin de mieux refléter la diversité de ses missions. L’action 09 Politique de Mémoire regroupe désormais deux sous actions : la mémoire et le patrimoine mémoriel ainsi que les subventions du Conseil national des communes compagnons de la libération (CNCCL), lesquelles relevaient précédemment de l’ex-action 03 Solidarité.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p061-t372 pages=61 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p061-t372 pages=61 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2344,7 +2282,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p061-t591 pages=61 unite="(en ETPT)" -->
+<!-- tableau id=p061-t591 pages=61 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 16 | 16 |
@@ -2405,10 +2345,9 @@ Le COP prévoit en 2024 la montée en puissance progressive du pôle inter-étab
 
 Enjeu majeur du COP, l’année 2024 verra se poursuivre l’opération du schéma directeur d’infrastructure (SDI) avec comme jalon, dans le dernier trimestre, la livraison de la dernière phase de la tranche ferme des travaux. Cette échéance mettra à disposition le bâtiment Sud dédié à l’activité de réhabilitation psychique en hospitalisation conventionnelle, en hospitalisation de jour et en soins externes autour de plateaux techniques dédiés. À l’issue l’opération se poursuivra par la réalisation des travaux de la tranche optionnelle (bâtiment central), qui a été affermie en 2022.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p063-t298 pages=63 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p063-t298 pages=63 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2435,7 +2374,9 @@ Par ailleurs, des travaux permettant de rénover les menuiseries extérieures af
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p064-t167 pages=64 unite="(en ETPT)" -->
+<!-- tableau id=p064-t167 pages=64 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 419 | 419 |
@@ -2511,10 +2452,9 @@ En 2024, en plus de ses missions traditionnelles, l’ONaCVG devra répondre à 
 
 - la mention « Mort pour le service de la République » (MPSR) : instaurée par l’article 30 de la loi n° 2021-1520 du 25 novembre 2021, complétée par le décret n° 2022-618 du 22 avril 2022 ; 2 commissions se sont réunies en 2023, lesquelles ont emporté l’attribution de 28 mentions.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p065-t669 pages=65-66 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p065-t669 pages=65-66 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2546,7 +2486,9 @@ Les transferts en provenance du P158 ne sont pas affichés dans le compte de ré
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p066-t469 pages=66 unite="(en ETPT)" -->
+<!-- tableau id=p066-t469 pages=66 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2023 (1) | PLF 2024 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 801 | 805 |
@@ -2616,7 +2558,7 @@ Calculé entre la date d’émission de la recommandation favorable par la commi
 #### 1.1 – Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p069-t617 pages=69 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2672,10 +2614,8 @@ Toutes ces raisons expliquent les résultats observés, ainsi que leur report en
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p071-t265 pages=71 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2691,10 +2631,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 1 467 031 | 474 078 | 86 199 726 | 88 140 835 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p071-t473 pages=71 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2713,10 +2651,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 72 -->
 <!-- entete-page: 72 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p072-t227 pages=72 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2738,10 +2674,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 | 83 737 055 |  | 83 737 055 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p072-t528 pages=72 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2782,10 +2716,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2024, le montant pris en compte dans le total 2024 correspond au dernier chiffrage connu (montant 2023 ou 2022); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p073-t446 pages=73 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p073-t446 pages=73 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
@@ -2800,10 +2733,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p074-t261 pages=74 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2827,10 +2758,9 @@ L’action 02 correspond au dispositif du décret n° 2004-751 du 27 juillet 2
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p075-t205 pages=75 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p075-t205 pages=75 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2023 (1) | Effet des mesures de périmètre pour 2024 (2) | Effet des mesures de transfert pour 2024 (3) | Effet des corrections techniques pour 2024 (4) | Impact des schémas d’emplois pour 2024 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2023 sur 2024 | dont impact des schémas d'emplois 2024 sur 2024 | Plafond demandé pour 2024 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2845,10 +2775,9 @@ Les emplois figurant sur le programme 158 sont ceux de la commission pour l’in
 
 Le plafond d’emplois du programme est de 17 ETPT pour 2024, en baisse de 2 ETPT par rapport au plafond d’emplois 2023. Cette évolution résulte de l’impact du schéma d’emplois (+1 ETPT) et d’une correction technique de régularisation (-3 ETPT).
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p075-t529 pages=75 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p075-t529 pages=75 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2866,10 +2795,9 @@ Un schéma d’emplois de +1 ETP est prévu en 2024, suite à la promulgation l
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p076-t188 pages=76 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p076-t188 pages=76 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2023 | PLF 2024 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2024 | dont extension en année pleine du schéma d'emplois 2023 sur 2024 | dont impact du schéma d'emplois 2024 sur 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2878,7 +2806,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 19,00 | 17,00 | 0,00 | 0,00 | -3,00 | \+1,00 | 0,00 | \+1,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p076-t306 pages=76 unite="(en ETP)" -->
+<!-- tableau id=p076-t306 pages=76 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2024 |
 | --- | --- | --- |
 | Administration centrale | \+1,00 | 14,00 |
@@ -2888,10 +2818,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Les 3 postes à l’étranger correspondent à l’antenne de la CIVS à Berlin.
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p076-t476 pages=76 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -2902,10 +2830,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 17,00 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p076-t686 pages=76-77 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2023 | PLF 2024 |
 | --- | --- | --- |
@@ -2927,10 +2853,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 <!-- p. 77 -->
 <!-- entete-page: PLF 2024 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 77 -->
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p077-t295 pages=77 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p077-t295 pages=77 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -2976,10 +2901,8 @@ L’impact du GVT positif correspond à 0,3 % de la masse salariale hCAS.
 
 La ligne « Autres » de la rubrique « Autres variations de dépenses de personnel » intègre une provision de 15 000 € permettant de couvrir la revalorisation des agents de droit local de l’antenne de Berlin et les évolutions ponctuelles de rémunération des collaborateurs (payés à l’acte), ainsi que le surcoût lié à la prise en charge à 75 % des frais de transport domicile-travail.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p078-t244 pages=78 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2024 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3003,20 +2926,16 @@ L’action sociale du programme 158 (hors titre 2) est prise en charge par l’a
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p079-t273 pages=79 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | 83 535 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | 0 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | 92 765 500 | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | 92 849 034 | Évaluation des engagements non couverts par des paiements au 31/12/2023 | 13 535 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p079-t387 pages=79 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2024 |  | CP 2025 |  | CP 2026 |  | CP au-delà de 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3028,10 +2947,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 Totaux 86 673 804 13 535 0 0
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p079-t620 pages=79 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -3049,10 +2966,8 @@ Le reste des crédits de paiement (86,7 M€) couvre en quasi-totalité les dé
 
 #### ACTION (45,5 %)
 
-#### 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
-
 <!-- tableau id=p080-t229 pages=80 -->
-01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
+- **Titre** : 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3066,10 +2981,8 @@ Cette action recouvre les dispositifs mis en place par les décrets de 1999 et 2
 
 - la sous-action 02 correspond au décret n° 2000-657 du 13 juillet 2000 modifié qui institue une mesure de réparation pour les orphelins dont les parents ont été victimes de persécutions antisémites. Ce dispositif prévoit l’indemnisation des personnes, mineures de moins de 21 ans au moment des faits, dont le père ou la mère a été déporté à partir de la France dans le cadre des persécutions antisémites durant l’Occupation et a trouvé la mort en déportation. Le bénéfice de ce décret échappe aux personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p080-t555 pages=80 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3138,10 +3051,8 @@ Les montants demandés sont en légère diminution par rapport aux crédits fix�
 
 #### ACTION (54,5 %)
 
-#### 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
-
 <!-- tableau id=p082-t646 pages=82 -->
-02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
+- **Titre** : 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3162,10 +3073,8 @@ Pour ces orphelins, l’aide financière prend la forme, au choix du bénéficia
 
 27 440,82 € ou d’une rente viagère mensuelle dont le montant est revalorisé chaque année depuis le 1er janvier 2009 en application du décret n° 2009-1003 du 24 août 2009. L’indemnité était de 646,22 € en 2022, 662,38 € en 2023 et sera de 678,94 € en 2024.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p083-t350 pages=83 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3191,10 +3100,8 @@ Les montants demandés sont en légère diminution par rapport aux crédits fix�
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p084-t206 pages=84 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- |

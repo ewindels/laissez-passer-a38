@@ -180,7 +180,7 @@ Dès la mi-mai 2012, des décisions ont été prises pour diminuer les dépenses
 | › Autres produits | 33 300 | 30 900 | 46 700 |
 | DOTATION LOI DE FINANCES | 112 298 700 | 108 929 739 | 103 483 252 |
 
-* chiffres intégrant la réduction de 3 % des crédits par rapport à la dotation de 2011, votée par amendement au cours de la discussion du projet de loi de finances pour 2012
+- **Note** : * chiffres intégrant la réduction de 3 % des crédits par rapport à la dotation de 2011, votée par amendement au cours de la discussion du projet de loi de finances pour 2012
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -333,7 +333,7 @@ Le projet de budget de l’Assemblée nationale pour 2013 présente une baisse d
 - le prélèvement sur les disponibilités serait encore significatif en 2013, soit 15 476 571 €, mais en forte baisse (-41,01 %) par rapport au budget initial pour 2012.
 
 <!-- tableau id=p019-t511 pages=19 -->
-Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
+- **Titre** : Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
 
 |  | Budget › 2011 | Exécuté › 2011 | Taux d’exécution | Budget › 2012 | Budget › 2013 | Variations 2013 / 2012 | Variations 2013 / 2012 › en valeur absolue | Variations 2013 / 2012 › en % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,7 +484,7 @@ La section d’investissement totalise quant à elle 6 375 000 €, soit une hau
 <!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
 <!-- tableau id=p024-t152 pages=24 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 |  | Budget 2011 | Exécuté 2011 | Taux d’exécution | Budget 2012 | Budget 2013 | Variation 2013 / 2012 › en valeur | Variation 2013 / 2012 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +588,7 @@ Les produits divers de gestion courante sont d’un faible montant, soit 135 000
 <!-- entete-page: PLF 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 <!-- tableau id=p027-t131 pages=27 -->
-Le tableau suivant résume les différentes évolutions prévues :
+- **Titre** : Le tableau suivant résume les différentes évolutions prévues :
 
 |  | Budget 2011 | Exécuté 2011 | Taux d’exécution | Budget 2012 | Budget 2013 | Variation 2013 / 2012 › en valeur | Variation 2013 / 2012 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -657,7 +657,7 @@ Le budget d’investissement devrait pour sa part couvrir différents besoins de
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p029-t165 pages=29 -->
-Le tableau suivant récapitule les crédits demandés pour 2013 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2013 par l'Assemblée nationale et le Sénat :
 
 |  | Réalisation 2011 | Dotation 2012 | Dotation 2013 | Variation 2013 / 2012 › en valeur | Variation 2013 / 2012 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -694,10 +694,8 @@ Le traitement des membres est gelé. Les effectifs demeurent stables malgré l�
 
 Les dépenses de travaux correspondent à la poursuite du chantier de rénovation des locaux et des équipements du Conseil constitutionnel, avec 2,519 M€ (1,215 M€) en 2012. Ces dépenses avaient été ralenties en 2012 en raison des opérations électorales, non reconduites en 2013.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2013 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p032-t418 pages=32 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2013 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2013 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Total Prévision 2013 |
 | --- | --- | --- | --- | --- |
@@ -718,10 +716,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2013 ENTRE LES CINQ ACTIONS
 <!-- p. 34 -->
 <!-- entete-page: 34 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2013 -->
 
-### Prévisions budgétaires pour l’année 2013 : frais de fonctionnement et frais de justice
-
 <!-- tableau id=p034-t150 pages=34 -->
-Prévisions budgétaires pour l’année 2013 : frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2013 : frais de fonctionnement et frais de justice
 
 |  | Prévisions |
 | --- | --- |

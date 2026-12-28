@@ -226,10 +226,8 @@ En 2011, aucun changement de périmètre n’est en revanche venu impacter le pr
 
 #### 3 - Masses budgétaires et ressources extra budgétaires
 
-##### Les masses budgétaires des programmes (M€)
-
 <!-- tableau id=p013-t615 pages=13 -->
-Les masses budgétaires des programmes (M€)
+- **Titre** : Les masses budgétaires des programmes (M€)
 
 | Programmes | LFI AE | LFI CP | Part de la mission (AE) |
 | --- | --- | --- | --- |
@@ -284,10 +282,8 @@ Malgré une redéfinition des indicateurs du volet performances, ces derniers re
 
 ### CREDITS DE LA MISSION EN 2011
 
-#### 1 - Analyse synthétique de l’exécution
-
 <!-- tableau id=p016-t332 pages=16 -->
-1 -  Analyse synthétique de l’exécution
+- **Titre** : 1 -  Analyse synthétique de l’exécution
 
 | Programme › N° | Programme › Intitulé | Autorisations d’engagement (M€) › LFI 2011 | Autorisations d’engagement (M€) › Crédits disponibles | Autorisations d’engagement (M€) › Dépenses nettes |
 | --- | --- | --- | --- | --- |
@@ -305,9 +301,9 @@ Malgré une redéfinition des indicateurs du volet performances, ces derniers re
 | 110 | Aide économique et financière au développement | 1170, 11 | 1 227 ,70 | 1 182 ,65 |
 | 301 | Développement solidaire et migrations | 29,97 | 27,80 | 27,68 |
 | T | APD | 3334,12 | 3354, 19 | 3 297, 33 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Des différences d’exécution en AE apparaissent (notamment sur le programme 301, 19,3 M€ au lieu de 23,06) selon les bases de données utilisées (INDIALOLF et CHORUS). Ce décalage s’explique notamment par la prise en compte dans CHORUS d’AE non consommées sur des tranches fonctionnelles.
 
@@ -333,10 +329,8 @@ Les écarts de consommation entre la dotation initiale en LFI et les crédits di
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-#### 2 - Evolution par rapport à 2010
-
 <!-- tableau id=p018-t210 pages=18 -->
-2 -  Evolution par rapport à 2010
+- **Titre** : 2 -  Evolution par rapport à 2010
 
 | M€ | LFI 2010 › AE | LFI 2010 › CP | Consommation 2010 › AE | Consommation 2010 › CP | LFI 2011 › AE | LFI 2011 › CP | Consommation 2011 › AE | Consommation 2011 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -344,9 +338,9 @@ Les écarts de consommation entre la dotation initiale en LFI et les crédits di
 | 110 | 680,15 | 1 186,80 | 697,40 | 1169,55 | 2 491,99 | 1 170,11 | 2 288,53 | 1 182 ,65 |
 | 301 | 26,30 | 34,80 | 23, 21 | 31,20 | 29,98 | 29,97 | 19,31 | 27,68 |
 | T | 2 882, 06 | 3 341,48 | 3 125, 55 | 3 557, 62 | 4 575,12 | 3 334,12 | 5 031,84 | 3 297, 33 |
-<!-- /tableau -->
 
-Source : RAP 2010 Indialof et Farandole
+- **Source** : RAP 2010 Indialof et Farandole
+<!-- /tableau -->
 
 La mission, qui bénéficie d’un régime dérogatoire à l’application de la norme de dépense de l’Etat, connaît une évolution hétérogène de ses crédits par rapport à 2010 :
 
@@ -542,19 +536,17 @@ Le programme 301 a consommé près de la totalité (99,6 %) de ses CP mais n’a
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### Exécution du titre 2
-
 <!-- tableau id=p026-t192 pages=26 -->
-Exécution du titre 2
+- **Titre** : Exécution du titre 2
 
 | 2011 | P. 209 |
 | --- | --- |
 | LFI | 221 377 202 |
 | Exécution | 215 467 624 |
 | Ecart | - 5 909 578 |
-<!-- /tableau -->
 
-Source : MAEE (en €)
+- **Source** : MAEE (en €)
+<!-- /tableau -->
 
 Le programme 209 représente moins d’un tiers des rémunérations du MAEE et 16 % des ETPT. On observe un sur-calibrage, déjà signalé en 2010, du programme 209 (malgré la perte au change-prix). Pourtant celui-ci a connu une variation de – 150 ETPT depuis 2010. Le schéma d’emplois pour 2011, après révision par le cabinet du ministre, prévoit -1 ETP. L’exécution moyenne s’élève à 2 386 ETPT (pour un plafond fixé à 2 517).
 
@@ -585,10 +577,8 @@ coopération et d’action culturelle des ambassades avec les centres et institu
 
 #### 2 - Evolution des dépenses par rapport à 2010
 
-##### Comparaison de l’exécution 2010 et 2011
-
 <!-- tableau id=p027-t216 pages=27 -->
-Comparaison de l’exécution 2010 et 2011
+- **Titre** : Comparaison de l’exécution 2010 et 2011
 
 | AE (M€) › Programmes | Exécuté 2010 › AE | Exécuté 2010 › CP | Exécuté 2011 › AE | Exécuté 2011 › CP | Variation % › AE | Variation % › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -597,9 +587,9 @@ Comparaison de l’exécution 2010 et 2011
 | 301 |  |  |  |  |  | - 11 |
 |  | 23, 21 | 31, 20 | 19,03 | 27,68 | - 18 |  |
 | Total | 3 125, 55 | 3 557, 62 | 5 031,84 | 3 297, 33 | 61 | - 7 |
-<!-- /tableau -->
 
-Source :Indialolf et RAP 2010/2011
+- **Source** : Indialolf et RAP 2010/2011
+<!-- /tableau -->
 
 La mission présente une exécution supérieure de 60 % en AE et de -7 % en CP par rapport à 2010.
 
@@ -868,10 +858,8 @@ Au plan géographique, le RAP 2010 indique que la part des subventions de l’AF
 
 Au plan sectoriel25, la part la plus importante des crédits d’intervention du programme au travers des dons-projets mis en œuvre par l’AFD concerne l’agriculture et la sécurité alimentaire (21 %) et le secteur de l’infrastructure et du développement urbain (18 %), qui triple depuis 2009.
 
-###### Typologie des dépenses d’intervention du programme 110
-
 <!-- tableau id=p040-t258 pages=40 -->
-Typologie des dépenses d’intervention du programme 110
+- **Titre** : Typologie des dépenses d’intervention du programme 110
 
 | Dispositifs | Bénéficiaires | Dépenses en 2011 (en M€) | Indicateur de rigidité |
 | --- | --- | --- | --- |
@@ -887,7 +875,7 @@ Typologie des dépenses d’intervention du programme 110
 Pour le programme 110, en 2011, ces dépenses sont marquées par une forte baisse en AE et CP, du fait d’un reclassement de certaines d’entre elles en dépenses de participation (cf. I – C – 3).
 
 <!-- tableau id=p040-t546 pages=40 -->
-En appliquant le périmètre de 2010 aux dépenses d’intervention de 2011, on aboutit toutefois à une forte augmentation des AE et à une légère hausse des CP entre les exercices 2010 et 2011 :
+- **Titre** : En appliquant le périmètre de 2010 aux dépenses d’intervention de 2011, on aboutit toutefois à une forte augmentation des AE et à une légère hausse des CP entre les exercices 2010 et 2011 :
 
 | En M€ | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP |
 | --- | --- | --- | --- | --- |
@@ -1049,10 +1037,8 @@ En ce qui concerne le GIP ESTHER, les ministères de tutelle et l’opérateur o
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 
-### A - LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR AU TITRE DE 2010
-
 <!-- tableau id=p047-t291 pages=47-50 -->
-A - LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR AU TITRE DE 2010
+- **Titre** : A - LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR AU TITRE DE 2010
 
 | Recommandations | + | Recommandations › Réponse initiale des administrations à l’envoi du ROP (renseigné par le rapporteur NEB) | Suivi de l’application en 2011 › Réponse de l’administration |
 | --- | --- | --- | --- |
@@ -1106,7 +1092,7 @@ résultats des actions et non la quantification des activités. Recommandation n
 ##### Annexe 1 : exécution par action et par titre Programmes 209, 110, 301
 
 <!-- tableau id=p052-t290 pages=52 -->
-Programme 209 : (en euros)
+- **Titre** : Programme 209 : (en euros)
 
 | AE | Action | T2 | T 3 | T 6 |
 | --- | --- | --- | --- | --- |
@@ -1131,10 +1117,8 @@ Source Indialolf.
 
 ##### Programme 110 : (en euros)
 
-#### Exécution par action et par sous-action :
-
 <!-- tableau id=p053-t211 pages=53 -->
-Exécution par action et par sous-action :
+- **Titre** : Exécution par action et par sous-action :
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -1156,10 +1140,8 @@ Exécution par action et par sous-action :
 
 Source DGT
 
-##### Programme 301
-
 <!-- tableau id=p053-t421 pages=53 -->
-Programme 301
+- **Titre** : Programme 301
 
 | Programme 301 (AE en M€) | Programme 301 (AE en M€) › Titre 3 Titre 6 | Exécution 2011 › 0,03 19,3 India 23,03 |
 | --- | --- | --- |
@@ -1172,7 +1154,7 @@ Source SGII
 <!-- p. 54 -->
 
 <!-- tableau id=p054-t205 pages=54 -->
-Mouvements budgétaires du T2 Programme 209
+- **Titre** : Mouvements budgétaires du T2 Programme 209
 
 | programme | LFI 2011 | Décret nsfert | Décret d'avance | Décret de virement | Crédits ouverts | Dépense | Reliquat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1324,10 +1306,8 @@ Total programme
 
 Annexe 4 : dépenses d’intervention
 
-##### PROGRAMME 209
-
 <!-- tableau id=p062-t224 pages=62 -->
-PROGRAMME 209
+- **Titre** : PROGRAMME 209
 
 | Programmes › Programme 209 | Dispositifs › Aide bilatérale › Aide multilatérale | Bénéficiaires › FSP AFD C2D Haïti Aide budgétaire Aide alimentaire › Contributions volontaires Fonds mondial Contribution francophonie | Dépenses 2011 (en M€) › 73 344 81 20 21 36 › 46 300 57 | Indicateur de rigidité › 2 2 2 2 3 3 › 3 1 3 |
 | --- | --- | --- | --- | --- |

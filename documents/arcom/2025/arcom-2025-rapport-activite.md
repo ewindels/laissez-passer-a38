@@ -92,7 +92,6 @@ errata: []
 RETROUVEZ L’INTÉGRALITÉ DU RAPPORT D’ACTIVITÉ (+ ANNEXES)
 
 <!-- p. 6 -->
-<!-- pied-page: Rapport d’activité 2025 6 -->
 
 ###### DEPUIS SA CRÉATION EN 2022, ET L’ANNÉE 2025 L’A À NOUVEAU ILLUSTRÉ, L’ARCOM A FAIT FACE À DES ATTENTES À LA FOIS PLUS FORTES ET PORTANT SUR DE NOUVEAUX CHAMPS
 
@@ -105,7 +104,6 @@ En matière d’information, les enjeux liés au pluralisme et aux concentration
 particulier en matière numérique : depuis 2025, l’Arcom joue pleinement son rôle de coordinateur national des services numériques, mais elle doit aussi mettre en œuvre les sanctions sur les médias russes, bloquer l’accès des sites pornographiques aux mineurs, assurer l’accessibilité des sites internet d’organismes publics…. Et alors que la radio et la télévision sont écoutées et regardées par une très large majorité des Français, chacune 2h45 par jour, nos missions historiques conservent toute leur pertinence, à travers la gestion et l’attribution des fréquences hertziennes et le contrôle des contreparties que leur utilisation implique.
 
 <!-- p. 7 -->
-<!-- pied-page: Rapport d’activité 2025 7 -->
 
 ###### CES TRANSFORMATIONS DES MISSIONS DE L’ARCOM REFLÈTENT LES MUTATIONS AUSSI PROFONDES QUE RAPIDES DU CONTEXTE DANS LEQUEL ELLE AGIT
 
@@ -124,7 +122,6 @@ Ce rapport d’activité au titre de l’année 2025, dans un format choisi pour
 ###### Martin Ajdari
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## L’ARCOM EN BREF
 
@@ -157,7 +154,6 @@ Ce rapport d’activité au titre de l’année 2025, dans un format choisi pour
 ###### désigné par le Premier président de la Cour de cassation
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ###### Martin Ajdari / Président – depuis février 2025.
 
@@ -182,7 +178,6 @@ Juliette Théry / Télévisions et services de médias audiovisuels à la demand
 ###### Crédit photos ©Stéphane Grangier
 
 <!-- p. 10 -->
-<!-- pied-page: Rapport d’activité 2025 10 -->
 
 ##### LES MISSIONS
 
@@ -225,7 +220,6 @@ L’Arcom régule la communication audiovisuelle et numérique. Elle garantit la
 - Sensibilisation aux enjeux environ-nementaux et de santé publique dans les programmes audiovisuels.
 
 <!-- p. 11 -->
-<!-- pied-page: Rapport d’activité 2025 11 -->
 
 ##### L’ORGANIGRAMME
 
@@ -298,7 +292,6 @@ et de la prospective
 sociale
 
 <!-- p. 12 -->
-<!-- pied-page: Rapport d’activité 2025 12 -->
 
 ## 2025 EN CHIFFRES
 
@@ -333,7 +326,6 @@ sociale
 ###### des Français peuvent accéder au DAB+
 
 <!-- p. 13 -->
-<!-- pied-page: Rapport d’activité 2025 13 -->
 
 ###### / UNE EXPOSITION ACCRUE DES MINEURS AUX RISQUES NUMÉRIQUES
 
@@ -362,7 +354,6 @@ sociale
 ###### (Source : « Plan d’action », juin 2024)
 
 <!-- p. 14 -->
-<!-- pied-page: Rapport d’activité 2025 14 -->
 
 ## TEMPS FORTS 2025
 
@@ -385,7 +376,6 @@ L’Arcom est désormais dotée de nouveaux pouvoirs pour sanctionner, bloquer o
 La nomination de Martin Ajdari à la présidence de l’Arcom et de deux nouveaux membres du collège – Catherine Jentile de Canecaude et Romain Laleix – marque le début d’une nouvelle étape, dans un contexte de transformation des usages et de la montée en puissance de la régulation numérique.
 
 <!-- p. 15 -->
-<!-- pied-page: Rapport d’activité 2025 15 -->
 
 ###### JUIN
 
@@ -414,7 +404,6 @@ Soit au total en 2025, l’Arcom désigne 7 nouveaux « signaleurs de confianc
 À l’occasion des « Assises de la radio », l’Arcom publie une étude sur la place de la radio dans le quotidien des Français. La radio demeure le média le plus fiable pour les Français : près de 8 Français sur 10 déclarent lui faire confiance.
 
 <!-- p. 16 -->
-<!-- pied-page: Rapport d’activité 2025 16 -->
 
 ###### JUILLET
 
@@ -439,7 +428,6 @@ Le manga est le 5e genre le plus lu en France (36 millions d’exemplaires vendu
 Le règlement européen sur la liberté des médias (EMFA) a pour but de protéger l’indépendance, le pluralisme et la viabilité économique des médias. Il reconnaît aux citoyens le droit à une information fiable.
 
 <!-- p. 17 -->
-<!-- pied-page: Rapport d’activité 2025 17 -->
 
 ###### DÉCEMBRE
 
@@ -468,12 +456,10 @@ L’Arcom publie ses lignes directrices relatives à l’accessibilité des serv
 Martin Ajdari est élu vice-président, pour l’année 2026, du Comité européen pour les services de médias (Media Board), qui rassemble les régulateurs des États membres de l’Union européenne.
 
 <!-- p. 18 -->
-<!-- pied-page: Rapport d’activité 2025 18 -->
 
 # DOSSIER THÉMATIQUE : PROTECTION DES MINEURS
 
 <!-- p. 19 -->
-<!-- pied-page: Rapport d’activité 2025 19 -->
 
 ###### PROTECTION DES MINEURS
 
@@ -514,7 +500,6 @@ L’audience des sites pornographiques a également été mesurée mensuel-lemen
 Au final, les 17 sites pornographiques, établis dans d’autres États membres de l’Union Européenne désignés par l’arrêté ministériel du 26 février 2025, se sont mis en conformité à l’issue de ces procédures ou proactivement. Certains ont choisi de se rendre inaccessibles sur le territoire français pour s’exonérer de leurs obligations.
 
 <!-- p. 20 -->
-<!-- pied-page: Rapport d’activité 2025 20 -->
 
 ###### Une extension de l’action aux risques numériques émergents
 
@@ -549,7 +534,6 @@ En tant que coordinateur pour les services numériques, l’Arcom a contribué �
 Au sein du comité européen des services numériques, l’Arcom a par ailleurs participé à l’action coordonnée concernant les plateformes porno-graphiques, lancée en parallèle et en appui des enquêtes de la Commission européennes ouvertes en mai 2025 à l’encontre des très grandes plateformes pornographiques.
 
 <!-- p. 21 -->
-<!-- pied-page: Rapport d’activité 2025 21 -->
 
 Pour guider la mise en œuvre de l’article 28 du RSN relatif à la protection des mineurs, la Commission européenne a publié en octobre 2025 les lignes directrices précédemment mentionnées, qui énoncent une série de mesures ambitieuses que les plateformes doivent mettre en place, selon une approche fondée sur les risques, pour garantir un niveau élevé de protection des mineurs, parmi lesquelles :
 
@@ -570,7 +554,6 @@ L’action de l’Arcom s’appuie sur un comité d’experts du jeune public, q
 1 La technoférence traduit une interférence, une interruption et/ou une entrave, dans un échange due à l’utilisation d’un outil numérique, que l’on qualifie de « technoférence parentale » quand elle se déroule spécifiquement dans le cadre familial.
 
 <!-- p. 22 -->
-<!-- pied-page: Rapport d’activité 2025 22 -->
 
 ###### PRÉVENIR ET SENSIBILISER LES PUBLICS
 
@@ -603,7 +586,6 @@ La campagne a en outre été re-layée sur cinq réseaux sociaux ou sites intern
 2 Le bilan de cette campagne est en cours de réalisation.
 
 <!-- p. 23 -->
-<!-- pied-page: Rapport d’activité 2025 23 -->
 
 ###### UNE ACTION STRUCTURÉE DANS LA DURÉE
 
@@ -614,12 +596,10 @@ Ces priorités traduisent une évolution vers une régulation plus systémique d
 ###### EN SAVOIR PLUS :
 
 <!-- p. 24 -->
-<!-- pied-page: Rapport d’activité 2025 24 -->
 
 # PROJET STRATÉGIQUE : 2026-2028
 
 <!-- p. 25 -->
-<!-- pied-page: Rapport d’activité 2025 25 -->
 
 1
 
@@ -680,12 +660,10 @@ Ces priorités traduisent une évolution vers une régulation plus systémique d
 - Contribuer à l’éducation aux médias, à l’information et à la citoyenneté numérique
 
 <!-- p. 26 -->
-<!-- pied-page: Rapport d’activité 2025 26 -->
 
 # LES MISSIONS DE L’ARCOM : UNE RÉGULATION EN PHASE AVEC LA RÉVOLUTION DES USAGES
 
 <!-- p. 27 -->
-<!-- pied-page: Rapport d’activité 2025 27 -->
 
 ###### LES MISSIONS DE L’ARCOM
 
@@ -710,7 +688,6 @@ En 2025, la personnalité qualifiée et son suppléant, désignés sur le fondem
 La personnalité qualifiée a pris connaissance des 65 injonctions de retrait adressées à des hébergeurs établis hors de France par l’OFAC sur le fondement de l’article 3 du règlement européen 2021/784 du 29 avril 2021 relatif à la lutte contre la diffusion de contenus terroristes en ligne (dit « TCO » en anglais).
 
 <!-- p. 28 -->
-<!-- pied-page: Rapport d’activité 2025 28 -->
 
 ###### LUTTER CONTRE LA HAINE EN LIGNE
 
@@ -747,7 +724,6 @@ Les « signaleurs de confiance » sont des organisations reconnues pour leur exp
 Ils sont désignés par le coordinateur pour les services numériques de l’État membre où ils sont situés, soit l’Arcom en France. L’Arcom instruit les candidatures en s’assurant que les candidats au statut respectent les critères d’expertise, d’indépendance vis-à-vis des plateformes, ainsi que de diligence, d’objectivité et de précision dans leur activité de signalement, prévus par l’article 22 du RSN.
 
 <!-- p. 29 -->
-<!-- pied-page: Rapport d’activité 2025 29 -->
 
 ###### RESPONSABILISER LES PLATEFORMES EN MATIÈRE DE PROTECTION DE LA SANTÉ PUBLIQUE
 
@@ -770,7 +746,6 @@ Par ailleurs, l’Arcom a conduit une enquête approfondie sur la tendance #Skin
 Enfin, afin de consolider ses capacités d’action, l’Arcom souligne la nécessité de recourir à des outils adaptés à l’exercice de ses missions, tels que la collecte automatisée de données, l’utilisation de faux comptes ou encore l’évaluation du rôle des algorithmes dans la viralité des contenus.
 
 <!-- p. 30 -->
-<!-- pied-page: Rapport d’activité 2025 30 -->
 
 ###### VEILLER AU RESPECT DES OBLIGATIONS DES ÉDITEURS AUDIOVISUELS EN MATIÈRE DE PROTECTION DU PUBLIC
 
@@ -803,7 +778,7 @@ Nombre de manquements retenus
 rattachées aux dossiers instruits
 
 <!-- tableau id=p030-t482 pages=30 -->
-principales
+- **Titre** : principales
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -815,7 +790,6 @@ principales
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- pied-page: Rapport d’activité 2025 31 -->
 
 ###### Dans ce cadre, la lutte contre la désinformation climatique constitue un volet important de notre action.
 
@@ -840,7 +814,6 @@ Les services numériques, notamment les sites inter-net, du secteur public. L’
 ###### L’Arcom veille également à faciliter l’accès des personnes en situation de handicap aux œuvres protégées par un droit d’auteur ou un droit voisin.
 
 <!-- p. 32 -->
-<!-- pied-page: Rapport d’activité 2025 32 -->
 
 ###### Livre numérique et services fournissant un accès à des médias audiovisuels
 
@@ -869,7 +842,6 @@ Au total, plus de 13 000 personnes ont été touchées par les actions de l’Ar
 En 2025, l’Arcom est intervenue auprès de deux éditeurs ayant manqué à plusieurs reprises à leur obligation de dépôt des fichiers en 2023 et 2024, avant qu’ils ne régularisent leur situation. Des courriers de rappel à la loi ont été envoyés à sept éditeurs visés par de premiers signalements.
 
 <!-- p. 33 -->
-<!-- pied-page: Rapport d’activité 2025 33 -->
 
 ###### L’enrichissement de son offre de ressources
 
@@ -878,7 +850,6 @@ En cohérence avec les préoccupations des publics, l’Arcom a enrichi son offr
 Enfin, dans la continuité des recommandations qu’elle formule à l’attention des éditeurs dans le cadre de son bilan annuel EMI, l’Arcom a élaboré, en concertation avec les ministères de l’Éducation nationale et de la Culture, le CLEMI et une chercheuse de l’Université de Lille, un dispositif opérationnel pour mesurer l’impact des actions d’EMI&CN qu’ils mènent. Ce kit, qui va être complété au fil de l’année 2026, est accessible sur la plateforme « Démarches numériques ».
 
 <!-- p. 34 -->
-<!-- pied-page: Rapport d’activité 2025 34 -->
 
 ##### GARANTIR UNE INFORMATION FIABLE, INDÉPENDANTE ET PLURALISTE
 
@@ -903,7 +874,6 @@ Dans la perspective des élections municipales des 15 et 22 mars 2026, conformé
 L’année 2025 n’ayant pas donné lieu à l’organisation d’élections politiques, l’Arcom s’est focalisée sur le respect par les médias audiovisuels des dispositions relatives au pluralisme politique dans les médias
 
 <!-- p. 35 -->
-<!-- pied-page: Rapport d’activité 2025 35 -->
 
 ###### fixant, à compter du 2 février 2026 et jusqu’au jour où l’élection est acquise, les règles devant prévaloir dans le traitement éditorial de la campagne électorale.
 
@@ -938,7 +908,6 @@ Les comités relatifs à l’honnêteté, à l’indépendance et au pluralisme 
 / France Télévisions s’est appuyé sur des événements majeurs comme les Jeux Olympiques, une information renforcée (2 500 heures d’actualité et une couverture électorale approfondie) et un engagement culturel marqué avec la poursuite de son soutien à la création (420 M€ investis dans la création patrimoniale française). Des défis persistent, notamment les audiences modestes de sa chaîne d’information en continu, une stratégie régionale encore floue avec un partenariat limité avec Radio France, et une offre culturelle déséquilibrée, trop centrée sur les concerts de variétés et les fictions policières.
 
 <!-- p. 36 -->
-<!-- pied-page: Rapport d’activité 2025 36 -->
 
 / Radio France a assuré 1 200 heures hebdomadaires d’information, une forte mobilisation pour les Jeux Olympiques et une offre culturelle renforcée (20 heures d’émissions culturelles, concerts, podcasts). Le groupe a réuni 15 millions d’auditeurs quotidiens en 2024 (30,5 % de part d’audience). Des fragilités demeurent : la faible audience de France Bleu, le déséquilibre démographique de l’audience (surreprésentation des 50 ans et plus, CSP+) et la difficulté à s’adresser aux plus jeunes (offres à destination de la jeunesse encore en devenir). L’Arcom a également relevé des lacunes réglementaires : elle appelle à une modernisation du cahier des missions et des charges de la société nationale de programme pour conforter durablement son rôle structurant au sein du paysage démocratique, culturel et social français.
 
@@ -969,7 +938,6 @@ Le 21 novembre 2025, l’Arcom a chargé M. Bruno Lasserre, vice-président hono
 ###### 5 https://www.arcom.fr/sites/default/files/2026-01/Arcom-Preconisations-relatives-lutte-contre-manipulation-information-sur-plateformes-en-ligne-elections-municipales-15-et-22%20mars-2026.pdf
 
 <!-- p. 37 -->
-<!-- pied-page: Rapport d’activité 2025 37 -->
 
 Destinés à approfondir la compréhension du secteur et de ses mutations, tant du côté de l’offre que de la demande, ces différents travaux ont été complétés par le déploiement d’un dispositif expérimental inédit permettant d’évaluer la perméabilité des publics aux fausses informations, conçu avec l’appui d’experts spécialistes du sujet (chercheurs, fact-checkers).
 
@@ -992,7 +960,6 @@ Le règlement européen sur l’IA, adopté le 13 juin 2024, impose par ailleurs
 L’Arcom occupe une position singulière : elle est l’un des rares régulateurs européens compétent sur l’ensemble des textes mobilisés, et membre actif des réseaux européens associés — Comité européen pour les services numériques (DSA Board), Comité européen pour les services des médias (Media Board), etc. Le Bouclier européen de la démocratie confère ainsi à l’Arcom un rôle stratégique dans la mise en œuvre concrète de ces ambitions au niveau national comme européen.
 
 <!-- p. 38 -->
-<!-- pied-page: Rapport d’activité 2025 38 -->
 
 Pour accompagner la compréhension des enjeux liés à ces outils par les citoyens, l’Arcom a produit en 2025 un module sur l’IA et l’information 6, en partenariat avec le Conseil de l’intelligence artificielle et du numérique
 
@@ -1025,7 +992,6 @@ En 2025, l’Arcom a poursuivi et appro-fondi son action d’accompagnement d’
 8 VKontakte (VK) ; Odnoklassniki (OK) et Rutube.
 
 <!-- p. 39 -->
-<!-- pied-page: Rapport d’activité 2025 39 -->
 
 Le règlement européen UE 2024/900 relatif à la transparence et au ciblage de la publicité à caractère politique, dont les dispositions s’appliquent depuis le 10 octobre 2025, a pour objectif de répondre aux préoccupa-tions relatives aux menaces de manipulation de l’information et d’ingérences étrangères, ainsi qu’à l’utilisation de techniques de ciblage avancées.
 
@@ -1036,7 +1002,6 @@ L’article 30 du projet de loi portant diverses dispositions d’adaptation au 
 L’Arcom prend la mesure de l’ampleur des nouvelles missions que lui assigne le projet de loi et l’accroissement considérable des acteurs et supports entrant dans le champ de sa régulation. Elle devra notamment veiller au respect, par les parraineurs et les presta-taires de services de publicité à caractère politique, des obligations qui leur sont as-signées, et tenir les registres des représen-tants légaux des prestataires non établis dans
 
 <!-- p. 40 -->
-<!-- pied-page: Rapport d’activité 2025 40 -->
 
 ##### ACCOMPAGNER LES MÉDIAS AUDIOVISUELS, LES FOURNISSEURS DE SERVICES INTERMÉDIAIRES, PROTÉGER ET FINANCER LA CRÉATION
 
@@ -1123,7 +1088,6 @@ Les numéros 8 et 12, rendus vacants le 28 février 2025 à l’échéance des a
 21 L’Équipe
 
 <!-- p. 41 -->
-<!-- pied-page: Rapport d’activité 2025 41 -->
 
 ###### Changement de numérotation au 6 juin 2025 11
 
@@ -1175,7 +1139,6 @@ L’Arcom, en lien avec l’Agence nationale des fréquences (ANFR), s’est ass
 ###### S’agissant de NOVO 19, sa diffusion a démarré le 1er septembre 2025, conformément à son autorisation.
 
 <!-- p. 42 -->
-<!-- pied-page: Rapport d’activité 2025 42 -->
 
 atone, la capacité du secteur à absorber l’arrivée de nouveaux services viables, sans préjudice pour les services existants et leur capacité à financer les contenus, est limitée. Entre 2025 et 2030, le marché publicitaire télévisé en France devrait enregistrer une décroissance. L’autorisation de services existants dans des formats améliorés, notamment en ultra-haute définition, pour renforcer l’attractivité de la TNT reste associée à des coûts élevés et des revenus incertains rendant son application complexe et inégalement accessible aux éditeurs. Les retombées économiques seraient par ailleurs limitées ou encore difficiles à estimer aujourd’hui. Le scénario d’utilisation de fréquences pour des services à la norme « 5G broadcast » se heurte quant à lui à des contraintes techniques et économiques. Cette norme est encore en cours de développement industriel et ne pourrait être déployée à court terme.
 
@@ -1196,7 +1159,6 @@ Au 31 décembre 2025, les 3 opérateurs privés historiques contrôlent 11 des 2
 ###### Aux niveaux local et ultramarin, de nouvelles autorisations ont été délivrées, après appels aux candidatures, à 5 services dont les autorisations
 
 <!-- p. 43 -->
-<!-- pied-page: Rapport d’activité 2025 43 -->
 
 ###### Déploiement du DAB+ et transformation du paysage radiophonique
 
@@ -1211,7 +1173,6 @@ Depuis 2023, l’Arcom auto-rise des expérimentations en DAB+ dans les territoi
 Enfin, l’engagement de l’Arcom dans le déploiement d’une offre audio numérique ne se limite pas à l’offre linéaire. Dans le cadre des travaux de l’axe 2 de l’Observatoire des podcasts initié avec le ministère de la Culture en 2022, l’Arcom a publié en juillet 2025 une étude sur l’offre de podcasts francophones et ses caractéristiques incluant les podcasts natifs et l’offre à la demande des services radiophoniques.
 
 <!-- p. 44 -->
-<!-- pied-page: Rapport d’activité 2025 44 -->
 
 ###### Régulation des SMAD et services audiovisuels numériques
 
@@ -1236,7 +1197,6 @@ Les médias audiovisuels développent de nouvelles pratiques d’hyper-distribut
 Enfin, l’Arcom a veillé au respect de la nouvelle numérotation logique adoptée le 9 janvier 2025 auprès des distributeurs de services n’utilisant pas de fréquences assignées par l’Arcom.
 
 <!-- p. 45 -->
-<!-- pied-page: Rapport d’activité 2025 45 -->
 
 ###### Données, innovation et prospective
 
@@ -1249,7 +1209,6 @@ L’Arcom a accordé une attention particulière à la consommation de mangas et
 Dans ce cadre, l’Arcom salue la création de l’Alliance pour le manga et le webtoon (AMW), qui regroupe des ayants droit français de ce secteur et vise à renforcer les actions de lutte contre ces offres illicites.
 
 <!-- p. 46 -->
-<!-- pied-page: Rapport d’activité 2025 46 -->
 
 ###### SUPERVISER LA MISE EN ŒUVRE DU RSN PAR LES FOURNISSEURS DE SERVICES INTERMÉDIAIRES FRANÇAIS
 
@@ -1272,7 +1231,6 @@ En 2025, l’Arcom n’a pas engagé d’enquêtes ni d’actions répressives a
 ###### 10 Cf. https://www.arcom.fr/se-documenter/etudes-et-donnees/etudes-bilans-et-rapports-de-larcom/rapport-danalyse-de-larcom-sur-les-rapports-de-transparence-2024-publies-par-les-fournisseurs-de-services-intermediaires-francais
 
 <!-- p. 47 -->
-<!-- pied-page: Rapport d’activité 2025 47 -->
 
 ###### PROTÉGER LES CRÉATEURS, LES PRODUCTEURS, LES ÉDITEURS, ASSURER LA DIVERSITÉ CULTURELLE ET RENFORCER LES DISPOSITIFS DE LUTTE CONTRE LA DIFFUSION DE CONTENUS ILLICITES
 
@@ -1329,7 +1287,6 @@ phase pédagogique de la réponse graduée.
 ###### Source : Arcom
 
 <!-- p. 48 -->
-<!-- pied-page: Rapport d’activité 2025 48 -->
 
 La procédure de réponse graduée, sur la base des saisines transmises par les organismes d’ayants droit, a donné lieu en 2025 à la transmission de 1  338 dossiers au procureur de la République aux fins de poursuites pénales. Ces transmissions interviennent lorsque les avertissements n’ont pas permis de faire cesser les manquements, étant souligné qu’environ 75 % des abonnés destinataires d’avertissements ne réitèrent plus.
 
@@ -1350,7 +1307,6 @@ Tirant les conséquences d’un arrêt de la Cour de justice de l’Union europ�
 L’Arcom a reçu et traité 2 349 courriels et courriers postaux ainsi que 1 556 appels des titulaires d’abonnement. En 2025, 631 suites judiciaires ont été portées à la connaissance de l’Arcom, dont 48 % ont abouti à des sanctions pécuniaires (amendes ou équivalent) contre 44 % en 2024, qu’elles relèvent de sanctions pénales stricto sensu ou d’alternatives aux poursuites assorties du versement d’une amende ou d’une contribution citoyenne. Ces sanctions pécuniaires sont principalement des contributions citoyennes ou des compositions pénales (respectivement 139 et 121 identifiées en 2025).
 
 <!-- p. 49 -->
-<!-- pied-page: Rapport d’activité 2025 49 -->
 
 ###### La poursuite du renforcement des dispositifs de lutte contre la diffusion de contenus illicites
 
@@ -1471,7 +1427,6 @@ Services culturels notifiés
 0
 
 <!-- p. 50 -->
-<!-- pied-page: Rapport d’activité 2025 50 -->
 
 En réponse aux usages détournés, par les internautes, d’outils tels que services de résolution de noms de domaine (DNS alternatifs) et les fournisseurs de services de réseaux privés virtuels (VPN), les titulaires de droits sportifs ont étendu la liste des intermédiaires techniques assignés devant le juge, au-delà des seuls FAI, en visant les plus importants de ces acteurs.
 
@@ -1542,7 +1497,6 @@ Le RSN offre par ailleurs des opportunités complémentaires au dispositif natio
 Source : Arcom
 
 <!-- p. 51 -->
-<!-- pied-page: Rapport d’activité 2025 51 -->
 
 ###### Évaluation des mesures de protection prises par des fournisseurs de services de partage de contenus en ligne
 
@@ -1553,7 +1507,6 @@ L’Arcom a également analysé le renouveau du recours aux métadonnées qui me
 L’Arcom a enfin procédé à une cartographie des outils de reconnaissance de contenus existants et utilisés par les fournisseurs de services de partage de contenus en ligne pour identifier les contenus téléversés par leurs utilisateurs.
 
 <!-- p. 52 -->
-<!-- pied-page: Rapport d’activité 2025 52 -->
 
 ###### PROMOUVOIR ET SOUTENIR LA CRÉATION AUDIOVISUELLE, CINÉMATOGRAPHIQUE ET MUSICALE
 
@@ -1592,7 +1545,6 @@ Tenant compte du contexte dans lequel ces déficits sont intervenus, caractéris
 - le décret n° 2021-793 du 22 juin 2021 relatif aux services de médias audiovisuels à la demande (dit « décret SMAD »).
 
 <!-- p. 53 -->
-<!-- pied-page: Rapport d’activité 2025 53 -->
 
 De plus, les chaînes hertziennes nationales privées gratuites ont globalement respecté les obligations de diffusion liées au format de chaque service pour l’exercice 2024, visant à favoriser la diversité de leur programmation. À titre d’exemple, sur l’ensemble de ces chaînes, les documentaires ont représenté près de 17 500 heures en 2024 12, dont 77 % étaient EOF. De même, l’animation a représenté près de 10 500 heures, dont 65 % d’EOF.
 
@@ -1641,7 +1593,6 @@ L’Arcom veille ainsi scrupuleusement au respect des définitions des œuvres a
 12 Volume porté par France 5, RMC Découverte et RMC Story essentiellement.
 
 <!-- p. 54 -->
-<!-- pied-page: Rapport d’activité 2025 54 -->
 
 souscrit à son souhait de soutenir la diversité des œuvres audiovisuelles, mais a également souhaité formuler certaines observations et réserves afin notamment que le décret demeure un socle de règles de références, auxquelles il est possible de déroger par modulation, tenant compte d’accords professionnels, et permettant l’élaboration d’un cadre adapté à la situation, au modèle économique et aux choix éditoriaux de chaque éditeur.
 
@@ -1664,7 +1615,6 @@ L’Arcom a été saisie pour avis par la ministre de la Culture le 27 octobre 2
 13 Hors Arte et LCP – Public Sénat.
 
 <!-- p. 55 -->
-<!-- pied-page: Rapport d’activité 2025 55 -->
 
 ###### Exposition de la diversité musicale
 
@@ -1675,7 +1625,7 @@ L’Arcom a été saisie pour avis par la ministre de la Culture le 27 octobre 2
 ###### / CONTRÔLES EFFECTUÉS PAR L’AUTORITÉ (2022 - 2025)
 
 <!-- tableau id=p055-t208 pages=55 -->
-2022 2023 2024 2025
+- **Titre** : 2022 2023 2024 2025
 
 |  |  |  |
 | --- | --- | --- |
@@ -1687,12 +1637,10 @@ L’Arcom a été saisie pour avis par la ministre de la Culture le 27 octobre 2
 En novembre 2025, l’Arcom et le Centre national de la musique (CNM) ont par ailleurs lancé une réflexion commune sur les enjeux de découverte, d’exposition et d’éditorialisation des œuvres musicales dans les médias audiovisuels et sur les plateformes numériques dont les premières conclusions seront rendues publiques à l’été 2026.
 
 <!-- p. 56 -->
-<!-- pied-page: Rapport d’activité 2025 56 -->
 
 # MODERNISER L’ACTION DE L’ARCOM
 
 <!-- p. 57 -->
-<!-- pied-page: Rapport d’activité 2025 57 -->
 
 ###### MODERNISER L’ACTION DE L’ARCOM
 
@@ -1727,7 +1675,6 @@ réponses consultées sur l’assistant virtuel et près de 46 000 saisines reç
 / « Marco », l’assistant virtuel de l’Arcom, déployé sur Facebook ainsi que sur les pages FAQ et « Contact » du site Arcom.fr, a été utilisé par 4 200 visiteurs en 2025. Le nombre de réponses consultées reste stable avec près de 1 500 interactions au cours de l’année. Un changement d’outil permettant d’améliorer la qualité des réponses apportées est prévu en 2026. Il intègrera de l’intelligence artificielle pour améliorer la compréhension des questions posées par les utilisateurs. Une réflexion plus globale sur le recours à de l’intelligence artificielle générative est actuellement à l’étude.
 
 <!-- p. 58 -->
-<!-- pied-page: Rapport d’activité 2025 58 -->
 
 ###### / Travaux IA
 
@@ -1748,7 +1695,6 @@ De nouvelles prérogatives devraient être conférées à l’Arcom, qui pourrai
 Le règlement européen sur la liberté des médias (European Media Freedom Act - EMFA) a pour objet de promouvoir et de renforcer le pluralisme et l’indépendance éditoriale des médias en Europe. Il prévoit des garanties et des principes communs pour l’ensemble des médias européens - au-delà du seul secteur audiovisuel - en matière d’indépendance éditoriale, de service public indépendant, ou de transparence sur la propriété des médias. Il prévoit également de nouvelles règles communes notamment s’agissant des mesures nationales sur le marché des médias, les opérations de concentrations, la publicité d’État ou la mesure d’audience. Adopté en avril 2024, le règlement est applicable depuis le 8 août 2025. Les cadres nationaux sont en cours d’adaptation afin de doter les régulateurs médias des pouvoirs nécessaires à sa mise en œuvre.
 
 <!-- p. 59 -->
-<!-- pied-page: Rapport d’activité 2025 59 -->
 
 ###### CRÉATION DU MEDIA BOARD
 
@@ -1771,7 +1717,6 @@ Le partenariat avec le service de vigilance et de protection contre les ingéren
 ###### En février 2025, l’Arcom, la Commission nationale consultative des droits de l’homme (CNCDH), l’Office anti-cybercriminalité (OFAC) et le Pôle national de
 
 <!-- p. 60 -->
-<!-- pied-page: Rapport d’activité 2025 60 -->
 
 ##### EUROPE ET INTERNATIONAL
 
@@ -1786,7 +1731,6 @@ L’Arcom s’est par ailleurs engagé au sein d’un programme de jumelage euro
 ###### EN SAVOIR PLUS :
 
 <!-- p. 61 -->
-<!-- pied-page: Rapport d’activité 2025 61 -->
 
 ##### COOPÉRATION SCIENTIFIQUE
 
@@ -1807,7 +1751,6 @@ Avec 142 participants dans la salle, et un suivi en ligne (en direct ou différ�
 Enfin, la Journée d’études de l’Arcom permet d’assurer une large publicité aux travaux retenus. Elle permet également de faciliter les échanges entre chercheurs provenant de disciplines variées. La quatrième Journée d’études de l’Arcom s’est tenue le 13 novembre 2025, en partenariat l’ENS Paris-Saclay. Point d’orgue des relations de l’Arcom avec le monde académique, elle offre un espace de dialogue entre recherche, régulateur et secteurs régulés.
 
 <!-- p. 62 -->
-<!-- pied-page: Rapport d’activité 2025 62 -->
 
 ###### APPORTS DU MONDE DE LA RECHERCHE À L’ARCOM
 
@@ -1824,7 +1767,6 @@ L’Arcom a également développé un réseau composé d’une centaine de cherc
 L’Arcom possède également un comité scientifique permanent, qui l’accompagne dans sa politique d’études. Composé de sept membres issus de disciplines diverses et travaillant sur des thématiques en lien avec les missions de l’Arcom, le comité contribue à enrichir les réflexions scientifique et méthodologiques du régulateur et à renforcer ses liens avec le monde de la recherche. Le comité scientifique était, en 2025, composé de : Grazia Cecere, Thibault Schrepel, François Benhamou, Valérie Fernandez, Alexandra Bensamoun, Winston Maxwell et Marie-France Malonga.
 
 <!-- p. 63 -->
-<!-- pied-page: Rapport d’activité 2025 63 -->
 
 ##### GESTION ADMINISTRATIVE ET FINANCIÈRE
 
@@ -1845,7 +1787,7 @@ La subvention de l’État constitue 99 % des recettes encaissables de l’Arcom
 L’utilisation du plafond d’emplois autorisés, soit 379 ETPT, avec une moyenne de 362,2 ETPT (apprentis inclus) sur l’année 2025, est stable par rapport à 2024. Le rythme des recrutements a toutefois été ralenti en raison des contraintes budgétaires plus fortes qui ont pesé sur le budget de l’État et donc sur la subvention de l’Arcom en 2025.
 
 <!-- tableau id=p063-t390 pages=63 -->
-Grâce à une gestion efficiente de sa subvention, en particulier sur les charges de personnel et de fonctionnement, l’Arcom atteint un taux de consommation global de 97 %.
+- **Titre** : Grâce à une gestion efficiente de sa subvention, en particulier sur les charges de personnel et de fonctionnement, l’Arcom atteint un taux de consommation global de 97 %.
 
 | Budget 2025 Exécution 2025 Taux d'exécution 2025 97 % |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1859,7 +1801,6 @@ Grâce à une gestion efficiente de sa subvention, en particulier sur les charge
 14 Équivalents temps plein travaillé.
 
 <!-- p. 64 -->
-<!-- pied-page: Rapport d’activité 2025 64 -->
 
 ###### La consommation de l’année 2025 sera définitivement arrêtée lors du vote par l’Arcom du compte financier établi par l’agent comptable.
 
@@ -1904,7 +1845,6 @@ Au titre de l’année 2025, 22 marchés publics dont le montant estimé était 
 ###### Au 31 décembre 2025, ce sont donc 102 marchés qui ont été mutualisés sur les 169 marchés publics en cours d’exécution à l’Arcom, soit un taux de 60 %.
 
 <!-- p. 65 -->
-<!-- pied-page: Rapport d’activité 2025 65 -->
 
 Financée à 99 % par une subvention pour charges de service public versée par l’État et inscrite dans la loi de finances, l’autorité publique indépendante a fait le choix d’appliquer les règles de la gestion publique.
 
@@ -1933,7 +1873,7 @@ Total 51 260 596,52 €
 Résultat / bénéfice 2 539 710,99 € 809 377,32 €
 
 <!-- tableau id=p065-t502 pages=65 -->
-Charges 2023 Charges 2024 Évolution Soit Charges 2025
+- **Titre** : Charges 2023 Charges 2024 Évolution Soit Charges 2025
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1955,7 +1895,6 @@ Total --9,4 %
 Résultat / bénéfice
 
 <!-- p. 66 -->
-<!-- pied-page: Rapport d’activité 2025 66 -->
 
 Après des résultats déficitaires lors des exercices 2023 et 2024, l’exercice 2025 dégage un résultat patrimonial bénéficiaire. En augmentation de + 4,206 M€ (par rapport à 2024) soit + 165,6 %, il atteint un montant de montant de 1,666 M€. En effet, si charges et produits ont diminué en 2025, le montant des charges a reculé de manière importante (- 5,160 M€ soit – 9,4 %).
 
@@ -1990,7 +1929,6 @@ La trésorerie s’est réduite de 2,934 M€ pour atteindre un encours de 9,662
 Les travaux de développement d’un outil de suivi de l’inventaire physique ont abouti au printemps 2025. Cet outil permet désormais de suivre un bien dès sa commande jusqu’à sa mise en service par interface entre le système d’information d’inventaire physique et celui relatif à la gestion de l’inventaire comptable.
 
 <!-- p. 67 -->
-<!-- pied-page: Rapport d’activité 2025 67 -->
 
 ###### / LE TRAITEMENT DES CHARGES À PAYER AU COURS DE L’EXERCICE 2025
 
@@ -2023,7 +1961,7 @@ Nbre
 0 3 1 010
 
 <!-- tableau id=p067-t210 pages=67 -->
-1 013
+- **Titre** : 1 013
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2083,7 +2021,6 @@ Au 1er janvier 2025, le montant des charges à payer relevant des exercices 2024
 Au 31 décembre 2025, le montant total des charges à payer (charges à payer à comptabiliser incluses pour 1,123 M€) s’élève à 2,806 M€.
 
 <!-- p. 68 -->
-<!-- pied-page: Rapport d’activité 2025 68 -->
 
 ##### RESPONSABILITÉ SOCIALE, SOCIÉTALE ET ENVIRONNEMENTALE
 
@@ -2108,7 +2045,6 @@ Après sa labellisation « Diversité » en septembre 2024, l’Arcom a obte
 / développement des actions de communication interne, de sensibilisation et de formation relatives notamment à la lutte contre les stéréotypes de genre et contre les violences sexuelles et sexistes permettant de développer une véritable culture interne de l’égalité.
 
 <!-- p. 69 -->
-<!-- pied-page: Rapport d’activité 2025 69 -->
 
 ###### LA RESPONSABILITÉ ENVIRONNEMENTALE
 
@@ -2117,7 +2053,6 @@ Le déménagement de l’institution dans ses nouveaux locaux du 12e arrondissem
 ###### RETROUVEZ LES ANNEXES ICI
 
 <!-- p. 72 -->
-<!-- pied-page: Rapport d’activité 2025 72 -->
 
 ###### Retrouvez-nous sur :
 

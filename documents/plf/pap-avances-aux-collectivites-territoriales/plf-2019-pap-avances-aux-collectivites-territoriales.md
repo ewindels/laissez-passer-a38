@@ -251,10 +251,8 @@ Le programme est structuré en :
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t260 pages=17 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -265,10 +263,8 @@ Le programme est structuré en :
 | Total | 6 000 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t488 pages=17 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -284,10 +280,8 @@ Le programme est structuré en :
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t259 pages=18 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -298,10 +292,8 @@ Le programme est structuré en :
 | Total | 6 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t488 pages=18 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -315,10 +307,8 @@ Le programme est structuré en :
 <!-- p. 19 -->
 <!-- entete-page: PLF 2019 Avances aux collectivités et établissements publics, et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 19 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -332,10 +322,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p020-t224 pages=20 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -351,20 +339,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p021-t191 pages=21 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 |  |  | 6 000 000 | 6 000 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p021-t308 pages=21 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -375,10 +359,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 6 000 000 |  |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p021-t527 pages=21 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -392,10 +374,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 100,0 %
 
-### Avances de l'article 70 de la loi du 31 mars 1932 et de l'article L. 2336-1 du code général des collectivités territoriales
-
 <!-- tableau id=p022-t234 pages=22 -->
-Avances de l'article 70 de la loi du 31 mars 1932 et de l'article L. 2336-1 du code général des collectivités territoriales
+- **Titre** : Avances de l'article 70 de la loi du 31 mars 1932 et de l'article L. 2336-1 du code général des collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -405,10 +385,8 @@ Avances de l'article 70 de la loi du 31 mars 1932 et de l'article L. 2336-1 du c
 
 Cette action  a pour but d'accorder des avances à des collectivités et des établissements publics pour leur permettre de faire face à des difficultés momentanées de trésorerie. Dispositif : Aux termes de l'article 70 de la loi du 31 mars 1932, codifiée à l’article L. 2337-1 ainsi qu’aux articles L.3336-1, L3662-1 et L.4333-1 du Code général des collectivités territoriales (CGCT), le ministre de l’économie et des finances peut, en dehors de dispositions législatives spéciales, consentir des avances aux collectivités territoriales, dont les communes, et aux établissements publics faisant face à des difficultés momentanées de trésorerie. Ce dispositif est également applicable aux communes de la Polynésie française (article L.2573-1 du CGCT). Ces avances peuvent être accordées selon une procédure déconcentrée (le préfet est habilité à accorder, par bénéficiaire, jusqu'à 45 735 € d'avances chaque année) ou centralisée (autorisation du ministre de l’économie et des finances pour les avances supérieures à 45 735 €). S’agissant de la procédure déconcentrée, une délégation de crédits est accordée annuellement, à leur demande, à chacun des cent deux préfets ainsi qu’aux deux hauts commissaires de la République en Polynésie française et en Nouvelle-Calédonie Quelle que soit la procédure d'octroi, le décret n° 47-850 du 16 mai 1947 codifié aux article R. 2337-1 et suivants, R.3336-1 et R.4333-1 du CGCT dispose que « les collectivités, dont les communes, et établissements publics doivent justifier que leur situation de caisse compromet le règlement des dépenses indispensables et urgentes, et que cette situation n'est pas due à une insuffisance de ressources affectées à la couverture de leurs charges et en particulier à un déséquilibre budgétaire. »
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p022-t658 pages=22 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -443,10 +421,8 @@ Aucun crédit n’est ouvert en 2019 au titre de cette action.
 
 ### ACTION N° 03
 
-### Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
-
 <!-- tableau id=p024-t153 pages=24 -->
-Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
+- **Titre** : Avances de l'article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
 |  |
 | --- |
@@ -535,7 +511,7 @@ Les circulaires interministérielles des 21 novembre 2006 et 20 janvier 2011 pr�
 ### INDICATEUR 1.1 Taux de versement des avances aux collectivités sur contributions directes locales
 
 <!-- tableau id=p027-t479 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -568,7 +544,7 @@ L’article 46 de la loi de finances pour 2006 précise que cette part est vers�
 ### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- tableau id=p028-t356 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,10 +572,8 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t260 pages=29 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -610,10 +584,8 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 | Total | 110 604 910 447 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t506 pages=29 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus |
 | --- | --- | --- |
@@ -629,10 +601,8 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t259 pages=30 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -643,10 +613,8 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 | Total | 107 058 428 936 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t528 pages=30 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 7 Dépenses d’opérations financières | FDC et ADP prévus |
 | --- | --- | --- |
@@ -660,10 +628,8 @@ Les chiffres indiqués ci-dessus appellent les remarques suivantes :
 <!-- p. 31 -->
 <!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 31 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p031-t237 pages=31 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -677,10 +643,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t224 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -696,10 +660,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p033-t187 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,10 +706,8 @@ au-delà de 2021 sur AE nouvelles en 2019
 
 Totaux 110 604 910 447
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p033-t527 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -763,10 +723,8 @@ Le montant négatif des engagements sur années antérieures non couverts par de
 
 ACTION N° 01 92,9 %
 
-### Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
-
 <!-- tableau id=p034-t234 pages=34 -->
-Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
+- **Titre** : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -774,10 +732,8 @@ Avances sur le montant des impositions revenant aux régions, départements, com
 | Crédits de paiement |  | 102 727 800 351 | 102 727 800 351 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t359 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -790,10 +746,8 @@ Les crédits inscrits pour 2019 sur cette action constituent le support budgéta
 
 ACTION N° 02 5,3 %
 
-### Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
-
 <!-- tableau id=p034-t669 pages=34 -->
-Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
+- **Titre** : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -804,10 +758,8 @@ Avances aux départements sur le produit de la taxe intérieure de consommation 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 35 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t156 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -823,10 +775,8 @@ Cette action finance la compensation au profit des départements du transfert de
 
 ACTION N° 03 0,9 %
 
-### Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
-
 <!-- tableau id=p036-t164 pages=36 -->
-Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
+- **Titre** : Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -834,10 +784,8 @@ Avances aux départements sur les frais de gestion de la taxe foncière sur les 
 | Crédits de paiement |  | 970 009 914 | 970 009 914 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t306 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -850,10 +798,8 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 
 ACTION N° 04 0,9 %
 
-### Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
-
 <!-- tableau id=p036-t670 pages=36 -->
-Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
+- **Titre** : Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -864,10 +810,8 @@ Avances aux régions sur les frais de gestion de la contribution foncière des e
 <!-- p. 37 -->
 <!-- entete-page: PLF 2019 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 37 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t156 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |

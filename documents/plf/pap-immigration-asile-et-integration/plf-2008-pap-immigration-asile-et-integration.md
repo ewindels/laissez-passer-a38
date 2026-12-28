@@ -205,10 +205,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t254 pages=14 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -219,10 +217,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 | Totaux |  | 18 363 514 | 116 813 500 | 13 000 000 | 274 773 521 | 422 950 535 | 3 540 000 |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t426 pages=14 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -238,10 +234,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -252,10 +246,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 | Totaux |  | 11 201 239 | 116 288 595 | 5 442 105 | 282 034 057 | 414 965 996 | 3 100 408 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t426 pages=15 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -269,10 +261,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- p. 16 -->
 <!-- entete-page: 16 Immigration et asile Programme n° 303 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p016-t237 pages=16 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -299,10 +289,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p017-t236 pages=17 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -433,7 +421,7 @@ Le programme participe à la régulation des migrations principalement par les a
 ## INDICATEUR 1.1 : Durée moyenne d’instruction des dossiers de recours hiérarchiques traités dans l’année
 
 <!-- tableau id=p024-t498 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -454,7 +442,7 @@ Après avoir connu, entre 1997 et 2003, une croissance particulièrement soutenu
 ## INDICATEUR 2.1 : Pourcentages d’hébergement en CADA des demandeurs d’asile en cours de procédure
 
 <!-- tableau id=p025-t574 pages=25 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -470,7 +458,7 @@ Précisions méthodologiques : Le taux est apprécié sur la population présent
 ## INDICATEUR 2.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure
 
 <!-- tableau id=p026-t406 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -493,7 +481,7 @@ Les cibles de ces deux indicateurs sont donc les délais d’instruction, tant d
 ## INDICATEUR 3.1 : Délai de traitement d’un dossier de demande d’asile par l’OFPRA et d’un dossier de recours par la commission de recours des réfugiés
 
 <!-- tableau id=p027-t227 pages=27 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -515,7 +503,7 @@ Réduction du délai moyen de traitement : Le délai moyen de traitement reste s
 ## INDICATEUR 3.2 : Coût de l’examen d’une demande d’asile par l’OFPRA et de traitement d’un dossier de recours par la commission de recours des réfugiés
 
 <!-- tableau id=p028-t156 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -537,7 +525,7 @@ La création du nouveau ministère en charge des politiques de contrôle des flu
 ## INDICATEUR 4.1 : Coût moyen d’une reconduite à la frontière
 
 <!-- tableau id=p029-t144 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,7 +539,7 @@ Précisions méthodologiques : Entrent dans le mode de calcul de l'indicateur "c
 ## INDICATEUR 4.2 : Nombre de mesures de reconduites effectives à la frontière
 
 <!-- tableau id=p029-t453 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -563,7 +551,7 @@ Précisions méthodologiques : Sont comptabilisés pour cet indicateur les étra
 ## INDICATEUR 4.3 : Nombre d’interpellations d’"aidants"
 
 <!-- tableau id=p029-t642 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -578,7 +566,7 @@ Précisions méthodologiques : Indicateur construit à partir des données de l�
 ## INDICATEUR 4.4 : Nombre de personnes mises en cause pour infraction à la législation relative à l’entrée, au séjour ou à l’emploi des étrangers sans titre de travail
 
 <!-- tableau id=p030-t156 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -594,10 +582,8 @@ Précisions méthodologiques : Cet indicateur se décompose en trois sous-indica
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t221 pages=31 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,10 +594,8 @@ Précisions méthodologiques : Cet indicateur se décompose en trois sous-indica
 | Totaux |  | 18 363 514 | 404 587 021 | 422 950 535 | 18 363 514 | 395 887 021 | 414 250 535 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p031-t408 pages=31 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -636,10 +620,8 @@ A titre liminaire, il convient de noter que la LFI pour 2007 fait l’objet d’
 
 En revanche, le RAP 2008 présentera au titre de l’exécution de cet exercice des éléments précis sur la structure d’emplois et sur les mouvements enregistrés s’agissant de ces personnels (entrées  et sorties). A cet égard, il convient de souligner  qu’en accord avec la DGME, la DGAFP et la direction du Budget, le principe de la mise en œuvre de délégations de gestion en application du décret du 14 octobre 2004 a été retenu s’agissant de la gestion statutaire et de la rémunération des personnels transférés. Le détail des emplois et leur répartition ainsi que les éléments salariaux disponibles figurent dans le contenu de la partie JPE de l’action 04 « soutien du programme immigration et asile ».
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p032-t249 pages=32 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -650,10 +632,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 <!-- p. 33 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 33 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p033-t173 pages=33 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -669,7 +649,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -677,10 +657,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Circulation des étrangers
-
 <!-- tableau id=p034-t207 pages=34 -->
-ACTION n° 01 : Circulation des étrangers
+- **Titre** : ACTION n° 01 : Circulation des étrangers
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -690,10 +668,8 @@ ACTION n° 01 : Circulation des étrangers
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p034-t346 pages=34 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -726,10 +702,8 @@ de suivre les interventions des parlementaires et des personnalités ; 4/ Dans l
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p035-t407 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -751,10 +725,8 @@ OFPRA : Il est prévu une subvention pour charges de service public à l’OFPRA
 <!-- p. 36 -->
 <!-- entete-page: 36 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p036-t154 pages=36 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -792,7 +764,7 @@ Explications des prévisions pour 2008 Pour 2008, il est proposé une diminution
 <!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p038-t151 pages=38 -->
-Répartition des places de CADA sur le territoire (non comprises les 246 places de transit et les 33 places du centre d’accueil et d’orientation des mineurs demandeurs d’asile, CAOMIDA) :
+- **Titre** : Répartition des places de CADA sur le territoire (non comprises les 246 places de transit et les 33 places du centre d’accueil et d’orientation des mineurs demandeurs d’asile, CAOMIDA) :
 
 | Région | Population RP99 | Capacités en CADA au 31/12/03 | Nouvelles places en 2004 | Nouvelles places en 2005 | Nouvelles places en 2006 | Nouvelles places en 2007 | Total fin 2007 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -866,10 +838,8 @@ Le montant des crédits inscrits est donc de : 27 101 112 + 934 588 (frais de ge
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t703 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -883,10 +853,8 @@ Ces dépenses regroupent deux catégories de crédits relatifs au fonctionnement
 
 1) Centres de rétention administrative : La prévision de crédits pour 2008 est de 27,61 M€ en AE=CP. La dotation des CRA au titre du fonctionnement hôtelier sous-traités par la DGPN et la DGGN depuis le 1er janvier 2007 intègre un transfert de 25,09 M€ de la DGPN au titre des 2053 places de CRA ouverts en juin 2008 et, de 2,52 M€ de la DGGN au titre des 338 places prévues à mi-2008 pour la DGPN. Les ouvertures prévues en 2008 au titre de la DGPN concernent les sites de Coquelles (96 places), de Nanterre (30 places), de Roissy en France (96 places) et d’Orly (136 places), Au titre de la DGGN ce sont  95 places qui seront ouvertes en octobre 2008 pour le CRA de METZ 2. Le coût moyen à la place est de 31,5 €/jour. Le financement de la réalisation des centres au titre de l’investissement, n’est pas imputé sur cette action et reste à la charge des ministères intéressés jusqu’au terme du plan triennal prévu au 1er semestre 2009. 2) Éloignement : La prévision de crédits pour 2008 est de 39,60 M€ en AE=CP. Ce montant transféré du programme 176 « Police nationale » action 04 de la DGPN prend en compte un objectif de 26.000 reconduites en 2008, pour un montant moyen de 1 523 € par reconduite, il s’agit essentiellement des frais de billetterie d’avion, de train ou de bateau. Depuis le 1er janvier 2007, ce sont au total 17 vols groupés qui ont pu être organisés dont 10  par la France et 7 par les autres états membre de l’UE.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p042-t404 pages=42 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -942,10 +910,8 @@ La masse salariale des services transférés se répartit comme suit : 1/ Au tit
 
 -60 000 € pour les emplois de catégorie A (y compris les emplois de A+ et les emplois fonctionnels), - 32 000 € pour les emplois de catégorie B, - 26 000 € pour les emplois de catégorie C. Le montant de la cotisation employeur au compte d’affectation spéciale des pensions est de 4 051 327 € dont 1 453 572 pour les 120 créations d’emplois (taux de 56,02% dont 0,31% pour les allocations temporaires d’invalidité). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t612 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -963,10 +929,8 @@ Explications des prévisions pour 2008 Dans le cadre du nouveau ministère, il e
 
 - d’autre part des dépenses de fonctionnement du cabinet et du secrétariat général sont estimées en 1ère année à 5 500 000 € (hors immobilier) dont 3 500 000 € pour les besoins du cabinet du ministre (y compris les frais de communication, les frais de mission, de représentation, et les vols ETEC). Le solde est destiné à couvrir outre les dépenses courantes, les frais de câblage informatique et de communication, l’équipement bureautique et mobilier des services. Autorisations d’engagement : 5 953 000 € Crédits de paiement : 5 953 000 €
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p046-t454 pages=46 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -999,10 +963,8 @@ DÉPENSES D’INVESTISSEMENT
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p048-t221 pages=48 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1012,10 +974,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 45 257 095 | 45 257 095 | 43 000 000 | 43 000 000 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p048-t386 pages=48 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -1024,10 +984,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETP) rémunérés par les opérateurs (hors plafond d’emplois du ministère) | 615 | 591 | 591 |
 <!-- /tableau -->
 
-## EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p048-t527 pages=48 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,10 +1006,9 @@ EMPLOIS DES OPÉRATEURS
 
 Créé en 1952, l’Office français de protection des réfugiés et apatrides (OFPRA) est un établissement public administratif placé sous la tutelle du ministère des Affaires étrangères, financé par une subvention d’État. Au plan budgétaire il est composé de deux entités : l’OFPRA proprement dit et la Commission des recours des réfugiés (CRR), juridiction qui examine les recours contre les décisions de l’OFPRA, mais dont les moyens budgétaires (personnel et fonctionnement) se rattachent intégralement au budget de l’OFPRA. A ce titre un projet d’autonomie budgétaire est envisagé pour 2009 (cf.supra). Depuis l’entrée en vigueur de la loi n° 2003-1176 du 10 décembre 2003, l’OFPRA traite toutes les demandes d’asile (conventionnel, constitutionnel, protection subsidiaire, anciennement asile territorial), au cours d’une instruction unique et assure la protection des réfugiés. La Commission des recours des réfugiés est la juridiction administrative compétente pour examiner les recours formés contre les décisions de l'OFPRA sur les demandes d'asile. Les crédits de l’OFPRA se rattachent à l’action 02 « Garantie de l’exercice du droit d’asile » du programme 303. Le montant de la subvention pour charges de service public est en baisse de 4,99 % par rapport à 2007 (-2,5 M€) afin de tenir compte de la tendance à la baisse enregistrée depuis 2006 de la demande d’asile. Il est proposé en revanche de stabiliser les effectifs de l’opérateur qui comprend les emplois de la CRR, afin de poursuivre le double objectif de réduction des stocks de recours devant la commission et de réduire significativement le délai global d’examen des demandes d’asile (10 mois en 2008). Actuellement le délai moyen est de 108 jours pour l’OFPRA et de 10,1 mois pour la CRR.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p049-t508 pages=49 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p049-t508 pages=49 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1063,7 +1020,7 @@ FINANCEMENT DE L’ÉTAT
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p049-t657 pages=49 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -1074,7 +1031,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Total
 
 <!-- tableau id=p049-t750 pages=49 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -1086,10 +1043,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 <!-- p. 50 -->
 <!-- entete-page: 50 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2008 -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p050-t150 pages=50 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -1175,10 +1130,8 @@ CODEVELOPPEMENT
 <!-- p. 52 -->
 <!-- entete-page: 52 Immigration et asile Programme n° 303 ANALYSE DES COÛTS PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p052-t171 pages=52 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1262,10 +1215,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t254 pages=58 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1277,10 +1228,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 | Totaux |  | 13 159 686 | 56 347 800 | 125 832 000 | 195 339 486 | 7 465 000 |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t462 pages=58 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1297,10 +1246,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1316,10 +1263,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 | Totaux |  | 12 844 334 | 163 148 299 | 22 666 515 | 198 659 148 | 1 528 286 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t537 pages=59 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Prévisions FDC et ADP 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,10 +1283,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- p. 60 -->
 <!-- entete-page: 60 Intégration et accès à la nationalité française Programme n° 104 CRÉDITS DU PROGRAMME PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,7 +1316,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p061-t321 pages=61 unite="(En millions d’euros)" -->
+<!-- tableau id=p061-t321 pages=61 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure | + | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -1389,10 +1334,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p062-t236 pages=62 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1540,7 +1483,7 @@ Le comité interministériel à l’intégration du 10 avril 2003 a affirmé la 
 ## INDICATEUR 1.1 : Taux d’étrangers (non francophones) signataires du CAI qui obtiennent le DILF à l’issue de la formation prescrite dans le cadre du CAI à compter de 2007
 
 <!-- tableau id=p070-t156 pages=70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1554,7 +1497,7 @@ L’acquisition de la nationalité française est, pour un grand nombre de migra
 ## INDICATEUR 2.1 : Nombre de dossiers de demande de naturalisation ayant fait l’objet d’une décision par ETP d’agent instructeur
 
 <!-- tableau id=p070-t616 pages=70 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1568,10 +1511,8 @@ Précisions méthodologiques : Le nombre de dossiers traités annuellement (déc
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p071-t221 pages=71 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,10 +1524,8 @@ Précisions méthodologiques : Le nombre de dossiers traités annuellement (déc
 | Totaux |  | 13 159 686 | 182 179 800 | 195 339 486 | 13 159 686 | 182 179 800 | 195 339 486 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p071-t444 pages=71 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1611,10 +1550,8 @@ A titre liminaire, il convient de noter que la LFI pour 2007 fait l’objet d’
 
 En revanche, le RAP 2008 présentera au titre de l’exécution de cet exercice des éléments précis sur la structure d’emplois et sur les mouvements enregistrés s’agissant de ces personnels. A cet égard, il convient de souligner  qu’en accord avec la DGME, la DGAFP et la direction du Budget, le principe de la mise en œuvre de délégations de gestion en application du décret du 14 octobre 2004 a été retenu s’agissant de la gestion statutaire et de la rémunération des personnels transférés au sein de la nouvelle administration centrale.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p072-t211 pages=72 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1627,10 +1564,8 @@ Les effectifs mentionnés au programme 104 pour l'année 2008, correspondent aux
 <!-- p. 73 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 73 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p073-t173 pages=73 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1646,7 +1581,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -1654,10 +1589,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 11 : Accueil des étrangers primo-arrivants
-
 <!-- tableau id=p074-t207 pages=74 -->
-ACTION n° 11 : Accueil des étrangers primo-arrivants
+- **Titre** : ACTION n° 11 : Accueil des étrangers primo-arrivants
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1667,10 +1600,8 @@ ACTION n° 11 : Accueil des étrangers primo-arrivants
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t346 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1699,10 +1630,8 @@ La prévision de crédits pour 2008 est de 5,55 M€ en AE = CP. Origine des cr�
 <!-- p. 76 -->
 <!-- entete-page: 76 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## ACTION n° 12 : Intégration et lutte contre les discriminations
-
 <!-- tableau id=p076-t151 pages=76 -->
-ACTION n° 12 : Intégration et lutte contre les discriminations
+- **Titre** : ACTION n° 12 : Intégration et lutte contre les discriminations
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1712,10 +1641,8 @@ ACTION n° 12 : Intégration et lutte contre les discriminations
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t290 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1731,10 +1658,8 @@ La prévision de crédits pour 2008 est de 3,04 M€ en AE = CP La “Cité nati
 <!-- p. 77 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 77 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t629 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1801,10 +1726,8 @@ La Commission européenne poursuit le solde des opérations des programmes FER I
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p081-t479 pages=81 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1841,7 +1764,7 @@ Sur une hypothèse de plafond fixé à environ 650 euros par mois, le calcul des
 <!-- /tableau -->
 
 <!-- tableau id=p082-t351 pages=82 -->
-Autorisations d’engagement : 3 000 000 € Crédits de paiement : 3 000 000 € Ces dépenses constituent un transfert aux ménages. ACTION n° 14 : Naturalisation et accès à la nationalité
+- **Titre** : Autorisations d’engagement : 3 000 000 € Crédits de paiement : 3 000 000 € Ces dépenses constituent un transfert aux ménages. ACTION n° 14 : Naturalisation et accès à la nationalité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1851,10 +1774,8 @@ Autorisations d’engagement : 3 000 000 € Crédits de paiement : 3 000 000 �
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t490 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1882,10 +1803,8 @@ Les effectifs portés à l'action 15 "Soutien du programme intégration et accè
 
 Sur la base des éléments communiqués par  le ministère du travail, des relations sociales et de la solidarité (DAGPB), le montant moyen de la rémunération principale par catégorie  d’emploi est le suivant : Catégories A et A+ (y-compris emplois fonctionnels) : 52 683 € ; Catégorie B : 30 841 € ; Catégorie C : 23 894 €. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t272 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1899,10 +1818,8 @@ Fonctionnement courant : La prévision de crédits pour 2008 est de 0,23 M€ en
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p085-t221 pages=85 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,10 +1839,8 @@ Ligne subventions pour charge de service public : PLF 2007 : l'ANCSEC succède a
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) | 888 | 926 | 920 |
 <!-- /tableau -->
 
-## EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p085-t585 pages=85 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1951,10 +1866,9 @@ Créée par la loi de programmation pour la cohésion sociale du 18 janvier 2005
 <!-- p. 87 -->
 <!-- entete-page: PLF 2008 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 87 -->
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p087-t564 pages=87 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p087-t564 pages=87 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1967,7 +1881,7 @@ FINANCEMENT DE L’ÉTAT
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p087-t726 pages=87 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -1982,7 +1896,7 @@ Total
 <!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2008 -->
 
 <!-- tableau id=p088-t127 pages=88 -->
-Dépenses de l’opérateur (1) (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (1) (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement (2) | Total (3) |
 | --- | --- | --- | --- |
@@ -1991,10 +1905,8 @@ Dépenses de l’opérateur (1) (En milliers d’euros)
 
 (1) : Montant des emplois prévus (décaissements) au tableau de financement. (2) : Hors dotation aux amortissements et provisions (4 170). (3) : Le solde à financer entre les ressources et les dépenses est couvert par un prélèvement sur le fonds de roulement qui, comme en 2006, reste important, sans obérer l’équilibre financier de l’agence.
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p088-t268 pages=88 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -2057,10 +1969,8 @@ Soutien du programme Intégration et accès à la nationalité française
 <!-- p. 90 -->
 <!-- entete-page: 90 Intégration et accès à la nationalité française Programme n° 104 ANALYSE DES COÛTS PLF 2008 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p090-t168 pages=90 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

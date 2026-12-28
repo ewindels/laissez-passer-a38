@@ -369,9 +369,9 @@ Par ailleurs, le nombre de Français sans médecin traitant au 30 juin 2021 repr
 | 60-69 ans | 546 000 | 6,9 % |
 | 70-79 ans | 335 000 | 5,6 % |
 | 80 ans et plus | 228 000 | 5,7 % |
-<!-- /tableau -->
 
-Source : données fournies par la CNAM
+- **Source** : données fournies par la CNAM
+<!-- /tableau -->
 
 au questionnaire du rapporteur.
 
@@ -651,7 +651,7 @@ Une étude de la Dress de septembre 20211 a, quant à elle, mis en évidence que
 <!-- entete-page: - 41 - -->
 
 <!-- tableau id=p041-t296 pages=41 -->
-Afin d’appréhender les disparités territoriales à l’échelle départementale au 1er janvier 2021, le tableau ci-après récapitule les 10 départements les mieux et les moins bien dotés en médecins.
+- **Titre** : Afin d’appréhender les disparités territoriales à l’échelle départementale au 1er janvier 2021, le tableau ci-après récapitule les 10 départements les mieux et les moins bien dotés en médecins.
 
 | Départements les mieux et les moins bien dotés en médecins (généralistes + spécialistes) | Départements les mieux et les moins bien dotés en médecins (généralistes + spécialistes) | Départements les mieux et les moins bien dotés en médecins (généralistes + spécialistes) |
 | --- | --- | --- |
@@ -679,9 +679,9 @@ Afin d’appréhender les disparités territoriales à l’échelle département
 | ››› Indre | Cher | Lozère |
 | ›› Oise | Oise | Creuse |
 | ›› Cher | Seine-Saint-Denis | Indre |
-<!-- /tableau -->
 
-Source : Sénat, à partir des données fournies par le Ministère des solidarités et de la santé.
+- **Source** : Sénat, à partir des données fournies par le Ministère des solidarités et de la santé.
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: - 42 - -->

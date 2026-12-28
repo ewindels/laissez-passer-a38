@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Agence nationale de l’habitat 1 Mars 2025 -->
 
 # Bilan 2024
 
@@ -28,7 +27,6 @@ Ce bilan s’inscrit dans la continuité des publications trimestrielles de bila
 et en complémentarité des chiffres clés publiés début janvier par l’Anah.
 
 <!-- p. 2 -->
-<!-- pied-page: Agence nationale de l’habitat 2 Mars 2025 -->
 
 ##### MaPrimeRénov’, mieux chez moi, mieux pour la planète
 
@@ -43,7 +41,6 @@ Propriétaires occupants et bailleurs pour des travaux en logement individuel (m
 Depuis le début de l’année, MaPrimeRénov’ permet de financer tous les parcours de rénovation, que ce soit les rénovation d’ampleur, dans le cadre d’un parcours accompagné, ou la rénovation par geste non-accompagnée.
 
 <!-- p. 3 -->
-<!-- pied-page: Agence nationale de l’habitat 3 Mars 2025 -->
 
 ## La rénovation énergétique d’ampleur et son parcours accompagné
 
@@ -60,7 +57,6 @@ Les projets de rénovation d'ampleur sont nettement plus ambitieux qu'en 2023, a
 - 76% des dossiers concernent des logements avec une étiquette énergétique F ou G. Le coût moyen d’un projet de travaux en logement individuel est de 55 065 € et bénéficie d'une aide moyenne de 36 271 €.
 
 <!-- p. 4 -->
-<!-- pied-page: Agence nationale de l’habitat 4 Mars 2025 -->
 
 ## La rénovation par geste
 
@@ -75,7 +71,6 @@ Ainsi, depuis 2020, MaPrimeRénov’ a permis d’aider la rénovation de plus d
 Enquête semestrielle Selon la dernière enquête de satisfaction réalisée par l’Anah (décembre 2024) auprès de 6 500 ménages, 89% des bénéficiaires de MaPrimeRénov’ se déclarent satisfaits du dispositif et 94 % des bénéficiaires du parcours accompagné se déclarent satisfaits de leur Accompagnateur Rénov’. Par ailleurs, 2 ans après la réalisation des travaux, 72 % des bénéficiaires ont noté une réduction de leurs dépenses de chauffage et 86 % un meilleur confort dans leur logement.
 
 <!-- p. 5 -->
-<!-- pied-page: Agence nationale de l’habitat 5 Mars 2025 -->
 
 ## L’accompagnement des ménages : point sur France Rénov’ et les Accompagnateurs Rénov’
 
@@ -88,7 +83,6 @@ Le nombre d’Accompagnateurs Rénov’ agréés par l’Etat est désormais suf
 Selon une première enquête de satisfaction, 94% des bénéficiaires du parcours accompagné se déclarent satisfaits de leur Accompagnateur Rénov‘.
 
 <!-- p. 6 -->
-<!-- pied-page: Agence nationale de l’habitat 6 Mars 2025 -->
 
 La principale aide à la rénovation énergétique (chiffres à fin décembre 2024, en cumulé depuis 2020)
 
@@ -143,7 +137,6 @@ D’AIDES PAYÉES
 * Rénovations d’ampleur sur le périmètre des propriétaires occupants, bailleurs et logements en copropriétés
 
 <!-- p. 7 -->
-<!-- pied-page: Agence nationale de l’habitat 7 Mars 2025 -->
 
 ## Bilan à la fin du 4e trimestre 2024
 
@@ -170,7 +163,6 @@ MILLIARD D’EUROS D’AIDES ACCORDÉES
 D’APPELS DÉCROCHÉS AU CENTRE D’APPEL EN MOYENNE
 
 <!-- p. 8 -->
-<!-- pied-page: Agence nationale de l’habitat 8 Mars 2025 -->
 
 ## Bilan à la fin du 4e trimestre 2024 Un ralentissement des rénovations par geste par rapport aux dynamiques 2023 mais une progression pour la rénovation d’ampleur
 
@@ -209,7 +201,6 @@ BAILLEURS
 9 015 PROPRIÉTAIRES BAILLEURS
 
 <!-- p. 9 -->
-<!-- pied-page: Agence nationale de l’habitat 9 Mars 2025 -->
 
 ## Bilan à la fin du 4e trimestre 2024
 
@@ -278,7 +269,6 @@ Dynamiques de dépôts mensuelles
 [^6]: 6 000
 
 <!-- p. 10 -->
-<!-- pied-page: Agence nationale de l’habitat 10 Mars 2025 -->
 
 ## Bilan à la fin du 4e trimestre 2024 MaPrimeRénov’, une aide pour la rénovation par geste qui vise la décarbonation
 
@@ -325,7 +315,6 @@ Données complémentaires en annexes
 * Uniquement en rénovation par geste NB : Certains dossiers engagés ont été déposés en 2023.
 
 <!-- p. 11 -->
-<!-- pied-page: Agence nationale de l’habitat 11 Mars 2025 -->
 
 ## Bilan à la fin du 4e trimestre 2024
 
@@ -359,7 +348,6 @@ RÉPARTITION DES DOSSIERS ACCORDES
 + 765 dossiers accordés pour des ménages aux niveaux de ressources supérieurs en Outre-Mer
 
 <!-- p. 12 -->
-<!-- pied-page: Agence nationale de l’habitat 12 Mars 2025 -->
 
 ## Bilan à la fin du 4e trimestre 2024
 
@@ -399,7 +387,7 @@ DE MÉNAGES AUX REVENUS TRÈS MODESTES
 20%
 
 <!-- tableau id=p012-t436 pages=12 -->
-DE MÉNAGES AUX REVENUS MODESTES
+- **Titre** : DE MÉNAGES AUX REVENUS MODESTES
 
 | Comparaison 2023 Dossiers engagés | Montant moyen des travaux réalisés | Montant moyen de subvention MaPrimeRénov’ |
 | --- | --- | --- |
@@ -410,7 +398,6 @@ DE MÉNAGES AUX REVENUS MODESTES
 *Y compris les rénovations énergétiques financées par Ma Prime Logement Décent et Loc’Avantages
 
 <!-- p. 13 -->
-<!-- pied-page: Agence nationale de l’habitat 13 Mars 2025 -->
 
 ## Bilan au 4e trimestre 2024 MaPrimeRénov’, une aide pour tous les territoires
 
@@ -423,7 +410,6 @@ DOSSIERS MAPRIMERÉNOV’ ENGAGÉS EN OUTRE-MER
 NB : sont pris en compte ici les dossiers engagés du 1er janvier au 31 décembre 2024
 
 <!-- p. 14 -->
-<!-- pied-page: Agence nationale de l’habitat 14 Mars 2025 -->
 
 ## Bilan au 4e trimestre 2024 Le nombre d’Accompagnateurs Rénov’ agréés par l’Etat permet désormais d’apporter une réponse sur l’ensemble du territoire.
 
@@ -464,12 +450,10 @@ Certifié RGE Société de tiers financement
 Ces estimations ont été réalisées sur la base des ETP déclarés par les structures lors de leur demande d’agrément. La 1ère campagne des rapports annuels au T1 2025 auprès de l’ensemble des MAR’ agréés pourrait faire évoluer ce nombre.
 
 <!-- p. 15 -->
-<!-- pied-page: Agence nationale de l’habitat 15 -->
 
 # Annexes
 
 <!-- p. 16 -->
-<!-- pied-page: Agence nationale de l’habitat 16 Mars 2025 -->
 
 ##### TOP 3
 
@@ -524,7 +508,6 @@ POÊLE À BUCHES
 14 321
 
 <!-- p. 17 -->
-<!-- pied-page: Agence nationale de l’habitat 17 Mars 2025 -->
 
 ##### TOP 3
 
@@ -591,12 +574,11 @@ OU PORTE-FENÊTRES
 377
 
 <!-- p. 18 -->
-<!-- pied-page: Agence nationale de l’habitat 18 Mars 2025 -->
 
 ##### Détail des gestes de travaux parmi les dossiers Ma Prime Rénov’ accordés en 2024
 
 <!-- tableau id=p018-t138 pages=18 -->
-PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
+- **Titre** : PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
 
 | Plafond des dépenses éligibles MPR (à titre indicatif) | Nombre de gestes de travaux engagés | % en nombre de travaux engagés | Montants de travaux engagés | Montants de subventions engagées | Montants moyens des travaux | Montants moyens des subventions |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -635,7 +617,6 @@ Type de travaux
 Audit énergétique Audit énergétique pour rénovation globale Bardage ventilé (uniquement en outre-mer) Chaudière à bûches Chaudière à granulés Chaudière gaz THPE Chauffage solaire combiné Chauffe-eau solaire individuel Chauffe-eau solaire individuel Outre-mer (uniquement en outre-mer) Chauffe-eau thermodynamique Dépose de cuve à fioul Foyer fermé, insert Isolation de la toiture en pente - plafond de combles Isolation de la toiture-terrasse Isolation des murs par l'extérieur Isolation des murs par l'intérieur Partie thermique d'un panneau hybride Poêle à bûches Poêle à granulés Pompe à chaleur air / eau Pompes à chaleur géothermique Protection solaire de toiture (uniquement en outre-mer) Protection solaire des fenêtres (uniquement en outre-mer) Protection solaire des murs (uniquement en outre-mer) Remplacement des fenêtres ou porte-fenêtres Réseau de chaleur et de froid Sur-toiture ventilée (uniquement en outre-mer) Ventilation double flux
 
 <!-- p. 19 -->
-<!-- pied-page: Agence nationale de l’habitat 19 Mars 2025 -->
 
 ##### TOP 3
 

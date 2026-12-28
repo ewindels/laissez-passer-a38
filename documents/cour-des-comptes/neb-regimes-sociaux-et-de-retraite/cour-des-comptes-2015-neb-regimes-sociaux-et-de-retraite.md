@@ -276,10 +276,8 @@ Au total, 2015 a été une année d’inflexion dans la hausse continue des dép
 
 ###### 1.1.2 Une consommation de crédits en 2015 néanmoins supérieure à la LFI
 
-###### Tableau n° 2 : Crédits autorisés, disponibles et exécutés par action (AE=CP, M€)
-
 <!-- tableau id=p014-t251 pages=14 -->
-Tableau n° 2 :  Crédits autorisés, disponibles et exécutés par action (AE=CP, M€)
+- **Titre** : Tableau n° 2 :  Crédits autorisés, disponibles et exécutés par action (AE=CP, M€)
 
 |  | LFI | Crédits après › LFR et régulation | Execution | Exe finale - LFI |
 | --- | --- | --- | --- | --- |
@@ -297,9 +295,9 @@ Tableau n° 2 :  Crédits autorisés, disponibles et exécutés par action (AE=C
 | 835 - CFA | 153,1 | 153,1 | 153,1 | 0,0 |
 | 835 - CARCEPT | 2,0 | 2,0 | 1,7 | -0,4 |
 | Total MISSION RSR | 6 414,0 | 6 457,8 | 6 451,6 | 37,6 |
-<!-- /tableau -->
 
-source : DGITM, DAM, DB
+- **Source** : DGITM, DAM, DB
+<!-- /tableau -->
 
 Si les dépenses exécutées en 2015 sont inférieures de -54,67 M€ (AE=CP) à celles de 2014, elles sont néanmoins supérieures à la LFI 2015 de +37,6 M€ (soit +0,6%). La LFI prévoyait une baisse des dépenses de 92,3 M€ qui n’aura donc été réalisée qu’à 41%.
 
@@ -350,10 +348,8 @@ On peut néanmoins s’interroger sur la pertinence de ces mises en réserve sys
 
 ###### 1.3.2 La régulation infra annuelle au sein des programmes
 
-###### Tableau n° 4 : Mouvements de crédits opérés en cours d’année 2015 (AE=CP, M€)
-
 <!-- tableau id=p017-t408 pages=17 -->
-Tableau n° 4 :  Mouvements de crédits opérés en cours d’année 2015 (AE=CP, M€)
+- **Titre** : Tableau n° 4 :  Mouvements de crédits opérés en cours d’année 2015 (AE=CP, M€)
 
 |  | LFI | Fongibilité | Décret de transfert | LFR décembre | Crédits après LFR et régulation | Execution | Exe finale - LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -368,9 +364,9 @@ Tableau n° 4 :  Mouvements de crédits opérés en cours d’année 2015 (AE=CP
 | 834 - Ch.de fer africains, transports urbains Tunisie-Maroc, réseau fra | 41,4 | 0,0 | 0,0 | 0,0 | 41,4 | 34,4 | -7,0 |
 | 835 - CARCEPT | 2,0 | 0,0 | 0,0 | 0,0 | 2,0 | 1,7 | -0,4 |
 | Total MISSION RSR | 6 414,0 | 0,0 | 0,0 | 43,9 | 6 457,8 | 6 451,6 | 37,6 |
-<!-- /tableau -->
 
-source : DGITM, DAM, DB
+- **Source** : DGITM, DAM, DB
+<!-- /tableau -->
 
 Sur l’ensemble de l’exercice 2015, trois opérations sont venues modifier les montants de crédits ouverts en LFI au sein des différents programmes :
 
@@ -483,18 +479,16 @@ A l’exception de la CPRP RATP, dont les charges de gestion sont financées int
 
 La situation de la Caisse autonome nationale de sécurité sociale dans les Mines (CANSSM) mérite une attention particulière. Pour ce régime, l’État n’est pas tenu d’assurer l’équilibre du compte de résultats de la branche vieillesse de la caisse. Dans les faits, le calcul prévisionnel de la subvention au régime est néanmoins élaboré en LFI dans cet esprit. Néanmoins, sur les exercices 2013 et 2014, la CANSMM s’est retrouvée en déficit de -18,5 et -15,4 M€ creusant une situation financière déjà dégradée. En outre, la branche vieillesse devrait connaître à nouveau un solde déficitaire au terme de l’exécution 2015, estimé fin février 2016 à - 5,6M€ par la CANSSM.
 
-###### Tableau n° 6 : Compte de résultat prévisionnel de la branche vieillesse de la CANSSM
-
 <!-- tableau id=p024-t476 pages=24 -->
-Tableau n° 6 :  Compte de résultat prévisionnel de la branche vieillesse de la CANSSM
+- **Titre** : Tableau n° 6 :  Compte de résultat prévisionnel de la branche vieillesse de la CANSSM
 
 |  | 2012 2013 2014 P 2015 |
 | --- | --- |
 | Pensions Subventions Compensations Cessions Cotisations | 1719,1 1682,5 1628,1 1581,9 1371,6 1328,5 1385,8 1342,9 263 261 252 248 136,6 108,3 0,5 0 21,5 17,6 15,3 13,5 |
 | › Résultats | 33,2 -18,5 -15,4 -5,6 |
-<!-- /tableau -->
 
-source : CANSSM, direction du budget
+- **Source** : CANSSM, direction du budget
+<!-- /tableau -->
 
 Plus globalement, la CANSSM, branches vieillesse et maladie additionnées, a accumulé, sur longue période, des déficits conduisant à une situation nette négative de -978 M€ fin 2014. En l’absence de transfert ou d’amortissement de cette dette, la caisse finance à court terme les besoins de trésorerie induits par la persistance de ce déséquilibre structurel. À cette fin, la caisse était autorisée à recourir à des emprunts non permanents dans la limite d’un plafond, qui s’élevait jusqu’au 31 janvier 2016, à 1 050 M€9.
 
@@ -520,10 +514,8 @@ La dynamique de réduction des dépenses de fonctionnement de l’établissement
 
 L’origine de cette augmentation tient aux dépenses de personnel. Malgré une baisse de 10 ETP entre en 2014 et 2015, ces dernières ont légèrement augmenté en 2015, l’établissement ayant notamment versé en 2015 un rattrapage de prime d’intéressement pour 2013 et 2014 (pour 0,3 M€). Sur la même période, les autres dépenses de fonctionnement comme les dépenses informatiques (hors investissements) ont légèrement diminué, à un rythme néanmoins ralenti par rapport à la baisse constatée en 2014.
 
-###### Tableau n° 7 : Dépenses de fonctionnement de l’ENIM depuis 2013
-
 <!-- tableau id=p026-t387 pages=26 -->
-Tableau n° 7 :  Dépenses de fonctionnement de l’ENIM depuis 2013
+- **Titre** : Tableau n° 7 :  Dépenses de fonctionnement de l’ENIM depuis 2013
 
 |  | 2013 | 2014 | 2015 (p) | 2015/2014 | 2015 : Exe / COG |
 | --- | --- | --- | --- | --- | --- |
@@ -543,9 +535,9 @@ Tableau n° 7 :  Dépenses de fonctionnement de l’ENIM depuis 2013
 | Total dépenses de fonctionnement |  |  |  |  |  |
 | objectif de la COG | 34,09 | 32,21 | 30,41 | -5,6% |  |
 | exécution | 29,74 | 27,94 | 28,03 | 0,3% | -7,8% |
-<!-- /tableau -->
 
-Source : direction des affaires maritimes
+- **Source** : direction des affaires maritimes
+<!-- /tableau -->
 
 La première COG de l’établissement couvrait la période 2013-2015. Aussi bien en matière de maîtrise des dépenses que de respect des plafonds d’emploi, les objectifs de la COG ont été atteints en fin de période, de manière très précoce en ce qui concerne la maîtrise des frais des dépenses de personnel, ce qui est à souligner. Les économies dégagées par l’ENIM à la suite de sa réorganisation et son déménagement à la Rochelle (notamment en termes de frais de personnel et d’immobilier) semblant avoir été pour l’essentiel réalisées, un travail d’identification des sources potentielles d’économies devra être réalisé.
 
@@ -554,17 +546,15 @@ La première COG de l’établissement couvrait la période 2013-2015. Aussi bie
 
 En l’absence d’une nouvelle COG l’année 2016, le PLF 2016 a fixé à 9,85 M€ le montant de la subvention, poursuivant la trajectoire de diminution entamée depuis 2012. Ainsi, la volonté poursuivie depuis 2013 de faire baisser la subvention à due proportion de la baisse des frais de gestion devrait se renforcer encore en 2016, puisque malgré la stabilité des dépenses en 2015, la subvention devrait, elle, diminuer.
 
-###### Tableau n° 8 : Évolution de la subvention versée depuis 2012
-
 <!-- tableau id=p027-t321 pages=27 -->
-Tableau n° 8 :  Évolution de la subvention versée depuis 2012
+- **Titre** : Tableau n° 8 :  Évolution de la subvention versée depuis 2012
 
 |  | 2012 | 2013 | 2014 | 2015 | LFI 2016 | 2016/2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subvention pour charge de service public | 12 206 | 11 782 | 10 788 | 10 256 | 9 850 | -19,3% |
-<!-- /tableau -->
 
-Source : direction des affaires maritimes
+- **Source** : direction des affaires maritimes
+<!-- /tableau -->
 
 Dans le cadre de la loi de finances rectificatives votées le 30 décembre 2015, le plafond d’emplois de l’ENIM a été relevé de 8 ETPT au 1er janvier 2016 pour permettre à l’établissement d’assurer dès le 1er janvier 2016 les activités de recouvrement de la caisse maritime d’allocations familiales (CMAF), mission jusqu’alors gérées par les services de l’État mais transféré à l’ENIM dans le cadre de la LFSS pour 2015 (article 30) qui crée un guichet unique de taxation, d’émission et de recouvrement pour les armateurs.
 
@@ -650,10 +640,8 @@ Les principales recommandations sont présentées dans la synthèse. Elles appui
 <!-- p. 33 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE RÉGIMES SOCIAUX ET DE RETRAITE 33 -->
 
-###### Annexe n° 1 : Synthèse de l’exécution budgétaire
-
 <!-- tableau id=p033-t213 pages=33 -->
-Annexe n° 1 :  Synthèse de l’exécution budgétaire
+- **Titre** : Annexe n° 1 :  Synthèse de l’exécution budgétaire
 
 | RSR - Tableau de synthèse 2015 | Exécuté 2013 | Exécuté 2014 | 2015 › LFI | EXE finale | Exe finale - LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -675,6 +663,6 @@ Annexe n° 1 :  Synthèse de l’exécution budgétaire
 | 835 - CARCEPT | 2 422 890 | 1 767 759 | 2 040 000 | 1 674 090 | -365 910 |
 | Total brique 835 | 113 422 890 | 155 439 092 | 155 142 847 | 154 776 937 | -365 910 |
 | Total MISSION RSR | 6 438 182 227 | 6 506 267 584 | 6 413 954 690 | 6 451 562 218 | 37 607 528 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->

@@ -823,9 +823,9 @@ Les masseurs-kinésithérapeutes sont une profession historiquement mal réparti
 | 2022 | 15 098 | 86 505 |
 | 2023 | 15 849 | 89 809 |
 | 2024 (au 30 août) | 15 627 | 90 214 |
-<!-- /tableau -->
 
-Source : Conseil national de l’ordre des masseurs-kinésithérapeutes
+- **Source** : Conseil national de l’ordre des masseurs-kinésithérapeutes
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: - 43 - -->
@@ -3394,10 +3394,8 @@ La commission adopte le rapport d’information et en autorise la publication.
 <!-- p. 183 -->
 <!-- entete-page: - 183 - -->
 
-# TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
-
 <!-- tableau id=p183-t150 pages=183 -->
-TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
+- **Titre** : TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
 
 | N° de la proposition | Proposition | Acteurs concernés | Calendrier prévisionnel › Dès que possible | Support |
 | --- | --- | --- | --- | --- |

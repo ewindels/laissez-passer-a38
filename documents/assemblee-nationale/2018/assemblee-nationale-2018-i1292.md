@@ -972,7 +972,7 @@ Il convient de noter que les éditeurs de services de télévision qui perçoive
 PRÉVISIONS DE L’ÉVOLUTION DES TAXES AFFECTÉES AU CNC ENTRE 2016 ET 2018
 
 <!-- tableau id=p062-t410 pages=62 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Taxe affectée au CNC | Exécution 2016 | Prévision 2017 | Prévision 2018 |
 | --- | --- | --- | --- |
@@ -980,9 +980,9 @@ PRÉVISIONS DE L’ÉVOLUTION DES TAXES AFFECTÉES AU CNC ENTRE 2016 ET 2018
 | TSA - Taxe sur le prix des entrées aux séances organisées par les exploitants d’établissements de spectacles cinématographiques | 152 | 144 | 141 |
 | TST-D - Taxe sur les éditeurs et distributeurs de services de télévision - Fraction Distributeurs | 235 | 220 | 214 |
 | TST-E - Taxe sur les éditeurs et distributeurs de services de télévision - Fraction Éditeurs | 275 | 290 | 298 |
-<!-- /tableau -->
 
-Source : Annexe au projet de loi de finances pour 2018, évaluation des voies et moyens.
+- **Source** : Annexe au projet de loi de finances pour 2018, évaluation des voies et moyens.
+<!-- /tableau -->
 
 À droit constant, on peut penser que, pour l’avenir, la TSA se maintiendra à un bon niveau, compte tenu de la bonne tenue des fréquentations des salles de cinéma ; pour ce qui est de la TST-E, la baisse de l’assiette des éditeurs historiques devrait être compensée par l’augmentation de celles des chaînes de la TNT ; la diminution de l’assiette de Canal+, si elle devait perdurer, pourrait être compensée, pour la TST-D, par la hausse de celles des fournisseurs d’accès à internet, eu égard aux nouvelles générations de box qui pourraient conduire à une hausse des prix d’abonnement. En ce qui concerne la taxe vidéo, sa décrue continue depuis plusieurs années, en raison notamment du piratage et de la
 
@@ -1163,16 +1163,16 @@ Proposition n° 25 : étendre aux obligations relatives aux œuvres cinématogra
 OBLIGATIONS DES SMAD EN MATIÈRE D’INVESTISSEMENT DANS LES ŒUVRES
 
 <!-- tableau id=p075-t243 pages=75 -->
-CINÉMATOGRAPHIQUES ET AUDIOVISUELLES
+- **Titre** : CINÉMATOGRAPHIQUES ET AUDIOVISUELLES
 
 | Type de services à la demande | Obligations d’investissement |
 | --- | --- |
 | Service de télévision de rattrapage | Soumis aux mêmes obligations que l’éditeur du service linéaire en ce qui concerne l’obligation d’investissement dans les œuvres cinématographiques |
 | › Service par abonnement | Soumis à une obligation d’investir une part de leur chiffre d’affaires net de l’année précédente dans des œuvres cinématographiques et audiovisuelles européennes, d’une part, d’expression originale française, d’autre part : 1) de 26 % et 22 % lorsqu’ils proposent annuellement au moins 10 œuvres cinématographiques de longue durée dans un délai inférieur à vingt-deux mois après leur sortie en salles en France ; 2) de 21 % et 17 % lorsqu’ils proposent annuellement au moins 10 œuvres cinématographiques de longue durée dans un délai inférieur à trente-six mois et égal ou supérieur à vingt-deux mois après leur sortie en salles en France ; 3) de 15 % et 12 % dans les autres cas. La proportion d’œuvres cinématographiques et audiovisuelles est celle des téléchargements ou visionnages par les utilisateurs lors de l’exercice précédent. |
 | › Autre (dont service à l’acte) | Soumis à l’obligation de consacrer : 1) 15 % au moins du chiffre d’affaires annuel net de l’exercice précédent résultant de l’exploitation d’œuvres cinématographiques à des œuvres cinématographiques européennes, dont au moins 12 % à des dépenses contribuant au développement de la production d’œuvres cinématographiques EOF ; 2) 15 % au moins du chiffre d’affaires annuel net de l’exercice précédent résultant de l’exploitation d’œuvres audiovisuelles à la production d’œuvres audiovisuelles européennes, dont au moins 12 % à des dépenses contribuant au développement de la production d’œuvres audiovisuelles EOF. |
-<!-- /tableau -->
 
-Source : Décret n° 2010-1379 du 12 novembre 2010 relatif aux services de médias audiovisuels à la demande.
+- **Source** : Décret n° 2010-1379 du 12 novembre 2010 relatif aux services de médias audiovisuels à la demande.
+<!-- /tableau -->
 
 Au total, en 2016, le montant global des contributions des chaînes s’établit à 1, 244 milliard d’euros, dont 410 millions d’euros pour les œuvres cinématographiques et 834 millions d’euros au titre de l’audiovisuel. France Télévisions est le premier contributeur au financement de la création, puisque le groupe représente 36,5 % des investissements en production audiovisuelle et cinématographique, contre 25,6 % pour le deuxième contributeur, le groupe Canal+. En valeur absolue, le groupe Canal+ est cependant le premier contributeur au financement du cinéma, avec 235 millions d’euros investis en 2016 (cf. infra).
 

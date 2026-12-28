@@ -265,10 +265,9 @@ Cette réforme a induit de nombreux transferts d’emplois vers le ministère de
 
 Or, pour différentes raisons, et notamment compte tenu de l’absence d’obligation faite aux agents de suivre leurs missions, tous les agents concernés n’ont pas rejoint leur poste transféré budgétairement au ministère de l’intérieur. C’est pourquoi, des arbitrages interministériels ont été sollicités et ont permis que le plafond d’emplois (et la masse salariale afférente) soit abondé à hauteur de 160 ETPT pour permettre au programme 155 d’absorber ces sureffectifs et ces inadéquations budgétaires.
 
-##### CONTRIBUTION AU PLAN FRANCE RELANCE
-
-<!-- tableau id=p010-t403 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
-CONTRIBUTION AU PLAN FRANCE RELANCE
+<!-- tableau id=p010-t403 pages=10 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU PLAN FRANCE RELANCE
+- **Unité** : (en millions d'euros)
 
 | Volets du plan de relance / Programme |  | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -326,7 +325,7 @@ Les responsables de programme de la mission seront associés à ces travaux, afi
 ##### Indicateur 1.1 : Taux d'emploi en France et dans l'Union européenne par tranches d'âge
 
 <!-- tableau id=p011-t594 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -343,7 +342,7 @@ Les responsables de programme de la mission seront associés à ces travaux, afi
 ##### Indicateur 2.1 : Part des entreprises et des salariés concernés par une négociation collective dans l'enquête annuelle "dialogue social" (P111)
 
 <!-- tableau id=p012-t178 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -415,7 +414,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 21 855 559 038 | 19 557 147 658 | 8 250 |
 | Total Exécution | 20 195 502 704 | 17 681 418 616 | 8 215 |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -737,7 +736,7 @@ On compte en 2021 2400 entrées en formation dans ce dispositif, et au total pr�
 #### 1.1 – Nombre de retours à l'emploi
 
 <!-- tableau id=p025-t321 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,7 +791,7 @@ DPAE ne se concrétisent pas par une embauche effective : le taux de transformat
 #### 1.2 – Taux de retour à l'emploi de tous les publics
 
 <!-- tableau id=p026-t171 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -865,7 +864,7 @@ S’agissant du taux de retour à l’emploi durable (qui est calculé à traver
 #### 2.1 – Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par Pôle emploi
 
 <!-- tableau id=p027-t679 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -918,7 +917,7 @@ Inversement, l’indicateur compte des retours à l’emploi qui n’ont en réa
 #### 2.2 – Taux de satisfaction des services rendus par Pôle Emploi aux usagers
 
 <!-- tableau id=p028-t566 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1011,7 +1010,7 @@ Malgré le contexte, Pôle emploi enregistre un haut niveau de satisfaction à l
 #### 3.1 – Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p030-t469 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1054,7 +1053,7 @@ Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes 
 #### 3.2 – Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique
 
 <!-- tableau id=p031-t416 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1108,7 +1107,7 @@ Précision sur les choix méthodologiques de décompte des salariés sortants :
 #### 3.3 – Taux de retour à l'emploi des travailleurs handicapés
 
 <!-- tableau id=p032-t380 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1136,7 +1135,7 @@ Les travailleurs handicapés désignent les bénéficiaires d’une reconnaissan
 #### 3.4 – Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d'un parcours d'accompagnement
 
 <!-- tableau id=p032-t708 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1174,7 +1173,7 @@ C’est-à-dire le nombre de jeunes distinct sortis à terme (date de fin réell
 #### 3.5 – Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- tableau id=p033-t468 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1254,10 +1253,8 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p036-t263 pages=36 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1284,10 +1281,8 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 | Total des AE consommées |  | 1 271 977 498 | 5 691 522 286 | 3 672 262 | 6 967 172 046 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t624 pages=36-37 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1318,10 +1313,8 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p037-t436 pages=37 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1348,10 +1341,8 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 <!-- p. 38 -->
 <!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t136 pages=38 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1375,10 +1366,8 @@ De plus, d’un point de vue méthodologique, l’année 2021 a été marquée p
 | Total des CP consommés 1 337 872 181 4 966 387 700 9 261 222 |  |  |  |  |  | 6 313 521 103 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p038-t514 pages=38 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1396,16 +1385,14 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+967 958 587 |  |  | \+363 158 245 |  |
 | Total* | 6 312 223 576 | 7 787 224 195 | 6 967 172 046 | 6 313 521 103 | 7 098 023 853 | 6 878 671 152 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Accès et retour à l'emploi Programme n° 102 39 -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p039-t152 pages=39 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2020 | Autorisations d'engagement › Prévues en LFI pour 2021 | Autorisations d'engagement › Ouvertes en 2021 | Crédits de paiement › Ouverts en 2020 | Crédits de paiement › Prévus en LFI pour 2021 | Crédits de paiement › Ouverts en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1416,10 +1403,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p039-t402 pages=39 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,10 +1414,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 | Total |  | 93 094 018 |  | 93 094 018 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p039-t557 pages=39 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1440,10 +1423,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 328 500 000 |  | 175 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p039-t685 pages=39 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1455,10 +1436,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 40 -->
 <!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p040-t136 pages=40 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1466,10 +1445,8 @@ DÉCRETS DE VIREMENT
 | Total |  |  |  |  |  | 4 055 000 |  | 4 055 000 |
 <!-- /tableau -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p040-t264 pages=40 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1478,10 +1455,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 321 484 414 |  | 451 982 540 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p040-t405 pages=40 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,10 +1480,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p041-t406 pages=41 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p041-t406 pages=41 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -1523,10 +1497,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p042-t258 pages=42 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1553,13 +1525,11 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total des crédits consommés |  | 0 | 6 967 172 046 | 6 967 172 046 | 0 | 6 878 671 152 | 6 878 671 152 |
 | Crédits ouverts - crédits consommés |  |  | \+820 052 149 | \+820 052 149 |  | \+219 352 701 | \+219 352 701 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p042-t655 pages=42 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1628,10 +1598,8 @@ Le programme 102 a bénéficié de 93,09 M€ de crédits fonds de concours en 
 
 - 50 M€ en autorisations d'engagement et en crédits de paiement au titre de la contribution de l'Association pour la gestion du fonds pour l'insertion professionnelle des personnes handicapées (AGEFIPH) au financement des aides versées aux entreprises adaptées.
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p044-t427 pages=44 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1646,10 +1614,8 @@ Une mise en réserve de 4 % sur les dépenses d’intervention et de 0,5 % sur
 <!-- p. 45 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 45 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p045-t164 pages=45 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -1659,10 +1625,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 820 052 149 | dont CP consommés en 2021 sur engagements 2021 (P4) | 6 726 057 937 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p045-t407 pages=45 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1693,10 +1657,8 @@ Ces retraits d'engagement ont été effectués sur les lignes suivantes :
 
 ### Justification par action
 
-#### ACTION 01 – Amélioration de l'efficacité du service public de l'emploi
-
 <!-- tableau id=p047-t213 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Amélioration de l'efficacité du service public de l'emploi
+- **Titre** : ACTION 01 – Amélioration de l'efficacité du service public de l'emploi
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1708,10 +1670,8 @@ ACTION 01 – Amélioration de l'efficacité du service public de l'emploi
 | + | Réalisation |  | 1 133 916 104 | 1 133 916 104 |  | 1 133 915 733 | 1 133 915 733 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t424 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1757,10 +1717,8 @@ Ces crédits couvrent la participation de l’État :
 
 #### 01.01 – Indemnisation des demandeurs d'emploi
 
-##### 1. Participation de l’État au financement du régime de solidarité du chômage
-
 <!-- tableau id=p048-t399 pages=48 -->
-\1. Participation de l’État au financement du régime de solidarité du chômage
+- **Titre** : 1. Participation de l’État au financement du régime de solidarité du chômage
 
 | Dépenses d’allocations | Exécuté 2021 |
 | --- | --- |
@@ -1855,10 +1813,8 @@ Cette dépense constitue un transfert aux autres collectivités.
 
 #### ACTION
 
-#### 02 – Amélioration des dispositifs en faveur de l'emploi des personnes les plus éloignées du marché du travail
-
 <!-- tableau id=p050-t592 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-02 – Amélioration des dispositifs en faveur de l'emploi des personnes les plus éloignées du marché du travail
+- **Titre** : 02 – Amélioration des dispositifs en faveur de l'emploi des personnes les plus éloignées du marché du travail
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1873,10 +1829,8 @@ Cette dépense constitue un transfert aux autres collectivités.
 <!-- p. 51 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 51 -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p051-t152 pages=51 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1900,10 +1854,8 @@ L'exécution 2021 au titre du plan relance s'établit à 874 M€ en autorisati
 
 La contribution au plan de relance de l'action 02 du programme 102 est par ailleurs détaillée supra.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p051-t553 pages=51-52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2130,7 +2082,7 @@ La dotation initiale inscrite en LFI pour 2021 était de 1 139,51 M€ en autor
 La dépense 2021 totale s’élève à 1 054,12 M€ en autorisations d’engagement et à 1 058,95 M€ en crédits de paiement dont 201,3 M€ en autorisation d’engagement et 201,03 M€ en crédits de paiement au titre de la mise en œuvre du plan de relance. Cette exécution au titre du plan de relance comprend 42,1 M€ en autorisations d’engagement et 41,8 M€ en crédits de paiement en provenance du programme 364.
 
 <!-- tableau id=p057-t700 pages=57-58 -->
-L’exécution se répartit de la manière suivante :
+- **Titre** : L’exécution se répartit de la manière suivante :
 
 | En M€ | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- |
@@ -2400,7 +2352,7 @@ Les aides aux postes sont versées aux entreprises selon les modalités suivante
 L’exécution des dépenses s’élève à 411,38 M€ en autorisations d’engagement et en crédits de paiement, soit une sous-exécution de 14,05 M€ par rapport aux montants prévus en LFI 2021 (425,43 M€ en autorisations d’engagement et en crédits de paiement auxquels s’ajoutent les 50 M€ versés par l’Agefiph).
 
 <!-- tableau id=p064-t272 pages=64 -->
-Cette dépense correspond à l’exécution Chorus et est retracée dans le tableau ci-après :
+- **Titre** : Cette dépense correspond à l’exécution Chorus et est retracée dans le tableau ci-après :
 
 | En M€ | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- |
@@ -2508,7 +2460,7 @@ Afin de soutenir l’insertion sociale professionnelle des jeunes sortis sans di
 Ce dispositif est également financé par les collectivités locales – en particulier les conseils régionaux –, le Fonds social européen (FSE), et l’Agence nationale de la cohésion des territoires (ANCT, ex-CGET). L’État (y compris l’ANCT) participe au financement des E2C à hauteur d’un tiers maximum de leur coût de fonctionnement (hors rémunération des stagiaires de la formation professionnelle et hors coût de l’investissement).
 
 <!-- tableau id=p067-t448 pages=67 -->
-L’État finance les écoles de la deuxième chance à hauteur de 30 % maximum. Le tableau ci-dessous détaille la répartition des autres acteurs participant au financement des écoles.
+- **Titre** : L’État finance les écoles de la deuxième chance à hauteur de 30 % maximum. Le tableau ci-dessous détaille la répartition des autres acteurs participant au financement des écoles.
 
 | Financeur | Part |
 | --- | --- |
@@ -2587,10 +2539,8 @@ La dépense constatée en 2021 au titre de cette exonération est de 8,74 M€ 
 
 L’écart entre la LFI et la consommation découle de l’actualisation des prévisions des organismes de sécurité sociale
 
-#### ACTION 03 – Plan d'investissement des compétences
-
 <!-- tableau id=p069-t543 pages=69 -->
-ACTION 03 – Plan d'investissement des compétences
+- **Titre** : ACTION 03 – Plan d'investissement des compétences
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2598,10 +2548,8 @@ ACTION 03 – Plan d'investissement des compétences
 | compétences |  | 887 098 885 | 887 098 885 |  | 810 583 886 | 810 583 886 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p069-t704 pages=69 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2620,10 +2568,8 @@ L'exécution constatée au titre du plan de relance sur l'action 03 du programme
 
 La contribution au plan de relance de l'action 03 du programme 102 est par ailleurs détaillée supra.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t303 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2714,10 +2660,8 @@ Concernant les autorisations d’engagement, l’exécution 2021 a été de 221,
 <!-- p. 73 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Accès et retour à l'emploi Programme n° 102 73 -->
 
-#### ACTION 04 – Aide exceptionnelle contrat pro
-
 <!-- tableau id=p073-t161 pages=73 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 04 – Aide exceptionnelle contrat pro
+- **Titre** : ACTION 04 – Aide exceptionnelle contrat pro
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,10 +2678,8 @@ L'intégralité des crédits ouverts sur ce dispositif le sont sur le programme�
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p074-t207 pages=74 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2783,10 +2725,8 @@ Pour les autres transferts de moindre montant, ils résultent principalement de 
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p075-t189 pages=75 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2800,19 +2740,17 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | Prévision 2021 | 0 | 50 518 | 0 | 0 | 0 | 0 |
 | + | Réalisation 2021 | 0 | 49 792 | 3 691 | 565 | 205 | 1 687 |
 
-* Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p075-t415 pages=75 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
 | Emplois sous plafond 2021 * | 50 518 | 49 792 |
 
-* Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
 <!-- tableau id=p075-t490 pages=75 -->
@@ -2821,10 +2759,8 @@ SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'
 | Schéma d'emplois 2021 en ETP | 0 | 0 |
 <!-- /tableau -->
 
-##### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
-
 <!-- tableau id=p075-t615 pages=75 -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 | Intitulé de l’opérateur | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- |
@@ -2877,10 +2813,9 @@ Enfin, les travaux relatifs au Contrat d’Objectifs et de Performances (COP) de
 <!-- p. 77 -->
 <!-- entete-page: PLR 2021 Opérateurs Accès et retour à l'emploi Programme n° 102 77 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p077-t149 pages=77 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p077-t149 pages=77 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2921,10 +2856,9 @@ Il est à noter qu’une dotation en fonds propres en provenance du programme 36
 
 Avertissement Le compte financier de l’opérateur a été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p078-t204 pages=78 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p078-t204 pages=78 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2941,13 +2875,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 8 562 | Résultat : perte | 4 727 |  |
 | Total : équilibre du CR | 106 520 | 111 602 | Total : équilibre du CR | 106 520 | 111 602 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p078-t489 pages=78 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p078-t489 pages=78 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2959,15 +2892,14 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 21 192 | 11 851 | Total des ressources | 9 345 | 21 586 |
 | Augmentation du fonds de roulement |  | 9 735 | Diminution du fonds de roulement | 11 847 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le compte de résultat affiche un bénéfice de 8 562 K€, il est en très nette augmentation par rapport à celui du CF 2020 (5 644 K€) et sur celui inscrit au BR N°1 2021(- 2 378 K€). L’établissement conserve une capacité d’autofinancement élevée (11 358 K€) en augmentation par rapport au CF 2020 (9 878 K€). La variation positive du fonds de roulement le fait progresser de +9 735 K€ pour atteindre 44 252 K€ au 31 décembre 2021 contre 34 517 K€ au 31 décembre 2020.
 
-##### TRÉSORERIE
-
-<!-- tableau id=p078-t752 pages=78 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p078-t752 pages=78 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -2985,10 +2917,9 @@ Le niveau de trésorerie au 31 décembre 2021 s’établit comme suit à 35 223 
 
 Le niveau de trésorerie non fléchée représente, fin 2021, 134 jours de fonctionnement (hors enveloppe d’investissement).
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p079-t259 pages=79 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p079-t259 pages=79 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2021 › AE | Budget initial 2021 › CP | Compte financier 2021 * › AE | Compte financier 2021 * › CP |
 | --- | --- | --- | --- | --- |
@@ -2999,10 +2930,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 78 053 | 91 685 | 88 614 | 97 072 |
 | dont contributions employeur au CAS pensions | 644 | 644 | 817 | 817 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p079-t419 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t419 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Recettes globalisées | 93 051 | 92 679 |
@@ -3019,13 +2952,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 17 179 | 2 966 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p079-t683 pages=79-80 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p079-t683 pages=79-80 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3042,16 +2974,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 52 212 | 15 726 | 25 830 | 5 511 | 5 553 | 4 604 | 8 090 | 78 053 | 91 685 |
 | + | Compte financier * | 51 278 | 22 744 | 31 006 | 5 474 | 5 475 | 9 117 | 9 313 | 88 614 | 97 072 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Accès et retour à l'emploi Programme n° 102 Opérateurs PLR 2021 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p080-t295 pages=80 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p080-t295 pages=80 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
@@ -3065,10 +2996,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 16 570 | 8 536 |
 | Total des besoins | 17 529 | 3 182 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p080-t485 pages=80 unite="(en milliers d'euros)" -->
+<!-- tableau id=p080-t485 pages=80 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 17 179 | 2 966 |
@@ -3081,7 +3014,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 17 529 | 3 182 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le solde budgétaire au 31 décembre 2021 est positif à +2,97 M€, en diminution sur celui du Compte Financier 2020 (+8,75 M€ au 31 décembre 2020).
@@ -3089,10 +3022,8 @@ Le solde budgétaire au 31 décembre 2021 est positif à +2,97 M€, en diminut
 <!-- p. 81 -->
 <!-- entete-page: PLR 2021 Opérateurs Accès et retour à l'emploi Programme n° 102 81 -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p081-t136 pages=81 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -3157,10 +3088,9 @@ Dans le cadre du plan d’investissement dans les compétences (PIC), Pôle empl
 
 Au total, le financement des formations supplémentaires dans le cadre du PIC par Pôle emploi se traduit par une comptabilisation de 921,4 M€ au titre de 2021.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p082-t546 pages=82-83 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p082-t546 pages=82-83 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3237,10 +3167,9 @@ Ces deux éléments expliquent donc l’écart entre le total des financements d
 
 Avertissement Le compte financier de l’opérateur a été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p085-t204 pages=85 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p085-t204 pages=85 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3257,13 +3186,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 217 161 | Résultat : perte |  |  |
 | Total : équilibre du CR | 6 485 000 | 7 113 681 | Total : équilibre du CR | 6 485 000 | 7 113 681 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p085-t489 pages=85 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p085-t489 pages=85 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3275,7 +3203,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 194 200 | 199 185 | Total des ressources | 157 150 | 412 326 |
 | Augmentation du fonds de roulement |  | 213 141 | Diminution du fonds de roulement | 37 050 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 En terme de ressources, l’État a versé à Pôle emploi en 2021 :
@@ -3299,10 +3227,9 @@ Sur la ligne crédits d’intervention, les écarts entre le budget initial et l
 
 Concernant les dépenses de fonctionnement, une légère sous-exécution de 21,3 M€ est constatée sur les dépenses de personnel, plus que compensée par la hausse des charges non décaissables liées à l’augmentation des provisions pour risques au titre des médailles du travail pour 49,5 M€. Les dépenses liées aux frais de fonctionnement et loyers sont en sous-exécution de 23,2 M€, du fait de la poursuite des effets de la crise sanitaire impactant les frais de déplacements mais également les coûts au titre des loyers dont le taux d’indexation s’avère quasi nul en 2021.
 
-##### TRÉSORERIE
-
-<!-- tableau id=p086-t405 pages=86 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p086-t405 pages=86 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -3311,10 +3238,8 @@ TRÉSORERIE
 
 Il est à noter que la trésorerie de l’opérateur a été exceptionnellement élevée en fin d’année 2021 notamment du fait de versements importants effectués par l’État en toute fin d’année. Une avance de 250 M€ a notamment été versée en décembre 2021 pour couvrir les versements effectués par Pôle emploi au titre de la prime inflation en janvier, ainsi qu’une avance de près de 150 M€ pour couvrir les premiers versements au titre du plan de réduction des tensions de recrutement.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p086-t591 pages=86 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -3576,7 +3501,7 @@ La signature du nouveau contrat d’objectifs et de moyens de Centre Inffo 2022-
 #### 1.1 – Part des contrôles engagés parmi les organismes actifs en formation professionnelle
 
 <!-- tableau id=p098-t321 pages=98 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3637,7 +3562,7 @@ Enfin, il convient de noter que les contrôles engagés à la suite de signalem
 #### 2.1 – Nombre d'accords d'engagements pour le développement de l'emploi et des compétences (EDEC) en cours
 
 <!-- tableau id=p099-t626 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3658,7 +3583,7 @@ Mode de calcul: comptabilisation des accords nationaux en cours au 31 décembre.
 #### 2.2 – Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l'activité partielle
 
 <!-- tableau id=p100-t171 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3731,7 +3656,7 @@ En 2021, la part des entreprises de moins de 50 salariés parmi celles ayant eu 
 #### 3.1 – Taux d'appropriation de la revitalisation par les entreprises
 
 <!-- tableau id=p101-t587 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3780,7 +3705,7 @@ Dénominateur: nombre de décisions d'assujettissement des entreprises soumises 
 #### 3.2 – Taux de reclassement à l'issue des dispositifs d'accompagnement des licenciés économiques
 
 <!-- tableau id=p102-t358 pages=102 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3833,7 +3758,7 @@ L'indicateur est désormais suivi au niveau de Pôle emploi, qui n’est qu’en
 #### 4.1 – Contrats d'apprentissage conclus au 31 décembre de l'année considérée
 
 <!-- tableau id=p103-t640 pages=103 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3865,7 +3790,7 @@ Dénominateur : nombre total de nouveaux contrats d’apprentissage enregistrés
 #### 4.2 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
 <!-- tableau id=p104-t264 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3895,7 +3820,7 @@ L’indicateur relatif à l’année n est relatif à la situation en février n
 #### 4.3 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
 <!-- tableau id=p104-t684 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3963,7 +3888,7 @@ La mise en perspective de cette répartition avec le taux d’insertion dans l�
 #### 5.1 – Part des personnes en recherche d'emploi bénéficiaires de la formation professionnelle
 
 <!-- tableau id=p106-t409 pages=106 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4001,7 +3926,7 @@ Dénominateur : Nombre de formations au bénéfice des personnes en recherche d�
 #### 5.2 – Part des personnes en recherche d'emploi peu ou faiblement qualifiés (sans diplôme ou titulaire d'un diplôme de niveau IV et inférieur) bénéficiaires d'au moins une action de formation professionnelle
 
 <!-- tableau id=p107-t180 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4053,7 +3978,7 @@ Note : Depuis 2018, la base BREST comporte des données identifiantes permetta
 #### 5.3 – Taux de formation certifiantes
 
 <!-- tableau id=p108-t171 pages=108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4118,10 +4043,8 @@ Commentaire identique à celui de l'indicateur 5.1.
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p109-t263 pages=109 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4159,10 +4082,8 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- p. 110 -->
 <!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p110-t164 pages=110 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4202,10 +4123,8 @@ Commentaire identique à celui de l'indicateur 5.1.
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p111-t259 pages=111 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4226,10 +4145,8 @@ Commentaire identique à celui de l'indicateur 5.1.
 | Total des AE consommées 642 555 825 5 233 462 891 3 000 000 |  |  |  |  |  | 5 879 018 716 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p111-t684 pages=111-112 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4256,10 +4173,8 @@ Commentaire identique à celui de l'indicateur 5.1.
 <!-- p. 112 -->
 <!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p112-t521 pages=112 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4277,16 +4192,14 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+6 529 944 086 |  |  | \+5 590 246 297 |  |
 | Total* | 5 879 018 716 | 13 229 391 842 | 12 410 711 297 | 7 662 865 779 | 11 680 565 979 | 10 058 539 369 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 113 -->
 <!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 113 -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p113-t185 pages=113 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2020 | Autorisations d'engagement › Prévues en LFI pour 2021 | Autorisations d'engagement › Ouvertes en 2021 | Crédits de paiement › Ouverts en 2020 | Crédits de paiement › Prévus en LFI pour 2021 | Crédits de paiement › Ouverts en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4297,10 +4210,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p113-t435 pages=113 -->
-ARRÊTÉS DE RATTACHEMENT DE ADP
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE ADP
 
 | Mois designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4316,10 +4227,8 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 | Total |  | 112 638 |  | 112 638 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p113-t671 pages=113 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4331,10 +4240,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 <!-- p. 114 -->
 <!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p114-t136 pages=114 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4342,10 +4249,8 @@ ARRÊTÉS DE REPORT DE FDC
 | Total |  | 118 570 603 |  | 683 254 174 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p114-t264 pages=114 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4353,10 +4258,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 161 982 565 |  | 63 446 068 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p114-t392 pages=114 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4365,10 +4268,8 @@ DÉCRETS DE TRANSFERT
 | Total |  | 1 515 048 705 |  | 721 929 999 |  | 467 340 809 |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p114-t533 pages=114 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4376,10 +4277,8 @@ DÉCRETS DE VIREMENT
 | Total |  |  |  |  |  | 8 629 605 |  | 3 000 000 |
 <!-- /tableau -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p114-t661 pages=114 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4391,10 +4290,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 115 -->
 <!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Présentation des crédits et des dépenses fiscales Programme n° 103 l'emploi 115 -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p115-t136 pages=115 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4418,10 +4315,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
-
-<!-- tableau id=p116-t406 pages=116-117 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
+<!-- tableau id=p116-t406 pages=116-117 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -4451,10 +4347,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p118-t258 pages=118 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4490,16 +4384,14 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 | Total des crédits consommés |  | 0 | 12 410 711 297 | 12 410 711 297 | 0 | 10 058 539 369 | 10 058 539 369 |
 | Crédits ouverts - crédits consommés |  |  | \+818 680 544 | \+818 680 544 |  | \+1 622 026 610 | \+1 622 026 610 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 <!-- p. 119 -->
 <!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 119 -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p119-t136 pages=119 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4561,10 +4453,8 @@ Enfin les deux lois de finances rectificatives, adoptées en 2021, ont procédé
 
 Un rattachement à hauteur de 1 632,1 M€ an autorisations d’engagement et en crédits de paiement a été effectué au titre du fonds de concours France compétences sur le programme 103, dont l’objet est le financement des actions de formation déployées dans le cadre du Plan d’investissement dans les compétences.
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p120-t375 pages=120 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4584,7 +4474,7 @@ Une mise en réserve de 4 % sur les dépenses d’intervention et de 0,5 % sur
 ##### CONTRATS DE PLAN ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p121-t234 pages=121 -->
-Génération 2015 - 2020
+- **Titre** : Génération 2015 - 2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2021 › Autorisations d'engagement | Prévision 2021 › Crédits de paiement | Consommation 2021 › Autorisations d'engagement | Consommation 2021 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4594,7 +4484,7 @@ Génération 2015 - 2020
 <!-- /tableau -->
 
 <!-- tableau id=p121-t411 pages=121 -->
-Génération 2021 - 2027
+- **Titre** : Génération 2021 - 2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2021 › Autorisations d'engagement | Prévision 2021 › Crédits de paiement | Consommation 2021 › Autorisations d'engagement | Consommation 2021 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4613,7 +4503,7 @@ Les CPER n'ayant pas été signés dans la totalité des régions métropolitain
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p122-t188 pages=122 -->
-Génération 2019 - 2022
+- **Titre** : Génération 2019 - 2022
 
 | Action / Opérateur Territoire | Rappel du montant contractualisé | Prévision 2021 › Autorisations d'engagement | Prévision 2021 › Crédits de paiement | Consommation 2021 › Autorisations d'engagement | Consommation 2021 › Crédits de paiement | Consommation cumulée › Autorisations d'engagement | Consommation cumulée › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4637,10 +4527,8 @@ Génération 2019 - 2022
 <!-- p. 123 -->
 <!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 123 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p123-t164 pages=123 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -4650,10 +4538,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 818 680 544 | dont CP consommés en 2021 sur engagements 2021 (P4) | 9 375 105 288 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p123-t407 pages=123 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4686,10 +4572,8 @@ Ces retraits d'engagement ont été effectués sur les lignes suivantes :
 
 ### Justification par action
 
-#### ACTION 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
-
 <!-- tableau id=p125-t213 pages=125 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
+- **Titre** : ACTION 01 – Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4701,10 +4585,8 @@ ACTION 01 – Anticipation et accompagnement des conséquences des mutations éc
 | + | Réalisation |  | 838 821 886 | 838 821 886 |  | 418 824 408 | 418 824 408 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p125-t438 pages=125 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4731,10 +4613,8 @@ L'exécution de ces crédits est détaillée supra.
 <!-- p. 126 -->
 <!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p126-t152 pages=126 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5017,10 +4897,8 @@ La consommation hors fonds exceptionnel est donc de 2,71 M€ en AE et 2,18 M�
 <!-- p. 134 -->
 <!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
-##### Dépenses CASP hors fonds exceptionnel :
-
 <!-- tableau id=p134-t146 pages=134 -->
-Dépenses CASP hors fonds exceptionnel :
+- **Titre** : Dépenses CASP hors fonds exceptionnel :
 
 |  | LFI 2021 | Exécuté 2021 |
 | --- | --- | --- |
@@ -5074,10 +4952,8 @@ Aucun crédit n’a été inscrit en LFI 2021 et aucune dépense n’a été con
 
 #### ACTION
 
-#### 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences
-
 <!-- tableau id=p135-t384 pages=135 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences
+- **Titre** : 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5089,10 +4965,8 @@ Aucun crédit n’a été inscrit en LFI 2021 et aucune dépense n’a été con
 | + | Réalisation |  | 3 707 324 764 | 3 707 324 764 |  | 3 414 716 593 | 3 414 716 593 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p135-t603 pages=135-136 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5316,10 +5190,8 @@ En 2021, l’exécution des crédits s’est élevée à 4,38 M€ en autorisat
 
 Cette dépense constitue en nomenclature un transfert aux autres collectivités.
 
-#### ACTION 03 – Développement de l'emploi
-
 <!-- tableau id=p141-t253 pages=141 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 03 – Développement de l'emploi
+- **Titre** : ACTION 03 – Développement de l'emploi
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5333,10 +5205,8 @@ ACTION 03 – Développement de l'emploi
 | + | Réalisation |  |  | 0 |  |  | 0 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p141-t480 pages=141 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5346,10 +5216,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 L'exécution 2021 au titre du plan de relance constatée sur l'action 03 du programme 103 concerne principalement le fonds de cohésion sociale et s'établit à 11,7 M€ en autorisations d'engagement et en crédits de paiement.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p141-t661 pages=141-142 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5676,10 +5544,8 @@ Aucun crédit n’était inscrit en LFI 2021, ce dispositif étant financé par 
 
 Aucune dépense n’a été réalisée en 2021 au titre du VTE Vert, les versements effectués à BpiFrance en 2020 (1 M€) ont permis de couvrir les dépenses 2021.
 
-#### ACTION 04 – Plan d'investissement des compétences
-
 <!-- tableau id=p149-t407 pages=149 -->
-ACTION 04 – Plan d'investissement des compétences
+- **Titre** : ACTION 04 – Plan d'investissement des compétences
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5687,10 +5553,8 @@ ACTION 04 – Plan d'investissement des compétences
 | compétences |  | 3 661 136 169 | 3 661 136 169 |  | 2 255 934 999 | 2 255 934 999 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p149-t568 pages=149 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5709,10 +5573,8 @@ La contribution au plan de relance de l'action 04 du programme 103 s'établit à
 <!-- p. 150 -->
 <!-- entete-page: 150 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Justification au premier euro PLR 2021 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p150-t172 pages=150 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5916,10 +5778,8 @@ Sur le programme 155, l’exécution est de 15,18 M€ en AE et de 15,66 M€ 
 <!-- p. 157 -->
 <!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Justification au premier euro Programme n° 103 l'emploi 157 -->
 
-#### ACTION 05 – Aide exceptionnelle apprentissage
-
 <!-- tableau id=p157-t201 pages=157 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 05 – Aide exceptionnelle apprentissage
+- **Titre** : ACTION 05 – Aide exceptionnelle apprentissage
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5936,10 +5796,8 @@ L'intégralité des crédits ouverts sur ce dispositif le sont sur le programme�
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p158-t208 pages=158 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5989,10 +5847,8 @@ En dehors des subventions pour charges de services publics versés à Pôle empl
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p159-t374 pages=159 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6009,21 +5865,19 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | Prévision 2021 | 0 | 6 134 | 0 | 0 | 0 | 0 |
 | + | Réalisation 2021 | 0 | 6 125 | 591 | 0 | 0 | 0 |
 
-* Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
 Le nombre d’emplois rémunérés par France Compétences en 2021 respecte le plafond prévu par la loi de finance initiale.
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p159-t656 pages=159 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
 | Emplois sous plafond 2021 * | 6 134 | 6 125 |
 
-* Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
 <!-- tableau id=p159-t731 pages=159 -->
@@ -6037,10 +5891,8 @@ SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'
 
 Le nombre d’emplois rémunérés par France Compétences en 2021 respecte le schéma d'emplois (SE) en ETP prévu par la loi de finance initiale (7 ETP supplémentaires).
 
-##### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
-
 <!-- tableau id=p160-t211 pages=160 -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 | Intitulé de l’opérateur | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- |
@@ -6090,10 +5942,9 @@ En outre, dans le cadre du Plan de relance, l’AFPA est chargé de la mise en �
 <!-- p. 162 -->
 <!-- entete-page: 162 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLR 2021 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p162-t188 pages=162 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p162-t188 pages=162 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6136,10 +5987,9 @@ Les financements portés par le programme 364, correspondent quant à eux au pro
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p163-t213 pages=163 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p163-t213 pages=163 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6156,13 +6006,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 17 898 | Résultat : perte | 105 |  |
 | Total : équilibre du CR | 842 | 853 461 | Total : équilibre du CR | 842 | 853 461 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p163-t498 pages=163 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p163-t498 pages=163 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6174,7 +6023,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 190 | 41 939 | Total des ressources | 40 | 66 883 |
 | Augmentation du fonds de roulement |  | 24 944 | Diminution du fonds de roulement | 151 |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 L’un des principaux écarts entre le budget initial 2021 et le compte financier 2021 porte sur la mise en œuvre du programme La Promo 16-18, prévu à hauteur de 98 M€ initialement et réalisé à hauteur de 41 M€. Cet écart s’explique par une montée en charge plus progressive que prévue, notamment en raison du contexte sanitaire, malgré de très bons résultats, avec 65 % de sorties positives pour les jeunes ayant complété le programme.
@@ -6190,10 +6039,9 @@ S’agissant des charges, la crise énergétique ayant frappé l’Europe couran
 
 NB : il existe une rupture d'ordre de grandeur entre les données prévisionnelles et les données exécutées ; les premières ayant étant saisie en millions d'euros, les secondes en milliers.
 
-##### TRÉSORERIE
-
-<!-- tableau id=p164-t253 pages=164 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p164-t253 pages=164 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -6202,10 +6050,8 @@ TRÉSORERIE
 
 L’écart entre le budget initial et le compte financier 2021 résulte principalement des 106,5  M€ de versements complémentaires au titre de l’accompagnement du plan de transformation de l’opérateur ainsi que des décaissements moindres au titre des investissements réalisés en 2021.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p164-t443 pages=164 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -6236,10 +6082,9 @@ L’État est présent au conseil d’administration de l’association au sein 
 
 Dans le contexte d’une réflexion sur un éventuel rapprochement avec France Compétences la négociation d’un contrat d’objectifs et de moyens (COM) 2020-2023 a été suspendue et il a été décidé que le projet d’activité voté par le conseil d’administration pour l’année 2020, en accord avec le contrôleur d’État, valait cadre de contractualisation. Ce fonctionnement a ensuite été repris en 2021 afin de permettre le versement de la subvention prévue par la loi de finances pour 2021, à hauteur de 3 826 125 €. En 2021, il a finalement été décidé la préparation d’un COM 2022-25.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p165-t490 pages=165 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p165-t490 pages=165 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6258,10 +6103,9 @@ La subvention de l’État pour charges de service public a permis à Centre Inf
 
 Avertissement Le compte financier de l’opérateur a été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p166-t204 pages=166 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p166-t204 pages=166 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6278,13 +6122,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 183 | 361 |
 | Total : équilibre du CR | 7 577 | 7 663 | Total : équilibre du CR | 7 577 | 7 663 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p166-t489 pages=166 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p166-t489 pages=166 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6296,7 +6139,7 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 329 | 387 | Total des ressources | 11 |  |
 |  |  |  | Diminution du fonds de roulement | 318 | 387 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Globalement, le résultat comptable de Centre INFFO affiche un déficit de 360 662 €.
@@ -6308,10 +6151,9 @@ Le déficit s’explique également en partie par une baisse du chiffre d’affa
 <!-- p. 167 -->
 <!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 167 -->
 
-##### TRÉSORERIE
-
-<!-- tableau id=p167-t141 pages=167 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p167-t141 pages=167 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -6320,10 +6162,8 @@ TRÉSORERIE
 
 La trésorerie de Centre Inffo est en légère diminution de 255 470 € à fin 2021 par rapport à fin 2020.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p167-t266 pages=167 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -6383,10 +6223,9 @@ Dans un contexte financier difficile, France compétences s’est mis en situati
 <!-- p. 169 -->
 <!-- entete-page: PLR 2021 Accompagnement des mutations économiques et développement de Opérateurs Programme n° 103 l'emploi 169 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p169-t149 pages=169 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p169-t149 pages=169 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6415,10 +6254,9 @@ Les dépenses de l’État en 2021 se composent de la façon suivante :
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p170-t213 pages=170 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p170-t213 pages=170 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6434,13 +6272,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 1 124 935 | 3 199 960 |
 | Total : équilibre du CR | 6 717 968 | 10 749 558 | Total : équilibre du CR | 6 717 968 | 10 749 558 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p170-t498 pages=170 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p170-t498 pages=170 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -6451,7 +6288,7 @@ COMPTE DE RÉSULTAT
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois Augmentation du fonds de roulement | 1 124 935 | 3 199 701 | Total des ressources Diminution du fonds de roulement | 1 124 935 | 3 199 701 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 En date du 17 décembre 2020, le Conseil d’administration de France Compétences a voté le budget initial d’intervention et de fonctionnement et d’investissements pour l’exercice 2021.
@@ -6469,10 +6306,9 @@ Les principales raisons expliquant l’atterrissage 2021 et le passage d’une p
 
 NB : Les comptes annuels 2021 ne sont pas arrêtés à ce jour ni certifiés par le Commissaire aux comptes.
 
-##### TRÉSORERIE
-
-<!-- tableau id=p171-t281 pages=171 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p171-t281 pages=171 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -6483,10 +6319,9 @@ France Compétences établit ses comptes annuels selon une comptabilité d’eng
 
 A noter également que le versement de la dotation de 2 Md€ le 15 décembre 2021 a permis à France compétences de renouer avec une trésorerie positive.
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p171-t510 pages=171 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p171-t510 pages=171 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6495,16 +6330,14 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 8 213 | 10 346 | 6 699 409 | 3 434 | 6 721 402 |
 | + | Compte financier * | 8 213 | 9 106 | 10 732 239 | 3 715 | 10 753 273 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 172 -->
 <!-- entete-page: 172 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 Opérateurs PLR 2021 -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p172-t161 pages=172 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -6672,7 +6505,7 @@ La poursuite des orientations gouvernementales sur les axes déjà définis pour
 #### 1.1 – Part de l'activité des services de l'inspection du travail portant sur les priorités nationales de la politique du travail
 
 <!-- tableau id=p178-t384 pages=178 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6720,7 +6553,7 @@ Il importe également de rappeler que les services ont été particulièrement m
 #### 2.1 – Part du temps opérationnel de l'ANACT consacré au plan santé au travail
 
 <!-- tableau id=p179-t570 pages=179 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6743,7 +6576,7 @@ Les données sont extraites de l’outil de gestion analytique du temps Saraweb 
 #### 2.2 – Part des interventions "amiante" des services de l'inspection du travail sur l'ensemble des interventions
 
 <!-- tableau id=p180-t180 pages=180 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6786,7 +6619,7 @@ Le taux de réalisation de l’objectif initial (16 000interventions ramenées 
 #### 3.1 – Part des entreprises et des salariés concernés par une négociation collective dans l'enquête annuelle "dialogue social"
 
 <!-- tableau id=p181-t351 pages=181 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6811,7 +6644,7 @@ Les résultats 2019 et 2020 ont fait l'objet d'une mise à jour marginale par ra
 #### 3.2 – Délai d'extension par l'administration du travail des accords de branche
 
 <!-- tableau id=p181-t684 pages=181 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6853,7 +6686,7 @@ S'agissant de l'indicateur 3.2 « Délai d’extension par l’administration d
 #### 4.1 – Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal
 
 <!-- tableau id=p183-t250 pages=183 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6874,7 +6707,7 @@ Sous-indicateur 2 : Nombre d’interventions sur la LTI ayant conduit à PV par
 #### 4.2 – Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- tableau id=p183-t520 pages=183 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6927,10 +6760,8 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p186-t263 pages=186 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -6949,10 +6780,8 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 | Total des AE consommées |  | 36 969 393 | 113 262 030 | 150 231 424 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p186-t515 pages=186 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -6976,10 +6805,8 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p187-t259 pages=187 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -6992,10 +6819,8 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 | Total des AE consommées 33 044 981 21 373 393 |  |  |  |  | 54 418 374 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p187-t471 pages=187 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -7011,10 +6836,8 @@ S’agissant du sous indicateur 2, (part des interventions ayant donné lieu à 
 <!-- p. 188 -->
 <!-- entete-page: 188 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p188-t222 pages=188 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7030,15 +6853,13 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+4 995 116 |  |  | \+707 412 |  |
 | Total* | 54 418 374 | 154 147 931 | 150 231 424 | 82 757 565 | 89 417 961 | 83 829 576 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p188-t586 pages=188 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7046,10 +6867,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 9 000 000 |  | 7 368 002 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p188-t714 pages=188 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7061,10 +6880,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 189 -->
 <!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Présentation des crédits et des dépenses fiscales Programme n° 111 189 -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p189-t164 pages=189 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7072,10 +6889,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 4 604 884 |  | 7 260 590 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p189-t292 pages=189 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7099,10 +6914,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p190-t406 pages=190-191 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p190-t406 pages=190-191 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -7125,10 +6939,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p192-t258 pages=192 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7146,15 +6958,13 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 | Total des crédits consommés |  | 0 | 150 231 424 | 150 231 424 | 0 | 83 829 576 | 83 829 576 |
 | Crédits ouverts - crédits consommés |  |  | \+3 916 507 | \+3 916 507 |  | \+5 588 385 | \+5 588 385 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 La consommation renseignée pour les autorisations d'engagement (AE) à hauteur 150 231 424  € est majorée de 977 084 € correspondant aux montants des engagements juridiques sur exercices antérieurs clôturés en 2021. La consommation nette du programme 111 est donc de 151 208 508 € en AE.
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p192-t591 pages=192 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7178,10 +6988,8 @@ Au titre de la Loi de finances rectificative n°2021-1549 du 1er décembre 2021,
 
 .
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p193-t428 pages=193 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7225,7 +7033,7 @@ Cependant, suite à la situation exceptionnelle engendrée par la Covid-19, l’
 La mesure d’audience patronale a été réalisée à l’été 2021 et a été suivie, à l’instar de la mesure syndicale, par la publication au dernier trimestre de l’année des arrêtés fixant la liste et le poids des organisations syndicales représentatives dans les branches professionnelles.
 
 <!-- tableau id=p194-t654 pages=194 -->
-Le troisième cycle de mesure de représentativité s’est donc prolongé sur toute l’année 2021.
+- **Titre** : Le troisième cycle de mesure de représentativité s’est donc prolongé sur toute l’année 2021.
 
 | Année de lancement du projet | 2017 |
 | --- | --- |
@@ -7239,7 +7047,7 @@ Le troisième cycle de mesure de représentativité s’est donc prolongé sur t
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p195-t152 pages=195 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2018 et années précédentes › AE | 2018 et années précédentes › CP | 2019 Exécution › AE | 2019 Exécution › CP | 2020 Exécution › AE | 2020 Exécution › CP | 2021 Prévision › AE | 2021 Prévision › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Prévision PAP 2022 › AE | 2022 Prévision PAP 2022 › CP | 2023 et années suivantes › AE | 2023 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7249,7 +7057,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p195-t286 pages=195 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -7299,10 +7107,8 @@ Ces projets génèrent des gains métiers importants. Ils permettent d’optimis
 <!-- p. 197 -->
 <!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Justification au premier euro Programme n° 111 197 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p197-t164 pages=197 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -7312,10 +7118,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 2 116 507 | dont CP consommés en 2021 sur engagements 2021 (P4) | 74 860 651 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p197-t407 pages=197 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7360,10 +7164,8 @@ Le restes à payer avec des paiements prévus en 2022 s'élèvent à 41,58 M€
 
 ### Justification par action
 
-#### ACTION 01 – Santé et sécurité au travail
-
 <!-- tableau id=p199-t213 pages=199 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Santé et sécurité au travail
+- **Titre** : ACTION 01 – Santé et sécurité au travail
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7371,10 +7173,8 @@ ACTION 01 – Santé et sécurité au travail
 | + | Réalisation |  | 24 234 179 | 24 234 179 |  | 24 168 416 | 24 168 416 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p199-t384 pages=199 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7415,10 +7215,8 @@ Les autres dépenses concernent la recherche et l’exploitation des études :
 
 - au titre des transferts aux entreprises en services territoriaux pour 0,17 M€ en AE et en CP.
 
-#### ACTION 02 – Qualité et effectivité du droit
-
 <!-- tableau id=p200-t354 pages=200 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Qualité et effectivité du droit
+- **Titre** : ACTION 02 – Qualité et effectivité du droit
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7426,10 +7224,8 @@ ACTION 02 – Qualité et effectivité du droit
 | + | Réalisation |  | 9 355 201 | 9 355 201 |  | 4 933 840 | 4 933 840 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p200-t515 pages=200 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7466,10 +7262,8 @@ Par ailleurs, les dépenses liées aux interventions des « conseillers du salar
 
 Enfin, la faible consommation du dispositif de prise en charge des frais du défenseur syndical – en lien notamment avec la suspension temporaire de l’activité d’une partie des juridictions - a occasionné la non utilisation des crédits prévus en AE et CP (3,44 M€).
 
-#### ACTION 03 – Dialogue social et démocratie sociale
-
 <!-- tableau id=p201-t698 pages=201 -->
-ACTION 03 – Dialogue social et démocratie sociale
+- **Titre** : ACTION 03 – Dialogue social et démocratie sociale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7480,10 +7274,8 @@ ACTION 03 – Dialogue social et démocratie sociale
 <!-- p. 202 -->
 <!-- entete-page: 202 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Justification au premier euro PLR 2021 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p202-t152 pages=202 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7542,10 +7334,8 @@ Dans le cadre du scrutin TPE de la fin du premier trimestre 2021, comme prévu d
 
 Enfin, s’agissant du soutien aux acteurs du dialogue social au niveau territorial, le montant des dépenses d’intervention s’est élevé à 1,08 M€ en AE et 1,07 M€ en CP.
 
-#### ACTION 04 – Lutte contre le travail illégal
-
 <!-- tableau id=p203-t560 pages=203 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 04 – Lutte contre le travail illégal
+- **Titre** : ACTION 04 – Lutte contre le travail illégal
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7562,10 +7352,8 @@ L'action 04 "Lutte contre le travail illégal" ne porte pas de crédits. C'est c
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p204-t208 pages=204 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7610,10 +7398,8 @@ Ont également été imputées comme subventions pour charges de service public,
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p205-t209 pages=205 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7624,19 +7410,17 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | Prévision 2021 | 0 | 68 | 9 | 3 | 0 | 0 |
 | + | Réalisation 2021 | 0 | 67 | 8 | 2 | 0 | 0 |
 
-* Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p205-t405 pages=205 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
 | Emplois sous plafond 2021 * | 68 | 67 |
 
-* Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
 <!-- tableau id=p205-t481 pages=205 -->
@@ -7716,10 +7500,9 @@ Enfin, en 2021, l’Agence a engagé la production d’un rapport d’analyse de
 <!-- p. 208 -->
 <!-- entete-page: 208 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLR 2021 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p208-t175 pages=208 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p208-t175 pages=208 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7746,10 +7529,9 @@ Par ailleurs, le montant affiché des subventions pour charges de service public
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p209-t204 pages=209 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p209-t204 pages=209 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -7766,13 +7548,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 1 012 | 1 205 |
 | Total : équilibre du CR | 17 532 | 16 315 | Total : équilibre du CR | 17 532 | 16 315 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p209-t489 pages=209 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p209-t489 pages=209 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -7783,7 +7564,7 @@ COMPTE DE RÉSULTAT
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois Augmentation du fonds de roulement | 966 | 1 284 | Total des ressources Diminution du fonds de roulement | 966 | 1 284 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Pour les mêmes motifs que dans le tableau de financement de l’État, le montant affiché de la subvention pour charges de service public du compte de résultat de l’opérateur (9,77 M€) diffère de celui des subventions pour charges de service public figurant au tableau de financement de l’État (9,97 M€). Le montant du conventionnement spécifique de 0,2 M€ réalisé avec l’ANACT pour le financement du dispositif d’appui aux relations sociales (AreSo) a été comptabilisé dans la subvention pour charges de service public versée à l’opérateur, mais a été intégré dans les autres produits du compte de résultat. Il en va de même pour le montant de la convention conclue avec le ministère de l'éducation nationale, de la jeunesse et des sports, pour 0,15 M€.
@@ -7793,20 +7574,18 @@ La baisse des revenus d'activité a été compensée presque entièrement par un
 <!-- p. 210 -->
 <!-- entete-page: 210 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLR 2021 -->
 
-##### TRÉSORERIE
-
-<!-- tableau id=p210-t141 pages=210 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p210-t141 pages=210 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
 | 6 862 | 4 719 | 6 097 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p210-t244 pages=210 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p210-t244 pages=210 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2021 › AE | Budget initial 2021 › CP | Compte financier 2021 * › AE | Compte financier 2021 * › CP |
 | --- | --- | --- | --- | --- |
@@ -7817,10 +7596,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 15 127 | 17 571 | 14 417 | 13 918 |
 | dont contributions employeur au CAS pensions | 112 | 112 | 107 | 107 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p210-t404 pages=210 unite="(en milliers d'euros)" -->
+<!-- tableau id=p210-t404 pages=210 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Recettes globalisées | 16 466 | 13 602 |
@@ -7837,16 +7618,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 1 105 | 316 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 211 -->
 <!-- entete-page: PLR 2021 Amélioration de la qualité de l'emploi et des relations du travail Opérateurs Programme n° 111 211 -->
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p211-t162 pages=211 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p211-t162 pages=211 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7863,13 +7643,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 5 719 | 4 052 | 6 514 | 5 024 | 5 035 | 333 | 304 | 15 127 | 17 571 |
 | + | Compte financier * | 5 591 | 3 688 | 3 443 | 4 848 | 4 592 | 291 | 293 | 14 417 | 13 918 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p211-t423 pages=211 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p211-t423 pages=211 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
@@ -7883,10 +7662,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 1 105 | 316 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p211-t613 pages=211 unite="(en milliers d'euros)" -->
+<!-- tableau id=p211-t613 pages=211 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -7899,16 +7680,14 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 1 105 | 316 |
 | Total des financements | 1 105 | 316 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 212 -->
 <!-- entete-page: 212 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 Opérateurs PLR 2021 -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p212-t161 pages=212 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -8016,7 +7795,7 @@ Ils ont également continué en 2021 à porter la subvention pour charges de ser
 #### 1.1 – Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p216-t321 pages=216 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8047,7 +7826,7 @@ A noter que la méthodologie interministérielle d’élaboration du ratio d’e
 #### 1.2 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p216-t723 pages=216 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8105,7 +7884,7 @@ En conséquence, le taux d’emploi est de 6,6 % en 2021 et est donc supérieur
 #### 2.1 – Ratio d'efficience bureautique
 
 <!-- tableau id=p218-t470 pages=218 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8143,7 +7922,7 @@ Il est précisé que les chiffres ci-dessus tiennent compte de la mise à jour o
 #### 2.2 – Efficience de la fonction achat
 
 <!-- tableau id=p219-t171 pages=219 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8173,7 +7952,7 @@ La conférence des achats de l’État du 19 novembre 2018 a validé de nouvelle
 #### 2.3 – Respect des coûts et délais des grands projets
 
 <!-- tableau id=p219-t542 pages=219 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8240,7 +8019,7 @@ S’agissant des systèmes d’information, le périmètre est défini par la li
 #### 3.1 – Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- tableau id=p221-t256 pages=221 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8278,10 +8057,8 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p222-t263 pages=222 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8319,10 +8096,8 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- p. 223 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 223 -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p223-t164 pages=223 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8362,10 +8137,8 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p224-t189 pages=224 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8386,10 +8159,8 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 | Total des AE consommées 602 878 043 78 993 451 540 1 518 778 |  |  |  |  |  | 683 390 813 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p224-t598 pages=224-225 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8418,10 +8189,8 @@ Enfin, la mise en ligne du nouveau site internet DARES a permis d’atteindre pl
 <!-- p. 225 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 225 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p225-t443 pages=225 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8444,16 +8213,14 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+31 326 232 |  |  | \+41 207 239 |  |
 | Total* | 683 390 813 | 684 795 070 | 667 387 937 | 676 876 725 | 689 139 865 | 660 378 520 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 226 -->
 <!-- entete-page: 226 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p226-t172 pages=226 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2020 | Autorisations d'engagement › Prévues en LFI pour 2021 | Autorisations d'engagement › Ouvertes en 2021 | Crédits de paiement › Ouverts en 2020 | Crédits de paiement › Prévus en LFI pour 2021 | Crédits de paiement › Ouverts en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8464,10 +8231,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p226-t422 pages=226 -->
-ARRÊTÉS DE RATTACHEMENT DE ADP
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE ADP
 
 | Mois designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8477,10 +8242,8 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 | Total |  | 8 012 |  | 8 012 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p226-t577 pages=226 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8497,10 +8260,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 <!-- p. 227 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Présentation des crédits et des dépenses fiscales Programme n° 155 227 -->
 
-##### ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
-
 <!-- tableau id=p227-t136 pages=227 -->
-ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
+- **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8508,10 +8269,8 @@ ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
 | Total | 39 647 |  | 39 647 |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT D'AENE
-
 <!-- tableau id=p227-t264 pages=227 -->
-ARRÊTÉS DE REPORT D'AENE
+- **Titre** : ARRÊTÉS DE REPORT D'AENE
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8519,10 +8278,8 @@ ARRÊTÉS DE REPORT D'AENE
 | Total |  | 2 894 518 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p227-t392 pages=227 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8530,10 +8287,8 @@ ARRÊTÉS DE REPORT DE FDC
 | Total | 1 860 454 | 2 299 822 | 1 860 454 | 10 424 767 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p227-t520 pages=227 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8541,10 +8296,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 2 968 662 |  | 13 024 139 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p227-t648 pages=227 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8556,10 +8309,8 @@ DÉCRETS DE TRANSFERT
 <!-- p. 228 -->
 <!-- entete-page: 228 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p228-t136 pages=228 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8567,10 +8318,8 @@ DÉCRETS DE VIREMENT
 | Total |  | 12 684 605 |  | 7 055 000 |  |  |  |  |
 <!-- /tableau -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p228-t264 pages=228 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8578,10 +8327,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total | 11 806 150 |  | 11 806 150 |  |  | 2 287 079 |  | 2 062 371 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p228-t392 pages=228 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8595,10 +8342,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p229-t258 pages=229 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8632,16 +8377,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 574 356 282 | 93 031 655 | 667 387 937 | 574 356 282 | 86 022 238 | 660 378 520 |
 | Crédits ouverts - crédits consommés |  | \+3 519 076 | \+13 888 057 | \+17 407 133 | \+3 519 076 | \+25 242 269 | \+28 761 345 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
 <!-- p. 230 -->
 <!-- entete-page: 230 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p230-t136 pages=230 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8812,7 +8555,7 @@ En 2021, les quatre fonds de concours suivants ont été abondés en crédits HT
 1-2-00457 - Investissement d'avenir : Transition numérique de l'État et modernisation de l'action publique et participation à des opérations de communication dans les domaines du travail et de l'emploi : ce fonds porte les crédits hors titre 2 destinés au soutien du Programme d’investissement d’avenir (PIA), en matière notamment de communication et de systèmes d’information.
 
 <!-- tableau id=p234-t210 pages=234 -->
-La répartition des ouvertures de crédits en 2021 sur ces fonds est la suivante :
+- **Titre** : La répartition des ouvertures de crédits en 2021 sur ces fonds est la suivante :
 
 | N° et libellé | HT2 |
 | --- | --- |
@@ -8830,7 +8573,7 @@ En 2021, deux attributions de produits ont abondé le programme 155 :
 2-2-00772 - Produits des cessions de biens immobiliers: ces attributions de produits sont principalement constituées des ventes de véhicules par les D(R)(I)EETS (directions (régionales) de l’économie, de l’emploi, du travail et des solidarités).
 
 <!-- tableau id=p234-t502 pages=234 -->
-La répartition des ouvertures de crédits en 2021 sur ces attributions de produit est la suivante :
+- **Titre** : La répartition des ouvertures de crédits en 2021 sur ces attributions de produit est la suivante :
 
 | Attributions de produits | Ouverture AE/CP |
 | --- | --- |
@@ -8839,10 +8582,8 @@ La répartition des ouvertures de crédits en 2021 sur ces attributions de produ
 | Total | 8 012 € |
 <!-- /tableau -->
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p234-t636 pages=234 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8869,10 +8610,9 @@ En fin de gestion 2021, elle a été pour partie annulée (2 287 079€ en AE e
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p235-t350 pages=235 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p235-t350 pages=235 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2020 (1) | Réalisation 2020 (2) | LFI + LFR 2021 (3) | Transferts de gestion 2021 (4) | Réalisation 2021 (5) | Écart à LFI + LFR 2021 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8885,7 +8625,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | \+8,00 | 8 643,00 | 8 201,00 | \+49,00 | 8 215,00 | -35,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p235-t536 pages=235 unite="(en ETPT)" -->
+<!-- tableau id=p235-t536 pages=235 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2021 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2020 sur 2021 | dont impact du schéma d'emplois 2021 sur 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1072 – Emplois fonctionnels | 0,00 | -72,00 | \+25,98 | -8,98 | -1,92 | -7,06 |
@@ -8926,10 +8668,9 @@ La correction technique de 386 ETPT correspond à l’écart entre l’impact e
 
 L’écart au plafond 2021 consolidé (après LFR et transfert en gestion) s’établit à -35 ETPT, soit 0,4  % du plafond autorisé.
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p236-t594 pages=236 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p236-t594 pages=236 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8983,10 +8724,9 @@ Les postes vacants dans la filière administrative à la rentrée 2021 n’ont p
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p237-t669 pages=237 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p237-t669 pages=237 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2021 | dont extension en année pleine du schéma d'emplois 2020 sur 2021 | dont impact du schéma d'emplois 2021 sur 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9001,7 +8741,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 <!-- p. 238 -->
 <!-- entete-page: 238 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
-<!-- tableau id=p238-t140 pages=238 unite="(en ETP)" -->
+<!-- tableau id=p238-t140 pages=238 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois Prévision PAP | ETP au 31/12/2021 Réalisation |
 | --- | --- | --- |
 | Administration centrale | -30,00 | 1 251,00 |
@@ -9018,10 +8760,8 @@ La LFI doit ici être complétée par l'abondement de 397 ETPT obtenu en LFR. I
 
 La comparaison de la réalisation 2021 avec la prévision initiale doit être appréciée avec prudence car, comme indiqué dans le PAP 2021, la prévision est indicative.
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p238-t400 pages=238 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -9037,7 +8777,7 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 <!-- /tableau -->
 
 <!-- tableau id=p238-t618 pages=238 -->
-La LFI doit ici être également complétée par l'abondement de 397 ETPT obtenu en LFR (tableau ci-dessous):
+- **Titre** : La LFI doit ici être également complétée par l'abondement de 397 ETPT obtenu en LFR (tableau ci-dessous):
 
 | Numéro et intitulé de l'action / sous-action | LFI+LFR 2021 ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -9060,10 +8800,8 @@ Les 160 ETPT restants correspondant à la compensation partielle des inadéquati
 
 La répartition par action de cette consommation 2021 est établie sur la base du poids des effectifs affectés à la mise en œuvre de chaque politique publique et aux fonctions soutien tel qu'observé en administration centrale mais aussi en service déconcentre sur la base des résultats de l' « Enquête sur les Affectations Opérationnelles » (EAO) la plus récente, au 1er avril 2021.
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p239-t328 pages=239 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2020-2021 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -9072,10 +8810,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 La consommation des emplois d’apprentis sur le programme 155 s’est élevée à 97 ETPT, en hausse de 9 ETPT par rapport à l’exercice précédent.
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p239-t486 pages=239 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2020 | Prévision LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- |
@@ -9099,10 +8835,9 @@ Les prestations sociales et allocations diverses versées en 2021 s'élèvent à
 <!-- p. 240 -->
 <!-- entete-page: 240 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p240-t149 pages=240 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p240-t149 pages=240 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -9158,10 +8893,8 @@ Les 25,29 M€ inscrits sur la ligne "autre" de ce poste couvrent notamment la
 <!-- p. 241 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 241 -->
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p241-t202 pages=241 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9175,10 +8908,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le coût global correspond au coût moyen par agent, hors catégorie 23, constaté en 2021.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p241-t405 pages=241 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2021 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9194,10 +8925,8 @@ Les dépenses catégorielles exécutées en 2021 se sont déclinées en deux me
 
 - la dernière phase de la requalification des contrôleurs du travail en inspecteurs du travail, dont la mesure, prévue initialement en 2020, a été reportée en 2021 (0,1 M€).
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p241-t692 pages=241 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -9233,10 +8962,8 @@ Elles se décomposent, en CP, autour de cinq postes :
 <!-- p. 243 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 243 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p243-t164 pages=243 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -9246,10 +8973,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 13 245 182 | dont CP consommés en 2021 sur engagements 2021 (P4) | 51 883 631 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p243-t407 pages=243 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9273,10 +8998,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Soutien au plan d'investissement dans les compétences
-
 <!-- tableau id=p244-t213 pages=244 -->
-ACTION 01 – Soutien au plan d'investissement dans les compétences
+- **Titre** : ACTION 01 – Soutien au plan d'investissement dans les compétences
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9288,10 +9011,8 @@ Le programme 155 accompagne depuis 2019 le déploiement du Plan d’investisseme
 
 L’action 01 « Soutien au Plan d’investissement dans les compétences » a été créée en 2021 pour porter les crédits et les dépenses dédiés à cet accompagnement du PIC. Pour mémoire, les crédits correspondants étaient auparavant inscrits en LFI sur plusieurs actions (08, 09, 11 et 12) et exécutés sur l’action n°08. Répartis entre la DARES et la DGEFP, les effectifs de l’action 01 et les crédits de T2 associés contribuent au déploiement du PIC.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p244-t500 pages=244 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9332,10 +9053,8 @@ En LFI 2021, les crédits HT2 du programme 155 dédiés au PIC (10,64 M€ en A
 
 L’exécution 2021 s’élève quant à elle à 14,52 M€ en AE et 15,66 M€ en CP, soit +4,1 M€ en AE et +5 M€ en CP par rapport à la LFI. Cet écart est amplement couvert par des ressources complémentaires intervenues en cours de gestion : un report sur 2021 de crédits issus du fonds de concours « Contribution des partenaires sociaux au PIC » (0,3 M€ en AE et 1,6 M€ en CP), un report de crédits budgétaires (1,6 M€ en AE et 9 M€ en CP), un virement entrant depuis le programme 103 « Accompagnement des mutations économiques et développement de l’emploi » (+5,6 M€ en AE) et un dégel en fin de gestion de la part de réserve de précaution applicable aux crédits PIC (0,5 M€ en AE et CP).
 
-##### 1. Conseil (accompagnement à la modernisation)
-
 <!-- tableau id=p245-t340 pages=245 -->
-\1. Conseil (accompagnement à la modernisation)
+- **Titre** : 1. Conseil (accompagnement à la modernisation)
 
 | PIC : Conseil/modernisation › Titre : | Prévisions 2021 › Titre 3 | Prévisions 2021 › Total | Exécution RAP 2021 › Titre 3 | Exécution RAP 2021 › Total |
 | --- | --- | --- | --- | --- |
@@ -9355,10 +9074,8 @@ En AE, les crédits engagés ont essentiellement concerné :
 
 En CP, la consommation correspond principalement aux restes à payer de 2020 relatifs au « temps 1 » du plan de transformation de l’offre de formation (0,45 M€) et à une mission d’audit et d’expertise réalisée dans le cadre du plan de lutte contre l’illettrisme en Guyane (0,10 M€). Certains projets initiés en 2021 ont également donné lieu à paiement dans l’année. Tel est le cas de la quasi-totalité du montant relatif au temps 2 du plan de transformation de l’offre de formation (0,56 M€) et de l’expérimentation dans le cadre du projet « 100 % inclusion » (0,11 M€).
 
-##### 2. Systèmes d’information
-
 <!-- tableau id=p245-t682 pages=245 -->
-\2. Systèmes d’information
+- **Titre** : 2. Systèmes d’information
 
 | PIC : systèmes d'information › Titre : | Prévisions PAP 2021 › Titre 3 | Prévisions PAP 2021 › Titre 7 | Prévisions PAP 2021 › Total | Exécution RAP 2021 › Titre 3 | Exécution RAP 2021 › Titre 7 | Exécution RAP 2021 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9393,10 +9110,8 @@ Afin de piloter et de coordonner les dispositifs liés au PIC et la relation ave
 
 - développer le système d’information décisionnel relatif aux indicateurs de performance.
 
-##### 3. Dépenses de communication
-
 <!-- tableau id=p246-t482 pages=246 -->
-\3. Dépenses de communication
+- **Titre** : 3. Dépenses de communication
 
 | PIC : Communication › Titre : | Prévisions 2021 › Titre 3 | Prévisions 2021 › Total | Exécution RAP 2021 › Titre 3 | Exécution RAP 2021 › Total |
 | --- | --- | --- | --- | --- |
@@ -9417,10 +9132,8 @@ Diverses actions de communication institutionnelles sur le PIC ont également é
 <!-- p. 247 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 247 -->
 
-##### 4. Dépenses d’évaluation et statistiques
-
 <!-- tableau id=p247-t140 pages=247 -->
-\4. Dépenses d’évaluation et statistiques
+- **Titre** : 4. Dépenses d’évaluation et statistiques
 
 | PIC : Evaluation et statistiques › Titre | Prévisions PAP 2021 › Titre 3 | Prévisions PAP 2021 › Titre 6 | Prévisions PAP 2021 › Total | Exécution RAP 2021 › Titre 3 | Exécution RAP 2021 › Titre 6 | Exécution RAP 2021 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9454,10 +9167,8 @@ Les actions d’évaluation du PIC s’effectuent par le biais d’enquêtes et 
 
 - un APR « Evaluation de programmes et dispositifs » visant l’intégration professionnelle des réfugiés.
 
-#### ACTION 07 – Fonds social européen - Assistance technique
-
 <!-- tableau id=p247-t602 pages=247 -->
-ACTION 07 – Fonds social européen - Assistance technique
+- **Titre** : ACTION 07 – Fonds social européen - Assistance technique
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9470,10 +9181,8 @@ L’action n°07 permet de porter les crédits européens au titre de l’assist
 <!-- p. 248 -->
 <!-- entete-page: 248 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p248-t152 pages=248 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9513,10 +9222,8 @@ Le premier poste des dépenses d’assistance technique correspond en 2021 aux d
 <!-- p. 249 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 249 -->
 
-#### ACTION 08 – Fonctionnement des services
-
 <!-- tableau id=p249-t161 pages=249 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 08 – Fonctionnement des services
+- **Titre** : ACTION 08 – Fonctionnement des services
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9538,10 +9245,8 @@ Les dépenses de fonctionnement de l’administration centrale sont en effet por
 
 Pour mémoire, l’action 01 « Soutien au Plan d’investissement dans les compétences » a été créée en 2021 pour porter les crédits et les dépenses dédiés à cet accompagnement du PIC, alors qu’auparavant les crédits correspondants étaient inscrits en LFI sur plusieurs actions (08, 09, 11 et 12) et exécutés sur l’action n°08.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p249-t542 pages=249 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9596,10 +9301,8 @@ En gestion 2021, aucun nouveau projet n’a finalement été présenté par Expe
 <!-- p. 251 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 251 -->
 
-#### ACTION 09 – Systèmes d'information
-
 <!-- tableau id=p251-t161 pages=251 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 09 – Systèmes d'information
+- **Titre** : ACTION 09 – Systèmes d'information
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9609,10 +9312,8 @@ ACTION 09 – Systèmes d'information
 
 L’action n°09 porte les dépenses liées aux systèmes d’information dans le champ des projets applicatifs des domaines travail, emploi et formation professionnelle (étude, développement, maintenance) et à l’informatique statistique. Ces dépenses ne concernent que l’administration centrale.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p251-t370 pages=251 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9631,10 +9332,8 @@ Hors l’erreur d’imputation signalée, l’intégralité des dépenses de l�
 
 En LFI 2021, l’action 09 était dotée de 20,36 M€ en AE et 15,86 M€ en CP. En gestion 2021, les dépenses exécutées s’élèvent à 29,39 M€ en AE et 23,44 M€ en CP. L’écart (+9,03 M € en AE et +7,58 M€ en CP) constaté entre la dotation initiale et l’exécution s’explique  par un montant de 3,2 M€ en AE et 2 M€ en CP obtenus au titre des reports de crédits 2020 sur 2021, par des décrets de virement en gestion en provenance des programmes 102 «  Accès et retour à l’emploi » et 103 « Accompagnement des mutations économiques et développement de l’emploi » pour des dépenses non prévues, mais également par des abondements en cours de gestion obtenus par redéploiements au sein du programme.
 
-##### 1. L’essentiel de ces dépenses (27,71 M€ en AE et 21,42 M€ en CP) est exécuté par la Direction du numérique (DNUM) :
-
 <!-- tableau id=p251-t744 pages=251-252 -->
-\1. L’essentiel de ces dépenses (27,71 M€ en AE et 21,42 M€ en CP) est exécuté par la Direction du numérique (DNUM) :
+- **Titre** : 1. L’essentiel de ces dépenses (27,71 M€ en AE et 21,42 M€ en CP) est exécuté par la Direction du numérique (DNUM) :
 
 | Poste des dépenses | AE | CP |
 | --- | --- | --- |
@@ -9692,10 +9391,8 @@ Aucune dépense d’investissement n’est constatée en 2021 sur l’action n°
 
 Aucune dépense d’intervention n’est constatée en 2021 sur l’action n° 9.
 
-#### ACTION 11 – Communication
-
 <!-- tableau id=p253-t375 pages=253 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 11 – Communication
+- **Titre** : ACTION 11 – Communication
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9705,10 +9402,8 @@ ACTION 11 – Communication
 
 L’action n° 11 couvre les dépenses de communication se rapportant aux champs du travail, de l’emploi, de la formation professionnelle et du dialogue social.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p253-t572 pages=253 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9729,7 +9424,7 @@ Elles ont permis de financer des opérations menées, d’une part, par la Dél�
 <!-- entete-page: 254 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p254-t152 pages=254 -->
-Les dépenses de communication effectuées en administration centrale par la DICOM se sont élevées en 2021 à 6,43 M€ et 5,12 M€ en CP, décomposées de la manière suivante
+- **Titre** : Les dépenses de communication effectuées en administration centrale par la DICOM se sont élevées en 2021 à 6,43 M€ et 5,12 M€ en CP, décomposées de la manière suivante
 
 | Catégorie | Autorisations d'engagement | Crédits de Paiement |
 | --- | --- | --- |
@@ -9764,10 +9459,8 @@ Les dépenses effectuées par les services déconcentrés en 2021 se sont élev�
 
 Les dépenses d’intervention réalisées sur l’action n°11 s’élèvent, en 2021, à 30 000€ en AE et CP. Il s’agit d’une subvention versée à l’association EUROFRANCE pour contribuer au financement d’un concours pédagogique, intitulé « Je filme ma formation », qui vise à valoriser les formations, leurs débouchés et les établissements de la filière vidéo.
 
-#### ACTION 12 – Etudes, statistiques évaluation et recherche
-
 <!-- tableau id=p255-t281 pages=255 -->
-ACTION 12 – Etudes, statistiques évaluation et recherche
+- **Titre** : ACTION 12 – Etudes, statistiques évaluation et recherche
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9779,10 +9472,8 @@ L’action n°12 regroupe les dépenses de production de statistiques, études e
 
 L’écart constaté entre la prévision et l’exécution s’explique principalement par le redéploiement en gestion, par la DARES, d’une partie de ses crédits vers l’action 9 « Systèmes d’information » pour couvrir des besoins en matière d’investissement pour des systèmes d’information, et par de moindres dépenses liées à la crise sanitaire (annulation ou report d’enquêtes et d’études).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p255-t566 pages=255 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9804,7 +9495,7 @@ Les dépenses de fonctionnement effectuées sur l’action n°12 s’élèvent �
 ##### Les dépenses de fonctionnement hors SCSP : 2,24 M€ en AE 2,52 M€ en CP
 
 <!-- tableau id=p256-t172 pages=256 -->
-Ces crédits financent les coûts des opérations menées, d’une part par la DARES et, d’autre part, par les SESE des D(R)(I)EETS.
+- **Titre** : Ces crédits financent les coûts des opérations menées, d’une part par la DARES et, d’autre part, par les SESE des D(R)(I)EETS.
 
 | En M€ | Consommation AE | Consommation CP |
 | --- | --- | --- |
@@ -9838,10 +9529,8 @@ Les dépenses de fonctionnement exécutées en 2021 par les DR(I)EETS se sont é
 <!-- p. 257 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Justification au premier euro Programme n° 155 257 -->
 
-##### Les subventions pour charges de service public : 1,25 M€ en AE et 1,36 M€ en CP
-
 <!-- tableau id=p257-t146 pages=257 -->
-Les subventions pour charges de service public : 1,25 M€ en AE et 1,36 M€ en CP
+- **Titre** : Les subventions pour charges de service public : 1,25 M€ en AE et 1,36 M€ en CP
 
 | Subventions | Consommation en AE | Consommation en CP |
 | --- | --- | --- |
@@ -9862,10 +9551,8 @@ En 2021, les dépenses d’intervention de la DARES se sont élevées à 563 752
 
 Dans ce cadre, la DARES a notamment participé au financement de la Chaire de sécurisation des parcours professionnels à la Fondation du risque et à la création de la Chaire de recherche Travail à l’Ecole économique de Paris. Elle a également versé à l’OCDE la contribution obligatoire de la France à l’enquête PIAAC.
 
-#### ACTION 13 – Politique des ressources humaines
-
 <!-- tableau id=p257-t636 pages=257 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 13 – Politique des ressources humaines
+- **Titre** : ACTION 13 – Politique des ressources humaines
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9888,10 +9575,8 @@ L’action n° 13 regroupe les dépenses de personnel hors masse salariale suiva
 
 - la subvention pour charges de service public (SCSP) versée à l’Institut national du travail, de l’emploi, et de la formation professionnelle (INTEFP).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p258-t248 pages=258 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9914,7 +9599,7 @@ Les dépenses de fonctionnement effectuées sur l’action n° 13 s’élèvent 
 - Les dépenses de fonctionnement hors SCSP : 12,94 M€ en AE et 11,78 M€ en CP
 
 <!-- tableau id=p258-t566 pages=258 -->
-•  Les dépenses de fonctionnement hors SCSP : 12,94 M€ en AE et 11,78 M€ en CP
+- **Titre** : •  Les dépenses de fonctionnement hors SCSP : 12,94 M€ en AE et 11,78 M€ en CP
 
 | Postes de dépenses (en M€) | AE | CP |
 | --- | --- | --- |
@@ -9954,10 +9639,8 @@ En 2021, cette SCSP s’est élevée à 13 706 800€ en AE et en CP.
 
 Opérateur de l’État, l’INTEFP est en charge de la formation initiale des inspecteurs du travail et de la formation continue des agents rémunérés sur le programme 155 et affectés dans les D(R)(I)EETS.
 
-#### ACTION 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi
-
 <!-- tableau id=p259-t665 pages=259 -->
-ACTION 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi
+- **Titre** : ACTION 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9970,10 +9653,8 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 <!-- p. 260 -->
 <!-- entete-page: 260 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p260-t175 pages=260 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9986,10 +9667,8 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 
 #### ACTION
 
-#### 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi
-
 <!-- tableau id=p260-t410 pages=260 -->
-15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi
+- **Titre** : 15 – Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9999,10 +9678,8 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 
 Constitués d’une partie des effectifs de la DGEFP et d’une partie des effectifs des services déconcentrés, les effectifs de l’action 15 contribuent aux politiques publiques visant à prévenir et à prévoir l’impact des restructurations économiques. Leur nombre s’élève à 1 217 ETPT annuels, soit 14,8 % des emplois consommes en 2021.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p260-t635 pages=260 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -10018,10 +9695,8 @@ Constitués d’une partie des effectifs de la DGEFP et d’une partie des effec
 
 #### ACTION
 
-#### 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
-
 <!-- tableau id=p261-t174 pages=261 -->
-16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
+- **Titre** : 16 – Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10031,10 +9706,8 @@ Constitués d’une partie des effectifs de la DGEFP et d’une partie des effec
 
 Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’action de l’État en matière de santé et de sécurité au travail, d’amélioration de la qualité et de l’effectivité du droit, de développement du dialogue social et de démocratie sociale, ainsi que de lutte contre le travail illégal. Ils regroupent les effectifs de la direction générale du travail (DGT) et des agents des services déconcentrés, notamment les agents de l’inspection du travail affectés dans les unités de contrôle. Leur nombre s’élève à 4 603 ETPT annuels, soit 56,0 % des emplois consommés en 2021.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p261-t405 pages=261 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -10045,10 +9718,8 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 | Total | 322 567 584 | 327 473 931 | 322 567 584 | 327 473 931 |
 <!-- /tableau -->
 
-#### ACTION 17 – Personnels de statistiques, études et recherche
-
 <!-- tableau id=p261-t627 pages=261 -->
-ACTION 17 – Personnels de statistiques, études et recherche
+- **Titre** : ACTION 17 – Personnels de statistiques, études et recherche
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10061,10 +9732,8 @@ Les effectifs de l’action 17 participent, en administration centrale (directio
 <!-- p. 262 -->
 <!-- entete-page: 262 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p262-t172 pages=262 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -10075,10 +9744,8 @@ Les effectifs de l’action 17 participent, en administration centrale (directio
 | Total | 19 873 589 | 19 564 933 | 19 873 589 | 19 564 933 |
 <!-- /tableau -->
 
-#### ACTION 18 – Personnels transversaux et de soutien
-
 <!-- tableau id=p262-t394 pages=262 -->
-ACTION 18 – Personnels transversaux et de soutien
+- **Titre** : ACTION 18 – Personnels transversaux et de soutien
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10088,10 +9755,8 @@ ACTION 18 – Personnels transversaux et de soutien
 
 Constitués des agents chargés des fonctions d’État-major et de soutien des cabinets ministériels, des agents des directions supports du secrétariat général des ministères chargés des affaires sociales et des agents de l’administration centrale et des services déconcentrés exerçant des fonctions analogues, les effectifs de l’action 18 s’élèvent à 1 040 ETPT annuels, soit 12,7 % des emplois consommés en 2021.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p262-t605 pages=262 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -10107,10 +9772,8 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p263-t208 pages=263 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10136,10 +9799,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p263-t641 pages=263 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10150,16 +9811,14 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | Prévision 2021 | 3 | 86 | 10 | 5 | 0 | 0 |
 | + | Réalisation 2021 | 2 | 86 | 16 | 4 | 0 | 0 |
 
-* Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
 <!-- p. 264 -->
 <!-- entete-page: 264 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Justification au premier euro PLR 2021 -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p264-t168 pages=264 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -10208,10 +9867,9 @@ D’ailleurs, le projet d’établissement de l’INTEFP pour les années 2021 �
 <!-- p. 266 -->
 <!-- entete-page: 266 Conception, gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 Opérateurs PLR 2021 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p266-t149 pages=266 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p266-t149 pages=266 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10240,10 +9898,9 @@ Enfin, la recette de 78 000 € issue du programme 148 « Fonction publique 
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p267-t204 pages=267 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p267-t204 pages=267 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -10260,13 +9917,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 2 501 | Résultat : perte | 2 147 |  |
 | Total : équilibre du CR | 17 848 | 16 215 | Total : équilibre du CR | 17 848 | 16 215 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p267-t489 pages=267 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p267-t489 pages=267 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -10278,15 +9934,14 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 1 214 | 990 | Total des ressources |  | 3 662 |
 | Augmentation du fonds de roulement |  | 2 673 | Diminution du fonds de roulement | 1 214 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 L'écart des dépenses entre le BI 2021 et le compte financier s'explique notamment par la poursuite de la crise sanitaire. Elle a eu des effets sur l'activité de formation qui s’est révélée moins soutenue que prévu initialement et qui a surtout perduré majoritairement à distance, induisant de moindres coûts de fonctionnement pour l’établissement.
 
-##### TRÉSORERIE
-
-<!-- tableau id=p267-t754 pages=267 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p267-t754 pages=267 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -10298,10 +9953,9 @@ TRÉSORERIE
 
 Le niveau élevé de trésorerie en fin d'exercice 2021 s'explique par la baisse des dépenses de l'établissement, en raison notamment du développement des formations à distance. Cette situation temporairement favorable  permettra à l’INTEFP d’absorber sur les exercices à venir au moins une partie des surcoûts qui seront engendrés par l’augmentation des promotions d’élèves en formation statutaire (entre 2022 et 2024 augmentation de +194 % des promotions d’inspecteurs élèves du travail et de +117 % des promotions d’inspecteurs du travail stagiaires) et d’une façon plus globale aux promotions accueillies pour des formations «longues» à l’INTEFP (+130  % entre 2022 et 2024 pour les “prépa talents” par exemple). Par ailleurs, l’établissement doit poursuivre sa politique d’investissement pour parachever la transformation numérique de son offre de formation.
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p268-t275 pages=268 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p268-t275 pages=268 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2021 › AE | Budget initial 2021 › CP | Compte financier 2021 * › AE | Compte financier 2021 * › CP |
 | --- | --- | --- | --- | --- |
@@ -10312,10 +9966,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 16 974 | 17 529 | 13 907 | 13 239 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 1 585 | 1 585 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p268-t435 pages=268 unite="(en milliers d'euros)" -->
+<!-- tableau id=p268-t435 pages=268 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Recettes globalisées | 14 156 | 14 078 |
@@ -10332,13 +9988,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 2 049 |
 | Solde budgétaire (déficit) (D2 = B – C) | 2 440 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p268-t699 pages=268 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p268-t699 pages=268 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10347,16 +10002,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 8 620 | 7 392 | 8 044 | 0 | 0 | 962 | 865 | 16 974 | 17 529 |
 | + | Compte financier * | 7 571 | 5 189 | 4 913 | 0 | 0 | 1 147 | 755 | 13 907 | 13 239 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 269 -->
 <!-- entete-page: PLR 2021 Conception, gestion et évaluation des politiques de l'emploi et du travail Opérateurs Programme n° 155 269 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p269-t164 pages=269 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p269-t164 pages=269 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
@@ -10370,10 +10024,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 2 179 |
 | Total des besoins | 2 440 | 2 051 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p269-t355 pages=269 unite="(en milliers d'euros)" -->
+<!-- tableau id=p269-t355 pages=269 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 2 049 |
@@ -10386,15 +10042,13 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 1 549 | 0 |
 | Total des financements | 2 440 | 2 051 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le compte financier fait apparaître un excédent budgétaire  important, lié à la particularité de l’année 2021 pendant laquelle la crise sanitaire qui s’est poursuivie a ralenti l’activité de formation en présentiel de l’établissement ainsi que ses opérations d’investissement, notamment immobilier.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p269-t630 pages=269 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |

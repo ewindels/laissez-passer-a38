@@ -286,10 +286,8 @@ Aucun crédit n’est budgété en PLF 2022 sur le programme « Prise en charge
 
 Le financement sera mis en œuvre par un report des crédits non utilisés de l’année 2021.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p014-t631 pages=14 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -319,7 +317,7 @@ La mise en place du dispositif exceptionnel d'activité partielle a été très 
 ### INDICATEUR 1.1 – Délai moyen entre la demande d’allocation et son versement à l’employeur
 
 <!-- tableau id=p015-t384 pages=15 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,7 +339,7 @@ La prise en charge à 100 % jusqu'à 4,5 SMIC doit permettre un large recours d
 ### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle
 
 <!-- tableau id=p015-t724 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -360,7 +358,7 @@ La donnée est produite par le système d'information de l'ASP. Elle fait ensuit
 ### INDICATEUR 2.2 – Nombre de salariés concernés par l’activité partielle
 
 <!-- tableau id=p016-t226 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -378,7 +376,7 @@ La donnée est produite par le système d'information de l'ASP. Elle fait ensuit
 ### INDICATEUR 2.3 – Nombre d’heures chômées financées par l’activité partielle
 
 <!-- tableau id=p016-t416 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -401,10 +399,8 @@ La donnée est produite par le système d'information de l'ASP. Elle fait ensuit
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p017-t262 pages=17 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -414,10 +410,8 @@ La donnée est produite par le système d'information de l'ASP. Elle fait ensuit
 | Total | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t403 pages=17 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -429,20 +423,16 @@ La donnée est produite par le système d'information de l'ASP. Elle fait ensuit
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p017-t622 pages=17 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t721 pages=17 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
@@ -456,10 +446,8 @@ La donnée est produite par le système d'information de l'ASP. Elle fait ensuit
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p018-t286 pages=18 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -478,20 +466,16 @@ Aucun crédit n'est prévu en 2022. Les éventuels restes à payer observés en 
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p019-t287 pages=19 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 4 700 000 000 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 4 700 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p019-t403 pages=19 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -503,10 +487,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 0 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p019-t642 pages=19 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -522,10 +504,8 @@ L'indemnité d'activité partielle versée aux entreprises étant en AE=CP, tous
 
 ### ACTION %
 
-### 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements
-
 <!-- tableau id=p020-t242 pages=20 -->
-01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements
+- **Titre** : 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -537,10 +517,8 @@ Aucun crédit n'est prévu en 2022 sur l'action n°01. Les éventuels restes à 
 
 ### ACTION %
 
-### 02 – Indemnisation des congés payés
-
 <!-- tableau id=p020-t457 pages=20 -->
-02 – Indemnisation des congés payés
+- **Titre** : 02 – Indemnisation des congés payés
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -552,10 +530,8 @@ Aucun crédit n'est prévu en 2022 sur l'action n°02.
 
 ### ACTION %
 
-### 03 – Prime exceptionnelle permittents
-
 <!-- tableau id=p020-t660 pages=20 -->
-03 – Prime exceptionnelle permittents
+- **Titre** : 03 – Prime exceptionnelle permittents
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -631,10 +607,8 @@ L’aide financière accordée au titre du fonds de solidarité a pu s’ajouter
 
 Enfin, l’extinction du fonds de solidarité à compter du 30 septembre 2021 explique l’absence d’ouverture de crédits en PLF 2022.
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p023-t658 pages=23 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -658,7 +632,7 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p024-t306 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,7 +655,7 @@ L’indicateur est devenu sans objet dans la mesure où l’indicateur porte sur
 ### INDICATEUR 1.2 – Délai entre l’ouverture des crédits en loi de finances et l’adoption des textes réglementaires
 
 <!-- tableau id=p024-t595 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,7 +680,7 @@ La mission « Plan d’urgence face à la crise sanitaire » a été créée p
 ### INDICATEUR 1.3 – Délai entre l’adoption des textes réglementaires et le premier versement effectué à une entreprise
 
 <!-- tableau id=p025-t220 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -732,7 +706,7 @@ Le premier texte réglementaire publié pour la mise en œuvre du fonds de solid
 ### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une aide du fonds de solidarité
 
 <!-- tableau id=p025-t606 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,7 +731,7 @@ Au 31/08/2021, le nombre total d’entreprises ayant bénéficié du fonds de so
 ### INDICATEUR 2.2 – Nombre d’entreprises ayant bénéficié à tort d’une aide du fonds de solidarité
 
 <!-- tableau id=p026-t260 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -779,7 +753,7 @@ Ces opérations se poursuivent et s’étaleront sur quelques années, ilest à 
 ### INDICATEUR 2.3 – Durée du soutien apporté par le fonds de solidarité
 
 <!-- tableau id=p026-t577 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -801,10 +775,8 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p027-t262 pages=27 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -812,10 +784,8 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 | Total | 0 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t376 pages=27 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -825,10 +795,8 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p027-t568 pages=27 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -836,10 +804,8 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 | Total | 5 600 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t681 pages=27 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -850,10 +816,8 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 <!-- p. 28 -->
 <!-- entete-page: 28 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p028-t226 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -869,10 +833,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p029-t286 pages=29 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -887,10 +849,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p030-t290 pages=30 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
@@ -916,10 +876,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION %
 
-### 01 – Soutenir les entreprises éligibles au fonds de solidarité
-
 <!-- tableau id=p031-t242 pages=31 -->
-01 – Soutenir les entreprises éligibles au fonds de solidarité
+- **Titre** : 01 – Soutenir les entreprises éligibles au fonds de solidarité
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1025,7 +983,7 @@ INDICATEUR 2.2 Maitrise de l'endettement des entreprises bénéficiaires d'une o
 ### INDICATEUR 1.1 – Plus-values réalisées lors de la cession des titres acquis grâce à l'abondement du Compte d'affectation spéciale "Participations financières de l'État"
 
 <!-- tableau id=p036-t330 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,7 +1029,7 @@ Lorsque le Programme 358 sera supprimé, le suivi de cet indicateur pourra être
 ### INDICATEUR 1.2 – Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis.
 
 <!-- tableau id=p037-t186 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1095,7 +1053,7 @@ Cependant, la période de temps avant tout réinvestissement pourrait être long
 ### INDICATEUR 2.1 – Nombre d'entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État.
 
 <!-- tableau id=p037-t532 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,7 +1080,7 @@ Au-delà de l’indicateur lui-même, pourront être précisés :
 ### INDICATEUR 2.2 – Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres)
 
 <!-- tableau id=p038-t187 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1255,10 +1213,8 @@ Au 30 juin 2021, l’indicateur dette nette sur capitaux propres est donc de 3,0
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p041-t262 pages=41 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -1266,10 +1222,8 @@ Au 30 juin 2021, l’indicateur dette nette sur capitaux propres est donc de 3,0
 | Total | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p041-t384 pages=41 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -1279,20 +1233,16 @@ Au 30 juin 2021, l’indicateur dette nette sur capitaux propres est donc de 3,0
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p041-t584 pages=41 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p041-t683 pages=41 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
@@ -1306,10 +1256,8 @@ Au 30 juin 2021, l’indicateur dette nette sur capitaux propres est donc de 3,0
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p042-t286 pages=42 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1324,20 +1272,16 @@ Au 30 juin 2021, l’indicateur dette nette sur capitaux propres est donc de 3,0
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p043-t287 pages=43 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 11 696 000 000 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 11 696 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p043-t403 pages=43 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,10 +1293,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 0 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p043-t638 pages=43 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1366,10 +1308,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION %
 
-### 01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire
-
 <!-- tableau id=p044-t254 pages=44 -->
-01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire
+- **Titre** : 01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1449,7 +1389,7 @@ Des indicateurs de performance ont été instaurés afin de suivre l’accès de
 ### INDICATEUR 1.1 – Montant mensuel d'aide au paiement des cotisations et contributions sociales rapporté au total des cotisations et contributions dues aux URSSAF pour les entreprises bénéficiaires
 
 <!-- tableau id=p048-t314 pages=48 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1484,7 +1424,7 @@ Toutefois, les dispositifs LFR 3 et LFSS 2021 étant applicables uniquement sur 
 ### INDICATEUR 2.1 – Nombre d'entreprises et de travailleurs indépendants ayant bénéficié de l'exonération de cotisations et contributions sociales
 
 <!-- tableau id=p049-t312 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1508,7 +1448,7 @@ Le nombre de travailleurs indépendants ayant bénéficié de la réduction est 
 ### INDICATEUR 2.2 – Niveau moyen de l'exonération de cotisations et contributions sociales
 
 <!-- tableau id=p049-t735 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1539,7 +1479,7 @@ De même que pour l’aide au paiement, le ratio sur 2020 a évolué depuis la p
 ### INDICATEUR 2.3 – Nombre d'entreprises ayant bénéficié de l'aide au paiement de cotisations et contributions sociales
 
 <!-- tableau id=p050-t549 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1562,7 +1502,7 @@ Les employeurs étant éligibles à la fois au dispositif d’exonération et au
 ### INDICATEUR 2.4 – Niveau moyen de l'aide au paiement de cotisations et contributions sociales
 
 <!-- tableau id=p051-t158 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2021 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1588,10 +1528,8 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p052-t262 pages=52 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -1599,10 +1537,8 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 | Total | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t376 pages=52 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -1612,20 +1548,16 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p052-t568 pages=52 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t667 pages=52 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
@@ -1639,10 +1571,8 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p053-t286 pages=53 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1657,10 +1587,8 @@ Le niveau moyen de l’aide au paiement pour les employeurs sur l’ensemble des
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p054-t290 pages=54 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
@@ -1686,10 +1614,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION %
 
-### 01 – Soutenir les entreprises dans leur reprise d'activité
-
 <!-- tableau id=p055-t242 pages=55 -->
-01 – Soutenir les entreprises dans leur reprise d'activité
+- **Titre** : 01 – Soutenir les entreprises dans leur reprise d'activité
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1760,10 +1686,8 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p059-t262 pages=59 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -1772,10 +1696,8 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 | Total | 200 000 000 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t389 pages=59 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -1789,10 +1711,8 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p060-t263 pages=60 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -1800,11 +1720,9 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 | 02 – Autres matériels | 30 000 000 | 0 |
 | Total | 430 000 000 | 0 |
 <!-- /tableau -->
-
-### 2021 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p060-t390 pages=60 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -1813,10 +1731,8 @@ La gestion des sorties de masques du stock stratégique à fin de distribution a
 | Total | 430 000 000 | 0 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t588 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1832,10 +1748,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p061-t286 pages=61 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1851,10 +1765,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p062-t290 pages=62 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1880,10 +1792,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 100,0 %
 
-### 01 – Masques
-
 <!-- tableau id=p063-t242 pages=63 -->
-01 – Masques
+- **Titre** : 01 – Masques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1893,10 +1803,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Compte tenu d’une constitution d’un stock stratégique à 120 millions de masques fin 2021, le besoin maximal pour 2022 est à ce stade estimé à 132 millions de masques (soit le flux 2021), valorisé à 162  M€ sur la base d’un coût moyen unitaire estimé à 1€ 23 TTC en 2021. Ce besoin, s’il se matérialise, pourra donc être couvert par cette provision de 200 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t431 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1907,10 +1815,8 @@ Compte tenu d’une constitution d’un stock stratégique à 120 millions de ma
 
 ### ACTION 0,0 %
 
-### 02 – Autres matériels
-
 <!-- tableau id=p063-t596 pages=63 -->
-02 – Autres matériels
+- **Titre** : 02 – Autres matériels
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |

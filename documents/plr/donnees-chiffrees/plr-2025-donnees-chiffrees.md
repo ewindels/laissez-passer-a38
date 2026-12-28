@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# Annexe1-Etat_AE-2025
-
 <!-- tableau id=p001-t001 feuille=Annexe1-Etat_AE-2025 plage=A1:N176 -->
-Annexe1-Etat_AE-2025
+- **Titre** : Annexe1-Etat_AE-2025
 
 | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_AE_Ouvertes | AE_Consommees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -205,10 +203,8 @@ Annexe1-Etat_AE-2025
 | Travail, emploi et administration des ministères sociaux | Soutien des ministères sociaux - 155 | Autres titres - Autres dépenses | 851833811 | -13043896 | 11249382,67 | -2627627 | 24729529,86 | 0 | 872141200,53 | 785430025,44 | 0 | 72891326,85 | 13819848,24 |
 <!-- /tableau -->
 
-# Annexe1-Etat_AE_CP-2025
-
 <!-- tableau id=p002-t001 feuille=Annexe1-Etat_AE_CP-2025 plage=A1:E34 -->
-Annexe1-Etat_AE_CP-2025
+- **Titre** : Annexe1-Etat_AE_CP-2025
 
 | Mission | AE_Ouvertes | AE_Consommees | CP_Ouverts | CP_Consommes |
 | --- | --- | --- | --- | --- |
@@ -247,10 +243,8 @@ Annexe1-Etat_AE_CP-2025
 | Travail, emploi et administration des ministères sociaux | 21022610513,42 | 19650204168,26 | 20605667527,7 | 20451931260,8 |
 <!-- /tableau -->
 
-# Annexe1-Etat_CP-2025
-
 <!-- tableau id=p003-t001 feuille=Annexe1-Etat_CP-2025 plage=A1:N178 -->
-Annexe1-Etat_CP-2025
+- **Titre** : Annexe1-Etat_CP-2025
 
 | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_CP_Ouverts | Depenses_constatees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,10 +427,8 @@ Annexe1-Etat_CP-2025
 | Travail, emploi et administration des ministères sociaux | Soutien des ministères sociaux - 155 | Autres titres - Autres dépenses | 933605582 | -27424942 | 30513938 | -5762627 | 24729529,86 | 0 | 955661480,86 | 922316299,25 | 0 | 6170053,61 | 27175128 |
 <!-- /tableau -->
 
-# Annexe1-Etat_FDC_ADP-2025
-
 <!-- tableau id=p004-t001 feuille=Annexe1-Etat_FDC_ADP-2025 plage=A1:G99 -->
-Annexe1-Etat_FDC_ADP-2025
+- **Titre** : Annexe1-Etat_FDC_ADP-2025
 
 | Mission | Programme | Titre | AE_Previson | AE_Credits_rattaches | CP_Previson | CP_Credits_rattaches |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -540,10 +532,8 @@ Annexe1-Etat_FDC_ADP-2025
 | Travail, emploi et administration des ministères sociaux | Soutien des ministères sociaux - 155 | Autres titres | 12200000 | 24729529,86 | 12200000 | 24729529,86 |
 <!-- /tableau -->
 
-# Annexe1-Etat_Recettes 2025
-
 <!-- tableau id=p005-t001 feuille="Annexe1-Etat_Recettes 2025" plage=A1:E480 -->
-Annexe1-Etat_Recettes 2025
+- **Titre** : Annexe1-Etat_Recettes 2025
 
 | Categorie | Section | Ligne_de_prevision | Ligne_d'execution | Total_des_recouvrements |
 | --- | --- | --- | --- | --- |
@@ -1028,10 +1018,8 @@ Annexe1-Etat_Recettes 2025
 | › Fonds de concours et attributions de produits | 55 - Fonds de concours - Coopération internationale | 5500 - Fonds de concours - Coopération internationale | 550070 - Fonds de concours - Coopération internationale - Défense | 638040834,44 |
 <!-- /tableau -->
 
-# Annexe1-Etat_Titre_Cat-2025
-
 <!-- tableau id=p006-t001 feuille=Annexe1-Etat_Titre_Cat-2025 plage=A1:E856 -->
-Annexe1-Etat_Titre_Cat-2025
+- **Titre** : Annexe1-Etat_Titre_Cat-2025
 
 | Mission | Programme | Titre | Categorie | Depenses |
 | --- | --- | --- | --- | --- |
@@ -1892,10 +1880,8 @@ Annexe1-Etat_Titre_Cat-2025
 | Travail, emploi et administration des ministères sociaux | Soutien des ministères sociaux - 155 | Titre 6 | 64 | 9088646,79 |
 <!-- /tableau -->
 
-# Annexe2-Dec_Auto-2025
-
 <!-- tableau id=p007-t001 feuille=Annexe2-Dec_Auto-2025 plage=A1:H13 -->
-Annexe2-Dec_Auto-2025
+- **Titre** : Annexe2-Dec_Auto-2025
 
 | Categorie | Compte | Auto._Initiales | Auto._Complementaires | Total_autorisations | Depenses_constatees | Ouvertures_en_LR | Annulations_en_LR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1913,10 +1899,8 @@ Annexe2-Dec_Auto-2025
 | Comptes d’opérations monétaires | Pertes et bénéfices de change | 175000000 | 0 | 175000000 | 36189699,11 | 0 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_AE-2025
-
 <!-- tableau id=p008-t001 feuille=Annexe2-Etat_AE-2025 plage=A1:O37 -->
-Annexe2-Etat_AE-2025
+- **Titre** : Annexe2-Etat_AE-2025
 
 | Categorie | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_AE_Ouvertes | AE_Consommees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1958,10 +1942,8 @@ Annexe2-Etat_AE-2025
 | Comptes de concours financiers | Prêts et avances à divers services de l'État ou organismes gérant des services publics | Prêts et avances à des services de l'État - 824 | Autres titres - Autres dépenses | 73164171 | -73164171 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_Comptable-2025
-
 <!-- tableau id=p009-t001 feuille=Annexe2-Etat_Comptable-2025 plage=A1:J25 -->
-Annexe2-Etat_Comptable-2025
+- **Titre** : Annexe2-Etat_Comptable-2025
 
 | Categorie | Mission | BE_Debit | BE_Credit | OP_Depenses | OP_Recettes | APU_Pertes | APU_Profits | BS_Debit | BS_Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1991,10 +1973,8 @@ Annexe2-Etat_Comptable-2025
 | 0 | Pertes et bénéfices de change | 141111720,71 | 0 | 36189699,11 | 13419662,47 | 0 | 0 | 163881757,35 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_CP-2025
-
 <!-- tableau id=p010-t001 feuille=Annexe2-Etat_CP-2025 plage=A1:O38 -->
-Annexe2-Etat_CP-2025
+- **Titre** : Annexe2-Etat_CP-2025
 
 | Categorie | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_CP_Ouverts | Depenses_constatees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2037,10 +2017,8 @@ Annexe2-Etat_CP-2025
 | Comptes de concours financiers | Prêts et avances à divers services de l'État ou organismes gérant des services publics | Prêts et avances à des services de l'État - 824 | Autres titres - Autres dépenses | 73164171 | -73164171 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_Recouvt-2025
-
 <!-- tableau id=p011-t001 feuille=Annexe2-Etat_Recouvt-2025 plage=A1:G488 -->
-Annexe2-Etat_Recouvt-2025
+- **Titre** : Annexe2-Etat_Recouvt-2025
 
 | Categorie | Compte | Section | Ligne_de_prevision | Ligne_d'execution | Total_des_evaluations | Recouvrements_effectues |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2533,10 +2511,8 @@ Annexe2-Etat_Recouvt-2025
 | Compte d'opérations monétaires | Pertes et bénéfices de change | Pertes et bénéfices de change - 953 | Recettes - 95310 | Gains de change sur opérations financières et de trésorerie - 953101 | 0 | 12538143,35 |
 <!-- /tableau -->
 
-# AnnexeSec-Fonc-2025
-
 <!-- tableau id=p012-t001 feuille=AnnexeSec-Fonc-2025 plage=A1:D19 -->
-AnnexeSec-Fonc-2025
+- **Titre** : AnnexeSec-Fonc-2025
 
 | Rubrique | Categorie_de_depense_ou_de_recette | Libelle_depense_ou_recette | Montant |
 | --- | --- | --- | --- |
@@ -2560,10 +2536,8 @@ AnnexeSec-Fonc-2025
 | Recettes 2025 | Déficit de la section de fonctionnement | Déficit de la section de fonctionnement | 90628817074,23 |
 <!-- /tableau -->
 
-# AnnexeSec-Invest-2025
-
 <!-- tableau id=p013-t001 feuille=AnnexeSec-Invest-2025 plage=A1:D10 -->
-AnnexeSec-Invest-2025
+- **Titre** : AnnexeSec-Invest-2025
 
 | Rubrique | Categorie_de_depense_ou_de_recette | Libelle_depense_ou_recette | Montant_de_l'exercice |
 | --- | --- | --- | --- |
@@ -2578,10 +2552,8 @@ AnnexeSec-Invest-2025
 | Recettes 2025 | 2. Ressources d'emprunts | Autres ressources de financement | -9505249510,61 |
 <!-- /tableau -->
 
-# BACEA-Bilan-2025
-
 <!-- tableau id=p014-t001 feuille=BACEA-Bilan-2025 plage=A1:I35 -->
-BACEA-Bilan-2025
+- **Titre** : BACEA-Bilan-2025
 
 | Categorie_du_bilan | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_brut_N | Amortissement_et_depreciations_N | Montant_net_N | Montant_net_N-1 | Montant_net_N-2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2621,10 +2593,8 @@ BACEA-Bilan-2025
 | Passif | DETTES | PRODUITS CONSTATEES D'AVANCE | PRODUITS CONSTATEES D'AVANCE | 75677052,44 | 0 | 75677052,44 | 85261506,93 | 82736358,91 |
 <!-- /tableau -->
 
-# BACEA-Dev_AEN-2025
-
 <!-- tableau id=p015-t001 feuille=BACEA-Dev_AEN-2025 plage=A1:P14 -->
-BACEA-Dev_AEN-2025
+- **Titre** : BACEA-Dev_AEN-2025
 
 | Programme | Libelle | AE_Initiales | Ouverture_d'AE_liee_aux_mesures_legislatives_(LFR/LFG) | Annulation_d'AE_liee_aux_mesures_legislatives_(LFR/LFG) | Ouverture_d'AE_liee_aux_mesures_reglementaires | Annulation_d'AE_liee_aux_mesures_reglementaires | Recyclage_d'AE | Fongibilite_asymetrique | Total_des_autorisations_d'engagement_ | Autorisations_consommees_brutes | Retablissement_de_credits | Autorisations_consommees_nettes | Modif_Ouvertures | Modif_Annulations | Autorisations_reportees_a_N+1_ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2643,10 +2613,8 @@ BACEA-Dev_AEN-2025
 | Sans objet | (V) A déduire : Fonds de concours et ADP (**) | 0 | 0 | 0 | 22939597,17 | 0 | 0 | 0 | 22939597,17 | 0 | 0 | 8671628,63 | 0 | 13255036,54 | 1012932 |
 <!-- /tableau -->
 
-# BACEA-Dev_CPN-2025
-
 <!-- tableau id=p016-t001 feuille=BACEA-Dev_CPN-2025 plage=A1:O17 -->
-BACEA-Dev_CPN-2025
+- **Titre** : BACEA-Dev_CPN-2025
 
 | Programme | Libelle | CP_Initiaux | Ouverture_de_CP_liee_aux_mesures_legislatives_(LFR/LFG) | Annulation_de_CP_liee_aux_mesures_legislatives_(LFR/LFG) | Ouverture_de_CP_liee_aux_mesures_reglementaires | Annulation_de_CP_liee_aux_mesures_reglementaires | Fongibilite_asymetrique | Total_des_credits_de_paiements | Depenses_constatees | Retablissement_de_credits | Depenses_nettes | Modif_Ouvertures | Modif_Annulations | Credits_reportes_a_N+1_ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2668,10 +2636,8 @@ BACEA-Dev_CPN-2025
 | Sans objet | (IX) A déduire : Fonds de concours et ADP (**) | 0 | 0 | 0 | 36312400,17 | 0 | 0 | 36312400,17 | 7607269,37 | 0 | 7607269,37 | 0 | 12861371,8 | 15843759 |
 <!-- /tableau -->
 
-# BACEA-Pres_Bud-2025
-
 <!-- tableau id=p017-t001 feuille=BACEA-Pres_Bud-2025 plage=A1:D21 -->
-BACEA-Pres_Bud-2025
+- **Titre** : BACEA-Pres_Bud-2025
 
 | Rubrique | Section | Libelle | Montant_de_l'exercice |
 | --- | --- | --- | --- |
@@ -2697,10 +2663,8 @@ BACEA-Pres_Bud-2025
 | Dette | Trésorerie et dette | Encours de dette au 31/12/2024 (E) | 2020478707,27 |
 <!-- /tableau -->
 
-# BACEA-Recettes-2025
-
 <!-- tableau id=p018-t001 feuille=BACEA-Recettes-2025 plage=A1:I11 -->
-BACEA-Recettes-2025
+- **Titre** : BACEA-Recettes-2025
 
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedent_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2716,10 +2680,8 @@ BACEA-Recettes-2025
 | Fonds de concours et ADP | Sans objet | (II) A déduire : Fonds de concours et ADP | 0 | 0 | 0 | 21993172,17 | 0 | 0 |
 <!-- /tableau -->
 
-# BACEA-Resultat-2025
-
 <!-- tableau id=p019-t001 feuille=BACEA-Resultat-2025 plage=A1:F59 -->
-BACEA-Resultat-2025
+- **Titre** : BACEA-Resultat-2025
 
 | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_N | Montant_N-1 | Montant_N-2 |
 | --- | --- | --- | --- | --- | --- |
@@ -2783,10 +2745,8 @@ BACEA-Resultat-2025
 | Produits | 78 - REPRISES SUR PROVISIONS ET AMORTISSEMENT | (V) Total de 78 - REPRISES SUR PROVISIONS ET AMORTISSEMENT | 1866461,77 | 8031539,59 | 8018927,07 |
 <!-- /tableau -->
 
-# BAPOIA-Bilan-2025
-
 <!-- tableau id=p020-t001 feuille=BAPOIA-Bilan-2025 plage=A1:H27 -->
-BAPOIA-Bilan-2025
+- **Titre** : BAPOIA-Bilan-2025
 
 | Categorie_du_bilan | Poste_comptable | Agregat_comptable | Montant_brut_N | Amortissement_et_depreciations_N | Montant_net_N | Montant_net_N-1 | Montant_net_N-2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2818,10 +2778,8 @@ BAPOIA-Bilan-2025
 | Situation nette | SITUATION NETTE | Soldes des opérations de l'exercice | Sans objet | Sans objet | 57631755,14 | 54909032,1 | 53251142,25 |
 <!-- /tableau -->
 
-# BAPOIA-CDR-2025
-
 <!-- tableau id=p021-t001 feuille=BAPOIA-CDR-2025 plage=A1:F33 -->
-BAPOIA-CDR-2025
+- **Titre** : BAPOIA-CDR-2025
 
 | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_N | Montant_N-1 | Montant_N-2 |
 | --- | --- | --- | --- | --- | --- |
@@ -2859,10 +2817,8 @@ BAPOIA-CDR-2025
 | Produits | PRODUITS REGALIENS NETS | Amendes et autres pénalités | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# BAPOIA-Pres_Bud-2025
-
 <!-- tableau id=p022-t001 feuille=BAPOIA-Pres_Bud-2025 plage=A1:D20 -->
-BAPOIA-Pres_Bud-2025
+- **Titre** : BAPOIA-Pres_Bud-2025
 
 | Rubrique | Section_de_depense_ou_de_recette | Libelle | Montant_de_l'exercice |
 | --- | --- | --- | --- |
@@ -2887,10 +2843,8 @@ BAPOIA-Pres_Bud-2025
 | Dette | Trésorerie et dette | Encours de dette au 31/12/2024 (E) | 0 |
 <!-- /tableau -->
 
-# BAPOIA-Recettes-2025
-
 <!-- tableau id=p023-t001 feuille=BAPOIA-Recettes-2025 plage=A1:I10 -->
-BAPOIA-Recettes-2025
+- **Titre** : BAPOIA-Recettes-2025
 
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedent_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2905,10 +2859,8 @@ BAPOIA-Recettes-2025
 | Fonds de concours | Sans objet | (IV) A déduire : Fonds de concours | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# BAPOIA-Synt_AE-2025
-
 <!-- tableau id=p024-t001 feuille=BAPOIA-Synt_AE-2025 plage=A1:K13 -->
-BAPOIA-Synt_AE-2025
+- **Titre** : BAPOIA-Synt_AE-2025
 
 | Programme | Libelle | AE_Initiales | Modifications_d'autorisations_d'engagement_liees_aux_mesures_legislatives | Modifications_d'autorisations_d'engagement_liees_aux_mesures_reglementaires | Fongibilite_intertitres | Total_des_autorisations_d'engagement | Autorisations_consommees | Modif_Ouvertures | Modif_Annulations | Autorisations_reportees_a_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2926,10 +2878,8 @@ BAPOIA-Synt_AE-2025
 | 624 - Pilotage et ressources humaines | (V) A déduire : Fonds de concours | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# BAPOIA-Synt_CP-2025
-
 <!-- tableau id=p025-t001 feuille=BAPOIA-Synt_CP-2025 plage=A1:M14 -->
-BAPOIA-Synt_CP-2025
+- **Titre** : BAPOIA-Synt_CP-2025
 
 | Programme | Libelle | CP_Initiales | Modifications_de_credits_de_paiement_liees_aux_mesures_legislatives | Modifications_de_credits_de_paiement_liees_aux_mesures_reglementaires | Fongibilite_intertitres | Total_des_credits_de_paiement | Depenses_constatees | Retablissements_de_credits | Depenses_nettes | Modif_Ouvertures | Modif_Annulations | Credits_reportes_a_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2948,10 +2898,8 @@ BAPOIA-Synt_CP-2025
 | 624 - Pilotage et ressources humaines | (V) A déduire : Fonds de concours | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-# ListDepFisc-PLRN-2025
-
 <!-- tableau id=p026-t001 feuille=ListDepFisc-PLRN-2025 plage=A1:O466 -->
-ListDepFisc-PLRN-2025
+- **Titre** : ListDepFisc-PLRN-2025
 
 | Numero_de_depense_fiscale | Libelle_de_la_depense_fiscale | Impot | Mission_principale | Numero_de_programme_principal | Libelle_de_programme_principal | Mission_subsidiaire_n°1 | Numero_de_programme_subsidiaire_n°1 | Libelle_de_programme_subsidiaire_n°1 | Mission_subsidiaire_n°2 | Numero_de_programme_subsidiaire_n°2 | Libelle_de_programme_subsidiaire_n°2 | Montant_N-1_definitif_(millions) | Montant_N_initial_(millions) | Montant_N_actualise_(millions) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

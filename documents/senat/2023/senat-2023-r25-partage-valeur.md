@@ -185,7 +185,7 @@ MOYENNES ENTREPRISES
 Les outils de partage de la valeur peinent à se diffuser dans les petites et moyennes entreprises, en particulier celles de moins de 50 salariés. Outre que ces entreprises ne sont pas tenues d’instituer un régime de participation, la mise en place de ces outils est souvent complexe pour des entreprises qui ne sont pas dotées de services financiers et de ressources humaines conséquents.
 
 <!-- tableau id=p007-t546 pages=7 -->
-Part des entreprises couvertes par un accord de participation ou d’intéressement
+- **Titre** : Part des entreprises couvertes par un accord de participation ou d’intéressement
 
 |  | Entreprises ayant un accord de participation › 2019 | Entreprises ayant un accord de participation › 2020 | Entreprises ayant un accord d’intéressement › 2019 | Entreprises ayant un accord d’intéressement › 2020 |
 | --- | --- | --- | --- | --- |
@@ -195,9 +195,9 @@ Part des entreprises couvertes par un accord de participation ou d’intéressem
 | › 250 à 499 salariés | 64,9 % | 68,1 % | 50,3 % | 47,7 % |
 | › 500 à 999 salariés | 67,5 % | 68,4 % | 56,4 % | 54,2 % |
 | › 1 000 salariés et plus | 69,0 % | 70,7 % | 58,6 % | 60,1 % |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales d’après les données de la Dares (2022)
+- **Source** : Commission des affaires sociales d’après les données de la Dares (2022)
+<!-- /tableau -->
 
 <!-- p. 8 -->
 <!-- entete-page: - 8 - -->
@@ -231,15 +231,15 @@ La prime de partage de la valeur (PPV) peut être versée une fois par an à cha
 <!-- entete-page: - 10 - -->
 
 <!-- tableau id=p010-t119 pages=10 -->
-Distribution de la prime de partage de la valeur (2022-2023)
+- **Titre** : Distribution de la prime de partage de la valeur (2022-2023)
 
 | Période | Montant de PPV versé | Nombre d’établissements ayant versé une PPV | Nombre de bénéficiaires d’une PPV | Montant moyen de PPV par bénéficiaire |
 | --- | --- | --- | --- | --- |
 | 2022 | 4,4 Md € | 464 000 | 5 500 000 | 789 € |
 | 2022-janvier à juillet 2023 | 2,3 Md € | 272 000 | 3 500 000 | 770 € |
-<!-- /tableau -->
 
-Source : Réponses de la direction de la sécurité sociale au questionnaire du rapporteur
+- **Source** : Réponses de la direction de la sécurité sociale au questionnaire du rapporteur
+<!-- /tableau -->
 
 Conformément à l’ANI, l’article 6 propose que la prime de partage de la valeur puisse être attribuée deux fois par année civile, que son montant puisse être affecté aux plans d’épargne salariale et que le régime temporaire d’exonérations sociales et fiscales soit prolongé jusqu’à la fin de l’année 2026 pour les entreprises de moins de 50 salariés.
 
@@ -753,7 +753,7 @@ Ces dispositifs bénéficient d’un régime social et fiscal incitatif, tant po
 Régime social et fiscal des dispositifs de partage de la valeur
 
 <!-- tableau id=p031-t140 pages=31 -->
-applicable aux entreprises
+- **Titre** : applicable aux entreprises
 
 |  | Régime social | Régime fiscal |
 | --- | --- | --- |
@@ -761,9 +761,9 @@ applicable aux entreprises
 | › Intéressement | – exonération des cotisations sociales – forfait social de 20 % qui peut, dans certaines conditions, supprimé ou être réduit à 10 % ou à 16 % | – déduction du bénéfice imposable – exonération de taxes (salaires, apprentissage) et participations (formation continue, construction) |
 | ›› Abondement d’un PEE / PEI | – exonération des cotisations sociales – forfait social de 20 % avec possibilité d’un taux réduit | – déduction du bénéfice imposable – exonération de taxes (salaires, apprentissage) et participations (formation continue, construction) |
 | ›› Abondement d’un Per(eco) | – exonération des cotisations sociales – forfait social de 20 % avec possibilité d’un taux réduit | – déduction du bénéfice imposable – exonération de taxes (salaires, apprentissage) et participations (formation continue, construction) |
-<!-- /tableau -->
 
-Source : Ministère du travail, du plein emploi et de l’insertion
+- **Source** : Ministère du travail, du plein emploi et de l’insertion
+<!-- /tableau -->
 
 Régime social et fiscal des dispositifs de partage de la valeur applicable
 
@@ -814,7 +814,7 @@ Malgré ces mesures incitatives, les outils de partage de la valeur peinent à s
 Outre que ces entreprises ne sont pas tenues d’instituer un régime de participation, la mise en place de ces outils est souvent complexe pour des entreprises qui ne sont pas dotées de services financiers et de ressources humaines conséquents. À cet égard, la prime de partage de la valeur, dont la mise en place est plus simple, s’avère plus largement diffusée que les autres dispositifs de partage de la valeur dans les entreprises de moins de 50 salariés.
 
 <!-- tableau id=p034-t294 pages=34 -->
-Part des entreprises couvertes par un accord de participation ou d’intéressement
+- **Titre** : Part des entreprises couvertes par un accord de participation ou d’intéressement
 
 |  | Entreprises ayant un accord de participation › 2019 | Entreprises ayant un accord de participation › 2020 | Entreprises ayant un accord d’intéressement › 2019 | Entreprises ayant un accord d’intéressement › 2020 |
 | --- | --- | --- | --- | --- |
@@ -824,14 +824,14 @@ Part des entreprises couvertes par un accord de participation ou d’intéressem
 | › 250 à 499 salariés | 64,9 % | 68,1 % | 50,3 % | 47,7 % |
 | › 500 à 999 salariés | 67,5 % | 68,4 % | 56,4 % | 54,2 % |
 | › 1 000 salariés et plus | 69,0 % | 70,7 % | 58,6 % | 60,1 % |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales d’après les données de la Dares (2022)
+- **Source** : Commission des affaires sociales d’après les données de la Dares (2022)
+<!-- /tableau -->
 
 Part des salariés ayant reçu de la participation, de l’intéressement ou un abondement sur un plan d’épargne salariale selon la taille de l’entreprise
 
 <!-- tableau id=p034-t552 pages=34 -->
-en 2020
+- **Titre** : en 2020
 
 |  | Participation | Intéressement | Plan d’épargne entreprise | Plan d’épargne retraite collectif |
 | --- | --- | --- | --- | --- |
@@ -841,9 +841,9 @@ en 2020
 | › 250 à 499 salariés | 44,8 % | 37,0 % | 13,6 % | 4,7 % |
 | › 500 à 999 salariés | 45,8 % | 41,9 % | 16,4 % | 8,3 % |
 | › 1 000 salariés et plus | 52,9 % | 51,7 % | 32,6 % | 18,0 % |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales d’après les données de la Dares (2022)
+- **Source** : Commission des affaires sociales d’après les données de la Dares (2022)
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: - 35 - -->
@@ -851,7 +851,7 @@ Source : Commission des affaires sociales d’après les données de la Dares (2
 Part des entreprises ayant versé une prime exceptionnelle de pouvoir d’achat
 
 <!-- tableau id=p035-t141 pages=35 -->
-en 2021-2022 selon la taille des entreprises
+- **Titre** : en 2021-2022 selon la taille des entreprises
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -859,9 +859,9 @@ en 2021-2022 selon la taille des entreprises
 | › 10 à 19 salariés | 23 % | 250 à 499 salariés | 22 % |
 | › 20 à 49 salariés | 21 % | 500 à 1 999 salariés | 19 % |
 | › 50 à 99 salariés | 20 % | 2 000 salariés et plus | 29 % |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales d’après les données de l’Urssaf caisse nationale (2022)
+- **Source** : Commission des affaires sociales d’après les données de l’Urssaf caisse nationale (2022)
+<!-- /tableau -->
 
 ## B. Imposer, à titre expérimental, aux entreprises de 11 à 49 salariés de mettre en place au moins un outil de partage de la valeur lorsqu’elles réalisent un bénéfice d’au moins 1 % pendant trois années consécutives
 
@@ -1195,7 +1195,7 @@ Le montant de la prime exonérée était plafonné à 1 000 euros et a pu être 
 Entre 2019 et mars 2022, 8,3 milliards d’euros ont été distribués aux salariés pour un montant moyen de prime de 542 euros par bénéficiaire.
 
 <!-- tableau id=p049-t226 pages=49 -->
-Distribution de la Pepa entre 2019 et 2022
+- **Titre** : Distribution de la Pepa entre 2019 et 2022
 
 | Année | Montant de Pepa versé | Nombre d’établissements ayant versé la Pepa | Nombre de bénéficiaires d’une Pepa | Montant moyen de Pepa par bénéficiaire |
 | --- | --- | --- | --- | --- |
@@ -1204,9 +1204,9 @@ Distribution de la Pepa entre 2019 et 2022
 | 2021 | 1,94 Md € | 431 785 | 3 384 058 | 545 € |
 | 2022 | 0,89 Md € | 145 742 | 1 800 694 | 494 € |
 | Total | 8,3 Md € | 1 633 491 | 15 307 184 | 542 € |
-<!-- /tableau -->
 
-Source : Étude d’impact du projet de loi, pp. 68-69.
+- **Source** : Étude d’impact du projet de loi, pp. 68-69.
+<!-- /tableau -->
 
 Si le dispositif a permis de soutenir significativement le pouvoir d’achat des salariés concernés, son application s’est néanmoins caractérisée par d’importantes disparités.
 
@@ -1239,20 +1239,20 @@ Deux régimes d’exonérations distincts, l’un temporaire et l’autre péren
 De juillet 2022 à juillet 2023, la prime de partage de la valeur a été versée à 9,5 millions de salariés pour un montant total de près de 6,4 milliards d’euros. Le montant moyen de prime versée était de 730 euros, soit un montant supérieur à ceux versés en moyenne au titre de la Pepa1.
 
 <!-- tableau id=p051-t307 pages=51 -->
-Distribution de la prime de partage de la valeur (2022-2023)
+- **Titre** : Distribution de la prime de partage de la valeur (2022-2023)
 
 | Période | Montant de PPV versé | Nombre d’établissements ayant versé une PPV | Nombre de bénéficiaires d’une PPV | Montant moyen de PPV par bénéficiaire |
 | --- | --- | --- | --- | --- |
 | 2022 | 4,4 Md € | 464 000 | 5 500 000 | 789 € |
 | 2022-janvier à juillet 2023 | 2,3 Md € | 272 000 | 3 500 000 | 770 € |
-<!-- /tableau -->
 
-Source : Réponses de la direction de la sécurité sociale au questionnaire du rapporteur
+- **Source** : Réponses de la direction de la sécurité sociale au questionnaire du rapporteur
+<!-- /tableau -->
 
 Distribution de la prime de partage de la valeur selon la taille de l’entreprise
 
 <!-- tableau id=p051-t455 pages=51 -->
-(2022-2023)
+- **Titre** : (2022-2023)
 
 | Effectifs de l’établissement verseur | Montants cumulés de primes versées | Nombre d’établissements ayant versé | Part des établissements sur le total des établissements verseurs |
 | --- | --- | --- | --- |
@@ -1266,9 +1266,9 @@ Distribution de la prime de partage de la valeur selon la taille de l’entrepri
 | 2000 et plus | 1 534 451 663 | 42 346 | 7 % |
 | inconnu | 40 418 380 | 6 341 | 1 % |
 | Total | 6 481 335 118 | 571 527 | 100 % |
-<!-- /tableau -->
 
-Source : Réponses de la direction de la sécurité sociale au questionnaire du rapporteur
+- **Source** : Réponses de la direction de la sécurité sociale au questionnaire du rapporteur
+<!-- /tableau -->
 
 [^1]: 1 D’après les réponses de la direction de la sécurité sociale au questionnaire du rapporteur.
 
@@ -1382,7 +1382,7 @@ Parmi les nombreux dispositifs de partage de la valeur, ceux qui relèvent de l�
 - la forme même de la société par action limite l’accès des salariés à ces dispositifs, et notamment concernant les salariés des petites et moyennes entreprises (PME) et très petites entreprises (TPE) puisque les opérations de cotation demeurent complexes et couteuses. Cette difficulté est attestée par les statistiques produites par la Dares :
 
 <!-- tableau id=p056-t304 pages=56 -->
-Opérations d’actionnariat salarié en 2020 selon la taille des entreprises
+- **Titre** : Opérations d’actionnariat salarié en 2020 selon la taille des entreprises
 
 |  | Part d’entreprises concernées | Part des salariés potentiellement couverts |
 | --- | --- | --- |
@@ -1393,9 +1393,9 @@ Opérations d’actionnariat salarié en 2020 selon la taille des entreprises
 | › 250 à 499 salariés | 5,9 % | 2,7 % |
 | › 500 à 999 salariés | 9,1 % | 4,4 % |
 | › 1 000 salariés ou plus | 17,2 % | 10,5 % |
-<!-- /tableau -->
 
-Source : Dares, Quelle place occupe l’actionnariat salarié en 2020 ?, Focus n°7, 2 février 2023
+- **Source** : Dares, Quelle place occupe l’actionnariat salarié en 2020 ?, Focus n°7, 2 février 2023
+<!-- /tableau -->
 
 - l’actionnariat salarié dépasse également la seule association à la progression de la valorisation de l’entreprise, puisque la part du capital social détenue confère également un droit de vote proportionnel lors des assemblées générales, et plus largement un pouvoir de contrôle sur l’entreprise. Cette association à la gouvernance constitue un des intérêts de l’actionnariat salarié, mais peut également décourager certains dirigeants d’y recourir.
 
@@ -1837,7 +1837,7 @@ La Cour de cassation a en effet exclu que la réduction de la prime individuelle
 Or, à défaut de cette clé de répartition par sous-masses, le risque est en d’aboutir à une formule qui discriminerait de façon disproportionnée l’absentéisme. La pondération des salaires perçus par un coefficient de présence revient de fait à pénaliser deux fois les bénéficiaires concernés : l’absence venant à la fois diminuer les salaires perçus, et minorer leur pondération.
 
 <!-- tableau id=p073-t349 pages=73 -->
-Exemple de répartition en sous-masses des sommes dues au titre de l’intéressement ou de la participation
+- **Titre** : Exemple de répartition en sous-masses des sommes dues au titre de l’intéressement ou de la participation
 
 | Uniforme | Proportionnelle à la présence | Proportionnelle aux salaires |
 | --- | --- | --- |
@@ -1926,7 +1926,7 @@ Cet article  propose de préciser que les critères de performance retenus dans 
 <!-- entete-page: - 76 - -->
 
 <!-- tableau id=p076-t119 pages=76 -->
-Tableau synthétique du régime fiscal et social de l’intéressement
+- **Titre** : Tableau synthétique du régime fiscal et social de l’intéressement
 
 |  | Pour les salariés | Pour les entreprises |
 | --- | --- | --- |
@@ -2071,7 +2071,7 @@ Il en résulte une forte dilution des sommes versées aux salariés, ce qui frag
 Les niveaux moyens des sommes perçues au titre de la participation par les salariés de la branche du travail temporaire (111 euros) sont ainsi nettement inférieur à la moyenne générale (1 409 euros en 20202)
 
 <!-- tableau id=p081-t639 pages=81 -->
-Montants moyen de participation perçus par les salariés des entreprises de travail temporaire selon leur type de contrat
+- **Titre** : Montants moyen de participation perçus par les salariés des entreprises de travail temporaire selon leur type de contrat
 
 |  |  |
 | --- | --- |
@@ -2079,9 +2079,9 @@ Montants moyen de participation perçus par les salariés des entreprises de tra
 | Salariés en CDI intérimaire | 134 € |
 | Salariés permanents | 242 € |
 | Moyenne | 111 € |
-<!-- /tableau -->
 
-Source : Enquête Prism’emploi
+- **Source** : Enquête Prism’emploi
+<!-- /tableau -->
 
 [^1]: 1 Les éléments mentionnés ont été transmis au rapporteur par Prism’emploi. 2 Dares, 2022.
 
@@ -2916,7 +2916,7 @@ Auteur N° Objet Sort de l’amendement
 TITRE Ier : RENFORCER LE DIALOGUE SOCIAL SUR LES CLASSIFICATIONS
 
 <!-- tableau id=p114-t584 pages=114 -->
-Article 1er Négociation de branche visant à réviser les classifications
+- **Titre** : Article 1er Négociation de branche visant à réviser les classifications
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2970,7 +2970,7 @@ Adopté
 Article 3 Expérimentation de la généralisation des dispositifs de partage
 
 <!-- tableau id=p115-t450 pages=115 -->
-de la valeur dans les entreprises de moins de 11 à 49 salariés
+- **Titre** : de la valeur dans les entreprises de moins de 11 à 49 salariés
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3004,7 +3004,7 @@ Adopté
 Article 6 Ajustement de la prime de partage de la valeur et prolongation de son régime social et fiscal
 
 <!-- tableau id=p116-t334 pages=116 -->
-temporaire pour les entreprises de moins de 50 salariés
+- **Titre** : temporaire pour les entreprises de moins de 50 salariés
 
 | Mme PONCET MONGE | Assujettissement de la prime de partage de 8 la valeur aux cotisations d’assurance vieillesse | Rejeté |
 | --- | --- | --- |

@@ -310,18 +310,16 @@ Les crédits alloués au programme 348 par la loi de finances pour 2019 sont en 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Programmation des crédits du programme 348 pour l’exercice 2019
-
 <!-- tableau id=p020-t366 pages=20 -->
-Tableau n° 1 :  Programmation des crédits du programme 348 pour l’exercice 2019
+- **Titre** : Tableau n° 1 :  Programmation des crédits du programme 348 pour l’exercice 2019
 
 |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Projet de loi de finances pour 2018 | 280 M€ | 180 M€ |
 | › Loi de finances pour 2019 | 900 M€ | 100 M€ |
-<!-- /tableau -->
 
-Source : documentation budgétaire, traitement Cour des comptes
+- **Source** : documentation budgétaire, traitement Cour des comptes
+<!-- /tableau -->
 
 Les crédits du programme 349 connaissent également une nette augmentation par rapport à l’exercice 2018. La loi de finances pour 2019 a ouvert 160 M€ de crédits de paiement, pour couvrir les engagements budgétaires des premiers appels à projets, et 245 M€ d’autorisations d’engagement, afin d’accélérer la mise en œuvre du FTAP grâce au lancement d’un troisième appel à projets composé d’une session en juin et d’une autre en octobre. Compte tenu des reports d’autorisations d’engagement décidés au titre de l’exercice 201821, l’enveloppe à exécuter en 2019 excède toutefois largement les montants indiqués en loi de finances. Au total, 425 M€ d’AE devraient être consommées en 2019 afin de compenser le retard pris dans l’exécution 2018 et éviter ainsi de nouveaux reports de crédits sur 2020.
 
@@ -330,10 +328,8 @@ Les crédits du programme 349 connaissent également une nette augmentation par 
 <!-- p. 21 -->
 <!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 21 -->
 
-###### Tableau n° 2 : Crédits ouverts pour le programme 349
-
 <!-- tableau id=p021-t194 pages=21 -->
-Tableau n° 2 :  Crédits ouverts pour le programme 349
+- **Titre** : Tableau n° 2 :  Crédits ouverts pour le programme 349
 
 |  |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -342,9 +338,9 @@ Tableau n° 2 :  Crédits ouverts pour le programme 349
 |  | Crédits reportés | 180 M€ | 0 M€ |
 |  | Loi de finances pour 2019 | 245 M€ | 160 M€ |
 | 2019 | Crédits potentiellement disponibles en 2019 | 425 M€ | 160 M€ |
-<!-- /tableau -->
 
-Source : Chorus et documentation budgétaire, traitement Cour des comptes
+- **Source** : Chorus et documentation budgétaire, traitement Cour des comptes
+<!-- /tableau -->
 
 ###### 1.3.1.2 Un scénario entouré d’incertitudes
 
@@ -372,10 +368,8 @@ La multiplication des fonds ad hoc et temporaires n’est toutefois pas dénuée
 <!-- p. 23 -->
 <!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 23 -->
 
-###### Tableau n° 3 : Gouvernance des procédures d’appels à projets
-
 <!-- tableau id=p023-t194 pages=23 -->
-Tableau n° 3 : Gouvernance des procédures d’appels à projets
+- **Titre** : Tableau n° 3 : Gouvernance des procédures d’appels à projets
 
 | Programme | Structure de pilotage et de sélection des appels à projets | AE | Crédits votés en LFI 2019 › AE | Crédits votés en LFI 2019 › CP |
 | --- | --- | --- | --- | --- |
@@ -383,9 +377,9 @@ Tableau n° 3 : Gouvernance des procédures d’appels à projets
 | › P 349 – Fonds pour la transformation de l'action publique | Un secrétariat du fonds, composé notamment de la DITP, de la DB et de la DINSIC, anime les appels à projets et pré-instruit les dossiers. Un comité de pilotage, composé notamment du ministre de l’action et des comptes publics et du secrétaire d’État au numérique, identifie les projets lauréats. |  | 245 M€ | 160 M€ |
 | ›› P 351 – Fonds d’accompagnement interministériel Ressources humaines | Un comité de sélection, composé notamment de représentants de la DGAFP, de la DB, la DITP, identifie les projets lauréats. |  | 50 M€ | 50 M€ |
 | ›› P 352 – Fonds pour l’accélération du financement des start-up d’État | Un comité d’investissement, composé notamment de représentants de la DINSIC, de la DGAFP, de la DB identifie les projets lauréats. |  | 7,2 M€ | 2,1 M€ |
-<!-- /tableau -->
 
-Source : PAP 2018 et 2019, DINSIC, traitement Cour des comptes
+- **Source** : PAP 2018 et 2019, DINSIC, traitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -573,10 +567,8 @@ S’agissant du programme 348, le tableau de bord constitué par l’équipe pro
 <!-- p. 35 -->
 <!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 35 -->
 
-###### Tableau n° 4 : Critères de sélection des projets de rénovation
-
 <!-- tableau id=p035-t194 pages=35 -->
-Tableau n° 4 :  Critères de sélection des projets de rénovation
+- **Titre** : Tableau n° 4 :  Critères de sélection des projets de rénovation
 
 | Critères de sélection | Unité | Nature |
 | --- | --- | --- |
@@ -585,9 +577,9 @@ Tableau n° 4 :  Critères de sélection des projets de rénovation
 | ›› Efficacité énergétique | Investissements financiers rapportés aux gains énergétiques en énergie primaire (€/ep) | Financier et énergétique |
 | ›› Gain énergétique | Gains énergétiques en énergie primaire (kWhep) | Energétique |
 | ›› Retour sur investissements | Temps de retour sur investissement exprimé en années | Financier |
-<!-- /tableau -->
 
-Source : DIE, traitement Cour des comptes
+- **Source** : DIE, traitement Cour des comptes
+<!-- /tableau -->
 
 S’agissant du programme 349, l’exigence de performance se prolonge lors de la phase de négociation des contrats de transformation. En cas de désaccord entre le porteur de projet et le secrétariat du FTAP sur les résultats attendus, la contractualisation peut ainsi ne pas aboutir47. Similairement, le secrétariat du fonds s’assure que les éventuelles réserves de performance émises par le comité de pilotage soient prises en compte par le porteur de projet. À titre d’exemple, le projet « Team France export » évoqué précédemment a fait l’objet d’une réserve sur le respect de la « doctrine technologique de l'État en matière de projets informatiques », impliquant en conséquence un accompagnement de la DINSIC.
 
@@ -604,18 +596,16 @@ Pour le programme 348, le groupe projet de la DIE a prévu de fournir tout au lo
 
 Pour le programme 349, le secrétariat du fonds devrait procéder au suivi pluriannuel des projets lauréats qui ont fait l’objet d’une contractualisation. À cette fin, la DITP doit s’appuyer sur un tableau de bord d’indicateurs complété par le porteur de projet à un rythme au minimum trimestriel. Ce tableau de bord comporte à la fois des indicateurs communs à tous les projets sélectionnés et des indicateurs spécifiques, pour faciliter le suivi individualisé des projets. La bonne mise en œuvre des actions de transformation devrait conditionner l’engagement des nouvelles tranches de financement. En tant que responsable de programme, la DB est chargée du pilotage des crédits du budget opérationnel de programme et doit assurer leur mise à disposition séquencée et progressive aux porteurs de projets48. Selon l’évolution des indicateurs de projet, les versements sont susceptibles d’être adaptés voire suspendus ou interrompus en cours de projet.
 
-###### Tableau n° 5 : Indicateurs de suivi et d’évaluation des projets prévus par les contrats de transformation du FTAP (P 349)
-
 <!-- tableau id=p036-t390 pages=36 -->
-Tableau n° 5 : Indicateurs de suivi et d’évaluation des projets prévus par les contrats de transformation du FTAP (P 349)
+- **Titre** : Tableau n° 5 : Indicateurs de suivi et d’évaluation des projets prévus par les contrats de transformation du FTAP (P 349)
 
 | Nature | Objet | Contenu |
 | --- | --- | --- |
 | Indicateurs d’avancement (au minimum deux) | Objectiver le bon avancement du projet par rapport au calendrier prévisionnel | Suivi des crédits engagés, par type de dépense (en valeur absolue et relative) Respect du calendrier et des enveloppes allouées à chacune des tranches du projet |
 | › Indicateurs de résultat et d’impact (au minimum deux) | Evaluer l’atteinte concrète des objectifs du point de vue des bénéficiaires cibles : usagers, agents, contribuables | Suivi du montant des économies et de leur répartition par nature de dépenses Amélioration du service rendu aux usagers ou amélioration des conditions de travail des agents |
-<!-- /tableau -->
 
-Source : DITP, traitement Cour des comptes
+- **Source** : DITP, traitement Cour des comptes
+<!-- /tableau -->
 
 Cette démarche de performance in itinere n’a pas été pleinement opérationnelle en 2018, compte tenu du calendrier de lancement des projets de chacun des programmes de la mission. Elle devra donc se concrétiser en 2019 et se structurer afin d’accompagner les projets tout au long de leur exécution.
 
@@ -632,10 +622,8 @@ En raison du recours aux marchés globaux de performance, cette exigence revêt 
 
 ### 3.2 Une information du Parlement à compléter en la rapprochant des outils de pilotage ministériels
 
-###### Tableau n° 6 : Liste des indicateurs de performance de la mission
-
 <!-- tableau id=p037-t445 pages=37 -->
-Tableau n° 6 :  Liste des indicateurs de performance de la mission
+- **Titre** : Tableau n° 6 :  Liste des indicateurs de performance de la mission
 
 |  | Programme |  | Indicateurs de performance |
 | --- | --- | --- | --- |
@@ -645,9 +633,9 @@ Tableau n° 6 :  Liste des indicateurs de performance de la mission
 | › |  | 1.1 Efficience du fonds : délai d’instruction moyen des projets |  |
 | › |  | 2.1 Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents |  |
 | › |  | 2.2 Retour sur investissement attendu des projets financés |  |
-<!-- /tableau -->
 
-Source : PAP 2018 et 2019, traitement Cour des comptes
+- **Source** : PAP 2018 et 2019, traitement Cour des comptes
+<!-- /tableau -->
 
 #### 3.2.1 Une documentation budgétaire incomplète voire non conforme à la logique de performance
 
@@ -702,10 +690,8 @@ Dès lors, la gouvernance par appel à projets emporte des exigences particuliè
 
 La documentation budgétaire actuelle ne permet donc pas au Parlement d’appréhender correctement la performance globale de la mission Action et transformation publiques. Les indicateurs de performance du programme 349 ont trait principalement au processus d’appel à projets, tandis que ceux du programme 348 – en dépit de leur ambition – ne permettent pas de rendre compte de la performance des différentes phases d’exécution budgétaire (cf. 3.2.1).
 
-###### Tableau n° 7 : Nature des indicateurs de performance de la mission
-
 <!-- tableau id=p040-t346 pages=40 -->
-Tableau n° 7 : Nature des indicateurs de performance de la mission
+- **Titre** : Tableau n° 7 : Nature des indicateurs de performance de la mission
 
 | Programme | Indicateur de performance | Nature de l’indicateur |
 | --- | --- | --- |
@@ -715,9 +701,9 @@ Tableau n° 7 : Nature des indicateurs de performance de la mission
 | › | 1.1 Efficience du fonds - délai d’instruction moyen des projets | Processus d’appel à projets (phase I) |
 | ›› P 349 | 2.1 Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents | Processus d’appel à projets (phases I et II) |
 | › | 2.2 Retour sur investissement attendu des projets financés | Processus d’appel à projets (phase I) 53 |
-<!-- /tableau -->
 
-Source : PAP 2018 et 2019, traitement Cour des comptes.
+- **Source** : PAP 2018 et 2019, traitement Cour des comptes.
+<!-- /tableau -->
 
 [^53]: 53 En effet, le PAP 2019 précise que « le calcul de l’indicateur est réalisé sur la base des déclarations des porteurs de projets avant la réalisation effective des projets ».
 

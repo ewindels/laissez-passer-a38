@@ -217,7 +217,7 @@ dépenses publiques
 ### INDICATEUR P156-11661-13346
 
 <!-- tableau id=p013-t419 pages=13 -->
-Efficacité de la lutte contre la fraude fiscale (du point de vue du citoyen)
+- **Titre** : Efficacité de la lutte contre la fraude fiscale (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -300,7 +300,7 @@ La loi ESSOC qui a étendu le dispositif de régularisation prévu à l’articl
 ### INDICATEUR DPT-3121-9197
 
 <!-- tableau id=p015-t423 pages=15 -->
-DPT-Efficacité des contrôles douaniers et fiscaux (du point de vue du citoyen)
+- **Titre** : DPT-Efficacité des contrôles douaniers et fiscaux (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -369,10 +369,8 @@ P302 Facilitation et sécurisation des échanges
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
-
 <!-- tableau id=p018-t269 pages=18 -->
-P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
+- **Titre** : P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -569,7 +567,7 @@ La procédure de visite et de saisie visée à l'article L. 16 B du LPF est enga
 <!-- /tableau -->
 
 <!-- tableau id=p026-t674 pages=26 -->
-Cette procédure constitue un outil très utile à l’administration fiscale pour caractériser les délocalisations abusives de matière imposable.
+- **Titre** : Cette procédure constitue un outil très utile à l’administration fiscale pour caractériser les délocalisations abusives de matière imposable.
 
 | Typologies des affaires en L. 16 B | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1341,7 +1339,7 @@ La DNEF est l’interlocuteur opérationnel de TRACFIN, elle reçoit, analyse et
 Ces notes sont montrent une recrudescence des thématiques patrimoniales, notamment celles des comptes bancaires détenus à l'étranger non déclarés, ainsi que des mouvements financiers inter-familiaux sur des comptes français.
 
 <!-- tableau id=p047-t220 pages=47 -->
-La DNEF a reçu 2 968 notes de renseignement de TRACFIN entre le 1er octobre 2009 et le 31 décembre 2018.
+- **Titre** : La DNEF a reçu 2 968 notes de renseignement de TRACFIN entre le 1er octobre 2009 et le 31 décembre 2018.
 
 | Période | Nombre d’informations reçues |
 | --- | --- |
@@ -1538,10 +1536,8 @@ Il est précisé que :
 
 - les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l’année considérée à la suite du contrôle sur pièces des déclarations.
 
-### 1. RÉSULTATS DU CONTRÔLE FISCAL
-
 <!-- tableau id=p052-t258 pages=52 -->
-\1. RÉSULTATS DU CONTRÔLE FISCAL
+- **Titre** : 1. RÉSULTATS DU CONTRÔLE FISCAL
 
 | A. Contrôle sur place |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | % Evolution 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1646,7 +1642,7 @@ Par ailleurs, les montants des droits rectifiés proviennent pour 52,7 % de la 
 La répartition des résultats entre les différents impôts traduit cette année encore une présence toujours marquée sur l’impôt sur les sociétés, avec des droits rectifiés qui s’élèvent à 3,16 Mds€ (contre près de 3,43 Mds€ en 2017) soit 44 % du total de ceux issus du contrôle externe (comme en 2017).
 
 <!-- tableau id=p054-t398 pages=54 -->
-Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en milliers d’euros).
+- **Titre** : Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en milliers d’euros).
 
 | Par tranche de rappels | Directions Départementales de Finances Publiques | Directions Départementales de Finances Publiques | DIRCOFI | DIRCOFI | Directions nationales | Directions nationales | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1798,7 +1794,7 @@ Les tableaux ci-après présentent les résultats 2018 par inter-région, selon 
 (1) :Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
 <!-- tableau id=p057-t414 pages=57-58 -->
-(Nombres en unités et montants en millions d’euros)
+- **Titre** : (Nombres en unités et montants en millions d’euros)
 
 | INTERRÉGION | INTERRÉGION | ÎLE DE FRANCE | CENTRE OUEST | SUD PYRÉNÉES | BRIG. VERIF. NATIONALES | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1838,7 +1834,7 @@ Les tableaux ci-après présentent les résultats 2018 par inter-région, selon 
 (1) :Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits.
 
 <!-- tableau id=p058-t200 pages=58 -->
-B. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D’HABITANTS)
+- **Titre** : B. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D’HABITANTS)
 
 | Département | Nombre d’opérations (V.G. et E.S.F.P) | Total des droits nets (en millions d’euros) | Total des pénalités (en millions d’euros) |
 | --- | --- | --- | --- |
@@ -1874,10 +1870,8 @@ Les résultats du contrôle fiscal international pour l'année 2018 sont en retr
 
 ### 1. EN MATIÈRE DE FISCALITÉ INTERNATIONALE, LE CONTRÔLE DES PRIX DE TRANSFERT DEMEURE UNE COMPOSANTE ESSENTIELLE
 
-### Les résultats en matière de contrôle des prix de transfert restent soutenus
-
 <!-- tableau id=p058-t729 pages=58 -->
-Les résultats en matière de contrôle des prix de transfert restent soutenus
+- **Titre** : Les résultats en matière de contrôle des prix de transfert restent soutenus
 
 |  | 2016 | 2017 | 2018 | Variation 2017/2018 |
 | --- | --- | --- | --- | --- |
@@ -1951,10 +1945,8 @@ En cas de contrôle fiscal portant sur les exercices couverts par l’APP, les i
 
 En 2018, 7 APP ont été signés.
 
-### 2. Le contrôle de la territorialité de l’impôt sur les sociétés a donné lieu à des rectifications en diminution
-
 <!-- tableau id=p060-t442 pages=60 -->
-\2. Le contrôle de la territorialité de l’impôt sur les sociétés a donné lieu à des rectifications en diminution
+- **Titre** : 2. Le contrôle de la territorialité de l’impôt sur les sociétés a donné lieu à des rectifications en diminution
 
 |  | 2016 | 2017 | 2018 | Variation 2017/2018 |
 | --- | --- | --- | --- | --- |
@@ -1970,10 +1962,8 @@ Les rectifications notifiées sur le fondement de l’article 209-I du CGI ont f
 
 Cette sensible baisse s'explique par la prise en compte d’un dossier exceptionnel en 2017, représentant un montant de 1,8 Md€. Les rectifications ont porté sur 181 dossiers (contre 208 dossiers en 2017).
 
-### 3. LA LUTTE CONTRE LES MONTAGES VISANT À DÉLOCALISER LA MATIÈRE IMPOSABLE
-
 <!-- tableau id=p060-t723 pages=60 -->
-\3. LA LUTTE CONTRE LES MONTAGES VISANT À DÉLOCALISER LA MATIÈRE IMPOSABLE
+- **Titre** : 3. LA LUTTE CONTRE LES MONTAGES VISANT À DÉLOCALISER LA MATIÈRE IMPOSABLE
 
 |  | 2016 | 2017 | 2018 | Variation 2017/2018 |
 | --- | --- | --- | --- | --- |
@@ -2079,7 +2069,7 @@ Par ailleurs, depuis l'entrée en vigueur de la loi du 23 octobre 2018 relative 
 - Répartition par nature d’infractions
 
 <!-- tableau id=p063-t246 pages=63 -->
-Suivant leur nature, les infractions ayant motivé en 2018 l’engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2018 l’engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre | Pourcentage |
 | --- | --- | --- |
@@ -2092,8 +2082,9 @@ Suivant leur nature, les infractions ayant motivé en 2018 l’engagement de pou
 
 - Répartition par catégorie socioprofessionnelle
 
-<!-- tableau id=p063-t402 pages=63 unite="(Montants en millions €)" -->
-Les plaintes autorisées par la commission des infractions fiscales en 2018 sont réparties de la manière suivante :
+<!-- tableau id=p063-t402 pages=63 -->
+- **Titre** : Les plaintes autorisées par la commission des infractions fiscales en 2018 sont réparties de la manière suivante :
+- **Unité** : (Montants en millions €)
 
 | Catégorie socioprofessionnelle | Nombre de plaintes | Pourcentage | Droits fraudés › Montants | Droits fraudés › Montants moyens |
 | --- | --- | --- | --- | --- |
@@ -2106,15 +2097,15 @@ Les plaintes autorisées par la commission des infractions fiscales en 2018 sont
 | Dirigeants de sociétés salariés | 139* | 16,89 | 52,1** | 0,37 |
 | Totaux | 823 | 100,00 | 264 | 0,32 |
 
-* Les plaintes « police fiscale » sont recensées sous la rubrique « Dirigeants de sociétés et salariés ».
-
-** Le montant total des droits fraudés ne tient pas compte, compte tenu des caractéristiques de cette procédure, des plaintes « police fiscale ».
+- **Note** : * Les plaintes « police fiscale » sont recensées sous la rubrique « Dirigeants de sociétés et salariés ».
+- **Note** : ** Le montant total des droits fraudés ne tient pas compte, compte tenu des caractéristiques de cette procédure, des plaintes « police fiscale ».
 <!-- /tableau -->
 
 ### 3. PLAINTES POUR ESCROQUERIE FISCALE
 
-<!-- tableau id=p063-t673 pages=63 unite="(Montants en millions €)" -->
-Le nombre de plaintes pour escroquerie fiscale déposées depuis 2010 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+<!-- tableau id=p063-t673 pages=63 -->
+- **Titre** : Le nombre de plaintes pour escroquerie fiscale déposées depuis 2010 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+- **Unité** : (Montants en millions €)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015* | 2016* | 2017* | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2128,10 +2119,8 @@ Le nombre de plaintes pour escroquerie fiscale déposées depuis 2010 et le tota
 <!-- p. 64 -->
 <!-- entete-page: 64 Lutte contre l'évasion et la fraude fiscales DPT ANNEXES PLF 2020 -->
 
-### 4. PROCÉDURES D’OPPOSITION A FONCTION29
-
 <!-- tableau id=p064-t154 pages=64 -->
-\4. PROCÉDURES D’OPPOSITION A FONCTION29
+- **Titre** : 4. PROCÉDURES D’OPPOSITION A FONCTION29
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2158,8 +2147,9 @@ Le montant global des sommes recouvrées est en baisse en 2018, compte tenu de l
 
 A. INDICATEUR DE RECOUVREMENT DES CRÉANCES DE CONTRÔLE SUR PLACE
 
-<!-- tableau id=p064-t564 pages=64 unite="(Montants en millions €)" -->
-Le tableau suivant restitue les taux de recouvrement au 31 décembre 2018 des impôts recouvrés par la DGFIP au titre du contrôle sur place (droits et pénalités d’assiette).
+<!-- tableau id=p064-t564 pages=64 -->
+- **Titre** : Le tableau suivant restitue les taux de recouvrement au 31 décembre 2018 des impôts recouvrés par la DGFIP au titre du contrôle sur place (droits et pénalités d’assiette).
+- **Unité** : (Montants en millions €)
 
 | Année de prise en charge | Sommes prises en charge IR, IS, TVA/autres impôts (1) | Recouvrement effectif IR, IS, TVA/autres impôts (1) | Taux commun de recouvrement (col. 3 / col. 2) x 100 (2) |
 | --- | --- | --- | --- |
@@ -2336,7 +2326,7 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal : :
 <!-- entete-page: 68 Lutte contre l'évasion et la fraude fiscales DPT ANNEXES PLF 2020 -->
 
 <!-- tableau id=p068-t154 pages=68 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -2366,7 +2356,7 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 - par catégorie d’impôt (impôt sur le revenu et prélèvements sociaux, autres impôts d’État).
 
 <!-- tableau id=p068-t500 pages=68 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -2391,8 +2381,9 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 
 RECOUVREMENT SELON L’ANNÉE DE MISE EN RECOUVREMENT DES RAPPELS DE TAXES SUR LE CHIFFRE D’AFFAIRES FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS).
 
-<!-- tableau id=p069-t220 pages=69 unite="(Montants en millions €)" -->
-Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2015 à 2018.
+<!-- tableau id=p069-t220 pages=69 -->
+- **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2015 à 2018.
+- **Unité** : (Montants en millions €)
 
 | Année de mise en recouvre-ment | Sommes mises en recouvremen t | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2411,8 +2402,9 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 
 RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS).
 
-<!-- tableau id=p069-t524 pages=69 unite="(Montants en millions €)" -->
-Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2015 à 2018.
+<!-- tableau id=p069-t524 pages=69 -->
+- **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2015 à 2018.
+- **Unité** : (Montants en millions €)
 
 | Année de mise en recouvre-ment | Sommes mises en recouvremen t | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2524,7 +2516,7 @@ Par conséquent, lorsque des enjeux fiscaux sont identifiés 34, les contrôles 
 | Autres* | 15,1 | 21,1 | 32,3 | 24,2 | 45,5 | 14,5 |
 | TOTAL | 262,5 | 209,2 | 294,3 | 178,3 | 167 | 232,7 |
 
-* Impôts directs locaux, droits d'enregistrement, amendes, ISF, taxe sur les salaires,...
+- **Note** : * Impôts directs locaux, droits d'enregistrement, amendes, ISF, taxe sur les salaires,...
 <!-- /tableau -->
 
 Les contrôles achevés en 2018, ayant pour origine des informations transmises par l'autorité judiciaire, ont permis d'effectuer des rehaussements à hauteur de 527 M€ en droits et pénalités, tout impôt confondu, soit une augmentation de 40% par rapport à 2017. La fluctuation des rehaussements d'une année sur l'autre résulte du caractère aléatoire des conséquences fiscales des dossiers transmis.
@@ -2600,7 +2592,7 @@ La France a adressé 3126 demandes en matière de TVA en 2018, soit une baisse d
 Le délai de réponse de nos partenaires étrangers est stable à 126 jours (123 jours en 2017). L'article 10 du règlement 904/2010 impose des délais pour le traitement des demandes en matière de TVA : le pays requis doit fournir les renseignements le plus rapidement possible, et au plus tard trois mois à compter de la date de réception de la demande.
 
 <!-- tableau id=p074-t708 pages=74 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE DEMANDES | DÉLAI DE RÉPONSE |
 | --- | --- | --- |
@@ -2619,7 +2611,7 @@ La France a reçu 1 985 demandes en matière de TVA en 2018, soit une hausse de 
 Le délai de réponse de la France s’est dégradé à 114 jours (79 jours en 2017).
 
 <!-- tableau id=p075-t222 pages=75 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE DEMANDES | DÉLAI DE RÉPONSE |
 | --- | --- | --- |
@@ -2637,7 +2629,7 @@ La France a adressé 4 745 demandes en matière d’impôts directs en 2018, soi
 Le délai de réponse de nos partenaires étrangers s’est dégradé à 265 jours (243 jours en 2017). L'article 7 de la directive 2011/16 impose des délais pour le traitement des demandes en matière d'impôts directs : le pays requis doit fournir les renseignements le plus rapidement possible, et au plus tard six mois à compter de la date de réception de la demande. En dehors de l'Union européenne, les termes de référence 2016 du Forum mondial sur la transparence et l'échange de renseignements à des fins fiscales prévoient que les juridictions doivent être en mesure de répondre dans les 90 jours à compter de la réception de la demande en fournissant les renseignements requis ou en informant la juridiction requérante du statut de sa demande.
 
 <!-- tableau id=p075-t533 pages=75 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE DEMANDES | DÉLAI DE RÉPONSE |
 | --- | --- | --- |
@@ -2656,7 +2648,7 @@ Le délai de réponse de la France s’est amélioré avec 299 jours (342 jours 
 <!-- entete-page: 76 Lutte contre l'évasion et la fraude fiscales DPT ANNEXES PLF 2020 -->
 
 <!-- tableau id=p076-t140 pages=76 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE DEMANDES | DÉLAI DE RÉPONSE |
 | --- | --- | --- |
@@ -2680,7 +2672,7 @@ Afin de faciliter les échanges, des accords transfrontaliers existent entre la 
 La France a adressé 110 renseignements en matière de TVA en 2018, soit une baisse de 81,70 % par rapport à 2017 (601 renseignements).
 
 <!-- tableau id=p076-t504 pages=76 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE RENSEIGNEMENTS |
 | --- | --- |
@@ -2694,7 +2686,7 @@ Nos 3 principaux partenaires sont :
 La France a reçu 823 renseignements en matière de TVA en 2018, soit une hausse de 30,22 % par rapport à 2017 (632 renseignements).
 
 <!-- tableau id=p076-t700 pages=76 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE RENSEIGNEMENTS |
 | --- | --- |
@@ -2715,7 +2707,7 @@ Les renseignements spontanés reçus par la France font suite, dans une très gr
 La France a adressé 43 renseignements en matière d’impôts directs en 2018, soit une baisse de 10,42 % par rapport à 2017 (48 renseignements).
 
 <!-- tableau id=p077-t257 pages=77 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE RENSEIGNEMENTS |
 | --- | --- |
@@ -2729,7 +2721,7 @@ Nos 3 principaux partenaires sont :
 La France a reçu 21477 renseignements en matière d’impôts directs en 2018, soit une hausse de 136,86 % par rapport à 2017 (9067 renseignements).
 
 <!-- tableau id=p077-t426 pages=77 -->
-Nos 3 principaux partenaires sont :
+- **Titre** : Nos 3 principaux partenaires sont :
 
 | PAYS | NOMBRE DE RENSEIGNEMENTS |
 | --- | --- |
@@ -2868,10 +2860,8 @@ Cette directive vise à fournir aux autorités fiscales des informations concern
 
 Le délai de transposition est fixé au 31 décembre 2019. Les premières déclarations seront déposées par les intermédiaires auprès des administrations fiscales en juillet 2020 pour un premier dépôt par les administrations fiscales dans un registre central européen en septembre 2020.
 
-### 6- DEMANDE DE LA FRANCE VERS L’ÉTRANGER
-
 <!-- tableau id=p081-t192 pages=81-83 -->
-6- DEMANDE DE LA FRANCE VERS L’ÉTRANGER
+- **Titre** : 6- DEMANDE DE LA FRANCE VERS L’ÉTRANGER
 
 | PAYS | ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › IMPOTS DIRECTS › Nb demandes envoyées SAD | ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › IMPOTS DIRECTS › Nb réponses reçues | ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › IMPOTS DIRECTS › Délai | ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › TVA › Nb demandes envoyées SAD | ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › TVA › Nb réponses reçues | ASSISTANCE SUR DEMANDE FRANCE VERS ÉTRANGER (SAD) › TVA › Délai |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2985,10 +2975,8 @@ Le délai de transposition est fixé au 31 décembre 2019. Les premières décla
 <!-- p. 83 -->
 <!-- entete-page: PLF 2020 Lutte contre l'évasion et la fraude fiscales ANNEXES DPT 83 -->
 
-### 7- DEMANDES DE L’ÉTRANGER VERS LA FRANCE
-
 <!-- tableau id=p083-t438 pages=83-84 -->
-7- DEMANDES DE L’ÉTRANGER VERS LA FRANCE
+- **Titre** : 7- DEMANDES DE L’ÉTRANGER VERS LA FRANCE
 
 | PAYS | ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › IMPOTS DIRECTS › Nb demandes reçues EAD | ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › IMPOTS DIRECTS › Nb réponses envoyées | ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › IMPOTS DIRECTS › Délai | ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › TVA › Nb demandes reçues EAD | ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › TVA › Nb réponses envoyées | ASSISTANCE SUR DEMANDE ÉTRANGER VERS FRANCE (EAD) › TVA › Délai |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3044,10 +3032,8 @@ Le délai de transposition est fixé au 31 décembre 2019. Les premières décla
 <!-- p. 84 -->
 <!-- entete-page: 84 Lutte contre l'évasion et la fraude fiscales DPT ANNEXES PLF 2020 -->
 
-### 8- ÉCHANGES SPONTANÉS
-
 <!-- tableau id=p084-t533 pages=84-85 -->
-8- ÉCHANGES SPONTANÉS
+- **Titre** : 8- ÉCHANGES SPONTANÉS
 
 | PAYS | ASSISTANCE SPONTANÉE (SAS et EAS) › IMPOTS DIRECTS › Informations spontanées envoyées SAS | ASSISTANCE SPONTANÉE (SAS et EAS) › IMPOTS DIRECTS › Informations spontanées reçues EAS | ASSISTANCE SPONTANÉE (SAS et EAS) › TVA › Informations spontanées envoyées SAS | ASSISTANCE SPONTANÉE (SAS et EAS) › TVA › Informations spontanées reçues EAS |
 | --- | --- | --- | --- | --- |
@@ -3350,7 +3336,7 @@ L’activité de recouvrement du régime général s’est ainsi engagée, au ti
 En corollaire du renforcement des effectifs affectés à la lutte contre le travail illégal, des objectifs de redressement ambitieux au regard de la précédente COG ont été fixés à l’ACOSS. Pour rappel l’objectif 2017 était de 350M€.
 
 <!-- tableau id=p093-t742 pages=93 -->
-Les objectifs chiffrés prévus par la COG sont les suivants :
+- **Titre** : Les objectifs chiffrés prévus par la COG sont les suivants :
 
 | Indicateurs | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -3474,16 +3460,16 @@ Ces 10 dossiers ont notamment été sélectionnés à partir de signalements fai
 Une analyse des redressements opérés par nature d’infraction de travail dissimulé met en évidence que le principal motif de redressement correspond à de la dissimulation totale de salarié. Il représente 90 % des montants mis en recouvrement en 2018.
 
 <!-- tableau id=p097-t204 pages=97 -->
-Par ailleurs, les redressements opérés dans le cadre de la fraude aux détachements ont également contribué de façon significative aux résultats de l’exercice.
+- **Titre** : Par ailleurs, les redressements opérés dans le cadre de la fraude aux détachements ont également contribué de façon significative aux résultats de l’exercice.
 
 |  | Montants de redressements des fraudes aux détachements |
 | --- | --- |
 | 2016 | 50 965 511 € |
 | 2017 | 40 561 408 € |
 | 2018 | 130 713 348 € |
-<!-- /tableau -->
 
-Source : Acoss - Rapport thématique 2019 – La lutte contre la fraude au prélèvement social
+- **Source** : Acoss - Rapport thématique 2019 – La lutte contre la fraude au prélèvement social
+<!-- /tableau -->
 
 Source : Acoss - Rapport thématique 2019 – La lutte contre la fraude au prélèvement social
 

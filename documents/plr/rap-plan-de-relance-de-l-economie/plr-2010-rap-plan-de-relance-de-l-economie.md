@@ -37,7 +37,6 @@ errata: []
 # PLAN DE RELANCE DE L’ÉCONOMIE
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -302,10 +301,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18-19 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -354,10 +351,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- p. 20 -->
 <!-- entete-page: 20 Programme exceptionnel d’investissement public Programme n° 315 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t254 pages=20-21 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,10 +415,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -460,10 +453,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 | Total des AE consommées | 856 334 000 | 291 456 000 |  | 1 147 790 000 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t208 pages=23 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI 2009 Consommation 2009 | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -495,10 +486,8 @@ Le programme n°315 a pour finalité de porter l’ensemble des actions du plan 
 <!-- p. 24 -->
 <!-- entete-page: 24 Programme exceptionnel d’investissement public Programme n° 315 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p024-t236 pages=24 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -523,10 +512,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p025-t274 pages=25 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,20 +522,16 @@ DÉCRET DE TRANSFERT
 | Total |  |  |  |  |  | 2 905 000 |  | 1 197 591 000 |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p025-t403 pages=25 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/05/2010 |  |  |  |  |  |  |  | 6 800 000 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p025-t511 pages=25 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 |  | Ouvertures | Ouvertures | Ouvertures | Ouvertures | Annulations | Annulations | Annulations | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -559,20 +542,16 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p025-t640 pages=25 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11/02/2010 |  | 20 993 999 |  | 245 046 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p025-t749 pages=25-26 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 |  | Ouvertures | Ouvertures | Ouvertures | Ouvertures | Annulations | Annulations | Annulations | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,10 +567,8 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- p. 26 -->
 <!-- entete-page: 26 Programme exceptionnel d’investissement public Programme n° 315 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t230 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -603,10 +580,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p027-t236 pages=27 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -652,7 +627,7 @@ ACTION n° 04 : Patrimoine
 ### INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat
 
 <!-- tableau id=p029-t256 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -674,7 +649,7 @@ En 2009, le ratio avait été calculé en considérant les crédits consommés p
 ### INDICATEUR 1.2 : Taux de consommation des CP pour l’Etat
 
 <!-- tableau id=p029-t510 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -699,7 +674,7 @@ En 2009, le ratio avait été calculé en considérant les crédits consommés p
 ### INDICATEUR 1.3 : Taux de consommation des AE pour les opérateurs
 
 <!-- tableau id=p030-t148 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -719,7 +694,7 @@ L’information n’a pu être mobilisée par le système d’information Viziap
 ### INDICATEUR 1.4 : Taux de consommation des CP pour les opérateurs
 
 <!-- tableau id=p030-t352 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -741,7 +716,7 @@ L’information n’a pu être mobilisée par le système d’information Viziap
 ### INDICATEUR 2.1 : Nombre d’emplois créés ou sauvegardés
 
 <!-- tableau id=p030-t611 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -806,7 +781,7 @@ Equipements de défense et de sécurité (action n°3) L’impact sur l’emploi
 <!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 315 Programme exceptionnel d’investissement public 33 -->
 
 <!-- tableau id=p033-t177 pages=33 -->
-Patrimoine (action n°4) L’impact sur l’emploi de cette action est estimé à environ 1 871 emplois en 2010. Ces chiffres ont été calculés à partir des ratios répertoriés ci-dessous par famille :
+- **Titre** : Patrimoine (action n°4) L’impact sur l’emploi de cette action est estimé à environ 1 871 emplois en 2010. Ces chiffres ont été calculés à partir des ratios répertoriés ci-dessous par famille :
 
 | Famille | Ratio | Explicitation | Source | Sous-actions concernées |
 | --- | --- | --- | --- | --- |
@@ -827,7 +802,7 @@ Patrimoine (action n°4) L’impact sur l’emploi de cette action est estimé �
 ### INDICATEUR 3.1 : Kilomètres de routes rénovés grâce aux crédits du plan de relance (volet routier)
 
 <!-- tableau id=p033-t640 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -846,7 +821,7 @@ Cet indicateur reflète l’exécution réelle du linéaire de voies routières 
 ### INDICATEUR 3.2 : Kilomètres de voies rénovés grâce aux crédits du plan de relance (volet ferroviaire)
 
 <!-- tableau id=p034-t148 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -862,7 +837,7 @@ Cet indicateur représente le linéaire de voies ferrées ayant fait l’objet d
 ### INDICATEUR 3.3 : Nombre d’établissements universitaires mis aux normes de sécurité / d’accessibilité grâce à la mise en oeuvre du plan de relance (volet universitaire)
 
 <!-- tableau id=p034-t342 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2010 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -880,7 +855,7 @@ La cible 2010 (275 établissements universitaires) étant une estimation proviso
 ### INDICATEUR 3.4 : Nombre de m² du parc immobilier public ayant fait l’objet d’un diagnostic énergétique (volet "Etat exemplaire")
 
 <!-- tableau id=p034-t542 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,7 +891,7 @@ La réalisation 2010 (22 millions de m²) est supérieure à la prévision de la
 ### INDICATEUR 4.1 : Part des collectivités s’étant engagées à augmenter leurs dépenses d’investissement au cours de l’année
 
 <!-- tableau id=p036-t353 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -938,10 +913,8 @@ Le faible nombre de collectivités engagées dans le Plan de relance de l'écono
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p037-t221 pages=37-38 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +977,8 @@ Le faible nombre de collectivités engagées dans le Plan de relance de l'écono
 <!-- p. 39 -->
 <!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 39 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t184 pages=39 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1035,9 +1006,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 494 655 000 |
 | AE reportées sur 2011 |  | 0 |
 | CP reportés sur 2011 |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -1048,10 +1019,8 @@ La totalité des autorisations d’engagement a été soldée.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Infrastructures et équipements civils
-
 <!-- tableau id=p040-t204 pages=40 -->
-ACTION n° 01 : Infrastructures et équipements civils
+- **Titre** : ACTION n° 01 : Infrastructures et équipements civils
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,10 +1028,8 @@ ACTION n° 01 : Infrastructures et équipements civils
 | Crédits de paiement |  | 484 000 000 | 484 000 000 |  | 413 000 000 | 413 000 000 |
 <!-- /tableau -->
 
-### CRÉDITS TRANSFÉRÉS
-
 <!-- tableau id=p040-t316 pages=40 -->
-CRÉDITS TRANSFÉRÉS
+- **Titre** : CRÉDITS TRANSFÉRÉS
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1073,10 +1040,8 @@ CRÉDITS TRANSFÉRÉS
 
 Les crédits ouverts sur cette action ont été transférés à hauteur de 1 500 000 en autorisations d’engagement et 203 900 000 € en crédits de paiement par deux décrets de transferts. Ces décrets de transferts ont permis d’abonder les huit programmes suivants :
 
-### Programme 154 « Economie et développement durable de l’agriculture, de la pêche et des territoires »
-
 <!-- tableau id=p040-t478 pages=40 -->
-Programme 154 « Economie et développement durable de l’agriculture, de la pêche et des territoires »
+- **Titre** : Programme 154 « Economie et développement durable de l’agriculture, de la pêche et des territoires »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1089,10 +1054,8 @@ Ces crédits financent le plan de performance énergétique des exploitations (P
 <!-- p. 41 -->
 <!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 41 -->
 
-### Programme 203 « Infrastructures et services de transport »
-
 <!-- tableau id=p041-t153 pages=41 -->
-Programme 203 « Infrastructures et services de transport »
+- **Titre** : Programme 203 « Infrastructures et services de transport »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1103,10 +1066,8 @@ Programme 203 « Infrastructures et services de transport »
 
 Les transferts représentant 40 M€ de CP concernent les opérations d’entretien routier pour 30 M€ et les opérations d’aménagements portuaires pour 10 M€ financées sur le budget général. Aucune autorisation d’engagement nouvelle n’a été mise en place en 2010, l’intégralité l’ayant été en 2009 (165 M€). Sur l'ensemble des deux années, le total des AE affectées s'élèvent à 165 M€, les AE engagées s'élevant quant à elles à 164,764 M€. Le total des CP mandatés s'élèvent à 162,922 M€. Le taux de consommation des CP au regard des engagements effectués est ainsi de 98,9 % pour le plan de relance (dont 99,9 % pour les opérations d'aménagements portuaires et 98,4 % pour les opérations d'entretien routier).
 
-### Programme 123 « Conditions de vie outre-mer »
-
 <!-- tableau id=p041-t389 pages=41 -->
-Programme 123 « Conditions de vie outre-mer »
+- **Titre** : Programme 123 « Conditions de vie outre-mer »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1161,10 +1122,8 @@ construction d’un établissement pour personnes âgées à Saint Barthélémy,
 
 En dépit d’une consommation très satisfaisante au regard de l’avancement des opérations du plan de relance, les mandatements 2010 s’étant élevés à 35,7 M€, les 85 M€ de crédits de paiement transférés sur l’action 1 se sont avérés excédentaires.
 
-### Programme 122 « Impulsion et coordination de la politique d’aménagement du territoire »
-
 <!-- tableau id=p043-t203 pages=43 -->
-Programme 122 « Impulsion et coordination de la politique d’aménagement du territoire »
+- **Titre** : Programme 122 « Impulsion et coordination de la politique d’aménagement du territoire »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1174,10 +1133,8 @@ Programme 122 « Impulsion et coordination de la politique d’aménagement du t
 
 Le BOP 122 SIC, dans le cadre du plan de relance, a été doté, par décret  n° 2010-557 du 26 mai 2010 de 1 000 000 € en AE et de 1 000 000 € en CP. Ces crédits ont été destinés au financement de travaux d'investissement des collectivités locales.
 
-### Programme 205 « Sécurité et affaires maritimes »
-
 <!-- tableau id=p043-t352 pages=43 -->
-Programme 205 « Sécurité et affaires maritimes »
+- **Titre** : Programme 205 « Sécurité et affaires maritimes »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1189,10 +1146,8 @@ Les crédits obtenus dans le cadre du plan de relance pour des travaux de rénov
 
 La direction interrégionale de la mer (DIRM) Sud-atlantique, en liaison avec le syndicat mixte pour le développement durable de l'estuaire de la Gironde (SMIDDEST), gestionnaire du site, a conduit des travaux sur 5 des 25 travées que comprend la partie annulaire du phare.
 
-### Programme 214 « Soutien de la politique de l’éducation nationale »
-
 <!-- tableau id=p043-t543 pages=43 -->
-Programme 214 « Soutien de la politique de l’éducation nationale »
+- **Titre** : Programme 214 « Soutien de la politique de l’éducation nationale »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1219,10 +1174,8 @@ Au terme de l’opération, 6 775 projets ont été réalisés.
 <!-- p. 44 -->
 <!-- entete-page: 44 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### Programme 192 « Recherche et enseignement supérieur en matière économique et industrielle »
-
 <!-- tableau id=p044-t135 pages=44 -->
-Programme 192 « Recherche et enseignement supérieur en matière économique et industrielle »
+- **Titre** : Programme 192 « Recherche et enseignement supérieur en matière économique et industrielle »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1259,10 +1212,8 @@ Total 92
 
 Ces crédits ont permis de lancer des secteurs de pointe, comme celui du jeu vidéo, pouvant constituer d’importants relais de croissance pour nos entreprises. Les premiers résultats des 92 projets soutenus, le plus souvent portés par des PME, sont prometteurs en termes d’innovation et d’usage des technologies de l'information et de la communication au sein des entreprises.
 
-### Programme 172 « Recherche scientifique et technologiques pluridisciplinaires »
-
 <!-- tableau id=p044-t655 pages=44 -->
-Programme 172 « Recherche scientifique et technologiques pluridisciplinaires »
+- **Titre** : Programme 172 « Recherche scientifique et technologiques pluridisciplinaires »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1297,10 +1248,8 @@ Les crédits ont permis le financement d’appels à projets :
 
 - pour la réalisation de « tutoriels de formation » dans le cadre de l’animation d’espaces publics numériques (services d’intérêt général).
 
-### CRÉDITS VIRÉS
-
 <!-- tableau id=p045-t465 pages=45 -->
-CRÉDITS VIRÉS
+- **Titre** : CRÉDITS VIRÉS
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1310,10 +1259,8 @@ CRÉDITS VIRÉS
 
 Les crédits ouverts sur cette action ont été transférés à hauteur de 6 800 000 en crédits de paiement par 1 décret de virement. Ce décret de virement a permis d’abonder le programme suivant :
 
-### Programme 112 « Impulsion et coordination de la politique d’aménagement du territoire »
-
 <!-- tableau id=p045-t623 pages=45 -->
-Programme 112 « Impulsion et coordination de la politique d’aménagement du territoire »
+- **Titre** : Programme 112 « Impulsion et coordination de la politique d’aménagement du territoire »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1328,10 +1275,8 @@ Par ailleurs, sur décision du Premier ministre en date du 12 octobre 2010, une 
 <!-- p. 46 -->
 <!-- entete-page: 46 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p046-t143 pages=46 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1341,10 +1286,8 @@ GESTION DIRECTE
 
 La prévision de LFI comprend les crédits transférés. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p046-t319 pages=46 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1370,10 +1313,8 @@ La mise en place de ces ressources a fait l’objet du dispositif de contractual
 
 Il convient de noter que compte tenu du critère même de choix des opérations, qui devaient être prêtes afin de permettre l’engagement des marchés en 2009, le plan de relance a essentiellement contribué à anticiper et à accélérer la réalisation de projets, mais n’a pas eu pour effet de contribuer au lancement d’opérations qui n’auraient pas été retenues dans d’autres circonstances.
 
-### 1. Volet routier
-
 <!-- tableau id=p047-t201 pages=47-48 -->
-\1. Volet routier
+- **Titre** : 1. Volet routier
 
 | (en millions d'euros) › Région | (en millions d'euros) › Dept | (en millions d'euros) › Intitulé de l'opération | (en millions d'euros) › RN | PLFR 2009 › AE | PLFR 2009 › CP | Exécution 2009 › affecté | Exécution 2009 › engagé | Exécution 2009 › mandaté | Exécution 2010 › affecté | Exécution 2010 › engagé | Exécution 2010 › mandaté | Exécution cumulée 2009+2010 › affecté | Exécution cumulée 2009+2010 › engagé | Exécution cumulée 2009+2010 › mandaté | Effet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1441,7 +1382,7 @@ Le volet ferroviaire se décompose en trois grandes natures d’opérations :
 -les opérations de régénération du réseau ferré prévues aux contrats de projets ;
 
 <!-- tableau id=p049-t257 pages=49 -->
--les grands projets ferroviaires. Chacun de ces volets fait l’objet d’un tableau détaillé par opération. 2.1 Les opérations de développement
+- **Titre** : -les grands projets ferroviaires. Chacun de ces volets fait l’objet d’un tableau détaillé par opération. 2.1 Les opérations de développement
 
 | (en millions d'euros) › Région | (en millions d'euros) › Intitulé de l'opération | PLFR 2009 › AE | PLFR 2009 › CP | Exécution 2009 › affecté | Exécution 2009 › engagé | Exécution 2009 › mandaté | Exécution 2010 › affecté | Exécution 2010 › engagé | Exécution 2010 › mandaté | Exécution cumulée 2009+2010 (en M€) › affecté | Exécution cumulée 2009+2010 (en M€) › engagé | Exécution cumulée 2009+2010 (en M€) › mandaté | Effet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1466,10 +1407,8 @@ Le volet ferroviaire se décompose en trois grandes natures d’opérations :
 <!-- p. 50 -->
 <!-- entete-page: 50 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-#### 2.2 Les opérations de régénération
-
 <!-- tableau id=p050-t144 pages=50 -->
-2.2 Les opérations de régénération
+- **Titre** : 2.2 Les opérations de régénération
 
 | (en millions d'euros) › Région | (en millions d'euros) › Intitulé de l'opération | PLFR 2009 › AE | PLFR 2009 › CP | Exécution 2009 › affecté | Exécution 2009 › engagé | Exécution 2009 › mandaté | Exécution 2010 › affecté | Exécution 2010 › engagé | Exécution 2010 › mandaté | Exécution cumulée 2009+2010 (en M€) › affecté | Exécution cumulée 2009+2010 (en M€) › engagé | Exécution cumulée 2009+2010 (en M€) › mandaté | Effet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1509,10 +1448,8 @@ Le volet ferroviaire se décompose en trois grandes natures d’opérations :
 <!-- p. 51 -->
 <!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 51 -->
 
-#### 2.3 Les grands projets ferroviaires
-
 <!-- tableau id=p051-t131 pages=51 -->
-2.3 Les grands projets ferroviaires
+- **Titre** : 2.3 Les grands projets ferroviaires
 
 | (en millions d'euros) › Région | (en millions d'euros) › Intitulé de l'opération | PLFR 2009 › AE | PLFR 2009 › CP | Exécution 2009 › affecté | Exécution 2009 › engagé | Exécution 2009 › mandaté | Exécution 2010 › affecté | Exécution 2010 › engagé | Exécution 2010 › mandaté | Exécution cumulée 2009+2010 (en M€) › affecté | Exécution cumulée 2009+2010 (en M€) › engagé | Exécution cumulée 2009+2010 (en M€) › mandaté | Effet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1524,10 +1461,8 @@ Le volet ferroviaire se décompose en trois grandes natures d’opérations :
 
 L’intégralité des ressources a été affectée et engagée. Le total des mandatements fin 2010 pour l’ensemble du volet ferroviaire s’élève à 297,44 M€ pour un engagement total de 300,64 M€, soit un taux de mandatement de prés de 99%. Il convient toutefois de noter que les mandatements réalisés sur les volets CPER-Développement et régénération ont été  strictement conformes aux engagements (222,5 M€) grâce notamment à l’optimisation de l’utilisation des CP par leur redéploiement intra-régional entre opérations ferroviaires du plan de relance (développement et régénération). La légère différence entre les mandatements et engagements totaux résulte pour l’essentiel des mandatements sur le grand projet LGV Est 2ème Phase, faisant l’objet d’un paiement direct de l’AFITF à Réseau ferré de France (RFF), pour lequel les demandes de versements présentées fin 2010 ont été légèrement inférieures à l’engagement total de 35 M€. Le solde des versements interviendra en 2011.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p051-t423 pages=51 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1536,10 +1471,8 @@ DÉPENSES D’INVESTISSEMENT
 
 30 M€ de CP ont été transférés vers le programme 203 au titre d’opérations d’entretien routier relatives à l’entretien préventif et aux grosses réparations des chaussées ainsi qu’à la mise à niveau des matériels et moyens dédiés aux interventions.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p051-t569 pages=51 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1551,10 +1484,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 52 -->
 <!-- entete-page: 52 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### Voies navigables de France (VNF)
-
 <!-- tableau id=p052-t126 pages=52-53 -->
-Voies navigables de France (VNF)
+- **Titre** : Voies navigables de France (VNF)
 
 | (en millions d'euros) › Région | (en millions d'euros) › Opérations | (en millions d'euros) › Voie navigable concernée | PLFR 2009 › AE | PLFR 2009 › CP | Exécution 2009 › Affecté | Exécution 2009 › Engagé | Exécution 2009 › Mandaté | Exécution 2010 › Affecté | Exécution 2010 › Engagé | Exécution 2010 › Mandaté | Exécution cumulée 2009+2010 (en M€) › Affecté | Exécution cumulée 2009+2010 (en M€) › Engagé | Exécution cumulée 2009+2010 (en M€) › Mandaté | Effet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1631,10 +1562,8 @@ Les quatre UMD sont en construction et seront en service début 2012. En janvier
 | Crédits de paiement |  | 126 000 000 | 126 000 000 |  | 55 064 000 | 55 064 000 |
 <!-- /tableau -->
 
-### CRÉDITS TRANSFÉRÉS
-
 <!-- tableau id=p054-t741 pages=54 -->
-CRÉDITS TRANSFÉRÉS
+- **Titre** : CRÉDITS TRANSFÉRÉS
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1648,10 +1577,8 @@ CRÉDITS TRANSFÉRÉS
 
 Les crédits ouverts en LFI et par reports sur cette action ont été transférés à hauteur de 121 820 000 et 24 510 000 en crédits de paiement par deux décrets de transfert, qui ont permis d’abonder les trois programmes suivants :
 
-### Programme 150 « Formations supérieures et recherche universitaire »
-
 <!-- tableau id=p055-t204 pages=55 -->
-Programme 150 « Formations supérieures et recherche universitaire »
+- **Titre** : Programme 150 « Formations supérieures et recherche universitaire »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1712,10 +1639,8 @@ L’enveloppe de 75 M€ comportait une part de 2,5 M€ destinés au plan d’a
 
 - sous condition, des primes versées aux candidats écartés qui ont remis une offre valide à l’issue de la procédure de souscription d’un contrat de partenariat. Sur ces 72,5 M€, 56,5 M€ ont été versés en 2009 et 16,0 M€ en 2010 directement aux opérateurs par le programme 315.
 
-### Programme 231 « Vie étudiante »
-
 <!-- tableau id=p057-t317 pages=57 -->
-Programme 231 « Vie étudiante »
+- **Titre** : Programme 231 « Vie étudiante »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1728,10 +1653,8 @@ Pour l’enseignement supérieur, l’enveloppe globale prévue au titre du plan
 <!-- p. 58 -->
 <!-- entete-page: 58 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### Programme 144 « Environnement et prospective de la prospective de défense »
-
 <!-- tableau id=p058-t135 pages=58 -->
-Programme 144 « Environnement et prospective de la prospective de défense »
+- **Titre** : Programme 144 « Environnement et prospective de la prospective de défense »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1766,10 +1689,8 @@ Crédits transférés par la mission Relance vers le programme 144 de la mission
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t193 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1793,10 +1714,8 @@ Il s’agissait de permettre d’une part au réseau des œuvres universitaires 
 
 L’ensemble des opérations de réhabilitations et de constructions de résidences représente un parc de 2 098 lits. Sur les 16 opérations concernées, 13 ont été livrées en 2010 et 3 seront livrées en 2011 (Lille, Versailles et la cité Kergoat pour le CROUS de Rennes).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p059-t679 pages=59 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1810,10 +1729,8 @@ Les crédits ont été transférés ou redéployés.
 <!-- p. 60 -->
 <!-- entete-page: 60 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t150 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1940,10 +1857,8 @@ Valenciennes
 <!-- p. 62 -->
 <!-- entete-page: 62 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ACTION n° 03 : Equipements de défense et de sécurité
-
 <!-- tableau id=p062-t147 pages=62 -->
-ACTION n° 03 : Equipements de défense et de sécurité
+- **Titre** : ACTION n° 03 : Equipements de défense et de sécurité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1951,10 +1866,8 @@ ACTION n° 03 : Equipements de défense et de sécurité
 | Crédits de paiement |  | 700 000 000 | 700 000 000 |  |  |  |
 <!-- /tableau -->
 
-### CRÉDITS TRANSFÉRÉS
-
 <!-- tableau id=p062-t260 pages=62 -->
-CRÉDITS TRANSFÉRÉS
+- **Titre** : CRÉDITS TRANSFÉRÉS
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1965,10 +1878,8 @@ CRÉDITS TRANSFÉRÉS
 
 Les crédits ouverts sur cette action ont été transférés à hauteur de 700 000 000 en crédits de paiement par 2 décrets de transferts. Ces décrets de transferts ont permis d’abonder les deux programmes suivants :
 
-### Programme 146 « Equipement des forces »
-
 <!-- tableau id=p062-t422 pages=62 -->
-Programme 146 « Equipement des forces »
+- **Titre** : Programme 146 « Equipement des forces »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -1990,10 +1901,8 @@ Dans le cadre du plan de relance de l’économie, les actions lancées en 2009 
 
 De plus, le plan de relance de l’économie a permis de lancer par anticipation des travaux de développement sur le programme satellitaire MUSIS et a donné les moyens de maintenir la cadence de production des avions Rafale. Après les livraisons de tapis de poser pour hélicoptères dès 2009, les livraisons liées aux opérations relance se sont poursuivies en 2010 avec plus de 18 000 munitions de différents types, 15 véhicules ARAVIS, 3 drones SDTI de nouvelle génération, 6 canons dans le cadre de l’opération relative à l’autodéfense des hélicoptères de manœuvre, un kit de blindage pour hélicoptère PUMA. Enfin, en septembre 2010, la mise à flot du BPC « Dixmude » a eu lieu conformément au calendrier prévu, pour une livraison du bâtiment initialement programmée en 2012. Certains de ces matériels ont déjà été projetés sur les théâtres d’opérations extérieures.
 
-### Programme 178 « Préparation et emploi des forces »
-
 <!-- tableau id=p063-t264 pages=63 -->
-Programme 178 « Préparation et emploi des forces »
+- **Titre** : Programme 178 « Préparation et emploi des forces »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2033,10 +1942,8 @@ Au 31 décembre 2010, les dépenses s’établissent à 187 M€ au titre des op
 <!-- p. 64 -->
 <!-- entete-page: 64 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p064-t156 pages=64 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2046,10 +1953,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p064-t319 pages=64 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2057,7 +1962,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p064-t451 pages=64 -->
-606 M€ de CP ont été transférés vers le programme 146 et 94 M€ ont été transférés vers le programmes 178. ACTION n° 04 : Patrimoine
+- **Titre** : 606 M€ de CP ont été transférés vers le programme 146 et 94 M€ ont été transférés vers le programmes 178. ACTION n° 04 : Patrimoine
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2065,10 +1970,8 @@ DÉPENSES D’INVESTISSEMENT
 | Crédits de paiement |  | 144 000 000 | 144 000 000 |  | 1 290 000 | 1 290 000 |
 <!-- /tableau -->
 
-### CRÉDITS TRANSFÉRÉS
-
 <!-- tableau id=p064-t563 pages=64 -->
-CRÉDITS TRANSFÉRÉS
+- **Titre** : CRÉDITS TRANSFÉRÉS
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2079,10 +1982,8 @@ CRÉDITS TRANSFÉRÉS
 
 Les crédits ouverts sur cette action ont été transférés à hauteur de 1 410 000 en autorisations d’engagement et 147 370 000 en crédits de paiement par deux décrets de transfert. Ces décrets de transfert ont permis d’abonder les sept programmes suivants :
 
-### Programme 107 « Administration pénitentiaire »
-
 <!-- tableau id=p064-t725 pages=64 -->
-Programme 107 « Administration pénitentiaire »
+- **Titre** : Programme 107 « Administration pénitentiaire »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2128,7 +2029,7 @@ Sécurité lutte contre les violences
 <!-- entete-page: 66 Programme exceptionnel d’investissement public Programme n° 315 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p066-t155 pages=66 -->
-S’agissant plus spécifiquement de l’outre-mer, ce sont plus de 4,7 M€ qui ont été affectés à la rénovation des établissements pénitentiaires.  Le tableau ci-dessous présente le détail par zone :
+- **Titre** : S’agissant plus spécifiquement de l’outre-mer, ce sont plus de 4,7 M€ qui ont été affectés à la rénovation des établissements pénitentiaires.  Le tableau ci-dessous présente le détail par zone :
 
 | Zone | Montant | Nombre d’opération |
 | --- | --- | --- |
@@ -2185,7 +2086,7 @@ Au total 7,9 M€ de CP ont été réalisés sur ce volet en 2010. Pour mémoire
 ### E) Bilan de la mise en œuvre du plan de relance de l’économie :
 
 <!-- tableau id=p067-t200 pages=67 -->
-La synthèse de l’exécution budgétaire des quatre mesures est la suivante :
+- **Titre** : La synthèse de l’exécution budgétaire des quatre mesures est la suivante :
 
 | Intitulé | AE › Répartition initiale | AE › Engagées 2009 | AE › Engagées 2010 | AE › Cumul engagements | CP › Consommés 2009 | CP › Consommés 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2198,10 +2099,8 @@ La synthèse de l’exécution budgétaire des quatre mesures est la suivante :
 
 Au total, sur les 16 M€ de CP alloués aux opérations plan de relance en 2010, la consommation est de 15 M€.
 
-### Programme 166 « Justice judiciaire »
-
 <!-- tableau id=p067-t387 pages=67 -->
-Programme 166 « Justice judiciaire »
+- **Titre** : Programme 166 « Justice judiciaire »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2239,10 +2138,8 @@ Les opérations de restructuration les plus importantes, dont le montant est sup
 
 - la mise en accessibilité et des aménagements intérieurs du palais de justice d’Auxerre (1,49 M€) dont la première phase a été livrée en décembre 2009 et la dernière phase de travaux s’est achevée le 31 mars 2010. Sur les 47 opérations que compte le plan de relance judiciaire, 15 ont été achevées en 2009 et 28 en 2010. La clôture des quatre dernières opérations, en 2011, ainsi que les derniers règlements nécessaires solderont ce programme exceptionnel.
 
-### Programme 131 « Création »
-
 <!-- tableau id=p068-t404 pages=68 -->
-Programme 131 « Création »
+- **Titre** : Programme 131 « Création »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2252,10 +2149,8 @@ Programme 131 « Création »
 
 En complément du décret de transfert du 26 mai 2010 (0,5 M€ en AE et 1,88 M€ en CP), 0,57 M€ de CP issus du Plan de relance de l’économie avaient été reportés de la gestion 2009 sur la gestion 2010 ; ce qui a porté le total des CP Relance ouverts en 2010 à 2,45 M€. Par rapport aux prévisions d’exécution 2010, les AE n’ont pas pu être engagées et les CP ont été liquidés à hauteur de 80 %. En effet, 0,5 M€ en AE=CP, transférés en mai 2010, n’ont pu être exécutés en raison du retard accusé par l’opération de réhabilitation du Théâtre de Béthune. Ces crédits ont été reportés sur la gestion 2011. Hormis cette opération, les crédits Relance 2010 ont été exécutés à 100%. Cet excellent niveau de consommation de crédits a été permis grâce au redéploiement de crédits au bénéfice de deux opérations qui connaissaient une réalisation plus rapide (le Mobilier national à Paris et La Fabrique à Nantes). Au global sur les deux exercices 2009 et 2010, les 17 opérations du programme “ Création ” inscrites au titre du Plan de relance de l’économie ont connu un taux global de réalisation de 95 % en AE et 93 % en CP. Ces crédits auront permis une accélération significative des travaux de mise en sécurité de dix établissements du spectacle vivant et des arts plastiques situés en région parisienne ; de même, ils auront rendu possible la réalisation de six opérations d’investissement suivies par quatre DRAC en lien avec les collectivités territoriales, dont particulièrement les travaux d’aménagement du Couvent des Ursulines, au bénéfice du Centre national chorégraphique de Montpellier, et La Fabrique à Nantes.
 
-### Programme 175 « Patrimoines »
-
 <!-- tableau id=p068-t724 pages=68 -->
-Programme 175 « Patrimoines »
+- **Titre** : Programme 175 « Patrimoines »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2285,10 +2180,8 @@ Ardenne (0,04 M€ en CP 2010, pour un montant total Relance de 1,4 M€ en AE e
 
 Cité internationale de la danse à Montpellier (0,13 M€ en CP 2010, pour un montant total Relance de 0,4 M€ en AE et 0,5 M€ en CP) en région Languedoc-Roussillon, ou encore la restauration du clocher, de la couverture et de la charpente du transept de l'Abbatiale de Beaulieu-sur-Dordogne (0,2 M€ en CP 2010, pour un montant total Relance de 0,8 M€ en CP 2010) en région Limousin.
 
-### Programme 224 « Transmission des savoirs et démocratisation de la culture »
-
 <!-- tableau id=p069-t692 pages=69 -->
-Programme 224 « Transmission des savoirs et démocratisation de la culture »
+- **Titre** : Programme 224 « Transmission des savoirs et démocratisation de la culture »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2304,10 +2197,8 @@ En 2010, le taux de consommation des crédits du Plan de relance de l’économi
 
 En 2010, sur l’action 4 “ accès à la culture ”, 1,99 M€ de CP ont été exécutés pour la poursuite des travaux de modernisation et d’embellissement du Palais des festivals de Cannes et 0,63 M€ pour la rénovation du Théâtre d’Antibes. Le calendrier des travaux relatifs à la banque numérique du patrimoine martiniquais ayant pris du retard, la collectivité territoriale n’a pas été en mesure de consommer les derniers CP (ce sera fait en 2011). Sur l’action 1 “ soutien aux établissements d’enseignement supérieur et insertion professionnelle ”, les opérations des trois écoles ont été clôturées. Ces trois écoles (le conservatoire national supérieur de musique et danse de Lyon (CNSMDL) et les écoles nationales supérieures d’architecture de Rouen et de Bordeaux) avaient bénéficié des crédits du plan de relance pour réaliser des travaux de mise aux normes de sécurité. En titre 5, au titre du Plan de relance, ont également été clôturées les deux opérations pour les travaux culturels pour deux écoles nationales d’art : la Villa Arson à Nice (travaux d’étanchéité des terrasses intermédiaires et basses) ainsi que l’école nationale de la photographie d’Arles (réhabilitation et extension).
 
-### Programme 212 « Soutien de la politique de défense »
-
 <!-- tableau id=p070-t353 pages=70 -->
-Programme 212 « Soutien de la politique de défense »
+- **Titre** : Programme 212 « Soutien de la politique de défense »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2317,10 +2208,8 @@ Programme 212 « Soutien de la politique de défense »
 
 Les 30 K€ transférés en 2010 du programme 315 action 04-03 Patrimoine « Immobilier de la défense » correspondent à une opération d’aménagement d’ampleur limitée qui avait été décidée fin 2009 et n’avait pu être engagée à cette date. Les travaux sont en cours et en bonne voie d’achèvement au début de l’année 2011.
 
-### Programme 309 « Entretien des bâtiments de l’Etat »
-
 <!-- tableau id=p070-t502 pages=70 -->
-Programme 309 « Entretien des bâtiments de l’Etat »
+- **Titre** : Programme 309 « Entretien des bâtiments de l’Etat »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -2336,7 +2225,7 @@ La dotation de 320 000€ en AE et 100 320 000 € en CP se décompose comme sui
 - Les enveloppes de CP pour 100 320 000€ ont eu pour but de couvrir les engagements effectuées en 2009 et 2010.
 
 <!-- tableau id=p070-t691 pages=70 -->
-Les CP couvriront les restes à liquider, c’est à dire les AE affectées non engagées (les restes à engager) et les AE engagées (les restes à mandater).
+- **Titre** : Les CP couvriront les restes à liquider, c’est à dire les AE affectées non engagées (les restes à engager) et les AE engagées (les restes à mandater).
 
 |  | Crédits alloués Plan de relance depuis 2009 | Conso plan de relance 2009 | Conso plan de relance 2010 | Marqueur de la conso totale | non consommé |
 | --- | --- | --- | --- | --- | --- |
@@ -2347,10 +2236,8 @@ Les CP couvriront les restes à liquider, c’est à dire les AE affectées non 
 <!-- p. 71 -->
 <!-- entete-page: PLR 2010 Programme exceptionnel d’investissement public JUSTIFICATION AU PREMIER EURO Programme n° 315 71 -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p071-t143 pages=71 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2360,20 +2247,16 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p071-t306 pages=71 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  |  | 142 708 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t402 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2421,10 +2304,8 @@ Le programme « soutien exceptionnel à l’activité économique et à l’empl
 <!-- p. 75 -->
 <!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi RAPPORT ANNUEL DE PERFORMANCES Programme n° 316 75 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p075-t189 pages=75 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2458,10 +2339,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p076-t254 pages=76 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2485,10 +2364,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 77 -->
 <!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi CRÉDITS DU PROGRAMME Programme n° 316 77 -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p077-t254 pages=77 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2514,10 +2391,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p078-t255 pages=78 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -2539,10 +2414,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total des AE consommées |  | 2 943 841 781 | 2 724 160 650 |  | 5 668 002 431 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p078-t516 pages=78 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -2567,10 +2440,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 79 -->
 <!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi CRÉDITS DU PROGRAMME Programme n° 316 79 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p079-t236 pages=79 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2593,10 +2464,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p080-t274 pages=80 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2608,30 +2477,24 @@ DÉCRET DE TRANSFERT
 | Total |  |  |  |  |  | 1 180 842 538 |  | 1 180 842 538 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p080-t439 pages=80 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/09/2010 |  | 127 000 000 |  | 127 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p080-t547 pages=80 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11/02/2010 |  | 336 697 569 |  | 572 869 727 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p080-t656 pages=80 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2643,10 +2506,8 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- p. 81 -->
 <!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi CRÉDITS DU PROGRAMME Programme n° 316 81 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p081-t137 pages=81 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2658,10 +2519,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p082-t236 pages=82 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2722,7 +2581,7 @@ ACTION n° 07 : Distribution de chèques emploi-services universels préfinancé
 ### INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat
 
 <!-- tableau id=p084-t256 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2742,7 +2601,7 @@ En 2009, le ratio avait été calculé en considérant les crédits consommés p
 ### INDICATEUR 1.2 : Taux de consommation des CP pour l’Etat
 
 <!-- tableau id=p084-t546 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2765,7 +2624,7 @@ En 2009, le ratio avait été calculé en considérant les crédits consommés p
 ### INDICATEUR 1.3 : Taux de consommation des AE pour les opérateurs
 
 <!-- tableau id=p085-t148 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2785,7 +2644,7 @@ L’information n’a pu être mobilisée par le système d’information Viziap
 ### INDICATEUR 1.4 : Taux de consommation des CP pour les opérateurs
 
 <!-- tableau id=p085-t351 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2807,7 +2666,7 @@ L’information n’a pu être mobilisée par le système d’information Viziap
 ### INDICATEUR 2.1 : Nombre d’emplois créés ou sauvegardés
 
 <!-- tableau id=p085-t609 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2869,7 +2728,7 @@ concernées par la mesure – 1 600 heures de travail par an – aboutit à un o
 ### INDICATEUR 3.1 : Nombre d’entreprises bénéficiaires du dispositif et montant global des garanties accordées
 
 <!-- tableau id=p087-t455 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2895,7 +2754,7 @@ En 2010, les garanties étaient accordées sur crédits 2010 par le fonds de sé
 ### INDICATEUR 4.1 : Montant des avances versées sur marchés publics
 
 <!-- tableau id=p088-t215 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2911,7 +2770,7 @@ La mesure relative aux avances sur marchés publics ne concernait que la gestion
 ### INDICATEUR 5.1 : Part des véhicules neufs bénéficiant de l’aide au remplacement des véhicules anciens
 
 <!-- tableau id=p088-t421 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2921,7 +2780,7 @@ La mesure relative aux avances sur marchés publics ne concernait que la gestion
 ### INDICATEUR 5.2 : Evolution du nombre de véhicules neufs immatriculés (en glissement trimestriel)
 
 <!-- tableau id=p088-t534 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2946,7 +2805,7 @@ Le nombre d’immatriculations en 2009 a été de 2 268 000 et de 2 199 000 en 2
 ### INDICATEUR 6.1 : Nombre d’embauches ayant bénéficié de la mesure
 
 <!-- tableau id=p089-t203 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2960,7 +2819,7 @@ L’indicateur comptabilise le nombre d’entrées dans le dispositif « aide à
 ### INDICATEUR 6.2 : Taux de croissance de l’emploi dans les TPE rapporté au taux de croissance de l’emploi dans l’ensemble des autres entreprises avant et après la mise en oeuvre de la mesure
 
 <!-- tableau id=p089-t362 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2976,7 +2835,7 @@ Mode de calcul : Les données produites par Pôle emploi sont calculées par tai
 ### INDICATEUR 7.1 : Nombre de personnes entrées dans les différents dispositifs financés par le plan de relance
 
 <!-- tableau id=p089-t634 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3021,7 +2880,7 @@ Il s’agit des seuls dispositifs financés dans le cadre du FISO (Fonds d’inv
 ### INDICATEUR 8.1 : Montant des investissements réalisés par le FSI
 
 <!-- tableau id=p090-t521 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3041,10 +2900,8 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p092-t221 pages=92 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3070,10 +2927,8 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 <!-- p. 93 -->
 <!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 93 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p093-t184 pages=93 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3101,9 +2956,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 1 614 027 189 |
 | AE reportées sur 2011 |  | 0 |
 | CP reportés sur 2011 |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -3114,10 +2969,8 @@ La totalité des autorisations d’engagement a été soldée.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Financement des petites et moyennes entreprises
-
 <!-- tableau id=p094-t204 pages=94 -->
-ACTION n° 01 : Financement des petites et moyennes entreprises
+- **Titre** : ACTION n° 01 : Financement des petites et moyennes entreprises
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3125,10 +2978,8 @@ ACTION n° 01 : Financement des petites et moyennes entreprises
 | Crédits de paiement |  |  |  |  | 10 000 000 | 10 000 000 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p094-t303 pages=94 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3138,10 +2989,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p094-t466 pages=94 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3164,7 +3013,7 @@ Le fonds a été créé par l’article 21 de la LFR du 20 avril 2009. Ce fonds 
 <!-- /tableau -->
 
 <!-- tableau id=p095-t439 pages=95 -->
-La mesure n’a pas été reconduite en 2010 et n’a concerné que la gestion 2009. ACTION n° 03 : Aide au remplacement des véhicules anciens
+- **Titre** : La mesure n’a pas été reconduite en 2010 et n’a concerné que la gestion 2009. ACTION n° 03 : Aide au remplacement des véhicules anciens
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3172,10 +3021,8 @@ La mesure n’a pas été reconduite en 2010 et n’a concerné que la gestion 2
 | Crédits de paiement |  | 240 000 000 | 240 000 000 |  | 669 065 265 | 669 065 265 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p095-t538 pages=95 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3185,10 +3032,8 @@ GESTION DIRECTE
 
 Le total des crédits ouverts au titre de la gestion 2010 en faveur de la « prime à la casse » s’élèvent à 669,07 M€. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p095-t714 pages=95 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3215,10 +3060,8 @@ Les crédits ont été versés à l’ASP qui est chargé d’assurer le suivi e
 | Crédits de paiement |  | 410 000 000 | 410 000 000 |  | 246 522 903 | 246 522 903 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p096-t512 pages=96 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3228,10 +3071,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p096-t674 pages=96 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3243,10 +3084,8 @@ Les frais de fonctionnement facturés par Pôle emploi pour la gestion de l’AT
 <!-- p. 97 -->
 <!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 97 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p097-t150 pages=97 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3273,10 +3112,8 @@ En 2010 l’opérateur a ainsi versé 529,9 M€ aux TPE en 2010 au titre de cet
 <!-- p. 98 -->
 <!-- entete-page: 98 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### CRÉDITS TRANSFÉRÉS
-
 <!-- tableau id=p098-t143 pages=98 -->
-CRÉDITS TRANSFÉRÉS
+- **Titre** : CRÉDITS TRANSFÉRÉS
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -3290,10 +3127,8 @@ CRÉDITS TRANSFÉRÉS
 
 Les crédits ouverts sur cette action ont été transférés à hauteur de 1 180 842 538 en autorisations d’engagement et 1 180 842 538 en crédits de paiement. Ces décrets de transferts ont permis d’abonder les cinq programmes suivants :
 
-### Programme 218 « Conduite et pilotage des politiques économiques »
-
 <!-- tableau id=p098-t343 pages=98 -->
-Programme 218 « Conduite et pilotage des politiques économiques »
+- **Titre** : Programme 218 « Conduite et pilotage des politiques économiques »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -3303,10 +3138,8 @@ Programme 218 « Conduite et pilotage des politiques économiques »
 
 Le programme 218 a bénéficié d’une ouverture de crédits en autorisations d’engagement et en crédits de paiement à hauteur de 215 738€. Cette ouverture correspond au cofinancement, par le ministère chargé de la mise en œuvre du plan de relance, des actions de promotion du dispositif Zéro charges, réalisées par le SIRCOM des ministères économique et financier.
 
-### Programme 102 « Accès et retour à l’emploi »
-
 <!-- tableau id=p098-t490 pages=98 -->
-Programme 102 « Accès et retour à l’emploi »
+- **Titre** : Programme 102 « Accès et retour à l’emploi »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -3328,20 +3161,16 @@ Par les décrets n° 2010-1076, 2010-1339 et 2010-1498 des 10 septembre, 8 novem
 
 Ainsi, à compter du 1er avril 2009, instruction avait été donnée pour que les nouveaux CAE signés soient subventionnés en moyenne à 90% du SMIC horaire brut au lieu des 70% usuels, cette majoration devant être financée par le Plan de relance. Le marché de l'emploi ne donnant pas de signaux de reprise durable en 2010, cette mesure a été reconduite pour toutes les embauches réalisées en contrat aidé non marchand (contrat unique d'insertion du secteur non marchand et contrat d'accompagnement dans l'emploi dans les DOM) au cours de l'exercice 2010. Pour éviter une gestion trop complexe des contrats aidés, le financement de la majoration du taux d’aide n’a pas été effectué directement depuis la mission Plan de relance, ce qui aurait supposé une double imputation budgétaire des aides apportées et rendu très complexe la procédure de prescription, alors que l’objet de cette mesure était de faciliter l’entrée en contrats aidés. Le choix a donc été fait de transférer les crédits afférents sur le programme 102 « Accès et retour à l’emploi » relevant du ministère chargé de l’emploi. Afin d’en simplifier le calcul, la mesure est conçue comme un financement forfaitaire complémentaire accordé par mois travaillé quelle que soit la durée hebdomadaire de travail effective ou le taux de financement, ces décisions relevant in fine du prescripteur du contrat aidé, qui peut moduler l’un et l’autre. Le montant forfaitaire s’établit à 20% du SMIC pour 20 heures hebdomadaires (plancher légal du temps de travail en contrat aidé), ce qui correspond à la majoration du taux d’aide d’un contrat non-marchand de 70% (taux moyen prévu en temps normal) à 90%. En 2010, 374 667 CUI-CAE et 28 101 CAE dans les DOM ont été signés. La durée moyenne de ces contrats signés en 2010 est de 8,62 mois. Les moyens transférés depuis le programme 316 vers le programme 102 pour le financement de cette mesure ont en outre servi à la couverture du coût de la majoration des contrats prescrits entre le 1er avril et le 31 décembre 2009.
 
-### Majoration du taux d’aide des CAE : coût en 2010 des entrées de 2009 – AE = CP
-
 <!-- tableau id=p099-t438 pages=99 -->
-Majoration du taux d’aide des CAE : coût en 2010 des entrées de 2009 – AE = CP
+- **Titre** : Majoration du taux d’aide des CAE : coût en 2010 des entrées de 2009 – AE = CP
 
 | Entrées prises en charge | Effectif moyen mensuel (1) | Coût forfaitaire mensuel (2) | Taux de rupture (3) | Crédits consommés (1) x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
 | 211 220 | 62 860 | 153,6 | 12,63 % | 101,23 M€ |
 <!-- /tableau -->
 
-### Majoration du taux d’aide des CAE : coût en 2010 des entrées de 2010 – AE = CP
-
 <!-- tableau id=p099-t532 pages=99 -->
-Majoration du taux d’aide des CAE : coût en 2010 des entrées de 2010 – AE = CP
+- **Titre** : Majoration du taux d’aide des CAE : coût en 2010 des entrées de 2010 – AE = CP
 
 | Entrées prises en charge | Effectif moyen mensuel (1) | Coût forfaitaire mensuel (2) | Taux de rupture (3) | Crédits consommés (1) x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
@@ -3350,10 +3179,8 @@ Majoration du taux d’aide des CAE : coût en 2010 des entrées de 2010 – AE 
 
 Par ailleurs, dans le cadre du Plan « Rebond vers l'emploi » à destination des demandeurs d'emploi arrivant au terme de leurs droits à l’assurance chômage et se trouvant sans solution d’emploi ou de revenu, il a été décidé d’élargir la programmation des contrats aidés marchands et non marchands au-delà des flux annuels prévus en LFI pour 2010 (360.000 contrats non marchands et 50.000 contrats marchands).
 
-### Embauches réalisées en contrats aidés en 2010
-
 <!-- tableau id=p099-t682 pages=99 -->
-Embauches réalisées en contrats aidés en 2010
+- **Titre** : Embauches réalisées en contrats aidés en 2010
 
 | Type de contrat | Enveloppe de LFI | Entrées prises en charge |
 | --- | --- | --- |
@@ -3415,10 +3242,8 @@ Dans le cadre du Plan « Agir pour la jeunesse », l’enveloppe initiale destin
 
 Dans le cadre du Plan « Agir pour la jeunesse », une dotation de 35 M€ en autorisations d’engagement et en crédits de paiement est venue abonder l’enveloppe initiale du programme 102 de 55 M€ pour le financement des allocations CIVIS, versées aux jeunes inscrits dans un parcours d’insertion prévu par le CIVIS pendant les périodes durant lesquelles ils ne perçoivent ni une rémunération au titre d'un emploi ou d'un stage, ni une autre allocation. Cette dotation supplémentaire a permis d’une part le relèvement des plafonds de versement de l’allocation pour l’ensemble des bénéficiaires de l’allocation en 2010 (soit 450€ par mois ou 1 800€ par an contre 300€ par mois ou 900€ par an pour l'allocation CIVIS « classique ») et d’autre part, l’augmentation du nombre de bénéficiaires de l’allocation. Ainsi, en 2010, parmi les 477 000 jeunes éligibles dans l’année, 207 000 ont pu bénéficier au moins une fois du versement de l’allocation CIVIS, contre 177 983 en 2009. La dépense s’établit pour ce dispositif à 34,8 M€ en autorisations d’engagement et en crédits de paiement portant ainsi l’exécution totale des allocations CIVIS à 86,75 M€ en autorisations d’engagement et en crédits de paiement. En moyenne, 42 000 jeunes ont bénéficié chaque mois de l’allocation CIVIS, pour un montant mensuel moyen de 172 € par versement.
 
-### Programme 103 « Accompagnement des mutations économiques et développement de l’emploi »
-
 <!-- tableau id=p101-t758 pages=101 -->
-Programme 103 « Accompagnement des mutations économiques et développement de l’emploi »
+- **Titre** : Programme 103 « Accompagnement des mutations économiques et développement de l’emploi »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -3441,10 +3266,8 @@ Mis en place, à titre expérimental, par l'ordonnance n° 2006-339 du 23 mars 2
 
 Les versements ont bénéficié d’un double financement par le programme 103 et le programme 316  « Soutien exceptionnel à l’activité économique et à l’emploi ». Toutefois la dépense est globalement rattachée au volet relance en raison de la gestion effectuée au second semestre 2010 sur le programme 103 en substitution de l’exécution de la dépense depuis le programme 316. Les crédits reportés (122,6 M€) ont été intégralement consommés au titre des dispositifs décrits dans la partie « gestion directe ».
 
-### Programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail »
-
 <!-- tableau id=p102-t719 pages=102 -->
-Programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail »
+- **Titre** : Programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -3477,10 +3300,8 @@ Les publics concernés :
 
 (*) Achat de matériels (serveurs notamment), sécurisation de l’application « Parcours 3 », mise à niveau du système d’échange de « Parcours 3 », modification de l’application « Parcours 3 ».
 
-### Programme 214 « Soutien de la politique de l’éducation nationale »
-
 <!-- tableau id=p103-t428 pages=103 -->
-Programme 214 « Soutien de la politique de l’éducation nationale »
+- **Titre** : Programme 214 « Soutien de la politique de l’éducation nationale »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -3506,10 +3327,8 @@ Le plan « Agir pour la jeunesse » pour la période 2010-2013 prévoit un dispo
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p104-t193 pages=104 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3536,10 +3355,8 @@ Une mission décidée dans le cadre du  Plan de relance de l’économie du prog
 
 Le reste des dépenses de fonctionnement a couvert essentiellement les frais de gestion des dispositifs détaillés dans la partie relative aux dépenses d’intervention. La part de frais de gestion est mentionnée pour chacun des dispositifs lorsque cela était possible.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p104-t640 pages=104 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3573,7 +3390,7 @@ Cette allocation avait été supprimée au 1er janvier 2009. En raison de la cri
 En 2010, le nombre d’entrées dans le dispositif s’établit à 21 000. Au total, l’effectif moyen journalier de l’allocation au cours de l’année 2010 s’élève à 18 114. Pôle Emploi a versé 187,5 M€ en 2010 au titre de ce dispositif. Le solde de la dépense pour 2009 a été payé au 1er trimestre 2010.
 
 <!-- tableau id=p105-t688 pages=105 -->
-AER : coût en 2010 des entrées 2009  – AE = CP
+- **Titre** : AER : coût en 2010 des entrées 2009  – AE = CP
 
 | Effectif moyen journalier (1) | Coût unitaire moyen journalier (2) | Exécution du dispositif (1) x (2) x 365 |
 | --- | --- | --- |
@@ -3581,7 +3398,7 @@ AER : coût en 2010 des entrées 2009  – AE = CP
 <!-- /tableau -->
 
 <!-- tableau id=p105-t759 pages=105 -->
-AER : coût en 2010 des entrées 2010  – AE = CP
+- **Titre** : AER : coût en 2010 des entrées 2010  – AE = CP
 
 | Effectif moyen journalier (1) | Coût unitaire moyen journalier (2) | Exécution du dispositif (1) x (2) x 365 |
 | --- | --- | --- |
@@ -3600,7 +3417,7 @@ Le décret du 27 mars 2009 instituant une prime exceptionnelle pour certains sal
 Cette prime est accordée lorsque le salarié justifie, au cours des 28 mois qui précèdent la date de sa perte involontaire d’emploi, d’une période d’activité salariée au moins égale à 2 mois à temps plein et inférieure à 4 mois, soit la durée d’affiliation minimale au régime d’assurance chômage ouvrant droit à l’allocation d’assurance chômage. Cette aide est versée en une fois par Pôle emploi, avec lequel l’État a conclu une convention.
 
 <!-- tableau id=p106-t338 pages=106 -->
-En 2010, Pôle Emploi a versé, frais de gestion inclus (0,1 M€), 11,6 M€ pour un total de 23 217 bénéficiaires.
+- **Titre** : En 2010, Pôle Emploi a versé, frais de gestion inclus (0,1 M€), 11,6 M€ pour un total de 23 217 bénéficiaires.
 
 | Nombre de bénéficiaires de la prime exceptionnelle en 2010 (1) | Crédits exécutés au titre de cette prime en 2010 (1) x 500 |
 | --- | --- |
@@ -3620,7 +3437,7 @@ La mesure est cofinancée à part égale par le fonds paritaire de sécurisation
 Pôle Emploi a versé 69 M€ en 2010 au titre de la part État de l’AFDEF. En 2010, le nombre d’entrées dans le dispositif, intervenues pour la plupart en fin d’exercice, s’établit à 10 400.
 
 <!-- tableau id=p106-t701 pages=106 -->
-AFDEF : coût 2010 des entrées 2009 – AE = CP
+- **Titre** : AFDEF : coût 2010 des entrées 2009 – AE = CP
 
 | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Part prise en charge par l’État (3) = (2) x 50% | Crédits exécutés (1) x (3) x 12 |
 | --- | --- | --- | --- |
@@ -3631,7 +3448,7 @@ AFDEF : coût 2010 des entrées 2009 – AE = CP
 <!-- entete-page: PLR 2010 Soutien exceptionnel à l’activité économique et à l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 316 107 -->
 
 <!-- tableau id=p107-t128 pages=107 -->
-AFDEF : coût 2010 des entrées 2010 – AE = CP
+- **Titre** : AFDEF : coût 2010 des entrées 2010 – AE = CP
 
 | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Part prise en charge par l’État (3) = (2) x 50% | Crédits exécutés (1) x (3) x 12 |
 | --- | --- | --- | --- |
@@ -3688,7 +3505,7 @@ Annoncée par le Président de la République le 24 avril 2009, et créée par l
 Le tiers de l’aide est accordé à l’issue des trois premiers mois d’exécution du contrat d’apprentissage et le solde à l’issue du sixième mois d’exécution du contrat. L’aide est versée par Pôle emploi, avec lequel l’État a conclu une convention. La demande d’aide est adressée à Pôle emploi à l’issue des deux mois qui suivent l’embauche.
 
 <!-- tableau id=p108-t517 pages=108 -->
-Pôle emploi a constaté une dépense réelle de 100,46 M€ au titre des aides versées en 2010 pour 92 404 embauches prises en charge en 2010.
+- **Titre** : Pôle emploi a constaté une dépense réelle de 100,46 M€ au titre des aides versées en 2010 pour 92 404 embauches prises en charge en 2010.
 
 | Nombre d’embauche prises en charge en 2010 (1) | Montant moyen versé (2) | Dépense réelle de l’opérateur (1) x (2) |
 | --- | --- | --- |
@@ -3731,7 +3548,7 @@ Cette mesure fait partie du « Plan d’urgence pour l’emploi des jeunes ». L
 L’aide est versée par l’Agence de services et de paiement (ASP), avec laquelle l’État a conclu une convention. L’aide est versée en deux fois : 1 500 € dans le mois suivant la date de réception du dossier lorsque celui-ci est accepté et 1 500 € dès lors que le contrat de travail a été maintenu pendant au minimum six mois. La demande de l’aide est adressée à l’ASP dans les quatre mois suivant la conclusion du contrat de travail.
 
 <!-- tableau id=p109-t727 pages=109 -->
-L’ASP a versé 12,1 M€ de primes en 2010, soit :
+- **Titre** : L’ASP a versé 12,1 M€ de primes en 2010, soit :
 
 | Nombre d’embauches prises en charge en 2010 | Montant moyen versé | Exécution du dispositif |
 | --- | --- | --- |
@@ -3752,7 +3569,7 @@ Le contrat initiative emploi (CIE) est un contrat aidé du secteur marchand visa
 En 2009, 42 104 contrats, ont été signés et pris en charge par l’ASP. Aucune prise en charge n’a eu lieu en 2010. La durée moyenne prévue des contrats signés est de 11,0 mois pour un taux de prise en charge moyen à 44,8% du SMIC horaire sur la base d’une durée hebdomadaire de travail de 33,7 heures. Le montant moyen de l’aide versée pour ces contrats est donc de 576,0 € par mois.
 
 <!-- tableau id=p110-t342 pages=110 -->
-CIE jeunes : coût en 2010 des entrées 2009 – AE = CP
+- **Titre** : CIE jeunes : coût en 2010 des entrées 2009 – AE = CP
 
 | Entrées prises en charge en 2010 | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Coût total en 2010 (1) x (2) x 12 |
 | --- | --- | --- | --- |
@@ -3772,7 +3589,7 @@ Le contrat d’accompagnement dans l’emploi (CAE) est un contrat aidé réserv
 Au cours du second semestre 2009, 15.591 contrats, conclus principalement au dernier trimestre 2009, ont été signés et pris en charge par l’ASP. En 2010, 1 311 contrats ont été pris en charge dans les DOM uniquement. La durée moyenne prévue des contrats signés est de 13,7 mois pour un taux de prise en charge moyen à 90,0% du SMIC horaire sur la base d’une durée hebdomadaire de travail de 27,6 heures. Le montant moyen de l’aide versée pour ces contrats est donc de 961,3 €.
 
 <!-- tableau id=p110-t685 pages=110 -->
-CAE passerelle : coût en 2010 des entrées 2009 et 2010 – AE = CP
+- **Titre** : CAE passerelle : coût en 2010 des entrées 2009 et 2010 – AE = CP
 
 | Entrées prises en charge en 2010 | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Coût total en 2010 (1) x (2) x 12 |
 | --- | --- | --- | --- |
@@ -3823,10 +3640,8 @@ Cette dépense a été intégralement prise en charge par le programme 316 en 20
 <!-- p. 112 -->
 <!-- entete-page: 112 Soutien exceptionnel à l’activité économique et à l’emploi Programme n° 316 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ACTION n° 06 : Fonds stratégique d’investissement
-
 <!-- tableau id=p112-t147 pages=112 -->
-ACTION n° 06 : Fonds stratégique d’investissement
+- **Titre** : ACTION n° 06 : Fonds stratégique d’investissement
 
 |  | Prévision LFI | Prévision LFI | Prévision LFI | Réalisation | Réalisation | Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3836,7 +3651,7 @@ ACTION n° 06 : Fonds stratégique d’investissement
 <!-- /tableau -->
 
 <!-- tableau id=p112-t303 pages=112 -->
-Aucun crédit n’a été ouvert au bénéfice de cette action en 2010. ACTION n° 07 : Distribution de chèques emploi-services universels préfinancés par l’Etat
+- **Titre** : Aucun crédit n’a été ouvert au bénéfice de cette action en 2010. ACTION n° 07 : Distribution de chèques emploi-services universels préfinancés par l’Etat
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3844,10 +3659,8 @@ Aucun crédit n’a été ouvert au bénéfice de cette action en 2010. ACTION n
 | Crédits de paiement |  |  |  |  | -37 000 000 | -37 000 000 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p112-t402 pages=112 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3857,10 +3670,8 @@ GESTION DIRECTE
 
 Compte tenu des dépenses effectivement réalisées au titre du chèque emploi-service, les versements excédentaires réalisés en 2009 au bénéfice des organismes gestionnaires ont été récupérés en 2010, ce qui explique une consommation négative des crédits en 2010. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p112-t615 pages=112 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3923,10 +3734,8 @@ Le programme « Effort exceptionnel en faveur du logement et de la solidarité �
 <!-- p. 117 -->
 <!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité RAPPORT ANNUEL DE PERFORMANCES Programme n° 317 117 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p117-t189 pages=117 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -3951,10 +3760,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p118-t254 pages=118 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3976,10 +3783,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 119 -->
 <!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité CRÉDITS DU PROGRAMME Programme n° 317 119 -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p119-t254 pages=119 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4005,10 +3810,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p120-t255 pages=120 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4030,10 +3833,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total des AE consommées |  | 9 000 000 | 2 113 743 300 | 37 000 000 |  | 2 159 743 300 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p120-t518 pages=120 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4058,10 +3859,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 121 -->
 <!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité CRÉDITS DU PROGRAMME Programme n° 317 121 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p121-t236 pages=121 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4084,10 +3883,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p122-t250 pages=122 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4096,30 +3893,24 @@ DÉCRET DE TRANSFERT
 | Total |  |  |  |  |  | 192 000 000 |  | 196 034 000 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p122-t379 pages=122 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/09/2010 |  |  |  |  |  | 127 000 000 |  | 127 000 000 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p122-t487 pages=122 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11/02/2010 |  | 219 256 700 |  | 160 003 515 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p122-t596 pages=122 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4128,10 +3919,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  |  |  |  |  | 60 000 000 |  | 45 000 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p122-t725 pages=122 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4147,10 +3936,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2010 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2010.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p123-t342 pages=123 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p123-t342 pages=123 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -4170,10 +3958,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p124-t236 pages=124 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4234,7 +4020,7 @@ ACTION n° 07 : Revenu supplémentaire temporaire d’activité
 ### INDICATEUR 1.1 : Taux de consommation des AE pour l’Etat
 
 <!-- tableau id=p126-t256 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4260,7 +4046,7 @@ Nota : un taux supérieur à 100 % apparaît artificiellement fin juin et fin se
 ### INDICATEUR 1.2 : Taux de consommation des CP pour l’Etat
 
 <!-- tableau id=p126-t501 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4284,7 +4070,7 @@ En 2009, le ratio avait été calculé en considérant les crédits consommés p
 ### INDICATEUR 1.3 : Taux de consommation des AE pour les opérateurs
 
 <!-- tableau id=p126-t725 pages=126-127 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4297,7 +4083,7 @@ En 2009, le ratio avait été calculé en considérant les crédits consommés p
 <!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 317 Effort exceptionnel en faveur du logement et de la solidarité 127 -->
 
 <!-- tableau id=p127-t199 pages=127 -->
-Commentaires techniques
+- **Titre** : Commentaires techniques
 
 | Source des données | : n/a |
 | --- | --- |
@@ -4309,7 +4095,7 @@ L’information n’a pu être mobilisée par le système d’information Viziap
 ### INDICATEUR 1.4 : Taux de consommation des CP pour les opérateurs
 
 <!-- tableau id=p127-t285 pages=127 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4329,7 +4115,7 @@ Mode de calcul : n/a L’information n’a pu être mobilisée par le système d
 ### INDICATEUR 2.1 : Nombre d’emplois créés ou sauvegardés
 
 <!-- tableau id=p127-t553 pages=127 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4383,7 +4169,7 @@ Le montant de travaux des projets réalisés par Adoma est connu avec précision
 ### INDICATEUR 3.1 : Nombre de logements neufs financés grâce au plan de relance
 
 <!-- tableau id=p129-t501 pages=129 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4401,7 +4187,7 @@ Cet indicateur porte sur l’ensemble des dispositifs en faveur de la constructi
 ### INDICATEUR 3.2 : Nombre de logements rénovés (Anah) grâce au plan de relance
 
 <!-- tableau id=p129-t682 pages=129 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4445,7 +4231,7 @@ En 2009, dans le cadre du plan de relance de l'économie, l'Agence nationale de 
 ### INDICATEUR 4.1 : Montant des travaux de rénovation urbaine engagés grâce au plan de relance
 
 <!-- tableau id=p131-t203 pages=131 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4469,10 +4255,8 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p132-t221 pages=132 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4498,10 +4282,8 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 <!-- p. 133 -->
 <!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 133 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p133-t184 pages=133 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4529,9 +4311,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 389 969 515 |
 | AE reportées sur 2011 |  | 0 |
 | CP reportés sur 2011 |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -4542,10 +4324,8 @@ La totalité des autorisations d’engagement a été soldée.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Soutien à la construction et à l’accession sociale
-
 <!-- tableau id=p134-t204 pages=134 -->
-ACTION n° 01 : Soutien à la construction et à l’accession sociale
+- **Titre** : ACTION n° 01 : Soutien à la construction et à l’accession sociale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4553,10 +4333,8 @@ ACTION n° 01 : Soutien à la construction et à l’accession sociale
 | Crédits de paiement |  | 101 000 000 | 101 000 000 |  |  |  |
 <!-- /tableau -->
 
-### CRÉDITS TRANSFÉRÉS
-
 <!-- tableau id=p134-t316 pages=134 -->
-CRÉDITS TRANSFÉRÉS
+- **Titre** : CRÉDITS TRANSFÉRÉS
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -4567,10 +4345,8 @@ CRÉDITS TRANSFÉRÉS
 
 Les crédits ouverts sur cette action (LFI et reports) ont été transférés à hauteur de 180 000 000 € en autorisations d’engagement et 177 367 000 € en crédits de paiement par 2 décrets de transferts. Ces décrets de transferts ont permis d’abonder les deux programmes suivants :
 
-### Programme 135 « Développement et amélioration de l’offre de logement »
-
 <!-- tableau id=p134-t491 pages=134 -->
-Programme 135 « Développement et amélioration de l’offre de logement »
+- **Titre** : Programme 135 « Développement et amélioration de l’offre de logement »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -4620,10 +4396,8 @@ Le tableau suivant récapitule les taux de consommation des crédits disponibles
 | Taux de consommation des CP pour l’État (sur crédits reportés et transférés) | 68,23 % | 4,56 % | 39,04 % | 52,08 % |
 <!-- /tableau -->
 
-### Nombre de logements financés dans le cadre du plan de relance en 2010
-
 <!-- tableau id=p136-t496 pages=136 -->
-Nombre de logements financés dans le cadre du plan de relance en 2010
+- **Titre** : Nombre de logements financés dans le cadre du plan de relance en 2010
 
 |  | Logement locatif social | Hébergement | Pass-foncier | Total |
 | --- | --- | --- | --- | --- |
@@ -4635,10 +4409,8 @@ Nombre de logements financés dans le cadre du plan de relance en 2010
 | Total | 21 439 |  |  |  |
 <!-- /tableau -->
 
-### Nombre d’emplois créés ou sauvegardés dans le cadre du plan de relance en 2010
-
 <!-- tableau id=p136-t686 pages=136 -->
-Nombre d’emplois créés ou sauvegardés dans le cadre du plan de relance en 2010
+- **Titre** : Nombre d’emplois créés ou sauvegardés dans le cadre du plan de relance en 2010
 
 |  | Logement locatif social | Hébergement | Pass-foncier | Total |
 | --- | --- | --- | --- | --- |
@@ -4648,10 +4420,8 @@ Nombre d’emplois créés ou sauvegardés dans le cadre du plan de relance en 2
 <!-- p. 137 -->
 <!-- entete-page: PLR 2010 Effort exceptionnel en faveur du logement et de la solidarité JUSTIFICATION AU PREMIER EURO Programme n° 317 137 -->
 
-### Programme 123 « Conditions de vie outre-mer »
-
 <!-- tableau id=p137-t135 pages=137 -->
-Programme 123 « Conditions de vie outre-mer »
+- **Titre** : Programme 123 « Conditions de vie outre-mer »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -4678,7 +4448,7 @@ Sur les 30 M€ prévus au titre du plan de relance logement en 2010, 30 M€ d�
 <!-- entete-page: 138 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p138-t143 pages=138 -->
-En 2010, les engagements et mandatements se sont répartis comme suit :
+- **Titre** : En 2010, les engagements et mandatements se sont répartis comme suit :
 
 | Localisation | AE engagées | % | CP mandatés | % |
 | --- | --- | --- | --- | --- |
@@ -4691,10 +4461,8 @@ En 2010, les engagements et mandatements se sont répartis comme suit :
 | Total Logement | 19 340 012,11 | 100,00% | 10 999 884,56 | 100,00% |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p138-t312 pages=138 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4704,10 +4472,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p138-t475 pages=138 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4715,7 +4481,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p138-t607 pages=138 -->
-Les crédits ont été transférés. ACTION n° 02 : Accélération de la rénovation urbaine
+- **Titre** : Les crédits ont été transférés. ACTION n° 02 : Accélération de la rénovation urbaine
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4723,10 +4489,8 @@ Les crédits ont été transférés. ACTION n° 02 : Accélération de la rénov
 | Crédits de paiement |  | 150 000 000 | 150 000 000 |  | 150 000 000 | 150 000 000 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p138-t706 pages=138 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4739,10 +4503,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p139-t193 pages=139 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4778,10 +4540,8 @@ L’objectif principal des crédits du Plan de relance était de débloquer en 2
 | Crédits de paiement |  | 67 000 000 | 67 000 000 |  | 67 000 000 | 67 000 000 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p139-t726 pages=139 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4794,10 +4554,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p140-t193 pages=140 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4815,10 +4573,8 @@ Ces financements du plan de relance ont permis l’amélioration de 79 886 logem
 | Crédits de paiement |  |  |  |  | 33 000 000 | 33 000 000 |
 <!-- /tableau -->
 
-### CRÉDITS TRANSFÉRÉS
-
 <!-- tableau id=p140-t541 pages=140 -->
-CRÉDITS TRANSFÉRÉS
+- **Titre** : CRÉDITS TRANSFÉRÉS
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -4828,10 +4584,8 @@ CRÉDITS TRANSFÉRÉS
 
 Les crédits ouverts sur cette action ont été transférés à hauteur de 12 000 000 en autorisations d’engagement et 18 667 000 en crédits de paiement. Ce décret de transfert a permis d’abonder le programme suivant :
 
-### Programme 135 « Développement et amélioration de l’offre de logement »
-
 <!-- tableau id=p140-t690 pages=140 -->
-Programme 135 « Développement et amélioration de l’offre de logement »
+- **Titre** : Programme 135 « Développement et amélioration de l’offre de logement »
 
 | Décrets | AE | CP |
 | --- | --- | --- |
@@ -4853,10 +4607,8 @@ Hébergement 0,92 M€ en AE et 13,33 M€ en CP ont été reportés de 2009 en 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p141-t491 pages=141 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4867,10 +4619,8 @@ DÉPENSES D’INTERVENTION
 
 Dans le cadre du plan de relance de l'économie, l'Agence nationale de l’habitat (Anah) a été chargée de la gestion d'un fonds exceptionnel dotée notamment d’une capacité d’engagement de 20 M€ complétée à hauteur de 8 M€ en 2010. Ces 28 M€ versés par le programme 317 « Effort exceptionnel en faveur du logement et de la solidarité » de la mission « Plan de relance de l'économie » ont été affectés à l’amélioration des centres d’hébergement et des centres d’urgence, conformément aux conventions signées à cet effet. La totalité des crédits a été consommée.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p141-t698 pages=141 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4889,10 +4639,8 @@ Adoma 25 millions d’euros ont été versés à Adoma en 2010 en deux tranches 
 | Crédits de paiement |  |  |  |  | 1 930 034 | 1 930 034 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p142-t298 pages=142 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4902,10 +4650,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p142-t460 pages=142 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4921,10 +4667,8 @@ Les paiements réalisés en 2010 (1,9 M€) ont été constitués par des régul
 | Crédits de paiement |  |  |  |  | 498 777 | 498 777 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p142-t704 pages=142 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4937,10 +4681,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p143-t193 pages=143 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4956,10 +4698,8 @@ Les paiements réalisés en 2010 (1,9 M€) ont été constitués par des régul
 | Crédits de paiement |  | 280 000 000 | 280 000 000 |  | 122 000 000 | 122 000 000 |
 <!-- /tableau -->
 
-### GESTION DIRECTE
-
 <!-- tableau id=p143-t437 pages=143 -->
-GESTION DIRECTE
+- **Titre** : GESTION DIRECTE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4969,10 +4709,8 @@ GESTION DIRECTE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p143-t599 pages=143 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4986,10 +4724,8 @@ La gestion du revenu supplémentaire temporaire d’activité (RSTA) a été con
 <!-- p. 144 -->
 <!-- entete-page: 144 Effort exceptionnel en faveur du logement et de la solidarité Programme n° 317 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p144-t150 pages=144 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

@@ -207,7 +207,7 @@ Ces résultats ont pu être obtenus et seront confortés en 2015 en s’appuyant
 ### CHARGES
 
 <!-- tableau id=p014-t191 pages=14 -->
-Les charges sont ventilées en quatre grandes catégories :
+- **Titre** : Les charges sont ventilées en quatre grandes catégories :
 
 |  |  |
 | --- | --- |
@@ -532,7 +532,7 @@ La section d’investissement totalise, quant à elle, 9 583 500 €, soit une b
 Le total des dépenses des deux sections s’élève donc à 327 171 440 €, soit une diminution de 3,81 % par rapport à 2014, nécessitant un prélèvement sur les ressources propres de 10 967 140 €, en baisse de 53,31 % par rapport à 2014 (23 491 220 €).
 
 <!-- tableau id=p025-t388 pages=25 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 |  | Budget 2013 | Exécuté 2013 | Taux d’exécution | Budget 2014 | Budget 2015 | Variation 2015 / 2014 › en valeur | Variation 2015 / 2014 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -708,7 +708,7 @@ La dotation de 532 000 € constitue l’unique ressource du budget d’investis
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p031-t235 pages=31 -->
-Le tableau suivant récapitule les crédits demandés pour 2015 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2015 par l'Assemblée nationale et le Sénat :
 
 |  | Réalisation 2013 | Dotation 2014 | Dotation 2015 | Variation 2015 / 2014 › en valeur | Variation 2015 / 2014 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -741,10 +741,8 @@ Les dépenses de fonctionnement courant s’élèvent à 8,580 M€ (8,670 M€ 
 
 Les dépenses de travaux s’élèvent à 1,610 M€ (2,106 M€ en 2014). Ces dépenses de travaux correspondent à la poursuite du chantier de rénovation des locaux et des équipements du Conseil constitutionnel.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2014 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p034-t415 pages=34 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2014 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2014 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Total Prévision 2014 |
 | --- | --- | --- | --- | --- |
@@ -765,10 +763,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2014 ENTRE LES CINQ ACTIONS
 <!-- p. 36 -->
 <!-- entete-page: 36 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
-### Prévisions budgétaires pour l’année 2015 : frais de fonctionnement et frais de justice
-
 <!-- tableau id=p036-t150 pages=36 -->
-Prévisions budgétaires pour l’année 2015 : frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2015 : frais de fonctionnement et frais de justice
 
 |  | Prévisions |
 | --- | --- |

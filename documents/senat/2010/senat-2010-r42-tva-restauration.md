@@ -276,7 +276,7 @@ En mars 2010, une étude de l’Insee portant sur la période 1994-2007 titrait 
 10 salariés, qui représentent 93 % des 89 900 entreprises du secteur de la restauration traditionnelle1.
 
 <!-- tableau id=p012-t179 pages=12 -->
-Les entreprises du secteur de la restauration traditionnelle
+- **Titre** : Les entreprises du secteur de la restauration traditionnelle
 
 | Taille (nombre de salariés) | En 2007 |
 | --- | --- |
@@ -286,9 +286,9 @@ Les entreprises du secteur de la restauration traditionnelle
 | 10 à 99 | 5794 |
 | 100 ou plus | 87 |
 | Total | 89932 |
-<!-- /tableau -->
 
-Source : INSEE, données fiscales.
+- **Source** : INSEE, données fiscales.
+<!-- /tableau -->
 
 De fait, la situation économique des très petits restaurants traditionnels (0 à 2 salariés) a connue une dégradation continue depuis une quinzaine d’années. Leur part de marché n’a cessé de baisser : ils ne réalisaient plus, en 2007, que 20 % du chiffre d’affaires du secteur, contre 29 % en 1994. Leur profitabilité également a diminué fortement. La part du profit brut courant avant impôts dans le chiffre d’affaires des entreprises sans salariés a ainsi reculé de 22 % à 16 % entre 2001 et 2007 (- 27 %), tandis que celui des entreprises de 1 ou 2 salarié(s) est passé de 14 à 10 % (- 28 %) et celui des entreprises de 3 à 9 salariés, de 9 à 7 % (- 22 %). Les entreprises de plus grande taille, jusqu’au déclenchement de la crise économique de 2008/2009, sont quant à elles parvenues à maintenir leurs profits, voire à les augmenter légèrement. Enfin, la dégradation des ratios de rentabilité se traduit naturellement par un recul des capacités d’autofinancement des plus petits établissements. L’épargne des restaurants de moins de 3 salariés ne couvre plus, en 2007, que 28 % de leurs dettes bancaires et financières, contre 41 % en 2001.
 
@@ -335,7 +335,7 @@ La dégradation de la profitabilité des restaurants traditionnels entre 2000 et
 Tableau 1 : part des consommations intermédiaires dans
 
 <!-- tableau id=p014-t157 pages=14 -->
-le chiffre d’affaires des restaurants (en %)
+- **Titre** : le chiffre d’affaires des restaurants (en %)
 
 | Nombre de salariés | 1994 | 2000 | 2007 |
 | --- | --- | --- | --- |
@@ -345,16 +345,16 @@ le chiffre d’affaires des restaurants (en %)
 | 10 à 99 | 50 | 50 | 50 |
 | 100 et plus | 56 | 51 | 51 |
 | Ensemble | 54 | 54 | 54 |
-<!-- /tableau -->
 
-Source : INSEE.
+- **Source** : INSEE.
+<!-- /tableau -->
 
 Les données de l’INSEE ne permettent pas véritablement de comprendre les raisons de cette explosion du coût des intrants. On peut penser, sans pouvoir le vérifier pour l’instant, qu’elle tient au coût croissant des loyers. D’une part en effet, la restauration traditionnelle exige une surface moyenne plus importante que la restauration à emporter afin d’accueillir les clients. D’autre part, la très petite restauration traditionnelle est fortement concentrée dans les zones urbaines denses (où les loyers sont plus élevés), alors que les entreprises de plus grande taille sont relativement plus situées dans les zones périphériques. Les données du tableau ci-dessous confirment bien que les petits restaurants traditionnels sont davantage situés dans le principal pôle de vie des agglomérations. Ces deux facteurs tendent logiquement à accentuer le poste « loyer » dans le coût des TPE de la restauration traditionnelle.
 
 ## La localisation des restaurants1
 
 <!-- tableau id=p014-t562 pages=14 -->
-Champ : « grandes communes ».
+- **Titre** : Champ : « grandes communes ».
 
 |  | Restauration de type traditionnel › 0 salarié | Restauration de type traditionnel › 1 à 2 salariés | Restauration de type traditionnel › 3 à 9 salariés | Restauration de type traditionnel › 10 salariés et plus | Restauration de type rapide › 0 salarié | Restauration de type rapide › 1 à 2 salariés | Restauration de type rapide › 3 à 9 salariés | Restauration de type rapide › 10 salariés et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -362,9 +362,9 @@ Champ : « grandes communes ».
 | › Part de restaurants hors pôle de vie | 24,9% | 22,9% | 24,3% | 35,5% | 25,0% | 21,7% | 23,9% | 52,4% |
 | › Part de restaurants dans le plus grand pôle de vie | 60,5% | 62,5% | 61,0% | 51,0% | 62,1% | 63,3% | 61,3% | 38,0% |
 | › Part de restaurants hors du plus grand pôle de vie | 39,5% | 37,5% | 39,0% | 49,0% | 37,9% | 36,7% | 38,7% | 62,0% |
-<!-- /tableau -->
 
-Source : Insee, répertoire des entreprises et des établissements (Sirene 2008), Clap 2007.
+- **Source** : Insee, répertoire des entreprises et des établissements (Sirene 2008), Clap 2007.
+<!-- /tableau -->
 
 [^1]: 1 Les « pôles de vie » sont des zones dont l’activité commerciale de proximité est importante. Ces pôles de vie regroupent ainsi les centres-villes ainsi que quelques pôles en périphérie (qui sont des centres de quartier). Le plus grand pôle de vie de chaque commune correspond le plus souvent au centre-ville.
 
@@ -470,7 +470,7 @@ Source : INSEE.
 Cette amélioration des salaires et des conditions de travail se traduit évidemment par une forte croissance du poste « charges de personnel » dans les comptes des restaurants. Dans l’ensemble, le poids de ces charges par rapport au chiffres d’affaires ont augmenté de près de 6 % entre 2000 et 2007, mais la hausse atteint 12 % pour les restaurants de 1 à 2 salarié(s). Encore ces augmentations tiennent-elles compte des aides massives apportées par l’État pour réduire le coût du travail dans ce secteur d’activité : le transfert vers la collectivité de la prise en charge d’une partie des salaires a donc atténué l’impact des revalorisations salariales sur les comptes des entreprises.
 
 <!-- tableau id=p016-t582 pages=16 -->
-Part des frais de personnel dans le chiffre d’affaires des restaurants traditionnels
+- **Titre** : Part des frais de personnel dans le chiffre d’affaires des restaurants traditionnels
 
 | nombre de salariés | 1994 | 2000 | 2007 |
 | --- | --- | --- | --- |
@@ -479,9 +479,9 @@ Part des frais de personnel dans le chiffre d’affaires des restaurants traditi
 | 10 à 99 | 42 | 41 | 41 |
 | 100 et plus | 37 | 38 | 39 |
 | Ensemble | 33 | 34 | 36 |
-<!-- /tableau -->
 
-Source : INSEE.
+- **Source** : INSEE.
+<!-- /tableau -->
 
 d) … que n’a pu compenser une forte progression  des prix de vente
 
@@ -651,7 +651,7 @@ Enfin, en ce qui concerne la méthode d’évaluation de la baisse du taux de TV
 CHIFFRAGE EX-ANTE DU COÛT POUR LES FINANCES PUBLIQUES
 
 <!-- tableau id=p021-t321 pages=21 -->
-DE LA RÉDUCTION DU TAUX DE TVA DANS LA RESTAURATION
+- **Titre** : DE LA RÉDUCTION DU TAUX DE TVA DANS LA RESTAURATION
 
 |  |  |  |
 | --- | --- | --- |
@@ -667,9 +667,9 @@ DE LA RÉDUCTION DU TAUX DE TVA DANS LA RESTAURATION
 |  | Dont pertes de Recettes de TVA hors HCR | 0,34 |
 |  | Dont pertes de Recettes de TVA dans le secteur HCR | 2,7 |
 |  | Coût net de la mesure (en tenant compte des aides supprimées) | 2,4 |
-<!-- /tableau -->
 
-Source : établi à partir des données fournies par le ministère de l’économie.
+- **Source** : établi à partir des données fournies par le ministère de l’économie.
+<!-- /tableau -->
 
 ## II. LES EFFETS ÉCONOMIQUES DE LA BAISSE DU TAUX DE TVA :
 
@@ -1329,16 +1329,16 @@ restauration rapide une partie de l’argent injecté dans le secteur, il import
 La grille conventionnelle des salaires dans la restauration a été sensiblement revalorisée (hausse moyenne de 3,04 % en pondérant la revalorisation de chaque échelon de la grille en fonction de la proportion des salariés situés à cet échelon).
 
 <!-- tableau id=p036-t330 pages=36 -->
-EVOLUTION DE LA GRILLE SALARIALE AU SECTEUR HCR
+- **Titre** : EVOLUTION DE LA GRILLE SALARIALE AU SECTEUR HCR
 
 | Échelon | NIVEAU I › Avant1 | NIVEAU I › Après | NIVEAU II › Avant | NIVEAU II › Après | NIVEAU III › Avant | NIVEAU III › Après | NIVEAU IV › Avant | NIVEAU IV › Après | NIVEAU V › Avant | NIVEAU V › Après |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 8,63 | 8,952 | 8,83 | 9,22 | 9,10 | 9,68 | 9,60 | 10,25 | 10,95 | 12,06 |
 | 2 | 8,70 | 8,99 | 8,88 | 9,35 | 9,28 | 9,77 | 9,90 | 10,43 | 12,69 | 14,07 |
 | 3 | 8,77 | 9,10 | 8,98 | 9,63 | 9,44 | 9,97 |  |  | 16,58 | 17,14 |
-<!-- /tableau -->
 
-Source : établi à partir des accords du secteur HCR. Valeur en euros.
+- **Source** : établi à partir des accords du secteur HCR. Valeur en euros.
+<!-- /tableau -->
 
 En se basant sur la masse salariale de 2007 (15,754 milliards d’euros), actualisée au taux de 5 %, cette revalorisation de la grille salariale de 3,04 % induit un supplément de masse salariale de 507 millions d’euros.
 
@@ -1356,7 +1356,7 @@ Le droit à la prime est ouvert à l’ensemble des salariés des entreprises re
 Le montant de la prime est égal à 2 % du salaire de base annuel dans la limite de 500 euros par an pour un salarié employé à temps complet (au prorata du temps de travail contractuel pour les salariés à temps partiel).
 
 <!-- tableau id=p037-t268 pages=37 -->
-Enfin, cette prime, plafonds compris, est modulée en fonction de l’activité de l’entreprise et de l’impact de la réduction du taux de la TVA par l’application de coefficients spécifiques.
+- **Titre** : Enfin, cette prime, plafonds compris, est modulée en fonction de l’activité de l’entreprise et de l’impact de la réduction du taux de la TVA par l’application de coefficients spécifiques.
 
 | Code NAF | Activité de l’entreprise | Coefficient | Plafond de la prime |
 | --- | --- | --- | --- |
@@ -1368,9 +1368,9 @@ Enfin, cette prime, plafonds compris, est modulée en fonction de l’activité 
 | › 56.21Z | Autres entreprises | 25 % | 125 € |
 | 93.11Z |  |  |  |
 | 93.29Zp |  |  |  |
-<!-- /tableau -->
 
-Source : accord du 15 décembre 2009 dans le secteur HCR.
+- **Source** : accord du 15 décembre 2009 dans le secteur HCR.
+<!-- /tableau -->
 
 Votre rapporteur a reçu des chiffrages de cette mesure complexe dont le montant varie de 130 à 360 millions d’euros. Ses propres chiffrages, effectués selon une méthode qui tendrait plutôt à surestimer le coût total, conclut à un coût total de la prime TVA d’au plus 160 millions d’euros.
 
@@ -1501,7 +1501,7 @@ Une étude a été réalisée à la demande de votre rapporteur par la Fédérat
 <!-- entete-page: - 41 - -->
 
 <!-- tableau id=p041-t159 pages=41 -->
-LE RÉSULTAT DES ENTREPRISES DE LA RESTAURATION EN 2009
+- **Titre** : LE RÉSULTAT DES ENTREPRISES DE LA RESTAURATION EN 2009
 
 |  | 2008/2007 | 2008/2009 |
 | --- | --- | --- |
@@ -1511,9 +1511,9 @@ LE RÉSULTAT DES ENTREPRISES DE LA RESTAURATION EN 2009
 | Valeur ajoutée | - 0,1 % | \+ 4,7 % |
 | Charges de personnel | \+ 2,2 % | \+ 2,8 % |
 | Résultat courant | - 4,0 % | \+ 5,4 % |
-<!-- /tableau -->
 
-Source : étude réalisée par la Fédération des centres de gestion agréés.
+- **Source** : étude réalisée par la Fédération des centres de gestion agréés.
+<!-- /tableau -->
 
 Ce résultat correspond à ce qu’on pouvait attendre : à partir du moment où la baisse de 14 points de TVA est répercutée seulement en partie sur les prix à la consommation et sur les salaires, il est normal que le solde se retrouve dans les bénéfices. Ce qu’il faudra vérifier désormais c’est que ce surcroît de bénéfice ne deviendra pas intégralement du bénéfice distribué, mais qu’il servira à renforcer les fonds propres des entreprises.
 
@@ -1810,8 +1810,9 @@ Les entreprises relevant du code NAF 56.30Z ou 93.29Zp sont donc également vis�
 
 ## Article 2 : Rémunération
 
-<!-- tableau id=p054-t312 pages=54 unite="(En euros)" -->
-Les rémunérations horaires brutes applicables sur le territoire métropolitain et les DOM sont déterminées dans le respect des salaires minimaux conventionnels suivants ::
+<!-- tableau id=p054-t312 pages=54 -->
+- **Titre** : Les rémunérations horaires brutes applicables sur le territoire métropolitain et les DOM sont déterminées dans le respect des salaires minimaux conventionnels suivants ::
+- **Unité** : (En euros)
 
 | Échelon | NIVEAU I | NIVEAU II | NIVEAU III | NIVEAU IV | NIVEAU V |
 | --- | --- | --- | --- | --- | --- |
@@ -2094,14 +2095,14 @@ Jusqu’à présent les données de l’INSEE relatives à l’emploi mélangeai
 | sept-96 | 434878 | mars-04 | 606428 |
 | déc-96 | 444540 | juin-04 | 610253 |
 | mars-97 | 450858 | sept-04 | 610317 |
-<!-- /tableau -->
 
-Source : DADS.
+- **Source** : DADS.
+<!-- /tableau -->
 
 Le tableau ci-dessous fournit à un niveau plus fin des données sur l’emploi dans la restauration. Les effectifs salariés y sont présentés par sous-classes de la nomenclature des activités (restauration traditionnelle, rapide, etc.). Les valeurs qui figurent sont les valeurs en fin d’année. Elles ne reflètent donc pas le niveau moyen des effectifs au cours de l’année. L’écart important des chiffres par rapport au tableau précédent tient au fait que l’emploi dans l’activité de restauration déborde assez largement au-delà des classes NAF détaillées ci-dessous.
 
 <!-- tableau id=p064-t348 pages=64 -->
-Ancienne nomenclature 554C n'existe qu'à partir de 02 : 923H est scindé en 554C et 923K Effectifs
+- **Titre** : Ancienne nomenclature 554C n'existe qu'à partir de 02 : 923H est scindé en 554C et 923K Effectifs
 
 | activité |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2116,7 +2117,7 @@ Ancienne nomenclature 554C n'existe qu'à partir de 02 : 923H est scindé en 554
 Le tableau ci-dessous est équivalent au tableau précédent à ceci près qu’il concerne uniquement l’année 2008 et qu’il repose sur la nouvelle nomenclature des activités (NAF).
 
 <!-- tableau id=p064-t567 pages=64 -->
-Nouvelle nomenclature : 2008
+- **Titre** : Nouvelle nomenclature : 2008
 
 | année 2008 | Effectifs |
 | --- | --- |
@@ -2138,7 +2139,7 @@ B. LES SALAIRES
 La masse salariale par segment du marché
 
 <!-- tableau id=p065-t150 pages=65 -->
-Masse salariale brute (milliers d'€)
+- **Titre** : Masse salariale brute (milliers d'€)
 
 | activité |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2148,12 +2149,12 @@ Masse salariale brute (milliers d'€)
 | 554B | Débits de boissons | 323 652 | 342 323 | 350 428 | 355 874 | 357 748 | 366 092 | 383 814 | 399 807 |
 | 554C | Discothèques |  |  | 118 068 | 114 828 | 120 609 | 129 018 | 132 259 | 135 068 |
 | 555D | Traiteurs, organisation de réceptions | 203 948 | 242 339 | 280 085 | 302 522 | 277 606 | 318 459 | 306 746 | 332 983 |
+
+- **Source** : DADS, Déclaration annuelle de Données Sociales.
 <!-- /tableau -->
 
-Source : DADS, Déclaration annuelle de Données Sociales.
-
 <!-- tableau id=p065-t336 pages=65 -->
-Salaire net annuel d’un EQTP (en euros courants) dans la restauration (division 56 NAF rév. 2)
+- **Titre** : Salaire net annuel d’un EQTP (en euros courants) dans la restauration (division 56 NAF rév. 2)
 
 |  | Salaire net annuel | Salaire net annuel |
 | --- | --- | --- |
@@ -2170,15 +2171,15 @@ Salaire net annuel d’un EQTP (en euros courants) dans la restauration (divisio
 C. LE CHIFFRE D’AFFAIRES
 
 <!-- tableau id=p065-t510 pages=65 -->
-\1. Le chiffre d’affaires en valeur absolue
+- **Titre** : 1. Le chiffre d’affaires en valeur absolue
 
 |  | Chiffre d’affaires hors taxes (millions d’€) |
 | --- | --- |
 | Code Libellé NAF rév.2 | 2005 2007 2008 2009 |
 | › Restauration 56 Restaurants et services de restauration mobile 56.1 Restauration traditionnelle 56.10A Cafétérias et autres libres-services 56.10B Restauration de type rapide 56.10C Traiteurs et autres services de restauration 56.2 Débits de boissons 56.3 | 50773 53225 51915 52595 36430 38596 36915 37543 25360 28428 27190 27474 2240 1551 1483 1441 8830 8617 8242 8605 8048 7921 8188 8299 6295 6708 6812 6753 |
-<!-- /tableau -->
 
-Sources : 2005 : Insee, base ICA / 2007 : Insee, EAE Services / 2008 : Insee, ESANE / 2009 : DGCIS, estimation (ESANE * ICA2009/ICA2008).
+- **Source** : 2005 : Insee, base ICA / 2007 : Insee, EAE Services / 2008 : Insee, ESANE / 2009 : DGCIS, estimation (ESANE * ICA2009/ICA2008).
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: - 66 - -->
@@ -2186,7 +2187,7 @@ Sources : 2005 : Insee, base ICA / 2007 : Insee, EAE Services / 2008 : Insee, ES
 \2. La répartition du chiffre d’affaires au cours de l’année
 
 <!-- tableau id=p066-t155 pages=66 -->
-Estimation de la part du CA annuel réalisé chaque mois (au cours de l’année 2008)
+- **Titre** : Estimation de la part du CA annuel réalisé chaque mois (au cours de l’année 2008)
 
 | Code APE | Secteur | janv. | fév. | mars | avril | mai | juin | juillet | août | sept. | oct. | nov. | déc. | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2198,16 +2199,16 @@ Estimation de la part du CA annuel réalisé chaque mois (au cours de l’année
 | ›› 5629B | Autres services de restauration n.c.a. (*) | 9% | 8% | 9% | 9% | 8% | 9% | 7% | 6% | 9% | 9% | 8% | 9% | 100% |
 | ›› 5630Z | Débits de boisson | 7% | 7% | 8% | 8% | 8% | 8% | 9% | 12% | 8% | 8% | 8% | 8% | 100% |
 | › Secteur de la restauration |  | 7% | 7% | 7% | 8% | 8% | 8% | 9% | 13% | 8% | 8% | 7% | 8% | 100% |
-<!-- /tableau -->
 
-Remarque : La répartition du CA par mois. Le choix de 2008 plutôt que 2009 pour estimer cette répartition s’explique par la baisse de la TVA dans la restauration à partir de juillet 2009. En effet, cet évènement a accentué le déséquilibre en termes de CA entre le 1er semestre et le 2nd semestre en 2009.
+- **Note** : La répartition du CA par mois. Le choix de 2008 plutôt que 2009 pour estimer cette répartition s’explique par la baisse de la TVA dans la restauration à partir de juillet 2009. En effet, cet évènement a accentué le déséquilibre en termes de CA entre le 1er semestre et le 2nd semestre en 2009.
+<!-- /tableau -->
 
 D. STATISTIQUES SUR LA DÉMOGRAPHIE D’ENTREPRISE
 
 \1. Le stock d’entreprises
 
 <!-- tableau id=p066-t450 pages=66 -->
-a) Entreprises avec salariés
+- **Titre** : a) Entreprises avec salariés
 
 | activité | + | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,17 +2220,16 @@ a) Entreprises avec salariés
 | 555C | Restauration collective sous contrat | 226 | 221 | 213 | 213 | 206 | 200 | 192 | 186 | 198 |
 | 555D | Traiteurs, organisation de réceptions | 1 847 | 1 897 | 1 932 | 1 985 | 2 127 | 2 309 | 2 439 | 2 639 | 2 787 |
 |  | TOTAL | 104 554 | 105 269 | 105 871 | 108 588 | 112 011 | 115 117 | 118 398 | 120 467 | 124 995 |
+
+- **Source** : DADS, Déclaration annuelle de Données Sociales.
+- **Note** : changement de nomenclature en 2008. Le tableau ci-dessus opère des regroupements.
 <!-- /tableau -->
-
-Source : DADS, Déclaration annuelle de Données Sociales.
-
-Remarque : changement de nomenclature en 2008. Le tableau ci-dessus opère des regroupements.
 
 <!-- p. 67 -->
 <!-- entete-page: - 67 - -->
 
 <!-- tableau id=p067-t121 pages=67 -->
-b) Entreprises avec ou sans salariés
+- **Titre** : b) Entreprises avec ou sans salariés
 
 | Année 2006 (au 31/12) | + | O salarié | 1 à 9 salariés | Plus de 10 salariés | ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -2243,14 +2243,14 @@ b) Entreprises avec ou sans salariés
 | › | Effectif salarié | 0 | 51088 | 5529 | 56617 |
 | TOTAL | Nombre d'entreprises | 39051 | 115842 | 15080 | 169973 |
 | › | Effectif salarié | 0 | 347137 | 357826 | 704963 |
-<!-- /tableau -->
 
-Source : INSEE (Alisse, panorama de secteur).
+- **Source** : INSEE (Alisse, panorama de secteur).
+<!-- /tableau -->
 
 \2. Les créations d’entreprises
 
 <!-- tableau id=p067-t392 pages=67 -->
-Indice de créations d’entreprises dans le secteur « hébergement-restauration » (base 100 en janvier 2008).
+- **Titre** : Indice de créations d’entreprises dans le secteur « hébergement-restauration » (base 100 en janvier 2008).
 
 | restauration et hébergement | avec les autoentreprises | sans les autoentreprises |
 | --- | --- | --- |
@@ -2288,7 +2288,7 @@ Indice de créations d’entreprises dans le secteur « hébergement-restauratio
 <!-- entete-page: - 68 - -->
 
 <!-- tableau id=p068-t121 pages=68 -->
-\3. Les défaillances
+- **Titre** : 3. Les défaillances
 
 |  | Hébergement et restauration | Ensemble de l’économie |  | Hébergement et restauration | Ensemble de l’économie |
 | --- | --- | --- | --- | --- | --- |
@@ -2330,7 +2330,7 @@ Indice de créations d’entreprises dans le secteur « hébergement-restauratio
 E. STATISTIQUES SUR LA LOCALISATION DES RESTAURANTS
 
 <!-- tableau id=p069-t170 pages=69 -->
-Nombre d’établissements selon le zonage en aires urbaines au 1er janvier 1993, 2000 et 2008
+- **Titre** : Nombre d’établissements selon le zonage en aires urbaines au 1er janvier 1993, 2000 et 2008
 
 |  | Restauration traditionnelle › 1993 | Restauration traditionnelle › 2000 | Restauration traditionnelle › 2008 | Restauration rapide › 1993 | Restauration rapide › 2000 | Restauration rapide › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2339,12 +2339,12 @@ Nombre d’établissements selon le zonage en aires urbaines au 1er janvier 1993
 | Périurbain | 13 114 | 13 286 | 13 856 | 1 386 | 1 797 | 3 159 |
 | Rural | 19 108 | 19 260 | 21 055 | 1 914 | 3 071 | 4 937 |
 | Ensemble | 90 661 | 91 712 | 101 244 | 11 886 | 22 813 | 37 381 |
+
+- **Champ** : France métropolitaine. Source : Insee, Répertoire des entreprises et des établissements SIRENE 1993, 2000 et 2008.
 <!-- /tableau -->
 
-Champ : France métropolitaine. Source : Insee, Répertoire des entreprises et des établissements SIRENE 1993, 2000 et 2008.
-
 <!-- tableau id=p069-t349 pages=69 -->
-Nombre d’établissements selon la taille des unités urbaines au 1er janvier 1993, 2000 et 2008
+- **Titre** : Nombre d’établissements selon la taille des unités urbaines au 1er janvier 1993, 2000 et 2008
 
 |  | Restauration traditionnelle › 1993 | Restauration traditionnelle › 2000 | Restauration traditionnelle › 2008 | Restauration rapide › 1993 | Restauration rapide › 2000 | Restauration rapide › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2358,12 +2358,12 @@ Nombre d’établissements selon la taille des unités urbaines au 1er janvier 1
 | Unité urbaine de 200 000 à 1 199 999 habitants | 19 839 | 19 852 | 22 310 | 3 176 | 6 316 | 10 528 |
 | Agglomération de Paris | 18 553 | 18 643 | 21 168 | 2 550 | 6 341 | 9 937 |
 | ensemble | 90 661 | 91 712 | 101 244 | 11 886 | 22 813 | 37 381 |
+
+- **Champ** : France métropolitaine. Source : Insee, Répertoire des entreprises et des établissements SIRENE 1993, 2000 et 2008.
 <!-- /tableau -->
 
-Champ : France métropolitaine. Source : Insee, Répertoire des entreprises et des établissements SIRENE 1993, 2000 et 2008.
-
 <!-- tableau id=p069-t553 pages=69 -->
-Proportion d’établissement dans les pôles de vie
+- **Titre** : Proportion d’établissement dans les pôles de vie
 
 |  | Restauration de type traditionnel › 0 salarié | Restauration de type traditionnel › 1 à 2 salariés | Restauration de type traditionnel › 3 à 9 salariés | Restauration de type traditionnel › 10 salariés et plus | Restauration de type rapide › 0 salarié | Restauration de type rapide › 1 à 2 salariés | Restauration de type rapide › 3 à 9 salariés | Restauration de type rapide › 10 salariés et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2371,15 +2371,15 @@ Proportion d’établissement dans les pôles de vie
 | › Part de restaurants hors pôle de vie | 24,9% | 22,9% | 24,3% | 35,5% | 25,0% | 21,7% | 23,9% | 52,4% |
 | › Part de restaurants dans le plus grand pôle de vie | 60,5% | 62,5% | 61,0% | 51,0% | 62,1% | 63,3% | 61,3% | 38,0% |
 | › Part de restaurants hors du plus grand pôle de vie | 39,5% | 37,5% | 39,0% | 49,0% | 37,9% | 36,7% | 38,7% | 62,0% |
-<!-- /tableau -->
 
-Champ : « grandes communes ». Source : Insee, répertoire des entreprises et des établissements (Sirene 2008), Clap 2007.
+- **Champ** : « grandes communes ». Source : Insee, répertoire des entreprises et des établissements (Sirene 2008), Clap 2007.
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: - 70 - -->
 
 <!-- tableau id=p070-t121 pages=70 -->
-F. LE TAUX DE TVA EFFECTIF MOYEN
+- **Titre** : F. LE TAUX DE TVA EFFECTIF MOYEN
 
 | Code APE | Secteur | Taux de TVA moyen en 2009 avant la baisse de juillet (*) | Taux de TVA moyen en 2009 suite à la baisse de juillet (*) |
 | --- | --- | --- | --- |
@@ -2390,9 +2390,9 @@ F. LE TAUX DE TVA EFFECTIF MOYEN
 | 5629A | Restauration collective sous contrat (*) | 7,1 | 6,3 |
 | 5629B | Autres services de restauration n.c.a. (*) | 8,1 | 7,8 |
 | 5630Z | Débits de boisson | 17,2 | 12,9 |
-<!-- /tableau -->
 
-Source : INSEE. (*) :  estimé à partir des déclarations TVA.
+- **Source** : INSEE. (*) : estimé à partir des déclarations TVA.
+<!-- /tableau -->
 
 Le taux moyen avant la baisse de la TVA a été calculé sur les mois de janvier à juin et le taux moyen après la baisse de la TVA sur les mois de juillet à  décembre.
 
@@ -2404,7 +2404,7 @@ Sur les mois de janvier à décembre 2009, seulement 0,3 % des montants imposabl
 G. LE POSTE « RESTAURANT » DANS LA DÉPENSE DE CONSOMMATION DES MÉNAGES
 
 <!-- tableau id=p071-t185 pages=71 -->
-DEPENSE ANNUELLE MOYENNE PAR MENAGE SELON LE REVENU PAR UNITE DE CONSOMMATION
+- **Titre** : DEPENSE ANNUELLE MOYENNE PAR MENAGE SELON LE REVENU PAR UNITE DE CONSOMMATION
 
 |  |  | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D1 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D2 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D3 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D4 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D5 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D6 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D7 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D8 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D9 | DECILE DE REVENU PAR UNITE DE CONSOMMATION › D10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2423,7 +2423,7 @@ DEPENSE ANNUELLE MOYENNE PAR MENAGE SELON LE REVENU PAR UNITE DE CONSOMMATION
 Tableau budget-1
 
 <!-- tableau id=p072-t144 pages=72 -->
-COEFFICIENT BUDGETAIRE SELON LE REVENU PAR UNITE DE CONSOMMATION : écart à l'ensemble des ménages (en points de pourcentage)
+- **Titre** : COEFFICIENT BUDGETAIRE SELON LE REVENU PAR UNITE DE CONSOMMATION : écart à l'ensemble des ménages (en points de pourcentage)
 
 |  |  |  | D1 | D2 | DECILE DE REVENU PAR › D3 | DECILE DE REVENU PAR › D4 | DECILE DE REVENU PAR › D5 | UNITE DE D6 | CONSOMMATION › D7 | CONSOMMATION › D8 | D9 | D10 | ENSEMBLE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2432,14 +2432,13 @@ COEFFICIENT BUDGETAIRE SELON LE REVENU PAR UNITE DE CONSOMMATION : écart à l'e
 | 11121 |  | Cantines | -0,2 | -0,4 | -0,1 | -0,1 | -0,1 | 0,0 | 0,0 | 0,2 | 0,3 | 0,1 | 0,0 |
 | 1113 |  | Autres dépenses de restauration | -0,2 | -0,2 | -0,2 | -0,2 | -0,1 | -0,1 | 0,0 | 0,1 | 0,2 | 0,3 | 0,0 |
 |  | 111 | RESTAURATION | -1,6 | -1,7 | -0,8 | -1,0 | -0,7 | -0,3 | 0,0 | 0,6 | 1,2 | 1,4 | 0,0 |
+
+- **Champ** : France métropolitaine
+- **Source** : Insee, enquête budget de famille 2006
 <!-- /tableau -->
 
-Champ : France métropolitaine
-
-Source : Insee, enquête budget de famille 2006
-
 <!-- tableau id=p072-t296 pages=72 -->
-DEPENSE ANNUELLE MOYENNE PAR MENAGE SELON LE REVENU PAR UNITE DE CONSOMMATION : écart du décile par rapport à l'ensemble des ménages
+- **Titre** : DEPENSE ANNUELLE MOYENNE PAR MENAGE SELON LE REVENU PAR UNITE DE CONSOMMATION : écart du décile par rapport à l'ensemble des ménages
 
 |  |  |  | D1 | D2 | DECILE DE REVENU PAR D3 D4 D5 | DECILE DE REVENU PAR D3 D4 D5 | DECILE DE REVENU PAR D3 D4 D5 | UNITE DE D6 | CONSOMMATION D7 D8 | CONSOMMATION D7 D8 | D9 | D10 | ENSEMBLE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2448,11 +2447,10 @@ DEPENSE ANNUELLE MOYENNE PAR MENAGE SELON LE REVENU PAR UNITE DE CONSOMMATION : 
 | 11121 |  | Cantines | -47 | -49 | -28 | -21 | -15 | -1 | 12 | 28 | 51 | 71 | 0 |
 | 1113 |  | Autres dépenses de restauration | -68 | -64 | -60 | -55 | -33 | -27 | 0 | 41 | 96 | 171 | 0 |
 |  | 111 | RESTAURATION | -60 | -56 | -34 | -33 | -21 | -9 | 9 | 32 | 63 | 110 | 0 |
+
+- **Champ** : France métropolitaine
+- **Source** : Insee, enquête budget de famille 2006
 <!-- /tableau -->
-
-Champ : France métropolitaine
-
-Source : Insee, enquête budget de famille 2006
 
 <!-- p. 73 -->
 <!-- entete-page: – 73 - -->

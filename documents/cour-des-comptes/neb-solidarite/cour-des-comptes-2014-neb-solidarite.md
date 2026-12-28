@@ -47,10 +47,8 @@ errata: []
 
 ### Programme 137 – Egalité entre les femmes et les hommes
 
-### Programme 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative
-
 <!-- tableau id=p002-t446 pages=2 -->
-Programme 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative
+- **Titre** : Programme 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative
 
 |  | LFI | Crédits Exécution ouverts |
 | --- | --- | --- |
@@ -200,10 +198,8 @@ La mission Solidarité, insertion et égalité des chances représente 13,84 Md�
 
 ###### Les programmes de la mission Solidarité, insertion et égalité des
 
-###### chances (LFI 2014 en M€)
-
 <!-- tableau id=p009-t321 pages=9 -->
-chances (LFI 2014 en M€)
+- **Titre** : chances (LFI 2014 en M€)
 
 | Programme | AE | CP | en % |
 | --- | --- | --- | --- |
@@ -213,9 +209,9 @@ chances (LFI 2014 en M€)
 | 137 | 25,03 | 25,03 | 0,2 % |
 | 124 | 1 483,28 | 1 505,86 | 10,9 % |
 | Total | 13 836,09 | 13 858,67 | 100 % |
-<!-- /tableau -->
 
-Source: Cour des comptes, d’après la LFI pour 2014
+- **Source** : Cour des comptes, d’après la LFI pour 2014
+<!-- /tableau -->
 
 #### C - Une forte concentration sur un nombre restreint de
 
@@ -255,7 +251,7 @@ La situation de 2014 contraste donc nettement avec celle de 2013, année où les
 <!-- p. 11 -->
 
 <!-- tableau id=p011-t164 pages=11 -->
-MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 11 Crédits initiaux, mouvements de crédits et crédits consommés (2014)
+- **Titre** : MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 11 Crédits initiaux, mouvements de crédits et crédits consommés (2014)
 
 | (en M€) | Progr. 304 › AE CP |  |  | Progr. 106 › AE CP |  |  | Progr. 157 › AE CP |  |  | Progr. 137 › AE CP |  |  | Progr. 124 › AE | Progr. 124 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,7 +266,7 @@ MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 11 Crédits initiaux, mouve
 | Crédits ouverts* |  | 1 022,70 | 1 010,62 |  | 249,72 | 249,74 |  | 11 531,62 | 11 533,68 |  | 24,20 | 24,39 | 1 577,92 | 1 525,96 | 14 406,16 | 14 344,38 |
 | Exécution |  | 1 021,81 | 1 009,59 |  | 248,36 | 247,89 |  | 11 529,04 | 11 530,32 |  | 22,89 | 22,97 | 1 559,02 | 1 511,89 | 14 381,09 | 14 322,65 |
 
-* hors retraits d’engagements d’AE ouvertes les années précédentes (notamment 1,05 M€ sur le P.157 et 7,83 M€ sur le P.124) Source : Cour des comptes sur la base des données de gestion (Chorus)
+- **Note** : * hors retraits d’engagements d’AE ouvertes les années précédentes (notamment 1,05 M€ sur le P.157 et 7,83 M€ sur le P.124) Source : Cour des comptes sur la base des données de gestion (Chorus)
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -448,10 +444,8 @@ La direction du budget considère comme « suffisant » l’abondement opéré e
 
 La Cour reconnaît le caractère difficile des prévisions17, mais considère que, l’Etat ayant l’obligation législative d’assurer l’équilibre financier du FNSA18, les amendements gouvernementaux au PLFR19 n’ont pas pleinement tenu compte des informations disponibles en décembre 2014 pour rétablir l’équilibre du fonds : cette carence en LFR constitue une nouvelle atteinte au principe de sincérité20. Elle soulève également la question de la soutenabilité budgétaire sur le programme 304 en 201521, qui devra supporter le report de charges de 95,7 M€.
 
-###### Financement de la part Etat du FNSA (en M€)
-
 <!-- tableau id=p020-t433 pages=20-21 -->
-Financement de la part Etat du FNSA (en M€)
+- **Titre** : Financement de la part Etat du FNSA (en M€)
 
 |  | 2013 › Compte de résultat | 2014 › LFI | 2014 › EPRD | 2014 › Exéc. (prévision) |
 | --- | --- | --- | --- | --- |
@@ -496,10 +490,8 @@ L’exécution 2014, en dépassement par rapport aux dotations de la LFI (+ 0,47
 
 ###### Ecarts 2013 et 2014 entre la programmation et l’exécution
 
-###### budgétaire (CP en Md€)
-
 <!-- tableau id=p022-t345 pages=22 -->
-budgétaire (CP en Md€)
+- **Titre** : budgétaire (CP en Md€)
 
 |  | 2013 | 2014 |
 | --- | --- | --- |
@@ -510,10 +502,9 @@ budgétaire (CP en Md€)
 | Ecarts exécution/LPFP | 0,05 | 0,66 |
 | › Ecarts cumulés | 0,05 | 0,71 |
 
-* Rapport sur l’évolution de l’économie nationale et sur les orientations des finances publiques (juin 2014)
+- **Note** : * Rapport sur l’évolution de l’économie nationale et sur les orientations des finances publiques (juin 2014)
+- **Source** : Cour des comptes
 <!-- /tableau -->
-
-Source : Cour des comptes
 
 Pour 2014, les écarts entre la LFI et l’annuité 2014 de la programmation pluriannuelle (+ 0,17 Md€) s’expliquent essentiellement par l’accroissement de la subvention d’équilibre au FNSA (+ 0,23 Md€) et par des réductions d’autres dotations (- 0,04 Md€ sur le programme 157, ainsi que – 0,02 M€ sur le programme 124 au titre du transfert de 339 emplois à d’autres missions).
 
@@ -599,9 +590,9 @@ L’ASI (247,5 M€) et les services tutélaires (200,3 M€) arrivent respectiv
 | 106 | Services tutélaires, mandataires | 224,75 200,29 | -10,88% |
 | 304 | Contribution Etat au FNSA | 370,11 968,40 | 161,65% |
 | 157 | AAH ESAT (dotation, investissement) GRTH ASI | 8 165,44 8 482,06 1 440,83 1 451,36 1 246,63 1 253,28 255,00 247,50 | 3,88% 0,73% 0,53% -2,94% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En LFI 2014, les dépenses d’interventions sont orientées à 85,2 % vers les ménages (10,53 Md€), et les 14,8 % restant vers les collectivités autres que les collectivités territoriales (1,83 Md€). Le profil des bénéficiaires est stable par rapport à 2013.
 
@@ -723,9 +714,9 @@ Le tableau suivant retrace l’évolution des subventions aux opérateurs rattac
 | (en M€) › AFA 26 ARS | 2012 › Exéc. › 2,5 566,1 | 2013 › LFI Exéc. › 3,1 2,98 591,1 584,5 | 2014 › LFI Exéc. › 2,93 2,84 589,6 576,8 | 2015 › LFI › 2,93 599,4 |
 | --- | --- | --- | --- | --- |
 | TOTAL | 568,6 | 594,2 587,5 | 592,5 579,6 | 602,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après responsables de programme
+- **Source** : Cour des comptes d’après responsables de programme
+<!-- /tableau -->
 
 La multiplicité des sources de financement en personnel, fonctionnement et intervention ne permet pas d’appréhender la gestion des ARS à partir de l’analyse des versements imputés sur la mission Solidarité, insertion et égalité des chances.
 
@@ -775,10 +766,8 @@ Sept dépenses fiscales ont un coût supérieur à 500 M€32, soit le même nom
 
 L’incidence financière des 30 dépenses fiscales rattachées à titre principal35 à la mission est retracée dans le tableau suivant.
 
-###### Montant (en M€) et poids des dépenses fiscales
-
 <!-- tableau id=p034-t246 pages=34 -->
-Montant (en M€) et poids des dépenses fiscales
+- **Titre** : Montant (en M€) et poids des dépenses fiscales
 
 | (en M€) | 2013 | 2014 |
 | --- | --- | --- |
@@ -786,9 +775,9 @@ Montant (en M€) et poids des dépenses fiscales
 | › PLF 2013 | 70 769 13 003 18,4 % | - - - |
 | ›› PLF 2014 | 72 016 13 163 18,3 % | 80 115 12 217 15,3 % |
 | ›› PLF 2015 | 72 088 13 774 19,1 % | 78 873 13 026 16,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des PAP 2013 à 2015
+- **Source** : Cour des comptes, sur la base des PAP 2013 à 2015
+<!-- /tableau -->
 
 Leur poids (12,22 Md€ en PLF 2014) représente 15,3 % du total des dépenses fiscales du budget général (80,02 Md€), en baisse de 3 points par rapport à 2013 (18,3 %), ce qui fait passer la mission du deuxième rang en 2013 au troisième rang en 201436, après les missions Ecologie, développement et mobilité durables (16,95 Md€) et Economie (12,33 Md€).
 

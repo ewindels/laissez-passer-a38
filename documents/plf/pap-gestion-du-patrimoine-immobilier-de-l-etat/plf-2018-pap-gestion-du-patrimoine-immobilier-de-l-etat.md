@@ -157,10 +157,9 @@ Les données concernant l’évolution des surfaces de bureaux utilisées par le
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
-<!-- tableau id=p010-t228 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+<!-- tableau id=p010-t228 pages=10 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Unité** : (en millions d’euros)
 
 | Priorité / Action GPI |  | 2018 |
 | --- | --- | --- |
@@ -192,7 +191,7 @@ L'effort observé depuis plusieurs années, qui se traduit par une baisse contin
 La mise à jour des ratios d'occupation, la fiabilisation et l'objectif de qualité des données immobilières constituent une exigence forte à laquelle la Direction de l'immobilier de l’État s'attache en priorité avec le concours de son réseau de responsables de la politique immobilière de l’État et des services utilisateurs, dans le cadre de la mise à jour du système d’information immobilier de l’État.
 
 <!-- tableau id=p011-t200 pages=11 -->
-Indicateur MYB.1.1 : Rendement d'occupation des surfaces (du point de vue du contribuable)
+- **Titre** : Indicateur MYB.1.1 : Rendement d'occupation des surfaces (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -331,10 +330,8 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t260 pages=19 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus |
 | --- | --- | --- |
@@ -342,10 +339,8 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 | Total | 0 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t388 pages=19 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus |
 | --- | --- | --- |
@@ -358,10 +353,8 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t259 pages=20 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -369,10 +362,8 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 | Total | 60 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t387 pages=20 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -383,10 +374,8 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- p. 21 -->
 <!-- entete-page: PLF 2018 Contribution des cessions immobilières au désendettement de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 21 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -400,10 +389,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p022-t224 pages=22 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -416,20 +403,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p023-t187 pages=23 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 61 721 229 | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 61 721 229 | Évaluation des engagements non couverts par des paiements au 31/12/2017 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p023-t311 pages=23 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2018 |  | CP 2019 |  | CP 2020 |  | CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -441,10 +424,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 Totaux 0 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p023-t535 pages=23 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -539,7 +520,7 @@ L’inscription d’une date d’inutilité ne correspond pas nécessairement au
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
 <!-- tableau id=p028-t432 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,10 +552,8 @@ D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t255 pages=29 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -585,10 +564,8 @@ D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public 
 | Total | 147 800 000 | 242 030 641 | 4 600 000 | 130 200 000 | 524 630 641 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t436 pages=29 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -604,10 +581,8 @@ D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t255 pages=30 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -618,10 +593,8 @@ D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public 
 | Total | 166 112 000 | 343 910 000 | 10 288 000 | 13 306 000 | 533 616 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t435 pages=30 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -635,10 +608,8 @@ D’autre part, la loi du 18 janvier 2013 sur la mobilisation du foncier public 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 31 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p031-t237 pages=31 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -660,10 +631,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t224 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -695,20 +664,16 @@ Cette décomposition permet de suivre :
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p033-t191 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 239 702 606 |  | 906 221 687 | 1 061 950 549 | 325 515 110 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p033-t315 pages=33 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -720,10 +685,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux | 581 700 000 | 187 625 760 | 57 019 991 | 23 800 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p033-t535 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -774,10 +737,8 @@ Cette évaluation est fondée sur :
 
 ACTION N° 11 69,5 %
 
-### Opérations structurantes et cessions
-
 <!-- tableau id=p035-t222 pages=35 -->
-Opérations structurantes et cessions
+- **Titre** : Opérations structurantes et cessions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -789,10 +750,8 @@ Les dépenses liées à l’action n° 11 concernent les opérations immobilièr
 
 Pour l’année 2018, 69,5% de l'enveloppe totale du programme n° 723 sera consacrée aux opérations immobilières structurantes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t431 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -821,10 +780,8 @@ Dans ce cadre, le produit de cession des biens affectés ou mis à disposition d
 
 En 2018, l’École centrale Supélec et la « faculté » de pharmacie de l'université Paris Sud devraient quitter la commune de Chatenay-Malabry pour s'installer sur le plateau de Saclay. L’École normale supérieure de Cachan devrait également rejoindre le campus pluridisciplinaire. Le produit des cessions des biens immobiliers réalisées dans le cadre des déménagements de ces trois écoles sera reversé au ministère de l'enseignement supérieur, de la recherche et de l'innovation pour sa participation au financement des reconstructions respectives.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p036-t250 pages=36 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | Titre 2 | Hors Titre 2 | Total |
 | --- | --- | --- | --- |
@@ -836,10 +793,8 @@ Cette action participera à hauteur de 45 % de son montant dans la mise en œuvr
 
 ACTION N° 12 4,6 %
 
-### Contrôles règlementaires, audits, expertises et diagnostics
-
 <!-- tableau id=p036-t393 pages=36 -->
-Contrôles règlementaires, audits, expertises et diagnostics
+- **Titre** : Contrôles règlementaires, audits, expertises et diagnostics
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -866,10 +821,8 @@ Le taux s’élève à près de 15 % si l’on retient uniquement l’enveloppe 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2018 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 37 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t156 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -884,10 +837,8 @@ Les dépenses liées à l'action n° 12 relèvent très majoritairement des cré
 
 Toutefois, les dépenses d'audits, expertises et diagnostics peuvent relever du titre 5 si elles sont rattachées à des opérations immobilières.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p037-t417 pages=37 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | Titre 2 | Hors Titre 2 | Total |
 | --- | --- | --- | --- |
@@ -899,10 +850,8 @@ Cette action participe à hauteur de 2 % de son montant dans la mise en œuvre d
 
 ACTION N° 13 9,1 %
 
-### Maintenance à la charge du propriétaire
-
 <!-- tableau id=p037-t572 pages=37 -->
-Maintenance à la charge du propriétaire
+- **Titre** : Maintenance à la charge du propriétaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -929,10 +878,8 @@ La maintenance corrective correspond à l’ensemble des activités réalisées 
 
 Pour l’année 2018, 9,1% de l'enveloppe totale du programme n° 723 seront consacrés aux dépenses de maintenance. Le taux s'élève à 30% de l’enveloppe dédiée à l'entretien lourd du propriétaire (c'est-à-dire hors action n° 11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t312 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -951,10 +898,8 @@ Quant à la maintenance corrective, elle peut aussi bien relever du titre 3 (tra
 
 ACTION N° 14 16,8 %
 
-### Gros entretien, réhabilitation, mise en conformité et remise en état
-
 <!-- tableau id=p038-t602 pages=38 -->
-Gros entretien, réhabilitation, mise en conformité et remise en état
+- **Titre** : Gros entretien, réhabilitation, mise en conformité et remise en état
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -975,10 +920,8 @@ Les travaux lourds à la charge du propriétaire, sont scindés en deux rubrique
 
 Pour l’année 2018, 16,8% de l'enveloppe totale du programme n° 723 seront consacrés aux dépenses de maintenance. Le taux s'élève à 55% de l’enveloppe dédiée à l'entretien lourd du propriétaire (c'est-à-dire hors action n° 11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t289 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -993,10 +936,8 @@ Les crédits de cette action sont majoritairement inscrits en investissement (64
 
 Les dépenses peuvent concerner des travaux de mise en sécurité incendie, des travaux d’isolation du clos et couvert, de ravalement de façades, des opérations de mise en accessibilité, de mise en sécurité électrique, etc.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p039-t526 pages=39 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | Titre 2 | Hors Titre 2 | Total |
 | --- | --- | --- | --- |

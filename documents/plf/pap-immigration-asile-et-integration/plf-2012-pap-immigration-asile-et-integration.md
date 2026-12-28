@@ -35,7 +35,6 @@ errata: []
 # IMMIGRATION, ASILE ET INTÉGRATION
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -132,17 +131,18 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » du budget pluriannuel votés dans la loi n°2010-1645 de programmation des finances publiques pour la période 2011 à 2014 du 28 décembre 2010 (LPFP), en intégrant les conséquences du débat parlementaire sur le PLF 2011, ainsi que l’actualisation des transferts et mesures de périmètre pris en compte dans la LPFP.
 
-<!-- tableau id=p009-t240 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t240 pages=9 -->
+- **Unité** : (en millions d’euros)
+
 |  | LFI 2011 hors CAS Pensions | LPFP 2012 hors CAS Pensions | LPFP 2013 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 555 | 539 | 533 |
 | Plafond des crédits de paiement | 552 | 546 | 535 |
 <!-- /tableau -->
 
-### 2012 / PLAFONDS DE LA MISSION
-
-<!-- tableau id=p009-t364 pages=9 unite="(en millions d’euros)" -->
-2012 / PLAFONDS DE LA MISSION
+<!-- tableau id=p009-t364 pages=9 -->
+- **Titre** : 2012 / PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | LPFP 2012 hors CAS Pensions | PLF 2012 au format LPFP (1) hors CAS Pensions | PLF 2012 (2) hors CAS Pensions | PLF 2012 |
 | --- | --- | --- | --- | --- |
@@ -197,10 +197,8 @@ Les résultats de cet indicateur doivent être associés aux délais d‘instruc
 
 ### OBJECTIF : Réduire les délais de traitement de la demande d’asile
 
-### Indicateur 303-2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
-
 <!-- tableau id=p010-t698 pages=10 -->
-Indicateur 303-2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
+- **Titre** : Indicateur 303-2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 303) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -213,10 +211,8 @@ Indicateur 303-2.1 : Délai de l’examen d’une demande d’asile par l’OFPR
 
 ### OBJECTIF : Améliorer les conditions d’accueil et d’intégration des étrangers
 
-### Indicateur 104-1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent le DILF
-
 <!-- tableau id=p011-t188 pages=11 -->
-Indicateur 104-1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent le DILF
+- **Titre** : Indicateur 104-1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une prescription linguistique dans le cadre du contrat d’accueil et d’intégration qui obtiennent le DILF
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 104) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -366,10 +362,8 @@ La lutte contre l'immigration irrégulière fait pendant à la politique de gest
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -380,10 +374,8 @@ La lutte contre l'immigration irrégulière fait pendant à la politique de gest
 | Total |  | 38 313 112 | 108 261 598 | 18 886 000 | 388 160 000 | 553 620 710 | 15 146 042 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t434 pages=18 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -399,10 +391,8 @@ La lutte contre l'immigration irrégulière fait pendant à la politique de gest
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,10 +403,8 @@ La lutte contre l'immigration irrégulière fait pendant à la politique de gest
 | Total |  | 39 923 712 | 111 107 368 | 33 300 000 | 306 550 000 | 490 881 080 | 12 270 361 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t434 pages=19 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -430,10 +418,8 @@ La lutte contre l'immigration irrégulière fait pendant à la politique de gest
 <!-- p. 20 -->
 <!-- entete-page: 20 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -462,10 +448,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -716,7 +700,7 @@ Le flux de demandeurs d'asile a continué à progresser en 2010 (+ 10,6 %). Cett
 ### INDICATEUR 1.1 : Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure remplissant les conditions d’accès à cet hébergement
 
 <!-- tableau id=p030-t160 pages=30 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -734,7 +718,7 @@ Source des données : OFII, OFPRA, CNDA. Production annuelle Le taux est appréc
 ### INDICATEUR 1.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile et autres personnes autorisées
 
 <!-- tableau id=p030-t493 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -801,7 +785,7 @@ Trois indicateurs, l'un relatif à l’éloignement, les deux autres au nombre d
 ### INDICATEUR 3.1 : Nombre de mesures de reconduites effectives à la frontière
 
 <!-- tableau id=p032-t436 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -826,7 +810,7 @@ Cet indicateur est notamment tributaire :
 ### INDICATEUR 3.2 : Nombre d’interpellations de trafiquants et de facilitateurs
 
 <!-- tableau id=p032-t713 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -843,7 +827,7 @@ Source des données : ministère de l'intérieur, de l'outre-mer, des collectivi
 ### INDICATEUR 3.3 : Nombre de personnes mises en cause pour infraction à la législation relative à l’entrée et au séjour des étrangers
 
 <!-- tableau id=p033-t239 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,10 +854,8 @@ Ainsi, en dehors des cas où une procédure incidente parallèle est spécifique
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p034-t221 pages=34 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -884,10 +866,8 @@ Ainsi, en dehors des cas où une procédure incidente parallèle est spécifique
 | Total |  | 38 313 112 | 515 307 598 | 553 620 710 | 38 313 112 | 522 007 598 | 560 320 710 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p034-t413 pages=34 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -922,10 +902,9 @@ AE = CP
 <!-- p. 35 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 35 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p035-t137 pages=35 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p035-t137 pages=35 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moye des sortie | n Entrées s prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,10 +915,8 @@ AE = CP
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p035-t293 pages=35 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -954,10 +931,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 La rubrique « Autres » comprend les agents de la Commission de recours contre les refus de visa d’entrée en France (CRRV), du Haut Conseil à l’intégration (HCI) et de la Commission interministérielle pour le logement des populations immigrées (CILPI). En outre, 21 ETPT correspondent à des agents en poste à l’Office français de protection des réfugiés et des apatrides (OFPRA).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p035-t528 pages=35 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -965,10 +940,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 587 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p035-t623 pages=35 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -987,10 +960,8 @@ Compte tenu du faible nombre d’agents exerçant des fonctions de gestion des r
 
 Le SGII ne dispose pas de corps en propre. La gestion de ses agents est partagée aux termes de conventions de délégation de gestion entre leurs ministères d’origine qui établissent les actes à portée statutaire et le SGII qui assure la gestion de proximité. Indépendamment des contractuels, les agents du SGII sont issus principalement des ministères sociaux (36%), du ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration (29%), du ministère des affaires étrangères et européennes (21%) et des ministères économiques et financiers (5%).
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p036-t250 pages=36 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1014,10 +985,8 @@ Le SGII ne dispose pas de corps en propre. La gestion de ses agents est partagé
 
 La ligne « Autres » comprend 0,01 M€ pour le paiement du compte épargne temps, 0,11 M€ d’autres éléments catégoriels exécutés en hors titre 2, et une variation négative de 0,03 M€ en ce qui concerne les prestations sociales (prévision 2011 par rapport à la programmation 2012).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p036-t564 pages=36 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1027,7 +996,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p036-t673 pages=36 -->
-(1) y compris charges sociales hors CAS Pensions.
+- **Titre** : (1) y compris charges sociales hors CAS Pensions.
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1046,7 +1015,7 @@ Les coûts de sortie sont, pour les deux premières catégories (hauts fonctionn
 ### COUTS MOYENS 2012 PAR CATEGORIE D’EMPLOI
 
 <!-- tableau id=p037-t236 pages=37 -->
-Le coût moyen est de :
+- **Titre** : Le coût moyen est de :
 
 | Catégorie d’emploi | Coût moyen hors CAS | Coût moyen CAS compris |
 | --- | --- | --- |
@@ -1067,10 +1036,8 @@ Il n’est pas prévu de mesure catégorielle particulière.
 
 Le GVT solde est de 560 000 €. Il se décline en un GVT positif de 0,65%, soit une progression de la masse salariale de 110 000 €, et un GVT négatif qui s’élève à 450 000 € (le GVT négatif se traduit par un montant positif car, en moyenne, les coûts d’entrée des agents sont supérieurs aux coûts de sortie au regard des profils particuliers des personnels entrants et sortants).
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p037-t589 pages=37 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -1089,10 +1056,8 @@ Le montant de la contribution employeur à la Caisse nationale d’allocations f
 <!-- p. 38 -->
 <!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p038-t150 pages=38 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -1108,10 +1073,8 @@ PRESTATIONS SOCIALES
 
 Une légère augmentation des allocations pour perte d’emploi est prévue du fait de la hausse du nombre de contractuels. Les congés de longue durée sont en diminution suite à la reprise d’activité d’un nombre substantiel d’agents.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p038-t386 pages=38 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1129,10 +1092,8 @@ Le nombre de bénéficiaires des dépenses de type « famille, vacances », « m
 <!-- p. 39 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 39 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t173 pages=39 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1158,9 +1119,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 6 000 000 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 2 679 221 |
 | + |  | 2 679 221 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échéancier est conçu à partir d’un montant de restes à payer de 31,4 M€ au 31 décembre 2010, relevant pour l’essentiel de l’action 4 « Soutien » (dépenses informatiques et dépenses de fonctionnement courant) et de l’action 3 « Lutte contre l’immigration irrégulière » (fonctionnement hôtelier des CRA, billetterie et prise en charge sanitaire et sociale des retenus).
 
@@ -1178,10 +1139,8 @@ Les restes à payer prévus au 31/12/2012 s’élèvent à 37,3 M€ et concerne
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Circulation des étrangers et politique des visas
-
 <!-- tableau id=p041-t207 pages=41 -->
-ACTION n° 01 : Circulation des étrangers et politique des visas
+- **Titre** : ACTION n° 01 : Circulation des étrangers et politique des visas
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1191,10 +1150,8 @@ ACTION n° 01 : Circulation des étrangers et politique des visas
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t346 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1215,10 +1172,8 @@ b) les moyens relatifs à la mise en œuvre de la politique des visas dans le r�
 
 Les dépenses liées à la mise en œuvre de la politique des visas dans les postes diplomatiques et consulaires concernent l’achat et le renouvellement des stations de travail ainsi que l’utilisation des réseaux de communication de données. Ces crédits sont estimés à 0,60 M€ en AE et CP.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p041-t721 pages=41 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1241,10 +1196,8 @@ Ces crédits constituent des dépenses pour immobilisations incorporelles de l�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t441 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1258,10 +1211,8 @@ La hausse de la demande d’asile pour la 4ème année consécutive, notamment s
 <!-- p. 43 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 43 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t154 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1335,10 +1286,8 @@ Créé pour la période 2008-2013, par la décision n° 573/2007/CE du Parlement
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p047-t197 pages=47 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1400,10 +1349,8 @@ Il est attendu un rattachement d’un montant de 1 750 000 € de fonds europée
 
 Les crédits issus du Fonds pour le retour visent à renforcer la coopération entre les États membres en matière de gestion des retours. Le montant prévu est destiné à financer, notamment, la mise en œuvre d’un programme annuel de vols groupés nationaux ou communautaires à destination des pays d’origine, la réalisation de missions d’identification des retenus étrangers par les services migratoires des pays d’origine pour pallier l’insuffisance des laissez-passer consulaires et l'utilisation en location-bail d’aéronefs pour opérer des éloignements vers des pays tiers.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p048-t661 pages=48 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1425,10 +1372,8 @@ Ce fonds participe au développement du système européen de surveillance des f
 
 La prévision pour l’année 2012 vise à cofinancer des mesures d’amélioration des infrastructures d’accueil des personnes faisant l’objet d’une mesure d’éloignement ainsi qu’à mettre en œuvre des actions de lutte contre la fraude documentaire.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p049-t375 pages=49 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1465,7 +1410,7 @@ Le marché a été passé pour une durée ferme d'un an, pouvant être reconduit
 Cette dotation comprend également les crédits relatifs à l'intervention de la Croix-Rouge sur la zone d'attente pour personnes en instance (ZAPI) de Roissy. A cet effet, une convention a été signée avec cette association en 2006, reconductible annuellement. La Croix Rouge fournit aux étrangers maintenus l’aide de première nécessité (produits d’hygiène, produits alimentaires, produits de puériculture) et apporte un encadrement spécifique aux mineurs isolés.
 
 <!-- tableau id=p050-t505 pages=50 -->
-En 2012, les moyens pour exercer cette compétence sont arrêtés à 6 800 000 € en AE=CP. ACTION n° 04 : Soutien
+- **Titre** : En 2012, les moyens pour exercer cette compétence sont arrêtés à 6 800 000 € en AE=CP. ACTION n° 04 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1475,10 +1420,8 @@ En 2012, les moyens pour exercer cette compétence sont arrêtés à 6 800 000 �
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t644 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1529,10 +1472,8 @@ Un rattachement d’un montant de 1 877 944 € est attendu en 2012 en provenanc
 
 4) 297 790 € sont également programmés au titre du remboursement, par la Commission européenne, des dépenses effectuées dans le cadre des activités du Réseau européen des migrations. Une partie de ces crédits (40 % environ, soit 116 000 €) doit être rattachée sur le titre 2 et permet de prendre en compte le détachement partiel de 3 agents du ministère auprès du REM.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p052-t358 pages=52 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1544,7 +1485,7 @@ Le montant des crédits prévus pour 2012 est de :
 ### Autorisations d’engagement : 13 400 000 € Crédits de paiement : 15 400 000 €
 
 <!-- tableau id=p052-t509 pages=52 -->
-Ces crédits constituent des dépenses pour immobilisations incorporelles de l’État. PILOTAGE ET GESTION
+- **Titre** : Ces crédits constituent des dépenses pour immobilisations incorporelles de l’État. PILOTAGE ET GESTION
 
 | Consommations (millions d'euros) | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1563,10 +1504,8 @@ Cette rubrique regroupe les moyens mutualisés de développement des systèmes d
 <!-- p. 53 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 53 -->
 
-### AGDREF2 et EURODAC
-
 <!-- tableau id=p053-t139 pages=53 -->
-AGDREF2 et EURODAC
+- **Titre** : AGDREF2 et EURODAC
 
 | Consommations (millions d'euros) | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1602,10 +1541,8 @@ Les crédits d’investissement de 2012 financent la poursuite du déploiement d
 <!-- p. 54 -->
 <!-- entete-page: 54 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### AUTRES SYSTEMES D’INFORMATION (VISABIO, PARAFE, PRENAT)
-
 <!-- tableau id=p054-t137 pages=54 -->
-AUTRES SYSTEMES D’INFORMATION (VISABIO, PARAFE, PRENAT)
+- **Titre** : AUTRES SYSTEMES D’INFORMATION (VISABIO, PARAFE, PRENAT)
 
 | Consommations (millions d'euros) | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1630,10 +1567,8 @@ Ces crédits participent au développement d’instruments communautaires dans l
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p055-t221 pages=55 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1645,10 +1580,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p055-t423 pages=55 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1686,10 +1619,9 @@ Créé en 1952, l’Office français de protection des réfugiés et apatrides (
 
 Pour 2012, les effectifs de l’OFPRA seront de 410 ETP et la subvention pour charges de service public qui lui sera versée s’élèvera à 34,35 M€.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p057-t194 pages=57 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p057-t194 pages=57 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1704,7 +1636,7 @@ Les crédits de transferts pour 2010 correspondent à des subventions du Fonds e
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p057-t384 pages=57 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1721,7 +1653,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p057-t574 pages=57 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1740,18 +1672,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p058-t182 pages=58 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p058-t182 pages=58 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 23 611 | 10 638 |  | 526 | 34 775 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p058-t268 pages=58 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -1861,10 +1792,8 @@ DEVELOPPEMENT SOLIDAIRE ET MIGRATIONS
 <!-- p. 60 -->
 <!-- entete-page: 60 Immigration et asile Programme n° 303 ANALYSE DES COÛTS PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p060-t171 pages=60 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1997,10 +1926,8 @@ Les personnes de nationalité étrangère peuvent devenir françaises par le mar
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p065-t254 pages=65 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2011,10 +1938,8 @@ Les personnes de nationalité étrangère peuvent devenir françaises par le mar
 | Total |  | 24 770 715 | 53 660 000 | 78 430 715 | 11 489 329 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p065-t442 pages=65 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2030,10 +1955,8 @@ Les personnes de nationalité étrangère peuvent devenir françaises par le mar
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p066-t255 pages=66 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2044,10 +1967,8 @@ Les personnes de nationalité étrangère peuvent devenir françaises par le mar
 | Total |  | 19 150 715 | 53 692 644 | 72 843 359 | 9 739 323 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p066-t442 pages=66 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2061,10 +1982,8 @@ Les personnes de nationalité étrangère peuvent devenir françaises par le mar
 <!-- p. 67 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 104 Intégration et accès à la nationalité française 67 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p067-t237 pages=67 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2090,10 +2009,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p068-t342 pages=68 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p068-t342 pages=68 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -2112,10 +2030,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p069-t236 pages=69 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2308,7 +2224,7 @@ L’acquisition de la nationalité française est, pour un grand nombre de migra
 ### INDICATEUR 2.1 : Efficacité de la procédure d’instruction d’un dossier de naturalisation
 
 <!-- tableau id=p077-t148 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2333,10 +2249,8 @@ La cible est fixée a priori sur la base des premiers résultats de la procédur
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p078-t221 pages=78 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2350,10 +2264,8 @@ La cible est fixée a priori sur la base des premiers résultats de la procédur
 <!-- p. 79 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 79 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p079-t173 pages=79 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2379,9 +2291,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 736 142 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 5 989 141 |
 | + |  | 5 989 141 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les restes à payer prévus au 31/12/2012 correspondent au loyer du bail de l’immeuble (9 annuités) abritant la Sous direction de la l’accès à la nationalité française (SDANF) qui se trouve à Rezé (Loire-Atlantique).
 
@@ -2390,10 +2302,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 11 : Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique
-
 <!-- tableau id=p080-t207 pages=80 -->
-ACTION n° 11 : Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique
+- **Titre** : ACTION n° 11 : Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2403,10 +2313,8 @@ ACTION n° 11 : Actions nationales d’accueil des étrangers primo arrivants et
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p080-t346 pages=80 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2478,10 +2386,8 @@ Origine des crédits : Fonds européen d'intégration (FEI) : Créé par la déc
 <!-- p. 83 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 83 -->
 
-### ACTION n° 12 : Actions d’intégration des étrangers en situation régulière
-
 <!-- tableau id=p083-t151 pages=83 -->
-ACTION n° 12 : Actions d’intégration des étrangers en situation régulière
+- **Titre** : ACTION n° 12 : Actions d’intégration des étrangers en situation régulière
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2493,10 +2399,8 @@ ACTION n° 12 : Actions d’intégration des étrangers en situation régulière
 
 Les effectifs de la mission, y compris ceux concernant le programme 104, sont positionnés sur l’action 4 du programme 303. Les informations détaillées afférentes sont développées dans la justification au premier euro de ce programme (dépenses de personnel). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p083-t392 pages=83 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2510,10 +2414,8 @@ La « Cité nationale de l’histoire de l’immigration » (CNHI) Autorisations
 
 Les projets d’activité de la CNHI pour 2010/2011 visent à renforcer la visibilité de son offre et à réaliser des expositions temporaires. Un contrat d’objectifs et de performance a été élaboré et sera signé au second semestre 2011 avec les ministères de tutelle. Explications des prévisions pour 2012 : Le budget primitif 2011 de la CNHI est de 6 665 000 € et son plafond d'emplois est de 80 ETP. Cet établissement public culturel bénéficie de financements venant de plusieurs ministères dont le ministère de la culture, chef de file de la tutelle. Les subventions de l'État sont prévues à hauteur de 6 066 750 € (91%) et les autres ressources s’élèvent à 598 250 € (9%). Le ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration est un important financeur de la CNHI puisque sa subvention représente 42% des subventions de l’État en 2011. Les dépenses de personnel prévues en 2011 sont de 3,78 M€ et celles de fonctionnement de 2,88 M€, contre 3,28 M€ de dépenses réalisées en 2010 (l’occupation de l’établissement par des sans papiers pendant quatre mois avait généré des dépenses supplémentaires : gardiennage de nuit, entretien, etc.). La prévision de subvention pour charges de service public de la CNHI inscrite au programme 104 pour 2012 est d’un montant de 2,78 M€, contre 2,85 M€ en LFI 2011. La diminution de cette subvention vise, d'une part à prendre en compte l'augmentation attendue des recettes propres de la CNHI (droits d'entrée, mécénat, locations d'espace, coproductions), d'autre part à faire participer l'établissement à la maîtrise des dépenses publiques. Par ailleurs, le plafond d’emplois de l’opérateur est ramené à 78 ETP en 2012.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t467 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2591,10 +2493,8 @@ La prévision de rattachement de crédits du FEI en 2012 sur l'action 12 du prog
 <!-- p. 88 -->
 <!-- entete-page: 88 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 14 : Naturalisation et accès à la nationalité
-
 <!-- tableau id=p088-t151 pages=88 -->
-ACTION n° 14 : Naturalisation et accès à la nationalité
+- **Titre** : ACTION n° 14 : Naturalisation et accès à la nationalité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2604,10 +2504,8 @@ ACTION n° 14 : Naturalisation et accès à la nationalité
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p088-t290 pages=88 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2634,10 +2532,8 @@ Ces dépenses sont globalement  réparties de la matière suivante :
 <!-- p. 90 -->
 <!-- entete-page: 90 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 15 : Actions d’intégration des réfugiés
-
 <!-- tableau id=p090-t151 pages=90 -->
-ACTION n° 15 : Actions d’intégration des réfugiés
+- **Titre** : ACTION n° 15 : Actions d’intégration des réfugiés
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2647,10 +2543,8 @@ ACTION n° 15 : Actions d’intégration des réfugiés
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p090-t290 pages=90 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2696,10 +2590,8 @@ La prévision de crédits pour 2012 est de 2 971 107 € en AE = CP. Origine des
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p092-t221 pages=92 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2713,10 +2605,8 @@ Les crédits prévus au titre des subventions pour charges de service public du 
 
 - OFII : 13 340 715 € - CNHI : 2 780 000 € Les crédits de transferts relevant du titre 6 correspondent à des subventions émanant du Fonds européen d’intégration, dont l’OFII est bénéficiaire. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p092-t530 pages=92 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2731,10 +2621,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- p. 93 -->
 <!-- entete-page: PLF 2012 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 93 -->
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p093-t150 pages=93 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs (3) › sous | LFI 2011 › ETP rémunérés par les opérateurs (3) › hors | LFI 2011 › ETP rémunérés par les opérateurs (3) › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs (3) › sous | PLF 2012 › ETP rémunérés par les opérateurs (3) › hors | PLF 2012 › ETP rémunérés par les opérateurs (3) › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2755,10 +2643,9 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 La Cité nationale de l'histoire de l'immigration (CNHI) est un établissement public administratif créé par le décret n°2006-1388 du 16 novembre 2006. Elle est placée sous la tutelle des ministères chargés de la culture, de l'intégration, de l'éducation nationale et de la recherche. Opérateur de l'Etat, elle relève du programme 224 "Transmission des savoirs et démocratisation de la culture", chef de file, ainsi que du programme 104 "Intégration et accès à la nationalité française".
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p094-t322 pages=94 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p094-t322 pages=94 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2774,10 +2661,8 @@ FINANCEMENT DE L’ÉTAT
 | Total | 6 084 | 6 084 | 5 804 | 5 804 | 5 770 | 5 770 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p094-t585 pages=94 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -2841,10 +2726,9 @@ La diminution de la subvention par rapport aux exercices antérieurs s’inscrit
 
 Enfin, dans le cadre de son budget triennal 2011-2013, l’OFII réalise des gains de productivité importants en termes d'effectifs, ce qui conduit à d’importantes mesures de restructuration internes et à un accompagnement financier des départs volontaires de personnels.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p096-t321 pages=96 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p096-t321 pages=96 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2862,7 +2746,7 @@ Les transferts au titre de l’action 11 du programme 104 correspondent à des c
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p096-t599 pages=96 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2882,7 +2766,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2012 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 97 -->
 
 <!-- tableau id=p097-t131 pages=97 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2898,8 +2782,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p097-t347 pages=97 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p097-t347 pages=97 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2976,10 +2861,8 @@ IMMIGRATION ET ASILE
 
 IMMIGRATION ET ASILE
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p098-t644 pages=98 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

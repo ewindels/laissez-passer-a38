@@ -130,10 +130,8 @@ Le programme 743 – Pensions militaires d’invalidité et des victimes de guer
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### Tableau n° 1 : crédits ouverts en LFI et disponibles pour 2024 par programme, en M€
-
 <!-- tableau id=p010-t138 pages=10 -->
-Tableau n° 1 : crédits ouverts en LFI et disponibles pour 2024 par programme, en M€
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI et disponibles pour 2024 par programme, en M€
 
 |  | AE = CP | Évolution LFI 2024 / LFI 2023 | Crédits disponibles (y.c. reports) |
 | --- | --- | --- | --- |
@@ -141,9 +139,9 @@ Tableau n° 1 : crédits ouverts en LFI et disponibles pour 2024 par programme, 
 | Programme 742 | 2 052,2 | \+ 1,2 % | 2 173,2 |
 | Programme 743 | 1 197,2 | - 2,6 % | 1 366,9 |
 | Compte d’affectation spéciale « Pensions » | 67 583,7 | \+ 5,0 % | 68 962,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Compte d’affectation spéciale Pensions
 
@@ -292,10 +290,8 @@ Source : Cour des comptes
 
 L’exécution 2024 du CAS Pensions s’est soldée par un déficit de 3 196 M€, supérieur de 29 % (713 M€) à celui prévu par la loi de finances initiale. C’est la troisième année consécutive que le CAS affiche un solde annuel négatif (cf. chapitre II).
 
-###### Tableau n° 2 : exécution 2024 du CAS Pensions, en M€
-
 <!-- tableau id=p013-t390 pages=13 -->
-Tableau n° 2 : exécution 2024 du CAS Pensions, en M€
+- **Titre** : Tableau n° 2 : exécution 2024 du CAS Pensions, en M€
 
 |  |  | P. 741 | P. 742 | P. 743 | Total CAS |
 | --- | --- | --- | --- | --- | --- |
@@ -308,9 +304,9 @@ Tableau n° 2 : exécution 2024 du CAS Pensions, en M€
 |  | LFI | - 2 540 | 57 | 0 | - 2 483 |
 | › Solde | Prévisionnel (LFI - LFG) | - 3 294 | 57 | 50 | - 3 186 |
 |  | Exécution | - 3 223 | 29 | - 2 | - 3 196 |
-<!-- /tableau -->
 
-Source : direction du budget, DGFIP/SRE
+- **Source** : direction du budget, DGFIP/SRE
+<!-- /tableau -->
 
 Les dépenses réalisées sur l’exercice 2024 ont été de 302 M€ supérieures à la prévision en LFI, soit une sur-exécution de 0,4 %. Elles ont augmenté de 5,6 % par rapport à 2023 en euros courants, une croissance nettement plus forte que celle de l’année précédente (3,2 %) et qui marque une accélération par rapport à la tendance (+ 1,9 % par an en moyenne sur la période 2018-2023 en euros courants).
 
@@ -413,10 +409,8 @@ Comme les années précédentes, ces écarts entre la prévision et l’exécuti
 
 Les mêmes facteurs ont conduit à une sous-réalisation équivalente (- 0,6 %) du produit des cotisations salariales, de 43 M€ inférieur à la LFI.
 
-###### Tableau n° 3 : recettes du programme 741, en M€
-
 <!-- tableau id=p016-t274 pages=16 -->
-Tableau n° 3 : recettes du programme 741, en M€
+- **Titre** : Tableau n° 3 : recettes du programme 741, en M€
 
 |  | Exécution 2023 | LFI 2024 | LFG 2024 | Exécution 2024 | Écart LFI / exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -437,9 +431,9 @@ Tableau n° 3 : recettes du programme 741, en M€
 | Transferts et compensations inter-régimes | 1 095 | 1 040 | - 4 | 1 062 | 22 |
 | Autres recettes | 65 | 55 | 0 | 66 | 11 |
 | Total des recettes du P. 741 | 59 780 | 61 695 | - 917 | 61 228 | - 466 |
-<!-- /tableau -->
 
-Source : direction du budget, DGFIP/SRE
+- **Source** : direction du budget, DGFIP/SRE
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: RÉSULTATS DE L’EXERCICE 2024 17 -->
@@ -461,10 +455,8 @@ Les dépenses exécutées au cours de l’exercice ont été de 64,5 Md€, soit
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 4 : dépenses du programme 741, crédits de paiement, en M€
-
 <!-- tableau id=p018-t138 pages=18 -->
-Tableau n° 4 : dépenses du programme 741, crédits de paiement, en M€
+- **Titre** : Tableau n° 4 : dépenses du programme 741, crédits de paiement, en M€
 
 |  | Exécution 2023 | LFI 2024 | Reports* | Exécution 2024 | Écart exécution / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -481,7 +473,7 @@ Tableau n° 4 : dépenses du programme 741, crédits de paiement, en M€
 | Allocation temporaire d’invalidité | 138 | 141 |  | 142 | 0 |
 | Total des dépenses du P.741 | 60 938 | 64 234 | 1 188 | 64 451 | 217 |
 
-* Les reports sont affectés à un programme dans son ensemble. Source : direction du budget, DGFIP/SRE
+- **Note** : * Les reports sont affectés à un programme dans son ensemble. Source : direction du budget, DGFIP/SRE
 <!-- /tableau -->
 
 Les dépenses de pensions (63,6 Md€) représentent 99 % du total et ont progressé de 3,4 Md€, soit 5,7 %. Cette augmentation est principalement le résultat de la démographie et de mesures de revalorisation des pensions (cf. infra).
@@ -503,10 +495,8 @@ Les décès de pensionnés ont été plus nombreux qu’anticipés (3 200 sortie
 
 Il en résulte un solde démographique faiblement positif (+ 3 400 pensionnés), très inférieur à la prévision faite en LFI (+ 9 900).
 
-###### Tableau n° 5 : entrées et sorties de pension en 2024
-
 <!-- tableau id=p019-t185 pages=19 -->
-Tableau n° 5 : entrées et sorties de pension en 2024
+- **Titre** : Tableau n° 5 : entrées et sorties de pension en 2024
 
 |  |  | Entrées | Sorties | Solde |
 | --- | --- | --- | --- | --- |
@@ -641,10 +631,8 @@ L’âge de départ en retraite est l’un des principaux facteurs explicatifs d
 
 De nombreuses règles additionnelles portent sur l’âge ou la durée d’assurance. Différentes de celles du régime général, elles visent à tenir compte de situations particulières : femmes ayant eu des enfants, carrières longues, bonifications pour services hors d’Europe etc.
 
-###### Tableau n° 6 : part et âge moyen de départ en retraite en fonction du motif, en 2024
-
 <!-- tableau id=p022-t333 pages=22 -->
-Tableau n° 6 :  part et âge moyen de départ en retraite en fonction du motif, en 2024
+- **Titre** : Tableau n° 6 :  part et âge moyen de départ en retraite en fonction du motif, en 2024
 
 |  | Motif de départ en retraite |  | Part dans les départs |  | Âge moyen de départ |
 | --- | --- | --- | --- | --- | --- |
@@ -657,9 +645,9 @@ Tableau n° 6 :  part et âge moyen de départ en retraite en fonction du motif,
 | ›› Militaires | Vieillesse | 16 % |  | 48 ans et 11 mois |  |
 | › | Invalidité | 4 % |  | 31 ans et 7 mois |  |
 | Total militaires |  |  | 20 % | 45 ans et 9 mois |  |
-<!-- /tableau -->
 
-Source : DGFIP/SRE, traitement Cour des comptes
+- **Source** : DGFIP/SRE, traitement Cour des comptes
+<!-- /tableau -->
 
 L’âge moyen de départ en retraite a progressé sous l’effet des réformes successives. Entre 2015 et 2024, il a augmenté de 1 an et 6 mois pour l’ensemble des fonctionnaires civils et de 1 an et 3 mois pour les fonctionnaires civils exerçant un emploi de catégorie sédentaire.
 
@@ -738,10 +726,8 @@ Ces prévisions de recettes ont été augmentées de 0,6 M€ en loi de finances
 
 Les recettes réalisées sur le programme 742 ont été de 2 112 M€, soit 3 M€ (0,1 %) de plus que la prévision de la LFI.
 
-###### Tableau n° 7 : recettes du programme 742, en M€
-
 <!-- tableau id=p025-t289 pages=25 -->
-Tableau n° 7 : recettes du programme 742, en M€
+- **Titre** : Tableau n° 7 : recettes du programme 742, en M€
 
 |  | Exécution 2023 | LFI 2024 | Exécution 2024 | Écart LFI / exécution |
 | --- | --- | --- | --- | --- |
@@ -750,9 +736,9 @@ Tableau n° 7 : recettes du programme 742, en M€
 | Compensation démographique | 96 | 94 | 95 | 1 |
 | Recettes diverses (dont produits financiers) | 10 | 7 | 19 | 13 |
 | Total des recettes du P 742 | 2 029 | 2 109 | 2 112 | 3 |
-<!-- /tableau -->
 
-Source : direction du budget / SRE
+- **Source** : direction du budget / SRE
+<!-- /tableau -->
 
 La sous-réalisation des cotisations sociales (- 10 M€) est plus que compensée par des produits financiers plus importants qu’anticipés (+ 13 M€).
 
@@ -779,10 +765,8 @@ L’exécution 2024 affiche une réalisation en dépenses de 2 083 M€, soit 31
 
 Les dépenses du programme sont en retrait de 64 M€ (3 %) par rapport au total des crédits disponibles.
 
-###### Tableau n° 8 : les dépenses du programme 742, crédits de paiement, en M€
-
 <!-- tableau id=p026-t232 pages=26 -->
-Tableau n° 8 : les dépenses du programme 742, crédits de paiement, en M€
+- **Titre** : Tableau n° 8 : les dépenses du programme 742, crédits de paiement, en M€
 
 |  | Exécution 2023 | LFI 2024 | Reports* | Exécution 2024 | Écart exécution / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -792,7 +776,7 @@ Tableau n° 8 : les dépenses du programme 742, crédits de paiement, en M€
 | Autres dépenses | 1 | 1 | - | 1 | 0 |
 | Total des dépenses du P. 742 | 2 003 | 2 052 | 95 | 2 083 | 31 |
 
-* Les reports sont affectés à un programme dans son ensemble. Source : direction du budget
+- **Note** : * Les reports sont affectés à un programme dans son ensemble. Source : direction du budget
 <!-- /tableau -->
 
 L’écart entre la prévision et l’exécution s’explique principalement par une sous-estimation du nombre de nouveaux pensionnés pris en charge et du montant moyen des pensions du Fspoeie.
@@ -879,10 +863,8 @@ Ces prévisions ont été modifiées à l’occasion de la loi de finances de fi
 
 Les recettes réalisées sur le programme 743 ont été de 1 349 M€, soit 52 M€ (4,0 %) de plus que la prévision de la LFI.
 
-###### Tableau n° 9 : recettes du programme 743, en M€
-
 <!-- tableau id=p028-t210 pages=28 -->
-Tableau n° 9 : recettes du programme 743, en M€
+- **Titre** : Tableau n° 9 : recettes du programme 743, en M€
 
 |  | Exécution 2023 | LFI 2024 | LFG 2024 | Exécution 2024 | Écart exécution / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -895,9 +877,9 @@ Tableau n° 9 : recettes du programme 743, en M€
 | Sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | 12 | 12 | 0 | 12 | 0 |
 | ORTF | 0,1 | 0,1 | 0 | 0,1 | 0 |
 | Total des recettes du P. 743 | 1 352 | 1 297 | 50 | 1 349 | 52 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les recettes couvrant exactement les dépenses réalisées, l’écart entre la prévision et la réalisation provient de l’actualisation des dépenses en cours d’année.
 
@@ -920,10 +902,8 @@ Les crédits non consommés l’année précédente (70 M€) ont été reporté
 
 En exécution, les dépenses du programme ont atteint 1 351 M€, soit un montant supérieur de 54 M€ (4,1%) à la prévision de la LFI, qui reste toutefois inférieur de 16 M€ (1,2 %) au total des crédits disponibles.
 
-###### Tableau n° 10 : les dépenses du programme 743, crédits de paiement, en M€
-
 <!-- tableau id=p029-t392 pages=29 -->
-Tableau n° 10 : les dépenses du programme 743, crédits de paiement, en M€
+- **Titre** : Tableau n° 10 : les dépenses du programme 743, crédits de paiement, en M€
 
 |  | Exécution 2023 | LFI 2024 | Reports* | Exécution 2024 | Écart exécution / LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -936,7 +916,7 @@ Tableau n° 10 : les dépenses du programme 743, crédits de paiement, en M€
 | ORTF | 0,1 | 0,1 | - | 0,1 | 0 |
 | Total des dépenses du P. 743 | 1 363 | 1 297 | 70 | 1 351 | 54 |
 
-* Les reports sont affectés au programme et non à une action. Source : direction du budget
+- **Note** : * Les reports sont affectés au programme et non à une action. Source : direction du budget
 <!-- /tableau -->
 
 Une partie significative de la sur-exécution par rapport à la LFI est liée à la revalorisation plus importante qu’anticipée du point de pension militaire d’invalidité14. Le surcroît de dépenses correspondant a été couvert par la consommation des crédits reportés de l’exercice précédent.
@@ -1019,9 +999,9 @@ Au 31 décembre 2024, le CAS affichait un solde cumulé de 4,6 Md€, en diminut
 | 5,1 | 4,6 |
 | › 3,2 2,4 |  |
 | 1,1 0,9 0,8 1,0 1,6 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, données direction du budget
+- **Source** : Cour des comptes, données direction du budget
+<!-- /tableau -->
 
 ### II - Une trajectoire conduisant à un déséquilibre à moyen terme
 
@@ -1041,10 +1021,8 @@ Comme les années précédentes, la projection affichée dans le PLF pour 2024 r
 
 Le PLF pour 2025 tient compte d’une hausse du taux de cotisation employeur pour les fonctionnaires civils de l’État, qui était de 74,28 % depuis 2014 et a été porté à 78,28 % au 1er janvier 202520. En conséquence, la projection triennale du PLF pour 2025 affiche une amélioration des soldes projetés, qui ne suffirait toutefois pas à équilibrer le CAS à partir de 2027.
 
-###### Tableau n° 11 : projection et réalisation des soldes annuels et cumulés
-
 <!-- tableau id=p033-t424 pages=33 -->
-Tableau n° 11 :  projection et réalisation des soldes annuels et cumulés
+- **Titre** : Tableau n° 11 :  projection et réalisation des soldes annuels et cumulés
 
 |  | PLF 2023 › Solde annuel | PLF 2023 › Solde cumulé | PLF 2024 › Solde annuel | PLF 2024 › Solde cumulé | PLF 2025 › Solde annuel | PLF 2025 › Solde cumulé | Réalisé › Solde annuel | Réalisé › Solde cumulé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1054,9 +1032,9 @@ Tableau n° 11 :  projection et réalisation des soldes annuels et cumulés
 | 2025 | - 5 229 | - 496 | - 3 686 | 1 622 | - 1 070 | 3 529 |  |  |
 | 2026 |  |  | - 4 600 | - 2 978 | - 1 568 | 1 962 |  |  |
 | 2027 |  |  |  |  | - 2 027 | - 65 |  |  |
-<!-- /tableau -->
 
-Source : projets de lois de finances
+- **Source** : projets de lois de finances
+<!-- /tableau -->
 
 La présentation d’une trajectoire triennale constitue une amélioration de l’information fournie par les documents budgétaires, ne serait-ce qu’en raison de la mise en lumière du déséquilibre à moyen terme. Toutefois, les excédents cumulés entre 2013 et 2021 seront rapidement consommés et l’augmentation du taux de cotisation en 2025 ne recule que d’un an l’échéance sans permettre un retour durable à l’équilibre. C’est la raison pour laquelle la Cour reconduit sa recommandation de présenter une trajectoire d’évolution à dix ans des dépenses, des recettes et du solde du CAS Pensions (cf. ci-dessous).
 
@@ -1137,10 +1115,8 @@ La Cour formule la recommandation suivante :
 
 Les dépenses exécutées en 2024 ont été légèrement inférieures aux crédits disponibles. La dépense totale au titre de l’exercice 2024 est de 67,9 Md€, soit une sous-consommation de 1 077 M€ par rapport au total des crédits disponibles (69,0 Md€).
 
-###### Tableau n° 12 : exécution des dépenses du CAS en 2024, crédits de paiement, en M€
-
 <!-- tableau id=p037-t436 pages=37 -->
-Tableau n° 12 : exécution des dépenses du CAS en 2024, crédits de paiement, en M€
+- **Titre** : Tableau n° 12 : exécution des dépenses du CAS en 2024, crédits de paiement, en M€
 
 |  | P. 741 | P. 742 | P. 743 | Total CAS |
 | --- | --- | --- | --- | --- |
@@ -1150,9 +1126,9 @@ Tableau n° 12 : exécution des dépenses du CAS en 2024, crédits de paiement, 
 | Exécution | 64 451 | 2 083 | 1 351 | 67 885 |
 | Écart à la LFI | 217 | 31 | 54 | 302 |
 | Écart aux crédits disponibles | - 971 | - 90 | - 16 | - 1 077 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Chaque année, les crédits non consommés sont intégralement reportés sur l’exercice suivant en application de l’article 21 de la Lolf qui prévoit que, pour les comptes d’affectation spéciale, « les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante » dans la limite du solde cumulé du compte.
 
@@ -1227,18 +1203,16 @@ Le coût global de gestion d’un ressortissant était de 21,99 € en 2023, don
 
 Le coût de gestion par ressortissant est en hausse par rapport aux années antérieures en dépit des bénéfices tirés de la réorganisation de la gestion des pensions, de la concentration du réseau de paiement et des efforts de simplification des procédures. Le SRE explique Cette augmentation principalement par la mise en œuvre d’un projet de mutualisation des SI engagé avec la Caisse des dépôts et consignations26.
 
-###### Tableau n° 14 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
-
 <!-- tableau id=p039-t471 pages=39 -->
-Tableau n° 14 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
+- **Titre** : Tableau n° 14 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
 
 |  | 2021 | 2022 | Cible 2023 (PAP) | 2023 | Cible 2024 (PAP) |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d’un ressortissant du régime par la DGFIP | 18,29 | 20,19 | 17,63 | 21,59 | 20,85 |
 | Coût de gestion d’un ressortissant incluant les coûts des employeurs | 19,35 | 20,84 | 18,05 | 21,99 | 21,26 |
-<!-- /tableau -->
 
-Source : direction du budget, DGFIP/SRE
+- **Source** : direction du budget, DGFIP/SRE
+<!-- /tableau -->
 
 Le deuxième indicateur, portant sur le coût de gestion pour 100 € de pensions versés, affiche une dégradation entre 2022 et 2023. Les données pour 2024 n’étaient pas disponibles au moment de la rédaction du présent rapport.
 
@@ -1247,18 +1221,16 @@ Le deuxième indicateur, portant sur le coût de gestion pour 100 € de pension
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 15 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versés
-
 <!-- tableau id=p040-t151 pages=40 -->
-Tableau n° 15 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versés
+- **Titre** : Tableau n° 15 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versés
 
 |  | 2021 | 2022 | Cible 2023 (PAP) | 2023 | Cible 2024 (PAP) |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion pour 100 € de pensions versés | 0,142 | 0,150 | 0,129 | 0,154 | 0,142 |
 | Coût de gestion incluant les coûts des employeurs pour 100 € de pensions versés | 0,150 | 0,155 | 0,132 | 0,157 | 0,145 |
-<!-- /tableau -->
 
-Source : direction du budget, DGFIP/SRE
+- **Source** : direction du budget, DGFIP/SRE
+<!-- /tableau -->
 
 Le coût de gestion du régime augmente depuis 2021. Toutefois, sur la période 2019-2023, le coût de gestion par ressortissant a baissé de 14 % et celui pour 100 € de pensions versés de 21 % pour l’ensemble du régime (DGFIP et employeurs), alors que l’inflation a fait progresser les prix de 13 %. Les coûts supportés par la seule DGFIP ont progressé globalement comme l’inflation.
 
@@ -1331,19 +1303,17 @@ Le troisième indicateur du programme 741 mesure l’écart relatif entre la pr�
 
 - l’écart hors effet de revalorisation des pensions et des changements de comportement de départ à la retraite.
 
-###### Tableau n° 16 : écart entre la prévision et l’exécution des dépenses de pensions, en %
-
 <!-- tableau id=p042-t255 pages=42 -->
-Tableau n° 16 : écart entre la prévision et l’exécution des dépenses de pensions, en %
+- **Titre** : Tableau n° 16 : écart entre la prévision et l’exécution des dépenses de pensions, en %
 
 |  | 2021 | 2022 | Cible 2023 (PAP) | 2023 | Cible 2024 (PAP) |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre la prévision et l’exécution | 0,03 | 2,19 | 0,80 | 0,18 | 0,80 |
 | Écart entre la prévision et l’exécution hors effet de revalorisation des pensions | 0,03 | 0,26 | 0,80 | 0,16 | 0,80 |
 | Écart entre la prévision et l’exécution hors effet de revalorisation des pensions et des changements de comportements de départs à la retraite | 0,23 | 0,00 | 0,30 | 0,18 | 0,30 |
-<!-- /tableau -->
 
-Source : direction du budget, DGFIP/SRE
+- **Source** : direction du budget, DGFIP/SRE
+<!-- /tableau -->
 
 L’indicateur a connu une nette amélioration en 2023, après des résultats dégradés en 2022 en raison des mesures prises en faveur du pouvoir d’achat des retraités du programme, qui ne se limitaient pas à des revalorisations. Les données pour 2024 n’étaient pas disponibles au moment de la rédaction du présent rapport.
 
@@ -1369,37 +1339,33 @@ programme comprend deux indicateurs portant, d’une part, sur le coût du proce
 
 Le premier indicateur renseigne à la fois sur le coût du processus de contrôle des liquidations (coûts informatiques et salariaux liés au traitement des dossiers), le nombre de contrôles effectués et, par calcul, le coût unitaire d’un contrôle.
 
-###### Tableau n° 17 : indicateur de coût du processus de contrôle d’une liquidation
-
 <!-- tableau id=p043-t233 pages=43 -->
-Tableau n° 17 :  indicateur de coût du processus de contrôle d’une liquidation
+- **Titre** : Tableau n° 17 :  indicateur de coût du processus de contrôle d’une liquidation
 
 |  | 2021 | 2022 | Cible 2023 (PAP) | 2023 | Cible 2024 (PAP) | Prévision 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût du processus de contrôle de liquidation (en k€) | 1 361 | 1 689 | 1 366 | 1 662 | 1 661 | 1 520 |
 | Nombre de contrôles de liquidations | 3 652 | 3 378 | 3 570 | 3 191 | 3 258 | 2 844 |
 | Coût unitaire d’un contrôle (en €) | 373 | 444 | 383 | 521 | 509 | 534 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le nombre de contrôles est en baisse constante depuis 2019 malgré des cibles prévoyant leur augmentation, la prévision pour 2024 est ainsi inférieure de 11 % à la cible. Le coût total du processus est en diminution de seulement 8,5 %. Il en résulte un coût unitaire en augmentation de 2,5 % entre 2023 et 2024. L’administration explique la baisse du nombre de contrôles par le départ d’agents expérimentés dont les remplaçants montent progressivement en compétence. Elle attribue par ailleurs la hausse du coût aux dépenses de fonctionnement et de modernisation du système d’information.
 
 Le second indicateur mesure la dépense de gestion pour 100 € de pensions versés au titre du Fspoeie. Il renseigne par ailleurs sur la rémunération de la CDC pour la gestion de ce fonds ainsi que sur le montant des prestations servies.
 
-###### Tableau n° 18 : dépenses de gestion pour 100 € de pensions versés
-
 <!-- tableau id=p043-t570 pages=43 -->
-Tableau n° 18 : dépenses de gestion pour 100 € de pensions versés
+- **Titre** : Tableau n° 18 : dépenses de gestion pour 100 € de pensions versés
 
 |  | 2021 | 2022 | Cible 2023 (PAP) | 2023 | Cible 2024 (PAP) | Prévision 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rémunération de la CDC au titre de sa gestion du Fspoeie (en M€) | 5,9 | 6,1 | 6,1 | 5,9 | 6,2 | 6,3 |
 | Montant des prestations servies (en M€) | 1 862 | 1 905 | 1 963 | 1 942 | 1 987 | 2 022 |
 | Dépense pour 100 € de pensions versés (en €) | 0,323 | 0,320 | 0,310 | 0,304 | 0,312 | 0,321 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
@@ -1410,17 +1376,15 @@ Le coût de gestion pour 100 € de pensions versés en 2024 est en augmentation
 
 Le programme est assorti d’un indicateur portant sur le taux de recouvrement par la CDC des indus et trop-versés, qui s’établit à 95 % en prévision actualisée pour 2024, en relative stabilité par rapport à l’année précédente.
 
-###### Tableau n° 19 : taux de récupération des indus et trop-versés
-
 <!-- tableau id=p044-t297 pages=44 -->
-Tableau n° 19 : taux de récupération des indus et trop-versés
+- **Titre** : Tableau n° 19 : taux de récupération des indus et trop-versés
 
 |  | 2021 | 2022 | Cible 2023 (PAP) | 2023 | Cible 2024 (PAP) | Prévision 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de récupération des indus et trop-versés au titre du Fspoeie | 99 % | 68 % | 95 % | 96 % | 95 % | 95 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Comme les années précédentes, la prévision pour 2024 tient compte de l’existence de certaines créances dont le recouvrement est incertain voire compromis en raison de l’insolvabilité des pensionnés ou de jugements défavorables au Fonds.
 
@@ -1428,19 +1392,17 @@ Comme les années précédentes, la prévision pour 2024 tient compte de l’exi
 
 Comme le programme 741, le programme 742 comprend un indicateur mesurant l’écart entre la prévision et l’exécution des dépenses de pensions des ouvriers des établissements industriels de l’État.
 
-###### Tableau n° 20 : écart entre la prévision et l’exécution des dépenses de pensions
-
 <!-- tableau id=p044-t553 pages=44 -->
-Tableau n° 20 : écart entre la prévision et l’exécution des dépenses de pensions
+- **Titre** : Tableau n° 20 : écart entre la prévision et l’exécution des dépenses de pensions
 
 |  | 2022 | Cible 2023 (PAP) | 2023 | Cible 2024 (PAP) | Prévision 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre la prévision et l’exécution des dépenses de pensions des ouvriers des établissements industriels de l’État | 1,9 % | ≤ 1 % | 1,1 % | ≤ 1 % | ≤ 1 % |
 | Dépense prévue (en M€) | 1 875 | 1 963 | 1 963 | 1 987 | 2 022 |
 | Dépense exécutée (en M€) | 1 905 |  | 1 942 |  |  |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 45 -->
 
@@ -1481,10 +1443,8 @@ ANNEXES
 
 49
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p049-t143 pages=49-50 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

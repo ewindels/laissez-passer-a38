@@ -101,10 +101,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### ACTION ET TRANSFORMATION PUBLIQUES
-
 <!-- tableau id=p007-t331 pages=7 -->
-ACTION ET TRANSFORMATION PUBLIQUES
+- **Titre** : ACTION ET TRANSFORMATION PUBLIQUES
 
 |  |  |
 | --- | --- |
@@ -159,7 +157,7 @@ Les modalités d’organisation et de pilotage des appels à projet seront défi
 ### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p009-t679 pages=9 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -171,10 +169,9 @@ Plafonds de la mission * (en millions d’euros)
 <!-- p. 10 -->
 <!-- entete-page: 10 Action et transformation publiques Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
-<!-- tableau id=p010-t152 pages=10 unite="(en millions d’euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+<!-- tableau id=p010-t152 pages=10 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Unité** : (en millions d’euros)
 
 | Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -307,7 +304,7 @@ La Conférence nationale de l’immobilier public (CNIP) examine, en formation d
 Compte tenu du caractère non pérenne du programme au-delà de cinq ans, et dans le souci de mettre en œuvre rapidement le GPI, les prévisions d'utilisation des crédits sur le programme 348 se traduisent par un échéancier révisé nécessitant une mobilisation anticipée dès 2019 de la quasi totalité des autorisations d'engagement (AE) prévues sur la période quinquennale et un étalement des crédits de paiement (CP). Ce nouvel échéancier permet d'adapter les disponibilités de crédits à engager aux modalités juridiques spécifiques des marchés de travaux et marchés globaux de performance qui seront lancés dès 2019.
 
 <!-- tableau id=p015-t319 pages=15 -->
-Les prévisions de ce programme sont actualisées comme suit (en M€) :
+- **Titre** : Les prévisions de ce programme sont actualisées comme suit (en M€) :
 
 |  | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -343,7 +340,7 @@ Les projets de réhabilitation et de restructuration sélectionnés porteront pr
 ### INDICATEUR 1.1 Performance énergétique
 
 <!-- tableau id=p016-t500 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -370,7 +367,7 @@ S’agissant d’un nouveau programme dans le cadre d’une mission créée dans
 ### INDICATEUR 1.2 Investir en vue de réduire les dépenses immobilières relatives aux cités administratives et aux sites multi-occupants
 
 <!-- tableau id=p017-t221 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -408,10 +405,8 @@ L'ensemble des études, audits et prestations intellectuelles engagés en 2018 e
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -421,10 +416,8 @@ L'ensemble des études, audits et prestations intellectuelles engagés en 2018 e
 | Total | 90 000 000 | 810 000 000 | 900 000 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t408 pages=18 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -439,10 +432,8 @@ L'ensemble des études, audits et prestations intellectuelles engagés en 2018 e
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t259 pages=19 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -452,10 +443,8 @@ L'ensemble des études, audits et prestations intellectuelles engagés en 2018 e
 | Total | 20 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t412 pages=19 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -468,10 +457,8 @@ L'ensemble des études, audits et prestations intellectuelles engagés en 2018 e
 <!-- p. 20 -->
 <!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -487,10 +474,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t224 pages=21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -509,7 +494,7 @@ Seront concernées des opérations essentiellement d'investissement en termes de
 Des prestations d’études et d’audits complémentaires seront réalisées pour accompagner le processus de décision pour l’établissement et la priorisation de cette programmation.
 
 <!-- tableau id=p021-t569 pages=21 -->
-Compte tenu de la nature des dépenses éligibles à ce programme la totalité des actions du programme 348 contribuent au GPI.
+- **Titre** : Compte tenu de la nature des dépenses éligibles à ce programme la totalité des actions du programme 348 contribuent au GPI.
 
 |  | Titre 2 | Hors Titre 2 | Total |
 | --- | --- | --- | --- |
@@ -522,20 +507,16 @@ Compte tenu de la nature des dépenses éligibles à ce programme la totalité d
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p022-t191 pages=22 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 |  |  | 20 000 000 | 20 000 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p022-t308 pages=22 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -546,10 +527,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 100 000 000 | 312 300 000 | 250 000 000 | 237 700 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p022-t522 pages=22 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -569,10 +548,8 @@ L'échéancier des CP à ouvrir pour les dépenses au titre des AE 2019 est éta
 
 ACTION N° 11 2,2 %
 
-### Etudes
-
 <!-- tableau id=p023-t222 pages=23 -->
-Etudes
+- **Titre** : Etudes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -580,10 +557,8 @@ Etudes
 | Crédits de paiement |  | 20 000 000 | 20 000 000 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p023-t347 pages=23 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -598,10 +573,8 @@ L'année 2019 doit permettre d'achever le financement des dépenses lancées en 
 
 Parallèlement, des études supplémentaires seront lancées en 2019 pour accompagner la définition précise du cadre juridique et technique de chaque opération immobilière.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p023-t584 pages=23 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | 2018 (au 30 juin 2018 ) › Titre 2 | 2018 (au 30 juin 2018 ) › Hors Titre 2 | 2018 (au 30 juin 2018 ) › Total | 2019 › Titre 2 | 2019 › Hors Titre 2 | 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -616,10 +589,8 @@ L'ensemble des crédits de l'action 11 contribue au grand plan d'investissement.
 
 ACTION N° 12 51,7 %
 
-### Travaux et gros entretien à la charge du propriétaire
-
 <!-- tableau id=p024-t164 pages=24 -->
-Travaux et gros entretien à la charge du propriétaire
+- **Titre** : Travaux et gros entretien à la charge du propriétaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -627,10 +598,8 @@ Travaux et gros entretien à la charge du propriétaire
 | Crédits de paiement |  | 47 000 000 | 47 000 000 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p024-t289 pages=24 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -643,10 +612,8 @@ Travaux et gros entretien à la charge du propriétaire
 
 L'action 12 identifie les dépenses de gros entretien et de réhabilitation portant sur des travaux lourds à la charge du propriétaire, qui seront mises en œuvre à partir de 2019, dans le cadre de marchés de travaux, ou de marchés globaux de performance pour la restructuration des cités administratives de l’État, dans l'objectif prioritaire de contribution à leur rénovation énergétique.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p024-t518 pages=24 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | 2018 (au 30 juin 2018 ) › Titre 2 | 2018 (au 30 juin 2018 ) › Hors Titre 2 | 2018 (au 30 juin 2018 ) › Total | 2019 › Titre 2 | 2019 › Hors Titre 2 | 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +628,8 @@ L'ensemble des crédits de l'action 12 contribue au grand plan d'investissement.
 
 ACTION N° 13 46,1 %
 
-### Acquisitions, construction
-
 <!-- tableau id=p025-t183 pages=25 -->
-Acquisitions, construction
+- **Titre** : Acquisitions, construction
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -672,10 +637,8 @@ Acquisitions, construction
 | Crédits de paiement |  | 33 000 000 | 33 000 000 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p025-t308 pages=25 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -688,10 +651,8 @@ Acquisitions, construction
 
 Plusieurs opérations immobilières de rénovation des cités administratives de l’État se traduiront en 2019 par des décisions d'abandonner les sites existants, qui seront cédés, au profit d'acquisitions de nouvelles emprises déjà construites ou d'emprises foncières sur lesquelles des opérations de construction seront lancées. Les scénarios de relogement des cités administratives concernées seront adaptés en considération des opportunités du marché immobilier de bureau local.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p025-t536 pages=25 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | 2018 (au 30 juin 2018 ) › Titre 2 | 2018 (au 30 juin 2018 ) › Hors Titre 2 | 2018 (au 30 juin 2018 ) › Total | 2019 › Titre 2 | 2019 › Hors Titre 2 | 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -734,10 +695,8 @@ L’année 2018 aura marqué un tournant avec la mise en place du fonds. La loi 
 
 En 2019, le Gouvernement entend poursuivre cette dynamique de transformation et la concrétiser. À enveloppe constante de 700 M€ sur le quinquennat, les 250 M€ d’autorisations d’engagements (AE) inscrits cette année, soit 50 M€ de plus qu’en 2018, permettront de poursuivre et d’amplifier la dynamique initiée en 2018, à travers de nouveaux appels à projets. De plus, la loi de finances pour 2019 ouvre les premiers crédits de paiement (CP) du fonds pour la transformation publique. Ces 160 M€ de CP permettront de concrétiser les engagements du fonds envers les ministères et les opérateurs de l’État lauréats.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p028-t685 pages=28 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -758,7 +717,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Efficience du fonds pour la transformation de l'action publique
 
 <!-- tableau id=p029-t290 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -788,7 +747,7 @@ Le délai entre la fin de l’appel à projet et l’annonce officielle des rés
 ### INDICATEUR 2.1 Part des projets ayant un impact direct sur la qualité de service aux usagers ou sur la qualité de travail des agents
 
 <!-- tableau id=p030-t245 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -808,7 +767,7 @@ Pour le premier appel à projets, environ 50 % des projets lauréats ont un impa
 ### INDICATEUR 2.2 Retour sur investissement attendu des projets financés
 
 <!-- tableau id=p030-t618 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -835,10 +794,8 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -846,10 +803,8 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 | Total | 5 000 000 | 17 700 000 | 159 300 000 | 68 000 000 | 250 000 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t383 pages=32 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -862,10 +817,8 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p033-t255 pages=33 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -873,10 +826,8 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 | Total | 50 000 000 | 50 000 000 | 50 000 000 | 50 000 000 | 200 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t390 pages=33 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -887,10 +838,8 @@ Il faut néanmoins prendre ce chiffre avec précaution car il s’agit d’une p
 <!-- p. 34 -->
 <!-- entete-page: 34 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p034-t237 pages=34 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -915,10 +864,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t224 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -926,10 +873,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total | 5 000 000 | 245 000 000 | 250 000 000 | 5 000 000 | 155 000 000 | 160 000 000 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p035-t358 pages=35 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -946,20 +891,16 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p036-t191 pages=36 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 |  |  | 200 000 000 | 0 | 200 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p036-t308 pages=36 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -971,10 +912,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 155 000 000 | 200 000 000 | 90 000 000 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p036-t522 pages=36 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -990,10 +929,8 @@ Les prévisions de décaissement du programme 349 sont susceptibles de variation
 
 ACTION N° 01 100,0 %
 
-### Fonds pour la transformation de l’action publique
-
 <!-- tableau id=p037-t222 pages=37 -->
-Fonds pour la transformation de l’action publique
+- **Titre** : Fonds pour la transformation de l’action publique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1022,10 +959,8 @@ L’ensemble des financements attribués sur l’année 2018 par le FTAP à des 
 
 En 2019, les crédits prévus permettront de poursuivre cette dynamique de transformation et de la concrétiser. À enveloppe constante de 700 M€ sur le quinquennat, les 250 M€ d’autorisations d’engagements (AE), soit 50 M€ de plus qu’en 2018, permettront de poursuivre et d’amplifier la dynamique initiée en 2018, à travers de nouveaux appels à projets. De plus, le projet de loi de finances pour 2019 prévoit d’ouvrir les premiers crédits de paiement (CP) du fonds pour la transformation publique. Ces 160 M€ de CP permettront de concrétiser les engagements du fonds envers les ministères et les opérateurs de l’État lauréats.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t286 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1039,10 +974,8 @@ En 2019, les crédits prévus permettront de poursuivre cette dynamique de trans
 | Total | 245 000 000 | 155 000 000 |
 <!-- /tableau -->
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p038-t477 pages=38 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | 2018 (au 30 juin 2018 ) › Titre 2 | 2018 (au 30 juin 2018 ) › Hors Titre 2 | 2018 (au 30 juin 2018 ) › Total | 2019 › Titre 2 | 2019 › Hors Titre 2 | 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1101,7 +1034,7 @@ Le secrétariat du fonds sera assuré par la direction générale de l’adminis
 ### INDICATEUR 1.1 Efficience du fonds d’accompagnement interministériel « Ressources Humaines »
 
 <!-- tableau id=p041-t302 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,10 +1054,8 @@ Mode de calcul: études qualitatives et quantitatives adaptées aux objectifs de
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t255 pages=42 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1132,10 +1063,8 @@ Mode de calcul: études qualitatives et quantitatives adaptées aux objectifs de
 | Total | 40 000 000 | 10 000 000 | 50 000 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p042-t383 pages=42 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1146,10 +1075,8 @@ Mode de calcul: études qualitatives et quantitatives adaptées aux objectifs de
 <!-- p. 43 -->
 <!-- entete-page: PLF 2019 Fonds d'accompagnement interministériel Ressources humaines PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 351 43 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p043-t237 pages=43 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI Demandées pour 2018 pour 2019 | Crédits de paiement › Ouverts en LFI Demandés pour 2018 pour 2019 |
 | --- | --- | --- |
@@ -1165,10 +1092,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t224 pages=44 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1180,10 +1105,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 Le fonds fonctionnera sur la base d'un processus de sélection. Les projets sélectionnés par le fonds seront notamment issus du processus de réforme Action Publique 2022 tels que portés dans les plans de transformation ministériels et par les chantiers transversaux. Il pourra financer des dépenses de fonctionnement (études préalables, enquêtes, évaluation des compétences, formation…) et des dépenses de personnel (indemnités de départ volontaire, accompagnement indemnitaire des mobilités). La répartition par titre et la justification au premier euro seront précisées à mesure de l'avancement des appels à projets.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p044-t489 pages=44 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -1230,10 +1153,8 @@ postérieurs au RAP 2017
 
 0
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p045-t304 pages=45 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1243,10 +1164,8 @@ postérieurs au RAP 2017
 
 Totaux 10 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p045-t522 pages=45 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1260,10 +1179,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 100,0 %
 
-### Accompagnement interministériel Ressources humaines
-
 <!-- tableau id=p046-t222 pages=46 -->
-Accompagnement interministériel Ressources humaines
+- **Titre** : Accompagnement interministériel Ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1271,10 +1188,8 @@ Accompagnement interministériel Ressources humaines
 | Crédits de paiement | 40 000 000 | 10 000 000 | 50 000 000 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t347 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1283,10 +1198,8 @@ Accompagnement interministériel Ressources humaines
 | Total | 10 000 000 | 10 000 000 |
 <!-- /tableau -->
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p046-t474 pages=46 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | 2018 (au 30 juin 2018 ) › Titre 2 | 2018 (au 30 juin 2018 ) › Hors Titre 2 | 2018 (au 30 juin 2018 ) › Total | 2019 › Titre 2 | 2019 › Hors Titre 2 | 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- |

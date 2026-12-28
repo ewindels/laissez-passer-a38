@@ -112,7 +112,7 @@ Pour les recettes fiscales, la prévision consiste à simuler le comportement de
 Pour les recettes non fiscales, dont les déterminants sont très variés, des données spécifiques sont nécessaires : hypothèses conjoncturelles dans certains cas (produits de participation, résultat de procédures gérées pour le compte de l’État), échéanciers conventionnels de versements et évolutions du cadre juridique.
 
 <!-- tableau id=p008-t454 pages=8 -->
-Les prévisions de recettes de l’État pour 2024 et 2025 s’établissent comme suit dans le présent PLF :
+- **Titre** : Les prévisions de recettes de l’État pour 2024 et 2025 s’établissent comme suit dans le présent PLF :
 
 | En Md€ | Exécution 2023 | LFI 2024 | Révisé 2024 | Écart révisé 2024 / LFI 2024 | PLF 2025 | Écart PLF 2025 / révisé 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -255,7 +255,7 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 - bénéfices agricoles.
 
 <!-- tableau id=p014-t497 pages=14 -->
-Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2024) est le suivant ; par rapport à l’impôt sur les revenus 2023, les seuils des tranches sont revalorisés avec l’inflation :
+- **Titre** : Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2024) est le suivant ; par rapport à l’impôt sur les revenus 2023, les seuils des tranches sont revalorisés avec l’inflation :
 
 | Revenu imposable par part | Taux |
 | --- | --- |
@@ -1884,7 +1884,9 @@ Les dégrèvements accordés au titre de l’article 109 de la loi de finances p
 
 ## Prélèvements sur les recettes de l'État au profit des collectivités territoriales
 
-<!-- tableau id=p070-t218 pages=70-71 unite="(en milliers d'euros)" -->
+<!-- tableau id=p070-t218 pages=70-71 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2023 | Évaluation initiale pour 2024 | Évaluation révisée pour 2024 | Évaluation proposée pour 2025 |
 | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales | 44 254 013 | 45 057 826 | 44 940 983 | 44 188 898 |
@@ -2234,7 +2236,9 @@ Le montant de la dotation de compensation est reconduit par le PLF 2025 à son n
 
 ## Prélèvement sur les recettes de l'État au profit de l'Union européenne
 
-<!-- tableau id=p083-t198 pages=83 unite="(en milliers d'euros)" -->
+<!-- tableau id=p083-t198 pages=83 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2023 | Évaluation initiale pour 2024 | Évaluation révisée pour 2024 | Évaluation proposée pour 2025 |
 | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au profit de l'Union européenne | 23 873 140 | 21 609 624 | 22 256 151 | 23 320 855 |
@@ -2299,7 +2303,9 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 
 ## Fonds de concours et attributions de produits
 
-<!-- tableau id=p086-t198 pages=86-90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p086-t198 pages=86-90 -->
+- **Unité** : (en milliers d'euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2024 | Autorisations d’engagement › PLF 2025 | Crédits de paiement › LFI 2024 | Crédits de paiement › PLF 2025 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 7 305 | 7 260 | 7 305 | 7 260 |
@@ -2590,7 +2596,7 @@ Cette évolution s’explique notamment par :
 - la baisse de cinq plafonds (cf. tableau infra) pour un montant de -0,9 Md€, dont une baisse réalisée sur une taxe nouvellement plafonnée au bénéfice de l’AGEFIPH ;
 
 <!-- tableau id=p096-t567 pages=96-97 -->
-Taxes dont le plafond augmente aux termes du PLF 2025
+- **Titre** : Taxes dont le plafond augmente aux termes du PLF 2025
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2614,7 +2620,7 @@ Taxes dont le plafond augmente aux termes du PLF 2025
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 97 -->
 
 <!-- tableau id=p097-t413 pages=97 -->
-Taxes dont le plafond diminue aux termes du PLF 2025
+- **Titre** : Taxes dont le plafond diminue aux termes du PLF 2025
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2627,7 +2633,7 @@ Taxes dont le plafond diminue aux termes du PLF 2025
 <!-- /tableau -->
 
 <!-- tableau id=p097-t694 pages=97 -->
-Création de taxe affectée en PLF 2025
+- **Titre** : Création de taxe affectée en PLF 2025
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2669,8 +2675,9 @@ Parmi les bénéficiaires, la CADES, le Fonds de financement de la CMU et les é
 
 Les montants figurant dans les tableaux sont arrondis au millier d’euros le plus proche. Par conséquent, un montant de recettes inférieur à 0,5 k€ n'y apparaît pas. Les montants affichés sont les cumuls des montants disponibles. Il faut se reporter aux listes détaillées (liste des taxes affectées dématérialisée ou une des listes aux chapitres plus loin).
 
-<!-- tableau id=p099-t415 pages=99 unite="(en milliers d'euros)" -->
-Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
+<!-- tableau id=p099-t415 pages=99 -->
+- **Titre** : Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
+- **Unité** : (en milliers d'euros)
 
 | Secteur / Catégorie juridique | Exécution 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- |
@@ -2705,8 +2712,9 @@ Avertissement
 
 Le tableau suivant est un extrait de la "Liste des taxes affectées" dématérialisée qui intègre les voies et moyens. Cet extrait restitue la prévision des affectations plafonnées en 2024 et 2025 réparties selon l'ordre chronologique de la mise en place de la mesure de plafonnement. La même information pour 2023 est disponible dans la liste dématérialisée.
 
-<!-- tableau id=p100-t275 pages=100-101 unite="(en milliers d'euros)" -->
-Chaque total partiel et le total général d'un produit cumulent le produit des taxes avec un plafond pour l'année (un produit sans plafond n'est pas totalisé).
+<!-- tableau id=p100-t275 pages=100-101 -->
+- **Titre** : Chaque total partiel et le total général d'un produit cumulent le produit des taxes avec un plafond pour l'année (un produit sans plafond n'est pas totalisé).
+- **Unité** : (en milliers d'euros)
 
 | Loi fixant le plafonnement | 2024 | 2024 | 2024 | 2025 | 2025 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2861,10 +2869,9 @@ Les symboles ou abréviations suivants signifient :
 
 Une case est grisée quand la taxe n'existe pas.
 
-### Organismes d'administration centrale
-
-<!-- tableau id=p107-t432 pages=107-112 unite="(en milliers d'euros)" -->
-Organismes d'administration centrale
+<!-- tableau id=p107-t432 pages=107-112 -->
+- **Titre** : Organismes d'administration centrale
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- |
@@ -3011,10 +3018,9 @@ Organismes d'administration centrale
 <!-- p. 112 -->
 <!-- entete-page: 112 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) -->
 
-### Secteur social
-
-<!-- tableau id=p112-t640 pages=112-114 unite="(en milliers d'euros)" -->
-Secteur social
+<!-- tableau id=p112-t640 pages=112-114 -->
+- **Titre** : Secteur social
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- |
@@ -3083,10 +3089,9 @@ Secteur social
 | › CAAA - Caisses d'assurances d'accidents agricoles d'Alsace-Moselle - Cotisation au profit des caisses d’assurances d’accidents agricoles d’Alsace-Moselle - | Néant Néant | Néant Néant | Néant Néant |
 <!-- /tableau -->
 
-### Secteur local
-
-<!-- tableau id=p115-t363 pages=115 unite="(en milliers d'euros)" -->
-Secteur local
+<!-- tableau id=p115-t363 pages=115 -->
+- **Titre** : Secteur local
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- |
@@ -3212,10 +3217,9 @@ Secteur local
 <!-- p. 119 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes (en milliers d'euros) 119 -->
 
-### Autres bénéficiaires
-
-<!-- tableau id=p119-t603 pages=119-125 unite="(en milliers d'euros)" -->
-Autres bénéficiaires
+<!-- tableau id=p119-t603 pages=119-125 -->
+- **Titre** : Autres bénéficiaires
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- |

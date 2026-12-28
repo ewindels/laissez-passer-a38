@@ -72,10 +72,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- p. 7 -->
 <!-- entete-page: PLF 2007 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE 7 -->
 
-## TABLEAU D’ÉQUILIBRE
-
 <!-- tableau id=p007-t152 pages=7 -->
-TABLEAU D’ÉQUILIBRE
+- **Titre** : TABLEAU D’ÉQUILIBRE
 
 | Dépenses |  | Recettes |  |
 | --- | --- | --- | --- |
@@ -124,10 +122,8 @@ TABLEAU D’ÉQUILIBRE
 
 ## ÉVALUATION DES RECETTES
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p008-t178 pages=8 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -143,10 +139,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux recettes de fonctionnement |  | 170 537 304 | 199 850 000 | \+29 312 696 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p008-t388 pages=8 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | 2006 | 2007 | Différence entre 2006 et 2007 |
 | --- | --- | --- | --- | --- |
@@ -191,10 +185,8 @@ Sur la base des facturations constatées sur les six  premiers mois 2006 et de l
 | TOTAL RECETTES - JO | 170.537.304 | 182.850.000 |
 <!-- /tableau -->
 
-## Recettes des annonces DJO
-
 <!-- tableau id=p009-t492 pages=9 -->
-Recettes des annonces DJO
+- **Titre** : Recettes des annonces DJO
 
 |  |  | Recettes 2004 | Recettes 2005 | LFI 2006 | Prévisions 2006 au 06/06/06 | Projet LFI 2007* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -242,10 +234,8 @@ Recettes des annonces DJO
 
 ## RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p011-t426 pages=11 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -254,10 +244,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation | 181 611 704 | 181 611 704 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p011-t552 pages=11 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -271,10 +259,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p012-t221 pages=12 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 |  | Numéro et intitulé du programme ou de l’action | Ouvertes en LFI pour 2006 | Autorisations d’engagement Demandées pour 2007 | Fonds de concours attendus en 2007 | Ouverts en LFI pour 2006 158 931 544 | Crédits de paiement Demandés pour 2007 134 596 704 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -292,10 +278,8 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- p. 13 -->
 <!-- entete-page: PLF 2007 PUBLICATIONS OFFICIELLES ET INFORMATION ADMINISTRATIVE 13 -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p013-t187 pages=13 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme ou de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -315,10 +299,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p014-t223 pages=14 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -337,7 +319,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- /tableau -->
 
 <!-- tableau id=p014-t558 pages=14 -->
-Pour le PLF 2007, les impôts, taxes et versements assimilés basés sur la rémunération des agents sont compris dans les dépenses de personnel. SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : Pour le PLF 2007, les impôts, taxes et versements assimilés basés sur la rémunération des agents sont compris dans les dépenses de personnel. SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -397,10 +379,8 @@ Le plan stratégique de la Direction des Journaux officiels est fondé sur la pr
 
 ## 2007 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- | --- |
@@ -410,10 +390,8 @@ Le plan stratégique de la Direction des Journaux officiels est fondé sur la pr
 | Totaux hors résultat d’exploitation et variation du fonds de roulement |  | 134 596 704 | 7 420 000 | 142 016 704 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t435 pages=19 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- | --- |
@@ -430,10 +408,8 @@ Le plan stratégique de la Direction des Journaux officiels est fondé sur la pr
 
 ## ACTION n° 01 : Intégration et édition des données
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p020-t296 pages=20 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -445,10 +421,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation et hors fonds de concours Prévision de fonds de concours |  |  | 59 219 548 | 59 219 548 | 58 269 277 | 58 269 277 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p020-t515 pages=20 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -462,10 +436,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## ACTION n° 02 : Diffusion des données
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p021-t173 pages=21 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -478,10 +450,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Prévision de fonds de concours |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p021-t391 pages=21 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -495,10 +465,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## ACTION n° 03 : Soutien technique, administratif et commercial
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p022-t173 pages=22 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -513,10 +481,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation et hors fonds de concours Prévision de fonds de concours |  |  | 45 061 558 | 45 061 558 | 29 870 362 | 29 870 362 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p022-t445 pages=22 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -530,10 +496,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## ACTION n° 04 : Soutien (ancien)
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p023-t173 pages=23 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 |  | Exécution 2005 | Exécution 2005 | LFI 2006 | LFI 2006 | PLF 2007 | PLF 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -543,10 +507,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Prévision de fonds de concours |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p023-t312 pages=23 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 |  | Exécution 2005 | Exécution 2005 | LFI 2006 | LFI 2006 | PLF 2007 | PLF 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -561,10 +523,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p024-t266 pages=24 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -583,10 +543,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 Pour le PLF 2007, les impôts, taxes et versements assimilés basés sur la rémunération des agents sont compris dans les dépenses de personnel
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p024-t575 pages=24 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -601,10 +559,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -686,10 +642,8 @@ Précisions méthodologiques : La cible, pourra être décalée en fonction de l
 
 - Mode de calcul : par catégorie de produits, numérateur = nombre total de pages pré-saisies, dénominateur = nombre de pages publiées.
 
-## INDICATEUR 1.2 : Pourcentage d’annonces traitées en moins de cinq jours
-
 <!-- tableau id=p029-t514 pages=29 -->
-INDICATEUR 1.2 : Pourcentage d’annonces traitées en moins de cinq jours
+- **Titre** : INDICATEUR 1.2 : Pourcentage d’annonces traitées en moins de cinq jours
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -698,10 +652,8 @@ INDICATEUR 1.2 : Pourcentage d’annonces traitées en moins de cinq jours
 
 L'objectif est ici de publier les annonces au BOAMP dans des délais les plus courts possibles. La qualité des prestations de la DJO constitue un gage de la pérennité de sa présence dans un secteur désormais largement ouvert à la concurrence. Précisions méthodologiques : Seuls les avis d’appels publics à la concurrence (AAPC) publiés au BOAMP (environ 130.000 annonces par an) sont concernés et non les avis d’attribution du BOAMP ou les avis du BODACC ou du BALO. Le choix a été fait de suivre le délai de publication des seules annonces (avis d’appel d’offres) du BOAMP en raison de l’importance de ces avis en termes de réactivité et d'enjeu économique (point de départ de la procédure des marchés publics) ; la création d’un indicateur unique fusionnant les 200.000 avis BOAMP (délai réglementaire de 11 jours, 6 jours à partir du 01/09/06), les 1.900.000 avis du BODACC (sans délai réglementaire mais avec une publication de 15 à 25 jours), les 17.000 avis du BALO (publication dans les 2,5 jours mais souvent avec des avis envoyés 10 ou 15 jours à l'avance pour une édition programmée) ou les 120.000 avis du JOAFE (délai d'1 mois) n’aurait pas permis d’avoir une information significative en raison de l’amplitude et de la quasi absence d’évolution des délais des avis du BODACC. Le délai examiné est celui entre la date de dépôt de l’annonce par l’annonceur et la date de parution JO.
 
-## INDICATEUR 1.3 : Coût moyen de traitement de la page publiée.
-
 <!-- tableau id=p029-t746 pages=29 -->
-INDICATEUR 1.3 : Coût moyen de traitement de la page publiée.
+- **Titre** : INDICATEUR 1.3 : Coût moyen de traitement de la page publiée.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -731,10 +683,8 @@ Il s'agit de mesurer la pertinence des supports choisis au travers de leur audie
 
 - Indicateur 3 : il a vocation à évaluer l’action de la DJO pour mettre à disposition du plus grand nombre de citoyens l’information juridique et légale en continuant à produire des éditions papiers. Bien que la diffusion gratuite par internet concurrence fortement les ventes de publication papier, la Direction des Journaux officiels inscrit son action dans une démarche de service public en maintenant la diffusion papier.
 
-## INDICATEUR 2.1 : Nombre de visiteurs uniques sur les sites divisé par le coût de gestion des sites
-
 <!-- tableau id=p030-t496 pages=30 -->
-INDICATEUR 2.1 : Nombre de visiteurs uniques sur les sites divisé par le coût de gestion des sites
+- **Titre** : INDICATEUR 2.1 : Nombre de visiteurs uniques sur les sites divisé par le coût de gestion des sites
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -752,10 +702,8 @@ Précisions méthodologiques : Les coûts des sites sont extraits de la comptabi
 
 - Mode de calcul : cumul à partir de données journalières.
 
-## INDICATEUR 2.2 : Satisfaction des visiteurs des sites
-
 <!-- tableau id=p030-t718 pages=30 -->
-INDICATEUR 2.2 : Satisfaction des visiteurs des sites
+- **Titre** : INDICATEUR 2.2 : Satisfaction des visiteurs des sites
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -769,10 +717,8 @@ Précisions méthodologiques : Nature précise des données de base : enquête d
 
 Mode de calcul : sondage effectué auprès d’un échantillon de population compris entre 200 et 1000 prospects (% de visiteurs accordant une note de satisfaction comprise entre 8 et 10 pour le site JO).
 
-## INDICATEUR 2.3 : Coût de diffusion.
-
 <!-- tableau id=p031-t173 pages=31 -->
-INDICATEUR 2.3 : Coût de diffusion.
+- **Titre** : INDICATEUR 2.3 : Coût de diffusion.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -789,10 +735,8 @@ Précisions méthodologiques :
 
 Compte tenu de la conjonction des difficultés de suivi et de restitution de la comptabilité analytique et des ruptures dans les procédures budgétaro-comptables, il est proposé de recourir à deux nouveaux indicateurs.
 
-## INDICATEUR 3.1 : Coût global de soutien divisé par le total des dépenses
-
 <!-- tableau id=p031-t440 pages=31 -->
-INDICATEUR 3.1 : Coût global de soutien divisé par le total des dépenses
+- **Titre** : INDICATEUR 3.1 : Coût global de soutien divisé par le total des dépenses
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -805,10 +749,8 @@ Précisions méthodologiques :
 
 - Mode de calcul : ensemble des coûts des services transverses et des frais généraux non imputables à une des deux actions de production diffusion, rapporté au total des dépenses d’exploitation.
 
-## INDICATEUR 3.2 : Dépenses de personnel divisées par les dépenses totales
-
 <!-- tableau id=p031-t597 pages=31 -->
-INDICATEUR 3.2 : Dépenses de personnel divisées par les dépenses totales
+- **Titre** : INDICATEUR 3.2 : Dépenses de personnel divisées par les dépenses totales
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -824,10 +766,8 @@ Précisions méthodologiques :
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t221 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -840,7 +780,7 @@ Précisions méthodologiques :
 ## DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p032-t412 pages=32 -->
-Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
+- **Titre** : Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -867,7 +807,7 @@ Le plafond d’emplois demandé en PLF 2007 s’élève à 617 ETPT, l’écart 
 <!-- entete-page: PLF 2007 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 33 -->
 
 <!-- tableau id=p033-t164 pages=33 -->
-Le coût moyen indiciaire et indemnitaire (y compris charges sociales mais hors CAS pensions et hors prestations sociales) est réparti comme suit entre les catégories d’emplois :
+- **Titre** : Le coût moyen indiciaire et indemnitaire (y compris charges sociales mais hors CAS pensions et hors prestations sociales) est réparti comme suit entre les catégories d’emplois :
 
 | Catégories | Coût moyen indiciaire et indemnitaire |
 | --- | --- |
@@ -911,7 +851,7 @@ Sur 617 ETPT, 605 sont soumis au statut découlant des conventions collectives d
 Les crédits relatifs aux dépenses de personnel en 2007 s'élèvent en AE et en CP au niveau du programme à 48.151.250 euros.
 
 <!-- tableau id=p034-t190 pages=34 -->
-Les dépenses de personnel en 2007 par action se répartissent de la façon suivante :
+- **Titre** : Les dépenses de personnel en 2007 par action se répartissent de la façon suivante :
 
 |  | Action n° 01 : intégration et édition des données | Action n°02 : diffusion des données | Action n°03 : soutien technique, administratif et commercial |
 | --- | --- | --- | --- |
@@ -920,10 +860,8 @@ Les dépenses de personnel en 2007 par action se répartissent de la façon suiv
 | Prestations sociales et allocations diverses | 0 | 0 | 789 660 € |
 <!-- /tableau -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p034-t346 pages=34 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -933,10 +871,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 | Total |  | 617 |
 <!-- /tableau -->
 
-## AUTRES ÉLÉMENTS
-
 <!-- tableau id=p034-t489 pages=34 -->
-AUTRES ÉLÉMENTS
+- **Titre** : AUTRES ÉLÉMENTS
 
 |  |  |
 | --- | --- |
@@ -960,10 +896,8 @@ AUTRES ÉLÉMENTS
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Intégration et édition des données
-
 <!-- tableau id=p035-t217 pages=35 -->
-ACTION n° 01 : Intégration et édition des données
+- **Titre** : ACTION n° 01 : Intégration et édition des données
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
 | --- | --- | --- | --- |
@@ -973,10 +907,9 @@ ACTION n° 01 : Intégration et édition des données
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## ACHATS ET SERVICES EXTÉRIEURS
-
-<!-- tableau id=p035-t380 pages=35 unite="(En millions d’euros)" -->
-ACHATS ET SERVICES EXTÉRIEURS
+<!-- tableau id=p035-t380 pages=35 -->
+- **Titre** : ACHATS ET SERVICES EXTÉRIEURS
+- **Unité** : (En millions d’euros)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1001,7 +934,9 @@ Les crédits de fonctionnement sollicités à hauteur de 48,13 M€ concernent p
 
 ## DÉPENSES D’INVESTISSEMENT
 
-<!-- tableau id=p036-t179 pages=36 unite="(En millions d’euros)" -->
+<!-- tableau id=p036-t179 pages=36 -->
+- **Unité** : (En millions d’euros)
+
 |  | AE | CP |
 | --- | --- | --- |
 | LFI 2006 | 3,21 | 2,59 |
@@ -1014,7 +949,9 @@ Les crédits de fonctionnement sollicités à hauteur de 48,13 M€ concernent p
 
 Les dépenses d’investissement permettent de financer deux projets stratégiques : le système de bases de données juridiques et la nouvelle plate forme de production éditoriale (NPPE). Échéancier pluriannuel des CP demandés en 2007
 
-<!-- tableau id=p036-t390 pages=36 unite="(En millions d’euros)" -->
+<!-- tableau id=p036-t390 pages=36 -->
+- **Unité** : (En millions d’euros)
+
 |  | AE | CP 2004 | CP 2005 | CP 2006 | CP 2007 | CP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Échéancier des CP |  |  |  |  |  |  |
@@ -1024,7 +961,7 @@ Les dépenses d’investissement permettent de financer deux projets stratégiqu
 <!-- /tableau -->
 
 <!-- tableau id=p036-t663 pages=36 -->
-Le rapport AE/CP traduit la poursuite d’un programme ambitieux d’investissements informatiques correspondant à des projets  stratégiques déjà engagés. ACTION n° 02 : Diffusion des données
+- **Titre** : Le rapport AE/CP traduit la poursuite d’un programme ambitieux d’investissements informatiques correspondant à des projets  stratégiques déjà engagés. ACTION n° 02 : Diffusion des données
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
 | --- | --- | --- | --- |
@@ -1037,10 +974,9 @@ Le rapport AE/CP traduit la poursuite d’un programme ambitieux d’investissem
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## ACHATS ET SERVICES EXTÉRIEURS
-
-<!-- tableau id=p037-t187 pages=37 unite="(En millions d’euros)" -->
-ACHATS ET SERVICES EXTÉRIEURS
+<!-- tableau id=p037-t187 pages=37 -->
+- **Titre** : ACHATS ET SERVICES EXTÉRIEURS
+- **Unité** : (En millions d’euros)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1068,10 +1004,9 @@ Les crédits de fonctionnements sollicités à hauteur de 30,3 M€ concernent d
 
 - baisse de 35% des coûts attachés aux plaques « offset ». Par ailleurs, le rapprochement engagé avec la Documentation française, qui doit assurer la diffusion des ouvrages DJO, conduit à réduire les dépenses de publicité de la DJO (-0,6 M€) et le montant des achats de marchandises destinées à être revendues en l’état.
 
-## DÉPENSES D’INVESTISSEMENT
-
-<!-- tableau id=p037-t656 pages=37 unite="(En millions d’euros)" -->
-DÉPENSES D’INVESTISSEMENT
+<!-- tableau id=p037-t656 pages=37 -->
+- **Titre** : DÉPENSES D’INVESTISSEMENT
+- **Unité** : (En millions d’euros)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1089,8 +1024,9 @@ Les dépenses d’investissement permettent de financer la rénovation et la fia
 <!-- p. 38 -->
 <!-- entete-page: 38 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-<!-- tableau id=p038-t195 pages=38 unite="(En millions d’euros)" -->
-Échéancier pluriannuel des CP demandés en 2006 Projets informatiques
+<!-- tableau id=p038-t195 pages=38 -->
+- **Titre** : Échéancier pluriannuel des CP demandés en 2006 Projets informatiques
+- **Unité** : (En millions d’euros)
 
 |  | AE | CP 2004 | CP 2005 | CP 2006 | CP 2007 | CP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,8 +1036,9 @@ Les dépenses d’investissement permettent de financer la rénovation et la fia
 
 (*) AE nouvelles 2007 (*) reliquat d’AE antérieurs
 
-<!-- tableau id=p038-t288 pages=38 unite="(En millions d’euros)" -->
-Projets industriels (services techniques)
+<!-- tableau id=p038-t288 pages=38 -->
+- **Titre** : Projets industriels (services techniques)
+- **Unité** : (En millions d’euros)
 
 |  | 2006 › AE | CP | Proposition 2007 › AE | Proposition 2007 › CP | 2008 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1120,10 +1057,9 @@ En matière industrielle, la progression des dépenses en capital résulte pour 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## ACHATS ET SERVICES EXTÉRIEURS
-
-<!-- tableau id=p038-t630 pages=38 unite="(En millions d’euros)" -->
-ACHATS ET SERVICES EXTÉRIEURS
+<!-- tableau id=p038-t630 pages=38 -->
+- **Titre** : ACHATS ET SERVICES EXTÉRIEURS
+- **Unité** : (En millions d’euros)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1140,10 +1076,9 @@ Les dépenses de fonctionnement (hors personnel) sont contenues en dépit d’un
 <!-- p. 39 -->
 <!-- entete-page: PLF 2007 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 39 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
-<!-- tableau id=p039-t181 pages=39 unite="(En millions d’euros)" -->
-DÉPENSES D’INVESTISSEMENT
+<!-- tableau id=p039-t181 pages=39 -->
+- **Titre** : DÉPENSES D’INVESTISSEMENT
+- **Unité** : (En millions d’euros)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1162,8 +1097,9 @@ Les crédits d’investissement de cette action concernent :
 
 ## Échéancier pluriannuel des CP demandés en 2007
 
-<!-- tableau id=p039-t424 pages=39 unite="(En millions d’euros)" -->
-Projets informatiques
+<!-- tableau id=p039-t424 pages=39 -->
+- **Titre** : Projets informatiques
+- **Unité** : (En millions d’euros)
 
 |  | AE | CP 2004 | CP 2005 | CP 2006 | CP 2007 | CP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1173,8 +1109,9 @@ Projets informatiques
 | SIAD | 0,33 |  | 0,18 |  | 0,15 |  |
 <!-- /tableau -->
 
-<!-- tableau id=p039-t538 pages=39 unite="(En millions d’euros)" -->
-(*) dont 0,45 M€ d’AE nouvelles 2007 Projets immobiliers
+<!-- tableau id=p039-t538 pages=39 -->
+- **Titre** : (*) dont 0,45 M€ d’AE nouvelles 2007 Projets immobiliers
+- **Unité** : (En millions d’euros)
 
 | En M€ | 2005 › AE | 2006 › AE | 2006 › CP | Proposition 2007 › AE | Proposition 2007 › CP | 2008 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,10 +1119,8 @@ Projets informatiques
 | Nouveaux projets |  |  |  | 0,80 | 0,57 | 0,23 |
 <!-- /tableau -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t685 pages=39 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1239,10 +1174,8 @@ La Documentation française confirmera sa position d’éditeur et diffuseur pub
 
 ## 2007 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p043-t255 pages=43 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- | --- |
@@ -1252,10 +1185,8 @@ La Documentation française confirmera sa position d’éditeur et diffuseur pub
 | Totaux hors résultat d’exploitation et variation du fonds de roulement |  | 47 015 000 | 1 200 000 | 48 215 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t443 pages=43 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- | --- |
@@ -1272,10 +1203,8 @@ La Documentation française confirmera sa position d’éditeur et diffuseur pub
 
 ## ACTION n° 01 : Edition, diffusion, documentation (nouveau)
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p044-t296 pages=44 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1289,10 +1218,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation et hors fonds de concours Prévision de fonds de concours |  |  |  |  | 31 039 200 | 31 039 200 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p044-t540 pages=44 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1306,10 +1233,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## ACTION n° 02 : Renseignement administratif (nouveau)
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p045-t173 pages=45 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,10 +1246,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Prévision de fonds de concours |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p045-t378 pages=45 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 |  | Exécution 2005 | Exécution 2005 | LFI 2006 | LFI 2006 | PLF 2007 | PLF 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1339,10 +1262,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## ACTION n° 03 : Soutien (nouveau)
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p046-t173 pages=46 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1351,10 +1272,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Prévision de fonds de concours |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p046-t341 pages=46 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 |  | Exécution 2005 | Exécution 2005 | LFI 2006 | LFI 2006 | PLF 2007 | PLF 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1369,10 +1288,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p047-t266 pages=47 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1390,10 +1307,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 Pour le PLF 2007, les impôts, taxes et versements assimilés basés sur la rémunération des agents sont compris dans les dépenses de personnel
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p047-t554 pages=47 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,10 +1323,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p048-t236 pages=48 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1491,10 +1404,8 @@ La Direction de la Documentation française est l’opérateur du portail intern
 
 - il permet aux usagers de mieux connaître et comprendre leurs droits et obligations et concourt ainsi à l'égalité devant la loi. « Service-public.fr » organise l'accès à un continuum de services généraux et spécifiques pour guider les usagers et s'adapter à leurs différents besoins. C'est pour mieux répondre à cette dernière utilisation des ressources des sites publics que « service-Public.fr » développe une page d'accueil et des interfaces spécifiques : ainsi, l’espace « Professionnels » pour les entreprises et le professions indépendantes ou le site « vie-publique.fr » qui contribue à la connaissance des institutions et des politiques publiques. L’objectif ici retenu vise à permettre de suivre l’évolution de l’efficacité socio-économique du portail et les efforts de réduction ou de limitation des coûts de sa mise à disposition de l’usager. En conséquence, il a été choisi de retenir un indicateur de coût par consultation unitaire du site (indicateur n° 1) ; la valeur cible et la baisse du coût unitaire sont fondées sur la progression des visites (directes et indirectes) et la maîtrise proportionnelle des coûts.
 
-## INDICATEUR 1.1 : Coût unitaire du renseignement administratif disponible sur "service-public.fr"
-
 <!-- tableau id=p052-t546 pages=52 -->
-INDICATEUR 1.1 : Coût unitaire du renseignement administratif disponible sur "service-public.fr"
+- **Titre** : INDICATEUR 1.1 : Coût unitaire du renseignement administratif disponible sur "service-public.fr"
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1506,10 +1417,8 @@ Précisions méthodologiques : L’indicateur est renseigné à partir des donn�
 <!-- p. 53 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 622 Édition publique et information administrative 53 -->
 
-## INDICATEUR 1.2 : Coût unitaire du renseignement administratif sur "Allô 3939"
-
 <!-- tableau id=p053-t143 pages=53 -->
-INDICATEUR 1.2 : Coût unitaire du renseignement administratif sur "Allô 3939"
+- **Titre** : INDICATEUR 1.2 : Coût unitaire du renseignement administratif sur "Allô 3939"
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1520,10 +1429,8 @@ Cet indicateur (inchangé) mesure l’efficience du service à travers l’unit�
 
 Deux indicateurs sont associés à l’objectif : Pourcentage de visiteurs satisfaits du portail « service-public.fr » et nombre de « visites satisfaites » : L’indicateur de qualité du portail « service-public.fr » est relativement simple par rapport à l’ensemble des éléments qui concourent à la qualité globale du portail de l’administration sur internet. En effet, la Documentation française a déjà porté ses efforts sur la qualité technique et la performance des sites en termes d’accessibilité, de rapidité d’affichage des pages et de faible nombre de pages d’erreur, mais aussi sur l’ergonomie, la fiabilité des informations, la rapidité de mise à jour, l’efficacité du moteur de recherche, etc. Cependant, plutôt qu’un indicateur composite fondé sur ces éléments de nature différente, il est proposé un indicateur plus simple à mesurer, fondé sur le nombre de visites (directes et indirectes) et le degré de satisfaction des usagers. Le degré de satisfaction des usagers a été testé tous les 18 mois environ depuis 2001 par une société spécialisée, lors d’enquêtes d’opinion représentatives, dont les résultats sont publiés sur le site même. Il s’est établi à 96% entre 2002 et 2004 et à 97% en septembre 2005 (sur plus de 2000 questionnaires remplis en ligne par les usagers). Le nombre de visites a progressé de 26,5 % en 2004 et de 12,4% en 2005. L’indicateur « nombre total de visites satisfaites » est calculé selon les modalités suivantes : Nombre annuel de visites   X   taux moyen de satisfaction des usagers
 
-## INDICATEUR 2.1 : Pourcentage de visiteurs satisfaits du portail "service-public.fr" - Nombre de "visites satisfaites" sur le portail "service-public.fr"
-
 <!-- tableau id=p053-t715 pages=53 -->
-INDICATEUR 2.1 : Pourcentage de visiteurs satisfaits du portail "service-public.fr" - Nombre de "visites satisfaites" sur le portail "service-public.fr"
+- **Titre** : INDICATEUR 2.1 : Pourcentage de visiteurs satisfaits du portail "service-public.fr" - Nombre de "visites satisfaites" sur le portail "service-public.fr"
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1537,10 +1444,8 @@ INDICATEUR 2.1 : Pourcentage de visiteurs satisfaits du portail "service-public.
 
 Précisions méthodologiques sur l’indicateur « nombre total de visites satisfaites » : - indicateur de performance, il prend en compte la progression du nombre de visites mensuelles des internautes (depuis novembre 2000), qui peut par ailleurs être comparée à celle d’autres sites de l’administration ou de sites d’information. NB : La Documentation française publie aussi le nombre de pages vues (plus de 200 millions en 2005), pour chacune des rubriques du portail. - c’est également un indicateur de qualité, à travers le coefficient de satisfaction des usagers mesuré globalement par l’enquête d’opinion.
 
-## INDICATEUR 2.2 : Indicateur de qualité de service du renseignement administratif par téléphone
-
 <!-- tableau id=p054-t223 pages=54 -->
-INDICATEUR 2.2 : Indicateur de qualité de service du renseignement administratif par téléphone
+- **Titre** : INDICATEUR 2.2 : Indicateur de qualité de service du renseignement administratif par téléphone
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1553,10 +1458,8 @@ Commentaires sur  l’indicateur : L’indicateur proposé est une mesure de la 
 
 Deux indicateurs sont associés à l’objectif : Le premier indicateur porte sur le nombre total d’exemplaires d’ouvrages et de périodiques (édités par la Documentation française)  vendus en une année civile, rapporté au nombre de nouveautés éditées cette même année ; ce dénominateur permettant de contourner le biais, classique dans l’édition, d’un gonflement des ventes par le seul moyen de l’augmentation du nombre de titres. Le deuxième indicateur retrace le résultat d’exploitation industrielle et commerciale selon les orientations découlant du plan de consolidation (les valeurs 2007/2008 sont arrêtées en projection à périmètre constant).
 
-## INDICATEUR 3.1 : Diffusion commerciale des publications éditées par la Documentation française
-
 <!-- tableau id=p054-t652 pages=54 -->
-INDICATEUR 3.1 : Diffusion commerciale des publications éditées par la Documentation française
+- **Titre** : INDICATEUR 3.1 : Diffusion commerciale des publications éditées par la Documentation française
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1582,10 +1485,8 @@ Il s’agit donc d’une valeur dont la signification est purement arithmétique
 
 - si la valeur augmente, la DDF a amélioré sa performance commerciale et/ou l’attractivité de son catalogue. Le résultat 2005 (indice > 110) apparaît non significatif, car la diminution sensible du nombre de nouveautés éditées en 2005 (dénominateur de l’indice), combinée à un maintien du nombre d’exemplaires diffusés, ne permet pas de rendre compte utilement de la performance réalisée en 2005, dont la progression a été obtenue principalement avec 2 nouveautés seulement sur un total de 323 nouveautés. Dans un contexte peu favorable à l’édition et à la diffusion des publications administratives, concurrencées par l’usage des informations disponibles gratuitement sur internet, la Documentation française prévoit une progression modeste de l’indice au cours des années 2007 à 2009 par rapport à la base 100 mesurée en 2004.
 
-## INDICATEUR 3.2 : Suivi du résultat annuel d’exploitation
-
 <!-- tableau id=p055-t490 pages=55 -->
-INDICATEUR 3.2 : Suivi du résultat annuel d’exploitation
+- **Titre** : INDICATEUR 3.2 : Suivi du résultat annuel d’exploitation
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,10 +1500,8 @@ L’indicateur relatif au résultat annuel d’exploitation du compte de commerc
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p056-t221 pages=56 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1615,7 +1514,7 @@ L’indicateur relatif au résultat annuel d’exploitation du compte de commerc
 ## DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p056-t404 pages=56 -->
-Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
+- **Titre** : Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1663,7 +1562,7 @@ Le GVT positif est estimé à 2 %, ce qui représente une progression de la mass
 Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point fonction publique de 53,9795 € le 1er janvier 2007, puis de 54,2494 € le 1er février 2007. La valeur moyenne du point en 2007 est ainsi en progression de 0,71 % par rapport à la moyenne annuelle de la valeur du point en 2006 ce qui représente un montant total de 120 000 €. En outre l’attribution uniforme d’un point au 1er novembre 2006 représente 22 500 €. Le montant de la contribution employeur au CAS pensions est de 3 275 000 € dont 3 255 000 € au titre des personnels civils (taux de 50,74 %) et 20 000 € au titre de l’allocation temporaire d’invalidité (taux de 0,31 %). Les crédits relatifs aux dépenses de personnel en 2007 s'élèvent en AE et en CP à 21.165.000 euros.
 
 <!-- tableau id=p057-t666 pages=57 -->
-Les dépenses de personnel en 2007 par action se répartissent de la façon suivante :
+- **Titre** : Les dépenses de personnel en 2007 par action se répartissent de la façon suivante :
 
 |  | Action n° 01 : édition, diffusion, documentation | Action n°02 : renseignement administratif | Action n°03 : soutien |
 | --- | --- | --- | --- |
@@ -1675,10 +1574,8 @@ Les dépenses de personnel en 2007 par action se répartissent de la façon suiv
 <!-- p. 58 -->
 <!-- entete-page: 58 Édition publique et information administrative Programme n° 622 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p058-t137 pages=58 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1693,10 +1590,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Edition, diffusion, documentation
-
 <!-- tableau id=p059-t217 pages=59 -->
-ACTION n° 01 : Edition, diffusion, documentation
+- **Titre** : ACTION n° 01 : Edition, diffusion, documentation
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
 | --- | --- | --- | --- |
@@ -1706,10 +1601,8 @@ ACTION n° 01 : Edition, diffusion, documentation
 
 ## VENTILATION DES EFFECTIFS
 
-### VENTILATION DES EFFECTIFS DE L’ACTION 01
-
 <!-- tableau id=p059-t366 pages=59 -->
-VENTILATION DES EFFECTIFS DE L’ACTION 01
+- **Titre** : VENTILATION DES EFFECTIFS DE L’ACTION 01
 
 | CATEGORIE › D’EMPLOIS | DEMANDE › POUR 2007 |
 | --- | --- |
@@ -1761,10 +1654,8 @@ Les ateliers d'impression occupaient l'intégralité du bâtiment Gutenberg. La 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 61 -->
 
-## ACTION n° 02 : Renseignement administratif
-
 <!-- tableau id=p061-t151 pages=61 -->
-ACTION n° 02 : Renseignement administratif
+- **Titre** : ACTION n° 02 : Renseignement administratif
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
 | --- | --- | --- | --- |
@@ -1774,10 +1665,8 @@ ACTION n° 02 : Renseignement administratif
 
 ## VENTILATION DES EFFECTIFS
 
-### VENTILATION DES EFFECTIF DE L’ACTION 2
-
 <!-- tableau id=p061-t300 pages=61 -->
-VENTILATION DES EFFECTIF DE L’ACTION 2
+- **Titre** : VENTILATION DES EFFECTIF DE L’ACTION 2
 
 | CATEGORIE › D’EMPLOIS | DEMANDE › POUR 2007 (ETPT) |
 | --- | --- |
@@ -1806,10 +1695,8 @@ Les achats et les services extérieurs de l’action 2 pour 2007, d’un montant
 
 ## VENTILATION DES EFFECTIFS
 
-### VENTILATION DES EFFECTIFS DE L’ACTION 3
-
 <!-- tableau id=p062-t173 pages=62 -->
-VENTILATION DES EFFECTIFS DE L’ACTION 3
+- **Titre** : VENTILATION DES EFFECTIFS DE L’ACTION 3
 
 | CATEGORIE › D’EMPLOIS | DEMANDE › POUR 2007 (ETPT) |
 | --- | --- |

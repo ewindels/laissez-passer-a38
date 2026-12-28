@@ -237,10 +237,8 @@ Trois objectifs sont fixés au programme : « développer l'innovation pédagogi
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : présentation synthétique des sept actions du P. 421
-
 <!-- tableau id=p014-t194 pages=14-15 -->
-Tableau n° 1 :  présentation synthétique des sept actions du P. 421
+- **Titre** : Tableau n° 1 :  présentation synthétique des sept actions du P. 421
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -271,10 +269,8 @@ Trois opérateurs sont employés à la mise en œuvre opérationnelle des action
 
 Deux objectifs sont fixés au programme : « faciliter l’appropriation de l’innovation » ; « Soutenir les investissements dans le parc industriel concourant au renforcement de la performance environnementale ». Ces objectifs se traduisent d’un point de vue opérationnel par le lancement de cinq actions dont le contenu est présenté synthétiquement ci-dessous.
 
-###### Tableau n° 2 : présentation synthétique des actions du P. 422
-
 <!-- tableau id=p016-t323 pages=16-18 -->
-Tableau n° 2 : présentation synthétique des actions du P. 422
+- **Titre** : Tableau n° 2 : présentation synthétique des actions du P. 422
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -299,10 +295,8 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 
 Le programme 423 a pour objectifs stratégiques de « poursuivre l’adaptation des entreprises françaises aux mutations de l’environnement économique global […], renforcer la compétitivité de l’industrie nationale par rapport à ses principaux concurrents [et] maintenir une base industrielle ancrée sur le territoire national9 ».
 
-###### Tableau n° 3 : Présentation synthétique des neuf actions du P. 423
-
 <!-- tableau id=p019-t299 pages=19-21 -->
-Tableau n° 3 :  Présentation synthétique des neuf actions du P. 423
+- **Titre** : Tableau n° 3 :  Présentation synthétique des neuf actions du P. 423
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -337,10 +331,8 @@ Doté de 4,1 Md€ (AE) en LFI pour 2017 et structuré autour de neuf actions, i
 
 ###### Tableau n° 4 : programmation initiale des crédits du
 
-###### Programme 423 – par action et opérateur (en M€)
-
 <!-- tableau id=p022-t206 pages=22 -->
-Programme 423 – par action et opérateur (en M€)
+- **Titre** : Programme 423 – par action et opérateur (en M€)
 
 | En M€ | CDC | Bpifrance | ADEME | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -354,9 +346,9 @@ Programme 423 – par action et opérateur (en M€)
 | 08 – Fonds de fonds « Multicap Croissance » n° 2 | 0 | 400 | 0 | 400 |
 | 09 – Grands défis | 700 | 0 | 0 | 700 |
 | Total | 1 000 | 2 950 | 150 | 4 100 |
-<!-- /tableau -->
 
-Source : Projet annuel de performances de la mission Investissements d’avenir
+- **Source** : Projet annuel de performances de la mission Investissements d’avenir
+<!-- /tableau -->
 
 La programmation initiale des crédits du programme prévoit un financement des actions du programme 423 selon trois modalités :
 
@@ -364,17 +356,15 @@ La programmation initiale des crédits du programme prévoit un financement des 
 
 ###### Graphique n°1 : programmation initiale des crédits du programme
 
-###### 423 par titre (en M€)
-
 <!-- tableau id=p022-t580 pages=22 -->
-423 par titre (en M€)
+- **Titre** : 423 par titre (en M€)
 
 |  |  |
 | --- | --- |
 | 700 2 300 1 100 | Titre 3 (prises de participations) Titre 6 (subventions) Titre 7 (avances remboursables) |
-<!-- /tableau -->
 
-Source : Loi de finances initiale pour 2017
+- **Source** : Loi de finances initiale pour 2017
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 23 -->
@@ -534,10 +524,8 @@ L’année 2017 ne s’est traduite que par la consommation d’AE, pour environ
 
 ###### Tableau n° 5 : répartition de la consommation des AE de la mission
 
-###### en 2017 (en M€)
-
 <!-- tableau id=p030-t215 pages=30 -->
-en 2017 (en M€)
+- **Titre** : en 2017 (en M€)
 
 | Programme / action | AE votées | AE consommées | répartition | Taux de consommation |
 | --- | --- | --- | --- | --- |
@@ -566,9 +554,9 @@ en 2017 (en M€)
 | Fonds de fonds "Multicap croissance" n° 2 | 400 | 0 | 0% | 0% |
 | Grands défis | 700 | 0 | 0% | 0% |
 | Mission | 10 000 | 5 080 | 100% | 51% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données issues de Chorus et les PAP 2017 et 2018 de la mission.
+- **Source** : Cour des comptes d’après des données issues de Chorus et les PAP 2017 et 2018 de la mission.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 31 -->
@@ -680,10 +668,8 @@ Le tableau ci-dessous présente en synthèse l’exécution 2017 des AE disponib
 
 ###### Tableau n° 6 : exécution 2017 des AE par titre et par programme de
 
-###### la mission (en M€)
-
 <!-- tableau id=p036-t318 pages=36 -->
-la mission (en M€)
+- **Titre** : la mission (en M€)
 
 |  | Titre 3 | Titre 6 | Titre 7 | Total |
 | --- | --- | --- | --- | --- |
@@ -693,9 +679,9 @@ la mission (en M€)
 | Total mission | 500 | 2 480 | 2 100 | 5 080 |
 | Crédits programmés | 4 000 | 5 050 | 950 | 10 000 |
 | Taux d'exécution | 12,5% | 49,1% | 221,1% | 50,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données issues de Chorus
+- **Source** : Cour des comptes à partir de données issues de Chorus
+<!-- /tableau -->
 
 ### 2.1 Les emplois et les dépenses de personnel
 
@@ -771,10 +757,8 @@ Dans la documentation budgétaire, seuls l’ADEME et l’ANR sont identifiés c
 
 ###### Tableau n° 7 : répartition des actions et des crédits entre opérateurs
 
-###### du PIA 3
-
 <!-- tableau id=p040-t421 pages=40 -->
-du PIA 3
+- **Titre** : du PIA 3
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -782,9 +766,9 @@ du PIA 3
 | Volume des AE concernées (M€) | 3 200 | 2 950 | 2 850 | 1 000 | 10 000 |
 | dont crédits "maastrichtiens" (subventions et dotations décennales) en M€ | 1 000 | 1 550 | 2 850 | 600 | 6 000 |
 | part des crédits "maastrichtiens" | 31,3% | 52,5% | 100,0% | 60,0% | 60,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après une réponse du SGPI à questionnaire parlementaire (PLF 2018)
+- **Source** : Cour des comptes d’après une réponse du SGPI à questionnaire parlementaire (PLF 2018)
+<!-- /tableau -->
 
 Par rapport aux précédents PIA (cf. tableau ci-dessous), on relève le poids relatif accru de la CDC et de Bpifrance, ces deux opérateurs étant chargés de gérer plus de la moitié des enveloppes.
 
@@ -793,10 +777,8 @@ Par rapport aux précédents PIA (cf. tableau ci-dessous), on relève le poids r
 
 ###### Tableau n° 8 : répartition des actions et des crédits entre les mêmes
 
-###### opérateurs au titre des PIA précédents
-
 <!-- tableau id=p041-t206 pages=41 -->
-opérateurs au titre des PIA précédents
+- **Titre** : opérateurs au titre des PIA précédents
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -805,9 +787,9 @@ opérateurs au titre des PIA précédents
 | Répartition | 14,6% | 17,9% | 60,1% | 7,4% | 100,0% |
 | dont crédits "maastrichtiens" en M€ | 2 900 | 3 400 | 4 670 | 2 250 | 13 220 |
 | part des crédits "maastrichtiens" | 50,9% | 48,6% | 19,9% | 77,9% | 33,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après une réponse du SGPI à questionnaire parlementaire (PLF 2018).
+- **Source** : Cour des comptes d’après une réponse du SGPI à questionnaire parlementaire (PLF 2018).
+<!-- /tableau -->
 
 Un tableau détaillé des enveloppes attribuées par action et par opérateur du PIA 3 figure en annexe.
 
@@ -951,10 +933,10 @@ Recommandation n° 3 (nouvelle, 2017) : mieux expliquer la méthodologie de cons
 | Multi cap croissance n° 2 |  | BPI |  | 423 | 400 000 000 400 000 000 |
 | Grands défis |  | CDC |  | 423 | 700 000 000 700 000 000 |
 
+- **Source** : Cour des comptes d’après des données du SGPI
+
 4 000 000 3 050 000 TOTAL 950 000 000 000 000 2 000 000 000 10 000 000 000
 <!-- /tableau -->
-
-Source : Cour des comptes d’après des données du SGPI
 
 <!-- p. 49 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 49 -->
@@ -965,10 +947,8 @@ Les tableaux ci-après listent les conventions entre l’État et les organismes
 
 ###### Tableau n° 9 : conventions entre l’État et les opérateurs du PIA 3
 
-###### relevant des programmes 421 et 422
-
 <!-- tableau id=p049-t283 pages=49-50 -->
-relevant des programmes 421 et 422
+- **Titre** : relevant des programmes 421 et 422
 
 | Objet | Opérateur | Date | Programme-action |
 | --- | --- | --- | --- |
@@ -1001,10 +981,8 @@ Le tableau ci-après, concernant le programme 423, illustre en outre le décalag
 <!-- p. 51 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 51 -->
 
-###### Tableau n° 10 : conventions relevant du programme 423
-
 <!-- tableau id=p051-t198 pages=51 -->
-Tableau n° 10 :  conventions relevant du programme 423
+- **Titre** : Tableau n° 10 :  conventions relevant du programme 423
 
 | Action | Organisme | Convention / décision | Consommation des AE (Chorus) |
 | --- | --- | --- | --- |
@@ -1019,9 +997,9 @@ Tableau n° 10 :  conventions relevant du programme 423
 | › 07 – Fonds à l’internationalisation des PME | CDC | 29/11/2017 | Octobre 2017 |
 | › 08 – Fonds de fonds « Multicap Croissance » n°2 | Bpifrance | 28/12/2017 | / |
 | 09 – Grands défis | CDC | / | / |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les réponses du SGPI
+- **Source** : Cour des comptes d’après les réponses du SGPI
+<!-- /tableau -->
 
 [^36]: 36 Décision n°2017-PSPC-06 du 02 mars 2017 du Premier ministre - affectation des crédits à l’action « Projets structurants de compétitivité » 37 Décision n°2017-PIAVE-29 du 27 décembre 2017 du Premier ministre - affectation des crédits à l’action « Projets industriels d’avenir (PIAVE) » 38 Une autre convention ou décision de redéploiement doit intervenir pour couvrir l’intégralité de l’action 39 Une autre convention ou décision de redéploiement doit intervenir pour couvrir l’intégralité de l’action
 
@@ -1030,10 +1008,8 @@ Source : Cour des comptes d’après les réponses du SGPI
 
 ##### Annexe n° 3 : Typologie des retours financiers de la
 
-##### mission Investissements d’avenir
-
 <!-- tableau id=p052-t233 pages=52 -->
-mission Investissements d’avenir
+- **Titre** : mission Investissements d’avenir
 
 |  | Impact année N | Impact année N | Canal de retour |
 | --- | --- | --- | --- |
@@ -1050,8 +1026,8 @@ mission Investissements d’avenir
 | ››› Dividendes | Oui (+) | Oui (+) | RNF40 |
 | ›››› Plus-value de cession | Non (0) | Oui (+) | CAS PFE |
 | ››› Moins-value de cession | Non (0) | Oui (-) | CAS PFE |
-<!-- /tableau -->
 
-Source : SGPI – document de travail susceptible d’évoluer, les circuits financiers des retours PIA étant pour certains encore en construction. RNF = recette non fiscale ; CCF = compte de concours financier ; CAS PFE = compte d’affectation spéciale Participations financières de l’État.
+- **Source** : SGPI – document de travail susceptible d’évoluer, les circuits financiers des retours PIA étant pour certains encore en construction. RNF = recette non fiscale ; CCF = compte de concours financier ; CAS PFE = compte d’affectation spéciale Participations financières de l’État.
+<!-- /tableau -->
 
 [^40]: 40 Modification apportée sur le document, en accord avec le SGPI (le document original fourni indiquait CAS PFE)

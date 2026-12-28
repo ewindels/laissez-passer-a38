@@ -49,7 +49,6 @@ La Note propose des pistes d’amélioration des poli-tiques publiques actuelles
 
 <!-- p. 2 -->
 <!-- entete-page: 2 Efficacité énergétique des logements : rénover l’action publique -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 81 -->
 
 Avec une part de 20 % des émissions nationales, le secteur du bâtiment est l’un des plus importants contributeurs de gaz à effet de serre en France. Près des deux tiers des émissions proviennent des bâtiments résidentiels et sont essentielle-ment dues au chauffage, ce qui fait de ce poste une priorité pour la décarbonation1. À ce titre, la Stratégie nationale bas carbone (SNBC) fixe des objectifs spécifiques pour la rénova-tion énergétique des logements : 370 000 rénovations perfor-mantes par an, puis 700 000 à partir de 2030 afin de géné-raliser le niveau « bâtiments basse consommation » (BBC) en 20502. Ces objectifs sont ambitieux au regard du rythme actuel d’environ 66 000 rénovations performantes, rapporté en 2022 par l’Agence nationale de l’habitat (Anah).
 
@@ -73,7 +72,6 @@ Les auteurs remercient l’équipe permanente du CAE pour le suivi de cette Note
 
 <!-- p. 3 -->
 <!-- entete-page: Juin 2024 3 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ment important de la rénovation des logements, inciter les ménages à faire cet unique geste conduirait non seulement à des économies d’énergie plus limitées pour les ménages, mais poserait également des risques spécifiques :
 
@@ -111,7 +109,6 @@ Loin d’être constant comme supposé dans les modèles de simulation thermique
 
 <!-- p. 4 -->
 <!-- entete-page: 4 Efficacité énergétique des logements : rénover l’action publique -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 81 -->
 
 #### sous les 19 °C recommandés, les exposant ainsi à des pro-blèmes de santé.
 
@@ -171,7 +168,6 @@ Dans cette note, nous faisons le choix de valoriser les bé-néfices privés des
 
 <!-- p. 5 -->
 <!-- entete-page: Juin 2024 5 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ## Encadré 1. Modéliser les rénovations énergétiques des logements
 
@@ -219,7 +215,6 @@ On observe qu’en l’absence de toute aide publique, les réno-vations BBC son
 
 <!-- p. 6 -->
 <!-- entete-page: 6 Efficacité énergétique des logements : rénover l’action publique -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 81 -->
 
 #### Figure 2. Rentabilité privée et sociale de la rénovation sur l’ensemble du parc (valeur actualisée nette)
 
@@ -267,7 +262,6 @@ En prenant en compte ces différentes barrières, la part des rénovations réal
 
 <!-- p. 7 -->
 <!-- entete-page: Juin 2024 7 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 Constat 1. Dans un marché de la rénovation parfait, la part des rénovations rentables de façon privée s’élève à 26 % du parc. En prenant en compte les nombreuses barrières à la rénovation, cette part tombe à 5 %.
 
@@ -301,12 +295,9 @@ Ces estimations appellent trois remarques. D’abord, ce chif-frage suppose que 
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Efficacité énergétique des logements : rénover l’action publique -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 81 -->
-
-#### Tableau 1. Logements dont la rénovation est rentable socialement mais pas d’un point de vue privé
 
 <!-- tableau id=p008-t094 pages=8 -->
-Tableau 1. Logements dont la rénovation est rentable socialement mais pas d’un point de vue privé
+- **Titre** : Tableau 1. Logements dont la rénovation est rentable socialement mais pas d’un point de vue privé
 
 | Caractéristiques des logements | Caractéristiques des logements | Caractéristiques des ménages concernés | Caractéristiques des ménages concernés | Caractéristiques des ménages concernés |  |
 | --- | --- | --- | --- | --- | --- |
@@ -320,9 +311,9 @@ Tableau 1. Logements dont la rénovation est rentable socialement mais pas d�
 | ›› Autres logement individuel | 1 % | Revenu | Q3 | 18 % | 12 % |
 | › | 35 % |  | Q4 | 18 % | 17 % |
 | › Type de logement logement collectif | 65 % |  | Q5 | 18 % | 52 % |
-<!-- /tableau -->
 
-Lecture : Parmi les logements dont la rénovation est rentable pour la société mais pas pour les ménages, 45 % sont occupés par leurs propriétaires et 31 % sont loués, 52 % des propriétaires de ces logements appartiennent au dernier quintile de ces revenus (20 % des plus aisés) et 24 % sont occupés par des ménages appartenant au 1er quintile (20 % les moins aisés). Source : Giraudet L.-G. et Vivier L. (2024) : op. cit.
+- **Lecture** : Parmi les logements dont la rénovation est rentable pour la société mais pas pour les ménages, 45 % sont occupés par leurs propriétaires et 31 % sont loués, 52 % des propriétaires de ces logements appartiennent au dernier quintile de ces revenus (20 % des plus aisés) et 24 % sont occupés par des ménages appartenant au 1er quintile (20 % les moins aisés). Source : Giraudet L.-G. et Vivier L. (2024) : op. cit.
+<!-- /tableau -->
 
 #### des bénéfices futurs. Elle paraît moins adaptée pour éliminer les frictions entre propriétaires et locataires, qui sont en partie réglementaires.
 
@@ -346,7 +337,6 @@ Les évaluations disponibles révèlent un effet positif des dis-positifs d’ai
 
 <!-- p. 9 -->
 <!-- entete-page: Juin 2024 9 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ment privé additionnel supérieur à un euro23, soit un effet levier supérieur à 124. L’éco-prêt à taux zéro (EPTZ) présentait même un effet levier de 1,5 à ses débuts, notamment grâce à un impact particulièrement prononcé sur les décisions d’in-vestissement des propriétaires modestes. Face à la réticence des banques à accorder ce type de prêts, son efficacité a néanmoins diminué25.
 
@@ -374,7 +364,6 @@ De manière générale, les instruments incitatifs offrent une visibilité sur l
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Efficacité énergétique des logements : rénover l’action publique -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 81 -->
 
 L’interdiction de mise en location des passoires thermiques répond ainsi à l’incapacité des programmes d’aide à lever les barrières spécifiques au parc locatif. Elle s’applique aux loge-ments classés G+ depuis le 1er janvier 2023 et sera étendue à l’ensemble de la classe G en 2025, puis à la classe F en 2028 et à la classe E en 2034. L’annonce anticipée de cet échéancier est censée encourager les bailleurs à rénover leur logement pour le mettre en conformité. L’efficacité d’une telle mesure dépend néanmoins de la dynamique des mar-chés immobiliers, les propriétaires bailleurs pouvant préférer mettre en vente leur bien plutôt que le rénover, contribuant ainsi à réduire l’offre locative. Ces effets méritent d’être éva-lués rigoureusement à mesure que le dispositif se déploie.
 
@@ -404,7 +393,6 @@ Dans un contexte budgétaire tendu, sanctuariser un tel ef-fort nécessite d’a
 
 <!-- p. 11 -->
 <!-- entete-page: Juin 2024 11 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 viser en priorité la rénovation au niveau BBC des 5 millions de logements classés F et G. Cibler les logements les plus dégradés, en modulant les aides en fonction du revenu des occupants, permet d’améliorer l’efficacité de la dépense pu-blique tout en réduisant la précarité énergétique et les effets de santé associés. À ce titre, la différenciation des aides par niveau de revenu dans le cadre de MPR et des CEE est à saluer. L’accent doit encore être mis sur les rénovations per-formantes, comme le prévoyait la nouvelle mouture de MPR, avant d’être abandonnée en mars 2024.
 

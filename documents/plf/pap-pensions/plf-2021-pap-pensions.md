@@ -281,19 +281,17 @@ Concernant le programme 741, les dépenses de pensions des fonctionnaires civils
 
 Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte d'augmentation des dépenses, les taux de contributions ont nettement progressé depuis la création du CAS « Pensions ». Les taux civils ont progressé en effet de 3,05 points de pourcentage par an en moyenne entre 2006 et 2014 et les taux militaires de 3,26  points. Ils n’ont plus évolué depuis 2014.
 
-### Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2021
-
 <!-- tableau id=p013-t321 pages=13 -->
-Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2021
+- **Titre** : Tableau : Évolution des taux des contributions employeurs de l’État entre 2006 et 2021
 
 | Année | 2006 | / | 2010 | 2011 | 2012 | 2013 | 2014 | / | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | au titre des pensions civiles | 49,90 % | / | 62,14 % | 65,39 % | 68,59 % | 71,78 % * | 74,28 % | / | 74,28 % |
 | › au titre des pensions militaires | 100,00 % | / | 108,63 % | 114,14 % | 121,55 % | 126,07 % | 126,07 % | / | 126,07 % |
 | › au titre des allocations temporaire d’invalidité (civils) | 0,30 % | / | 0,33 % | 0,33 % | 0,33 % | 0,32 % | 0,32 % | / | 0,32 % |
-<!-- /tableau -->
 
-Note  : * Le taux pour 2013 est présenté en moyenne annuelle (74,28 % sur les 11 premiers mois et 40,28 % en décembre). L’historique des taux depuis 2006 est disponible dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé chaque année au PLF.
+- **Note** : * Le taux pour 2013 est présenté en moyenne annuelle (74,28 % sur les 11 premiers mois et 40,28 % en décembre). L’historique des taux depuis 2006 est disponible dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé chaque année au PLF.
+<!-- /tableau -->
 
 ### Graphique : Progression des dépenses de pensions civiles et militaires de l’État et du régime des ouvriers d’État entre 1990 et 2019 (et en moyenne par an)
 
@@ -308,10 +306,8 @@ En revanche, la subvention de l’État au Fonds spécial des pensions des ouvri
 <!-- p. 14 -->
 <!-- entete-page: 14 Pensions Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
-### Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
-
 <!-- tableau id=p014-t183 pages=14 -->
-Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
+- **Titre** : Tableau : Montant de la subvention d’équilibre du budget de l’État au FSPOEIE (M€ courants)
 
 | Année | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (prév) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -320,17 +316,15 @@ Tableau : Montant de la subvention d’équilibre du budget de l’État au FSP
 
 Outre la subvention, la participation de l’État au financement des dépenses du FSPOEIE prend la forme d’une contribution patronale lorsqu’il est juridiquement l’employeur. Le taux de cette contribution a été fixé à 35,01 % à compter du 1er janvier 2019. Malgré l’augmentation tendancielle des taux de la contribution employeur et de la cotisation salariale, la diminution massive des effectifs de cotisants (21 705 au 31 décembre 2019 contre 93 147 au 31 décembre 1990, soit -5 % par an) engendre une baisse des recettes de cotisations, ce qui explique une partie de la progression continue de la subvention d’équilibre.
 
-### Tableau : Taux de la contribution employeur au FSPOEIE (en %)
-
 <!-- tableau id=p014-t324 pages=14 -->
-Tableau : Taux de la contribution employeur au FSPOEIE (en %)
+- **Titre** : Tableau : Taux de la contribution employeur au FSPOEIE (en %)
 
 | Anné e | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux | 24,00 | 24,00 | 24,00 | 27,00 | 30,00 | 33,00 | 33,04* | 33,23 | 33,87 | 34,28 | 34,51 | 34,63 | 34,63 | 35,01 | 35,01 | 35,01 |
-<!-- /tableau -->
 
-Note : *Le taux pour 2012 est présenté en moyenne annuelle (33,0 % sur les 10 premiers mois et 33,23 % en novembre-décembre).
+- **Note** : *Le taux pour 2012 est présenté en moyenne annuelle (33,0 % sur les 10 premiers mois et 33,23 % en novembre-décembre).
+<!-- /tableau -->
 
 Depuis 2015, les taux tiennent compte de la combinaison des augmentations prévues par le décret n° 2012-847 du 2 juillet 2012 (financement de l’élargissement des départs anticipés pour carrière longue), par la réforme des retraites de 2013-2014 (décrets n°2013-1290 du 27 décembre 2013 et n° 2014-1531 du 17 décembre 2014 concrétisant l’augmentation de la cotisation déplafonnée à la Cnav de 0,05 point prévue pour 2015, 2016 et 2017) et par les accords Agirc-Arrco du 13 mars 2013 et du 30 octobre 2015.
 
@@ -343,10 +337,8 @@ La loi de finances initiale pour 2006 a doté le CAS Pensions, à sa création, 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Pensions Mission 15 -->
 
-### Tableau : Solde cumulé du CAS Pensions en fin d’année (en Md€)
-
 <!-- tableau id=p015-t159 pages=15 -->
-Tableau : Solde cumulé du CAS Pensions en fin d’année (en Md€)
+- **Titre** : Tableau : Solde cumulé du CAS Pensions en fin d’année (en Md€)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (prév) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -937,7 +929,7 @@ montant des PCMR (y compris soldes de réserves du régime de l’année corresp
 ### INDICATEUR 1.1 – Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p035-t495 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -989,7 +981,7 @@ La comparaison avec des coûts de gestion qui seraient construits de manière si
 ### INDICATEUR 1.2 – Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p036-t630 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1046,7 +1038,7 @@ L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue ent
 ### INDICATEUR 2.1 – Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p038-t270 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1072,10 +1064,8 @@ L'observation des comportements de départ par le SRE est réalisée à travers 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t262 pages=39 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1085,10 +1075,8 @@ L'observation des comportements de départ par le SRE est réalisée à travers 
 | Total | 56 740 576 489 | 350 000 | 2 650 000 | 56 743 576 489 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t427 pages=39 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1103,10 +1091,8 @@ L'observation des comportements de départ par le SRE est réalisée à travers 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p040-t263 pages=40 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1116,10 +1102,8 @@ L'observation des comportements de départ par le SRE est réalisée à travers 
 | Total | 56 056 543 416 | 300 000 | 2 300 000 | 56 059 143 416 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t427 pages=40 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1132,10 +1116,8 @@ L'observation des comportements de départ par le SRE est réalisée à travers 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2021 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 41 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p041-t226 pages=41 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1157,10 +1139,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p042-t286 pages=42 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,20 +1157,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p043-t287 pages=43 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 7 213 113 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 7 213 113 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p043-t403 pages=43 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1202,10 +1178,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 3 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p043-t642 pages=43 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -1219,10 +1193,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 ### ACTION 81,9 %
 
-### 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p044-t242 pages=44 -->
-01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
+- **Titre** : 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1231,7 +1203,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 <!-- /tableau -->
 
 <!-- tableau id=p044-t335 pages=44 -->
-Les prévisions de dépenses en 2021 des pensions civiles s’appuient sur les hypothèses démographiques suivantes :
+- **Titre** : Les prévisions de dépenses en 2021 des pensions civiles s’appuient sur les hypothèses démographiques suivantes :
 
 | Civils | 2020 | 2021 |
 | --- | --- | --- |
@@ -1309,10 +1281,8 @@ Les dépenses relatives aux affiliations rétroactives  (AFR) aux régimes de dr
 
 Enfin, les autres dépenses (remboursements aux agents des cotisations salariales acquittées à tort, remboursements aux employeurs des contributions acquittées à tort, frais de justice et intérêts moratoires, cotisation au GIP Union retraite) sont prévues à 7,4 M€, prévision basée sur l’exécution des années précédentes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t322 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1337,10 +1307,8 @@ Enfin, les transferts aux autres collectivités correspondent à la participatio
 
 ### ACTION 17,9 %
 
-### 02 – Militaires relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p046-t688 pages=46 -->
-02 – Militaires relevant du code des pensions civiles et militaires de retraite
+- **Titre** : 02 – Militaires relevant du code des pensions civiles et militaires de retraite
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1352,7 +1320,7 @@ Enfin, les transferts aux autres collectivités correspondent à la participatio
 <!-- entete-page: PLF 2021 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 47 -->
 
 <!-- tableau id=p047-t142 pages=47 -->
-Les prévisions de dépenses en 2021 des pensions militaires s’appuient sur les hypothèses démographiques suivantes :
+- **Titre** : Les prévisions de dépenses en 2021 des pensions militaires s’appuient sur les hypothèses démographiques suivantes :
 
 | Militaires | 2020 | 2021 |
 | --- | --- | --- |
@@ -1415,10 +1383,8 @@ Les dépenses relatives aux affiliations rétroactives (AFR) au titre des milita
 
 Enfin, les autres dépenses (remboursements aux agents des cotisations salariales acquittées à tort, remboursements aux employeurs des contributions acquittées à tort, frais de justice et intérêts moratoires) sont prévues à 0,55 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t314 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1434,10 +1400,8 @@ Enfin, les autres dépenses (remboursements aux agents des cotisations salariale
 
 ### ACTION 0,2 %
 
-### 03 – Allocations temporaires d'invalidité
-
 <!-- tableau id=p048-t551 pages=48 -->
-03 – Allocations temporaires d'invalidité
+- **Titre** : 03 – Allocations temporaires d'invalidité
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1456,10 +1420,8 @@ La charge liée aux allocations temporaires d’invalidité (ATI) est estimée �
 <!-- p. 49 -->
 <!-- entete-page: PLF 2021 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 49 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p049-t150 pages=49 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1562,7 +1524,7 @@ La gestion du régime des ouvriers d’État est confiée à la Caisse des dép�
 ### INDICATEUR 1.1 – Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p054-t420 pages=54 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1601,7 +1563,7 @@ La variation du coût global du contrôle de liquidation entre 2020 et 2021 est 
 ### INDICATEUR 1.2 – Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p055-t317 pages=55 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1642,7 +1604,7 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 ### INDICATEUR 2.1 – Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p056-t172 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1672,7 +1634,7 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 ### INDICATEUR 3.1 – Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p056-t703 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1711,10 +1673,8 @@ La chronique des dépenses de pension présentées sur la période 2018-2021 est
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p058-t262 pages=58 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -1725,10 +1685,8 @@ La chronique des dépenses de pension présentées sur la période 2018-2021 est
 | Total | 1 930 823 214 | 6 689 018 | 1 937 512 232 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t432 pages=58 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -1744,10 +1702,8 @@ La chronique des dépenses de pension présentées sur la période 2018-2021 est
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p059-t263 pages=59 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -1758,10 +1714,8 @@ La chronique des dépenses de pension présentées sur la période 2018-2021 est
 | Total | 1 926 652 951 | 6 995 000 | 1 933 647 951 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t433 pages=59 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -1775,10 +1729,8 @@ La chronique des dépenses de pension présentées sur la période 2018-2021 est
 <!-- p. 60 -->
 <!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t226 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1796,10 +1748,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p061-t286 pages=61 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1817,10 +1767,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p062-t290 pages=62 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
@@ -1846,10 +1794,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 ### ACTION 96,7 %
 
-### 01 – Prestations vieillesse et invalidité
-
 <!-- tableau id=p063-t242 pages=63 -->
-01 – Prestations vieillesse et invalidité
+- **Titre** : 01 – Prestations vieillesse et invalidité
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1878,7 +1824,7 @@ En 2021, les dépenses de pension devraient s’élever à 1 873 M€ :
 - pour 2021, les pensions devraient être revalorisées de 0,4 % au 1er janvier pour les pensions de base, et de 0,1 % au 1er avril pour les pensions d’invalidité.
 
 <!-- tableau id=p063-t649 pages=63 -->
-Le compte prévisionnel pour 2021 du Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est présenté ci-après :
+- **Titre** : Le compte prévisionnel pour 2021 du Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est présenté ci-après :
 
 | FSPOEIE : CHARGES 2021 (M€) | FSPOEIE : CHARGES 2021 (M€) | FSPOEIE : PRODUITS 2021 (M€) | FSPOEIE : PRODUITS 2021 (M€) |
 | --- | --- | --- | --- |
@@ -1895,10 +1841,8 @@ Le compte prévisionnel pour 2021 du Fonds spécial des pensions des ouvriers de
 <!-- p. 64 -->
 <!-- entete-page: 64 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p064-t176 pages=64 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1909,10 +1853,8 @@ Le compte prévisionnel pour 2021 du Fonds spécial des pensions des ouvriers de
 
 ### ACTION 0,1 %
 
-### 03 – Autres dépenses spécifiques
-
 <!-- tableau id=p064-t342 pages=64 -->
-03 – Autres dépenses spécifiques
+- **Titre** : 03 – Autres dépenses spécifiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1926,10 +1868,8 @@ Au regard des montants constatés sur les exercices précédents, les crédits d
 
 Ces dépenses sont retracées dans le compte prévisionnel pour 2021 du FSPOEIE présenté sous l’action 1.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p064-t596 pages=64 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1943,10 +1883,8 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2021 du FSPOEIE 
 
 ### ACTION 0,3 %
 
-### 04 – Gestion du régime
-
 <!-- tableau id=p065-t164 pages=65 -->
-04 – Gestion du régime
+- **Titre** : 04 – Gestion du régime
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1960,10 +1898,8 @@ La rémunération de la Caisse des dépôts et consignations couvre l’ensemble
 
 Ces dépenses sont retracées dans le compte prévisionnel pour 2021 du FSPOEIE présenté sous l’action 1.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t413 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1974,10 +1910,8 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2021 du FSPOEIE 
 
 ### ACTION 2,9 %
 
-### 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
-
 <!-- tableau id=p065-t578 pages=65 -->
-05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
+- **Titre** : 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1995,7 +1929,7 @@ Pour 2021, le montant total de la dépense est prévu à 56 601 847 €, dont 56
 <!-- entete-page: 66 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p066-t166 pages=66 -->
-Le compte prévisionnel pour 2021 du Fonds relatif aux rentes d’accidents du travail des ouvriers des établissements militaires (RATOCEM) est présenté ci-après :
+- **Titre** : Le compte prévisionnel pour 2021 du Fonds relatif aux rentes d’accidents du travail des ouvriers des établissements militaires (RATOCEM) est présenté ci-après :
 
 | RATOCEM : CHARGES 2021 (M€) | RATOCEM : CHARGES 2021 (M€) | RATOCEM : PRODUITS 2021 (M€) | RATOCEM : PRODUITS 2021 (M€) |
 | --- | --- | --- | --- |
@@ -2004,10 +1938,8 @@ Le compte prévisionnel pour 2021 du Fonds relatif aux rentes d’accidents du t
 | Total des CHARGES | 56,60 | Total des PRODUITS | 56,60 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t289 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2097,10 +2029,8 @@ Les deux premières actions représentent 97 % des crédits du programme. La dé
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p070-t262 pages=70 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2114,10 +2044,8 @@ Les deux premières actions représentent 97 % des crédits du programme. La dé
 | Total | 16 000 000 | 473 600 | 1 527 039 868 | 1 543 513 468 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p070-t489 pages=70 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2136,10 +2064,8 @@ Les deux premières actions représentent 97 % des crédits du programme. La dé
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p071-t263 pages=71 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2153,10 +2079,8 @@ Les deux premières actions représentent 97 % des crédits du programme. La dé
 | Total | 16 000 000 | 494 600 | 1 603 545 086 | 1 620 039 686 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p071-t489 pages=71 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2173,10 +2097,8 @@ Les deux premières actions représentent 97 % des crédits du programme. La dé
 <!-- p. 72 -->
 <!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p072-t226 pages=72 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2196,10 +2118,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p073-t286 pages=73 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2220,10 +2140,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p074-t290 pages=74 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
@@ -2249,10 +2167,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 ### ACTION 41,8 %
 
-### 01 – Reconnaissance de la Nation
-
 <!-- tableau id=p075-t242 pages=75 -->
-01 – Reconnaissance de la Nation
+- **Titre** : 01 – Reconnaissance de la Nation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2287,10 +2203,8 @@ Au 31 décembre 2019, 123 206 légionnaires et médaillés militaires percevaien
 
 Le programme n° 129 : « Coordination du travail gouvernemental », placé sous la responsabilité du Premier ministre, prévoit les crédits nécessaires au financement de ces traitements.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p076-t258 pages=76 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2301,10 +2215,8 @@ Le programme n° 129 : « Coordination du travail gouvernemental », placé 
 
 ### ACTION 55,1 %
 
-### 02 – Réparation
-
 <!-- tableau id=p076-t422 pages=76 -->
-02 – Réparation
+- **Titre** : 02 – Réparation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2327,10 +2239,8 @@ Le programme n° 169 « Reconnaissance et réparation en faveur du monde comba
 
 Le montant inscrit en dépenses de fonctionnement (0,1 M€) correspond aux intérêts moratoires payés par l’État en cas de condamnation judiciaire.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p077-t202 pages=77 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2343,10 +2253,8 @@ Le montant inscrit en dépenses de fonctionnement (0,1 M€) correspond aux int
 
 ### ACTION 1,0 %
 
-### 03 – Pensions d'Alsace-Moselle
-
 <!-- tableau id=p077-t396 pages=77 -->
-03 – Pensions d'Alsace-Moselle
+- **Titre** : 03 – Pensions d'Alsace-Moselle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2375,10 +2283,8 @@ Ce régime bénéficie, au 31 décembre 2019, à 895 personnes. Pour 2021, la pr
 
 Le programme n° 216 : « Conduite et pilotage des politiques intérieures », placé sous la responsabilité du ministre de l’Intérieur et inscrit au sein de la mission « Administration générale et territoriale de l’État », prévoit les crédits nécessaires au financement de ces pensions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p078-t214 pages=78 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2389,10 +2295,8 @@ Le programme n° 216 : « Conduite et pilotage des politiques intérieures �
 
 ### ACTION 1,2 %
 
-### 04 – Allocations de reconnaissance des anciens supplétifs
-
 <!-- tableau id=p078-t380 pages=78 -->
-04 – Allocations de reconnaissance des anciens supplétifs
+- **Titre** : 04 – Allocations de reconnaissance des anciens supplétifs
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2421,10 +2325,8 @@ Au 30 juin 2020, 4 487 allocations de reconnaissance et 1 117 allocations viag
 
 Depuis l’année 2014, le programme n° 169 « Reconnaissance et réparation en faveur du monde combattant », placé sous la responsabilité du ministre des armées, intègre les crédits nécessaires au financement de ces dépenses et depuis le 1er janvier 2015, l’ONAC prend à sa charge le paiement des allocations, pour le compte de l’État.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p079-t214 pages=79 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2435,10 +2337,8 @@ Depuis l’année 2014, le programme n° 169 « Reconnaissance et réparation 
 
 ### ACTION 0,0 %
 
-### 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
-
 <!-- tableau id=p079-t380 pages=79 -->
-05 – Pensions des anciens agents du chemin de fer franco-éthiopien
+- **Titre** : 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2450,10 +2350,8 @@ En application de la convention signée le 30 mars 1993 entre l’État et la Ca
 
 Afin de financer ces pensions (8 pensionnés au 31 décembre 2019, 5 en prévision pour 2021), l’État verse à la CDC une subvention. L’action 5 du programme n° 198 : « Régimes sociaux et de retraite des transports terrestres », inscrit dans la mission « Régimes sociaux et de retraite » (budget général), intègre cette dépense.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p079-t598 pages=79 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2469,10 +2367,8 @@ Afin de financer ces pensions (8 pensionnés au 31 décembre 2019, 5 en prévisi
 
 ### ACTION 0,8 %
 
-### 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
-
 <!-- tableau id=p080-t164 pages=80 -->
-06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
+- **Titre** : 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2486,10 +2382,8 @@ La gestion de ce régime a été confiée à la Caisse des dépôts et consignat
 
 Depuis le 1er janvier 2014, l’action 13 du programme n° 161 « Sécurité civile » relevant de la mission « Sécurités », placé sous la responsabilité du ministre de l’Intérieur, intègre cette dépense.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p080-t408 pages=80 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2502,10 +2396,8 @@ Depuis le 1er janvier 2014, l’action 13 du programme n° 161 « Sécurité 
 
 ### ACTION 0,0 %
 
-### 07 – Pensions de l'ORTF
-
 <!-- tableau id=p080-t602 pages=80 -->
-07 – Pensions de l'ORTF
+- **Titre** : 07 – Pensions de l'ORTF
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2528,10 +2420,8 @@ Depuis le 1er janvier 2014, l’action 13 du programme n° 161 « Sécurité 
 
 Le financement de ces deux catégories de pensions s’effectue à partir de crédits inscrits à l’action 7 du programme n° 195 « Régime de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite ».
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p081-t334 pages=81 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

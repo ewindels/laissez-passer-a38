@@ -2299,7 +2299,7 @@ Weekendtour.fr
 ## TABLEAU COMPARATIF
 
 <!-- tableau id=p099-t144 pages=99-102 -->
-___
+- **Titre** : ___
 
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
 | --- | --- | --- | --- |
@@ -4263,7 +4263,7 @@ Alinéa sans modification
 <!-- entete-page: — 183 — -->
 
 <!-- tableau id=p183-t660 pages=183 -->
-……………...………………………..………………………………..……………………….………………………….……..
+- **Titre** : ……………...………………………..………………………………..……………………….………………………….……..
 
 | Article 17 (nouveau) | Article 17 | Article 17 |
 | --- | --- | --- |

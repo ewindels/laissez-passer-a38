@@ -243,7 +243,7 @@ Elle renouvelle trois de ses précédentes recommandations :
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 9 -->
 
 <!-- tableau id=p009-t055 pages=9 -->
-Mission Gestion des finances publiques et des ressources humaines – Tableau de synthèse par programme
+- **Titre** : Mission Gestion des finances publiques et des ressources humaines – Tableau de synthèse par programme
 
 | Prog. | Responsable de programme (et directions) | CP 2012 Md€ (dont T2) | ETPT (plafond autorisé) | Pilotage du titre 2 | Pilotage hors titre 2 | Régularité Performance Recommandations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -286,7 +286,7 @@ S’y ajoutent les enjeux budgétaires de la conduite de la politique immobiliè
 En 2012, l’exécution des dépenses de la mission GFPRH est restée, contrairement à 2011, contenue dans l’enveloppe prévue en LFI. Les AE consommées se sont élevées à 11 507,19 M€ (contre 11 555,64 M€ en LFI) et les CP à 11 524,69 M€ (contre 11 602,69 M€ en LFI), soit un taux de consommation proche de la moyenne enregistrée sur l’ensemble du budget général.
 
 <!-- tableau id=p012-t330 pages=12 -->
-Aperçu général de l’exécution 2012 sur l’ensemble de la mission
+- **Titre** : Aperçu général de l’exécution 2012 sur l’ensemble de la mission
 
 | en M€ | AE | CP |
 | --- | --- | --- |
@@ -303,9 +303,9 @@ Aperçu général de l’exécution 2012 sur l’ensemble de la mission
 | Fonds de concours et attribution de produits | 23,32 | 23,32 |
 | Total des crédits disponibles | 11 835,27 | 11 657,10 |
 | Crédits consommés | 11 507,19 | 11 524,69 |
-<!-- /tableau -->
 
-Source : Chorus. Des différences existent néanmoins selon les programmes : certains ont respecté tant en AE qu’en CP les crédits de la LFI (programmes 156, 309 et 148), d’autres ont dépassé l’enveloppe initiale pour les AE (programmes 218 et 302), enfin l’exécution du programme 221, dont la pluriannualité de la dépense est plus marquée, a dépassé les crédits de LFI tant en AE qu’en CP.
+- **Source** : Chorus. Des différences existent néanmoins selon les programmes : certains ont respecté tant en AE qu’en CP les crédits de la LFI (programmes 156, 309 et 148), d’autres ont dépassé l’enveloppe initiale pour les AE (programmes 218 et 302), enfin l’exécution du programme 221, dont la pluriannualité de la dépense est plus marquée, a dépassé les crédits de LFI tant en AE qu’en CP.
+<!-- /tableau -->
 
 Globalement, en 2012, la mission a été contributrice nette à l’équilibre des différentes LFR et du décret d’avance.
 
@@ -333,7 +333,7 @@ L’exécution des crédits du hors titre 2 a été inférieure à la programmat
 <!-- p. 14 -->
 
 <!-- tableau id=p014-t194 pages=14 -->
-Comparaison entre les exécutions 2012 et 2011
+- **Titre** : Comparaison entre les exécutions 2012 et 2011
 
 | en M€ | LFI 2011 | Exéc. 2011 | LFI 2012 | Exéc. 2012 | Exéc.2012 - LFI 2012 | Exéc.2012 - exéc. 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -345,9 +345,9 @@ Comparaison entre les exécutions 2012 et 2011
 | Titre 2 | 8 605 | 8 640 | 8 699 | 8 681 | -18 | 41 |
 | Hors titre 2 | 3 142 | 3 035 | 2 904 | 2 843 | -61 | -192 |
 | Total | 11 747 | 11 675 | 11 603 | 11 524 | -79 | -151 |
-<!-- /tableau -->
 
-Source : secrétariat des ministères économique et financier.
+- **Source** : secrétariat des ministères économique et financier.
+<!-- /tableau -->
 
 #### 3 - Une dépense en réduction par rapport à 2011
 
@@ -369,7 +369,7 @@ L’écart entre la prévision et la réalisation sur le titre 2 est en diminuti
 L’écart entre la prévision et la réalisation sur le titre 2 hors CAS Pensions s’est réduit en 2012 (0,27 % contre 0,57 % en 2011 et 1,16 % en 2010). Ce résultat s’explique moins par une prévision initiale affinée par rapport aux exercices antérieurs que par un pilotage de la dépense plus resserré à la DGFIP, de sorte que le dépassement du titre 2 hors CAS Pensions s’est lui-même réduit pour le programme 156 (1,05 % en 2010, 0,87 % en 2011 et 0,45 % en 2012).
 
 <!-- tableau id=p015-t318 pages=15 -->
-Les écarts entre la prévision et la réalisation sur le titre 2
+- **Titre** : Les écarts entre la prévision et la réalisation sur le titre 2
 
 | en M€ | LFI2011 | Exec. 2011 | LFI 2012 | Exec. 2012 |
 | --- | --- | --- | --- | --- |
@@ -377,9 +377,9 @@ Les écarts entre la prévision et la réalisation sur le titre 2
 | Ecart (%) exécution - LFI | 0,41 % |  | 0,21 % |  |
 | Titre 2 hors CAS Pensions | 6 152,12 | 6 187,48 | 6 133,75 | 6 150,43 |
 | Ecart (%) exécution - LFI | 0,57 % |  | 0,27 % |  |
-<!-- /tableau -->
 
-Source : Chorus et ministère du budget (SGM).
+- **Source** : Chorus et ministère du budget (SGM).
+<!-- /tableau -->
 
 Pour la DGFIP, la sous-budgétisation en PLF du socle d’exécution6 qui avait marqué les années précédentes reste en 2012 le principal facteur à l’origine du dépassement du titre 2 hors CAS Pensions. Elle a néanmoins été réduite : -18,2 M€ en 20117 et -12,2 M€ en 2012. Les données définitives de l’exécution 2011, notamment l’ouverture de 43,1 M€ de crédits par décret d’avance 2011, ne pouvaient être connues au moment de la préparation du PLF 2012 à l’été 2011. Ce sous-calibrage a été renforcé par la réduction du volume des crédits inscrits en LFI à la suite d’un amendement gouvernemental de novembre 2011 destiné à diminuer la masse salariale de l’ensemble des ministères des retenues opérées sur la paye des agents affectés par des arrêts maladie (jour de carence). La réduction en LFI s’est élevée à 7,7 M€.
 
@@ -397,7 +397,7 @@ Enfin, malgré son respect global, le schéma d’emplois laisse apparaître des
 Principaux écarts entre prévision et exécution du titre 2 hors CAS Pensions à la
 
 <!-- tableau id=p016-t308 pages=16 -->
-DGFIP et à la DGDDI
+- **Titre** : DGFIP et à la DGDDI
 
 |  | DGFIP › Prév . 2012 (PLF) en M€8 | DGFIP › Ecart /prév en M€ | DGFIP › Ecart /prév en % | DGDDI › Prév . 2012 (PLF) en M€ | DGDDI › Ecart /prév en M€ | DGDDI › Ecart /prév en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -408,9 +408,9 @@ DGFIP et à la DGDDI
 | GVT solde | 35,1 | -3,2 | -9,1% | -1,9 | 9 | -473,7% |
 | Autres | 6,7 | 3,1 | 46,3% | 6,3 | -1,7 | -27,0% |
 | Total hors CAS Pensions | 4953,1 | 14,6 | 0,3% | 786,7 | 11,8 | 1,5% |
-<!-- /tableau -->
 
-Source : données Secrétariat général des ministères économiques et financiers
+- **Source** : données Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 Pour la DGDDI, le dépassement sur les dépenses de titre 2 hors CAS Pensions s’accroît (0,89 % en 2010, 1,09 % en 2011, 1,66 % en 2012). L’impasse budgétaire s’explique principalement par un GVT solde sensiblement supérieur à la prévision de 9 M€ et par une sous-évaluation du socle d’exécution 2011 (+4,2 M€). En budgétisation, les avancements de grade et de corps, auparavant pris en compte dans le schéma d’emplois, ont été omis dans le calcul du GVT positif à l’occasion d’un changement du mode de comptabilisation. De ce fait, le GVT positif a été sous-évalué de 4,1 M€ par rapport à la prévision ; de surcroît, le coût des avancements d’échelon, estimé en LFI à 6,8 M€, s’est élevé à 8,3 M€. Les dépassements du programme 302 ne sont donc que partiellement imputables à la sous-estimation récurrente du socle d’exécution, qui représente un effet de 4,2 M€ en 2012 et que la DGDDI invoque comme un défaut originel du budget triennal 2011-2013. Celle-ci était nettement plus prononcée en 2011. De même, la DGDDI fait état du débasage en 2012 des gains attendus de la journée de carence (1,2 M€ prévus en début 8 La LFI 2012 s’est établie à 4 945,3 M€ pour le programme 156 et à 785,4 M€ pour le programme 302, compte tenu de l’amendement relatif au jour de carence (- 7,7 M€ pour la DGFIP et – 1,2 M€ pour la DGDDI).
 
@@ -428,7 +428,7 @@ a) Les départs en retraite
 Comme l’indique le tableau infra, en 2011, sur l’ensemble de la mission, le nombre de départs en retraite avait été sous-estimé (19,2 % de départs de plus que prévus) ; inversement, en 2012, il a été surestimé (8,4 % de départs de moins que prévus). Les décisions de départs prises en 2011 plus importantes que prévues, notamment pour les parents de trois enfants,  ont pu contribuer à la surévaluation des départs en 2012.
 
 <!-- tableau id=p017-t437 pages=17 -->
-Les prévisions de départs à la retraite
+- **Titre** : Les prévisions de départs à la retraite
 
 | Pro-gram-mes | 2011 › Prévision en PLF [a] | 2011 › Exécution [b] | 2011 › Ecart [b] - [a] | 2012 › Prévision en PLF [a] | 2012 › Exécution [b] | 2012 › Ecart [b] - [a] |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -437,9 +437,9 @@ Les prévisions de départs à la retraite
 | 218 | 143 | 160 | 17 | 177 | 167 | -10 |
 | 302 | 600 | 676 | 76 | 600 | 512 | - 88 |
 | total | 4 757 | 5 668 | 911 | 4 483 | 4 108 | - 375 |
-<!-- /tableau -->
 
-Source : PAP et RAP.
+- **Source** : PAP et RAP.
+<!-- /tableau -->
 
 *hors ARJEL.
 
@@ -459,7 +459,7 @@ b) Les autres sorties
 Les incertitudes se sont révélées plus fortes encore sur  la prévision des sorties autres que les départs en retraite. Il ressort du tableau ci-dessous que les prévisions de la DGFIP sur ces autres sorties ont été moins bonnes en 2012 qu’en 2011 (un écart de - 15,3 % est constaté en 2012 par rapport à la prévision, contre + 7,1 % en 2011).
 
 <!-- tableau id=p018-t580 pages=18 -->
-Exécution du schéma d’emplois de la DGFIP
+- **Titre** : Exécution du schéma d’emplois de la DGFIP
 
 | En ETP | 2011 › Prév. | 2011 › Exéc. | 2011 › Ecart | 2011 › % | 2012 › Prév. | 2012 › Exéc. | 2012 › Ecart | 2012 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -467,9 +467,9 @@ Exécution du schéma d’emplois de la DGFIP
 | dont départs en retraite | -4 000 | -4 821 | -821 | 20,5% | -3 700 | -3 418 | 282 | -7,6% |
 | Entrées | 4 054 | 4 069 | 15 | 0,4% | 4 228 | 3 209 | -1 019 | -24,1% |
 | dont primo-recrutements | 2 090 | 2 327 | 237 | 11,3% | 2 264 | 1 577 | -687 | -30,3% |
-<!-- /tableau -->
 
-Source : direction générale des finances publiques.
+- **Source** : direction générale des finances publiques.
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 19 -->
@@ -504,7 +504,7 @@ En 2012, la réserve de précaution de la mission GFPRH a principalement servi �
 Le solde des crédits gelés au sein de la mission (soit 65 %) a servi soit à améliorer le solde budgétaire en toute fin de gestion (27 %) soit à financer d’autres programmes (73 %) dans le cadre du décret d’avance ou des lois de finances rectificatives.
 
 <!-- tableau id=p020-t570 pages=20 -->
-Création et emplois de la réserve (en M€)
+- **Titre** : Création et emplois de la réserve (en M€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -516,9 +516,9 @@ Création et emplois de la réserve (en M€)
 | › | Sous-total | -255,5 |
 |  | Réserve résiduelle | 53,5 |
 |  | % des gels n'ayant pas servi à la gestion infra-annuelle de la mission | 64,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données du ministère du budget (direction du budget).
+- **Source** : Cour des comptes à partir des données du ministère du budget (direction du budget).
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
@@ -536,7 +536,7 @@ Pour autant, le CBCM estime que les annulations n’ont pas conduit à des repor
 Deux abondements de crédits sont intervenus en décret d’avance sur le titre 2 des programmes 156 (+ 5,7 M€) et 302 (+ 6,9 M€). Le titre 2 du programme 302 a aussi fait l’objet d’un abondement complémentaire en fin d’année de 6,1 M€.
 
 <!-- tableau id=p021-t488 pages=21-22 -->
-Exécution 2012 du titre 2
+- **Titre** : Exécution 2012 du titre 2
 
 | CP en M€ | + | Prog 156 | Prog 221 | Prog 218 | Prog 302 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -629,16 +629,16 @@ La DGFIP et la DGDDI apportent la plus forte contribution à la sous-exécution 
 Le nombre de réductions d’emplois prévu n’a pas été respecté, avec 133 ETP non supprimés par rapport à la prévision, imputable aux programmes 302, 218 et 221.
 
 <!-- tableau id=p024-t351 pages=24 -->
-Evolution du schéma d’emplois de la mission (en ETP)
+- **Titre** : Evolution du schéma d’emplois de la mission (en ETP)
 
 |  | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
 | Réductions d'emplois prévues | - 2 812 | - 3 020 | - 3 127 | -2 870 |
 | Réductions d'emplois réalisées | - 2 098 | - 3 249 | - 3 616 | - 2 737 |
 | Ecart entre réalisé et prévu | \+714 | - 229 | - 489 | \+133 |
-<!-- /tableau -->
 
-Source : PAP, RAP et CBCM.
+- **Source** : PAP, RAP et CBCM.
+<!-- /tableau -->
 
 Pour le programme 302, le dépassement est de 83 ETP suite à la surévaluation des départs en retraite. Des actions correctrices, telles qu’un ralentissement des recrutements, n’ont pas été mises en œuvre.
 
@@ -677,7 +677,7 @@ La mission a pu respecter dans son ensemble l’enveloppe initiale de titre 2, m
 <!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t200 pages=26 -->
-L’ « auto-assurance » entre programmes et avec le CAS Pensions
+- **Titre** : L’ « auto-assurance » entre programmes et avec le CAS Pensions
 
 | en M€ | LFI 2012 | Exec. 2012 | Dépassements |
 | --- | --- | --- | --- |
@@ -692,9 +692,9 @@ L’ « auto-assurance » entre programmes et avec le CAS Pensions
 | Programme 218 | 108,20 | 103,04 | -5,16 |
 | Programme 302 | 321,88 | 320,08 | -1,79 |
 | Total | 2 565,80 | 2 530,94 | -34,86 |
-<!-- /tableau -->
 
-Source : ministères économique et financier (secrétariat général).
+- **Source** : ministères économique et financier (secrétariat général).
+<!-- /tableau -->
 
 Le principe d’« auto-assurance » développé par le Gouvernement, selon lequel les dépassements sont prioritairement financés par redéploiement sur le même programme, n’a pu être appliqué intégralement en 2012 en raison des marges de manœuvre plus limitées sur le hors titre 2 que les années précédentes. L’ « auto-assurance » a, en revanche, pu jouer sur la mission en raison des latitudes offertes par l’exécution du titre 2 des programmes 221 et 218.
 
@@ -718,7 +718,7 @@ En 2012, pour la première fois, le titre 2 hors CAS Pensions est en léger retr
 Le coût moyen par ETPT continue, quant à lui, de progresser (2,8 %, après 4,2 % en 2011), mais à un rythme moins rapide.
 
 <!-- tableau id=p027-t388 pages=27 -->
-Evolution comparée des ETPT et du titre 2
+- **Titre** : Evolution comparée des ETPT et du titre 2
 
 |  | Exéc.2010 | Exec. 2011 | Exec. 2012 |
 | --- | --- | --- | --- |
@@ -730,14 +730,14 @@ Evolution comparée des ETPT et du titre 2
 | Evolution annuelle | - | 4,2% | 2,8% |
 | Titre 2 hors CAS Pensions par ETPT | 42 901 | 44 103 | 44 859 |
 | Evolution annuelle | - | 2,8% | 1,7% |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères économique et financier.
+- **Source** : secrétariat général des ministères économique et financier.
+<!-- /tableau -->
 
 La masse salariale progresse de 0,47 % par rapport à 2011 pour l’ensemble de la mission, dont + 0,42 % pour la DGFIP et + 1,06 % pour la DGDDI.
 
 <!-- tableau id=p027-t610 pages=27-28 -->
-Evolution de la masse salariale par programme
+- **Titre** : Evolution de la masse salariale par programme
 
 |  | Exéc. 2011 (en M€) | Exéc. 2012 (en M€) | Evol.2012/ 2011 |
 | --- | --- | --- | --- |
@@ -769,7 +769,7 @@ e) Un taux de retour aux agents en baisse mais qui reste à un niveau
 Le taux de retour annuel aux agents de la mission, après avoir nettement augmenté en 2010 (63,9 %), notamment sous l’effet des mesures d’harmonisation indemnitaire liée à la fusion de la DGI et de la DGCP, a diminué depuis lors, atteignant 43,3 % en 2012. Le montant moyen de retour catégoriel par ETPT, qui avait continué d’augmenter en 2011 dans la mesure où les retours aux agents étaient répartis sur une population qui diminuait en nombre, a lui-même sensiblement diminué en 2012, pour atteindre 466,8 € (contre 661,5 € en 2011). Cette baisse sera accentuée en 2013, avec une réduction de moitié du retour moyen par agent (230,8 €, soit un taux de 36,7 %).
 
 <!-- tableau id=p028-t427 pages=28 -->
-Retour annuel aux agents de la mission
+- **Titre** : Retour annuel aux agents de la mission
 
 | Données de l'exécution | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -779,9 +779,9 @@ Retour annuel aux agents de la mission
 | Economies nettes (M€) | -54,4 | -53,1 | -45,1 | -67,4 | -83,7 |
 | ETPT | 148 954 | 148 814 | 143 964 | 140 295 | 137 106 |
 | Retour annuel moyen par ETPT (en euros) | 491,4 € | 434,4 € | 554,2 € | 661,5 € | 466,8 € |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères économique et financier.
+- **Source** : secrétariat général des ministères économique et financier.
+<!-- /tableau -->
 
 Le taux de retour par agent reste globalement élevé dans les deux directions à réseaux, et plus particulièrement à la DGDDI (59,7 % à la DGFIP et 67,1 % à la DGDDI en 2011, respectivement 42,4 % et 62,8 % en 2012).
 
@@ -793,7 +793,7 @@ Les dépenses de fonctionnement de la mission, hors subventions pour charges de 
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 29 -->
 
 <!-- tableau id=p029-t244 pages=29 -->
-Suivi de l’objectif – 10 % par rapport à la LFI 2010
+- **Titre** : Suivi de l’objectif – 10 % par rapport à la LFI 2010
 
 |  | LFI 2010 | Exéc. 2011 | LFI 2012 | Exéc. 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -801,9 +801,9 @@ Suivi de l’objectif – 10 % par rapport à la LFI 2010
 | Evolution par rapport à la LFI2010 |  | 5,7% |  | -6,6% | -8,7% |
 | Dépenses à périmètre constant 2012 | 2 294,01 | 2 337,27 | 1 986,12 | 2 176,40 | 2 050,94 |
 | Evolution par rapport à la LFI2010 |  | 1,9% |  | -5,1% | -10,6% |
-<!-- /tableau -->
 
-Source: secrétariat général des ministères économique et financier.
+- **Source** : secrétariat général des ministères économique et financier.
+<!-- /tableau -->
 
 Les dépenses de fonctionnement courant ont été les premières concernées par les annulations de crédit en cours d’année, de même que les investissements informatiques (voir développements ci-après sur le titre 5). A titre d’exemple, la DGFIP distingue dans la dotation globale de fonctionnement (DGF) qu’elle délègue à son réseau les dépenses dites de niveau 3 (exceptionnelles), des dépenses de niveau 2 (qui ne dépendent pas ou guère de décisions du responsable local : contentieux, affranchissement informatisé, etc. – et sont remboursées sur la base de la dépense constatée), et de niveau 1, qui en dépendent davantage (une part « locaux », et une part « agents » comportant l’informatique, le petit matériel, l’affranchissement autre qu’informatisé, etc). C’est sur cette dernière catégorie que la DGFIP a fait porter l’effort de réduction des dépenses. Au total, la DGF est passée de 800 M€ en 2011 à 720 M€ en 2012 et 689 M€ en 2013. .
 
@@ -829,7 +829,7 @@ de la mission
 La principale autre dépense d’intervention de la mission correspond au financement par le haut fonctionnaire de défense et de sécurité (HFDS) d’opérations dans le secteur des communications électroniques14. Bien que cette dépense puisse être considérée comme discrétionnaire, elle ne représente pas une marge de manœuvre réelle. De par sa nature, elle devrait relever des services du Premier ministre (cf. infra suivi des recommandations).
 
 <!-- tableau id=p030-t542 pages=30-31 -->
-Les dépenses d’intervention de la mission
+- **Titre** : Les dépenses d’intervention de la mission
 
 | En M€ | PLF2012 | Exéc.2012 | Ecart |
 | --- | --- | --- | --- |
@@ -871,7 +871,7 @@ En 2012, les dépenses de guichet aux buralistes (270,2 M€), comme les années
 Depuis 2010, l’évolution des dépenses d’intervention de la mission résulte étroitement de la trajectoire des aides accordées aux buralistes. Sur la période 2010-2012, le titre 6 enregistre une diminution de 5,7 %.
 
 <!-- tableau id=p031-t469 pages=31 -->
-Evolution des dépenses d’intervention
+- **Titre** : Evolution des dépenses d’intervention
 
 | Catégorie | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -879,9 +879,9 @@ Evolution des dépenses d’intervention
 | Dépenses discrétionnaires | 29,6 | 43,2 | 38,4 |
 | Dotations réglementées | 4,4 | 4,3 | 4,4 |
 | Total des dépenses d'intervention | 332,0 | 345,5 | 313,0 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économique et financier. Donnée 2012 provisoire au 29.01.2013
+- **Source** : Secrétariat général des ministères économique et financier. Donnée 2012 provisoire au 29.01.2013
+<!-- /tableau -->
 
 ### D - Une sous-exécution des investissements qui est peu détaillée et compromet l’accomplissement des missions
 
@@ -893,7 +893,7 @@ Les dépenses d’investissement de la mission sont régulièrement sous-exécut
 <!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t189 pages=32 -->
-La sous-consommation du titre 5 de la mission
+- **Titre** : La sous-consommation du titre 5 de la mission
 
 |  | Prog. 156 | Prog. 221 | Prog. 218 | Prog. 302 | Prog. 309 | Prog. 148 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -903,9 +903,9 @@ La sous-consommation du titre 5 de la mission
 | › CP en LFI | 177,2 | 138,9 | 5,0 | 58,4 | 140,4 | 13,5 | 533,4 |
 | › CP exécutés | 63,2 | 73,0 | 2,8 | 32,9 | 106,0 | 1,1 | 279,0 |
 | Sous-consommation | -64% | -47% | -45% | -44% | -24% | -92% | -48% |
-<!-- /tableau -->
 
-Source: PAP, RAP et secrétariat général des ministères économique et financier
+- **Source** : PAP, RAP et secrétariat général des ministères économique et financier
+<!-- /tableau -->
 
 Les données d’exécution sont délicates à interpréter en raison des ré-imputations budgétaires effectuées en cours de gestion entre les titres 3 et 5 ou de l’utilisation du programme 723 (CAS Gestion du patrimoine l’immobilier de l’Etat) pour des opérations immobilières, en lieu et place du programme 156.
 
@@ -975,14 +975,14 @@ L’ENA et les IRA représentent la quasi-totalité des crédits alloués par le
 Les subventions aux IRA et à l’ENA se sont élevées à 73,43 M€ en 2012, soit une diminution de 3,3 % par rapport à leur niveau de 2010.
 
 <!-- tableau id=p035-t493 pages=35 -->
-Evolution des subventions versées aux opérateurs de la mission (en M€)*
+- **Titre** : Evolution des subventions versées aux opérateurs de la mission (en M€)*
 
 | LFI 2010 | Exec. 2010 | LFI 2011 | Exec. 2011 | LFI 2012 | Exec 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 76,90 | 75,97 | 76,91 | 78,50 | 73,49 | 73,43 | 73,72 |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères économique et financier.
+- **Source** : secrétariat général des ministères économique et financier.
+<!-- /tableau -->
 
 * Périmètre constant = périmètre courant.
 
@@ -1072,7 +1072,7 @@ Sur l’ensemble de la mission, les montants ouverts en LFI 2012 ont été rédu
 En exécution, les plafonds fixés par le budget triennal 2011-2013 (11,59 Md€) ont été respectés (11,52 Md€ consommés).
 
 <!-- tableau id=p040-t219 pages=40 -->
-Respect du budget triennal 2011-2013 pour la mission
+- **Titre** : Respect du budget triennal 2011-2013 pour la mission
 
 | En Md€ | AE › 2011 | AE › 2012 | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- |
@@ -1083,9 +1083,9 @@ Respect du budget triennal 2011-2013 pour la mission
 | Dépenses exécutées | 11,67 | 11,51 | 11,68 | 11,52 |
 | Ecart entre LFI et budget triennal | 0,00 | - 0,04 | 0,00 | - 0,03 |
 | Ecart entre exécution et budget triennal | - 0,06 | - 0,09 | - 0,07 | - 0,11 |
-<!-- /tableau -->
 
-Source: secrétariat général des ministères économique et financier.
+- **Source** : secrétariat général des ministères économique et financier.
+<!-- /tableau -->
 
 #### 2 - La soutenabilité de la trajectoire au-delà de 2012
 

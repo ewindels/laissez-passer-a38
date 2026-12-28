@@ -263,8 +263,9 @@ La DNRD augmenterait ainsi de 1,8 % en volume (+ 4,2 % en valeur) entre 2005 et 
 
 Le tableau suivant montre la progression de la dépense nationale de recherche, ainsi que la progression de la dépense intérieure de recherche. Il fait apparaître également le poids croissant de la part réalisée par les entreprises, ce qui est un facteur très positif.
 
-<!-- tableau id=p011-t546 pages=11 unite="(en millions d’euros)" -->
-LE FINANCEMENT ET L’EXÉCUTION DE LA RECHERCHE EN FRANCE DE 2002 À 2006
+<!-- tableau id=p011-t546 pages=11 -->
+- **Titre** : LE FINANCEMENT ET L’EXÉCUTION DE LA RECHERCHE EN FRANCE DE 2002 À 2006
+- **Unité** : (en millions d’euros)
 
 |  | 2002 | 2003 | 2004 | 2005 (r) | 2006 (e) |
 | --- | --- | --- | --- | --- | --- |
@@ -283,9 +284,9 @@ LE FINANCEMENT ET L’EXÉCUTION DE LA RECHERCHE EN FRANCE DE 2002 À 2006
 | ›› Exécution par les associations | 458 | 463 | 458 | 466 | 480 |
 | › Exécution par les entreprises de la | 63,3 % | 62,6 % | 62,5 % | 62,6 % | 63,4 % |
 | DIRD |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : MEN MES R DEPP-C2 et INSEE (r) Rupture de série (changements méthodologiques) (e) Estimation
+- **Source** : MEN MES R DEPP-C2 et INSEE (r) Rupture de série (changements méthodologiques) (e) Estimation
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: — 12 — -->
@@ -301,7 +302,7 @@ Malgré la progression décrite ci-dessus, l’évolution à moyen terme fait ap
 Le tableau suivant présente les indicateurs de l’effort de recherche des principaux pays de l’OCDE.
 
 <!-- tableau id=p012-t450 pages=12 -->
-INDICATEURS DE L’EFFORT DE RECHERCHE DES PRINCIPAUX PAYS DE L’OCDE (*)
+- **Titre** : INDICATEURS DE L’EFFORT DE RECHERCHE DES PRINCIPAUX PAYS DE L’OCDE (*)
 
 |  | DIRD/PIB (en %) › 1990 | DIRD/PIB (en %) › 1995 | DIRD/PIB (en %) › 2000 | DIRD/PIB (en %) › 2005 | Chercheurs/Population active (pour mille actifs) › 1990 | Chercheurs/Population active (pour mille actifs) › 1995 | Chercheurs/Population active (pour mille actifs) › 2000 | Chercheurs/Population active (pour mille actifs) › 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -362,7 +363,7 @@ La position respective des sept pays qui emploient le plus de chercheurs n’a p
 Le tableau suivant montre que la France maintient sa cinquième position au sein des dix premiers pays en termes d’effectifs de chercheurs, cependant les données réunies dans cette enquête n’intègrent pas la Chine.
 
 <!-- tableau id=p014-t249 pages=14 -->
-LES PAYS AUX DIX PREMIERS RANGS EN EFFECTIFS DE CHERCHEURS DEPUIS 1990
+- **Titre** : LES PAYS AUX DIX PREMIERS RANGS EN EFFECTIFS DE CHERCHEURS DEPUIS 1990
 
 | Rang | 1990 | 1995 | 2000 | 2004 |
 | --- | --- | --- | --- | --- |
@@ -406,7 +407,7 @@ Le tableau suivant montre la régression de la part mondiale de la France en mat
 <!-- entete-page: — 16 — -->
 
 <!-- tableau id=p016-t101 pages=16 -->
-PRODUCTION DE LA FRANCE ET ÉVOLUTIONS 2001-2005, PAR DISCIPLINE
+- **Titre** : PRODUCTION DE LA FRANCE ET ÉVOLUTIONS 2001-2005, PAR DISCIPLINE
 
 | Part/Monde de publications (%) › Discipline | Part/Monde de publications (%) › 2001 | Part/Monde de publications (%) › 2005 | Part/Monde de publications (%) › Évolution 2005/2001 (%) | Indice de spécialisation mondiale › 2001 | Indice de spécialisation mondiale › 2005 | Indice de spécialisation mondiale › Évolution 2005/2001 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -468,8 +469,9 @@ Le tableau suivant montre la progression de la part des crédits de la recherche
 
 ÉVOLUTION DE LA PART DU BCRD (PUIS DE LA PART RECHERCHE DE LA MIRES) AU SEIN
 
-<!-- tableau id=p019-t126 pages=19 unite="(en milliards d’euros)" -->
-DU BUDGET DE L’ÉTAT EN STRUCTURE COURANTE
+<!-- tableau id=p019-t126 pages=19 -->
+- **Titre** : DU BUDGET DE L’ÉTAT EN STRUCTURE COURANTE
+- **Unité** : (en milliards d’euros)
 
 |  | BCRD (en CP) › LFI 2002 | BCRD (en CP) › LFI 2003 | BCRD (en CP) › LFI 2004 | BCRD (en CP) › LFI 2005 | MIRES (en CP) périmètre recherche › LFI 2006 | MIRES (en CP) périmètre recherche › LFI 2007 | MIRES (en CP) périmètre recherche › PLF 2008 | MIRES (en CP) périmètre recherche › PLF 2008 ** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,7 +479,7 @@ DU BUDGET DE L’ÉTAT EN STRUCTURE COURANTE
 | Montant BCRD (puis périmètre recherche de la MIRES)* | 8 720 | 8 845 | 8 929 | 9 271 | 11 446 | 11 691 | 13 441 | 13 431 |
 | Part BCRD (puis recherche de la MIRES)(en %) | 3,27 | 3,23 | 3,15 | 3,21 | 4,29 | 4,38 | 4,94 | 4,94 |
 
-* La part « recherche » de la MIRES inclut, à la différence du BCRD, la rémunération des personnels de l’enseignement supérieur concourant aux actions de recherche universitaire ** Hors budgétisation de l’Agence nationale de la recherche.
+- **Note** : * La part « recherche » de la MIRES inclut, à la différence du BCRD, la rémunération des personnels de l’enseignement supérieur concourant aux actions de recherche universitaire ** Hors budgétisation de l’Agence nationale de la recherche.
 <!-- /tableau -->
 
 1.– L’intégration de l’Agence nationale de la recherche dans la mission
@@ -615,8 +617,9 @@ Le tableau suivant présente la répartition des autorisations d’engagement en
 <!-- p. 27 -->
 <!-- entete-page: — 27 — -->
 
-<!-- tableau id=p027-t096 pages=27 unite="(en millions d’euros)" -->
-AUTORISATIONS D’ENGAGEMENT DE L’ANR (SUBVENTION DE L’ÉTAT)
+<!-- tableau id=p027-t096 pages=27 -->
+- **Titre** : AUTORISATIONS D’ENGAGEMENT DE L’ANR (SUBVENTION DE L’ÉTAT)
+- **Unité** : (en millions d’euros)
 
 | Libellé | 2005 (réalisé) | 2006 (réalisé) | 2007 (budget) |
 | --- | --- | --- | --- |
@@ -815,7 +818,7 @@ Les coûts et bénéfices des brevets déposés par les EPST sont présentés da
 <!-- entete-page: — 33 — -->
 
 <!-- tableau id=p033-t083 pages=33 -->
-COÛTS ET BÉNÉFICES DES BREVETS DÉPOSÉS PAR LES EPST
+- **Titre** : COÛTS ET BÉNÉFICES DES BREVETS DÉPOSÉS PAR LES EPST
 
 | EPST | Nombre de brevets prioritaires déposés › 2004 | Nombre de brevets prioritaires déposés › 2005 | Nombre de brevets prioritaires déposés › 2006 | Coût du portefeuille brevets (millions d’euros) › 2004 | Coût du portefeuille brevets (millions d’euros) › 2005 | Coût du portefeuille brevets (millions d’euros) › 2006 | Redevances perçues sur licences (millions d’euros) › 2004 | Redevances perçues sur licences (millions d’euros) › 2005 | Redevances perçues sur licences (millions d’euros) › 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,7 +934,7 @@ RÉPARTITION DES CRÉDITS ENTRE LES ACTIONS
 DU PROGRAMME 191 RECHERCHE DUALE
 
 <!-- tableau id=p038-t108 pages=38 -->
-(en millions d’euros (AE = CP)
+- **Titre** : (en millions d’euros (AE = CP)
 
 |  | LFI 2007 P 191 | PLF 2008 P 191 |
 | --- | --- | --- |
@@ -940,9 +943,9 @@ DU PROGRAMME 191 RECHERCHE DUALE
 | Action 3 : Aérospatial (CNES) | 163,35 | 165 |
 | Action 4 : R&D duaux (CEA) | 9,9 | 12 |
 | Totaux | 198 | 200 |
-<!-- /tableau -->
 
-Source : projet annuel de performances
+- **Source** : projet annuel de performances
+<!-- /tableau -->
 
 En 2007, le programme 191 était doté en loi de finances initiale de 198 millions d'euros. Une réserve de précaution de 5,7 millions d'euros a été constituée dans le cadre de la régulation. Une annulation est intervenue pour contribuer au financement de diverses mesures (logement social, sans-abri, grippe, CPER aéronautique) à hauteur de 1,37 million d'euros. Il n’y a pas de reports de crédits de la gestion 2006 vers la gestion 2007.
 
@@ -1028,7 +1031,7 @@ DE 2005 À 2007 ET LA PROGRESSION DES CRÉDITS
 Au 31 décembre 2005, on dénombre plus de 53 000 enseignants-chercheurs, 17 000 chercheurs dans les EPST et 12 000 dans les EPIC (en personnes physiques). Le tableau suivant présente leur répartition entre universités et organismes.
 
 <!-- tableau id=p041-t409 pages=41 -->
-LES EMPLOIS DE CHERCHEURS (AU 31 DÉCEMBRE 2005)
+- **Titre** : LES EMPLOIS DE CHERCHEURS (AU 31 DÉCEMBRE 2005)
 
 |  | Ens. Sup. | CNRS | EPST hors CNRS | CEA | EPIC hors CEA | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1037,7 +1040,7 @@ LES EMPLOIS DE CHERCHEURS (AU 31 DÉCEMBRE 2005)
 | Équivalents temps-plein recherche* | 26 549 | 11 606 | 5 521 | 7 545 | 2 244 | 53 465 |
 | répartition (%) | 49,7 | 21,7 | 10,3 | 14,1 | 4,2 | 100,0 |
 
-* en appliquant le coefficient forfaitaire de 0,5 à la population des enseignants-chercheurs
+- **Note** : * en appliquant le coefficient forfaitaire de 0,5 à la population des enseignants-chercheurs
 <!-- /tableau -->
 
 La population concernée est d’un peu plus de 80 000 personnes physiques ; les deux tiers étant des enseignants-chercheurs. Le dernier tiers est composé des chercheurs dont près de la moitié est au CNRS et le quart au CEA.
@@ -1224,8 +1227,9 @@ Des contributions financières importantes des collectivités territoriales de t
 <!-- p. 52 -->
 <!-- entete-page: — 52 — -->
 
-<!-- tableau id=p052-t096 pages=52 unite="(en millions d’euros)" -->
-BILAN DE L’AIDE AUX PROJETS DES PÔLES DE COMPÉTITIVITÉ
+<!-- tableau id=p052-t096 pages=52 -->
+- **Titre** : BILAN DE L’AIDE AUX PROJETS DES PÔLES DE COMPÉTITIVITÉ
+- **Unité** : (en millions d’euros)
 
 | Date de sélection | AAP 1 › Mai 2006 | AAP2 › Juillet 2006 | AAP3 › Mars 2007 | AAP4 › Juillet 2007 | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -1293,7 +1297,7 @@ L’évaluation de l’impact du crédit d’impôt recherche (CIR) a longtemps 
 <!-- entete-page: — 55 — -->
 
 <!-- tableau id=p055-t132 pages=55 -->
-ÉVOLUTION DU CIR DE 2002 À 2005 (DERNIER EXERCICE FISCAL CONNU)
+- **Titre** : ÉVOLUTION DU CIR DE 2002 À 2005 (DERNIER EXERCICE FISCAL CONNU)
 
 | Année | Nombre de déclarants | Montant du CIR (en millions d’euros) |
 | --- | --- | --- |
@@ -1614,8 +1618,9 @@ Bien que marginale (1,6 %), la part des crédits incitatifs connaît une croissa
 
 La situation des fonds de roulement des EPST et des EPIC est la suivante :
 
-<!-- tableau id=p071-t142 pages=71 unite="(en millions d’euros H.T.)" -->
-SITUATION DES FONDS DE ROULEMENT EPST ET EPIC
+<!-- tableau id=p071-t142 pages=71 -->
+- **Titre** : SITUATION DES FONDS DE ROULEMENT EPST ET EPIC
+- **Unité** : (en millions d’euros H.T.)
 
 | Organismes | Fin de gestion 2003 › Fonds de roulement brut au 31/12/2003 | Fin de gestion 2003 › Fonds de roulement net au 31/12/2003 | Fin de gestion 2004 › Fonds de roulement brut au 31/12/2004 | Fin de gestion 2004 › Fonds de roulement net au 31/12/2004 | Fin de gestion 2005 › Fonds de roulement brut au 31/12/2005 | Fin de gestion 2005 › Fonds de roulement net au 31/12/2005 | Fin de gestion 2006 › Fonds de roulement brut au 31/12/2006 | Fin de gestion 2006 › Fonds de roulement net au 31/12/2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1854,8 +1859,9 @@ Article 33
 
 État B
 
-<!-- tableau id=p082-t260 pages=82 unite="(en euros)" -->
-Mission Recherche et enseignement supérieur Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+<!-- tableau id=p082-t260 pages=82 -->
+- **Titre** : Mission Recherche et enseignement supérieur Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |

@@ -217,19 +217,17 @@ P.123 P.138 Total mission
 
 Source : Cour des comptes d’après Chorus
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme de la mission Outre- mer
-
 <!-- tableau id=p013-t646 pages=13 -->
-Tableau n° 1 :  crédits ouverts en LFI pour 2025 par programme de la mission Outre- mer
+- **Titre** : Tableau n° 1 :  crédits ouverts en LFI pour 2025 par programme de la mission Outre- mer
 
 | En M€ | AE | Évolution LFI 2025/2024 | CP | Évolution LFI 2025/2024 |
 | --- | --- | --- | --- | --- |
 | Programme 123 | 1 372,5 | 7% | 838,8 | -9% |
 | Programme 138 | 2 165,0 | 14% | 2141,4 | 14% |
 | Mission | 3 537,5 | 11% | 2980,1 | 6% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documentation budgétaire
+- **Source** : Cour des comptes d’après documentation budgétaire
+<!-- /tableau -->
 
 [^3]: 3 041,2 M€
 
@@ -301,10 +299,8 @@ Sur le programme 138, hors fonds de concours, le montant des crédits exécutés
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 2 : évolution des crédits en gestion 2025
-
 <!-- tableau id=p016-t175 pages=16 -->
-Tableau n° 2 : évolution des crédits en gestion 2025
+- **Titre** : Tableau n° 2 : évolution des crédits en gestion 2025
 
 | En M€ |  | N° de programme | N° de programme |  | N° de programme | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -332,9 +328,9 @@ Tableau n° 2 : évolution des crédits en gestion 2025
 | Exécution (crédits consommés) |  | 1 196,7 | 878,2 |  | 2 166,6 | 2 163,0 |
 | (*) hors reports vers 1 |  |  |  |  |  |  |
 | Taux de consommation |  | 87% | 94% |  | 97% | 97% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGOM et Chorus
+- **Source** : Cour des comptes d’après DGOM et Chorus
+<!-- /tableau -->
 
 ### I - La programmation initiale et la gestion des crédits
 
@@ -385,10 +381,8 @@ En définitive, la gestion de la mission Outre-mer n’a pas été entravée par
 
 Le projet de loi de finances prévoyait un budget de 2 783 M€ en AE et 2 555 M€ en CP pour la mission Outre-mer en 2025, une enveloppe significativement amplifiée par voie d’amendements puisque les crédits inscrits en loi de finances initiale pour 2025 s’élèvent in fine à 3 538 M€ en AE et 2 980 M€ en CP, respectivement en hausse de 27 % et 17 % par rapport au PLF 2025. À périmètre constant6, la mission Outre-mer voit ses moyens augmenter de 11 % en AE et de 6 % en CP par rapport à la LFI 2024.
 
-###### Tableau n° 3 : crédits inscrits en programmation initiale et en loi de finances pour 2025
-
 <!-- tableau id=p018-t259 pages=18 -->
-Tableau n° 3 : crédits inscrits en programmation initiale et en loi de finances pour 2025
+- **Titre** : Tableau n° 3 : crédits inscrits en programmation initiale et en loi de finances pour 2025
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Mission Outre-mer › AE | Mission Outre-mer › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -399,9 +393,9 @@ Tableau n° 3 : crédits inscrits en programmation initiale et en loi de finance
 | Amendements | 561,7 | 233,0 | 193,1 | 192,1 | 754,8 | 425,1 |
 | LFI 2025 | 1 372,5 | 838,8 | 2 165,0 | 2 141,4 | 3 537,5 | 2 980,1 |
 | Évolution LFI 2025/LFI 2024 | 7% | -9% | 14% | 14% | 11% | 6% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires PLF 2024/LFI 2025
+- **Source** : Cour des comptes d’après documents budgétaires PLF 2024/LFI 2025
+<!-- /tableau -->
 
 L’évolution des crédits entre la LFI 2024 et la LFI 2025 fait apparaître une diminution des CP alloués au programme 123 (-9 % soit 81 M€), en parallèle d’une légère hausse des AE (+7 % soit 91 M€). Des hypothèses fortes d’économies et de baisse de tendanciel avaient été prises pour construire un PLF inférieur de 37 % en AE et 34 % en CP à la LFI 2024. Les vingt-deux amendements intervenus pendant l’examen de la LFI 2025 ont massivement rectifié cette proposition initiale, augmentant de 562 M€ en AE et 233 M€ en CP les crédits ouverts sur ce programme (soit respectivement + 69 % et + 38 %). Ces abondements portent notamment 300 M€ d’AE et 70 M€ de CP pour les fonds de reconstruction de la Nouvelle-Calédonie (émeutes de 2024) et de Mayotte (cyclone Chido), ainsi que 100 M€ d’AE et 60 M€ de CP de subvention au conseil départemental de Mayotte. La mesure d’économie de 138 M€ en AE et 127 M€ en CP appliquée en PLF aux contrats de convergence et de transformation a également été partiellement compensée par un amendement de 77 M€ en AE et 30 M€ en CP.
 
@@ -458,10 +452,8 @@ Une réserve a été émise sur l’insoutenabilité probable du budget relatif 
 
 Le schéma de mise en réserve du programme 123 a reçu un avis défavorable du CBCM, lequel a bloqué 119 M€ de crédits dans l’attente de la présentation d’une nouvelle proposition de la part du responsable de programme. La réserve de précaution initiale en AE était en effet positionnée intégralement sur les crédits ouverts au titre du fonds de reconstruction pour la Nouvelle-Calédonie, un choix contesté par le CBCM arguant que si une part significative de cette enveloppe exceptionnelle (dotée de 200 M€ en AE et 35 M€ en CP) devait être non consommée, il conviendrait qu’elle soit restituée au niveau interministériel avant d’être éventuellement reventilée. Les crédits ont été progressivement débloqués, à hauteur de 20 M€ d’AE le 10 avril 2025 au titre de la hausse du besoin réel du fonds de reconstruction de Nouvelle-Calédonie, puis complétés de 19 M€ supplémentaires après le CRG2 de septembre pour répondre aux besoins de gestion de crise estimés par le préfet de la Réunion (cf. infra). Les 80 M€ d’AE résiduels ont été libérés le 26 octobre dans le cadre du schéma de fin de gestion.
 
-###### Tableau n° 4 : évolution de la réserve en gestion 2025
-
 <!-- tableau id=p020-t564 pages=20 -->
-Tableau n° 4 :  évolution de la réserve en gestion 2025
+- **Titre** : Tableau n° 4 :  évolution de la réserve en gestion 2025
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -469,9 +461,9 @@ Tableau n° 4 :  évolution de la réserve en gestion 2025
 | Surgel | 15,0 | 15,0 |  |  |  |  |
 | Annulations en LFG | -31,2 |  | -18,8 | -17,4 | -50,1 | -17,4 |
 | Dégel de fin de gestion | -59,2 | -61,1 | -88,2 | -88,3 | -147,5 | -149,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGOM
+- **Source** : Cour des comptes d’après données DGOM
+<!-- /tableau -->
 
 Le montant de la réserve de précaution initiale s’est ainsi élevé à 184 M€ en AE et 153 M€ en CP sur l’ensemble de la mission, dont 1,1 M€ sur le titre 2, soit un taux de mise en réserve de 0,5 % sur le titre 2 et de 5,5 % hors titre 2, à l’exception de la subvention pour charges de service public versée à LADOM. Un gel complémentaire de 15 M€ en AE et CP a été opéré en
 
@@ -487,10 +479,8 @@ avril 2025 appliqué intégralement à la ligne budgétaire unique relative au l
 
 Le montant des reports de 2024 sur 2025 recule pour la mission Outre-mer, après avoir ponctuellement atteint 102 M€ en AE et 153 M€ en CP l’année précédente du fait de la gestion de la crise de l’eau à Mayotte. En 2025, les reports atteignent 58 M€ en AE et 68 M€ en CP et concernent essentiellement des reliquats de rattachements par voie de fonds de concours sur chacun des deux programmes de la mission7. Le reste est constitué d’affectations d’AE non encore engagées sur des tranches fonctionnelles.
 
-###### Tableau n° 5 : reports de 2024 sur la gestion 2025
-
 <!-- tableau id=p021-t321 pages=21 -->
-Tableau n° 5 :  reports de 2024 sur la gestion 2025
+- **Titre** : Tableau n° 5 :  reports de 2024 sur la gestion 2025
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP |
 | --- | --- | --- | --- | --- |
@@ -499,9 +489,9 @@ Tableau n° 5 :  reports de 2024 sur la gestion 2025
 | › Crédits généraux |  |  |  |  |
 | › Reports techniques - AENE | 14,6 |  | 14,1 |  |
 | Total | 30,8 | 19,8 | 26,9 | 48,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et DGOM
+- **Source** : Cour des comptes d’après Chorus et DGOM
+<!-- /tableau -->
 
 Le programme 123 a par ailleurs bénéficié de rattachements de fonds de concours à hauteur de 31 M€ en AE et en CP, principalement à titre d’avance du fonds de solidarité de l’Union européenne faisant suite à la demande présentée par la France de financement des opérations d’urgence et de remise en état à Mayotte et à la Réunion suite au passage des deux cyclones (24 M€ pour Mayotte et 6 M€ pour la Réunion). À noter qu’en 2025 a été ouvert un fonds de concours spécifique au projet de mémorial national des victimes de l’esclavage afin de recueillir des dons pour la construction, la gestion et l’animation de ce mémorial dont la maîtrise d’ouvrage est assurée par le ministère des outre-mer.
 
@@ -514,10 +504,8 @@ En fin d’année, un décret a annulé 3 M€ d’AE et CP de fonds de concours
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 6 : mouvements de crédits en gestion 2025
-
 <!-- tableau id=p022-t189 pages=22 -->
-Tableau n° 6 :  mouvements de crédits en gestion 2025
+- **Titre** : Tableau n° 6 :  mouvements de crédits en gestion 2025
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | AE | Programme 138 › AE | Programme 138 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -528,9 +516,9 @@ Tableau n° 6 :  mouvements de crédits en gestion 2025
 | › Décret n° 2025-1128 du 25 novembre 2025 |  |  |  | -0,07 | -0,07 |
 | › Décret n° 2025-1158 du 3 décembre 2025 | 10,5 | 10,5 |  |  |  |
 | Loi de finances de fin de gestion | -31,2 | 45,3 |  | -18,8 | -17,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et DGOM
+- **Source** : Cour des comptes d’après Chorus et DGOM
+<!-- /tableau -->
 
 Outre les reports et les rattachements de fonds de concours, les mouvements budgétaires intervenus en cours de gestion 2025 ont réduit de 76 M€ les autorisations d’engagements et augmenté de 22 M€ les crédits de paiement disponibles sur la mission Outre-mer. Le détail des mouvements de l’exercice est fourni en annexe n° 1.
 
@@ -554,10 +542,8 @@ La gestion 2025 aura été marquée par des redéploiements importants de crédi
 
 Ouverts par voie d’amendement, les fonds de reconstruction faisant suite aux émeutes de mai 2024 en Nouvelle-Calédonie et au passage de l’ouragan Chido sur l’île de Mayotte en décembre 2024 ont été dotés de respectivement 200 M€ d’AE et 35 M€ de CP, et de 100 M€ d’AE et 35 M€ de CP. Le 28 février 2025, l’île de la Réunion a été frappée à son tour par le cyclone Garance, causant de très lourds dégâts auxquels le ministère des outre-mer a répondu par l’annonce d’une aide exceptionnelle de 200 M€ pour les collectivités locales provenant de l’État et des fonds de solidarité européens. Ont ainsi été mobilisés le fonds de secours outre-mer et des aides exceptionnelles en faveur des agriculteurs réunionnais, tandis que les collectivités locales ont bénéficié d’un fonds de reconstruction de 50 M€ d’AE et 10 000 contrats aidés. L’ensemble de ces mesures a représenté 110 M€ d’AE et 60 M€ de CP que le responsable du programme 123 a pris sous plafond. S’y sont ajoutés 24 M€ de dépenses non budgétées pour des aides agricoles et la gestion des déchets à Mayotte.
 
-###### Tableau n° 7 : les dépenses imprévues de gestion de crise dans les outre-mer en 2025
-
 <!-- tableau id=p023-t406 pages=23 -->
-Tableau n° 7 :  les dépenses imprévues de gestion de crise dans les outre-mer en 2025
+- **Titre** : Tableau n° 7 :  les dépenses imprévues de gestion de crise dans les outre-mer en 2025
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -570,9 +556,9 @@ Tableau n° 7 :  les dépenses imprévues de gestion de crise dans les outre-mer
 | Aides exceptionnelles aux agriculteurs mahorais | 14,0 | 14,0 |
 | Total des dépenses hors enveloppe pour la crise à Mayotte | 23,5 | 23,5 |
 | Total | 133,3 | 83,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGOM
+- **Source** : Cour des comptes d’après DGOM
+<!-- /tableau -->
 
 Au total, ce sont 133 M€ d’AE et 83 M€ de CP qui ont dû être redéployés au sein du programme pour financer les dépenses imprévues :
 
@@ -595,19 +581,17 @@ Ces mouvements nombreux de redéploiement de ressources au sein du programme 123
 
 La mission Outre-mer a engagé 3 363 M€ d’AE en 2025, 8 % de plus que l’année précédente. La consommation des crédits de paiement s’élève à 3 041 M€, en hausse également de 4 % par rapport à 2024.
 
-###### Tableau n° 8 : exécution de la mission Outre-mer en 2025
-
 <!-- tableau id=p024-t456 pages=24 -->
-Tableau n° 8 : exécution de la mission Outre-mer en 2025
+- **Titre** : Tableau n° 8 : exécution de la mission Outre-mer en 2025
 
 | En M€ | AE › Exécution 2024 | AE › Exécution 2025 | AE › Écart | AE corrigées des retraits d'engagement sur années antérieures › Exécution 2024 | AE corrigées des retraits d'engagement sur années antérieures › Exécution 2025 | AE corrigées des retraits d'engagement sur années antérieures › Écart | CP › Exécution 2024 | CP › Exécution 2025 | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P. 123 | 1119,2 | 1196,7 | 77,5 | 1037,7 | 1313,1 | 138,5 | 937,6 | 878,2 | -59,4 |
 | P. 138 | 1997,4 | 2166,6 | 169,2 | 2178,0 | 2170,4 | 169,3 | 1979,4 | 2163,0 | 183,6 |
 | Mission | 3116,7 | 3363,3 | 246,6 | 3215,7 | 3483,5 | 307,8 | 2917,0 | 3041,2 | 124,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et DGOM
+- **Source** : Cour des comptes d’après Chorus et DGOM
+<!-- /tableau -->
 
 Sur le programme 123, la hausse des engagements s’explique par un surcroît de crédits disponibles (supérieurs de 175 M€ en AE à ceux de 2024). En tenant compte du fait que 167 M€ d’autorisations d’engagement d’années antérieures ont été retirées sur ce programme dont 116 M€ n’ont pas été recyclées (cf. infra), le taux de consommation « réel » des AE s’élève à 95 % en 2025, en-deçà de l’année précédente qui avait affiché un taux de consommation corrigé des retraits d’AE de 97 %. Aussi, en dépit d’un exercice compliqué par des dépenses de gestion de crise, qui ont exigé des absorptions par d’autres lignes budgétaires, et sachant de surcroît que des annulations en fin d’année ont obéré la ressource de 31 M€ d’AE, l’exécution du programme 123 ne sature pas l’enveloppe disponible. Un constat similaire peut être dressé s’agissant des crédits de paiement, qui représentent 94 % du solde des crédits ouverts et annulés en 2025 (et 105 % des crédits votés en LFI, lesquels ont été rehaussés de 45 M€ en loi de fin de gestion), alors que le taux de consommation en 2024 avait atteint 98 %. En valeur absolue,
 
@@ -623,10 +607,8 @@ L’année 2025 voit ressurgir une problématique de sous-consommation récurren
 
 Sur le programme 138, la dépense est en augmentation de 169 M€ en AE et 183 M€ en CP par rapport à 2024, résultat d’une enveloppe de crédits disponibles plus généreuse, dont le taux de consommation se situe légèrement en-deçà du niveau atteint en 2024, à 97 % cette année contre 98 % précédemment. Cette moindre exécution s’explique en partie par des consommations plus faibles sur les fonds de concours (30 M€ sur 67 M€ d’AE et 59 M€ de CP sur 102 M€). La hausse de la dépense porte avant tout sur les exonérations de cotisations sociales, qui ont atteint 1 801 M€ en AE et en CP en 2025, contre 1 629 M€ l’année précédente.
 
-###### Tableau n° 9 : consommation des crédits de la mission Outre-mer en 2025
-
 <!-- tableau id=p025-t366 pages=25 -->
-Tableau n° 9 :  consommation des crédits de la mission Outre-mer en 2025
+- **Titre** : Tableau n° 9 :  consommation des crédits de la mission Outre-mer en 2025
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -635,9 +617,9 @@ Tableau n° 9 :  consommation des crédits de la mission Outre-mer en 2025
 | Crédits non consommés | -182,47 | -52,30 | -59,07 | -61,62 | -241,55 | -113,91 |
 | Taux de consommation | 87 % | 94 % | 97 % | 97 % | 93 % | 96 % |
 | corrigé des retraits d’engagements d’années antérieures | 95 % |  | 98 % |  | 97 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 In fine sur l’ensemble de la mission, la consommation des crédits s’élève à 93 % des AE disponibles (minorés de 120 M€ de retraits d’engagements d’années antérieures, soit un taux de consommation de 97 % sinon) et 96 % des CP disponibles, en recul par rapport à l’année précédente.
 
@@ -704,10 +686,8 @@ Le service militaire adapté
 
 Le service militaire adapté (SMA) est un dispositif militaire d’insertion socioprofessionnelle au profit des jeunes ultra-marins, de 18 à 25 ans, éloignés de la qualification et du marché de l’emploi. Les bénéficiaires peuvent intégrer le dispositif soit pour des contrats de courte durée (6 mois à 12 ans), auquel cas ils sont appelés « volontaires stagiaires », soit pour des durées plus longues (jusqu’à 5 ans) pour les « volontaires techniciens ». Le personnel d’encadrement civil et militaire est constitué d’agents affectés auprès du ministère des outre-mer par le ministère des armées afin de contribuer à la mission de recrutement, de formation et d’insertion des volontaires, pour des durées de 2 à 3 ans.
 
-###### Tableau n° 10 : évolution du plafond d’emplois et des effectifs en ETPT depuis 2019
-
 <!-- tableau id=p027-t391 pages=27 -->
-Tableau n° 10 :  évolution du plafond d’emplois et des effectifs en ETPT depuis 2019
+- **Titre** : Tableau n° 10 :  évolution du plafond d’emplois et des effectifs en ETPT depuis 2019
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -717,9 +697,9 @@ Tableau n° 10 :  évolution du plafond d’emplois et des effectifs en ETPT dep
 | Effectifs réalisés | 5437 | 5191 | 5290 | 5187 | 5458 | 5720 | 5585 | -135 |
 | dont volontaires | 4301 | 4021 | 4092 | 3937 | 4159 | 4388 | 4242 | -146 |
 | dont cadres civils et militaires | 1136 | 1170 | 1198 | 1250 | 1299 | 1332 | 1343 | 11 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGOM et RAP.
+- **Source** : Cour des comptes d’après DGOM et RAP.
+<!-- /tableau -->
 
 Le plafond d’emploi, initialement fixé à 5589 ETPT contre 6168 en 2024, se répartit en 1343 ETPT de cadres civils et militaires et 4246 ETPT de volontaires techniciens et stagiaires. Le taux de consommation de ces ETPT a été de près de 100 % en 2025. L’année précédente, les restrictions budgétaires avaient conduit à une sous-exécution plus marquée par rapport à la cible autorisée en LFI ; aussi, bien que le plafond d’emploi ait été réduit de 9 % d’une année sur l’autre, les effectifs réalisés n’ont quant à eux diminué que de 2 % en 2025. En particulier, les effectifs de cadres civils et militaires ont même légèrement augmenté (+ 11 ETPT), en cohérence avec les objectifs affichés dans les plans stratégiques SMA 2025 et 2025+, qui prévoient de renforcer l’encadrement du dispositif10.
 
@@ -783,19 +763,17 @@ Les charges à payer sont constituées des dépenses exigibles, pour lesquelles 
 
 Fin 2025, le montant des dépenses exigibles reportées sur l’exercice 2025 s’élève à près de 80 M€, ce qui représente une hausse de 171 % par rapport à l’année précédente. Ces charges à payer sont concentrées sur le programme 123 et concernent plus particulièrement la ligne budgétaire unique portant sur le logement (+ 12 M€ de charges à payer par rapport à 2024), le dispositif dit du troisième instrument financier en Polynésie française (+11 M€), les contrats de convergence et de transformation (+ 10 M€) et le fonds exceptionnel d’investissement (+ 6 M€). Ces évolutions reflètent les tensions rencontrées par le programme en cours de gestion, la ligne budgétaire unique et le fonds exceptionnel d’investissement ayant en effet été mis à contribution pour financer les dépenses imprévues à Mayotte et à la Réunion. La dotation en loi de finances initiale inférieure de -73 M€ sur les contrats de convergence et de transformation par rapport à la consommation de l’année précédente se retrouve également dans la hausse des charges à payer.
 
-###### Tableau n° 11 : évolution des charges à payer par programme (en M€)
-
 <!-- tableau id=p030-t428 pages=30 -->
-Tableau n° 11 : évolution des charges à payer par programme (en M€)
+- **Titre** : Tableau n° 11 : évolution des charges à payer par programme (en M€)
 
 | Charges à payer au… | 31/12/2021 | 31/12/2022 | 31/12/2023 | 31/12/2024 | 31/12/202 5 |
 | --- | --- | --- | --- | --- | --- |
 | Programme 123 | 20,4 | 38,7 | 33,1 | 26,0 | 75,5 |
 | Programme 138 | 1,9 | 2,1 | 3,3 | 3,4 | 4,2 |
 | Total | 22,3 | 40,8 | 36,4 | 29,4 | 79,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGOM.
+- **Source** : Cour des comptes d’après données DGOM.
+<!-- /tableau -->
 
 #### B - Des niveaux de restes à payer qui continuent de progresser malgré les efforts d’apurement
 
@@ -807,26 +785,22 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 31
 
-###### Tableau n° 12 : évolution des restes à payer (RAP) entre 2024 et 2025
-
 <!-- tableau id=p031-t136 pages=31 -->
-Tableau n° 12 : évolution des restes à payer (RAP) entre 2024 et 2025
+- **Titre** : Tableau n° 12 : évolution des restes à payer (RAP) entre 2024 et 2025
 
 | En M€ | RAP au 31/12/2024 | Évolution du RAP historique en 2025 | RAP historique à l’issue de la gestion 2025 | Nouveaux RAP en 2025 | RAP au 31/12/2025 | Évolution 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 123 | 2 355,7 | -439,5 | 1 916,2 | 757,9 | 2 674,1 | 318,4 |
 | Programme 138 | 94,3 | -25,7 | 68,6 | 29,2 | 97,8 | 3,5 |
 | Total | 2 450,0 | -465,2 | 1 984,8 | 787,2 | 2 772,0 | 322,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et DGOM
+- **Source** : Cour des comptes d’après Chorus et DGOM
+<!-- /tableau -->
 
 Les restes à payer sont portés quasi-intégralement par le programme 123 – Conditions de vie outre-mer, qui finance de nombreux programmes pluriannuels d’investissement. Ils ont le plus fortement augmenté sur l’action 6 – Collectivités territoriales, sur laquelle sont placés les fonds de reconstruction de Mayotte, la Nouvelle-Calédonie et la Réunion. Sur l’ensemble de la mission, 62 % des restes à payer correspondent à des dépenses d’intervention au profit des collectivités territoriales (titre 63) et 30 % à des dépenses d’intervention au profit des entreprises (titre 62), notamment dans le cadre des financements du programme 123 en faveur du logement social.
 
-###### Tableau n° 13 : décomposition des restes à payer de la mission Outre-mer
-
 <!-- tableau id=p031-t421 pages=31 -->
-Tableau n° 13 : décomposition des restes à payer de la mission Outre-mer
+- **Titre** : Tableau n° 13 : décomposition des restes à payer de la mission Outre-mer
 
 | En M€ | RAP au 31/12/2025 | Évolution 2025/2024 |
 | --- | --- | --- |
@@ -845,9 +819,9 @@ Tableau n° 13 : décomposition des restes à payer de la mission Outre-mer
 | › Action 4 – Financement de l’économie | 12,8 | 16 % |
 | › Action 3 – Pilotage des politiques outre-mer | 0,6 | 6 % |
 | Total | 97,8 | 4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 Ces niveaux de restes à payer s’expliquent en partie par l’existence d’un déséquilibre structurel entre les AE et les CP du programme 123, à hauteur de 150 à 200 M€ chaque année. C’est particulièrement marquant en 2025 puisque la loi de finances initiale a prévu une enveloppe d’AE supérieure de 534 M€ aux CP votés pour le programme 123. De fait, la consommation in fine des autorisations d’engagement a excédé celle des crédits de paiement de 435 M€.
 
@@ -860,10 +834,8 @@ Comme chaque année, il convient de rappeler la nécessité de programmer les d�
 
 La DGOM a lancé, depuis 2019, un processus d’examen des engagements juridiques devenus inactifs, portant sur des opérations anciennes, achevées à moindre coût ou même non mises en œuvre (difficultés techniques, réglementaires, financières, changement de priorités du maître d’ouvrage concerné), dans le cadre d’un groupe de travail associant la direction du budget, le responsable de programme et le CBCM.
 
-###### Tableau n° 14 : évolution des retraits d’engagement d’années antérieures
-
 <!-- tableau id=p032-t496 pages=32 -->
-Tableau n° 14 : évolution des retraits d’engagement d’années antérieures
+- **Titre** : Tableau n° 14 : évolution des retraits d’engagement d’années antérieures
 
 | En M€ | P. 123 | P. 138 | Mission Outre-mer |
 | --- | --- | --- | --- |
@@ -876,9 +848,9 @@ Tableau n° 14 : évolution des retraits d’engagement d’années antérieures
 | 2019 | -84,8 | -11,6 | -96,4 |
 | 2018 | -59,8 | -6,9 | -66,7 |
 | 2017 | -49,5 | -3,1 | -52,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et DGOM
+- **Source** : Cour des comptes d’après Chorus et DGOM
+<!-- /tableau -->
 
 Dans un contexte de gestion budgétaire contrainte, les apurements réalisés en 2024 avaient régressé par rapport à l’année précédente, passant de 95 M€ à 65 M€. En 2025, les actions menées par les responsables de programmes et de budgets opérationnels ont donné lieu à 174 M€ d’engagements juridiques qui ont fait l’objet d’un retrait au 31 décembre 2025, dont 54 M€ ont pu être recyclés. En particulier sur le programme 123, 116 M€ d’engagements
 
@@ -992,10 +964,8 @@ LES POLITIQUES PUBLIQUES
 
 37
 
-###### Tableau n° 15 : exécution par action du programme 123 en 2025
-
 <!-- tableau id=p037-t136 pages=37 -->
-Tableau n° 15 : exécution par action du programme 123 en 2025
+- **Titre** : Tableau n° 15 : exécution par action du programme 123 en 2025
 
 | En M€ | AE › LFI | AE › Exécution | AE › Écart à la LFI | CP › LFI | CP › Exécution | CP › Écart à la LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1008,9 +978,9 @@ Tableau n° 15 : exécution par action du programme 123 en 2025
 | Action 8 | 102,0 | 56,1 | -45 % | 62,9 | 33,5 | -47 % |
 | Action 9 | 77,3 | 52,5 | -32 % | 64,9 | 46,0 | -29 % |
 | Total | 1 372,5 | 1 196,7 | -13 % | 838,8 | 878,2 | 5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et documents budgétaires. Crédits LFI hors fonds de concours et AE non corrigées des retraits d’engagements d’années antérieures.
+- **Source** : Cour des comptes d’après Chorus et documents budgétaires. Crédits LFI hors fonds de concours et AE non corrigées des retraits d’engagements d’années antérieures.
+<!-- /tableau -->
 
 ###### Graphique n° 11 : répartition des CP consommés par action sur le programme 123 en 2025
 
@@ -1130,10 +1100,8 @@ LES POLITIQUES PUBLIQUES
 
 41
 
-###### Tableau n° 16 : nombre de bénéficiaires du fonds de continuité territoriale
-
 <!-- tableau id=p041-t136 pages=41 -->
-Tableau n° 16 : nombre de bénéficiaires du fonds de continuité territoriale
+- **Titre** : Tableau n° 16 : nombre de bénéficiaires du fonds de continuité territoriale
 
 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -1143,9 +1111,9 @@ Tableau n° 16 : nombre de bénéficiaires du fonds de continuité territoriale
 | ACT volet funéraire | 371 | 394 | 433 | 499 |
 | Cadres d’avenir | NC | NC | NC | NC |
 | › PMSP | NC | NC | 516 | 625 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DGOM, les chiffres pour 2025 n’étant pas encore consolidés.
+- **Source** : Cour des comptes d’après les données DGOM, les chiffres pour 2025 n’étant pas encore consolidés.
+<!-- /tableau -->
 
 #### D - Action 4 – Sanitaire, social, culture, jeunesse et sport
 
@@ -1211,10 +1179,8 @@ Ainsi, 97 projets ont bénéficié d’un financement du FEI en 2025, pour un mo
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 17 : subventions supérieures à 2 M€ accordées en AE en 2025
-
 <!-- tableau id=p044-t136 pages=44 -->
-Tableau n° 17 : subventions supérieures à 2 M€ accordées en AE en 2025
+- **Titre** : Tableau n° 17 : subventions supérieures à 2 M€ accordées en AE en 2025
 
 | Territoire | Projet | Porteur du projet | AE (M€) |
 | --- | --- | --- | --- |
@@ -1224,9 +1190,9 @@ Tableau n° 17 : subventions supérieures à 2 M€ accordées en AE en 2025
 | Guyane | Extension de quatre écoles | Commune de Macouria | 2,1 |
 | Guyane | Entrée de ville | Communauté d’agglomération du centre littoral | 2,1 |
 | Saint-Pierre-et-Miquelon | Réaménagement d’un ancien commerce en clinique vétérinaire et locaux mixtes | Collectivité territoriale de SPM | 2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DGOM
+- **Source** : Cour des comptes d’après les données DGOM
+<!-- /tableau -->
 
 La dépense du FEI de 3,6 M€ précitée en faveur du syndicat mixte de gestion de l’eau et de l’assainissement de Guadeloupe (SMGEAG) complète une subvention contractualisée avec le syndicat de 18 M€. Selon la direction du budget, cette situation illustre le faible ciblage de ce fonds et la redondance des financements. Elle précise également qu’une évaluation provisoire transmise par la DGOM montre que 41 des 97 projets financés en 2025 auraient bénéficié d’un taux de financement égal ou supérieur à 80 % du projet.
 
@@ -1271,10 +1237,8 @@ Les écarts à la LFI s’expliquent notamment par le rattachement de 54 M€ de
 
 Parallèlement, les dépenses liées aux exonérations de charges sociales s’établissent à 22 M€ en-deçà de l’enveloppe votée en LFI en AE et en CP.
 
-###### Tableau n° 18 : exécution par action du programme 138 en 2025
-
 <!-- tableau id=p046-t175 pages=46 -->
-Tableau n° 18 :  exécution par action du programme 138 en 2025
+- **Titre** : Tableau n° 18 :  exécution par action du programme 138 en 2025
 
 | En M€ | AE › LFI | AE › Exécution | AE › Écart à la LFI | CP › LFI | CP › Exécution | CP › Écart à la LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1283,9 +1247,9 @@ Tableau n° 18 :  exécution par action du programme 138 en 2025
 | Action 3 | 3,6 | 4,0 | 0,4 | 3,4 | 4,0 | 0,60 |
 | Action 4 | 20,1 | 18,2 | -2,0 | 17,1 | 16,4 | -0,7 |
 | Total | 2 165,0 | 2 166,6 | 1,7 | 2 141,4 | 2 163,0 | 21,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et documents budgétaires. Crédits LFI hors fonds de concours et AE non corrigées des retraits d’engagements d’années antérieures.
+- **Source** : Cour des comptes d’après Chorus et documents budgétaires. Crédits LFI hors fonds de concours et AE non corrigées des retraits d’engagements d’années antérieures.
+<!-- /tableau -->
 
 ###### Graphique n° 12 : répartition des CP consommés par action sur le programme 138 en 2025
 
@@ -1373,19 +1337,17 @@ Le recours aux fonds de concours a contribué significativement au financement d
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 19 : dotation et reports des fonds de concours au profit du SMA (M€)
-
 <!-- tableau id=p050-t136 pages=50 -->
-Tableau n° 19 :  dotation et reports des fonds de concours au profit du SMA (M€)
+- **Titre** : Tableau n° 19 :  dotation et reports des fonds de concours au profit du SMA (M€)
 
 |  | 2025 › Dotation › AE | 2025 › Dotation › CP | Reports › Exécution › AE | Reports › Exécution › CP | Reports › 2024 sur 2025 › AE | Reports › 2024 sur 2025 › CP | Reports › 2025 sur 2026 › AE | Reports › 2025 sur 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concours participation des DROM COM à diverses opérations au profit du SMA | 0,2 | 0,2 | 0,3 | 0,4 | 0,2 | 1,0 |  | 0,8 |
 | Concours du FSE19 au profit du SMA | 53,9 | 53,9 | 45,2 | 58,4 | 12,7 | 46,8 |  | 42,3 |
 | Concours du FEDER20 au profit du SMA |  |  |  | 0,2 |  | 0,2 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGOM
+- **Source** : Cour des comptes d’après données DGOM
+<!-- /tableau -->
 
 #### C - Action 3 – Pilotage des politiques des outre-mer
 
@@ -1423,10 +1385,8 @@ Il n’est pas observé de différence significative entre les crédits inscrits
 
 La mission Outre-mer s’articule autour de quatre objectifs, dont deux concernent le programme 123 et deux concernent le programme 138. Ils sont suivis par une dizaine d’indicateurs et sous-indicateurs de performance. Les cibles et les résultats de chacun des indicateurs sont analysés et ajustés si nécessaire tous les ans dans le cadre de discussions entre le ministère des outre-mer et la direction du budget.
 
-###### Tableau n° 20 : indicateurs de performance de la mission Outre-mer en 2025
-
 <!-- tableau id=p051-t566 pages=51-52 -->
-Tableau n° 20 :  indicateurs de performance de la mission Outre-mer en 2025
+- **Titre** : Tableau n° 20 :  indicateurs de performance de la mission Outre-mer en 2025
 
 |  | Objectifs | Indicateurs | Sous-indicateur |  | Cible › PAP › 2025 | Résultat 2024 |  | Cible › PAP › 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1484,19 +1444,17 @@ Les dépenses fiscales sont quant à elles estimées sans incidence à hauteur d
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-###### Tableau n° 21 : impact environnemental des dépenses budgétaires et fiscales de la mission (en Md€)
-
 <!-- tableau id=p054-t189 pages=54 -->
-Tableau n° 21 :  impact environnemental des dépenses budgétaires et fiscales de la mission (en Md€)
+- **Titre** : Tableau n° 21 :  impact environnemental des dépenses budgétaires et fiscales de la mission (en Md€)
 
 | Année | Favorables › Crédits budgétaires | Favorables › Dépenses fiscales | Défavorables › Crédits budgétaires | Défavorables › Dépenses fiscales | Sans impact › Crédits budgétaires | Sans impact › Dépenses fiscales | Non cotés › Crédits budgétaires |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | PLF 2023 | 0,00 | 0,01 | 0,08 | 1,76 | 2,12 | 5,32 | 0,22 |
 | PLF 2024 | 0,01 | 0,01 | 0,09 | 2,14 | 2,01 | 3,47 | 0,48 |
 | PLF 2025 | 0,01 | 0,01 | 0,09 | 1,29 | 2,08 | 4,21 | 0,31 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les rapports sur l’impact environnemental du budget de l’État annexés aux PLF
+- **Source** : Cour des comptes d’après les rapports sur l’impact environnemental du budget de l’État annexés aux PLF
+<!-- /tableau -->
 
 En tout état de cause, le caractère peu explicite et l’exogénéité des informations sous-jacentes à cet exercice d’estimation ne permettent pas à la Cour de porter une appréciation sur l’impact environnemental de la mission Outre-mer. Si la démarche doit être saluée, l’approfondissement de la méthodologie doit être poursuivi, notamment afin de tenir compte des spécificités de territoires ultra-marins particulièrement vulnérables face à certains risques climatiques.
 
@@ -1505,7 +1463,7 @@ En tout état de cause, le caractère peu explicite et l’exogénéité des inf
 LES POLITIQUES PUBLIQUES
 
 <!-- tableau id=p055-t070 pages=55 -->
-55
+- **Titre** : 55
 
 |  |
 | --- |
@@ -1527,7 +1485,7 @@ L’analyse de l’exécution 2025 de la mission outre-mer se fonde sur les donn
 ###### Graphique n° 13 : dépenses fiscales et budgétaires de la mission en 2025 (en Md€)
 
 <!-- tableau id=p057-t474 pages=57 -->
-Dépenses budgétaires Dépenses fiscales
+- **Titre** : Dépenses budgétaires Dépenses fiscales
 
 |  |  |  |
 | --- | --- | --- |
@@ -1588,10 +1546,8 @@ Il convient de souligner qu’un retraitement des dépenses fiscales relatives �
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 22 : écarts entre prévisions et réalisations des dépenses fiscales (en M€)
-
 <!-- tableau id=p060-t136 pages=60 -->
-Tableau n° 22 :  écarts entre prévisions et réalisations des dépenses fiscales (en M€)
+- **Titre** : Tableau n° 22 :  écarts entre prévisions et réalisations des dépenses fiscales (en M€)
 
 | Exercice | PLF n › Prévision | PLF n+1 › Prévision de réalisation | PLF n+2 › Réalisation | Écart prév/réal |
 | --- | --- | --- | --- | --- |
@@ -1609,9 +1565,9 @@ Tableau n° 22 :  écarts entre prévisions et réalisations des dépenses fisca
 | DF 2025 | 5 506 | 4 956 |  |  |
 | DF 2026 | 4 849 |  |  |  |
 | Évolution sur 10 ans | 23 % | 27 % | 25 % |  |
-<!-- /tableau -->
 
-Source : Tomes II Voies et Moyens annexés au PLF 2015 à 2026 Note : une rupture de série est observée entre 2023 et 2024 du fait d’un changement méthodologique dans la comptabilisation des dépenses fiscales liées à la TVA, qui rend difficile la comparaison des exercices entre eux.
+- **Source** : Tomes II Voies et Moyens annexés au PLF 2015 à 2026 Note : une rupture de série est observée entre 2023 et 2024 du fait d’un changement méthodologique dans la comptabilisation des dépenses fiscales liées à la TVA, qui rend difficile la comparaison des exercices entre eux.
+<!-- /tableau -->
 
 Malgré les recommandations réitérées de la Cour, la fiabilité de l’estimation demeure aléatoire. Depuis 2017, les écarts entre les prévisions et les réalisations définitives s’accroissent significativement, atteignant 12 % au PLF 2026, par rapport à la prévision de 2024. Depuis 2022, les montants définitifs des dépenses fiscales sont inférieurs aux prévisions. Selon la DLF, la mention du caractère non-chiffrable d’un dispositif au sein du tome II des Voies et Moyens est le signe d’une garantie de fiabilité en ce qu’elle reflète objectivement l’indisponibilité du coût des dispositifs.
 
@@ -1627,10 +1583,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES EN OUTRE-MER
 
 61
 
-###### Tableau n° 23 : principales dépenses fiscales de la mission (en M€)
-
 <!-- tableau id=p061-t136 pages=61 -->
-Tableau n° 23 : principales dépenses fiscales de la mission (en M€)
+- **Titre** : Tableau n° 23 : principales dépenses fiscales de la mission (en M€)
 
 | N° | Prog | Libellé législatif | Réalisation 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1641,9 +1595,9 @@ Tableau n° 23 : principales dépenses fiscales de la mission (en M€)
 | 210325 | 123 | Crédit d’impôt à raison des investissements productifs réalisés dans les départements d'outre-mer | 327 | 323 | 323 |
 | 320136 | 123 | Crédit d’impôt à raison des investissements effectués dans le secteur du logement social dans les départements d’outre- mer | 182 | 182 | 200 |
 | Total |  |  | 4 663 | 4 827 | 4 955 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Voies et Moyens, tome II annexé au PLF 2025
+- **Source** : Cour des comptes d’après Voies et Moyens, tome II annexé au PLF 2025
+<!-- /tableau -->
 
 La DLF procède par ailleurs à des changements de méthode qui ont eu pour effet de modifier le périmètre de prise en compte.  L’écart entre le montant exécuté (5 217 M€) et la prévision (5 501 M€) pour les dépenses fiscales 2023 s’explique ainsi pour les dépenses fiscales n° 800401 (-0,9 Md€), n° 710103 (+0,3 Md€) et par l’évolution spontanée de la dépense n° 710103 (+ 0,2 Md€).
 
@@ -1717,10 +1671,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES EN OUTRE-MER
 
 65
 
-###### Tableau n° 24 : évolution des dépenses de LADOM
-
 <!-- tableau id=p065-t136 pages=65 -->
-Tableau n° 24 : évolution des dépenses de LADOM
+- **Titre** : Tableau n° 24 : évolution des dépenses de LADOM
 
 | En M€ | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1732,9 +1684,9 @@ Tableau n° 24 : évolution des dépenses de LADOM
 | › Pour le compte des collectivités | 6,0 | 2,7 | 5,0 | 4,4 | 6,0 | 36 % |
 | Dépenses d’investissement | 1,4 | 1,4 | 1,0 | 2,1 | 1,9 | -8 % |
 | Total des dépenses | 37,2 | 33,4 | 67,4 | 78,5 | 85,6 | 9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après tableaux budgétaires de LADOM ; les dépenses sont présentées en CP. Les données pour 2025 correspondent aux montants d’exécution projetés dans le budget rectificatif présenté au conseil d’administration du 27 novembre 2025.
+- **Source** : Cour des comptes d’après tableaux budgétaires de LADOM ; les dépenses sont présentées en CP. Les données pour 2025 correspondent aux montants d’exécution projetés dans le budget rectificatif présenté au conseil d’administration du 27 novembre 2025.
+<!-- /tableau -->
 
 Pour faire face au surcroît d’activité, le plafond d’emploi de LADOM a été relevé en 2023, passant de 127 ETPT sous plafond et 15 ETPT hors plafond à 140 ETPT sous plafond en 2024, puis rabaissé à 139 ETPT en 2025, et 15 ETPT hors plafond. Les dépenses de personnel ont ainsi augmenté de 13 % entre 2023 et 2024 puis de 11 % entre 2024 et 2025. Elles représentent 15 % du budget de l’agence.
 
@@ -1749,10 +1701,8 @@ Les moyens consacrés par l’État au fonctionnement et aux interventions de l�
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 25 : évolution des financements de LADOM
-
 <!-- tableau id=p066-t136 pages=66 -->
-Tableau n° 25 :  évolution des financements de LADOM
+- **Titre** : Tableau n° 25 :  évolution des financements de LADOM
 
 | En M€ | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1763,9 +1713,9 @@ Tableau n° 25 :  évolution des financements de LADOM
 | Financements des collectivités | 4,5 | 3,2 | 4,4 | 4,3 | 4,7 | 9 % |
 | Autres produits | 1,8 | 0,6 | 0,6 | 1,5 | 0,7 | -52 % |
 | Total des recettes | 43,5 | 29,9 | 61,8 | 82,7 | 78,8 | -5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après tableaux budgétaires de LADOM ; les recettes sont présentées en AE = CP. Les données pour 2025 correspondent aux montants d’exécution projetés dans le budget rectificatif présenté au conseil d’administration du 27 novembre 2025.
+- **Source** : Cour des comptes d’après tableaux budgétaires de LADOM ; les recettes sont présentées en AE = CP. Les données pour 2025 correspondent aux montants d’exécution projetés dans le budget rectificatif présenté au conseil d’administration du 27 novembre 2025.
+<!-- /tableau -->
 
 #### B - Des tensions financières provoquées par un modèle budgétaire déséquilibré
 
@@ -1773,10 +1723,8 @@ LADOM présente une situation budgétaire et financière fragile.
 
 Alors que son périmètre d’intervention a été élargi et ses moyens augmentés, son résultat a été régulièrement déficitaire lors des derniers exercices, allant jusqu’à présenter une insuffisance d’auto-financement de 17 M€ en 2023. Le cumul des déficits se traduit dans l’effondrement du fonds de roulement, lequel est passé de 45 M€ en 2021 à 13 M€ en 2024. L’agence a consommé une grande partie de ses disponibilités ; sa trésorerie a été divisée par deux sur la même période, jusqu’à atteindre 11 M€ fin 2025 grâce à un abondement en fin de gestion (cf. supra). Avec une projection de solde budgétaire qui pourrait être négative en 2025, ses marges de manœuvre sont très limitées.
 
-###### Tableau n° 26 : indicateurs financiers
-
 <!-- tableau id=p066-t529 pages=66 -->
-Tableau n° 26 :  indicateurs financiers
+- **Titre** : Tableau n° 26 :  indicateurs financiers
 
 | En M€ | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1785,9 +1733,9 @@ Tableau n° 26 :  indicateurs financiers
 | Capacité d’autofinancement | 2,3 | -0,8 | -16,8 | -0,9 |  |
 | Fonds de roulement | 45,0 | 38,7 | 19,3 | 12,7 |  |
 | Trésorerie active en fin d’exercice | 30,5 | 17,4 | 11,3 | 16,0 | 11,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données financières et budgétaires de LADOM. Les données pour 2025 correspondent aux montants d’exécution projetés dans le budget rectificatif présenté au conseil d’administration du 27 novembre 2025. Les écarts entre le solde budgétaire et le résultat comptable s’expliquent principalement par les décalages entre les recettes en comptabilité budgétaire et les produits encaissés en comptabilité générale ; d’autres écritures relatives aux amortissements, dépréciations et provisions perturbent également la comparabilité des deux notions.
+- **Source** : Cour des comptes d’après données financières et budgétaires de LADOM. Les données pour 2025 correspondent aux montants d’exécution projetés dans le budget rectificatif présenté au conseil d’administration du 27 novembre 2025. Les écarts entre le solde budgétaire et le résultat comptable s’expliquent principalement par les décalages entre les recettes en comptabilité budgétaire et les produits encaissés en comptabilité générale ; d’autres écritures relatives aux amortissements, dépréciations et provisions perturbent également la comparabilité des deux notions.
+<!-- /tableau -->
 
 Le modèle de financement de LADOM repose structurellement sur la perception de fonds européens. La subvention pour charges de service public ne couvre en effet qu’entre 50 % et 60 % des dépenses de structure de l’agence, tandis que les dépenses d’intervention elles-mêmes ne sont financées qu’à hauteur de 95 % en moyenne par les crédits des programmes 123 et 138. Les frais de gestion appliqués aux opérations exercées pour le compte des collectivités
 
@@ -1801,19 +1749,17 @@ territoriales constituent une modeste ressource supplémentaire. Le reste doit �
 
 Or des décalages importants sont constatés de façon récurrente dans les délais et les montants encaissés au titre du FSE+. Depuis 2021, le taux de recouvrement calculé comme le rapport entre la prévision de recettes et son exécution est systématiquement inférieur à 1, parfois de très loin. LADOM explique que les recettes sont généralement perçues deux ans après la réalisation des dépenses du fait de la durée de négociation et de signature de la convention de financement sous-jacente, à laquelle s’ajoutent les délais de remontée de dépenses et de déclaration des pièces justificatives afférentes. En réponse, l’agence indique avoir mis en place un dispositif de contrôle interne devant sécuriser ces circuits de remontée et renforcer sa capacité de recouvrement des fonds.
 
-###### Tableau n° 27 : recouvrement par LADOM des recettes du fonds social européen
-
 <!-- tableau id=p067-t306 pages=67 -->
-Tableau n° 27 :  recouvrement par LADOM des recettes du fonds social européen
+- **Titre** : Tableau n° 27 :  recouvrement par LADOM des recettes du fonds social européen
 
 | En M€ | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision | 15,2 | 19,2 | 19,4 | 18,4 | 20,1 | 11,5 |
 | Exécution | 19,2 | 16,4 | 0 | 6,5 | 12,2 | 6,2 |
 | Taux de recouvrement | 126 % | 85 % | - | 35 % | 61 % | 54 % |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Parallèlement, l’agence a été dotée d’un nouveau projet stratégique, intitulé « Horizon 2027 », qui a engendré des besoins ponctuels de financements supplémentaires. A ainsi été déployé un nouveau système d’information devant intégrer l’ensemble des dispositifs d’aide, dont le coût s’est directement répercuté par une hausse de 68 % budget d’investissement et de fonctionnement en 2024. Ces dépenses ont diminué en 2025 mais se maintiennent à un niveau élevé.
 
@@ -1867,10 +1813,8 @@ Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p072-t161 pages=72 -->
-Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,10 +1866,8 @@ ANNEXES
 
 77
 
-###### Tableau n° 28 : les mouvements intervenus par voies législative et réglementaire
-
 <!-- tableau id=p077-t136 pages=77 -->
-Tableau n° 28 :  les mouvements intervenus par voies législative et réglementaire
+- **Titre** : Tableau n° 28 :  les mouvements intervenus par voies législative et réglementaire
 
 |  | En € |  | AE |  | CP |  | Programme |  | Objet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1956,9 +1898,9 @@ Tableau n° 28 :  les mouvements intervenus par voies législative et réglement
 | + |  | - 18 816 702 |  | - 17 418 682 |  | P.138 |  | Annulation partielle de la réserve de précaution |  |
 | Total |  |  | - 50 055 822 |  | 27 842 898 |  |  |  |  |
 | Total général |  |  | - 75 904 938 |  | 21 582 047 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et DGOM
+- **Source** : Cour des comptes d’après Chorus et DGOM
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
@@ -1993,10 +1935,8 @@ ANNEXES
 
 Source : Cour des comptes d’après DGOM. Le GVT négatif est nul en raison du remplacement poste pour poste et à grade équivalent des cadres civils et militaires mis à disposition du ministère des outre-mer.
 
-###### Tableau n° 29 : dépenses de fonctionnement prévues et exécutées en 2025
-
 <!-- tableau id=p079-t483 pages=79 -->
-Tableau n° 29 :  dépenses de fonctionnement prévues et exécutées en 2025
+- **Titre** : Tableau n° 29 :  dépenses de fonctionnement prévues et exécutées en 2025
 
 | En M€ | LFI 2025 › AE | LFI 2025 › CP | Exécution 2025 › AE | Exécution 2025 › CP |
 | --- | --- | --- | --- | --- |
@@ -2012,17 +1952,15 @@ Tableau n° 29 :  dépenses de fonctionnement prévues et exécutées en 2025
 | › 3 - Pilotage des politiques des outre-mer | 3,6 | 3,4 | 4,0 | 3,9 |
 | › 4 - Financement de l'économie | 0 | 0 | 0,1 | 0,1 |
 | › Dépenses de fonctionnement totales de la mission | 62,7 | 61,6 | 119,9 | 120,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et DGOM. Note : crédits LFI hors fonds de concours.
+- **Source** : Cour des comptes d’après Chorus et DGOM. Note : crédits LFI hors fonds de concours.
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-###### Tableau n° 30 : dépenses d’investissement prévues et exécutées en 2025
-
 <!-- tableau id=p080-t136 pages=80 -->
-Tableau n° 30 :  dépenses d’investissement prévues et exécutées en 2025
+- **Titre** : Tableau n° 30 :  dépenses d’investissement prévues et exécutées en 2025
 
 | En M€ | LFI 2025 › AE | LFI 2025 › CP | Exécuté 2025 › AE | Exécuté 2025 › CP |
 | --- | --- | --- | --- | --- |
@@ -2032,9 +1970,9 @@ Tableau n° 30 :  dépenses d’investissement prévues et exécutées en 2025
 | Programme 138 |  |  |  |  |
 | › Action 2 | 28,3 | 14,4 | 30,3 | 32,0 |
 | › Action 6 |  |  | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et DGOM. Note : crédits LFI hors fonds de concours.
+- **Source** : Cour des comptes, d’après Chorus et DGOM. Note : crédits LFI hors fonds de concours.
+<!-- /tableau -->
 
 <!-- p. 81 -->
 
@@ -2054,10 +1992,8 @@ Le plan de relance de 2021 prévoyait pour la mission Outre-mer 70 M€ d’auto
 
 Les montants de la relance ont été totalement engagés, mais leur consommation a été laborieuse, affichant encore 17,9 M€ de restes à payer fin 2025.
 
-###### Tableau n° 31 : consommation des crédits du plan de relance inscrits sur le programme 123
-
 <!-- tableau id=p081-t365 pages=81 -->
-Tableau n° 31 :  consommation des crédits du plan de relance inscrits sur le programme 123
+- **Titre** : Tableau n° 31 :  consommation des crédits du plan de relance inscrits sur le programme 123
 
 | En M€ | AE engagées en 2021 | CP consommés › 2021 | CP consommés › 2022 | CP consommés › 2023 | CP consommés › 2024 | CP consommés › 2025 | Restes à payer fin › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2065,32 +2001,28 @@ Tableau n° 31 :  consommation des crédits du plan de relance inscrits sur le p
 | Action 2 - Accélération des CCT | 20,0 | 7,0 | 3,7 | 2,6 | 1,6 | 0,7 | 3,5 |
 | Action 9 - Ingénierie au profit des collectivités territoriales | 30,0 | 4,6 |  | 7,6 | 7,3 | 1,8 | 8,6 |
 | Total | 70,0 | 15,2 | 8,1 | 13,6 | 9,5 | 4,7 | 17,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGOM
+- **Source** : Cour des comptes d’après DGOM
+<!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : exécution par action et par titre du programme 138
 
-###### Tableau n° 32 : exécution de l’action 1 du programme 138
-
 <!-- tableau id=p082-t167 pages=82 -->
-Tableau n° 32 :  exécution de l’action 1 du programme 138
+- **Titre** : Tableau n° 32 :  exécution de l’action 1 du programme 138
 
 | P138 - Action 1 › En M€ | AE › LFI | AE › Exécution | AE › Ecart | CP › LFI | CP › Exécution | CP › Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses d'intervention | 1 822,9 | 1 800,9 | -22,0 | 1 822,9 | 1 800,9 | -22,0 |
 | Total | 1 822,9 | 1 800,9 | -22,0 | 1 822,9 | 1 800,9 | -22,0 |
+
+- **Source** : Cour des comptes d’après Chorus
 <!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
-
-###### Tableau n° 33 : exécution de l’action 2 du programme 138
-
 <!-- tableau id=p082-t286 pages=82 -->
-Tableau n° 33 :  exécution de l’action 2 du programme 138
+- **Titre** : Tableau n° 33 :  exécution de l’action 2 du programme 138
 
 | P138 - Action 2 › En M€ | AE › LFI | AE › Exéc. | AE › Écart | CP › LFI | CP › Exéc. | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2103,37 +2035,33 @@ Tableau n° 33 :  exécution de l’action 2 du programme 138
 | - aux collectivités territoriales | 10,6 | 1,8 | -8,7 | 7,6 | 1,8 | -5,7 |
 | - aux autres collectivités | 2,7 | 0,7 | -2,0 | 2,7 | 0,7 | -2,0 |
 | Total | 318,4 | 343,6 | 25,2 | 298,0 | 341,7 | 43,7 |
+
+- **Source** : Cour des comptes d’après Chorus
 <!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
-
-###### Tableau n° 34 : exécution de l’action 3 du programme 138
-
 <!-- tableau id=p082-t506 pages=82 -->
-Tableau n° 34 :  exécution de l’action 3 du programme 138
+- **Titre** : Tableau n° 34 :  exécution de l’action 3 du programme 138
 
 | P138 - Action 3 › En M€ | AE › LFI | AE › Exécution | AE › Écart | CP › LFI | CP › Exécution | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 3,6 | 4,0 | 0,4 | 3,4 | 3,9 | 0,6 |
 | Dépenses d’investissement | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,1 |
 | Total | 3,6 | 4,0 | 0,4 | 3,4 | 4,0 | 0,6 |
+
+- **Source** : Cour des comptes d’après Chorus
 <!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
-
-###### Tableau n° 35 : exécution de l’action 4 du programme 138
-
 <!-- tableau id=p082-t633 pages=82 -->
-Tableau n° 35 :  exécution de l’action 4 du programme 138
+- **Titre** : Tableau n° 35 :  exécution de l’action 4 du programme 138
 
 | P138 - Action 4 › En M€ | AE › LFI | AE › Exécution | AE › Écart | CP › LFI | CP › Exécution | CP › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 0,0 | 0,1 | 0,1 | 0,0 | 0,1 | 0,1 |
 | Dépenses de transferts | 20,1 | 18,1 | -2,0 | 17,1 | 16,3 | -0,8 |
 | Total | 20,1 | 18,2 | -2,0 | 17,1 | 16,4 | -0,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 <!-- p. 83 -->
 
@@ -2143,10 +2071,8 @@ ANNEXES
 
 ##### Annexe n° 5 : LADOM
 
-###### Tableau n° 36 : dépenses d’intervention sur le programme 123 pour LADOM en 2025
-
 <!-- tableau id=p083-t167 pages=83 -->
-Tableau n° 36 :  dépenses d’intervention sur le programme 123 pour LADOM en 2025
+- **Titre** : Tableau n° 36 :  dépenses d’intervention sur le programme 123 pour LADOM en 2025
 
 | En € | Exécution 2024 | Budget initial | Budget rectificatif 2025 | Exécution 2025 | Taux d’exécution par rapport au budget initial |
 | --- | --- | --- | --- | --- | --- |
@@ -2162,14 +2088,12 @@ Tableau n° 36 :  dépenses d’intervention sur le programme 123 pour LADOM en 
 | Passeport pour la mobilité en stage professionnel | 772 488 | 2 175 140 | 1 287 012 | 1 134 484 | 52 % |
 | Cadres d’avenir | 108 862 | 221 163 | 221 615 | 131 198 | 59 % |
 | Total | 50 410 266 | 51 278 514 | 55 322 603 | 55 220 966 | 108 % |
+
+- **Source** : Cour des comptes d’après tableaux budgétaires de LADOM ; les dépenses sont présentées en CP.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après tableaux budgétaires de LADOM ; les dépenses sont présentées en CP.
-
-###### Tableau n° 37 : dépenses d’intervention sur le programme 138 pour LADOM en 2025
-
 <!-- tableau id=p083-t516 pages=83 -->
-Tableau n° 37 :  dépenses d’intervention sur le programme 138 pour LADOM en 2025
+- **Titre** : Tableau n° 37 :  dépenses d’intervention sur le programme 138 pour LADOM en 2025
 
 | En € | Exécution 2024 | Budget initial 2025 | Budget rectificatif 2025 | Exécution 2025 | Taux d’exécution par rapport au budget initial |
 | --- | --- | --- | --- | --- | --- |
@@ -2179,6 +2103,6 @@ Tableau n° 37 :  dépenses d’intervention sur le programme 138 pour LADOM en 
 | Passeport pour le retour |  | 300 000 | 25 000 |  | 0 % |
 | Passeport pour la mobilité en stage professionnel |  | 140 000 | 0 | 0 | 0 % |
 | Total | 6 466 450 | 8 323 569 | 6 971 138 | 6 801 599 | 82 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après tableaux budgétaires de LADOM ; les dépenses sont présentées en CP.
+- **Source** : Cour des comptes d’après tableaux budgétaires de LADOM ; les dépenses sont présentées en CP.
+<!-- /tableau -->

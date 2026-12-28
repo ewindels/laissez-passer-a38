@@ -83,7 +83,7 @@ Depuis le 16 février 2025, les formations non certifiantes à la création et
 TABLEAU 1 | Les 10 premiers domaines en termes d’entrées
 
 <!-- tableau id=p002-t074 pages=2 -->
-en formation CPF entre 2023 et 2025                              En %
+- **Titre** : en formation CPF entre 2023 et 2025                              En %
 
 |  | Répartition › 2023 | Répartition › 2024 | Répartition › 2025 | Evolutions › 2023-2024 | Evolutions › 2024-2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -108,9 +108,9 @@ en formation CPF entre 2023 et 2025                              En %
 | Spécialités pluritechnologiques, génie civil, construction, bois | 1 | 1 | 1 | 0 | 8 |
 | Autres | 17 | 16 | 18 | -6 | 0 |
 | Total | 100 | 100 | 100 | 4 | -11 |
-<!-- /tableau -->
 
-Note : les domaines « Développement des capacités d’orientation, d’insertion ou de réinsertion sociales et professionnelles », « Langues vivantes, civilisations étrangères et régionales », « Secrétariat, bureau-tique », « Informatique, traitement de l’information, réseaux de trans-mission » et « Enseignement, formation », sont retraités pour disposer de catégories homogènes dans le temps. Lecture : 24 % de l'ensemble des formations réalisées en 2025 sont des permis de conduire de catégorie B, dont le nombre diminue de 6 % par rapport à 2024. Champ : entrées en formation CPF ; France. Source :  SI-CPF, extraction mars 2026 ; traitement Dares.
+- **Note** : les domaines « Développement des capacités d’orientation, d’insertion ou de réinsertion sociales et professionnelles », « Langues vivantes, civilisations étrangères et régionales », « Secrétariat, bureau-tique », « Informatique, traitement de l’information, réseaux de trans-mission » et « Enseignement, formation », sont retraités pour disposer de catégories homogènes dans le temps. Lecture : 24 % de l'ensemble des formations réalisées en 2025 sont des permis de conduire de catégorie B, dont le nombre diminue de 6 % par rapport à 2024. Champ : entrées en formation CPF ; France. Source : SI-CPF, extraction mars 2026 ; traitement Dares.
+<!-- /tableau -->
 
 Les utilisateurs du CPF désireux de réaliser une formation à la création d’entreprise se reportent en partie sur des formations certifiantes, moins choisies jusqu’alors. Elles représentent deux tiers des formations à la création et reprise d’entreprise commencées en 2025 (+59 % en un an).
 
@@ -127,7 +127,7 @@ DARES RESULTATS N°30 • JUILLET 2026 2
 TABLEAU 2 | Caractéristiques socio-démographiques des entrants
 
 <!-- tableau id=p003-t074 pages=3 -->
-en formation CPF en 2023, 2024 et 2025                        En %
+- **Titre** : en formation CPF en 2023, 2024 et 2025                        En %
 
 |  | Répartition des entrants › 2023 | Répartition des entrants › 2024 | Répartition des entrants › 2025 | Évolution du nombre d'entrants en formation › 2023-2024 | Évolution du nombre d'entrants en formation › 2024-2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -159,7 +159,7 @@ en formation CPF en 2023, 2024 et 2025                        En %
 | › Non-inscrits | 68 | 65 | 58 | 2 | -20 |
 | Total | 100 | 100 | 100 | 6 | -10 |
 
-* Hors non-renseignés. Lecture : 29 % des individus mobilisant leur CPF en 2024 ont moins de 30 ans. Le nombre d'utilisateurs du CPF de moins de 30 ans augmente de 19 % entre 2023 et 2024. Champ : France ; entrants en formation CPF. Source :  SI-CPF, extraction mars 2026, traitement Dares.
+- **Note** : * Hors non-renseignés. Lecture : 29 % des individus mobilisant leur CPF en 2024 ont moins de 30 ans. Le nombre d'utilisateurs du CPF de moins de 30 ans augmente de 19 % entre 2023 et 2024. Champ : France ; entrants en formation CPF. Source : SI-CPF, extraction mars 2026, traitement Dares.
 <!-- /tableau -->
 
 Même si elles ne représentent qu’une faible part des entrées totales (3 % en 2025), les entrées au titre d’une validation des acquis de l’expérience (VAE) doublent entre 2024 et 2025. Cette évolution s’explique par l’entrée en vigueur, le 1er août 2025, d’un nouveau décret3 facilitant le financement de la VAE via le CPF. La VAE est davantage mobilisée par les femmes (71 % des entrées contre 48 % pour l’ensemble) et les personnes avec un niveau de diplôme inférieur ou égal au bac (74 % contre 57 %).

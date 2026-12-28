@@ -242,7 +242,7 @@ DARES RESULTATS N°15 • AVRIL 2026 3
 <!-- p. 4 -->
 
 <!-- tableau id=p004-t068 pages=4 -->
-GRAPHIQUE 5 |  Évolution et part du nombre de ruptures conventionnelles par catégorie socioprofessionnelle en 2024
+- **Titre** : GRAPHIQUE 5 |  Évolution et part du nombre de ruptures conventionnelles par catégorie socioprofessionnelle en 2024
 
 |  | Part en % | Part en % |  |  |  |  |  |  |  |  |  | Évolution en % | Évolution en % |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -251,16 +251,14 @@ GRAPHIQUE 5 |  Évolution et part du nombre de ruptures conventionnelles par cat
 | Ouvriers qualifiés ou non qualifiés |  |  |  | 18 |  |  |  |  |  |  |  |  |  |  |  |
 | Techniciens, contremaîtres, agents de maîtrise |  |  | 12 |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 0 | 10 |  | 20 |  | 30 | 40 | 50 | -6,0 | -4,0 | -2,0 | 0,0 | 2,0 | 4,0 | 6,0 |
+
+- **Lecture** : en 2024, le nombre de ruptures conventionnelles homologuées signées par des employés baisse de 4,2 %. Cette catégorie socioprofessionnelle représente 48 % du total des ruptures conventionnelles en 2024.
+- **Champ** : France, secteur privé.
+- **Source** : DGT-Dares, système d’information des ruptures conventionnelles ; traitement Dares.
 <!-- /tableau -->
 
-Lecture : en 2024, le nombre de ruptures conventionnelles homologuées signées par des employés baisse de 4,2 %. Cette catégorie socioprofessionnelle représente 48 % du total des ruptures conventionnelles en 2024.
-
-Champ : France, secteur privé.
-
-Source : DGT-Dares, système d’information des ruptures conventionnelles ; traitement Dares.
-
 <!-- tableau id=p004-t233 pages=4 -->
-TABLEAU 1 | Indemnité de rupture conventionnelle perçue selon l’ancienneté du salarié et sa catégorie socioprofessionnelle en 2024
+- **Titre** : TABLEAU 1 | Indemnité de rupture conventionnelle perçue selon l’ancienneté du salarié et sa catégorie socioprofessionnelle en 2024
 
 | Catégorie socioprofessionnelle | Indemnité médiane reçue (en mois de salaire par année d'ancienneté) | Part des indemnités supérieures de plus de 5 % à l'indemnité légale (en %) | Indemnité médiane reçue (en euros) › Ensemble des salariés | Indemnité médiane reçue (en euros) › Ancienneté < 3 ans | Indemnité médiane reçue (en euros) › Ancienneté 3-10 ans | Indemnité médiane reçue (en euros) › Ancienneté > 10 ans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -270,13 +268,11 @@ TABLEAU 1 | Indemnité de rupture conventionnelle perçue selon l’anciennet�
 | Cadres | 0,30 | 55 | 4 720 | 2 080 | 7 400 | 32 800 |
 | dont cadres dirigeants | 0,28 | 50 | 8 200 | 2 260 | 10 770 | 66 100 |
 | Total | 0,25 | 26 | 1 500 | 830 | 3 360 | 15 180 |
+
+- **Lecture** : en 2024, 50 % des cadres perçoivent une indemnité de rupture conventionnelle supérieure ou égale à 0,30 mois de salaire par année d’ancienneté. La moitié des cadres ayant une ancienneté comprise entre trois et dix ans perçoivent une indemnité supérieure ou égale à 7 400 €.
+- **Champ** : France, secteur privé.
+- **Source** : DGT, système d’information des ruptures conventionnelles ; traitement Dares.
 <!-- /tableau -->
-
-Lecture : en 2024, 50 % des cadres perçoivent une indemnité de rupture conventionnelle supérieure ou égale à 0,30 mois de salaire par année d’ancienneté. La moitié des cadres ayant une ancienneté comprise entre trois et dix ans perçoivent une indemnité supérieure ou égale à 7 400 €.
-
-Champ : France, secteur privé.
-
-Source : DGT, système d’information des ruptures conventionnelles ; traitement Dares.
 
 # Des indemnités de rupture plus avantageuses pour les cadres
 

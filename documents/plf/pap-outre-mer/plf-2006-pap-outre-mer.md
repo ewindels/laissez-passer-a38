@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -107,18 +106,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Outre-mer -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Outre-mer -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | Ministre intéressé | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- |
@@ -130,12 +125,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Outre-mer -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -157,12 +149,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Outre-mer -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -193,7 +182,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 9 -->
 
 # Programme 138 :
 
@@ -201,16 +189,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -219,10 +204,8 @@ Autorisations d’engagement
 | Totaux |  | 97.976.032 | 27.863.789 | 19.000.000 | 1.165.693.232 | 1.310.533.053 | 9.300.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t382 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -233,14 +216,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -249,10 +229,8 @@ Autorisations d’engagement
 | Totaux | 63.130.184 | 26.991.190 | 3.678.615 | 1.072.430.443 | 1.166.230.432 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t312 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -263,12 +241,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -293,14 +268,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 13 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p013-t180 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p013-t180 pages=13 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -323,14 +296,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 14 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p014-t222 pages=14 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -347,7 +317,6 @@ Action n°02 (47,05%)
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 15 -->
 
 ### Présentation du programme
 
@@ -407,7 +376,6 @@ L’aide fiscale à l’investissement doit également contribuer au développem
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 16 -->
 
 ### Présentation des actions
 
@@ -455,7 +423,6 @@ Parmi les dispositifs mis en œuvre pour les jeunes, il faut signaler l'action d
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 17 -->
 
 Le SMA s'inscrit également dans les missions d'intervention lors de catastrophes naturelles, dans le cadre des plans de secours et d'aide aux services publics ; il doit à ce titre préserver ses capacités d'intervention. Enfin, par le biais de chantiers menés en application des formations dispensées, il contribue au développement local.
 
@@ -529,7 +496,6 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 18 -->
 
 \2. Il a également fallu être particulièrement attentif à déterminer des objectifs et des indicateurs qui rendent compte de la performance du programme et des services qui le mettent en œuvre sur un périmètre maîtrisé par le ministère de l’outre-mer. Une des particularités de celui-ci est en effet de ne pas disposer de services déconcentrés en propre, ce qui le conduit à intervenir en collaboration avec d’autres ministères.
 
@@ -541,10 +507,8 @@ Cet objectif d’efficacité socio-économique traduit la priorité identifiée 
 
 Les indicateurs définis permettent une approche de la mesure de la contribution des exonérations de cotisations « employeurs » de sécurité sociale à l’évolution de l’emploi salarié dans les DOM. L’indicateur n°1 ne rendant pas compte de l’évolution de l’emploi dans chacun des services des secteurs d’activité concernés, il convient pour une interprétation correcte de le compléter par un examen de cette évolution secteur par secteur. En outre, il est utile de compléter l’information recueillie par une comparaison de la performance du dispositif ultra-marin par rapport aux données métropolitaines de même nature. C’est ainsi que l’on constate que dans les secteurs qui ont fait l’objet d’exonérations de charges spécifiques Outre-mer, la métropole a enregistré un taux de croissance négatif (-1,53 %) en 2003 alors que l’Outre-mer enregistrait un taux de croissance positif (+1,23 %) dans la même période.
 
-###### Indicateur n° 1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer
-
 <!-- tableau id=p018-t402 pages=18 -->
-Indicateur n° 1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer
+- **Titre** : Indicateur n° 1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -571,12 +535,9 @@ La prévision pour 2006 est établie à partir de données fournies par des étu
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 19 -->
-
-###### Indicateur n° 1 : Taux de pérennisation des entreprises après 3 ans
 
 <!-- tableau id=p019-t097 pages=19 -->
-Indicateur n° 1 : Taux de pérennisation des entreprises après 3 ans
+- **Titre** : Indicateur n° 1 : Taux de pérennisation des entreprises après 3 ans
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -595,10 +556,8 @@ Cet objectif d’efficacité socio-économique traduit la priorité identifiée 
 
 Le ministère suit au travers de l’indicateur n°1 l’insertion des publics les plus éloignés de l’emploi et l’efficacité des mesures déployées. Au travers de l’indicateur n°2, il s'agit de favoriser la concentration des dispositifs mis en œuvre par le service public de l’emploi local sur les publics prioritaires définis par le ministère.
 
-###### Indicateur n° 1 : Pourcentage des publics prioritaires qui bénéficient, 6 mois après la sortie de la mesure, d’une solution durable au regard de l’emploi.
-
 <!-- tableau id=p019-t383 pages=19 -->
-Indicateur n° 1 : Pourcentage des publics prioritaires qui bénéficient, 6 mois après la sortie de la mesure, d’une solution durable au regard de l’emploi.
+- **Titre** : Indicateur n° 1 : Pourcentage des publics prioritaires qui bénéficient, 6 mois après la sortie de la mesure, d’une solution durable au regard de l’emploi.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -611,10 +570,8 @@ Indicateur n° 1 : Pourcentage des publics prioritaires qui bénéficient, 6 moi
 
 Explications sur la construction de l’indicateur : Ce pourcentage ne peut s’estimer qu’au travers d’études de cohortes. La solution durable est un CDD supérieur à 6 mois, un CDI, une action de formation qualifiante.
 
-###### Indicateur n° 2 : Part des publics prioritaires demandeurs d’emploi de longue durée dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
-
 <!-- tableau id=p019-t530 pages=19 -->
-Indicateur n° 2 : Part des publics prioritaires demandeurs d’emploi de longue durée dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
+- **Titre** : Indicateur n° 2 : Part des publics prioritaires demandeurs d’emploi de longue durée dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -627,10 +584,8 @@ Source des données : Syracuse (système d’information du ministère de l’em
 
 Explications sur la construction de l’indicateur : Il s’agit de la part des publics demandeurs d’emploi de longue durée (>24 mois d’inscription) recensés dans le nombre total des bénéficiaires de chaque type de contrats aidés ciblés dans l’indicateur.
 
-###### Indicateur n° 3 : Part des publics prioritaires allocataires du RMI dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
-
 <!-- tableau id=p019-t677 pages=19 -->
-Indicateur n° 3 : Part des publics prioritaires allocataires du RMI dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
+- **Titre** : Indicateur n° 3 : Part des publics prioritaires allocataires du RMI dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -643,7 +598,6 @@ Indicateur n° 3 : Part des publics prioritaires allocataires du RMI dans les b�
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 20 -->
 
 Explications sur la construction de l’indicateur : il s’agit de la part des publics allocataires du RMI recensés dans le nombre total des bénéficiaires de chaque type de contrats aidés ciblés dans l’indicateur.
 
@@ -655,10 +609,8 @@ Le ministère de l’outre-mer entend privilégier le recours aux mesures aidée
 
 Le ministère a défini deux indicateurs qui permettent de rendre compte de la réorientation du nombre de mesures aidées et des moyens budgétaires vers des dispositifs correspondant aux priorités affichées en matière d’emploi dans le secteur marchand. Ces indicateurs s’analysent conjointement afin de prendre en compte des coûts et des durées de mesures qui sont hétérogènes.
 
-###### Indicateur n° 1 : Part de bénéficiaires de mesures aidées pour le secteur marchand sur le total de bénéficiaires de mesures aidées.
-
 <!-- tableau id=p020-t319 pages=20 -->
-Indicateur n° 1 : Part de bénéficiaires de mesures aidées pour le secteur marchand sur le total de bénéficiaires de mesures aidées.
+- **Titre** : Indicateur n° 1 : Part de bénéficiaires de mesures aidées pour le secteur marchand sur le total de bénéficiaires de mesures aidées.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -671,10 +623,8 @@ Source des données : Syracuse (Système d’information du ministère de l’em
 
 Explications sur la construction de l’indicateur : L’indicateur rapporte le nombre de personnes ayant bénéficié de mesures aidées dans le secteur marchand au total des personnes ayant bénéficié de mesures aidées.
 
-###### Indicateur n° 2 : Pourcentage d’évolution du rapport entre les crédits des mesures d’aides à l’emploi du secteur marchand et les mesures d’aides à l’emploi du secteur non marchand
-
 <!-- tableau id=p020-t466 pages=20 -->
-Indicateur n° 2 : Pourcentage d’évolution du rapport entre les crédits des mesures d’aides à l’emploi du secteur marchand et les mesures d’aides à l’emploi du secteur non marchand
+- **Titre** : Indicateur n° 2 : Pourcentage d’évolution du rapport entre les crédits des mesures d’aides à l’emploi du secteur marchand et les mesures d’aides à l’emploi du secteur non marchand
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -697,12 +647,9 @@ Le ministère a défini un indicateur afin de mesurer l’insertion des volontai
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 21 -->
-
-###### Indicateur n° 1 : Taux d’insertion des volontaires en fin de contrat.
 
 <!-- tableau id=p021-t097 pages=21 -->
-Indicateur n° 1 : Taux d’insertion des volontaires en fin de contrat.
+- **Titre** : Indicateur n° 1 : Taux d’insertion des volontaires en fin de contrat.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -717,16 +664,13 @@ Explications sur la construction de l’indicateur : Par volontaires, il faut en
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 22 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p022-t240 pages=22 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +683,8 @@ Explications sur la construction de l’indicateur : Par volontaires, il faut en
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p022-t445 pages=22 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -752,7 +694,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Autres non titulaires de droit local et emplois non indiciés |  |  | 26 | 26 | 0 |  | 1.791.205 |  |
 |  | Total |  | 3.715 | 3.715 |  | 0 |  | 97.976.032 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -765,7 +707,6 @@ Compte tenu des modalités d’affectation du personnel militaire du SMA, le GVT
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 23 -->
 
 ##### Éléments salariaux
 
@@ -791,10 +732,8 @@ Pour le personnel civil et militaire du SMA, les principales mesures catégoriel
 
 - des revalorisations indemnitaires pour 202 637 €.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p023-t470 pages=23 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -807,10 +746,8 @@ Effectifs et activité des services
 
 ##### Action n° 01 : Abaissement du coût du travail et dialogue social
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p023-t666 pages=23 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -820,7 +757,6 @@ Crédits demandés pour 2006
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 24 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -880,7 +816,6 @@ Ces crédits correspondent au montant des compensations d’exonérations de cot
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 25 -->
 
 Une dotation de 672 M€ est prévue afin d’assurer le financement de l’ensemble des exonérations de cotisations patronales de sécurité sociale, celles prévues par l’article 1 de la loi du 21 juillet 2003 de programme pour l’outre-mer, ainsi que celles afférentes aux contrats d’accès à l’emploi (article 832-2 du code du travail) et aux contrats de retour à l’emploi.
 
@@ -900,10 +835,8 @@ Le montant prévisionnel de la dotation est de 200 000 € en AE et en CP.
 
 ##### Action n° 02 : Mesures d’insertion et aides directes à l’emploi
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p025-t406 pages=25 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -931,7 +864,6 @@ AE=CP  15 600 000 €
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 26 -->
 
 ###### - Les frais de changement de résidence et les frais de transport
 
@@ -977,7 +909,6 @@ Les différentes mesures d’insertion et aides directes à l’emploi, qui vise
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 27 -->
 
 ###### A - Les aides à l’emploi dans le secteur marchand
 
@@ -1025,7 +956,6 @@ Ce contrat sera également remplacé au 1er janvier 2006 par le contrat d’acco
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 28 -->
 
 La durée de ce contrat est de trois ans, aussi, le montant total des CP nécessaires pour assurer au cours de l’exercice 2006, le financement des contrats déjà conclus et des nouveaux contrats s’élève à 29,76 M€.
 
@@ -1079,7 +1009,6 @@ Le premier de ces dispositifs, le programme « cadres avenir » a été mis en p
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 29 -->
 
 Le second programme, les 40 cadres des îles Wallis et Futuna a été mis en place par l’instruction n° 511 du 9 décembre 2003 du ministère de l’outre-mer. Il est également destiné à assurer la formation en métropole de cadres d’origine wallisienne ou de Futuna, en vue de leur participation au développement de leur collectivité d’origine.
 
@@ -1099,10 +1028,8 @@ Il convient d’ajouter le stock des mesures engagées et contractualisées avan
 
 Les autorisations d’engagement correspondantes aux mesures engagées les années précédentes s’élèvent à 221 910 000 € dont 141 170 000 € sont ouvertes au titre du PLF 2006 en AE et en CP. Par conséquent, il conviendra d’ouvrir à ce titre un montant de 80 740 000 € en AE et en CP en 2007 et les années suivantes.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p029-t413 pages=29 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1110,23 +1037,19 @@ Les autorisations d’engagement correspondantes aux mesures engagées les anné
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 1.109.246.032 n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 1.109.246.032 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 30 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p030-t241 pages=30 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1135,10 +1058,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 10.473.789 | 10.473.789 | 10.773.789 | 10.773.789 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p030-t409 pages=30 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1149,7 +1070,6 @@ Consolidation des emplois
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 31 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1173,10 +1093,8 @@ social
 
 Mesures d’insertion et aides directes à l’emploi
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p031-t535 pages=31 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1194,7 +1112,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 138 : Emploi outre-mer -->
-<!-- pied-page: 32 -->
 
 ##### Observations
 
@@ -1236,7 +1153,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 33 -->
 
 # Programme 123 :
 
@@ -1244,16 +1160,13 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 34 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p034-t244 pages=34 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,10 +1178,8 @@ Autorisations d’engagement
 | Totaux |  | 100.000 | 3.000.000 | 536.900.000 | 540.000.000 | 150.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p034-t405 pages=34 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,14 +1193,11 @@ Crédits de paiement
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 35 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p035-t174 pages=35 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -1302,10 +1210,8 @@ Autorisations d’engagement
 | Totaux | 30.490 | 3.000.000 | 509.566.949 | 512.597.439 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p035-t348 pages=35 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -1320,12 +1226,9 @@ Crédits de paiement
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 36 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p036-t131 pages=36 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1347,14 +1250,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 37 -->
 
 #### Évaluation des dépenses fiscales2
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p037-t180 pages=37 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p037-t180 pages=37 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -1372,14 +1273,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 38 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p038-t222 pages=38 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1405,7 +1303,6 @@ Action n°05 (0,56%)
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 39 -->
 
 ### Présentation du programme
 
@@ -1453,7 +1350,6 @@ Pour mieux prendre en compte les particularités de chaque collectivité territo
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 40 -->
 
 Le ministère développe et finance sur son budget des actions spécifiques d’aide à la pierre, d’amélioration de l’habitat et de résorption de l’habitat insalubre. L’objectif est de promouvoir un habitat décent et adapté aux populations ultramarines, et notamment les plus modestes d’entre elles, par des mesures spécifiques en faveur de la construction et de l’amélioration de logements et par une action forte en vue de l’éradication de l’insalubrité de l’habitat.
 
@@ -1521,7 +1417,6 @@ Il participe, sous forme de subventions, à la mise à niveau de ce parc.
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 41 -->
 
 -de l’animation des politiques et du suivi des fonds structurels européens.
 
@@ -1581,7 +1476,6 @@ Il s’agit également d’aider les jeunes de moins de 30 ans qui doivent se re
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 42 -->
 
 -des conventions particulières sur la mobilité des sportifs.
 
@@ -1641,7 +1535,6 @@ D’autres part, à compter de 2006, des crédits sont transférés de la direct
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 43 -->
 
 ###### Action sociale
 
@@ -1697,7 +1590,6 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 44 -->
 
 \2. Compte tenu du caractère polyvalent de ce programme, le choix a été fait de rattacher les objectifs et les indicateurs aux actions, et non pas au niveau du programme lui-même, ce qui aurait conduit à déterminer des objectifs trop vastes, peu lisibles et ne rendant pas compte des priorités stratégiques des politiques menées.
 
@@ -1713,10 +1605,8 @@ Les prévisions de 2006 ont été établies sur la base de moyennes calculées l
 
 Pour améliorer les résultats de cet indicateur, les services de l’État accentueront leur effort sur l’accompagnement des opérateurs dans la phase de montage des opérations et exerceront un suivi renforcé des chantiers en cours. Dans ce cadre, une accélération des délais de paiement des acomptes en cours de chantier sera mise en œuvre.
 
-###### Indicateur n° 1 : Taux de logements neufs livrés dans un délai de 3 ans
-
 <!-- tableau id=p044-t390 pages=44 -->
-Indicateur n° 1 : Taux de logements neufs livrés dans un délai de 3 ans
+- **Titre** : Indicateur n° 1 : Taux de logements neufs livrés dans un délai de 3 ans
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1733,10 +1623,8 @@ Source des données : Directions départementales de l’équipement.
 
 ###### Explications sur la construction de l’indicateur : Le délai part de la date d’engagement de subvention, pour se terminer à la date de livraison
 
-###### Indicateur n° 2 : Taux de logements réhabilités dans un délai d’un an
-
 <!-- tableau id=p044-t584 pages=44 -->
-Indicateur n° 2 : Taux de logements réhabilités dans un délai d’un an
+- **Titre** : Indicateur n° 2 : Taux de logements réhabilités dans un délai d’un an
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1755,7 +1643,6 @@ Explications sur la construction de l’indicateur : Le délai part de la date d
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 45 -->
 
 ###### Objectif n° 2 (du point de vue du contribuable) : Optimiser l’efficience des dispositifs favorisant la continuité territoriale.
 
@@ -1765,10 +1652,8 @@ Il traduit la priorité identifiée par le ministère de l’outre-mer de contri
 
 Le marché de transport du CNOUS, qui devrait produire son plein effet en 2006, et les accords négociés par l’ANT avec les compagnies aériennes, sont des leviers qui permettront de modérer le coût moyen du passeport mobilité, en dépit de l’évolution très défavorable du prix du pétrole.
 
-###### Indicateur n° 1 : Coût moyen du passeport mobilité par bénéficiaire corrigé de l’évolution du prix du pétrole
-
 <!-- tableau id=p045-t255 pages=45 -->
-Indicateur n° 1 : Coût moyen du passeport mobilité par bénéficiaire corrigé de l’évolution du prix du pétrole
+- **Titre** : Indicateur n° 1 : Coût moyen du passeport mobilité par bénéficiaire corrigé de l’évolution du prix du pétrole
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1791,10 +1676,8 @@ Il exprime l’effort du ministère de l’outre-mer pour permettre aux personne
 
 Dans la mesure où la part essentielle de l’action est consacrée à la contribution au financement du relèvement du plafond de la CMU complémentaire dans les départements d’outre-mer, l’indicateur choisi est en rapport direct avec ce dispositif, financé par le ministère de l’outre-mer mais géré par le fonds CMU.
 
-###### Indicateur n° 1 : Taux de recours à la CMU complémentaire du fait de la majoration du plafond parmi les personnes éligibles
-
 <!-- tableau id=p045-t586 pages=45 -->
-Indicateur n° 1 : Taux de recours à la CMU complémentaire du fait de la majoration du plafond parmi les personnes éligibles
+- **Titre** : Indicateur n° 1 : Taux de recours à la CMU complémentaire du fait de la majoration du plafond parmi les personnes éligibles
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,16 +1692,13 @@ Explications sur la construction de l’indicateur : Cet indicateur socio-écono
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 46 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p046-t240 pages=46 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1834,10 +1714,8 @@ Explications sur la construction de l’indicateur : Cet indicateur socio-écono
 
 ##### Action n° 01 : Logement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p046-t489 pages=46 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1867,7 +1745,6 @@ Transferts aux collectivités locales 35 700 000 €
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 47 -->
 
 ###### Catégorie 61 – Transferts aux ménages
 
@@ -1917,7 +1794,6 @@ Le logement locatif social recouvre des financements complémentaires aux prêts
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 48 -->
 
 S’agissant du nombre des logements concernés par les dispositifs de LLS, LLTS, le traitement des urgences est estimé à 4 500, dont 500 reconstructions de logements détruits dans le cadre du traitement des risques sismiques aux Antilles. Le coût moyen de l’opération est de 25 200 € par logement.
 
@@ -1949,10 +1825,8 @@ A Mayotte, l’Etat participe à l’aménagement urbain en participant au finan
 
 ##### Action n° 02 : Aménagement du territoire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p048-t587 pages=48 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1972,7 +1846,6 @@ Crédits demandés pour 2006
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 49 -->
 
 Le ministère gère l’enveloppe globale des fonds structurels inscrits dans les DOCUP des 4 départements d’outre-mer au titre du volet national de l’assistance technique pour la période 2000-2006. Cette dotation représente la contrepartie nationale aux fonds communautaires.
 
@@ -2004,10 +1877,8 @@ AE 2 000 000€
 
 CP 600 000€
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p049-t503 pages=49 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 |  | Détail des AE | Détail des CP |
 | --- | --- | --- |
@@ -2030,7 +1901,6 @@ Le montant total de ce plan est de 41 000 000 €, dont 33 000 000 € sont à l
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 50 -->
 
 ###### Catégorie 62 - Transferts aux entreprises
 
@@ -2086,7 +1956,6 @@ En crédits de paiement, 43 672 000 € sont prévus, dont 42 272 000 € au tit
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 51 -->
 
 ###### 2) Les conventions de développement
 
@@ -2140,7 +2009,6 @@ Les crédits qui leur sont consacrés s’élèvent à 250 000 €  en AE et en 
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 52 -->
 
 ###### 4) Subvention à l’agence pour le développement rural et l’aménagement foncier (ADRAF)
 
@@ -2166,10 +2034,8 @@ Comme indiqué précédemment, ces crédits correspondent à la 4ème année de 
 
 ##### Action n° 03 : Continuité territoriale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p052-t398 pages=52 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2203,7 +2069,6 @@ Les montants 2005 :
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 53 -->
 
 - Pour Mayotte : 332 692 €
 
@@ -2255,7 +2120,6 @@ Fondé par le décret n°2004-163 du 18 février 2004 et régi par les circulair
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 54 -->
 
 ###### 2) Fonds d’échanges éducatifs, culturels et sportifs des DOM et de Saint-Pierre-et-Miquelon
 
@@ -2279,10 +2143,8 @@ Le dispositif relève des avenants annuels du protocole d’accord État / colle
 
 ##### Action n° 04 : Sanitaire et social
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p054-t387 pages=54 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2314,7 +2176,6 @@ Il s’agit pour le ministère de l’outre-mer de participer de façon forfaita
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 55 -->
 
 ###### 2) Financement de l’allocation vieillesse à Saint-Pierre-et-Miquelon
 
@@ -2366,7 +2227,6 @@ Le montant proposé est une estimation et le nombre de bénéficiaires dépendra
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 56 -->
 
 ###### 4) Couverture maladie universelle complémentaire (CMU-C)
 
@@ -2388,10 +2248,8 @@ Ces subventions sont attribuées à des associations œuvrant dans le secteur sa
 
 ##### Action n° 05 : Culture, jeunesse et sports
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p056-t417 pages=56 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2421,7 +2279,6 @@ Il consiste à verser à l’Agence de Développement de la Culture Kanak (ADCK)
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 57 -->
 
 ###### 2) « culture »
 
@@ -2451,10 +2308,8 @@ Outre les projets sportifs ou de jeunesse, le ministère de l’outre-mer contri
 
 Il participe également au financement de grandes manifestations sportives ultra-marines ou s’inscrivant dans l’environnement géographique des COM (par exemple, les jeux du Pacifique ou de l’océan Indien).
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p057-t472 pages=57 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2462,23 +2317,19 @@ Il participe également au financement de grandes manifestations sportives ultra
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 411.580.000 n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 411.580.000 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 58 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p058-t241 pages=58 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2487,10 +2338,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 5.506.281 | 5.506.281 | 3.500.000 | 3.500.000 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p058-t409 pages=58 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2501,7 +2350,6 @@ Consolidation des emplois
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 59 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2531,10 +2379,8 @@ Sanitaire et social
 
 Culture, jeunesse et sports
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p059-t553 pages=59 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2552,7 +2398,6 @@ d’autres programmes - 13 229 478
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 123 : Conditions de vie outre-mer -->
-<!-- pied-page: 60 -->
 
 INTEGRATION ET VALORISATION DE L’OUTRE-MER (MISSION OUTRE-MER) -13 229 478
 
@@ -2596,7 +2441,6 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 61 -->
 
 # Programme 160 :
 
@@ -2604,16 +2448,13 @@ Cette dernière regroupe d’une part les moyens de soutien de l’ensemble du m
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 62 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p062-t244 pages=62 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2623,10 +2464,8 @@ Autorisations d’engagement
 | Totaux |  | 65.232.478 | 18.955.000 | 7.150.000 | 325.870.084 | 417.207.562 | 630.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p062-t379 pages=62 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2638,14 +2477,11 @@ Crédits de paiement
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 63 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p063-t174 pages=63 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2655,10 +2491,8 @@ Autorisations d’engagement
 | Totaux | 46.409.365 | 16.008.654 | 5.381.802 | 286.725.253 | 354.525.074 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p063-t309 pages=63 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2670,12 +2504,9 @@ Crédits de paiement
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 64 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p064-t131 pages=64 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2700,14 +2531,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 65 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p065-t222 pages=65 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2727,7 +2555,6 @@ Action n°03 (21,86%)
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 66 -->
 
 ### Présentation du programme
 
@@ -2781,7 +2608,6 @@ Ces crédits permettent d’apporter une aide financière et humaine d’urgence
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 67 -->
 
 Les CTOM sont soumises à de nombreux aléas naturels de nature cyclonique, sismique, volcanique, à des pluies et inondations de forte intensité, ainsi qu’à des risques technologiques accrus par une population de plus en plus concentrée dans les zones urbaines. Ces catastrophes naturelles d’une violence parfois extrême peuvent avoir des conséquences graves sur les infrastructures, l’environnement, voire la vie humaine et s’avérer ainsi déstabilisantes pour les populations et l’équilibre économique et social des collectivités concernées.
 
@@ -2837,7 +2663,6 @@ Le pilotage de l’activité s’opère en central et en local, au moyen de 11 b
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 68 -->
 
 L’action recouvre deux domaines :
 
@@ -2893,7 +2718,6 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 69 -->
 
 ###### Objectif n° 1 (du point de vue de l’usager) : Optimiser les procédures de notification des montants des dotations aux collectivités territoriales.
 
@@ -2907,10 +2731,8 @@ Les crédits versés aux collectivités territoriales ultramarines gérés par l
 
 En revanche afin de mesurer l’atteinte de l’objectif d’optimisation de procédures de notification des montants des dotations attribuées aux collectivités, un indicateur relatif à l’efficacité de la gestion des principales dotations par les services de l’Etat (administration centrale et préfectures ou hauts-commissariats) est proposé :
 
-###### Indicateur n° 1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
-
 <!-- tableau id=p069-t298 pages=69 -->
-Indicateur n° 1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
+- **Titre** : Indicateur n° 1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2941,12 +2763,9 @@ L’objectif reconnaît le ministère de l’outre-mer dans son rôle stratégiq
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 70 -->
-
-###### Indicateur n° 1 : Taux de textes d’application des lois publiés dans les délais.
 
 <!-- tableau id=p070-t097 pages=70 -->
-Indicateur n° 1 : Taux de textes d’application des lois publiés dans les délais.
+- **Titre** : Indicateur n° 1 : Taux de textes d’application des lois publiés dans les délais.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2975,10 +2794,8 @@ La gestion des ressources humaines au ministère de l’outre-mer présente la p
 
 Pourvoir les postes vacants nécessite donc l’utilisation de procédures complexes ; aussi, afin de préserver l’efficacité des moyens humains des services, une attention particulière doit être portée aux délais de vacance des emplois. La mise en place d’un système informatique des ressources humaines doit permettre une meilleure anticipation dans ce domaine.
 
-###### Indicateur n° 1 : Délai moyen d’affection sur les postes ouverts en administration centrale et dans les représentations de l’Etat outre-mer
-
 <!-- tableau id=p070-t565 pages=70 -->
-Indicateur n° 1 : Délai moyen d’affection sur les postes ouverts en administration centrale et dans les représentations de l’Etat outre-mer
+- **Titre** : Indicateur n° 1 : Délai moyen d’affection sur les postes ouverts en administration centrale et dans les représentations de l’Etat outre-mer
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2995,7 +2812,6 @@ L’objectif est de réduire au maximum le temps de vacance des postes. La cible
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 71 -->
 
 ###### Objectif n° 4 (du point de vue du contribuable) : Optimiser les processus de gestion.
 
@@ -3003,10 +2819,8 @@ L’objectif consiste à maintenir, en matière de fonctionnement, le niveau des
 
 Les leviers d’action pour y parvenir résident, notamment, dans la rationalisation des processus des achats et du développement de l’utilisation des technologies de l’informatique et des télécommunications.
 
-###### Indicateur n° 1 : Coût moyen de fonctionnement par agent
-
 <!-- tableau id=p071-t208 pages=71 -->
-Indicateur n° 1 : Coût moyen de fonctionnement par agent
+- **Titre** : Indicateur n° 1 : Coût moyen de fonctionnement par agent
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3021,16 +2835,13 @@ Explications sur la construction de l’indicateur : rapport entre montant du ti
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 72 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p072-t240 pages=72 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3044,10 +2855,8 @@ Explications sur la construction de l’indicateur : rapport entre montant du ti
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p072-t442 pages=72 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3056,15 +2865,13 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Autres non titulaires de droit local et emplois non indiciés |  |  | 180 | 349 | \+169 |  | 19.120.823 |  |
 |  | Total |  | 1.017 | 1.185 |  | \+168 |  | 65.232.478 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
 
-##### STRUCTURE DES EMPLOIS
-
 <!-- tableau id=p072-t648 pages=72 -->
-STRUCTURE DES EMPLOIS
+- **Titre** : STRUCTURE DES EMPLOIS
 
 | Catégorie | %/total | Coût moyen indiciaire | Coût moyen indemnitaire |
 | --- | --- | --- | --- |
@@ -3080,7 +2887,6 @@ Sur la base des effectifs réels au 31 décembre 2004 y compris les vacataires m
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 73 -->
 
 La moyenne des rémunérations ne tient pas compte des majorations de traitement dont les taux sont variables selon l’affectation des agents : il est nul en administration centrale et à Mayotte, mais, en moyenne, de 1,79 en Nouvelle-Calédonie, de 1,92 en Polynésie française, de 2,05  aux îles Wallis et Futuna et de 1,60 dans les Terres Australes et Antarctiques Françaises (1,53 au siège à Saint-Pierre-et-Miquelon et de 1,71 en moyenne dans les districts). Il a été calculé sur la base de la valeur du point au 1er janvier 2005.
 
@@ -3122,7 +2928,6 @@ La réforme de la grille des agents de catégorie C intervenant à partir de 200
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 74 -->
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (taux 5,4 %) et de la cotisation employeur au Fonds national d’aide au logement (taux 0,1 %) s’élève à 182 680 €.
 
@@ -3144,10 +2949,8 @@ Une enveloppe de 0,39 M€ sera consacrée à :
 
 Les régimes locaux évoluent et il convient d’ajuster les dotations. Le coût des cotisations d’assurance maladie à la charge de l’Etat -employeur passe de 0 à 2% de la masse indiciaire brute. Sont concernés les agents en fonction à Mayotte et en Nouvelle-Calédonie pour une masse indiciaire moyenne de 136 659 points x 53,2847 (valeur initiale en euro du point de la fonction publique du présent PLF) x 2% = 145 636 €.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p074-t466 pages=74 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -3171,16 +2974,13 @@ Les principales prestations interministérielles sont les séjours aux enfants e
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 75 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Collectivités territoriales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p075-t179 pages=75 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3226,7 +3026,6 @@ Le principe a été repris par la loi organique sur la Polynésie française (lo
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 76 -->
 
 ###### 4) Dotation globale de compensation versée à la Nouvelle-Calédonie au titre des services et établissements publics transférés
 
@@ -3286,7 +3085,6 @@ L’ADECAL est une association créée le 20 janvier 1995. L’article 9 de ses 
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 77 -->
 
 ###### 10) Dotation de rattrapage et de premier équipement des communes de Mayotte
 
@@ -3314,10 +3112,8 @@ La différence de 31,05 M€ entre les AE et les CP doit permettre de prendre en
 
 ##### Action n° 02 : Coopération régionale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p077-t503 pages=77 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3337,7 +3133,6 @@ Ces crédits sont destinés à financer l’organisation des réunions, notammen
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 78 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -3361,10 +3156,8 @@ Pour 2006, le nombre de projets à financer est estimé à environ 200 pour un c
 
 ##### Action n° 03 : Soutien et état-major
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p078-t411 pages=78 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3388,7 +3181,6 @@ Les crédits de fonctionnement courants de cette action s’élèvent à un mont
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 79 -->
 
 2) Autres dépenses d’action sociale : 288 574 € (restaurant administratif,  action sociale,  sportive et culturelle, subventions aux services médicaux-sociaux, subventions aux sociétés mutualistes)
 
@@ -3434,12 +3226,9 @@ Ratio : 80 €/ par m².
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 80 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p080-t125 pages=80 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3447,12 +3236,11 @@ Ratio : 80 €/ par m².
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 119.512.478 |  | 94.177.478 | 25.335.000 |
 |  | Total pour le programme | 536.720.040 |  | 377.197.478 | 159.522.562 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 81 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3480,10 +3268,8 @@ Soutien et état-major
 
 CONDITIONS DE VIE OUTRE-MER
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p081-t531 pages=81 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -3503,7 +3289,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 160 : Intégration et valorisation de l’outre-mer -->
-<!-- pied-page: 82 -->
 
 ##### Observations
 

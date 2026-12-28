@@ -197,7 +197,7 @@ La mission représente 2,963 Md€ en AE et 2,972 Md€ en CP, soit 0,7 % du bud
 Tableau n° 1 : Masses budgétaires de la mission Action extérieure de
 
 <!-- tableau id=p010-t208 pages=10 -->
-l’Etat (M€)
+- **Titre** : l’Etat (M€)
 
 | Programmes | LFI AE | LFI CP | Part de la mission (AE %) |
 | --- | --- | --- | --- |
@@ -205,9 +205,9 @@ l’Etat (M€)
 | 151 | 357,2 | 357,2 | 12 |
 | 185 | 749, 47 | 749,47 | 25 |
 | Total | 2 963,45 | 2 972,63 |  |
-<!-- /tableau -->
 
-Source : Chorus croisé MAE, retraité Cour.
+- **Source** : Chorus croisé MAE, retraité Cour.
+<!-- /tableau -->
 
 ##### 4. Ressources extrabudgétaires et comptes spéciaux :
 
@@ -226,19 +226,17 @@ Le BOP MAEDI sur ce programme a bénéficié en 2013 de financements sur fonds d
 <!-- p. 11 -->
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 11 -->
 
-##### Tableau n° 2 : Exécution du BOP CAS 723.02 (M€)
-
 <!-- tableau id=p011-t197 pages=11 -->
-Tableau n° 2 :  Exécution du BOP CAS 723.02 (M€)
+- **Titre** : Tableau n° 2 :  Exécution du BOP CAS 723.02 (M€)
 
 | INF BUD 01 et INF BUD 40 au 31-12-2013 | AE | CP |
 | --- | --- | --- |
 | Crédits ouverts | 101,19 | 117,78 |
 | Consommation sur affectations | 88,57 | 77,5 |
 | Consommation en CP | 92,79 | 76 |
-<!-- /tableau -->
 
-Source : MAE
+- **Source** : MAE
+<!-- /tableau -->
 
 Après plusieurs années d’une gestion difficile, le ministère souligne l’amélioration du dispositif : le rythme et les modalités de mise à disposition des crédits sur le BOP sont désormais conformes à la charte de gestion du CAS. Si les délais de rattachement au CAS des produits de cession à l'étranger demeurent longs du fait des délais d’acheminement des originaux des contrats jusqu’à la trésorerie générale pour l’étranger, ils ont été ramenés à une moyenne satisfaisante d’un mois, sauf problèmes locaux particuliers.
 
@@ -279,7 +277,7 @@ La réduction des dépenses de la mission entre 2012 et 2013 provient essentiell
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 13 -->
 
 <!-- tableau id=p013-t197 pages=13 -->
-Tableau n° 3 : Comparaison 2012-2013 (en M€)
+- **Titre** : Tableau n° 3 : Comparaison 2012-2013 (en M€)
 
 |  |  | Gestion 2012 › Crédits disponibles | Gestion 2012 › Crédits consommés | Gestion 2012 › Ecart | Gestion 2013 › Crédits disponibles | Gestion 2013 › Crédits consommés | Gestion 2013 › Ecart | Evolution 2012/2013 › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -292,9 +290,9 @@ Tableau n° 3 : Comparaison 2012-2013 (en M€)
 | Total T2 |  | 893,5 | 891,97 |  | 904,17 | 899, 92 |  | \+ 0,008 |
 | Total | AE | 3049,68 | 2713,33 | 89% | 3078,56 | 2989,72 | 97% |  |
 | Mission | CP | 2949,32 | 2750,02 | 93% | 3059,34 | 2987,39 | 97,6% |  |
-<!-- /tableau -->
 
-Source : MAE et Chorus
+- **Source** : MAE et Chorus
+<!-- /tableau -->
 
 Exécution du programme 105 : 94 % des crédits disponibles ont été consommés. Les économies constatées sur la ligne Contributions internationales et opérations de maintien de la paix (CIOMP) ont permis de financer des dépenses non prévues. La réserve de précaution n’a pas été dégelée et a été annulée en LFR.
 
@@ -560,7 +558,7 @@ Bien qu’il n’y ait pas eu de dérapage aussi important qu’en 2012, la Cour
 <!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t199 pages=26 -->
-Tableau n° 4 :  Consommation T2 par programmes en 2012 et en 2013
+- **Titre** : Tableau n° 4 :  Consommation T2 par programmes en 2012 et en 2013
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -569,16 +567,16 @@ Tableau n° 4 :  Consommation T2 par programmes en 2012 et en 2013
 | Exécution 2012 | 595 207 053 | 211 718 548 | 85 045 091 | 891 970 692 |
 | LFI 2013 | 587 634 341 | 212 494 967 | 82 172 206 | 882 230 1514 |
 | Exécution 2013 | 604 489 629 | 214 554 210 | 80 873 140 | 899 916 979 |
-<!-- /tableau -->
 
-Source : MAE/CHORUS, retraité Cour
+- **Source** : MAE/CHORUS, retraité Cour
+<!-- /tableau -->
 
 La masse salariale consommée au titre de la mission s’élève à 899,92 M€. L’écart avec la dotation LFI est de 17 M€ (contre 56,5 M€ en 2012). La masse salariale représente toujours 30 % de l’exécution en CP de la mission. La dotation du retour catégoriel 2013 s’établit en LFI à 3,5 M€.
 
 La Cour constate une meilleure budgétisation en LFI avec une dépense cependant supérieure à la dotation initiale. La masse salariale de la mission connaît une légère croissance.
 
 <!-- tableau id=p026-t446 pages=26 -->
-Tableau n° 5 : Solde du CAS 2013 (€)
+- **Titre** : Tableau n° 5 : Solde du CAS 2013 (€)
 
 |  | CAS pensions civiles | CAS pensions militaires | CAS 2013 |
 | --- | --- | --- | --- |
@@ -587,9 +585,9 @@ Tableau n° 5 : Solde du CAS 2013 (€)
 | s/total | 138 672 600 | 28 558 915 | 167 231 515 |
 | Exécution | 134 166 977 | 28 789 239 | 162 956 216 |
 | Solde | 4 505 622 | - 230 324 | 4 275 299 |
-<!-- /tableau -->
 
-Source : MAE
+- **Source** : MAE
+<!-- /tableau -->
 
 Le solde positif des dépenses CAS pensions s’explique par l’abaissement du taux de contribution employeur au CAS pensions des personnels civils pour le seul mois de décembre 2013 au taux de 44,28% et par la baisse des rémunérations principales des agents titulaires sur les programmes 185 et 209 (-1,8 M€) qui constituent l’essentiel de l’assiette du CAS pensions.
 
@@ -605,7 +603,7 @@ Pour mémoire, le programme 105 rassemble les moyens consacrés au fonctionnemen
 Le ministère rappelle que les budgets de fonctionnement des postes sont rigides du fait de dépenses contractualisées et du poids de facteurs exogènes sur lequel le ministère n’a que peu de maîtrise (hausse du coût de l’énergie et des prestations de service dans les pays émergents). La Cour avait, par ailleurs, souligné dans ses différents rapports et à l’occasion de ses missions au sein des postes, les limites d’utilisation des crédits de fonctionnement comme variable d’ajustement26. Elle estime que les véritables économies relèvent davantage des crédits d’intervention ou de mesures plus globales concernant les réseaux à l’étranger.
 
 <!-- tableau id=p027-t477 pages=27 -->
-Tableau n° 6 : Dépenses de fonctionnement à périmètre courant (CP)
+- **Titre** : Tableau n° 6 : Dépenses de fonctionnement à périmètre courant (CP)
 
 | Dépenses de fonctionnement (M€) | LFI 2012 | Exécution 2012 | LFI 2013 | Exécution 2013 | Ecarts en exécution (M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -613,9 +611,9 @@ Tableau n° 6 : Dépenses de fonctionnement à périmètre courant (CP)
 | Programme 151 | 22,28 | 24,17 | 14,36 | 13,95 | -10,22 |
 | Programme 185 | 523,5 | 527,34 | 525,30 | 525,54 | -1,8 |
 | Total | 878,47 | 882,85 | 888,81 | 876,87 | -5,98 |
-<!-- /tableau -->
 
-Source : MAE / Chorus retraité Cour – RAP 2013/2014.
+- **Source** : MAE / Chorus retraité Cour – RAP 2013/2014.
+<!-- /tableau -->
 
 La dotation en LFI 2013 de la mission connaît une légère progression qui s’applique  essentiellement sur le programme 105. Au total, la Cour note cependant une réduction des dépenses de fonctionnement notamment pour le programme 151 pour des raisons conjoncturelles27.
 
@@ -646,7 +644,7 @@ La croissance des dépenses d’intervention entre 2012 et 2013 s’explique par
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 29 -->
 
 <!-- tableau id=p029-t197 pages=29 -->
-Tableau n° 7 :  Exécution du titre 6 et évolution 2012/2013
+- **Titre** : Tableau n° 7 :  Exécution du titre 6 et évolution 2012/2013
 
 | Titre 6 (M€) |  | LFI (T6) 2012 | Exécution 2012 | LFI 2013 | Execution 2013 | Evolution % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -662,9 +660,9 @@ Tableau n° 7 :  Exécution du titre 6 et évolution 2012/2013
 | › | AE | 1 162,5 | 942,3 | 1185,6 | 1190 ,1 | \+26 |
 | TOTAL |  |  |  |  |  |  |
 | › | CP | 1 166,è | 946,9 | 1187,5 | 1194,7 | \+26 |
-<!-- /tableau -->
 
-Source : PAP 2014, MAE et Chorus, retraité Cour.
+- **Source** : PAP 2014, MAE et Chorus, retraité Cour.
+<!-- /tableau -->
 
 #### 2 - Exécution et catégorisation des dépenses d’intervention
 
@@ -701,7 +699,7 @@ Par ailleurs, la part des dépenses consacrées aux « autres contributions inte
 Tableau n° 8 : Principales dépenses d’intervention du programme 105
 
 <!-- tableau id=p031-t371 pages=31 -->
-déclinées par action et sous action
+- **Titre** : déclinées par action et sous action
 
 | Actions et sous actions | Intitulé | Consommation 2012 en CP (M€) | Consommation 2013 (CP M€) |
 | --- | --- | --- | --- |
@@ -712,9 +710,9 @@ déclinées par action et sous action
 | 105- 05-01 et 05-02 | Coopération de sécurité et de défense | 22,88 | 23,12 |
 | 105- 07-03 | Crédits d’intervention des postes | 0,186 | - |
 | TOTAL |  | 685,61 | 959,11 |
-<!-- /tableau -->
 
-Source : CHORUS- RAP 2012 – retraité Cour.
+- **Source** : CHORUS- RAP 2012 – retraité Cour.
+<!-- /tableau -->
 
 Selon le ministère, le programme 105 est composé essentiellement de dépenses « rigides »34 (cf : tableau n°8 et n°9) classées dans la catégorie des dotations réglementées.
 
@@ -724,7 +722,7 @@ Selon le ministère, le programme 105 est composé essentiellement de dépenses 
 <!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t197 pages=32-33 -->
-Tableau n° 9 :  Dépenses « rigides » d’intervention du programme 105
+- **Titre** : Tableau n° 9 :  Dépenses « rigides » d’intervention du programme 105
 
 | opérations de maintien de la paix | exécution 2012 AE=CP | exécution 2013 AE=CP |
 | --- | --- | --- |
@@ -785,14 +783,14 @@ Les dépenses d’intervention du programme 185 sont constituées en majeure par
 Les crédits d’intervention diminuent de 14,5% en 2013. Le choix du ministère de préserver globalement les crédits dédiés aux bourses35 et les crédits alloués aux postes expérimentateurs (exemption du gel de la réserve légale de précaution) se traduit par une diminution supérieure des autres dépenses d’intervention.
 
 <!-- tableau id=p034-t351 pages=34 -->
-Tableau n° 10 :  Exécution des dépenses du programme 185 (en M€)
+- **Titre** : Tableau n° 10 :  Exécution des dépenses du programme 185 (en M€)
 
 | Liste | AE | CP |
 | --- | --- | --- |
 | Bourses Dotations pour opérations aux EAF Autres dépenses Total | 47,4 18,7 51 ,3 117,4 | 47,4 18,7 51 ,3 117,4 |
-<!-- /tableau -->
 
-Source : MAE
+- **Source** : MAE
+<!-- /tableau -->
 
 Jusqu’en 2012, les bourses étaient considérées comme des dépenses de guichet, compte tenu du bénéficiaire final (le boursier). De ce fait, dans les NEB précédentes, la Cour avait souligné le risque d’insoutenabilité lié à la PEC conjugé à un système de bourses inscrit dans une logique de guichet). Cependant, suite à sa recommandation, le ministère a défini une gestion par enveloppe budgétaire, qui conduit les postes à effectuer leur programmation de bourses dans la limite des crédits alloués. Pour la NEB 2013, les bourses sont désormais inscrites dans la rubrique "dépenses discrétionnaires". Dans son avis du 4 mars 2013 sur le BOP « Rayonnement culturel et scientifique », le CBCM précise pourtant que, hormis une fraction marginale des dépenses, la totalité des dépenses qui lui ont été présentées figurent dans la catégorie des dépenses inéluctables, alors que cette rubrique ne concerne que les engagements fermes de l’Etat .
 
@@ -804,7 +802,7 @@ Jusqu’en 2012, les bourses étaient considérées comme des dépenses de guich
 Tableau n° 11 :  Evolution et catégorisation des dépenses
 
 <!-- tableau id=p035-t225 pages=35 -->
-d’intervention du programme 185
+- **Titre** : d’intervention du programme 185
 
 | Catégorie | 2011 | 2012 | 2012 (*) | 2013 |
 | --- | --- | --- | --- | --- |
@@ -812,31 +810,31 @@ d’intervention du programme 185
 | Dépenses discrétionnaires | 80,7 | 73,6 | 79,3 | 117,4 |
 | Dotations réglementées | 0 | 0 | 0 | 0 |
 | Total des dépenses d'intervention | 144,3 | 135,7 | 137,3 | 117,4 |
-<!-- /tableau -->
 
-Source : MAE (*) données RAP
+- **Source** : MAE (*) données RAP
+<!-- /tableau -->
 
 c) Exécution des dépenses d’intervention du programme 151
 
 La Cour observe une baisse de 10,5 % des dépenses d’intervention, essentiellement du fait de l’action 2 Accès des élèves français au réseau AEFE. Elle constitue 85 % de la dépense en titre 6. La baisse de ces dépenses s’explique par la disparition de la Prise en charge des frais de scolarité.
 
 <!-- tableau id=p035-t498 pages=35 -->
-Tableau n° 12 : Evolution des dépenses du programme 151
+- **Titre** : Tableau n° 12 : Evolution des dépenses du programme 151
 
 |  | 2012 | 2013 | Ecart % |
 | --- | --- | --- | --- |
 | Action 1 Administration des Français | 17,39 | 17,41 |  |
 | Action 2 Accès des élèves français au réseau AEFE | 116,66 | 103,52 |  |
 | Total | 134,05 | 120,93 | -10,5% |
-<!-- /tableau -->
 
-Source : MAE
+- **Source** : MAE
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t215 pages=36 -->
-Tableau n° 13 : Catégorisation des dépenses du programme 151
+- **Titre** : Tableau n° 13 : Catégorisation des dépenses du programme 151
 
 | Catégorie | Liste | AE 2013 | CP 2013 |
 | --- | --- | --- | --- |
@@ -845,9 +843,9 @@ Tableau n° 13 : Catégorisation des dépenses du programme 151
 | › Dépense 2 : | Bourses scolaires | 103,52 | 103,52 |
 | › Autres dépenses | Rapatriements,hospitalisations, CFE, OLES, CMS, RP… | 2,86 | 2,86 |
 | Total des dépenses |  | 120,93 | 120,93 |
-<!-- /tableau -->
 
-Source : MAE
+- **Source** : MAE
+<!-- /tableau -->
 
 ### D - Les dépenses d’investissement (titre 5)
 
@@ -873,14 +871,14 @@ Si l’entretien du propriétaire en France est aujourd’hui financé sur le BO
 L’exécution 2013 montre un écart de 64 % avec la dotation LFI.
 
 <!-- tableau id=p037-t384 pages=37 -->
-Tableau n° 14 : Dotation et exécution des crédits du titre 5
+- **Titre** : Tableau n° 14 : Dotation et exécution des crédits du titre 5
 
 | M€ | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP |
 | --- | --- | --- | --- | --- |
 | Total | 11,6 | 14,05 | 25,05 | 22,99 |
-<!-- /tableau -->
 
-Source : PAP et MAE, retraité Cour.
+- **Source** : PAP et MAE, retraité Cour.
+<!-- /tableau -->
 
 L’écart s’explique notamment :
 
@@ -917,7 +915,7 @@ Le montant des AE affectées non engagées s’élève au total à 19,41 M€. L
 La mission finance trois opérateurs de l’action extérieure de l’Etat pour un montant total de 664,896 M€. Les opérateurs représentent 22 % des crédits de la mission.
 
 <!-- tableau id=p039-t402 pages=39 -->
-Tableau n° 15 : Dotation initiale par programme
+- **Titre** : Tableau n° 15 : Dotation initiale par programme
 
 | M€ AE=CP | LFI 2013 | Part dans la mission et programme |
 | --- | --- | --- |
@@ -976,7 +974,7 @@ En 2013, les emplois sous plafond de l’AEFE sont stabilisés à 6353 ETP. L’
 Dans le cadre de la mise en place du nouvel établissement, Campus France a disposé de 25 ETP supplémentaires pour assurer la reprise des activités internationales du CNOUS. En 2014, cependant, il voit ses effectifs sous-plafond réduits de 6 ETP, dans la perspective des gains de productivité attendus de la fusion des trois établissements qui le constituent.
 
 <!-- tableau id=p041-t536 pages=41 -->
-Tableau n° 16 : Nombre d’emplois en ETP en 2011
+- **Titre** : Tableau n° 16 : Nombre d’emplois en ETP en 2011
 
 |  | Sous plafond | Hors plafond | Total |
 | --- | --- | --- | --- |
@@ -986,9 +984,9 @@ Tableau n° 16 : Nombre d’emplois en ETP en 2011
 | Exécution 2012 | 6640 | 4374 | 11 014 |
 | LFI 2013 | 6778 | 4605 | 11 383 |
 | Exécution 2013 | 6651 | 4224 | 10 837 |
-<!-- /tableau -->
 
-Source : Annexe au PLF 2012 et 2014 Opérateurs – Exécution 2012, source CBCM (DPG) –
+- **Source** : Annexe au PLF 2012 et 2014 Opérateurs – Exécution 2012, source CBCM (DPG) –
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -1103,10 +1101,8 @@ La recommandation n’a pas été mise en œuvre pour les raisons évoquées tra
 
 MISSION ACTION EXTERIEURE DE L’ETAT 47
 
-##### Annexe 1 : Tableau d’exécution et mouvements budgétaires (Source MAEDI)
-
 <!-- tableau id=p047-t176 pages=47 -->
-Annexe 1 : Tableau d’exécution et mouvements budgétaires (Source MAEDI)
+- **Titre** : Annexe 1 : Tableau d’exécution et mouvements budgétaires (Source MAEDI)
 
 |  | Dont T2 | Programme 105 › AE › 1 856 783 164 € 587 634 341 € | Programme 105 › CP › 1 865 969 164 € 587 634 341 € | Programme 185 › AE › 749 469 225 € 82 172 206 € | Programme 185 › CP › 749 469 225 € 82 172 206 € | Programme 151 › AE › 357 196 197 € 212 494 967 € | Programme 151 › CP › 357 196 197 € 212 494 967 € | Mission AEE › AE › 2 963 448 586 € 882 301 514 € | Mission AEE › CP › 2 972 634 586 € 882 301 514 € |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1132,7 +1128,7 @@ Annexe 1 : Tableau d’exécution et mouvements budgétaires (Source MAEDI)
 <!-- p. 48 -->
 
 <!-- tableau id=p048-t146 pages=48 -->
-48 COUR DES COMPTES
+- **Titre** : 48 COUR DES COMPTES
 
 |  |  | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Mission AEE › AE | Mission AEE › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1193,6 +1189,6 @@ Exécutions 2012/2013 par action (HT2)
 | 04 Attractivité et recherche | 104,81 | 104,81 |  |  | 106,2 | 106,2 | 75,37 | 75,43 |
 | 05 AEFE | 420,14 | 420,14 |  |  | 425 | 425 | 421,32 | 421,32 |
 | Total AEE | 2 061,91 | 2 083,94 | 1 823,23 | 1 875,09 | 2081,15 | 2090,36 | 2089,8 | 2087,47 |
-<!-- /tableau -->
 
-Source :MAE, retraité CHORUS
+- **Source** : MAE, retraité CHORUS
+<!-- /tableau -->

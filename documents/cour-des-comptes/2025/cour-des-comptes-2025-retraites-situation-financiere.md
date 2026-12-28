@@ -26,7 +26,6 @@ errata: []
 ##### Février 2025
 
 <!-- p. 3 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -65,7 +64,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 III - AGIR SUR LES CONDITIONS D’INDEXATION DES PENSIONS DE RETRAITE ........................... 77
 
@@ -76,7 +74,6 @@ LISTE DES ABRÉVIATIONS ET DÉFINITIONS ........................................
 ANNEXES ............................................................................................................................................................ 83
 
 <!-- p. 5 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -98,7 +95,6 @@ Par une lettre datée du 20 janvier 2025, le Premier ministre a confié à la Co
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le rapport comprend, conformément à la commande, plusieurs axes d’analyse, portant sur
 
@@ -113,7 +109,6 @@ Il a ensuite été examiné et approuvé le 18 février 2025 par le comité du r
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 7 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -139,7 +134,6 @@ Le système de retraites français se caractérise par une importante complexit�
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Bien qu’ils ne soient pas étanches financièrement, six groupes de régimes ont été identifiés par la Cour, car ils ont des modalités d’organisation et des situations financières spécifiques. Le régime général et le régime des salariés agricoles représentent 42 % du montant total des pensions ; ils sont, globalement, dans une situation financière précaire et constituent l’enjeu principal de l’équilibre financier du système. Bien que le déficit de ces régimes et du fonds de solidarité vieillesse (FSV) soit faible en 2023 (0,2 Md€), il s’accroît dès 2024. La caisse de retraite des fonctionnaires territoriaux et des hôpitaux représente 7 % du total des pensions. Elle se trouve dans une situation critique du fait d’une dégradation rapide de son rapport cotisants/retraités. Son déficit atteint 2,5 Md€ en 2023.
 
@@ -156,7 +150,6 @@ Ainsi, la Cour considère que la comparaison des taux pour calculer une éventue
 [^2]: 2 Il s’agit par exemple des plans épargne retraite ou de la retraite additionnelle de la fonction publique. La présente communication couvre les régimes obligatoires de base et complémentaires.
 
 <!-- p. 9 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -180,7 +173,6 @@ Les résultats de ces projections ne sont pas similaires selon les régimes. Le 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les régimes dans une situation positive en 2023 devraient le rester, notamment ceux des non-salariés. Les régimes complémentaires devraient conserver un solde légèrement positif jusqu’en 2037, avant une nouvelle amélioration pour atteindre 2 à 3 Md€ d’excédent en 2045. Enfin, la contribution de l’État pour équilibrer le régime de ses fonctionnaires devrait rester stable, autour de 50 Md€ en euros 2024. En effet, le nombre de fonctionnaires retraités atteindrait un pic en 2028 puis diminuerait, tout comme le montant de la pension moyenne, en raison de la maîtrise des effectifs et des salaires des fonctionnaires. Les dépenses de ce régime seraient donc amenées à baisser, tout comme celles des régimes spéciaux.
 
@@ -203,7 +195,6 @@ La solidarité intergénérationnelle d’un système par répartition exige d�
 La Cour présente une revue des principaux leviers à la disposition des pouvoirs publics et analyse leurs effets sur l’équilibre financier du système de retraites. À ce titre, elle a choisi d’examiner quatre leviers dont l’impact budgétaire sur le système est direct : âge d’ouverture
 
 <!-- p. 11 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -233,7 +224,6 @@ Les actifs et leurs employeurs s’acquittent de cotisations sociales qui financ
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le montant des ressources annuelles supplémentaires issues d’une augmentation d’un point du taux de cotisations serait compris entre 4,8 et 7,6 Md€ – selon que la mesure serait appliquée sur la part patronale ou sur la part salariale des cotisations et selon qu’elle serait appliquée aux salaires sous le plafond annuel de la sécurité sociale ou à ceux qui le dépassent.
 
@@ -254,7 +244,6 @@ Le pilotage à long terme du système de retraites suppose, en tout état de cau
 Conformément à la lettre de mission du Premier ministre, les effets des différents leviers sur la compétitivité de l’économie française et sur l’emploi seront expertisés dans un prochain rapport de la Cour des comptes.
 
 <!-- p. 13 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -276,7 +265,6 @@ L’organisation du système de retraites est complexe. Les droits acquis pendan
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - la caisse de retraite des fonctionnaires des collectivités locales (CNRACL), dont relèvent les agents des collectivités territoriales et ceux de la fonction publique hospitalière, applique aussi des règles particulières pour l’âge d’ouverture des droits de certains des agents qui en dépendent (sapeurs-pompiers, égoutiers, aides-soignants, sages-femmes, etc.) ;
 
@@ -291,7 +279,6 @@ Toutes ces réformes ont permis d’obtenir, en 2023, une situation financière 
 [^5]: 5 Cour des comptes, Les enjeux structurels pour la France. Continuer à adapter le système de retraite pour résorber les déficits et renforcer l’équité, octobre 2021. 6 Des réformes sont intervenues en 1993 (passage de 10 à 25 pour le nombre des meilleures années prises en compte pour le salaire de référence, indexation des pensions sur l’inflation et non plus sur l’évolution du salaire moyen, allongement de la durée d’assurance pour obtenir le taux plein), en 2003 (alignement de la durée d’assurance des fonctionnaires sur celle du régime général, poursuite de son allongement, mise en place d’un système de décote/surcote, création de dispositifs de départs anticipés pour carrières longues), en 2008 (extension des dispositions de 2003 à d’autres régimes spéciaux), en 2010 (recul de deux ans des âges légaux de départ en retraite), en 2014 (hausse de la durée d’assurance, création d’un dispositif de départ anticipé au titre de la pénibilité du travail au régime général) et en 2023 (recul de deux ans de l’âge légal d’ouverture des droits, accélération de la hausse de la durée d’assurance requise). 7 Droits ouverts sans cotisations associées, grâce à des dispositifs de solidarité. Cela concerne les congés maladie, maternité et parentaux, les périodes de chômage, invalidité et inaptitude, etc.
 
 <!-- p. 15 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -302,7 +289,6 @@ Il n’entre pas dans le champ du présent rapport, tel que défini par la lettr
 La Cour a analysé en 2023, c’est-à-dire avant la dernière réforme, la situation financière du système de retraites obligatoires dans son ensemble et pour six groupes de régimes identifiés (chapitre I). À partir d’un cadrage macro-économique actualisé par la direction générale du Trésor et en s’appuyant sur les outils de projection et sur l’expertise du secrétariat général du conseil d’orientation des retraites (COR), elle a analysé l’équilibre du système et de ses composantes, et l’impact financier de la réforme des retraites d’avril 2023 à l’horizon 2045 (chapitre II). Enfin, à l’aide des outils de simulation de la caisse nationale d’assurance vieillesse (Cnav), elle a décrit l’effet que pourraient avoir différents leviers paramétriques sur les soldes financiers du système (chapitre III).
 
 <!-- p. 17 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -322,7 +308,6 @@ Favorable aux pensionnés, notamment par comparaison aux autres pays d’Europe 
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Un système favorable aux retraités en comparaison internationale
 
@@ -335,7 +320,6 @@ Le système français est aussi caractérisé par un âge de départ effectif en
 [^13]: 13 Cour des comptes, La retraite des femmes et des hommes : une réduction des écarts à poursuivre, 2023. 14 Tous les régimes de base, excepté celui des professionnels libéraux, attribuent des minima de pensions sous la forme de montants forfaitaires (« minimum contributif »). Pour le régime général et les régimes alignés, le minimum contributif est de 733,03 € par mois en 2024, proratisé en cas de carrière incomplète. 15 Insee Première n° 2004, juillet 2024. 16 OCDE, Pensions at a Glance 2023 : OECD and G20 Indicators, 2023. 17 Les pays dont l’âge de départ effectif est inférieur à la France (62,6 ans) sont la Slovaquie (62,4), la Slovénie (62,3), la Tchéquie (62,2), l’Autriche (62,2) et le Luxembourg (60,7). Source : Commission européenne, 2024 Ageing Report, avril 2024 ; données 2022.
 
 <!-- p. 19 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -357,7 +341,6 @@ Les dépenses de retraite évoluent selon plusieurs facteurs : l’augmentation 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les ressources allouées au paiement des retraites se sont élevées à 396,9 Md€ en 202325, dont deux-tiers de cotisations sociales acquittées par les actifs et leurs employeurs. Ces cotisations sont constitutives des droits futurs à retraite (droits dits contributifs). Par ailleurs, certains droits à retraite sont dits non-contributifs car ils n’ont pas de travail pour contrepartie. La branche famille de la sécurité sociale finance ainsi les cotisations pour l’assurance vieillesse des parents au foyer (AVPF) et des majorations de pensions pour enfants à charge (comptabilisées dans le solde des transferts représentant 4 % des ressources du système de retraites).
 
@@ -370,7 +353,6 @@ D’autres produits (3 %) bénéficient notamment aux régimes complémentaires 
 [^22]: 22 Rapport à la commission des comptes de la sécurité sociale, fiche 2.5, octobre 2024. L’évolution de 2,8 points en 2023 liée à l’inflation recouvre un effet d’extension en année pleine de la revalorisation anticipée de 4 % intervenue au 1er juillet 2022 (2 points) et une hausse au 1er janvier 2023 (0,8 point). 23 Article 9 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat. 24 Article 18 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. L’augmentation peut s’élever jusqu’à 100 euros brut maximum par mois, mais varie en fonction de la durée de cotisation au régime général et du montant des retraites. La CSG constitue la plupart de ses ressources. 25 Comme pour les dépenses (note 18 supra), donnée calculée par la Cour des comptes à partir du rapport à la commission des comptes de la sécurité sociale, octobre 2024 (charges et produits de la branche vieillesse tous régimes et du fonds de solidarité vieillesse et compte consolidé des régimes complémentaires obligatoires). 26 Une partie de la taxe à la valeur ajoutée en contrepartie des exonérations de charges sur les bas salaires ou le forfait social en contrepartie des exemptions d’assiette pour des compléments de salaires tels que l’intéressement, la participation ou la prime de partage de la valeur. 27 Le FSV bénéficie notamment, depuis 2021, de 2,94 points de CSG sur les revenus de remplacement, de 6,67 points sur les revenus de placement et de 6,67 points sur les revenus du patrimoine. Selon la LFSS 2025, le FSV sera supprimé en 2026.
 
 <!-- p. 21 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -384,7 +366,6 @@ Depuis 2004, au sein des ressources des régimes de retraite de base, la part de
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 3 : évolution de la part de chaque ressource de l’ensemble des régimes de retraite de base, focus hors cotisations sociales (entre 2004 et 2023, en %)
 
@@ -399,7 +380,6 @@ Des mesures financières de redressement des comptes ont été décidées pour l
 [^28]: 28 Fondé sur l’article L. 161-23-1 du code de la sécurité sociale depuis 2003, le principe d’indexation était déjà appliqué à la Cnav et dans les « régimes alignés sur le régime général » depuis les années 1980. Le calcul de la revalorisation a été modifié plusieurs fois, tout comme la date de cette revalorisation. De 2003 à 2009, elle se faisait au 1er janvier, puis, de 2009 à 2013, au 1er avril. La loi du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites l’a décalée au 1er octobre. La LFSS pour 2018 l’a ramenée au 1er janvier. 29 Le taux de cotisation sur le salaire plafonné du régime général (part salarié + part employeur) a été relevé de 15,15 % en 2012, 15,25 % en 2014, à 15,35 % en 2015 et à 15,45 % en 2016 ; le taux de cotisation sur le salaire déplafonné a été porté de 1,7 % en 2004 à 2 % en 2014 puis 2,3 % en 2018 ; en 2020, les cotisations Agirc-Arrco ont été relevées en 2020 de 7,75 % à 7,87 % (tranche 1 jusqu’à 1 plafond annuel de la sécurité sociale - Pass) et de 20,25 % à 21,59 % (tranche 2 de 1 à 3 Pass) ; le taux de la retenue pour pension sur le traitement indiciaire brut des fonctionnaires a été augmenté progressivement de 8,39 % en 2012 à 11,10 % en 2020. 30 En 2019, la revalorisation des pensions a été fixée à 0,3 % par dérogation au taux prévu et, en 2020, la revalorisation a été différenciée selon le niveau de prestation : 0,3 % pour les pensions supérieures à 2 000 € et 1 % pour les pensions inférieures à 2 000 €.
 
 <!-- p. 23 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -419,7 +399,6 @@ De 2011 à 2023, sous l’effet d’une dynamique des recettes (+ 3,1 % par an) 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 5 : évolution des produits et des charges bruts du système de retraites obligatoires (en part de PIB) et solde (en Md€)
 
@@ -430,7 +409,6 @@ En 2023, le solde du système des retraites obligatoires était excédentaire de
 L’amélioration du résultat en 2023 est toutefois à relativiser. Le retour à un quasi-équilibre financier des régimes de base tient en grande partie aux effets ponctuels du choc de l’inflation. Les effets de l’inflation se répercutent rapidement sur les recettes qui reposent en majorité sur les salaires mais plus lentement sur les dépenses qui sont indexées avec un an de décalage, sauf revalorisation anticipée par exception. Ce décalage a amélioré transitoirement le solde 2023 de 4 Md€.
 
 <!-- p. 25 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -450,7 +428,6 @@ Les régimes complémentaires se trouvent dans une situation excédentaire, en p
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au titre de ses missions de reprise des dettes des régimes de la sécurité sociale, la caisse d’amortissement de la dette sociale (Cades) assume le remboursement des déficits accumulés par le régime général (Cnav), la Mutualité sociale agricole (MSA), le FSV et, à titre exceptionnel, de la CNRACL. À fin 2023, la part de la dette relevant des régimes de retraite au sein du total de la dette de la Cades peut être estimée à 38 Md€40 sur un total de dette restant à amortir fin 2023 de 145 Md€ et a représenté une charge de remboursement de 5,5 Md€ en 2023, dont 0,7 Md€ de charge d’intérêts. En outre, le cumul des déficits de la Cnav non repris par la Cades et refinancés à court terme par l’Acoss s’élevait fin 2023 à 2,4 Md€.
 
@@ -461,12 +438,11 @@ Note : les réserves ne sont pas transférables entre régimes. Elles sont expri
 [^40]: 40 Ces montants relèvent de déficits antérieurs à 2020.
 
 <!-- p. 27 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
 <!-- tableau id=p027-t078 pages=27 -->
-27
+- **Titre** : 27
 
 |  |
 | --- |
@@ -487,7 +463,6 @@ Pour leurs retraites de base, les pensionnés relèvent en majorité du régime 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 8 : répartition des dépenses de prestations de retraite par catégorie de régimes en 2023 (376,8 Md€)
 
@@ -502,7 +477,6 @@ Au sein des régimes de retraite obligatoires (champ couvert par la présente co
 [^43]: 43 Une quinzaine de régimes spéciaux couvrant à la fois la retraite de base et la retraite complémentaire ont été maintenus par l’article L. 711-1 du code de la sécurité sociale. 44 Fin 2022, un quart des retraités recevaient une pension d’au moins deux régimes de base.
 
 <!-- p. 29 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -524,7 +498,6 @@ Source : Cour des comptes à partir des données des LFSS et des rapports à la 
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Un équilibre financier précaire pour le régime général, le régime des salariés agricoles et le fonds de solidarité vieillesse
 
@@ -537,7 +510,6 @@ L’analyse financière de cette catégorie de régimes inclut les charges et re
 [^48]: 48 Article 1 de la loi n°2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023. 49 Données du rapport du conseil d’orientation des retraites de juin 2024 (démographie) et de la Drees (pension moyenne) in Les retraités et les retraites, 2024. 50 Le FSV a pour mission de financer, au moyen de recettes qui lui sont affectées (CSG), divers avantages vieillesse à caractère non contributif relevant de la solidarité nationale et servis par les régimes de vieillesse de la sécurité sociale.
 
 <!-- p. 31 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -555,7 +527,6 @@ Les régimes de base des non-salariés se caractérisent par des situations dém
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 3 : charges et produits des régimes de retraite de base des non-salariés en 2023 (en Md€)
 
@@ -570,7 +541,6 @@ Le régime des fonctionnaires civils et militaires de l’État couvre les fonct
 [^51]: 51 Les fonctionnaires des trois versants de la fonction publique sont par ailleurs affiliés au régime additionnel de la fonction publique (Rafp), régime obligatoire par points dont les cotisations sont calculées sur une partie des éléments de rémunération non pris en compte dans la pension de base, comme les primes et indemnités. Les agents contractuels de l’État sont affiliés au régime général pour le régime de base et à l’Ircantec ou à l’Agirc-Arrco pour le régime complémentaire, selon leur situation.
 
 <!-- p. 33 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -594,7 +564,6 @@ La prévision et l’exécution du CAS Pensions sont présentées en loi de fina
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les deux comptabilités obéissent à des règles différentes mais justifiées et stables dans le temps. Elles conduisent à présenter des montants différents de contribution de l’État qui ne peuvent être rapprochés, ce qui nuit à la lisibilité financière du régime.
 
@@ -609,7 +578,6 @@ Le taux des cotisations salariales des fonctionnaires est unique et très proche
 [^54]: 54 Article 21 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 55 Le taux est de 11,10 % depuis 2020. Il est inférieur de 0,21 point au taux de cotisations salariales sous le plafond annuel de la sécurité sociale des régimes de droit commun du fait de la non-répercussion des hausses de taux de cotisation salariale du régime complémentaire Agirc-Arrco de 2013, 2015 et 2017. 56 En moyenne de 3,05 points par an pour les fonctionnaires civils et 3,26 points pour les militaires. 57 Décret n° 2025-61 du 22 janvier 2025. Il était auparavant de 74,28 %.
 
 <!-- p. 35 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -631,7 +599,6 @@ Par ailleurs, compte tenu du vieillissement de la population et de la maîtrise 
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 11 : ratios démographiques du régime des fonctionnaires civils et militaires de l’État et du régime général
 
@@ -646,7 +613,6 @@ Au total, les taux de cotisation employeurs sont difficilement comparables, tant
 [^66]: 66 Source : service des retraites de l’État. 67 Cela concerne notamment certains agents de la police nationale, de l’administration pénitentiaire et des douanes. Les militaires ne sont pas soumis à une condition d’âge mais à une obligation de durée de services effectifs. 68 Source : Jaune pensions, annexé au projet de loi de finances pour 2025. 69 Conseil d’orientation des retraites, Rapport annuel, partie 2, chapitre 2, La comparaison d’effort contributif entre régimes, juin 2023.
 
 <!-- p. 37 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -670,7 +636,6 @@ La contribution de l’État mêle à la fois une cotisation similaire à celle 
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’identification de ces limites avait conduit la Cour à recommander en 201671, d’une part, de créer une caisse de retraite des fonctionnaires civils et militaires de l’État afin notamment d’améliorer la transparence financière du régime et, d’autre part, de mieux identifier les dépenses non-contributives et de leur affecter des financements spécifiques.
 
@@ -691,7 +656,6 @@ Source : commission des comptes de la sécurité sociale, traitement Cour des co
 [^71]: 71 Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016. 72 Les régimes considérés sont ceux qui ont versé plus de 100 000 € de pensions en 2023 : Assemblée nationale, Banque de France, CANSSM, Cavimac, Cnieg, Comédie Française, CRPCEN, CRRFOM, Énim, FSPOEIE, Opéra de Paris, RATP, Risp, Saspa, Seita, Sénat et SNCF. 73 Ce montant était de 7,8 Md€ en 2019.
 
 <!-- p. 39 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -721,7 +685,6 @@ Cette évolution tient principalement à la dégradation rapide du ratio entre l
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 (0,7 Md€)76. Enfin, la CNRACL couvre, par ses seules cotisations, les droits non contributifs liés à des dispositifs de solidarité, comme les majorations pour enfants (0,8 Md€, soit 3 % des prestations, une part identique à celle du régime général) alors que le régime général bénéfice à ce titre d’un transfert de la caisse nationale des allocations familiales (4,9 Md€).
 
@@ -738,7 +701,6 @@ Parmi les régimes de retraite complémentaires, l’Agirc-Arrco, qui couvre les
 [^76]: 76 La compensation démographique est, de fait, aussi un des facteurs de constitution des déficits cumulés de la CNRACL, la caisse ayant contribué d’une centaine de milliards d’euros depuis 1974 (en euros constants 2023) à la compensation, notamment à la compensation spécifique entre les régimes spéciaux qui a été supprimée en 2012. 77 Inspections générales de l’administration, des affaires sociales et des finances, Situation financière de la caisse nationale de retraite des agents des collectivités locales, 2024. 78 Décret n° 2025-86 du 30 janvier 2025 relatif au taux de cotisations vieillesse des employeurs des agents affiliés à la caisse nationale de retraites des agents des collectivités locales. Prévue dans le texte initial du PLFSS 2025 en trois ans, cette hausse est répartie sur quatre exercices.
 
 <!-- p. 41 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 EN 2023, UNE SITUATION FINANCIÈRE LÉGÈREMENT EXCÉDENTAIRE MAIS HÉTÉROGÈNE SELON LES RÉGIMES
 
@@ -760,7 +722,6 @@ Depuis 1993, les partenaires sociaux, qui gèrent l’Agirc-Arrco, ont décidé 
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Outre ces réformes, les régimes complémentaires ont aussi bénéficié des réformes paramétriques des régimes de base ainsi que des produits financiers de leurs réserves financières qui au total leur ont permis de dégager un excédent croissant atteignant 9,9 Md€ en 2023. Pour l’Agirc-Arrco, l’excédent de 6 Md€ en 2023 a pu être réalisé malgré un ratio démographique qui se dégrade de 1,64 cotisant par retraité en 2017 à 1,59 en 2023, tendance appelée à se poursuivre81.
 
@@ -769,7 +730,6 @@ Après un excédent en 2023 permis par une succession de réformes qui ont notam
 [^81]: 81 Conseil d’orientation des retraites, Rapport annuel, juin 2024.
 
 <!-- p. 43 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -789,7 +749,6 @@ Afin de construire sa projection, la Cour a réduit à deux le nombre d’hypoth
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### I - Des projections globalement dégradées dès 2024, un besoin de financement durable du système de retraites
 
@@ -810,16 +769,13 @@ Selon la projection, les dépenses du système de retraites seraient de 414,5 Md
 Les ressources progresseraient aussi mais moins rapidement, de 0,7 % à 0,8 % par an sur la période ; après 407,9 Md€ en 2025, elles atteindraient environ 450 Md€ en 2035 et 470 à 480 Md€ en 2045 selon le scénario de productivité.
 
 <!-- p. 45 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
 45
 
-###### Tableau n° 1 : dépenses, ressources et solde de l’ensemble du système de retraites obligatoires (en Md€ 2024)
-
 <!-- tableau id=p045-t151 pages=45 -->
-Tableau n° 1 : dépenses, ressources et solde de l’ensemble du système de retraites obligatoires (en Md€ 2024)
+- **Titre** : Tableau n° 1 : dépenses, ressources et solde de l’ensemble du système de retraites obligatoires (en Md€ 2024)
 
 |  | 2025 | 2035 | 2045 |
 | --- | --- | --- | --- |
@@ -831,9 +787,9 @@ Tableau n° 1 : dépenses, ressources et solde de l’ensemble du système de re
 | Dépenses | 414,5 | 463,9 | 505,5 |
 | Ressources | 407,9 | 450 | 480,9 |
 | Solde | - 6,6 | - 14 | - 24,6 |
-<!-- /tableau -->
 
-Note : solde hors produits et charges financières, hors dotations et reprises sur provisions. Source : Cour des comptes, projections actualisées par le secrétariat général du COR
+- **Note** : solde hors produits et charges financières, hors dotations et reprises sur provisions. Source : Cour des comptes, projections actualisées par le secrétariat général du COR
+<!-- /tableau -->
 
 Le déficit du système de retraites serait de 6,6 Md€ en 2025 (le système de retraites était excédentaire de 3,8 Md€ en 2023 sur le champ retenu par le COR). Le déficit annuel serait de 14 à 15 Md€ en 2035, puis de 25 à 32 Md€ en 2045 selon l’hypothèse de productivité.
 
@@ -847,7 +803,6 @@ La réduction de la part des ressources du système de retraites dans le PIB est
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 13 : contribution de l’État au régime de ses fonctionnaires civils et militaires et aux régimes spéciaux (en Md€ 2024)
 
@@ -862,7 +817,6 @@ En conséquence, le déficit du système de retraites, exprimé en part de PIB, 
 [^86]: 86 Le taux moyen de cotisation au système de retraites diminue sous l’effet de la baisse de la part de l’assiette des cotisations de la CNRACL dans l’assiette totale et du fait que le taux de cotisation à la CNRACL est plus élevé que la moyenne.
 
 <!-- p. 47 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -874,7 +828,6 @@ Ces perspectives globalement défavorables s’inscrivent dans un contexte de po
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 15 : rapport entre le nombre de cotisants et le nombre de retraités de droit direct (tous régimes)
 
@@ -893,16 +846,13 @@ Les financements de l’État vers le régime de ses fonctionnaires civils et mi
 [^87]: 87 Augmentation du nombre des actifs avec le plein effet de la réforme de 2010, réduction du taux de chômage, augmentation du recours à l’apprentissage. 88 L’analyse en part de PIB nuance ce constat. Un chômage plus bas se traduirait par davantage d’emplois, ce qui accélèrerait la croissance économique et le PIB serait plus élevé. La part des dépenses de retraite dans le PIB serait alors plus faible, de l’ordre de 0,3 point en 2045.
 
 <!-- p. 49 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
 49
 
-###### Tableau n° 2 : solde des régimes non équilibrés par l’État avec un taux de chômage de 5 % (en Md€ 2024)
-
 <!-- tableau id=p049-t151 pages=49 -->
-Tableau n° 2 : solde des régimes non équilibrés par l’État avec un taux de chômage de 5 % (en Md€ 2024)
+- **Titre** : Tableau n° 2 : solde des régimes non équilibrés par l’État avec un taux de chômage de 5 % (en Md€ 2024)
 
 |  | 2025 | 2035 | 2045 |
 | --- | --- | --- | --- |
@@ -912,16 +862,16 @@ Tableau n° 2 : solde des régimes non équilibrés par l’État avec un taux d
 | Scénario de gains de productivité de 1 % par an |  |  |  |
 | Solde | - 6,6 | - 11,4 | - 20,1 |
 | Écart au scénario de taux de chômage à 7 % | 0 | \+ 2,5 | \+ 4,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, projections actualisées par le secrétariat général du COR
+- **Source** : Cour des comptes, projections actualisées par le secrétariat général du COR
+<!-- /tableau -->
 
 #### B - Des perspectives différenciées selon les régimes
 
 Les différences de financement et de pilotage – en particulier, les régimes complémentaires gérés par les partenaires sociaux – justifient d’examiner séparément les différentes catégories de régimes de retraite. La situation financière de ceux qui sont déjà actuellement en situation défavorable (cf. supra, chapitre I), soit le régime général et la CNRACL, continuerait de se dégrader, alors que les régimes de base des non-salariés et les régimes complémentaires seraient en excédent. Pour les régimes financés par l’État (régime des fonctionnaires civils et militaires de l’État et régimes spéciaux), les contributions de l’État diminueraient chaque année89.
 
 <!-- tableau id=p049-t480 pages=49 -->
-Tableau n° 3 : situation financière des régimes et contribution de l’État (en Md€ 2024)
+- **Titre** : Tableau n° 3 : situation financière des régimes et contribution de l’État (en Md€ 2024)
 
 |  | 2025 | 2035 | 2035 | 2045 | 2045 |
 | --- | --- | --- | --- | --- | --- |
@@ -934,15 +884,14 @@ Tableau n° 3 : situation financière des régimes et contribution de l’État 
 | ›› Contributions de l’État |  |  |  |  |  |
 | › Régime des fonctionnaires civils et militaires de l’État | 49,4 | 52,1 | 52,4 | 47,9 | 49,6 |
 | › Régimes spéciaux | 7,6 | 7,6 | 7,6 | 7,7 | 7,8 |
-<!-- /tableau -->
 
-Note : solde hors produits et charges financières, hors dotations et reprises sur provisions. Source : Cour des comptes, projections actualisées par le secrétariat général du COR
+- **Note** : solde hors produits et charges financières, hors dotations et reprises sur provisions. Source : Cour des comptes, projections actualisées par le secrétariat général du COR
+<!-- /tableau -->
 
 [^89]: 89 Pour rappel (cf. chapitre I), cette contribution couvre les cotisations employeurs de l’État au régime des pensions civiles et militaires de l’État, le financement de certaines dépenses de solidarité et une éventuelle contribution à l’équilibre de ce régime. Pour les régimes spéciaux, elle constitue seulement une contribution d’équilibre.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 1 - Le régime général
 
@@ -957,7 +906,6 @@ Note : solde hors produits et charges financières, hors dotations et reprises s
 La caisse de retraite des fonctionnaires territoriaux et hospitaliers (CNRACL) resterait déficitaire sur toute la période de projection. La hausse du taux de cotisation des employeurs, de 12 points au total, entre 2025 et 2028, permettrait d’augmenter les ressources du régime de 6,6 Md€ en 2028. Le déficit serait alors ramené à 0,4 Md€, mais celui-ci repartirait ensuite à la hausse pour atteindre 5 Md€ en 2035 puis 6 à 7 Md€ en 2045. Au total, entre 2025 et 2045 les dépenses de retraite augmenteraient plus vite que les ressources (respectivement + 1,5 à 1,6 % et + 1,1 à 1,2 % par an en moyenne).
 
 <!-- p. 51 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -977,7 +925,6 @@ Les régimes de base des non-salariés (exploitants agricoles90, professionnels 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 18 : solde des régimes de base des non-salariés (en Md€ 2024)
 
@@ -990,7 +937,6 @@ Le nombre de retraités92 de la fonction publique de l’État atteindrait un pi
 [^92]: 92 Retraités de droit direct, donc hors bénéficiaires de pensions de réversion.
 
 <!-- p. 53 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -1008,7 +954,6 @@ Compte tenu de la fermeture des principaux régimes spéciaux, leurs dépenses d
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 20 : dépenses des régimes spéciaux et contribution de l’État (en Md€ 2024)
 
@@ -1023,7 +968,6 @@ Les excédents, hors produits financiers des réserves, diminueraient dans le sc
 [^95]: 95 Pour les années 2024 à 2026, la valeur de service du point, qui détermine la revalorisation des pensions du régime, évolue comme les prix minorés de 0,4 % et la valeur d’achat du point comme le salaire moyen dans le secteur privé. De 2027 à 2038, il est retenu ce que prévoit l’annexe de l’ANI : la valeur de service du point évolue comme le salaire moyen minoré de 1,16 % et la valeur d’achat du point comme le salaire moyen. Au-delà, soit après la période couverte par l’ANI, il est supposé conventionnellement que les valeurs de service et d’achat du point évoluent de concert (ce qui stabilise le rendement du régime), comme le salaire moyen minoré de 1,16 %.
 
 <!-- p. 55 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -1045,7 +989,6 @@ Compte tenu d’une dette à fin 2023 non reprise par la caisse d’amortissemen
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 22 : dette du régime général (en Md€ 2024)
 
@@ -1060,7 +1003,6 @@ Source : Cour des comptes, projections actualisées par le secrétariat généra
 [^97]: 97 Les déficits des années 2020 à 2023, soit 7,1 Md€ cumulés, ne font pas l’objet d’une reprise par la Cades et sont financés par des emprunts à moins d’un an, effectués par l’Acoss.
 
 <!-- p. 57 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -1080,7 +1022,6 @@ La Cour a examiné les différents effets des dernières réformes de retraite, 
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Un départ à la retraite plus tardif mais une durée de vie à la retraite qui ne devrait pas diminuer à terme
 
@@ -1093,7 +1034,6 @@ L’âge effectif de départ à la retraite augmenterait dans la projection et p
 [^98]: 98 Défini ici comme l’âge moyen de départ pour une génération qui aurait, à chaque âge (entre 50 et 70 ans), la même proportion de retraités que celle observée au cours de l’année considérée. Son évolution ne dépend pas des effets des différences de taille entre les générations qui se succèdent et du calendrier de montée en charge des réformes, contrairement à celle de l’âge moyen de départ à la retraite (moyenne des âges de départ à la retraite des nouveaux retraités de l’année). 99 La baisse avant 2010 est liée au dispositif des départs anticipés pour carrière longue, instauré par la réforme des retraites de 2003. 100 Elle passe de 162 trimestres pour la génération née en 1950, en retraite à partir de 2010 (à 60 ans), à 172 trimestres pour les générations nées en 1965 et après, qui partiront à la retraite à partir de 2028.
 
 <!-- p. 59 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -1111,7 +1051,6 @@ Source : secrétariat général du COR, par rapport au scénario de référence 
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - Une durée moyenne passée à la retraite qui diminuerait jusqu’aux générations nées à la fin des années 1960, avant de réaugmenter
 
@@ -1128,7 +1067,6 @@ Les évolutions de la durée moyenne de retraite dépendent des hypothèses de m
 [^101]: 101 Les personnes de cette génération sont parties à la retraite au début des années 2000, il y a 25 ans environ. 102 Espérance de vie par génération et non par année comme présentée dans les hypothèses démographiques. 103 Selon le scénario d’espérance de vie basse de l’Insee.
 
 <!-- p. 61 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -1144,7 +1082,6 @@ La pension nette moyenne des retraités progresserait de 0,2 à 0,3 % par an ent
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 28 : pension nette moyenne et revenu net d’activité moyen par mois (en € 2024)
 
@@ -1157,7 +1094,6 @@ Entre 2005 et 2015, le ratio a augmenté avec le renouvellement de la population
 [^104]: 104 Le taux de remplacement rapporte le montant de la première pension du retraité à son dernier revenu d’activité. 105 Pour les salariés du secteur privé, indexation des droits à la retraite sur les prix pour le régime de base et baisse du rendement du régime complémentaire Agirc Arrco ; pour les fonctionnaires, hausse de la part des primes, qui n’ouvrent pas de droits, dans le revenu total et gel de la valeur du point d’indice. Pour tous, la hausse de la durée d’assurance requise pour bénéficier d’une retraite à taux plein abaisse le taux de remplacement des personnes ayant eu des carrières incomplètes. 106 Décalage des dates de revalorisation de 2014 à 2018 et sous-indexation en 2019 et 2020 pour les pensions de base ; gel de la valeur du point de 2013 à 2018, puis sous revalorisation en 2019 et 2020 à l’Agirc-Arrco.
 
 <!-- p. 63 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -1173,7 +1109,6 @@ Le niveau de vie107 moyen des retraités a fortement progressé depuis 1970 et e
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 30 : niveau de vie moyen des retraités rapporté à celui de l’ensemble de la population
 
@@ -1190,7 +1125,6 @@ La Cnav a estimé, à partir de son modèle de micro-simulation Prisme, les effe
 La réduction du nombre de retraités consécutive à la réforme se traduit par des économies de prestations. Dans le même temps, la revalorisation des petites pensions et les droits à la retraite supplémentaires liés aux prolongations d’activité augmentent la pension moyenne des retraités par rapport à la situation qui aurait prévalu en l’absence de réforme. En
 
 <!-- p. 65 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -1216,32 +1150,28 @@ Pour apprécier l’impact de la réforme de 2023 sur les finances publiques, il
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le recul de l’âge de départ à la retraite permis par la réforme devrait augmenter le taux d’emploi des personnes âgées de 60 à 64 ans110. De ce fait, la croissance de l’économie s’accélérerait et l’État bénéficierait de recettes supplémentaires. Cependant, le recul de l’âge de départ augmente aussi le nombre de personnes en congé maladie, au chômage, ou inactives, ce qui atténue les effets positifs attendus.
 
 Plusieurs travaux ont entrepris de chiffrer les impacts de la réforme de 2023. Leurs résultats sont résumés dans le tableau ci-après. Les effets macroéconomiques génériques du recul de l’âge d’ouverture des droits111 ont été projetés en recourant aux modèles Mesange112 et e-mod.fr113. Les résultats ont été exprimés en points de PIB 2033114 par écart au scénario sans réforme. D’autres travaux115 proposent un chiffrage fondé sur les évaluations micro-économétriques des effets de la réforme de 2010116. Leurs résultats sont exprimés en points de PIB (tableau n °4) et en euros constants (valeur 2024)117 à horizon 2030 (tableau n °5).
 
-###### Tableau n° 4 : comparaison des simulations de l’impact sur les finances publiques de la réforme de 2023 (en points de PIB)
-
 <!-- tableau id=p066-t335 pages=66 -->
-Tableau n° 4 : comparaison des simulations de l’impact sur les finances publiques de la réforme de 2023 (en points de PIB)
+- **Titre** : Tableau n° 4 : comparaison des simulations de l’impact sur les finances publiques de la réforme de 2023 (en points de PIB)
 
 | Année de prise en compte | Mesange (macro) › 2033 | e-mod.fr (macro) › 2033 | DG Trésor, modèle comptable (micro) › 2030 | Rexecode (micro) › 2030 |
 | --- | --- | --- | --- | --- |
 | Produit intérieur brut | \+ 0,3 | -0,1 | \+ 1,1 | \+ 1,1 |
 | Solde du système de retraites | \+ 0,4 |  | \+ 0,4 | \+ 0,4 |
 | Solde de l’ensemble des administrations publiques (y compris solde du système de retraites) | \+ 0,4 | \+ 0,1 | \+ 0,9 | \+ 0,6 |
-<!-- /tableau -->
 
-Note : Les estimations réalisées à partir de Mesange sous estiment les effets positifs de la réforme à court et moyen terme (cf. infra) Source : Cour des comptes à partir des données de la direction générale du Trésor, de l’OFCE et de Rexecode
+- **Note** : Les estimations réalisées à partir de Mesange sous estiment les effets positifs de la réforme à court et moyen terme (cf. infra) Source : Cour des comptes à partir des données de la direction générale du Trésor, de l’OFCE et de Rexecode
+<!-- /tableau -->
 
 L’ensemble de ces travaux converge sur un impact positif sur le solde de l’ensemble des administrations publiques. Les modèles micro-économiques, fondés sur l’observation des impacts de la réforme de 2010, montrent même une amélioration du solde des administrations publiques qui amplifie les effets de la réforme sur le seul système de retraites.
 
 [^110]: 110 Il est de 40 % en 2023 pour les 60-64 ans, contre 77 % pour les 55-59 ans selon une étude de la Dares et de l’Insee, La situation des seniors sur le marché du travail en 2023, Insee références, août 2024. 111 Ces travaux, réalisés en 2021 et en 2022, ont simulé l’impact d’un recul de deux ans de l’âge d’ouverture des droits. Ils sont antérieurs à la réforme de 2023 et n’ont pas pris en compte ses dispositions précises. 112 Direction générale du Trésor, Effets d’une mesure d’âge sur le solde des administrations publiques, janvier 2022. 113 OFCE, Les effets macroéconomiques de leviers possibles de redressement des comptes sociaux. 10 variantes à partir du modèle e-mod.fr de l’OFCE, Octobre 2021. 114 Les effets macroéconomiques comparés sont mesurés 10 ans après le début de montée en charge de la réforme, soit jusqu’en 2033 pour la réforme des retraites de 2023. 115 Rapport sur les objectifs et les effets du projet de réforme des retraites, janvier 2023, p. 93, présenté par le Gouvernement comme étude d’impact de la réforme ; Rexecode, « Réforme des retraites : une résorption partielle du déficit après 2030 », Repères #05, avril 2023. 116 La réforme de 2010, qui a augmenté de deux ans l’âge d’ouverture des droits à raison de quatre puis cinq mois par an entre les générations 1951 et 1955. 117 Les résultats des études de la direction générale du Trésor et de Rexecode étaient exprimés en euros courants 2030. Ils ont été retraités par la Cour des comptes pour être exprimés en euros constants (valeur 2024).
 
 <!-- p. 67 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE NETTE DÉGRADATION DE LA SITUATION FINANCIÈRE À L’HORIZON 2045, MALGRÉ LES RÉFORMES SUCCESSIVES
 
@@ -1259,16 +1189,13 @@ Il est nécessaire, en outre, d’évaluer l’impact de la réforme sur les aut
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, une part importante de l’impact sur les finances publiques est liée à la hausse des recettes induite par l’augmentation de l’activité. La direction générale du Trésor et Rexecode ont supposé que la croissance du PIB associée à la réforme (estimée à 1,1 %) serait proportionnelle à l’emploi additionnel124, ce qui est conforme aux observations sur longue période. Elles en ont déduit l’impact de la réforme sur les finances publiques. En retenant une telle hypothèse, la hausse des recettes publiques en 2030, hors cotisations pour le système de retraites, est estimée à 10,9 Md€ par Rexecode.
 
 La réforme de 2023 devrait ainsi améliorer la situation financière de l’ensemble des administrations publiques, hors système de retraites, de 14,5 Md€ selon la direction générale du Trésor et de 8,2 Md€ selon Rexecode. Le gain total pour le système de retraites et les autres administrations publiques en 2030 est donc estimé à 24,2 Md€ par la direction générale du Trésor et à 20 Md€ par Rexecode.
 
-###### Tableau n° 5 : estimation de l’impact sur les finances publiques de la réforme de 2023 comparée entre la direction générale du Trésor et Rexecode (en 2030 en Md€ constants, valeur 2024)
-
 <!-- tableau id=p068-t349 pages=68 -->
-Tableau n° 5 : estimation de l’impact sur les finances publiques de la réforme de 2023 comparée entre la direction générale du Trésor et Rexecode (en 2030 en Md€ constants, valeur 2024)
+- **Titre** : Tableau n° 5 : estimation de l’impact sur les finances publiques de la réforme de 2023 comparée entre la direction générale du Trésor et Rexecode (en 2030 en Md€ constants, valeur 2024)
 
 |  | DG Trésor | Rexecode |
 | --- | --- | --- |
@@ -1281,14 +1208,13 @@ Tableau n° 5 : estimation de l’impact sur les finances publiques de la réfor
 | Prélèvements obligatoires (hors cotisations au système de retraites) |  | 10,9 |
 | Évolution du solde des autres administrations publiques | 14,5 | 8,2 |
 | Évolution du solde de l’ensemble des administrations publiques | 24,2 | 20 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données de la direction générale du Trésor et de Rexecode retraitées
+- **Source** : Cour des comptes, données de la direction générale du Trésor et de Rexecode retraitées
+<!-- /tableau -->
 
 [^124]: 124 Élasticité unitaire du PIB à l’emploi.
 
 <!-- p. 69 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1314,7 +1240,6 @@ Enfin, dans un système de retraites composé de plusieurs régimes ayant des mo
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les trois leviers analysés sont ceux qui permettent d’agir sur l’âge et les conditions de départ à la retraite (I), sur le montant des pensions versées (II) et sur les prélèvements opérés sur les cotisants125 (III). Les mesures qui influent sur le rapport entre le nombre de cotisants et le nombre de retraités (notamment les actions sur l’âge d’ouverture des droits ou sur la durée d’assurance requise), telles qu’elles ont été définies après la dernière réforme des retraites, ont été analysées de façon symétrique entre leur relèvement et leur abaissement. Les mesures qui permettent d’agir sur l’évolution des pensions servies aux retraités et des cotisations prélevées sur les actifs et sur les entreprises qui les emploient ont uniquement été analysées dans le sens d’une diminution des dépenses ou d’une augmentation des ressources du système de retraites.
 
@@ -1331,7 +1256,6 @@ La réforme des retraites de 2023 a prévu que l’âge d’ouverture des droits
 [^125]: 125 L’affectation au système de retraites d’autres ressources n’a pas été abordé dans les délais courts de la mission. 126 Pour des raisons de simplicité, les conséquences des mesures relatives à la décote, à la surcote ou à l’âge d’annulation de la décote, maintenu à 67 ans par la réforme de 2023, ne sont pas examinées. Il en va de même des mesures relatives aux possibilités de départ anticipé en retraite, qui constituent d’autres leviers influant sur l’âge effectif de départ à la retraite. 127 Voir annexe n° 2 pour les détails de la montée en charge et les hypothèses de projection.
 
 <!-- p. 71 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PRINCIPAUX LEVIERS DE RÉFORME SUR L’ÉQUILIBRE FINANCIER DU SYSTÈME DES RETRAITES OBLIGATOIRES ?
 
@@ -1349,16 +1273,13 @@ La montée en puissance des effets financiers est rapide mais elle ne s’amplif
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’effet macro-économique des trois scénarios, prenant en compte à la fois leurs effets sur les recettes de cotisations pour le système de retraite et pour les autres recettes publiques128 a été chiffré par la direction générale du Trésor à l’horizon 2035, terme le plus éloigné de ses analyses. Une baisse à 63 ans de l’âge d’ouverture des droits diminuerait la population active, alors qu’une augmentation à 65 ans permettrait de conserver un plus grand nombre de salariés seniors sur le marché du travail129. Le premier scénario et les deux suivants auraient donc des effets inverses sur la croissance économique et sur les recettes des administrations publiques qui en découlent.
 
 Il est ainsi possible d’estimer un impact annuel complet sur les finances publiques des trois scénarios pour l’exercice 2035, horizon de moyen terme retenu par la Cour.
 
-###### Tableau n° 6 : effet annuel d’une modification de l’âge d’ouverture des droits sur les finances publiques pour l’exercice 2035 (en Md€ constants 2024)
-
 <!-- tableau id=p072-t369 pages=72 -->
-Tableau n° 6 : effet annuel d’une modification de l’âge d’ouverture des droits sur les finances publiques pour l’exercice 2035 (en Md€ constants 2024)
+- **Titre** : Tableau n° 6 : effet annuel d’une modification de l’âge d’ouverture des droits sur les finances publiques pour l’exercice 2035 (en Md€ constants 2024)
 
 | Scénarios | AOD 63 ans génération 1964 | AOD 65 ans générations 1968 à 1972 | AOD 65 ans générations 1964 à 1968 (variante) |
 | --- | --- | --- | --- |
@@ -1371,16 +1292,15 @@ Tableau n° 6 : effet annuel d’une modification de l’âge d’ouverture des 
 | › Autres recettes publiques (C) | - 7,2 | \+ 4,7 | \+ 9,3 |
 | Effet annuel sur l’ensemble des finances publiques (A + B + C) |  | \+ 10,6 | \+ 17,7 |
 | + | - 13,0 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction générale du Trésor et de la Cnav
+- **Source** : Cour des comptes d’après les données de la direction générale du Trésor et de la Cnav
+<!-- /tableau -->
 
 Un arrêt de la progression de l’âge d’ouverture des droits à 63 ans aurait un coût complet de 13 Md€ sur les finances publiques pour l’exercice 2035. Il se composerait d’une dégradation du solde des retraites de 5,8 Md€ et d’une perte de recettes publiques, hors cotisations retraites, de 7,2 Md€.
 
 [^128]: 128 Cotisations supplémentaires pour les autres branches de la sécurité sociale, recettes d’impôts additionnelles pour l’État. 129 L’hypothèse retenue, comme pour les scénarios micro-économiques de la direction générale du Trésor et de Rexecode sur les effets macro-économiques de la réforme de 2023 dans le chapitre II, a été que les personnes encore en emploi juste avant leur départ à la retraite le resteraient.
 
 <!-- p. 73 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PRINCIPAUX LEVIERS DE RÉFORME SUR L’ÉQUILIBRE FINANCIER DU SYSTÈME DES RETRAITES OBLIGATOIRES ?
 
@@ -1406,7 +1326,6 @@ Les effets sont proches de ceux d’une modification de l’âge d’ouverture d
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 33 : moindre dépense (+) ou dépense supplémentaire (-) tous régimes pour le système de retraites en cas de modification de la durée d’assurance requise (en Md€ constants 2024)
 
@@ -1419,16 +1338,13 @@ L’analyse des effets macro-économiques de la direction générale du Trésor 
 [^132]: 132 Source : Cnav, résultats du modèle Prisme. Les 80% d’assurés à carrière longue qui repousseraient leur départ avaient une retraite à taux plein avant la mesure et devraient travailler un an de plus pour la conserver après mise en œuvre, le modèle ne prenant pas d’hypothèse sur un éventuel arbitrage pour un départ plus précoce avec réduction du montant de la pension. Il est considéré par ailleurs que la mesure s’applique dès juillet 2025 pour les assurés à carrière longue en cas de baisse de la durée d’assurance requise, 2026 en cas de hausse.
 
 <!-- p. 75 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PRINCIPAUX LEVIERS DE RÉFORME SUR L’ÉQUILIBRE FINANCIER DU SYSTÈME DES RETRAITES OBLIGATOIRES ?
 
 75
 
-###### Tableau n° 7 : effet annuel complet d’une modification de la durée d’assurance requise sur les finances publiques de l’exercice 2035 (en Md€ constants 2024)
-
 <!-- tableau id=p075-t151 pages=75 -->
-Tableau n° 7 : effet annuel complet d’une modification de la durée d’assurance requise sur les finances publiques de l’exercice 2035 (en Md€ constants 2024)
+- **Titre** : Tableau n° 7 : effet annuel complet d’une modification de la durée d’assurance requise sur les finances publiques de l’exercice 2035 (en Md€ constants 2024)
 
 | Scénarios | DAR › 168 trimestres génération 1966 | DAR 176 trimestres générations › 1969 à 1973 |
 | --- | --- | --- |
@@ -1439,9 +1355,9 @@ Tableau n° 7 : effet annuel complet d’une modification de la durée d’assur
 | Effet annuel sur le système de retraites (A + B) | - 3,9 | \+ 5,2 |
 | › Autres recettes publiques (C) | - 3,2 | \+ 4,5 |
 | Effet annuel sur l’ensemble des finances publiques (A + B + C) | - 7,1 | \+ 9,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction générale du Trésor et de la Cnav
+- **Source** : Cour des comptes d’après les données de la direction générale du Trésor et de la Cnav
+<!-- /tableau -->
 
 Une diminution d’un an de la durée d’assurance requise aurait un coût complet de 7,1 Md€ pour les finances publiques sur l’exercice 2035. Il se composerait d’une dégradation du solde des retraites de 3,9 Md€ et d’une perte de recettes publiques, hors cotisations retraites, de 3,2 Md€. Dans le cas d’un relèvement à 176 trimestres, le gain total serait de 9,7 Md€ pour l’ensemble des finances publiques en 2035. Il se composerait d’une amélioration du solde du système de retraite de 5,2 Md€ et d’un surcroît de recettes publiques, hors cotisations retraites, de 4,5 Md€.
 
@@ -1459,12 +1375,9 @@ Les taux de cotisations retraite salariales et patronales de base (hors complém
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 8 : rendement brut d’une augmentation d’un point des cotisations retraites de base au régime général en 2025
 
 <!-- tableau id=p076-t246 pages=76 -->
-Tableau n° 8 : rendement brut d’une augmentation d’un point des cotisations retraites de base au régime général en 2025
+- **Titre** : Tableau n° 8 : rendement brut d’une augmentation d’un point des cotisations retraites de base au régime général en 2025
 
 |  | Taux actuel | Taux rehaussé | Rendement |
 | --- | --- | --- | --- |
@@ -1472,9 +1385,9 @@ Tableau n° 8 : rendement brut d’une augmentation d’un point des cotisations
 | › Cotisation patronale sous plafond + 1 point | 8,55 % | 9,55 % | 4,8 Md€ |
 | › Cotisation salariale déplafonnée +1 point | 0,40 % | 1,40 % | 7,6 Md€ |
 | › Cotisation patronale déplafonnée + 1 point | 2,02 % | 3,02 % | 6,2 Md€ |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 L’écart de 1,4 Md€ entre les rendements des relèvements selon qu’ils s’appliquent aux cotisations salariales ou patronales s’explique par l’application de la réduction générale des cotisations patronales pour les bas salaires135. Le rendement décrit est donc celui pour les finances publiques, l’État compensant le coût de ces allègements à la sécurité sociale.
 
@@ -1485,7 +1398,6 @@ Une hausse des cotisations salariales constitue un choc négatif de demande car 
 [^134]: 134 À cela s’ajoutent des cotisations au régime complémentaire qui s’appliquent sur la partie des salaires supérieure au plafond de la sécurité sociale. 135 Les entreprises sont exonérées de ces cotisations en tout ou partie pour les salaires allant jusqu’à 1,6 Smic.
 
 <!-- p. 77 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PRINCIPAUX LEVIERS DE RÉFORME SUR L’ÉQUILIBRE FINANCIER DU SYSTÈME DES RETRAITES OBLIGATOIRES ?
 
@@ -1506,7 +1418,6 @@ Sur le plan macro-économique l’effet d’une sous-indexation des pensions est
 [^136]: 136 Ces deux variables ne concernent pas le même public. Le montant de pension à la liquidation concerne les nouveaux retraités, alors que l’indexation des pensions en cours de service concerne tous ceux qui ont liquidé leur pension.
 
 <!-- p. 79 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Conclusion
 
@@ -1528,7 +1439,6 @@ La contribution de l’État pour financer les retraites de la fonction publique
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 dans leurs effets financiers et dans leurs impacts sur l’âge effectif de départ à la retraite ou encore sur le niveau de vie des actifs et des retraités.
 
@@ -1537,7 +1447,6 @@ Le pilotage à long terme du système de retraites suppose, en tout état de cau
 Conformément à la lettre de mission du Premier ministre, les effets des différents leviers sur la compétitivité de l’économie française et sur l’emploi seront expertisés dans un prochain rapport de la Cour des comptes.
 
 <!-- p. 81 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations et définitions
 
@@ -1547,12 +1456,10 @@ et des familles)
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Énim .............. Établissement national des invalides de la marine ETP ................ Équivalent temps plein FPE ................ Fonction publique de l’État FPH ............... Fonction publique hospitalière FRR ............... Fonds de réserve pour les retraites (établissement qui investit les sommes qui lui sont confiées pour participer au financement du système de retraites) FPT ................ Fonction publique territoriale FSPOEIE ....... Fonds spécial des pensions des ouvriers des établissements industriels de l’État FSV ............... Fonds de solidarité vieillesse (établissement qui assure le financement des allocations du minimum vieillesse et d’autres avantages de retraites relevant de la solidarité nationale, qui doit être supprimé à compter du 1er janvier 2026) GVT .............. Glissement vieillesse technicité (effet sur la masse salariale des avancements dans la grille indiciaire et des remplacements des fonctionnaires partant en retraite par des fonctionnaires plus jeunes) Insee .............. Institut national des statistiques et des études économiques HCFP ............. Haut conseil des finances publiques (institution indépendante du Gouvernement et du Parlement, chargée de rendre des avis sur les trajectoires budgétaires) Ircantec .......... Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques PLF ................ Projet de loi de finances PLFSS ........... Projet de loi de financement de la sécurité sociale Medef ............ Mouvement des entreprises de France Md€ ............... Milliards d’euros M€ ................. Millions d’euros MSA .............. Mutualité sociale agricole (sécurité sociale des professions agricoles) OCDE ............ Organisation de coopération et de développement économiques Pass ................ Plafond annuel de la sécurité sociale (montant maximum des rémunérations ou gains pris en compte pour le calcul de certaines cotisations) PIB ................ Produit intérieur brut PSMT ............ Plan budgétaire et structurel à moyen terme (document du Gouvernement présentant la trajectoire des finances publiques et transmis à la Commission européenne) Rafp ............... Retraite additionnelle de la fonction publique (régime de retraite obligatoire par points des fonctionnaires de l’État, territoriaux, hospitaliers) RATP ............ Régie autonome des transports parisiens RCI ................ Retraite complémentaire des travailleurs indépendants RSA ............... Revenu de solidarité active Risp ............... Régime d’indemnisation des sapeurs-pompiers volontaires Seita ............... Société d’exploitation industrielle des tabacs et des allumettes SNCF ............. Société nationale des chemins de fer SRE ............... Service des retraites de l’État (service à compétence nationale rattaché à la direction générale des finances publiques, en charge de la gestion des retraites des fonctionnaires de l’État) UIMM ........... Union des industries et métiers de la métallurgie Urssaf ............ Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales
 
 <!-- p. 83 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -1562,7 +1469,6 @@ des droits ou de la durée d’assurance requise................................
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : hypothèses de construction des projections du chapitre II
 
@@ -1581,7 +1487,6 @@ Source : Cour des comptes, scénario central des projections démographiques de 
 [^137]: 137 Projections de population 2021-2070, Insee Résultats, novembre 2021.
 
 <!-- p. 85 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1594,7 +1499,7 @@ Le solde migratoire est la différence entre le nombre de personnes entrées sur
 Tableau n° 9 : écart sur le solde du système de retraites par modification des hypothèses
 
 <!-- tableau id=p085-t333 pages=85 -->
-démographiques du scénario de référence (en Md€ 2024)
+- **Titre** : démographiques du scénario de référence (en Md€ 2024)
 
 |  | 2035 | 2045 |
 | --- | --- | --- |
@@ -1604,9 +1509,9 @@ démographiques du scénario de référence (en Md€ 2024)
 | Solde migratoire (Scénario de référence + / - 50 000 par an) |  |  |
 | \+ 20 000 par an | - 2,7 | - 8,8 |
 | \+ 120 000 par an | \+ 3,8 | \+ 9,8 |
-<!-- /tableau -->
 
-Note : hypothèses démographiques hautes et basses de l’Insee. Source : Conseil d’orientation des retraites
+- **Note** : hypothèses démographiques hautes et basses de l’Insee. Source : Conseil d’orientation des retraites
+<!-- /tableau -->
 
 Par rapport au scénario central d’une progression de l’espérance de vie de 1,8 ans entre 2025 et 2045, la première sensibilité revient à faire l’hypothèse soit qu’elle n’augmenterait quasiment plus sur la période (+ 0,3 an) sous l’effet d’une mortalité plus importante (épidémies…), soit qu’elle progresse de 3,3 ans du fait de progrès médicaux importants pour le grand âge.
 
@@ -1616,16 +1521,13 @@ De la même façon, par rapport au scénario central de l’Insee d’une immigr
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2. Des hypothèses économiques de court terme qui reprennent celles du Gouvernement les plus récentes
 
 Les hypothèses économiques de court terme reposent sur le plan budgétaire et structurel à moyen terme 2025-2029 (PSMT 2025) du Gouvernement, actualisé par celles de janvier 2025 s’agissant des années 2024 et 2025. Le Haut Conseil des finances publiques (HCFP) du 9 octobre 2024 a jugé que le scénario de PIB potentiel sous-jacent « quoiqu’encore un peu optimiste, est désormais raisonnable ». La prévision de croissance effective pour 2025, actualisée en janvier 2025, est, quant à elle, jugée « atteignable mais un peu optimiste». Le HCFP relève notamment que la prévision de masse salariale pour 2025 est un peu optimiste.
 
-###### Tableau n° 10 : indicateurs économiques 2024-2028 (évolution annuelle en %)
-
 <!-- tableau id=p086-t282 pages=86 -->
-Tableau n° 10 : indicateurs économiques 2024-2028 (évolution annuelle en %)
+- **Titre** : Tableau n° 10 : indicateurs économiques 2024-2028 (évolution annuelle en %)
 
 |  | 2024 | 2025 | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- | --- | --- |
@@ -1633,9 +1535,9 @@ Tableau n° 10 : indicateurs économiques 2024-2028 (évolution annuelle en %)
 | › PIB potentiel | 1,2 % | 1,2 % | 1,2 % | 1,2 % | 1,2 % |
 | › Indice des prix à la consommation | 2,0 % | 1,4 % | 1,75 % | 1,75 % | 1,75 % |
 | › Masse salariale privée des branches marchandes non agricoles (en valeur) | 3,0 % | 2,5 % | 3,1 % | 3,4 % | 3,4 % |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Les projections se fondent désormais sur la comptabilité nationale en base 2020, alors que celles sur lesquelles le conseil d’orientation des retraites s’est fondé en juin 2024 étaient basées sur la comptabilité nationale en base 2014. De ce fait, les résultats obtenus ne sont pas directement comparables avec les projections précédemment réalisées.
 
@@ -1652,7 +1554,6 @@ En effet, en supposant un partage de la valeur ajoutée constant entre le travai
 [^139]: 139 INSEE, Les comptes nationaux, passent en base 2020, juillet 2024.
 
 <!-- p. 87 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1678,7 +1579,6 @@ Le raccordement de l’hypothèse de court terme du Gouvernement et des deux tra
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Graphique n° 35 : trajectoire de la productivité du travail par tête (en %)
 
@@ -1693,7 +1593,6 @@ Source : Cour des comptes
 [^143]: 143 Selon les dernières données de l’Insee, publiées le 13 novembre 2024, il était de 7,4 % de la population active au troisième trimestre 2024 (hors Mayotte). Il était de 7,1 % fin 2022 et début 2023.
 
 <!-- p. 89 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1711,19 +1610,17 @@ Concernant la trajectoire d’effectifs cotisants entre 2023 et 2040, les hypoth
 
 À partir de 2040, l’effectif cotisant total est supposé évoluer comme le reste de la population active, que le conseil d’orientation des retraites projette en recul de 0,63 % entre 2040 et 2045 (- 26 216 cotisants entre 2040 et 2045).
 
-###### Tableau n° 11 : projection de l’évolution des effectifs cotisants des trois versants de la fonction publique entre 2023 et 2045
-
 <!-- tableau id=p089-t371 pages=89 -->
-Tableau n° 11 : projection de l’évolution des effectifs cotisants des trois versants de la fonction publique entre 2023 et 2045
+- **Titre** : Tableau n° 11 : projection de l’évolution des effectifs cotisants des trois versants de la fonction publique entre 2023 et 2045
 
 |  | FPE hors La Poste et Orange | La Poste et Orange | FPH | FPT | Total |
 | --- | --- | --- | --- | --- | --- |
 | Effectif 2023 | 1 973 110 | 65 580 | 805 674 | 1 385 815 | 4 230 180 |
 | Variation 2023 / 2045 | - 12 400 | - 65 560 | \+ 404 | - 8 709 | - 86 266 |
 | Effectif 2045 | 1 960 710 | 20 | 806 078 | 1 377 106 | 4 143 914 |
-<!-- /tableau -->
 
-Source : direction du budget / COR, traitement Cour des comptes
+- **Source** : direction du budget / COR, traitement Cour des comptes
+<!-- /tableau -->
 
 Pour la fonction publique d’État, cette hypothèse est cohérente avec l’évolution récente : entre 2017 et 2022, hors effet du départ en retraite des fonctionnaires de La Poste et Orange, l’effectif cotisant a diminué de 3 802 ETP. Sur la même période, la réduction a été de 14 231 ETP pour la fonction publique hospitalière et de 16 228 ETP pour la fonction publique territoriale, ce qui est plus fort que l’hypothèse retenue pour la projection.
 
@@ -1739,7 +1636,6 @@ En termes de rémunération des fonctionnaires, les hypothèses établies par la
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les rémunérations des agents publics progresseraient ainsi moins vite que l’ensemble des rémunérations de l’économie jusqu’en 2032. À rémunération égale en 2024, il en résulterait une différence de l’ordre de 3,5 % en 2045.
 
@@ -1758,7 +1654,6 @@ La projection prend en compte la mise en œuvre des textes suivants :
 - L’accord national interprofessionnel du 5 octobre 2023, qui a supprimé les bonus et malus temporaires sur les retraites complémentaires et déterminé les valeurs d’achat et de service du point pour les exercices 2024 à 2026, y compris son annexe, non engageante pour les
 
 <!-- p. 91 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1772,7 +1667,6 @@ En revanche, la dernière loi de financement de la sécurité sociale pour 2025 
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 2 : hypothèses des scénarios du chapitre III de modification de l’âge légal d’ouverture des droits et de la durée d’assurance requise
 
@@ -1793,16 +1687,13 @@ Pour les invalides et inaptes, l’AOD reste à 62 ans dans tous les scénarios.
 Le calendrier de la montée en charge pour les assurés de droits communs est présenté dans le tableau ci-après.
 
 <!-- p. 93 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 93
 
-###### Tableau n° 12 : simulation à +/- 1 an d’AOD ou de DAR, calendrier de montée en charge
-
 <!-- tableau id=p093-t138 pages=93 -->
-Tableau n° 12 : simulation à +/- 1 an d’AOD ou de DAR, calendrier de montée en charge
+- **Titre** : Tableau n° 12 : simulation à +/- 1 an d’AOD ou de DAR, calendrier de montée en charge
 
 | Génération | Réforme 2023 › AOD années | Réforme 2023 › DAR trimestres | AOD ou DAR -- 1 an › AOD années | AOD ou DAR -- 1 an › DAR trimestres | AOD ou DAR + 1 an › AOD années | AOD ou DAR + 1 an › DAR trimestres | AOD + 1 an variante symétrique › AOD années |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1819,22 +1710,19 @@ Tableau n° 12 : simulation à +/- 1 an d’AOD ou de DAR, calendrier de montée
 | 1970 | 64 | 172 | 63 | 168 | 64,5 | 176 | 65 |
 | 1971 | 64 | 172 | 63 | 168 | 64.75 | 176 | 65 |
 | 1972 | 64 | 172 | 63 | 168 | 65 | 176 | 65 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 3 : scénarios symétriques de modification d’un trimestre de l’âge légal d’ouverture des droits ou de la durée d’assurance requise
 
 Les hypothèses de construction des deux scénarios de variation d’un trimestre en plus ou en moins pour l’AOD et pour la DAR concernent toutes la génération 1964, qui part en retraite en 2027 selon la réforme de 2023. L’écart constitué pour cette génération est maintenu stable pour les générations suivantes.
 
-###### Tableau n° 13 : simulations d’écart à +/- 1 trimestre d’AOD ou de DAR
-
 <!-- tableau id=p094-t252 pages=94 -->
-Tableau n° 13 : simulations d’écart à +/- 1 trimestre d’AOD ou de DAR
+- **Titre** : Tableau n° 13 : simulations d’écart à +/- 1 trimestre d’AOD ou de DAR
 
 | Génération | Réforme 2023 › AOD | Réforme 2023 › DAR | AOD › \+ 1 trimestre › AOD | AOD › – 1 trimestre › AOD | DAR › \+ 1 trimestre › DAR | DAR › – 1 trimestre › DAR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1849,12 +1737,11 @@ Tableau n° 13 : simulations d’écart à +/- 1 trimestre d’AOD ou de DAR
 | 1967 | 63,75 | 172 | 64 | 63,5 | 173 | 171 |
 | 1968 | 64 | 172 | 64,25 | 63,75 | 173 | 171 |
 | 1969 | 64 | 172 | 64,25 | 63,75 | 173 | 171 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 95 -->
-<!-- pied-page: Situation financière et perspectives du système de retraites - février 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

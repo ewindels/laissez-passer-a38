@@ -207,7 +207,7 @@ Ce schéma directeur a pour ambitions :
 ### Indicateur 1.1 : Accès aux informations et aux démarches administratives
 
 <!-- tableau id=p011-t160 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -259,7 +259,7 @@ Les prévisions des indicateurs visent à une amélioration en continue de la qu
 ### Indicateur 1.2 : Diffusion de la norme juridique
 
 <!-- tableau id=p012-t650 pages=12 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -366,10 +366,8 @@ Concernant le nombre d’abonnés au sommaire électronique, la bascule de la ve
 99 Autres recettes en capital
 <!-- /tableau -->
 
-### PRÉVISIONS DE RECETTES BUDGÉTAIRES 2021
-
 <!-- tableau id=p015-t544 pages=15 -->
-PRÉVISIONS DE RECETTES BUDGÉTAIRES 2021
+- **Titre** : PRÉVISIONS DE RECETTES BUDGÉTAIRES 2021
 
 | LIBELLE | Exécuté 2018 | LFI 2019 | Exécuté 2019 | LFI 2020 | Prévisions 2020 révisées | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -583,7 +581,7 @@ Le site modernisé fournit des contenus dans des formats variés (fiches, infogr
 ### INDICATEUR 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p023-t177 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,7 +620,7 @@ Par ailleurs, une étude de dématérialisation des avis de marché dans le cadr
 ### INDICATEUR 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p024-t182 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -657,7 +655,7 @@ Pour favoriser l’appropriation de ces actions qualité par les agents, les ind
 ### INDICATEUR 1.3 – Développer l'édition numérique
 
 <!-- tableau id=p025-t220 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,10 +705,8 @@ Parallèlement, le travail sur les contenus proposés sera poursuivi notamment a
 
 ## PRÉSENTATION DES CRÉDITS
 
-### 2021 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
-
 <!-- tableau id=p026-t225 pages=26 -->
-2021 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
+- **Titre** : 2021 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
 
 | Section / Nature de dépense | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -729,10 +725,8 @@ Parallèlement, le travail sur les contenus proposés sera poursuivi notamment a
 | Total | 51 440 000 | 49 440 000 |  | 46 735 000 | 44 947 000 |  |
 <!-- /tableau -->
 
-### 2021 / PRÉSENTATION PAR ACTION ET SECTION
-
 <!-- tableau id=p026-t529 pages=26 -->
-2021 / PRÉSENTATION PAR ACTION ET SECTION
+- **Titre** : 2021 / PRÉSENTATION PAR ACTION ET SECTION
 
 | Action / Section | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -754,20 +748,16 @@ Parallèlement, le travail sur les contenus proposés sera poursuivi notamment a
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p027-t334 pages=27 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
 | 24 307 665 |  | 52 453 403 | 46 735 000 | 29 012 665 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p027-t450 pages=27 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2020 | CP 2021 › CP demandés sur AE antérieures à 2021 CP PLF CP FdC et AdP | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2021 | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2021 | CP au-delà de 2023 › Estimation des CP au-delà de 2023 sur AE antérieures à 2021 |
 | --- | --- | --- | --- | --- |
@@ -802,10 +792,8 @@ Parmi les investissements, les CP 2021 sur engagements antérieurs à 2021 porte
 
 ### ACTION
 
-### 01 – Diffusion légale
-
 <!-- tableau id=p029-t242 pages=29 -->
-01 – Diffusion légale
+- **Titre** : 01 – Diffusion légale
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -851,10 +839,8 @@ En 2021, la subvention versée par la DILA s’élève à 50 000 € en AE et 
 
 ### ACTION
 
-### 02 – Information administrative, édition publique et promotion
-
 <!-- tableau id=p030-t409 pages=30 -->
-02 – Information administrative, édition publique et promotion
+- **Titre** : 02 – Information administrative, édition publique et promotion
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1057,7 +1043,7 @@ Les investissements sont destinés à moderniser les outils de production. En 20
 - la modernisation des flux prépresse pour 90 000 € en AE et en CP.
 
 <!-- tableau id=p035-t479 pages=35-36 -->
-Le tableau ci-après retrace les projets d'investissement programmés sur 2021 :
+- **Titre** : Le tableau ci-après retrace les projets d'investissement programmés sur 2021 :
 
 | PROJETS 2021 | AE | CP |
 | --- | --- | --- |
@@ -1200,7 +1186,7 @@ Le troisième indicateur interministériel d’emploi de travailleurs handicapé
 1.1 – Ratio d'efficience bureautique (du point de vue du contribuable)
 
 <!-- tableau id=p040-t667 pages=40 -->
-* "Ratio d'efficience bureautique"
+- **Titre** : * "Ratio d'efficience bureautique"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,7 +1227,7 @@ Une attention particulière continuera d’être portée sur les inventaires ann
 1.2 – Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
 
 <!-- tableau id=p041-t661 pages=41 -->
-* "Efficience de la gestion des ressources humaines"
+- **Titre** : * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1278,7 +1264,7 @@ Pour rappel, la diminution des effectifs dépend d’événements prévisibles c
 1.3 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
 
 <!-- tableau id=p042-t414 pages=42 -->
-* "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
+- **Titre** : * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1341,7 +1327,7 @@ Ainsi, en 2019, la DILA a libéré 582 m² de surface de bureaux sur le site «�
 2.1 – Efficience de la gestion immobilière (du point de vue du contribuable)
 
 <!-- tableau id=p043-t544 pages=43 -->
-* "Efficience de la gestion immobilière"
+- **Titre** : * "Efficience de la gestion immobilière"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1376,10 +1362,8 @@ Ces départs en nombre et la spécificité du site Desaix, qui contient des espa
 
 ## PRÉSENTATION DES CRÉDITS
 
-### 2021 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
-
 <!-- tableau id=p045-t225 pages=45 -->
-2021 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
+- **Titre** : 2021 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
 
 | Section / Nature de dépense | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,10 +1382,8 @@ Ces départs en nombre et la spécificité du site Desaix, qui contient des espa
 | Total | 110 178 854 | 107 691 055 |  | 109 878 854 | 107 391 055 |  |
 <!-- /tableau -->
 
-### 2021 / PRÉSENTATION PAR ACTION ET SECTION
-
 <!-- tableau id=p045-t529 pages=45 -->
-2021 / PRÉSENTATION PAR ACTION ET SECTION
+- **Titre** : 2021 / PRÉSENTATION PAR ACTION ET SECTION
 
 | Action / Section | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,10 +1411,9 @@ Ces départs en nombre et la spécificité du site Desaix, qui contient des espa
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p046-t334 pages=46 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p046-t334 pages=46 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2020 (1) | Effet des mesures de périmètre pour 2021 (2) | Effet des mesures de transfert pour 2021 (3) | Effet des corrections techniques pour 2021 (4) | Impact des schémas d’emplois pour 2021 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2020 sur 2021 | dont impact des schémas d'emplois 2021 sur 2021 | Plafond demandé pour 2021 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1450,10 +1431,9 @@ Le plafond d’emplois pour 2021 de la direction de l’information légale et a
 
 - du schéma d’emplois 2021 de - 8 ETPT.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p046-t616 pages=46 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p046-t616 pages=46 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1463,9 +1443,9 @@ Le plafond d’emplois pour 2021 de la direction de l’information légale et a
 | Catégorie C | 2 | 2 | 7,00 | 0 | 0 | 0,00 | -2 |
 | Contractuels | 18 | 18 | 6,50 | 9 | 9 | 7,00 | -9 |
 | Total | 28 | 28 | 6,46 | 14 | 14 | 7,00 | -14 |
-<!-- /tableau -->
 
-NB : La colonne départs en retraite inclut les cessations volontaires anticipées des agents de droit privé.
+- **Note** : La colonne départs en retraite inclut les cessations volontaires anticipées des agents de droit privé.
+<!-- /tableau -->
 
 Le schéma d’emplois représente une baisse des effectifs qui résulte de :
 
@@ -1484,10 +1464,9 @@ Une estimation précise du nombre de départs annuels via ce dispositif reste to
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p047-t330 pages=47 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p047-t330 pages=47 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2020 | PLF 2021 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques |
 | --- | --- | --- | --- | --- | --- |
@@ -1500,10 +1479,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 605 | 594 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p047-t527 pages=47 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -1523,10 +1500,8 @@ Pour l’année 2020-2021 : 6 apprentis ont un contrat pluriannuel qui se pours
 <!-- p. 48 -->
 <!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p048-t136 pages=48 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2020 | PLF 2021 |
 | --- | --- | --- |
@@ -1540,10 +1515,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Les prestations sociales et allocations diverses prévues en 2021 portent sur la participation au financement de la caisse de pensions et le régime complémentaire des cadres pour 13 536 000€. Les autres prestations sociales et allocations diverses se chiffrent à 3 952 700,14€.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p048-t425 pages=48 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p048-t425 pages=48 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -1603,10 +1577,8 @@ Dans un contexte marqué par la baisse des effectifs qui se traduit par des éco
 
 - une variation qui s’élève à 432 000 € au titre des cotisations versées aux caisses de régimes de retraite complémentaire des personnels de droit privé de la DILA (dépenses estimées pour 2021 à 13,62 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p049-t590 pages=49 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1620,10 +1592,8 @@ COÛTS ENTRÉE-SORTIE
 <!-- p. 50 -->
 <!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p050-t136 pages=50 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1681,20 +1651,16 @@ Certaines dépenses de santé (visites médicales, soins…) sont prises en char
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p051-t264 pages=51 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 6 916 698 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 45 610 000 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 45 310 000 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 2 136 892 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p051-t380 pages=51 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1704,10 +1670,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 44 660 000 1 538 891 500 000 20 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p051-t620 pages=51 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -1725,10 +1689,8 @@ Par ailleurs, les CP 2021 demandés pour couvrir des AE antérieures à 2021 ser
 
 ### ACTION
 
-### 01 – Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p052-t242 pages=52 -->
-01 – Pilotage, modernisation et activités numériques
+- **Titre** : 01 – Pilotage, modernisation et activités numériques
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1819,10 +1781,8 @@ La demande de crédits pour la mise en œuvre des activités de pilotage et gest
 
 ### ACTION
 
-### 02 – Promotion et distribution des publications
-
 <!-- tableau id=p054-t264 pages=54 -->
-02 – Promotion et distribution des publications
+- **Titre** : 02 – Promotion et distribution des publications
 
 |  | Autorisations d'engagement | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1844,10 +1804,8 @@ La demande de crédits pour la mise en œuvre des activités de pilotage et gest
 
 ### ACTION
 
-### 03 – Dépenses de personnel
-
 <!-- tableau id=p054-t569 pages=54 -->
-03 – Dépenses de personnel
+- **Titre** : 03 – Dépenses de personnel
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1871,10 +1829,8 @@ La demande de crédits pour la mise en œuvre des activités de pilotage et gest
 
 ### ACTION
 
-### 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
-
 <!-- tableau id=p055-t173 pages=55 -->
-04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
+- **Titre** : 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |

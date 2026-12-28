@@ -734,10 +734,8 @@ négative de la valorisation du portefeuille coté sur la période (-5,8 % vs.
 
 ###### ** TSR : taux de rendement actionnarial total du portefeuille coté entre le 30/06/2021 et le 30/06/2022. Cette baisse est due à une variation
 
-###### Figure 4. Taille du portefeuille et performance globale entre le 30 juin 2021 et le 30 juin 2022
-
 <!-- tableau id=p031-t372 pages=31 -->
-Figure  4. Taille du portefeuille et performance globale entre le 30 juin 2021 et le 30 juin 2022
+- **Titre** : Figure  4. Taille du portefeuille et performance globale entre le 30 juin 2021 et le 30 juin 2022
 
 |  |  | 30 juin 2022 % de détention par l’État | 30 juin 2022 Valeur de participation (M€) | juin 2021 - juin 2022 Variation du titre en % | juin 2021 - juin 2022 Variation en % du benchmark sectoriel européen | 2021 Variation du titre en % | 2021 Variation en % du benchmark sectoriel européen** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,9 +755,8 @@ Figure  4. Taille du portefeuille et performance globale entre le 30 juin 2021
 | TÉLÉCOM | Orange | 13,39 % | 3 997 | \+16,69 % | (2,31 %) | (3,30 %) | \+11,80 % |
 | SERVICES FINANCIERS | FDJ | 20,46 % | 1 290 | (33,40 %) | (31,47 %) | \+4,09 % | \+3,66 % |
 
-** Les indices sectoriels pris en référence sont : le Stoxx Europe 600 Industrial Goods & Services (ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thalès), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
-
-* Une part des actions EDF et Thales – représentant respectivement 8,8 % et 25,7 % du capital de ces sociétés au 30 juin 2022 – servent à la constitution du fonds pour l’innovation (« FII ») annoncé par l’actuel ministre de l’Économie,des Finances et de la Souveraineté industrielle et numérique, Bruno Le Maire, le 15 janvier 2018 et doté initialement de 10 Md€.
+- **Note** : ** Les indices sectoriels pris en référence sont : le Stoxx Europe 600 Industrial Goods & Services (ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thalès), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
+- **Note** : * Une part des actions EDF et Thales – représentant respectivement 8,8 % et 25,7 % du capital de ces sociétés au 30 juin 2022 – servent à la constitution du fonds pour l’innovation (« FII ») annoncé par l’actuel ministre de l’Économie,des Finances et de la Souveraineté industrielle et numérique, Bruno Le Maire, le 15 janvier 2018 et doté initialement de 10 Md€.
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -867,10 +864,8 @@ Le secteur aéronautique, enfin, qui représente 29,2 % de la valeur du portef
 <!-- p. 34 -->
 <!-- entete-page: 34 Rapport d’activité 2021 – 2022 de l’APE -->
 
-###### Figure 6. Composition sectorielle du portefeuille coté
-
 <!-- tableau id=p034-t143 pages=34 -->
-Figure  6. Composition sectorielle du portefeuille coté
+- **Titre** : Figure  6. Composition sectorielle du portefeuille coté
 
 | 30 juin 2022 | PORTEFEUILLE COTÉ APE 100 % | ÉNERGIE ET NUCLÉAIRE 50,3 % | AÉRONAU-TIQUE DÉFENSE 29,2 % | TRANSPORT AÉRIEN ET INFRASTRUC-TURES 10,7 % | TÉLÉCOM 6,2 % | SERVICES FINANCIERS 2,0 % | AUTOMOBILE 1,6 % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -896,10 +891,8 @@ L’État a en outre renouvelé son choix, opéré depuis 2015 – à l’except
 <!-- p. 35 -->
 <!-- entete-page: Panorama général 35 -->
 
-###### Figure 7. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
-
 <!-- tableau id=p035-t138 pages=35 -->
-Figure  7. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
+- **Titre** : Figure  7. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
 | Numéraire | 2011 4,4 | 2012 3,2 | 2013 4,2 | 2014 4,1 | 2015 3,0 | 2016 1,8 | 2017 1,5 | 2018 1,8 | 2019 1,7 | 2020 0,3 | 2021 0,9 | TOTAL 26,9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -907,10 +900,8 @@ Figure  7. Dividendes perçus par l’État des entreprises cotées et non cot
 | TOTAL | 4,4 | 4,6 | 4,4 | 4,1 | 3,9 | 3,5 | 2,8 | 2,4 | 2,3 | 0,3 | 2,1 | 34,8 |
 <!-- /tableau -->
 
-###### Figure 8. Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
-
 <!-- tableau id=p035-t246 pages=35 -->
-Figure  8. Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
+- **Titre** : Figure  8. Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
 
 | Numéraire | 2011 3,7 | 2012 2,6 | 2013 3,7 | 2014 3,6 | 2015 2,5 | 2016 1,4 | 2017 1,2 | 2018 1,4 | 2019 1,2 | 2020 0,2 | 2021 0,6 | TOTAL 22,1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -918,10 +909,8 @@ Figure  8. Dividendes perçus par l’État des entreprises cotées du portefe
 | TOTAL | 3,7 | 3,9 | 3,8 | 3,6 | 3,4 | 3,2 | 2,5 | 2,0 | 1,8 | 0,2 | 1,8 | 30,0 |
 <!-- /tableau -->
 
-###### Figure 9. Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
-
 <!-- tableau id=p035-t364 pages=35 -->
-Figure  9. Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
+- **Titre** : Figure  9. Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
 
 | Entreprises du CAC 40 | 2011 38,9 | 2012 36,3 | 2013 38,8 | 2014 45,8 | 2015 37,6 | 2016 46,1 | 2017 44,4 | 2018 46,8 | 2019 54,1 | 2020 30,4 | 2021 76,1 | TOTAL 495,3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1118,10 +1107,8 @@ Les comptes des groupes Areva et Orano sont enregistrés par la méthode de l’
 
 ##### Données chiffrées des comptes combinés de l’État actionnaire
 
-###### Figure 10. Compte de résultat
-
 <!-- tableau id=p041-t190 pages=41 -->
-Figure  10. Compte de résultat
+- **Titre** : Figure  10. Compte de résultat
 
 |  | 31/12/2019 | 31/12/2019 pro forma | 2019 pro forma retraité * | 31/12/2020 | 31/12/2020 pro forma | 31/12/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1145,10 +1132,8 @@ Au 31 décembre 2021, le chiffre d’affaires a augmenté de 23,2 Md€ par
 
 favorable sur le chiffre d’affaires d’EDF et à la reprise de l’activité suite à une année 2020 particulièrement marquée par la pandémie.
 
-###### Figure 11. Chiffre d’affaires
-
 <!-- tableau id=p041-t494 pages=41 -->
-Figure  11. Chiffre d’affaires
+- **Titre** : Figure  11. Chiffre d’affaires
 
 |  | 31/12/2019 | 31/12/2019 retraité * | 31/12/2020 | 31/12/2021 |
 | --- | --- | --- | --- | --- |
@@ -1208,10 +1193,8 @@ Le résultat financier est en amélioration de 4,2 Md€ sur l’exercice 2021,
 
 Les investissements du groupe EDF se sont élevés à 20,0 Md€ (18,6 Md€ en 2020). Ils ont concerné principalement (i) le secteur France – Production et Commercialisation pour 5,3 Md€, avec les investissements du Grand Carénage, de Flamanville 3 et de la production hydraulique ; (ii) le secteur France – Activités régulées pour 4,8 Md€, raccordements clients et producteurs, renouvellement du réseau, qualité de la desserte et modernisation du réseau ; (iii) le secteur Royaume‑Uni pour 4,3 Md€, avec des investissements lié à la production nucléaire, au secteur EDF Renouvelables pour 1,8 Md€ avec une augmentation significative des capacités mises en construction, en éolien et en solaire, en France, en Amérique du Nord, et dans les pays émergents.
 
-###### Figure 12. Résultat financier
-
 <!-- tableau id=p042-t582 pages=42 -->
-Figure  12. Résultat financier
+- **Titre** : Figure  12. Résultat financier
 
 |  | 31/12/2020 pro forma | 31/12/2021 | Variations |
 | --- | --- | --- | --- |
@@ -2891,10 +2874,8 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 
 ## Annexe 1 Participations directes de l’État
 
-###### (en M€)
-
 <!-- tableau id=p098-t168 pages=98-99 -->
-(en M€)
+- **Titre** : (en M€)
 
 | Entreprises | % détenu par l’État fin 2021 | Chiffre d’affaires | Résultat d’exploitation | Résultat net part du groupe | Capitaux propres part du groupe | Dettes financières nettes | Capacité d’autofinancement | Dividendes versés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3438,10 +3419,8 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- p. 118 -->
 <!-- entete-page: 118 Rapport d’activité 2021 – 2022 de l’APE -->
 
-## Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2022
-
 <!-- tableau id=p118-t229 pages=118 -->
-Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2022
+- **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2022
 
 | Entreprises Aéroports de Paris (ADP) | Prénom Augustin | Nom De Romanet | Fonction PDG | Rémunération attribuée en 2022 Part variable (montant Total Fixe maximal (montant versé en maximal) 2023) 350 000 100 000 450 000 | Rémunération attribuée en 2022 Part variable (montant Total Fixe maximal (montant versé en maximal) 2023) 350 000 100 000 450 000 | Rémunération attribuée en 2022 Part variable (montant Total Fixe maximal (montant versé en maximal) 2023) 350 000 100 000 450 000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3639,10 +3618,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 
 ## Annexe 6 Recettes et emplois du CAS PFE
 
-##### Recettes
-
 <!-- tableau id=p124-t286 pages=124 -->
-Recettes
+- **Titre** : Recettes
 
 | Année | Produits de cessions, par l'État, de titres, parts ou droits de sociétés détenus directement ou indirectement | Reversement de dotations en capital et de produits de réduction de capital ou de liquidation | Remboursement des avances d'actionnaires et créances assimilé | Remboursements de créances liées à d'au-tres investissements, de l'État de nature patrimoniale | Versts du budget général | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3665,10 +3642,8 @@ Recettes
 <!-- p. 125 -->
 <!-- entete-page: Annexes 125 -->
 
-##### Emplois
-
 <!-- tableau id=p125-t141 pages=125 -->
-Emplois
+- **Titre** : Emplois
 
 | Année | Augmentations de capital, dotations en fonds propres, Avances d'actionnaire et prêts assimilés | Achats ou souscriptions de titres, parts ou droits de société | Autres investissements financiers de nature patrimoniale | Prestations de services : Commissions bancaires frais juridiques et frais liés aux opérations | Versements au profit du Mécanisme européen de stabilité | Désendette-ment de l’État ou d’établisse-ments publics de l’État | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3732,10 +3707,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ##### Parité dans les conseils d’administration ou de surveillance des entreprises périmètre de l’APE après les AG 2022
 
-###### (Hors administrateurs salariés et censeurs – 65 entreprises)
-
 <!-- tableau id=p126-t343 pages=126 -->
-(Hors administrateurs salariés et censeurs – 65 entreprises)
+- **Titre** : (Hors administrateurs salariés et censeurs – 65 entreprises)
 
 | Taux de féminisation des administrateurs Global – Portefeuille APE 40 % |
 | --- |
@@ -3744,10 +3717,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ##### Parité dans les conseils d’administration ou de surveillance des entreprises cotées du périmètre de l’APE après les AG 2022 (11 entreprises)
 
-###### (Hors administrateurs représentant les salariés et censeurs)
-
 <!-- tableau id=p126-t506 pages=126 -->
-(Hors administrateurs représentant les salariés et censeurs)
+- **Titre** : (Hors administrateurs représentant les salariés et censeurs)
 
 | Entreprises Représentants de l'État (RE/AE) | Taux de féminisation des administrateurs 53 % | Nombre d’administrateurs (hors RS) 32 | Nombre de femmes 17 |
 | --- | --- | --- | --- |
@@ -3776,10 +3747,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ##### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2022 (50 entreprises)
 
-###### (Hors administrateurs salariés et censeurs)
-
 <!-- tableau id=p127-t217 pages=127 -->
-(Hors administrateurs salariés et censeurs)
+- **Titre** : (Hors administrateurs salariés et censeurs)
 
 |  | Taux de féminisation des administrateurs | Collège parité | Nombre de femmes |
 | --- | --- | --- | --- |

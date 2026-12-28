@@ -199,10 +199,8 @@ Comparativement à l’exercice 2015, l’exécution 2016 peut donc sembler moin
 <!-- p. 13 -->
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 13 -->
 
-###### Tableau n° 1 : Exécution 2016 en AE sur la mission ETL
-
 <!-- tableau id=p013-t257 pages=13 -->
-Tableau n° 1 :  Exécution 2016 en AE sur la mission ETL
+- **Titre** : Tableau n° 1 :  Exécution 2016 en AE sur la mission ETL
 
 | Autorisations d'engagements (en milliers d'€) | P 177 | P 109 | P 135 | P 337 | Mission | Mission hors P 337 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -221,17 +219,15 @@ Tableau n° 1 :  Exécution 2016 en AE sur la mission ETL
 | Fonds de concours et att. produits | 240,39 |  | 248 106,00 |  | 248 346,40 | 248 346,40 |
 | Total des crédits disponibles | 1 942 372,08 | 15 356 997,57 | 892 299,30 | 0,00 | 18 191 668,95 | 18 191 668,95 |
 | Crédits consommés | 1 752 049,41 | 15 356 992,57 | 848 383,95 | 0,00 | 17 977 610,67 | 17 977 610,67 |
-<!-- /tableau -->
 
-Source : DHUP/DGCS/ - CHORUS – retraitement Cour des comptes. NB : le décret d’avance du 2 juin 2016 augmente de 150 M€ les crédits de l’action 4 du programme 135 et annule la même somme sur l’action 1. Ainsi, la présentation de l’exécution annuelle ne laisse pas trace d’une annulation à l’échelle du programme. Dans ce tableau n’est pas retraité le double compte de 100 M€ lié à la dotation du P135 au FNAP.
+- **Source** : DHUP/DGCS/ - CHORUS – retraitement Cour des comptes. NB : le décret d’avance du 2 juin 2016 augmente de 150 M€ les crédits de l’action 4 du programme 135 et annule la même somme sur l’action 1. Ainsi, la présentation de l’exécution annuelle ne laisse pas trace d’une annulation à l’échelle du programme. Dans ce tableau n’est pas retraité le double compte de 100 M€ lié à la dotation du P135 au FNAP.
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Exécution 2016 en CP sur la mission ETL
-
 <!-- tableau id=p014-t194 pages=14 -->
-Tableau n° 2 :  Exécution 2016 en CP sur la mission ETL
+- **Titre** : Tableau n° 2 :  Exécution 2016 en CP sur la mission ETL
 
 | Crédits de paiement (en milliers d'€) | P 177 | P 109 | P 135 | P 337 | Mission | Mission hors P 337 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -250,9 +246,9 @@ Tableau n° 2 :  Exécution 2016 en CP sur la mission ETL
 | Fonds de concours et att. produits | 240,39 |  | 385 781,14 |  | 386 021,53 | 386 021,53 |
 | Total des crédits disponibles | 1 794 361,12 | 15 356 997,57 | 959 935,61 | 0,00 | 18 109 302,64 | 18 109 302,64 |
 | Crédits consommés | 1 751 196,28 | 15 356 992,57 | 828 227,31 | 0,00 | 17 936 416,17 | 17 936 416,17 |
-<!-- /tableau -->
 
-Source : DHUP/DGCS/ - CHORUS – retraitement Cour des comptes. NB : le décret d’avance du 2 juin 2016 augmente de 150 M€ les crédits de l’action 4 du programme 135 et annule la même somme sur l’action 1. Ainsi, la présentation de l’exécution annuelle ne laisse pas trace d’une annulation à l’échelle du programme. Dans ce tableau n’est pas retraité le double compte de 100 M€ lié à la dotation du P135 au FNAP.
+- **Source** : DHUP/DGCS/ - CHORUS – retraitement Cour des comptes. NB : le décret d’avance du 2 juin 2016 augmente de 150 M€ les crédits de l’action 4 du programme 135 et annule la même somme sur l’action 1. Ainsi, la présentation de l’exécution annuelle ne laisse pas trace d’une annulation à l’échelle du programme. Dans ce tableau n’est pas retraité le double compte de 100 M€ lié à la dotation du P135 au FNAP.
+<!-- /tableau -->
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -357,10 +353,8 @@ Dans ce cadre-là, alors que l’exécution se révélait moins dynamique qu’e
 <!-- p. 21 -->
 <!-- entete-page: MISSION EGALITÉ DES TERRITOIRES ET LOGEMENT 21 -->
 
-###### Tableau n° 3 : Le financement des aides au logement en 2016
-
 <!-- tableau id=p021-t194 pages=21 -->
-Tableau n° 3 : Le financement des aides au logement en 2016
+- **Titre** : Tableau n° 3 : Le financement des aides au logement en 2016
 
 | Prévision d'exécution 2016 en M€ : chiffres provisoires au 20 février 2017 | Prévision d'exécution 2016 en M€ : chiffres provisoires au 20 février 2017 |
 | --- | --- |
@@ -385,9 +379,9 @@ Tableau n° 3 : Le financement des aides au logement en 2016
 | Blocage en réserve | -84 |
 | Crédits budgétaires versés | 15338 |
 | Dette FNAL au 31/12/2016 | 258 |
-<!-- /tableau -->
 
-Source : prévisions CNAF au 20/02/2017 et DHUP.
+- **Source** : prévisions CNAF au 20/02/2017 et DHUP.
+<!-- /tableau -->
 
 S’agissant du programme 135, la gestion annuelle 2016 s’est caractérisée, comme les exercices précédents, par l’importance des crédits de fonds de concours et des annulations budgétaires, l’ensemble de ces deux mouvements conduisant à un financement prépondérant des crédits d’aides à la pierre par les bailleurs sociaux.
 
@@ -522,10 +516,8 @@ On retrouve dans la première action les personnels de l’administration centra
 
 En 2016, les crédits en loi de finances initiale du programme entièrement positionnés sur le titre 2 et donc libellés en AE=CP étaient de 765,55 M€, qui se répartissaient en 650,08 M€ pour l’action 1 et 115,47 M€ pour l’action 2. Le programme 337 a subi une évolution continue à la baisse depuis sa création :
 
-###### Tableau n° 4 : Evolution des plafonds d’emplois et dépenses programmées (T2) du programme 33720
-
 <!-- tableau id=p029-t569 pages=29 -->
-Tableau n° 4 :  Evolution des plafonds d’emplois et dépenses programmées (T2) du programme 33720
+- **Titre** : Tableau n° 4 :  Evolution des plafonds d’emplois et dépenses programmées (T2) du programme 33720
 
 |  | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -533,9 +525,9 @@ Tableau n° 4 :  Evolution des plafonds d’emplois et dépenses programmées (T
 | Dépenses (M€) | 816,13 | 804,00 | 777,19 | 765,55 |
 | Evolution du plafond d'emplois (ETPT) | - | -717 | -670 | -315 |
 | Evolution des dépenses prévisionnelles (M€) | - | -12,13 | -26,81 | -11,64 |
-<!-- /tableau -->
 
-Source : PAP 2013, 2014, 2015, 2016, 2017
+- **Source** : PAP 2013, 2014, 2015, 2016, 2017
+<!-- /tableau -->
 
 [^20]: 20 Présenté à périmètre courant.
 
@@ -594,10 +586,8 @@ Les dépenses d’intervention constituent l’essentiel des crédits de la miss
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 5 : évolution des dépenses d’intervention 2015/2016 par catégorie à périmètre courant et constant
-
 <!-- tableau id=p034-t206 pages=34 -->
-Tableau n° 5 :  évolution des dépenses d’intervention 2015/2016 par catégorie à périmètre courant et constant
+- **Titre** : Tableau n° 5 :  évolution des dépenses d’intervention 2015/2016 par catégorie à périmètre courant et constant
 
 | En M€ | 2015 | 16/15 courant | 2016 à périmètre courant | 16/15 constant | 2016 à périmètre constant* |
 | --- | --- | --- | --- | --- | --- |
@@ -615,9 +605,9 @@ Tableau n° 5 :  évolution des dépenses d’intervention 2015/2016 par catégo
 | P135 - Lutte contre l'habitat indigne | 2,52 | -29% | 1,78 | -29% | 1,78 |
 | Total dotations réglementées | 639,33 | 1,1% | 646,30 | 1,1% | 646,30 |
 | Total dépenses d’intervention | 12 740,28 | 40% | 17 808,79 | 3% | 13 117,52 |
-<!-- /tableau -->
 
-Source : DHUP, DGCS, retraitement Cour des comptes. Le calcul à périmètre constant tient compte de la mesure de périmètre sur les aides au logement (4 691M€) et des dépenses « FONJEP » écartées du programme 177 en 2016 pour 3,8 M€
+- **Source** : DHUP, DGCS, retraitement Cour des comptes. Le calcul à périmètre constant tient compte de la mesure de périmètre sur les aides au logement (4 691M€) et des dépenses « FONJEP » écartées du programme 177 en 2016 pour 3,8 M€
+<!-- /tableau -->
 
 A périmètre constant25, la part des dépenses de guichet sur le total des dépenses d’intervention connaît une hausse plus franche, témoignant de la rigidification croissante des dépenses de la mission rendant de moins en moins mobilisable des marges de manœuvre permettant de limiter l’évolution tendancielle de la dépense (+ 7,4 pt à 90,8 %).
 
@@ -863,10 +853,8 @@ Le principal enjeu concernant les ressources de l’ANAH est lié à la volatili
 
 6,6 M€. Un prélèvement sur fonds de roulement devrait être opéré pour en restaurer l’équilibre.
 
-###### Tableau n° 6 : Volatilité des recettes de l’ANAH en 2016 (en M€)
-
 <!-- tableau id=p046-t233 pages=46 -->
-Tableau n° 6 :  Volatilité des recettes de l’ANAH en 2016 (en M€)
+- **Titre** : Tableau n° 6 :  Volatilité des recettes de l’ANAH en 2016 (en M€)
 
 |  | Budget initial 2016 | Prévision d’exécution 2016 | Budget initial 2017 |
 | --- | --- | --- | --- |
@@ -981,10 +969,8 @@ La mission ETL comporte 53 mesures fiscales rattachées à titre principal à la
 
 Le coût des dépenses fiscales rattachées à titre principal à la mission ETL est estimé à 13,024 Md€ en 201657. Les dépenses fiscales de la mission sont donc en baisse de 2.63 % par rapport à l’exercice 2015 où elles ont eu un coût estimé à 13,376 Md€. Les dépenses fiscales de la mission diminuent donc de 352 M€ entre 2015 et 2016. En 2017, la DLF anticipe une poursuite de la trajectoire de diminution de ces dépenses, avec un coût total des dépenses fiscales rattachées à titre principal à la mission de 12,78 Md€.
 
-###### Tableau n° 7 : Les dépenses fiscales de la mission ETL en M€
-
 <!-- tableau id=p053-t345 pages=53 -->
-Tableau n° 7 : Les dépenses fiscales de la mission ETL en M€
+- **Titre** : Tableau n° 7 : Les dépenses fiscales de la mission ETL en M€
 
 |  | Estimations 2015 | Estimations 2016 | Prévisions 2017 |
 | --- | --- | --- | --- |
@@ -992,9 +978,9 @@ Tableau n° 7 : Les dépenses fiscales de la mission ETL en M€
 | Programme 10959 | 101 | 103 | 104 |
 | Programme 135 | 13 275 | 12 921 | 12 673 |
 | Total | 13 376 | 13 024 | 12 777 |
-<!-- /tableau -->
 
-Source : PAP 2016 et PAP 2017
+- **Source** : PAP 2016 et PAP 2017
+<!-- /tableau -->
 
 La diminution du coût global des dépenses fiscales s’explique principalement par l’extinction progressive de dispositifs fiscaux (clôture du fait générateur) et la diminution des taux d’intérêts bancaire, rendant moins coûteux le recours à certains dispositifs. Les baisses de dépenses fiscales sont ainsi concentrées sur quelques dispositifs :
 

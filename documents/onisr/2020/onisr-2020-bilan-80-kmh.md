@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 # Bilan final de la mesure d’abaissement
 
@@ -37,7 +36,6 @@ sont labellisés par l’Autorité de la
 Statistique Publique
 
 <!-- p. 2 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### La mortalité routière sur les routes hors agglomération
 
@@ -54,7 +52,6 @@ Statistique Publique
 ## Source : IRTAD, données 2016 hors agglo hors autoroutes
 
 <!-- p. 3 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Tués 2012-2016 sur routes bidirectionnelles hors agglo
 
@@ -65,7 +62,6 @@ Statistique Publique
 - 63% de la mortalité routière est sur routes hors agglo (hors autoroutes) – 90% de la mortalité hors agglo (hors autoroutes) est sur routes bidirectionnelles
 
 <!-- p. 4 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ##### Les accidents les plus graves sont d’abord sur les belles routes, celles qui portent le plus de trafic
 
@@ -74,7 +70,6 @@ Statistique Publique
 Quand le réseau principal représente : -10% du linéaire RN+RD, il enregistre 38% des tués -20% du linéaire RN+RD, il enregistre 55% des tués -30% du linéaire RN+RD, il enregistre 64% des tués
 
 <!-- p. 5 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Historique de la mesure
 
@@ -95,7 +90,6 @@ Juillet 2015 à juillet 2017 : expérimentation sur 80km de réseau routier nati
 [^18]: 18 nouvelles mesures, dont celle-ci. – 1er juillet 2018 : entrée en vigueur de la mesure VMA80 – 24 Décembre 2019 : la Loi d’Orientation des Mobilités autorise les collectivités
 
 <!-- p. 6 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Les différents volets de suivi de la mesure VMA80
 
@@ -126,7 +120,7 @@ une situation contrastée selon les réseaux routiers :
 la baisse s’installe hors agglomération, alors que la mortalité est stable sur autoroutes
 
 <!-- tableau id=p007-t248 pages=7 -->
-et augmente en agglomération.
+- **Titre** : et augmente en agglomération.
 
 | Bilan de l'année 2018 | Accidents corporels | Tués à 30 jours | Blessés |
 | --- | --- | --- | --- |
@@ -173,7 +167,6 @@ Objectif -50%
 [^20]: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020
 
 <!-- p. 8 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Evolution de la mortalité en cumul sur 12 mois glissants
 
@@ -291,7 +284,6 @@ Evolution en base 100 du cumul 12 mois par type de réseau 2016 -2019 : hors agg
 hors agglo reste total
 
 <!-- p. 9 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Baisse de la mortalité sur les routes hors agglomération (hors autoroutes) depuis le 1er juillet 2018, comparée à la moyenne de
 
@@ -332,7 +324,6 @@ Moyenne des cumuls janvier-février 2013-2017 (294 tués)
 si on compare avec la moyenne des mêmes mois sur 2013-2017.
 
 <!-- p. 10 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 Légère hausse de la mortalité sur le reste du réseau depuis le 1er juillet 2018, comparée à la moyenne de référence 2013-2017
 
@@ -369,7 +360,6 @@ Moyenne des cumuls janvier-février 2013-2017 (183 tués)
 si on compare avec la moyenne des mêmes mois sur 2013-2017.
 
 <!-- p. 11 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Un observatoire spécifique pour évaluer l’impact sur les vitesses pratiquées
 
@@ -414,7 +404,6 @@ Evolution des vitesses moyennes mensuelles des véhicules légers et des poids l
 
 <!-- p. 13 -->
 <!-- entete-page: Evolution des vitesses pratiquées avant/après -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### (période juin 2018 –décembre 2019)
 
@@ -429,7 +418,6 @@ L’observatoire VMA80 est placé en 50 points loin des radars, en des lieux san
 VMA80 reste efficace.
 
 <!-- p. 14 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Profils de vitesse sur routes bidirectionnelles
 
@@ -448,14 +436,12 @@ km/h
 90
 
 <!-- p. 15 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Comparison des distributions de vitesses des véhicules légers entre juin 2018 et décembre 2019
 
 En décembre 2019, 58% des automobilistes conduisent encore au-delà de 80 km/h. 35% des automobilistes sont entre 80 et 90 km/h, 23% au-delà de 90 km/h.
 
 <!-- p. 16 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Evolution des temps inter véhiculaires avant/après
 
@@ -470,7 +456,6 @@ En décembre 2019, 58% des automobilistes conduisent encore au-delà de 80 km/h.
 La mesure n’a pas eu d’impact sur la constitution des pelotons de véhicules. La majorité de pelotons est exclusivement constituée par des véhicules légers.
 
 <!-- p. 17 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Un bilan socio-économique global positif de l’ordre de 700 millions € par an
 
@@ -490,7 +475,6 @@ Perte de
 
 <!-- p. 18 -->
 <!-- entete-page: Suivi des temps de parcours avant/après -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### (entre juin 2018 et juin 2019)
 
@@ -504,7 +488,6 @@ En semaine : - 8h, 17h - 10h-15h Le samedi :
 
 <!-- p. 19 -->
 <!-- entete-page: Suivi des temps de parcours avant/après -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### (entre juin 2018 et juin 2019)
 
@@ -522,7 +505,6 @@ Gain>2s Gain 1 à 2s Gain<1s Perte <1s Perte 1 à 2s Perte 2 à 3s Perte>3s
 
 <!-- p. 20 -->
 <!-- entete-page: Questionnaire sur le ressenti des usagers -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### avant/après mise en place de la mesure
 
@@ -549,22 +531,18 @@ Gain>2s Gain 1 à 2s Gain<1s Perte <1s Perte 1 à 2s Perte 2 à 3s Perte>3s
 - Pour les répondants les plus opposés, ils estiment que la mesure leur fait perdre au mieux moins de 2 minutes, au pire entre 2 et 5 minutes sur leur trajet habituel.
 
 <!-- p. 21 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### L’adhésion progresse tous publics …
 
 <!-- p. 22 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### … en particulier pour habitants des zones rurales
 
 <!-- p. 23 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Les femmes sont plus favorables à la mesure que les hommes
 
 <!-- p. 24 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Etude d’ATMO Auvergne Rhône Alpes sur les effets possibles de la mesure sur l’émission de polluants atmosphériques
 
@@ -573,16 +551,13 @@ Gain>2s Gain 1 à 2s Gain<1s Perte <1s Perte 1 à 2s Perte 2 à 3s Perte>3s
 - Il est attendu que la mesure : - Réduise les émissions de gaz à effets de serre (CO2) de maximum 3% - Réduise les émissions de polluants nocifs pour la santé Nox et particules fines (population vivant dans les 50m à l’axe routier) de maximum 7%. Le gain diminue quand le trafic poids lourd augmente.
 
 <!-- p. 25 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 # Tableaux annexes
 
 <!-- p. 26 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Mortalité sur routes hors agglomération, hors autoroutes
 
 <!-- p. 27 -->
-<!-- pied-page: 20 juillet 2020 Bilan final VMA80 données déf 2019–est 2020 -->
 
 ### Mortalité sur le reste du réseau routier

@@ -157,7 +157,7 @@ La politique de dédoublement a débuté en 2017. Son objectif était que 100 % 
 DANS LE SECTEUR PUBLIC HORS ÉDUCATION PRIORITAIRE
 
 <!-- tableau id=p012-t270 pages=12 -->
-ET ÉLÈVES SCOLARISÉS EN REP+ EN 2024
+- **Titre** : ET ÉLÈVES SCOLARISÉS EN REP+ EN 2024
 
 | (en points de pourcentage) | 2024 |
 | --- | --- |
@@ -168,9 +168,9 @@ ET ÉLÈVES SCOLARISÉS EN REP+ EN 2024
 | Manipuler des phonèmes | 14,2 |
 | Reconnaître les différentes écritures d’une lettre | 13,3 |
 | Connaître le nom des lettres et le son qu’elles produisent | 10,0 |
-<!-- /tableau -->
 
-Source : Note d’information de la DEPP n° 25-15, mars 2025, p. 3.
+- **Source** : Note d’information de la DEPP n° 25-15, mars 2025, p. 3.
+<!-- /tableau -->
 
 # En ce qui concerne les mathématiques, les écarts de performances varient entre 6,7 points (pour la compétence « Lire des nombres entiers ») et 22,7 points (pour la compétence « Résoudre des problèmes »).
 
@@ -179,7 +179,7 @@ Source : Note d’information de la DEPP n° 25-15, mars 2025, p. 3.
 DANS LE SECTEUR PUBLIC HORS ÉDUCATION PRIORITAIRE
 
 <!-- tableau id=p012-t450 pages=12 -->
-ET ÉLÈVES SCOLARISÉS EN REP+ EN 2024
+- **Titre** : ET ÉLÈVES SCOLARISÉS EN REP+ EN 2024
 
 | (en points de pourcentage) | 2024 |
 | --- | --- |
@@ -190,9 +190,9 @@ ET ÉLÈVES SCOLARISÉS EN REP+ EN 2024
 | Quantifier des collections | 8,3 |
 | Écrire des nombres entiers | 7,8 |
 | Lire des nombres entiers | 6,7 |
-<!-- /tableau -->
 
-Source : Note d’information de la DEPP n° 25-15, mars 2025, p. 3.
+- **Source** : Note d’information de la DEPP n° 25-15, mars 2025, p. 3.
+<!-- /tableau -->
 
 # Le nombre d’élèves par classe n’est généralement pas plafonné. Cependant, depuis la rentrée 2023, l’objectif du Gouvernement est de plafonner toutes les classes de grande section, CP et CE1, hors éducation prioritaire, à 24 élèves, pour
 
@@ -303,7 +303,7 @@ Si la politique de dédoublement n’a pas, au niveau national, dégradé le tau
 Les études menées par la DEPP montrent que la politique de dédoublement des classes n’a pas conduit, à l’échelle nationale, à une dégradation du taux d’encadrement des élèves scolarisés en dehors de l’éducation prioritaire. Cependant, les écarts de taux d’encadrement sont importants, du fait de la politique de dédoublement. En 2023, on comptait 22,8 élèves par classe dans l’enseignement public préélémentaire hors éducation prioritaire, contre 18,5 en Rep+ et 18,9 en Rep. Pour l’enseignement élémentaire public, on comptait 22,4 élèves par classe hors éducation prioritaire, contre 16,8 élèves par classe en Rep+ comme en Rep.
 
 <!-- tableau id=p018-t372 pages=18 -->
-ÉVOLUTION DU NOMBRE D’ÉLÈVES PAR CLASSE DANS L’ENSEIGNEMENT PUBLIC DU PREMIER DEGRÉ
+- **Titre** : ÉVOLUTION DU NOMBRE D’ÉLÈVES PAR CLASSE DANS L’ENSEIGNEMENT PUBLIC DU PREMIER DEGRÉ
 
 |  | Rep+ › 2015 | Rep+ › 2018 | Rep+ › 2020 | Rep+ › 2023 | Rep › 2015 | Rep › 2018 | Rep › 2020 | Rep › 2023 | Public hors éducation prioritaire › 2015 | Public hors éducation prioritaire › 2018 | Public hors éducation prioritaire › 2020 | Public hors éducation prioritaire › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -318,9 +318,9 @@ Les études menées par la DEPP montrent que la politique de dédoublement des c
 | CM2 | 23,1 | 22,3 | 22,0 | 21,6 | 23,4 | 22,7 | 21,9 | 21,5 | 24,4 | 24,3 | 24,0 | 23,4 |
 | Élémentaire | 22,6 | 17,4 | 16,7 | 16,8 | 22,8 | 19,2 | 16,8 | 16,8 | 23,7 | 23,5 | 23,0 | 22,4 |
 | Total | 22,9 | 19,2 | 18,2 | 17,4 | 23,0 | 20,5 | 18,4 | 17,5 | 24,1 | 23,9 | 23,2 | 22,5 |
-<!-- /tableau -->
 
-Source : données associées à la note d’information de la DEPP 24-01, https://www.education.gouv.fr/taille-des-classes-du-premier-degre-une-septieme-annee-de-baisse-consecutive-380577.
+- **Source** : données associées à la note d’information de la DEPP 24-01, https://www.education.gouv.fr/taille-des-classes-du-premier-degre-une-septieme-annee-de-baisse-consecutive-380577.
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: — 19 — -->
@@ -330,7 +330,7 @@ Le cas de la Meurthe-et-Moselle est emblématique de ces écarts. Entre la rentr
 ÉVOLUTION DU NOMBRE D’ÉLÈVES DU PREMIER DEGRÉ PUBLIC
 
 <!-- tableau id=p019-t169 pages=19 -->
-EN MEURTHE-ET-MOSELLE
+- **Titre** : EN MEURTHE-ET-MOSELLE
 
 |  | Constat rentrée › 2021 | Constat rentrée › 2022 | Constat rentrée › 2023 | Constat rentrée › 2024 | Évolution de la rentrée 2021 à la rentrée 2024 › Effectifs | Évolution de la rentrée 2021 à la rentrée 2024 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -339,14 +339,14 @@ EN MEURTHE-ET-MOSELLE
 | Total Rep et Rep+ | 6 900 | 6 542 | 6 534 | 6 268 | – 632 | – 9,2% |
 | Total hors Rep et Rep+ | 52 884 | 52 893 | 50 582 | 49 718 | – 3 166 | – 6,0% |
 | Total global | 59 784 | 58 862 | 57 326 | 55 986 | – 3 798 | – 6,4 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après la direction académique des services de l’éducation nationale de Meurthe-et-Moselle.
+- **Source** : commission des finances d’après la direction académique des services de l’éducation nationale de Meurthe-et-Moselle.
+<!-- /tableau -->
 
 ÉVOLUTION DU NOMBRE D’ÉCOLES DU PREMIER DEGRÉ PUBLIC
 
 <!-- tableau id=p019-t326 pages=19 -->
-EN MEURTHE-ET-MOSELLE
+- **Titre** : EN MEURTHE-ET-MOSELLE
 
 |  | Constat rentrée › 2021 | Constat rentrée › 2022 | Constat rentrée › 2023 | Constat rentrée › 2024 | Évolution de la rentrée 2021 à la rentrée 2024 › Écoles | Évolution de la rentrée 2021 à la rentrée 2024 › En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -356,9 +356,9 @@ EN MEURTHE-ET-MOSELLE
 | Total hors Rep et | 511 |  | 495 | 478 | – 33 | – 6,5% |
 | Rep+ |  | 503 |  |  |  |  |
 | Total global | 566 | 557 | 550 | 533 | – 33 | – 5,8 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après la direction académique des services de l’éducation nationale de Meurthe-et-Moselle.
+- **Source** : commission des finances d’après la direction académique des services de l’éducation nationale de Meurthe-et-Moselle.
+<!-- /tableau -->
 
 En ce qui concerne les fermetures de classes, le nombre de classes a baissé de 4,5 % hors éducation prioritaire entre la rentrée 2021 et la rentrée 2024, alors que le nombre d’élèves baissait de 6 %, soit un écart de 1,5 point. Le nombre de classes a baissé en Rep de 3,4 % sur la période, alors que le nombre d’élèves baissait de 8 %, soit un écart de 4,6 points. Le nombre de classes a donc proportionnellement baissé dans des proportions plus significatives hors éducation prioritaire qu’en Rep. Par contre, le nombre de classes de Rep+ a baissé de 14,9 % entre la rentrée 2021 et la rentrée 2024, chiffre légèrement supérieur à la baisse du nombre d’élèves en Rep+, qui était de 13,7 %.
 
@@ -368,7 +368,7 @@ En ce qui concerne les fermetures de classes, le nombre de classes a baissé de 
 ÉVOLUTION DU NOMBRE DE CLASSES DU PREMIER DEGRÉ PUBLIC
 
 <!-- tableau id=p020-t096 pages=20 -->
-EN MEURTHE-ET-MOSELLE
+- **Titre** : EN MEURTHE-ET-MOSELLE
 
 |  | Constat rentrée › 2021 | Constat rentrée › 2022 | Constat rentrée › 2023 | Constat rentrée › 2024 | Évolution de la rentrée 2021 à la rentrée 2024 › Classes | Évolution de la rentrée 2021 à la rentrée 2024 › En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -377,9 +377,9 @@ EN MEURTHE-ET-MOSELLE
 | Total Rep et Rep+ | 406 | 398 | 393 | 382 | – 24 | – 5,9% |
 | Total hors Rep et Rep+ | 2 352 | 2 349 | 2 308 | 2 245 | – 107 | – 4,5% |
 | Total global | 2 758 | 2 747 | 2 701 | 2 627 | – 131 | – 4,7 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après la direction académique des services de l’éducation nationale de Meurthe-et-Moselle.
+- **Source** : commission des finances d’après la direction académique des services de l’éducation nationale de Meurthe-et-Moselle.
+<!-- /tableau -->
 
 Il convient aussi de souligner que le dédoublement des classes de grande section a pu conduire à augmentation des effectifs des classes de petite section et de moyenne section, même si cela ne transparaît pas dans les moyennes nationales (1). De plus, le SNALC souligne que, « dans beaucoup d’écoles, le dédoublement a eu un effet domino sur l’organisation des autres classes, menant à la création de classes à niveaux multiples ou surchargeant certaines classes », ce qui est particulièrement sensible dans les écoles de taille réduite. Il est même arrivé que des doubles niveaux soient créés avec des élèves concernés par les classes dédoublées. Le rapporteur spécial tient à alerter sur les conséquences d’une surcharge des effectifs de classes de petite section et de moyenne section − causée par le dédoublement des classes de grande section − pour les plus jeunes enfants, qui ont besoin d’un accompagnement humain renforcé. La mise en œuvre de la politique de dédoublement dans les classes de grande section en éducation prioritaire ne doit pas se faire au détriment de l’organisation des autres classes de maternelle.
 
@@ -391,7 +391,7 @@ En ce qui concerne plus spécifiquement les écoles rurales, les études de la D
 <!-- entete-page: — 21 — -->
 
 <!-- tableau id=p021-t087 pages=21 -->
-ÉVOLUTION DU NOMBRE D’ÉLÈVES PAR CLASSE SELON LES ZONES GÉOGRAPHIQUES
+- **Titre** : ÉVOLUTION DU NOMBRE D’ÉLÈVES PAR CLASSE SELON LES ZONES GÉOGRAPHIQUES
 
 | Enseignement public | + | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -401,9 +401,9 @@ En ce qui concerne plus spécifiquement les écoles rurales, les études de la D
 | › Niveau élémentaire | Éducation prioritaire | 22,6 | 21,1 | 18,4 | 16,9 | 16,8 | 16,7 | 16,7 | 16,8 |
 | › | Public rural hors éducation prioritaire | 22,6 | 22,4 | 22,4 | 22,2 | 21,8 | 21,7 | 21,6 | 21,4 |
 | › | Public urbain hors éducation prioritaire | 24,4 | 24,3 | 24,3 | 24,1 | 23,8 | 23,5 | 23,3 | 23,1 |
-<!-- /tableau -->
 
-Source : données associées à la note d’information de la DEPP 24-01,https://www.education.gouv.fr/taille-des-classes-du-premier-degre-une-septieme-annee-de-baisse-consecutive-380577.
+- **Source** : données associées à la note d’information de la DEPP 24-01,https://www.education.gouv.fr/taille-des-classes-du-premier-degre-une-septieme-annee-de-baisse-consecutive-380577.
+<!-- /tableau -->
 
 Si les écoles rurales ne semblent pas avoir été désavantagées par la politique de dédoublement des classes, elles n’en ont pas profité, alors que certaines connaissent des difficultés comparables à celles des écoles situées en Rep et Rep+. Cette situation est due au fait que le dispositif Rep et Rep+, de par sa configuration, concerne principalement des zones urbaines (1). La construction de la carte des Rep et des Rep+ est fondée sur les caractéristiques des collèges dont les écoles relèvent et provoque le phénomène des écoles « orphelines ».  Il s’agit d’écoles dont les élèves connaissent des difficultés sociales équivalentes à ceux de l’éducation prioritaire mais qui sont sectorisés sur un collège non classé Rep+ ou Rep. La mission « Territoires et réussite », qui a rendu en 2019 son rapport au ministre de l’Éducation nationale, estimait que ce phénomène concernait 471 écoles scolarisant 55 126 élèves. Si, la majorité des écoles orphelines est située dans une commune urbaine (surtout dans un quartier labellisé « politique de la ville »), 20 % sont situées dans l’espace rural, principalement en rural éloigné (2).
 

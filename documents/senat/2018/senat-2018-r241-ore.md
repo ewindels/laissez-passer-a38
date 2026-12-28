@@ -1069,10 +1069,8 @@ Les bénéficiaires du dispositif ont été :
 
 En 2014 (année de démarrage du nouveau dispositif), 223 bacheliers en avaient bénéficié, 1 596 en 2015, 877 en 2016 et 1 060 en 2017. Ces chiffres demeurent modestes au regard des effectifs entrant dans l’enseignement supérieur et soulignent que seulement 10 % des candidats éligibles bénéficient in fine du dispositif.
 
-#### Les résultats du dispositif « Meilleurs bacheliers »
-
 <!-- tableau id=p048-t418 pages=48 -->
-Les résultats du dispositif « Meilleurs bacheliers »
+- **Titre** : Les résultats du dispositif « Meilleurs bacheliers »
 
 |  | Nombre de « meilleurs bacheliers » contactés | Nombre de propositions acceptées |
 | --- | --- | --- |
@@ -1080,9 +1078,9 @@ Les résultats du dispositif « Meilleurs bacheliers »
 | 2015 | 5 871 | 1 596 |
 | 2016 | 2 621 | 877 |
 | 2017 | 10 262 | 1 060 |
-<!-- /tableau -->
 
-Source : données DGSIP
+- **Source** : données DGSIP
+<!-- /tableau -->
 
 Ce dispositif est en outre légèrement perturbateur du fonctionnement d’APB (et demain, de Parcoursup) compte tenu de son calendrier : l’attente des résultats du baccalauréat qu’il suppose, oblige le recteur à réserver quelques places dans chacune des formations qui ne peuvent être mises à disposition de l’ensemble des candidats sur la plateforme et qui, si elles ne sont pas in fine attribuées aux meilleurs bacheliers à l’issue du délai de réponse qui leur est imparti, sont reversées dans le système.
 
@@ -2269,7 +2267,7 @@ L’article 7 (nouveau) est supprimé.
 Le projet de loi est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- tableau id=p097-t528 pages=97-100 -->
-Le sort des amendements examinés par la commission est retracé dans le tableau suivant :
+- **Titre** : Le sort des amendements examinés par la commission est retracé dans le tableau suivant :
 
 | Projet de loi relatif à l’orientation et à la réussite des étudiants | Projet de loi relatif à l’orientation et à la réussite des étudiants | Projet de loi relatif à l’orientation et à la réussite des étudiants | Projet de loi relatif à l’orientation et à la réussite des étudiants |
 | --- | --- | --- | --- |
@@ -3054,10 +3052,8 @@ L’étudiant doit valider toutes les matières du CBC et peut passer deux fois 
 
 ## TABLEAU COMPARATIF
 
-#### ___
-
 <!-- tableau id=p143-t131 pages=143 -->
-___
+- **Titre** : ___
 
 | Dispositions en |  | vigueur | Texte initial | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Texte adopté par la commission du Sénat en |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3379,7 +3375,7 @@ des établissements d’enseignement secondaire ou supérieur, français et étr
 Art. L. 650-1. – Pour les formations sélectives mentionnées au troisième alinéa de l’article L. 612-3, des modalités particulières d’admission destinées à assurer un recrutement diversifié des étudiants peuvent être mises en œuvre par les instituts et écoles extérieurs aux universités et par les grands établissements au sens du chapitre VII du titre Ier du livre VII de la présente partie. Ces modalités sont fixées par décret après avis du Conseil national de l’enseignement supérieur et de la recherche et, pour les formations conduisant au titre d’ingénieur, après avis de la commission des titres d’ingénieur.
 
 <!-- tableau id=p154-t491 pages=154 -->
-. . . . . . . . . . . . . . . . . . . . . .
+- **Titre** : . . . . . . . . . . . . . . . . . . . . . .
 
 |  |  |  | III. – (nouveau) Le | 29 |
 | --- | --- | --- | --- | --- |

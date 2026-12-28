@@ -28,7 +28,6 @@ errata: []
 # PLFRSS 2023
 
 <!-- p. 3 -->
-<!-- pied-page: PLFSS 2023 - Annexe 31 • 3 -->
 
 # SOMMAIRE
 
@@ -53,7 +52,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: Les prévisions pour l’exercice 2023 -->
-<!-- pied-page: 4 • PLFSS 2023 - Annexe 31 -->
 
 # INTRODUCTION
 
@@ -71,7 +69,6 @@ La présente annexe se focalisera donc sur la présentation de la trajectoire gl
 
 <!-- p. 5 -->
 <!-- entete-page: Les prévisions pour l’exercice 2023 -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 5 -->
 
 ## PARTIE 1 - Les prévisions pour l’exercice 2023
 
@@ -79,10 +76,8 @@ La présente annexe se focalisera donc sur la présentation de la trajectoire gl
 
 L’hypothèse de croissance du produit intérieur brut (PIB) retenue est de 1,0 % en 2023, après 2,7 % en 2022. Le rythme d’inflation reste toujours élevé, à 4,3% en 2023 au sens de l’indice des prix à la consommation hors tabac (IPCHT), après 5,4 % en 2022. À moyen terme, la croissance effective serait supérieure à son rythme potentiel de 1,35 % par an et atteindrait 1,6 % en 2024, puis 1,7 % en 2025 et 2026, tandis que l’inflation refluerait pour s’établir à 1,75 % par an à cet horizon. La masse salariale du secteur privé, principal déterminant de la progression des recettes, progresserait de 5,0 % en 2023, avant de revenir progressivement à son rythme tendanciel.
 
-###### Tableau 1 ● Principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe
-
 <!-- tableau id=p005-t236 pages=5 -->
-Tableau 1 ● Principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe
+- **Titre** : Tableau 1 ● Principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe
 
 |  | 2019 | 2020 | 2021 | 2022(p) | 2023(p) |
 | --- | --- | --- | --- | --- | --- |
@@ -94,7 +89,7 @@ Tableau 1 ● Principaux éléments retenus pour l’élaboration des prévision
 | › ONDAM | 2,7% | 9,4% | 8,7% | 2,6% | -1,2% |
 | › ONDAM hors Covid | 2,7% | 3,3% | 6,3% | 5,6% | 3,5% |
 
-* Masse salariale du secteur privé. Hors prime exceptionnelle de pouvoir d’achat et prime de partage de la valeur ajoutée, la progression serait de 8,4% en 2022 et de 4,8% en 2023. ** En moyenne annuelle, dont les effets en moyenne annuelle de la revalorisation anticipée au 1er juillet 2022 de 4,0%. En 2020, les pensions supérieures à 2000€ ont été revalorisées de 1,0% et les autres de 0,3 %.
+- **Note** : * Masse salariale du secteur privé. Hors prime exceptionnelle de pouvoir d’achat et prime de partage de la valeur ajoutée, la progression serait de 8,4% en 2022 et de 4,8% en 2023. ** En moyenne annuelle, dont les effets en moyenne annuelle de la revalorisation anticipée au 1er juillet 2022 de 4,0%. En 2020, les pensions supérieures à 2000€ ont été revalorisées de 1,0% et les autres de 0,3 %.
 <!-- /tableau -->
 
 ### 2. Trajectoire globale des comptes sociaux après les mesures du PLFRSS 2023
@@ -115,7 +110,6 @@ La durée d’assurance cible pour bénéficier du taux plein est maintenue à 4
 
 <!-- p. 6 -->
 <!-- entete-page: Les prévisions pour l’exercice 2023 -->
-<!-- pied-page: 6 • PLFSS 2023 - Annexe 31 -->
 
 ##### 2.1.2. Mesures d’accompagnement
 
@@ -155,7 +149,6 @@ Les seuils des principaux facteurs d’exposition aux risques professionnels ser
 
 <!-- p. 7 -->
 <!-- entete-page: Les prévisions pour l’exercice 2023 -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 7 -->
 
 Les branches professionnelles recenseront, avec la sécurité sociale, les métiers les plus exposés aux facteurs de risques ergonomiques : les postures pénibles, le port de charges lourdes et les vibrations mécaniques. Un Fonds d’investissement dans la prévention de l’usure professionnelle sera créé à destination de salariés exerçant ces métiers. Doté de 1 Md€ sur la durée du quinquennat, il financera des actions de sensibilisation, de prévention et de reconversion. L’impact financier de ces mesures est estimé à 0,05 Md€ en 2023 pour la branche AT-MP.
 
@@ -167,12 +160,9 @@ Parmi les aidants familiaux, nombreux sont ceux qui sont contraints de réduire 
 
 <!-- p. 8 -->
 <!-- entete-page: Les prévisions pour l’exercice 2023 -->
-<!-- pied-page: 8 • PLFSS 2023 - Annexe 3 -->
-
-###### Tableau 2 ● Tableau d’équilibre financier pour 2023 (en Md€)
 
 <!-- tableau id=p008-t111 pages=8 -->
-Tableau 2 ● Tableau d’équilibre financier pour 2023 (en Md€)
+- **Titre** : Tableau 2 ● Tableau d’équilibre financier pour 2023 (en Md€)
 
 | en Md€ | Maladie | AT-MP | Vieillesse | Famille | Autonomie | ROBSS | FSV | ROBSS+FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -195,7 +185,6 @@ Tableau 2 ● Tableau d’équilibre financier pour 2023 (en Md€)
 
 <!-- p. 9 -->
 <!-- entete-page: Les prévisions pour l’exercice 2023 -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 9 -->
 
 #### 2.2. Prévisions de recettes et de dépenses de l’ensemble des régimes de base et du FSV pour 2023
 
@@ -223,7 +212,6 @@ Après deux années d’amélioration, le déficit de la branche vieillesse des 
 
 <!-- p. 10 -->
 <!-- entete-page: Les prévisions pour l’exercice 2023 -->
-<!-- pied-page: 10 • PLFSS 2023 - Annexe 3 -->
 
 Les dépenses des régimes de base d’assurance-vieillesse et du FSV progresseraient ainsi de 4,5 %, chiffre qui serait supérieur à la progression des recettes de 4,0 %. En effet, les recettes continueraient d’être portées par l’évolution contemporaine des prix et des salaires, mais dans un contexte de ralentissement de l’activité, des créations d’emplois et des prix et des salaires. Le solde de la branche serait au demeurant directement affecté par les effets démographiques du vieillissement (augmentation de la taille des générations qui partent à la retraite, cf. partie dépenses) et notamment par la dégradation marquée du solde de la CNRACL.
 
@@ -235,7 +223,6 @@ Enfin, la branche AT-MP verrait son excédent s’établir à 2,2 Md€, soit un
 
 <!-- p. 11 -->
 <!-- entete-page: Les prévisions pour l’exercice 2023 -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 11 -->
 
 <!-- tableau id=p011-t070 pages=11 -->
 | Tableau 3 ● Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Maladie | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Vieillesse | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Famille | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › AT-MP | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Autonomie | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › Régimes de base (Md€) | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › % | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › FSV | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › ROBSS+FS V (Md€) | - Tableau 3<br>- Charges et produits nets des régimes de base, par branche, du FSV et de l’ensemble consolidé régimes de base et FSV en 2023 (en milliards d’euros) et évolution par rapport à 2022 › % |
@@ -271,13 +258,12 @@ Enfin, la branche AT-MP verrait son excédent s’établir à 2,2 Md€, soit un
 | › Produits financiers | 0,0 | 0,2 | 0,0 | 0,1 | 0,0 | 0,3 | \++ | 0,0 | 0,3 | \++ |
 | › Produits divers | 11,0 | 0,5 | 0,7 | 0,5 | 0,0 | 12,8 | 3,4 | 0,0 | 12,8 | 3,2 |
 | Résultat net | -7,2 | -3,9 | 1,3 | 2,2 | -1,3 | -8,8 |  | 1,3 | -7,5 |  |
-<!-- /tableau -->
 
-Note : les données prévisionnelles 2022 servant de base aux évolutions présentées dans ce tableau sont celles votées lors de la LFSS pour 2023 ; elles tiennent donc compte des mesures et ajustements de recettes votés par amendement. Concernant les recettes, le rendement de la CSG assise sur les revenus du capital ainsi que celui de la TVA ont été révisés par rapport à l’annexe 3 du PLFSS 2023 pour tenir compte des remontées comptables intervenues postérieurement (respectivement +0,6 Md€ et -0,8 Md€). Par ailleurs, venant partiellement contrebalancer ces moindres recettes de TVA, la CNAM s’est vue attribuer une fraction de TVA supplémentaire de 0,2 Md€ au titre de la compensation des dons de vaccins. Concernant les dépenses, est intégrée la dotation supplémentaire de 1 Md€ au titre de l’ONDAM 2022 votée en amendement.
+- **Note** : les données prévisionnelles 2022 servant de base aux évolutions présentées dans ce tableau sont celles votées lors de la LFSS pour 2023 ; elles tiennent donc compte des mesures et ajustements de recettes votés par amendement. Concernant les recettes, le rendement de la CSG assise sur les revenus du capital ainsi que celui de la TVA ont été révisés par rapport à l’annexe 3 du PLFSS 2023 pour tenir compte des remontées comptables intervenues postérieurement (respectivement +0,6 Md€ et -0,8 Md€). Par ailleurs, venant partiellement contrebalancer ces moindres recettes de TVA, la CNAM s’est vue attribuer une fraction de TVA supplémentaire de 0,2 Md€ au titre de la compensation des dons de vaccins. Concernant les dépenses, est intégrée la dotation supplémentaire de 1 Md€ au titre de l’ONDAM 2022 votée en amendement.
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: La dynamique des recettes et des dépenses -->
-<!-- pied-page: 12 • PLFSS 2023 - Annexe 3 -->
 
 ## PARTIE 2 - La dynamique des recettes et des dépenses
 
@@ -291,10 +277,8 @@ En 2023, l’ensemble des produits progresserait moins vite (+4,0 % après +5,3 
 
 La baisse de la contribution des cotisations sociales et de la CSG (notamment de la CSG sur les revenus d’activité) à l’évolution des recettes reflèterait une croissance moins dynamique de la masse salariale du secteur privé (+4,8 % après +8,4 %). De plus, s’agissant particulièrement des cotisations sociales, elles seraient encore freinées par le dynamisme attendu des allégements généraux, mais aussi par la baisse des cotisations maladie des travailleurs non-salariés prévue dans la loi du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat. Ce dernier effet est néanmoins neutre sur l’ensemble des recettes puisque compensé par l’affectation d’une fraction de TVA supplémentaire à la branche maladie venant par ailleurs contribuer à la hausse de l’agrégat impôts et taxes attendue à +6,7 %.
 
-###### Tableau 4 ● Détail des montants et de l’évolution des produits nets consolidés, par type de recette (champ ROBSS + FSV, en M€)
-
 <!-- tableau id=p012-t376 pages=12 -->
-Tableau 4 ● Détail des montants et de l’évolution des produits nets consolidés, par type de recette (champ ROBSS + FSV, en M€)
+- **Titre** : Tableau 4 ● Détail des montants et de l’évolution des produits nets consolidés, par type de recette (champ ROBSS + FSV, en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -315,7 +299,6 @@ Tableau 4 ● Détail des montants et de l’évolution des produits nets consol
 
 <!-- p. 13 -->
 <!-- entete-page: La dynamique des recettes et des dépenses -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 13 -->
 
 ##### 1.1.1. Les cotisations sociales
 
@@ -324,7 +307,7 @@ En 2023, les cotisations nettes seraient moins dynamiques (+3,5 % après +5,7 % 
 ###### Tableau 5 ● Les rendements de cotisations nettes par assiette de revenus (champ ROBSS + FSV)
 
 <!-- tableau id=p013-t183 pages=13 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -345,7 +328,7 @@ La CSG activité du secteur privé s’accroîtrait plus modérément qu’en 20
 ###### Tableau 6 ● Les rendements de CSG par assiettes de revenus (champ ROBSS + FSV)
 
 <!-- tableau id=p013-t473 pages=13 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -357,9 +340,9 @@ En millions d’euros
 | Consolidation de la CSG prise en charge dans le cadre de la PAJE Charges liées au non recouvrement | - 336 - 102 | - 283 -15,8 - 1 556 1420,6 | - 330 16,4 123 -107,9 | - 351 6,4 - 514 -517,6 | - 368 - 516 | 4,9 0,3 |
 | CSG nette | 100 418 | 95 537 -4,9 | 106 984 12,0 | 113 583 6,2 | 118 121 4,0 |  |
 |  | Source:DSS/SD6/6A |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : on désigne par « consolidée » le produit diminué du reversement de la CNAF aux régimes de base au titre des prises en charge dans le cadre de l’emploi d’une assistante maternelle.
+- **Note** : on désigne par « consolidée » le produit diminué du reversement de la CNAF aux régimes de base au titre des prises en charge dans le cadre de l’emploi d’une assistante maternelle.
+<!-- /tableau -->
 
 ##### 1.1.3. Les autres contributions, impôts et taxes
 
@@ -371,25 +354,23 @@ La taxe sur les salaires, la contribution sociale de solidarité des sociétés 
 
 <!-- p. 14 -->
 <!-- entete-page: La dynamique des recettes et des dépenses -->
-<!-- pied-page: 14 • PLFSS 2023 - Annexe 3 -->
 
 ###### Tableau 7 ● Les rendements de contributions sociales, impôts et taxes, hors CSG (champ ROBSS + FSV)
 
 <!-- tableau id=p014-t094 pages=14 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2019 | 2020 % | 2021 % | 2022 (p) % | 2023 (p) % |
 | Forfait social Prélèvements sur stock-options et attributions gratuites d'actions Contributions sur avantages de retraite et de préretraite Prélèvements social et de solidarité sur les revenus du capital Contribution sur les jeux et paris Contribution solidarité autonomie (CSA et CASA) Autres cotisations et contributions sociales diverses Total contributions sociales Taxes alcools, boissons non alcoolisées Taxe tabacs Taxe de solidarité additionnelle (TSA) et Taxes spéciales sur les contrats d'assurance (TSCA) TVA nette C.S.S.S Taxe sur les véhicules de société (ART 1010 CGI) Taxe sur les salaires Taxes médicaments Contribution tarifaire d'acheminement Autres impôts et taxes Total impôts et taxes | 5 252 568 329 9 295 - 408 6 861 4 442 13 022 3 357 41 023 3 898 767 12 308 942 1 598 54 81 412 | 5 428 3,3 756 33,1 283 - 14,2 - 19 - 313,8 264 - 10,6 - 502 23,0 7 214 5,1 4 194 - 5,6 14 841 14,0 3 579 6,6 36 827 - 10,2 4 107 5,4 801 4,4 14 537 18,1 1 008 6,9 1 665 4,2 1 030 1 800,5 82 588 1,4 | 5 136 - 5,4 879 16,4 312 10,2 - 7 328 24,1 2 881 451 - 10,2 9 980 38,3 4 432 5,7 14 738 - 0,7 3 474 - 2,9 44 312 20,3 3 664 - 10,8 756 - 5,6 15 380 5,8 963 - 4,4 1 721 3,4 570 - 44,7 90 011 9,0 | 5 881 14,5 881 0,1 296 - 5,1 - 360 10,0 3 073 6,7 408 - 9,4 10 899 9,2 4 300 - 3,0 13 929 - 5,5 3 765 8,4 45 753 3,3 4 375 19,4 732 - 3,1 16 502 7,3 978 1,5 1 643 - 4,5 1 502 163,6 93 479 3,9 | 6 043 2,8 921 4,6 299 1,2 - 416 15,5 3 235 5,3 416 1,8 11 330 4,0 4 360 1,4 14 145 1,5 3 786 0,6 50 647 10,7 4 613 5,5 760 3,7 17 418 5,6 1 026 4,9 1 702 3,6 1 309 - 12,9 99 766 6,7 |
 | Total brut | 88 274 | 89 802 1,7 | 99 992 11,3 | 104 378 4,4 | 111 096 6,4 |
-<!-- /tableau -->
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: 1.2. Schéma de la répartition des impositions affectées à la sécurité sociale en 2023 La dynamique des recettes et des dépenses -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 15 -->
 
 En millions d'euros
 
@@ -609,7 +590,6 @@ Contribution tarifaire d'acheminement 1 643
 
 <!-- p. 16 -->
 <!-- entete-page: La dynamique des recettes et des dépenses -->
-<!-- pied-page: 16 • PLFSS 2023 - Annexe 3 -->
 
 ### 2. Dépenses
 
@@ -629,7 +609,7 @@ En 2023, l’impact de la crise sanitaire diminuerait encore fortement (1,0 Md�
 #### 2.1. Les prestations légales sont le principal déterminant de l’évolution de l’ensemble des dépenses
 
 <!-- tableau id=p016-t485 pages=16 -->
-L’évolution des prestations dépend de déterminants différents selon le risque couvert.
+- **Titre** : L’évolution des prestations dépend de déterminants différents selon le risque couvert.
 
 | Tableau 9 ● Répartition des prestations légales par branche (M€) | - Tableau 9<br>- Répartition des prestations légales par branche (M€) | - Tableau 9<br>- Répartition des prestations légales par branche (M€) | - Tableau 9<br>- Répartition des prestations légales par branche (M€) | - Tableau 9<br>- Répartition des prestations légales par branche (M€) | - Tableau 9<br>- Répartition des prestations légales par branche (M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -649,7 +629,6 @@ L’évolution des prestations dépend de déterminants différents selon le ris
 
 <!-- p. 17 -->
 <!-- entete-page: La dynamique des recettes et des dépenses -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 17 -->
 
 ##### 2.1.1. Les prestations vieillesse
 
@@ -679,7 +658,6 @@ Ce montant n’est pas modifié par le présent projet de loi de financement rec
 
 <!-- p. 18 -->
 <!-- entete-page: La dynamique des recettes et des dépenses -->
-<!-- pied-page: 18 • PLFSS 2023 - Annexe 3 -->
 
 ##### 2.1.3. Les prestations familiales
 
@@ -703,10 +681,8 @@ Le volet de la réforme visant à une meilleure prise en compte de la pénibilit
 
 Par ailleurs, la création de l’assurance-vieillesse des aidants (cf. le 2.1.2) financée par la branche autonomie se traduirait par un transfert à sa charge de 0,04 Md€ mais serait globalement neutre puisqu’entièrement au bénéfice de la branche vieillesse.
 
-###### Tableau 10 ● Transferts nets versés par les régimes de base et le FSV (M€)
-
 <!-- tableau id=p018-t449 pages=18 -->
-Tableau 10 ● Transferts nets versés par les régimes de base et le FSV (M€)
+- **Titre** : Tableau 10 ● Transferts nets versés par les régimes de base et le FSV (M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -721,18 +697,14 @@ Tableau 10 ● Transferts nets versés par les régimes de base et le FSV (M€)
 
 <!-- p. 19 -->
 <!-- entete-page: Annexe -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 19 -->
 
 ## Annexe
 
 <!-- p. 20 -->
 <!-- entete-page: Evolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: 20 • PLFSS 2023 - Annexe 31 -->
-
-###### Tableau 10 ● Répartition des impositions affectées à la sécurité sociale entre 2010 et 2023
 
 <!-- tableau id=p020-t090 pages=20-23 -->
-Tableau 10 ● Répartition des impositions affectées à la sécurité sociale entre 2010 et 2023
+- **Titre** : Tableau 10 ● Répartition des impositions affectées à la sécurité sociale entre 2010 et 2023
 
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2023 | Montants prévisions 2022 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 2013 | 2014 2013 | 2012 2011 | 2012 2011 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,10 +764,8 @@ Tableau 10 ● Répartition des impositions affectées à la sécurité sociale 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 23 -->
 
 <!-- p. 24 -->
-<!-- pied-page: 24 • PLFSS 2023 - Annexe 31 -->
 
 <!-- tableau id=p024-t078 pages=24 -->
 |  | NATURE IMPOSITION › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Organisme en charge du recouvrement › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2023 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2022 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2023 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2022 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2021 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2020 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2019 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2018 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2017 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2016 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2015 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2014 2013 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2014 2013 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2012 2011 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2012 2011 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2010 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL |
@@ -813,7 +783,6 @@ Tableau 10 ● Répartition des impositions affectées à la sécurité sociale 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- pied-page: PLFSS 2023 - Annexe 3 • 25 -->
 
 Organisme en
 

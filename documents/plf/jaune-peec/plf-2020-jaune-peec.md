@@ -287,10 +287,8 @@ La réduction significative et durable des frais de fonctionnement du réseau é
 
 La convention du 16 janvier 2018 précise les enveloppes minimales et maximales pour chaque catégorie d’emploi :
 
-### a. Aides aux personnes morales
-
 <!-- tableau id=p014-t162 pages=14 -->
-a.  Aides aux personnes morales
+- **Titre** : a.  Aides aux personnes morales
 
 | Emploi | Dénomination | enveloppes minimales › 2018 | enveloppes minimales › 2019 | enveloppes minimales › 2020 | enveloppes minimales › 2021 | enveloppes minimales › 2022 | enveloppes maximales › 2018 | enveloppes maximales › 2019 | enveloppes maximales › 2020 | enveloppes maximales › 2021 | enveloppes maximales › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,13 +311,11 @@ a.  Aides aux personnes morales
 | › Fracture territoriale | Prêts Subventions * | 126 | 150 | 250 | 486 | 488 |  |  |  |  |  |
 | › Contreparties des programmes RU (dont AFL) | Prêts Subventions |  |  |  |  |  |  | 50 | 40 | 109 | 75 |
 
-* Nota : pour la fracture territoriale et la vente HLM, la répartition entre années est une évaluation indicative à date.
+- **Note** : * Nota : pour la fracture territoriale et la vente HLM, la répartition entre années est une évaluation indicative à date.
 <!-- /tableau -->
 
-### b. Aides aux personnes physiques
-
 <!-- tableau id=p014-t561 pages=14 -->
-b. Aides aux personnes physiques
+- **Titre** : b. Aides aux personnes physiques
 
 | Emploi | Dénomination | enveloppes minimales › 2018 | enveloppes minimales › 2019 | enveloppes minimales › 2020 | enveloppes minimales › 2021 | enveloppes minimales › 2022 | enveloppes maximales › 2018 | enveloppes maximales › 2019 | enveloppes maximales › 2020 | enveloppes maximales › 2021 | enveloppes maximales › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -328,20 +324,18 @@ b. Aides aux personnes physiques
 | Rénovation énergétique au parc privé | Subventions* | 30 | 70 | 100 | 150 | 150 |  |  |  |  |  |
 | Autres emplois personnes physiques |  |  |  |  |  |  | 243 | 223 | 213 | 208 | 203 |
 
-* une utilisation sous forme de prêts serait le cas échéant comptabilisée en équivalent-subvention
+- **Note** : * une utilisation sous forme de prêts serait le cas échéant comptabilisée en équivalent-subvention
 <!-- /tableau -->
 
-### c. Politiques publiques nationales
-
 <!-- tableau id=p014-t742 pages=14 -->
-c.  Politiques publiques nationales
+- **Titre** : c.  Politiques publiques nationales
 
 | Emploi | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Programmes de rénovation urbaine * | 692 | 692 | 692 | 692 | 692 |
 | ANIL/ADIL | 9 | 9 | 9 | 9 | 9 |
 
-* Nota : La facilité de trésorerie pour l’ANRU de 180 M€ non versée en 2017 sera décaissable à tout moment.
+- **Note** : * Nota : La facilité de trésorerie pour l’ANRU de 180 M€ non versée en 2017 sera décaissable à tout moment.
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -367,10 +361,8 @@ Afin de renforcer l’effort en faveur de l’accès au logement, à l’emploi 
 
 Une contribution exceptionnelle au Fonds national des aides à la pierre (FNAP), à hauteur de 300 M€ annuels (soit 900 M€ au total), vise également à conforter l’équilibre d’exploitation des organismes de logement social sur les exercices 2020, 2021 et 2022. Elle est versée dans son intégralité avant le 30 juin de chaque année.
 
-#### Tableau emploi-ressources du PIV
-
 <!-- tableau id=p015-t489 pages=15-16 -->
-Tableau emploi-ressources du PIV
+- **Titre** : Tableau emploi-ressources du PIV
 
 | AXES PLAN D'INVESTISSEMENT Après contribution impact RLS | + | Dispositif › Nombre estimé Lgts/familles | Dispositif › Nombre estimé Lgts/familles | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › prêts bonifiés | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › fonds propres | Investissement Montant (M€) › subventions | Investissement Montant (M€) › subventions | Investissement Montant (M€) › TOTAL en M€ | Investissement Montant (M€) › TOTAL en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -423,10 +415,8 @@ Enfin, la distribution de nouvelles aides dans le cadre du PIV induisant des co�
 
 Ce financement a nécessité une actualisation du tableau emploi – ressources de la convention quinquennale 2018-2022 :
 
-#### Tableau emplois – ressources nouvelle (NCQ révisée)
-
 <!-- tableau id=p017-t150 pages=17-18 -->
-Tableau emplois – ressources nouvelle (NCQ révisée)
+- **Titre** : Tableau emplois – ressources nouvelle (NCQ révisée)
 
 | PEEC, PEEC Garantie et Fonctionnement (en M€ constants) Avenant PIV avec Impact compensation RLS 350 M€ en EQS | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -521,9 +511,9 @@ Pour le premier exercice d’exécution, les ressources s’élèvent à 2 805 M
 | › Emprunt CDC pour logement social |  | 37 | - | -145 | -145 |  |
 | › Emprunt CDC pour l’AFL |  | - | - | 0 | 0 |  |
 | Total Ressources PEEC |  | 3399 | 3176,17 | 2805 | -371 | -11,70 % |
-<!-- /tableau -->
 
-Source : Action Logement, rapport d’exécution de la convention quinquennale
+- **Source** : Action Logement, rapport d’exécution de la convention quinquennale
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2020 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 19 -->
@@ -586,7 +576,7 @@ Source Action Logement (bilan 2018) – valeurs en décaissement
 Source Action Logement (bilan 2018) – valeurs en engagements
 
 <!-- tableau id=p020-t451 pages=20 -->
-• Les financements de politiques nationales s’élèvent à 520 M€. La sous –exécution s’explique par le retard pris sur le NPNRU.
+- **Titre** : • Les financements de politiques nationales s’élèvent à 520 M€. La sous –exécution s’explique par le retard pris sur le NPNRU.
 
 | Politiques nationales (engagements) | 2018 › Objectif | 2018 › Réalisé |
 | --- | --- | --- |

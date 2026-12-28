@@ -2059,16 +2059,16 @@ L’arrivée à échéance prochaine des autorisations délivrées à plusieurs 
 <!-- entete-page: — 89 — -->
 
 <!-- tableau id=p089-t088 pages=89 -->
-ÉCHÉANCE DES AUTORISATIONS DES CHAÎNES PRIVÉES NATIONALES DE LA TNT
+- **Titre** : ÉCHÉANCE DES AUTORISATIONS DES CHAÎNES PRIVÉES NATIONALES DE LA TNT
 
 | Chaîne | Entrée en vigueur de l’autorisation | Échéance maximale |
 | --- | --- | --- |
 | Canal + TF1 M6 | 6 décembre 1983 5 décembre 2023 15 avril 1987 (ou 6 mai 2008 en HD) 5 mai 2023 1er mars 1987 (ou 6 mai 2008 en HD) 5 mai 2023 |  |
 | › Chaînes TNT autorisées en 2003 et lancées en 2005 : C8, W9, TMC, TFX, NRJ 12, CStar, Gulli, LCI, Paris Première Chaînes TNT autorisées et lancées en 2005 : BFM TV, CNews, Planète +, Canal + Cinéma, Canal + Sport | 31 mars 2005 30 mars 2025 1er septembre 2005 31 août 2025 |  |
 | ›› Chaînes TNT lancées en 2012 : TF1 Séries Films, L’Équipe, 6ter, RMC Story, RMC Découverte, Chérie 25 | 12 décembre 2012 11 décembre 2027 |  |
-<!-- /tableau -->
 
-Source : Direction générale des médias et des industries culturelles du ministère de la Culture.
+- **Source** : Direction générale des médias et des industries culturelles du ministère de la Culture.
+<!-- /tableau -->
 
 Aussi le présent article supprime-t-il la limitation imposée par le dernier alinéa du I de l’article 28-1 précité, ayant ainsi pour effet de permettre à l’ARCOM de renouveler encore une fois, pour cinq ans, leurs autorisations sans appel à candidatures. Toutefois, en séance, le Sénat a apporté une limitation à cette possibilité nouvelle de prolongation, en prévoyant que cette dernière devait être la contrepartie d’engagements de la chaîne en matière d’amélioration de la qualité de la diffusion hertzienne ou de la couverture du territoire.
 
@@ -3446,10 +3446,8 @@ M. Martin Signoux, manager chargé des affaires publiques, et M. Mathieu Fritsch
 <!-- p. 145 -->
 <!-- entete-page: — 145 — -->
 
-# ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
-
 <!-- tableau id=p145-t163 pages=145 -->
-ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
+- **Titre** : ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
 
 | Projet de loi | Dispositions en vigueur modifiées | Dispositions en vigueur modifiées |
 | --- | --- | --- |

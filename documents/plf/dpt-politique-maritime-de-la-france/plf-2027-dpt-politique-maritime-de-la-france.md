@@ -348,7 +348,7 @@ Les objectifs de la SNML correspondant à cet axe sont :
 ### Effort de protection des espaces naturels terrestres et maritimes
 
 <!-- tableau id=p018-t327 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,7 +477,7 @@ Les objectifs de la SNML correspondant à cet axe sont :
 ### Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique
 
 <!-- tableau id=p025-t354 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,7 +590,7 @@ Les objectifs de la SNML correspondant à cet axe sont :
 ### Part de marché des grands ports maritimes
 
 <!-- tableau id=p030-t327 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -632,7 +632,7 @@ Pour les années 2026 à 2029, les cibles minimales sont reconduites à hauteur 
 ### Taux d'emploi des anciens élèves des établissements d'enseignement maritime 6 mois après leur sortie de formation
 
 <!-- tableau id=p031-t336 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,7 +670,7 @@ L’objectif est donc de proposer une cible à 70 % pour le taux d’emploi des 
 ### Evolution de l'emploi et de la flotte de commerce maritime
 
 <!-- tableau id=p032-t281 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -726,7 +726,7 @@ Comme expliqué ci-dessus, la croissance de la flotte explique celle de la jauge
 ### Contrôles menés par les administrations de l’État dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p033-t367 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -758,7 +758,7 @@ Une cible de 100 % est attribuée à cet indicateur, l’objectif étant que les
 ### Efficacité des contrôles des pêches réalisés
 
 <!-- tableau id=p034-t177 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -805,7 +805,7 @@ L’atteinte de cette cible à 60 % constituerait déjà un niveau satisfaisant 
 ### Contrôles menés par le dispositif de contrôle et de surveillance des affaires maritimes (DCS) dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p035-t257 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,7 +869,7 @@ Les objectifs de la SNML correspondant à cet axe sont : « Porter des positions
 ### Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p039-t341 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,7 +915,7 @@ L’axe 6 du DPT est transversal à l’ensemble de la SNML. Il ne se rattache p
 ### Ratio entre le nombre de personnes sauvées et assistées après une opération de sauvetage coordonnée par les CROSS
 
 <!-- tableau id=p043-t341 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,7 +956,7 @@ La cible >98 constitue un seuil admis en dessous duquel, s’il se maintient sur
 ### Contrôle des navires
 
 <!-- tableau id=p044-t177 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1003,7 +1003,7 @@ Le taux de 1 % est retenu car on constate très peu d’infractions pouvant êtr
 ### Taux de vérification des signalements de pollutions marines par moyens habilités
 
 <!-- tableau id=p044-t749 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,7 +1122,7 @@ Au global, entre l’exécution 2025 et la LFI 2026, les crédits de contributio
 ### PROGRAMME P110 – Aide économique et financière au développement
 
 <!-- tableau id=p050-t190 pages=50 -->
-Mission : Aide publique au développement Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1175,7 +1175,7 @@ La dernière reconstitution du FFEM a eu lieu en 2023 avec un volume d’engagem
 ### PROGRAMME P112 – Impulsion et coordination de la politique d'aménagement du territoire
 
 <!-- tableau id=p052-t190 pages=52 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1253,7 +1253,7 @@ Par ailleurs et comme indiqué précédemment, l’ANCT participe également au 
 ### PROGRAMME P113 – Paysages, eau et biodiversité
 
 <!-- tableau id=p054-t359 pages=54 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1378,7 +1378,7 @@ La gestion courante des terrains du CELRL est confiée en priorité aux collecti
 ### PROGRAMME P119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
 <!-- tableau id=p058-t578 pages=58 -->
-Mission : Relations avec les collectivités territoriales Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Relations avec les collectivités territoriales Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1417,7 +1417,7 @@ Le transfert de la compétence relative aux ports maritimes ainsi que des servic
 ### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p060-t190 pages=60 -->
-Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1506,7 +1506,7 @@ Par ailleurs, dans le cadre de la 3e Conférence des Nations unies pour l’Océ
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p062-t594 pages=62 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Laurence MARION, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1539,7 +1539,7 @@ Le SGMer exerce également la direction du Centre opérationnel de la fonction g
 La masse salariale du SGMer, inscrite en loi de finances initiale, est intégrée à l’enveloppe globale allouée aux commissions rattachées aux services centraux (sous-action : « commissions rattachées aux services centraux »).
 
 <!-- tableau id=p063-t536 pages=63 -->
-Crédits de titre 2
+- **Titre** : Crédits de titre 2
 
 |  | Exécution 2025 | Prévision 2026 | Prévision 2027 |
 | --- | --- | --- | --- |
@@ -1548,10 +1548,8 @@ Crédits de titre 2
 | Total T2 | 1 264 874 | 1 402 246 | 1 315 358 |
 <!-- /tableau -->
 
-#### Action 10 – SOUTIEN – crédits HT2
-
 <!-- tableau id=p063-t636 pages=63 -->
-Action 10 – SOUTIEN – crédits HT2
+- **Titre** : Action 10 – SOUTIEN – crédits HT2
 
 | Crédits exécutés 2025 › AE | Crédits exécutés 2025 › CP | Crédits LFI 2026 › AE | Crédits LFI 2026 › CP | Crédits PLF 2027 › AE | Crédits PLF 2027 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1568,7 +1566,7 @@ En complément des crédits budgétaires, le SGMer bénéficie de fonds de conco
 ### PROGRAMME P146 – Équipement des forces
 
 <!-- tableau id=p064-t200 pages=64 -->
-Mission : Défense Responsable du programme : Général d'armée aérienne Fabien MANDON / Patrick PAILLOUX, Chef d'état-major des armées / Délégué général pour l'armement
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée aérienne Fabien MANDON / Patrick PAILLOUX, Chef d'état-major des armées / Délégué général pour l'armement
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1614,7 +1612,7 @@ Le programme « Maîtrise des fonds marins » (MFM) porté par le ministère des
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p065-t359 pages=65 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1693,7 +1691,7 @@ Les unités nautiques de la gendarmerie départementale assurent en outre des mi
 ### PROGRAMME P159 – Expertise, information géographique et météorologie
 
 <!-- tableau id=p068-t190 pages=68 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Brice HUET, Commissaire général au développement durable
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Brice HUET, Commissaire général au développement durable
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1731,7 +1729,7 @@ Météo-France teste l’utilisation d’autres sources de données issues de ca
 ### PROGRAMME P161 – Sécurité civile
 
 <!-- tableau id=p069-t435 pages=69 -->
-Mission : Sécurités Responsable du programme : Julien MARION, Directeur général de la sécurité civile et de la gestion des crises
+- **Titre** : Mission : Sécurités Responsable du programme : Julien MARION, Directeur général de la sécurité civile et de la gestion des crises
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1763,7 +1761,7 @@ Une doctrine de formation à l’appontage au profit de l’ensemble des bases m
 ### PROGRAMME P162 – Interventions territoriales de l'État
 
 <!-- tableau id=p070-t577 pages=70 -->
-Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1880,7 +1878,7 @@ L’action « refondation de Mayotte » contribue en particulier au soutien à l
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p073-t480 pages=73 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Jean-Luc Moullet, Directeur général de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Jean-Luc Moullet, Directeur général de la recherche et de l'innovation
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1955,7 +1953,7 @@ Les régions polaires sont devenues des espaces stratégiques majeurs au XXIᵉ 
 ### PROGRAMME P174 – Énergie, climat et après-mines
 
 <!-- tableau id=p076-t255 pages=76 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de l'énergie et du climat
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de l'énergie et du climat
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2064,7 +2062,7 @@ Les études d’acquisition de nouvelles connaissances sur le milieu marin et su
 ### PROGRAMME P175 – Patrimoines
 
 <!-- tableau id=p079-t371 pages=79 -->
-Mission : Culture Responsable du programme : Delphine Christophe, Directrice générale des patrimoines et de l'architecture
+- **Titre** : Mission : Culture Responsable du programme : Delphine Christophe, Directrice générale des patrimoines et de l'architecture
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2139,7 +2137,7 @@ Un fonds de concours spécifique a été créé en 2013 pour permettre au DRASSM
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p081-t256 pages=81 -->
-Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2226,7 +2224,7 @@ Sur la façade maritime Nord, les small boats constituent désormais le principa
 ### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p084-t190 pages=84 -->
-Mission : Défense Responsable du programme : Général d'armée aérienne Fabien Mandon, Chef d'état-major des Armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée aérienne Fabien Mandon, Chef d'état-major des Armées
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2287,7 +2285,7 @@ La diminution constatée entre la LFI et l’exécuté 2025 provient de l’acti
 ### PROGRAMME P181 – Prévention des risques
 
 <!-- tableau id=p086-t190 pages=86 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Régine ENGSTROM, Directrice générale de la prévention des risques par intérim
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Régine ENGSTROM, Directrice générale de la prévention des risques par intérim
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2339,7 +2337,7 @@ Les crédits mobilisés pour la prévention des risques d’origine marine relè
 ### PROGRAMME P190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
 <!-- tableau id=p088-t190 pages=88 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Brice HUET, Commissaire général au développement durable
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Brice HUET, Commissaire général au développement durable
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2383,7 +2381,7 @@ Les moyens, auparavant portés par les programmes 181 « Prévention des risques
 ### PROGRAMME P193 – Recherche spatiale
 
 <!-- tableau id=p089-t345 pages=89 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2455,7 +2453,7 @@ Connect by CNES signe également des conventions avec les territoires ultramarin
 ### PROGRAMME P197 – Régimes de retraite et de sécurité sociale des marins
 
 <!-- tableau id=p093-t386 pages=93 -->
-Mission : Régimes sociaux et de retraite Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
+- **Titre** : Mission : Régimes sociaux et de retraite Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2491,7 +2489,7 @@ La convention d’objectifs et de gestion (COG) portant sur la période 2022-202
 ### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p094-t669 pages=94 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2567,7 +2565,7 @@ Les crédits prévus pour cette sous-action 43-02 en 2026 (67,5 M€ d’AE et d
 ### PROGRAMME P205 – Mer, pêche et aquaculture
 
 <!-- tableau id=p097-t190 pages=97 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2666,7 +2664,7 @@ En parallèle à ces actions historiques, la DGAMPA participe activement aux tra
 ### PROGRAMME P206 – Sécurité et qualité sanitaires de l'alimentation
 
 <!-- tableau id=p101-t190 pages=101 -->
-Mission : Agriculture et alimentation Responsable du programme : Marie-Christine LE GAL, Directrice générale de l'alimentation
+- **Titre** : Mission : Agriculture et alimentation Responsable du programme : Marie-Christine LE GAL, Directrice générale de l'alimentation
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2722,7 +2720,7 @@ L’enveloppe affectée à l’IFREMER, revalorisée en 2026 à hauteur de 3 M�
 ### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
 <!-- tableau id=p103-t542 pages=103 -->
-Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2807,7 +2805,7 @@ L’engagement financier pluriannuel total (sur la période 2026-2028) pour cet 
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p106-t614 pages=106 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2938,7 +2936,7 @@ Entre 2022 et 2025, les équipes se sont progressivement renforcées, à la fois
 ### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
 <!-- tableau id=p110-t542 pages=110 -->
-Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Florian COLAS, Directeur général des douanes et droits indirects
+- **Titre** : Mission : Gestion des finances publiques et lutte contre les fraudes Responsable du programme : Florian COLAS, Directeur général des douanes et droits indirects
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3026,7 +3024,7 @@ Elle est également particulièrement impliquée dans la lutte contre la pêche 
 ### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p113-t295 pages=113 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Étienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Étienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3067,7 +3065,7 @@ L’évaluation de la contribution financière de ces deux actions est calculée
 ### PROGRAMME P362 – Ecologie – mise en extinction du plan de relance
 
 <!-- tableau id=p114-t476 pages=114 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Louis PASQUIER de FRANCLIEU, Sous-directeur à la direction du Budget
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Louis PASQUIER de FRANCLIEU, Sous-directeur à la direction du Budget
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3122,7 +3120,7 @@ S’agissant de la transformation numérique, les projets phares financés dans 
 ### PROGRAMME P380 – Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p115-t693 pages=115 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l'aménagement, du logement et de la nature
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l'aménagement, du logement et de la nature
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3193,7 +3191,7 @@ Les projets financés concernent l’ensemble des façades et bassins maritimes,
 ### PROGRAMME P424 – Financement des investissements stratégiques
 
 <!-- tableau id=p118-t307 pages=118 -->
-Mission : Investir pour la France de 2030 Responsable du programme : Bruno BONNELL, Secrétaire général pour l'investissement
+- **Titre** : Mission : Investir pour la France de 2030 Responsable du programme : Bruno BONNELL, Secrétaire général pour l'investissement
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

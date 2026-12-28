@@ -423,7 +423,7 @@ EPA : établissement public administratif ; EPIC : établissement public indu
 Le champ des opérateurs se caractérise par une grande hétérogénéité quant à leur taille, allant de 5  ETPT sous plafond pour l’Institut des études et de la recherche pour le droit et le justice (IERDJ) à 49  147 ETPT sous plafond pour Pôle emploi, opérateur qui dispose des effectifs les plus importants. 50 % des opérateurs ou catégories d’opérateurs comptent moins de 250 emplois.
 
 <!-- tableau id=p016-t492 pages=16 -->
-ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateur
+- **Titre** : ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateur
 
 | Nb et % d’opérateurs | de 0 à 49 | de 49 à 249 | de 250 à 499 | de 500 à 1 999 | de 2 000 à 5 000 | plus de 5000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -454,10 +454,8 @@ ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateu
 
 #### UNE DIVERSITÉ QUANT AU POIDS DES SUBVENTIONS DE L’ÉTAT
 
-#### Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 20 519 M€ en crédits de paiements dans le PLF 2024, soit 58 % des crédits de SCSP.
-
 <!-- tableau id=p017-t178 pages=17 -->
-Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 20 519 M€ en crédits de paiements dans le PLF 2024, soit 58 % des crédits de SCSP.
+- **Titre** : Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 20 519 M€ en crédits de paiements dans le PLF 2024, soit 58 % des crédits de SCSP.
 
 | SCSP en CP | LFI 2023 SCSP | PLF 2024 SCSP | Nbre d’opérateurs | Pourcentage du total de SCSP 2024 |
 | --- | --- | --- | --- | --- |
@@ -484,10 +482,8 @@ Le champ des opérateurs de l’État se caractérise également par une grande 
 
 Source : PAP 2024 (somme des CP issus du tableau « Récapitulation des crédits alloués par le programme aux opérateurs » / total des crédits du programme y compris le titre 2)
 
-##### Pourcentage des financements aux opérateurs dans les crédits des programmes
-
 <!-- tableau id=p018-t253 pages=18-20 -->
-Pourcentage des financements aux opérateurs dans les crédits des programmes
+- **Titre** : Pourcentage des financements aux opérateurs dans les crédits des programmes
 
 | Programme | LFI 2023 | PLF 2024 | Opérateur |
 | --- | --- | --- | --- |
@@ -537,7 +533,7 @@ La diversité des missions confiées aux opérateurs est illustrée par la multi
 ** Cinémathèque française (CNC), ENSMIS - École nationale supérieure des métiers de l’image et du son (CNC), EPRNDP - Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris, FNAP - Fonds national des aides à la pierre (CGLLS).
 
 <!-- tableau id=p020-t476 pages=20 -->
-Nombre de programmes financeurs
+- **Titre** : Nombre de programmes financeurs
 
 | Nombre d’opérateurs | 0 programme | 1 programme | 2 programmes | 3 programmes | 4 programmes | 5 programmes | 6 programmes | 7 programmes | 9 programmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,9 +547,9 @@ Nombre de programmes financeurs
 | ANR - Agence nationale de la recherche |  |  |  |  |  |  |  |  | 5 |
 | Autres opérateurs d’enseignement supérieur et de recherche |  |  |  |  |  |  |  |  | 5 |
 | Écoles d’enseignement supérieur agricole et vétérinaire |  |  |  |  |  |  |  |  | 5 |
-<!-- /tableau -->
 
-Source : PAP 2024
+- **Source** : PAP 2024
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2024 Démarches de rationalisation du paysage des opérateurs Opérateurs de l’État 21 -->
@@ -583,10 +579,8 @@ En PLF 2024, le nombre d’opérateurs reste stable à 438 opérateurs. Les troi
 
 #### FINANCEMENT DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT À PÉRIMÈTRE COURANT
 
-#### En PLF 2024, les 438 opérateurs de l’État bénéficieront d’un total de 81 014 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
-
 <!-- tableau id=p023-t304 pages=23 -->
-En PLF 2024, les 438 opérateurs de l’État bénéficieront d’un total de 81 014 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
+- **Titre** : En PLF 2024, les 438 opérateurs de l’État bénéficieront d’un total de 81 014 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
 
 | En Euros | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- |
@@ -597,9 +591,9 @@ En PLF 2024, les 438 opérateurs de l’État bénéficieront d’un total de 81
 | Total budget général | 55 687 751 264 | 57 368 953 610 | 59 003 855 747 | 60 021 952 863 |
 | Taxes affectées |  | 19 214 148 160 |  | 20 992 200 461 |
 | Total financement public |  | 76 583 101 770 |  | 81 014 153 324 |
-<!-- /tableau -->
 
-Sources : PLF 2024 PAP et Voies et moyens
+- **Source** : PLF 2024 PAP et Voies et moyens
+<!-- /tableau -->
 
 #### Les subventions pour charges de service public (SCSP)
 
@@ -624,9 +618,9 @@ Depuis le jaune opérateurs de l’État annexé au PLF pour 2022, les modalit�
 | ›› 21 675 953 118 | 17 352 707 480 | 2 461 804 958 | 19 214 148 160 |
 | ››› Prévision 2024 | Plafond 2024 | Prévision de reversement au BG 2024 | Prévision de versements effectifs aux opérateurs en 2024 |
 | ››› 23 475 544 018 | 19 022 070 799 | 2 483 343 557 | 20 992 200 461 |
-<!-- /tableau -->
 
-Sources : PLF 2024 Voies et moyens
+- **Source** : PLF 2024 Voies et moyens
+<!-- /tableau -->
 
 #### Par rapport à la prévision pour 2023, les prévisions de versement des taxes affectées aux opérateurs augmentent de 1 778 M€ (+9 %) et représentent, en PLF 2024, 26 % de l’effort financier de l’État en faveur des opérateurs, soit 20 992 M€.
 
@@ -649,10 +643,8 @@ La création, à compter du PLF 2023, d’une nouvelle catégorie de dépenses -
 
 #### FINANCEMENT DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT À PÉRIMÈTRE CONSTANT
 
-#### CHANGEMENTS DE PÉRIMÈTRE AFFECTANT LES OPÉRATEURS EN PLF 2024
-
 <!-- tableau id=p025-t174 pages=25 -->
-CHANGEMENTS DE PÉRIMÈTRE AFFECTANT LES OPÉRATEURS EN PLF 2024
+- **Titre** : CHANGEMENTS DE PÉRIMÈTRE AFFECTANT LES OPÉRATEURS EN PLF 2024
 
 |  |  | Dotations en fonds propre | SCI | SCSP | Transfert s | Taxes affectées plafonnées | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -683,10 +675,8 @@ En Euros. Sources : PAP 2024 et Annexe Du PLF 2024 « Évaluations Des Voies 
 <!-- p. 26 -->
 <!-- entete-page: 26 Opérateurs de l’État Financements de l’État et emplois des opérateurs PLF 2024 -->
 
-#### ÉVOLUTION DES FINANCEMENTS DE L’ÉTAT À SES OPÉRATEURS EN PLF 2024 À CHAMP CONSTANT
-
 <!-- tableau id=p026-t151 pages=26 -->
-ÉVOLUTION DES FINANCEMENTS DE L’ÉTAT À SES OPÉRATEURS EN PLF 2024 À CHAMP CONSTANT
+- **Titre** : ÉVOLUTION DES FINANCEMENTS DE L’ÉTAT À SES OPÉRATEURS EN PLF 2024 À CHAMP CONSTANT
 
 |  | LFI 2023 | Mesures de périmètre et de transfert PLF 2024 | LFI 2023 au format PLF 2024 | PLF 2024 | Écarts PLF 2024/LFI 2023 au format PLF 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -704,10 +694,8 @@ En Euros. Sources : PAP 2023 et annexe du PLF 2023 « Évaluations des voies e
 
 #### EMPLOIS DES OPÉRATEURS DE L’ÉTAT
 
-#### En PLF 2024, le plafond d’emplois des opérateurs s’établit à 408 281 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2023 et le projet de loi de finances 2024 à champ courant :
-
 <!-- tableau id=p026-t478 pages=26 -->
-En PLF 2024, le plafond d’emplois des opérateurs s’établit à 408 281 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2023 et le projet de loi de finances 2024 à champ courant :
+- **Titre** : En PLF 2024, le plafond d’emplois des opérateurs s’établit à 408 281 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2023 et le projet de loi de finances 2024 à champ courant :
 
 |  |  |
 | --- | --- |
@@ -720,9 +708,9 @@ En PLF 2024, le plafond d’emplois des opérateurs s’établit à 408 281 éq
 | Abattements techniques | -756 |
 | Emplois sous plafond en PLF 2024 | 408 281 |
 | Schéma d’emplois 2024 en ETP | 1 578 |
-<!-- /tableau -->
 
-Source : PAP 2024
+- **Source** : PAP 2024
+<!-- /tableau -->
 
 #### L’évolution courante des autorisations d’emplois des opérateurs entre la loi de finances initiale pour 2023 et le projet de loi de finances pour 2024 est de +1 295 emplois, en équivalents temps plein travaillé (ETPT).
 
@@ -740,7 +728,7 @@ Source : PAP 2024
 <!-- entete-page: PLF 2024 Financements de l’État et emplois des opérateurs Opérateurs de l’État 27 -->
 
 <!-- tableau id=p027-t114 pages=27 -->
-Structure des emplois des opérateurs de l’État
+- **Titre** : Structure des emplois des opérateurs de l’État
 
 | En ETPT | LFI 2023 | PLF 2024 |
 | --- | --- | --- |
@@ -753,9 +741,9 @@ Structure des emplois des opérateurs de l’État
 | Emplois rémunérés par l’État par d’autres programmes | 3 518 | 3 549 |
 | Emplois rémunérés par d’autres collectivités | 223 | 241 |
 | Total des emplois en fonction dans les opérateurs de l’État | 488 795 | 491 790 |
-<!-- /tableau -->
 
-Source : PAP 2024
+- **Source** : PAP 2024
+<!-- /tableau -->
 
 A noter que l’effectif 2024 hors plafond fait l’objet d’un retraitement de +5  161 ETPT au regard des effectifs inscrits dans les PAP, compte-tenu d’une erreur matérielle dans le PAP Action extérieure de l’État portant sur les effectifs hors-plafond de l’AEFE (P185), n’ayant pu être corrigée avant la publication des PAP.
 
@@ -770,10 +758,8 @@ A noter que l’effectif 2024 hors plafond fait l’objet d’un retraitement de
 
 Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 2024 sont présentés dans plusieurs tableaux. Le premier récapitule les entités par ordre alphabétique. Leur statut est précisé dans la seconde colonne. La quatrième colonne mentionne le programme chef de file et la mission auxquels l’opérateur est rattaché. La dernière colonne a pour simple but de rappeler, pour les opérateurs regroupés dans une catégorie, le nombre d’entités qui appartiennent à cette catégorie. Le second tableau, répertorie pour chaque catégorie d’opérateurs figurant au PLF 2024, le nom des entités qui la composent et leur statut. La liste ci-dessous est téléchargeable en format Excel sur : https ://www.budget.gouv.fr.
 
-#### LISTE DES OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p030-t358 pages=30-38 -->
-LISTE DES OPÉRATEURS DE L’ÉTAT
+- **Titre** : LISTE DES OPÉRATEURS DE L’ÉTAT
 
 | Opérateur ou catégorie d'opérateurs au 01/10/2023 | Statut | Comptabilité budgétaire | Mission et Programme chefs de file | Nombre d'opérateurs de la catégorie |
 | --- | --- | --- | --- | --- |
@@ -978,10 +964,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Agences de l'eau
 
-###### (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
-
 <!-- tableau id=p038-t557 pages=38 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -998,10 +982,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : ARS - Agences régionales de santé
 
-###### (rattachée au programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances »)
-
 <!-- tableau id=p039-t186 pages=39 -->
-(rattachée au programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances »)
+- **Titre** : (rattachée au programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1027,10 +1009,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Associations de coordination technique agricole et des industries agroalimentaires
 
-###### (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p039-t532 pages=39 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1040,10 +1020,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Autres opérateurs d'enseignement supérieur et de recherche
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p039-t662 pages=39-40 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1091,10 +1069,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Communautés d'universités et d'établissements
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p040-t616 pages=40 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1113,10 +1089,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
-###### (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
-
 <!-- tableau id=p041-t176 pages=41 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1144,10 +1118,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Écoles d'art en Région
 
-###### (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
-
 <!-- tableau id=p041-t549 pages=41 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1165,10 +1137,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Écoles d'enseignement supérieur agricole et vétérinaire
 
-###### (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p042-t149 pages=42 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1186,10 +1156,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Écoles et formations d'ingénieurs
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p042-t411 pages=42-43 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1233,10 +1201,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Écoles nationales des sports
 
-###### (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
-
 <!-- tableau id=p043-t297 pages=43 -->
-(rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
+- **Titre** : (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1246,10 +1212,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Groupe Mines Télécom
 
-###### (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p043-t437 pages=43 -->
-(rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1259,10 +1223,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : IRA - Instituts régionaux d'administration
 
-###### (rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
-
 <!-- tableau id=p043-t566 pages=43 -->
-(rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
+- **Titre** : (rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1278,10 +1240,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p044-t164 pages=44 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1300,10 +1260,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Parcs nationaux
 
-###### (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
-
 <!-- tableau id=p044-t423 pages=44 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1322,10 +1280,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Réseau des œuvres universitaires et scolaires
 
-###### (rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p044-t674 pages=44-45 -->
-(rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1363,10 +1319,8 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Universités et assimilés
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p045-t460 pages=45-46 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1640,7 +1594,9 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- p. 51 -->
 <!-- entete-page: PLF 2024 Financement 2023/2024 des opérateurs par le budget de l'État Opérateurs de l’État 51 -->
 
-<!-- tableau id=p051-t132 pages=51 unite="(en milliers d'euros)" -->
+<!-- tableau id=p051-t132 pages=51 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2023 › Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | PLF 2024 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | CMN - Centre des monuments nationaux |  |  |  |  |  |
@@ -2473,7 +2429,7 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p071-t476 pages=71 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2492,7 +2448,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
 <!-- tableau id=p072-t165 pages=72 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2510,7 +2466,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p072-t545 pages=72 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2527,7 +2483,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p073-t165 pages=73 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2537,7 +2493,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p073-t324 pages=73 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2551,7 +2507,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
 <!-- tableau id=p073-t524 pages=73 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2569,7 +2525,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 74 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 <!-- tableau id=p074-t130 pages=74 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2583,7 +2539,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p074-t320 pages=74 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2595,7 +2551,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p074-t482 pages=74 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2617,7 +2573,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p075-t165 pages=75 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2632,7 +2588,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p075-t406 pages=75 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2643,7 +2599,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p075-t538 pages=75 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2660,7 +2616,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p076-t165 pages=76 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2671,7 +2627,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p076-t330 pages=76 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2689,7 +2645,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p076-t617 pages=76 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2706,7 +2662,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p077-t175 pages=77 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné › Autres comptes () | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2722,7 +2678,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p077-t402 pages=77 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2736,7 +2692,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
 <!-- tableau id=p077-t619 pages=77 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2753,7 +2709,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 161 « Sécurité civile » de la mission « Sécurités »
 
 <!-- tableau id=p078-t165 pages=78 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2768,7 +2724,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p078-t414 pages=78 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2786,7 +2742,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative »
 
 <!-- tableau id=p078-t684 pages=78 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2799,7 +2755,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 79 -->
 
 <!-- tableau id=p079-t130 pages=79 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2813,7 +2769,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p079-t317 pages=79 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2826,7 +2782,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p079-t484 pages=79 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2841,7 +2797,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
 <!-- tableau id=p079-t710 pages=79 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2859,7 +2815,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p080-t206 pages=80 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2879,7 +2835,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p080-t566 pages=80 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2889,7 +2845,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p080-t693 pages=80 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2907,7 +2863,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
 <!-- tableau id=p081-t193 pages=81 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2926,7 +2882,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p081-t499 pages=81 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2940,7 +2896,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 82 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 <!-- tableau id=p082-t130 pages=82 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2962,7 +2918,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p082-t452 pages=82 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2974,7 +2930,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p082-t598 pages=82 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -2991,7 +2947,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p083-t175 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3005,7 +2961,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
 <!-- tableau id=p083-t400 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3016,7 +2972,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p083-t562 pages=83 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3038,7 +2994,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p084-t165 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3052,7 +3008,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p084-t338 pages=84 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3071,7 +3027,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p084-t614 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3088,7 +3044,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p085-t165 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3103,7 +3059,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
 <!-- tableau id=p085-t387 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3121,7 +3077,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p085-t641 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3141,7 +3097,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
 <!-- tableau id=p086-t194 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3157,7 +3113,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
 <!-- tableau id=p086-t440 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3175,7 +3131,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquaculture » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p086-t720 pages=86 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3192,7 +3148,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p087-t206 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3206,7 +3162,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p087-t402 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3224,7 +3180,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p087-t688 pages=87 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3241,7 +3197,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p088-t175 pages=88 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3257,7 +3213,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p088-t431 pages=88 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3273,7 +3229,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
 <!-- tableau id=p088-t646 pages=88 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3294,7 +3250,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p089-t204 pages=89 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3308,7 +3264,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p089-t410 pages=89 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3333,7 +3289,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 90 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2024 -->
 
 <!-- tableau id=p090-t143 pages=90 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3347,7 +3303,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p090-t351 pages=90 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3357,7 +3313,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p090-t470 pages=90 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3375,7 +3331,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p090-t711 pages=90 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3392,7 +3348,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p091-t204 pages=91 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3406,7 +3362,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p091-t381 pages=91 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3416,7 +3372,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p091-t500 pages=91 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3430,7 +3386,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
 <!-- tableau id=p091-t692 pages=91 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3449,7 +3405,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p092-t229 pages=92 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3470,7 +3426,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p092-t634 pages=92 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3487,7 +3443,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 93 -->
 
 <!-- tableau id=p093-t142 pages=93 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3504,7 +3460,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p093-t374 pages=93 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3527,7 +3483,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p094-t175 pages=94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3541,7 +3497,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p094-t396 pages=94 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3555,7 +3511,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p094-t594 pages=94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3573,7 +3529,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p095-t175 pages=95 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3584,7 +3540,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p095-t308 pages=95 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3598,7 +3554,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p095-t499 pages=95 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3619,7 +3575,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p096-t180 pages=96 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3648,7 +3604,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p097-t165 pages=97 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3665,7 +3621,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p097-t403 pages=97 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3683,7 +3639,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p098-t175 pages=98 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3701,7 +3657,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p098-t531 pages=98 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3722,7 +3678,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
 <!-- tableau id=p099-t180 pages=99 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3736,7 +3692,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p099-t362 pages=99 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3753,7 +3709,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p099-t678 pages=99 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3770,7 +3726,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
 <!-- tableau id=p100-t165 pages=100 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3784,7 +3740,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
 <!-- tableau id=p100-t390 pages=100 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3807,7 +3763,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: PLF 2024 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 101 -->
 
 <!-- tableau id=p101-t130 pages=101 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3824,7 +3780,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p101-t416 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3843,7 +3799,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p102-t165 pages=102 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3865,7 +3821,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p102-t566 pages=102 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3876,7 +3832,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p102-t715 pages=102 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2022 |
 | --- | --- | --- |
@@ -3893,7 +3849,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p103-t205 pages=103 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2022 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3936,7 +3892,9 @@ Les financements apportés par le budget de l’État aux opérateurs de l’Ét
 <!-- p. 105 -->
 <!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 105 -->
 
-<!-- tableau id=p105-t132 pages=105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p105-t132 pages=105 -->
+- **Unité** : (en milliers d'euros)
+
 | Exécution 2020 › Opérateurs ou catégorie d'opérateurs Autorisations Programmes budgétaires financeurs d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | Exécution 2022 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |
@@ -4057,7 +4015,7 @@ Crédits de paiement
 Programmes budgétaires financeurs
 
 <!-- tableau id=p107-t176 pages=107 -->
-Titres et catégories de financement
+- **Titre** : Titres et catégories de financement
 
 | APIJ - Agence publique pour l'immobilier de la Justice |
 | --- |
@@ -4091,7 +4049,9 @@ P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations écono
 <!-- p. 108 -->
 <!-- entete-page: 108 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
-<!-- tableau id=p108-t128 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t128 pages=108 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2020 | Exécution 2020 | Exécution 2021 | Exécution 2021 | Exécution 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Autorisations d'engagement | Crédits de paiement | Autorisations d'engagement | Crédits de paiement | Autorisations d'engagement | Crédits de paiement |
@@ -4153,7 +4113,9 @@ Dotations en fonds propres
 <!-- p. 109 -->
 <!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 109 -->
 
-<!-- tableau id=p109-t128 pages=109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p109-t128 pages=109 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2020 | Exécution 2021 | Exécution 2022 |
 | --- | --- | --- | --- |
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement Transferts (titre 6) | Autorisations Crédits d'engagement de paiement 12 011 11 382 | Autorisations Crédits d'engagement de paiement 61 383 62 958 | Autorisations Crédits d'engagement de paiement 5 804 6 154 |
@@ -4671,7 +4633,9 @@ Subventions pour charges de service public
 <!-- p. 120 -->
 <!-- entete-page: 120 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
-<!-- tableau id=p120-t119 pages=120 unite="(en milliers d'euros)" -->
+<!-- tableau id=p120-t119 pages=120 -->
+- **Unité** : (en milliers d'euros)
+
 | Exécution 2020 › Opérateurs ou catégorie d'opérateurs Autorisations Programmes budgétaires financeurs d'engagement Titres et catégories de financement | Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Crédits de paiement | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dotations en fonds propres 8 224 (titre 7 – catégorie 72) | 8 224 | 8 568 | 8 568 | 9 077 |  | 9 077 |
@@ -4992,7 +4956,9 @@ P175 - Patrimoines | P224 - Soutien aux politiques du ministère de la culture |
 <!-- p. 126 -->
 <!-- entete-page: 126 Opérateurs de l’État Financement 2020/2022 des opérateurs par le budget de l'État PLF 2024 -->
 
-<!-- tableau id=p126-t119 pages=126 unite="(en milliers d'euros)" -->
+<!-- tableau id=p126-t119 pages=126 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution › Autorisations d'engagement | 2021 › Autorisations d'engagement | 2021 › Crédits de paiement | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3 – catégorie 32) | 17 558 | 17 558 | 17 | 506 | 17 506 | 17 840 | 17 840 |
@@ -5113,7 +5079,9 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 129 -->
 
-<!-- tableau id=p129-t132 pages=129 unite="(en milliers d'euros)" -->
+<!-- tableau id=p129-t132 pages=129 -->
+- **Unité** : (en milliers d'euros)
+
 | Exécution 2020 › Opérateurs ou catégorie d'opérateurs Autorisations Crédits Programmes budgétaires financeurs d'engagement de paiement | Exécution 2021 › Autorisations d'engagement | Crédits de paiement | Exécution 2022 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |
@@ -5207,7 +5175,9 @@ P137 - Égalité entre les femmes et les hommes | P140 - Enseignement scolaire p
 <!-- p. 131 -->
 <!-- entete-page: PLF 2024 Financement 2020/2022 des opérateurs par le budget de l'État Opérateurs de l’État 131 -->
 
-<!-- tableau id=p131-t132 pages=131 unite="(en milliers d'euros)" -->
+<!-- tableau id=p131-t132 pages=131 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Crédits de paiement | Exécution 2022 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -5267,7 +5237,9 @@ Transferts
 
 ## Financement 2020/2022 des opérateurs par les taxes affectées
 
-<!-- tableau id=p132-t227 pages=132 unite="(en milliers d'euros)" -->
+<!-- tableau id=p132-t227 pages=132 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2020 | Exécution 2021 | Exécution 2022 |
 | --- | --- | --- | --- |
 | AFITF - Agence de financement des infrastructures de transport de France | 2 045 | 1 852 | 2 013 |
@@ -5304,7 +5276,9 @@ Transferts
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat et évolution de la situation patrimoniale) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de ressources propres retenu correspond à la somme : des "Autres produits" auxquels sont soustraits les produits calculés (produits de cession d’éléments d’actif, reprises sur amortissements et provision, quote-part des subventions d’investissement virée au résultat de l’exercice) et des "Autres ressources".
 
-<!-- tableau id=p133-t317 pages=133-137 unite="(en milliers d'euros)" -->
+<!-- tableau id=p133-t317 pages=133-137 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2020 | Exécution 2021 | Exécution 2022 |
 | --- | --- | --- | --- |
 | Académie des technologies | 14 | 11 | 283 |
@@ -5497,10 +5471,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Emplois 2020/2022 des opérateurs de l'État
 
-#### Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
-
-<!-- tableau id=p138-t254 pages=138-142 unite="(en ETPT)" -->
-Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p138-t254 pages=138-142 -->
+- **Titre** : Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en ETPT)
 
 | Opérateur | Exécution 2020 › Sous plafond | Exécution 2020 › Hors plafond | Exécution 2021 › Sous plafond | Exécution 2021 › Hors plafond | Exécution 2022 › Sous plafond | Exécution 2022 › Hors plafond |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5694,7 +5667,9 @@ Les données emplois qui figurent ci-dessous ont été saisies par les responsab
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de la masse salariale retenu correspond aux "Charges de personnel".
 
-<!-- tableau id=p143-t279 pages=143-146 unite="(en milliers d'euros)" -->
+<!-- tableau id=p143-t279 pages=143-146 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2020 | Exécution 2021 | Exécution 2022 |
 | --- | --- | --- | --- |
 | Académie des technologies | 409 | 448 | 558 |
@@ -5885,10 +5860,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Trésorerie 2020/2022 des opérateurs de l'État
 
-#### Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
-
-<!-- tableau id=p147-t255 pages=147-151 unite="(en milliers d'euros)" -->
-Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p147-t255 pages=147-151 -->
+- **Titre** : Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en milliers d'euros)
 
 | Opérateur | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -6088,25 +6062,21 @@ Les données qui figurent ci-dessous sont présentées telle qu’elles ont ét�
 
 ## Données immobilières relatives aux opérateurs de l'État
 
-#### ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p152-t235 pages=152 -->
-ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
+- **Titre** : ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
 
 |  | Au 31/12/2020 | Au 31/12/2021 | Au 31/12/2022 |
 | --- | --- | --- | --- |
 | m² SUB* (en millions) | 32,26 | 32,41 | 32,70 |
 | Variation n-1 / n | 5,4 % | 0,5 % | 0,9 % |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2021 et 2022
+- **Source** : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2021 et 2022
+<!-- /tableau -->
 
 #### En 2022, 59 % des surfaces occupées par les opérateurs de l’État sont la propriété de l’État, 24 % sont des biens propres et 17 % appartiennent à d’autres propriétaires (collectivités territoriales, multipropriété, autres).
 
-#### ÉVOLUTION DES SURFACES UTILES DES OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p152-t409 pages=152-153 -->
-ÉVOLUTION DES SURFACES UTILES DES OPÉRATEURS DE L’ÉTAT
+- **Titre** : ÉVOLUTION DES SURFACES UTILES DES OPÉRATEURS DE L’ÉTAT
 
 | Ministère | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6150,11 +6120,9 @@ Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2021 e
 | + | 2021 | 19 412 541 | 7 504 359 | 2 065 646 | 3 432 125 | 32 414 671 |
 | + | 2022 | 19 317 101 | 7 819 774 | 2 107 768 | 3 456 822 | 32 701 465 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
-
-*** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
+- **Note** : *** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
 <!-- /tableau -->
 
 <!-- p. 153 -->
@@ -6165,10 +6133,8 @@ Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2021 e
 
 ## Somme des dix plus importantes rémunérations brutes totales
 
-#### Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
-
 <!-- tableau id=p154-t266 pages=154-189 -->
-Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
+- **Titre** : Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
 
 | Opérateur – Statut › Année | Opérateur – Statut › Montant en k€ | Commentaire |
 | --- | --- | --- |
@@ -8284,10 +8250,9 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p200-t427 pages=200 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p200-t427 pages=200 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8307,10 +8272,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 201 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 201 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p201-t151 pages=201 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p201-t151 pages=201 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8322,10 +8286,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 332 | Total des ressources Diminution du fonds de roulement | 332 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p201-t344 pages=201 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p201-t344 pages=201 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8340,10 +8303,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 332 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p201-t592 pages=201 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p201-t592 pages=201 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8362,8 +8324,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p202-t172 pages=202 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p202-t172 pages=202 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8377,10 +8340,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p202-t460 pages=202 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p202-t460 pages=202 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8396,10 +8358,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 203 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 203 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p203-t151 pages=203 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p203-t151 pages=203 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8412,10 +8373,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 13 245 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p203-t344 pages=203 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p203-t344 pages=203 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8429,10 +8389,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 13 245 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p203-t592 pages=203 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p203-t592 pages=203 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8451,8 +8410,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p204-t172 pages=204 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p204-t172 pages=204 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8467,10 +8427,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p204-t455 pages=204 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p204-t455 pages=204 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8491,10 +8450,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 205 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 205 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p205-t151 pages=205 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p205-t151 pages=205 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8507,10 +8465,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 147 733 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p205-t344 pages=205 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p205-t344 pages=205 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8528,10 +8485,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 125 662 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p205-t592 pages=205 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p205-t592 pages=205 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8550,8 +8506,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p206-t172 pages=206 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p206-t172 pages=206 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8588,10 +8545,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p207-t235 pages=207 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p207-t235 pages=207 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8609,10 +8565,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 169 773 | Total : équilibre du CR | 1 169 773 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p207-t503 pages=207 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p207-t503 pages=207 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8642,10 +8597,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 20 203 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p208-t399 pages=208 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p208-t399 pages=208 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8661,8 +8615,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p208-t677 pages=208 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p208-t677 pages=208 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8679,10 +8634,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p209-t254 pages=209 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p209-t254 pages=209 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8697,10 +8651,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 3 777 488 | Total : équilibre du CR | 3 777 488 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p209-t522 pages=209 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p209-t522 pages=209 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8729,10 +8682,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 24 385 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p210-t399 pages=210 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p210-t399 pages=210 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8748,8 +8700,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p210-t677 pages=210 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p210-t677 pages=210 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8764,10 +8717,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p211-t245 pages=211 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p211-t245 pages=211 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8785,10 +8737,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 803 177 | Total : équilibre du CR | 803 177 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p211-t513 pages=211 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p211-t513 pages=211 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8803,8 +8754,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p211-t728 pages=211 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p211-t728 pages=211 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8819,10 +8771,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p212-t280 pages=212 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p212-t280 pages=212 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8840,10 +8791,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 9 469 | Total : équilibre du CR | 9 469 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p212-t548 pages=212 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p212-t548 pages=212 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8873,10 +8823,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 143 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p213-t399 pages=213 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p213-t399 pages=213 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8892,8 +8841,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p213-t677 pages=213 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p213-t677 pages=213 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8911,10 +8861,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p214-t280 pages=214 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p214-t280 pages=214 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2023 › 118 607 4 904 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8929,10 +8878,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 2 616 586 | Total : équilibre du CR | 2 616 586 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p214-t548 pages=214 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p214-t548 pages=214 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8962,10 +8910,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 301 901 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p215-t399 pages=215 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p215-t399 pages=215 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -8982,8 +8929,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p215-t677 pages=215-216 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p215-t677 pages=215-216 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9005,10 +8953,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p216-t476 pages=216 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p216-t476 pages=216 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9028,10 +8975,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 217 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 217 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p217-t151 pages=217 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p217-t151 pages=217 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9044,10 +8990,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 670 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p217-t344 pages=217 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p217-t344 pages=217 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9062,10 +9007,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 670 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p217-t592 pages=217 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p217-t592 pages=217 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9084,8 +9028,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p218-t172 pages=218 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p218-t172 pages=218 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9100,10 +9045,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 111 « Amélioration de la qualité de l'emploi et des relations du travail » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p218-t455 pages=218 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p218-t455 pages=218 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9123,10 +9067,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 219 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 219 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p219-t151 pages=219 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p219-t151 pages=219 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9138,10 +9081,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 2 448 | Total des ressources Diminution du fonds de roulement | 2 448 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p219-t344 pages=219 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p219-t344 pages=219 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9156,10 +9098,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 743 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p219-t592 pages=219 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p219-t592 pages=219 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9178,8 +9119,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p220-t172 pages=220 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p220-t172 pages=220 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9196,10 +9138,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p220-t498 pages=220 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p220-t498 pages=220 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9220,10 +9161,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 221 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 221 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p221-t151 pages=221 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p221-t151 pages=221 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9236,10 +9176,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 144 813 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p221-t344 pages=221 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p221-t344 pages=221 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9254,10 +9193,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 126 813 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p221-t592 pages=221 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p221-t592 pages=221 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9276,8 +9214,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p222-t200 pages=222 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p222-t200 pages=222 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9291,10 +9230,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p222-t477 pages=222 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p222-t477 pages=222 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2023 › 14 763 1 890 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9312,10 +9250,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 223 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 223 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p223-t151 pages=223 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p223-t151 pages=223 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9328,10 +9265,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 762 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p223-t344 pages=223 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p223-t344 pages=223 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9346,10 +9282,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 863 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p223-t592 pages=223 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p223-t592 pages=223 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9368,8 +9303,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p224-t200 pages=224 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p224-t200 pages=224 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9383,10 +9319,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p224-t479 pages=224 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p224-t479 pages=224 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9407,10 +9342,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 225 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 225 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p225-t151 pages=225 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p225-t151 pages=225 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9423,10 +9357,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 7 841 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p225-t344 pages=225 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p225-t344 pages=225 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9441,10 +9374,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 18 152 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p225-t592 pages=225 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p225-t592 pages=225 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9464,8 +9396,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p226-t172 pages=226 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p226-t172 pages=226 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9484,10 +9417,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p226-t509 pages=226 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p226-t509 pages=226 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9508,10 +9440,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 227 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 227 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p227-t151 pages=227 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p227-t151 pages=227 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9526,8 +9457,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p227-t365 pages=227 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p227-t365 pages=227 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9546,10 +9478,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p228-t235 pages=228 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p228-t235 pages=228 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9567,10 +9498,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 50 071 | Total : équilibre du CR | 50 071 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p228-t503 pages=228 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p228-t503 pages=228 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9600,10 +9530,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 6 314 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p229-t399 pages=229 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p229-t399 pages=229 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9619,8 +9548,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p229-t650 pages=229 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p229-t650 pages=229 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9640,10 +9570,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p230-t293 pages=230 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p230-t293 pages=230 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9661,10 +9590,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 252 552 | Total : équilibre du CR | 252 552 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p230-t561 pages=230 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p230-t561 pages=230 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9694,10 +9622,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 5 729 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p231-t399 pages=231 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p231-t399 pages=231 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9713,8 +9640,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p231-t662 pages=231-232 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p231-t662 pages=231-232 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9737,10 +9665,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p232-t381 pages=232 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p232-t381 pages=232 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9758,10 +9685,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 183 991 | Total : équilibre du CR | 1 183 991 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p232-t649 pages=232 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p232-t649 pages=232 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9793,10 +9719,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 140 492 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p233-t399 pages=233 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p233-t399 pages=233 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9812,8 +9737,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p233-t664 pages=233 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p233-t664 pages=233 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9832,10 +9758,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p234-t267 pages=234 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p234-t267 pages=234 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9852,10 +9777,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 462 678 | Total : équilibre du CR | 462 678 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p234-t535 pages=234 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p234-t535 pages=234 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9887,10 +9811,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 25 232 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p235-t399 pages=235 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p235-t399 pages=235 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9906,8 +9829,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p235-t677 pages=235 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p235-t677 pages=235 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9924,10 +9848,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 161 « Sécurité civile » de la mission « Sécurités »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p236-t254 pages=236 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p236-t254 pages=236 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9944,10 +9867,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 15 816 | Total : équilibre du CR | 15 816 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p236-t522 pages=236 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p236-t522 pages=236 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9977,10 +9899,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 4 048 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p237-t399 pages=237 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p237-t399 pages=237 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -9996,8 +9917,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p237-t677 pages=237 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p237-t677 pages=237 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10016,10 +9938,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p238-t290 pages=238 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p238-t290 pages=238 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10037,10 +9958,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 167 021 | Total : équilibre du CR | 167 021 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p238-t558 pages=238 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p238-t558 pages=238 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10070,10 +9990,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 13 077 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p239-t399 pages=239 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p239-t399 pages=239 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10090,8 +10009,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p239-t677 pages=239 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p239-t677 pages=239 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10108,10 +10028,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » de la mission « Contrôle de la circulation et du stationnement routiers »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p240-t277 pages=240 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p240-t277 pages=240 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10128,10 +10047,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 147 243 | Total : équilibre du CR | 147 243 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p240-t545 pages=240 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p240-t545 pages=240 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10161,10 +10079,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 13 015 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p241-t399 pages=241 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p241-t399 pages=241 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10181,8 +10098,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p241-t677 pages=241 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p241-t677 pages=241 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10202,10 +10120,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 354 « Administration territoriale de l'État » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p242-t293 pages=242 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p242-t293 pages=242 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10222,10 +10139,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 340 061 | Total : équilibre du CR | 340 061 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p242-t561 pages=242 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p242-t561 pages=242 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10254,10 +10170,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 49 489 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p243-t399 pages=243 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p243-t399 pages=243 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10274,8 +10189,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p243-t677 pages=243-244 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p243-t677 pages=243-244 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10302,10 +10218,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p244-t438 pages=244 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p244-t438 pages=244 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10325,10 +10240,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 245 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 245 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p245-t151 pages=245 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p245-t151 pages=245 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10341,10 +10255,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 58 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p245-t344 pages=245 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p245-t344 pages=245 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10359,10 +10272,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 58 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p245-t592 pages=245 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p245-t592 pages=245 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10381,8 +10293,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p246-t200 pages=246 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p246-t200 pages=246 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10396,10 +10309,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p246-t479 pages=246 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p246-t479 pages=246 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10420,10 +10332,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 247 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 247 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p247-t151 pages=247 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p247-t151 pages=247 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10436,10 +10347,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 100 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p247-t344 pages=247 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p247-t344 pages=247 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10457,10 +10367,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 621 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p247-t592 pages=247 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p247-t592 pages=247 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10480,8 +10389,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p248-t200 pages=248 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p248-t200 pages=248 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10493,10 +10403,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p248-t442 pages=248 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p248-t442 pages=248 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10516,10 +10425,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 249 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 249 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p249-t151 pages=249 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p249-t151 pages=249 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10531,10 +10439,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 74 988 | Total des ressources Diminution du fonds de roulement | 74 988 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p249-t344 pages=249 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p249-t344 pages=249 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10552,10 +10459,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 73 393 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p249-t592 pages=249 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p249-t592 pages=249 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10575,8 +10481,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p250-t184 pages=250 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p250-t184 pages=250 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10597,10 +10504,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p250-t590 pages=250 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p250-t590 pages=250 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10621,10 +10527,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 251 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 251 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p251-t151 pages=251 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p251-t151 pages=251 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10637,10 +10542,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 38 632 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p251-t344 pages=251 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p251-t344 pages=251 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10658,10 +10562,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 38 592 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p251-t592 pages=251 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p251-t592 pages=251 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10681,8 +10584,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p252-t200 pages=252 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p252-t200 pages=252 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10702,10 +10606,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p252-t591 pages=252 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p252-t591 pages=252 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10725,10 +10628,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 253 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 253 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p253-t151 pages=253 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p253-t151 pages=253 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10743,8 +10645,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p253-t365 pages=253 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p253-t365 pages=253 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10755,10 +10658,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p253-t594 pages=253 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p253-t594 pages=253 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10778,10 +10680,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 254 -->
 <!-- entete-page: 254 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p254-t178 pages=254 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p254-t178 pages=254 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10796,8 +10697,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p254-t393 pages=254 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p254-t393 pages=254 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10818,10 +10720,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p255-t235 pages=255 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p255-t235 pages=255 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10839,10 +10740,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 508 520 | Total : équilibre du CR | 1 508 520 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p255-t503 pages=255 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p255-t503 pages=255 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10875,10 +10775,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 130 686 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p256-t399 pages=256 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p256-t399 pages=256 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10898,8 +10797,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p257-t172 pages=257 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p257-t172 pages=257 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10929,10 +10829,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p258-t235 pages=258 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p258-t235 pages=258 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10950,10 +10849,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 268 785 | Total : équilibre du CR | 268 785 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p258-t503 pages=258 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p258-t503 pages=258 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -10986,10 +10884,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 664 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p259-t399 pages=259 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p259-t399 pages=259 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11006,8 +10903,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p259-t677 pages=259 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p259-t677 pages=259 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11025,10 +10923,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p260-t267 pages=260 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p260-t267 pages=260 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11046,10 +10943,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 7 958 | Total : équilibre du CR | 7 958 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p260-t535 pages=260 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p260-t535 pages=260 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11079,10 +10975,9 @@ COMPTE DE RÉSULTAT
 | Solde budgétaire (excédent) |  | 1 673 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p261-t399 pages=261 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p261-t399 pages=261 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11098,8 +10993,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p261-t664 pages=261 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p261-t664 pages=261 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11118,10 +11014,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p262-t277 pages=262 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p262-t277 pages=262 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11139,10 +11034,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 152 795 | Total : équilibre du CR | 152 795 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p262-t545 pages=262 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p262-t545 pages=262 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11160,8 +11054,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p263-t172 pages=263 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p263-t172 pages=263 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11177,10 +11072,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p263-t468 pages=263 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p263-t468 pages=263 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11201,10 +11095,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 264 -->
 <!-- entete-page: 264 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p264-t151 pages=264 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p264-t151 pages=264 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11217,10 +11110,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 10 314 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p264-t344 pages=264 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p264-t344 pages=264 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11235,10 +11127,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 12 005 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p264-t592 pages=264 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p264-t592 pages=264 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11257,8 +11148,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p265-t172 pages=265 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p265-t172 pages=265 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11273,10 +11165,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p265-t455 pages=265 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p265-t455 pages=265 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11296,10 +11187,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 266 -->
 <!-- entete-page: 266 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p266-t151 pages=266 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p266-t151 pages=266 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11311,10 +11201,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 2 979 | Total des ressources Diminution du fonds de roulement | 2 979 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p266-t344 pages=266 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p266-t344 pages=266 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11332,10 +11221,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 334 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p266-t592 pages=266 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p266-t592 pages=266 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11354,8 +11242,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p267-t172 pages=267 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p267-t172 pages=267 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11371,10 +11260,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p267-t493 pages=267 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p267-t493 pages=267 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11395,10 +11283,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 268 -->
 <!-- entete-page: 268 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p268-t151 pages=268 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p268-t151 pages=268 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11411,10 +11298,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 803 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p268-t344 pages=268 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p268-t344 pages=268 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11429,10 +11315,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 803 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p268-t592 pages=268 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p268-t592 pages=268 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11452,8 +11337,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p269-t172 pages=269 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p269-t172 pages=269 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11469,10 +11355,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p269-t487 pages=269 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p269-t487 pages=269 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11493,10 +11378,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 270 -->
 <!-- entete-page: 270 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p270-t151 pages=270 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p270-t151 pages=270 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11511,8 +11395,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p270-t365 pages=270 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p270-t365 pages=270 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11539,10 +11424,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p271-t235 pages=271 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p271-t235 pages=271 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11560,10 +11444,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 48 392 | Total : équilibre du CR | 48 392 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p271-t503 pages=271 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p271-t503 pages=271 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11596,10 +11479,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 035 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p272-t399 pages=272 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p272-t399 pages=272 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11615,8 +11497,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p272-t677 pages=272 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p272-t677 pages=272 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11634,10 +11517,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p273-t245 pages=273 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p273-t245 pages=273 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11655,10 +11537,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 9 599 | Total : équilibre du CR | 9 599 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p273-t513 pages=273 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p273-t513 pages=273 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11673,8 +11554,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p273-t728 pages=273 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p273-t728 pages=273 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11689,10 +11571,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p274-t290 pages=274 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p274-t290 pages=274 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11710,10 +11591,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 304 503 | Total : équilibre du CR | 304 503 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p274-t558 pages=274 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p274-t558 pages=274 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11743,10 +11623,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 18 118 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p275-t399 pages=275 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p275-t399 pages=275 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11762,8 +11641,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p275-t677 pages=275-276 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p275-t677 pages=275-276 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11790,10 +11670,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p276-t468 pages=276 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p276-t468 pages=276 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11813,10 +11692,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 277 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 277 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p277-t151 pages=277 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p277-t151 pages=277 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11829,10 +11707,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 514 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p277-t344 pages=277 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p277-t344 pages=277 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11847,10 +11724,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 514 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p277-t592 pages=277 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p277-t592 pages=277 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11870,8 +11746,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p278-t172 pages=278 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p278-t172 pages=278 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11885,10 +11762,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p278-t442 pages=278 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p278-t442 pages=278 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11907,10 +11783,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 279 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 279 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p279-t151 pages=279 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p279-t151 pages=279 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11923,10 +11798,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 10 500 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p279-t344 pages=279 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p279-t344 pages=279 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11941,10 +11815,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 13 016 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p279-t592 pages=279 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p279-t592 pages=279 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -11963,8 +11836,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p280-t172 pages=280 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p280-t172 pages=280 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11981,10 +11855,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p280-t482 pages=280 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p280-t482 pages=280 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12005,10 +11878,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 281 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 281 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p281-t151 pages=281 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p281-t151 pages=281 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12021,10 +11893,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 8 471 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p281-t344 pages=281 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p281-t344 pages=281 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12039,10 +11910,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 8 471 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p281-t592 pages=281 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p281-t592 pages=281 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12062,8 +11932,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p282-t172 pages=282 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p282-t172 pages=282 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12078,10 +11949,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p282-t472 pages=282 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p282-t472 pages=282 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12095,10 +11965,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 283 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 283 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p283-t151 pages=283 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p283-t151 pages=283 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12112,8 +11981,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p283-t365 pages=283 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p283-t365 pages=283 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12124,10 +11994,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p283-t591 pages=283 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p283-t591 pages=283 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12148,10 +12017,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 284 -->
 <!-- entete-page: 284 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p284-t151 pages=284 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p284-t151 pages=284 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12166,8 +12034,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p284-t365 pages=284 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p284-t365 pages=284 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12186,10 +12055,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p285-t235 pages=285 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p285-t235 pages=285 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12206,10 +12074,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 4 977 | Total : équilibre du CR | 4 977 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p285-t503 pages=285 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p285-t503 pages=285 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12224,8 +12091,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p285-t718 pages=285-286 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p285-t718 pages=285-286 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12244,10 +12112,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p286-t370 pages=286 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p286-t370 pages=286 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12265,10 +12132,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 185 944 | Total : équilibre du CR | 185 944 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p286-t638 pages=286 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p286-t638 pages=286 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12298,10 +12164,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 101 663 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p287-t399 pages=287 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p287-t399 pages=287 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12318,8 +12183,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p287-t677 pages=287 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p287-t677 pages=287 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12337,10 +12203,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p288-t280 pages=288 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p288-t280 pages=288 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12351,10 +12216,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p288-t548 pages=288 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p288-t548 pages=288 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12371,8 +12235,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p289-t200 pages=289 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p289-t200 pages=289 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12383,10 +12248,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p289-t428 pages=289 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p289-t428 pages=289 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12407,10 +12271,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 290 -->
 <!-- entete-page: 290 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p290-t151 pages=290 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p290-t151 pages=290 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12423,10 +12286,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 7 334 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p290-t344 pages=290 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p290-t344 pages=290 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12444,10 +12306,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 231 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p290-t592 pages=290 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p290-t592 pages=290 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12466,8 +12327,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p291-t172 pages=291 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p291-t172 pages=291 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12483,10 +12345,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p291-t469 pages=291 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p291-t469 pages=291 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12507,10 +12368,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 292 -->
 <!-- entete-page: 292 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p292-t151 pages=292 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p292-t151 pages=292 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12523,10 +12383,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 4 875 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p292-t344 pages=292 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p292-t344 pages=292 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12541,10 +12400,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 127 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p292-t592 pages=292 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p292-t592 pages=292 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12564,8 +12422,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p293-t172 pages=293 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p293-t172 pages=293 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12581,10 +12440,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p293-t495 pages=293 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p293-t495 pages=293 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12604,10 +12462,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 294 -->
 <!-- entete-page: 294 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p294-t151 pages=294 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p294-t151 pages=294 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12620,10 +12477,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 982 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p294-t344 pages=294 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p294-t344 pages=294 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12638,10 +12494,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 982 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p294-t592 pages=294 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p294-t592 pages=294 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12660,8 +12515,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p295-t172 pages=295 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p295-t172 pages=295 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12676,10 +12532,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p295-t455 pages=295 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p295-t455 pages=295 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12700,10 +12555,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 296 -->
 <!-- entete-page: 296 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p296-t151 pages=296 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p296-t151 pages=296 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12716,10 +12570,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 56 916 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p296-t344 pages=296 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p296-t344 pages=296 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12737,10 +12590,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 56 885 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p296-t592 pages=296 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p296-t592 pages=296 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12760,8 +12612,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p297-t172 pages=297 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p297-t172 pages=297 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12779,10 +12632,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p297-t520 pages=297 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p297-t520 pages=297 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12803,10 +12655,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 298 -->
 <!-- entete-page: 298 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p298-t151 pages=298 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p298-t151 pages=298 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12819,10 +12670,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 236 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p298-t344 pages=298 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p298-t344 pages=298 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12840,10 +12690,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 246 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p298-t592 pages=298 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p298-t592 pages=298 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12863,8 +12712,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p299-t172 pages=299 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p299-t172 pages=299 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12881,10 +12731,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p299-t490 pages=299 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p299-t490 pages=299 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12905,10 +12754,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 300 -->
 <!-- entete-page: 300 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p300-t151 pages=300 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p300-t151 pages=300 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12921,10 +12769,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 3 851 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p300-t344 pages=300 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p300-t344 pages=300 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12939,10 +12786,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 1 652 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p300-t592 pages=300 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p300-t592 pages=300 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -12961,8 +12807,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p301-t172 pages=301 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p301-t172 pages=301 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12979,10 +12826,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p301-t490 pages=301 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p301-t490 pages=301 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13003,10 +12849,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 302 -->
 <!-- entete-page: 302 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p302-t151 pages=302 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p302-t151 pages=302 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13019,10 +12864,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 9 183 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p302-t344 pages=302 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p302-t344 pages=302 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13037,10 +12881,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 147 333 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p302-t592 pages=302 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p302-t592 pages=302 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13060,8 +12903,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p303-t172 pages=303 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p303-t172 pages=303 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13080,10 +12924,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p303-t509 pages=303 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p303-t509 pages=303 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13104,10 +12947,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 304 -->
 <!-- entete-page: 304 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p304-t151 pages=304 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p304-t151 pages=304 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13120,10 +12962,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 216 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p304-t344 pages=304 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p304-t344 pages=304 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13138,10 +12979,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 990 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p304-t592 pages=304 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p304-t592 pages=304 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13160,8 +13000,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p305-t172 pages=305 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p305-t172 pages=305 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13176,10 +13017,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p305-t455 pages=305 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p305-t455 pages=305 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13199,10 +13039,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 306 -->
 <!-- entete-page: 306 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p306-t151 pages=306 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p306-t151 pages=306 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13214,10 +13053,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 32 486 | Total des ressources Diminution du fonds de roulement | 32 486 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p306-t344 pages=306 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p306-t344 pages=306 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13235,10 +13073,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 70 776 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p306-t592 pages=306 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p306-t592 pages=306 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13257,8 +13094,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p307-t172 pages=307 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p307-t172 pages=307 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13274,10 +13112,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p307-t479 pages=307 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p307-t479 pages=307 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13298,10 +13135,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 308 -->
 <!-- entete-page: 308 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p308-t151 pages=308 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p308-t151 pages=308 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13314,10 +13150,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 583 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p308-t344 pages=308 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p308-t344 pages=308 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13332,10 +13167,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 597 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p308-t592 pages=308 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p308-t592 pages=308 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13354,8 +13188,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p309-t172 pages=309 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p309-t172 pages=309 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13370,10 +13205,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p309-t465 pages=309 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p309-t465 pages=309 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13394,10 +13228,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 310 -->
 <!-- entete-page: 310 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p310-t151 pages=310 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p310-t151 pages=310 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13410,10 +13243,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 29 194 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p310-t344 pages=310 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p310-t344 pages=310 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13428,10 +13260,9 @@ COMPTE DE RÉSULTAT
 |  |  | Total des financements | 231 898 |
 <!-- /tableau -->
 
-#### DÉPENSES DE L'EPST
-
-<!-- tableau id=p310-t586 pages=310 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p310-t586 pages=310 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13454,10 +13285,9 @@ DÉPENSES DE L'EPST
 <!-- p. 311 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 311 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p311-t151 pages=311 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p311-t151 pages=311 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2023 |
 | --- | --- |
@@ -13472,10 +13302,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p311-t462 pages=311 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p311-t462 pages=311 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13496,10 +13325,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 312 -->
 <!-- entete-page: 312 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p312-t151 pages=312 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p312-t151 pages=312 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13512,10 +13340,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 265 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p312-t344 pages=312 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p312-t344 pages=312 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13533,10 +13360,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 329 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p312-t592 pages=312 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p312-t592 pages=312 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13556,8 +13382,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p313-t172 pages=313 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p313-t172 pages=313 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13572,10 +13399,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p313-t455 pages=313 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p313-t455 pages=313 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13596,10 +13422,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 314 -->
 <!-- entete-page: 314 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p314-t151 pages=314 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p314-t151 pages=314 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13612,10 +13437,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 6 240 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p314-t344 pages=314 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p314-t344 pages=314 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13633,10 +13457,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 251 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p314-t592 pages=314 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p314-t592 pages=314 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13656,8 +13479,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p315-t172 pages=315 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p315-t172 pages=315 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13672,10 +13496,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p315-t463 pages=315 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p315-t463 pages=315 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13696,10 +13519,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 316 -->
 <!-- entete-page: 316 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p316-t151 pages=316 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p316-t151 pages=316 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13712,10 +13534,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 11 647 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p316-t344 pages=316 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p316-t344 pages=316 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13733,10 +13554,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 11 647 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p316-t592 pages=316 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p316-t592 pages=316 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13756,8 +13576,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p317-t172 pages=317 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p317-t172 pages=317 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13772,10 +13593,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p317-t463 pages=317 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p317-t463 pages=317 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13796,10 +13616,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 318 -->
 <!-- entete-page: 318 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p318-t151 pages=318 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p318-t151 pages=318 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13812,10 +13631,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 6 286 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p318-t344 pages=318 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p318-t344 pages=318 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13833,10 +13651,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 260 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p318-t592 pages=318 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p318-t592 pages=318 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13856,8 +13673,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p319-t172 pages=319 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p319-t172 pages=319 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13872,10 +13690,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p319-t472 pages=319 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p319-t472 pages=319 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13896,10 +13713,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 320 -->
 <!-- entete-page: 320 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p320-t151 pages=320 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p320-t151 pages=320 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13912,10 +13728,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 18 111 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p320-t344 pages=320 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p320-t344 pages=320 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13933,10 +13748,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 28 427 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p320-t592 pages=320 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p320-t592 pages=320 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -13956,8 +13770,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p321-t172 pages=321 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p321-t172 pages=321 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13987,10 +13802,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p322-t245 pages=322 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p322-t245 pages=322 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14008,10 +13822,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 3 295 | Total : équilibre du CR | 3 295 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p322-t513 pages=322 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p322-t513 pages=322 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14041,10 +13854,9 @@ COMPTE DE RÉSULTAT
 | Solde budgétaire (excédent) |  | 142 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p323-t399 pages=323 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p323-t399 pages=323 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14060,8 +13872,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p323-t677 pages=323 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p323-t677 pages=323 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14077,10 +13890,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p324-t235 pages=324 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p324-t235 pages=324 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14097,10 +13909,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 29 560 | Total : équilibre du CR | 29 560 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p324-t503 pages=324 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p324-t503 pages=324 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14133,10 +13944,9 @@ COMPTE DE RÉSULTAT
 | Solde budgétaire (excédent) |  | 76 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p325-t399 pages=325 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p325-t399 pages=325 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14152,8 +13962,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p325-t664 pages=325 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p325-t664 pages=325 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14172,10 +13983,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p326-t280 pages=326 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p326-t280 pages=326 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14193,10 +14003,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 8 478 | Total : équilibre du CR | 8 478 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p326-t548 pages=326 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p326-t548 pages=326 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14229,10 +14038,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 564 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p327-t399 pages=327 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p327-t399 pages=327 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14248,8 +14056,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p327-t677 pages=327 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p327-t677 pages=327 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14267,10 +14076,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p328-t280 pages=328 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p328-t280 pages=328 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14288,10 +14096,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 37 436 | Total : équilibre du CR | 37 436 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p328-t548 pages=328 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p328-t548 pages=328 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14324,10 +14131,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 871 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p329-t399 pages=329 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p329-t399 pages=329 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14344,8 +14150,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p329-t662 pages=329 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p329-t662 pages=329 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14363,10 +14170,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p330-t293 pages=330 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p330-t293 pages=330 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14384,10 +14190,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 82 704 | Total : équilibre du CR | 82 704 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p330-t561 pages=330 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p330-t561 pages=330 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14420,10 +14225,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 28 870 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p331-t399 pages=331 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p331-t399 pages=331 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14440,8 +14244,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p331-t677 pages=331 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p331-t677 pages=331 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14456,10 +14261,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p332-t235 pages=332 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p332-t235 pages=332 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14477,10 +14281,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 18 474 | Total : équilibre du CR | 18 474 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p332-t503 pages=332 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p332-t503 pages=332 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14513,10 +14316,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 786 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p333-t399 pages=333 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p333-t399 pages=333 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14532,8 +14334,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p333-t677 pages=333 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p333-t677 pages=333 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14548,10 +14351,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p334-t235 pages=334 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p334-t235 pages=334 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14569,10 +14371,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 241 734 | Total : équilibre du CR | 241 734 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p334-t503 pages=334 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p334-t503 pages=334 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14605,10 +14406,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 37 769 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p335-t399 pages=335 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p335-t399 pages=335 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14625,8 +14425,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p335-t650 pages=335 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p335-t650 pages=335 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14648,10 +14449,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p336-t293 pages=336 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p336-t293 pages=336 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14669,10 +14469,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 468 859 | Total : équilibre du CR | 1 468 859 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p336-t561 pages=336 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p336-t561 pages=336 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14705,10 +14504,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 120 694 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p337-t399 pages=337 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p337-t399 pages=337 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14725,8 +14523,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p337-t677 pages=337-338 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p337-t677 pages=337-338 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14760,10 +14559,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p339-t235 pages=339 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p339-t235 pages=339 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14781,10 +14579,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 23 916 | Total : équilibre du CR | 23 916 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p339-t503 pages=339 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p339-t503 pages=339 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14814,10 +14611,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 081 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p340-t399 pages=340 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p340-t399 pages=340 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14833,8 +14629,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p340-t677 pages=340 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p340-t677 pages=340 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14849,10 +14646,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p341-t235 pages=341 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p341-t235 pages=341 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14870,10 +14666,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 26 956 | Total : équilibre du CR | 26 956 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p341-t503 pages=341 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p341-t503 pages=341 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14903,10 +14698,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 538 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p342-t399 pages=342 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p342-t399 pages=342 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14922,8 +14716,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p342-t664 pages=342 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p342-t664 pages=342 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14942,10 +14737,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 613 « Soutien aux prestations de l'aviation civile » de la mission « Contrôle et exploitation aériens »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p343-t280 pages=343 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p343-t280 pages=343 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14963,10 +14757,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 138 268 | Total : équilibre du CR | 138 268 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p343-t548 pages=343 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p343-t548 pages=343 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -14997,10 +14790,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 7 867 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p344-t399 pages=344 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p344-t399 pages=344 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15016,8 +14808,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p344-t677 pages=344 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p344-t677 pages=344 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15034,10 +14827,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 107 « Administration pénitentiaire » de la mission « Justice »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p345-t254 pages=345 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p345-t254 pages=345 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15055,10 +14847,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 37 258 | Total : équilibre du CR | 37 258 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p345-t522 pages=345 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p345-t522 pages=345 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15088,10 +14879,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 385 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p346-t399 pages=346 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p346-t399 pages=346 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15107,8 +14897,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p346-t677 pages=346 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p346-t677 pages=346 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15126,10 +14917,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p347-t267 pages=347 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p347-t267 pages=347 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15147,10 +14937,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 533 343 | Total : équilibre du CR | 1 533 343 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p347-t535 pages=347 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p347-t535 pages=347 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15179,10 +14968,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 405 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p348-t399 pages=348 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p348-t399 pages=348 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15198,8 +14986,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p348-t662 pages=348 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p348-t662 pages=348 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15219,10 +15008,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p349-t280 pages=349 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p349-t280 pages=349 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15240,10 +15028,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 41 701 | Total : équilibre du CR | 41 701 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p349-t548 pages=349 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p349-t548 pages=349 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15276,10 +15063,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 4 168 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p350-t399 pages=350 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p350-t399 pages=350 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15295,8 +15081,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p350-t677 pages=350-351 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p350-t677 pages=350-351 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15316,10 +15103,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p351-t390 pages=351 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p351-t390 pages=351 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15337,10 +15123,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 52 911 | Total : équilibre du CR | 52 911 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p351-t658 pages=351 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p351-t658 pages=351 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15373,10 +15158,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 5 495 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p352-t399 pages=352 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p352-t399 pages=352 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15392,8 +15176,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p352-t677 pages=352 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p352-t677 pages=352 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15411,10 +15196,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p353-t267 pages=353 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p353-t267 pages=353 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15432,10 +15216,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 16 552 | Total : équilibre du CR | 16 552 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p353-t535 pages=353 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p353-t535 pages=353 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15468,10 +15251,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 4 178 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p354-t399 pages=354 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p354-t399 pages=354 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15488,8 +15270,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p354-t677 pages=354 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p354-t677 pages=354 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15507,10 +15290,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p355-t280 pages=355 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p355-t280 pages=355 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15528,10 +15310,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 14 488 | Total : équilibre du CR | 14 488 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p355-t548 pages=355 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p355-t548 pages=355 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15564,10 +15345,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 667 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p356-t399 pages=356 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p356-t399 pages=356 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15584,8 +15364,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p356-t677 pages=356 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p356-t677 pages=356 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15603,10 +15384,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p357-t267 pages=357 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p357-t267 pages=357 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15624,10 +15404,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 9 506 | Total : équilibre du CR | 9 506 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p357-t535 pages=357 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p357-t535 pages=357 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15660,10 +15439,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 078 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p358-t399 pages=358 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p358-t399 pages=358 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15679,8 +15457,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p358-t677 pages=358 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p358-t677 pages=358 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15698,10 +15477,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p359-t254 pages=359 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p359-t254 pages=359 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15712,10 +15490,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p359-t522 pages=359 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p359-t522 pages=359 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15729,8 +15506,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p359-t750 pages=359 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p359-t750 pages=359 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15744,10 +15522,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquaculture » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p360-t267 pages=360 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p360-t267 pages=360 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15765,10 +15542,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 31 037 | Total : équilibre du CR | 31 037 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p360-t535 pages=360 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p360-t535 pages=360 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15801,10 +15577,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 926 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p361-t399 pages=361 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p361-t399 pages=361 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15820,8 +15595,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p361-t677 pages=361 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p361-t677 pages=361 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15837,10 +15613,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p362-t235 pages=362 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p362-t235 pages=362 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15858,10 +15633,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 13 627 | Total : équilibre du CR | 13 627 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p362-t503 pages=362 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p362-t503 pages=362 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15891,10 +15665,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 480 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p363-t399 pages=363 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p363-t399 pages=363 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15910,8 +15683,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p363-t664 pages=363 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p363-t664 pages=363 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15929,10 +15703,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 176 « Police nationale » de la mission « Sécurités »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p364-t280 pages=364 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p364-t280 pages=364 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15950,10 +15723,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 35 354 | Total : équilibre du CR | 35 354 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p364-t548 pages=364 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p364-t548 pages=364 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -15983,10 +15755,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 4 220 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p365-t399 pages=365 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p365-t399 pages=365 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16003,8 +15774,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p365-t664 pages=365 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p365-t664 pages=365 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16024,10 +15796,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p366-t280 pages=366 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p366-t280 pages=366 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16045,10 +15816,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 27 603 | Total : équilibre du CR | 27 603 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p366-t548 pages=366 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p366-t548 pages=366 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16081,10 +15851,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 366 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p367-t399 pages=367 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p367-t399 pages=367 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16100,8 +15869,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p367-t677 pages=367 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p367-t677 pages=367 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16119,10 +15889,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p368-t267 pages=368 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p368-t267 pages=368 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16140,10 +15909,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 32 047 | Total : équilibre du CR | 32 047 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p368-t535 pages=368 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p368-t535 pages=368 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16176,10 +15944,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 724 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p369-t399 pages=369 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p369-t399 pages=369 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16196,8 +15963,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p369-t677 pages=369 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p369-t677 pages=369 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16215,10 +15983,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p370-t277 pages=370 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p370-t277 pages=370 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16236,10 +16003,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 25 783 | Total : équilibre du CR | 25 783 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p370-t545 pages=370 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p370-t545 pages=370 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16269,10 +16035,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 077 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p371-t399 pages=371 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p371-t399 pages=371 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16288,8 +16053,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p371-t677 pages=371 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p371-t677 pages=371 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16307,10 +16073,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p372-t267 pages=372 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p372-t267 pages=372 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16327,10 +16092,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 9 686 | Total : équilibre du CR | 9 686 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p372-t535 pages=372 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p372-t535 pages=372 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16359,10 +16123,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 084 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p373-t399 pages=373 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p373-t399 pages=373 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16378,8 +16141,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p373-t677 pages=373 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p373-t677 pages=373 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16397,10 +16161,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p374-t267 pages=374 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p374-t267 pages=374 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16418,10 +16181,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 9 253 | Total : équilibre du CR | 9 253 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p374-t535 pages=374 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p374-t535 pages=374 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16451,10 +16213,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 019 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p375-t399 pages=375 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p375-t399 pages=375 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16471,8 +16232,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p375-t650 pages=375 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p375-t650 pages=375 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16492,10 +16254,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p376-t280 pages=376 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p376-t280 pages=376 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16513,10 +16274,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 118 810 | Total : équilibre du CR | 118 810 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p376-t548 pages=376 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p376-t548 pages=376 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16549,10 +16309,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 13 541 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p377-t386 pages=377 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p377-t386 pages=377 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16569,8 +16328,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p377-t637 pages=377 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p377-t637 pages=377 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16590,10 +16350,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p378-t280 pages=378 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p378-t280 pages=378 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16611,10 +16370,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 132 427 | Total : équilibre du CR | 132 427 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p378-t548 pages=378 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p378-t548 pages=378 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16644,10 +16402,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 12 438 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p379-t399 pages=379 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p379-t399 pages=379 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16663,8 +16420,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p379-t664 pages=379 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p379-t664 pages=379 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16683,10 +16441,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p380-t267 pages=380 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p380-t267 pages=380 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16704,10 +16461,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 66 857 | Total : équilibre du CR | 66 857 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p380-t535 pages=380 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p380-t535 pages=380 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16740,10 +16496,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 5 108 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p381-t386 pages=381 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p381-t386 pages=381 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16759,8 +16514,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p381-t637 pages=381 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p381-t637 pages=381 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16781,10 +16537,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p382-t280 pages=382 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p382-t280 pages=382 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16802,10 +16557,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 20 530 | Total : équilibre du CR | 20 530 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p382-t548 pages=382 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p382-t548 pages=382 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16835,10 +16589,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 103 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p383-t399 pages=383 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p383-t399 pages=383 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16854,8 +16607,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p383-t677 pages=383 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p383-t677 pages=383 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16873,10 +16627,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p384-t280 pages=384 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p384-t280 pages=384 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16894,10 +16647,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 14 021 | Total : équilibre du CR | 14 021 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p384-t548 pages=384 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p384-t548 pages=384 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16927,10 +16679,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 769 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p385-t399 pages=385 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p385-t399 pages=385 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16946,8 +16697,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p385-t650 pages=385 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p385-t650 pages=385 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16967,10 +16719,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p386-t280 pages=386 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p386-t280 pages=386 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -16988,10 +16739,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 55 336 | Total : équilibre du CR | 55 336 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p386-t548 pages=386 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p386-t548 pages=386 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17021,10 +16771,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 16 949 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p387-t399 pages=387 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p387-t399 pages=387 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17041,8 +16790,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p387-t664 pages=387 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p387-t664 pages=387 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17063,10 +16813,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p388-t294 pages=388 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p388-t294 pages=388 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17084,10 +16833,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 18 183 | Total : équilibre du CR | 18 183 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p388-t562 pages=388 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p388-t562 pages=388 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17117,10 +16865,9 @@ COMPTE DE RÉSULTAT
 | Solde budgétaire (excédent) |  | 778 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p389-t399 pages=389 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p389-t399 pages=389 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17136,8 +16883,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p389-t677 pages=389 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p389-t677 pages=389 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17154,10 +16902,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p390-t280 pages=390 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p390-t280 pages=390 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17174,10 +16921,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 15 436 | Total : équilibre du CR | 15 436 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p390-t548 pages=390 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p390-t548 pages=390 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17206,10 +16952,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 350 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p391-t399 pages=391 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p391-t399 pages=391 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17225,8 +16970,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p391-t677 pages=391 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p391-t677 pages=391 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17245,10 +16991,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p392-t280 pages=392 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p392-t280 pages=392 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17266,10 +17011,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 137 613 | Total : équilibre du CR | 137 613 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p392-t548 pages=392 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p392-t548 pages=392 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17302,10 +17046,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 43 058 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p393-t399 pages=393 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p393-t399 pages=393 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17321,8 +17064,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p393-t677 pages=393 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p393-t677 pages=393 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17340,10 +17084,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p394-t280 pages=394 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p394-t280 pages=394 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17361,10 +17104,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 10 856 | Total : équilibre du CR | 10 856 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p394-t548 pages=394 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p394-t548 pages=394 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17397,10 +17139,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 8 128 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p395-t399 pages=395 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p395-t399 pages=395 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17416,8 +17157,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p395-t664 pages=395 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p395-t664 pages=395 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17436,10 +17178,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p396-t280 pages=396 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p396-t280 pages=396 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17456,10 +17197,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 2 105 | Total : équilibre du CR | 2 105 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p396-t548 pages=396 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p396-t548 pages=396 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17488,10 +17228,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 374 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p397-t399 pages=397 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p397-t399 pages=397 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17508,8 +17247,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p397-t677 pages=397 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p397-t677 pages=397 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17526,10 +17266,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p398-t254 pages=398 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p398-t254 pages=398 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17544,10 +17283,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 29 730 | Total : équilibre du CR | 29 730 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p398-t522 pages=398 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p398-t522 pages=398 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois › Insuffisance d'autofinancement | Budget Initial 2023 | Ressources › Capacité d'autofinancement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17574,10 +17312,9 @@ COMPTE DE RÉSULTAT
 | Total des dépenses Solde budgétaire (excédent) | 30 862 | 32 027 | Total des recettes Solde budgétaire (déficit) | 32 027 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p399-t399 pages=399 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p399-t399 pages=399 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17590,8 +17327,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p399-t677 pages=399 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p399-t677 pages=399 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17610,10 +17348,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p400-t280 pages=400 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p400-t280 pages=400 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17631,10 +17368,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 33 193 | Total : équilibre du CR | 33 193 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p400-t548 pages=400 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p400-t548 pages=400 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17664,10 +17400,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 5 638 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p401-t399 pages=401 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p401-t399 pages=401 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17683,8 +17418,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p401-t664 pages=401 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p401-t664 pages=401 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17703,10 +17439,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p402-t280 pages=402 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p402-t280 pages=402 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2023 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17718,10 +17453,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 546 499 | Total : équilibre du CR | 546 499 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p402-t548 pages=402 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p402-t548 pages=402 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17750,10 +17484,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 135 999 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p403-t399 pages=403 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p403-t399 pages=403 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17770,8 +17503,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p403-t677 pages=403-404 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p403-t677 pages=403-404 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17793,10 +17527,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p404-t430 pages=404 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p404-t430 pages=404 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17816,10 +17549,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 405 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 405 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p405-t151 pages=405 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p405-t151 pages=405 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17833,8 +17565,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p405-t365 pages=405 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p405-t365 pages=405 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17849,10 +17582,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p406-t245 pages=406 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p406-t245 pages=406 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17869,10 +17601,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 555 437 | Total : équilibre du CR | 555 437 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p406-t513 pages=406 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p406-t513 pages=406 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17905,10 +17636,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 110 974 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p407-t399 pages=407 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p407-t399 pages=407 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17925,8 +17655,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p407-t676 pages=407-408 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p407-t676 pages=407-408 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17965,10 +17696,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p409-t245 pages=409 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p409-t245 pages=409 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -17986,10 +17716,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 34 143 | Total : équilibre du CR | 34 143 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p409-t513 pages=409 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p409-t513 pages=409 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18022,10 +17751,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 862 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p410-t399 pages=410 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p410-t399 pages=410 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18041,8 +17769,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p410-t677 pages=410 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p410-t677 pages=410 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18061,10 +17790,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p411-t290 pages=411 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p411-t290 pages=411 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18079,10 +17807,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 11 903 | Total : équilibre du CR | 11 903 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p411-t558 pages=411 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p411-t558 pages=411 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18100,8 +17827,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p412-t200 pages=412 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p412-t200 pages=412 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18123,10 +17851,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p412-t584 pages=412 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p412-t584 pages=412 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2023 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2023 › 5 163 5 163 |
 | --- | --- | --- | --- |
@@ -18143,10 +17870,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 413 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 413 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p413-t151 pages=413 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p413-t151 pages=413 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18160,8 +17886,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p413-t365 pages=413 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p413-t365 pages=413 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18176,10 +17903,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p414-t245 pages=414 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p414-t245 pages=414 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18196,10 +17922,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 18 428 | Total : équilibre du CR | 18 428 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p414-t513 pages=414 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p414-t513 pages=414 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18231,10 +17956,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 675 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p415-t399 pages=415 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p415-t399 pages=415 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18250,8 +17974,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p415-t677 pages=415 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p415-t677 pages=415 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18271,10 +17996,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 304 « Inclusion sociale et protection des personnes » de la mission « Solidarité, insertion et égalité des chances »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p416-t290 pages=416 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p416-t290 pages=416 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18285,10 +18009,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p416-t558 pages=416 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p416-t558 pages=416 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18314,10 +18037,9 @@ COMPTE DE RÉSULTAT
 | Total des dépenses Solde budgétaire (excédent) |  |  | Total des recettes Solde budgétaire (déficit) |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p417-t399 pages=417 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p417-t399 pages=417 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18330,8 +18052,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p417-t677 pages=417 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p417-t677 pages=417 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel AE CP | Fonctionnement AE CP | Intervention AE CP | Investissement AE CP | Total AE CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18345,10 +18068,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p418-t245 pages=418 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p418-t245 pages=418 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18363,10 +18085,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 5 550 | Total : équilibre du CR | 5 550 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p418-t513 pages=418 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p418-t513 pages=418 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18380,8 +18101,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p418-t728 pages=418-419 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p418-t728 pages=418-419 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18401,10 +18123,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p419-t427 pages=419 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p419-t427 pages=419 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18424,10 +18145,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 420 -->
 <!-- entete-page: 420 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p420-t151 pages=420 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p420-t151 pages=420 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18442,8 +18162,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p420-t365 pages=420 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p420-t365 pages=420 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18459,10 +18180,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p421-t235 pages=421 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p421-t235 pages=421 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18480,10 +18200,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 33 993 | Total : équilibre du CR | 33 993 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p421-t503 pages=421 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p421-t503 pages=421 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18501,8 +18220,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p422-t200 pages=422 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p422-t200 pages=422 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18517,10 +18237,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p422-t492 pages=422 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p422-t492 pages=422 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18541,10 +18260,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 423 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 423 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p423-t151 pages=423 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p423-t151 pages=423 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18557,10 +18275,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 25 566 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p423-t344 pages=423 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p423-t344 pages=423 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18578,10 +18295,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 29 793 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p423-t592 pages=423 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p423-t592 pages=423 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18601,8 +18317,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p424-t172 pages=424 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p424-t172 pages=424 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18617,10 +18334,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p424-t455 pages=424 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p424-t455 pages=424 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18640,10 +18356,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 425 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 425 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p425-t151 pages=425 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p425-t151 pages=425 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18657,8 +18372,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p425-t365 pages=425 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p425-t365 pages=425 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18681,10 +18397,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p426-t245 pages=426 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p426-t245 pages=426 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18702,10 +18417,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 57 341 | Total : équilibre du CR | 57 341 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p426-t513 pages=426 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p426-t513 pages=426 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18735,10 +18449,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 7 271 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p427-t399 pages=427 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p427-t399 pages=427 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18754,8 +18467,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p427-t677 pages=427-428 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p427-t677 pages=427-428 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18782,10 +18496,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p428-t521 pages=428 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p428-t521 pages=428 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18805,10 +18518,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 429 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 429 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p429-t151 pages=429 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p429-t151 pages=429 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18823,8 +18535,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p429-t365 pages=429 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p429-t365 pages=429 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18846,10 +18559,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p430-t245 pages=430 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p430-t245 pages=430 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18867,10 +18579,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 276 320 | Total : équilibre du CR | 276 320 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p430-t513 pages=430 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p430-t513 pages=430 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18900,10 +18611,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 28 904 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p431-t399 pages=431 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p431-t399 pages=431 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18920,8 +18630,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p431-t677 pages=431 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p431-t677 pages=431 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18938,10 +18649,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p432-t264 pages=432 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p432-t264 pages=432 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18959,10 +18669,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 190 069 | Total : équilibre du CR | 190 069 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p432-t532 pages=432 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p432-t532 pages=432 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -18995,10 +18704,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 8 350 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p433-t399 pages=433 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p433-t399 pages=433 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19014,8 +18722,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p433-t677 pages=433-434 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p433-t677 pages=433-434 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19035,10 +18744,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p434-t384 pages=434 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p434-t384 pages=434 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19055,10 +18763,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 12 104 | Total : équilibre du CR | 12 104 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p434-t652 pages=434 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p434-t652 pages=434 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19088,10 +18795,9 @@ COMPTE DE RÉSULTAT
 | Solde budgétaire (excédent) |  | 11 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p435-t399 pages=435 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p435-t399 pages=435 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19107,8 +18813,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p435-t677 pages=435 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p435-t677 pages=435 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19126,10 +18833,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p436-t277 pages=436 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p436-t277 pages=436 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19146,10 +18852,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 2 051 | Total : équilibre du CR | 2 051 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p436-t545 pages=436 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p436-t545 pages=436 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19178,10 +18883,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 85 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p437-t399 pages=437 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p437-t399 pages=437 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19197,8 +18901,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p437-t677 pages=437 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p437-t677 pages=437 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19215,10 +18920,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p438-t264 pages=438 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p438-t264 pages=438 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19236,10 +18940,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 25 355 | Total : équilibre du CR | 25 355 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p438-t532 pages=438 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p438-t532 pages=438 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19268,10 +18971,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 887 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p439-t399 pages=439 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p439-t399 pages=439 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19287,8 +18989,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p439-t677 pages=439-440 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p439-t677 pages=439-440 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19315,10 +19018,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et offre de soins » de la mission « Santé »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p440-t438 pages=440 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p440-t438 pages=440 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19338,10 +19040,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 441 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 441 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p441-t151 pages=441 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p441-t151 pages=441 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19353,10 +19054,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 20 338 | Total des ressources Diminution du fonds de roulement | 20 338 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p441-t344 pages=441 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p441-t344 pages=441 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19374,10 +19074,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 25 090 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p441-t592 pages=441 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p441-t592 pages=441 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19397,8 +19096,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p442-t172 pages=442 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p442-t172 pages=442 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19420,10 +19120,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p442-t592 pages=442 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p442-t592 pages=442 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19444,10 +19143,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 443 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 443 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p443-t151 pages=443 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p443-t151 pages=443 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19460,10 +19158,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 456 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p443-t344 pages=443 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p443-t344 pages=443 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19478,10 +19175,9 @@ COMPTE DE RÉSULTAT
 |  |  | Total des financements | 4 392 |
 <!-- /tableau -->
 
-#### DÉPENSES DE L'EPST
-
-<!-- tableau id=p443-t588 pages=443 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p443-t588 pages=443 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19503,10 +19199,9 @@ DÉPENSES DE L'EPST
 <!-- p. 444 -->
 <!-- entete-page: 444 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p444-t151 pages=444 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p444-t151 pages=444 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2023 |
 | --- | --- |
@@ -19521,10 +19216,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p444-t437 pages=444 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p444-t437 pages=444 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19545,10 +19239,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 445 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 445 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p445-t151 pages=445 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p445-t151 pages=445 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19561,10 +19254,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 3 525 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p445-t344 pages=445 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p445-t344 pages=445 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19579,10 +19271,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 162 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p445-t592 pages=445 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p445-t592 pages=445 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19601,8 +19292,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p446-t172 pages=446 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p446-t172 pages=446 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19619,10 +19311,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de l'agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p446-t508 pages=446 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p446-t508 pages=446 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19643,10 +19334,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 447 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 447 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p447-t151 pages=447 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p447-t151 pages=447 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19659,10 +19349,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 82 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p447-t344 pages=447 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p447-t344 pages=447 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19677,10 +19366,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 82 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p447-t592 pages=447 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p447-t592 pages=447 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19699,8 +19387,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p448-t172 pages=448 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p448-t172 pages=448 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19715,10 +19404,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p448-t465 pages=448 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p448-t465 pages=448 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19739,10 +19427,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 449 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 449 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p449-t151 pages=449 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p449-t151 pages=449 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19755,10 +19442,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 6 782 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p449-t344 pages=449 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p449-t344 pages=449 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19773,10 +19459,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 948 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p449-t592 pages=449 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p449-t592 pages=449 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19795,8 +19480,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p450-t172 pages=450 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p450-t172 pages=450 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19811,10 +19497,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p450-t455 pages=450 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p450-t455 pages=450 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19835,10 +19520,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 451 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 451 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p451-t151 pages=451 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p451-t151 pages=451 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19851,10 +19535,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 030 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p451-t344 pages=451 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p451-t344 pages=451 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19872,10 +19555,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 030 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p451-t592 pages=451 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p451-t592 pages=451 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19895,8 +19577,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p452-t172 pages=452 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p452-t172 pages=452 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19911,10 +19594,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p452-t463 pages=452 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p452-t463 pages=452 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19935,10 +19617,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 453 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 453 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p453-t151 pages=453 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p453-t151 pages=453 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19951,10 +19632,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 29 985 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p453-t344 pages=453 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p453-t344 pages=453 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19969,10 +19649,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 32 885 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p453-t592 pages=453 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p453-t592 pages=453 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -19991,8 +19670,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p454-t172 pages=454 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p454-t172 pages=454 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20007,10 +19687,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p454-t482 pages=454 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p454-t482 pages=454 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20031,10 +19710,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 455 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 455 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p455-t151 pages=455 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p455-t151 pages=455 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20047,10 +19725,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 5 671 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p455-t344 pages=455 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p455-t344 pages=455 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20064,10 +19741,9 @@ COMPTE DE RÉSULTAT
 | Total des besoins | 102 505 | Total des financements | 102 505 |
 <!-- /tableau -->
 
-#### DÉPENSES DE L'EPST
-
-<!-- tableau id=p455-t588 pages=455 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p455-t588 pages=455 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20090,10 +19766,9 @@ DÉPENSES DE L'EPST
 <!-- p. 456 -->
 <!-- entete-page: 456 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p456-t151 pages=456 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p456-t151 pages=456 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2023 |
 | --- | --- |
@@ -20108,10 +19783,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p456-t462 pages=456 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p456-t462 pages=456 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20132,10 +19806,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 457 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 457 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p457-t151 pages=457 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p457-t151 pages=457 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20148,10 +19821,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 6 793 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p457-t344 pages=457 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p457-t344 pages=457 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20166,10 +19838,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 34 393 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p457-t592 pages=457 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p457-t592 pages=457 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20188,8 +19859,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p458-t172 pages=458 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p458-t172 pages=458 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20205,10 +19877,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p458-t495 pages=458 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p458-t495 pages=458 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20229,10 +19900,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 459 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 459 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p459-t151 pages=459 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p459-t151 pages=459 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20245,10 +19915,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 27 656 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p459-t344 pages=459 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p459-t344 pages=459 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20262,10 +19931,9 @@ COMPTE DE RÉSULTAT
 | Total des besoins | 48 617 | Total des financements | 48 617 |
 <!-- /tableau -->
 
-#### DÉPENSES DE L'EPST
-
-<!-- tableau id=p459-t588 pages=459 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p459-t588 pages=459 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20290,10 +19958,9 @@ DÉPENSES DE L'EPST
 <!-- p. 460 -->
 <!-- entete-page: 460 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p460-t151 pages=460 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p460-t151 pages=460 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2023 |
 | --- | --- |
@@ -20308,10 +19975,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p460-t462 pages=460 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p460-t462 pages=460 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20332,10 +19998,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 461 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 461 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p461-t151 pages=461 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p461-t151 pages=461 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20348,10 +20013,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 3 275 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p461-t344 pages=461 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p461-t344 pages=461 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20369,10 +20033,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 41 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p461-t592 pages=461 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p461-t592 pages=461 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20391,8 +20054,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p462-t172 pages=462 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p462-t172 pages=462 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20419,10 +20083,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p463-t245 pages=463 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p463-t245 pages=463 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20440,10 +20103,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 224 530 | Total : équilibre du CR | 1 224 530 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p463-t513 pages=463 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p463-t513 pages=463 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20459,10 +20121,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 464 -->
 <!-- entete-page: 464 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p464-t151 pages=464 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p464-t151 pages=464 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20476,10 +20137,9 @@ COMPTE DE RÉSULTAT
 | Total des besoins | 172 740 | Total des financements | 172 740 |
 <!-- /tableau -->
 
-#### DÉPENSES DE L'EPST
-
-<!-- tableau id=p464-t408 pages=464 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p464-t408 pages=464 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20499,10 +20159,9 @@ DÉPENSES DE L'EPST
 | Total des dépenses | 1 189 429 | 1 188 646 |
 <!-- /tableau -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p464-t674 pages=464 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p464-t674 pages=464 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2023 |
 | --- | --- |
@@ -20520,10 +20179,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p465-t293 pages=465 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p465-t293 pages=465 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20541,10 +20199,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 50 102 | Total : équilibre du CR | 50 102 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p465-t561 pages=465 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p465-t561 pages=465 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20573,10 +20230,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 117 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p466-t399 pages=466 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p466-t399 pages=466 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20592,8 +20248,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p466-t677 pages=466-467 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p466-t677 pages=466-467 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20614,10 +20271,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p467-t384 pages=467 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p467-t384 pages=467 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20635,10 +20291,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 42 909 | Total : équilibre du CR | 42 909 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p467-t652 pages=467 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p467-t652 pages=467 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20670,10 +20325,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 557 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p468-t399 pages=468 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p468-t399 pages=468 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20690,8 +20344,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p468-t677 pages=468 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p468-t677 pages=468 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20708,10 +20363,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p469-t264 pages=469 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p469-t264 pages=469 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20729,10 +20383,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 17 789 | Total : équilibre du CR | 17 789 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p469-t532 pages=469 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p469-t532 pages=469 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20762,10 +20415,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 4 740 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p470-t399 pages=470 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p470-t399 pages=470 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20782,8 +20434,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p470-t677 pages=470 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p470-t677 pages=470 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20798,10 +20451,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p471-t245 pages=471 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p471-t245 pages=471 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20819,10 +20471,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 23 581 | Total : équilibre du CR | 23 581 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p471-t513 pages=471 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p471-t513 pages=471 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20852,10 +20503,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 278 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p472-t399 pages=472 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p472-t399 pages=472 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20872,8 +20522,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p472-t677 pages=472 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p472-t677 pages=472 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20891,10 +20542,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p473-t280 pages=473 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p473-t280 pages=473 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20912,10 +20562,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 22 955 | Total : équilibre du CR | 22 955 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p473-t548 pages=473 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p473-t548 pages=473 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20947,10 +20596,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 818 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p474-t399 pages=474 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p474-t399 pages=474 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -20966,8 +20614,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p474-t677 pages=474 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p474-t677 pages=474 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20982,10 +20631,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p475-t235 pages=475 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p475-t235 pages=475 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21003,10 +20651,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 49 117 | Total : équilibre du CR | 49 117 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p475-t503 pages=475 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p475-t503 pages=475 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21036,10 +20683,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 806 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p476-t399 pages=476 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p476-t399 pages=476 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21055,8 +20701,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p476-t677 pages=476 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p476-t677 pages=476 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21073,10 +20720,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p477-t264 pages=477 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p477-t264 pages=477 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21093,10 +20739,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 283 913 | Total : équilibre du CR | 283 913 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p477-t532 pages=477 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p477-t532 pages=477 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21112,10 +20757,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 478 -->
 <!-- entete-page: 478 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p478-t151 pages=478 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p478-t151 pages=478 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21130,10 +20774,9 @@ COMPTE DE RÉSULTAT
 |  |  | Total des financements | 23 764 |
 <!-- /tableau -->
 
-#### DÉPENSES DE L'EPST
-
-<!-- tableau id=p478-t408 pages=478 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p478-t408 pages=478 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -21155,10 +20798,9 @@ DÉPENSES DE L'EPST
 | Total des dépenses | 293 077 | 292 401 |
 <!-- /tableau -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p478-t674 pages=478 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p478-t674 pages=478 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2023 |
 | --- | --- |
@@ -21176,10 +20818,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p479-t303 pages=479 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p479-t303 pages=479 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21197,10 +20838,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 319 878 | Total : équilibre du CR | 319 878 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p479-t571 pages=479 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p479-t571 pages=479 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21230,10 +20870,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 3 614 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p480-t399 pages=480 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p480-t399 pages=480 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21249,8 +20888,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p480-t677 pages=480-481 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p480-t677 pages=480-481 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21276,10 +20916,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p481-t460 pages=481 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p481-t460 pages=481 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21300,10 +20939,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 482 -->
 <!-- entete-page: 482 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p482-t151 pages=482 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p482-t151 pages=482 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21316,10 +20954,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 639 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p482-t344 pages=482 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p482-t344 pages=482 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21337,10 +20974,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 749 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p482-t592 pages=482 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p482-t592 pages=482 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21360,8 +20996,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p483-t172 pages=483 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p483-t172 pages=483 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21376,10 +21013,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission « Outre-mer »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p483-t455 pages=483 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p483-t455 pages=483 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21399,10 +21035,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 484 -->
 <!-- entete-page: 484 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p484-t151 pages=484 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p484-t151 pages=484 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21415,10 +21050,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 10 471 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p484-t344 pages=484 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p484-t344 pages=484 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21433,10 +21067,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 1 304 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p484-t592 pages=484 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p484-t592 pages=484 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21455,8 +21088,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p485-t172 pages=485 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p485-t172 pages=485 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21470,10 +21104,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p485-t452 pages=485 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p485-t452 pages=485 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21494,10 +21127,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 486 -->
 <!-- entete-page: 486 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p486-t151 pages=486 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p486-t151 pages=486 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21512,8 +21144,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p486-t365 pages=486 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p486-t365 pages=486 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -21528,10 +21161,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p487-t245 pages=487 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p487-t245 pages=487 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21549,10 +21181,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 417 049 | Total : équilibre du CR | 417 049 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p487-t513 pages=487 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p487-t513 pages=487 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21582,10 +21213,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 17 680 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p488-t399 pages=488 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p488-t399 pages=488 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21601,8 +21231,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p488-t677 pages=488-489 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p488-t677 pages=488-489 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21625,10 +21256,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p489-t384 pages=489 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p489-t384 pages=489 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21646,10 +21276,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 4 642 | Total : équilibre du CR | 4 642 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p489-t652 pages=489 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p489-t652 pages=489 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21679,10 +21308,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 263 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p490-t399 pages=490 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p490-t399 pages=490 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21698,8 +21326,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p490-t677 pages=490 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p490-t677 pages=490 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21717,10 +21346,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p491-t280 pages=491 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p491-t280 pages=491 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21738,10 +21366,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 34 736 | Total : équilibre du CR | 34 736 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p491-t548 pages=491 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p491-t548 pages=491 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21774,10 +21401,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 489 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p492-t399 pages=492 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p492-t399 pages=492 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21793,8 +21419,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p492-t662 pages=492 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p492-t662 pages=492 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21813,10 +21440,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p493-t280 pages=493 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p493-t280 pages=493 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21834,10 +21460,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 80 533 | Total : équilibre du CR | 80 533 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p493-t548 pages=493 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p493-t548 pages=493 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21867,10 +21492,9 @@ COMPTE DE RÉSULTAT
 | Solde budgétaire (excédent) |  | 1 456 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p494-t399 pages=494 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p494-t399 pages=494 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21886,8 +21510,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p494-t677 pages=494 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p494-t677 pages=494 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21906,10 +21531,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p495-t280 pages=495 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p495-t280 pages=495 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21927,10 +21551,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 14 440 | Total : équilibre du CR | 14 440 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p495-t548 pages=495 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p495-t548 pages=495 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21963,10 +21586,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 7 833 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p496-t399 pages=496 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p496-t399 pages=496 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -21983,8 +21605,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p496-t677 pages=496 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p496-t677 pages=496 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22002,10 +21625,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p497-t280 pages=497 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p497-t280 pages=497 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22023,10 +21645,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 24 493 | Total : équilibre du CR | 24 493 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p497-t548 pages=497 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p497-t548 pages=497 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22059,10 +21680,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 597 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p498-t399 pages=498 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p498-t399 pages=498 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22082,8 +21702,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p499-t172 pages=499 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p499-t172 pages=499 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22118,10 +21739,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p500-t235 pages=500 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p500-t235 pages=500 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22132,10 +21752,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p500-t503 pages=500 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p500-t503 pages=500 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22149,8 +21768,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p500-t718 pages=500 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p500-t718 pages=500 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -22165,10 +21785,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p501-t267 pages=501 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p501-t267 pages=501 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22186,10 +21805,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 337 969 | Total : équilibre du CR | 337 969 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p501-t535 pages=501 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p501-t535 pages=501 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22222,10 +21840,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 68 803 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p502-t399 pages=502 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p502-t399 pages=502 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22241,8 +21858,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p502-t662 pages=502 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p502-t662 pages=502 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22261,10 +21879,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p503-t278 pages=503 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p503-t278 pages=503 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22282,10 +21899,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 9 783 | Total : équilibre du CR | 9 783 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p503-t546 pages=503 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p503-t546 pages=503 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22315,10 +21931,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 6 835 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p504-t399 pages=504 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p504-t399 pages=504 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22335,8 +21950,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p504-t664 pages=504 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p504-t664 pages=504 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22355,10 +21971,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p505-t280 pages=505 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p505-t280 pages=505 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22376,10 +21991,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 380 | Total : équilibre du CR | 1 380 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p505-t548 pages=505 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p505-t548 pages=505 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22409,10 +22023,9 @@ COMPTE DE RÉSULTAT
 | Solde budgétaire (excédent) |  | 74 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p506-t399 pages=506 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p506-t399 pages=506 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22428,8 +22041,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p506-t677 pages=506 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p506-t677 pages=506 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22448,10 +22062,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p507-t280 pages=507 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p507-t280 pages=507 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22469,10 +22082,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 22 542 | Total : équilibre du CR | 22 542 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p507-t548 pages=507 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p507-t548 pages=507 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22502,10 +22114,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 11 994 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p508-t399 pages=508 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p508-t399 pages=508 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22522,8 +22133,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p508-t677 pages=508-509 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p508-t677 pages=508-509 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22550,10 +22162,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p509-t438 pages=509 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p509-t438 pages=509 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22574,10 +22185,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 510 -->
 <!-- entete-page: 510 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p510-t151 pages=510 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p510-t151 pages=510 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22590,10 +22200,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 888 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p510-t344 pages=510 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p510-t344 pages=510 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22608,10 +22217,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 900 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p510-t592 pages=510 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p510-t592 pages=510 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22630,8 +22238,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p511-t172 pages=511 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p511-t172 pages=511 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22647,10 +22256,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p511-t487 pages=511 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p511-t487 pages=511 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22670,10 +22278,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 512 -->
 <!-- entete-page: 512 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p512-t151 pages=512 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p512-t151 pages=512 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22686,10 +22293,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 749 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p512-t344 pages=512 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p512-t344 pages=512 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22704,10 +22310,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 749 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p512-t592 pages=512 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p512-t592 pages=512 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22726,8 +22331,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p513-t172 pages=513 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p513-t172 pages=513 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22743,10 +22349,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p513-t469 pages=513 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p513-t469 pages=513 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22767,10 +22372,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 514 -->
 <!-- entete-page: 514 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p514-t151 pages=514 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p514-t151 pages=514 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22783,10 +22387,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 15 090 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p514-t344 pages=514 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p514-t344 pages=514 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22804,10 +22407,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 15 471 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p514-t592 pages=514 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p514-t592 pages=514 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22826,8 +22428,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p515-t172 pages=515 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p515-t172 pages=515 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22844,10 +22447,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p515-t523 pages=515 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p515-t523 pages=515 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22867,10 +22469,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 516 -->
 <!-- entete-page: 516 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p516-t151 pages=516 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p516-t151 pages=516 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22883,10 +22484,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 51 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p516-t344 pages=516 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p516-t344 pages=516 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22901,10 +22501,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 999 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p516-t592 pages=516 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p516-t592 pages=516 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22924,8 +22523,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p517-t172 pages=517 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p517-t172 pages=517 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22939,10 +22539,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 104 « Intégration et accès à la nationalité française » de la mission « Immigration, asile et intégration »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p517-t442 pages=517 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p517-t442 pages=517 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22963,10 +22562,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 518 -->
 <!-- entete-page: 518 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p518-t151 pages=518 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p518-t151 pages=518 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -22979,10 +22577,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 5 534 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p518-t344 pages=518 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p518-t344 pages=518 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22997,10 +22594,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 5 534 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p518-t592 pages=518 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p518-t592 pages=518 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23020,8 +22616,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p519-t172 pages=519 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p519-t172 pages=519 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23037,10 +22634,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 303 « Immigration et asile » de la mission « Immigration, asile et intégration »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p519-t477 pages=519 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p519-t477 pages=519 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23061,10 +22657,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 520 -->
 <!-- entete-page: 520 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p520-t151 pages=520 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p520-t151 pages=520 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23077,10 +22672,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 767 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p520-t344 pages=520 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p520-t344 pages=520 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23095,10 +22689,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 767 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p520-t592 pages=520 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p520-t592 pages=520 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23117,8 +22710,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p521-t172 pages=521 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p521-t172 pages=521 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23132,10 +22726,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p521-t452 pages=521 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p521-t452 pages=521 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23156,10 +22749,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 522 -->
 <!-- entete-page: 522 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p522-t151 pages=522 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p522-t151 pages=522 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23172,10 +22764,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 15 636 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p522-t344 pages=522 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p522-t344 pages=522 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23193,10 +22784,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 15 636 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p522-t592 pages=522 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p522-t592 pages=522 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23216,8 +22806,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p523-t172 pages=523 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p523-t172 pages=523 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23235,10 +22826,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p523-t512 pages=523 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p523-t512 pages=523 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23259,10 +22849,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 524 -->
 <!-- entete-page: 524 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p524-t151 pages=524 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p524-t151 pages=524 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23275,10 +22864,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 35 834 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p524-t344 pages=524 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p524-t344 pages=524 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23293,10 +22881,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 46 122 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p524-t592 pages=524 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p524-t592 pages=524 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23315,8 +22902,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p525-t172 pages=525 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p525-t172 pages=525 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23330,10 +22918,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p525-t468 pages=525 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p525-t468 pages=525 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23354,10 +22941,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 526 -->
 <!-- entete-page: 526 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p526-t151 pages=526 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p526-t151 pages=526 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23372,8 +22958,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p526-t365 pages=526 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p526-t365 pages=526 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -23384,10 +22971,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p526-t581 pages=526 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p526-t581 pages=526 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23408,10 +22994,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 527 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 527 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p527-t151 pages=527 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p527-t151 pages=527 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23424,10 +23009,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 391 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p527-t344 pages=527 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p527-t344 pages=527 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23442,10 +23026,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 341 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p527-t592 pages=527 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p527-t592 pages=527 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23464,8 +23047,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p528-t172 pages=528 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p528-t172 pages=528 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23481,10 +23065,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p528-t501 pages=528 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p528-t501 pages=528 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23505,10 +23088,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 529 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 529 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p529-t151 pages=529 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p529-t151 pages=529 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23521,10 +23103,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 110 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p529-t344 pages=529 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p529-t344 pages=529 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23539,10 +23120,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 103 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p529-t592 pages=529 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p529-t592 pages=529 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23562,8 +23142,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p530-t172 pages=530 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p530-t172 pages=530 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23579,10 +23160,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p530-t469 pages=530 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p530-t469 pages=530 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23603,10 +23183,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 531 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 531 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p531-t151 pages=531 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p531-t151 pages=531 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23619,10 +23198,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 14 723 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p531-t344 pages=531 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p531-t344 pages=531 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23637,10 +23215,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 15 231 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p531-t592 pages=531 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p531-t592 pages=531 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23660,8 +23237,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p532-t172 pages=532 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p532-t172 pages=532 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23677,10 +23255,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p532-t485 pages=532 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p532-t485 pages=532 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23701,10 +23278,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 533 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 533 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p533-t151 pages=533 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p533-t151 pages=533 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23717,10 +23293,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 26 559 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p533-t344 pages=533 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p533-t344 pages=533 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23738,10 +23313,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 73 430 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p533-t592 pages=533 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p533-t592 pages=533 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23761,8 +23335,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p534-t172 pages=534 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p534-t172 pages=534 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23779,10 +23354,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 224 « Soutien aux politiques du ministère de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p534-t498 pages=534 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p534-t498 pages=534 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23802,10 +23376,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 535 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 535 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p535-t151 pages=535 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p535-t151 pages=535 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23817,10 +23390,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 2 927 | Total des ressources Diminution du fonds de roulement | 2 927 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p535-t344 pages=535 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p535-t344 pages=535 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23835,10 +23407,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 435 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p535-t592 pages=535 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p535-t592 pages=535 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23857,8 +23428,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p536-t172 pages=536 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p536-t172 pages=536 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23873,10 +23445,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p536-t455 pages=536 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p536-t455 pages=536 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23897,10 +23468,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 537 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 537 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p537-t151 pages=537 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p537-t151 pages=537 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23913,10 +23483,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 6 950 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p537-t344 pages=537 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p537-t344 pages=537 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23934,10 +23503,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 8 387 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p537-t592 pages=537 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p537-t592 pages=537 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23956,8 +23524,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p538-t172 pages=538 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p538-t172 pages=538 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23974,10 +23543,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail et emploi »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p538-t531 pages=538 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p538-t531 pages=538 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -23995,10 +23563,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 539 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 539 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p539-t151 pages=539 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p539-t151 pages=539 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24012,8 +23579,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p539-t365 pages=539 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p539-t365 pages=539 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24024,10 +23592,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p539-t594 pages=539 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p539-t594 pages=539 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24048,10 +23615,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 540 -->
 <!-- entete-page: 540 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p540-t178 pages=540 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p540-t178 pages=540 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24063,10 +23629,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 7 427 | Total des ressources Diminution du fonds de roulement | 7 427 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p540-t372 pages=540 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p540-t372 pages=540 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24084,10 +23649,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 538 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p540-t619 pages=540 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p540-t619 pages=540 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24107,8 +23671,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p541-t213 pages=541 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p541-t213 pages=541 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24123,10 +23688,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p541-t520 pages=541 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p541-t520 pages=541 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24147,10 +23711,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 542 -->
 <!-- entete-page: 542 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p542-t151 pages=542 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p542-t151 pages=542 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24163,10 +23726,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 109 431 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p542-t344 pages=542 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p542-t344 pages=542 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24184,10 +23746,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 170 183 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p542-t592 pages=542 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p542-t592 pages=542 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24206,8 +23767,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p543-t172 pages=543 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p543-t172 pages=543 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24222,10 +23784,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p543-t463 pages=543 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p543-t463 pages=543 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24246,10 +23807,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 544 -->
 <!-- entete-page: 544 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p544-t151 pages=544 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p544-t151 pages=544 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24264,8 +23824,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p544-t365 pages=544 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p544-t365 pages=544 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24276,10 +23837,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p544-t594 pages=544 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p544-t594 pages=544 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24299,10 +23859,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 545 -->
 <!-- entete-page: PLF 2024 Budgets initiaux 2023 des opérateurs de l’État Opérateurs de l’État 545 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p545-t178 pages=545 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p545-t178 pages=545 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24315,10 +23874,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 21 271 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p545-t372 pages=545 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p545-t372 pages=545 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24336,10 +23894,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 181 632 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p545-t619 pages=545 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p545-t619 pages=545 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24359,8 +23916,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p546-t213 pages=546 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p546-t213 pages=546 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24383,10 +23941,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p547-t235 pages=547 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p547-t235 pages=547 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24404,10 +23961,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 68 482 | Total : équilibre du CR | 68 482 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p547-t503 pages=547 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p547-t503 pages=547 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24437,10 +23993,9 @@ COMPTE DE RÉSULTAT
 | Solde budgétaire (excédent) |  | 3 007 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p548-t399 pages=548 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p548-t399 pages=548 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24456,8 +24011,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p548-t677 pages=548-549 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p548-t677 pages=548-549 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24478,10 +24034,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 350 « Jeux olympiques et paralympiques 2024 » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p549-t414 pages=549 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p549-t414 pages=549 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24499,10 +24054,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 550 -->
 <!-- entete-page: 550 Opérateurs de l’État Budgets initiaux 2023 des opérateurs de l’État PLF 2024 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p550-t151 pages=550 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p550-t151 pages=550 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24516,8 +24070,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p550-t365 pages=550 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p550-t365 pages=550 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24535,10 +24090,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p551-t235 pages=551 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p551-t235 pages=551 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24556,10 +24110,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 13 857 | Total : équilibre du CR | 13 857 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p551-t503 pages=551 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p551-t503 pages=551 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24589,10 +24142,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 875 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p552-t399 pages=552 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p552-t399 pages=552 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24609,8 +24161,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p552-t677 pages=552 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p552-t677 pages=552 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24627,10 +24180,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p553-t267 pages=553 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p553-t267 pages=553 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24648,10 +24200,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 18 274 | Total : équilibre du CR | 18 274 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p553-t535 pages=553 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p553-t535 pages=553 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24681,10 +24232,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 009 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p554-t399 pages=554 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p554-t399 pages=554 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24701,8 +24251,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p554-t677 pages=554 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p554-t677 pages=554 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24720,10 +24271,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p555-t267 pages=555 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p555-t267 pages=555 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24741,10 +24291,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 12 684 | Total : équilibre du CR | 12 684 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p555-t535 pages=555 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p555-t535 pages=555 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24774,10 +24323,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 2 930 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p556-t399 pages=556 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p556-t399 pages=556 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24794,8 +24342,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p556-t677 pages=556-557 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p556-t677 pages=556-557 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24815,10 +24364,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p557-t371 pages=557 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p557-t371 pages=557 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24836,10 +24384,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 147 360 | Total : équilibre du CR | 147 360 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p557-t639 pages=557 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p557-t639 pages=557 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24869,10 +24416,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 33 724 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p558-t399 pages=558 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p558-t399 pages=558 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24889,8 +24435,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p558-t650 pages=558 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p558-t650 pages=558 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24909,10 +24456,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p559-t280 pages=559 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p559-t280 pages=559 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24930,10 +24476,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 16 987 730 | Total : équilibre du CR | 16 987 730 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p559-t548 pages=559 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p559-t548 pages=559 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24966,10 +24511,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 126 981 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p560-t399 pages=560 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p560-t399 pages=560 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -24986,8 +24530,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p560-t677 pages=560-561 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p560-t677 pages=560-561 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25021,10 +24566,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p562-t235 pages=562 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p562-t235 pages=562 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -25042,10 +24586,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 632 111 | Total : équilibre du CR | 632 111 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p562-t503 pages=562 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p562-t503 pages=562 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -25078,10 +24621,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 93 254 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p563-t399 pages=563 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p563-t399 pages=563 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -25098,8 +24640,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p563-t677 pages=563 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p563-t677 pages=563 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25116,10 +24659,9 @@ Avertissement : les dépenses 2023 présentées par destination n'incluent pas
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p564-t254 pages=564 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p564-t254 pages=564 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2023 | Produits | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -25137,10 +24679,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 176 659 | Total : équilibre du CR | 176 659 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p564-t522 pages=564 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p564-t522 pages=564 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2023 | Ressources | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -25173,10 +24714,9 @@ COMPTE DE RÉSULTAT
 |  |  |  | Solde budgétaire (déficit) | 1 377 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p565-t399 pages=565 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p565-t399 pages=565 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2023 | Financement | Budget Initial 2023 |
 | --- | --- | --- | --- |
@@ -25193,8 +24733,9 @@ COMPTE DE RÉSULTAT
 
 #### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p565-t677 pages=565 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p565-t677 pages=565 -->
+- **Titre** : Avertissement : les dépenses 2023 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

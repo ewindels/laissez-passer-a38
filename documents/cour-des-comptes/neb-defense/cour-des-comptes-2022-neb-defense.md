@@ -237,10 +237,8 @@ La hausse de la dotation de crédits de paiement entre la LFI 2021 et la LFI 202
 
 (5 % hors titre 2). La programmation de l’agrégat équipement15 est conforme à l’annexe de la LPM et s’élève à 23,7 Md€.
 
-###### Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de la mission Défense entre la LFI 2021 et la LFI 2022
-
 <!-- tableau id=p014-t171 pages=14 -->
-Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de la mission Défense entre la LFI 2021 et la LFI 2022
+- **Titre** : Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de la mission Défense entre la LFI 2021 et la LFI 2022
 
 |  | Opérations stratégiques et autres types de dépenses, tous programmes confondus |  | Variation LFI 2021-2022 (CP, en M€) |
 | --- | --- | --- | --- |
@@ -260,7 +258,7 @@ Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de l
 | Dépenses de personnel (CAS Pensions inclus) |  |  | 470 |
 | TOTAL |  |  | 1865 |
 
-* Opérations stratégiques entrant dans l’agrégat équipement Source : Cour des comptes d’après données du ministère des armées
+- **Note** : * Opérations stratégiques entrant dans l’agrégat équipement Source : Cour des comptes d’après données du ministère des armées
 <!-- /tableau -->
 
 Les principaux objets financés dans le cadre de la LFI 2022 sont les suivants :
@@ -310,10 +308,8 @@ Conséquence de cette dotation exceptionnelle en AE du P 212, un premier dégel 
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
-###### Tableau n° 2 : taux de mise en réserve de la mission Défense
-
 <!-- tableau id=p017-t119 pages=17 -->
-Tableau n° 2 : taux de mise en réserve de la mission Défense
+- **Titre** : Tableau n° 2 : taux de mise en réserve de la mission Défense
 
 | Programme (M€) | AE › AE ouverts en LFI | AE › Réserve de précautio n | AE › Taux de mise en réserve | CP › CP ouverts en LFI | CP › Réserve de précaution | CP › Taux de mise en réserve |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -323,9 +319,9 @@ Tableau n° 2 : taux de mise en réserve de la mission Défense
 | 212 HT2 | 4 236,70 | 167,13 | 4,00% | 1 257,03 | 47,95 | 3,80% |
 | 212 T2 | 21 222,50 | 106,11 | 0,05% | 21 222,50 | 106,11 | 0,05% |
 | Total | 59 586,04 | 1 629,64 | 2,73% | 49 560,13 | 1 228,60 | 2,48% |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 Le décret d’avance du 7 avril 2022 qui permet de financer une partie des mesures du plan de « résilience économique et sociale », ainsi que l’accueil des réfugiés ukrainiens, a annulé 300,29 M€ d’AE et de CP pour le ministère des armées. Cette dotation lui a été entièrement restituée par la première loi de finances rectificative du 16 août 2022.
 
@@ -424,10 +420,8 @@ Sur l’année 2022, la mission Défense a été bénéficiaire en crédits de p
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 3 : recettes non fiscales (RNF) de la mission Défense au 31 décembre 2022 (en M€)
-
 <!-- tableau id=p022-t124 pages=22 -->
-Tableau n° 3 : recettes non fiscales (RNF) de la mission Défense au 31 décembre 2022 (en M€)
+- **Titre** : Tableau n° 3 : recettes non fiscales (RNF) de la mission Défense au 31 décembre 2022 (en M€)
 
 | CP en M€ | RNF programmées | RNF encaissées au 31/12/2022 |
 | --- | --- | --- |
@@ -437,9 +431,9 @@ Tableau n° 3 : recettes non fiscales (RNF) de la mission Défense au 31 décemb
 | P 212/HT2 | 20,3 | 21,6 |
 | P 212/T2 | 272,3 | 265 |
 | Total | 818,4 | 1 057,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 Au global, les crédits ouverts en fin d’année s’élèvent à 90,28 Md€ en AE (+ 52 % par rapport aux crédits LFI) et à 52,03 Md€ en CP (+ 5 % par rapport aux crédits LFI).
 
@@ -523,19 +517,17 @@ Source : Cour des comptes d’après données Chorus
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 4 : consommation des AE rapportée aux AE disponibles (en M€)
-
 <!-- tableau id=p026-t110 pages=26 -->
-Tableau n° 4 : consommation des AE rapportée aux AE disponibles (en M€)
+- **Titre** : Tableau n° 4 : consommation des AE rapportée aux AE disponibles (en M€)
 
 | en M€ | P144 | P146 | P178 | P212 |
 | --- | --- | --- | --- | --- |
 | Total des AE ouvertes | 3 142,3 | 40 845,5 | 20 497,8 | 25 796,0 |
 | Consommation | 1 935,0 | 15 982,9 | 15 798,3 | 25 728,7 |
 | Taux de consommation | 62% | 39% | 77% | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 Le ministère des armées calcule, quant à lui, le taux de consommation de la ressource ouverte en AE, hors autorisations d’engagement affectées non engagées (AEANE), qui s’établit à 89 % pour la mission Défense hors titre 2 en 2022, soit une légère baisse par rapport à 2021 (91 %).
 
@@ -596,19 +588,17 @@ En 2022, les crédits issus du P 362 (62,6 M€ en CP) ont permis la poursuite d
 
 (9 M€) et à l’innovation et à la transformation numérique (2 M€). Les versements au CNES et au CEA se sont substitués aux crédits du programme 191 – Recherche duale, et, de manière plus générale, le ministère indique que certaines opérations ont constitué une opportunité permettant indirectement de dégager des crédits sur la mission Défense, et que les crédits relance ont permis une importante accélération des projets ministériels en termes de performance énergétique.
 
-###### Tableau n° 5 : crédits consommés par le ministère des armées dans le cadre du plan de relance (en M€)
-
 <!-- tableau id=p028-t226 pages=28 -->
-Tableau n° 5 : crédits consommés par le ministère des armées dans le cadre du plan de relance (en M€)
+- **Titre** : Tableau n° 5 : crédits consommés par le ministère des armées dans le cadre du plan de relance (en M€)
 
 | en M€ | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP |
 | --- | --- | --- | --- | --- |
 | P 362 - Écologie | 196,6 | 54,3 |  | 62,6 |
 | P 363 - Compétitivité | 158,2 | 152,4 | 153,4 | 154,8 |
 | Total | 354,8 | 206,7 | 153,4 | 217,4 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 Ces montants n’incluent pas les crédits versés aux opérateurs de la mission qui ont pu bénéficier depuis 2021 de crédits issus du P 363 (notamment pour financer un appel à projet ExcellencES – excellence sous toutes ses formes – de l’Institut polytechnique de Paris (IPP) ayant pour objet de financer la recherche et la formation par la recherche dans trois grands champs disciplinaires) et du P 362 (notamment pour financer la rénovation thermique de bâtiments de l’ENSTA Paris, de l’Office national d’études et de recherches aérospatiales – ONERA, de l’ISAE et de l’École polytechnique).
 
@@ -629,10 +619,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 dans l’année (moteurs des flottes d’hélicoptères, cellule de l’hélicoptère NH90, frégates multi-missions…). Enfin le P 146 contribue pour 1,4 Md€ liés notamment à des engagements nouveaux sur les programmes système de combat aérien du futur (SCAF), SCORPION et le système sol-air moyenne portée de nouvelle génération (SAMP-T NG).
 
-###### Tableau n° 6 : comparaison des autorisations d’engagement affectées non engagées (AEANE) 2021-2022 en M€
-
 <!-- tableau id=p029-t208 pages=29 -->
-Tableau n° 6 : comparaison des autorisations d’engagement affectées non engagées (AEANE) 2021-2022 en M€
+- **Titre** : Tableau n° 6 : comparaison des autorisations d’engagement affectées non engagées (AEANE) 2021-2022 en M€
 
 | Autorisations d’engagement affectées non engagées (AEANE) en M€ | au 31/12/2021 | au 31/12/2022 | Différentiel | Taux d’augmentation |
 | --- | --- | --- | --- | --- |
@@ -654,10 +642,8 @@ Il est à noter que les AEANE du P 178 diminuent de 74 M€ (soit une baisse de 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 7 : trajectoire des restes à payer au 31 décembre du P 178 (actualisée 2022)
-
 <!-- tableau id=p030-t124 pages=30 -->
-Tableau n° 7 : trajectoire des restes à payer au 31 décembre du P 178 (actualisée 2022)
+- **Titre** : Tableau n° 7 : trajectoire des restes à payer au 31 décembre du P 178 (actualisée 2022)
 
 |  |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -665,16 +651,14 @@ Tableau n° 7 : trajectoire des restes à payer au 31 décembre du P 178 (actual
 | › Trajectoire 2021 | En années de ressources futures | 2,5 | 3 | 2,7 | 2,4 | 2,1 |
 | › Trajectoire révisée en 2022 | En Md€ |  | 29,5 | 30,5 | 29,4 | 26,1 |
 |  | En années de ressources futures |  |  | 2,5 | 2,2 | 1,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 Le programme 146 reste pour autant le principal contributeur, ses restes à payer s’établissant à 53,9 Md€, soit 59,2 % des restes à payer de la mission. La révision de la trajectoire des restes à payer de 2022 est liée à la prise en compte des moindres engagements réalisés sur l’année en raison notamment des travaux de la LPM 2024-2030 qui ont conduit à reporter certaines décisions, à la prise en compte de l’actualisation annuelle 2022 de la programmation militaire, et à l’annulation des crédits mis en réserve de précaution. Ces modifications confirment la tendance à la hausse des restes à payer du programme qui vont préempter une partie des ressources disponibles pour la nouvelle LPM. Ces éléments interrogent sur la soutenabilité budgétaire à plus long terme du programme d’autant que le niveau des autorisations d’engagement affectées non engagées (AEANE) continuent de progresser en 2022 et que les AE ouvertes augmentent de nouveau en 2023 (+ 38 % en LFI 2023 par rapport aux AE ouvertes en LFI 2022).
 
-###### Tableau n° 8 : trajectoire des restes à payer au 31 décembre du P 146 actualisée en 2022
-
 <!-- tableau id=p030-t466 pages=30 -->
-Tableau n° 8 : trajectoire des restes à payer au 31 décembre du P 146 actualisée en 2022
+- **Titre** : Tableau n° 8 : trajectoire des restes à payer au 31 décembre du P 146 actualisée en 2022
 
 |  |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -682,9 +666,9 @@ Tableau n° 8 : trajectoire des restes à payer au 31 décembre du P 146 actuali
 | › Trajectoire 2021 | En années de ressources futures | 3,8 | 3,8 | 3,6 | 3,4 | 3,8 |
 | › Trajectoire révisée en 2022 | En Md€ |  | 53,9 | 59,7 | 61,2 | 76,7 |
 |  | En années de ressources futures |  | 3,1 | 3,3 | 3,2 | 4,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées
+- **Source** : Cour des comptes d’après données du ministère des armées
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: 31 -->
@@ -757,10 +741,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 titre de 2020 et 54 % au titre de 2021), seule une fraction des dépenses de fonctionnement de la mission Défense est incluse dans l’exercice (9 % des dépenses de titre 3 pour 2021).
 
-###### Tableau n° 9 : cotation des dépenses de fonctionnement du ministère des armées
-
 <!-- tableau id=p033-t166 pages=33 -->
-Tableau n° 9 :  cotation des dépenses de fonctionnement du ministère des armées
+- **Titre** : Tableau n° 9 :  cotation des dépenses de fonctionnement du ministère des armées
 
 | en M€ | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -768,9 +750,9 @@ Tableau n° 9 :  cotation des dépenses de fonctionnement du ministère des arm�
 | Défavorable | 854,5 | 64% | 787,4 | 66% | 873,7 | 65% |
 | Neutre | 178,0 | 13% | 194,9 | 16% | 86,4 | 6% |
 | Total | 1332,1 | 100% | 1198,0 | 100% | 1351,6 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après rapport sur l’impact environnemental du budget de l’État, annexe au projet de loi de finances pour 2023. Les dépenses incluses dans l’exercice mais non cotées ont été écartées (83 M€ pour 2020, 86 M€ pour 2021).
+- **Source** : Cour des comptes d’après rapport sur l’impact environnemental du budget de l’État, annexe au projet de loi de finances pour 2023. Les dépenses incluses dans l’exercice mais non cotées ont été écartées (83 M€ pour 2020, 86 M€ pour 2021).
+<!-- /tableau -->
 
 En 2021, la part des dépenses cotées comme « favorable » augmente pour passer à 31 %, concomitamment à une diminution de la part des dépenses cotées « neutre ». Les dépenses « défavorables » représentent toujours environ deux tiers des dépenses cotées. Ces dépenses à impact défavorable sont composées, aux deux tiers, de « carburants et huiles » - le ministère des armées concentre à lui seul 75 % des dépenses de l’État à ce titre. Leur part relative est susceptible de s’accroître en 2022 compte tenu de la dynamique des prix des carburants. Les dépenses à impact favorable sont notamment des dépenses de transport collectif de personnes par voie ferroviaire et d’électricité garantie d’origine renouvelable (respectivement 39 % et 32 % des dépenses favorables). Ainsi, parmi les dépenses de transport collectif de personnes, 76 % sont cotées comme favorables.
 
@@ -909,10 +891,8 @@ Par ailleurs, le programme a poursuivi les paiements au titre du plan de soutien
 
 POINTS D’ATTENTION PAR PROGRAMME
 
-###### Tableau n° 10 : programme 146 – Engagements et paiements relatifs au plan de soutien à l’industrie aéronautique
-
 <!-- tableau id=p041-t133 pages=41 -->
-Tableau n° 10 :  programme 146 – Engagements et paiements relatifs au plan de soutien à l’industrie aéronautique
+- **Titre** : Tableau n° 10 :  programme 146 – Engagements et paiements relatifs au plan de soutien à l’industrie aéronautique
 
 |  | Engagements › 2020 | Engagements › 2021 | Engagements › 2022 | Paiements › 2020 | Paiements › 2021 | Paiements › Prév. 2022 | Paiements › Réalisé 2022 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -922,9 +902,9 @@ Tableau n° 10 :  programme 146 – Engagements et paiements relatifs au plan de
 | SMDM (livr. 2022) | 4 | - | - | - | 4 | - | - | - | - | - | - |
 | 8 H225-M Caracal (livr. 2024-26) | - | 317 | - | - | 64 | 46 | 49 | 49 | 71 | 52 | 32 |
 | TOTAL | 217 | 384 | - | 154 | 127 | 93 | 98,2 | 58 | 80 | 36 | 53 |
-<!-- /tableau -->
 
-Source : ministère des armées. ALSR : avion léger de surveillance et de reconnaissance, SDAM : système de drone aérien de la marine, SMDM : système de mini-drones aériens embarqués pour la marine. Le H225-M Caracal est un hélicoptère de transport.
+- **Source** : ministère des armées. ALSR : avion léger de surveillance et de reconnaissance, SDAM : système de drone aérien de la marine, SMDM : système de mini-drones aériens embarqués pour la marine. Le H225-M Caracal est un hélicoptère de transport.
+<!-- /tableau -->
 
 Le programme 146 a été le second le plus affecté par les conséquences de la guerre en Ukraine. Elle s’est traduite en exécution par des dépenses supplémentaires de 110,5 M€ d’AE et 21,5 M€ de CP liés au « recomplètement » des 18 CAESAR cédés à l’Ukraine par prélèvement sur les stocks des forces55, ainsi que 71,7 M€ AE et 36 M€ CP liés à des commandes réalisées en vue de cessions directes aux forces armées ukrainiennes, financés par redéploiements internes au programme. En outre ont été prélevés sur les crédits mis en réserve du programme en fin de gestion 200 M€ AE/CP pour créer un « fonds Ukraine » qui financera des acquisitions réalisées directement par l’Ukraine (mobilisé à hauteur de 100 M€ en AE uniquement en 2022), ainsi que 29 M€ correspondant au réapprovisionnement de matériels cédés à l’Ukraine. Ces crédits qui n’ont pas été consommés en 2022 seront reportés sur 2023. Par ailleurs, l’inflation a eu pour conséquence un surcoût de 360 M€, qui a porté sur l’ensemble des OS (estimé à 200 M€ en programmation initiale). Ce surcoût a été couvert par des mesures d’économies et le décalage de l’avancement de certains projets.
 
@@ -937,10 +917,8 @@ Comme chaque année, les autorisations d’engagement affectées et non engagée
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 11 : principales tranches fonctionnelles sur PEM porteuses d’autorisations d’engagement affectées et non engagées (AEANE) et programme d’armement associé du P 146 au 31 décembre 2022
-
 <!-- tableau id=p042-t212 pages=42 -->
-Tableau n° 11 : principales tranches fonctionnelles sur PEM porteuses d’autorisations d’engagement affectées et non engagées (AEANE) et programme d’armement associé du P 146 au 31 décembre 2022
+- **Titre** : Tableau n° 11 : principales tranches fonctionnelles sur PEM porteuses d’autorisations d’engagement affectées et non engagées (AEANE) et programme d’armement associé du P 146 au 31 décembre 2022
 
 | Programmes d’armement | + | AE affectées et non engagées au 31/12/2021 › (en M€) |
 | --- | --- | --- |
@@ -962,9 +940,9 @@ Tableau n° 11 : principales tranches fonctionnelles sur PEM porteuses d’autor
 | MICA NG |  | 500 |
 | Autres TF (AEANE < 500 M€) |  | 12 419 |
 | Total AEANE |  | 24 350 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 En 2022, le P 146 n’est pas parvenu à réduire le report de charges contrairement à l’objectif fixé en LPM (report de charges effectif de 2,28 Md€, au-delà des prévisions initiales de 2,16 Md€). Ces reports entraînent des intérêts moratoires versés au titre de ces factures impayées par le programme 146 (6,7 M€ sur les 12,7 M€ de la mission Défense en 2022 contre 8,3 M€ sur les 13,9 M€ de la mission en 2021).
 
@@ -981,10 +959,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 En 2022, le P 178 représente 31 % des AE et 29 % des CP exécutés de la mission56. Le programme s’est vu attribuer 1 765 M€ de crédits de paiement supplémentaires par rapport à ceux ouverts en LFI. Outre les crédits provenant des recettes de l’année (397,30 M€) relativement conformes aux prévisions (347,7 M€), le programme a bénéficié de l’ouverture de 1 450,5 M€ en AE et 1 325,6 M€ en CP en loi de finances rectificative destinés non seulement à couvrir l’effort de la France en faveur de l’Ukraine mais également le surcoût OPEX-MISSINT ainsi que les surcoûts liés à l’inflation dont celui relatif au carburant opérationnel. Lors de la construction du schéma de fin de gestion, l’impact de la crise ukrainienne était évalué à 696 M€ en AE et 571 M€ en CP. Ce montant incluait 80 M€ d’AE et CP de livraisons de carburant à l’Ukraine. Or, du fait de difficultés logistiques retardant les livraisons, le besoin a été réduit à 50 M€. Aussi, le P178 a fait le choix de mobiliser temporairement le différentiel de 30 M€ pour couvrir une part de ses surcoûts énergétiques, l’impact direct de la crise ukrainienne s’élevant in fine à 666 M€ en AE et 541 M€ en CP. Ces ouvertures en LFR résultent pour partie de l’annulation partielle des crédits mis en réserve des autres programmes de la mission Défense, à hauteur de 149,6 M€ en AE et CP57.
 
-###### Tableau n° 12 : répartition des crédits ouverts en LFR
-
 <!-- tableau id=p043-t346 pages=43 -->
-Tableau n° 12 : répartition des crédits ouverts en LFR
+- **Titre** : Tableau n° 12 : répartition des crédits ouverts en LFR
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -995,9 +971,9 @@ Tableau n° 12 : répartition des crédits ouverts en LFR
 | Dont activité | 220 | 220 |
 | Dont munitions | 6 | 6 |
 | Total | 1 451 | 1 326 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère des armées. Données arrêtées en février 2023
+- **Source** : Cour des comptes d’après données du ministère des armées. Données arrêtées en février 2023
+<!-- /tableau -->
 
 Le P 178 a bénéficié de reports de crédits entrants (20,49 M€ en CP) et de 22 M€ provenant de mouvements réglementaires (fin des transferts du P 212 vers le P 178 pour les crédits relatifs à l’immobilier, paiement d’une part de la contribution FEP avec transfert de crédits venant du programme 105 - Action de la France en Europe et dans le monde). Dans la continuité de 2021, le P 178 a également bénéficié en 2022 d’une mesure de périmètre à hauteur de 1,01 M€, accordée en compensation du surcoût de TVA lié à l’externalisation des prestations de restauration du ministère.
 
@@ -1194,10 +1170,8 @@ Malgré un volume important de recrutements de 27 707 effectifs en 2022 (+ 7 % p
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 14 : répartition par catégorie du schéma d’emplois
-
 <!-- tableau id=p052-t110 pages=52 -->
-Tableau n° 14 : répartition par catégorie du schéma d’emplois
+- **Titre** : Tableau n° 14 : répartition par catégorie du schéma d’emplois
 
 |  | Cible PMEA* | Cible DPGECP | Prévision CRG1** | Effectifs constatés à fin décembre | Avance/Retar d à la cible DPGECP |
 | --- | --- | --- | --- | --- | --- |
@@ -1514,10 +1488,8 @@ La LPM a fixé l’objectif de porter l’effort national de défense à 2 % à 
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA DÉFENSE
 
-###### Tableau n° 15 : effort de défense90 et répercussion sur les crédits du PIB
-
 <!-- tableau id=p065-t119 pages=65 -->
-Tableau n° 15 :  effort de défense90 et répercussion sur les crédits du PIB
+- **Titre** : Tableau n° 15 :  effort de défense90 et répercussion sur les crédits du PIB
 
 | Répercussion sur les crédits et l’effort de défense | + | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1531,9 +1503,9 @@ Tableau n° 15 :  effort de défense90 et répercussion sur les crédits du PIB
 | › | PIB | 2 438 | 2 310 | 2 501 | 2 642 | 2 763 |  |  |
 | › RESF (d’octobre 2022) | Croissance nominale (avec inflation) |  | -6,2% | 8,2% | 5,6% | 4,6% |  |  |
 |  | Effort de défense - % du PIB | 1,82% | 2,00% | 1,91% | 1,88% | 1,93% |  |  |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 Sur plus longue période, la LPM 2019-2025 se traduit par un niveau d’AE et de CP croissant et inédit depuis au moins la fin des années 2000.
 
@@ -1601,10 +1573,8 @@ ANNEXES
 
 69
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p069-t147 pages=69-70 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Libellé de la recommandation | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1621,7 +1591,7 @@ Annexe n° 2. suivi des recommandations formulées au titre de l’exécution bu
 ANNEXES
 
 <!-- tableau id=p071-t086 pages=71 -->
-71
+- **Titre** : 71
 
 |  |  | de personnels et directions du Ministère. Les avances, comme les retards, sont en effet régulées les années suivantes afin d’avoir un point de sortie fin 2025 correspondant aux cibles assignées en termes de volumes par domaine de compétences (cyber, renseignements, etc.), par employeur, par type de personnels (civils ou militaires) et par catégorie d’emplois. Le Ministère s’attache à ce que les trajectoires en programmation et en gestion convergent d’ici la fin de la LPM, en plaçant systématiquement les arbitrages pris en gestion dans le contexte de la trajectoire pluriannuelle. Outre cette compensation en volume, les distorsions éventuelles entre catégories d’emplois doivent être auto-assurées sur les ressources annuelles. Ces décisions ont été pleinement intégrées dans les travaux d’élaboration des projets de loi de finances (PLF) successifs et des prévisions d’exécution (DPGECP et suivis de gestion). Enfin, le schéma d’emplois est pleinement intégré au pilotage de la masse salariale, comme l’ont démontré les travaux de re-prévision d’exécution 2022 menés en cours de gestion. Ces travaux ont fait état d’économies qui n’avaient pas pu être anticipées lors de la construction du PLF. En effet le nombre d’entrées nouvelles externes (ENE) est respecté mais le nombre de sorties définitives (SD) s’avère plus élevé qu’anticipé. Le ministère des Armées va poursuivre ses efforts en 2023, afin d’augmenter le nombre de recrutements et de renforcer la politique de fidélisation de son personnel. | autant son effet a été limité, le ministère des armées ayant éprouvé dans son ensemble des difficultés dans l’atteinte des cibles fixées (du fait notamment de départs définitifs élevés). La capacité de régulation de ce mécanisme n’est toutefois pas encore prouvée, les schémas d’emplois 2021 et 2022 n’ayant pas été réalisés. Ce système qui conduirait à un schéma d’emplois 2023 de + 3 500 ETP (+ 1 500 issus de la LPM et + 2 000 au titre de l’avance-retard) doit être réinterrogé en fonction des capacités de recrutement et de formation du ministère des armées. La recommandation peut être considérée comme en cours de mise en œuvre, l’impact des mesures prises en 2022 n’ayant pas encore produit l’ensemble de ses effets, d’autant plus dans un contexte marqué par une sous-exécution du schéma d’emplois. |  |
 | --- | --- | --- | --- | --- |

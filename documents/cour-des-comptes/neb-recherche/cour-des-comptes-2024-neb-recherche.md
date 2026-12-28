@@ -116,18 +116,16 @@ ANNEXES ........................................................................
 
 ## Synthèse
 
-###### données synthétiques de la mission en 2024
-
 <!-- tableau id=p007-t227 pages=7 -->
-données synthétiques de la mission en 2024
+- **Titre** : données synthétiques de la mission en 2024
 
 | Crédits de paiement en LFI 2024 : 31,84 Md€ | Total des mouvements de crédits 2024 (CP)1 : -765,8 M€ | Total des mouvements de crédits 2024 (CP)1 : -765,8 M€ | CP de la mission Ouvertures/Annulations consommés en en LFFG 2024 (CP) 2024 : 215,1 M€ 30,99 Md€ |
 | --- | --- | --- | --- |
 | Crédits de paiement en LFI 2023 : 30,8 Md€ | Total des mouvements de crédits 2023 (CP) : 336,1 M€ |  | CP de la mission Ouvertures/Annulations consommés en en LFFG 2023 (CP) : 2023 : -380,1 M€ 31,07 Md€ |
 | › 13 dépenses fiscales à titre principal : 8,79 Md€ dont 7,85 Md€ pour le crédit d’impôt en faveur de la recherche (CIR) | Contribution vie étudiante (CVEC) 177 M€ | Nombre d’opérateurs : 221 sur 438 au total2 | ETPT sous plafond rémunérés par les opérateurs LFI 2024 : 253 499 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après LFI et documents annexés et données d’exécution Chorus
+- **Source** : Cour des comptes, d’après LFI et documents annexés et données d’exécution Chorus
+<!-- /tableau -->
 
 L’exécution 2024 de la mission interministérielle Recherche et enseignement supérieur (MIRES) a été marquée par d’importantes annulations de crédits en début d’exercice, à l’instar de nombreuses autres missions du budget de l’État3 (10 Md€ AE et 10,18 Md€ CP). La contribution de la MIRES s’élève à 904,2 M€ AE=CP soit 9 % des annulations du décret et 3 % du total de la mission, ce qui représente la troisième plus importante annulation en valeur absolue après celles de la mission Écologie, développement et mobilité durables (- 2,22 Md€ CP ; 10 % du total de la mission) et de la mission Travail et emploi (- 1,1 Md€ AE=CP ; 5 % du total de la mission).
 
@@ -406,10 +404,8 @@ Le programme 193 - Recherche spatiale a supporté une part importante des annula
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### évolution de la réserve 2022-2024 en CP (€)
-
 <!-- tableau id=p026-t138 pages=26 -->
-évolution de la réserve 2022-2024 en CP (€)
+- **Titre** : évolution de la réserve 2022-2024 en CP (€)
 
 | CP (€) | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -424,9 +420,9 @@ Le programme 193 - Recherche spatiale a supporté une part importante des annula
 | Dégels en gestion | 266 982 966 | 338 727 024 | 232 003 730 |
 | Annulations en fin d’année | 169 348 375 | 385 213 839 | 1 001 648 057 |
 | Réserve en fin de gestion | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les ministères
+- **Source** : Cour des comptes d’après les ministères
+<!-- /tableau -->
 
 <!-- p. 27 -->
 
@@ -487,10 +483,8 @@ L’exécution finale de la mission est de 31,5 Md€ AE et 31,0 Md€ CP (contr
 
 - Seul le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle montre à première vue une consommation plus faible en CP (94,1 %) qui s’explique surtout par l’exécution inférieure à la prévision des CP du plan « Nano 2022 » issus de fonds de concours.
 
-###### exécution budgétaire en AE/CP
-
 <!-- tableau id=p029-t580 pages=29-30 -->
-exécution budgétaire en AE/CP
+- **Titre** : exécution budgétaire en AE/CP
 
 |  |  | LFI | Crédits disponibles | Crédits consommés |
 | --- | --- | --- | --- | --- |
@@ -590,10 +584,8 @@ En LFI 2024, le plafond d’emplois rémunérés par les opérateurs rattachés 
 
 LFI 2022), celui-ci a donc été de nouveau réduit en LFI 2024 (- 3200 ETPT par rapport à la LFI 2023). Au total, cette disposition contribue à la sincérité des prévisions d’emplois des opérateurs de l’État sans porter préjudice aux trajectoires d’emplois prévues dans la LPR, qui peuvent être mises en œuvre sous plafond. Compte tenu des taux de vacance élevés constatés en 2022 et en 2023 sur plusieurs autres programmes de la MIRES (cf. tableau n°4), et même en tenant compte du caractère en partie structurel de cette vacance notamment sur les programmes 142 et 172, il est étonnant que les plafonds votés en 2024 restent à des niveaux élevés, qui respectent toutefois les dispositions de l’article de la LPFP précité. Il n’en demeure pas moins que la sincérité des autorisations d’emploi votées pour les opérateurs mérite d’être nettement améliorée compte tenu d’une vacance persistante.
 
-###### évolution et exécution du plafond d'emplois des opérateurs 2020-2024 et taux de vacance sous plafond (en ETPT et %)
-
 <!-- tableau id=p034-t326 pages=34 -->
-évolution et exécution du plafond d'emplois des opérateurs 2020-2024 et taux de vacance sous plafond (en ETPT et %)
+- **Titre** : évolution et exécution du plafond d'emplois des opérateurs 2020-2024 et taux de vacance sous plafond (en ETPT et %)
 
 | Programme |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -618,9 +610,9 @@ LFI 2022), celui-ci a donc été de nouveau réduit en LFI 2024 (- 3200 ETPT par
 |  | LFI | 2417 | 2417 | 2417 | 2417 | 2404 |
 | 193 | Exéc | 2301 | 2308 | 2289 | 2281 | 2308 |
 |  | Vacance | 4,8 % | 4,5 % | 5,3 % | 5,6 % | 4,0 % |
-<!-- /tableau -->
 
-Source : LFI et ministères. Le programme 191 – Recherche duale (civile et militaire) ne supporte pas d’emplois d’opérateurs. Le programme 186 - Recherche culturelle et culture scientifique (présent sur la MIRES en 2020) est exclu pour conserver un périmètre constant. * Données provisoires qui excluent l’exécution des ETPT dans les opérateurs dont la paie n’est pas gérée en paie à façon. L’exécution est donc en partie sous-estimée.
+- **Source** : LFI et ministères. Le programme 191 – Recherche duale (civile et militaire) ne supporte pas d’emplois d’opérateurs. Le programme 186 - Recherche culturelle et culture scientifique (présent sur la MIRES en 2020) est exclu pour conserver un périmètre constant. * Données provisoires qui excluent l’exécution des ETPT dans les opérateurs dont la paie n’est pas gérée en paie à façon. L’exécution est donc en partie sous-estimée.
+<!-- /tableau -->
 
 <!-- p. 35 -->
 
@@ -634,10 +626,8 @@ La masse salariale des opérateurs est principalement financée par la SCSP (dé
 
 Les mesures de revalorisation du point d’indice ont entrainé une augmentation du niveau des dépenses de titre 2 et de titre 3 estimée à + 592,8 M€ en exécution sur les programmes concernés (cf. tableau n°5). L’augmentation de + 3,5 % du point d’indice, effective au 1er juillet 2022, a été intégrée à la LFI 2023 et compensée aux opérateurs à compter du 1er janvier 2023 pour une exécution totale estimée à 522,8 M€30. L’augmentation de + 1,5 %, effective au 1er juillet 2023, a fait l’objet de compensations aux opérateurs différenciées selon les programmes, invitant en grande majorité les établissements à mobiliser leurs ressources pour financer ces modifications. Seul le MESR a versé des compensations partielles à ses opérateurs en bénéficiant de dégels de sa réserve de précaution.
 
-###### estimation en 2024 des coûts associés à la revalorisation du point d’indice de + 1,5 % du 1er juillet 2023
-
 <!-- tableau id=p035-t394 pages=35 -->
-estimation en 2024 des coûts associés à la revalorisation du point d’indice de + 1,5 % du 1er juillet 2023
+- **Titre** : estimation en 2024 des coûts associés à la revalorisation du point d’indice de + 1,5 % du 1er juillet 2023
 
 | CP en M€ | Effet en année pleine | Compensation aux opérateurs |
 | --- | --- | --- |
@@ -649,9 +639,9 @@ estimation en 2024 des coûts associés à la revalorisation du point d’indice
 | Programme 190 - Recherche dans les domaines de l’énergie du développement et de la mobilité durables | ? | 0 |
 | Programme 192 - Recherche et enseignement supérieur en matière économique et industrielle | ? | 0 |
 | Total | 236,9 | 195,2 |
-<!-- /tableau -->
 
-Source : Cour des Comptes – d’après les réponses des ministères
+- **Source** : Cour des Comptes – d’après les réponses des ministères
+<!-- /tableau -->
 
 Une mesure de revalorisation de plus grande ampleur (15 M€) au profit des personnels de l’IRSN est à signaler en 2024, avec un impact budgétaire de 12 M€ pris en charge en fin de gestion sur le programme 190 - Recherche dans les domaines de l’énergie du développement et de la mobilité durables. Cette revalorisation découle de l’article 15 de la loi du 21 mai 2024 relative à l’organisation de la gouvernance de la sûreté nucléaire et de la radioprotection pour répondre au défi de la relance de la filière nucléaire et s’inscrit dans la perspective de la fusion de l’opérateur au sein d’une nouvelle agence de la sûreté nucléaire et de radioprotection à compter du 1er janvier 2025.
 
@@ -709,10 +699,8 @@ vient compléter la SCSP (titre 3, catégorie 32). La répartition des crédits 
 
 Il résulte du caractère interministériel de la MIRES des spécificités propres à chaque programme. Ces derniers présentent des dynamiques et des enjeux particuliers, impulsés par les ministères qui les gèrent. Le Chapitre II du présent rapport a pour objet de les présenter dans le détail. Il est néanmoins possible de déterminer une tendance pluriannuelle d’ensemble au niveau de la mission, nettement orientée à la hausse. Ceci s’explique par la volonté des pouvoirs publics d’investir dans le domaine de la recherche, ce qui s’est traduit dans la LPR 2021-2030 par une trajectoire budgétaire ambitieuse pour certains programmes de la mission. Cette trajectoire présentée dans le tableau ci-après sert de base à la détermination des montants proposés dans les PLF chaque année pour trois des huit programmes de la MIRES.
 
-###### trajectoire de la LPR en écarts par rapport à la LFI 2020 en CP (M€)
-
 <!-- tableau id=p038-t383 pages=38 -->
-trajectoire de la LPR en écarts par rapport à la LFI 2020 en CP (M€)
+- **Titre** : trajectoire de la LPR en écarts par rapport à la LFI 2020 en CP (M€)
 
 | En M€ | 2021 | 2022 | 2023 | 2024 | 2027 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -720,9 +708,9 @@ trajectoire de la LPR en écarts par rapport à la LFI 2020 en CP (M€)
 | Programme 172 - Recherches scientifiques et technologiques pluridisciplinaires | \+ 224 | \+ 559 | \+ 785 | \+ 1 109 | \+ 2 193 | \+ 3 110 |
 | Programme 193 - Recherche spatiale | - 32 | \+ 44 | \+ 76 | \+ 101 | \+ 201 | \+ 294 |
 | Total | \+ 357 | \+ 905 | \+ 1 306 | \+ 1 799 | \+ 3 305 | \+ 5 105 |
-<!-- /tableau -->
 
-Source : article 2 de la loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l'enseignement supérieur
+- **Source** : article 2 de la loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l'enseignement supérieur
+<!-- /tableau -->
 
 En 2024, les annulations décidées en gestion ont toutefois perturbé la réalisation de la trajectoire de la LPR. À titre d’exemple, sur le programme 193 – Recherche spatiale, l’écart entre l’exécution de l’année et le volume de crédits prévus dans la LPR s’élève à 269 M€ ce qui est quasiment de l’ordre de l’effort prévu sur la décennie dans la loi.
 
@@ -937,10 +925,8 @@ Le projet de campus hospitalo-universitaire Saint-Ouen Grand Paris Nord a été 
 
 En 2024, 312,3 M€ AE et 15,8 M€ CP ont été reportés de l’exercice 2023 afin de couvrir les besoins liés à l’engagement du marché. Au total, 437,2 M€ AE et 63,1 M€ CP ont été exécutés au titre de cette opération en 2024, générant 374 M€ de restes à payer. Sur la base des données budgétaires transmises par les administrations, il est possible d’estimer le stock total de restes à payer au titre de cette opération à 377,3 M€ (cf. tableau n°7). L’apurement de ces restes à payer sera un enjeu pluriannuel sur le programme, ainsi que l’estimation au plus juste du besoin annuel en crédits de paiement. La livraison des bâtiments destinés à l’accueil d’activités de formation et de recherche est attendue pour 2029
 
-###### suivi de l’exécution des dépenses relatives au Campus hospitalo-universitaire Grand-Paris-Nord sur le programme 150 - Formations supérieures
-
 <!-- tableau id=p050-t326 pages=50 -->
-suivi de l’exécution des dépenses relatives au Campus hospitalo-universitaire Grand-Paris-Nord sur le programme 150 - Formations supérieures
+- **Titre** : suivi de l’exécution des dépenses relatives au Campus hospitalo-universitaire Grand-Paris-Nord sur le programme 150 - Formations supérieures
 
 | En M€ | + | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025* | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -953,9 +939,9 @@ suivi de l’exécution des dépenses relatives au Campus hospitalo-universitair
 | Reports sortants | AE CP |  | 27,5 | 12,9 | 3,1 | 2,5 | 9,4 | 312,3 | 2,6 | - |  |  |
 | + |  |  |  | 10,5 | 7,8 | 1,7 | 5,6 | 15,8 | 2,7 | - |  |  |
 | Restes à payer (cumulé) |  | 0 | 0,3 | 4,9 | 12,8 | 6,1 | 4,9 | 3,2 | 378,5 |  |  |  |
-<!-- /tableau -->
 
-Source : direction du budget, et Projets annuels de performance du programme 150 - Formations supérieures. 50 M€ d’acquisitions foncières ont par ailleurs été financées sur le CAS Immobilier. Les reports de 2024 à 2025 ne sont pas encore connus à la date de la rédaction de la présente note d’exécution budgétaire. * Données figurant dans le PAP 2025 du programme 150 - Formations supérieures. La LFI 2025 ayant sensiblement évolué par rapport à la première version du PLF 2025, le montant consacré à cette opération est possiblement différent. Il sera actualisé dans le cadre de la note d’exécution budgétaire de l’exercice 2025.
+- **Source** : direction du budget, et Projets annuels de performance du programme 150 - Formations supérieures. 50 M€ d’acquisitions foncières ont par ailleurs été financées sur le CAS Immobilier. Les reports de 2024 à 2025 ne sont pas encore connus à la date de la rédaction de la présente note d’exécution budgétaire. * Données figurant dans le PAP 2025 du programme 150 - Formations supérieures. La LFI 2025 ayant sensiblement évolué par rapport à la première version du PLF 2025, le montant consacré à cette opération est possiblement différent. Il sera actualisé dans le cadre de la note d’exécution budgétaire de l’exercice 2025.
+<!-- /tableau -->
 
 Pour mémoire, le coût de financement des 13 partenariats public-privé actuellement exécutés sur le programme est de 30,3 M€ AE et 54,1 M€ CP, dont 23,9 M€ CP de loyers d’investissement et 30,3 M€ AE=CP de frais financiers et de fonctionnement. Toutes les opérations immobilières faisant l’objet de ces contrats de partenariat ont été livrées44.
 
@@ -1013,10 +999,8 @@ L’analyse des COMP des établissements publics de recherche rattachés au prog
 
 Sur la base des trajectoires financières des COMP de quatre opérateurs pour lesquels une analyse est possible, on peut déduire une augmentation rapide du besoin potentiel en crédits (cf. tableau n°8). Cette augmentation est de nature à rigidifier la programmation budgétaire de l’exercice 2025 sur le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires, qui ne dispose en réalité que de peu de crédits aisément redéployables en dehors de l’action 01 « pilotage et animation » (346,1 M€ CP en LFI 2024 soit 4,2 % des CP dont 63,5 M€ ont subi deux surgels préalables à des annulations). Cet enjeu est amené à gagner en importance car le COMP de l’Institut français de recherche pour l'exploitation de la mer (IFREMER) est en cours d’élaboration, tandis que le CNRS et l’Institut national de recherche en sciences et technologies du numérique (INRIA) pourraient disposer d’un COMP prochainement.
 
-###### impact pluriannuel potentiel des trajectoires de financement des opérateurs disposant d’un COMP en écart à 2020
-
 <!-- tableau id=p054-t623 pages=54 -->
-impact pluriannuel potentiel des trajectoires de financement des opérateurs disposant d’un COMP en écart à 2020
+- **Titre** : impact pluriannuel potentiel des trajectoires de financement des opérateurs disposant d’un COMP en écart à 2020
 
 | Opérateur | Contrat | Ressources | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,9 +1032,9 @@ DES ENJEUX DE POLITIQUES PUBLIQUES SPECIFIQUES A CHAQUE PROGRAMME DE LA MISSION
 |  |  | Sous-total | 20,1 | 26,3 | 39,5 | 47,9 | 56,2 |  |  |
 |  | Total | Évolution annuelle | 22,6 | 40,8 | 34,8 | 22,1 | 23 | -59,5 | -73,5 |
 |  |  | Écart à 2020 | 22,6 | 63,4 | 98,2 | 120,3 | 143,3 | 83,8 | 10,3 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, réalisé d’après les contrats publiés. Données hors montants de la LPR et du Plan de relance.
+- **Source** : Cour des Comptes, réalisé d’après les contrats publiés. Données hors montants de la LPR et du Plan de relance.
+<!-- /tableau -->
 
 ### IV - Programme 231 - Vie étudiante
 
@@ -1058,10 +1042,8 @@ Source : Cour des Comptes, réalisé d’après les contrats publiés. Données 
 
 Les crédits relatifs au réseau des œuvres universitaires ont été programmés en LFI 2024 à 654,3 M€ CP (+ 72,4 M€ par rapport à 2023, qui font suite à une hausse de + 35,6 M€ par rapport à 2022). Ils ont été exécutés à hauteur de 651,1 M€ soit un taux de consommation de 99,5 %.
 
-###### prévision et exécution des dépenses consacrées au réseau des œuvres universitaires sur le Programme 231 - Vie étudiante (CP en M€)
-
 <!-- tableau id=p055-t491 pages=55 -->
-prévision et exécution des dépenses consacrées au réseau des œuvres universitaires sur le Programme 231 - Vie étudiante (CP en M€)
+- **Titre** : prévision et exécution des dépenses consacrées au réseau des œuvres universitaires sur le Programme 231 - Vie étudiante (CP en M€)
 
 | CP, en M€ | 2022 › LFI | 2022 › Exéc | 2023 › LFI | 2023 › Exéc | 2024 › LFI | 2024 › Exéc |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,9 +1053,9 @@ prévision et exécution des dépenses consacrées au réseau des œuvres univer
 | Dépenses d’opérations financières (T7) | 87,2 | 82,1 |  |  |  |  |
 | TOTAL subventions au CNOUS | 546,3 | 562,1 | 581,9 | 648,1 | 654,3 | 651,1 |
 | CVEC affectée |  | 22,5 |  | 24,1 |  | 25,5 |
-<!-- /tableau -->
 
-Source : MESR
+- **Source** : MESR
+<!-- /tableau -->
 
 Ces dernières années, plusieurs mesures du Gouvernement destinées à préserver les étudiants face aux effets de l’inflation ont contribué à dégrader la situation budgétaire du CNOUS et, partant, du réseau des œuvres universitaires et scolaires. Elles ont pour effet de figer l’essentiel des ressources propres des CROUS issues des activités de logement et de restauration et reportent les coûts sur la trésorerie du réseau et l’État via le programme 231 - Vie étudiante :
 
@@ -1092,10 +1074,8 @@ DES ENJEUX DE POLITIQUES PUBLIQUES SPECIFIQUES A CHAQUE PROGRAMME DE LA MISSION
 
 57
 
-###### équilibre financier des activités de logement et de restauration du réseau des œuvres universitaires et scolaires et indicateurs financiers
-
 <!-- tableau id=p057-t152 pages=57 -->
-équilibre financier des activités de logement et de restauration du réseau des œuvres universitaires et scolaires et indicateurs financiers
+- **Titre** : équilibre financier des activités de logement et de restauration du réseau des œuvres universitaires et scolaires et indicateurs financiers
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1114,9 +1094,9 @@ DES ENJEUX DE POLITIQUES PUBLIQUES SPECIFIQUES A CHAQUE PROGRAMME DE LA MISSION
 | Trésorerie au 31/12 (M€) | 337,4 | 431,5 | 418,1 | 447,8 | 510,4 | 575,2 | 545,2 |
 | Fond de roulement au 31/12 (M€) | 294,6 | 264,5 | 285,6 | 256,1 | 312,6 | 289,7 | 292,7 |
 | Capacité d'autofinancement (M€) | 58,9 | 38,6 | 50,1 | 55,3 | 62,2 | 39,5 | 60,7 |
-<!-- /tableau -->
 
-Source : CNOUS
+- **Source** : CNOUS
+<!-- /tableau -->
 
 Alors que des changements majeurs ont affecté le modèle de financement du réseau des œuvres depuis la crise sanitaire, le MESR et le CNOUS n’ont pas négocié de nouveau COP depuis 2013, ce qui fait l’objet d’une recommandation répétée depuis 2018. L’achèvement mi-2023 d’une mission de l’Inspection générale de l'éducation, du sport et de la recherche (IGESR)46 et la nomination d’une nouvelle présidente au début de l’année 2024 ont permis de lancer plusieurs groupes de travail en vue de la finalisation du COP en 2025. La recommandation est donc maintenue en insistant sur la recherche de solutions viables quant au mode de financement du réseau, par exemple le rattrapage du niveau des loyers pour limiter le recours à la SCSP du programme 231 - Vie étudiante dans un contexte budgétaire très contraint. Une dérogation au mécanisme de l’indice de référence des loyers impliquerait toutefois une modification du cadre normatif.
 
@@ -1129,19 +1109,17 @@ Alors que des changements majeurs ont affecté le modèle de financement du rés
 
 Après deux années à un niveau de budgétisation de 2,36 Md€, la LFI 2024 a augmenté la budgétisation des BCS de + 120 M€ soit 2,48 Md€. Cette augmentation reposait sur l’hypothèse d’une actualisation des plafonds de ressources qui déterminent l’accès et l’échelon de bourses au niveau de l’inflation. Pour cette raison, le MESR a retenu une estimation qui s’est révélée trop élevée du nombre de boursiers dans les sous-jacents de sa budgétisation : 700 000 estimés pour le 31 décembre 2024 comme hypothèse du PLF 2024. L’actualisation des barèmes n’ayant pas été mis en œuvre, l’estimation s’est révélée trop élevée : 677 271 boursiers ont été réellement constatés au 31 décembre 2024 soit un écart de - 3,2 %.
 
-###### nombre de boursiers par année
-
 <!-- tableau id=p058-t313 pages=58 -->
-nombre de boursiers par année
+- **Titre** : nombre de boursiers par année
 
 |  | Hypothèse PLF | 1er Nombre au semestre | Nombre au 31/12 | Écart de prévision (PLF vs. 31/12) |
 | --- | --- | --- | --- | --- |
 | 2022 | 777 670 | 724 000 | 677 004 | - 13 % |
 | 2023 | 732 000 | 672 909 | 690 312 | - 6 % |
 | 2024 | 700 000 | 680 601 | 677 271 | - 3 % |
-<!-- /tableau -->
 
-Source : MESR
+- **Source** : MESR
+<!-- /tableau -->
 
 Cet écart de prévision résulte de plusieurs facteurs. Le principal est probablement l’absence de revalorisation des barèmes de plafonds de ressources pour tenir compte de l’inflation, qui exclut mécaniquement des étudiants du bénéfice de l’aide ou entraîne un changement d’échelon à la baisse. L’effet du volet de la réforme paramétrique de 2023 est donc déjà en partie absorbé par l’inflation (cf. encadré n°2). Cet effectif nettement inférieur à la prévision du PLF s’explique aussi par la part des apprentis dans l’enseignement supérieur qui sont par définition non-éligibles aux BCS mais dont les effectifs sont mal connus du MESR.
 
@@ -1161,19 +1139,17 @@ DES ENJEUX DE POLITIQUES PUBLIQUES SPECIFIQUES A CHAQUE PROGRAMME DE LA MISSION
 
 Au total, la surestimation du nombre de boursiers a aidé à financer le coût des BCS de l’année, mais pas intégralement. En effet, à la suite des annulations du début d’année, une ouverture de crédits frais a été nécessaire en LFFG en décembre (cf. Chapitre I, Partie I.). Cela ne doit pas empêcher le MESR et le CNOUS de poursuivre leurs efforts de fiabilisation de la prévision du nombre de boursiers, comme en témoigne la réduction progressive de l’écart de prévision (cf. tableau n° 12).
 
-###### prévision et exécution des bourses sur critères sociaux sur le programme 231 - Vie étudiante (AE=CP) en M€
-
 <!-- tableau id=p059-t389 pages=59 -->
-prévision et exécution des bourses sur critères sociaux sur le programme 231 - Vie étudiante (AE=CP) en M€
+- **Titre** : prévision et exécution des bourses sur critères sociaux sur le programme 231 - Vie étudiante (AE=CP) en M€
 
 | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 2 077,5 | 2 123,4 | 2 204,3 | 2 355,2 | 2 355,2 | 2 475,6 |
 | Exécution | 2 078,5 | 2 285,8 | 2 253,6 | 2 165,9 | 2 253,2 | 2 413,2 |
 | Écart | \+ 0,9 | \+ 162,4 | \+ 49,3 | - 189,3 | - 101,9 | - 62,4 |
-<!-- /tableau -->
 
-Source : MESR et LFI. La consommation de l’enveloppe de BCS peut aussi s’analyser sur une année universitaire. Celle-ci était de 2 187,5 M€ en 2021-2022, 2 176,7 M€ en 2022-2023 et 2 368,9 M€ en 2023-2024. Note : L’écart entre la LFI et l’exécution peut être analysé de façon plus précise en tenant compte du la mise en réserve mais aussi des transferts en cours de gestion vers des programmes budgétaires d’autres ministères qi assurent la tutelle d’établissements d’enseignement supérieur, tels que le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle et le programme 142 - Enseignement supérieur et recherche agricoles. Au total, lorsqu’une sous-exécution est constatée du point de vue du programme 231 - Vie étudiante, celle-ci est de fait plus importante que l’exécution totale des BCS tous programmes budgétaires de l’État confondus. Pour 2024, en tenant compte des transferts, l’écart entre LFI et exécution est non plus de 62,4 M€ mais de 46,8 M€.
+- **Source** : MESR et LFI. La consommation de l’enveloppe de BCS peut aussi s’analyser sur une année universitaire. Celle-ci était de 2 187,5 M€ en 2021-2022, 2 176,7 M€ en 2022-2023 et 2 368,9 M€ en 2023-2024. Note : L’écart entre la LFI et l’exécution peut être analysé de façon plus précise en tenant compte du la mise en réserve mais aussi des transferts en cours de gestion vers des programmes budgétaires d’autres ministères qi assurent la tutelle d’établissements d’enseignement supérieur, tels que le programme 192 - Recherche et enseignement supérieur en matière économique et industrielle et le programme 142 - Enseignement supérieur et recherche agricoles. Au total, lorsqu’une sous-exécution est constatée du point de vue du programme 231 - Vie étudiante, celle-ci est de fait plus importante que l’exécution totale des BCS tous programmes budgétaires de l’État confondus. Pour 2024, en tenant compte des transferts, l’écart entre LFI et exécution est non plus de 62,4 M€ mais de 46,8 M€.
+<!-- /tableau -->
 
 Le MESR indique qu’une seconde phase de la réforme des BCS est à l’étude pour la rentrée universitaire 2025-2026. La maitrise des coûts de cette réforme est impérative, tout comme l’est la nécessité de l’articuler à des dispositifs de nature différente, mais qui poursuivent des objectifs proches, tels que la réduction d’impôt sur le revenu relative aux frais de scolarité dans l’enseignement supérieur dont le coût était de 212 M€ en 2023 (218 M€ estimés pour 2024) et dont bénéficient 1,48 million de ménages51. Cette dépense fiscale mérite que sa suppression soit mise en œuvre rapidement, comme envisagé par les ministères concernés lors de la préparation du PLF 2024 (cf. Chapitre III, Partie I.). Le Conseil des prélèvements obligatoires (CPO) relève aussi le caractère « symbolique » d’une telle dépense fiscale52, qui a son pendant au niveau scolaire53. Il souligne que « ces avantages fiscaux constituent un bon exemple de dépenses inefficaces et inefficientes qui ne font l’objet d’aucun pilotage en termes de ciblage ou d’évaluation, et pour lesquelles la seule action publique est de les laisser s’éteindre progressivement, du fait de leur stabilité nominale depuis 1993. »54
 
@@ -1217,10 +1193,8 @@ Enfin, en 2022 et 2023, une partie des crédits du programme 424 - Financement d
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### consommation des crédits du plan de soutien à la R&D aéronautique
-
 <!-- tableau id=p062-t138 pages=62 -->
-consommation des crédits du plan de soutien à la R&D aéronautique
+- **Titre** : consommation des crédits du plan de soutien à la R&D aéronautique
 
 | Financement | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Exécution totale 2020-2024 › AE | Exécution totale 2020-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1229,9 +1203,9 @@ consommation des crédits du plan de soutien à la R&D aéronautique
 | P36259 |  |  | 744 | 233 | 186 | 335 |  | 307,2 | - 0,4 | 82,4 | 929,6 | 957,6 |
 | P42460 |  |  |  |  | 300 | 75 | 435 | 95,4 | 230 | 210 | 965 | 380,4 |
 | Total | 300 | 195 | 1 003,2 | 340 | 486 | 445,4 | 433,7 | 418,9 | 53 | 206,1 | 2505,9 | 1985,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le CGDD et la DGAC. Les retraits d’autorisations d’engagement ne sont pas pris en compte dans le présent tableau.
+- **Source** : Cour des comptes, d’après le CGDD et la DGAC. Les retraits d’autorisations d’engagement ne sont pas pris en compte dans le présent tableau.
+<!-- /tableau -->
 
 ###### Graphique n° 17 : bénéficiaires des crédits du plan relance aéronautique en 2024 (en AE, par mandataires de projets)
 
@@ -1288,10 +1262,8 @@ Au total les dépenses pourraient être inférieures aux ressources allouées pa
 
 ###### exécution et prévision d’exécution du plan moyen à long terme (PMLT)
 
-###### des activités d’A&D du CEA
-
 <!-- tableau id=p064-t152 pages=64 -->
-des activités d’A&D du CEA
+- **Titre** : des activités d’A&D du CEA
 
 | En M€ | 2023 › Exec. | 2024 › Exec. | 2025 › LFI | 2026 › LPFP | 2027 › LPFP | 2028 › Prév. | 2029 › Prév. | 2030 › Prév. | 2031 › Prév. | 2032 › Prév. | 2033 › Prév. | 2034 › Prév |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,9 +1272,9 @@ des activités d’A&D du CEA
 | Ressources totales | 831,3 | 849,9 | 855,4 | 848,9 | 818 | 825,8 | 802,3 | 798,2 | 812 | 810,9 | 823,7 | 819,7 |
 | Dépenses totales | 733,7 | 775,1 | 786,6 | 839,1 | 863,3 | 906,2 | 908,3 | 906,7 | 937,7 | 936,1 | 961,6 | 1003,2 |
 | Solde | 97,6 | 74,8 | 68,8 | 9,8 | -45,3 | -80,4 | -106 | -108,5 | -125,7 | -125,2 | -137,9 | -183,5 |
-<!-- /tableau -->
 
-Source : CGDD et CEA. N.B. : La ligne « Ressources (reports de sous/sur-exécutions antérieures) » est calculée par la Cour.
+- **Source** : CGDD et CEA. N.B. : La ligne « Ressources (reports de sous/sur-exécutions antérieures) » est calculée par la Cour.
+<!-- /tableau -->
 
 #### C - Un programme composite dont le pilotage est partiel
 
@@ -1372,17 +1344,15 @@ L’impact du dispositif JEI a été sous-évalué à l’origine. Le tableau ci
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### nombre de bénéficiaires du dispositif JEI sur 2013-2023
-
 <!-- tableau id=p068-t138 pages=68 -->
-nombre de bénéficiaires du dispositif JEI sur 2013-2023
+- **Titre** : nombre de bénéficiaires du dispositif JEI sur 2013-2023
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires | 3 093 | 3 274 | 3 431 | 3 567 | 3 809 | 3 894 | 3 898 | 4 128 | 4 314 | 4 324 | 4 654 |
-<!-- /tableau -->
 
-Source : URSSAF Caisse nationale
+- **Source** : URSSAF Caisse nationale
+<!-- /tableau -->
 
 Le coût total du dispositif a augmenté à un rythme d’environ + 6 %/an entre 2018 et 2023. La sous-estimation récurrente du dispositif avait conduit à financer les surcoûts sur la réserve de précaution du programme 192 - Recherche et enseignement supérieur en matière économique et industrielle jusqu’en 2019 au détriment des autres actions. En 2020, le dispositif JEI a fait l’objet d'un mécanisme législatif de plafonnement de la contribution à URSSAF Caisse nationale, qui évite que ne se reproduisent les dépassements régulièrement constatés. Ce mécanisme de plafonnement a généré en retour une dette de l’État à l’égard de l’agence compte tenu d’une prévision systématiquement inférieure à la réalisation dont le stock atteignait 7,2 M€ à la fin de 2023. Ce stock a été largement apuré en 2023 grâce à une meilleure budgétisation du dispositif, une exonération de la ligne JEI de la réserve de précaution et la mobilisation d’une sous-exécution constatée pour le remboursement.
 
@@ -1400,10 +1370,8 @@ l’emploi (total ou dédié à la recherche). ». L’indicateur 2-1 du program
 
 Compte tenu de ces éléments, il est recommandé depuis 2022 préparer un resserrement des paramètres du dispositif JEI, afin de limiter son coût, d’achever le remboursement de la dette et d’éviter sa reconstitution – recommandation étendue en 2023 aux JEC. Cette recommandation a été suivie d’effet en 2024 pour ce qui concerne les JEC avec la définition dans le décret d’application d’un seuil de croissance des effectifs alors que la loi évoquait sans plus de précision un seuil d’effectifs, permettant de réduire l’évaluation du coût en année pleine à 10 M€ (soit 3 % de la dépense totale). L’entrée en vigueur tardive du décret, mi-2024, et cette définition resserrée des critères ont contribué à en maîtriser la charge en 2024. La dépense constatée pour le financement des exonérations JEI/JEC a été revue à la baisse et atteint 273,4 M€ fin 2024, soit une dépense nette JEI/JEC estimée à 266,2 M€ en baisse de - 23 M€ par rapport à la prévision en LFI et de - 7 M€ par rapport à l’année précédente. Cette sous-exécution a permis d’apurer l’intégralité de la dette (7,2 M€), et de surgeler puis d’annuler la totalité des crédits restants dans le décret d’annulation de février 2024 puis en LFFG 2024 (27,8 M€ annulés). Cette sous-exécution trouve son explication principale dans le nombre de JEI ayant demandé à bénéficier des exonérations, qui pourrait révéler une dégradation de la situation financière de l’écosystème start-up, sans toutefois que le responsable de programme ne dispose encore de renseignements sur le nombre de bénéficiaires en 2024.
 
-###### écart entre la dotation en LFI et l’exécution (en M€)
-
 <!-- tableau id=p069-t495 pages=69 -->
-écart entre la dotation en LFI et l’exécution (en M€)
+- **Titre** : écart entre la dotation en LFI et l’exécution (en M€)
 
 |  | 2021 | 2022 | 2023 | 2024* |
 | --- | --- | --- | --- | --- |
@@ -1414,9 +1382,9 @@ Compte tenu de ces éléments, il est recommandé depuis 2022 préparer un resse
 | Écart à la LFI | \+ 49 | \+ 10 | \+8 | - 29 |
 | Dette (stock) | 49 | 59 | 11 | Aucune |
 | Financement de l’écart à la prévision | Prise en charge temporaire par l’ACOSS avant remboursement par le P192 | Prise en charge temporaire par l’ACOSS avant remboursement par le P192 | Un abondement de 8 M€ lié au dégel de la réserve de précaution depuis l’action 1 décidée en LFFG a permis de rembourser davantage de dette que prévu initialement, expliquant l’écart entre LFI et exécution | La sous-exécution JEI/JEC a permis d’apurer entièrement la dette et d’annuler les crédits restants |
-<!-- /tableau -->
 
-Source : DGE, d’après URSSAF Caisse nationale. * Cumul JEI et JEC : pour 2024, répartition non-connue entre les deux dispositifs.
+- **Source** : DGE, d’après URSSAF Caisse nationale. * Cumul JEI et JEC : pour 2024, répartition non-connue entre les deux dispositifs.
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
@@ -1429,10 +1397,8 @@ Plus largement, il serait utile de disposer d’une analyse de l’effet combin�
 
 Lancé en 2018 pour une durée de cinq années, le plan « Nano 2022 » est un plan d’investissement dans la recherche, le développement et l’industrialisation de composants électroniques innovants et leur intégration dans le processus d’innovation des filières situées en aval. Il décline et prolonge en France le Programme important d’intérêt européen commun microélectronique, validé par la Commission européenne le 18 décembre 2018, qui associe l’Allemagne, la France, l’Italie et le Royaume-Uni. Une évaluation du plan par l’Inspection générale des finances sera remise au premier trimestre 2025. Ce plan, dont les derniers engagements datent de 2022, est financé par de nombreuses sources, présentées dans le tableau ci-après.
 
-###### financement et exécution du plan « Nano 2022 »
-
 <!-- tableau id=p070-t558 pages=70 -->
-financement et exécution du plan « Nano 2022 »
+- **Titre** : financement et exécution du plan « Nano 2022 »
 
 | Source de financement | Type de fonds | Montant prévisionnel | AE effectivement engagées (2018-2022) |
 | --- | --- | --- | --- |
@@ -1456,9 +1422,9 @@ DES ENJEUX DE POLITIQUES PUBLIQUES SPECIFIQUES A CHAQUE PROGRAMME DE LA MISSION
 | --- | --- | --- | --- |
 | P191 (MINARM) | Crédits budgétaires | 21 M€ |  |
 | › Total | - | 686,5 M€ | 475,5 M€ (670,6 M€ en ajoutant les engagements directs de la Caisse des dépôts) |
-<!-- /tableau -->
 
-Source : DGE. NB : Au montant engagé par l’État, présenté dans le tableau ci-dessus, s’ajoute un prêt à l’entreprise chef de file du plan, la Soitec, pour 200 M€.
+- **Source** : DGE. NB : Au montant engagé par l’État, présenté dans le tableau ci-dessus, s’ajoute un prêt à l’entreprise chef de file du plan, la Soitec, pour 200 M€.
+<!-- /tableau -->
 
 La multiplicité des sources de financement rend le suivi budgétaire du plan complexe. Un unique véhicule budgétaire aurait pu être retenu dès le lancement du plan pour limiter cet écueil, d’autant que ce type de dispositif financé par de multiples sources de financement n’est pas un cas isolé sur le programme69.
 
@@ -1550,10 +1516,8 @@ remboursement de la dette à l’ESA). Cette progression des crédits devait êt
 
 Le tableau n°19 montre que les crédits effectivement consommés sur la période 2021-2023 sont proches de la trajectoire de la LPR avec 5 084 M€ exécutés en trois ans pour un montant de 5 123 M€ en LPR. Sur la période 2021-2023, les engagements envers l’ESA ont été honorés, ce qui a permis d’éviter un nouvel arriéré de paiement, le précédent ayant été apuré en 2020 au prix d’un effort budgétaire important. En outre, le CNES a bénéficié d’un financement légèrement supérieur à celui prévu en LPR : 1 615 M€ exécutés en trois ans pour un montant de 1 606 M€ en LPR. Il dispose ainsi d’un niveau de financement meilleur que par le passé en conformité avec les objectifs de la loi.
 
-###### trajectoire du programme par rapport à la trajectoire de la LPR
-
 <!-- tableau id=p075-t439 pages=75 -->
-trajectoire du programme par rapport à la trajectoire de la LPR
+- **Titre** : trajectoire du programme par rapport à la trajectoire de la LPR
 
 | En M€ | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -1568,9 +1532,9 @@ trajectoire du programme par rapport à la trajectoire de la LPR
 | Dont ESA | 1 075 | 1 109 | 1 092 | 823 |
 | Dont Eumetsat | 64 | 62 | 64 | 60 |
 | Écart exécution / LPR | - 22 | - 7 | - 10 | - 269 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de la LPR (répartition fournie par la DGRI), des LFI et des données d’exécution fournie par la DGE. La forte hausse de la trajectoire du programme entre 2022 et 2023 s’explique en partie par le fait que la LPR prévoyait en 2022 que les ressources du CNES seraient abondées de 150 M€ par le programme 146 - Équipement des forces de la mission Défense (après des transferts équivalents dans le sens inverse en 2021 et 2022). À noter qu’en 2022, la « marche » LPR (+76 M€) a été en partie minorée par un gage voté lors des débats parlementaires (- 20 M€).
+- **Source** : Cour des comptes à partir de la LPR (répartition fournie par la DGRI), des LFI et des données d’exécution fournie par la DGE. La forte hausse de la trajectoire du programme entre 2022 et 2023 s’explique en partie par le fait que la LPR prévoyait en 2022 que les ressources du CNES seraient abondées de 150 M€ par le programme 146 - Équipement des forces de la mission Défense (après des transferts équivalents dans le sens inverse en 2021 et 2022). À noter qu’en 2022, la « marche » LPR (+76 M€) a été en partie minorée par un gage voté lors des débats parlementaires (- 20 M€).
+<!-- /tableau -->
 
 Cette trajectoire n’est plus respectée en 2024. En effet, le décret d’annulation de février 2024 a annulé - 192,9 M€ AE=CP sur le programme, cette annulation étant complétée par un surgel puis une annulation en LFFG de - 100 M€ AE=CP, soit - 292,9 M€ au total. Ces annulations ont porté à titre principal sur la contribution de la France à l’ESA (- 252,8 M€), puis sur le CNES (- 36,6 M€) et enfin sur l’EUMETSAT (- 3,5 M€). Les mouvements externes (transfert de 1,5 M€ en AE=CP vers le CNES depuis le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires au titre d’une mesure d’attractivité des EPIC, et mouvement interne de 9,1 M€ depuis la brique CNES vers la brique ESA pour le financement de surcoûts liés à la guerre en Ukraine) n’ont pas modifié l’ordre de grandeur de la répartition de l’effort. Au final, la contribution de la France à l’ESA s’est élevée à 823 M€ en 2024 contre 1 066 M€ prévus initialement. Le responsable de programme justifie ce choix compte tenu des retards constatés sur les programmes d’investissement spatiaux (que l’on constate aussi sur les programmes opérés par le CNES) ayant entraîné des décaissements moins importants que prévus, ce qui aurait permis à la France de réduire sa contribution. Cette réduction a été mis en œuvre en accord avec les autres contributeurs, sans impact sur l’avancement des projets et en mobilisant sa trésorerie excédentaire auprès de l’agence72.
 
@@ -1663,10 +1627,8 @@ Un effort de rationalisation du CIR a toutefois eu lieu dans le cadre des débat
 
 Plus largement, au vu de l’enjeu financier sur la mission, un effort conjoint d’évaluation des dépenses fiscales porté par le ministère de l’économie et des finances (DB, DLF, DG Trésor) et par le ministère de l’enseignement supérieur et de la recherche (DGRI, DGESIP) apparaît nécessaire.
 
-###### bornage et évaluation des dépenses fiscales de la mission
-
 <!-- tableau id=p081-t600 pages=81-82 -->
-bornage et évaluation des dépenses fiscales de la mission
+- **Titre** : bornage et évaluation des dépenses fiscales de la mission
 
 | Prog. | N° | Intitulé de la dépense fiscale | Bornage | Evaluation |
 | --- | --- | --- | --- | --- |
@@ -1702,9 +1664,9 @@ DE TRES NOMBREUX OPERATEURS ET DES DEPENSES FISCALES OCCUPANT UNE PLACE IMPORTAN
 |  | 110270* | Réduction d’impôt sur le revenu au titre des souscriptions au capital de jeunes entreprises innovantes (art 199 terdecies 0 A bis CGI) | Fin du fait générateur 2028 Fin d'incidence budgétaire 2029 | Création en LFI 2024 |
 |  | 110271* | Réduction d’impôt sur le revenu au titre des souscriptions au capital de jeunes entreprises innovantes qui réalisent un pourcentage de dépenses de recherche supérieur à 30 % (art 199 terdecies 0 A ter CGI) | Fin du fait générateur 2028 Fin d'incidence budgétaire 2029 | Création en LFI 2024 |
 | P142 | 300201* | Exonération des revenus patrimoniaux des établissement publics scientifiques, d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers (art 206-5 CGI) | Fin du fait générateur 2023 Fin d'incidence budgétaire 2024 | Non évaluée |
-<!-- /tableau -->
 
-Source : Cour des comptes ; * impact budgétaire minime ou non-chiffré
+- **Source** : Cour des comptes ; * impact budgétaire minime ou non-chiffré
+<!-- /tableau -->
 
 #### B - Des dépenses fiscales consacrées, pour l’essentiel, au soutien à l’innovation et à la recherche
 
@@ -1725,10 +1687,8 @@ Sur la MIRES, 11 dépenses fiscales sur 13 visent à soutenir la recherche et l�
 
 - La réduction d’impôt pour frais de scolarité dans l’enseignement supérieur (2,5% des coûts)
 
-###### coûts et bénéficiaires des dépenses fiscales de la MIRES76
-
 <!-- tableau id=p084-t203 pages=84 -->
-coûts et bénéficiaires des dépenses fiscales de la MIRES76
+- **Titre** : coûts et bénéficiaires des dépenses fiscales de la MIRES76
 
 | Prog. | N° | Intitulé de la dépense fiscale | Exécution 2023 | Bénéficiaires 2023 | Prévision d’exécution 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1758,27 +1718,25 @@ DE TRES NOMBREUX OPERATEURS ET DES DEPENSES FISCALES OCCUPANT UNE PLACE IMPORTAN
 |  | 110270 | Réduction d’impôt sur le revenu au titre des souscriptions au capital de jeunes entreprises innovantes (art 199 terdecies 0 A bis CGI) | / | nc | nc |
 |  | 110271 | Réduction d’impôt sur le revenu au titre des souscriptions au capital de jeunes entreprises innovantes qui réalisent un pourcentage de dépenses de recherche supérieur à 30 % (art 199 terdecies 0 A ter CGI) | / | nc | nc |
 | P142 | 300201 | Exonération des revenus patrimoniaux des établissement publics scientifiques, d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers (art 206-5 CGI) | nc | nc | nc |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Voies et moyens, tome 2 dépenses fiscales annexé au PLF 2025.
+- **Source** : Cour des comptes, d’après Voies et moyens, tome 2 dépenses fiscales annexé au PLF 2025.
+<!-- /tableau -->
 
 ###### 1 - Le CIR, la principale dépense fiscale
 
 Le montant du CIR a représenté 88,8 % de la dépense fiscale totale rattachée à titre principal à la MIRES en 2023, soit 7 251 M€. En PLF 2025, cette dépense fiscale est estimée à 7 858 M€ pour 2024 et à 7 745 M€ pour 2025 soit une augmentation prévue de + 8,4 % et de 607 M€ entre 2023 et 2024, conduisant à ce que le CIR représente 89,4 % des dépenses fiscales de la MIRES.
 
-###### exécution du crédit d’impôt recherche (2016-2025)
-
 <!-- tableau id=p085-t423 pages=85 -->
-exécution du crédit d’impôt recherche (2016-2025)
+- **Titre** : exécution du crédit d’impôt recherche (2016-2025)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (est.) | 2025 (est.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Créance fiscale | 6,0 | 6,6 | 6,8 | 7,0 | 6,6 | 6,5 | 6,9 | 7,1 | 7,5 | nc |
 | Dépense fiscale | 5,5 | 6,1 | 6,2 | 6,4 | 7,5 | 6,4 | 7,2 | 7,2 | 7,9 | 7,8 |
 | Bénéficiaires | 22 194 | 22 993 | 21 087 | 21 090 | 21 090 | 21 695 | 15 693 | 15 507 | nc | nc |
-<!-- /tableau -->
 
-Source : Voies et moyens, tome 2 dépenses fiscales annexé au PLF 2025
+- **Source** : Voies et moyens, tome 2 dépenses fiscales annexé au PLF 2025
+<!-- /tableau -->
 
 Le dynamisme de la dépense s’explique par le montant des créances constatées les années précédentes et par leur ventilation entre les millésimes où la créance est éligible. Pour 2024, la forte augmentation du coût budgétaire s’explique en majeure partie par l’inflation constatée en 2023. Le repli de 113 M€ envisagé dans le PLF 2025 s’explique par une absence d’actualisation du profil de décaissement des créances.
 
@@ -1793,18 +1751,16 @@ Le crédit d’impôt innovation (CII), rattaché au programme 192 – Recherche
 
 Le nombre de bénéficiaires du CII et le montant de la dépense fiscale qui en résulte sont en hausse constante depuis 10 ans, comme le montre le tableau ci-après.
 
-###### évolution du nombre de bénéficiaires et du coût du CII
-
 <!-- tableau id=p086-t356 pages=86 -->
-évolution du nombre de bénéficiaires et du coût du CII
+- **Titre** : évolution du nombre de bénéficiaires et du coût du CII
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires | 3 125 | 6 134 | 6 701 | 7 518 | 8 228 | 9 068 | 8 791 | 8 177 | 10 070 | 10 636 | nc |
 | Dépense fiscale (M€) | 68 | 108 | 173 | 157 | 190 | 195 | 247 | 280 | 303 | 320 | 344 |
-<!-- /tableau -->
 
-Source : DGE (dépense 2023 estimée sur la base du PAP)
+- **Source** : DGE (dépense 2023 estimée sur la base du PAP)
+<!-- /tableau -->
 
 Cette dépense fiscale n’est pas connue avec une précision suffisante, dans la mesure où les données de la DGFIP (mouvements de créances, MVC) ne permettent pas de distinguer les chiffres de CIR de ceux du CII quant à leur imputation, mais que la base des données extraites du formulaire 2069-A-SD le permet quant à leur constitution. C’est le millésime de l’année N qui impacte essentiellement l’année N+1. La seule évaluation connue de ce dispositif78 conclut à un effet positif sur l’emploi et le chiffre d’affaire.
 
@@ -1857,10 +1813,8 @@ Source : Jaune « Opérateurs de l’État » annexé au PLF 2024
 
 Les financements aux opérateurs attribués depuis la mission interministérielle Recherche et enseignement supérieur représentent en moyenne 77 % des CP exécutés sur 2018-2024 et jusqu’à 79 % en 2024. La situation financière des opérateurs rattachés à la mission est donc un point d’attention majeur pour comprendre les risques budgétaires qui pèsent sur la mission, et identifier d’éventuelles mesures d’économies.
 
-###### poids relatif des opérateurs au sein de la mission, par programme en CP (Hors titre 2 et titre 6)
-
 <!-- tableau id=p089-t601 pages=89-90 -->
-poids relatif des opérateurs au sein de la mission, par programme en CP (Hors titre 2 et titre 6)
+- **Titre** : poids relatif des opérateurs au sein de la mission, par programme en CP (Hors titre 2 et titre 6)
 
 | CP en M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Moy. 2018-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,10 +1866,8 @@ DE TRES NOMBREUX OPERATEURS ET DES DEPENSES FISCALES OCCUPANT UNE PLACE IMPORTAN
 
 À l’échelle du périmètre de 163 opérateurs, le premier constat est la diminution tendancielle de la trésorerie des opérateurs à compter de 2021, pour aboutir à un niveau de 16,6 Md€ fin 2024 (cf. tableau n°24). Au sein de la trésorerie, la part pouvant être considérée comme gagée et donc non libre d’emploi à terme croit en valeur absolue comme en proportion de la trésorerie totale : elle passe 89 % en 2019 à 95 % fin 2024.
 
-###### évolution de la trésorerie des opérateurs de la MIRES sur la période 2019-2024 et poids relatif de la trésorerie fléchée (M€)
-
 <!-- tableau id=p091-t240 pages=91 -->
-évolution de la trésorerie des opérateurs de la MIRES sur la période 2019-2024 et poids relatif de la trésorerie fléchée (M€)
+- **Titre** : évolution de la trésorerie des opérateurs de la MIRES sur la période 2019-2024 et poids relatif de la trésorerie fléchée (M€)
 
 | Étiquettes de lignes | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1947,9 +1899,9 @@ DE TRES NOMBREUX OPERATEURS ET DES DEPENSES FISCALES OCCUPANT UNE PLACE IMPORTAN
 | › Trésorerie | 21 256,9 | 21 947,6 | 20 042,6 | 17 572,9 | 17 084,9 | 16 613,3 |
 | › Dont fléchée (estimation) | 18 846,8 | 20 200,2 | 17 943,1 | 15 883,6 | 15 762,8 | 15 732,7 |
 | Poids de la trésorerie fléchée | 89% | 92% | 90% | 90% | 92% | 95% |
-<!-- /tableau -->
 
-Source : Cour des Comptes, depuis l’Infocentre des établissements publics nationaux. L’analyse est limitée aux opérateurs ayant déposé leur balance provisoire dans l’Infocentre des EPN en 2024, permettant ainsi une analyse sur un périmètre stable d’opérateurs de 2019 à 2024. Cela représente 163 opérateurs (Annexe n° 3 :). La méthode est indiquée en Annexe n° 2 :. Note : Pour le programme 190 - Recherche dans les domaines de l’énergie du développement en 2024, les données concernent l’IRSN, dont l’existence a pris fin au 1er janvier 2025 (cf. chapitre III, Partie II.C.). L’estimation de la trésorerie fléchée est incertaine pour cet exercice.
+- **Source** : Cour des Comptes, depuis l’Infocentre des établissements publics nationaux. L’analyse est limitée aux opérateurs ayant déposé leur balance provisoire dans l’Infocentre des EPN en 2024, permettant ainsi une analyse sur un périmètre stable d’opérateurs de 2019 à 2024. Cela représente 163 opérateurs (Annexe n° 3 :). La méthode est indiquée en Annexe n° 2 :. Note : Pour le programme 190 - Recherche dans les domaines de l’énergie du développement en 2024, les données concernent l’IRSN, dont l’existence a pris fin au 1er janvier 2025 (cf. chapitre III, Partie II.C.). L’estimation de la trésorerie fléchée est incertaine pour cet exercice.
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
@@ -2020,10 +1972,8 @@ Source : Cour des comptes, d’après Infocentre des EPN
 
 La formation du résultat global des opérateurs de la MIRES se dégrade de 2019 (bénéfice de 352,6 M€) à 2024 (perte de - 119,8 M€), bien que de fortes variations puissent être observées. Les capacités d’autofinancement (CAF), calculées comme le résultat retraité des opérations pour ordre83, ont diminué à l’échelle des opérateurs de la mission retenus dans l’analyse (838,6 M€ en 2019 et 694,6 M€ en 2024). La CAF totale des opérateurs étudiés est positive en continu pour la plupart des opérateurs, à l’exception notable d’Agro Paris Tech (rattachés au programme 142 - Enseignement supérieur et recherche agricoles du MASA) pour les années 2019 à 2022. Dans le détail, seuls les opérateurs de recherche rattachés au programme 172 - Recherches scientifiques et technologiques pluridisciplinaires dégagent une CAF importante sur la longue durée. C’est par exemple le cas du CNRS (176 M€/an), de l’INSERM (55 M€/an) et de l’INRAE (44 M€). Au niveau des universités, la CAF se réduit : 306,4 M€ en 2019 contre 188,2 M€ en 2024. À l’échelle du réseau des œuvres universitaires et scolaires, les 26 CROUS dégagent en moyenne 2 M€/an de CAF chacun, un niveau relativement faible compte tenu des besoins d’investissements et de renouvellement immobilier84.
 
-###### évolution du résultat comptable et de la capacité d’autofinancement sur la période 2019-2024 (M€)
-
 <!-- tableau id=p096-t590 pages=96 -->
-évolution du résultat comptable et de la capacité d’autofinancement sur la période 2019-2024 (M€)
+- **Titre** : évolution du résultat comptable et de la capacité d’autofinancement sur la période 2019-2024 (M€)
 
 | Étiquettes de lignes | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2061,9 +2011,9 @@ DE TRES NOMBREUX OPERATEURS ET DES DEPENSES FISCALES OCCUPANT UNE PLACE IMPORTAN
 | Total |  |  |  |  |  |  |
 | › Résultat comptable | 352,6 | 237,9 | 592,8 | 330,9 | -8,4 | -119,8 |
 | › CAF | 838,6 | 903,3 | 1226,6 | 845,0 | 697,3 | 694,6 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, depuis l’Infocentre des EPN. Analyse limitée aux opérateurs ayant déposé leur balance provisoire dans l’Infocentre des EPN, soit 163 opérateurs dont l’ANR.
+- **Source** : Cour des Comptes, depuis l’Infocentre des EPN. Analyse limitée aux opérateurs ayant déposé leur balance provisoire dans l’Infocentre des EPN, soit 163 opérateurs dont l’ANR.
+<!-- /tableau -->
 
 La dégradation progressive du résultat peut quant à elle révéler l’impact de la hausse des dépenses de fluides dans le contexte de crise énergétique (en particulier en 2021-2024, cf. graphique n°23), ainsi que la croissance des dépenses de personnel (+ 24 % sur 2019-2024).
 
@@ -2099,10 +2049,8 @@ Selon les scénarios retenus, les différents catégories d’opérateurs ne ser
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
 
-###### évolutions potentielles de SCSP nécessaires pour aboutir à différents seuils de trésorerie en jours de fonctionnement dans les opérateurs de la MIRES (M€), hors ANR
-
 <!-- tableau id=p100-t165 pages=100 -->
-évolutions potentielles de SCSP nécessaires pour aboutir à différents seuils de trésorerie en jours de fonctionnement dans les opérateurs de la MIRES (M€), hors ANR
+- **Titre** : évolutions potentielles de SCSP nécessaires pour aboutir à différents seuils de trésorerie en jours de fonctionnement dans les opérateurs de la MIRES (M€), hors ANR
 
 | Progr amme |  | Diminution de SCSP (Trésorerie à 60 j) | Diminution de SCSP (Trésorerie à 90 j) | Diminution de SCSP (Trésorerie à 120 j) |
 | --- | --- | --- | --- | --- |
@@ -2127,9 +2075,9 @@ Selon les scénarios retenus, les différents catégories d’opérateurs ne ser
 | Total | Économie budgétaire | - 3 711 | - 1 821 | 68 |
 |  | Diminutions de SCSP | - 3 867 | - 2 372 | - 1 412 |
 |  | Augmentations de SCSP | 156 | 551 | 1 480 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de l’Infocentre EPN. Concernant le programme 190 - Recherche dans les domaines de l’énergie du développement, cela ne recouvre que les données relatives à l’IRSN. Or, le choix a été fait par les tutelles de l’IRSN de consommer au maximum sa trésorerie avant la fusion de l’établissement avec l’ASN. Cela explique pourquoi, quel que soit le seuil de trésorerie retenue, l’ajustement correspondant de la SCSP soit nécessairement orienté à la hausse.
+- **Source** : Cour des comptes, d’après les données de l’Infocentre EPN. Concernant le programme 190 - Recherche dans les domaines de l’énergie du développement, cela ne recouvre que les données relatives à l’IRSN. Or, le choix a été fait par les tutelles de l’IRSN de consommer au maximum sa trésorerie avant la fusion de l’établissement avec l’ASN. Cela explique pourquoi, quel que soit le seuil de trésorerie retenue, l’ajustement correspondant de la SCSP soit nécessairement orienté à la hausse.
+<!-- /tableau -->
 
 #### C - Les opérateurs du programme 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables : une situation fragile pour l’IFPEN, la fusion de l’IRSN et de l’ASN à compter de 2025
 
@@ -2145,10 +2093,8 @@ CEA à + 5 % en 2023 (contre + 3,9 % en 2022) est estimée à + 75 M€. La haus
 
 Contrairement à l’année précédente, aucune dotation n’a été versée pour faire face aux surcoûts énergétiques ni aux effets de l’inflation (malgré les demandes exprimées par l’UGE, l’IRSN et l’IFPEN auprès du responsable de programme). Cependant, les annulations de février 2024 (93 M€ sur les 109,1 M€ d’annulations) ont été en partie compensées pour les opérateurs du programme par une réouverture en fin de gestion (43,5 M€ sur 46,2 M€), permettant d’en réduire l’impact sans toutefois qu’elles n’atteignent le montant exécuté en 2023 à l’exception du CEA qui a bénéficié notamment d’un transfert pour le réacteur Jules-Horowitz et l’IRSN d’un complément de SCSP pour le financement de revalorisations salariales inscrites dans la loi.
 
-###### subventions (SCSP, SCI, DFP) versées aux opérateurs sur le programme 190 (en M€)
-
 <!-- tableau id=p101-t317 pages=101 -->
-subventions (SCSP, SCI, DFP) versées aux opérateurs sur le programme 190 (en M€)
+- **Titre** : subventions (SCSP, SCI, DFP) versées aux opérateurs sur le programme 190 (en M€)
 
 | Opérateur | Exécuté 2023 | LFI 2024 | Annulation février 2024 | LFG 2024 | Exécuté 2024 | Évolution exécution 2023/ 2024 | Écart LFI / exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2160,9 +2106,9 @@ subventions (SCSP, SCI, DFP) versées aux opérateurs sur le programme 190 (en M
 | IFPEN | 124,1 | 127,2 | - 11 | \+ 6,1 | 122,3 | - 1,8 | - 5 |
 | CEA*** | 467,9 | 619,3 | - 54,9 | \+ 12,5 | 670,5 | \+ 202,6 | \+ 51,2 |
 | Total | 879,5 | 1 038,6 | - 93 | \+ 43,5 | 1 080,5 | \+ 201,1 | \+ 41,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des fichiers du CGDD. * pour l’IRSN, l’augmentation s’explique par la dotation de 12 M€ destinée aux revalorisations salariales. ** pour le CSTB, l’exécution très élevée en 2023 s’explique par le dégel opéré en fin de gestion pour tenir compte d’un amendement abondant les crédits du centre, amendement dont les effets ont été neutralisés en 2024, expliquant la forte baisse en exécution. *** CEA hors fonds consacrés aux charges nucléaires de long terme (uniquement actions 15 et 16).
+- **Source** : Cour des comptes à partir des fichiers du CGDD. * pour l’IRSN, l’augmentation s’explique par la dotation de 12 M€ destinée aux revalorisations salariales. ** pour le CSTB, l’exécution très élevée en 2023 s’explique par le dégel opéré en fin de gestion pour tenir compte d’un amendement abondant les crédits du centre, amendement dont les effets ont été neutralisés en 2024, expliquant la forte baisse en exécution. *** CEA hors fonds consacrés aux charges nucléaires de long terme (uniquement actions 15 et 16).
+<!-- /tableau -->
 
 Des éléments particuliers à certains opérateurs sont à relever. En début de gestion, le CEA avait relevé un risque budgétaire lié au coût des fluides de l’ordre de 30 M€. Ce risque ne semble pas s’être matérialisé au cours de l’année. Malgré tout, la trésorerie du CEA diminuerait entre fin 2023 et fin 2024 (- 282,5 M€, soit une baisse de 34 %) selon des données provisoires. Le financement par l’État du CEA est éclaté entre le programme 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables, le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires, le programme 191 – Recherche duale (civile et militaire) et le programme 212 – Soutien de la politique de défense, le programme 190 prenant en charge à la fois les fonds consacrés aux charges nucléaires de long terme et des subventions pour les activités nucléaires et les nouvelles technologies de l’énergie. Un effort très important a été fait sur ces deux dernières actions en 2024, tant en budgétisation qu’en gestion (+ 202,6 M€ au total).
 
@@ -2210,10 +2156,8 @@ Le GENES a, de son côté, reçu une aide pour les revalorisations liées à la 
 
 Le LNE est dans une situation différente : s’agissant d’un EPIC, il n’est pas concerné par la hausse du point d’indice – en revanche, il a bénéficié d’une hausse de sa SCSP de la DGE de 0,5 M€ pour l’aider à faire face aux coûts énergétiques et a en outre perçu sur son compte en 2024 le reliquat d’une subvention importante de 0,76 M€ résultant de son éligibilité au mécanisme d’aide aux structures fortement consommatrices en électricité en 2023. Aucune nouvelle aide n’a cependant été établie au titre de 2024. Au total, le GENES a perçu 1,3 M€ de subventions spécifiques en 2024.
 
-###### mesures de soutien aux opérateurs du programme 192 en 2024(en M€)
-
 <!-- tableau id=p104-t465 pages=104 -->
-mesures de soutien aux opérateurs du programme 192 en 2024(en M€)
+- **Titre** : mesures de soutien aux opérateurs du programme 192 en 2024(en M€)
 
 | Mesures | GMT | GENES | LNE | Total |
 | --- | --- | --- | --- | --- |
@@ -2224,9 +2168,9 @@ mesures de soutien aux opérateurs du programme 192 en 2024(en M€)
 | Compensation énergie | - | - | 1,26 | 1,26 |
 | Divers | 1,53 | 1,65 | - | 3,18 |
 | Total | 7,78 | 2,20 | 1,76 | 11,74 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données fournies par la DGE
+- **Source** : Cour des comptes d’après les données fournies par la DGE
+<!-- /tableau -->
 
 Pour faire face à la hausse de leurs dépenses, les opérateurs ont développé leurs recettes, en particulier celles découlant de la perception des droits d’inscription. L’arrêté du 28 février 2024 modifiant l'arrêté du 17 mars 2017 fixant les droits de scolarité des formations d'ingénieurs de l'Institut Mines-Télécom atteste bien de cette évolution. L’article 1er prévoit en effet des hausses des droits d'inscription de 2150 € à 2350 € entre les années 2022-2023 et 2023-2024 (+ 9,3 %), puis 2650 € à compter de 2024-2025 (+ 12,8 %, soit un montant supérieur à la hausse évoquée par la DGE dans sa réponse). Spécifiquement pour l’École nationale supérieure des mines de Saint-Etienne, Télécom Paris, Télécom Sud Paris et l'École nationale supérieure
 
@@ -2283,10 +2227,8 @@ Depuis 2019, le plafond applicable au produit de la CVEC, dispositif transverse 
 
 Les données de prévision et d’exécution de la CVEC par années civiles et universitaires, ainsi que la décomposition par CROUS des écrêtements de 2020, 2021 et 2024 sont détaillées dans les tableaux ci-après.
 
-###### plafond législatif, prévision, exécution et écrêtement du produit de la CVEC depuis 2019 par années civiles
-
 <!-- tableau id=p107-t349 pages=107 -->
-plafond législatif, prévision, exécution et écrêtement du produit de la CVEC depuis 2019 par années civiles
+- **Titre** : plafond législatif, prévision, exécution et écrêtement du produit de la CVEC depuis 2019 par années civiles
 
 | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2294,14 +2236,12 @@ plafond législatif, prévision, exécution et écrêtement du produit de la CVE
 | Prévision | 95 | 140 | 150 | 165 | 174,7 | 170,2 |
 | Exécution | 138,5 | 140 | 154,7 | 158 | 167 | 180 |
 | Écrêtement | 0 | 6,1 | 4,7 | 0 | 0 | 3 |
+
+- **Source** : Voies et moyens, tome 1 Recettes, annexé aux PLF, CBCM MESR et DGESIP
 <!-- /tableau -->
 
-Source : Voies et moyens, tome 1 Recettes, annexé aux PLF, CBCM MESR et DGESIP
-
-###### écrêtement du produit de la CVEC et répartition par CROUS contributeur pour les exercices ayant donné lieu à reversement
-
 <!-- tableau id=p107-t504 pages=107 -->
-écrêtement du produit de la CVEC et répartition par CROUS contributeur pour les exercices ayant donné lieu à reversement
+- **Titre** : écrêtement du produit de la CVEC et répartition par CROUS contributeur pour les exercices ayant donné lieu à reversement
 
 | En € | 2020 | 2021 | 2024 |
 | --- | --- | --- | --- |
@@ -2313,9 +2253,9 @@ Source : Voies et moyens, tome 1 Recettes, annexé aux PLF, CBCM MESR et DGESIP
 | Nantes | 0 | 717 002 |  |
 | Toulouse | 0 | 689 626 |  |
 | Total | 6 085 146 | 4 709 389 | 3 022 672 |
-<!-- /tableau -->
 
-Source : CBCM MESR
+- **Source** : CBCM MESR
+<!-- /tableau -->
 
 [^86]: 86 Le plafond fixé par la LFI 2019 était de 95 M€. Il a ensuite été relevé à 140 M€ en LFR 2019 pour tenir compte d’encaissements supérieurs à la prévision et éviter un écrêtement
 
@@ -2373,10 +2313,8 @@ La Cour formule les recommandations suivantes :
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p112-t161 pages=112 -->
-Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -2442,10 +2380,8 @@ Les délais impartis n’ont pas permis une analyse plus fine ni un contrôle in
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
 
-##### Annexe n° 3 : liste des opérateurs retenus pour l’analyse des indicateurs financiers
-
 <!-- tableau id=p116-t161 pages=116 -->
-Annexe n° 3 :  liste des opérateurs retenus pour l’analyse des indicateurs financiers
+- **Titre** : Annexe n° 3 :  liste des opérateurs retenus pour l’analyse des indicateurs financiers
 
 |  | Programme budgétaire | Opérateur |
 | --- | --- | --- |

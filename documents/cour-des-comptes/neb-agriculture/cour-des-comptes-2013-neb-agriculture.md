@@ -217,7 +217,7 @@ Le respect de l’enveloppe initiale n’a néanmoins été possible que grâce 
 <!-- p. 11 -->
 
 <!-- tableau id=p011-t164 pages=11 -->
-MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 11 Synthèse de la gestion des crédits 2013 de la mission AAFAR (en M€)
+- **Titre** : MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 11 Synthèse de la gestion des crédits 2013 de la mission AAFAR (en M€)
 
 |  | Programme 149 › AE | Programme 149 › CP | Programme 154 › AE | Programme 154 › CP | Programme 206 › AE | Programme 206 › CP | Programme 215 › AE | Programme 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -233,9 +233,9 @@ MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 11 Synthèse de la ge
 | Fonds de concours et attr. produits | 0,02 | 0,02 | 0,08 | 0,08 | 17,93 | 17,93 | 8,54 | 8,83 | 26,58 | 26,87 |
 | Total des crédits disponibles | 276,53 | 296,96 | 1 792,66 | 1 786,36 | 523,06 | 524,06 | 740,49 | 734,38 | 3 332,74 | 3 341,77 |
 | Crédits consommés | 273,09 | 295,89 | 1 788,86 | 1 782,35 | 507,80 | 504,69 | 721,54 | 732,32 | 3 291,29 | 3 315,25 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -258,14 +258,14 @@ Le travail de budgétisation de la mission AAFAR souffre d’un vice récurrent.
 <!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 13 -->
 
 <!-- tableau id=p013-t191 pages=13 -->
-Refus d’apurement communautaire de 2009 à 2013
+- **Titre** : Refus d’apurement communautaire de 2009 à 2013
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Montant du refus d’apurement communautaire en M€ | 123,21 | 172,46 | 37,57 | 78,11 | 46,14 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Face au niveau du refus d’apurement annoncé en 2014 (entre 406 M€ et 1,8 Md€) et en 2015 (les risques sont du même ordre de grandeur), la Cour ne peut que recommander à nouveau au MAAF de reconsidérer sa position sur la non budgétisation de cette dépense. Si la difficulté à évaluer les montants nécessaires est réelle, elle n’est pas un obstacle dirimant. Les éléments d’ores et déjà  disponibles sur le niveau que pourrait atteindre le refus d’apurement communautaire en 2015 devraient conduire à prévoir sa budgétisation au PLF 2015.
 
@@ -294,7 +294,7 @@ Quelques exonérations de gel ont été réalisées et ont conduit au report du 
 <!-- entete-page: MISSION AGRICULTURE ALIMENTATION FORET ET AFFAIRES RURALES 15 -->
 
 <!-- tableau id=p015-t191 pages=15 -->
-Crédits gelés finalement restitués ou annulés hors titre 2 (en M€)
+- **Titre** : Crédits gelés finalement restitués ou annulés hors titre 2 (en M€)
 
 |  | Programme 149 › AE | Programme 149 › CP | Programme 154 › AE | Programme 154 › CP | Programme 206 › AE | Programme 206 › CP | Programme 215 › AE | Programme 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -345,7 +345,7 @@ Les réductions d’effectifs se font essentiellement grâce à l’optimisation
 L’évolution de la masse salariale (hors contribution au CAS pensions) se décompose comme suit :
 
 <!-- tableau id=p017-t251 pages=17 -->
-Evolution de la masse salariale en 2013 (en M€)
+- **Titre** : Evolution de la masse salariale en 2013 (en M€)
 
 |  |  |
 | --- | --- |
@@ -357,9 +357,9 @@ Evolution de la masse salariale en 2013 (en M€)
 | GVT positif (mesures individuelles) | 8,67 |
 | Mesures diverses | -0,98 |
 | Exécution 2013 | 656,98 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Les mesures catégorielles sont restées modestes en 2013. Elles représentent 2 M€ dont 1,3 M€ correspond à l’extension en année pleine d’une mesure indemnitaire décidée en 2012. Les mesures nouvelles correspondent à la déprécarisation (0,1 M€ en 2013 et 0, 2 M€ en année pleine), au décontingentement de l’échelon exceptionnel de catégorie C (0,1 M€) et à des mesures indemnitaires (0,5 M€).
 
@@ -394,14 +394,14 @@ Le tableau qui suit retrace l’évolution de 2011 à 2013 des dépenses de fonc
 Autres dépenses de fonctionnement (hors refus d’apurement) en
 
 <!-- tableau id=p019-t202 pages=19 -->
-M€
+- **Titre** : M€
 
 | LFI 2011 › AE | LFI 2011 › CP | Exec. 2011 › AE | Exec. 2011 › CP | LFI 2012 › AE | LFI 2012 › CP | Exec. 2012 › AE | Exec. 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | Exec. 2013 › AE | Exec. 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198,7 | 207,2 | 185,2 | 210,2 | 198 | 186,6 | 205,6 | 195,4 | 163,2 | 169,4 | 186,5 | 191,4 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Sur la période 2011-2013, la diminution des dépenses de fonctionnement de la mission (hors refus d’apurement communautaire), en exécution, est de 9 % pour les CP (les AE étant restées stables).
 
@@ -425,16 +425,16 @@ MAAF ont été retraitées pour reclasser les soutiens aux syndicats dans les d�
 Entre l’exécution 2011 et l’exécution 2013, les crédits d’intervention sont passés de 2,06 Md€ à 1,67 Md€, diminuant ainsi de 19 %. Ce sont les dépenses discrétionnaires qui ont le plus baissé (de 47 %), mais les dépenses de guichet ont tout de même reculé de 5,2 %.
 
 <!-- tableau id=p020-t336 pages=20 -->
-Evolution des dépenses d’intervention depuis 2011
+- **Titre** : Evolution des dépenses d’intervention depuis 2011
 
 | Catégorie | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 1 378,7 | 1 410,2 | 1 372,3 | 1 307,2 |
 | Dépenses discrétionnaires | 678,4 | 695,2 | 246,1 | 360,2 |
 | Total dépenses d’intervention | 2 057,1 | 2 105,4 | 1 618,4 | 1 667,4 |
-<!-- /tableau -->
 
-Source : MAAF/Cour des comptes
+- **Source** : MAAF/Cour des comptes
+<!-- /tableau -->
 
 Les dépenses d’intervention, qui avaient recommencé à croître en 2012, ont fortement diminué en 2013, avec, sur le programme 154, la réforme en LFI 2013 du dispositif d’exonérations de charges sociales (-110 M€ par rapport à 2012) et, plus conjoncturellement, l’absence de paiement d’indemnisations calamités (qui avaient représenté 112 M€ en 2012) ; les interventions du programme 149 ont diminué du fait de l’état d’avancement du plan chablis Klaus (45 M€ en 2013 contre 80 M€ en 2012) ; les dépenses d’intervention sur la gestion des maladies animales du programme 206 ont également fortement baissé (21,2 M€ en 2012 contre 66,4 M€ en 2012) du fait du remboursement anticipé fin 2012 d’une dette à FranceAgriMer.
 
@@ -452,14 +452,14 @@ La réforme de la politique agricole commune va entrainer dès 2014 une modifica
 Pour la mission AAFAR, les investissements restent marginaux. Ils représentent, en LFI, 23,46 M€ en AE et 27,75 M€ en CP soit  moins de 1 % des crédits de la mission et sont en légère diminution par rapport à la LFI 2012 (26,31 M€ en AE et 31,34 M€ en CP). Les principaux projets concernent l’immobilier, avec des opérations de maintenance et de remise à niveau de bâtiments, et l’informatique pour le programme 215 ainsi que la restauration des terrains de montagne (RTM) pour le programme 149.
 
 <!-- tableau id=p021-t449 pages=21 -->
-Dépenses d’investissement 2011-2013 en M€
+- **Titre** : Dépenses d’investissement 2011-2013 en M€
 
 | Exécution 2011 › AE | Exécution 2011 › CP | Exécution 2012 › AE | Exécution 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 14,1 | 14,3 | 9,3 | 13,8 | 23,5 | 27,7 | 10,1 | 12,3 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 L’exécution 2013 des dépenses d’investissement est marquée  par d’importants écarts entre les prévisions et la réalisation. Comme en 2012, cet écart s’explique principalement par des erreurs d’imputation entre titre 5 et titre 3, en particulier sur l’investissement informatique (programme 215) et sur des travaux du programme 149.
 
@@ -477,7 +477,7 @@ Le principal investissement du ministère porte sur la mise en place du programm
 Les opérateurs sont une composante essentielle de la mission AAFAR qui y a largement recours pour mettre en œuvre ses politiques publiques. Leur masse salariale (925 M€) est équivalente au titre 2 de la mission (924 M€). 67 % des crédits du programme 154 et 87 % de ceux du programme 149 leur sont destinés ou transitent par eux.
 
 <!-- tableau id=p022-t486 pages=22 -->
-Dépenses et recettes des opérateurs de la mission AAFAR (en M€)
+- **Titre** : Dépenses et recettes des opérateurs de la mission AAFAR (en M€)
 
 |  | Exécution 2011 | BP 2013 | Evolution en M€ | Evolution en % |
 | --- | --- | --- | --- | --- |
@@ -485,9 +485,9 @@ Dépenses et recettes des opérateurs de la mission AAFAR (en M€)
 | Dépenses de fonctionnement | 448,3 | 446,3 | -2 | -0,4 % |
 | Subventions Etat | 520,4 | 508,14 | -12,3 | -2,4 % |
 | Taxes affectées | 119,3 | 130,2 | \+ 10,9 | \+9,1 % |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 L’évolution des subventions pour charges de service public (SCSP) entre 2011 et 2013 est hétérogène selon les opérateurs de la mission AAFAR mais affiche globalement une baisse de 1,1 %, et même de 2,4 % si on tient compte du rétablissement de crédits de 6,7 M€ opéré en fin de gestion 2013 sur la subvention versée à l’ONF. Les taxes affectées ont progressé de 9,1 %.
 

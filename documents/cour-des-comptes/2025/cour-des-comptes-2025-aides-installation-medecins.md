@@ -37,7 +37,6 @@ errata:
 ###### Novembre 2025
 
 <!-- p. 3 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -76,7 +75,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -98,7 +96,6 @@ La Cour des comptes a été saisie par le président de la commission des affair
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette demande a été acceptée par le Premier président par lettre du 16 juillet 2025, répondant
 
@@ -115,7 +112,6 @@ Le comité du rapport public et des programmes de la Cour des comptes, composé 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 7 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -135,7 +131,6 @@ De cette situation, les constats suivants peuvent être tirés :
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les zonages se concurrencent, entre ceux visant à favoriser l’installation des médecins et ceux s’appliquant au soutien général de l’activité et de l’emploi, pour lequel les médecins peuvent prétendre à d’importantes exonérations fiscales et réductions d’impôts, sans contrepartie en termes de services rendus aux patients ;
 
@@ -156,7 +151,6 @@ Les conclusions de plusieurs études émanant de la direction de la recherche, d
 D’autres facteurs comme la présence de services publics locaux (crèches, équipements sportifs, culturels, etc.) ou la possibilité pour la conjointe ou le conjoint de trouver un emploi à proximité, sont largement pris en compte. Des travaux d’enseignants-chercheurs de l’École des hautes études en santé publique (EHESP) et de l’Institut de recherche et de documentation en économie de la santé (Irdes) montrent que les aides financières n’ont un effet significatif sur la densité médicale dans les territoires sous-dotés que lorsqu’elles interviennent dans un contexte
 
 <!-- p. 9 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -176,7 +170,6 @@ En troisième lieu, des travaux de recherche montrent que l’origine géographi
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Un nécessaire recentrage sur les besoins de la population et sur la coordination pluriprofessionnelle, à un échelon local pertinent
 
@@ -199,7 +192,6 @@ Une telle coordination pourrait être organisée à l’échelle des départemen
 [^3]: 3 Cf. annexe n °3. 4 Le taux de fuite exprime la proportion des patients qui, pour accéder aux soins, sont tenus de se déplacer en dehors de leur département de résidence.
 
 <!-- p. 11 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Recommandations
 
@@ -219,12 +211,10 @@ Une telle coordination pourrait être organisée à l’échelle des départemen
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \8. Concevoir, d’ici à la fin de 2026, une aide financière pour réduire le coût du temps de formation obligatoire au bénéfice des médecins souhaitant revenir à la pratique de la médecine générale, après avoir arrêté cette activité pendant plus de trois ans, sous condition d’installation en zone sous-dense (ministre de la santé, des familles, de l'autonomie et des personnes handicapées, caisse nationale d’assurance maladie).
 
 <!-- p. 13 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -240,7 +230,6 @@ Pour cette enquête, comme y invitait la demande citoyenne, la Cour a centré so
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les analyses des aides à l’installation des médecins libéraux portent souvent sur celles dont la vocation est de les inciter à s’installer dans les territoires que la puissance publique à rendus éligibles (les zones d’intervention prioritaire ou Zip – les plus défavorisées en termes d’adéquation entre l’offre de soins et les besoins – et zones d’action complémentaire ou Zac – zones un peu moins critiques). Il s’agit essentiellement des aides, dites démographiques, accordées par la Cnam, et des diverses aides de l’État qui viennent en complément. La Cour a élargi le champ de ses investigations aux autres aides accordées aux médecins en raison de leur installation dans des zones qui ne sont pas nécessairement sanitaires. C’est en particulier le cas des zones France ruralités revitalisation (FRR - ex ZRR) et des zones franches urbaines (ZFU) qui n’ont pas été créées pour répondre à la difficulté d’attirer des médecins dans les territoires déficitaires.
 
@@ -257,7 +246,6 @@ La deuxième partie du rapport vise à mesurer les effets éventuels des aides f
 [^8]: 8 L’Association des maires de France et Régions de France ont reçu une proposition identique de la Cour mais elle n’a pas été suivie d’effets.
 
 <!-- p. 16 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -280,7 +268,6 @@ En 2023, 21 000 aides ont été versées ; 19 000 d’entre elles ont bénéfici
 [^9]: 9 Les données consolidées pour estimer un montant total sont diverses : certaines données sont d’ordre comptable ou budgétaire comme les aides de la Cnam, le contrat de début d’exercice ou les dépenses de contrats
 
 <!-- p. 17 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -298,7 +285,6 @@ d’engagements de service public (CESP) versées aux étudiants ; d’autres so
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La détermination des Zip et des Zac
 
@@ -323,7 +309,6 @@ Deux contrats mobilisent 96 % des aides versées par la Cnam et bénéficient à
 [^13]: 13 Le territoire de vie-santé, qui peut parfois se situer sur plusieurs départements ou régions, regroupe en général une ou plusieurs communes : ainsi, il reflète l’organisation des déplacements courants sur ce territoire. 14 Les territoires de vie santé les moins dotés au regard des besoins de soins de premier recours de leur population ont les niveaux d’APL les plus faibles. 15 À l’instar, par exemple, de l’ARS Occitanie qui ne suit pas strictement la méthode d’APL croissante, en classant en Zip ou en Zac les TVS situées en zones de montagne (zones « Massif Montagne ») mais pas celles du littoral, et en faisant bénéficier tous les QPV d’un classement Zip ou Zac ; l’Île-de-France s’écarte aussi de l’application du seul critère APL.
 
 <!-- p. 19 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -345,7 +330,6 @@ Le premier d’entre eux, le plus ancien, est le contrat d’engagement de servi
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le contrat d’engagement de service public
 
@@ -372,7 +356,6 @@ Deux autres aides, créées par l’article 51 de la loi de financement de la s�
 [^19]: 19 Soit environ 10 % de l’ensemble des contrats ayant été signés.
 
 <!-- p. 21 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -386,10 +369,8 @@ Le succès modeste rencontré par ces deux dispositifs et les coûts de gestion 
 
 La quatrième aide de l’État associée au zonage sanitaire21 consiste en une exonération fiscale des versements reçus de l’assurance maladie par les médecins qui participent à la permanence des soins ambulatoires (PDSA) en zone d’intervention prioritaire (cf. annexe n° 2). Ce complément de rémunération est exonéré d’impôt, dans la limite de 60 jours par an22. Selon les données de la direction de la législation fiscale, près de 9 000 médecins en bénéficient, pour un coût d’exonération de 31,2 M€, ce qui correspond à une réduction d’impôt moyenne par praticien de 3 500 €.
 
-###### Tableau n° 1 : nombre de médecins bénéficiaires des aides au titre des zones sanitaires et montants accordés en 2023 (France entière)
-
 <!-- tableau id=p021-t453 pages=21-22 -->
-Tableau n° 1 : nombre de médecins bénéficiaires des aides au titre des zones sanitaires et montants accordés en 2023 (France entière)
+- **Titre** : Tableau n° 1 : nombre de médecins bénéficiaires des aides au titre des zones sanitaires et montants accordés en 2023 (France entière)
 
 |  | Aides non fiscales › Montant (M€) | Aides non fiscales › Nombre de médecins (ou d’étudiants) bénéficiaires | Aides fiscales › Montant (M€) | Aides fiscales › Nombre de médecins bénéficiaires |
 | --- | --- | --- | --- | --- |
@@ -406,16 +387,13 @@ Tableau n° 1 : nombre de médecins bénéficiaires des aides au titre des zones
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 21 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 [^20]: 20 Comme l’ont proposé les deux députés, MM. Jean-François Rousset et Yannick Monnet, rapporteurs de la mission d’évaluation et de contrôle des lois de financement de la sécurité sociale. Jean-François Rousset, Yannick Monnet, Les dispositifs d’aide directe à l’installation des jeunes médecins », chapitre 3 du rapport n° 1649 déposé par la commission des affaires sociales de l’Assemblée nationale en conclusion des travaux du printemps de l’évaluation, 11juin 2025. 21 N’est pas examiné ici, car trop récent, le dispositif d’exonération de cotisations sociales des revenus des médecins exerçant en cumul emploi-retraite dans une zone prioritaire, institué par la loi n° 2025-199 du 28 février 2025 (art. 6) et précisé par le décret n° 2025-810 du 13 août 2025 (plafond du revenu exonéré fixé à 70 000 €). 22 Cette exonération est exclusivement prévue pour les revenus professionnels de la permanence des soins ambulatoires, et non pour ceux issus de la participation à la permanence des soins en établissement de santé (PDS-ES), missions attribuées par les agences régionales de santé dans le cadre des schémas régionaux de santé mais qui peuvent concerner des médecins libéraux. Les revenus issus de la PDS-ES d’un urgentiste libéral ont fait l’objet d’un redressement fiscal confirmé par la cour administrative d’appel (CAA) de Douai, 17 décembre 2020, n° 18DA02506.
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 * Les médecins ou futurs médecins ayant pu bénéficier de plusieurs dispositifs d’aide au cours de l’année (notamment d’une aide de la CNAM et d’une exonération fiscale au titre de la PDSA), le total des médecins n’est pas présentable, après une énumération mesure par mesure, cf. infra. Source : Cour des comptes, d’après les données Cnam, CNG, DGOS, ARS, DGFiP-DLF
 
@@ -428,7 +406,6 @@ Les zones de revitalisation rurale (ZRR) ont été créées par la loi d’orien
 [^23]: 23 Code général des impôts, art. 1465A. 24 Voir Agence nationale de cohésion des territoires (ANCT), Observatoire des territoires, données ouvertes zones de revitalisation rurale.
 
 <!-- p. 23 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -454,7 +431,6 @@ Quatre zonages spécifiques offrent des exonérations sur le bénéfice non comm
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - dans les zones à finalité régionale (ZAFR) et les bassins d’emplois à redynamiser (BER), les avantages fiscaux sont un peu moins favorables et ne concernent qu’assez peu de médecins (377), pour environ 6 M€.
 
@@ -462,10 +438,8 @@ Par ailleurs, une exonération de cotisation foncière des entreprises (CFE) peu
 
 Au total, les aides fiscales dont ont bénéficié en 2023 les médecins, au titre des zones de développement économique et de soutien à l’emploi, se sont élevées à près de 83 M€.
 
-###### Tableau n° 2 : nombre de médecins bénéficiaires des aides au titre des zones « économiques » et montants accordés en 2023 (France entière)
-
 <!-- tableau id=p024-t298 pages=24 -->
-Tableau n° 2 : nombre de médecins bénéficiaires des aides au titre des zones « économiques » et montants accordés en 2023 (France entière)
+- **Titre** : Tableau n° 2 : nombre de médecins bénéficiaires des aides au titre des zones « économiques » et montants accordés en 2023 (France entière)
 
 |  | Aides fiscales › Montant (M€) | Aides fiscales › Nombre de médecins bénéficiaires |
 | --- | --- | --- |
@@ -475,7 +449,7 @@ Tableau n° 2 : nombre de médecins bénéficiaires des aides au titre des zones
 | Exonération de cotisation foncière des entreprises | 0,7 | 1 600 |
 | Total* | 82,9 |  |
 
-* Un médecin ayant pu bénéficier de plusieurs aides au cours de l’année (essentiellement cumul d’une exonération de CFE et d’une exonération d’impôt), le total des médecins bénéficiaires n’est pas présentable, après une énumération mesure par mesure, cf. infra. Source : Cour des comptes, d’après les données DGFiP- DLF (Voies et moyens, tome II, du PLF 2025)
+- **Note** : * Un médecin ayant pu bénéficier de plusieurs aides au cours de l’année (essentiellement cumul d’une exonération de CFE et d’une exonération d’impôt), le total des médecins bénéficiaires n’est pas présentable, après une énumération mesure par mesure, cf. infra. Source : Cour des comptes, d’après les données DGFiP- DLF (Voies et moyens, tome II, du PLF 2025)
 <!-- /tableau -->
 
 #### C - Une refonte des dispositifs d’aides à l’horizon 2026 :
@@ -489,7 +463,6 @@ Ainsi, en 2026, le dispositif conventionnel de la Cnam connaîtra sa troisième 
 [^29]: 29 L’exonération suppose que la commune ou l’EPCI ait pris une délibération de portée générale pour instaurer l’exonération de CFE, cette exonération étant cependant présumée dans les QPV (délibération contraire possible de la part de la collectivité). 30 Données obtenues auprès du département des études statistiques et fiscales (DESF) de la DGFiP. 31 Un premier dispositif contractuel a existé entre 2011 et 2016 ; celui de 2016 décrit dans le présent rapport sera profondément réformé en janvier 2026, comme indiqué ci-dessous.
 
 <!-- p. 25 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -515,7 +488,6 @@ La simplification des dispositifs dans la nouvelle convention professionnelle co
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le devenir des ZFU et des QPV, soumis à la discussion parlementaire au titre de l’article 12 du PLF pour 2026, invite à s’interroger sur la rationalité des aides fiscales aux médecins dans des zones non sanitaires. L’éventuelle extension des aides fiscales aux médecins dans les QPV (en accordant les mêmes droits que ceux des ZFU) pourrait induire une forte hausse du nombre de médecins bénéficiant d’exonérations fiscales sur leurs bénéfices non commerciaux et, de ce fait, une hausse des réductions d’impôts. En effet, la population résidant en QPV est environ trois fois plus importante que celle installée en ZFU (avec 5,5 millions d’habitants contre 1,7 million - cf. infra). La dépense en ZFU s’établit à près de 33 M€ en 2023. Avec une population trois fois plus nombreuse, le nombre de médecins s’installant en QPV, et les dépenses fiscales afférentes, pourraient en quelques années atteindre des niveaux nettement supérieurs à ceux constatés en ZFU.
 
@@ -530,16 +502,13 @@ Les trois principaux régimes d’aides en termes de montants (les exonérations
 [^37]: 37 Le fait de proposer la suppression du CDE et de l’exonération additionnelle de cotisations sociales en raison de leur faible succès ne signifie pas que les aides qui ont rencontré un plus large public (comme les aides de la Cnam par exemple) sont efficaces pour attirer des médecins en zones sous-denses. La Cour n’a pas disposé des outils pour en juger. Toutefois, comme expliqué dans la deuxième partie de ce rapport, la littérature scientifique, les enquêtes auprès des médecins eux-mêmes et les études réalisées par des enseignants et chercheurs en économie de la santé démontrent que les aides ne sont pas un facteur déterminant pour l’installation des médecins, et seraient d’une efficacité limitée, hormis dans le cas des exercices regroupés.
 
 <!-- p. 27 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
 27
 
-###### Tableau n° 3 : nombre de médecins bénéficiaires d’aides non fiscales (Cnam et CESP) et d’aides fiscales sur les zones sanitaires et non sanitaires et montants accordées en 2023 (France entière)
-
 <!-- tableau id=p027-t163 pages=27 -->
-Tableau n° 3 : nombre de médecins bénéficiaires d’aides non fiscales (Cnam et CESP) et d’aides fiscales sur les zones sanitaires et non sanitaires et montants accordées en 2023 (France entière)
+- **Titre** : Tableau n° 3 : nombre de médecins bénéficiaires d’aides non fiscales (Cnam et CESP) et d’aides fiscales sur les zones sanitaires et non sanitaires et montants accordées en 2023 (France entière)
 
 |  | Zonage sanitaire › Aides non fiscales › Montant (M€) | Zonage sanitaire › Aides non fiscales › Nombre de médecins bénéficiaires | Zonage sanitaire › Aides fiscales › Montant (M€) | Zonage sanitaire › Aides fiscales › Nombre de médecins bénéficiaires | Zonage économique › Aides fiscales › Montant (M€) | Zonage économique › Aides fiscales › Nombre de médecins bénéficiaires |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -556,7 +525,6 @@ Nota : CESP (contrat d’engagement de service public), PDSA (permanence des soi
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour analyser les aides sur le plan territorial, il est nécessaire de ne pas tenir compte des aides aux étudiants (CESP pour 32,9 M€) car elles ne sont pas encore affectées à des zones d’installation. Par convention, dans cette approche, les aides CESP pour 2023 sont intégrées en estimant le montant des aides qui ont été versées aux médecins qui se sont installés en 2023 après avoir perçu le CESP lorsqu’ils étaient étudiants (le montant estimé est de 12,4 M€). Par ailleurs, les données sur les aides de faible montant (telles que le CDE, par exemple) n’ont pas pu être réparties territorialement. Le montant des aides territorialisées atteint environ 180 M€.
 
@@ -566,10 +534,8 @@ Toutefois, en termes d’aides à l’installation en zone sanitaire ou en zone 
 
 Le tableau n° 4 montre que les aides fiscales induites par l’exonération des revenus au titre de la permanence des soins (PDSA) sont, en moyenne,  inférieures aux aides fiscales qui résultent des exonérations sur les bénéfices non commerciaux des médecins dans les autres zones « économiques » (ZFU, ZRR, etc.).
 
-###### Tableau n° 4 : aide fiscale moyenne par médecin selon l’objectif des zonages (zones sanitaires ou zones « économiques ») en 2023 (France entière)
-
 <!-- tableau id=p028-t478 pages=28 -->
-Tableau n° 4 : aide fiscale moyenne par médecin selon l’objectif des zonages (zones sanitaires ou zones « économiques ») en 2023 (France entière)
+- **Titre** : Tableau n° 4 : aide fiscale moyenne par médecin selon l’objectif des zonages (zones sanitaires ou zones « économiques ») en 2023 (France entière)
 
 |  | Zones sanitaires › PDSA | Zones « économiques » › ZRR | Zones « économiques » › ZFU | Zones « économiques » › AFR et BER |
 | --- | --- | --- | --- | --- |
@@ -583,7 +549,6 @@ Nota : le nombre de médecins bénéficiaires des aides fiscales ne correspond p
 L’exonération des revenus au titre de la PDSA est un dispositif fiscal assimilable à celui portant sur les heures supplémentaires pour les salariés. Cet avantage est plafonné en nombre de jours annuels pour la PDSA, comme il l’est, en montant, pour les heures supplémentaires (cf. annexe n° 2).
 
 <!-- p. 29 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -603,10 +568,8 @@ La répartition est en revanche assez différente pour les baisses d’impôts :
 
 La part des aides dont bénéficient les spécialistes (en nombre de médecins comme en montant de réduction d’impôt) est singulièrement plus forte dans les zones franches urbaines, qui sont des zones spécifiques au sein d’une ville. Cette singularité n’est pas imputable à une situation spécifique de ces zones sur le plan médical qui nécessiterait une présence massive de spécialistes. Elle traduit plus certainement des comportements opportunistes de localisation de cabinets médicaux en vue de bénéficier d’un dispositif fiscal particulièrement favorable39.
 
-###### Tableau n° 5 : part des médecins non généralistes dans le montant des aides versées (aides directes de la Cnam et aides fiscales) et dans l’effectif moyen des médecins bénéficiaires en 2023
-
 <!-- tableau id=p029-t647 pages=29-30 -->
-Tableau n° 5 : part des médecins non généralistes dans le montant des aides versées (aides directes de la Cnam et aides fiscales) et dans l’effectif moyen des médecins bénéficiaires en 2023
+- **Titre** : Tableau n° 5 : part des médecins non généralistes dans le montant des aides versées (aides directes de la Cnam et aides fiscales) et dans l’effectif moyen des médecins bénéficiaires en 2023
 
 |  | Part des non généralistes dans le montant des aides | Part des non généralistes dans l’effectif de médecins bénéficiaires |
 | --- | --- | --- |
@@ -618,16 +581,13 @@ Tableau n° 5 : part des médecins non généralistes dans le montant des aides 
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 29 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 [^38]: 38 16 000 € pendant cinq ans, puis 12 000 € la 6e année, 8 000 € la 7e année et 4 000 € la 8e et dernière année. 39 Les principaux spécialistes concernés sont les psychiatres, les cardiologues, les gynécologues.
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Source : Cour des comptes, d’après les données DGFiP et Cnam, appariées en nombre de médecins selon le répertoire partagé des professionnels de santé (RPPS), un médecin pouvant cumuler plusieurs aides
 
@@ -644,7 +604,6 @@ Source : Cour des comptes, à partir des données de la Cnam, du CNG et des ARS 
 [^40]: 40 Dans le détail : 302 cardiologues, 140 ophtalmologistes, 212 gynécologues-obstétriciens et 156 pédiatres spécialisés ayant bénéficié d’aides à hauteur, respectivement, de 3,6 M€, de 1,9 M€, de 1,8 M€ et de 1,0 M€.
 
 <!-- p. 31 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -662,7 +621,6 @@ Nota : les départements sous les règles du secret statistique apparaissent en 
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Des zonages multipliant les effets de frontière et la concurrence entre territoires
 
@@ -681,7 +639,6 @@ Au 1er janvier 2023, parmi les 13 561 communes classées en Zip, 8 334 (soit 61 
 [^42]: 42 Les zone d’intervention prioritaire correspondent aux territoires avec une densité médicale faible, en rapport avec la population à soigner, structure d’âge prise en compte. 43 Les zones d’action complémentaire (Zac) couvrent les territoires où l’offre de soins est insuffisante, mais dans une moindre mesure que dans les Zip. 44 2 169 communes entrantes pour 2 158 sortantes. 45 Il faut également compter la potentielle présence, parmi les 39 % de communes restantes, de quartiers en zone franche urbaine (ZFU) donnant droit, eux aussi, à des aides fiscales aux médecins.
 
 <!-- p. 33 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -689,10 +646,8 @@ UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR L
 
 Or, ces recouvrements multiplient les possibilités d’aides à l’installation et au maintien pour les médecins, ce qui peut entraîner une accumulation des aides possibles (cf. supra) et des difficultés accentuées de concurrence entre communes, selon qu’elles ne sont pas bénéficiaires d’aides, partiellement bénéficiaires ou en position de cumul d’aides. Or, les critères d’affectation en zones sanitaires ou en zones économiques étant disjoints, il en résulte un émiettement des zones d’aides, y compris à des échelles géographiques fines, malgré des surfaces communes importantes. À titre d’exemple, le tableau n° 6 ci-dessous retrace les croisements entre les communes zonées sanitairement ou non avec celles qui sont, ou qui ne sont pas, classées zones de revitalisation rurale.
 
-###### Tableau n° 6 : croisement des zonages, en nombre de communes en 2023
-
 <!-- tableau id=p033-t272 pages=33 -->
-Tableau n° 6 : croisement des zonages, en nombre de communes en 2023
+- **Titre** : Tableau n° 6 : croisement des zonages, en nombre de communes en 2023
 
 | Nombre de communes | Nombre de communes | Nombre de communes hors ZRR | Nombre de communes en ZRR |
 | --- | --- | --- | --- |
@@ -700,9 +655,9 @@ Tableau n° 6 : croisement des zonages, en nombre de communes en 2023
 | Zonées en Zip | 13 561 | 5 227 | 8 334 |
 | Zonées en Zac | 16 732 | 8 309 | 8 423 |
 | Total | 34 848 | 17 180 | 17 668 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la DGCL – Observatoire des territoires
+- **Source** : Cour des comptes, d’après les données de la DGCL – Observatoire des territoires
+<!-- /tableau -->
 
 Plus de 30 000 communes sont classées en Zip et en Zac (soit 87 % des communes), et 17 668 sont en ZRR (soit la moitié), marques d’un maillage territorial trop dispersé et d’une absence de ciblage des aides associées. Ces superpositions de zonage multiplient les effets de frontière. Par exemple, parmi les 13 561 communes en Zip, un peu plus de 5 200 ne sont pas en ZRR et un peu plus de 8 300 le sont. De même, parmi les 4 555 communes non aidées sanitairement, 20 % sont en ZRR.
 
@@ -714,7 +669,6 @@ Or, comme l’illustre la carte n° 3 présentant la classification des communes
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 3 : interactions entre les zones d’intervention prioritaires et les zones de revitalisation rurales (ZRR) en Centre-Val de Loire en 2023
 
@@ -727,7 +681,6 @@ S’il choisit de s’installer dans la commune d’Osmoy, classée à la fois e
 [^47]: 47 La somme de 184 000 € se décompose en 50 000 € de Caim sur les deux premières années, 30 000 € de Coscom sur les six années suivantes (5 000 € par an) et une réduction d’impôt de 104 000 € sur huit ans (correspondant, comme dans l’exemple donné plus haut, à un médecin dégageant un bénéfice non commercial annuel moyen de 80 000 € et dont le taux moyen d’imposition est de 20 %). Toutefois, les aides versées au titre des Caim et Coscom étant imposables, l’avantage final est réduit de 16 000 € (toujours avec un taux moyen de 20 %). In fine, l’avantage net est de 168 000 €. À noter qu’une éventuelle réduction d’impôt au titre de la PDSA n’est pas prise en considération pour simplifier les comparaisons.
 
 <!-- p. 35 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -745,7 +698,6 @@ Hors contrat d’engagement de service public au titre duquel une aide est vers�
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En 2023, 15 000 médecins ont bénéficié, soit des aides de la Cnam, soit des exonérations fiscales en zones sanitaires et surtout en zones « économiques », soit des deux, pour un total d’aides de 149,5 M€ (49,6 M€ d’aides démographiques de la Cnam et presque 100 M€ d’aides fiscales)53. Sur ce total, 12 500 généralistes ont reçu 114,5 M€ d’aides, dont 38,3 M€ d’aides démographiques de la Cnam et 76,2 M€ d’aides fiscales ; un peu plus de 2 500 spécialistes ont bénéficié de 35 M€ d’aides dont 11,3 M€ de la Cnam et 23,8 M€ de baisses d’impôts.
 
@@ -762,7 +714,6 @@ Au-delà de cette répartition entre grandes catégories de spécialités, les a
 [^53]: 53 Ce total est un peu inférieur aux données évoquées supra sur les aides fiscales et de la Cnam. En effet, l’appariement des données de la Cnam et de celles de la DLF ne permet de récupérer ni l’ensemble des aides directes des Cnam (49,6 M€ sur 53,1 M€) ni la somme totale des réductions d’impôts sur les bénéfices non commerciaux (100 M€ sur 113,5 M€). 54 Données Drees sur la démographie des professionnels de santé. 55 Cette supériorité se mesure sur le volume de dépense fiscale, en valeur absolue. Il est possible qu’en proportion de leurs revenus, l’aide obtenue par les autres spécialistes ne soit pas supérieure à celle des généralistes car en moyenne, les revenus des autres spécialistes sont supérieurs à ceux des généralistes. Mais la disparité interne chaque spécialité est élevée.
 
 <!-- p. 37 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -780,12 +731,9 @@ D’autre part, et surtout, la concentration traduit le rôle des exonérations 
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 7 : cumul des aides pour les 10 % et les 20 % des médecins les plus aidés en 2023
 
 <!-- tableau id=p038-t149 pages=38 -->
-Tableau n° 7 : cumul des aides pour les 10 % et les 20 % des médecins les plus aidés en 2023
+- **Titre** : Tableau n° 7 : cumul des aides pour les 10 % et les 20 % des médecins les plus aidés en 2023
 
 | (en M€) | 10 % des médecin les plus aidés | 20 % des médecins les plus aidés |
 | --- | --- | --- |
@@ -797,16 +745,14 @@ Tableau n° 7 : cumul des aides pour les 10 % et les 20 % des médecins les plus
 | dont en zones ZRR | 20,8 | 28,9 |
 | dont en zones ZFU | 4,4 | 11,7 |
 | dont en zones Zip pour PDSA | 2,9 | 5,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données DGFiP et Cnam, appariées en médecins et non en aide par médecin, un même médecin pouvant cumuler plusieurs aides
+- **Source** : Cour des comptes, d’après les données DGFiP et Cnam, appariées en médecins et non en aide par médecin, un même médecin pouvant cumuler plusieurs aides
+<!-- /tableau -->
 
 En termes de spécialités, sur les 3 000 médecins qui bénéficient de près de 60 % de l’ensemble des aides Cnam et des aides fiscales, environ 76 % d’entre eux sont des généralistes et 24 % des titulaires d’une autre spécialité. Ce ratio ne diffère pas de celui de l’ensemble des médecins aidés, tendant à montrer que la concentration des aides se manifeste aussi bien pour les généralistes que pour les autres spécialistes. Cependant, comme évoqué supra, la part des aides des autres spécialistes en ZFU est bien plus que proportionnelle à leur nombre quand, au contraire, la réduction d’impôt au titre de la permanence des soins ambulatoire concerne quasi exclusivement des généralistes (cf. tableau n° 9 ci-dessous).
 
-###### Tableau n° 8 : cumul des aides des 20 % des médecins les plus aidés (partage entre généralistes et autres spécialistes) en 2023
-
 <!-- tableau id=p038-t520 pages=38 -->
-Tableau n° 8 : cumul des aides des 20 % des médecins les plus aidés (partage entre généralistes et autres spécialistes) en 2023
+- **Titre** : Tableau n° 8 : cumul des aides des 20 % des médecins les plus aidés (partage entre généralistes et autres spécialistes) en 2023
 
 |  | Généralistes | Spécialistes | Généralistes (% du total) | Spécialistes (% du total) |
 | --- | --- | --- | --- | --- |
@@ -818,12 +764,11 @@ Tableau n° 8 : cumul des aides des 20 % des médecins les plus aidés (partage 
 | dont en zones ZRR | 22,3 M€ | 6,7 M€ | 76,9 % | 23,1 % |
 | dont en zones ZFU | 6,9 M€ | 4,8 M€ | 59,0 % | 41,0 % |
 | dont en zones Zip pour PDSA | 5,2 M€ | 0,4 M€ | 92,6 % | 7,4 % |
+
+- **Source** : Cour des comptes, à partir des données DGFiP et Cnam, appariées en médecins et non en aide par médecin, un même médecin pouvant cumuler plusieurs aides
 <!-- /tableau -->
 
-Source : Cour des comptes, à partir des données DGFiP et Cnam, appariées en médecins et non en aide par médecin, un même médecin pouvant cumuler plusieurs aides
-
 <!-- p. 39 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -849,7 +794,6 @@ La pertinence du décompte statistique des professionnels de santé et celle de 
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Des indicateurs nationaux qui surestiment l’offre médicale et fondent des zonages inadéquats
 
@@ -862,16 +806,13 @@ Cette analyse fine des données du Sniiram conduit les auteurs de l’étude à 
 [^58]: 58 Définition du métier de médecine générale du DES de médecine générale par le Collège national des généralistes enseignants. La prévention primaire consiste à éviter ou à supprimer la cause d’un problème de santé avant qu’il ne survienne, la prévention secondaire consiste à détecter un problème de santé à un stade précoce pour en réduire les effets de long terme, la prévention tertiaire consiste à réduire les effets chroniques d’un problème de santé ou à éviter ses complications, la prévention quaternaire consiste à identifier un patient ou une population à risque de surmédicalisation et à le protéger d’interventions médicales invasives. 59 Katsiaryna Kananovich, Charlotte de Fontgalland, Frédérique Ménoret et Jean-Marc Macé, Identification du seuil d’activité du médecin généraliste au sein de la base de données du système national d’information inter-régimes de l’assurance maladie, Journal de gestion et d’économie de la santé 2025, vol. 43, n° 1, 3-22.
 
 <!-- p. 41 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
 41
 
-###### Tableau n° 9 : densité médicale effective par département de la région Centre-Val de Loire, en 2022
-
 <!-- tableau id=p041-t150 pages=41 -->
-Tableau n° 9 : densité médicale effective par département de la région Centre-Val de Loire, en 2022
+- **Titre** : Tableau n° 9 : densité médicale effective par département de la région Centre-Val de Loire, en 2022
 
 | Départements | Population totale (2020) | Médecins généralistes (SNIRAM) | Densités brutes pour 10 000 habitants | Médecins généralistes (après filtrage) | Force active des médecins généralistes retenus | Densités effectives pour 10 000 habitants |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -898,7 +839,6 @@ Pour toutes ces raisons, les zonages sanitaires font l’objet de critiques asse
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les conséquences de l’ensemble de ces biais sur les mesures prises au niveau national pour améliorer la répartition de l’offre de soins de ville sur le territoire peuvent être formulées comme il suit :
 
@@ -927,7 +867,6 @@ Pour l’intervention des départements, une enquête réalisée par la Cour, en
 [^63]: 63 Association des Maires de France (département action sociale, éducative, sportive et culturelle), Contribution : Accès aux soins, – N/Réf : SR/NJ – Note n° 56 ter, 29 avril 2025.
 
 <!-- p. 43 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -951,7 +890,6 @@ Or, ces initiatives ne sont pas recensées et ne s’inscrivent pas dans une str
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une organisation unifiée pour l’accès aux aides ou, à tout le moins, une concertation entre l’État, l’assurance maladie et les collectivités territoriales, est nécessaire. Elle suppose une connaissance partagée des aides des collectivités territoriales, a minima des aides financières directes, en facilitant leur identification dans leur comptabilité. L’annexe fonctionnelle des dépenses des collectivités territoriales (M57)65 comporte d’ores et déjà plusieurs « sous-sous fonctions » détaillées (protection maternelle et infantile et planning familial (90-411) ; prévention et éducation pour la santé (90-412) ; sécurité alimentaire (90-413) ; dispensaires et établissements de santé (90-414). Il est donc possible d’insérer une catégorie complémentaire intitulée « aides à l’installation des professionnels de santé » (90-415), sans perturber la structuration comptable et les organisations de travail existantes. Cette modalité permettrait de suivre tout autant les dépenses d’investissement66 que les dépenses de fonctionnement67, sans engendrer de charge de travail spécifique, plutôt que de conserver l’imputation indifférenciée actuelle dans la M57, au titre des « autres actions » (90-418).
 
@@ -966,7 +904,6 @@ Le cas du contrat d’aide à l’installation d’un médecin (Caim) pose le m�
 [^65]: 65 Instruction budgétaire et comptable M57, applicable aux collectivités territoriales uniques, aux métropoles et à leurs établissements publics administratifs. 66 Ibid. 67Ibid.
 
 <!-- p. 45 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -994,7 +931,6 @@ L’AMF71 prend appui notamment sur cet exemple pour réclamer de « sécuriser 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 D’autres préoccupations peuvent peser sur les élus locaux comme l’inquiétude de consentir des efforts financiers importants pour la construction d’une maison de santé pluriprofessionnelle (MSP), avec le risque que les locaux restent vides ou surdimensionnés. Cette crainte est citée par 41 % des répondants à l’enquête réalisée par la Cour, en partenariat avec Départements de France, auprès des départements. Le rapport d’information du Sénat relatif aux initiatives des territoires en matière d’accès aux soins avait déjà souligné cette crainte72.
 
@@ -1009,7 +945,6 @@ Une intégration plus lisible et intelligible des dispositifs d’aide existants
 [^72]: 72 Philippe Mouiller et Patricia Schillinger, Les initiatives des territoires en matière d’accès aux soins, rapport d’information n°63 fait au nom de la délégation aux collectivités territoriales et à la décentralisation, relatif aux 14 octobre 2021, page 24. 73 Le niveau de prélèvements obligatoires varie du simple au double, voire au triple, notamment si la SPFPL s’installe à l’étranger (Luxembourg, Espagne). Les prélèvements obligatoires sont presque annihilés lorsque les dividendes ne sont pas distribués, afin de préparer au mieux une fin d’activité. 74 Une autre enquête à paraitre de la Cour portera spécifiquement sur l’accès aux soins, dans les départements et régions d’outre-mer.
 
 <!-- p. 47 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DISPOSITIF D’AIDES FINANCIÈRES MORCELÉ ET PEU LISIBLE, À RECENTRER SUR LES OBJECTIFS SANITAIRES
 
@@ -1035,12 +970,10 @@ La Cour formule les recommandations suivantes :
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \4. identifier, d’ici à la fin de 2026, dans la nomenclature fonctionnelle des dépenses des collectivités territoriales, les aides financières directes aux professionnels de santé (ministre de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique, ministre de l’action et des comptes publics, ministre de l’aménagement du territoire et de la décentralisation).
 
 <!-- p. 49 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -1068,7 +1001,6 @@ La direction de la recherche, des études, de l’évaluation et des statistique
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 2 : les motifs d’installation des médecins généralistes
 
@@ -1081,7 +1013,6 @@ Le Conseil national de l’Ordre des médecins (Cnom) a interrogé plus de 15 00
 [^76]: 76 Hélène Chaput et alii, Difficultés et adaptation des médecins généralistes face à l’offre de soins locale, Drees, Études et résultats n° 1140, janvier 2020, page 2. 77 Julien Silhol, Les médecins généralistes libéraux s’installent souvent à proximité de leurs lieux de naissance ou d’internat, Insee Première, n° 2024, novembre 2024.
 
 <!-- p. 51 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1109,7 +1040,6 @@ Elle souligne que ces choix résultent d’une trajectoire en plusieurs étapes 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’analyse montre notamment que les étudiants originaires d’une zone rurale choisissent davantage la médecine générale (+ 4 %) que leurs collègues issus des grandes villes. En sens inverse, ces derniers privilégient largement les spécialités hospitalières (+ 30 %), par rapport à leurs collègues d’origine rurale. Lorsqu’ils choisissent la médecine générale, les étudiants issus des zones rurales préfèrent exercer dans celles-ci (+ 20 %). Ainsi, en augmentant de 5 % la proportion d’étudiants provenant des zones rurales, on augmenterait d’environ 13 % la proportion des internes en médecine générale souhaitant y exercer83.
 
@@ -1124,7 +1054,6 @@ Ces résultats permettent de dessiner les différentes étapes d’une stratégi
 [^83]: 83 Magali Dumontet, en collaboration avec Guillaume Chevillard (Irdes) et Olivier Palombi, conférence donnée aux Rencontres de l’Université numérique, de la santé et du sport (UNESS) du 28 novembre 2024 ; projet MedSpe, Agence nationale de la recherche, 2022-2024. 84 La Cour des comptes avait déjà recommandé, dans sa communication au Sénat sur l’accès aux études de santé de décembre 2024, la constitution d’une offre territoriale de formations donnant accès aux études de santé, et le développement de dispositifs d’orientation des lycéens ruraux ou issus de milieux socialement défavorisés, afin de les encourager à rejoindre les filières de médecine, de maïeutique, d’odontologie et de pharmacie. Cour des comptes, L’accès aux études de santé, quatre ans après la réforme, une simplification indispensable, communication à la commission des affaires sociales du Sénat, décembre 2024. 85 Exemple de Rural and remote health; https://www.rrh.org.au/. 86 Exemple en Australie : https://www.acrrm.org.au/fellowship/discover-fellowship/ast/remote-medicine-ast. 87 Georgia Thebault, Peut-on réduire les inégalités géographiques dans l’accès aux filières sélectives en France ? Institut des politiques publiques, Note IPP n °114, Mars 2025. 88 Magali Dumontet, en collaboration avec Guillaume Chevillard (Irdes) et Olivier Palombi, conférence donnée aux Rencontres de l’Université numérique, de la santé et du sport (UNESS) du 28 novembre 2024 ; projet MedSpe, Agence nationale de la recherche, 2022-2024.
 
 <!-- p. 53 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1142,7 +1071,6 @@ Par ailleurs, il est nécessaire de structurer un suivi dans la durée des traje
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Faciliter l’exercice coordonné
 
@@ -1157,7 +1085,6 @@ L’évolution de la densité de l’ensemble des médecins généralistes libé
 [^96]: 96 Le sujet de l’enquête, issu de la plate-forme de participation citoyenne de la Cour, n’inclut pas la contribution des centres de santé publics et privés mais ceux-ci jouent un rôle important dans l’accès aux soins, notamment dans les secteurs où plus aucun praticien libéral ne s’installe, ce qui conduit des conseils régionaux et départementaux à mobiliser cette forme d’accès aux soins, notamment en régions Centre-Val de Loire et Occitanie, ou en Saône-et-Loire. L’offre des centres de santé est marquée par ailleurs par une histoire spécifique dans sa distribution géographique (cf. l’étude de référence : Emmanuel Vigneron, Les centres de santé, une géographie rétro-prospective, FEHAP, décembre 2014). 97 Guillaume Chevillard et Julien Mousquès, Les maisons de santé attirent-elles les jeunes médecins généralistes dans les zones sous-dotées en offre de soins ? Irdes, Questions d’économie de la santé, n°247, mars 2020. 98 Mesuré en « différence de différences », en termes méthodologiques.
 
 <!-- p. 55 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1175,7 +1102,6 @@ Dans le cadre du congrès de la société savante « Welfare and policy » (WAP)
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans les communes étudiées, l’effet bénéfique des MSP sans aide sur la densité médicale est supérieur à celui des MSP avec aides, ce qui est paradoxal. Pour l’interpréter, il est possible de formuler l’hypothèse que l’existence d’aides financières conduit à l’existence d’une petite frange de praticiens qui se déterminent pour cette raison et qui seraient donc moins stables, une fois les bénéfices de l’aide estompés. L’exemple cité le plus souvent est celui de praticiens qui quittent un territoire où des aides leur ont été délivrées par la Cnam pour se réinstaller dans un territoire juste voisin, dans lequel des aides fiscales sont présentes (ZRR, ZFU).
 
@@ -1194,7 +1120,6 @@ Cet accueil de stages suscite un intérêt pour le territoire (cf. supra) et fai
 [^101]: 101 Cf. annexe n° 4. 102 Cnam, rapport Charges et produits de 2025, page 219. 103 Sébastien Rivière, Le dispositif d’aide à l’emploi d’assistants médicaux, Cnam, Points de repère n° 55-213, août 2024. 104 Internes de médecine générale dans la quatrième année de leur formation.
 
 <!-- p. 57 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1214,7 +1139,6 @@ Outre les subventions d’investissement, le soutien des collectivités territor
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, comme l’ont indiqué les représentants du Collège de la médecine générale à la Cour, le départ à la retraite ou pour une autre installation d’un médecin associé d’une MSP, dans une zone sous-dense, peut avoir pour effet de provoquer ensuite le départ ultérieur du seul médecin associé restant car il doit faire face à un niveau de charges trop élevé qui n’est plus mutualisé avec un confrère. Un soutien financier du médecin devenu isolé, en attendant l’arrivée d’un nouveau confrère serait nécessaire dans cette situation. Ce type d’intervention ne peut procéder de mesures paramétrées au niveau national et repose sur une concertation entre les autorités publiques locales et les professionnels concernés.
 
@@ -1227,7 +1151,6 @@ Ces médecins sont en moyenne plus âgés et plus mobiles après cinq années d�
 [^111]: 111 Guillaume Chevrillard, Véronique Lucas-Gabrielli, Julien Mousquès, Les médecins généralistes libéraux diplômés à l’étranger contribuent à renforcer l’offre de soins dans les zones sous-dotées, Irdes, Questions d’économie de la santé n° 282, , Octobre 2023. 112 Les effectifs étudiés portent sur une période de 2007 à 2017, soit 58 372 médecins en 2007, dont 845 nés et diplômés à l’étranger, et 53 711 médecins en 2017, dont 1 808 nés et diplômés à l’étranger. Sur cette période, les primo-inscrits sont au nombre de 5 457, dont 856 nés et diplômés à l’étranger. 113 Source : Cnam, 2023.
 
 <!-- p. 59 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1245,7 +1168,6 @@ Le départ de médecins des zones rurales, après quatre années d’exercice da
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En tout état de cause, l’implantation durable en zone rurale ou en périphérie des zones urbaines sous-dotées pourrait être intégrée dans la stratégie publique d’accueil des médecins titulaires de diplômes délivrés en dehors de l’Union européenne.
 
@@ -1264,16 +1186,13 @@ La Cour s’est donc attachée à analyser les liens pouvant exister entre l’a
 [^115]: 115 De 20h00 à 8h00. 116 Tous de statut libéral, y compris ceux exerçant dans des établissements hospitaliers publics. 117 Damien Contandriopoulos, Mélanie Perroux, Fee increases and target income hypothesis: data from Quebec on physicians compensation and services volumes », Healthcare Policy, 9 (2), novembre 2013, https://www.longwoods.com/content/23613/citation.
 
 <!-- p. 61 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
 61
 
-###### Tableau n° 10 : activité des médecins généralistes ayant conclu un Caim en 2023 (revenus des activités de soins remboursées)
-
 <!-- tableau id=p061-t149 pages=61 -->
-Tableau n° 10 : activité des médecins généralistes ayant conclu un Caim en 2023 (revenus des activités de soins remboursées)
+- **Titre** : Tableau n° 10 : activité des médecins généralistes ayant conclu un Caim en 2023 (revenus des activités de soins remboursées)
 
 |  | 1er quartile* | Médiane | Moyenne | 3e quartile** |
 | --- | --- | --- | --- | --- |
@@ -1287,10 +1206,8 @@ Tableau n° 10 : activité des médecins généralistes ayant conclu un Caim en 
 *Lecture du premier quartile : 25 % des médecins bénéficiant d’un Caim avaient des revenus issus des activités de soins inférieurs à 55 005 €. **Lecture du troisième quartile : 75 % des médecins bénéficiant d’un Caim avaient des revenus issus des seules activités de soins inférieurs à 131 322 €. Source : Cour des comptes, à partir des données système national des données de santé
 <!-- /tableau -->
 
-###### Tableau n° 11 : activité des médecins généralistes ayant conclu un Coscom en 2023 (revenus des activités de soins remboursées)
-
 <!-- tableau id=p061-t376 pages=61 -->
-Tableau n° 11 : activité des médecins généralistes ayant conclu un Coscom en 2023 (revenus des activités de soins remboursées)
+- **Titre** : Tableau n° 11 : activité des médecins généralistes ayant conclu un Coscom en 2023 (revenus des activités de soins remboursées)
 
 |  | 1er quartile | Médiane | Moyenne | 3e quartile |
 | --- | --- | --- | --- | --- |
@@ -1300,9 +1217,9 @@ Tableau n° 11 : activité des médecins généralistes ayant conclu un Coscom e
 | Revenus des activités de soins (€) | 101 158 | 132 583 | 143 536 | 173 959 |
 | Revenus incluant l’aide (€) | 106 631 | 137 658 | 148 637 | 178 782 |
 | Part de l’aide dans le revenu d’activité (%) | 4,9 % | 3,7 % | 3,4 % | 2,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données système national des données de santé
+- **Source** : Cour des comptes, à partir des données système national des données de santé
+<!-- /tableau -->
 
 Les activités de soins des médecins bénéficiaires des contrats de coordination et de stabilisation des médecins (Coscom, tableau n° 11 supra) sont plus élevées que celles de leurs confrères récemment installés, en 2022 ou en 2023, et bénéficiaires à ce titre d’un contrat d’aide à l’installation de médecin (Caim, tableau n° 10 supra). Ce constat est logique car les médecins qui souscrivent un Coscom sont installés parfois de longue date.
 
@@ -1312,7 +1229,6 @@ Les revenus des médecins sont hétérogènes entre spécialités mais aussi au 
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour mieux apprécier l’effet des aides accordées, l’activité des médecins qui en bénéficient a été comparée120 à celles des médecins n’en percevant pas mais présentant des caractéristiques d’activité similaires : nombre d’actes et de consultations, âge du médecin, APL des médecins de moins de 65 ans dans la commune d’exercice, part de la population de plus de 65 ans dans la commune d’exercice, classification Insee de la commune.
 
@@ -1331,7 +1247,6 @@ La Cnam estime pour sa part à 33 M€ le coût de la majoration de 10 % du forf
 [^120]: 120 Méthode dite « d’optimal matching ». 121 En cabinet principal et en activité libérale intégrale. 122 Avec un intervalle de confiance (IC) à 95 %, soit de 360 à 504 patients supplémentaires. 123 Avec un IC à 95 %, soit de 770 à 1 049 consultations supplémentaires. 124 IC à 95 % : de 77 à 152. 125 IC à 95 % : de - 2 à 142. 126 Cnam, courriel du 10 septembre 2025. 127 Ibid. Ce chiffre est légèrement différent (36,1 M€) des données individualisées reçues de la Cnam sur l’année 2023 et traitées par la Cour (cf. 1ère partie), des différences pouvant intervenir selon la méthode de décompte : date d’engagement ou date de paiement.
 
 <!-- p. 63 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1355,7 +1270,6 @@ L’efficacité de la stratégie d’aides à l’installation des médecins lib
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Intégrer les besoins de santé prioritaires et prendre en compte des indicateurs complémentaires
 
@@ -1372,7 +1286,6 @@ Source : Katsiaryna Kananovich, Charlotte de Fontgalland, Frédérique Ménoret,
 [^131]: 131 Katsiaryna Kananovich, Charlotte de Fontgalland, Frédérique Ménoret, Jean-Marc Macé, Disparités spatiales d’accès aux soins de médecine générale : une étude longitudinale des territoires vécus de médecine générale en région Centre-Val de Loire entre 2013 et 2022, document de travail.
 
 <!-- p. 65 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1400,7 +1313,6 @@ L’observation de la proportion des passages en CCMU 1 peut être associée au 
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 5 : taux de recours aux services d’urgences cotés « CCMU 1 »
 
@@ -1415,7 +1327,6 @@ Ce constat engage aussi à réorganiser l’accès aux soins de premier recours 
 [^136]: 136 Un constat similaire a été établi pour le département des Ardennes, dans le rapport public thématique de la Cour des comptes sur L’organisation territoriale des soins de premier recours, mai 2024, page 43.
 
 <!-- p. 67 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1437,7 +1348,6 @@ Classique dans le secteur hospitalier depuis 20 ans, le « taux de fuite » des 
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 6 : taux de fuite pour des consultations et actes libéraux, par département, en région Centre-Val de Loire, en 2024
 
@@ -1450,7 +1360,6 @@ Cette étude, présentée à la communauté médicale de la région Centre-Val d
 [^138]: 138 Article R. 6123-93-2 du code de la santé publique (décret n°2022-689 du 26 avril 2022).
 
 <!-- p. 69 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1468,7 +1377,6 @@ Un rapport remis en juin 2024141 souligne la possibilité d’objectiver statist
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 (CPTS), ainsi qu’en effectif de professionnels manquant. Au-delà de l’imagerie médicale précitée, les spécialités les plus concernées par les manques sont la pédiatrie, avec une équivalence à l’activité de 28 spécialistes, la pathologie cardio-vasculaire (21), la gynécologie (20)143, la dermatologie (17), la gastro-entérologie et hépatologie (16). Cette approche leur a permis également d’estimer les besoins de formation des internes.
 
@@ -1483,7 +1391,6 @@ Chaque maille géographique comporte ses mérites et ses limites, selon les usag
 [^143]: 143 En dépit de son grand intérêt, la limite de cette approche est qu’elle ne prend pas en compte les différentes manières d’accès aux soins et au suivi gynécologiques : sages-femmes, secteur hospitalier (cf. infra). 144 Philippe Mouiller et Patricia Schillinger, Les initiatives des territoires en matière d’accès aux soins, rapport d’information n°63 fait au nom de la délégation aux collectivités territoriales et à la décentralisation, relatif au 14 octobre 2021, page 24. 145 Intersyndicale nationale des Internes, Contribution, Accès aux soins : une réponse pour les territoires par les territoires, janvier 2025.
 
 <!-- p. 71 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1507,7 +1414,6 @@ L’Irdes a réalisé une étude sur l’accessibilité des soins de santé147 t
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Sur ce socle de données, une typologie territoriale a été construite, permettant de distinguer sept classes communales d’accès aux soins primaires.
 
@@ -1518,7 +1424,6 @@ Source : Irdes
 [^148]: 148 La carte à l’échelle globale (territoire hexagonal et ultra-marin) figure en page 14 de la même publication mais la finesse d’analyse rend sa lecture malaisée.
 
 <!-- p. 73 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1534,14 +1439,12 @@ Une étude a été publiée sur les dynamiques territoriales observées depuis l
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 8 : dynamique d’évolution de l’accès au suivi gynécologique en région Centre-Val de Loire, en quatre classes d’accessibilité des professionnels qui y contribuent
 
 Source : Thomas Karnycheff, Véronique Lucas-Gabrielli, Julien Mousquès Guillaume Chevillard, Soins de suivi gynécologique : quelles dynamiques territoriales depuis l’élargissement des compétences des sage-femmes ? revue francophone sur la santé et les territoires, 23 février 2025, page 11
 
 <!-- p. 75 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1563,7 +1466,6 @@ La mise en cohérence des diverses aides financières à l’installation des m�
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des initiatives reposant sur le volontariat de médecins se sont déployées dans certains territoires, comme au sein de l’association « médecins solidaires », avec l’appui d’élus locaux et des ARS.
 
@@ -1576,7 +1478,6 @@ La continuité de fonctionnement et la coordination entre les médecins volontai
 [^155]: 155 L’accessibilité potentielle localisée (APL) ne concerne aujourd’hui que les médecins généralistes et non toutes les autres spécialités, dont l’exercice s’inscrit dans des aires territoriales différentes. 156 Médecins solidaires, rapport d’activité 2024, page 6. Site internet : https://medecins-solidaires.fr/qui-sommes-nous/lassociation/#single/0. Postcast du journal Le Monde du 23 août 2025, https://podcasts.lemonde.fr/le-monde-festival-international-de-journalisme-les-rencontre/202508230400-pourquoi-la-france-fait-face-aux-deserts-medicaux. 157 L’association a une équipe nationale de 14 salariés, soit une dépense de 800 000 € et elle a indiqué à la Cour que, dans l’attente de l’atteinte de la taille critique de 21 centres permettant un fonctionnement sans subventions, une contribution de 160 000 € est demandée aux communes accueillant un centre de santé, soit 1/5ème de la dépense de fonctionnement au plan national.
 
 <!-- p. 77 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1594,7 +1495,6 @@ Compte-tenu des exigences de conformité avec les priorités géographiques déf
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour la définition des priorités géographiques, le 1° de l’article L. 1434-4 du CSP auquel renvoie le CGCT est ainsi rédigé : « 1° Les zones caractérisées par une offre de soins insuffisante ou par des difficultés dans l’accès aux soins, pour les professions de santé et pour les spécialités ou groupes de spécialités médicales pour lesquels des dispositifs d’aide sont prévus en application du 4° du I de l’article L. 162-14-1 du code de la sécurité sociale »158.
 
@@ -1613,7 +1513,6 @@ L’important est alors de pouvoir organiser un diagnostic partagé pour des ini
 [^158]: 158 Les zones sanitaires sont définies par un arrêté du directeur -général de l’ARS. 159 Sophie Augros, Evaluation des aides à l’installation des jeunes médecins, délégation nationale à l’offre de soins, septembre 2019. 160 TA de Strasbourg, 12 février 2021, Préfet du Haut-Rhin, n° 2001541, conclusions de la rapporteure publique : « Nous n’avons trouvé sur ce point aucun précédent jurisprudentiel, circonstance qui nous paraît pouvoir s’expliquer par le fait qu’on peine à identifier des requérants ayant un intérêt à contester la mise en œuvre d’une telle aide, laquelle répond a priori à un besoin essentiel de la population locale ». 161 Marie Bonal, Cindy Padilla, Guillaume Chevillard, Véronique Lucas-Gabrielli, Une approche multiprofessionnelle de l’accessibilité aux soins de premier recours : des configurations territoriales très diverses, Irdes, document de travail n° 93, mars 2025. 162 Catherine Mangeney, Où s’installent les médecins libéraux en Île-de-France ? Observatoire régional de santé Île-de-France, Focus santé en Île-de-France, 2024.
 
 <!-- p. 79 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1633,7 +1532,6 @@ Le niveau départemental est nettement mis en avant par la proposition de loi «
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un exemple peut être tiré du secours aux personnes, pour lequel le schéma départemental
 
@@ -1660,7 +1558,6 @@ donne compétence pour « promouvoir le développement économique, social, sani
 [^168]: 168 Loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale.
 
 <!-- p. 81 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1680,7 +1577,6 @@ La cohérence des options entre collectivités territoriales est d’autant plus
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La connaissance du territoire par les membres de ce comité de concertation conditionne sa qualité de fonctionnement. Certaines séances de travail pourraient avec profit inviter le doyen de la Faculté de médecine et les coordonnateurs de spécialité, notamment de médecine générale, pour la promotion des stages en zones sous-dense et le soutien des maîtres de stage. Tel pourrait également être le cas du rectorat, pour aborder les enjeux partagés d’attractivité des métiers de la santé et de l’autonomie, dans le cadre de l’enseignement secondaire.
 
@@ -1697,7 +1593,6 @@ Source : Documents transmis par « Présence médicale 64 » et https://www.pres
 [^173]: 173 Dans sa contribution du 6 juin 2025, l’Association des maires de France pose « le constat de l’efficacité limitée des mesures d’incitation qui accroissent la concurrence entre les communes ». Source : Association des Maires de France (département action sociale, éducative, sportive et culturelle), Contribution : Accès aux soins, – N/Réf : SR/NJ – Note n° 56 ter, 29 avril 2025. page 4. 174 https://www.presencemedicale64.fr/
 
 <!-- p. 83 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 REPENSER LE CADRE D’ATTRIBUTION DES AIDES FINANCIÈRES POUR UNE MEILLEURE EFFICACITÉ
 
@@ -1727,7 +1622,6 @@ Il conviendrait également d’intégrer les contributions possibles des centres
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans le cadre concerté du SDIC, il serait alors possible de lancer des appels à manifestation d’intérêts (AMI) en direction des médecins susceptibles de vouloir venir s’installer. Ceux-ci pourraient être d’autant plus intéressés que les principaux paramètres de nature à orienter leurs choix seraient pris en considération. Cette méthode simplifierait la connaissance, par les médecins, des aides dont ils peuvent bénéficier et permettrait de mieux coordonner les soutiens apportés par l’État, par les collectivités territoriales et par l’assurance maladie.
 
@@ -1742,7 +1636,6 @@ La Cour formule les recommandations suivantes :
 \8. concevoir, d’ici à la fin de 2026, une aide financière pour réduire le coût du temps de formation obligatoire au bénéfice des médecins souhaitant revenir à la pratique de la médecine générale, après avoir arrêté cette activité pendant plus de trois ans, sous condition d’installation en zone sous-dense (ministre de la santé, des familles, de l'autonomie et des personnes handicapées, caisse nationale d’assurance maladie).
 
 <!-- p. 85 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations
 
@@ -1750,12 +1643,10 @@ ACI ................... Accord conventionnel interprofessionnel ACI-MSP.........
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CSTM ............... Contrat de solidarité territoriale médecins (aide démographique de la Cnam – convention de 2016) ; DCGDR ............ Direction de la coordination de la gestion du risque DGS .................. Direction générale de la santé DGOS ............... Direction générale de l’offre de soins DGCS ............... Direction générale de la cohésion sociale DGFiP .............. Direction générale des finances publiques DLF .................. Direction de la législation fiscale Drees ................ Direction de la recherche, des études, de l’évaluation et des statistiques Dreets ............... Directions régionales de l’économie, de l’emploi, du travail et des solidarités EHESP.............. École des hautes études en santé publique ESP ................... Équipe de soins primaires ETP ................... Équivalent temps plein Feder ................. Fonds européen de développement régional FMF .................. Fédération des médecins de France FMT ................. Forfait médecin traitant HAS .................. Haute Autorité de santé Insee ................. Institut national de la statistique et des études économiques Inserm ............... Institut national de la santé et de la recherche médicale INPES ............... Institut national de prévention et d’éducation pour la santé (absorbé par SPF) Irdes .................. Institut de recherche et documentation en économie de la santé ISNI .................. Intersyndicale nationale des Internes MEP ................. Médecin en exercice particulier MG France ....... Syndicat des médecins généralistes MSP (structure)  Maison de santé pluriprofessionnelle MSP (ministère)  . Ministère de la Santé et de la Prévention MT .................... Médecin traitant PDSA ............... Permanence des soins ambulatoires PRS ................... Projet régional de santé PRSE ................ Plan régional santé environnement QPV .................. Quartiers prioritaires de la politique de la ville : zonage fiscal – impôts locaux uniquement (y compris pour professionnels de santé) SNDS ............... Système national des données de santé Samu ................. Service d’aide médicale urgente Sisa ................... Société interprofessionnelle de soins ambulatoires Smur ................. Service mobile d’urgence et de réanimation Sniiram ............. Système national d’information inter-régimes de l’assurance maladie SPF ................... Santé publique France (Agence nationale de santé publique) TVS .................. Territoire de vie-santé. Maille infra-départementale utilisée pour mesurer l’accessibilité aux soins de premier recours (médecins généralistes, pharmacies, etc.) UNCAM ........... Union nationale des caisses d’assurance maladie URPS ................ Union régionale des professionnels de santé Urssaf ............... Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales
 
 <!-- p. 87 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -1766,7 +1657,6 @@ Zac .................... Zone d’action complémentaire – zones fragiles éli
 (exonération BNC et impôts locaux y compris pour médecins) dans certains quartiers pour renforcer l’emploi et l’activité économique.
 
 <!-- p. 89 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -1776,7 +1666,6 @@ en économie de la santé ......................................................
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : les aides de l’État pour l’installation des médecins, hors contrat d’engagement de service public (CESP)
 
@@ -1806,7 +1695,6 @@ Ce contrat était réservé aux médecins généralistes, dès lors qu’ils sou
 
 <!-- p. 91 -->
 <!-- entete-page: ANNEXES 91 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - Les autres contrats
 
@@ -1832,7 +1720,6 @@ Le médecin doit exercer en secteur 1 ou en secteur à dépassements maîtrisés
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans une logique qui rappelle celle qui prévalait pour le PTMG, ce contrat donne droit à une garantie de versement de complément de rémunération, reliée à un montant minimal d’honoraires perçus pour y accéder, et ce, uniquement la 1ère année, dans une logique d’aide initiale au démarrage de l’activité. S’y ajoutent des garanties de versement en cas d’arrêt maladie, à partir du 8e jour d’arrêt, comparables à celles qui prévalaient avec le PTMA.
 
@@ -1858,21 +1745,18 @@ Cette mesure « s’applique sur les montants de cotisations sociales restant au
 
 <!-- p. 93 -->
 <!-- entete-page: ANNEXES 93 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il est à noter que la mission d’évaluation et de contrôle des lois de financement de la sécurité sociale de l’Assemblée nationale, dans son analyse de ces aides180, indique que, d’une part, seuls 349 praticiens ont bénéficié de cette prise en charge et, d’autre part, que le montant des dépenses sur cinq ans (2020 à 2024) s’est élevé à 4,2 M€ (ce qui est cohérent avec l’estimation de 0,6 à 0,8 M€ par an indiquée supra).
 
-###### Tableau n° 12 : dépenses de l’État pour les aides à l’installation en 2023
-
 <!-- tableau id=p093-t217 pages=93 -->
-Tableau n° 12 : dépenses de l’État pour les aides à l’installation en 2023
+- **Titre** : Tableau n° 12 : dépenses de l’État pour les aides à l’installation en 2023
 
 | Coûts en 2013 | PTMG reliquat | CDE | Exonérations de charges sociales (article 51) | Dispositif « 400 médecins » | Total |
 | --- | --- | --- | --- | --- | --- |
 | Coût (M€) | 0,5 | 2,7 | 0,8 | 2,8 | 6,8 |
-<!-- /tableau -->
 
-Sources : Cour des comptes, d’après les rapports d’activité du FIR (pour le PTMG, le CDE et les dispositif 400 médecins) et de la caisse autonome de retraite des médecins de France (CARMF) pour les exonérations de charges sociales de l’article 51
+- **Source** : Cour des comptes, d’après les rapports d’activité du FIR (pour le PTMG, le CDE et les dispositif 400 médecins) et de la caisse autonome de retraite des médecins de France (CARMF) pour les exonérations de charges sociales de l’article 51
+<!-- /tableau -->
 
 Hors dispositif « 400 médecins » que ce rapport n’examine pas, les dépenses de l’État sur le FIR, s’élèvent à 4 M€, montant sans commune mesure avec celles des contrats démographiques de la Cnam (plus de 53 M€).
 
@@ -1882,7 +1766,6 @@ Les quelques aides supplémentaires que peuvent accorder les ARS, en mobilisant 
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 2 : les aides fiscales dont peuvent bénéficier les médecins dans les zones sanitaires et non sanitaires
 
@@ -1910,7 +1793,6 @@ Au total, l’ensemble des aides fiscales retenues dans cette enquête atteint 1
 
 <!-- p. 95 -->
 <!-- entete-page: ANNEXES 95 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Hors fiscalité locale, ces exonérations (soit 113,5 M€) sur les revenus PFDSA ou sur le bénéfice non commercial soumis à l’impôt sur le revenu (BNC-IR) ont bénéficié à 14 400 médecins (avec de possibles cumuls et doubles comptes dans le cas des médecins aidés par l’exonération des revenus perçus au titre de la permanence des soins ambulatoire, PDSA).
 
@@ -1944,7 +1826,6 @@ Ce dispositif est donc centré sur les services rendus par les médecins en Zip 
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En 2023, selon les données de la direction de la législation fiscale (DLF), 8 955 médecins (essentiellement des généralistes) ont bénéficié de cette aide fiscale, d’un montant total estimé à 31,2 M€, ce qui correspond à une aide moyenne par médecin de 3 487 €.
 
@@ -1972,7 +1853,6 @@ La proportion de médecins émargeant à ce dispositif en regard de l’ensemble
 
 <!-- p. 97 -->
 <!-- entete-page: ANNEXES 97 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le recours des médecins aux exonérations et baisses d’impôts en ZFU-TE est assez nettement en baisse, par rapport à l’année 2019. Les aides fiscales au bénéfice des médecins étaient alors de 43,2 M€ pour 3 351 médecins. Cette baisse de 25,7 % des montants de réductions d’impôts en 2023 par rapport à 2019 se partage de manière à peu près égale entre la diminution du nombre de médecins et celle de la réduction d’impôt moyenne.
 
@@ -2000,7 +1880,6 @@ En 2024, les zones de revitalisation rurales (ZRR) ont été remplacées par les
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Durant deux ans de période transitoire pour le passage en FRR, le zonage étendu demeurera. Le nombre de communes éligibles à la défiscalisation va même augmenter de plus de 10 % pendant cette période. En effet, le nouveau zonage FRR supprime environ 2 150 communes qui sortent du dispositif mais en intègre 2 165 autres, ce qui ne réduit pas son amplitude territoriale. En outre, le fait de maintenir jusqu’en 2027 en territoire ZRR (ou « ZRR maintenue »), les 2 159 communes a priori supprimées du dispositif augmente le nombre de communes bénéficiant d’un dispositif fiscal, qui aurait dû être limité à celles qui en ont le plus besoin. Ainsi, entre 2025 et 2027, presque 19 900 communes vont bénéficier des réductions d’impôts ZFRR.
 
@@ -2024,7 +1903,6 @@ Globalement, l’augmentation de cette dépense fiscale de 2019 à 2023 (17 %) r
 
 <!-- p. 99 -->
 <!-- entete-page: ANNEXES 99 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - L’exonération totale au titre du zonage BER
 
@@ -2056,7 +1934,6 @@ Dans leur principe, les exonérations de bénéfice non commercial et les réduc
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutefois, lorsque les activités du praticien ne sont pas sédentaires (par exemple, dans le cas d’un médecin ayant un cabinet en zone d’exonération au sein duquel il n’exerce pas à titre principal son activité, car pratiquant des visites à domicile), des dispositions spécifiques permettent de considérer que l’activité est exercée dans cette zone d’exonération, même dans le cas où les patients sont hors zone. Chaque dispositif répond à des conditions particulières, comme l’emploi d’un salarié en zone, ou la réalisation d’un pourcentage de chiffres d’affaires dans la zone.
 
@@ -2082,7 +1959,6 @@ Les exonérations dans les ZRR, les ZFU-TE les ZAFR et les BER, sont ouvertes à
 
 <!-- p. 101 -->
 <!-- entete-page: ANNEXES 101 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Selon l’analyse par la direction de la législation fiscale de la norme constitutionnelle, la jurisprudence administrative précitée étant méconnue, les exonérations sont ouvertes aux médecins qu’ils soient conventionnés ou non, et les bases exonérées (et par suite les réductions d’impôts) comprennent l’ensemble des honoraires facturés pour des consultations réalisées dans la zone, y compris, le cas échéant, avec dépassement d’honoraires (qu’ils soient ou non des dépassements contenus dans la logique des contrats Optam).
 
@@ -2102,7 +1978,6 @@ La réforme du zonage ZRR vers le zonage FRR s’accompagne de mesures nouvelles
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le code général des impôts (article 44 quindecies A, chap. XI) dispose : « le contribuable qui cesse volontairement son activité en zone France ruralités revitalisation en la délocalisant dans un autre lieu moins de cinq ans après avoir bénéficié pour la dernière fois de l’exonération, est tenu de verser les sommes qu’il n’a pas acquittées en application des exonérations qui lui ont été consenties. Le bénéfice des exonérations est remis en cause au titre de l’année au cours de laquelle le contribuable cesse volontairement son activité dans une zone France ruralités revitalisation ».
 
@@ -2126,7 +2001,6 @@ En 2024, on comptait 162 ZFU, situées dans 158 communes. Selon les données de 
 
 <!-- p. 103 -->
 <!-- entete-page: ANNEXES 103 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le champ des QPV est beaucoup plus étendu : les 1 362 QPV sont situés dans près de 800 communes. Les données de l’Insee, à partir du recensement 2020, indiquent que la population vivant dans ces quartiers s’établit à 5,3 millions d’habitants en population municipale et à 5,4 millions en population totale191.
 
@@ -2136,10 +2010,8 @@ Il convient de noter que l’exonération proposée pour les QPV par le PLF prod
 
 Le bilan coût-avantage de ces mesures est en outre peu concluant. En témoignent les conclusions du rapport inter-inspections de juillet 2020192 consacré aux dispositifs zonés de soutien du développement économique et de l’emploi dans les territoires. Il indique notamment, dès le début de sa synthèse, que « les exonérations fiscales et sociales n’ont pas démontré leur efficacité en matière de création d’entreprises et d’emploi, en particulier en ZRR ». Plus précisément, il rappelle que « la mission a constaté la forte attractivité des exonérations pour les activités libérales, facilement relocalisables et peu créatrices d’emploi ». La mission indiquait, d’une part : « les évaluations quantitatives concluent à un effet au mieux limité des QPV et ZFU » ; d’autre part : « l’analyse quantitative n’a pas permis de mesurer d’impact économique significatif du classement en ZRR. »
 
-###### Tableau n° 13 : nombre de bénéficiaires et dépense fiscale par zonage (toutes entreprises et part des médecins) en 2023
-
 <!-- tableau id=p103-t490 pages=103 -->
-Tableau n° 13 : nombre de bénéficiaires et dépense fiscale par zonage (toutes entreprises et part des médecins) en 2023
+- **Titre** : Tableau n° 13 : nombre de bénéficiaires et dépense fiscale par zonage (toutes entreprises et part des médecins) en 2023
 
 |  | Nombre toutes entreprises | Nombre médecins | Pourcentage médecins / entreprises totales | Dépenses fiscales toutes entreprises (en M€) | Dépenses fiscales médecins (en M€) | Pourcentage médecins / entreprises totales |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2151,15 +2023,14 @@ Tableau n° 13 : nombre de bénéficiaires et dépense fiscale par zonage (toute
 | Total | 77 025 | 14 401 | 18,5 % | 573 | 113,5 | 19,8 % |
 | Sous total hors PDSA | 68 025 | 5 446 | 7,9 % | 541 | 82,3 | 15,2% |
 | Sous total ZRR et ZFU-TE | 56 750 | 5 068 | 8,9 % | 470 | 76 | 16,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la DLF
+- **Source** : Cour des comptes, d’après les données de la DLF
+<!-- /tableau -->
 
 [^191]: 191 La population totale d’une commune est égale à la somme de la population municipale et de la population comptée à part de la commune (par exemple, des étudiants installés dans la commune alors qu’ils viennent d’une autre localité). 192 IGF, CGEDD, IGA, Igas.
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 3 : cahier territorial - Les aides à l’installation versées aux médecins libéraux dans la région Centre-Val de Loire
 
@@ -2179,7 +2050,6 @@ La carte de France présentant la densité de médecins généralistes en activi
 
 <!-- p. 105 -->
 <!-- entete-page: ANNEXES 105 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 9 : densité départementale des médecins généralistes en activité au 1er janvier 2025 (pour 100 000 habitants)
 
@@ -2189,7 +2059,6 @@ La carte établie par le Cnom sur l’évolution départementale de 2010 à 2025
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 10 : variation de la densité de médecins généralistes de 2010 à 2025 (%)
 
@@ -2203,7 +2072,6 @@ La carte nationale ci-dessous montre l’enjeu, concentré sur la région Centre
 
 <!-- p. 107 -->
 <!-- entete-page: ANNEXES 107 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 11 : âge moyen des médecins en activité par département au 1er janvier 2025
 
@@ -2219,7 +2087,6 @@ Cette situation démographique préoccupante se traduit dans une pyramide des â
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 9 : structure par sexe et âge de l’effectif des médecins généralistes actifs réguliers libéraux en France au 1er janvier 2025
 
@@ -2227,7 +2094,6 @@ Source : Cnom
 
 <!-- p. 109 -->
 <!-- entete-page: ANNEXES 109 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 10 : structure par sexe et par âge de l’effectif des médecins généralistes actifs réguliers libéraux, en Centre-Val de Loire, au 1er janvier 2025
 
@@ -2241,7 +2107,6 @@ Les modalités actuelles de calcul de l’accessibilité potentielle localisée 
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Les faits marquants résultant de la situation de la région Centre-Val de Loire, des analyses et des initiatives des parties prenantes
 
@@ -2275,7 +2140,6 @@ Loire ;
 
 <!-- p. 111 -->
 <!-- entete-page: ANNEXES 111 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### L’importance d’une meilleure connaissance de l’exercice effectif de la médecine de premier recours par les médecins généralistes
 
@@ -2297,12 +2161,9 @@ Sur ce fondement, les auteurs recalculent une densité médicale « effective »
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 14 : densité médicale effective par département en 2022
 
 <!-- tableau id=p112-t138 pages=112 -->
-Tableau n° 14 : densité médicale effective par département en 2022
+- **Titre** : Tableau n° 14 : densité médicale effective par département en 2022
 
 | Départements | Population totale (2020) | Médecins généralistes (SNIRAM) | Densités brutes pour 10 000 habitants | Médecins généralistes (après filtrage) | Force active des médecins généralistes retenus | Densités effectives pour 10 000 habitants |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2313,9 +2174,9 @@ Tableau n° 14 : densité médicale effective par département en 2022
 | Loir-et-Cher | 329 339 | 213 | 6,47 | 191 | 195 | 5,8 |
 | Loiret | 682 241 | 406 | 5,95 | 351 | 362 | 5,14 |
 | Centre-Val de Loire | 2 574 712 | 1 731 | 6,72 | 1 531 | 1 577 | 5,95 |
-<!-- /tableau -->
 
-Source : Katerina Kononovich, Charlotte de Fontgalland, Frédérique Ménoret, Jean-Marc Macé, « Identification du médecin spécialiste en médecine générale parmi les omnipraticiens du SNIIRAM », Journal de Gestion et d’Economie de la Santé, 2025, vol. 43, n° 1, 3-22
+- **Source** : Katerina Kononovich, Charlotte de Fontgalland, Frédérique Ménoret, Jean-Marc Macé, « Identification du médecin spécialiste en médecine générale parmi les omnipraticiens du SNIIRAM », Journal de Gestion et d’Economie de la Santé, 2025, vol. 43, n° 1, 3-22
+<!-- /tableau -->
 
 Une investigation de cette nature mériterait d’être déployée sur l’ensemble du pays. Elle présente un grand intérêt opérationnel pour la conception de politiques publiques assises sur des calculs d’effectif de praticiens mobilisables pour répondre aux besoins de la population. Les travaux du Cnom et cet article montrent aussi l’importance d’une approche pragmatique en proximité, avec une connaissance fine des praticiens, de leur pratique et de la configuration du territoire. À défaut de cette approche, les zonages qualifiés de prioritaires dans les Zip ou complémentaires dans les Zac encourent le risque élevé d’être décalés de la réalité. Cela explique les fortes critiques de la part des communautés médicales et des élus des différents niveaux de collectivité dans la région Centre-Val de Loire, sur la représentativité des ZIP ou sur les « zones rouges » définies dans le « pacte pour les déserts médicaux ».
 
@@ -2327,7 +2188,6 @@ Les zonages fiscaux procèdent d’une définition nationale tandis que les zona
 
 <!-- p. 113 -->
 <!-- entete-page: ANNEXES 113 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Depuis 2022, la totalité des départements du Cher, de l’Eure-et-Loir, de l’Indre, du Loir-et-Cher et du Loiret sont en zone prioritaire, Zip ou Zac205. L’ARS avait anticipé la dégradation des indicateurs dans ces départements et avait établi, dès décembre 2020, une batterie d’aides financières similaires à celles de la Cnam, dans des « Zac régionales » (ZACR), assumée par le fonds d’intervention régional (FIR). L’ARS indique aussi que, désormais, seules les villes importantes des cinq départements susvisés sont en Zac, et que le dimensionnement financier du FIR ne lui permet plus de poursuivre ses ZACR.
 
@@ -2343,7 +2203,6 @@ Source : Cour des comptes, d’après les données de la Drees et de l’ANCTA m
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Les revenus professionnels contrastés des médecins libéraux et le montant des aides directes et indirectes perçues dans les six départements
 
@@ -2357,10 +2216,8 @@ La distribution des revenus des cardiologues, en moyenne les plus élevés dans 
 
 C’est au regard des revenus professionnels constatés (ou pouvant être espérés), qu’il y a lieu d’apprécier les aides financières directes et indirectes (fiscalité) versées aux médecins.
 
-###### Tableau n° 15 : aides financières directes et indirectes (fiscalité) accordées aux médecins libéraux dans la région Centre-Val de Loire en 2023 (en €)
-
 <!-- tableau id=p114-t507 pages=114 -->
-Tableau n° 15 : aides financières directes et indirectes (fiscalité) accordées aux médecins libéraux dans la région Centre-Val de Loire en 2023 (en €)
+- **Titre** : Tableau n° 15 : aides financières directes et indirectes (fiscalité) accordées aux médecins libéraux dans la région Centre-Val de Loire en 2023 (en €)
 
 |  | Cher | Eure-et-Loir | Indre | Indre-et-Loire | Loir-et-Cher | Loiret |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2371,15 +2228,14 @@ Tableau n° 15 : aides financières directes et indirectes (fiscalité) accordé
 | Total bourses CESP | 0 | 36 000 | 0 | 159 600 | 278 400 | 0 |
 | Total aides financières | 1 166 757 | 1 410 076 | 1 040 410 | 1 516 847 | 2 466 924 | 2 905 352 |
 | Moyenne par bénéficiaire | 7 432 | 8 294 | 7 882 | 10 112 | 11 264 | 7 450 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données Cnam et DGFiP et CNG
+- **Source** : Cour des comptes, d’après les données Cnam et DGFiP et CNG
+<!-- /tableau -->
 
 [^206]: 206 Les effectifs de spécialistes par département sont trop faibles pour être significatifs, selon la Carmf.
 
 <!-- p. 115 -->
 <!-- entete-page: ANNEXES 115 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les mesures fiscales intègrent les réductions d’impôt au titre des ZRR, ZFU-TE, AFR, BER et PDSA207. Les mesures dites sanitaires correspondent aux aides démographiques de la Cnam au titre des Caim, Coscom, Cotram et CSTM208. Les bourses correspondent aux contrats d’engagement de service public (CESP) pour les étudiants en médecine.
 
@@ -2399,7 +2255,6 @@ Des exemples de concentrations fortes et paradoxales de médecins libéraux, gé
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 13 : exemple d’un effet indésirable du zonage ZRR sur le choix d’installation et la densité de médecins libéraux
 
@@ -2417,7 +2272,6 @@ Enfin, les critiques concernent les aides fiscales conçues comme des « guichet
 
 <!-- p. 117 -->
 <!-- entete-page: ANNEXES 117 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 suivis, de patients sous ALD sans médecin traitant pris en charge, de patients en situation précaire ayant besoin de la complémentaire santé solidaire (C2S), etc.
 
@@ -2443,7 +2297,6 @@ Cette préférence exprimée en direction du modèle hospitalo-universitaire dom
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette situation appelle une réflexion sur le plan national pour adapter le recrutement des étudiants et les maquettes de formation à l’objectif de favoriser des installations en milieu rural, et dans les établissements de santé périphériques auxquels ces praticiens doivent pouvoir s’adosser pour sécuriser leur pratique, donc s’installer (cf. le rapport principal). Cela appelle sans doute également des mesures volontaristes associant les ARS avec les doyens et les coordonnateurs de spécialités de la faculté de médecine.
 
@@ -2461,7 +2314,6 @@ Source : ARS Centre-Val de Loire
 
 <!-- p. 119 -->
 <!-- entete-page: ANNEXES 119 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutefois, et en dépit de ces évolutions positives, l’analyse montre qu’elles ne produisent encore que des effets limités dans le rééquilibrage : l’Indre (6 % de l’effectif d’internes de médecine générale), le Cher (8 %), le Loir-et-Cher (14 %), l’Eure-et-Loir (19 %) restent encore en retrait des proportions de l’Indre-et-Loire (28 %) et du Loiret (26 %) pour les 360 internes en 2024. La situation demeure beaucoup plus difficile pour la répartition des internes des autres spécialités (cf. supra).
 
@@ -2479,7 +2331,6 @@ D’autres aides ont été engagées par les communes sous la forme de bourses p
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette métropole a également engagé des investissements d’envergure avec la création de deux maisons de santé importantes, pouvant accueillir un grand nombre de professionnels de santé, à proximité de la gare et de l’hôpital213. Des bourses ont également été mises en place pour les étudiants en médecine, qui varient entre 6 000 et 12 000 € : un article de l’Écho Républicain souligne que, sur six étudiants retenus, « quatre d’entre eux sont originaires de la région chartraine »214.
 
@@ -2493,7 +2344,6 @@ Pour sa part, le département d’Eure-et-Loir a structuré un travail partenari
 
 <!-- p. 121 -->
 <!-- entete-page: ANNEXES 121 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans le Département du Loir-et-Cher, un plan intitulé « Le 41 en bonne santé 2022-2028 »221 a été engagé. En effet, 25 % des habitants du département ne disposent pas d’un médecin traitant, contre 11 % en moyenne nationale. Ces actions mobilisent un agent de la collectivité et trois salariés de l’agence d’attractivité à plein temps qui se déplacent aussi dans les facultés, aident à trouver des logements, des places en crèche, etc. Dans ce cadre, 80 professionnels de santé se sont installés depuis 2023 ; 2024 est la première année où le département voit s’équilibrer les départs et les arrivées de médecins. Le département a aussi mis en place des bourses, moyennant trois ans d’obligation d’exercice sur le territoire, en médical et en paramédical. Il propose des allocations pour les stagiaires et une bourse pour les internes de médecine générale, à hauteur de 12 000 € (500 € mensuels sur les deux dernières années d’études). Des subventions d’investissement de 2 000 à 20 000 € sont accordées par ailleurs pour la constitution des plateaux techniques, et un fonds a été constitué avec des banques pour pouvoir accorder des prêts d’honneur à taux zéro à hauteur de 50 000 € (étudiants, professionnels de santé nouveaux ou déjà présents). Sur le plan immobilier, 16 MSP ont été aidées en deux ans et demi. Un campus santé est en projet à Blois, pour accueillir des étudiants en médecine après une première étape pour des études paramédicales. Globalement, les dépenses engagées par le département pour l’ensemble des mesures de son plan santé 2022-2028 s’établit à 25 M€.
 
@@ -2503,7 +2353,6 @@ Pour le Loiret, un guichet unique départemental a de même été constitué sou
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Concernant le département du Cher, le plan « Cher Santé »223 déploie des mesures qui s’apparentent à celles des cinq autres départements mais qui comporte une originalité : la mise en place d’un cabinet médical itinérant en juillet 2023. Destiné aux habitants du Cher dépourvus de médecin traitant, il a été composé initialement d’un médecin généraliste salarié et d’un chauffeur-secrétaire. Dix-neuf communes ont été ainsi desservies, avec près de 2 000 consultations réalisées au prix de 10 000 kilomètres parcourus. Depuis novembre 2024, la collaboration avec une sage-femme a élargi les possibilités d’intervention en consultations gynécologiques (dépistage des cancers féminins, prévention et contraception). La coopération avec la maison départementale des personnes handicapées du Cher (MDPH) permet d’organiser des solutions médicales pour des personnes handicapées sans suivi224.
 
@@ -2513,7 +2362,6 @@ Le département du Cher expérimente avec l’ARS le programme « Ambition PACES
 
 <!-- p. 123 -->
 <!-- entete-page: ANNEXES 123 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le département d’Indre-et-Loire a mis en place des aides aux professionnels de santé, similaires à celles des autres départements de la région avec, notamment, des solutions de places en crèches et avec des assistants maternels. Le contexte de démographie médicale est différent dans ce département qui bénéficie de l’implantation ancienne d’une faculté de médecine et d’un CHU, mais avec des contrastes territoriaux importants.
 
@@ -2527,7 +2375,6 @@ La région a aussi pris l’initiative de créer un GIP-Santé en 2021 pour dév
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Les initiatives complémentaires de l’association « médecins solidaires »227, présente dans la région Centre-Val de Loire
 
@@ -2545,7 +2392,6 @@ Pour décrire la patientèle majoritaire, les représentants de l’association 
 
 <!-- p. 125 -->
 <!-- entete-page: ANNEXES 125 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les représentants de l’association ont calculé qu’à compter de la gestion de 21 centres de santé, il leur sera possible d’assumer eux-mêmes les frais de structure228. L’association s’est fixée toutefois pour règle de considérer que le centre de santé est saturé à compter du suivi de 1 250 personnes (1 100 par médecin), tout en conservant des créneaux d’urgence et pour des visites à domicile. Ils estiment aussi que le recrutement d’une infirmière de pratique avancée (IPA) pourrait permettre le suivi de 700 personnes supplémentaires mais ils constatent peu de candidatures à ce stade. Le schéma cible est de deux médecins et d’une IPA par centre de santé. Toutefois et dans les limites du dispositif, les représentants de l’association soulignent que les déserts médicaux sont parfois plus encore des « déserts médico-sociaux » : ainsi, un des centres de santé a été sollicité pour les résidents d’une structure médico-sociale accueillant 40 personnes, adultes handicapées, toutes dépourvues d’un suivi médical, mais il lui a été impossible de répondre positivement à cette attente compte-tenu de la grande difficulté des résidents pour se déplacer.
 
@@ -2557,7 +2403,6 @@ Les zonages sanitaires actuels, Zip et Zac, reposent sur une rencontre théoriqu
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 14 : accessibilité potentielle localisée des médecins et proportion des patients sous affection de longue durée, par territoire de vie-santé (TVS)
 
@@ -2569,14 +2414,11 @@ La carte de la région Centre-Val de Loire montre des défis élevés au regard 
 
 <!-- p. 127 -->
 <!-- entete-page: ANNEXES 127 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 16 : pourcentage des assurés sous ALD sans médecin traitant (MT)
 
-###### par département, le 13 juin 2025, pour les assurés sociaux du régime général de moins de 16 ans
-
 <!-- tableau id=p127-t163 pages=127 -->
-par département, le 13 juin 2025, pour les assurés sociaux du régime général de moins de 16 ans
+- **Titre** : par département, le 13 juin 2025, pour les assurés sociaux du régime général de moins de 16 ans
 
 | Départements et Région | Part des assurés sous ALD sans MT (%) |
 | --- | --- |
@@ -2587,9 +2429,9 @@ par département, le 13 juin 2025, pour les assurés sociaux du régime généra
 | Loir-et-Cher | 1,3 |
 | Loiret | 1,5 |
 | Région Centre-Val de Loire | 1,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données de la DCRGDR
+- **Source** : Cour des comptes, à partir des données de la DCRGDR
+<!-- /tableau -->
 
 Une première explication tient à un suivi de ce taux par communauté professionnelle territoriale de santé (CPTS) et par le réseau assurance maladie, qui entretient des relations étroites et régulières avec les responsables des CPTS, mobilisées à ce sujet. Dans ce contexte, la CPTS du sud-Cher (4,6 %) et de Châteauroux (3,2 %) sont les plus exposées à la recherche de solutions conjointes avec leurs CPAM.
 
@@ -2607,7 +2449,6 @@ Une première explication tient à un suivi de ce taux par communauté professio
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### L’analyse du taux de fuite des patients et l’effet d’« impasse territoriale » observé pour les patients bénéficiaires de la C2S
 
@@ -2625,7 +2466,6 @@ Ce constat corrobore celui des responsables de l’association « Médecins soli
 
 <!-- p. 129 -->
 <!-- entete-page: ANNEXES 129 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 13 : taux de fuite par tranche d’âge vers les spécialistes et les plateaux techniques selon la présence ou non de la C2S230 en 2024
 
@@ -2641,7 +2481,6 @@ Le taux de séjour pour 1 000 habitants est en effet de 0,20 en moyenne national
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Le potentiel élevé de l’approche pluriprofessionnelle de la réponse aux besoins de santé de premier recours
 
@@ -2655,7 +2494,6 @@ Sur ce socle de données, une typologie territoriale a été construite, permett
 
 <!-- p. 131 -->
 <!-- entete-page: ANNEXES 131 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 15 : représentation de la région Centre-Val de Loire avec les sept classes d’accessibilité des soins primaires
 
@@ -2663,7 +2501,6 @@ Source : Irdes, document de travail n °93, « Une approche multiprofessionnelle
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette carte confirme l’ampleur des défis pour l’accès aux soins dans cette région mais elle apporte une nuance multiprofessionnelle novatrice qui permet d’évoluer des expressions consacrées « déserts médicaux » ou « zones sous-denses en médecins » vers celle de « communes prioritaires pour l’amélioration de l’accès aux soins primaires », clarificatrice pour engager des actions concrètes.
 
@@ -2675,7 +2512,6 @@ Une étude a été publiée sur les dynamiques territoriales observées depuis l
 
 <!-- p. 133 -->
 <!-- entete-page: ANNEXES 133 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Carte n° 16 : dynamique d’évolution de l’accès au suivi gynécologique en région Centre-Val de Loire, en quatre classes d’accessibilité
 
@@ -2689,7 +2525,6 @@ suivi gynécologique : quelles dynamiques territoriales depuis l’élargissemen
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’étude indique qu’il demeure des zones de recours aux soins gynécologiques particulièrement difficiles, notamment en temps d’accès. Elle souligne aussi l’importance d’une approche fine au niveau communal, pour une compréhension de certains contrastes invisibles dans une maille géographique de taille supérieure, notamment en Île-de-France. L’étude présente également le grand intérêt d’intégrer dans son analyse l’offre de soins primaires apportée par les établissements de santé, notamment sous la forme d’actes et consultations externes (ACE), souvent ignorés dans les travaux statistiques sur les soins de première ligne. Ce point important avait fait l’objet d’une recommandation de la Cour234. L’intégration du secteur hospitalier dans ce périmètre de réflexion est encore plus pertinente si on élargit le champ de vision aux besoins de périnatalité-et d’obstétrique, et ainsi aux enjeux de permanence des soins dans un territoire sous-dense où le devenir d’une maternité peut être en jeu.
 
@@ -2699,7 +2534,6 @@ En effet, lorsque des gynécologues-obstétriciens quittent l’exercice hospita
 
 <!-- p. 135 -->
 <!-- entete-page: ANNEXES 135 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 4 : l’efficacité comparée des aides à l’installation selon une étude Irdes-EHESP en économie de la santé
 
@@ -2721,7 +2555,6 @@ Pour cette étude, réalisée avec les données du conseil national de l’Ordre
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les résultats se présentent sous la forme statistique suivante.
 
@@ -2735,7 +2568,6 @@ Les points sur les droites montrent, année par année, l’effet moyen de l’i
 
 <!-- p. 137 -->
 <!-- entete-page: ANNEXES 137 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 15 : l’effet des aides fiscales ZRR sur la densité des médecins généralistes de moins de 40 ans (2055-2022)
 
@@ -2747,7 +2579,6 @@ Les points sur les droites montrent, année par année, l’effet moyen de l’i
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 16 : effet des aides de la Cnam (Caim et Coscom), lorsqu’isolées (sans MSP), sur la densité des médecins généralistes (2005-2022)
 
@@ -2759,7 +2590,6 @@ Les points montrent, année par année, l’effet moyen de l’incitation financ
 
 <!-- p. 139 -->
 <!-- entete-page: ANNEXES 139 -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 17 : effet de l’ouverture d’une maison de santé pluriprofessionnelle (MSP) dans une commune, sans aide financière, sur la densité des médecins généralistes (2005-2022)
 
@@ -2771,7 +2601,6 @@ Les points montrent, année par année, l’effet moyen de l’incitation de l�
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Les aides à l’installation des médecins libéraux - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 18 : l’effet de l’ouverture d’une maison de santé pluriprofessionnelle dans une commune en présence d’une aide financière, sur la densité des médecins généralistes (2005-2022)
 

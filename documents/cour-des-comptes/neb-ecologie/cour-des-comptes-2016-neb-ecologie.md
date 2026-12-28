@@ -394,10 +394,8 @@ Ce programme ne comprend qu’un seul BOP.
 
 À périmètre constant, les crédits initiaux sont en baisse de -9 % en AE et de -2,4 % en CP. Cette baisse concerne plus particulièrement les programmes 174 et 181 en CP (-6,2 % en AE et -6,4 % en CP pour l’un et -5,9 % en AE et -9,8 % pour l’autre).
 
-###### Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant (2015-2016)
-
 <!-- tableau id=p020-t408 pages=20-21 -->
-Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant (2015-2016)
+- **Titre** : Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant (2015-2016)
 
 | (en M€) | Autorisations d’engagement › LFI 2016 | Autorisations d’engagement › LFI 2015 | Autorisations d’engagement › évol. périmètre courant | Autorisations d’engagement › évol. périmètre constant | Crédits de paiement › LFI 2016 | Crédits de paiement › LFI 2015 | Crédits de paiement › évol. périmètre courant | Crédits de paiement › évol. périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,10 +524,8 @@ Les gels et surgels de gestion ont contribué aux gages des ouvertures pour le f
 
 2016). Le taux de gels et surgels de gestion hors titre 2 (10,4 % en AE et 11,3 % en CP) atteint un niveau supérieur à ceux constatés en 2014 et 2015, et même à celui constaté en 2013.
 
-###### Tableau n° 2 : Taux de gels et surgels de la mission EDMD par rapport à la LFI (2013-2016)
-
 <!-- tableau id=p027-t268 pages=27 -->
-Tableau n° 2 : Taux de gels et surgels de la mission EDMD par rapport à la LFI (2013-2016)
+- **Titre** : Tableau n° 2 : Taux de gels et surgels de la mission EDMD par rapport à la LFI (2013-2016)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -537,9 +533,9 @@ Tableau n° 2 : Taux de gels et surgels de la mission EDMD par rapport à la LFI
 | › 2015 | 7,77% | 7,74% | 0,72% |
 | › 2014 | 7,70% | 7,52% | 0,86% |
 | 2013 | 9,52% | 9,17% | 0,96% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Sept programmes de la mission ont un taux effectif de gel et de surgel hors titre 2 supérieur à 8 % : 10,4 % en AE et 14 % en CP pour le programme 113 ; 8,6 % en AE et 8,8 % en CP pour le programme 174 ; 18,2 % en AE et 11,9 % en CP pour le programme 181 ; 12 % en AE et 14,6 % en CP pour le programme 203 ; 17 % en AE et 15 % pour le programme 205 ; 7,2 % en AE et 6,7 % en CP pour le programme 217.
 
@@ -573,10 +569,8 @@ Ces annulations représentent globalement un taux d’annulation de 4,2 % en AE 
 <!-- p. 29 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 29 -->
 
-###### Tableau n° 3 : Volume et taux d’annulations de gestion par programmes en 2016
-
 <!-- tableau id=p029-t217 pages=29 -->
-Tableau n° 3 :  Volume et taux d’annulations de gestion par programmes en 2016
+- **Titre** : Tableau n° 3 :  Volume et taux d’annulations de gestion par programmes en 2016
 
 |  | Annulations de gestion HT2 (en M€) › AE | Annulations de gestion HT2 (en M€) › CP | Taux d’annulation /LFI › AE | Taux d’annulation /LFI › CP | Taux d’annulation /Crédits ouverts › AE | Taux d’annulation /Crédits ouverts › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -591,9 +585,9 @@ Tableau n° 3 :  Volume et taux d’annulations de gestion par programmes en 201
 | P 345 | 0,00 | 0,00 | 0,00% | 0,00% | 0,00% | 0,00% |
 | Total | 382,85 | 361,14 | 4,17% | 3,94% | 2,93% | 3,12% |
 | Total à périmètre constant | 382,85 | 361,14 | 5,37% | 5,08% | 3,59% | 3,76% |
-<!-- /tableau -->
 
-Source : Cour des comptes. (*) hors annulations liées aux redéploiements PIA de 232,6 M€ en AE/CP.
+- **Source** : Cour des comptes. (*) hors annulations liées aux redéploiements PIA de 232,6 M€ en AE/CP.
+<!-- /tableau -->
 
 En volume, le programme 203 contribue à plus de 55 % en AE et plus de 59 % en CP aux annulations hors titre 2, mais son taux d’annulation demeure inférieur à celui d’autres programmes de la mission en crédits ouverts, en particulier les programmes 113, 181 et 205.
 
@@ -661,19 +655,17 @@ Cette ouverture réalisée en LFR ne dispose d’aucune justification opération
 <!-- p. 33 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 33 -->
 
-###### Tableau n° 4 : Crédits de paiement disponibles pour l’ESTE avant ouverture de la LFR 2016
-
 <!-- tableau id=p033-t217 pages=33 -->
-Tableau n° 4 : Crédits de paiement disponibles pour l’ESTE avant ouverture de la LFR 2016
+- **Titre** : Tableau n° 4 : Crédits de paiement disponibles pour l’ESTE avant ouverture de la LFR 2016
 
 |  | En M€ | CP |
 | --- | --- | --- |
 | CP ouverts par la LFR 2015 au profit de la CDC (A) |  | 250,00 |
 | CP consommés par la CDC en 2015 et 2016 au 31/12/2016 (B) |  | 101,48 |
 | CP disponibles à la CDC avant ouverture de la LFR 2016 (C=A-B) |  | 148,52 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 ###### 1.2.5.2 Une ouverture d’AE en LFR pour l’indemnisation de la fermeture anticipée de la centrale de Fessenheim
 
@@ -807,10 +799,8 @@ Les fonds de concours rattachés en gestion 2016 conduisent à majorer les créd
 <!-- p. 39 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 39 -->
 
-###### Graphique n° 2 : Proportion des fonds de concours rattachés en 2016 par programmes rapportée à la LFI 2016
-
 <!-- tableau id=p039-t266 pages=39 -->
-Graphique n° 2 : Proportion des fonds de concours rattachés en 2016 par programmes rapportée à la LFI 2016
+- **Titre** : Graphique n° 2 : Proportion des fonds de concours rattachés en 2016 par programmes rapportée à la LFI 2016
 
 |  |  |
 | --- | --- |
@@ -848,10 +838,8 @@ Source : Cour des comptes, d’après données Chorus.
 
 ##### 1.3.2 Une exécution inférieure de 110 M€ à la LPFP à périmètre 2016
 
-###### Tableau n° 5 : Comparaison LPFP – exécution 2016
-
 <!-- tableau id=p039-t512 pages=39 -->
-Tableau n° 5 : Comparaison LPFP – exécution 2016
+- **Titre** : Tableau n° 5 : Comparaison LPFP – exécution 2016
 
 | En CP (Md€) | Total mission |
 | --- | --- |
@@ -863,9 +851,9 @@ Tableau n° 5 : Comparaison LPFP – exécution 2016
 | Contribution de la mission au CAS pensions (e) | 0,88 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 8,46 |
 | Ecart Exécution-LPFP (III=I-II) | 0,11 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après données Chorus et direction du budget. Hors redéploiements PIA sur le programme 181.
+- **Source** : Cour des Comptes, d’après données Chorus et direction du budget. Hors redéploiements PIA sur le programme 181.
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -905,10 +893,8 @@ Avec 8,3 Md€ de dépenses, les opérateurs de l’État rattachés à la missi
 
 Pour l’exercice 2016, le montant enregistré en charges à payer automatiques s’élève à 131,81 M€ soit une augmentation de 32,4% par rapport à 2015. S’ajoutent les charges à payer complémentaires et supplémentaires de 792,12 M€, dont 675,56 M€ pour le programme 34521 et 116,65 M€ pour les autres programmes à périmètre constant (contre 969,74 M€ en 2015). La diminution de ces dernières est majoritairement imputable au programme 203 (de 734,65 M€ en 2015 à 64,13 M€ en 2016) grâce notamment au changement de traitement comptable de l’AFITF.
 
-###### Tableau n° 6 : Montant des charges à payer automatiques
-
 <!-- tableau id=p041-t366 pages=41 -->
-Tableau n° 6 :  Montant des charges à payer automatiques
+- **Titre** : Tableau n° 6 :  Montant des charges à payer automatiques
 
 | En M€ | 2015 | 2016 | Evol. 2015-2016 | % de la mission |
 | --- | --- | --- | --- | --- |
@@ -922,9 +908,9 @@ Tableau n° 6 :  Montant des charges à payer automatiques
 | P 217 | 5,27 | 4,99 | -0,28 | 3,79 % |
 | P 345 |  |  |  |  |
 | Total mission | 99,58 | 131,81 | \+32,25 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après AIFE.
+- **Source** : Cour des comptes d’après AIFE.
+<!-- /tableau -->
 
 Le programme 203 concentre près de 85 % des charges à payer automatiques de la mission, en croissance de près de 29 M€ par rapport à 2015. Le ministère attribue cette progression à des arbitrages de fin de gestion jugés peu soutenables.
 
@@ -937,10 +923,8 @@ En fin de gestion 2016, les restes à payer (RAP) atteignent 5,91 Md€ contre 5
 
 programmes de la mission, les restes à payer excèdent les crédits annuellement ouverts en LFI : les programmes 217 (176 % de la LFI), 203 (131 % de la LFI), 181 (111 %) et 174 (100 %).
 
-###### Tableau n° 7 : Montant des restes à payer 2015 et 2016 par programme
-
 <!-- tableau id=p042-t257 pages=42 -->
-Tableau n° 7 :  Montant des restes à payer 2015 et 2016 par programme
+- **Titre** : Tableau n° 7 :  Montant des restes à payer 2015 et 2016 par programme
 
 | En M€ | 2015 | 2016 | Evol. 2015-2016 | % de la mission | % de la LFI HT2 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -954,9 +938,9 @@ Tableau n° 7 :  Montant des restes à payer 2015 et 2016 par programme
 | P 217 | 931,15 | 887,47 | -43,68 | 15,02% | 175,62% |
 | P 345 |  | 0,00 | 0,00 | 0,00% | 0,00% |
 | Total mission | 5 384,14 | 5 907,39 | \+523,25 | 100,00% | 82,29% |
-<!-- /tableau -->
 
-Source : Cour des comptes, Chorus.
+- **Source** : Cour des comptes, Chorus.
+<!-- /tableau -->
 
 Le programme 174 enregistre une forte hausse des restes à payer avec un montant de 510,51 M€ (+ 501 M€). Cependant, ce chiffre ne tient pas compte de la consommation réelle de l’enveloppe spéciale de transition énergétique (ESTE), compte tenu des modalités d’intégration, dans les comptes de l’État, des écritures de la Caisse des dépôts et consignations. Après retraitement, le montant des restes à payer réels sur le dispositif de l’ESTE s’élève à 260,93 M€ au lieu de 500 M€.
 
@@ -971,10 +955,8 @@ Malgré leur importance, la maîtrise des restes à payer est insuffisante : hor
 
 Les provisions pour litiges, tous programmes et services (centraux et déconcentrés) confondus, ont été estimées à fin 2016 à 111,74 M€. Ce montant est très nettement en retrait par rapport à l’exercice 2015 qui avait enregistré 411,8 M€ de provisions pour litiges. La baisse du niveau de provisions entre 2015 et 2016 résulte d’une analyse des dossiers à partir d’une évaluation des risques de condamnation (taux de probabilité de +/- 50 %). Malgré les demandes formulées par la Cour, la direction des affaires financières du ministère n’a pas fourni l’instruction méthodologique permettant d’expliquer la nette diminution des provisions pour risques entre 2015 et 2016.
 
-###### Tableau n° 8 : Risques contentieux provisionnés et montant des requêtes, non provisionné au 31 décembre 2016
-
 <!-- tableau id=p043-t447 pages=43 -->
-Tableau n° 8 : Risques contentieux provisionnés et montant des requêtes, non provisionné au 31 décembre 2016
+- **Titre** : Tableau n° 8 : Risques contentieux provisionnés et montant des requêtes, non provisionné au 31 décembre 2016
 
 | En M€ | Provisionnés | Non provisionnés | Total | Taux de provision |
 | --- | --- | --- | --- | --- |
@@ -985,9 +967,9 @@ Tableau n° 8 : Risques contentieux provisionnés et montant des requêtes, non 
 | P 205 | 5,00 | 8,89 | 13,90 | 36% |
 | P 217 | 4,49 | 416,05 | 420,54 | 1% |
 | Total | 111,74 | 1 611,51 | 1 723,24 | 6% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après fichiers du ministère sur les contentieux provisionnés et les contentieux non provisionnés.
+- **Source** : Cour des comptes, d’après fichiers du ministère sur les contentieux provisionnés et les contentieux non provisionnés.
+<!-- /tableau -->
 
 Ce montant de provisions ne reflète pas l’intégralité des risques contentieux pesant sur la mission, puisque 1,6 Md€ de risques contentieux ne sont pas provisionnés. Selon le ministère, ce montant inclurait 981 M€ de demandes indemnitaires dont la probabilité de risque est nulle et 62 M€ pour lesquels le ministère évalue la probabilité de risque entre 5 et 10 %. En ne retenant que les contentieux dont le risque est jugé supérieur à 10 %, le ministère estime que le taux de provision serait de 16,4 %.
 
@@ -1053,10 +1035,8 @@ Compte tenu des montants en jeu, pour la bonne information du Parlement, il sera
 
 Les principaux postes de dépenses du programme, la péréquation tarifaire, la cogénération et les dispositifs sociaux, voient leurs charges évaluées en années glissantes. Sur la péréquation tarifaire, la première année d’exécution a entraîné un décalage important entre les prévisions de la CRE et les charges budgétisées.
 
-###### Tableau n° 9 : Évolution des crédits consacrés à la péréquation tarifaire
-
 <!-- tableau id=p047-t495 pages=47 -->
-Tableau n° 9 : Évolution des crédits consacrés à la péréquation tarifaire
+- **Titre** : Tableau n° 9 : Évolution des crédits consacrés à la péréquation tarifaire
 
 | En M€ | Constaté 2015 | LFI 2016 | AE = CP Exéc. 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- |
@@ -1064,7 +1044,7 @@ Tableau n° 9 : Évolution des crédits consacrés à la péréquation tarifaire
 | Prévision CRE | 1 488,9 | 1 381,7 | 1 470,7* | 1 380,3 |
 | Écart à la prévision | \+ 127,6 | - 309,7 | - 419,6 | 0 |
 
-* Actualisation de l’évaluation de la CRE des charges de 2016 Source : Cour des comptes d’après documents budgétaires et évaluations de la CRE
+- **Note** : * Actualisation de l’évaluation de la CRE des charges de 2016 Source : Cour des comptes d’après documents budgétaires et évaluations de la CRE
 <!-- /tableau -->
 
 Sur le chèque énergie, non seulement le déploiement de ce nouveau dispositif entraînera un surcoût conséquent par rapport aux tarifs sociaux actuels (+ 159,8 M€ à horizon 2018), mais il aura également pour conséquence d’entraîner un décalage entre l’émission des chèques et leur utilisation qui reste possible, à l’encaissement par les professionnels, jusqu’au 31 mai de l’année suivante (26 M€ de valeur faciale de chèques émis en 2016 mais seulement 19 M€ de crédits en AE = CP consommés en 2016).
@@ -1113,9 +1093,9 @@ Compte tenu de la particularité des emplois et de la masse salariale rattachés
 | --- | --- | --- |
 | LFI 2016 | 1 985,48 | 29 911 |
 | Exécution | 2 803,36 | 42 257 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 ##### 2.1.1 Des particularités de gestion des emplois et de la masse salariale persistantes
 
@@ -1183,17 +1163,15 @@ Les ouvriers des parcs et ateliers (OPA) mis à disposition des collectivités t
 
 Le tableau ci-dessous retrace le bilan des options exercées par les ouvriers mis à disposition. Le taux global d’option s’établit, début 2017, à 83 %.
 
-###### Tableau n° 10 : Bilan des options exercées par les ouvriers mis à disposition des collectivités territoriales
-
 <!-- tableau id=p054-t257 pages=54 -->
-Tableau n° 10 : Bilan des options exercées par les ouvriers mis à disposition des collectivités territoriales
+- **Titre** : Tableau n° 10 : Bilan des options exercées par les ouvriers mis à disposition des collectivités territoriales
 
 |  | Total OPA concernés | Options 2015 | Options 2016 | Options 2017 | Total options 2015-2017 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d’OPA | 4 010 | 1 955 | 755 | 619 | 3 329 |
-<!-- /tableau -->
 
-Source : Ministère.
+- **Source** : Ministère.
+<!-- /tableau -->
 
 Le transfert définitif des ouvriers intervient au 1er janvier suivant l’exercice du droit d’option28, ce qui explique que l’« effet décentralisation » concourt encore dans une proportion importante à la réduction du plafond d’emploi de la mission EDMD en 2016 (cf. infra).
 
@@ -1224,10 +1202,8 @@ La consommation s’élève à 42 257 ETPT, dont 41 876 ETPT sur le programme 21
 
 La mission présente donc une sous-exécution du plafond d’emplois de - 784 ETPT (773 sur le programme 217 et 11 sur le programme 181). Une partie de cette sous-exécution (218 ETPT) concerne le périmètre des agents mis à disposition des collectivités territoriales et résulte du décalage dans la prise en compte en lois de finances des départs des agents dans les services transférés.
 
-###### Tableau n° 11 : Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
-
 <!-- tableau id=p055-t436 pages=55 -->
-Tableau n° 11 : Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
+- **Titre** : Tableau n° 11 : Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
 
 | en ETPT | 2014 | 2015 | 2016 | Évolution 2016/2015 |
 | --- | --- | --- | --- | --- |
@@ -1235,11 +1211,10 @@ Tableau n° 11 : Évolution de la marge sous plafond (au périmètre EDMD et ETL
 | Transferts en gestion | -25 | -5 | 638 | \+643 |
 | Exécution du plafond d’emplois | 46 732 | 43 561 | 42 257 | -1 304 |
 | Écart entre plafond et exécution | -1 206 | -873 | -784 |  |
+
+- **Source** : ministère
+- **Note** : Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2014, d’une correction technique de -271 et, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
 <!-- /tableau -->
-
-Source : ministère
-
-NB : Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2014, d’une correction technique de -271 et, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
 
 Le détail de la consommation du plafond par politique publique, qui est reconstitué de manière analytique par le ministère, est le suivant.
 
@@ -1269,9 +1244,9 @@ Tableau n° 12 :  Détail de la consommation du plafond d’emplois par politiqu
 | Action 25 : CNDP | 7 |  | 11 | 4 |
 | Action 26 : ACNUSA | 12 |  | 12 | 0 |
 | Total | 29 519 | 13 130 | 41 876 | -773 |
-<!-- /tableau -->
 
-Source : ministère. Le développement des acronymes figure en note de bas de page30.
+- **Source** : ministère. Le développement des acronymes figure en note de bas de page30.
+<!-- /tableau -->
 
 Des écarts parfois significatifs sont constatés entre la prévision et la réalisation des actions-miroirs31. Le ministère estime que ces écarts s’expliquent en partie par les réaffectations réalisées en cours d’année par les chefs de service dans le cadre de la gestion de leurs priorités.
 
@@ -1284,10 +1259,8 @@ Des écarts parfois significatifs sont constatés entre la prévision et la réa
 
 L’objectif du schéma d’emploi et de recrutement ministériel (SERM) a été fixé à - 932 ETP32. Ce schéma a été révisé pour s’établir à - 947 ETP au titre d’un gage de 15 ETP de catégorie A pour renforcer les effectifs de l’Agence de développement et de maîtrise de l’énergie (ADEME).
 
-###### Tableau n° 13 : Évolution du schéma d’emplois entre 2014 et 2016
-
 <!-- tableau id=p057-t310 pages=57 -->
-Tableau n° 13 :  Évolution du schéma d’emplois entre 2014 et 2016
+- **Titre** : Tableau n° 13 :  Évolution du schéma d’emplois entre 2014 et 2016
 
 | Schéma d’emplois en ETP | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution provisoire 2016 |
 | --- | --- | --- | --- | --- |
@@ -1295,9 +1268,9 @@ Tableau n° 13 :  Évolution du schéma d’emplois entre 2014 et 2016
 | dont sorties pour retraite | 1 685 | 1 564 | 1 486 | 1 490 |
 | Entrées | 2 114 | 2 445 | 2 128 | 2 249 |
 | Variation des ETP (entrées moins sorties totales) | -1 259 | -828 | -932 | -890 |
-<!-- /tableau -->
 
-Source : ministère.
+- **Source** : ministère.
+<!-- /tableau -->
 
 En gestion, le schéma d’emplois à respecter a été fixé à - 872 ETP compte tenu :
 
@@ -1404,10 +1377,8 @@ La Cour s’interroge donc à nouveau sur l’incidence que cette mesure, discor
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emploi 2016 révisé (en ETP).
-
 <!-- tableau id=p062-t257 pages=62 -->
-Tableau n° 14 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emploi 2016 révisé (en ETP).
+- **Titre** : Tableau n° 14 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emploi 2016 révisé (en ETP).
 
 | Catégories | Schéma d’emploi | Exécution du schéma | Différence |
 | --- | --- | --- | --- |
@@ -1416,19 +1387,17 @@ Tableau n° 14 : Modification de la structure des emplois de la mission EDMD apr
 | C | -635 | -480 | \+155 |
 | OPA | -11 | -54 | -43 |
 | TOTAL | -947 | -890 | \+57 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après chiffres communiqués par le MEEM.
+- **Source** : Cour des comptes, d’après chiffres communiqués par le MEEM.
+<!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 63 -->
 
 ###### 2.1.3.4 La décomposition de l’évolution de la masse salariale
 
-###### Tableau n° 15 : Décomposition de l’évolution de la masse salariale de la mission EDMD en 2016
-
 <!-- tableau id=p063-t244 pages=63 -->
-Tableau n° 15 : Décomposition de l’évolution de la masse salariale de la mission EDMD en 2016
+- **Titre** : Tableau n° 15 : Décomposition de l’évolution de la masse salariale de la mission EDMD en 2016
 
 | En M€ | Prévision P 217+337 (LFI 2016) | Exécution P 217+337 |
 | --- | --- | --- |
@@ -1454,27 +1423,25 @@ Tableau n° 15 : Décomposition de l’évolution de la masse salariale de la mi
 | dont indemnité différentielle temporaire | 1,2 | 1,0 |
 | Autres variations | -7,9 | -10,0 |
 | Masse salariale 2016 | 1 833,0 | 1 898,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données du RAP 2015, du PAP et de la LFI 2016 ainsi que du ministère.
+- **Source** : Cour des comptes, d’après données du RAP 2015, du PAP et de la LFI 2016 ainsi que du ministère.
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
 Parmi les mesures catégorielles, on peut citer les mesures d’accompagnement spécifiques à la réforme de la carte régionale37. Afin de couvrir les dépenses liées à ces nouvelles mesures, un fonds interministériel d’accompagnement de la réforme régionale a été mis en place en 2016. À cet effet, le programme 217 a bénéficié, par deux arrêtés de répartition des 21 et 25 novembre 2016, de l’ouverture de crédits à hauteur respectivement de 237 750 € et 593 290 €, soit un total de 831 040 €. Le montant total alloué en 2016 aux agents MEEM-MLHD est en-deçà des crédits attribués, avec une dépense de 640 047 €.
 
-### 2.2 Les dépenses de fonctionnement de l’État
-
 <!-- tableau id=p064-t329 pages=64 -->
-2.2 Les dépenses de fonctionnement de l’État
+- **Titre** : 2.2 Les dépenses de fonctionnement de l’État
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2016 | 490,53 | 531,08 |
 | Exécution 2016 | 1 141,73 | 684,93 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CHORUS. N.B : Ces montants ne portent que sur des crédits hors subventions pour charges de service public.
+- **Source** : Cour des comptes d’après CHORUS. N.B : Ces montants ne portent que sur des crédits hors subventions pour charges de service public.
+<!-- /tableau -->
 
 À périmètre courant, les dépenses de fonctionnement autres que les subventions pour charges de service public38 (catégorie 31) de la mission exécutées en 2016 s’élèvent à 1 411,73 M€ en AE et à 684,93 M€ en CP. En 2015, la consommation était de 1 071,01 M€ en AE et de 1 108,76 M€ en CP. Il y a donc une hausse des engagements de 6,6 % mais une baisse des paiements de 38,2 % par rapport à 2015.
 
@@ -1520,18 +1487,16 @@ En revanche, le programme 174 est fortement mobilisé en AE, passant de 3,60 M�
 
 Cependant, la Cour constate l’imputation erronée en dépenses de fonctionnement des fonds gérés par la Caisse des dépôts et consignations au titre des différents dispositifs émargeant sur l’ESTE. Seuls les frais de gestion de la Caisse d’un montant annuel de 350 000€ devraient être enregistrés en tant que dépenses de fonctionnement. Le CBCM estime que cette imputation budgétaire résulte de l’instruction comptable spécifique de la DGFiP du 14 décembre 2016.
 
-### 2.3 Les dépenses d’intervention
-
 <!-- tableau id=p066-t334 pages=66 -->
-2.3 Les dépenses d’intervention
+- **Titre** : 2.3 Les dépenses d’intervention
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2016 | 5 986,61 | 5 871,67 |
 | Exécution 2016 | 5 226,65 | 5 189,85 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Exécution 2016 retraitée du rétablissement de crédit PIA de 232,6M€ en AE et en CP sur le programme 181.
+- **Source** : Cour des comptes. Exécution 2016 retraitée du rétablissement de crédit PIA de 232,6M€ en AE et en CP sur le programme 181.
+<!-- /tableau -->
 
 En 2016, les crédits votés en titre 6 représentent 5,99 Md€ en AE (59,5% des AE de la mission) et 5,87 Md€ en CP (59 % des CP de la mission). À périmètre constant (hors programme 345), ces crédits sont en diminution de 0,3% en AE (soit 12,6 M€) et de 13% en CP (soit 572,9 M€) par rapport à 2015. Une proportion importante de cette diminution est due à la baisse des crédits ouverts dans le cadre des fonds de concours et d’attributions de produits sur l’action 1 du programme 203 « Développement des infrastructures routières » (soit - 464 M€).
 
@@ -1567,10 +1532,8 @@ Trois dispositifs représentent 90 % des crédits d’intervention initiaux. Il 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### Tableau n° 16 : Dépenses d’intervention (2015-2016)
-
 <!-- tableau id=p068-t194 pages=68 -->
-Tableau n° 16 :  Dépenses d’intervention (2015-2016)
+- **Titre** : Tableau n° 16 :  Dépenses d’intervention (2015-2016)
 
 | en M€ › Prog. | Consommation d’AE › 2015 | Consommation d’AE › 2016 | Consommation d’AE › % Évol. | Consommation de CP › 2015 | Consommation de CP › 2016 | Consommation de CP › % Évol. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,9 +1546,9 @@ Tableau n° 16 :  Dépenses d’intervention (2015-2016)
 | 205 | 95,27 | 26,61 | - 72,1% | 110,95 | 91,14 | - 17,9% |
 | 217 | 18,94 | 27,84 | \+ 47,0% | 18,98 | 28,39 | \+ 49,6% |
 | Exécution hors P345 | 3 711,72 | 3 506,57 | - 5,5% | 3 758,88 | 3 469,77 | - 7,7% |
-<!-- /tableau -->
 
-Source : Cour des comptes. Exécution 2016. (*) Sont uniquement pris en compte les montants consommés hors rétablissements de crédit PIA de 232,6 M€.
+- **Source** : Cour des comptes. Exécution 2016. (*) Sont uniquement pris en compte les montants consommés hors rétablissements de crédit PIA de 232,6 M€.
+<!-- /tableau -->
 
 ###### 2.3.1.1 Le programme 113
 
@@ -1608,19 +1571,17 @@ Par rapport à 2015, l’évolution des dépenses d’intervention de ce program
 
 Pour autant, depuis cinq ans, la programmation initiale des AE demeure excessive (taux de consommation très inférieur à 50 %) au regard de l’exécution. Le financement par l’État des mesures foncières décidées dans le cadre des PPRT a ainsi évolué de la manière suivante :
 
-###### Tableau n° 17 : Programmation et exécution des dépenses de titre 6 pour les PPRT
-
 <!-- tableau id=p069-t563 pages=69 -->
-Tableau n° 17 : Programmation et exécution des dépenses de titre 6 pour les PPRT
+- **Titre** : Tableau n° 17 : Programmation et exécution des dépenses de titre 6 pour les PPRT
 
 | En M€ | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 128,7 | 23,7 | 123,6 | 34,02 | 180 | 41,5 | 93,6 | 34,6 | 86,7 | 22,3 |
 | Exécution | 1,75 | 13,73 | 10,33 | 14,43 | 41,5 | 9,9 | 25,9 | 14,8 | 34,9 | 18,7 |
 | % exécution/LFI | 1,40 | 57,90 | 8,36 | 42,42 | 23,06 | 23,86 | 27,7 | 42,77 | 40,3 | 83,9 |
-<!-- /tableau -->
 
-Sources : LFI, CHORUS et ministère.
+- **Source** : LFI, CHORUS et ministère.
+<!-- /tableau -->
 
 Dans la mesure où la réalisation des PPRT s’inscrit dans le cadre d’engagements pluriannuels, cette évolution engendre des reports d’engagements sur les exercices futurs et soulève une question de soutenabilité budgétaire à moyen terme. Or des crédits initialement programmés pour les PPRT ont été redéployés et ont contribué, en 2016 comme au cours des exercices précédents, aux mesures d’annulation. Le ministère estime ainsi qu’il pourrait y avoir des pics de consommation d’AE entre 2017 et 2019 compte tenu de l’état d’avancement des procédures et des actions engagées pour faciliter et accélérer la mise en œuvre effective des mesures prévues par les PPRT approuvés39.
 
@@ -1687,10 +1648,8 @@ Sur le programme 203 – Infrastructures et services de transports, SNCF Réseau
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Tableau n° 18 : Évolution des concours à SNCF Réseau entre 2012 et 2016
-
 <!-- tableau id=p074-t206 pages=74 -->
-Tableau n° 18 : Évolution des concours à SNCF Réseau entre 2012 et 2016
+- **Titre** : Tableau n° 18 : Évolution des concours à SNCF Réseau entre 2012 et 2016
 
 | Évolution concours à SNCF › 2011-2015 | 2012 › AE=CP | 2013 › AE=CP | 2014 › AE=CP | 2015 › AE=CP | 2016 › AE=CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1705,9 +1664,9 @@ Tableau n° 18 : Évolution des concours à SNCF Réseau entre 2012 et 2016
 | Subvention trains de fret | 62,98 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Concours opérateurs fret | 257,14 | 137,12 | 136,27 | 37,32 | 90,00 |
 | % exécution/LFI | 92,02% | 88,56% | 89,78% | 89,82% | 92,76% |
-<!-- /tableau -->
 
-Sources : LFI, Chorus et ministère.
+- **Source** : LFI, Chorus et ministère.
+<!-- /tableau -->
 
 ###### 2.3.3.2 Des concours au fret partiellement préservés, pour la première fois depuis 2011
 
@@ -1780,10 +1739,8 @@ Le suivi du dispositif réalisé par la CDC en lien avec une cellule dédiée pl
 <!-- p. 79 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 79 -->
 
-###### Tableau n° 19 : Bilan des emplois de l’ESTE au 31 décembre 2016
-
 <!-- tableau id=p079-t425 pages=79-80 -->
-Tableau n° 19 : Bilan des emplois de l’ESTE au 31 décembre 2016
+- **Titre** : Tableau n° 19 : Bilan des emplois de l’ESTE au 31 décembre 2016
 
 | En M€ | TOTAL › "Affecté" au 31/12/2016 | TOTAL Engagé au 31/12/2016 | Reste à engager au 31/12/2016 | TOTAL Payé au 31/12/2016 | Reste à payer sur "affectation" | Reste à payer sur engagement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1819,10 +1776,8 @@ Source : Cour des comptes, d’après ministère.
 
 Le suivi des autorisations d’engagement par l’État en loi de finances n’est réalisé que de manière théorique, puisque le ministère considère qu’ils sont sans influence sur la réalité des engagements juridiques pris par la ministre chargée de l’écologie (signature des conventions de financement), dans la mesure où ils peuvent être complétés par des « avances » de la part de la CDC. C’est encore plus net pour les décisions d’« affectation » prises par les trois ministres lors des comités de pilotage :
 
-###### Tableau n° 20 : Couverture des « affectations » par des AE ouvertes en lois de finances
-
 <!-- tableau id=p080-t529 pages=80 -->
-Tableau n° 20 : Couverture des « affectations » par des AE ouvertes en lois de finances
+- **Titre** : Tableau n° 20 : Couverture des « affectations » par des AE ouvertes en lois de finances
 
 | En M€ | Cumul des "affectations" | Cumul des AE ouvertes par LFi à la date des COPIL | Solde |
 | --- | --- | --- | --- |
@@ -1833,19 +1788,17 @@ Tableau n° 20 : Couverture des « affectations » par des AE ouvertes en lois d
 | COPIL 5 - 4 novembre 2016 | 460,00 | 250,00 | -210,00 |
 | COPIL 6 - 24 novembre 2016 | 750,00 | 250,00 | -500,00 |
 | TOTAL "Affecté" au 31/12/2016 | 750,00 | 750,00 | 0,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère.
+- **Source** : Cour des comptes, d’après ministère.
+<!-- /tableau -->
 
 La chronique des engagements enregistrés par la Caisse des dépôts et consignations, fait apparaître un décalage avec les AE budgétaires tout au long de l’année 2015, ainsi qu’entre juillet et décembre 2016. Ainsi, les engagements 2016 n’ont pu se faire que sur la base d’une avance de 250 M€ consentie par la CDC à la suite de l’avis favorable donné par sa Commission de surveillance le 1er juin 2016, sur demande des trois ministres (écologie, économie, finances) en date du 17 mai 2016.
 
 <!-- p. 81 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 81 -->
 
-###### Tableau n° 21 : Couverture des « engagements » par les AE ouvertes en lois de finances
-
 <!-- tableau id=p081-t292 pages=81 -->
-Tableau n° 21 :  Couverture des « engagements » par les AE ouvertes en lois de finances
+- **Titre** : Tableau n° 21 :  Couverture des « engagements » par les AE ouvertes en lois de finances
 
 | En M€ | AE ouvertes par LFi | Engageme nts mensuels | Engageme nts mensuels cumulés | Solde du compte des AE LFi | Préfinanc ement CDC cumulé | Solde du compte des AE totales |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1869,9 +1822,9 @@ Tableau n° 21 :  Couverture des « engagements » par les AE ouvertes en lois d
 | oct-16 | 250,00 | 57,13 | 332,04 | -82,04 | 250,00 | 167,96 |
 | nov-16 | 250,00 | 27,64 | 359,69 | -109,69 | 250,00 | 140,31 |
 | déc-16 | 250,00 | 0,00 | 359,69 | -109,69 | 250,00 | 140,31 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données ministérielles. NB : le cumul du montant des engagements mensuels au 31 décembre 2016 ne correspond pas au cumul des engagements du tableau ci-dessus en raison de l’absence de précision, dans le tableau de gestion du ministère, de la date d’engagement de certaines conventions en 2016.
+- **Source** : Cour des comptes, à partir des données ministérielles. NB : le cumul du montant des engagements mensuels au 31 décembre 2016 ne correspond pas au cumul des engagements du tableau ci-dessus en raison de l’absence de précision, dans le tableau de gestion du ministère, de la date d’engagement de certaines conventions en 2016.
+<!-- /tableau -->
 
 ###### 2.3.4.3 L’ESTE : une source de financement complémentaire
 
@@ -1969,18 +1922,16 @@ Au titre de cette « gestion administrative et financière », la Caisse des dé
 <!-- p. 87 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 87 -->
 
-### 2.4 Les dépenses d’investissement et d’opérations financières
-
 <!-- tableau id=p087-t229 pages=87 -->
-2.4 Les dépenses d’investissement et d’opérations financières
+- **Titre** : 2.4 Les dépenses d’investissement et d’opérations financières
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2016 | 188,92 | 188,86 |
 | Exécution 2016 | 1 033,73 | 1 043,94 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Les dépenses d’investissement étaient programmées en LFI à hauteur de 188,92 M€ en AE et 188,86 M€ en CP – en très légère baisse par rapport à 2015.
 
@@ -2024,10 +1975,8 @@ Le décret du 23 décembre 2013 impose de réaliser une contre-expertise indépe
 <!-- p. 89 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 89 -->
 
-###### Tableau n° 22 : Avis du CGI sur les projets d’investissement du ministère relevant d’une contre-expertise (2014-2016)
-
 <!-- tableau id=p089-t304 pages=89 -->
-Tableau n° 22 :  Avis du CGI sur les projets d’investissement du ministère relevant d’une contre-expertise (2014-2016)
+- **Titre** : Tableau n° 22 :  Avis du CGI sur les projets d’investissement du ministère relevant d’une contre-expertise (2014-2016)
 
 | Avis du CGI | Nombre de projets | Montant des projets (M€) |
 | --- | --- | --- |
@@ -2037,9 +1986,9 @@ Tableau n° 22 :  Avis du CGI sur les projets d’investissement du ministère r
 | Recommandations | 1 | 400 |
 | Favorable avec recommandations | 6 | 11 330 |
 | Total général | 13 | 31 611 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CGI.
+- **Source** : Cour des comptes, d’après CGI.
+<!-- /tableau -->
 
 En 2016, le CGI a réalisé une contre-expertise sur quatre projets relevant du périmètre du ministère : le contournement autoroutier Est de Rouen (avis favorable avec recommandations) ; la ligne 15 Est du Grand Paris express (avis favorable avec réserves) ; le projet Charles de Gaulle Express (avis favorable avec recommandations) ; la liaison autoroutière Toulouse Castres (avis réservé).
 
@@ -2162,10 +2111,8 @@ Les coûts de sortie du contrat relatif à la mise en œuvre de l’écotaxe poi
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
 
-###### Tableau n° 23 : Chronique des paiements des coûts de sortie conventionnels du PPP Écomouv’
-
 <!-- tableau id=p094-t257 pages=94 -->
-Tableau n° 23 : Chronique des paiements des coûts de sortie conventionnels du PPP Écomouv’
+- **Titre** : Tableau n° 23 : Chronique des paiements des coûts de sortie conventionnels du PPP Écomouv’
 
 |  | Paiements (en M€) |
 | --- | --- |
@@ -2180,9 +2127,9 @@ Tableau n° 23 : Chronique des paiements des coûts de sortie conventionnels du 
 | 2023 | 50,04 |
 | 2024 | 49,87 |
 | Total | 967,61 |
-<!-- /tableau -->
 
-Source : Ministère.
+- **Source** : Ministère.
+<!-- /tableau -->
 
 A ces coûts pourrait s’ajouter une éventuelle condamnation de l’État à la suite des demandes indemnitaires formulées par plusieurs sociétés habilitées de télépéage pour 270 M€.
 
@@ -2311,18 +2258,16 @@ Au 31 décembre 2016, la valeur brute des actifs routiers non concédés atteint
 
 Pour le réseau routier non concédé dont les charges d’investissement sont directement supportées par l’État (entretien du réseau routier national), le montant est affecté annuellement d’une dépréciation, qui correspond au coût total de la remise en état du réseau routier. Il s’agit donc du montant que devrait investir l’État pour parvenir à un réseau routier à l’état neuf.
 
-###### Tableau n° 24 : Évolution de la dépréciation du réseau routier national non concédé
-
 <!-- tableau id=p098-t376 pages=98 -->
-Tableau n° 24 :  Évolution de la dépréciation du réseau routier national non concédé
+- **Titre** : Tableau n° 24 :  Évolution de la dépréciation du réseau routier national non concédé
 
 | En M€ courants | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Dépréciation | 3692 | 3980 | 3770 | 3223 | 3486 |
 | Variation annuelle | \+669 | \+288 | -210 | -547 | \+263 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère et CBCM. Y compris ouvrages d’art. Note de lecture : une variation positive du montant de la dépréciation traduit une dégradation de la valeur patrimoniale nette du réseau routier national. A l’inverse, une variation négative traduit une amélioration de la valeur patrimoniale nette.
+- **Source** : Cour des comptes, d’après ministère et CBCM. Y compris ouvrages d’art. Note de lecture : une variation positive du montant de la dépréciation traduit une dégradation de la valeur patrimoniale nette du réseau routier national. A l’inverse, une variation négative traduit une amélioration de la valeur patrimoniale nette.
+<!-- /tableau -->
 
 L’évolution du montant de la dépréciation annuelle peut résulter de deux grandes variables et de modification de périmètre :
 
@@ -2333,10 +2278,8 @@ L’évolution du montant de la dépréciation annuelle peut résulter de deux g
 
 En 2014 et 2015, le montant de la dépréciation du réseau routier national a diminué, traduisant une amélioration apparente de l’état patrimonial du réseau routier. En réalité, cette amélioration apparente n’est due qu’à un effet prix, comme en témoigne l’évolution de la note de l’images qualité du réseau routier national (IQRN) représentatif de l’état des chaussées et qui sert au calcul de la dépréciation annuelle.
 
-###### Tableau n° 25 : Note IQRN des chaussées du réseau routier national non concédé en métropole
-
 <!-- tableau id=p099-t304 pages=99 -->
-Tableau n° 25 :  Note IQRN des chaussées du réseau routier national non concédé en métropole
+- **Titre** : Tableau n° 25 :  Note IQRN des chaussées du réseau routier national non concédé en métropole
 
 |  | Note sur 20 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -2346,19 +2289,17 @@ Tableau n° 25 :  Note IQRN des chaussées du réseau routier national non conc�
 | Voies à caractéristiques autoroutières (VCA) |  | 16,75 | 15,61 | 16,12 |
 | Voies rapides urbaines (VRU) |  | 16,18 | 16,51 | 16,21 |
 | Moyenne |  | 16,25 | 16,44 | 16,21 |
-<!-- /tableau -->
 
-Source : ministère.
+- **Source** : ministère.
+<!-- /tableau -->
 
 Ainsi, à périmètre de 2016 et en valeur 2016, sur le seul périmètre des chaussées du réseau routier national non concédé (hors ouvrages d’art), la neutralisation de l’effet de la baisse de l’indice TP (effet de 500 M€ en 2015) et des modifications de périmètre montre que le montant de la dépréciation n’a cessé de progresser entre 2014 et 2016 sur le réseau routier national non concédé (hors ouvrages d’art).
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
 
-###### Tableau n° 26 : Comparaison des dépréciations du réseau routier national non concédé (hors ouvrages d’art)
-
 <!-- tableau id=p100-t206 pages=100 -->
-Tableau n° 26 :  Comparaison des dépréciations du réseau routier national non concédé (hors ouvrages d’art)
+- **Titre** : Tableau n° 26 :  Comparaison des dépréciations du réseau routier national non concédé (hors ouvrages d’art)
 
 | En M€ | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
@@ -2366,9 +2307,9 @@ Tableau n° 26 :  Comparaison des dépréciations du réseau routier national no
 | Dépréciation à périmètre et valeur de 2016 | 1 902,5 | 1 974,5 | 2 005,1 |
 | Effet prix (indices TP) | nc | -505,6 | \+209,7 |
 | Autres facteurs de variation à périmètre et valeur de 2016 | nc | \+72,0 | \+30,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère et CEREMA.
+- **Source** : Cour des comptes, d’après ministère et CEREMA.
+<!-- /tableau -->
 
 Cette évolution tendancielle de dégradation de valeur patrimoniale nette ne reflète pas directement l’effort d’investissement réalisé par l’État sur le réseau routier national depuis 2015. Les modalités de valorisation du réseau routier national au bilan de l’État expliquent ce décalage dans la prise en compte de l’accroissement des dépenses immobilisables dans la valeur de l’actif de l’État. En effet, la notation IQRN retenue pour le calcul de la dépréciation est celle déterminée au 31 décembre de l’année n-1 de l’établissement du bilan de l’État (donc l’état du réseau routier antérieur à la réalisation des opérations physiques et au décaissement des dépenses immobilisables). En outre, la notation de l’état du réseau routier n’est réalisée que par tiers tous les ans. Il en résulte une forte inertie du calcul de la dépréciation du réseau routier national : les effets complets des dépenses d’investissement d’entretien routier réalisées en 2016 ne seront ainsi complétement prises en compte dans le calcul de la dépréciation qu’en 2020.
 
@@ -2381,10 +2322,8 @@ La génération 2015-2020 de contrats de plan État-régions et contrats assimil
 
 La renégociation des CPER en 2016 à l’issue de la réforme régionale n’a concerné, pour le ministère, que le programme 203 qui voit ses engagements alourdis de 126 M€.
 
-###### Tableau n° 27 : Engagements des CPER 2015-2020 à l’issue des avenants négociés en 2016
-
 <!-- tableau id=p101-t268 pages=101 -->
-Tableau n° 27 :  Engagements des CPER 2015-2020 à l’issue des avenants négociés en 2016
+- **Titre** : Tableau n° 27 :  Engagements des CPER 2015-2020 à l’issue des avenants négociés en 2016
 
 | En M€ | Programme 203 › Routier | Programme 203 › Ferroviaire | Programme 203 › Fluvial | Programme 203 › Portuaire | Programme 203 › Transports collectifs | Programme 203 › Modes doux | Programme 203 › Total P203 | Autres programmes de la mission | Total Mission EDMD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2392,9 +2331,9 @@ Tableau n° 27 :  Engagements des CPER 2015-2020 à l’issue des avenants négo
 | CPIER Seine | 0,0 | 51,4 | 0,0 | 90,3 | 0,0 | 0,0 | 141,7 | 0,0 | 141,7 |
 | CPIER Rhône | 0,0 | 0,0 | 0,0 | 14,2 | 0,0 | 0,0 | 14,2 | 0,0 | 14,2 |
 | Total | 3 152,5 | 2 058,5 | 2,4 | 360,3 | 1 382,0 | 0,0 | 6 967,5 | 2 382,7 | 9 350,2 |
-<!-- /tableau -->
 
-Source : ministère.
+- **Source** : ministère.
+<!-- /tableau -->
 
 ### 2.5 Le financement des opérateurs
 
@@ -2411,10 +2350,8 @@ Les financements sur crédits budgétaires en provenance des programmes de la mi
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
 
-###### Tableau n° 28 : Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
-
 <!-- tableau id=p102-t206 pages=102 -->
-Tableau n° 28 :  Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
+- **Titre** : Tableau n° 28 :  Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
 
 | En M€ | LFI 2015 | Exe. 2015 | LFI 2016 | Exe. 2016 |
 | --- | --- | --- | --- | --- |
@@ -2423,9 +2360,9 @@ Tableau n° 28 :  Évolution des ressources des opérateurs principaux de la mis
 | Dotations en fonds propres | 1,5 | 1,1 | 1 | 0,8 |
 | Taxes affectées | 4 977 | 4 903 | 5 742,2 | 5 869,2 |
 | Total | 6 596,9 | 6 299,9 | 7 175,6 | 7 226,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données du MEEM.
+- **Source** : Cour des comptes, d’après données du MEEM.
+<!-- /tableau -->
 
 D’autres financements viennent compléter ces ressources, mais seul leur montant inscrit dans les budgets initiaux 2016 des opérateurs est, à ce jour, disponible. Ils comprennent 77 M€ de subventions en provenance de programmes en-dehors du périmètre de la mission EDMD, et 1,48 Md€ de ressources propres, dont une part non déterminée est constituée par des reprises sur provisions. L’AFITF a également bénéficié en 2016 de 100 M€ correspondant à la deuxième tranche de la « contribution volontaire exceptionnelle » versée à l’établissement par les sept sociétés concessionnaires d’autoroutes (cf. infra).
 
@@ -2461,10 +2398,8 @@ Par ailleurs, à périmètre constant de 201353, les moyens alloués aux opérat
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
 
-###### Tableau n° 29 : Évolution des ressources des opérateurs à périmètre constant de 2013
-
 <!-- tableau id=p104-t206 pages=104 -->
-Tableau n° 29 :  Évolution des ressources des opérateurs à périmètre constant de 2013
+- **Titre** : Tableau n° 29 :  Évolution des ressources des opérateurs à périmètre constant de 2013
 
 | En M€ | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -2473,9 +2408,9 @@ Tableau n° 29 :  Évolution des ressources des opérateurs à périmètre const
 | Dotations en fonds propres | 7,7 | 2,3 | 1,1 | 0,8 |
 | Taxes affectées | 3 799,6 | 3 886,0 | 4 903,0 | 5337,3 |
 | Total | 5 691,7 | 5 795,5 | 6 073,5 | 6483,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données du MEEM.
+- **Source** : Cour des comptes, d’après données du MEEM.
+<!-- /tableau -->
 
 ###### 2.5.1.3 Un pilotage des ressources affectées plus contraignant en 2016, bien que des marges d’amélioration demeurent
 
@@ -2594,10 +2529,8 @@ Source : PLF 2017.
 
 Ces dernières s’élèvent à 731,8 M€ dans les budgets de 2016 présentés dans le PLF 2017.
 
-###### Tableau n° 30 : Variation 2015-2016 des dépenses des opérateurs financés par la fiscalité affectée
-
 <!-- tableau id=p108-t245 pages=108 -->
-Tableau n° 30 :  Variation 2015-2016 des dépenses des opérateurs financés par la fiscalité affectée
+- **Titre** : Tableau n° 30 :  Variation 2015-2016 des dépenses des opérateurs financés par la fiscalité affectée
 
 | (en M€) | Invest. | Fonct. | Interv. | Pers. | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -2612,9 +2545,9 @@ Tableau n° 30 :  Variation 2015-2016 des dépenses des opérateurs financés pa
 | SGP | \+314,2 | \+63,6 | \+164,5 | \+7,1 | \+549,4 |
 | VNF | -24,6 | \+2,7 | 0 | \+3,1 | -18,8 |
 | TOTAL | \+327 | \+121,4 | \+260,6 | \+22,8 | \+731,8 |
-<!-- /tableau -->
 
-Note : les données relatives à l’AFITF ont été retraitées de l’incidence de l’indemnisation de la société Ecomouv’ consécutivement à l’abandon de l’écotaxe poids lourds (527,84 M€ en 2015, 47,08 M€ en 2016). Source : PLF 2017.
+- **Note** : les données relatives à l’AFITF ont été retraitées de l’incidence de l’indemnisation de la société Ecomouv’ consécutivement à l’abandon de l’écotaxe poids lourds (527,84 M€ en 2015, 47,08 M€ en 2016). Source : PLF 2017.
+<!-- /tableau -->
 
 Ces trois opérateurs mis à part, seules la hausse des dépenses de la SGP (hausse des effectifs, phases préparatoires aux travaux du Grand Paris Express et des subventions aux autres projets du Nouveau Grand Paris) et, dans une moindre mesure, celle des dépenses de l’ANDRA (avancement du projet CIGEO) peuvent être directement interprétées. Les dépenses de l’AFITF, retraitées de l’indemnisation de la société Ecomouv’, augmentent quant à elles de 100,9 M€.
 
@@ -2831,18 +2764,16 @@ Hors le financement de ces coûts, le niveau des paiements atteint 1972,5 M€ e
 
 Le plan de relance de la régénération routière et fluviale, lancé en 2015, s’est poursuivi en 2016 : 289 M€ ont ainsi été consacrés à la régénération routière, et 70 M€ à la régénération fluviale. Les montants consommés en 2015 et 2016, mis en regard de ceux constatés en exécution 2013 et 2014, témoignent de la montée en puissance de cette priorité.
 
-###### Tableau n° 31 : Dépenses consacrées à la régénération des réseaux routier et fluvial (2013-2016)
-
 <!-- tableau id=p115-t322 pages=115 -->
-Tableau n° 31 : Dépenses consacrées à la régénération des réseaux routier et fluvial (2013-2016)
+- **Titre** : Tableau n° 31 : Dépenses consacrées à la régénération des réseaux routier et fluvial (2013-2016)
 
 | (en M€) | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
 | Régénération du réseau routier national | 107 | 110 (+3) | 186 (+76) | 289 (+103) |
 | Régénération du réseau fluvial | 40 | 30 (-10) | 50 (+20) | 70 (+20) |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère.
+- **Source** : Cour des comptes, d’après ministère.
+<!-- /tableau -->
 
 ###### 2.5.5.5 Un niveau de dettes à SNCF Réseau en cours de résorption
 
@@ -3097,10 +3028,8 @@ La Cour ne peut que constater que les mesures adoptées en projet de loi de fina
 
 Une montée en charge du dispositif est cohérente avec l’objectif, affirmé par le Gouvernement, de renforcer les effets du CITE afin d’encourager la rénovation énergétique des logements. Pour autant, l’ampleur de cette montée en charge (+41,2 % entre 2014 et 2015, + 91,1% entre 2015 et 2016) conduit à interroger la pertinence et l’efficience de cette dépense fiscale au regard des objectifs fixés. La Cour regrette ainsi une nouvelle fois que cette dépense n’ait pas fait l’objet d’une évaluation approfondie avant sa nouvelle prorogation, tant du point de vue de son efficacité que de son efficience, en vue de s’assurer qu’elle ne génère pas des effets d’aubaine profitant au secteur du bâtiment tout en incitant efficacement les particuliers à entreprendre des démarches globales de rénovation en faveur de la transition énergétique.
 
-###### Graphique n° 22 : Évolution de la dépense fiscale « crédit d’impôt développement durable » puis « crédit d’impôt pour la transition énergétique »
-
 <!-- tableau id=p124-t468 pages=124 -->
-Graphique n° 22 : Évolution de la dépense fiscale « crédit d’impôt développement durable » puis « crédit d’impôt pour la transition énergétique »
+- **Titre** : Graphique n° 22 : Évolution de la dépense fiscale « crédit d’impôt développement durable » puis « crédit d’impôt pour la transition énergétique »
 
 |  |
 | --- |
@@ -3235,10 +3164,8 @@ Cette dérogation a été obtenue par les décisions susmentionnées des 12 mai 
 
 Or, les rétablissements de crédits liés aux redéploiements de PIA sur le programme 181 ont eu pour effet, en gestion 2016, de rendre les crédits ouverts négatifs (-43,45 M€) et la consommation négative (-65,98 M€).
 
-###### Tableau n° 32 : Incidence du redéploiement PIA sur le schéma d’exécution du programme 181
-
 <!-- tableau id=p133-t297 pages=133 -->
-Tableau n° 32 : Incidence du redéploiement PIA sur le schéma d’exécution du programme 181
+- **Titre** : Tableau n° 32 : Incidence du redéploiement PIA sur le schéma d’exécution du programme 181
 
 | En M€ en CP HT2 | Avant redéploiement PIA | Après redéploiement PIA |
 | --- | --- | --- |
@@ -3248,9 +3175,9 @@ Tableau n° 32 : Incidence du redéploiement PIA sur le schéma d’exécution d
 | - dont fonds de concours | 1,19 | nc |
 | Consommation (C) | 166,62 | -65,98 |
 | Disponible (D=B-C) | 22,52 | [22,52] |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 La Cour observe qu’en principe, les crédits ouverts sur un programme sont égaux ou supérieurs à zéro. De même, la consommation des crédits ne saurait être négative au regard des articles 8 et 9 de la LOLF.
 

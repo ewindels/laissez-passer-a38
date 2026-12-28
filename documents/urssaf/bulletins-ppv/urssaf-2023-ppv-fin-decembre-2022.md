@@ -25,10 +25,8 @@ errata: []
 
 Des jeux de données, comprenant des croisements secteurs x zones géograhiques, sont disponibles sur open.urssaf.fr.
 
-# cadrage
-
 <!-- tableau id=p002-t004 feuille=cadrage plage=A4:D8 -->
-cadrage
+- **Titre** : cadrage
 
 | champ | Montant de la prime PPV | en % | Nombre d'établissements versant la prime PPV |
 | --- | --- | --- | --- |
@@ -48,8 +46,9 @@ cadrage
 
 # tranches effectifs
 
-<!-- tableau id=p003-t003 feuille="tranches effectifs" plage=A3:H12 unite="Montants en euros" -->
-Montants en euros
+<!-- tableau id=p003-t003 feuille="tranches effectifs" plage=A3:H12 -->
+- **Titre** : Montants en euros
+- **Unité** : Montants en euros
 
 | Tranche d'effectifs de l'entreprise | Montant de PPV | Nombre d'établissements versant la PPV | Part des établissements versant la PPV | Nombre de salariés bénéficiaires de la PPV | Montant de la PPV (DI* seule) | Montant moyen PPV |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -66,10 +65,8 @@ Montants en euros
 
 * DI = données individuelles par salarié
 
-# n38
-
 <!-- tableau id=p004-t001 feuille=n38 plage=A1:G37 -->
-n38
+- **Titre** : n38
 
 | an_prime | secteur_NA38_i | grand_secteur_i | mt_dadi_510 | nbetab_dadi_510 | nbindiv_510 | B52_mttdi_tot |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -113,8 +110,9 @@ n38
 
 # secteurs
 
-<!-- tableau id=p005-t004 feuille=secteurs plage=A4:H41 unite="Montants en euros" -->
-Montants en euros
+<!-- tableau id=p005-t004 feuille=secteurs plage=A4:H41 -->
+- **Titre** : Montants en euros
+- **Unité** : Montants en euros
 
 | Secteur d'activité (nace38) | Montant de PPV | Nombre d'établissements versant la PPV | Part des établissements versant la PPV | Nombre de salariés bénéficiaires de la PPV | Montant de la PPV (DI* seule) | Montant moyen PPV |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -174,8 +172,9 @@ Montants en euros
 
 # régions
 
-<!-- tableau id=p006-t004 feuille=régions plage=A4:H22 unite="Montants en euros" -->
-Montants en euros
+<!-- tableau id=p006-t004 feuille=régions plage=A4:H22 -->
+- **Titre** : Montants en euros
+- **Unité** : Montants en euros
 
 | Région | Région | Nombre d'établissements versant la PPV | Part des établissements versant la PPV | Nombre de salariés bénéficiaires de la PPV | Montant de la PPV (DI seule) | Montant moyen PPV |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -231,10 +230,8 @@ Montants en euros
 | Total | 4 397 130 325 | 461 215 | 21,5 % | 5 479 233 | 4 323 720 354 | 789 |
 <!-- /tableau -->
 
-# sexe âge
-
 <!-- tableau id=p007-t008 feuille="sexe âge " plage=B8:K20 -->
-sexe âge
+- **Titre** : sexe âge
 
 | Sexe | Montant de la prime PPV (DI seule) | Nombre de salariés bénéficiaires de la prime PPV | Montant moyen PPV | Tranche âge | Montant de la prime PPV (DI seule) | Nombre de salariés bénéficiaires de la prime PPV | Montant moyen PPV |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -252,10 +249,8 @@ sexe âge
 |  |  |  |  | Total général | 4 323 720 354 | 5 479 233 | 789 |
 <!-- /tableau -->
 
-# distribution de la prime
-
 <!-- tableau id=p008-t004 feuille="distribution de la prime" plage=B4:D4 -->
-distribution de la prime
+- **Titre** : distribution de la prime
 
 |  |  |
 | --- | --- |
@@ -281,10 +276,8 @@ distribution de la prime
 | Total | 5 479 233 | 100,0 % | 4 323 720 354 | 100,0 % |
 <!-- /tableau -->
 
-# reg
-
 <!-- tableau id=p009-t001 feuille=reg plage=A1:M27 -->
-reg
+- **Titre** : reg
 
 | an_prime | code_region | region | code_ancienne_region | ancienne_region | mt_dadi_510 | nbetab_dadi_510 | nbindiv_510 | B52_PRI_MTPPV3m | nbindiv_510ppv3m | B52_PRI_MTPPV3p | nbindiv_510ppv3p | B52_mttdi_tot |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

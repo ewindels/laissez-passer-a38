@@ -209,10 +209,8 @@ La mission Santé présente ainsi trois caractéristiques essentielles :
 
 ## BUDGETAIRES
 
-##### Programmation et exécution
-
 <!-- tableau id=p011-t242 pages=11 -->
-Programmation et exécution
+- **Titre** : Programmation et exécution
 
 | En € | LFI | Disponibles | Consommation |
 | --- | --- | --- | --- |
@@ -289,10 +287,8 @@ Par la LFR n° 2011-900 du 29 juillet 2011 destinée à financer des mesures en 
 
 Finalement, hors gestion de la réserve, les mouvements successifs se résument comme suit :
 
-##### Programme 204 - mouvements de crédits de l’exercice 2011
-
 <!-- tableau id=p014-t399 pages=14 -->
-Programme 204 - mouvements de crédits de l’exercice 2011
+- **Titre** : Programme 204 - mouvements de crédits de l’exercice 2011
 
 |  | AE (en €) | CP (en €) |
 | --- | --- | --- |
@@ -350,10 +346,8 @@ L’insuffisance 2011 était ainsi estimée à 35 M€22, montant à hauteur duq
 
 Hors gestion de la réserve, les mouvements successifs se résument comme suit :
 
-##### Programme 183 - mouvements de crédits de l’exercice 2011
-
 <!-- tableau id=p016-t403 pages=16 -->
-Programme 183 - mouvements de crédits de l’exercice 2011
+- **Titre** : Programme 183 - mouvements de crédits de l’exercice 2011
 
 |  | AE (en €) | CP (en €) |
 | --- | --- | --- |
@@ -377,10 +371,8 @@ Pour le programme 204, l’exécution en 2011 s’établit à 543 953 064 € en
 <!-- p. 17 -->
 <!-- entete-page: MISSION SANTE 17 -->
 
-##### Programme 204 - Dépenses de l’exercice 2011 (AE en €)
-
 <!-- tableau id=p017-t191 pages=17 -->
-Programme 204 - Dépenses de l’exercice 2011 (AE en €)
+- **Titre** : Programme 204 - Dépenses de l’exercice 2011 (AE en €)
 
 | Programme 204 (AE) | Disponible après LFR et reports | Mouvements internes | Crédits au 31/12/2011 | Consommation |
 | --- | --- | --- | --- | --- |
@@ -391,14 +383,12 @@ Programme 204 - Dépenses de l’exercice 2011 (AE en €)
 | UB 5 PRS | 177 960 206 | 4 275 237 | 182 235 443 | 182 235 443 |
 | UB6 : FI-FC-DGOS AC | 118 090 000 | -4 168 074 | 113 921 926 | 109 897 080 |
 | TOTAL | 549 413 430 | 0 | 549 413 430 | 545 036 638 |
+
+- **Source** : CBCM et Chorus retraité des désengagements
 <!-- /tableau -->
 
-Source : CBCM et Chorus retraité des désengagements
-
-##### Programme 204 - Dépenses de l’exercice 2011 (CP en €)
-
 <!-- tableau id=p017-t382 pages=17 -->
-Programme 204 - Dépenses de l’exercice 2011 (CP en €)
+- **Titre** : Programme 204 - Dépenses de l’exercice 2011 (CP en €)
 
 | Programme 204 (CP) | Disponible après LFR et reports | Mouvements internes | Crédits au 31/12/2011 | Dépenses |
 | --- | --- | --- | --- | --- |
@@ -409,9 +399,9 @@ Programme 204 - Dépenses de l’exercice 2011 (CP en €)
 | UB 5 PRS | 177 960 206 | 4 275 237 | 182 235 443 | 182 235 443 |
 | UB6 : FI-FC-DGOS AC | 119 182 000 | -4 159 850 | 115 022 150 | 110 263 501 |
 | TOTAL | 552 140 833 | 0 | 552 140 833 | 547 327 558 |
-<!-- /tableau -->
 
-Source: CBCM et Chorus
+- **Source** : CBCM et Chorus
+<!-- /tableau -->
 
 L’excédent de la formation initiale, plus important que prévu, a permis une moindre diminution de la dotation des ARS destinée aux plans régionaux de santé. Une partie des crédits reste toutefois non consommée en fin d’exercice.
 
@@ -424,10 +414,8 @@ Les crédits non utilisés en 2011 sur les frais de justice ont permis d’absor
 
 Pour le programme 183, l’exécution en 2011 au titre du programme 183 s’établit à 677 133 761 € en AE et à 678 689 138 € en CP. La consommation enregistrée pour cet exercice fait, par construction, ressortir un taux d’exécution voisin de 99,9 % par rapport aux crédits disponibles.
 
-##### Programme 183 - Dépenses de l’exercice 2011 (CP en €)
-
 <!-- tableau id=p018-t258 pages=18 -->
-Programme 183 - Dépenses de l’exercice 2011 (CP en €)
+- **Titre** : Programme 183 - Dépenses de l’exercice 2011 (CP en €)
 
 | Programme 183 (CP en €) | Disponible après LFR et reports | Mouvements internes | Crédits au 31/12/2011 | Dépenses |
 | --- | --- | --- | --- | --- |
@@ -448,10 +436,8 @@ Mais la dépense réelle (de la CNAMTS) liée à l’AME de droit commun est lar
 <!-- p. 19 -->
 <!-- entete-page: MISSION SANTE 19 -->
 
-##### Dépenses AME de droit commun (en M€)
-
 <!-- tableau id=p019-t191 pages=19 -->
-Dépenses AME de droit commun (en M€)
+- **Titre** : Dépenses AME de droit commun (en M€)
 
 |  | Dette vis-à-vis CNAMTS au 31/12/2010 | Exécution 2011 | Dette vis à vis CNAMTS au 31/12/2011 |
 | --- | --- | --- | --- |
@@ -478,10 +464,8 @@ pour les programmes 204 et 183) et 2 % en CP (respectivement de -4,8 % et +9,1 %
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-##### Evolution des dépenses de la mission par rapport à 2010 (en M€ et %)
-
 <!-- tableau id=p020-t191 pages=20 -->
-Evolution des dépenses de la mission par rapport à 2010 (en M€ et %)
+- **Titre** : Evolution des dépenses de la mission par rapport à 2010 (en M€ et %)
 
 |  | 2010 › LFI | 2010 › Exécut ion | 2010 › Exéc/ LFI % | 2011 › LFI | 2011 › Exécut ion | 2011 › Exéc/ LFI % | 2011/2010 › LFI | 2011/2010 › Exécuti on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -525,7 +509,7 @@ Les CP consommés sont, comme les AE, en hausse de 3 % par rapport à 2010 mais 
 <!-- p. 22 -->
 
 <!-- tableau id=p022-t164 pages=22 -->
-22 COUR DES COMPTES Evolution des dépenses 2007 - 2011
+- **Titre** : 22 COUR DES COMPTES Evolution des dépenses 2007 - 2011
 
 | AE en 183 204 171 228 136 | 2007 › M€ par programme 398,0 270,1 102,2 341,9 33,5 | 2008 › 607,1 270,7 110,5 177,9 27,4 | 2009 › 917,3 806,8 122,9 | 2010 › 682,9 379,4 118,7 | 2011 › 677,1 544,0 | 2011/2010 › -0,85% 43,37% | 2011/2008 › 11,54% 100,96% | 2011/2007 › 70,12% 101,40% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,10 +554,8 @@ Mais, compte tenu de l’importante contrainte budgétaire qui a pesé sur la mi
 
 Les emplois affectés à la mission Santé étant rassemblés dans le programme 124 de la mission Solidarité, insertion et égalité des chances, leur gestion n’est pas du ressort des responsables de programmes (DGS et DSS).
 
-##### Prévision et réalisation du plafond d’emplois
-
 <!-- tableau id=p024-t363 pages=24 -->
-Prévision et réalisation du plafond d’emplois
+- **Titre** : Prévision et réalisation du plafond d’emplois
 
 | ETPT | 2009 › Prévision | 2009 › Réalisation | 2010 › Prévision | 2010 › Réalisation | 2011 › Prévision | 2011 › Réalisation | 2012 › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,10 +652,8 @@ Pour le BOP « modernisation de l’offre de soins », comme pour le BOP AME du 
 
 ##### La mission Santé au regard du budget triennal 2009 – 2011 (en AE et
 
-##### CP Md€)
-
 <!-- tableau id=p028-t304 pages=28 -->
-CP Md€)
+- **Titre** : CP Md€)
 
 |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -689,9 +669,9 @@ CP Md€)
 | Écart cumulé 2009-2011 entre crédits ouverts et plafonds du triennal (3)=(2)-(1) | 0,91 | 0,94 | 0,98 |
 | Dépenses de la mission hors fonds de concours (4) | 1,95 | 1,19 | 1,23 |
 | Écart cumulé 2009-2011 entre dépenses et plafonds du triennal (5) = (4)-(1) | 0,80 | 0,82 | 0,86 |
-<!-- /tableau -->
 
-Source : DAFJS
+- **Source** : DAFJS
+<!-- /tableau -->
 
 Les crédits ouverts ont chaque année excédé le plafond prévu par le budget triennal, mais les CP ont davantage dérivé que les AE la première année (0,82 Md€ en AE et 0,91 Md€ en CP) et le sens s’est interverti la deuxième (0,77 Md€ en AE et 0,03 Md€ en CP). L’année 2011 fut plus proche du respect des plafonds, que ce soit en AE (+ 0,05 Md€) ou en CP (+0,04 Md€).
 
@@ -712,10 +692,8 @@ On note en outre que l’année 2009 a été « exceptionnelle » du fait de la 
 
 ##### La mission Santé au regard du budget triennal 2011 – 2013 (en AE et
 
-##### CP Md€)
-
 <!-- tableau id=p029-t542 pages=29 -->
-CP Md€)
+- **Titre** : CP Md€)
 
 | AE en Md€ | 2011 | 2012 |  | 2013 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -754,7 +732,7 @@ Le nombre total des dépenses fiscales rattachées à la mission Santé est de 1
 <!-- p. 31 -->
 
 <!-- tableau id=p031-t172 pages=31 -->
-31 COUR DES COMPTES Les dépenses fiscales de la mission Santé
+- **Titre** : 31 COUR DES COMPTES Les dépenses fiscales de la mission Santé
 
 |  | Dépenses fiscales principales totales rattachées à la mission Santé › Nbre dispositifs | Dépenses fiscales principales totales rattachées à la mission Santé › Montant (en M€) | Dépenses fiscales subsidiaires totales rattachées à la mission Santé › Nbre dispositifs | Dépenses fiscales subsidiaires totales rattachées à la mission Santé › Montant (en M€) | Dépenses fiscales totales rattachées à la mission Santé › Nbre dispositifs | Dépenses fiscales totales rattachées à la mission Santé › Montant (en M€) | Poids relatif des dépenses fiscales dans le total de la mission Santé*** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -765,14 +743,11 @@ Le nombre total des dépenses fiscales rattachées à la mission Santé est de 1
 | 2011** | 10 | 1 686,00 | 6 | 10 | 16 | 1 696 | 58,13% |
 | Évolution sur 5 ans | -2 | -2 467,00 | 1 | -18,00 | -1 | -2 485,00 | -19% |
 
-* Le programme 204 intègre en 2009 le programme 228 et en 2011 le programme 171. Les données 2007 et 2008 intègrent les dépenses fiscales des programmes 204, 228 et 171. Les données 2009 et 2010 intègrent les dépenses fiscales des programmes 204 et 171.
-
-** LFI pour les dépenses fiscales, exécution pour les dépenses budgétaires
-
-*** Dépenses fiscales / (dépenses budgétaires + dépenses fiscales)
+- **Note** : * Le programme 204 intègre en 2009 le programme 228 et en 2011 le programme 171. Les données 2007 et 2008 intègrent les dépenses fiscales des programmes 204, 228 et 171. Les données 2009 et 2010 intègrent les dépenses fiscales des programmes 204 et 171.
+- **Note** : ** LFI pour les dépenses fiscales, exécution pour les dépenses budgétaires
+- **Note** : *** Dépenses fiscales / (dépenses budgétaires + dépenses fiscales)
+- **Source** : Données RAP de l'année concernée à périmètre constant 2011
 <!-- /tableau -->
-
-Source : Données RAP de l'année concernée à périmètre constant 2011
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -795,10 +770,8 @@ Le Comité d’évaluation des dépenses fiscales et des niches sociales, a not�
 
 ### C - LES DEPENSES D’INTERVENTION
 
-##### Les dépenses d’intervention en AE et CP de la mission Santé (en €)
-
 <!-- tableau id=p032-t537 pages=32-33 -->
-Les dépenses d’intervention en AE et CP de la mission Santé (en €)
+- **Titre** : Les dépenses d’intervention en AE et CP de la mission Santé (en €)
 
 |  | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -860,10 +833,8 @@ Le Fonds CMU, financé par une contribution des organismes complémentaires et, 
 
 35 COUR DES COMPTES
 
-##### Evolution des dépenses de titre 6 par type de dispositif
-
 <!-- tableau id=p035-t176 pages=35 -->
-Evolution des dépenses de titre 6 par type de dispositif
+- **Titre** : Evolution des dépenses de titre 6 par type de dispositif
 
 | Prog. | Dispositifs | Bénéficiaires | Indicateur de rigidité (1) | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1020,10 +991,8 @@ Mais il ne faut pas oublier qu’une part essentielle de la mission des ARS cons
 
 41
 
-##### Budget consolidé des ARS en 2011
-
 <!-- tableau id=p041-t209 pages=41 -->
-Budget consolidé des ARS en 2011
+- **Titre** : Budget consolidé des ARS en 2011
 
 | BUDGETS ARS 2011 (cumulé), en M€ | BUDGETS ARS 2011 (cumulé), en M€ | BUDGETS ARS 2011 (cumulé), en M€ | BUDGETS ARS 2011 (cumulé), en M€ |
 | --- | --- | --- | --- |
@@ -1061,10 +1030,8 @@ La réduction des dépenses de fonctionnement s’est effectuée sur la base des
 
 Le détail de l’exécution 2010 (2 603 ETP sous plafond) et des plafonds fixés en LFI pour 2011 (2 657 ETP) et 2012 (2 660 ETP) est indiqué dans le tableau ci-après.
 
-##### Programme 204 - Évolution des ETP rémunérés par les opérateurs
-
 <!-- tableau id=p042-t306 pages=42 -->
-Programme 204 - Évolution des ETP rémunérés par les opérateurs
+- **Titre** : Programme 204 - Évolution des ETP rémunérés par les opérateurs
 
 | Opérateurs de la mission | 2010 sous plafond | 2010 hors plafond | 2011 sous plafond | 2011 hors plafond | 2012 sous plafond | 2012 hors plafon d |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1080,9 +1047,9 @@ Programme 204 - Évolution des ETP rémunérés par les opérateurs
 | InVS | 402 | 5 | 427 | 17 | 415 | 9 |
 | Fonds CMU | 9 |  | 9 |  | 9 |  |
 | Total | 2 603 | 60 | 2 657 | 79 | 2 660 | 84 |
-<!-- /tableau -->
 
-Source : RAP 2010 – PAP 2011 et 2012
+- **Source** : RAP 2010 – PAP 2011 et 2012
+<!-- /tableau -->
 
 L’exécution 2011 a été de 2 601 ETP sous plafond (2 592 pour le programme 204 et 9 pour le programme 183).
 

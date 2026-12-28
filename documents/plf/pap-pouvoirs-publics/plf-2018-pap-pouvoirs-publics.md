@@ -225,7 +225,7 @@ Les prévisions budgétaires 2018 s’appuient sur des hypothèses conjuguant, d
 ### DEPENSES
 
 <!-- tableau id=p014-t176 pages=14 -->
-Les dépenses sont ventilées en quatre grandes catégories :
+- **Titre** : Les dépenses sont ventilées en quatre grandes catégories :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -504,10 +504,8 @@ Le surplus de dépenses prévu en 2018 par rapport à cette dotation sera financ
 
 Le tableau suivant détaille l’évolution des prévisions de charges et de ressources d’une année sur l’autre :
 
-### Budget de l’Assemblée nationale
-
 <!-- tableau id=p023-t169 pages=23 -->
-Budget de l’Assemblée nationale
+- **Titre** : Budget de l’Assemblée nationale
 
 |  |  | Budget 2016 | Réalisé 2016 | Taux d’exécution | Budget 2017 | Budget 2018 | Variations 2018/2017 › en valeur absolue | Variations 2018/2017 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -533,9 +531,9 @@ Budget de l’Assemblée nationale
 | IV – Produits divers |  | 3 871 000 | 5 236 522 | 135,28 % | 4 087 250 | 3 713 840 | -373 410 | -9,14 % |
 | V – Prélèvement sur les disponibilités |  | 14 957 918 | 1 140 698 | 7,63 % | 62 785 148 | 28 458 999 | -34 326 149 | -54,67 % |
 | DOTATION (III - IV - V) |  | 517 890 000 | 517 890 000 | 100,00 % | 517 890 000 | 517 890 000 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
@@ -544,19 +542,17 @@ Source : Assemblée nationale
 
 Pour mémoire, s’agissant des charges, l’exécution du budget entre les exercices 2013 et 2016 est la suivante :
 
-### Évolution des charges de l’Assemblée nationale
-
 <!-- tableau id=p024-t201 pages=24 -->
-Évolution des charges de l’Assemblée nationale
+- **Titre** : Évolution des charges de l’Assemblée nationale
 
 | (en M€) | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
 | Fonctionnement | 518,31 | 505,29 | 507,99 | 506,23 |
 | Investissement | 12,31 | 14,09 | 17,19 | 18,04 |
 | Charges totales | 530,62 | 519,39 | 525,18 | 524,27 |
-<!-- /tableau -->
 
-Source : Assemblée nationale NB : dépenses constatées
+- **Source** : Assemblée nationale NB : dépenses constatées
+<!-- /tableau -->
 
 ### SECTION DE FONCTIONNEMENT
 
@@ -781,10 +777,8 @@ L’adoption par le bureau du Sénat le 17 mars 2016 du nouveau règlement budg�
 
 ### L’exécution 2016
 
-#### Evolution des dépenses constatées du Sénat :
-
 <!-- tableau id=p031-t440 pages=31 -->
-Evolution des dépenses constatées du Sénat :
+- **Titre** : Evolution des dépenses constatées du Sénat :
 
 | (en M€) | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -816,10 +810,8 @@ En regard, le maintien au même niveau de la dotation de l’État conduit le S�
 
 Dans ce contexte, la dotation de l’État pour 2017, maintenue au niveau des années antérieures, ne couvre que 89,1 % des dépenses prévisionnelles de l’exercice contre 97,3 % durant l’exercice précédent. Cet apport permet au Sénat de couvrir la totalité de ses dépenses de fonctionnement hors renouvellement et 1,21 % du coût des investissements (ou 98,5 % des dépenses de fonctionnement renouvellement inclus).
 
-### Crédits et exécution du budget (ensemble des trois actions), 2016-2018
-
 <!-- tableau id=p032-t339 pages=32 -->
-Crédits et exécution du budget (ensemble des trois actions), 2016-2018
+- **Titre** : Crédits et exécution du budget (ensemble des trois actions), 2016-2018
 
 |  | Budget 2016 | Exécuté 2016 | Taux d’exécution | Budget 2017 | Budget 2018 | Variation 2017/2016 › en valeur | Variation 2017/2016 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,9 +830,9 @@ Crédits et exécution du budget (ensemble des trois actions), 2016-2018
 | Produits | 5 045 200 | 6 947 596 | 137,71 % | 10 320 600 | 5 425 180 | -4 895 420 | -47,43 % |
 | Prélèvement sur les disponibilités | 3 895 110 | -5 643 726 | -144,89 % | 29 299 464 | 22 239 064 | -7 060 400 | -24,10 % |
 | Dotation du budget de l’État | 323 584 600 | 323 584 600 | 100,00 % | 323 584 600 | 323 584 600 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 La baisse des investissements, qui s’établiraient à 28 M€ (contre 35,05 M€ en 2017) contribue à hauteur d’environ 60 % à la baisse des dépenses prévue pour 2018 (-12 M€ par rapport au budget 2017 mais +26,4 M€ par rapport aux consommations de crédits en 2016, soit une hausse de l’ordre de 8,1 %), qui les portera à 351,2 M€. Le rythme de ces investissements reste néanmoins supérieur aux années antérieures à 2017 (7,9 M€ de dépenses exécutées en 2016, 17 M€ en 2015).
 
@@ -856,7 +848,7 @@ Le maintien au même niveau de la dotation de l’État amène à :
 ### Les évolutions des trois actions
 
 <!-- tableau id=p033-t158 pages=33 -->
-Répartition des crédits inscrits aux budgets :
+- **Titre** : Répartition des crédits inscrits aux budgets :
 
 |  | Ensemble 2017 | Ensemble 2018 | Sénat 2017 | Sénat 2018 | Jardin 2017 | Jardin 2018 | Musée 2017 | Musée 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -879,10 +871,8 @@ L’action n° 1 représente 96,4 % des dépenses et recettes de la mission, pou
 
 La dotation de l’État qui est versée au Sénat au titre de sa mission institutionnelle est reconduite en 2018 à 311 627 700 €. Avec un prélèvement sur les disponibilités, prévu à 22 331 239 € et des produits de 4 891 180 €, les crédits dont disposera le Sénat pour ses missions institutionnelles s’élèveront en 2018 à 338 850 119 €, hors reports de crédits.
 
-### Crédits et exécution du budget de l’action « Sénat »
-
 <!-- tableau id=p034-t244 pages=34 -->
-Crédits et exécution du budget de l’action « Sénat »
+- **Titre** : Crédits et exécution du budget de l’action « Sénat »
 
 |  | Budget 2016 | Exécuté 2016 | Taux d’exécution | Budget 2017 | Budget 2018 | Variation 2018 / 2017 › en valeur | Variation 2018 / 2017 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,9 +899,9 @@ Crédits et exécution du budget de l’action « Sénat »
 | Produits | 4 568 200 | 6 150 452 | 134,64 % | 9 838 600 | 4 891 180 | -4 947 420 | -50,29 % |
 | Prélèvement sur les disponibilités | 3 407 410 | -4 860 558 | -142,65 % | 29 328 864 | 22 331 239 | -6 997625 | -23,86 % |
 | Dotation du budget de l’État | 311 627 700 | 311 627 700 | 100,00 % | 311 627 700 | 311 627 700 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 35 -->
@@ -1034,10 +1024,8 @@ Les immobilisations financières mobilisables du Sénat (Réserve Spéciale d'in
 
 Le Jardin du Luxembourg fait partie du domaine immobilier géré par le Sénat ouvert au public.
 
-### Crédits et exécution du budget de l’action « Jardin du Luxembourg »
-
 <!-- tableau id=p039-t205 pages=39 -->
-Crédits et exécution du budget de l’action « Jardin du Luxembourg »
+- **Titre** : Crédits et exécution du budget de l’action « Jardin du Luxembourg »
 
 |  | Budget 2016 | Exécuté 2016 | Taux d’exécution | Budget 2017 | Budget 2018 | Variation 2018 / 2017 › en valeur | Variation 2018 / 2017 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1058,9 +1046,9 @@ Crédits et exécution du budget de l’action « Jardin du Luxembourg »
 | Produits | 227 000 | 549 369 | 242,01 % | 232 000 | 287 000 | 55 000 | 23,71 % |
 | Prélèvement sur les disponibilités | 617 700 | -596 150 | -96,51 % | 87 000 | -12 875 | -99 875 | -114,80 % |
 | Dotation du budget de l’État | 11 956 900 | 11 956 900 | 100,00 % | 11 956 900 | 11 956 900 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 Le budget 2018 est fixé à 12 231 025 €, soit une diminution de 0,4 % par rapport au budget 2017 et 2,7 % de plus que l’exécuté 2016.
 
@@ -1079,10 +1067,8 @@ Les produits, qui étaient de 232 000 € au budget 2017, progressent de 23,7 % 
 
 ### ACTION n° 03 : Musée du Luxembourg
 
-### Crédits et exécution du budget de l’action « Musée du Luxembourg »
-
 <!-- tableau id=p040-t165 pages=40 -->
-Crédits et exécution du budget de l’action « Musée du Luxembourg »
+- **Titre** : Crédits et exécution du budget de l’action « Musée du Luxembourg »
 
 |  | Budget 2016 | Exécuté 2016 | Taux d’exécution | Budget 2017 | Budget 2018 | Variation 2018 / 2017 › en valeur | Variation 2018 / 2017 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1096,9 +1082,9 @@ Crédits et exécution du budget de l’action « Musée du Luxembourg »
 | Produits | 250 000 | 247 774 | 99,11 % | 250 000 | 247 000 | -3 000 | -1,20 % |
 | Prélèvement sur les disponibilités | -130 000 | -187 017 | 143,86 % | -116 400 | -79 300 | 37 100 | -31,87 % |
 | Dotation du budget de l’État |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 La gestion du Musée du Luxembourg a été confiée en 2010 à la Réunion des Musées nationaux (RMN) dans le cadre d’une délégation de service public.
 
@@ -1138,7 +1124,7 @@ L’impact du non cumul des mandats sur l’évolution des pratiques parlementai
 ### Projections budgétaires triennales 2018-2020
 
 <!-- tableau id=p041-t327 pages=41 -->
-en M€
+- **Titre** : en M€
 
 | Dépenses | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -1150,17 +1136,15 @@ en M€
 | Produits | 323,6 | 323,6 | 323,6 |
 | Prélèvement sur disponibilités | 22,2 | 15,5 | 11,1 |
 | Total (en dépenses et en recettes) | 351,2 | 345,5 | 341,1 |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
-## LA CHAÎNE PARLEMENTAIRE
-
 <!-- tableau id=p042-t141 pages=42 -->
-LA CHAÎNE PARLEMENTAIRE
+- **Titre** : LA CHAÎNE PARLEMENTAIRE
 
 |  |
 | --- |
@@ -1209,7 +1193,7 @@ Le bouclage budgétaire 2018 ne repose plus sur des prévisions d’augmentation
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p043-t585 pages=43 -->
-Le tableau suivant récapitule les crédits demandés pour 2018 par l’Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2018 par l’Assemblée nationale et le Sénat :
 
 | (en €) | Réalisation 2015 | Dotation 2016 | Dotation 2017 | Dotation 2018 | Variation 2018 / 2017 › en valeur absolue | Variation 2018 / 2017 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1230,8 @@ Le budget consacré aux membres est reconduit à l’identique. Les dépenses de
 
 Les dépenses d’investissement, en augmentation, correspondent en particulier à des investissements informatiques et à la restauration de différents espaces du Conseil constitutionnel (salle de réunion et bureaux du troisième étage, une partie du grand salon), pour un montant de 1,703 M€ (1,575 M€ en 2017).
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2018 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p046-t412 pages=46 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2018 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2018 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |

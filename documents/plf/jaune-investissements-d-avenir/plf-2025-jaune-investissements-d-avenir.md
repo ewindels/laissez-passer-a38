@@ -831,10 +831,8 @@ Subventions Fonds propres
 <!-- p. 33 -->
 <!-- entete-page: PLF 2025 BILAN DE LA MISE EN ŒUVRE Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 33 -->
 
-#### TABLEAU 1 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
-
 <!-- tableau id=p033-t137 pages=33 -->
-TABLEAU 1 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
+- **Titre** : TABLEAU 1 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
 
 | ACTIONS PIA 1 | Opérateurs LFR 2010 | Opérateurs LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 1er janvier 2017 | 1er janvier 2018 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 30-juin-23 30-juin-24 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 30-juin-23 30-juin-24 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 30-juin-23 30-juin-24 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 30-juin-23 30-juin-24 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 30-juin-23 30-juin-24 | 30-juin-19 30-juin-20 30-juin-21 30-juin-22 30-juin-23 30-juin-24 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -889,10 +887,8 @@ TABLEAU 1 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
 <!-- p. 34 -->
 <!-- entete-page: 34 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2025 -->
 
-#### TABLEAU 2 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
-
 <!-- tableau id=p034-t137 pages=34 -->
-TABLEAU 2 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
+- **Titre** : TABLEAU 2 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 
 | ACTIONS PIA 2 › Démonstrateurs de la transition écologique et énergétique Vehicules du futur 2 IDEX Equipex Instituts Convergences Soutien aux technologies génériques (Ket's) Recherche hospitalo-universitaire Internats de la réussite | Opérateur › ADEME ADEME ANR ANR ANR ANR ANR ANRU | LFI 2014 800 200 3 100 365 0 150 400 150 100 335 330 410 425 300 | Fin 2014 800 200 3 100 365 0 60 350 138 84 321 314 401 425 300 | Fin 2015 800 200 3 100 350 0 24 590 88 84 321 314 401 700 400 | Mi 2016 800 200 3 100 155 195 24 590 88 84 321 314 401 700 400 | au 01/01/201 7 800 170 3 108 192 226 0 590 14 94 321 314 401 700 340 | Au 01/01/201 8 800 170 3 108 243 226 0 590 14 94 321 314 401 700 340 | Au 30/06/201 9 800 170 3 108 264 226 0 590 14 94 321 331 401 700 340 | Au 30/06/202 0 774 170 3 100 264 226 0 590 14 94 251 331 401 700 340 | Au 30/06/202 1 774 170 3 100 264 226 0 590 14 94 251 331 401 700 336 | Au 30/06/202 2 734 210 3 100 264 226 0 590 14 94 251 265 401 700 336 | Au 30/06/202 3 734 210 3 100 264 226 0 590 14 94 251 265 401 700 336 | Au 30/06/202 4 760 210 3 100 264 226 0 590 14 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,10 +912,8 @@ TABLEAU 2 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 <!-- p. 35 -->
 <!-- entete-page: PLF 2025 BILAN DE LA MISE EN ŒUVRE Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 35 -->
 
-#### TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
-
 <!-- tableau id=p035-t118 pages=35 -->
-TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
+- **Titre** : TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
 
 | PIA 1 et 2 - missions et programmes | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1023,10 +1017,8 @@ Les enveloppes du PIA 3 n’ont évolué qu’à la marge et n’ont pas connu d
 <!-- p. 37 -->
 <!-- entete-page: PLF 2025 BILAN DE LA MISE EN ŒUVRE Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 37 -->
 
-#### TABLEAU 5 : REPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 31 AOUT 2024
-
 <!-- tableau id=p037-t133 pages=37 -->
-TABLEAU 5 : REPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 31 AOUT 2024
+- **Titre** : TABLEAU 5 : REPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 31 AOUT 2024
 
 | 40 345 38 116 424.1 Programmes et équipements prioritaires de recherche 424.2 Maturation de technologies, R&D, valorisation de la recherche 424.3 Démonstration en conditions réelles, amorçage et premières commerciales 424.4 Soutien au déploiement 424.5 Accélération de la croissance (fonds propres) 424.6 Industrialisation et déploiement P424 - Financement des investissements stratégiques AE consommées au 31/08/2024 Mission "Investir pour la France 2030" en M€ Outil Répartition LFI* › P425 - Financement structurel des écosystèmes d'innovation | 3 000 2 934 7 500 10 465 3 498 12 948 › 10 103 3 100 4 003 | 3 000 2 870 6 647 9 533 2 366 13 700 › 9 983 3 100 3 883 | Enveloppe affectée par opérateur au 31 août 2024 Autres Ademe ANR BPI CDC (Etat) 8 400 5 820 20 775 2 260 1 639 - 3 000 - - 200 870 1 800 - 57 1 450 150 3 475 750 1 460 1 600 1 800 4 910 1 200 73 - - 2 350 - 49 5 150 - 8 240 310 - 2 850 5 908 1 225 - - 2 850 - 250 - - 3 808 75 | Enveloppe affectée par opérateur au 31 août 2024 Autres Ademe ANR BPI CDC (Etat) 8 400 5 820 20 775 2 260 1 639 - 3 000 - - 200 870 1 800 - 57 1 450 150 3 475 750 1 460 1 600 1 800 4 910 1 200 73 - - 2 350 - 49 5 150 - 8 240 310 - 2 850 5 908 1 225 - - 2 850 - 250 - - 3 808 75 | Enveloppe affectée par opérateur au 31 août 2024 Autres Ademe ANR BPI CDC (Etat) 8 400 5 820 20 775 2 260 1 639 - 3 000 - - 200 870 1 800 - 57 1 450 150 3 475 750 1 460 1 600 1 800 4 910 1 200 73 - - 2 350 - 49 5 150 - 8 240 310 - 2 850 5 908 1 225 - - 2 850 - 250 - - 3 808 75 | Enveloppe affectée par opérateur au 31 août 2024 Autres Ademe ANR BPI CDC (Etat) 8 400 5 820 20 775 2 260 1 639 - 3 000 - - 200 870 1 800 - 57 1 450 150 3 475 750 1 460 1 600 1 800 4 910 1 200 73 - - 2 350 - 49 5 150 - 8 240 310 - 2 850 5 908 1 225 - - 2 850 - 250 - - 3 808 75 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1108,7 +1100,7 @@ En 2019, en plus des redéploiements listés infra, 200 M€ en AE sur le volet 
 <!-- /tableau -->
 
 <!-- tableau id=p039-t588 pages=39 -->
-3 Territoires d'innovation pédagogique (TIP) CDC 421 1&2 Espace et satellites CNES 193 18
+- **Titre** : 3 Territoires d'innovation pédagogique (TIP) CDC 421 1&2 Espace et satellites CNES 193 18
 
 | Redéploiements 2020 › Ressource › PIA | Redéploiements 2020 › Ressource › Actions | Redéploiements 2020 › Ressource › Opérateur | Redéploiements 2020 › Ressource › Programme | Redéploiements 2020 › Destination › PIA | Redéploiements 2020 › Destination › Actions | Redéploiements 2020 › Destination › Opérateur | Redéploiements 2020 › Destination › Programme | Redéploiements 2020 › en M€ › Subventions | Redéploiements 2020 › en M€ › Avances remboursables | Redéploiements 2020 › en M€ › Fonds propres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1511,7 +1503,7 @@ Afin de limiter ces deux biais, il est proposé d’appliquer une logique combin
 Par ailleurs, les retours liés à l’action « Recherche aéronautique » sont plus spécifiques car ils correspondent à des redevances sur chiffre d’affaires. La prévision actualisée fournie au 30 août 2024 par l’opérateur figure dans le tableau infra.
 
 <!-- tableau id=p050-t326 pages=50 -->
-Enfin, les retours des actions considérés comme non significatifs (inférieurs à 500 K€ au total sur la période) ne sont pas présentés par souci de lisibilité.
+- **Titre** : Enfin, les retours des actions considérés comme non significatifs (inférieurs à 500 K€ au total sur la période) ne sont pas présentés par souci de lisibilité.
 
 | Volet Aides d'Etat (remboursement AR + intérêts / redevances / autres recettes) En M€ › Actions | Opérateur | ROI Réalisé › 2011-2023 | ROI prévisionnel › 2024 | ROI prévisionnel › 2025 | ROI prévisionnel › 2026-2028 | ROI prévisionnel › 2029-2031 | ROI prévisionnel › >2032 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1588,7 +1580,7 @@ Certains projets pour lesquels l’État attendait des retours financiers ont d�
 <!-- entete-page: 52 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2025 -->
 
 <!-- tableau id=p052-t146 pages=52 -->
-Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul, hors SATT dont la gestion a été confiée à Bpifrance depuis 2019) :
+- **Titre** : Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul, hors SATT dont la gestion a été confiée à Bpifrance depuis 2019) :
 
 |  |  |  |
 | --- | --- | --- |
@@ -1683,7 +1675,7 @@ Compte tenu de l’importance croissante de l’évaluation de la politique d’
 Également, la nouvelle gouvernance de France 2030 généralise le recours à des experts dans le cadre des
 
 <!-- tableau id=p055-t445 pages=55 -->
-Frais de gestion des opérateurs -France 2030
+- **Titre** : Frais de gestion des opérateurs -France 2030
 
 | Frais de gestion constatés | CDC › 2021/22 | CDC › 2023 | ADEME* › 2021/22 | ADEME* › 2023 | BPI** › 2020/22 | BPI** › 2023 | ANR*** › 2021/2022 | ANR*** › 2023 | CNES › 2022/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1704,9 +1696,9 @@ Frais de gestion des opérateurs -France 2030
 | Commission de gestion ADEME Invest | - |  | 360 350 | 466 344 | - |  |  |  |  |
 | total | 26 930 707 | 29 712 294 | 22 028 667 | 27 993 285 | 36 188 129 | 31 713 720 | 14 350 759 | 18 745 061 | 4 541 480 |
 
-*La  convention financière de l'ADEME couvre les frais de gestion de tous  les PIA et France 2030
+- **Note** : ** Les frais de gestion liés aux aides guichet sont en cours d'intégration
 
-** Les frais de gestion liés aux aides guichet sont en cours d'intégration
+*La  convention financière de l'ADEME couvre les frais de gestion de tous  les PIA et France 2030
 
 ***La convention financière avec l'ANR a été signée et publiée au JORF en juillet 2024 - elle regroupe en les frais de gestion de France 2030 et du PIA 3 à partir de 2023 comités de sélection qui peuvent être rémunérés ; la convention financière encadre cette rémunération sur la base d’un forfait.
 <!-- /tableau -->
@@ -2770,7 +2762,7 @@ Le volet régionalisé de France 2030, qui s’étend de 2021 à 2025, se décli
 Au 30 juin 2024, 17 Régions ont signé une convention France 2030 Régionalisé avec l’Etat : 400 M€ qui ont été engagés par l’Etat (autant par les Régions) sur une enveloppe de 500 M€, soit au total un engagement de 800 M€ au total sur les 1 Md€ cible.
 
 <!-- tableau id=p096-t625 pages=96-97 -->
-A date (30/06/2024), 17 conventions ont été signées sur France 2030 régionalisé
+- **Titre** : A date (30/06/2024), 17 conventions ont été signées sur France 2030 régionalisé
 
 | Région | Montant Etat en € | Montant Etat + Région en € | Aides engagées au 30 juin 2024 |
 | --- | --- | --- | --- |
@@ -2959,10 +2951,8 @@ L’exercice 2023 aura vu une accélération significative du déploiement du pl
 
 D’après les prévisions de déploiement, le volume des engagements devrait rester soutenu en 2024 et en 2025 avec un volume total d’interventions évalué à 8 Md€ avant de décliner à partir de 2026. Le tableau présente les projections à partir de 2024 excluant les fonds propres.
 
-#### Prévisions d’engagements (PIA 4-France 2030)
-
 <!-- tableau id=p104-t325 pages=104 -->
-Prévisions d’engagements (PIA 4-France 2030)
+- **Titre** : Prévisions d’engagements (PIA 4-France 2030)
 
 |  | 2021-2023 | 2024 (p) | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -2976,7 +2966,7 @@ Décaissements
 Les prévisions d’évolution des décaissements découlent de la prévision des engagements : hormis les dotations décennales finançant des projets de recherche et les interventions en fonds propres qui sont décaissées en même temps que l’engagement au profit de l’opérateur réalisant l’investissement en fonds propres, l’aide apportée en projets est décaissée le plus souvent en 3 à 5 ans. Ainsi, la prévision de décaissements totaux s’élève à 7,5 Md € en 2024 et à 9,3 Md € en 2025.
 
 <!-- tableau id=p104-t537 pages=104 -->
-Prévisions de décaissements aux bénéficiaires (hors fonds propres)
+- **Titre** : Prévisions de décaissements aux bénéficiaires (hors fonds propres)
 
 |  | 2024 (p) | 2025 (p) | 2026 (p) | 2027 (p) |
 | --- | --- | --- | --- | --- |
@@ -3006,10 +2996,8 @@ Le périmètre de ce premier chapitre couvre une partie des actions anciennement
 
 À titre liminaire, le tableau infra récapitule les aspects financiers (hors frais de gestion) au 30 juin 2024 des actions de cette partie.
 
-#### Aspects financiers au 30 juin 2024 (hors frais de gestion)
-
 <!-- tableau id=p106-t464 pages=106 -->
-Aspects financiers au 30 juin 2024 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2024 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateu r | Enveloppe | Engage ments | Contra ctualisa tions | Décaiss ements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3305,10 +3293,8 @@ Cette deuxième section détaille les actions ayant vocation à restructurer le 
 
 Les aspects financiers généraux (hors frais de gestion) de ces actions sont résumés dans le tableau infra au 30 juin 2024. Les enveloppes et aspects financiers relatifs aux Initiatives et aux laboratoires d’excellence peuvent varier des éléments détaillés ci-après selon le périmètre choisi. Par convention, les IDEFI sont intégrés dans les enveloppes des IDEX de même que certains LABEX.
 
-#### Aspects financiers au 30 juin 2024 (hors frais de gestion)
-
 <!-- tableau id=p117-t322 pages=117 -->
-Aspects financiers au 30 juin 2024 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2024 (hors frais de gestion)
 
 | Actions En M€ | PI A | Opérateu r | Envelopp e | Engagements * › DNC | Engagements * › DC | Contractualisation s › DNC | Contractualisation s › DC | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3412,10 +3398,8 @@ Une évaluation avec un go/no go à mi-parcours était prévue contractuellement
 <!-- p. 121 -->
 <!-- entete-page: PLF 2025 MISE EN ŒUVRE DES PRIORITES STRATEGIQUES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 121 -->
 
-#### Liste des « Instituts Convergences »
-
 <!-- tableau id=p121-t133 pages=121 -->
-Liste des « Instituts Convergences »
+- **Titre** : Liste des « Instituts Convergences »
 
 | Acronyme du Projet | Intitulé de l’Institut Convergences | Porteur du projet | Montant en M€ (DC+intérêts DNC) |
 | --- | --- | --- | --- |
@@ -3503,10 +3487,8 @@ L’évaluation à mi-parcours des projets est prévue en 2025.
 
 ###### 2.1.3. Soutien à la recherche
 
-#### Aspects financiers au 30 juin 2024 (hors frais de gestion)
-
 <!-- tableau id=p123-t725 pages=123-124 -->
-Aspects financiers au 30 juin 2024 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2024 (hors frais de gestion)
 
 |  |  |  |  | Engagements * | Engagements * | Contractualisation s | Contractualisation s |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3723,10 +3705,8 @@ L’action est décomposée en trois actions spécifiques :
 
 - Tremplin Carnot
 
-#### Aspects financiers au 30 juin 2024 (hors frais de gestion)*
-
 <!-- tableau id=p132-t465 pages=132 -->
-Aspects financiers au 30 juin 2024 (hors frais de gestion)*
+- **Titre** : Aspects financiers au 30 juin 2024 (hors frais de gestion)*
 
 | Actions En M€ | PI A | Opérateu r | Envelopp e | Engagements * › DNC | Engagements * › DC | Contractualisation s › DNC | Contractualisation s › DC | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3762,10 +3742,8 @@ Les neuf « Tremplins » ont été évalués à mi-parcours en 2018 par le comit
 
 « France Brevets » (FB), géré par l’ANR, est une structure d’investissement dont l’une des missions est d’acquérir des droits sur les brevets et les autres titres de propriété intellectuelle issus de la recherche publique et privée, de les regrouper en grappes technologiques cohérentes et de les licencier, à des conditions de marché, auprès des entreprises, France Brevets est également en charge d’une mission d’accompagnement des petites et moyennes entreprises dans le cadre de la mise en œuvre de leur stratégie de protection de leur propriété intellectuelle. L’objectif est autant d’augmenter les revenus issus de la propriété intellectuelle que d’apporter aux entreprises les moyens de sécuriser leurs droits d’exploitation.
 
-#### Aspects financiers au 30 juin 2024 (hors frais de gestion)
-
 <!-- tableau id=p133-t592 pages=133 -->
-Aspects financiers au 30 juin 2024 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2024 (hors frais de gestion)
 
 | Actions En M€ PIA Opérateur Enveloppe Engagements Contractualisations Décaissements | Actions En M€ PIA Opérateur Enveloppe Engagements Contractualisations Décaissements | Actions En M€ PIA Opérateur Enveloppe Engagements Contractualisations Décaissements | Actions En M€ PIA Opérateur Enveloppe Engagements Contractualisations Décaissements | Actions En M€ PIA Opérateur Enveloppe Engagements Contractualisations Décaissements | Actions En M€ PIA Opérateur Enveloppe Engagements Contractualisations Décaissements |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3797,10 +3775,8 @@ Depuis 2022, l’Etat est actionnaire unique de la société, qui est en voie de
 
 L’objectif des 8 IRT, créés dans le PIA 1 et pilotés par l’ANR, est, en s’inspirant des meilleures pratiques internationales, de constituer un nombre restreint de campus d’innovation technologique de dimension mondiale. Ils regroupent des établissements de formation, des laboratoires de recherche appliquée publics et privés, des moyens de prototypage et de démonstration industrielle et des acteurs industriels sur un même site. L’action du PIA 1, d’une durée initiale de 10 ans, est prolongée jusqu’à mi 2025.
 
-#### Aspects financiers au 30 juin 2024 (hors frais de gestion)
-
 <!-- tableau id=p134-t480 pages=134 -->
-Aspects financiers au 30 juin 2024 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2024 (hors frais de gestion)
 
 | Actions En M€ |  | PI › A |  | Opérateu r | Envelopp e | DNC | Engagement s › DNC | Engagement s › DC | DNC | Contractualisation s › DNC | Contractualisation s › DC | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3841,10 +3817,8 @@ Ils regroupent des établissements de formation, des laboratoires de recherche a
 
 #### Aspects financiers au 30 juin 2024 (hors frais de gestion)
 
-#### Engagements Contractualisations
-
 <!-- tableau id=p135-t694 pages=135 -->
-Engagements  Contractualisations
+- **Titre** : Engagements  Contractualisations
 
 | Actions En M€ PIA Opérateur Enveloppe | Actions En M€ PIA Opérateur Enveloppe | Actions En M€ PIA Opérateur Enveloppe | Actions En M€ PIA Opérateur Enveloppe | DNC | DC | DNC | DC | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3861,7 +3835,7 @@ Engagements  Contractualisations
 L’État évalue régulièrement les instituts et vérifie notamment leur capacité à mutualiser un effort de recherche autour de thématiques clés de la transition énergétique. Dans ce cadre, depuis 2012, l’État a décidé de fermer 4 structures qui n’étaient pas parvenues à trouver les relais industriels pour ancrer dans la durée une stratégie de R&D dans leurs domaines d’excellence.
 
 <!-- tableau id=p136-t215 pages=136 -->
-Il existe aujourd’hui les 7 structures ITE en activité.
+- **Titre** : Il existe aujourd’hui les 7 structures ITE en activité.
 
 | ITE en activité | Région | Thématique |
 | --- | --- | --- |
@@ -3991,10 +3965,8 @@ Un des projets additionnels IHU2 se terminant le 30/09/2024, sa clôture sera or
 
 L’évaluation par le HCERES des IHU1 et IHU2 sera poursuivie au cours de l’année 2024-2025. En fonction de cette évaluation, et des vecteurs de financement, des décisions de poursuite des financements pourraient être envisagées mi 2025.
 
-###### 2.2.1.7. La « French Tech »
-
 <!-- tableau id=p139-t516 pages=139 -->
-2.2.1.7. La « French Tech »
+- **Titre** : 2.2.1.7. La « French Tech »
 
 | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Actions En M€ | Aspects financiers au 30 juin 2024 (hors frais de gestion) › PIA | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Opérat eur | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Enveloppe | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Enveloppe | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Engagement s | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Contractua lisations | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Décaissemen ts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4327,7 +4299,7 @@ En conséquence, il a été décidé de créer 6 sous-actions à l’action « S
 A ce jour, tous les appels à projets de l’action « Santé et biotechnologies » ont été lancés et sont désormais clos. La totalité des crédits de l’action a été engagée sur décision du Premier ministre. Les 72 projets sélectionnés ont été contractualisés.
 
 <!-- tableau id=p153-t352 pages=153 -->
-Le tableau infra présente l’objectif de l’action, le nombre de projets financés dans le cadre des 6 sous-actions (2 vagues pour chacune, à l’exception de « cohortes »).
+- **Titre** : Le tableau infra présente l’objectif de l’action, le nombre de projets financés dans le cadre des 6 sous-actions (2 vagues pour chacune, à l’exception de « cohortes »).
 
 | Sous-action › Cohortes INBS | Objectifs › Positionner la France au meilleur niveau international dans le domaine de l'épidémiologie Proposer une offre homogène et de services de très haut niveau sur tout le territoire Positionner fortement la France dans la construction d'infrastructures européennes Faire émerger une coordination nationale | Nombre de projets › 10 23 | Statut › A la suite des évaluations menées en 2019, une poursuite de financement a été décidé jusqu'en 2024 pour 30 projets (10 cohortes,18 projets d’infrastructures,et 2 démonstrateurs) à hauteur de 74 M€ sur 5 ans. Les avenants ont été signés en 2020 |
 | --- | --- | --- | --- |
@@ -4351,7 +4323,7 @@ L’ANR et le SGPI ont défini des indicateurs de suivi pour chaque type de proj
 | Nanobiotechnologies* | 30 | 122 |
 | Bioinformatique* | 5 | 708 |
 
-* Actions terminées
+- **Note** : * Actions terminées
 <!-- /tableau -->
 
 <!-- p. 154 -->
@@ -4633,10 +4605,8 @@ Elle a donné lieu à l’instruction d’une quinzaine de dossiers entre fin 20
 
 A ce jour, seuls 3 projets poursuivent leur mise en œuvre, et par conséquent seuls des impacts prévisionnels (cf infra) peuvent être présentés à ce stade. Les fonds ont ou vont être consommés pour payer à la fois le génie civil, le cœur des installations (méthanisateur, turbine électrique…) ainsi que les autres éléments permettant à la centrale de fonctionner. Un des projets a été remboursé volontairement en mars 2020 (rachat de la société par le Groupe ENGIE).
 
-#### Indicateurs d’impact au 30 juin 2024
-
 <!-- tableau id=p164-t425 pages=164 -->
-Indicateurs d’impact au 30 juin 2024
+- **Titre** : Indicateurs d’impact au 30 juin 2024
 
 | Indicateur |  | Valeurs cibles pour les 3 projets restants à compter de 2020 |
 | --- | --- | --- |
@@ -4835,7 +4805,7 @@ Le « développement de l’économie numérique » poursuit notamment les trois
 Ces trois actions sont mises en œuvre via le même véhicule financier institué en 2010 par l’État et le Fonds national pour la société numérique (FSN). Les volets confiés à Bpifrance29 (actions 2 et 3) et la CDC30 (actions 1 et 2) font l’objet de conventions séparées.
 
 <!-- tableau id=p170-t397 pages=170 -->
-Le tableau infra permet de présenter la répartition des enveloppes relatives au FSN au 30 juin 2024 uniquement pour les financements PIA (hors budget général).
+- **Titre** : Le tableau infra permet de présenter la répartition des enveloppes relatives au FSN au 30 juin 2024 uniquement pour les financements PIA (hors budget général).
 
 | Action | Origine | Opérateur | Subventions | Avances remboursables | Prêts | Fonds propres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5141,10 +5111,8 @@ Au 30 juin 2024, tous les dispositifs était clos et les engagements s’élevai
 
 #### Annexe 2: Evolution des enveloppes des actions par mission et programme budgétaire
 
-#### Mission « Recherche et enseignement supérieur »
-
 <!-- tableau id=p182-t145 pages=182 -->
-Mission « Recherche et enseignement supérieur »
+- **Titre** : Mission « Recherche et enseignement supérieur »
 
 | PIA 1 - programmes et actions Programme 327 "Pôles d'excellence" | Opérateur total (M€) | LFR 2010 15 350 7 700 1 000 950 50 2 000 500 850 1 300 1 000 3 050 1 550 | 2011 15 350 7 700 1 000 950 50 2 000 500 850 1 300 1 000 3 050 1 550 | 2012 15 834 7 246 1 943 295 950 50 1 975 500 870 1 300 1 000 2 893 1 540 | 2013 15 797 7 246 1 943 295 913 50 1 975 500 870 1 300 1 000 2 893 1 540 | 2014 15 895 7 246 1 943 295 911 50 1 975 600 870 1 300 1 000 2 906 1 540 | 2015 15 895 7 246 1 943 295 911 50 1 975 600 870 1 300 1 000 2 906 1 540 | 2016 15 998 7 246 1 943 295 914 150 1 975 600 870 1 300 1 000 2 906 1 540 | 2017 15 998 7 246 1 943 295 914 150 1 975 600 870 1 300 1 000 2 906 1 540 | 2018 15 998 7 246 1 943 295 914 150 1 975 600 870 1 300 1 000 2 906 1 540 | 2019 15 998 7 246 1 943 295 914 150 1 975 600 870 1 300 1 000 2 906 1 540 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5198,10 +5166,8 @@ Mission « Recherche et enseignement supérieur »
 | ANNEXES |  |
 <!-- /tableau -->
 
-#### Mission « Enseignement scolaire »
-
 <!-- tableau id=p183-t158 pages=183 -->
-Mission « Enseignement scolaire »
+- **Titre** : Mission « Enseignement scolaire »
 
 | PIA 1 - programme et actions Programme 324 "Internats d'excellence et égalité des chances" | Opérateur total (M€) | LFR 2010 500 300 200 LFR 2010 - - - 500 | 2011 500 300 200 2011 - - - 500 | 2012 500 400 100 2012 - - - 500 | 2013 500 400 100 2013 - - - 500 | 2014 500 400 100 LFI 2014 150 150 - 650 | 2015 500 400 100 2015 256 88 168 756 | 2016 492 400 92 2016 256 88 168 748 | 2017 492 400 92 2017 321 14 307 813 | 2018 501 409 92 2018 303 14 289 | 2019 501 409 92 2019 301 14 287 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5215,10 +5181,8 @@ Mission « Enseignement scolaire »
 | › PIA 1 + 2 | total (M€) |  |  |  |  |  |  |  |  | 804 | 802 | 802 | 802 | 822 | 822 | 818 |
 <!-- /tableau -->
 
-#### Mission « Travail et Emploi »
-
 <!-- tableau id=p183-t288 pages=183 -->
-Mission « Travail et Emploi »
+- **Titre** : Mission « Travail et Emploi »
 
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5230,10 +5194,8 @@ Mission « Travail et Emploi »
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 566 | 556 | 556 | 556 | 551 | 536 | 518 | 518 | 518 |
 <!-- /tableau -->
 
-#### Mission « Sport, jeunesse et vie associative »
-
 <!-- tableau id=p183-t434 pages=183 -->
-Mission « Sport, jeunesse et vie associative »
+- **Titre** : Mission « Sport, jeunesse et vie associative »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (annul ation) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5244,20 +5206,16 @@ Mission « Sport, jeunesse et vie associative »
 <!-- p. 184 -->
 <!-- entete-page: 184 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2025 -->
 
-#### Mission « Cohésion des territoires »
-
 <!-- tableau id=p184-t168 pages=184 -->
-Mission « Cohésion des territoires »
+- **Titre** : Mission « Cohésion des territoires »
 
 | PIA 1 - programme et actions Programme 331 "Rénovation thermique des logements" › Rénovation thermique des logements privés (FART) | Opérateur total (M€) › ANAH | LFR 201 0 500 500 | 2011 500 500 | 2012 500 500 | 2013 500 365 | 2014 500 365 | 2015 578 537 | 2016 728 687 | 2017 728 687 | 2018 728 687 | 2019 724 687 | 2020 652 615 | 2021 652 615 | 2022 652 615 | 2023 652 615 | 2024 652 615 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prime exceptionnelle (FSREH) | ASP | 0 | 0 | 0 | 135 | 135 | 41 | 41 | 41 | 41 | 37 | 37 | 37 | 37 | 37 | 37 |
 <!-- /tableau -->
 
-#### Mission « Défense »
-
 <!-- tableau id=p184-t302 pages=184 -->
-Mission « Défense »
+- **Titre** : Mission « Défense »
 
 | PIA 2 - programme et action | Opérateu r | LFI 2014 | LFR 1 (ouverture) | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5267,10 +5225,8 @@ Mission « Défense »
 | Recherche civile et militaire | CNES |  | 132 |  | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 |
 <!-- /tableau -->
 
-#### Mission « Direction de l’action du gouvernement »
-
 <!-- tableau id=p184-t430 pages=184 -->
-Mission « Direction de l’action du gouvernement »
+- **Titre** : Mission « Direction de l’action du gouvernement »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 2014 (annulatio n) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5324,10 +5280,8 @@ Mission « Direction de l’action du gouvernement »
 <!-- p. 187 -->
 <!-- entete-page: PLF 2025 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 187 -->
 
-#### Mission « Economie »
-
 <!-- tableau id=p187-t104 pages=187 -->
-Mission « Economie »
+- **Titre** : Mission « Economie »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

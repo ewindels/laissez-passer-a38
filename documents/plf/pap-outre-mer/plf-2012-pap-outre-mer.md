@@ -35,7 +35,6 @@ errata: []
 # OUTRE-MER
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -129,7 +128,9 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » du budget pluriannuel votés dans la loi n°2010-1645 de programmation des finances publiques pour la période 2011 à 2014 du 28 décembre 2010 (LPFP), en intégrant les conséquences du débat parlementaire sur le PLF 2011, ainsi que l’actualisation des transferts et mesures de périmètre pris en compte dans la LPFP.
 
-<!-- tableau id=p008-t694 pages=8 unite="(en millions d’euros)" -->
+<!-- tableau id=p008-t694 pages=8 -->
+- **Unité** : (en millions d’euros)
+
 |  | LFI 2011 hors CAS Pensions | LPFP 2012 hors CAS Pensions | LPFP 2013 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 2 121 | 2 126 | 2 148 |
@@ -139,10 +140,9 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 <!-- p. 9 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Outre-mer 9 -->
 
-#### 2012 / PLAFONDS DE LA MISSION
-
-<!-- tableau id=p009-t147 pages=9 unite="(en millions d’euros)" -->
-2012 / PLAFONDS DE LA MISSION
+<!-- tableau id=p009-t147 pages=9 -->
+- **Titre** : 2012 / PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | LPFP 2012 hors CAS Pensions | PLF 2012 au format LPFP (1) hors CAS Pensions | PLF 2012 (2) hors CAS Pensions | PLF 2012 |
 | --- | --- | --- | --- | --- |
@@ -177,10 +177,8 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 
 #### OBJECTIF : Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand
 
-#### Indicateur 138-1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
-
 <!-- tableau id=p010-t469 pages=10 -->
-Indicateur 138-1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
+- **Titre** : Indicateur 138-1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 138) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -190,10 +188,8 @@ Indicateur 138-1.1 : Impact des exonérations de cotisations patronales de sécu
 
 #### OBJECTIF : Lutter contre l’exclusion du marché du travail des publics les plus éloignés de l’emploi par des actions de formation professionnelle adaptées
 
-#### Indicateur 138-2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
-
 <!-- tableau id=p010-t646 pages=10 -->
-Indicateur 138-2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
+- **Titre** : Indicateur 138-2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 138) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -205,10 +201,8 @@ Indicateur 138-2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
 #### OBJECTIF : Mieux répondre au besoin de logement social
 
-#### Indicateur 123-1.1 : Pourcentage des crédits de l’action n°01 "Logement" engagés dans le cadre d’une convention d’action foncière
-
 <!-- tableau id=p011-t188 pages=11 -->
-Indicateur 123-1.1 : Pourcentage des crédits de l’action n°01 "Logement" engagés dans le cadre d’une convention d’action foncière
+- **Titre** : Indicateur 123-1.1 : Pourcentage des crédits de l’action n°01 "Logement" engagés dans le cadre d’une convention d’action foncière
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 123) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -329,10 +323,8 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t254 pages=17 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,10 +333,8 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 | Total |  | 133 726 616 | 41 884 530 | 19 890 000 | 1 172 510 098 | 1 368 011 244 | 12 810 000 |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t392 pages=17 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -358,10 +348,8 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -370,10 +358,8 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 | Total |  | 110 371 766 | 36 884 761 | 62 970 000 | 1 140 602 706 | 1 350 829 233 | 12 810 000 |
 <!-- /tableau -->
 
-#### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t393 pages=18 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -385,10 +371,8 @@ Le marché du travail outre-mer nécessite de mettre en œuvre deux types d’ac
 <!-- p. 19 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 138 Emploi outre-mer 19 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -419,10 +403,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (8)
-
-<!-- tableau id=p020-t342 pages=20-21 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
+<!-- tableau id=p020-t342 pages=20-21 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -486,10 +469,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p022-t236 pages=22 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -660,7 +641,7 @@ Source des données : Source interne : tableau de suivi des corps du Service mil
 #### INDICATEUR 2.2 : Taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p028-t519 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -676,10 +657,8 @@ Source des données : Source externe : LADOM (L’agence de l’outre-mer pour l
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t221 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,10 +667,8 @@ Source des données : Source externe : LADOM (L’agence de l’outre-mer pour l
 | Total |  | 133 726 616 | 1 234 284 628 | 1 368 011 244 | 133 726 616 | 1 259 504 628 | 1 393 231 244 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p029-t372 pages=29 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -712,10 +689,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 1 539 075 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p029-t641 pages=29 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p029-t641 pages=29 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,10 +739,8 @@ Le GVT positif (ou effet de carrière) est estimé à 0,52 % en 2012, ce qui rep
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p031-t399 pages=31 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -781,10 +755,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les 30 ETPT de l’administration centrale correspondent aux postes de l’état-major du SMA à Paris, les 1 025 ETPT des services régionaux correspondent à l’encadrement civil et militaire des formations du SMA et les 3 811 ETPT « autres » correspondent aux volontaires bénéficiaires du dispositif SMA (volontaires stagiaires et volontaires techniciens).
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p031-t620 pages=31 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -797,10 +769,8 @@ Le plafond d’emplois indiqué pour le programme 138 comprend 4 866 ETPT. Le pe
 <!-- p. 32 -->
 <!-- entete-page: 32 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p032-t150 pages=32 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -815,7 +785,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 Les effectifs consacrés à la gestion sont définis par les documents d’organisation (REO) des corps, bâtis sur les ETPT attribués au SMA. Il est à noter que le volume de personnel organisant la formation est intimement lié à la mission même du SMA de formation professionnelle.
 
 <!-- tableau id=p032-t363 pages=32 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement, en MAD) (1) | gérés pour un autre ministère | gérés pour des organismes autres que les ministères | gérés pour le ministère (CLD, CFA) (2) |
 | --- | --- | --- | --- | --- |
@@ -824,10 +794,8 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA) Cet indicateur met en relief la distinction entre les agents dont la gestion et l’administration sont partielles (car partagées avec le ministère de la Défense) et les agents dont la gestion est du ressort exclusif du SMA (agents contractuels, volontaires techniciens et volontaires stagiaires).
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p032-t542 pages=32 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -854,10 +822,8 @@ La ligne « autres » comprend l’augmentation des crédits de la catégorie 23
 <!-- p. 33 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 33 -->
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p033-t162 pages=33 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -874,10 +840,8 @@ COÛTS ENTRÉE-SORTIE
 
 Il est à noter que les volontaires techniciens (à solde forfaitaire) et les volontaires stagiaires (à solde spéciale) ne sont pas « indicés ». Aussi, l’évolution de leurs rémunérations ne dépend pas de la progression du point d’indice de la fonction publique mais d’arrêtés spécifiques du ministère de la Défense.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p033-t540 pages=33 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,10 +868,8 @@ Les principales mesures catégorielles attendues sont énumérées ci-dessous :
 
 74 196 €. La revalorisation de la grille des militaires et la revalorisation de la solde des volontaires comprennent une part indiciaire et une part indemnitaire. Par hypothèse, et du fait des incertitudes sur le calendrier de mise en œuvre des mesures catégorielles du ministère de la Défense, toutes les mesures catégorielles prennent effet au 1er janvier 2012.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p034-t302 pages=34 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -934,10 +896,8 @@ Une enveloppe pour les prestations sociales de 1 539 075 € a été prévue pou
 <!-- p. 35 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 35 -->
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p035-t150 pages=35 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -960,10 +920,8 @@ Aucun crédit destiné à l’action sociale n’est prévu sur ce programme.
 <!-- p. 36 -->
 <!-- entete-page: 36 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t173 pages=36 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -989,9 +947,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 12 212 078 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 0 |
 | + |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les travaux d’apurement des autorisations d’engagement, menés préalablement à la mise en place en 2011 du nouveau progiciel CHORUS et poursuivis au cours de l’exercice 2011, devraient permettre de réduire sensiblement les restes à payer à l’échéance du 31/12/2011. Ainsi, un certain nombre d’opérations anciennes, pour un montant de l’ordre de 6 M€, devrait être clôturé cette année, ramenant le niveau des restes à payer au 31 décembre 2011 à 47,2 M€.
 
@@ -1011,10 +969,8 @@ En conséquence, le solde des engagements non couverts par des crédits de paiem
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Soutien aux entreprises
-
 <!-- tableau id=p038-t207 pages=38 -->
-ACTION n° 01 : Soutien aux entreprises
+- **Titre** : ACTION n° 01 : Soutien aux entreprises
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1024,10 +980,8 @@ ACTION n° 01 : Soutien aux entreprises
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p038-t346 pages=38 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1081,10 +1035,8 @@ Le personnel de ce programme est intégralement imputé sur l’action n°02 « 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t197 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1145,10 +1097,8 @@ Afin de lui permettre de mener à bien sa mission, l’agence percevra pour 2012
 
 Une présentation détaillée des actions de l’agence figure dans la partie Opérateurs du projet annuel de performance.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p041-t346 pages=41 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1172,10 +1122,8 @@ Enfin, des études relatives à des opérations complètes d’infrastructure to
 
 En cours de gestion, 520 000 € en AE et CP doivent abonder cette catégorie de dépenses par rattachement de fonds de concours au titre de fonds européens (FEDER) et de divers fonds régionaux.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p042-t192 pages=42 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1263,10 +1211,8 @@ Le ministère chargé de l’outre-mer finance par ailleurs d’autres mesures d
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p045-t221 pages=45 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1278,10 +1224,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les crédits de transferts (T6) sont destinés à l’Agence de l’Outre-mer pour la mobilité (LADOM). CONSOLIDATION DES EMPLOIS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p045-t449 pages=45 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1378,10 +1322,9 @@ Pour le programme 138, LADOM contribue, depuis 2010, à la réalisation de l’o
 
 Ces indicateurs de performance sont par ailleurs associés à des indicateurs d’activités précis, déclinés par département et par collectivité d’outre-mer. Les objectifs fixés à LADOM par l’État en termes d’activité, de performance et d’efficience sont inscrits dans la convention d’objectifs et de moyens 2009-2011. Un nouveau contrat de performance 2012-2015, en cours d’élaboration, viendra la remplacer. L’objectif majeur est d’optimiser le fonctionnement de LADOM en l’adaptant à son nouveau périmètre d’activité. Dans cette perspective, plusieurs mesures sont prévues dans ce contrat en matière de modernisation des ressources humaines, d’optimisation du parc immobilier, d’achats, de renforcement du contrôle interne comptable et de sécurisation de son système d’information.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p048-t442 pages=48 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p048-t442 pages=48 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,7 +1351,7 @@ En 2012, le montant des crédits versés par l’État s’élèvera à 64 552 4
 #### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p049-t155 pages=49 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1425,7 +1368,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p049-t345 pages=49 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1448,8 +1391,9 @@ Cette mutualisation est d’autant plus importante qu’elle permet à l’agenc
 
 #### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p050-t182 pages=50 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p050-t182 pages=50 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1458,10 +1402,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 
 Dans son budget prévisionnel 2011, l’opérateur prévoit 450 K€ de dotations aux amortissements et provisions sur charges de fonctionnement.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p050-t306 pages=50 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -1523,10 +1465,8 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p051-t604 pages=51 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1611,10 +1551,8 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 
 #### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t254 pages=57 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1629,10 +1567,8 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 | Total |  | 1 537 314 | 809 596 483 | 811 133 797 | 3 961 225 |
 <!-- /tableau -->
 
-#### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t492 pages=57 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1652,10 +1588,8 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1670,10 +1604,8 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 | Total |  | 1 037 738 | 804 054 304 | 805 092 042 | 3 961 225 |
 <!-- /tableau -->
 
-#### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t492 pages=58 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1691,10 +1623,8 @@ Les dispositifs mis en œuvre par le programme 123 convergent vers l’objectif 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 123 Conditions de vie outre-mer 59 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -1719,10 +1649,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (13)
-
-<!-- tableau id=p060-t342 pages=60-61 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (13)
+<!-- tableau id=p060-t342 pages=60-61 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (13)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -1816,10 +1745,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (13)
 <!-- p. 62 -->
 <!-- entete-page: 62 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (6)
-
-<!-- tableau id=p062-t162 pages=62 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (6)
+<!-- tableau id=p062-t162 pages=62 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -1864,10 +1792,8 @@ le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p063-t236 pages=63 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2201,7 +2127,7 @@ N.B.:
 #### INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS
 
 <!-- tableau id=p074-t191 pages=74 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2242,7 +2168,7 @@ Par ailleurs, le Grenelle de l’environnement et les États Généraux de l’O
 #### INDICATEUR 2.1 : Respect du taux de cofinancement prévu dans les opérations contractualisées
 
 <!-- tableau id=p075-t294 pages=75 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2276,7 +2202,7 @@ L’année de la cible est celle de la fin des CPER (2013). Cependant, l’anné
 #### INDICATEUR 2.2 : Part des subventions octroyées pour des opérations ayant trait à la protection et à la valorisation de l’environnement outre-mer
 
 <!-- tableau id=p076-t160 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2295,7 +2221,7 @@ Cet objectif est rattaché à l’action n°03 « Continuité territoriale ». I
 #### INDICATEUR 3.1 : Coût moyen des dispositifs de continuité territoriale
 
 <!-- tableau id=p077-t148 pages=77 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2328,10 +2254,8 @@ Source des données :
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p078-t221 pages=78 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2351,7 +2275,7 @@ Source des données :
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p078-t523 pages=78 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2011 | CP réalisés au 31/12/2011 | AE demandées pour 2012 | CP demandés pour 2012 | CP sur engage-ments à couvrir après 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2360,7 +2284,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p078-t606 pages=78 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2012 | CP sur engagements à couvrir après 2012 |  |
 | --- | --- | --- |
@@ -2370,10 +2294,8 @@ Total des crédits de paiement pour ce programme
 <!-- p. 79 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 79 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p079-t173 pages=79 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2399,9 +2321,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 321 814 589 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 957 337 112 |
 | + |  | 957 337 112 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
@@ -2427,10 +2349,8 @@ Ces restes à payer concernent essentiellement les subventions d’investissemen
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Logement
-
 <!-- tableau id=p081-t207 pages=81 -->
-ACTION n° 01 : Logement
+- **Titre** : ACTION n° 01 : Logement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2440,10 +2360,8 @@ ACTION n° 01 : Logement
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p081-t343 pages=81 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2460,10 +2378,8 @@ Une mission d’étude s’est déroulée tout au long de l’année 2010 et a p
 
 Suite à la remise des conclusions de cette mission, la mise en place d’un groupement par département semble mieux tenir compte de la situation de chaque territoire. La préfiguration de ces groupements a été lancée en juillet 2011. Une dotation de 1 000 000 € en AE/CP est prévue afin de financer la mise en place progressive de ces entités.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p081-t646 pages=81 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2554,10 +2470,8 @@ Elles sont adaptées aux différents types de situations rencontrées. Ainsi, un
 
 Dans tous les cas, ce sont les conditions objectives d’insalubrité, de danger des conditions d’habitat ou de dégradation du quartier qui justifient une intervention publique forte et qui déterminent le taux d’aide de l’État. Cette insalubrité est souvent qualifiée de « privée » lorsqu’elle affecte les locaux d’habitation eux-mêmes (cas des quartiers « réguliers ») ou de « publique » lorsqu’elle concerne l’absence de tout ou partie des différents réseaux indispensables (eau potable, assainissement, distribution électrique, accès …), ou leur insuffisance pour répondre aux besoins des habitants. Dans les quartiers « réguliers », l’insalubrité concerne exclusivement ou majoritairement les constructions elles-mêmes. Dans les quartiers « informels », elle concerne à la fois les constructions et l’état des réseaux.
 
-#### ACTION n° 02 : Aménagement du territoire
-
 <!-- tableau id=p085-t497 pages=85 -->
-ACTION n° 02 : Aménagement  du territoire
+- **Titre** : ACTION n° 02 : Aménagement  du territoire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2567,10 +2481,8 @@ ACTION n° 02 : Aménagement  du territoire
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p085-t636 pages=85 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2588,10 +2500,8 @@ Le ministère en charge de l’outre-mer, en sa qualité d’autorité de gestio
 
 Il est à noter qu’en cours de gestion, 150 000 € viendront abonder cette enveloppe, par voie de rattachement de fonds de concours, correspondant à la contribution de l'Union européenne à ce programme national d'assistance technique.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p086-t222 pages=86 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2725,10 +2635,8 @@ Les crédits alloués par la mission outre-mer, à hauteur de 1 000 000 € en 2
 <!-- p. 91 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 91 -->
 
-#### ACTION n° 03 : Continuité territoriale
-
 <!-- tableau id=p091-t151 pages=91 -->
-ACTION n° 03 : Continuité territoriale
+- **Titre** : ACTION n° 03 : Continuité territoriale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2738,10 +2646,8 @@ ACTION n° 03 : Continuité territoriale
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p091-t290 pages=91 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2781,7 +2687,7 @@ Seule la prise en charge du transport est financée sur le programme 123, les au
 <!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p092-t149 pages=92 -->
-Le tableau ci-dessous recense les différents critères d’éligibilité et les montants des aides du fonds de continuité territoriale.
+- **Titre** : Le tableau ci-dessous recense les différents critères d’éligibilité et les montants des aides du fonds de continuité territoriale.
 
 |  | Aide à la continuité territoriale | Passeport-mobilité études | Passeport-mobilité formation professionnelle |
 | --- | --- | --- | --- |
@@ -2840,10 +2746,8 @@ Ce dispositif relève des avenants annuels du protocole d’accord État / colle
 <!-- p. 94 -->
 <!-- entete-page: 94 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### ACTION n° 04 : Sanitaire, social, culture, jeunesse et sports
-
 <!-- tableau id=p094-t151 pages=94 -->
-ACTION n° 04 : Sanitaire, social, culture, jeunesse et sports
+- **Titre** : ACTION n° 04 : Sanitaire, social, culture, jeunesse et sports
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2853,10 +2757,8 @@ ACTION n° 04 : Sanitaire, social, culture, jeunesse et sports
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p094-t290 pages=94 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2911,10 +2813,8 @@ Pour 2012, 1 750 000 € sont réservés pour le financement de diverses actions
 <!-- p. 96 -->
 <!-- entete-page: 96 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-#### ACTION n° 06 : Collectivités territoriales
-
 <!-- tableau id=p096-t151 pages=96 -->
-ACTION n° 06 : Collectivités territoriales
+- **Titre** : ACTION n° 06 : Collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2924,10 +2824,8 @@ ACTION n° 06 : Collectivités territoriales
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p096-t290 pages=96 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2950,10 +2848,8 @@ Les projets retenus s’inscrivent dans la continuité des programmations de ces
 
 Cette dotation permet à la préfecture de la Guyane d’affréter des moyens aériens privés (hélicoptères) permettant de projeter les forces de gendarmerie sur les sites d’orpaillage clandestins afin de détruire ou de saisir les matériels et équipements. 20 opérations sont effectuées en moyenne par an. Le coût moyen d’une opération est de 8 000 €.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p096-t730 pages=96 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3039,10 +2935,8 @@ L’article L.2572-65-1 du code général des collectivités territoriales prév
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p099-t475 pages=99 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3057,10 +2951,8 @@ Ces crédits sont destinés à financer la participation du ministère en charge
 
 Ils permettent en outre le financement de conférences de coopération régionale organisées, sur le fondement de l’article L 4433-4-7 du code général des collectivités territoriales, par les préfets et les ambassadeurs à la coopération, qui y associent les acteurs régionaux impliqués dans le développement social et économique.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p099-t715 pages=99 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3089,10 +2981,8 @@ La répartition de ces crédits fera l’objet d’une concertation avec les res
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p100-t522 pages=100 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3129,10 +3019,8 @@ Dans le cadre de ce fonds, le ministère en charge de l’outre-mer met l’acce
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p101-t579 pages=101 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3172,10 +3060,8 @@ Pour 2012, 30 000 000 € en AE et 6 533 333 € en CP devraient être consacré
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p103-t221 pages=103 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3253,10 +3139,8 @@ Appui à l'accès aux financements bancaires
 <!-- p. 105 -->
 <!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 123 Conditions de vie outre-mer 105 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p105-t171 pages=105 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

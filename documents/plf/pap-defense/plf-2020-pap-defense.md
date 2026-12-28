@@ -151,7 +151,7 @@ La préparation de l’avenir des forces est aussi une priorité du PLF 2020, av
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p009-t161 pages=9 -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020 (en millions d'euros)
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020 (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -200,7 +200,7 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 ### Indicateur : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France (P178)
 
 <!-- tableau id=p010-t406 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -216,7 +216,7 @@ Les directions et services de soutien mettront en œuvre leurs nouveaux plans de
 ### Indicateur : Taux de réalisation des équipements (P146)
 
 <!-- tableau id=p010-t596 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -560,7 +560,7 @@ La DRSD prévoit donc en 2020 de consolider ses capacités technique et humaine 
 ### INDICATEUR Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p021-t621 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +599,7 @@ Pour ces raisons, la DRSD prévoit en PLF 2020 un taux de 93 % identique à celu
 ### INDICATEUR Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 <!-- tableau id=p022-t430 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,7 +644,7 @@ L’autonomie stratégique est un objectif majeur de la politique de défense. E
 ### INDICATEUR Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p023-t342 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -683,7 +683,7 @@ Le contrôle des transferts des biens et des technologies sensibles est un enjeu
 ### INDICATEUR Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p024-t286 pages=24 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,10 +709,8 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t262 pages=25 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -728,10 +726,8 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 | Total | 1 520 668 274 | 180 774 833 | 60 900 915 | 3 450 000 | 1 765 794 022 | 290 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t525 pages=25 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -752,10 +748,8 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p026-t263 pages=26 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -781,10 +775,8 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- p. 27 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Environnement et prospective de la politique de défense Programme n° 144 27 -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t164 pages=27 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -810,10 +802,8 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- p. 28 -->
 <!-- entete-page: 28 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p028-t226 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -836,10 +826,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t202 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -857,10 +845,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p029-t512 pages=29 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,10 +858,8 @@ TRANSFERTS EN CRÉDITS
 | Gouvernance des pôles de compétitivité | ► 134 |  |  |  | -1 025 000 | -1 025 000 | -1 025 000 | -1 025 000 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p029-t686 pages=29 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -894,7 +878,7 @@ TRANSFERTS EN ETPT
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p030-t241 pages=30 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractuali sé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 | AE demandées pour 2020 | CP demandés pour 2020 | CP sur engagement s à couvrir après 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -903,7 +887,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p030-t352 pages=30 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2020 | CP sur engagements à couvrir après 2020 |
 | --- | --- |
@@ -915,10 +899,8 @@ Total des crédits de paiement pour ce programme
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p031-t214 pages=31 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -934,10 +916,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux |  | 1 548 053 904 | 921 073 674 | 470 404 328 | 440 488 861 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p031-t534 pages=31 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -951,10 +931,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 03 22,6%
 
-### Recherche et exploitation du renseignement intéressant la sécurité de la France
-
 <!-- tableau id=p032-t218 pages=32 -->
-Recherche et exploitation du renseignement intéressant la sécurité de la France
+- **Titre** : Recherche et exploitation du renseignement intéressant la sécurité de la France
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -962,10 +940,8 @@ Recherche et exploitation du renseignement intéressant la sécurité de la Fran
 | Crédits de paiement | 0 | 364 682 904 | 364 682 904 | 290 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t336 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1138,10 +1114,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 
 ### ACTION n° 07 75,1%
 
-### Prospective de défense
-
 <!-- tableau id=p037-t461 pages=37 -->
-Prospective de défense
+- **Titre** : Prospective de défense
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1149,10 +1123,8 @@ Prospective de défense
 | Crédits de paiement | 0 | 1 143 025 717 | 1 143 025 717 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t579 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1597,10 +1569,8 @@ Les crédits de cette opération budgétaire financeront en 2020 :
 
 ### ACTION n° 08 2,3%
 
-### Relations internationales et diplomatie de défense
-
 <!-- tableau id=p049-t162 pages=49 -->
-Relations internationales et diplomatie de défense
+- **Titre** : Relations internationales et diplomatie de défense
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1701,10 +1671,8 @@ COÛTS SYNTHÉTIQUES
 <!-- p. 52 -->
 <!-- entete-page: 52 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t166 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1721,10 +1689,9 @@ COÛTS SYNTHÉTIQUES
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p053-t218 pages=53 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p053-t218 pages=53 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1758,10 +1725,8 @@ Les subventions pour charge de service public financent les dépenses de personn
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p054-t185 pages=54 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1776,10 +1741,8 @@ EMPLOIS DES OPÉRATEURS
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p054-t490 pages=54 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -1818,10 +1781,9 @@ En tant qu’opérateur, l’ENSTA Bretagne est rattachée à l’action n°7 «
 
 Les principaux objectifs et indicateurs de l’opérateur ENSTA Bretagne sont définis par le contrat d’objectifs et de performance (COP) pluriannuel 2017 – 2021, signé le 14 décembre 2016. Les objectifs du COP portent notamment sur l’amélioration de la notoriété de l’ENSTA Bretagne, sur l’accroissement des ressources propres, sur la mise en œuvre des partenariats stratégiques, sur la valorisation des activités de recherche, sur le développement de l’implication financière de l’industrie dans le fonctionnement de l’établissement et sur l’ouverture à l’international. Dans ce cadre, l’ENSTA Bretagne développe notamment des partenariats dans le cadre régional, un rapprochement avec les écoles d’ingénieurs à proximité.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p055-t606 pages=55 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p055-t606 pages=55 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1841,7 +1803,9 @@ La DFP permettra de poursuivre les travaux de mise aux normes de sécurisation d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p056-t167 pages=56 unite="(en ETPT)" -->
+<!-- tableau id=p056-t167 pages=56 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 235,00 | 358,00 |
@@ -1872,10 +1836,9 @@ Les principaux objectifs et indicateurs de l’opérateur ENSTA Paris sont défi
 <!-- p. 57 -->
 <!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 57 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p057-t150 pages=57 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p057-t150 pages=57 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1894,7 +1857,9 @@ Les montants de la SCSP et de la DFP versés au titre du programme 144 s’élè
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p057-t485 pages=57 unite="(en ETPT)" -->
+<!-- tableau id=p057-t485 pages=57 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 189,00 | 189,00 |
@@ -1939,10 +1904,9 @@ L’ISAE SUPAERO poursuit donc le renforcement de sa position selon plusieurs di
 
 - en participant de façon maîtrisée aux actions de l’université fédérale de Toulouse, en étant force de proposition dans l’optique de développement d’une politique de marque.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p058-t621 pages=58 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p058-t621 pages=58 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1964,7 +1928,9 @@ Le montant de la subvention prévue pour l’ISAE au titre de 2020 est conforme 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p059-t228 pages=59 unite="(en ETPT)" -->
+<!-- tableau id=p059-t228 pages=59 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 521,00 | 547,00 |
@@ -1995,10 +1961,9 @@ L’ONERA est d’autre part l’opérateur intermédiaire du premier programme 
 <!-- p. 60 -->
 <!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 OPÉRATEURS PLF 2020 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p060-t150 pages=60 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p060-t150 pages=60 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2013,7 +1978,9 @@ Le montant de la SCSP versée au titre du programme 144 s’élève à 104,7 M�
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p060-t413 pages=60 unite="(en ETPT)" -->
+<!-- tableau id=p060-t413 pages=60 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 899,00 | 1 888,00 |
@@ -2044,10 +2011,9 @@ Les principaux objectifs de l’École polytechnique sont définis par le contra
 
 L’Ecole polytechnique est également au cœur de la création de l’établissement public expérimental l’Institut polytechnique de Paris (IP Paris), fédérant 5 écoles (Ecole polytechnique, Ecole nationale supérieure des techniques avancées, Ecole nationale de la statistique et de l'administration économique, Télécom Paris et Télécom SudParis) en conformité avec la demande du président de la République lors de sa visite du plateau de Saclay à l’automne 2017. Ce nouvel établissement, dont le président est statutairement le président de l’école polytechnique, a été officiellement créé le 31 mai 2019 et doit notamment permettre de renforcer le développement international des écoles concernées.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p061-t426 pages=61 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p061-t426 pages=61 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2073,7 +2039,9 @@ En baisse de 5% par rapport au montant 2019, la SCSP 2020 correspond au montant 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p062-t167 pages=62 unite="(en ETPT)" -->
+<!-- tableau id=p062-t167 pages=62 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 895,00 | 2 942,00 |
@@ -2104,10 +2072,9 @@ L’Institut a pour principal objectif de devenir une institution de science et 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2020 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 63 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p063-t150 pages=63 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p063-t150 pages=63 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2122,7 +2089,9 @@ La SCSP envisagée pour l’Institut Polytechnique de Paris s’élève à 4 M�
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p063-t411 pages=63 unite="(en ETPT)" -->
+<!-- tableau id=p063-t411 pages=63 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : |  | 20,00 |
@@ -2304,7 +2273,7 @@ Première des fonctions stratégiques du livre blanc de la défense et de la sé
 ### INDICATEUR Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p069-t486 pages=69 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2358,7 +2327,7 @@ La fonction stratégique prévention a pour objectif d’assurer une veille perm
 ### INDICATEUR Efficacité du pré-positionnement des forces
 
 <!-- tableau id=p070-t693 pages=70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2408,7 +2377,7 @@ La fonction stratégique protection a pour objectif d’assurer l’intégrité 
 ### INDICATEUR Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection
 
 <!-- tableau id=p071-t697 pages=71-72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2517,7 +2486,7 @@ L’objectif de la fonction stratégique intervention est d’agir au-delà de n
 ### INDICATEUR mission Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
 <!-- tableau id=p074-t177 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2604,7 +2573,7 @@ Des signaux faibles font état de la lente dégradation de la disponibilité des
 ### INDICATEUR Capacité à réaliser les contrats opérationnels permettant de gérer les crises
 
 <!-- tableau id=p075-t636 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2692,7 +2661,7 @@ L’utilisation à pleine capacité technique et opérationnelle des forces et d
 ### INDICATEUR Niveau de réalisation des activités et de l'entraînement
 
 <!-- tableau id=p077-t457 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2792,7 +2761,7 @@ CYBER : L’ensemble des exercices CYBER prévus dans le cadre de la préparati
 ### INDICATEUR Disponibilité des matériels par rapport aux exigences des contrats opérationnels
 
 <!-- tableau id=p080-t163 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2929,7 +2898,7 @@ Le soutien représente un ensemble de fonctions d’appui au combattant depuis l
 ### INDICATEUR Coût de la fonction « restauration-hébergement »
 
 <!-- tableau id=p083-t582 pages=83 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2974,7 +2943,7 @@ Quant à 2020, l’année sera marquée par le démarrage de la concession à l�
 ### INDICATEUR Coût de la fonction maintien en condition opérationnelle par milieu
 
 <!-- tableau id=p084-t391 pages=84 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3035,7 +3004,7 @@ MCO aéronautique :  les évolutions pour 2019 et 2020 sont dans la norme de ce 
 ### INDICATEUR Améliorer le soutien du combattant
 
 <!-- tableau id=p085-t495 pages=85 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3071,10 +3040,8 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p086-t273 pages=86-87 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3120,10 +3087,8 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 <!-- p. 87 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 87 -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t374 pages=87-88 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3174,10 +3139,8 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p089-t263 pages=89-90 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3230,10 +3193,8 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 <!-- p. 90 -->
 <!-- entete-page: 90 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p090-t522 pages=90-91 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3289,10 +3250,8 @@ Les livraisons de tenues NRBC programmées en 2020 induiront une augmentation du
 <!-- p. 92 -->
 <!-- entete-page: 92 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p092-t226 pages=92 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3327,10 +3286,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p093-t425 pages=93 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p093-t425 pages=93 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -3403,10 +3361,8 @@ Le tableau de synthèse ci-dessus tient compte des attributions de produits du s
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p097-t576 pages=97 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3425,10 +3381,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 98 -->
 <!-- entete-page: 98 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p098-t136 pages=98 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -3438,10 +3392,8 @@ TRANSFERTS EN ETPT
 | Transferts sortants |  |  |  |
 <!-- /tableau -->
 
-### MESURES DE PÉRIMÈTRE
-
 <!-- tableau id=p098-t302 pages=98 -->
-MESURES DE PÉRIMÈTRE
+- **Titre** : MESURES DE PÉRIMÈTRE
 
 |  | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3457,10 +3409,8 @@ MESURES DE PÉRIMÈTRE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p099-t256 pages=99 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -3476,10 +3426,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 10 290 236 510 | 6 471 967 012 | 4 508 231 006 | 10 376 653 284 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p099-t576 pages=99 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -3493,10 +3441,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 4,2%
 
-### Planification des moyens et conduite des opérations
-
 <!-- tableau id=p100-t218 pages=100 -->
-Planification des moyens et conduite des opérations
+- **Titre** : Planification des moyens et conduite des opérations
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3504,10 +3450,8 @@ Planification des moyens et conduite des opérations
 | Crédits de paiement | 0 | 655 722 923 | 655 722 923 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p100-t336 pages=100 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4196,10 +4140,8 @@ La dotation 2020 permettra le déploiement sur 8 nouveaux sites (Bayonne, Avord,
 
 ### ACTION n° 02 15,9%
 
-### Préparation des forces terrestres
-
 <!-- tableau id=p116-t455 pages=116 -->
-Préparation des forces terrestres
+- **Titre** : Préparation des forces terrestres
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4207,10 +4149,8 @@ Préparation des forces terrestres
 | Crédits de paiement | 0 | 1 463 943 594 | 1 463 943 594 | 5 400 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p116-t572 pages=116 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4389,7 +4329,7 @@ La chaine maintenance de l’armée de terre est articulée de la manière suiva
 ### c. Activités principales des forces prévues en 2020
 
 <!-- tableau id=p121-t277 pages=121 -->
-Les principaux parcs de matériels terrestres sont les suivants :
+- **Titre** : Les principaux parcs de matériels terrestres sont les suivants :
 
 | Matériels majeurs soutenus | Parc en service en 2020 (fin d’année) | Age moyen (ans) du parc en service au 1er janvier 2020 |
 | --- | --- | --- |
@@ -4401,7 +4341,7 @@ Les principaux parcs de matériels terrestres sont les suivants :
 | VBCI | 627 | 8 |
 | VAB | 2651 | 34 |
 
-* Hors DCL et MARS
+- **Note** : * Hors DCL et MARS
 <!-- /tableau -->
 
 Les matériels majeurs soutenus par les organismes de maintenance des matériels aéroterrestres seront les suivants en 2020 :
@@ -4415,7 +4355,7 @@ Matériels majeurs soutenus
 janvier 2020
 
 <!-- tableau id=p121-t479 pages=121 -->
-(fin d’année)
+- **Titre** : (fin d’année)
 
 | Hélicoptères |  |  |
 | --- | --- | --- |
@@ -4635,7 +4575,7 @@ Par ailleurs, le besoin en formation suppose de développer des outils nouveaux 
 ### FdC - AdP
 
 <!-- tableau id=p126-t564 pages=126 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OS | OB | Prévisions crédits 2020 AE=CP |
 | --- | --- | --- |
@@ -4726,7 +4666,7 @@ L’utilisation des AEANE est destinée au financement des plans annuels de rép
 ### FdC - AdP
 
 <!-- tableau id=p129-t168 pages=129 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par opération budgétaire est la suivante :
 
 | OB | P révisions crédits 2020 en AE=CP |
 | --- | --- |
@@ -4836,10 +4776,8 @@ Ces crédits correspondent aux besoins d’infrastructures de préparation opér
 
 ### 2- ASPECTS FINANCIERS
 
-### Autorisations d'engagement et crédits de paiement (en €)
-
 <!-- tableau id=p131-t170 pages=131 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | AE | CP |
 | --- | --- | --- | --- |
@@ -4852,10 +4790,8 @@ Autorisations d'engagement et crédits de paiement (en €)
 | TOTAL |  | 67 204 217 | 61 865 139 |
 <!-- /tableau -->
 
-### Autorisations d’engagement affectées sur tranches fonctionnelles
-
 <!-- tableau id=p131-t330 pages=131 -->
-Autorisations d’engagement affectées sur tranches fonctionnelles
+- **Titre** : Autorisations d’engagement affectées sur tranches fonctionnelles
 
 | Niveau | Description | AEANE fin 2019 | AE affectées 2020 | Total AE | Engagement 2020 | AEANE fin 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4890,10 +4826,8 @@ Enfin, l’OB « Maintenir et soutenir les sites » regroupe les opérations d
 
 ### ACTION n° 03 28,7%
 
-### Préparation des forces navales
-
 <!-- tableau id=p133-t162 pages=133 -->
-Préparation des forces navales
+- **Titre** : Préparation des forces navales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4901,10 +4835,8 @@ Préparation des forces navales
 | Crédits de paiement | 0 | 2 611 340 631 | 2 611 340 631 | 12 000 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p133-t280 pages=133 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4966,7 +4898,7 @@ Cette sous-action couvre le commandement, les activités opérationnelles et l�
 Les unités rattachées à cette sous-action sont les états-majors organiques, les états-majors de force et les formations qui leur sont rattachées, les états-majors des commandants de zone maritime, d’arrondissement maritime et de la marine en un lieu déterminé et les formations qui leur sont rattachées, les préfectures maritimes, la gendarmerie maritime. Elles comprennent aussi les centres de transmissions, un centre européen de surveillance maritime[1], les sémaphores et le bataillon des marins pompiers de Marseille.
 
 <!-- tableau id=p134-t631 pages=134 -->
-Les principales composantes de la force d’action navale (FAN) sont les suivantes :
+- **Titre** : Les principales composantes de la force d’action navale (FAN) sont les suivantes :
 
 | Bâtiments | Unités en parc fin 2020 | Age moyen au 31/12/20 (années)*** |
 | --- | --- | --- |
@@ -4976,11 +4908,9 @@ Les principales composantes de la force d’action navale (FAN) sont les suivant
 | Bâtiments amphibies | 3 | 12 |
 | Bâtiment de souveraineté et de présence | 28 | 22 |
 
-* 1 frégate de lutte anti-sous-marine type F70, 6 frégates type FREMM, 2 frégates de défense aérienne type Horizon, 1 frégate anti-aérienne, 5 frégates légères type La Fayette.
-
-** La composante intègre les chasseurs de mines de type « Tripartite » et les bâtiments base pour plongeurs-démineurs.
-
-*** Fonction des retraits de service des anciennes unités et des admissions au service actif des nouvelles.
+- **Note** : * 1 frégate de lutte anti-sous-marine type F70, 6 frégates type FREMM, 2 frégates de défense aérienne type Horizon, 1 frégate anti-aérienne, 5 frégates légères type La Fayette.
+- **Note** : ** La composante intègre les chasseurs de mines de type « Tripartite » et les bâtiments base pour plongeurs-démineurs.
+- **Note** : *** Fonction des retraits de service des anciennes unités et des admissions au service actif des nouvelles.
 <!-- /tableau -->
 
 <!-- p. 135 -->
@@ -4989,7 +4919,7 @@ Les principales composantes de la force d’action navale (FAN) sont les suivant
 Les unités de la force océanique stratégique et des forces sous-marines (FOST) sont principalement les 4 sous-marins nucléaires lanceurs d’engin (SNLE - moyenne d’âge 18 ans au 31/12/2020) et les 4 sous-marins nucléaires d’attaque de type Rubis[1] (SNA - moyenne d’âge 30 ans au 31/12/2020). Le premier SNA de classe Barracuda, le Suffren, doit être pris en charge par la marine fin 2020.
 
 <!-- tableau id=p135-t202 pages=135 -->
-Les principales unités de l’aéronautique navale sont les bases d’aéronautique navale (BAN) et les flottilles mettant en œuvre les aéronefs suivants :
+- **Titre** : Les principales unités de l’aéronautique navale sont les bases d’aéronautique navale (BAN) et les flottilles mettant en œuvre les aéronefs suivants :
 
 | Aéronefs | Nombre de matériels en parc au 31/12/20 | Age moyen au 31/12/20 (ans)*** |
 | --- | --- | --- |
@@ -5000,11 +4930,9 @@ Les principales unités de l’aéronautique navale sont les bases d’aéronaut
 | Hélicoptères de combat NH90 | 26 | 6 |
 | Hélicoptères de soutien et de service public | 19 | 39 |
 
-* Le nombre indiqué tient compte du Rafale M1 affecté au développement et qui reste à rétrofiter au standard F3.
-
-** Dont 22 avions de patrouille maritime ATL2.
-
-*** Fonction des retraits de service des anciennes unités et des admissions au service actif des nouvelles.
+- **Note** : * Le nombre indiqué tient compte du Rafale M1 affecté au développement et qui reste à rétrofiter au standard F3.
+- **Note** : ** Dont 22 avions de patrouille maritime ATL2.
+- **Note** : *** Fonction des retraits de service des anciennes unités et des admissions au service actif des nouvelles.
 <!-- /tableau -->
 
 La force des fusiliers marins et des commandos (FORFUSCO) rassemble la base des fusiliers marins et commandos de Lorient, les sept commandos marine, les deux groupements de fusiliers marins et les sept compagnies de fusiliers marins.
@@ -5186,7 +5114,7 @@ Les dotations en carburants opérationnels pour les aéronefs de l’aéronautiq
 - l’OB « combustibles de navigation ».
 
 <!-- tableau id=p139-t473 pages=139 -->
-La moindre ressource en CP sur le combustible de navigation, par rapport à 2019, s’explique par un moindre besoin en volume, en cohérence avec le programme d’activité des bâtiments.
+- **Titre** : La moindre ressource en CP sur le combustible de navigation, par rapport à 2019, s’explique par un moindre besoin en volume, en cohérence avec le programme d’activité des bâtiments.
 
 | Carburants opérationnels | Volume (m3) | Hypothèse de tarif de cession retenue (€/m3) | Dotation (€) |
 | --- | --- | --- | --- |
@@ -5195,7 +5123,7 @@ La moindre ressource en CP sur le combustible de navigation, par rapport à 2019
 | Combustible de navigation * | 101 935 (tonnes) | 667 (€/tonne) | 67 990 875 |
 | Divers (Huiles, graisses et autres) |  |  | 5 259 638 |
 
-* L’unité utilisée pour les combustibles de navigation est la tonne.
+- **Note** : * L’unité utilisée pour les combustibles de navigation est la tonne.
 <!-- /tableau -->
 
 ### OS FAS
@@ -5428,10 +5356,8 @@ L’opération budgétaire « maintien et soutien des sites » est dotée de 3
 
 ### ACTION n° 04 31,1%
 
-### Préparation des forces aériennes
-
 <!-- tableau id=p147-t566 pages=147 -->
-Préparation des forces aériennes
+- **Titre** : Préparation des forces aériennes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5439,10 +5365,8 @@ Préparation des forces aériennes
 | Crédits de paiement | 0 | 2 281 253 143 | 2 281 253 143 | 33 376 589 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p147-t684 pages=147 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5918,7 +5842,7 @@ L’OB « carburéacteur », avec une ressource de 247,28 M€, affiche une ba
 L’OS AOP porte également l’OB relative aux « carburants opérationnels hors carburéacteur et combustibles de navigation ».
 
 <!-- tableau id=p160-t244 pages=160 -->
-Les dotations en carburants opérationnels ont été calculées à partir d’hypothèses de tarif de cession des différents produits raffinés.
+- **Titre** : Les dotations en carburants opérationnels ont été calculées à partir d’hypothèses de tarif de cession des différents produits raffinés.
 
 | Carburants opérationnels | Volume (m3) | Hypothèse de tarif de cession retenue (€/m3) | Dotation (€) | Dont crédits budgétaires | Dont RNF |
 | --- | --- | --- | --- | --- | --- |
@@ -6090,10 +6014,8 @@ Suite aux travaux de 2019 sur la nouvelle architecture budgétaire, une OS « I
 
 ### ACTION n° 05 14,9%
 
-### Logistique et soutien interarmées
-
 <!-- tableau id=p166-t646 pages=166 -->
-Logistique et soutien interarmées
+- **Titre** : Logistique et soutien interarmées
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6104,10 +6026,8 @@ Logistique et soutien interarmées
 <!-- p. 167 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Préparation et emploi des forces Programme n° 178 167 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p167-t152 pages=167 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6633,7 +6553,7 @@ Les crédits de cette opération stratégique permettent de financer le renouve
 ### 2. Aspects financiers
 
 <!-- tableau id=p182-t496 pages=182 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2020 › AE | Prévisions de crédits 2020 › CP |
 | --- | --- | --- | --- |
@@ -6951,10 +6871,8 @@ L’OB « préparation opérationnelle du milieu aéroportuaire » porte le re
 
 ### ACTION n° 06 5,2%
 
-### Surcoûts liés aux opérations extérieures
-
 <!-- tableau id=p193-t433 pages=193 -->
-Surcoûts liés aux opérations extérieures
+- **Titre** : Surcoûts liés aux opérations extérieures
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7031,7 +6949,7 @@ Le transport stratégique maritime en OPEX est presque intégralement mis en œu
 Le transport intra-théâtre est opéré par marchés passés sur les théâtres pour l’aérotransport et le transport routier.
 
 <!-- tableau id=p195-t272 pages=195 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus est la suivante :
 
 | OB | AE | CP |
 | --- | --- | --- |
@@ -7049,10 +6967,8 @@ Les fonds de concours attendus au titre de la gestion proviendront essentielleme
 <!-- p. 196 -->
 <!-- entete-page: 196 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p196-t152 pages=196 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7065,10 +6981,8 @@ Les fonds de concours attendus au titre de la gestion proviendront essentielleme
 
 ### ACTION n° 07 0,0%
 
-### Surcoûts liés aux opérations intérieures
-
 <!-- tableau id=p196-t355 pages=196 -->
-Surcoûts liés aux opérations intérieures
+- **Titre** : Surcoûts liés aux opérations intérieures
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7081,10 +6995,9 @@ Surcoûts liés aux opérations intérieures
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p197-t218 pages=197 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p197-t218 pages=197 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7102,10 +7015,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p197-t513 pages=197 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7127,10 +7038,8 @@ L’évolution du nombre de 5 ETPT du plafond d’emplois de l’opérateur est 
 <!-- p. 198 -->
 <!-- entete-page: 198 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p198-t139 pages=198 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -7177,10 +7086,9 @@ Sa transformation, majeure, n’obère en aucun cas sa mission principale de for
 
 - une formation aéronautique permettant la délivrance d’un premier brevet aéronautique grâce à la pratique du vol à voile et du vol motorisé.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p199-t563 pages=199 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p199-t563 pages=199 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7198,7 +7106,9 @@ L’École de l’Air va être dotée d’une SCSP s’élevant à 22,78 M€ af
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p200-t167 pages=200 unite="(en ETPT)" -->
+<!-- tableau id=p200-t167 pages=200 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : |  | 270,00 |
@@ -7235,10 +7145,9 @@ Après trois ans de fonctionnement sous le statut d'établissement public, l’�
 
 L’Ecole navale consolidera sa recherche en relation avec les écoles du tissu régional notamment dans le domaine des sciences humaines. Dans ce cadre, elle se rapprochera de la région pour s’inscrire dans la démarche du contrat plan état région (CPER). Elle continuera à travailler sur le projet d’agrandissement du centre de recherche en relation étroite avec les objectifs d’innovation de la marine nationale et de l’agence d’innovation de la défense notamment autour de la thématique du navire de combat du futur.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p201-t304 pages=201 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p201-t304 pages=201 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7264,7 +7173,9 @@ Les principales opérations à financer en 2020 seront les suivantes : acquisit
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p202-t167 pages=202 unite="(en ETPT)" -->
+<!-- tableau id=p202-t167 pages=202 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 394,00 | 397,00 |
@@ -7374,10 +7285,8 @@ La politique culturelle a pour objectif de conserver et de valoriser l’importa
 
 Sont ainsi programmés d’importants projets de rénovation du Palais de Chaillot pour le Musée national de la marine, des infrastructures du Musée de l’air et de l’espace, avec l’achèvement de la rénovation de l’aérogare et de la tour de contrôle du Bourget. La modernisation du service historique de la défense, premier service d’archives nationales en France, qui déploie d’ambitieuses solutions d’archivage numérique facilitant la consultation des archives et l’engageant sur la voie d’une réduction, à terme, du volume des archives papiers, sera également poursuivie.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p206-t388 pages=206 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Réussir la transformation du ministère et garantir les grands équilibres portés par la |
 | --- | --- |
@@ -7418,7 +7327,7 @@ Cet objectif comprend deux indicateurs (« taux de reclassement du personnel mi
 ### INDICATEUR Taux de reclassement du personnel militaire
 
 <!-- tableau id=p207-t491 pages=207 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7476,7 +7385,7 @@ Parmi les facteurs incitant les militaires à avoir recours à ses services, l�
 ### INDICATEUR Taux de renouvellement des emplois primo-contractuels - Armées
 
 <!-- tableau id=p208-t644 pages=208-209 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7539,7 +7448,7 @@ L’objectif est de suivre le respect des engagements en termes de coûts et de 
 ### INDICATEUR Respect des délais et des coûts des grands projets d'infrastructure
 
 <!-- tableau id=p210-t387 pages=210 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7589,7 +7498,7 @@ L’objectif est de maîtriser le développement des nouveaux projets par la ma�
 ### INDICATEUR Respect des délais et des coûts des projets informatiques
 
 <!-- tableau id=p211-t327 pages=211 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7682,7 +7591,7 @@ Cet objectif décline autour de cinq axes l’efficience des fonctions transvers
 ### INDICATEUR Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p213-t172 pages=213 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7715,7 +7624,7 @@ La maîtrise du nombre de gérants et de gérés constatée contribue à l'amél
 ### INDICATEUR Efficience immobilière
 
 <!-- tableau id=p214-t163 pages=214 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7747,7 +7656,7 @@ Ratios d'entretien courant / SUB et d'entretien lourd / SUB : l’indicateur pr�
 ### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p214-t670 pages=214 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7786,7 +7695,7 @@ L'objectif de 120 M€ d'économies indiqué sur le périmètre hors armement po
 ### INDICATEUR Efficience bureautique
 
 <!-- tableau id=p215-t432 pages=215 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7822,7 +7731,7 @@ Ces prévisions sont établies sous réserve des mouvements futurs susceptibles 
 ### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p216-t250 pages=216 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7935,10 +7844,8 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 <!-- p. 220 -->
 <!-- entete-page: 220 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p220-t609 pages=220-224 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8027,10 +7934,8 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p225-t263 pages=225-228 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8113,10 +8018,8 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 <!-- p. 228 -->
 <!-- entete-page: 228 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p228-t504 pages=228-231 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8202,10 +8105,8 @@ Au sein du ministère des Armées, la déléguée nationale handicap (DNH) trava
 <!-- p. 232 -->
 <!-- entete-page: 232 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p232-t226 pages=232 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8248,10 +8149,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p233-t425 pages=233 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p233-t425 pages=233 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -8264,10 +8164,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 234 -->
 <!-- entete-page: 234 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p234-t150 pages=234 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p234-t150 pages=234 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -8275,10 +8174,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 | Total |  |  |  |  |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p234-t335 pages=234 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p234-t335 pages=234 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -8397,10 +8295,8 @@ TABLEAU DES FONDS DE CONCOURS (FDC) ET ATTRIBUTIONS DE PRODUITS (ADP) (EN €)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p240-t192 pages=240 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8420,10 +8316,8 @@ TRANSFERTS EN CRÉDITS
 | Ecole navale | ► 178 | - 116 618 |  | - 116 618 |  |  | - 116 618 | - 116 618 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p240-t538 pages=240 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -8446,10 +8340,8 @@ TRANSFERTS EN ETPT
 <!-- p. 241 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 241 -->
 
-### MESURES DE PÉRIMÈTRE
-
 <!-- tableau id=p241-t161 pages=241 -->
-MESURES DE PÉRIMÈTRE
+- **Titre** : MESURES DE PÉRIMÈTRE
 
 |  | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8460,10 +8352,9 @@ MESURES DE PÉRIMÈTRE
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p241-t357 pages=241 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p241-t357 pages=241 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8501,7 +8392,7 @@ Le PMEA 2020 intègre les facteurs d'évolutions suivants :
 -1 ETPT de corrections d'arrondis liées à la matrice Farandole.
 
 <!-- tableau id=p242-t227 pages=242 -->
-REPARTITION DE L'EFFECTIF SOUS PLAFOND, PAR CATEGORIE D’EMPLOIS
+- **Titre** : REPARTITION DE L'EFFECTIF SOUS PLAFOND, PAR CATEGORIE D’EMPLOIS
 
 | Catégorie d’emplois | Effectif exprimés en ETPT › Plafond d’emplois 2020 | Effectif exprimés en ETPT › dont SIAé | Effectif exprimés en ETPT › dont Présidence de la République |
 | --- | --- | --- | --- |
@@ -8520,7 +8411,7 @@ REPARTITION DE L'EFFECTIF SOUS PLAFOND, PAR CATEGORIE D’EMPLOIS
 <!-- /tableau -->
 
 <!-- tableau id=p242-t483 pages=242 -->
-REPARTITION DU PMEA, PAR BOP
+- **Titre** : REPARTITION DU PMEA, PAR BOP
 
 | Budget opérationnel de programme | Effectif exprimés en ETPT › Plafond d’emplois 2020 |
 | --- | --- |
@@ -8551,10 +8442,9 @@ REPARTITION DU PMEA, PAR BOP
 <!-- p. 243 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 243 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p243-t178 pages=243 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p243-t178 pages=243 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8574,10 +8464,9 @@ Le schéma d'emplois s'établit en 2020 à 300 ETP. Il répond aux évolutions p
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p243-t574 pages=243 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p243-t574 pages=243 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -8595,10 +8484,8 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 <!-- p. 244 -->
 <!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p244-t161 pages=244-245 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -8695,10 +8582,8 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  1 600
 
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet "Performance".
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p246-t238 pages=246 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -8770,10 +8655,8 @@ Le rebasage de dépenses au profil atypique (hors GIPA) s'effectue pour 2020 en 
 
 Les « autres variations de dépenses de personnel » s'expliquent notamment par l'augmentation des dépenses de rémunération liées au personnel affecté à l’outre-mer et à l’étranger (14 M€), le recours accru aux apprentis (2 M€), l'évolution des pensions des ouvriers d’État (-9,6 M€), et par la suppression de l'indemnité dégressive liée à la suppression de l'indemnité exceptionnelle de compensation de la CSG (IECSG), en application du décret n° 2015-492 du 29 avril 2015, pour un montant de -1,5 M€.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p248-t382 pages=248 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8794,10 +8677,8 @@ Les coûts globaux sont les coûts moyens par tête (per capita).
 
 Ces coûts estimés sont réalisés à partir des derniers coûts constatés auxquels sont appliqués les taux du GVT positif.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p248-t710 pages=248-251 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8901,10 +8782,8 @@ Ces mesures 2020 concernent notamment :
 
 - la revalorisation des contractuels à hauteur de 12,4 M€ (mesure qui était auparavant prise en compte dans le GVT).
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p252-t298 pages=252 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -8948,7 +8827,7 @@ Il s’agit de développer l’archivage électronique, en définissant et en me
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p253-t481 pages=253 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8958,7 +8837,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p253-t600 pages=253 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -8970,10 +8849,8 @@ Lancé en avril 2015, la fin du projet, correspondant à la dernière livraison 
 
 Le projet ne présente aucune dérive de coût et de durée.
 
-### GAINS DU PROJET
-
 <!-- tableau id=p253-t728 pages=253 -->
-GAINS DU PROJET
+- **Titre** : GAINS DU PROJET
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9015,7 +8892,7 @@ L’objectif est de simplifier et moderniser la gestion, les processus et l’em
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p254-t460 pages=254 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9025,7 +8902,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p254-t579 pages=254 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9037,10 +8914,8 @@ Lancé en mars 2016, la fin du projet, correspondant à la dernière livraison d
 
 Le projet intègre le périmètre de suivi des grands projets informatiques du MINARM et ne présente aucune dérive calendaire et financière.
 
-### GAINS DU PROJET
-
 <!-- tableau id=p254-t718 pages=254 -->
-GAINS DU PROJET
+- **Titre** : GAINS DU PROJET
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9082,7 +8957,7 @@ L’objectif est d’assurer la détermination, le calcul et le suivi d’une so
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p255-t472 pages=255 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9092,7 +8967,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p255-t591 pages=255 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9133,10 +9008,8 @@ L’augmentation des coûts correspond :
 
 - à l’extension calendaire de la période couverte dans le périmètre (maintenance des licences).
 
-### GAINS DU PROJET
-
 <!-- tableau id=p256-t416 pages=256 -->
-GAINS DU PROJET
+- **Titre** : GAINS DU PROJET
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9175,7 +9048,7 @@ Zone fonctionnelle principale Ressources humaines
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p257-t146 pages=257 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9185,7 +9058,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p257-t281 pages=257 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9199,10 +9072,8 @@ Le projet fait partie du périmètre de suivi des grands projets informatiques d
 
 L'opération Source-Web présente un coût de 14,7 M€ selon la formule de calcul se rapportant au MAREVA Rentabilité, liée à la consolidation du coût du premier « run » d'enrichissement du devis de l’opération.
 
-### GAINS DU PROJET
-
 <!-- tableau id=p257-t461 pages=257 -->
-GAINS DU PROJET
+- **Titre** : GAINS DU PROJET
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9275,8 +9146,9 @@ Le montant total du contrat, c'est-à-dire le cumul des redevances sur vingt-sep
 
 Les travaux des deux phases (construction du bâtiment ministère et rénovation de bâtiments de la parcelle Est) ont été menés à bien. Ils sont finalisés depuis 2018.
 
-<!-- tableau id=p259-t490 pages=259 unite="(en millions d'euros)" lignes="Autorisations d'engagement|Crédits de paiement" -->
-Les crédits 2019 et ceux programmés en 2020 portent sur le financement des différentes redevances (exploitation, mobilières et immobilières) et divers travaux d’adaptation des locaux.
+<!-- tableau id=p259-t490 pages=259 lignes="Autorisations d'engagement|Crédits de paiement" -->
+- **Titre** : Les crédits 2019 et ceux programmés en 2020 portent sur le financement des différentes redevances (exploitation, mobilières et immobilières) et divers travaux d’adaptation des locaux.
+- **Unité** : (en millions d'euros)
 
 |  |  | Années antérieures | 2018 | 2019 | 2020 | 2021 | 2022 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9291,7 +9163,7 @@ Les crédits 2019 et ceux programmés en 2020 portent sur le financement des dif
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p259-t663 pages=259 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractuali sé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 | AE demandées pour 2020 | CP demandés pour 2020 | CP sur engagement s à couvrir après 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9303,7 +9175,7 @@ Génération CPER 2007-2014
 <!-- entete-page: 260 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p260-t127 pages=260 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractuali sé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 | AE demandées pour 2020 | CP demandés pour 2020 | CP sur engagement s à couvrir après 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9312,7 +9184,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p260-t229 pages=260 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2020 | CP sur engagements à couvrir après 2020 |
 | --- | --- |
@@ -9346,10 +9218,8 @@ Le montant inscrit au titre de la génération de CPER 2015-2020 concerne un con
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p261-t214 pages=261 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -9365,10 +9235,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 1 302 934 098 | 769 239 743 | 226 746 277 | 1 024 702 700 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p261-t534 pages=261 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -9382,10 +9250,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 04 2,6%
 
-### Politique immobilière
-
 <!-- tableau id=p262-t218 pages=262 -->
-Politique immobilière
+- **Titre** : Politique immobilière
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9530,10 +9396,8 @@ En raison de l’évolution de l’architecture budgétaire, les seules recettes
 <!-- p. 269 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 269 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p269-t152 pages=269 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9550,10 +9414,8 @@ En raison de l’évolution de l’architecture budgétaire, les seules recettes
 
 ### ACTION n° 05 0,7%
 
-### Systèmes d'information, d'administration et de gestion
-
 <!-- tableau id=p269-t392 pages=269 -->
-Systèmes d'information, d'administration et de gestion
+- **Titre** : Systèmes d'information, d'administration et de gestion
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9584,10 +9446,8 @@ Les principales mesures prévues en 2020 sont :
 <!-- p. 270 -->
 <!-- entete-page: 270 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p270-t152 pages=270 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9677,10 +9537,8 @@ Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 ### ACTION n° 06 0,7%
 
-### Politiques des ressources humaines
-
 <!-- tableau id=p274-t162 pages=274 -->
-Politiques des ressources humaines
+- **Titre** : Politiques des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9696,10 +9554,8 @@ L’action n°6 « Politique des ressources humaines » finance l’ensemble d
 
 Les principales mesures en 2020 portent sur la poursuite du « Plan famille » ainsi que sur l’ensemble des politiques de reconversion du personnel militaire et de transition professionnelle du personnel civil hors des fonctions publiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p274-t434 pages=274 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9937,10 +9793,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 
 ### ACTION n° 08 0,2%
 
-### Politique culturelle et éducative
-
 <!-- tableau id=p281-t528 pages=281 -->
-Politique culturelle et éducative
+- **Titre** : Politique culturelle et éducative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9955,10 +9809,8 @@ Cette action finance la politique culturelle qui consiste à conserver et à ren
 <!-- p. 282 -->
 <!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p282-t152 pages=282 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10085,10 +9937,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 
 ### ACTION n° 10 0,1%
 
-### Restructurations
-
 <!-- tableau id=p286-t163 pages=286 -->
-Restructurations
+- **Titre** : Restructurations
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10187,10 +10037,8 @@ Le montant des crédits de gardiennage des sites libérés à la suite des évol
 <!-- p. 291 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 291 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p291-t152 pages=291 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10210,10 +10058,8 @@ Le montant des crédits de gardiennage des sites libérés à la suite des évol
 
 ### ACTION n° 11 1,7%
 
-### Pilotage, soutien et communication
-
 <!-- tableau id=p291-t447 pages=291 -->
-Pilotage, soutien et communication
+- **Titre** : Pilotage, soutien et communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10221,10 +10067,8 @@ Pilotage, soutien et communication
 | Crédits de paiement | 0 | 407 541 033 | 407 541 033 | 3 500 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p291-t579 pages=291 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10381,10 +10225,8 @@ Au même titre, une dotation de 0,3 M€ en AE et en CP est attribuée au recour
 
 ### ACTION n° 50 2,7%
 
-### Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
-
 <!-- tableau id=p298-t174 pages=298 -->
-Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
+- **Titre** : Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10392,10 +10234,8 @@ Recherche et exploitation du renseignement intéressant la sécurité de la Fran
 | Crédits de paiement | 590 222 016 | 0 | 590 222 016 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p298-t292 pages=298 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10408,10 +10248,8 @@ Recherche et exploitation du renseignement intéressant la sécurité de la Fran
 
 ### ACTION n° 51 0,1%
 
-### Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
-
 <!-- tableau id=p298-t484 pages=298 -->
-Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
+- **Titre** : Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10419,10 +10257,8 @@ Prospective de défense - Personnel travaillant pour le programme "Environnement
 | Crédits de paiement | 24 400 445 | 0 | 24 400 445 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p298-t601 pages=298 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10438,10 +10274,8 @@ Prospective de défense - Personnel travaillant pour le programme "Environnement
 
 ### ACTION n° 52 0,3%
 
-### Relations internationales
-
 <!-- tableau id=p299-t162 pages=299 -->
-Relations internationales
+- **Titre** : Relations internationales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10449,10 +10283,8 @@ Relations internationales
 | Crédits de paiement | 64 162 703 | 0 | 64 162 703 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p299-t280 pages=299 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10465,10 +10297,8 @@ Relations internationales
 
 ### ACTION n° 53 9,4%
 
-### Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
-
 <!-- tableau id=p299-t472 pages=299 -->
-Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
+- **Titre** : Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10476,10 +10306,8 @@ Préparation et conduite des opérations d'armement - Personnel travaillant pour
 | Crédits de paiement | 2 061 690 840 | 0 | 2 061 690 840 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p299-t589 pages=299 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10495,10 +10323,8 @@ Préparation et conduite des opérations d'armement - Personnel travaillant pour
 
 ### ACTION n° 54 6,3%
 
-### Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p300-t174 pages=300 -->
-Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10506,10 +10332,8 @@ Planification des moyens et conduite des opérations - Personnel travaillant pou
 | Crédits de paiement | 1 374 010 154 | 0 | 1 374 010 154 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p300-t292 pages=300 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10522,10 +10346,8 @@ Planification des moyens et conduite des opérations - Personnel travaillant pou
 
 ### ACTION n° 55 31,8%
 
-### Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p300-t484 pages=300 -->
-Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10533,10 +10355,8 @@ Préparation des forces terrestres - Personnel travaillant pour le programme "Pr
 | Crédits de paiement | 6 996 806 128 | 0 | 6 996 806 128 | 1 040 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p300-t601 pages=300 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10552,10 +10372,8 @@ Préparation des forces terrestres - Personnel travaillant pour le programme "Pr
 
 ### ACTION n° 56 11,1%
 
-### Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p301-t174 pages=301 -->
-Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10563,10 +10381,8 @@ Préparation des forces navales - Personnel travaillant pour le programme "Prép
 | Crédits de paiement | 2 431 721 801 | 0 | 2 431 721 801 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p301-t292 pages=301 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10579,10 +10395,8 @@ Préparation des forces navales - Personnel travaillant pour le programme "Prép
 
 ### ACTION n° 57 11,3%
 
-### Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p301-t484 pages=301 -->
-Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10590,10 +10404,8 @@ Préparation des forces aériennes- Personnel travaillant pour le programme "Pr�
 | Crédits de paiement | 2 477 018 212 | 0 | 2 477 018 212 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p301-t601 pages=301 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10609,10 +10421,8 @@ Préparation des forces aériennes- Personnel travaillant pour le programme "Pr�
 
 ### ACTION n° 58 12,9%
 
-### Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p302-t174 pages=302 -->
-Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10620,10 +10430,8 @@ Logistique et soutien interarmées - Personnel travaillant pour le programme "Pr
 | Crédits de paiement | 2 845 555 928 | 0 | 2 845 555 928 | 248 442 467 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p302-t292 pages=302 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10636,10 +10444,8 @@ Logistique et soutien interarmées - Personnel travaillant pour le programme "Pr
 
 ### ACTION n° 59 1,6%
 
-### Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p302-t484 pages=302 -->
-Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10647,10 +10453,8 @@ Surcoûts liés aux opérations - Personnel travaillant pour le programme "Prép
 | Crédits de paiement | 354 201 203 | 0 | 354 201 203 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p302-t601 pages=302 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10665,10 +10469,8 @@ Surcoûts liés aux opérations - Personnel travaillant pour le programme "Prép
 
 ### ACTION n° 60 2,1%
 
-### Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
-
 <!-- tableau id=p303-t162 pages=303 -->
-Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
+- **Titre** : Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10676,10 +10478,8 @@ Politique immobilière - Personnel travaillant pour l'action "Politique immobili
 | Crédits de paiement | 457 284 538 | 0 | 457 284 538 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p303-t280 pages=303 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10692,10 +10492,8 @@ Politique immobilière - Personnel travaillant pour l'action "Politique immobili
 
 ### ACTION n° 61 1,3%
 
-### Action sociale, chômage et pensions
-
 <!-- tableau id=p303-t460 pages=303 -->
-Action sociale, chômage et pensions
+- **Titre** : Action sociale, chômage et pensions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10703,10 +10501,8 @@ Action sociale, chômage et pensions
 | Crédits de paiement | 277 641 206 | 0 | 277 641 206 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p303-t577 pages=303 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10721,10 +10517,8 @@ Action sociale, chômage et pensions
 
 ### ACTION n° 62 0,2%
 
-### Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
-
 <!-- tableau id=p304-t174 pages=304 -->
-Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
+- **Titre** : Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10732,10 +10526,8 @@ Politique culturelle et éducative - gestion et communication des archives histo
 | Crédits de paiement | 41 625 934 | 0 | 41 625 934 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p304-t292 pages=304 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10748,10 +10540,8 @@ Politique culturelle et éducative - gestion et communication des archives histo
 
 ### ACTION n° 63 0,3%
 
-### Restructurations - RH
-
 <!-- tableau id=p304-t472 pages=304 -->
-Restructurations - RH
+- **Titre** : Restructurations - RH
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10759,10 +10549,8 @@ Restructurations - RH
 | Crédits de paiement | 57 784 997 | 0 | 57 784 997 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p304-t589 pages=304 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10778,10 +10566,8 @@ Restructurations - RH
 
 ### ACTION n° 64 1,8%
 
-### Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
-
 <!-- tableau id=p305-t162 pages=305 -->
-Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
+- **Titre** : Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10789,10 +10575,8 @@ Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
 | Crédits de paiement | 397 691 891 | 0 | 397 691 891 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p305-t280 pages=305 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10805,10 +10589,8 @@ Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
 
 ### ACTION n° 65 0,4%
 
-### Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée"
-
 <!-- tableau id=p305-t482 pages=305 -->
-Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée"
+- **Titre** : Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10816,10 +10598,8 @@ Journée défense et citoyenneté - Personnel travaillant pour le programme "Lie
 | Crédits de paiement | 93 689 430 | 0 | 93 689 430 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p305-t600 pages=305 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10835,10 +10615,8 @@ Journée défense et citoyenneté - Personnel travaillant pour le programme "Lie
 
 ### ACTION n° 66 0,1%
 
-### Rayonnement et contribution extérieure
-
 <!-- tableau id=p306-t162 pages=306 -->
-Rayonnement et contribution extérieure
+- **Titre** : Rayonnement et contribution extérieure
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10846,10 +10624,8 @@ Rayonnement et contribution extérieure
 | Crédits de paiement | 24 910 262 | 0 | 24 910 262 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p306-t280 pages=306 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10862,10 +10638,8 @@ Rayonnement et contribution extérieure
 
 ### ACTION n° 67 0,4%
 
-### Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
-
 <!-- tableau id=p306-t472 pages=306 -->
-Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
+- **Titre** : Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10873,10 +10647,8 @@ Pilotage, soutien et communication - dépenses de personnel des cabinets et des 
 | Crédits de paiement | 88 712 768 | 0 | 88 712 768 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p306-t589 pages=306 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10892,10 +10664,9 @@ Pilotage, soutien et communication - dépenses de personnel des cabinets et des 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p307-t218 pages=307 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p307-t218 pages=307 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10937,10 +10708,8 @@ Le SHOM bénéficiera au titre de l’année 2020, d’une SCSP d’un montant d
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p308-t270 pages=308 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10956,10 +10725,8 @@ EMPLOIS DES OPÉRATEURS
 
 Les effectifs sous plafond ne connaissent pas d’évolution. Les emplois hors plafond   diminuent sous le seul effet de la disparition de contrats aidés.
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p308-t569 pages=308 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -11009,10 +10776,9 @@ Dans le cadre du pilotage stratégique des opérateurs, les objectifs de l’ét
 
 Le SPSI 2015-2018 approuvé en octobre 2014, est actuellement en cours de mise à jour.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p309-t671 pages=309 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p309-t671 pages=309 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11040,7 +10806,9 @@ Pour 2020, le montant de la SCSP s'élèvera à 18 952 k€ et la dotation en fo
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p310-t308 pages=310 unite="(en ETPT)" -->
+<!-- tableau id=p310-t308 pages=310 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 252,00 | 250,00 |
@@ -11069,10 +10837,9 @@ Le bilan de l’exécution du COP au titre de l'année 2018 a été présenté a
 
 Le musée continue de participer au plan achats en recourant à des marchés du ministère des armées et en développant la mutualisation avec les opérateurs culturels de ce département ministériel.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p311-t246 pages=311 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p311-t246 pages=311 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11093,7 +10860,9 @@ Le montant de la dotation en fonds propres (4,3 M€) contribue au financement d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p311-t638 pages=311 unite="(en ETPT)" -->
+<!-- tableau id=p311-t638 pages=311 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 108,00 | 108,00 |
@@ -11118,10 +10887,9 @@ Le bilan de l’exécution du COP et de la mise en œuvre du schéma pluriannuel
 
 Le musée continue de participer au plan achats en recourant à des marchés du ministère des armées et en développant la mutualisation avec les autres opérateurs de ce département ministériel.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p312-t528 pages=312 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p312-t528 pages=312 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11145,7 +10913,9 @@ Pour 2020, le montant de la subvention pour charge de service public du musée d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p313-t187 pages=313 unite="(en ETPT)" -->
+<!-- tableau id=p313-t187 pages=313 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 177,00 | 162,00 |
@@ -11170,10 +10940,9 @@ En 2020 le principal enjeu sera la poursuite des travaux de rénovation afin d�
 <!-- p. 314 -->
 <!-- entete-page: 314 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2020 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p314-t150 pages=314 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p314-t150 pages=314 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11194,7 +10963,9 @@ Le niveau de la dotation en fonds propres - 9 000 k€ en AE et 26 110 k€ en C
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p314-t530 pages=314 unite="(en ETPT)" -->
+<!-- tableau id=p314-t530 pages=314 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 109,00 | 107,00 |
@@ -11223,10 +10994,9 @@ Le SHOM décline cette mission selon trois axes principaux :
 
 Le contrat d'objectifs et de performance (COP) 2017-2020 a été signé le 13 octobre 2017 par la ministre des Armées. Il a notamment pour objectifs d'adapter le dispositif d'hydro-océanographie militaire au nouveau contexte opérationnel et capacitaire de la défense à l'horizon 2025, de compléter la gamme des services fournis aux clients par le SHOM et de faire de ce dernier un acteur reconnu de l'innovation.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p315-t296 pages=315 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p315-t296 pages=315 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11248,7 +11018,9 @@ Le SHOM bénéficiera au titre de l’année 2020, d’une SCSP d’un montant d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p316-t167 pages=316 unite="(en ETPT)" -->
+<!-- tableau id=p316-t167 pages=316 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 542,00 | 545,00 |
@@ -11379,7 +11151,7 @@ Les indicateurs ci-dessous permettent de mesurer la performance réalisée dans 
 ### INDICATEUR mission Taux de réalisation des équipements
 
 <!-- tableau id=p321-t490 pages=321 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11417,7 +11189,7 @@ Le management des risques du programme 146 passe par un contrôle systématique 
 ### INDICATEUR Evolution annuelle moyenne des délais de réalisation des opérations d'armement principales
 
 <!-- tableau id=p322-t428 pages=322 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11439,7 +11211,7 @@ Les facteurs d’optimisation du programme pour pallier les dérives calendaires
 ### INDICATEUR Taux de progression du lancement des nouveaux programmes en coopération
 
 <!-- tableau id=p322-t728 pages=322 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11476,7 +11248,7 @@ Pour atteindre cet objectif, le ministère des armées porte principalement ses 
 ### INDICATEUR Efficience du processus de paiement
 
 <!-- tableau id=p323-t501 pages=323 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11510,7 +11282,7 @@ Pour le programme 146, le montant des intérêts moratoires versés dépend prin
 ### INDICATEUR Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- tableau id=p324-t177 pages=324 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11540,10 +11312,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p325-t262 pages=325-327 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -11637,10 +11407,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- p. 328 -->
 <!-- entete-page: 328 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p328-t164 pages=328-330 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -11736,10 +11504,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p331-t263 pages=331-334 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -11847,10 +11613,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- p. 334 -->
 <!-- entete-page: 334 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p334-t564 pages=334-337 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -11961,10 +11725,8 @@ Ainsi, une évolution de l’indicateur traduit une variation des coûts induite
 <!-- p. 338 -->
 <!-- entete-page: 338 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p338-t226 pages=338 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12079,10 +11841,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p342-t196 pages=342 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12099,10 +11859,8 @@ TRANSFERTS EN CRÉDITS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p343-t256 pages=343 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -12118,10 +11876,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 12 654 556 738 | 11 074 658 565 | 8 317 147 533 | 33 759 666 234 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p343-t576 pages=343 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -12135,10 +11891,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 06 34,2%
 
-### Dissuasion
-
 <!-- tableau id=p344-t218 pages=344 -->
-Dissuasion
+- **Titre** : Dissuasion
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12146,10 +11900,8 @@ Dissuasion
 | Crédits de paiement | 0 | 3 844 301 000 | 3 844 301 000 | 2 000 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p344-t336 pages=344 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12581,10 +12333,8 @@ Les engagements prévus en 2020 couvrent la poursuite des travaux d’ingénieri
 
 ### ACTION n° 07 23,0%
 
-### Commandement et maîtrise de l'information
-
 <!-- tableau id=p359-t162 pages=359 -->
-Commandement et maîtrise de l'information
+- **Titre** : Commandement et maîtrise de l'information
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12592,10 +12342,8 @@ Commandement et maîtrise de l'information
 | Crédits de paiement | 0 | 2 142 405 169 | 2 142 405 169 | 9 447 898 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p359-t280 pages=359 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14108,10 +13856,8 @@ Les principaux engagements prévus en 2020 couvrent principalement:
 
 ### ACTION n° 08 7,8%
 
-### Projection - mobilité - soutien
-
 <!-- tableau id=p417-t225 pages=417 -->
-Projection - mobilité - soutien
+- **Titre** : Projection - mobilité - soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14119,10 +13865,8 @@ Projection - mobilité - soutien
 | Crédits de paiement | 0 | 1 748 916 646 | 1 748 916 646 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p417-t342 pages=417 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14824,10 +14568,8 @@ Les principaux engagements prévus en 2020 couvrent la commande :
 
 ### ACTION n° 09 28,6%
 
-### Engagement et combat
-
 <!-- tableau id=p440-t693 pages=440 -->
-Engagement et combat
+- **Titre** : Engagement et combat
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14838,10 +14580,8 @@ Engagement et combat
 <!-- p. 441 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 441 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p441-t166 pages=441 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16225,10 +15965,8 @@ Les principaux engagements prévus en 2020 couvrent :
 
 ### ACTION n° 10 5,5%
 
-### Protection et sauvegarde
-
 <!-- tableau id=p488-t671 pages=488 -->
-Protection et sauvegarde
+- **Titre** : Protection et sauvegarde
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16239,10 +15977,8 @@ Protection et sauvegarde
 <!-- p. 489 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 489 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p489-t166 pages=489 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16775,10 +16511,8 @@ V - ASPECTS FINANCIERS
 
 ### ACTION n° 11 0,9%
 
-### Préparation et conduite des opérations d'armement
-
 <!-- tableau id=p509-t393 pages=509 -->
-Préparation et conduite des opérations d'armement
+- **Titre** : Préparation et conduite des opérations d'armement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -16786,10 +16520,8 @@ Préparation et conduite des opérations d'armement
 | Crédits de paiement | 0 | 211 673 348 | 211 673 348 | 54 900 000 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p509-t511 pages=509 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17023,10 +16755,8 @@ Les principaux engagements prévus en 2020 couvrent :
 
 ### ACTION n° 12 0,0%
 
-### Parts étrangères et programmes civils
-
 <!-- tableau id=p518-t162 pages=518 -->
-Parts étrangères et programmes civils
+- **Titre** : Parts étrangères et programmes civils
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |

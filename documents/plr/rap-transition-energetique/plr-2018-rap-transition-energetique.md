@@ -314,7 +314,7 @@ La loi relative à la transition énergétique pour la croissance verte vise à 
 ### INDICATEUR 1.1 Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p018-t320 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -332,7 +332,7 @@ Concernant l’électricité renouvelable, la production de la filière hydrauli
 ### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- tableau id=p018-t620 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -350,10 +350,8 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -371,10 +369,8 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | Total des AE consommées |  | 742 080 | 4 942 671 056 | 4 943 413 136 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t505 pages=19 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -397,10 +393,8 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -413,10 +407,8 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 | Total des AE consommées |  | 866 238 | 5 045 033 376 |  | 5 045 899 614 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t444 pages=20 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -432,10 +424,8 @@ S’agissant du volume de bio-méthane injecté, il s’affiche en forte hausse 
 <!-- p. 21 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 21 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -455,30 +445,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p022-t274 pages=22 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/03/2018 |  | 133 761 |  | 940 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p022-t383 pages=22 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  |  | 594 646 167 |  | 594 646 167 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p022-t491 pages=22 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,10 +474,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p023-t224 pages=23 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,10 +495,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p023-t502 pages=23 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -528,10 +508,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 24 -->
 <!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p024-t161 pages=24 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -542,7 +520,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p024-t403 pages=24 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -579,10 +557,8 @@ Ainsi, ce sont 19 % des compensations pour les charges prévisionnelles pour 201
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Soutien aux énergies renouvelables électriques
-
 <!-- tableau id=p026-t220 pages=26 -->
-ACTION N° 01 Soutien aux énergies renouvelables électriques
+- **Titre** : ACTION N° 01 Soutien aux énergies renouvelables électriques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -592,10 +568,8 @@ ACTION N° 01 Soutien aux énergies renouvelables électriques
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p026-t388 pages=26 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -604,10 +578,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les études préalables à l’implantation de parcs d’éoliennes en mer posées, sur deux sites, au large de Dunkerque et de l’île d’Oléron, ont été financées sur cette action en 2018, à hauteur de 742 K€ en AE et 533 K€ en CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p026-t535 pages=26 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -624,7 +596,7 @@ Dans sa délibération du 13 juillet 2017 corrigée, la Commission de régulatio
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 27 -->
 
 <!-- tableau id=p027-t140 pages=27 -->
-Cette prévision est détaillée par filière dans le tableau suivant :
+- **Titre** : Cette prévision est détaillée par filière dans le tableau suivant :
 
 | 2018 | Production bénéficiant d’un dispositif de soutien (TWh) | Surcoût (M€) |
 | --- | --- | --- |
@@ -641,10 +613,8 @@ Cette prévision est détaillée par filière dans le tableau suivant :
 
 Les compensations versées aux opérateurs au titre du soutien aux énergies renouvelables ont été versées en prenant en compte l’évaluation des charges prévisionnelles par la CRE dans le cadre de sa délibération du 13 juillet 2017 corrigée, intégrant les réévaluations de charges au titre des années 2016 et 2017 et s’élevant à 3 874 M€. En tenant compte des versements au titre des déficits de compensation antérieurs évalués par la CRE (déficit de la compensation 2016 concernant EDF, imputé sur l’action 01 pour un montant de 316 M€), des frais financiers associés aux compensations et d’un retraitement des charges négatives, le montant versé suivant le cadre de la délibération CRE du 13 juillet 2017 corrigée au titre de l’action 01 s’élève à 4 190 M€. Sur ce montant, 3 095 M€ de charges prévisionnelles ont été payées au cours de l’année budgétaire 2018. L’État a tenu compte de la réévaluation à la baisse des charges de service public de l’énergie d’EDF sur le périmètre du CAS au titre des années 2018 et 2017 en reprogrammant une partie des versements du CAS début 2019, pour éviter de créer une surcompensation sur l’année budgétaire 2018. En effet, dans le cadre de sa délibération du 12 juillet 2018, l’évaluation par la CRE des charges à compenser entre mars 2019 et février 2020 tient compte de la réévaluation à la baisse des charges au titre de 2018 et 2017.
 
-### ACTION N° 02 Soutien à l'effacement de consommation électrique
-
 <!-- tableau id=p027-t581 pages=27 -->
-ACTION N° 02 Soutien à l'effacement de consommation électrique
+- **Titre** : ACTION N° 02 Soutien à l'effacement de consommation électrique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -657,10 +627,8 @@ ACTION N° 02 Soutien à l'effacement de consommation électrique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p028-t182 pages=28 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -669,10 +637,8 @@ DÉPENSES D’INTERVENTION
 
 Cette action correspond au financement des appels d’offres prévus par l’article L271-4 du code de l’énergie visant à développer les capacités d’effacement de consommation électrique. Dans sa délibération du 13 juillet 2017, la Commission de régulation de l’énergie avait évalué les charges prévisionnelles à compenser pour 2018 à 17,9 M€. Conformément à cette délibération et au calendrier de versement prévu par le code de l’énergie, 16,4 M€ ont été payés au titre de ce soutien entre mars et décembre 2018 et le solde des charges pour 2018, 1,5 M€, a été versé en février 2019.
 
-### ACTION N° 03 Soutien à l'injection de bio-méthane
-
 <!-- tableau id=p028-t408 pages=28 -->
-ACTION N° 03 Soutien à l'injection de bio-méthane
+- **Titre** : ACTION N° 03 Soutien à l'injection de bio-méthane
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -684,10 +650,8 @@ La politique du Gouvernement en faveur de la transition énergétique repose sur
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p028-t687 pages=28 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -699,10 +663,8 @@ DÉPENSES D’INTERVENTION
 
 Dans sa délibération du 13 juillet 2017, la Commission de régulation de l’énergie a évalué à partir des déclarations des opérateurs la production prévisionnelle de biométhane soutenue en 2018 à hauteur de 1,2 TWh, pour un surcoût de 99,5 M€ au titre de l’année 2018. En intégrant les réévaluations de charges au titre de 2016 et 2017 dans le cadre de la même délibération, le montant des charges prévisionnelles à compenser pour 2018 s’élevait à 84,5 M€ Dans le détail, et conformément au calendrier de versement prévu par le code de l’énergie, 4,6 M€ de charges prévisionnelles pour 2017 ont été payées en février 2018 et 77,5 M€ de charges prévisionnelles pour 2018 ont été réglées en 2018, et le solde des charges prévisionnelles à compenser pour 2018, 7 M€, a été versé en février 2019.
 
-### ACTION N° 04 Fonds d'interconnexion
-
 <!-- tableau id=p029-t279 pages=29 -->
-ACTION N° 04 Fonds d'interconnexion
+- **Titre** : ACTION N° 04 Fonds d'interconnexion
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -715,10 +677,8 @@ ACTION N° 04 Fonds d'interconnexion
 
 # Engagements financiers liés à la transition énergétique
 
-### PROGRAMME 765
-
 <!-- tableau id=p031-t289 pages=31 -->
-PROGRAMME 765
+- **Titre** : PROGRAMME 765
 
 | ENGAGEMENTS FINANCIERS LIÉS À LA TRANSITION ÉNERGÉTIQUE |  |
 | --- | --- |
@@ -743,7 +703,7 @@ L’arrêté du 13 mai 2016, pris en application de l’article R.121-31 du code
 Suite à la délibération du 13 juillet 2016 de la Commission de régulation de l’énergie, l’arrêté a été amendé afin de prendre en compte le montant exact du déficit de compensation à fin 2015 et ainsi modifier légèrement l’annuité 2020 de remboursement du principal.
 
 <!-- tableau id=p032-t425 pages=32 -->
-Dans sa rédaction actuelle, l’échéancier de remboursement est le suivant :
+- **Titre** : Dans sa rédaction actuelle, l’échéancier de remboursement est le suivant :
 
 | En M€ | DEFICIT DE COMPENSATION restant dû au 31 décembre de l’année N – hors intérêts 2015 | REMBOURSEMENT EN PRINCIPAL du déficit précité par le compte d’affectation spéciale « Transition énergétique » | PAIEMENT DES INTERETS FUTURS associés au déficit précité par le budget général |
 | --- | --- | --- | --- |
@@ -812,10 +772,8 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -831,10 +789,8 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 | Total des AE consommées |  | 1 627 992 004 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t495 pages=34 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
@@ -855,10 +811,8 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t255 pages=35 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -871,10 +825,8 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 | Total des AE consommées |  | 1 343 494 882 | 1 343 494 882 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t450 pages=35 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -890,10 +842,8 @@ Concernant le CAS « Transition énergétique », 81% des charges pour 2018 éva
 <!-- p. 36 -->
 <!-- entete-page: 36 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p036-t237 pages=36 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -911,20 +861,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p037-t274 pages=37 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/03/2018 |  | 873 010 |  | 873 010 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p037-t383 pages=37 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,10 +882,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t224 pages=38 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -957,10 +901,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p038-t485 pages=38 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -972,10 +914,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 39 -->
 <!-- entete-page: PLR 2018 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 39 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p039-t161 pages=39 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -986,7 +926,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p039-t403 pages=39 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1023,10 +963,8 @@ CSPE à hauteur de 6 M€.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
-
 <!-- tableau id=p041-t220 pages=41 -->
-ACTION N° 01 Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
+- **Titre** : ACTION N° 01 Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1036,10 +974,8 @@ ACTION N° 01 Désendettement vis-à-vis des opérateurs supportant des charges 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p041-t388 pages=41 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1050,10 +986,8 @@ Cette dépense vise à rembourser la dette qui s’est constituée auprès d’E
 
 Conformément à l’échéancier défini par l’arrêté du 13 mai 2016, puis révisé par l’arrêté du 2 décembre 2016, le remboursement du principal du déficit de compensation concernant EDF s’élève à 1 622 M€ en 2018.
 
-### ACTION N° 02 Remboursement et dégrèvements de CSPE
-
 <!-- tableau id=p041-t632 pages=41 -->
-ACTION N° 02 Remboursement et dégrèvements de CSPE
+- **Titre** : ACTION N° 02 Remboursement et dégrèvements de CSPE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,10 +998,8 @@ ACTION N° 02 Remboursement et dégrèvements de CSPE
 <!-- p. 42 -->
 <!-- entete-page: 42 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### ACTION N° 03 Remboursement d'anciens plafonnements de CSPE
-
 <!-- tableau id=p042-t162 pages=42 -->
-ACTION N° 03 Remboursement d'anciens plafonnements de CSPE
+- **Titre** : ACTION N° 03 Remboursement d'anciens plafonnements de CSPE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1077,10 +1009,8 @@ ACTION N° 03 Remboursement d'anciens plafonnements de CSPE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p042-t331 pages=42 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

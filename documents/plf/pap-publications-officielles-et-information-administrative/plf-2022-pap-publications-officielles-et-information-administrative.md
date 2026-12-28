@@ -213,7 +213,7 @@ Le nouveau sous-indicateur du nombre de visites sur le site vie-publique.fr du c
 ### Indicateur 1.1 : Accès aux informations et aux démarches administratives
 
 <!-- tableau id=p011-t366 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -268,7 +268,7 @@ L’intégration progressive des différentes améliorations du site et la parti
 ### Indicateur 1.2 : Diffusion de la norme juridique
 
 <!-- tableau id=p013-t139 pages=13 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -322,7 +322,7 @@ La création, prévue en 2022, des comptes utilisateurs personnalisés qui offri
 ### Indicateur 1.3 : Transparence du débat public
 
 <!-- tableau id=p014-t537 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,10 +420,8 @@ Avant la mise en place d'une nouvelle page d’accueil des publications sur le s
 99 − Autres recettes en capital
 <!-- /tableau -->
 
-### PRÉVISIONS DE RECETTES BUDGÉTAIRES 2021
-
 <!-- tableau id=p017-t535 pages=17 -->
-PRÉVISIONS DE RECETTES BUDGÉTAIRES 2021
+- **Titre** : PRÉVISIONS DE RECETTES BUDGÉTAIRES 2021
 
 | LIBELLE | Exécuté 2019 | LFI 2020 | Exécuté 2020 | LFI 2021 | Prévisions 2021 révisées | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -673,7 +671,7 @@ Dans le cadre de son implication pour un Etat éco-responsable, la DILA a déjà
 ### INDICATEUR 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p026-t397 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,7 +719,7 @@ A noter que le sous-indicateur « Abonnements aux alertes des marchés publics �
 ### INDICATEUR 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p027-t423 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -756,7 +754,7 @@ Pour favoriser l’appropriation de ces actions qualité par les agents, les ind
 ### INDICATEUR 1.3 – Améliorer la productivité et réduire l'impact environnemental
 
 <!-- tableau id=p028-t408 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,10 +784,8 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 
 ## PRÉSENTATION DES CRÉDITS
 
-### 2022 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
-
 <!-- tableau id=p029-t225 pages=29 -->
-2022 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
+- **Titre** : 2022 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
 
 | Section / Nature de dépense | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -808,10 +804,8 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 | Total | 49 440 000 | 51 222 646 |  | 44 947 000 | 45 052 510 |  |
 <!-- /tableau -->
 
-### 2022 / PRÉSENTATION PAR ACTION ET SECTION
-
 <!-- tableau id=p029-t529 pages=29 -->
-2022 / PRÉSENTATION PAR ACTION ET SECTION
+- **Titre** : 2022 / PRÉSENTATION PAR ACTION ET SECTION
 
 | Action / Section | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -833,10 +827,8 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p030-t340 pages=30 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -873,10 +865,8 @@ Parmi les investissements, les CP 2022 sur engagements antérieurs à 2022 porte
 
 ### ACTION
 
-### 01 – Accès au droit et diffusion légale
-
 <!-- tableau id=p032-t242 pages=32 -->
-01 – Accès au droit et diffusion légale
+- **Titre** : 01 – Accès au droit et diffusion légale
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,7 +1000,7 @@ Les autres dépenses d’investissement concernent les évolutions des outils de
 <!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p036-t140 pages=36 -->
-Le tableau ci-dessous retrace l’ensemble des projets programmés sur l’action 1 « Accès au droit et diffusion légale ».
+- **Titre** : Le tableau ci-dessous retrace l’ensemble des projets programmés sur l’action 1 « Accès au droit et diffusion légale ».
 
 | PROJETS INVESTISSEMENTS | Prévisions 2022 › AE | Prévisions 2022 › CP |
 | --- | --- | --- |
@@ -1040,10 +1030,8 @@ Le tableau ci-dessous retrace l’ensemble des projets programmés sur l’actio
 
 ### ACTION
 
-### 02 – Information administrative et vie publique
-
 <!-- tableau id=p036-t563 pages=36 -->
-02 – Information administrative et vie publique
+- **Titre** : 02 – Information administrative et vie publique
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,7 +1159,7 @@ Pour l’ensemble de ces services, les objectifs poursuivis sont les suivants :
 Le montant global des investissements imputés sur la sous-action 2 « É   dition publique, publications et imprimerie »   s’établit à 200 000 € en AE et 440 000 € en CP.  Ils concernent le paiement des investissements initiés en 2021 (automatisation du BAT en ligne pour 90 000 € en CP, encarteuse pour 250 000 € en CP) auxquels s’ajoute une enveloppe dédiée à améliorer les outils de production (achat ou remplacement de matériel, travaux de modernisation…) pour 200 000 € en AE et 100 000 € en CP.
 
 <!-- tableau id=p040-t216 pages=40 -->
-Le tableau ci-dessous retrace l’intégralité des investissements programmés sur l’action 2 du programme 623 :
+- **Titre** : Le tableau ci-dessous retrace l’intégralité des investissements programmés sur l’action 2 du programme 623 :
 
 | PROJETS INVESTISSEMENTS | Prévisions 2022 › AE | Prévisions 2022 › CP |
 | --- | --- | --- |
@@ -1291,7 +1279,7 @@ Le troisième indicateur interministériel d’emploi de travailleurs handicapé
 1.1 – Ratio d'efficience bureautique (du point de vue du contribuable)
 
 <!-- tableau id=p044-t621 pages=44 -->
-* "Ratio d'efficience bureautique"
+- **Titre** : * "Ratio d'efficience bureautique"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1336,7 +1324,7 @@ Une attention particulière continuera d’être apportée sur les inventaires a
 1.2 – Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
 
 <!-- tableau id=p045-t682 pages=45 -->
-* "Efficience de la gestion des ressources humaines"
+- **Titre** : * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,7 +1361,7 @@ Pour rappel, la diminution des effectifs dépend d’événements prévisibles c
 1.3 – Bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
 
 <!-- tableau id=p046-t471 pages=46 -->
-* "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
+- **Titre** : * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1457,7 +1445,7 @@ La DILA a engagé l’élaboration d’un schéma directeur immobilier pluriannu
 2.1 – Efficience de la gestion immobilière (du point de vue du contribuable)
 
 <!-- tableau id=p048-t189 pages=48 -->
-* "Efficience de la gestion immobilière"
+- **Titre** : * "Efficience de la gestion immobilière"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1485,10 +1473,8 @@ Une attention particulière sera portée à la qualité du cadre de vie et au re
 
 ## PRÉSENTATION DES CRÉDITS
 
-### 2022 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
-
 <!-- tableau id=p049-t225 pages=49 -->
-2022 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
+- **Titre** : 2022 / PRÉSENTATION SELON L'ARTICLE 18-II DE LA LOLF
 
 | Section / Nature de dépense | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1507,10 +1493,8 @@ Une attention particulière sera portée à la qualité du cadre de vie et au re
 | Total | 107 691 055 | 104 314 355 |  | 107 391 055 | 104 455 540 |  |
 <!-- /tableau -->
 
-### 2022 / PRÉSENTATION PAR ACTION ET SECTION
-
 <!-- tableau id=p049-t529 pages=49 -->
-2022 / PRÉSENTATION PAR ACTION ET SECTION
+- **Titre** : 2022 / PRÉSENTATION PAR ACTION ET SECTION
 
 | Action / Section | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1538,10 +1522,9 @@ Une attention particulière sera portée à la qualité du cadre de vie et au re
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p050-t324 pages=50 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p050-t324 pages=50 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1561,10 +1544,9 @@ Le plafond d’emplois pour 2022 de la direction de l’information légale et a
 
 - d'un transfert entrant de 7 ETPT depuis les dotations de la direction générale des entreprises - DGE inscrites sur le programme 134 « Développement des entreprises et régulations » afin de permettre la réalisation du projet de Site Unique de Référence dédié aux entreprises.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p050-t658 pages=50 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p050-t658 pages=50 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1574,9 +1556,9 @@ Le plafond d’emplois pour 2022 de la direction de l’information légale et a
 | Catégorie C | 2,00 | 1,00 | 7,00 | 1,00 | 1,00 | 7,00 | -1,00 |
 | Contractuels | 48,00 | 26,00 | 7,62 | 41,00 | 41,00 | 7,00 | -7,00 |
 | Total | 57,00 | 31,00 |  | 50,00 | 50,00 |  | -7,00 |
-<!-- /tableau -->
 
-NB : La colonne départs en retraite inclut les cessations d'activité volontaires anticipées des agents de droit privé.
+- **Note** : La colonne départs en retraite inclut les cessations d'activité volontaires anticipées des agents de droit privé.
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
@@ -1597,10 +1579,9 @@ Une estimation précise du nombre de départs annuels via ce dispositif reste to
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p051-t398 pages=51 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p051-t398 pages=51 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1608,17 +1589,17 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 564,00 | 564,00 | \+7,00 | 0,00 | 0,00 | -7,00 | -6,00 | -1,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p051-t502 pages=51 unite="(en ETP)" -->
+<!-- tableau id=p051-t502 pages=51 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | -7,00 | 478,00 |
 | Total | -7,00 | 478,00 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p051-t654 pages=51 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -1642,10 +1623,8 @@ Nombre d'apprentis pour l'année scolaire 2021-2022 :  26,00
 
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance ».
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p052-t300 pages=52 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -1659,10 +1638,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Les prestations sociales et allocations diverses prévues en 2022 portent sur la participation au financement de la caisse de pensions et le régime complémentaire des cadres pour 13 635 248€. Les autres prestations sociales et allocations diverses se chiffrent à 4 678 459€.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p052-t600 pages=52-53 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p052-t600 pages=52-53 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -1737,10 +1715,8 @@ Dans un contexte marqué par la stabilisation des effectifs qui se traduit par d
 
 Les économies dégagées par le schéma d’emplois sont évaluées à 0,54 M€ en 2022 (-0,50 M€ au titre de l’effet en année pleine du schéma d’emplois 2021 et -0,04 M€ au titre du schéma d’emplois 2022).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p054-t290 pages=54 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1753,10 +1729,8 @@ COÛTS ENTRÉE-SORTIE
 
 Un coût de sortie inférieur au coût global pour la catégorie A+ est constaté. Compte tenu du faible nombre d’entrées et de sorties par catégorie chaque année, les moyennes sont peu significatives.
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p054-t502 pages=54 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1811,10 +1785,8 @@ Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emplo
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p056-t280 pages=56 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1828,10 +1800,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 | Totaux |  | 41 559 400 | 2 500 000 | 1 005 590 |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p056-t632 pages=56 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -1849,10 +1819,8 @@ Par ailleurs, les CP 2022 demandés pour couvrir des AE antérieures à 2022 ser
 
 ### ACTION
 
-### 01 – Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p057-t242 pages=57 -->
-01 – Pilotage, modernisation et activités numériques
+- **Titre** : 01 – Pilotage, modernisation et activités numériques
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1959,10 +1927,8 @@ Les travaux immobiliers portent notamment sur des opérations de sécurité ince
 
 ### ACTION
 
-### 02 – Promotion et distribution des publications
-
 <!-- tableau id=p060-t460 pages=60 -->
-02 – Promotion et distribution des publications
+- **Titre** : 02 – Promotion et distribution des publications
 
 |  | Autorisations d'engagement | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1987,10 +1953,8 @@ Les travaux immobiliers portent notamment sur des opérations de sécurité ince
 
 ### ACTION
 
-### 03 – Dépenses de personnel
-
 <!-- tableau id=p061-t164 pages=61 -->
-03 – Dépenses de personnel
+- **Titre** : 03 – Dépenses de personnel
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2011,10 +1975,8 @@ Les travaux immobiliers portent notamment sur des opérations de sécurité ince
 
 ### ACTION
 
-### 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
-
 <!-- tableau id=p061-t482 pages=61 -->
-04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
+- **Titre** : 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
 | Section / Nature de dépenses | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -200,10 +200,8 @@ La diminution des concours financiers de l’État aux collectivités territoria
 
 ### 1.1 La programmation des crédits initiaux
 
-###### Tableau n° 1 : La programmation initiale
-
 <!-- tableau id=p013-t272 pages=13 -->
-Tableau n° 1 :  La programmation initiale
+- **Titre** : Tableau n° 1 :  La programmation initiale
 
 | En M€ en CP | P119 | P122 | TOTAL RCT |
 | --- | --- | --- | --- |
@@ -216,9 +214,9 @@ Tableau n° 1 :  La programmation initiale
 | Économies non reconductibles |  |  | - |
 | économies structurelles |  |  | - |
 | LFI 2017 | 3 181,3 | 254,4 | 3 435,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Une part importante du programme 119 se compose de crédits faisant l’objet d’une exécution équivalente en autorisations d’engagement (AE) et en crédits de paiement (CP) sur l’exercice : il s’agit de l’ensemble de la dotation générale de décentralisation(DGD), de la dotation générale d’équipement (DGE) des départements, de la dotation régisseurs de police municipale et de la dotation titres sécurisés.
 
@@ -295,10 +293,8 @@ Or, ces montants ont été sensiblement revus à la baisse par la mission conjoi
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Crédits destinés aux « calamités publiques »
-
 <!-- tableau id=p018-t194 pages=18 -->
-Tableau n° 2 :  Crédits destinés aux « calamités publiques »
+- **Titre** : Tableau n° 2 :  Crédits destinés aux « calamités publiques »
 
 | M€ | AE | CP |
 | --- | --- | --- |
@@ -308,16 +304,14 @@ Tableau n° 2 :  Crédits destinés aux « calamités publiques »
 | Crédits disponibles 2017 | 42,6 | 34,1 |
 | Exécution 2017 | 26,7 | 33,7 |
 | LFI 2018 | 40,0 | 28,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### 1.2 La gestion des crédits
 
-###### Tableau n° 3 : Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p018-t368 pages=18 -->
-Tableau n° 3 :  Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 3 :  Des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ | Programme 119 › AE | Programme 119 › CP | Programme 122 › AE | Programme 122 › CP | Total mission RCT › AE | Total mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -337,9 +331,9 @@ Tableau n° 3 :  Des crédits initiaux aux crédits consommés (en M€)
 | › Annulation de crédits gelés ( d ) |  | 49,7 |  |  | - | - 49,7 |
 | › Crédits disponibles | 3 997,7 | 2 934,8 | 532,5 | 510,0 | 4 530,2 | 3 444,8 |
 | › Crédits consommés | 3 935,1 | 2 930,0 | 437,6 | 459,0 | 4 372,7 | 3 389,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 19 -->
@@ -348,10 +342,8 @@ Source : Cour des comptes
 
 La réserve de précaution a été très largement supportée par la DGD des communes avec un taux de 81,3 % et par la DGD « concours particuliers ». Les dotations d’investissement (hors la DGE des départements) n’ont pas supporté de mise en réserve conformément à l’arbitrage du Premier ministre du 9 janvier 2017.
 
-###### Tableau n° 4 : L’utilisation de la réserve de précaution (en CP)
-
 <!-- tableau id=p019-t333 pages=19 -->
-Tableau n° 4 :  L’utilisation de la réserve de précaution (en CP)
+- **Titre** : Tableau n° 4 :  L’utilisation de la réserve de précaution (en CP)
 
 | En € | Mise en réserve | Emploi de la réserve | Emploi de la réserve |
 | --- | --- | --- | --- |
@@ -360,9 +352,9 @@ Tableau n° 4 :  L’utilisation de la réserve de précaution (en CP)
 | Autres surgels | 64 000 000 | Dégels en gestion | 300 676 951 |
 | Surgels techniques | - | Dégel initial | - |
 | Total (A) | 350 332 248 | Total (égal à A) | 350 332 248 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Sur le programme 122, le gel21 a été réparti de manière proportionnelle entre les actions. En revanche, il a pu être imputé différemment entre les activités constituant une même action, et notamment sur l’action 122-04 « dotations outre-mer ».
 
@@ -451,7 +443,7 @@ La levée intégrale du gel portant sur les DGD, par le tamponné de dégel de n
 ###### Graphique n° 1 : L’utilisation de la réserve (en M€)
 
 <!-- tableau id=p023-t407 pages=23 -->
-Réserve en fin de gestion
+- **Titre** : Réserve en fin de gestion
 
 |  |  |
 | --- | --- |
@@ -461,9 +453,9 @@ Réserve en fin de gestion
 | Réserve initiale |  |
 |  | Dégel initial |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -679,18 +671,16 @@ Plusieurs mouvements de fongibilité internes ont permis de financer les besoins
 
 ###### Tableau n° 5 : Évolution des crédits exécutés de la mission entre
 
-###### 2013 et 2017
-
 <!-- tableau id=p035-t245 pages=35 -->
-2013 et 2017
+- **Titre** : 2013 et 2017
 
 | M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2014/ 2013 | 2015/ 2014 | 2016/ 2015 | 2017/ 2016 | Évolution 2017/2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 2 709,7 | 2 775,9 | 3 005,2 | 3 726,6 | 4 372,7 | 2,4 % | 8,3 % | 24,0 % | 17,3 % | 61 % |
 | CP | 2 720,6 | 2 738,0 | 2 747,6 | 2 813,7 | 3 389,0 | 0,6 % | 0,4 % | 2,4 % | 20,4 % | 25 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 On relève une augmentation des crédits exécutés sur l’ensemble de la mission en AE et en CP.
 
@@ -716,10 +706,8 @@ S’il est clair que compte tenu des obligations juridiques qui incombent à l�
 <!-- p. 37 -->
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 37 -->
 
-###### Tableau n° 6 : Comparaison LPFP – exécution 2016
-
 <!-- tableau id=p037-t222 pages=37 -->
-Tableau n° 6 :  Comparaison LPFP – exécution 2016
+- **Titre** : Tableau n° 6 :  Comparaison LPFP – exécution 2016
 
 | En CP (Md€) | 2017 |
 | --- | --- |
@@ -731,9 +719,9 @@ Tableau n° 6 :  Comparaison LPFP – exécution 2016
 | Contribution de la mission au CAS pensions (e) | 0,000 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 3,389 |
 | Ecart Exécution-LPFP (III=I-II) | -0,655 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### 1.4 La soutenabilité budgétaire
 
@@ -817,19 +805,17 @@ Comme la Cour le relève depuis 2015, il conviendrait de parachever les transfer
 
 ###### Tableau n° 9 : Répartition des dépenses d’intervention de la mission
 
-###### RCT en 2016 et 2017 (en CP)
-
 <!-- tableau id=p043-t217 pages=43 -->
-RCT en 2016 et 2017 (en CP)
+- **Titre** : RCT en 2016 et 2017 (en CP)
 
 | TOTAL DE LA MISSION RCT en M€ | LFI 2016 | Exéc. 2016 | LFI 2016 format 2017 | Exéc. 2016 format 2017 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet42 | 2 032,0 | 1 977,3 | 2 025,4 | 1 977,4 | 2 164,1 | 2 183,5 |
 | Dépenses discrétionnaires | 1 002,0 | 836,4 | 1 002,0 | 836,4 | 1 271,6 | 1 205,5 |
 | Total des dépenses d'intervention | 3 033,9 | 2 813,7 | 3 027,4 | 2 813,8 | 3 435,7 | 3 389,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La mission Relations avec les collectivités territoriales regroupe quasi-exclusivement des crédits d’intervention. Une part importante des dépenses de la mission résulte d’obligations légales : le responsable de programme ne dispose d’aucune marge de manœuvre pour en fixer le montant. Tel est le cas de la DGD (48 % des dépenses de CP exécutées en 2017, en baisse par rapport à 2016) destinée à compenser les charges résultant des compétences transférées aux collectivités territoriales. Il en va de même pour les dotations au bénéfice des collectivités d’outre-mer (4 %), soit un total de dépenses considérées comme inéluctables de 52 % (en baisse par rapport à 2016 avec 63 %).
 
@@ -844,10 +830,8 @@ Dans l’ensemble, les dépenses exceptionnelles de la mission évoluent de la m
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 10 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
-
 <!-- tableau id=p044-t223 pages=44 -->
-Tableau n° 10 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
+- **Titre** : Tableau n° 10 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
 
 | M€ | Communes en difficulté › AE | Communes en difficulté › CP | Calamités publiques › AE | Calamités publiques › CP | TDIL › AE | TDIL › CP | Restructurations Défense › AE | Restructurations Défense › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -856,9 +840,9 @@ Tableau n° 10 : Programmation et exécution de certaines aides exceptionnelles 
 | DRICE 2017 | 1,8 | 1,8 | 53,5 | 20,4 | 91,1 | 84,2 |  |  |
 | Crédits disponibles 2017 | 2,4 | 2,4 | 42,6 | 34,1 | 95,9 | 81,6 | 0,2 | 0,2 |
 | Exécution 2017 | 2,4 | 2,4 | 26,7 | 33,7 | 85,5 | 80,8 | 0,2 | 0,2 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Au titre de l’année 2017, 16 communes43 ont bénéficié d’une aide attribuée en application de l’article L. 2335-2 du code général des collectivités territoriales (CGCT).
 
@@ -875,10 +859,8 @@ Avec la dotation de soutien à l’équipement des communes et de leurs groupeme
 
 Les dotations de fonctionnement qui représentaient 65 % des crédits de la mission en 2015 n’en représentent plus que 48 % en 2017 ; les dotations d’investissement passent dans le même temps de 35 % à 52 % de l’ensemble des crédits.
 
-###### Tableau n° 11 : Crédits en AE et CP dédiés aux DETR, DPV et DSIL
-
 <!-- tableau id=p045-t280 pages=45 -->
-Tableau n° 11 :  Crédits en AE et CP dédiés aux DETR, DPV et DSIL
+- **Titre** : Tableau n° 11 :  Crédits en AE et CP dédiés aux DETR, DPV et DSIL
 
 | M€ | DETR › AE | DETR › CP | DDU/ DPV › AE | DDU/ DPV › CP | DSIL › AE | DSIL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -895,9 +877,9 @@ Tableau n° 11 :  Crédits en AE et CP dédiés aux DETR, DPV et DSIL
 | Crédits disponibles 2017 | 966,1 | 622,8 | 150,6 | 83,4 | 550,0 | 160,5 |
 | Exécution 2017 | 965,7 | 621,0 | 149,8 | 83,2 | 550,0 | 159,5 |
 | LFI 2018 | 1 046 | 816,1 | 150,0 | 101,1 | 615,0 | 456,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Comme développé supra, la dotation de soutien à l’investissement local (DSIL) créée en 2016 a été reconduite en 2017. Cette dotation est répartie entre les communes et les établissements publics de coopération intercommunale à fiscalité propre, en vue de la réalisation de projets de rénovation thermique, de transition énergétique, de développement des énergies renouvelables, de mise aux normes des équipements publics, de développement d’infrastructures en faveur de la mobilité ou de construction de logements, de réalisation d’hébergements et d’équipements publics rendus nécessaires par l’accroissement du nombre d’habitants.
 
@@ -912,10 +894,8 @@ En 2017, la DSIL est divisée en deux enveloppes. La première est composée de 
 
 ###### Tableau n° 12 : Les crédits des différentes enveloppes de la DSIL en
 
-###### 2017
-
 <!-- tableau id=p046-t360 pages=46 -->
-2017
+- **Titre** : 2017
 
 | La DSIL en 2017 (en M€) | La DSIL en 2017 (en M€) | La DSIL en 2017 (en M€) | La DSIL en 2017 (en M€) | La DSIL en 2017 (en M€) › Programme | Crédits ouverts en LFI 2017 | Crédits ouverts en LFI 2017 › AE | Crédits ouverts en LFI 2017 | Crédits ouverts en LFI 2017 › CP | Montants disponibles | Montants disponibles › AE | Montants disponibles | Montants disponibles › CP | Montants consommés | Montants consommés › AE | Montants consommés | Montants consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1144,9 +1124,9 @@ Sous sa forme rénovée, la DGE des départements ne comprend donc plus aujourd�
 | Moins de 500 000 € | 7 | 7% |
 | 0 | 155 | 1% |
 | Total | 101 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^53]: 53 Articles L. 3334-10 à L. 3334-12 du CGCT. 54 Haute-Garonne. 55 Métropole de Lyon.
 
@@ -1157,24 +1137,20 @@ Source : Cour des comptes
 
 ##### soutien à l’investissement local (FSIL) en 2016 et 2017
 
-###### FSIL 2016
-
 <!-- tableau id=p059-t245 pages=59 -->
-FSIL 2016
+- **Titre** : FSIL 2016
 
 |  |  | Montant LFI › AE | Montant LFI | Montant LFI › CP |  | Montants disponibles › AE | Montants disponibles › CP | Montants consommés › AE | Montants consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DSIL (grandes priorités) |  | 500 M€ |  | 75 M€ |  | 490,6 M€ | 27 M€ | 476,8 M€ | 25,1 M€ |
 | › DSIL (bourg-centre) |  | 300 M€ |  | 45 M€ |  | 300 M€ | 17,3 M€ | 313,7 M€ | 17,3 M€ |
 | ›› DETR | 815,7 M€ (dont + 200 M€ au titre du FSIL) |  | 666,6 M€ (Dont + 26 M€ au titre du FSIL) |  | 815,9 M€ Dont + 200 M€ au titre du FSIL |  | 613,01 M€ | 770,6 M€ | 591,2 M€ |
+
+- **Source** : Cour des comptes d’après données DGCL
 <!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCL
-
-###### FSIL 2017
-
 <!-- tableau id=p059-t432 pages=59 -->
-FSIL 2017
+- **Titre** : FSIL 2017
 
 |  |  | Montant LFI › AE | Montant LFI | Montant LFI › CP |  | Montants disponibles › AE | Montants disponibles › CP | Montants consommés › AE | Montants consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1184,9 +1160,9 @@ FSIL 2017
 | DSIL part aménagement |  | 20 M€ |  | 4,23 M€ |  | 18,97 M€ | 3,71 M€ | 18,97 M€ | 3,71 M€ |
 | DSIL « contrats de ruralité » |  | 212,2 M€ |  | 25,47 M€ |  | 144,9 M€ | 12,37 M€ | 144,9 M€ | 7,3 M€ |
 | DETR | 996 M€ (dont + 200 M€ FSIL) |  | 718,7 M€ (dont 26 M€ FSIL) |  | 969,6 M€ + 200 M€ |  | 622,8 M€ | 965,7 M€ | 620,9 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCL
+- **Source** : Cour des comptes d’après données DGCL
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
@@ -1202,10 +1178,8 @@ Source : PAP 2018 mission Relations avec les collectivités territoriales
 <!-- p. 61 -->
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 61 -->
 
-##### Annexe n° 4 : Mesure de la performance
-
 <!-- tableau id=p061-t225 pages=61 -->
-Annexe n° 4 : Mesure de la performance
+- **Titre** : Annexe n° 4 : Mesure de la performance
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2012 | Cibles › 2013 | Cibles › 2014 | Cibles › 2015 | Cibles › 2016 | Cibles › 2017 | Résultats › 2012 | Résultats › 2013 | Résultats › 2014 | Résultats › 2015 | Résultats › 2016* | Résultats › 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1216,19 +1190,17 @@ Annexe n° 4 : Mesure de la performance
 | › | 2.2 | Péréquation horizontale communale (en % de la somme des potentiel financiers agrégés) | 0,66% | 0,85% | 1,30% | 1,70% |  | 1,65% | 0,56% | 0,83% | 1,13% | 1,46% | 1,73% | 1,80% |
 | ›› |  | Péréquation horizontale départementale (en % de la somme des potentiel financiers agrégés) | 6,22% | 5,00% | 1,00% | 1,20% |  | 1,20% | 1,13% | 1,00% | 2,18% | 2,21% | 1,50% | 2,80% |
 | › |  | Péréquation horizontale régionale (en % de la somme des potentiel financiers agrégés) |  |  | 0,50% | 0,70% |  | 2,00% |  | 0,44% | 1,71% | 1,06% | 1,58% | 1,70% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCL (* Prévision actualisée à partir du PAP 2018)
+- **Source** : Cour des comptes d’après données DGCL (* Prévision actualisée à partir du PAP 2018)
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : Effet de levier de la DSIL sur les projets
 
-##### financés par priorité thématique en 2017
-
 <!-- tableau id=p062-t228 pages=62 -->
-financés par priorité thématique en 2017
+- **Titre** : financés par priorité thématique en 2017
 
 | Priorité | Coût total des projets financés (HT) | Montant subvention DSIL attribuée (AE 2017) | Nombre de projets financés | Coût moyen HT des projets financés | Effet de levier | Montant moyen de subvention DSIL allouée | Taux moyen de subvention DSIL | Pourcentage de la dotation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1241,6 +1213,6 @@ financés par priorité thématique en 2017
 | Réalisation d'hébergements et d'équipements publics rendus nécessaires par l'accroissement du nombre d'habitants | 581 212 970,04 € | 111 875 285,12 € | 409 | 1 421 058,61 € | 4,20 | 273 533,70 € | 19,25% | 26,44% |
 | Développement du numérique et de la téléphonie mobile | 12 391 690,24 € | 4 439 347,32 € | 142 | 87 265,42 € | 1,79 | 31 263,01 € | 35,83% | 1,05% |
 |  | 1 971 456 189,21 € | 423 200 589,39 € | 3 786 | 520 722,71 € | 4,87 | 111 780,40 € | 21,47% |  |
-<!-- /tableau -->
 
-Source : DGCL, 3 avril 2018
+- **Source** : DGCL, 3 avril 2018
+<!-- /tableau -->

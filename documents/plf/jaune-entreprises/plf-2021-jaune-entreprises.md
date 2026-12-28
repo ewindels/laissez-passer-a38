@@ -138,10 +138,8 @@ Les crédits explicitement et exclusivement destinés aux PME sont distingués d
 <!-- p. 8 -->
 <!-- entete-page: 8 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
-### AGRICULTURE ET ALIMENTATION
-
 <!-- tableau id=p008-t164 pages=8 -->
-AGRICULTURE ET ALIMENTATION
+- **Titre** : AGRICULTURE ET ALIMENTATION
 
 | En M€ |  | Exécution 2019 › AE | Exécution 2019 | Exécution 2019 › CP |  | LFI 2020 › AE | LFI 2020 | LFI 2020 › CP |  | PLF 2021 › AE | PLF 2021 | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -258,10 +256,8 @@ Les partenariats avec Bpifrance sont traités directement par l'échelon central
 <!-- p. 13 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 13 -->
 
-### COHÉSION DES TERRITOIRES
-
 <!-- tableau id=p013-t142 pages=13 -->
-COHÉSION DES TERRITOIRES
+- **Titre** : COHÉSION DES TERRITOIRES
 
 | En M€ | + | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -318,10 +314,8 @@ En 2020, les crédits consacrés à la PAT sont en baisse et 2,9 M€ d’AE ont
 <!-- p. 15 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 15 -->
 
-### TRANSITION ÉCOLOGIE ET SOLIDAIRE
-
 <!-- tableau id=p015-t142 pages=15 -->
-TRANSITION ÉCOLOGIE ET SOLIDAIRE
+- **Titre** : TRANSITION ÉCOLOGIE ET SOLIDAIRE
 
 | En M€ | + |  | Exécution 2019 › AE | Exécution 2019 | Exécution 2019 › CP |  | LFI 2020 › AE | LFI 2020 | LFI 2020 › CP |  | PLF 2021 › AE | PLF 2021 | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,7 +427,7 @@ S’agissant de l’année 2019, sur reliquats de crédits d’années antérieu
 En ce qui concerne les opérations collectives, la DGE a reçu 97 dossiers d’opérations rurales ou urbaines. Le total des aides demandées s’élevait à 20.2 M€. Le comité de sélection, qui s’est réuni le 14 octobre 2019, a été  conduit à ne retenir que les 65 meilleurs projets au regard des priorités et des critères d’évaluation fixés par le règlement d’appel à projet compte tenu des crédits limités disponibles pour le financement de cet appel à projet (11 M€). 32 dossiers ont donc donné  lieu à une décision de rejet. Les décisions d’octroi de subvention et de rejet ont été signées en décembre 2019 et janvier 2020.
 
 <!-- tableau id=p018-t555 pages=18 -->
-La LFI 2020 a ouvert 2,63 M€ en CP au titre du FISAC pour couvrir les restes à payer au titre des opérations antérieures.
+- **Titre** : La LFI 2020 a ouvert 2,63 M€ en CP au titre du FISAC pour couvrir les restes à payer au titre des opérations antérieures.
 
 | Engagements (en M€) | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -629,7 +623,7 @@ D’après l’enquête trimestrielle de la Banque de France auprès des entrepr
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 25 -->
 
 <!-- tableau id=p025-t114 pages=25 -->
-Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
+- **Titre** : Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
 
 | % | + | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -639,14 +633,14 @@ Obtention de nouveaux crédits en totalité ou à plus de 75 % en moyenne par an
 | › | Crédit d’investissement | 95 | 95 | 96 |
 | › ETI | Crédit de trésorerie | 91 | 92 | 92 |
 | › | Crédit d’investissement | 94 | 97 | 98 |
-<!-- /tableau -->
 
-Source : Banque de France, enquêtes trimestrielles auprès des entreprises sur leur accès au financement bancaire.
+- **Source** : Banque de France, enquêtes trimestrielles auprès des entreprises sur leur accès au financement bancaire.
+<!-- /tableau -->
 
 À fin mai 2020, selon la Banque de France, les crédits mobilisés par les entreprises atteignent 1140,3 Md€ en hausse de +10,8 % sur un an, après une hausse de +8,2 % entre avril 2019 et avril 2020. La croissance du crédit s'établit à +13,3 % pour les PME, +6,6 % pour les ETI et +13,9 % pour les grandes entreprises.
 
 <!-- tableau id=p025-t348 pages=25 -->
-Encours de crédits aux entreprises résidentes
+- **Titre** : Encours de crédits aux entreprises résidentes
 
 |  | Nombre d'entreprises mai-2020 | Encours (Md€) mai-2020 | Taux de croissance annuel des crédits mobilisés (%) › mai 20/mai 19 | Taux de croissance annuel des crédits mobilisés (%) › avr. 20/avr. 19 |
 | --- | --- | --- | --- | --- |
@@ -656,9 +650,9 @@ Encours de crédits aux entreprises résidentes
 | Ensemble (hors SCI) | 1 223 123 | 950,4 | 11,2 | 8,1 |
 | SCI et divers | 611 420 | 189,9 | 8,8 | 8,8 |
 | Total | 1 834 543 | 1 140,3 | 10,8 | 8,2 |
-<!-- /tableau -->
 
-Source : Banque de France, enquêtes mensuelle sur les crédits par taille d’entreprises.
+- **Source** : Banque de France, enquêtes mensuelle sur les crédits par taille d’entreprises.
+<!-- /tableau -->
 
 #### 2. Les mesures sanitaires prises en réponse à la crise de la covid-19 impactent fortement les demandes et l’accès des entreprises au crédit
 
@@ -680,9 +674,9 @@ Les taux d’obtention des crédits d’investissement diminuent légèrement to
 | › | Crédit d’investissement | 92 | 16 |
 | › ETI | Crédit de trésorerie | 67 | 22 |
 | › | Crédit d’investissement | 94 | 18 |
-<!-- /tableau -->
 
-Source : Banque de France, enquêtes trimestrielles auprès des entreprises sur leur accès au financement bancaire.
+- **Source** : Banque de France, enquêtes trimestrielles auprès des entreprises sur leur accès au financement bancaire.
+<!-- /tableau -->
 
 <!-- tableau id=p026-t389 pages=26 -->
 Taux des crédits nouveaux des sociétés non financières (hors découverts)
@@ -693,9 +687,9 @@ Enfin, le financement à taux bas des entreprises se poursuit grâce aux prêts 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | crédits <= 1 million d'euros | 1,65 | 1,48 | 1,47 | 1,49 | 1,58 | 0,78 | 0,62 |
 | crédits > 1 million d'euros | 1,31 | 1,30 | 1,41 | 1,20 | 1,18 | 1,00 | 0,85 |
-<!-- /tableau -->
 
-Source : Banque de France, enquêtes mensuelle sur les crédits par taille d’entreprises. * Données provisoires.
+- **Source** : Banque de France, enquêtes mensuelle sur les crédits par taille d’entreprises. * Données provisoires.
+<!-- /tableau -->
 
 II - L’accès au crédit bancaire des TPE et des PME est facilité par les actions menées par la Société Interprofessionnelle Artisanale de Garantie d’Investissement (SIAGI), Bpifrance Financement, la Médiation du crédit, les correspondants TPE-PME de la Banque de France et la mise en place des prêts garantis par l’État en réponse à la crise.
 
@@ -854,7 +848,7 @@ Les subventions ont été accordées en 2019 aux programmes suivants :
 - la participation française au programme Eurostars, qui soutient les partenariats européens des PME à forte intensité de recherche et d’innovation, orientés vers le marché et à fort potentiel de croissance.
 
 <!-- tableau id=p031-t626 pages=31 -->
-Une fois les coefficients multiplicateurs appliqués, l’évolution en montant des aides depuis 2009 par type de financeur est la suivante :
+- **Titre** : Une fois les coefficients multiplicateurs appliqués, l’évolution en montant des aides depuis 2009 par type de financeur est la suivante :
 
 | Financeur – en M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -891,7 +885,7 @@ L’État compense à l’ACOSS les cotisations sociales qu’elle ne perçoit p
 La crise sanitaire pourrait affecter le niveau des dépenses de R&D engagées par les jeunes entreprises innovantes en 2020. Selon les premières estimations, le montant des exonérations pourrait se réduire en 2020 par rapport à l’année précédente (198 M€ contre 210 M€ pour l’année 2019) avant de retrouver un niveau proche de la tendance historique en 2021 (212 M€).
 
 <!-- tableau id=p032-t739 pages=32 -->
-Exonérations de cotisations sociales pour les projets de JEI (en M€)* :
+- **Titre** : Exonérations de cotisations sociales pour les projets de JEI (en M€)* :
 
 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,10 +979,8 @@ Globalement, le délai moyen de paiement a été de 5,5 mois, avec un écart imp
 <!-- p. 37 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 37 -->
 
-### ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
-
 <!-- tableau id=p037-t141 pages=37 -->
-ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
+- **Titre** : ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
 
 | En M€ | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE |  | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1070,10 +1062,8 @@ L’accompagnement est un axe privilégié du MESRI, qui offre aux lauréats une
 <!-- p. 40 -->
 <!-- entete-page: 40 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
-### TRAVAIL
-
 <!-- tableau id=p040-t141 pages=40 -->
-TRAVAIL
+- **Titre** : TRAVAIL
 
 | En M€ |  | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1258,10 +1248,8 @@ Le fonds est doté d’une enveloppe d’environ 2,1 M € en gestion 2020 (1,8 
 <!-- p. 46 -->
 <!-- entete-page: 46 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
-### MINISTERE DES SOLIDARITES ET DE LA SANTE
-
 <!-- tableau id=p046-t142 pages=46 -->
-MINISTERE DES SOLIDARITES ET DE LA SANTE
+- **Titre** : MINISTERE DES SOLIDARITES ET DE LA SANTE
 
 | En M€ | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1299,10 +1287,8 @@ Au niveau local, les associations soutenues sont adhérentes de réseaux nationa
 <!-- p. 48 -->
 <!-- entete-page: 48 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2021 -->
 
-### ARMÉES
-
 <!-- tableau id=p048-t142 pages=48 -->
-ARMÉES
+- **Titre** : ARMÉES
 
 | En M€ |  | Exécution 2019 | Exécution 2019 › AE | Exécution 2019 | Exécution 2019 › CP | LFI 2020 | LFI 2020 › AE | LFI 2020 | LFI 2020 › CP | PLF 2021 | PLF 2021 › AE | PLF 2021 | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1424,9 +1410,9 @@ Ce soutien prend la forme d’aides directes et indirectes prises en charge par 
 | › Action 1 « Livre et lecture » |  | 6,68 | 6,68 |  | 6,85 | 6,85 |  | 6,86 | 6,86 |
 | › Action 2 « Industries culturelles » |  | 4,21 | 4,27 |  | 11,77 | 11,77 |  | 14,37 | 14,37 |
 | TOTAL MINISTERE |  | 147,33 | 145,64 |  | 154,99 | 161,77 |  | 165,77 | 173,16 |
-<!-- /tableau -->
 
-NB : En ce qui concerne le programme 131 « Création », la méthode de calcul consiste à retenir toutes les dépenses relevant de la catégorie 62 (transferts aux entreprises) au vu de la difficulté à identifier au sein de ces dépenses celles qui se rapportent aux actions destinées spécifiquement aux PME.
+- **Note** : En ce qui concerne le programme 131 « Création », la méthode de calcul consiste à retenir toutes les dépenses relevant de la catégorie 62 (transferts aux entreprises) au vu de la difficulté à identifier au sein de ces dépenses celles qui se rapportent aux actions destinées spécifiquement aux PME.
+<!-- /tableau -->
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 53 -->
@@ -1647,7 +1633,7 @@ En application des dispositions prévues à l’article 39 de la loi n° 2012-15
 #### Budgets consolidés du réseau des établissements consulaires
 
 <!-- tableau id=p063-t177 pages=63 -->
-(en M€) 2013 2014 2015* 2016 2017 2018 Total des dépenses 3 608 3 509 3 217 2 787 2 685 2 848
+- **Titre** : (en M€) 2013 2014 2015* 2016 2017 2018 Total des dépenses 3 608 3 509 3 217 2 787 2 685 2 848
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1661,7 +1647,7 @@ En application des dispositions prévues à l’article 39 de la loi n° 2012-15
 Résultat net 210 -125 -2 51 148 -38
 
 <!-- tableau id=p063-t346 pages=63 -->
-Le résultat net, déficitaire à hauteur de 38 M€ en 2018, se décompose ainsi :
+- **Titre** : Le résultat net, déficitaire à hauteur de 38 M€ en 2018, se décompose ainsi :
 
 | en M€ | Exploitation | Financier | Exceptionnel | Total |
 | --- | --- | --- | --- | --- |
@@ -1757,10 +1743,8 @@ Le budget du réseau est, en 2018 (dernière année disponible en données agré
 
 Les grandes masses budgétaires sont détaillées pour chacun des trois niveaux et des types d’établissements du réseau dans le tableau suivant.
 
-##### Comptes financiers du réseau des chambres de métiers et de l’artisanat pour 2018
-
 <!-- tableau id=p066-t340 pages=66 -->
-Comptes financiers du réseau des chambres de métiers et de l’artisanat pour 2018
+- **Titre** : Comptes financiers du réseau des chambres de métiers et de l’artisanat pour 2018
 
 |  | CHARGES (en M€) | Charges de personnel (en %) | Masse salariale (en %) | PRODUITS (en M€) | Subventions exploit. (en %) | Taxe pour frais de chambres (en %) | RESULTAT NET (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1784,10 +1768,8 @@ Les charges du réseau sont essentiellement constituées de charges de personnel
 <!-- p. 67 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 67 -->
 
-##### Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2008 à 2018)
-
 <!-- tableau id=p067-t138 pages=67 -->
-Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2008 à 2018)
+- **Titre** : Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2008 à 2018)
 
 | (en M€) | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1812,9 +1794,9 @@ Budget consolidé du réseau des chambres de métiers et de l’artisanat (anné
 | Ressources spécifiques | 301,8 | 306,85 | 310,1 | 317,94 | 317,96 | 328,49 | 319,58 | 319,69 | 315,48 | 314,91 | 314,91 |
 | -dont taxe pour frais de CM10 | 226,91 | 234,16 | 236,71 | 246,61 | 244,7 | 255,3 | 245,0 | 244,01 | 243,018 | 243,018 | 203,149 |
 | -dont redev. RM | 23,23 | 18,80 | 18,27 | 15,99 | 18,6 | 17,58 | 17,38 | 17,34 | 18,3 | 17,9 | 17,9 |
-<!-- /tableau -->
 
-Sources : Données des budgets exécutés déclarées par les établissements du réseau des CMA. Pour la taxe pour frais de chambres de métiers : données DGFIP.
+- **Source** : Données des budgets exécutés déclarées par les établissements du réseau des CMA. Pour la taxe pour frais de chambres de métiers : données DGFIP.
+<!-- /tableau -->
 
 ### TAXES AFFECTÉES DESTINÉES À ENCOURAGER LES ACTIONS COLLECTIVES DE RECHERCHE ET DE DÉVELOPPEMENT INDUSTRIEL
 
@@ -1899,10 +1881,8 @@ Les organismes sous tutelle du ministre chargé de l’industrie ont bénéfici�
 <!-- p. 70 -->
 <!-- entete-page: 70 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2021 -->
 
-#### Montants des taxes collectées et reversés
-
 <!-- tableau id=p070-t178 pages=70 -->
-Montants des taxes collectées et reversés
+- **Titre** : Montants des taxes collectées et reversés
 
 | Taxes (en €) | Collecté 2018 (conservé après plafonnement) | Reversé 2018 (écrêtement) | Collectée 2019 (conservé après plafonnement) | Reversé 2019 (écrêtement) | Plafond 2020 * |
 | --- | --- | --- | --- | --- | --- |

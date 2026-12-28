@@ -270,8 +270,9 @@ Les orientations pluriannuelles des finances publiques du Gouvernement, présent
 <!-- p. 13 -->
 <!-- entete-page: PLF 2023 Exposé général des motifs Projet de loi de finances 13 -->
 
-<!-- tableau id=p013-t146 pages=13 unite="(En points de produit intérieur brut potentiel)" -->
-Le déficit structurel serait réduit à 2,8 % du PIB potentiel en 2027 selon la trajectoire suivante :
+<!-- tableau id=p013-t146 pages=13 -->
+- **Titre** : Le déficit structurel serait réduit à 2,8 % du PIB potentiel en 2027 selon la trajectoire suivante :
+- **Unité** : (En points de produit intérieur brut potentiel)
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -279,8 +280,9 @@ Le déficit structurel serait réduit à 2,8 % du PIB potentiel en 2027 selon l
 | Ajustement structurel | 0,9 | 0,2 | 0,3 | 0,3 | 0,3 | 0,3 |
 <!-- /tableau -->
 
-<!-- tableau id=p013-t243 pages=13 unite="(En points de produit intérieur brut potentiel)" -->
-L’effort structurel serait de 1,5 point entre les années 2024 et 2027 et porterait principalement sur un effort en dépense.
+<!-- tableau id=p013-t243 pages=13 -->
+- **Titre** : L’effort structurel serait de 1,5 point entre les années 2024 et 2027 et porterait principalement sur un effort en dépense.
+- **Unité** : (En points de produit intérieur brut potentiel)
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -589,7 +591,9 @@ Enfin, une mesure de périmètre de -348 M€ sur le budget annexe « Contrôl
 
 ## Évaluation des Recettes du budget général
 
-<!-- tableau id=p026-t189 pages=26 unite="(en millions d'euros)" -->
+<!-- tableau id=p026-t189 pages=26 -->
+- **Unité** : (en millions d'euros)
+
 | Désignation des recettes | Évaluations initiales pour 2022 LFI LFI+LFR | Évaluations révisées pour 2022 | Évaluations pour 2023 |
 | --- | --- | --- | --- |
 | A. Recettes fiscales | 418 180 | 450 265 | 442 643 |
@@ -647,10 +651,8 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 
 (1) Les prévisions de solde structurel et de solde effectif de l’ensemble des administrations publiques, les prévisions de solde par sous-secteur, la prévision, déclinée par sous-secteur d’administration publique, de l’objectif d’évolution en volume et la prévision en milliards d’euros courants des dépenses d’administrations publiques, les prévisions de prélèvements obligatoires, de dépenses et d’endettement de l’ensemble des administrations pour l’année 2023, les prévisions pour 2023 de ces mêmes agrégats de la loi de programmation des finances publiques pour les années 2023 à 2027, ainsi que les données d’exécution pour l’année 2021 et les prévisions d’exécution pour l’année 2022 de ces mêmes agrégats, s’établissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p029-t304 pages=29 -->
-(2)
+- **Titre** : (2)
 
 | En % du PIB sauf mention contraire › Loi de finances initiale pour 2023 | 2021 › Loi de finances initiale pour 2023 | 2022 › Loi de finances initiale pour 2023 | 2023 › Loi de finances initiale pour 2023 | 2023 › LPFP 2023-2027 |
 | --- | --- | --- | --- | --- |
@@ -720,7 +722,7 @@ Les incertitudes autour de ces prévisions sont particulièrement importantes. L
 Le montant de dépenses des administrations publiques considérées comme des dépenses d’investissement au sens de l’article 1er de la LOLF repose sur la définition présentée dans le rapport annexé au projet de loi de programmation des finances publiques 2023-2027. La prévision retenue est construite sur l’agrégat et selon la méthodologie suivante : d’une part, les crédits budgétaires programmés sur la mission « Investir pour la France de 2030 », qui portent à la fois les mesures spécifiques de « France 2030 » et celles du 4e Programme d’investissements d’avenir (PIA4), soit 6,1 Md€ en PLF 2023 ; d’autre part, les crédits correspondant à titre prévisionnel à des « dépenses d’investissement » au sens du 5° du I de l’article 5 de la LOLF (crédits dits de « titre 5 » dans la nomenclature des charges budgétaires).
 
 <!-- tableau id=p031-t275 pages=31 -->
-Pour mémoire :
+- **Titre** : Pour mémoire :
 
 | En Md€ | Exécution 2021 | Prévision d’exécution 2022 | Prévision 2023 |
 | --- | --- | --- | --- |
@@ -797,7 +799,7 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (17) 1° Le tableau du a est ainsi rédigé :
 
 <!-- tableau id=p033-t636 pages=33-34 -->
-(18) «
+- **Titre** : (18) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -831,7 +833,7 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (20) 2° Le tableau du b est ainsi rédigé :
 
 <!-- tableau id=p034-t389 pages=34 -->
-(21) «
+- **Titre** : (21) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -2425,10 +2427,8 @@ Dans son article 104, la loi susmentionnée prévoit un dispositif de compensati
 
 (1) Pour 2023, les prélèvements opérés sur les recettes de l'État au profit des collectivités territoriales sont évalués à 43 710 636 106 € qui se répartissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p074-t227 pages=74-75 -->
-(2)
+- **Titre** : (2)
 
 | Intitulé du prélèvement | Montant (en euros) |
 | --- | --- |
@@ -2947,8 +2947,9 @@ S’agissant des dépenses, l’estimation est fondée sur les crédits de paiem
 
 (2) II. - Pour 2023 :
 
-<!-- tableau id=p096-t257 pages=96 unite="(en milliards d’euros)" -->
-(3) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
+<!-- tableau id=p096-t257 pages=96 -->
+- **Titre** : (3) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
+- **Unité** : (en milliards d’euros)
 
 | Besoin de financement |  |
 | --- | --- |
@@ -3118,10 +3119,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 
 (1) Le plafond des autorisations d’emplois de l’État, pour 2023, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p104-t289 pages=104 -->
-(2)
+- **Titre** : (2)
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en ETPT |
 | --- | --- |
@@ -3185,10 +3184,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 
 (1) Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2023, exprimé en équivalents temps plein travaillé, est fixé à 406 932 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p106-t227 pages=106-108 -->
-(2)
+- **Titre** : (2)
 
 | Mission / Programme | Plafond exprimé en ETPT |
 | --- | --- |
@@ -3305,10 +3302,8 @@ Cette évolution intègre :
 
 (1) I. - Pour 2023, le plafond des autorisations d’emplois des agents de droit local des établissements à autonomie financière mentionnés à l’article 66 de la loi de finances pour 1974 (n° 73-1150 du 27 décembre 1973), exprimé en équivalents temps plein, est fixé à 3 411. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p109-t239 pages=109 -->
-(2)
+- **Titre** : (2)
 
 | MISSION / PROGRAMME | PLAFOND exprimé en équivalents temps plein |
 | --- | --- |
@@ -3333,10 +3328,8 @@ Comme en 2022, ce plafond s’applique aux seuls agents de droit local recrutés
 
 (1) Pour 2023, le plafond d’autorisation des emplois des autorités publiques indépendantes dotées de la personnalité morale, exprimé en équivalents temps plein travaillé, est fixé à 2 797 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p110-t227 pages=110 -->
-(2)
+- **Titre** : (2)
 
 |  | PLAFOND exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -3375,10 +3368,8 @@ Les plafonds des autres entités sont stables par rapport à 2022.
 
 (1) Les reports de 2022 sur 2023 susceptibles d’être effectués à partir des programmes mentionnés dans le tableau figurant ci-dessous ne pourront excéder le montant des crédits ouverts sur ces mêmes programmes par la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, dans la limite d’un montant total de reports de 5  % des crédits ouverts par cette loi.
 
-###### (2)
-
 <!-- tableau id=p111-t313 pages=111 -->
-(2)
+- **Titre** : (2)
 
 | INTITULE DU PROGRAMME 2022 | INTITULE DE LA MISSION DE RATTACHEMENT 2022 | INTITULE DU PROGRAMME 2023 | INTITULE DE LA MISSION DE RATTACHEMENT 2023 |
 | --- | --- | --- | --- |
@@ -3958,10 +3949,9 @@ Gabriel ATTAL
 
 ## ÉTAT A (Article 26 du projet de loi) Voies et moyens
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p134-t274 pages=134-138 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p134-t274 pages=134-138 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Intitulé de la recette | Évaluation pour 2023 |
 | --- | --- |
@@ -4144,7 +4134,9 @@ BUDGET GÉNÉRAL
 <!-- p. 139 -->
 <!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 139 -->
 
-<!-- tableau id=p139-t119 pages=139 unite="(en euros)" -->
+<!-- tableau id=p139-t119 pages=139 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette | Évaluation pour 2023 |
 | --- | --- |
 | 3131 Dotation de compensation liée au processus de départementalisation de Mayotte | 107 000 000 |
@@ -4173,10 +4165,9 @@ BUDGET GÉNÉRAL
 <!-- p. 140 -->
 <!-- entete-page: 140 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p140-t194 pages=140 unite="(en euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p140-t194 pages=140 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (en euros)
 
 | Intitulé de la recette | Évaluation pour 2023 |
 | --- | --- |
@@ -4209,10 +4200,9 @@ Récapitulation des recettes du budget général
 <!-- p. 141 -->
 <!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 141 -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p141-t194 pages=141 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p141-t194 pages=141 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Intitulé de la recette | Évaluation pour 2023 |
 | --- | --- |
@@ -4245,10 +4235,9 @@ BUDGETS ANNEXES
 <!-- p. 142 -->
 <!-- entete-page: 142 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p142-t194 pages=142-145 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p142-t194 pages=142-145 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2023 |
 | --- | --- | --- |
@@ -4360,10 +4349,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 146 -->
 <!-- entete-page: 146 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p146-t194 pages=146-148 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p146-t194 pages=146-148 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2023 |
 | --- | --- | --- |
@@ -4431,10 +4419,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 ## ÉTAT B (Article 27 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p149-t292 pages=149-155 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p149-t292 pages=149-155 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4670,10 +4657,9 @@ BUDGET GÉNÉRAL
 
 ## ÉTAT C (Article 28 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p156-t278 pages=156 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p156-t278 pages=156 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4694,10 +4680,9 @@ BUDGETS ANNEXES
 
 ## ÉTAT D (Article 29 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p157-t263 pages=157 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p157-t263 pages=157 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4731,10 +4716,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 158 -->
 <!-- entete-page: 158 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p158-t194 pages=158-159 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p158-t194 pages=158-159 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4787,10 +4771,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 ## ÉTAT E (Article 31 du projet de loi) Répartition des autorisations de découvert
 
-### COMPTES DE COMMERCE
-
-<!-- tableau id=p160-t278 pages=160 unite="(en euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p160-t278 pages=160 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -4808,10 +4791,9 @@ COMPTES DE COMMERCE
 |  | Total | 20 314 609 800 |
 <!-- /tableau -->
 
-### COMPTES D'OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p160-t625 pages=160 unite="(en euros)" -->
-COMPTES D'OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p160-t625 pages=160 -->
+- **Titre** : COMPTES D'OPÉRATIONS MONÉTAIRES
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -4826,10 +4808,8 @@ COMPTES D'OPÉRATIONS MONÉTAIRES
 
 ## ÉTAT F (Article 27 du projet de loi) Répartition des moyens globaux alloués par mission
 
-### BUDGET GÉNÉRAL
-
 <!-- tableau id=p161-t265 pages=161-169 -->
-BUDGET GÉNÉRAL
+- **Titre** : BUDGET GÉNÉRAL
 
 |  |  |
 | --- | --- |
@@ -5153,7 +5133,7 @@ BUDGET GÉNÉRAL
 <!-- entete-page: PLF 2023 États législatifs annexés Projet de loi de finances 169 -->
 
 <!-- tableau id=p169-t711 pages=169-170 -->
-Remboursements et dégrèvements 128 346 095 440
+- **Titre** : Remboursements et dégrèvements 128 346 095 440
 
 |  |  |
 | --- | --- |
@@ -5253,10 +5233,8 @@ Remboursements et dégrèvements 128 346 095 440
 <!-- p. 172 -->
 <!-- entete-page: 172 Projet de loi de finances États législatifs annexés PLF 2023 -->
 
-### BUDGETS ANNEXES
-
 <!-- tableau id=p172-t279 pages=172 -->
-BUDGETS ANNEXES
+- **Titre** : BUDGETS ANNEXES
 
 |  |  |
 | --- | --- |
@@ -5285,9 +5263,8 @@ BUDGETS ANNEXES
 | dont subventions pour charges d'investissement | 0 |
 | › Ressources affectées*** | 0 |
 
-* Les fonds de concours et attributions de produits correspondent à des données estimatives pour 2023. Ces données sont calculées au regard des informations connues avant le dépôt du projet de loi de finances.
-
-** Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
+- **Note** : * Les fonds de concours et attributions de produits correspondent à des données estimatives pour 2023. Ces données sont calculées au regard des informations connues avant le dépôt du projet de loi de finances.
+- **Note** : ** Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
 <!-- /tableau -->
 
 Les chiffrages présentés pour 2023 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2023. L'impact des dispositions fiscales de ce dernier sur les recettes 2023 est, pour sa part, présenté dans les tomes I et II de l'annexe «  Évaluation des
@@ -8447,20 +8424,17 @@ Ratio d'efficience de la gestion des ressources humaines
 
 ## Tableaux d’évolution des dépenses et observations générales
 
-#### 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2023 à ceux votés pour 2022 (hors fonds de concours)
-
-<!-- tableau id=p216-t267 pages=216 unite="(en euros)" -->
-\1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2023 à ceux votés pour 2022 (hors fonds de concours)
+<!-- tableau id=p216-t267 pages=216 -->
+- **Titre** : 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2023 à ceux votés pour 2022 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations | d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 |  | LFI 2022 | PLF 2023 | LFI 2022 PLF 2023 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p216-t350 pages=216 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8495,7 +8469,9 @@ Missions constituées de dotations
 <!-- p. 217 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 217 -->
 
-<!-- tableau id=p217-t119 pages=217 unite="(en euros)" -->
+<!-- tableau id=p217-t119 pages=217 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Cohésion des territoires | 17 295 366 092 | 17 942 817 099 | 17 183 684 711 | 17 854 038 694 |
@@ -8537,7 +8513,9 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- p. 218 -->
 <!-- entete-page: 218 Projet de loi de finances Informations annexes PLF 2023 -->
 
-<!-- tableau id=p218-t119 pages=218-222 unite="(en euros)" -->
+<!-- tableau id=p218-t119 pages=218-222 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Matériels sanitaires pour faire face à la crise de la Covid-19 (ancien) | 200 000 000 |  | 200 000 000 |  |
@@ -8673,10 +8651,9 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- p. 222 -->
 <!-- entete-page: 222 Projet de loi de finances Informations annexes PLF 2023 -->
 
-#### 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2023 à ceux votés pour 2022 (hors fonds de concours)
-
-<!-- tableau id=p222-t384 pages=222 unite="(en euros)" -->
-\2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2023 à ceux votés pour 2022 (hors fonds de concours)
+<!-- tableau id=p222-t384 pages=222 -->
+- **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2023 à ceux votés pour 2022 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre 1. Dotations des pouvoirs › Mission / Programme Autorisations d’engagement › LFI 2022 | publics › Mission / Programme Autorisations d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- |
@@ -8696,7 +8673,9 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- p. 223 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 223 -->
 
-<!-- tableau id=p223-t148 pages=223-224 unite="(en euros)" -->
+<!-- tableau id=p223-t148 pages=223-224 -->
+- **Unité** : (en euros)
+
 | Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations › LFI 2022 | Titre 2. Dépenses de personnel › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -8770,7 +8749,9 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- p. 225 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 225 -->
 
-<!-- tableau id=p225-t119 pages=225 unite="(en euros)" -->
+<!-- tableau id=p225-t119 pages=225 -->
+- **Unité** : (en euros)
+
 | Titre 2. Dépenses de personnel › Mission / Programme Autorisations › LFI 2022 | Titre 2. Dépenses de personnel › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- |
 | Économie 884 593 162 | 924 264 541 | 884 593 162 | 924 264 541 |
@@ -8804,7 +8785,9 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- p. 226 -->
 <!-- entete-page: 226 Projet de loi de finances Informations annexes PLF 2023 -->
 
-<!-- tableau id=p226-t148 pages=226-230 unite="(en euros)" -->
+<!-- tableau id=p226-t148 pages=226-230 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2022 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -8958,7 +8941,9 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- p. 231 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 231 -->
 
-<!-- tableau id=p231-t133 pages=231 unite="(en euros)" -->
+<!-- tableau id=p231-t133 pages=231 -->
+- **Unité** : (en euros)
+
 |  | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État |  |  |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -8980,7 +8965,9 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 <!-- p. 232 -->
 <!-- entete-page: 232 Projet de loi de finances Informations annexes PLF 2023 -->
 
-<!-- tableau id=p232-t142 pages=232 unite="(en euros)" -->
+<!-- tableau id=p232-t142 pages=232 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -8989,10 +8976,8 @@ Compensation à la sécurité sociale des allègements de prélèvements pour le
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p232-t287 pages=232 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9027,17 +9012,17 @@ Missions interministérielles
 <!-- p. 233 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 233 -->
 
-<!-- tableau id=p233-t128 pages=233 unite="(en euros)" -->
+<!-- tableau id=p233-t128 pages=233 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
 | › | LFI 2022 | PLF 2023 | LFI 2022 | PLF 2023 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p233-t231 pages=233 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9074,7 +9059,9 @@ Missions ministérielles
 <!-- p. 234 -->
 <!-- entete-page: 234 Projet de loi de finances Informations annexes PLF 2023 -->
 
-<!-- tableau id=p234-t119 pages=234 unite="(en euros)" -->
+<!-- tableau id=p234-t119 pages=234 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2022 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Gestion des finances publiques | 181 527 565 | 329 608 802 | 176 846 812 | 243 262 255 |
@@ -9112,7 +9099,9 @@ Missions ministérielles
 <!-- p. 235 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 235 -->
 
-<!-- tableau id=p235-t142 pages=235 unite="(en euros)" -->
+<!-- tableau id=p235-t142 pages=235 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -9121,10 +9110,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p235-t287 pages=235 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9159,7 +9146,9 @@ Missions interministérielles
 <!-- p. 236 -->
 <!-- entete-page: 236 Projet de loi de finances Informations annexes PLF 2023 -->
 
-<!-- tableau id=p236-t119 pages=236-238 unite="(en euros)" -->
+<!-- tableau id=p236-t119 pages=236-238 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2022 | Titre 6. Dépenses d’intervention › Autorisations | Titre 6. Dépenses d’intervention › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Vie de l'élève | 3 869 083 | 968 | 3 694 178 030 | 3 869 083 968 | 3 694 178 030 |
@@ -9266,7 +9255,9 @@ Missions interministérielles
 <!-- p. 239 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 239 -->
 
-<!-- tableau id=p239-t134 pages=239 unite="(en euros)" -->
+<!-- tableau id=p239-t134 pages=239 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention › Mission / Programme Autorisations › LFI 2022 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- |
 | Relations avec les collectivités territoriales 4 914 385 647 | 4 276 148 718 | 4 346 763 046 | 4 364 725 751 |
@@ -9293,7 +9284,9 @@ Missions interministérielles
 <!-- p. 240 -->
 <!-- entete-page: 240 Projet de loi de finances Informations annexes PLF 2023 -->
 
-<!-- tableau id=p240-t142 pages=240 unite="(en euros)" -->
+<!-- tableau id=p240-t142 pages=240 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -9302,10 +9295,8 @@ Missions interministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p240-t287 pages=240 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9330,10 +9321,8 @@ Missions interministérielles
 | › Sport | 5 100 000 | 3 700 000 | 2 700 000 | 5 372 000 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p240-t737 pages=240 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9345,7 +9334,9 @@ Missions ministérielles
 <!-- p. 241 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 241 -->
 
-<!-- tableau id=p241-t119 pages=241 unite="(en euros)" -->
+<!-- tableau id=p241-t119 pages=241 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2022 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Culture | 125 048 962 | 0 | 120 502 710 | 0 |
@@ -9382,10 +9373,9 @@ Missions ministérielles
 <!-- p. 242 -->
 <!-- entete-page: 242 Projet de loi de finances Informations annexes PLF 2023 -->
 
-#### 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2023 à ceux votés pour 2022 (budget général ; hors fonds de concours)
-
-<!-- tableau id=p242-t207 pages=242 unite="(en euros)" -->
-\3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2023 à ceux votés pour 2022 (budget général ; hors fonds de concours)
+<!-- tableau id=p242-t207 pages=242 -->
+- **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2023 à ceux votés pour 2022 (budget général ; hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre / Catégorie | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
@@ -9420,10 +9410,9 @@ Missions ministérielles
 <!-- p. 243 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 243 -->
 
-#### 4. Tableau d’évolution des plafonds d’emplois
-
-<!-- tableau id=p243-t165 pages=243-245 unite="(en ETPT)" -->
-\4. Tableau d’évolution des plafonds d’emplois
+<!-- tableau id=p243-t165 pages=243-245 -->
+- **Titre** : 4. Tableau d’évolution des plafonds d’emplois
+- **Unité** : (en ETPT)
 
 | Ministère ou budget annexe / Programme | Emplois 2022 | Emplois 2023 |
 | --- | --- | --- |
@@ -9502,10 +9491,9 @@ Missions ministérielles
 <!-- p. 245 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 245 -->
 
-#### 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2023 à celles de 2022
-
-<!-- tableau id=p245-t400 pages=245 unite="(en euros)" -->
-\5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2023 à celles de 2022
+<!-- tableau id=p245-t400 pages=245 -->
+- **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2023 à celles de 2022
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations | d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9514,10 +9502,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p245-t537 pages=245 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9540,7 +9526,9 @@ Missions interministérielles
 <!-- p. 246 -->
 <!-- entete-page: 246 Projet de loi de finances Informations annexes PLF 2023 -->
 
-<!-- tableau id=p246-t119 pages=246 unite="(en euros)" -->
+<!-- tableau id=p246-t119 pages=246 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Enseignement scolaire | 10 858 000 | 21 647 000 | 10 858 000 | 21 647 000 |
@@ -9562,10 +9550,8 @@ Missions interministérielles
 | › Fonction publique | 6 035 000 | 6 035 000 | 6 035 000 | 6 035 000 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p246-t546 pages=246 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9587,7 +9573,9 @@ Missions ministérielles
 <!-- p. 247 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 247 -->
 
-<!-- tableau id=p247-t119 pages=247 unite="(en euros)" -->
+<!-- tableau id=p247-t119 pages=247 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2022 | d’engagement › PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- | --- |
 | Culture | 3 130 000 | 2 730 000 | 4 130 000 | 3 730 000 |
@@ -9627,7 +9615,9 @@ Missions ministérielles
 <!-- p. 248 -->
 <!-- entete-page: 248 Projet de loi de finances Informations annexes PLF 2023 -->
 
-<!-- tableau id=p248-t119 pages=248 unite="(en euros)" -->
+<!-- tableau id=p248-t119 pages=248 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2022 PLF 2023 | Crédits de LFI 2022 | paiement › PLF 2023 |
 | --- | --- | --- | --- |
 | Conditions de vie outre-mer | 431 500 431 500 | 431 500 | 431 500 |
@@ -9646,10 +9636,9 @@ Missions ministérielles
 <!-- p. 249 -->
 <!-- entete-page: PLF 2023 Informations annexes Projet de loi de finances 249 -->
 
-#### 6. Présentation, regroupée par ministère, des crédits proposés pour 2023 par programme du budget général
-
-<!-- tableau id=p249-t196 pages=249-253 unite="(en euros)" -->
-\6. Présentation, regroupée par ministère, des crédits proposés pour 2023 par programme du budget général
+<!-- tableau id=p249-t196 pages=249-253 -->
+- **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2023 par programme du budget général
+- **Unité** : (en euros)
 
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9810,10 +9799,9 @@ Missions ministérielles
 
 ## Tableaux de synthèse des comptes spéciaux
 
-###### Solde des comptes spéciaux
-
-<!-- tableau id=p254-t239 pages=254 unite="(en euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p254-t239 pages=254 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2022 | PLF 2023 |
 | --- | --- | --- |
@@ -9832,10 +9820,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-###### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p254-t501 pages=254 unite="(en euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p254-t501 pages=254 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2022 | PLF 2023 |
 | --- | --- | --- |

@@ -213,7 +213,7 @@ Les trois premières années d’existence du CNM ont été marquées par une ex
 ##### Indicateur 1.1 : Diffusion de la presse (P180)
 
 <!-- tableau id=p012-t339 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -237,7 +237,7 @@ L’évolution du nombre de visites des sites d’actualité ou d’information 
 ##### Indicateur 2.1 : Fréquentation des bibliothèques (P334)
 
 <!-- tableau id=p013-t186 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -287,7 +287,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 708 573 034 | 714 912 365 |  |
 | Total Exécution | 707 641 557 | 711 539 920 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -424,7 +424,7 @@ Les aides à la diffusion des titres aux abonnés ont fait l’objet en 2022 d�
 #### 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p021-t353 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,7 +447,7 @@ Sources des données : AFP.
 #### 1.2 – Croissance des charges
 
 <!-- tableau id=p021-t637 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -480,7 +480,7 @@ Concernant l’indicateur 1.2, les charges d’exploitation seront en croissance
 #### 2.1 – Diffusion de la presse
 
 <!-- tableau id=p022-t641 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -516,7 +516,7 @@ Le sous-indicateur 2.1.2 quantifie l’évolution du nombre de visites des sites
 #### 3.1 – Taux de portage de la presse d'abonnés
 
 <!-- tableau id=p023-t726 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -543,7 +543,7 @@ En 2023, 71 % des exemplaires d’information politique et générale (IPG) dist
 #### 3.2 – Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p024-t407 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -565,7 +565,7 @@ En 2024, l’effet de levier du fonds stratégique pour le développement de la 
 #### 3.3 – Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p024-t742 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -594,7 +594,7 @@ En 2024, 98 % des aides directes ont profité aux titres d’information politiq
 #### 4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p025-t552 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,10 +633,8 @@ Part moyenne des ressources propres des radios locales associatives au sein de l
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p027-t244 pages=27 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -657,10 +655,8 @@ Part moyenne des ressources propres des radios locales associatives au sein de l
 | Total des AE consommées 23 330 659 343 890 240 |  |  |  | 367 220 899 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p027-t516 pages=27 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -686,10 +682,8 @@ Part moyenne des ressources propres des radios locales associatives au sein de l
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t175 pages=28 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -707,10 +701,8 @@ Part moyenne des ressources propres des radios locales associatives au sein de l
 | Total des AE consommées 22 907 277 375 942 149 |  |  |  |  | 398 849 427 |
 <!-- /tableau -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p028-t406 pages=28 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -728,10 +720,8 @@ Part moyenne des ressources propres des radios locales associatives au sein de l
 | Total des CP consommés 22 585 731 367 792 799 |  |  |  |  | 390 378 530 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p028-t722 pages=28-29 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -746,7 +736,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | -9 686 875 |  |  | -10 055 868 |  |
 | Total* | 398 849 427 | 368 018 524 | 367 220 899 | 390 378 530 | 366 609 411 | 363 778 736 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -754,10 +744,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p029-t452 pages=29 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -765,10 +753,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 | Total |  | 12 141 185 |  | 11 130 278 |  |  |  |  |
 <!-- /tableau -->
 
-##### DECRETS DE TRANSFERT
-
 <!-- tableau id=p029-t580 pages=29 -->
-DECRETS DE TRANSFERT
+- **Titre** : DECRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -776,10 +762,8 @@ DECRETS DE TRANSFERT
 | Total |  | 2 350 000 |  | 2 350 000 |  |  |  |  |
 <!-- /tableau -->
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p029-t709 pages=29 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -790,10 +774,8 @@ DECRETS DE VIREMENT
 <!-- p. 30 -->
 <!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p030-t136 pages=30 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -801,10 +783,8 @@ LOI DE FINANCES DE FIN DE GESTION
 | Total |  |  |  |  |  | 16 623 953 |  | 16 002 841 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p030-t264 pages=30 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -828,10 +808,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
-
-<!-- tableau id=p031-t405 pages=31 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
+<!-- tableau id=p031-t405 pages=31 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2023 | Chiffrage initial 2024 | Chiffrage actualisé 2024 |
 | --- | --- | --- | --- |
@@ -847,10 +826,9 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
 <!-- p. 32 -->
 <!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p032-t150 pages=32 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p032-t150 pages=32 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage définitif 2023 | Chiffrage initial 2024 | Chiffrage actualisé 2024 |
 | --- | --- | --- | --- |
@@ -859,10 +837,9 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 | Coût total des dépenses fiscales | 10 | 9 | 6 |
 <!-- /tableau -->
 
-##### DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
-
-<!-- tableau id=p032-t412 pages=32 unite="(en millions d'euros)" -->
-DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
+<!-- tableau id=p032-t412 pages=32 -->
+- **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif 2023 | Chiffrage initial 2024 | Chiffrage actualisé 2024 |
 | --- | --- | --- | --- |
@@ -870,10 +847,9 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
 | Coût total des dépenses fiscales | 1 |  |  |
 <!-- /tableau -->
 
-##### DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p032-t583 pages=32 unite="(en millions d'euros)" -->
-DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p032-t583 pages=32 -->
+- **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage définitif 2023 | Chiffrage initial 2024 | Chiffrage actualisé 2024 |
 | --- | --- | --- | --- |
@@ -889,10 +865,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p033-t239 pages=33 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -912,13 +886,11 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2
 | Total des crédits consommés |  | 0 | 367 220 899 | 367 220 899 | 0 | 363 778 736 | 363 778 736 |
 | Crédits ouverts - crédits consommés |  |  | \+797 625 | \+797 625 |  | \+2 830 675 | \+2 830 675 |
 
-* hors FdC et AdP pour les montants de la LFI Le montant total des crédits ouverts au programme en AE, après déduction d’un montant de REJB de -167 722 € en AE, s’est élevé à 367 850 802 €. Le solde en AE entre le montant des crédits ouverts et celui des crédits consommés est donc de +629 903 €.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Le montant total des crédits ouverts au programme en AE, après déduction d’un montant de REJB de -167 722 € en AE, s’est élevé à 367 850 802 €. Le solde en AE entre le montant des crédits ouverts et celui des crédits consommés est donc de +629 903 €.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p033-t593 pages=33 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -936,10 +908,8 @@ Les crédits inscrits en loi de finances initiale pour 2024 pour le programme 18
 
 Le décret n° 2024-303 du 2 avril 2024 portant virement de crédits a annulé 7,6 M€ en AE et 7,5 M€ en CP sur le programme 180.
 
-##### RESERVE DE PRECAUTION ET FONGIBILITE
-
 <!-- tableau id=p034-t279 pages=34 -->
-RESERVE DE PRECAUTION ET FONGIBILITE
+- **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -962,10 +932,8 @@ La réserve de précaution du programme 180 s’est établie à 20 773 797 € e
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p035-t198 pages=35 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -975,10 +943,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 797 625 | dont CP consommés en 2024 sur engagements 2024 (P4) | 354 493 334 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p035-t432 pages=35 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1025,10 +991,8 @@ Le montant estimé des CP 2025 sur engagements non couverts par des paiements au
 
 ### Justification par action
 
-#### ACTION 01 – Relations financières avec l'AFP
-
 <!-- tableau id=p037-t208 pages=37 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Relations financières avec l'AFP
+- **Titre** : ACTION 01 – Relations financières avec l'AFP
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1036,10 +1000,8 @@ ACTION 01 – Relations financières avec l'AFP
 | + | Réalisation |  | 141 692 216 | 141 692 216 |  | 141 692 217 | 141 692 217 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p037-t363 pages=37 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1048,10 +1010,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p037-t528 pages=37 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1079,10 +1039,8 @@ Les MIG sont les missions confiées par la loi de 1957 à l’Agence, à savoir 
 
 En 2024, la dotation MIG a été versée à hauteur de 118 954 068 €, comme prévu par la LFI 2024.
 
-#### ACTION 02 – Aides à la presse
-
 <!-- tableau id=p038-t531 pages=38 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Aides à la presse
+- **Titre** : ACTION 02 – Aides à la presse
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1048,8 @@ ACTION 02 – Aides à la presse
 | + | Réalisation |  | 183 605 943 | 183 605 943 |  | 180 126 390 | 180 126 390 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p038-t685 pages=38 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1105,10 +1061,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 39 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p039-t157 pages=39 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1235,10 +1189,8 @@ Le plan filière presse s’est vu allouer un montant de 13 153 144 € en CP en
 
 Ces deux premières mesures étant des dispositifs de soutien à l’investissement dont le paiement est conditionné à l’avancée des projets soutenus, des versements sont encore attendus pour les exercices budgétaires 2025 et suivants, pour couvrir les restes à payer qui s’élèvent à 18,61 M€ en CP.
 
-#### ACTION 05 – Soutien aux médias de proximité
-
 <!-- tableau id=p044-t244 pages=44 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 05 – Soutien aux médias de proximité
+- **Titre** : ACTION 05 – Soutien aux médias de proximité
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1198,8 @@ ACTION 05 – Soutien aux médias de proximité
 | + | Réalisation |  | 1 790 370 | 1 790 370 |  | 1 790 370 | 1 790 370 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p044-t399 pages=44 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1258,10 +1208,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p044-t564 pages=44 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1276,10 +1224,8 @@ Les pouvoirs publics ont décidé d’engager une politique volontariste et dura
 <!-- p. 45 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
-#### ACTION 06 – Soutien à l'expression radiophonique locale
-
 <!-- tableau id=p045-t167 pages=45 -->
-ACTION 06 – Soutien à l'expression radiophonique locale
+- **Titre** : ACTION 06 – Soutien à l'expression radiophonique locale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1287,10 +1233,8 @@ ACTION 06 – Soutien à l'expression radiophonique locale
 | radiophonique locale |  | 38 465 870 | 38 465 870 |  | 38 503 259 | 38 503 259 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p045-t322 pages=45 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1299,10 +1243,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p045-t487 pages=45 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1364,10 +1306,8 @@ Au titre de l’année 2024, en application des arrêtés de barèmes du 8 août
 
 - 2 300 000 € au titre de la nouvelle subvention bonifiée pour les radios locales situées en zone rurale et en outre-mer (en faveur de 282 radios). S’agissant du soutien sélectif aux autrices et auteurs de podcasts et de création radiophonique, la consommation effective s’est portée à 502 000 € en AE et en CP, afin de financer un dernier appel à projet en 2024.
 
-#### ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
-
 <!-- tableau id=p047-t510 pages=47 -->
-ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
+- **Titre** : ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1375,10 +1315,8 @@ ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
 | et télévision (CIRT) |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p047-t664 pages=47 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1390,10 +1328,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 48 -->
 <!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p048-t157 pages=48 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1416,10 +1352,8 @@ Les charges prévisionnelles de la CIRT correspondent essentiellement à l’ens
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p049-t199 pages=49 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1431,9 +1365,9 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 | › Transferts |  | 28 549 |  |  |  |  |
 | Total | 29 650 000 | 29 678 549 |  |  | 379 152 | 238 521 |
 | Total des transferts | 29 650 000 | 29 678 549 |  |  | 379 152 | 238 521 |
-<!-- /tableau -->
 
-Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. En 2024, comme indiqué dans la JPE de l’action 2 « Aides à la presse » pour ses dépenses de fonctionnement, 55 861 € en AE et CP ont été versés à l’ASP depuis le programme 180 afin de solder le reliquat des frais de gestion dus à l’ASP, au titre de l’aide exceptionnelle visant à compenser la hausse des coûts du papier mise en œuvre en 2023.
+- **Note** : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet. En 2024, comme indiqué dans la JPE de l’action 2 « Aides à la presse » pour ses dépenses de fonctionnement, 55 861 € en AE et CP ont été versés à l’ASP depuis le programme 180 afin de solder le reliquat des frais de gestion dus à l’ASP, au titre de l’aide exceptionnelle visant à compenser la hausse des coûts du papier mise en œuvre en 2023.
+<!-- /tableau -->
 
 <!-- p. 51 -->
 
@@ -1518,7 +1452,7 @@ Le développement de la pratique de la lecture dans notre pays constitue un enje
 #### 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p055-t491 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,7 +1504,7 @@ On peut considérer que l’année 2024 a permis le dépassement de la fréquent
 #### 1.2 – Amélioration de l'accès au document écrit
 
 <!-- tableau id=p057-t242 pages=57 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,7 +1533,7 @@ La diversité, la vitalité et la plus large diffusion possible de la création 
 #### 2.1 – Renouvellement de la création éditoriale
 
 <!-- tableau id=p058-t191 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1635,7 +1569,7 @@ Sur la dernière décennie, les segments dynamiques correspondent à la poésie 
 #### 2.2 – Part de marché des librairies indépendantes
 
 <!-- tableau id=p059-t178 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1659,10 +1593,8 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p060-t244 pages=60 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1677,10 +1609,8 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 | Total des AE consommées 284 991 763 37 826 438 22 372 457 -4 770 000 |  |  |  |  |  | 340 420 658 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p060-t459 pages=60 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1700,10 +1630,8 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p061-t175 pages=61 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1715,10 +1643,8 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 | Total des AE consommées 280 018 457 1 690 000 18 729 622 32 367 584 |  |  |  |  |  |  | 332 805 663 |
 <!-- /tableau -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p061-t340 pages=61 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1730,10 +1656,8 @@ Sur le marché du livre imprimé neuf, hors scolaire, la part des librairies ind
 | Total des CP consommés 281 808 445 400 000 19 002 673 34 057 584 |  |  |  |  |  |  | 335 268 701 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p061-t591 pages=61-62 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1754,7 +1678,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | -23 615 466 |  |  | -10 979 689 |  |
 | Total* | 332 805 663 | 340 554 510 | 340 420 658 | 335 268 701 | 348 302 954 | 347 761 184 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1762,10 +1686,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p062-t416 pages=62 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1773,10 +1695,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 | Total |  | 2 666 |  | 388 413 |  |  |  |  |
 <!-- /tableau -->
 
-##### DECRETS DE TRANSFERT
-
 <!-- tableau id=p062-t544 pages=62 -->
-DECRETS DE TRANSFERT
+- **Titre** : DECRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1784,10 +1704,8 @@ DECRETS DE TRANSFERT
 | Total |  | 50 000 |  | 50 000 |  |  |  |  |
 <!-- /tableau -->
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p062-t673 pages=62 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1798,10 +1716,8 @@ DECRETS DE VIREMENT
 <!-- p. 63 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p063-t136 pages=63 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,10 +1725,8 @@ LOI DE FINANCES DE FIN DE GESTION
 | Total |  |  |  |  |  | 16 384 733 |  | 4 232 450 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p063-t264 pages=63 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1833,10 +1747,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (7)
-
-<!-- tableau id=p063-t634 pages=63-64 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (7)
+<!-- tableau id=p063-t634 pages=63-64 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (7)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2023 | Chiffrage initial 2024 | Chiffrage actualisé 2024 |
 | --- | --- | --- | --- |
@@ -1861,10 +1774,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (7)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p065-t254 pages=65 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1878,13 +1789,11 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (7)
 | Total des crédits consommés |  | 0 | 340 420 658 | 340 420 658 | 0 | 347 761 184 | 347 761 184 |
 | Crédits ouverts - crédits consommés |  |  | \+133 852 | \+133 852 |  | \+541 770 | \+541 770 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p065-t502 pages=65 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,10 +1821,8 @@ Les mouvements réglementaires et législatifs se décomposent comme suit :
 
 - annulation de 16,38 M€ en AE et 4,23 M€ en CP au titre du titre de la loi de finances de fin de gestion n° 2024-1167 du 06 décembre 2024.
 
-##### RESERVE DE PRECAUTION ET FONGIBILITE
-
 <!-- tableau id=p066-t242 pages=66 -->
-RESERVE DE PRECAUTION ET FONGIBILITE
+- **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1938,10 +1845,8 @@ Un dégel de 7 283 399 € en AE et 7 185 652 € en CP a été réalisé en vue
 
 ##### GRANDS PROJETS INFORMATIQUES
 
-##### MISAOA
-
 <!-- tableau id=p067-t266 pages=67 -->
-MISAOA
+- **Titre** : MISAOA
 
 | Année de lancement du projet | 2022 |
 | --- | --- |
@@ -1952,7 +1857,7 @@ MISAOA
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p067-t356 pages=67 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2021 et années précédentes › AE | 2021 et années précédentes › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision › AE | 2024 Prévision › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision PAP 2025 › AE | 2025 Prévision PAP 2025 › CP | 2026 et années suivantes › AE | 2026 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1962,7 +1867,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p067-t492 pages=67 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -1994,10 +1899,8 @@ La robotique SA a été décommissionnée (source d’économie importante). Une
 <!-- p. 69 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p069-t171 pages=69 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -2007,10 +1910,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 133 852 | dont CP consommés en 2024 sur engagements 2024 (P4) | 339 991 045 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p069-t405 pages=69 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2061,10 +1962,8 @@ Le montant des CP consommés en 2024 sur engagements antérieurs à 2024 soit 7 
 
 ### Justification par action
 
-#### ACTION 01 – Livre et lecture
-
 <!-- tableau id=p071-t208 pages=71 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Livre et lecture
+- **Titre** : ACTION 01 – Livre et lecture
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2072,10 +1971,8 @@ ACTION 01 – Livre et lecture
 | + | Réalisation |  | 309 974 332 | 309 974 332 |  | 317 448 889 | 317 448 889 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p071-t363 pages=71 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2084,10 +1981,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p071-t528 pages=71 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2148,10 +2043,8 @@ Les dépenses de fonctionnement exécutées en 2024 correspondent principalement
 <!-- p. 73 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
-##### Subventions pour charges de service public (246 857 428 € en AE et 248 510 095 € en CP) :
-
 <!-- tableau id=p073-t127 pages=73 -->
-Subventions pour charges de service public (246 857 428 € en AE et 248 510 095 € en CP) :
+- **Titre** : Subventions pour charges de service public (246 857 428 € en AE et 248 510 095 € en CP) :
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -2175,10 +2068,8 @@ Les crédits dédiés à la subvention pour charges de service public attribuée
 
 DÉPENSES D’INVESTISSEMENT
 
-##### Subventions pour charges d’investissement (33 056 438 € en AE et 37 826 438 € en CP)
-
 <!-- tableau id=p073-t632 pages=73 -->
-Subventions pour charges d’investissement (33 056 438 € en AE et 37 826 438 € en CP)
+- **Titre** : Subventions pour charges d’investissement (33 056 438 € en AE et 37 826 438 € en CP)
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -2327,7 +2218,7 @@ Conformément à la recommandation formulée par la Cour dans le cadre de la not
 <!-- /tableau -->
 
 <!-- tableau id=p077-t599 pages=77-78 -->
-P361 Transmission des savoirs et démocratisation de la culture : « EAC Livre et lecture »
+- **Titre** : P361 Transmission des savoirs et démocratisation de la culture : « EAC Livre et lecture »
 
 | en M€ › Interventions et dépenses de fonctionnement financées sur crédits centraux | Consommation › AE | CP |
 | --- | --- | --- |
@@ -2351,10 +2242,8 @@ P361 Transmission des savoirs et démocratisation de la culture : « EAC Livre e
 <!-- p. 78 -->
 <!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
-#### ACTION 02 – Industries culturelles
-
 <!-- tableau id=p078-t330 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Industries culturelles
+- **Titre** : ACTION 02 – Industries culturelles
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2362,10 +2251,8 @@ ACTION 02 – Industries culturelles
 | + | Réalisation |  | 30 446 326 | 30 446 326 |  | 30 312 295 | 30 312 295 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p078-t484 pages=78 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2376,10 +2263,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 Le plan en faveur des industries culturelles et créatives (ICC) s’est vu allouer la somme de 35 770 € en CP sur l’action 5 du programme 363 « Compétitivité » de la mission Plan de relance, au titre des restes à payer sur un engagement pris en 2022. Ces crédits ont été consommés à hauteur de 5 665 € en CP dans le du soutien à la découvrabilité en ligne des contenus culturels francophones, au titre de la conception d’un Mooc opéré par l’Institut national de l’audiovisuel (INA).
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p078-t713 pages=78-79 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2460,10 +2345,8 @@ Outre le versement de la subvention pour charges de service public imputée sur 
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p081-t199 pages=81 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2503,9 +2386,9 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 | Total des dotations en fonds propres | 32 367 584 | 34 057 584 |  |  |  |  |
 | Total des transferts | 594 812 | 594 812 |  |  | 779 823 | 779 823 |
 | Total des subventions d'investissement |  |  | 32 229 035 | 37 881 702 | 57 366 438 | 37 826 438 |
-<!-- /tableau -->
 
-Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet.
+- **Note** : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet.
+<!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
@@ -2518,10 +2401,8 @@ Le versement de 71 568 € en faveur du CNRS a été effectué dans le cadre d�
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p082-t360 pages=82 lignes="Réalisation 2023|Prévision 2024|Réalisation 2024" -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2547,22 +2428,20 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | + | Prévision 2024 | 208 | 3 129 | 13 | 0 | 13 | 0 |
 | + | Réalisation 2024 | 198 | 3 033 | 49 | 0 | 24 | 1 |
 
-* Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
+- **Note** : * Les emplois sous plafond 2024 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
 
 <!-- p. 83 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p083-t136 pages=83 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
 | Emplois sous plafond 2024 * | 3 129 | 3 033 |
 
-* Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
+- **Note** : * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2024 ou, le cas échéant, en lois de finances rectificatives 2024
 <!-- /tableau -->
 
 <!-- tableau id=p083-t212 pages=83 -->
@@ -2571,10 +2450,8 @@ SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'É
 | Schéma d'emplois 2024 en ETP | 10 | -16 |
 <!-- /tableau -->
 
-##### FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
-
 <!-- tableau id=p083-t335 pages=83 -->
-FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
+- **Titre** : FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 | Intitulé de l’opérateur | Compte financier 2023 | Budget initial 2024 | Compte financier 2024 |
 | --- | --- | --- | --- |
@@ -2623,10 +2500,9 @@ Le quatrième contrat de performance 2022/2026 (COP) de la BnF a été approuvé
 
 Ces axes sont déclinés par objectifs, indicateurs et leviers d’actions. Le COP met par ailleurs l’accent sur les grands projets qui jalonnent la période (la réouverture de Richelieu, le dépôt légal numérique et le Pôle de conservation à Amiens) ainsi que sur quatre priorités transversales (les collections de presse, les territoires, l’intelligence artificielle, la responsabilité sociétale des organisations).
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p085-t507 pages=85-86 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p085-t507 pages=85-86 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2695,10 +2571,9 @@ En outre, la BnF a reçu en 2024 :
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RESULTAT
-
-<!-- tableau id=p087-t229 pages=87 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p087-t229 pages=87 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2024 | Compte financier 2024 * | Produits | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2715,13 +2590,12 @@ COMPTE DE RESULTAT
 | Résultat : bénéfice |  | 2 843 | Résultat : perte | 5 322 |  |
 | Total : équilibre du CR | 279 860 | 283 348 | Total : équilibre du CR | 279 860 | 283 348 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p087-t514 pages=87 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p087-t514 pages=87 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2024 | Compte financier 2024 * | Ressources | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2733,13 +2607,12 @@ COMPTE DE RESULTAT
 | Total des emplois | 45 311 | 37 783 | Total des ressources | 44 369 | 49 529 |
 | Augmentation du fonds de roulement |  | 11 746 | Diminution du fonds de roulement | 941 |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### TRESORERIE
-
-<!-- tableau id=p087-t744 pages=87 unite="(en milliers d'euros)" -->
-TRESORERIE
+<!-- tableau id=p087-t744 pages=87 -->
+- **Titre** : TRESORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2023 | Budget initial 2024 | Compte financier 2024 |
 | --- | --- | --- |
@@ -2749,10 +2622,9 @@ TRESORERIE
 <!-- p. 88 -->
 <!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
-##### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p088-t167 pages=88 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p088-t167 pages=88 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2024 › AE | Budget initial 2024 › CP | Compte financier 2024 * › AE | Compte financier 2024 * › CP |
 | --- | --- | --- | --- | --- |
@@ -2763,10 +2635,12 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses AE (A) CP (B) | 280 494 | 269 749 | 272 639 | 254 097 |
 | dont contributions employeur au CAS pensions | 31 529 | 31 529 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p088-t328 pages=88 unite="(en milliers d'euros)" -->
+<!-- tableau id=p088-t328 pages=88 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial › 2024 | Compte financier › 2024 * |
 | --- | --- | --- |
 | Recettes globalisées | 249 226 | 251 287 |
@@ -2785,13 +2659,12 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 12 525 |
 | Solde budgétaire (déficit) (D2 = B – C) | 941 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p088-t623 pages=88 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p088-t623 pages=88 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2806,16 +2679,15 @@ DEPENSES PAR DESTINATION
 | Total | Budget initial | 164 752 | 61 863 | 62 008 | 0 | 0 | 53 878 | 42 989 | 280 494 | 269 749 |
 | + | Compte financier * | 162 983 | 59 999 | 57 249 | 0 | 0 | 49 657 | 33 864 | 272 639 | 254 097 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p089-t164 pages=89 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p089-t164 pages=89 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
@@ -2829,10 +2701,12 @@ DEPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 6 617 |
 | Total des besoins | 2 741 | 20 592 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p089-t356 pages=89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p089-t356 pages=89 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 12 525 |
@@ -2845,7 +2719,7 @@ DEPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 1 444 | 0 |
 | Total des financements | 2 741 | 20 592 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 Le solde budgétaire est excédentaire : +12,52 M€ (en amélioration de +13,5 M€ par rapport au BI 24), sous l’effet notamment d’une subvention complémentaire versée en fin de gestion par le ministère de la culture (1,8 M€) et du décalage de dépenses de 2024 vers 2025.
@@ -2879,10 +2753,8 @@ Les dépenses d’investissement évoluent de -20 M€ en AE et de -9,1 M€ en 
 
 - la diminution de CP par rapport à 2023 (-2,9 M€) s’explique par le cycle de vie des projets et des décalages de factures.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p090-t294 pages=90 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2023 (1) | Prévision 2024 (2) | Réalisation 2024 |
 | --- | --- | --- | --- |
@@ -2927,10 +2799,9 @@ La préparation du relogement temporaire de la Bpi vers le site Lumière (12e ar
 
 Parallèlement, la préparation de la rénovation du Centre Pompidou, intégrant la restructuration de la Bpi se poursuit avec le choix de l’équipe d’architectes Moreau – Kusunoki en juin dernier ainsi que le travail tout l’automne sur l’avant-projet sommaire (APS) validé en décembre dernier.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p091-t566 pages=91 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p091-t566 pages=91 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2943,9 +2814,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 | › Dotations en fonds propres | 391 | 391 |  |  |  |  |
 | › Subventions d'investissement |  |  | 812 | 2 464 | 767 | 767 |
 | Total | 7 642 | 9 442 | 8 478 | 10 131 | 8 591 | 10 244 |
-<!-- /tableau -->
 
-Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
+- **Note** : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
@@ -2979,10 +2850,9 @@ Enfin, 19 k€ en AE et CP ont été versés depuis le P224 pour des dépenses a
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RESULTAT
-
-<!-- tableau id=p093-t229 pages=93 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p093-t229 pages=93 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2024 | Compte financier 2024 * | Produits | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2999,13 +2869,12 @@ COMPTE DE RESULTAT
 | Résultat : bénéfice |  | 2 444 | Résultat : perte | 99 |  |
 | Total : équilibre du CR | 8 158 | 10 572 | Total : équilibre du CR | 8 158 | 10 572 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p093-t514 pages=93 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p093-t514 pages=93 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2024 | Compte financier 2024 * | Ressources | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3017,26 +2886,24 @@ COMPTE DE RESULTAT
 | Total des emplois | 4 021 | 2 857 | Total des ressources | 2 448 | 3 656 |
 | Augmentation du fonds de roulement |  | 799 | Diminution du fonds de roulement | 1 573 |  |
 
-* Étape du processus de validation du compte financier non indiquée Le résultat positif de l’année 2024 (+1,2 M€) s’explique notamment par le report des dépenses prévues pour les travaux du site provisoire de le Bpi et par le versement, en gestion, de crédits de fonctionnement destinés à financer les loyers, charges et taxes du lieu provisoire qui accueillera la Bpi durant la période de fermeture du Centre Pompidou. Sur les 24,5 M€ de trésorerie constatée au 31/12/2024, 23 M€ sont fléchés sur les projets immobiliers de la Bpi (projet de rénovation de la bibliothèque et financement des loyers du lieu provisoire).
+- **Note** : * Étape du processus de validation du compte financier non indiquée Le résultat positif de l’année 2024 (+1,2 M€) s’explique notamment par le report des dépenses prévues pour les travaux du site provisoire de le Bpi et par le versement, en gestion, de crédits de fonctionnement destinés à financer les loyers, charges et taxes du lieu provisoire qui accueillera la Bpi durant la période de fermeture du Centre Pompidou. Sur les 24,5 M€ de trésorerie constatée au 31/12/2024, 23 M€ sont fléchés sur les projets immobiliers de la Bpi (projet de rénovation de la bibliothèque et financement des loyers du lieu provisoire).
 <!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
-##### TRESORERIE
-
-<!-- tableau id=p094-t151 pages=94 unite="(en milliers d'euros)" -->
-TRESORERIE
+<!-- tableau id=p094-t151 pages=94 -->
+- **Titre** : TRESORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2023 | Budget initial 2024 | Compte financier 2024 |
 | --- | --- | --- |
 | 23 210 | 20 763 | 24 503 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p094-t271 pages=94 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p094-t271 pages=94 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2024 › AE | Budget initial 2024 › CP | Compte financier 2024 * › AE | Compte financier 2024 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3047,10 +2914,12 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses AE (A) CP (B) | 12 854 | 12 179 | 11 392 | 9 738 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p094-t432 pages=94 unite="(en milliers d'euros)" -->
+<!-- tableau id=p094-t432 pages=94 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial › 2024 | Compte financier › 2024 * |
 | --- | --- | --- |
 | Recettes globalisées | 8 432 | 8 994 |
@@ -3069,16 +2938,15 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 1 230 |
 | Solde budgétaire (déficit) (D2 = B – C) | 1 773 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 95 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p095-t141 pages=95 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p095-t141 pages=95 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3095,13 +2963,12 @@ DEPENSES PAR DESTINATION
 | Total | Budget initial | 3 232 | 5 009 | 4 926 | 0 | 0 | 4 612 | 4 021 | 12 854 | 12 179 |
 | + | Compte financier * | 2 786 | 4 324 | 4 225 | 0 | 0 | 4 282 | 2 727 | 11 392 | 9 738 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p095-t399 pages=95 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p095-t399 pages=95 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
@@ -3115,10 +2982,12 @@ DEPENSES PAR DESTINATION
 | Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 1 773 | 1 252 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p095-t592 pages=95 unite="(en milliers d'euros)" -->
+<!-- tableau id=p095-t592 pages=95 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 1 230 |
@@ -3131,7 +3000,7 @@ DEPENSES PAR DESTINATION
 | Prélèvement sur la trésorerie non fléchée | 3 052 | 269 |
 | Total des financements | 1 773 | 1 252 |
 
-* Étape du processus de validation du compte financier non indiquée Le solde budgétaire s’élève à +1,23 M€ à l’issue de l’exercice 2024. Ce solde budgétaire positif s’explique principalement par les recettes encaissées au titre de la relocalisation temporaire et au décalage des décaissements pour les travaux du lieu provisoire, reportés à l’exercice 2025. Ces crédits feront l’objet de décaissements sur les exercices ultérieurs (conformément aux conditions financières prévues au bail de location). Le solde budgétaire est également en augmentation par rapport au budget initial en raison des recettes complémentaires obtenues en fin de gestion.
+- **Note** : * Étape du processus de validation du compte financier non indiquée Le solde budgétaire s’élève à +1,23 M€ à l’issue de l’exercice 2024. Ce solde budgétaire positif s’explique principalement par les recettes encaissées au titre de la relocalisation temporaire et au décalage des décaissements pour les travaux du lieu provisoire, reportés à l’exercice 2025. Ces crédits feront l’objet de décaissements sur les exercices ultérieurs (conformément aux conditions financières prévues au bail de location). Le solde budgétaire est également en augmentation par rapport au budget initial en raison des recettes complémentaires obtenues en fin de gestion.
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -3141,10 +3010,8 @@ Les dépenses de personnel s’élèvent à 2,8 M€ en AE = CP. Le taux de cons
 
 Les dépenses de fonctionnement, soit 4,83 M€ en AE et 4,2 M€ en CP, sont exécutées à hauteur de 86 % en AE et en CP. Cette sous-consommation en CP s’explique notamment le report des dépenses de travaux à l’exercice suivant. L’enveloppe d’investissement (4,3 M€ en AE et 2,7 M€ en CP) est exécutée à hauteur de 93 % en AE et 88,4 % en CP.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p096-t319 pages=96 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2023 (1) | Prévision 2024 (2) | Réalisation 2024 |
 | --- | --- | --- | --- |
@@ -3181,10 +3048,9 @@ Le CA comprend 25 membres, outre le président de l’établissement : sept repr
 
 Le CP comporte 40 membres représentants des organisations directement concernées par l’action de l’établissement. Il émet un avis consultatif préalable à l’examen par le CA de certains projets de délibération, et peut également examiner toute question intéressant l’évolution du secteur ou l’activité de l’établissement, organiser des groupes de travail aux fins d’éclairer le CA au titre de son expertise sectorielle et professionnelle ou formuler toutes recommandations utiles au CA. S’agissant du COP, il est prévu que de nouveaux indicateurs lui soit ajoutés afin de pouvoir l’annexer aux PAP et RAP. Ceux-ci concerneront notamment l’intervention financière de l’établissement, dans le contexte de la réforme de ses programmes d’aides.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p097-t578 pages=97 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p097-t578 pages=97 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3198,9 +3064,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 | › Subventions pour charges de service public | 26 687 | 26 687 | 28 285 | 28 285 | 26 950 | 26 950 |
 | › Transferts |  |  |  |  | 15 | 15 |
 | Total | 27 607 | 27 607 | 28 285 | 28 285 | 27 873 | 27 873 |
-<!-- /tableau -->
 
-Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
+- **Note** : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
@@ -3223,10 +3089,9 @@ Le CNM a par ailleurs bénéficié :
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RESULTAT
-
-<!-- tableau id=p098-t400 pages=98 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p098-t400 pages=98 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2024 | Compte financier 2024 * | Produits | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3243,16 +3108,15 @@ COMPTE DE RESULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 60 854 | 23 898 |
 | Total : équilibre du CR | 145 319 | 132 527 | Total : équilibre du CR | 145 319 | 132 527 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p099-t141 pages=99 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p099-t141 pages=99 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2024 | Compte financier 2024 * | Ressources | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3263,15 +3127,14 @@ COMPTE DE RESULTAT
 | Remboursement des dettes financières |  |  | Augmentation des dettes financières |  |  |
 | Total des emplois Augmentation du fonds de roulement | 47 046 | 11 633 | Total des ressources Diminution du fonds de roulement | 47 046 | 11 633 |
 
-* Étape du processus de validation du compte financier non indiquée Le budget initial (BI) 2024 du CNM prévoyait un déficit de 60,9 M€, traduisant le financement d’interventions sur l’année 2023 par prélèvement sur le fonds de roulement, auquel sont versés les reliquats de l’année 2023. Il atteint in fine un résultat comptable 2024 de -23,9 M€, en amélioration de +37 M€.
+- **Note** : * Étape du processus de validation du compte financier non indiquée Le budget initial (BI) 2024 du CNM prévoyait un déficit de 60,9 M€, traduisant le financement d’interventions sur l’année 2023 par prélèvement sur le fonds de roulement, auquel sont versés les reliquats de l’année 2023. Il atteint in fine un résultat comptable 2024 de -23,9 M€, en amélioration de +37 M€.
 <!-- /tableau -->
 
 Ce résultat reflète une nouvelle fois des reports exceptionnels de l’exercice 2024 sur l’exercice 2025, correspondant pour partie à des interventions 2024 qui n’ont pas pu être traitées sur l’exercice. Par ailleurs, 2024 a été la dernière année de mobilisation des reliquats de crédits exceptionnels.
 
-##### TRESORERIE
-
-<!-- tableau id=p099-t461 pages=99 unite="(en milliers d'euros)" -->
-TRESORERIE
+<!-- tableau id=p099-t461 pages=99 -->
+- **Titre** : TRESORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2023 | Budget initial 2024 | Compte financier 2024 |
 | --- | --- | --- |
@@ -3280,10 +3143,9 @@ TRESORERIE
 
 Le niveau final de trésorerie au 31 décembre 2024 reste élevé bien qu’en baisse par rapport à 2023 (-11,5 M€). Cet écart s’explique par le financement d’interventions sur l’année n par prélèvement sur le fonds de roulement, auquel sont versés les reliquats de l’année 2023.
 
-##### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p099-t619 pages=99 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p099-t619 pages=99 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2024 › AE | Budget initial 2024 › CP | Compte financier 2024 * › AE | Compte financier 2024 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3294,13 +3156,15 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses AE (A) CP (B) | 146 919 | 146 919 | 119 424 | 117 325 |
 | dont contributions employeur au CAS pensions | 170 | 170 | 225 | 225 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
-<!-- tableau id=p100-t130 pages=100 unite="(en milliers d'euros)" -->
+<!-- tableau id=p100-t130 pages=100 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial › 2024 | Compte financier › 2024 * |
 | --- | --- | --- |
 | Recettes globalisées | 80 053 | 103 179 |
@@ -3319,13 +3183,12 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 64 454 | 11 115 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p100-t424 pages=100 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p100-t424 pages=100 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3346,13 +3209,12 @@ DEPENSES PAR DESTINATION
 | Total | Budget initial | 9 900 | 8 750 | 8 750 | 126 669 | 126 669 | 1 600 | 1 600 | 146 919 | 146 919 |
 | + | Compte financier * | 9 801 | 7 059 | 6 792 | 101 287 | 99 630 | 1 276 | 1 101 | 119 424 | 117 325 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p100-t726 pages=100-101 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p100-t726 pages=100-101 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
@@ -3366,13 +3228,15 @@ DEPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 82 954 | 20 980 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 101 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
-<!-- tableau id=p101-t265 pages=101 unite="(en milliers d'euros)" -->
+<!-- tableau id=p101-t265 pages=101 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -3385,7 +3249,7 @@ DEPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 70 105 | 11 488 |
 | Total des financements | 82 954 | 20 980 |
 
-* Étape du processus de validation du compte financier non indiquée Le budget exécuté 2024 détaillé ci-dessus se compose de 106,2 M€ de recettes et 119,4 M€ de dépenses (AE), soit un différentiel de +23,8 M€ en recettes et de -27,5 M€ en dépenses (AE) par rapport au budget initial 2024 :
+- **Note** : * Étape du processus de validation du compte financier non indiquée Le budget exécuté 2024 détaillé ci-dessus se compose de 106,2 M€ de recettes et 119,4 M€ de dépenses (AE), soit un différentiel de +23,8 M€ en recettes et de -27,5 M€ en dépenses (AE) par rapport au budget initial 2024 :
 <!-- /tableau -->
 
 - L’écart observé sur les recettes s’explique principalement par une hausse de +23,7 M€ de la taxe billetterie recouvrée par l’établissement. Cette dynamique s’explique par un effet volume, lié à une reprise d’activité post-Covid (augmentation massive du nombre de représentations payantes), par un effet prix (hausse générale des tarifs des billets de concerts lié à l’inflation sur les coûts de production) et par un effet performance, lié à une meilleure maîtrise des procédures de recouvrement et une meilleure connaissance des redevables, permettant au CNM d’optimiser la perception de la taxe.
@@ -3395,10 +3259,8 @@ DEPENSES PAR DESTINATION
 <!-- p. 102 -->
 <!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p102-t136 pages=102 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2023 (1) | Prévision 2024 (2) | Réalisation 2024 |
 | --- | --- | --- | --- |
@@ -3443,10 +3305,9 @@ En matière immobilière, le schéma pluriannuel de stratégie immobilière (SPS
 
 - l’amélioration de l’expérience utilisateur, via la révision du site internet du CNL et la simplification du logiciel de gestions des demandes d’aides.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p103-t452 pages=103 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p103-t452 pages=103 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3459,9 +3320,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 | › Dotations en fonds propres | 78 | 78 |  |  |  |  |
 | › Subventions d'investissement |  |  | 82 | 82 | 78 | 78 |
 | Total | 27 801 | 27 801 | 28 893 | 28 893 | 28 672 | 28 672 |
-<!-- /tableau -->
 
-Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
+- **Note** : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
+<!-- /tableau -->
 
 Les recettes du CNL proviennent en majorité de la subvention pour charges de service public (SCSP) dont le montant inscrit en LFI 2024 s’est élevé à 28,8 M€ (27,48 M€ net de gel) ainsi que d’une subvention pour charges d’investissement (SCI) de 82 k€ (77,66 k€ net de gel). En LFI 2024, le CNL a bénéficié d’un rehaussement de sa subvention de 0,44 M€ par rapport à la LFI 2023 afin de compenser les effets de l’inflation en particulier les tensions sur les prix de l’énergie et les revalorisations salariales intervenues au 1er juillet 2022.
 
@@ -3478,10 +3339,9 @@ Enfin, le CNL a bénéficié d’un versement de 14 k€ du programme 224 du min
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RESULTAT
-
-<!-- tableau id=p104-t308 pages=104 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p104-t308 pages=104 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2024 | Compte financier 2024 * | Produits | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3498,13 +3358,12 @@ COMPTE DE RESULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 1 773 | 35 |
 | Total : équilibre du CR | 31 241 | 29 729 | Total : équilibre du CR | 31 241 | 29 729 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p104-t593 pages=104 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p104-t593 pages=104 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2024 | Compte financier 2024 * | Ressources | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3516,7 +3375,7 @@ COMPTE DE RESULTAT
 | Total des emplois Augmentation du fonds de roulement | 4 495 | 2 605 | Total des ressources | 1 678 | 1 787 |
 |  |  |  | Diminution du fonds de roulement | 2 817 | 818 |
 
-* Étape du processus de validation du compte financier non indiquée Le résultat de l’exercice apparaît en amélioration par rapport au BI 2024 (-35 k€ contre – 1,77 M€ au BI 2024). L’établissement dégage de la CAF (112 k€) contre une insuffisance d’autofinancement au BI 2024 (-1,53 M€).
+- **Note** : * Étape du processus de validation du compte financier non indiquée Le résultat de l’exercice apparaît en amélioration par rapport au BI 2024 (-35 k€ contre – 1,77 M€ au BI 2024). L’établissement dégage de la CAF (112 k€) contre une insuffisance d’autofinancement au BI 2024 (-1,53 M€).
 <!-- /tableau -->
 
 <!-- p. 105 -->
@@ -3536,10 +3395,9 @@ Les dépenses d’intervention s’élèvent à 21,25 M€ en AE et 20,4 M€ en
 
 La relative stabilité des recettes constatées en CF 2024 par rapport aux prévisions du BI 2024 (-0,2 M€) couplée aux sous-consommations des enveloppes de dépenses évoquées supra conduisent l’établissement à constater un déficit budgétaire en diminution par rapport aux prévisions initiales inscrites au BI 2024 (-1,99 M€ contre – 0,85 M€ au CF 2024).
 
-##### TRESORERIE
-
-<!-- tableau id=p105-t579 pages=105 unite="(en milliers d'euros)" -->
-TRESORERIE
+<!-- tableau id=p105-t579 pages=105 -->
+- **Titre** : TRESORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2023 | Budget initial 2024 | Compte financier 2024 |
 | --- | --- | --- |
@@ -3549,10 +3407,9 @@ TRESORERIE
 <!-- p. 106 -->
 <!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
-##### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p106-t154 pages=106 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p106-t154 pages=106 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2024 › AE | Budget initial 2024 › CP | Compte financier 2024 * › AE | Compte financier 2024 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3563,10 +3420,12 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses AE (A) CP (B) | 32 335 | 31 479 | 31 570 | 30 566 |
 | dont contributions employeur au CAS pensions | 300 | 300 | 397 | 397 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p106-t315 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t315 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial › 2024 | Compte financier › 2024 * |
 | --- | --- | --- |
 | Recettes globalisées | 29 115 | 29 185 |
@@ -3585,13 +3444,12 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 1 990 | 849 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p106-t610 pages=106 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p106-t610 pages=106 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3606,16 +3464,15 @@ DEPENSES PAR DESTINATION
 | Total | Budget initial | 5 285 | 4 099 | 3 932 | 22 221 | 21 501 | 730 | 762 | 32 335 | 31 479 |
 | + | Compte financier * | 5 219 | 4 243 | 4 520 | 21 250 | 20 403 | 858 | 424 | 31 570 | 30 566 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 107 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p107-t151 pages=107 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p107-t151 pages=107 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
@@ -3629,10 +3486,12 @@ DEPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 4 209 | 2 975 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p107-t344 pages=107 unite="(en milliers d'euros)" -->
+<!-- tableau id=p107-t344 pages=107 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -3645,7 +3504,7 @@ DEPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 2 590 | 1 376 |
 | Total des financements | 4 209 | 2 975 |
 
-* Étape du processus de validation du compte financier non indiquée Par rapport au BI 2024, la SCSP évolue légèrement à la baisse du fait de deux mouvements contraires :
+- **Note** : * Étape du processus de validation du compte financier non indiquée Par rapport au BI 2024, la SCSP évolue légèrement à la baisse du fait de deux mouvements contraires :
 <!-- /tableau -->
 
 - une diminution de 91 k€ pour absorber l’augmentation du taux de réserve de précaution (+0,5 % - -91 k€) ;
@@ -3657,10 +3516,8 @@ Le prélèvement de trésorerie apparaît en diminution par rapport aux prévisi
 <!-- p. 108 -->
 <!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p108-t136 pages=108 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2023 (1) | Prévision 2024 (2) | Réalisation 2024 |
 | --- | --- | --- | --- |
@@ -3711,10 +3568,9 @@ Dans les suites des recommandations du rapport de la Cour des comptes sur la ges
 
 - la réforme des modalités d’affectation du résultat et de tenue des comptes, dans le sens d’un renforcement du pilotage financier du Centre avec la mise en place de nouveaux indicateurs.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p109-t590 pages=109 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p109-t590 pages=109 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3729,9 +3585,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 | P349 – Transformation publique |  |  |  |  | 4 | 4 |
 | › Subventions d'investissement |  |  |  |  | 4 | 4 |
 | Total | 988 | 988 |  |  | 469 | 474 |
-<!-- /tableau -->
 
-Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
+- **Note** : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet.
+<!-- /tableau -->
 
 <!-- p. 110 -->
 <!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
@@ -3742,10 +3598,9 @@ L’écart entre la LFI 2024 et l’exécution 2024 sur le programme 224 – Sou
 
 Avertissement La situation du compte financier au regard de son vote n'est pas renseignée. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RESULTAT
-
-<!-- tableau id=p110-t307 pages=110 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p110-t307 pages=110 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2024 | Compte financier 2024 * | Produits | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3762,13 +3617,12 @@ COMPTE DE RESULTAT
 | Résultat : bénéfice |  | 40 584 | Résultat : perte | 15 415 |  |
 | Total : équilibre du CR | 820 754 | 901 979 | Total : équilibre du CR | 820 754 | 901 979 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p110-t592 pages=110 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p110-t592 pages=110 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2024 | Compte financier 2024 * | Ressources | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3780,26 +3634,24 @@ COMPTE DE RESULTAT
 | Total des emplois | 88 328 | 94 903 | Total des ressources | 60 580 | 142 342 |
 | Augmentation du fonds de roulement |  | 47 439 | Diminution du fonds de roulement | 27 749 |  |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 111 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
-##### TRESORERIE
-
-<!-- tableau id=p111-t151 pages=111 unite="(en milliers d'euros)" -->
-TRESORERIE
+<!-- tableau id=p111-t151 pages=111 -->
+- **Titre** : TRESORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2023 | Budget initial 2024 | Compte financier 2024 |
 | --- | --- | --- |
 | 827 066 | 636 961 | 879 894 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p111-t271 pages=111 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p111-t271 pages=111 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2024 › AE | Budget initial 2024 › CP | Compte financier 2024 * › AE | Compte financier 2024 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3810,10 +3662,12 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses AE (A) CP (B) | 782 846 | 808 501 | 828 883 | 813 055 |
 | dont contributions employeur au CAS pensions | 1 574 | 1 574 | 1 360 | 1 360 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p111-t432 pages=111 unite="(en milliers d'euros)" -->
+<!-- tableau id=p111-t432 pages=111 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial › 2024 | Compte financier › 2024 * |
 | --- | --- | --- |
 | Recettes globalisées | 779 889 | 864 777 |
@@ -3832,16 +3686,15 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 54 424 |
 | Solde budgétaire (déficit) (D2 = B – C) | 26 067 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p112-t141 pages=112 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p112-t141 pages=112 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3862,13 +3715,12 @@ DEPENSES PAR DESTINATION
 | Total | Budget initial | 37 908 | 24 863 | 27 488 | 636 099 | 656 167 | 83 977 | 86 938 | 782 846 | 808 501 |
 | + | Compte financier * | 36 655 | 28 608 | 28 852 | 674 361 | 654 124 | 89 259 | 93 425 | 828 883 | 813 055 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p112-t434 pages=112 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p112-t434 pages=112 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
@@ -3882,10 +3734,12 @@ DEPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 53 108 |
 | Total des besoins | 27 547 | 74 319 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-<!-- tableau id=p112-t626 pages=112 unite="(en milliers d'euros)" -->
+<!-- tableau id=p112-t626 pages=112 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2024 | Compte financier 2024 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 54 424 |
@@ -3898,16 +3752,14 @@ DEPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 26 169 | 0 |
 | Total des financements | 27 547 | 74 319 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
 <!-- p. 113 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p113-t177 pages=113 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2023 (1) | Prévision 2024 (2) | Réalisation 2024 |
 | --- | --- | --- | --- |
@@ -3956,40 +3808,36 @@ Le 5 juillet 2024, les administrateurs du Conseil d’Administration ont élu un
 
 L’élaboration d’un PPI en lien avec ses tutelles est l’une des priorités de la Cinémathèque pour 2025, notamment sur les problématiques de stockage des collections, d’entretien du bâtiment de Bercy ainsi que sur le renouvellement de l’équipement. Deux audits, l’un bâtimentaire et l’autre informatique, ont été effectués en 2024 afin d’établir le besoin global.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p114-t621 pages=114 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p114-t621 pages=114 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P361 – Transmission des savoirs et démocratisation de la culture | 12 | 12 |  |  | 12 | 12 |
 | › Transferts | 12 | 12 |  |  | 12 | 12 |
 | Total | 12 | 12 |  |  | 12 | 12 |
-<!-- /tableau -->
 
-Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet. L’écart entre la LFI 2024 et l’exécution 2024 sur le programme 361 – Transmission des savoirs et démocratisation de la culture (+11 865 €) correspond à ce soutien apporté par la DRAC Île-de-France depuis plusieurs années aux options cinéma des lycées de l’académie de Paris.
+- **Note** : Les subventions d'investissement sont introduites par la LOLF au PAP 2024. Leur réalisation 2023 est sans objet. L’écart entre la LFI 2024 et l’exécution 2024 sur le programme 361 – Transmission des savoirs et démocratisation de la culture (+11 865 €) correspond à ce soutien apporté par la DRAC Île-de-France depuis plusieurs années aux options cinéma des lycées de l’académie de Paris.
+<!-- /tableau -->
 
 <!-- p. 115 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p115-t202 pages=115 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p115-t202 pages=115 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
 | + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
 
-* Étape du processus de validation du compte financier non indiquée
+- **Note** : * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p115-t351 pages=115 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2023 (1) | Prévision 2024 (2) | Réalisation 2024 |
 | --- | --- | --- | --- |

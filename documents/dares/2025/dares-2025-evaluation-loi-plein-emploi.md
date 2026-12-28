@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Le secrétariat du Comité scientifique a été assuré par la -->
 
 ###### DÉCEMBRE 2025
 
@@ -39,7 +38,6 @@ errata: []
 ## Clara Ponton Dares
 
 <!-- p. 3 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 3 -->
 
 ## Synthèse du comité scientifique d’évaluation
 
@@ -60,7 +58,6 @@ errata: []
 #### dans d'autres pays, permet d’éclairer différents aspects de la LPE et d’en anticiper certains effets attendus. L’accompagnement rénové des publics désormais inscrits automatiquement à France Travail est ainsi susceptible d’améliorer leurs chances de retour à l’emploi grâce au soutien accru dans la structuration des démarches, à l’appui dans l’orientation de la recherche d’emploi, à la remobilisation des demandeurs d’emploi, et à l’effet incitatif de la formalisation du contrat d’engagement réciproque. Cependant, la hausse du retour à l’emploi des bénéficiaires de l’accompagnement intensif ne peut pas être isolée du fonctionnement d’ensemble du marché du travail, et elle pourrait advenir au détriment des demandeurs d’emploi qui ne bénéficient pas de cet accompagnement renforcé. Le ciblage adéquat de ces mesures est donc un enjeu majeur de leur efficacité.
 
 <!-- p. 4 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 4 -->
 
 #### Par ailleurs, le contrôle de la recherche d’emploi rénové et le nouveau régime de sanctions
 
@@ -91,7 +88,6 @@ errata: []
 #### algorithmiques pour l’intermédiation et le ciblage de l’aide à la recherche d’emploi, afin de comprendre comment ces nouveaux outils facilitent ou non les sorties du chômage ;
 
 <!-- p. 5 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 5 -->
 
 #### d) sur l’efficacité des nouvelles modalités du système de contrôle et de sanctions et leurs
 
@@ -132,7 +128,6 @@ errata: []
 #### Helene Turon, professeure d'économie à l’Université de Bristol.
 
 <!-- p. 6 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 6 -->
 
 # Table des matières
 
@@ -158,7 +153,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 7 -->
 
 <!-- sommaire -->
   - 4. Hétérogénéité des pratiques d’accompagnement entre les territoires — p. 73
@@ -176,7 +170,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 8 -->
 
 # Préambule
 
@@ -211,7 +204,6 @@ errata: []
 #### Le comité scientifique est assisté dans ses missions par la Direction de l’animation de la recherche, des études et des statistiques (Dares) et s’appuie sur l’expertise des administrations et service compétents (Dares, France Travail, DGEFP, Unédic, CNAF, Drees, DGCS, DG Trésor).
 
 <!-- p. 9 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 9 -->
 
 #### Dans ce contexte, la Dares et le comité scientifique ont lancé en mars 2024 un appel à idées afin d’identifier des travaux d’évaluation portant sur les différents aspects de la loi pour le plein emploi. Les équipes de recherche intéressées ont été mises en relation avec des équipes opérationnelles du réseau pour l’emploi et les membres du comité scientifique, afin d’affiner les projets de recherche et d’en éprouver la faisabilité opérationnelle et budgétaire. Cet appel à idées a abouti au lancement, en juin 2024, d’un appel à projets de recherche (APR)
 
@@ -230,7 +222,6 @@ errata: []
 #### France Travail. Des premiers éléments descriptifs issus de ces travaux permettent de documenter l’hétérogénéité des territoires associés à cette expérimentation, la diversité des pratiques d’accompagnement déployées ainsi que les spécificités des populations concernées par cette expérimentation (voir chapitre 6) et d’illustrer les difficultés à anticiper pour mettre en place une méthodologie d’évaluation causale robuste (voir chapitre 7).
 
 <!-- p. 10 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 10 -->
 
 # Chapitre 1 : Présentation de la loi pour le plein emploi
 
@@ -261,7 +252,6 @@ errata: []
 2 En juin 2022, parmi les 2 millions de bénéficiaires du RSA, 42 % sont inscrits à France Travail (Bénéficiaires du RSA et inscription à France Travail : profil et situation, Dares Focus n°54, 2024).
 
 <!-- p. 11 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 11 -->
 
 #### d’emploi. Ces comités se déclinent en comités régionaux pour l’emploi, comités départementaux pour l’emploi et comités locaux pour l’emploi.
 
@@ -290,14 +280,12 @@ errata: []
 #### Depuis le 1er janvier 2025, les personnes inscrites automatiquement à France Travail bénéficient d’une orientation vers un référent et d’un diagnostic global de leur situation et de leurs besoins (Figure 1.1). Trois nouveaux parcours d’accompagnement sont créés : (i) le parcours professionnel s’adressant aux personnes les plus proches de l’emploi, (ii) le parcours socio-professionnel pour les personnes rencontrant quelques difficultés périphériques freinant l’accès à l’emploi et, finalement, (iii) le parcours social pour les personnes les plus éloignées de l’emploi. Le choix du parcours dépend de la situation au regard de l’emploi, du niveau de qualification, des aspirations, et des difficultés en matière de santé, de logement, de mobilité, de garde d’enfant et tenant à la situation de proche aidant. L’étude des critères par l’organisme d’inscription permet de définir l’organisme référent, qui déclenche la mise en œuvre du parcours le mieux adapté. Par ailleurs, l’orientation automatique des demandeurs d’emploi vers leur organisme référent a été mise en place le 4 juillet 20253. Au moment de leur inscription, les demandeurs d’emploi doivent remplir un questionnaire en ligne qui permettra leur orientation automatique vers l’organisme référent susceptible de les accompagner au mieux, en amont de la signature du contrat d’engagement et de leur orientation en parcours.
 
 <!-- p. 12 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 12 -->
 
 #### A l’issue de cette première phase, un contrat d’engagement est signé entre le demandeur d’emploi et son organisme référent, prévoyant un « plan d’action précisant les objectifs d’insertion sociale et professionnelle et, en fonction de la situation du demandeur d'emploi, le niveau d'intensité de l'accompagnement requis auquel correspond une durée hebdomadaire d'activité du demandeur d'emploi d'au moins quinze heures. Il comporte notamment des actions de formation, d'accompagnement et d'appui ». Ce contrat remplace le projet personnalisé d’accès à l’emploi (PPAE) pour Pôle emploi, le contrat d'engagement jeune (CEJ) ou le parcours contractualisé vers l'emploi (PACEA) pour certains jeunes, et le contrat d’engagement réciproque (CER) pour certains allocataires du RSA. Les heures d’accompagnement peuvent concerner une mise en situation professionnelle, une formation ou encore des actions permettant aux personnes en emploi de développer leur activité. Par ailleurs, cette durée minimale de quinze heures peut être abaissée ou écartée selon la situation du bénéficiaire. Les personnes rencontrant des difficultés particulières, notamment en raison de leur état de santé, de leur handicap ou de leur situation de parent isolé sans solution de garde (pour un enfant de moins de 12 ans) sont exemptées de l’obligation d’activité.
 
 3  « Le déploiement de l’orientation automatisée sera mis en place le 4 juillet au niveau national », dépêche AEF info n°733877 parue le 26/06/2025.
 
 <!-- p. 13 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 13 -->
 
 #### Figure 1.1 : Etapes de prise en charge des bénéficiaires du RSA dans l’accompagnement rénové
 
@@ -322,7 +310,6 @@ errata: []
 4 Les demandeurs d’emploi en parcours social sont exemptés de la définition de l’offre raisonnable d’emploi.
 
 <!-- p. 14 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 14 -->
 
 #### conforme aux obligations avant la fin de sa période de suspension. Un résumé plus détaillé du décret5 est disponible en Annexe A1.
 
@@ -369,7 +356,6 @@ errata: []
 ###### 15 RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI
 
 <!-- p. 16 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 16 -->
 
 #### individuel (Card et al., 2017 ; Vooren et al., 2019 ; Maibom et al., 2017)8. La majorité des études mettent en évidence de faibles effets sur l’emploi à court terme (dans les six premiers mois suivant la fin de l’accompagnement), et des effets plus forts à moyen et long terme (jusqu’à deux ans après la fin du programme). Ces effets positifs sur l’emploi sont généralement attribués à un soutien accru dans la structuration des démarches (Wheeler et al., 2022), à l’orientation de la recherche d’emploi (Belot et al., 2019), à la remobilisation des personnes
 
@@ -396,7 +382,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 8 Voir en annexe A2 pour un tableau comparatif des effets sur l’emploi estimés dans la littérature.
 
 <!-- p. 17 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 17 -->
 
 #### exemple l’effet d’une heure d’entretien supplémentaire avec un conseiller) est le plus élevé, afin d’en maximiser l’impact. En termes d’évaluation, le ciblage requiert une plus grande vigilance dans l’analyse des effets de la politique d’accompagnement mise en œuvre : plus les publics ciblés sont en difficulté, plus le risque est grand que leur trajectoire en emploi apparaisse moins favorable en termes descriptifs par rapport à celle des publics qui ne le sont pas, alors même que l’accompagnement peut avoir significativement amélioré leur trajectoire de recherche d’emploi en termes causaux (Fougère, Kamionka, Prieto, 2010).
 
@@ -415,7 +400,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 #### En pratique, les modalités d’accompagnement peuvent varier en fonction des publics et des difficultés qui leur sont propres. Nous en présentons ici deux exemples.
 
 <!-- p. 18 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 18 -->
 
 #### Les personnes handicapées ont en 2022 un taux d’emploi deux fois plus faible et un taux de chômage plus élevé que la population générale (Collet, 2023). Elles cumulent de nombreuses difficultés dans leur recherche d’emploi : discriminations, âge plus avancé, niveau de qualification plus faible, état de santé dégradé (Revillard et al., 2023 ; L’Horty et al., 2021 ;
 
@@ -430,7 +414,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 #### Un sujet connexe est celui du formalisme du contrat d’engagement. La réforme met en place un contrat d’engagement unique commun à tous les organismes du réseau pour l’emploi. Les droits et devoirs du demandeur d’emploi y sont indiqués et celui-ci s’engage formellement en signant ce document. Or, plusieurs études montrent l’efficacité de l’engagement lorsqu’il est matérialisé par un contrat écrit et signé. Les effets d’un engagement écrit peuvent perdurer plusieurs semaines voire plusieurs mois après sa mise en œuvre (Jacquemet et al., 2016). En particulier, la signature d’un contrat d’engagement par le demandeur d’emploi et son agence peut avoir des effets positifs sur le retour à l’emploi, notamment pour les personnes les plus éloignées de l’emploi (van den Berg et al., 2024).
 
 <!-- p. 19 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 19 -->
 
 ## 2. Le suivi et le contrôle des demandeurs d’emploi
 
@@ -453,7 +436,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 9  Cet effet menace est aussi documenté pour l’obligation d’entrer dans un programme d’accompagnement (Black et al., 2003), le retour à l’emploi augmentant avec la notification de l’entrée obligatoire dans un programme.
 
 <!-- p. 20 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 20 -->
 
 #### d’être soumis à une intensification du régime de sanction, où la probabilité d’être sanctionné est plus forte, peut réduire la durée du chômage (Arni et al., 2015). Par ailleurs, le salaire de réserve pourrait quant à lui avoir tendance à diminuer si les politiques de contrôle sont appliquées de manière plus intensive par les conseillers (Arni et al. 2022).
 
@@ -470,7 +452,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 #### Les politiques de sanctions et de contrôle de la recherche d’emploi pourraient affecter la santé par les mêmes canaux que ceux exposés ci-dessus, via un stress accru ou un renoncement aux soins à la suite d’une sanction financière. Empiriquement, peu d’études à ce jour évaluent précisément l’effet du contrôle ou des sanctions sur la santé physique et mentale des demandeurs d’emploi. En Suède, Caliendo et al. (2023) étudient les effets des sanctions et des programmes de formation sur la prescription de médicaments et sur les arrêts maladie des demandeurs d’emploi. Si les formations améliorent la santé mentale et cardio-vasculaire et permettent de réduire les congés maladie, vraisemblablement en favorisant l’adoption d’une routine plus rigoureuse, les sanctions quant à elles entraînent plutôt une détérioration de la santé mentale à court terme. Ces résultats montrent qu’il est important de considérer l’ensemble des conséquences possibles dans le choix des politiques publiques.
 
 <!-- p. 21 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 21 -->
 
 ## 3. Les outils d’accompagnement des entreprises et de mise en relation avec les demandeurs d’emploi
 
@@ -497,7 +478,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 ###### 10 « La validation des acquis de l’expérience en 2015 dans les ministères certificateurs », Dares Résultats n°038, 2017.
 
 <!-- p. 22 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 22 -->
 
 #### d’appariement plus performants entre demandeurs d’emploi et offres d’emploi. Les expérimentations menées en ligne (Horton, 2017 ; Behaghel et al., 2025 ; Fradkin et al., 2025 ;
 
@@ -520,7 +500,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 11 C’est notamment le cas à destination des recruteurs à travers l’offre de service en ligne France Travail Pro.
 
 <!-- p. 23 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 23 -->
 
 #### contrat d’engagement réciproque. La littérature a d’ailleurs montré que les jeunes peu qualifiés et les bénéficiaires de minima sociaux peuvent dans certains contextes tirer davantage de bénéfices d’un suivi intensif et individualisé. Enfin, l’amélioration de la qualité du suivi peut aussi augmenter le salaire de réserve du demandeur d’emploi, nuançant alors l'impact sur la réduction du temps passé au chômage.
 
@@ -539,7 +518,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 #### al. (2023) et des effets observés du chômage en général, le sentiment de contrôle et la peur d’une sanction comportent des risques chez certains demandeurs d’emploi en termes de santé mentale, notamment en générant de l’anxiété, de l’isolement social ou une baisse de l’estime de soi, ainsi que des risques en termes de santé physique.
 
 <!-- p. 24 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 24 -->
 
 #### Les dispositions à destination des demandeurs d’emploi handicapés et des parents de jeunes enfants
 
@@ -572,7 +550,6 @@ Les expérimentations de grande ampleur montrent que la généralisation de
 ###### 25 RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI
 
 <!-- p. 26 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 26 -->
 
 -Accompagnement des entreprises et ciblage pour la prospection ou
 
@@ -609,7 +586,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 13 L’ensemble des cinq projets retenus sont financés à hauteur de 551 123,80€ TTC.
 
 <!-- p. 27 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 27 -->
 
 ## 2. Projets de recherche retenus
 
@@ -630,7 +606,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 14 L’équipe Bocconi est composée des chercheuses et chercheurs suivants : Thomas Le Barbanchon, Tito Boeri, Alexia Delfino, Erika Deserranno, Luca Parisotto.
 
 <!-- p. 28 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 28 -->
 
 #### Pour tester l’hypothèse 1, l’équipe propose de réaliser une enquête quantitative sur deux cohortes commençant leur suivi à France Travail respectivement avant et après la mise en place de la réforme France Travail. Ces données d’enquêtes seront appariées aux données administratives de France Travail. L’enquête vise à mesurer le niveau d’information des demandeurs d’emploi sur le système contrat d’engagement - contrôle - sanction, leur santé mentale, et leur confiance dans le système. L’enquête permettra aussi de donner de l’information supplémentaire aux demandeurs d’emploi sur le système de contrôle. Les chercheurs proposent de tirer au sort des sous-groupes parmi les enquêtés qui recevront cette information supplémentaire (survey experiments), afin d’identifier l’effet causal de l’information des règles de contrôle sur les comportements de recherche d’emploi, et sur leur santé mentale et sur leur confiance dans l’institution.
 
@@ -647,7 +622,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 15 L’équipe PSE est composée des chercheurs suivants : Marc Gurgand, Luc Behaghel, Yagan Hazard, Toru Kitagawa, Ashesh Rambachan, Thomas Zuber.
 
 <!-- p. 29 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 29 -->
 
 #### les équiper, de les former et d’exploiter les avantages respectifs de chacun. Ce projet se divise en deux parties.
 
@@ -660,7 +634,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 #### Le second projet s’appuie sur des données observationnelles et utilise des méthodes d’apprentissage supervisé pour évaluer la capacité de modèles reposant sur les données disponibles à l’inscription des demandeurs d’emploi à prédire le bénéfice potentiel d’un accompagnement renforcé. Il compare les décisions qui pourraient être prises sur cette base aux décisions d’orientation prises par les conseillers et qui sont observées. En comparant les prédictions aux réalisations de transition vers l’emploi des différents demandeurs d’emploi, on peut comparer la règle d’allocation algorithmique avec les décisions des conseillers, et évaluer la capacité de l’algorithme à améliorer ces décisions. Ce travail met en œuvre les méthodologies récentes qui ont été développées pour analyser les erreurs de prédiction de la médecine ou de la justice.
 
 <!-- p. 30 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 30 -->
 
 ### “L’impact du contrat d’engagement”, équipe PSE16
 
@@ -685,7 +658,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 16 L’équipe IPP est composée des chercheuses et chercheurs suivants : Audrey Rain, Thomas Breda, Gerard J. Van Den Berg, Arne Uhlendorff, Lucie Briand, Pietro Geuna
 
 <!-- p. 31 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 31 -->
 
 #### les efforts via des canaux informels. L’analyse portera également sur la participation aux services d’accompagnement proposés par France Travail et l’intensité de l’accompagnement.
 
@@ -714,7 +686,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 17 L’équipe INSEAD est composée des chercheuses et chercheurs suivants : Alexandra Roulet, Johanna Roth, Lorenzo Ravizzoni, Martina Zagaria.
 
 <!-- p. 32 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 32 -->
 
 #### Sur la base de cette prédiction, ce projet réalisera une expérimentation aléatoire : certains demandeurs d’emploi (au RSA ou identifiés comme à risque) se verront proposer un accompagnement intensif, tandis que d’autres bénéficieront d’un suivi standard. La comparaison entre groupes permettra de mesurer l’efficacité de l’accompagnement selon le moment où il est proposé et selon le profil des bénéficiaires.
 
@@ -737,7 +708,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 18 L’équipe Sorbonne Paris-Nord est composée des chercheuses et chercheurs suivants : Sophie Dessein, Lilian Lahieyte, Angel Louis-Baraud
 
 <!-- p. 33 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 33 -->
 
 #### La méthode utilisée pour mener à bien ces deux volets, internes et externes, est principalement ethnographique : sa plus-value heuristique ne réside pas dans la représentativité mais dans la reconstitution dense de structures sociales locales, difficiles à approcher à l’échelle nationale. Cependant, afin de contextualiser et de contrôler la spécificité de certains résultats, un travail statistique est poursuivi en parallèle, sur la base de données spécialement produites par les services de France Travail pour les besoins de l’enquête.
 
@@ -770,7 +740,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 ###### 34 RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI
 
 <!-- p. 35 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 35 -->
 
 #### à visée sociale. Seuls 47 % des bénéficiaires orientés vers un autre organisme que France Travail disposaient d’un contrat d’engagement réciproque.
 
@@ -785,7 +754,6 @@ sur un ensemble de pratiques communes concernant l’orientation,
 21 Bénéficiaires du RSA et inscription à France Travail : profil et situation, Dares Focus n°54, Dares, septembre 2024.
 
 <!-- p. 36 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 36 -->
 
 #### Figure 4.1 : Catégorie d’inscription et parcours d’accompagnement des bénéficiaires du RSA, par rapport à l’ensemble des inscrits à France Travail fin juin 2022
 
@@ -802,12 +770,9 @@ Source : Midas Vague 4 – Dares-France Travail-Cnaf.
 #### (30 % contre 28 %).
 
 <!-- p. 37 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 37 -->
-
-#### Tableau 4.1 : Profil des bénéficiaires du RSA selon qu’ils sont inscrits ou non à France Travail en juin 2022
 
 <!-- tableau id=p037-t112 pages=37 -->
-Tableau 4.1 : Profil des bénéficiaires du RSA selon qu’ils sont inscrits ou non à France Travail en juin 2022
+- **Titre** : Tableau 4.1 : Profil des bénéficiaires du RSA selon qu’ils sont inscrits ou non à France Travail en juin 2022
 
 |  | Inscrits à France Travail | Non-inscrits à France Travail | Ensemble |
 | --- | --- | --- | --- |
@@ -832,18 +797,14 @@ Tableau 4.1 : Profil des bénéficiaires du RSA selon qu’ils sont inscrits ou 
 | › …dont CDI | 3,3 | 5,3 | 4,5 |
 | › … dont autres contrats (stages, contrats d’engagement) | 0,4 | 0,1 | 0,2 |
 | › Effectifs | 888 500 | 1 205 500 | 2 094 000 |
+
+- **Note** : toutes les variables présentées dans ce tableau sont calculées au niveau du bénéficiaire.
+- **Lecture** : en juin 2022, 51 % des bénéficiaires du RSA inscrits à France Travail sont des femmes.
+- **Champ** : France – Bénéficiaires du RSA hors droits suspendus et hors mutualité sociale agricole (MSA)
+- **Source** : Midas Vague 4 – Dares-France Travail-Cnaf.
 <!-- /tableau -->
 
-Note : toutes les variables présentées dans ce tableau sont calculées au niveau du bénéficiaire.
-
-Lecture : en juin 2022, 51 % des bénéficiaires du RSA inscrits à France Travail sont des femmes.
-
-Champ : France – Bénéficiaires du RSA hors droits suspendus et hors mutualité sociale agricole (MSA)
-
-Source : Midas Vague 4 – Dares-France Travail-Cnaf.
-
 <!-- p. 38 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 38 -->
 
 ### Les bénéficiaires du RSA sont plus souvent en mauvais état de santé et en situation de précarité sanitaire que le reste de la population
 
@@ -878,16 +839,13 @@ Source : Midas Vague 4 – Dares-France Travail-Cnaf.
 23 Bénéficiaires du RSA et inscription à France Travail : parcours sur une année, Dares Focus n°58, Dares, octobre 2024.
 
 <!-- p. 39 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 39 -->
 
 #### fréquemment occupé un emploi salarié au cours de l’année écoulée, mais pendant plus longtemps en moyenne.
 
 #### Tableau 4.2 : Situation passée des bénéficiaires du RSA de juin 2022, selon leur inscription à
 
-#### France Travail ce mois-là
-
 <!-- tableau id=p039-t177 pages=39 -->
-France Travail ce mois-là
+- **Titre** : France Travail ce mois-là
 
 |  | Inscrits à France Travail en juin 2022 | Non-inscrits à France Travail en juin 2022 | Ensemble |
 | --- | --- | --- | --- |
@@ -901,16 +859,13 @@ France Travail ce mois-là
 | › Au moins un jour en emploi salarié entre le 1er juin 2021 et le 31 mai 2022 (en %) | 32 | 19 | 24 |
 | › Temps moyen passé en emploi salarié- (en mois) entre le 1er juin 2021 et le 31 mai 2022, pour les bénéficiaires ayant été en emploi salarié au moins une fois sur cette période | 4 | 5 | 4 |
 | › Effectifs | 888 500 | 1 205 500 | 2 094 000 |
+
+- **Lecture** : 32 % des bénéficiaires du RSA inscrits à France Travail en juin 2022 ont occupé au moins un jour un emploi salarié entre le 1er juin 2021 et le 31 mai 2022.
+- **Champ** : France. Bénéficiaires du RSA hors droits suspendus et hors Mutualité sociale agricole (MSA).
+- **Source** : Midas Vague 4 – Dares-France Travail-Cnaf.
 <!-- /tableau -->
 
-Lecture : 32 % des bénéficiaires du RSA inscrits à France Travail en juin 2022 ont occupé au moins un jour un emploi salarié entre le 1er juin 2021 et le 31 mai 2022.
-
-Champ : France. Bénéficiaires du RSA hors droits suspendus et hors Mutualité sociale agricole (MSA).
-
-Source : Midas Vague 4 – Dares-France Travail-Cnaf.
-
 <!-- p. 40 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 40 -->
 
 ### Les bénéficiaires du RSA inscrits à France Travail, les nouveaux bénéficiaires du RSA, les moins de 40 ans et les personnes seules retrouvent plus fréquemment un emploi salarié un an plus tard.
 
@@ -927,7 +882,6 @@ Source : Midas Vague 4 – Dares-France Travail-Cnaf.
 25 Bénéficiaires du RSA et inscription à France Travail : trajectoires sur un an, Dares Focus n°38, Dares, juillet 2025.
 
 <!-- p. 41 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 41 -->
 
 #### Figure 4.2 : Taux de retour en emploi salarié des bénéficiaires du RSA sans contrat en juin 2022
 
@@ -940,16 +894,13 @@ Source : Midas Vague 4 – Dares-France Travail-Cnaf.
 #### En résumé, avant la réforme, les bénéficiaires du RSA accompagnés par France Travail sont peu nombreux à être en parcours intensif. Les trajectoires des bénéficiaires sur un an sont marquées par une porosité entre les situations de perception du RSA, d’emploi salarié et d’inscription à France Travail. Dans l’ensemble, on observe une forte persistance au cours du temps dans la perception du RSA. De plus, les bénéficiaires du RSA non inscrits à France Travail forment une population hétérogène : une partie d’entre eux est très éloignée de l’emploi, tandis que l’autre partie, qui a travaillé au cours de l’année, a été en moyenne longtemps en emploi salarié, ce qui pourrait expliquer leur non-inscription à France Travail. Enfin, le retour à l’emploi salarié à horizon d’un an pour les bénéficiaires du RSA sans emploi salarié en juin 2022 varie selon les caractéristiques individuelles : il est plus élevé pour les inscrits à France Travail, les entrants au RSA, les moins de 40 ans et les personnes célibataires.
 
 <!-- p. 42 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 42 -->
 
 #### Tableau 4.3 : Retour en emploi salarié à un an des bénéficiaires du RSA sans contrat fin juin
 
 #### 2022, selon leur profil sociodémographique
 
-#### En %
-
 <!-- tableau id=p042-t136 pages=42 -->
-En %
+- **Titre** : En %
 
 |  | Inscrits à France Travail en juin 2022 | Non inscrits à France Travail en juin 2022 | Ensemble |
 | --- | --- | --- | --- |
@@ -970,13 +921,11 @@ En %
 | › Entrants au RSA au deuxième trimestre 2022 | 32 | 17 | 25 |
 | › Bénéficiaires déjà présents dans le dispositif au premier trimestre 2022 | 19 | 8 | 13 |
 | › Ensemble des bénéficiaires du RSA | 21 | 9 | 14 |
+
+- **Lecture** : 20 % des femmes bénéficiaires du RSA, inscrites à France Travail et sans contrat salarié fin juin 2022 sont en emploi salarié un an plus tard. Sont identifiées comme étant en emploi salarié à un mois donné les personnes présentant au cours de ce mois un contrat de travail d’au moins une heure.
+- **Champ** : France. Bénéficiaires du RSA hors droits suspendus et hors Mutualité sociale agricole (MSA).
+- **Source** : Midas Vague 4 – Dares-France Travail-Cnaf.
 <!-- /tableau -->
-
-Lecture : 20 % des femmes bénéficiaires du RSA, inscrites à France Travail et sans contrat salarié fin juin 2022 sont en emploi salarié un an plus tard. Sont identifiées comme étant en emploi salarié à un mois donné les personnes présentant au cours de ce mois un contrat de travail d’au moins une heure.
-
-Champ : France. Bénéficiaires du RSA hors droits suspendus et hors Mutualité sociale agricole (MSA).
-
-Source : Midas Vague 4 – Dares-France Travail-Cnaf.
 
 <!-- p. 43 -->
 
@@ -1005,7 +954,6 @@ Source : Midas Vague 4 – Dares-France Travail-Cnaf.
 ###### 43 RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI
 
 <!-- p. 44 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 44 -->
 
 #### L’accompagnement en parcours professionnel, destiné à des populations plus proches de l’emploi, est dans la plupart des cas géré par France Travail. L’accompagnement social, qui cible des populations confrontées à de lourds freins (logement, santé, garde d’enfants…) est pris en charge dans la plupart des cas par les conseils départementaux. L’accompagnement socio-professionnel, intermédiaire entre les parcours professionnel et social, peut être mis en place par France Travail ou par les départements.
 
@@ -1020,7 +968,6 @@ Source : Midas Vague 4 – Dares-France Travail-Cnaf.
 26 Dans le cadre de l’expérimentation de l’accompagnement rénové, une cible de 50 à 70 bénéficiaires par portefeuille a été donnée aux départements pilotes (rapport d’évaluation Amnyos-Pluricité, 2024). A titre comparatif, en 2023, le portefeuille moyen par conseiller s’élève à 400 pour des portefeuilles de demandeurs d’emploi « proches de l’emploi », et à 150 pour des portefeuilles de demandeurs d’emploi « éloignés de l’emploi » (Comparaison des services publics de l’emploi de différents pays européens, IGF-IGAS, 2023).
 
 <!-- p. 45 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 45 -->
 
 #### 000 bénéficiaires. En revanche, les Conseils départementaux n’étaient pas obligés de sélectionner des zones ayant une signification administrative. En fonction de la densité de population de leur territoire, une zone plus ou moins grande a été identifiée afin d’atteindre l’objectif de 2 000 bénéficiaires du RSA. Ainsi, certaines zones d’expérimentation sont aussi petites que des quartiers de ville, comme les 5ème et 7ème arrondissements de Marseille, tandis que d’autres occupent une large portion du département, voire la totalité dans le cas de la
 
@@ -1035,7 +982,6 @@ Source : Dares
 27 France Travail (2023), Tableau de bord du réseau pour l’emploi. L’entrée postérieure des Yvelines s’explique par le fait que le département a été sélectionné plus tard pour remplacer la Seine-Saint-Denis, qui avait décidé de se retirer de l’expérimentation.
 
 <!-- p. 46 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 46 -->
 
 #### Les territoires pilotes présentent une grande hétérogénéité, tant en termes de taille que d’intensité des changements mis en œuvre : chaque territoire a disposé d’une grande marge de manœuvre dans la manière d’implémenter les dispositions associées à l’expérimentation, notamment la forme et le contenu de l’accompagnement, afin de les adapter à leurs besoins spécifiques. Par exemple, certains territoires ont pu se concentrer principalement sur la mise en place de deux modalités de parcours, concernant le contenu des heures d’accompagnement, certains ont pu enrichir leur approche en s’appuyant sur différents types de professionnels (infirmiers, conseillers en insertion professionnelle, psychologues...)28. Dans le cadre de la généralisation, les pratiques d’accompagnement sont davantage formalisées.
 
@@ -1048,12 +994,9 @@ Source : Dares
 ###### 29 L’accompagnement rénové des allocataires du RSA - Présentation et foire aux questions sur travail-emploi.gouv.fr
 
 <!-- p. 47 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 47 -->
-
-#### Tableau 5.1 : Mois d’implémentation de l’expérimentation en fonction du territoire concerné
 
 <!-- tableau id=p047-t096 pages=47 -->
-Tableau 5.1 : Mois d’implémentation de l’expérimentation en fonction du territoire concerné
+- **Titre** : Tableau 5.1 : Mois d’implémentation de l’expérimentation en fonction du territoire concerné
 
 | Mois | Départements | Zones concernées |
 | --- | --- | --- |
@@ -1075,14 +1018,12 @@ Tableau 5.1 : Mois d’implémentation de l’expérimentation en fonction du te
 | ›› | Réunion | Trois-Bassins, 2 quartiers prioritaires de la ville de Saint Leu |
 | ›› | Loire-Atlantique | Saint-Nazaire Gare |
 | ›› Juillet 2023 | Yvelines | Saint-Quentin en Yvelines |
+
+- **Note** : Ce tableau présente le mois d’entrée de chaque zone dans l’expérimentation. Le mois d’entrée correspond au premier mois pour lequel au moins un bénéficiaire du RSA a été orienté vers un nouveau mode de suivi intensif.
+- **Source** : Tableau de bord de suivi des expérimentations de l’accompagnement rénové des bénéficiaires du RSA
 <!-- /tableau -->
 
-Notes : Ce tableau présente le mois d’entrée de chaque zone dans l’expérimentation. Le mois d’entrée correspond au premier mois pour lequel au moins un bénéficiaire du RSA a été orienté vers un nouveau mode de suivi intensif.
-
-Source : Tableau de bord de suivi des expérimentations de l’accompagnement rénové des bénéficiaires du RSA
-
 <!-- p. 48 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 48 -->
 
 #### Encadré 5.1 : Evaluation qualitative de l’expérimentation RSA (Amnyos-Pluricité)
 
@@ -1101,7 +1042,6 @@ Rouergue ; dans les Bouches du Rhône (13), les 5e et 7e arrondissement de Marse
 Nord (59), la ville de Tourcoing ; dans la Métropole de Lyon (69), le territoire de Givors-Grigny ; dans les Vosges (88), la ville d’Epinal ; à La Réunion (974), le territoire de Sain Leu / trois bassins.
 
 <!-- p. 49 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 49 -->
 
 ## 2. Effets attendus et risques de la réforme de l’accompagnement
 
@@ -1132,7 +1072,6 @@ Nord (59), la ville de Tourcoing ; dans la Métropole de Lyon (69), le territoir
 ###### 50 RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI
 
 <!-- p. 51 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 51 -->
 
 #### d’expérimentation, nous analysons les particularités des « entrants en expérimentation » qui ont été contactés pour participer à cette expérimentation et ont répondu favorablement, en nous attachant à comparer les premières cohortes d’entrants en expérimentation aux cohortes suivantes.
 
@@ -1151,12 +1090,9 @@ Nord (59), la ville de Tourcoing ; dans la Métropole de Lyon (69), le territoir
 32 Dans les départements ruraux de l’expérimentation (Aveyron, Eure, Creuse, Yonne), la population de bénéficiaires du RSA est sous-estimée car les données MiDAS ne couvrent pas les bénéficiaires relevant de la mutualité sociale agricole (MSA).
 
 <!-- p. 52 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 52 -->
-
-#### Tableau 6.1 : Caractéristiques démographiques des départements volontaires et retenus pour l’expérimentation, en février 2023
 
 <!-- tableau id=p052-t112 pages=52 -->
-Tableau 6.1 : Caractéristiques démographiques des départements volontaires et retenus pour l’expérimentation, en février 2023
+- **Titre** : Tableau 6.1 : Caractéristiques démographiques des départements volontaires et retenus pour l’expérimentation, en février 2023
 
 |  | Départements pilotes | Autres départements |
 | --- | --- | --- |
@@ -1164,18 +1100,14 @@ Tableau 6.1 : Caractéristiques démographiques des départements volontaires et
 | Part de bénéficiaires du RSA (%) | 7 | 5 |
 | Médiane de niveau de vie annuel (euros) | 21 800 | 22 800 |
 | Part de diplômés du BAC ou plus (%) | 48 | 50 |
+
+- **Note** : Ce tableau présente la moyenne des indicateurs démographiques de chaque département, pondérés par la population de bénéficiaires du RSA de chaque département. Les données démographiques (densité de population, médiane de niveau de vie, part de diplômés du Bac) sont issues du recensement de la population française de 2020 et agrégées au niveau départemental. La part de bénéficiaires du RSA est calculée à partir des bénéficiaires de décembre 2020 rapportés à la population totale issue du recensement 2020.
+- **Lecture** : Les départements participant à l’expérimentation comptent en moyenne 7 % de bénéficiaires du RSA.
+- **Source** : MiDAS Vague 6 – Dares-France Travail-Cnaf. Insee, Recensement de la population 2020.
 <!-- /tableau -->
 
-Note : Ce tableau présente la moyenne des indicateurs démographiques de chaque département, pondérés par la population de bénéficiaires du RSA de chaque département. Les données démographiques (densité de population, médiane de niveau de vie, part de diplômés du Bac) sont issues du recensement de la population française de 2020 et agrégées au niveau départemental. La part de bénéficiaires du RSA est calculée à partir des bénéficiaires de décembre 2020 rapportés à la population totale issue du recensement 2020.
-
-Lecture : Les départements participant à l’expérimentation comptent en moyenne 7 % de bénéficiaires du RSA.
-
-Source : MiDAS Vague 6 – Dares-France Travail-Cnaf. Insee, Recensement de la population 2020.
-
-#### Tableau 6.2 : Profil des bénéficiaires du RSA dans les départements volontaires et retenus pour l’expérimentation, en février 2023
-
 <!-- tableau id=p052-t374 pages=52 -->
-Tableau 6.2 : Profil des bénéficiaires du RSA dans les départements volontaires et retenus pour l’expérimentation, en février 2023
+- **Titre** : Tableau 6.2 : Profil des bénéficiaires du RSA dans les départements volontaires et retenus pour l’expérimentation, en février 2023
 
 |  | Départements pilotes | Autres départements |
 | --- | --- | --- |
@@ -1190,20 +1122,17 @@ Tableau 6.2 : Profil des bénéficiaires du RSA dans les départements volontair
 | Part d’inscrits à France Travail le mois précédent (%) | 46 | 41 |
 | Part en emploi salarié (%) | 11 | 12 |
 | Part de bénéficiaires de la prime d’activité (%) | 25 | 24 |
+
+- **Champ** : Bénéficiaires du RSA en février 2023, hors bénéficiaires résidant dans les zones de la seconde vague d’expérimentation, et hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
+- **Note** : Le nombre de mois passés au RSA depuis janvier 2017 inclut les mois non nécessairement consécutifs avec un versement de RSA non nul depuis janvier 2017. Un bénéficiaire du RSA est dit entrant au RSA à un trimestre donné s’il n’en était pas bénéficiaire sur aucun des mois du trimestre précédent, et devient bénéficiaire au trimestre donné.
+- **Lecture** : En février 2023, les bénéficiaires du RSA résidant dans les départements d’expérimentation ont en moyenne
 <!-- /tableau -->
-
-Champ : Bénéficiaires du RSA en février 2023, hors bénéficiaires résidant dans les zones de la seconde vague d’expérimentation, et hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
-
-Note : Le nombre de mois passés au RSA depuis janvier 2017 inclut les mois non nécessairement consécutifs avec un versement de RSA non nul depuis janvier 2017. Un bénéficiaire du RSA est dit entrant au RSA à un trimestre donné s’il n’en était pas bénéficiaire sur aucun des mois du trimestre précédent, et devient bénéficiaire au trimestre donné.
-
-Lecture : En février 2023, les bénéficiaires du RSA résidant dans les départements d’expérimentation ont en moyenne
 
 41 ans.
 
 Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 <!-- p. 53 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 53 -->
 
 #### Ainsi, les 18 départements volontaires et retenus pour expérimenter la réforme sont en moyenne plus pauvres et comptent une plus grande proportion de bénéficiaires du RSA que les autres départements. Les bénéficiaires des départements pilotes ont une ancienneté dans le RSA légèrement plus élevée et ne sont pas plus proches du marché du travail que dans les autres départements. En revanche, une part plus élevée que la moyenne est déjà inscrite à
 
@@ -1228,12 +1157,9 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 #### France Travail, un peu plus proches de l’emploi et ayant une moindre ancienneté au RSA.
 
 <!-- p. 54 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 54 -->
-
-#### Tableau 6.3 : Caractéristiques démographiques des zones d’expérimentation en février 2023
 
 <!-- tableau id=p054-t096 pages=54 -->
-Tableau 6.3 : Caractéristiques démographiques des zones d’expérimentation en février 2023
+- **Titre** : Tableau 6.3 : Caractéristiques démographiques des zones d’expérimentation en février 2023
 
 |  | Départements d’expérimentation › Zones d’expérimentation | Départements d’expérimentation › Extérieur des zones d’expérimentation |
 | --- | --- | --- |
@@ -1241,25 +1167,19 @@ Tableau 6.3 : Caractéristiques démographiques des zones d’expérimentation e
 | Part de bénéficiaires du RSA (%) | 5 | 5 |
 | Médiane de niveau de vie annuel (euros) | 22 300 | 21 900 |
 | Part de diplômés du BAC ou plus (%) | 47 | 47 |
+
+- **Champ** : Bénéficiaires du RSA résidant dans un département d’expérimentation en février 2023, hors bénéficiaires résidant dans les zones de la seconde vague d’expérimentation, et hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
+- **Note** : Ce tableau présente la moyenne des indicateurs démographiques de chaque zone, pondérés par la population de bénéficiaires du RSA de chaque zone. Les données démographiques (densité de population, médiane de niveau de vie, part de diplômés du Bac) sont issues du recensement de la population française de 2020 et agrégées au niveau des communes. Elles sont appariées avec MiDAS au niveau des codes postaux, plus petite unité géographique disponible dans MiDAS en ce qui concerne les bénéficiaires du RSA. Les zones d’expérimentation sont délimitées au niveau individuel via la géolocalisation des entrants dans l’expérimentation, et elles ne recoupent pas nécessairement des communes entières. La déclinaison des indicateurs démographiques au niveau des zones implique donc un appariement entre les communes, les codes postaux des bénéficiaires du RSA, puis les zones d’expérimentation, qui introduit un biais à la hausse dans la moyenne des indicateurs au niveau de la zone. La part de bénéficiaires du RSA est calculée à partir des bénéficiaires de décembre 2020 rapportés à la population totale issue du recensement 2020.
+- **Lecture** : Les zones d’expérimentation comptent en moyenne 5 % de bénéficiaires du RSA parmi l’ensemble de leur population.
+- **Source** : MiDAS Vague 6 – Dares-France Travail-Cnaf. Insee, Recensement de la population 2020
 <!-- /tableau -->
 
-Champ : Bénéficiaires du RSA résidant dans un département d’expérimentation en février 2023, hors bénéficiaires résidant dans les zones de la seconde vague d’expérimentation, et hors bénéficiaires résidant dans les zones d’expérimentation TZCLD.
-
-Note : Ce tableau présente la moyenne des indicateurs démographiques de chaque zone, pondérés par la population de bénéficiaires du RSA de chaque zone. Les données démographiques (densité de population, médiane de niveau de vie, part de diplômés du Bac) sont issues du recensement de la population française de 2020 et agrégées au niveau des communes. Elles sont appariées avec MiDAS au niveau des codes postaux, plus petite unité géographique disponible dans MiDAS en ce qui concerne les bénéficiaires du RSA. Les zones d’expérimentation sont délimitées au niveau individuel via la géolocalisation des entrants dans l’expérimentation, et elles ne recoupent pas nécessairement des communes entières. La déclinaison des indicateurs démographiques au niveau des zones implique donc un appariement entre les communes, les codes postaux des bénéficiaires du RSA, puis les zones d’expérimentation, qui introduit un biais à la hausse dans la moyenne des indicateurs au niveau de la zone. La part de bénéficiaires du RSA est calculée à partir des bénéficiaires de décembre 2020 rapportés à la population totale issue du recensement 2020.
-
-Lecture : Les zones d’expérimentation comptent en moyenne 5 % de bénéficiaires du RSA parmi l’ensemble de leur population.
-
-Source : MiDAS Vague 6 – Dares-France Travail-Cnaf. Insee, Recensement de la population 2020
-
 <!-- p. 55 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 55 -->
 
 #### Tableau 6.4 : Profil des bénéficiaires du RSA dans les zones d’expérimentation en février
 
-#### 2023
-
 <!-- tableau id=p055-t112 pages=55 -->
-2023
+- **Titre** : 2023
 
 |  | Départements d’expérimentation › Zones d’expérimentation | Départements d’expérimentation › Extérieur des zones d’expérimentation |
 | --- | --- | --- |
@@ -1274,11 +1194,10 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf. Insee, Recensement de la p
 | Part d’inscrits à France Travail le mois précédent (%) | 50 | 47 |
 | Part en emploi salarié (%) | 13 | 11 |
 | Part de bénéficiaires de la prime d’activité (%) | 28 | 25 |
+
+- **Champ** : Bénéficiaires du RSA en février 2023 résidant dans les départements d’expérimentation.
+- **Note** : Le calcul du nombre de mois passés au RSA correspond au total de mois depuis 2017 avec un versement de
 <!-- /tableau -->
-
-Champ : Bénéficiaires du RSA en février 2023 résidant dans les départements d’expérimentation.
-
-Note : Le calcul du nombre de mois passés au RSA correspond au total de mois depuis 2017 avec un versement de
 
 RSA non nul, les mois comptés n’étant pas nécessairement consécutifs. Un bénéficiaire du RSA est dit entrant au RSA à un trimestre donné s’il n’en était bénéficiaire sur aucun des mois du trimestre précédent, et devient bénéficiaire au trimestre donné.
 
@@ -1297,7 +1216,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 33 Au 31 décembre 2023, en incluant uniquement la première vague de mise en œuvre de l’expérimentation qui a débuté en mars 2023, 16 000 bénéficiaires du RSA ont rejoint une nouvelle modalité d’accompagnement intensif. Cela représente 26 % de l’ensemble des individus vivant dans les zones d’expérimentation et ayant perçu le RSA au moins une fois entre mars 2023 et décembre 2023. Sont exclus du champ d’analyse les individus dont l’information sur le lieu de résidence est manquante, ainsi que les individus résidant dans une zone pilote de la deuxième vague
 
 <!-- p. 56 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 56 -->
 
 #### 48 % ont été orientés vers la modalité professionnelle, 25 % vers la modalité socio- professionnelle et 27 % vers l’accompagnement social en juin 2024. L’accompagnement en parcours professionnel est destiné aux personnes les plus proches de l’emploi, tandis que l’accompagnement en parcours social s’adresse à des populations dont les chances de retour à l’emploi sont limitées par d’importants freins (logement, santé, garde d’enfants…), souvent cumulés. Il vise en priorité à lever ces freins sociaux. Enfin, le parcours socio-professionnel repose sur un accompagnement intermédiaire entre les parcours professionnel et social, et s’adresse à des populations présentant moins de freins sociaux. Dans tous les cas, chacun de ces trois parcours propose un niveau d’accompagnement renforcé.
 
@@ -1310,7 +1228,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 d’expérimentation ou dans une zone d’expérimentation du dispositif Territoires zéro chômeur de longue durée, afin d’éviter un biais de contamination. Ainsi, nous estimons finalement nos statistiques descriptives sur 15 000 bénéficiaires.
 
 <!-- p. 57 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 57 -->
 
 #### Figure 6.1 : Taux de bénéficiaires du RSA en expérimentation parmi l’ensemble des bénéficiaires du RSA résidant dans un territoire d’expérimentation à un mois donné
 
@@ -1347,7 +1264,6 @@ Lecture : 65 % de l’ensemble des bénéficiaires du RSA dans la zone d’expé
 Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 <!-- p. 58 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 58 -->
 
 ### 1.4. Une sélection des entrants dans l’expérimentation
 
@@ -1364,7 +1280,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 #### Les ressources du foyer des entrants sont largement supérieures, de 250 euros par trimestre en moyenne, à celle des non participants (Figure 6.2.5). Cela pourrait résulter d’une meilleure situation sur le marché du travail des participants à l’expérimentation. Par ailleurs, les entrants sont déjà nettement plus souvent inscrits à France Travail le mois précédent leur entrée que les non-entrants, suggérant une sélection des premiers entrants dans l’expérimentation parmi les bénéficiaires du RSA facilement joignables par des conseillers France Travail, et ce quelles que soient les cohortes d’entrants (Figure 6.2.6). Le nombre de mois passés au RSA semble jouer plus fortement pour les premières cohortes d’entrants, ceux-ci ayant passé moins de temps au RSA en moyenne depuis 2017 que les non-participants, cet écart se résorbant au fil des mois (Figure 6.2.7).
 
 <!-- p. 59 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 59 -->
 
 #### Figure 6.2 : Caractéristiques des entrants à leur mois d’entrée en parcours par rapport aux autres bénéficiaires du RSA du même mois
 
@@ -1477,7 +1392,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 ###### Zones XP - Entrants non cumulés
 
 <!-- p. 60 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 60 -->
 
 #### 7. Nombre de mois au RSA depuis 2017
 
@@ -1534,7 +1448,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 #### L’accompagnement rénové des bénéficiaires du RSA déployé par France Travail peut se décliner selon diverses dimensions : fréquence des échanges avec France Travail, proximité avec le conseiller référent, actions mises en œuvre (formations proposées par France Travail, mises en relation avec des entreprises, immersions en entreprise). Cette partie vise à caractériser ce nouveau mode d’accompagnement en illustrant la diversité des pratiques d’accompagnement des 18 territoires entrés dans l’expérimentation de l’accompagnement rénové des bénéficiaires du RSA.
 
 <!-- p. 61 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 61 -->
 
 ### 2.1. Répartition des entrants dans les trois parcours d’accompagnement de
 
@@ -1563,7 +1476,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 35 Pour simplifier la lecture, nous désignons dans la suite du texte les zones d’expérimentation à partir du nom de leur département ou de leur ville de référence.
 
 <!-- p. 62 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 62 -->
 
 #### Les femmes en couple, les personnes précaires, les personnes plus âgées et celles qui n’étaient pas inscrites à France Travail avant leur entrée en expérimentation sont plus souvent orientées en parcours social.
 
@@ -1574,7 +1486,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 #### Figure 6.4.
 
 <!-- p. 63 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 63 -->
 
 #### Figure 6.4 : Déclinaison par caractéristiques socio-démographiques de l’orientation des entrants dans l’expérimentation en parcours social ou socio-professionnel par rapport au parcours professionnel
 
@@ -1583,7 +1494,6 @@ Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024. Note : Les
 #### Par rapport aux femmes en couple ou en famille monoparentales, les hommes et les femmes seules sans enfants sont moins souvent orientés en parcours social qu’en parcours professionnel. Par ailleurs, on observe une relation croissante entre l’âge et la probabilité d’être orienté en parcours social. Le nombre de mois passés au RSA joue sur l’orientation : plus le temps passé au RSA depuis 2017 est élevé, plus la probabilité d’être orienté en parcours social est forte. De même, les bénéficiaires qui ont perçu le RSA le trimestre précédent sont légèrement plus souvent orientés en parcours social. Les personnes en emploi salarié ou inscrites à France Travail avant leur entrée en accompagnement rénové, plus proches du marché du travail, sont moins souvent affectées à un parcours social par rapport à l’orientation en parcours professionnel. Enfin, en prenant comme référence le territoire de l’Aisne, on observe qu’à caractéristiques socio-démographiques observables similaires, les entrants dans l’expérimentation faisant partie des territoires d’expérimentation de Lyon, de Marseille, des
 
 <!-- p. 64 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 64 -->
 
 #### Pyrénées Atlantiques, de la Réunion, de Saint-Nazaire, de Tourcoing, de l’Yonne et des Yvelines ont une probabilité relativement plus élevée d’être orientés en parcours professionnel. À l’inverse, les entrants des zones d’expérimentation de l’Ille-et-Vilaine, du Loiret et des Vosges ont une probabilité relativement plus forte d’être orientés en parcours social.
 
@@ -1598,7 +1508,6 @@ Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024. Note : Les
 #### Pour la plupart des modalités, lorsqu’elles sont discriminantes quant à l’orientation en parcours social, c’est généralement dans le même sens pour l’ensemble des territoires. Par exemple, dans la plupart des cas, toutes choses égales par ailleurs, les hommes sont moins systématiquement orientés en parcours social que les femmes en couple (Figure 6.5), quand les plus âgés le sont plus systématiquement que les plus jeunes (Figure 6.6).
 
 <!-- p. 65 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 65 -->
 
 #### On peut noter cependant quelques exceptions : le fait d’être une femme à la tête d’une famille monoparentale est associé à une plus grande probabilité d’orientation en parcours social dans la zone d’expérimentation du Loiret et dans celle de Lyon, mais à une moindre probabilité d’orientation en parcours social dans la zone d’expérimentation de Marseille (Figure 6.5). Ces particularités pourraient s’expliquer par l’existence de critères d’orientation complémentaires qui ne figurent pas dans les données.
 
@@ -1609,7 +1518,6 @@ Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024. Note : Les
 #### 50 ans par rapport à avoir 30 ans ou moins (15 territoires sur 18) (Figure 6.6).
 
 <!-- p. 66 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 66 -->
 
 #### Figure 6.5 : Coefficients des régressions de l’orientation en parcours social par rapport au parcours professionnel pour la variable ”structure familiale” par rapport à la modalité de référence ”être une femme en couple”, dans chacun des 18 territoires
 
@@ -1846,7 +1754,6 @@ Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024. Note : Les
 Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024. Note : Le remplissage en pointillé correspond à un coefficient non-significatif au seuil de 5 %. Lecture : Dans le territoire d’expérimentation de l’Aisne, pour un homme en couple entrant dans l'expérimentation, la probabilité d'être orienté en parcours social plutôt qu'en parcours professionnel est inférieure de 1,7 points de pourcentage à celle pour une femme en couple, à autres caractéristiques égales. Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 <!-- p. 67 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 67 -->
 
 #### Figure 6.6 : Coefficients des régressions de l’orientation en parcours social par rapport au parcours professionnel pour la variable d’âge par rapport à la modalité de référence “avoir moins de 30 ans”, dans chacun des 18 territoires
 
@@ -2009,7 +1916,6 @@ Lecture : Dans le territoire d’expérimentation des Yvelines, la probabilité 
 Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 <!-- p. 68 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 68 -->
 
 #### Si l’on s’intéresse à l’Ille-et-Vilaine, au Loiret et au territoire des Vosges, qui sont les trois territoires qui orientent le plus souvent en parcours social à caractéristiques égales (cf. partie supra), l’orientation en parcours social dans le territoire de l’Ille-et-Vilaine semble moins liée aux caractéristiques observables que dans les deux autres territoires (Figure 6.7). En effet, la plupart des variables sont non significatives, à l’exception du fait d’être dans la tranche d’âge des plus de 50 ans, d’avoir passé plus de 60 % du temps au RSA depuis 2017, et de ne pas être inscrit à France Travail au moment de l’entrée en parcours.
 
@@ -2018,7 +1924,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 #### Enfin, dans le territoire d’expérimentation des Vosges, les personnes seules, femme ou homme, sont moins souvent orientées en parcours social que les femmes en couple. Les personnes de plus de 40 ans sont plus souvent orientées en parcours social, tout comme les personnes qui ne sont pas salariées, celles qui ne sont pas inscrites à France Travail avant l’entrée en parcours et les personnes percevant le RSA depuis 2017 (Figure 6.7).
 
 <!-- p. 69 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 69 -->
 
 #### Figure 6.7 : Ensemble des coefficients des régressions de l’orientation en parcours social par rapport à l’orientation en parcours professionnel et par rapport à la modalité de référence de chaque variable utilisée, dans les territoires d’expérimentation de l’Ille-et-Vilaine, du Loiret et des Vosges
 
@@ -2031,7 +1936,6 @@ Lecture : Dans le territoire d’expérimentation des Vosges, la probabilité po
 Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 <!-- p. 70 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 70 -->
 
 ## 3. Répartition des bénéficiaires du RSA dans les parcours de l’expérimentation de l’accompagnement rénové
 
@@ -2052,7 +1956,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 36 Bénéficiaires du RSA et inscription à France Travail : profil et situation, Dares Focus n°54, 2024
 
 <!-- p. 71 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 71 -->
 
 #### professionnel. Les bénéficiaires du RSA en accompagnement global un mois avant leur entrée sont en grande majorité (81 %) orientés en parcours socio-professionnel (Annexe A5). Les bénéficiaires du RSA initialement en accompagnement renforcé, guidé et suivi sont majoritairement orientés en parcours professionnel (à hauteur de respectivement 61 %, 60 % et 70 %). Enfin, les bénéficiaires du RSA qui n’étaient pas accompagnés par France Travail un mois avant leur entrée dans l’expérimentation sont majoritairement (63 %) orientés en parcours social.
 
@@ -2071,7 +1974,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 #### 12 % étaient en accompagnement renforcé avant leur entrée, et 2 % en accompagnement global. Parmi les entrants en parcours social qui étaient déjà inscrits à France Travail un mois avant leur entrée, la majorité (64 %) étaient accompagnés dans des modalités peu intensives (suivi ou guidé). En revanche, les bénéficiaires orientés en parcours socio-professionnel étaient plus fréquemment en accompagnement intensif avant leur entrée dans l’expérimentation :
 
 <!-- p. 72 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 72 -->
 
 #### 23 % proviennent de l’accompagnement global, et 18 % de l’accompagnement renforcé. Un quart d’entre eux (24 %) n’étaient pas accompagnés par France Travail avant de rejoindre le parcours socio-professionnel.
 
@@ -2094,7 +1996,6 @@ Pour les entrants en parcours professionnel, l’orientation dans les modalités
 #### Travail : plus de la moitié des entrants orientés en parcours « social » ne sont pas accompagnés par France Travail, avant (63 %) comme après (60 %) l’entrée dans l’expérimentation. La part de bénéficiaires accompagnés en guidé diminue de 10 points après l’entrée dans l’expérimentation, au profit de l’accompagnement renforcé (12 % un mois avant l’entrée, 24 % deux mois après), plus intensif.
 
 <!-- p. 73 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 73 -->
 
 #### Figure 6.9 : Évolution de l’orientation des entrants dans les modalités d’accompagnement dispensées par France Travail après leur entrée dans l’expérimentation, selon leur type de parcours d’expérimentation
 
@@ -2129,7 +2030,6 @@ Lecture : Un mois avant leur entrée dans l’expérimentation, 28 % des partici
 #### Parmi les différents types d’actions d’accompagnement proposés par France Travail, les données disponibles permettent d’en mesurer quatre : les entretiens, les immersions professionnelles, les mises en relation avec des entreprises, et les formations. Tout d’abord, les entretiens avec un conseiller France Travail peuvent être réalisés en agence ou à distance (par téléphone ou visio-conférence). Il peut s’agir de l’entretien de situation qui déclenche le parcours d’accompagnement, d’entretiens de suivi de parcours, d’entretiens d’actualisation administrative, ou encore d’entretiens de contrôle de la recherche d’emploi. Les immersions professionnelles sont de courtes périodes d’observation en entreprise (d’un mois maximum), visant à découvrir un métier ou une activité. Les personnes en immersion ne sont ni emploi ni en stage, mais bien en découverte professionnelle. Les mises en relation avec des entreprises correspondent quant à elles aux actions intermédiées par France Travail permettant aux bénéficiaires d’entrer en contact avec de potentiels recruteurs : envoi de CV ou de candidatures, convocations, recrutement par simulation37. Enfin, les bénéficiaires du RSA accompagnés par France Travail peuvent bénéficier de formations, dispensées par l’opérateur ou par des organismes partenaires. Les données MiDAS ne nous permettent d’identifier que les formations dispensées par France Travail.
 
 <!-- p. 74 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 74 -->
 
 #### Pour tenir compte de l’entrée échelonnée des bénéficiaires du RSA, entre mars 2023 et juin
 
@@ -2156,7 +2056,6 @@ Lecture : Un mois avant leur entrée dans l’expérimentation, 28 % des partici
 39 Ne disposant pas de la date de sortie de l’accompagnement rénové, les données ne nous permettent pas de prendre en compte la durée de parcours des bénéficiaires de l’expérimentation.
 
 <!-- p. 75 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 75 -->
 
 #### suivant leur entrée dans l’expérimentation (Figures 6.13, 6.14 et 6.15). Les taux d’entrées en formation, de mises en relation avec des entreprises et d’immersions varient sensiblement d’un territoire à l’autre. Ainsi, dans la zone d’expérimentation de l’Eure, seuls 4 % des entrants ont bénéficié d’une formation depuis leur entrée dans l’expérimentation, tandis que ce taux atteint 9 % dans la zone d’expérimentation des Vosges. De même, le taux de mise en relation avec une entreprise varie de 5 % dans la zone d’expérimentation des Vosges, à 11 % dans celle de Tourcoing. Enfin, sans tenir compte du cas particulier de la Réunion, le taux d’immersions en entreprise affiche un niveau plus bas, et varie de 1 % dans les zones d’expérimentation de la Côte d’or, de Lyon et des Yvelines à 5 % dans les zones d’expérimentation de l’Ille-et-Vilaine et de Saint-Nazaire. Le taux d’immersions nettement plus élevé dans la zone d’expérimentation de la Réunion (10 %) que dans l'ensemble des 18 territoires (3 %) peut s’expliquer par la mise en place d’une “task force entreprises” dans ce territoire, axant les pratiques d’accompagnement sur les activités d’immersions et de rencontres avec des entreprises, comme le documente le rapport d’évaluation qualitative Amnyos-Pluricité (2024).
 
@@ -2182,16 +2081,13 @@ Lecture : Un mois avant leur entrée dans l’expérimentation, 28 % des partici
 | › |  | 46% |  |
 |  |  | 34% |  |
 |  |  | 8% |  |
+
+- **Champ** : Entrants dans l’expérimentation de mars 2023 à juin 2024 orientés en parcours professionnel ou socio- professionnel.
+- **Lecture** : 90 % des bénéficiaires du RSA du territoire d’expérimentation de l’Aisne accompagnés par France Travail bénéficient d’un accompagnement en parcours global ou renforcé dans les 6 mois suivant leur entrée dans l’expérimentation.
+- **Source** : MiDAS Vague 6 – Dares-France Travail-Cnaf
 <!-- /tableau -->
 
-Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024 orientés en parcours professionnel ou socio- professionnel.
-
-Lecture : 90 % des bénéficiaires du RSA du territoire d’expérimentation de l’Aisne accompagnés par France Travail bénéficient d’un accompagnement en parcours global ou renforcé dans les 6 mois suivant leur entrée dans l’expérimentation.
-
-Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
-
 <!-- p. 76 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 76 -->
 
 #### Figure 6.11 : Accès des entrants en expérimentation à au moins un entretien à France Travail au cours des 6 mois suivant l’entrée dans l’expérimentation
 
@@ -2208,13 +2104,11 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 | --- | --- | --- | --- | --- |
 | 86% |  | 90% 88% | 89% | 88% 87% 91% |
 | 77% | 79% 81% |  |  |  |
+
+- **Champ** : Entrants dans l’expérimentation de mars 2023 à juin 2024 orientés en parcours professionnel ou socio- professionnel.
+- **Lecture** : 99 % des bénéficiaires du RSA du territoire d’expérimentation de l’Aisne orientés en parcours professionnel ou socio-professionnel ont eu au moins un entretien avec un conseiller France Travail dans les 6 mois suivant leur entrée dans l’expérimentation.
+- **Source** : MiDAS Vague 6 – Dares-France Travail-Cnaf
 <!-- /tableau -->
-
-Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024 orientés en parcours professionnel ou socio- professionnel.
-
-Lecture : 99 % des bénéficiaires du RSA du territoire d’expérimentation de l’Aisne orientés en parcours professionnel ou socio-professionnel ont eu au moins un entretien avec un conseiller France Travail dans les 6 mois suivant leur entrée dans l’expérimentation.
-
-Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 #### Figure 6.12 : Nombre moyen d’entretiens des entrants en expérimentation au cours des 6 mois suivant l’entrée dans l’expérimentation
 
@@ -2256,7 +2150,6 @@ Lecture : Les bénéficiaires du RSA du territoire d’expérimentation de l’A
 Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 <!-- p. 77 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 77 -->
 
 #### Figure 6.13 : Accès des entrants en expérimentation aux formations France Travail au cours des 6 mois suivant l’entrée dans l’expérimentation
 
@@ -2271,13 +2164,11 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 | 6% 5% 5% |
 | › 5% 5% 5% |
 | 4% |
+
+- **Champ** : Entrants dans l’expérimentation de mars 2023 à juin 2024 orientés en parcours professionnel ou socio- professionnel.
+- **Lecture** : 8 % des bénéficiaires du RSA du territoire d’expérimentation de l’Aisne orientés en parcours professionnel ou socio-professionnel ont eu au moins une formation dispensée par France Travail dans les 6 mois suivant leur entrée dans l’expérimentation.
+- **Source** : MiDAS Vague 6 – Dares-France Travail-Cnaf
 <!-- /tableau -->
-
-Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024 orientés en parcours professionnel ou socio- professionnel.
-
-Lecture : 8 % des bénéficiaires du RSA du territoire d’expérimentation de l’Aisne orientés en parcours professionnel ou socio-professionnel ont eu au moins une formation dispensée par France Travail dans les 6 mois suivant leur entrée dans l’expérimentation.
-
-Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 #### Figure 6.14 : Accès des entrants en expérimentation aux mises en relation avec des entreprises au cours des 6 mois suivant l’entrée dans l’expérimentation
 
@@ -2311,7 +2202,6 @@ Lecture : 7 % des bénéficiaires du RSA du territoire d’expérimentation de l
 Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 <!-- p. 78 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 78 -->
 
 #### Figure 6.15 : Accès des entrants en expérimentation aux immersions en entreprise au cours des 6 mois suivant l’entrée dans l’expérimentation
 
@@ -2351,7 +2241,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 #### La part de personnes en accompagnement intensif dans les territoires est corrélée avec l’utilisation des pratiques d’accompagnement vers l’emploi évoquées précédemment. Dans les territoires d’expérimentation, le taux de bénéficiaires du RSA en accompagnement intensif (global ou renforcé) est positivement corrélé avec le nombre d’entretiens, avec la part de mises en relation avec des entreprises, et avec le taux de bénéficiaires en formation. Les bénéficiaires en accompagnement intensif sont en effet a priori plus éloignés de l’emploi et nécessitent donc davantage d’actions d’accompagnement vers l’emploi comme les formations. À l'inverse, la part de bénéficiaires en accompagnement intensif est négativement corrélée avec le taux d’immersions : les bénéficiaires qui entrent en immersion en entreprise sont déjà ceux qui sont le plus proches de l’emploi, et donc sont moins souvent inscrits en accompagnement intensif.
 
 <!-- p. 79 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 79 -->
 
 #### Ces différences de pratiques d’accompagnement entre territoires permettent de constituer des groupes de zones d’expérimentation similaires, à travers une approche de type clustering.
 
@@ -2382,7 +2271,6 @@ intensif, mais bénéficiant d’une part relativement élevée d’activités
 40 En pratique, on régresse chaque variable d’accompagnement sur les caractéristiques des entrants dans l’expérimentation, en ajoutant un effet fixe au niveau du territoire d’expérimentation. L’effet fixe ainsi obtenu pour chaque territoire correspond à la variable d’accompagnement purgée des effets de composition individuels.
 
 <!-- p. 80 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 80 -->
 
 #### Figure 6.16 : Partitionnement des zones d’expérimentation en cinq groupes selon leurs modalités d’accompagnement
 
@@ -2395,7 +2283,6 @@ Note : Les observations sont centrées et réduites. Les deux premières dimensi
 Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 <!-- p. 81 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 81 -->
 
 #### Encadré 6.1 : Partitionnement des zones d’expérimentation à partir de la méthode des k- moyennes
 
@@ -2444,7 +2331,6 @@ caractéristiques des populations. En pratique, on régresse chaque variable
 #### La particularité de la méthode des k-moyennes est qu’il n’existe pas un unique partitionnement possible : il faut déterminer le nombre de clusters k qui met le mieux en évidence la structure des données. On détermine le nombre optimal k de groupes à l’aide de la règle du coude : comme l’inertie intra-classe diminue mécaniquement quand on augmente le nombre de clusters, on trace l’inertie intra-classe en fonction du nombre de clusters, et on cherche une cassure dans la courbe (qui indique qu’ajouter un groupe supplémentaire ne réduit que marginalement l’inertie). Dans notre cas, la règle du coude nous indique de tester un partitionnement en 3, 4 ou 5 groupes de territoires d’expérimentation. Nous retenons un partitionnement en 5 clusters, qui donne la meilleure interprétation des compositions des groupes au regard des statistiques descriptives présentées précédemment.
 
 <!-- p. 82 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 82 -->
 
 ### En résumé
 
@@ -2453,12 +2339,9 @@ caractéristiques des populations. En pratique, on régresse chaque variable
 #### France Travail plus intensives. Il met également en lumière une forte hétérogénéité des territoires d’expérimentation, comme synthétisé dans le Tableau 6.5. Les 18 territoires participant à l’expérimentation se distinguent en effet par leurs pratiques d’accompagnement et d’orientation (parties 6.2 et 6.3), par les caractéristiques de leurs populations et les caractéristiques de leurs bénéficiaires du RSA (partie 6.1), et par leur rythme de montée en charge de l’expérimentation (partie 6.1). L’ensemble de ces constats doivent être pris en compte dans le cadre de l’évaluation causale en cours (voir chapitre suivant).
 
 <!-- p. 83 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 83 -->
-
-#### Tableau 6.5 : Hétérogénéité des territoires d’expérimentation
 
 <!-- tableau id=p083-t096 pages=83 -->
-Tableau 6.5 : Hétérogénéité des territoires d’expérimentation
+- **Titre** : Tableau 6.5 : Hétérogénéité des territoires d’expérimentation
 
 | Territoire | Nombre d’entrants | Montée en charge de l’expérimentation à 15 mois | Part d’entrants orientés en parcours social | Part d’entrants orientés en parcours professionnel | Nombre moyen d’entretiens | Groupe issu du clustering |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2480,13 +2363,11 @@ Tableau 6.5 : Hétérogénéité des territoires d’expérimentation
 | Vosges | 1561 | 59 % | 43 % | 39 % | 3 | 5 |
 | Yonne | 2037 | 72 % | 56 % | 41 % | 2 | 1 |
 | Yvelines | 2462 | 37 % | 18 % | 43 % | 3 | 2 |
+
+- **Champ** : Entrants dans l’expérimentation de mars 2023 à juin 2024.
+- **Lecture** : Dans l’Aisne, en juin 2024, 41 % des bénéficiaires du RSA du territoire participent à l’expérimentation.
+- **Note** : Le groupe issu du clustering correspond au partitionnement des territoires en fonction de leur type d’accompagnement, décrit supra. Le groupe 1 correspond aux territoires ayant une part relativement faible d’entrants en accompagnement intensif, mais bénéficiant d’une part relativement élevée d’activités d’accompagnement ; le groupe 2 aux territoires ayant une part relativement élevée d’entrants en accompagnement intensif, mais bénéficiant de relativement peu d’activités d’accompagnement ; le groupe 3 est uniquement composé de la Réunion, du fait de ses spécificités locales ; le groupe 4 correspond aux territoires ayant une part relativement élevée d’entrants en accompagnement intensif, et bénéficiant d’une part relativement élevée d’activités d’accompagnement ; et le groupe
 <!-- /tableau -->
-
-Champ : Entrants dans l’expérimentation de mars 2023 à juin 2024.
-
-Lecture : Dans l’Aisne, en juin 2024, 41 % des bénéficiaires du RSA du territoire participent à l’expérimentation.
-
-Note : Le groupe issu du clustering correspond au partitionnement des territoires en fonction de leur type d’accompagnement, décrit supra. Le groupe 1 correspond aux territoires ayant une part relativement faible d’entrants en accompagnement intensif, mais bénéficiant d’une part relativement élevée d’activités d’accompagnement ; le groupe 2 aux territoires ayant une part relativement élevée d’entrants en accompagnement intensif, mais bénéficiant de relativement peu d’activités d’accompagnement ; le groupe 3 est uniquement composé de la Réunion, du fait de ses spécificités locales ; le groupe 4 correspond aux territoires ayant une part relativement élevée d’entrants en accompagnement intensif, et bénéficiant d’une part relativement élevée d’activités d’accompagnement ; et le groupe
 
 5 correspond aux territoires ayant une part relativement faible d’entrants en accompagnement intensif, et bénéficiant de relativement peu d’activités d’accompagnement.
 
@@ -2511,7 +2392,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 ###### 84 RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI
 
 <!-- p. 85 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 85 -->
 
 #### Enfin, l’accompagnement renforcé repose sur une mobilisation accrue des moyens de France
 
@@ -2534,7 +2414,6 @@ Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 #### (ii) la décision des conseillers de se porter volontaires ou non pour participer à l’expérimentation : les premiers ont potentiellement des caractéristiques intrinsèques, telles que la motivation, l’expérience ou le degré de sévérité, qui pourraient distinguer leurs pratiques d’accompagnement ;
 
 <!-- p. 86 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 86 -->
 
 #### (iii) le choix des bénéficiaires du RSA : au sein des zones d’expérimentation, la
 
@@ -2557,7 +2436,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 43 L’évaluation qualitative Amnyos-Pluricité (2024) indique que la consigne a été donnée aux territoires expérimentateurs de proposer l’accompagnement rénové au flux d’entrants RSA dès mars 2023, avec un objectif de reprise de 100 % du stock à horizon décembre 2023.
 
 <!-- p. 87 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 87 -->
 
 #### pauvreté pérenne, dont la situation au moment de l’entrée en expérimentation est possiblement similaire à celle des mois qui précèdent et suivent cette entrée.
 
@@ -2576,12 +2454,10 @@ sélection des bénéficiaires du RSA participant effectivement à
 #### En particulier, une différence majeure entre le contexte des phases pilotes et la généralisation en 2025 réside dans le fait que l’expérimentation est conduite à droit constant. Cela signifie que jusqu’au 1er janvier 2025, un bénéficiaire du RSA vivant dans une zone d’expérimentation refusant de suivre les nouvelles consignes, de s’inscrire à France Travail ou de réaliser les 15 heures d’activités de réinsertion, par exemple, n’est pas nécessairement sanctionné. Jusqu’en janvier 2025, chaque territoire d’expérimentation est libre de renforcer ou non le contrôle de ses bénéficiaires. Cela suggère que l’évaluation de la première vague d’expérimentation ne suffira pas pour estimer l’ensemble des effets potentiels découlant de la généralisation de la réforme. Toutefois, cette composante des nouvelles règles de l’accompagnement des bénéficiaires du RSA a été largement médiatisée et pourrait avoir été anticipée par les bénéficiaires dès la phase d’expérimentation, même si les pratiques effectives de sanctions n’ont pas encore changé.
 
 <!-- p. 88 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 88 -->
 
 #### Par ailleurs, il apparait nécessaire de distinguer l’effet du traitement de la contribution spécifiquement liée aux compétences du conseiller. Si les conseillers volontaires pour intégrer l’expérimentation sont plus efficaces que la moyenne, l’effet du traitement captera leur contribution au retour à l’emploi des bénéficiaires du RSA. Dans une perspective de généralisation, l’évaluation de l’accompagnement rénové doit donc isoler l’effet des caractéristiques de l’accompagnement qui peuvent effectivement être répliquées dans d’autres territoires, de l’effet circonstanciel lié à la qualité des conseillers.
 
 <!-- p. 89 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 89 -->
 
 # Références
 
@@ -2618,7 +2494,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 #### Belot, M., Kircher, P., & Muller, P. (2019). Provinding Advice to Jobseekers at Low Cost: An Experimental Study on Online Advice. Review of Economic Studies, 1411-1447.
 
 <!-- p. 90 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 90 -->
 
 #### Belot, M., Kircher, P., & Muller, P. (2022). How Wage Announcements Affect Job Search. A Field Experiment. American Economic Journal: Macroeconomics, 1-67.
 
@@ -2651,7 +2526,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 #### Cederlöf, J. S. (2025). The Role of Caseworkers: Job Finding, Job Quality and Determinants Value-Added. Journal of European Economic Association.
 
 <!-- p. 91 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 91 -->
 
 #### Cheung, M., Egebark, J., Forslund, A., Laun, L., Rödin, M., & Vikström, J. (2023). Does Job Search Assistance Reduce Unemployment? Evidence on Displacement Effects and Mechanisms. Journal of Labor Economics.
 
@@ -2686,7 +2560,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 #### Fougère, D., Kamionka, T., & Prieto, A. (2010). L'efficacité des mesures d'accompagnement sur le retour à l'emploi. Revue économique.
 
 <!-- p. 92 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 92 -->
 
 #### Fradkin, A., Bhole, M., & Horton, J. J. (2025). Competition Avoidance vs Herding in Job Search:
 
@@ -2727,7 +2600,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 #### Working Paper No. 32720.
 
 <!-- p. 93 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 93 -->
 
 #### L'Horty, Y., Mahmoudi, N., Petit, P., & Wolff, F.-C. (2021). Discriminations dans le recrutement des personnes en situation de handicap : un test multicritère. Rapport de recherche TEPP.
 
@@ -2762,7 +2634,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 #### van den Berg, G. J., Hofmann, B., Stephan, G., & Uhlendorff, A. (2024). Mandatory integration agreements for unemployed job seekers : a randomized controlled field experiment in Germany. International Economic Review, 79-105.
 
 <!-- p. 94 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 94 -->
 
 #### van der Klaauw, B., & van Ours, J. C. (2011). Carrot and Stick: How Re-Employment Bonuses and Benefit Sanctions Affect Exit Rates from Welfare. Journal of Applied Econometrics.
 
@@ -2775,7 +2646,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 #### Wheeler, L., Garlick, R., Johnson, E., Shaw, P., & Gargano, M. (2022). LinkedIn (to) Job Opportunies: Experimental Evidence from Job Readiness Training. American Economic Journal: Applied Economics, 101-125.
 
 <!-- p. 95 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 95 -->
 
 # Annexes
 
@@ -2798,7 +2668,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 46 La période de réitération des 24 mois démarre à l’entrée en vigueur du décret au 1er juin pour tous les inscrits à France Travail (les manquements constatés avant le 1er juin ne comptent donc pas).
 
 <!-- p. 96 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 96 -->
 
 ## A2. Comparaison des effets de l’accompagnement des demandeurs d’emploi sur l’emploi estimés dans la littérature (voir chapitre 2)
 
@@ -2809,7 +2678,6 @@ sélection des bénéficiaires du RSA participant effectivement à
 Source : D. Card, J. Kluve et A. Weber (2017). What works? A meta analysis of recent active labor market program evaluations. Journal of the European Economic Association.
 
 <!-- p. 97 -->
-<!-- pied-page: RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI 97 -->
 
 ## A3. Spécification du modèle sur l’orientation en parcours (voir chapitre 6)
 
@@ -2827,10 +2695,8 @@ Source : D. Card, J. Kluve et A. Weber (2017). What works? A meta analysis of re
 
 ### A4. Hétérogénéité de l’orientation en parcours des entrants en fonction du territoire d’expérimentation (voir chapitre 6)
 
-##### Tableau A.1 : Régressions explicatives de l’orientation en parcours social par rapport au parcours professionnel dans chaque territoire d’expérimentation
-
 <!-- tableau id=p098-t120 pages=98 -->
-Tableau A.1 : Régressions explicatives de l’orientation en parcours social par rapport au parcours professionnel dans chaque territoire d’expérimentation
+- **Titre** : Tableau A.1 : Régressions explicatives de l’orientation en parcours social par rapport au parcours professionnel dans chaque territoire d’expérimentation
 
 |  | Aisne › coef | Aisne › p | Aveyron › coef | Aveyron › p | Côte d'Or › coef | Côte d'Or › p | Creuse › coef | Creuse › p | Eure › coef | Eure › p | Ille-et-Vilaine › coef | Ille-et-Vilaine › p | Loiret › coef | Loiret › p | Lyon › coef | Lyon › p | Marseille › coef | Marseille › p | Mayenne › coef | Mayenne › p | Pyrénées › coef | Pyrénées › p | Réunion › coef | Réunion › p | St Nazaire › coef | St Nazaire › p | Somme › coef | Somme › p | Tourcoing › coef | Tourcoing › p | Vosges › coef | Vosges › p | Yonne › coef | Yonne › p | Yvellines › coef | Yvellines › p |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2864,15 +2730,12 @@ Tableau A.1 : Régressions explicatives de l’orientation en parcours social pa
 | › France Travail |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Inscrit à France Travail | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref | ref |
 | › Non inscrit à France Travail | 2,6 | 0,0 | 1,9 | 0,0 | 2,2 | 0,0 | 1,6 | 0,0 | 2,8 | 0,0 | 2,2 | 0,0 | 0,7 | 0,0 | 1,7 | 0,0 | 1,8 | 0,0 | 2,1 | 0,0 | 2,7 | 0,0 | 2,5 | 0,0 | 2,3 | 0,0 | 1,7 | 0,0 | 1,2 | 0,0 | 2,5 | 0,0 | 3,1 | 0,0 | 1,5 | 0,0 |
+
+- **Champ** : Entrants en expérimentation entre mars 2023 et juin 2024.
+- **Note** : Les coefficients surlignés en jaune sont les coefficients significatifs (avec une p-valeur associée supérieure à 0,05).
+- **Lecture** : Au sein du territoire d’expérimentation de Saint-Nazaire, à caractéristiques égales, un bénéficiaire du RSA non inscrit à France Travail aura une probabilité 2,3 points plus élevée d’être orienté en parcours social plutôt qu’en parcours professionnel.
+- **Source** : MiDAS Vague 6 – Dares-France Travail-Cnaf
 <!-- /tableau -->
-
-Champ : Entrants en expérimentation entre mars 2023 et juin 2024.
-
-Note : Les coefficients surlignés en jaune sont les coefficients significatifs (avec une p-valeur associée supérieure à 0,05).
-
-Lecture : Au sein du territoire d’expérimentation de Saint-Nazaire, à caractéristiques égales, un bénéficiaire du RSA non inscrit à France Travail aura une probabilité 2,3 points plus élevée d’être orienté en parcours social plutôt qu’en parcours professionnel.
-
-Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 ###### 98 RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI
 
@@ -2882,10 +2745,8 @@ A5. Répartition des bénéficiaires du RSA dans les parcours de
 
 ## l’expérimentation de l’accompagnement rénové (voir chapitre 6)
 
-#### Tableau A.2 : Transition des modalités d’accompagnement dispensées par France Travail un mois avant l’entrée dans l’expérimentation, vers les parcours d’expérimentation après l’entrée dans le dispositif
-
 <!-- tableau id=p099-t175 pages=99 -->
-Tableau A.2 : Transition des modalités d’accompagnement dispensées par France Travail un mois avant l’entrée dans l’expérimentation, vers les parcours d’expérimentation après l’entrée dans le dispositif
+- **Titre** : Tableau A.2 : Transition des modalités d’accompagnement dispensées par France Travail un mois avant l’entrée dans l’expérimentation, vers les parcours d’expérimentation après l’entrée dans le dispositif
 
 |  | Social | Socio-professionnel | Professionnel |
 | --- | --- | --- | --- |
@@ -2895,12 +2756,10 @@ Tableau A.2 : Transition des modalités d’accompagnement dispensées par Franc
 | › Suivi | 11% | 20% | 70% |
 | › Autre | 19% | 19% | 63% |
 | › Non accompagné par France Travail | 63% | 19% | 18% |
+
+- **Champ** : Entrants dans l’expérimentation de mars 2023 à juin 2024.
+- **Lecture** : 80 % des entrants dans l’expérimentation qui étaient accompagnés en modalité « global » un mois avant leur entrée dans l’expérimentation sont orientés dans le nouveau parcours socio-professionnel.
+- **Source** : MiDAS Vague 6 – Dares-France Travail-Cnaf
 <!-- /tableau -->
-
-Champ : Entrants dans l’expérimentation  de mars 2023 à juin 2024.
-
-Lecture : 80 % des entrants dans l’expérimentation qui étaient accompagnés en modalité « global » un mois avant leur entrée dans l’expérimentation sont orientés dans le nouveau parcours socio-professionnel.
-
-Source : MiDAS Vague 6 – Dares-France Travail-Cnaf
 
 ###### 99 RAPPORT INTERMEDIAIRE DU COMITE SCIENTIFIQUE D’EVALUATION DE LA LOI POUR LE PLEIN EMPLOI

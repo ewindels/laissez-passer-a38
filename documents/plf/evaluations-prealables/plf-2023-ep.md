@@ -135,7 +135,7 @@ C.–Au 1 du III de l’article 204 H :
 1° Le tableau du a est ainsi rédigé :
 
 <!-- tableau id=p007-t576 pages=7-8 -->
-«
+- **Titre** : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -169,7 +169,7 @@ C.–Au 1 du III de l’article 204 H :
 2° Le tableau du b est ainsi rédigé :
 
 <!-- tableau id=p008-t325 pages=8 -->
-«
+- **Titre** : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -200,7 +200,7 @@ C.–Au 1 du III de l’article 204 H :
 3° Le tableau du c est ainsi rédigé :
 
 <!-- tableau id=p008-t730 pages=8-9 -->
-«
+- **Titre** : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -337,7 +337,7 @@ Les grilles de taux par défaut sont ajustées chaque année afin de coller, dan
 <!-- entete-page: 12 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p012-t146 pages=12 -->
-Les grilles de taux par défaut applicables depuis le 1er janvier 2022 figurent dans le tableau synthétique suivant :
+- **Titre** : Les grilles de taux par défaut applicables depuis le 1er janvier 2022 figurent dans le tableau synthétique suivant :
 
 | Base mensuelle de prélèvement (en euros) › Contribuables autres que ceux mentionnés aux deux autres colonnes (métropole, non-résidents) | Base mensuelle de prélèvement (en euros) › Guadeloupe, La Réunion, Martinique | Base mensuelle de prélèvement (en euros) › Guyane et Mayotte | Taux proportionnel |
 | --- | --- | --- | --- |
@@ -516,7 +516,7 @@ Les nouvelles grilles de taux par défaut du PAS s’appliqueront aux revenus pe
 <!-- entete-page: 16 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p016-t130 pages=16 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -528,7 +528,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p016-t242 pages=16 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -856,7 +856,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Les modifications proposées s’appliquent aux revenus perçus à partir du 1er janvier 2023.
 
 <!-- tableau id=p024-t487 pages=24 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -868,7 +868,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p024-t599 pages=24 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -925,7 +925,7 @@ Ces mesures n’ont pas d’impact direct sur la jeunesse.
 #### Disposition fiscale
 
 <!-- tableau id=p025-t632 pages=25 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2023 | 2024 | 2025 | 2026 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -1220,10 +1220,8 @@ Les exonérations autorisées se justifient par la nature et l’économie d’u
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p033-t374 pages=33 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1234,10 +1232,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p033-t484 pages=33 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2024,7 +2020,7 @@ Dans le cadre du Plan de relance, le Gouvernement a initié un allègement pére
 <!-- entete-page: 48 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
 <!-- tableau id=p048-t144 pages=48 -->
-Les impôts de production français demeurent néanmoins élevés en comparaison avec les autres pays européens (cf. tableau infra)1.
+- **Titre** : Les impôts de production français demeurent néanmoins élevés en comparaison avec les autres pays européens (cf. tableau infra)1.
 
 | Pays | Impôts de production ( % de PIB) |
 | --- | --- |
@@ -2417,7 +2413,7 @@ Les modalités de calcul de la CVAE peuvent également créer des distorsions da
 Elle peut représenter une charge fiscale élevée pour de nombreuses entreprises, notamment industrielles. Ainsi, la CVAE payée par les entreprises en 2022 s’élèverait à environ 8,9 Md€12. Par ordre décroissant, les secteurs d’activité les plus contributeurs sont présentés dans le tableau ci-après13. L’industrie est le premier contributeur à la CVAE.
 
 <!-- tableau id=p059-t482 pages=59 -->
-Tableau : répartition de la CVAE 2021 due par principaux secteurs d’activité14
+- **Titre** : Tableau : répartition de la CVAE 2021 due par principaux secteurs d’activité14
 
 | Secteur d’activité (réf. Insee : NAF rév. 2, 2008 Niveau 1) | CVAE 2021 |
 | --- | --- |
@@ -2432,7 +2428,7 @@ Tableau : répartition de la CVAE 2021 due par principaux secteurs d’activ
 Lors du remplacement de la TP par la CET, la situation de l’industrie a pu être prise en compte notamment par le biais du mécanisme du PVA. Rapportant l’impôt, notamment foncier, à la valeur ajoutée, le PVA bénéficie principalement aux secteurs d’activité intensifs en capital et donc tout particulièrement à l’industrie. Les entreprises exploitant un établissement industriel au sens foncier représentent ainsi environ 75 % des sommes dégrevées au titre du PVA.
 
 <!-- tableau id=p059-t660 pages=59 -->
-Tableau : répartition du dégrèvement de CFE 2020 obtenu au titre du PVA par secteurs d’activités NAF
+- **Titre** : Tableau : répartition du dégrèvement de CFE 2020 obtenu au titre du PVA par secteurs d’activités NAF
 
 | Secteur d’activité (réf. Insee : NAF rév. 2, 2008 Niveau 1) | Dégrèvement de CFE 2020 au titre du PVA |
 | --- | --- |
@@ -2692,7 +2688,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p065-t437 pages=65 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2765,7 +2761,7 @@ L’attribution aux régions, à compter de 2023, d’une dotation budgétaire 
 ###### 4.2.2 Dispositions fiscales
 
 <!-- tableau id=p066-t662 pages=66 -->
-Montants exprimés en milliards d’euros.
+- **Titre** : Montants exprimés en milliards d’euros.
 
 |  | 2023 | 2024 | 2025 | 2026 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -2955,7 +2951,7 @@ S’agissant du droit de la concurrence, la mesure ne constitue pas une aide d�
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p072-t217 pages=72 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2967,7 +2963,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p072-t329 pages=72 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3030,7 +3026,7 @@ La mesure n’a pas d’impact sur la jeunesse.
 ###### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p073-t296 pages=73 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en milliards d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en milliards d’euros.
 
 |  | 2023 | 2024 | 2025 | 2026 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -3343,10 +3339,8 @@ En revanche, ces tarifs réduits ne concernent pas les produits destinés à cer
 <!-- p. 81 -->
 <!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 81 -->
 
-#### Les tarifs applicables aux charbons sont les suivants :
-
 <!-- tableau id=p081-t128 pages=81 -->
-Les tarifs applicables aux charbons sont les suivants :
+- **Titre** : Les tarifs applicables aux charbons sont les suivants :
 
 | €/MWh | Tarif normal | Tarif des installations soumises à quota | Tarif des installations exposées à la concurrence internationale | Tarif pour les installations de valorisation de la biomasse |
 | --- | --- | --- | --- | --- |
@@ -3373,10 +3367,8 @@ La mise en place d’un mécanisme d’étalement des subventions d’équipemen
 
 La dernière modification de cet article résulte de l’article 10 de la loi  n° 2021-1900 du 30 décembre 2021 de finances pour 2022 qui prévoyait, en cas de fusion de sociétés civiles agricoles, la faculté de ne pas réintégrer la fraction des subventions perçues non encore rapportées au résultat de l’entreprise.
 
-###### 1.2.2. Rationalisation du champ des travaux de rénovation énergétique éligibles au taux réduit de TVA de 5,5 %
-
 <!-- tableau id=p081-t658 pages=81 -->
-1.2.2. Rationalisation du champ des travaux de rénovation énergétique éligibles au taux réduit de TVA de 5,5 %
+- **Titre** : 1.2.2. Rationalisation du champ des travaux de rénovation énergétique éligibles au taux réduit de TVA de 5,5 %
 
 | Articles modifiés (CGI) | Objet | Dernière modification |
 | --- | --- | --- |
@@ -3811,7 +3803,7 @@ Les modifications de l’article 107 de la loi « climat et résilience » s�
 S’agissant des tarifs d’accise applicables sur les énergies fossiles consommées pour les besoins des activités intensives en énergie
 
 <!-- tableau id=p092-t367 pages=92 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3837,7 +3829,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 S’agissant de la rationalisation du champ des travaux de rénovation énergétique éligibles au taux réduit de TVA de 5,5 %
 
 <!-- tableau id=p092-t631 pages=92 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3866,7 +3858,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 S’agissant des autres dispositions du présent article
 
 <!-- tableau id=p093-t195 pages=93 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3949,10 +3941,8 @@ L’impact de la mesure en termes de pourcentage de variation du prix serait de 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2023 ÉVALUATIONS PRÉALABLES Projet de loi de finances 95 -->
 
-#### Impact de la hausse de l’accise en termes de gain budgétaire et d’impact sur le prix unitaire TTC
-
 <!-- tableau id=p095-t134 pages=95 -->
-Impact de la hausse de l’accise en termes de gain budgétaire et d’impact sur le prix unitaire TTC
+- **Titre** : Impact de la hausse de l’accise en termes de gain budgétaire et d’impact sur le prix unitaire TTC
 
 |  | Accise actuelle (€/MWh) | Accise à venir (€/MWh) | Volumes concernés (TWh) | Impact de la hausse de l’accise sur le prix unitaire TTC |
 | --- | --- | --- | --- | --- |
@@ -4256,7 +4246,7 @@ Par ailleurs, le 2 de l’article premier de la directive 2008/118/CE du Conse
 <!-- /tableau -->
 
 <!-- tableau id=p102-t703 pages=102 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4516,10 +4506,8 @@ Dès 2017, le Gouvernement a engagé un travail de rationalisation des dépense
 
 Par ailleurs, conformément à la démarche visant à limiter l’application dans le temps de certaines dépenses fiscales (bornage) pour en évaluer l’efficacité en amont de leur éventuelle prorogation, plusieurs rapports d’évaluation ont été prévus dans chacune de ces lois de finances (cf. tableaux ci-dessous).
 
-#### Dépenses fiscales supprimées ou modifiées en loi de finances pour 2018 :
-
 <!-- tableau id=p109-t284 pages=109 -->
-Dépenses fiscales supprimées ou modifiées en loi de finances pour 2018 :
+- **Titre** : Dépenses fiscales supprimées ou modifiées en loi de finances pour 2018 :
 
 | Impôt | n° dépense fiscale | Description de la dépense fiscale |
 | --- | --- | --- |
@@ -4542,10 +4530,8 @@ Dépenses fiscales supprimées ou modifiées en loi de finances pour 2018 :
 | ISF | 400203 | Réduction d’impôt au titre de certains dons |
 <!-- /tableau -->
 
-#### Dépenses fiscales supprimées ou aménagées en loi de finances pour 2019 :
-
 <!-- tableau id=p109-t691 pages=109-110 -->
-Dépenses fiscales supprimées ou aménagées en loi de finances pour 2019 :
+- **Titre** : Dépenses fiscales supprimées ou aménagées en loi de finances pour 2019 :
 
 | Impôt | n° dépense fiscale | Description de la dépense fiscale |
 | --- | --- | --- |
@@ -4578,10 +4564,8 @@ Dépenses fiscales supprimées ou aménagées en loi de finances pour 2019 :
 <!-- p. 110 -->
 <!-- entete-page: 110 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
-#### Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2020 :
-
 <!-- tableau id=p110-t605 pages=110-112 -->
-Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2020 :
+- **Titre** : Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2020 :
 
 | Impôt | n° dépense fiscale | Description de la dépense fiscale bornée | Bornage / Suppression / Rapport prévu |
 | --- | --- | --- | --- |
@@ -4637,10 +4621,8 @@ Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été pr
 <!-- p. 112 -->
 <!-- entete-page: 112 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
-#### Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2021 :
-
 <!-- tableau id=p112-t451 pages=112 -->
-Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2021 :
+- **Titre** : Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2021 :
 
 | Impôt | n° dépense fiscale | Description de la dépense fiscale | Suppression / Rapport prévu |
 | --- | --- | --- | --- |
@@ -4652,10 +4634,8 @@ Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été pr
 | TICPE | 800111 | végétales pures utilisées comme carburant agricole ou pour l’avitaillement des navires de pêche professionnelle | Suppression |
 <!-- /tableau -->
 
-#### Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2022 :
-
 <!-- tableau id=p112-t627 pages=112-113 -->
-Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2022 :
+- **Titre** : Dépenses fiscales supprimées, bornées ou sur lesquelles un rapport a été prévu en loi de finances pour 2022 :
 
 | Impôt | n° dépense fiscale | Description de la dépense fiscale | Suppression / Rapport prévu |
 | --- | --- | --- | --- |
@@ -4804,7 +4784,7 @@ Aucune disposition relative à l’entrée en vigueur de cette mesure n’est n�
 <!-- /tableau -->
 
 <!-- tableau id=p115-t707 pages=115 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5320,7 +5300,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p127-t264 pages=127 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5501,7 +5481,7 @@ Sans objet.
 Les dispositions relatives à la contribution additionnelle ne sont pas applicables en Guadeloupe, en Guyane, en Martinique, à la Réunion et à Mayotte (article L. 371-13 du CRPM), à Saint-Barthélémy (article L. 372-3 du CRPM), à Saint-Martin (article L. 373-3 du CRPM) et à Saint-Pierre-et-Miquelon (article L. 374-3 du CRPM).
 
 <!-- tableau id=p130-t606 pages=130 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5513,7 +5493,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p130-t704 pages=130 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5567,10 +5547,8 @@ Sans objet.
 
 Augmentation de 60 M€ dans la mesure où il est procédé au doublement du plafond de contribution.
 
-###### 4.2.2. Incidences sur l’emploi public et la charge administrative
-
 <!-- tableau id=p131-t712 pages=131 -->
-4.2.2. Incidences sur l’emploi public et la charge administrative
+- **Titre** : 4.2.2. Incidences sur l’emploi public et la charge administrative
 
 |  | 2022 | 2023 | 2024 | 2025 | Total pour les deux années |
 | --- | --- | --- | --- | --- | --- |
@@ -5985,7 +5963,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p142-t515 pages=142 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6797,7 +6775,7 @@ Les remboursements de cotisations CGLLS font partie des aides d’État au logem
 <!-- /tableau -->
 
 <!-- tableau id=p167-t510 pages=167 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6954,7 +6932,7 @@ Le VI de l’article 46 de la loi n° 2005-1719 du 30 décembre 2005 de finance
 <!-- /tableau -->
 
 <!-- tableau id=p170-t678 pages=170 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6966,7 +6944,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p170-t785 pages=170-171 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7398,7 +7376,7 @@ La mesure est compatible avec le droit de l’Union européenne en vigueur ou en
 <!-- /tableau -->
 
 <!-- tableau id=p182-t353 pages=182 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7738,7 +7716,7 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- tableau id=p188-t779 pages=188-189 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7919,7 +7897,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p193-t329 pages=193 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7967,10 +7945,8 @@ Les présentes dispositions n’ont pas d’incidence sur la jeunesse.
 <!-- p. 194 -->
 <!-- entete-page: 194 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2023 -->
 
-##### 4.2 Évaluation des conséquences pour les administrations publiques concernées
-
 <!-- tableau id=p194-t132 pages=194 -->
-4.2 Évaluation des conséquences pour les administrations publiques concernées
+- **Titre** : 4.2 Évaluation des conséquences pour les administrations publiques concernées
 
 |  | Montants (en M€) |
 | --- | --- |
@@ -8097,7 +8073,7 @@ L’indépendance de la politique monétaire et l’interdiction du financement 
 <!-- /tableau -->
 
 <!-- tableau id=p196-t677 pages=196 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8706,7 +8682,7 @@ Les conclusions EU ECOFIN du 15 Mars 2022 engagent les États membres à adopter
 <!-- /tableau -->
 
 <!-- tableau id=p211-t485 pages=211 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9258,7 +9234,7 @@ Le périmètre d’application de la mesure concerne le territoire métropolitai
 Si l’objectif, à terme, est d’attribuer un total de 49 points, le nombre de points attribués sera échelonné sur un horizon pluriannuel au regard des capacités financières du MINARM.
 
 <!-- tableau id=p225-t381 pages=225 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9270,7 +9246,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p225-t493 pages=225 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9672,7 +9648,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p235-t464 pages=235 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10199,7 +10175,7 @@ Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours 
 <!-- /tableau -->
 
 <!-- tableau id=p246-t702 pages=246 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10421,7 +10397,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p252-t269 pages=252 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10603,7 +10579,7 @@ Les aides financières susceptibles d’être octroyées aux entreprises adapté
 <!-- /tableau -->
 
 <!-- tableau id=p256-t311 pages=256 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |

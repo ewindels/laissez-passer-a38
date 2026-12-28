@@ -186,10 +186,8 @@ Le ministère conduit les mutations importantes que sont la réforme de la carte
 
 ### CREDITS DE LA MISSION EN 2011
 
-#### 1 - Tableaux de synthèse de l’exécution en AE et CP1
-
 <!-- tableau id=p013-t290 pages=13 -->
-1 -  Tableaux de synthèse de l’exécution en AE et CP1
+- **Titre** : 1 -  Tableaux de synthèse de l’exécution en AE et CP1
 
 | Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -604,7 +602,7 @@ La seconde section dénommée « Travail des détenus en milieu pénitentiaire �
 Le montant prévisionnel des recettes et des dépenses était fixé à 105 M€ dans le PAP 2011. Il a été porté à 125 M€10 dans l’état prévisionnel de gestion 2011 du CC 912 qui tient compte de la démarche, initiée en 2008, consistant à réduire le périmètre des dépenses payées directement par le régisseur11 et à imputer l’ensemble des ventes et prestations de cantine aux détenus sur le compte de commerce. Les flux observés confirment cette tendance qui conduit dans l’état prévisionnel de gestion 2012 à porter ces montants à 145 M€ (125 M€ inscrits au PAP 2012).
 
 <!-- tableau id=p032-t402 pages=32 -->
-Les données d’encaissement et de décaissements effectifs au 31 décembre 2011 ressortent aux montants suivants :
+- **Titre** : Les données d’encaissement et de décaissements effectifs au 31 décembre 2011 ressortent aux montants suivants :
 
 | CC 912 en M€ | Recettes | Dépenses | Résultat |
 | --- | --- | --- | --- |
@@ -683,7 +681,7 @@ La circulaire autorisait l’imputation d’une diminution de crédits par amend
 Les montants mis en réserves ont donc été réduits à due concurrence de l’amendement de minoration voté en deuxième délibération à l’Assemblée Nationale pour 3,27 M€ en AE et 2,15 M€ en CP, et de la correction appliquée aux subventions pour charges de service public proportionnellement à la part des dépenses de personnel dans le budget de chaque opérateur soit 1,73 M€ en AE et CP. Ces montants ont été validés par le CBCM au stade de la PBI et sont conformes aux exceptions visées par la circulaire précitée.
 
 <!-- tableau id=p035-t487 pages=35 -->
-Les crédits mis en réserve s’élevaient par conséquent aux montants suivants :
+- **Titre** : Les crédits mis en réserve s’élevaient par conséquent aux montants suivants :
 
 | Programme | T2 AE | HT2 - AE | Total AE |
 | --- | --- | --- | --- |
@@ -795,7 +793,7 @@ judiciaires du ministère de l’intérieur vers le ministère de la justice pou
 décompte des emplois dans Chorus par rapport à ODE (évoquée supra). L’évolution doit cependant être différenciée selon les programmes. Les services judiciaires poursuivent leur progression alors que la protection judiciaire de la jeunesse connaît une diminution significative liée à l’évolution de ses missions et notamment à son recentrage sur la délinquance des mineurs.
 
 <!-- tableau id=p038-t380 pages=38 -->
-Facteurs d'évolution du plafond d'emplois entre 2010 et 2011
+- **Titre** : Facteurs d'évolution du plafond d'emplois entre 2010 et 2011
 
 |  | Impact en emplois (ETPT) | Observations |
 | --- | --- | --- |
@@ -830,7 +828,7 @@ Mission Justice Evolution et exécution du plafond d'emploi consolidé 2009-2011
 | Exécution du plafond d'emploi consolidé de la mission | 73 112 | 73 776 | 75 608 | 2 496 |
 | Ecart | -761 | -351 | -744 | 17 |
 
-* données provisoires au 31 décembre 2011.
+- **Note** : * données provisoires au 31 décembre 2011.
 <!-- /tableau -->
 
 #### 2 - Emploi et masse salariale : l’impact budgétaire du 1 sur 2
@@ -845,7 +843,7 @@ L’impact final du 1 sur 2 se décompose ainsi :
 <!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t173 pages=40 -->
-Mission Justice – 1 sur 2 et retour catégoriel
+- **Titre** : Mission Justice – 1 sur 2 et retour catégoriel
 
 |  | 2009 | 2010 | 2011 | Triennal |
 | --- | --- | --- | --- | --- |
@@ -967,7 +965,7 @@ Pour autant, tous les programmes conduisent avec leurs BOP un dialogue de gestio
 #### 1 - Synthèse de l’exécution du triennal
 
 <!-- tableau id=p046-t315 pages=46 -->
-Ecart avec l'exécution du budget triennal 2009-2011 – AE
+- **Titre** : Ecart avec l'exécution du budget triennal 2009-2011 – AE
 
 | Mission Justice › En Md€ | Autorisations d'engagement (AE) › 2009 | Autorisations d'engagement (AE) › 2010 | Autorisations d'engagement (AE) › 2011 |
 | --- | --- | --- | --- |
@@ -979,7 +977,7 @@ Ecart avec l'exécution du budget triennal 2009-2011 – AE
 <!-- /tableau -->
 
 <!-- tableau id=p046-t483 pages=46 -->
-Ecart avec l'exécution du budget triennal 2009-2011 – CP
+- **Titre** : Ecart avec l'exécution du budget triennal 2009-2011 – CP
 
 | Mission Justice › En Md€ | Crédits de paiement (CP) › 2009 | Crédits de paiement (CP) › 2010 | Crédits de paiement (CP) › 2011 |
 | --- | --- | --- | --- |
@@ -1072,7 +1070,7 @@ S’agissant du programme 310, le triennal 2009-2011 intégrait une baisse de la
 Par ailleurs, le changement de périmètre lié au transfert de la subvention de fonctionnement de l’EPPJP du programme 166 au programme 310 a modifié les hypothèses de construction de la dotation prévue dans le triennal. La dotation en LFI 2011 en a tenu compte.
 
 <!-- tableau id=p049-t600 pages=49-50 -->
-P 310 fonctionnement – Triennal 2009 2011 en M€ de CP
+- **Titre** : P 310 fonctionnement – Triennal 2009 2011 en M€ de CP
 
 |  | 2009 | 2010 | 2011 | Total |
 | --- | --- | --- | --- | --- |
@@ -1095,7 +1093,7 @@ P 310 fonctionnement – Triennal 2009 2011 en M€ de CP
 #### 2 - L’exercice 2011 au regard du triennal 2011 – 2013
 
 <!-- tableau id=p050-t274 pages=50 -->
-Ecart avec l'exécution du budget triennal 2011-2013
+- **Titre** : Ecart avec l'exécution du budget triennal 2011-2013
 
 | Mission Justice › En Md€ | Autorisations d'engagement (AE) › 2011 | Autorisations d'engagement (AE) › 2012 |  | Autorisations d'engagement (AE) › 2013 |
 | --- | --- | --- | --- | --- |
@@ -1107,7 +1105,7 @@ Ecart avec l'exécution du budget triennal 2011-2013
 <!-- /tableau -->
 
 <!-- tableau id=p050-t438 pages=50 -->
-Ecart avec l'exécution du budget triennal 2011-2013
+- **Titre** : Ecart avec l'exécution du budget triennal 2011-2013
 
 | Mission Justice › En Md€ | Crédits de paiement (CP) › 2011 | Crédits de paiement (CP) › 2012 |  | Crédits de paiement (CP) › 2013 |
 | --- | --- | --- | --- | --- |
@@ -1144,7 +1142,7 @@ a) Evolution des restes à payer budgétaires
 Le ministère n’a pas été en mesure de fournir avant la production des RAP une actualisation des tableaux de suivi des crédits de paiement associés à la consommation des autorisations d’engagement.
 
 <!-- tableau id=p051-t421 pages=51 -->
-L’analyse qui suit se réfère donc uniquement aux données figurant dans les RAP 2010, PAP 2011 et PAP 2012.
+- **Titre** : L’analyse qui suit se réfère donc uniquement aux données figurant dans les RAP 2010, PAP 2011 et PAP 2012.
 
 |  | Solde des engagements non couverts par des paiements (M€) › Au 31/12/2010* | Solde des engagements non couverts par des paiements (M€) › Au 31/12/2011** | Solde des engagements non couverts par des paiements (M€) › Au 31/12/2012*** |
 | --- | --- | --- | --- |
@@ -1155,7 +1153,7 @@ L’analyse qui suit se réfère donc uniquement aux données figurant dans les 
 | P310 | 137 | 107 | 113 |
 | Total | 5 451 | 6 789 | 9 784 |
 
-* RAP 2010 ** PAP 2011 *** PAP 2012
+- **Note** : * RAP 2010 ** PAP 2011 *** PAP 2012
 <!-- /tableau -->
 
 La progression du solde des engagements non couverts par des paiements atteint 80 % entre 2010 et 2012. Cette progression, qui prend en compte les engagements des années antérieures traduit marginalement l’impact des frais de justice sur la gestion budgétaire mais surtout la stratégie de développement des investissements immobiliers en PPP et des contrats de gestion déléguée15. Elle tire en effet essentiellement son origine dans les programmes 166 et 107 sur lesquels se concentrent ces 15 Les restes à payer concernant la gestion déléguée atteignent 1 077 M€ en prévision d’exécution 2012.
@@ -1180,7 +1178,7 @@ Le total des engagements non couverts par des crédits de paiement au 31 décemb
 Par ailleurs, le nouveau programme immobilier se traduit par l’engagement de 504 M€ d’AE en 2011 et de 1 852 M€ d’AE en 2012.
 
 <!-- tableau id=p052-t560 pages=52-53 -->
-Les principales opérations immobilières du P 107 en cours sont les suivantes :
+- **Titre** : Les principales opérations immobilières du P 107 en cours sont les suivantes :
 
 | Programme | Opération | Echéancier d'AE › <2012 | Echéancier d'AE › 2012 | Echéancier d'AE › 2013 | Reste à payer au 01/01/2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1246,7 +1244,7 @@ La suppression jurisprudentielle d’un dispositif de taux réduit de la TVA con
 <!-- entete-page: MISSION JUSTICE 55 -->
 
 <!-- tableau id=p055-t250 pages=55 -->
-Mission Justice
+- **Titre** : Mission Justice
 
 |  | Dépenses fiscales principales rattachées aux programmes › Nombre de dispositifs | Dépenses fiscales principales rattachées aux programmes › Montant total (en M€) | Dépenses fiscales subsidiaires rattachées aux programmes › Nombre de dispositifs | Dépenses fiscales subsidiaires rattachées aux programmes › Montant total (en M€) |
 | --- | --- | --- | --- | --- |
@@ -1257,7 +1255,7 @@ Mission Justice
 | › 2011* | 1 | 11,00 |  |  |
 | Evolution sur cinq ans | -1 | -44,00 | 0 | 0,00 |
 
-* LFI si les chiffres de l'exécution ne sont pas disponibles
+- **Note** : * LFI si les chiffres de l'exécution ne sont pas disponibles
 <!-- /tableau -->
 
 Le nouveau taux s’appliquant aux missions d’assistance achevées à compter du 31 décembre 2010, pour les missions rétribuées en 2011 et achevées avant cette date, le taux réduit de 5,5 % a continué à s’appliquer partiellement en 2011. Sur cet exercice, l’impact du changement de taux de TVA applicable aux prestations d’aide juridique toutes missions confondues (aide juridictionnelle, assistance durant la garde à vue, intervention au cours d’une médiation ou d’une composition pénale, assistance à détenu) ressort donc aux montants suivants :
@@ -1266,7 +1264,7 @@ Le nouveau taux s’appliquant aux missions d’assistance achevées à compter 
 <!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t173 pages=56 -->
-Règlements définitifs des CARPA en 2010 - 2011
+- **Titre** : Règlements définitifs des CARPA en 2010 - 2011
 
 |  | Montant HT des règlements définitifs | TVA | Montant TTC des règlements définitifs | Taux moyen de TVA16 |
 | --- | --- | --- | --- | --- |
@@ -1354,13 +1352,13 @@ La hausse des dépenses s’explique ainsi principalement par la hausse progress
 | Nombre d'admissions | 894 409 | 890 020 | 900 704 | 911 409 | 930 000 |
 | Evolution annuelle |  | -0,5 % | 1,2 % | 1,2 % | 2,0 % |
 
-* prévision du PAP 2012.
+- **Note** : * prévision du PAP 2012.
 <!-- /tableau -->
 
 b) Santé des détenus
 
 <!-- tableau id=p059-t422 pages=59 -->
-L’évolution des cotisations dues à l’ACOSS sur la période est la suivante :
+- **Titre** : L’évolution des cotisations dues à l’ACOSS sur la période est la suivante :
 
 | en M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1499,7 +1497,7 @@ Le montant des subventions versées aux opérateurs du ministère de la Justice 
 <!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t199 pages=66 -->
-Evolution des subventions aux opérateurs (CP) - Périmètre courant (en M€)
+- **Titre** : Evolution des subventions aux opérateurs (CP) - Périmètre courant (en M€)
 
 | Tous opérateurs de la mission | 2007 | 2008 | 2009 | 2010 | 2011 | Evol° en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1515,7 +1513,7 @@ La baisse de 25 % constatée est due au changement au transfert de deux opérate
 Origine de l’évolution globale des subventions allouées à périmètre courant
 
 <!-- tableau id=p066-t456 pages=66 -->
-(CP)
+- **Titre** : (CP)
 
 | Tous opérateurs de la mission | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1523,7 +1521,7 @@ Origine de l’évolution globale des subventions allouées à périmètre coura
 | Grande chancellerie de la Légion d'honneur** | 24,29 | 0,00 | 0,00 | 0,00 | 0,00 | -100 % |
 | Chancellerie de l'ordre national de la Libération** | 0,80 | 0,00 | 0,00 | 0,00 | 0,00 | -100 % |
 
-* Les rémunérations des auditeurs de justice sont financées sur le P166 depuis 2010 ** Les deux ordres ont quitté la mission Justice au 1er janvier 2008 et sont désormais rattaché au programme 129-Direction de l’action du gouvernement
+- **Note** : * Les rémunérations des auditeurs de justice sont financées sur le P166 depuis 2010 ** Les deux ordres ont quitté la mission Justice au 1er janvier 2008 et sont désormais rattaché au programme 129-Direction de l’action du gouvernement
 <!-- /tableau -->
 
 S’agissant de l’ENM, dans le même esprit, les dépenses de fonctionnement directement rattachables à la formation initiale des auditeurs de justice sont désormais pris en charge par le titre 3 du programme 166. Enfin, le fonds de roulement a été réduit de 4 à 3 mois de fonctionnement, sur un périmètre plus restreint, réduisant encore la subvention pour charges de service public. La subvention 2011 a cependant été évaluée en hausse de 13,88 %, afin de financer les moyens nouveaux nécessaires à la poursuite des réformes de l’ENM (et notamment la création du cycle supérieur d’administration de la justice, le stage à l’étranger des auditeurs de justice, et le nouveau schéma directeur informatique).
@@ -1536,7 +1534,7 @@ Par ailleurs, dans le détail, les subventions accordées aux opérateurs n’ay
 Evolution des subventions allouées à un échantillon d'opérateurs (CP)
 
 <!-- tableau id=p067-t319 pages=67 -->
-Périmètre constant (en M€)
+- **Titre** : Périmètre constant (en M€)
 
 | Tous opérateurs de la mission | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1562,14 +1560,14 @@ La progression des crédits de l’APIJ est directement liée aux recrutements e
 Les montants alloués à la mission de recherche droit et justice sont, quant à eux, assez peu significatifs. Il est, cela étant, fait mention du fait que pour la deuxième année consécutive, l’opérateur prélève sur son fonds de roulement pour financer le paiement des recherches ou parties de recherches achevées durant l’exercice.
 
 <!-- tableau id=p068-t433 pages=68 -->
-c) Le poids des opérateurs en termes d’emplois
+- **Titre** : c) Le poids des opérateurs en termes d’emplois
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Emplois sous plafond des opérateurs* | 1 631 | 1 183 | 1 036 | 534 | 532 | -67,37 % |
 | Part des emplois "opérateurs" dans le plafond consolidé de la mission | 2,33 % | 1,67 % | 1,44 % | 0,73 % | 0,71 % | 1,62 point de % |
 
-* Somme des emplois sous plafond "Etat" affectés aux opérateurs et des emplois sous plafond "Opérateurs"
+- **Note** : * Somme des emplois sous plafond "Etat" affectés aux opérateurs et des emplois sous plafond "Opérateurs"
 <!-- /tableau -->
 
 La part des emplois des opérateurs dans le plafond d’emploi du ministère est très restreinte et n’a cessé de se réduire depuis 2007.
@@ -1600,7 +1598,7 @@ Les subventions ont par ailleurs fait l’objet de réductions supplémentaires 
 La régulation en gestion du montant total des subventions
 
 <!-- tableau id=p069-t545 pages=69 -->
-pour charge de service public
+- **Titre** : pour charge de service public
 
 |  | En M€ | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -1615,7 +1613,7 @@ pour charge de service public
 La régulation en gestion du montant total des subventions
 
 <!-- tableau id=p070-t205 pages=70 -->
-pour charge de service public
+- **Titre** : pour charge de service public
 
 |  | En M€ | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -1629,7 +1627,7 @@ c) La dynamique des emplois
 Le ministère de la justice et des libertés  a mis en œuvre de façon différenciée les dispositifs généraux de maîtrise des dépenses de l’Etat en fonction de l’opérateur concerné. De plus, l’analyse est différente s’agissant de l’évolution du plafond lui-même et des emplois effectifs. L’évolution du plafond montre en effet une tendance plus favorable, le niveau de départ étant plus élevé :
 
 <!-- tableau id=p070-t425 pages=70 -->
-Mission Justice – Evolution du plafond d'emploi des opérateurs
+- **Titre** : Mission Justice – Evolution du plafond d'emploi des opérateurs
 
 |  | 2010 | 2011 | 2012 | Variation 2010- 2011 | Variation 2011 - 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1642,7 +1640,7 @@ Mission Justice – Evolution du plafond d'emploi des opérateurs
 <!-- /tableau -->
 
 <!-- tableau id=p070-t583 pages=70 -->
-Mission Justice – Evolution des emplois des opérateurs
+- **Titre** : Mission Justice – Evolution des emplois des opérateurs
 
 |  | 2010 | 2011 | 2012* | Variation 2010- 2011 | Variation 2011 - 2012 |
 | --- | --- | --- | --- | --- | --- |

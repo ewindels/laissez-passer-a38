@@ -330,7 +330,7 @@ Le calcul des recettes prévisionnelles des amendes radars est effectué par la 
 Tableau n° 1 : Hypothèses de recettes forfaitaires radars
 
 <!-- tableau id=p026-t252 pages=26 -->
-en 2019 et 2020
+- **Titre** : en 2019 et 2020
 
 |  | 2019 | 2020 |
 | --- | --- | --- |
@@ -347,15 +347,15 @@ en 2019 et 2020
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE « CONTROLE DE LA CIRCULATION -->
 
 <!-- tableau id=p027-t178 pages=27 -->
-ET DU STATIONNEMENT ROUTIERS » 27
+- **Titre** : ET DU STATIONNEMENT ROUTIERS » 27
 
 |  |  |  |
 | --- | --- | --- |
 | Total (M€) | 1 036 | 831 |
 | Evolution 2020/2019 | - 31,8 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DSR
+- **Source** : Cour des comptes d’après données DSR
+<!-- /tableau -->
 
 Cependant l’impact sur le CAS en LFI est neutre, puisque par construction ce sont les crédits de l’AFITF, solde entre les recettes et les autres affectations prioritaire, qui jouent le rôle de variable d’ajustement.
 
@@ -371,15 +371,15 @@ Le produit des amendes forfaitaires hors contrôle automatisé et des amendes fo
 Tableau n° 2 : Recettes votées en LFI autres que les amendes
 
 <!-- tableau id=p028-t195 pages=28 -->
-forfaitaires radars en 2019 et 2020
+- **Titre** : forfaitaires radars en 2019 et 2020
 
 |  | 2019 | 2020 |
 | --- | --- | --- |
 | Total (M€) | 831 | 1 108 |
 | Evolution 2020/2019 | \+33.3 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette évaluation a cependant peu d’impact puisque les dépenses du programme 754 correspondent aux recettes constatées de l’année antérieure et que les dépenses du programme 755 sont plafonnées.
 
@@ -416,7 +416,7 @@ Enfin le taux de paiement des amendes au stade majoré reste faible, tandis que 
 Tableau n° 3 : Pve routier majorées : évolution 2017-2020 des
 
 <!-- tableau id=p030-t273 pages=30 -->
-sommes à recouvrer et taux de recouvrement
+- **Titre** : sommes à recouvrer et taux de recouvrement
 
 | année | Familles d’amendes | Montant pris en charge en € | Taux de recouvrement en % |
 | --- | --- | --- | --- |
@@ -426,9 +426,9 @@ sommes à recouvrer et taux de recouvrement
 |  | Dont stationnement payant | 273 310 | 20,62 |
 | 2020 | Pve routier | 697 871 226 | ND |
 |  | Dont stationnement payant | 69 021 | ND |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 #### 2.2.2Des ajustements en loi de finances rectificative n° 4
 
@@ -484,7 +484,7 @@ Source : Cour des comptes
 Tableau n° 5 : Évolution des dépenses du CAS par programme
 
 <!-- tableau id=p033-t501 pages=33 -->
-2019-2020 (CP) en M€
+- **Titre** : 2019-2020 (CP) en M€
 
 | CAS | 2019 | 2020 | Évolution (%) |
 | --- | --- | --- | --- |
@@ -493,9 +493,9 @@ Tableau n° 5 : Évolution des dépenses du CAS par programme
 | P754 | 571,4 | 655,8 | \+ 14.8 |
 | P755 | 495,3 | 342,7 | - 30,8 |
 | Total | 1 387.1 | 1 326.3 | 4,4 |
-<!-- /tableau -->
 
-Source : Cour des Compte-DB
+- **Source** : Cour des Compte-DB
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -515,10 +515,8 @@ ET DU STATIONNEMENT ROUTIERS » 35
 
 ### 2.4 Perspectives associées à la trajectoire budgétaire
 
-#### 2.4.1Soldes budgétaire et cumulés
-
 <!-- tableau id=p035-t264 pages=35 -->
-2.4.1Soldes budgétaire et cumulés
+- **Titre** : 2.4.1Soldes budgétaire et cumulés
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -527,9 +525,9 @@ ET DU STATIONNEMENT ROUTIERS » 35
 | Total dépenses du CAS | 1 286 | 1 342 | 1 362 | 1 465.5 | 1 387 | 1 326 |
 | Solde budgétaire | 43 | 79 | 166 | - 4 | - 40 | - 182 |
 | Solde comptable | 799 | 878 | 1 043 | 1 039 | 999 | 817 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Comme en 2018 et 2019, mais dans des proportions plus importantes, le solde budgétaire est négatif en 2020. Cette situation est expliquée par les modalités de consommation des recettes du programme 754.
 
@@ -593,7 +591,7 @@ Les dépenses du programme 751- Structures et dispositifs de sécurité routièr
 Tableau n° 7 : Évolution des dépenses du programme 751
 
 <!-- tableau id=p039-t493 pages=39 -->
-(2018-2020)
+- **Titre** : (2018-2020)
 
 |  | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -602,9 +600,9 @@ Tableau n° 7 : Évolution des dépenses du programme 751
 | Action 3 | 21 | 17.4 | 21,5 | 12,5 | 11,2 | 19 |
 | Action 4 | 28,3 | 28,1 | 34,3 | 31,1 | 41,6 | 40,6 |
 | Total | 310,9 | 263,6 | 326,8 | 294,1 | 315,7 | 301,6 |
-<!-- /tableau -->
 
-Source : DSR
+- **Source** : DSR
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -614,7 +612,7 @@ Source : DSR
 Les dépenses de l’action 1- Dispositifs de contrôle sont consacrées à la maintenance, au déploiement et au pilotage des équipements du contrôle automatisé. Elles ont régulièrement augmenté en AE et en CP entre 2018 et 2020, sous l’effet de la diversification et de la modernisation du parc de radars, mais également de l’augmentation des coûts de maintenance. Cette augmentation est essentiellement liée aux actes de vandalisme subis par les radars en 2018 et 2019. Cependant, certains équipements ou modes de contrôles plus récents présentent un coût de maintenance plus élevé que la moyenne des équipements de contrôle, ce qui doit appeler à la vigilance.
 
 <!-- tableau id=p040-t385 pages=40 -->
-Tableau n° 8 : Coût de maintenance annuelle par type de radars (€)
+- **Titre** : Tableau n° 8 : Coût de maintenance annuelle par type de radars (€)
 
 | Types de radars | Coût de maintenance |
 | --- | --- |
@@ -628,9 +626,9 @@ Tableau n° 8 : Coût de maintenance annuelle par type de radars (€)
 | › Radars « vitesse moyenne » | 13 157,89 € |
 | ›› Radars pédagogiques | 455,06 € |
 | › Radars Chantiers | 26 506,02 € |
-<!-- /tableau -->
 
-Source : DSR
+- **Source** : DSR
+<!-- /tableau -->
 
 Malgré ces évolutions, la DSR s’est fixée comme objectif de baisser régulièrement le coût de la maintenance des radars, afin
 
@@ -676,7 +674,7 @@ ET DU STATIONNEMENT ROUTIERS » 43
 Les dépenses 2020 sont résumées dans le tableau ci-dessous.
 
 <!-- tableau id=p043-t238 pages=43 -->
-Tableau n° 9 : Dépenses 2020 du programme 754
+- **Titre** : Tableau n° 9 : Dépenses 2020 du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -694,7 +692,7 @@ Au 31 décembre 2020, les crédits non consommés et dus aux collectivités loca
 Tableau n° 10 : Crédits non consommés et dus aux collectivités
 
 <!-- tableau id=p043-t456 pages=43 -->
-territoriales du programme 754
+- **Titre** : territoriales du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -756,7 +754,7 @@ tripartite ANTAI/DGPN/DGGN, relative à la prise en charge des frais de location
 Tableau n° 11 : Évolution des dépenses de l’ANTAI
 
 <!-- tableau id=p046-t238 pages=46 -->
-(2015-2020) en M€
+- **Titre** : (2015-2020) en M€
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -764,9 +762,9 @@ Tableau n° 11 : Évolution des dépenses de l’ANTAI
 | Fonctionnement | 112,29 | 92,19 | 91,3 | 87,2 | 75,6 |
 | Investissement | 1,57 | 12,9 | 13,2 | 11,9 | 10 |
 | TOTAL | 115,42 | 108,17 | 107,6 | 103,1 | 89,7 |
-<!-- /tableau -->
 
-Source : DSR
+- **Source** : DSR
+<!-- /tableau -->
 
 ###### 3.3.3.1 Les dépenses de fonctionnement et d’intervention : 87,2 M€ en CP
 
@@ -799,15 +797,15 @@ La masse salariale (dépenses de personnel et dépenses de fonctionnement pour l
 #### 3.3.4 Un fonds de roulement qui continue à augmenter
 
 <!-- tableau id=p048-t212 pages=48 -->
-Tableau n° 12 : Évolution du fonds de roulement 2016-2019
+- **Titre** : Tableau n° 12 : Évolution du fonds de roulement 2016-2019
 
 | Exercices (au 31/12) | Exécution 2016 | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Niveau du fonds de roulement | 37,8 M€ | 41,3 M€ | 52,5 M€ | 71,3 M€ | 87,5 M€ |
 | › Niveau de la trésorerie | 38,8 M€ | 40,2 M€ | 44,3 M€ | 65,6 M€ | 80,1 M€ |
-<!-- /tableau -->
 
-Source : DSR
+- **Source** : DSR
+<!-- /tableau -->
 
 En 2019, le fonds de roulement représentait 7,6 mois d’activité, ratio dont le caractère particulièrement élevé a été souligné par le CBCM lors du compte-rendu de gestion (CRG) n°2. En 2020, le fonds de roulement représente plus de onze mois d’activité.
 
@@ -896,10 +894,8 @@ Il convient par ailleurs de souligner au sein des indicateurs du COP de l’ANTA
 
 ET DU STATIONNEMENT ROUTIERS » 53
 
-##### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p053-t218 pages=53 -->
-Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

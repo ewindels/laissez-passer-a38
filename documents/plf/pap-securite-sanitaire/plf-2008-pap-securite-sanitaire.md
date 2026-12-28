@@ -208,10 +208,8 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t254 pages=14 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -222,10 +220,8 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 | Totaux |  | 175 593 619 | 10 667 936 | 186 261 555 | 2 500 000 |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t450 pages=14 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -241,10 +237,8 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -255,10 +249,8 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 | Totaux |  | 92 181 941 | 12 385 631 | 104 567 572 | 5 500 000 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t450 pages=15 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -274,10 +266,8 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -288,10 +278,8 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 | Totaux |  | 522 744 296 | 2 139 038 | 27 822 270 | 552 705 604 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t450 pages=16 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -305,10 +293,8 @@ De nombreuses mesures ont été prises au cours de ces dernières années pour r
 <!-- p. 17 -->
 <!-- entete-page: PLF 2008 CRÉDITS DU PROGRAMME Programme n° 228 Veille et sécurité sanitaires 17 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -332,10 +318,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p018-t236 pages=18 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -488,7 +472,7 @@ La mesure de l’efficacité de la gestion des alertes (délai de réaction de l
 ## INDICATEUR 1.1 : Pourcentage de plans nationaux et de procédures ayant fait l’objet d’un retour d’expérience ou d’un exercice au cours des trois dernières années
 
 <!-- tableau id=p027-t432 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,7 +485,7 @@ Précisions méthodologiques : Plans nationaux et procédures créées ou modifi
 ## INDICATEUR 1.2 : Pourcentage d’agents assurant des astreintes formés à la gestion des alertes sanitaires
 
 <!-- tableau id=p027-t666 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -520,7 +504,7 @@ Les professionnels de santé et la population en général sont les acteurs dét
 ## INDICATEUR 2.1 : Nombre de professionnels de santé inscrits à la messagerie "DGS Urgent"
 
 <!-- tableau id=p028-t408 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -533,7 +517,7 @@ Précisions méthodologiques : La DGS dispose en temps réel du nombre d’inscr
 ## INDICATEUR 2.2 : Pourcentage de communiqués de presse repris par la presse
 
 <!-- tableau id=p028-t656 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -552,7 +536,7 @@ Le nombre de détections d’anomalies rapporté au nombre de contrôles constit
 ## INDICATEUR 3.1 : Nombre de détections d’anomalies / nombre de contrôles
 
 <!-- tableau id=p029-t226 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,7 +551,7 @@ L’AFSSAPS, dans le cadre de son projet d’établissement et du projet de cont
 ## INDICATEUR 4.1 : Délai de traitement des autorisations de mise sur le marché (AMM,...)
 
 <!-- tableau id=p029-t528 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -585,7 +569,7 @@ La pénurie de greffons est structurelle. Un des objectifs de l’Agence de la b
 ## INDICATEUR 5.1 : Nombre de greffes d’organes
 
 <!-- tableau id=p030-t154 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +583,7 @@ En matière de sécurité sanitaire de l’eau destinée à la consommation huma
 ## INDICATEUR 6.1 : Evolution de la proportion de la population alimentée par de l’eau non conforme pour les paramètres microbiologiques et pesticides
 
 <!-- tableau id=p030-t502 pages=30 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -612,7 +596,7 @@ Précisions méthodologiques : Evolution de la proportion de la population alime
 ## INDICATEUR 6.2 : Evolution du pourcentage de captages d’eau destinée à la consommation humaine protégés par un périmètre de protection
 
 <!-- tableau id=p030-t713 pages=30 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -629,10 +613,8 @@ Précisions méthodologiques : Rapport du nombre de captages protégés (c’est
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t221 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,10 +642,8 @@ Les crédits inscrits par la loi de finances sur ce programme sont essentielleme
 <!-- p. 33 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 33 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p033-t173 pages=33 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -679,7 +659,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2010 sur engagements non couverts au 31/12/2008 | (10) | 500 000 |
 | Estimation du montant maximal de CP nécessaires après 2010 pour couvrir les engagements non couverts au 31/12/2008 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2008 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2007. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -687,10 +667,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Veille, surveillance, expertise et alerte
-
 <!-- tableau id=p034-t207 pages=34 -->
-ACTION n° 01 : Veille, surveillance, expertise et alerte
+- **Titre** : ACTION n° 01 : Veille, surveillance, expertise et alerte
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -700,10 +678,8 @@ ACTION n° 01 : Veille, surveillance, expertise et alerte
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p034-t346 pages=34 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -779,10 +755,8 @@ La majeure partie des crédits est affectée à l’InVS pour cette action qui e
 <!-- p. 36 -->
 <!-- entete-page: 36 Veille et sécurité sanitaires Programme n° 228 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p036-t150 pages=36 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -818,10 +792,8 @@ Au titre des services déconcentrés :
 <!-- p. 37 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 228 Veille et sécurité sanitaires 37 -->
 
-## ACTION n° 02 : Gestion des urgences, des situations exceptionnelles et des crises
-
 <!-- tableau id=p037-t151 pages=37 -->
-ACTION n° 02 : Gestion des urgences, des situations exceptionnelles et des crises
+- **Titre** : ACTION n° 02 : Gestion des urgences, des situations exceptionnelles et des crises
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -831,10 +803,8 @@ ACTION n° 02 : Gestion des urgences, des situations exceptionnelles et des cris
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p037-t290 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -911,10 +881,8 @@ Les crédits de subventions sur cette action se répartissent entre les agences 
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p039-t184 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -971,10 +939,8 @@ Les crédits de subventions sur cette action se répartissent entre les agences 
 
 - 3 341 136 € : subvention à l’Agence de biomédecine (ABM).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p040-t449 pages=40 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1002,10 +968,8 @@ Il s’agit, en services déconcentrés, d’assurer le financement des « trava
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t184 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1048,10 +1012,8 @@ Les crédits de subventions sur cette action se répartissent entre les agences 
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p042-t221 pages=42 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1061,10 +1023,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 82 910 423 | 82 859 779 | 79 804 430 | 79 804 430 | 160 330 417 | 140 330 417 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p042-t412 pages=42 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -1075,10 +1035,8 @@ CONSOLIDATION DES EMPLOIS
 
 Les éléments du RAP 2006 concernant l’AFSSAPS (emplois rémunérés par l’opérateur (959,5)) présentaient une erreur matérielle corrigée dans le PAP 2008 (946).
 
-## EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p042-t578 pages=42 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1132,7 +1090,7 @@ Les six orientations stratégiques retenues pour l’AFSSAPS dans le cadre de ce
 <!-- /tableau -->
 
 <!-- tableau id=p044-t369 pages=44 -->
-Action 3 : Production et mise en œuvre de règles, recommandations de décisions et autres dispositifs
+- **Titre** : Action 3 : Production et mise en œuvre de règles, recommandations de décisions et autres dispositifs
 
 | Indicateur | Cible | Fin 2007 / 2008 |
 | --- | --- | --- |
@@ -1142,17 +1100,16 @@ Action 3 : Production et mise en œuvre de règles, recommandations de décision
 <!-- /tableau -->
 
 <!-- tableau id=p044-t451 pages=44 -->
-Action 4 : Information et formation
+- **Titre** : Action 4 : Information et formation
 
 | Indicateur | Cible | 2008 |
 | --- | --- | --- |
 | Base de données mises en place | RCP Dispositifs médicaux et dispositifs médicaux in vitro (DM/ et DM/DIV) | Réalisée Réalisée |
 <!-- /tableau -->
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p044-t550 pages=44 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p044-t550 pages=44 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,7 +1134,7 @@ FINANCEMENT DE L’ÉTAT
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p045-t151 pages=45 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -1187,17 +1144,15 @@ Ressources de l’opérateur (En milliers d’euros)
 L’AFSSAPS a été autorisée à prélever 21 870 443 € sur son fonds de roulement, qui ont principalement été utilisés pour financer le programme d’investissement de l’agence.
 
 <!-- tableau id=p045-t269 pages=45 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 64 258 | 35 542 | 16 725 | 116 525 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p045-t354 pages=45 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -1238,10 +1193,9 @@ L'institut participe, dans le cadre de ses missions, à l'action européenne et 
 
 -accroissement des capacités d’alerte ; - développement de la surveillance des risques professionnels, en lien avec l’AFSSET ; - renforcement des cellules interrégionales d’épidémiologie ; - accroissement de l’expertise sur les risques biologiques émergents ; - élargissement de la surveillance des maladies chroniques ; - lancement de deux grandes enquêtes : séroprévalence vaccinale et saturnisme chez l’enfant ; - mise en œuvre du schéma directeur des systèmes d’information.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p046-t672 pages=46-47 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p046-t672 pages=46-47 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,7 +1226,7 @@ La progression de la subvention en 2008 est liée notamment au financement du pr
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p047-t501 pages=47 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -1282,17 +1236,15 @@ Ressources de l’opérateur (En milliers d’euros)
 Total
 
 <!-- tableau id=p047-t619 pages=47 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 25 791 | 32 391 | 4 609 | 62 791 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p047-t704 pages=47 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -1328,10 +1280,9 @@ Les orientations stratégiques de l’agence de la biomédecine sont les suivant
 
 - la poursuite de la mise en œuvre du schéma directeur des systèmes d’information visant notamment à améliorer la gestion des listes d’attente de greffes et l’évaluation des activités relevant de l’agence. La subvention pour charges de service public 2008 s’établit à 11 280 M€. Le budget prend également en compte la mobilisation du fonds de roulement disponible.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p049-t233 pages=49 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p049-t233 pages=49 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1357,7 +1308,7 @@ FINANCEMENT DE L’ÉTAT
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p049-t580 pages=49 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -1367,7 +1318,7 @@ Ressources de l’opérateur (En milliers d’euros)
 Total
 
 <!-- tableau id=p049-t673 pages=49 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -1379,10 +1330,8 @@ Dépenses de l’opérateur (En milliers d’euros)
 <!-- p. 50 -->
 <!-- entete-page: 50 Veille et sécurité sanitaires Programme n° 228 OPÉRATEURS PLF 2008 -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p050-t137 pages=50 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -1426,10 +1375,9 @@ L’Etablissement de préparation et de réponse aux urgences sanitaires (EPRUS)
 
 - la mise sur pied de la réserve sanitaire. Pour 2008, sera mise à l’étude la mise en place d’une ou de plusieurs plateformes logistiques propres au ministère de la Santé permettant d’une part, d’améliorer la fiabilité du dispositif de stockage et de distribution en réalisant à terme des économies par rapport au coût de prestataires privés et d’autre part, de mettre sur pied de façon opérationnelle et de gérer la réserve sanitaire nouvellement créée. L’EPRUS se rattache à l’action n°2 « gestion des urgences, des situations exceptionnelles et des crises ».
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p052-t523 pages=52 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p052-t523 pages=52 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1450,7 +1398,7 @@ L’EPRUS, créé à l’automne 2007, ne dispose pas d’un budget au titre de 
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p053-t177 pages=53 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -1458,17 +1406,15 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p053-t257 pages=53 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 1 000 | 352 905 | 95 | 354 000 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p053-t342 pages=53 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -1529,10 +1475,8 @@ Information et formation
 
 Information et formation
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p054-t590 pages=54 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1633,10 +1577,8 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 
 ## 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t254 pages=60 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,10 +1591,8 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 | Totaux |  | 243 398 195 | 179 964 751 | 2 040 000 | 64 605 518 | 490 008 464 | 28 529 151 |
 <!-- /tableau -->
 
-## 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t492 pages=60 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1670,10 +1610,8 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p061-t255 pages=61 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1687,10 +1625,8 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 | Totaux |  | 239 849 784 | 178 549 619 | 1 554 249 | 80 615 579 | 500 569 231 | 31 568 455 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p061-t529 pages=61 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1709,10 +1645,8 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t255 pages=62 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1726,10 +1660,8 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 | Totaux |  | 231 349 769 | 192 560 820 | 2 060 741 | 340 601 508 | 766 572 838 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t529 pages=62 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1746,10 +1678,8 @@ L’intervention des gestionnaires publics de la « sécurité et qualité alime
 <!-- p. 63 -->
 <!-- entete-page: PLF 2008 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 63 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p063-t237 pages=63 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1782,7 +1712,9 @@ Avertissement
 
 Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. L'impact des dispositions fiscales de ce dernier sur les recettes 2008 est, pour sa part, présenté dans le tome I de l'annexe "Évaluation des Voies et Moyens". DÉPENSES FISCALES SUR IMPÔTS D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p064-t321 pages=64 unite="(En millions d’euros)" -->
+<!-- tableau id=p064-t321 pages=64 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure |  | Chiffrage › pour 2006 | Chiffrage › pour 2007 | Chiffrage › pour 2008 |
 | --- | --- | --- | --- | --- |
 | Informations complémentaires |  |  |  |  |
@@ -1798,10 +1730,8 @@ Les chiffrages présentés pour 2008 ont été réalisés sur la base des seules
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p065-t236 pages=65 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1963,7 +1893,7 @@ Les pratiques agricoles mises en œuvre par les agriculteurs font largement appe
 ## INDICATEUR 1.1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires
 
 <!-- tableau id=p073-t493 pages=73 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1984,7 +1914,7 @@ Les actions conduites par les services sont destinées à assurer la lutte contr
 ## INDICATEUR 2.1 : Taux d’incidence de l’encéphalopathie spongiforme bovine (ESB)
 
 <!-- tableau id=p074-t472 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1997,7 +1927,7 @@ Précisions méthodologiques : L’incidence qui représente le nombre de nouvea
 ## INDICATEUR 2.2 : Dépense unitaire d’élimination des stocks de farines animales
 
 <!-- tableau id=p074-t683 pages=74 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2012,7 +1942,7 @@ Précisions méthodologiques : L’indicateur se définit comme le rapport entre
 ## INDICATEUR 2.3 : Taux de régions disposant de plans d’urgence contre les épizooties majeures évalués avec les usagers
 
 <!-- tableau id=p075-t166 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2042,7 +1972,7 @@ Le respect des normes de santé publique vétérinaire est :
 ## INDICATEUR 3.1 : Taux d’élevages ne respectant pas les normes de santé publique vétérinaires dans les domaines
 
 <!-- tableau id=p075-t748 pages=75-76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2075,7 +2005,7 @@ L’objectif vise à mesurer l’impact sur les contaminations par les « zoonos
 ## INDICATEUR 4.1 : Taux d’infection à Salmonella enteriditis des élevages de poules pondeuses
 
 <!-- tableau id=p076-t656 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2096,7 +2026,7 @@ L’accroissement continu des communications et la multiplication des échanges 
 ## INDICATEUR 5.1 : Taux de services déconcentrés de la Direction générale de l’alimentation (DGAL) ayant été soumis à une évaluation favorable (EN17020)
 
 <!-- tableau id=p077-t602 pages=77 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision actualisée | 2008 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2114,10 +2044,8 @@ Précisions méthodologiques : L’indicateur mesure le taux d’évaluation qui
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p078-t221 pages=78 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2130,10 +2058,8 @@ Précisions méthodologiques : L’indicateur mesure le taux d’évaluation qui
 | Totaux |  | 243 398 195 | 246 610 269 | 490 008 464 | 243 398 195 | 302 890 269 | 546 288 464 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p078-t513 pages=78 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2162,7 +2088,7 @@ Le programme comprend 5 012 ETPT pour une masse salariale globale de 243 398 195
 ## HYPOTHÈSES DE SORTIES
 
 <!-- tableau id=p079-t248 pages=79 -->
-Ces sorties définitives se font à la date moyenne du 1er juillet.
+- **Titre** : Ces sorties définitives se font à la date moyenne du 1er juillet.
 
 |  | Départs en retraite | Autres sorties(1) | Total | Date moyenne de sortie (mois) | Coût moyen indiciaire et indemnitaire hors charges sociales |
 | --- | --- | --- | --- | --- | --- |
@@ -2176,10 +2102,8 @@ Ces sorties définitives se font à la date moyenne du 1er juillet.
 
 (1) détachements, disponibilités, décès,…
 
-## HYPOTHÈSES D’ENTRÉES
-
 <!-- tableau id=p079-t400 pages=79 -->
-HYPOTHÈSES D’ENTRÉES
+- **Titre** : HYPOTHÈSES D’ENTRÉES
 
 |  | Recrutements externes | Autres entrées(1) | Total | Date moyenne d’entrée (mois) | Coût moyen indiciaire et indemnitaire hors charges sociales |
 | --- | --- | --- | --- | --- | --- |
@@ -2192,7 +2116,7 @@ HYPOTHÈSES D’ENTRÉES
 <!-- /tableau -->
 
 <!-- tableau id=p079-t558 pages=79 -->
-(1) recrutements externes hors concours, hors contrats, retours de mobilité, de détachement, de disponibilité,… Répartition de ETPT par catégorie d’emplois en pourcentage et âge moyen des agents
+- **Titre** : (1) recrutements externes hors concours, hors contrats, retours de mobilité, de détachement, de disponibilité,… Répartition de ETPT par catégorie d’emplois en pourcentage et âge moyen des agents
 
 |  | Pourcentage | Age moyen des agents |
 | --- | --- | --- |
@@ -2212,7 +2136,7 @@ Le GVT positif est estimé à 1,98% en 2008 ce qui représente une progression d
 <!-- entete-page: 80 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
 <!-- tableau id=p080-t136 pages=80 -->
-Coûts moyens par catégorie d’emplois :
+- **Titre** : Coûts moyens par catégorie d’emplois :
 
 |  |  |
 | --- | --- |
@@ -2223,10 +2147,8 @@ Coûts moyens par catégorie d’emplois :
 | Enseignants | 32 322 |
 <!-- /tableau -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p080-t250 pages=80 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2284,10 +2206,8 @@ Séjours en centre de vacances avec hébergement : allocation variable selon les
 <!-- p. 82 -->
 <!-- entete-page: 82 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2008 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p082-t170 pages=82 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2334,10 +2254,8 @@ non couverts par des paiements au 31/12/2006
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Prévention et gestion des risques inhérents à la production végétale
-
 <!-- tableau id=p084-t207 pages=84 -->
-ACTION n° 01 : Prévention et gestion des risques inhérents à la production végétale
+- **Titre** : ACTION n° 01 : Prévention et gestion des risques inhérents à la production végétale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2347,10 +2265,8 @@ ACTION n° 01 : Prévention et gestion des risques inhérents à la production v
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t346 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2376,7 +2292,7 @@ Aux termes de la Convention Internationale pour la Protection des végétaux (CI
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 85 -->
 
 <!-- tableau id=p085-t168 pages=85 -->
-La surveillance des végétaux composés en tout ou partie d’OGM disséminés dans l’environnement ou mis sur le marché est renforcée.
+- **Titre** : La surveillance des végétaux composés en tout ou partie d’OGM disséminés dans l’environnement ou mis sur le marché est renforcée.
 
 | Lutte contre les effets non intentionnels des pratiques agricoles | AE | CP |
 | --- | --- | --- |
@@ -2404,7 +2320,7 @@ La mise en vente et l’utilisation des produits phytopharmaceutiques sont soumi
 <!-- /tableau -->
 
 <!-- tableau id=p085-t537 pages=85 -->
-Ces contrôles et inspections ont pour objectif de limiter l’introduction sur le territoire de nouveaux parasites et de limiter la dispersion de ceux déjà présents.
+- **Titre** : Ces contrôles et inspections ont pour objectif de limiter l’introduction sur le territoire de nouveaux parasites et de limiter la dispersion de ceux déjà présents.
 
 | Contrôle des échanges avec les pays tiers | AE | CP |
 | --- | --- | --- |
@@ -2461,10 +2377,8 @@ L’évolution du contexte réglementaire et technologique a rendu nécessaire l
 <!-- p. 87 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 87 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p087-t154 pages=87 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2475,7 +2389,7 @@ DÉPENSES D’INTERVENTION
 ## Suivi des risques sanitaires et phytosanitaires : AE = CP = 4 405 020 €
 
 <!-- tableau id=p087-t273 pages=87 -->
-La surveillance du territoire vise à prévenir les risques phytosanitaires. Elle permet notamment aux producteurs de mener une lutte préventive raisonnée.
+- **Titre** : La surveillance du territoire vise à prévenir les risques phytosanitaires. Elle permet notamment aux producteurs de mener une lutte préventive raisonnée.
 
 | Surveillance du territoire – Lutte préventive contre les ennemis des cultures | AE | CP |
 | --- | --- | --- |
@@ -2500,20 +2414,16 @@ Dans le domaine de  la santé végétale, la gestion des foyers consiste à assu
 | Indemnisation sharka | 400 000 | 400 000 |
 <!-- /tableau -->
 
-## Promotion des modes respectueux de l’environnement : AE = CP = 108 900 €
-
 <!-- tableau id=p087-t669 pages=87 -->
-Promotion des modes respectueux de l’environnement : AE = CP = 108 900 €
+- **Titre** : Promotion des modes respectueux de l’environnement : AE = CP = 108 900 €
 
 | Avertissements agricoles | AE | CP |
 | --- | --- | --- |
 | Développement de modèles de prévision des risques phytosanitaires (22 régions) | 108 900 | 108 900 |
 <!-- /tableau -->
 
-## ACTION n° 02 : Lutte contre les maladies animales et protection des animaux
-
 <!-- tableau id=p087-t753 pages=87 -->
-ACTION n° 02 : Lutte contre les maladies animales et protection des animaux
+- **Titre** : ACTION n° 02 : Lutte contre les maladies animales et protection des animaux
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2526,10 +2436,8 @@ ACTION n° 02 : Lutte contre les maladies animales et protection des animaux
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p088-t206 pages=88 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2624,7 +2532,7 @@ La maîtrise d’une épizootie se déclarant sur le territoire national nécess
 <!-- /tableau -->
 
 <!-- tableau id=p090-t418 pages=90 -->
-L’émergence de certaines épizooties (influenza aviaire ou fièvre aphteuse) suppose la mise en place des mesures sanitaire suivantes :
+- **Titre** : L’émergence de certaines épizooties (influenza aviaire ou fièvre aphteuse) suppose la mise en place des mesures sanitaire suivantes :
 
 | Influenza aviaire | AE | CP |
 | --- | --- | --- |
@@ -2681,10 +2589,8 @@ Pour assurer la sécurité des aliments, l’Union Européenne a exigé des Etat
 | › autres frais (prélèvements, envoi) | 414 250 | 414 250 |
 <!-- /tableau -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p091-t451 pages=91 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2693,10 +2599,8 @@ DÉPENSES D’INVESTISSEMENT
 
 DÉPENSES POUR IMMOBILISATIONS CORPORELLES    AE=CP=240 000 € Plans d’urgence contre les épizooties :  AE = CP = 240 000 € L’émergence de certaines épizooties (influenza aviaire ou fièvre aphteuse) suppose l’achat de matériel spécifique dont le coût unitaire est supérieur  à 10 000 HT, pour un montant estimé à 240 000 €.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p091-t628 pages=91 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2724,10 +2628,8 @@ S’agissant de la lutte contre l’EST, le paiement des indemnisations aux éle
 | Indemnités aux éleveurs dont les troupeaux sont abattus (260 ovins et 19 caprins) y compris suspicions cliniques (80 cas) | 6 978 457 | 6 394 175 |
 <!-- /tableau -->
 
-## Gestion des maladies hors EST : 4 779 480 € en AE =CP
-
 <!-- tableau id=p092-t328 pages=92 -->
-Gestion des maladies hors EST : 4 779 480 € en AE =CP
+- **Titre** : Gestion des maladies hors EST : 4 779 480 € en AE =CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2753,7 +2655,7 @@ TRANSFERT AUX AUTRES COLLECTIVITES : 6 165 793 € EN AE = CP
 Ce montant correspond à la mise en place d’une dotation au titre de la contribution au fonds de recherche pour la lutte contre l’influenza aviaire. L’identification des animaux :   5 665 793 € en AE =CP
 
 <!-- tableau id=p092-t724 pages=92 -->
-Une participation est accordée aux établissements départementaux de l’élevage (EDE) pour la saisie, le traitement d’informations, la confection des boucles et la délivrance de registres d’élevage.
+- **Titre** : Une participation est accordée aux établissements départementaux de l’élevage (EDE) pour la saisie, le traitement d’informations, la confection des boucles et la délivrance de registres d’élevage.
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2777,10 +2679,8 @@ Par rapport au projet de loi de finances pour 2007, à périmètre constant, un 
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p093-t345 pages=93 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2858,10 +2758,8 @@ Outre l’inspection sanitaire, les denrées alimentaires font l’objet de plan
 <!-- p. 95 -->
 <!-- entete-page: PLF 2008 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 95 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p095-t154 pages=95 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2881,10 +2779,8 @@ Ces dépenses concernent exclusivement le dispositif d’indemnisation des élev
 | › Indemnisation filière chair : élimination des volailles infectées | 1 560 446 € | 1 500 845 € |
 <!-- /tableau -->
 
-## ACTION n° 04 : Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires
-
 <!-- tableau id=p095-t490 pages=95 -->
-ACTION n° 04 : Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires
+- **Titre** : ACTION n° 04 : Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2894,10 +2790,8 @@ ACTION n° 04 : Acquisition et mobilisation des moyens scientifiques et techniqu
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p095-t629 pages=95 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2979,10 +2873,8 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p097-t723 pages=97 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3028,10 +2920,8 @@ Le programme comprend 5 012 ETPT répartis exclusivement dans l’action 6 « Mi
 
 ## ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p099-t184 pages=99 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3080,10 +2970,8 @@ La différence entre autorisations d’engagement et crédits de paiement corres
 
 Les crédits de formation continue (1 031 377 € en autorisations d’engagement et crédits de paiement) servent à financer les plans locaux de formation des DDSV. Ils contribuent au remboursement des frais de stage des agents (stages nationaux ou régionaux) et participent au financement d’actions organisées localement. Certaines actions « transversales » peuvent être organisées au bénéfice des agents de la DDAF et de la DDSV du même département. Pour les DDSV, la dotation est calculée en fonction des effectifs (4 939 agents) de la structure et d’un forfait de 180 € par agent (sont comptés les agents titulaires et les vacataires à plus de 70 % de temps de travail). Pour les DSV (DOM-TOM), une dotation complémentaire d’un montant de 40 961 € est prévue pour tenir compte de leur spécificité notamment en matière de transport. Les crédits 2008 sont à un niveau identique à ceux de l’année 2007 à périmètre constant : l’augmentation (+ 385 000€) est due aux transferts de dépenses auparavant exécutées au bénéfice des DDSV sur le programme 215. Les actions nationales de communication (140 000 € en autorisations d’engagement et crédits de paiement) concernent la participation au salon international de l’agriculture et à diverses manifestations, l’impression de plaquettes et de livrets intéressant la qualité et la sécurité sanitaire, la confection du rapport annuel d’activités, la diffusion de supports d’informations aux services et l’organisation de séminaires des services déconcentrés.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p100-t445 pages=100 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3103,10 +2991,8 @@ Ces dépenses concernent deux types d’équipements :
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p101-t221 pages=101 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3116,10 +3002,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 50 556 460 | 45 852 466 | 48 710 863 | 48 775 565 | 52 341 709 | 52 341 709 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p101-t386 pages=101 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -3128,10 +3012,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) | 920 | 994 | 997 |
 <!-- /tableau -->
 
-## EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p101-t527 pages=101 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3194,10 +3076,9 @@ L’agence produit  des connaissances scientifiques nécessaires pour faire face
 
 L’agence assure une vigilance sur les problématiques sanitaires en vue de leur anticipation et de leur prévention. Elle attire l’attention des pouvoirs publics sur l’émergence de phénomènes susceptibles de nuire à la santé humaine et à la santé animale.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p104-t309 pages=104 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p104-t309 pages=104 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3213,7 +3094,7 @@ FINANCEMENT DE L’ÉTAT
 ## BUDGET PRÉVISIONNEL 2007 DE L’OPÉRATEUR
 
 <!-- tableau id=p104-t527 pages=104 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -3236,17 +3117,15 @@ Jusqu’en 2006, la taxe prélevée à l’occasion du dépôt des dossiers éta
 Dans le cadre de ses missions prévues par l’article L 1323-2 du code de la santé publique, l’AFSSA conduit des programmes de recherche scientifique et technique et s’assure à cette fin le concours d’organismes publics ou privés de recherche ou de développement, d’universités ou d’autres établissements d’enseignement supérieur, de collectivités territoriales ou de personnes physiques et réalise des prestations d’analyse dont le tarif est fixé en Conseil d’administration.
 
 <!-- tableau id=p105-t351 pages=105 -->
-Dépenses de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 54 809 | 25 945 | 5 209 | 85 963 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p105-t436 pages=105 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Prévision 2007 | Prévision 2008 |
 | --- | --- | --- | --- |
@@ -3346,10 +3225,8 @@ PRÉVENTION DES RISQUES
 <!-- p. 107 -->
 <!-- entete-page: PLF 2008 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 107 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p107-t168 pages=107 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

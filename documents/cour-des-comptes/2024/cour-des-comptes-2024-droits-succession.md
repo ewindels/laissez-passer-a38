@@ -28,7 +28,6 @@ errata: []
 ##### Juin 2024
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ## Sommaire
 
@@ -64,7 +63,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 <!-- sommaire -->
 - CHAPITRE III UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE — p. 57
@@ -83,7 +81,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ## Procédures et méthodes
 
@@ -105,7 +102,6 @@ La Cour des comptes a été saisie par le président de la commission des financ
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Dans le cadre de l’instruction, les rapporteurs ont conduit des entretiens, au sein de la direction
 
@@ -126,7 +122,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ## Synthèse
 
@@ -150,7 +145,6 @@ Le barème des successions en ligne directe est composé de sept tranches, de 5 
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Des recettes dynamiques
 
@@ -171,7 +165,6 @@ Le dispositif dit « pacte Dutreil » permet une exonération de droits de donat
 Le régime fiscal des capitaux d’assurance-vie versés au décès de l’assuré est aussi plus favorable que le droit commun. Ainsi, seule est imposable aux droits de succession la fraction de primes supérieure à 30 500 € versée après les 70 ans de l’assuré, lorsque le contrat a été souscrit après le 20 novembre 1991. Les primes versées depuis le 13 octobre 1998 qui ne sont pas soumises aux droits de succession font l’objet d’un prélèvement spécifique sur la part recueillie par le bénéficiaire au-delà de 152 500 €, à hauteur de 20 % jusqu’à 700 000 €, puis de 31,25 % au-delà. Le régime favorable en termes de droits de succession offert par la fiscalité
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 SYNTHÈSE
 
@@ -195,7 +188,6 @@ La Cour recommande donc, d’une part, de rendre obligatoire la télédéclarati
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Des difficultés en matière de respect des délais de dépôt des déclarations et de liquidation
 
@@ -214,7 +206,6 @@ Les droits moyens rappelés à l’issue des contrôles portant sur les droits d
 Les droits totaux et les droits moyens rappelés sont en augmentation depuis 2020 et approchent, en 2022, du niveau maximal observé sur la période en 2014, mais il est peu probable que l’utilisation des outils du data mining y contribue significativement, compte tenu du faible nombre de dossiers contrôlés issus de ces listes. Par ailleurs, alors que les statistiques relatives à la programmation dans les trois directions locales visitées montrent des résultats contrastés du data mining, il est difficile d’en tirer des conclusions définitives quant à l’efficacité de cet outil, le nombre de contrôles en résultant demeurant encore relativement faible.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 SYNTHÈSE
 
@@ -250,7 +241,6 @@ Les dispositifs d’exonérations fiscales bénéficiant aux transmissions d’a
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Par ailleurs, si l’objectif assigné à la fiscalité de l’assurance-vie est de stimuler le développement de l’épargne individuelle afin d’accroître la contribution de celle-ci au financement de l’économie, son rôle est aujourd’hui discuté, compte tenu de la composition des actifs détenus par les assureurs.
 
@@ -263,7 +253,6 @@ Au regard de ces débats, la Cour estime qu’une réforme des droits de success
 Cet impératif de préserver le rendement global de l’imposition conduit à poursuivre simultanément deux objectifs : l’élargissement de l’assiette de l’impôt à travers la réduction des avantages fiscaux attachés au « Pacte Dutreil » et à l’assurance-vie, d’une part, et une réduction ciblée des taux d’imposition d’autre part, en faveur notamment des collatéraux ou des enfants du conjoint, destinée à mieux prendre en compte les évolutions familiales et sociétales.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ## Recommandations
 
@@ -282,7 +271,6 @@ Cinq recommandations sont susceptibles d’être mises en œuvre indépendamment
 \5. Réaliser une étude statistique relative aux droits de mutation à titre gratuit avant toute évolution législative (ministère de l’économie, des finances et de la souveraineté industrielle et numérique).
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ## Introduction
 
@@ -300,7 +288,6 @@ Ainsi, alors qu’un barème progressif s’applique aux successions en ligne di
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Ensuite, si la part du patrimoine hérité dans le patrimoine privé, qui suit une augmentation régulière depuis les années 1970, dépasse aujourd’hui le seuil des 50 %4, ce « retour de l’héritage5 » est particulièrement concentré. Selon le conseil d’analyse économique (CAE), au sein d’une cohorte, 50 % des individus auront hérité de moins de 70 000 € de patrimoine tout au long de leur vie, une large fraction, parmi ces mêmes individus, n’héritant d’aucun patrimoine. En revanche, moins de 10 % des individus hériteront de plus de 500 000 € de patrimoine au cours de leur vie. Ces évolutions peuvent expliquer que, en dépit de recettes réduites au regard d’autres impôts, les droits de succession fassent l’objet, ces dernières années, de nombreuses études et discussions. À cet égard, l’appréhension des droits de succession par les citoyens porte en elle un paradoxe. Si, selon une étude réalisée en 20176, 87 % des Français souhaitaient que cette taxation diminue, seulement un tiers des personnes interrogées avaient bénéficié d’une transmission et 45 % pensaient en bénéficier un jour.
 
@@ -313,7 +300,6 @@ Enfin, le rapport présente les justifications économiques des droits de succes
 [^4]: 4 OCDE, op. cit., 2021. 5 Selon l’expression utilisée par le CAE dans son étude Repenser l’héritage, Les notes du conseil d’analyse économique, n° 69, 2021. 6 Pauline Grégoire-Marchand, La fiscalité des héritages : connaissances et opinions des Français, Document de travail, France Stratégie, n° 2018-02.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 # Chapitre I
 
@@ -337,7 +323,6 @@ Le montant des recettes de droits de succession a plus que doublé entre 2011 (7
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 - les évolutions législatives : augmentation, en 2011, des tarifs applicables aux successions en ligne directe ; réduction, en 2012, de l’abattement applicable aux successions bénéficiant aux enfants du défunt, de 159 325 € à 100 000 € ; interruption, en 2012, de l’indexation des abattements prévus par l’article 779 du CGI7 ; augmentation, en 2012, du délai de rappel des donations de 10 à 15 ans ;
 
@@ -360,7 +345,6 @@ Compte tenu de la stabilité normative caractérisant les règles d’assiette d
 [^7]: 7 L’article 779 du CGI précise le montant des abattements applicables en fonction du lien de parenté avec le défunt (Cf. III de ce chapitre). 8 Source : Insee Première, Bilan démographique 2023. Champ : France, Mayotte compris.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DISPOSITIFS
 
@@ -400,7 +384,6 @@ Article 738 du code civil.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Lorsque le défunt a rédigé un testament, les héritiers réservataires – les enfants du défunt et leurs descendants, et, si le défunt n’a pas eu d’enfant, l’époux survivant – reçoivent obligatoirement une part de l’héritage du défunt : c’est la réserve héréditaire15. Cette réserve ne représente jamais la totalité de l’héritage du défunt : elle est limitée au quart du patrimoine si le défunt laisse seulement un époux ou une épouse, à la moitié des biens s’il a un enfant, aux deux tiers des biens pour deux enfants, et aux trois quarts des biens s’il a trois enfants et plus. Tous les enfants du défunt sont bénéficiaires de la réserve héréditaire, sans qu’ait d’incidence le fait qu’ils soient issus de différentes unions16. Enfin, la part du patrimoine restant peut être distribuée librement par le défunt dans son testament : c’est la quotité disponible.
 
@@ -419,24 +402,21 @@ Article 912 du code civil. 16 À cet égard, la loi n° 2001-1135 du 3 décembre
 [^17]: 17 Article 539 du code civil. 18 Pour déterminer la résidence fiscale du défunt, il convient d’appliquer les critères applicables à l’impôt sur le revenu (IR), définis par l’article 4B du CGI. Sont considérés comme ayant leur résidence fiscale, aux termes de cet article, « les personnes qui ont en France leur foyer ou le lieu de leur séjour principal », ou « celles qui exercent en France une activité professionnelle, salariée ou non, à moins qu’elles ne justifient que cette activité y est exercée à titre accessoire », ou enfin « celles qui ont en France le centre de leurs intérêts économiques ». 19 1° de l’article 750 ter du CGI. 20 Article 784 A du CGI. 21 OCDE, op.cit., 2021.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DISPOSITIFS
 
 21
 
-###### Tableau n° 1 : lieu d’imposition aux droits de succession selon les résidences fiscales respectives du défunt et du bénéficiaire
-
 <!-- tableau id=p021-t151 pages=21 -->
-Tableau n° 1 : lieu d’imposition aux droits de succession selon les résidences fiscales respectives du défunt et du bénéficiaire
+- **Titre** : Tableau n° 1 : lieu d’imposition aux droits de succession selon les résidences fiscales respectives du défunt et du bénéficiaire
 
 |  | Défunt résidant fiscalement en France | Défunt résidant fiscalement à l’étranger |
 | --- | --- | --- |
 | Bénéficiaire résidant fiscalement en France | En France sur l’ensemble des biens hérités | En France sur l’ensemble des biens hérités, si le bénéficiaire a résidé fiscalement en France pendant six ans au cours des dix années précédant le décès |
 | › Bénéficiaire résidant fiscalement à l’étranger | En France sur l’ensemble des biens hérités | En France sur les biens situés en France |
-<!-- /tableau -->
 
-Source : article 750 ter du CGI
+- **Source** : article 750 ter du CGI
+<!-- /tableau -->
 
 Ces règles de territorialité des droits de succession s’appliquent, comme pour les autres impôts, sous réserve des stipulations des conventions fiscales conclues par la France.
 
@@ -452,7 +432,6 @@ Ce mouvement de relèvement des abattements au titre des liens de parenté a ét
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### Graphique n° 2 : évolution des abattements applicables selon le lien de parenté avec le défunt et le montant reçu (en €)
 
@@ -467,7 +446,6 @@ Si l’abattement applicable aux successions bénéficiant aux enfants du défun
 Source : OCDE, op.cit., 2021
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DISPOSITIFS
 
@@ -493,7 +471,6 @@ Si cette imposition à la fois élevée et peu progressive en ligne collatérale
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### Graphique n° 4 : taux d’imposition applicables aux successions bénéficiant aux frères et sœurs dans les pays de l’OCDE
 
@@ -503,10 +480,8 @@ En outre, un taux unique de 60 % s’applique aux successions bénéficiant aux 
 
 Enfin, les biens hérités par les conjoints mariés et pacsés sont exonérés d’impôt en totalité, depuis la loi TEPA.
 
-###### Tableau n° 2 : abattements et barèmes applicables selon le lien de parenté avec le défunt
-
 <!-- tableau id=p024-t499 pages=24 -->
-Tableau n° 2 : abattements et barèmes applicables selon le lien de parenté avec le défunt
+- **Titre** : Tableau n° 2 : abattements et barèmes applicables selon le lien de parenté avec le défunt
 
 | Parenté › Conjoint ou partenaire lié par un PACS | Abattement applicable | Barème applicable › Exonération | Barème applicable › Exonération |
 | --- | --- | --- | --- |
@@ -522,12 +497,11 @@ Tableau n° 2 : abattements et barèmes applicables selon le lien de parenté av
 | ››› Neveu, nièce | 7 967 € | 55 % |  |
 | ››› Autres parents jusqu’au quatrième degré inclus | 1 594 € | 55 % |  |
 | ››› Parents au-delà du quatrième degré ou absence de lien de parenté | 1 594 € | 60 % |  |
+
+- **Source** : Cour des comptes d’après CGI (articles 777, 779 et 788)
 <!-- /tableau -->
 
-Source : Cour des comptes d’après CGI (articles 777, 779 et 788)
-
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DISPOSITIFS
 
@@ -543,7 +517,6 @@ Source : Cour des comptes d’après CGI Note : le taux moyen est ici égal à :
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ### IV - Une assiette diminuée par de nombreux dispositifs, dont le coût n’est pas connu avec précision
 
@@ -566,16 +539,13 @@ Certaines de ces dépenses fiscales ont leur équivalent dans d’autres pays. A
 [^26]: 26 I de l’article 796 du CGI. 27 4° de l’article 795 du CGI. 28 Article 795 A du CGI.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DISPOSITIFS
 
 27
 
-###### Tableau n° 3 : principales dépenses fiscales affectant l’assiette des droits de succession, selon le PLF
-
 <!-- tableau id=p027-t151 pages=27 -->
-Tableau n° 3 : principales dépenses fiscales affectant l’assiette des droits de succession, selon le PLF
+- **Titre** : Tableau n° 3 : principales dépenses fiscales affectant l’assiette des droits de succession, selon le PLF
 
 | Intitulé de la dépense fiscale | Base légale (article du CGI) | Coût 2022 (en M€) | Prévision de coût 2023 (en M€) |
 | --- | --- | --- | --- |
@@ -589,15 +559,14 @@ Tableau n° 3 : principales dépenses fiscales affectant l’assiette des droits
 | Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature | 795 A | 1 | 1 |
 | Exonération des mutations à titre gratuit ou onéreux portant sur des œuvres d'art, livres, objets de collection ou documents de haute valeur artistique ou historique et agréés, dont le nouveau propriétaire fait don à l'État | 1131 | 0 | 0 |
 | Total des dépenses chiffrées | Base légale (article du CGI) | 683 | 683 |
-<!-- /tableau -->
 
-Source : évaluation des voies et moyens – Annexe au projet de loi de finances (PLF) pour 2024 – Tome II
+- **Source** : évaluation des voies et moyens – Annexe au projet de loi de finances (PLF) pour 2024 – Tome II
+<!-- /tableau -->
 
 L’évaluation du coût de ces exonérations peut poser des difficultés. Par exemple, le coût total du pacte Dutreil fait l’objet, dans l’annexe au PLF, d’une évaluation à hauteur de 500 M€ – qualifiée d’» ordre de grandeur », associé à un nombre de bénéficiaires « non déterminé » – qui n’a pas varié depuis plus de dix ans. Son coût réel n’est donc jamais calculé.
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Les exonérations de droits de succession dans le cas d’un pacte Dutreil
 
@@ -616,7 +585,6 @@ Source : Cour des comptes d’après des données DGFiP
 [^29]: 29 Article 790 du CGI. 30 Article 397 A de l’annexe III au CGI. 31 Les droits sont ici calculés, pour chaque enfant, sur une assiette de 12 500 000 €, soit (100 000 000/2)*0,25.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DISPOSITIFS
 
@@ -632,10 +600,8 @@ Au sein de l’OCDE, parmi les vingt-quatre États membres qui imposent les succ
 
 En France, les sommes versées par l’assureur aux bénéficiaires désignés par l’assuré défunt ne sont pas prises en compte dans le partage successoral33. Sur le plan fiscal, le régime d’imposition aux droits de succession est allégé par rapport au droit commun, même en cas d’absence de lien de parenté. Il dépend de la date d’ouverture du contrat, de la date de versement des primes et de l’âge de l’assuré au moment du versement de ces dernières.
 
-###### Tableau n° 4 : les exonérations fiscales applicables aux transmissions de contrats d’assurance-vie
-
 <!-- tableau id=p029-t509 pages=29 -->
-Tableau n° 4 : les exonérations fiscales applicables aux transmissions de contrats d’assurance-vie
+- **Titre** : Tableau n° 4 : les exonérations fiscales applicables aux transmissions de contrats d’assurance-vie
 
 | Date de | Primes versées avant le 13 octobre 1998 | Primes versées avant le 13 octobre 1998 | Primes versées depuis le 13 octobre 1998 | Primes versées depuis le 13 octobre 1998 |
 | --- | --- | --- | --- | --- |
@@ -643,15 +609,14 @@ Tableau n° 4 : les exonérations fiscales applicables aux transmissions de cont
 | › du contrat | de l’assuré | de l’assuré | de l’assuré | de l’assuré |
 | ›› Avant le 20 novembre 1991 | Exonération de toute imposition | Exonération de toute imposition | Application d’un abattement de 152 500 € puis prélèvement de 20 % jusqu’à 700 000 € et de 31,25 % au-delà | Application d’un abattement de 152 500 € puis prélèvement de 20 % jusqu'à 700 000 € et de 31,25 % au-delà |
 | ››› Après le 20 novembre 1991 | Exonération de toute imposition | Droits de succession dus sur la fraction excédant 30 500 € | Application d’un abattement de 152 500 € puis prélèvement de 20 % jusqu'à 700 000 € et de 31,25 % au- delà | Droits de succession dus sur la fraction des primes excédant 30 500 € |
-<!-- /tableau -->
 
-Source : CGI
+- **Source** : CGI
+<!-- /tableau -->
 
 [^32]: 32 CAE, Repenser l’héritage, Les notes du conseil d’analyse économique, n° 69, décembre 2021. 33 Article L. 132-13 du code des assurances.
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Ainsi, seule est imposable aux droits de succession la fraction de primes supérieure à 30 500 €, versée après les 70 ans de l’assuré, lorsque le contrat a été souscrit après le 20 novembre 199134. Les primes versées depuis le 13 octobre 1998 qui ne sont pas soumises aux droits de succession font l’objet d’un prélèvement sui generis sur la part recueillie par le bénéficiaire supérieure à 152 500 €, à hauteur de 20 % jusqu’à 700 000 € puis de 31,25 % au-delà35.
 
@@ -666,7 +631,6 @@ L’allongement de l’espérance de vie, et donc l’augmentation de l’âge m
 [^34]: 34 Article 757 B du CGI. 35 Article 990 du CGI. 36 Voir infra, page 75.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DISPOSITIFS
 
@@ -684,25 +648,20 @@ Le barème de la nue-propriété a été actualisé par la loi du 30 décembre 2
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
-
-###### Tableau n° 5 : droits de donation dus, par un enfant, à raison de la transmission d’un bien d’une valeur d’un million d’euros en nue-propriété, selon l’âge de l’usufruitier
 
 <!-- tableau id=p032-t151 pages=32 -->
-Tableau n° 5 : droits de donation dus, par un enfant, à raison de la transmission d’un bien d’une valeur d’un million d’euros en nue-propriété, selon l’âge de l’usufruitier
+- **Titre** : Tableau n° 5 : droits de donation dus, par un enfant, à raison de la transmission d’un bien d’une valeur d’un million d’euros en nue-propriété, selon l’âge de l’usufruitier
 
 |  | Âge de l’usufruitier | Moins de 21 ans | Entre 21 et 31 ans | Entre 31 et 41 ans | Entre 41 et 51 ans | Entre 51 et 61 ans | Entre 61 et 71 ans | Entre 71 et 81 ans | Entre 81 et 91 ans | Plus de 91 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Donation en nue-propriété d’un bien d’1 M€ | Base imposable (en €) | 0 | 100 000 | 200 000 | 300 000 | 400 000 | 500 000 | 600 000 | 700 000 | 800 000 |
 |  | Impôt dû (droits de donation) en € | 0 | 18 194 | 38 194 | 58 194 | 78 194 | 98 194 | 122 962 | 152 962 | 182 962 |
+
+- **Source** : Cour des comptes d’après CGI
 <!-- /tableau -->
 
-Source : Cour des comptes d’après CGI
-
-###### Tableau n° 6 : droits de donation ou de succession dus, par un enfant, à raison de la transmission du même bien, en pleine propriété
-
 <!-- tableau id=p032-t357 pages=32 -->
-Tableau n° 6 : droits de donation ou de succession dus, par un enfant, à raison de la transmission du même bien, en pleine propriété
+- **Titre** : Tableau n° 6 : droits de donation ou de succession dus, par un enfant, à raison de la transmission du même bien, en pleine propriété
 
 |  |  |  |
 | --- | --- | --- |
@@ -710,16 +669,15 @@ Tableau n° 6 : droits de donation ou de succession dus, par un enfant, à raiso
 | Transmission (donation ou succession) en |  |  |
 | › | Impôt dû (droits de donation ou de succession) en € | 212 962 |
 | ›› pleine propriété d’un bien d’1 M€ |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CGI
+- **Source** : Cour des comptes d’après CGI
+<!-- /tableau -->
 
 La transmission, en pleine propriété, d’un bien d’une valeur d’un million d’euros, à un enfant, dans le cadre d’une donation ou d’une succession, entraînera le paiement de droits d’un montant de 212 962 €, soit un taux d’imposition effectif de 21 %. En comparaison, dans l’hypothèse où le bien serait donné en nue-propriété, les droits de donation dus s’élèveront à 98 194 € si l’usufruitier est âgé entre 61 ans et 71 ans, soit un taux d’imposition effectif de 9,8 %, ou à 122 962 € si l’usufruitier est âgé de 71 ans à 81 ans, soit un taux effectif de 12,3 %. L’avantage sera d’autant plus important que la succession sera anticipée dans le cycle de vie. En effet, d’une part, une donation en nue-propriété à un âge précoce pour l’usufruitier ouvrira droit aux tranches les plus favorables du barème de l’article 669 du CGI. D’autre part, la valeur du bien, à la date de la reconstitution de la pleine propriété, pourra avoir significativement évolué par rapport à celle qui avait servi de base d’imposition aux droits dus au titre de la donation de la nue-propriété, évolution qui ne sera pas prise en compte dans le cadre de la liquidation des droits de succession. Ainsi, le démembrement de propriété est un outil privilégié des opérations de planification successorale.
 
 Le CAE estime le coût du dispositif entre 2 et 3 Md€. Toutefois, et compte tenu des hypothèses sur lesquelles elle repose – une valeur déclarée des biens donnés en nue-propriété à hauteur de 18 Md€, fixée à partir des seules données disponibles, au titre de l’année 2006, et sur la base de laquelle a été estimée la valeur que ces biens auraient eue s’ils avaient été donnés en pleine propriété –, cette estimation doit être prise avec prudence.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DISPOSITIFS
 
@@ -740,7 +698,6 @@ La Cour formule la recommandation suivante :
 \1. classer les exonérations de droits de succession applicables aux transmissions de contrats d’assurance-vie comme une dépense fiscale dans le tome II de l’annexe au projet de loi de finances « Voies et moyens » (ministère de l’économie, des finances et de la souveraineté industrielle et numérique).
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 # Chapitre II
 
@@ -764,7 +721,6 @@ Les droits de succession sont soumis à une déclaration obligatoire, le plus so
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 #### A - Un impôt soumis à une obligation de déclaration
 
@@ -789,23 +745,20 @@ Dans ces hypothèses, le notaire intervient en qualité d’officier public, com
 [^40]: 40 I de l’article 800 du CGI. Pour l’application de cette disposition, la valeur de l’actif brut successoral s’entend de la valeur de la masse active formée par l’ensemble des biens et droits du défunt, et non de la part héritée par le déclarant. Voir sur ce point la doctrine référencée BOI-ENR-DMTG-10-60-10, paragraphe 20. 41 Article 1709 du CGI. 42 Article 29 du décret n°55-22 du 4 janvier 1955 portant réforme de la publicité foncière. 43 Articles 730-1 et 730-4 du code civil. 44 Article 1007 du code civil. 45 Article 1369 du code civil. 46 En particulier les avocats, lesquels sont parfois mandatés pour déposer des déclarations de succession.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
 37
 
-###### Tableau n° 7 : déclarations principales de successions payantes, non payantes et déposées par un notaire (2022)
-
 <!-- tableau id=p037-t151 pages=37 -->
-Tableau n° 7 : déclarations principales de successions payantes, non payantes et déposées par un notaire (2022)
+- **Titre** : Tableau n° 7 : déclarations principales de successions payantes, non payantes et déposées par un notaire (2022)
 
 | Déclarations principales de succession | Dont déclarations payantes | Dont déclarations non payantes | Dont déclarations déposées par un notaire |
 | --- | --- | --- | --- |
 | 354 443 | 165 595 (47 %) | 188 848 (53 %) | 346 637 (98 %) |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGFiP (issues de l’application Fidji-enregistrement) Note : 673 637 décès sont intervenus en 2022. Plusieurs déclarations peuvent être communes à une seule et même succession. En revanche, dans certains cas, le dépôt d’une déclaration de succession n’est pas exigé. Par ailleurs, les déclarations non-payantes peuvent s’expliquer tant par la faiblesse de l’actif successoral total que par l’application des abattements, en particulier celui applicable aux enfants du défunt.
+- **Source** : Cour des comptes d’après données DGFiP (issues de l’application Fidji-enregistrement) Note : 673 637 décès sont intervenus en 2022. Plusieurs déclarations peuvent être communes à une seule et même succession. En revanche, dans certains cas, le dépôt d’une déclaration de succession n’est pas exigé. Par ailleurs, les déclarations non-payantes peuvent s’expliquer tant par la faiblesse de l’actif successoral total que par l’application des abattements, en particulier celui applicable aux enfants du défunt.
+<!-- /tableau -->
 
 ###### 2 - Un enregistrement des déclarations subordonné au paiement des droits
 
@@ -819,7 +772,6 @@ Dans le cadre de leur mission d’enregistrement, les services départementaux d
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 #### B - Une gestion qui devrait être profondément transformée par la dématérialisation et la télétransmission des déclarations de succession
 
@@ -842,7 +794,6 @@ Source : Cour des comptes d’après des données DGFiP
 [^50]: 50 Les agents interrogés par la Cour estiment que le traitement d’une déclaration prend 45 minutes en moyenne.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
@@ -866,12 +817,9 @@ Le développement de cette plateforme devrait nécessiter une refonte de la gest
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
-
-###### Tableau n° 8 : nombre d’emplois et taille moyenne des SDE et SPFE
 
 <!-- tableau id=p040-t138 pages=40 -->
-Tableau n° 8 : nombre d’emplois et taille moyenne des SDE et SPFE
+- **Titre** : Tableau n° 8 : nombre d’emplois et taille moyenne des SDE et SPFE
 
 |  | 2019 | 2022 | 2023 | Variation 2019-2023 |
 | --- | --- | --- | --- | --- |
@@ -879,9 +827,9 @@ Tableau n° 8 : nombre d’emplois et taille moyenne des SDE et SPFE
 | Nombre d’emplois dans les SPF et SPFE (hors direction) | 4 129 | 3 798 | 3 689 | - 11 % |
 | Taille moyenne des SDE | 23 | 21,4 | 21,6 | - 6 % |
 | Taille moyenne des SPF et SPFE | 12,4 | 30,9 | 30 | \+ 143 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGFIP
+- **Source** : Cour des comptes d’après données DGFIP
+<!-- /tableau -->
 
 Entre 2019 et 2023, le nombre d’emplois dans les services de l’enregistrement (SDE), services de la publicité foncière (SPF) et services de la publicité foncière et de l’enregistrement (SPFE) a diminué de 10 %, alors que le nombre d’emplois dans les services déconcentrés de la DGFiP a baissé de 14 % sur la même période. Cette évolution s’est accompagnée d’un resserrement du nombre des SPF et SPFE, passés de 334 à 123 en 2023, alors que le nombre de SDE était stable (21 en 2019, 22 en 2023).
 
@@ -896,7 +844,6 @@ Le délai pour déposer la déclaration de succession est en principe fixé à s
 [^53]: 53 Article 641 du CGI. 54 Voir sur ce point l’article 642 du CGI. 55 Voir sur ce point la doctrine référencée BOI-ENR-DMTG-10-60-50.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
@@ -914,7 +861,6 @@ L’importance des retards observés en France peut étonner, alors que les nota
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 La gestion des lettres de relance et des mises en demeure
 
@@ -931,16 +877,13 @@ Si l’absence de mesure contraignante entre le premier jour du septième mois e
 [^59]: 59 BOI-CF-INF-10-20-10, paragraphe 60. 60 Les majorations s’élèvent à (i) 10 % en l’absence de mise en demeure ou en cas de dépôt de la déclaration ou de l’acte dans les trente jours suivant la réception de la mise en demeure, ou à (ii) 40 % lorsque la déclaration ou l’acte n’a pas été déposé dans les trente jours suivant la réception de la mise en demeure. 61 Le taux des intérêts de retard est aujourd’hui fixé à 0,20 % par mois.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
 43
 
-###### Tableau n° 9 : nombre de relances amiables adressées entre 2018 et 2022, dans huit départements (anonymisés et désignés de A à H)
-
 <!-- tableau id=p043-t151 pages=43 -->
-Tableau n° 9 :  nombre de relances amiables adressées entre 2018 et 2022, dans huit départements (anonymisés et désignés de A à H)
+- **Titre** : Tableau n° 9 :  nombre de relances amiables adressées entre 2018 et 2022, dans huit départements (anonymisés et désignés de A à H)
 
 | Départements | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -952,9 +895,9 @@ Tableau n° 9 :  nombre de relances amiables adressées entre 2018 et 2022, dans
 | F | 1 822 | 1 306 | 273 | 779 | 602 |
 | G | 2 | 1 039 | 1 184 | 875 | 376 |
 | H | 4 | 1 511 | 330 | 422 | 624 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données DGFiP
+- **Source** : Cour des comptes d’après des données DGFiP
+<!-- /tableau -->
 
 Ces statistiques témoignent d’abord des pratiques très différentes des SDE et des SPFE. Ensuite, les variations importantes observées au sein d’un même département suggèrent que, certaines années, un nombre plus significatif de relances amiables aurait pu être adressé.
 
@@ -968,7 +911,6 @@ L’enregistrement des déclarations partielles de succession engendre des diffi
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Les agents chargés de l’enregistrement n’ont pas compétence pour enregistrer d’autres informations que celles qui y sont mentionnées, ou pour corriger les informations renseignées par le contribuable. Dès lors, si un contribuable transmet une déclaration partielle de succession mentionnant le bénéfice total de l’abattement de 30 500 € à raison de la transmission d’un contrat d’assurance-vie par un assuré défunt, alors que, précédemment, un autre contribuable a sollicité également le bénéfice total de cet abattement, en se déclarant bénéficiaire du même contrat, ou d’un autre contrat souscrit par le même assuré, les agents se trouvent confrontés à une alternative peu satisfaisante : soit n’accorder aucune portion de l’abattement au « nouveau » bénéficiaire – dès lors que l’abattement a été, à tort, totalement consommé au profit du « premier » bénéficiaire –, soit accorder de nouveau l’intégralité de l’abattement – ce qui revient à appliquer deux fois l’abattement sur le chef d’un seul assuré défunt, en méconnaissance de l’article 757 B du CGI.
 
@@ -981,7 +923,6 @@ En centralisant les informations pertinentes, la plateforme e-enregistrement pou
 [^62]: 62 Voir supra page 30. 63 Pour un exemple de calcul, voir l’annexe n° 5.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
@@ -1007,7 +948,6 @@ Le contrôle sur pièces des particuliers s’appuie depuis 2016 sur une approch
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Les structures de contrôles compétentes en matière de droits de succession
 
@@ -1019,10 +959,8 @@ Depuis septembre 2020, la DNVSF a spécialisé une brigade patrimoniale en mati�
 
 Les PCRP sont la structure principale en matière de contrôles relatifs aux droits de succession, tant en termes de droits rappelés (77,6 % du total des droits de succession rappelés en 2022), que de nombre de contrôles (99,3 % du total des contrôles réalisés en matière de droits de succession en 2022).
 
-###### Tableau n° 10 : activité des structures de contrôle fiscal intervenant en matière de droits de succession
-
 <!-- tableau id=p046-t513 pages=46 -->
-Tableau n° 10 : activité des structures de contrôle fiscal intervenant en matière de droits de succession
+- **Titre** : Tableau n° 10 : activité des structures de contrôle fiscal intervenant en matière de droits de succession
 
 |  | 2021 › Emplois | 2021 › Nombre de contrôles droits de succession | 2021 › Droits de successions rappelés (M€) | 2022 › Emplois | 2022 › Nombre de contrôles droits de succession | 2022 › Droits de succession rappelés (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,12 +968,11 @@ Tableau n° 10 : activité des structures de contrôle fiscal intervenant en mat
 | BPAT (DIRCOFI) | 88 | 12 | 0,7 | 89 | 20 | 13,1 |
 | PCRP et BCFI (DRFIP IDF) | 2 453 | 23 712 | 377,2 | 2 370 | 24 504 | 295 |
 | Total | 2 819 | 23 870 | 393,9 | 2 736 | 24 686 | 380,2 |
+
+- **Source** : Cour des comptes d’après des données DGFiP – Nombre d’emploi inscrits au 1er janvier de chaque année considérée au tableau de gestion des emplois de référence des finances publiques (TAGERFIP)
 <!-- /tableau -->
 
-Source : Cour des comptes d’après des données DGFiP – Nombre d’emploi inscrits au 1er janvier de chaque année considérée au tableau de gestion des emplois de référence des finances publiques (TAGERFIP)
-
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
@@ -1057,12 +994,9 @@ Une quinzaine de listes de contribuables a été envoyée par le bureau 1D aux s
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
-
-###### Tableau n° 11 : origine de la programmation des contrôles relatifs aux droits de succession au sein de trois directions (2021-2022)
 
 <!-- tableau id=p048-t240 pages=48 -->
-Tableau n° 11 : origine de la programmation des contrôles relatifs aux droits de succession au sein de trois directions (2021-2022)
+- **Titre** : Tableau n° 11 : origine de la programmation des contrôles relatifs aux droits de succession au sein de trois directions (2021-2022)
 
 |  | D1 | D2 | D3 |
 | --- | --- | --- | --- |
@@ -1076,16 +1010,15 @@ Tableau n° 11 : origine de la programmation des contrôles relatifs aux droits 
 | › Part des contrôles issus de la programmation locale | 79,3 % | 94,3 % | 81,1 % |
 | › Nombre de contrôle issus de la programmation locale ayant conduit à un rehaussement | 130 | 1 144 | 322 |
 | Part des contrôles issus de la programmation locale ayant conduit à un redressement | 38,9 % | 60,1 % | 64,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGFiP Marne, DRFIP ARA et DRFIP IDF. Des contrôles sont encore en cours ou pourront encore être réalisés dès lors que les délais de prescription ne sont pas échus. Les dossiers issus de la programmation locale pris en compte sont ceux enregistrés sur la base Alpage.
+- **Source** : Cour des comptes d’après données DGFiP Marne, DRFIP ARA et DRFIP IDF. Des contrôles sont encore en cours ou pourront encore être réalisés dès lors que les délais de prescription ne sont pas échus. Les dossiers issus de la programmation locale pris en compte sont ceux enregistrés sur la base Alpage.
+<!-- /tableau -->
 
 Bien que les services de la DGFiP soient en mesure de répertorier, grâce à la base de données Alpage, les dossiers figurant sur les listes envoyées ayant effectivement fait l’objet d’un contrôle, il n’est pas encore possible d’identifier les listes qui ont efficacement orienté des contrôles, et donc, les requêtes pertinentes en croisant le motif initial ayant suscité la proposition de contrôle et les résultats de ce dernier. Le groupe de travail national consacré au contrôle patrimonial, qui s’est réuni en 2020-2021 afin de dresser un état des lieux et proposer des pistes d’évolution67, pourrait permettre ces retours d’expérience. Par ailleurs, chaque proposition de contrôle pourrait, avant l’expiration du délai de prescription, faire l’objet d’un retour formalisé indiquant la réalisation ou non d’un contrôle, les résultats du contrôle le cas échéant, et les motifs de ces différentes suites.
 
 [^66]: 66 Article 1526 du code civil. 67 Ouvert aux services à compter du 1er janvier 2023, il a pour mission de les assister sur les problématiques relatives au contrôle patrimonial. Son domaine d’intervention couvre les impôts liés au patrimoine et aux revenus (ISF, IFI, DMTG, DMTO, notamment) et les procédures de contrôle portant sur ces impôts.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
@@ -1099,25 +1032,22 @@ Les contrôles en matière de droits de succession sont, par principe, des contr
 
 Les contrôles fiscaux externes ne représentent que 0,01 % du total des contrôles portant sur les droits de succession entre 2016 et 2022, tandis qu’ils sont à l’origine de 1,1 % du total des droits de succession rappelés sur la période. Cet écart s’explique par un rendement, en droits, bien plus significatif de ces contrôles, en moyenne de 1,1 M€ par contrôle, contre 12 675 € par contrôle sur pièces (CSP).
 
-###### Tableau n° 12 : droits de successions rappelés selon le type de procédure mise en œuvre, en M€
-
 <!-- tableau id=p049-t532 pages=49 -->
-Tableau n° 12 : droits de successions rappelés selon le type de procédure mise en œuvre, en M€
+- **Titre** : Tableau n° 12 : droits de successions rappelés selon le type de procédure mise en œuvre, en M€
 
 |  | 2016 › Nb de ctrles | 2016 › Droits totaux rappelés | 2017 › Nb de ctrles | 2017 › Droits totaux rappelés | 2018 › Nb de ctrles | 2018 › Droits totaux rappelés | 2019 › Nb de ctrles | 2019 › Droits totaux rappelés | 2020 › Nb de ctrles | 2020 › Droits totaux rappelés | 2021 › Nb de ctrles | 2021 › Droits totaux rappelés | 2022 › Nb de ctrles | 2022 › Droits totaux rappelés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ESFP | 5 | 1,4 | 4 | 1 | 1 | 0,3 | 2 | 0,3 | 2 | 0,2 | 2 | 0,7 | 3 | 17,6 |
 | CSP | 26 248 | 234,9 | 23 416 | 260,8 | 21 333 | 285 | 20 478 | 263,1 | 15 798 | 175,5 | 23 868 | 393,2 | 24 683 | 362,6 |
 | Total | 26 253 | 236,3 | 23 420 | 261,8 | 21 334 | 285,3 | 20 480 | 263,4 | 15 800 | 175,7 | 23 870 | 393,9 | 24 686 | 380,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données DGFiP
+- **Source** : Cour des comptes d’après des données DGFiP
+<!-- /tableau -->
 
 [^68]: 68 Article L. 10 du livre des procédures fiscales. L’administration fiscale qualifie les contrôles sur pièces, dans sa doctrine référencée BOI-CF-DG-40-20, de « travaux de bureau ». 69 Article L. 12 du livre des procédures fiscales. 70 Par exemple, dans un arrêt du 4 février 2004, n°°01-02.650, la chambre commerciale de la Cour de cassation fait état d’un ESFP ayant révélé le bénéfice, par un contribuable, d’un don manuel provenant de son père. La somme correspondante, qui n’avait pas été porté dans la déclaration de succession, a été rapportée à l’actif de la succession et a donné lieu à un rappel de droits.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Il n’est pas possible de présenter des statistiques complètes concernant les motifs qui fondent les rehaussements de droits de succession. En effet, les éléments chiffrés transmis par la DGFiP relatifs aux motifs de redressement incluent en partie des contrôles concernant d’autres impôts, notamment les droits de donations, et font apparaître un nombre important de contrôles sans motif spécifique identifiable.
 
@@ -1134,7 +1064,6 @@ Les droits moyens rappelés à l’issue des contrôles portant sur les droits d
 Source : Cour des comptes d’après des données DGFiP
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
@@ -1156,7 +1085,6 @@ Comme c’est le cas pour les autres impôts, l’écart fiscal affectant le pro
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Les contrôles portant sur les droits de succession étant, en France, ciblés sur des critères de risque ou sur des informations transmises, une interprétation de leurs résultats pour déterminer l’écart fiscal affectant les recettes de tel ou tel impôt ne serait possible qu’après redressement d’un échantillon de contrôles, par l’élimination des biais de sélection. C’est la méthode utilisée par le département des recettes et douanes britannique, qui a fixé l’écart fiscal en matière de droits de succession à 8,3 % en 2014, à 7,7 % en 2018, et à 4,7 %, soit 300 millions de livres sterling, en 202274. Une autre méthode consisterait à élaborer des échantillons aléatoires de contribuables devant faire l’objet de contrôles fiscaux, et à tirer des conclusions des rehaussements notifiés à l’issue de ces contrôles, par voie d’extrapolation, au niveau national.
 
@@ -1171,7 +1099,6 @@ Les majorations applicables en cas de manœuvres frauduleuses (80 %) ou de manqu
 [^74]: 74 HM Revenues and Customs, Measuring tax gaps 2023 edition: tax gap estimates for 2021 to 2022, 2023. 75 34 des 58 États examinés par l’OCDE dans son rapport Tax Administration 2019 indiquent pratiquer des contrôles aléatoires. Parmi ces 34 États, 16 indiquent pratiquer ces contrôles du fait de leur caractère dissuasif, 14 les utilisent pour calculer l’écart fiscal, 21 pour améliorer le ciblage des risques. 76 Voir par exemple Cass. com., 7 février 1995, n° 93-13.123, qui relève que le contribuable « a volontairement omis », dans une déclaration de succession, « de déclarer des dons manuels dont le principe et le montant lui étaient connus », et en déduit « une dissimulation consciente d’une partie des biens soumis à fiscalité ». 77 Voir par exemple Cass. com., 16 décembre 1997, n° 96-11.596 : la manœuvre frauduleuse est « un acte conscient et volontaire destiné à donner l’apparence de la sincérité à une déclaration en réalité inexacte ». En matière de déclaration de succession, elle implique que le contribuable ait « personnellement, consciemment et volontairement accompli un acte destiné à donner l’apparence de la sincérité à sa déclaration ».
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
@@ -1181,10 +1108,8 @@ d’échapper à ses obligations fiscales, et justifier l’application de la ma
 
 Enfin, ces majorations sont appliquées, de manière générale, dans des dossiers faisant l’objet de rappels significatifs en droits.
 
-###### Tableau n° 13 : majorations appliquées dans les redressements portant sur les droits de succession
-
 <!-- tableau id=p053-t260 pages=53 -->
-Tableau n° 13 : majorations appliquées dans les redressements portant sur les droits de succession
+- **Titre** : Tableau n° 13 : majorations appliquées dans les redressements portant sur les droits de succession
 
 |  | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1192,9 +1117,9 @@ Tableau n° 13 : majorations appliquées dans les redressements portant sur les 
 | Nombre d’applications | 68 | 1 | 33 | 1 | 87 | 2 | 75 | 3 |
 | Total des droits nets rectifiés dans les dossiers correspondants (en €) | 10 710 311 | 148 781 | 2 667 556 | 28 884 | 15 270 783 | 5 644 | 8 721 203 | 4 338 285 |
 | Moyenne des droits rappelés par dossier (en €) | 157 505 | 148 781 | 80 835 | 28 884 | 175 526 | 2 822 | 116 283 | 1 446 095 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données DGFiP
+- **Source** : Cour des comptes d’après des données DGFiP
+<!-- /tableau -->
 
 Les majorations pour abus de droit78 sont quant à elle appliquées de manière exceptionnelle79. On en compte 35 applications au total entre 2011 et 2021, soit une moyenne de 3,5 par an. De ce point de vue, les droits de succession ne diffèrent pas des autres impôts80.
 
@@ -1206,12 +1131,9 @@ Les transactions aux fins de règlement des différends portant sur des droits d
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
-
-###### Tableau n° 14 : transactions conclues avant mise en recouvrement, en matière de droits de succession
 
 <!-- tableau id=p054-t151 pages=54 -->
-Tableau n° 14 : transactions conclues avant mise en recouvrement, en matière de droits de succession
+- **Titre** : Tableau n° 14 : transactions conclues avant mise en recouvrement, en matière de droits de succession
 
 |  | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -1219,33 +1141,30 @@ Tableau n° 14 : transactions conclues avant mise en recouvrement, en matière d
 | Total de droits notifiés dans les dossiers ayant fait l’objet de transactions (en M€) | 4,7 | 8,4 | 13,4 | 40 |
 | Total des pénalités dans les dossiers ayant fait l’objet de transactions (en M€) | 1,5 | 2,1 | 3,9 | 7,9 |
 | Dégrèvements totaux consentis dans le cadre des transactions (en M€) | 0,9 | 1 | 2,3 | 3,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données DGFiP
+- **Source** : Cour des comptes d’après des données DGFiP
+<!-- /tableau -->
 
 Dans la même logique, la procédure du « droit à l’erreur » 82 connaît un développement important. Cette procédure n’est applicable aux droits de succession que depuis la loi du 10 août 2018 pour un État au service d’une société de confiance (dite « loi ESSOC »), qui l’a étendue à l’ensemble des contrôles diligentés par l’administration fiscale, et non plus seulement aux vérifications et aux examens de comptabilité. Elle permet notamment aux contribuables de bénéficier d’une réduction de 30 % du montant dû au titre de l’intérêt de retard s’ils régularisent leurs déclarations à la suite d’erreurs de bonne foi décelées au cours d’un contrôle fiscal.
 
 Quand bien même les gains générés par cette procédure demeurent difficiles à quantifier83, la procédure de régularisation prévue par l’article L. 62 du livre des procédures fiscales apparaît comme un mode efficace de règlement des différends, permettant à la fois un aboutissement apaisé des opérations de contrôle, une réduction de leur durée et une sécurisation du recouvrement. En ce sens, elle est adaptée aux contrôles portant sur les droits de succession, les redevables étant, compte tenu du contexte particulier associé à cet impôt, soucieux de parvenir rapidement à des solutions pérennes avec l’administration fiscale.
 
-###### Tableau n° 15 : contrôles au cours desquels la procédure prévue par l’article L. 62 du livre des procédures fiscales a été appliquée
-
 <!-- tableau id=p054-t514 pages=54 -->
-Tableau n° 15 : contrôles au cours desquels la procédure prévue par l’article L. 62 du livre des procédures fiscales a été appliquée
+- **Titre** : Tableau n° 15 : contrôles au cours desquels la procédure prévue par l’article L. 62 du livre des procédures fiscales a été appliquée
 
 |  | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
 | Nombre de contrôles au cours desquels la procédure de l’article L. 62 du livre des procédures fiscales a été appliquée | 1 327 | 1 125 | 1 977 | 2 028 |
 | Nombre de contrôle relatifs aux droits de succession ayant conduit à un rehaussement | 7 318 | 4 595 | 7 523 | 7 897 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données DGFiP
+- **Source** : Cour des comptes d’après des données DGFiP
+<!-- /tableau -->
 
 Il a été constaté, lors de visites auprès des PCRP, que les informations relatives à la mise en œuvre du droit à l’erreur faisaient l’objet d’une information très claire de la part du service vérificateur. Les propositions de rectification notifiées aux contribuables comportent, après les développements consacrés aux chefs de rehaussements et aux pénalités applicables, la mention,
 
 [^82]: 82 Article L. 62 du livre des procédures fiscales. 83 Louis Margueritte, Rapport d’information déposé en application de l’article 146 du règlement sur la mise en œuvre du droit à l’erreur par la direction générale des finances publiques, Assemblée nationale, n° 1289 (seizième législature), 31 mai 2023.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE GESTION EN VOIE DE MODERNISATION, UN CONTRÔLE AU RENDEMENT ÉLEVÉ DONT LA STRATÉGIE POURRAIT ÊTRE DAVANTAGE FORMALISÉE
 
@@ -1257,10 +1176,8 @@ au sein d’un chapitre spécifique, des conditions de mise en œuvre de la proc
 
 Les requêtes contentieuses devant le tribunal judiciaire aux fins de décharge des droits de succession sont très rares. Dans certains PCRP, elles ont même été qualifiées d’exceptionnelles. Au niveau national, en 2021, seules 1,8 % des requêtes déposées en première instance85 devant le juge de l’impôt – tous impôts confondus – portaient sur les DMTG.
 
-###### Tableau n° 16 : requêtes déposées en première instance (devant les tribunaux de grande instance puis devant les tribunaux judiciaires) tendant à la décharge de DMTG
-
 <!-- tableau id=p055-t326 pages=55 -->
-Tableau n° 16 : requêtes déposées en première instance (devant les tribunaux de grande instance puis devant les tribunaux judiciaires) tendant à la décharge de DMTG
+- **Titre** : Tableau n° 16 : requêtes déposées en première instance (devant les tribunaux de grande instance puis devant les tribunaux judiciaires) tendant à la décharge de DMTG
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1270,15 +1187,14 @@ Tableau n° 16 : requêtes déposées en première instance (devant les tribunau
 | Montants de décharge correspondants (en M€) | 7 | 21,1 | 34,4 | 19,6 | 9,9 | 18,8 |
 | Rejets des requêtes | 88 | 150 | 140 | 115 | 87 | 100 |
 | Requêtes non jugées86 | 14 | 12 | 6 | 37 | 26 | 60 |
-<!-- /tableau -->
 
-Sources : réponses au questionnaire adressé à la DGFiP pour les statistiques relatives aux requêtes en matière de DMTG ; rapports annuels de la DGFiP 2018, 2020 et 2022 pour les statistiques relatives aux requêtes déposées, tous impôts confondus. Les statistiques contentieuses spécifiques aux droits de succession ne sont pas disponibles. Le tableau concerne donc à la fois les droits de succession et les droits de donation.
+- **Source** : réponses au questionnaire adressé à la DGFiP pour les statistiques relatives aux requêtes en matière de DMTG ; rapports annuels de la DGFiP 2018, 2020 et 2022 pour les statistiques relatives aux requêtes déposées, tous impôts confondus. Les statistiques contentieuses spécifiques aux droits de succession ne sont pas disponibles. Le tableau concerne donc à la fois les droits de succession et les droits de donation.
+<!-- /tableau -->
 
 [^84]: 84 Selon une enquête annuelle de satisfaction réalisée à la fin de l’année 2022 auprès des usagers, seuls 57 % des particuliers savaient ce qu’était le droit à l’erreur. Source : rapport de Louis Margueritte précité. 85 Devant les tribunaux administratifs et les tribunaux judiciaires. 86 En janvier 2024.
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1299,7 +1215,6 @@ La Cour formule les recommandations suivantes :
 \4. expertiser la mise en place d’un dispositif de transmission, par les compagnies d’assurance et les établissements bancaires, des informations relatives au nombre de bénéficiaires de chaque contrat d’assurance-vie et aux primes correspondantes, à la plateforme e-enregistrement (ministère de l’économie, des finances et de la souveraineté industrielle et numérique).
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 # Chapitre III
 
@@ -1327,7 +1242,6 @@ Dans le cadre de ses travaux sur la fiscalité du logement, le Conseil des prél
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### Graphique n° 12 : part des impôts sur les successions et donations (2021, en % du PIB)
 
@@ -1340,7 +1254,6 @@ Parmi les États frontaliers de la France, seule la Belgique affiche un niveau s
 Sur longue période, la part de la fiscalité des transmissions dans le PIB a eu tendance à baisser dans l’OCDE, alors qu’elle a augmenté en France. Ainsi, alors que la part des DMTG français dans le PIB était inférieure à la moyenne de l’OCDE jusqu’en 1973, le ratio français a dépassé les ratios américain en 1981, britannique en 1983, allemand en 1985 et belge en 2019.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1360,7 +1273,6 @@ Source : Cour des comptes (données : OCDE pour les actifs des ménages par habi
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 #### B - Une imposition mal acceptée et mal connue
 
@@ -1379,7 +1291,6 @@ Par ailleurs, selon une enquête réalisée en 2020 par une économiste90, seule
 [^89]: 89 Pauline Grégoire-Marchand, op. cit., 2018. 90 Stefanie Stantcheva, Understanding Tax policy: How do people reason ?, Quarterly Journal of Economics 136(4), 2021.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1401,7 +1312,6 @@ L’enquête précitée, réalisée en 2020, confirme que seulement 15 % des per
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 #### C - Des justifications économiques à mettre en perspective avec le poids global de la fiscalité du patrimoine, plutôt élevée en France
 
@@ -1418,7 +1328,6 @@ En deuxième lieu, la taxation de l’héritage pourrait avoir des conséquences
 [^92]: 92 Anne Alstott, Equal Opportunity and Inheritance Taxation, Yale Law School, Public Law Working Paper, n° 117, 2007. 93 Voir sur ce point Katrine Jakobsen, Henrik Kleven, Jonas Kolsrud et Camille Landais : Do The Rich Flee Wealth Taxes? : Evidence from Scandinavia, présentation, 2022, qui relève que la suppression des droits de succession en Suède n’a pas eu d’effet significatif sur les comportements migratoires des plus fortunés. Une autre étude portant sur les Etats-Unis (Enrico Moretti et Daniel Wilson, « Taxing Billionaires: Estate Taxes and the Geographical Location of the Ultra-Wealthy », NBER, n° 26387, 2020), conclut à une faible élasticité des choix de résidence des très grandes fortunes américaines aux écarts de droits de succession entre États. 94 Jonathan Goupille-Lebret, Arturo Infante, Impact des droits de succession sur le comportement d’accumulation du patrimoine, Revue française d’économie, volume XXXI, 2016. L’étude s’appuie sur une expérience naturelle concernant le comportement d’accumulation des assurés de la compagnie Axa, à la suite des modifications affectant l’imposition des transmissions de contrats d’assurance-vie, en 1992 et en 1998.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1434,7 +1343,6 @@ Au total, si la littérature économique fournit, selon l’expression employée
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ### II - De nombreuses pistes de réforme évoquées dans le débat public
 
@@ -1455,7 +1363,6 @@ Source: OCDE, op.cit., 2021, d’après Alvaredo, Garbinti et Piketty, « On the
 [^100]: 100 Clément Dherbécourt, op.cit., 2019.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1473,7 +1380,6 @@ Le patrimoine total hérité est composé principalement de biens immobiliers (5
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### Graphique n° 19 : composition du patrimoine des personnes décédées en 2018 par décile de patrimoine des personnes décédées (en % du total par décile)
 
@@ -1486,7 +1392,6 @@ Du fait des nombreux dispositifs dérogatoires affectant les droits de successio
 En ligne directe, le taux effectif en cas d’application de dispositifs dérogatoires atteint 15 % pour les successions de plus de 1 M€, contre plus de 20 % sans application de dispositifs dérogatoires, soit une différence de cinq points. L’avantage ainsi procuré par les dispositifs dérogatoires croît avec le montant de la succession : pour les successions de plus de 2,5 M€, il serait équivalent à une baisse de 15 points du taux moyen de taxation, dont 8 points en raison de l’exonération sur les biens professionnels (pacte Dutreil) et 6 points en raison des dispositifs d’exonération applicables aux contrats d’assurance-vie.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1508,7 +1413,6 @@ Ainsi, la fiscalité applicable aux pactes Dutreil et aux contrats d’assurance
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### Graphique n° 22 : réduction du taux d’imposition aux droits de succession liée aux dispositifs d’exonération d’actifs (par centile d’héritages reçus par les enfants)
 
@@ -1518,10 +1422,8 @@ Cette incidence régressive est liée, notamment, à la concentration des actifs
 
 Cette incidence régressive est aussi présente, bien que moins marquée, pour le régime fiscal de l’assurance-vie. 94,6 % des bénéficiaires des transmissions de contrats d’assurance-vie ont bénéficié de la transmission de contrats d’un montant inférieur à 152 500 € – pour un montant moyen de 25 709 €. 5,4 % des bénéficiaires ont hérité de contrats d’assurance-vie d’une valeur supérieure à 152 500 €, pour un total de 16 Md€, soit 43 % des montants totaux transmis par assurance-vie.
 
-###### Tableau n° 17 : distribution des transmissions par assurance-vie selon le montant reçu par bénéficiaire (2018)
-
 <!-- tableau id=p068-t620 pages=68 -->
-Tableau n° 17 : distribution des transmissions par assurance-vie selon le montant reçu par bénéficiaire (2018)
+- **Titre** : Tableau n° 17 : distribution des transmissions par assurance-vie selon le montant reçu par bénéficiaire (2018)
 
 | Montant reçu par bénéficiaire (en €) | Nombre de bénéficiaires | Montant moyen (en €) | Montant total (en Md€) |
 | --- | --- | --- | --- |
@@ -1529,12 +1431,11 @@ Tableau n° 17 : distribution des transmissions par assurance-vie selon le monta
 | Entre 152 500 et 852 500 | 44 965 (5,2 %) | 271 374 | 12 (32,4 %) |
 | Plus de 852 500 | 1 750 (0,2 %) | 2 021 994 | 4 (10,8 %) |
 | Tous montants | 857 649 | 42 662 | 37 |
+
+- **Source** : CAE d’après Ficovie.
 <!-- /tableau -->
 
-Source : CAE d’après Ficovie.
-
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1562,7 +1463,6 @@ Sur le plan empirique, une étude107 relève la moindre performance des dirigean
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 L’absence de données précises sur les entreprises bénéficiant du pacte Dutreil et sur les modalités de mise en œuvre de ce dispositif empêche de tirer des conclusions robustes sur sa pertinence économique, et sur les usages qui en sont faits. À cet égard, s’il semble cohérent avec l’objectif du législateur de favoriser les transmissions du vivant du dirigeant, le volume, très important, de souscriptions de pactes « Dutreil donation » par rapport aux pactes « Dutreil succession »110 pourrait être un indice de comportements d’optimisation fiscale. Aussi, la connaissance de la durée effective moyenne de détention des titres, postérieurement à leur transmission – donnée aujourd’hui indisponible – permettrait d’appréhender avec davantage de précision la stratégie des entreprises bénéficiant des pactes Dutreil.
 
@@ -1575,7 +1475,6 @@ D’un point de vue budgétaire, l’objectif assigné à la fiscalité de l’a
 [^110]: 110 Voir supra, page 29. 111 En 2021, l’encours d’assurance-vie (2 165,5 Md€) s’élevait à 36 % de l’ensemble du stock de l’épargne financière des ménages, contre 32 % pour les dépôts bancaires. Cet encours portait sur les supports en compte euros à hauteur de 1 676,7 Md€ et les supports en unités de compte à hauteur de 484,8 Md€. Source : Banque de France, Rapport annuel sur l’épargne réglementée, 2021. 112 France Assureurs, Les Français et l’assurance-vie, septembre 2021. 39 % des personnes interrogées considèrent que « l’assurance-vie permet de transmettre son patrimoine dans de bonnes conditions ». 113 Insee Première, mai 2022, n° 1899. 114 Projet annuel de performance (PAP), PLF pour 2024, programme 145, « épargne ». 115 Contre 18,5 % en 2021, 18,4 % en 2020 et 18,3 % en 2019. Source : PAP annexés aux PLF pour 2020 à 2023. 116 L’euro-croissance dispose d’une garantie en capital qui peut être totale ou partielle mais qui ne s’applique qu’au terme de la durée de détention contractuelle (au moins 8 ans). Le contrat vie-génération n’offre aucune garantie en capital et les fonds investis en regard du contrat doivent concerner à hauteur minimale de 33 % le financement de l’économie sociale et solidaire, les entreprises non cotées, et les ETI. 117 France Assureurs, Étude statistique – L’assurance-vie en 2022.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1601,7 +1500,6 @@ Jusqu’en 2016, une exonération de 85 % ou 100 % de la valeur des actifs étai
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 Une réforme est intervenue le 9 novembre 2016, qui a restreint le dispositif : (i) lorsque la
 
@@ -1620,7 +1518,6 @@ Source : CAE, op.cit., 2021 (calculs effectués à partir des données fiscales)
 [^119]: 119 Les grands défis économiques – Commission internationale présidée par Olivier Blanchard et Jean Tirole, 2021. 120 Voir sur ce point, Conseil des prélèvements obligatoires, Les prélèvements obligatoires sur le capital des ménages, 2018.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1648,7 +1545,6 @@ En 1986, le patrimoine net médian des trentenaires était 45 % plus élevé que
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### Graphique n° 24 : estimation de l’âge moyen des enfants au décès de leurs parents (1980-2070)
 
@@ -1661,7 +1557,6 @@ En renforçant la nécessité de constituer une épargne de précaution, notamme
 [^124]: 124 Clément Dherbécourt, op.cit., 2017. Par ailleurs, l’héritage en pleine propriété survient le plus souvent après le décès du second parent, du fait des transmissions entre conjoints survivants (voir sur ce point André Masson, « Comment justifier une augmentation impopulaire des droits de succession », Revue de l’OFCE, n° 139, 2015). 125 Rexecode, Comment répondre à plus de besoins collectifs avec moins d’argent public – De l’État dépensier à l’État garant, Document de travail, n° 85, 2023.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1679,7 +1574,6 @@ Si un dispositif d’imposition des transmissions tout au long de la vie pourrai
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### 2 - Alléger la fiscalité sur les transmissions bénéficiant aux collatéraux et aux enfants du conjoint ?
 
@@ -1698,7 +1592,6 @@ Ainsi, dans le modèle allemand, les enfants du conjoint peuvent bénéficier du
 [^129]: 129 Voir pour un détail des taux moyens effectifs, l’annexe n° 7. 130 Voir supra, page 19. 131 Premier alinéa du paragraphe 2303 du code civil allemand (Bürgerliches Gesetzbuch). 132 Erbschaftsteuer- und Schenkungsteuergesetz (ErbStG).
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1718,7 +1611,6 @@ La mise en œuvre d’une réforme des droits de succession nécessite la mise �
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 L’application Fidji-enregistrement, qui a remplacé l’application MOOREA au cours des années 2017 et 2018, constitue une application de gestion et d’enregistrement des données des déclarations de succession, et non de contrôle ou de production de statistiques. Ainsi, les agents y saisissent seulement les données nécessaires à la liquidation, et non l’ensemble des informations figurant au sein de la déclaration. Depuis 2018, les agents peuvent même enregistrer certaines déclarations de succession dépourvues d’enjeux financiers significatifs en « taxation simplifiée », c’est-à-dire en indiquant uniquement le montant des droits dus137.
 
@@ -1739,7 +1631,6 @@ La réalisation, par l’administration, d’une étude statistique sur les droi
 [^137]: 137 Voir supra, page 38. 138 Voir notamment, outre l’étude du CAE mentionnée dans ce rapport, Jonathan Goupille-Lebret, op.cit., ou Clément Dherbécourt, « Microsimulation de la fiscalité des successions (2006-2012) », annexe méthodologique à la Note d’analyse n° 51, France stratégie, 2017.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE
 
@@ -1761,7 +1652,6 @@ Les recettes supplémentaires issues de cet élargissement de l’assiette viend
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATION ___________________
 
@@ -1782,14 +1672,12 @@ La Cour formule la recommandation suivante :
 \5. réaliser une étude statistique relative aux droits de mutation à titre gratuit avant toute évolution législative (ministère de l’économie, des finances et de la souveraineté industrielle et numérique).
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ## Liste des abréviations
 
 ADONIS ........ Accès au dossier fiscal des particuliers ALPAGE ....... Aide logicielle à la programmation, à l'analyse et à la gestion du contrôle fiscal externe BNDP ............ Base nationale des données patrimoniales CAE ............... Conseil d’analyse économique CASD  ........... Centre d'accès sécurisé aux données CFE ............... Contrôle fiscal externe CGI ................ Code général des impôts CSP ................ Contrôle sur pièces DDFiP ........... Direction départementale des finances publiques DFE ............... Dossier à fort enjeu DGFiP ........... Direction générale des finances publiques DINR ............. Direction des impôts des non-résidents DIRCOFI ....... Direction de contrôle fiscal DLF ............... Direction de la législation fiscale DMTG ........... Droits de mutation à titre gratuit DMTO ........... Droits de mutation à titre onéreux DNVSF .......... Direction nationale des vérifications de situations fiscales DRFiP ............ Direction régionale des finances publiques DTFE ............. Dossier à très fort enjeux ESFP .............. Examen de situation fiscale personnelle ESSOC .......... Loi n° 2018-727 du 10 août 2018 pour un État au service d'une société de confiance ETP ................ Équivalent temps plein FICOBA ........ Fichier des comptes bancaires FICOVIE ....... Fichier des contrats d’assurance-vie IFI .................. Impôt sur la fortune immobilière INSEE ........... Institut national de la statistique et des études économiques IR ................... Impôt sur les revenus ISF ................. Impôt de solidarité sur la fortune OCDE ............ Organisation de coopération et de développement économiques PCRP ............. Pôle de contrôle des revenus et du patrimoine PILAT ........... Pilotage et analyse du contrôle PLF ................ Projet de loi de finances PNCD ............ Pôle national de contrôle à distance PNSR ............. Pôle national de soutien au réseau DGFiP RFR ............... Revenu fiscal de référence SDE ............... Service départemental de l’enregistrement SPFE .............. Service de la publicité foncière et de l’enregistrement SNE ............... Service national de l’enregistrement TAGERFIP .... Tableau de gestion des emplois de référence des finances publiques
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ## Annexes
 
@@ -1805,12 +1693,9 @@ ADONIS ........ Accès au dossier fiscal des particuliers ALPAGE ....... Aide lo
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
-
-##### Annexe n° 1 : modalités d’évaluation des biens dans le cadre d’une succession
 
 <!-- tableau id=p084-t161 pages=84 -->
-Annexe n° 1 : modalités d’évaluation des biens dans le cadre d’une succession
+- **Titre** : Annexe n° 1 : modalités d’évaluation des biens dans le cadre d’une succession
 
 |  | Biens meubles corporels | Biens meubles corporels | Biens meubles corporels | Biens meubles incorporels | Biens meubles incorporels | Immeubles |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1818,12 +1703,11 @@ Annexe n° 1 : modalités d’évaluation des biens dans le cadre d’une succes
 | › Base légale | Article 764 CGI |  |  | Article 759 CGI | Principe jurisprudentiel | Article 761 CGI |
 | ›› Principe | D’après le montant d’une vente publique dans les deux ans du décès |  |  | Pour les valeurs mobilières françaises et étrangères de toute nature, admises aux négociations sur un marché réglementé, le capital imposable est imposé par la moyenne des trente derniers cours précédant la transmission | Évaluation par comparaison avec d’autres transactions comparables | Estimation d’après la valeur vénale réelle à la date de la transmission, d’après une déclaration détaillée et estimative des parties |
 | ››› Exception | - À défaut de vente publique, estimation contenue dans les inventaires dressés dans les formes prévues à l’article 759 du code civil dans les cinq ans suivant le décès ; - À défaut, déclaration détaillée et estimative des redevables avec minimum forfaitaire de 5 % de la valeur brute des autres biens successoraux taxables | - La plus élevée des valeurs figurant soit dans un acte estimatif dressé dans les cinq ans du décès, soit dans un contrat d’assurance en cours au jour du décès, datant de moins de dix ans, et conclu par le défunt, son conjoint, ou ses auteurs ; - À défaut, déclaration estimative et détaillée des redevables | - Valeur figurant dans un acte estimatif dressé dans les cinq ans du décès. - A défaut, déclaration estimative et détaillée des parties |  |  |  |
+
+- **Source** : DGFiP d’après CGI
 <!-- /tableau -->
 
-Source : DGFiP d’après CGI
-
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ANNEXES
 
@@ -1837,12 +1721,9 @@ En application de l’article 743 du code civil : « En ligne collatérale, les 
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
-
-##### Annexe n° 3 : valeur de l’usufruit et de la nue-propriété pour la liquidation des droits de mutation, selon l’âge de l’usufruitier
 
 <!-- tableau id=p086-t161 pages=86 -->
-Annexe n° 3 : valeur de l’usufruit et de la nue-propriété pour la liquidation des droits de mutation, selon l’âge de l’usufruitier
+- **Titre** : Annexe n° 3 : valeur de l’usufruit et de la nue-propriété pour la liquidation des droits de mutation, selon l’âge de l’usufruitier
 
 | Âge de l’usufruitier | Valeur de l’usufruit (en quotité de la valeur de la pleine propriété) | Valeur de la nue-propriété (en quotité de la valeur de la pleine propriété) |
 | --- | --- | --- |
@@ -1855,21 +1736,18 @@ Annexe n° 3 : valeur de l’usufruit et de la nue-propriété pour la liquidati
 | › Moins de 81 ans révolus | 30 % | 70 % |
 | › Moins de 91 ans révolus | 20 % | 80 % |
 | › Plus de 91 ans | 10 % | 90 % |
+
+- **Source** : article 669 du CGI
 <!-- /tableau -->
 
-Source : article 669 du CGI
-
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ANNEXES
 
 87
 
-##### Annexe n° 4 : délais d’enregistrement des déclarations de succession, par département
-
 <!-- tableau id=p087-t161 pages=87-88 -->
-Annexe n° 4 : délais d’enregistrement des déclarations de succession, par département
+- **Titre** : Annexe n° 4 : délais d’enregistrement des déclarations de succession, par département
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1948,10 +1826,8 @@ Annexe n° 4 : délais d’enregistrement des déclarations de succession, par d
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ANNEXES
 
@@ -1991,13 +1867,12 @@ ANNEXES
 | Réunion | 8,6 | 1,3 | 3,9 | 12,9 | 33,4 | 15,6 |
 | Moyenne nationale | 17,6 | 14,3 | 23,3 | 21,9 | 22,3 | 25 |
 | Médiane nationale | 10,6 | 8,4 | 12,6 | 14,6 | 14,9 | 16,6 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ##### Annexe n° 5 : exemple de calcul de l’abattement de 30 500 euros prévu par l’article 757 B du CGI139
 
@@ -2023,10 +1898,8 @@ Soit des primes imposables s’élevant à : 90 000 + 60 000 + 106 000 = 256 000
 
 L’abattement de 30 500 € doit être réparti entre les différents bénéficiaires en fonction du prorata de leur part dans les primes imposables.
 
-###### Tableau n° 18 : détail du calcul des droits de succession après application de l’abattement prévu par l’article 757 B du CGI
-
 <!-- tableau id=p090-t491 pages=90 -->
-Tableau n° 18 : détail du calcul des droits de succession après application de l’abattement prévu par l’article 757 B du CGI
+- **Titre** : Tableau n° 18 : détail du calcul des droits de succession après application de l’abattement prévu par l’article 757 B du CGI
 
 | Primes imposables au titre des contrats souscrits le : | M. A | M. B | M. C |
 | --- | --- | --- | --- |
@@ -2036,14 +1909,13 @@ Tableau n° 18 : détail du calcul des droits de succession après application d
 | Assiette brute | 143 000 | 83 000 | 30 000 € |
 | Calcul du prorata d’abattement | (30 500 x 143 000) / 256 000 = 17 037 € | (30 500 x 83 000) / 256 000 = 9 889 € | (30 500 x 30 000) / 256 000 = 3 574 € |
 | Net imposable | 125 063 € | 73 111 € | 26 526 € |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CGI
+- **Source** : Cour des comptes d’après CGI
+<!-- /tableau -->
 
 [^139]: 139 Source : doctrine référencée BOI-ENR-DMTG-10-10-20-20.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
 
 ANNEXES
 
@@ -2059,12 +1931,9 @@ Saisi de ce cas, le comité de l’abus de droit fiscal relève que l’article 
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les droits de succession - septembre 2024 -->
-
-##### Annexe n° 7 : caractéristiques des droits de succession en fonction du lien de parenté, selon le modèle de micro-simulation de la direction du Trésor (2018)
 
 <!-- tableau id=p092-t161 pages=92 -->
-Annexe n° 7 : caractéristiques des droits de succession en fonction du lien de parenté, selon le modèle de micro-simulation de la direction du Trésor (2018)
+- **Titre** : Annexe n° 7 : caractéristiques des droits de succession en fonction du lien de parenté, selon le modèle de micro-simulation de la direction du Trésor (2018)
 
 |  | Conjoint | Enfants | Frères / sœurs | Neveux / nièces | Autres membres de la famille | Non-parents | Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2073,6 +1942,6 @@ Annexe n° 7 : caractéristiques des droits de succession en fonction du lien de
 | Droits de succession (Md€) | 0 | 7,1 | 2,3 | 1,1 | 1,2 | 1,4 | 0,4 | 13,4 |
 | Taux moyen (%) | 0 % | 8 % | 28,9 % | 28,1 % | 45 % | 49,4 % | 13 % | 9,8 % |
 | Nombre de successions | 236 863 | 428 240 | 33 559 | 18 009 | 17 624 |  |  | 522 525 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor d’après Enquête patrimoine 2014-2015, Insee. Note de lecture : en 2018, l’héritage transmis aux enfants s’élevait à 88,4 Md€ pour un total de patrimoine transmis par succession de 135,8 Md€. Le montant des droits de succession acquitté par les héritiers en ligne directe, soit les enfants de la personne décédée, est de 7,1 Md€, soit un taux moyen de taxation de 8,0 %. Le nombre de successions est calculé comme l’ensemble des successions dans lequel au moins un des héritiers appartient à la catégorie considérée. Ainsi, le total du nombre de successions diffère de la somme de chaque catégorie. Par exemple, dans certaines successions les conjoints et les enfants sont des héritiers.
+- **Source** : direction générale du Trésor d’après Enquête patrimoine 2014-2015, Insee. Note de lecture : en 2018, l’héritage transmis aux enfants s’élevait à 88,4 Md€ pour un total de patrimoine transmis par succession de 135,8 Md€. Le montant des droits de succession acquitté par les héritiers en ligne directe, soit les enfants de la personne décédée, est de 7,1 Md€, soit un taux moyen de taxation de 8,0 %. Le nombre de successions est calculé comme l’ensemble des successions dans lequel au moins un des héritiers appartient à la catégorie considérée. Ainsi, le total du nombre de successions diffère de la somme de chaque catégorie. Par exemple, dans certaines successions les conjoints et les enfants sont des héritiers.
+<!-- /tableau -->

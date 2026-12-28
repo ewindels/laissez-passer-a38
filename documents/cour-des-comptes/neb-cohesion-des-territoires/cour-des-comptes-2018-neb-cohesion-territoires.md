@@ -200,10 +200,8 @@ Enfin, les dépenses de la mission ont un calendrier de mise en œuvre qui diff�
 
 ## 1.1 La programmation initiale
 
-#### Tableau n° 1 : Exécution 2018 en AE sur la mission Cohésion des territoires
-
 <!-- tableau id=p014-t305 pages=14 -->
-Tableau n° 1 : Exécution 2018 en AE sur la mission Cohésion des territoires
+- **Titre** : Tableau n° 1 : Exécution 2018 en AE sur la mission Cohésion des territoires
 
 | En M€ | Programme 109 › AE | Programme 112 › AE | Programme 135 › AE | Programme 147 › AE | Programme 162 › AE | Programme 177 › AE | Total mission › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -229,19 +227,17 @@ Tableau n° 1 : Exécution 2018 en AE sur la mission Cohésion des territoires
 | Annulation de crédits gelés ( d ) |  |  |  |  |  |  |  |
 | › Crédits disponibles | 14 346,21 | 197,90 | 769,03 | 401,02 | 59,44 | 2 078,35 | 18 281,19 |
 | › Crédits consommés | 14 346,21 | 152,17 | 745,13 10 | 400,16 | 49,19 | 2 075,21 | 17 716,96 |
-<!-- /tableau -->
 
-Sources : Cour des comptes, retraitement avec les données DHUP-CHORUS
+- **Source** : Cour des comptes, retraitement avec les données DHUP-CHORUS
+<!-- /tableau -->
 
 [^9]: 9 Ce montant ne tient pas compte des AE qui ont été bloquées en gestion (382,8 M€) et qui seront annulées en loi de règlement 2018. 10 Les données CHORUS indiquent un niveau de consommation d’AE de 694,01 M€. Il s’agit d’un montant de consommation brute qui ne tient pas compte des retraits d’engagement effectués en 2018 (228,7 M€) dont 177,5 M€ ont été recyclés puisqu’intervenant sur un exercice non-antérieur (soit + 51,1 M€).
 
 <!-- p. 15 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 15 -->
 
-#### Tableau n° 2 : Exécution 2018 en CP sur la mission Cohésion des territoires
-
 <!-- tableau id=p015-t224 pages=15 -->
-Tableau n° 2 : Exécution 2018 en CP sur la mission Cohésion des territoires
+- **Titre** : Tableau n° 2 : Exécution 2018 en CP sur la mission Cohésion des territoires
 
 | En M€ | Programme 109 › CP | Programme 112 › CP | Programme 135 › CP | Programme 147 › CP | Programme 162 › CP | Programme 177 › CP | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -264,9 +260,9 @@ Tableau n° 2 : Exécution 2018 en CP sur la mission Cohésion des territoires
 | Annulation de crédits gelés Dégels en gestion ( c ) ( d ) | 427,69 |  |  |  |  | 96,99 | 524,68 |
 | Crédits disponibles | 14 346,22 | 260,38 | 848,33 | 401,39 | 68,75 | 2 109,94 | 18 035,01 |
 | Crédits consommés | 14 346,22 | 240,41 | 684,96 11 | 399,20 | 55,72 | 2 099,47 | 17 825,97 |
-<!-- /tableau -->
 
-Sources : Cour des comptes, retraitement avec les données DHUP-CHORUS
+- **Source** : Cour des comptes, retraitement avec les données DHUP-CHORUS
+<!-- /tableau -->
 
 [^11]: 11 Le montant des crédits consommés du P135 contient de facto un « double compte », puisqu’il comptabilise deux fois la participation de l’État au financement des aides à la pierre (38,8 M€), une fois au titre du versement de la participation de l’État au budget du FNAP, et une fois au titre du montant de fond de concours versé par le FNAP au programme 135 pour exécution.
 
@@ -301,10 +297,8 @@ FNAL vis-à-vis de l’ACOSS, font l’objet d’une demande d’ouverture de cr
 
 Le tableau ci-après donne les prévisions telles qu’elles ont été retenues pour l’établissement du PAP 2018 ainsi que les prévisions effectuées par la CNAF pour les prestations 201820.
 
-#### Tableau n° 3 : Les prévisions et les financements des aides personnelles au logement en 2018
-
 <!-- tableau id=p018-t312 pages=18 -->
-Tableau n° 3 : Les prévisions et les financements des aides personnelles au logement en 2018
+- **Titre** : Tableau n° 3 : Les prévisions et les financements des aides personnelles au logement en 2018
 
 |  | En M€ | PAP 2018 (PLF) | Prévisions CNAF 2018 (régime agricole inclus) octobre 2017 |
 | --- | --- | --- | --- |
@@ -317,9 +311,9 @@ Tableau n° 3 : Les prévisions et les financements des aides personnelles au lo
 | Recettes | Taxe sur les bureaux | -116 |  |
 |  | Surtaxe sur les plus-values-immobilières | -43 |  |
 | Besoins budgétaires |  | 13 538 |  |
-<!-- /tableau -->
 
-Sources :  DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 Le très fort écart entre les prévisions établies lors du PAP 2018 et celle de la CNAF, notamment au niveau des aides personnalisées au logement, est dû à la non prise en compte dans le document de la CNAF de plusieurs réformes produisant leurs effets en 2018 et dont les incidences financières sont majeures.
 
@@ -439,10 +433,8 @@ Les importantes annulations de crédits suite au décret d’avance susmentionn�
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-#### Tableau n° 4 : Programmation initiale des crédits 2018 des principaux dispositifs du programme 147
-
 <!-- tableau id=p026-t207 pages=26 -->
-Tableau n° 4 : Programmation initiale des crédits 2018 des principaux dispositifs du programme 147
+- **Titre** : Tableau n° 4 : Programmation initiale des crédits 2018 des principaux dispositifs du programme 147
 
 | En M€ | LFI 2017 › AE | LFI 2017 › CP | LFI 2018 › AE | LFI 2018 › CP |
 | --- | --- | --- | --- | --- |
@@ -452,9 +444,9 @@ Tableau n° 4 : Programmation initiale des crédits 2018 des principaux disposit
 | EPIDE | 28,8 | 28,8 | 28,8 | 28,8 |
 | Exonération ZFU | 19,7 | 19,7 | 21,5 | 21,5 |
 | NPNRU | 100 | 15 | 15 | 15 |
-<!-- /tableau -->
 
-Sources : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 Le CBCM a émis un avis favorable à la programmation assorti de trois réserves.
 
@@ -488,10 +480,8 @@ Si la montée en puissance des CP est cohérente avec la nature des projets conc
 
 Il est par ailleurs intéressant de noter qu’en dépit des importantes annulations intervenues en 2017, un volume non négligeable de CP a été reporté en 2018. Le décret d’avance de juillet 2017 aurait ainsi pu prévoir des annulations de crédits plus importantes que celles qui ont pu être réalisées au titre de ce programme.
 
-#### Tableau n° 5 : Programmation initiale des crédits 2018 des principaux dispositifs du programme 112
-
 <!-- tableau id=p028-t474 pages=28 -->
-Tableau n° 5 : Programmation initiale des crédits 2018 des principaux dispositifs du programme 112
+- **Titre** : Tableau n° 5 : Programmation initiale des crédits 2018 des principaux dispositifs du programme 112
 
 | En M€ | LFI 2017 › AE | LFI 2017 › CP | LFI 2018 › AE | LFI 2018 › CP |
 | --- | --- | --- | --- | --- |
@@ -541,10 +531,8 @@ Or, les AE du programme continuent d’augmenter alors même qu’à compter de 
 <!-- p. 31 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 31 -->
 
-#### Tableau n° 6 : Programmation initiale des crédits 2018 des actions du programme 162
-
 <!-- tableau id=p031-t258 pages=31 -->
-Tableau n° 6 : Programmation initiale des crédits 2018 des actions du programme 162
+- **Titre** : Tableau n° 6 : Programmation initiale des crédits 2018 des actions du programme 162
 
 | En M€ | LFI 2017 › AE | LFI 2017 › CP | LFI 2018 › AE | LFI 2018 › CP |
 | --- | --- | --- | --- | --- |
@@ -553,9 +541,9 @@ Tableau n° 6 : Programmation initiale des crédits 2018 des actions du programm
 | Action 6 : Marais Poitevin | 1,35 | 1,74 | 0,99 | 1,59 |
 | Action 8 : Plan Chlordécone | 2 | 2 | 1,99 | 1,99 |
 | Action 9 Plan Littoral 21 | 0 | 0 | 0,99 | 0,498 |
-<!-- /tableau -->
 
-Sources : DMAT
+- **Source** : DMAT
+<!-- /tableau -->
 
 La hausse des crédits du programme résulte principalement de la montée en puissance des crédits consacrés aux PEI Corse de près de10 M€. Ils représentent à eux seuls 80 % des AE et 70 % des CP ouverts en LFI.
 
@@ -607,10 +595,8 @@ Il convient également de noter que le programme 109 a bénéficié de l’arrê
 <!-- p. 35 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 35 -->
 
-#### Tableau n° 7 : Le financement des aides personnelles au logement 2017, 2018 et prévisions pour 2019
-
 <!-- tableau id=p035-t210 pages=35 -->
-Tableau n° 7 : Le financement des aides personnelles au logement 2017, 2018 et prévisions pour 2019
+- **Titre** : Tableau n° 7 : Le financement des aides personnelles au logement 2017, 2018 et prévisions pour 2019
 
 | En M€ | + | Exécution 2017 | Exécution provisoire 2018 au 28/12/18 | PAP 2019 |
 | --- | --- | --- | --- | --- |
@@ -636,9 +622,9 @@ Tableau n° 7 : Le financement des aides personnelles au logement 2017, 2018 et 
 | Dotation budgétaire LFR |  | 46 | 90 | - |
 | Crédits budgétaires versés |  | 15 502 | 14 333 | 13 097 |
 | Manque de recette du FNAL |  | 254 | 304 | 304 |
-<!-- /tableau -->
 
-Sources : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 [^55]: 55 Le B du III de l’article 126 de la loi n° 2017-1837 de finances pour 2018 prévoit le gel de la revalorisation du barème prévue le 1er octobre 2018, qui aurait été de 1,05 %. 56 L’article 210 de la loi n° 2018-1317 de finances pour 2019 prévoit le gel de la revalorisation du barème prévue le 1er octobre 2019, qui aurait été de 1 %. 57 En 2017, le FNAL a versé au FNPF la régularisation définitive au titre de sa contribution au financement de l’APL des exercices antérieurs à 2015, dite AL virtuelle. 58 Sous réserve de la levée de la réserve.
 
@@ -666,10 +652,8 @@ Un dégel des crédits mis en réserve (96,9 M€) a été réalisé le 10 septe
 
 Le dégel intégral des crédits encore mis en réserve (58,1 M€ en CP) a été réalisé le 12 novembre 2018 par tamponné n°14. Le dégel complet de ces crédits a permis la couverture des besoins de mise à l’abri pour la région Ile-de-France. Il n’y a donc eu aucune annulation des crédits mis en réserve sur le programme 177 en 2018 mais une gestion par fléchage des crédits et l’organisation d’une tension sur le programme.
 
-#### Tableau n° 8 : Opérations de surgel, dégel et levée du solde de la réserve de précaution sur le P177
-
 <!-- tableau id=p037-t371 pages=37 -->
-Tableau n° 8 : Opérations de surgel, dégel et levée du solde de la réserve de précaution sur le P177
+- **Titre** : Tableau n° 8 : Opérations de surgel, dégel et levée du solde de la réserve de précaution sur le P177
 
 |  |  |  |
 | --- | --- | --- |
@@ -677,9 +661,9 @@ Tableau n° 8 : Opérations de surgel, dégel et levée du solde de la réserve 
 | Surgel tamponné n°05 du 4 avril 2018 | -38 381 643 | -38 381 643 |
 | Dégel (RP et Surgel en totalité en AE et partiel en CP) Tamponné n°2018-12 du 10/9/18 | 96 992 459 | 38 796 984 |
 | Levée solde réserve de précaution CP (tamponné n°14-12 novembre) | 0 | 58 195 475 |
-<!-- /tableau -->
 
-Sources : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 Le programme 177 qui se compose essentiellement de crédits de titre 6 dit d’intervention à titre obligatoire65 (« dépenses de guichet ») a bénéficié, dans le cadre de l’arrêté du 26 mars 2018 de reports généraux importants à hauteur de 64,63 M€ en AE et de 96,22 M€ en CP pour des montants tels qu’ils avaient été demandés par le RPROG en 2017. L’essentiel de ces crédits est constitué du financement des insuffisances budgétaires constatées fin 2017 sur les dispositifs de l’hébergement d’urgence (64,3 M€ en AE et 70,3 M€ en CP) et des engagements pris en 2017 au titre du financement du marché public d’hébergement d’urgence avec accompagnement social (HUAS) à hauteur de 25 M€ en CP. Des reports ont également été autorisés afin de liquider des restes et des charges à payer : dépenses adossées à des marchés publics mis en œuvre localement ou au niveau central (0,3 M€ en AE et 0,9 M€ en CP).
 
@@ -985,10 +969,8 @@ L’intermédiation locative (93,5 M€, soit 17 M€ de plus qu’en 2017), est
 <!-- p. 55 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 55 -->
 
-#### Tableau n° 10 : Évolution des pensions de famille/maisons-relais et de l’intermédiation locative
-
 <!-- tableau id=p055-t210 pages=55 -->
-Tableau n° 10 : Évolution des pensions de famille/maisons-relais et de l’intermédiation locative
+- **Titre** : Tableau n° 10 : Évolution des pensions de famille/maisons-relais et de l’intermédiation locative
 
 | Année | Pensions de famille / Maisons-relais | Intermédiation locative |
 | --- | --- | --- |
@@ -1002,9 +984,9 @@ Tableau n° 10 : Évolution des pensions de famille/maisons-relais et de l’int
 | % d'évolution 2013/2018 | 34% | 93% |
 | › Evolution 2017/2018 | 487 | 1 603 |
 | % d'évolution 2017/2018 | 3% | 5% |
-<!-- /tableau -->
 
-Sources : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 L’aide à la gestion locative sociale (l’AGLS d’un montant de 26 M€ est stable par rapport à 2017) soutient les gestionnaires de résidences sociales, nouvelles ou issues de la transformation des foyers de jeunes travailleurs (FJT) ou des foyers de travailleurs migrants (FTM), dans la mise en place d’un projet social par la structure apportant des réponses adaptées.
 
@@ -1102,10 +1084,8 @@ Parmi les dépenses d’intervention, plus de 81 % relèvent de dépenses discr�
 
 Le niveau global d’exécution des crédits 2018 est élevé. Sur les 401 M€ en AE/CP disponibles au 31 décembre 2018, 400,2 M€ d’AE et 399,2 M€ de CP étaient consommés (soit un taux d’exécution de près de 99,5 %).
 
-#### Tableau n° 11 : Exécution des crédits 2018 des principaux dispositifs du programme 147
-
 <!-- tableau id=p061-t375 pages=61 -->
-Tableau n° 11 : Exécution des crédits 2018 des principaux dispositifs du programme 147
+- **Titre** : Tableau n° 11 : Exécution des crédits 2018 des principaux dispositifs du programme 147
 
 | En M€ | LFI 2018 › AE | LFI 2018 › CP | Exécution au 31/12/18 › AE | Exécution au 31/12/18 › CP |
 | --- | --- | --- | --- | --- |
@@ -1115,9 +1095,9 @@ Tableau n° 11 : Exécution des crédits 2018 des principaux dispositifs du prog
 | EPIDE | 28,8 | 28,8 | 27,2 | 27,2 |
 | Exonération ZFU | 21,5 | 21,5 | 30,9 | 30,9 |
 | NPNRU | 15 | 15 | 14,6 | 14,6 |
-<!-- /tableau -->
 
-Sources : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 S’agissant des dépenses d’intervention, qui sont de loin les plus importantes du programme, l’amélioration du taux d’exécution des crédits est notable. Après les annulations massives dont elles ont fait l’objet en 2017 (-27,5 M€), celles-ci ont toutes bénéficié de volumes de crédits supplémentaires en AE/CP.
 
@@ -1141,17 +1121,15 @@ Le schéma d’emploi 2018 assigné au programme de – 9 ETP annuels112 est plu
 <!-- p. 63 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 63 -->
 
-#### Tableau n° 12 : Cadrage des dépenses de personnel du programme 147
-
 <!-- tableau id=p063-t226 pages=63 -->
-Tableau n° 12 : Cadrage des dépenses de personnel du programme 147
+- **Titre** : Tableau n° 12 : Cadrage des dépenses de personnel du programme 147
 
 | en ETPT | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emploi prévu en LFI | 331 | 325 | 319 | 316 | 307 | 299 |
-<!-- /tableau -->
 
-Sources : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 Le plafond est respecté. Au 31 décembre 2018 le programme comptait 301,5 ETPT pour un plafond à 307 ETPT en 2018. La sous-consommation serait le reflet de difficultés de recrutements.
 
@@ -1164,10 +1142,8 @@ Fin 2017, le taux d’exécution des crédits atteignait 99,7 %114 en AE et 97 %
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-#### Tableau n° 13 : Exécution des crédits 2018 des principaux dispositifs du programme 112
-
 <!-- tableau id=p064-t211 pages=64 -->
-Tableau n° 13 : Exécution des crédits 2018 des principaux dispositifs du programme 112
+- **Titre** : Tableau n° 13 : Exécution des crédits 2018 des principaux dispositifs du programme 112
 
 | En M€ | LFI 2018 › AE | LFI 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP |
 | --- | --- | --- | --- | --- |
@@ -1177,9 +1153,9 @@ Tableau n° 13 : Exécution des crédits 2018 des principaux dispositifs du prog
 | Contrats de ruralité | 0 | 44,2 | 0 | 41,5 |
 | Pacte État métropole | 0 | 15,2 | 0 | 2,9 |
 | Services au public dont MSAP115 | 10,7 | 12,3 | 17,4 | 18,5 |
-<!-- /tableau -->
 
-Sources : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 La sous exécution se concentre sur les dépenses d’intervention que sont les pactes État-métropoles et dans une moindre mesure sur les contrats de ruralité. Sur les 15 M€ de CP prévus en LFI pour le pacte État-métropoles, seuls 2,9 M€ ont été consommés au cours de l’exercice, soit moins de 20 % des crédits programmés.  44 M€ étaient prévus en LFI pour les contrats de ruralité, 41,5 M€ ont finalement été exécutés. La sous exécution s’explique en grande partie par des difficultés d’appréciation du niveau de maturité des projets lors de la programmation. Leur calendrier de réalisation et donc celui des paiements est plus long que celui envisagé pour des contrats dont la mise en œuvre reste par définition complexe du fait de la multiplicité des partenaires.
 
@@ -1215,10 +1191,8 @@ Le programme 112 porte en outre des dépenses de titre 2 consacrées au personne
 
 Le taux d’exécution des crédits reste très contrasté en fonction des actions. Ainsi, l’action 4 relative au PEI Corse a vu non seulement l’ensemble des CP mis à disposition (fonds de concours inclus) consommés mais a en outre bénéficié de redéploiements de crédits à hauteur de 878 000 € en fin d’exercice. Dans le même temps, le plan littoral 21 n’a donné lieu qu’à 258 408 € de CP pour sa première année d’existence au sein du PITE.
 
-#### Tableau n° 14 : Exécution des crédits 2018 des actions du programme 162
-
 <!-- tableau id=p066-t486 pages=66 -->
-Tableau n° 14 : Exécution des crédits 2018 des actions du programme 162
+- **Titre** : Tableau n° 14 : Exécution des crédits 2018 des actions du programme 162
 
 | En M€ | LFI 2018 › AE | LFI 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP |
 | --- | --- | --- | --- | --- |
@@ -1227,9 +1201,9 @@ Tableau n° 14 : Exécution des crédits 2018 des actions du programme 162
 | Action 6 : Marais Poitevin | 0,99 | 1,59 | 1,10 | 1,72 |
 | Action 8 : Plan Chlordécone | 1,99 | 1,99 | 2,13 | 2,10 |
 | Action 9 Plan Littoral 21 | 0,99 | 0,498 | 0,97 | 0,224 |
-<!-- /tableau -->
 
-Sources : DMAT
+- **Source** : DMAT
+<!-- /tableau -->
 
 [^119]: 119 Décret n° 2018-992 du 13 novembre 2018 de transfert de crédits. 120 L’exécution intègre les crédits issus du transfert de gestion du programme 149 à hauteur de 5 M€. 121 L’exécution des crédits relatifs à l’action intègre les crédits de fonds de concours dont bénéficie le PEI Corse.
 
@@ -1315,10 +1289,8 @@ S’agissant des AE, la sous-consommation qui s’explique principalement par ce
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-#### Tableau n° 15 : Évolution de la consommation des AE sur les fonds de concours des aides à la pierre en M€
-
 <!-- tableau id=p072-t211 pages=72 -->
-Tableau n° 15 : Évolution de la consommation des AE sur les fonds de concours des aides à la pierre en M€
+- **Titre** : Tableau n° 15 : Évolution de la consommation des AE sur les fonds de concours des aides à la pierre en M€
 
 |  | AE FDC ouvertes | 2016 | 2016 › AE consommées | 2016 › Demande de report en AE (année N+1) | AE FDC (ouverture demandée en début N) | 2017 | 2017 › AE FDC ouvertes (post décret annulation) | 2017 › AE fongibilisées entre FDC | 2017 › AE consommées | 2017 › Demande de report en AE (année N+1) | AE FDC (ouverture demandée en début N) | 2018* | 2018* › AE ouvertes (post BR) | 2018* › AE consommées | 2018* › Demande de report en AE (année N+1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1326,9 +1298,9 @@ Tableau n° 15 : Évolution de la consommation des AE sur les fonds de concours 
 | PLAI adaptés |  | 14,5 | 3,64 | 10,86 |  | 12 | 12 | 0 | 6,4 | 16,4 |  | 12 | 12 | 8,995 | 19,4 |
 | Actions annexes |  |  |  |  |  | 4,7 | 4,7 | 0,18 | 4,7 | 0,18 |  | 4,6 | 4,59 | 3 | 1,79 |
 | TOTAL |  | 247,3 | 234,42 | 12,96 |  | 462,18 | 366,12 | 0 | 358,8 | 20,2 |  | 486,6 | 440,3 | 429,2 | 31,3 |
-<!-- /tableau -->
 
-Sources : Cour des comptes, à partir des données transmises par la DHUP (hors AE bloquées sur fonds de concours 478 « restes à payer »). * Chiffres arrêtés pour le conseil d’administration du 21 décembre 2018.
+- **Source** : Cour des comptes, à partir des données transmises par la DHUP (hors AE bloquées sur fonds de concours 478 « restes à payer »). * Chiffres arrêtés pour le conseil d’administration du 21 décembre 2018.
+<!-- /tableau -->
 
 En CP, chaque année, plus de 100 à 150 M€ sont reportés d’une année sur l’autre, principalement en raison de la très faible consommation de CP sur les PLAI adaptés126 et du caractère tardif déjà évoqué du calendrier de rattachement des fonds de concours en CP en provenance du FNAP, qui ne permettent pas une délégation/consommation des crédits avant la fin de l’exercice budgétaire annuel. Ainsi, l’exécution 2018 sur le programme 135 porte, pour une partie significative, sur la consommation des fonds de concours attribués en 2017 et reportés en début de gestion 2018. Ces derniers financent les restes-à-payer sur engagements antérieurs. Ils permettent d’assurer en début d’exercice le financement des opérations d’aides à la pierre, inscrivant le programme 135 dans une dynamique pluriannuelle.
 
@@ -1339,10 +1311,8 @@ Néanmoins, l’exercice de programmation des crédits d’aide à la pierre res
 
 régions par le FNAP ne peut être supérieur au montant total des versements effectués par le fonds au profit de l’État au cours de l’exercice. En application de cette règle de bonne gestion visant à stabiliser le montant des restes à payer du programme 135, toute diminution des versements en matière de crédits de paiement se traduit par une diminution équivalente du montant des nouvelles opérations qui peuvent être engagées sur le programme 135 pour l’année considérée.
 
-#### Tableau n° 16 : Évolution des CP consommés sur les fonds de concours des aides à la pierre en M€
-
 <!-- tableau id=p073-t319 pages=73 -->
-Tableau n° 16 : Évolution des CP consommés sur les fonds de concours des aides à la pierre en M€
+- **Titre** : Tableau n° 16 : Évolution des CP consommés sur les fonds de concours des aides à la pierre en M€
 
 |  | CP FDC rattachés | 2016 | 2016 › CP FDC consommés | 2016 › Demande de report en CP FDC (année N+1) | CP FDC rattachés | 2017 | 2017 › CP Crédits budgétaires | 2017 › CP fongibilisés entre FDC | 2017 › CP FDC consommés | 2017 › Demande de report en CP FDC (année N+1) | CP FDC rattachés | 2018 | 2018 › CP FDC consommés | 2018 › Demande de report en CP FDC (année N+1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1351,9 +1321,9 @@ Tableau n° 16 : Évolution des CP consommés sur les fonds de concours des aide
 | PLAI adaptés |  | 14,5 | 0 | 14,5 |  | 12 | 0 | 0 | 0,79 | 25,7 |  | 12 | 1,1 | 36,6 |
 | Actions annexes |  |  |  |  |  | 4,7 | 0 | 0,196 | 4,64 | 0,25 |  | 4,6 | 1,95 | 2,89 |
 | TOTAL |  |  | 261,29 | 123,71 |  | 366,11 | 6,76 | 0 | 390,28 | 106,3 |  | 440,2 | 392,2 | 154,33 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données transmises par la DHUP
+- **Source** : Cour des comptes, à partir des données transmises par la DHUP
+<!-- /tableau -->
 
 Le montant de CP reportés doit être analysé au regard du montant des créances non honorées de l’État estimé à 142,6 M€ selon une enquête de la DHUP. Ce montant se décompose en 77,3 M€ dus aux délégataires et 65,3 M€ dus aux bailleurs sociaux pour les territoires hors délégation de compétence. Ces données doivent être prises avec précaution car déclaratives mais elles révèlent néanmoins l’existence de délais de paiement des créances envers les bailleurs sociaux. Ces délais peuvent s’expliquer en partie par un stock de créances constituées avant la création du FNAP, du fait du manque de CP pour les aides à la pierre. Ils sont également engendrés par un manque de disponibilité des services instructeurs pour clôturer les opérations, notamment en fin de gestion où la priorité est donnée à l’instruction des nouvelles opérations.
 
@@ -1407,19 +1377,17 @@ L’évolution des financements accordés à l’EPIDe, assurés conjointement a
 
 La vigilance sur la progression de ces crédits s’impose d’autant plus qu’il est prévu de créer de nouveaux établissements. Le pilotage budgétaire du dispositif pourrait d’ailleurs être simplifié par le regroupement de l’ensemble des financements au sein du programme 102 qui porte aujourd’hui la majorité des crédits accordés à l’EPIDe. Le transfert de la subvention versée par le programme 147 vers le programme 102 se ferait sans remettre en cause l’objectif d’avoir 50 % du public issu de QPV.
 
-#### Tableau n° 17 : Évolution de la subvention à l’EPIDe en LFI
-
 <!-- tableau id=p077-t502 pages=77 -->
-Tableau n° 17 : Évolution de la subvention à l’EPIDe en LFI
+- **Titre** : Tableau n° 17 : Évolution de la subvention à l’EPIDe en LFI
 
 | En M€ | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emploi | 41 | 48,49 | 48,51 | 46,94 | 47,07 | 45,94 | 47,64 | 45 | 57,16 | 55,38 | NC |
 | Ville | 26 | 25,21 | 25,03 | 23,69 | 23,77 | 21,6 | 21,27 | 23,69 | 25 | 28,85 | 28,85 |
 | % de la part Ville | 39% | 34% | 34% | 34% | 34% | 32% | 31% | 34% | 30% | 35% | NC |
-<!-- /tableau -->
 
-Sources : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 Le point d’attention majeur du programme porte sur la dette accumulée dans le cadre du dispositif d’exonération de cotisation sociale en ZFU, dont le montant a cru de près de 700 % depuis 2015. La dette du programme envers les caisses de sécurité sociale est ainsi passée de 5,6 M€ à 37,7 M€ en 2018. La résorption de la dette supposera un surcroît de la mobilisation de CP sur les prochains exercices pour permettre son apurement. Compte-tenu de la sensibilité du sujet celui fait l’objet d’une analyse spécifique au point 2.4.
 
@@ -1464,19 +1432,17 @@ Or, sur la période considérée, le nombre de MSAP labellisées a dépassé l�
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-#### Tableau n° 18 : Répartition des financements des MSAP entre l’État et le fonds inter-opérateur
-
 <!-- tableau id=p080-t211 pages=80 -->
-Tableau n° 18 : Répartition des financements des MSAP entre l’État et le fonds inter-opérateur
+- **Titre** : Tableau n° 18 : Répartition des financements des MSAP entre l’État et le fonds inter-opérateur
 
 | En M€ | 2016 (136) | 2017 | 2018 |
 | --- | --- | --- | --- |
 | Financement État par le FNADT | 5,56 | 8,1 | 9,4 |
 | Financement FIO | 2 | 8,6 | 7,7 |
 | Total financé par année | 7,6 | 16,7 | 17,1 |
-<!-- /tableau -->
 
-Sources : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 En fonction des choix qui seront faits sur l’évolution des MSAP tant dans leur nombre que leur configuration (la possibilité d’héberger des services de proximité du ministère des finances est par exemple évoquée), le dimensionnement financier global, comme la clé de répartition entre financeurs, pourraient être amenés à changer.
 
@@ -1630,10 +1596,8 @@ Or, comme lors des exercices antérieurs, ces estimations ont été réévaluée
 
 L’important décalage entre prévisions et exécution constitue non seulement une difficulté en termes de pilotage budgétaire mais accroît en outre chaque année la dette du programme. Celle-ci est passée de 5,6 M€ en 2015 à 37,7 M€ fin 2018 sur ce seul dispositif.
 
-#### Tableau n° 19 : Prévisions et réalisation des exonérations de charges sociales accordées dans le cadre des ZFU
-
 <!-- tableau id=p091-t464 pages=91 -->
-Tableau n° 19 :  Prévisions et réalisation des exonérations de charges sociales accordées dans le cadre des ZFU
+- **Titre** : Tableau n° 19 :  Prévisions et réalisation des exonérations de charges sociales accordées dans le cadre des ZFU
 
 | M€ | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -1642,9 +1606,9 @@ Tableau n° 19 :  Prévisions et réalisation des exonérations de charges socia
 | Paiement effectif | 69,10 | 42, 06 | 26,66 | 30,88 |
 | Besoin de financement | 5,60 | 16, 24 | 14,82 | 1,04 |
 | Cumul | 5,60 | 21,84 | 36,66 | 37,70 |
-<!-- /tableau -->
 
-Sources : CGET149
+- **Source** : CGET149
+<!-- /tableau -->
 
 [^147]: 147 Ce dispositif, supprimé par la LFR 2014, continue de s’appliquer pour les entreprises qui en bénéficiaient au 31 décembre 2014. 148 Dont 2,2 M€ pris sur les crédits des dispositifs spécifiques de la politique de la ville et 2,5 M€ sur la ligne Stratégie-évaluation. 149 Données du 29 janvier 2019, compte tenu des revalorisations trimestrielles des montants à compenser.
 
@@ -1680,17 +1644,15 @@ Le premier point d’attention du programme 112 concerne le niveau des restes à
 
 Après l’année 2017 où les RAP avaient connu une forte augmentation, l’année 2018 est marquée par une baisse non négligeable du stock de restes à payer. La construction de la LFI 2018, qui prévoyait un niveau de CP supérieur de 60 M€, conduit mécaniquement à une baisse significative des RAP. Aux effets de la LFI s’ajoutent ceux des importantes sous-consommations de l’exercice.
 
-#### Tableau n° 20 : Évolution des restes à payer du programme 112
-
 <!-- tableau id=p093-t520 pages=93 -->
-Tableau n° 20 : Évolution des restes à payer du programme 112
+- **Titre** : Tableau n° 20 : Évolution des restes à payer du programme 112
 
 | En M€ | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
 | Programme 112 | 461,54 | 408,02 | 516,47 | 428,23 |
-<!-- /tableau -->
 
-Sources : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 Deux dispositifs représentent à eux seuls 65 % des RAP. Il s’agit en premier lieu des CPER qui à eux seuls recouvrent 185 M€ de RAP en 2018 et sont en outre en progression de près de 20 M€ depuis 2017. Les contrats de ruralité arrivent en second avec un poids qui reste significatif en 2018 (95 M€ de RAP) mais en baisse non négligeable par rapport à 2017 (- 42 M€).
 
@@ -1720,10 +1682,8 @@ Il s’avère en effet nécessaire de mieux appréhender le niveau de maturité 
 
 Les principaux points d’attention du PITE se cristallisent, comme précédemment évoqué, sur la question des restes à payer et des reports qui se concentrent, l’un et l’autre, sur le PEI Corse.
 
-#### Tableau n° 22 : Répartition des restes à payer du programme 162 en 2018
-
 <!-- tableau id=p095-t443 pages=95 -->
-Tableau n° 22 : Répartition des restes à payer du programme 162 en 2018
+- **Titre** : Tableau n° 22 : Répartition des restes à payer du programme 162 en 2018
 
 | En € | Titre 3 | Titre 6 | Total |
 | --- | --- | --- | --- |
@@ -1735,9 +1695,9 @@ Tableau n° 22 : Répartition des restes à payer du programme 162 en 2018
 | Action 8 | 833 388 | 187 619 | 1 021 007 |
 | Action 9 |  | 742 416 | 742 416 |
 | Total | 1 125 975 | 200 031 127 | 201 157 102 |
-<!-- /tableau -->
 
-Sources : DMAT
+- **Source** : DMAT
+<!-- /tableau -->
 
 Le volume important des restes à payer s’explique en grande partie par la nature du PEI Corse, constitué d’opérations d’investissements qui s’étalent dans le temps et dont le calendrier n’est pas toujours maîtrisé.
 
@@ -1815,10 +1775,8 @@ Les dépenses fiscales liées à l’aménagement du territoire représentent 47
 
 Les dépenses fiscales en faveur de la Corse (mesures n°730306, 210305 et 520112) connaissent pour les deux premières énumérées, une augmentation sensible de 5 M€ et 6 M€ entre 2017 et 2018 pour s’établir à 175 M€ et 26 M€. La pertinence de ces dépenses fiscales ne fait toujours pas l’objet d’évaluation malgré les recommandations réitérées de la Cour La dernière évaluation remonte à un rapport du Comité d’évaluation des dépenses fiscales de juin 2011 qui avait mis en doute leur utilité.
 
-#### Tableau n° 23 : Principales dépenses fiscales du programme 112 en M€
-
 <!-- tableau id=p101-t401 pages=101 -->
-Tableau n° 23 :  Principales dépenses fiscales du programme 112 en M€
+- **Titre** : Tableau n° 23 :  Principales dépenses fiscales du programme 112 en M€
 
 | Numéro | Mesure | Chiffrage 2017 | Chiffrage 2018 | Chiffrage 2019 |
 | --- | --- | --- | --- | --- |
@@ -1827,9 +1785,9 @@ Tableau n° 23 :  Principales dépenses fiscales du programme 112 en M€
 | 230602 | Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent entre le 1er janvier 2007 et le 31 décembre 2020 dans les zones d'aide à finalité régionale ou qui se sont créées entre le 1er janvier 1995 et le 31 décembre 2010 dans les zones de revitalisation rurale et de redynamisation urbaine | 73 | 72 | 71 |
 | 520112 | Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse | 20 | 26 | 24 |
 | 210305 | Crédit d'impôt pour investissement en Corse | 52 | 52 | nc |
-<!-- /tableau -->
 
-Sources : PAP 2019
+- **Source** : PAP 2019
+<!-- /tableau -->
 
 [^158]: 158 Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016).
 
@@ -2072,10 +2030,8 @@ Le plafond d’emplois de l’ANAH selon la loi de finances initiale pour 2018 �
 
 Concernant ses recettes présentées dans le tableau ci-dessous, l’ANAH ne dispose que d’une seule taxe affectée, en l’espèce une fraction sur la taxe sur les logements vacants.
 
-#### Tableau n° 25 : Recettes de l’ANAH en 2018 (en M€)
-
 <!-- tableau id=p118-t243 pages=118 -->
-Tableau n° 25 : Recettes de l’ANAH en 2018 (en M€)
+- **Titre** : Tableau n° 25 : Recettes de l’ANAH en 2018 (en M€)
 
 |  | Budget initial 2018 | Prévision d’exécution › 2018 | Budget initial › 2019 |
 | --- | --- | --- | --- |
@@ -2088,7 +2044,7 @@ Tableau n° 25 : Recettes de l’ANAH en 2018 (en M€)
 | Contribution du programme 135 | 110 | 110 | 110 |
 | Total | 579,62 | 773,02 | 654,95 |
 
-* Participation de trois énergéticiens au financement du programme Habiter Mieux, sur la base de 1 100 €/logement rénové. Sources : DHUP, prévisions d’exécution issues du budget rectificatif pour 2018 voté au conseil d’administration du 28 novembre 2018.
+- **Note** : * Participation de trois énergéticiens au financement du programme Habiter Mieux, sur la base de 1 100 €/logement rénové. Sources : DHUP, prévisions d’exécution issues du budget rectificatif pour 2018 voté au conseil d’administration du 28 novembre 2018.
 <!-- /tableau -->
 
 Plusieurs ressources de l’ANAH ont évolué en 2018 :
@@ -2305,9 +2261,9 @@ Sources : Cour des comptes. La mission « Politique des territoires » hors poli
 |  |  |
 | --- | --- |
 | 50 0 | Mission "Cohésion des territoires" (2018-2019) 18,02 17,66 17,825 16,39 2018 2019 dépenses budgétaires dépenses fiscales |
-<!-- /tableau -->
 
-Source : Cour des comptes. La mission « Cohésion des territoires » comprend les programmes 109, 112, 135, 147, 162, 177.
+- **Source** : Cour des comptes. La mission « Cohésion des territoires » comprend les programmes 109, 112, 135, 147, 162, 177.
+<!-- /tableau -->
 
 Les dépenses fiscales s’entendent au principal et au subsidiaire.
 
@@ -2333,10 +2289,8 @@ Comme relevé dans la NEB pour l’année 2017, l’indicateur ne permet pas de 
 <!-- p. 129 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 129 -->
 
-#### Tableau n°27 : Indicateur pour 2018 du programme 109 par composition familiale
-
 <!-- tableau id=p129-t205 pages=129 -->
-Tableau n°27 : Indicateur pour 2018 du programme 109 par composition familiale
+- **Titre** : Tableau n°27 : Indicateur pour 2018 du programme 109 par composition familiale
 
 |  | réalisatio n 2016 (en %) | réalisatio n 2017 (en %) | prévisio n PAP 2018 (en %) | prévision actualisée 2018 (en %) | Prévisio n 2019 (en %) | Cible 2020 (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2353,9 +2307,9 @@ Tableau n°27 : Indicateur pour 2018 du programme 109 par composition familiale
 | Total locatif privé | 25,3 | nd | 25,1 | 25,9 | 25,9 | 25,9 |
 | Accession à la propriété | 24,8 | nd | 24,6 | 25,1 | 25,1 | 25,1 |
 | TOTAL | 18,8 | nd | 18,5 | 18,9 | 18,9 | 18,9 |
-<!-- /tableau -->
 
-Sources : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 #### L’indicateur relatif au « taux de satisfaction des usagers ayant consulté une ADIL » a été supprimé lors du PLF 2015, car les crédits en jeu étaient très faibles et son évolution ne devenait plus perceptible.
 
@@ -2518,10 +2472,8 @@ https://www.ccomptes.fr/system/files/2019-03/20190306-caisse-garantie-logement-l
 
 140 COUR DES COMPTES
 
-### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017 pour les missions « Égalité des territoires et logement » et « Politique des territoires »
-
 <!-- tableau id=p140-t233 pages=140 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017 pour les missions « Égalité des territoires et logement » et « Politique des territoires »
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017 pour les missions « Égalité des territoires et logement » et « Politique des territoires »
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -2532,7 +2484,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 <!-- p. 141 -->
 
 <!-- tableau id=p141-t176 pages=141 -->
-MISSION COHÉSION DES TERRITOIRES 141
+- **Titre** : MISSION COHÉSION DES TERRITOIRES 141
 
 |  |  | d'EJ sans mouvement est passé de 1408 à 890). Cet exercice a été reconduit au printemps 2018 pour intégrer les « nouveaux » engagements juridiques sans mouvements depuis plus de 4 ans : au total, ce sont, pour le LLS, 1615 EJ concernés pour un montant de 126 591 363 euros. Une nouvelle extraction sera réalisée en 2019 sur l'ensemble du programme ; un contrôle de la cohérence entre les remontées des services et les mouvements effectués sous CHORUS (vérification de la réalité des paiements) sera réalisé. |  |
 | --- | --- | --- | --- |
@@ -2543,7 +2495,7 @@ MISSION COHÉSION DES TERRITOIRES 141
 <!-- p. 142 -->
 
 <!-- tableau id=p142-t176 pages=142 -->
-142 COUR DES COMPTES
+- **Titre** : 142 COUR DES COMPTES
 
 |  |  | fiabilisation des profils des personnes grâce à une campagne de sensibilisation auprès des SIAO- et surtout en 2020 via l'interconnexion automatique des systèmes d'information SIAO et OFII. |  |
 | --- | --- | --- | --- |
@@ -2553,7 +2505,7 @@ MISSION COHÉSION DES TERRITOIRES 141
 <!-- p. 143 -->
 
 <!-- tableau id=p143-t176 pages=143 -->
-MISSION COHÉSION DES TERRITOIRES 143
+- **Titre** : MISSION COHÉSION DES TERRITOIRES 143
 
 |  |  | mise en œuvre. Sur ce sujet, des progrès ont été réalisés ces dernières années, qui doivent encore être renforcés. |  |
 | --- | --- | --- | --- |
@@ -2565,7 +2517,7 @@ MISSION COHÉSION DES TERRITOIRES 143
 <!-- p. 144 -->
 
 <!-- tableau id=p144-t176 pages=144 -->
-144 COUR DES COMPTES
+- **Titre** : 144 COUR DES COMPTES
 
 |  |  | réalisé en termes de rénovation urbaine ou d’accès à l’emploi et à la formation par exemple). |  |
 | --- | --- | --- | --- |
@@ -2576,7 +2528,7 @@ MISSION COHÉSION DES TERRITOIRES 143
 <!-- p. 145 -->
 
 <!-- tableau id=p145-t176 pages=145 -->
-MISSION COHÉSION DES TERRITOIRES 145
+- **Titre** : MISSION COHÉSION DES TERRITOIRES 145
 
 |  |
 | --- |
@@ -2588,10 +2540,8 @@ MISSION COHÉSION DES TERRITOIRES 145
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
 
-### Annexe n° 3 : Évolution des coûts moyens des capacités d’hébergement d’urgence entre 2017 et 2018 en €
-
 <!-- tableau id=p146-t233 pages=146 -->
-Annexe n° 3 :  Évolution des coûts moyens des capacités d’hébergement d’urgence entre 2017 et 2018 en €
+- **Titre** : Annexe n° 3 :  Évolution des coûts moyens des capacités d’hébergement d’urgence entre 2017 et 2018 en €
 
 | Évolution des capacités d'hébergement | 2017 | 2018 | Évolution % › 2017/2018 |
 | --- | --- | --- | --- |
@@ -2614,17 +2564,15 @@ Annexe n° 3 :  Évolution des coûts moyens des capacités d’hébergement d�
 | Hébergement d'urgence (hors CHRS) | 9 615 | 10 225 | 6,3 |
 | Hébergement d'urgence en CHRS | 14 809 | 14 321 | -3,2 |
 | Total de l'hébergement d'urgence pérenne | 10 494 | 10 531 | 0,4 |
-<!-- /tableau -->
 
-Sources: Cour des comptes d'après les données DGCS
+- **Source** : Cour des comptes d'après les données DGCS
+<!-- /tableau -->
 
 <!-- p. 147 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 147 -->
 
-### Annexe n° 4 : Liste des dépenses fiscales majeures rattachées à la mission Cohésion des territoires en 2018 (coût supérieur à 100M€)
-
 <!-- tableau id=p147-t223 pages=147 -->
-Annexe n° 4 :  Liste des dépenses fiscales majeures rattachées à la mission Cohésion des territoires en 2018 (coût supérieur à 100M€)
+- **Titre** : Annexe n° 4 :  Liste des dépenses fiscales majeures rattachées à la mission Cohésion des territoires en 2018 (coût supérieur à 100M€)
 
 | « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable | Programme budgetaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale (en M€) (Source PAP 2019) | Bénéficiaires 2017 : 5 562 559 ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1948 - Dernière | Taxe | Principale/ subsidiaire | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

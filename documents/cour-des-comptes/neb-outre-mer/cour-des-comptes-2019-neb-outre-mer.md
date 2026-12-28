@@ -278,7 +278,7 @@ La gestion 2019 de la mission Outre-mer se caractérise, comme en 2018, par une 
 <!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t197 pages=20 -->
-Évolution des crédits en gestion 2019
+- **Titre** : Évolution des crédits en gestion 2019
 
 | En M€ | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -304,9 +304,9 @@ La gestion 2019 de la mission Outre-mer se caractérise, comme en 2018, par une 
 | Crédits disponibles | 879,28 | 722,61 | 1 726,35 | 1 732,28 | 2 605,63 | 2 454,89 |
 | Crédits consommés | 781,96 | 707,08 | 1 703,56 | 1 699,62 | 2 485,52 | 2 406,70 |
 | Crédits consommés DGOM | 866,87 | 707,15 | 1 706,41 | 1 699,62 | 2 573,27 | 2 406,76 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus et DGOM
+- **Source** : Cour des comptes, d’après données Chorus et DGOM
+<!-- /tableau -->
 
 Fin novembre 2019, la DGOM anticipait encore une sous-exécution de l’ordre de 250 M€3, conforme à la prévision de la direction du budget datant de mi-septembre. Pourtant, le mois de décembre a connu un niveau de consommation atypique sur le programme 123 avec 183 M€ de CP décaissés (dont 63 M€ pour le seul 20 décembre4) contre un montant maximal observé lors des cinq dernières années de 106 M€ (retraitement fait des évènements exceptionnels). Si certaines dépenses nouvelles ont été actées tardivement, comme la signature d’une convention avec l’AFD pour un montant de 17,5 M€, cette accélération inattendue de la dépense par la direction du budget et la DGOM interroge. Ainsi, la consommation de CP moyenne observée de février à septembre s'est établie à 44 M€ par mois. Sur le dernier trimestre, la consommation moyenne s'est établie à 118 M€ avec un pic de 183 M€ en décembre.
 
@@ -320,7 +320,7 @@ Fin novembre 2019, la DGOM anticipait encore une sous-exécution de l’ordre de
 Ces incertitudes sur le programme 123 sont d’autant moins justifiées que, contrairement à 2018, la gestion 2019 n’a pas connu d’évènements majeurs (climatiques, sociaux, contentieux) qui auraient pu en perturber l’exécution. En ce qui concerne le P138, la mise en œuvre de la réforme des exonérations de cotisations patronales a conduit à des prévisions incertaines et fluctuantes tout au long de l'année 2019 qui ne seront fiabilisées que courant 2020. En tout état de cause, la consommation finale a été inférieure aux crédits ouverts en LFI, ce qui a permis l’annulation de 98 M€ de CP HT2 en LFR.
 
 <!-- tableau id=p021-t442 pages=21 -->
-Évolution du solde d’exécution 2018/2019
+- **Titre** : Évolution du solde d’exécution 2018/2019
 
 | En M€ | + | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -330,9 +330,9 @@ Ces incertitudes sur le programme 123 sont d’autant moins justifiées que, con
 | 2018 | Crédits disponibles | 905,14 | 828,07 | 1 471,23 | 1 464,70 | 2 376,37 | 2 292,78 |
 |  | Crédits consommés | 784,15 | 683,53 | 1 433,33 | 1 429,99 | 2 217,48 | 2 113,52 |
 |  | Solde exécution | -120,99 | -144,55 | -37,90 | -34,71 | -158,89 | -179,26 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus. Les « crédits disponibles » du programme 123 ne comprennent pas les 60 M€ de surgel de fin de gestion.
+- **Source** : Cour des comptes, d’après données Chorus. Les « crédits disponibles » du programme 123 ne comprennent pas les 60 M€ de surgel de fin de gestion.
+<!-- /tableau -->
 
 La gestion 2019 a conduit à une sous-exécution importante des crédits de la mission Outre-mer. Celle-ci s’explique par des motifs différents selon qu’il s’agit du programme 123 – Conditions de vie outre-mer ou du programme 138 – Emploi outre-mer.
 
@@ -355,7 +355,7 @@ Enfin, le ministère de l’action et des comptes publics et le ministère des o
 ###### 1.2.2.1 La réserve de précaution et les annulations de crédits en LFR
 
 <!-- tableau id=p023-t264 pages=23 -->
-Évolution de la réserve en gestion 2019
+- **Titre** : Évolution de la réserve en gestion 2019
 
 | M€ | + | AE | CP |
 | --- | --- | --- | --- |
@@ -366,9 +366,9 @@ Enfin, le ministère de l’action et des comptes publics et le ministère des o
 | › | Dégels en gestion | 00,00 | 90,00 |
 | › | Annulation | 151,15 | 176,07 |
 | Réserve fin de gestion |  | 00,00 | 60,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGOM
+- **Source** : Cour des comptes d’après les données de la DGOM
+<!-- /tableau -->
 
 Dès le 2 janvier 2019, une réserve initiale sur le hors titre 2 a été constituée à hauteur de 3 % des AE et des CP ouverts en LFI 2019 sur le programme 138 et de 5 % des AE et des CP ouverts en LFI 2019 sur le programme 123 correspondant au document de répartition initiale des crédits et des emplois (Drice). La réserve initiale s’élevait à 0,5 % des crédits sur le titre 2.
 
@@ -406,7 +406,7 @@ Les reports effectués au titre des crédits généraux prenaient en compte les 
 Détail des reports de 2018 sur 2019 du
 
 <!-- tableau id=p026-t209 pages=26 -->
-programme 123
+- **Titre** : programme 123
 
 | En M€ | Programme 123 › AE | Programme 123 › CP |
 | --- | --- | --- |
@@ -423,12 +423,12 @@ programme 123
 | › Reste à payer Polynésie française |  | 00,20 |
 | › AFD |  | 02,51 |
 | TOTAL | 60,14 | 74,09 |
+
+- **Source** : Cour des comptes d’après les données de la DGOM
 <!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGOM
-
 <!-- tableau id=p026-t430 pages=26 -->
-Détail des reports de 2018 sur 2019 du programme 138
+- **Titre** : Détail des reports de 2018 sur 2019 du programme 138
 
 | En M€ | Programme 138 › AE | Programme 138 › CP |
 | --- | --- | --- |
@@ -442,9 +442,9 @@ Détail des reports de 2018 sur 2019 du programme 138
 | › Action 3 Pilotage UO Cabinet, dépenses carte achat et marché voyage car dysfonctionnement AMEX pour ne pas obérer dotation cabinet OM | 00,15 | 00,15 |
 | › Report AE non engagées SMA | 09,90 |  |
 | TOTAL | 24,13 | 29,40 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DGOM
+- **Source** : Cour des comptes d’après les données DGOM
+<!-- /tableau -->
 
 Pour le programme 138, les reports s’élevaient à 24,13 M€ en AE et 29,40 M€ en CP alors qu’ils n’étaient que de 19,5 M€ en AE et 12,4 M€ en CP en 2018.
 
@@ -454,7 +454,7 @@ Les reports étaient principalement le fait du report du fonds de concours du FS
 <!-- entete-page: MISSION OUTRE-MER 27 -->
 
 <!-- tableau id=p027-t197 pages=27 -->
-Détail des transferts du programme 123
+- **Titre** : Détail des transferts du programme 123
 
 | En M€ › Décret n°2019-277 | Programme 123 › AE | Programme 123 › CP | Mouvements › Entrant | Mouvements › Sortant | Objet du transfert › Mission des observateurs de l'ONU dans le |
 | --- | --- | --- | --- | --- | --- |
@@ -469,9 +469,9 @@ Détail des transferts du programme 123
 |  |  |  |  |  | Abondement du fonds d'échange à but éducatif, |
 | › Décret n°2019-1288 du 4 décembre 2019 | 00,30 | 00,30 | P 219 |  | culturel ou sportif (Febecs) concernant la prise en charge de titres de transport pour les jeunes ultra-marins |
 | TOTAL | -10,37 | -9,57 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 Concernant les transferts de crédits – un seul mouvement entrant et cinq mouvements sortants, ils ont été portés par le programme 123 et ont représenté un montant net total de - 10,4 M€ en AE et - 9,6 M€ en CP. Les différents transferts montrent la forte interministérialité des sujets touchant les outre-mer.
 
@@ -543,7 +543,7 @@ Pour le service militaire adapté, 5 437 équivalents temps plein travaillé (ET
 Évolution du plafond d’emploi et des effectifs depuis
 
 <!-- tableau id=p032-t367 pages=32 -->
-2015
+- **Titre** : 2015
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution 2019/2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -554,9 +554,9 @@ Pour le service militaire adapté, 5 437 équivalents temps plein travaillé (ET
 | dont volontaires | 4204 | 4206 | 4387 | 4353 | 4301 | -52 |
 | dont personnel d'encadrement (civils et militaires) | 1092 | 1095 | 1090 | 1121 | 1136 | 15 |
 | Ecart entre plafond et exécuté | -13 | -8 | -28 | -51 | -111 | -60 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d'après DGOM et RAP 2018
+- **Source** : Cour des comptes, d'après DGOM et RAP 2018
+<!-- /tableau -->
 
 En 2019, le résultat obtenu est inférieur à la cible fixée (- 213 bénéficiaires, - 99 ETPT de volontaires). Cette sous exécution croissante depuis trois ans témoigne des difficultés de recrutement du SMA que ce dernier justifie par la structure démographique de certains territoires : aux Antilles, le vieillissement de la population conduit ainsi à une diminution du public potentiel du SMA. Par conséquent, le commandement du SMA a souhaité redéployer les efforts de l’ensemble des régiments du SMA et définir de nouvelles cibles de recrutement en faisant davantage porter l’effort sur les territoires tels que la Nouvelle-Calédonie ou Mayotte. Les effets de ces nouvelles mesures sont escomptés pour 2020.
 
@@ -592,7 +592,7 @@ Source : Cour des comptes, d'après DGOM et RAP 2018
 S’agissant de la population des cadres, sur un plafond d’emplois autorisé à 1 148 ETP, le SMA a totalisé 1 136 cadres en 2019 (- 12). En raison de l'impact du schéma d’emplois, du glissement-vieillesse-technicité (GVT) positif et des mesures catégorielles, la dépense de personnel du SMA (hors CAS pension) sur le programme 138 a néanmoins augmenté en 2019 de + 2,89 M€ par rapport aux dépenses exécutées sur ce poste l’année précédente.
 
 <!-- tableau id=p033-t555 pages=33 -->
-Principaux facteurs d’évolution de la dépense de personnel du SMA entre 2017 et 2019
+- **Titre** : Principaux facteurs d’évolution de la dépense de personnel du SMA entre 2017 et 2019
 
 | (M€) | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -603,9 +603,9 @@ Principaux facteurs d’évolution de la dépense de personnel du SMA entre 2017
 | GVT-solde | 0,3 | 0,3 | 0,3 |
 | Autres mesures/rebasage | -0,6 | 0 | 0,1 |
 | Dépenses de personnel de l'exercice | 100,4 | 102,0 | 104,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DGOM
+- **Source** : Cour des comptes, d’après DGOM
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -621,7 +621,7 @@ Le montant des dépenses de fonctionnement s’élève à 91,61 M€ en AE et 89
 Principales dépenses de fonctionnement en sur-
 
 <!-- tableau id=p034-t508 pages=34 -->
-exécution (en M€)
+- **Titre** : exécution (en M€)
 
 | Prog. | Intitulé de l'action |  | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 | Ecart 2019 Exéc/LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,7 +670,7 @@ Une dépense de 12 M€ en AE non prévue au titre 7 a parallèlement été réa
 Si les charges à payer (dépenses engagées ayant donné lieu à service fait et non payées) sont en baisse constantes depuis cinq ans9, c’est loin d’être le cas des restes à payer, c’est-à-dire des engagements contractés et ayant consommé des AE sans avoir donné lieu à consommation de CP.
 
 <!-- tableau id=p036-t536 pages=36 -->
-Évolution des restes à payer 2015-2019
+- **Titre** : Évolution des restes à payer 2015-2019
 
 | En M€ | 2015 | 2016 | 2017 | 2018 | 2019 | Exec. CP 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -708,7 +708,7 @@ La DGOM considère que les crédits consommés en AE à hauteur de 87,75 M€ so
 L’évolution des restes à payer par territoire montre par ailleurs des niveaux et des évolutions contrastées.
 
 <!-- tableau id=p038-t238 pages=38 -->
-Évolution des restes à payer par territoire
+- **Titre** : Évolution des restes à payer par territoire
 
 | En M€ | Total 2017 | Total 2018 | Total 2019 |
 | --- | --- | --- | --- |
@@ -726,9 +726,9 @@ L’évolution des restes à payer par territoire montre par ailleurs des niveau
 | BOP SMA (hors T2) | 18,75 | 27,48 | 21,66 |
 | BOP central pilotage | 0,20 | 0,10 | 0,11 |
 | Total | 1 569,88 | 1 674,47 | 1 756,37 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DGOM et Chorus
+- **Source** : Cour des comptes, d’après DGOM et Chorus
+<!-- /tableau -->
 
 Compte-tenu de ces montants, plusieurs démarches ont été amorcées en 2019.
 
@@ -835,7 +835,7 @@ La cartographie budgétaire et l’importance relative des budgets opérationnel
 Le programme 123 est ainsi composé d’un BOP central et de 10 BOP locaux, le BOP central exécutant lui-même des dépenses sur des unités opérationnelles (UO) locales. La majeure partie des dépenses s’exécute au niveau local.
 
 <!-- tableau id=p044-t383 pages=44 -->
-Cartographie budgétaire des BOP du P123
+- **Titre** : Cartographie budgétaire des BOP du P123
 
 | BOP du Programme 123 | Centre financier | Conso CP 2019 (M€) | Poids relatif |
 | --- | --- | --- | --- |
@@ -851,9 +851,9 @@ Cartographie budgétaire des BOP du P123
 | Polynésie française | BG00/0123-D987 181,97 |  | 25,74% |
 | Nouvelle-Calédonie | BG00/0123-D988 | 66,98 | 9,47% |
 | Total Programme 123 - Conditions de vie outre-mer |  | 707,08 | 100,00% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d'après Chorus
+- **Source** : Cour des comptes, d'après Chorus
+<!-- /tableau -->
 
 La quasi-totalité (99,4 %) du programme 138, qui porte notamment le dispositif de compensation des exonérations de cotisations aux entreprises, est exécuté par les BOP centraux.
 
@@ -863,7 +863,7 @@ La quasi-totalité (99,4 %) du programme 138, qui porte notamment le dispositif 
 Cartographie budgétaire des BOP du programme
 
 <!-- tableau id=p045-t216 pages=45 -->
-138
+- **Titre** : 138
 
 | BOP du Programme 138 | Centre financier | Conso CP 2019 | Poids relatif |
 | --- | --- | --- | --- |
@@ -874,9 +874,9 @@ Cartographie budgétaire des BOP du programme
 | Polynésie française | BG00/0138-DR02 | 00,51 | 0,03% |
 | Wallis-et-Futuna | BG00/0138-DR03 | 01,46 | 0,09% |
 | Total Programme 138 - Emploi outre-mer 1 699,62 |  |  | 100,00% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d'après Chorus
+- **Source** : Cour des comptes, d'après Chorus
+<!-- /tableau -->
 
 ## 2.1 Un programme 123 très dépendant des conditions locales de programmation et d’exécution : l’enjeu de la synthèse
 
@@ -917,7 +917,7 @@ En 2019, la sous-consommation reste majeure, quand bien même la consommation de
 Si l’action 1 se compose quasi-exclusivement de dépenses de transferts, celles vers les collectivités locales restent largement sous exécutées.
 
 <!-- tableau id=p047-t504 pages=47 -->
-P123 – Exécution de l’action 1
+- **Titre** : P123 – Exécution de l’action 1
 
 | En M€ | AE › LFI | AE › Exec. | AE › Ecart | CP › LFI | CP › Exec. | CP › Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -929,9 +929,9 @@ P123 – Exécution de l’action 1
 | › - aux autres collectivités | 00,00 | 08,79 | 08,79 | 00,00 | 03,20 | 03,20 |
 | Opérations financières | 00,00 | 12,00 | 12,00 | 00,00 | 00,00 | 00,00 |
 | Total | 222,04 | 147,74 | -74,30 | 219,55 | 171,64 | -47,92 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d'après Chorus
+- **Source** : Cour des comptes, d'après Chorus
+<!-- /tableau -->
 
 Plusieurs déterminants des retards de consommation ont été identifiés. Des « plateformes d’ingénierie » ont été mises en place à Mayotte et en Guyane afin d’accompagner les collectivités locales présentant des insuffisances en matière d’ingénierie. Le PLF 2020 prévoit par ailleurs d’ouvrir 7 M€ sur le P123 en vue de renforcer les moyens d’ingénierie à disposition des directions de l'environnement, de l'aménagement et du logement.
 
@@ -979,7 +979,7 @@ Les transferts aux collectivités locales enregistrent notamment un écart de 58
 <!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t204 pages=50 -->
-P123 - Exécution de l’action 2
+- **Titre** : P123 - Exécution de l’action 2
 
 | En M€ | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP |
 | --- | --- | --- | --- | --- |
@@ -988,9 +988,9 @@ P123 - Exécution de l’action 2
 | Exécuté | 183,88 | 151,25 | 151,24 | 132,34 |
 | Ecart d'exécution | -22,75 | 14,39 | 33,73 | 41,89 |
 | Ecart en % | 114,12% | 91,31% | 81,76% | 75,96% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 ##### Action 3 – « Continuité territoriale »
 
@@ -1039,7 +1039,7 @@ Cette action, d’un poids budgétaire mineur au regard de l’ensemble des dép
 Si l’écart entre prévision initiale et réalisation est moindre qu’en 2018 (- 44 % en AE et - 27 % en CP contre - 50 % en 2018 AE/CP), la répartition par poste de dépense et l’utilisation des crédits interrogent toujours autant sur les acteurs véritables de la politique de coopération régionale, au regard du déséquilibre entre dépenses de fonctionnement et transferts aux collectivités.
 
 <!-- tableau id=p052-t591 pages=52 -->
-P123 - Exécution de l’action 7
+- **Titre** : P123 - Exécution de l’action 7
 
 |  | CP LFI | CP exec. | Ecart |
 | --- | --- | --- | --- |
@@ -1066,7 +1066,7 @@ Comme pour l’action 1, le FEI porte des investissements structurants dont la m
 Le FEI connaît ainsi en 2019 une exécution en progression de 42 M€ en AE et 18 M€ en CP. La sous-consommation (31,5 M€ AE, 17,7 M€ CP) s’explique notamment par le retard pris par certaines opérations.
 
 <!-- tableau id=p053-t542 pages=53 -->
-P123 - Exécution de l’action 8
+- **Titre** : P123 - Exécution de l’action 8
 
 | En M€ | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP | Evolution annuelle › AE | Evolution annuelle › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,16 +1127,16 @@ La sous-exécution de 115 M€ – dont les conséquences ont été tirées lors
 <!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t197 pages=56 -->
-P138 - Exécution de l’action 1
+- **Titre** : P138 - Exécution de l’action 1
 
 | En M€ | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP | Evolution annuelle › AE | Evolution annuelle › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévisions LFI | 1 056,58 | 1 078,20 | 1 505,45 | 1 505,45 | \+ 448,87 | \+ 427,25 |
 | Exécuté | 1 169,30 | 1 171,69 | 1 390,47 | 1 390,30 | \+ 221,17 | \+ 218,61 |
 | Ecart en % | 110,67% | 108,67% | 92,36% | 92,35% |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d'après Chorus
+- **Source** : Cour des comptes, d'après Chorus
+<!-- /tableau -->
 
 La programmation des crédits est en effet un exercice difficile à double titre : premièrement en raison de la dépendance du niveau d’exonérations à la conjoncture économique (le nombre de bénéficiaires est ainsi passé de 173 346 en 2016 à 167 761 en 2018), mais aussi et surtout en raison de la difficulté conjoncturelle liée aux réformes en cours sur le champ des exonérations de cotisations sociales qui modifient les méthodes de prévisions déjà peu fiables. La réforme intervenue au 1er janvier 2019 a été d’autant plus difficile à chiffrer que les décrets d’application n’ont été publiés qu’au printemps 2019, conduisant à une mise en œuvre et une appropriation par les entreprises tardives.
 
@@ -1156,7 +1156,7 @@ Enfin, si la maquette budgétaire a évolué et conduit à une hausse majeure de
 Indicateurs de performance liés au soutien aux
 
 <!-- tableau id=p057-t456 pages=57 -->
-entreprises
+- **Titre** : entreprises
 
 | Objectif 1 - Encourager la création et la sauvegarde d’emplois durables dans le secteur marchand |
 | --- |
@@ -1166,9 +1166,9 @@ entreprises
 | Cible 0,6 0,6 0,6 0,6 0,6 " Réforme " Résultat -0,6 -0,3 -0,5 -0,4 0 |
 | › Sous-indicateur 2 : écart de taux de croissance de l'emploi salarié dans secteurs aidés OM avec secteur analogue en métropole |
 | Cible 3 3 3 3 3 " Réforme " Résultat 1,4 2,3 0,5 0,6 1,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après PAP et RAP
+- **Source** : Cour des comptes, d’après PAP et RAP
+<!-- /tableau -->
 
 [^26]: 26 La DGOM évalue l’impact du PLFSS 2020 à environ 36 M€.
 
@@ -1267,7 +1267,7 @@ L’augmentation de 25 % des crédits budgétaires entre la LFI 2018 et la LFI 2
 Sur les 30 dépenses fiscales concernant 2019 recensées pour la mission Outre-mer dans l’annexe II Voies et moyens du dernier PLF consacrée aux dépenses fiscales30, onze ont été créées avant l’an 2000 et onze n’ont fait l’objet d’aucune modification depuis huit ans au moins. Treize d’entre elles ont une date de fin d’incidence budgétaire pouvant courir jusqu’à 2032. Dix-sept dépenses n’ont aucun bornage dans le temps et seront reconduites automatiquement tant que le législateur ne les examinera pas.
 
 <!-- tableau id=p063-t359 pages=63 -->
-Sept dépenses représentent 91 % du montant total des dépenses fiscales de la mission
+- **Titre** : Sept dépenses représentent 91 % du montant total des dépenses fiscales de la mission
 
 | Cat. | N° | Prog | Libellé législatif | Estimation 2019 |
 | --- | --- | --- | --- | --- |
@@ -1278,9 +1278,9 @@ Sept dépenses représentent 91 % du montant total des dépenses fiscales de la 
 | TVA | 710103 | 123 | Régime des départements de la Guadeloupe, de la Martinique et de la Réunion. Fixation des taux à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit | 2130 |
 | TVA | 710105 | 138 | Non applicabilité provisoire de la TVA en Guyane et Mayotte | 200 |
 | TICPE | 800401 | 123 | Exclusion des départements d'outre-mer du champ d'application de la taxe intérieure de consommation applicable aux carburants | 1534 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Tome II Voies et Moyens et PAP 2019 et 2020
+- **Source** : Cour des comptes, d’après Tome II Voies et Moyens et PAP 2019 et 2020
+<!-- /tableau -->
 
 [^30]: 30 32 dépenses fiscales recensées dont la dépense supprimée au 01/01/2019 (dépense fiscale 710104) et une dépense imputée par erreur sur la mission (dépense fiscale 060105).
 
@@ -1364,7 +1364,7 @@ Il faut donc attendre deux ans pour connaître le plus précisément possible la
 Écarts entre prévisions et réalisations de dépenses
 
 <!-- tableau id=p068-t222 pages=68 -->
-fiscales
+- **Titre** : fiscales
 
 | Exercice | PLF n › Prévision | PLF n+1 › Prévision de réalisation | PLF n+2 › Réalisation | Ecart prev/réal. |
 | --- | --- | --- | --- | --- |
@@ -1464,7 +1464,7 @@ Le ministère des outre-mer a versé trois types de crédits différents au bén
 Évolution des crédits de financement de Ladom en
 
 <!-- tableau id=p072-t326 pages=72 -->
-CP
+- **Titre** : CP
 
 | En M€ | Exécution 2015 | Exécution 2016 | Exécution 2017 | Exécution 2018 | LFI 2019 | Exécution 2019 | Évolution exécution 2019/ 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1473,9 +1473,9 @@ CP
 | Dotation en fonds propres (titre 7) |  |  |  |  | 1,90 | 0,64 |  |
 | Crédits de transferts exécutés (titre 6) | 48,88 | 47,60 | 47,95 | 45,40 | 52,56 | 41,29 | -9,05% |
 | Total dotations du budget de l'Etat | 65,60 | 58,97 | 55,58 | 52,78 | 61,66 | 49,00 | -7,16% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d'après RAP et DGOM
+- **Source** : Cour des comptes, d'après RAP et DGOM
+<!-- /tableau -->
 
 ##### 3.2.1.1 Subvention pour charges de service public (SCSP)
 
@@ -1626,10 +1626,8 @@ Guyane, référé du 1er juillet 2019, https://www.ccomptes.fr/fr/publications/l
 
 82 COUR DES COMPTES
 
-### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p082-t204 pages=82 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1640,7 +1638,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 83 -->
 
 <!-- tableau id=p083-t178 pages=83 -->
-MISSION OUTRE-MER 83
+- **Titre** : MISSION OUTRE-MER 83
 
 |  | Valider une procédure permettant de déterminer les clés de répartition et les modalités de versement des intérêts moratoires dès le risque d’une condamnation de l’État matérialisé. (Nouvelle recommandation) | Pour la DB, il paraît en outre nécessaire d’attendre la matérialisation des condamnations avant de déterminer les clés de répartition de versement, en veillant toutefois à ce que ces arbitrages soient rendus dans des délais raisonnables. | l’intérieur et des outre-mer. L’article 10-1 dispose que « l’exécution financière des décisions juridictionnelles mises à la charge de la DGOM répondent aux principes résultant du rapport de l’inspection générale de l’administration sur le traitement des dépenses de contentieux du ministère de l’intérieur ». Cependant, la convention n’est pas encore appropriée par les services. Elle ne concerne par ailleurs que le périmètre intérieur/outre-mer. |  |
 | --- | --- | --- | --- | --- |
@@ -1650,7 +1648,7 @@ MISSION OUTRE-MER 83
 <!-- p. 84 -->
 
 <!-- tableau id=p084-t178 pages=84 -->
-84 COUR DES COMPTES
+- **Titre** : 84 COUR DES COMPTES
 
 |  | (Recommandation reformulée) | une refonte des dispositions de la convention de 2013 qui s'avère nécessaire pour améliorer la prévision qu’une stabilité des règles en vigueur. | La Cour propose de reconduire sur le fond au titre de la gestion 2019 cette recommandation en la reformulant. |  |
 | --- | --- | --- | --- | --- |
@@ -1711,10 +1709,8 @@ Recommandation n°18 : Au vu du décret d'attribution de la ministre des Outre-m
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
 
-### Annexe n° 4 : Table des sigles
-
 <!-- tableau id=p088-t206 pages=88 -->
-Annexe n° 4 : Table des sigles
+- **Titre** : Annexe n° 4 : Table des sigles
 
 |  |  |
 | --- | --- |

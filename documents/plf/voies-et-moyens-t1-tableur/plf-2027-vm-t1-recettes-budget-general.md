@@ -25,8 +25,9 @@ errata: []
 
 # Recettes
 
-<!-- tableau id=p002-t002 feuille=Recettes plage=B2:J35 unite="En millions d'euros" -->
-V&M - Evolution des recettes du budget général
+<!-- tableau id=p002-t002 feuille=Recettes plage=B2:J35 -->
+- **Titre** : V&M - Evolution des recettes du budget général
+- **Unité** : En millions d'euros
 
 | Désignation des recettes | En millions d'euros › Exécution 2025 | En millions d'euros › Évaluation initiale pour 2026 LFI | En millions d'euros › Évaluation révisée pour 2026 PLF 2027 | En millions d'euros › Ecarts entre les évaluations pour 2026 et proposées pour 2027 › Effet de l'évolution spontanée | En millions d'euros › Mesures antèrieures au présent PLF | En millions d'euros › Mesures nouvelles du présent PLF | En millions d'euros › Mesures de périmètre et de transfert | En millions d'euros › Evaluation proposée pour 2027 PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -70,8 +71,9 @@ V&M - Evolution des recettes du budget général
 
 V&M - Tableau récapitulatif des mesures nouvelles au présent PLF
 
-<!-- tableau id=p003-t003 feuille="MN au présent PLF" plage=B3:F28 unite="En millions d'euros" -->
-En millions d'euros
+<!-- tableau id=p003-t003 feuille="MN au présent PLF" plage=B3:F28 -->
+- **Titre** : En millions d'euros
+- **Unité** : En millions d'euros
 
 | Impôt | Ligne budgétaire | Libellé | Nature | 2027 |
 | --- | --- | --- | --- | --- |
@@ -104,8 +106,9 @@ En millions d'euros
 
 # MP et MT
 
-<!-- tableau id=p004-t003 feuille="MP et MT" plage=B3:AN16 unite="En millions d'euros" -->
-V&M - Tableau récapitulatif des mesures de périmètre et de transfert
+<!-- tableau id=p004-t003 feuille="MP et MT" plage=B3:AN16 -->
+- **Titre** : V&M - Tableau récapitulatif des mesures de périmètre et de transfert
+- **Unité** : En millions d'euros
 
 |  |  | En millions d'euros › Mesures de périmètre | En millions d'euros › Mesures de transfert › Collectivités territoriales | En millions d'euros › Sécurité sociale | En millions d'euros › Autres | En millions d'euros › Total 2027 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -126,8 +129,9 @@ V&M - Tableau récapitulatif des mesures de périmètre et de transfert
 
 # RFN
 
-<!-- tableau id=p006-t002 feuille=RFN plage=B2:K113 unite="En millions d'euros" -->
-V&M - Tableau récapitulatif des recettes fiscales nettes
+<!-- tableau id=p006-t002 feuille=RFN plage=B2:K113 -->
+- **Titre** : V&M - Tableau récapitulatif des recettes fiscales nettes
+- **Unité** : En millions d'euros
 
 | Ligne | Désignation des recettes | En millions d'euros › Exécution 2025 | En millions d'euros › Évaluation initiale pour 2026 LFI | En millions d'euros › Évaluation révisée pour 2026 PLF 2027 | En millions d'euros › Ecarts entre les évaluations pour 2026 et proposées pour 2027 › Effet de l'évolution spontanée | En millions d'euros › Mesures antèrieures au présent PLF | En millions d'euros › Mesures nouvelles du présent PLF | En millions d'euros › Mesures de périmètre et de transfert | En millions d'euros › Evaluation proposée pour 2027 PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -235,14 +239,15 @@ V&M - Tableau récapitulatif des recettes fiscales nettes
 | › 200-13-07 | Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Admissions en non valeur- Créances liées aux impôts | 3 750 | 2 526 | 3 018 | 53 | - | - | - | 3 071 |
 | › 200-13-08 | Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Dations en paiement, intérêts moratoires, remises de débets | 250 | 387 | 470 | -160 | - | - | - | 310 |
 | › 200-13-10 | Apurement comptable relatif à la mise en œuvre de l'article 148 du GBCP | - | 50 | 50 | - | - | - | - | 50 |
-<!-- /tableau -->
 
-Note : (1) A la suite de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes sont définies comme la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’Etat uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses. Cette nouvelle définition a été appliquée pour la première fois dans le cadre de la LFI pour 2023. Les chiffres 2022 présentés ci-dessus ont été retraités afin de permettre une comparaison à périmètre constant, ceux-ci étant auparavant également minorés des remboursements et dégrèvements d’impôts locaux.
+- **Note** : (1) A la suite de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes sont définies comme la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’Etat uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses. Cette nouvelle définition a été appliquée pour la première fois dans le cadre de la LFI pour 2023. Les chiffres 2022 présentés ci-dessus ont été retraités afin de permettre une comparaison à périmètre constant, ceux-ci étant auparavant également minorés des remboursements et dégrèvements d’impôts locaux.
+<!-- /tableau -->
 
 # RNF
 
-<!-- tableau id=p007-t002 feuille=RNF plage=B2:K77 unite="En millions d'euros" -->
-V&M - Tableau récapitulatif des recettes non fiscales
+<!-- tableau id=p007-t002 feuille=RNF plage=B2:K77 -->
+- **Titre** : V&M - Tableau récapitulatif des recettes non fiscales
+- **Unité** : En millions d'euros
 
 | Ligne | Désignation des recettes | En millions d'euros › Exécution 2025 | En millions d'euros › Évaluation initiale pour 2026 LFI | En millions d'euros › Évaluation révisée pour 2026 PLF 2027 | En millions d'euros › Ecarts entre les évaluations pour 2026 et proposées pour 2027 › Effet de l'évolution spontanée | En millions d'euros › Mesures antèrieures au présent PLF | En millions d'euros › Mesures nouvelles du présent PLF | En millions d'euros › Mesures de périmètre et de transfert | En millions d'euros › Evaluation proposée pour 2027 PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -319,8 +324,9 @@ V&M - Tableau récapitulatif des recettes non fiscales
 
 # R&D
 
-<!-- tableau id=p008-t002 feuille=R&D plage=B2:K32 unite="En millions d'euros" -->
-V&M - Tableau récapitulatif des remboursements et dégrèvements d'impôts d'Etat
+<!-- tableau id=p008-t002 feuille=R&D plage=B2:K32 -->
+- **Titre** : V&M - Tableau récapitulatif des remboursements et dégrèvements d'impôts d'Etat
+- **Unité** : En millions d'euros
 
 | Ligne | Désignation des recettes | En millions d'euros › Exécution 2025 | En millions d'euros › Évaluation initiale pour 2026 LFI | En millions d'euros › Évaluation révisée pour 2026 PLF 2027 | En millions d'euros › Ecarts entre les évaluations pour 2026 et proposées pour 2027 › Effet de l'évolution spontanée | En millions d'euros › Mesures antèrieures au présent PLF | En millions d'euros › Mesures nouvelles du présent PLF | En millions d'euros › Mesures de périmètre et de transfert | En millions d'euros › Evaluation proposée pour 2027 PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -356,8 +362,9 @@ V&M - Tableau récapitulatif des remboursements et dégrèvements d'impôts d'Et
 
 # MN, MT et MP
 
-<!-- tableau id=p009-t002 feuille="MN, MT et MP" plage=B2:H62 unite="En millions d'euros" -->
-V&M - Base de données des mesures nouvelles et de transfert chiffrées
+<!-- tableau id=p009-t002 feuille="MN, MT et MP" plage=B2:H62 -->
+- **Titre** : V&M - Base de données des mesures nouvelles et de transfert chiffrées
+- **Unité** : En millions d'euros
 
 | Impôt | Lignes budgétaires | Intitulé de la mesure | Références | En millions d'euros › 2025 | En millions d'euros › 2026 | En millions d'euros › 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -426,8 +433,9 @@ V&M - Base de données des mesures nouvelles et de transfert chiffrées
 
 # Recettes_format_courant
 
-<!-- tableau id=p011-t002 feuille=Recettes_format_courant plage=B2:K35 unite="En millions d'euros" -->
-V&M - Evolution des recettes du budget général - au format courant
+<!-- tableau id=p011-t002 feuille=Recettes_format_courant plage=B2:K35 -->
+- **Titre** : V&M - Evolution des recettes du budget général - au format courant
+- **Unité** : En millions d'euros
 
 | Désignation des recettes | En millions d'euros › Exécution 2025 | En millions d'euros › Évaluation initiale pour 2026 LFI | En millions d'euros › Évaluation révisée pour 2026 PLF 2027 | En millions d'euros › Ecarts entre les évaluations pour 2026 et proposées pour 2027 › Effet de l'évolution spontanée | En millions d'euros › Mesures antèrieures au présent PLF | En millions d'euros › Mesures nouvelles du présent PLF | En millions d'euros › Mesures de périmètre et de transfert | En millions d'euros › Changement de nomenclature | En millions d'euros › Evaluation proposée pour 2027 PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -469,8 +477,9 @@ V&M - Evolution des recettes du budget général - au format courant
 
 # RFN_format_courant
 
-<!-- tableau id=p012-t002 feuille=RFN_format_courant plage=B2:L113 unite="En millions d'euros" -->
-V&M - Tableau récapitulatif des recettes fiscales nettes
+<!-- tableau id=p012-t002 feuille=RFN_format_courant plage=B2:L113 -->
+- **Titre** : V&M - Tableau récapitulatif des recettes fiscales nettes
+- **Unité** : En millions d'euros
 
 | Ligne | Désignation des recettes | En millions d'euros › Exécution 2025 | En millions d'euros › Évaluation initiale pour 2026 LFI | En millions d'euros › Évaluation révisée pour 2026 PLF 2027 | En millions d'euros › Ecarts entre les évaluations pour 2026 et proposées pour 2027 › Effet de l'évolution spontanée | En millions d'euros › Mesures antèrieures au présent PLF | En millions d'euros › Mesures nouvelles du présent PLF | En millions d'euros › Mesures de périmètre et de transfert | En millions d'euros › Changement de nomenclature | En millions d'euros › Evaluation proposée pour 2027 PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -578,14 +587,15 @@ V&M - Tableau récapitulatif des recettes fiscales nettes
 | › 200-13-07 | Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Admissions en non valeur- Créances liées aux impôts | 3 750 | 2 526 | 3 018 | 53 | - | - | - | - | 3 071 |
 | › 200-13-08 | Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Dations en paiement, intérêts moratoires, remises de débets | 250 | 387 | 470 | -160 | - | - | - | - | 310 |
 | › 200-13-10 | Apurement comptable relatif à la mise en œuvre de l'article 148 du GBCP | - | 50 | 50 | - | - | - | - | - | 50 |
-<!-- /tableau -->
 
-Note : (1) A la suite de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes sont définies comme la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’Etat uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses. Cette nouvelle définition a été appliquée pour la première fois dans le cadre de la LFI pour 2023. Les chiffres 2022 présentés ci-dessus ont été retraités afin de permettre une comparaison à périmètre constant, ceux-ci étant auparavant également minorés des remboursements et dégrèvements d’impôts locaux.
+- **Note** : (1) A la suite de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes sont définies comme la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’Etat uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses. Cette nouvelle définition a été appliquée pour la première fois dans le cadre de la LFI pour 2023. Les chiffres 2022 présentés ci-dessus ont été retraités afin de permettre une comparaison à périmètre constant, ceux-ci étant auparavant également minorés des remboursements et dégrèvements d’impôts locaux.
+<!-- /tableau -->
 
 # RNF_format_courant
 
-<!-- tableau id=p013-t002 feuille=RNF_format_courant plage=B2:L77 unite="En millions d'euros" -->
-V&M - Tableau récapitulatif des recettes non fiscales
+<!-- tableau id=p013-t002 feuille=RNF_format_courant plage=B2:L77 -->
+- **Titre** : V&M - Tableau récapitulatif des recettes non fiscales
+- **Unité** : En millions d'euros
 
 | Ligne | Désignation des recettes | En millions d'euros › Exécution 2025 | En millions d'euros › Évaluation initiale pour 2026 LFI | En millions d'euros › Évaluation révisée pour 2026 PLF 2027 | En millions d'euros › Ecarts entre les évaluations pour 2026 et proposées pour 2027 › Effet de l'évolution spontanée | En millions d'euros › Mesures antèrieures au présent PLF | En millions d'euros › Mesures nouvelles du présent PLF | En millions d'euros › Mesures de périmètre et de transfert | En millions d'euros › Changement de nomenclature | En millions d'euros › Evaluation proposée pour 2027 PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

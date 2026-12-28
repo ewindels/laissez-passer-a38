@@ -199,7 +199,7 @@ territoriales pour 53 % des recettes (551 M€) et l’Etat pour 47 % des recett
 # III. L’affectation de l’ensemble des recettes
 
 <!-- tableau id=p011-t476 pages=11 -->
-L’affectation de l’ensemble des recettes recouvrées en 2023 (radars et hors radars) est retracée dans le tableau et le graphe ci-dessous :
+- **Titre** : L’affectation de l’ensemble des recettes recouvrées en 2023 (radars et hors radars) est retracée dans le tableau et le graphe ci-dessous :
 
 | ensemble des recettes | 2023 | Part du total |
 | --- | --- | --- |
@@ -246,10 +246,8 @@ Les recettes totales de l’agence se sont élevées en 2023 à 3 689 M€ contr
 <!-- p. 14 -->
 <!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 14 -->
 
-## dépenses de l’agence réalisées en 2023 afin d’améliorer le réseau routier existant et sa sécurité se synthétisent de la façon suivante :
-
 <!-- tableau id=p014-t135 pages=14 -->
-dépenses de l’agence réalisées en 2023 afin d’améliorer le réseau routier existant et sa sécurité se synthétisent de la façon suivante :
+- **Titre** : dépenses de l’agence réalisées en 2023 afin d’améliorer le réseau routier existant et sa sécurité se synthétisent de la façon suivante :
 
 |  | CP consommés 2023 |
 | --- | --- |
@@ -536,13 +534,11 @@ Ile-de-France Mobilités peut en outre utiliser ces sommes pour subventionner l'
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 76 -->
-<!-- pied-page: 76 -->
 
 # ANNEXE 4 : DEPENSES D’INVESTISSEMENT 2023 REALISEES PAR ILE-DE-FRANCE-MOBILITES
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2025 – Utilisation par l’agence de financement des infrastructures de transport de France (AFIT France) et par les collectivités territoriales des recettes issues du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » 77 -->
-<!-- pied-page: 77 -->
 
 # ANNEXE 5 : DEPENSES REALISEES PAR LA REGION ILE-DE-FRANCE EN 2023 A PARTIR DE LA RECETTE AMENDES DE POLICE
 

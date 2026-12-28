@@ -34,7 +34,6 @@ EXERCICE 201 EXERCICE 201 EXERCICE 201 EXERCICE 2011
 #### Mai 2012
 
 <!-- p. 2 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 #### Table des matières
 
@@ -58,7 +57,6 @@ EXERCICE 201 EXERCICE 201 EXERCICE 201 EXERCICE 2011
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 La certification des comptes de l’Etat par la Cour des comptes
 
@@ -81,7 +79,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 <!-- p. 4 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 II COUR DES COMPTES
 
@@ -100,7 +97,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 Les rapports de la Cour des comptes sur les résultats et la gestion budgétaire de l’Etat, comme ses autres rapports sur les finances publiques et les actes de certification des comptes de l’Etat, sont accessibles en ligne sur le site Internet de la Cour des comptes et des chambres régionales des comptes : www.ccomptes.fr. Ils sont diffusés par La documentation Française.
 
 <!-- p. 5 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 # Délibéré
 
@@ -121,7 +117,6 @@ M. Gérard Terrien, secrétaire général, assurait le secrétariat de la chambr
 Fait à la Cour, le 23 mai 2012.
 
 <!-- p. 6 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 IV COUR DES COMPTES
 
@@ -140,7 +135,6 @@ Les travaux dont est issu le projet d’acte de certification ont été effectu�
 Le contre-rapporteur était M. Lefebvre, conseiller maître.
 
 <!-- p. 7 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 # Introduction
 
@@ -158,7 +152,6 @@ Ces deux comptabilités sont étroitement articulées entre elles afin d’assur
 
 <!-- p. 8 -->
 <!-- entete-page: 2 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Le compte général de l’Etat et les documents qui l’accompagnent
 
@@ -173,7 +166,6 @@ Le rapport sur le contrôle interne comptable de l’Etat s’attache à décrir
 Enfin, un document de communication financière présente, sur quatre pages, les principaux évènements comptables de l’exercice.
 
 <!-- p. 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 INTRODUCTION 3
 
@@ -191,7 +183,6 @@ Le producteur des comptes l’a établi en prenant en considération, selon ses 
 
 <!-- p. 10 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 L’objet de la certification
 
@@ -210,7 +201,6 @@ caractérisée si un élément indépendant de la volonté du certificateur l’
 La Cour fonde son jugement professionnel en appréciant l’intensité et le nombre de ces difficultés.
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 INTRODUCTION 5
 
@@ -240,7 +230,6 @@ permettent d’apprécier l’étendue de ses droits vis-à-vis des tiers et les
 
 <!-- p. 12 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 engagements hors bilan de toute nature que l’Etat contracte, notamment dans sa fonction de régulateur économique et financier, ce qui permet de compléter l’analyse de la soutenabilité de sa dette financière. Ces informations sont indispensables au dépassement de l’horizon annuel dans lequel se situe l’autorisation budgétaire délivrée par le Parlement. La comptabilité générale permet d’appréhender les charges futures et peut donc être utile au processus de budgétisation. L’évaluation des charges à payer ou des produits à recevoir, à la clôture de l’exercice, concourt à l’appréciation de la régularité et de la sincérité de l’exécution budgétaire et donne un éclairage direct sur la qualité et les contraintes de la gestion. Certaines provisions actualisent la connaissance d’engagements pluriannuels potentiellement mal évalués lors de leur souscription.
 
@@ -253,7 +242,6 @@ Depuis le premier exercice de certification des comptes de l’Etat, la Cour a d
 Cette démarche a permis de réaliser des progrès significatifs dans la tenue d’une comptabilité générale en droits constatés tendant à donner du patrimoine et de la situation financière de l’Etat, une vision davantage pertinente, compréhensible, vérifiable et comparable aux deux années précédentes. Elle a conduit, en cinq ans, à la levée de onze réserves, dont six substantielles, et a également permis à la Cour d’étendre et d’approfondir ses vérifications.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 INTRODUCTION 7
 
@@ -270,7 +258,6 @@ Au-delà, l’Etat se doit d’être davantage capable d’anticiper, d’analys
 A cette fin, l’organisation d’une fonction financière et comptable plus cohérente est nécessaire. La mise en place d’un système d’information aussi structurant et centralisé que Chorus devrait y contribuer.
 
 <!-- p. 14 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 ## I - Position de la Cour sur les comptes de l’Etat de 2011
 
@@ -298,7 +285,6 @@ les contrats d’Etat à Etat et les matériels livrés aux armées en 2010 mais
 
 <!-- p. 15 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 − au titre de la réserve sur les charges et les passifs
 
@@ -323,7 +309,6 @@ la comptabilisation des produits régaliens en droits constatés et pour assurer
 continuent de peser sur l’exhaustivité des passifs d’intervention présentés par l’Etat dans ses comptes. Par ailleurs, ceux-ci donnent une image incomplète de ses risques et de ses engagements, faute, selon les cas, de les recenser, de les analyser et de les comptabiliser de manière satisfaisante ;
 
 <!-- p. 16 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 POSITION DE LA COUR SUR LES COMPTES DE L’ETAT DE 2011 11
 
@@ -353,7 +338,6 @@ ont été corrigées ;
 
 <!-- p. 17 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 ## II - Motivations détaillées de la position
 
@@ -375,7 +359,6 @@ L’inadaptation des systèmes d’information et leur insuffisante intégration
 
 <!-- p. 18 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Les faiblesses de l’élaboration de l’annexe (partie de la réserve n° 1 sur les comptes de 2010)
 
@@ -399,7 +382,6 @@ La valeur d’inventaire des prêts bonifiés accordés par l’Etat (partie de 
 
 <!-- p. 19 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Les contrats d’Etat à Etat du ministère de la défense et des anciens combattants (partie de la réserve n° 5 sur les comptes de 2010)
 
@@ -419,7 +401,6 @@ Les matériels livrés aux armées en 2010 mais restés en en-cours dans la comp
 
 <!-- p. 20 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \27. Les écritures correctives correspondant à la mise en service de ces biens ont été correctement enregistrées dans le bilan d’ouverture de l’exercice 2011, ce qui justifie la levée de ce point.
 
@@ -439,7 +420,6 @@ L’insuffisante qualité des données de l’inventaire physique du parc immobi
 
 <!-- p. 21 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \33. Suite aux travaux menés par France Domaine en 2011, ces données ont été fiabilisées de manière satisfaisante.
 
@@ -451,7 +431,6 @@ Les dépenses ultérieures sur le parc monumental (partie de la réserve n° 7 s
 
 <!-- p. 22 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 ### B - Réserves substantielles sur les comptes de l’Etat de 2011
 
@@ -473,7 +452,6 @@ Les dépenses ultérieures sur le parc monumental (partie de la réserve n° 7 s
 
 <!-- p. 23 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 21 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 #### 1 - Les systèmes d’information financière et comptable
 
@@ -497,7 +475,6 @@ Une information comptable dont la vérification est rendue difficile par les sys
 
 <!-- p. 24 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \48. Outre le grand nombre d’écritures manuelles (1,9 million) enregistrées dans l’application de comptabilité générale (CGL) au cours du seul exercice 2011 (en diminution de 16 % par rapport à 2010), les écritures négatives ne peuvent pas être automatiquement rapprochées des écritures d’origine qu’elles annulent. Cette situation conduit le certificateur à devoir effectuer un travail manuel incompatible avec les délais impartis pour ses vérifications.
 
@@ -517,7 +494,6 @@ Une information comptable dont la vérification est rendue difficile par les sys
 
 <!-- p. 25 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 23 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \56. Au sein même du nouveau progiciel Chorus, la continuité du chemin de révision n’est pas toujours garantie. La comptabilisation manuelle de charges à payer, qui représentent un enjeu de 2 Md€, illustre cette situation : une rupture du chemin de révision comptable intervient entre les restitutions qui permettent d’évaluer les charges à payer non automatiques et les pièces enregistrées dans Chorus. Il n’est alors pas possible de remonter aux pièces justifiant les charges à payer comptabilisées, sauf à examiner un par un les dossiers de clôture gérés localement, ce qui n’est pas faisable dans des délais raisonnables et compatibles avec ceux de la mission de certification.
 
@@ -533,7 +509,6 @@ Une information comptable dont la vérification est rendue difficile par les sys
 
 <!-- p. 26 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 L’inadaptation des applications informatiques à la tenue de la comptabilité générale
 
@@ -551,7 +526,6 @@ L’inadaptation des applications informatiques à la tenue de la comptabilité 
 
 <!-- p. 27 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 25 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \68. Les données de gestion des différentes bases qui alimentent la comptabilité ne sont pas systématiquement centralisées et ne peuvent pas être utilisées comme des comptabilités auxiliaires ad hoc.
 
@@ -565,7 +539,6 @@ L’inadaptation des applications informatiques à la tenue de la comptabilité 
 
 <!-- p. 28 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 27 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 ##### 2 - Les dispositifs ministériels de contrôle interne et d’audit interne
 
@@ -585,7 +558,6 @@ L’inadaptation des applications informatiques à la tenue de la comptabilité 
 
 <!-- p. 29 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \79. La levée de cette réserve formulée de manière constante par la Cour depuis 2006 suppose, notamment, que les secrétaires généraux des ministères soient en mesure de s’engager sur l’effectivité et l’efficacité des dispositifs de maîtrise des risques comptables au sein de leurs périmètres de responsabilité respectifs.
 
@@ -611,7 +583,6 @@ Le contrôle interne ministériel
 
 <!-- p. 30 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 29 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \89. Cette première étape de déploiement ne s’est pas encore traduite par des avancées suffisantes au plan opérationnel.
 
@@ -629,7 +600,6 @@ Le contrôle interne ministériel
 
 <!-- p. 31 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \96. L’adaptation du contrôle interne au nouvel environnement qu’entraînent la réforme de l’Etat et le déploiement de Chorus, est loin d’être achevé.
 
@@ -649,7 +619,6 @@ Le contrôle interne ministériel
 
 <!-- p. 32 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 31 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \103. Il ressort de ces tests les constats suivants :
 
@@ -665,7 +634,6 @@ Le contrôle interne ministériel
 
 <!-- p. 33 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \109. L’application de gestion interne des risques (AGIR), destinée à formaliser et restituer les constats établis par les services comptables de l’Etat, est déployée depuis 2010 dans les services de l’ensemble des comptables principaux. Cependant, l’absence d’outil unique de suivi des plans de contrôle interne ne permet pas d’optimiser l’exploitation des résultats des contrôles dans le cadre d’une démarche élargie au-delà de la stricte sphère comptable. Les bénéfices qui en ont été retirés devraient conduire à l’expérimenter, pour la première fois en 2012, dans un service gestionnaire du ministère de la défense et des anciens combattants.
 
@@ -687,7 +655,6 @@ L’audit interne ministériel
 
 <!-- p. 34 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \117. A la fin de l’année 2010, des relations ont été formalisées par un échange de lettres avec la mission d’inspection générale et d’audit, structurée au sein du conseil général de l’agriculture, de l’alimentation et des espaces ruraux.
 
@@ -703,7 +670,6 @@ L’audit interne ministériel
 
 <!-- p. 35 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 35 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 #### 3 - Les produits régaliens
 
@@ -719,7 +685,6 @@ L’audit interne ministériel
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Un environnement comptable inchangé en 2011
 
@@ -741,7 +706,6 @@ Un environnement comptable inchangé en 2011
 
 <!-- p. 37 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 37 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \134. Le périmètre des travaux réalisés en matière de contrôle interne exclut cependant l’ensemble des traitements automatiques gérés par les outils informatiques ainsi que les procédures d’évaluation des écritures d’inventaire, qui représentent pourtant une part significative des opérations comptables en matière de produits régaliens.
 
@@ -759,7 +723,6 @@ Un environnement comptable inchangé en 2011
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \141. Le processus de justification des comptes reste insuffisamment exhaustif, formalisé et documenté, pour permettre d’apprécier la qualité des enregistrements comptables en matière de produits régaliens.
 
@@ -781,7 +744,6 @@ Une présentation de l’incidence des dispositions fiscales dans les comptes de
 
 <!-- p. 39 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 39 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \149. Le producteur des comptes devrait analyser les dispositions fiscales en vigueur et déterminer, pour les plus significatives d’entre elles, les informations manquantes dans les comptes de l’Etat et, dans certains cas, les aménagements à réaliser dans leur conception ou leurs modalités d’application, afin d’être en capacité d’en retranscrire plus fidèlement les incidences financières.
 
@@ -799,7 +761,6 @@ Une présentation de l’incidence des dispositions fiscales dans les comptes de
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \156. L’information présentée en annexe dans le tableau des impôts et taxes affectés est insuffisante pour rendre compte de l’affectation des recettes brutes entre le budget de l’Etat et le financement des tiers attributaires.
 
@@ -813,7 +774,6 @@ Une présentation de l’incidence des dispositions fiscales dans les comptes de
 
 <!-- p. 41 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 #### 4 - Les passifs d’intervention et autres passifs non financiers
 
@@ -837,7 +797,6 @@ Une présentation de l’incidence des dispositions fiscales dans les comptes de
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \170. En particulier, la dette garantie – qui représente un sous-ensemble des engagements hors bilan pris dans le cadre d’accords bien définis5 et dont le montant s’élève à 124 Md€ au 31 décembre 2011 – regroupe l’ensemble des engagements par lesquels l’Etat accepte de rembourser une dette contractée ou émise par un tiers, si ce dernier venait à faire défaut.
 
@@ -855,7 +814,6 @@ Une incertitude sur l’exhaustivité du recensement des passifs d’interventio
 
 <!-- p. 43 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \175. Ce travail d’analyse, commencé depuis plusieurs exercices, a été poursuivi en 2011. Ainsi, l’administration a amélioré sa cartographie des dispositifs d’intervention et a continué de les examiner. De ce fait, le nombre de ceux ayant fait l’objet d’une analyse de sa part, le plus souvent documentée, s’élève à 332 fin 2011, contre 287 fin 2010.
 
@@ -873,7 +831,6 @@ Une incertitude sur l’exhaustivité du recensement des passifs d’interventio
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \182. En outre, en dépit du renforcement de ces procédures, les vérifications réalisées par la Cour auprès de certains comptables sur des dispositifs risqués ont révélé, cette année encore, un taux d’erreur sur le recensement des passifs d’intervention relatifs aux dispositifs gérés par les services déconcentrés qui demeure significatif, confirmant le niveau élevé du risque de sous-évaluation.
 
@@ -893,7 +850,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 
 <!-- p. 45 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \189. Les charges relatives à l’AAH se sont élevées à 7,2 Md€ en 2011. Seule une provision au titre des rappels a été comptabilisée à la clôture de l’exercice 2011, pour un montant de 0,3 Md€. Une information au titre des engagements pluriannuels de l’Etat figure toutefois en annexe du compte général de l’Etat.
 
@@ -909,7 +865,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \195. Enfin, l’AAH est un dispositif peu complexe, extrêmement stable dans le temps et présentant un horizon temporel permettant une évaluation fiable de la sortie de ressources.
 
@@ -929,7 +884,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 
 <!-- p. 47 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \203. Par ailleurs, la législation en vigueur à la date d’arrêté des comptes confère une forte probabilité à la sortie de ressources nécessaire à l’extinction de l’obligation de l’Etat. L’objectif du financement de ces COM apprentissage étant de favoriser la bonne insertion des jeunes sur le marché du travail, l’Etat n’en attend pas de contrepartie au moins équivalente.
 
@@ -945,7 +899,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \209. Au 31 décembre 2011, le défaut de provisionnement des obligations de l’Etat à l’égard des entreprises adaptées au titre de l’aide forfaitaire au poste, est évalué par la Cour à 0,5 Md€.
 
@@ -959,7 +912,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 
 <!-- p. 49 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \214. L’obligation de l’Etat naît à l’égard des bénéficiaires finaux dès lors que les conventions sont signées, celles-ci ne comportant aucune condition pouvant remettre en cause l’existence d’une obligation de l’Etat envers ceux-ci à la date de clôture.
 
@@ -977,7 +929,6 @@ Des passifs d’intervention sous évalués dans les comptes au 31 décembre 201
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Une sous-évaluation des autres provisions pour risques et charges
 
@@ -997,7 +948,6 @@ Une sous-évaluation des autres provisions pour risques et charges
 
 <!-- p. 51 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Lorsqu’elle constate des irrégularités dans leurs modalités de distribution, la Commission européenne peut procéder à une réfaction sur le remboursement qu’elle opère.
 
@@ -1021,7 +971,6 @@ Lorsqu’elle constate des irrégularités dans leurs modalités de distribution
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 − de même, la provision pour contentieux de série liée à la demande d’une nouvelle liquidation de la pension au titre de la bonification pour enfant, avait été comptabilisée dans les comptes de l’Etat de 2008, pour l’ensemble de la population potentiellement concernée et pas uniquement pour les seules demandes déclarées de révision de pension.
 
@@ -1041,7 +990,6 @@ Lorsqu’elle constate des irrégularités dans leurs modalités de distribution
 
 <!-- p. 53 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 53 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Les insuffisances du recensement et de l’évaluation des engagements hors- bilan
 
@@ -1063,7 +1011,6 @@ Les insuffisances du recensement et de l’évaluation des engagements hors- bil
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \251. La Cour constate que la procédure de confirmation ne garantit pas, dans sa forme actuelle, une fiabilisation suffisante du recensement opéré.
 
@@ -1085,7 +1032,6 @@ Les insuffisances du recensement et de l’évaluation des engagements hors- bil
 
 <!-- p. 55 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 55 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \260. La présentation, en annexe des comptes, du « tableau des engagements budgétaires relatifs à des opérations pour lesquelles le service fait n'est pas intervenu » ne recense pas les charges à payer pour lesquelles il n’y a pas eu d’ouverture préalable d’autorisations d’engagement.
 
@@ -1109,7 +1055,6 @@ Les insuffisances du recensement et de l’évaluation des engagements hors- bil
 
 <!-- p. 56 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 57 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 #### 5 - Les actifs et passifs du ministère de la défense
 
@@ -1129,7 +1074,6 @@ Les insuffisances du recensement et de l’évaluation des engagements hors- bil
 
 <!-- p. 57 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Un recensement des actifs et des passifs encore insuffisant
 
@@ -1149,7 +1093,6 @@ Un recensement des actifs et des passifs encore insuffisant
 
 <!-- p. 58 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 59 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \278. Les composants « gros entretiens » (GE) et « grandes visites » (GV), comptabilisés par le ministère, représentent l’obligation de l’Etat de procéder à des dépenses ultérieures indispensables au bon fonctionnement de certains équipements de la marine et de l’armée de l’air. Or, les GE/GV n’ont toujours pas été étendus à l’ensemble des navires de la marine ayant subi une grande visite en 2011, au motif de contrats de prestations d’entretien ne permettant pas de détailler les montants des GE/GV par bien. La rédaction de procédures comptables ad hoc et un retraitement des opérations d’entretien figurant dans ces contrats devraient permettre de progresser sur ce sujet.
 
@@ -1167,7 +1110,6 @@ Un recensement des actifs et des passifs encore insuffisant
 
 <!-- p. 59 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Des anomalies significatives continuent d’affecter la valorisation des stocks et des immobilisations de la défense
 
@@ -1189,7 +1131,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 
 <!-- p. 60 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 61 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \293. La réconciliation des flux d’entrée dans les fichiers informatisés d’inventaire (FII) avec le montant des achats stockés figurant dans Chorus n’est pas assurée.
 
@@ -1213,7 +1154,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 
 <!-- p. 61 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \303. La valorisation d’une partie significative des biens mis à la disposition d’industriels par le ministère de la défense et des anciens combattants n’est pas non plus conforme à la norme n° 8 au 31 décembre 2011.
 
@@ -1235,7 +1175,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 
 <!-- p. 62 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 63 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \312. Une part des immobilisations en cours et de certains matériels militaires en service, reste valorisée sur le fondement d’une méthode incompatible avec les normes comptables.
 
@@ -1251,7 +1190,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 
 <!-- p. 63 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 #### 6 - Les participations et les autres immobilisations financières
 
@@ -1271,7 +1209,6 @@ Des anomalies significatives continuent d’affecter la valorisation des stocks 
 
 <!-- p. 64 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Les participations contrôlées par l’Etat
 
@@ -1291,7 +1228,6 @@ Les participations contrôlées par l’Etat
 
 <!-- p. 65 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 67 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \332. De même, un nombre important d’entités contrôlées sont également valorisées sur la base de comptes provisoires et, le plus souvent, non encore audités par leurs commissaires aux comptes.
 
@@ -1311,7 +1247,6 @@ Les participations contrôlées par l’Etat
 
 <!-- p. 66 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \340. Les établissements de recherche hors universités sont également concernés : les commissaires aux comptes d’établissements comme le Centre national de la recherche scientifique (CNRS) et l’Institut national de la santé et de la recherche médicale (INSERM) relèvent des anomalies significatives dans leurs comptes clos au 31 décembre 2011, au titre des contrats de recherche qu’ils ont conclus.
 
@@ -1329,7 +1264,6 @@ Les participations contrôlées par l’Etat
 
 <!-- p. 67 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 69 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 − la qualité des évaluations effectuées n’est pas toujours satisfaisante ;
 
@@ -1347,7 +1281,6 @@ Les participations contrôlées par l’Etat
 
 <!-- p. 68 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \350. Les instructions relatives aux passifs sont, également, toujours insuffisamment respectées dans les comptes d’une part significative des opérateurs au 31 décembre 2011.
 
@@ -1371,7 +1304,6 @@ Les participations contrôlées par l’Etat
 
 <!-- p. 69 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 71 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 Les participations non contrôlées par l’Etat et les autres immobilisations financières
 
@@ -1389,7 +1321,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 
 <!-- p. 70 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \366. Bien que les comptes clos au 31 décembre 2005 de la section générale de la Caisse des dépôts et consignations – qui avaient servi à sa valorisation initiale dans les comptes de l’Etat de 2006 – aient été retraités depuis en normes IAS-IFRS, conduisant à une revalorisation de 7,6 Md€, aucune modification de sa valeur historique n’est intervenue dans les comptes de l’Etat au 31 décembre 2011.
 
@@ -1409,7 +1340,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 
 <!-- p. 71 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 73 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \374. Par ailleurs, depuis 2008, la section du Fonds d’épargne est intégrée dans les comptes de l’Etat indistinctement avec la section générale de la Caisse des dépôts et consignations, formant une unique participation d’une valeur totale de 24,5 Md€.
 
@@ -1431,7 +1361,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 
 <!-- p. 72 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 (FMESPP), qui ne détient pas de personnalité morale et dont l’ensemble des décisions de gestion sont prises par l’Etat.
 
@@ -1455,7 +1384,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 
 <!-- p. 73 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 75 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \392. Les C2D ne sont toujours pas comptabilisés conformément à leur nature dans les comptes de l'Etat. Le traitement retenu par le producteur des comptes consiste à déprécier la créance que l’Etat détient sur le pays tiers, dont il considère que la dette est annulée.
 
@@ -1475,7 +1403,6 @@ Les participations non contrôlées par l’Etat et les autres immobilisations f
 
 <!-- p. 74 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 77 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 #### 7 - Le patrimoine immobilier
 
@@ -1495,7 +1422,6 @@ Le recensement du patrimoine immobilier
 
 <!-- p. 75 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \406. Il est indispensable de les mettre en cohérence complète, à chaque clôture, avec l’inventaire comptable tenu dans Chorus RE-FX, pour assurer l’exhaustivité du recensement du parc immobilier dans les comptes de l’Etat.
 
@@ -1511,7 +1437,6 @@ Le recensement du patrimoine immobilier
 
 <!-- p. 76 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 79 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 La valorisation du parc immobilier
 
@@ -1531,7 +1456,6 @@ La valorisation du parc immobilier
 
 <!-- p. 77 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \419. La méthode de l’actualisation, qui concerne des biens représentant 68 % de la valeur totale du parc au 31 décembre 2011, s’appuie sur des coefficients trop peu nombreux pour tenir compte des évolutions locales du marché immobilier et de la diversité du patrimoine immobilier de l’Etat.
 
@@ -1551,7 +1475,6 @@ La valorisation du parc immobilier
 
 <!-- p. 78 -->
 <!-- entete-page: MOTIVATIONS DETAILLEES DE LA POSITION DE LA COUR 81 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \427. Le parc immobilier spécifique, qui représente 25 % de la valeur totale du parc immobilier au 31 décembre 2011, est, dans certains cas, évalué en valeur de marché, alors même que celle-ci n’est pas directement observable, ou, dans d’autres cas, à l’euro symbolique alors même que les biens concernés ont un potentiel de service et une valeur mesurables.
 
@@ -1568,7 +1491,6 @@ La valorisation du parc immobilier
 \433. Les éléments probants à l’appui de cette valorisation ayant été fournis dans des délais trop tardifs, la Cour n’a pas été en mesure de les examiner et de se prononcer avec une assurance raisonnable sur la pertinence et la justesse de cette valorisation.
 
 <!-- p. 79 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 ## III - Compte rendu des vérifications
 
@@ -1586,7 +1508,6 @@ La valorisation du parc immobilier
 
 <!-- p. 80 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \439. Plusieurs sujets, nouveaux ou déjà suivis, ont donné lieu, cette année, à vérification, parmi lesquels la réforme de la taxe professionnelle, le prêt à la Grèce et la mise en place du Fonds européen de stabilité financière, le plan relatif aux investissements d’avenir, la comptabilisation des hôpitaux dans les comptes de l’Etat, le classement dans ses comptes de la Caisse des dépôts et consignations, le traitement comptable de dispositifs de pension ou d’indemnisation spécifiques à la charge de l’Etat, etc.
 
@@ -1595,7 +1516,6 @@ La valorisation du parc immobilier
 \441. Enfin, l’exercice 2011 se caractérise par la présentation, pour la deuxième fois, d’une information comparative retraitée (comptes « pro forma ») sur les deux années précédentes (2010 et 2009).
 
 <!-- p. 81 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 COMPTE RENDU DES VERIFICATIONS 85
 
@@ -1619,7 +1539,6 @@ COMPTE RENDU DES VERIFICATIONS 85
 
 <!-- p. 82 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \448. Le ministère de l’économie, des finances et de l’industrie et celui du budget, des comptes publics et de la réforme de l’Etat ont, en outre, fait l’objet de vérifications appropriées pour les procédures qui sont de leur seul ressort (dette financière et instruments financiers à terme, trésorerie, participations non contrôlées et autres immobilisations financières, garanties données par l’Etat).
 
@@ -1634,7 +1553,6 @@ COMPTE RENDU DES VERIFICATIONS 85
 \453. Par ailleurs, les plans d’actions mis en œuvre suite aux audits des applications CEP (tenue des comptes de dépôt des correspondants du Trésor) et Hélios (tenue de la comptabilité des collectivités territoriales) ont fait l’objet d’un suivi spécifique.
 
 <!-- p. 83 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 COMPTE RENDU DES VERIFICATIONS 87
 
@@ -1651,7 +1569,6 @@ comportant 214 recommandations ;
 de la préparation des comptes et des vérifications déjà opérées, paraissaient devoir donner lieu à un examen particulier ou à une action des secrétaires généraux des ministères concernés et qui contenaient environ 500 recommandations, débouchant après contradiction sur une note d’évaluation de la comptabilité par ministère.
 
 <!-- p. 84 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 COMPTE RENDU DES VERIFICATIONS 89
 
@@ -1675,7 +1592,6 @@ COMPTE RENDU DES VERIFICATIONS 89
 
 <!-- p. 85 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 \461. Les données issues de la comptabilité générale ont également fait l’objet d’analyse informatisées, conduites en collaboration avec la Mission doctrine comptable et contrôle interne comptable (MDCCIC) de la DGFiP, sur la totalité des comptes de gestion des postes comptables centralisateurs. L’objectif de ces travaux a consisté à collecter des éléments probants permettant d'obtenir une assurance raisonnable quant à la qualité et à l'intégrité de l'information issue de l'application CGL.
 
@@ -1688,7 +1604,6 @@ COMPTE RENDU DES VERIFICATIONS 89
 \465. Un suivi des réserves ou parties de réserves sur les comptes de l’Etat de 2009, levées sur ceux de 2010, a également été réalisé, concernant, notamment, l’intégration des concessions de force hydraulique aux comptes de l’Etat, le traitement comptable de la concession de transport d’électricité attribuée à la société Réseau de transport d’électricité (RTE), les engagements de l’Etat vis-à-vis de l’établissement public Réseau ferré de France (RFF) et ceux
 
 <!-- p. 86 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 COMPTE RENDU DES VERIFICATIONS 91
 
@@ -1712,7 +1627,6 @@ qu’il supporte au titre de l’allocation aux adultes handicapés (AAH) et des
 
 <!-- p. 87 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p087-t191 pages=87 -->
 | En Md€ | Incidence des corrections comptabilisées › Amélioration | Incidence des corrections comptabilisées › Dégradation | Incidence des corrections comptabilisées › Net |
@@ -1731,7 +1645,6 @@ qu’il supporte au titre de l’allocation aux adultes handicapés (AAH) et des
 \475. Le rapport en vue de la certification (motivations détaillées de la position) a été contredit avec tous les ministères pour la ou les parties les concernant et a donné lieu à audition des directeurs d’administration centrale principalement concernés le 2 mai 2012 devant la formation interchambres « Exécution du budget et comptes de l’Etat ».
 
 <!-- p. 88 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 ## Annexe : Etats financiers de l’Etat de 2011
 
@@ -1743,10 +1656,9 @@ Le compte général de l’Etat, arrêté par le ministre du budget, des comptes
 
 <!-- p. 89 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p089-t267 pages=89 -->
-Le bilan au 31 décembre 2011
+- **Titre** : Le bilan au 31 décembre 2011
 
 | En M€ | 31/12/2011 › Brut | 31/12/2011 › Amortissements Dépréciations | 31/12/2011 › Net | 31/12/2010 Retraité Net | 31/12/2009 Retraité Net |
 | --- | --- | --- | --- | --- | --- |
@@ -1801,12 +1713,11 @@ Le bilan au 31 décembre 2011
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 ANNEXE – ÉTATS FINANCIERS DE L’ETAT DE 2011 95
 
 <!-- tableau id=p090-t263 pages=90 -->
-Le compte de résultat de 2011 : tableau des charges nettes
+- **Titre** : Le compte de résultat de 2011 : tableau des charges nettes
 
 | En M€ | 2011 | 2010 retraité | 2009 retraité |
 | --- | --- | --- | --- |
@@ -1852,10 +1763,9 @@ Le compte de résultat de 2011 : tableau des charges nettes
 
 <!-- p. 91 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p091-t282 pages=91 -->
-Le compte de résultat de 2011 : tableau des produits régaliens nets et tableau de détermination du solde des opérations de l’exercice
+- **Titre** : Le compte de résultat de 2011 : tableau des produits régaliens nets et tableau de détermination du solde des opérations de l’exercice
 
 | En M€ | 2011 | 2010 retraité | 2009 retraité |
 | --- | --- | --- | --- |
@@ -1890,12 +1800,11 @@ Le compte de résultat de 2011 : tableau des produits régaliens nets et tableau
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Certification des comptes de l'Etat exercice 2011 – mai 2012 -->
 
 ANNEXE – ÉTATS FINANCIERS DE L’ETAT DE 2011 97
 
 <!-- tableau id=p092-t263 pages=92 -->
-Le tableau des flux de trésorerie de 2011
+- **Titre** : Le tableau des flux de trésorerie de 2011
 
 | EN M€ | 2011 | 2010 retraité | 2009 retraité |
 | --- | --- | --- | --- |

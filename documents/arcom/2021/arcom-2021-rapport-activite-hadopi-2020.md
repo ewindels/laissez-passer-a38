@@ -94,7 +94,6 @@ errata: []
 ###### et
 
 <!-- p. 2 -->
-<!-- pied-page: • 2 Rapport d’activité 2020 • 3 -->
 
 ##### Sommaire
 
@@ -197,7 +196,6 @@ LA NOUVELLE CAMPAGNE DE COMMUNICATION EN FAVEUR DE L’OFFRE LÉGALE 18
 ###### Préfigurer l’ARCOM
 
 <!-- p. 3 -->
-<!-- pied-page: • 4 Rapport d’activité 2020 • 5 -->
 
 Ces chiffres à eux seuls attestent du manque de fon-dement des virulentes critiques émises par le passé quant à l’utilité même de l’Hadopi et du succès des méthodes employées qui, contribuant grandement depuis plus d’une décennie à l’éducation du public au respect des droits d’auteur, ont inversé vers le bas le sens de la courbe du nombre des actes de piratage.
 
@@ -314,7 +312,6 @@ La transposition de la directive permet ainsi notam-ment aux créateurs d’obte
 ###### L’Hadopi a émis un avis favorable sur ce projet de loi qui reprend, pour l’essentiel, la majeure partie de ses préconisations.
 
 <!-- p. 4 -->
-<!-- pied-page: • 6 Rapport d’activité 2020 • 7 -->
 
 ### La vie des instances collégiales
 
@@ -355,7 +352,6 @@ Je salue à cet égard l’action conjuguée de MM. Maistre et Rapone qui ont su
 Une telle fusion atteste de l’incontestable expertise technique acquise par l’Hadopi et reconnue par les pouvoirs publics au cours de cette dernière décen-nie en matière de défense du droit d’auteur. Un tel savoir-faire sera plus amplement mis au service de l’intérêt général car il contribuera à la détection
 
 <!-- p. 5 -->
-<!-- pied-page: • 8 Rapport d’activité 2020 • 9 -->
 
 1 2 3 4 5 6 7 8 9
 
@@ -464,7 +460,6 @@ Nommée en qualité de membre titulaire sur proposition conjointe des ministres 
 *Myriam Benlolo-Carabot a été nommée en remplacement de Madame Sophie-Justine Lieber, membre démissionnaire.
 
 <!-- p. 6 -->
-<!-- pied-page: • 10 Rapport d’activité 2020 • 11 -->
 
 ### Les temps forts
 
@@ -715,7 +710,6 @@ HAUTE AUTORITÉ POUR LA DIFFUSION DES ŒUVRES ET LA PROTECTION DES DROITS SUR IN
 ###### À l’invitation de Cédric Roussel, député et président du groupe
 
 <!-- p. 7 -->
-<!-- pied-page: • 12 Rapport d’activité 2020 • 13 -->
 
 les fournisseurs de services de partage de contenus en ligne et les titulaires de droits. L’Hadopi, réunie en collège le 10 septembre 2020, a adopté sa contribution à cette consultation qui souligne l’importance d’une mise en œuvre ambitieuse de l’article 17 de la directive sur le droit d’auteur et les droits voisins dans le marché unique numérique.
 
@@ -1064,7 +1058,6 @@ la licéité, comme les plateformes de partage de contenus ou les réseaux socia
 Néanmoins, les sites manifestement contrefaisants bénéficient d’une visibilité quasiment équivalente à celle de l’offre légale : un tiers (31 %) des liens proposés en premier résultat
 
 <!-- p. 8 -->
-<!-- pied-page: • 14 Rapport d’activité 2020 • 15 -->
 
 8
 
@@ -1283,7 +1276,6 @@ Désormais, et depuis 2015, la croissance du marché est tirée par la progressi
 [^1]: 1 330 1 445
 
 <!-- p. 9 -->
-<!-- pied-page: • 16 Rapport d’activité 2020 • 17 -->
 
 ### Focus 2020, l’année du confinement
 
@@ -1416,7 +1408,6 @@ de l’Hadopi 1 847 dossiers transmis à l’autorité judiciaire
 ###### distanciel
 
 <!-- p. 10 -->
-<!-- pied-page: • 18 Rapport d’activité 2020 • 19 -->
 
 ### La nouvelle campagne de communication en faveur de l’offre légale
 
@@ -1497,7 +1488,6 @@ Découvrez plus de 450 offres légales sur hadopi.fr
 Avec le soutien du
 
 <!-- p. 11 -->
-<!-- pied-page: • 20 Rapport d’activité 2020 • 21 -->
 
 # Bilan d’activité
 
@@ -1788,7 +1778,6 @@ Les missions confiées à l’Hadopi traduisent la volonté du législateur d’
 78
 
 <!-- p. 12 -->
-<!-- pied-page: • 22 Rapport d’activité 2020 • 23 -->
 
 ### Accompagner les internautes vers des usages responsables
 
@@ -1877,7 +1866,7 @@ sem. 6
 sem. 8
 
 <!-- tableau id=p012-t407 pages=12 -->
-sem. 1
+- **Titre** : sem. 1
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1912,7 +1901,6 @@ Si les effets de catalyseur de la consommation de biens culturels se sont émous
 1 Consommateurs illicites d’au moins un bien parmi musique, films, séries TV, jeux vidéo, livres et presse.
 
 <!-- p. 13 -->
-<!-- pied-page: • 24 Rapport d’activité 2020 • 25 -->
 
 ###### Évolution de la nature de la consommation de biens culturels auprès des illicites
 
@@ -1951,7 +1939,7 @@ sem. 6
 sem. 8
 
 <!-- tableau id=p013-t121 pages=13 -->
-sem. 1
+- **Titre** : sem. 1
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2020,7 +2008,7 @@ sem. 6
 sem. 8
 
 <!-- tableau id=p013-t396 pages=13 -->
-sem. 1
+- **Titre** : sem. 1
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2072,7 +2060,6 @@ significatives à 95 % avec la vague précédente
 ###### culturels
 
 <!-- p. 14 -->
-<!-- pied-page: • 26 Rapport d’activité 2020 • 27 -->
 
 L’offre légale s’est néanmoins durablement installée dans les usages : le panier moyen consacré aux dépenses culturelles et le nombre d’abonnés sont caractérisés par une augmentation impor-tante en 2020. La consommation payante est en forte progression et concerne désormais 59 % des consommateurs, pour un panier mensuel moyen de 30 €, le prix apparaissant en parallèle de moins en moins comme un frein à la consommation légale. Par ailleurs, le taux d’abonnés à une offre culturelle continue d’augmenter pour concerner près de deux tiers des internautes (62 % contre 56 % en 2019).
 
@@ -2283,7 +2270,6 @@ Enfin, la télévision continue de jouer un rôle impor-tant dans la mise en val
 [^96]: 96 € 207 € 87 € 93 € 91 € 108 € Budget total (à partir de 0 €)
 
 <!-- p. 15 -->
-<!-- pied-page: • 28 Rapport d’activité 2020 • 29 -->
 
 ###### Sources utilisées pour découvrir de la musique
 
@@ -2311,10 +2297,8 @@ Base : internautes déclarant écouter de la musique
 
 Dans le cadre de sa mission d’encourage-ment au développement de l’offre légale prévue par les articles L. 331-13 et L. 331-23 du code de la propriété intellectuelle, l’Hadopi a développé deux types d’action en vue de répondre aux difficul-tés que les internautes sont susceptibles de rencon-trer pour accéder à l’offre légale : recenser cette offre et permettre aux internautes de signaler des œuvres introuvables au sein de cette offre.
 
-###### Évolution du nombre de sites et services référencés de 2013 à 2020
-
 <!-- tableau id=p015-t229 pages=15 -->
-Évolution du nombre de sites et services référencés de 2013 à 2020
+- **Titre** : Évolution du nombre de sites et services référencés de 2013 à 2020
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2352,7 +2336,7 @@ Jeu vidéo
 Les plateformes de streaming proposent de nom-breux outils permettant la découverte de musique, comme des recommandations ou des playlists prédéfinies basées sur les contenus déjà écoutés, des propositions issues d’une éditorialisation du service ou des playlists créées par d’autres utilisateurs. Ces services sont plébiscités par les utilisateurs, qu’ils paient ou non un abonnement : 82 % d’entre eux les utilisent et 68 % d’entre eux trouvent les recommandations variées.
 
 <!-- tableau id=p015-t354 pages=15 -->
-Podcast
+- **Titre** : Podcast
 
 |  |
 | --- |
@@ -2402,7 +2386,6 @@ La rémunération des artistes sur les plateformes de streaming demeure, quant �
 21 %
 
 <!-- p. 16 -->
-<!-- pied-page: • 30 Rapport d’activité 2020 • 31 -->
 
 S’agissant en second lieu de l’aide à la recherche d’œuvres introuvables, l’Hadopi continue de recevoir, via son service en ligne de signalement des œuvres introuvables, des demandes d’internautes ne par-venant pas à trouver de manière légale les œuvres auxquelles ils souhaitent accéder. Elle y répond en orientant ces internautes vers des sites licites ou en sensibilisant les ayants droit sur l’indisponibilité de certaines œuvres.
 
@@ -2507,7 +2490,6 @@ Plus en détail, il est notamment observé que lors de la recherche d’un film 
 ###### Ce taux est également plus élevé pour les services par abonnement : c’est particulièrement le cas pour les offres par abonnement de films, de séries et
 
 <!-- p. 17 -->
-<!-- pied-page: • 32 Rapport d’activité 2020 • 33 -->
 
 ###### Licéité des plateformes résultant de la recherche
 
@@ -2697,10 +2679,8 @@ C’est particulièrement le cas pour les mots strea-ming gratuit, torrent et st
 
 Cette plus forte intensité des pratiques s’est aussi observée durant le premier confinement du prin-temps 2020. La dernière vague du Baromètre de la consommation durant le premier confinement, réalisé par l’Hadopi, montre bien, en mai 2020, des niveaux de consommation supérieurs à la moyenne, quel que soit le bien concerné.
 
-###### Une augmentation des usages pendant le confinement - Résultats mai 2020
-
 <!-- tableau id=p017-t446 pages=17 -->
-Une augmentation des usages pendant le confinement - Résultats mai 2020
+- **Titre** : Une augmentation des usages pendant le confinement - Résultats mai 2020
 
 |  | Ensemble | 15-24 ans |
 | --- | --- | --- |
@@ -2722,7 +2702,6 @@ Les jeunes internautes âgés de 15 à 24 ans pré-sentent le niveau de pratique
 De manière générale, 97 % des 15-24 ans sont consommateurs d’au moins un bien culturel déma-térialisé, plus que les 25-39 ans (90 %) – les plus de 40 ans présentant un taux de dématérialisation moins fort avec seulement 80 % des 40-59 ans et 72 % des plus de 60 ans ayant des pratiques culturelles dématérialisées.
 
 <!-- p. 18 -->
-<!-- pied-page: • 34 Rapport d’activité 2020 • 35 -->
 
 Cette pratique des usages dématérialisés se traduit aussi par une plus forte propension à payer en ligne : 82 % des 15-24 ans ont souscrit à au moins un abonnement payant en ligne en 2020, contre 62 % pour l’ensemble de la population, portant leur panier annuel moyen à 37 € (30 € en moyenne, au premier euro dépensé).
 
@@ -2801,7 +2780,6 @@ Réalisé en partenariat avec la Société civile des auteurs multimédias (Scam
 2 Baromètre de la consommation de biens culturels dématérialisés 2020, Hadopi.
 
 <!-- p. 19 -->
-<!-- pied-page: • 36 Rapport d’activité 2020 • 37 -->
 
 les ressources pédagogiques qu’elle a développé à destination de la communauté éducative mais éga-lement d’échanger avec les formateurs des modes d’accès des œuvres en ligne et de l’offre légale.
 
@@ -2860,7 +2838,6 @@ Organisé autour de quatre thématiques : respect de la création, vie privée
 Comme chaque année depuis quatre ans, les équipes de l’Hadopi ont dispensé à l’automne 2020 une formation aux formateurs de l’association e-Enfance. Cette association mène des actions de sensibilisation contre les dangers d’internet desti-nées aux parents, professionnels, et au jeune public. Elle est l’occasion pour l’Hadopi de revenir sur plu-sieurs sujets, que ce soit les notions du droit d’auteur,
 
 <!-- p. 20 -->
-<!-- pied-page: • 38 Rapport d’activité 2020 • 39 -->
 
 ### Réguler les mesures techniques de protection et d’identification
 
@@ -2923,7 +2900,6 @@ Le Collège, après avoir souligné l’intérêt des solu-tions dites de « d
 ###### Dans le cadre du processus législatif de transposi-tion de la directive UE 2019/790 du 17 avril 2019, la loi n° 2020-1508 du 3 décembre 2020 portant
 
 <!-- p. 21 -->
-<!-- pied-page: • 40 Rapport d’activité 2020 • 41 -->
 
 ### Protéger les droits des créateurs sur les réseaux pair à pair : la réponse graduée
 
@@ -2974,7 +2950,6 @@ Les efforts de l’Hadopi pour mettre fin aux pratiques illicites de pair à pai
 4 Plus globalement, le piratage (tous usages confondus) concerne encore aujourd’hui plus de 11 millions d’internautes chaque mois, générant un manque à gagner estimé par l’Hadopi à plus d’un milliard d’euros pour les secteurs audiovisuel et sportif, mais également une perte de recettes fiscales de 332 millions d’euros pour l’État et une destruction de 2 650 emplois pour les filières concernées. Le streaming et le téléchargement direct se maintiennent à des niveaux élevés, tandis que de nouvelles pratiques, comme l’IPTV illicite et le live streaming, connaissent une progression notable.
 
 <!-- p. 22 -->
-<!-- pied-page: • 42 Rapport d’activité 2020 • 43 -->
 
 ###### LA RÉPONSE GRADUÉE : UNE PROCÉDURE D’AVERTISSEMENTS SUCCESSIFS AVANT SANCTION PÉNALE
 
@@ -3035,7 +3010,6 @@ En cas de nouvelle constatation des faits dans les 12 mois suivant la date de pr
 La CPD peut décider de transmettre les dossiers à la justice en cas d’échec de la phase pédagogique de la réponse graduée Examen par la CPD
 
 <!-- p. 23 -->
-<!-- pied-page: • 44 Rapport d’activité 2020 • 45 -->
 
 ###### UN ENVIRONNEMENT JURIDIQUE SÉCURISÉ
 
@@ -3092,7 +3066,6 @@ En pratique, depuis le lancement de la procédure de réponse graduée, la Commi
 10 Article L. 331-21 du code de la propriété intellectuelle, alinéas 3 et 4, en vigueur avant le 31 décembre 2020 : « Ils peuvent, pour les nécessités de la procédure, obtenir tous documents, quel qu’en soit le support, y compris les données conservées et traitées par les opérateurs de communications électroniques en application de l’article L. 34-1 du code des postes et des communications électroniques et les prestataires mentionnés aux 1 et 2 du I de l’article 6 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique. Ils peuvent également obtenir copie des documents mentionnés à l’alinéa précédent. »
 
 <!-- p. 24 -->
-<!-- pied-page: • 46 Rapport d’activité 2020 • 47 -->
 
 En se prononçant ainsi, le Conseil a donc conforté le dispositif de réponse graduée actuel quant à la nature et à l’étendue des données à caractère personnel effectivement collectées auprès des FAI et reconnu ainsi leur conformité à la finalité poursuivie11.
 
@@ -3169,7 +3142,6 @@ Cette vérification est également utilisée lorsqu’une lettre de notification
 15 Voir en ce sens les délais de conservation figurant en annexe (Déroulement de la procédure de réponse graduée).
 
 <!-- p. 25 -->
-<!-- pied-page: • 48 Rapport d’activité 2020 • 49 -->
 
 ###### Chiffres clés de la réponse graduée
 
@@ -3420,7 +3392,6 @@ Source : Hadopi
 [^100]: 100 000
 
 <!-- p. 26 -->
-<!-- pied-page: • 50 Rapport d’activité 2020 • 51 -->
 
 ###### Le maintien indispensable d’une action dissuasive dans un contexte difficile pour la protection du droit d’auteur
 
@@ -3458,17 +3429,15 @@ L’Hadopi a également poursuivi sa participation en 2020 aux travaux de la «�
 
 ###### courriels reçus
 
-###### Typologie des demandes reçues
-
 <!-- tableau id=p026-t443 pages=26 -->
-Typologie des demandes reçues
+- **Titre** : Typologie des demandes reçues
 
 |  |
 | --- |
 | \+ de 200 000 appels reçus |
 | \+ de 50 000 courriers postaux reçus |
 
-Source : Hadopi
+- **Source** : Hadopi
 <!-- /tableau -->
 
 ###### Demande de détails d’œuvres
@@ -3477,10 +3446,8 @@ Source : Hadopi
 
 Or, l’année 2020 marque encore une nette dimi-nution des saisines des ayants droit. Cette baisse résulte d’une pluralité de facteurs, tels que la trans-formation des usages en matière de consommation d’œuvres culturelles sur internet, l’accélération de la diffusion des offres légales pendant l’année écoulée ou encore une utilisation croissante de solutions de contournement (type VPN) par les internautes.
 
-###### Répartition des volumes de traitement des saisines entre 2016 et 2020
-
 <!-- tableau id=p026-t498 pages=26 -->
-Répartition des volumes de traitement des saisines entre 2016 et 2020
+- **Titre** : Répartition des volumes de traitement des saisines entre 2016 et 2020
 
 |  |  |
 | --- | --- |
@@ -3508,7 +3475,6 @@ Les échanges entre l’Hadopi et les internautes révèlent fréquemment, de la
 [^5]: 5 000 000
 
 <!-- p. 27 -->
-<!-- pied-page: • 52 Rapport d’activité 2020 • 53 -->
 
 Dans ses échanges avec les usagers, la Commis-sion rappelle par ailleurs au titulaire d’abonnement que ce ne sont pas les faits de contrefaçon en eux-mêmes qui leur sont reprochés, mais le man-quement à l’obligation légale qui pèse sur eux de veiller à ce que leur accès à internet ne soit pas utilisé, par eux-mêmes ou par un tiers, pour mettre à disposition des œuvres protégées sur les réseaux pair à pair.
 
@@ -3621,7 +3587,6 @@ pagnement de personnes morales ne faisant pas l’objet d’une procédure de r�
 Consciente du fait que les problématiques rencon-trées par les professionnels mettant à disposition leur connexion internet au profit de nombreux uti-lisateurs sont différentes de celles des particuliers, l’Hadopi a fait le choix de mettre en place, dès 2014, un accompagnement spécifique pour ce public à travers la création d’un pôle dédié.
 
 <!-- p. 28 -->
-<!-- pied-page: • 54 Rapport d’activité 2020 • 55 -->
 
 ###### Exemple de suivi professionnel : le Groupe SOS
 
@@ -3747,7 +3712,6 @@ Le Groupe serait également intéressé d’opé-rer une transversalité des act
 [^1]: 1 000
 
 <!-- p. 29 -->
-<!-- pied-page: • 56 Rapport d’activité 2020 • 57 -->
 
 ###### mation illicite du fait du confinement20, pourtant en baisse constante depuis plus de 3 ans21 (cf. p.22).
 
@@ -3843,10 +3807,8 @@ Le procureur de la République est tenu, en appli-cation de l’article R. 331-4
 
 50
 
-###### Panorama des suites pénales portées à la connaissance de l’Hadopi en 2020
-
 <!-- tableau id=p029-t508 pages=29 -->
-Panorama des suites pénales portées à la connaissance de l’Hadopi en 2020
+- **Titre** : Panorama des suites pénales portées à la connaissance de l’Hadopi en 2020
 
 | 660 suites pénales | 660 suites pénales |
 | --- | --- |
@@ -3883,16 +3845,13 @@ Panorama des suites pénales portées à la connaissance de l’Hadopi en 2020
 [^10]: 10 %
 
 <!-- p. 30 -->
-<!-- pied-page: • 58 Rapport d’activité 2020 • 59 -->
 
 ###### de l’infraction ou de contribuer au classement de l’auteur. Dans ce cadre, le choix de procéder à un rappel à la loi reste privilégié.
 
 ###### Détail des mesures répressives portées
 
-###### à la connaissance de l’Hadopi en 2020
-
 <!-- tableau id=p030-t092 pages=30 -->
-à la connaissance de l’Hadopi en 2020
+- **Titre** : à la connaissance de l’Hadopi en 2020
 
 | 520 mesures répressives | 520 mesures répressives |
 | --- | --- |
@@ -3945,7 +3904,6 @@ Enfin, l’Hadopi a poursuivi ses démarches auprès du ministère de la Justice
 30 Sur la période s’étendant du 1er janvier 2019 au 12 avril 2021, les personnes qui ont accepté une composition pénale en tant qu’alternative aux poursuites ou celles qui ont été déclarées coupables de la contravention de négligence caractérisée ou du délit de contrefaçon et qui ont été condamnées à réparer le préjudice subi par les ayants droit victimes, l’ont été en moyenne à hauteur de 370 € au titre des dommages et intérêts, tous ayants droit confondus.
 
 <!-- p. 31 -->
-<!-- pied-page: • 60 Rapport d’activité 2020 • 61 -->
 
 ### Renforcer la lutte contre les services illicites
 
@@ -3986,7 +3944,6 @@ En vue d’appréhender la nature évolutive et pro-téiforme des services illic
 Afin de contourner ses obstacles, les analyses juri-diques de la Commission européenne (développées lors de l’élaboration du « Memorandum of Unders-tanding on online advertising and IPR » signé au niveau européen le 25 juin 2018) invitent désormais à prévoir des restrictions et des garde-fous pour éviter que des acteurs privés puissent être regar-dés comme étant juges du caractère contrevenant de sites. Il ressort du rapport publié en août 2020 par la Commission européenne sur la première année de mise en œuvre de cet accord que les actions conduites pourraient, à l’avenir, être conduites en coopération avec les autorités nationales ou internationales chargées d’établir des listes de services illicites. L’initiative « WIPO ALERT » récemment lancée par l’Organisation mondiale de la propriété intellectuelle (OMPI), visant à créer une base de données centralisée listant les sites contrefaisants référencés à travers le monde aux fins de la mettre à disposition des acteurs de la publicité en ligne, entend également réserver un rôle crucial aux autorités publiques. En effet, la liste sera créée à partir des contributions des orga-nismes autorisés des États membres, au premier rang duquel figurent les autorités publiques locales.
 
 <!-- p. 32 -->
-<!-- pied-page: • 62 Rapport d’activité 2020 • 63 -->
 
 illicites dans le cadre de l’établissement d’une liste des services portant atteinte de manière grave et répétée au droit d’auteur. Elle a néanmoins alerté le Gouvernement sur le fait que la publication d’une liste de sites et de services illicites devait s’inscrire dans une politique publique globale, coordon-née, agile et ambitieuse en matière de lutte contre le piratage. À ce titre, elle a souligné qu’il apparaîtrait utile que l’Autorité puisse se consacrer en amont à l’élaboration de standards juridico-techniques qui permettront de simplifier les modalités de carac-térisation des sites et services illicites, notamment en cas d’évolution des technologies et des usages.
 
@@ -4053,7 +4010,6 @@ Il serait également fort utile de pouvoir conclure des accords avec des acteurs
 31 Avis de l’Hadopi du 24 octobre 2019 sur le projet de loi relatif à la communication audiovisuelle et à la souveraineté culturelle à l’ère numérique.
 
 <!-- p. 33 -->
-<!-- pied-page: • 64 Rapport d’activité 2020 • 65 -->
 
 internet est justifié, par exemple lorsque ce dernier est dédié à une activité illicite. Ces mesures peuvent toutefois être contournées par les opérateurs de sites illicites, d’une part, et par les internautes, d’autre part. Il convient donc d’examiner comment il serait possible d’agir à ces deux niveaux pour que les mesures de blocage conservent toute leur efficacité.
 
@@ -4172,7 +4128,6 @@ Proxy
 Internaute
 
 <!-- p. 34 -->
-<!-- pied-page: • 66 Rapport d’activité 2020 • 67 -->
 
 Les réflexions sur l’implication de certains services de système de noms de domaine pour lutter contre le contournement de mesures de blocage par les internautes
 
@@ -4243,7 +4198,6 @@ Dans ce contexte, la possibilité de demander aux acteurs proposant des services
 42 Considérant 27.
 
 <!-- p. 35 -->
-<!-- pied-page: • 68 Rapport d’activité 2020 • 69 -->
 
 l’architecture logique sous-jacente et le bon fonc-tionnement de l’internet, y compris les fonctions techniques accessoires ». Ce considérant ne précise cependant pas comment pourraient être qualifiés ces services. Dans la mesure où seulement trois catégories de services sont envisagés à cet égard (« simple transport », « mise en cache » ou « héber-gement »), ceux-ci pourraient être assimilés aux services de « simple transport » comme les fournis-seurs d’accès à internet.
 
@@ -4319,7 +4273,6 @@ Il est, pour autant, possible de percevoir en 2020 la dynamique de progression d
 45 Le report déclaré des internautes ayant consommé des contenus sportifs illicites est de 32 % chez des amis, dans un bar ou un lieu public, soit des modes de consommation gratuits dont la licéité n’est pas connue.
 
 <!-- p. 36 -->
-<!-- pied-page: • 70 Rapport d’activité 2020 • 71 -->
 
 Une étude quantitative publiée par l’Hadopi en mai 2019 indique que 24 % des internautes regardent des programmes en direct de façon illicite. S’agis-sant plus spécifiquement des contenus sportifs, une autre étude publiée par l’Hadopi et le CSA en mars 2020 estime que 17 % des internautes regardent des programmes sportifs en ligne de façon illicite. Or, ces services illicites sont une source de dom-mages persistants pour l’industrie culturelle et l’économie du sport, les fédérations et le sport ama-teur étant financés en grande partie par les droits de diffusion télévisuelle.
 
@@ -4376,7 +4329,6 @@ Des propositions en ce sens sont d’ailleurs actuel-lement discutées au Parlem
 ###### En France, les organisateurs de manifestations sportives ne disposent, en l’état du droit, d’aucune procédure judiciaire ad hoc pour obtenir directement
 
 <!-- p. 37 -->
-<!-- pied-page: • 72 Rapport d’activité 2020 • 73 -->
 
 ### Responsabiliser les plateformes
 
@@ -4439,7 +4391,6 @@ Ce rapport est, à l’échelle internationale, la pre-mière étude synthétiqu
 ###### 47 https://hadopi.fr/sites/default/files/sites/default/files/ckeditor_files/Rapport_CSPLA_Hadopi_CNC%20Outils_de_reconnais-sance_VF.pdf
 
 <!-- p. 38 -->
-<!-- pied-page: • 74 Rapport d’activité 2020 • 75 -->
 
 ###### UN RÔLE D’ÉVALUATION ET
 
@@ -4528,7 +4479,6 @@ Cette consultation s’inscrivait dans le prolonge-ment des orientations politiq
 ###### 48 https://www.hadopi.fr/sites/default/files/sites/default/files/ckeditor_files/2021_01_19_Rapport_CSPLA_Hadopi_CNC_Outils_ de_reconnaissance.pdf
 
 <!-- p. 39 -->
-<!-- pied-page: • 76 Rapport d’activité 2020 • 77 -->
 
 ###### « Façonner l’avenir numérique de l’Europe » du 19 février 2020 qui repose sur deux grands piliers :
 
@@ -4601,7 +4551,6 @@ Le Collège de l’Hadopi a également mis en exergue, de manière plus large et
 ###### lions d’utilisateurs actifs mensuels dont la Com-
 
 <!-- p. 40 -->
-<!-- pied-page: • 78 Rapport d’activité 2020 • 79 -->
 
 ### Préfigurer et préparer la création de l’ARCOM
 
@@ -4642,7 +4591,6 @@ Le comité stratégique (CoStrat) est composé des présidents des deux institut
 ###### La conduite opérationnelle des travaux de la mission est assurée par un comité de pilotage, composé du directeur général du CSA et la secrétaire générale
 
 <!-- p. 41 -->
-<!-- pied-page: • 80 Rapport d’activité 2020 • 81 -->
 
 ## Coopération institutionnelle et internationale
 
@@ -4823,7 +4771,6 @@ Depuis 2019, l’Hadopi a fait du renforcement de ses coopérations institutionn
 ###### es
 
 <!-- p. 42 -->
-<!-- pied-page: • 82 Rapport d’activité 2020 • 83 -->
 
 ### Poursuivre le dialogue avec les acteurs publics nationaux
 
@@ -4900,7 +4847,6 @@ Symboles du rapprochement de l’Hadopi et du CSA tout au long de cette année 2
 ###### Le 12 février, à l’invitation de Cédric Roussel, député et président du groupe d’études sur l’écono-
 
 <!-- p. 43 -->
-<!-- pied-page: • 84 Rapport d’activité 2020 • 85 -->
 
 mie du sport de l’Assemblée nationale, le président de l’Hadopi, Denis Rapone, a participé à une table ronde consacrée à la lutte contre le piratage des retransmissions de manifestations sportives. Étaient également présents Didier Quillot, pré-sident de la Ligue de Football Professionnel (LFP), Christophe Witchitz, directeur des affaires publiques de Canal+, Anthony Colombani, direc-teur des affaires publiques de Bouygues Telecom, et Eva Dreyer, responsable protection des contenus et divertissements pour la zone Europe, Afrique et Moyen-Orient de Google. Le président a détaillé les propositions de l’Hadopi pour lutter contre ce phénomène du piratage sportif et précisé que « le rôle de l’Autorité publique et la coopération entre acteurs privés seront déterminants dans cette lutte ».
 
@@ -4948,7 +4894,6 @@ Le 14 octobre, le président Denis Rapone a rencontré Jean-Luc Videlaine, direc
 Le 8 septembre, le président et deux membres du collège, Alain Lequeux et Bernard Tranchand, ont remis le rapport d’activité 2019 de l’Hadopi au directeur de cabinet du Premier ministre, Nicolas Revel, qui était accompagné de la conseillère tech-nique Culture et communication, Julia Beurton.
 
 <!-- p. 44 -->
-<!-- pied-page: • 86 Rapport d’activité 2020 • 87 -->
 
 ###### 2020, une année intense de collaboration avancée avec le CSA
 
@@ -5079,7 +5024,6 @@ Source : Hadopi - CSA d’après analyses EY (à partir d’un terrain d’enq
 [^4]: 4 offres
 
 <!-- p. 45 -->
-<!-- pied-page: • 88 Rapport d’activité 2020 • 89 -->
 
 ### Maintenir un lien constant avec l’écosystème de la création
 
@@ -5124,7 +5068,6 @@ Proposée dès 2019, la session de formation de l’automne 2020 a permis d’ab
 ###### piratage en France : bilan et enjeux des moyens de lutte ;
 
 <!-- p. 46 -->
-<!-- pied-page: • 90 Rapport d’activité 2020 • 91 -->
 
 ### Développer les actions de coopération avec l’étranger
 
@@ -5179,7 +5122,6 @@ En 2020, l’Hadopi a par ailleurs poursuivi ses rela-tions avec les instances e
 ###### L’Hadopi est également intervenue aux côtés d’ac-teurs internationaux de la lutte contre le piratage,
 
 <!-- p. 47 -->
-<!-- pied-page: • 92 Rapport d’activité 2020 • 93 -->
 
 de la protection du droit d’auteur et des industries culturelles lors d’un séminaire sur la lutte contre le piratage en ligne organisé par l’Institut mexicain de la propriété industrielle (IMPI) le 2 décembre 2020 et qui a fait l’objet d’une retransmission publique en direct.
 
@@ -5196,7 +5138,6 @@ Le 6 mars 2020, les équipes de l’Hadopi ont reçu une délégation de la Comm
 C’est à la lumière de ces collaborations et échanges que l’Hadopi, dans son avis du 18 mars 2021 sur le projet de loi relatif à la régulation et à la pro-tection de l’accès aux œuvres culturelles à l’ère numérique, avait souligné l’intérêt qui s’attache à doter l’autorité d’une compétence internationale en lui reconnaissant une fonction de représentation et de coopération.
 
 <!-- p. 48 -->
-<!-- pied-page: • 94 Rapport d’activité 2020 • 95 -->
 
 # Les ressources
 
@@ -5259,7 +5200,6 @@ C’est à la lumière de ces collaborations et échanges que l’Hadopi, dans s
 100
 
 <!-- p. 49 -->
-<!-- pied-page: • 96 Rapport d’activité 2020 • 97 -->
 
 ### Les ressources humaines
 
@@ -5381,7 +5321,6 @@ L’Hadopi s’est fixée comme absolue priorité, dès le début de la crise sa
 ###### 49 Source : Rapport annuel sur l’égalité professionnelle entre les femmes et les hommes dans la fonction publique. https://www.fonction-publique.gouv.fr/legalite-professionnelle-entre-femmes-et-hommes
 
 <!-- p. 50 -->
-<!-- pied-page: • 98 Rapport d’activité 2020 • 99 -->
 
 ###### taire générale, un plan d’accompagnement profes-sionnel de la crise sanitaire.
 
@@ -5440,7 +5379,6 @@ Un projet de refonte des conditions de télétravail avait été envisagé bien 
 La loi n° 2016-483 du 20 avril 2016 relative à la déontologie et aux droits et obligations des fonc-tionnaires instaure un droit, pour tous les agents exerçant dans la fonction publique (fonctionnaire, agent contractuel de droit public et de droit privé),
 
 <!-- p. 51 -->
-<!-- pied-page: • 100 Rapport d’activité 2020 • 101 -->
 
 ### Les ressources financières
 
@@ -5550,7 +5488,6 @@ graduée
 [^10]: 10 % 30 % 20 % 40 % 50 % 60 % 70 % 80 %
 
 <!-- p. 52 -->
-<!-- pied-page: • 102 Rapport d’activité 2020 • 103 -->
 
 Ainsi, les crédits ouverts au titre de l’exercice 2021 s’élèveront à 9,05 M€. Ce niveau de dépenses en très léger recul par rapport au budget primitif 2020 (9,10 M€) s’équilibre avec la subvention prévue en loi de finances (stable par rapport à l’exécuté 2020) complétée d’un éventuel prélèvement du fonds de roulement (0,56 M€) en fin d’exercice.
 
@@ -5571,10 +5508,8 @@ Ainsi, les crédits ouverts au titre de l’exercice 2021 s’élèveront à 9,0
 
 ###### encouragement au développement de l’offre
 
-###### légale et régulation des mesures techniques de protection.
-
 <!-- tableau id=p052-t172 pages=52 -->
-légale et régulation des mesures techniques de protection.
+- **Titre** : légale et régulation des mesures techniques de protection.
 
 | Missions | Réponse graduée | Observation | Offre légale et régulation des MTP |
 | --- | --- | --- | --- |
@@ -5646,7 +5581,6 @@ Une attention toute particulière sera ainsi portée au calendrier d’exécutio
 ###### Offre légale et régulation des MTP
 
 <!-- p. 53 -->
-<!-- pied-page: • 104 Rapport d’activité 2020 • 105 -->
 
 # Les annexes
 
@@ -5867,7 +5801,6 @@ Une attention toute particulière sera ainsi portée au calendrier d’exécutio
 ###### ure
 
 <!-- p. 54 -->
-<!-- pied-page: • 106 Rapport d’activité 2020 • 107 -->
 
 ### La question prioritaire de constitutionnalité (QPC)
 
@@ -5956,7 +5889,6 @@ Après avoir entendu Me Fitzjean Ó Cobhthaigh pour les associations requérante
 ###### tions requérantes par Me Fitzjean Ó Cobhthaigh, enregistrées le 9 mars 2020 ;
 
 <!-- p. 55 -->
-<!-- pied-page: • 108 Rapport d’activité 2020 • 109 -->
 
 la recommandation mentionnée au paragraphe 7. Elles présentent donc un lien direct avec l’objet de la procédure mise en œuvre par la commission de protection des droits.
 
@@ -6001,7 +5933,6 @@ Jugé par le Conseil constitutionnel dans sa séance du 20 mai 2020, où siégea
 \21. En l’espèce, l’abrogation immédiate des dispo-sitions déclarées contraires à la Constitution entraî-nerait des conséquences manifestement excessives. Par suite, il y a lieu de reporter au 31 décembre 2020 la date de l’abrogation des dispositions contestées.
 
 <!-- p. 56 -->
-<!-- pied-page: • 110 Rapport d’activité 2020 • 111 -->
 
 ### La contribution de l’Hadopi à l’article 17 de la directive européenne sur le droit d’auteur
 
@@ -6088,7 +6019,6 @@ Question 7 : Dans quels cas considéreriez-vous qu’un fournisseur de service
 ###### (livres), les informations à fournir pourraient être : la copie des œuvres protégées avec métadonnées ;
 
 <!-- p. 57 -->
-<!-- pied-page: • 112 Rapport d’activité 2020 • 113 -->
 
 ###### pour les droits d’auteur sur les œuvres de l’écrit
 
@@ -6163,7 +6093,6 @@ de pouvoir procéder à des vérifications, soit par les ayants droit, soit par 
 ###### le nombre de contenus, comptes d’utilisateurs,
 
 <!-- p. 58 -->
-<!-- pied-page: • 114 Rapport d’activité 2020 • 115 -->
 
 ### Le règlement de différend
 
@@ -6244,7 +6173,6 @@ Vu la décision du président de l’Hadopi, en date du 24 août 2020, portant p
 ###### Vu les observations, en date du 18 septembre 2020, formulées par M. Marc REES et transmises à la socié-té Molotov par voies électronique et postale ;
 
 <!-- p. 59 -->
-<!-- pied-page: • 116 Rapport d’activité 2020 • 117 -->
 
 cié à son compte utilisateur. La plateforme Molotov.tv recourt ainsi à « l’informatique en nuage » pour per-mettre à ses abonnés de disposer d’un espace de stockage à distance où sont conservés leurs enregistrements des programmes télévisuels qu’ils peuvent consulter sur différents supports.
 
@@ -6299,7 +6227,6 @@ Le rapporteur indique que l’absence de possibilité d’accéder, sans connexi
 ###### 17. En se fondant sur le considérant 35 de la directive 2001/29/CE du Parlement européen et du Conseil
 
 <!-- p. 60 -->
-<!-- pied-page: • 118 Rapport d’activité 2020 • 119 -->
 
 ments en sens inverse soulevés par d’autres acteurs tels que TF1 et Orange ne seraient donc, selon elle, que le reflet d’antagonismes de marché sans lien avec la demande de règlement de différend dont l’Hadopi est saisie.
 
@@ -6352,7 +6279,6 @@ toscopes numériques, offrent aux particuliers des usages de copie équivalents 
 53 Compte rendu de la séance du 24 mai 2016, J.O. Sénat, 25 mai 2016, p. 8170.
 
 <!-- p. 61 -->
-<!-- pied-page: • 120 Rapport d’activité 2020 • 121 -->
 
 ### Le compte de résultat
 
@@ -6406,7 +6332,6 @@ toscopes numériques, offrent aux particuliers des usages de copie équivalents 
 54 Rapport fait au nom de la commission des affaires culturelles et de l’éducation, n° 3583 rectifié, enregistré à la Présidence de l’Assemblée nationale le 17 mars 2016, p. 80.
 
 <!-- p. 62 -->
-<!-- pied-page: • 122 Rapport d’activité 2020 • 123 -->
 
 ### Le bilan financier 2020
 
@@ -6457,7 +6382,6 @@ toscopes numériques, offrent aux particuliers des usages de copie équivalents 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- pied-page: • 124 Rapport d’activité 2020 • 125 -->
 
 <!-- tableau id=p063-t050 pages=63 -->
 | PASSIF | Exercice 2020 | Exercice 2019 |
@@ -6523,7 +6447,6 @@ toscopes numériques, offrent aux particuliers des usages de copie équivalents 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- pied-page: • 126 Rapport d’activité 2020 • 127 -->
 
 ### La procédure de la réponse graduée
 
@@ -6586,7 +6509,6 @@ L’envoi de cette recommandation est particu-lièrement important, en ce qu’i
 Après vérification de la recevabilité des procès-verbaux dressés par les ayants droit, la Commis-sion de protection des droits interroge le fournisseur d’accès à Internet (FAI) afin d’obtenir les coordon-nées du titulaire de l’accès à Internet à partir duquel
 
 <!-- p. 65 -->
-<!-- pied-page: • 128 Rapport d’activité 2020 • 129 -->
 
 <!-- tableau id=p065-t068 pages=65 -->
 | Phase de la procédure | Durée de conservation des données | Point de départ du délai |
@@ -6596,9 +6518,9 @@ Après vérification de la recevabilité des procès-verbaux dressés par les ay
 | › 3e phase de la procédure de réponse graduée : la notification | 21 mois | La date de la présentation de la recommandation en l’absence de réitération, si la Commission de protection des droits décide de ne pas transmettre le dossier au parquet. |
 | › Dossier transmis au procureur de la République | 12 mois | La date d’envoi du dossier au procureur de la République si celui-ci : a indiqué dans ce délai qu’il n’entend pas poursuivre la procédure ; ou s’il n’a pas fait connaître les suites données à la procédure à la Commission de protection des droits. |
 | › Juridiction pénale saisie | 12 mois | Si le procureur de la République décide de saisir la juridiction pénale compétente, le délai d’effacement de 12 mois court à compter de cette date. Ce délai peut être inférieur si le procureur de la République fait connaître à la commission la décision de la juridiction avant l’expiration des 12 mois. |
-<!-- /tableau -->
 
-Source : Hadopi
+- **Source** : Hadopi
+<!-- /tableau -->
 
 <!-- p. 67 -->
 

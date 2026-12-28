@@ -102,10 +102,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### INVESTISSEMENTS D’AVENIR
-
 <!-- tableau id=p007-t331 pages=7 -->
-INVESTISSEMENTS D’AVENIR
+- **Titre** : INVESTISSEMENTS D’AVENIR
 
 |  |  |
 | --- | --- |
@@ -175,10 +173,8 @@ Lorsque la constitution d’actifs tangibles n’est pas envisageable, la péren
 | TOTAL | 10 000 | 0 | 2 000 | 2 000 | 2 000 | 2 000 | 2 000 |
 <!-- /tableau -->
 
-### POUR INFORMATION, REPARTITION DU PIA 3 PAR OPERATEUR
-
 <!-- tableau id=p010-t288 pages=10 -->
-POUR INFORMATION, REPARTITION DU PIA 3 PAR OPERATEUR
+- **Titre** : POUR INFORMATION, REPARTITION DU PIA 3 PAR OPERATEUR
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total pour 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -191,7 +187,7 @@ POUR INFORMATION, REPARTITION DU PIA 3 PAR OPERATEUR
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p010-t447 pages=10 -->
-Plafonds de la mission (en millions d’euros)
+- **Titre** : Plafonds de la mission (en millions d’euros)
 
 |  | LFI 2015 hors contribution de l’État au CAS pensions | LFI 2016 hors contribution de l’État au CAS pensions | PLF 2017 hors contribution de l’État au CAS pensions | PLF 2017 |
 | --- | --- | --- | --- | --- |
@@ -291,10 +287,8 @@ Le PIA 3 soutiendra notamment la constitution de grandes universités de recherc
 
 Le PIA 3 interviendra également en faveur des innovations pédagogiques afin de soutenir notamment des démonstrateurs d’innovation en formation dans les premier et second degrés et de permettre la diffusion de ces innovations. Dans le cadre du « service public du numérique éducatif » créé par la loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République, le PIA contribuera donc au développement de projets innovants et à des expérimentations pédagogiques favorisant les usages du numérique à l’école et la coopération entre les différents acteurs.
 
-### TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ÉTAT ET LES OPÉRATEURS
-
 <!-- tableau id=p014-t588 pages=14 -->
-TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ÉTAT ET LES OPÉRATEURS
+- **Titre** : TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ÉTAT ET LES OPÉRATEURS
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -339,7 +333,7 @@ Outre les objectifs stratégiques du programme, les conventions qui lieront l’
 ### INDICATEUR 1.1 Evolution des connaissances sur l’impact du numérique éducatif
 
 <!-- tableau id=p016-t290 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,7 +349,7 @@ Source des données : plateformes de revues scientifiques
 ### INDICATEUR 1.2 Déploiement d’outils numériques individuels et collectifs ("classes mobiles")
 
 <!-- tableau id=p016-t518 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -379,7 +373,7 @@ Source des données : ministère (DEPP et DNE)
 ### INDICATEUR 2.1 Evolution des établissements d’enseignement supérieur français dans les classements internationaux par rapport à l’Allemagne
 
 <!-- tableau id=p017-t244 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -394,7 +388,7 @@ Source des données : classements THE, QS, Leide
 ### INDICATEUR 2.2 Part de la production scientifique dans des revues à comité de lecture issues des programmes soutenus par le PIA dans la production française
 
 <!-- tableau id=p017-t482 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,7 +411,7 @@ Source des données : plateformes de revues scientifiques
 ### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p018-t220 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -437,10 +431,8 @@ Source des données : SISE
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -454,10 +446,8 @@ Source des données : SISE
 | Total | 400 000 000 | 2 500 000 000 | 2 900 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t507 pages=19 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -474,10 +464,8 @@ Source des données : SISE
 <!-- p. 20 -->
 <!-- entete-page: 20 Soutien des progrès de l’enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI Demandées pour 2016 pour 2017 | Crédits de paiement › Ouverts en LFI Demandés pour 2016 pour 2017 |
 | --- | --- | --- |
@@ -494,10 +482,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t224 pages=21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -511,10 +497,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 2 900 000 000 | 2 900 000 000 |  | 0 | 0 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p021-t467 pages=21 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p021-t467 pages=21 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -567,10 +552,8 @@ d’avance
 
 d’avance
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p022-t322 pages=22 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -581,10 +564,8 @@ d’avance
 | Totaux | 0 | 465 000 000 | 515 000 000 | 1 920 000 000 |
 <!-- /tableau -->
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p022-t542 pages=22 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -598,10 +579,8 @@ CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 ACTION N° 01 8,6 %
 
-### Nouveaux cursus à l’université
-
 <!-- tableau id=p023-t208 pages=23 -->
-Nouveaux cursus à l’université
+- **Titre** : Nouveaux cursus à l’université
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -619,10 +598,8 @@ Une autre dimension transversale de l’action du PIA en matière d’éducation
 
 L’opérateur de cette action est l’Agence nationale de la recherche.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p023-t712 pages=23 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -638,10 +615,8 @@ Cette action est dotée de 250 M€ de dotations décennales.
 
 ACTION N° 02 13,8 %
 
-### Programmes prioritaires de recherche
-
 <!-- tableau id=p024-t177 pages=24 -->
-Programmes prioritaires de recherche
+- **Titre** : Programmes prioritaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -657,10 +632,8 @@ Ces programmes prioritaires seront définis au niveau interministériel et aprè
 
 L’opérateur de cette action est l’Agence nationale de la recherche.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p024-t562 pages=24 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -673,10 +646,8 @@ Cette action est dotée de 50 M€ de subventions et 350 M€ de dotations déce
 
 ACTION N° 03 12,1 %
 
-### Équipements structurants de recherche
-
 <!-- tableau id=p024-t726 pages=24 -->
-Équipements structurants de recherche
+- **Titre** : Équipements structurants de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -695,10 +666,8 @@ Ces équipements structurants répondront ainsi à une double condition : servir
 
 L’opérateur de cette action est l’Agence nationale de la recherche.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p025-t338 pages=25 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -711,10 +680,8 @@ Cette action est dotée de 200 M€ de subventions et 150 M€ de dotations déc
 
 ACTION N° 04 24,1 %
 
-### Soutien des grandes universités de recherche
-
 <!-- tableau id=p025-t514 pages=25 -->
-Soutien des grandes universités de recherche
+- **Titre** : Soutien des grandes universités de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -735,10 +702,8 @@ Les moyens du PIA 3 consacrés à cette action soutiendront donc des projets vis
 
 L’opérateur de cette action est l’Agence nationale de la recherche.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p026-t258 pages=26 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -751,10 +716,8 @@ Cette action est dotée de 700 M€ de dotations décennales.
 
 ACTION N° 05 10,3 %
 
-### Constitution d’écoles universitaires de recherche
-
 <!-- tableau id=p026-t434 pages=26 -->
-Constitution d’écoles universitaires de recherche
+- **Titre** : Constitution d’écoles universitaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -771,10 +734,8 @@ L’opérateur de cette action est l’Agence nationale de la recherche.
 <!-- p. 27 -->
 <!-- entete-page: PLF 2017 Soutien des progrès de l’enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 27 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t156 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -787,10 +748,8 @@ Cette action est dotée de 300 M€ de dotations décennales.
 
 ACTION N° 06 13,8 %
 
-### Créations expérimentales de sociétés universitaires et scientifiques
-
 <!-- tableau id=p027-t332 pages=27 -->
-Créations expérimentales de sociétés universitaires et scientifiques
+- **Titre** : Créations expérimentales de sociétés universitaires et scientifiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -817,10 +776,8 @@ Ces investissements devront notamment favoriser la mixité des campus en chercha
 
 L’opérateur de cette action est la Caisse des dépôts et consignations.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t294 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -833,10 +790,8 @@ Cette action est dotée de 400 M€ de crédits de fonctionnement destinés à �
 
 ACTION N° 07 17,2 %
 
-### Territoires d’innovation pédagogique
-
 <!-- tableau id=p028-t470 pages=28 -->
-Territoires d’innovation pédagogique
+- **Titre** : Territoires d’innovation pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -865,10 +820,8 @@ La production et l’accès à des ressources pédagogiques numériques grâce �
 
 Cette action est dotée de 400 M€ de subventions et 100 M€ de dotations décennales. Elle est confiée à la Caisse des dépôts que l’État a chargé de mettre en œuvre plusieurs volets du Plan numérique pour l’éducation dans le cadre de la convention du 29 décembre 2015 relative à l’action « Innovation numérique pour l’excellence éducative ».
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t454 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -911,10 +864,8 @@ Les PIA 1 et 2 ont mobilisé des moyens significatifs pour assurer le développe
 
 Le PIA 3 doit incarner la mise en œuvre de ce continuum. Il a donc, en premier lieu, vocation à poursuivre l’accompagnement de ces projets, à veiller à la lisibilité, la simplicité et l’efficacité des systèmes mis en place, et à favoriser la valorisation par les entreprises des résultats des investissements déjà consentis.
 
-### TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ETAT ET LES OPERATEURS
-
 <!-- tableau id=p032-t473 pages=32 -->
-TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ETAT ET LES OPERATEURS
+- **Titre** : TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ETAT ET LES OPERATEURS
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -956,7 +907,7 @@ Outre les objectifs stratégiques du programme, les conventions qui lieront l’
 ### INDICATEUR 1.1 Nombre de brevets déposés par les entreprises soutenues par le PIA
 
 <!-- tableau id=p034-t290 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -979,7 +930,7 @@ Travaux en cours pour déterminer une valeur chiffrée
 ### INDICATEUR 1.2 Progression de la valeur ajoutée des entreprises soutenues par le PIA par rapport à la valeur ajoutée des entreprises françaises
 
 <!-- tableau id=p034-t608 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -998,7 +949,7 @@ Source des données : SISE et INSEE
 ### INDICATEUR 1.3 Progression de la valeur ajoutée des sociétés d’accélération du transfert de technologies (SATT)
 
 <!-- tableau id=p035-t171 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | Evolution annuelle de la valeur ajoutée des | Unité › % | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision sans objet | 2020 Cible supérieure à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,7 +969,7 @@ Source des données : SISE
 ### INDICATEUR 2.1 Progression de l’investissement privé dans les investissements “verts” des entreprises soutenues
 
 <!-- tableau id=p035-t443 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1042,10 +993,8 @@ Travaux en cours pour déterminer une valeur chiffrée
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1057,10 +1006,8 @@ Travaux en cours pour déterminer une valeur chiffrée
 | Total | 1 300 000 000 | 1 450 000 000 | 250 000 000 | 3 000 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t482 pages=36 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1075,10 +1022,8 @@ Travaux en cours pour déterminer une valeur chiffrée
 <!-- p. 37 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 37 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p037-t237 pages=37 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI Demandées pour 2016 pour 2017 | Crédits de paiement › Ouverts en LFI Demandés pour 2016 pour 2017 |
 | --- | --- | --- |
@@ -1097,10 +1042,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t224 pages=38 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1112,10 +1055,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 3 000 000 000 | 3 000 000 000 |  | 0 | 0 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p038-t450 pages=38 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p038-t450 pages=38 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -1170,10 +1112,8 @@ d’avance
 
 d’avance
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p039-t319 pages=39 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2017 |  | CP 2018 |  | CP 2019 |  | CP au-delà de 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1185,10 +1125,8 @@ d’avance
 
 Totaux 0 585 000 000 635 000 000 1 780 000 000
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p039-t542 pages=39 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -1202,10 +1140,8 @@ CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 ACTION N° 01 5,0 %
 
-### Intégration des SATT, incubateurs et accélérateurs
-
 <!-- tableau id=p040-t222 pages=40 -->
-Intégration des SATT, incubateurs et accélérateurs
+- **Titre** : Intégration des SATT, incubateurs et accélérateurs
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1219,10 +1155,8 @@ L’action PIA 2 French tech a contribué à renforcer la dynamique de création
 
 L’opérateur de cette action, qui vise à rapprocher les écosystèmes de valorisation de la recherche (SATT et incubateurs) des écosystèmes entrepreneuriaux (French tech), est la Caisse des dépôts et consignations.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t616 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1246,10 +1180,8 @@ Cette action est dotée de 50 M€ de subventions.
 
 ACTION N° 02 16,7 %
 
-### Fonds national post-maturation « Frontier venture »
-
 <!-- tableau id=p041-t286 pages=41 -->
-Fonds national post-maturation « Frontier venture »
+- **Titre** : Fonds national post-maturation « Frontier venture »
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1274,10 +1206,8 @@ Frontier venture sélectionnera les écosystèmes de valorisation qui souhaitent
 
 L’opérateur de cette action est la Caisse des dépôts et consignations.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t306 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1287,7 +1217,7 @@ L’opérateur de cette action est la Caisse des dépôts et consignations.
 <!-- /tableau -->
 
 <!-- tableau id=p042-t446 pages=42 -->
-Cette action est dotée de 500 M€ de crédits de fonctionnement destinés à être versés au CAS PFE.
+- **Titre** : Cette action est dotée de 500 M€ de crédits de fonctionnement destinés à être versés au CAS PFE.
 
 | ACTION N° 03 50,0 % Démonstrateurs et territoires d’innovation de grande ambition |
 | --- |
@@ -1362,10 +1292,8 @@ Cette action s’inscrit dans la continuité de l’action « Nucléaire de dema
 
 L’ANR est l’opérateur de ce volet de l’action.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t543 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1396,10 +1324,8 @@ Cette action est dotée de 200 M€ en avances remboursables.
 
 ACTION N° 04 7,7 %
 
-### Nouveaux écosystèmes d’innovation
-
 <!-- tableau id=p045-t345 pages=45 -->
-Nouveaux écosystèmes d’innovation
+- **Titre** : Nouveaux écosystèmes d’innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1418,10 +1344,8 @@ L’ANR est l’opérateur de cette action.
 <!-- p. 46 -->
 <!-- entete-page: 46 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t156 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1434,10 +1358,8 @@ Cette action est dotée de 80 M€ de subventions et 150 M€ de dotations déce
 
 ACTION N° 05 20,7 %
 
-### Accélération du développement des écosystèmes d’innovation performants
-
 <!-- tableau id=p046-t320 pages=46 -->
-Accélération du développement des écosystèmes d’innovation performants
+- **Titre** : Accélération du développement des écosystèmes d’innovation performants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1456,10 +1378,8 @@ Les opérateurs de cette action sont la Caisse des dépôts chargée de 150 M€
 <!-- p. 47 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 47 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t156 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1513,10 +1433,8 @@ Les priorités stratégiques poursuivies par les PIA 1 et 2 ne sont pas remises 
 
 Le PIA 3 dans le domaine de l’industrie et des services se propose d’accompagner les entreprises dans leurs réponses aux grands défis économiques auxquels elles sont confrontées : innovation, investissement, évolution des modèles d’affaires, structuration des filières, internationalisation, renforcement de la qualification des salariés. Chacun de ces défis économiques est le vecteur d’une action du PIA 3. La globalité de ces actions ne signifie pas uniformité d’approche, puisque, au sein de chacune de ces actions, les spécificités de chaque secteur seront pleinement reconnues, notamment dans le cadre d’appels à projets dédiés.
 
-### TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ÉTAT ET LES OPÉRATEURS
-
 <!-- tableau id=p050-t701 pages=50 -->
-TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ÉTAT ET LES OPÉRATEURS
+- **Titre** : TABLEAU DES INTERVENTIONS DES DIFFERENTS OPERATEURS PIA ET GRANDES LIGNES DES CONVENTIONS OU AVENANTS QUI LIERONT L’ÉTAT ET LES OPÉRATEURS
 
 | Opérateurs | Subventions | Dotations décennales | Avances remboursables | Prises de participation | Total AE |
 | --- | --- | --- | --- | --- | --- |
@@ -1562,7 +1480,7 @@ Outre les objectifs stratégiques du programme, les conventions qui lieront l’
 ### INDICATEUR 1.1 Taux de pérennité des entreprises soutenues
 
 <!-- tableau id=p052-t290 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1576,7 +1494,7 @@ Afin d’harmoniser les règles de calcul de la survie des entreprises soutenues
 ### INDICATEUR 1.2 Chiffre d’affaires à l’export des entreprises soutenues par rapport à celui des entreprises françaises
 
 <!-- tableau id=p052-t613 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1599,7 +1517,7 @@ Travaux en cours pour déterminer une valeur chiffrée
 ### INDICATEUR 1.3 Pour information : investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p053-t171 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1619,7 +1537,7 @@ Le montant des investissements en capital risque représente aujourd’hui de 0,
 ### INDICATEUR 1.4 Pour information : progression de la part des entreprises innovantes en France
 
 <!-- tableau id=p053-t404 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1643,7 +1561,7 @@ Travaux en cours pour déterminer une valeur chiffrée
 ### INDICATEUR 2.1 Ecart de taux de numérisation des entreprises soutenues par rapport au taux de numérisation des entreprises françaises
 
 <!-- tableau id=p053-t724 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,7 +1584,7 @@ Le taux de numérisation des entreprises françaises est aujourd’hui de 35 %.
 ### INDICATEUR 2.2 Taux de croissance de la valeur ajoutée des éco-activités soutenues par le PIA par rapport au taux de croissance de la valeur ajoutée des éco-activités en France
 
 <!-- tableau id=p054-t292 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | Ecart entre le taux de croissance de la | Unité points | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision sans objet | 2020 Cible supérieur à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,10 +1608,8 @@ Le taux de croissance de la valeur ajoutée est aujourd’hui de 2 % par an dans
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t255 pages=55 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1709,10 +1625,8 @@ Le taux de croissance de la valeur ajoutée est aujourd’hui de 2 % par an dans
 | Total | 2 300 000 000 | 1 100 000 000 | 700 000 000 | 4 100 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p055-t532 pages=55 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1731,10 +1645,8 @@ Le taux de croissance de la valeur ajoutée est aujourd’hui de 2 % par an dans
 <!-- p. 56 -->
 <!-- entete-page: 56 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p056-t237 pages=56 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI Demandées pour 2016 pour 2017 | Crédits de paiement › Ouverts en LFI Demandés pour 2016 pour 2017 |
 | --- | --- | --- |
@@ -1752,10 +1664,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p057-t224 pages=57 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1771,10 +1681,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 4 100 000 000 | 4 100 000 000 |  | 0 | 0 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p057-t492 pages=57 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p057-t492 pages=57 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -1827,10 +1736,8 @@ d’avance
 
 d’avance
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p058-t322 pages=58 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -1841,10 +1748,8 @@ d’avance
 | Totaux | 0 | 950 000 000 | 850 000 000 | 2 300 000 000 |
 <!-- /tableau -->
 
-### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p058-t542 pages=58 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -1858,10 +1763,8 @@ CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 ACTION N° 01 13,4 %
 
-### Soutien à l’innovation collaborative
-
 <!-- tableau id=p059-t222 pages=59 -->
-Soutien à l’innovation collaborative
+- **Titre** : Soutien à l’innovation collaborative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1888,10 +1791,8 @@ Enfin, si le PIA 3 n’a pas vocation à accompagner les projets d’innovation 
 
 L’opérateur de cette action est Bpifrance.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t244 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1912,10 +1813,8 @@ Cette action est dotée de 275 M€ en avances remboursables.
 
 ACTION N° 02 24,4 %
 
-### Accompagnement et transformation des filières
-
 <!-- tableau id=p060-t501 pages=60 -->
-Accompagnement et transformation des filières
+- **Titre** : Accompagnement et transformation des filières
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1944,10 +1843,8 @@ L’action du fonds SPI pourra notamment être complétée par des activités da
 
 L’opérateur de cette action est Bpifrance.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p061-t624 pages=61 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1977,10 +1874,8 @@ Cette action est dotée de 250 M€ en avances remboursables.
 
 ACTION N° 03 8,5 %
 
-### Industrie du futur
-
 <!-- tableau id=p062-t315 pages=62 -->
-Industrie du futur
+- **Titre** : Industrie du futur
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2009,10 +1904,8 @@ Les résultats d’évaluation de la politique de distribution des prêts de dé
 
 L’opérateur de cette action est Bpifrance.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t304 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2033,10 +1926,8 @@ Cette action est dotée de 75 M€ en avances remboursables.
 
 ACTION N° 04 2,4 %
 
-### Adaptation et qualification de la main d’œuvre
-
 <!-- tableau id=p063-t567 pages=63 -->
-Adaptation et qualification de la main d’œuvre
+- **Titre** : Adaptation et qualification de la main d’œuvre
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2078,10 +1969,8 @@ L’opérateur de cette action est la Caisse des dépôts et consignations (CDC)
 <!-- p. 65 -->
 <!-- entete-page: PLF 2017 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 65 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t168 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2094,10 +1983,8 @@ Cette action est dotée de 100 M€ de subventions.
 
 ACTION N° 05 7,3 %
 
-### Concours d’innovation
-
 <!-- tableau id=p065-t332 pages=65 -->
-Concours d’innovation
+- **Titre** : Concours d’innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2122,10 +2009,8 @@ Les opérateurs de cette action sont Bpifrance, à hauteur de 100 M€ en subven
 <!-- p. 66 -->
 <!-- entete-page: 66 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t168 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2146,10 +2031,8 @@ Cette action est dotée de 100 M€ en avances remboursables.
 
 ACTION N° 06 12,2 %
 
-### Fonds national d’amorçage n° 2
-
 <!-- tableau id=p066-t455 pages=66 -->
-Fonds national d’amorçage n° 2
+- **Titre** : Fonds national d’amorçage n° 2
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2170,10 +2053,8 @@ En consolidant la dynamique du FNA 1, le FNA 2 permettra le changement d’éche
 
 L’opérateur de cette action est Bpifrance.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t256 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2186,10 +2067,8 @@ Cette action est dotée de 500 M€ de crédits de fonctionnement destinés à �
 
 ACTION N° 07 4,9 %
 
-### Fonds à l’internationalisation des PME
-
 <!-- tableau id=p067-t414 pages=67 -->
-Fonds à l’internationalisation des PME
+- **Titre** : Fonds à l’internationalisation des PME
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2210,10 +2089,8 @@ L’opérateur de cette action est la Caisse des dépôts et consignations (CDC)
 <!-- p. 68 -->
 <!-- entete-page: 68 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t156 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2226,10 +2103,8 @@ Cette action est dotée de 200 M€ de crédits de fonctionnement destinés à �
 
 ACTION N° 08 9,8 %
 
-### Fonds de fonds « Multicap Croissance » n° 2
-
 <!-- tableau id=p068-t320 pages=68 -->
-Fonds de fonds « Multicap Croissance » n° 2
+- **Titre** : Fonds de fonds « Multicap Croissance » n° 2
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2250,10 +2125,8 @@ L’opérateur de cette action est Bpifrance.
 <!-- p. 69 -->
 <!-- entete-page: PLF 2017 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 69 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t156 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2266,10 +2139,8 @@ Cette action est dotée de 400 M€ de crédits de fonctionnement destinés à �
 
 ACTION N° 09 17,1 %
 
-### Grands défis
-
 <!-- tableau id=p069-t314 pages=69 -->
-Grands défis
+- **Titre** : Grands défis
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2296,10 +2167,8 @@ L’action « Grands défis » pourra également poursuivre l’intervention du 
 
 L’opérateur de cette action est la Caisse des dépôts et consignations (CDC).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t256 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

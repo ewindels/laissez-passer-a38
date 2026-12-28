@@ -28,12 +28,10 @@ errata: []
 1
 
 <!-- p. 3 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 3 -->
 
 ## RECUEIL STATISTIQUE DU REGIME GENERAL DONNEES 2024
 
 <!-- p. 4 -->
-<!-- pied-page: 4 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 RECUEIL STATISTIQUE 2025
 
@@ -62,7 +60,6 @@ ISSN : 2492-6701
 Dépôt légal : décembre 2025
 
 <!-- p. 5 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 5 -->
 
 ### AVANT PROPOS
 
@@ -79,7 +76,6 @@ L’objectif de la refonte était également de rendre le recueil plus accessibl
 Ce nouveau recueil statistique en est donc à sa troisième édition après refonte. Il a été enrichi depuis sa première édition et sera encore amené à évoluer dans les années à venir. Dans cette optique une attention particulière est portée cette année sur la récente réforme des retraites.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ### SOMMAIRE
 
@@ -120,7 +116,6 @@ Ce nouveau recueil statistique en est donc à sa troisième édition après refo
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 7 -->
 
 <!-- sommaire -->
   - 2.1 Les nouveaux retraités de droit direct — p. 82
@@ -153,7 +148,6 @@ Ce nouveau recueil statistique en est donc à sa troisième édition après refo
 ANNEXE 2 - LES RÈGLES D’ATTRIBUTION DES RETRAITES DU RÉGIME GÉNÉRAL 156
 
 <!-- p. 9 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 9 -->
 
 # 1. LES RETRAITÉS DU RÉGIME GÉNÉRAL
 
@@ -170,7 +164,6 @@ ANNEXE 2 - LES RÈGLES D’ATTRIBUTION DES RETRAITES DU RÉGIME GÉNÉRAL 156
 ## 75,1 ans d’âge moyen
 
 <!-- p. 10 -->
-<!-- pied-page: 10 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 1.1 LA POPULATION DES RETRAITES
 
@@ -225,7 +218,6 @@ https://www.insee.fr/fr/statistiques/5225246#tableau-figure1 (page consultée le
 [^1]: 1 Insee, Population totale au 1er janvier - France, [En ligne],
 
 <!-- p. 11 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 11 -->
 
 ##### Une augmentation du nombre de retraités en 2024 qui se stabilise après les variations des années Covid-19
 
@@ -246,7 +238,6 @@ L’intégration du régime social des travailleurs indépendants (RSI, qui comp
 - Les 50 ans de la Cnav 1967 à 2017 : de 3 à 14 millions de retraités P. Breuil – Brève de Cadr’@ge n° 35 – Cnav – 2017
 
 <!-- p. 12 -->
-<!-- pied-page: 12 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 1.1.2 Les retraités du régime général dans la population française et l’ensemble des retraités
 
@@ -254,10 +245,8 @@ L’intégration du régime social des travailleurs indépendants (RSI, qui comp
 
 Parmi les 15,4 millions de retraités du régime général, 14,3 millions résident en France fin 2024. Ils constituent 21 % de la population totale résidant2 en France, contre 16 % en 2004. Les hommes retraités représentent 19 % de la population française masculine, tandis que les femmes représentent 22,6 % de la population française féminine. Les femmes retraitées représentent une part plus importante de la population française de même sexe que les hommes car leur espérance de vie, supérieure à celle des hommes, leur permet de percevoir une pension de droit direct ou dérivé plus longtemps malgré un âge de départ en retraite plus tardif.
 
-##### Retraités du régime général résidant en France au sein de la population Française au 31 décembre 2024
-
 <!-- tableau id=p012-t279 pages=12 -->
-Retraités du régime général résidant en France au sein de la population Française au 31 décembre 2024
+- **Titre** : Retraités du régime général résidant en France au sein de la population Française au 31 décembre 2024
 
 | Retraités du régime général résidant en France (1) Ensemble de la population (2) Part dans la population française | Hommes Femmes › 6 316 857 7 999 199 33 279 211 35 326 405 | Ensemble › 14 316 056 68 605 616 |
 | --- | --- | --- |
@@ -267,9 +256,9 @@ Retraités du régime général résidant en France au sein de la population Fra
 |  | 80,4% 80,9% 2 564 439 3 755 301 | 80,7% 6 319 740 |
 | Ensemble de la population de 75 ans et plus (2) Part dans la population française de 75 ans et plus | 2 964 824 4 342 482 | 7 307 306 |
 |  | 86,5% 86,5% | 86,5% |
-<!-- /tableau -->
 
-Sources : (1) SNSP-TSTI (2) Insee : Pyramide des âges au premier janvier 2025 (données provisoires arrêtées à fin 2024). Champ : Population résidant en France (métropole et territoire des CGSS pour les retraités).
+- **Source** : (1) SNSP-TSTI (2) Insee : Pyramide des âges au premier janvier 2025 (données provisoires arrêtées à fin 2024). Champ : Population résidant en France (métropole et territoire des CGSS pour les retraités).
+<!-- /tableau -->
 
 ##### 80,7 % des résidents en France de 62 ans ou plus perçoivent une pension du régime général
 
@@ -278,7 +267,6 @@ Parmi les personnes âgées d’au moins 62 ans résidant en France, près de 81
 [^2]: 2 Insee, Population au premier janvier (données arrêtées à janvier 2025). [En ligne], https://www.insee.fr/fr/statistiques/5225246 (consulté le 09/04/2025).
 
 <!-- p. 13 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 13 -->
 
 ##### Retraités du régime général résidant en France au sein de la population française au 31 décembre 2024
 
@@ -288,10 +276,8 @@ Sources : (1) Insee : estimations de population (données provisoires arrêtées
 
 Au 31 décembre 2022, les régimes de retraite français versaient des pensions de droit direct ou dérivé à 18 millions de personnes (dont 16,5 millions résidant en France). Parmi ces retraités, 84 % percevaient une pension du régime général, en général complétée par les pensions qu’ils percevaient d’autres régimes de base ou complémentaire. La part de retraités percevant une pension du régime général est légèrement supérieure parmi les retraités de droit direct (85 %), et nettement plus faible parmi les retraités de droit dérivé (65 %), les droits dérivés au régime général étant soumis à conditions de ressources.
 
-##### Retraités du régime général au sein de l’ensemble des retraités au 31 décembre 2022
-
 <!-- tableau id=p013-t517 pages=13 -->
-Retraités du régime général au sein de l’ensemble des retraités au 31 décembre 2022
+- **Titre** : Retraités du régime général au sein de l’ensemble des retraités au 31 décembre 2022
 
 |  | Ensemble des dont retraités Ensemble des Ensemble des retraités de droit résidants en retraités de droit retraités de droit direct ou dérivé France direct dérivé |
 | --- | --- |
@@ -299,17 +285,15 @@ Retraités du régime général au sein de l’ensemble des retraités au 31 dé
 | › Effectifs au régime général (milliers) | 15 100 13 955 14 389 2 837 |
 | › Part des retraités ayant une pension au régime général | 84,4% 84,4% 84,8% 64,8% |
 
-Source : Drees, EIR, modèle ANCETRE.
+- **Source** : Drees, EIR, modèle ANCETRE.
+- **Champ** : Retraités (de droit direct et/ou de droit dérivé) d’un régime de base ou complémentaire français ayant bénéficié d’une pension de retraite au cours de l’année (y.c. personnes décédées). Statistiques et études complémentaires
 <!-- /tableau -->
-
-Champ : Retraités (de droit direct et/ou de droit dérivé) d’un régime de base ou complémentaire français ayant bénéficié d’une pension de retraite au cours de l’année (y.c. personnes décédées). Statistiques et études complémentaires
 
 - Les travailleurs indépendants et leur protection sociale en chiffres Conseil de la protection sociale des travailleurs indépendants – 2024
 
 - Les retraités et les retraites Direction de la Recherche des Études de l’Évaluation et des Statistiques – 2024
 
 <!-- p. 14 -->
-<!-- pied-page: 14 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 1.1.3 L’âge des retraités du régime général
 
@@ -319,10 +303,8 @@ Les femmes, plus nombreuses au régime général (8,6 millions de retraitées co
 
 L’âge médian des retraités du régime général est inférieur à leur âge moyen : la moitié des retraités du régime général ont moins de 73,1 ans (72,4 ans pour les hommes et 73,6 ans pour les femmes).
 
-##### Répartition par tranche d'âge des retraités du régime général au 31 décembre 2024
-
 <!-- tableau id=p014-t260 pages=14 -->
-Répartition par tranche d'âge des retraités du régime général au 31 décembre 2024
+- **Titre** : Répartition par tranche d'âge des retraités du régime général au 31 décembre 2024
 
 |  | Hommes % 1 366 208 20,2% 2 499 205 36,9% 2 141 606 31,6% 768 274 11,3% 6 775 293 100,0% 74,3 | Femmes % 1 504 678 17,5% 2 951 943 34,3% 2 682 467 31,1% 1 474 638 17,1% 8 613 726 100,0% 75,7 | Ensemble % 2 870 886 18,7% 5 451 148 35,4% 4 824 073 31,3% 2 242 912 14,6% 15 389 019 100,0% 75,1 |
 | --- | --- | --- | --- |
@@ -332,10 +314,10 @@ Répartition par tranche d'âge des retraités du régime général au 31 décem
 | Ensemble |  |  |  |
 | Âge moyen |  |  |  |
 
+- **Source** : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général.
+
 85 ans ou plus
 <!-- /tableau -->
-
-Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général.
 
 Avec l’arrivée des générations nombreuses liées au baby-boom (la génération 1946, première génération du baby-boom ayant atteint l’âge de 75 ans en 2021), la tranche d’âge des 75-84 ans, qui représente actuellement 31 % de l’ensemble des retraités du régime général, va continuer à connaître une forte croissance dans les années à venir.
 
@@ -346,16 +328,13 @@ Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé)
 La structure par âge des retraités du régime général est proche de celle des retraités ayant une pension de droit direct (qui représentent 96 % des retraités).
 
 <!-- p. 15 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 15 -->
 
 ##### L’âge moyen des retraités de droit direct est de 75 ans
 
 L’âge moyen des 14,7 millions de retraités percevant un droit direct du régime général (servi seul ou avec un droit dérivé) est de 75 ans (74,3 ans pour les hommes et 75,6 ans pour les femmes). Une faible proportion d’entre eux a un âge inférieur à l’âge légal d’ouverture des droits : 1,1 % des pensionnés de droit direct ont moins de 62 ans. Ils sont majoritairement bénéficiaires d’une retraite anticipée (pour longue carrière ou au titre d’assuré handicapé). Au total, 18,4 % des titulaires d’un droit direct ont moins de 67 ans et 81,6 % ont un âge supérieur ou égal à 67 ans (là où ils étaient 80,9 % en 2023). La très grande majorité des retraités de droit propre servis par le régime général appartiennent à des tranches d’âges éloignées de celles auxquelles les droits directs sont attribués.
 
-##### Répartition des droits directs servis au régime général par tranches d’âge au 31 décembre 2024
-
 <!-- tableau id=p015-t260 pages=15 -->
-Répartition des droits directs servis au régime général par tranches d’âge au 31 décembre 2024
+- **Titre** : Répartition des droits directs servis au régime général par tranches d’âge au 31 décembre 2024
 
 |  | Hommes | Femmes | Ensemble |
 | --- | --- | --- | --- |
@@ -369,12 +348,11 @@ Répartition des droits directs servis au régime général par tranches d’âg
 | ›››› Ensemble des retraités de droit direct | 6 743 842 100,0% 74,3 ans | 7 964 992 100,0% 75,6 ans | 14 708 834 100,0% 75,0 ans |
 | ›››› Âge moyen |  |  |  |
 
+- **Source** : SNSP-TSTI.
+- **Champ** : Retraités de droit direct du régime général (droit direct servi seul ou avec un droit dérivé).
+
 75 ans et plus
-
-Source : SNSP-TSTI.
 <!-- /tableau -->
-
-Champ : Retraités de droit direct du régime général (droit direct servi seul ou avec un droit dérivé).
 
 ##### L’âge moyen des bénéficiaires d’un droit dérivé (servi seul ou non) est de 80 ans
 
@@ -383,31 +361,26 @@ Les bénéficiaires de droits dérivés sont majoritairement des femmes. Parmi l
 Les titulaires d’un droit dérivé servi seul ou avec un droit direct (18 % de l’ensemble des retraités) sont relativement âgés (puisqu’ils ont dépassé les âges auxquels le veuvage est fréquent). Ils ont en moyenne 80 ans (78,9 ans pour les hommes et 80,1 ans pour les femmes).
 
 <!-- p. 16 -->
-<!-- pied-page: 16 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
-
-##### Répartition des droits dérivés servis seuls ou avec un droit direct au régime général par âge au 31 décembre 2024
 
 <!-- tableau id=p016-t110 pages=16 -->
-Répartition des droits dérivés servis seuls ou avec un droit direct au régime général par âge au 31 décembre 2024
+- **Titre** : Répartition des droits dérivés servis seuls ou avec un droit direct au régime général par âge au 31 décembre 2024
 
 |  |  |
 | --- | --- |
 | Moins de 55 ans 55 à 64 ans 65 à 74 ans | Hommes Femmes Ensemble Effectif % Effectif % Effectif % 18 0,0% 504 0,0% 522 0,0% 16 729 7,1% 179 493 7,0% 196 222 7,0% 65 648 27,8% 612 727 23,9% 678 375 24,3% 84 328 35,8% 883 023 34,5% 967 351 34,6% 61 869 26,2% 759 435 29,6% 821 304 29,4% 7 216 3,1% 125 489 4,9% 132 705 4,7% 24 0,0% 887 0,0% 911 0,0% 235 832 100,0% 2 561 558 100,0% 2 797 390 100,0% 78,9 ans 80,1 ans 80,0 ans |
 | › Âge moyen urce : SNSP-TSTI. |  |
 
+- **Champ** : Retraités de droit dérivé du régime général (droit dérivé servi seul ou avec un droit direct).
+
 75 à 84 ans 85 à 94 ans 95 à 104 ans 105 et plus Ensemble des droits dérivés
 <!-- /tableau -->
-
-Champ : Retraités de droit dérivé du régime général (droit dérivé servi seul ou avec un droit direct).
 
 ##### L’âge moyen des retraités percevant un droit dérivé servi seul est de 77 ans
 
 L’âge moyen des bénéficiaires d’un droit dérivé servi seul est de 77 ans (75,3 ans pour les hommes et 77,1 ans pour les femmes), soit un âge supérieur de 2 ans à l’âge des retraités ayant un droit propre (servi seul ou non). Les bénéficiaires d’un droit dérivé servi seul ont de fait une structure par âge singulière : ils sont plus nombreux aux âges jeunes (25 % ont moins de 67 ans) et surtout aux âges élevés (58 % ont 75 ans ou plus). Les plus jeunes sont le plus souvent devenus veufs ou veuves avant de prendre leur retraite, tandis que les plus âgés n’ont en général jamais cotisé au régime général. Une très faible proportion de bénéficiaires de droit dérivé a moins de 55 ans (0,1 %). En effet, la réforme de 2003 permettait de bénéficier d’une retraite de droit dérivé avant cet âge pour les conjoints décédés avant le 1er janvier 2009. La condition d’âge a été à nouveau portée à 55 ans à compter du 1er janvier 2009, avant 55 ans les veufs bénéficient de l’allocation veuvage versée par la Caf (également soumise à condition de ressources et de résidence).
 
-##### Répartition des droits dérivés servis seuls au régime général au 31 décembre 2024
-
 <!-- tableau id=p016-t548 pages=16 -->
-Répartition des droits dérivés servis seuls au régime général au 31 décembre 2024
+- **Titre** : Répartition des droits dérivés servis seuls au régime général au 31 décembre 2024
 
 | Moins de 55 ans › 55 à 64 ans › 65 à 66 ans | Hommes › Effectif % › 18 0,1% › 9 647 30,7% › 1 587 5,0% | Femmes › Effectif % › 504 0,1% › 130 928 20,2% › 27 427 4,2% | Ensemble › Effectif % › 522 0,1% › 140 575 20,7% › 29 014 4,3% |
 | --- | --- | --- | --- |
@@ -418,13 +391,11 @@ Répartition des droits dérivés servis seuls au régime général au 31 décem
 | ›››› Ensemble des retraités de droit dérivé servi seul | 31 451 100,0% | 648 734 100,0% | 680 185 100,0% |
 | ›››› Âge moyen | 75,3 ans | 77,1 ans | 77,0 ans |
 
-Source : SNSP-TSTI.
+- **Source** : SNSP-TSTI.
+- **Champ** : Retraités de droit dérivé du régime général (droit dérivé servi seul ou avec un droit direct).
 <!-- /tableau -->
 
-Champ : Retraités de droit dérivé du régime général (droit dérivé servi seul ou avec un droit direct).
-
 <!-- p. 17 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 17 -->
 
 ##### L’âge moyen des retraités a augmenté de 2,6 ans en 20 ans
 
@@ -483,7 +454,6 @@ Source : SNSP et SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit d
 Entre 2023 et 2024, l’âge moyen des retraités (tous droits confondus) a légèrement augmenté ; il est passé de 74,9 ans à 75,1 ans, dans la tendance des années précédentes.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Évolution de l’âge moyen des retraités du régime général par sexe au 31 décembre
 
@@ -544,7 +514,6 @@ https://www.insee.fr/fr/outil-interactif/6794598/EVDA/FRANCE
 [^3]: 3 Insee, Espérance de vie à différents âges. [En ligne].
 
 <!-- p. 19 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 19 -->
 
 ##### Évolution de la répartition des retraités du régime général au 31 décembre par tranche d'âge quinquennale
 
@@ -610,7 +579,6 @@ Source : SNSP et SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit d
 [^51]: 51 à 64 ans 65 à 74 ans 75 à 84 ans 85 ans et plus
 
 <!-- p. 20 -->
-<!-- pied-page: 20 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### Pour en savoir plus
 
@@ -639,7 +607,6 @@ La pension de droit dérivé (ou pension de réversion) consiste à verser sous 
 1_1_ Population des retraités
 
 <!-- p. 21 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 21 -->
 
 #### 1.2 La répartition des retraités du régime général selon leurs droits
 
@@ -689,21 +656,20 @@ La part des retraités bénéficiant d’un droit direct a tendance à augmenter
 Les retraités du régime général sont donc principalement des retraités de droit direct, percevant une pension en contrepartie de leur activité professionnelle. Néanmoins, les droits dérivés jouent également un rôle significatif, puisqu’ils constituent un apport de pension pour 18 % des retraités du régime général, en particulier pour les femmes (30 %). Les droits dérivés constituent donc un élément important de la pension globale perçue par les retraités.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Répartition des retraités du régime général par type de droits au 31 décembre 2024
 
 Hommes Femmes Ensemble Droits directs 6 743 842 7 964 992 14 708 834
 
 <!-- tableau id=p022-t176 pages=22 -->
-Dont droits directs servis seuls 6 539 461 6 052 168 12 591 629 En pourcentage du total 99,5% 92,5% 95,6%
+- **Titre** : Dont droits directs servis seuls 6 539 461 6 052 168 12 591 629 En pourcentage du total 99,5% 92,5% 95,6%
 
 |  |  |  |
 | --- | --- | --- |
 | Droits dérivés 235 832 31 451 Dont droits dérivés servis seuls En pourcentage du total 3,5% | 2 561 558 648 734 29,7% | 2 797 390 680 185 18,2% |
 | Ensemble 6 775 293 | 8 613 726 | 15 389 019 |
 
-Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général.
+- **Source** : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général.
 <!-- /tableau -->
 
 #### Statistiques et études complémentaires
@@ -711,7 +677,6 @@ Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé)
 - Nombre de retraités au 31 décembre selon la nature du droit Série depuis 1960 - Open data
 
 <!-- p. 23 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 23 -->
 
 ##### 1.2.2 Les retraités de droit direct
 
@@ -760,24 +725,21 @@ Entre fin 2023 et fin 2024, le nombre de retraités de droit direct a augmenté 
 Les assurés du régime général peuvent bénéficier de dispositifs ou mesures dérogatoires en fonction de leur parcours professionnel ou de leur situation personnelle. Ainsi, des pensions au titre de l’inaptitude au travail ont été mises en place pour les personnes reconnues inaptes dont l’état de santé ne leur permet plus de poursuivre une activité professionnelle. Ces pensions ouvrent droit à une retraite à taux plein dès l’âge légal, quelle que soit la durée d’assurance validée.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 Au 31 décembre 2024, près de 15 % des retraités de droit direct perçoivent une pension au titre de l’inaptitude (y compris ex-invalides). : Les pensions pour inaptitude et assimilées (hors invalidité) représentent 8,3 % des droits directs et les pensions d’invalidité 6,3 %.
 
 ##### Les pensions normales représentent la majorité des droits directs soit 85 %
 
-##### Répartition des retraités de droit direct par nature du droit au 31 décembre 2024
-
 <!-- tableau id=p024-t221 pages=24 -->
-Répartition des retraités de droit direct par nature du droit au 31 décembre 2024
+- **Titre** : Répartition des retraités de droit direct par nature du droit au 31 décembre 2024
 
 |  | Hommes Femmes Ensemble | En % du total des droits directs |
 | --- | --- | --- |
 | Pensions normales | 5 931 930 6 627 368 12 559 298 | 85,4% |
 | › Pensions substituées à invalidité Pensions pour inaptitude Droits non contributifs Total droit direct | 387 744 537 391 925 135 424 147 800 025 1 224 172 21 208 229 6 743 842 7 964 992 14 708 834 | 6,3% 8,3% 0,002% 100,0% |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général.
+- **Source** : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général.
+<!-- /tableau -->
 
 Entre 2004 et 2024, le nombre de retraités bénéficiant d’une pension normale a augmenté de 61 %. Ils étaient 12,6 millions fin 2024, contre 7,8 millions en 2004, soit une augmentation de 2,5 % en moyenne par an.
 
@@ -810,7 +772,6 @@ Pensions normales Pensions substituées à invalidité Pensions pour inaptitude
 Source : SNSP et SNSP-TSTI. Champ : Retraités du régime général ayant un droit direct contributif (hors outils de gestion de la Sécurité sociale pour les indépendants jusqu'à fin 2018) au 31/12 de chaque année. * Rupture de série à la suite de l'intégration du régime des travailleurs indépendants au régime général.
 
 <!-- p. 25 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 25 -->
 
 ##### La part d’ex-invalides est stable autour de 6 %, celle des inaptes diminue
 
@@ -831,19 +792,16 @@ Parmi l’ensemble des retraités de droit direct vivants fin 2024, 2,3 millions
 Pour les deux autres dispositifs dérogatoires, 52 041 retraités - soit 0,4 % - ont bénéficié d’un départ en retraite au titre de travailleurs de l’amiante et 44 339 retraités – soit 0,3 % - ont bénéficié d’un départ au titre de l’incapacité permanente.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
-
-##### Nombre de retraités en paiement au 31 décembre 2024 ayant bénéficié d’un départ en retraite anticipée ou d’une mesure dérogatoire
 
 <!-- tableau id=p026-t115 pages=26 -->
-Nombre de retraités en paiement au 31 décembre 2024 ayant bénéficié d’un départ en retraite anticipée ou d’une mesure dérogatoire
+- **Titre** : Nombre de retraités en paiement au 31 décembre 2024 ayant bénéficié d’un départ en retraite anticipée ou d’une mesure dérogatoire
 
 |  | Hommes | Femmes | Ensemble | % |
 | --- | --- | --- | --- | --- |
 | Retraites anticipées longue carrière Retraites anticipées des assurés handicapés Ensemble des retraites anticipées Travailleurs de l'amiante Incapacité permanente (pénibilité 2010) Total | Evolution 2024 2024/2023 1 568 437 3,7% 23 876 5,9% 1 592 313 3,8% 42 438 2,6% 27 229 10,1% 1 661 980 3,8% | Evolution 2024 2024/2023 701 226 4,8% 13 509 6,3% 714 735 4,8% 9 603 2,2% 17 110 11,0% 741 448 4,9% | Evolution 2024 2024/2023 2 269 663 4,1% 37 385 6,0% 2 307 048 4,1% 52 041 2,5% 44 339 10,5% 2 403 428 4,2% | parmi les droits directs 15,6% 0,3% 15,8% 0,4% 0,3% 16,5% |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités de droit direct du régime général ayant bénéficié d’un départ en retraite anticipée ou d’une mesure dérogatoire.
+- **Source** : SNSP-TSTI. Champ : Retraités de droit direct du régime général ayant bénéficié d’un départ en retraite anticipée ou d’une mesure dérogatoire.
+<!-- /tableau -->
 
 Depuis la mise en place de ce dispositif au 1er janvier 2004, la part des départs en retraite anticipée pour longue carrière parmi l’ensemble des droits directs est passée de 1,1 % en 2004 à 16 % en 2024 en lien avec la montée en charge du dispositif et ses évolutions (cf. fiche 2.1.3.2). Pour les retraites anticipées pour handicapés (ouvertes à compter du 1er juillet 2004), cette part est passée de 0,002 % en 2004 à 0,3 % en 2024. Parmi les retraités de droit direct vivants fin 2024 ayant bénéficié d’un départ en retraite anticipée, seulement 225 300 ont toujours un âge inférieur à l’âge légal fin 2024, soit 9,8 %.
 
@@ -874,7 +832,6 @@ Retraites anticipées longue carrière Retraites anticipées des assurés handic
 Source : SNSP et SNSP-TSTI. Champ Retraités de droit direct du régime général ayant bénéficié d’un départ en retraite anticipée (hors outils de gestion de la Sécurité sociale pour les indépendants jusqu'à fin 2018) au 31/12 de chaque année. * Rupture de série à la suite de l'intégration du régime des travailleurs indépendants au régime général. Pour les mesures dérogatoires, depuis l’ouverture de ces dispositifs au 1er juillet 2011, la part des retraités ayant bénéficié d’un départ au titre de l’amiante est passé de 0,02 % à 0,4 % de l’ensemble des retraités de droit direct. Pour les bénéficiaires de l’incapacité permanente, cette part est légèrement plus faible et est passée de 0,01 % en 2011 à 0,3 % fin 2024.
 
 <!-- p. 27 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 27 -->
 
 ##### Évolution de la proportion de retraités de droit direct en paiement au 31 décembre ayant bénéficié d’une mesure dérogatoire (amiante ou incapacité permanente)
 
@@ -917,7 +874,6 @@ Les droits non contributifs désignent les prestations dont le versement ne dép
 Les droits directs non contributifs (allocations mère de famille, allocations aux vieux travailleurs salariés ou allocations au vieux travailleurs non-salariés) ont quasiment disparu, connaissant une baisse très importante jusque dans les années 1990, puis diminuant peu à peu jusqu’à atteindre un effectif de 229 bénéficiaires fin 2024.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### Statistiques et études complémentaires
 
@@ -932,7 +888,6 @@ Les droits directs non contributifs (allocations mère de famille, allocations a
 - Profil des nouveaux retraités de 2021 partis au titre de l’inaptitude J. Couhin, S. Floderer – Cnav-DSPR - Étude n°2023-014
 
 <!-- p. 29 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 29 -->
 
 ##### 1.2.3 Les retraités de droit dérivé
 
@@ -975,7 +930,6 @@ Source : SNSP et SNSP-TSTI. Champ : Retraités de droit dérivé du régime gén
 [^500]: 500 000
 
 <!-- p. 30 -->
-<!-- pied-page: 30 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 92 % des retraités de droit dérivé sont des femmes
 
@@ -998,7 +952,6 @@ La pension de vieillesse de veuve ou de veuf se substitue à la pension d’inva
 1_2 Retraités du RG selon leurs droits
 
 <!-- p. 31 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 31 -->
 
 #### 1.3 LE MONTANT DES PENSIONS SERVIES
 
@@ -1010,10 +963,8 @@ Le montant global servi par le régime général correspond au total dû chaque 
 
 Ce montant global s’élève à 866 € par mois en moyenne fin 2024. Il varie fortement en fonction des types de droits du retraité au régime général. Il est plus faible pour les retraités ne percevant qu’un droit dérivé (soit 326 € par mois, ce qui est proche du montant minimum de la pension de réversion de 325 € au 1er janvier 2024 qui s’applique quand l’assuré décédé a validé au moins 15 ans au régime général). Le montant global est plus élevé quand l’assuré perçoit un droit propre et un droit dérivé.
 
-##### Montant global mensuel moyen servi au 31 décembre 2024 selon les droits des retraités
-
 <!-- tableau id=p031-t361 pages=31 -->
-Montant global mensuel moyen servi au 31 décembre 2024 selon les droits des retraités
+- **Titre** : Montant global mensuel moyen servi au 31 décembre 2024 selon les droits des retraités
 
 |  | Hommes Femmes Ensemble | Écart femmes/ hommes |
 | --- | --- | --- |
@@ -1031,15 +982,13 @@ Montant global mensuel moyen servi au 31 décembre 2024 selon les droits des ret
 | › Bénéficiaire d'un droit dérivé servi avec un droit direct | 1 141 € 1 039 € 1 049 € | -9% |
 | › Ensemble des retraités | 978 € 778 € 866 € | -20% |
 
-Source : SNSP-TSTI.
+- **Source** : SNSP-TSTI.
+- **Champ** : Retraités (de droit direct et/ou de droit dérivé) du régime général. Note : le montant global est le montant brut total dû par le régime général au retraité, en additionnant ses droits directs et dérivés et ses compléments de pension (dont le minimum vieillesse).
 <!-- /tableau -->
-
-Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général. Note : le montant global est le montant brut total dû par le régime général au retraité, en additionnant ses droits directs et dérivés et ses compléments de pension (dont le minimum vieillesse).
 
 Le montant servi dépend également de la carrière de l’assuré, et notamment de sa carrière au régime général ou auprès d’un régime aligné. Ainsi, les assurés ayant une carrière complète au régime général (c’est-à-dire y ayant obtenu une pension à taux plein sans prorata de durée d’assurance) bénéficient en moyenne d’un montant global de pension de 1 291 € par mois de ce régime (en comptant l’éventuel droit dérivé et les compléments de pensions).
 
 <!-- p. 32 -->
-<!-- pied-page: 32 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 Les bénéficiaires d’une pension pour inaptitude (hors ex-invalides) ont en moyenne une pension globale relativement faible (746 € par mois). Bien que leur pension soit calculée à taux plein, leur durée d’assurance totale est en général courte ce qui réduit leur retraite via le coefficient de proratisation (coefficient intervenant dans le calcul de la pension, qui rapporte la durée d’assurance au régime général à celle requise pour la génération).
 
@@ -1052,7 +1001,6 @@ Le montant global mensuel moyen servi aux femmes par le régime général est de
 Les pensions globales versées par le régime sont de montants très variés, ce qui reflète la grande diversité des situations et carrières des retraités dans le régime. La part des retraités percevant un montant mensuel moyen inférieur à 900 € brut est de 50 %. Elle est plus importante chez les femmes (59 %) que chez les hommes (39 %). À l’inverse, 16 % des pensions servies aux hommes se situent entre 1 200 € et 1 400 € par mois, contre 10 % de celles des femmes. Environ 10 % des retraités perçoivent moins de 100 € par mois, en général en raison d’une carrière très courte au régime général. Cette répartition évolue peu en euros constant avec les années : fin 2021, les hommes étaient plus nombreux dans la tranche allant de 1 300 € à 1 399 € comme aujourd’hui, les femmes étaient en revanche les plus nombreuses dans la tranche allant de 700 € à 799 € (contre 800 € à 899 € aujourd’hui).
 
 <!-- p. 33 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 33 -->
 
 ##### Répartition des montants globaux mensuels servis au 31 décembre 2024, par tranches de montant
 
@@ -1085,7 +1033,6 @@ Le montant global de la retraite correspond au montant d’une mensualité norma
 - Les écarts de pensions tous régimes entre les hommes et les femmes : analyse sur les nouveaux retraités de droit propre du régime général de 2017 M. Julliot – Cnav-DSPR - Étude n°2021-072
 
 <!-- p. 34 -->
-<!-- pied-page: 34 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 1.3.2 L’évolution du montant global des pensions
 
@@ -1128,7 +1075,6 @@ Le taux de croissance annuel varie entre -0,5 % et 2 % jusqu’en 2023. Depuis l
 [^0]: 0 €
 
 <!-- p. 35 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 35 -->
 
 Entre 2004 et 2024, le montant global moyen (hommes et femmes confondus) des retraités ayant une carrière complète au régime général est passé de 1 230 € à 1 291 €, soit une augmentation totale de 5 % en euros constants (euro 2024). L’évolution de la pension globale des femmes a été très légèrement supérieure à celle des hommes (7,5 % contre 5,5 %).
 
@@ -1168,7 +1114,6 @@ Source : SNSP et SNSP TSTI. Champ : Retraités de droit direct ayant une carriè
 - Montant global de la retraite au 31 décembre Série depuis 1960 - Open data
 
 <!-- p. 36 -->
-<!-- pied-page: 36 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 1.3.3 La revalorisation des montants
 
@@ -1176,10 +1121,8 @@ Source : SNSP et SNSP TSTI. Champ : Retraités de droit direct ayant une carriè
 
 En 2024, les retraites ont été revalorisées de 5,3 % (contre 0,8 % en 2023). En 2022, les retraites avaient été revalorisées en deux temps (pour un total de 5,1 %) en raison d’une accélération de l’inflation en 2021 et début 2022. Ces fortes évolutions contrastent avec celles précédemment observées. Entre fin 2002 et fin 2021, les taux de revalorisation de la pension au régime général variaient selon les années entre 0 % et environ 2 %, tandis que les taux d’inflation oscillaient entre 0 % et près de 3 %. La période fin 2001 - fin 2013 a connu la plus forte revalorisation des pensions brutes avec un taux annuel moyen de 1,7 %, identique à l’inflation. Durant cette période, la revalorisation était calculée à partir de l’inflation prévue. Toutefois, du fait d’écarts aux prévisions importants (donnant lieu à des correctifs l’année suivante), les chroniques annuelles d’évolution des revalorisations et de l’inflation ont été assez différentes. Cela a conduit à privilégier à partir de 2016 une indexation sur l’inflation observée.
 
-##### Revalorisation de la pension au régime général entre fin 2004 et fin 2024
-
 <!-- tableau id=p036-t321 pages=36 -->
-Revalorisation de la pension au régime général entre fin 2004 et fin 2024
+- **Titre** : Revalorisation de la pension au régime général entre fin 2004 et fin 2024
 
 | Années | Inflation y compris tabac Inflation hors tabac en Revalorisation de la en glissement annuel glissement annuel entre pension au RG entre entre décembre n et décembre n et décembre n et décembre n-1 décembre n-1 décembre n-1 |
 | --- | --- |
@@ -1210,7 +1153,6 @@ Revalorisation de la pension au régime général entre fin 2004 et fin 2024
 (indice des prix à la consommation, hors et y compris tabac en glissement annuel - Ensemble des ménages - France - Base 2015). Note : pour 2020, la revalorisation de 0,74 % est une moyenne pondérée des revalorisations appliquées dans les différentes tranches de retraite tous régimes (variant de 0,3% à 1%). Pour 2022, la revalorisation est la combinaison de la revalorisation au 1er janvier (1,1 %) et au 1er juillet (4 %), soit 5,14 % au total (1,011*1,04-1). Dans les tableaux, les valeurs sont arrondies pour l’affichage, mais non pour les calculs.
 
 <!-- p. 37 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 37 -->
 
 À partir de 2014, des mesures ont été prises afin de maîtriser la revalorisation des pensions (gel, décalage, revalorisation inférieure…). La revalorisation des pensions est devenue beaucoup moins importante avec une moyenne annuelle de 1,2 % (sur la période 2014-2024), alors que l’inflation (hors tabac) était plus élevée avec une moyenne annuelle de 1,6 %. En 2021, un pic d’inflation de 2,8 % a largement dépassé la revalorisation qui a été de 0,4 %. En 2022, un pic d’inflation a également été observé (5,9 %), avec une revalorisation des retraites de 5,1 %, beaucoup plus importante que les années précédentes (1,1 % au 1er janvier puis 4 % au 1er juillet). La revalorisation des pensions, qui s’appuie désormais sur l’inflation observée, s’ajuste donc avec un décalage sur cette dernière. En période d’inflation croissante, la revalorisation est inférieure à l’inflation (ce qui a conduit à une revalorisation intermédiaire en 20224), tandis qu’en période de ralentissement de l’inflation, elle lui est supérieure. En moyenne, elle lui est égale sauf mesure spécifique. En 2024 l’inflation a connu une baisse, passant de 5,9 % en 2022 à 3,7 % en 2023 puis 1,3 % en 2024.
 
@@ -1247,14 +1189,11 @@ Source : Législation Cnav pour le coefficient de revalorisation des pensions br
 [^4]: 4 Une revalorisation de 4 % a été mise en œuvre au 1er juillet 2022 par anticipation sur la revalorisation du 1er janvier 2023.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Entre 2004 et 2024, le montant global mensuel moyen des pensions des retraités du régime général est passé de 530 € à 866 € en euros courants, et de 733 € à 866 € en euros constants 2024
 
-##### Évolution des pensions globales moyennes au 31 décembre
-
 <!-- tableau id=p038-t146 pages=38 -->
-Évolution des pensions globales moyennes au 31 décembre
+- **Titre** : Évolution des pensions globales moyennes au 31 décembre
 
 | Année › 2001 | € courant Evolution Montant moyen annuelle › 494,15 € 507,22 € 2,6% 516,73 € 1,9% 530,12 € 2,6% 544,00 € 2,6% 557,79 € 2,5% 572,62 € 2,7% 588,54 € 2,8% 598,63 € 1,7% 608,71 € 1,7% 624,36 € 2,6% 641,04 € 2,7% 653,04 € 1,9% | € courant Evolution Montant moyen annuelle › 494,15 € 507,22 € 2,6% 516,73 € 1,9% 530,12 € 2,6% 544,00 € 2,6% 557,79 € 2,5% 572,62 € 2,7% 588,54 € 2,8% 598,63 € 1,7% 608,71 € 1,7% 624,36 € 2,6% 641,04 € 2,7% 653,04 € 1,9% | € 2024 (montants corrigés de l'inflation) Evolution Montant moyen annuelle › 729,05 € 731,51 € 0,3% 729,18 € -0,3% 732,69 € 0,5% 740,04 € 1,0% 747,58 € 1,0% 748,01 € 0,1% 761,19 € 1,8% 767,34 € 0,8% 766,46 € -0,1% 766,99 € 0,1% 777,38 € 1,4% 786,42 € 1,2% |
 | --- | --- | --- | --- |
@@ -1293,7 +1232,6 @@ Source : Législation Cnav pour le coefficient de revalorisation des pensions br
 sociale pour les indépendants jusqu'à fin 2018). * Rupture de série à la suite de l'intégration du régime des travailleurs indépendants au régime général. Note : le montant global est le montant brut total dû par le régime général au retraité, en additionnant ses droits directs et dérivés et ses compléments de pension (dont le minimum vieillesse). Les montants en euro 2024 (montants corrigés de l’inflation) correspondent au pouvoir d’achat effectif des retraités année par année, permettant ainsi de comparer l’évolution du niveau de vie.
 
 <!-- p. 39 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 39 -->
 
 Fin 2024, le montant global mensuel versé par le régime général est en moyenne de 866 € (cf. fiche 1.3.1). Fin 2004, ce montant moyen était de 530 € en euros courants. Il correspondait à la retraite moyenne effectivement perçue par les retraités à l’époque. Après correction de l’inflation, ce montant de 2004 équivaut à 733 euros de 2024. Entre 2004 et 2024, le montant global mensuel moyen des pensions a augmenté de 63 % en euros courants et de 18 % en euros constants de 2024. La hausse de la retraite moyenne en euros courants correspond donc pour une large part à celle de l’inflation. Néanmoins, même après correction de l’inflation, la pension globale moyenne progresse de 18 %, traduisant une hausse relative des retraites brutes versées par le régime général, liée à l’effet « noria ». Une partie de cette hausse (3 %) est due à la prise en compte des droits liés à une carrière d’indépendant à compter de 2019. Si on corrige cet effet, la hausse est de de 15 %.
 
@@ -1314,7 +1252,6 @@ La méthode de calcul du taux de revalorisation a également évolué au cours d
 Méthode de calcul des pensions versées en décembre en euros 2024 : les euros constants sont calculés à partir des taux d’inflation avec tabac, en glissement annuel (inflation entre décembre n-1 et n). Ce calcul s’appuie donc sur les taux d’inflation, et non sur les taux de revalorisations des retraites.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 1.3.4 Le montant de base des droits directs
 
@@ -1361,7 +1298,6 @@ Hommes Femmes Ensemble
 Source : SNSP-TSTI. Champ : Retraités de droit direct du régime général (droit direct servi seul ou avec un droit dérivé). Note : le montant de base du droit direct correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum contributif et de maximum), y compris la majoration enfant de 10 %.
 
 <!-- p. 41 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 41 -->
 
 ##### Près de la moitié des retraités de droit direct ont une pension de base inférieure à 800 € : 60 % des femmes et 37 % des hommes
 
@@ -1429,7 +1365,6 @@ Source : SNSP et SNSP-TSTI. Champ : Retraités de droit direct du régime géné
 [^1]: 1 000 000
 
 <!-- p. 42 -->
-<!-- pied-page: 42 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 Entre fin 2002 et fin 2011 le nombre de retraités ayant une pension de droit direct portée au minimum contributif augmentait chaque année en moyenne de près de 5 %. À partir du 1er janvier 2012, les règles d’attribution du minimum contributif ont changé. Désormais, le minimum contributif fait l’objet de conditions plus restrictives puisqu’il est soumis à un écrêtement en fonction des pensions tous régimes (cf. fiche 2.1.4.1). Ces nouvelles mesures ont mis un frein à la hausse des bénéficiaires et depuis, le nombre de retraités ayant une pension de droit direct portée au minimum contributif diminue chaque année.
 
@@ -1446,7 +1381,6 @@ Le retraité peut aussi avoir droit à un complément en fonction des barèmes d
 Le minimum contributif est un dispositif qui permet de majorer la pension de retraite de base de l’assuré. Le minimum contributif s’applique aux personnes qui, bien qu’ayant atteint le taux plein, ont cotisé sur des faibles salaires et perçoivent une retraite (base et complémentaire) inférieure à un montant plafond. Selon le nombre de trimestres validés par l’assuré (120 ou plus), le minimum contributif peut être majoré.
 
 <!-- p. 43 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 43 -->
 
 ##### 1.3.5 Le montant de base des droits dérivés
 
@@ -1456,18 +1390,16 @@ Au 31 décembre 2024, près de 2,8 millions de retraités sont bénéficiaires d
 
 Fin 2024, le montant brut de base du droit dérivé au régime général est, en moyenne, de 395 € par mois. Pour les 680 185 retraités bénéficiaires d’un droit dérivé servi seul (i.e. sans droit direct), son montant mensuel moyen est de 308 €. Le montant de base du droit dérivé est plus élevé pour les 2 117 205 retraités bénéficiaires d’un droit dérivé servi avec un droit direct (422 €).
 
-##### Montant mensuel moyen de base du droit dérivé au 31 décembre 2024
-
 <!-- tableau id=p043-t345 pages=43 -->
-Montant mensuel moyen de base du droit dérivé au 31 décembre 2024
+- **Titre** : Montant mensuel moyen de base du droit dérivé au 31 décembre 2024
 
 |  | Hommes Femmes Ensemble |
 | --- | --- |
 | Droits dérivés servis seuls Droits dérivés servis avec un droit direct | 229 € 312 € 308 € 281 € 437 € 422 € |
 | › Ensemble des droits dérivés | 274 € 406 € 395 € |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités de droit dérivé du régime général (droit dérivé servi seul ou avec un droit direct). Note : le montant de base du droit dérivé correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum et de maximum), y compris la majoration de la pension de réversion et la majoration enfants de 10 %.
+- **Source** : SNSP-TSTI. Champ : Retraités de droit dérivé du régime général (droit dérivé servi seul ou avec un droit direct). Note : le montant de base du droit dérivé correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum et de maximum), y compris la majoration de la pension de réversion et la majoration enfants de 10 %.
+<!-- /tableau -->
 
 ##### Répartition des retraités de droit dérivé selon le montant mensuel moyen de base de droit dérivé au 31 décembre 2024
 
@@ -1502,7 +1434,6 @@ Droits dérivés servis avec un droit direct Droits dérivés servis seuls Ensem
 Source : SNSP-TSTI. Champ : Retraités de droit dérivé du régime général (droit dérivé servi seul ou avec un droit direct). Note : le montant de base du droit dérivé correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum et de maximum), y compris la majoration de la pension de réversion et la majoration enfants de 10 %.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 Parmi les retraités bénéficiaires d’un droit dérivé fin 2024, 35 % ont un montant inférieur à 300 € (50 % pour les hommes et 34 % pour les femmes).
 
@@ -1514,10 +1445,8 @@ Le maximum du montant de base du droit dérivé servi seul ne peut pas dépasser
 
 Parmi les retraités bénéficiant à la fois d’un droit direct et d’un droit dérivé au régime général, la part du droit dérivé représente 41 % de la totalité du montant mensuel moyen de la retraite de base perçue. Cette part est plus importante chez les femmes (43 %) que chez les hommes où elle n’est que de 25 %.
 
-##### Montant mensuel moyen de base* servi aux bénéficiaires d’un droit direct servi avec un droit dérivé au 31 décembre 2024
-
 <!-- tableau id=p044-t361 pages=44 -->
-Montant mensuel moyen de base* servi aux bénéficiaires d’un droit direct servi avec un droit dérivé au 31 décembre 2024
+- **Titre** : Montant mensuel moyen de base* servi aux bénéficiaires d’un droit direct servi avec un droit dérivé au 31 décembre 2024
 
 | Montant de l'avantage de droit direct Hommes Montant de l'avantage de droit dérivé Total des deux avantages Montant de l'avantage de droit direct Femmes Montant de l'avantage de droit dérivé Total des deux avantages | + | Montant mensuel moyen de base › 847 € 281 € | Part du montant de chaque avantage › 75,1% 24,9% | Effectif |
 | --- | --- | --- | --- | --- |
@@ -1539,7 +1468,6 @@ Montant mensuel moyen de base* servi aux bénéficiaires d’un droit direct ser
 1_3_ Montant des pensions servies
 
 <!-- p. 45 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 45 -->
 
 #### Pour en savoir plus
 
@@ -1568,7 +1496,6 @@ Montant de référence au 31 décembre 2024 :
 Le montant de base du droit dérivé présenté dans les tableaux et graphiques inclut la majoration enfant de 10 % et la majoration de la pension de réversion, mais pas les autres avantages complémentaires du régime général (majoration forfaitaire pour enfants, majoration L. 814-2/3, allocations du minimum vieillesse et Asi), ni l’éventuel droit direct, ni les avantages de base des autres régimes et les retraites complémentaires. C’est un montant brut avant prélèvements sociaux.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 1.4 LES MAJORATIONS DE PENSIONS
 
@@ -1576,10 +1503,8 @@ Le montant de base du droit dérivé présenté dans les tableaux et graphiques 
 
 Parmi les différents avantages complémentaires servis aux retraités de droit direct ou de droit dérivé, la majoration pour enfants de 10 % est l’avantage le plus courant puisqu’au 31 décembre 2024, 5,6 millions de retraités en bénéficient (soit 36,4 % des retraités). Le nombre de bénéficiaires a progressé jusqu’en 2019 (avec la hausse du nombre de retraités) mais il diminue en 2020 et se stabilise entre 2021 et 2022. En 2023 et 2024, une légère baisse (0,5 % et 0,2 %) est observable. La part des bénéficiaires était plus élevée en 2003 (44 %). Elle a diminué progressivement avec l’arrivée à la retraite de générations ayant moins souvent élevé trois enfants ou plus.
 
-##### Nombre de pensions assorties d'un avantage complémentaire selon le sexe du titulaire de la retraite de base au 31 décembre 2024
-
 <!-- tableau id=p046-t278 pages=46 -->
-Nombre de pensions assorties d'un avantage complémentaire selon le sexe du titulaire de la retraite de base au 31 décembre 2024
+- **Titre** : Nombre de pensions assorties d'un avantage complémentaire selon le sexe du titulaire de la retraite de base au 31 décembre 2024
 
 |  | Hommes | Femmes | Ensemble | Montant |
 | --- | --- | --- | --- | --- |
@@ -1589,9 +1514,9 @@ Nombre de pensions assorties d'un avantage complémentaire selon le sexe du titu
 | ››› Majoration pour conjoint coexistant |  |  |  |  |
 | ›››› Majoration pour tierce personne |  |  |  |  |
 | ›››› Source : SNSP-TSTI. Avantages liés à un droit dérivé Majoration de la pension de réversion 2 694 1,1% Majoration forfaitaire pour charge d'enfant 311 0,1% |  | 297 102 11,6% 2 390 0,1% | 299 796 10,7% 2 701 0,1% | 3 2 € 126 € |
-<!-- /tableau -->
 
-Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général bénéficiant d’un avantage complémentaire. Lecture : des majorations forfaitaires pour charge d’enfant sont versées à 2 701 retraités, qui peuvent bénéficier de plusieurs majorations s’ils ont plusieurs enfants à charge.
+- **Champ** : Retraités (de droit direct et/ou de droit dérivé) du régime général bénéficiant d’un avantage complémentaire. Lecture : des majorations forfaitaires pour charge d’enfant sont versées à 2 701 retraités, qui peuvent bénéficier de plusieurs majorations s’ils ont plusieurs enfants à charge.
+<!-- /tableau -->
 
 ###### Les droits directs peuvent être assortis :
 
@@ -1602,7 +1527,6 @@ Champ : Retraités (de droit direct et/ou de droit dérivé) du régime généra
 - de la majoration pour tierce personne : 15 654 retraités en bénéficient au 31 décembre 2024, soit 0,1% de l’ensemble des retraités de droit direct, - 3 % par rapport au 31 décembre 2023 (16 062 bénéficiaires au 31 décembre 2023). La part des bénéficiaires évolue à la baisse depuis 20 ans. Fin 2003, on dénombrait 18 451 bénéficiaires soit 0,2 % des retraités de droit direct.
 
 <!-- p. 47 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 47 -->
 
 ###### Les droits dérivés peuvent être assortis :
 
@@ -1629,7 +1553,6 @@ La majoration forfaitaire pour charge d’enfant peut être attribuée aux titul
 1_4_ Majorations de pensions
 
 <!-- p. 48 -->
-<!-- pied-page: 48 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 1.5 LE MINIMUM VIEILLESSE, L’ASI ET LA MAJORATION L814-2
 
@@ -1647,10 +1570,8 @@ Le minimum vieillesse vise à assurer un niveau minimum de ressources aux person
 
 - 81 593 allocataires bénéficient encore de l’allocation supplémentaire (L. 815-2/3). Les bénéficiaires du minimum vieillesse dénombrés ici n’incluent pas les retraités bénéficiant uniquement de la majoration L. 814-2 (cf. fiche 1.5.2), le montant maximum de cette dernière étant nettement plus faible que celui de l’Aspa.
 
-##### Nombre de pensions assorties du minimum vieillesse ou de l’ASI et nombre de bénéficiaires par type d’allocation au 31 décembre 2024
-
 <!-- tableau id=p048-t383 pages=48 -->
-Nombre de pensions assorties du minimum vieillesse ou de l’ASI et nombre de bénéficiaires par type d’allocation au 31 décembre 2024
+- **Titre** : Nombre de pensions assorties du minimum vieillesse ou de l’ASI et nombre de bénéficiaires par type d’allocation au 31 décembre 2024
 
 |  | Sexe(1) | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › a - à titre personnel | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › b - à titre de conjoint seul | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › c - à titre personnel et conjoint | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › Total (a + b + c) | Ensemble des bénéficiaires de l'allocation du minimum vieillesse ou de l'ASI (2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,12 +1587,11 @@ Nombre de pensions assorties du minimum vieillesse ou de l’ASI et nombre de b�
 |  | Hommes | 279 481 | 108 | 558 | 280 147 | 280 705 |
 | › Ensemble | Femmes | 360 208 | 19 | 114 | 360 341 | 360 455 |
 |  | Ensemble | 639 689 | 127 | 672 | 640 488 | 641 160 |
+
+- **Source** : SNSP-TSTI. Champ : Retraités du régime général bénéficiant de l’ASI ou du Minimum Vieillesse (1) Sexe du retraité bénéficiaire de l'allocation servie à titre personnel et/ou conjoint à charge en complément de sa pension. (2) Le cumul de chaque allocation n'est pas égal à l'effectif ensemble car un retraité peut être bénéficiaire d'une allocation à titre personnel et d'une autre allocation à titre de conjoint à charge et dans ce cas il est compté 2 fois. Lecture : 249 503 hommes retraités perçoivent un montant d’Aspa versé par le régime général avec leur pension. Pour 249 039 d’entre eux, le montant qui leur est versé correspond à leur droit personnel à l’Aspa. 114 hommes retraités perçoivent avec leur retraite un montant d’Aspa correspondant à un droit ouvert uniquement pour leur conjoint (par exemple, si eux-mêmes ne vérifient pas la condition d’âge pour en bénéficier). L’allocation supplémentaire L. 815-2/3 n’est plus attribuée mais continue à être payée aux allocataires qui en étaient déjà bénéficiaires avant 2006. Comme l’Aspa, cette allocation n’était pas exportable sauf pour les retraités résidant dans l'un des onze états adhérents à l’Union européenne avant le 1er juin 1992. On dénombre encore 737 bénéficiaires de cette allocation résidant à l’étranger.
 <!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités du régime général bénéficiant de l’ASI ou du Minimum Vieillesse (1) Sexe du retraité bénéficiaire de l'allocation servie à titre personnel et/ou conjoint à charge en complément de sa pension. (2) Le cumul de chaque allocation n'est pas égal à l'effectif ensemble car un retraité peut être bénéficiaire d'une allocation à titre personnel et d'une autre allocation à titre de conjoint à charge et dans ce cas il est compté 2 fois. Lecture : 249 503 hommes retraités perçoivent un montant d’Aspa versé par le régime général avec leur pension. Pour 249 039 d’entre eux, le montant qui leur est versé correspond à leur droit personnel à l’Aspa. 114 hommes retraités perçoivent avec leur retraite un montant d’Aspa correspondant à un droit ouvert uniquement pour leur conjoint (par exemple, si eux-mêmes ne vérifient pas la condition d’âge pour en bénéficier). L’allocation supplémentaire L. 815-2/3 n’est plus attribuée mais continue à être payée aux allocataires qui en étaient déjà bénéficiaires avant 2006. Comme l’Aspa, cette allocation n’était pas exportable sauf pour les retraités résidant dans l'un des onze états adhérents à l’Union européenne avant le 1er juin 1992. On dénombre encore 737 bénéficiaires de cette allocation résidant à l’étranger.
-
 <!-- p. 49 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 49 -->
 
 ##### 1.5.1.2 L’évolution du nombre de prestataires du minimum vieillesse
 
@@ -1733,7 +1653,6 @@ Sources : SNSP et SNSP -TSTI. Champ : Retraités (de droit direct et/ou de droit
 [^5]: 5 Il avait précédemment augmenté suite aux coups de pouce de 1999-2000 par rapport à la revalorisation des retraites ou à la revalorisation du plafond pour une personne seule entre 2009 et 2012.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Une majorité de personnes seules et de femmes bénéficiaires du minimum vieillesse
 
@@ -1742,7 +1661,6 @@ Plus de 75 % des bénéficiaires du minimum vieillesse sont seuls (veufs, divorc
 Au 31 décembre 2024, les femmes représentent 56 % des bénéficiaires d’un minimum vieillesse ou de l’ASI à titre personnel ou conjoint à charge. Les femmes, du fait de leurs pensions de retraite plus faibles, et vivant plus souvent seules aux âges élevés, sont plus nombreuses à bénéficier du dispositif. Le minimum vieillesse ne peut être obtenu qu’après l’éventuelle retraite personnelle au régime général, à partir de 62 ans pour les bénéficiaires d’une retraite pour inaptitude, et de 65 ans pour les autres.
 
 <!-- p. 51 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 51 -->
 
 ##### 1.5.1.3 L’âge des bénéficiaires du minimum vieillesse
 
@@ -1759,7 +1677,6 @@ L’allocation supplémentaire L. 815-2/3 n’étant plus attribuée depuis 2006
 Concernant l’Aspa et l’ASI, les tranches d’âges sont bien plus dispersées et concernent en partie des bénéficiaires plus jeunes. Les bénéficiaires de l’Aspa ont au minimum 62 ans (âge légal minimal auquel le droit peut être ouvert pour les titulaires d’un droit direct au titre de l’inaptitude), mais dans le cas général les retraités ne peuvent l’obtenir qu’à partir de 65 ans. De plus, les assurés ne peuvent bénéficier de l’Aspa qu’après avoir fait valoir leurs éventuels droits directs ou dérivés. C’est pour cela qu’un certain nombre d’assurés attendaient leurs 65 ans – qui correspondait avant la réforme des retraites de 2010 à l’âge d’annulation de la décote – pour obtenir leur droit direct à taux plein et pour obtenir l’Aspa dès le point de départ de leur retraite. Depuis, l’âge Aspa (65 ans) a été déconnecté de l’âge d’annulation de la décote (repoussé progressivement à 67 ans). Le nombre de bénéficiaires augmente donc nettement en fonction de l’âge de 65 à 68 ans, et sont les plus nombreux à 69 ans (39 746 allocataires). La moitié des bénéficiaires de l’Aspa sont âgés de 62 à 70 ans. Une diminution importante des effectifs s’observe pour les allocataires âgés de 78 ans et plus du fait qu’une bonne partie des allocataires « potentiels » de l’Aspa bénéficient de l’allocation L.815-2/3.
 
 <!-- p. 53 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 53 -->
 
 ##### 1.5.1.4 Les montants du minimum vieillesse et de l’ASI
 
@@ -1767,10 +1684,8 @@ Concernant l’Aspa et l’ASI, les tranches d’âges sont bien plus dispersée
 
 Au 31 décembre 2024, 640 488 retraités sont bénéficiaires d’une allocation du minimum vieillesse ou de l’ASI servies à titre personnel ou pour leur conjoint à charge (pour un nombre total d’allocataires de 641 160). Parmi eux, 97 % perçoivent ces allocations en complément d’un droit direct. Le montant mensuel moyen servi au titre de ces allocations est de 485 €.
 
-##### Montants mensuels moyens des allocations du minimum vieillesse et de l’ASI au 31 décembre 2024
-
 <!-- tableau id=p053-t227 pages=53 -->
-Montants mensuels moyens des allocations du minimum vieillesse et de l’ASI au 31 décembre 2024
+- **Titre** : Montants mensuels moyens des allocations du minimum vieillesse et de l’ASI au 31 décembre 2024
 
 |  | Hommes Droits Droits directs servis dérivés Total seuls ou avec servis un droit dérivé seuls | Femmes Droits Droits directs dérivés servis seuls Total servis ou avec un seuls droit dérivé | Ensemble Droits Droits directs dérivés servis seuls Total servis ou avec un seuls droit dérivé |
 | --- | --- | --- | --- |
@@ -1794,7 +1709,6 @@ Montant moyen 243 € 535 € 332 € 224 € 460 € 439 € 235 € 464 € 42
 Source : SNSP TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général bénéficiant de l’ASI ou d’une allocation du minimum vieillesse. Le cumul de chaque allocation n'est pas égal à l'effectif ensemble car il se peut qu'un retraité soit bénéficiaire d'une allocation à titre personnel et bénéficiaire d'une autre allocation à titre de conjoint à charge et dans ce cas il serait compté deux fois.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Pour 64 % des retraités percevant le minimum vieillesse, son montant est inférieur à 600 € par mois
 
@@ -1833,7 +1747,7 @@ non)
 non)
 
 <!-- tableau id=p054-t321 pages=54 -->
-non)
+- **Titre** : non)
 
 |  |
 | --- |
@@ -1856,7 +1770,6 @@ non)
 - Résultats des opérations 2024 sur le non-recours ASPA F. Baris, M. Ménard – Étude n°2025-023
 
 <!-- p. 55 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 55 -->
 
 #### Pour en savoir plus
 
@@ -1881,7 +1794,6 @@ Le droit à l'ASI prend fin dès que le titulaire remplit la condition d'âge po
 L’allocation supplémentaire L. 815-2/3 : allocation supplémentaire du minimum vieillesse (ASV) qui permet d’atteindre le montant du minimum vieillesse fixé au 1er janvier 2024 à 8 207,37 € par an pour une personne seule (soit 683,94 € par mois), et à 10 980,22 € par an pour un couple (soit 915,01 € par mois). Cette allocation n’est plus attribuée depuis 2006 et a été remplacée par l’Aspa. Elle était soumise à condition de résidence en France.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 1.5.2 La majoration L. 814-2
 
@@ -1891,10 +1803,8 @@ La majoration L. 814-2 n’est plus attribuée depuis la mise en place de l’As
 
 Au 31 décembre 2024, parmi l’ensemble des retraités en paiement, 69 595 avaient une pension assortie de la majoration L. 814-2 servie à titre personnel et/ou à titre de conjoint à charge (soit 0,5 % des retraités). Les allocations pouvant être servies à titre personnel et de conjoint, le nombre de bénéficiaires est légèrement supérieur, et est de 75 226.
 
-##### Nombre de bénéficiaires de la majoration article L. 814-2 au 31 décembre 2024
-
 <!-- tableau id=p056-t273 pages=56 -->
-Nombre de bénéficiaires de la majoration article L. 814-2 au 31 décembre 2024
+- **Titre** : Nombre de bénéficiaires de la majoration article L. 814-2 au 31 décembre 2024
 
 |  | Hommes › % par rapport Effectif à l'ensemble des retraités | Femmes › % par rapport Effectif à l'ensemble des retraités | Ensemble › % par rapport Effectif à l'ensemble des retraités |
 | --- | --- | --- | --- |
@@ -1904,14 +1814,13 @@ Nombre de bénéficiaires de la majoration article L. 814-2 au 31 décembre 2024
 | - à titre personnel et conjoint à charge (c) | 5 595 0,1% | 36 0,0% | 5 631 0,0% |
 | Total | 44 468 0,7% | 25 127 0,29% | 69 595 0,5% |
 | Ensemble des bénéficiaires de la majoration L. 814-2 (a + b + 2c) | 50 063 | 25 163 | 75 226 |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général bénéficiant de la majoration L.814-2.
+- **Source** : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général bénéficiant de la majoration L.814-2.
+<!-- /tableau -->
 
 Cette majoration n’étant plus attribuée depuis le 1er janvier 2006. Ainsi, depuis 2006, le nombre de bénéficiaires a diminué de 80 %. Au 31 décembre 2024, ils étaient 75 226 à être bénéficiaires soit 12,3 % de moins par rapport au 31 décembre 2023.
 
 <!-- p. 57 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 57 -->
 
 ##### Évolution du nombre de bénéficiaires de la majoration article L. 814-2 au 31 décembre 2024
 
@@ -1944,10 +1853,8 @@ Source SNSP et SNSP TSTI. Champ : Retraités (de droit direct et/ou de droit dé
 
 Contrairement à l’Aspa, cette majoration n’est pas conditionné à une résidence en France. Ainsi, 75,6 % des bénéficiaires résident à l’étranger. C’est en Afrique où cette population est la plus importante : ils sont  73 % à résider en Afrique dont 63 % en Algérie. 1,8 % des bénéficiaires résident en Europe hors France.
 
-##### Répartition des bénéficiaires de la majoration article L. 814-2 selon la résidence au 31 décembre 2024
-
 <!-- tableau id=p057-t520 pages=57 -->
-Répartition des bénéficiaires de la majoration article L. 814-2 selon la résidence au 31 décembre 2024
+- **Titre** : Répartition des bénéficiaires de la majoration article L. 814-2 selon la résidence au 31 décembre 2024
 
 | Résidence › - France › - Europe : › - dont : Communauté européenne + AELE - dont Espagne › - dont Pologne | Hommes Effectif % › 7 684 15,3 % › 898 1,8% › 829 1,7% 76 0,2% › 9 0,0% | Femmes Effectif % › 10 680 42,4 % › 490 1,9% › 441 1,8% 70 0,3% › 43 0,2% | Ensemble Effectif % › 18 364 24,4 % › 1 388 1,8% › 1 270 1,7% 146 0,2% › 52 0,1% |
 | --- | --- | --- | --- |
@@ -1962,13 +1869,11 @@ Répartition des bénéficiaires de la majoration article L. 814-2 selon la rés
 | ›› - Océanie | 2 0,0% | 2 0,0% | 4 0,0% |
 | Total | 50 063 100,0% | 25 163 100,0% | 75 226 100,0% |
 
-Source : SNSP TSTI.
+- **Source** : SNSP TSTI.
+- **Champ** : Retraités (de droit direct et/ou de droit dérivé) du régime général bénéficiant de la majoration L.814-2. Les bénéficiaires de cette majoration sont très âgés : 88,3 ans en moyenne. Le montant mensuel moyen servi de la majoration L814-2 s’élève à 192,40 €.
 <!-- /tableau -->
 
-Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général bénéficiant de la majoration L.814-2. Les bénéficiaires de cette majoration sont très âgés : 88,3 ans en moyenne. Le montant mensuel moyen servi de la majoration L814-2 s’élève à 192,40 €.
-
 <!-- p. 58 -->
-<!-- pied-page: 58 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### Pour en savoir plus
 
@@ -1981,7 +1886,6 @@ La majoration prévue à l'article L. 814-2 du code de la sécurité sociale n'e
 1_5_ MV, ASI et L.814-2
 
 <!-- p. 59 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 59 -->
 
 #### 1.6 LES PRELEVEMENTS OBLIGATOIRES SUR LES RETRAITES
 
@@ -1995,17 +1899,15 @@ Au 31 décembre 2024, 2,5 % des retraités du régime général étaient assujet
 
 Les masses financières au titre de la cotisation assurance maladie s’élèvent à 64 millions d’euros en 2024 soit une augmentation de 3,9 % par rapport à l’année 2023.
 
-##### La cotisation maladie prélevée sur les retraites en 2023 et 2024
-
 <!-- tableau id=p059-t311 pages=59 -->
-La cotisation maladie prélevée sur les retraites en 2023 et 2024
+- **Titre** : La cotisation maladie prélevée sur les retraites en 2023 et 2024
 
 |  | 2023 61,9 M€ | 2024 64,3 M€ | Évolution 2023/2024 2,4 M€ | Évolution en % 3,9% |
 | --- | --- | --- | --- | --- |
 | Cotisation maladie |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cnav / Sinergi. Champ : Régime général (salariés, travailleurs indépendants et retraités gérés par la CAMR).
+- **Source** : Cnav / Sinergi. Champ : Régime général (salariés, travailleurs indépendants et retraités gérés par la CAMR).
+<!-- /tableau -->
 
 Ces masses financières ne comprennent pas les prélèvements effectués par les Caisses Générales de Sécurité sociale (CGSS) qui sont traités par la Cnam ni celles du régime local d’assurance maladie d’Alsace-Moselle (388 841 retraités relèvent du régime local d’assurance maladie d’Alsace-Moselle).
 
@@ -2016,7 +1918,6 @@ Ces masses financières ne comprennent pas les prélèvements effectués par les
 1_6_ Prélèvements obligatoires
 
 <!-- p. 60 -->
-<!-- pied-page: 60 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 1.7 LA SITUATION FINANCIERE DU REGIME GENERAL
 
@@ -2034,10 +1935,8 @@ Les retraités du régime général domiciliés fiscalement en France sont soumi
 
 Les pensions des retraités assujettis à la CSG taux fort ou taux médian sont également prélevées d’une cotisation supplémentaire destinée à financer l’APA (Allocation Personnalisée d’Autonomie), à savoir la Contribution Additionnelle de Solidarité pour l’Autonomie au taux de 0,3 % (Casa).
 
-##### Évolution de la répartition des retraités du régime général selon le taux d'assujettissement à la CSG
-
 <!-- tableau id=p060-t413 pages=60 -->
-Évolution de la répartition des retraités du régime général selon le taux d'assujettissement à la CSG
+- **Titre** : Évolution de la répartition des retraités du régime général selon le taux d'assujettissement à la CSG
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2057,12 +1956,11 @@ Les pensions des retraités assujettis à la CSG taux fort ou taux médian sont 
 | › 31 décembre 2022 | 4 550 497 | 4 034 282 | 2 296 405 | 4 167 987 |
 | › 31 décembre 2023 | 4 595 688 | 4 153 043 | 2 272 799 | 4 230 409 |
 | › 31 décembre 2024 | 4 413 344 | 4 132 030 | 2 355 926 | 4 487 719 |
+
+- **Source** : SNSP et SNSP-TSTI. Champ : Retraités du régime général (hors outils de gestion de la Sécurité sociale pour les indépendants jusqu'à fin 2018) au 31/12 de chaque année. * Rupture de série à la suite de l'intégration du régime des travailleurs indépendants au régime général. Création du taux médian en 2019.
 <!-- /tableau -->
 
-Source : SNSP et SNSP-TSTI. Champ : Retraités du régime général (hors outils de gestion de la Sécurité sociale pour les indépendants jusqu'à fin 2018) au 31/12 de chaque année. * Rupture de série à la suite de l'intégration du régime des travailleurs indépendants au régime général. Création du taux médian en 2019.
-
 <!-- p. 61 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 61 -->
 
 Parmi les retraités en paiement fin 2024, près de 11 millions sont assujettis à la CSG, soit 71 % de l’ensemble des retraités : 4,4 millions sont assujettis au taux fort (29 % des retraités), 4,1 millions sont assujettis au taux médian (27 %) et 2,4 millions au taux faible (15 %). Enfin, 4,5 millions de retraités (29 %) sont exonérés de CSG, en raison de ressources trop faibles ou d’une domiciliation à l’étranger.
 
@@ -2087,16 +1985,13 @@ Le revenu fiscal de référence de l’année N-2 (situation fiscale N-1) défin
 Les seuils d’assujétissements sont revalorisés au 1er janvier de chaque année en fonction de l’évolution en moyenne annuelle des prix à la consommation, hors tabac, constatée pour l’avant-dernière année. Ainsi, le taux de CSG appliqué en 2024 dépend du revenu fiscal de référence sur les revenus de 2022 (et donc sur les retraites de 2022 revalorisées de 3,1 % en moyenne annuelle) comparé à des seuils revalorisés selon l’inflation hors tabac en moyenne annuelle de 2024 (soit +5,3 %). Ceci tend donc à diminuer l’évolution de la part des retraités assujettis au taux fort.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 9,3 milliards de CSG, CRDS, Casa prélevés sur les retraites
 
 En 2024, les masses financières des prélèvements sur les retraites (CSG, Casa et CRDS) s’élèvent à 9,3 milliards d’euros, soit + 4,7 % par rapport à 2023.
 
-##### Les prélèvements sur les retraites en 2023 et 2024
-
 <!-- tableau id=p062-t149 pages=62 -->
-Les prélèvements sur les retraites en 2023 et 2024
+- **Titre** : Les prélèvements sur les retraites en 2023 et 2024
 
 | Précomptes | 2023 | 2024 | Évolution 2023/2024 | Évolution en % | Retraités assujettis au 31 décembre 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -2106,9 +2001,9 @@ Les prélèvements sur les retraites en 2023 et 2024
 | Contribution Additionnelle de Solidarité pour l'Autonomie (Casa) | 284,5 M€ | 296,1 M€ | 11,6 M€ | 4,1% | 8 545 374 |
 | CRDS | 586,5 M€ | 618,9 M€ | 32,5 M€ | 5,5% | 10 901 300 |
 | Total | 8 871,0 M€ | 9 288,0 M€ | 417,0 M€ | 4,7% |  |
-<!-- /tableau -->
 
-Source : Cnav / Sinergi pour les masses de précomptes et SNSP-TSTI pour les effectifs de retraités. Champ : Régime général (salariés, travailleurs indépendants et retraités gérés par la CAMR).
+- **Source** : Cnav / Sinergi pour les masses de précomptes et SNSP-TSTI pour les effectifs de retraités. Champ : Régime général (salariés, travailleurs indépendants et retraités gérés par la CAMR).
+<!-- /tableau -->
 
 L’évolution des masses de prélèvement est en général plus rapide que celle du nombre de retraités qui y sont soumis, en raison de l’évolution des assiettes moyennes.
 
@@ -2125,12 +2020,9 @@ Parmi les retraités en paiement au 31 décembre 2024, 95 % étaient également 
 - 10,9 % sont passés à un taux d’assujettissement plus faible (ou éventuellement nul).
 
 <!-- p. 63 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 63 -->
-
-##### Situation d’assujettissement des retraités en paiement au 31 décembre 2023 et au 31 décembre 2024
 
 <!-- tableau id=p063-t110 pages=63 -->
-Situation d’assujettissement des retraités en paiement au 31 décembre 2023 et au 31 décembre 2024
+- **Titre** : Situation d’assujettissement des retraités en paiement au 31 décembre 2023 et au 31 décembre 2024
 
 | Nombre de retraités en paiement au 31/12/2023 Situation assujettissement identique Passage d'assujetti à non assujetti | + | Exonérés Taux faible Taux médian Taux fort 4 230 409 2 272 799 4 153 043 4 595 688 28% 15% 27% 30% 3 733 120 1 539 273 3 293 314 3 861 272 415 352 72 508 55 557 224 919 481 663 36 038 538 906 166 560 Assujettissement |  |  |  | Nombre total de retraités 15 251 939 100% 12 426 979 543 417 742 620 714 106 | Part des retraités selon la situation 84,7% 3,7% |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2139,9 +2031,9 @@ Situation d’assujettissement des retraités en paiement au 31 décembre 2023 e
 | ›› | Changement de situation des retraités à taux fort Nombre de retraités présents au 31/12/2023 et au 31/12/2024 |  |  |  | 4 491 773 31% 4 413 344 29% | 244 549 14 671 671 100% 15 389 019 100% | 1,7% |
 | › |  | 3 988 335 27% 4 487 719 29% | 2 177 518 15% 2 355 926 15% | 4 014 045 27% 4 132 030 27% |  |  | 100,0% |
 | Nombre de retraités en paiement au 31/12/2024 |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités du régime général. Note de lecture : Parmi les 14 671 671 retraités présents au 31/12/2023 et au 31/12/2024, 415 352 sont passés d'un taux d'assujettissement faible à un taux d'assujettissement nul (exonérés). Parmi ces 14 671 671 retraités, 5,1 % sont passés à un taux d'assujettissement faible alors qu'ils ne l'étaient pas au 31/12/2023. Statistiques et études complémentaires
+- **Source** : SNSP-TSTI. Champ : Retraités du régime général. Note de lecture : Parmi les 14 671 671 retraités présents au 31/12/2023 et au 31/12/2024, 415 352 sont passés d'un taux d'assujettissement faible à un taux d'assujettissement nul (exonérés). Parmi ces 14 671 671 retraités, 5,1 % sont passés à un taux d'assujettissement faible alors qu'ils ne l'étaient pas au 31/12/2023. Statistiques et études complémentaires
+<!-- /tableau -->
 
 - La CSG sur les pensions de retraite Les comptes de la Sécurité sociale – Éclairage – Septembre 2023
 
@@ -2150,7 +2042,6 @@ Source : SNSP-TSTI. Champ : Retraités du régime général. Note de lecture : P
 1_6 Les prélèvements obliga
 
 <!-- p. 64 -->
-<!-- pied-page: 64 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### Pour en savoir plus
 
@@ -2175,16 +2066,13 @@ Contribution au remboursement de la dette sociale (CRDS) : la CRDS a été cré�
 Contribution additionnelle de solidarité pour l’autonomie (Casa) : la Casa a été créée au 1er avril 2013 pour financer la Caisse Nationale de Solidarité pour l’Autonomie, avec un taux de 0,3 % qui n’a pas évolué depuis. Les retraités soumis au taux médian ou fort de CSG y sont soumis, avec la même assiette que la CSG.
 
 <!-- p. 65 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 65 -->
 
 ##### 1.7.2 Les dépenses en prestations légales
 
 ##### Les charges relatives aux prestations légales du régime général ont augmenté de 7,6 % en 2024 et s’élèvent à 160,9 milliards d’euros
 
-##### Dépenses de prestations légales vieillesse du Régime général en 2023 et 2024
-
 <!-- tableau id=p065-t151 pages=65 -->
-Dépenses de prestations légales vieillesse du Régime général en 2023 et 2024
+- **Titre** : Dépenses de prestations légales vieillesse du Régime général en 2023 et 2024
 
 |  | 2023 | 2024 | Évolution |
 | --- | --- | --- | --- |
@@ -2222,7 +2110,7 @@ Dépenses de prestations légales vieillesse du Régime général en 2023 et 202
 | 1.3 Prestations invalidité | 8,0 | 4,4 | -44,4% |
 | TOTAL DES PRESTATIONS LÉGALES | 149 576,9 | 160 926,8 | 7,6% |
 
-* Aspa : Allocation de solidarité aux personnes âgées - AVTS : Allocation aux vieux travailleurs salariés – AVTNS : Allocation aux vieux travailleurs non-salariés. ** Servies avec ou sans droit direct au régime général. Source : Cnav / Sinergi – États financiers combinés de la branche retraite et des comptes annuels de la Cnav Champ : Régime général (salariés, travailleurs indépendants et retraités gérés par la CAMR) - après déduction des indus constatés au cours de l’exercice.
+- **Note** : * Aspa : Allocation de solidarité aux personnes âgées - AVTS : Allocation aux vieux travailleurs salariés – AVTNS : Allocation aux vieux travailleurs non-salariés. ** Servies avec ou sans droit direct au régime général. Source : Cnav / Sinergi – États financiers combinés de la branche retraite et des comptes annuels de la Cnav Champ : Régime général (salariés, travailleurs indépendants et retraités gérés par la CAMR) - après déduction des indus constatés au cours de l’exercice.
 <!-- /tableau -->
 
 Les charges relatives aux prestations légales s’élèvent à 160,9 milliards d’euros en 2024. Elles se répartissent en 3 catégories :
@@ -2232,14 +2120,12 @@ Les charges relatives aux prestations légales s’élèvent à 160,9 milliards 
 [^6]: 6 CAMR : Caisse autonome mutuelle de retraites – Caisse créée en 1922 destinée aux agents des chemins de fer secondaires. Par décret n° 92-1066 du 30 septembre 1992, la gestion de ce régime a été confiée au régime général. Ce régime a conservé son identité et les prestations servies n’ont subi aucune modification. On dénombrait encore 1 521 retraités en paiement au 31 décembre 2024.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 Ces charges ont augmenté de 7,6 % en 2024. Cette évolution s’explique par la combinaison de plusieurs facteurs :
 
 -l’évolution du nombre de retraités en paiement ; - l’évolution des montants des pensions et notamment leur revalorisation ; - l’instauration de la majoration exceptionnelle ; - les masses parfois importantes de rappels et indus générés par les mises à jour de l’Échange Inter Régimes de Retraite (EIRR : référentiel construit par la Cnav, ouvert à tous les régimes de retraite et regroupant tous les montants de retraites françaises, utilisé essentiellement pour le calcul des majorations des pensions de réversion et du minimum contributif).
 
 <!-- p. 67 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 67 -->
 
 ##### 1.7.3 Les dépenses de droits directs
 
@@ -2270,7 +2156,6 @@ En 2024, ce sont principalement les assurés des générations 1961 et 1962 qui 
 [^7]: 7 Après application des règles de minimum et maximum hors majorations.
 
 <!-- p. 69 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 69 -->
 
 ##### 1.7.4 Les dépenses de droits dérivés
 
@@ -2301,7 +2186,6 @@ A noter : Ces allocations étant servies sous conditions de ressources, les cont
 [^8]: 8 Après application des règles de minimum et maximum hors majorations.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### Pour en savoir plus
 
@@ -2330,7 +2214,6 @@ EIRR (Échange Inter Régimes de Retraite) : cet échange informatique de donné
 1_7_ La situation financière
 
 <!-- p. 71 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 71 -->
 
 #### 1.8 LA RESIDENCE DES RETRAITES
 
@@ -2344,10 +2227,8 @@ En 2024, le nombre de retraités résidant en France a augmenté de 1,0 %.
 
 Enfin, près de 1,1 million de retraités du régime général résident à l’étranger. En 2024, le nombre de retraités résidant à l’étranger a baissé de 1,0 %.
 
-##### Répartition des retraités par lieu de résidence au 31 décembre 2024
-
 <!-- tableau id=p071-t366 pages=71 -->
-Répartition des retraités par lieu de résidence au 31 décembre 2024
+- **Titre** : Répartition des retraités par lieu de résidence au 31 décembre 2024
 
 |  |  | Lieu de résidence › Métropole | Lieu de résidence › CGSS | Lieu de résidence › Total France | Lieu de résidence › Autres territoires français | Lieu de résidence › Étranger | Lieu de résidence › Non ventilables | Lieu de résidence › Ensemble des retraités |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2358,16 +2239,15 @@ Répartition des retraités par lieu de résidence au 31 décembre 2024
 | › | Effectif | 14 042 163 | 273 893 | 14 316 056 | 7 704 | 1 065 125 | 134 | 15 389 019 |
 | ›› E bl nsem e | Répartition | 91,2% | 1,8% | 93,0% | 0,1% | 6,9% | 0,0% | 100,0% |
 |  | Évolution 2023-2024 | 1,0% | 4,1% | 1,0% | 2,9% | -1,0% | -6,9% | 0,9% |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général. Note : la résidence en France correspond ici à la métropole et aux territoires des CGSS.
+- **Source** : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général. Note : la résidence en France correspond ici à la métropole et aux territoires des CGSS.
+<!-- /tableau -->
 
 Parmi les retraités bénéficiaires d’un droit direct, près de 12 millions de retraités résident en France soit 95 % (95 % pour les bénéficiaires d’un droit direct servi seul et 97 % pour les retraités également bénéficiaires d’un droit dérivé), 93,1% résident en métropole et 1,8 % dans les territoires des CGSS.
 
 À l’inverse, la majorité des bénéficiaires d’un droit dérivé servi seul réside à l’étranger (55,5 %). Les autres résident en métropole (42,9 %) ou dans les territoires des CGSS (1,6 %).
 
 <!-- p. 72 -->
-<!-- pied-page: 72 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 1.8.2 La répartition géographique des retraités du régime général
 
@@ -2377,10 +2257,8 @@ Parmi les retraités bénéficiaires d’un droit direct, près de 12 millions d
 
 Parmi les retraités du régime général, 14,3 millions de retraités se répartissent sur les territoires géographiques des caisses du régime général, à savoir les seize Caisses d’assurance retraite et de la santé au travail (Carsat) de métropole ou les quatre Caisses générales de sécurité sociale (CGSS) des DOM9.
 
-##### Répartition des retraités au 31 décembre 2024 par région de résidence ou de paiement (périmètre Carsat ou CGSS)
-
 <!-- tableau id=p072-t239 pages=72 -->
-Répartition des retraités au 31 décembre 2024 par région de résidence ou de paiement (périmètre Carsat ou CGSS)
+- **Titre** : Répartition des retraités au 31 décembre 2024 par région de résidence ou de paiement (périmètre Carsat ou CGSS)
 
 | Régions (périmètre Carsat et CGSS) › Aquitaine › Auvergne › Bourgogne-Franche-Comté › Hauts-de-France | Retraités résidents % › 819 808 5,3% › 343 829 2,2% › 681 847 4,4% › 1 210 197 7,9% | Retraités percevant une pension de la % Carsat ou CGSS › 791 970 5,1% › 359 886 2,3% › 704 372 4,6% › 1 324 803 8,6% |
 | --- | --- | --- |
@@ -2406,14 +2284,13 @@ Répartition des retraités au 31 décembre 2024 par région de résidence ou de
 | › Autres territoires français et non ventilables | 7 838 0,1% |  |
 | ›› Étranger | 1 065 125 6,9% |  |
 | › Ensemble des retraités | 15 389 019 100,0% | 15 389 019 100,0% |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général. Note : la résidence en France correspond ici à la métropole et aux territoires des CGSS.
+- **Source** : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général. Note : la résidence en France correspond ici à la métropole et aux territoires des CGSS.
+<!-- /tableau -->
 
 [^9]: 9 Les droits servis à Mayotte étant différents, ils sont gérés par la Caisse de Sécurité sociale de Mayotte dans des outils de gestion spécifiques et ne sont donc pas inclus dans le SNSP utilisé dans cet ouvrage.
 
 <!-- p. 73 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 73 -->
 
 Les retraités du régime général sont plus nombreux à résider dans les régions françaises les plus peuplées, comme l’Île-de-France, Rhône-Alpes, Sud-Est ou encore les Hauts-de-France. La région de résidence d’un retraité n’est pas toujours celle de la caisse qui lui a attribué et qui lui verse sa pension. En règle générale, la caisse de liquidation est déterminée par la résidence du retraité lorsqu’il a demandé son premier droit, mais certains ont déménagé depuis. C’est le cas de nombreux retraités franciliens, qui ont quitté l’Île-de-France après être partis à la retraite. Ainsi, la Cnav en Île-de-France sert une pension à 2,9 millions de retraités alors qu’ils sont 2 millions à y résider. À l’inverse, les retraités résidant en Aquitaine ou dans le Languedoc-Roussillon sont plus nombreux que ceux qui perçoivent des pensions des Carsat correspondantes. Ces régions sont en effet des destinations fréquentes pour les retraités qui déménagent après leur départ à la retraite.
 
@@ -2434,7 +2311,6 @@ Les retraités de droit dérivé sont plus nombreux dans les départements du su
 Les départements comportant la plus grande proportion de retraités du régime général parmi ses habitants sont la Nièvre (30 %) et l’Indre (29 %). D’autres départements ont également une proportion importante de retraités parmi leur population totale : l’Allier, la Charente-Maritime, la Dordogne, la Creuse et le Lot (28 %). Il s’agit souvent de départements comptant une population relativement âgée, dont beaucoup sont situés sur la diagonale de faible densité qui traverse la France du Sud-Ouest au Nord-Est.
 
 <!-- p. 74 -->
-<!-- pied-page: 74 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Part des retraités du régime général sur la population totale résidente par département au 31 décembre 2024
 
@@ -2453,7 +2329,6 @@ En métropole c’est en région parisienne que la proportion des retraités est
 - Chiffres clés sur les retraités du régime général résidant ou nés à l’étranger au 31 décembre 2024 M. Ménard – Cnav-DSPR - Étude n°2025-021
 
 <!-- p. 75 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 75 -->
 
 ##### 1.8.2.2 Les retraités résidant à l’étranger
 
@@ -2463,10 +2338,8 @@ Parmi les presque 1,1 million de retraités résidant à l’étranger au 31 dé
 
 La part des résidents à l’étranger bénéficiaires d’un droit direct est de 64,6 % et parmi eux la part des hommes est plus importante : 70,7 % des bénéficiaires d’un droit direct servi seul sont des hommes (444 169). Les femmes sont sur-représentées au niveau des droits dérivés (elles représentent 99,4 % des droits dérivés servis seuls et 86,6 % des droits directs servis avec un droit dérivé).
 
-##### Retraités résidant à l’étranger selon le type de droit au 31 décembre 2024
-
 <!-- tableau id=p075-t289 pages=75 -->
-Retraités résidant à l’étranger selon le type de droit au 31 décembre 2024
+- **Titre** : Retraités résidant à l’étranger selon le type de droit au 31 décembre 2024
 
 |  | Droits directs servis seuls | Droits directs servis avec un droit dérivé | Droits dérivés servis seuls | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -2474,9 +2347,9 @@ Retraités résidant à l’étranger selon le type de droit au 31 décembre 202
 | Femmes | 183 928 628 097 | 51 747 59 770 | 375 110 377 258 | 610 785 1 065 125 |
 | E bl |  |  |  |  |
 | nsem e | 59,0% | 5,6% | 35,4% | 100,0% |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général résidant à l'étranger.
+- **Source** : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général résidant à l'étranger.
+<!-- /tableau -->
 
 ##### 7% des retraités du régime général résident à l’étranger, principalement au Maghreb ou dans le sud de l’Europe
 
@@ -2485,12 +2358,9 @@ Au 31 décembre 2024, environ 1,1 million de retraités du régime général ré
 Les trois pays du Maghreb (Algérie, Maroc, Tunisie) comptent 434 956 retraités, ce qui représente près de 41 % des résidents à l’étranger. Les pays du sud de l'Europe (Portugal, Espagne, Italie), regroupent quant à eux plus de 35 % des retraités résidant à l'étranger avec un effectif cumulé de 369 224 retraités. Ainsi, ces deux ensembles de pays accueillent les trois quarts des retraités résidant à l'étranger, tandis que le quart restant se répartit entre de nombreux pays (notamment certains pays européens tels que l'Allemagne et la Belgique, ainsi que des pays d'Amérique du Nord comme le Canada).
 
 <!-- p. 76 -->
-<!-- pied-page: 76 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
-
-##### Répartition par sexe et type de droit des retraités résidant dans les 10 principaux pays au 31 décembre 2024
 
 <!-- tableau id=p076-t110 pages=76 -->
-Répartition par sexe et type de droit des retraités résidant dans les 10 principaux pays au 31 décembre 2024
+- **Titre** : Répartition par sexe et type de droit des retraités résidant dans les 10 principaux pays au 31 décembre 2024
 
 |  |  |
 | --- | --- |
@@ -2502,16 +2372,14 @@ Répartition par sexe et type de droit des retraités résidant dans les 10 prin
 | ›› Tunisie |  |
 | ›› Suisse |  |
 | ›› Canada SNSP-TSTI. |  |
-<!-- /tableau -->
 
-Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général résidant à l’étranger.
+- **Champ** : Retraités (de droit direct et/ou de droit dérivé) du régime général résidant à l’étranger.
+<!-- /tableau -->
 
 Les types de droits perçus varient en fonction des régions géographiques. Dans l'Union européenne (hors France) et les autres pays européens, la très grande majorité des retraités du régime général perçoivent un droit direct (avec ou sans droit dérivé). Il en est de même pour les pays d’Asie, d’Amérique et d’Océanie. En revanche, en Afrique, les droits dérivés servis seuls sont plus fréquents et souvent majoritaires, du fait de la très grande proportion de femmes bénéficiaires d’un droit dérivés servis seuls.
 
-##### Répartition par continent de résidence et type de droit des retraités résidant à l’étranger au 31 décembre 2024
-
 <!-- tableau id=p076-t476 pages=76 -->
-Répartition par continent de résidence et type de droit des retraités résidant à l’étranger au 31 décembre 2024
+- **Titre** : Répartition par continent de résidence et type de droit des retraités résidant à l’étranger au 31 décembre 2024
 
 |  | Droits directs * › Hommes Femmes S/Total | Droits directs * › Hommes Femmes S/Total | Droits directs * › Hommes Femmes S/Total | Droits dérivés servis seuls › Hommes Femmes S/Total | Droits dérivés servis seuls › Hommes Femmes S/Total | Droits dérivés servis seuls › Hommes Femmes S/Total | Ensemble › Hommes Femmes Total | Ensemble › Hommes Femmes Total | Ensemble › Hommes Femmes Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2524,7 +2392,7 @@ Répartition par continent de résidence et type de droit des retraités résida
 | Océanie | 2 041 | 1 512 | 3 553 | 0 | 209 | 209 | 2 041 | 1 721 | 3 762 |
 | Ensemble des retraités résidant à l'étranger | 452 192 | 235 675 | 687 867 | 2 148 | 375 110 | 377 258 | 454 340 | 610 785 | 1 065 125 |
 
-* Droit direct servi seul ou avec un droit dérivé. Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général résidant à l’étranger.
+- **Note** : * Droit direct servi seul ou avec un droit dérivé. Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général résidant à l’étranger.
 <!-- /tableau -->
 
 Ces variations peuvent être influencées par divers facteurs, tels que l’importance et les types de parcours professionnels et migratoires selon les pays, les politiques de sécurité sociale (accords bilatéraux entre pays…) ou les contextes socio-démographiques.
@@ -2532,7 +2400,6 @@ Ces variations peuvent être influencées par divers facteurs, tels que l’impo
 Parmi les retraités résidant à l’étranger, 51 % vivent dans un pays d’Europe (46 % dans un pays de l'Union européenne). Parmi eux, 82 % perçoivent un droit direct du régime général (servi avec ou sans droit dérivé).
 
 <!-- p. 77 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 77 -->
 
 La part des retraités résidant en Afrique est également très importante (43 %). Pour 61 % d’entre eux, le régime général verse un droit dérivé sans droit direct. Enfin, 3 % des retraités du régime général résident en Asie et 3 % en Amérique.
 
@@ -2579,7 +2446,6 @@ Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé)
 Rapporté à la population totale des retraités du régime général, la part des retraités résidents à l’étranger diminue. Entre 1980 et 2006, cette proportion est passée de 4,6 % à 10 %. Néanmoins après cette date, la part des retraités résidant à l’étranger au sein du régime général a commencé à diminuer, étant aujourd’hui à 6,9 %. En outre, si le nombre de retraités résidant à l’étranger a connu une forte croissance à la fin du XXe siècle et au début du XXIe siècle, cette tendance s’affaiblit aujourd’hui, en termes d’effectif comme de proportion.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 1.8.3 L’âge des retraités en fonction de la résidence France-étranger
 
@@ -2636,25 +2502,22 @@ Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé)
 La pyramide des âges des résidents à l'étranger diffère de celle des retraités du régime général résidant en France. En effet, les très jeunes retraitées (principalement les jeunes veuves) y sont en proportion plus nombreuses qu’en France. Parmi les femmes résidantes à l’étranger, 1,6 % sont bénéficiaires d’un droit dérivé et âgées de moins de 60 ans, là où elles représentent 0,5 % de l’ensemble des femmes retraitées du régime général résidantes en France. La part des retraités âgés de 62 à 75 ans représente moins d’un tiers des retraités résidants à l’étranger, alors qu’en France ils sont 59 % ceci s’explique en partie car les assurés les plus jeunes sont moins nombreux à partir résider à l’étranger.
 
 <!-- p. 79 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 79 -->
 
 ##### 1.8.4 Les pensions moyennes en fonction de la résidence France-étranger
 
 Les retraités résidant à l’étranger perçoivent en moyenne une pension globale mensuelle de 323 €, inférieure de 64 % à celle des retraités résidant en France (métropole et territoires des CGSS)
 
-##### Montant global mensuel moyen servi aux retraités résidant en France ou à l’étranger au 31 décembre 2024
-
 <!-- tableau id=p079-t181 pages=79 -->
-Montant global mensuel moyen servi aux retraités résidant en France ou à l’étranger au 31 décembre 2024
+- **Titre** : Montant global mensuel moyen servi aux retraités résidant en France ou à l’étranger au 31 décembre 2024
 
 |  |  |
 | --- | --- |
 | Hommes Résidence à l'étranger Femmes Ensemble Hommes Résidence en France Femmes Ensemble | Droits directs Droit direct Droit dérivé servis avec un Ensemble servis seuls servi seul droit dérivé 340 € 762 € 211 € 347 € 313 € 653 € 252 € 305 € 332 € 667 € 252 € 323 € 1 023 € 1 156 € 241 € 1 024 € 757 € 1 049 € 437 € 814 € 893 € 1 060 € 418 € 907 € |
 | Résidence à l'étranger |  |
 | Résidence en France |  |
-<!-- /tableau -->
 
-Source : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général. Note : La pension globale moyenne correspond au montant total versé au retraité. Elle regroupe l’ensemble des avantages de droit direct et de droit dérivé servis : montant de base après application des règles de minimum (minimum contributif ou minimum des pensions de réversion) et maximum (écrêtement du plafond de la Sécurité sociale) avec les compléments de pensions éventuels. Montant brut avant prélèvements sociaux et hors autres régimes de base et complémentaires.
+- **Source** : SNSP-TSTI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général. Note : La pension globale moyenne correspond au montant total versé au retraité. Elle regroupe l’ensemble des avantages de droit direct et de droit dérivé servis : montant de base après application des règles de minimum (minimum contributif ou minimum des pensions de réversion) et maximum (écrêtement du plafond de la Sécurité sociale) avec les compléments de pensions éventuels. Montant brut avant prélèvements sociaux et hors autres régimes de base et complémentaires.
+<!-- /tableau -->
 
 Les retraités résidants à l'étranger perçoivent en moyenne une pension globale moins élevée, s'élevant à 323 € par mois, comparativement à la pension globale moyenne versée par le régime général pour les résidents en France qui est de 907 €. Cela s’explique en grande partie par une durée d’assurance bien plus faible pour les retraités résidants à l’étranger (59 trimestres en moyenne) que pour les retraités résidants en France (138 trimestres en moyenne Cette disparité se reflète également dans la répartition selon le sexe, avec une moyenne mensuelle de 347 € pour les hommes et de 305 € pour les femmes contre 1024 € et 814 € pour les résidents en France.
 
@@ -2673,7 +2536,6 @@ Très peu d'hommes résidant à l'étranger sont uniquement bénéficiaires d'un
 1_8_ Résidence des retraités
 
 <!-- p. 81 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 81 -->
 
 # 2. LES NOUVEAUX RETRAITÉS DU RÉGIME GÉNÉRAL
 
@@ -2686,7 +2548,6 @@ Très peu d'hommes résidant à l'étranger sont uniquement bénéficiaires d'un
 ## 395 € montant moyen de base des droits dérivés
 
 <!-- p. 82 -->
-<!-- pied-page: 82 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 2.1 LES NOUVEAUX RETRAITES DE DROIT DIRECT
 
@@ -2731,7 +2592,6 @@ Entre 2004 et 2008, la forte croissance du nombre de nouveaux retraités de droi
 [^100]: 100 000
 
 <!-- p. 83 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 83 -->
 
 La réforme de 2010, en reculant progressivement l’âge légal d’ouverture des droits de 60 à 62 ans puis l’âge d’annulation de la décote de 65 à 67 ans a ensuite contribué à réduire transitoirement le nombre de départs à la retraite.
 
@@ -2750,7 +2610,6 @@ La loi de financement de la sécurité sociale de 2018 a acté la suppression du
 La baisse du nombre de nouveaux retraités de 2020, surtout marquée pour les femmes, est principalement liée aux effets du relèvement de l’âge d’annulation de la décote. Alors qu’en
 
 <!-- p. 84 -->
-<!-- pied-page: 84 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 2019, il n’y avait que 3 mois sans départ possible à l’âge exact d’annulation de la décote, de janvier à mars 2019, il y en avait 5 en 2020 (avril à août) puis 4 en 2021 (septembre à décembre). L’âge d’annulation de la décote étant désormais fixé à 67 ans pour l’ensemble des générations depuis le 1er janvier 2022, il n’y a eu que le mois de janvier sans départ possible à l’âge exact d’annulation de la décote. La diminution du nombre de mois sans départ possible à cet âge entre 2020 et 2022 contribue à expliquer la hausse marquée du nombre de départs entre ces années.
 
@@ -2777,7 +2636,6 @@ Les exploitants agricoles (MSA exploitants) ne sont pas concernés par la Lura.
 Suite à la réforme de 2023, à partir du 1er septembre, l’âge légal de départ à la retraite est de 64 ans pour les personnes nées à compter du 1er janvier 1968. L’âge légal de départ à la retraite augmente progressivement de 62 ans à 64 ans à raison de 3 mois supplémentaires par année de naissance pour les personnes nées entre le 1er septembre 1961 et le 31 décembre 1967.
 
 <!-- p. 85 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 85 -->
 
 #### Statistiques et études complémentaires
 
@@ -2790,7 +2648,6 @@ Suite à la réforme de 2023, à partir du 1er septembre, l’âge légal de dé
 2_1_1_ Évolution droits directs
 
 <!-- p. 86 -->
-<!-- pied-page: 86 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.2 L’âge des nouveaux retraités de droit direct
 
@@ -2835,7 +2692,6 @@ Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime
 Les retraités partis en 2024 appartiennent à des générations différentes, soumises à des règles d’ouverture de droits distinctes. Pour les générations concernées par la réforme des retraites (nées à partir du 1er septembre 1961), l’âge légal est relevé d’un trimestre par année de naissance. Ainsi, pour les nouveaux retraités de 2024, appartenant aux générations concernées par la réforme des retraites, cet âge légal s’échelonne de 62 à 63 ans.  De ce fait, 42 % des retraités qui liquident leurs droits à 62 ans en 2024 sont partis avant leur âge légal de départ. Ils peuvent être partis à taux réduit (avec décote) ou grâce à un mécanisme dérogatoire (RACL, inaptitude, invalidité…). Néanmoins, certains nouveaux retraités de 2024 sont nés avant le 1er septembre 1961 ; ils ont donc un âge légal inférieur ou strictement égal à 62 ans. Diverses raisons peuvent entraîner ces retraités à partir après leur âge légal (carrière incomplète, surcote).
 
 <!-- p. 87 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 87 -->
 
 Plus précisément, parmi les 658 481 nouveaux retraités de droit direct attribués en 2024 on recense :
 
@@ -2848,7 +2704,6 @@ Plus précisément, parmi les 658 481 nouveaux retraités de droit direct attrib
 Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (année de départ du droit direct en 2024 - données arrêtées à fin juin 2025). Note : Âge au point de départ de la retraite.
 
 <!-- p. 88 -->
-<!-- pied-page: 88 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Depuis 2004, l’âge moyen de départ des nouveaux retraités de droit direct est passé de 61,1 ans à 63,5 ans, avec des variations annuelles liées aux réformes
 
@@ -2895,7 +2750,6 @@ Hommes Hommes - âges corrigés des RA Femmes Femmes - âges corrigés des RA En
 Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (hors outils de gestion de la Sécurité sociale pour les indépendants jusqu’à fin 2018), par année de départ du droit direct (données 2024 arrêtées à fin juin 2025). * 2019 : Rupture de série suite à l'intégration du régime des travailleurs indépendants au régime général.
 
 <!-- p. 89 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 89 -->
 
 Un âge moyen de départ en retraite corrigé des retraites anticipées est calculé en réaffectant à l’âge légal les départs antérieurs à celui-ci10 afin de neutraliser l’impact des départs anticipés. Après une légère tendance à la baisse avant 2010, cet indicateur est en augmentation depuis 2011. Il est resté stable entre 2018 et 2020, à 63,1 ans, avant de passer à 63,3 ans en 2022. Depuis le 1er septembre 2023, les retraités qui prennent leur retraite au titre de l’inaptitude ou de l’invalidité partent avant l’âge légal ; ils sont pris en compte dans l’âge corrigé des RA. C’est pourquoi la hausse s’accélère avec un âge moyen corrigé de 63,7 ans en 2023, puis 63,9 ans en 2024.
 
@@ -2912,7 +2766,6 @@ La légère baisse de l’âge moyen des retraités en 2016 s’explique par les
 [^10]: 10 L’âge moyen est calculé à partir de l’âge légal exact (au jour près) à la date d’effet de la pension. L’âge corrigé des retraites anticipées est obtenu en décalant à l’âge légal d’ouverture des droits les départs anticipés. Ainsi un départ anticipé à 58 ans en 2008 comptera comme un âge de départ à 60 ans dans l’âge moyen corrigé des retraites anticipées de 2010.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Structure des âges de départ par année de départ du droit direct
 
@@ -2966,7 +2819,6 @@ L’âge conjoncturel des retraités anciens travailleurs salariés augmente pro
 En 2024, l’âge conjoncturel de départ à la retraite est de 63,6 ans : 63,7 ans pour les femmes et 63,5 ans pour les hommes (données intégrant les anciens travailleurs indépendants) (prévisions Prisme).
 
 <!-- p. 91 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 91 -->
 
 #### Statistiques et études complémentaires
 
@@ -2983,7 +2835,6 @@ En 2024, l’âge conjoncturel de départ à la retraite est de 63,6 ans : 63,7 
 2_1_2_ Âge nouveaux droits dire
 
 <!-- p. 92 -->
-<!-- pied-page: 92 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.3 Les différents types d’avantage des nouveaux retraités de droit direct
 
@@ -2993,42 +2844,36 @@ Parmi les 658 000 retraités ayant eu un droit direct au régime général prena
 
 Parmi ces nouveaux retraités de droit direct, 19 % ont bénéficié d’une retraite anticipée (pour longue carrière ou assuré handicapé) ou d’une mesure dérogatoire (incapacité permanente ou travailleurs de l’amiante), c’est-à-dire de dispositifs permettant de partir avant l’âge légal d’ouverture des droits. La réforme 2023 ne vient pas modifier les conditions de départs au titre de l’inaptitude ou de l’invalidité. En maintenant leur âge de départ à 62 ans, et avec le recul progressif de l’âge légal de départ, ces motifs donnent droit à un départ possible avant l’âge légal. Cette année 2024, 35 % des retraités de droits directs sont partis avant l’âge d’ouverture des droits (les pensions pour ex-invalides et inaptitude au travail ouvrent la possibilité de partir avant l’âge légal mais il est également possible de partir après).
 
-##### Nouveaux retraités de droits directs de 2024 répartis par type de droit
-
 <!-- tableau id=p092-t328 pages=92 -->
-Nouveaux retraités de droits directs de 2024 répartis par type de droit
+- **Titre** : Nouveaux retraités de droits directs de 2024 répartis par type de droit
 
 | a - pensions normales Dont retraites anticipées ou mesures dérogatoires retraites anticipées longue carrière retraites anticipées pour assurés handicapés travailleurs de l'amiante incapacité permanente › Droits au départ possible avant l'âge légal b - pensions d'ex-invalide c - pensions pour inaptitude au travail | Hommes 259 921 84 885 78 426 1 814 1 716 2 929 › 27 568 26 830 | Femmes 276 471 38 185 35 098 993 297 1 797 › 34 961 32 730 | Ensemble 536 392 81% 123 070 19% 113 524 17% 2 807 0,4% 2 013 0% 4 726 0,7% › 62 529 9% 59 560 9% |
 | --- | --- | --- | --- |
 | Droit direct (a+b+c) | 314 319 | 344 162 | 658 481 100% |
-<!-- /tableau -->
 
-Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (année de point de départ en 2024 - données arrêtée à fin juin 2025). * La réforme 2023 ne vient pas modifier les conditions de départs au titre de l’inaptitude ou de l’invalidité. En maintenant leur âge de départ à 62 ans et avec le recul progressif de l’âge légal de départ, ces motifs permettent désormais de partir avant l'âge légal.
+- **Source** : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (année de point de départ en 2024 - données arrêtée à fin juin 2025). * La réforme 2023 ne vient pas modifier les conditions de départs au titre de l’inaptitude ou de l’invalidité. En maintenant leur âge de départ à 62 ans et avec le recul progressif de l’âge légal de départ, ces motifs permettent désormais de partir avant l'âge légal.
+<!-- /tableau -->
 
 Les femmes représentent 52 % de l’ensemble des droits directs ayant un point de départ de la pension en 2024. Toutefois, elles sont sous-représentées parmi les bénéficiaires de retraites anticipées ou mesures dérogatoires puisqu’elles ne constituent que 31 % de ces départs. Les retraites anticipées pour longue carrière concernent en majorité des hommes qui remplissent plus souvent les conditions ouvrant droit à ce type de départ (carrières cotisées plus complètes, âge de début de cotisation plus précoce). Les hommes sont également plus souvent en non recours aux retraites anticipées pour carrière longue.
 
 En 2024, le montant moyen des pensions des nouveaux retraités de droit direct s’élève à 836 €, mais il existe des écarts significatifs entre hommes et femmes : les femmes perçoivent en moyenne 726 €, soit 24 % de moins que les hommes (958 €). Cet écart est particulièrement marqué pour les pensions normales, qui représentent la majorité des droits directs : 735 € pour les femmes contre 1 002 € pour les hommes, soit une différence de 27 %.
 
 <!-- p. 93 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 93 -->
-
-##### Montant de base mensuel moyen servi au 31 décembre 2024 selon le droit direct des retraités
 
 <!-- tableau id=p093-t110 pages=93 -->
-Montant de base mensuel moyen servi au 31 décembre 2024 selon le droit direct des retraités
+- **Titre** : Montant de base mensuel moyen servi au 31 décembre 2024 selon le droit direct des retraités
 
 | a - pensions normales Dont retraites anticipées ou mesures dérogatoires retraites anticipées longue carrière retraites anticipées pour assurés handicapés travailleurs de l'amiante incapacité permanente Droits au départ possible avant l'âge légal b - pensions d'ex-invalide c - pensions pour inaptitude au travail Droits directs (a+b+c) | Hommes 1 002 € 1 311 € 871 € 1 491 € 1 081 € 971 € 519 € 958 € | Femmes 735 € 1 091 € 764 € 1 187 € 928 € 858 € 502 € 726 € | Ecart Ensemble Femmes/ Hommes 864 € -27% 1 243 € -17% 833 € -12% 1 447 € -20% 1 023 € -14% 908 € -12% 510 € -3% 836 € -24% |
 | --- | --- | --- | --- |
-<!-- /tableau -->
 
-Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (année de départ du droit direct en 2024 – données arrêtées à fin juin 2025). Note : le montant de base du droit direct correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum contributif et de maximum), y compris la majoration enfants de 10 %.
+- **Source** : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (année de départ du droit direct en 2024 – données arrêtées à fin juin 2025). Note : le montant de base du droit direct correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum contributif et de maximum), y compris la majoration enfants de 10 %.
+<!-- /tableau -->
 
 Les pensions pour motif de retraites anticipées ou mesures dérogatoires présentent également des disparités de montant, bien que moins prononcées : pour une retraite anticipée longue carrière, les femmes touchent en moyenne 1 091 €, contre 1 311 € pour les hommes (-17 %). Les écarts sont plus faibles pour les retraites anticipées pour assurés handicapés (-12 %) et pour incapacité permanente (-14 %). Les pensions des travailleurs de l’amiante affichent en revanche un écart de 20 %, avec 1 187 € pour les femmes contre 1 491 € pour les hommes.
 
 Enfin, les pensions liées à l’invalidité ou à l’inaptitude au travail sont globalement plus faibles et présentent des écarts réduits : -12 % pour les pensions d’ex-invalides et seulement -3 % pour celles pour inaptitude au travail. Ces différences reflètent des carrières plus courtes et des rémunérations inférieures pour les femmes, entraînant des droits à pension moins élevés.
 
 <!-- p. 94 -->
-<!-- pied-page: 94 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.3.1 Les départs à la retraite pour inaptitude ou invalidité
 
@@ -3079,7 +2924,6 @@ Source : SNSP et SNSP-TI. Champ : Nouveaux retraités partis au titre de l’ina
 Parmi les nouveaux retraités au titre de l’inaptitude en 2024, 27 % sont partis en retraite après l’âge d’ouverture des droits, cette proportion tend à diminuer (34 % en 2023 et 35 % en 2022).
 
 <!-- p. 95 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 95 -->
 
 Concernant les invalides, cette part est bien plus faible – 3,6 % en 2024 – et suit également une tendance à la baisse (4,2 % en 2023 et 4,3 % en 2022).
 
@@ -3112,7 +2956,6 @@ La réforme 2023 ne vient pas modifier les conditions de départ au titre de l�
 - Les départs en retraite au titre de l’inaptitude P. Laffon, D. Le Bayon, B. Ramdjee, L.Vilboeuf - Rapport IGAS n°2022-041R – Octobre 2022
 
 <!-- p. 96 -->
-<!-- pied-page: 96 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.3.2 Les retraites anticipées pour longue carrière
 
@@ -3161,7 +3004,6 @@ Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct partis en 
 [^20]: 20 000
 
 <!-- p. 97 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 97 -->
 
 La hausse des effectifs s’est poursuivie en 2014, notamment soutenue par l’entrée en vigueur de la loi du 20 janvier 2014 qui étend le champ des périodes prises en compte dans la durée, conduisant à des effectifs de nouveaux bénéficiaires de l’ordre de 156 000.
 
@@ -3180,7 +3022,6 @@ Les durées d’assurance validées et cotisées requises pour un départ en ret
 La réforme 2023 repousse progressivement l’âge légal de départ à la retraite à 64 ans. En réponse, les conditions de départ pour retraite anticipée carrière longue s’adaptent. Deux nouvelles bornes d’âge sont créées : celle pour les assurés ayant commencé à travailler avant leurs 18 ans et celle des 21 ans qui permettent respectivement de prendre sa retraite à partir de 60 et 63 ans. La borne d’âge de 20 ans qui existait déjà et permettait de partir dès 60 ans voit son âge minimum de départ être reculé progressivement jusqu’à 62 ans, avec le même calendrier que le recul de l’âge légal de départ (3 mois supplémentaires par génération, jusqu’à celle de 1968).
 
 <!-- p. 98 -->
-<!-- pied-page: 98 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 Retraite anticipée pour carrière
 
@@ -3203,7 +3044,7 @@ Avant réforme Après réforme Avant réforme Après réforme
 avant 18 ans
 
 <!-- tableau id=p098-t113 pages=98 -->
-avant 21 ans
+- **Titre** : avant 21 ans
 
 |  |
 | --- |
@@ -3236,7 +3077,6 @@ avant 21 ans
 - Retraite anticipée pour carrière longue : qui sont les assurés en non-recours et combien sont-ils ? H. Belkouch, G. Mayo – Cnav - DSPR - Étude n°2024-008
 
 <!-- p. 99 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 99 -->
 
 ##### 2.1.3.3 Les retraites anticipées au profit des assurés handicapés
 
@@ -3251,7 +3091,6 @@ La réforme de 2023 modifie certaines des modalités pour partir en retraite ant
 Après l’ouverture du dispositif au 1er juillet 2004, le nombre de nouveaux bénéficiaires est resté relativement stable avec 1 000 à 1 300 nouveaux départs anticipés pour handicap chaque année jusqu’en 2011. Le nombre de bénéficiaires a fortement progressé de 2012 à 2015 compte tenu de l’ouverture du dispositif aux assurés bénéficiant de la reconnaissance de la qualité de travailleur handicapé (RQTH) qui a ensuite été supprimée par la loi de 2014 à compter des départs en retraite de 2015 : seules les périodes de reconnaissance RQTH antérieures à 2016 peuvent désormais être retenues ce qui contribue à expliquer le ralentissement des départs anticipés pour handicap, puis leur baisse sur la période 2018-2022. Après avoir diminué de 5 % en 2022, le nombre de retraites anticipées au profit des assurés handicapés est reparti à la hausse, pour atteindre les 2 500 départs en 2023 et 2 800 en 2024, ce qui peut s’expliquer par les assouplissements relatifs des conditions pour partir en retraite anticipée au profit des assurés handicapés.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Évolution du nombre de départs en retraites anticipées assurés handicapés
 
@@ -3297,7 +3136,6 @@ Avant la réforme 2023, pour ouvrir droit à la RAH il était nécessaire de jus
 Les bénéficiaires d’une RAH ont accès à l’Aspa dès l'âge légal de départ à la retraite au titre de l'inaptitude au travail, c’est-à-dire 62 ans.
 
 <!-- p. 101 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 101 -->
 
 <!-- tableau id=p101-t071 pages=101 -->
 | Année de naissance | Départ à la retraite à partir de | Durée cotisée exigée (en trimestres) |
@@ -3329,12 +3167,11 @@ Les bénéficiaires d’une RAH ont accès à l’Aspa dès l'âge légal de dé
 | › À partir de 1973 | 57 ans | 92 |
 |  | 58 ans | 82 |
 |  | 59 ans | 72 |
+
+- **Source** : Législation Cnav
 <!-- /tableau -->
 
-Source : Législation Cnav
-
 <!-- p. 102 -->
-<!-- pied-page: 102 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.3.4 Les retraites au titre de l’amiante et de l’incapacité permanente
 
@@ -3385,7 +3222,6 @@ Source : SNSP. Champ : Nouveaux retraités de droit direct partis en retraite au
 Le nombre de nouveaux bénéficiaires est proche de 3 300 en 2012 et légèrement supérieur à 3 300 en 2021, il a donc très peu évolué bien que les conditions d’accès aient été assouplies pour les victimes de maladies professionnelles (liées à l’exposition à certains facteurs de risques professionnels suite à l’ordonnance du 22 septembre 2017). Néanmoins depuis 2021, on assiste à une croissance soutenue avec 3 971 bénéficiaires en 2022, 4 654 en 2023 et 4 726 en 2024, chiffre qui peut s’expliquer par l’élargissement du dispositif aux personnes atteintes d’un taux d’incapacité de 10 à 19 %. Le montant moyen du droit direct pour les nouveaux bénéficiaires de l’incapacité permanente est de 1 023 € (1 081 € pour les hommes et 928 € pour les femmes).
 
 <!-- p. 103 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 103 -->
 
 #### POUR EN SAVOIR PLUS
 
@@ -3400,7 +3236,6 @@ La réforme 2023 augmente la durée d’assurance requise pour le taux plein et 
 2_1_3_ Types d'avantages
 
 <!-- p. 104 -->
-<!-- pied-page: 104 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.4 Le montant de base des droits directs des nouveaux retraités
 
@@ -3458,7 +3293,6 @@ Parmi les 658 000 nouveaux retraités de droit direct, 13 % perçoivent un monta
 [^11]: 11 Montant de base du droit direct ramené au maximum et éventuellement porté au minimum (minimum contributif depuis 1983), majoré de la surcote et de la majoration de 10 % pour enfants le cas échéant quelle que soit la carrière. Montant brut avant prélèvements sociaux. Ce montant ne tient pas compte des retraites versées par les autres régimes de base et complémentaires.
 
 <!-- p. 105 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 105 -->
 
 50 % des hommes nouveaux retraités perçoivent une pension de base inférieure à 1 000 €. La part des hommes dans les tranches de montants augmente progressivement à partir de 600 € pour atteindre celle comprise entre 1 700 € et 1 799 € où ils sont plus de 8 %.
 
@@ -3500,7 +3334,6 @@ Source : SNSP et SNSP-TI. Champ :  Nouveaux retraités de droit direct du régim
 - Évolution de la pension moyenne de droit propre au régime général entre 2005 et 2019 Z. Chaker, – Cnav - DSPR - Étude n°2022-034
 
 <!-- p. 106 -->
-<!-- pied-page: 106 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.4.2 Le minimum contributif
 
@@ -3517,7 +3350,6 @@ Ainsi, parmi les 238 600 nouveaux retraités potentiellement éligibles au Mico,
 Le montant moyen servi au titre du minimum contributif sous forme d’avance ou à titre définitif est de 170 € (165 € pour les hommes et 172 € pour les femmes), pour les retraités qui en bénéficient déjà dès leur départ à la retraite. Le minimum contributif constitue une part importante de la pension des nouveaux assurés bénéficiaires. En 2024, son montant moyen représente 20 % de celui de la pension de base du droit direct.
 
 <!-- p. 107 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 107 -->
 
 ##### Évolution du nombre de nouveaux retraités potentiellement éligibles au minimum contributif avant écrêtement lié à la pension tous régimes
 
@@ -3578,7 +3410,6 @@ La part des nouveaux retraités potentiellement éligibles au minimum contributi
 Les variations du nombre et de la part des bénéficiaires potentiels du Mico sont aussi liées à celles de la population et de la structure des départs en retraite. En effet, les retraites obtenues à l’âge légal ou avant sont proportionnellement moins souvent portées au minimum contributif que celles obtenues à l’âge d’annulation de la décote. Or l’évolution des départs à la retraite a été affectée par les effets de la réforme 2010 et 2023 (recul de l’âge légal) et du décret du 2 juillet 2012 (accès élargi à la retraite anticipée). Par exemple, en 2011, les départs à 60 ans ont été moins nombreux avec le début du relèvement de l’âge légal instauré par la réforme de 2010 tandis que les départs à 65 ans ont été plus nombreux avec l’arrivée à cet âge de la génération 1946, première génération du baby-boom. La réforme de 2023 a, quant à elle, entraîné une baisse des départs à l’âge de 62 ans.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### Pour en savoir plus
 
@@ -3601,7 +3432,6 @@ EIRR (Échange Inter Régimes de Retraite) : cet échange informatique de donné
 2_1_4_ Montant des droits directs
 
 <!-- p. 109 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 109 -->
 
 ##### 2.1.5 Les durées moyennes d’assurance et le taux de liquidation
 
@@ -3617,18 +3447,16 @@ Pour les ex-invalides, cette durée d’assurance tous régimes moyenne est de 1
 
 La durée moyenne au régime général intervient, elle, dans le coefficient de proratisation qui sert au calcul de la retraite. Pour l’ensemble des nouveaux droits directs, elle est en moyenne de 129 trimestres.
 
-##### Durée d’assurance validée des nouveaux retraités de droit direct de 2024
-
 <!-- tableau id=p109-t422 pages=109 -->
-Durée d’assurance validée des nouveaux retraités de droit direct de 2024
+- **Titre** : Durée d’assurance validée des nouveaux retraités de droit direct de 2024
 
 | Nature de la pension | Durée moyenne régime général Hommes Femmes Ensemble 129 127 128 159 170 165 96 107 102 | Durée moyenne tous régimes Hommes Femmes Ensemble 162 161 161 161 172 168 108 120 114 |
 | --- | --- | --- |
 | Pensions normales Ex-Invalides Inaptes |  |  |
 | Ensemble des droits directs | 129 129 129 | 157 158 157 |
-<!-- /tableau -->
 
-Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (année de départ du droit direct en 2024 – données arrêtées à fin juin 2025). Note : Les durées prises en compte pour le calcul des durées moyennes sont limitées à 4 trimestres au cours d’une année, mais ne sont pas limitées à la durée requise pour le taux plein pour la génération.
+- **Source** : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (année de départ du droit direct en 2024 – données arrêtées à fin juin 2025). Note : Les durées prises en compte pour le calcul des durées moyennes sont limitées à 4 trimestres au cours d’une année, mais ne sont pas limitées à la durée requise pour le taux plein pour la génération.
+<!-- /tableau -->
 
 ##### En l’espace de 20 ans, la durée d’assurance moyenne tous régimes chez les femmes a rattrapé celle des hommes.
 
@@ -3637,7 +3465,6 @@ La durée moyenne d’assurance tous régimes est passée de 147 trimestres à 1
 La durée moyenne d’assurance du régime général est passée sur la même période de 113 à 129 trimestres (soit une augmentation de 14 %). Pour les hommes l’augmentation a été de 10 % (de 117 à 129 trimestres) et pour les femmes de 18 % (de 109 à 129 trimestres).
 
 <!-- p. 110 -->
-<!-- pied-page: 110 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 Entre 2023 et 2024, les durées d’assurance moyennes au régime général et tous régimes sont restées identiques.
 
@@ -3692,7 +3519,6 @@ Les durées prises en compte pour le calcul des durées moyennes sont limitées 
 - Évolutions et perspectives des retraites en France : L’évolution du solde de système de retraite Conseil d’orientation des retraites, – Rapport annuel : Chapitre 3-1 – Juin 2025
 
 <!-- p. 111 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 111 -->
 
 ##### 2.1.5.2 Les carrières complètes au régime général
 
@@ -3702,22 +3528,19 @@ Un retraité a une carrière complète liquidée au régime général s’il a o
 
 Parmi les nouveaux retraités ayant une date d’effet en 2024, 303 991 retraités ont une carrière complète au régime général, soit près de 46 %. Cette part est de 49 % pour les hommes et 44 % pour les femmes.
 
-##### Effectifs et montants des pensions des nouveaux retraités de droit direct de 2024 ayant une carrière complète au régime général
-
 <!-- tableau id=p111-t247 pages=111 -->
-Effectifs et montants des pensions des nouveaux retraités de droit direct de 2024 ayant une carrière complète au régime général
+- **Titre** : Effectifs et montants des pensions des nouveaux retraités de droit direct de 2024 ayant une carrière complète au régime général
 
 | Nombre de retraités Montant de base du droit direct Montant global mensuel moyen | Hommes Femmes Ensemble 152 724 151 267 303 991 |
 | --- | --- |
 |  | 1 444 € 1 162 € 1 303 € 1 448 € 1 187 € 1 318 € |
-<!-- /tableau -->
 
-Source : Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct ayant une carrière complète au régime général (année de départ du droit direct en 2024 - données arrêtées à fin juin 2025). Note : le montant de base du droit direct correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum contributif et de maximum), y compris la majoration enfants de 10 %. Le montant global est le montant brut total dû par le régime général au retraité, en additionnant ses droits directs et dérivés et ses compléments de pension (dont le minimum vieillesse).
+- **Source** : Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct ayant une carrière complète au régime général (année de départ du droit direct en 2024 - données arrêtées à fin juin 2025). Note : le montant de base du droit direct correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum contributif et de maximum), y compris la majoration enfants de 10 %. Le montant global est le montant brut total dû par le régime général au retraité, en additionnant ses droits directs et dérivés et ses compléments de pension (dont le minimum vieillesse).
+<!-- /tableau -->
 
 Pour ces nouveaux retraités, le montant moyen du droit direct servi par le régime général est de 1 303 € par mois, et le montant global moyen servi est de 1 318 € par mois (en ajoutant notamment les éventuels droits dérivés). Ce montant ne tient pas compte des autres pensions (notamment complémentaires) perçues par le retraité.
 
 <!-- p. 112 -->
-<!-- pied-page: 112 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Évolution de la part des pensions avec une carrière complète au régime général parmi les nouveaux retraités de droit direct
 
@@ -3749,7 +3572,6 @@ Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime
 La part des pensions avec une carrière complète parmi les nouveaux retraités de droit direct a augmenté entre 2007 et 2024, passant de 38,3 % à 46,3 % (de 41,8 % à 48,7 % pour les hommes et de 36,6 % à 44,1 % pour les femmes). Depuis fin 2020, une tendance à la baisse s’observe, la proportion de carrière complète ayant atteint un pic de 49,9 % pour progressivement redescendre à 46,3 %.
 
 <!-- p. 113 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 113 -->
 
 ##### 2.1.5.3 Le taux de liquidation
 
@@ -3759,10 +3581,8 @@ La répartition des nouveaux retraités au sein des départs à taux plein a bea
 
 Les changements importants que l’on peut observer au sein des deux premières catégories de départ au taux plein peuvent s’expliquer en partie par la hausse du nombre de pensions d’ex-invalides et d’inaptes de 2 et 3 % malgré une baisse de 6 % des effectifs de droits directs cette année. Depuis le recul de l’âge d’ouverture des droits (62 à 64 ans, cf. réforme 2023), ces motifs de départ, qui n’ont pas été impactés par la réforme (départ à 62 ans) sont donc comptabilisés « avant l’âge légal de départ », là où, en 2023, ils étaient en partie compris dans la catégorie « à l’âge légal de départ ».
 
-##### Pensions des nouveaux retraités de droit direct en 2024
-
 <!-- tableau id=p113-t398 pages=113 -->
-Pensions des nouveaux retraités de droit direct en 2024
+- **Titre** : Pensions des nouveaux retraités de droit direct en 2024
 
 | Nature de la pension › Pensions à taux réduit | Hommes Femmes › 41 326 47 441 | Ensemble › 88 767 13% |
 | --- | --- | --- |
@@ -3773,14 +3593,13 @@ Pensions des nouveaux retraités de droit direct en 2024
 | 4 - à partir de l'âge légal du taux plein inclus | 42 302 58 723 | 101 025 15% |
 | Dont au-delà de l'âge du taux plein | 26 563 30 154 | 56 717 9% |
 | Total | 314 319 344 162 | 658 481 100% |
-<!-- /tableau -->
 
-Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct au régime général (année de départ du droit direct en 2024 - données arrêtées à fin juin 2025). Statistiques et études complémentaires
+- **Source** : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct au régime général (année de départ du droit direct en 2024 - données arrêtées à fin juin 2025). Statistiques et études complémentaires
+<!-- /tableau -->
 
 - Motivations de départ à la retraite au régime général : influence des modalités de départ et de la carrière J. Couhin, M. Ramos-Gorand, S. Aouici – Étude de Cadr’@ge n°39 - Cnav – 2019
 
 <!-- p. 114 -->
-<!-- pied-page: 114 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.5.4 La décote
 
@@ -3826,7 +3645,6 @@ La part des décoteurs augmente tendanciellement depuis 2004 passant de 6,5 % à
 - Une première période de hausse modérée entre 2004 et 2015 (6,5 % à 7,9 %, soit une hausse moyenne de 0,12 point de pourcentage annuel) qui peut notamment s’expliquer par la mise en place de la réforme 2003. Cette réforme minore le taux de décote d’un trimestre de 2,5 % à 1,25 % et rend donc la décote moins pénalisante, elle augmente également la durée d’assurance requise pour l’obtention du taux plein jusqu’en 2012.
 
 <!-- p. 115 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 115 -->
 
 - Une seconde période marquée par une augmentation plus soutenue entre 2015 et 2023 (7,9 % à 13,9 %, soit une hausse moyenne de 0,6 point de pourcentage annuel) liée notamment à la réforme 2010 reculant l’âge de départ ainsi que l’âge du taux plein. Les trois quarts de cette hausse ont lieu entre 2015 et 2019, avec une augmentation de 1 point de % par année. Cette hausse est portée par les générations 1949 à 1953 dont le taux de décote est passé de 7 à 11 %.
 
@@ -3853,7 +3671,6 @@ La réforme 2023 réduit la possibilité de décoter en relevant progressivement
 - La décote P. Hureau –Brève de Cadr’@ge n° 51 - Cnav – 2025
 
 <!-- p. 116 -->
-<!-- pied-page: 116 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 2.1.5.5 La surcote
 
@@ -3891,7 +3708,6 @@ Hommes Femmes Ensemble
 Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit direct du régime général (hors outils de gestion de la Sécurité sociale pour les indépendants jusqu'à 2018), par année de départ du droit direct (données 2024 arrêtées à fin juin 2025). * Rupture de série à la suite de l'intégration du régime des travailleurs indépendants au régime général. La surcote concerne les assurés partis en retraite après le 1er avril 2004. Après la première année de montée en charge, la part des retraités concernés a progressé, particulièrement entre 2006 et 2009, année où le dispositif a été rendu plus incitatif, mais aussi en 2011. Depuis 2011, le relèvement de l’âge légal de la retraite modifie sensiblement la part des retraités partis avec une surcote. En contenant chaque année le nombre de départs à l’âge légal, la part des assurés liquidant avec une surcote augmente mécaniquement. Celle-ci oscille entre 13 et 15 % avec un creux en 2013, lié à un plus fort nombre de départs à l’âge légal ou avant cette année-là (année avec seulement deux mois sans départ possible à l’âge légal exact).
 
 <!-- p. 117 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 117 -->
 
 La part des bénéficiaires de la surcote connaît une tendance à la hausse depuis 2019, avec une augmentation de presque 5 points de pourcentage. Sur la période de 2019 à 2022, cette progression est principalement portée par des surcotes d’un à trois ans. Les coefficients minorants à l’Agirc-Arrco instaurés en 2019 pourraient en partie expliquer cette hausse : certains assurés reporteraient leur départ à la retraite pour éviter une minoration temporaire de leur pension complémentaire. Néanmoins, le manque de recul ne permet pas de faire de ces coefficients un facteur déterminant puisque malgré leur suppression fin 2023, la part des départs avec surcote connaît une légère hausse en 2024. L’assouplissement des conditions de télétravail à la suite de la crise sanitaire de la Covid-19 peut constituer un autre facteur de la hausse du nombre de surcoteurs.
 
@@ -3916,7 +3732,6 @@ Le coefficient majorant concerne les personnes qui décalent le point de départ
 2_1_5_ Durée et taux
 
 <!-- p. 118 -->
-<!-- pied-page: 118 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 2.2 LES NOUVEAUX RETRAITES DE DROIT DERIVE
 
@@ -3972,7 +3787,6 @@ Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit dérivé du régi
 [^12]: 12 C’est-à-dire avant la date d’arrêt des données utilisées pour décrire les nouveaux retraités dans cet ouvrage.
 
 <!-- p. 119 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 119 -->
 
 ##### L’évolution de l’âge d’ouverture des droits génère des fluctuations du nombre de nouveaux retraités de droit dérivé
 
@@ -3993,16 +3807,13 @@ Parmi les 157 000 nouveaux bénéficiaires d’un droit dérivé (ou pension de 
 La part de femmes parmi les nouveaux retraités de droit dérivé diminue cependant avec le temps (elle était de 90 % en 2004), avec l’arrivée aux âges de veuvage de générations de femmes ayant eu des carrières plus complètes et mieux rémunérées, ainsi qu’avec l’augmentation très progressive de la part des femmes parmi les retraités de droit direct au régime général (cf. fiche 1.2.2.).
 
 <!-- p. 120 -->
-<!-- pied-page: 120 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 76 % des nouveaux droits dérivés sont servis à un retraité ayant un droit direct
 
 En 2024, 76 % des nouveaux droits dérivés sont servis avec un droit direct au régime général. En effet, le décès du conjoint (ou ex-conjoint) intervient généralement à un âge relativement élevé et donc supérieur à celui où l’on fait valoir ses droits directs au régime général. Parmi les nouveaux retraités de droit dérivé n’ayant pas de droit direct au régime général, certains n’en auront jamais tandis que d’autres sont trop jeunes pour les avoir déjà fait valoir.
 
-##### Nouveaux retraités de droits dérivés en 2024 selon la présence d’un droit direct
-
 <!-- tableau id=p120-t238 pages=120 -->
-Nouveaux retraités de droits dérivés en 2024 selon la présence d’un droit direct
+- **Titre** : Nouveaux retraités de droits dérivés en 2024 selon la présence d’un droit direct
 
 |  |
 | --- |
@@ -4038,7 +3849,6 @@ Les personnes qui ne remplissent pas la condition d'âge peuvent demander l'allo
 2_2_1_ Évolution droits dérivés
 
 <!-- p. 121 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 121 -->
 
 ##### 2.2.2 L’âge des nouveaux retraités de droit dérivé
 
@@ -4089,7 +3899,6 @@ En 2024, 4 % des nouveaux retraités de droits dérivés ont 55 ans au point de 
 Les nouveaux bénéficiaires de droits dérivés sont relativement âgés : 32 % des nouveaux bénéficiaires sont âgés de moins de 70 ans, 34 % sont âgés de 70 à 79 ans et 34 % ont un point de départ de leur pension à partir de 80 ans. En 2024, les nouveaux retraités de droit dérivé sont relativement moins nombreux, entre 78 et 83 ans (par rapport aux effectifs juste avant ou après cet âge), car ces âges correspondent aux générations plus creuses nées pendant la seconde guerre mondiale (cf. fiche 1.1.3)13. Dans une moindre mesure, les nouveaux bénéficiaires de droit dérivés âgés de 62 ou 63 ans en 2024 sont également relativement nombreux (par rapport à ceux âgés de 61 ou 64 ans). Il s’agit probablement d’assurés qui ont demandé leur pension de réversion en même temps que leur retraite personnelle, soit car ils n’y avaient pas droit avant (en raison de ressources d’activité trop élevées), soit car ils ignoraient y avoir droit ou pour un autre motif de non-recours.
 
 <!-- p. 122 -->
-<!-- pied-page: 122 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### En proportion, les femmes sont plus nombreuses à obtenir un droit dérivé très jeunes, et les hommes à des âges très élevés
 
@@ -4158,7 +3967,6 @@ Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit dérivé du régi
 [^13]: 13 En effet, les nouveaux retraités obtenant une pension à 78 ans en 2024 sont nés en 1945 ou 1946 (selon qu’ils obtiennent leur pension avant ou après leur anniversaire), tandis que les nouveaux retraités obtenant leur pension à 83 ans sont nés en 1940 ou 1941.
 
 <!-- p. 123 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 123 -->
 
 ##### 2.2.3 Le montant de base du droit dérivé des nouveaux retraités
 
@@ -4212,7 +4020,6 @@ Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit dérivé du régi
 [^14]: 14 Montants après application du minimum et écrêtement au plafond de la sécurité sociale, y compris la majoration pour enfant de 10% et la majoration de la pension de réversion si servie, non compris les autres avantages complémentaires, hors autres régimes de base et complémentaires et avant déduction des prélèvements sociaux.
 
 <!-- p. 124 -->
-<!-- pied-page: 124 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 Entre 2004 et 2024, le montant des droits dérivés pour de nouvelles attributions a augmenté de 54 % en euros courants (passant de 257 € à 395 €). En euros constants 2024, c’est-à-dire en corrigeant de l’inflation, cette augmentation a été de 11 % (de 355 € à 395 €). Cette hausse est liée à la hausse des droits directs moyens servis au conjoint décédé.
 
@@ -4249,7 +4056,6 @@ Hommes Femmes Ensemble
 Source : SNSP et SNSP-TI. Champ : Nouveaux retraités de droit dérivé du régime général (année de départ du droit dérivé en 2024 - données arrêtées à fin juin 2025). Note : le montant de base du droit dérivé correspond au montant brut de ce droit dû par le régime général (après application des règles de minimum et de maximum), y compris la majoration enfants de 10 % et la majoration de pension de réversion, non compris les autres avantages complémentaires, hors autres régimes de base et complémentaires. Pour des raisons de lisibilité, ce graphique ne présente pas les montants de pensions supérieur à 899 € : bien qu’existantes, ces tranches de montants ne concernent que 1,13 % de l’effectif total.
 
 <!-- p. 125 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 125 -->
 
 #### POUR EN SAVOIR PLUS
 
@@ -4282,7 +4088,6 @@ Méthode de calcul des pensions versées en euros 2024 : les euros constants son
 2_2_3_ Montant des droits dérivés
 
 <!-- p. 126 -->
-<!-- pied-page: 126 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 2.3 LES MAJORATIONS DE PENSIONS
 
@@ -4298,10 +4103,8 @@ Parmi les retraités ayant un droit dérivé prenant effet en 2024, 3,9 % d’en
 
 Une majoration forfaitaire pour enfant à charge peut également être attribuée à des retraités de droit dérivé. En 2024, 743 retraités en ont bénéficié et comme un retraité peut percevoir plusieurs majorations s’il a plusieurs enfants, 889 majorations ont été servies.
 
-##### Retraités ayant des avantages complémentaires prenant effet en 2024
-
 <!-- tableau id=p126-t425 pages=126 -->
-Retraités ayant des avantages complémentaires prenant effet en 2024
+- **Titre** : Retraités ayant des avantages complémentaires prenant effet en 2024
 
 | Avantages complémentaires | Hommes › Nombre de nouveaux bénéficiaires | Hommes › Part des hommes | Femmes › Nombre de nouveaux bénéficiaires | Femmes › Part des femmes | Ensemble des nouveaux bénéficiaires |
 | --- | --- | --- | --- | --- | --- |
@@ -4310,9 +4113,9 @@ Retraités ayant des avantages complémentaires prenant effet en 2024
 | Majoration pour tierce personne | 534 | 57% | 395 | 43% | 929 |
 | Majoration de la pension de réversion | 95 | 2% | 6 105 | 98% | 6 200 |
 | Majoration forfaitaire pour enfant | 100 | 13% | 643 | 87% | 743 |
-<!-- /tableau -->
 
-Source : SNSP et SNSP-TI. Champ : Nouveaux bénéficiaires de la majoration au régime général (année de départ de la majoration en 2024 - données arrêtées à fin juin 2025).
+- **Source** : SNSP et SNSP-TI. Champ : Nouveaux bénéficiaires de la majoration au régime général (année de départ de la majoration en 2024 - données arrêtées à fin juin 2025).
+<!-- /tableau -->
 
 ##### Des montants moyens très variables selon la majoration
 
@@ -4323,14 +4126,11 @@ Pour les droits dérivés, la majoration pour enfant de 10 % versée est en moye
 Le montant moyen de la majoration pour tierce personne servi est le plus élevé : il s’élève en moyenne à 1 255 € par mois.
 
 <!-- p. 127 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 127 -->
 
 Les montants des avantages liés aux pensions de réversion sont en moyenne plus faibles pour leurs bénéficiaires : le montant moyen de la majoration de la pension de réversion s’élève en moyenne à 37 € par mois, et le montant moyen de la majoration forfaitaire pour enfants en moyenne à 127 € par mois.
 
-##### Montants moyens des avantages complémentaires en 2024
-
 <!-- tableau id=p127-t155 pages=127 -->
-Montants moyens des avantages complémentaires en 2024
+- **Titre** : Montants moyens des avantages complémentaires en 2024
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -4341,10 +4141,9 @@ Montants moyens des avantages complémentaires en 2024
 | ›› Majoration de la pension de réversion | 30 € | 37 € | 37 € |
 | ››› Majoration forfaitaire pour enfant | 145 € | 124 € | 127 € |
 
-Source : SNSP et SNSP-TI.
+- **Source** : SNSP et SNSP-TI.
+- **Champ** : Nouveaux bénéficiaires de la majoration au régime général (année de départ de la majoration en 2024 - données arrêtées à fin juin 2025). Statistiques et études complémentaires
 <!-- /tableau -->
-
-Champ : Nouveaux bénéficiaires de la majoration au régime général (année de départ de la majoration en 2024 - données arrêtées à fin juin 2025). Statistiques et études complémentaires
 
 - Les droits familiaux de retraite pour les nouveaux retraités de 2020 M. Julliot, C. Bac – Cnav-DSPR - Étude n°2022-061
 
@@ -4355,7 +4154,6 @@ Champ : Nouveaux bénéficiaires de la majoration au régime général (année d
 2_3_ Majorations de pensions
 
 <!-- p. 128 -->
-<!-- pied-page: 128 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 2.4 LES ALLOCATIONS DE SOLIDARITE AUX PERSONNES AGEES (ASPA) ET ALLOCATIONS SUPPLEMENTAIRES D’INVALIDITE (ASI)
 
@@ -4406,7 +4204,6 @@ L’Aspa est une allocation différentielle accordée depuis 2006, en remplaceme
 [^15]: 15 https://www.insee.fr/fr/statistiques/5225246#graphique-figure1
 
 <!-- p. 129 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 129 -->
 
 ##### 98 % des nouveaux bénéficiaires de l’Aspa sont des retraités de droit direct ; plus de la moitié sont des femmes
 
@@ -4414,10 +4211,8 @@ La part des bénéficiaires de l’Aspa servie avec un droit direct est de 98 %,
 
 Les femmes sont majoritaires (55 %) parmi les nouveaux bénéficiaires de l’Aspa percevant un droit direct. Elles constituent 97 % des nouveaux bénéficiaires de l’Aspa ayant un droit dérivé servi seul.
 
-##### Attributions d’allocations Aspa et ASI en 2024 par type de droit et par sexe
-
 <!-- tableau id=p129-t326 pages=129 -->
-Attributions d’allocations Aspa et ASI en 2024 par type de droit et par sexe
+- **Titre** : Attributions d’allocations Aspa et ASI en 2024 par type de droit et par sexe
 
 |  | Droits directs › Hommes | Droits directs › Femmes | Droits directs › Ensemble | Droits dérivés servis seuls › Hommes | Droits dérivés servis seuls › Femmes | Droits dérivés servis seuls › Ensemble | Ensemble des droits › Hommes | Ensemble des droits › Femmes | Ensemble des droits › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4425,10 +4220,9 @@ Attributions d’allocations Aspa et ASI en 2024 par type de droit et par sexe
 | ASI | 19 | 9 | 28 | 1 | 34 | 35 | 20 | 43 | 63 |
 | Total | 28 597 | 33 781 | 62 378 | 44 | 1 316 | 1 360 | 28 641 | 35 097 | 63 738 |
 
-Source : SNSP et SNSP-TI. ’ ’ ’
+- **Source** : SNSP et SNSP-TI. ’ ’ ’
+- **Champ** : Nouveaux bénéficiaires de l’Aspa ou de l’ASI au régime général (année de départ de l’allocation en 2024 - données arrêtées à fin juin 2025).
 <!-- /tableau -->
-
-Champ : Nouveaux bénéficiaires de l’Aspa ou de l’ASI au régime général (année de départ de l’allocation en 2024 - données arrêtées à fin juin 2025).
 
 ##### 63 nouveaux bénéficiaires de l’ASI en 2024
 
@@ -4441,7 +4235,6 @@ En ce qui concerne l’Aspa, l’âge à la date de point de départ de l’avan
 Plus de 31 % des nouveaux bénéficiaires de l’Aspa entrent dans le dispositif dès l’âge légal de 62 ans (32 % en 2022 et 31 % en 2023). Ce sont des retraités reconnus inaptes ou invalides qui peuvent en bénéficier avant 65 ans. Pour les hommes, la proportion est de 33 % là où celle des femmes est de 30 %. En 2023, l’écart était de 2 % (32 % pour les hommes et 30 % pour les femmes). Les retraités obtenant l’Aspa à 63 ou 64 ans sont également d’anciens inaptes ou invalides.
 
 <!-- p. 130 -->
-<!-- pied-page: 130 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Répartition des nouveaux bénéficiaires de l’Aspa en 2024 par âge selon le sexe (pourcentage du total pour chaque sexe)
 
@@ -4482,19 +4275,16 @@ Le montant mensuel moyen de l’Aspa est de 513 € à la date de point de dépa
 Le montant mensuel moyen de l’ASI est moins élevé que celui de l’Aspa puisqu’il s’élève à 409 € en moyenne. Cependant, cette fois-ci ce montant est plus élevé chez les femmes (444 €) que chez les hommes (336 €). Ce montant moyen représente 50 % de la retraite globale moyenne versée aux bénéficiaires l’année de départ de l’ASI. À l’inverse de l’Aspa, cette part est plus importante chez les femmes avec un taux de 56 % contre 39 % chez les hommes. Le montant moyen de l’ASI a fortement augmenté entre 2021 et 2023 (passant de 295 € à 401 €) en raison d’une augmentation importante des plafonds de ressources et le passage d’une allocation forfaitaire à différentielle (cf. « Pour en savoir plus ».)
 
 <!-- p. 131 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 131 -->
-
-##### Montant mensuel de l’Aspa ou de l’Asi et part dans la retraite globale en 2024
 
 <!-- tableau id=p131-t155 pages=131 -->
-Montant mensuel de l’Aspa ou de l’Asi et part dans la retraite globale en 2024
+- **Titre** : Montant mensuel de l’Aspa ou de l’Asi et part dans la retraite globale en 2024
 
 |  | Aspa Hommes Femmes Ensemble 589 € 452 € 513 € 942 € 880 € 908 € 62,5% 51,3% 56,6% | ASI Hommes Femmes Ensemble 336 € 444 € 409 € 870 € 791 € 816 € 38,6% 56,1% 50,2% |
 | --- | --- | --- |
 | Montant mensuel moyen de l'allocation Montant mensuel global moyen servi Part de l'Aspa et de l'ASI dans la retraite globale |  |  |
-<!-- /tableau -->
 
-Source : SNSP et SNSP-TI. Champ : Nouveaux bénéficiaires de l’Aspa ou de l’ASI au régime général (année de départ de l’allocation en 2024 - données arrêtées à fin juin 2025).
+- **Source** : SNSP et SNSP-TI. Champ : Nouveaux bénéficiaires de l’Aspa ou de l’ASI au régime général (année de départ de l’allocation en 2024 - données arrêtées à fin juin 2025).
+<!-- /tableau -->
 
 Parmi les 63 675 nouveaux bénéficiaires de l’Aspa, 10 % perçoivent un montant mensuel d’Aspa inférieur à 100 €. Les nouveaux bénéficiaires de l’Aspa sont majoritaires dans les tranches allant de 100 € à 199 € et de 200 € à 299 € (11 % dans chacune de ces tranches). Ensuite, plus les montants augmentent plus le nombre de nouveaux bénéficiaires diminue, excepté pour la tranche « 900 à 999 € » pour laquelle la proportion est plus importante (8,9 %), liée à une forte présence masculine. En effet, dans les tranches de montant les moins élevés (jusqu’à 599€) les femmes sont surreprésentées et à l’inverse, les hommes sont surreprésentés une fois le seuil des 600 € dépassé, avec un écart croissant à mesure que les montants augmentent (13 % des hommes se situent dans la tranche 1 000 à 1 999 €, là où les femmes ne sont que 2 %).
 
@@ -4533,7 +4323,6 @@ Hommes Femmes Ensemble
 Source : SNSP et SNSP-TI. Champ :  Nouveaux bénéficiaires de l'Aspa du régime sgénéral (année de départ de l'allocation en 2024 - données arrêtées à fin juin 2025).
 
 <!-- p. 132 -->
-<!-- pied-page: 132 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### POUR EN SAVOIR PLUS
 
@@ -4564,7 +4353,6 @@ Le droit à l'ASI prend fin dès que le titulaire remplit la condition d'âge po
 2_4_ Aspa et ASI
 
 <!-- p. 133 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 133 -->
 
 #### 2.5 LA RESIDENCE DES NOUVEAUX RETRAITES
 
@@ -4574,10 +4362,8 @@ L’Île-de-France concentre le plus grand nombre de nouveaux retraités : près
 
 Après l’Île-de-France, les régions où résident le plus grand nombre de nouveaux retraités de droit direct correspondent aux Caisses d'assurance retraite et de la santé au travail (Carsat) Rhône-Alpes, Sud-Est et Hauts-de-France (toutes les trois comprises entre 8 et 10 %). Contrairement à ce qui a pu être observé pour l’Île-de-France, la répartition entre les droits directs et dérivés est plus uniforme dans ces régions. Cette différence s’explique notamment par le fait que beaucoup de retraités quittent l’Ile de France pour s’établir en province ou à l’étranger, ainsi ils n’y résident plus au moment de la demande de pension de réversion après le décès du conjoint.
 
-##### Répartition des nouveaux retraités du régime général de 2024 par région de résidence ou de paiement (périmètre Carsat ou CGSS)
-
 <!-- tableau id=p133-t334 pages=133 -->
-Répartition des nouveaux retraités du régime général de 2024 par région de résidence ou de paiement (périmètre Carsat ou CGSS)
+- **Titre** : Répartition des nouveaux retraités du régime général de 2024 par région de résidence ou de paiement (périmètre Carsat ou CGSS)
 
 | Régions (périmètre Carsat et CGSS) › Aquitaine › Auvergne › Bourgogne-Franche-Comté | Droits directs › Retraités de droit direct % résidents › 34 435 5,2% › 13 719 2,1% › 26 859 4,1% | Droits directs › Retraités percevant % une retraite de la Carsat › 35 697 5,4% › 13 846 2,1% › 27 402 4,2% | Droits dérivés › Retraités de droit dérivé % résidents › 9 009 5,7% › 3 695 2,3% › 8 034 5,1% | Droits dérivés › Retraités percevant % une retraite de la Carsat › 9 422 6,0% › 3 713 2,4% › 8 093 5,1% |
 | --- | --- | --- | --- | --- |
@@ -4607,13 +4393,11 @@ Répartition des nouveaux retraités du régime général de 2024 par région de
 | Etranger | 13 994 2,1% |  | 10 742 6,8% |  |
 | Ensemble des nouveaux retraités | 658 481 100,0% | 658 481 100,0% | 157 365 100,0% | 157 365 100,0% |
 
-Source : SNSP et SNSP-TI.
+- **Source** : SNSP et SNSP-TI.
+- **Champ** : Nouveaux retraités de droit direct ou dérivé au régime général (année de départ du droit en 2024 - données arrêtées à fin juin 2025).
 <!-- /tableau -->
 
-Champ : Nouveaux retraités de droit direct ou dérivé au régime général (année de départ du droit en 2024 - données arrêtées à fin juin 2025).
-
 <!-- p. 134 -->
-<!-- pied-page: 134 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Répartition des nouveaux retraités par département de résidence
 
@@ -4628,12 +4412,9 @@ La part des nouveaux retraités résidant à l’étranger est de 3 %. Cette par
 Parmi les résidents à l’étranger, 59 % résident dans un pays européen (principalement les pays limitrophes de la France tels que l’Espagne, la Belgique, l’Allemagne, la Suisse, l’Italie et le Royaume-Uni), 32 % résident dans un pays africain (dont 96 % répartis entre l’Algérie, le Maroc et la Tunisie). Enfin 5 % résident en Asie (dont 66 % répartis entre la Turquie, Israël et le Japon), 3 % en Amérique (dont 68 % répartis entre le Canada et les États-Unis) et 0,5 % en Océanie principalement en Australie.
 
 <!-- p. 135 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 135 -->
-
-##### Répartition des nouveaux retraités résidants à l’étranger
 
 <!-- tableau id=p135-t095 pages=135 -->
-Répartition des nouveaux retraités résidants à l’étranger
+- **Titre** : Répartition des nouveaux retraités résidants à l’étranger
 
 | Retraités % | Retraités % | Retraités % |
 | --- | --- | --- |
@@ -4658,9 +4439,9 @@ Répartition des nouveaux retraités résidants à l’étranger
 | Dont : Australie | 98 | 85% |
 | Total étranger | 24 736 | 100% |
 | NSP-TI. etraités de droit direct ou dérivé au régime général (année de départ du droit en 2024 - |  |  |
-<!-- /tableau -->
 
-Source : SNSP et SNSP-TI. données arrêtées à fin juin 2025).
+- **Source** : SNSP et SNSP-TI. données arrêtées à fin juin 2025).
+<!-- /tableau -->
 
 #### Statistiques et études complémentaires
 
@@ -4671,12 +4452,10 @@ Source : SNSP et SNSP-TI. données arrêtées à fin juin 2025).
 - Chiffre clés sur les retraités du régime général résidant ou nés à l’étranger au 31 décembre 2024 M.Ménard – Cnav - DSPR - Étude n°2024-021
 
 <!-- p. 137 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 137 -->
 
 \3. LA TRANSITION DE L’EMPLOI À LA RETRAITE AU RÉGIME GÉNÉRAL CHIFFRES CLÉS 2024 31 368 Retraités en retraite progressive
 
 <!-- p. 138 -->
-<!-- pied-page: 138 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 3.1 LA RETRAITE PROGRESSIVE
 
@@ -4719,7 +4498,6 @@ Source : SNSP. Champ : retraités du régime général en retraite progressive (
 [^5]: 5 000
 
 <!-- p. 139 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 139 -->
 
 Parmi les bénéficiaires de la retraite progressive, la part des femmes est importante (66,5 %). L’âge moyen des bénéficiaires est de 62,7 ans. 61 % des retraités en retraite progressive en paiement au 31 décembre 2024 ont un âge inférieur à l’âge légal ; pour les femmes cette proportion est de 65 % contre 53 % pour les hommes, en ce qui concerne les attributions de l’année 2024, 80 % des retraites progressives ont été attribuées avant l’âge légal.
 
@@ -4744,7 +4522,6 @@ La durée de service de la retraite progressive est en moyenne de 21,8 mois pour
 3_1_ Retraite progressive
 
 <!-- p. 141 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 141 -->
 
 \4. LES DÉCÈS DES RETRAITÉS DU RÉGIME GÉNÉRAL CHIFFRES CLÉS 2024
 
@@ -4757,7 +4534,6 @@ La durée de service de la retraite progressive est en moyenne de 21,8 mois pour
 ## 21,8 ans Durée moyenne de service
 
 <!-- p. 142 -->
-<!-- pied-page: 142 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### 4.1 LA MORTALITE DES RETRAITES DU REGIME GENERAL
 
@@ -4769,24 +4545,21 @@ En 2024, le nombre de retraités décédés est de 535 480, soit une légère ha
 
 La majorité des assurés décédés percevaient uniquement un droit direct (68 %, dont les deux tiers sont des hommes). À l’inverse, les retraités bénéficiaires d’un droit dérivé servi seul, qui représentent 6 % du total des décès en 2024, sont à 93 % des femmes. La proportion des retraités ayant un droit dérivé servi seul est plus élevée parmi les décès de 2024 (6 %) que parmi les retraités en paiement fin 2024 (4 %). Les bénéficiaires d’un droit dérivé seul sont en effet en moyenne plus âgés que les retraités de droit direct (cf. fiche 1.1.3). Enfin, 26 % des décès concernent des retraités qui perçoivent à la fois un droit direct et un droit dérivé, dont 86 % sont des femmes.
 
-##### Répartition des décès du régime général en 2024 par sexe et type de droits
-
 <!-- tableau id=p142-t380 pages=142 -->
-Répartition des décès du régime général en 2024 par sexe et type de droits
+- **Titre** : Répartition des décès du régime général en 2024 par sexe et type de droits
 
 |  | Hommes Femmes | Ensemble | % du total |
 | --- | --- | --- | --- |
 | Droits directs servis seuls Droits dérivés servis seuls Droits directs accompagnés d'un droit dérivé Total | 236 703 127 527 2 472 31 852 18 586 118 340 257 761 277 719 | 364 230 34 324 136 926 535 480 | 68% 6% 26% 100% |
-<!-- /tableau -->
 
-Source : SNSP et SNSP-TI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général décédés en 2024 (données arrêtées au 30 avril 2025).
+- **Source** : SNSP et SNSP-TI. Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général décédés en 2024 (données arrêtées au 30 avril 2025).
+<!-- /tableau -->
 
 ##### Une hausse des décès plus marquée chez les femmes
 
 En 2024, les décès ont été supérieurs à ceux observés en 2023 de l’ordre de + 1 %. Cette augmentation des décès s’observe dans une proportion un peu plus élevée pour les femmes (+ 1,2) que pour les hommes (+ 0,7). En 2024, la hausse des décès s’explique principalement par l’arrivée des générations nombreuses du baby-boom dans les tranches d’âge 75-79 ans, où la mortalité commence à augmenter fortement ainsi que la progression des décès aux âges très élevés (90 ans et plus). En effet, les 75-79 ans (nés entre 1945 et 1949) contribuent pour +0,6 point à la croissance globale des décès avec une hausse de 4,9% par rapport à 2023. Les 90-94 ans contribuent pour +0,5 point, et les 95-99 ans pour +0,3 point, en raison d’une mortalité très élevée malgré des effectifs plus faibles. À l’inverse, les classes 65-69 ans et 70-74 ans freinent la progression des décès, elles contribuent chacune pour -0,2 point avec des évolutions respectives de -2% et -2,3%.
 
 <!-- p. 143 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 143 -->
 
 ##### Pyramide des âges au décès en 2024
 
@@ -4805,7 +4578,6 @@ En 2024, comme l’année précédente, le nombre annuel de décès rapporté à
 [^16]: 16 Les années antérieures à 2020 présentent les données relatives aux retraités du régime général hors outils de gestion de la sécurité sociale des indépendants : il y a donc rupture de série à partir de 2020. Toutefois cela a peu d’effet sur l’analyse puisque beaucoup de retraités ayant des droits liés à une carrière d’indépendant ont également des droits en tant que salariés.
 
 <!-- p. 144 -->
-<!-- pied-page: 144 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Décès par sexe et âge selon l’année de décès
 
@@ -4844,7 +4616,6 @@ De manière générale les quotients de mortalité des hommes sont plus élevés
 Il est également visible que les quotients de mortalités des retraités du régime général sont plus élevés, à âge égal, que ceux de la population globale des Français.
 
 <!-- p. 145 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 145 -->
 
 ##### Quotients de mortalité en France 2024
 
@@ -4983,7 +4754,6 @@ Hommes RG 2024 Femmes RG 2024 Hommes RG 2023 Femmes RG 2023
 Source : SNSP et SNSP-TI, annulations. Champ : retraités du régime général (y compris les anciens travailleurs indépendants) décédés en 2024. Lecture : En 2024 les hommes atteignant 95 ans dans l’année ont 24 % de risque de décéder. Note : les indicateurs sont provisoires, résultats provisoires arrêtés à fin 2024.
 
 <!-- p. 146 -->
-<!-- pied-page: 146 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### Statistiques et études complémentaires
 
@@ -4996,7 +4766,6 @@ Source : SNSP et SNSP-TI, annulations. Champ : retraités du régime général (
 4_1_ Mortalité des retraités
 
 <!-- p. 147 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 147 -->
 
 ##### 4.1.2 L’évolution du nombre de décès par année
 
@@ -5043,7 +4812,6 @@ Source : SNSP et SNSP-TI Champ : Retraités (de droit direct et/ou de droit dér
 L’augmentation du nombre de décès depuis le début des années 2000, alimentée par la croissance du nombre de retraités, est accentuée par le vieillissement progressif de ces retraités. La première génération nombreuse du baby-boom atteint en effet 75 ans en 2021. Au-delà de cette tendance générale, les variations du nombre de décès d’une année sur l’autre résultent en général d’un contexte de mortalité particulier (grippe, canicule...). La pandémie de Covid-19 explique notamment la forte hausse des décès entre 2019 et les années suivantes. L’année 2022 a été marquée par une forte épidémie de grippe couplée au covid ainsi qu’à un épisode caniculaire, maintenant les décès à un niveau élevé ; l’année 2023, n’ayant pas connu d’épidémie majeure, a connu une baisse du nombre de décès (- 5 %). En 2024, 646 000 personnes sont décédées en France, soit +1,1 % par rapport à 2023. L’épidémie de grippe du début d’année 2024 a retrouvé une temporalité et une durée habituellement observées avant la pandémie de Covid-19, et les épisodes de fortes chaleurs de l’été, moins nombreux qu’en 2023, n’ont pas entraîné de hausse significative de la mortalité. La hausse de la mortalité en 2024 s’explique ainsi par le vieillissement de la population et l’arrivée des générations nombreuses du baby-boom, nées de 1946 à 1974, à des âges de forte mortalité.
 
 <!-- p. 148 -->
-<!-- pied-page: 148 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### Profil infra-annuel des décès
 
@@ -5070,7 +4838,6 @@ Source : SNSP et SNSP-TI. Champ : Retraités (de droit direct et/ou de droit dé
 L’analyse de l’occurrence des décès révèle la saisonnalité et les événements particuliers survenus. La spécificité de l’année 2020 avec les deux pics de mortalité en avril et novembre-décembre liés à la crise sanitaire contraste avec 2019 qui montre un schéma classique de mortalité : les décès culminent aux mois les plus froids puis diminuent pour remonter à nouveau à l’entrée de l’automne. Bien qu’en 2021 et 2022 le nombre de décès survenus soit en baisse par rapport à l’année record de 2020, il demeure élevé par rapport à la période d’avant crise sanitaire (notamment en raison d’une épidémie précoce de grippe en décembre 2022). En 2023 et 2024 les décès suivent la même saisonnalité qu’en 2019, traduisant un retour à la normale, bien que les chiffres soient encore légèrement supérieurs à ceux observés avant la pandémie de Covid‑19.
 
 <!-- p. 149 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 149 -->
 
 #### 4.2 L’AGE AU DECES ET LA DUREE DE SERVICE
 
@@ -5117,7 +4884,6 @@ Source : SNSP et SNSP-TI Champ : Retraités (de droit direct et/ou de droit dér
 - Espérance de vie à divers âges : données annuelles de 1994 à 2024 Insee : Chiffres-Clés – janvier 2025
 
 <!-- p. 150 -->
-<!-- pied-page: 150 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ##### 4.2.2 La durée de service de la pension
 
@@ -5164,7 +4930,6 @@ Droits dérivés Femmes droits dérivés Hommes droits dérivés
 Source : SNSP et SNSP-TI Champ : Retraités (de droit direct et/ou de droit dérivé) du régime général (hors outils de gestion de la Sécurité sociale pour les indépendants jusqu'à 2018), par année de décès (données 2024 arrêtées au 30 avril 2025). * Rupture de série à la suite de l'intégration du régime des travailleurs indépendants au régime général.
 
 <!-- p. 151 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 151 -->
 
 #### 4.3 LES MONTANTS DE PENSIONS VERSEES AU MOMENT DU DECES
 
@@ -5217,12 +4982,10 @@ Source : SNSP et SNSP-TI Champ : Retraités (de droit direct et/ou de droit dér
 [^0]: 0 €
 
 <!-- p. 153 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 153 -->
 
 # 5. ANNEXES
 
 <!-- p. 154 -->
-<!-- pied-page: 154 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### ANNEXE 1 - LE SYSTEME D’INFORMATION STATISTIQUE
 
@@ -5245,14 +5008,12 @@ Afin de pouvoir répondre aux besoins statistiques, une base dénommée SNSP TI 
 [^17]: 17 avant 2003, les statistiques étaient établies à partir d’un échantillon au 1/90ème
 
 <!-- p. 155 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 155 -->
 
 Ainsi depuis 2019, les statistiques présentées portent désormais sur l’intégralité des retraités du régime général : retraités ayant une retraite liée à une carrière salariée et/ou une carrière indépendante. Les montants des pensions incluent l’ensemble des droits des retraités qu’ils soient liés à une carrière salariée et/ou indépendante. Les types de droits dont bénéficient les retraités sont également définis au regard de l’ensemble des droits liés à une carrière salariée ou indépendante. Ainsi un retraité qui percevait un droit direct salarié servi seul au régime général est considéré désormais comme un retraité percevant à la fois un droit direct et un droit dérivé s’il est bénéficiaire d’une pension de réversion de son conjoint décédé travailleur indépendant.
 
 Contrairement à ce que l’on pourrait penser, l'intégration du régime des travailleurs indépendants au régime général n’a pas eu un impact important sur le nombre de retraités supplémentaires. En effet, au 31 décembre 2019, la population de retraités en paiement au régime général n’a augmenté que de 1,2 % : elle est passée de 14 541 742 à 14 710 837. Cette moindre augmentation s’explique par le fait que la quasi-majorité des retraités gérés par l’ex-RSI avait déjà un droit salarié au régime général. Au 31 décembre 2019, on dénombrait 13% de retraités ayant eu une retraite liée à une carrière salariée et de travailleur indépendant, 86% des retraités ayant eu une retraite liée à une carrière salariée sans carrière indépendante et seulement 1 % d'entre eux n’avaient pas de retraite liée à une carrière salariée au régime général.
 
 <!-- p. 156 -->
-<!-- pied-page: 156 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 #### ANNEXE 2 - LES RÈGLES D’ATTRIBUTION DES RETRAITES DU RÉGIME GÉNÉRAL
 
@@ -5275,12 +5036,11 @@ Pour les départs en retraite avant le 01/09/2023, l'âge minimum était fixé �
 | › en 1963 | 62 ans et 9 mois |
 | ›› en 1964 | 63 ans |
 | › en 1965 en 1966 En 1967 A partir de 1968 | 63 ans et 3 mois 63 ans et 6 mois 63 ans et 9 mois 64 ans |
+
+- **Source** : législation
 <!-- /tableau -->
 
-Source : législation
-
 <!-- p. 157 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 157 -->
 
 Certains dispositifs permettent un départ à la retraite avant l'âge légal.
 
@@ -5294,10 +5054,8 @@ La durée d'assurance cotisée correspond :
 
 -pour un départ à partir de 60 ans : à la durée nécessaire pour le taux plein, c'est-à-dire pour le taux maximum de 50% ; - pour un départ avant 60 ans : à la durée nécessaire pour le taux plein augmentée de 4 ou 8 trimestres.
 
-###### Tableau récapitulatif des conditions de départ en retraite anticipée pour longue carrière
-
 <!-- tableau id=p157-t346 pages=157-158 -->
-Tableau récapitulatif des conditions de départ en retraite anticipée pour longue carrière
+- **Titre** : Tableau récapitulatif des conditions de départ en retraite anticipée pour longue carrière
 
 | Année de naissance | Départ à la retraite à partir de | Début d'activité avant | Durée cotisée (en trimestres) |
 | --- | --- | --- | --- |
@@ -5340,10 +5098,8 @@ Tableau récapitulatif des conditions de départ en retraite anticipée pour lon
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- pied-page: 158 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 <!-- p. 159 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 159 -->
 
 ###### 2. Les départs anticipés des assurés handicapés
 
@@ -5353,10 +5109,8 @@ La réforme des retraites de 2003 permet sous certaines conditions le bénéfice
 
 La durée d'assurance et la durée cotisée exigées dépendent de l’année de naissance et de l’âge de l’assuré au point de départ de la retraite.
 
-###### Tableau récapitulatif des conditions de départ en retraite anticipée des assurés handicapés
-
 <!-- tableau id=p159-t269 pages=159 -->
-Tableau récapitulatif des conditions de départ en retraite anticipée des assurés handicapés
+- **Titre** : Tableau récapitulatif des conditions de départ en retraite anticipée des assurés handicapés
 
 |  | Année de naissance | Départ à la retraite à partir de | Durée d'assurance | Durée cotisée |
 | --- | --- | --- | --- | --- |
@@ -5392,7 +5146,6 @@ Tableau récapitulatif des conditions de départ en retraite anticipée des assu
 L'assuré doit justifier d'un taux d'incapacité permanente de 50 % ou d'un handicap de niveau comparable pendant toutes les durées d'assurance et cotisée exigées. La qualité de travailleur handicapé peut être prise en compte pour les périodes avant 2016.
 
 <!-- p. 160 -->
-<!-- pied-page: 160 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ###### 3. Les retraites pour incapacité permanente (pénibilité 2010)
 
@@ -5419,7 +5172,6 @@ Les articles 18 et 20 de la loi n° 2010-1330 du 09 novembre 2010 portant réfor
 L’ATA est remplacée par la retraite lorsque le titulaire, âgé d’au moins 60 ans, remplit les conditions de durée d’assurance requises pour bénéficier d’une retraite au taux plein, ou au plus tard à 65 ans et ce, quelle que soit sa durée d’assurance. L’ATA ne se cumule pas avec une retraite personnelle. Les retraites servies au titre des travailleurs de l’amiante n’ont pas vu leur barême modifiés suite à l’entrée en application de la réforme des retraites de 2023.
 
 <!-- p. 161 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 161 -->
 
 <!-- tableau id=p161-t071 pages=161 -->
 |  |
@@ -5437,10 +5189,8 @@ Pour bénéficier d’une retraite à taux plein à partir de l’âge légal d�
 
 Le nombre de trimestres retenus pour le calcul du taux ne peut pas dépasser 4 par année civile, tous régimes confondus.
 
-###### Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux plein
-
 <!-- tableau id=p161-t399 pages=161 -->
-Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux plein
+- **Titre** : Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux plein
 
 | Année de naissance | Année de naissance | Nombre de trimestres nécessaires | Nombre de trimestres nécessaires › pour la retraite à taux plein attribuée à compter du 24/01/2014 |
 | --- | --- | --- | --- |
@@ -5464,7 +5214,6 @@ En revanche, s’il part avant 67 ans sans avoir le nombre de trimestres d'assur
 En relevant progressivement l’âge légal de départ à 64 ans, la réforme 2023 réduit la possibilité de décoter. Alors que les retraités pouvaient décoter entre 62 et 67 ans jusque là, soit un taux de la retraite de 50 %*(5*5 %) = 37,5 %, ils ne pourront décoter –à terme– qu’entre 64 et 67 ans soit un taux de la retraite de 50 %*(3*5 %) = 42,5 %.
 
 <!-- p. 162 -->
-<!-- pied-page: 162 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 ###### La surcote
 
@@ -5497,7 +5246,6 @@ Pour déterminer la surcote, le coefficient de majoration est appliqué au monta
 La surcote n'est pas incluse dans le montant de la retraite avant comparaison au minimum. Elle s'ajoute au montant de la retraite porté au minimum.
 
 <!-- p. 163 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 163 -->
 
 ###### La durée d’assurance au régime général
 
@@ -5509,10 +5257,8 @@ Si la retraite est attribuée dans le cadre de la liquidation unique (Lura), tou
 
 La durée d'assurance maximum retenue pour l'attribution d'une retraite entière varie selon l'année de naissance de l'assuré. S'il ne réunit pas la durée d'assurance maximum, le montant de sa retraite est réduit proportionnellement.
 
-###### Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux plein
-
 <!-- tableau id=p163-t323 pages=163 -->
-Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux plein
+- **Titre** : Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux plein
 
 | Année de naissance | Année de naissance | Nombre de trimestres nécessaires pour la retraite à taux plein attribuée à compter du 24/01/2014 |
 | --- | --- | --- |
@@ -5536,7 +5282,6 @@ La retraite progressive permet aux assurés de percevoir une partie de leur retr
 - Avant le 01/01/2015, l’âge auquel un assuré pouvait bénéficier, au plus tôt, d’une retraite progressive correspondait à l’âge légal de la retraite personnelle.
 
 <!-- p. 164 -->
-<!-- pied-page: 164 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 - À compter du 01/01/2015, l’âge auquel un assuré peut bénéficier, au plus tôt, d’une retraite progressive correspond à l’âge légal de la retraite personnelle diminué de 2 ans, sans pouvoir être inférieur à 60 ans.
 
@@ -5581,7 +5326,6 @@ La retraite progressive n'ouvre pas droit à l'allocation de solidarité aux per
 [^18]: 18 les régimes spéciaux, bien qu’ils soient pris en compte dans la durée d’assurance, restent hors dispositif retraite progressive.
 
 <!-- p. 165 -->
-<!-- pied-page: RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL – DONNÉES 2024 165 -->
 
 La retraite progressive est soumise aux prélèvements ou bénéficie de leur exonération au même titre que les autres retraites du régime général. Ces prélèvements s’appliquent sur la fraction servie de la retraite progressive.
 
@@ -5590,7 +5334,6 @@ La retraite progressive est revalorisée selon les mêmes règles que la retrait
 La réforme des retraites, introduite par la loi n°2023-270 du 14 avril 2023, a élargi le dispositif de retraite progressive à la fonction publique à compter du 1er septembre 2023.
 
 <!-- p. 166 -->
-<!-- pied-page: 166 RECUEIL STATISTIQUE DU RÉGIME GÉNÉRAL - DONNÉES 2024 -->
 
 RETROUVEZ-NOUS SUR lassuranceretraite.fr
 

@@ -158,10 +158,8 @@ A partir du 1er janvier 2025, le décret n° 2024-1249 du 30 décembre 2024 va s
 
 ##### OBJECTIF 1 : Améliorer le rythme de décaissement des subventions attribuées aux AODE
 
-##### Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
-
 <!-- tableau id=p010-t201 pages=10 -->
-Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
+- **Titre** : Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -258,7 +256,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 373 589 695 | 714 175 942 |  |
 | Total Exécution | 356 621 542 | 356 526 704 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -373,7 +371,7 @@ L’exercice 2024 a connu l’engagement quasi intégral des crédits du program
 #### 1.1 – Résorption des départs mal alimentés (DMA)
 
 <!-- tableau id=p019-t350 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -399,7 +397,7 @@ L’action d’élimination des DMA en l’absence d’aide financière est rest
 #### 1.2 – Sécurisation des réseaux basse tension en fils nus
 
 <!-- tableau id=p020-t170 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -424,10 +422,8 @@ L’indicateur ne connaît pas en 2024 la reprise escomptée qui aurait pu être
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t244 pages=21 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -456,10 +452,8 @@ L’indicateur ne connaît pas en 2024 la reprise escomptée qui aurait pu être
 | Total des AE consommées 567 384 349 725 470 |  |  |  | 350 292 854 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p021-t604 pages=21-22 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -493,10 +487,8 @@ L’indicateur ne connaît pas en 2024 la reprise escomptée qui aurait pu être
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t428 pages=22 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -525,10 +517,8 @@ L’indicateur ne connaît pas en 2024 la reprise escomptée qui aurait pu être
 <!-- p. 23 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p023-t136 pages=23 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -554,10 +544,8 @@ L’indicateur ne connaît pas en 2024 la reprise escomptée qui aurait pu être
 | Total des CP consommés 785 431 361 466 107 |  |  |  |  | 362 251 538 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p023-t539 pages=23 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -569,7 +557,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+6 788 270 |  |  | \+321 402 445 |  |
 | Total* | 333 992 831 | 363 788 270 | 350 292 854 | 362 251 538 | 678 402 445 | 350 610 138 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -577,10 +565,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p024-t175 pages=24 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,10 +574,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 | Total |  | 6 788 270 |  | 321 402 445 |  |  |  |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p024-t303 pages=24 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,10 +589,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -636,13 +618,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 350 292 854 | 350 292 854 | 0 | 350 610 138 | 350 610 138 |
 | Crédits ouverts - crédits consommés |  |  | \+13 495 416 | \+13 495 416 |  | \+327 792 307 | \+327 792 307 |
 
-* hors FdC et AdP pour les montants de la LFI Les actions aidées par le programme principal 793 sont définies par l’arrêté du 13 avril 2021 relatif aux aides à l’électrification rurale et par le décret n° 2020-1561 du 10 décembre 2020 auquel il se rapporte, en lien avec le 7e alinéa du I de l’article L.2224-31 du code général des collectivités territoriales.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Les actions aidées par le programme principal 793 sont définies par l’arrêté du 13 avril 2021 relatif aux aides à l’électrification rurale et par le décret n° 2020-1561 du 10 décembre 2020 auquel il se rapporte, en lien avec le 7e alinéa du I de l’article L.2224-31 du code général des collectivités territoriales.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p025-t694 pages=25 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -656,10 +636,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p026-t198 pages=26 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -669,10 +647,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 13 495 416 | dont CP consommés en 2024 sur engagements 2024 (P4) | 55 322 431 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p026-t432 pages=26 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,10 +683,8 @@ Le montant estimé de 287,05 M€ de CP 2025 qui serviront à couvrir des engage
 
 ### Justification par action
 
-#### ACTION 03 – Renforcement des réseaux
-
 <!-- tableau id=p028-t208 pages=28 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 03 – Renforcement des réseaux
+- **Titre** : ACTION 03 – Renforcement des réseaux
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +696,8 @@ La consommation réelle en AE après traitement des retraits d’engagement s’
 
 Il est rappelé que, pour cette action une enveloppe de subventions est notifiée annuellement aux AODE sur la base de la LFI et de la répartition validée par le Conseil à l’électrification rurale. Les AODE transmettent ensuite leur programmation de travaux dans la limite de cette enveloppe, ce qui donne lieu à une décision attributive de subventions déclenchant la consommation d’AE. La consommation des CP intervient en cas de demande de versement prévisionnel de trésorerie ou sous forme d’acomptes au fur et à mesure de la réalisation des travaux : elle porte donc sur quatre à cinq ans à partir du 1er janvier de l’année de programmation en raison du caractère pluriannuel des projets financés.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p028-t594 pages=28 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -737,10 +709,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 29 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p029-t157 pages=29 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -749,10 +719,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 181 000 000 | 167 004 232 | 181 000 000 | 176 213 306 |
 <!-- /tableau -->
 
-#### ACTION 04 – Extension des réseaux
-
 <!-- tableau id=p029-t344 pages=29 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 04 – Extension des réseaux
+- **Titre** : ACTION 04 – Extension des réseaux
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -762,10 +730,8 @@ ACTION 04 – Extension des réseaux
 
 Les aides relevant de cette action ont pour objet d’aider à l’extension des réseaux, hormis le cas où ceux-ci ne sont pas à la charge du maître d’ouvrage.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p029-t537 pages=29 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -774,10 +740,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p029-t703 pages=29 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -793,10 +757,8 @@ En AE, l’analyse tient compte d’un transfert de crédits entre sous-programm
 
 En CP, la consommation est proche de la programmation.
 
-#### ACTION 05 – Enfouissement et pose en façade
-
 <!-- tableau id=p030-t272 pages=30 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 05 – Enfouissement et pose en façade
+- **Titre** : ACTION 05 – Enfouissement et pose en façade
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -806,10 +768,8 @@ ACTION 05 – Enfouissement et pose en façade
 
 Cette action a pour objet d’aider les travaux réalisés pour des raisons esthétiques (enfouissement ou pose en façade), en complément des autres travaux en nature de renforcement ou d’extension.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p030-t453 pages=30 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -818,10 +778,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p030-t618 pages=30 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -837,10 +795,8 @@ En CP, la consommation est proche de la programmation.
 <!-- p. 31 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
-#### ACTION 06 – Sécurisation des fils nus (hors faible section)
-
 <!-- tableau id=p031-t167 pages=31 -->
-ACTION 06 – Sécurisation des fils nus (hors faible section)
+- **Titre** : ACTION 06 – Sécurisation des fils nus (hors faible section)
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -852,10 +808,8 @@ La consommation réelle en AE après traitement des retraits d’engagement s’
 
 Le sous-programme ne fait plus l’objet de programmation nouvelle depuis 2021. En revanche des paiements se poursuivent sur des opérations programmées antérieurement. La valeur négative en AE résulte des retraits d’engagement effectués.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p031-t387 pages=31 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -864,10 +818,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p031-t552 pages=31 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -879,10 +831,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 32 -->
 <!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-#### ACTION 07 – Sécurisation des fils nus de faible section
-
 <!-- tableau id=p032-t167 pages=32 -->
-ACTION 07 – Sécurisation des fils nus de faible section
+- **Titre** : ACTION 07 – Sécurisation des fils nus de faible section
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -894,10 +844,8 @@ La consommation réelle en AE après traitement des retraits d’engagement s’
 
 Le sous-programme ne fait plus l’objet de programmation nouvelle depuis 2021. En revanche des paiements se poursuivent sur des opérations programmées antérieurement. La valeur négative en AE résulte des retraits d’engagement effectués.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p032-t428 pages=32 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -906,10 +854,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p032-t593 pages=32 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -921,10 +867,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 33 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
-#### ACTION 08 – Fonctionnement
-
 <!-- tableau id=p033-t167 pages=33 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 08 – Fonctionnement
+- **Titre** : ACTION 08 – Fonctionnement
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,10 +880,8 @@ Les frais de fonctionnement du CAS sont principalement constitués par les dépe
 
 Ces frais sont en totalité imputés sur le programme 793.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p033-t401 pages=33 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -948,10 +890,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p033-t566 pages=33 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -965,10 +905,8 @@ En 2024 ont été développées des fonctionnalités exploitant la numérisation
 <!-- p. 34 -->
 <!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-#### ACTION 09 – Déclaration d'utilité publique (Très haute tension)
-
 <!-- tableau id=p034-t167 pages=34 -->
-ACTION 09 – Déclaration d'utilité publique (Très haute tension)
+- **Titre** : ACTION 09 – Déclaration d'utilité publique (Très haute tension)
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -978,10 +916,8 @@ ACTION 09 – Déclaration d'utilité publique (Très haute tension)
 
 Les demandes d’aides au titre de cette action doivent être présentées par l’autorité organisatrice de la distribution d’électricité concernée, qui précise le projet de ligne très haute tension et les travaux envisagés sur le réseau de distribution. La décision d’attribution d’une aide ne peut intervenir que si la déclaration d’utilité publique a fait l’objet d’une publication au Journal officiel. L’avis du gestionnaire de réseaux concerné est requis et le commencement des travaux de haute tension doit être attesté.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p034-t399 pages=34 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -990,10 +926,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p034-t564 pages=34 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1005,10 +939,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 35 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
-#### ACTION 10 – Intempéries
-
 <!-- tableau id=p035-t167 pages=35 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 10 – Intempéries
+- **Titre** : ACTION 10 – Intempéries
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,10 +950,8 @@ ACTION 10 – Intempéries
 
 L’action est utilisée pour réparer les dégâts occasionnés sur les réseaux de distribution ou pour prévenir leur fragilité. L’avis du gestionnaire du réseau public de distribution est requis.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p035-t375 pages=35 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1030,10 +960,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p035-t540 pages=35 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1047,10 +975,8 @@ En AE, l’action a dû être abondée à partir des autres sous-programmes en r
 <!-- p. 36 -->
 <!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-#### ACTION 11 – Sécurisation de fils nus
-
 <!-- tableau id=p036-t167 pages=36 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 11 – Sécurisation de fils nus
+- **Titre** : ACTION 11 – Sécurisation de fils nus
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,10 +986,8 @@ ACTION 11 – Sécurisation de fils nus
 
 L’action permet la résorption des réseaux à fils nus, fragiles et donc néfastes à la bonne qualité de la distribution publique d’électricité.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p036-t361 pages=36 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1072,10 +996,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p036-t526 pages=36 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1120,10 +1042,8 @@ Au cours de l’exercice 2024, le programme 794 a connu un niveau d’engagement
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t244 pages=39 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1144,10 +1064,8 @@ Au cours de l’exercice 2024, le programme 794 a connu un niveau d’engagement
 | Total des AE consommées 6 328 689 |  |  | 6 328 689 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p039-t516 pages=39 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1173,10 +1091,8 @@ Au cours de l’exercice 2024, le programme 794 a connu un niveau d’engagement
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p040-t175 pages=40 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1194,10 +1110,8 @@ Au cours de l’exercice 2024, le programme 794 a connu un niveau d’engagement
 | Total des AE consommées 6 881 984 |  |  |  | 6 881 984 |
 <!-- /tableau -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p040-t406 pages=40 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1218,10 +1132,8 @@ Au cours de l’exercice 2024, le programme 794 a connu un niveau d’engagement
 <!-- p. 41 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p041-t152 pages=41 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1231,15 +1143,13 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+6 801 425 |  |  | \+32 773 497 |  |
 | Total* | 6 881 984 | 9 801 425 | 6 328 689 | 4 967 453 | 35 773 497 | 5 916 566 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p041-t454 pages=41 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1247,10 +1157,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 | Total |  | 6 801 425 |  | 32 773 497 |  |  |  |  |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p041-t583 pages=41 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1264,10 +1172,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p042-t254 pages=42 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1287,13 +1193,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 6 328 689 | 6 328 689 | 0 | 5 916 566 | 5 916 566 |
 | Crédits ouverts - crédits consommés |  |  | \+3 472 736 | \+3 472 736 |  | \+29 856 931 | \+29 856 931 |
 
-* hors FdC et AdP pour les montants de la LFI Les actions aidées par le programme spécial 794 sont définies par l’arrêté du 13 avril 2021 relatif aux aides à l’électrification rurale et par le décret n° 2020-1561 du 10 décembre 2020 auquel il se rapporte, en lien avec le 9e alinéa du I de l’article L.2224-31 du code général des collectivités territoriales.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Les actions aidées par le programme spécial 794 sont définies par l’arrêté du 13 avril 2021 relatif aux aides à l’électrification rurale et par le décret n° 2020-1561 du 10 décembre 2020 auquel il se rapporte, en lien avec le 9e alinéa du I de l’article L.2224-31 du code général des collectivités territoriales.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p042-t606 pages=42 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1307,10 +1211,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p043-t200 pages=43 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -1320,10 +1222,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 3 472 736 | dont CP consommés en 2024 sur engagements 2024 (P4) | 712 318 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p043-t434 pages=43 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1356,10 +1256,8 @@ Le montant estimé de 3,41 M€ de CP 2025 qui serviront à couvrir des engageme
 
 ### Justification par action
 
-#### ACTION 02 – Sites isolés
-
 <!-- tableau id=p045-t208 pages=45 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Sites isolés
+- **Titre** : ACTION 02 – Sites isolés
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1371,10 +1269,8 @@ L’action « Sites isolés » a pour objet d’aider la réalisation d’opéra
 
 La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type, qui inclut notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation. En outre, l’autorité organisatrice doit justifier le chiffrage de la solution filaire qu’elle compare à la solution non filaire.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p045-t580 pages=45 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1386,10 +1282,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 46 -->
 <!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p046-t157 pages=46 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1400,10 +1294,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 Ce sous-programme a été sollicité par un nombre de candidatures limité. Les opérations financées correspondent à des sites pour lesquels quasiment aucune autre solution technique ne permet de satisfaire l’alimentation électrique dans des conditions acceptables pour le bénéficiaire et pour le gestionnaire du réseau.
 
-#### ACTION 03 – Installations de proximité en zone non interconnectée
-
 <!-- tableau id=p046-t395 pages=46 -->
-ACTION 03 – Installations de proximité en zone non interconnectée
+- **Titre** : ACTION 03 – Installations de proximité en zone non interconnectée
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1415,10 +1307,8 @@ Cette action a pour objet d’aider à la réalisation d’opérations de produc
 
 Les installations concernées ne doivent pas dépasser le seuil de puissance fixé par le décret n° 2004-46 du 6 janvier 2004 fixant le seuil mentionné à l’article L.2224-33 du code général des collectivités territoriales (1 mégawatt en France métropolitaine et 2 mégawatts en Guadeloupe, en Guyane, en Martinique, à la Réunion et à Saint-Pierre-et-Miquelon).
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p046-t653 pages=46 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1430,10 +1320,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 47 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p047-t157 pages=47 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1446,10 +1334,8 @@ En AE, la programmation pour l’électrification du Cirque de Mafate à La Réu
 
 En CP, le sous-programme progresse à un rythme également modéré.
 
-#### ACTION 04 – Maîtrise de la demande d'énergie
-
 <!-- tableau id=p047-t422 pages=47 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 04 – Maîtrise de la demande d'énergie
+- **Titre** : ACTION 04 – Maîtrise de la demande d'énergie
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1466,10 +1352,8 @@ La participation des autorités organisatrices de la distribution d’électrici
 <!-- p. 48 -->
 <!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p048-t157 pages=48 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1478,10 +1362,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p048-t322 pages=48 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1490,10 +1372,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 500 000 | 53 421 | 500 000 | 39 414 |
 <!-- /tableau -->
 
-#### ACTION 07 – Transition énergétique
-
 <!-- tableau id=p048-t522 pages=48 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 07 – Transition énergétique
+- **Titre** : ACTION 07 – Transition énergétique
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1503,10 +1383,8 @@ ACTION 07 – Transition énergétique
 
 Le sous-programme a été créé en 2021. Il est abondé par des crédits de report en 2024.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p048-t690 pages=48 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1518,10 +1396,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 49 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p049-t157 pages=49 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1532,10 +1408,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 En AE, l’intégralité des crédits disponibles a été attribuée, essentiellement en subventionnant des installations de recharge de véhicules électriques en complément du dispositif Advenir pour permettre un équipement dans des zones de faible rentabilité. Les CP consommés sont relatifs à des opérations financées au cours des années précédentes.
 
-#### ACTION 08 – Appel à projets innovants
-
 <!-- tableau id=p049-t409 pages=49 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 08 – Appel à projets innovants
+- **Titre** : ACTION 08 – Appel à projets innovants
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1545,10 +1419,8 @@ ACTION 08 – Appel à projets innovants
 
 Le sous-programme a été créé en 2021.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p049-t590 pages=49 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1560,10 +1432,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 50 -->
 <!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p050-t157 pages=50 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |

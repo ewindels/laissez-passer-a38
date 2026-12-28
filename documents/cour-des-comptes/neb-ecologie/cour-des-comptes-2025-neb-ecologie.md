@@ -359,10 +359,8 @@ L’augmentation des CP est notable pour les programmes 345 (+ 3,7 Md€, soit +
 
 En 2025, la mission EDMD a fait l’objet de mesures de périmètre. Outre le transfert des crédits de MaPrimeRenov’, le programme 235 – Sûreté nucléaire et radioprotection a été créé en raison de la fusion de l’Autorité de sûreté nucléaire (ASN) et de l’Institut de radioprotection et de sûreté nucléaire (IRSN) pour former l’Autorité de sûreté nucléaire et de radioprotection (ASNR). Ce nouveau programme est constitué de transferts de trois programmes, dont le programme 181 – Prévention des risques qui fait partie de la mission EDMD. Au total, les crédits transférés de programmes hors de la mission EDMD s’élèvent à 191,1 M€ en AE et CP. Une partie du programme 345 – Service public de l’énergie a été débudgétisée à partir d’octobre 2025 : depuis cette date, les charges de service public de l’énergie pour les zones non interconnectées1 hormis Saint-Martin et Saint-Barthélemy sont financées par une taxe additionnelle à l’accise sur les énergies.
 
-###### Tableau n° 1 : évolution des crédits initiaux à périmètre courant/constant entre 2024 et 2025 (en M€)
-
 <!-- tableau id=p018-t360 pages=18 -->
-Tableau n° 1 :  évolution des crédits initiaux à périmètre courant/constant entre 2024 et 2025 (en M€)
+- **Titre** : Tableau n° 1 :  évolution des crédits initiaux à périmètre courant/constant entre 2024 et 2025 (en M€)
 
 | (en M€) | Autorisations d’engagement › LFI 2024 | Autorisations d’engagement › LFI 2025 | Autorisations d’engagement › Évol. Périmètre courant | Autorisations d’engagement › Évol. Périmètre constant | Crédits de paiement › LFI 2024 | Crédits de paiement › LFI 2025 | Crédits de paiement › Évol. Périmètre courant | Crédits de paiement › Évol. Périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -385,9 +383,9 @@ Tableau n° 1 :  évolution des crédits initiaux à périmètre courant/constan
 | Total mission | 24 103,11 | 22 928,10 | -4,87 % | -13,11 % | 21 618,03 | 21 704,14 | 0,40 % | 18,81 % |
 | Dont HT2 | 21 214,98 | 19 788,80 | -6,72 % | -12,85 % | 18 729,89 | 18 564,84 | -0,88 % | 19,97 % |
 | Dont T2 | 2 888,14 | 3 139,29 | 8,70 % | 11,28 % | 2 888,14 | 3 139,29 | 8,70 % | 11,28 % |
-<!-- /tableau -->
 
-Source : LFI 2025
+- **Source** : LFI 2025
+<!-- /tableau -->
 
 [^1]: 1 Les zones non interconnectées sont constituées par la Corse, de certaines îles du Ponant, la Guyane, la Guadeloupe, la Martinique, Saint-Pierre et Miquelon, La Réunion, Mayotte et Wallis et Futuna. Saint-Barthélemy et de Saint-Martin détiennent la compétence énergie mais bénéficient de la péréquation tarifaire.
 
@@ -458,10 +456,8 @@ Aucune exonération de mise en réserve n’a été autorisée pour 2024 au titr
 
 Rapporté à l’ensemble des crédits ouverts en LFI 2025 et hors titre 2, le montant total des mises en réserve s’est élevé à 5,3 % en AE et en CP. Comme en 2023, ces taux de mise en réserve sont très supérieurs aux taux appliqués de 2018 à 2022.
 
-###### Tableau n° 2 : montant et taux de mise en réserve initiale par rapport aux crédits de LFI (2020-2025)
-
 <!-- tableau id=p021-t340 pages=21 -->
-Tableau n° 2 :  montant et taux de mise en réserve initiale par rapport aux crédits de LFI (2020-2025)
+- **Titre** : Tableau n° 2 :  montant et taux de mise en réserve initiale par rapport aux crédits de LFI (2020-2025)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -472,9 +468,9 @@ Tableau n° 2 :  montant et taux de mise en réserve initiale par rapport aux cr
 | 2022 en % | 2,4 % | 2,3 % | 0,5 % |
 | 2021 en % | 3,3 % | 2,2 % | 0,5 % |
 | 2020 en % | 2,8 % | 4,0 % | 0,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Au cours de l’exercice 2025, la constitution de la mise en réserve s’est effectuée en plusieurs temps :
 
@@ -531,10 +527,8 @@ La mission EDMD a fait l’objet d’annulations de crédits par le décret du 2
 
 Les autres annulations de crédits s’expliquent par différents ajustements6, liés à des crédits devenus sans objet (programmes 113), à des annulations de réserves de précaution (programmes 181, 174 et 217 hors titre 2), à des reports de certaines opérations (programmes 174, 203), à des sous-exécution ou à des évolutions de financement d’opération (programmes 217 hors titre 2, 235 et 203).
 
-###### Tableau n° 3 : annulations et ouvertures par programme en loi de finances de fin de gestion pour 2025 (LFG)
-
 <!-- tableau id=p023-t458 pages=23 -->
-Tableau n° 3 :  annulations et ouvertures par programme en loi de finances de fin de gestion pour 2025 (LFG)
+- **Titre** : Tableau n° 3 :  annulations et ouvertures par programme en loi de finances de fin de gestion pour 2025 (LFG)
 
 | En M€ et en % | Annulation ou ouverture LFFG votée (en M€) › AE | Annulation ou ouverture LFFG votée (en M€) › CP | Taux d'annulation ou d'ouverture/LFI (en %) › AE | Taux d'annulation ou d'ouverture/LFI (en %) › CP |
 | --- | --- | --- | --- | --- |
@@ -549,9 +543,9 @@ Tableau n° 3 :  annulations et ouvertures par programme en loi de finances de f
 | P345 | 1 125,09 | 1 144,00 | 12,62% | 13,35% |
 | P380 | 0 | 0 | 0% | 0% |
 | Total | 991,4 | 1 078,9 | 4,66% | 5,31% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^5]: 5 Cette disposition a été introduite par amendement. 6 Projet de loi de finances de fin de gestion pour 2025, p. 73 et s.
 
@@ -773,18 +767,16 @@ Le titre 2 représente 11,8 % des CP consommés de la mission et augmente de 7,3
 
 EDMD. Rapportée au périmètre 2024, l’augmentation d’exécution du titre 2 est de 2,3 %. La consommation des crédits de titre 2 a atteint 3 086,3 M€, soit un taux de consommation de 98,3 % (99,3 % en2024). Les analyses détaillées concernant la masse salariale et les crédits de titre 2 seront présentées dans les parties consacrées aux programmes 217 et 235 (cf. infra).
 
-###### Tableau n° 4 : évolution 2022-2025 des crédits de personnel et des emplois de la mission
-
 <!-- tableau id=p030-t206 pages=30 -->
-Tableau n° 4 :  évolution 2022-2025 des crédits de personnel et des emplois de la mission
+- **Titre** : Tableau n° 4 :  évolution 2022-2025 des crédits de personnel et des emplois de la mission
 
 |  | Exéc. 2022 | Exéc. 2023 | Exéc. 2024 | LFI – LFG | Exéc. 2025 | % évol. | % réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 en M€ | 2 802,52 | 2 802,01 | 2 876,78 | 3 139,34 | 3 086,30 | 7,28 % | 98,31 % |
 | Emplois (en ETPT) | 35 332 | 35 162 | 35 092 | 36 529 | 36 027 | 2,66 % | 98,62 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données ministère. Le montant de T2 tient compte des mouvements de fongibilité asymétrique en 2022. Note : Les emplois indiqués en LFI-LFG comprennent les transferts.
+- **Source** : Cour des comptes d’après Chorus et données ministère. Le montant de T2 tient compte des mouvements de fongibilité asymétrique en 2022. Note : Les emplois indiqués en LFI-LFG comprennent les transferts.
+<!-- /tableau -->
 
 Le plafond d’emplois de la mission s’établit à 36 584 ETPT, décomposé en 34 559 pour le programme 217 et 2 025 pour le programme 235 auxquels sont retranchés des transferts en gestion à hauteur de 55 (P217) ETPT, soit un plafond en gestion de 36 529 ETPT. Il a été exécuté à hauteur de 34 018 ETPT pour le programme 217, soit 98,6 %, niveau un peu plus faible qu’en 2024 (99,1 %).
 
@@ -840,10 +832,8 @@ Le plafond d’emploi en LFI 2025 est en baisse de 431 ETPT (-1,23 %) par rappor
 
 - de mesures de transferts sortants, soit – 201,3 ETPT, principalement au profit du ministère chargé des finances au titre du déploiement des centres de gestion financière (103,4 ETPT) et au profit du ministère de l’intérieur pour la finalisation du transfert de la liquidation des taxes d’urbanisme à la DGFIP (77,9 ETPT). Ce dernier point correspond à l’aboutissement de transferts débutés en 2022 pour un total de 376 ETPT.
 
-###### Tableau n° 5 : évolution du plafond d’emplois entre 2019 et 2025
-
 <!-- tableau id=p031-t398 pages=31 -->
-Tableau n° 5 :  évolution du plafond d’emplois entre 2019 et 2025
+- **Titre** : Tableau n° 5 :  évolution du plafond d’emplois entre 2019 et 2025
 
 | en ETPT | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2024/2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -851,9 +841,9 @@ Tableau n° 5 :  évolution du plafond d’emplois entre 2019 et 2025
 | Transferts prévus en gestion | 30 | 1 146 | 235 | 32 | -21 | -59 | -55 | \+4 |
 | Exécution du plafond d'emplois | 38 865 | 38 350 | 36 289 | 35 332 | 35 162 | 35 092 | 36 529 | \+1 128 |
 | Écart entre plafond et exécution | -538 | -151 | -149 | -349 | -216 | -309 | -502 | -194 |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 En ce qui concerne le programme 235, le plafond d’emploi est fixé en LFI à 2 025 ETPT, dont 479 pour le périmètre des agents de droit public et 1 546 pour le périmètre des agents de droit privé. L’exécution du plafond d’emploi se porte quant à elle à 2 008,6 ETPT à fin 2025.
 
@@ -864,10 +854,8 @@ L’écart entre le plafond d’emplois et son exécution est de – 486 ETPT po
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 6 : évolution du schéma d’emploi entre 2019 et 2025
-
 <!-- tableau id=p032-t136 pages=32 -->
-Tableau n° 6 :  évolution du schéma d’emploi entre 2019 et 2025
+- **Titre** : Tableau n° 6 :  évolution du schéma d’emploi entre 2019 et 2025
 
 | Schéma d'emploi en ETP | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 | Exécution 2023 | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -875,9 +863,9 @@ Tableau n° 6 :  évolution du schéma d’emploi entre 2019 et 2025
 | dont sorties pour retraite | 1 417 | 1 328 | 1387 | 1 284 | 1 242 | 1 048 | 1 026 | 978 |
 | Entrées | 2 377 | 2 339 | 2740 | 3 208 | 3 546 | 3 578 | 3 043 | 2 808 |
 | Variation des ETP (entrées moins sorties totales) | -811 | -775 | -744 | -307 | 65 | 122 | -319 | -316 |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 Le schéma d’emploi pour le programme 217 était nul au PLF 2025 et a été abaissé à -322 ETP en LFI 2025 par amendement du gouvernement. Le schéma d’emploi du programme 235 est de +3 ETP12. Au total, le schéma d’emploi en LFI 2025 s’établit à -319 ETP. Ce schéma d’emploi négatif est un changement de tendance par rapport aux années 2023 et 2024 au sein du pôle ministériel. En exécution, le schéma d’emploi est presque respecté pour le programme 217, à -319, soit une sous-exécution de 3 ETP, bien plus faible que la sous-exécution enregistrée en 2024 (197 ETP), se rapprochant de la sous-exécution en 2023 de 5 ETP. Les flux entrants et sortants sont inférieurs aux niveaux anticipés. Le schéma d’emploi du programme 235 est respecté. Il est exécuté à hauteur de + 4 ETP, passant de 2 006,6 ETP fin 2024 à 2 010,6 ETP fin 2025. L’ASNR a sollicité auprès de la direction du budget un repyramidage des effectifs, avec une augmentation de 13,2 ETP en catégorie A, en contrepartie d’une baisse nette de 3,8 ETP en catégorie B et 9,4 en catégorie C. Cette demande a fait l’objet d’un avis favorable de la direction du budget le 4 décembre 2025.
 
@@ -905,10 +893,8 @@ L’année 2024 avait connu en démarrage très dynamique de l’exécution dans
 
 Le schéma d'emploi a quasiment été réalisé (-319 ETP) et la masse salariale contrôlée mais cela n’a pas été le cas pour le plafond qui a été sous-consommé à hauteur de 1,4 %, ce qui est supérieur à la vacance sous plafond d’emploi autorisée (1 %). D’après le ministère, ce résultat est l'effet mécanique de la restriction des recrutements en A et B durant toute l'année 2025 conjugué à un schéma d’emploi négatif obligeant à avoir des sorties plus importantes. Dans ce contexte, la conciliation de ces trois règles budgétaires, schéma d’emploi, plafond d’emploi et masse salariale semblait difficilement atteignable.
 
-###### Tableau n° 7 : réalisation du schéma d’emploi par catégorie d’emplois en 2025 pour le programme 217 (en ETP)
-
 <!-- tableau id=p033-t499 pages=33 -->
-Tableau n° 7 :   réalisation du schéma d’emploi par catégorie d’emplois en 2025 pour le programme 217 (en ETP)
+- **Titre** : Tableau n° 7 :   réalisation du schéma d’emploi par catégorie d’emplois en 2025 pour le programme 217 (en ETP)
 
 | Catégories | Schéma d’emploi initial | Schéma d’emploi début gestion | Schéma d’emploi ajusté en gestion | Exécution du schéma | Différence schéma exécuté/ schéma amendé |
 | --- | --- | --- | --- | --- | --- |
@@ -916,28 +902,26 @@ Tableau n° 7 :   réalisation du schéma d’emploi par catégorie d’emplois 
 | B | -120 | -120 | -170 | -167 | -47 |
 | C | -77 | -77 | -136 | -86 | -9 |
 | Total | -322 | -322 | -322 | -319 | \+ 3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère
+- **Source** : Cour des comptes, d’après ministère
+<!-- /tableau -->
 
 Le repyramidage en catégorie A initié en 2022 se poursuit en 2025. La sous-exécution de 3 ETP se décompose comme suit : écart de -238 ETP au niveau des flux sortants (départs en retraite et autres sorties) et écart de - 235 ETP au niveau des flux entrants (concours, mobilités interministérielles, recrutements externes et autres entrées).
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 8 : écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP pour le programme 217 (2018-2025)
-
 <!-- tableau id=p034-t149 pages=34 -->
-Tableau n° 8 :  écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP pour le programme 217 (2018-2025)
+- **Titre** : Tableau n° 8 :  écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP pour le programme 217 (2018-2025)
 
 | Catégories | 2022 | 2023 | 2024 | 2025 | Total 2022-2025 |
 | --- | --- | --- | --- | --- | --- |
 | A | 16 | 190 | 124 | 59 | 389 |
 | B | - 53 | 18 | -163 | -47 | -245 |
 | C | - 53 | - 207 | -174 | -9 | -443 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère
+- **Source** : Cour des comptes, d’après ministère
+<!-- /tableau -->
 
 Le transfert de la liquidation de la taxe d’aménagement aux services de la direction générale des finances publiques (DGFIP) s’est achevé en 2025. Sur les 376 ETPT à transférer, 290 devaient l’être après une période de mise à disposition13. En 2025, 77,9 ETPT ont été effectivement transférés, dont de nombreux supports vacants, la plupart des agents concernés souhaitant rester au ministère.
 
@@ -963,10 +947,8 @@ Pour 2025, le total des charges à payer est estimé à 95,0 M€, en baisse de 
 
 Comme les années précédentes, le programme 203 – Infrastructures et services de transports concentre la majorité des charges à payer de la mission, en forte diminution par rapport à 2024. La DGITM justifie cette évolution par un retard dans les appels de fonds.
 
-###### Tableau n° 9 : montant total des charges à payer (CAP) 2022-2025 (en M€)
-
 <!-- tableau id=p035-t337 pages=35 -->
-Tableau n° 9 :  montant total des charges à payer (CAP) 2022-2025 (en M€)
+- **Titre** : Tableau n° 9 :  montant total des charges à payer (CAP) 2022-2025 (en M€)
 
 | En M€ | 2022 | 2023 | 2024 | 2025 | Évolution 2024/2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -980,18 +962,16 @@ Tableau n° 9 :  montant total des charges à payer (CAP) 2022-2025 (en M€)
 | P 345 | 0,0 | 0,0 | 0,0 | 0 | - |
 | P 380 |  | 10,1 | 11,0 | 19,4 | 76 % |
 | Total | 127,8 | 108,1 | 136,4 | 95,0 | -30 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère. Notes : les montants sont provisoires. Les montants définitifs n’ont pas été communiqués, de même que les montants du programme 181. Sur le programme 174, les charges à payer ont quasiment doublé, en raison du pic de fin de gestion sur les saisies de service fait relatifs aux études EnR par rapport aux années antérieures.
+- **Source** : Cour des comptes, d’après ministère. Notes : les montants sont provisoires. Les montants définitifs n’ont pas été communiqués, de même que les montants du programme 181. Sur le programme 174, les charges à payer ont quasiment doublé, en raison du pic de fin de gestion sur les saisies de service fait relatifs aux études EnR par rapport aux années antérieures.
+<!-- /tableau -->
 
 ###### 2 - Des restes à payer toujours élevés mais en baisse
 
 Fin 2025, les restes à payer (RAP) sont de 12,22 Md€. Les restes à payer de la mission sont baisse de 1,7 Md€, mais demeurent élevés, et supérieurs à leur niveau de 2021 (7,12 Md€).
 
-###### Tableau n° 10 : évolution du montant des restes à payer (en M€)
-
 <!-- tableau id=p035-t679 pages=35-36 -->
-Tableau n° 10 :  évolution du montant des restes à payer (en M€)
+- **Titre** : Tableau n° 10 :  évolution du montant des restes à payer (en M€)
 
 | En M€ | 2024 | 2025 | Evol. 2024-2025 en % | % de la mission | % de la LFI HT2 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1086,10 +1066,8 @@ Ces chiffres, publiés sur la plateforme des finances publiques de l’État24 d
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 11 : impact environnemental des dépenses, y compris fiscales, de la mission EDMD (en Md€)
-
 <!-- tableau id=p040-t149 pages=40 -->
-Tableau n° 11 : impact environnemental des dépenses, y compris fiscales, de la mission EDMD (en Md€)
+- **Titre** : Tableau n° 11 : impact environnemental des dépenses, y compris fiscales, de la mission EDMD (en Md€)
 
 |  | LFI 2024 | Exec. 2024 | PLF 2025 | LFI 2025 | LFI 2025 – ensemble du budget de l’État | Part de la mission dans l’ensemble du budget vert État – LFI 2025 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1099,9 +1077,9 @@ Tableau n° 11 : impact environnemental des dépenses, y compris fiscales, de la
 | Neutre | 3,79 | 2,21 | 4,75 | 4,29 | 434,45 | 1,0 % |
 | Non coté | 0,16 | 0,17 | 0,09 | 0,09 | 94,68 | 0,1 % |
 | Total | 31,16 | 28,54 | 34,53 | 32,78 | 582,25 | 5,6 % |
-<!-- /tableau -->
 
-Source : rapport sur l’impact environnemental du budget de l’État, #PLF 2025 pour les colonnes LFI 2024 et PLF 2025 ; tableur annexé au rapport sur l’impact environnemental du budget de l’État, #PLF 2026, mis en ligne sur le site data.gouv.fr pour les colonnes Exécution 2024 et LFI 2025 ; Retraitement Cour des comptes. Lecture de la dernière colonne : la mission EDMD porte 40,7 % des dépenses jugées défavorables à l’environnement au sein du budget de l’État. Périmètre : agrégation des crédits de paiement et du coût des dépenses fiscales, prévisionnel le cas échéant (PLF 2025 et LFI 2025).
+- **Source** : rapport sur l’impact environnemental du budget de l’État, #PLF 2025 pour les colonnes LFI 2024 et PLF 2025 ; tableur annexé au rapport sur l’impact environnemental du budget de l’État, #PLF 2026, mis en ligne sur le site data.gouv.fr pour les colonnes Exécution 2024 et LFI 2025 ; Retraitement Cour des comptes. Lecture de la dernière colonne : la mission EDMD porte 40,7 % des dépenses jugées défavorables à l’environnement au sein du budget de l’État. Périmètre : agrégation des crédits de paiement et du coût des dépenses fiscales, prévisionnel le cas échéant (PLF 2025 et LFI 2025).
+<!-- /tableau -->
 
 Des évolutions positives sont observées entre la LFI 2024 et la LFI 2025, en cohérence avec les objectifs stratégiques de la mission EDMD tels que définis dans le PAP :
 
@@ -1224,10 +1202,8 @@ La Cour formule la recommandation suivante :
 
 La LFI 2025 prévoit un budget de 1,92 Md€ en AE et 1,48 Md€ en CP. Par rapport à 2024, la budgétisation baisse drastiquement : - 3,90 Md€ en AE (-67 %) et – 3,96 Md€ en CP (– 73 %). À ces ouvertures de nouveaux crédits s’ajoutent les reports de crédits de 2024 (400 M€ en AE, 162 M€ en CP) auxquels sont soustraits les crédits mis en réserve ainsi que le solde des divers mouvements réglementaires et des fonds de concours. En conséquence, les crédits disponibles au sein du P174 s’établissent, au stade du document de programmation unique (DPU)32, à 2,20 Md€ en AE et 1,55 Md€ en CP.
 
-###### Tableau n° 13 : loi de finances et crédits disponibles au stade du DPU 2025 (en M€)
-
 <!-- tableau id=p044-t542 pages=44 -->
-Tableau n° 13 :  loi de finances et crédits disponibles au stade du DPU 2025 (en M€)
+- **Titre** : Tableau n° 13 :  loi de finances et crédits disponibles au stade du DPU 2025 (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1236,9 +1212,9 @@ Tableau n° 13 :  loi de finances et crédits disponibles au stade du DPU 2025 (
 | Transfert | -14,6 | -14,6 |
 | Fonds de concours | \+0,3 | \+0,3 |
 | Crédits disponibles | 2 199,8 | 1 549,9 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 [^32]: 32 Le document de programmation unique (DPU) présente, pour chacun de ses programmes, le montant prévisionnel des crédits hors dépenses de personnel sur deux ans, la répartition de ces crédits entre les budgets opérationnels de programmes (BOP) et une programmation mettant en adéquation l'activité prévisionnelle des services avec les crédits notifiés et attendus. En cas d’avis favorable sur le DPU, le service de contrôle budgétaire et comptable ministériel (CBCM) peut suspendre le contrôle budgétaire a priori sur tout ou partie des actes dont la liste est établie et annexée aux documents de programmation.
 
@@ -1268,10 +1244,8 @@ Le tableau ci-dessous présente les crédits votés et exécutés pour les anné
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 14 : programmation des crédits disponibles en 2025 pour les principaux dispositifs en comparaison de la budgétisation et de l’exécution 2024 (en M€)
-
 <!-- tableau id=p046-t149 pages=46 -->
-Tableau n° 14 :  programmation des crédits disponibles en 2025 pour les principaux dispositifs en comparaison de la budgétisation et de l’exécution 2024 (en M€)
+- **Titre** : Tableau n° 14 :  programmation des crédits disponibles en 2025 pour les principaux dispositifs en comparaison de la budgétisation et de l’exécution 2024 (en M€)
 
 |  | AE › DPU 2024 | AE › Exéc. 2024 | AE › DPU 2025 | AE › Exéc. 2025 | CP › DPU 2024 | CP › Exéc. 2024 | CP › DPU 2025 | CP › Exéc. 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1291,9 +1265,9 @@ Tableau n° 14 :  programmation des crédits disponibles en 2025 pour les princi
 | Climat-Air | 62 | 53 | 77 | 57 | 60 | 50 | 75 | 53 |
 | Soutien | 1 | 22 | 6 | 12 | 1 | 22 | 6 | 14 |
 | Total programme | 5 499 | 4 353 | 2 200 | 1 563 | 5 186 | 3 797 | 1 550 | 1 423 |
-<!-- /tableau -->
 
-Note : les crédits disponibles correspondent aux crédits ouverts après mises en réserve en DPU. Source : DGEC et Cour des comptes d’après des données Chorus
+- **Note** : les crédits disponibles correspondent aux crédits ouverts après mises en réserve en DPU. Source : DGEC et Cour des comptes d’après des données Chorus
+<!-- /tableau -->
 
 Le regroupement des crédits MaPrimeRenov’ au sein du programme 135 a amélioré la lisibilité du programme de façon significative. Pour autant, la diversité des dispositifs financés au sein des actions et des sous actions ne permet toujours pas d’assurer une programmation transparente. A titre d’exemple la sous action 3 de l’action 1 Énergie hors ADEME&ANDRA regroupe les dépenses d’études pour le développement d’énergies renouvelables aussi bien que les dépenses du médiateur de l’énergie, de la coopération internationale ou les soutiens au développement des interconnexions.
 
@@ -1412,10 +1386,8 @@ S1 S2
 
 Note : les dépenses reportées correspondent aux paiements assurés par l’ASP et ne recouvrent pas totalement la dépense budgétaire annuelle qui correspond aux appels de fonds de l’ASP auprès du P174 Source : Cour des comptes d’après des données ASP
 
-###### Tableau n° 15 : programmation et exécution des aides au verdissement du parc routier en 2025 (en M€)
-
 <!-- tableau id=p049-t386 pages=49 -->
-Tableau n° 15 :  programmation et exécution des aides au verdissement du parc routier en 2025 (en M€)
+- **Titre** : Tableau n° 15 :  programmation et exécution des aides au verdissement du parc routier en 2025 (en M€)
 
 |  | Budgétisation DPU | Exécution 2025 |
 | --- | --- | --- |
@@ -1423,9 +1395,9 @@ Tableau n° 15 :  programmation et exécution des aides au verdissement du parc 
 | Prime à la conversion | 0 | 35,8 |
 | Frais de gestion | 9,5 | 8,9 |
 | Total soutien aux véhicules propres | 468,8 | 431,6 |
-<!-- /tableau -->
 
-Note : tableau en AE=CP sauf pour la ligne « frais de gestion ADEME », en CP (10,1 M€ d’AE). Source : DGEC
+- **Note** : tableau en AE=CP sauf pour la ligne « frais de gestion ADEME », en CP (10,1 M€ d’AE). Source : DGEC
+<!-- /tableau -->
 
 Si la décision de basculer le financement du bonus vers les CEE a été prise en 2025, elle avait été anticipée en 2024 avec la refonte de la fiche standardisée publiée par l’arrêté du 30 décembre 2024. Cette perspective était d’ailleurs évoquée dès octobre 2024 par la DGEC qui voyait dans ce mécanisme un moyen de desserrer la contrainte budgétaire tout en maintenant un soutien financier. C’est finalement l’option qui a été retenue par la bonification de la fiche standardisée opérée par l’arrêté du 27 juin 2025. Telle que mise en œuvre en juillet 2025, la bonification induit un niveau de prime similaire à celui du bonus dont elle reprend l’épure (cf. Annexe n° 4 :).
 
@@ -1496,10 +1468,8 @@ Les modalités de distribution du chèque se sont complexifiées avec la suppres
 
 La loi de finances pour 2025 prévoit 900 M€ d’AE et 465 M€ de CP. Les reports de l’année 2024 pour le chèque énergie s’établissent à 36,6 M€ de sorte que les CP s’élèvent à 501,6 M€, dont 62,2 M€ gelés au sein de la réserve de précaution50 ; sur cette réserve de précaution, 12,8 M€ de CP ont été annulés fin avril. À l’issue de ces mouvements infra-annuels (reports, gels, surgels, annulation), les CP disponibles pour le chèque énergie étaient de 439,4 M€ de CP auxquels s’ajoutaient 49,4 M€ de CP gelés.
 
-###### Tableau n° 16 : crédits disponibles pour le chèque énergie, après les mouvements réglementaires de février à avril (en M€)
-
 <!-- tableau id=p052-t413 pages=52 -->
-Tableau n° 16 :  crédits disponibles pour le chèque énergie, après les mouvements réglementaires de février à avril (en M€)
+- **Titre** : Tableau n° 16 :  crédits disponibles pour le chèque énergie, après les mouvements réglementaires de février à avril (en M€)
 
 |  | Crédits disponibles › AE | Crédits disponibles › CP | Réserve de précaution › AE | Réserve de précaution › CP | Total des crédits › AE | Total des crédits › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1509,9 +1479,9 @@ Tableau n° 16 :  crédits disponibles pour le chèque énergie, après les mouv
 | Surgel (31/03/25) | \+0 | -36,6 | \+0 | \+36,6 | \+0 | \+0 |
 | Annulation (25/04/25) | \+0 | \+0 | \+0 | -12,8 | \+0 | -12,8 |
 | Total | 850,5 | 439,4 | 49,5 | 49,4 | 900 | 488,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DGEC
+- **Source** : Cour des comptes d’après la DGEC
+<!-- /tableau -->
 
 A l’été 2024, les demandes de crédits inscrits au PLF témoignent d’une surbudgétisation initiale. De fait, le ministère chargé de l’énergie prévoyait 900 M€ d’AE et 615 M€ de CP au stade du projet de loi de finances (PLF). Or, ces demandes excédaient les besoins du chèque énergie tels qu’estimés par les services du ministère. Sur la base de 3,8 M de chèques énergie et de 102,5 M€ de restes à payer, les coûts de ce dispositif étaient estimés à 618 M€ d’AE et 550 M€ de CP, soit un excédent de 285 M€ d’AE et de 65 M€ de CP par rapport au PLF.
 
@@ -1526,10 +1496,8 @@ Compte tenu de la baisse des crédits issue de la discussion parlementaire et de
 
 En conséquence, la Cour estime nécessaire de renforcer
 
-###### Tableau n° 17 : budgétisation en fonction du nombre de chèque sous-jacent
-
 <!-- tableau id=p053-t322 pages=53 -->
-Tableau n° 17 : budgétisation en fonction du nombre de chèque sous-jacent
+- **Titre** : Tableau n° 17 : budgétisation en fonction du nombre de chèque sous-jacent
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1540,9 +1508,9 @@ Tableau n° 17 : budgétisation en fonction du nombre de chèque sous-jacent
 | ››› Dont résidences sociales | 13,0 M€ | 13,0 M€ |
 | ››› Montants inscrits au PLF 2025 | 900 M€ | 615 M€ |
 | ›› Montants adoptés par la LFI 2025 | 900 M€ | 465 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DGEC
+- **Source** : Cour des comptes d’après la DGEC
+<!-- /tableau -->
 
 Finalement, l’exécution des chèques énergie se solde par la consommation de 677,2 M€ d’AE et 542,4 M€ de CP dont :
 
@@ -1565,10 +1533,8 @@ Ce niveau d’exécution en CP excède de 103 M€ les crédits disponibles (439
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-###### Tableau n° 18 : programmation et prévision d’exécution du chèque énergie en 2025
-
 <!-- tableau id=p054-t189 pages=54 -->
-Tableau n° 18 :  programmation et prévision d’exécution du chèque énergie en 2025
+- **Titre** : Tableau n° 18 :  programmation et prévision d’exécution du chèque énergie en 2025
 
 |  | Budget (réserve de précaution incluse) › PLF | Budget (réserve de précaution incluse) › LFI | Prévision d’exécution DPU | Exécution 2025 |
 | --- | --- | --- | --- | --- |
@@ -1585,9 +1551,9 @@ Tableau n° 18 :  programmation et prévision d’exécution du chèque énergie
 | Frais de gestion ASP 2025 | 35,0 | 35,0 | 35 | 18,4 |
 | Frais de gestion ASP 2023- 2024 (RàP) | 0,0 | 0,0 | 26,1 | 21,3 |
 | Total chèque énergie | 615,0 | 465,0 | 579,3 | 542,4 |
-<!-- /tableau -->
 
-Note : le budget est inscrit avant mise en réserve des crédits. Source : DGEC
+- **Note** : le budget est inscrit avant mise en réserve des crédits. Source : DGEC
+<!-- /tableau -->
 
 Afin d’éviter cette situation de sur-exécution, la programmation du chèque énergie doit être fondée sur des hypothèses tangibles pour la campagne de l’année en question et intégrer les éventuels restes à payer des années précédentes. L’adoption d’une enveloppe plus faible que celle demandée en PLF doit se traduire par l’adaptation du dispositif à cette enveloppe (baisse du montant du chèque, réduction de son périmètre etc.).
 
@@ -1629,19 +1595,17 @@ En tout état de cause, dans la mesure où le financement s’organise hors du b
 
 En 2025 les dépenses liées aux contentieux « charbonnage de France » et celles liées aux contentieux relatifs au non renouvellement des concessions hydroélectriques dans la vallée d’Ossau dépassent très significativement le budget alloué en DPU. A l’inverse, les études préalables au développement de sources d’énergie renouvelable ont été marquées par une nette sous exécution en 2025.
 
-###### Tableau n° 19 : comparaison de la programmation et de l’exécution des contentieux portés par le P 174 et des études préalables pour le déploiement de sources d’énergie renouvelables
-
 <!-- tableau id=p056-t439 pages=56 -->
-Tableau n° 19 :  comparaison de la programmation et de l’exécution des contentieux portés par le P 174 et des études préalables pour le déploiement de sources d’énergie renouvelables
+- **Titre** : Tableau n° 19 :  comparaison de la programmation et de l’exécution des contentieux portés par le P 174 et des études préalables pour le déploiement de sources d’énergie renouvelables
 
 |  | AE › DPU | AE › Exécution | CP › DPU | CP › Exécution |
 | --- | --- | --- | --- | --- |
 | Contentieux « charbonnage de France » | 2,8 | 38,3 | 2,8 | 38,3 |
 | Contentieux Vallée d’Ossau | 0,3 | 9,5 | 0,3 | 9,6 |
 | Etudes énergies renouvelables | 120,4 | 53,1 | 150,4 | 70,2 |
-<!-- /tableau -->
 
-Note : le budget est inscrit avant mise en réserve des crédits. Source : DGEC
+- **Note** : le budget est inscrit avant mise en réserve des crédits. Source : DGEC
+<!-- /tableau -->
 
 La surconsommation de crédits au titre des contentieux « charbonnage de France » témoigne d’une sous-budgétisation initiale. L’Etat, à qui les obligations de l’ancien établissement public ont été transférés en 2007, était confronté à un stock de dossiers très élevé, environ 900, fin 2024. Les délais constatés entre les décisions de justice et la transmission des créances exposait l’Etat à un risque d’exécution forcée et l’ordonnateur à un risque de mise en en cause de sa responsabilité. L’apurement d’une partie de ce stock a provoqué un pic de consommation de crédits. La budgétisation a été réalisée sans prise en compte de ce pic pourtant prévisible puisque les décisions de justice étaient déjà rendues et seuls 2,8 M€ de crédits (AE=CP) avait été inscrits affaiblissant par construction la sincérité de la programmation.
 
@@ -2075,17 +2039,15 @@ Les fonds de concours sont en effet à l’origine de la quasi-totalité des AE 
 
 Les montants bruts de report de fonds de concours sont en diminution en 2025 par rapport à 2024 de 18 % pour les AE et de 23 % pour les CP :
 
-###### Tableau n° 20 : évolution des montants de reports de FDC entre 2025 et 2024 (en M€)
-
 <!-- tableau id=p074-t223 pages=74 -->
-Tableau n° 20 :  évolution des montants de reports de FDC entre 2025 et 2024  (en M€)
+- **Titre** : Tableau n° 20 :  évolution des montants de reports de FDC entre 2025 et 2024  (en M€)
 
 | Reports AE fin 2024 | Reports CP fin 2024 | Demande reports AE fin 2025 | Demande reports CP fin 2025 | Diminution reports AE | Diminution reports CP | Diminution reports AE % | Diminution reports CP % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 683,9 | 583,1 | 558,9 | 448,8 | -125,0 | -134,3 | -18 % | -23 % |
-<!-- /tableau -->
 
-Source : DGITM
+- **Source** : DGITM
+<!-- /tableau -->
 
 Ces reports 2025, en diminution par rapport à ceux de 2024, sont liés aux difficultés financières des collectivités, retards dans les procédures administratives de projets devenues plus complexes, etc. Cette situation entraîne, selon le responsable du programme, des retards de signature des CPER associées à des difficultés de contractualisation avec certaines collectivités territoriales. Le ministère indique s’attacher à réduire fortement ce chiffre en 2026. Le budget AFITF 2026 des fonds de concours a par ailleurs été réduit par rapport à 2025.
 
@@ -2094,10 +2056,8 @@ Ces reports 2025, en diminution par rapport à ceux de 2024, sont liés aux diff
 
 ###### Tableau n° 21 : bilan d’exécution 2025 des sous-actions « fonds de concours »
 
-###### CP, en M€)
-
 <!-- tableau id=p075-t150 pages=75 -->
-CP, en M€)
+- **Titre** : CP, en M€)
 
 | Sous-action | Libellé | FDC | Ressources | Ressources › Autres | Ressources › Total | Exec | Résultat | Résultat › Dispo | Résultat › % exec | Principaux contributeurs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2115,9 +2075,9 @@ CP, en M€)
 | 51-01 | Infrastructures sécurité ferroviaire |  | 0 | 19 | 19 |  | 11 | 8 | 57 % | AFITF |
 | 52-01f | Infrastructures aéroportuaires fdc |  | 0 | 4 | 4 |  | 0 | 4 | 0 % | Aéroport |
 | Total |  |  | 3 698 | 545 | 4 243 |  | 3 794 | 449 | 89 % |  |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 ###### Graphique n° 17 : évolution des reports de crédits depuis 2019 sur le P203
 
@@ -2181,10 +2141,8 @@ Le montant total des dépenses de personnel hors CAS Pensions 2025 augmente de 2
 
 La programmation du CAS Pensions a été basée sur des estimations prudentes, afin d’éviter un risque de sous-budgétisation en cas de recrutement de titulaires supérieur aux prévisions. Le montant total des dépenses liées au CAS augmente de 31,7 M€ par rapport à 2024, principalement en raison de l’augmentation de 4 points du CAS civil.
 
-###### Tableau n° 22 : facteurs d'évolution de la masse salariale hors CAS Pensions en 2024 et 2025
-
 <!-- tableau id=p077-t258 pages=77 -->
-Tableau n° 22 :  facteurs d'évolution de la masse salariale hors CAS Pensions en 2024 et 2025
+- **Titre** : Tableau n° 22 :  facteurs d'évolution de la masse salariale hors CAS Pensions en 2024 et 2025
 
 | En M€ | 2025 | 2024 |
 | --- | --- | --- |
@@ -2205,9 +2163,9 @@ Tableau n° 22 :  facteurs d'évolution de la masse salariale hors CAS Pensions 
 | Autres variations de dépenses | 30,52 | 19,75 |
 | Dépenses de personnel N | 1 968,21 | 1 957,00 |
 | Dépenses de personnel N hors dépenses au profil atypique | 1 968,21 | 1 939,68 |
-<!-- /tableau -->
 
-Source : données ministères
+- **Source** : données ministères
+<!-- /tableau -->
 
 La catégorie « autres variations de dépense » constitue le premier facteur d’évolution de la masse salariale hors CAS Pensions. Elle comprend, entre autres, la mise en place de la nouvelle protection sociale santé complémentaire (+9,14 M€), l’impasse budgétaire liée  au transfert d’agents dans le cadre du processus de décentralisation de la loi 3DS (+8,47 M€), les moindres rétablissements de crédits hors indus perçus en 2025 (+7,92 M€), l’augmentation du recours aux contractuels et des personnels détachés des autres fonctions publiques et ses impacts sur les cotisations (+2,3 M€), le débasage et le rebasage des indus de rémunération (+1,85 M€) , l’augmentation du coût moyen horaire des heures supplémentaires et des astreintes effectuées par les personnels des routes (+0,98 M€).  Le second poste regroupe le glissement vieillesse-technicité (+5,62 M€), stable par rapport à 2024.
 
@@ -2337,10 +2295,8 @@ Comme le montre le tableau ci-dessous, trois dispositifs concentrent près de 60
 
 ###### Tableau n° 23 : répartition des dossiers déposés et des subventions attribuées (en M€)
 
-###### en 2025
-
 <!-- tableau id=p085-t389 pages=85 -->
-en 2025
+- **Titre** : en 2025
 
 | Dispositif | Dossiers déposés en 2025 | Part des dossiers déposés en 2025 | Montants de subvention attribués en 2025 | Part des subventions attribuées |
 | --- | --- | --- | --- | --- |
@@ -2352,9 +2308,9 @@ en 2025
 | Ingénierie | 655 | 5 % | 11,8 | 1 % |
 | Autres dispositifs (13 dispositifs) | 3 126 | 25 % | 194,3 | 23 % |
 | Total | 12 749 | 100 % | 862,44 | 100 % |
-<!-- /tableau -->
 
-Source : Tableau de bord numérique de la DGALN _ données extraites le 3 février 2026 _ traitement Cour des comptes
+- **Source** : Tableau de bord numérique de la DGALN _ données extraites le 3 février 2026 _ traitement Cour des comptes
+<!-- /tableau -->
 
 [^122]: 122 Ce tableau de bord, accessible aux correspondants locaux et services instructeurs, est construit à partir de l’exploitation des données saisies par les porteurs de projets dans le formulaire « Démarches simplifiées » ; il s’agit donc de données déclaratives, auxquelles sont appliquées des mesures de fiabilisation mais qui doivent néanmoins être considérées avec prudence. 123 L’extraction a été établie à la date 3 février 2026, des variations ont pu être constatées depuis. L’ensemble des développements de cette sous-partie se fonde sur cette extraction. Le total des dossiers candidats se décompose en 7 983 dossiers nouveaux et 2 668 dossiers rebasculés en 2025 car n’ayant pu être instruits en 2024. 124 Y compris les dossiers de 2024 non-traités en 2024 et basculés en 2025.
 
@@ -2464,10 +2420,8 @@ Initialement doté en LFI 2025 de 518,9 M€ en AE = CP, le programme 159 a disp
 
 (CEREMA), à l’Institut national de l’information géographique et forestière (IGN) et à Météo-France. Le reste du programme est constitué par l’action 10, correspondant aux activités du Commissariat général au développement durable (CGDD). Deux amendements gouvernementaux ont réduit les dotations du programme et ont été répercutés sur les SCSP du CEREMA, de Météo France et de l’IGN à hauteur de respectivement 2, 2,2 et 1,1 M€ en AE = CP ; un amendement sénatorial a abondé la subvention de l’IGN de 5 M€ en AE = CP, ce qui induit une augmentation nette pour cette action du programme entre la LFI 24 et la LFI 25.
 
-###### Tableau n° 24 : évolution des montants de SCSP opérateurs du P. 159 en programmation et en exécution entre 2024 et 2025 (en M€)
-
 <!-- tableau id=p091-t240 pages=91 -->
-Tableau n° 24 :  évolution des montants de SCSP opérateurs du P. 159 en programmation et en exécution entre 2024 et 2025 (en M€)
+- **Titre** : Tableau n° 24 :  évolution des montants de SCSP opérateurs du P. 159 en programmation et en exécution entre 2024 et 2025 (en M€)
 
 |  | Programmation › AE = CP LFI 24 | Programmation › AE = CP LFI 25 | Programmation › Variation 24-25 | Exécution › AE = CP exé 24 | Exécution › AE = CP exé 25 | Exécution › Variation 24-25 | Exécution › Taux exé de la LFI 25 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2475,9 +2429,9 @@ Tableau n° 24 :  évolution des montants de SCSP opérateurs du P. 159 en progr
 | IGN | 92,3 | 100,7 | 9,1 % | 90,7 | 100,6 | 10,9 % | 99,9 % |
 | Météo France | 207,3 | 207,9 | 0,3 % | 202,7 | 200,4 | -1,1 % | 96,4 % |
 | TOTAL | 496,6 | 500,2 | 0,7 % | 486,6 | 493,4 | 1,4 % | 98,6 % |
-<!-- /tableau -->
 
-Source : données Chorus _ traitement Cour des comptes
+- **Source** : données Chorus _ traitement Cour des comptes
+<!-- /tableau -->
 
 Le programme a fait l’objet d’une annulation de la réserve de précaution de 9,6 M€ par décret du 25 avril 2025. Au stade de la loi de fin de gestion, il a vu ses crédits augmenter de 2,9 M€ en AE = CP. Il affiche un taux d’exécution de 100 %, à hauteur respectivement de 512,6 M€ en AE et 512,7 M€ en CP.
 
@@ -2629,7 +2583,7 @@ Les programmes 174, 203 et 205 portent 98,6 % des dépenses fiscales du programm
 0 1 000 2 000 3 000 4 000 5 000 6 000 7 000 8 000 9 000 10 000
 
 <!-- tableau id=p101-t443 pages=101 -->
-P. 113 P. 159 P. 174 P. 181 P. 203 P. 205 P. 217 P. 235 P. 345 P. 380
+- **Titre** : P. 113 P. 159 P. 174 P. 181 P. 203 P. 205 P. 217 P. 235 P. 345 P. 380
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2650,10 +2604,8 @@ Cinq dépenses fiscales concentrent 63 % du montant total des dépenses fiscales
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
 
-###### Tableau n° 25 : les 5 principales dépenses fiscales de la mission EDMD en 2025 (en M€)
-
 <!-- tableau id=p102-t136 pages=102 -->
-Tableau n° 25 :  les 5 principales dépenses fiscales de la mission EDMD en 2025 (en M€)
+- **Titre** : Tableau n° 25 :  les 5 principales dépenses fiscales de la mission EDMD en 2025 (en M€)
 
 | Dépense fiscale | impact env. | 2023 (r.) | 2024 (r.) | 2025 (p.) | 2025 (a.) | 2026 (p.) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2664,9 +2616,9 @@ Tableau n° 25 :  les 5 principales dépenses fiscales de la mission EDMD en 202
 | DF 800201 - Tarif réduit des gazoles non routiers autre que celui utilisé pour les usages agricoles | défavorable | 1 238 | 713 | 862 | 589 | 466 |
 | Total des 5 principales DF |  | 8 786 | 4 280 | > 5 054 | 5 384 | >2 771 |
 | Total de l’ensemble des DF de la mission |  |  | 8 361 |  | >8 767 | >4 607 |
-<!-- /tableau -->
 
-Source : Voies et Moyens tome 2, annexé aux PLF 2025 et 2026, traitement Cour des comptes Note : P. : prévision. R. : réalisation. A. : actualisation de la prévision.
+- **Source** : Voies et Moyens tome 2, annexé aux PLF 2025 et 2026, traitement Cour des comptes Note : P. : prévision. R. : réalisation. A. : actualisation de la prévision.
+<!-- /tableau -->
 
 La dépense fiscale DF 800221 est le tarif réduit sur le gazole pour le transport routier de marchandises. Son coût actualisé pour 2025 est égal à l’exécution de 2024. Pourtant, une trajectoire ambitieuse de diminution avait été votée en 2021160 en alignant la tarification du gazole routier sur le tarif normal de la taxe intérieure de consommation sur les produits énergétiques (TICPE161) applicable au gazole d’ici le 1er janvier 2030. En dépit de cet objectif, cette dépense fiscale est maintenue à son niveau actuel au regard du contexte concurrentiel du secteur du transport routier et dans l’attente des effets de la mise en œuvre du marché européen du carbone.
 
@@ -2705,19 +2657,17 @@ Les subventions pour charges de service public (SCSP) représentent 7,0 % des cr
 
 Le principal mode de financement des opérateurs de la mission reste les taxes affectées, pour un montant évalué en 2025 à 6,33 Md€, en diminution par rapport à l’exercice 2024 (-7 %). Cette baisse est principalement due à la baisse de certaines taxes affectées aux deux principaux opérateurs bénéficiaires : l’AFITF (2,75 Md€, soit -0,48 Md€ par rapport à 2024) et les six agences de l’eau (2,22 Md€ soit -0,09 Md€ par rapport à 2024). Ces taxes affectées, au nombre de 17, bénéficient à 13 opérateurs rattachés à la mission. Les autres établissements concernés sont notamment la Société du Grand Paris, Voies navigables de France et l’Andra. En outre, certains opérateurs sont bénéficiaires de transferts ou de subvention pour investissement de la part des programmes de la mission (0,21Md€ en 2025).
 
-###### Tableau n° 26 : financement des opérateurs par la mission EDMD (en Md€)*
-
 <!-- tableau id=p104-t406 pages=104 -->
-Tableau n° 26 :  financement des opérateurs par la mission EDMD (en Md€)*
+- **Titre** : Tableau n° 26 :  financement des opérateurs par la mission EDMD (en Md€)*
 
 |  | 2021 | 2022 | 2023 | 2024 |  | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | SCSP depuis la mission EDMD | 1,41 | 1,52 | 1,61 | 1,80 |  | 1,84 |
 | Taxes affectées | 5,22 | 5,30 | 6,19 | 6,81 | 6 ,33 |  |
 | Budget opérateurs | 12,34 | 13,12 | 14,52 | 16,11 |  | 14,95 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après exécution Chorus pour la SCSP et Tableau de l’annexe 2 des Voies et moyens, Tome 1, annexé au PLF 2026 pour les taxes affectées. – Les montants 2025 relatifs aux taxes affectées sont des prévisions.
+- **Source** : Cour des comptes d’après exécution Chorus pour la SCSP et Tableau de l’annexe 2 des Voies et moyens, Tome 1, annexé au PLF 2026 pour les taxes affectées. – Les montants 2025 relatifs aux taxes affectées sont des prévisions.
+<!-- /tableau -->
 
 Treize de ces taxes sont plafonnées168, conduisant à un reversement prévisionnel au budget général de 0,21 Md€ pour 2025, soit 3 % du montant total. Plusieurs plafonds diminuent, dont deux pour des taxes affectées à l’AFITF : taxe sur les exploitants d’infrastructures de transport, créée par la LFI 2024, dont le plafond passe de 600 000€ à 500 000€ et la fraction affectée du produit de la fraction perçue en métropole sur les produits énergétiques, autres que les gaz naturels et les charbons sur le carburant gazole (baisse de 1 651 M€ à 1 221 M€). La somme des plafonds des taxes affectées à la SGP augmente de 106 M€.
 
@@ -3043,10 +2993,8 @@ ANNEXES
 
 113
 
-##### Annexe n° 2 : suivi des recommandations
-
 <!-- tableau id=p113-t145 pages=113-114 -->
-Annexe n° 2 : suivi des recommandations
+- **Titre** : Annexe n° 2 : suivi des recommandations
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour de la mise en œuvre* | Statut |
 | --- | --- | --- | --- | --- | --- |
@@ -3102,7 +3050,7 @@ ANNEXES
 | --- | --- | --- | --- | --- | --- |
 | 10 | (Recommandation modifiée) Poursuivre l’évaluation des impacts environnementaux et économiques des dépenses fiscales (MTEBNICN, MEFSIEN et MACP). | La DGEC précise que l’évaluation des impacts environnementaux de l’ensemble des dépenses fiscales est réalisée dans le cadre du rapport sur l’impact environnemental du budget de l’État (budget vert) annexé au PLF. | La Cour a bien connaissance du budget vert. Cependant, cela ne constitue pas une évaluation complète des impacts environnementaux et économiques. En outre, plusieurs dépenses fiscales sont non chiffrées ou avec un nombre de bénéficiaires réduit voir nul. | Non mise en œuvre | Recommandation maintenue |
 
-* Mise en œuvre, mise en œuvre partielle, non mise en œuvre, devenue sans objet
+- **Note** : * Mise en œuvre, mise en œuvre partielle, non mise en œuvre, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 119 -->
@@ -3116,10 +3064,8 @@ ANNEXES
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
 
-###### Tableau n° 27 : exécution en AE et CP par titre et par programme en 2025
-
 <!-- tableau id=p120-t136 pages=120 -->
-Tableau n° 27 :  exécution en AE et CP par titre et par programme en 2025
+- **Titre** : Tableau n° 27 :  exécution en AE et CP par titre et par programme en 2025
 
 | Titre | Programme | AE | CP |
 | --- | --- | --- | --- |
@@ -3171,9 +3117,9 @@ ANNEXES
 | Titre 7 | 205 | -1 286 031 | 0 |
 | Titre 7 | 217 | -2 971 200 | 0 |
 | Titre 7 | 235 | 1 488 | 1 488 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de Chorus Note : une imputation réalisée à tort en catégorie 32 pour le P345 (177,4 M€) a été corrigée en catégorie 62.
+- **Source** : Cour des comptes à partir de Chorus Note : une imputation réalisée à tort en catégorie 32 pour le P345 (177,4 M€) a été corrigée en catégorie 62.
+<!-- /tableau -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
@@ -3346,10 +3292,8 @@ Auparavant, elle ne pouvait évaluer dans sa délibération annuelle dédiées a
 
 Depuis le décret n° du juin 2025, outre l’évaluation initiale en juillet de l’année N-1 des charges à compenser en année N, la CRE doit réévaluer, dans sa délibération de juillet de l’année N les charge de SPE à compenser pour l’année en cours. Entre les délibérations de juillet 2024 et juillet 2025, les prix de marché de l’électricité ont baissé et les volumes aidés ont augmenté, conduisant à une hausse de charges de SPE pour le soutien à la production électrique d’origine renouvelable.
 
-###### Tableau n° 28 : estimation par la CRE des charges à compenser en 2025
-
 <!-- tableau id=p127-t353 pages=127-128 -->
-Tableau n° 28 :  estimation par la CRE des charges à compenser en 2025
+- **Titre** : Tableau n° 28 :  estimation par la CRE des charges à compenser en 2025
 
 |  | En millions d’euros |  |  | Délibération juil 2024 |  | Délibération juil. 2025 | Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3396,32 +3340,28 @@ ANNEXES
 
 ##### Annexe n° 8 : les versements théoriques et effectifs à EDF
 
-###### Tableau n° 29 : versements théoriques et effectifs à EDF en 2025 pour le programme 345 (en M€)
-
 <!-- tableau id=p129-t186 pages=129 -->
-Tableau n° 29 :  versements théoriques et effectifs à EDF en 2025 pour le programme 345 (en M€)
+- **Titre** : Tableau n° 29 :  versements théoriques et effectifs à EDF en 2025 pour le programme 345 (en M€)
 
 |  | 2/25 | 3/25 | 4/25 | 5/25 | 6/25 | 7/25 | 8/25 | 9/25 | 10/25 | 11/25 | 12/25 | 1/26 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Versement théorique | 574 | 574 | 574 | 574 | 574 | 574 | 952 | 721 | 721 | 721 | 721 | 729 |
 | Versement effectif | 50 | 574 | 574 | 574 | 574 | 574 | 952 | 721 | 721 | 50 | 2 059 | 585 |
+
+- **Source** : Cour des comptes d’après DGEC Note : en janvier 2025, EDF a perçu 668 M€ au titre du solde des charges de SPE pour 2024.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après DGEC Note : en janvier 2025, EDF a perçu 668 M€ au titre du solde des charges de SPE pour 2024.
-
-###### Tableau n° 30 : versements théoriques et effectifs à EDF en 2025 pour les charges de SPE financées par les fractions d’accises sur les énergies (en M€)
-
 <!-- tableau id=p129-t355 pages=129 -->
-Tableau n° 30 :  versements théoriques et effectifs à EDF en 2025 pour les charges de SPE financées par les fractions d’accises sur les énergies (en M€)
+- **Titre** : Tableau n° 30 :  versements théoriques et effectifs à EDF en 2025 pour les charges de SPE financées par les fractions d’accises sur les énergies (en M€)
 
 |  | 9/25 | 10/25 | 11/25 | 12/25 | 1/26 |
 | --- | --- | --- | --- | --- | --- |
 | Versement théorique | 226 | 226 | 226 | 226 | 226 |
 |  |  |  |  |  | Non disponible |
 | Versement effectif | 0 | 7,0 | 90,4 | 50,9 | (report total : 982,6 M€) |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEC Note : les frais financiers (2M€) ne sont pas pris en compte dans le calcul.
+- **Source** : Cour des comptes d’après DGEC Note : les frais financiers (2M€) ne sont pas pris en compte dans le calcul.
+<!-- /tableau -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
@@ -3495,10 +3435,8 @@ Source : 6ème rapport du CGCSPE, p. 8.
 
 Dans ce même rapport, le CGCSPE exprime les engagements sous forme de puissance totale des nouveaux projets en 2024187 et précise le montant des charges de SPE associées. Le comité précise que des évolutions sont à prévoir, en raison du taux de chute des projets effectivement réalisés et en raison de la date effective de la mise en service d’une installation.
 
-###### Tableau n° 32 : bilan des nouvelles contractualisations engagées en 2024 en métropole continentale
-
 <!-- tableau id=p133-t492 pages=133 -->
-Tableau n° 32 :  bilan des nouvelles contractualisations engagées en 2024 en métropole continentale
+- **Titre** : Tableau n° 32 :  bilan des nouvelles contractualisations engagées en 2024 en métropole continentale
 
 | Energie renouvelable | Puissance (MW) | Charges associées en tenant compte du taux de chute (M€2024) |
 | --- | --- | --- |
@@ -3508,9 +3446,9 @@ Tableau n° 32 :  bilan des nouvelles contractualisations engagées en 2024 en m
 | Eolien en mer | 812 | 1 239 |
 | Hydroélectricité | 10 | 7 |
 | Biométhane injecté | 803 GWh PCS/an | 1 139 |
-<!-- /tableau -->
 
-Source : 6ème rapport du CGCSPE, p. 6 Note : PV : photovoltaïque, PCS : pouvoir calorifique supérieur
+- **Source** : 6ème rapport du CGCSPE, p. 6 Note : PV : photovoltaïque, PCS : pouvoir calorifique supérieur
+<!-- /tableau -->
 
 [^187]: 187 Les nouveaux projets pris en compte sont ceux pour lesquels la date de demande complète de contrat de soutien dans le cadre des arrêtés tarifaires relatifs à la production d’électricité, la date de signature du contrat de soutien dans le cadre des arrêtés tarifaires relatifs à la production de biométhane injecté, et la date de désignation des lauréats par le ministre chargé de l’énergie dans le cadre d’appels d’offres sont en 2024.
 
@@ -3519,10 +3457,8 @@ Source : 6ème rapport du CGCSPE, p. 6 Note : PV : photovoltaïque, PCS : pouvoi
 
 ##### Annexe n° 11 : exécution par mesure du programme 380 – Fonds d’accélération pour la transition écologique des collectivités
 
-###### Tableau n° 33 : exécution du fonds vert en 2025 (en M€)
-
 <!-- tableau id=p134-t183 pages=134 -->
-Tableau n° 33 :  exécution du fonds vert en 2025 (en M€)
+- **Titre** : Tableau n° 33 :  exécution du fonds vert en 2025 (en M€)
 
 | Axe | En M€ | En M€ › Mesures | AE | Disponible › AE | Disponible › CP | AE | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3567,9 +3503,9 @@ ANNEXES
 | Sous-total axe 3 |  |  | 482,7 | 302,9 |
 | Dégel partiel en CP* |  | 75 |  |  |
 | TOTAL | 896,3 | 812,7 | 871,3 | 809,2 |
-<!-- /tableau -->
 
-Source : : note 2ème compte-rendu de gestion pour le disponible ; Chorus pour l’exécution _ * les données disponibles ne permettent pas de reconstituer la répartition par axe des CP dégelés. ZFE : zone à faible émission
+- **Source** : : note 2ème compte-rendu de gestion pour le disponible ; Chorus pour l’exécution _ * les données disponibles ne permettent pas de reconstituer la répartition par axe des CP dégelés. ZFE : zone à faible émission
+<!-- /tableau -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
@@ -3578,10 +3514,8 @@ Source : : note 2ème compte-rendu de gestion pour le disponible ; Chorus pour l
 
 ###### A – Les effectifs sous plafond des opérateurs
 
-###### Tableau n° 34 : plafonds d’effectifs des opérateurs de la mission 2019-2025 (LFI+LFR/LFG)
-
 <!-- tableau id=p136-t215 pages=136 -->
-Tableau n° 34 :  plafonds d’effectifs des opérateurs de la mission 2019-2025 (LFI+LFR/LFG)
+- **Titre** : Tableau n° 34 :  plafonds d’effectifs des opérateurs de la mission 2019-2025 (LFI+LFR/LFG)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2019-2025 | Évolution 2019-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3627,9 +3561,9 @@ ANNEXES
 | TOTAL | 19 | 19 | 19 | 19 | 19 50 | 19 79 | 19 72 |  |  |
 | Opérateurs |  |  |  |  |  |  |  | 145 | 1 % |
 | EDMD | 578 | 312 | 266 | 374 | 2 | 0 | 3 |  |  |
-<!-- /tableau -->
 
-Source : documents budgétaires. L’AFITF et Geoderis (GIP) ne sont pas mentionnés dans le tableau, ne bénéficiant pas d’autorisation d’emploi sous plafond.
+- **Source** : documents budgétaires. L’AFITF et Geoderis (GIP) ne sont pas mentionnés dans le tableau, ne bénéficiant pas d’autorisation d’emploi sous plafond.
+<!-- /tableau -->
 
 ###### B - Opérateur du programme 203 - L’Agence de financement des infrastructures de transport de France (AFITF)
 

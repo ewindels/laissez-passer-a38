@@ -237,7 +237,7 @@ I. – À l’article 204 H :
 a) Le tableau du second alinéa du a est remplacé par les dispositions suivantes :
 
 <!-- tableau id=p010-t483 pages=10-11 -->
-«
+- **Titre** : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -269,7 +269,7 @@ a) Le tableau du second alinéa du a est remplacé par les dispositions suivante
 b) Le tableau du second alinéa du b est remplacé par les dispositions suivantes :
 
 <!-- tableau id=p011-t220 pages=11 -->
-«
+- **Titre** : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -300,7 +300,7 @@ b) Le tableau du second alinéa du b est remplacé par les dispositions suivante
 c) Le tableau du second alinéa du c est remplacé par les dispositions suivantes :
 
 <!-- tableau id=p011-t664 pages=11-12 -->
-«
+- **Titre** : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -455,7 +455,7 @@ Deux grilles spécifiques, qui intègrent les réfactions de 30 % et 40 % prévu
 Les grilles de taux par défaut sont ajustées chaque année afin de coller, dans la mesure du possible, au niveau d’imposition existant, sur la base du barème de l’IR dû au titre des revenus de l’année précédente.
 
 <!-- tableau id=p015-t387 pages=15 -->
-Les grilles de taux par défaut applicables depuis le 1er mai 2026 figurent dans le tableau synthétique suivant :
+- **Titre** : Les grilles de taux par défaut applicables depuis le 1er mai 2026 figurent dans le tableau synthétique suivant :
 
 | Base mensuelle de prélèvement (en euros) › Contribuables autres que ceux mentionnés aux deux autres colonnes (métropole, non-résidents) | Base mensuelle de prélèvement (en euros) › Guadeloupe, La Réunion, Martinique | Base mensuelle de prélèvement (en euros) › Guyane et Mayotte | Taux proportionnel |
 | --- | --- | --- | --- |
@@ -942,7 +942,7 @@ Le rehaussement du taux de CSG des indemnités journalières s’appliquera aux 
 Le rehaussement du plafond de la « prime carburant » s’appliquera au titre de l’imposition des revenus de l’année 2026.
 
 <!-- tableau id=p027-t451 pages=27 -->
-Les autres dispositions s’appliqueront à compter de l’imposition des revenus de l’année 2026.
+- **Titre** : Les autres dispositions s’appliqueront à compter de l’imposition des revenus de l’année 2026.
 
 | Modalités d’application dans les départements et régions d’outre-mer : | Modalités d’application dans les départements et régions d’outre-mer : |
 | --- | --- |
@@ -1067,7 +1067,7 @@ En cohérence avec les travaux des partenaires sociaux de la branche AT/MP, et c
 <!-- entete-page: 30 Projet de loi de finances -->
 
 <!-- tableau id=p030-t129 pages=30 -->
-Par dépense fiscale concernée, l’économie est estimée à :
+- **Titre** : Par dépense fiscale concernée, l’économie est estimée à :
 
 | Économie par dépense fiscale (DFi) | Économie en année pleine (en M€) |
 | --- | --- |
@@ -1265,7 +1265,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure s’appliquera à compter de l’imposition des revenus de l’année 2026 (impôt sur le revenu dû en 2027).
 
 <!-- tableau id=p035-t370 pages=35 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1277,7 +1277,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p035-t490 pages=35 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1465,7 +1465,7 @@ Les modifications proposées dans le présent article ne visent pas à transpose
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p039-t763 pages=39-40 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1480,7 +1480,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: 40 Projet de loi de finances -->
 
 <!-- tableau id=p040-t200 pages=40 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1725,7 +1725,7 @@ L’article, qui ne vise pas à transposer en droit français des normes juridiq
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p045-t620 pages=45 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1737,7 +1737,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p045-t741 pages=45-46 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2010,7 +2010,7 @@ Modalités d’application dans le temps
 La conditionnalité du maintien du régime fiscal de l’assurance-vie au respect de critères prévus dans le code des assurances, ou à la présentation de caractéristiques similaires, s’applique aux contrats souscrits à compter de la présentation du présent projet de loi de finances ou, pour les contrats souscrits antérieurement, aux produits issus des primes versées à compter de cette même date, ou aux décès intervenus à compter du 1er juillet 2027. Les contrats souscrits avant la présentation du présent projet de loi de finances bénéficieront ainsi d’un délai pour ajuster leur fonctionnement et satisfaire les critères requis pour le maintien des règles fiscales actuelles.
 
 <!-- tableau id=p052-t470 pages=52 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2022,7 +2022,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p052-t591 pages=52 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2077,7 +2077,7 @@ Sans objet.
 #### Disposition fiscale
 
 <!-- tableau id=p053-t618 pages=53 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -2411,7 +2411,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p061-t234 pages=61 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2488,7 +2488,7 @@ La mesure de suppression du plafond annuel de dépense fiscale n’emporte pas, 
 L’incidence budgétaire éventuelle de la mesure dépendrait ainsi non de la suppression du plafond mais de l’évolution effective du coût du dispositif, liée notamment au volume de prêts émis, au montant moyen des opérations financées et au niveau des taux d’intérêt (sans projection d’atteinte de ce plafond de dépense à court terme).
 
 <!-- tableau id=p062-t499 pages=62 -->
-La mesure de création d’un PTZ « parentalité » devrait avoir un coût générationnel de 466 M€, qui se traduirait par le profil de dépense fiscale suivant :
+- **Titre** : La mesure de création d’un PTZ « parentalité » devrait avoir un coût générationnel de 466 M€, qui se traduirait par le profil de dépense fiscale suivant :
 
 |  | Répartition dans le temps des impacts financiers induits par la création d’un PTZ « parentalité » › Année n+1 | Répartition dans le temps des impacts financiers induits par la création d’un PTZ « parentalité » › Année n+2 | Répartition dans le temps des impacts financiers induits par la création d’un PTZ « parentalité » › Année n+3 | Répartition dans le temps des impacts financiers induits par la création d’un PTZ « parentalité » › Année n+4 | Répartition dans le temps des impacts financiers induits par la création d’un PTZ « parentalité » › Année n+5 | Répartition dans le temps des impacts financiers induits par la création d’un PTZ « parentalité » › Année n+6 | Répartition dans le temps des impacts financiers induits par la création d’un PTZ « parentalité » › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2513,7 +2513,7 @@ Le montant total des crédits d’impôt afférents aux PTZ émis sur l’année
 <!-- entete-page: Projet de loi de finances 63 -->
 
 <!-- tableau id=p063-t141 pages=63 -->
-À titre d’illustration, pour une génération de prêts de 1,6 Md€ (qui correspond à 2025), la dépense fiscale se répartit de la manière suivante :
+- **Titre** : À titre d’illustration, pour une génération de prêts de 1,6 Md€ (qui correspond à 2025), la dépense fiscale se répartit de la manière suivante :
 
 | Coût | Répartition dans le temps des impacts financiers globaux du PTZ pour 2025 › 2025 | Répartition dans le temps des impacts financiers globaux du PTZ pour 2025 › 2026 | Répartition dans le temps des impacts financiers globaux du PTZ pour 2025 › 2027 | Répartition dans le temps des impacts financiers globaux du PTZ pour 2025 › 2028 | Répartition dans le temps des impacts financiers globaux du PTZ pour 2025 › 2029 | Répartition dans le temps des impacts financiers globaux du PTZ pour 2025 › 2030 | Répartition dans le temps des impacts financiers globaux du PTZ pour 2025 › 2031 | Répartition dans le temps des impacts financiers globaux du PTZ pour 2025 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2804,7 +2804,7 @@ En retraitant les opérations qui relèvent de ce SIG de leur bénéfice qualifi
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p070-t686 pages=70 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2819,7 +2819,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: Projet de loi de finances 71 -->
 
 <!-- tableau id=p071-t132 pages=71 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3458,7 +3458,7 @@ Il convient de noter que des taux plus élevés pourraient être appliqués pour
 Au-delà des taux, il sera nécessaire d’introduire dans le dispositif une clause limitant le montant total de l’économie d’impôt dont les entreprises peuvent bénéficier à un montant inférieur ou égal au seuil de notification applicable aux articles sur lesquels les aides se fonderont.
 
 <!-- tableau id=p086-t527 pages=86 -->
-Résumé de l’encadrement recommandé :
+- **Titre** : Résumé de l’encadrement recommandé :
 
 | Catégorie d’entreprise ciblée | Base juridique | Taux de suramortissement | Taux d’aide |
 | --- | --- | --- | --- |
@@ -3485,7 +3485,7 @@ Son entrée en vigueur est conditionnée à la réponse de la Commission europé
 Pour les deux dispositifs :
 
 <!-- tableau id=p087-t230 pages=87 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3497,7 +3497,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p087-t372 pages=87 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3630,7 +3630,7 @@ Durée d’amortissement : une durée d’amortissement de 6 ans a été retenue
 Avec les hypothèses de montée progressive en charge du dispositif : 25 % la première année, 40 % la deuxième et 35 % la troisième.
 
 <!-- tableau id=p090-t462 pages=90 -->
-Estimation de l’incidence budgétaire :
+- **Titre** : Estimation de l’incidence budgétaire :
 
 | Année | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3913,7 +3913,7 @@ Régime applicable aux fonds de commerce
 Les actes portant cessions de la propriété ou d’usufruit de fonds de commerce, de clientèles ou d’offices sont obligatoirement soumis à la formalité de l’enregistrement, conformément au 5° du 2 de l’article 635 du CGI. Ces mutations sont soumises aux droits d’enregistrement au taux proportionnel prévu par l’article 719 du CGI selon un barème progressif allant de 0 % à 2,60 % par tranches.
 
 <!-- tableau id=p097-t356 pages=97 -->
-Les recettes des cessions de fonds de commerce ou de clientèles sont perçues au profit de l’État, des départements et des communes selon les modalités suivantes :
+- **Titre** : Les recettes des cessions de fonds de commerce ou de clientèles sont perçues au profit de l’État, des départements et des communes selon les modalités suivantes :
 
 | Montant de la cession | Droit État (CGI, art. 719) | Taxe départementale (CGI, art. 1595) | Taxe communale (CGI, art. 1584 et 1595 bis) | Imposition marginale totale |
 | --- | --- | --- | --- | --- |
@@ -4060,10 +4060,8 @@ Le bénéfice de la réduction de DMTO est subordonné au respect du règlement 
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p100-t762 pages=100-101 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4077,10 +4075,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- p. 101 -->
 <!-- entete-page: Projet de loi de finances 101 -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p101-t198 pages=101 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4141,7 +4137,7 @@ La mesure n’est pas destinée à favoriser directement la jeunesse, elle peut 
 #### Disposition fiscale
 
 <!-- tableau id=p102-t277 pages=102 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4287,7 +4283,7 @@ En application du VII de l’article 244 quater C du CGI, le bénéfice du CICE 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p106-t273 pages=106 -->
-Modalités d’application dans les départements et régions d’outre-mer
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer
 
 |  |  |
 | --- | --- |
@@ -4299,7 +4295,7 @@ Modalités d’application dans les départements et régions d’outre-mer
 <!-- /tableau -->
 
 <!-- tableau id=p106-t393 pages=106 -->
-Application éventuelle dans les collectivités d’outre-mer
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer
 
 |  |  |
 | --- | --- |
@@ -4358,7 +4354,7 @@ L’estimation pour 2028 est de 20 M€, soit la moitié du coût total. En comp
 #### Disposition fiscale
 
 <!-- tableau id=p107-t400 pages=107 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2026 | 2027 | 2028 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4860,7 +4856,7 @@ En ce qui concerne l’aménagement de la taxe sur la publicité diffusée au mo
 #### 3.4.1. Les déductions spéciales en faveur des entreprises de presse, la RI SOFICA et le CIMA, le CIPP, le CISV et le CIEM
 
 <!-- tableau id=p119-t512 pages=119 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4872,7 +4868,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p119-t648 pages=119 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4891,7 +4887,7 @@ Application éventuelle dans les collectivités d’outre-mer :
 #### 3.4.2. Aménagement de la taxe sur la publicité diffusée au moyen de services d’accès à des contenus audiovisuels à la demande
 
 <!-- tableau id=p120-t194 pages=120 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4903,7 +4899,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p120-t345 pages=120 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5011,7 +5007,7 @@ Sans objet.
 #### 4.2.1.1. Les déductions spéciales en faveur des entreprises de presse, la RI SOFICA et le CIMA, le CIPP, le CISV et le CIEM
 
 <!-- tableau id=p122-t440 pages=122 -->
-La chronique de coût de cette mesure (prorogation triennale de 6 dépenses fiscales) est la suivante :
+- **Titre** : La chronique de coût de cette mesure (prorogation triennale de 6 dépenses fiscales) est la suivante :
 
 | N° de la dépense fiscale | Dispositif | Coût 2028 | Coût 2029 | Coût 2030 |
 | --- | --- | --- | --- | --- |
@@ -5034,7 +5030,7 @@ Selon les données des années précédentes, l’application d’une minoration
 #### Disposition fiscale
 
 <!-- tableau id=p123-t160 pages=123 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -5691,7 +5687,7 @@ Dans ce cadre, les ajustements proposés sont compatibles avec le droit europée
 #### 3.4.1. Contributions aux frais de garderie et d’administration versées à l’Office national des forêts
 
 <!-- tableau id=p138-t445 pages=138 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5707,7 +5703,7 @@ En l’état, aucune forêt ne bénéficiant du régime forestier dans les colle
 #### 3.4.2. Le dispositif de suramortissement, les crédits d’impôt HVE et remplacement et le dégrèvement de la TFPNB
 
 <!-- tableau id=p138-t617 pages=138 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5719,7 +5715,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p138-t719 pages=138-139 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5807,7 +5803,7 @@ Le rendement de la mesure est évalué à 33 M€ en 2027.
 #### Disposition fiscale
 
 <!-- tableau id=p140-t633 pages=140 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -6222,7 +6218,7 @@ Aucune notification à la Commission n’est donc nécessaire.
 <!-- entete-page: Projet de loi de finances 151 -->
 
 <!-- tableau id=p151-t132 pages=151 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6234,7 +6230,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p151-t283 pages=151 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6315,7 +6311,7 @@ La mesure concernant l’aide aux incendies ne peut être estimée concernant la
 Concernant la CFE, le coût budgétaire est estimé en ordre de grandeur à 21 M€.
 
 <!-- tableau id=p152-t601 pages=152 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2025 | 2026 | 2027 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -6590,7 +6586,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p159-t179 pages=159 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6602,7 +6598,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p159-t322 pages=159 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6742,10 +6738,8 @@ Les abonnements à des services de télévision relèvent du taux très réduit 
 
 Par ailleurs, les articles L. 213-230 et L. 213-236 du CIBS (antérieurement au 1er janvier 2027, le j de l’article 279 du CGI) prévoient que le taux intermédiaire de 10 % s’applique aux services par lesquels sont édités des services de télévision locale dans le cadre d’un contrat d’objectifs et de moyens conclus avec une ou plusieurs collectivités territoriales ou leurs groupements. Ces services relèvent du taux très réduit de 2,10 % en Guadeloupe, en Martinique et à La Réunion.
 
-### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
-
 <!-- tableau id=p162-t646 pages=162 -->
-1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
+- **Titre** : 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
 | Articles modifiés (CIBS) | Objet | Dernière modification |
 | --- | --- | --- |
@@ -6818,7 +6812,7 @@ Le taux dérogatoire de la TVA abrogé par l’article est permis par l’item 8
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p164-t370 pages=164 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6830,7 +6824,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p164-t490 pages=164 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6883,7 +6877,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p165-t379 pages=165 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -7064,7 +7058,7 @@ Cette mesure ne vise pas à transposer en droit français des normes juridiques 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p170-t549 pages=170 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7076,7 +7070,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p170-t669 pages=170 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7390,7 +7384,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p178-t234 pages=178 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7559,7 +7553,7 @@ a) Au premier alinéa, les mots : « dangerosité des » sont remplacés par les
 b) La première colonne du tableau du second alinéa est ainsi rédigée :
 
 <!-- tableau id=p181-t428 pages=181 -->
-«
+- **Titre** : «
 
 | NATURE DE L’INSTALLATION DE |
 | --- |
@@ -7580,7 +7574,7 @@ a) Au premier alinéa, les mots : « dangerosité des » sont remplacés par les
 b) Les deux premières colonnes du tableau du second alinéa sont ainsi rédigées :
 
 <!-- tableau id=p181-t658 pages=181 -->
-«
+- **Titre** : «
 
 | NATURE DE L’INSTALLATION DE TRAITEMENT THERMIQUE DES DECHETS › Installation de traitement thermique de déchets non dangereux | PERFORMANCE DE L’INSTALLATION › Égale ou supérieure à 65 % › Inférieure à 65 % |
 | --- | --- |
@@ -8125,7 +8119,7 @@ Guadeloupe Application de plein droit
 <!-- /tableau -->
 
 <!-- tableau id=p193-t217 pages=193 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8440,7 +8434,7 @@ Elles sont donc compatibles avec le droit européen en vigueur.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p200-t733 pages=200 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8456,7 +8450,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 Mayotte Applicable
 
 <!-- tableau id=p201-t167 pages=201 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8539,7 +8533,7 @@ En prenant en compte les INB actuellement en construction (RJH et DIADEM) et les
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
 <!-- tableau id=p202-t748 pages=202-203 -->
-Les éléments qui ont permis d’obtenir les éléments exposés aux rubriques 4.1 et 4.2 supra sont indiqués dans le tableau suivant :
+- **Titre** : Les éléments qui ont permis d’obtenir les éléments exposés aux rubriques 4.1 et 4.2 supra sont indiqués dans le tableau suivant :
 
 |  |  | Montant du | Montant | Impact | Nombre | Impact maximum sur |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8614,7 +8608,7 @@ ii) Après la dernière ligne, il est inséré une ligne ainsi rédigée :
 « Art. L. 422-25-1. – Par dérogation à l’article L. 422-22, pour tout embarquement dans un aéronef exploité dans le cadre d’un service aérien régulier qui est soumis à une obligation de service public dans les conditions prévues aux 9 et 10 de l’article 16 du règlement (CE) n° 1008/2008 du Parlement européen et du Conseil du 24 septembre 2008 établissant des règles communes pour l’exploitation de services aériens dans la Communauté, ou qui est opéré dans le cadre d’une délégation de service public justifiée par la politique nationale de continuité territoriale prévue à l’article L. 1803-1 du code des transports, le tarif de solidarité prévu au 2° de l’article L. 422-20 est, pour le service relevant de la catégorie mentionnée au 1° de l’article L. 422-22-1, le suivant :
 
 <!-- tableau id=p205-t461 pages=205 -->
-« (En euros)
+- **Titre** : « (En euros)
 
 | Catégorie de service | Tarif |
 | --- | --- |
@@ -8628,7 +8622,7 @@ ii) Après la dernière ligne, il est inséré une ligne ainsi rédigée :
 « Art. L. 422-25-2. – Par dérogation à l’article L. 422-22, pour tout embarquement, ne relevant pas des cas prévus à l’article L.422-25-1, d’une des personnes mentionnées au premier alinéa de l’article L.1803-2 du code des transports, au départ de services aériens reliant, d’une part, le territoire dans lequel cette personne a sa résidence habituelle et, d’autre part, le territoire métropolitain ou le territoire d’une des collectivités mentionnées au même alinéa, le tarif de solidarité prévu au 2° de l’article L. 422-20 est, pour le service relevant de la catégorie mentionnée au 1° de l’article L. 422-22-1, le suivant :
 
 <!-- tableau id=p205-t637 pages=205 -->
-« (En euros)
+- **Titre** : « (En euros)
 
 | Catégorie de service | Tarif |
 | --- | --- |
@@ -8657,7 +8651,7 @@ a) Au premier alinéa, le mot : « quatre » est remplacé par le mot : « cinq 
 b) Les quatrième et cinquième lignes du tableau du deuxième alinéa sont remplacées par les deux lignes suivantes :
 
 <!-- tableau id=p206-t198 pages=206 -->
-«
+- **Titre** : «
 
 |  |  |
 | --- | --- |
@@ -9081,7 +9075,7 @@ L’entrée en vigueur de cette mesure est subordonnée à une réponse de la Co
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p215-t589 pages=215 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9093,7 +9087,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p215-t709 pages=215-216 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9251,7 +9245,7 @@ Le 2° de l’article L. 425-12 du code des impositions sur les biens et service
 « 2° Le taux, déterminé selon le barème suivant en fonction du niveau de rentabilité, défini à l’article L. 425-7, de l’année civile précédant celle au cours de laquelle intervient le fait générateur de la taxe :
 
 <!-- tableau id=p219-t273 pages=219 -->
-«
+- **Titre** : «
 
 | Niveau de rentabilité (R) | Taux |
 | --- | --- |
@@ -9349,7 +9343,7 @@ La mesure ne procède pas à la transposition d’une norme de l’Union europé
 La mesure s’applique aux faits générateurs intervenant à compter du 31 décembre 2026. Le fait générateur de la TEITLD intervenant, en principe, à l’achèvement de l’année civile, le nouveau barème est ainsi applicable à la taxe dont le fait générateur intervient le 31 décembre 2026.
 
 <!-- tableau id=p221-t519 pages=221 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9361,7 +9355,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p221-t639 pages=221 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9420,7 +9414,7 @@ La mesure entraîne une augmentation estimée du produit annuel de la TEITLD de 
 #### Disposition fiscale
 
 <!-- tableau id=p222-t636 pages=222 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -9630,7 +9624,7 @@ Le présent article n’a pas pour objet de transposer une directive, et ne cont
 Le prélèvement exceptionnel est institué au titre de la seule année 2027.
 
 <!-- tableau id=p228-t482 pages=228 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9642,7 +9636,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p228-t602 pages=228 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9985,7 +9979,7 @@ b) Il est complété par un chapitre VII ainsi rédigé :
 « Art. L. 287-3. – Les obligés :
 
 <!-- tableau id=p235-t493 pages=235 -->
-« 1° Réduisent l’intensité carbone des carburants qu’ils fournissent dans une proportion au moins égale à celles fixées dans le tableau suivant :
+- **Titre** : « 1° Réduisent l’intensité carbone des carburants qu’ils fournissent dans une proportion au moins égale à celles fixées dans le tableau suivant :
 
 | « | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10146,7 +10140,7 @@ transports
 « Art. L. 287-15. – Les montants unitaires mentionnés à l’article L. 287-14 sont fixés par décret, dans la limite des plafonds suivants :
 
 <!-- tableau id=p238-t732 pages=238-239 -->
-«
+- **Titre** : «
 
 |  | Obligations | Unité | Montant en euros |
 | --- | --- | --- | --- |
@@ -10655,7 +10649,7 @@ D’autre part, comme exigé par la CJUE, la contribution sert doublement la fin
 #### 3.4.1. Prorogation de la taxe incitative relative à l’utilisation d’énergie renouvelable dans les transports
 
 <!-- tableau id=p251-t584 pages=251 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10667,7 +10661,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p251-t705 pages=251 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10688,7 +10682,7 @@ Terres australes et antarctiques françaises
 #### 3.4.2. Tarif réduit d’accise sur l’électricité fournie aux navires à quai
 
 <!-- tableau id=p252-t207 pages=252 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10700,7 +10694,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p252-t328 pages=252 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10730,7 +10724,7 @@ Réunion
 Mayotte
 
 <!-- tableau id=p252-t638 pages=252 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10749,7 +10743,7 @@ Application éventuelle dans les collectivités d’outre-mer :
 #### 3.4.4. Création d’un mécanisme de soutien aux carburants de synthèse pour l’aviation
 
 <!-- tableau id=p253-t150 pages=253 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10875,7 +10869,7 @@ Mesure non chiffrable.
 #### 4.2.1.2. Tarif réduit d’accise sur l’électricité fournie aux navires à quai
 
 <!-- tableau id=p255-t642 pages=255 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -10894,7 +10888,7 @@ Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées 
 #### Disposition fiscale
 
 <!-- tableau id=p256-t176 pages=256 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -11457,7 +11451,7 @@ Les autres taxes spécifiques aux véhicules routiers et modifiées par le prés
 #### 3.4.1. Concernant la déduction exceptionnelle applicable aux poids lourds et véhicules utilitaires légers utilisant des énergies propres
 
 <!-- tableau id=p269-t661 pages=269 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11472,7 +11466,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: 270 Projet de loi de finances -->
 
 <!-- tableau id=p270-t132 pages=270 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11487,10 +11481,8 @@ Application éventuelle dans les collectivités d’outre-mer :
 
 #### 3.4.2. Concernant la TVA et la fiscalité des véhicules routiers
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p270-t340 pages=270 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11502,7 +11494,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p270-t460 pages=270 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11833,7 +11825,7 @@ Initialement appliquées aux entreprises créées dans les ZDP entre le 1er janv
 Le coût pour l’État des exonérations d’impôt sur les bénéfices est de moins de 0,5 M€ par an pour 106 entreprises bénéficiaires. Quant aux exonérations d’impôts locaux dans les ZDP, elles sont compensées pour moitié aux collectivités locales. Elles concernent cinq entreprises pour la CFE et aucune pour la TFPB et la CVAE pour un coût négligeable.
 
 <!-- tableau id=p277-t182 pages=277 -->
-Le tableau ci-après récapitule les dispositifs concernés :
+- **Titre** : Le tableau ci-après récapitule les dispositifs concernés :
 
 | Régime | Critères géographiques | Zones couvertes | Articles du CGI | Impôt s | Durée › Taux plein | Durée › Dégressif | Coût État 2024 (M€) | Compensatio n | Fin du fait générateur | Fin d’incidenc e budgétaire pour l’État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12341,7 +12333,7 @@ Cette mesure ne vise pas à transposer en droit français des normes juridiques 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p288-t179 pages=288 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12353,7 +12345,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p288-t300 pages=288 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12746,7 +12738,7 @@ Enfin, il est apparu que le délai d’un mois accordé aux justiciables pour pr
 Pour faire face à l’augmentation prévisible de la dépense d’aide juridique quelle que soit la juridiction concernée, il est proposé de la financer par l’affectation du droit mis à la charge des justiciables devant les cours d’appel dans une logique de solidarité entre les usagers du service public de la justice. Le droit ainsi payé par l’ensemble des justiciables en appel, permettra de financer l’accès à la justice des usagers qui ne disposent pas des ressources nécessaires pour faire valoir leurs droits sans une aide de l’État.
 
 <!-- tableau id=p297-t634 pages=297 -->
-Il ressort des éléments statistiques que le coût moyen de l’aide juridictionnelle est plus élevé en appel qu’en première instance.
+- **Titre** : Il ressort des éléments statistiques que le coût moyen de l’aide juridictionnelle est plus élevé en appel qu’en première instance.
 
 |  |  | Nombre de missions rétribuées en 2025 | Montants rétribués en 2025 |
 | --- | --- | --- | --- |
@@ -12877,7 +12869,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p300-t693 pages=300 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12892,7 +12884,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: Projet de loi de finances 301 -->
 
 <!-- tableau id=p301-t132 pages=301 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12958,10 +12950,8 @@ Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée e
 | Total pour l’ensemble des APU | \+35,4 | \+85,15 | \+85,15 | \+205,7 |
 <!-- /tableau -->
 
-#### 4.2.2. Incidences sur l’emploi public et la charge administrative
-
 <!-- tableau id=p302-t253 pages=302 -->
-4.2.2. Incidences sur l’emploi public et la charge administrative
+- **Titre** : 4.2.2. Incidences sur l’emploi public et la charge administrative
 
 |  | 2027 | 2028 | 2029 | Total pour les trois années |
 | --- | --- | --- | --- | --- |
@@ -12977,7 +12967,7 @@ Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée e
 #### 4.3.1. Droit de timbre en appel
 
 <!-- tableau id=p302-t433 pages=302 -->
-Les recettes annuelles générées par l’actuel droit de timbre FIDA sur les dernières années sont les suivantes.
+- **Titre** : Les recettes annuelles générées par l’actuel droit de timbre FIDA sur les dernières années sont les suivantes.
 
 | Recettes | 2023 | 2024 | 2025 | 2026 (prévisionnel) |
 | --- | --- | --- | --- | --- |
@@ -12991,7 +12981,7 @@ Sur l’année 2027, le rendement est estimé à 22,9 M x 5/12 = 9,5 M€ si la 
 #### 4.3.2. Contribution pour la justice économique
 
 <!-- tableau id=p302-t569 pages=302 -->
-Le nombre d’instances jugées par les tribunaux de commerce en 2025 se présente comme suit (source CNGTC).
+- **Titre** : Le nombre d’instances jugées par les tribunaux de commerce en 2025 se présente comme suit (source CNGTC).
 
 | CONTENTIEUX GÉNÉRAL |  |
 | --- | --- |
@@ -13280,10 +13270,8 @@ L’article 51 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 
 
 L’article 67 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 a majoré les taux pour les moyennes entreprises et les petites entreprises au sens de l’annexe I au règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
 
-#### 1.2.1.3. Taux réduit de TVA sur la livraison et l’installation de panneaux photovoltaïques
-
 <!-- tableau id=p309-t563 pages=309 -->
-1.2.1.3. Taux réduit de TVA sur la livraison et l’installation de panneaux photovoltaïques
+- **Titre** : 1.2.1.3. Taux réduit de TVA sur la livraison et l’installation de panneaux photovoltaïques
 
 | Articles modifiés (CIBS) | Objet | Dernière modification |
 | --- | --- | --- |
@@ -13581,7 +13569,7 @@ Sans objet.
 #### 3.4.1. Introduction d’une contribution à la résilience et à la durabilité en conformité avec le règlement NZIA
 
 <!-- tableau id=p316-t286 pages=316 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13593,7 +13581,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p316-t462 pages=316 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13611,7 +13599,7 @@ Application éventuelle dans les collectivités d’outre-mer :
 La mesure proposée s’appliquera à l’impôt sur le revenu dû au titre de l’année 2026 et des années suivantes.
 
 <!-- tableau id=p316-t655 pages=316 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13643,7 +13631,7 @@ Saint-Barthélemy NON
 #### 3.4.3. Sur les références à la décision « SIEG »
 
 <!-- tableau id=p317-t274 pages=317 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13655,7 +13643,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p317-t394 pages=317 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13671,7 +13659,7 @@ Application éventuelle dans les collectivités d’outre-mer :
 #### 3.4.4. Sur l’exonération temporaire de la TFPNB au bénéfice des terres agricoles exploitées selon le mode de production biologique
 
 <!-- tableau id=p317-t569 pages=317 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13683,7 +13671,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p317-t689 pages=317 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14923,7 +14911,7 @@ Ces taxes ne sont pas harmonisées au niveau européen.
 #### 3.4.1. Mise en conformité du code général des impôts (CGI) avec le dispositif antifraude créé par l’article 68 de la loi n° 2026-534 du 25 juin 2026 relative à la lutte contre les fraudes sociales et fiscales
 
 <!-- tableau id=p347-t212 pages=347 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14935,7 +14923,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p347-t332 pages=347 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14951,7 +14939,7 @@ Application éventuelle dans les collectivités d’outre-mer :
 #### 3.4.2. Pérennisation du dispositif de collecte et d’exploitation des données contenues sur les plateformes en ligne
 
 <!-- tableau id=p347-t494 pages=347 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14963,7 +14951,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p347-t615 pages=347 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14986,7 +14974,7 @@ Le dispositif prévu à l’article L. 45 E du LPF proposé par le présent arti
 La mesure de publication des sanctions fiscales s’applique à toute personne exerçant l’activité mentionnée à l’article 242 septies du CGI, indépendamment de son lieu de résidence, y compris dans les DROM, les COM et en Nouvelle-Calédonie ; la publication s’effectuera sur le site impots.gouv.fr.
 
 <!-- tableau id=p348-t240 pages=348 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14998,7 +14986,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p348-t361 pages=348 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15016,7 +15004,7 @@ Application éventuelle dans les collectivités d’outre-mer :
 #### 3.4.4.1 Mise en conformité du régime de responsabilité du tiers défaillant
 
 <!-- tableau id=p348-t564 pages=348 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15028,7 +15016,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p348-t684 pages=348 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15047,7 +15035,7 @@ Application éventuelle dans les collectivités d’outre-mer :
 #### 3.4.4.2 SATD sur les comptes-titres
 
 <!-- tableau id=p349-t150 pages=349 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15059,7 +15047,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p349-t270 pages=349 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15077,7 +15065,7 @@ Application éventuelle dans les collectivités d’outre-mer :
 #### 3.4.5.1. Sanction en cas de refus de transmission de documents lors de contrôles de diligence
 
 <!-- tableau id=p349-t466 pages=349 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15089,7 +15077,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p349-t586 pages=349 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15120,7 +15108,7 @@ La Nouvelle-Calédonie est également un PTOM au sens de l’article 355 du TFUE
 Les dispositions entrent en vigueur au 1er janvier 2027.
 
 <!-- tableau id=p350-t368 pages=350 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15132,7 +15120,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p350-t488 pages=350 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15686,7 +15674,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p362-t345 pages=362 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15698,7 +15686,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p362-t465 pages=362 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15908,7 +15896,7 @@ a) A la dernière ligne de la première colonne, les mots : « à L. 624-6 » so
 b) Il est ajouté deux lignes ainsi rédigées :
 
 <!-- tableau id=p366-t776 pages=366 -->
-«
+- **Titre** : «
 
 |  |  |
 | --- | --- |
@@ -16273,10 +16261,8 @@ Sans objet.
 
 La mesure relative à l’article 32 vise à assurer que seuls les opérateurs certifiés dans le cadre du régime spécifique d’approvisionnement prévu par le règlement n° 228/2013 peuvent bénéficier de ces taux particuliers préférentiels à l’importation lorsqu’ils sont adoptés et que ces taux s’appliquent dans la limite du quota annuel fixé pour chaque opérateur. Cette mesure constitue une garantie d’encadrement des opérateurs bénéficiaires des taux préférentiels des produits du RSA en conformité avec l’article 2 de la décision du Conseil 2021/991 du 7 juin 2021 qui dispose que les autorités françaises appliquent aux produits qui ont bénéficié du régime spécifique d’approvisionnement prévu au chapitre III du règlement (UE) n° 228/2013 le même régime de taxation que celui qu’elles appliquent aux produis fabriqués localement.
 
-### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
-
 <!-- tableau id=p375-t530 pages=375 -->
-3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
+- **Titre** : 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 | Mesures | Adaptation du régime général d’accise | Renforcement des dispositifs de contrôle et de sanction applicables au régime de la détaxe | Gestion des avis de mise en recouvrement (AMR) | Adaptation, coordination et sécurisation de la réglementation applicable à l’octroi de mer et à l’octroi de mer régional |
 | --- | --- | --- | --- | --- |
@@ -16552,7 +16538,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p381-t384 pages=381 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -16564,7 +16550,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p381-t505 pages=381 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -16809,7 +16795,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p386-t701 pages=386-387 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17060,7 +17046,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p391-t716 pages=391 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17075,7 +17061,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: 392 Projet de loi de finances -->
 
 <!-- tableau id=p392-t154 pages=392 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17289,7 +17275,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p397-t235 pages=397 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17301,7 +17287,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p397-t343 pages=397 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17668,7 +17654,7 @@ Sans objet.
 <!-- entete-page: 406 Projet de loi de finances -->
 
 <!-- tableau id=p406-t130 pages=406 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17680,7 +17666,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p406-t256 pages=406 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17777,8 +17763,9 @@ I. – L’article 41 de la loi n° 2013-1278 du 29 décembre 2013 de finances p
 
 2° Le tableau du second alinéa est remplacé par le tableau suivant :
 
-<!-- tableau id=p408-t293 pages=408 unite="(En euros)" -->
-«
+<!-- tableau id=p408-t293 pages=408 -->
+- **Titre** : «
+- **Unité** : (En euros)
 
 | Collectivité territoriale | Montant de la part fixe d’accise sur les énergies |
 | --- | --- |
@@ -17841,7 +17828,7 @@ Montant
 III. – Le tableau du dernier alinéa du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est remplacé par le tableau suivant :
 
 <!-- tableau id=p409-t487 pages=409 -->
-«
+- **Titre** : «
 
 | Région | Gazole | Supercarburant sans plomb |
 | --- | --- | --- |
@@ -17867,7 +17854,9 @@ IV. – Au titre des années 2023 à 2026, le montant du droit à compensation d
 <!-- p. 410 -->
 <!-- entete-page: 410 Projet de loi de finances -->
 
-<!-- tableau id=p410-t182 pages=410 unite="(En euros)" -->
+<!-- tableau id=p410-t182 pages=410 -->
+- **Unité** : (En euros)
+
 | Collectivité territoriale | Montant |
 | --- | --- |
 | Auvergne-Rhône-Alpes | 2 772 220 |
@@ -17898,7 +17887,7 @@ V. – Le I de l’article 38 de la loi n° 2015-1785 du 29 décembre 2015 de fi
 5° Le tableau du neuvième alinéa est remplacé par le tableau suivant :
 
 <!-- tableau id=p410-t548 pages=410-411 -->
-«
+- **Titre** : «
 
 | Collectivité territoriale | Pourcentage |
 | --- | --- |
@@ -17933,7 +17922,9 @@ V. – Le I de l’article 38 de la loi n° 2015-1785 du 29 décembre 2015 de fi
 
 VI. – Au titre de l’année 2027, le montant du droit à compensation des collectivités territoriales résultant du transfert de la gestion des aides non surfaciques du Fonds européen agricole pour le développement rural est augmenté d’un montant de 1 010 507 €, réparti selon le tableau suivant :
 
-<!-- tableau id=p411-t642 pages=411-412 unite="(En euros)" -->
+<!-- tableau id=p411-t642 pages=411-412 -->
+- **Unité** : (En euros)
+
 | Collectivité territoriale | Montant |
 | --- | --- |
 | Région Auvergne-Rhône-Alpes | 74 447 |
@@ -18063,7 +18054,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p415-t289 pages=415 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -18075,7 +18066,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p415-t416 pages=415 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -18130,7 +18121,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p416-t379 pages=416 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -18284,7 +18275,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p420-t588 pages=420 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -18296,7 +18287,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p420-t715 pages=420-421 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -18630,7 +18621,9 @@ Sans objet.
 
 I. – Le produit des impositions de toutes natures mentionnées à la colonne B du tableau ci-après et dont le rendement prévisionnel est mentionné à la colonne E est affecté aux bénéficiaires suivants, autres que les collectivités territoriales, leurs établissements publics, les organismes de sécurité sociale et les organismes du secteur public de la communication audiovisuelle, le cas échéant, dans la limite du plafond au titre de 2027 prévu à la colonne F :
 
-<!-- tableau id=p429-t293 pages=429 unite="(En euros)" -->
+<!-- tableau id=p429-t293 pages=429 -->
+- **Unité** : (En euros)
+
 | Ligne | A. Impositions de toutes natures ou ressources affectées (références juridiques) | B. Intitulé de la ressource | C. Bénéficiaire actuel | D. Nouveau bénéficiaire éventuel | E. Rendement prévisionnel en 2027 (*) | F. Plafond d’affectation 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 | Art. L. 313-1 du code de la construction et de l’habitation | Participation des employeurs à l’effort de construction (PEEC) | Action Logement Services | - | 2 025 000 000 | Non plafonnée |
@@ -19049,7 +19042,7 @@ La taxe pour frais de chambre de métiers (TFCM), affectée à CMA France et aux
 - S’agissant de la Contribution unique à la formation professionnelle et à l’alternance (CUFPA) : la Contribution unique à la formation professionnelle et à l’alternance (CUFPA) est composée de deux taxes, la taxe d’apprentissage (TA) et la Contribution à la Formation Professionnelle (CFP), et est affectée à France compétences. Elle est assise sur la masse salariale.
 
 <!-- tableau id=p449-t486 pages=449 -->
-La CUFPA est plafonnée depuis sa création en 2020. Pour autant, le niveau du plafond a toujours été positionné au-dessus du rendement, de manière à ce que le plafond ne soit pas mordant.
+- **Titre** : La CUFPA est plafonnée depuis sa création en 2020. Pour autant, le niveau du plafond a toujours été positionné au-dessus du rendement, de manière à ce que le plafond ne soit pas mordant.
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -20209,10 +20202,8 @@ Le relèvement du plafond est intégralement absorbé par la croissance des cont
 
 Le montant de la dotation budgétaire allouée à l’audiovisuel public en 2027 contribue au redressement des finances publiques tout en tenant compte de l’évolution tendancielle des charges des sociétés de l’audiovisuel public. Ce niveau de concours publics constitue notamment le sous-jacent budgétaire intégré aux contrats d’objectifs et de moyens des entreprises de l’audiovisuel public pour les années 2026 à 2028 actuellement en cours de finalisation.
 
-#### Dotation audiovisuel public via le CCF « Avances à l’audiovisuel public », en millions d’euros
-
 <!-- tableau id=p479-t456 pages=479 -->
-Dotation audiovisuel public via le CCF « Avances à l’audiovisuel public », en millions d’euros
+- **Titre** : Dotation audiovisuel public via le CCF « Avances à l’audiovisuel public », en millions d’euros
 
 |  | LFI 2026 | PLF 2027 | Écart PLF 2027 – LFI 2026 |
 | --- | --- | --- | --- |
@@ -20968,7 +20959,7 @@ Sans objet.
 Création du programme 835 regroupant les fractions d’accise sur les énergies allouées aux régions, départements, au titre des compensations des transferts de compétences, et à divers organismes
 
 <!-- tableau id=p497-t214 pages=497 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -20990,7 +20981,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 Précision des modalités de versement du produit des accises sur les énergies en outre-mer
 
 <!-- tableau id=p497-t462 pages=497 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -21002,7 +20993,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p497-t588 pages=497 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -21567,7 +21558,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p512-t303 pages=512 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -21579,7 +21570,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p512-t430 pages=512 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -21637,10 +21628,8 @@ La mesure se traduit par une baisse nette des ressources de TVA affectées à la
 
 Sans objet.
 
-### 4.3. Description synthétique de la méthode d’évaluation utilisée
-
 <!-- tableau id=p513-t366 pages=513 -->
-4.3. Description synthétique de la méthode d’évaluation utilisée
+- **Titre** : 4.3. Description synthétique de la méthode d’évaluation utilisée
 
 |  |  |
 | --- | --- |
@@ -22048,7 +22037,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p522-t722 pages=522 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22063,7 +22052,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: Projet de loi de finances 523 -->
 
 <!-- tableau id=p523-t154 pages=523 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22444,7 +22433,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p532-t450 pages=532 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22456,7 +22445,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p532-t577 pages=532 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22511,7 +22500,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p533-t501 pages=533 -->
-Augmentation nette (+) ou diminution nette (-) des recettes exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -22716,7 +22705,7 @@ En introduisant des droits d’inscription en CPGE de 270 euros par an (hors bou
 Dépenses budgétaires
 
 <!-- tableau id=p538-t533 pages=538-539 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -22743,7 +22732,7 @@ Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprim
 Recettes fiscales
 
 <!-- tableau id=p539-t302 pages=539 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -23039,7 +23028,7 @@ Or, la dégradation de la situation financière de l’Unédic ne lui permet pas
 En 2022 et 2023, l’orientation favorable du marché de l’emploi dont a bénéficié le régime, ainsi que l’atteinte fin 2022 de la pleine montée en charge de la réforme de l’assurance chômage de 2019-2021 ont conduit à des soldes financiers positifs de respectivement 4,3 milliards d’euros € en 2022 et 1,5 milliards d’euros en 2023 et à des soldes proches de l’équilibre en 2024 et 2025 (Tableau 1). Cette amélioration a permis la reconstitution des fonds propres de l’Unédic, mais reste insuffisant pour disposer du droit d’émettre de nouveaux titres obligataires pour l’année 2027.
 
 <!-- tableau id=p547-t618 pages=547 -->
-Tableau 1 : Recettes et dépenses de l’Unédic pour les années 2023 à 2027 (prévisions de l’Unedic juin 2026)
+- **Titre** : Tableau 1 : Recettes et dépenses de l’Unédic pour les années 2023 à 2027 (prévisions de l’Unedic juin 2026)
 
 | Md€, au 31/12 | 2023 | 2024 | 2025 | 2026 (prév.) | 2027 (prév.) |
 | --- | --- | --- | --- | --- | --- |
@@ -23063,7 +23052,7 @@ Pour 2026, le plafond des émissions de l’Unédic garanti par l’État dans l
 Ces prévisions justifient un plafond de 10 Md€ proposé pour l’autorisation d’octroi de la garantie en 2027.
 
 <!-- tableau id=p548-t301 pages=548 -->
-Tableau 2 : Décomposition de la dette brute de l’Unédic, avec la garantie de l’État pour 2027
+- **Titre** : Tableau 2 : Décomposition de la dette brute de l’Unédic, avec la garantie de l’État pour 2027
 
 | En Md€ | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 (prév.) | 2027 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23073,9 +23062,9 @@ Tableau 2 : Décomposition de la dette brute de l’Unédic, avec la garantie de
 | Trésorerie | 7,7 | 4,1 | 3,7 | 3,7 | 3,9 | 3,7 | 3,7 | 3,7 |
 | Dette nette | 54,6 | 63,6 | 60,7 | 59,3 | 59,4 | 59,2 | 61,5 | 61,4 |
 | Proportion court terme (% dette brute) | 19 % | 12 % | 12 % | 14 % | 20 % | 17 % | 15 % | 7 % |
-<!-- /tableau -->
 
-Source : Unédic. Pour 2027, la trajectoire sous-jacente a été réalisée par l’Unédic. Les montants ont ensuite été ajustés par le Gouvernement sur la compensation versée par l’État à l’Unédic au titre de la suppression des cotisations sociales d’assurance chômage.
+- **Source** : Unédic. Pour 2027, la trajectoire sous-jacente a été réalisée par l’Unédic. Les montants ont ensuite été ajustés par le Gouvernement sur la compensation versée par l’État à l’Unédic au titre de la suppression des cotisations sociales d’assurance chômage.
+<!-- /tableau -->
 
 1 Des écarts peuvent apparaître entre la trajectoire sous-jacente réalisée par les services de l’Unédic et la prévision du Gouvernement compte tenu de différences de modèles, d’hypothèses, de sous-jacents macroéconomiques et de date de mise à jour de la prévision. Le montant de solde financier a été ajusté par le Gouvernement sur la compensation versée par l’État à l’Unédic au titre de la suppression des cotisations sociales d’assurance chômage).
 
@@ -23604,7 +23593,7 @@ Sans objet.
 La mesure permet une réduction des charges financières de la Société des Grands Projets, évaluée à 7 millions d’euros par an environ, soit entre 120 et 180 millions d’euros sur vingt ans. Pour l’État, elle se traduit par un engagement hors bilan correspondant au montant maximal garanti, a priori sans incidence budgétaire.
 
 <!-- tableau id=p564-t206 pages=564 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -23758,7 +23747,7 @@ S’agissant du remboursement par FranceAgriMer des commissions de garantie, il 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p568-t345 pages=568 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -23770,7 +23759,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p568-t472 pages=568 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -24256,7 +24245,7 @@ Cette période transitoire permettra un temps d’adaptation au bénéfice des e
 L’application complète de la réforme est prévue au 1er juillet 2027 avec l’entrée en vigueur du nouveau régime d’invalidité non-professionnelle. Ainsi, la nouvelle procédure s’appliquera à toutes les demandes d’invalidité déposées à compter de cette date pour une entrée dans le nouveau régime et pour la reconnaissance automatique dans ce régime de la situation d’invalidité des agents qui percevaient l’AIT avant cette date (ceux-ci bénéficieront du remplacement de leur AIT par la nouvelle prestation d’invalidité selon la catégorie de l’agent reconnue par la CPAM).
 
 <!-- tableau id=p580-t691 pages=580 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -24271,7 +24260,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: Projet de loi de finances 581 -->
 
 <!-- tableau id=p581-t132 pages=581 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -24342,7 +24331,7 @@ La suppression de l’AIT génère par ailleurs une économie d’environ 6 mill
 Coût de la prestation pour le budget général :
 
 <!-- tableau id=p582-t529 pages=582-583 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -24371,7 +24360,7 @@ En matière de retraite, la diminution du flux de nouveaux pensionnés consécut
 CAS Pensions :
 
 <!-- tableau id=p583-t350 pages=583 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -24436,7 +24425,7 @@ Le surcoût de cotisation supplémentaire unique peut ainsi être estimé à 0,5
 #### 4.2.2. Incidences sur l’emploi public et la charge administrative
 
 <!-- tableau id=p584-t606 pages=584 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Total pour les trois années |
 | --- | --- | --- | --- | --- |
@@ -24703,10 +24692,8 @@ La protection fonctionnelle ainsi instituée bénéficie à tous les agents publ
 
 #### Application dans l’espace :
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p592-t179 pages=592 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -24717,10 +24704,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p592-t297 pages=592 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -24993,7 +24978,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p599-t283 pages=599 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -25005,7 +24990,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p599-t410 pages=599 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -25050,7 +25035,7 @@ Aides personnelles au logement (APL) :
 La revalorisation des paramètres logement qui interviendra le 1er octobre 2026 (paramètres revalorisés à hauteur de 1,15 %) va entraîner une hausse des APL, différenciée selon la situation des ménages.
 
 <!-- tableau id=p600-t323 pages=600 -->
-Pour illustration, des cas-types sont présentés ci-dessous :
+- **Titre** : Pour illustration, des cas-types sont présentés ci-dessous :
 
 | Zone II, hors RLS | Caractéristiques du ménage bénéficiaire › Adultes | Caractéristiques du ménage bénéficiaire › Personnes à charge | Caractéristiques du ménage bénéficiaire › Base ressources annuelle | Caractéristiques du ménage bénéficiaire › Loyer | Impact des revalorisations au 1er octobre 2026 › Aide T1 à T3 2026 | Impact des revalorisations au 1er octobre 2026 › Aide T4 2026 | Impact des revalorisations au 1er octobre 2026 › Impact |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25115,7 +25100,7 @@ Aides personnelles au logement (APL) :
 La non revalorisation des paramètres de dépenses de logement au 1er octobre 2027 représente une économie de 101 millions d’euros en 2027 et 404 millions d’euros en 2028.
 
 <!-- tableau id=p602-t215 pages=602 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -25141,7 +25126,7 @@ Prime d’activité :
 Le taux prévisionnel de revalorisation au 1er avril 2027, en application de l’article L. 161-25 du CSS, qui est retenu pour effectuer les analyses d’impact de la mesure est de 2,3 %.
 
 <!-- tableau id=p602-t642 pages=602 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -25162,7 +25147,7 @@ Sécurité sociale [6]
 Autres administrations publiques [7]
 
 <!-- tableau id=p603-t182 pages=603 -->
-Total pour l’ensemble des APU [4]+[5]+[6]+[7] -332 -995
+- **Titre** : Total pour l’ensemble des APU [4]+[5]+[6]+[7] -332 -995
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -25940,7 +25925,7 @@ La dématérialisation de la propagande électorale devrait permettre une écono
 Au total, le présent article induira donc une moindre dépense de 15,66 millions d’euros en 2027.
 
 <!-- tableau id=p621-t200 pages=621 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -26102,7 +26087,7 @@ La mesure ne modifie ni les enveloppes européennes FEADER ni les règles de cof
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p626-t179 pages=626 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -26114,7 +26099,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p626-t306 pages=626 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -26422,7 +26407,7 @@ Les foyers n’ayant pas fait le choix du bénéfice des APL verront les ressour
 L’incidence de la mesure est estimée à -72 millions d’euros sur le programme 109 « Aide à l’accès au logement » de la mission « Cohésion des territoires » pour 2027, avec une entrée en vigueur au 1er septembre 2027, et -217 millions d’euros en année pleine à compter de 2028.
 
 <!-- tableau id=p634-t264 pages=634 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -26716,10 +26701,8 @@ En 2027, compte tenu du versement à compter du 1er décembre de l’ISSD et du 
 <!-- p. 642 -->
 <!-- entete-page: 642 Projet de loi de finances -->
 
-#### Montants en retenant un taux de cotisation supplémentaire de 7 % (en millions d’euros) :
-
 <!-- tableau id=p642-t182 pages=642 -->
-Montants en retenant un taux de cotisation supplémentaire de 7 % (en millions d’euros) :
+- **Titre** : Montants en retenant un taux de cotisation supplémentaire de 7 % (en millions d’euros) :
 
 |  | 2027 | 2028 | 2029 | 2030 | Coût pérenne (+) ou économie pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -27031,7 +27014,7 @@ Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprim
 Augmentation pérenne (+) ou diminution pérenne (-)
 
 <!-- tableau id=p650-t436 pages=650 -->
-2027 2028 2029
+- **Titre** : 2027 2028 2029
 
 |  |
 | --- |
@@ -27239,7 +27222,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p655-t484 pages=655 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -27251,7 +27234,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p655-t610 pages=655 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -27304,7 +27287,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p656-t554 pages=656-657 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -27627,7 +27610,7 @@ Une disposition légale prononçant la résiliation anticipée des contrats conc
 Cette disposition ne nécessite pas de mesure transitoire.
 
 <!-- tableau id=p665-t236 pages=665 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -27639,7 +27622,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p665-t357 pages=665 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -27692,7 +27675,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p666-t249 pages=666 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | 2030 | Économie cumulée |
 | --- | --- | --- | --- | --- | --- |
@@ -27879,7 +27862,7 @@ Sans objet.
 Les incidences budgétaires sont présentées dans une fourchette avec un pourcentage d’installations dont le tarif ne serait pas modifié à l’issue de la réforme entre 50 % et 20 %.
 
 <!-- tableau id=p670-t511 pages=670 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | 2030 | Coût pérenne (+) ou économie pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -28061,7 +28044,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p675-t179 pages=675 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -28073,7 +28056,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p675-t306 pages=675 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -28130,7 +28113,7 @@ Sans objet.
 Économie estimée de 9 millions d’euros au titre de 2026, 2027 et 2028 puis 7 millions d’euros en 2028 sur le programme 345. Le montant pour 2027 est de 18 millions d’euros et correspond aux économies au titre de 2026 et 2027.
 
 <!-- tableau id=p676-t419 pages=676 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -28383,7 +28366,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p682-t340 pages=682 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Coût pérenne (+) ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -28658,7 +28641,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p690-t667 pages=690-691 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | 2030 | Coût pérenne (+) ou économie pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -28858,7 +28841,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p695-t554 pages=695 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | 2030 | Coût pérenne (+) ou économie pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -29170,7 +29153,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p702-t515 pages=702 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -29182,7 +29165,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p702-t622 pages=702 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -29375,7 +29358,7 @@ Sans objet.
 La disposition s’applique aux reversements intervenant à compter de 2027. L’annuité 2026 du DILICO 1, notifiée par l’arrêté du 28 mai 2026 et versée mensuellement, est expressément préservée. Le nouveau calendrier est applicable à compter de la première annuité de reversement du DILICO 2.
 
 <!-- tableau id=p707-t482 pages=707 -->
-Départements et régions d’outre-mer
+- **Titre** : Départements et régions d’outre-mer
 
 |  |  |
 | --- | --- |
@@ -29436,7 +29419,7 @@ Sans objet.
 #### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p708-t656 pages=708 -->
-Le tableau ci-dessous présente le profil annuel agrégé des reversements des DILICO 1 et 2. Les montants sont exprimés en millions d’euros et arrondis au dixième.
+- **Titre** : Le tableau ci-dessous présente le profil annuel agrégé des reversements des DILICO 1 et 2. Les montants sont exprimés en millions d’euros et arrondis au dixième.
 
 | Année | Droit actuel (en M€) | Dispositif proposé (en M€) | Écart (en M€) |
 | --- | --- | --- | --- |
@@ -29588,7 +29571,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p712-t385 pages=712 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -29600,7 +29583,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p712-t512 pages=712 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -29772,7 +29755,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p716-t278 pages=716 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -29784,7 +29767,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p716-t405 pages=716 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -30457,7 +30440,7 @@ Le fonds CFA contribue à sécuriser les parcours des apprentis en préservant l
 - La suppression des enveloppes régionales génère une économie de 134 millions d’euros.
 
 <!-- tableau id=p731-t687 pages=731 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -30812,7 +30795,7 @@ Sans objet.
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p739-t235 pages=739 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -30824,7 +30807,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p739-t356 pages=739 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -30889,7 +30872,7 @@ La mesure permet une réduction de la dépense au titre du CPF liée à :
 Une fois le transfert réalisé auprès de la Caisse des dépôts et consignations, les frais de gestion de la plateforme VAE seront inférieurs de 0,2 million d’euros par rapport aux versements actuels octroyés à la start-up d’État France VAE (3 millions d’euros). Cette économie résulte de la mutualisation des infrastructures numériques déjà mobilisées par la Caisse des dépôts et consignations dans la gestion du CPF et du Passeport de compétences et sera directement répercutée sur le budget de l’État dès l’année 2027.
 
 <!-- tableau id=p740-t568 pages=740-741 -->
-Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des dépenses budgétaires exprimées en millions d’euros.
 
 |  | 2027 | 2028 | 2029 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |

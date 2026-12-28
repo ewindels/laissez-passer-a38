@@ -85,7 +85,6 @@ générale de l’Aviation civile
 Encart cartographique en partie centrale du document : i  Liaisons radiales et transversales (Métropole) ii  Trafic de passagers et évolution des aéroports français (Métropole et Outre-mer) iii  Trafic de passagers à l’international (volume et évolution) iv   Trafic de passagers avec l’Europe (volume et évolution) DGAC – BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 2 / 24
 
 <!-- p. 4 -->
-<!-- pied-page: DGAC – BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 3 / 24 -->
 
 # INTRODUCTION
 
@@ -134,12 +133,9 @@ Le trafic est affecté au transporteur aérien sous la responsabilité économiq
 Par convention, en France métropolitaine, « Paris » renvoie exclusivement aux aérodromes de Paris-CDG et Paris-Orly ; « Province » renvoie à l’ensemble des autres aérodromes de Métropole (Paris-Le Bourget inclus).
 
 <!-- p. 5 -->
-<!-- pied-page: DGAC – BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 4 / 24 -->
-
-# DÉFINITIONS
 
 <!-- tableau id=p005-t104 pages=5 -->
-DÉFINITIONS
+- **Titre** : DÉFINITIONS
 
 |  |  |
 | --- | --- |
@@ -169,16 +165,13 @@ Abréviations n.s. Donnée(s) non significative(s)
 n.c. Donnée(s) non connue(s)
 
 <!-- p. 6 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 5 / 24 -->
 
 ## 1. FLUX DE TRAFIC
 
 ## 1.1 Synthèses
 
-### 1.1.1 Synthèses globales
-
 <!-- tableau id=p006-t145 pages=6 -->
-1.1.1 Synthèses globales
+- **Titre** : 1.1.1 Synthèses globales
 
 | Faisceau (2025) | Classement | Pax 2025 (millions) | Pax 25/24 | Pax 25/19 | PeqKT (milliards) | PeqKT 25/24 | PeqKT 25/19 | Mvts com. (milliers) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -200,10 +193,8 @@ n.c. Donnée(s) non connue(s)
 | Trafic total France |  | 183,02 | 2,8% | 2,0% | 551,22 | 3,6% | 1,4% | 1 508,9 |
 <!-- /tableau -->
 
-### 1.1.2 Répartition du trafic France - International (par continent OACI)
-
 <!-- tableau id=p006-t449 pages=6 -->
-1.1.2 Répartition du trafic France - International (par continent OACI)
+- **Titre** : 1.1.2 Répartition du trafic France - International (par continent OACI)
 
 | Continent OACI (2025) | Pax 2025 (millions) | Pax 25/24 | Pax 25/19 | PeqKT (milliards) | PeqKT 25/24 | PeqKT 25/19 | Mvts com. (milliers) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -215,10 +206,8 @@ n.c. Donnée(s) non connue(s)
 | TOTAL | 156,04 | 3,6% | 7,3% | 490,62 | 3,8% | 2,2% | 1 208,1 |
 <!-- /tableau -->
 
-### 1.1.3 Répartition du trafic France - International : UE et EEE
-
 <!-- tableau id=p006-t617 pages=6 -->
-1.1.3 Répartition du trafic France - International : UE et EEE
+- **Titre** : 1.1.3 Répartition du trafic France - International : UE et EEE
 
 | 2025 | Pax 2025 (millions) | Pax 25/24 | Pax 25/19 | PeqKT (milliards) | PeqKT 25/24 | PeqKT 25/19 | Mvts com. (milliers) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -233,14 +222,11 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 6 / 24 -->
 
 ## 1.2 TRAFIC INTÉRIEUR
 
-### 1.2.1 Métropole : liaisons radiales
-
 <!-- tableau id=p007-t130 pages=7 -->
-1.2.1 Métropole : liaisons radiales
+- **Titre** : 1.2.1 Métropole : liaisons radiales
 
 | Trafic 2025 ville à ville (dans les 2 sens) | + | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -273,12 +259,9 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 7 / 24 -->
-
-### 1.2.2 Métropole : liaisons transversales
 
 <!-- tableau id=p008-t086 pages=8-9 -->
-1.2.2 Métropole : liaisons transversales
+- **Titre** : 1.2.2 Métropole : liaisons transversales
 
 | Trafic 2025 ville à ville (dans les 2 sens) | + | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -385,15 +368,11 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 8 / 24 -->
 
 <!-- p. 10 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 9 / 24 -->
-
-### 1.2.3 Liaisons Métropole - Outre-Mer
 
 <!-- tableau id=p010-t094 pages=10 -->
-1.2.3 Liaisons Métropole - Outre-Mer
+- **Titre** : 1.2.3 Liaisons Métropole - Outre-Mer
 
 | Trafic 2025 ville à ville (dans les 2 sens) | + | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -413,12 +392,9 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 10 / 24 -->
-
-### 1.2.4 Outre-Mer : liaisons intérieures
 
 <!-- tableau id=p011-t090 pages=11 -->
-1.2.4 Outre-Mer : liaisons intérieures
+- **Titre** : 1.2.4 Outre-Mer : liaisons intérieures
 
 | Trafic 2025 ville à ville (dans les 2 sens) | + | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & Poste (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -465,16 +441,13 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 11 / 24 -->
 
 ## 1.3 TRAFIC INTERNATIONAL
 
 ### 1.3.1 Liaisons Métropole - International (par continent OACI)
 
-#### * Afrique
-
 <!-- tableau id=p012-t150 pages=12 -->
-* Afrique
+- **Titre** : * Afrique
 
 | Pays 2025 | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & P. (t) | dont Fret & P. départ (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -511,10 +484,8 @@ n.c. Donnée(s) non connue(s)
 | TOTAL | 25 783 292 | 6,2% | 31,9% | 162 673 | 78 436 | 179 950 |
 <!-- /tableau -->
 
-#### * Océanie
-
 <!-- tableau id=p012-t677 pages=12 -->
-* Océanie
+- **Titre** : * Océanie
 
 | Pays 2025 | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & P. (t) | dont Fret & P. départ (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -524,12 +495,9 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 12 / 24 -->
-
-#### * Amérique
 
 <!-- tableau id=p013-t085 pages=13 -->
-* Amérique
+- **Titre** : * Amérique
 
 | Pays 2025 | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & P. (t) | dont Fret & P. départ (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -551,10 +519,8 @@ n.c. Donnée(s) non connue(s)
 | TOTAL | 16 634 781 | 3,1% | 6,1% | 490 148 | 320 591 | 72 454 |
 <!-- /tableau -->
 
-#### * Asie
-
 <!-- tableau id=p013-t404 pages=13 -->
-* Asie
+- **Titre** : * Asie
 
 | Pays 2025 | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & P. (t) | dont Fret & P. départ (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -585,29 +551,23 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 i -->
 
 ### Liaisons radiales
 
 ### Liaisons transversales
 
 <!-- p. 16 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 iii -->
 
 ### Trafic de passagers à l’international
 
 <!-- p. 17 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 iv -->
 
 ### Trafic de passagers avec l’Europe
 
 <!-- p. 18 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 13 / 24 -->
-
-#### * Europe
 
 <!-- tableau id=p018-t085 pages=18 -->
-* Europe
+- **Titre** : * Europe
 
 | Pays 2025 | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & P. (t) | dont Fret & P. départ (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -658,12 +618,9 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 14 / 24 -->
-
-### 1.3.2 Liaisons Outre-Mer - International (par continent OACI)
 
 <!-- tableau id=p019-t086 pages=19 -->
-1.3.2 Liaisons Outre-Mer - International (par continent OACI)
+- **Titre** : 1.3.2 Liaisons Outre-Mer - International (par continent OACI)
 
 | Continent OACI (2025) | Pays | Pax 2025 | Pax 25/24 | Pax 25/19 | Fret & P. (t) | dont Fret & P. départ (t) | Dessertes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -700,14 +657,11 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 15 / 24 -->
 
 ## 2. AÉROPORTS
 
-## 2.1 Synthèse
-
 <!-- tableau id=p020-t121 pages=20 -->
-2.1 Synthèse
+- **Titre** : 2.1 Synthèse
 
 | Aéroports de : | Pax totaux | Pax tot 25/24 | Pax tot 25/19 | Pax locaux | dont pax internationaux | Fret & Poste (t) | Mvts com. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -719,10 +673,8 @@ n.c. Donnée(s) non connue(s)
 
 ## 2.2 Aéroports de Métropole
 
-### 2.2.1 Trafic passagers/fret/poste
-
 <!-- tableau id=p020-t310 pages=20-21 -->
-2.2.1 Trafic passagers/fret/poste
+- **Titre** : 2.2.1 Trafic passagers/fret/poste
 
 | Aéroport (2025) | UDT | UDT 25/24 | UDT 25/19 | Pax totaux | Fret & Poste (t) | Mvts com. | Mvts non com. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,12 +738,9 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 16 / 24 -->
-
-### 2.2.2 Trafic passagers (détails)
 
 <!-- tableau id=p021-t515 pages=21-22 -->
-2.2.2 Trafic passagers (détails)
+- **Titre** : 2.2.2 Trafic passagers (détails)
 
 | Aéroport (2025) | Pax totaux | Pax tot 25/24 | Pax tot. 25/19 | Pax locaux | dont pax internationaux | Pax transit | Corresp. départ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -853,17 +802,13 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 17 / 24 -->
 
 <!-- p. 23 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 18 / 24 -->
 
 ## 2.3 Aéroports d'Outre-Mer
 
-### 2.3.1 Trafic passagers/fret/poste Outre-Mer
-
 <!-- tableau id=p023-t119 pages=23-24 -->
-2.3.1 Trafic passagers/fret/poste Outre-Mer
+- **Titre** : 2.3.1 Trafic passagers/fret/poste Outre-Mer
 
 | Aéroport (2025) | UDT | UDT 25/24 | UDT 25/19 | Pax totaux | Fret & Poste (t) | Mvts com. | Mvts non com. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -918,12 +863,9 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 19 / 24 -->
-
-### 2.3.2 Trafic passagers Outre-Mer (détails)
 
 <!-- tableau id=p024-t197 pages=24-25 -->
-2.3.2 Trafic passagers Outre-Mer (détails)
+- **Titre** : 2.3.2 Trafic passagers Outre-Mer (détails)
 
 | Aéroport (2025) | Pax totaux | Pax tot 25/24 | Pax tot 25/19 | Pax locaux | dont pax internationaux | Pax transit | Corresp. départ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -977,17 +919,13 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 20 / 24 -->
 
 <!-- p. 26 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 21 / 24 -->
 
 ## 3. TRANSPORTEURS
 
-## 3.1 Activité en France des transporteurs français
-
 <!-- tableau id=p026-t121 pages=26 -->
-3.1 Activité en France des transporteurs français
+- **Titre** : 3.1 Activité en France des transporteurs français
 
 | Transporteur (2025) | UDT | UDT 25/24 | UDT 25/19 | Pax | dont internat. | PKT (millions) | Fret & Poste (t) | TKT (millions) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1037,12 +975,9 @@ n.c. Donnée(s) non connue(s)
 (*) m.c. = marque commerciale : marque commune sous laquelle sont commercialisés les vols de différentes compagnies aériennes
 
 <!-- p. 27 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 22 / 24 -->
-
-## 3.2 Activité en France des transporteurs étrangers
 
 <!-- tableau id=p027-t088 pages=27-28 -->
-3.2 Activité en France des transporteurs étrangers
+- **Titre** : 3.2 Activité en France des transporteurs étrangers
 
 | Transporteur (2025) | UDT | UDT 25/24 | UDT 25/19 | Pax | dont internat. | PKT (millions) | Fret & Poste (t) | TKT (millions) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,17 +1089,13 @@ n.c. Donnée(s) non connue(s)
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 23 / 24 -->
 
 <!-- p. 29 -->
-<!-- pied-page: DGAC - BULLETIN STATISTIQUE - TRAFIC AÉRIEN COMMERCIAL 2025 24 / 24 -->
 
 ## 3.3 RÉPARTITION PAVILLONS
 
-### 3.3.1 Répartition selon région OACI et de l'escale (Passagers et PKT)
-
 <!-- tableau id=p029-t105 pages=29 -->
-3.3.1 Répartition selon région OACI et de l'escale (Passagers et PKT)
+- **Titre** : 3.3.1 Répartition selon région OACI et de l'escale (Passagers et PKT)
 
 | Région OACI de l'escale (2025) | Pax (millions) › Pav. Fr. | Pax (millions) › Pav. Etr. | Pax 2025/2024 › Pav. Fr. | Pax 2025/2024 › Pav. Etr. | PKT (milliards) › Pav. Fr. | PKT (milliards) › Pav. Etr. | PKT 2025/2024 › Pav. Fr. | PKT 2025/2024 › Pav. Etr. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,10 +1109,8 @@ n.c. Donnée(s) non connue(s)
 | TOTAL | 183,02 |  | 2,8% |  | 439,89 |  | 4,4% |  |
 <!-- /tableau -->
 
-### 3.3.2 Répartition selon région OACI de l'escale (Fret et TKT)
-
 <!-- tableau id=p029-t270 pages=29 -->
-3.3.2 Répartition selon région OACI de l'escale (Fret et TKT)
+- **Titre** : 3.3.2 Répartition selon région OACI de l'escale (Fret et TKT)
 
 | Région OACI de l'escale | Fret & Poste (Mt) › Pav. Fr. | Fret & Poste (Mt) › Pav. Etr. | F. & P. 2025/2024 › Pav. Fr. | F. & P. 2025/2024 › Pav. Etr. | TKT (milliards) › Pav. Fr. | TKT (milliards) › Pav. Etr. | TKT 2025/2024 › Pav. Fr. | TKT 2025/2024 › Pav. Etr. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1195,10 +1124,8 @@ n.c. Donnée(s) non connue(s)
 | TOTAL | 2,23 |  | -0,2% |  | 11,13 |  | 0,5% |  |
 <!-- /tableau -->
 
-### 3.3.3 Répartition selon faisceau (Passagers et PKT)
-
 <!-- tableau id=p029-t444 pages=29 -->
-3.3.3 Répartition selon faisceau (Passagers et PKT)
+- **Titre** : 3.3.3 Répartition selon faisceau (Passagers et PKT)
 
 | Faisceau (2025) | Pax (millions) › Total | Pax (millions) › dt pav. Fr | Pax (millions) › dt pav. Etr | Pax (millions) › Part 2025 pav. Fr | Pax (millions) › Part 2024 pav. Fr | PKT (milliards) › Total | PKT (milliards) › dt pav. Fr | PKT (milliards) › dt pav. Etr | PKT (milliards) › Part 2025 pav. Fr | PKT (milliards) › Part 2024 pav. Fr |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1213,10 +1140,8 @@ n.c. Donnée(s) non connue(s)
 | TOTAL | 183,02 | 69,77 | 113,24 | 38,1% | 37,5% | 439,89 | 218,64 | 221,25 | 49,7% | 49,8% |
 <!-- /tableau -->
 
-### 3.3.4 Répartition selon faisceau (Fret et TKT)
-
 <!-- tableau id=p029-t630 pages=29 -->
-3.3.4 Répartition selon faisceau (Fret et TKT)
+- **Titre** : 3.3.4 Répartition selon faisceau (Fret et TKT)
 
 | Faisceau (2025) | Fret & Poste (Mt) › Total | Fret & Poste (Mt) › dt pav. Fr | Fret & Poste (Mt) › dt pav. Etr | Fret & Poste (Mt) › Part 2025 pav. Fr | Fret & Poste (Mt) › Part 2024 pav. Fr | TKT (milliards) › Total | TKT (milliards) › dt pav. Fr | TKT (milliards) › dt pav. Etr | TKT (milliards) › Part 2025 pav. Fr | TKT (milliards) › Part 2024 pav. Fr |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

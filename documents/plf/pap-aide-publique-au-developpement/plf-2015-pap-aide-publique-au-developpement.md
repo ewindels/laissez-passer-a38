@@ -112,10 +112,9 @@ La mission « Aide publique au développement » est interministérielle. Elle r
 
 La contribution française à l’aide européenne et à l’aide multilatérale participe de l’effort international de lutte contre la pauvreté au travers notamment des contributions au Fonds européen de développement (FED), aux fonds concessionnels des institutions financières internationales (fonds de la Banque mondiale et de la Banque africaine de développement notamment), aux fonds des Nations unies comme le HCR (Haut-Commissariat aux réfugiés) ou aux organisations de la Francophonie. La mise en œuvre des objectifs et des stratégies sectorielles adoptées par le CICID de juillet 2013 et réaffirmés par la loi de juillet 2014 ainsi que la recherche d’une cohérence d’ensemble de la mission « Aide publique au développement » conduit les ministères concernés à se coordonner, en particulier au sein du co-secrétariat du CICID. Les positions françaises en matière de développement au sein des instances européennes et de l’OCDE sont préparées sous la coordination du Secrétariat général des affaires européennes (SGAE), placé sous l’autorité du Premier ministre.
 
-### ÉVOLUTION DES CRÉDITS POUR 2015-2017
-
-<!-- tableau id=p009-t326 pages=9 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS POUR 2015-2017
+<!-- tableau id=p009-t326 pages=9 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2015-2017
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2014 au format 2015 (1) CP | PLF 2015 CP | 2016 CP | 2017 CP |
 | --- | --- | --- | --- | --- |
@@ -150,7 +149,7 @@ S’agissant du programme 209, l’indicateur retenu, intitulé « Concentration
 ### Indicateur P209.3.1 : Concentration des subventions
 
 <!-- tableau id=p010-t633 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -267,7 +266,7 @@ S'assurer que les crédits affectés aux banques et aux fonds multilatéraux son
 ### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p016-t560 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -320,7 +319,7 @@ Le renforcement de l'efficacité des politiques d’APD fait l’objet d’une a
 ### INDICATEUR 2.1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat
 
 <!-- tableau id=p018-t160 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -338,7 +337,7 @@ L’effet de levier en 2012 et 2013 est lié à une croissance des prêts souver
 ### INDICATEUR 2.2 : Capacité de l’AFD, de la Banque mondiale et du FASEP à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p018-t491 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,10 +364,8 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -378,10 +375,8 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 | Total |  | 7 160 000 | 677 304 541 | 35 000 000 | 719 464 541 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t428 pages=20 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -396,10 +391,8 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -409,10 +402,8 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 | Total |  | 6 906 400 | 463 868 337 | 1 889 346 018 | 2 360 120 755 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t428 pages=21 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -425,10 +416,8 @@ Le sous-indicateur relatif à l’AFD figure dans le contrat d’objectifs et de
 <!-- p. 22 -->
 <!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p022-t237 pages=22 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -451,10 +440,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p023-t342 pages=23 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p023-t342 pages=23 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -473,10 +461,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p024-t221 pages=24 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -491,10 +477,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p025-t196 pages=25 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -547,10 +531,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 1 059 000 000 1 008 588 625 841 920 285 4 074 257 005
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p025-t535 pages=25 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -563,7 +545,7 @@ Compte-tenu de nombreux engagements pluriannuels (s’agissant des fonds multila
 <!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p026-t152 pages=26 -->
-Prévision de couverture sur les prochains exercices des engagements restants à couvrir au 31 décembre 2015
+- **Titre** : Prévision de couverture sur les prochains exercices des engagements restants à couvrir au 31 décembre 2015
 
 | En M€ | Durée résiduelle des engagements au 31/12/2015 | AE restant à couvrir au 31/12/15 | 2016 | 2017 | Estimation CP 2018-2021 | Estimation CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -598,7 +580,7 @@ Prévision de couverture sur les prochains exercices des engagements restants à
 ### ACTION n° 01 Aide économique et financière multilatérale
 
 <!-- tableau id=p027-t213 pages=27 -->
-39,8 %
+- **Titre** : 39,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -738,7 +720,7 @@ En mai 2010, la France a soutenu le triplement du capital de la Banque africaine
 Fonds international de développement agricole (FIDA) : 35 M€ d’AE et 11,6 M€ de CP Le FIDA est une institution financière internationale fondée en 1977, à l’initiative des États membres de l’Organisation des pays exportateurs de pétrole (OPEP). Il est rattaché au système des Nations unies et a pour objectif de lutter contre la pauvreté et la faim en milieu rural. Ses objectifs stratégiques sont d’améliorer la sécurité alimentaire et nutritionnelle des populations rurales pauvres, d’accroître leurs revenus et de renforcer leurs capacités de résilience aux chocs. Le FIDA a mobilisé 15 Mds USD depuis sa création et 22 Mds USD de cofinancements, pour financer plus de 900 programmes et projets. Entre 2013 et 2015, le FIDA aura consacré environ 3 Mds USD à l'éradication de la pauvreté. La France a réaffirmé son soutien à l’institution dans le cadre de la neuvième reconstitution en prévoyant une contribution stable de 35 M€ pour la période 2013-2015 et fait partie des dix premiers contributeurs du FIDA. En contrepartie de sa contribution, la France a obtenu un renforcement de la part de l’Afrique dans le cadre de la modification du système d’allocation des ressources que le FIDA a mis en en place. En tant que seule institution internationale de financement spécialisée dans la lutte contre la pauvreté rurale et dont les opérations ciblent spécifiquement les populations pauvres en zones rurales, régions souvent délaissées par les autres institutions, le FIDA assure un mandat unique et permet notamment la réalisation de nombreux projets en Afrique subsaharienne (58 % de ses interventions en 2012 et 53 % en 2011). Il est prévu en PLF 2015 un montant de 11,6 M€ en CP correspondant à la troisième échéance de notre engagement. Les négociations pour la 10ème reconstitution des ressources du FIDA sont actuellement en cours. La France prévoit de maintenir une contribution de 35 M€ sur trois ans (2016-2018), les AE correspondantes devant être engagées en 2015. ACTION n° 02 Aide économique et financière bilatérale
 
 <!-- tableau id=p034-t482 pages=34 -->
-60,2 %
+- **Titre** : 60,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -817,10 +799,8 @@ La France s’est engagée à soutenir le renforcement des capacités commercial
 <!-- p. 40 -->
 <!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ACTION n° 03 Traitement de la dette des pays pauvres
-
 <!-- tableau id=p040-t159 pages=40 -->
-ACTION n° 03 Traitement de la dette des pays pauvres
+- **Titre** : ACTION n° 03 Traitement de la dette des pays pauvres
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -944,10 +924,9 @@ Le programme 110 « Aide économique et financière au développement » support
 <!-- p. 44 -->
 <!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p044-t157 pages=44 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p044-t157 pages=44 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -956,10 +935,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 03 - Traitement de la dette des pays pauvres | 107 347 |  | \+1 168 | 108 515 | \+1,1 % |
 | Total | 1 059 000 |  | \+4 497 | 1 063 497 | \+0,4 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p044-t291 pages=44 unite="(en milliers d’euros)" -->
+<!-- tableau id=p044-t291 pages=44 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -4 497 |
@@ -972,10 +953,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p044-t484 pages=44 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -984,10 +963,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | NON |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p044-t569 pages=44 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -1060,10 +1037,8 @@ Ces contributions à l’action européenne et multilatérale représentent une 
 <!-- p. 50 -->
 <!-- entete-page: 50 Solidarité à l’égard des pays en développement Programme n° 209 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p050-t176 pages=50 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -1096,7 +1071,7 @@ La lutte contre la pauvreté et la réduction des inégalités sont au centre de
 ### INDICATEUR 1.1 : Lutter contre la pauvreté et réduire les inégalités
 
 <!-- tableau id=p052-t289 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1189,7 +1164,7 @@ Les bouleversements entraînés par la mondialisation ont changé les enjeux de 
 ### INDICATEUR 2.1 : Préserver les biens publics mondiaux
 
 <!-- tableau id=p054-t661 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1274,7 +1249,7 @@ L’efficacité de notre coopération nécessite une approche partenariale, adap
 ### INDICATEUR 4.1 : Renforcer les partenariats
 
 <!-- tableau id=p056-t595 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1322,10 +1297,8 @@ L'action de la Délégation pour l'action extérieure des collectivités territo
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t254 pages=58 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1337,10 +1310,8 @@ L'action de la Délégation pour l'action extérieure des collectivités territo
 | Total |  | 201 792 732 | 30 890 249 | 1 545 590 974 | 1 778 273 955 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t446 pages=58 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1357,10 +1328,8 @@ L'action de la Délégation pour l'action extérieure des collectivités territo
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1372,10 +1341,8 @@ L'action de la Délégation pour l'action extérieure des collectivités territo
 | Total |  | 206 163 873 | 30 963 169 | 1 566 216 257 | 1 803 343 299 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t446 pages=59 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1390,10 +1357,8 @@ L'action de la Délégation pour l'action extérieure des collectivités territo
 <!-- p. 60 -->
 <!-- entete-page: 60 Solidarité à l’égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1417,10 +1382,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p061-t221 pages=61 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1448,7 +1411,7 @@ La décision n°2 du CICID du 31 juillet 2013 supprime la zone de solidarité pr
 Il intervient dans les domaines d’intervention prioritaires suivants : gouvernance, droits de l’Homme et État de droit, justice et sécurité, aménagement du territoire. Les secteurs enseignement supérieur et recherche, culture et francophonie comme thématiques transversales de notre politique de développement, ont davantage vocation à être prises en compte dans des projets mobilisateurs ou régionaux. L’axe transversal « Genre et développement » doit être envisagé et privilégié lors de l’élaboration de tout projet. Évolution et répartition des crédits du FSP
 
 <!-- tableau id=p062-t240 pages=62 -->
-L’évolution des crédits des projets FSP se présente comme suit depuis 2011 :
+- **Titre** : L’évolution des crédits des projets FSP se présente comme suit depuis 2011 :
 
 |  | LFI 2011 | LFI 2012 | LFI 2013 | LFI 2014 | PLF 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1456,10 +1419,8 @@ L’évolution des crédits des projets FSP se présente comme suit depuis 2011 
 | CP en € | 78 312 251 | 62 472 000 | 55 044 000 | 47 650 000 | 34 731 705 |
 <!-- /tableau -->
 
-### La répartition par région et secteurs d’intervention des projets FSP depuis 2011 en AE (données d’exécution) est la suivante :
-
 <!-- tableau id=p062-t334 pages=62 -->
-La répartition par région et secteurs d’intervention des projets FSP depuis 2011 en AE (données d’exécution) est la suivante :
+- **Titre** : La répartition par région et secteurs d’intervention des projets FSP depuis 2011 en AE (données d’exécution) est la suivante :
 
 |  | 2011 | % | 2012 | % | 2013 | % | 2014** | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1511,10 +1472,8 @@ Outre les subventions projets, l’AFD met également en œuvre, à partir de re
 <!-- p. 64 -->
 <!-- entete-page: 64 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p064-t143 pages=64 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1527,10 +1486,8 @@ DÉPENSES DE PERSONNEL
 | Total | 2 162 |  |  | -50 | -49 | 2 063 | 201 792 732 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p064-t344 pages=64 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -1588,7 +1545,7 @@ Le plafond d’emplois de l’année 2015 est diminué de 306 ETPT, au titre : -
 <!-- /tableau -->
 
 <!-- tableau id=p065-t546 pages=65 -->
-2 - Schéma d'emplois
+- **Titre** : 2 - Schéma d'emplois
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1600,7 +1557,7 @@ Le plafond d’emplois de l’année 2015 est diminué de 306 ETPT, au titre : -
 <!-- /tableau -->
 
 <!-- tableau id=p065-t647 pages=65 -->
-3 - Correction technique du plafond (-100 ETPT)
+- **Titre** : 3 - Correction technique du plafond (-100 ETPT)
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1615,7 +1572,7 @@ Le plafond d’emplois de l’année 2015 est diminué de 306 ETPT, au titre : -
 <!-- entete-page: 66 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p066-t130 pages=66 -->
-4 - mesures de périmètre (-2 ETPT)
+- **Titre** : 4 - mesures de périmètre (-2 ETPT)
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1627,7 +1584,7 @@ Le plafond d’emplois de l’année 2015 est diminué de 306 ETPT, au titre : -
 <!-- /tableau -->
 
 <!-- tableau id=p066-t231 pages=66 -->
-5 - transferts (38 ETPT)
+- **Titre** : 5 - transferts (38 ETPT)
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1639,7 +1596,7 @@ Le plafond d’emplois de l’année 2015 est diminué de 306 ETPT, au titre : -
 <!-- /tableau -->
 
 <!-- tableau id=p066-t333 pages=66 -->
-6 - PLAFOND 2015
+- **Titre** : 6 - PLAFOND 2015
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1688,10 +1645,8 @@ La répartition de la masse salariale par programme se fonde sur la ventilation 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p067-t343 pages=67 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -1706,10 +1661,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les personnels relevant des catégories G3 « CDD et volontaires internationaux » pouvant être affectés soit en administration centrale, soit à l'étranger, il n'est pas possible de les ventiler selon cet axe en prévision. Ils sont donc inscrits dans la rubrique « Autres ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p067-t548 pages=67 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1736,7 +1689,7 @@ Ces établissements disposent de deux types de personnels : - des personnels exp
 INDICATEUR DE PERFORMANCE 4.2.1.
 
 <!-- tableau id=p069-t220 pages=69 -->
-CIBLE 2017
+- **Titre** : CIBLE 2017
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1747,10 +1700,8 @@ CIBLE 2017
 
 Observations La prévision actualisée 2014, ainsi que celle de 2015 et de la cible 2017 prennent en compte les objectifs du schéma d'emplois ministériel du prochain budget triennal (réduction de 450 ETP sur les 3 prochaines années). Le nombre de gérants supprimés est proportionnellement identique aux suppressions totales. Cela explique le maintien du ratio en 2015 dans un contexte où, de surcroît le passage à SIRHIUS nécessitera dans un premier temps le renforcement de l’équipe des agents affectés à la mise en place du nouveau système combiné de gestion et de paye.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p069-t536 pages=69 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Socle Exécution 2014 retraitée Prévision Exécution 2014 hors CAS Pensions Impact des mesures de transferts et de périmètre 2014-2015 Débasage de dépenses au profil atypique › Impact du schéma d'emplois EAP schéma d'emplois 2014 Schéma d'emplois 2015 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions › Socle Exécution 2014 retraitée Prévision Exécution 2014 hors CAS Pensions Impact des mesures de transferts et de périmètre 2014-2015 Débasage de dépenses au profil atypique › Impact du schéma d'emplois EAP schéma d'emplois 2014 Schéma d'emplois 2015 | (en millions d’euros) › 181,3 181,1 0 0,2 › -3,3 -1,7 -1,6 |
 | --- | --- | --- |
@@ -1767,10 +1718,8 @@ Observations La prévision actualisée 2014, ainsi que celle de 2015 et de la ci
 
 Le socle de l’exécution 2014 hors CAS Pensions du programme 209 tient compte du rebasage de dépenses au profil atypique, parmi lesquelles la garantie individuelle du pouvoir d’achat et le compte épargne-temps, pour un total de 0,19 M€. La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond au rebasage de 0,08 M€ au titre du compte épargne-temps.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p070-t237 pages=70 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -1806,10 +1755,8 @@ La gestion de la carrière des agents ainsi que des mouvements est opérée au n
 <!-- p. 71 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 71 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p071-t150 pages=71 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -1823,10 +1770,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la contribution employeur au CAS pensions s’élève à 168,45 M€ pour l’ensemble des programmes du périmètre ministériel, dont 139,4 M€ au titre des personnels civils et ATI et 29,05 M€ au titre des personnels militaires. S’agissant du programme 209, le montant de la contribution employeur au CAS pensions s’élève à 24,7 M€ au titre des personnels civils et ATI.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p071-t340 pages=71 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -1845,7 +1790,9 @@ Les montants figurant dans la rubrique « Autres » correspondent à des prestat
 
 L’intégralité des crédits d’action sociale pour le périmètre du MAE est imputée et justifiée sur le programme 105 « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’État ». SUBVENTIONS AUX OPÉRATEURS
 
-<!-- tableau id=p071-t652 pages=71 unite="(en milliers d’euros)" -->
+<!-- tableau id=p071-t652 pages=71 -->
+- **Unité** : (en milliers d’euros)
+
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
 | CAMPUS FRANCE - Agence de promotion des formations et des échanges éducatifs et scientifiques (EGIDE + Campus France) (P185) | 9 497 | 9 497 |
@@ -1858,20 +1805,16 @@ L’intégralité des crédits d’action sociale pour le périmètre du MAE est
 <!-- p. 72 -->
 <!-- entete-page: 72 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p072-t170 pages=72 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 985 077 756 |  | 1 595 919 261 | 1 534 428 517 | 1 046 568 500 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p072-t313 pages=72 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -1882,10 +1825,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 1 554 807 770 | 312 076 832 | 312 181 870 | 443 983 251 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p072-t535 pages=72 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -1902,7 +1843,7 @@ Les engagements non couverts par des CP de l’année en cours correspondent pou
 ### ACTION n° 02 Coopération bilatérale
 
 <!-- tableau id=p073-t213 pages=73 -->
-32,9 %
+- **Titre** : 32,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1926,10 +1867,8 @@ Cette action regroupe l’ensemble de la coopération bilatérale du programme 2
 | Total | 584 259 663 | 557 084 323 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p073-t675 pages=73 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2128,7 +2067,7 @@ CFI travaille au développement des médias du Sud (télévisions, nouveaux méd
 Depuis 2011, les actions de CFI ont été renforcées dans les pays du Maghreb et du pourtour méditerranéen. CFI contribue également à soutenir les professionnels, la société civile et les initiatives fragilisés et/ou menacés par la crise dans leur pays. La coopération de CFI dans ce domaine s’inscrit dans une volonté de l’État de consolider l’appui à la société civile, de soutenir l’émergence de la société de l’information et la libéralisation du paysage audiovisuel et d’accompagner les pays dans leur développement démocratique et technologique. ACTION n° 05 Coopération multilatérale
 
 <!-- tableau id=p081-t321 pages=81 -->
-16,2 %
+- **Titre** : 16,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2153,10 +2092,8 @@ La France mène une politique active pour développer la francophonie multilaté
 <!-- p. 82 -->
 <!-- entete-page: 82 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p082-t149 pages=82 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2179,10 +2116,8 @@ La société de valorisation foncière et immobilière (SOVAFIM), détenue par l
 
 Le loyer annuel s’établit à 5,212 M€ en base 2008. Le contrat de location prévoit que le loyer est indexé chaque année sur l’indice national du coût de la construction. La budgétisation en autorisations d’engagement (AE) a été effectuée en 2010, à hauteur de 52 M€ en loi de finances initiale. Les décaissements sont effectués sur une base annuelle.
 
-### DEPENSES D’INTERVENTION
-
 <!-- tableau id=p082-t504 pages=82 -->
-DEPENSES D’INTERVENTION
+- **Titre** : DEPENSES D’INTERVENTION
 
 | Rubriques de JPE | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2225,7 +2160,7 @@ Contributions au Fonds mondial de lutte contre le Sida, la tuberculose et le pal
 ### ACTION n° 07 Coopération communautaire
 
 <!-- tableau id=p085-t159 pages=85 -->
-39,6 %
+- **Titre** : 39,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2289,10 +2224,9 @@ Les projets menés et les actions engagées dans le cadre de la politique de co-
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p088-t234 pages=88 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p088-t234 pages=88 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2304,10 +2238,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p088-t428 pages=88 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2321,10 +2253,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p088-t615 pages=88 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2363,10 +2293,9 @@ Le GIP ESTHER est constitué par l’État, la Fédération hospitalière franç
 
 Conformément à l’article 13 de la loi n°2014-773 du 7 juillet 2014 d’orientation et de programmation relative à la politique de développement et de solidarité internationale, il est prévu, à compter de janvier 2015, que le GIP ESTHER fusionne avec d’autres opérateurs d’expertise, pour former l’Agence française d’expertise technique internationale (AFETI). Les modalités de constitution de l’AFETI sont en cours de définition, le gouvernement ayant nommé M. Jean-Christophe Donnelier délégué interministériel à la coopération technique internationale, avec notamment pour mission de mettre en œuvre l’AFETI. Aucune décision n’a été prise pour le moment sur le statut ou non d’opérateur de l’AFETI.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p090-t266 pages=90 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p090-t266 pages=90 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2380,7 +2309,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p090-t454 pages=90 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2397,7 +2326,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p090-t644 pages=90 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2418,8 +2347,9 @@ L’enveloppe « personnel » comporte les comptes 63 et 64. Les « autres subve
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p091-t320 pages=91 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p091-t320 pages=91 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2428,10 +2358,8 @@ Avertissement : Les dépenses 2014 présentées par destination n’incluent pas
 
 Les charges non décaissables ont été déduites du fonctionnement pour un montant de 72 k€ correspondant aux dotations aux provisions et amortissements.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p091-t431 pages=91 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2458,7 +2386,7 @@ AFFAIRES ÉTRANGÈRES
 MISSION AIDE PUBLIQUE AU DÉVELOPPEMENT MISSION ACTION EXTÉRIEURE DE L’ETAT
 
 <!-- tableau id=p092-t369 pages=92 -->
-P209 Solidarité à l’égard des pays en développement
+- **Titre** : P209 Solidarité à l’égard des pays en développement
 
 |  |
 | --- |
@@ -2485,10 +2413,9 @@ Le programme 209 reçoit des déversements des actions « support » du programm
 <!-- p. 93 -->
 <!-- entete-page: PLF 2015 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 93 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p093-t157 pages=93 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p093-t157 pages=93 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2499,10 +2426,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 09 - Actions de co-développement |  |  |  |  | non dotée en crédits directs |
 | Total | 1 756 601 | 0 | \+76 652 | 1 833 252 | \+4,4 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p093-t338 pages=93 unite="(en milliers d’euros)" -->
+<!-- tableau id=p093-t338 pages=93 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -76 652 |
@@ -2515,10 +2444,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
-
 <!-- tableau id=p093-t519 pages=93 -->
-INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 
 |  |  |
 | --- | --- |
@@ -2527,10 +2454,8 @@ INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p093-t600 pages=93 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |

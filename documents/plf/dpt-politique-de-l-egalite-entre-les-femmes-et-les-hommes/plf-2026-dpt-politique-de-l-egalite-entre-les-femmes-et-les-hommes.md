@@ -629,7 +629,7 @@ Ce service prend appui sur la permanence téléphonique « 3919 – Violences Fe
 ### Taux d'appels traités par la permanence téléphonique nationale de référence
 
 <!-- tableau id=p026-t668 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,7 +660,7 @@ Au regard de ces données encourageantes, une progression de la qualité de serv
 ### Accompagnement offert par les centres d'information sur les droits des femmes et des familles (CIDFF)
 
 <!-- tableau id=p027-t452 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -720,7 +720,7 @@ Plus globalement, le programme 137 permet de soutenir une quarantaine d’associ
 ### Part des crédits du programme 137 dédiée aux projets en faveur de l'égalité professionnelle
 
 <!-- tableau id=p029-t229 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -762,7 +762,7 @@ Afin de renforcer cette dynamique, la première stratégie nationale de lutte co
 ### Déploiement des parcours de sortie de prostitution (PSP)
 
 <!-- tableau id=p030-t397 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -795,7 +795,7 @@ Les cibles ont été revues à la hausse afin de refléter la progression à l�
 ### PROGRAMME P137 – Égalité entre les femmes et les hommes
 
 <!-- tableau id=p031-t273 pages=31 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1101,7 +1101,7 @@ Au lycée, la dernière enquête de la DEPP a été réalisée au printemps 2023
 ### Taux d'incidents graves pour 1 000 élèves
 
 <!-- tableau id=p045-t714 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,7 +1154,7 @@ Le travail de fond mené sur les facteurs de la violence scolaire, associé à l
 ### Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie
 
 <!-- tableau id=p047-t284 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1234,7 +1234,7 @@ Le tout s’inscrit dans la mise en place d’un parcours « usager » rénové 
 ### Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police
 
 <!-- tableau id=p048-t681 pages=48-49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,7 +1300,7 @@ Dans le cadre du Grenelle de lutte contre les violences conjugales, l’ensemble
 ### Taux d'appels traités par la permanence téléphonique nationale de référence
 
 <!-- tableau id=p051-t191 pages=51 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1333,7 +1333,7 @@ Les travaux engagés depuis 2022 par la FNSF, amplifiés par les moyens supplém
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p052-t273 pages=52 -->
-Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1470,7 +1470,7 @@ Cette formation inclut l’étude des récents dispositifs et instructions spéc
 ### PROGRAMME P162 – Interventions territoriales de l'État
 
 <!-- tableau id=p057-t296 pages=57 -->
-Mission : Cohésion des territoires Responsable du programme : Hugues MOUTOUH, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Hugues MOUTOUH, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,7 +1495,7 @@ Les actions liées à la mise en œuvre de cet objectif sont financées à haute
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p058-t256 pages=58 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1708,7 +1708,7 @@ Depuis 2021, les relations se poursuivent avec le secrétariat général du mini
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p066-t437 pages=66 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Hugues MOUTOUH, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Hugues MOUTOUH, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1812,7 +1812,7 @@ Ce montant sera prévu, pour 2026, à hauteur de 18,9 M€ en programmation.
 ### PROGRAMME P101 – Accès au droit et à la justice
 
 <!-- tableau id=p069-t697 pages=69 -->
-Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1839,7 +1839,7 @@ La politique publique en matière d’accès au droit et à la justice permet à
 Le programme 101 met en œuvre les quatre composantes de cette politique : l’aide juridictionnelle, l’aide à l’accès au droit, l’aide aux victimes d’infractions pénales, la médiation (dont la médiation familiale) et les espaces de rencontre. L’aide juridictionnelle se traduit par la prise en charge par l’État de tout ou partie des frais de procès ou de contentieux et des rétributions d’avocats ou d’autres auxiliaires de justice (commissaires de justice, médiateurs etc.) auxquels ont à faire face les justiciables les plus démunis financièrement. Elle est attribuée en matière gracieuse ou contentieuse, en demande ou en défense, devant toute juridiction. Elle est versée directement aux auxiliaires de justice.
 
 <!-- tableau id=p070-t484 pages=70 -->
-Le tableau suivant récapitule la situation, par type de contentieux, des femmes au regard de l’aide juridictionnelle :
+- **Titre** : Le tableau suivant récapitule la situation, par type de contentieux, des femmes au regard de l’aide juridictionnelle :
 
 | Nature de procédure | Proportion de femmes parmi les bénéficiaires de l’aide juridictionnelle en 2024 |
 | --- | --- |
@@ -1902,7 +1902,7 @@ En 2024, le ministère de la Justice a subventionné 195 services ou association
 ### PROGRAMME P107 – Administration pénitentiaire
 
 <!-- tableau id=p072-t579 pages=72 -->
-Mission : Justice Responsable du programme : Sébastien CAUWEL, Directeur de l'administration pénitentiaire
+- **Titre** : Mission : Justice Responsable du programme : Sébastien CAUWEL, Directeur de l'administration pénitentiaire
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,10 +1912,8 @@ Mission : Justice Responsable du programme : Sébastien CAUWEL, Directeur de l'a
 <!-- p. 73 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
-#### EVALUATION DES CREDITS CONSACRES A LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p073-t164 pages=73 -->
-EVALUATION DES CREDITS CONSACRES A LA POLITIQUE TRANSVERSALE
+- **Titre** : EVALUATION DES CREDITS CONSACRES A LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | + | Exécution 2024 › Autorisations d’engagement | Exécution 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2119,7 +2117,7 @@ Entre le 5 septembre 2019, date du premier arrêt d’une cour criminelle dépar
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p081-t605 pages=81 -->
-Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2245,7 +2243,7 @@ Cette action vise à mobiliser les agents autour des politiques d’égalité, �
 ### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
 <!-- tableau id=p085-t552 pages=85 -->
-Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2310,7 +2308,7 @@ Enfin, une attention particulière est également portée à la prévention et �
 ### PROGRAMME P155 – Soutien des ministères sociaux
 
 <!-- tableau id=p088-t190 pages=88 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2329,10 +2327,8 @@ Tous ces agents coordonnent et font vivre les politiques nationales, proposent d
 
 Les moyens de fonctionnement des services régionaux aux droits des femmes et à l’égalité de métropole relèvent du programme 354 « Administration territoriale de l’État » piloté par le secrétariat général du gouvernement (SGG). Depuis 2025, l’ensemble des moyens de fonctionnement et de personnel (crédits et emplois) des administrations relevant du ministère en charge du travail, de la santé, des solidarités et des familles est regroupé sur le programme 155 renommé « Soutien des ministères sociaux ». Les crédits de rémunération des personnels concourant à la politique pour l’égalité entre les femmes et les hommes sont inscrits sur l’action 23 « Personnels mettant en œuvre les politiques de l’égalité entre les femmes et les hommes » du programme 155.
 
-#### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p088-t589 pages=88 -->
-ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
+- **Titre** : ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé de l’action | Exécution 2024 › Autorisations d’engagement | Exécution 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2544,7 +2540,7 @@ Depuis 2004, un programme de dépistage organisé a été généralisé afin de 
 ### DPT-Taux de dépistage organisé du cancer du sein pour les femmes de 50 ans à 74 ans
 
 <!-- tableau id=p100-t531 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2595,7 +2591,7 @@ Depuis 2008, a été mis en place en France un programme national de dépistage 
 ### DPT-Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p101-t680 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2649,7 +2645,7 @@ Une amélioration du taux de participation au DOCCR pourrait être envisagée su
 ### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
 <!-- tableau id=p103-t273 pages=103 -->
-Mission : Santé Responsable du programme : Didier LEPELLETIER, Directeur général de la santé
+- **Titre** : Mission : Santé Responsable du programme : Didier LEPELLETIER, Directeur général de la santé
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2709,7 +2705,7 @@ Tous les services et opérateurs du programme 204 sont concernés.
 ### PROGRAMME P231 – Vie étudiante
 
 <!-- tableau id=p105-t324 pages=105 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l'enseignement supérieur et de l'insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l'enseignement supérieur et de l'insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2992,10 +2988,8 @@ Dans la société de la connaissance, l’élévation du niveau de qualification
 
 ### INDICATEUR DPT-71-252
 
-### DPT-Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur par sexe
-
 <!-- tableau id=p116-t451 pages=116 -->
-DPT-Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur par sexe
+- **Titre** : DPT-Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur par sexe
 
 | (du point de vue du citoyen) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3008,7 +3002,7 @@ Précisions méthodologiques
 Précisions méthodologiques
 
 <!-- tableau id=p116-t584 pages=116 -->
-Années antérieures
+- **Titre** : Années antérieures
 
 |  | Unité de mesure | Périodicité de mesure | 2010 réalisé | 2013 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022* réalisé | 2023 réalisé | 2024 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3045,7 +3039,7 @@ La forte baisse de l’indicateur observée en 2022 est liée à plusieurs facte
 ### Taux d'insertion des diplômés
 
 <!-- tableau id=p117-t669 pages=117-118 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3069,7 +3063,7 @@ L’enseignement supérieur agricole bénéficie d’excellents taux d’inserti
 ### DPT-Insertion professionnelle des jeunes diplômés titulaires de BTS
 
 <!-- tableau id=p118-t505 pages=118 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | Insertion à 7 mois des jeunes diplômés titulaires de BTS (hommes + femmes) › Insertion à 7 mois des jeunes diplômés titulaires de BTS (hommes) › Insertion à 7 mois des jeunes diplômés titulaires de BTS (femmes) | Unité › % | 2023 Réalisation › Non déterminé | 2024 Réalisation › Non déterminé | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3099,10 +3093,8 @@ L’emploi stable correspond aux diplômés en emploi sous contrat de CDI, sous 
 
 #### JUSTIFICATION DES CIBLES
 
-##### Années antérieures
-
 <!-- tableau id=p119-t279 pages=119 -->
-Années antérieures
+- **Titre** : Années antérieures
 
 |  | Unité | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3119,7 +3111,7 @@ Années antérieures
 ### DPT-Insertion professionnelle des jeunes diplômés titulaires de DUT
 
 <!-- tableau id=p119-t575 pages=119 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3149,10 +3141,8 @@ L’emploi stable correspond aux diplômés en emploi sous contrat de CDI, sous 
 
 #### JUSTIFICATION DES CIBLES
 
-##### Années antérieures
-
 <!-- tableau id=p120-t295 pages=120 -->
-Années antérieures
+- **Titre** : Années antérieures
 
 |  | Unité | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3172,7 +3162,7 @@ Années antérieures
 ### DPT-Insertion des jeunes diplômés titulaires de licence professionnelle
 
 <!-- tableau id=p120-t596 pages=120-121 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3196,10 +3186,8 @@ Précisions méthodologiques : à partir de 2023, insertion professionnelle obse
 
 #### JUSTIFICATION DES CIBLES
 
-##### Années antérieures
-
 <!-- tableau id=p121-t308 pages=121 -->
-Années antérieures
+- **Titre** : Années antérieures
 
 |  | Unité | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3219,7 +3207,7 @@ Années antérieures
 ### DPT-Insertion professionnelle des jeunes diplômés titulaires de Master LMD (hors enseignement)
 
 <!-- tableau id=p121-t636 pages=121-122 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3241,10 +3229,8 @@ Précisions méthodologiques
 
 #### JUSTIFICATION DES CIBLES
 
-##### Années antérieures
-
 <!-- tableau id=p122-t331 pages=122 -->
-Années antérieures
+- **Titre** : Années antérieures
 
 |  | Unité | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3264,7 +3250,7 @@ Années antérieures
 ### DPT-Insertion professionnelle des jeunes diplômés titulaires de Doctorat
 
 <!-- tableau id=p122-t633 pages=122-123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3286,10 +3272,8 @@ Précisions méthodologiques
 
 #### JUSTIFICATION DES CIBLES
 
-##### Années antérieures
-
 <!-- tableau id=p123-t326 pages=123 -->
-Années antérieures
+- **Titre** : Années antérieures
 
 |  | Unité | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3309,7 +3293,7 @@ Années antérieures
 ### Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p123-t627 pages=123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3348,7 +3332,7 @@ Par ailleurs, pour mettre fin aux écarts de rémunération injustifiés qui per
 ### Part des entreprises qui déclarent l'index égalité femmes-hommes
 
 <!-- tableau id=p125-t472 pages=125 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3390,7 +3374,7 @@ Plus globalement, le programme 137 permet de soutenir une quarantaine d’associ
 ### Part des crédits du programme 137 dédiée aux projets en faveur de l'égalité professionnelle
 
 <!-- tableau id=p126-t719 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3422,7 +3406,7 @@ L’indicateur de performance a été revu pour l’année 2025 afin de matéria
 ### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p128-t273 pages=128 -->
-Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l'administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : Boris MELMOUX-EUDE, Directeur général de l'administration et de la fonction publique
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3457,7 +3441,7 @@ Les modalités d’épreuves sont identiques quelle que soit la voie d’accès 
 Afin de renforcer l’attractivité, pour la session 2025, un site de formation a été ouvert au sein de l’université de Nanterre en partenariat avec le ministère en charge de l’enseignement supérieur et rattaché à l’IRA de Lille. En effet, l’absence de site de formation en région parisienne privait le réseau d’un vivier significatif de candidates et candidats, tant externes (étudiantes et étudiants en master dans les universités) qu’internes (fonctionnaires hésitant à passer le concours interne car ne souhaitant pas quitter leur domicile pour quelques mois). Ces deux réformes ont permis d’atteindre d’abord un nombre d’inscrits record (11 008 candidats, 6849 en 2024) et ensuite une augmentation significative, par rapport à l’année 2024, du taux de féminisation, principalement sur la voie d’accès interne. Pour la session 2025, les femmes représentent 67 % du nombre d’inscrits contre 65 % en 2024,
 
 <!-- tableau id=p129-t453 pages=129 -->
-68 % admissibles contre 59 % en 2024 et 64 % admises contre 58 % en 2024. Part des femmes par voie de concours
+- **Titre** : 68 % admissibles contre 59 % en 2024 et 64 % admises contre 58 % en 2024. Part des femmes par voie de concours
 
 |  | Part des inscrits (en %) | Part des admissibles (en %) | Part des admises liste principale (en %) | Par des admises liste complémentaire (en %) |
 | --- | --- | --- | --- | --- |
@@ -3907,7 +3891,7 @@ Enfin, dans le cadre de la formation continue des conseillers prud’hommes (43,
 ### PROGRAMME P134 – Développement des entreprises et régulations
 
 <!-- tableau id=p147-t564 pages=147 -->
-Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
+- **Titre** : Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3961,7 +3945,7 @@ Enfin, afin de favoriser la mixité des métiers et l’entreprenariat féminin 
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p149-t651 pages=149 -->
-Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4074,7 +4058,7 @@ L’année 2026 sera consacrée à la mise en place des engagements et des diff�
 ### PROGRAMME P305 – Stratégies économiques
 
 <!-- tableau id=p154-t413 pages=154 -->
-Mission : Économie Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Économie Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4107,7 +4091,7 @@ Depuis 2017, il revient à cette commission d’élaborer, à chaque mandature t
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p155-t643 pages=155 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4296,7 +4280,7 @@ Enfin, le ministère contribue, à l’échelle européenne à affermir la posit
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p164-t644 pages=164 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Jean-Luc Moullet, Directeur général de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Jean-Luc Moullet, Directeur général de la recherche et de l'innovation
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4472,7 +4456,7 @@ En 2024/2025, un appel à projets à destination des établissements publics et 
 ### PROGRAMME P224 – Soutien aux politiques du ministère de la culture
 
 <!-- tableau id=p170-t190 pages=170 -->
-Mission : Culture Responsable du programme : Stéphane LAGIER, Secrétaire général adjoint
+- **Titre** : Mission : Culture Responsable du programme : Stéphane LAGIER, Secrétaire général adjoint
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4483,10 +4467,8 @@ Mission : Culture Responsable du programme : Stéphane LAGIER, Secrétaire gén�
 
 Le programme 224 « Soutien aux politiques du ministère de la Culture » regroupe notamment au sein du ministère les politiques de soutien au développement de la coopération européenne et internationale en matière culturelle, le financement des études et statistiques, les politiques transversales en matière de diversité et d’égalité, et de transition écologique, le numérique et les dépenses de fonctionnement.
 
-#### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p170-t430 pages=170 -->
-MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
+- **Titre** : MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
 |  |  | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4651,7 +4633,7 @@ Un travail partenarial s’engage également en ce qui concerne l’enseignement
 ### PROGRAMME P131 – Création
 
 <!-- tableau id=p176-t620 pages=176 -->
-Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
+- **Titre** : Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4702,7 +4684,7 @@ Un effort de rééquilibrage dans l’attribution des subventions est ainsi à l
 ### PROGRAMME P334 – Livre et industries culturelles
 
 <!-- tableau id=p179-t256 pages=179 -->
-Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4768,7 +4750,7 @@ Dès sa création, le CNM a mis en place un dispositif d’aides sélectives des
 ### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p181-t576 pages=181 -->
-Mission : Culture Responsable du programme : Naomi PERES, Directrice générale de la démocratie culturelle, des enseignements et de la recherche
+- **Titre** : Mission : Culture Responsable du programme : Naomi PERES, Directrice générale de la démocratie culturelle, des enseignements et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4871,10 +4853,8 @@ S’agissant de la parité entre diplômés de l’ESC insérés dans la vie act
 
 Les données sont collectées au moyen d’une enquête mise en place depuis 2008, conduite trois ans après l’obtention du diplôme, et en étroite collaboration avec l’ensemble des directions générales et des établissements publics concernés. La 17e édition de l’enquête d’insertion professionnelle en 2024/2025 qui a concerné les diplômés de 2021 fait apparaître les résultats suivants :
 
-#### Taux d’insertion des diplômés de l’ESC selon le sexe
-
 <!-- tableau id=p185-t503 pages=185 -->
-Taux d’insertion des diplômés de l’ESC selon le sexe
+- **Titre** : Taux d’insertion des diplômés de l’ESC selon le sexe
 
 |  | Architecture, patrimoine bâti, urbanisme et paysage › F | Architecture, patrimoine bâti, urbanisme et paysage › M | Arts plastiques et design (art, design, communication) › F | Arts plastiques et design (art, design, communication) › M | Cinéma, audiovisuel, multimédia › F | Cinéma, audiovisuel, multimédia › M | Patrimoine › F | Patrimoine › M | Spectacle vivant (musique, danse, théâtre, cirque, marionnettes) › F | Spectacle vivant (musique, danse, théâtre, cirque, marionnettes) › M | Total général › F | Total général › M |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4882,9 +4862,9 @@ Taux d’insertion des diplômés de l’ESC selon le sexe
 | › En recherche d’emploi | 12 % | 7 % | 13 % | 7 % | 5 % | 4 % | 9 % | 0 % | 2 % | 4 % | 10 % | 6 % |
 | › Aucune activité | 1 % | 0 % | 3 % | 3 % | 0 % | 8 % | 2 % | 8 % | 2 % | 1 % | 2 % | 2 % |
 | Total général | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : enquête DESC, DEPS, ministère de la culture Champ : Diplômés 2021 de l’ESC n’ayant pas poursuivi leurs études après l’obtention de leur diplôme
+- **Source** : enquête DESC, DEPS, ministère de la culture Champ : Diplômés 2021 de l’ESC n’ayant pas poursuivi leurs études après l’obtention de leur diplôme
+<!-- /tableau -->
 
 Le tableau fait ressortir un taux d’insertion professionnelle élevé aussi bien pour les hommes que pour les femmes, respectivement 92 % et 88 % et un taux de personnes en recherche d’emploi subséquemment bas (6 % pour les hommes et 10 % pour les femmes).
 
@@ -4897,10 +4877,8 @@ Par ailleurs, une enquête sur l’insertion professionnelle des diplômés de l
 
 Pour ce qui est du nombre d’étudiants ayant suivi un cursus d’enseignement supérieur Culture pour l’année universitaire 2023-2024, le taux de féminisation est de 65 %. Le tableau ci-dessous détaille la part des femmes selon les écoles de l’enseignement supérieur Culture.
 
-#### Effectifs étudiants de l’ESC selon la spécialisation disciplinaire des écoles (2023-2024)
-
 <!-- tableau id=p186-t284 pages=186 -->
-Effectifs étudiants de l’ESC selon la spécialisation disciplinaire des écoles (2023-2024)
+- **Titre** : Effectifs étudiants de l’ESC selon la spécialisation disciplinaire des écoles (2023-2024)
 
 | Discipline des écoles de l’ESC | Effectifs étudiants | dont femmes | dont étudiants internationaux |
 | --- | --- | --- | --- |
@@ -4914,9 +4892,9 @@ Effectifs étudiants de l’ESC selon la spécialisation disciplinaire des écol
 | dont théâtre, cirque et marionnettes | 447 | 52 % | 17 % |
 | Cinéma et audiovisuel | 343 | 58 % | 4 % |
 | Total | 36 326 | 65 % | 15 % |
-<!-- /tableau -->
 
-Source : Enquête SISE 2023-2024 (MESR-Ministère de la Culture)
+- **Source** : Enquête SISE 2023-2024 (MESR-Ministère de la Culture)
+<!-- /tableau -->
 
 #### 5. Partenariats institutionnels et associatifs pour coordonner les actions en faveur de l’égalité dans l’enseignement en général
 
@@ -4930,7 +4908,7 @@ Le ministère de la Culture a contribué en 2018 à l’élaboration de la Conve
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p187-t217 pages=187 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5237,7 +5215,7 @@ En 2026, l’INSP prévoit de consolider ses actions dédiées à l’égalité 
 ### PROGRAMME P308 – Protection des droits et libertés
 
 <!-- tableau id=p196-t662 pages=196 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5518,7 +5496,7 @@ Dans le cadre de la mise en œuvre du plan d’action pluriannuel, la référent
 ### PROGRAMME P624 – Pilotage et ressources humaines
 
 <!-- tableau id=p205-t389 pages=205 -->
-Mission : Publications officielles et information administrative Responsable du programme : Véronique LEHIDEUX, Directrice de l'information légale et administrative
+- **Titre** : Mission : Publications officielles et information administrative Responsable du programme : Véronique LEHIDEUX, Directrice de l'information légale et administrative
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5598,7 +5576,7 @@ Les actions de communication et de sensibilisation seront reconduites. Les effor
 ### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p207-t582 pages=207 -->
-Mission : Défense Responsable du programme : Général d'armée aérienne Fabien Mandon, Chef d'état-major des Armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée aérienne Fabien Mandon, Chef d'état-major des Armées
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5619,7 +5597,7 @@ Le programme 178 contribue à la politique de l’égalité entre les femmes et 
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p208-t291 pages=208 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5634,10 +5612,8 @@ Il regroupe les missions portées par le SGA (pilotage des politiques transverse
 
 Le programme porte également l’ensemble des crédits de personnel (T2) du ministère afin d’assurer une meilleure maîtrise de la masse salariale et une adéquation entre emplois et compétences.
 
-#### CONTRIBUTION DU PROGRAMME À LA POLITIQUE EN FAVEUR DE L’ÉGALITÉ
-
 <!-- tableau id=p208-t614 pages=208 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE EN FAVEUR DE L’ÉGALITÉ
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE EN FAVEUR DE L’ÉGALITÉ
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisation d’engagement | Exécution 2024 › Crédits de paiement | LFI 2025 › Autorisation d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisation d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5708,17 +5684,15 @@ Enfin, le ministère poursuit son action pour faire connaître les engagements d
 ### PROGRAMME P613 – Soutien aux prestations de l'aviation civile
 
 <!-- tableau id=p211-t371 pages=211 -->
-Mission : Contrôle et exploitation aériens Responsable du programme : Aline PILLAN, Secrétaire générale de la direction générale de l'aviation civile
+- **Titre** : Mission : Contrôle et exploitation aériens Responsable du programme : Aline PILLAN, Secrétaire générale de la direction générale de l'aviation civile
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 613 – Soutien aux prestations de l'aviation civile | 908 855 | 667 677 | 870 000 | 870 000 | 870 000 | 870 000 |
 <!-- /tableau -->
 
-##### Détails des dépenses du programme :
-
 <!-- tableau id=p211-t499 pages=211 -->
-Détails des dépenses du programme :
+- **Titre** : Détails des dépenses du programme :
 
 |  | Exécution 2024 › Autorisations d’engagement | Exécution 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5811,7 +5785,7 @@ Par ailleurs, et conformément à la circulaire de mars 2018, le travail de la c
 ### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
 <!-- tableau id=p214-t190 pages=214 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6080,7 +6054,7 @@ L’indicateur concernant la mixité des filles et des garçons en terminale vis
 ### Mixité des filles et des garçons en terminale
 
 <!-- tableau id=p227-t296 pages=227 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6139,7 +6113,7 @@ L’indicateur « Poursuite d’études des nouveaux bacheliers » vise une amé
 ### Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p229-t191 pages=229 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6195,10 +6169,8 @@ La « proportion d’élèves de familles appartenant aux PCS défavorisées par
 
 ### INDICATEUR P143-404-405
 
-### Taux d'emploi après la sortie de formation selon le diplôme préparé
-
 <!-- tableau id=p230-t443 pages=230 -->
-Taux d'emploi après la sortie de formation selon le diplôme préparé
+- **Titre** : Taux d'emploi après la sortie de formation selon le diplôme préparé
 
 | (du point de vue du citoyen) |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6236,7 +6208,7 @@ Malgré ces points, le dispositif InserJeunes permet de disposer d’une informa
 ### Taux de réussite aux examens
 
 <!-- tableau id=p231-t396 pages=231 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6290,7 +6262,7 @@ Un indicateur mesure le nombre de licences délivrées par les fédérations spo
 ### Proportion des crédits déconcentrés de l'agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p233-t256 pages=233 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6329,7 +6301,7 @@ Pour l’ensemble des sous-indicateurs, il est prévu une stabilité des cibles.
 ### Pratique sportive des publics prioritaires
 
 <!-- tableau id=p234-t177 pages=234 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6388,7 +6360,7 @@ L’indicateur 163-2289-12357 permet de vérifier que le Service Civique est acc
 ### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p236-t273 pages=236 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6458,7 +6430,7 @@ La formation des personnels constitue, par ailleurs, le premier volet du plan «
 ### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p238-t269 pages=238 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6536,7 +6508,7 @@ Ainsi, le plan Avenir donne une nouvelle dimension à l’accompagnement à l’
 ### PROGRAMME P139 – Enseignement privé du premier et du second degrés
 
 <!-- tableau id=p241-t190 pages=241 -->
-Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6567,7 +6539,7 @@ Au cours de l’année scolaire 2023-2024, 1 740 maîtres se sont engagés dans 
 ### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p242-t281 pages=242 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6624,7 +6596,7 @@ Ce plan repose sur un meilleur repérage des phénomènes de maltraitance ou de 
 ### PROGRAMME P214 – Soutien de la politique de l'éducation nationale
 
 <!-- tableau id=p244-t190 pages=244 -->
-Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6669,7 +6641,7 @@ Si l’on se fonde sur un coût budgétaire moyen d’un attaché des services d
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p245-t309 pages=245 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6969,7 +6941,7 @@ L’institut national de la jeunesse et de l’éducation populaire (INJEP), obs
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p255-t190 pages=255 -->
-Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7057,7 +7029,7 @@ L’ensemble des actions menées en faveur de l’égalité femmes-hommes peut a
 ### PROGRAMME P215 – Conduite et pilotage des politiques de l'agriculture
 
 <!-- tableau id=p258-t396 pages=258 -->
-Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Cécile BIGOT-DEKEYZER, Secrétaire générale
+- **Titre** : Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Cécile BIGOT-DEKEYZER, Secrétaire générale
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7199,7 +7171,7 @@ Dans le respect des textes applicables, la direction est attentive au respect de
 ### PROGRAMME P334 – Livre et industries culturelles
 
 <!-- tableau id=p262-t359 pages=262 -->
-Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7278,7 +7250,7 @@ L’AFP a obtenu la note de 98/100 et se stabilise en 2024, après un net progr�
 Index Égapro du secteur de la presse : parmi les bénéficiaires des aides à la presse, l’index égalité professionnelle entre les femmes et les hommes (dit Égapro) moyen s’élève à 88,3/100, en progression de 0,8 point par rapport à 2023 et supérieur de 0,4 point à la note moyenne tous secteurs confondus.
 
 <!-- tableau id=p265-t474 pages=265 -->
-Les données présentées concernent ici 93 entreprises, dont 89 éditeurs.
+- **Titre** : Les données présentées concernent ici 93 entreprises, dont 89 éditeurs.
 
 | Moyenne | Index (sur 100) |
 | --- | --- |
@@ -7291,7 +7263,7 @@ Les données présentées concernent ici 93 entreprises, dont 89 éditeurs.
 ### PROGRAMME P303 – Immigration et asile
 
 <!-- tableau id=p265-t666 pages=265 -->
-Mission : Immigration, asile et intégration Responsable du programme : , Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : , Directeur général des étrangers en France
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7428,7 +7400,7 @@ Le séminaire national de lancement de la semaine de l’intégration 2024, orga
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p270-t625 pages=270 -->
-Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7685,7 +7657,7 @@ Enfin, la place des femmes dans l’espace public est particulièrement abordée
 ### PROGRAMME P164 – Cour des comptes et autres juridictions financières
 
 <!-- tableau id=p278-t332 pages=278 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Pierre MOSCOVICI, Premier président de la Cour des comptes
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Pierre MOSCOVICI, Premier président de la Cour des comptes
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7724,7 +7696,7 @@ Conformément aux lignes directrices de gestion, une vigilance est maintenue con
 ### PROGRAMME P165 – Conseil d'État et autres juridictions administratives
 
 <!-- tableau id=p279-t660 pages=279 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Roland TABUTEAU, Vice-président du Conseil d'État
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Roland TABUTEAU, Vice-président du Conseil d'État
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7890,7 +7862,7 @@ L’objectif poursuivi est d’améliorer les perspectives d’accès ou de reto
 ### Taux d'accès à l'emploi de tous les publics
 
 <!-- tableau id=p290-t353 pages=290 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7944,7 +7916,7 @@ La cible 2025 tire les conséquences des orientations données à France travail
 ### Taux d'accès à l'emploi 6 mois après la fin d'une formation prescrite par France Travail
 
 <!-- tableau id=p291-t344 pages=291 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7993,7 +7965,7 @@ Dans le but d’améliorer l’accès et le retour à l’emploi durable, une di
 ### Taux de présence en emploi 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p292-t411 pages=292 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8040,7 +8012,7 @@ Les nouvelles cibles sont donc construites sur la base du résultat de 2024 et d
 ### Taux de présence en emploi à la sortie des structures d'insertion par l'activité économique
 
 <!-- tableau id=p293-t590 pages=293-294 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8081,7 +8053,7 @@ Au regard des taux de retour à l’emploi dans les différents types de structu
 ### Taux de présence en emploi ou l'alternance des jeunes ayant bénéficié d'un parcours d'accompagnement
 
 <!-- tableau id=p295-t191 pages=295 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8129,7 +8101,7 @@ S’agissant du contrat d’engagement jeune et du PACEA, aucune cible n’est d
 ### Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p296-t177 pages=296 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8185,7 +8157,7 @@ Le taux d’insertion global ayant une tendance baissière, le taux d’insertio
 ### Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p297-t360 pages=297 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8233,7 +8205,7 @@ Un nouvel accord-cadre a été signé entre LADOM et France Travail, le 25 avril
 ### Taux de présence en emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
 <!-- tableau id=p298-t503 pages=298 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8281,7 +8253,7 @@ Les taux d’insertion dans l’emploi des apprentis des niveaux CAP à BTS sont
 ### Taux de présence en emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
 <!-- tableau id=p300-t177 pages=300 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8304,7 +8276,7 @@ En ce qui concerne le contrat de professionnalisation, il est davantage utilisé
 ### Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié
 
 <!-- tableau id=p300-t734 pages=300-301 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8362,7 +8334,7 @@ Le sous-indicateur 2.2.3 (Part des femmes bénéficiaires de la prime d’activi
 ### Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi
 
 <!-- tableau id=p302-t232 pages=302 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8425,7 +8397,7 @@ Pour le sous-indicateur 2.1.3 (Part des familles monoparentales, allocataires du
 ### PROGRAMME P102 – Accès et retour à l'emploi
 
 <!-- tableau id=p304-t273 pages=304 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8477,7 +8449,7 @@ La DGEFP et ses services déconcentrés veillent également à adopter une appro
 ### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- tableau id=p306-t633 pages=306 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Benjamin MAURICE, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8577,7 +8549,7 @@ Dans le cadre des objectifs d’accompagnement spécifique vers l’emploi des p
 ### PROGRAMME P157 – Handicap et dépendance
 
 <!-- tableau id=p310-t701 pages=310 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8636,7 +8608,7 @@ Afin de soutenir les personnes en situation de handicap, la loi du 16 août 2022
 ### PROGRAMME P304 – Inclusion sociale et protection des personnes
 
 <!-- tableau id=p313-t371 pages=313 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8793,7 +8765,7 @@ Les familles monoparentales représentent plus d’un ménage sur cinq (20,8 %) 
 ### PROGRAMME P138 – Emploi outre-mer
 
 <!-- tableau id=p318-t685 pages=318 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8831,9 +8803,9 @@ Dans ce cadre, la formation professionnelle en mobilité est un vecteur importan
 | Polynésie | 18 | 51 % | 17 | 49 % | 35 |
 | Saint-Pierre-et-Miquelon | 4 | 67 % | 2 | 33 % | 6 |
 | Total | 1055 | 60 % | 713 | 40 % | 1768 |
-<!-- /tableau -->
 
-Source : LADOM. Données Passeport Mobilité Formation Professionnelle 2024
+- **Source** : LADOM. Données Passeport Mobilité Formation Professionnelle 2024
+<!-- /tableau -->
 
 Autre outil d’inclusion et de promotion de l’égalité hommes-femmes, le Service militaire adapté (SMA) est un dispositif militaire d’insertion socioprofessionnelle au profit des jeunes femmes (32,4 % de féminisation des volontaires en 2024) et jeunes hommes de 16 à 25 ans éloignés de l’emploi et résidant dans les Outre-mer. Sa mission prioritaire vise à développer et à renforcer l’employabilité d’environ 5 850 jeunes volontaires par an, en leur faisant acquérir des compétences professionnelles et des compétences sociales, tout en leur offrant un accompagnement socio-éducatif complet, en régime d’internat. Ainsi, le SMA assure la délicate adéquation entre l’accomplissement personnel des jeunes bénéficiaires et les besoins des entreprises d’Outre-mer et de l’Hexagone.
 
@@ -8851,9 +8823,9 @@ D’un point de vue méthodologique, le SMA comptabilise chaque volontaire comme
 | › Part des volontaires féminines parmi les bénéficiaires | 30 % | 30 % | 30 % | 30 % | 31.9 % | 33,1 % |
 | ›› Objectif cible du SMA | 30 % | 30 % | 30 % | 33 % | 33 % | 33 % |
 | › Taux d’insertion des volontaires féminines | 79,10 % | 79,10 % | 73,7 % | 83,5 % | 77 % | 70,29 %* |
-<!-- /tableau -->
 
-Source : SMA *La baisse s’explique par la très forte chute du taux d’insertion en Nouvelle Calédonie à la suite des évènements de mai 2024, le RSMA de Nouvelle-Calédonie étant le régiment le plus féminisé (taux de féminisation des volontaires proche de 46 %).
+- **Source** : SMA *La baisse s’explique par la très forte chute du taux d’insertion en Nouvelle Calédonie à la suite des évènements de mai 2024, le RSMA de Nouvelle-Calédonie étant le régiment le plus féminisé (taux de féminisation des volontaires proche de 46 %).
+<!-- /tableau -->
 
 ##### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
@@ -8872,7 +8844,7 @@ Au total, l’engagement de l’État en faveur de l’égalité femmes-hommes s
 ### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p320-t606 pages=320 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9188,7 +9160,7 @@ Les plans d’action des ambassades doivent désormais comporter systématiqueme
 ### Attractivité de l'enseignement supérieur et de la recherche
 
 <!-- tableau id=p336-t327 pages=336 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9353,7 +9325,7 @@ Dans ses conclusions, le comité interministériel de la coopération internatio
 ### Accroître la sécurité de la France au travers de celle de nos partenaires
 
 <!-- tableau id=p339-t374 pages=339 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9374,7 +9346,7 @@ Dans le cadre de la mise en œuvre du 3e plan national d’action femmes paix et
 ### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
 <!-- tableau id=p340-t273 pages=340 -->
-Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9390,7 +9362,7 @@ Le programme 209 « Solidarité à l’égard des pays en développement » part
 Les enjeux du programme 209 relatifs à l’égalité entre les femmes et les hommes portent principalement sur les thématiques suivantes : (1) la promotion de l’égalité de genre et des droits des femmes et des filles et la lutte contre toute forme de discrimination à l’encontre des femmes et des filles ; (2) le soutien des actions des mouvements féministes et des défenseurs et défenseuses des droits des femmes et des filles ; (3) la lutte contre les violences sexuelles et fondées sur le genre, notamment en temps de conflits ; (4) la lutte contre les violences basées sur le genre en milieu scolaire ; (5) le soutien à la participation économique, notamment à l’entrepreneuriat des femmes en Afrique ; (6) la promotion des droits et santé sexuels et reproductifs ; (7) les enjeux de genre et climat ; (8) le soutien à l’Agenda « Femmes, Paix et Sécurité » adopté en 2020 par le Conseil de sécurité des Nations Unies.
 
 <!-- tableau id=p340-t644 pages=340 -->
-P209 SOLIDARITE A L’EGARD DES PAYS EN DEVELOPPEMENT
+- **Titre** : P209 SOLIDARITE A L’EGARD DES PAYS EN DEVELOPPEMENT
 
 |  | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9650,7 +9622,7 @@ Le champ sectoriel et géographique de la Stratégie internationale de la France
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p349-t551 pages=349 -->
-Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9774,10 +9746,8 @@ A ce stade de l’année 2025, 50 k€ ont été accordés à l’association Eu
 <!-- p. 354 -->
 <!-- entete-page: 354 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### ACTIONS ET DÉPENSES DU PROGRAMME 105 CONTRIBUANT À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p354-t136 pages=354 -->
-ACTIONS ET DÉPENSES DU PROGRAMME 105 CONTRIBUANT À LA POLITIQUE TRANSVERSALE
+- **Titre** : ACTIONS ET DÉPENSES DU PROGRAMME 105 CONTRIBUANT À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | + | Exécutés 2024 › Autorisations d’engagement | Exécutés 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9802,7 +9772,7 @@ La mise en œuvre des crédits du programme 105 concourant à la politique en fa
 ### PROGRAMME P185 – Diplomatie culturelle et d'influence
 
 <!-- tableau id=p355-t190 pages=355 -->
-Mission : Action extérieure de l'État Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9865,7 +9835,7 @@ Chacun des cas de violences faites aux femmes signalé à ce ministère, en Fran
 ### PROGRAMME P110 – Aide économique et financière au développement
 
 <!-- tableau id=p358-t269 pages=358 -->
-Mission : Aide publique au développement Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9917,7 +9887,7 @@ Ces financements sont comptabilisés en intégralité dans les chiffres présent
 ### PROGRAMME P384 – Fonds de solidarité pour le développement
 
 <!-- tableau id=p360-t203 pages=360 -->
-Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé du programme | Exécution 2024 › Autorisations d'engagement | Exécution 2024 › Crédits de paiement | LFI + LFRs 2025 › Autorisations d'engagement | LFI + LFRs 2025 › Crédits de paiement | PLF 2026 › Autorisations d'engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9933,7 +9903,7 @@ A partir de 2026, et afin d’améliorer le pilotage et la lisibilité de notre 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE D’ÉGALITÉ
 
 <!-- tableau id=p360-t589 pages=360 -->
-P384 FONDS DE SOLIDARITE POUR LE DEVELOPPEMENT
+- **Titre** : P384 FONDS DE SOLIDARITE POUR LE DEVELOPPEMENT
 
 |  | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9956,10 +9926,8 @@ Mission : Écologie, développement et mobilité durables Responsable du program
 | 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | 1 661 304 | 1 661 304 | 1 617 256 | 1 617 256 | 1 717 214 | 1 717 214 |
 <!-- /tableau -->
 
-##### Détails des dépenses du programme :
-
 <!-- tableau id=p361-t337 pages=361 -->
-Détails des dépenses du programme :
+- **Titre** : Détails des dépenses du programme :
 
 |  | Exécution 2024 › Autorisations d’engagement | Exécution 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

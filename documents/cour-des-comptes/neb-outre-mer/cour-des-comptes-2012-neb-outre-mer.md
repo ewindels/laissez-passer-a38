@@ -149,8 +149,9 @@ La maquette budgétaire de la mission outre-mer ne connaît aucune évolution en
 
 Le tableau ci-dessous présente les montants des crédits initiaux alloués à la mission Outre-mer en 2012, les montants des mouvements de crédits intervenus en cours de gestion, et les montants des crédits consommés au titre de l’année budgétaire 2012.
 
-<!-- tableau id=p007-t382 pages=7 unite="(en M€)" -->
-Tableau n° 1 : Montants des crédits disponibles et consommés  en 2012
+<!-- tableau id=p007-t382 pages=7 -->
+- **Titre** : Tableau n° 1 : Montants des crédits disponibles et consommés  en 2012
+- **Unité** : (en M€)
 
 |  | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -167,9 +168,9 @@ Tableau n° 1 : Montants des crédits disponibles et consommés  en 2012
 | Fonds de concours et att. Produits | 3,4 | 3,4 | 22,3 | 22,3 | 25,7 | 25,7 |
 | Total des crédits disponibles | 861,1 | 674,3 | 1 350,7 | 1 385,6 | 2 211,8 | 2 060 |
 | Crédits consommés | 840,2 | 668,4 | 1 338 | 1 355,8 | 2 178,6 | 2 024 |
-<!-- /tableau -->
 
-Source : DéGéOM
+- **Source** : DéGéOM
+<!-- /tableau -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
@@ -363,7 +364,7 @@ La mission Outre-mer est essentiellement composée de crédits d’intervention,
 Les dépenses d’intervention se répartissent entre dépenses de guichet, dépenses discrétionnaires et dotations réglementées. Les montants respectifs pour l’exécution 2012, en AE, sont présentés dans le suivant.
 
 <!-- tableau id=p016-t502 pages=16 -->
-Tableau n° 2 : Dépenses d’intervention (AE) par catégorie (en M€)
+- **Titre** : Tableau n° 2 : Dépenses d’intervention (AE) par catégorie (en M€)
 
 | Catégorie | Programme 123 | Programme 138 | Total mission |
 | --- | --- | --- | --- |
@@ -371,9 +372,9 @@ Tableau n° 2 : Dépenses d’intervention (AE) par catégorie (en M€)
 | Dépenses discrétionnaires | 526,9 | 35,6 | 562,5 |
 | Dotations réglementées | 270,8 |  | 270,8 |
 | Total des dépenses d'intervention | 839,6 | 1 134,3 | 1973,9 |
-<!-- /tableau -->
 
-Source : DéGéOM
+- **Source** : DéGéOM
+<!-- /tableau -->
 
 Le programme 138 est essentiellement constitué de dépenses de guichet (à 96 %) ; le programme 123 est constitué à 62 % de dépenses discrétionnaires.
 
@@ -385,7 +386,7 @@ Le tableau ci-après présente, par catégorie de dépenses, la répartition des
 Tableau n° 3 : Montants des AE consommés en 2012 par dispositifs
 
 <!-- tableau id=p017-t268 pages=17-18 -->
-d’intervention (en M€)
+- **Titre** : d’intervention (en M€)
 
 | Catégorie | Liste des principales dépenses | Montant |
 | --- | --- | --- |
@@ -431,7 +432,7 @@ Source : DéGéOM
 #### 3 - Un niveau de consommation en 2012 similaire à celui de 2010
 
 <!-- tableau id=p018-t324 pages=18 -->
-Tableau n° 4 : Evolution des dépenses d’intervention (AE) (en M€)
+- **Titre** : Tableau n° 4 : Evolution des dépenses d’intervention (AE) (en M€)
 
 | Catégorie | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -445,9 +446,9 @@ Tableau n° 4 : Evolution des dépenses d’intervention (AE) (en M€)
 | Dépenses discrétionnaires | 32,1 | 43 | 35,6 |
 | Total des dépenses d'intervention | 1 077,4 | 1 104,5 | 1 134,3 |
 | Total mission | 1961,4 | 1853,1 | 1973,8 |
-<!-- /tableau -->
 
-Source : DéGéOM
+- **Source** : DéGéOM
+<!-- /tableau -->
 
 Si les dépenses d’intervention ont nettement augmenté entre 2011 et 2012 (de 91 M€ soit +12  % sur le programme 123, et de 30 M€ soit + 2 % sur le programme 138), il n’y a qu’une faible augmentation entre 2010 et 2012 à l’échelle de la mission (écart de + 12 M€).
 
@@ -467,7 +468,7 @@ Pour les dépenses « de guichet », le responsable de programme bénéficie d�
 Les dépenses d’investissement en 2012 du SMA s’élèvent à 17,06 M€ en AE et 38,91 M€ en CP (soit 27 % des AE et 45 % des CP consommés par le SMA en 2012). Sur les 17,06 M€, 14,9 M€ ont été consacrés à des dépenses d’infrastructure notamment du fait de la montée en puissance du SMA (projet SMA 6 000). Plus de 54 % des dépenses d’infrastructure sont consacrées à la construction de bâtiments permettant la formation professionnelle des volontaires du SMA.
 
 <!-- tableau id=p019-t405 pages=19 -->
-Tableau n° 5 :  Ecarts entre les prévisions et la réalisation
+- **Titre** : Tableau n° 5 :  Ecarts entre les prévisions et la réalisation
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -477,9 +478,9 @@ Tableau n° 5 :  Ecarts entre les prévisions et la réalisation
 | % | 89 % | 75 % |
 | Reports AENE | 1 213 744 |  |
 | % corrigé | 95 % |  |
-<!-- /tableau -->
 
-Source : DéGéOM
+- **Source** : DéGéOM
+<!-- /tableau -->
 
 L’exécution en AE est proche de la cible. Elle doit être consolidée de 1,21 M€ qui sont affectés sous tranches fonctionnelles (TF) et non consommés. Ces AE feront l’objet d’un report sur 2013.
 
@@ -608,15 +609,15 @@ L’indicateur « Pourcentage des crédits de l’action n°1 "logement" engagé
 Le tableau ci-dessous dresse les résultats en 2010, 2011 et 2012 pour les trois indicateurs de la mission.
 
 <!-- tableau id=p025-t270 pages=25 -->
-Tableau n° 6 : Résultats des trois indicateurs de la mission
+- **Titre** : Tableau n° 6 : Résultats des trois indicateurs de la mission
 
 | Indicateur › 138-1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM. -ss-indicateur 1 (comparaison secteurs aidés OM avec emploi général OM) -ss-indicateur 2 (comparaison secteurs aidés OM avec secteur analogue en métropole) | Cible initiale › 2010 › 0,60 2,90 | Cible initiale › 2011 › 0,6 2 | Cible initiale › 2012 › 0,7 2,5 | résultats › 2010 › -2,06 2,7 | résultats › 2011 › -1,3 4 | résultats › 2012 › -1,4 2,7 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 138-2.1 : Taux d’insertion des volontaires du SMA en fin de contrat | 77 | 80 | 79 | 75,2 | 74,8 | 71,9 |
 | 123-1.1 : Pourcentage des crédits de l’action n°1 "logement" engagés dans le cadre d’une convention d’action foncière | 20 (Gua) 15 (Mart) 40 (Réu) 30 (moyenne DOM) | > 50 > 50 > 90 > 50 | > 50 > 50 > 90 > 50 | 38 13,5 90 42,5 | 14,5 0 89 46,6 | 21,7 9,4 93,2 43,1 |
-<!-- /tableau -->
 
-Source : DéGéOM - Les réalisations 2012 sont en cours de consolidation et à considérer comme provisoires
+- **Source** : DéGéOM - Les réalisations 2012 sont en cours de consolidation et à considérer comme provisoires
+<!-- /tableau -->
 
 Concernant le sous-indicateur 1 de l’indicateur 138-1.1., il est négatif depuis 2009. Ces mauvais résultats sont à relier aux difficultés particulières rencontrées par les départements d’outre-mer cette même année. Toutefois, la situation s’est améliorée en 2010 et 2011 pour stagner en 2012.
 
@@ -640,7 +641,7 @@ Le résultat des indicateurs de performance sur les exercices précédents est p
 #### 1 - Une budgétisation et une exécution 2012 supérieures au budget triennal 2011-2013
 
 <!-- tableau id=p026-t539 pages=26 -->
-Tableau n° 7 : budget triennal 2011-2013 (en M€)
+- **Titre** : Tableau n° 7 : budget triennal 2011-2013 (en M€)
 
 |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -649,9 +650,9 @@ Tableau n° 7 : budget triennal 2011-2013 (en M€)
 | Ecart | 175 | 98 | 106 | 76 |
 | Dépenses exécutées | 2 067 | 2 178 | 1 937 | 2 024 |
 | Ecart / budget triennal | 69 | 65 | 3 | 41 |
-<!-- /tableau -->
 
-Source : DéGéOM
+- **Source** : DéGéOM
+<!-- /tableau -->
 
 Le montant total des crédits ouverts est éloigné des plafonds prévus par le triennal 2011-2013 en raison des reports. L’écart au triennal est moindre en 2012 qu’en 2011. En exécution, les montants constatés en 2012 sont supérieurs au plafond prévu par le triennal 2011-2013.
 

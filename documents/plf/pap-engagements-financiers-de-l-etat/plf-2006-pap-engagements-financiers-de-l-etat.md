@@ -73,7 +73,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -108,18 +107,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Engagements financiers de l’État -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Engagements financiers de l’État -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits par programme
+- **Titre** : Récapitulation des crédits par programme
 
 | Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -136,12 +131,9 @@ Récapitulation des crédits par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Engagements financiers de l’État -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -170,12 +162,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Engagements financiers de l’État -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -203,7 +192,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 9 -->
 
 # Programme 117 :
 
@@ -211,16 +199,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 › Charges de la dette de l’Etat | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -230,10 +215,8 @@ Autorisations d’engagement
 | Totaux |  | 39.173.600.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t379 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 › Charges de la dette de l’Etat | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -245,14 +228,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’Etat | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -262,10 +242,8 @@ Autorisations d’engagement
 | Totaux | 42.355.800.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t309 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 4 Charges de la dette de l’Etat | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -277,12 +255,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -295,14 +270,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -322,7 +294,6 @@ Action n°03 (0,05%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -380,7 +351,6 @@ En revanche, les dépenses de fonctionnement de l’AFT ne sont pas retranscrite
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 15 -->
 
 économique et financière » et « conduite et pilotage des politiques économique, financière et industrielle ».
 
@@ -416,7 +386,6 @@ En 2005, l'Agence France Trésor a tiré parti de la demande très forte pour de
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 16 -->
 
 Par ailleurs, pour explorer d’autres formes de demande, l’Agence France Trésor, à la suite de l’autorisation donnée par le législateur d’émettre des obligations dans une autre devise que l’euro, a continué de maintenir une veille avec l'aide des spécialistes en valeurs du Trésor (SVT) sur une éventuelle émission libellée en devise étrangère. Conformément au souhait exprimé par le Parlement, l’Agence France Trésor s’est limitée à l’étude d’une émission libellée en devises et couverte en change. En effet, si des émissions non couvertes en change pourraient à terme être envisagées pour assurer le budget de l’État contre des risques de change bien identifiés, cette réflexion apparaît aujourd’hui prématurée en l’absence d’une connaissance fine du bilan de l’État.
 
@@ -442,7 +411,6 @@ Les conditions générales que le marché des taux connaît depuis le début de 
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 17 -->
 
 La stratégie de gestion de la durée de vie moyenne de la dette, c’est-à-dire d’écart à la durée de vie moyenne spontanée, est en effet une démarche de long terme qui doit tenir compte des conditions des marchés de taux. En 2005, la conjonction de taux extrêmement bas en perspective historique et d’une appétence très forte des investisseurs pour des maturités longues allait dans le sens d’un allongement volontaire de la durée de vie moyenne de la dette : l’Agence France Trésor a intégré cette situation dans ses émissions en procédant à une opération « non spontanée » et d’ailleurs sans précédent récent parmi les pays développés : l’OAT 2055 permet ainsi à la France de bloquer pour 50 ans des taux qui historiquement sont plutôt attachés à des financements de 10 ans ou moins. En revanche, en cas de retour à des configurations de marché plus « normales » dans une perspective historique, la gestion active de la dette passerait à nouveau par la réduction de la durée de vie moyenne ; les opérations de swaps seraient donc reprises, après information du marché, dès que des conditions favorables -appréciées au regard des résultats produits par le modèle développé en 2001-, seraient à nouveau réunies.
 
@@ -480,7 +448,6 @@ Par ailleurs, contrairement aux mécanismes existants en matière de gestion de 
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 18 -->
 
 Les remboursements effectués sont centralisés par l’Agence Comptable Centrale du Trésor, qui réalise à la fois un contrôle de la validité des pièces et des opérations retranscrites en comptabilité générale de l’État.
 
@@ -532,7 +499,6 @@ Le résultat brut de ces opérations de placement représentait en 2004, 490,6 m
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 19 -->
 
 ###### 2. Contrôle des risques
 
@@ -578,7 +544,6 @@ Le cahier interne de procédures : il est approuvé par le directeur général d
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 20 -->
 
 sur opérations de pensions livrées et de contrats d’échange de taux d’intérêts, qui permet à l’État de se prémunir contre le risque de défaut de contreparties. L’Agence a revu en 2003 le cahier des limites afin d’unifier l’approche du risque propre à chaque type de transaction ; elle a achevé en 2005 une réécriture du reste du cahier des procédures qui soit cohérente avec cette approche intégrée.
 
@@ -592,7 +557,6 @@ La mise en place d’un nouveau référentiel comptable fondé sur les principes
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 21 -->
 
 ##### Objectifs et indicateurs
 
@@ -622,7 +586,6 @@ La maîtrise des risques oblige à mettre en place et maintenir des procédures 
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 22 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Couvrir le programme d’émission en toute sécurité.
 
@@ -634,20 +597,16 @@ L’Agence France Trésor a pu couvrir toutes ses adjudications en 2004 avec un 
 
 Les seuils fixés pour les taux de couverture des adjudications correspondent à ceux au-dessus desquels une adjudication est considérée par le marché, en l’état actuel, comme bien couverte. Le comportement de soumission aux adjudications dépend du contexte, notamment de l’appétit des investisseurs finaux et de la concurrence entre intermédiaires, aussi ces seuils peuvent-ils évoluer avec le temps. Par défaut, l’Agence France Trésor a fixé comme objectif de long terme les niveaux qualifiés de bons par le marché actuel. En terme de sécurité des adjudications, le ratio de couverture moyen des adjudications les plus risquées (moyenne des 5% des adjudications où le ratio de couverture est le plus faible) est stable en 2004 par rapport à 2003 et s'établit à 1,6 pour les OAT et BTAN. Concernant les BTF, ce ratio de couverture des adjudications les plus risqués est en hausse (2,6 contre 2,5 en 2003) ce qui traduit globalement une réalisation des adjudications dans des très bonnes conditions de sécurité.
 
-###### Indicateur n° 1 : Adjudications non couvertes ( 31 juillet 2005).
-
 <!-- tableau id=p022-t417 pages=22 -->
-Indicateur n° 1 : Adjudications non couvertes ( 31 juillet 2005).
+- **Titre** : Indicateur n° 1 : Adjudications non couvertes ( 31 juillet 2005).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre |  |  | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-###### Indicateur n° 2 : Taux de couverture moyen des adjudications ( 31 juillet 2005).
-
 <!-- tableau id=p022-t504 pages=22 -->
-Indicateur n° 2 : Taux de couverture moyen des adjudications ( 31 juillet 2005).
+- **Titre** : Indicateur n° 2 : Taux de couverture moyen des adjudications ( 31 juillet 2005).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -665,7 +624,6 @@ Dans le cadre d’un exercice budgétaire, le besoin de financement de l’Etat 
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 23 -->
 
 Il s’agit d’évaluer la réalisation effective du programme d’emprunt soit par rapport à une réalisation « aveugle », autrement dit linéaire faite indépendamment de toute prise en compte des informations de marché reçues par l’agence, soit par rapport à une exécution « normative » qui aurait été définie en début d’année et appliquée sans dévier. Depuis le début 2003, les données quotidiennes relatives aux obligations sont enregistrées par deux automates représentant chacun l’une des deux exécutions théoriques du programme, afin de juger a posteriori la pertinence des choix de l’Agence effectués pour déterminer la maturité et le volume des lignes obligataires présentées aux adjudications.
 
@@ -683,10 +641,8 @@ Indicateur synthétique des écarts de financement : la France obtient les meill
 
 Compte tenu de la nécessité d’une action qui soit lisible pour le marché et ne le prenne pas par surprise et des particularités techniques des indicateurs dues aux comportements du marché, l’Agence France Trésor doit viser des fluctuations par rapport aux deux automates qui restent dans des marges étroites.
 
-###### Indicateur n° 1 : Indicateur temps.
-
 <!-- tableau id=p023-t648 pages=23 -->
-Indicateur n° 1 : Indicateur temps.
+- **Titre** : Indicateur n° 1 : Indicateur temps.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -695,16 +651,13 @@ Indicateur n° 1 : Indicateur temps.
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 24 -->
 
 ###### Précisions méthodologiques :
 
 En partant de l’ensemble des obligations émises au cours d’une année (en respectant les maturités et les volumes associés), l’automate compare les taux résultant de la politique d’émission réelle par rapport à ce qu’aurait donné une réalisation linéaire et quotidienne du programme d’émission. C’est-à-dire que l’automate émet chaque jour ouvré sur l’ensemble des maturités un volume constant de façon à ce qu’en fin d’année il ait émis sur chaque maturité le même encours que l’Agence. Dans ce cas, la sous (sur)-performance de l’Agence mise en évidence par cet indicateur viendra des choix concernant le calendrier des opérations, mais aussi, mécaniquement, de l’existence même, pour des raisons opérationnelles, des dates d’adjudication prédéterminées. C’est pourquoi l’AFT tente actuellement, en complément, de mesurer l’ordre de grandeur théorique de l’effet statistiquement imputable à l’existence de dates d’adjudication fixées. Un écart de 3,9 signifie que le programme réalisé par l'Agence, traduit dans son équivalent 10 ans (c'est à dire traduit en un endettement sur 10 ans seulement) est plus coûteux en charge d'intérêt de 3,9 points de base que le programme de référence (endettement réalisé de manière linéaire tous les jours) traduit dans son équivalent 10 ans.
 
-###### Indicateur n° 2 : Indicateur allocation.
-
 <!-- tableau id=p024-t242 pages=24 -->
-Indicateur n° 2 : Indicateur allocation.
+- **Titre** : Indicateur n° 2 : Indicateur allocation.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -727,7 +680,6 @@ L’Agence France Trésor a souhaité atteindre cet objectif sans que cela influ
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 25 -->
 
 L’Agence France Trésor a ainsi déployé un portefeuille de swaps de taux d’intérêt, d’un montant de 61 Md € de l’automne 2001 à l’été 2002. De façon à réduire la durée de vie moyenne de sa dette, l’État est receveur de taux fixe long et payeur de taux fixe plus court. Aucune exposition aux taux euribor (moins d’un an) n’est conservée, tous les swaps étant compensés. Ce portefeuille initial de swaps a permis de réduire la durée de vie moyenne de la dette de 80 jours. Le rythme souhaité de baisse de la durée de vie moyenne de la dette était de 0,5 an chaque année.
 
@@ -743,10 +695,8 @@ En 2005, la durée de vie moyenne après swaps a continué de s’allonger, pass
 
 Nous inscrivons un objectif de durée de vie moyenne après swaps de 5,9 ans fin 2006, mais lequel n’a de sens que sous l’hypothèse de conditions de marché redevenues favorables et donc d’une reprise des swaps. Cela correspond à une réduction de la durée de vie moyenne après swap de 0,5 ans comme prévu chaque année depuis 2001 en tenant compte de l’effet de la suspension du programme depuis mi-2002 et donc du rallongement effectif de la durée de vie moyenne. Au delà de l’année 2006, les montants de swaps à mettre en œuvre doivent être gérés de manière à éviter un effet significatif sur le marché ; les objectifs pour les années ultérieures ne pourront être fixés qu’au vu de la réalisation de l’année en cours.
 
-###### Indicateur n° 1 : Durée de vie moyenne de la dette après swap.
-
 <!-- tableau id=p025-t450 pages=25 -->
-Indicateur n° 1 : Durée de vie moyenne de la dette après swap.
+- **Titre** : Indicateur n° 1 : Durée de vie moyenne de la dette après swap.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -773,14 +723,11 @@ La duration de la dette après swaps s’est établie fin 2004 à 4 ans et 307 j
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 26 -->
 
 La mise en place du portefeuille de swaps a permis de réduire initialement la duration de 63 jours. Depuis l’arrêt du programme de swaps, la contribution du portefeuille de swaps à la baisse de la duration de la dette n’est plus que de 38 jours fin 2004.
 
-###### Évolution de la durée de vie moyenne et de la duration après swaps
-
 <!-- tableau id=p026-t137 pages=26 -->
-Évolution de la durée de vie moyenne et de la duration après swaps
+- **Titre** : Évolution de la durée de vie moyenne et de la duration après swaps
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 |
 | --- | --- | --- | --- | --- | --- |
@@ -798,10 +745,8 @@ Compte tenu de l’ancienneté des titres et de la complexité de la réglementa
 
 Le volume de la dette financière non négociable représente 0,05 % du total de la dette financière de l’État. Elle a vocation à s’éteindre progressivement soit par remboursement au souscripteur, soit par prescription. Ces opérations doivent être réalisées dans des conditions de sécurité optimum.
 
-###### Indicateur n° 1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable.
-
 <!-- tableau id=p026-t437 pages=26 -->
-Indicateur n° 1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable.
+- **Titre** : Indicateur n° 1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -824,14 +769,11 @@ L’indicateur associé à cet objectif est par conséquent constitué par le so
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 27 -->
 
 Comme le montre le tableau ci-dessous, le niveau du compte du Trésor en fin de journée a été régulièrement réduit. Cette évolution ne peut être séparée de l’évolution du cadre d’action de l’Agence France Trésor et en particulier de l’entrée en vigueur de la convention État-Banque de France.
 
-###### Solde moyen du compte de l’État en fin de journée (en M€)
-
 <!-- tableau id=p027-t147 pages=27 -->
-Solde moyen du compte de l’État en fin de journée (en M€)
+- **Titre** : Solde moyen du compte de l’État en fin de journée (en M€)
 
 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 |
 | --- | --- | --- | --- | --- | --- |
@@ -850,10 +792,8 @@ Au total, l’objectif de l’Agence France Trésor est de parvenir à atteindre
 
 Il n’est pas prévu de modifier en 2006 le niveau de 100 M€ pour l’objectif de solde en fin de journée. A ce stade, tout progrès est, en effet, tributaire d’une nette amélioration de la prévisibilité des mouvements de trésorerie de l’État, en particulier des recettes fiscales et des versements de l’État à ses correspondants. L’année 2006 permettra également d’apprécier les contraintes supplémentaires découlant de l’entrée en vigueur de l’avenant à la convention de compte d’opérations de la BCEAO, le 20 septembre 2005.
 
-###### Indicateur n° 1 : Solde du compte de l’Etat à la Banque de France en fin de journée.
-
 <!-- tableau id=p027-t588 pages=27 -->
-Indicateur n° 1 : Solde du compte de l’Etat à la Banque de France en fin de journée.
+- **Titre** : Indicateur n° 1 : Solde du compte de l’Etat à la Banque de France en fin de journée.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -872,7 +812,6 @@ L’écart entre la cible d’un solde en fin de journée de 100 M€ et le rés
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 28 -->
 
 Le mode de calcul de l’indicateur de solde du compte en fin de journée a été modifié à partir de 2003, afin d’exclure du calcul du solde les journées où l’Agence France Trésor décide de maintenir un niveau du compte plus élevé pour des raisons qui rendent objectivement l’alternative du placement sur le marché contraire à l’intérêt financier de l’État. Cette décision est prise dans deux cas de figure seulement :
 
@@ -907,7 +846,7 @@ Ces instruments sont mis en œuvre de façon à rechercher l’objectif d’opti
 En pratique, le niveau de rémunération sur les pensions a été distingué de celui obtenu sur les dépôts auxquels l’Agence France Trésor a recours de façon privilégiée pour les placements les plus courts. L’écart entre les deux indicateurs s’explique par le fait que les taux d’intérêts obtenus sur les opérations de pension sont en général un peu moins favorables que sur les dépôts.
 
 <!-- tableau id=p028-t657 pages=28 -->
-Depuis 2000, l’Agence France Trésor a régulièrement amélioré les résultats de la gestion de la trésorerie comme le montre le tableau suivant :
+- **Titre** : Depuis 2000, l’Agence France Trésor a régulièrement amélioré les résultats de la gestion de la trésorerie comme le montre le tableau suivant :
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 |
 | --- | --- | --- | --- | --- | --- |
@@ -919,7 +858,6 @@ Ces résultats ont été obtenus en faisant usage de l’ensemble des instrument
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 29 -->
 
 Ce résultat tient à plusieurs facteurs.
 
@@ -929,10 +867,8 @@ Ce progrès est, en second lieu, le fruit d’un effort constant d’améliorati
 
 A cet égard, l’encadrement de la pratique financière dite du « crédit immédiat » le 1er octobre 2003 et la mise en place de l’annonce préalable par les collectivités locales et leurs établissements publics des opérations financières qu’elles initient et qui affectent le compte du Trésor (cf. indicateur n° 3) ont été des progrès décisifs. Les marges de d’amélioration sont désormais limitées.
 
-###### Indicateur n° 1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT).
-
 <!-- tableau id=p029-t244 pages=29 -->
-Indicateur n° 1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT).
+- **Titre** : Indicateur n° 1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation › EONIA + | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -942,7 +878,7 @@ Indicateur n° 1 : Rémunération des opérations de dépôts (prêts de liquidi
 ###### Indicateur n° 2 : Rémunération des opérations de pensions livrées réalisées avec les Spécialistes en Valeur du Trésor
 
 <!-- tableau id=p029-t351 pages=29 -->
-(prêts de liquidités garantis par une mise en pension auprès du Trésor de titres d’Etat d’un montant équivalent).
+- **Titre** : (prêts de liquidités garantis par une mise en pension auprès du Trésor de titres d’Etat d’un montant équivalent).
 
 | Unités | 2003 › Réalisation › SWAP EONIA - | 2004 › Prévision › SWAP EONIA - | 2004 › Réalisation › SWAP | 2005 › Prévision › SWAP EONIA - | 2006 › Prévision › SWAP EONIA - | Cible › SWAP EONIA - |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -965,12 +901,9 @@ Avec les opérations financières de l’Etat, sont également exécutées sur l
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 30 -->
-
-###### Flux moyens sur le compte unique en 2004 par type d'opérations.
 
 <!-- tableau id=p030-t094 pages=30 -->
-Flux moyens sur le compte unique en 2004 par type d'opérations.
+- **Titre** : Flux moyens sur le compte unique en 2004 par type d'opérations.
 
 | Flux moyens (M€) | Flux moyens | Répartition |
 | --- | --- | --- |
@@ -1002,10 +935,8 @@ Les résultats obtenus dépendent au premier chef du comportement des collectivi
 
 Les objectifs pour les années à venir seront affinés en fonction des résultats obtenus en 2004, date de la mise en place du dispositif législatif et réglementaire.
 
-###### Indicateur n° 1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor.
-
 <!-- tableau id=p030-t624 pages=30 -->
-Indicateur n° 1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor.
+- **Titre** : Indicateur n° 1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1020,7 +951,6 @@ L’écart entre le résultat prévisionnel et le résultat effectif 2004 et la 
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 31 -->
 
 réalisées par les comptables publics dans le cadre d’un système informatique spécifique, le Système d’Annonce Trésor (SAT) mis en place et géré par la direction générale de la comptabilité publique.
 
@@ -1074,7 +1004,6 @@ Note 3 : Le dispositif existant présente des faiblesses significatives nécessi
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 32 -->
 
 Note 4 : Le dispositif existant ne permet pas de couvrir les risques identifiés générés par les opérations de l’Agence.
 
@@ -1126,7 +1055,6 @@ Les commentaires des auditeurs externes en 2005 sur le contrôle interne ont ét
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 33 -->
 
 L’essentiel des incidents constatés en 2004 (39 sur 46) concerne la non-livraison de titres sur opérations de pensions livrées. Ces incidents n’ont pas eu d’impact sur la rémunération du compte et l’ont même dans la majorité des cas améliorée. L’année 2004 a été marquée par une forte augmentation des défauts de livraison sur les opérations de pensions livrées, à titre d’exemple, 10 défauts ont été constatés pour le seul mois de décembre. Le bon fonctionnement de ce marché constitue une préoccupation constante de l’Agence France Trésor depuis plusieurs années.  Le nombre important de non-livraison de titres constaté en 2004 (39) contre 28 en 2003 a conduit l’AFT à accroître ses rencontres avec les SVT et les représentants des systèmes de règlement livraison de place afin de trouver des solutions pérennes à ces dysfonctionnements.  L’agence a pris un certain nombre de décisions vis à vis des SVT. Lorsque elle est victime d'un défaut de livraison, elle réagit vivement auprès de sa contrepartie, sa réaction pouvant aller jusqu’à la suspension pure et simple. Elle a d’autre part travaillé avec la centrale française de livraison EUROCLEAR France afin que celle-ci mette en place des mesures concrètes permettant d’accroître le taux de dénouement des opérations. La conjonction de ces efforts et de ces premières décisions semblent commencer à porter leurs fruits puisque les premières statistiques disponibles pour le premier semestre 2005 laissent apparaître une diminution du nombre de non livraison de titres.
 
@@ -1152,10 +1080,8 @@ L’amélioration des notes attribuées par l’auditeur externe est, à l’exc
 
 L’Agence France Trésor est dépendante pour la bonne exécution de ses opérations des diligences mises en place par ses contreparties et ses partenaires. C’est pourquoi il est difficile de fixer des objectifs précis pour cet indicateur. Néanmoins, les actions engagées par l’Agence ainsi que celles qu’elle continuera à mener devraient permettre de diminuer l’occurrence des incidents les plus fréquemment constatés.
 
-###### Indicateur n° 1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
-
 <!-- tableau id=p033-t562 pages=33 -->
-Indicateur n° 1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
+- **Titre** : Indicateur n° 1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,12 +1096,9 @@ Indicateur n° 1 : Qualité du système de contrôle (occurrence des incidents o
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 34 -->
-
-###### Indicateur n° 2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
 
 <!-- tableau id=p034-t097 pages=34 -->
-Indicateur n° 2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
+- **Titre** : Indicateur n° 2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1186,16 +1109,13 @@ Indicateur n° 2 : Nombre d’incidents d’exécution des opérations de dette 
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 35 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p035-t240 pages=35 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous- | Autorisations d’engagement › action Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1243,16 +1163,13 @@ Les rendements sont repartis brièvement à la hausse au début de 2005, poussé
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 36 -->
 
 En dépit de cette hausse, les rendements ont repris un mouvement baissier en mars 2005 pour atteindre le 7 juillet un point bas historique de 3,08%, jamais atteint depuis 1946.
 
 Pour l’heure, les opérateurs anticipent un « statu quo » de la politique monétaire européenne jusqu’au printemps 2006, comme l’illustrent les prévisions de taux du tableau ci-dessous.
 
-###### Évolution des taux d’intérêt, prévisions du « Consensus Forecast »5 des économistes et anticipations de marché
-
 <!-- tableau id=p036-t180 pages=36 -->
-Évolution des taux d’intérêt, prévisions du « Consensus Forecast »5 des économistes et anticipations de marché
+- **Titre** : Évolution des taux d’intérêt, prévisions du « Consensus Forecast »5 des économistes et anticipations de marché
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,7 +1244,6 @@ Pour la France, une hausse des taux de 2% sur 2005 se traduirait par une augment
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 37 -->
 
 Impact sur la charge d'intérêt d'une hausse de 1% ou 2% sur les taux d'intérêt
 
@@ -1472,7 +1388,6 @@ Les variations de taux du marché influencent le taux moyen de la dette négocia
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 38 -->
 
 <!-- tableau id=p038-t128 pages=38 -->
 |  | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 (au 30/07) |
@@ -1482,10 +1397,8 @@ Les variations de taux du marché influencent le taux moyen de la dette négocia
 
 ###### 2. Indicateurs de contexte budgétaire
 
-###### 2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2005 et 2006 et projection illustrative jusqu’en 2009 (en Md€)
-
 <!-- tableau id=p038-t286 pages=38 -->
-2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2005 et 2006 et projection illustrative jusqu’en 2009 (en Md€)
+- **Titre** : 2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2005 et 2006 et projection illustrative jusqu’en 2009 (en Md€)
 
 | Besoin de financement | 2005 (PLF) | 2005 (décembre 2004)10 | 2005 (estimation septembre) | 2006 (PLF) | 2007 (projection) | 2008 (projection) | 2009 (projection) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1500,7 +1413,6 @@ Les variations de taux du marché influencent le taux moyen de la dette négocia
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 39 -->
 
 <!-- tableau id=p039-t078 pages=39 -->
 | Ressources de financement | 2005 (PLF) | 2005 (décembre 2004)10 | 2005 (estimation septembre) | 2006 (PLF) | 2007 (projection) | 2008 (projection) | 2009 (projection) |
@@ -1544,7 +1456,6 @@ En outre, il est à noter que l'accroissement continu de la dette publique corre
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 40 -->
 
 C'est ce que montre une simulation de l'évolution dans le temps du profil de remboursement prévisionnel Ce profil est élaboré, à la fin du premier semestre 2005, dans le cadre des engagements du programme français de stabilité communautaire 2005-2008 et sur la base d'hypothèses conventionnelles tenant à la reconduction de la structure du programme d'émissions 2005. Il apparaît que les amortissements de dette restent supérieurs à 90 Mds€ tout au long de la période 2010-2013 et tendent même à s'accroître.
 
@@ -1581,7 +1492,7 @@ Mds€
 La dette de l’État, suivant la définition de la notification à la Commission européenne, a, en France, atteint 839,9 Mds€ au 31 décembre 2004. La progression de la dette a été continue depuis la fin des années soixante-dix : l’encours était de 44,4 Mds€ au 31 décembre 1978. Rapporté au PIB, ce mouvement s’est cependant infléchi entre 1998 (46 % du PIB au 31/12/1998) et 2000 (45,2 % au 31/12/2000) avant de reprendre à partir de 2001 pour atteindre 51 % du PIB au 31/12/2004.
 
 <!-- tableau id=p040-t487 pages=40 -->
-L’encours nominal de la dette négociable de l’État devrait évoluer selon les lignes suivantes :
+- **Titre** : L’encours nominal de la dette négociable de l’État devrait évoluer selon les lignes suivantes :
 
 |  | Fin 2003 | Fin 2004 | Fin juin 2005 | Fin 2005 (estimation)17 | Fin 2006 (projection) |
 | --- | --- | --- | --- | --- | --- |
@@ -1602,12 +1513,9 @@ La dette des administrations publiques françaises atteignait 1065,7 Mds€ soit
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 41 -->
-
-###### Dette publique en % du PIB, notifiée à la Commission européenne
 
 <!-- tableau id=p041-t094 pages=41 -->
-Dette publique en % du PIB, notifiée à la Commission européenne
+- **Titre** : Dette publique en % du PIB, notifiée à la Commission européenne
 
 |  | 2001 | 2002 | 2003 | 2004 |
 | --- | --- | --- | --- | --- |
@@ -1662,12 +1570,9 @@ SOLDE DE LA SECTION 2-DECOUVERT LIMITATIF
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 42 -->
-
-###### Charge budgétaire constatée en exécution et/ou prévue (M€)
 
 <!-- tableau id=p042-t094 pages=42 -->
-Charge budgétaire constatée en exécution et/ou prévue (M€)
+- **Titre** : Charge budgétaire constatée en exécution et/ou prévue (M€)
 
 | Composantes du programme | 200219 Résultat | 19 2003 Résultat | 19 2004 Résultat | 19 2005 LFI | 19 2006 PLF |
 | --- | --- | --- | --- | --- | --- |
@@ -1699,16 +1604,13 @@ Depuis 2002, le programme « dette et trésorerie » de l’Agence France Tréso
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 43 -->
 
 L’approche retenue pour le calcul en droits constatés de la charge de la dette négociable et de l’impact des opérations de swaps de taux d’intérêt obéit aux mêmes règles que celles retenues dans le compte général de l’administration des finances (CGAF).
 
 S’agissant de la dette non négociable et des recettes en atténuation de charges (autres que les coupons courus perçus à l’émission), la règle générale est de reprendre le chiffrage retenu en comptabilité budgétaire. Les recettes et dépenses imputées budgétairement sur l’année sont en effet, dans la plupart des cas, identiques à celles courues sur l’année (grâce, en particulier, à la période dite « complémentaire » qui permet de rattacher à l’année n une dépense ou une recette survenue en tout début d’année n + 1 mais qui porte sur l’année n). De plus, les montants en jeu sont très faibles, comparativement aux autres charges, ce qui rend marginale une éventuelle correction.
 
-###### Charge de la dette 2006 en comptabilité budgétaire (M€)
-
 <!-- tableau id=p043-t205 pages=43 -->
-Charge de la dette 2006 en comptabilité budgétaire (M€)
+- **Titre** : Charge de la dette 2006 en comptabilité budgétaire (M€)
 
 | Comptabilité budgétaire | Recettes | Dépenses | Solde* |
 | --- | --- | --- | --- |
@@ -1736,19 +1638,16 @@ Charge de la dette 2006 en comptabilité budgétaire (M€)
 | Divers | 15,0 | 59,0 | 44,0 |
 | ENSEMBLE | 4 924,5 | 43 588,1 | 38 663,6 |
 
-* Dépenses - recettes (valeur négative si recettes > dépenses)
+- **Note** : * Dépenses - recettes (valeur négative si recettes > dépenses)
 <!-- /tableau -->
 
 des exemples d’écarts entre les résultats des comptabilités en optique budgétaire et en droits constatés : d’une part, concernant les swaps réalisés avant la fin 2001, il n’y avait pas de prise en compte en optique budgétaire en 2001, en raison de l’absence de décaissement d’intérêts ; d’autre part, concernant l’accroissement du stock des BTF en cours d’année 2002 et 2003, la totalité des intérêts sur l’année d’émission sont pris en compte en optique budgétaire puisqu’ils sont précomptés, alors qu’en comptabilité d’engagement les intérêts sont répartis entre l’année d’émission et l’année d’échéance prorata temporis). Les exercices 2004 et 2005 ne donnent pas matière à exemples nouveaux.
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 44 -->
-
-###### Charge de la dette 2006 en comptabilité en droits constatés (M€)
 
 <!-- tableau id=p044-t094 pages=44 -->
-Charge de la dette 2006 en comptabilité en droits constatés (M€)
+- **Titre** : Charge de la dette 2006 en comptabilité en droits constatés (M€)
 
 | Comptabilité d’exercice | Produits | Charges | Charge nette* |
 | --- | --- | --- | --- |
@@ -1778,7 +1677,7 @@ Charge de la dette 2006 en comptabilité en droits constatés (M€)
 | › Divers | 15,0 | 59,0 | 44,0 |
 | › ENSEMBLE | 3 650,6 | 42 248,5 | 38 597,9 |
 
-* Valeur négative si produits > charges.
+- **Note** : * Valeur négative si produits > charges.
 <!-- /tableau -->
 
 ###### 3. Moyens de l’Agence France Trésor
@@ -1795,12 +1694,9 @@ Il est à noter que l’unité opérationnelle (UO) gérée par l’AFT ne compr
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 45 -->
-
-###### Répartition des dépenses de fonctionnement de l’AFT (M€)
 
 <!-- tableau id=p045-t094 pages=45 -->
-Répartition des dépenses de fonctionnement de l’AFT (M€)
+- **Titre** : Répartition des dépenses de fonctionnement de l’AFT (M€)
 
 |  | 2002 Résultat | 2003 Résultat | 2004 Résultat | 2005 Prévision | 2006 Prévision | 2007 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1810,13 +1706,11 @@ Répartition des dépenses de fonctionnement de l’AFT (M€)
 | Investissement | 0,02 | 0 | 1,7** | 0,68 | 0,5 | - |
 | Total | - | - | 5,5 | 4,5 | 4,5 | - |
 
-* Entre 2001 et 2003, les dépenses de traitements étaient évaluées forfaitairement en fonction de l’évolution de la valeur du point fonction publique et de la variation des effectifs ; le montant 2004 reflète l’état réel de ce poste. **Ce montant correspond aux sommes engagées en 2004.
+- **Note** : * Entre 2001 et 2003, les dépenses de traitements étaient évaluées forfaitairement en fonction de l’évolution de la valeur du point fonction publique et de la variation des effectifs ; le montant 2004 reflète l’état réel de ce poste. **Ce montant correspond aux sommes engagées en 2004.
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p045-t305 pages=45 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- |
@@ -1824,12 +1718,11 @@ Répartition des dépenses de fonctionnement de l’AFT (M€)
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  | 0 | 0 |
 |  | Total pour le programme | 39.173.600.000 | 39.173.600.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 46 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1861,12 +1754,9 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 47 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p047-t130 pages=47 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1928,7 +1818,6 @@ Les modalités de déversement correspondant à ce programme sont détaillées d
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 117 : Charge de la dette et trésorerie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 48 -->
 
 Modalités de rapprochement et de ventilation des dépenses du programme « Conduite et pilotage des politiques économique, financière et industrielle » dans le programme « Charge de la dette et trésorerie de l’Etat ».
 
@@ -1944,7 +1833,6 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 49 -->
 
 # Programme 114 :
 
@@ -1952,16 +1840,13 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 50 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p050-t244 pages=50 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -1978,10 +1863,8 @@ Autorisations d’engagement
 | Totaux |  | 278.900.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p050-t503 pages=50 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -2000,14 +1883,11 @@ Crédits de paiement
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 51 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p051-t174 pages=51 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -2019,10 +1899,8 @@ Autorisations d’engagement
 | Totaux | 125.360.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p051-t359 pages=51 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -2036,12 +1914,9 @@ Crédits de paiement
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 52 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p052-t131 pages=52 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2052,14 +1927,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 53 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p053-t222 pages=53 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2085,7 +1957,6 @@ Action n°05 (58,44%)
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 54 -->
 
 ### Présentation du programme
 
@@ -2143,7 +2014,6 @@ Les budgets opérationnels de programme (BOP) sont au nombre de deux : l’un co
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 55 -->
 
 ###### Présentation de la structuration en actions
 
@@ -2201,7 +2071,6 @@ Il s’agit principalement de dispositifs de :
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 56 -->
 
 Industriel (CFDI) et par le Crédit d’Equipement des Petites et Moyennes Entreprises (CEPME) ;
 
@@ -2245,7 +2114,6 @@ Les engagements internationaux de la France (réglementation communautaire et co
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 57 -->
 
 L’assurance-crédit consiste à couvrir un assuré, à long terme ou à court terme, qui exporte auprès d'un acheteur public ou privé. L'essentiel de l’encours est constitué par des affaires à moyen et long terme ou dont la durée de fabrication est importante, l’assurance-crédit ne couvrant plus que de manière résiduelle les risques à court terme. Cette procédure couvre les exportateurs contre le risque d’interruption de leur contrat, et les banques contre le risque de non remboursement des crédits à l’exportation. Précisément, les risques couverts sont de deux ordres :
 
@@ -2277,7 +2145,6 @@ Afin que l’Etat ne soit pas exposé à un risque budgétaire sur cette garanti
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 58 -->
 
 La gestion à l’équilibre de la procédure est assurée par la mutualisation des dossiers, permettant aux flux liés aux appels d’offres gagnés et perdus de s’équilibrer. Cet aspect est un objectif à part entière qui permet à la procédure de rester dans le cadre des règles communautaires.
 
@@ -2325,7 +2192,6 @@ Dans ces trois cas, l’ensemble des garanties a été accordé pour favoriser l
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 59 -->
 
 ##### Objectifs et indicateurs
 
@@ -2359,7 +2225,6 @@ Plusieurs considérations ont guidé le choix des objectifs de ce programme :
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 60 -->
 
 - De manière générale, le propre de ces dispositifs est de faire supporter à l’Etat des risques qui ne peuvent l’être par le marché à un moindre coût. La minimisation de l’exposition de l’Etat ne peut être un objectif en soi sans faire perdre de vue l’intérêt général poursuivi qui est précisément de transférer ces risques à l’Etat.
 
@@ -2371,10 +2236,8 @@ Trois objectifs majeurs se dégagent. Le premier est lié à l’assurance créd
 
 Pour concourir à une gestion équilibrée à moyen terme du risque pris par l’Etat au travers de ses garanties et ses promesses de garanties, tout en servant au mieux les besoins et la demande des entreprises, il convient ne pas concentrer les prises en garantie sur les plus mauvaises catégories de risques. Les niveaux de primes facturées aux entreprises traduisent déjà les différentes qualités de risques garantis par l’Etat et concourent ainsi à l’équilibre des procédures. Toutefois, il paraît utile d’observer  le maintien d’un indice moyen pondéré de risque du portefeuille garanti, ainsi qu’un indice moyen pondéré des flux de prise en garantie sur l’année. L’OCDE classe chaque année tous les pays en sept catégories de risques, du meilleur au plus dégradé, et une catégorie comprise entre 1 et 7 peut ainsi être associée à chaque prise en garantie effectuée par la Coface pour le compte de l’Etat, permettant ensuite le calcul des indices moyens pondérés présentés à l’indicateur n° 1. La cible d’un indice maintenu entre les niveaux 2 et 4,5 parait appropriée : les meilleures catégories OCDE doivent être prises en charge par le marché privé quand il le peut, et un indice trop élevé conduit à un risque global budgétairement difficilement maîtrisable à moyen terme.
 
-###### Indicateur n° 1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit.
-
 <!-- tableau id=p060-t472 pages=60 -->
-Indicateur n° 1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit.
+- **Titre** : Indicateur n° 1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2396,12 +2259,9 @@ L’indicateur position nette réévaluée permet de mesurer la performance des 
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 61 -->
-
-###### Indicateur n° 1 : Position nette réévaluée.
 
 <!-- tableau id=p061-t097 pages=61 -->
-Indicateur n° 1 : Position nette réévaluée.
+- **Titre** : Indicateur n° 1 : Position nette réévaluée.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2424,10 +2284,8 @@ Le second indicateur choisi est le « taux de retour en fin de période de garan
 
 Il permet de mesurer les retours de la prospection pendant les années où l’Etat soutient la prospection de l’entreprise, c'est-à-dire à la fin de l’échéancier d’indemnisation sur lequel se sont accordés l’entreprise et l’Etat. Cet indicateur traduit l’efficacité de l’intervention publique sur une période plus courte que le premier, et représente un indicateur de suivi intéressant, puisque l’Etat ne peut agir que pendant la période de garantie.
 
-###### Indicateur n° 1 : Effet de levier de l’assurance-prospection.
-
 <!-- tableau id=p061-t448 pages=61 -->
-Indicateur n° 1 : Effet de levier de l’assurance-prospection.
+- **Titre** : Indicateur n° 1 : Effet de levier de l’assurance-prospection.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2442,10 +2300,8 @@ Somme des exportations générées par les prospections sur la durée de vie ent
 
 ###### Source des données : Coface.
 
-###### Indicateur n° 2 : Taux de retour en fin de période de garantie
-
 <!-- tableau id=p061-t601 pages=61 -->
-Indicateur n° 2 : Taux de retour en fin de période de garantie
+- **Titre** : Indicateur n° 2 : Taux de retour en fin de période de garantie
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2460,16 +2316,13 @@ Rapport entre la somme des chiffres d’affaire déclarés au cours de la pério
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 62 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p062-t240 pages=62 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2499,16 +2352,13 @@ En application de l’article 10 de la loi organique, le programme supporte les 
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 63 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Agriculture et environnement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p063-t179 pages=63 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2528,10 +2378,8 @@ Le projet de loi de finances propose donc une dotation identique à celle de 200
 
 ##### Action n° 02 : Soutien au domaine social, logement, santé
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p063-t492 pages=63 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2553,7 +2401,6 @@ La garantie de l’Etat est mise en jeu en application de l’article R 314-1 du
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 64 -->
 
 Ce poste est en sensible diminution depuis plusieurs années, compte tenu de la forte réduction du nombre de prêts et de leur perte d’attractivité. En 2006, afin de continuer d’ajuster le plus précisément possible les prévisions de loi de finances à la dépense, 0,15 M€ ont été budgétisés.
 
@@ -2561,10 +2408,8 @@ Ce poste est en sensible diminution depuis plusieurs années, compte tenu de la 
 
 ##### Action n° 03 : Financement des entreprises et industrie
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p064-t221 pages=64 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2592,10 +2437,8 @@ La poursuite de la liquidation amiable des Sociétés de Développement Régiona
 
 ##### Action n° 04 : Développement international de l’économie française
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p064-t627 pages=64 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2605,7 +2448,6 @@ Crédits demandés pour 2006
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 65 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2637,10 +2479,8 @@ Les crédits de 51 M€ se décomposent de la façon suivante :
 
 ##### Action n° 05 : Autres garanties
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p065-t546 pages=65 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2658,14 +2498,11 @@ Les crédits inscrits sur cette action ont vocation à couvrir principalement le
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 66 -->
 
 Une dotation de 2,6 M€ est également prévue pour les appels en garantie émis par la Banque Européenne d’Investissement (BEI) au titre des conventions de Lomé et des accords de Cotonou. En 2005, les engagements prévisionnels - 2,6 M€ - sont d’un montant légèrement inférieur aux montants 2004 (3,8 M€), certains prêts étant arrivés à échéance sans que de nouveaux défauts de paiement soient à signaler. En 2006, étant donné qu’aucun prêt n’arrive à échéance cette année-là et si aucun nouveau défaut de paiement n’est à signaler, le montant des engagements prévisionnels sera stable par rapport à 2005.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p066-t202 pages=66 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2673,12 +2510,11 @@ Une dotation de 2,6 M€ est également prévue pour les appels en garantie émi
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 278.900.000 |  | 278.900.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 67 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2712,12 +2548,9 @@ Autres garanties
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 68 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p068-t130 pages=68 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2773,7 +2606,6 @@ Les modalités générales de déversement correspondant à ce programme sont d�
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 114 : Appels en garantie de l’État (crédits évaluatifs) -->
-<!-- pied-page: 69 -->
 
 Modalités de rapprochement et de ventilation des dépenses du programme « Conduite et pilotage des politiques économique, financière et industrielle » dans le programme « Appels en garantie de l’Etat ».
 
@@ -2785,7 +2617,6 @@ La ventilation de ces coûts est effectuée selon la clé de répartition décri
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 71 -->
 
 # Programme 145 :
 
@@ -2793,16 +2624,13 @@ La ventilation de ces coûts est effectuée selon la clé de répartition décri
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 72 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p072-t244 pages=72 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -2811,10 +2639,8 @@ Autorisations d’engagement
 | Totaux |  | 1.200.000.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p072-t374 pages=72 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -2825,14 +2651,11 @@ Crédits de paiement
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 73 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p073-t174 pages=73 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -2841,10 +2664,8 @@ Autorisations d’engagement
 | Totaux | 1.264.420.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p073-t304 pages=73 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -2855,12 +2676,9 @@ Crédits de paiement
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 74 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p074-t131 pages=74 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2873,14 +2691,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 75 -->
 
 #### Évaluation des dépenses fiscales23
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p075-t180 pages=75-76 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p075-t180 pages=75-76 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -2919,17 +2735,14 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 76 -->
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 75 -->
 
 [^23]: 23 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 76 -->
 
 Le coût de l'exonération des intérêts et primes versés dans le cadre de l'épargne logement (140101), également présentée dans les dépenses fiscales du programme « Développement et amélioration de l’offre de logement », est estimé à 1900 M€ en 2004, à 1720 M€ en 2005 et à 1700 M€ en 2006.
 
@@ -2937,14 +2750,11 @@ De même, l’exonération des intérêts des CODEVI (140104), rattachée au pro
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 77 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p077-t222 pages=77 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2961,7 +2771,6 @@ Action n°02 (0,75%)
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 78 -->
 
 ### Présentation du programme
 
@@ -3000,7 +2809,7 @@ Le programme comprend deux actions :
 - Instruments de financement du logement : divers instruments de soutien au financement du logement donnent lieu à une dépense budgétaire. Il s’agit essentiellement de dispositifs en extinction, dont l’impact budgétaire diminue chaque année.
 
 <!-- tableau id=p078-t457 pages=78 -->
-Encours à fin décembre 2004
+- **Titre** : Encours à fin décembre 2004
 
 | Unités : M€ | Encours | dont Intérêts capitalisés |
 | --- | --- | --- |
@@ -3014,14 +2823,13 @@ Encours à fin décembre 2004
 | › Livret Bleu PP | 16.417 | 342 |
 | Totaux | 593.511 | 18.272 |
 
-* Intérêts accumulés dans l'année sur CEL et PEL confondus, primes d’état PEL comprises.
+- **Note** : * Intérêts accumulés dans l'année sur CEL et PEL confondus, primes d’état PEL comprises.
 <!-- /tableau -->
 
 [^24]: 24 La Poste centralise tous ses produits d’épargne réglementée à la Caisse Nationale d’Epargne, intégrée aux Fonds d’Epargne de la CDC. Certains de ces produits devraient être transférés à un établissement de crédit postal, lors de sa création.
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 79 -->
 
 ### Présentation des actions
 
@@ -3059,7 +2867,6 @@ Les partenaires de l’Etat sont la Caisse des dépôts et consignations et la C
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 80 -->
 
 L’Etat assure également d’éventuelles dotations d’équilibre du fonds de garantie des prêts aidés gérés par le Crédit foncier.
 
@@ -3111,7 +2918,6 @@ Il s’agit de s’assurer de l’efficacité des dispositifs d’accession à l
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 81 -->
 
 général. La rémunération est fixée de manière automatique, depuis le 1er juillet 2004, en fonction de l’inflation et des taux courts de marché. L’emploi des ressources en prêts pour financer le logement social, la politique de la ville ou diverses missions d’intérêt général (financement des PME, infrastructures de transport par exemple) et le placement en produits financiers de la part de la ressource non employée nécessaire à assurer sa liquidité et à couvrir les risques doivent permettre d’assurer la rémunération des épargnants et des réseaux distributeurs.
 
@@ -3123,10 +2929,8 @@ La part des Fonds d’Epargne employée au financement des organismes de logemen
 
 Le Prêt Locatif Social (PLS) est un prêt aux organismes de logement social, qui se financent auprès d’établissements de crédit ayant réservé une enveloppe de refinancement sur ressource des Fonds d’Epargne, au cours d’une adjudication, sous la responsabilité de la direction du Trésor. Les établissements de crédit répercutent sur le taux des prêts aux organismes sociaux la marge qu’ils prennent sur le taux de refinancement. Le niveau de cette marge constitue donc un indicateur de l’efficacité du dispositif (indicateur n° 2). Plus le niveau est faible, plus le produit est efficace. Le levier d’action est constitué par le calibrage technique du produit, qui détermine son attractivité pour les banques.
 
-###### Indicateur n° 1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
-
 <!-- tableau id=p081-t415 pages=81 -->
-Indicateur n° 1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
+- **Titre** : Indicateur n° 1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3139,10 +2943,8 @@ Sources des données : les données sont issues du rapport annuel de la caisse d
 
 L’indicateur est construit en rapportant l’encours du flux des prêts de l’année sur Fonds d’épargne intéressant le logement social à l’encours total des fonds disponibles. Maintenir un seuil minimum permet d’illustrer que la ressource est adaptée à des financements attractifs pour les organismes de logement social.
 
-###### Indicateur n° 2 : Marge moyenne des établissements de crédit sur les prêts locatifs sociaux (PLS).
-
 <!-- tableau id=p081-t578 pages=81 -->
-Indicateur n° 2 : Marge moyenne des établissements de crédit sur les prêts locatifs sociaux (PLS).
+- **Titre** : Indicateur n° 2 : Marge moyenne des établissements de crédit sur les prêts locatifs sociaux (PLS).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3157,7 +2959,6 @@ L’indicateur est construit en effectuant la moyenne des marges des établissem
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 82 -->
 
 ###### Objectif n° 2 (du point de vue du citoyen) : Optimiser les conditions de financement de l’accession à la propriété.
 
@@ -3171,10 +2972,8 @@ La dépense budgétaire liée à l’épargne logement (paiement des primes) dé
 
 Enfin, le taux de transformation des dépôts d’épargne logement en prêts (indicateur n°4) permet de mesurer dans quelle proportion ces produits sont utilisés conformément à leur vocation initiale et de juger parallèlement des effets de la réforme intervenue en 2002, conditionnant l’octroi de la prime à la souscription d’un prêt au logement.
 
-###### Indicateur n° 1 : Marge moyenne des établissements de crédit sur le financement des prêts sociaux de location-accession (PSLA) accordés sur les ressources des fonds d’épargne.
-
 <!-- tableau id=p082-t530 pages=82 -->
-Indicateur n° 1 : Marge moyenne des établissements de crédit sur le financement des prêts sociaux de location-accession (PSLA) accordés sur les ressources des fonds d’épargne.
+- **Titre** : Indicateur n° 1 : Marge moyenne des établissements de crédit sur le financement des prêts sociaux de location-accession (PSLA) accordés sur les ressources des fonds d’épargne.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3187,10 +2986,8 @@ Sources des données : la source des données est constituée par les résultats
 
 L’indicateur est construit en effectuant la moyenne des marges des établissements de crédit sur les enveloppes de refinancement, pondérée par leur poids dans l’enveloppe réservée à la CDC. Le taux pour l’épargnant dépend directement du taux des prêts des établissements de crédit aux organismes sociaux.
 
-###### Indicateur n° 2 : Taux de sinistralité sur prêts « accession sociale » bénéficiant de la garantie de l’État.
-
 <!-- tableau id=p082-t696 pages=82 -->
-Indicateur n° 2 : Taux de sinistralité sur prêts « accession sociale » bénéficiant de la garantie de l’État.
+- **Titre** : Indicateur n° 2 : Taux de sinistralité sur prêts « accession sociale » bénéficiant de la garantie de l’État.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3201,7 +2998,6 @@ Indicateur n° 2 : Taux de sinistralité sur prêts « accession sociale » bén
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 83 -->
 
 Sources des données : les données sont fournies par la SGFGAS jusqu’au 31 décembre 2005.
 
@@ -3209,10 +3005,8 @@ Tout prêt garanti par le Fonds de garantie pour l’accession sociale à la pro
 
 A partir de 2006, un nouveau mécanisme de garantie des prêts sera mis en œuvre.
 
-###### Indicateur n° 3 : Taux de régularisation des multi-détentions de PEL dans les établissements contrôlés.
-
 <!-- tableau id=p083-t202 pages=83 -->
-Indicateur n° 3 : Taux de régularisation des multi-détentions de PEL dans les établissements contrôlés.
+- **Titre** : Indicateur n° 3 : Taux de régularisation des multi-détentions de PEL dans les établissements contrôlés.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3225,10 +3019,8 @@ La multi détention de PEL se traduit par des homonymies dans les destinataires 
 
 Sources des données : les données sont fournies par certaines banques, la CDC, et le Crédit Foncier de France (qui assurent le paiement des primes et le contrôle des détenteurs de PEL).
 
-###### Indicateur n° 4 : Taux de transformation des dépôts d’épargne logement en prêts.
-
 <!-- tableau id=p083-t419 pages=83 -->
-Indicateur n° 4 : Taux de transformation des dépôts d’épargne logement en prêts.
+- **Titre** : Indicateur n° 4 : Taux de transformation des dépôts d’épargne logement en prêts.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3247,7 +3039,6 @@ Le programme recense tous les produits d’épargne réglementée dont la collec
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 84 -->
 
 La solidité du résultat net des fonds d’épargne (avant prélèvement) témoigne de la bonne gestion des dispositifs d’épargne réglementée par la Direction des Fonds d’Epargne de la Caisse des dépôts et consignations, sous la tutelle de la direction générale du trésor et de la politique économique, et de leur équilibre. L’indicateur n° 1 permet de s’assurer que le résultat net des fonds d’épargne porté dans les comptes du rapport annuel est maintenu à un niveau satisfaisant d’une année sur l’autre, assurant ainsi que l’équilibre financier des fonds d’épargne est réalisé, sans toutefois qu’il soit possible de fixer une cible pluriannuelle ; par ailleurs, les prévisions ne sont fournies annuellement par la Caisse des dépôts que pour l’année en cours.
 
@@ -3255,10 +3046,8 @@ Le rapport de la valeur des actifs financiers en valeur comptable à celui des d
 
 Les leviers d’action sont la participation des services du ministère chargé de l’économie au Comité des fonds d’épargne de la Caisse des dépôts et consignations. Ce comité veille à l’équilibre des fonds d’épargne et oriente sa politique de gestion financière.
 
-###### Indicateur n° 1 : Résultat net des fonds d’épargne.
-
 <!-- tableau id=p084-t271 pages=84 -->
-Indicateur n° 1 : Résultat net des fonds d’épargne.
+- **Titre** : Indicateur n° 1 : Résultat net des fonds d’épargne.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3269,10 +3058,8 @@ Indicateur n° 1 : Résultat net des fonds d’épargne.
 
 ###### Source des données : Fonds d’épargne.
 
-###### Indicateur n° 2 : Indicateur de liquidité globale.
-
 <!-- tableau id=p084-t381 pages=84 -->
-Indicateur n° 2 : Indicateur de liquidité globale.
+- **Titre** : Indicateur n° 2 : Indicateur de liquidité globale.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3287,16 +3074,13 @@ Mode de calcul : Actifs financiers en valeur comptable, toutes sections confondu
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 85 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p085-t240 pages=85 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3309,10 +3093,8 @@ Mode de calcul : Actifs financiers en valeur comptable, toutes sections confondu
 
 ##### Action n° 01 : Épargne logement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p085-t460 pages=85 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3338,7 +3120,6 @@ La dépense budgétaire associée au paiement des primes Epargne Logement compre
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 86 -->
 
 - au paiement des primes liées aux plans épargne logement.
 
@@ -3424,14 +3205,11 @@ Exécution (M€) Inscription LFI (M€) Nombre de primes payées
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 87 -->
 
 ##### Action n° 02 : Instruments de financement du logement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p087-t147 pages=87 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3473,16 +3251,13 @@ La dépense concernant ces dispositifs diminue également (de 0,56 M€ en 2001 
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 88 -->
 
 − Amélioration de l'habitat rural : 40.000 € (AE=CP)
 
 Le Crédit Foncier de France paie les primes et subventions pour l'amélioration de l'habitat sur une avance prévisionnelle de 5,8M€ octroyée par l'Etat en 2004, dont un solde de 2,6M€ est disponible et suffisante à couvrir les dépenses des exercices 2005 et 2006. Il ne facture donc à l'Etat que les frais de gestion qu'il supporte pour cette activité. La prévision fournie par le CFF se situe à 40.000€ pour l'exercice 2006.
 
-###### Synthèse des prévisions pour 2006
-
 <!-- tableau id=p088-t187 pages=88 -->
-Synthèse des prévisions pour 2006
+- **Titre** : Synthèse des prévisions pour 2006
 
 | Dispositif | Dépense 2006 (en €) |
 | --- | --- |
@@ -3493,10 +3268,8 @@ Synthèse des prévisions pour 2006
 | TOTAL | 8.940.000 |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p088-t385 pages=88 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3504,7 +3277,7 @@ Synthèse des prévisions pour 2006
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 1.200.000.000 |  | 1.200.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Les dépenses liées à la mise en œuvre du programme Epargne sont annuelles. Les crédits sont donc programmés en AE = CP. Elles sont réalisées de la manière suivante :
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Les dépenses liées à la mise en œuvre du programme Epargne sont annuelles. Les crédits sont donc programmés en AE = CP. Elles sont réalisées de la manière suivante :
 <!-- /tableau -->
 
 S'agissant de l'action n°1, chaque mois, le Crédit Foncier de France (CFF), chargé pour le compte de l'Etat de la liquidation des primes Epargne Logement, adresse à la Direction Générale du Trésor et de la Politique Economique sa prévision de dépense pour le mois suivant. Cette prévision est ajustée de l'excédent (ou du déficit) "Provision versée par l'Etat – Dépense effective du CFF" du mois précédent.
@@ -3517,13 +3290,11 @@ S'agissant de l'action n°2, les dépenses sont réalisées en compensation exac
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 145 : Épargne -->
-<!-- pied-page: 89 -->
 
 La CDC assure, pour le compte de l'Etat,  jusqu'au 1er janvier 2006 (date de création de La Banque Postale) la liquidation des primes Epargne Logement de La Poste. A compter de cette date, l'activité Epargne Logement de La Poste sera assurée par La Banque Postale dans des conditions de droit commun : en particulier, le paiement des primes sera assuré par le Crédit foncier de France.
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
-<!-- pied-page: 91 -->
 
 # Programme 168 :
 
@@ -3531,16 +3302,13 @@ La CDC assure, pour le compte de l'Etat,  jusqu'au 1er janvier 2006 (date de cr�
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
-<!-- pied-page: 92 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p092-t244 pages=92 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -3548,10 +3316,8 @@ Autorisations d’engagement
 | Totaux |  | 237.000.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p092-t361 pages=92 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -3561,14 +3327,11 @@ Crédits de paiement
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
-<!-- pied-page: 93 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p093-t174 pages=93 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -3576,10 +3339,8 @@ Autorisations d’engagement
 | Totaux | 243.000.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p093-t291 pages=93 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -3589,12 +3350,9 @@ Crédits de paiement
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
-<!-- pied-page: 94 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p094-t131 pages=94 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3606,14 +3364,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
-<!-- pied-page: 95 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p095-t222 pages=95 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3651,7 +3406,6 @@ L’Etat rembourse chaque année une partie des majorations légales de rentes v
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
-<!-- pied-page: 96 -->
 
 ###### Mise en œuvre
 
@@ -3681,16 +3435,13 @@ L’élaboration d’objectifs pour ce programme n’apparaît pas pertinente ca
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
-<!-- pied-page: 97 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p097-t240 pages=97 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Participation de l’État aux majorations de rentes viagères Total | 237.000.000 237.000.000 | Autorisations d’engagement › Titre 2 › 237.000.000 237.000.000 | Autorisations d’engagement › Autres titres › 237.000.000 237.000.000 | Autorisations d’engagement › Total › 237.000.000 237.000.000 | 237.000.000 237.000.000 | Crédits de paiement › Titre 2 › 237.000.000 237.000.000 | Crédits de paiement › Autres titres › 237.000.000 237.000.000 | Crédits de paiement › Total › 237.000.000 237.000.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3701,10 +3452,8 @@ L’élaboration d’objectifs pour ce programme n’apparaît pas pertinente ca
 
 ##### Action n° 01 : Participation de l’État aux majorations de rentes viagères
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p097-t447 pages=97 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3722,12 +3471,9 @@ Compte tenu du caractère fermé du dispositif, les crédits nécessaires chaque
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 168 : Majoration de rentes -->
-<!-- pied-page: 98 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p098-t125 pages=98 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3735,12 +3481,11 @@ Compte tenu du caractère fermé du dispositif, les crédits nécessaires chaque
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 237.000.000 |  | 237.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Programme 229 : Versement à la Caisse nationale d’allocations familiales -->
-<!-- pied-page: 99 -->
 
 # Programme 229 :
 
@@ -3748,16 +3493,13 @@ Compte tenu du caractère fermé du dispositif, les crédits nécessaires chaque
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 229 : Versement à la Caisse nationale d’allocations familiales -->
-<!-- pied-page: 100 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p100-t244 pages=100 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -3765,10 +3507,8 @@ Autorisations d’engagement
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p100-t361 pages=100 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -3778,14 +3518,11 @@ Crédits de paiement
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Programme 229 : Versement à la Caisse nationale d’allocations familiales -->
-<!-- pied-page: 101 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p101-t174 pages=101 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -3793,10 +3530,8 @@ Autorisations d’engagement
 | Totaux | 2.362.444.214 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p101-t291 pages=101 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -3806,12 +3541,9 @@ Crédits de paiement
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Programme 229 : Versement à la Caisse nationale d’allocations familiales -->
-<!-- pied-page: 102 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p102-t131 pages=102 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3822,14 +3554,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Programme 229 : Versement à la Caisse nationale d’allocations familiales -->
-<!-- pied-page: 103 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p103-t222 pages=103 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3871,7 +3600,6 @@ Les crédits nécessaires au paiement direct des cotisations figurent désormais
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2006 Programme 229 : Versement à la Caisse nationale d’allocations familiales -->
-<!-- pied-page: 104 -->
 
 ##### Action n° 01 : Prestations et versements obligatoires relatifs au personnel en activité
 
@@ -3881,16 +3609,13 @@ Compte tenu de la spécificité de la dépense que représente le montant de la 
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2006 Programme 229 : Versement à la Caisse nationale d’allocations familiales -->
-<!-- pied-page: 105 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p105-t240 pages=105 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3898,10 +3623,8 @@ Compte tenu de la spécificité de la dépense que représente le montant de la 
 |  | Total | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p105-t401 pages=105 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- |
@@ -3909,5 +3632,5 @@ Compte tenu de la spécificité de la dépense que représente le montant de la 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  | 0 | 0 |
 |  | Total pour le programme | 0 | 0 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

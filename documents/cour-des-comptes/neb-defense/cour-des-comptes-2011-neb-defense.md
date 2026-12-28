@@ -187,10 +187,8 @@ la responsabilité du secrétaire général pour l’administration, regroupe la
 
 ##### responsabilité conjointe du Délégué général pour l’armement et du Chef d’état-major des armées, porte l’ensemble des programmes d’armement et les moyens d’essais et d’expertise du ministère.
 
-#### Masses financières de la mission Défense en 2011
-
 <!-- tableau id=p013-t556 pages=13-14 -->
-Masses financières de la mission Défense en 2011
+- **Titre** : Masses financières de la mission Défense en 2011
 
 | MISSION DEFENSE (en €) | Loi de finances initiale 2011 › AE | Loi de finances initiale 2011 › CP | Crédits disponibles en 2011 › AE | Crédits disponibles en 2011 › CP |
 | --- | --- | --- | --- | --- |
@@ -239,10 +237,8 @@ Les principaux indicateurs de performance de la mission (« capacité des armée
 
 ### CREDITS DE LA MISSION EN 2011
 
-##### Chiffres clés de l’exécution 2011
-
 <!-- tableau id=p016-t283 pages=16 -->
-Chiffres clés de l’exécution 2011
+- **Titre** : Chiffres clés de l’exécution 2011
 
 | Mission Défense | Exécution 2010 | LFI 2011 | Crédits disponibles 2011 | Exécution 2011 |
 | --- | --- | --- | --- | --- |
@@ -314,10 +310,8 @@ Bien que les importants reports de crédits facilitent la gestion des impacts de
 
 Le programme 144 ne présente pas d’écart important entre la programmation en LFI et l’exécution budgétaire lors des années précédentes. La programmation 2011 n’appelle pas non plus de commentaire quant à son caractère réaliste.
 
-##### Le programme 144 de 2007 à 2011
-
 <!-- tableau id=p020-t617 pages=20-21 -->
-Le programme 144 de 2007 à 2011
+- **Titre** : Le programme 144 de 2007 à 2011
 
 | Programme 144 (en M€) | Titre 2 › AE=CP | Hors titre 2 › AE | Hors titre 2 › CP |
 | --- | --- | --- | --- |
@@ -352,10 +346,8 @@ Le programme 178 a été marqué, au cours des années récentes, par deux diffi
 
 ##### 2011, il était à craindre de nouvelles insuffisances de ressources sur ces deux sujets.
 
-##### Le programme 178 de 2007 à 2011
-
 <!-- tableau id=p022-t221 pages=22 -->
-Le programme 178 de 2007 à 2011
+- **Titre** : Le programme 178 de 2007 à 2011
 
 | Programme 178 en millions d'euros | Titre 2 › AE=CP | Hors titre 2 › AE | Hors titre 2 › CP |
 | --- | --- | --- | --- |
@@ -387,10 +379,8 @@ les crédits de fonctionnement ont été peu visibles : la diminution en exécut
 
 Même si les montants budgétés ont augmenté au cours des années récentes, le surcoût lié aux opérations extérieures pris en compte dans la programmation demeure à un niveau inférieur au montant prévisible de la dépense.
 
-##### La programmation du surcoût des opérations extérieures
-
 <!-- tableau id=p023-t324 pages=23 -->
-La programmation du surcoût des opérations extérieures
+- **Titre** : La programmation du surcoût des opérations extérieures
 
 | AE en M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -411,10 +401,8 @@ Le programme 212 porte les activités de soutien de la défense, notamment la po
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-#### Le programme 212 de 2007 à 2011
-
 <!-- tableau id=p024-t258 pages=24 -->
-Le programme 212 de 2007 à 2011
+- **Titre** : Le programme 212 de 2007 à 2011
 
 | Programme 212 en millions d'euros | Titre 2 › AE=CP | Hors titre 2 › AE | Hors titre 2 › CP |
 | --- | --- | --- | --- |
@@ -451,10 +439,8 @@ Le programme 146 porte les contrats d’armement à long terme. Un volume très 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### Le programme 146 de 2007 à 2011
-
 <!-- tableau id=p026-t191 pages=26 -->
-Le programme 146 de 2007 à 2011
+- **Titre** : Le programme 146 de 2007 à 2011
 
 | Programme 146 en millions d'euros | Titre 2 › AE=CP | Hors titre 2 › AE | Hors titre 2 › CP |
 | --- | --- | --- | --- |
@@ -496,10 +482,8 @@ L’examen de la programmation budgétaire 2011 met en évidence les insuffisanc
 
 ##### L’exécution budgétaire sur le programme 144 en 2011 n’a pas posé de difficulté particulière, le total des montants consommés étant in fine inférieurs aux montants votés en LFI.
 
-##### L’exécution du programme 144 en 2011
-
 <!-- tableau id=p027-t647 pages=27-28 -->
-L’exécution du programme 144 en 2011
+- **Titre** : L’exécution du programme 144 en 2011
 
 | Programme 144 | LFI 2011 | Crédits ouverts | Exécution 2011 |
 | --- | --- | --- | --- |
@@ -524,10 +508,8 @@ Pour ce qui est des CP, les reports de crédits de 18 M€ sur le hors titre 2, 
 
 L’exécution budgétaire sur le programme 178 en 2011 s’est heurtée à deux difficultés principales : une insuffisance de ressources pour faire face aux besoins de titre 2 et un surcoût des opérations extérieures très supérieur aux montants budgétés.
 
-##### L’exécution du programme 178 en 2011
-
 <!-- tableau id=p028-t553 pages=28 -->
-L’exécution du programme 178 en 2011
+- **Titre** : L’exécution du programme 178 en 2011
 
 | Programme 178 | LFI 2011 | Crédits ouverts | Exécution 2011 |
 | --- | --- | --- | --- |
@@ -561,10 +543,8 @@ En 2011, le programme 178 a donc bénéficié d’un apport net de ressources co
 
 ##### L’exécution budgétaire sur le programme 212 en 2011 s’est traduite in fine par des dépenses inférieures au montant de la LFI.
 
-##### L’exécution du programme 212 en 2011
-
 <!-- tableau id=p030-t276 pages=30 -->
-L’exécution du programme 212 en 2011
+- **Titre** : L’exécution du programme 212 en 2011
 
 | Programme 212 | LFI 2011 | Crédits ouverts | Exécution 2011 |
 | --- | --- | --- | --- |
@@ -576,9 +556,9 @@ L’exécution du programme 212 en 2011
 | › Titre 2 | 1 032 | 1 036 | 1 035 |
 | › Hors titre 2 | 1 982 | 2 048 | 1 919 |
 | Total CP | 3 014 | 3 084 | 2 954 |
-<!-- /tableau -->
 
-Source :Direction du Budget L’exercice 2011 est caractérisé par une consommation élevée d’AE, sous l’effet de l’engagement de 1,15 Md€ au titre du projet de regroupement de l’administration centrale du ministère à Balard.
+- **Source** : Direction du Budget L’exercice 2011 est caractérisé par une consommation élevée d’AE, sous l’effet de l’engagement de 1,15 Md€ au titre du projet de regroupement de l’administration centrale du ministère à Balard.
+<!-- /tableau -->
 
 Pour ce qui est des CP, les reports de crédits de 177 M€ ont permis d’absorber les annulations de crédits effectués par les LFR de juillet et de septembre pour 66 M€ et par le décret d’avance de novembre pour un montant de 50 M€. Le programme a également contribué pour 97 M€ de CP aux mesures d’économie décidées par Matignon en fin d’exercice, montant qui est reporté sur 2012.
 
@@ -593,10 +573,8 @@ Concernant les recettes exceptionnelles liées aux cessions immobilières, elles
 
 LFR de juillet et de septembre 2011 (262 M€ en AE et 200 M€ en CP) et par l’arrivée tardive des recettes exceptionnelles sur le CAS « fréquences », qui, bien que plus élevées que la prévision (perception de 936 M€ de recettes pour une prévision de 850 M€), n’ont pu être utilisées pour payer des factures du programme 146 que pour 89 M€ en 2011.
 
-##### L’exécution du programme 146 en 2011
-
 <!-- tableau id=p031-t258 pages=31 -->
-L’exécution du programme 146 en 2011
+- **Titre** : L’exécution du programme 146 en 2011
 
 | Programme 146 | LFI 2011 | Crédits ouverts | Exécution 2011 |
 | --- | --- | --- | --- |
@@ -608,9 +586,9 @@ L’exécution du programme 146 en 2011
 | › Titre 2 | 1 870 | 1 862 | 1 862 |
 | › Hors titre 2 | 8 842 | 8 747 | 8 755 |
 | Total CP | 10 712 | 10 609 | 10 617 |
-<!-- /tableau -->
 
-Source : Direction du Budget Au niveau des AE, les annulations de crédits mentionnées plus haut n’ont pas engendré de difficultés majeures dans la mesure où un volume très important de reports de crédits (3,61 Md€ d’AE) existe sur le programme. Par ailleurs, compte tenu du volume très important d’AE engagées en 2009 dans le cadre du programme d’équipement des forces décidé par la loi de programmation militaire, la problématique principale du programme est de disposer du volume nécessaire de CP pour couvrir ses engagements. Dès lors, l’engagement de nouvelles AE est limité et s’élève en 2011 à un niveau de 3 Md€ inférieur au montant de la LFI. A titre d’illustration de la rigidité qui pèse sur les dépenses de ce programme, le montant de CP nécessaire en 2012 pour couvrir les AE engagées avant le 31 décembre 2011 est estimé à 9,8 Md€, soit un montant supérieur au montant de 9,07 Md€ voté en LFI 2012. La marge de manœuvre est donc étroite, même en prenant en compte les recettes exceptionnelles liées à la cession des fréquences qui n’ont pas été consommées sur 2011 pour un montant de 846 M€, ce qui pose des difficultés dans un contexte où les retours d’expérience des opérations récentes et l’évolution des technologies risquent de faire apparaître de nouveaux besoins dans le domaine des drones et de la défense anti-missiles balistiques notamment.
+- **Source** : Direction du Budget Au niveau des AE, les annulations de crédits mentionnées plus haut n’ont pas engendré de difficultés majeures dans la mesure où un volume très important de reports de crédits (3,61 Md€ d’AE) existe sur le programme. Par ailleurs, compte tenu du volume très important d’AE engagées en 2009 dans le cadre du programme d’équipement des forces décidé par la loi de programmation militaire, la problématique principale du programme est de disposer du volume nécessaire de CP pour couvrir ses engagements. Dès lors, l’engagement de nouvelles AE est limité et s’élève en 2011 à un niveau de 3 Md€ inférieur au montant de la LFI. A titre d’illustration de la rigidité qui pèse sur les dépenses de ce programme, le montant de CP nécessaire en 2012 pour couvrir les AE engagées avant le 31 décembre 2011 est estimé à 9,8 Md€, soit un montant supérieur au montant de 9,07 Md€ voté en LFI 2012. La marge de manœuvre est donc étroite, même en prenant en compte les recettes exceptionnelles liées à la cession des fréquences qui n’ont pas été consommées sur 2011 pour un montant de 846 M€, ce qui pose des difficultés dans un contexte où les retours d’expérience des opérations récentes et l’évolution des technologies risquent de faire apparaître de nouveaux besoins dans le domaine des drones et de la défense anti-missiles balistiques notamment.
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -675,10 +653,8 @@ Le ministère de la défense attendait des économies substantielles des réform
 
 <!-- p. 37 -->
 
-##### Evolution des effectifs et de la masse salariale depuis 2009
-
 <!-- tableau id=p037-t162 pages=37 -->
-Evolution des effectifs et de la masse salariale depuis 2009
+- **Titre** : Evolution des effectifs et de la masse salariale depuis 2009
 
 | En M€ | 2009 (exécution) › ETPT | 2009 (exécution) › Titre 2 | 2010 (exécution) › ETPT | 2010 (exécution) › Titre 2 | 2011 (prévision DPG) › ETPT | 2011 (prévision DPG) › Titre 2 | 2011 (Exécution) › ETPT | 2011 (Exécution) › Titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,10 +669,8 @@ Evolution des effectifs et de la masse salariale depuis 2009
 
 <!-- p. 38 -->
 
-##### Estimation des économies attendues des réformes
-
 <!-- tableau id=p038-t210 pages=38 -->
-Estimation des économies attendues des réformes
+- **Titre** : Estimation des économies attendues des réformes
 
 | En M € courants - structure constante 2008 | + | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | C um ul 2008-2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,10 +805,8 @@ La période 2011-2013 s’annonce plus difficile avec, dès la LFI 2012, un reta
 
 ##### Le tableau ci-dessous présente l’évolution des dépenses fiscales de la mission défense depuis 2007.
 
-##### Evolution des dépenses fiscales de la mission Défense
-
 <!-- tableau id=p045-t553 pages=45 -->
-Evolution des dépenses fiscales de la mission Défense
+- **Titre** : Evolution des dépenses fiscales de la mission Défense
 
 |  | Dépenses fiscales principales rattachées aux programmes de la mission défense › Nombre de dispositifs | Dépenses fiscales principales rattachées aux programmes de la mission défense › Montant total (en M€) |
 | --- | --- | --- |
@@ -880,10 +852,8 @@ La principale mesure fiscale de la mission demeure l’exonération d’impôt s
 
 ##### Les dépenses de titre 6 de la mission sont passées de 244 M€ de CP en exécution en 2007 à 352 M€ en 2011.
 
-##### Evolution des dépenses de titre 6 entre 2007 et 2011
-
 <!-- tableau id=p047-t589 pages=47 -->
-Evolution des dépenses de titre 6 entre 2007 et 2011
+- **Titre** : Evolution des dépenses de titre 6 entre 2007 et 2011
 
 | CP Titre 6 en M€ | 2007 | 2011 LFI | 2011 exécution |
 | --- | --- | --- | --- |
@@ -949,10 +919,8 @@ La mission comporte cependant d’autres dépenses dont la rigidité est moindre
 
 En 2011, la mission Défense a dépensé 339 M€ de CP en subventions aux opérateurs de l’Etat qui lui sont rattachés, montant inférieur de 22 M€ à la dépense de 2010, mais supérieur de 72 M€ au montant de la dépense de 2007. La diminution de la subvention par rapport à 2007 est cependant à nuancer dans la mesure où 40 M€ de diminution de subvention à l’ONERA entre 2010 et 2011 proviennent de l’exonération de TVA de ladite subvention. Le tableau ci-dessous présente l’évolution des subventions consenties aux  opérateurs.
 
-##### Les subventions versées par opérateurs depuis 2007(en M€)
-
 <!-- tableau id=p050-t637 pages=50-51 -->
-Les subventions versées par opérateurs depuis 2007(en M€)
+- **Titre** : Les subventions versées par opérateurs depuis 2007(en M€)
 
 | Opérateurs de la mission défense | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -976,10 +944,8 @@ Les subventions versées par opérateurs depuis 2007(en M€)
 
 Ces opérateurs sont des établissements de recherche ou d’enseignement supérieur, des musées et l’établissement de communication et de production audiovisuelle de la défense. Ils emploient 4 808 personnes en 2011 contre 3 326 en 2007.
 
-##### Evolution des emplois des opérateurs de la mission Défense
-
 <!-- tableau id=p051-t510 pages=51 -->
-Evolution des emplois des opérateurs de la mission Défense
+- **Titre** : Evolution des emplois des opérateurs de la mission Défense
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- |

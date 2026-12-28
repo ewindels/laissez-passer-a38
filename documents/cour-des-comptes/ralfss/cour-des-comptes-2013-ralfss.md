@@ -35,12 +35,9 @@ errata:
 #### septembre 2013
 
 <!-- p. 3 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
-
-## SOMMAIRE
 
 <!-- tableau id=p003-t172 pages=3 -->
-SOMMAIRE
+- **Titre** : SOMMAIRE
 
 |  | Réponses |
 | --- | --- |
@@ -48,10 +45,9 @@ SOMMAIRE
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- tableau id=p004-t174 pages=4 -->
-COUR DES COMPTES IV
+- **Titre** : COUR DES COMPTES IV
 
 |  |  | Réponses |
 | --- | --- | --- |
@@ -59,10 +55,9 @@ COUR DES COMPTES IV
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- tableau id=p005-t174 pages=5 -->
-SOMMAIRE V
+- **Titre** : SOMMAIRE V
 
 |  |  | Réponses |
 | --- | --- | --- |
@@ -70,10 +65,9 @@ SOMMAIRE V
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- tableau id=p006-t176 pages=6 -->
-COUR DES COMPTES VI
+- **Titre** : COUR DES COMPTES VI
 
 |  | Réponses |
 | --- | --- |
@@ -94,7 +88,6 @@ COUR DES COMPTES VI
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## AVANT-PROPOS
 
@@ -119,7 +112,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 L’indépendance institutionnelle des juridictions financières et statutaire de leurs membres garantit que les contrôles effectués et les conclusions tirées le sont en toute liberté d’appréciation.
 
 <!-- p. 8 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 COUR DES COMPTES VIII
 
@@ -144,7 +136,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 Les rapports de la Cour des comptes sur l’application des lois de financement de la sécurité sociale, comme ceux relatifs à la certification des comptes du régime général de sécurité sociale, sont accessibles en ligne sur le site Internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## DELIBERE
 
@@ -176,7 +167,6 @@ Fait à la Cour, le 10 septembre 2013.
 
 <!-- p. 10 -->
 <!-- entete-page: 2 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par M. Durrleman, président de chambre, et composée de MM. Picq et Babusiaux, présidents de chambre maintenus, M. Gillette, Mmes Bellon, Lévy-Rosenwald, MM. Braunstein, Bonin, Diricq, Selles, Piolé, Salsmann, Viola, Laboureix, Mme Latare, MM. de la Guéronnière, Jamet, Mmes Fontaine et Bouzane des Mazery, conseillers maîtres, MM. Klinger, Leclercq, conseillers maîtres en service extraordinaire. M. Michaut, avocat général, représentait le Procureur général.
 
@@ -193,7 +183,6 @@ Les travaux dont ce rapport constitue la synthèse ont été effectués :
 Le projet de rapport a été examiné et approuvé, les 16 et 23 avril, les 14, 28 et 29 mai, le 11 juin, les 16 et 23 juillet 2013 par le comité du rapport public et des programmes de la Cour des comptes, composé de MM. Migaud, Premier président, Bayle, Bertrand, rapporteur général du comité, Mme Froment-Meurice, MM. Durrleman, Levy, Lefas, Briet et Mme Ratte, présidents de chambre, et M. Johanet, procureur général, entendu en ses avis.
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## INTRODUCTION GÉNÉRALE
 
@@ -211,7 +200,6 @@ Ces évolutions préoccupantes, dont la Cour analyse les déterminants, ont un e
 
 <!-- p. 12 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Enrayer la spirale de la dette sociale est ainsi d’une urgence impérieuse. Des mesures ont été annoncées pour rétablir la situation des régimes de retraite et seront prochainement examinées par le Parlement. Mais, selon les projections de la Cour, près de 72 Md€ de dettes supplémentaires s’accumuleraient à l’horizon 2018 du fait des déficits des seules branches maladie et famille. Ils s’ajouteraient aux déficits dont la reprise par la CADES a été organisée et financée à l’automne 2010 dans la limite de 62 Md€.
 
@@ -222,7 +210,6 @@ Le rééquilibrage des comptes sociaux est passé ces dernières années par la 
 La CSG, à laquelle la Cour consacre une analyse d’ensemble dans le prolongement de son examen l’an dernier du financement de la sécurité sociale par les impôts et taxes affectés, a contribué depuis vingt ans de manière de plus en plus déterminante au financement de dépenses de sécurité sociale en constante et vive progression. Si demeurent envisageables des élargissements ciblés de son assiette, des contraintes juridiques d’ordre constitutionnel tendent à limiter désormais les possibilités d’augmentation générale de ses taux. Quant aux « niches sociales », sur lesquelles la Cour revient cette année, des insuffisances persistantes de méthode et de chiffrage continuent à en faire très notablement sous-estimer le nombre et le coût. Leur ampleur, malgré les mesures prises ces dernières années, reste considérable et leur évaluation systématique, pourtant prévue par la loi de programmation des finances publiques 2012-2017, n’a pas été encore engagée. En tout état de cause, cependant, toute hausse de prélèvements qui pourrait être décidée devrait être consacrée de façon prioritaire au financement de la dette sociale, soit directement soit indirectement par un réaménagement de l’architecture de financement de la sécurité sociale.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -244,7 +231,6 @@ Dans la suite de ses travaux précédents, notamment sur le financement des cent
 
 <!-- p. 14 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les modalités de fixation de l’enveloppe des dépenses hospitalières, soit près de 75 Md€ en 2012, lui sont apparues trop peu transparentes, instables et insuffisamment objectivées. Elles aboutissent aux différentes étapes à atténuer très sensiblement l’effort d’économies réellement demandé aux établissements. Ces derniers sont ainsi moins obligés qu’ils ne le devraient, compte tenu de la progression continue de leur activité, à mettre en œuvre des actions structurelles propres à dégager des progrès d’efficience et à permettre une contribution équitable des différents secteurs de soins au respect de l’ONDAM et au redressement des comptes de l’assurance maladie.
 
@@ -257,7 +243,6 @@ La part de l’hospitalisation à domicile reste elle aussi très fortement inf�
 Des marges de grande ampleur existent ainsi dans le système hospitalier. Il importe de les dégager rapidement et sans faiblesse, au sein en particulier des établissements les plus importants, notamment les CHU,
 
 <!-- p. 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -275,7 +260,6 @@ Les dépenses d’analyses médicales ont pour leur part connu une très vive cr
 
 <!-- p. 16 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Au sein de la catégorie des produits médicaux, et dans le prolongement de ses analyses en 2011 sur l’articulation entre la couverture obligatoire et la protection facultative, la Cour a examiné cette année les modalités de prise en charge de l’optique correctrice, qui représente à elle seule une dépense de soins totale de 5,3 Md€, ainsi que des audioprothèses.
 
@@ -284,7 +268,6 @@ L’assurance maladie obligatoire ne rembourse que 200 M€ au titre des dépens
 L’exemple de l’optique met ainsi en lumière a contrario la nécessité de mobiliser toutes les marges d’économie possibles pour préserver notre modèle social et ses principes de solidarité. À défaut, le
 
 <!-- p. 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -308,7 +291,6 @@ Pour 7,7 millions de fonctionnaires et d’étudiants et leurs familles, soit 13
 
 <!-- p. 18 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Sept ans après sa précédente enquête (2006) où elle avait relevé déjà de nombreuses défaillances, la Cour a constaté que la qualité de service des mutuelles de fonctionnaires demeure inégale et globalement insuffisante. Leur rémunération (270 M€), même si elle a baissé, reste à un niveau élevé, en net décalage avec les coûts de gestion des caisses primaires d’assurance maladie. Ce mode de gestion déléguée apparaît à bout de souffle. Comme la Cour l’avait déjà recommandé en 2006, il doit être reconsidéré au bénéfice d’une reprise en gestion directe des personnes concernées par le réseau de l’assurance maladie obligatoire. À tout le moins, il convient d’ouvrir la liberté de choix aux fonctionnaires d’État entre se rattacher à la caisse primaire de leur domicile et demeurer gérés par la mutuelle dont dépend leur administration.
 
@@ -323,21 +305,18 @@ Dans la période de difficultés économiques que connaît notre pays, la sécur
 Les analyses et recommandations du présent rapport entendent contribuer à relever cet enjeu essentiel.
 
 <!-- p. 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # PREMIÈRE PARTIE
 
 # LA RÉDUCTION DES DÉFICITS ET LE FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
 <!-- p. 21 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre I
 
 # Les déficits et l’endettement de la sécurité sociale : situation 2012 et perspectives
 
 <!-- p. 23 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -357,7 +336,6 @@ Ces évolutions se répercutent sur la dette sociale, de plus en plus élevée e
 
 <!-- p. 24 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Un ralentissement en 2012 de la baisse des déficits, malgré une forte augmentation des prélèvements sociaux
 
@@ -372,7 +350,6 @@ Après la récession de 2009, cette masse salariale avait repris une progression
 \2. Avec la création de la CSG, dont l’assiette s’étend aux revenus de remplacement et du capital, et l’affectation d’impôts et de taxes généralement recouvrés par les administrations de l’État. Voir dans le présent rapport, chapitre IV : l’apport de la CSG au financement de la sécurité sociale et Rapport sur l’application des lois de financement de la sécurité sociale 2011, chapitre V : le financement de la sécurité sociale par l’impôt, La Documentation française, septembre 2011, p. 135, disponible sur www.ccomptes.fr.
 
 <!-- p. 25 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -381,7 +358,7 @@ LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PE
 ###### Tableau n° 1 : évolution du PIB et de la masse salariale des entreprises du secteur privé
 
 <!-- tableau id=p025-t210 pages=25 -->
-En %
+- **Titre** : En %
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -392,9 +369,9 @@ En %
 | › Variation de la masse salariale | 4,2 | 4,8 | 3,4 | -0,8 | 2,0 | 3,6 | 2,2 |
 | › effectifs moyens Variation des | 0,9 | 1,8 | 0,7 | -2,6 | -0,2 | 1,0 | 0,0 |
 | › salaire moyen Variation du | 3,3 | 3,0 | 2,7 | 1,8 | 2,2 | 2,5 | 2,2 |
-<!-- /tableau -->
 
-Source :  INSEE (PIB) et ACOSS (masse salariale)
+- **Source** : INSEE (PIB) et ACOSS (masse salariale)
+<!-- /tableau -->
 
 #### 2 – Une réduction du déficit global des régimes obligatoires de base de sécurité sociale moins importante qu’en 2011
 
@@ -403,7 +380,7 @@ Malgré les incidences du ralentissement de l’augmentation de la masse salaria
 ###### Tableau n° 2 : déficit 2012 de l’ensemble des régimes obligatoires de base de sécurité sociale et du FSV
 
 <!-- tableau id=p025-t542 pages=25 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Résultat 2010 | Résultat 2011 | Résultat 2012 | Diminution 2012/2011 |
 | --- | --- | --- | --- | --- |
@@ -412,15 +389,14 @@ En Md€
 | Dont régime général | -23,9 | -17,4 | -13,3 | 4,1 |
 | FSV | -4,1 | -3,4 | -4,1 | -0,7 |
 | En points de PIB | 1,5 | 1,1 | 0,9 | 0,2 |
-<!-- /tableau -->
 
-Source :  états financiers
+- **Source** : états financiers
+<!-- /tableau -->
 
 Le déficit total des régimes obligatoires de base de sécurité sociale et du FSV a représenté ainsi une part substantielle (19,5 %) du déficit global des administrations publiques (qui s’est élevé à 98 Md€, soit 4,8 % du PIB) comme de la richesse nationale (0,9 % du PIB).
 
 <!-- p. 26 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le déficit du régime général et du FSV en constitue la quasi-totalité. Au-delà de la place qu’occupe le régime général dans la protection sociale, cet état de fait traduit l’existence de dispositifs de compensation venant réduire les déficits d’autres régimes auxquels le régime général contribue (compensation démographique généralisée vieillesse) ou qu’il finance seul (compensations bilatérales maladie et accidents du travail – maladies professionnelles - AT-MP -), la prise en charge par le régime général de l’intégralité des déficits de certains régimes (intégration financière3) et, pour d’autres régimes, l’existence de mécanismes d’équilibrage de leurs résultats4.
 
@@ -433,7 +409,6 @@ Malgré la dégradation de la conjoncture économique, le déficit du régime g�
 \3. Notamment les branches maladie des salariés et non-salariés du régime agricole et de la branche vieillesse des salariés de ce même régime. 4. Notamment l’affectation de la contribution sociale de solidarité des sociétés à la couverture des déficits des régimes de base maladie et vieillesse du régime social des travailleurs indépendants (RSI). Le solde de la C3S est quant à lui affecté au FSV. 5. Voir dans le présent rapport, chapitre XV : les retraites des exploitants agricoles. 6 . Prélèvement de 450 M€ sur les réserves du fonds de l’allocation temporaire d’invalidité des agents des collectivités locales et de 240 M€ sur celles du fonds de compensation de cessations progressives d’activité des fonctionnaires. Ce dernier dispositif a été supprimé en 2011.
 
 <!-- p. 27 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -446,7 +421,7 @@ Au total, le déficit global du régime général et du FSV a atteint 17,4 Md€
 ###### Tableau n° 3 : déficits 2012 des branches du régime général et du FSV
 
 <!-- tableau id=p027-t301 pages=27 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Résultat 2010 | Résultat 2011 | Résultat 2012 | Diminution 2012/2011 |
 | --- | --- | --- | --- | --- |
@@ -460,20 +435,19 @@ En Md€
 | Total régime général + FSV | -28,0 | -20,9 | -17,4 | 3,4 |
 | En % des charges brutes | 7,7 % | 5,5 % | 4,4 % | 1,1 % |
 | En points de PIB | 1,4 | 1,0 | 0,9 | 0,2 |
-<!-- /tableau -->
 
-Source :  états financiers
+- **Source** : états financiers
+<!-- /tableau -->
 
 Comme le montre le tableau ci-après, les déficits totaux du régime général d’une part et du régime général et du FSV d’autre part sont conformes aux prévisions de la loi de financement pour 2013 relatives à 2012 et proches en définitive de celles de la loi de financement pour 2012.
 
 <!-- p. 28 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 4 : comparaison des déficits 2012 avec les prévisions
 
 <!-- tableau id=p028-t195 pages=28 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Résultat › 2011 | Résultat 2012 › LFSS › 2012 | Résultat 2012 › CCSS juillet | Résultat 2012 › LFSS › 2013 | Résultat 2012 › Effectif (3) | Écart › (3) – (2) | Écart › (3) – (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -486,9 +460,9 @@ En Md€
 | FSV | -3,4 | -4,1 | -4,4 | -4,1 | -4,1 | - | - |
 | Vieillesse + FSV | -9,5 | -10,0 | -10,3 | -9,3 | -8,9 | \+0,4 | \+1,1 |
 | Total régime général et FSV | -20,9 | -17,9 | -19,9 | -17,4 | -17,4 | -7 | \+0,4 |
-<!-- /tableau -->
 
-Source :  états financiers, LFSS 2012 et 2013 et rapport CCSS juin 2013.
+- **Source** : états financiers, LFSS 2012 et 2013 et rapport CCSS juin 2013.
+<!-- /tableau -->
 
 La loi de financement pour 2012 avait retenu un objectif de réduction du déficit total du régime général et du FSV (-17,9 Md€) au regard d’une prévision de déficit pour 2011 (-21,8 Md€) plus dégradée que le déficit constaté en définitive (-20,9 Md€). Par la suite, le rapport à la commission des comptes de la sécurité sociale de juillet 2012 a fait état d’une dégradation tendancielle du déficit (prévision actualisée de -19,9 Md€).
 
@@ -501,7 +475,6 @@ Les ajustements apportés aux produits et aux charges des branches du régime g�
 \7. -54 M€, compte tenu d’un déficit total du régime général et du FSV de 17 454 M€. 8. Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale pour l’exercice 2012, La Documentation française, juin 2013, p. 11-12, 40-42, 166-167, disponible sur www.ccomptes.fr.
 
 <!-- p. 29 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -527,7 +500,6 @@ Compte tenu de la diversité des choix possibles d’affectation des recettes, l
 
 <!-- p. 30 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 facteurs (mesures d’augmentation des recettes, évolution des charges, y compris d’autres prestations, et changements comptables) à l’origine de l’évolution des déficits de chacune des branches par rapport à l’exercice précédent sont par ailleurs précisés ci-après (voir C – infra).
 
@@ -536,7 +508,7 @@ En 2012, la progression des charges de prestations légales s’est ralentie, ma
 ###### Tableau n° 5 : évolution des charges des branches du régime général
 
 <!-- tableau id=p030-t340 pages=30 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -552,9 +524,9 @@ En Md€
 | Variation |  | \+0,5 % | \+1,6 % | \+2,6 % |
 | › Vieillesse | 89,6 | 93,4 | 97,8 | 101,5 |
 | Variation |  | \+4,3 % | \+4,7 % | \+3,8 % |
-<!-- /tableau -->
 
-Source :  états financiers
+- **Source** : états financiers
+<!-- /tableau -->
 
 #### 2 – Le rôle déterminant des mesures nouvelles de recettes dans la réduction du déficit
 
@@ -563,7 +535,6 @@ Compte tenu de la faible progression spontanée de l’assiette des cotisations 
 En l’absence de ces effets report et des augmentations décidées pour 2012, le déficit total du régime général et du FSV aurait non pas baissé de 3,4 Md€, mais augmenté d’environ 2,8 Md€ en 2012.
 
 <!-- p. 31 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -574,7 +545,7 @@ Le tableau ci-après fournit une estimation du rendement des différentes mesure
 ###### Tableau n° 6 : impact des mesures de recettes sur les produits 2012
 
 <!-- tableau id=p031-t258 pages=31 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Impact 2012 |
 | --- | --- |
@@ -598,7 +569,6 @@ En Md€
 
 <!-- p. 32 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- tableau id=p032-t173 pages=32 -->
 |  | Impact 2012 |
@@ -613,9 +583,9 @@ En Md€
 | - Mesures retraite |  |
 | Taux des cotisations de l’assurance vieillesse : hausse de 0,2 point du taux sur l’assiette plafonnée au 1/11/2012 | 0,15 |
 | Total | 6,22 |
-<!-- /tableau -->
 
-Source :  états financiers 2012 des branches et de l’activité de recouvrement du régime général et du FSV et direction de la sécurité sociale
+- **Source** : états financiers 2012 des branches et de l’activité de recouvrement du régime général et du FSV et direction de la sécurité sociale
+<!-- /tableau -->
 
 #### 3 – L’impact des mesures nouvelles sur les différentes catégories de recettes
 
@@ -624,7 +594,6 @@ Le tableau ci-après retrace l’évolution des produits des branches du régime
 [^14]: 14 . Les autres produits correspondent aux prises en charge de cotisations et de prestations par le FSV, à la contribution de la CNSA au financement d’une partie des dépenses de l’ONDAM médico-social, à la compensation par l’État de mesures ciblées d’exonérations de cotisations sociales et aux prises en charge de cotisations en faveur des praticiens et auxiliaires médicaux conventionnés de secteur I.
 
 <!-- p. 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -633,7 +602,7 @@ LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PE
 ###### Tableau n° 7 : évolution des produits des branches du régime général
 
 <!-- tableau id=p033-t201 pages=33 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -647,9 +616,9 @@ En Md€
 | Variation |  | \+0,9 % | -1,7 % | \+4,8 % |
 | › Impôts et taxes affectés | 31,6 | 31,7 | 36,9 | 41,0 |
 | Variation |  | \+0,3 % | \+16,3 % | \+11,2 % |
-<!-- /tableau -->
 
-Source :  états financiers
+- **Source** : états financiers
+<!-- /tableau -->
 
 a)  Les cotisations sociales et la CSG
 
@@ -663,7 +632,6 @@ Cet écart, qui bénéficie surtout à la branche vieillesse17, découle :
 
 <!-- p. 34 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 (suppression des exonérations salariales et maintien des exonérations patronales pour les seules entreprises de moins de 20 salariés18) ;
 
@@ -678,7 +646,6 @@ Les autres composantes de la CSG ont connu des évolutions différenciées : sta
 \18. La suppression d’une partie des exonérations sur les heures supplémentaires et complémentaires ne figure pas au nombre des mesures ayant une incidence sur les produits du régime général et du FSV indiquées dans le tableau ci-avant. En effet, ce dispositif fait l’objet d’un mécanisme d’équilibrage (à compter d’août 2012, au titre de la seule insuffisance de financement des exonérations en trésorerie, qui donne lieu à la comptabilisation d’une créance sur l’État). 19. En 2012, une augmentation d’un point du taux de cotisation était susceptible de procurer, au titre de l’assiette déplafonnée, 7,4 Md€ de recettes additionnelles pour la branche famille, 6,5 Md€ pour la branche maladie, 5,3 Md€ pour les branches AT-MP et vieillesse et, au titre de l’assiette plafonnée, 4,4 Md€ pour la branche vieillesse. Ces différences de rendement traduisent notamment des différences de périmètre dans la population des cotisants relatives à l’assiette déplafonnée. 20. Évolution spontanée de l’assiette et révision à la baisse des taux d’abattement liés à la durée de détention des biens immobiliers (loi de finances pour 2012).
 
 <!-- p. 35 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -696,7 +663,6 @@ En revanche, l’augmentation des produits du forfait social (+0,8 Md€) est en
 
 <!-- p. 36 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### C – Les facteurs constitutifs de l’évolution des déficits des branches et du FSV
 
@@ -713,7 +679,6 @@ Par ailleurs, des changements de modalités d’estimation comptable, positifs d
 \24. Voir chapitre III du présent rapport : l’objectif national des dépenses d’assurance maladie en 2012. 25. Dans son Rapport de certification des comptes du régime général de sécurité sociale pour l’exercice 2012, la Cour a cependant souligné que le complément de provisions de 170 M€ ainsi comptabilisé était encore insuffisant. La Documentation française, juin 2013, p. 40-43, disponible sur www.ccomptes.fr.
 
 <!-- p. 37 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -724,7 +689,7 @@ Bien qu’orienté à la baisse, le déficit continue cependant à représenter 
 ###### Tableau n° 8 : formation du résultat 2012 de la branche maladie
 
 <!-- tableau id=p037-t243 pages=37 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2011 | 2012 | Variation en montant | Variatio n en % |
 | --- | --- | --- | --- | --- |
@@ -748,9 +713,9 @@ En Md€
 | › Produits de gestion courante | 0,3 | 0,3 | Ns | \+1,3 % |
 | › Produits exceptionnels | 0,1 | 0,1 | Ns | \+2,4 % |
 | Résultat | -8,6 | -5,9 | \+2,7 | -31,9 % |
-<!-- /tableau -->
 
-Source :  états financiers
+- **Source** : états financiers
+<!-- /tableau -->
 
 #### 2 – Branche AT-MP : un redressement plus sensible que celui reflété par la seule variation du déficit
 
@@ -760,7 +725,6 @@ En 2012, la branche des accidents du travail - maladies professionnelles (AT-MP)
 
 <!-- p. 38 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les charges ont augmenté dans une mesure limitée (+1,8 %). En leur sein, les prestations d’incapacité temporaire (indemnités journalières et prestations en nature), qui relèvent pour l’essentiel de l’ONDAM, ont diminué en valeur absolue.
 
@@ -771,7 +735,6 @@ Par ailleurs, comme pour la branche maladie, des changements comptables, positif
 \27. Dans son Rapport de certification des comptes du régime général de sécurité sociale pour l’exercice 2012, la Cour a souligné que les charges relatives aux départs anticipés en retraite pour un motif lié à la pénibilité du travail avaient été considérablement surestimées et que, de ce fait, la contribution à la branche vieillesse pour l’année 2012, soit 110 M€, aurait dû être comptabilisée en charge constatée d’avance, et non en charge de l’exercice La Documentation française, juin 2013, p. 49-52, disponible sur www.ccomptes.fr. 28. Les incertitudes majeures qui entourent l’évaluation des provisions au 1er janvier 2012 et au 31 décembre 2012 sont à l’origine du constat d’une impossibilité de certifier les comptes de l’exercice 2012. Voir Rapport de certification des comptes du régime général de sécurité sociale pour l’exercice 2012 La Documentation française, juin 2013, p. 45-48, disponible sur www.ccomptes.fr.
 
 <!-- p. 39 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -780,7 +743,7 @@ LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PE
 ###### Tableau n° 9 : formation du résultat 2012 de la branche AT-MP
 
 <!-- tableau id=p039-t201 pages=39 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2011 Proforma (*) | 2012 | Variation en montant | Variation en % |
 | --- | --- | --- | --- | --- |
@@ -812,7 +775,6 @@ L’augmentation des charges de prestations légales (+0,9 Md€, soit +2,6 %) s
 
 <!-- p. 40 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 En dépit d’une revalorisation plus limitée31, les charges relatives aux allocations familiales ont plus fortement progressé en 2012 qu’en 2011 (+1,8 % contre +0,5 %). Celles relatives à la prestation d’accueil du jeune enfant (PAJE) ont en revanche entamé une décélération (+1,4 % contre +2,7 % en 2011), quoique de portée inégale selon les composantes de cette prestation.
 
@@ -825,7 +787,6 @@ Contrairement aux autres branches du régime général, une part substantielle d
 \29. Il s’agit de la base de calcul du montant des prestations familiales, qui sont exprimées en pourcentage de cette dernière. 30. Parce qu’il est moins rapide que l’évolution des salaires, le relèvement des plafonds de ressources conduit mécaniquement à exclure certains bénéficiaires. 31. En 2011, la BMAF avait été revalorisée de 1,5 % au 1er janvier. 32. A la différence des prestations légales, leur existence, leurs règles d’attribution et leurs modalités de calcul résultent de décisions autonomes de la CNAF, sous le contrôle de ses autorités de tutelle, et des organismes de son réseau.
 
 <!-- p. 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -834,7 +795,7 @@ LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PE
 ###### Tableau n° 10 : formation du résultat 2012 de la branche famille
 
 <!-- tableau id=p041-t201 pages=41 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2011 | 2012 | Variation en montant | Variation en % |
 | --- | --- | --- | --- | --- |
@@ -856,9 +817,9 @@ En Md€
 | › Reprises sur provisions | 0,3 | 0,6 | \+0,3 | \+85,8 % |
 | › Produits de gestion courante | 0,2 | 0,2 | Ns | -5 % |
 | Résultat | -2,6 | -2,5 | \+0,1 | -3,4 % |
-<!-- /tableau -->
 
-Source :  états financiers
+- **Source** : états financiers
+<!-- /tableau -->
 
 #### 4 – Branche vieillesse : une réduction du déficit en grande partie compensée par l’augmentation de celui du FSV
 
@@ -870,7 +831,6 @@ Les produits constitués par les prises en charge de cotisations et de prestatio
 
 <!-- p. 42 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 En dehors des transferts du FSV, la branche vieillesse a bénéficié en 2012 d’une augmentation importante des produits de cotisations sociales (+3,8 %, sous l’effet des mesures relatives à l’assiette et au plafond des cotisations de sécurité sociale et aux taux des cotisations d’assurance vieillesse) et d’impôts et de taxes (+9,1 %, compte tenu notamment des mesures d’augmentation des taux du prélèvement social sur les revenus du capital et du forfait social).
 
@@ -883,7 +843,6 @@ Le nombre de nouveaux retraités a baissé de 609 000 en 2011 à 578 000 en 2012
 \34. Qui représentent plus de 90 % des charges de prestations légales de la branche. Le solde est constitué par les droits dérivés (pensions de réversion attribuées aux conjoints survivants sous réserve de conditions de ressources).
 
 <!-- p. 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -892,7 +851,7 @@ LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PE
 ###### Tableau n° 11 : formation du résultat 2012 de la branche vieillesse
 
 <!-- tableau id=p043-t201 pages=43 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2011 | 2012 | Variation en valeur | Variation en % |
 | --- | --- | --- | --- | --- |
@@ -913,9 +872,9 @@ En Md€
 | › Reprises sur provisions | 0,6 | 0,6 | \+0,1 | \+13,7 |
 | › Produits exceptionnels | 0,1 | 0,1 | Ns | Ns |
 | Résultat | -6,0 | -4,8 | \+1,2 | -20,4 |
-<!-- /tableau -->
 
-Source :  états financiers
+- **Source** : états financiers
+<!-- /tableau -->
 
 #### 5 – Fonds de solidarité vieillesse : un déficit à nouveau en hausse
 
@@ -931,7 +890,6 @@ Trois facteurs principaux sont à l’origine de ce déséquilibre accru :
 
 <!-- p. 44 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 chômage indemnisé et du chômage non indemnisé, compte tenu de la dégradation du marché de l’emploi (+0,8 Md€) ;
 
@@ -942,7 +900,7 @@ Comme la Cour l’a souligné à plusieurs reprises, le FSV porte en réalité u
 ###### Tableau n° 12 : formation du résultat 2012 du FSV
 
 <!-- tableau id=p044-t445 pages=44 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2011 | 2012 | Variation en valeur | Variation en % |
 | --- | --- | --- | --- | --- |
@@ -955,16 +913,15 @@ En Md€
 | › ITAF | 4,8 | 4,8 | Ns | -0,5 |
 | › Transferts36 | 4,4 | 4,6 | \+0,2 | \+4,5 |
 | Résultat | -3,4 | -4,1 | -0,7 | \+20,0 |
-<!-- /tableau -->
 
-Source :  états financiers
+- **Source** : états financiers
+<!-- /tableau -->
 
 * *   *
 
 Malgré sa réduction en 2012, le déficit total du régime général et du FSV demeure encore près de deux fois supérieur à ceux de la période 2006-200837. Les effets de la récession de 2009 sur les ressources n’ont 36. Compensation intégrale par la branche famille du financement par le FSV des majorations pour enfants servies par le régime général et les régimes alignés. 37. Soit 10 Md€ (2006), 9,3 Md€ (2007) et 9,4 Md€ (2008).
 
 <!-- p. 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -983,7 +940,7 @@ Pris globalement, le déficit du régime général et du FSV (17,3 Md€) se sta
 ###### Tableau n° 13 : évolution du solde du régime général et du FSV
 
 <!-- tableau id=p045-t516 pages=45 -->
-(Md€)
+- **Titre** : (Md€)
 
 |  | Solde 2012 | Prévisions de solde 2013 de la LFSS pour 2013 | Prévisions de solde 2013 révisées par la CCSS en juin 2013 |
 | --- | --- | --- | --- |
@@ -994,13 +951,12 @@ Pris globalement, le déficit du régime général et du FSV (17,3 Md€) se sta
 | Total régime général | -13,3 | -11,5 | -14,3 |
 | FSV | -4,1 | -2,5 | -3,0 |
 | Régime général et FSV | -17,4 | -14,0 | -17,3 |
-<!-- /tableau -->
 
-Source :  Rapport de juin 2013 de la commission des comptes de la sécurité sociale (solde 2012 et prévisions de solde 2013 révisées par la CCSS de juin 2013) et loi de financement pour 2013 (prévisions de solde 2013 révisées par la CCSS en juin 2013)
+- **Source** : Rapport de juin 2013 de la commission des comptes de la sécurité sociale (solde 2012 et prévisions de solde 2013 révisées par la CCSS de juin 2013) et loi de financement pour 2013 (prévisions de solde 2013 révisées par la CCSS en juin 2013)
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### A – Une moindre augmentation des recettes qu’anticipé
 
@@ -1017,7 +973,6 @@ Selon les prévisions de la loi de financement pour 2013, les recettes des régi
 \38. L’effet en année pleine de la suppression des allègements de cotisations sociales sur les heures supplémentaires a conduit à une augmentation des cotisations et une diminution des impôts et taxes affectés, sans conséquence sur le niveau total des recettes des régimes de base.
 
 <!-- p. 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -1039,7 +994,6 @@ L’actualisation des hypothèses retenues pour les années 2012 et 2013 en mati
 
 <!-- p. 48 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 l’article 15 de la loi de finances pour 2013 relatif à l’assujettissement des plus-values immobilières pour les terrains à bâtir, dont l’impact est de -0,2 Md€ pour la sécurité sociale ;
 
@@ -1066,7 +1020,6 @@ Alors que le taux de progression de l’ONDAM avait été de +2,5 % pour 2012, l
 \41. ACOSS-STAT n 172, juin 2013.
 
 <!-- p. 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -1090,7 +1043,6 @@ Le desserrement de l’ONDAM 2013 par rapport à celui de 2012 justifie d’auta
 
 <!-- p. 50 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### L’évolution des dépenses hors ONDAM
 
@@ -1111,7 +1063,6 @@ Les pensions de retraite de droits propres qui représentent l’essentiel des c
 \43. Indemnités journalières en maternité et paternité, prestations de décès, pensions d’invalidité, prestations d’incapacité permanentes en accidents du travail et maladies professionnelles.
 
 <!-- p. 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -1133,7 +1084,6 @@ Les ressources apportées en 2013 par l’augmentation du taux de cotisations de
 
 <!-- p. 52 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 pourrait être due à l’effet de la réforme du minimum contributif, désormais déterminé, pour les poly-pensionnés, en prenant en compte l’ensemble de leurs retraites.
 
@@ -1152,7 +1102,6 @@ Les prestations d’accueil du jeune enfant (13,2 Md€) devraient augmenter de 
 Enfin, les aides au logement prises en charge par la CNAF (8,8 Md€) devraient connaître un taux d’évolution de +4,3 %, plus élevé
 
 <!-- p. 53 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -1178,7 +1127,6 @@ En raison de l’effet de ciseaux dû à un accroissement des recettes moindre q
 
 <!-- p. 54 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 globalement inchangée, le déficit du régime général atteindrait en 2013 -17,3 Md€, soit un niveau quasi identique de celui de 2012.
 
@@ -1203,7 +1151,6 @@ Au 31 décembre 2012, l’endettement de l’agence centrale des organismes de s
 \47. Ce montant correspond au déficit prévisionnel de la branche vieillesse et du FSV pour 2011 retenu par la loi de financement pour 2012 (9,7 Md€) diminué de la régularisation de l’année précédente calculée à partir des comptes définitifs de l’exercice 2010 (3,1 Md€).
 
 <!-- p. 55 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -1214,16 +1161,16 @@ atteindre 26,1 Md€, soit le montant d’endettement au 31 décembre 2012 augme
 ###### Tableau n° 14 : évolution de l’endettement de l’ACOSS
 
 <!-- tableau id=p055-t269 pages=55 -->
-(Md€)
+- **Titre** : (Md€)
 
 |  | 31 décembre 2009 | 31 décembre 2010 | 31 décembre 2011 | 31 décembre 2012 | 31 décembre 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Dettes financières | 24,3 | 50,3 | 5,8 | 19,1 | - |
 | Disponibilités | 0,2 | 0,7 | 1,2 | 2,6 | - |
 | Endettement financier net | 24,1 | 49,6 | 4,6 | 16,5 | 26,1 |
-<!-- /tableau -->
 
-Source :  comptes annuels de l’ACOSS et Cour des comptes (2013)
+- **Source** : comptes annuels de l’ACOSS et Cour des comptes (2013)
+<!-- /tableau -->
 
 L’ACOSS redevient ainsi un financeur à grande échelle des déficits sociaux. Comme la Cour l’a déjà souligné49, ce portage est très anormal, cette mission relevant de la CADES. Il est déresponsabilisant dès lors que cet endettement n’est pas apparent et n’est pas financé par une ressource affectée. De fait, l’ACOSS est conduite à solliciter de manière croissante les marchés financiers. Si l’agence a pu se financer à bon compte en bénéficiant de taux d’intérêt à court terme historiquement bas (0,187 % contre 1,014 % en 2011), elle est exposée à un risque de liquidité et de taux dont la Cour a déjà souligné les dangers.
 
@@ -1231,7 +1178,6 @@ L’ACOSS redevient ainsi un financeur à grande échelle des déficits sociaux.
 
 <!-- p. 56 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 2 – Une diminution de l’endettement de la CADES en trompe-l’œil
 
@@ -1244,23 +1190,22 @@ Sa dette s’élevait à 137,5 Md€ au 31 décembre 2012 et devrait se monter a
 ###### Tableau n° 15 : évolution de l’endettement de la CADES
 
 <!-- tableau id=p056-t428 pages=56 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Reprise de dette de l’exercice | 17,0 | 0,0 | 67,8 | 6,6 | 7,7 |
 | Amortissement de l’exercice | 5,3 | 5,1 | 11,7 | 11,9 | 12,4 |
 | Situation nette au 31 décembre | -91,8 | -86,7 | -142,8 | -137,5 | -132,8 |
-<!-- /tableau -->
 
-Source :  commission des comptes de la sécurité sociale (rapport de juin 2013)
+- **Source** : commission des comptes de la sécurité sociale (rapport de juin 2013)
+<!-- /tableau -->
 
 ### B – La nécessité impérieuse d’organiser sans délai la reprise des déficits déjà constatés et d’enrayer le creusement de la dette sociale
 
 Selon les prévisions faites à la fin de l’année 2012 par la loi de financement pour 2013, le montant des transferts de dette pour couvrir les 50. En dehors de la contribution au remboursement de la dette sociale (CRDS), la CADES a bénéficié de 0,48 point de CSG (retirés pour 0,2 point au FSV en 2009 et pour 0,28 point à la branche famille en 2011), de 1,3 point du prélèvement social sur les revenus du capital, auparavant affecté au fonds de réserve des retraites, et du versement annuel par ce dernier de 2,1 Md€ sur la période 2011–2024. 51. Dès lors que l’ACOSS porterait toujours à son bilan l’endettement généré par les déficits non repris du régime général et ceux du FSV.
 
 <!-- p. 57 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -1282,7 +1227,6 @@ En fonction des mêmes hypothèses macro-économiques, et en intégrant, sous r�
 
 <!-- p. 58 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 branches famille et maladie sur la période 2012-2018 s’élèveraient à près de 72 Md€.
 
@@ -1297,7 +1241,6 @@ En 2012, la trajectoire de réduction des déficits de la sécurité sociale, en
 Contrairement à ce qui était prévu par la loi de financement de la sécurité sociale, la baisse des déficits sociaux connaîtra en 2013 un véritable coup d’arrêt en raison de la détérioration des hypothèses macro-économiques et de son contrecoup sur les recettes de la sécurité sociale. Le déficit global du régime général et du Fonds de solidarité vieillesse se stabilisera au mieux au niveau très élevé de 2012, à condition que les dépenses sociales restent dans l’épure prévue, comme cela a été globalement le cas pendant les premiers mois de l’année.
 
 <!-- p. 59 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉFICITS ET L’ENDETTEMENT DE LA SÉCURITÉ SOCIALE : SITUATION 2012 ET PERSPECTIVES
 
@@ -1320,14 +1263,12 @@ La Cour formule les recommandations suivantes :
 \3. mettre fin au sous-financement structurel du FSV (recommandation réitérée).
 
 <!-- p. 61 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre II
 
 # Les tableaux d’équilibre et patrimonial
 
 <!-- p. 63 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1349,7 +1290,6 @@ En application du 1° du A du I de l’article LO. 111-3 du code de la sécurit�
 
 <!-- p. 64 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 du projet de loi de financement de la sécurité sociale annuel, trois tableaux d’équilibre distincts relatifs au dernier exercice clos : le tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présenté par branche, le tableau d’équilibre du régime général, également présenté par branche et le tableau d’équilibre des organismes concourant au financement des régimes obligatoires, cette dernière catégorie comprenant uniquement le fonds de solidarité vieillesse (FSV).
 
@@ -1368,7 +1308,6 @@ Au moment de la publication du présent rapport, la Cour n’a pas été rendue 
 [^56]: 56 . La comptabilité budgétaire publique retrace des encaissements et des décaissements. 57. Depuis 1996, la comptabilité des organismes de sécurité sociale doit être tenue en droits constatés.
 
 <!-- p. 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1381,7 +1320,7 @@ Au titre de l’exercice 2012, les projets de tableaux d’équilibre transmis �
 ###### Tableau n° 16 : ensemble des régimes obligatoires de base de sécurité sociale
 
 <!-- tableau id=p065-t407 pages=65 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1390,9 +1329,9 @@ En Md€
 | Famille | 54,2 | 56,7 | -2,5 |
 | Accidents du travail et maladies professionnelles | 13,1 | 13,7 | -0,6 |
 | Total (après neutralisation des transferts entre branches) | 436,9 | 451,9 | -15,0 |
-<!-- /tableau -->
 
-Source :   direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 La liste triennale annexée au projet de loi de financement pour 2012 mentionne 37 régimes obligatoires de base de sécurité sociale dont principalement le régime général, 16 régimes d’assurance vieillesse, 3 régimes d’assurance maladie (toutes prestations ou bien invalidité seulement), 7 régimes de rentes d’accidents du travail – maladies professionnelles et 5 régimes mixtes d’assurance maladie et vieillesse et accidents du travail – maladies professionnelles59.
 
@@ -1400,12 +1339,11 @@ La liste triennale annexée au projet de loi de financement pour 2012 mentionne 
 
 <!-- p. 66 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 17 : régime général
 
 <!-- tableau id=p066-t195 pages=66 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1414,21 +1352,21 @@ En Md€
 | Famille | 53,7 | 56,2 | -2,5 |
 | Accidents du travail et maladies professionnelles | 11,5 | 11,7 | -0,2 |
 | Total (après neutralisation des transferts entre branches) | 314,0 | 327,3 | -13,3 |
-<!-- /tableau -->
 
-Source :   direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 ###### Tableau n° 18 : organismes concourant au financement des régimes de base
 
 <!-- tableau id=p066-t359 pages=66 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 14,7 | 18,8 | -4,1 |
-<!-- /tableau -->
 
-Source :   direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 ### B – Avis de la Cour
 
@@ -1439,7 +1377,6 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 En outre, l’appréciation de la Cour tient compte des conclusions des missions de certification effectuées par des auditeurs indépendants (en l’espèce, positions de la Cour sur les états financiers des branches et de l’activité de recouvrement du régime général de sécurité sociale et opinions des commissaires aux comptes sur ceux des autres régimes et du fonds de solidarité vieillesse).
 
 <!-- p. 67 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1461,7 +1398,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 
 <!-- p. 68 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 \5. Compte tenu des désaccords comptables constatés par la Cour dans le cadre de son rapport sur la certification des comptes du régime général de sécurité sociale pour l’exercice 2012, le résultat comptable (« solde ») effectif du régime général s’élève à -13,5 Md€ (au lieu de -13,3 Md€) et celui du fonds de solidarité vieillesse à -4,2 Md€ (au lieu de -4,1 Md€). De manière générale, les opinions exprimées par la Cour et par les commissaires aux comptes continuent à souligner la qualité perfectible des comptes des régimes de sécurité sociale intégrés aux tableaux d’équilibre, en raison notamment des insuffisances des dispositifs de contrôle interne et de la persistance de difficultés comptables (voir C – 3 infra).
 
@@ -1482,7 +1418,6 @@ L’isolement du FSV dans un tableau d’équilibre distinct nuit à l’intelli
 \60. Cour des comptes Rapport de certification des comptes du régime général de sécurité sociale pour l’exercice 2012, La Documentation française, juin 2013, p. 103-104, disponible sur www.ccomptes.fr
 
 <!-- p. 69 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1506,7 +1441,6 @@ L’annexe B61 du projet de loi de financement atténue cette limite d’informa
 
 <!-- p. 70 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’annexe 4 au projet de loi de financement 62 décompose le montant total des produits (« recettes ») des tableaux d’équilibre par grandes catégories au titre de l’année de la nouvelle loi de financement, l’année en cours et l’année précédente (correspondant à celle des tableaux d’équilibre du dernier exercice clos, objet du présent avis). À la suite d’une demande de la Cour, cette annexe décompose également, depuis la loi de financement pour 2012, les charges (« dépenses ») des régimes de base, du régime général et du FSV. Toutefois, le niveau de détail de l’information procurée sur les « dépenses » est insuffisant 63 . Qu’il s’agisse des produits ou des charges, l’annexe 4 ne comprend aucun commentaire sur les principales évolutions par rapport à l’année précédente ni, a fortiori, sur les facteurs qui en sont à l’origine.
 
@@ -1521,7 +1455,6 @@ Pour l’élaboration des tableaux d’équilibre du régime général et de l�
 \62. Recettes des régimes par catégorie et par branche. 63. En particulier, les prestations légales qui représentent l’essentiel des charges (« dépenses ») des régimes sont présentées de manière globale. 64 . À titre principal, contraction des transferts reçus de la caisse nationale de solidarité pour l’autonomie (CNSA) et des transferts des branches maladie et accidents du travail-maladies professionnelles (AT-MP) à la CNSA (soit 16,4 Md€ au total pour l’ensemble des régimes obligatoires de base, dont 14,1 Md€ pour le régime général) afin de faire apparaître la contribution véritable de la CNSA au financement des dépenses de l’ONDAM médico-social (soit 0,9 Md€ pour l’ensemble des régimes obligatoires de base, dont 0,8 Md€ pour le régime général).
 
 <!-- p. 71 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1539,7 +1472,6 @@ Selon la direction de la sécurité sociale, ces contractions, qui n’ont pas d
 
 <!-- p. 72 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 « conduisent à augmenter les montants des produits et des charges sans lien avec l’activité des organismes »68.
 
@@ -1554,7 +1486,6 @@ Dès lors, la Cour réitère sa recommandation d’abandonner ces retraitements 
 \68. Selon l’annexe 4 au PLFSS 2013, « une provision sur créance (ou l’abandon de cette créance) n’est pas une charge pour le régime, mais vise en réalité à éviter que le résultat comptable ne soit majoré d’un produit qui ne sera jamais recouvré. De même, les reprises sur provisions pour prestations et autres charges techniques ne constituent pas, économiquement, un produit pour le régime ; il s’agit d’écritures qui visent à compenser une charge qui se rattache à l’exercice précédent et qui n’a donc pas à peser sur le résultat de l’exercice (…) ».
 
 <!-- p. 73 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1576,7 +1507,6 @@ Par la suite, la direction de la sécurité sociale effectue des retraitements, 
 
 <!-- p. 74 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La Cour a recueilli la plupart des fichiers sous-jacents à la détermination du tableau d’équilibre du régime général70. A partir de ces éléments d’information, elle a pu appréhender la nature des retraitements effectués, en apprécier le bien-fondé et valider les principaux montants issus des retraitements (notamment la correcte ventilation des admissions en non-valeur et des dépréciations de créances entre les cotisations sociales et la CSG71).
 
@@ -1591,7 +1521,6 @@ a)  Les opinions exprimées sur les comptes 2012
 [^70]: 70 . Pour 2012, le montant total des retraitements internes au régime général représente 44,4 Md€, soit 66,4 % du montant total des retraitements effectués pour l’ensemble des régimes obligatoires de base. S’agissant des autres retraitements, dont les principaux objets sont décrits à la note 66. supra, leurs montants ont été validés par la Cour directement avec les comptes des régimes concernés, 71. Cette ventilation est rendue nécessaire par les contractions de produits et de charges comptables (voir 1 - c) supra). 72. Des enjeux financiers limités s’attachent à ces régimes (ports autonomes, retraite des cultes d’Alsace-Moselle, rentes d’accidents du travail du département de Paris notamment). 73. Un examen limité consiste en la mise en œuvre de travaux moins étendus que ceux diligentés dans le cadre d’un audit (essentiellement entretiens avec la direction et procédures analytiques). Lorsqu’il n’en a pas identifié, il procure de ce fait un niveau d’assurance moins élevé sur l’absence d’anomalies significatives dans les comptes.
 
 <!-- p. 75 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1599,10 +1528,8 @@ LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
 Le tableau ci-après synthétise les opinions exprimées par les auditeurs externes :
 
-###### Tableau n° 19 : la certification des états financiers 2012 des régimes obligatoires de base de sécurité sociale et du FSV74
-
 <!-- tableau id=p075-t245 pages=75 -->
-Tableau n° 19 : la certification des états financiers 2012 des régimes obligatoires de base de sécurité sociale et du FSV74
+- **Titre** : Tableau n° 19 : la certification des états financiers 2012 des régimes obligatoires de base de sécurité sociale et du FSV74
 
 |  | Branches/organismes nationaux du régime général | Autres régimes | En % des charges brutes |
 | --- | --- | --- | --- |
@@ -1613,9 +1540,9 @@ Tableau n° 19 : la certification des états financiers 2012 des régimes obliga
 | › Refus de certifier |  | indépendants et régime des mines) | 4,3 % |
 | › Impossibilité de certifier | 1 (AT-MP) |  | 2,2 % |
 | › Régimes non significatifs / autres cas | 175 | 11 | 0,1 % |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les vérifications effectuées par la Cour dans le cadre de la certification des comptes du régime général de sécurité sociale pour l’exercice 2012 l’ont conduite à constater que le déficit global du régime général et du FSV, arrêté à 17,45 Md€, est sous-estimé à hauteur de 0,3 Md€, compte tenu de désaccords chiffrés avec les producteurs des comptes sur certaines estimations comptables (sous-évaluation des provisions pour remboursement de soins délivrés dans un pays étranger dans les comptes de la branche maladie et surévaluation des produits à
 
@@ -1623,7 +1550,6 @@ Les vérifications effectuées par la Cour dans le cadre de la certification des
 
 <!-- p. 76 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 recevoir au titre du forfait social dans ceux des branches maladie et vieillesse et du FSV)76.
 
@@ -1638,7 +1564,6 @@ Pour l’ensemble des régimes concernés, les opinions des commissaires aux com
 \76. Cour des comptes : Rapport de certification des comptes du régime général de sécurité sociale pour l’exercice 2012,  La Documentation française, juin 2013, p. 11-12, disponible sur www.ccomptes.fr.
 
 <!-- p. 77 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1648,7 +1573,6 @@ professions juridiques (caisse de retraite et de prévoyance des clercs et emplo
 
 <!-- p. 78 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 d’insuffisances du contrôle interne relatif aux gestions techniques, du caractère insuffisamment probant de la maîtrise des risques liés aux activités des œuvres et des établissements et de désaccords sur les comptes (absence de dépréciation de certaines créances notamment).
 
@@ -1656,26 +1580,23 @@ b)   Une trajectoire de progrès encore à confirmer
 
 Le tableau ci-après synthétise l’évolution des opinions exprimées par la Cour et par les commissaires aux comptes au titre des trois derniers exercices clos :
 
-###### Tableau n° 20 : évolution des opinions exprimées depuis les états financiers 2010
-
 <!-- tableau id=p078-t340 pages=78 -->
-Tableau n° 20 : évolution des opinions exprimées depuis les états financiers 2010
+- **Titre** : Tableau n° 20 : évolution des opinions exprimées depuis les états financiers 2010
 
 | Certification sans réserves › Absence de réserve (acte de certification des comptes de l’État) › Certification avec réserves › Refus de certifier | 2010 › 13 régimes + FSV › Régime des pensions des agents de l’État › 3 branches du régime général et 3 régimes › 1 branche du régime général et 3 régimes | 2011 › 13 régimes + FSV › Régime des pensions des agents de l’État › 3 branches du régime général et 3 régimes › 2 branches du régime général et 2 régimes | 2012 › 15 régimes + FSV › Régime des pensions des agents de l’État › 4 branches du régime général et 3 régimes › 2 régimes |
 | --- | --- | --- | --- |
 |  |  |  | 1 branche du |
 | Impossibilité de certifier | - | - | régime général (AT-MP) |
 | Régimes non significatifs / autres cas | 14 | 14 | 12 |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Jusqu’en 2011, les comptes de 24 régimes et branches du régime général faisaient l’objet d’une certification par un auditeur externe. En 2012, les comptes de deux régimes mineurs gérés par la caisse des dépôts et consignations ont également été soumis à un examen, en l’espèce limité, par un commissaire aux comptes, ce qui porte à 26 le nombre de régimes et de branches du régime général dont les comptes sont examinés par un auditeur externe.
 
 À périmètre constant, les comptes de 13 régimes sont certifiés sans réserve depuis l’exercice 2010.
 
 <!-- p. 79 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1689,7 +1610,6 @@ Dans le cadre d’un suivi précis par leurs autorités de tutelle, les régimes
 
 <!-- p. 80 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## II - Avis de la Cour sur la cohérence du tableau patrimonial au 31 décembre 2012
 
@@ -1702,7 +1622,6 @@ Par nature ou de fait, le périmètre du tableau patrimonial est moins étendu q
 \78. Rapport retraçant la situation patrimoniale [au 31 décembre du dernier exercice clos] des régimes obligatoires de base et des organismes concourant à leur financement, à l'amortissement de leur dette ou à la mise en réserve de recettes à leur profit et décrivant les mesures prévues pour la couverture des déficits constatés [pour le dernier exercice clos]. 79. Régime de pensions des agents de l’État, régime de retraite de l’ex-SEITA, régime de retraite des ministres des cultes d’Alsace-Moselle, régime d’assurance vieillesse du personnel du port autonome de Strasbourg et régime du personnel de la caisse nationale des mines.
 
 <!-- p. 81 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1717,16 +1636,13 @@ Le tableau patrimonial présenté ci-dessous 81 figurera dans l’annexe A au pr
 \80. Service de l’allocation spéciale vieillesse (SASV), fonds commun des accidents du travail agricole (FCATA), rentes d’accident du travail des ouvriers civils des établissements militaires (RATOCEM), fonds commun des accidents du travail (FCAT), régime de retraite des chemins de fer secondaires, régime d’assurance maladie de la chambre de commerce et d’industrie de Paris, régime de retraite de l’Opéra de Paris, régime d’indemnisation des sapeurs-pompiers communaux non professionnels, régime de retraite de la comédie française, rentes d’accident du travail de la mairie de Paris, régime d’assurance maladie du port autonome de Bordeaux, rentes d’accidents du travail de l’Assistance publique de Paris et rentes d’accidents du travail du département de Paris. 81. Sous une forme simplifiée s’agissant des rubriques relatives aux immobilisations et aux provisions pour risques et charges (absence de détail par groupes d’entités).
 
 <!-- p. 82 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 74
 
 COUR DES COMPTES
 
-###### Tableau n° 21 : tableau patrimonial au 31 décembre 2012
-
 <!-- tableau id=p082-t166 pages=82 -->
-Tableau n° 21 : tableau patrimonial au 31 décembre 2012
+- **Titre** : Tableau n° 21 : tableau patrimonial au 31 décembre 2012
 
 |  | ACTIF (en Md€) | 31/12/12 | 31/12/11 |  | Var. |  | PASSIF (en Md€) | 31/12/12 | 31/12/11 |  | Var. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1781,12 +1697,11 @@ Tableau n° 21 : tableau patrimonial au 31 décembre 2012
 | ›› | Produits à recevoir de l’État | 0,6 | 0,4 |  | 0,2 |  |  |  |  |  |  |
 | ›› Autres actifs |  | 2,9 | 5,5 | -2,6 |  | Autres passifs, dont soulte IEG |  | 12,4 | 10,5 | 1,9 |  |
 | TOTAL DE L’ACTIF |  | 128,5 | 131,0 | -2,5 |  | TOTAL DU PASSIF |  | 128,5 | 131,0 | -2,5 |  |
+
+- **Source** : direction de la sécurité sociale
 <!-- /tableau -->
 
-Source : direction de la sécurité sociale
-
 <!-- p. 83 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1800,7 +1715,6 @@ Le tableau patrimonial au 31 décembre 2012 fait apparaître la poursuite de la 
 
 <!-- p. 84 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 En dehors d’une évolution de la ventilation des passifs par rapport à l’exercice précédent82, l’augmentation du passif financier (+3,9 Md€ en brut et +5 Md€ en net, après déduction de l’actif financier) reflète des évolutions de sens opposé :
 
@@ -1819,7 +1733,6 @@ Conformément aux dispositions de la loi organique du 13 novembre 2010 relative 
 \82. Augmentation de la part des prestations versées par la branche famille début janvier 2013 retracée en « dettes à l’égard d’établissements de crédit » (dont le montant total a augmenté de 2,6 Md€ à fin 2012 par rapport à fin 2011), qui s’accompagne d’une réduction concomitante des dettes à l’égard des titulaires de prestations au passif circulant. Les prestations pour lesquelles le virement a été émis avant le 1er janvier de l’exercice suivant doivent être comptabilisées en dettes financières. Les autres prestations sont retracées en dettes à l’égard de leurs titulaires. 83. Les déficits de la branche vieillesse et du FSV pour l’exercice 2012 ont été transférés à la CADES le 10 juin 2013 (décret n° 2013-482 du 7 juin 2013).
 
 <!-- p. 85 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1841,7 +1754,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 
 <!-- p. 86 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 \3. Malgré les instructions données par la direction de la sécurité sociale, les créances et les dettes réciproques d’une partie des entités comprises dans le champ du tableau patrimonial continuent à comporter des divergences entre elles, du fait de compensations de passifs avec des actifs et d’un défaut de comptabilisation dans l’exercice de certaines opérations (voir C – 3 - infra).
 
@@ -1854,7 +1766,6 @@ Par ailleurs, la Cour appelle l’attention sur les éléments suivants, qui son
 \84. En vue de financer une partie des reprises de déficits des branches famille, maladie et vieillesse du régime général et du FSV, la LFSS 2011 a prévu le versement par le FRR à la CADES de 2,1 Md€ par an entre 2011 et 2024, soit 29,4 Md€ au total. 85. Par analogie avec le traitement comptable des versements du FRR aux régimes de retraite alors prévu à partir de 2020 (avis n° 2008-10 du conseil national de la comptabilité – CNC -), les versements du FRR à la CADES sont opérés en premier lieu sur les réserves du fonds et, quand celles-ci sont épuisées, sur ses dotations. De ce fait, dans le tableau patrimonial, le montant restant dû à la CADES a été reclassé dans le poste « dotations » du FRR. 86 . Dans l’annexe à ses comptes, la CADES mentionne ces ressources en tant qu’engagements reçus du FRR. 87. Avis n° 2003-07 du conseil national de la comptabilité (CNC).
 
 <!-- p. 87 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1874,7 +1785,6 @@ Cette limite d’information est atténuée par l’intégration à l’annexe 9
 
 <!-- p. 88 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 2 – Une justification encore insuffisante des montants intégrés au titre des organismes gérant des régimes complémentaires
 
@@ -1895,7 +1805,6 @@ Dans certains cas, des écarts apparaissent entre les montants réciproques enre
 En dépit des instructions de la direction de la sécurité sociale, une partie des branches du régime général a continué en 2012 à compenser
 
 <!-- p. 89 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
@@ -1915,7 +1824,6 @@ S’agissant du tableau patrimonial relatif au dernier exercice clos (2012), la 
 
 <!-- p. 90 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 9 du projet de loi de financement annuel pour 2014, fournit une image cohérente de la situation patrimoniale des entités comprises dans son périmètre.
 
@@ -1932,16 +1840,13 @@ La Cour formule les recommandations suivantes :
 \6. assurer l’information du Parlement sur la formation des soldes retracés par les tableaux d’équilibre, en mettant fin aux contractions injustifiées de produits et de charges et en intégrant à l’annexe 4 au projet de loi de financement des informations littéraires et chiffrées détaillées sur la consistance et l’évolution des produits (« recettes ») et des charges (« dépenses »), sur le modèle de l’annexe 9 au PLFSS pour ce qui concerne les actifs et les passifs du tableau patrimonial (recommandation réitérée).
 
 <!-- p. 91 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET PATRIMONIAL
 
 83
 
-###### Tableau n° 22 : annexe : liste des régimes obligatoires de base de sécurité sociale intégrés au tableau d’équilibre (hors régime général), présentés par risque.
-
 <!-- tableau id=p091-t230 pages=91-92 -->
-Tableau n° 22 : annexe : liste des régimes obligatoires de base de sécurité sociale intégrés au tableau d’équilibre (hors régime général), présentés par risque.
+- **Titre** : Tableau n° 22 : annexe : liste des régimes obligatoires de base de sécurité sociale intégrés au tableau d’équilibre (hors régime général), présentés par risque.
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT/MP |
 | --- | --- | --- | --- |
@@ -1958,17 +1863,14 @@ Tableau n° 22 : annexe : liste des régimes obligatoires de base de sécurité 
 
 <!-- p. 92 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- p. 93 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre III
 
 # L’objectif national de dépenses d’assurance maladie en 2012
 
 <!-- p. 95 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -1994,12 +1896,9 @@ L’ONDAM 2012 a été arrêté à un montant de 171,1 Md€. Il a été articul
 
 <!-- p. 96 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
-
-###### Tableau n° 23 : présentation de la composition de l’ONDAM 2012
 
 <!-- tableau id=p096-t198 pages=96 -->
-Tableau n° 23 : présentation de la composition de l’ONDAM 2012
+- **Titre** : Tableau n° 23 : présentation de la composition de l’ONDAM 2012
 
 |  | Sous-Objectifs |  | Composantes |  | M€ | M€ |  | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2023,14 +1922,13 @@ Tableau n° 23 : présentation de la composition de l’ONDAM 2012
 | › |  | Dépenses de soins d'assurés français à l'étranger |  | 458 |  |  |  |  |
 | › |  | Dotation au fonds d'intervention pour la qualité et la coordination des soins (FIQCS) |  | 250 |  |  |  |  |
 | TOTAL |  |  |  |  |  | 171 142 |  |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^94]: 94 . Les composantes des sous-objectifs « soins de ville » et « autres prises en charges », et la composante « dépenses non régulées » du sous-objectif « autres dépenses relatives aux établissements de santé » n’ont qu’une valeur indicative et ne constituent pas des objectifs directs de régulation.
 
 <!-- p. 97 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2051,7 +1949,7 @@ Le taux d’augmentation de l’ONDAM retenu pour 2012 (+2,5 %) est ainsi infér
 ###### Tableau n° 24 : évolution de la trajectoire d’évolution de l’ONDAM
 
 <!-- tableau id=p097-t513 pages=97 -->
-En %
+- **Titre** : En %
 
 |  |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2059,13 +1957,12 @@ En %
 | LFSS 2011 Loi de programmation des finances publiques 2011-2014 | 20 décembre 2010 28 décembre 2010 | 2,9 | 2,8 | 2,8 | 2,8 |  |  |  |
 | LFSS 2012 | 21 décembre 2011 |  | 2,5 | 2,5 | 2,5 | 2,5 |  |  |
 | LFSS 2013 Loi de programmation des finances publiques 2012-2017 | 17 décembre 2012 31 décembre 2012 |  |  | 2,7 | 2,6 | 2,5 | 2,5 | 2,5 |
-<!-- /tableau -->
 
-Source :  Cour des comptes 95. Loi n° 2009-135 du 9 février 2009. 96. Loi n° 2010-1635 du 28 décembre 2010. 97. Avec une augmentation de +2,3 % en loi de financement pour 1998. En dépenses réalisées, la progression de l’ONDAM a été en 2012 la plus faible depuis 1997 (+1,5 %).
+- **Source** : Cour des comptes 95. Loi n° 2009-135 du 9 février 2009. 96. Loi n° 2010-1635 du 28 décembre 2010. 97. Avec une augmentation de +2,3 % en loi de financement pour 1998. En dépenses réalisées, la progression de l’ONDAM a été en 2012 la plus faible depuis 1997 (+1,5 %).
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Ce même taux d’évolution de +2,5 % a été retenu par la loi de programmation des finances publiques 2012-201798 pour 2015, 2016 et 2017, après +2,7 % en 2013 et 2,6 % en 2014.
 
@@ -2100,16 +1997,13 @@ Très marqué en 2009, le différentiel entre les taux d’évolution du PIB et 
 \98. Loi n° 2012-1558 du 31 décembre 2012.
 
 <!-- p. 99 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
 91
 
-###### Tableau n° 25 : évolution de l’ONDAM voté et réalisé de 2008 à 201299
-
 <!-- tableau id=p099-t203 pages=99 -->
-Tableau n° 25 : évolution de l’ONDAM voté et réalisé de 2008 à 201299
+- **Titre** : Tableau n° 25 : évolution de l’ONDAM voté et réalisé de 2008 à 201299
 
 |  |  | 2008 | 2009 | 2010 | 2011 | 2012 | Taux d'évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2122,9 +2016,9 @@ Tableau n° 25 : évolution de l’ONDAM voté et réalisé de 2008 à 201299
 |  | (en valeur en Md€) | 152,9 | 158,2 | 161,9 | 166,3 | 170,3 | 11,4 % |
 | ONDAM exécuté | (évolution en %) | 3,5 % | 3,6 % | 2,6 % | 2,7 % | 2,5 % |  |
 |  | ONDAM exécuté / PIB | 7,91 % | 8,39 % | 8,36 % | 8,31 % | 8,38 % |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Bien que fixé à un niveau plus resserré l’ONDAM 2012 a néanmoins permis une augmentation sensible des dépenses remboursées par l’assurance maladie, à hauteur de 4,18 Md€, progression très notable dans un contexte de ralentissement économique et de très forte contrainte sur les dépenses publiques.
 
@@ -2132,7 +2026,6 @@ Bien que fixé à un niveau plus resserré l’ONDAM 2012 a néanmoins permis un
 
 <!-- p. 100 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### B – Un ONDAM respecté pour la troisième année consécutive
 
@@ -2147,7 +2040,6 @@ En valeur, les dépenses apparaissent inférieures à l’enveloppe de dépenses
 \100. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre II : l’objectif national des dépenses d’assurance maladie en 2011, La Documentation française, septembre 2012, p. 51-79, disponible sur www.ccomptes.fr. 101 . Le niveau d’exécution de l’ONDAM 2012 a été déterminé à partir des informations comptables diffusées à la clôture des comptes et ne tient pas compte du dénouement des provisions constatés durant les premiers mois de 2013. Ce dernier pourrait ramener à 2,4 % le taux de progression finalement constaté. 102. Selon le rapport à la commission des comptes de la sécurité sociale, de juin 2013, le niveau des dépenses de l’ONDAM 2011 représente 166,3 Md€. 103. La sous-exécution de l‘ONDAM s’est établie à 500 M€ pour 2010 et 800 M€ pour 2011.
 
 <!-- p. 101 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2156,7 +2048,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 ###### Tableau n° 26 : construction et exécution des ONDAM 2009 à 2012
 
 <!-- tableau id=p101-t201 pages=101 -->
-En Md€
+- **Titre** : En Md€
 
 | ONDAM | + | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2173,9 +2065,9 @@ En Md€
 | › | Montant | 158,20 | 161,93 | 166,29 | 170,28 |
 | › | Taux | 0,3 % | -0,4 % | -0,2 % | 0,0 % |
 | › Écart | Montant | 0,59 | -0,49 | -0,80 | -0,86 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette sous-exécution, à elle seule, a permis le respect du taux d’évolution de 2,5 %. L’ONDAM avait été en effet construit sur une base très sensiblement surestimée, plus encore qu’en 2010 et 2012 où la Cour avait déjà relevé une même situation104.
 
@@ -2183,7 +2075,6 @@ Cette sous-exécution, à elle seule, a permis le respect du taux d’évolution
 
 <!-- p. 102 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Un ONDAM construit sur une base surestimée
 
@@ -2200,7 +2091,6 @@ Dans ces conditions, avec un niveau de dépenses pour l’ONDAM 2011 effectives 
 [^105]: 105 . Extrait du compte-rendu du groupe de suivi statistique du 26 août 2011 : « compte tenu des incertitudes relatives à la prévision du poste « hors prestations », la direction de la sécurité sociale considère qu’une prévision raisonnable à ce stade de l'année serait de retenir une sous-consommation de l'ONDAM soins de ville de 210 M€ au maximum ». 106. C’est-à-dire l’impact de l’actualisation de la base de l’ONDAM, entre le moment de sa construction, en septembre N-1, et le moment de la fiabilisation des données retraçant le niveau de dépense de l’année N-1.
 
 <!-- p. 103 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2209,7 +2099,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 ###### Tableau n° 27 : appréciation du respect de l’ONDAM 2012
 
 <!-- tableau id=p103-t209 pages=103 -->
-en Md€
+- **Titre** : en Md€
 
 |  |  | B ase | Objectif | Objectif › Taux | Objectif | Objectif › Montant | Exécution | Exécution › Taux | Exécution | Exécution › Montant | Écart | Écart › Taux | Écart | Écart › Montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2217,9 +2107,9 @@ en Md€
 | › Base actualisée | H.1 | 166,75 | 2,6 % |  | 171,14 |  |  |  |  |  |  |  |  |  |
 | › | H.2 | 166,17 | 2,5 % |  | 170,33 |  | 2,5 % |  | 170,28 |  | -0,03 % |  | -0,05 |  |
 | › |  |  | 3,0 % |  | 171,14 |  |  |  |  |  | -0,52 % |  | -0,86 |  |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Compte tenu des incertitudes récurrentes quant à la fiabilité des estimations des dépenses retenues lors de la détermination de la base de construction de l’ONDAM et afin d’en limiter les effets, la Cour considère que le respect de l’ONDAM doit être apprécié, suivant le critère le plus rigoureux, soit en valeur de l’objectif (171,1 Md€ pour l’ONDAM 2012), soit en taux d’évolution (2,5 %) appliqué à la base de construction actualisée une fois que les dépenses de l’année précédente auront définitivement été déterminées (166,17 Md€).
 
@@ -2229,12 +2119,11 @@ Afin de permettre de respecter le taux d’évolution de l’ONDAM 2012, fixé �
 
 <!-- p. 104 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 28 : mesures d’économies adoptées et réalisées au titre de l’ONDAM de 2010 à 2012
 
 <!-- tableau id=p104-t212 pages=104 -->
-En M€
+- **Titre** : En M€
 
 |  | Économies directes / indirectes | Économies directes / indirectes |  | 2012 › LFSS | 2012 | 2012 › Exécution |  | 2011 › LFSS | 2011 | 2011 › Exécution |  | 2010 › LFSS | 2010 | 2010 › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2256,14 +2145,13 @@ En M€
 | › | Total établissements médico-sociaux |  | 20 |  | 20 |  | 300 |  | 300 |  | - |  | - |  |
 | Total |  |  | 2 640 |  |  | 2 606 |  | 2 390 |  | 2 352 |  | 2 211 |  | 1 915 |
 |  |  |  |  |  |  | 99 % |  |  |  | 98 % | 87 % |  |  |  |
-<!-- /tableau -->
 
-Source :   direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 \107. La maîtrise médicalisée des dépenses de santé recouvre l’ensemble des actions portant tant sur les professionnels de santé que sur les assurés sociaux visant à un bon usage des soins et à une meilleure efficience du système de santé. 108. Cette rubrique recouvre notamment les effets de la diffusion des génériques sur la dépense de médicaments 109. La « liste en sus » est un dispositif dérogatoire qui permet un financement spécifique à l’hôpital de médicaments particulièrement onéreux hors rémunération à l’activité (Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre IV : la maîtrise des dépenses de médicaments, La Documentation française, septembre 2011, p. 138, disponible sur www.ccomptes.fr.
 
 <!-- p. 105 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2282,7 +2170,7 @@ Au cours des trois dernières années, les annulations de crédits ont été les
 ###### Tableau n° 29 : répartition des annulations de crédits entre 2010 et 2012
 
 <!-- tableau id=p105-t511 pages=105 -->
-En M€
+- **Titre** : En M€
 
 |  | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- |
@@ -2291,22 +2179,21 @@ En M€
 | FMESPP | 105 | 58 | 47 |
 | FICQS | - | - | 30 |
 | Total | 525 | 338 | 471 |
-<!-- /tableau -->
 
-Source :  direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 \110. En 2010, le taux de réalisation des économies aurait été de 87 %, et en 2011 de 98 %.
 
 <!-- p. 106 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 En 2012, les annulations de crédits étaient nécessaires pour que l’ONDAM soit respecté dans son taux d’évolution. Sans ces annulations, à hauteur de 471 M€, l’ONDAM exécuté se serait élevé à 170,75 Md€111 Il aurait donc été respecté en montant mais pas en taux puisque celui-ci aurait alors atteint 2,6 %, comme le fait apparaître le tableau ci-après.
 
 ###### Tableau n° 30 : contribution des annulations de crédits au respect de l’ONDAM 2012
 
 <!-- tableau id=p106-t282 pages=106 -->
-En Md€
+- **Titre** : En Md€
 
 |  |  | ONDAM › 2012 |
 | --- | --- | --- |
@@ -2319,16 +2206,15 @@ En Md€
 | › | Montant | 170,75 |
 | › Écart entre l’objectif et l’exécution sans annulation de crédits | Taux | -0,1 % |
 | › | Montant | 0,39 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 De fait, si l’ONDAM a été globalement respecté, l’analyse de son exécution par sous-objectifs met en lumière la relative fragilité de ce résultat.
 
 \111. Soit un montant inférieur à celui de l’objectif de 171,14 Md€.
 
 <!-- p. 107 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2341,7 +2227,7 @@ La maîtrise des dépenses de l’assurance maladie reste inégale entre les sou
 ###### Tableau n° 31 : comparaison de l’ONDAM initial et de la dépense effective par sous-objectif
 
 <!-- tableau id=p107-t277 pages=107 -->
-En M€
+- **Titre** : En M€
 
 |  |  | Montant ONDAM | Montant ONDAM |  |
 | --- | --- | --- | --- | --- |
@@ -2356,9 +2242,9 @@ En M€
 | › Établissements et services pour les personnes handicapées |  | 8 444 | 8 444 | -0,5 |
 | › Autres prises en charge |  | 1 166 | 1 185 | 19 |
 | Total |  | 171 142 | 170 277 | -865,6 |
-<!-- /tableau -->
 
-Source :  direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 Le sous-objectif « soins de ville » connaît la sous-exécution la plus importante, qui s’élève à plus de 830 M€. Si les dépenses des établissements de santé sont globalement en sous-exécution de 50 M€, les deux sous-objectifs qui les composent présentent une exécution divergente : le sous-objectif « établissements tarifés à l’activité » est en dépassement de près de 210 M€, celui des « autres dépenses relatives aux établissements de santé » est sous-exécuté de près de 260 M€.
 
@@ -2368,12 +2254,11 @@ Le sous-objectif de dépenses de soins de ville a été arrêté à un montant d
 
 <!-- p. 108 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 32 : construction et exécution des ONDAM « soins de ville » de 2009 à 2012
 
 <!-- tableau id=p108-t212 pages=108 -->
-En Md€
+- **Titre** : En Md€
 
 | ONDAM | + | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2390,9 +2275,9 @@ En Md€
 | › | Montant | 73,20 | 74,81 | 76,63 | 78,07 |
 | Écart | Taux | 3,3 % | -0,2 % | -0,3 % | -0,2 % |
 | › | Montant | 0,01 | -0,43 | -0,67 | -0,83 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Depuis trois ans, la sous-exécution de l’ONDAM « soins de ville » augmente d’année en année, la base de construction n’ayant pas été redéfinie. Ainsi, en 2012, cette sous-consommation a atteint environ 830 M€, grâce principalement à un effet de base élevé (680 M€)112, qui s’accumule au fil des années.
 
@@ -2401,7 +2286,6 @@ La majeure partie des économies présentées en loi de financement de la sécur
 \112. Cet effet de base correspond à la somme de la sous-exécution constatée à la clôture des comptes 2011 (339M€), et du sur-provisionnement des soins de ville en 2011 (325 M€), multiplié par le taux d’évolution de l’objectif « soins de ville » 2012, de 2,1 %.
 
 <!-- p. 109 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2410,7 +2294,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 ###### Tableau n° 33 : mesures d’économies nouvelles votées au titre des soins de ville dans l’ONDAM 2012
 
 <!-- tableau id=p109-t214 pages=109 -->
-En M€
+- **Titre** : En M€
 
 |  |  | LFSS | Exécution |
 | --- | --- | --- | --- |
@@ -2430,9 +2314,9 @@ En M€
 | › Mesure de lutte contre la fraude |  | 25 | 25 |
 | Total |  | 2 070 | 2 036 |
 |  | 98,4 % |  |  |
-<!-- /tableau -->
 
-Source :  direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 Des tendances d’évolution disparates se constatent entre les différentes catégories de dépenses.
 
@@ -2440,7 +2324,6 @@ Les remboursements des soins d’auxiliaires médicaux ont augmenté de +6,4 % e
 
 <!-- p. 110 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les remboursements de soins de masso-kinésithérapie ont progressé de +4,4 %, après +3,2 % en 2011. La revalorisation des actes de masso-kinésithérapie en juillet 2012 intervient pour +1,7 point dans cette hausse. Quoique moins rapide que celle des infirmières, la progression des effectifs de masseurs-kinésithérapeutes libéraux est régulière depuis le début des années 2000, à hauteur de +3 % par an.
 
@@ -2461,7 +2344,6 @@ Enfin, les remboursements de médicaments ont diminué de -0,9 % en 2012, après
 \113. Après une période de stabilité au début des années 2000, le nombre d’infirmiers libéraux a augmenté de 3 % par an en moyenne entre 2004 et 2006, de 4,5 % entre 2007 et 2010, de 5 % en 2011.
 
 <!-- p. 111 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2479,12 +2361,11 @@ L’enveloppe des dépenses hospitalières a été arrêtée à un montant globa
 
 <!-- p. 112 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 34 : construction et exécution des ONDAM hospitaliers de 2009 à 2012
 
 <!-- tableau id=p112-t212 pages=112 -->
-En Md€
+- **Titre** : En Md€
 
 | ONDAM | + | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2501,9 +2382,9 @@ En Md€
 | › | Montant | 69,85 | 70,98 | 72,65 | 74,54 |
 | Écart | Taux | 3,3 % | -0,9 % | -0,3 % | 0,2 % |
 | › | Montant | 0,23 | -0,23 | -0,24 | -0,06 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Si, jusqu’à l’ONDAM 2011, les taux d’évolution des sous-objectifs hospitaliers et de celui des soins de ville étaient strictement identiques (3,1 % en 2009 et 2,8 % en 2010 et 2011), cela n’a plus été le cas en 2012. Les dépenses hospitalières bénéficient d’un taux de progression (+2,6 %) supérieur à celui de l’ONDAM global, et en diminution de seulement 0,2 point par rapport à celui de 2011, quand la baisse de celui des dépenses de ville (0,7 point, soit +2,1 %) est près de trois fois plus importante.
 
@@ -2514,7 +2395,6 @@ Afin de respecter cet objectif de progression de 2,6 %, des économies nouvelles
 \114. Les méthodes de fixation de l’enveloppe des dépenses des établissements de santé dans le cadre de l’ONDAM sont analysées au chapitre VI du présent rapport.
 
 <!-- p. 113 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2525,7 +2405,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 ###### Tableau n° 35 : mesures nouvelles d’économies pour les sous-objectifs hospitaliers 2012
 
 <!-- tableau id=p113-t244 pages=113 -->
-En M€
+- **Titre** : En M€
 
 |  |  | LFSS | Exécution |
 | --- | --- | --- | --- |
@@ -2538,9 +2418,9 @@ En M€
 | › Mesure de lutte contre la fraude |  | 25 | 25 |
 | Total |  | 550 | 550 |
 |  | 100 % |  |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 À la clôture des comptes 2012115, le niveau global des dépenses des établissements de santé incluses dans l’ONDAM a été inférieur de 50 M€ au niveau prévu, alors qu’en 2011, la sous-consommation avait atteint 190 M€.
 
@@ -2554,7 +2434,6 @@ Les dépassements concernent principalement l’objectif des dépenses de médec
 
 <!-- p. 114 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 objectif (+471 M€ pour la part activité, +63 M€ pour les médicaments facturés en sus des tarifs et +39 M€ pour les forfaits).
 
@@ -2571,7 +2450,6 @@ La contribution de l’assurance maladie aux dépenses médico-sociales est dép
 \116. Ces montants prennent en compte les opérations de fongibilité identifiées, en cours d’année.
 
 <!-- p. 115 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2588,7 +2466,7 @@ Au fil des années, la contribution de l’assurance maladie dans le financement
 ###### Tableau n° 36 : évolution de la part de la contribution de l’assurance maladie dans le financement de l’OGD
 
 <!-- tableau id=p115-t408 pages=115 -->
-En M€
+- **Titre** : En M€
 
 |  | OGD | Contribution AM | % |
 | --- | --- | --- | --- |
@@ -2596,9 +2474,9 @@ En M€
 | 2010 | 16 386 | 15 117 | 92,26 |
 | 2011 | 17 050 | 15 839 | 92,90 |
 | 2012 | 17 628 | 16 489 | 93,54 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les mesures d’économies retenues lors de la construction de l’ONDAM sur le champ médico-social restent très limitées : 300 M€ en 2011 et 20 M€ en 2012. En revanche, une enveloppe supplémentaire de 50 M€ a été accordée pour financer un plan d’investissement qui permettra de soutenir les travaux de rénovation des établissements et services accueillant des personnes âgées et de développer les structures de prise en charge intermédiaires.
 
@@ -2606,12 +2484,11 @@ Les mesures d’économies retenues lors de la construction de l’ONDAM sur le 
 
 <!-- p. 116 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 37 : construction et exécution des ONDAM médico-sociaux de 2009 à 2012
 
 <!-- tableau id=p116-t212 pages=116 -->
-En Md€
+- **Titre** : En Md€
 
 | Établissements et services médico-sociaux | + | ONDAM 2009 | ONDAM 2010 | ONDAM 2011 | ONDAM 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2628,9 +2505,9 @@ En Md€
 | › | Montant | 14,17 | 15,07 | 15,84 | 16,49 |
 | Écart | Taux | 3,3 % | -0,3 % | 0,5 % | 0,1 % |
 | › | Montant | 0,30 | 0,14 | 0,03 | 0,01 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En revanche, comme les années précédentes, l’exécution de l’OGD fait apparaître une sous-exécution des dépenses, qui atteint 173 M€, soit une sous-consommation de 189 M€ dans le secteur « personnes âgées » et une surconsommation de 16 M€ dans le secteur « personnes handicapées ». Cette situation avait déjà été constatée dans le passé et avait fait l’objet de mesures correctrices117, qui n’ont pas été suffisantes.
 
@@ -2639,7 +2516,6 @@ Cette sous-exécution récurrente devrait conduire à ajuster le montant de la c
 \117. Suivant l’enquête sur la consommation des crédits soumis à l’OGD, diffusée par l’IGAS et l’IGF en février 2010, la sous-consommation de l’OGD était principalement causée par l’inadaptation des règles de tarification des établissements et services médico-sociaux et l’utilisation partielle des crédits répartis entre les régions pour financer la médicalisation des EHPAD. Les actions correctrices se sont traduites dès 2010, par un passage à un système de financement en autorisation d’engagements et en crédits de paiement, un réajustement des bases départementales, et une diminution de la contribution de l’assurance maladie à l’OGD.
 
 <!-- p. 117 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2648,7 +2524,7 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 ###### Tableau n° 38 : une sous-exécution récurrente de l’OGD
 
 <!-- tableau id=p117-t201 pages=117 -->
-En M€
+- **Titre** : En M€
 
 |  | OGD › Montants fixé par arrêtés | Personnes âgées › Montants fixé par arrêtés | Personnes handicapées › Montants fixé par arrêtés | Sous-consommation |
 | --- | --- | --- | --- | --- |
@@ -2656,9 +2532,9 @@ En M€
 | 2010 | 16 386 | 8 182 | 8 204 | 38 |
 | 2011 | 17 050 | 8 547 | 8 503 | 270 |
 | 2012 | 17 628 | 8 925 | 8 703 | 173 |
-<!-- /tableau -->
 
-Source :   rapports d’activité de la CNSA (2010 et 2011) et avis du comité d’alerte du 31 mai 2013
+- **Source** : rapports d’activité de la CNSA (2010 et 2011) et avis du comité d’alerte du 31 mai 2013
+<!-- /tableau -->
 
 ### D – Les autres prises en charge : une forte progression des dépenses de soins des français à l’étranger
 
@@ -2672,12 +2548,11 @@ Pour les soins des français à l’étranger, un dépassement de 49 M€ est co
 
 <!-- p. 118 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 39 : réalisation du sous-objectif « autres prises en charges »
 
 <!-- tableau id=p118-t201 pages=118 -->
-en M€
+- **Titre** : en M€
 
 |  | Objectif | Réalisation | Sous consommation (-) Surconsommation (+) | Sous consommation (-) Surconsommation (+) |
 | --- | --- | --- | --- | --- |
@@ -2685,9 +2560,9 @@ en M€
 | Soins des français à l’étranger | 458 | 507 | 49 | 10,7 % |
 | Établissements hors champ CNSA | 458 | 458 | 0 | 0 % |
 | Autres prises en charge | 1 166 | 1 185 | 19 | 1,63 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes à partir de données de la direction de la sécurité sociale
+- **Source** : Cour des comptes à partir de données de la direction de la sécurité sociale
+<!-- /tableau -->
 
 Malgré le manque de fiabilité des données utilisées pour rendre compte de l’exécution de ce sous-objectif120, le montant de 507 M€ correspond aux estimations faites par la Cour au cours de la campagne de certification des comptes 2012121. __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -2698,7 +2573,6 @@ Le respect en 2013 d’un ONDAM au taux d’évolution plus élevé est ainsi un
 \120. Les dépenses des soins des français à l’étranger ne sont pas retracées dans l’ONDAM suivant une méthodologie satisfaisante. Le périmètre des comptes retenus n’est pas homogène d’une année sur l’autre. Si, en 2012, la CNAMTS a précisé sa méthode d’estimation comptable de la provision au titre des soins des résidents français à l’étranger, ce qui s’est traduit par la comptabilisation d’une dotation complémentaire de 170 M€, le niveau de cette provision reste considéré par la Cour comme sous-évalué pour un montant global de 200 à 260 M€. 121. À l’issue des travaux visant à apprécier le montant des provisions constituées au titre des soins des français à l’étranger, le montant des soins facturés à la CNAMTS pourrait être compris entre 461 M€ (hypothèse basse) et 493 M€ (hypothèse haute), auxquels il y a lieu de rajouter 22 M€ facturés aux autres régimes.
 
 <!-- p. 119 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE EN 2012
 
@@ -2719,14 +2593,12 @@ La Cour formule les recommandations suivantes :
 \8. abaisser au minimum de 0,2 point chaque année l’objectif de progression de l’ONDAM, c’est-à-dire le ramener à 2,4 % en 2014 (au lieu de 2,6 %), et à 2,3 % pour 2015 et 2016 (au lieu de 2,5 %).
 
 <!-- p. 121 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre IV
 
 # L’apport de la contribution sociale généralisée au financement de la sécurité sociale
 
 <!-- p. 123 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -2746,7 +2618,6 @@ Dans le prolongement de ses travaux antérieurs sur le financement de la sécuri
 
 <!-- p. 124 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La CSG apporte une contribution majeure au financement de la sécurité sociale (I), mais contrairement à son ambition initiale de simplicité et de transparence, au prix désormais d’une réelle complexité, accrue encore par la multiplication de prélèvements annexes qui en limitent davantage la compréhension (II). La montée en puissance de la CSG approchant aujourd’hui de ses limites, le produit qui pourrait éventuellement être procuré par de nouveaux élargissements ciblés d’assiette serait à affecter prioritairement au remboursement de la dette sociale (III).
 
@@ -2767,7 +2638,6 @@ La CSG a pris une place considérable dans le financement de la sécurité socia
 \125. Décision n° 90-285 DC du Conseil constitutionnel du 28 décembre 1990. 126. Décision n° 93-325 DC du Conseil constitutionnel du 13 août 1993. 127. Cass. soc. n° 11-10762 du 31 mai 2012.
 
 <!-- p. 125 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -2807,7 +2677,6 @@ Source :  INSEE comptes nationaux base 2005, puis CCSS et programme de stabilit�
 
 <!-- p. 126 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le produit de la CSG, composée de quatre impôts distincts129 portant sur quatre assiettes différentes, provient en très grande part du prélèvement sur les revenus d’activité (à hauteur de 63,8 Md€ prévus pour 2013), puis de celui sur les revenus de remplacement (17 Md€), et enfin de celui sur les revenus du capital (10 Md€), le prélèvement sur les mises et produits de jeux n’étant que d’un apport très modeste (350 M€).
 
@@ -2854,7 +2723,6 @@ La Cour évalue à 66,5 Md€ les recettes qu’auraient apportées en 2013 les 
 \129. Il s’agissait en 1991, dans un souci de simplification, d’adosser la nouvelle contribution aux impôts et cotisations existants, pour bénéficier de leurs systèmes de recouvrement. La « contribution sociale sur les revenus d’activité et sur les revenus de remplacement » est ainsi recouvrée comme les cotisations sociales, la « contribution sociale sur les revenus du patrimoine », est recouvrée par voie de rôle par l’administration fiscale et la « contribution sociale sur les revenus de placement » est prélevée à la source par les établissements financiers dans les mêmes conditions que le prélèvement forfaitaire libératoire de l’impôt sur le revenu.
 
 <!-- p. 127 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -2872,12 +2740,9 @@ Conçue d’emblée comme un prélèvement à rendement élevé du fait de son a
 
 <!-- p. 128 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
-
-###### Tableau n° 40 : les principales évolutions de la CSG (1991-2013)
 
 <!-- tableau id=p128-t195 pages=128 -->
-Tableau n° 40 : les principales évolutions de la CSG (1991-2013)
+- **Titre** : Tableau n° 40 : les principales évolutions de la CSG (1991-2013)
 
 |  | Date › 1991 |  | Mesure › Création de la CSG |  | Nature |  | Bénéficiaire › Branche famille |  | Taux |  | Déducti-bilité |  |  | Taux cumulé |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2921,7 +2786,6 @@ Nota : ce tableau présente l’affectation des parts de CSG au moment de leur c
 \130. Il y a par ailleurs création d’un taux réduit à 1 %. 131. Le produit de l’élargissement de l’assiette bénéficiant à la branche maladie et au FSV est intégré dans l’équilibre de l’opération de substitution. 132. Augmentation du taux réduit qui passe à 3,8 %. 133. Sur une assiette simultanément réduite.
 
 <!-- p. 129 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -2939,7 +2803,6 @@ S’agissant des revenus de remplacement, la première étape de la mise en plac
 
 <!-- p. 130 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 taux intermédiaire de CSG limité à 1 %138. La réforme de 1998 ayant été limitée à la substitution de CSG aux 2,8 points de cotisation maladie résiduels, le taux de la CSG sur les différents revenus de remplacement est resté distinct du taux normal, s’établissant alors à 6,2 % (avec un taux intermédiaire de 3,8 %) contre 7,5 % pour les revenus d’activité.
 
@@ -2954,7 +2817,6 @@ L’assiette de la CSG sur les revenus du capital a d’abord été étendue en 
 \138. Appliqué aux redevables non imposables à l’impôt sur le revenu mais imposables à la taxe d’habitation. 139. L’abattement pour frais professionnel sur les revenus d’activité et les allocations chômage est réduit de 5 à 3 %, augmentant la base d’imposition de façon homothétique et conduisant à une hausse du taux effectif de 0,15 points, sans modification du taux facial. La CSG sur les retraites et préretraites augmente de 0,4 point (déductible), passant à 6,6 points. Pour les allocations chômage et les indemnités journalières, le taux reste fixé à 6,2 % ou 3,8 %. La CSG sur les revenus du capital augmente de 0,7 point (déductible), à 8,2 %. Les taux d’imposition sur les jeux sont augmentés de 2 points. 140. La réduction de l’abattement pour frais à 1,75 % en 2012 équivaut à une hausse du taux effectif de 0,09 % pour les revenus d’activité et les allocations chômage.
 
 <!-- p. 131 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -2978,7 +2840,6 @@ Source :   INSEE comptes nationaux base 2005.
 
 <!-- p. 132 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Cette évolution est le fruit de la dynamique propre de chacune des assiettes de la CSG, mais aussi de la mise en œuvre de mesures discrétionnaires de hausse de taux, d’élargissement de l’assiette, et de mesures de trésorerie permettant l’amélioration ponctuelle de son rendement (cf. supra).
 
@@ -3013,7 +2874,6 @@ CSG revenus d'activité CSG revenus de remplacement CSG revenus du capital CSG j
 Note de lecture : évolution intégrant les mesures discrétionnaires de hausse des taux, d’élargissement des assiettes et les mesures de trésorerie. Source :   commission des comptes de la sécurité sociale, calculs Cour des comptes.
 
 <!-- p. 133 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3037,14 +2897,13 @@ Cet éclatement, s’il reflète un évident manque de continuité dans la mise 
 
 <!-- p. 134 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’affectation par la suite de parts de CSG à la CADES et à la CNSA remet, en revanche, fortement en cause cette cohérence d’ensemble, maintenue en dépit de la diversification progressive des branches attributaires.
 
 ###### Tableau n° 41 : l’affectation de la CSG
 
 <!-- tableau id=p134-t286 pages=134 -->
-En points, au 1/1/2013
+- **Titre** : En points, au 1/1/2013
 
 |  | Assurance maladie | CNAF | FSV *** | CNSA *** | CADES | TOTAL **** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3067,7 +2926,6 @@ Quant à l’affectation à la CADES de 0,2 point de CSG en 2009 (par transfert 
 Cette attribution de CSG à la CADES, complétée également en 2011 d’une part de 1,3 % de prélèvement social sur les revenus du capital (soit l’équivalent de 0,13 point de CSG), permet d’assurer le financement de la CADES mais pose un problème de principe. En effet, la CSG ayant des affectations multiples, elle n’est pas clairement identifiée comme ayant vocation à couvrir la charge de la dette sociale, au contraire de la contribution pour le remboursement de la dette sociale (CRDS), qui elle a
 
 <!-- p. 135 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3089,12 +2947,9 @@ La CSG, qui avait à l’origine un taux unique, compte aujourd’hui six taux p
 
 <!-- p. 136 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
-
-###### Tableau n° 42 : l’évolution des taux d’imposition sur les composantes de la CSG
 
 <!-- tableau id=p136-t203 pages=136 -->
-Tableau n° 42 :  l’évolution des taux d’imposition sur les composantes de la CSG
+- **Titre** : Tableau n° 42 :  l’évolution des taux d’imposition sur les composantes de la CSG
 
 | des jeux | CSG sur les revenus › d’activité | CSG sur les revenus | CSG sur les revenus › de remplacement › taux normal | CSG sur les revenus › de remplacement › taux réduit | CSG sur les revenus › de patrimoine et de placement | CSG sur les revenus › des jeux |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3121,7 +2976,6 @@ Présentée comme strictement proportionnelle, la CSG combine en réalité plusi
 - la CSG sur les retraites et les allocations de chômage se caractérise par trois taux applicables selon le niveau de revenu des personnes concernées. Cette progressivité, définie non par tranches, mais au premier euro, crée de considérables effets de seuil et génère des
 
 <!-- p. 137 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3147,7 +3001,6 @@ La « contribution pour le remboursement de la dette sociale », créée en janv
 
 <!-- p. 138 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Conçue dès l’origine avec la volonté d’intégrer dans son champ des éléments d’assiette qui n’avaient pas été initialement pris en compte par la CSG, elle conserve, malgré les élargissements d’assiette successifs qu’a connus la CSG, un périmètre significativement plus large : un point de CRDS devait rapporter en 2013 13,3 Md€ contre 12,3 Md€ pour la CSG. Elle frappe ainsi les prestations familiales et aides personnelles au logement et les ventes de métaux précieux et d’objets d’art qui ne sont pas soumis à la CSG.
 
@@ -3155,10 +3008,8 @@ Conçue dès l’origine avec la volonté d’intégrer dans son champ des élé
 
 Les prélèvements sociaux sur les revenus du capital qui existaient avant la création de la CSG ont été maintenus, pour un total de 2 % sur des assiettes fusionnées en 1998, assiette qui reste depuis lors strictement identique à celle de la CSG sur les revenus du capital. À compter de 2004, le nombre et le taux de ces prélèvements ont fortement progressé, avec une accélération entre 2008 et 2013, le total des prélèvements sociaux sur ce type de revenus passant, CSG et CRDS compris, de 11 % à 15,5 % en cinq ans. La CSG stricto sensu n’en représente aujourd’hui que 53 %.
 
-###### Tableau n° 43 : l’historique des prélèvements sociaux sur le capital
-
 <!-- tableau id=p138-t449 pages=138 -->
-Tableau n° 43 :  l’historique des prélèvements sociaux sur le capital
+- **Titre** : Tableau n° 43 :  l’historique des prélèvements sociaux sur le capital
 
 | Date | Mesure | Déducti -bilité | Bénéficiaire | Taux | Taux cumulé |
 | --- | --- | --- | --- | --- | --- |
@@ -3180,12 +3031,11 @@ Tableau n° 43 :  l’historique des prélèvements sociaux sur le capital
 |  | TOTAL 2013 |  |  | 15,5 % | 15,5 % |
 |  | Dont déductible |  |  | 5,1 % | 5,1 % |
 |  | Dont non déductible |  |  | 10,4 % | 10,4 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source :  Cour des comptes
-
 <!-- p. 139 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3205,7 +3055,6 @@ La loi de financement de la sécurité sociale pour 2013 a institué une nouvell
 
 <!-- p. 140 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 « déclinaison » de la CSG, la première en matière de revenus de remplacement.
 
@@ -3222,7 +3071,6 @@ La non déductibilité de la CSG de l’impôt sur le revenu décidée en 1991 v
 \146. Loi n° 2010-476 du 12 mai 2010 relative à l’ouverture à la concurrence et à la régulation du secteur des jeux d’argent et de hasard en ligne, article 48. La création de ce régime spécifique était notamment justifiée par la volonté d’y soumettre des opérateurs étrangers, ce qui n’aurait pas été possible dans le cas de la CSG. 147. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre V : le financement de la sécurité sociale par l’impôt, La Documentation française, septembre 2012, p. 135-163, disponible sur www.ccomptes.fr.
 
 <!-- p. 141 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3235,7 +3083,7 @@ Si, historiquement, la CSG a été conçue comme non déductible, les évolution
 ###### Tableau n° 44 : le régime de la CSG et de ses déclinaisons au regard de l’impôt sur le revenu
 
 <!-- tableau id=p141-t382 pages=141 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Déductible › CSG | Déductible › Taux | Déductible › Montant ** ** | Non déductible › CSG | Non déductible › CRDS | Non déductible › CSA et CASA CSA et CASA | Non déductible › Autres | Non déductible › Taux | Non déductible › Montant ** ** | Part déductible CSG seule | Part déductible › CSG + déclinaisons |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3253,7 +3101,6 @@ En outre, la déductibilité d’une partie de la CSG crée un lien entre l’im
 
 <!-- p. 142 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La déconnection des deux impôts par la non-déductibilité intégrale de la CSG de l’impôt sur le revenu a été proposée par le conseil des impôts, en 1995 et en 2000. Les masses financières en cause étant très importantes148, la fin de la déductibilité partielle de la CSG ne pourrait toutefois s’envisager que dans le cadre d’une réforme d’ampleur de l’impôt sur le revenu.
 
@@ -3268,7 +3115,6 @@ Le Conseil constitutionnel dans une récente décision149 a examiné en effet la
 \148. Rendre la CSG intégralement non déductible de l’impôt sur le revenu augmen-terait le rendement de ce dernier d’environ 10 Md€. Réciproquement, rendre déductibles les 2,4 points de CSG qui ne le sont pas aujourd’hui représenterait une perte d’environ 5 Md€ (direction de la législation fiscale). 149. Décision n° 2012-662 DC du 29 décembre 2012 relative à la loi de finances pour 2013. 150. Relatives à certaines modalités de taxation des « retraites chapeaux » et des gains des stock-options et actions gratuites.
 
 <!-- p. 143 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3292,7 +3138,6 @@ Certains revenus du travail sont aujourd’hui exclus de l’assiette de la CSG 
 
 <!-- p. 144 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Par ailleurs, certains non-résidents fiscaux ne sont pas assujettis à la CSG tout en restant affiliés à la sécurité sociale française.
 
@@ -3309,7 +3154,6 @@ Par ailleurs, les allocations dont bénéficient les demandeurs d’emploi sont 
 \152. Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, sous la présidence de M. Henri Guillaume, inspecteur général des finances, juin 2011. 153. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre XV : les dispositifs sociaux et fiscaux propres aux retraités, La Documentation française, septembre 2012, p. 433-458, disponible sur www.ccomptes.fr.
 
 <!-- p. 145 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3331,7 +3175,6 @@ L’épargne réglementée 157 reste exonérée de la CSG et de la CRDS. La pert
 
 <!-- p. 146 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 prélèvements sociaux et fiscaux était largement à l’origine du succès de ces produits d’épargne159. Elle a proposé la mise en place d’un dispositif fiscal et social différencié selon le niveau de l’encours des livrets, en recommandant en cas de doublement du plafond du livret A et du livret de développement durable, d’appliquer un prélèvement social sur tous les revenus tirés des dépôts pour leur partie supérieure aux plafonds actuels des livrets et de répartir par paliers sur plusieurs années ce relèvement160. Cette dernière option aurait un rendement estimé à 115 M€ pour un taux de CSG à 8,2 %.
 
@@ -3348,7 +3191,6 @@ Dès lors, toute hausse de prélèvements qui pourrait être décidée à l’av
 \159. Au 31 décembre 2011, les livrets A dont l’encours dépassait le plafond légal (alors établi à 15 300 €) représentaient 8,5 % des comptes mais 43,2 % des encours (Observatoire de l’épargne réglementée, Rapport annuel 2011). 160 . Rapport public thématique, « L’État et le financement de l’économie », La Documentation française, juillet 2012, 298 p., disponible sur www.ccomptes.fr. 161 . Haut Conseil du financement de la protection sociale, « État des lieux du financement de la protection sociale en France, Tome 2 : annexes », 31 octobre 2012.
 
 <!-- p. 147 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3366,7 +3208,6 @@ De façon subsidiaire, les marges éventuelles de hausse de la CSG pourraient co
 
 <!-- p. 148 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -3389,7 +3230,6 @@ La Cour formule les recommandations suivantes :
 \10. réserver prioritairement tout prélèvement supplémentaire au financement de la dette sociale et, de façon subsidiaire, au retour à l’équilibre du FSV ;
 
 <!-- p. 149 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -3402,14 +3242,12 @@ L’APPORT DE LA CONTRIBUTION SOCIALE GÉNÉRALISÉE AU FINANCEMENT DE LA SÉCUR
 \13. intégrer dans la CSG ses déclinaisons additionnelles, à l’exclusion de la CRDS.
 
 <!-- p. 151 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre V
 
 # La maîtrise des niches sociales : un enjeu toujours majeur
 
 <!-- p. 153 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3433,7 +3271,6 @@ Il lui apparaît que l’estimation des pertes de recettes résultant des niches
 
 <!-- p. 154 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Une estimation toujours floue
 
@@ -3452,7 +3289,6 @@ Les mesures dérogatoires qui ne sont pas compensées par l’État et dont le c
 \168. Annexe 5 de la loi de financement de la sécurité sociale, Présentation des mesures d’exonérations de cotisations et contributions et de leurs compensations. 169. Article L.O. 111-4 du code de la sécurité sociale. 170. La loi du 25 juillet 1994 a instauré l’obligation d’une compensation financière par l’État des mesures d’exonération de cotisations sociales instituées à compter de son entrée en vigueur. Ce principe de compensation a été codifié à l’article L. 131-7 du code de la sécurité sociale et renforcé par des lois ultérieures, notamment celle du 13 août 2004 qui l’étend aux réductions de cotisations sociales, aux réductions et exonérations de contributions sociales et aux réductions ou abattements d’assiette. La loi de financement pour 2009 a fixé une liste d’exceptions au principe de compensation de l’article L. 131-7.
 
 <!-- p. 155 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3470,10 +3306,8 @@ L’annexe 5 reste marquée par des imprécisions anormales de méthode, des lac
 
 Les niches sociales constituent des mesures dérogatoires aux règles de droit commun. La partie introductive de l’annexe 5 présente les normes auxquelles ces dispositifs font exception avec les indications reprises dans le tableau suivant.
 
-###### Tableau n° 45 : normes en matière de prélèvements sociaux selon l’annexe 5 du projet de loi de financement pour 2013
-
 <!-- tableau id=p155-t482 pages=155 -->
-Tableau n° 45 : normes en matière de prélèvements sociaux selon l’annexe 5 du projet de loi de financement pour 2013
+- **Titre** : Tableau n° 45 : normes en matière de prélèvements sociaux selon l’annexe 5 du projet de loi de financement pour 2013
 
 |  | Assiettes |  | Prélèvements normalement appliqués |
 | --- | --- | --- | --- |
@@ -3482,13 +3316,12 @@ Tableau n° 45 : normes en matière de prélèvements sociaux selon l’annexe 5
 | › Revenus du capital |  | CSG, CRDS, prélèvements au profit du FSV, de la CADES, de la branche vieillesse du régime général et d’autres organismes ou fonds dans le domaine de la solidarité |  |
 | › Vente de produits dont la consommation excessive peut être néfaste pour la santé |  | Taxes spécifiques (sur les alcools et les tabacs en particulier, sur les boissons sucrées et édulcorées) |  |
 | › Minima sociaux, allocations familiales et allocations logement |  | Aucun prélèvement sauf CRDS sur les allocations familiales et allocations logement |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après annexe 5 du projet de loi de financement de la sécurité sociale pour 2013
+- **Source** : Cour des comptes d’après annexe 5 du projet de loi de financement de la sécurité sociale pour 2013
+<!-- /tableau -->
 
 <!-- p. 156 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Cette présentation, cependant, n’apporte pas de précisions suffisantes pour déterminer les dispositions dérogatoires.
 
@@ -3499,7 +3332,6 @@ Ainsi :
 \171. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre V : le financement de la sécurité sociale par l’impôt, La Documentation française, septembre 20012 p. 137-133, disponible sur www.ccomptes.fr.
 
 <!-- p. 157 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3521,7 +3353,6 @@ Le code de la sécurité sociale prévoit que l’annexe 5 au projet de loi de f
 
 <!-- p. 158 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le tome 2 « dépenses fiscales » du fascicule « voies et moyens » joint au projet de loi de finances ne contient plus, pour sa part, depuis le projet de loi de finances pour 2013 175 , aucune information sur les mesures dérogatoires portant sur les impôts affectés à la sécurité sociale.
 
@@ -3542,7 +3373,6 @@ Depuis lors, l’annexe 5 a été complétée sur certains points. Ont ainsi ét
 [^175]: 175 . Jusqu’au projet de loi de finances pour 2012, dans la partie consacrée au chiffrage des dépenses fiscales, les mesures relatives à quelques ITAF étaient néanmoins recensées (taxe sur les salaires, droits sur les tabacs et alcools, taxe sur les conventions d’assurance), mais sans chiffrage, sauf pour la taxe sur les conventions d’assurance. 176. Mesure supprimée par la loi de financement pour 2013 (coût estimé pour 2011 : 340 M€). 177. Mesure supprimée par la loi de financement pour 2013 (coût estimé pour 2012 : 410 M€).
 
 <!-- p. 159 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3559,7 +3389,7 @@ Toutes les mesures répertoriées ne font pas l’objet d’un chiffrage, comme 
 ###### Tableau n° 46 : mesures dérogatoires 2012 présentées dans l’annexe 5 du projet de loi de financement de la sécurité sociale
 
 <!-- tableau id=p159-t511 pages=159 -->
-En M€
+- **Titre** : En M€
 
 |  | Mesures | Dont chiffrées › nombre | Dont chiffrées › montant | Dont non chiffrées nombre |
 | --- | --- | --- | --- | --- |
@@ -3570,15 +3400,14 @@ En M€
 | Prélèvements sur les revenus du capital | 6 | 5 | 4 850 | 1 |
 | Impôts et taxes affectés autres que les prélèvements sur les revenus | 12 | 11 | 964 | 1 |
 | Total | 157 | 101 | 52 609 | 56 |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après l’annexe 5 du projet de loi de financement de la sécurité sociale pour 2013
+- **Source** : Cour des comptes d’après l’annexe 5 du projet de loi de financement de la sécurité sociale pour 2013
+<!-- /tableau -->
 
 \178. Mesure supprimée par la loi de financement pour 2013 (coût estimé pour 2012 : 575 M€). 179. Sur le fondement de l’article L. 381-8 du code de la sécurité sociale.
 
 <!-- p. 160 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Si certaines mesures qui ne font pas l’objet d’un chiffrage représentent un faible coût, par exemple la mesure relative aux énoiseurs180, d’autres portent sur des montants élevés, comme celle relative aux artistes du spectacle et aux mannequins181, pour lesquels la masse salariale mentionnée est de 740 M€ pour l’année 2011.
 
@@ -3593,7 +3422,6 @@ S’agissant de la CSG, l’annexe 5 cite certains cas d’exonérations, comme 
 \180. Sur le fondement d’un arrêté du 5 février 1985, les travailleurs à qui sont confiées, à leur domicile, des noix entières aux fins d’en extraire les cerneaux bénéficient d’une assiette des cotisations égale à 0,08 € par kilo de noix traitées. 181. Leurs cotisations sont réduites de 30 % et les engagements de courte durée et les spectacles occasionnels bénéficient de dispositions particulières (assiettes forfaitaires et plafonnement des cotisations vieillesse). 182. La Cour a évoqué à plusieurs reprises cette niche sociale, en particulier dans les Rapports sur l’application des lois de financement de la sécurité sociale pour 2004, 2005, 2006, 2007 et 2010, disponibles sur www.ccomptes.fr.
 
 <!-- p. 161 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3608,7 +3436,7 @@ L’annexe 5 comporte un tableau de synthèse censé récapituler les mesures d�
 ###### Tableau n° 47 : tableau de synthèse de l’annexe 5 du projet de loi de financement de la sécurité sociale 2013
 
 <!-- tableau id=p161-t328 pages=161 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -3617,9 +3445,9 @@ En M€
 | Mesures d’exonération non compensées | 3 049 | 3 078 | 3 282 |
 | Exemptions d’assiette | 9 229 | 8 314 | 6 473 |
 | Total mesures d’exonération et d’exemption d’assiette | 39 802 | 38 291 | 34 078 |
-<!-- /tableau -->
 
-Source :   annexe 5 du projet de loi de financement de la sécurité sociale pour 2013
+- **Source** : annexe 5 du projet de loi de financement de la sécurité sociale pour 2013
+<!-- /tableau -->
 
 Ce tableau ne récapitule pas fidèlement les estimations de coût qui figurent dans les fiches de présentation des mesures dérogatoires présentées dans l’annexe 5 :
 
@@ -3629,7 +3457,6 @@ Par ailleurs, la présentation du coût des exemptions d’assiette agrège la p
 
 <!-- p. 162 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Les prélèvements spécifiques sur les revenus bénéficiant d’exemptions d’assiette
 
@@ -3646,7 +3473,6 @@ Pour autant, lorsque les mesures dérogatoires portent sur les règles de déter
 \183. Sur le fondement de l’article LO. 111-4-III-5° du code de la sécurité sociale.
 
 <!-- p. 163 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3670,7 +3496,6 @@ Les trois lois de programmation des finances publiques successives, pour les pé
 
 <!-- p. 164 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 la maîtrise de leur coût, sur leur durée et, enfin, sur l’évaluation de leur efficacité.
 
@@ -3689,7 +3514,6 @@ S’agissant de l’évaluation de l’efficience et de l’efficacité des nich
 \186. Le montant annuel des dépenses fiscales reste plafonné à 70,8 Md€, hors crédit d’impôt compétitivité emploi.
 
 <!-- p. 165 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3712,22 +3536,21 @@ Depuis 2011, des mesures significatives ont été prises. Selon les estimations 
 ###### Tableau n° 48 : estimation des effets des modifications de niches sociales et des hausses de prélèvements sur revenus bénéficiant d’exemptions
 
 <!-- tableau id=p165-t519 pages=165 -->
-En M€
+- **Titre** : En M€
 
 |  | Cumul 2007-2010 | 2011 | 2012 | 2013 | Cumul 2011-2013 |
 | --- | --- | --- | --- | --- | --- |
 | Total des mesures nouvelles | \+1 066 | -3 474 | -2 126 | -6 380 | -11 980 |
 | dont modifications de niches | \+2 722 | -2 944 | -1 057 | -4 007 | -8 008 |
 | dont hausse de prélèvements | -1 706 | -530 | -1 069 | -2 373 | -3 972 |
-<!-- /tableau -->
 
-Note de lecture : un signe – traduit une réduction du coût des niches, un signe + une aggravation de leur coût. Source : Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2010, lois de financement de la sécurité sociale et lois de finances de 2011 à 2013, direction de la sécurité sociale.
+- **Lecture** : un signe – traduit une réduction du coût des niches, un signe + une aggravation de leur coût. Source : Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2010, lois de financement de la sécurité sociale et lois de finances de 2011 à 2013, direction de la sécurité sociale.
+<!-- /tableau -->
 
 Les deux tiers des effets attendus de 2011 à 2013 proviennent des modifications de niches sociales (8 Md€ en cumulé), un tiers des augmentations de prélèvements spécifiques sur les revenus bénéficiant d’exemptions d’assiette (4 Md€ en cumulé), en premier lieu le forfait social.
 
 <!-- p. 166 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Des modifications ciblées de niches sociales
 
@@ -3742,7 +3565,6 @@ Sur les 4 Md€ de recettes cumulées sur trois ans à ce titre, les hausses suc
 \187. Passage de 4 à 6 % le 1er janvier 2011, à 8 % le 1er janvier 2012 puis à 20 % au 1er août 2012.
 
 <!-- p. 167 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3768,7 +3590,6 @@ Enfin, huit mesures ont augmenté le coût des niches sociales de près de 600 M
 
 <!-- p. 168 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 b)  Des exemptions d’assiette qui perdurent
 
@@ -3791,7 +3612,6 @@ La Cour a cherché à mesurer l’évolution du coût des niches sociales entre 
 \190. Par ailleurs, divers mouvements d’assiette ont affecté la CSG, en particulier les élargissements successifs réalisés en matière de revenus du capital (cf. chapitre IV du présent rapport, « l’apport de la contribution sociale généralisée au financement de la sécurité sociale »). 191. C'est-à-dire en ne tenant compte que de l’ensemble des mesures dérogatoires chiffrées à la fois pour 2009 et pour 2012, ainsi que des mesures dérogatoires créées depuis 2009 (prises en compte depuis leur année de création) ou supprimées depuis 2009 (prises en compte jusqu’à leur suppression).
 
 <!-- p. 169 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3800,7 +3620,7 @@ LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 ###### Tableau n° 49 : évolution à périmètre comparable du coût des niches sociales entre 2009 et 2012
 
 <!-- tableau id=p169-t213 pages=169 -->
-En M€
+- **Titre** : En M€
 
 |  | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -3808,9 +3628,9 @@ En M€
 | Autres mesures compensées | 6,9 | 7,2 | 6,7 | 6,1 |
 | Mesures non-compensées | 14,8 | 14,9 | 16,7 | 16,3 |
 | Total | 44,0 | 43,8 | 44,7 | 43,1 |
-<!-- /tableau -->
 
-Source :  Cour d’après annexes 5 des projets de loi de financement de la sécurité sociale pour 2010 et 2013
+- **Source** : Cour d’après annexes 5 des projets de loi de financement de la sécurité sociale pour 2010 et 2013
+<!-- /tableau -->
 
 Ce tableau fait apparaître, sur un périmètre comparable, un coût global en très faible diminution de 2009 à 2012. La dynamique propre de l’ensemble des niches a ainsi compensé l’essentiel des effets des mesures visant à leur diminution sur la période.
 
@@ -3830,7 +3650,6 @@ C’est en particulier le cas dans le domaine de la politique de l’emploi, ave
 
 <!-- p. 170 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 estimé à 1,1 Md€ en 2011. Sa déclinaison pour le secteur non-marchand, le contrat d’accompagnement dans l’emploi, s’est substituée à différents contrats aidés existants par la loi du 1er décembre 2008 et a été étendue aux départements d’outre-mer par ordonnance. De la même façon, la loi du 26 octobre 2012 élargit le champ des contrats uniques d’insertion en créant les contrats d’avenir pour les jeunes de 16 à 25 ans, lesquels peuvent prendre la forme d’un contrat d’accompagnement dans l’emploi bénéficiant de l’exonération de cotisations et contributions sociales précitée. Cette exonération s’est ainsi transmise d’un dispositif à l’autre.
 
@@ -3843,7 +3662,6 @@ De même, la loi sur la sécurisation de l’emploi, reprenant les dispositions 
 Toute mesure se traduisant par une augmentation indirecte du coût d’une niche sociale non compensée qui, de ce fait, la ferait peser davantage sur les finances de la sécurité sociale, et non seulement la création ou la modification d’une niche sociale, devrait ainsi relever exclusivement d’une loi de financement. Les dispositions de la loi organique du 2 août 2005 devraient être complétées en ce sens. L’examen de mesures de ce type permettrait d’identifier des gages pour en contrebalancer les conséquences financières pour la sécurité sociale, de manière à éviter l’amplification de la dynamique des niches non compensées. 193. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XI, les aides publiques au financement de la couverture maladie complémentaire, La Documentation française, septembre 2011, p. 323-346, disponible sur www.ccomptes.fr.
 
 <!-- p. 171 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3858,16 +3676,16 @@ Sur 83 niches sociales, 46195 ont donné lieu à une évaluation pour des montan
 ###### Tableau n° 50 : périmètre des niches sociales de l’évaluation de juin 2011
 
 <!-- tableau id=p171-t354 pages=171 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Nombre | Montant |
 | --- | --- | --- |
 | Niches sociales dans le périmètre de l’évaluation | 83 | 41,2 |
 | dont mesures évaluées | 46 | 35,3 |
 | dont mesures non évaluées | 37 | 5,9 |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après rapport du comité d’évaluation de juin 2011
+- **Source** : Cour des comptes d’après rapport du comité d’évaluation de juin 2011
+<!-- /tableau -->
 
 Les allègements généraux ne constituaient qu’une seule mesure sur les 46 évaluées mais 60 % du coût total. Le score196 le plus élevé lui a été attribué par le comité d’évaluation. Le résultat de l’évaluation des 45 autres mesures est synthétisé par le tableau qui suit.
 
@@ -3875,12 +3693,11 @@ Les allègements généraux ne constituaient qu’une seule mesure sur les 46 é
 
 <!-- p. 172 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 51 : bilan de l’évaluation des mesures dérogatoires par le comité d’évaluation de juin 2011
 
 <!-- tableau id=p172-t213 pages=172 -->
-En nombre de mesures évaluées, hors allègements généraux
+- **Titre** : En nombre de mesures évaluées, hors allègements généraux
 
 |  | Mesures compensées | Mesures compensées | Mesures non compensées | Mesures non compensées | Ensemble des mesures | Ensemble des mesures |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3889,9 +3706,9 @@ En nombre de mesures évaluées, hors allègements généraux
 | Mesures efficaces et faiblement efficientes | 2 | 11 % | 4 | 15 % | 6 | 13 % |
 | Mesures efficaces et efficientes | 1 | 6 % | 1 | 4 % | 2 | 4 % |
 | Ensemble | 18 | 100 % | 27 | 100 % | 45 | 100 % |
-<!-- /tableau -->
 
-Source :  rapport du comité d’évaluation de juin 2011 – Calculs Cour
+- **Source** : rapport du comité d’évaluation de juin 2011 – Calculs Cour
+<!-- /tableau -->
 
 Sur ces 45 autres mesures, le comité d’évaluation a considéré que 37 étaient inefficaces ou non efficientes (15 mesures compensées et 22 non compensées) : elles représentent plus de 90 % du coût total (81 % pour les mesures compensées et 99 % pour les mesures non compensées) des dispositifs évalués, hors allègements généraux de charges.
 
@@ -3904,7 +3721,6 @@ L’annexe 5 ne fait pas mention au demeurant, pour les mesures qui ont fait l�
 \197. L'efficience met en relation les résultats atteints avec les ressources financières utilisées.
 
 <!-- p. 173 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3928,7 +3744,6 @@ Le coût pour chacune des mesures est à établir selon une méthodologie homog�
 
 <!-- p. 174 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 récapitulatif du coût des niches sociales gagnerait beaucoup à distinguer d’une part le coût brut des exemptions d’assiette, d’autre part les effets des relèvements de taux ou d’élargissement d’assiette des prélèvements spécifiques sur les revenus concernés par ces exemptions.
 
@@ -3947,7 +3762,6 @@ Au regard de l’ampleur des pertes de recettes pour le financement de la sécur
 Il importe que l’annexe 5 permette de rendre compte précisément chaque année au Parlement du processus d’évaluation mis en place et des résultats des travaux, de telle manière que puissent être intégrés au projet de loi de financement les réaménagements de dispositifs qui en découleraient pour assurer une maîtrise plus construite et durable des niches sociales.
 
 <!-- p. 175 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -3965,7 +3779,6 @@ Sans reprendre ici celles portant sur la CSG, qui sont examinées au chapitre IV
 
 <!-- p. 176 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 -les exemptions d’assiette dont bénéficie la participation de l’employeur au financement des contrats collectifs de couverture maladie complémentaire (2,3 Md€)203.
 
@@ -3982,7 +3795,6 @@ Une stratégie de révision systématique des niches sociales constitue ainsi un
 \203. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XI : les aides publiques au financement de la couverture maladie complémentaire, La Documentation française, septembre 2011, p. 321-346, disponible sur www.ccomptes.fr. 204. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2007, chapitre VI : l’assiette des prélèvements sociaux finançant le régime général, La Documentation française, septembre 2007, p. 137-166, disponible sur www.ccomptes.fr.
 
 <!-- p. 177 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
@@ -4010,7 +3822,6 @@ La Cour formule les recommandations suivantes :
 
 <!-- p. 178 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ##### Annexe : récapitulations des mesures nouvelles relatives aux prélèvements sociaux
 
@@ -4019,7 +3830,7 @@ La Cour formule les recommandations suivantes :
 ###### Tableau n° 52 : récapitulation des suppressions, modifications et créations de dispositifs dérogatoires de 2011 à 2013 (périmètre actuel de l’annexe 5)
 
 <!-- tableau id=p178-t275 pages=178 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -4053,12 +3864,11 @@ En M€
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 
 <!-- tableau id=p179-t164 pages=179 -->
-171
+- **Titre** : 171
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -4071,14 +3881,14 @@ LA MAÎTRISE DES NICHES SOCIALES : UN ENJEU TOUJOURS MAJEUR
 | Création de la prime de partage des profits | \+20 | \+305 | \+320 |
 | 4- Effets cumulés des mesures 2011-2013 (1+2+3) | -2 944 | -4 001 | -8 008 |
 | 5- Diminution nette annuelle (N/N-1) | -2 944 | -1 057 | -4 007 |
-<!-- /tableau -->
 
-Source :  Cour à partir des LFSS et LF 2011 à 2013 et chiffrages DSS (mars 2013)
+- **Source** : Cour à partir des LFSS et LF 2011 à 2013 et chiffrages DSS (mars 2013)
+<!-- /tableau -->
 
 ###### Tableau n° 53 : récapitulation des prélèvements spécifiques sur revenus avec exemptions d’assiette de 2011 à 2013 (périmètre actuel de l’annexe 5)
 
 <!-- tableau id=p179-t392 pages=179 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -4094,14 +3904,14 @@ En M€
 | stock-options : augmentation des prélèvements | -70 | -82 | -113 |
 | Effets cumulés 2011-2013 | -530 | -1 599 | -3 972 |
 | Diminution nette annuelle (N/N-1) |  | -1 069 | -2 373 |
-<!-- /tableau -->
 
-Source :  Cour à partir des LFSS et LF 2011 à 2013 et chiffrages DSS (mars 2013)
+- **Source** : Cour à partir des LFSS et LF 2011 à 2013 et chiffrages DSS (mars 2013)
+<!-- /tableau -->
 
 ###### Tableau n° 54 : récapitulation des mesures relatives aux impôts et taxes affectés de 2011 à 2013
 
 <!-- tableau id=p179-t599 pages=179 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -4111,26 +3921,23 @@ En M€
 | Taxe sur les conventions d’assurances des contrats solidaires et responsables : hausse à 7% au 1-10-2011 | -180 | -1 100 | -1 100 |
 | Effets cumulés 2011-2013 | -1 280 | -2 240 | -2 760 |
 | Diminution nette annuelle (N/N-1) | -1 280 | -960 | -520 |
+
+- **Source** : Cour à partir de chiffrages DSS (mars 2013)
 <!-- /tableau -->
 
-Source :  Cour à partir de chiffrages DSS  (mars 2013)
-
 <!-- p. 181 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # DEUXIÈME PARTIE
 
 # LA MAÎTRISE DES DÉPENSES HOSPITALIÈRES
 
 <!-- p. 183 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre VI
 
 # La fixation de l’enveloppe de dépenses des établissements de santé dans le cadre de l’ONDAM
 
 <!-- p. 185 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4150,7 +3957,6 @@ Elle a constaté que la construction de l’« ONDAM hospitalier », menée selo
 
 <!-- p. 186 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Une construction peu transparente
 
@@ -4171,7 +3977,6 @@ Ce même sous-objectif englobe également les dotations de l’assurance maladie
 \206. Le terme « établissements du secteur public » recouvre les établissements publics ainsi que les établissements de santé privés à but non lucratif financés selon la même grille tarifaire. Le terme « établissements du secteur privé » désigne les établissements privés à but lucratif (couramment dénommés « cliniques privées ») et les établissements de santé privés d’intérêt collectif financés selon la grille tarifaire des cliniques.
 
 <!-- p. 187 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4183,7 +3988,6 @@ santé publics et privés (FMESPP) 207, qui ont cependant vocation à contribuer
 
 <!-- p. 188 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Graphique n° 7 : décomposition de l’« ONDAM hospitalier » 2012
 
@@ -4272,7 +4076,6 @@ Le périmètre des sous-objectifs varie chaque année en fonction de l’évolut
 Sur la période 2010-2012, la principale modification a consisté, en raison des transformations de services hospitaliers en établissements sociaux ou médico-sociaux, à transférer 258 M€ de dépenses attribuées antérieurement à des unités de soins de longue durée (USLD) vers l’ONDAM médico-social à la suite de leur transformation en établissements hébergeant des personnes âgées dépendantes (EHPAD),
 
 <!-- p. 189 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4288,7 +4091,6 @@ Ces modifications posent la question du maintien de la distinction entre deux so
 
 <!-- p. 190 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### B – Une logique de construction fondée sur les charges des établissements
 
@@ -4303,7 +4105,6 @@ Sans méconnaître les caractéristiques propres à chaque sous-objectif, à la 
 \213. Les charges liées à l’activité hospitalière, aux mesures salariales, à la mise en œuvre de mesures de santé publique, aux investissements ou à d’autres mesures ; enfin le besoin d’augmentation des dotations au FMESPP. 214. La Cour a souligné à plusieurs reprises le caractère discutable de la croissance tendancielle affichée des dépenses de santé et la nécessité de méthodes d’évaluation rigoureuses des déterminants de la progression de la dépense publique, (Cour des comptes, Rapport public annuel 2012, janvier 2012, Tome I p.37-38 et rapport sur la situation et les perspectives des finances publiques pour 2012, p. 117) La Documentation française, disponible sur www.ccomptes.fr. 215. La prévision d’évolution « tendancielle » de l’ONDAM hospitalier en 2012 comprend ainsi le surcoût lié à la hausse du SMIC décidée en 2011, alors qu’il s’agit de l’effet report d’une décision antérieure.
 
 <!-- p. 191 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4319,12 +4120,11 @@ Ces différences privent pourtant de signification toute comparaison, annuelle c
 
 <!-- p. 192 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 55 : taux d’évolution tendancielle des sous-objectifs de l’ONDAM
 
 <!-- tableau id=p192-t213 pages=192 -->
-En %
+- **Titre** : En %
 
 | Sous-objectifs | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -4346,7 +4146,6 @@ La déclinaison de l’enveloppe hospitalière entre ses composantes n’est pas
 S’agissant de la méthode de construction, l’annexe 7 se borne à mentionner que la hausse tendancielle de 3,3 % des dépenses hospitalières « s’inscrit dans le prolongement de l’évolution observée dans les années précédentes et prend en compte les dépenses inéluctables qui auront lieu au cours de l’année ». La recommandation faite par le groupe de travail sur le pilotage des dépenses d’assurance maladie d’avril 2010 d’enrichir l’annexe afin de présenter les hypothèses sous-jacentes, pourtant reprise dans l’article L.O. 111-4 du code de la sécurité sociale, n’a pas été suivie d’effet. L’absence de présentation détaillée ne permet pas une comparaison suffisante des hypothèses sous-jacentes à l’ONDAM avec celles retenues par ailleurs par le Gouvernement. La stabilisation de la méthode apparaît par ailleurs comme un préalable
 
 <!-- p. 193 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4365,22 +4164,21 @@ La base de construction de l’enveloppe hospitalière peut être, dans le silen
 ###### Tableau n° 56 : base de calcul de l’ONDAM hospitalier218
 
 <!-- tableau id=p193-t509 pages=193 -->
-En M€
+- **Titre** : En M€
 
 |  | ONDAM 2011 › objectif N-1 | ONDAM 2011 › réalisé N-1 | ONDAM 2011 › effet base | ONDAM 2012 › objectif N-1 | ONDAM 2012 › réalisé N-1 | ONDAM 2012 › effet base | Total effet base |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | établissements financés à l’activité | 52 441 | 52 677 | 236 | 53 890 | 53 907 | 17 | 253 |
 | autres dépenses des établissements | 18 474 | 18 157 | - 317 | 18 962 | 18 757 | - 206 | - 523 |
 | « ONDAM hospitalier » | 70 915 | 70 834 | - 81 | 72 852 | 72 664 | - 189 | - 270 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données direction de la sécurité sociale)
+- **Source** : Cour des comptes (données direction de la sécurité sociale)
+<!-- /tableau -->
 
 [^218]: 218 . Les montants indiqués pour chaque sous-objectif tiennent compte des modifications liées aux opérations de transfert et de fongibilité décrites supra. Les montants des écarts peuvent donc être légèrement différents de ceux mentionnés au chapitre III du présent rapport, l’objectif national de dépenses d’assurance maladie en 2012, dans lequel le niveau d’exécution est comparé au niveau des sous-objectifs votés, dont le montant n’intègre pas toutes les opérations de transfert et de fongibilité.
 
 <!-- p. 194 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’effort de régulation permis par la mise en réserve en début d’exercice puis l’annulation en fin d’exercice d’une partie des crédits hospitaliers n’est donc pas consolidé sous forme d’une réduction de la base de calcul. Il en résulte un effet favorable en base qui facilite le respect de l’objectif de l’année suivante.
 
@@ -4397,7 +4195,6 @@ Ainsi, la prévision d’augmentation de la masse salariale est bâtie sur des h
 La prévision d’évolution tendancielle inclut en réalité le besoin de financement de mesures nouvelles, pour un montant total d’environ 400 M€ en 2012, soit plus de 15 % de la progression estimée. Il s’agit principalement : 219 . S’agissant des hypothèses prises en compte pour apprécier l’évolution de l’activité voir la partie III A - Des hypothèses d’évolution insuffisamment fondées. 220. Contraction du GVT « positif » et du GVT « négatif » ou effet de noria. 221. Ce niveau est cependant proche de celui donné par d’autres sources. Ainsi, la fédération hospitalière de France l’a estimé à 0,26 % en 2012 après 0,35 % en 2011. Toutefois, les modes de calcul de ces indicateurs ne sont pas connus.
 
 <!-- p. 195 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4421,7 +4218,6 @@ Les changements de méthode, nombreux depuis 2009, rendent impossible une analys
 
 <!-- p. 196 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 - en 2011 et 2012, l’évolution des prix de l’énergie a été distinguée de celle des prix en général, en raison de leur vif renchérissement222, ce qui a permis une prise en compte plus favorable dans la progression tendancielle par rapport à de précédentes périodes d’augmentation rapide des prix de l’énergie ;
 
@@ -4438,7 +4234,6 @@ Le respect de l’enveloppe hospitalière impose chaque année la réalisation d
 \222. L’évolution tendancielle liée à l’évolution des prix de l’énergie et des matières premières a été estimée à 75 M€ en 2012.
 
 <!-- p. 197 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4462,7 +4257,6 @@ Le Gouvernement a estimé lors de la construction de l’« ONDAM hospitalier »
 
 <!-- p. 198 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 En fait, le niveau réel de dépenses du FMESPP en 2011 a été de 290 M€, bien en-deçà du niveau fixé en LFSS pour cette année. Cette sous-exécution est récurrente depuis plusieurs années et conduit à des « déchéances de crédits » en LFSS de l’année suivante, pour 100 M€ au titre de 2010 et 58 M€ au titre de 2011.
 
@@ -4481,7 +4275,6 @@ L’« ONDAM hospitalier » comporte deux enveloppes ouvertes pour lesquelles le
 \225. La « liste en sus » est un dispositif dérogatoire destiné à garantir le financement des produits onéreux dont l’introduction dans les tarifs des groupes homogènes de séjour (GHS) n’est pas adaptée. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre IV : la maîtrise des dépenses de médicaments, La Documentation française, septembre 2011, p. 109-145, disponible sur www.ccomptes.fr. 226. Au final l’augmentation prévue en 2012 des dépenses de médicaments et DMI facturés en sus après économie était même supérieure à la progression constatée l’année précédente, ce qui n’a pas empêché un dépassement sur le secteur public. 227. Voir chapitre VIII du présent rapport, la chirurgie ambulatoire.
 
 <!-- p. 199 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4507,14 +4300,13 @@ L’estimation de l’évolution spontanée du « volume économique » d’acti
 
 <!-- p. 200 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Surtout, la direction générale de l’offre de soins, en estimant que l’alourdissement du coût des prestations lié au changement de la nomenclature de codage des activités intervenu en 2009229 serait faible et temporaire, a retenu une hypothèse trop basse de progression de la valeur moyenne des prestations (ou « effet structure »).
 
 ###### Tableau n° 57 : progression du volume économique de l’activité MCO230
 
 <!-- tableau id=p200-t283 pages=200 -->
-En %
+- **Titre** : En %
 
 |  | prévision › MCO part tarifs | prévision › dont valeur des séjours dans le secteur public › total | prévision › dont valeur des séjours dans le secteur public › dont « effet effectif » | prévision › dont valeur des séjours dans le secteur public › dont « effet structure » | réalisation › MCO part tarifs | réalisation › dont valeur des séjours dans le secteur public › total | réalisation › dont valeur des séjours dans le secteur public › dont « effet effectif » | réalisation › dont valeur des séjours dans le secteur public › dont « effet structure » |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4533,7 +4325,6 @@ Les conséquences du caractère durable de l’effet « structure » constaté d
 \229. La nouvelle nomenclature (V11) permet une appréciation fine du degré de prise en charge au moyen d’une grille de codage trois fois plus détaillée que la précédente. Sur les effets de l’introduction de la V11 sur le financement des établissements de santé, voir notamment Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre VII : tarification à l’activité et convergence tarifaire, p. 213-217 et chapitre VIII : le financement des centres hospitalo-universitaires, p. 236, La Documentation française, septembre 2011, disponible sur www.ccomptes.fr. 230. Le détail est donné seulement pour la progression de la valeur des séjours et non la totalité des prestations tarifées dans le champ MCOO. Pour la réalisation, les estimations sont celles de l’ATIH à début 2013. La progression définitive de 2012 ne sera définitivement connue qu’en 2014. La progression de la valeur des séjours dans le secteur public entre N et N+1 est calculée au début de N+2 sur la base de la structure tarifaire de N+1.
 
 <!-- p. 201 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4555,7 +4346,6 @@ La progression de l’objectif de dépenses de médecine, chirurgie, obstétriqu
 
 <!-- p. 202 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 1,7 %231 en 2011 et 2,4 % en 2012). Toutes choses égales par ailleurs, la sous-évaluation de la progression de l’activité pouvait ainsi laisser croire qu’une hausse des tarifs aurait été possible.
 
@@ -4568,7 +4358,6 @@ Aussi, des redéploiements ont été effectués afin d’accroître la possibili
 \231. Cependant, l’administration a retenu dans le cadre de la campagne tarifaire 2011 une hypothèse de progression de l’activité (2,4 %) différente de celle sous-jacente à la construction de l’ONDAM (1,7 %), en raison d’une meilleure connaissance du dépassement de 2010. 232. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre II : l’objectif national de dépenses d’assurance maladie en 2010, La Documentation française, septembre 2011, p. 53, disponible sur www.ccomptes.fr. 233. En faisant l’hypothèse qu’une baisse des tarifs n’a pas d’effet sur le volume. 234. Le niveau de chaque composante devrait logiquement être calculé à partir du niveau d’exécution estimé pour l’année précédente. C’est d’ailleurs cette règle qui est suivie pour calculer l’impact de la progression tendancielle des dépenses sur les composantes lors de la préparation du projet de loi de financement de la sécurité sociale. Les redéploiements postérieurs contreviennent à cette logique.
 
 <!-- p. 203 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4590,7 +4379,6 @@ La marge de progression ainsi obtenue (0,88 % en 2011 et 1,46 % en 2012) est res
 
 <!-- p. 204 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 retenue pour la construction de la LFSS et 2,4 % en 2012), elles-mêmes sous-évaluées.
 
@@ -4599,7 +4387,7 @@ Des baisses de tarif demeuraient donc nécessaires pour éviter un dépassement 
 ###### Tableau n° 58 : évolution moyenne des tarifs (en valeur)
 
 <!-- tableau id=p204-t262 pages=204 -->
-En %
+- **Titre** : En %
 
 | activité | secteur public | secteur privé |
 | --- | --- | --- |
@@ -4620,7 +4408,6 @@ De même, pour 2012, la réduction de 0,2 % des tarifs du secteur public ne perm
 En conséquence, les mises en réserve et annulations de crédits (435 M€ en 2010, 350 M€ en 2011 et 440 M€ en 2012) ont seules permis le respect de l’ONDAM hospitalier lors des trois derniers exercices. La forte contrainte sur les composantes fermées, qui représentent au total 24,5 Md€ en 2012, soit un tiers de l’ONDAM hospitalier, a compensé jusqu’en 2012 l’absence de maîtrise des dépenses financées à l’activité 236. Selon les estimations de l’ATIH disponibles en juin 2013. 237. Selon les estimations de l’ATIH disponibles en juin 2013.
 
 <!-- p. 205 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA FIXATION DE L’ENVELOPPE DE DÉPENSES DES ÉTABLISSEMENTS DE SANTÉ DANS LE CADRE DE L’ONDAM
 
@@ -4631,7 +4418,7 @@ qui représentaient 49,9 Md€, soit les deux tiers de la dépense. Cette diffé
 ###### Tableau n° 59 : progression effective des dépenses des différentes enveloppes hospitalières
 
 <!-- tableau id=p205-t255 pages=205 -->
-En %
+- **Titre** : En %
 
 |  |  | 2010 |  | 2011 |  | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4654,7 +4441,6 @@ L’instauration en 2013 d’un coefficient prudentiel de régulation sur les ta
 
 <!-- p. 206 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -4677,14 +4463,12 @@ La Cour formule les recommandations suivantes :
 \24. augmenter les possibilités de régulations tarifaires pour mieux maîtriser les dépenses financées à l’activité.
 
 <!-- p. 207 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre VII
 
 # Les fragilités du redressement financier des hôpitaux publics
 
 <!-- p. 209 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -4702,7 +4486,6 @@ Après avoir étudié l’évolution récente de la situation financière des é
 
 <!-- p. 210 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Un équilibre 2012 largement circonstanciel
 
@@ -4715,7 +4498,7 @@ D’après les résultats provisoires disponibles en mai 2013244, les comptes de
 ###### Tableau n° 60 : situation budgétaire 2012 par catégorie d’établissements (données provisoires)
 
 <!-- tableau id=p210-t450 pages=210 -->
-En M€
+- **Titre** : En M€
 
 | Catégorie245 | Charges globales | Produits globaux | Résultat global |
 | --- | --- | --- | --- |
@@ -4725,14 +4508,13 @@ En M€
 | CH ex centres hospitaliers spécialisés (CHS) | 5 531,4 | 5 548,3 | 16,9 |
 | Unités de soins de longue durée (USLD) publiques | 320,5 | 323,4 | 2,9 |
 | Total | 71 948,0 | 72 091,6 | 143,6 |
-<!-- /tableau -->
 
-Source :  agence technique de l’information sur l’hospitalisation (ATIH)
+- **Source** : agence technique de l’information sur l’hospitalisation (ATIH)
+<!-- /tableau -->
 
 \244. Ces résultats sont traditionnellement assez proches des résultats définitifs des comptes financiers. 245. Les établissements publics de santé sont classés en cinq catégories. De taille importante, les centres hospitaliers et universitaires (CHU) se différencient des centres hospitaliers (CH) notamment par leur activité de recherche et d’enseignement. Les centres hospitaliers spécialisés (CHS) assurent les soins psychiatriques. Enfin, les ex-hôpitaux locaux (HL) et les unités de soins de longue durée (USLD) sont davantage tournés vers la prise en charge sanitaire des personnes âgées.
 
 <!-- p. 211 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -4748,7 +4530,6 @@ La tendance observée avant 2012 était peu favorable : après un léger rétabl
 
 <!-- p. 212 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Graphique n° 8 : évolution du résultat principal des établissements publics de santé de 2008 à 2012 (données provisoires)
 
@@ -4787,7 +4568,6 @@ Ce rétablissement est cependant hétérogène : se constate la persistance de s
 La capacité d’autofinancement, qui mesure la capacité des hôpitaux à rembourser leur dette et financer leurs amortissements, se stabilise en 2012 à un niveau proche de 4 Md€, après être passée de 3 177 M€ en 2008 à 4 002 M€ en 2011. Rapportée aux produits globaux, elle progresse de 5 % en 2008 à 5,8 % en 2011, pour diminuer à environ 5,5 % en 2012. Les CHU voient ce ratio passer de 4 % en 2008 à plus de 5,6 %, devenant ainsi légèrement supérieur à celui des CH.
 
 <!-- p. 213 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -4833,7 +4613,6 @@ L’augmentation des plus-values sur cessions d’actifs contribue à hauteur de
 
 <!-- p. 214 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 À la suite du tarissement des concours bancaires de court terme consécutif à la crise financière, les aides d’urgence accordées aux hôpitaux les plus fragiles ont augmenté. Présentés comme des soutiens en trésorerie, ces financements, en réalité définitifs, sont passés de 275 M€ en 2011 à 400 M€ en 2012. Financés au sein de l’ONDAM hospitalier, ils ont eu pour effet de réorienter une partie des dépenses d’assurance-maladie au profit des établissements en situation difficile. Les aides d’urgence apportées au CHU de Fort-de-France (84 M€ en 2012) ont ainsi fortement contribué à l’amélioration de +107 M€ de ses comptes. Le CHU de Caen a reçu 23 M€ d’aides exceptionnelles, ce qui explique largement son résultat, en redressement de +19 M€.
 
@@ -4848,7 +4627,6 @@ Les dotations aux provisions ont diminué sous l’effet de plusieurs facteurs, 
 \248. Certaines modifications méthodologiques ont eu un effet sur le montant des dotations aux provisions et sur la capacité d’autofinancement, mais non sur le résultat : il en est ainsi par exemple de la décision de comptabiliser en produits constatés d’avance (compte de bilan) la part des subventions versées en une seule fois au titre de plusieurs exercices correspondant aux charges supportées au cours des exercices suivants (telles les subventions au titre des missions d’enseignement, de recherche, de référence et d’innovation – MERRI - pour la rémunération des internes).
 
 <!-- p. 215 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -4870,7 +4648,6 @@ L’impact des choix comptables et des éléments exceptionnels sur les comptes 
 
 <!-- p. 216 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 aux provisions pouvaient cependant donner lieu à controverses, ce qui limitait l’apport de cette approche pour les comparaisons entre hôpitaux.
 
@@ -4885,7 +4662,7 @@ Cet endettement a connu une forte progression. L’encours des hôpitaux a prati
 ###### Tableau n° 61 : évolution de l’endettement hospitalier
 
 <!-- tableau id=p216-t445 pages=216 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4894,14 +4671,13 @@ En Md€
 | Endettement net | 1,5 | 2,4 | 3 | 3 | 2,4 | 2,2 |
 | Encours de la dette | 13,3 | 15,6 | 18,6 | 21,5 | 24 | 26,1 |
 | Poids du service de la dette dans les produits | 3,7 % | 3,7 % | 4,1 % | 4,3 % | 4,1 % | 4,1 % |
-<!-- /tableau -->
 
-Source :  données direction générale des finances publiques (DGFiP), calculs inspection générale des affaires sociales (IGAS).
+- **Source** : données direction générale des finances publiques (DGFiP), calculs inspection générale des affaires sociales (IGAS).
+<!-- /tableau -->
 
 \250. Marge brute : produits bruts d’exploitation + subventions d’exploitation et autres produits d’exploitation – consommations intermédiaires, impôts, taxes et charges de personnel. 251. La DGFiP publie habituellement les résultats définitifs de l’année n au mois d’août de l’année N+1.
 
 <!-- p. 217 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -4921,7 +4697,6 @@ La nécessité de contenir la croissance des dépenses d’assurance-maladie, qu
 
 <!-- p. 218 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### A – Une inégale régulation des recettes
 
@@ -4940,7 +4715,6 @@ Par ailleurs, faute de pouvoir associer charges et recettes, il n’est pas poss
 \256. Cf. chapitre III du présent rapport : l’objectif national de dépenses d’assurance maladie en 2012. 257 Cf. chapitre VI du présent rapport : la fixation de l’enveloppe de dépenses des établissements de santé dans le cadre de l’ONDAM. 258. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre VII : tarification à l’activité et convergence tarifaire, p. 199 à 228. 259 . Jusqu’en 2012, elles s’inscrivaient dans la perspective d’une convergence tarifaire entre secteur public et secteur privé.
 
 <!-- p. 219 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -4960,7 +4734,6 @@ La politique de mise en réserve a cependant permis de compenser globalement l�
 
 <!-- p. 220 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Son impact a été toutefois atténué en 2011 par un déblocage en fin d’année de 100 M€, que les agences régionales de santé ont été invitées à attribuer en priorité aux établissements en difficulté. Fin 2012, les ARS ont également bénéficié en novembre et décembre de deux délégations d’un montant total de 295 M€, qui n’étaient pas présentées formellement comme le déblocage des ressources gelées en début d’année, et qui devaient également être dirigées en première intention vers les établissements présentant un risque de défaut de paiement. Compte tenu du caractère très tardif de ces délégations, et de l’accent mis par le ministère sur l’urgence de ces interventions, ces versements n’ont pas tous été accompagnés de plans de redressement, dûment expertisés et négociés.
 
@@ -4975,7 +4748,6 @@ Confrontés à ce ralentissement, qui touche un poste représentant près de 78 
 \261. Inspection générale des affaires sociales, Rapport n° 2007-164P sur le contrôle des mesures prises dans le cadre du contrat de retour à l’équilibre financier (CREF) par des hôpitaux perdants à la T2A, p. 20 : « tout se passe comme si certains établissements s’étaient durablement installés dans une culture de déficit ». 262. Le taux d’évolution des dépenses intégrées dans l’ONDAM Établissements de santé a été de +6,3 % en 2002, +5,5 % en 2003, +4,5 % en 2004, +4,4 % en 2005, +3 % en 2006, +3 % en 2007, +3,9 % en 2008, +3,6 % en 2009, +2 % en 2010 et +2,4 % en 2011.
 
 <!-- p. 221 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -4986,7 +4758,7 @@ s’explique en 2011 par des régularisations de TVA effectuées par quelques é
 ###### Tableau n° 62 : évolution des produits des établissements publics de santé (compte de résultat principal)
 
 <!-- tableau id=p221-t243 pages=221 -->
-En M€
+- **Titre** : En M€
 
 |  | 2008 | 2009 | % | 2010 | % | 2011 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4994,9 +4766,9 @@ En M€
 | Autres recettes d’activité hospitalière (titre 2) | 4 242 | 4 419 | \+4,2 | 4 644 | \+5,1 | 5 000 | \+7,7 |
 | Autres recettes (titre 3) | 7 457 | 7 227 | -3,1 | 7 583 | \+4,9 | 8 723 | \+15 |
 | Total des recettes du compte de résultat | 55 781 | 57 335 | \+2,8 | 58 965 | \+2,8 | 61 400 | \+4,1 |
-<!-- /tableau -->
 
-Source :  agence technique de l’information hospitalière (ATIH) ; champ : 858 EPS
+- **Source** : agence technique de l’information hospitalière (ATIH) ; champ : 858 EPS
+<!-- /tableau -->
 
 En 2012, les recettes versées par l’assurance-maladie à l’ensemble des établissements publics de santé ont progressé de 1,7 %263, Cette augmentation limitée est liée au basculement d’une partie des dotations jusque-là directement octroyées pour les missions d’intérêt général (MIG) vers le fonds d’intervention régional dont disposent les agences régionales de santé et dont les concours sont, comptabilisés dans les « autres recettes ». Les recettes de l’activité hospitalière non prises en charge par l’assurance maladie voient leur progression ramenée de 7,7 % à 3,5 %, tandis que les autres recettes enregistrent une croissance de 5,8 %, traduisant notamment la hausse des subventions d’exploitation, qui passent de 483 M€ à 1 088 M€.
 
@@ -5006,7 +4778,6 @@ L’ensemble des recettes du compte de résultat principal progresse au total de
 
 <!-- p. 222 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### B – Des charges en progression
 
@@ -5017,7 +4788,7 @@ Les dépenses de personnel, qui représentent 63 % des charges du compte de rés
 ###### Tableau n° 63 : évolution des charges des établissements publics de santé (compte de résultat principal)
 
 <!-- tableau id=p222-t398 pages=222 -->
-En M€
+- **Titre** : En M€
 
 |  | 2008 | 2009 | % | 2010 | % | 2011 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5026,16 +4797,15 @@ En M€
 | Charges à caractère hôtelier et général (titre 3) | 5 271 | 5 499 | \+4,3 | 5 707 | \+3,8 | 5 974 | \+4,7 |
 | Amortissements, provisions et dépréciations, charges financières et exceptionnelles (titre 4) | 5 176 | 5 442 | \+5,2 | 5 554 | \+2,1 | 6 810 | \+22,6 |
 | Total | 56 323 | 57 777 | \+2,6 | 59 402 | \+2,8 | 61 918 | \+4,2 |
-<!-- /tableau -->
 
-Source :   agence technique de l’information hospitalière (ATIH) ; champ 858 EPS
+- **Source** : agence technique de l’information hospitalière (ATIH) ; champ 858 EPS
+<!-- /tableau -->
 
 Les données provisoires disponibles pour 2012265 se situent en ligne avec les évolutions constatées au cours des exercices précédents266,
 
 \264. Cette évolution reflète pour partie celle des effectifs de la fonction publique hospitalière, qui poursuivent leur croissance à un rythme de 1 % en 2009 et 1,3 % en 2010 et 2011. Le gel du point de la fonction publique à partir de juillet 2010 tempère au cours des 18 derniers mois la répercussion de celle-ci sur les rémunérations. 265. Portant sur un périmètre de 865 établissements, ces données 2012 ne sont pas directement comparables avec celles utilisées pour retracer l’évolution 2008-2011, qui concernent un périmètre de 858 établissements. 266. +2,4 % pour les charges de personnel, +5,1 % pour les charges à caractère médical, +4,7 % pour les charges à caractère hôtelier et général.
 
 <!-- p. 223 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -5063,7 +4833,6 @@ Alors que sa situation financière apparaît très fragile (report à nouveau d�
 
 <!-- p. 224 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Par rapport aux estimations initiales qui évaluaient son coût à 185 M€, ce projet a subi des surcoûts importants, portant son budget global à 304 M€, hors équipements médicaux et mobiliers. En dépit des aides accordées par la tutelle, il en est résulté un très fort accroissement de la dette de l’établissement, qui dépasse désormais 390 M€, en partie constitués d’emprunts structurés (31 %). Le recours critiquable à un amortissement progressif sur 45 ans de l’opération Bocage a de plus pour effet de reporter sur les années ultérieures des coûts qui devraient être portés par le CHU dès la mise en fonctionnement des nouveaux équipements.
 
@@ -5082,7 +4851,6 @@ La croissance de la dette des hôpitaux et les produits à risque utilisés par 
 Le décret n° 2011-1872 du 14 décembre 2011 relatif aux limites et réserves du recours à l’emprunt pour les établissements publics de santé soumet à l’accord du directeur général de l’ARS le recours à l’emprunt des établissements publics de santé dont la situation financière présente
 
 <!-- p. 225 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -5102,7 +4870,6 @@ Alors même que le retour à l’équilibre de l’assurance maladie nécessiter
 
 <!-- p. 226 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## III - Des restructurations à conduire plus fermement
 
@@ -5117,7 +4884,6 @@ La loi HPST de juillet 2009 a renforcé les pouvoirs dévolus aux agences régio
 \269. Ce texte a doté les hôpitaux publics d’un conseil de surveillance et a assisté le directeur d’un directoire. La compétence de gestion du directeur est renforcée grâce au transfert d’attributions qui appartenaient précédemment au conseil d’administration. Le directeur exerce son autorité sur l’ensemble du personnel de l’hôpital et arrête l’organisation interne de l’établissement conformément au projet médical d’établissement. Sur le plan financier, il détermine le programme d’investissement, fixe l’état prévisionnel des recettes et des dépenses (EPRD) et le plan global de financement pluriannuel (PGFP), et présente à l’ARS un plan de redressement si besoin est.
 
 <!-- p. 227 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -5137,7 +4903,6 @@ Issu de la fusion en 1997 des centres hospitaliers de Poissy et de Saint Germain
 
 <!-- p. 228 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Si certains projets ont pu aboutir, tels que le regroupement des maternités, de la pédiatrie et des laboratoires, les calendriers de réalisation ont connu des retards importants. De plus, le projet de reconstruction sur un site unique, qui a donné lieu à l’achat d’un terrain à Chambourcy et à la signature d’un marché de conception-réalisation, a été reporté sine die en raison de la fragilité de la situation financière de l’établissement, et de la raréfaction de crédits d’aide à l’investissement du programme hôpital 2012.
 
@@ -5158,7 +4923,6 @@ Corollaire de la tarification à l’activité, l’introduction en 2005 de l’
 Ce dialogue n’a cependant qu’un effet limité sur l’activité des établissements, en raison de l’élaboration et de l’adoption anormalement tardive de ce document, qui n’intervient parfois que quelques semaines avant la fin du premier semestre. Ce calendrier reflète lui-même le décalage entre l’année calendaire et la parution de la circulaire tarifaire, qui est rarement disponible avant la fin mars, ce qui met les ARS dans
 
 <!-- p. 229 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -5182,7 +4946,6 @@ Les établissements dont la situation est particulièrement dégradée peuvent f
 
 <!-- p. 230 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les CREF examinés par les chambres régionales des comptes présentent encore de nombreux défauts : déclenchement souvent trop tardif (notamment en Île-de-France), contenu imprécis (mention du codage des actes, de la facturation des chambres individuelles, des économies logistiques, sans autres précisions), succession de plans de retour à l’équilibre sans effets sur les déficits structurels (CH de Digne, qui a adopté cinq plans de retour à l’équilibre en cinq ans, CH de Sarlat, qui a bénéficié de nombreuses aides exceptionnelles de l’ARS), absence d’articulation avec l’organisation de l’offre de soins dans les territoires, absence ou insuffisance des actions structurantes (CHI des Portes de l’Oise pour les années 2006 à 2009), etc.
 
@@ -5195,7 +4958,6 @@ Certains contrats sont signés avec un effet rétroactif, témoignant dans ce ca
 Un recentrage du dispositif sur les établissements présentant les plus forts enjeux au niveau régional permettrait aux ARS de se mobiliser davantage sur l’analyse de la situation de ces derniers et sur les modalités de leur redressement : ces hôpitaux feraient l’objet d’un suivi annuel, voire infra-annuel, tandis que ceux dont l’équilibre financier et la position dans l’offre territoriale de soins n’apparaissent pas fragiles feraient l’objet d’une procédure allégée. Il faciliterait aussi leur implication nécessaire dans la vérification rigoureuse de l’exécution des engagements pris par les établissements dont la situation fait l’objet d’un examen à l’échelon national.
 
 <!-- p. 231 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -5215,7 +4977,6 @@ Alors qu’une partie des missions d’intérêt général (MIG) est gérée dan
 
 <!-- p. 232 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 2012, les agences régionales devraient de plus se voir reconnaître une pleine compétence pour arrêter à leur niveau une part plus importante des dotations MIG faisant l’objet d’une justification au premier euro. De manière à éviter une qualification d’aide d’État au sens de la réglementation européenne, le montant de ces aides est établi chaque année dans sa totalité sur la base de critères objectifs, cet examen ne se limitant pas à celui des mesures nouvelles. Les ARS décideraient du montant de ces dotations en fonction de critères et dans la limite d’une enveloppe fixés nationalement.
 
@@ -5228,7 +4989,6 @@ Certaines agences régionales unissent ainsi leurs capacités d’expertise pour
 Dans le cas d’établissements en grande difficulté financière, pour lesquels il n’est pas nécessairement envisagé de recourir à une administration provisoire, certaines agences auraient besoin de renforts temporaires en compétences. À titre d’exemple, la situation du CHU de Caen pourrait justifier un suivi particulier par une équipe dédiée, à l’expérience affirmée, étant donné la technicité des problématiques à traiter (amiante, sécurité incendie notamment). Cette équipe n’est, de fait, pas disponible aujourd’hui à l’ARS Basse-Normandie qui a sollicité l’aide de différents opérateurs de l’État. La solution peut résider là encore dans la mutualisation de certains profils à un niveau inter-régional et dans un adossement mieux construit aux corps d’inspection.
 
 <!-- p. 233 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -5252,7 +5012,6 @@ Il continue d’arriver qu’une décision de niveau central remette ponctuellem
 
 <!-- p. 234 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 sursoir à ce remodelage de l’offre de soins277. Ce type d’intervention affaiblit nécessairement le positionnement de l’agence régionale.
 
@@ -5271,7 +5030,6 @@ La dégradation de la situation financière de certains hôpitaux déjà fragile
 \277. L’établissement est désormais engagé dans un projet médical de territoire.
 
 <!-- p. 235 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES FRAGILITÉS DU REDRESSEMENT FINANCIER DES HÔPITAUX PUBLICS
 
@@ -5291,7 +5049,6 @@ Il importe dans ces conditions de renforcer le rôle dévolu aux ARS, dont l’a
 
 <!-- p. 236 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Encore faut-il que l’administration centrale adopte un positionnement plus clair en ce domaine, fixent des objectifs précis d’économies, complètent les outils à disposition des agences et évite de les fragiliser par ses interventions, qu’elles soient ponctuelles, en urgence ou inscrites dans une durée plus longue. Seule une forte responsabilisation des acteurs locaux peut en effet permettre de mener à bien des opérations réellement restructurantes, conjuguant à la fois amélioration des conditions de prise en charge des patients et gains d’efficience pour l’assurance maladie.
 
@@ -5312,14 +5069,12 @@ La Cour formule les recommandations suivantes :
 \31.  rendre impérative l’adoption par les établissements en début d’année civile de l’état des prévisions des recettes et dépenses.
 
 <!-- p. 237 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre VIII
 
 # La chirurgie ambulatoire
 
 <!-- p. 239 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5343,7 +5098,6 @@ Pratique chirurgicale de référence pour les principaux pays occidentaux, la ch
 
 <!-- p. 240 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### A – Un développement récent et inégal
 
@@ -5383,7 +5137,6 @@ Si globalement, quatre interventions chirurgicales sur dix sont désormais réal
 [^1]: 1 000 000
 
 <!-- p. 241 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5402,7 +5155,7 @@ Au total, les douze interventions les plus pratiquées concentrent plus de 70 % 
 ###### Tableau n° 64 : les 12 gestes282 les plus pratiqués en chirurgie ambulatoire
 
 <!-- tableau id=p241-t404 pages=241 -->
-Séjours et %
+- **Titre** : Séjours et %
 
 | Gestes | Nombre de séjours 2011 | Part | Cumul |
 | --- | --- | --- | --- |
@@ -5422,7 +5175,6 @@ Séjours et %
 
 <!-- p. 242 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- tableau id=p242-t173 pages=242 -->
 | Gestes | Nombre de séjours 2011 | Part | Cumul |
@@ -5431,9 +5183,9 @@ Séjours et %
 | Prélèvements d'ovocytes | 58 372 | 2,8 % | 71,1 % |
 | Total de ces 12 gestes | 1 484 390 | 71,1 % |  |
 | Total général | 2 086 496 | 100,0 % |  |
-<!-- /tableau -->
 
-Source : données PMSI ATIH, tous secteurs confondus
+- **Source** : données PMSI ATIH, tous secteurs confondus
+<!-- /tableau -->
 
 Sur les cinq dernières années, la croissance ambulatoire est concentrée sur trois interventions : la cataracte (45,1 %), les varices (10,8 %) et les hernies (9,2 %), qui expliquent les deux tiers de la hausse de l’activité ambulatoire totale.
 
@@ -5448,7 +5200,6 @@ Le secteur privé 284 réalise sept interventions sur dix en ambulatoire, avec 1
 \283. Telles que l’ablation du colon, la pose d’une prothèse totale de hanche ou la pose d’une prothèse de genou. Source PMSI ATIH. 284 . Sous la dénomination de « secteur privé » sont également inclus les établissements à but non lucratif relevant de la même grille tarifaire que le secteur privé à but lucratif. 285 . Sous la dénomination de « secteur public » sont également inclus les établissements à but non lucratif relevant de la même grille tarifaire que le secteur public.
 
 <!-- p. 243 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5496,7 +5247,6 @@ Le développement de la chirurgie ambulatoire s’est longtemps heurté aux rét
 
 <!-- p. 244 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le desserrement des contraintes réglementaires ou financières à partir de 2003, ont participé à la mobilisation plus active des acteurs du secteur public. Cette dernière traduit également un changement de vision de la chirurgie ambulatoire, longtemps perçue comme uniquement axée sur la productivité, avec un enchaînement d’actes rémunérateurs dans un bloc opératoire, relevant davantage d’une logique lucrative que du service public. Pour autant, des freins subsistent, qu’il s’agisse de la formation des praticiens, du mode d’articulation avec la médecine de ville pour le retour à domicile, ou de l’éligibilité et de l’information des patients, sans préjudice de la lisibilité de la politique tarifaire.
 
@@ -5509,7 +5259,6 @@ Le taux de pratique ambulatoire varie sensiblement selon les régions, s’écar
 Source :  PMSI ATIH
 
 <!-- p. 245 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5533,7 +5282,6 @@ Au niveau national, l’accès à la chirurgie ambulatoire des affiliés à la m
 
 <!-- p. 246 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 de prise en charge et lever leur appréhension, les médecins traitants, les infirmiers libéraux et les équipes hospitalières intervenant en amont et en aval de l’intervention.
 
@@ -5556,7 +5304,6 @@ Jusqu’en 2003, la chirurgie ambulatoire était soumise à un strict régime d�
 \289. CNAMTS, Abécédaire de la chirurgie ambulatoire, 2009.
 
 <!-- p. 247 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5580,7 +5327,6 @@ Ce tarif unique est fixé selon des règles qui ont varié dans le temps et qui 
 
 <!-- p. 248 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 par une revalorisation des tarifs, tandis que des améliorations de la classification ont été régulièrement apportées.
 
@@ -5603,7 +5349,6 @@ La pratique ambulatoire en France reste en décalage avec un important potentiel
 \292. Instaurée par la loi de financement de la sécurité sociale pour 2008. 293. Cinq gestes en 2008, à 17 en 2009, puis 38 gestes en 2012. La plupart des gestes mis sous accord préalable (MSAP) font également l’objet d’une incitation tarifaire. Pour autant, les listes d’actes concernés par la MSAP et les « couples » de GHM ne se superposent pas exactement.
 
 <!-- p. 249 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5627,7 +5372,6 @@ Malgré les efforts des pouvoirs publics, la dernière étude comparative publi�
 
 <!-- p. 250 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Article III. pratique comparée de la chirurgie ambulatoire
 
@@ -5671,7 +5415,6 @@ En novembre 2011, les pouvoirs publics ont pour la première fois fixé un objec
 Cet objectif, issu d’une concertation nationale et considéré alors comme « possible et raisonnable » reste cependant très en deçà de la cible de développement acté par l’État et l’assurance maladie en octobre 2010, selon lesquels « demain, 80 % des interventions chirurgicales seront
 
 <!-- p. 251 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5695,7 +5438,6 @@ L’ARS a élaboré un outil mesurant le potentiel ambulatoire par région et é
 
 <!-- p. 252 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 À l’échelle nationale, ces travaux, réalisés sur une liste de gestes cumulant 94 % des séjours ambulatoires réalisés en 2011, font estimer que le nombre de séjours ambulatoires pourrait être augmenté de 66 % par transfert de la chirurgie conventionnelle.
 
@@ -5718,7 +5460,6 @@ Le calcul a été fait à partir des hypothèses suivantes : 90 % des patients �
 \299. ANAP, Gilles Bontemps, Chirurgie ambulatoire : état des lieux et perspectives, 2011.
 
 <!-- p. 253 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5746,7 +5487,6 @@ Ces évolutions se traduisent par de fortes surcapacités en chirurgie. Les lits
 
 <!-- p. 254 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le parc ambulatoire peut également être considéré comme sous utilisé : le nombre d’interventions réalisées varie de 0,6 à 2 patients en moyenne par jour et par place300. Sur une base minimale d’un acte par jour et place et une ouverture de 260 jours annuels, le parc de places de chirurgie ambulatoire actuellement installé pourrait assurer, a minima, une progression de plus d’un million de séjours ambulatoires supplémentaires301. L’alignement sur la pratique anglaise de 2,5 actes par jour et place permettrait de prendre en charge intégralement le potentiel de substitution estimé à deux millions de séjours, tout en réduisant les capacités actuelles. Ces chiffres sont sans doute pour une part théorique. Ils confortent néanmoins la nécessité d’une forte restructuration des plateaux chirurgicaux, comme l’avait recommandé la Cour dès 2008302, de manière à supprimer des surcapacités considérables.
 
@@ -5761,7 +5501,6 @@ Deux tiers des établissements réalisent moins de 1 000 séjours par an, soit m
 \300. « Accompagnement pour le développement de la chirurgie ambulatoire dans vingt établissements de santé et élaboration d’un guide méthodologique », journées ANAP, partage des diagnostics, 21 et 24 septembre 2012. 301 . Le taux de rotation d’un établissement résulte également de la gamme d’interventions réalisées, par exemple un acte par jour et place en chirurgie digestive et plusieurs en chirurgie ophtalmologique. 302. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2008, chapitre VII : les restructurations hospitalières, La Documentation française, septembre 2008, p. 263-304, disponible sur www.ccomptes.fr.
 
 <!-- p. 255 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5785,7 +5524,6 @@ Au-delà de l’organisation de la seule chirurgie ambulatoire, l’équilibre �
 
 <!-- p. 256 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Modélisation du transfert de séjours d’hospitalisation conventionnelle
 
@@ -5806,7 +5544,6 @@ Sur la base de travaux engagés en 2012, la HAS et l’ANAP sont toutefois en co
 \303. L’étude de l’AP-HP porte sur les cinq groupes d’activités de chirurgie digestive les plus importants réalisés au sein des services de chirurgie viscérale adulte de l’AP-HP (68 % de l’activité réalisée par ces services).
 
 <!-- p. 257 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5828,7 +5565,6 @@ Dès lors que selon les pouvoirs publics, il s’agit désormais de « changer d
 
 <!-- p. 258 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 matière tarifaire. Il conviendrait en ce sens de mettre fin à un dispositif désormais trop généreusement calé, qui risque de réduire la chirurgie ambulatoire à une mécanique génératrice de recettes supplémentaires pour les établissements, et de le remplacer par une incitation très forte à la fermeture des lits de chirurgie conventionnelle.
 
@@ -5845,7 +5581,6 @@ Ainsi, toute mention d’économies au titre de la chirurgie ambulatoire a été
 L’ONDAM hospitalier est de fait construit sans que les économies attendues au titre de la chirurgie ambulatoire soient identifiées en tant que telles. Elles sont intégrées à une ligne d’économies plus large relative à l’adéquation et à l’efficience des prises en charge hospitalières. Les économies prises en compte sur cette ligne globale s’élevaient à 166 M€ en 2009, 174 M€ en 2011 et 123 M€ en 2013. À défaut de dispositif de pilotage spécifique, leur réalisation effective est suivie de manière macro-économique à travers deux indicateurs : le respect de l’ONDAM hospitalier et le niveau de déficit des établissements de santé.
 
 <!-- p. 259 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA CHIRURGIE AMBULATOIRE
 
@@ -5867,7 +5602,6 @@ La logique tarifaire devrait notamment être inversée et inciter par leur align
 
 <!-- p. 260 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Rejoignant l’intérêt du patient, cette nouvelle stratégie serait de nature à apporter une contribution déterminante au rétablissement de l’équilibre des comptes de l’assurance maladie.
 
@@ -5882,14 +5616,12 @@ La Cour formule les recommandations suivantes :
 \35. supprimer parallèlement les surcapacités en chirurgie conventionnelle pour amplifier la conversion à la pratique ambulatoire.
 
 <!-- p. 261 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre IX
 
 # L’hospitalisation à domicile
 
 <!-- p. 263 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -5911,7 +5643,6 @@ Pour autant, l’HAD est le premier essai d’un décloisonnement du système de
 
 <!-- p. 264 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 au regard de l’enjeu qui s’attache pour les années à venir à l’organisation des parcours de soins309.
 
@@ -5930,7 +5661,6 @@ Tous les domaines couverts par la médecine hospitalière (médecine, chirurgie 
 \309. Cour des comptes, Rapport public annuel 2013, Tome I, chapitre 3 : le médecin traitant et le parcours de soins coordonné, une réforme inaboutie, La Documentation française, février 2013, p.187-218, disponible sur www.ccomptes.fr.
 
 <!-- p. 265 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -5954,7 +5684,6 @@ Les patients admis en HAD viennent principalement des services de court séjour 
 
 <!-- p. 266 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 professionnels de ville. Un peu plus d’un cinquième des patients (21,6%) ont fait plus d’un séjour en HAD dans l’année en 2010, témoignant du fait que les allers et retours entre différentes modalités de prise en charge ne sont pas rares, notamment en cancérologie et pour les personnes âgées.
 
@@ -5973,7 +5702,6 @@ a)  Les HAD autonomes
 Si la majorité des HAD sont de petite taille (moins de 30 places) et rattachées à un établissement de santé, les HAD « autonomes » créées et portées par une association, une fondation ou une mutuelle sont souvent de taille plus importante.
 
 <!-- p. 267 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -5997,7 +5725,6 @@ Hopidom est une HAD de création relativement récente (2009), rattachée au CHU
 
 <!-- p. 268 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### B – Un développement limité
 
@@ -6018,7 +5745,6 @@ De ces expériences étrangères, on peut retenir :
 \311. Ces comparaisons doivent toutefois être interprétées avec une certaine prudence. L’organisation de l’hospitalisation à domicile et le degré de spécialisation de ses prises en charge peuvent varier selon les pays.
 
 <!-- p. 269 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6042,7 +5768,6 @@ Le ministère de la santé a estimé les besoins à 30 ou 35 patients par jour p
 
 <!-- p. 270 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 l’activité sur la période 2011 - 2018, ce qui permettrait d’atteindre 1,2 % du nombre de séjours réalisés en hospitalisation complète.
 
@@ -6061,7 +5786,6 @@ L’ARS Rhône-Alpes met l’accent sur le développement de la couverture terri
 L’ARS Pays de la Loire a fait un choix différent, sans volet spécifique à l’HAD dans son SROS, mais en intégrant cette prise en charge dans les différents thèmes, privilégiant ainsi une approche intégrée.
 
 <!-- p. 271 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6085,7 +5809,6 @@ Lorsque l’HAD est prescrite par un praticien hospitalier, l’hospitalisation 
 
 <!-- p. 272 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 b)  Des praticiens hospitaliers souvent mal informés
 
@@ -6098,7 +5821,6 @@ Les admissions à partir d’établissements médico-sociaux ont connu une mont�
 [^315]: 315 . Thèse pour le doctorat en médecine, Ioana Cucuteanu Muller, faculté de médecine de Nancy, Implication des médecins généralistes dans l’HAD dans l’ouest vosgien, 12 décembre 2011. Etude effectuée par Kantar Health pour le compte de santé service Freins et motivations des médecins généralistes à l’HAD, décembre 2009. Ministère de la santé et des sports et SANESCO, Enquête nationale pour l’évaluation des inadéquations hospitalières, 2011 316. Avenant du 26 octobre 2012 à la convention nationale organisant les rapports entre les médecins libéraux et l’assurance maladie, du 26 juillet 2011. 317. L’outil d’aide à l’orientation des patients le plus utilisé est « Trajectoire ». Initialement développé dans la région Rhône-Alpes, il a pour objectif de faciliter le circuit des patients entre les services de court séjour et les services de SSR. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre XII : les activités de soins de suite et de rééducation, La Documentation française, septembre 2012, p. 339-369, disponible sur www.ccomptes.fr.
 
 <!-- p. 273 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6118,7 +5840,6 @@ En l’absence de référentiels précis en matière de recours à l’HAD, il e
 
 <!-- p. 274 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 1 – Des zones frontières avec les services de soins infirmiers à domicile
 
@@ -6133,7 +5854,6 @@ Dans la réalité, pour certains patients, en faible nombre toutefois, les front
 La CNAMTS a mis en place à titre expérimental en 2010 un programme d’accompagnement du retour à domicile (PRADO) sur le champ de la maternité, pour les accouchements physiologiques, en réponse à la tendance générale d’un raccourcissement des durées 322. Les services de soins infirmiers à domicile sont définis comme des services sociaux et médico-sociaux qui assurent, sur prescription médicale, aux personnes âgées de 60 ans et plus, malades ou dépendantes, aux personnes adultes de moins de 60 ans présentant un handicap et aux personnes de moins de 60 ans atteintes de maladies, des prestations de soins infirmiers sous forme de soins techniques ou de soins de base. 323. Une enquête de la DREES publiée en septembre 2010 fait état pour 2008 de 2 095 SSIAD disposant de 106 000 places prenant en charge annuellement 98 000 personnes. 324. Les patients en service de soins infirmiers à domicile : le coût de leur prise en charge et ses déterminants, sous la direction de Karine Chevreul, Unité de Recherche en Economie de la santé Île de France, DGCS, 2009.
 
 <!-- p. 275 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6155,7 +5875,6 @@ Les prestataires de santé à domicile, qui sont des entreprises commerciales326
 
 <!-- p. 276 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La prise en charge en HAD permet de soigner des patients nécessitant des soins techniques et complexes à leur domicile. Plébiscitée par les patients, elle répond à des attentes fortes. Toutefois son lent développement a fragilisé son positionnement alors que dans le même temps la prise en charge au domicile des patients s’est considérablement développée selon des modalités très diverses. La définition de référentiels d’activité et la réalisation d’évaluations médico-économiques sont aujourd’hui nécessaires pour mieux étayer sa légitimité.
 
@@ -6176,7 +5895,6 @@ Le développement de systèmes d’information adaptés à l’hospitalisation �
 Le circuit du médicament en HAD est très spécifique puisqu’il intègre le domicile des patients. Il fait intervenir des acteurs extérieurs
 
 <!-- p. 277 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6194,7 +5912,6 @@ Qu'il soit ou non le prescripteur de l’HAD, le médecin traitant329, formellem
 
 <!-- p. 278 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 surveillance des soins, et fait appel si besoin à un médecin spécialiste après recueil de l'avis du médecin coordonnateur.
 
@@ -6211,7 +5928,6 @@ Disposer de référentiels définissant plus précisément les critères et les 
 Le seul référentiel élaboré par la Haute Autorité de santé n’a cependant porté que sur la prise en charge périnatale. Le recours à l’HAD dans le domaine de la cancérologie reste en particulier peu formalisé : or cette pathologie représente, selon les diagnostics principaux, 33 % des journées d’hospitalisation, 37 % des séjours et 28 % des patients en HAD330. Ils font l’objet de prise en charge liées à la chimiothérapie, mais également aux soins palliatifs, à la prise en charge de la douleur, ou à la nutrition parentérale. L’institut national du cancer (INCA) a réalisé en 2010 un état des lieux mettant en évidence un faible pourcentage de chimiothérapies intraveineuses en HAD, la plupart des traitements étant 330. Ces chiffres sont comparables sur la période 2007-2011, avec un tiers des journées et près de 38 % des séjours en lien avec le diagnostic principal « tumeurs ».
 
 <!-- p. 279 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6239,7 +5955,6 @@ En effet, la coordination constitue le cœur de métier de l’HAD : coordinatio
 
 <!-- p. 280 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Ainsi plusieurs ARS ont élaboré des appels à projets en vue du parcours des personnes âgées dépendantes qui intègrent les structures d’hospitalisation à domicile (Pays de la Loire, Île-de-France et Languedoc-Roussillon).
 
@@ -6254,7 +5969,6 @@ En dépit de difficultés méthodologiques, des études médico-économiques ont
 Depuis 2006, après une brève période d’expérimentation, les structures d’hospitalisation à domicile, qu’elles aient été auparavant sous dotation globale ou sous objectif quantifié national, sont financées par un mécanisme de tarification à l’activité.
 
 <!-- p. 281 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6274,7 +5988,6 @@ La tarification à l’activité de l’HAD souffre de fait de nombreuses limite
 
 <!-- p. 282 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 fonction de simples considérations tarifaires, contrairement à celles relatives aux activités de médecine, chirurgie et obstétrique.
 
@@ -6293,7 +6006,6 @@ Dans une analyse comparée de la chimiothérapie réalisée à l’hôpital et a
 \335. CREDES, Evaluation du coût de la prise en charge en HAD, 2003. 336. HAS, Analyse comparée de la chimiothérapie anticancéreuse administrée à l’hôpital ou prise en charge à domicile : aspects économiques et organisationnels, 2005.
 
 <!-- p. 283 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6313,7 +6025,6 @@ Une évaluation méthodologiquement rigoureuse s’impose en particulier entre p
 
 <!-- p. 284 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 3 – L’objectif d’une tarification révisée
 
@@ -6330,7 +6041,6 @@ Elle trouve cependant aujourd’hui encore difficilement sa place entre ces deux
 Consolider sa place suppose ainsi d’encore mieux étayer sa légitimité, qu’il s’agisse de la nécessité de définir une taille critique à même de permettre aux structures de respecter les obligations qui leur incombent en tant qu’établissements de santé à part entière, d’actualiser et d’élargir les évaluations médico-économiques de ses activités, en particulier au regard de nouveaux modes de prise en charge en ville qui
 
 <!-- p. 285 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’HOSPITALISATION À DOMICILE
 
@@ -6349,14 +6059,12 @@ La Cour formule les recommandations suivantes :
 \38. mener à bien dans les meilleurs délais l’étude nationale des coûts et mettre en œuvre une réforme de la tarification de l’HAD.
 
 <!-- p. 287 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre X
 
 # La place de l’hospitalisation privée à but non lucratif
 
 <!-- p. 289 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6376,7 +6084,6 @@ La Cour a examiné pour la première fois le positionnement de ces établissemen
 
 <!-- p. 290 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 de leur modèle de fonctionnement et leur place dans l’offre de soins (I), elle analyse leur situation financière, qui se révèle fragile (II) et évalue les atouts dont bénéficie ce secteur pour assurer sa pérennité (III).
 
@@ -6397,7 +6104,6 @@ La loi n° 70-1318 du 31 décembre 1970, créatrice de la notion de « service p
 Ces éléments ont été confirmés par la loi n° 91-748 du 31 juillet 1991, qui présente le service public hospitalier comme comprenant les établissements publics de santé et les établissements privés à but non lucratif (PSPH), ainsi que les autres établissements privés signataires d’un contrat de concession pour l’exécution du service public hospitalier.
 
 <!-- p. 291 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6421,7 +6127,6 @@ Cette obligation de mise en conformité ne concerne qu’un nombre limité de st
 
 <!-- p. 292 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 - dépassements parfois perçus en dehors des murs de l’hôpital, avant ou après l’épisode d’hospitalisation, échappant ainsi en théorie au contrôle et à la responsabilité de l’établissement.
 
@@ -6440,7 +6145,6 @@ Ces diverses évolutions accentuent la complexité de ce secteur, dont le mode d
 Soumis aux règles de droit privé pour leur fonctionnement, les ESPIC conservent en réalité la proximité avec le secteur public qui caractérisait les établissements PSPH.
 
 <!-- p. 293 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6468,7 +6172,6 @@ La responsabilité particulière des ARS à l’égard des ESPIC conduit certain
 
 <!-- p. 294 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’accueil dans les ESPIC de praticiens hospitaliers
 
@@ -6487,16 +6190,13 @@ Dans le domaine sanitaire, avec un peu plus de 55 000 lits et un peu moins de 11
 [^345]: 345 . Ces postes sont répartis entre les hôpitaux suivants : hôpital Foch, institut mutualiste Montsouris, groupement hospitalier Diaconesses-Croix Saint-Simon, groupement hospitalier Paris-Saint Joseph, centre chirurgical Marie Lannelongue, fondation ophtalmologique Adolphe de Rothschild. 346. On distingue la notion de lits en cas d’hospitalisation complète et la notion de places en cas d’hospitalisation de jour. 347. Hospitalisation de jour, nuit, chirurgie ambulatoire.
 
 <!-- p. 295 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
 287
 
-###### Tableau n° 65 : part des ESPIC dans l’offre de soins
-
 <!-- tableau id=p295-t195 pages=295 -->
-Tableau n° 65 :  part des ESPIC dans l’offre de soins
+- **Titre** : Tableau n° 65 :  part des ESPIC dans l’offre de soins
 
 |  |  | Entités |  | Lits | Lits |  | Places | Places |  | % lits et places |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6505,9 +6205,9 @@ Tableau n° 65 :  part des ESPIC dans l’offre de soins
 |  | 19 |  | 2 918 |  | 1 % | 737 |  | 1 % | 1 % |  |
 | Etablissements privé lucratif |  | 1 047 |  | 97 632 | 23 % |  | 13 995 | 22 % |  | 23 % |
 | Total |  | 2 710 |  | 416 710 | 100 % |  | 63 115 | 100 % |  | 100 % |
-<!-- /tableau -->
 
-Source :  statistiques d’activité des établissements de santé (SAE) 2010
+- **Source** : statistiques d’activité des établissements de santé (SAE) 2010
+<!-- /tableau -->
 
 Le poids du secteur privé non lucratif dans l’offre nationale de soins varie selon les activités concernées. Les ESPIC gèrent 31 % des lits et places en SSR, 15 % en psychiatrie, 7 % en MCO et 8 % pour les soins de longue durée. La représentation de ces établissements est plus forte en hospitalisation partielle et à domicile : les ESPIC assurent ainsi 45 % des journées d’hospitalisation partielle en SSR et 56 % des séjours d’hospitalisation à domicile. Ils sont également très présents dans la prise en charge de l’insuffisance rénale.
 
@@ -6531,7 +6231,6 @@ Source :  statistique d’activité des établissements de santé (SAE) 2010
 
 <!-- p. 296 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Si les données manquent pour ventiler les recettes par type d’activité, l’examen des charges des établissements auparavant sous dotation globale 348 révèle toutefois une répartition du poids des différentes activités sensiblement différente. Bien que minoritaire en termes de capacités, la médecine, chirurgie et obstétrique génère les charges les plus importantes (46 %), suivies par les SSR (35 %) et par la psychiatrie (16 %). L’hospitalisation à domicile représente 2,5 % des charges supportées par les ESPIC.
 
@@ -6560,24 +6259,21 @@ L’activité des services de MCO des ESPIC apparaît diversifiée et plus proch
 \348. Cet examen est réalisé à partir des retraitements comptables réalisés par les établissements auparavant financés par dotation globale et centralisés par l’agence technique d’information hospitalière (ATIH).
 
 <!-- p. 297 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
 289
 
-###### Tableau n° 66 : concentration des séjours349
-
 <!-- tableau id=p297-t203 pages=297 -->
-Tableau n° 66 :  concentration des séjours349
+- **Titre** : Tableau n° 66 :  concentration des séjours349
 
 | Caractéristiques de l’activité de séjours | Centres hospitaliers | ESPIC | Cliniques commerciales |
 | --- | --- | --- | --- |
 | Types de prise en charge qui représentent 50 % des séjours | 24 | 20 | 15 |
 | Types de prise en charge qui représentent 80 % des séjours | 118 | 114 | 83 |
-<!-- /tableau -->
 
-Source :  agence technique de l’information sur l’hospitalisation (ATIH)
+- **Source** : agence technique de l’information sur l’hospitalisation (ATIH)
+<!-- /tableau -->
 
 La répartition des séjours par catégories majeures de diagnostic fait ressortir de nombreuses similitudes entre l’éventail des cas pris en charge par les établissements publics de santé et les ESPIC, les distinguant nettement des cliniques privées :
 
@@ -6589,7 +6285,6 @@ Le caractère plus diversifié de l’offre de soins des ESPIC, leur présence d
 
 <!-- p. 298 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 3 – Une offre éclatée entre de nombreuses structures
 
@@ -6600,7 +6295,7 @@ En 2010, les 688 ESPIC du champ sanitaire proposaient une offre diversifiée, to
 ###### Tableau n° 67 : gestionnaires des ESPIC pour l’activité médecine, chirurgie, obstétrique (MCO)
 
 <!-- tableau id=p298-t358 pages=298 -->
-%
+- **Titre** : %
 
 |  | Nombre de gestionnaires | % |
 | --- | --- | --- |
@@ -6611,9 +6306,9 @@ En 2010, les 688 ESPIC du champ sanitaire proposaient une offre diversifiée, to
 | Congrégations | 5 | 3 |
 | Organismes de sécurité sociale | 4 | 3 |
 | Total | 142 | 100 |
-<!-- /tableau -->
 
-Source :  DREES, statistiques d’activité des établissements de santé (SAE) 2011
+- **Source** : DREES, statistiques d’activité des établissements de santé (SAE) 2011
+<!-- /tableau -->
 
 La taille des ESPIC est très variable. Pour le court séjour, une vingtaine d’établissements au budget supérieur à 70 M€ perçoit plus de la moitié des recettes de court séjour, tandis que les petits établissements (budget inférieur à 20 M€), majoritaires en nombre, perçoivent seulement 13 % de celles-ci. Pour les soins de suite et la psychiatrie, la configuration est différente : les petits établissements, dont le chiffre d’affaire est inférieur à 20 M€, sont à la fois majoritaires par leur nombre (91 % des structures SSR et psychiatrie), mais également par leur part (56 %) dans les recettes du secteur privé non lucratif pour ce type d’activités.
 
@@ -6622,7 +6317,6 @@ La taille des ESPIC est très variable. Pour le court séjour, une vingtaine d�
 Pour des raisons essentiellement historiques, les ESPIC exerçant une activité en MCO sont très présents dans les régions Île-de-France, Alsace, Lorraine, Rhône-Alpes et Bretagne (plus de 30 % de l’offre sur certains territoires de santé) et totalement absents d’autres régions, telles que Poitou-Charentes, Picardie, Centre, Basse ou Haute-Normandie. Les
 
 <!-- p. 299 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6646,7 +6340,6 @@ Les établissement à but non lucratif ont ainsi joué un rôle de premier plan 
 
 <!-- p. 300 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La situation des établissements spécialisés en MCO, soumis à la tarification à l’activité, s’est détériorée en 2010 et 2011, suivant une évolution semblable à celle des centres hospitaliers. Selon l’analyse par l’ATIH de l’évolution des résultats des différentes catégories d’établissements anciennement financés par dotation globale, ces ESPIC affichaient fin 2011 un déficit cumulé de -44,9 M€, représentant 1,06 % de leurs produits globaux. Tout en rappelant que contrairement aux établissements publics, les comptes des établissements à but non lucratif sont déjà certifiés351, ce taux de déficit était le plus défavorable de ceux constatés dans les autres catégories d’établissements, celui des centres hospitaliers et universitaires s’établissant à 0,92 % et celui des centres hospitaliers à 0,48 %.
 
@@ -6655,7 +6348,7 @@ Les établissements assurant une activité de psychiatrie ou de soins de suite p
 ###### Tableau n° 68 : évolution 2008-2011 du résultat global des ESPIC
 
 <!-- tableau id=p300-t396 pages=300 -->
-En M€
+- **Titre** : En M€
 
 | Catégorie | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -6666,16 +6359,15 @@ En M€
 | dont non MCO | 18,9 | 11,9 | 3,5 | 20,7 |
 | Autres | 85 | 95 | 78 | 67 |
 | TOTAL établissements ex-dotations globales | -364,8 | -248,4 | -239,0 | -362,4 |
-<!-- /tableau -->
 
-Champ : Résultats établis à partir d’un échantillon représentant 1 351 établissements pour lesquels des données homogènes sont disponibles sur l'ensemble de la période (il représente 95 % des recettes de titre 1 des 1 552 établissements attendus). Source :  agence technique de l’information sur l’hospitalisation (ATIH)
+- **Champ** : Résultats établis à partir d’un échantillon représentant 1 351 établissements pour lesquels des données homogènes sont disponibles sur l'ensemble de la période (il représente 95 % des recettes de titre 1 des 1 552 établissements attendus). Source : agence technique de l’information sur l’hospitalisation (ATIH)
+<!-- /tableau -->
 
 D’après les résultats provisoires disponibles en mai 2013352, la situation financière des établissements publics à but non lucratif a peu évolué entre 2011 et 2012. Alors que les établissements publics renouent
 
 \351. Voir les problèmes de fiabilité des comptes des hôpitaux publics évoqués dans le chapitre VII du présent rapport « les fragilités du redressement financier des hôpitaux publics ». 352. Les données prévisionnelles pour 2012 sont issues des troisièmes rapports infra-annuels collectés par l’agence technique de l’information hospitalière. Ces résultats sont traditionnellement assez proches des résultats définitifs des comptes financiers.
 
 <!-- p. 301 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6695,7 +6387,6 @@ L’analyse des données pour 2010 rassemblées dans le cadre de l’échelle na
 
 <!-- p. 302 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 moyen par séjour légèrement inférieur (-3,4 %) à celui observé dans les établissements de santé publics toutes catégories confondues356. Ces résultats, à considérer avec prudence357, infirment néanmoins la thèse selon laquelle le secteur privé non lucratif serait davantage pénalisé que les autres centres hospitaliers par ses charges de structure.
 
@@ -6712,7 +6403,6 @@ La dégradation des résultats des ESPIC est intervenue en dépit de la progress
 \356. L’échelle nationale de coûts à méthodologie commune publiée par l’ATIH en avril 2012 est fondée sur les données de coûts de l’exercice 2010. 357. L’étude se limite aux groupes homogènes de malades (GHM) pour lesquels il est statistiquement possible d’examiner les coûts d’un sous-échantillon d’établissements composé uniquement d’ESPIC (ces GHM comptant pour 63 % dans l’activité nationale de ces ESPIC à activité MCO).
 
 <!-- p. 303 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6721,7 +6411,7 @@ LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 ###### Tableau n° 69 : évolution 2008-2011 des recettes en provenance de l’assurance maladie
 
 <!-- tableau id=p303-t213 pages=303 -->
-En M€
+- **Titre** : En M€
 
 | Catégorie | 2008 | 2009 | 2010 | 2011 | Évolution 2008-2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -6732,9 +6422,9 @@ En M€
 | dont non MCO | 2 457 | 2 541 | 2 570 | 2 625 | 6,9 % |
 | Autres | 6 434 | 6 626 | 6 732 | 6 849 | 6,4 % |
 | TOTAL établissements ex-dotations globales | 50 969 | 52 919 | 54 111 | 55 235 | 8,4 % |
-<!-- /tableau -->
 
-Source :  agence technique de l’information sur l’hospitalisation (ATIH)
+- **Source** : agence technique de l’information sur l’hospitalisation (ATIH)
+<!-- /tableau -->
 
 Sur la période 2008-2011, la progression de 11,1 % des recettes d’assurance maladie des ESPIC au titre de leur activité en MCO, ne reflète cependant pas pleinement le dynamisme de celle-ci, dont le nombre de séjours a augmenté de 14 % sur la même période.
 
@@ -6744,7 +6434,6 @@ Sur l’ensemble de la période, la croissance des recettes de ces derniers pour
 
 <!-- p. 304 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 2 – Des pertes tarifaires imparfaitement compensées par les financements forfaitaires
 
@@ -6761,7 +6450,6 @@ Ces établissements ont de plus supporté une part significative de l’effort d
 \358. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2009, chapitre VII : la mise en œuvre de la T2A : bilan à mi-parcours, La Documentation française, septembre 2009, p. 171-212, disponible sur www.ccomptes.fr et Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre VII : tarification à l’activité et convergence tarifaire, La Documentation française, septembre 2011, p. 199-228, disponible sur www.ccomptes.fr. 359. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2009, chapitre VII : la mise en œuvre de la T2A : bilan à mi-parcours, La Documentation française, septembre 2009, p. 171-212, disponible sur www.ccomptes.fr. 360. Source ATIH : ce montant fait abstraction de l’avantage qu’ont pu tirer deux groupements hospitaliers mutualistes du passage à la grille publique pour certains de leurs membres relevant auparavant de la grille tarifaire privée (cf. infra).
 
 <!-- p. 305 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6781,7 +6469,6 @@ Au titre des dotations pour missions d’intérêt général (MIG), les ESPIC b�
 
 <!-- p. 306 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le financement de la permanence des soins en établissements de santé (PDSES363) initialement en ligne avec la part des ESPIC dans l’offre de soins de court séjour a connu une réduction en 2011 dans le cadre de la réorganisation du dispositif de permanence des soins engagée par les agences régionales de santé. Alors que cette dotation, d’un montant de 57 M€ en 2010, représentait plus du tiers des concours aux ESPIC au titre des missions d’intérêt général, la baisse observée en 2011 (-5,9 %) est deux fois plus importante que celle qui a affecté l’ensemble des établissements de santé (-2,8 %). La dotation perçue au titre de la précarité représente 4,3 % du total attribué à l’ensemble des établissements de santé, cette sous-représentation pouvant tenir à un effet et à la volonté de ne pas disperser ces financements entre des établissements de petite taille.
 
@@ -6796,7 +6483,6 @@ Les ESPIC sont faiblement concernés par les aides au maintien d’activités ju
 \363. Cf. chapitre XII du présent rapport « la permanence des soins ».
 
 <!-- p. 307 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6820,7 +6506,6 @@ La situation financière de ce secteur apparaît ainsi fragilisée, en particuli
 
 <!-- p. 308 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## III - Des atouts à mieux exploiter
 
@@ -6839,7 +6524,6 @@ Les ESPIC intervenant dans le domaine de la psychiatrie bénéficient d’une ex
 Certains ESPIC de taille moyenne, situés dans des régions de forte implantation pour le secteur privé non lucratif (Alsace, Aquitaine), disposent de services d’aval leur permettant de suivre l’ensemble d’une filière, telle la filière gériatrique en articulant notamment médecine
 
 <!-- p. 309 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6865,7 +6549,6 @@ La tension sur les charges de personnel met en lumière les enjeux attachés à 
 
 <!-- p. 310 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 établissements et leur fournir l’opportunité d’accélérer leur modernisation.
 
@@ -6888,12 +6571,11 @@ Elle s’est accompagnée de deux plans sociaux, mis en œuvre en 2006 et 2008, 
 \367. L’équipe de chirurgie cardiaque de Saint Joseph a intégré le centre médico-chirurgical Marie Lannelongue, qui est également un ESPIC.
 
 <!-- p. 311 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
 <!-- tableau id=p311-t173 pages=311 -->
-303
+- **Titre** : 303
 
 |  |
 | --- |
@@ -6913,7 +6595,6 @@ Dans les processus de restructuration impliquant des établissements privés cer
 
 <!-- p. 312 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 * *   *
 
@@ -6930,7 +6611,6 @@ Dans ce contexte, l’hospitalisation privée à but non lucratif doit activemen
 L’originalité du modèle qu’ils incarnent ne doit pas être pour autant considérée comme une survivance d’un passé révolu. Il appartient au premier chef aux établissements privés à but non lucratif de démontrer leur
 
 <!-- p. 313 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PLACE DE L’HOSPITALISATION PRIVÉE À BUT NON LUCRATIF
 
@@ -6951,14 +6631,12 @@ La Cour formule les recommandations suivantes :
 \43. mettre fin aux dépassements perçus par les praticiens libéraux exerçant dans certains de ces établissements.
 
 <!-- p. 315 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre XI
 
 # L’avenir des hôpitaux locaux
 
 <!-- p. 317 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -6978,7 +6656,6 @@ La loi du 21 juillet 2009 portant réforme de l'hôpital et relative aux patient
 
 <!-- p. 318 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 de soins371, dans la continuité de ses précédents travaux sur les problé-matiques d’accessibilité aux soins372.
 
@@ -6995,7 +6672,6 @@ Originellement dénommés hôpitaux ruraux, près de 63 % d’entre eux sont imp
 \371. Trois régions ont été plus particulièrement examinées : la Bourgogne, la Lorraine et Rhône-Alpes ainsi que les hôpitaux locaux de Condrieu, Seurre, Tournon sur Rhône, Villeneuve sur Yonne et la maison de santé pluridisciplinaire de Cluny. 372. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre V : la répartition territoriale des médecins libéraux, La Documentation française, septembre 2011, p. 147-171, disponible sur www.ccomptes.fr.
 
 <!-- p. 319 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7019,14 +6695,11 @@ L’âge des patients accueillis est notablement plus élevé, en moyenne, que c
 
 <!-- p. 320 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La durée moyenne de séjour (hors soins palliatifs) est trois fois plus longue dans les anciens hôpitaux locaux, même par comparaison avec les centres hospitaliers de petite taille.
 
-###### Tableau n° 70 : durée moyenne de séjour hors soins palliatifs
-
 <!-- tableau id=p320-t243 pages=320 -->
-Tableau n° 70 :  durée moyenne de séjour hors soins palliatifs
+- **Titre** : Tableau n° 70 :  durée moyenne de séjour hors soins palliatifs
 
 |  | Catégorie d'établissement | Nb de jours |
 | --- | --- | --- |
@@ -7048,7 +6721,6 @@ La sévérité des cas traités est souvent évoquée mais reste pour l’instan
 Près d’un patient sur deux est toutefois en mesure de retourner à son domicile (individuel ou collectif) après son hospitalisation, résultat qu’il convient d’apprécier en tenant compte de l’âge moyen des personnes hospitalisées.
 
 <!-- p. 321 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7070,7 +6742,6 @@ Le retour des patients à leur domicile représente 69 % des sorties, soit un pe
 
 <!-- p. 322 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 nombreux. Le taux des décès (5 %) est pratiquement équivalent à celui des autres établissements publics de santé (4 %).
 
@@ -7082,10 +6753,8 @@ Les médecins généralistes qui participent au fonctionnement d’un hôpital l
 
 Leur rémunération est réglementée et reste fondée sur le tarif d’une consultation (lettre-clef « C »). Le tableau ci-après récapitule les différentes rémunérations ou honoraires qu’ils sont susceptibles de percevoir à ce titre, étant précisé que le montant en est minoré d’une redevance de 10 % au bénéfice de l’établissement.
 
-###### Tableau n° 71 : mode de rémunération des praticiens libéraux dans les anciens hôpitaux locaux
-
 <!-- tableau id=p322-t473 pages=322 -->
-Tableau n° 71 :  mode de rémunération des praticiens libéraux dans les anciens hôpitaux locaux
+- **Titre** : Tableau n° 71 :  mode de rémunération des praticiens libéraux dans les anciens hôpitaux locaux
 
 | Types de prise en charge | Mode de rémunération |
 | --- | --- |
@@ -7095,14 +6764,13 @@ Tableau n° 71 :  mode de rémunération des praticiens libéraux dans les ancie
 | › Actions de formation | 5 C par ½ journée dans la limite de 10 ½ journées par an et par médecin |
 | › Coordination376 | Rémunération fixée par contrat avec le directeur d’établissement |
 | › Astreintes | 1 C par demi-journée, 2 C par journée + 2 C par nuit les samedis après-midi, dimanches et fériés (dédommagement non cumulable avec celui des gardes de ville) |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ce mode de rémunération n’est pas toujours adapté aux pathologies prises en charge (ainsi par exemple des patients en soins palliatifs au-delà de 14 jours) et ne prend pas en compte la participation des médecins à différentes instances ou commissions que le passage des 376. Rôle du médecin coordonnateur des activités médicales, de l’organisation de la continuité des soins de jour et de nuit et de l’évaluation des soins.
 
 <!-- p. 323 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7124,7 +6792,6 @@ S’agissant des effectifs non médicaux, les infirmiers sont proportionnellemen
 
 <!-- p. 324 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 qualifiés, aides-soignants et agents de services hospitaliers, y est plus élevée, respectivement 36 % et 25 % contre 25 % et 11 %.
 
@@ -7143,7 +6810,6 @@ Le graphique ci-dessous montre de quelle façon leurs capacités ont évolué en
 Champ : France métropolitaine ; SLD : soins de longue durée ; SSR : soins de suite et de réadaptation, MCO : médecine, chirurgie, obstétrique. * définition retenu par Eurostat (« Nursing beds »), c’est à dire un champ un peu plus large que les seuls EHPAD. **Y compris les 40 établissements classés comme hôpitaux locaux en 2010 et comme centres hospitaliers en 2011. Source :  DREES document statistique n°154 « Les hôpitaux publics en 1990 » et SAE 2000, 2010, 2011. 378. Y compris 40 établissements classés comme hôpitaux locaux en 2010 et comme centres hospitaliers en 2011.
 
 <!-- p. 325 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7163,7 +6829,6 @@ Ces résultats pourraient évoluer fortement avec le basculement du financement 
 
 <!-- p. 326 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les anciens hôpitaux locaux devaient passer à un financement à la T2A dès le 1er janvier 2010 pour leur activité de médecine. Cette réforme a été reportée à trois reprises et devrait intervenir en principe en 2015380. Le secteur des soins de suite et de réadaptation devrait quant à lui basculer en T2A en 2016 comme pour l’ensemble des établissements exerçant cette activité.
 
@@ -7182,7 +6847,6 @@ Différents facteurs expliquent cette incidence très forte d’un changement de
 \380. La loi de financement pour la sécurité sociale (LFSS) 2010 a repoussé l’échéance au 1er janvier 2012, puis celle pour 2012 au 1er mars 2013. Enfin, la LFSS pour 2013 a fixé une nouvelle échéance au 1er mars 2015. 381. À partir du modèle transitoire de valorisation de l’activité (IVA). Le modèle définitif est en cours de construction. Les résultats réels pourraient donc varier dans un sens plus favorable à ces établissements si notamment la lourdeur des prises en charge ou les contraintes inhérentes aux missions spécifiques exercées par certains d’entre eux étaient bien prises en compte dans l’outil de tarification.
 
 <!-- p. 327 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7196,12 +6860,9 @@ En effet, selon une étude portant sur 241 établissements, seuls 49 ont une cap
 
 <!-- p. 328 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
-
-###### Tableau n° 72 : répartition des anciens hôpitaux locaux selon leur capacité en médecine
 
 <!-- tableau id=p328-t213 pages=328 -->
-Tableau n° 72 : répartition des anciens hôpitaux locaux selon leur capacité en médecine
+- **Titre** : Tableau n° 72 : répartition des anciens hôpitaux locaux selon leur capacité en médecine
 
 | Lits de médecine | Nombre d’hôpitaux locaux | Répartition |
 | --- | --- | --- |
@@ -7215,9 +6876,9 @@ Tableau n° 72 : répartition des anciens hôpitaux locaux selon leur capacité 
 | 40<50 | 5 | 2,1 % |
 | 50<60 | 1 | 0,4 % |
 | Total | 241 | 100 % |
-<!-- /tableau -->
 
-Source :   association nationale des hôpitaux locaux octobre 2010
+- **Source** : association nationale des hôpitaux locaux octobre 2010
+<!-- /tableau -->
 
 b)  Une réforme aux conséquences anticipées
 
@@ -7232,7 +6893,6 @@ Certaines agences régionales de santé ont introduit des seuils d’activité p
 Ainsi, en région Lorraine est notamment envisagée la restructuration des services dont la capacité totale en lits de médecine est inférieure à 30 lits par un repositionnement en tant que services de proximité pour répondre aux besoins de la population au-delà du champ hospitalier (consultation avancées, maison médicale de garde, …), en lien avec les partenaires des champs médico-social et ambulatoire.
 
 <!-- p. 329 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7254,7 +6914,6 @@ Les anciens hôpitaux locaux ne sauraient rester par principe à l’écart de l
 
 <!-- p. 330 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Pour autant, une partie d’entre eux peut apporter une contribution utile à l’organisation de l’offre de soins de proximité. Ils offrent en effet un type de prise en charge qui s’inscrivent en cohérence avec les préconisations formulées par le Haut Conseil pour l’avenir de l’assurance maladie383 selon lequel il est préférable que les populations plus fragiles évitent autant que possible le passage par les urgences ou les grands établissements de santé. Ils proposent en effet une médecine de proximité, spécialisée dans la prise en charge des personnes âgées, qui développe des liens privilégiés avec la médecine de ville et qui allie prise en charge sanitaire et médico-sociale dans la logique d’un parcours de soins articulé.
 
@@ -7275,7 +6934,6 @@ En raison de leur mode de fonctionnement particulier, reposant majoritairement s
 Les médecins généralistes en exercice au 1er janvier 2012 étaient au nombre de 101 896384. Parmi eux, 41 % avaient plus de 55 ans. Seulement 14 290 médecins généralistes exercent dans des communes rurales ou des unités urbaines de moins de 5 000 habitants. Dans ces territoires, où l’on trouve bon nombre des anciens hôpitaux locaux, la 383 . Note d’avril 2010 du Haut Conseil pour l’avenir de l’assurance maladie - « Vieillissement, longévité et assurance maladie ». 384. Source : DREES série stat n° 167 : Les médecins en exercice au 1er janvier 2012.
 
 <!-- p. 331 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7285,10 +6943,8 @@ proportion de praticiens ayant atteint ou dépassé l’âge de 55 ans y est él
 
 Le tableau ci-dessous présente les départements où la proportion de médecins généralistes d’exercice libéral ou mixte de 55 ans et plus est la plus importante. Il permet de préfigurer l’impact à court terme des départs en retraite, s’ils ne sont pas remplacés, sur le fonctionnement des hôpitaux locaux qui y sont implantés.
 
-###### Tableau n° 73 : départements dans lesquels les médecins généralistes de plus de 55 ans sont majoritaires
-
 <!-- tableau id=p331-t321 pages=331 -->
-Tableau n° 73 :  départements dans lesquels les médecins généralistes de plus de 55 ans sont majoritaires
+- **Titre** : Tableau n° 73 :  départements dans lesquels les médecins généralistes de plus de 55 ans sont majoritaires
 
 | Départements | Médecins généralistes âgés de + de 55 ans | Nombre d’hôpitaux locaux |
 | --- | --- | --- |
@@ -7300,9 +6956,9 @@ Tableau n° 73 :  départements dans lesquels les médecins généralistes de pl
 | Vosges | 54 % | 11 |
 | Pyrénées Orientales | 51 % | 1 |
 | TOTAL |  | 36 (soit 10 % du total) |
-<!-- /tableau -->
 
-Source :  Conseil national de l’ordre des médecins 2011 et Cour des comptes
+- **Source** : Conseil national de l’ordre des médecins 2011 et Cour des comptes
+<!-- /tableau -->
 
 Comme la Cour l’a souligné en 2011, la croissance attendue de la démographie médicale à partir de 2020 ne résoudra pas spontanément les inégalités de répartition territoriale des médecins libéraux au détriment en particulier des zones rurales. Seul un médecin sur dix s’établit en exercice libéral (hors remplaçants) à la sortie de ses études et les généralistes sont devenus minoritaires dans l’effectif total des médecins libéraux.
 
@@ -7310,7 +6966,6 @@ L’exercice en hôpital local n’est par ailleurs pas dépourvu de contraintes
 
 <!-- p. 332 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Or un travail croissant est requis pour répondre à l’ensemble des contraintes de fonctionnement qui s’imposent aux anciens hôpitaux locaux à l’identique de tous les établissements publics quelle que modeste que soit leur taille386. Dès lors, l’emploi de praticiens hospitaliers finit par s’avérer incontournable.
 
@@ -7323,7 +6978,6 @@ A contrario, les anciens hôpitaux locaux peuvent constituer un point d’ancrag
 \385. Cour des comptes, Rapport public annuel 2013 : Tome I, chapitre 3 : le médecin traitant et le parcours de soins coordonnés : une réforme inaboutie, La Documentation française, février 2013, p. 187-218, disponible sur www.ccomptes.fr. 386. Notamment, développement des règles d’hygiène et de sécurité des soins qui suppose la constitution d'une équipe opérationnelle d’hygiène dans chaque établissement ; respect de la démarche de certification par la Haute Autorité de santé qui demande un investissement important pour des équipes médicales et soignantes réduites ; superposition de commissions : conseil de surveillance, directoire, commission médicale d’établissement, commission des relations avec les usagers et de la qualité de la prise en charge, etc.
 
 <!-- p. 333 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7337,7 +6991,6 @@ Note de lecture : les zones de couleur représentent le nombre d’ETP de médec
 
 <!-- p. 334 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Cette approche, nouvelle, confirme, ainsi que la Cour le soulignait en 2011 dans son analyse précitée sur la répartition territoriale des médecins libéraux, qu’il est indispensable de considérer les inégalités à un niveau plus fin que les régions sous peine d’avoir une vision faussée. Elle montre par ailleurs clairement que dans un certain nombre de départements, l’hôpital local est ainsi situé au sein d’une zone de faible accessibilité médicale : c’est le cas, notamment, en Ardèche, Aude, Corrèze, Haute-Loire, Lozère, Haute-Marne, Saône et Loire…
 
@@ -7352,7 +7005,6 @@ Pour remédier à la pénurie médicale, la constitution d’une maison de sant�
 Elles peuvent en effet apporter une réponse à la désaffection des jeunes praticiens pour la médecine générale et à la désertification médicale. On perçoit l’intérêt pour les établissements d’une telle collaboration qui fixe un potentiel médical et paramédical sur le territoire, voire attire de nouveaux praticiens.
 
 <!-- p. 335 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7376,7 +7028,6 @@ Les intérêts des divers protagonistes ne sont de fait pas systématiquement co
 
 <!-- p. 336 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 motiver et mobiliser les professionnels de santé, tantôt ces derniers prennent des initiatives avec d’autres partenaires (notamment en fonction de projets immobiliers proposés par les communes).
 
@@ -7395,7 +7046,6 @@ La circulaire du 28 mai 2003, élaboré à l’occasion de la révision des sch�
 En 2007, les hôpitaux locaux ont été invités à intégrer les filières gériatriques hospitalières en amont et en aval des plateaux techniques gériatriques.
 
 <!-- p. 337 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7413,7 +7063,6 @@ Le « pacte territoire-santé », plan global de lutte contre les déserts médi
 
 <!-- p. 338 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 2013, deux cents praticiens territoriaux de médecine générale 390 devraient s'installer dans les territoires isolés. Au printemps 2013, les ARS ont initié des concertations régionales visant à définir les mesures les plus adaptées au contexte local. Les propositions qui en seront issues doivent être intégrées dès cette année dans un pacte régional territoire santé.
 
@@ -7432,7 +7081,6 @@ Par ailleurs, les établissements doivent être appréhendés dans la totalité 
 \390. Ce statut, introduit dans le code de la santé publique par la loi de financement de la sécurité sociale 2013, prévoit une rémunération complémentaire aux revenus tirés de l’activité libérale. 391 . Pour l’ensemble des établissements de santé, deux dates de basculement différentes sont prévues pour les activités de médecine, chirurgie, obstétrique (2015) et celles de soins de suite et de réadaptation (2016).
 
 <!-- p. 339 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’AVENIR DES HÔPITAUX LOCAUX
 
@@ -7450,7 +7098,6 @@ Faire valoir ces atouts spécifiques au bénéfice de certains territoires fragi
 
 <!-- p. 340 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La Cour formule les recommandations suivantes :
 
@@ -7461,21 +7108,18 @@ La Cour formule les recommandations suivantes :
 \46. inciter à l’adossement aux hôpitaux locaux de maisons de santé pluridisciplinaires ou maisons médicales de garde, en y conditionnant l’attribution des aides financières prévues pour développer ce mode de prise en charge coordonnée.
 
 <!-- p. 341 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # TROISIÈME PARTIE
 
 # L’EFFICIENCE DU SYSTÈME DE SOINS
 
 <!-- p. 343 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre XII
 
 # La permanence des soins
 
 <!-- p. 345 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7495,7 +7139,6 @@ L’enquête conduite par la Cour392, centrée principalement sur la permanence 
 
 <!-- p. 346 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Une organisation durablement fragilisée
 
@@ -7514,7 +7157,6 @@ Ce sont désormais les agences régionales de santé (ARS) qui encadrent l’org
 \393. Il s’agit de la loi de financement de la sécurité sociale du 20 décembre 2002 et de la loi portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires (HPST) du 21 juillet 2009. 394. Ces textes ont notamment défini avec précision les horaires de la permanence des soins : les nuits entre 20h et 8h, les dimanches et jours fériés, les lundis veille de jour férié, les vendredis et samedis lendemain de jour férié, les samedis après-midi de façon optionnelle. 395. Elles se sont substituées dans la quasi-totalité de leurs attributions aux préfets de département depuis la loi HPST de 2009.
 
 <!-- p. 347 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7532,7 +7174,6 @@ Pour prendre en charge et adapter les forfaits à la diversité des situations l
 
 <!-- p. 348 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### La permanence des soins en établissements de santé
 
@@ -7553,7 +7194,6 @@ Dès 2003400, le système des gardes des transports sanitaires était modifié, 
 \400. Loi de financement de la sécurité sociale pour 2003, décret et arrêté du 23 juillet 2003 relatif à l'organisation de la garde départementale assurant la permanence du transport sanitaire.
 
 <!-- p. 349 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7581,7 +7221,6 @@ Si ces évolutions ne remettent pas encore en question, dans la majorité des ca
 
 <!-- p. 350 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 garde, on constate cependant déjà, dans un nombre croissant de régions, l’apparition de « zones blanches », où la permanence des soins n’est plus assurée. Dans l’Yonne, par exemple, seuls 89 des 298 médecins généralistes, soit moins de 30 %, participent aux tours de permanence : les tableaux de garde ne sont donc pas remplis. D’après une étude de l’ARS, un médecin n’y était disponible, en 2011, que dans 61 % des cas le week-end, 57 % des cas en première partie de nuit et 45 % des cas en nuit profonde. Ailleurs, des « zones grises » où les moyens affichés ne sont pas toujours effectivement disponibles, sont également signalées.
 
@@ -7596,7 +7235,6 @@ Les pratiques inégales des conseils départementaux de l’ordre des médecins 
 [^402]: 402 . En 2004 les préfets avaient utilisés leur pouvoir de réquisition dans 44 départements, mais cela n’a été le cas que dans seulement 19 en 2011.
 
 <!-- p. 351 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7624,7 +7262,6 @@ Les statistiques de la CNAMTS indiquent que près de 40 %404 des actes médicaux
 
 <!-- p. 352 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 En outre, les réponses apportées par la régulation libérale, bien que marquées par la prépondérance du conseil téléphonique, sont variables d’un département à l’autre. Elles témoignent de modes de fonctionnement hétérogènes, propres à la composante libérale des centres de régulation ou liés aux conditions de collaboration entre cette dernière et le SAMU qui l’héberge. Deux lignes de réponse distinctes, l’une constituée des médecins libéraux, l’autre des urgentistes de l’hôpital, coexistent souvent sans communication suffisante. En dépit des recommandations de la Haute Autorité de santé, il n’y a pas toujours un protocole commun permettant de traiter les appels.
 
@@ -7637,7 +7274,6 @@ Le suivi de la régulation, la vérification d’une mise en œuvre adaptée des
 Quant aux mutualisations, qui peuvent être la réponse à plusieurs de ces difficultés, elles ne se mettent en place que lentement. 405. Agence des systèmes d’information partagés de santé, 2010, « Le renforcement des centres 15, bilan et préconisations » et Margedan, « Rapport relatif à la modernisation des SAMU ». 406. Cinq centres ont des pannes bloquantes tous les mois, 26 seulement n’en ont jamais. 407. Selon la DGOS, un projet national de modernisation du fonctionnement des SAMU initié par le ministère devrait répondre à ces dysfonctionnements.
 
 <!-- p. 353 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7659,7 +7295,6 @@ Si la règlementation n’a pas cherché à établir un cadre de référence com
 
 <!-- p. 354 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le fonctionnement concret de cette interconnexion n’a au demeurant jamais été expertisé de façon indépendante. Une enquête de SAMU-Urgences de France tendrait à montrer que la garantie d’un délai court d’intervention ou même de l’existence d’une réaction, dans tous les cas, de SOS médecins n’est pas toujours apportée. Ses résultats sont toutefois contestés par SOS médecins.
 
@@ -7676,7 +7311,6 @@ Une étude réalisée spécifiquement par la CNAMTS à la demande de la Cour per
 \409. Dernière année d’existence du système antérieur de gardes obligatoires pour les médecins mais non rémunérées.
 
 <!-- p. 355 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7685,7 +7319,7 @@ LA PERMANENCE DES SOINS
 ###### Tableau n° 74 : évolution des dépenses de permanence des soins pour la France entière
 
 <!-- tableau id=p355-t213 pages=355 -->
-En M€
+- **Titre** : En M€
 
 |  | Année |  | 2001 |  | 2003 |  | 2005 |  | 2006 |  | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7701,9 +7335,9 @@ En M€
 | › | Sorties remboursées | n.d. |  | n.d. |  | 21,1 |  | 23,4 |  | 34,6 |  |
 | › | Total transports | n.d. |  | n.d. |  | 164,5 |  | 168,0 |  | 181,5 |  |
 | Total général |  |  | n.d. |  | n.d. |  | 473,2 |  | 557,8 |  | 629,5 |
-<!-- /tableau -->
 
-Source :  caisse nationale d’assurance maladie des travailleurs salariés
+- **Source** : caisse nationale d’assurance maladie des travailleurs salariés
+<!-- /tableau -->
 
 Les dépenses hors transports sanitaires ont ainsi doublé en une décennie. Si l’on ajoute les dépenses de garde des transports sanitaires et si l’on tient compte du doublement décidé en 2012 des forfaits pharmaceutiques, on peut estimer que les dépenses totales ont quasiment triplé entre 2001 et 2012, passant d’environ 250 M€ à près de 700 M€. Cette considérable augmentation est intervenue alors même que l’activité a baissé entre ces deux dates, diminuant de 7,34 à 5,3 millions d’actes (consultations et visites). Ces dépenses ne prennent en compte ni celles résultant de la participation des urgences à la PDSA, ni celles concernant la PDSES.
 
@@ -7711,7 +7345,6 @@ Les dépenses hors transports sanitaires ont ainsi doublé en une décennie. Si 
 
 <!-- p. 356 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### B – Les facteurs explicatifs : les revalorisations tarifaires et une insuffisante efficience
 
@@ -7730,7 +7363,6 @@ Le nombre de secteurs de permanence des soins demeure élevé, et surtout très 
 Cette situation entraîne le maintien de nombreux tours de garde qui ont parfois du mal à être remplis et qui pèsent sur les finances de l’assurance maladie. Ainsi, pendant la « nuit profonde », mais parfois aussi en première partie de nuit, la rareté des demandes de soin fait ressortir, dans de nombreux secteurs, le coût de revient de l’acte à des niveaux très élevés. À titre d’exemple, dans le secteur du Grand Lucé, dans la Sarthe, où durant toute l’année 2009, il n’y a eu que dix actes en « nuit profonde » (deux consultations et huit visites), les coûts qui en résultent pour l’assurance maladie se sont élevés à 3 723 € par
 
 <!-- p. 357 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7752,14 +7384,11 @@ Les résultats de cette comparaison ne prétendent pas à l’exhaustivité, pui
 
 <!-- p. 358 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 médecins est présent par rapport à celles où il ne l’est pas, comme le montre le tableau ci-après, qui rejoint les constatations faites dans certaines régions visitées par la Cour.
 
-###### Tableau n° 75 : actes et dépenses de permanence des soins ambulatoire pour quatre communes où SOS médecins est présent et quatre communes où elle ne l’est pas413
-
 <!-- tableau id=p358-t264 pages=358 -->
-Tableau n° 75 : actes et dépenses de permanence des soins ambulatoire pour quatre communes où SOS médecins est présent et quatre communes où elle ne l’est pas413
+- **Titre** : Tableau n° 75 : actes et dépenses de permanence des soins ambulatoire pour quatre communes où SOS médecins est présent et quatre communes où elle ne l’est pas413
 
 | Commune | Population municipale (x 1000) | Nombre d’actes (consultations, visites, régulées et non régulées) réalisés pendant la PDS (x 1000) | Dépenses associées (x 1000 €) | Nombre d’actes par habitant | Dépense par habitant (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -7773,16 +7402,15 @@ Tableau n° 75 : actes et dépenses de permanence des soins ambulatoire pour qua
 | Metz | 122 | 10,7 | 503 | 0,09 | 4 |
 | Le Mans | 142 | 10,3 | 431 | 0,07 | 3 |
 | Communes sans association SOS médecins reconnue | 588 | 48,7 | 2 128 | 0,08 | 4 |
-<!-- /tableau -->
 
-Source :  caisse nationale d’assurance maladie des travailleurs salariés
+- **Source** : caisse nationale d’assurance maladie des travailleurs salariés
+<!-- /tableau -->
 
 Cette seule approche par les coûts directs est cependant insuffisante, car le service apporté par SOS médecins, qui est susceptible de répondre à des demandes urgentes, peut conduire, dans les zones où il s’exerce, à diminuer le recours aux autres dispositifs concourant à la prise en charge : urgences, transports sanitaires, services mobiles d’urgence et de réanimation (SMUR), pompiers. Des études complémentaires devraient donc être menées pour comparer, de la même façon, le coût et l’activité de ces derniers dans les agglomérations où SOS médecins est présent et dans celles où il ne l’est pas. L’insuffisance des données actuellement disponibles, en particulier sur l’activité des urgences, mais aussi des transports sanitaires, aux horaires de la PDSA, n’ont permis à la
 
 [^413]: 413 . Ce tableau ne tient pas compte des dépenses de régulation, au demeurant modérées par rapport à celles d’effection (en particulier, les dépenses totales de forfait de régulation ne se montent qu’à 10% des dépenses directes d’effection, d’après les statistiques de la CNAMTS). Les colonnes 3 et 4 correspondent aux actes de PDSA consommés par les bénéficiaires de chacune des villes mentionnées et non pas aux actes réalisés par les omnipraticiens de ces zones.
 
 <!-- p. 359 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7806,7 +7434,6 @@ La détermination de la proportion de ces passages qui relève de la PDSA par ra
 
 <!-- p. 360 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 signifierait que tous les passages sont justifiés. Pour de nombreux généralistes, au contraire, une proportion considérable des passages aux urgences est inutile et devrait revenir vers le système libéral, moins onéreux en règle générale et bien placé pour déterminer si un passage à l’hôpital est indispensable.
 
@@ -7827,7 +7454,6 @@ Un meilleur déploiement de la PDSA sur le terrain exige un effort d’adaptatio
 Ces pistes ont déjà été en partie suivies, quoiqu’insuffisamment et inégalement. La forte implication des ARS dans la rédaction des nouveaux cahiers des charges a depuis peu accéléré le mouvement. Elles doivent être approfondies et étendues.
 
 <!-- p. 361 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7851,7 +7477,6 @@ Cette forme d’organisation présente beaucoup d’avantages par rapport à la 
 
 <!-- p. 362 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 point fixe permet une articulation avec les autres maillons du dispositif de santé. Elles peuvent également jouer un rôle lors d’événements exceptionnels (pandémies par exemple).
 
@@ -7872,7 +7497,6 @@ Les pouvoirs nouveaux d’organisation des ARS ont été jusqu’ici strictement
 \418. Le fonds d’intervention pour la qualité et la coordination des soins (FIQCS) puis le fonds d’aide à la qualité des soins de ville (FAQSV).
 
 <!-- p. 363 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7892,7 +7516,6 @@ La préoccupation d’une meilleure articulation de la PDSA avec les établissem
 
 <!-- p. 364 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 a)  L’organisation de l’accès aux urgences
 
@@ -7911,7 +7534,6 @@ Ce tarif, qui fait ressortir la somme du forfait annuel et du tarif par passage 
 \420. Sauf dans le cas d’une très faible activité, comme dans les exemples de nuit profonde cités supra.
 
 <!-- p. 365 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7935,7 +7557,6 @@ Les réformes qui se sont succédé à partir de 2002 se sont traduites, pour la
 
 <!-- p. 366 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 À cette modification profonde du fonctionnement du système, qui a fait disparaître les listes de médecins de garde qui étaient publiées dans la presse locale, n’a pas correspondu une communication claire et globale. C’est elle qui doit être conduite à présent.
 
@@ -7950,7 +7571,6 @@ Enfin, la régulation médicale organisée par le SAMU et les médecins libérau
 L’accès à la pharmacie de garde n’est pas non plus aisé. Le système traditionnel des affichettes posées sur la vitrine de l’officine connait des défaillances. Les modalités d’accès protégé, via la police ou la gendarmerie, ne sont pas toujours comprises. Les systèmes de renseignement par téléphone ou internet ne sont ni universels, ni gratuits.
 
 <!-- p. 367 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -7972,7 +7592,6 @@ Le mouvement de déconcentration renforcé par la loi HPST a été largement mis
 
 <!-- p. 368 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Ces évolutions font cependant également apparaître la nécessité de recentrer, en contrepartie, l’action du ministère de la santé pour une régulation plus efficace et plus exigeante du dispositif.
 
@@ -7993,7 +7612,6 @@ Cette situation réduit la portée de la stabilisation globale des dépenses pui
 \425. Ce montant se décompose en une astreinte fixe de 450 € et d’une garantie de paiement d’actes, réalisés ou non, pour le solde.
 
 <!-- p. 369 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -8017,7 +7635,6 @@ Il doit renforcer la surveillance du système, en détectant rapidement les dér
 
 <!-- p. 370 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 telle ou telle région427 ; il lui revient encore, par la production ou la commande d’études spécifiques, de contribuer à une meilleure connaissance des moyens mis en œuvre lorsque, comme le montrent les exemples des urgences et des associations de permanence des soins, l’ignorance des coûts et des conditions de bonne utilisation porte préjudice à leur bonne organisation ; il aurait enfin avantage à développer l’étalonnage des moyens d’intervention, notamment lorsqu’ils sont nouveaux, à diffuser les bonnes pratiques et à fournir un cadre à l’évaluation des dispositifs locaux qui permette la comparabilité des travaux menés à ce titre par les agences régionales de santé. __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -8032,7 +7649,6 @@ Mais les choix faits à l’occasion de l’élaboration des nouveaux cahiers de
 La mauvaise répartition des enveloppes régionales, la persistance de règles différentes régissant les secteurs des transports sanitaires et des pharmacies, l’insuffisante précision du cadre appliqué aux associations de permanence des soins, la survivance de mécanismes trop lourds pour déclencher les réquisitions, l’articulation trop faible entre la médecine 427. L’expérimentation menée en Pays de la Loire, intéressante par certains aspects, pourrait aboutir à un accroissement de près de 30 % des dépenses si aucune mesure n’est prise pour les contenir, car la réduction de l’activité constatée s’est faite au prix d’une augmentation considérable des tarifs.
 
 <!-- p. 371 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PERMANENCE DES SOINS
 
@@ -8057,14 +7673,12 @@ La Cour formule les recommandations suivantes :
 \51. engager une action vigoureuse d’information et de sensibilisation du public aux nouveaux modes d’organisation de la permanence des soins.
 
 <!-- p. 373 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre XIII
 
 # Les dépenses de biologie médicale
 
 <!-- p. 375 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8084,7 +7698,6 @@ La Cour a toutefois constaté 431 que les dépenses de biologie médicale restai
 
 <!-- p. 376 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Des dépenses non maîtrisées
 
@@ -8103,7 +7716,6 @@ En l’absence d’un suivi régulier des dépenses de biologie médicale hospit
 Le montant des dépenses calculé par l’ATIH à partir des données comptables des hôpitaux correspond à un coût complet comprenant les dépenses de personnels médicaux et non médicaux rattachés aux unités fonctionnelles des laboratoires, les dépenses à caractère médical, les dépenses de logistique imputables aux laboratoires et les charges d’amortissement et de provision. Les dépenses retracées au titre de l’année
 
 <!-- p. 377 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8129,7 +7741,6 @@ Un examen de biologie médicale se déroule en trois phases : la phase pré-anal
 
 <!-- p. 378 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le remboursement d’un examen par l’assurance-maladie est subordonné à son inscription à la nomenclature des actes de biologie médicale. Celle-ci comprend environ 1 000 actes répartis en 18 chapitres. Chaque acte est défini par un code, un libellé, un coefficient, et diverses conditions de prise en charge, qui peuvent être de nature médicale ou technique.
 
@@ -8144,7 +7755,6 @@ Le secteur reste toutefois très insuffisamment suivi pour permettre une analyse
 \433. Selon la consommation de soins et biens médicaux retracés dans les comptes nationaux de la santé.
 
 <!-- p. 379 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8166,7 +7776,6 @@ Les comparaisons internationales sont pour la plupart anciennes et incomplètes.
 
 <!-- p. 380 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 d’honoraires, serait, selon la CNAMTS, en France 10 fois plus élevé que celui de l’Allemagne435.
 
@@ -8185,7 +7794,6 @@ De même, certains déterminants de la dépense restent insuffisamment explorés
 \435. Propositions de l’assurance maladie sur les charges et produits pour l’année 2011, juillet 2010. 436. Inspection générale des affaires sociales, La biologie libérale en France : bilan et perspectives, avril 2006. Selon ce rapport, les revenus des biologistes variaient en 2004, suivant les sources et les périmètres traités, de 140 000 € par an selon leur caisse d’assurance maladie de rattachement à 194 000 € pour un échantillon de l’union nationale des associations agréées correspondant à des biologistes déclarant des revenus non commerciaux.
 
 <!-- p. 381 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8243,7 +7851,6 @@ Les comptes annuels de la santé donnent une autre illustration de cette progres
 
 <!-- p. 382 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les dépenses de biologie sont pour l’essentiel concentrées sur un petit nombre d’actes : sur environ mille actes figurant à la nomenclature, les vingt premiers en montant remboursable représentent en 2011 un peu plus de la moitié (50,2 %) des dépenses de biologie médicale. À eux seuls, les cinq premiers examens représentent près du quart des dépenses : il s’agit de la numération formule sanguine (9,4 % des dépenses), de l’exploration d’une anomalie lipidique, de l’exploration microbiologique urinaire, des dosages de la thyréostimuline et du dosage de la vitamine D.
 
@@ -8256,7 +7863,6 @@ Cette dernière les prend au total en charge à hauteur de 69,7 %, 25,3 % étant
 L’augmentation des dépenses remboursées par l’assurance maladie a été particulièrement importante au début des années 2000 (plus de 7,3 % en euros constants), puis s’est nettement ralentie en euros constants à partir de 2004 pour atteindre 2,9 Md€ en 2012 pour le régime général et 3,43 Md€ pour l’ensemble des régimes d’assurance maladie.
 
 <!-- p. 383 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8265,7 +7871,7 @@ LES DÉPENSES DE BIOLOGIE MÉDICALE
 ###### Tableau n° 76 : évolution du montant remboursé d’actes en biologie (régime général France métropolitaine et hors sections mutualistes)437
 
 <!-- tableau id=p383-t215 pages=383 -->
-En Md€
+- **Titre** : En Md€
 
 | Années | Montant438 | Evolution en euros courants | Evolution en euros constants |
 | --- | --- | --- | --- |
@@ -8282,9 +7888,9 @@ En Md€
 | › 2010 | 2,46 | 2,5 % | 1,0 % |
 | › 2011 | 2,51 | 1,9 % | -0,2 % |
 | 2012 | 2,49 | -0,9 % | -2,9 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après données Biolam, INSEE, commission des comptes de la sécurité sociale.
+- **Source** : Cour des comptes d’après données Biolam, INSEE, commission des comptes de la sécurité sociale.
+<!-- /tableau -->
 
 L’union nationale des caisses d’assurance-maladie (UNCAM) a pratiqué depuis 2006 une politique annuelle de baisse du coefficient de certains actes qui a permis de maintenir l’augmentation des dépenses en-deçà de celle du nombre d’actes. En 2012, la conjonction d’une moindre progression des volumes d’une part et de la mise en œuvre d’un nouveau train de baisse de tarifs d’autre part, a entraîné une légère diminution en valeur absolue du montant des dépenses remboursées par rapport à l’année précédente.
 
@@ -8294,7 +7900,6 @@ Cette baisse semble toutefois de nature essentiellement conjoncturelle. En effet
 
 <!-- p. 384 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 diagnostics. Le développement de la médecine prédictive439, les perspec-tives offertes par certains secteurs comme la biologie moléculaire, le vieillissement de la population sont autant de facteurs qui pèsent et vont peser sur les évolutions à venir susceptibles de renforcer cette place.
 
@@ -8315,7 +7920,6 @@ L’ordonnance de 2010 prévoyait que tous les laboratoires, libéraux et hospit
 [^439]: 439 . La médecine prédictive désigne les capacités nouvelles de la médecine, et notamment de la génétique, à déterminer la probabilité pour un individu de développer une maladie donnée. 440. Intitulée « NF EN ISO 15189 ».
 
 <!-- p. 385 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8335,7 +7939,6 @@ Toutefois, à la fin de l’année 2012, seuls 206 laboratoires étaient déjà 
 
 <!-- p. 386 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 demandes d’accréditation, seuls 80 % des laboratoires privés et 90 % des laboratoires publics avaient déposé dans les délais leur dossier d’engagement dans la procédure.
 
@@ -8352,7 +7955,6 @@ Les laboratoires qui ne répondront pas aux conditions d’entrée dans la déma
 Avant l’introduction de la réforme de la biologie médicale, la situation française se caractérisait par un morcellement considérable de
 
 <!-- p. 387 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8364,17 +7966,15 @@ La réforme de 2010 a eu parmi ses objectifs de favoriser les regroupements. De 
 
 Cette réorganisation n’a toutefois pas encore débouché sur une véritable restructuration du réseau. Les laboratoires de moins de 5 M€ de chiffre d’affaires conservaient encore 36 % de parts de marché en 2011. Surtout, ce regroupement touche essentiellement aux structures juridiques et ne se traduit pas, à l’heure actuelle, par une diminution du nombre de sites. Au contraire, selon les statistiques de la CNAMTS, le nombre de ceux-ci reste stable et a même légèrement augmenté depuis 2008.
 
-###### Tableau n° 77 : nombre de sites de laboratoires privés
-
 <!-- tableau id=p387-t448 pages=387 -->
-Tableau n° 77 : nombre de sites de laboratoires privés
+- **Titre** : Tableau n° 77 : nombre de sites de laboratoires privés
 
 | 1995 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3 745 | 3 800 | 3 742 | 3 724 | 3 698 | 3 671 | 3 633 | 3 630 | 3 602 | 3 602 | 3 611 | 3 614 | 3 625 |
-<!-- /tableau -->
 
-Source :  caisse nationale d’assurance maladie des travailleurs salariés
+- **Source** : caisse nationale d’assurance maladie des travailleurs salariés
+<!-- /tableau -->
 
 Selon la direction de la sécurité sociale, si la phase analytique des examens a été largement automatisée, ce qui a permis d’améliorer la rentabilité, les phases pré et post-analytiques n’ont pour leur part pas été optimisées. La part des frais de personnel dans le chiffre d’affaires a augmenté, passant de 43 % en 2005 à 47,1 % en 2012. Selon un syndicat professionnel, chaque site emploierait ainsi en moyenne dix personnes.
 
@@ -8386,7 +7986,6 @@ L’ordonnance de 2010 prévoit qu’il ne doit subsister qu’un laboratoire pa
 
 <!-- p. 388 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La restructuration de l’offre peut s’appuyer sur des coopérations inter-hospitalières dans le cadre d’une organisation de la biologie hospitalière « de territoire ». L’outil privilégié par la réforme en est le groupement de coopération sanitaire, qui peut soit mutualiser les moyens de plusieurs laboratoires restant juridiquement distincts, soit emporter la constitution d’un laboratoire inter-hospitalier unique.
 
@@ -8405,7 +8004,6 @@ Cette situation a fortement entravé la mise en œuvre des nouvelles disposition
 \445. Les hospices civils de Lyon et l’Assistance publique-hôpitaux de Marseille ont toutefois fait le choix de n’avoir chacun qu’un seul laboratoire multi-sites.
 
 <!-- p. 389 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8429,7 +8027,6 @@ La portée du volet biologie des SROS reste en tout état de cause limitée dans
 
 <!-- p. 390 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 b)  Des pouvoirs de régulation difficiles à utiliser
 
@@ -8448,7 +8045,6 @@ La réorganisation de la biologie médicale, ainsi encore largement inaboutie, n
 Au regard de l’évolution des dépenses de biologie médicale au cours des années 2000, la mise en place d’actions tarifaires visant à maîtriser leur progression a été tardive.
 
 <!-- p. 391 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8466,7 +8062,6 @@ Par ailleurs, les diminutions de cotation ont été tempérées par des mesures 
 
 <!-- p. 392 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 2 – Une action trop peu déterminée sur les prescriptions
 
@@ -8481,7 +8076,6 @@ Le temps de réaction par rapport à la constatation de certaines dérives de pr
 \449. MORNEX, René. Améliorer la pertinence des stratégies médicales. Académie nationale de médecine, 8 avril 2013. 450. La HAS distingue les « recommandations de bonne pratique » qui déclinent l’ensemble des interventions diagnostiques ou thérapeutiques à envisager pour une pathologie et les « recommandations de bon usage » qui sont centrées sur un acte ou un produit de santé. 451. Dosage d’hormones thyroïdiennes en 2008, examens lipidiques et marqueurs pancréatiques en 2010, marqueurs cardiaques en 2011.
 
 <!-- p. 393 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8501,7 +8095,6 @@ La maîtrise des volumes nécessite en conséquence un encadrement plus rigoureu
 
 <!-- p. 394 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 L’action de maîtrise médicalisée sur le diagnostic de la pancréatite aiguë en donne un exemple, qui malgré les lenteurs des procédures, devrait être plus systématiquement suivi. Dès 2001, il avait été préconisé de remplacer le dosage de l’amylasémie par celui de la lipasémie. Devant la persistance des prescriptions de dosage de l’amylasémie, une fiche de bon usage a été rédigée par la HAS en 2009. La nomenclature des actes a été finalement modifiée en janvier 2010 : les cotations des dosages de l’amylasémie et de la lipasémie ne sont plus cumulables, et en cas de prescription combinée ou de prescription de l’amylasémie seule, le biologiste doit réaliser en lieu et place le dosage de la lipasémie.
 
@@ -8514,7 +8107,6 @@ Dans le secteur hospitalier, les établissements ont tout intérêt à maîtrise
 La prescription connectée ne permet certes pas en soi de réduire le volume d’actes, mais elle facilite une approche plus intégrée des soins et le développement d’actions sur la pertinence des prescriptions (tableaux de bord, actions ciblées sur certains services gros consommateurs,
 
 <!-- p. 395 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8536,7 +8128,6 @@ Elles concernaient quatre instruments : un accord de bon usage des soins, des co
 
 <!-- p. 396 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les contrats de bonne pratique et les contrats de santé publique ont pris fin au 31 décembre 2012. Faute de base juridique, aucun nouveau dispositif n’a été élaboré.
 
@@ -8555,7 +8146,6 @@ Le besoin est pourtant important. La maîtrise des dépenses de biologie dépend
 Le défaut d’adaptation de la nomenclature est illustré par l’importance prise par les actes hors nomenclature, ou « BHN ». Ces derniers correspondent théoriquement à des actes innovants en cours de validation : ils concernent avant tout l’activité hospitalière, même si la phase analytique peut être conduite par des laboratoires privés. Or, le recueil des actes hors nomenclature contient à l’heure actuelle près de 1 600 actes, de nature très hétérogène, y compris des actes devenus de pratique courante. Il apparaît indispensable de revoir ce référentiel et de le recentrer sur sa vocation première. La direction générale de l’offre de
 
 <!-- p. 397 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8579,7 +8169,6 @@ Enfin, le nouveau cadre conventionnel doit permettre d’intensifier les adaptat
 
 <!-- p. 398 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Le coût du B à l’hôpital et le prix du B en soins de ville
 
@@ -8596,7 +8185,6 @@ Sur la base du nombre de B constaté en 2012, une baisse d’au moins 0,02 € p
 \454. Ce référentiel est maintenu par le CHU d’Angers avec la participation d’environ 80 établissements de santé.
 
 <!-- p. 399 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE
 
@@ -8616,7 +8204,6 @@ Ces différentes actions supposent, en milieu hospitalier, un pilotage beaucoup 
 
 <!-- p. 400 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La Cour formule les recommandations suivantes :
 
@@ -8633,14 +8220,12 @@ La Cour formule les recommandations suivantes :
 \57. relancer la procédure de révision de la nomenclature des actes de biologie médicale.
 
 <!-- p. 401 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre XIV
 
 # La prise en charge par les organismes de protection sociale de l’optique correctrice et des audioprothèses
 
 <!-- p. 403 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -8662,7 +8247,6 @@ Elle a constaté que le marché de l’optique et des audioprothèses, en croiss
 
 <!-- p. 404 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Des marchés dynamiques mais opaques et peu concurrentiels
 
@@ -8681,7 +8265,7 @@ La dépense des dispositifs médicaux consommés en ambulatoire est appréhendé
 ###### Tableau n° 78 : dépenses de biens médicaux dans les comptes nationaux de la santé - dépenses en ville
 
 <!-- tableau id=p404-t494 pages=404 -->
-En M€ constants 2011
+- **Titre** : En M€ constants 2011
 
 | Année | Optique | Prothèses, orthèses, VHP* | Matériels et Pansements | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -8699,7 +8283,6 @@ En M€ constants 2011
 \458. Appareil orthopédique destiné à soutenir une fonction locomotrice déficiente et fixé contre la partie atteinte (attelle, gouttière ou corset).
 
 <!-- p. 405 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -8721,7 +8304,6 @@ Chacun de ces deux secteurs est dominé par quelques très gros fabricants. La s
 
 <!-- p. 406 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 1 – Des prix élevés
 
@@ -8734,7 +8316,6 @@ De même, en l’absence – fréquente -, de prescription précise de la part d
 \460. C’est aussi le constat fait par l’étude économique « l’optique en France », David Martimort et Jérome Pouyet, cabinet Altermind, avril 2013, qui relève que « le niveau des prix de l’optique apparait élevé, dans un secteur assez opaque ». 461. Décision n° 02-D-36 du 14 juin 2002 relative à des pratiques relevées dans le secteur de la distribution des lunettes d’optique sur le marché de l’agglomération lyonnaise ». 462. Avis n° 10-A-11 du 7 juin 2010 relatif au conseil interprofessionnel de l’optique. 463. Avis n° 09-A-46 du 9 septembre 2009 relatif aux effets sur la concurrence du développement de réseaux de soins agréés. 464. Les audioprothèses sont classées pour leur prise en charge en quatre catégories, de A à D. La classe A est destinée aux patients ayant une surdité dite « simple » « avec un type de perte homogène en fréquences, vivant dans un environnement sonore calme et ayant une activité sociale simple et/ou réduite » ; la classe D, la plus sophistiquée, correspond aux sourds « ayant un profil audiométrique complexe » et « vivant dans un environnement sonore fluctuant ». Au sein de la « classe D », le prix moyen d’une prothèse de haut de gamme se situe, selon les réseaux, autour de 1 900 € (1 836 € en 2011 selon le réseau de soins Kalivia, 1 952 € selon le réseau Santéclair).
 
 <!-- p. 407 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -8752,12 +8333,9 @@ De fait, sur les marchés français de l’optique et de l’audioprothèse, les
 
 <!-- p. 408 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
-
-###### Tableau n° 79 : le marché de l’optique dans quelques pays en 2010
 
 <!-- tableau id=p408-t201 pages=408 -->
-Tableau n° 79 : le marché de l’optique dans quelques pays en 2010
+- **Titre** : Tableau n° 79 : le marché de l’optique dans quelques pays en 2010
 
 | Rubrique | France | Royaume-Uni | Espagne | Italie | Allemagne | États-Unis |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8767,9 +8345,9 @@ Tableau n° 79 : le marché de l’optique dans quelques pays en 2010
 | Dépense d’optique/habitant en € | 88 | 49 | 30 | 36 | 54 |  |
 | CA/point de vente en K€ | 511 | 438 | 155 | 205 | 366 |  |
 | Satisfaction des clients (2011)470 | 16ème | 15ème | 2ème | 1ère | 4ème | SO |
-<!-- /tableau -->
 
-Source :  Bien Vu/L’observatoire de l’optique, février 2012.
+- **Source** : Bien Vu/L’observatoire de l’optique, février 2012.
+<!-- /tableau -->
 
 #### 2 – Des marges importantes
 
@@ -8780,7 +8358,6 @@ Les prix de vente des verres correcteurs par les fabricants connaissent, selon d
 \470. La satisfaction des clients mesure, selon le tableau de bord des marchés de consommation de la Commission européenne (6ème édition, octobre 2011), le classement de la satisfaction des consommateurs des pays membres de l’Union à l’égard des biens d’optique, sur un total de 21 classes de biens de consommation. La place moyenne de l’optique en Europe est la 3ème. 471. En 2002, l’Autorité  de la concurrence avait relevé que, s’agissant de l’optique, « les marges dans le secteur sont élevées » (décision du 14 juin 2002 mentionnée ci-dessus).
 
 <!-- p. 409 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -8802,7 +8379,6 @@ Une autre pratique contestable consiste à rappeler au client qu’il peut se fa
 
 <!-- p. 410 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La Cour de cassation a eu l’occasion de juger des pratiques abusives, voire des fraudes, dont des organismes d’assurance maladie ont été victimes476.
 
@@ -8810,26 +8386,23 @@ Sur de telles bases, l’équilibre économique d’un point de vente serait ain
 
 Ces marges expliquent l’évolution très dynamique du nombre des magasins et points de vente d’optique, qui s’est accru de près de moitié en 11 ans pour atteindre 11 344 au 1er janvier 2011 et 11 400 environ en juin 2012. Ce dynamisme est d’autant plus notable si on compare la densité respective de la France et des pays étrangers. La France dispose ainsi pratiquement du même nombre de distributeurs que l’Allemagne pour une population inférieure de 20 % et de 5 000 points de vente de plus que le Royaume-Uni, pour une population équivalente.
 
-###### Tableau n° 80 : évolution du nombre et du chiffre d’affaires des opticiens
-
 <!-- tableau id=p410-t408 pages=410 -->
-Tableau n° 80 : évolution du nombre et du chiffre d’affaires des opticiens
+- **Titre** : Tableau n° 80 : évolution du nombre et du chiffre d’affaires des opticiens
 
 |  | 2000 | 2005 | 2007 | 2009 | 2010 | 2011 | 2011/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’opticiens | 10 012 | 15 363 | 17 389 | 19 893 | 21 055 | 23 675 | \+136 % |
 | Chiffre d’affaire moyen par point de vente en milliers d’€ HT | NC | 543 | 529 | 525 | 520477 | 514 | SO |
 | Nombre de points de vente | 7 910 | 8 902 | 9 889 | 11 139 | 11 168 | 11 344 | \+43 % |
-<!-- /tableau -->
 
-Source :  L’opticien/lunetier/GFK
+- **Source** : L’opticien/lunetier/GFK
+<!-- /tableau -->
 
 L’accroissement rapide du nombre de points de vente (+43 % entre 2000 et 2011) conduit chaque opticien à répercuter ses frais fixes sur un volume de ventes moins élevé, ce qui augmente le prix unitaire du bien vendu478.
 
 \476. Cass. crim., 23 septembre 2009, Xavier X et SARL Hadex : fausses ordonnances et feuilles de soins destinées au remboursement de lunettes de soleil et surfacturations. La Cour mentionne à cet égard un « système de fraude généralisée qui s’inscrivait dans le cadre d’une véritable politique commerciale ». 477 . Le léger écart avec la valeur retracée pour 2010 par le tableau précédent s’explique par la différence de sources. 478 . Dans son avis précité, l’Autorité de la concurrence observe que « le bon fonctionnement de la concurrence n’est pas toujours proportionnel au nombre d’opérateurs présents sur le marché (…). L’autorité est conduite à s’interroger sur « l’existence d’un excès d’offre ».
 
 <!-- p. 411 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -8853,7 +8426,6 @@ Dès lors, les lunettes dont la correction des verres est la plus simple (plus d
 
 <!-- p. 412 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 de correction élevée (2,6 millions de paires vendues en 2011) sont remboursées 14,14 € pour un adulte et 70,61 € pour un jeune.
 
@@ -8866,7 +8438,6 @@ Sur le plan macro-économique, le désengagement rampant de l’assurance maladi
 \484. Selon une moyenne d’autres sources (institut GFK, Que Choisir ? et données issues des réseaux de soins sur les prix « hors réseaux »), le prix d’acquisition moyen, hors options, était en 2011/début 2012 de 299 € pour des lunettes avec verres unifocaux et 621 € pour une paire avec verres progressifs. Tous ces prix sont TVA comprise (19,6 %). Ces moyennes recouvrent toutefois des écarts importants selon les enseignes. 485. L’autorité de la concurrence évaluait en 2009 la prise en charge moyenne d’une paire de lunettes pour adulte par l’assurance maladie obligatoire à 8 € et celle d’un enfant à 38 €.
 
 <!-- p. 413 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -8875,7 +8446,7 @@ LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRE
 ###### Tableau n° 81 : la prise en charge des dépenses d’optique (2006 – 2011)
 
 <!-- tableau id=p413-t201 pages=413 -->
-En M€ courants
+- **Titre** : En M€ courants
 
 |  | AMO | État et État et CMUC486 | Mutuelles | Assurance | Instituts de prévoyance prévoyance | Total AMC | Ménages | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8887,9 +8458,9 @@ En M€ courants
 | › Part du total | 3,8 % | 1,3 % |  |  |  | 66,5 % | 28,4 % | 100 % |
 | › 2011 | 193 | 76 | 1 736 | 957 | 952 | 3 645 | 1 416 | 5 329 |
 | › Part du total | 3,6 % | 1,4 % |  |  |  | 68,4 % | 26,6 % | 100 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes/comptes nationaux de la santé.
+- **Source** : Cour des comptes/comptes nationaux de la santé.
+<!-- /tableau -->
 
 Les audioprothèses ne sont guère mieux prises en charge. Pour les patients au-delà de 20 ans, la base de remboursement est de 199,71 € par oreille. Comme pour l’optique, le taux de remboursement a été diminué en 2011, passant de 65 à 60 %. Dans ces conditions, l’assurance maladie obligatoire rembourse 120 € environ par oreille adulte, quelle que soit la catégorie de l’appareil, ce qui inclut la prestation de l’audioprothésiste (adaptation de l’appareil et suivi) et la TVA (à 5,5 % au lieu de 19,6 % pour l’optique). Pour les jeunes de moins de 20 ans487, le montant remboursé varie de 540 € pour la classe A à 840 € pour la classe D.
 
@@ -8901,7 +8472,6 @@ Compte tenu d’un prix d’acquisition moyen de 1 535 € en 2011 selon la CNAM
 
 <!-- p. 414 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 De manière générale, l’optique et les aides auditives font ainsi partie pour l’AMO des « petits risques » dont elle s’est presque totalement désormais désengagée.
 
@@ -8922,7 +8492,6 @@ Ne représentant pour elle qu’un enjeu financier très secondaire, l’assuran
 \488. La CEPP était une commission de la Haute Autorité de santé chargée, en application du code de la santé, de donner un avis sur l’inscription sur la « liste des produits et prestations remboursables » des dispositifs médicaux à usage individuel. Elle a été remplacée en 2009 par la commission nationale d’évaluation des dispositifs médicaux et des technologies de santé (CNEDIMTS).
 
 <!-- p. 415 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -8946,31 +8515,27 @@ Ces données sont à rapprocher de la dernière enquête annuelle menée par la 
 
 <!-- p. 416 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 complémentaire491 : ces derniers déclaraient en moyenne rembourser, en 2009, 74 % du prix d’une paire de lunettes à verres unifocaux supposée coûter 200 € et 55 % d’une paire à verres progressifs supposée coûter 500 €.
 
 Comme généralement constaté492, les contrats collectifs assurent un meilleur niveau de remboursement que les contrats individuels (85 % en moyenne de prise en charge contre 65 % pour une paire à verres unifocaux, 69 % contre 44 %493 pour une paire à verres progressifs).
 
-###### Tableau n° 82 : remboursement moyen en 2009 selon la famille d'organisme et le type de contrat (individuel ou collectif)
-
 <!-- tableau id=p416-t326 pages=416 -->
-Tableau n° 82 :  remboursement moyen en 2009 selon la famille d'organisme et le type de contrat (individuel ou collectif)
+- **Titre** : Tableau n° 82 :  remboursement moyen en 2009 selon la famille d'organisme et le type de contrat (individuel ou collectif)
 
 |  | Mutuelles › C. indi. | Mutuelles › C. coll. | Instituts de prévoyance › C. indi. | Instituts de prévoyance › C. coll. | Sociétés d’assurances › C. indi. | Sociétés d’assurances › C. coll. | Ensemble › C. indi. | Ensemble › C. coll. | Ensemble › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Optique simple | 130,0 | 173,7 | 129,5 | 162,6 | 134,2 | 176,8 | 130,8 | 169,9 | 148,1 |
 | Optique complexe | 230,9 | 362,7 | 222,8 | 313,3 | 175,6 | 364,3 | 220,2 | 345,0 | 275,4 |
-<!-- /tableau -->
 
-Source :  direction de la recherche, des études, de l’évaluation et des statistiques, enquête statistique 2009 auprès des organismes d’assurance maladie. complémentaire. optique « simple » (lunettes à verres unifocaux : prix de référence = 200 € (100 € de monture et 50 € par verre). Optique « complexe » (lunettes à verres progressifs) : prix de référence = 500 € (100 € de monture et 200 € par verre).
+- **Source** : direction de la recherche, des études, de l’évaluation et des statistiques, enquête statistique 2009 auprès des organismes d’assurance maladie. complémentaire. optique « simple » (lunettes à verres unifocaux : prix de référence = 200 € (100 € de monture et 50 € par verre). Optique « complexe » (lunettes à verres progressifs) : prix de référence = 500 € (100 € de monture et 200 € par verre).
+<!-- /tableau -->
 
 La couverture des frais d’optique apparaît très hétérogène, que ce soit entre l’optique simple et l’optique complexe, entre les trois catégories d’institutions d’assurance maladie complémentaire (mutuelles, sociétés d’assurance, institutions de prévoyance), mais aussi à l’intérieur de chacune de ces catégories et selon les contrats. Certains assurés qui bénéficient de contrats « haut de gamme », collectifs ou individuels, sont
 
 \491. Enquête annuelle de la DREES sur les contrats les plus souscrits auprès des assurances complémentaires santé (« contrats modaux ») – février 2011. 492. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XI : les aides publiques au financement de la couverture maladie complémentaire, La Documentation française, septembre 2011, p. 321-346, disponible sur www.ccomptes.fr. 493. Taux très proche du taux moyen de 43 % constaté en 2011 par une association de consommateurs pour des contrats individuels de gamme intermédiaire (le taux moyen étant de 20 % pour les contrats d’entrée de gamme et des deux-tiers pour le « haut de gamme »). On ne dispose pas d’une étude équivalente pour le financement des lunettes à verres unifocaux.
 
 <!-- p. 417 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -8984,23 +8549,20 @@ Selon l’enquête de l’institut de recherche et documentation en économie de
 
 L’enquête de la DREES, qui s’est fondée sur un prix de référence de 3000 € pour deux oreilles, fait apparaître un taux de remboursement déclaré moyen par les organismes complémentaires de 31 % en 2009, tous contrats étudiés confondus. Ici aussi, les contrats collectifs assurent une couverture bien meilleure que les contrats individuels (40 % contre 23 %), alors même que les besoins en audioprothèses des populations couvertes par les premiers, qui sont pour la plupart des actifs, sont limités.
 
-###### Tableau n° 83 : remboursements moyens en 2009 selon la famille d'organisme et le type de contrat (individuel ou collectif) pour deux prothèses auditives
-
 <!-- tableau id=p417-t516 pages=417 -->
-Tableau n° 83 : remboursements moyens en 2009 selon la famille d'organisme et le type de contrat (individuel ou collectif) pour deux prothèses auditives
+- **Titre** : Tableau n° 83 : remboursements moyens en 2009 selon la famille d'organisme et le type de contrat (individuel ou collectif) pour deux prothèses auditives
 
 |  | Mutuelles › C. indi. | Mutuelles › C. coll. | Instituts de prévoyance › C. indi. | Instituts de prévoyance › C. coll. | Sociétés d’assurance › C. indi. | Sociétés d’assurance › C. coll. | Ensemble › C. indi. | Ensemble › C. coll. | Ensemble › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rembt moyen | 772,4 | 1 114,4 | 930,5 | 1 336,9 | 336,4 | 1 210,6 | 696,2 | 1 202,2 | 920,0 |
-<!-- /tableau -->
 
-Source :  direction de la recherche, des études, de l’évaluation et des statistiques, enquête annuelle sur les contrats les plus souscrits auprès des complémentaires santé ». Le prix de référence est de 3 000 €.
+- **Source** : direction de la recherche, des études, de l’évaluation et des statistiques, enquête annuelle sur les contrats les plus souscrits auprès des complémentaires santé ». Le prix de référence est de 3 000 €.
+<!-- /tableau -->
 
 L’enquête déjà mentionnée d’une association de consommateurs fait ressortir pour sa part un taux de remboursement moyen de 6 % pour les contrats individuels d’entrée de gamme, 18 % pour les contrats intermédiaires et de l’ordre du tiers pour les contrats de haut de gamme. 494. Cette situation est certes relativement rare, mais pas exceptionnelle, selon une enquête réalisée en septembre 2011 par l’association UFC-Que Choisir ?
 
 <!-- p. 418 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les taux de couverture moyens apparaissent ainsi faibles, comparés à ceux des lunettes à verres progressifs. Enfin, selon les données du Haut conseil pour l’assurance maladie (HCAAM) de juillet 2013, le taux de remboursement moyen était de 30% en 2011.
 
@@ -9017,7 +8579,6 @@ La redéfinition de la notion de « contrat responsable » pour lui donner tout 
 \495. L’absence de données sur le nombre et les caractéristiques des contrats haut de gamme qui prennent en charge l’intégralité de dépenses faites par les assurés est vivement regrettable eu égard au montant des aides publiques dont bénéficient les contrats collectifs. 496. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XI : les aides publiques au financement de la couverture maladie complémentaire, La Documentation française, septembre 2011, p. 321-346, disponible sur www.ccomptes.fr.
 
 <!-- p. 419 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -9043,7 +8604,6 @@ Après prise en compte de l’assurance maladie obligatoire (9 %) et de l’assu
 
 <!-- p. 420 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 mentionnée ci-dessus d’une association de consommateurs, il variait en 2011 entre 86 % pour les contrats individuels d’entrée de gamme et 59 % pour ceux de haut de gamme. Les autres études montrent un reste à charge du même ordre de grandeur.
 
@@ -9058,7 +8618,6 @@ Les bénéficiaires de la CMUC ont droit, tous les deux ans, à un appareil audi
 Dès lors, le reste à charge est nul pour les personnes qui se contentent d’un « appareil CMU ». Il en résulte une pratique fréquente consistant à ne s’équiper que d’une oreille dans un premier temps et à faire l’acquisition du second appareil deux ans plus tard, lorsqu’un remboursement à 100 % est à nouveau accordé. 498. Sauf modification de la correction visuelle en cours d’année. 499. Pour les verres, un seul indice est prévu. 500. Estimation du centre de recherche pour l’étude et l’observation des conditions de vie – CREDOC - (enquête réalisée en 2011 pour la CNAMTS). 501. Selon l’enquête ci-dessus, les principaux motifs du reste à charge tenaient aux options (anti-rayures, verres incassables) ou au choix de verres progressifs.
 
 <!-- p. 421 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -9086,7 +8645,6 @@ Les procédures d’achats groupés auprès des fabricants, par les caisses d’
 
 <!-- p. 422 -->
 <!-- entete-page: 414 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 le développement du commerce en ligne504 pour le choix de la monture, la commande des verres et des lentilles correctrices pourraient utilement contribuer au renforcement de la concurrence pour la majeure partie des assurés. La commission européenne avait enjoint à la France, en septembre 2008, par un avis motivé, de ne pas porter atteinte à la liberté de circulation et à la liberté d’établissement de la vente en ligne. En conséquence, l’assurance maladie obligatoire rembourse les achats d’optique en ligne depuis 2010. Un projet de loi, adopté à la fin 2011 en première lecture par les deux assemblées, autorise expressément et encadre la vente de lunettes et de lentilles en ligne. Il prévoit notamment que la délivrance de verres correcteurs et de lentilles correctrices est réservée à un opticien associé au site Internet et qu’elle est soumise à la vérification, par ses soins, de l’existence d’une ordonnance en cours de validité.
 
@@ -9101,7 +8659,6 @@ La dissociation de ces différents éléments, ainsi que l’amélioration du co
 \504. Selon l’étude précitée de 2013, une progression de la part de la distribution par Internet jusqu’à 10 % entraînerait une baisse globale des prix variant entre 8 % et 30 % voire davantage, ce qui, pour ses auteurs, « devrait logiquement conduire à une diminution des frais pris en charge par les complémentaires et justifier dès lors une baisse de leurs cotisations ». 505. Pour les audioprothèses, le code de la sécurité sociale dans son article L. 165-9 prévoit, depuis 2008, l’établissement d’un devis préalable comportant également le coût de la prestation.
 
 <!-- p. 423 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -9121,7 +8678,6 @@ Nombre d’organismes d’assurances maladie complémentaire ont développé, de
 
 <!-- p. 424 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Pour autant, bien que l’on ne dispose que de données fragmentaires, le recours des assurés à ces réseaux est encore minoritaire. De fait, leur rôle régulateur est inégal et leur contribution à une modération des prix encore insuffisante.
 
@@ -9136,7 +8692,6 @@ Les organismes d’assurance maladie complémentaires doivent ainsi se mettre en
 \509. Ce texte tend aussi à encadrer les conventions à venir entre les organismes complémentaires et les professionnels de santé en les soumettant à certains principes : respect du droit au libre choix du professionnel ; adhésion aux conventions sur la base de critères « objectifs, transparents et non discriminatoires » ; absence de clause d'exclusivité ; exclusions des stipulations tarifaires relatives aux actes et prestations médicaux ; garantie d’une information complète auprès des assurés sur l'existence du conventionnement, ses caractéristiques et son impact sur leurs droits. 510. Les consommateurs qui acquièrent une paire de lunettes le font souvent chez des opticiens membres d’autres réseaux que ceux des AMC auxquelles ils adhèrent.
 
 <!-- p. 425 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -9154,7 +8709,6 @@ L’accord national interprofessionnel du 11 janvier 2013 et le projet de loi, e
 
 <!-- p. 426 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 de manière importante le coût des avantages fiscaux et sociaux qui y sont liés. S’agissant de la sécurité sociale, l’étude d’impact du projet de loi chiffre cette charge additionnelle, selon le champ d’extension retenu513, entre 300 M€ et 430 M€, coût auquel il faut ajouter celui de la généralisation du maintien pendant 12 mois de la couverture complémentaire d’un salarié quittant l’entreprise (entre 75 M€ et 110 M€). Dès lors, un réexamen de l’économie générale du dispositif d’encouragement aux contrats collectifs apparaît indispensable.
 
@@ -9169,7 +8723,6 @@ La généralisation progressive de l’assurance maladie complémentaire, dont l
 \513. Globalement, pour l’ensemble des finances publiques en incluant le manque à gagner en termes d’impôt sur le revenu le coût supplémentaire annuel varierait entre 1,5 Md€ et 2,1 Md€ selon le champ d’extension retenu. Cette estimation ne tient cependant pas compte de l’impact de la taxe spéciale sur les taxes d’assurance. 514 . Couverture « en matière de remboursements ou d’indemnisations de frais occasionnés par une maladie, une maternité ou un accident par le biais d’un accord de branche ou d’entreprise dans des conditions au moins aussi favorables que celles mentionnées au présent article » (art. 1er du projet de loi).
 
 <!-- p. 427 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA PRISE EN CHARGE PAR LES ORGANISMES DE PROTECTION SOCIALE DE L’OPTIQUE CORRECTRICE ET DES AUDIOPROTHÈSES
 
@@ -9187,7 +8740,6 @@ Il convient en premier lieu de rendre le marché plus transparent et concurrenti
 
 <!-- p. 428 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 .Dès lors que l’assurance maladie complémentaire serait généralisée conformément aux intentions des pouvoirs publics, pourrait se poser, s’agissant de l’optique correctrice, la question d’un réexamen de son articulation avec l’assurance maladie obligatoire englobant une réflexion sur un éventuel retrait de cette dernière de ce champ.
 
@@ -9206,21 +8758,18 @@ La Cour formule les recommandations suivantes :
 \63. réexaminer, à terme, pour la prise en charge de l’optique correctrice, l’articulation entre l’assurance maladie obligatoire et l’assurance maladie complémentaire dès lors que cette dernière aurait été généralisée.
 
 <!-- p. 429 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # QUATRIÈME PARTIE
 
 # LA SOUTENABILITÉ DE CERTAINS RÉGIMES DE RETRAITE
 
 <!-- p. 431 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre XV
 
 # Les retraites des exploitants agricoles
 
 <!-- p. 433 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9240,7 +8789,6 @@ Le régime est en fort déséquilibre du fait d’un ratio démographique défav
 
 <!-- p. 434 -->
 <!-- entete-page: 426 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Un régime en fort déséquilibre
 
@@ -9273,7 +8821,6 @@ Même si les surfaces agricoles exploitées ont décru en passant de 34,5 millio
 [^500]: 500 000
 
 <!-- p. 435 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9301,7 +8848,6 @@ Deux autres traits caractérisent aussi le revenu agricole :
 
 <!-- p. 436 -->
 <!-- entete-page: 428 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 sont en déficit et ne permettent pas ainsi au chef d’exploitation de disposer d’un revenu.
 
@@ -9318,7 +8864,6 @@ Ce sont donc la solidarité inter-régimes, via les compensations démographique
 \518. Pour les ménages d’agriculteurs, le premier décile de patrimoine est de 170 400 € alors que, pour l’ensemble des catégories socio-professionnelles, il est de 1 600 €. 519 . Pour les ménages d’agriculteurs, le dernier décile de patrimoine est de 1 420 000 € alors que, pour l’ensemble des catégories socio-professionnelles, il est de 501 600 €. 520. Néanmoins, le taux de financement par cotisations du régime complémentaire obligatoire (RCO), de l’ordre de 70 %, bien plus élevé que celui du régime de base, améliore légèrement ce ratio.
 
 <!-- p. 437 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9327,7 +8872,7 @@ LES RETRAITES DES EXPLOITANTS AGRICOLES
 ###### Tableau n° 84 : le financement du régime de base d’exploitants agricoles
 
 <!-- tableau id=p437-t202 pages=437 -->
-En %
+- **Titre** : En %
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9339,9 +8884,9 @@ En %
 | › Part financée par le FSV | 5,8 | 5,1 | 4,9 | 4,8 | 4,8 | 4,7 | 4,9 | 4,9 | 4,9 | 4,9 |
 | › Part des produits divers | 2,7 | 2,2 | 2,1 | 2,4 | 0,9 | 0,7 | 0,7 | 0,7 | 0,7 | 0,7 |
 | Part non financée (déficit) | -0,2 | 1,4 | 0,3 | 0,4 | -0,2 | 12,7 | 14,6 | 13,4 | 12,9 | 9,8 |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après rapports de la commission des comptes de la sécurité sociale
+- **Source** : Cour des comptes d’après rapports de la commission des comptes de la sécurité sociale
+<!-- /tableau -->
 
 ###### Les projections financières du conseil d’orientation des retraites
 
@@ -9353,7 +8898,6 @@ Pour élaborer ses projections, le COR a retenu, pour les données démographiqu
 
 <!-- p. 438 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## II - Des pensions de retraite peu élevées
 
@@ -9376,7 +8920,6 @@ Ces améliorations relèvent principalement de deux catégories de mécanismes :
 -l’attribution de points gratuits pour certaines périodes d’activité, qu’il s’agisse de la retraite proportionnelle ou de la retraite complémentaire obligatoire. En particulier pour la RCO, 100 points ont été attribués par année d’activité pour la période qui a précédé la
 
 <!-- p. 439 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9391,7 +8934,7 @@ Ces différents mécanismes permettent une amélioration substantielle des pensi
 ###### liquidant leur retraite le 1er janvier 2012 au taux plein
 
 <!-- tableau id=p439-t411 pages=439 -->
-En €
+- **Titre** : En €
 
 |  | Revenu annuel de 400 SMIC horaires | Revenu annuel de 800 SMIC horaires | Revenu annuel au SMIC (1 820 SMIC horaires) |
 | --- | --- | --- | --- |
@@ -9404,15 +8947,14 @@ En €
 | Pension de RCO effective (g)=(e) + (f) | 101,41 | 101,41 | 101,41 |
 | Pension totale (h)=(d) + (g) | 773,87 | 773,87 | 773,87 |
 | Dont majorations non contributives (c) + (f) | 252,80 | 185,77 | 138,94 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 \522. Le minimum contributif a fait l’objet d’une enquête de la Cour des comptes dont il a été rendu compte dans le Rapport de la Cour des comptes sur l’application des lois de financement de la sécurité sociale pour 2008, chapitres XI : aspects de la gestion des régimes de retraite, et XII : le suivi des précédentes recommandations, La Documentation française, septembre 2008, p. 377-398, disponible sur www.ccomptes.fr. 523. En faisant l’hypothèse d’une carrière plate.
 
 <!-- p. 440 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Pour les trois cas types présentés, les différentes majorations représentent entre 18 % et 33 % de la pension totale, sans prendre en compte l’effet de la retraite forfaitaire, par nature non contributive.
 
@@ -9423,22 +8965,21 @@ Au final, sur les huit dernières années, les pensions moyennes du régime des 
 ###### Tableau n° 86 : augmentation de la pension annuelle moyenne524 sur la période 2005-2013
 
 <!-- tableau id=p440-t463 pages=440 -->
-En €
+- **Titre** : En €
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012(p) | 2013(p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pension moyenne | 4 918 | 5 041 | 5 211 | 5 283 | 5 434 | 5 517 | 5 652 | 5 783 | 5 952 |
 | Taux d’augmentation |  | 2,5 % | 3,4 % | 1,4 % | 2,9 % | 1,5 % | 2,4 % | 2,3 % | 2,9 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après rapports de la commission des comptes de la sécurité sociale
+- **Source** : Cour des comptes d’après rapports de la commission des comptes de la sécurité sociale
+<!-- /tableau -->
 
 La prestation moyenne a donc progressé en moyenne de 2,6 % par an au cours de cette période, soit une croissance en moyenne supérieure de 0,8 point à une indexation sur l’inflation.
 
 [^524]: 524 . Total des prestations de pensions de retraite de base et de retraite complémentaire obligatoire divisé par le nombre de bénéficiaires de droits propres.
 
 <!-- p. 441 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9462,7 +9003,6 @@ La Cour a cherché à comparer le rendement des cotisations entre le régime des
 
 <!-- p. 442 -->
 <!-- entete-page: 434 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 rendement instantané527 pour le régime de base des exploitants agricoles, le régime général et le régime social des indépendants (RSI), avec un départ en retraite le 1er janvier 2012 au taux plein et des carrières plates528.
 
@@ -9475,7 +9015,6 @@ Le montant peu élevé des pensions des exploitants agricoles résulte donc esse
 \527. Le rendement instantané est le rapport entre le montant des cotisations de l’année précédant le départ à la retraite et le montant de la partie de la pension versée la première année de retraite en contrepartie des cotisations de la dernière année d’activité. 528 . La comparaison ne peut donc être faite que pour les cotisations annuelles supérieures à 1 181 €, qui correspondent à des rémunérations supérieures à 800 SMIC. En effet, une carrière plate avec un niveau de rémunération inférieur à 800 SMIC ne permet pas d’obtenir le taux plein pour un salarié du régime général, chaque année travaillée comptant alors pour au plus trois trimestres. 529. Les conjoints et les membres de la famille travaillant sur l’exploitation peuvent, sous certaines conditions, être affiliés au régime des exploitants agricoles. Ils cotisent alors sur des assiettes forfaitaires.
 
 <!-- p. 443 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9497,7 +9036,6 @@ La forte proportion d’exploitants agricoles retraités disposant d’une pensi
 
 <!-- p. 444 -->
 <!-- entete-page: 436 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Plusieurs raisons peuvent expliquer ce faible taux de recours :
 
@@ -9522,7 +9060,6 @@ Des efforts accrus de la profession sont la condition indispensable à la mobili
 L’importance du financement par la solidarité interprofessionnelle et la solidarité nationale justifie qu’il soit mis fin à des modalités d’établissement des cotisations qui minorent d’autant plus la contribution
 
 <!-- p. 445 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9538,25 +9075,22 @@ Les exploitations individuelles dont les recettes annuelles ne dépassent pas 76
 
 L’agrandissement des exploitations, alors que le plafond de 76 300 € est resté inchangé, a eu pour conséquence de réduire le nombre de déclarations au forfait et l’assiette totale déclarée de façon forfaitaire, comme le montre le tableau suivant.
 
-###### Tableau n° 87 : évolution du nombre de chefs d’exploitation assujettis à l’assurance vieillesse en fonction de leur mode de déclaration fiscale
-
 <!-- tableau id=p445-t512 pages=445 -->
-Tableau n° 87 : évolution du nombre de chefs d’exploitation assujettis à l’assurance vieillesse en fonction de leur mode de déclaration fiscale
+- **Titre** : Tableau n° 87 : évolution du nombre de chefs d’exploitation assujettis à l’assurance vieillesse en fonction de leur mode de déclaration fiscale
 
 |  | 2005 › Nombre de chefs (milliers) | 2005 › Assiette brute totale (M€) | 2011 › Nombre de chefs (milliers) | 2011 › Assiette brute totale (M€) |
 | --- | --- | --- | --- | --- |
 | Forfait | 192 | 1 054 | 117 | 618 |
 | Réel ou mixte535 | 345 | 5 244 | 365 | 5 327 |
 | Total | 537 | 6 298 | 481 | 5 944 |
-<!-- /tableau -->
 
-Source :  CCMSA
+- **Source** : CCMSA
+<!-- /tableau -->
 
 \533. Sauf pour celles exploitées sous forme de sociétés soumises à l’impôt sur les sociétés (2,6 % du total en 2006). 534. Un exploitant individuel dont les recettes dépassent 76 300 € en moyenne sur deux années consécutives est obligatoirement imposé au réel. 535. La catégorie « mixte » est constituée des exploitants assujettis au forfait en ce qui concerne les bénéfices agricole mais ayant des activités relevant des BNC et des BIC, et assujettis à ce titre au réel.
 
 <!-- p. 446 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Le processus d’établissement du bénéfice forfaitaire est le suivant :
 
@@ -9569,7 +9103,6 @@ Ce dispositif, auquel la profession agricole et le ministère de l’agriculture
 \536. La France compte environ 50 millions de parcelles cadastrales à usage agricole. 537. Ces départements sont géographiquement éloignés et présentent des orientations agricoles différentes (viticulture pour l’Hérault, polyculture et élevage pour l’Yonne).
 
 <!-- p. 447 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9593,7 +9126,6 @@ Or, les conditions de transformation d’exploitations individuelles en exploita
 
 <!-- p. 448 -->
 <!-- entete-page: 440 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 l’exploitation, ce qui réduit d’autant la proportion du revenu attribuée aux associés participant aux travaux et donc l’assiette des cotisations sociales.
 
@@ -9604,7 +9136,7 @@ Le tableau suivant met en évidence cette dynamique de passage à une exploitati
 ###### Tableau n° 88 : répartition des exploitations agricoles selon leur statut
 
 <!-- tableau id=p448-t352 pages=448 -->
-En milliers d’exploitations
+- **Titre** : En milliers d’exploitations
 
 |  | 1988 | 2000 | 2010 |
 | --- | --- | --- | --- |
@@ -9617,16 +9149,15 @@ En milliers d’exploitations
 | › Groupement de fait | 14,2 | 3,9 | 1,0 |
 | Autres statuts | 5,2 | 2,6 | 3,5 |
 | Total | 1 016,8 | 663,8 | 490,0 |
-<!-- /tableau -->
 
-Source :  agreste - recensements agricoles 1988, 2000 et 2010
+- **Source** : agreste - recensements agricoles 1988, 2000 et 2010
+<!-- /tableau -->
 
 Ainsi, alors que les EARL représentaient 0,16 % des exploitations en 1988, elles en constituent 16 % en 2010. Elles sont désormais la première forme sociétaire.
 
 Le ministère de l’agriculture a pu, à partir des déclarations sociales, mesurer sur la période 1999-2010 l’évolution du revenu agricole des associés non-exploitants. Le tableau suivant montre l’accélération de la réduction du revenu agricole soumis à cotisations au profit du revenu agricole des associés non-exploitants.
 
 <!-- p. 449 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9635,16 +9166,16 @@ LES RETRAITES DES EXPLOITANTS AGRICOLES
 ###### Tableau n° 89 : revenu des associés ne participant pas aux travaux
 
 <!-- tableau id=p449-t201 pages=449 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 1999 | 2003 | 2010 |
 | --- | --- | --- | --- |
 | Revenu annuel net d’entreprise agricole (ensemble des exploitations) | 15,0 | 13,0 | 13,4 |
 | Revenu annuel agricole des associés non-exploitants | 0,9 | 1,1 | 2,1 |
 | Part du revenu agricole des associés non-exploitants539 | 6,0 % | 8,5 % | 15,7 % |
-<!-- /tableau -->
 
-Source :  calculs Cour des comptes d’après données de l’INSEE (revenu net d’entreprise agricole) et du ministère de l’agriculture (revenu des associés ne participant pas aux travaux)
+- **Source** : calculs Cour des comptes d’après données de l’INSEE (revenu net d’entreprise agricole) et du ministère de l’agriculture (revenu des associés ne participant pas aux travaux)
+<!-- /tableau -->
 
 Il n’existe plus aucun frein, telle la cotisation de solidarité, pour éviter la transformation des exploitations individuelles en exploitations sous forme sociétaire. Toutes les exploitations individuelles ont intérêt à un tel changement sauf les petites exploitations disposant d’un revenu inférieur aux assiettes minimales qui n’en tirent pas d’avantage.
 
@@ -9656,7 +9187,6 @@ Dans une exploitation sous forme sociétaire, lorsque le chef d’exploitation m
 
 <!-- p. 450 -->
 <!-- entete-page: 442 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 échange d’un loyer, ce dernier réduit le bénéfice agricole soumis à l’impôt sur le revenu mais y est soumis en tant que revenu foncier. En revanche, le montant du loyer n’est pas réintégré dans l’assiette sociale.
 
@@ -9681,7 +9211,6 @@ finances publiques et la mutualité sociale agricole
 Le processus qui conduit à la détermination de l’assiette sociale fait intervenir les services fiscaux et les caisses de MSA. Pour un bon
 
 <!-- p. 451 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9701,7 +9230,6 @@ De manière plus anormale encore, la caisse centrale de la mutualité sociale ag
 
 <!-- p. 452 -->
 <!-- entete-page: 444 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Il n’est guère étonnant dans ces conditions que la Cour ait pu constater que la caisse du Languedoc avait conçu un plan de contrôle sans procéder à une analyse de risque préalable et ne faisait porter ses contrôles que sur les exploitations ne présentant qu’un risque réduit.
 
@@ -9720,7 +9248,6 @@ Source :  graphique Cour des comptes d’après données CCMSA
 Le nombre d’exploitants déclarant un revenu entre 5 300 € et 5 400 €, soit environ 25 400 exploitants, est ainsi plus de dix fois supérieur à celui des tranches immédiatement voisines. Or, le plafond de 5 300 € correspond exactement à l’assiette minimale au-delà de laquelle tout euro déclaré donne lieu au paiement d’une cotisation supérieure à la cotisation minimale. Cette distribution est en très fort décalage avec une répartition homogène qui se traduirait par un effectif dans la tranche
 
 <!-- p. 453 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9746,7 +9273,6 @@ Les transferts de compensation et le taux de financement du régime par ces tran
 
 <!-- p. 454 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 2 – Une contribution plus limitée du fonds de solidarité vieillesse que pour les autres régimes de retraite
 
@@ -9763,7 +9289,6 @@ Son besoin de financement a régulièrement crû, comme le montre le graphique s
 \541. Valeur prévisionnelle pour 2013. 542. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2010, chapitre III : les compensations inter-régimes, La Documentation française, septembre 2010, p. 361-82, disponible sur www.ccomptes.fr.
 
 <!-- p. 455 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9801,12 +9326,11 @@ Au total, les financements complémentaires (BAPSA, FFIPSA ou depuis 2009, impô
 
 <!-- p. 456 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Tableau n° 90 : soldes nets du régime des exploitants agricoles avant et après financement par l’État sur la période 2004-2011
 
 <!-- tableau id=p456-t212 pages=456 -->
-En M€
+- **Titre** : En M€
 
 |  | Solde net avant financement par l’État | Total des financements de l’État | Solde net |
 | --- | --- | --- | --- |
@@ -9818,9 +9342,9 @@ En M€
 | 2009 | -3 632,9 | 2 449,7 | -1 183,2 |
 | 2010 | -3 434,5 | 2 151,1 | -1 283,4 |
 | 2011 | -3 558,4 | 2 380,1 | -1 178,3 |
-<!-- /tableau -->
 
-Source :  tableau de centralisation des données comptables (2007 à 2011) et rapports de la commission des comptes de la sécurité sociale (2004 à 2006)
+- **Source** : tableau de centralisation des données comptables (2007 à 2011) et rapports de la commission des comptes de la sécurité sociale (2004 à 2006)
+<!-- /tableau -->
 
 L’attribution de taxes et impôts affectés s’est traduit depuis 2009 par un désengagement de l’État. Leur produit est très nettement insuffisant pour permettre l’équilibre des comptes, malgré l’attribution de taxes supplémentaires en 2011 (cf. ci-dessus). Le régime est ainsi entré dans un déficit chronique de nature à menacer sa pérennité dès lors qu’il doit désormais se financer par emprunt bancaire.
 
@@ -9837,7 +9361,6 @@ Un redéploiement d’une partie de ces ITAF, qui financent les chambres d’agr
 La nécessité d’éviter toute rupture dans le versement des pensions oblige la caisse centrale de la mutualité sociale agricole à se financer par des emprunts auprès d’un pool bancaire, à des taux beaucoup plus élevés
 
 <!-- p. 457 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES EXPLOITANTS AGRICOLES
 
@@ -9855,7 +9378,6 @@ Une nouvelle reprise de dette par la CADES apparaît cependant inévitable. Mais
 
 <!-- p. 458 -->
 <!-- entete-page: 450 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -9878,14 +9400,12 @@ La Cour formule les recommandations suivantes :
 \68. assurer, sans attendre l’amélioration de son ratio démographique, l’équilibre du régime par des financements de solidarité suffisants et pérennes, pour partie en réexaminant les autres formes de concours au secteur agricole.
 
 <!-- p. 459 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre XVI
 
 # Les retraites des professions libérales
 
 <!-- p. 461 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -9905,7 +9425,6 @@ Les réformes des régimes de retraite des professions libérales apparaissent a
 
 <!-- p. 462 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Des réformes trop limitées
 
@@ -9915,10 +9434,8 @@ Les réformes des régimes de retraite des professions libérales apparaissent a
 
 Malgré l’existence d’une caisse nationale, la CNAVPL, et le renforcement de son rôle avec la création du régime de base en 2003, les sections professionnelles marquées par une forte identité professionnelle sont historiquement très autonomes. Leur personnalité juridique et leur autonomie financière tendent à conforter cette tradition d’indépendance au sein de l’organisation commune, dont seul le régime de base commun à l’ensemble des professions libérales assure l’unité.
 
-###### Tableau n° 91 : les dix sections professionnelles de retraite (2012)
-
 <!-- tableau id=p462-t406 pages=462 -->
-Tableau n° 91 : les dix sections professionnelles de retraite (2012)
+- **Titre** : Tableau n° 91 : les dix sections professionnelles de retraite (2012)
 
 |  |  | Caisses (sections professionnelles) |  | Professions (définies par l'article L. 622-5 du CSS) |  | Affiliés* › Cotisants | Affiliés* | Affiliés* › Allocataires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9940,12 +9457,11 @@ Tableau n° 91 : les dix sections professionnelles de retraite (2012)
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
 <!-- tableau id=p463-t174 pages=463 -->
-455
+- **Titre** : 455
 
 |  |  | Caisses (sections professionnelles) |  | Professions (définies par l'article L. 622-5 du CSS) |  | Affiliés* › Cotisants | Affiliés* | Affiliés* › Allocataires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9953,9 +9469,9 @@ LES RETRAITES DES PROFESSIONS LIBÉRALES
 | CAVOM |  |  |  |  |  |  |  |  |
 | › | interprofessionnelle de prévoyance et d'assurance vieillesse |  | toute personne exerçant une activité non salariée et ne relevant pas d'une autre organisation autonome d'assurance vieillesse (article L. 622-5 alinéa 3)547. |  | 211 047 |  | 55 072 |  |
 | CIPAV |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source :  *données mi-2011 hors auto-entrepreneurs extraites du recueil statistique de la CNAVPL
+- **Source** : *données mi-2011 hors auto-entrepreneurs extraites du recueil statistique de la CNAVPL
+<!-- /tableau -->
 
 La faiblesse de la retraite de base (30 % des pensions)548, gérée par la CNAVPL et commune à l’ensemble des professions libérales, comparée au poids important des retraites complémentaires (70 % des pensions), gérées par les sections professionnelles, explique la prépondérance de ces dernières. Les sections professionnelles assurent la gestion des cotisations et des prestations du régime de base pour le compte de la caisse nationale, qui est responsable du pilotage global et de la gestion des réserves de ce dernier. En ce qui concerne les régimes complémentaires, l’autonomie des sections est quasi-totale. Les régimes propres à chaque section sont ainsi pilotés par leur conseil d’administration et bien que la CNAVPL dispose de quelques prérogatives (avec notamment un pouvoir consultatif sur les statuts, la création et l’évolution des régimes complémentaires), elle ne les exerce qu’a minima.
 
@@ -9963,7 +9479,6 @@ En termes de nombre de cotisants et de bénéficiaires, les sections professionn
 
 <!-- p. 464 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ne comptent qu’environ 10 000 cotisants, voire moins de 5 000 (officiers ministériels).
 
@@ -9980,7 +9495,6 @@ Ces régimes résultent de la prise en charge partielle par l’assurance maladi
 \549. Montant moyen de l’avantage de droit direct, « Les retraités et les retraites en 2010 », Études et statistiques, DREES, 2011. 550 . INSEE Première n° 1282, Les revenus des professions libérales en 2007 (dernières données nationales disponibles). 551. Ces régimes sont gérés par les quatre sections professionnelles regroupant les cinq professions concernées.
 
 <!-- p. 465 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10018,7 +9532,6 @@ Source :  Cour des comptes à partir du Recueil statistique 2011 de la CNAVPL
 
 <!-- p. 466 -->
 <!-- entete-page: 458 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Alors que les retraités notaires et médecins 553 perçoivent en moyenne plus de 30 000 € par an (de 2 600 à 2 900 € mensuels), les retraités auxiliaires médicaux et professions techniques et de conseil affiliées à la CIPAV bénéficient de pensions moyennes inférieures à 12 000 € par an, soit 1 000 € par mois (respectivement 879 € et 525 €). La faiblesse du niveau des retraites de certaines professions doit cependant être nuancée par le fait qu’elle correspond souvent à une partie seulement des pensions de ces retraités qui, très souvent polypensionnés, reçoivent également des pensions des autres régimes de base auxquels ils ont appartenu durant tout ou partie de leur carrière.
 
@@ -10037,7 +9550,6 @@ Alors que les professions libérales étaient historiquement assez homogènes en
 \553. Prestation complémentaire vieillesse incluse. 554. Article L. 622-5 alinéa 3, du code de la sécurité sociale. 555 . « Les activités libérales continuent de se développer notamment grâce aux professions non réglementées », Le quatre pages de la DGCIS, n° 22, novembre 2012.
 
 <!-- p. 467 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10063,7 +9575,6 @@ En raison du plafond assez faible de chiffre d’affaires associé au statut d�
 
 <!-- p. 468 -->
 <!-- entete-page: 460 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La volatilité des auto-entrepreneurs et leur gestion par plusieurs institutions (agence centrale des organismes de sécurité sociale [ACOSS], régime social des indépendants [RSI], CNAVPL-CIPAV) est à l’origine d’une difficulté importante de recensement de leur nombre et de leur activité bien que l’information soit centralisée par les organismes de recouvrement qui en ventilent les cotisations entre les différents régimes concernés.
 
@@ -10086,7 +9597,6 @@ Le nouveau régime repose sur un barème de cotisation proportionnel aux revenus
 \560. Loi n° 2003-775 du 21 août 2003 portant réforme des retraites. 561. Ce taux ouvre droit à 450 points par an. Il passe pour la première tranche à 9,75 % en 2013 puis 10,10 % en 2014.
 
 <!-- p. 469 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10114,7 +9624,6 @@ Si les principes de la réforme proposée par la caisse nationale ont été repr
 
 <!-- p. 470 -->
 <!-- entete-page: 462 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 et de rachat d’année d’études s’est également inscrite dans cette harmonisation. De même, les pensions de réversion ont été alignées sur le régime général et réservées aux personnes en ayant le plus besoin, alors que dans le système antérieur les affiliés à hauts revenus en bénéficiaient davantage. Enfin, la valeur de service du point, comme l’évolution des pensions du régime général, est fixée par décret au 1er avril de chaque année, conformément à l’évolution prévisionnelle en moyenne annuelle des prix à la consommation (hors tabac).
 
@@ -10131,7 +9640,6 @@ Alors que la réforme avait été envisagée à l’été 2003 sur la base d’u
 \563. Ils sont respectivement de 9,75 % et 16,75 % en 2013. 564 . Décret n° 2004-461 du 27 mai 2004 relatif à l’assurance vieillesse des professions libérales.
 
 <!-- p. 471 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10153,7 +9661,6 @@ En 2011, le montant versé par la CNAVPL au titre de la compensation s’est él
 
 <!-- p. 472 -->
 <!-- entete-page: 464 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 du statut d’auto-entrepreneur, qui a participé de l’amélioration du ratio démographique du régime.
 
@@ -10166,7 +9673,6 @@ La compensation généralisée reposant sur le seul critère démographique, le 
 \568. Ce calcul sommaire correspond au nombre d’auto-entrepreneurs retenus pour le calcul de la compensation comme « cotisants actifs » multiplié par la cotisation de référence établie par la commission de compensation. 569. L’État compense les taux de cotisation dérogatoires dont bénéficient les auto-entrepreneurs pour ceux ayant un revenu annuel de plus de 200 heures de SMIC. 570. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2010, chapitre III : les compensations inter-régimes, La Documentation française, septembre 2010, p. 61-82, disponible sur www.ccomptes.fr.
 
 <!-- p. 473 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10192,7 +9698,6 @@ Seuls deux régimes reposent sur une cotisation proportionnelle (ceux des agents
 
 <!-- p. 474 -->
 <!-- entete-page: 466 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 et professions associées (CARPIMKO) présentent des barèmes mixtes associant cotisation forfaitaire et proportionnelle573.
 
@@ -10209,7 +9714,6 @@ Les sections professionnelles ont conduit des stratégies autonomes de constitut
 En fonction des paramètres des régimes complémentaires et de leur situations démographiques, les sections professionnelles ont en effet 573. CARCDSF (cotisation forfaitaire de 2 268 € et proportionnelle de 10 %) et CARPIMKO (cotisation forfaitaire de 1 200 € et proportionnelle de 3 %). 574. Cette liberté n’est que partielle pour les notaires puisqu’elle ne concerne que la cotisation forfaitaire (la cotisation proportionnelle de 4,5 % s’appliquant à tous les professionnels).
 
 <!-- p. 475 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10233,7 +9737,6 @@ Malgré un rapport démographique encore très favorable, la majorité des régi
 
 <!-- p. 476 -->
 <!-- entete-page: 468 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 passer de 3 à 2 à l’horizon 2020, puis à 1 à l’horizon 2030 pour se stabiliser ensuite à ce niveau.
 
@@ -10278,7 +9781,6 @@ Source :  Cour des comptes à partir du onzième rapport du COR
 \577. Seule la projection reposant sur les hypothèses du scénario C du COR, le plus proche des perspectives macro-économiques de court terme (hypothèse de croissance annuelle de 1,3 % et un taux de chômage de long terme de 7 %), est présentée ici.
 
 <!-- p. 477 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10304,7 +9806,6 @@ Anticipant les besoins de financement futurs, la plupart des régimes complémen
 
 <!-- p. 478 -->
 <!-- entete-page: 470 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 baisse de leurs taux de rendement580. Ces diminutions ont notamment pris la forme de baisses de la valeur de service du point ou d’accroissement de l’effort contributif avec des conditions plus restrictives d’acquisition des points.
 
@@ -10323,7 +9824,6 @@ Dans le cadre de ses projections de décembre 2012 (cf. supra), le Conseil d’o
 La projection réalisée par le COR sur la base des éléments transmis par la CNAVPL met en évidence des besoins conséquents de financement 580. Dans un régime de retraite par points, le taux de rendement net ou instantané correspond au rapport entre la valeur d’achat du point et sa valeur de service. Il s’agit d’un indicateur permettant d’apprécier à un instant donné le positionnement d’un régime, mais non le retour que peut en attendre un cotisant, ce rendement étant amené à évoluer dans le temps. 581. Le taux de rendement de la CIPAV est de 7,9 % en 2013. 582. La projection qu’il avait réalisée en 2006 ne portait que sur les régimes de quatre sections professionnelles : médecins, chirurgiens-dentistes, pharmaciens et CARPIMKO.
 
 <!-- p. 479 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10345,7 +9845,6 @@ Bien que les régimes complémentaires soient confrontés à des besoins financi
 
 <!-- p. 480 -->
 <!-- entete-page: 472 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 sections professionnelles et l’absence de pilotage d’ensemble des régimes n’ont en effet pas permis d’envisager jusqu’alors une approche en termes d’équilibre global.
 
@@ -10384,7 +9883,6 @@ Cette projection offre une vision plus favorable des perspectives consolidées d
 \584. Au point de départ des projections en 2011, le montant des réserves correspond à la somme des réserves disponibles de chacune des sections (15 Md€ hors réserves de capitalisation des pharmaciens). Ce montant évolue ensuite chaque année en fonction du résultat net (= somme des produits de l’ensemble des régimes – somme des charges de l’ensemble des régimes) de l’année précédente. Les produits financiers de l’année n sont obtenus en appliquant au montant des réserves disponibles à la fin de l’année N-1 un taux de rendement correspondant à la croissance du PIB projetée dans le scénario C du COR.
 
 <!-- p. 481 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10408,7 +9906,6 @@ Malgré ces réformes, la pérennité de trois de ces cinq régimes n’est pas 
 
 <!-- p. 482 -->
 <!-- entete-page: 474 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 sécurité sociale, le régime des chirurgiens-dentistes serait en cessation de paiement à l’échéance 2023 et celui des auxiliaires médicaux en 2040. La CARMF anticipe quant à elle une cessation de paiement du régime des médecins à l’horizon 2020-2025 et ceci avant prise en compte de l’impact de l’accord sur les dépassements d’honoraires d’octobre 2012 (cf. infra).
 
@@ -10457,7 +9954,6 @@ Les hausses de cotisations résultant des réformes récentes majoreront la char
 \589. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre X : la prise en charge par l’assurance maladie des cotisations sociales des professionnels de santé, La Documentation française, septembre 2012, p. 287-308, disponible sur www.ccomptes.fr.
 
 <!-- p. 483 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10481,7 +9977,6 @@ De fait, comme la Cour a déjà eu l’occasion de le relever593, la croissance 
 
 <!-- p. 484 -->
 <!-- entete-page: 476 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 désormais en maîtriser strictement le coût, par exemple en gageant toute éventuelle augmentation par une diminution des prises en charge de cotisations maladie ou famille au bénéfice des mêmes professions. Ce dispositif aurait l’avantage incident d’orienter la gestion de ces régimes de manière plus responsable.
 
@@ -10502,7 +9997,6 @@ Les régimes de retraite des professions libérales se distinguent des autres r�
 \594. Instaurées par l'ordonnance n° 344 du 24 avril 1996. 595 . Inspection générale des affaires sociales, Gouvernance de l’organisation autonome d’assurance vieillesse des professions libérales, décembre 2010.
 
 <!-- p. 485 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LES RETRAITES DES PROFESSIONS LIBÉRALES
 
@@ -10522,7 +10016,6 @@ Une évolution de ce modèle vers une organisation davantage unifiée, apparaît
 
 <!-- p. 486 -->
 <!-- entete-page: 478 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La Cour formule les recommandations suivantes :
 
@@ -10537,14 +10030,12 @@ La Cour formule les recommandations suivantes :
 \73. gager une augmentation éventuelle de la contribution de l’assurance maladie aux régimes de prestations complémentaires vieillesse par une diminution équivalente de prise en charge de cotisations maladie ou famille pour les mêmes professions.
 
 <!-- p. 487 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # CINQUIÈME PARTIE
 
 # LA GESTION DE L’ASSURANCE MALADIE DÉLÉGUÉE À DES TIERS
 
 <!-- p. 489 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## Introduction
 
@@ -10560,7 +10051,6 @@ Ces différents délégataires ont remboursé en 2011 plus de 8 Md€ de prestat
 
 <!-- p. 490 -->
 <!-- entete-page: 482 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 C’est pourquoi la Cour, qui a déjà eu l’occasion de mettre en évidence les difficultés rencontrées par les mutuelles délégataires du régime général600, a cherché à mesurer à nouveau la qualité du service qu’elles rendent aux assurés sociaux et plus globalement dans un contexte de finances publiques qui nécessite de maîtriser le plus rigoureusement possible les dépenses de gestion, les progrès de gestion qu’elles ont pu réaliser, en cohérence avec les gains de productivité constatés au sein de la branche maladie601.
 
@@ -10569,14 +10059,12 @@ Une première enquête a analysé la manière dont les mutuelles de fonctionnair
 \600. Cour des comptes, Rapport public annuel 2003, chapitre III : les mutuelles de fonctionnaires de l’État gestionnaires du régime obligatoire d’assurance maladie, p. 245 à 296 ; La Documentation française, février 2003, disponible sur www.ccomptes.fr ; Rapport sur l’application des lois de financement de la sécurité sociale pour 2006, chapitre VIII : la gestion de l’assurance maladie par des mutuelles et des sociétés d’assurance, p. 233 à 257, La Documentation française, septembre 2006, disponible sur www.ccomptes.fr. 601. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XIII : la productivité dans les organismes de sécurité sociale du régime général p. 375 à 404, La Documentation française, septembre 2011, disponible sur www.ccomptes.fr.
 
 <!-- p. 491 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre XVII
 
 # La gestion par des mutuelles de l’assurance maladie obligatoire des agents publics
 
 <!-- p. 493 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10596,7 +10084,6 @@ L’enquête ainsi conduite montre que la qualité du service assuré par les mu
 
 <!-- p. 494 -->
 <!-- entete-page: 486 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Une gestion du régime général par délégation
 
@@ -10613,7 +10100,6 @@ Le champ de la délégation des mutuelles est sensiblement réduit par rapport �
 \603. Régime prévu par les lois organiques des 14 avril 1924 et 21 mars 1928. 604. La mutuelle nationale des hospitaliers et la mutuelle nationale territoriale, par exception, ont conclu un contrat pluriannuel de gestion directement avec la caisse nationale d’assurance maladie des travailleurs salariés.
 
 <!-- p. 495 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10641,7 +10127,6 @@ Ces derniers, qui portent sur la satisfaction globale des assurés, la mise en p
 
 <!-- p. 496 -->
 <!-- entete-page: 488 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les objectifs fixés sont peu exigeants. Celui qui permet à la CNAMTS de déterminer le niveau d’ouverture de la mutuelle vers d’autres organismes complémentaires 606 est atteint par toutes les mutuelles nationales607, alors même que leur niveau de conventionne-ment avec les différentes institutions d’assurance maladie complémentaires varie du simple au triple : si la mutualité fonction publique services a conclu plus de 730 conventions, la mutuelle nationale des hospitaliers en a conclu moins de 200.
 
@@ -10654,7 +10139,6 @@ Les données qui remontent à la CNAMTS via les audits réalisés par les caisse
 \606. Objectif dit « de conventionnement NOEMIE » qui consiste pour l'assurance maladie obligatoire à télétransmettre une feuille de soins à l’institution qui assure la couverture complémentaire de l'assuré. 607. C’est-à-dire les mutuelles de fonctionnaires d’État et deux mutuelles territoriales sur onze, la mutuelle nationale des hospitaliers et la mutuelle nationale des territoriaux. 608. La mutuelle générale obtient 93 % de satisfaction globale et la mutuelle Intériale 65 %.
 
 <!-- p. 497 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10676,7 +10160,6 @@ Certaines mutuelles ont pu considérer à certains moments que les objectifs de 
 
 <!-- p. 498 -->
 <!-- entete-page: 490 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 3 – Une gestion du risque largement en faux semblant
 
@@ -10699,7 +10182,6 @@ La méthodologie utilisée à cet égard par la CNAMTS comporte en effet des bia
 \611. Sous forme d’une fraction du taux de réalisation et du dispositif d’intéressement.
 
 <!-- p. 499 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10716,18 +10198,17 @@ Au total, 13 processus de gestion font l’objet d’un audit par la CNAMTS. Le 
 ###### Tableau n° 92 : résultats des processus remboursement pour l’ensemble des mutuelles d’agents publics en 2012
 
 <!-- tableau id=p499-t576 pages=499 -->
-Indicateur de moyen de maîtrise calculé par la CNAMTS
+- **Titre** : Indicateur de moyen de maîtrise calculé par la CNAMTS
 
 | Résultats des trois processus remboursements › Paiement des factures dématérialisées | Résultats des trois processus remboursements › Remboursements des factures papier | Résultats des trois processus remboursements › Règlement aux cliniques privées | Résultats moyens des 13 processus |
 | --- | --- | --- | --- |
 | 71,88 % | 82,64 % | 73,84 % | 83,79 % |
-<!-- /tableau -->
 
-Source :  caisse nationale d’assurance maladie des travailleurs salariés 612. Par exemple, la procédure destinée à encadrer le risque de non traitement des anomalies de paiement n’est en réalité qu’un document manuscrit listant les numéros de rejets dans le système d’information et donnant en quelques mots leur signification générale, sans aucune précision sur la façon dont les opérateurs de saisie doivent traiter ces anomalies.
+- **Source** : caisse nationale d’assurance maladie des travailleurs salariés 612. Par exemple, la procédure destinée à encadrer le risque de non traitement des anomalies de paiement n’est en réalité qu’un document manuscrit listant les numéros de rejets dans le système d’information et donnant en quelques mots leur signification générale, sans aucune précision sur la façon dont les opérateurs de saisie doivent traiter ces anomalies.
+<!-- /tableau -->
 
 <!-- p. 500 -->
 <!-- entete-page: 492 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les mutuelles rencontrent de fait des difficultés à obtenir les pièces justificatives de paiement à l’appui des factures électroniques transmises par les professionnels de santé et les établissements, ce qui peut les conduire à régler des prestations sans pouvoir les contrôler au regard des pièces justificatives. Ces difficultés ont été tout particulièrement constatées en matière de règlements aux cliniques613 et de paiement des factures dématérialisées des pharmaciens614. Au demeurant, la présence des pièces justificatives dans les mutuelles contrôlées par la Cour est faible, oscillant entre 5 % (mutualité fonction publique services) et 35 % des flux reçus (mutuelle complémentaire de la ville de Paris), alors qu’il devrait être proche de 100 %615.
 
@@ -10740,7 +10221,6 @@ Les différentes mutuelles contrôlées par la Cour sont inégalement investies 
 \613. Ainsi, la mutuelle MFP services a, en 2012, enregistré un montant de sommes payées à tort de presque 800 000 € (605 000 € pour les établissements de santé privés et 183 000 € pour les transporteurs sanitaires). 614. La mise en place par la CNAMTS du dispositif de transmission des pièces justificatives des pharmaciens dénommé « Scan ordo » s'est traduite par une réduction significative de transmission des pièces justificatives aux mutuelles. Cette application prévoit que les pharmaciens transmettent un CD-ROM contenant les images des ordonnances aux CPAM, mais les données concernant les mutuelles ne leur sont pas adressées par les CPAM. 615 . Un dispositif pour faciliter la prise en charge des pièces justificatives est actuellement en cours de déploiement par la CNAMTS pour celles ayant opté pour son système d’information.
 
 <!-- p. 501 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10756,7 +10236,6 @@ Il devient ainsi de plus en plus difficile pour des mutuelles ne disposant pas d
 
 <!-- p. 502 -->
 <!-- entete-page: 494 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## II - Un mode de gestion à reconsidérer
 
@@ -10781,7 +10260,6 @@ La convention d’objectifs et de gestion conclue entre la CNAMTS et l’État f
 - une rémunération supplémentaire pour le traitement des prestations en espèces des assurés non titulaires.
 
 <!-- p. 503 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10794,7 +10272,7 @@ Depuis 2005, le montant total des remises de gestion accordées par la CNAMTS a 
 ###### Tableau n° 93 : évolution des remises de gestion versées
 
 <!-- tableau id=p503-t268 pages=503 -->
-En M€
+- **Titre** : En M€
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10802,9 +10280,9 @@ En M€
 | Mutuelles de fonctionnaires d’État | 274,5 | 269,8 | 265 | 258,7 | 257,1 | 244,8 | 242,5 | - 11,6 % |
 | Mutuelles de fonctionnaires territoriaux et hospitaliers | 43,6 | 41,5 | 38,2 | 32,1 | 29,9 | 30,1 | 29 | - 33,5 % |
 | Total | 318,1 | 311,3 | 303,2 | 290,8 | 287 | 274,9 | 271,5 | - 14,6 % |
-<!-- /tableau -->
 
-Source :  caisse nationale d’assurance maladie des travailleurs salariés
+- **Source** : caisse nationale d’assurance maladie des travailleurs salariés
+<!-- /tableau -->
 
 L’enveloppe globale versée à ce titre s’est élevée en 2011 à 271,5 M€, dont près de 90 % versés aux mutuelles de fonctionnaires d’État. Pour ces dernières, le versement par bénéficiaire actif est harmonisé - hors rémunération liée aux agents non titulaires ou rémunération à la performance - depuis le 1er janvier 2013 seulement, car MFP services bénéficiait jusqu’à cette date d’un complément de rémunération liée au financement par la CNAMTS d’une partie de son plan social. La baisse des remises de gestion a été près de trois fois plus importante (-33,5 %) pour les mutuelles de fonctionnaires territoriaux et hospitaliers que pour les mutuelles de fonctionnaires d’État (-11,6 %). Depuis 2005, les frais de gestion unitaires des mutuelles de fonctionnaires ont diminué de 13,8 %.
 
@@ -10816,7 +10294,6 @@ Plusieurs facteurs expliquent cette évolution, au-delà de la fixation par la c
 
 <!-- p. 504 -->
 <!-- entete-page: 496 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 mutuelles de fonctionnaires d’État, et, globalement, de 35 % pour les mutuelles de fonctionnaires territoriaux ou hospitaliers619 ;
 
@@ -10827,7 +10304,7 @@ mutuelles de fonctionnaires d’État, et, globalement, de 35 % pour les mutuell
 ###### Tableau n° 94 : coût de gestion unitaire de l’assurance maladie par catégorie d’organisme
 
 <!-- tableau id=p504-t336 pages=504 -->
-En €
+- **Titre** : En €
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2011/2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10848,7 +10325,6 @@ Le mode de calcul actuel des remises de gestion n’est pas fondé sur les donn�
 \619. En 2004, le nombre de bénéficiaires s’élevait à 5 378 000 pour les mutuelles L. 712-6 et à 1 130 500 pour les mutuelles L. 211-4 (Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2006, chapitre VIII : la gestion de l’assurance maladie par des mutuelles et des sociétés d’assurance, La Documentation française, septembre 2006, p. 233-257, disponible sur www.ccomptes.fr). Pour la MNH, la diminution des effectifs est de 5 % sur la période. 620. En 2004, il atteignait 67,44 % pour MFP services et 64,42 % pour la MGEN. 621. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XIII : la productivité dans les organismes de sécurité sociale du régime général, La Documentation française, septembre 2011, p. 389-404, disponible sur www.ccomptes.fr.
 
 <!-- p. 505 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10870,7 +10346,6 @@ Du point de vue des finances publiques, la gestion de l’assurance maladie par 
 
 <!-- p. 506 -->
 <!-- entete-page: 498 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 encore, même si elles sont en diminution, de rémunérations favorables par rapport à l’évolution des coûts de gestion de la branche maladie.
 
@@ -10891,7 +10366,6 @@ Il n’est guère étonnant dans ces conditions que le coût de gestion par bén
 \623. Les mutuelles qui, à l’instar de la MNH, utilisent le système d'information de la CNAMTS sont obligées à une gestion distincte du régime obligatoire et du régime complémentaire, même si des interfaces permettent aux deux systèmes d’information de communiquer.
 
 <!-- p. 507 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10905,10 +10379,8 @@ Cette comptabilité analytique purement formelle n’est que rarement voire jama
 
 La productivité au sein des mutuelles examinées, très variable, se révèle toujours inférieure à celle de la branche maladie : alors qu’un salarié de la mutuelle complémentaire de la ville de Paris gère 972 bénéficiaires, ce ratio s’élève à plus de 1 900 bénéficiaires pour les plus performantes des mutuelles contrôlées dans le cadre de cette enquête, mais le réseau de l’assurance maladie gère plus de 2 250 bénéficiaires par équivalent temps plein.
 
-###### Tableau n° 95 : nombre de bénéficiaires gérés par équivalent temps plein en 2011
-
 <!-- tableau id=p507-t516 pages=507 -->
-Tableau n° 95 : nombre de bénéficiaires gérés par équivalent temps plein en 2011
+- **Titre** : Tableau n° 95 : nombre de bénéficiaires gérés par équivalent temps plein en 2011
 
 |  | Nombre de bénéficiaires actifs | ETP affectés au régime obligatoire | Nombre de bénéficiaires par ETP |
 | --- | --- | --- | --- |
@@ -10917,15 +10389,14 @@ Tableau n° 95 : nombre de bénéficiaires gérés par équivalent temps plein e
 | MGEN625 | 2 856 260 | 2 251 | 1 269 |
 | MCVPAP | 87 522 | 90 | 972 |
 | CPAM | 49 900 000 | 19 538 | 2 254 |
-<!-- /tableau -->
 
-Source :  caisse nationale d’assurance maladie des travailleurs salariés et mutuelles
+- **Source** : caisse nationale d’assurance maladie des travailleurs salariés et mutuelles
+<!-- /tableau -->
 
 [^624]: 624 . Coût utilisé pour le calcul de la remise de base pour les mutuelles de fonctionnaires d’État (L. 712-6) : 72,981 (BAM plafonné) x 59,834 % = 43,67 €. 625. Seuls les résultats 2012 ont été communiqués à la Cour par la MGEN, qui n’avait jusqu’à présent jamais tenté d’individualiser ses effectifs gérant le régime obligatoire.
 
 <!-- p. 508 -->
 <!-- entete-page: 500 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Cette situation nécessite des efforts de productivité des mutuelles d’autant plus élevés que la poursuite de la politique de dématérialisation conduite par la CNAMTS devrait se traduire à terme désormais rapproché par une nouvelle et sensible diminution du coût du bénéficiaire actif moyen au sein des CPAM et par une réduction de la part de leur activité que les caisses consacrent à la gestion des prestations. Il en résultera du fait de la diminution en parallèle du coût de gestion du bénéficiaire moyen et du coefficient de réalisation, une accélération du mouvement de baisse du montant unitaire de la remise de gestion qui doit être anticipé par les mutuelles.
 
@@ -10936,19 +10407,18 @@ Dans le même temps, la perspective d’une réduction des effectifs de la fonct
 En quatre ans, la population protégée au titre du régime obligatoire seul a nettement augmenté dans trois mutuelles. Ainsi pour la mutuelle générale de l’éducation nationale et la mutuelle nationale des hospitaliers, la population couverte au titre du régime obligatoire seul a augmenté entre 2008 et 2011 respectivement de près de 12 % et de plus de 13 %. Toutefois, sur la même période, la part des assurés protégés par les mutuelles au titre du régime obligatoire choisissant de ne plus bénéficier de la complémentaire proposée par la mutuelle tend à s’accroître significativement.
 
 <!-- tableau id=p508-t520 pages=508 -->
-Tableau n° 96 : part de la population protégée pour le régime obligatoire seul sur part de la population protégée régime obligatoire et régime complémentaire
+- **Titre** : Tableau n° 96 : part de la population protégée pour le régime obligatoire seul sur part de la population protégée régime obligatoire et régime complémentaire
 
 |  | 2008 › R.O. seul | 2008 › Population totale | 2008 › Part du R.O. seul | 2011 › R.O. seul | 2011 › Population totale | 2011 › Part du R.O. seul |
 | --- | --- | --- | --- | --- | --- | --- |
 | MGEN | 461 044 | 2 318 407 | 19,9 % | 522 603 | 2 310 334 | 22,6 % |
 | MFP services | 621 412 | 1 452 412 | 42,8 % | 639 748 | 1 420 797 | 45,0 % |
 | MNH | 124 589 | 355 410 | 35,0 % | 143 705 | 350 674 | 41,0 % |
+
+- **Source** : mutuelles
 <!-- /tableau -->
 
-Source :  mutuelles
-
 <!-- p. 509 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -10974,7 +10444,6 @@ Toutefois, ces réformes n’ont pas été engagées sur tous les plans. Ainsi l
 
 <!-- p. 510 -->
 <!-- entete-page: 502 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### L’enjeu des systèmes d’information
 
@@ -10993,7 +10462,6 @@ Alors que le logiciel Orion coûte près de 70 M€ euros par an à la mutuelle 
 Ce dispositif largement intégré, s’il est très avantageux pour la mutuelle nationale des hospitaliers en termes financiers et techniques, aboutit cependant à une situation paradoxale, qui vide de son sens le principe même de la délégation de gestion : la mutuelle est rémunérée à
 
 <!-- p. 511 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -11015,7 +10483,6 @@ De la même façon, les mutuelles de fonctionnaires d’État pourraient se voir
 
 <!-- p. 512 -->
 <!-- entete-page: 504 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 s’accroître encore entre leurs coûts de gestion et des remises de gestion dont la diminution doit s’accélérer, certaines mutuelles de fonctionnaires d’État pourraient souhaiter renoncer à la gestion du régime obligatoire, comme plusieurs petites mutuelles d’agents territoriaux l’ont fait récemment628. Or, en l’état actuel du droit, elles ne peuvent le faire. __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -11030,7 +10497,6 @@ Dans un contexte où la diminution prévisible des effectifs des fonctionnaires 
 Faute des évolutions dont elle avait alors souligné l’impérieuse nécessité, ce mode de gestion déléguée doit être reconsidéré comme la Cour l’avait recommandé en 2006 au bénéfice d’une reprise en gestion 628. Plusieurs mutuelles territoriales (L. 211-4), de dimension réduite, ont abandonné leur délégation de gestion (mutuelle Boissière du bâtiment - 7 000 bénéficiaires, mutuelle lyonnaise des transports et des métiers annexes, mutuelle nationale des fonctionnaires des collectivités territoriales - 17 000 bénéficiaires, mutuelle du bâtiment et travaux publics du sud-est - 8 500 bénéficiaires).
 
 <!-- p. 513 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA GESTION PAR DES MUTUELLES DE L’ASSURANCE MALADIE OBLIGATOIRE DES AGENTS PUBLICS
 
@@ -11059,14 +10525,12 @@ en tout état de cause :
 \78. insérer dans la prochaine convention d’objectifs et de gestion entre la CNAMTS et l’État des dispositions spécifiques relatives aux objectifs de qualité de service et de coûts de gestion à fixer à ces mutuelles.
 
 <!-- p. 515 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Chapitre XVIII
 
 # La sécurité sociale des étudiants
 
 <!-- p. 517 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11088,7 +10552,6 @@ Ce mode de gestion très spécifique, au périmètre complexe et à la gouvernan
 
 <!-- p. 518 -->
 <!-- entete-page: 510 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## I - Un mode de gestion singulier et peu encadré
 
@@ -11103,7 +10566,6 @@ La sécurité sociale étudiante 631 qui gère par délégation de la CNAMTS les
 [^631]: 631 . Le terme de « régime étudiant » couramment utilisé est impropre car les étudiants sont légalement affiliés au régime général et la délégation de gestion dont bénéficient les mutuelles n’est pas constitutive d’un régime de base. Le « régime étudiant » est un dispositif particulier d’affiliation et de service des prestations. 632. En application du 2° de l’article L. 381-8 du code de la sécurité sociale.
 
 <!-- p. 519 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11112,7 +10574,7 @@ LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 ###### Tableau n° 97 : aspects financiers de la sécurité sociale étudiante.
 
 <!-- tableau id=p519-t201 pages=519 -->
-En M€
+- **Titre** : En M€
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11122,9 +10584,9 @@ En M€
 | Remises de gestion de la CNAMTS | 86 | 82 | 81 | 82 | 86 | 93 |
 | Contribution d’équilibre des régimes de sécurité sociale | 468 | 497 | 527 | 528 | 493 | 504 |
 | Taux de couverture par les cotisations et recettes autres que les apports des régimes (b+c)/(a) (%) | 27,5 | 26,7 | 27,1 | 25,2 | 28,2 | 27,9 |
-<!-- /tableau -->
 
-Source :  CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 #### 2 – Un périmètre complexe
 
@@ -11140,7 +10602,6 @@ Les étudiants de 16 à 20 ans dont les parents ne relèvent pas du régime gén
 
 <!-- p. 520 -->
 <!-- entete-page: 512 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 les âges des individus, leurs activités professionnelles et le régime de rattachement de leurs parents. Ainsi, à titre d’exemple, les étudiants dont les parents relèvent du régime de la SNCF restent affiliés jusqu’à 28 ans à ce régime.
 
@@ -11161,7 +10622,6 @@ Cette sous-affiliation regrettable traduit une insuffisante coordination entre l
 \638. Article R. 313-2 du code de la sécurité sociale. 639. Repères, La vie étudiante, Observatoire de la vie étudiante, 2011. 640. En cas de besoins de soins lourds, ces situations font généralement l’objet de décisions d’espèce (régularisations rétroactives par les universités ou mobilisation des fonds de secours des mutuelles).
 
 <!-- p. 521 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11183,7 +10643,6 @@ De fait les contrats pluriannuels prévoient le suivi d’une vingtaine d’indi
 
 <!-- p. 522 -->
 <!-- entete-page: 514 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### 2 – Des objectifs auto-assignés
 
@@ -11202,7 +10661,6 @@ Les étudiants sont en meilleure santé, non seulement que le reste de la popula
 \642. Selon l’article L. 114-1 du code de la mutualité qui dispose que « les membres participants d'une mutuelle sont les personnes physiques qui bénéficient des prestations de la mutuelle à laquelle elles ont adhéré ».
 
 <!-- p. 523 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11222,7 +10680,6 @@ En définitive, seuls 26,6 % des étudiants relevant des mutuelles étudiantes p
 
 <!-- p. 524 -->
 <!-- entete-page: 516 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 * *   *
 
@@ -11245,7 +10702,6 @@ Sur les 20 indicateurs suivis par la CNAMTS pour les mutuelles, 11 concernent la
 Le dispositif mis en œuvre distingue les mutuelles à compétence nationale et les mutuelles à compétence régionale, les secondes faisant l’objet de diligences plus fréquentes que les premières. Pour ce qui concerne les mutuelles étudiantes, la LMDE appartient à la première catégorie et les SMER à la seconde. Parmi les diligences communes aux
 
 <!-- p. 525 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11271,12 +10727,9 @@ Un net contraste est apparu entre les résultats des observations de la Cour et 
 
 <!-- p. 526 -->
 <!-- entete-page: 518 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
-
-###### Tableau n° 98 : notes moyennes obtenues par les mutuelles à la question relative à la satisfaction globale de leurs affiliés dans l’enquête de la Cour
 
 <!-- tableau id=p526-t226 pages=526 -->
-Tableau n° 98 :  notes moyennes obtenues par les mutuelles à la question relative à la satisfaction globale de leurs affiliés dans l’enquête de la Cour
+- **Titre** : Tableau n° 98 :  notes moyennes obtenues par les mutuelles à la question relative à la satisfaction globale de leurs affiliés dans l’enquête de la Cour
 
 |  | Nombre de réponses | Note globale |
 | --- | --- | --- |
@@ -11290,9 +10743,9 @@ Tableau n° 98 :  notes moyennes obtenues par les mutuelles à la question relat
 | dont MEP (Sud-Est) | 73 | 3,15 |
 | dont MGEL (Est) | 146 | 3,37 |
 | dont SMEBA (Ouest) | 164 | 3,4 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Dans l’ensemble, les notes qui vont de 1 (« Pas du tout satisfait ») à 5 (« Très satisfait ») sont médiocres, particulièrement celles de la LMDE, de la SMEREP et de VITTAVI, qui représentent plus des deux tiers des affiliés au régime et qui n’obtiennent pas la moyenne (3).
 
@@ -11307,7 +10760,6 @@ Selon l’enquête réalisée par la Cour, seulement un quart des étudiants dé
 Des différences significatives se constatent entre la LMDE d’une part et les SMER d’autre part ainsi qu’entre les SMER entre elles. La LMDE est, avec VITTAVI et la SMEREP (Paris), celle des mutuelles étudiantes dont les affiliés disposent en moyenne le plus tardivement d’une carte en état de fonctionnement.
 
 <!-- p. 527 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11331,7 +10783,6 @@ Les mutuelles étudiantes procèdent à plus de créations de cartes Vitale que 
 
 <!-- p. 528 -->
 <!-- entete-page: 520 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 b)  La création des cartes Vitale
 
@@ -11348,7 +10799,6 @@ La mise en œuvre de ces nouvelles exigences a proportionnelle-ment plus affect�
 \648. Source : GIE Sésam –Vitale. 649. Source : service administratif national d’identification des assurés (SANDIA) de la caisse nationale d’assurance vieillesse des travailleurs salariés (CNAVTS).
 
 <!-- p. 529 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11370,7 +10820,6 @@ Cette difficulté très prononcée traduit un double phénomène de croissance d
 
 <!-- p. 530 -->
 <!-- entete-page: 522 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Pendant que le nombre d’appels entrants croissait fortement, le nombre d’appels traités se réduisait. Ceci s’explique par une gestion inadéquate des moyens techniques et humains mis en œuvre pour y faire face. Il faudrait que la LMDE multiplie par au moins trois le nombre de lignes pour obtenir une qualité comparable aux mutuelles étudiantes les mieux notées. L’insuffisance des moyens consacrés à la fonction téléphonique résulte d’un arbitrage parfaitement explicite et assumé de la direction de la LMDE qui est, au surplus, aggravée par des problèmes d’affectation des personnels aux postes prévus.
 
@@ -11391,7 +10840,6 @@ Un certain nombre de pratiques apparaissent anormales lorsqu’il s’agit d’e
 - de la réservation au bénéfice de ces mêmes affiliés d’une partie de la capacité de traitement du centre d’appels ;
 
 <!-- p. 531 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11413,7 +10861,6 @@ Seule la LMDE a pu fournir des statistiques complètes sur les motivations des p
 
 <!-- p. 532 -->
 <!-- entete-page: 524 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 À cet égard, la réduction drastique, de 150 à 60, du nombre d’accueils et d’agences de la LMDE si elle traduit un effort de rationalisation, a rendu plus difficile l’accès physique, malgré la mise en place de permanences itinérantes, alors même que la qualité très insuffisante des relations à distance le rendait parfois indispensable. L’évolution de la structure des motifs de fréquentation des accueils est ainsi marquée par un très fort accroissement des réclamations liées à la gestion du régime de base.
 
@@ -11428,7 +10875,6 @@ Il n’y a pas d’intéressement dans les mutuelles étudiantes sauf à la LMDE
 Alors que la mutuelle a constaté un résultat net négatif de près de 3,8 M€ sur la période 2007-2011, elle n’en a pas moins versé plus de 2,2 M€ d’intéressement, soit en moyenne 700 € par an et par personne. Les modalités de calcul de l’intéressement ont été modifiées en 2011 et ont permis de verser aux salariés un intéressement de plus de 600 000 € au lieu de moins de 200 000 € si l’on avait continué d’appliquer la formule précédente.
 
 <!-- p. 533 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11447,7 +10893,7 @@ De même, après prise en compte de l’évolution des effectifs, les frais de g
 ###### Tableau n° 99 : coûts de gestion unitaires de l’assurance maladie par catégories d’organismes
 
 <!-- tableau id=p533-t449 pages=533 -->
-En €
+- **Titre** : En €
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2011/2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11456,14 +10902,13 @@ En €
 | Coût du BAM 102* | 77,12 | 74,21 | 73,15 | 73,07 | 75,15 | 73,08 | 73,23 | -5,0 % |
 | Coût du BAM 50* | 67,79 | 65,04 | 64,95 | 65,68 | 66,82 | 65,7 | 65,88 | -2,8 % |
 
-* Bénéficiaire actif moyen des 102 meilleures caisses primaires d’assurance maladie (BAM 102) ou 50 meilleures (BAM 50) Source :  CNAMTS
+- **Note** : * Bénéficiaire actif moyen des 102 meilleures caisses primaires d’assurance maladie (BAM 102) ou 50 meilleures (BAM 50) Source : CNAMTS
 <!-- /tableau -->
 
 Seules les mutuelles étudiantes n’ont pas vu se réduire les coûts de gestion supportés par l’assurance maladie. En sus d’une fixation minimale à 52 € pour 2011 à 2013, elles ont même obtenu également que leur soient versées en 2011 et 2012, à la suite d’une décision du ministre de l’enseignement supérieur, deux majorations unitaires de 2,77 €. La justification alléguée pour ces dernières consistait dans les surcoûts qu’elles auraient supportés du fait de la mise en œuvre des réformes de l’assurance maladie en 2004 (parcours de soins, participations et franchises, carte Vitale 2).
 
 <!-- p. 534 -->
 <!-- entete-page: 526 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Indépendamment même de ces majorations, la remise de gestion unitaire est demeurée fixée à un niveau généreux. Elle avait été établie dans le précédent contrat pluriannuel de gestion sur la base d’un coefficient de réalisation par les mutuelles des missions des caisses primaires de 77,26 %. Lors de la renégociation de ce contrat en 2010, la CNAMTS estimait que ce coefficient devait être ramené à 57,60 %. En 2013, elle a précisé à la Cour qu’à son sens, il ne devrait plus être que de 37,61 % pour tenir compte des profondes mutations intervenues dans son réseau ces dernières années.
 
@@ -11480,7 +10925,6 @@ La comptabilité analytique des mutuelles étudiantes s’inspire des mêmes pri
 La méthode retenue considère que le rôle des mutuelles est de gérer le régime obligatoire, qu’elles ne proposent d’assurance complémentaires qu’à titre accessoire, et que le coût pertinent de l’activité relative au régime obligatoire est son coût de fourniture isolée quand le coût pertinent de l’activité complémentaire est son coût incrémental. Ce choix implique que ces mutuelles n’existent que pour la gestion du service public, ce qui paraît peu cohérent avec le poids relatif qu’occupent aujourd’hui en leur sein les activités complémentaires exercées dans un cadre concurrentiel : en moyenne près d’un quart des affiliés souscrivent une des garanties complémentaires proposées et celles-ci représentent l’essentiel du résultat.
 
 <!-- p. 535 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11502,7 +10946,6 @@ Le coût par affilié qu’il conviendrait de considérer pour la fixation des r
 
 <!-- p. 536 -->
 <!-- entete-page: 528 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ### C – Des niveaux de productivité faibles
 
@@ -11510,18 +10953,16 @@ Le coût par affilié qu’il conviendrait de considérer pour la fixation des r
 
 Sur le fondement du nombre de remboursements effectués et à périmètre comparable avec les caisses primaires, les niveaux de productivité sont significativement différents comme le fait apparaître le tableau suivant :
 
-###### Tableau n° 100 : productivités globales en 2011
-
 <!-- tableau id=p536-t307 pages=536 -->
-Tableau n° 100 : productivités globales en 2011
+- **Titre** : Tableau n° 100 : productivités globales en 2011
 
 |  | MGEL | SMEREP | MEP | UITSEM | LMDE | CPAM651 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectifs globaux | 110 | 87 | 63 | 114 | 640 | 40 368 |
 | Nombre de remboursements/salarié | 11 831 | 27 552 | 16 093 | 18 834 | 20 040 | 30 410 |
-<!-- /tableau -->
 
-Source :   mutuelles étudiantes, CNAMTS, calculs Cour des comptes
+- **Source** : mutuelles étudiantes, CNAMTS, calculs Cour des comptes
+<!-- /tableau -->
 
 Ainsi, à périmètre comparable, les mutuelles étudiantes paraissent significativement moins productives que les caisses primaires en ce qui concerne les remboursements par salarié. Il est vrai que joue défavorablement à cet égard l’affiliation d’un tiers de nouveaux étudiants chaque année. La prise en compte d’autres indicateurs, tel que le nombre de bénéficiaires par salarié, fait apparaître une situation moins défavorable pour les mutuelles étudiantes. Le positionnement relatif de la LMDE ne paraît en tout état de cause pas correspondre à l’avantage qu’elle devrait logiquement tirer de sa taille.
 
@@ -11530,7 +10971,6 @@ Si la plupart des mutuelles étudiantes ont, à l’image du réseau de l’assu
 \651. L’hypothèse chiffrée repose sur un coefficient de réalisation de 57,60 %.
 
 <!-- p. 537 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11554,7 +10994,6 @@ La mutuelle n’est certes pas restée sans réagir puisque réorganisée en 200
 
 <!-- p. 538 -->
 <!-- entete-page: 530 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ###### Les partenariats de la LMDE
 
@@ -11573,7 +11012,6 @@ Selon un communiqué de presse du 11 juillet 2013, ces liens privilégiés devra
 Cependant, un contrat signé avec Eurogroup (cabinet de conseil spécialisé sur les questions de stratégie) le 10 février 2010, qui visait à assister la mutuelle dans la conduite d’un nouveau projet de
 
 <!-- p. 539 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11591,7 +11029,6 @@ Au total, les coûts de gestion de l’assurance maladie obligatoire par les mut
 
 <!-- p. 540 -->
 <!-- entete-page: 532 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -11608,7 +11045,6 @@ Né aux lendemains de la seconde guerre mondiale à une époque où la sécurit�
 En tout état de cause, il apparaît indispensable de programmer une convergence rapide entre les remises de gestion versées aux mutuelles étudiantes et les coûts de revient des caisses primaires d’assurance maladie pour une activité équivalente, après avoir objectivé certains paramètres-clefs avec l’appui d’une commission indépendante.
 
 <!-- p. 541 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LA SÉCURITÉ SOCIALE DES ÉTUDIANTS
 
@@ -11627,19 +11063,16 @@ en tout état de cause :
 \82. insérer dans la prochaine convention d’objectifs et de gestion entre la CNAMTS et l’État des dispositions spécifiques relatives aux objectifs de qualité de service et de coûts de gestion à fixer à ces mutuelles, en impliquant le ministère de l’enseignement supérieur et de la recherche à leur élaboration.
 
 <!-- p. 543 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # ANNEXES
 
 <!-- p. 545 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Annexe 1
 
 # Récapitulatif des recommandations
 
 <!-- p. 547 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RECAPITULATIF DES RECOMMANDATIONS 539
 
@@ -11669,7 +11102,6 @@ RECAPITULATIF DES RECOMMANDATIONS 539
 
 <!-- p. 548 -->
 <!-- entete-page: 540 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 \8. abaisser au minimum de 0,2 point chaque année l’objectif de progression de l’ONDAM, c’est-à-dire le ramener à 2,4 % en 2014 (au lieu de 2,6 %), et à 2,3 % pour 2015 et 2016 (au lieu de 2,5 %) ;
 
@@ -11698,7 +11130,6 @@ RECAPITULATIF DES RECOMMANDATIONS 539
 \18. dans le cadre d’une stratégie de maîtrise du coût des niches sociales, présenter chaque année en loi de financement de la sécurité sociale les résultats de leur évaluation et les réformes envisagées pour remettre en cause les niches inefficaces ou inefficientes ;
 
 <!-- p. 549 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RECAPITULATIF DES RECOMMANDATIONS 541
 
@@ -11728,7 +11159,6 @@ RECAPITULATIF DES RECOMMANDATIONS 541
 
 <!-- p. 550 -->
 <!-- entete-page: 542 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 \28. subordonner le passage d’un établissement en difficulté financière devant le comité de la performance et de la modernisation de l’offre de soins (COPERMO) à une demande du directeur général d’ARS, qui doit être responsable, conjointement avec le chef d’établissement, de la mise en œuvre des recommandations du comité ;
 
@@ -11757,7 +11187,6 @@ RECAPITULATIF DES RECOMMANDATIONS 541
 \38. mener à bien dans les meilleurs délais l’étude nationale des coûts et mettre en œuvre une réforme de la tarification de l’HAD ;
 
 <!-- p. 551 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RECAPITULATIF DES RECOMMANDATIONS 543
 
@@ -11783,7 +11212,6 @@ RECAPITULATIF DES RECOMMANDATIONS 543
 
 <!-- p. 552 -->
 <!-- entete-page: 544 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### TROISIÈME PARTIE L’EFFICIENCE DU SYSTÈME DE SOINS ___________________ RECOMMANDATIONS ____________________
 
@@ -11808,7 +11236,6 @@ RECAPITULATIF DES RECOMMANDATIONS 543
 \54. au sein des établissements hospitaliers, définir un objectif de réduction de 10 à 15 % du volume d’actes à champ constant, dans le cadre de la mise en œuvre de la prescription connectée et d’actions de maîtrise de la prescription ;
 
 <!-- p. 553 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RECAPITULATIF DES RECOMMANDATIONS 545
 
@@ -11834,7 +11261,6 @@ RECAPITULATIF DES RECOMMANDATIONS 545
 
 <!-- p. 554 -->
 <!-- entete-page: 546 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 #### QUATRIÈME PARTIE LA SOUTENABILITE DE CERTAINS REGIMES DE
 
@@ -11865,7 +11291,6 @@ RECAPITULATIF DES RECOMMANDATIONS 545
 \73. gager une augmentation éventuelle de la contribution de l’assurance maladie aux régimes de prestations complémentaires vieillesse par une diminution équivalente de prise en charge de cotisations maladie ou famille pour les mêmes professions ;
 
 <!-- p. 555 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RECAPITULATIF DES RECOMMANDATIONS 547
 
@@ -11901,19 +11326,16 @@ en tout état de cause :
 
 <!-- p. 556 -->
 <!-- entete-page: 548 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 \82. insérer dans la prochaine convention d’objectifs et de gestion entre la CNAMTS et l’État des dispositions spécifiques relatives aux objectifs de qualité de service et de coûts de gestion à fixer à ces mutuelles, en impliquant le ministère de l’enseignement supérieur et de la recherche à leur élaboration.
 
 <!-- p. 557 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # Annexe 2
 
 # Le suivi des recommandations formulées antérieurement par la Cour
 
 <!-- p. 559 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES ANTÉRIEUREMENT PAR LA COUR
 
@@ -11935,16 +11357,13 @@ Comme le signalait le dernier rapport public annuel de la Cour, la précision de
 
 <!-- p. 560 -->
 <!-- entete-page: 552 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 budget de l’Etat dédié aux juridictions financières653, est vouée à rester relative car les situations où les suites constatées sont partielles recouvrent des degrés variables de mise en œuvre.
 
 Cette analyse fait apparaître que 65 % des recommandations des trois derniers rapports annuels de la Cour sur la sécurité sociale ont été suivies d’effet, 13 % d’entre elles étant complètement mises en œuvre et 52%  encore partiellement. Ce taux de suite est stable par rapport à celui constaté l’an dernier.
 
-###### Tableau n° 101 : suites données aux recommandations des trois précédents rapports
-
 <!-- tableau id=p560-t323 pages=560 -->
-Tableau n° 101 : suites données aux recommandations des trois précédents rapports
+- **Titre** : Tableau n° 101 : suites données aux recommandations des trois précédents rapports
 
 |  | RALFSS 2010 | RALFSS 2011 | RALFSS 2012 | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -11962,7 +11381,6 @@ Ces données témoignent des efforts accomplis par le gouvernement et les admini
 [^653]: 653 . Programme n° 164 « Cour des comptes et autres juridictions financières » relevant de la mission budgétaire « conseil et contrôle de l’Etat » rattachée au Premier ministre. Cour des comptes, Rapport public annuel 2013, Tome II « les suites », chapitre sur le suivi des recommandations, La Documentation française, février 2013, p. 9-13, disponible sur www.ccomptes.fr.
 
 <!-- p. 561 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES ANTÉRIEUREMENT PAR LA COUR
 
@@ -11975,19 +11393,15 @@ Toutefois, sur certains sujets tels par exemple que les aides publiques à l’�
 654 Voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour l’année 2010, chapitre IV : le suivi des recommandations formulées par la Cour, La Documentation française, septembre 2010, p. 101-108, disponible sur www.ccomptes.fr. 655. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour l’année 2012, chapitre XV : les dispositifs fiscaux et sociaux propres aux retraités, La Documentation française, septembre 2012, p. 435-458, disponible sur www.ccomptes.fr. 656. La fixation du taux des cotisations d’assurance maladie dues par les employeurs des IEG au niveau correspondant aux prestations en nature du régime général et celui des cotisations famille au niveau de droit commun répond à une recommandation de la Cour. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour l’année 2010, chapitre X : l’organisation de la protection sociale dans les industries électriques et gazières, La Documentation française, septembre 2010, p. 231-257, disponible sur www.ccomptes.fr. 657. Cour des comptes, Rapports sur l’application des lois de financement de la sécurité sociale pour les années 2011, chapitre XII  les aides publiques à l’épargne retraite, p. 349-371 et 2012 Chapitre X : la prise en charge par l’assurance maladie des cotisations sociales des professionnels libéraux, p. 289-308 et chapitre XI : les transports de patients à la charge de l’assurance maladie, p.311-338, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 563 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 # RÉPONSES DES ADMINISTRATIONS
 
 # ET DES ORGANISMES CONCERNÉS
 
 <!-- p. 565 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
-
-#### SOMMAIRE DES RÉPONSES
 
 <!-- tableau id=p565-t168 pages=565-566 -->
-SOMMAIRE DES RÉPONSES
+- **Titre** : SOMMAIRE DES RÉPONSES
 
 |  |  |
 | --- | --- |
@@ -12046,15 +11460,13 @@ SOMMAIRE DES RÉPONSES
 
 <!-- p. 566 -->
 <!-- entete-page: 558 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- p. 567 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
 <!-- tableau id=p567-t173 pages=567 -->
-559
+- **Titre** : 559
 
 |  |  |
 | --- | --- |
@@ -12070,7 +11482,6 @@ RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 <!-- /tableau -->
 
 <!-- p. 569 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12094,7 +11505,6 @@ S'agissant de l'assurance maladie, les travaux et recommandations de la Cour sur
 
 <!-- p. 570 -->
 <!-- entete-page: 562 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Ainsi, le développement de la chirurgie ambulatoire reste un axe prioritaire qui est notamment soutenu par un programme de gestion du risque fixant des taux cibles d'activité de chirurgie ambulatoire. Ce développement doit être accompagné par d'autres outils organisationnels et tarifaires incitant aux réorganisations nécessaires permettant une meilleure qualité et sécurité de prise en charge. En ce sens, les travaux menés dans le cadre du comité de la réforme de la tarification hospitalière (CORETAH) doivent notamment contribuer à l'élaboration de tarifs reflétant les coûts les plus efficients.
 
@@ -12111,7 +11521,6 @@ Nous considérons également que le bon positionnement des offreurs de soins, la
 Ainsi, comme la Cour le souligne, des études médico-économiques sont nécessaires préalablement au lancement de programmes de développement capacitaire. De même, les préconisations de la Cour s'agissant
 
 <!-- p. 571 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12133,7 +11542,6 @@ Un effort important de maîtrise des niches a ainsi déjà été réalisé au co
 
 <!-- p. 572 -->
 <!-- entete-page: 564 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Par ailleurs, nous partageons pleinement l'objectif d'évaluation progressive, dans le cadre d'un travail collectif, de l'ensemble des niches sociales, recommandé par la Cour.
 
@@ -12150,7 +11558,6 @@ Nous rappelons notre volonté de renforcer l'efficience de la gestion des presta
 L’évolution des modes d’intervention des mutuelles délégataires - dont la pertinence doit être réexaminée à l'aune, notamment, des préconisations de la Cour - a vocation à être examinée dans ce cadre. Comme le souligne la Cour, les modalités opérationnelles de gestion de l'assurance maladie et notamment les coûts de développement des systèmes d'information représentent un enjeu tout à fait significatif.
 
 <!-- p. 573 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12164,7 +11571,6 @@ Le Gouvernement ne peut donc que souscrire au constat de la Cour lorsque celle-c
 
 <!-- p. 574 -->
 <!-- entete-page: 566 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSE DU MINISTRE DE L'AGRICULTURE, DE
 
@@ -12189,7 +11595,6 @@ Cependant, un tel dispositif se heurterait à plusieurs difficultés :
 Enfin, il convient de noter que le remplacement du forfait agricole par un micro-BA a déjà fait l'objet de plusieurs études - études restées sans suite compte tenu de la complexité d'une telle réforme.
 
 <!-- p. 575 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12217,7 +11622,6 @@ L'article 10 de la loi de financement de la sécurité sociale pour 2007 a ainsi
 
 <!-- p. 576 -->
 <!-- entete-page: 568 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Ainsi, à l'instar de la situation existant avant la majoration de 25 % des revenus professionnels, l'assiette des cotisations sociales est identique que le non salarié soit ou non adhérent à un centre de gestion. Il ne semble pas opportun de remettre en cause cette neutralité de l'assiette sociale.
 
@@ -12238,7 +11642,6 @@ Si les caisses de MSA peuvent avoir communication par les services fiscaux des i
 Or, à la suite des travaux menés par le régime social des indépendants (RSI) visant une simplification de la déclaration des revenus des travailleurs indépendants non agricoles, des échanges automatiques ont été mis en place entre l'Agence centrale des organismes de sécurité sociale (pour le compte du RSI) et la DGFiP. Ces échanges, dont les modalités sont prévues dans l'arrêté du 28 septembre 2010, ont pour finalité de contrôler les éléments de revenus
 
 <!-- p. 577 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12264,7 +11667,6 @@ Il convient de signaler à cet égard que les deux tiers du produit de ces ITAF 
 
 <!-- p. 578 -->
 <!-- entete-page: 570 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## PREMIÈRE PARTIE – LA RÉDUCTION DES DÉFICITS ET LE FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
@@ -12283,7 +11685,6 @@ Le fait que l'ONDAM soins de ville ait été respecté en 2009 et sous-exécuté
 On peut d'ailleurs rappeler que la sous-exécution est particulièrement importante en 2012, car les dépenses constatées intègrent une provision pour rémunérations sur objectifs des professionnels à hauteur de 400 M€.
 
 <!-- p. 579 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12305,7 +11706,6 @@ En outre, je note que la signature d'un CREF contraint également fortement l'AR
 
 <!-- p. 580 -->
 <!-- entete-page: 572 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Par ailleurs, j'ajoute qu'un CREF est actuellement en cours de discussion à la demande du ministère. II sera finalisé dans les prochaines semaines (…).
 
@@ -12330,7 +11730,6 @@ Toutefois il ne peut être soutenu que la constitution irrégulière de provisio
 (…).
 
 <!-- p. 581 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12360,7 +11759,6 @@ Il est identifié comme étant le CH de proximité de 25 000 habitants et son ac
 
 <!-- p. 582 -->
 <!-- entete-page: 574 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Son activité chirurgicale, par nature limitée (actes pour lesquels l'hospitalisation ne peut pas excéder 48 heures et chirurgie ambulatoire) s'appuie sur 2 axes :
 
@@ -12393,7 +11791,6 @@ La mise en place d'une stratégie de coopération en lien avec l'hôpital pivot 
 o Un travail de fonds sur le déficit structurel et la fiabilisation des comptes (optimisation du bilan, remise à niveau des provisions
 
 <!-- p. 583 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12421,7 +11818,6 @@ Le centre hospitalier sollicite une aide de 29,5 M€  pour le financement de ce
 
 <!-- p. 584 -->
 <!-- entete-page: 576 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## Chapitre VIII La chirurgie ambulatoire
 
@@ -12448,7 +11844,6 @@ Concernant l'hospitalisation à domicile, la CNAMTS rejoint l'analyse de la Cour
 Elle partage la recommandation de la Cour sur la nécessité de disposer de référentiels qui permettraient de préciser la place de l'HAD au sein du système de soins en alternative à l'hospitalisation complète. A cet effet, la CNAMTS estime indispensable de procéder à des évaluations médico économiques comparatives par rapport aux autres modes de prise en charge.
 
 <!-- p. 585 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12476,7 +11871,6 @@ ET D’AIDE À LA PERSONNE (FEHAP)
 
 <!-- p. 586 -->
 <!-- entete-page: 578 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Ces honoraires et les dépassements sont donc contrôlables et maîtrisés, encadrés déjà par une logique de « zéro reste à charge après intervention des organismes complémentaires », à la différence de l'activité libérale de nombre de PH dans des EPS, lesquels encaissent souvent directement leurs honoraires et dépassements. (…) Plus globalement, la FEHAP souhaite que l'évolution de ces situations historiques puissent s'inscrire dans un échelonnement raisonnable, et non s'inscrire dans la date butoir du 11 août 2013 potentiellement très déstabilisante, et aussi très injuste au regard de l'indulgence relative dont bénéficie l'activité libérale dans les EPS.
 
@@ -12493,7 +11887,6 @@ Ce plan de continuation des activités s’accompagne d’autres opérations de 
 La fusion des deux structures n’ayant pas été retenue, l’autonomie de stratégie doit être retrouvée pour chacun des partenaires dans le cadre d’un projet médical de territoire aménagé en ce sens.
 
 <!-- p. 587 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12529,7 +11922,6 @@ Sur les montants des astreintes des pharmaciens, il convient de rappeler que bie
 
 <!-- p. 588 -->
 <!-- entete-page: 580 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Sur l'élargissement des compétences des ARS : la volonté de vouloir «aligner» l'organisation des gardes pharmaceutiques sur celle des gardes des transporteurs sanitaires est illusoire. En effet, un transport sanitaire sera nécessaire commandé par un prescripteur tel qu'il soit (urgentiste, SAMU...) et ce même lors des jours de garde.
 
@@ -12548,7 +11940,6 @@ En conclusion, l’UNPF estime que l'organisation des gardes pharmaceutiques par
 Sur le coût des gardes, la réduction de l'indemnisation forfaitaire entrain ait de fait une diminution du nombre de pharmaciens participant aux services de garde, voire une suppression du service de garde lui-même. Les pouvoirs publics pourraient envisager une réduction encore plus drue du nombre de secteurs de gardes. Ils devraient alois faire face au mécontentement des patients face à une inaccessibilité croissance des soins, et ce notamment en campagne.
 
 <!-- p. 589 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12576,7 +11967,6 @@ Ce constat opéré, il nous sera permis de douter, dans l’intérêt des patien
 
 <!-- p. 590 -->
 <!-- entete-page: 582 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 (…) Nous ne pouvons que réfuter l’affirmation selon laquelle « l’étanchéité des circuits de financement des trois systèmes nuit enfin à la définition par l’ARS d’une stratégie globale et cohérente sur son territoire de compétence ». Ce n’est pas en donnant compétence à l’ARS pour fixer le niveau des astreintes, voire des honoraires de garde et d’urgence versés aux pharmaciens d’officine, alors que le législateur a fait le choix, dans l’article L. 162-16-1 du code de la sécurité sociale, de confier cette prérogative à l’assurance maladie et aux organisations syndicales représentatives de la profession, que l’efficience du système global de permanence des soins ambulatoires sera améliorée.
 
@@ -12591,7 +11981,6 @@ RÉPONSE DE SOS MÉDECINS – FRANCE
 SOS Médecins a mis en place un dispositif de régulation médicale protocolisée qui optimise le couple régulation/effection. Un, ou plusieurs médecins, occupent en permanence la fonction de régulateurs dédiés responsables de toutes les décisions de régulation suite aux appels
 
 <!-- p. 591 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12617,7 +12006,6 @@ LOIRE
 
 <!-- p. 592 -->
 <!-- entete-page: 584 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 En moins d'un an l'amélioration du service rendu par ce dispositif me semble notable. L'intervention de ces médecins a permis de réduire spécifiquement les hospitalisations de personnes âgées et d'apporter une réponse structurée à la problématique des actes médico-légaux. A cet égard je souligne votre intérêt quant à la mise en place de l'expérimentation dans la région des Pays de la Loire qui a eu des effets positifs sur la mobilisation des médecins libéraux et au changement de comportement induits par ces expérimentations.
 
@@ -12634,7 +12022,6 @@ De manière plus générale, s’il est vrai que le nombre de secteurs condition
 Cette régulation libérale depuis le centre 15, forfaitisée et découplée du paiement à l’acte, est un moyen efficient pour garantir la pertinence des effections. La conséquence est une véritable maîtrise médicalisée des actes en PDSA. Les régulateurs ont, en effet, toute une palette d’actions à leur disposition, parmi lesquelles l’effection tend à diminuer en fréquence, au profit du conseil médical et de la télé prescription, ce qui est très précisément la situation en Poitou-Charentes.
 
 <!-- p. 593 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12656,7 +12043,6 @@ Pour conclure, je tiens à rappeler que le dispositif de permanence des soins am
 
 <!-- p. 594 -->
 <!-- entete-page: 586 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 préétablie, avec un dispositif partagé avec les médecins et adopté à l’unanimité par les instances de démocratie sanitaire lors des consultations obligatoires.
 
@@ -12681,7 +12067,6 @@ Pour poursuivre cet objectif, la CNAMTS partage le constat de la nécessité d'a
 Ainsi qu'il a été souligné précédemment, la politique de baisse de cotation des actes a permis de réaliser des économies substantielles depuis 2007, comprises entre 100 et 150 M€ chaque année conformément aux objectifs de l'ONDAM. La biologie médicale figure ainsi parmi les professions qui ont le plus fortement contribué aux efforts de réduction des dépenses.
 
 <!-- p. 595 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12707,7 +12092,6 @@ Elle serait rendue plus aisée par la conclusion d'un accord prix/volume. La CNA
 
 <!-- p. 596 -->
 <!-- entete-page: 588 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Une action sur la juste prescription des « actes d'irnrnunohématologie » (groupes sanguins) est cours de finalisation. Un référentiel proposé par la CNAMTS est d'ores et déjà validé par la HAS et fera l'objet d'une communication prochaine auprès des professionnels de santé et des établissements de santé. Une action relative à l'exploration biologique de la thyroïde est par ailleurs en cours d'élaboration660.
 
@@ -12724,7 +12108,6 @@ Les baisses tarifaires récurrentes de ces dernières années ont indéniablemen
 \660. Un référentiel relatif à la prescription du dosage de la thyréostimuline et des hormones thyroïdiennes sera également transmis par la CNAMTS à la HAS, dans le cadre de la procédure prévue à l'article L. 161-39 du code de la sécurité sociale.
 
 <!-- p. 597 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12746,7 +12129,6 @@ En conclusion, il semble souhaitable de réinstaurer un dialogue constructif ave
 
 <!-- p. 598 -->
 <!-- entete-page: 590 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 La conclusion de cet accord, toujours en concertation, permettrait de garantir un montant d'économie au moins équivalent à celui des années 2007-2012 et, par conséquent, une évolution maîtrisée des dépenses de biologie pour les années à venir, compatible avec la construction d'ONDAM contraints. A défaut d'accord, la CNAMTS se verrait toutefois dans l'obligation de réviser ses objectifs conventionnels, dans le cadre de l'échéance à venir de la convention en cours.
 
@@ -12769,7 +12151,6 @@ Les dispositions législatives intervenues depuis 2008 permettent aux assureurs 
 A l'appui de cette position, la CNAMTS étudie d'ores et déjà sur un label qualité concernant l'accès des bénéficiaires de la CMU-C aux équipements d'optique afin de mettre en place un dispositif généralisable sur
 
 <!-- p. 599 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12803,7 +12184,6 @@ La CNSA, dans le cadre des travaux de son observatoire du marché des aides tech
 
 <!-- p. 600 -->
 <!-- entete-page: 592 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Une étude a été entreprise par l'INC en 2010 et 2011 en partenariat avec la CNSA, à partir d'un examen des devis fournis par des audioprothésistes à leurs clients dans le cadre d'enquêtes mystères. Cette étude a montré de grosses lacunes dans le respect de la réglementation et donc dans l'information délivrée aux consommateurs. L'INC concluait que la faiblesse des sanctions n'encourageait pas les audioprothésistes à se conformer à leurs obligations.
 
@@ -12828,7 +12208,6 @@ Rendre les contrats responsables plus exigeants et sélectifs est une recommanda
 La recommandation d'ouvrir l'accès aux données pour les OCAM sur les domaines étudiés est particulièrement opportune. La Mutualité française soutient l'exigence de visibilité sur les pratiques tarifaires à travers le SNIIR-AM, condition de l'efficacité de la gestion du risque. Il conviendrait notamment que le datamart sur la LPP en cours de construction soit ouvert à tous les financeurs. II en va de même pour le DCIR (datamart comprenant
 
 <!-- p. 601 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12862,7 +12241,6 @@ Le postulat de la Cour est qu'il faut, en particulier dans le domaine de l'optiq
 
 <!-- p. 602 -->
 <!-- entete-page: 594 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Dans ce contexte, la Cour souligne que l'on pourrait envisager « la fin de la prise en charge par l'assurance maladie obligatoire de l'optique correctrice au bénéfice d'autres priorités de santé publique et notamment les audioprothèses ».
 
@@ -12887,7 +12265,6 @@ Il faut noter que ces obligations et interdictions ont pour objectif essentiel d
 Pour la FFSA la question n'est pas tant celle de l'accès aux données anonymisées de l'assurance maladie que celle de l'accès aux données détaillées des soins dispensés aux assurés dans certains domaines, dont celui de l'optique avec le niveau de correction des verres, par la voie du
 
 <!-- p. 603 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12921,7 +12298,6 @@ Chaque année, la CCMSA établit un bilan du contrôle externe sur la base d’�
 
 <!-- p. 604 -->
 <!-- entete-page: 596 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Sont ainsi produits pour chacune des caisses de MSA : le nombre de contrôles, le nombre de redressements en distinguant selon les différents profils d’assiette : employeurs, entreprises individuelles, revenus professionnels des non-salariés.
 
@@ -12942,7 +12318,6 @@ La MSA du Languedoc tient toutefois à préciser que son plan de contrôle vise 
 En 2014, La MSA du Languedoc s'attachera à mesurer les effets de la coordination qu'elle a mis en place avec les DGFiP de l'Hérault et du Gard pour disposer des situations fiscales ayant fait l'objet d'un redressement, des situations ayant des bénéfices agricoles forfaitaires  et déclarant des bénéfices industriels et commerciaux (BIC) et bénéfices non commerciaux (BNC), ces derniers non connus de notre organisme, ou des situations fiscales ayant enregistré un recalcul du forfait.
 
 <!-- p. 605 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -12972,7 +12347,6 @@ L’organisation autonome d’assurance vieillesse des professions libérales qu
 
 <!-- p. 606 -->
 <!-- entete-page: 598 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 (…)
 
@@ -12993,7 +12367,6 @@ Dans l’état actuel des choses, les seuls leviers qui peuvent être actionnés
 Cette articulation doit également être étudiée au regard des taux de remplacement. La proposition de la Cour visant à augmenter fortement les taux de cotisation du régime de base au motif que les taux de remplacement sont trop faibles ne semble pas fondée. En effet, les sections pour lesquelles le taux de remplacement est faible sont celles dans lesquelles beaucoup de
 
 <!-- p. 607 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13017,7 +12390,6 @@ Elle ne conçoit pas, comme le préconise la Cour, une mutualisation des réserv
 
 <!-- p. 608 -->
 <!-- entete-page: 600 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Sur ce point, la CIPAV a su par le passé s’adapter à l’arrivée de nouvelles professions, parfois contre son gré, comme ce fut le cas des moniteurs de ski, et a su intégrer de nouvelles caisses comme la CARGE (géomètres experts) et la CREA (enseignement artistique). Elle est aujourd’hui prête à discuter les conditions d’une intégration de caisses en difficulté démographique, dès lors que les conditions de neutralité actuarielles sont respectées.
 
@@ -13038,7 +12410,6 @@ Par ailleurs, le plafonnement de la participation financière de l’assurance m
 Le pilotage des PCV « comme des régimes de retraite » souhaité par la Cour suppose au contraire que soient bien distinguées, d’une part la fixation des paramètres des régimes en vue de leur équilibre, qui relève en dernier ressort de l’Etat, et d’autre part la participation des caisses maladie au financement, qui relève des négociations conventionnelles.
 
 <!-- p. 609 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13062,7 +12433,6 @@ Enfin, si la perspective de mutualiser les ressources des différents régimes p
 
 <!-- p. 610 -->
 <!-- entete-page: 602 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSE DE LA CAISSE AUTONOME DE RETRAITE ET DE PRÉVOYANCE DES INFIRMIERS, MASSEURS-KINÉSITHERAPEUTES, PÉDICURES-PODOLOGUES, ORTHOPHONISTES ET ORTHOPTISTES
 
@@ -13089,7 +12459,6 @@ L’architecture actuelle de l’organisation autonome d’assurance vieillesse 
 Les modifications des règles des régimes ne peuvent être effectives sans l’accord de la tutelle (publication de décrets ou arrêtés). Elle dispose ainsi de tous les moyens qui lui sont nécessaires pour exercer son rôle de
 
 <!-- p. 611 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13125,7 +12494,6 @@ Concernant la CARPV, si cette politique a pu paraitre offensive et douloureuse s
 
 <!-- p. 612 -->
 <!-- entete-page: 604 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les nombreux scénarios alternatifs étudiés par l'actuaire aident à la décision dans ce sens.
 
@@ -13154,7 +12522,6 @@ Aussi un scénario théorique de mutualisation des réserves, à partir de proje
 Concernant plus particulièrement les vétérinaires, les conclusions de la Cour sur l'agrégation des réserves des sections professionnelles, ne pourront qu'inquiéter dans leur finalité, alors que dans le même temps des projections fines et réalistes à long terme du régime complémentaire de la CARPV mettent en évidence sa pérennité.
 
 <!-- p. 613 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13180,7 +12547,6 @@ Nous considérons que l'acceptation des réformes nécessaires à tout régime s
 
 <!-- p. 614 -->
 <!-- entete-page: 606 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## CINQUIÈME PARTIE – LA GESTION DE L’ASSURANCE MALADIE DÉLÉGUÉE À DES TIERS
 
@@ -13203,7 +12569,6 @@ Les contrats pluriannuels de gestion des mutuelles de fonctionnaires prévoient 
 o Sur le niveau d'ambition de certains indicateurs, la CNAMTS rappelle que l'obtention des majorations maximales de quelques indicateurs est conditionnée à la réalisation par les mutuelles d'une
 
 <!-- p. 615 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13237,7 +12602,6 @@ La mutualisation des systèmes d'information est un chantier avancé pour les mu
 
 <!-- p. 616 -->
 <!-- entete-page: 608 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 Les mutuelles sont conscientes que la rémunération de leur gestion doit être établie en cohérence avec les critères établis pour les caisses d'assurance maladie, et bien évidemment à périmètre comparable tant les missions des caisses primaires et celles des mutuelles gestionnaires du régime comparable ne sont pas identiques.
 
@@ -13252,7 +12616,6 @@ La Cour recommande de mettre en concurrence les mutuelles et les caisses primair
 La Cour recommande un alignement des remises de gestion versées aux mutuelles sur les coûts de revient des caisses d'assurance maladie « en confiant à une commission indépendante la détermination du niveau de réalisation et celui du coût du bénéficiaire actif ». Cette recommandation a le mérite de reconnaître que le niveau des remises de gestion, décidé par l'assurance maladie avec l'accord de ses autorités de tutelle, n'est pas aujourd'hui fixé à partir de critères objectifs et indiscutables.
 
 <!-- p. 617 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13282,7 +12645,6 @@ Ces restructurations importantes affirment les objectifs et volontés de la MNH 
 
 <!-- p. 618 -->
 <!-- entete-page: 610 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## Chapitre XVIII La sécurité sociale des étudiants
 
@@ -13303,7 +12665,6 @@ o La CNAMTS tient à souligner l'écart existant entre les contrats des mutuelle
 La CNAMTS ne dispose donc que de peu de leviers d'actions sur les orientations organisationnelles des mutuelles d'étudiants et sur le pilotage de leur qualité de services. Néanmoins, les plans de maîtrise socle constituent un référentiel partagé permettant de suivre l'activité interne des mutuelles et dans une moindre mesure leur performance dans leur relation avec les assurés.
 
 <!-- p. 619 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13325,7 +12686,6 @@ A contrario, et dans le respect des orientations définies par les pouvoirs publ
 
 <!-- p. 620 -->
 <!-- entete-page: 612 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSE DE LA SOCIÉTÉ MUTUALISTE DES ÉTUDIANTS DE LA
 
@@ -13350,7 +12710,6 @@ En outre, la SMEREP rappelle qu’en termes de qualité de service, elle a basé
 En terme économique, la SMEREP réaffirme que la remise de gestion du régime étudiant correspond à un coût marginal par rapport au déficit de la couverture maladie des étudiants. En effet, au regard du montant actuel de la cotisation (207 €) et du nombre important des cotisations non perçues (exonération et non inscrit) par rapport aux prestations versées, la couverture
 
 <!-- p. 621 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13382,7 +12741,6 @@ La SMEREP propose :
 
 <!-- p. 622 -->
 <!-- entete-page: 614 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSE DU RESEAU NATIONAL DES MUTUELLES ETUDIANTES DE
 
@@ -13413,7 +12771,6 @@ Cette délégation de service public se fait aussi dans un cadre contraint, puis
 Les mutuelles de proximité du réseau emeVia sont des acteurs majeurs en matière de prévention auprès des étudiants et des lycéens pour les amener à réduire les comportements à risques. La prévention par les pairs, initiée par
 
 <!-- p. 623 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -13434,7 +12791,6 @@ Nous refusons sa remise en cause sur le seul fondement de la défaillance d'un d
 \663. A method in search of a theory : peer education and health promotion, Health Education Research, vol.14 n°2, 1999. P.235-247
 
 <!-- p. 625 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 ## GLOSSAIRE
 
@@ -13446,7 +12802,6 @@ CNAMTS Caisse nationale de l’assurance maladie des travailleurs salariés CNAV
 
 <!-- p. 626 -->
 <!-- entete-page: 618 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- tableau id=p626-t175 pages=626 -->
 |  |  |
@@ -13487,12 +12842,11 @@ CNAMTS Caisse nationale de l’assurance maladie des travailleurs salariés CNAV
 <!-- /tableau -->
 
 <!-- p. 627 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 GLOSSAIRE
 
 <!-- tableau id=p627-t175 pages=627-628 -->
-619
+- **Titre** : 619
 
 |  |  |
 | --- | --- |
@@ -13572,15 +12926,13 @@ GLOSSAIRE
 <!-- /tableau -->
 
 <!-- p. 628 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 <!-- p. 629 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Sécurité sociale 2013 – septembre 2013 -->
 
 GLOSSAIRE
 
 <!-- tableau id=p629-t175 pages=629 -->
-621
+- **Titre** : 621
 
 |  |  |
 | --- | --- |

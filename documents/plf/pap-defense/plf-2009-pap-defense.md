@@ -37,7 +37,6 @@ errata: []
 Version du 06/10/2008 à 13:10:17
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -165,7 +164,7 @@ L’évolution des crédits de la mission Défense traduit à la fois les résul
 Avertissement
 
 <!-- tableau id=p010-t272 pages=10 -->
-La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
+- **Titre** : La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
 
 | Mission / Programme |  | PLF 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -347,10 +346,8 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -369,10 +366,8 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 | Totaux |  | 520 842 893 | 1 058 163 523 | 222 200 000 | 55 044 500 | 1 856 250 916 | 8 981 000 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t535 pages=18 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -396,10 +391,8 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -418,10 +411,8 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 | Totaux |  | 498 321 666 | 1 030 284 181 | 116 500 000 | 41 449 500 | 1 686 555 347 | 15 382 000 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t527 pages=19 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -443,10 +434,8 @@ La défense doit s'adapter aux risques et menaces, et ainsi, relever l'ensemble 
 <!-- p. 20 -->
 <!-- entete-page: 20 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -473,10 +462,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -668,7 +655,7 @@ La prospective – partant de l'analyse stratégique (prospective géostratégiq
 ### INDICATEUR 1.1 : Taux de coopération européenne en matière de prospective, de recherche et de technologie
 
 <!-- tableau id=p030-t682 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,7 +693,7 @@ Cet objectif rend compte du rôle préventif de la DPSD dans sa mission de conco
 ### INDICATEUR 2.1 : Taux d’avis émis dans les délais prescrits
 
 <!-- tableau id=p032-t316 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,7 +705,7 @@ Cet indicateur de performance de la chaîne "habilitations" de la DPSD  est éla
 ### INDICATEUR 2.2 : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 <!-- tableau id=p032-t598 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -741,7 +728,7 @@ L’autonomie stratégique est un objectif majeur de notre politique de défense
 ### INDICATEUR 3.1 : Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p033-t466 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -753,7 +740,7 @@ Ce nouvel indicateur mesure le taux de progression de la réponse des études am
 ### INDICATEUR 3.2 : Performance de traitement des dossiers d’investissements étrangers en France
 
 <!-- tableau id=p033-t717 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -772,7 +759,7 @@ Les dossiers d'investissements étrangers sont transmis à la DGA par le minist�
 ### INDICATEUR 3.3 : Performance du dispositif de formation des grandes écoles de la DGA
 
 <!-- tableau id=p034-t337 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -800,7 +787,7 @@ Précisions méthodologiques sur l'indicateur : Cet indicateur permet de mesurer
 ### INDICATEUR 3.4 : Part des études amont contractualisées vers les PME/PMI
 
 <!-- tableau id=p035-t213 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -814,7 +801,7 @@ Le soutien étatique aux exportations d'armement est animé par la DDI en liaiso
 ### INDICATEUR 4.1 : Coût de la direction du développement international dans les contrats de vente à l’exportation
 
 <!-- tableau id=p035-t627 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,7 +824,7 @@ L’indicateur permet au décideur de prendre en compte de façon non univoque, 
 ### INDICATEUR 4.2 : Délai de traitement des dossiers d’exportation de matériels de guerre
 
 <!-- tableau id=p036-t203 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -855,7 +842,7 @@ La diplomatie de défense est définie comme la participation des forces armées
 ### INDICATEUR 5.1 : Taux de réalisation du plan de rationalisation de la représentation diplomatique de défense
 
 <!-- tableau id=p036-t652 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,7 +857,7 @@ Précisions méthodologiques sur l'indicateur : L'objectif de cet indicateur est
 ### INDICATEUR 5.2 : Taux de réalisation des plans de coopération
 
 <!-- tableau id=p037-t164 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -884,10 +871,8 @@ Précisions méthodologiques sur l'indicateur : Les plans de coopération des AD
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t221 pages=38 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -906,10 +891,8 @@ Précisions méthodologiques sur l'indicateur : Les plans de coopération des AD
 | Totaux |  | 520 842 893 | 1 335 408 023 | 1 856 250 916 | 520 842 893 | 1 215 083 023 | 1 735 925 916 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p038-t537 pages=38 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -938,10 +921,8 @@ DÉPENSES DE PERSONNEL
 
 ### ÉVOLUTION DES EMPLOIS
 
-### 1- Schéma d’emplois
-
 <!-- tableau id=p039-t163 pages=39 -->
-1- Schéma d’emplois
+- **Titre** : 1- Schéma d’emplois
 
 | Catégories | Effectifs exprimés en ETPT › PMEA 2009 | Effectifs exprimés en ETPT › Hors T2 du programme | Effectifs exprimés en ETPT › T2 | Crédits en euros › Crédits demandés pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -1058,10 +1039,8 @@ Le personnel civil du programme 144 représente 5,5% des effectifs civils du min
 <!-- p. 41 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
-### 4 - Flux prévisionnel de sorties et d’entrées
-
 <!-- tableau id=p041-t139 pages=41 -->
-4 - Flux prévisionnel de sorties et d’entrées
+- **Titre** : 4 - Flux prévisionnel de sorties et d’entrées
 
 | Personnes physiques | Sorties › Prévision PAP 2008 | Sorties › Prévision PAP 2009 | Entrées › Prévision PAP 2008 | Entrées › Prévision PAP 2009 |
 | --- | --- | --- | --- | --- |
@@ -1080,10 +1059,8 @@ Le personnel civil du programme 144 représente 5,5% des effectifs civils du min
 
 Le solde des entrées et sorties est négatif de – 284 personnels dont – 167 militaires et – 117 civils.
 
-### 4 – 1 - Prévisions de sorties en 2009
-
 <!-- tableau id=p041-t369 pages=41 -->
-4 – 1 - Prévisions de sorties en 2009
+- **Titre** : 4 – 1 - Prévisions de sorties en 2009
 
 | Personnes physiques | Sorties définitives (1) › Prévision | Sorties définitives (1) › Prévision | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) › Prévision | Autres sorties (2) › Prévision | Total › Prévision | Total › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1106,10 +1083,8 @@ Le solde des entrées et sorties est négatif de – 284 personnels dont – 167
 <!-- p. 42 -->
 <!-- entete-page: 42 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 4 – 2 - Prévisions d’entrées en 2009
-
 <!-- tableau id=p042-t139 pages=42 -->
-4 – 2 - Prévisions d’entrées en 2009
+- **Titre** : 4 – 2 - Prévisions d’entrées en 2009
 
 | Personnes physiques | Recrutements › Prévision › PAP 2008 | Recrutements › Prévision › PAP 2009 | Autres entrées (1) › Prévision › PAP 2008 | Autres entrées (1) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,10 +1103,8 @@ Le solde des entrées et sorties est négatif de – 284 personnels dont – 167
 
 (1) Les autres entrées correspondent notamment aux réintégrations à la suite des détachements, des retours de congés de non-activité, des retours de congés non-rémunérés et des transferts entre les programmes. Les prévisions d'entrées sur le programme en 2009 concernent principalement les services de renseignements (DGSE et DPSD). La direction générale de la sécurité extérieure (DGSE) bénéficiera d’un gain brut en 2009 de 70 ETPT civils et militaires (52,50 en gains net, en tenant compte des économies) dans le cadre du renforcement de la fonction « connaissance et anticipation ». Ces recrutements porteront essentiellement sur des agents de catégorie A, pour ce qui est des personnels civils et sur des officiers, en contribuant ainsi à améliorer les capacités d’expertise et techniques de ce service. La DPSD régularise la situation de ses 15 gendarmes maritimes et de l’air par leur intégration dans son PEA. En effet, ces militaires étaient jusqu’à présent rattachés fonctionnellement à ce service mais continuaient à être soldés par le programme 178.
 
-### 5 – Coûts moyens prévisionnels 5 – 1 – Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
-
 <!-- tableau id=p042-t574 pages=42 -->
-5 – Coûts moyens prévisionnels 5 – 1 – Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
+- **Titre** : 5 – Coûts moyens prévisionnels 5 – 1 – Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
 
 | € | Catégorie 21 Rémunération et indemnités (1) | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (2) | Coût moyen per capita 2009 | Coût moyen hors pensions per capita 2009 | Rappel du coût moyen hors pensions per capita du RAP 2007 (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,10 +1125,8 @@ Le solde des entrées et sorties est négatif de – 284 personnels dont – 167
 <!-- p. 43 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 43 -->
 
-### 5 – 2 – Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
-
 <!-- tableau id=p043-t139 pages=43 -->
-5 – 2 – Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
+- **Titre** : 5 – 2 – Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
 
 | € | Recrutements › Coût moyen per capita cat. 21 (1) | Recrutements › Coût HP et hors cat. 23 (2) | Sorties définitives › Coût moyen per capita cat.21 (1) | Sorties définitives › Coût HP et hors cat. 23 (2) |
 | --- | --- | --- | --- | --- |
@@ -1179,10 +1150,8 @@ Le solde des entrées et sorties est négatif de – 284 personnels dont – 167
 
 Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT négatif (effet de noria, évalué sur la prévision de sorties définitives avec l’hypothèse d’un remplacement intégral) à – 272 M€. La ventilation par programme a été réalisée au prorata de la masse salariale de chaque catégorie de personnels (civils et militaires) ; pour le programme 144, « Environnement et prospective de la politique de défense », l’impact du GVT est évalué respectivement à + 5,06 M€ pour le GVT positif et à - 7,14 M€ pour le GVT négatif.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p043-t593 pages=43 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1206,10 +1175,8 @@ L'autre composante essentielle réside dans les activités tournées vers l'étr
 
 ### ÉLÉMENTS SALARIAUX
 
-### 1 - Mesures générales
-
 <!-- tableau id=p044-t213 pages=44 -->
-1 -  Mesures générales
+- **Titre** : 1 -  Mesures générales
 
 | Mesures générales | Prévision 2009 (€) |
 | --- | --- |
@@ -1256,10 +1223,8 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
-### 1 - Cotisations au CAS Pensions
-
 <!-- tableau id=p045-t423 pages=45 -->
-1 - Cotisations au CAS Pensions
+- **Titre** : 1 - Cotisations au CAS Pensions
 
 | en euros | Réalisation RAP 2007 | Prévision PAP 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -1398,7 +1363,7 @@ Spécifique - fonctionnement
 ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
 <!-- tableau id=p048-t180 pages=48 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1426,10 +1391,8 @@ Les coûts bureautiques du programme 144 sont actuellement portés et répartis 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 49 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p049-t173 pages=49 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1445,7 +1408,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 469 910 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 450 092 914 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1453,10 +1416,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Analyse stratégique
-
 <!-- tableau id=p050-t207 pages=50 -->
-ACTION n° 01 : Analyse stratégique
+- **Titre** : ACTION n° 01 : Analyse stratégique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1468,10 +1429,8 @@ ACTION n° 01 : Analyse stratégique
 
 Les effectifs de cette action sont portés par les programmes 146, 178 et 212. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t415 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1495,10 +1454,8 @@ Le comité de cohérence des études prospectives (CCEP), qui regroupe les repr�
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Crédits spécifiques
-
 <!-- tableau id=p051-t266 pages=51 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1507,10 +1464,8 @@ Crédits spécifiques
 
 La Défense dispose du principal budget public en matière de recherche stratégique. Pour l'année 2009, le budget consacré à ces études est en augmentation de 5,4 % (en CP) par rapport à l'année 2008. L'objectif du programme est d'augmenter la part de ces études à l'horizon 2011-2012. Entre 80 et 90 études nouvelles seront engagées en 2009. Dans le cadre d'une véritable politique de recherche stratégique française et pour répondre aux besoins opérationnels des armées, la délégation aux affaires stratégiques poursuivra le lancement des thématiques de recherche triennales. Ces dernières expliquent l'écart entre le montant des AE et des CP prévu au budget. Le reste des études demeurera sur un rythme annuel, se divisant en parts égales entre des études de fond, d'analyse des grandes tendances stratégiques, et des études beaucoup plus opérationnelles, répondant à des besoins ponctuels et plus immédiats. Le coût unitaire affiché, moyenne globale, ne reflète pas la dispersion des montants attribués aux différentes études. Aux côtés des grands contrats d'études triennales regroupant plusieurs thèmes connexes et dont le montant peut atteindre 1 M€ sur trois ans, les montants des contrats d'études peuvent aller de 15 000 à 50 000 € environ selon le thème et la complexité des études.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p051-t534 pages=51 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1519,10 +1474,8 @@ DÉPENSES D’INTERVENTION
 
 ### TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
-### Crédits spécifiques
-
 <!-- tableau id=p051-t647 pages=51 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 |  | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1536,10 +1489,8 @@ Les subventions aux publications stratégiques s'inscrivent dans le projet desti
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 1
-
 <!-- tableau id=p052-t174 pages=52 -->
-SYNTHESE ACTION 1
+- **Titre** : SYNTHESE ACTION 1
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1550,7 +1501,7 @@ SYNTHESE ACTION 1
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p052-t309 pages=52 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * › Total action 1 › * Engagements – paiements effectués au Paiements associés | 2008 | 5,28* › 31/12/2007 › 2008 | 2009 |  | 2010 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1582,10 +1533,8 @@ La ventilation des effectifs figure dans la présentation des éléments transve
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t197 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1598,10 +1547,8 @@ Cette action comporte des dépenses de fonctionnement de la DGA (service d'archi
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p053-t392 pages=53 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1624,10 +1571,8 @@ Les besoins du service d’architecture des systèmes de forces (SASF) et du cen
 <!-- p. 54 -->
 <!-- entete-page: 54 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### . Autres crédits de fonctionnement
-
 <!-- tableau id=p054-t139 pages=54 -->
-. Autres crédits de fonctionnement
+- **Titre** : . Autres crédits de fonctionnement
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1656,10 +1601,8 @@ Ces crédits de fonctionnement sont consacrés aux études opérationnelles et t
 <!-- p. 55 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 55 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p055-t154 pages=55 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1668,10 +1611,8 @@ DÉPENSES D’INTERVENTION
 
 ### TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
-### Crédits spécifiques
-
 <!-- tableau id=p055-t266 pages=55 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1681,7 +1622,7 @@ Crédits spécifiques
 Le financement de la part française du budget administratif de l’agence européenne de défense (AED) est déterminé par l’accord entre les gouvernements partenaires européens. Ce budget est destiné à couvrir les dépenses de fonctionnement et de personnel s’inscrivant dans le cadre des missions qui lui sont confiées au titre de l'action commune. L’AED monte en puissance sur ses missions de soutien des États membres dans leur effort d’amélioration des capacités de la défense européenne en appui de la politique européenne de sécurité et de défense (PESD), notamment en matière de recherche et technologie. La prévision 2009 en AE comme en CP (4,65 M€) de la part française correspond au montant prévu à ce titre en 2008. Le budget 2009 de l’AED, en cours de discussion entre les membres, devrait être définitivement approuvé en novembre 2008. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p055-t550 pages=55 -->
-SYNTHESE ACTION 2
+- **Titre** : SYNTHESE ACTION 2
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1697,7 +1638,7 @@ SYNTHESE ACTION 2
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p056-t180 pages=56 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1715,10 +1656,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 | Total action 2 | 7,39 | 8,00 | 8,00 | 1,50 | 24,89 |  |  |
 <!-- /tableau -->
 
-### ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
-
 <!-- tableau id=p056-t529 pages=56 -->
-ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
+- **Titre** : ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécurité de la France
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1730,10 +1669,8 @@ ACTION n° 03 : Recherche et exploitation du renseignement intéressant la sécu
 
 La ventilation des effectifs figure dans la présentation des éléments transversaux du programme. A noter que les décisions issues du Livre blanc sur la défense et la sécurité nationale conduisent à une prévision d'augmentation significative du personnel entre 2009 et 2014.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p056-t705 pages=56 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1743,10 +1680,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 57 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 57 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p057-t150 pages=57 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1756,7 +1691,7 @@ DÉPENSES D’INVESTISSEMENT
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p057-t275 pages=57 -->
-SYNTHESE ACTION 3
+- **Titre** : SYNTHESE ACTION 3
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1778,7 +1713,7 @@ Reste à payer fin 2007 *
 Total action 3 51,17
 
 <!-- tableau id=p057-t560 pages=57 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,7 +1721,7 @@ Total action 3 51,17
 <!-- /tableau -->
 
 <!-- tableau id=p057-t622 pages=57 -->
-Engagements 2008
+- **Titre** : Engagements 2008
 
 | Total action 3 Paiements associés | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total | 179,45 2008 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- |
@@ -1794,7 +1729,7 @@ Engagements 2008
 <!-- /tableau -->
 
 <!-- tableau id=p057-t719 pages=57 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total action 3 Paiements associés | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total | 267,49 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- |
@@ -1804,10 +1739,8 @@ AU TITRE DE L’EXERCICE 2009
 <!-- p. 58 -->
 <!-- entete-page: 58 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SOUS-ACTION n° 31 : Renseignement extérieur
-
 <!-- tableau id=p058-t139 pages=58 -->
-SOUS-ACTION n° 31 : Renseignement extérieur
+- **Titre** : SOUS-ACTION n° 31 : Renseignement extérieur
 
 |  |
 | --- |
@@ -1823,10 +1756,8 @@ L’évolution à la hausse de certaines sous-catégories de coûts (formation, 
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p058-t469 pages=58 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1885,10 +1816,8 @@ Les précisions suivantes sont apportées :
 <!-- p. 60 -->
 <!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 4. Crédits spécifiques
-
 <!-- tableau id=p060-t139 pages=60 -->
-\4. Crédits spécifiques
+- **Titre** : 4. Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1906,10 +1835,8 @@ Les précisions suivantes sont apportées :
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p060-t418 pages=60 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -1919,7 +1846,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 <!-- /tableau -->
 
 <!-- tableau id=p060-t534 pages=60 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -1937,10 +1864,8 @@ Outre des opérations de rénovation ou d’entretien du parc existant, les dép
 <!-- p. 61 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 61 -->
 
-### SOUS-ACTION n° 32 : Renseignement de sécurité de défense
-
 <!-- tableau id=p061-t126 pages=61 -->
-SOUS-ACTION n° 32 : Renseignement de sécurité de défense
+- **Titre** : SOUS-ACTION n° 32 : Renseignement de sécurité de défense
 
 |  |
 | --- |
@@ -1966,10 +1891,8 @@ La DPSD est le service de renseignement dont dispose le ministre de la défense 
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p061-t570 pages=61 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1987,7 +1910,7 @@ La DPSD est le service de renseignement dont dispose le ministre de la défense 
 <!-- entete-page: 62 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p062-t156 pages=62 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -2018,10 +1941,8 @@ Les précisions suivantes sont apportées:
 <!-- p. 63 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 63 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p063-t139 pages=63 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2044,10 +1965,8 @@ Les précisions suivantes sont apportées :
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p063-t575 pages=63 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -2055,7 +1974,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 <!-- /tableau -->
 
 <!-- tableau id=p063-t665 pages=63 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -2088,10 +2007,8 @@ Equipement en matière d’informatique opérationnelle : AE - CP : 2,100 M€. 
 
 L’évolution en matière d'effectifs se caractérise en 2009 par une légère augmentation des cadres compensée par une diminution des effectifs de niveau II et III.  Les effectifs affectés à l'action restent marqués par une forte proportion de niveaux I. Les services d’attaché d’armement, ainsi que les représentations permanentes de la France auprès de l’Union européenne et de l’Atlantique Nord, relevant de la direction des systèmes de forces et des stratégies technologique, industrielle et de coopération (D4S), sont rattachés à l’action 4. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p064-t644 pages=64 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2102,10 +2019,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 65 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 65 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t154 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2130,7 +2045,7 @@ Les crédits demandés pour l’action 4 « Maîtrise des capacités technologiq
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p066-t174 pages=66 -->
-SYNTHESE ACTION 4
+- **Titre** : SYNTHESE ACTION 4
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2144,7 +2059,7 @@ SYNTHESE ACTION 4
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p066-t354 pages=66 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2173,10 +2088,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Crédits spécifiques
-
 <!-- tableau id=p067-t281 pages=67 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2184,7 +2097,7 @@ Crédits spécifiques
 <!-- /tableau -->
 
 <!-- tableau id=p067-t379 pages=67 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -2210,10 +2123,8 @@ Les études amont « Espace » financent les recherches et études directement r
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Crédits spécifiques
-
 <!-- tableau id=p068-t281 pages=68 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2230,10 +2141,8 @@ Les études amont « Classiques » concernent les travaux de R&T hors domaine es
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Crédits spécifiques
-
 <!-- tableau id=p068-t650 pages=68 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2276,10 +2185,8 @@ Les études amont « subventionnées » permettent plus particulièrement de fin
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p070-t278 pages=70 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2360,10 +2267,8 @@ Les précisions suivantes sont apportées :
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
-### Crédits spécifiques
-
 <!-- tableau id=p072-t213 pages=72 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2400,10 +2305,8 @@ ONERA : l’office national d’études et de recherches aérospatiales (ONERA),
 
 ### TRANSFERT AUX ENTREPRISES (CATÉGORIE 62)
 
-### Crédits spécifiques
-
 <!-- tableau id=p073-t440 pages=73 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2414,10 +2317,8 @@ Les crédits correspondent aux subventions destinées à soutenir les actions de
 
 ### TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
-### Crédits spécifiques
-
 <!-- tableau id=p073-t627 pages=73 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2435,10 +2336,8 @@ Les crédits correspondent :
 <!-- p. 74 -->
 <!-- entete-page: 74 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 05 : Soutien aux exportations
-
 <!-- tableau id=p074-t177 pages=74 -->
-ACTION n° 05 : Soutien aux exportations
+- **Titre** : ACTION n° 05 : Soutien aux exportations
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2454,10 +2353,8 @@ Par décision du ministre de la défense en date du 22 mai 2008, il a été déc
 
 - 45 postes supplémentaires : intégration à la DDI de personnes de la sous-direction du contrôle des transferts sensibles de la délégation aux affaires stratégiques (DAS/SDC). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t496 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2526,7 +2423,7 @@ Les précisions suivantes sont apportées :
 <!-- entete-page: 76 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p076-t165 pages=76 -->
-Autres dépenses liées à l’entretien du personnel : il s’agit de diverses dépenses pour le salon du Bourget. 2. Crédits liés à la structure
+- **Titre** : Autres dépenses liées à l’entretien du personnel : il s’agit de diverses dépenses pour le salon du Bourget. 2. Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2537,7 +2434,7 @@ Autres dépenses liées à l’entretien du personnel : il s’agit de diverses 
 <!-- /tableau -->
 
 <!-- tableau id=p076-t361 pages=76 -->
-En ce qui concerne les loyers, cette ligne supporte des frais de location de surface liés au salon du Bourget. 3. Autres crédits de fonctionnement
+- **Titre** : En ce qui concerne les loyers, cette ligne supporte des frais de location de surface liés au salon du Bourget. 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2565,7 +2462,7 @@ Les précisions suivantes sont apportées :
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p077-t174 pages=77 -->
-SYNTHESE ACTION 5
+- **Titre** : SYNTHESE ACTION 5
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2578,7 +2475,7 @@ SYNTHESE ACTION 5
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p077-t356 pages=77 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |
 | --- |
@@ -2599,10 +2496,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 | Total action 5 |  |  | 7,66 |  |  |  | 7,66 |
 <!-- /tableau -->
 
-### ACTION n° 06 : Diplomatie de défense
-
 <!-- tableau id=p077-t693 pages=77 -->
-ACTION n° 06 : Diplomatie de défense
+- **Titre** : ACTION n° 06 : Diplomatie de défense
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2619,10 +2514,8 @@ La ventilation des effectifs figure dans la présentation des éléments transve
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p078-t206 pages=78 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2641,10 +2534,8 @@ Les crédits de cette action recouvrent en 2009 :
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p078-t492 pages=78 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2697,10 +2588,8 @@ Les sous-catégories de coûts « autres dépenses de carburant » et « achat, 
 <!-- p. 80 -->
 <!-- entete-page: 80 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 4. Crédits spécifiques
-
 <!-- tableau id=p080-t139 pages=80 -->
-\4. Crédits spécifiques
+- **Titre** : 4. Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2713,10 +2602,8 @@ Les sous-catégories de coûts « autres dépenses de carburant » et « achat, 
 
 - Impôts, taxes et redevances : Il s’agit principalement des droits de douane et de la taxe foncière dus par les PPE.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t357 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2726,24 +2613,20 @@ DÉPENSES D’INTERVENTION
 
 ### TRANSFERT AUX ENTREPRISES (CATEGORIE 62)
 
-### Crédits spécifiques
-
 <!-- tableau id=p080-t482 pages=80 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
 | Interventions – PMG8 | 8 000 000 ** | 1 675 000 ** | 1 | Nombre de bénéficiaire | 1 675 000 |
 
-** Part Défense L'écart entre les AE et les CP s'explique par le fait que le programme PMG8 de lutte contre la prolifération a été lancé initialement par le ministère de l'écologie, du développement durable et de l'aménagement du territoire avant d'être transféré en cours d'exécution au ministère de la défense, sous la coordination du SGDN. Le ministère de la défense et le ministère des affaires étrangères et européennes assurent la poursuite du programme sur le plan budgétaire dès la fin 2008.
+- **Note** : ** Part Défense L'écart entre les AE et les CP s'explique par le fait que le programme PMG8 de lutte contre la prolifération a été lancé initialement par le ministère de l'écologie, du développement durable et de l'aménagement du territoire avant d'être transféré en cours d'exécution au ministère de la défense, sous la coordination du SGDN. Le ministère de la défense et le ministère des affaires étrangères et européennes assurent la poursuite du programme sur le plan budgétaire dès la fin 2008.
 <!-- /tableau -->
 
 ### TRANSFERT AUX AUTRES COLLECTIVITÉS (CATEGORIE 64)
 
-### Crédits spécifiques
-
 <!-- tableau id=p080-t696 pages=80 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2758,7 +2641,7 @@ Ces crédits correspondent à l’aide versée au gouvernement de la République
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p081-t187 pages=81 -->
-SYNTHESE ACTION 6
+- **Titre** : SYNTHESE ACTION 6
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2772,7 +2655,7 @@ SYNTHESE ACTION 6
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p081-t380 pages=81 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2798,10 +2681,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p082-t221 pages=82 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2816,7 +2697,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p082-t427 pages=82 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2827,7 +2708,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 3 269 | 3 549 |
 | dont hors plafond d'emplois opérateurs |  | 83 | 85 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Les écoles augmentent leurs effectifs dans le cadre de la politique de développement de la recherche et de l'enseignement supérieur. Cette augmentation est neutre financièrement grâce à la suppression de la taxe sur les salaires (LFR pour 2006, article 86).
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Les écoles augmentent leurs effectifs dans le cadre de la politique de développement de la recherche et de l'enseignement supérieur. Cette augmentation est neutre financièrement grâce à la suppression de la taxe sur les salaires (LFR pour 2006, article 86).
 <!-- /tableau -->
 
 <!-- p. 83 -->
@@ -2835,10 +2716,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p083-t165 pages=83 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2920,10 +2799,8 @@ Diplomatie de défense
 <!-- p. 85 -->
 <!-- entete-page: PLF 2009 Environnement et prospective de la politique de défense ANALYSE DES COÛTS Programme n° 144 85 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p085-t184 pages=85 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3129,10 +3006,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p095-t254 pages=95-96 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3200,10 +3075,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- p. 97 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 178 Préparation et emploi des forces 97 -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t254 pages=97-98 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3273,10 +3146,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p099-t255 pages=99-100 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3344,10 +3215,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- p. 101 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 178 Préparation et emploi des forces 101 -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p101-t254 pages=101-102 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3415,10 +3284,8 @@ OBJECTIF 5 Satisfaire aux contrats opérationnels permettant de contribuer à la
 <!-- p. 103 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 178 Préparation et emploi des forces 103 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p103-t237 pages=103 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3450,10 +3317,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (3)
-
-<!-- tableau id=p104-t342 pages=104 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+<!-- tableau id=p104-t342 pages=104 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -3480,10 +3346,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p105-t236 pages=105 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3769,7 +3633,7 @@ Cette hypothèse de montée en puissance maximale des forces concerne d’une pa
 ### INDICATEUR 1.1 : Taux de satisfaction de la fonction stratégique connaissance / anticipation
 
 <!-- tableau id=p116-t388 pages=116 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3784,7 +3648,7 @@ Précisions méthodologiques : L'indicateur 1.1 mesure l’efficacité des deux 
 ### INDICATEUR 1.2 : Taux de satisfaction de la posture de dissuasion nucléaire
 
 <!-- tableau id=p116-t739 pages=116 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3799,7 +3663,7 @@ Précisions méthodologiques : Les indicateurs et les commentaires associés, li
 ### INDICATEUR 1.3 : Taux de satisfaction de la fonction intervention permettant de faire face à une situation mettant en jeu la sécurité de la France
 
 <!-- tableau id=p117-t186 pages=117 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3839,7 +3703,7 @@ Dans l'hypothèse d’un conflit de grande ampleur, il importe de disposer d'une
 ### INDICATEUR 2.1 : Niveau de réalisation de la composante MCO
 
 <!-- tableau id=p118-t257 pages=118 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3855,7 +3719,7 @@ Le bon fonctionnement des matériels, traduit en taux de disponibilité par rapp
 ### INDICATEUR 2.2 : Niveau de réalisation des activités et de l’entraînement
 
 <!-- tableau id=p118-t625 pages=118 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3901,7 +3765,7 @@ La protection des citoyens et du territoire est la fonction première des forces
 ### INDICATEUR 3.1 : Taux de satisfaction du contrat opérationnel
 
 <!-- tableau id=p120-t144 pages=120 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3935,7 +3799,7 @@ La prévention a pour objectif de détecter les crises et de les traiter au plus
 ### INDICATEUR 4.1 : Efficacité des forces pré positionnées
 
 <!-- tableau id=p121-t144 pages=121 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3963,7 +3827,7 @@ Enfin, la performance sur cet objectif est conditionnée par la satisfaction pr�
 ### INDICATEUR 5.1 : Taux de satisfaction des contrats opérationnels permettant de faire face à la lutte contre l’instabilité
 
 <!-- tableau id=p122-t202 pages=122 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3974,7 +3838,7 @@ Enfin, la performance sur cet objectif est conditionnée par la satisfaction pr�
 | DCSEA | % | 96* | 93* |  | 90* | 93 | 95 |
 | DIRISI | % | 93,79* | 98,97* |  | 98 | 99,5 | 99,5 |
 
-* ancien périmètre Précisions méthodologiques : Ces indicateurs traduisent la performance des armées, directions et services de soutien opérationnel dans les interventions visant à la lutte contre l’instabilité. La notion de délai, primordiale dans la réussite de la mission, est intégrée dans la construction de l’indicateur. La performance recherchée consiste à remplir les contrats opérationnels, déclinés du Livre Blanc, selon les prescriptions décrites au paragraphe précédent. Explications sur la construction de l’indicateur : L’indicateur mesure, pour chacune des composantes, le niveau de réalisation du contrat opérationnel. La réalisation du contrat opérationnel s’entend comme l’aptitude des unités à être déployées dans le temps imparti, sur un nombre défini de théâtres. Source des données : Les états-majors d'armée et directions centrales. OBJECTIF n° 6 : Maîtriser le coût de la fonction RH
+- **Note** : * ancien périmètre Précisions méthodologiques : Ces indicateurs traduisent la performance des armées, directions et services de soutien opérationnel dans les interventions visant à la lutte contre l’instabilité. La notion de délai, primordiale dans la réussite de la mission, est intégrée dans la construction de l’indicateur. La performance recherchée consiste à remplir les contrats opérationnels, déclinés du Livre Blanc, selon les prescriptions décrites au paragraphe précédent. Explications sur la construction de l’indicateur : L’indicateur mesure, pour chacune des composantes, le niveau de réalisation du contrat opérationnel. La réalisation du contrat opérationnel s’entend comme l’aptitude des unités à être déployées dans le temps imparti, sur un nombre défini de théâtres. Source des données : Les états-majors d'armée et directions centrales. OBJECTIF n° 6 : Maîtriser le coût de la fonction RH
 <!-- /tableau -->
 
 Le premier facteur d'efficacité des armées réside dans un personnel qualifié et motivé. Le recrutement, la formation, la fidélisation et la reconversion en sont les paramètres qui doivent constamment s'adapter à l'évolution de la conjoncture. Par ailleurs, les rémunérations et les charges sociales pèsent plus de 70% dans le budget du programme. La maîtrise des coûts dans ce domaine est donc déterminante. Les leviers d'action sont les capacités à recruter, former et fidéliser. Recrutement et fidélisation sont eux-mêmes sous-tendus par des facteurs interdépendants : attraits du métier, déroulement de carrière, rémunération, possibilités de reconversion, identité et reconnaissance, moral.
@@ -3982,7 +3846,7 @@ Le premier facteur d'efficacité des armées réside dans un personnel qualifié
 ### INDICATEUR 6.1 : Coût annuel de recrutement par personnel ayant été recruté
 
 <!-- tableau id=p122-t664 pages=122 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4011,7 +3875,7 @@ Précisions méthodologiques : Cet indicateur permet de mesurer, en regard des b
 ### INDICATEUR 6.2 : Coût annuel de reconversion par personnel ayant bénéficié d’une aide
 
 <!-- tableau id=p123-t465 pages=123 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4033,7 +3897,7 @@ Les réformes qui se poursuivent dans le domaine de l’entretien des matériels
 ### INDICATEUR 7.1 : Évolution du coût de la fonction maintien en condition opérationnelle
 
 <!-- tableau id=p124-t297 pages=124 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4048,10 +3912,8 @@ Précisions méthodologiques : Sans comptabilité analytique performante, il est
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p125-t221 pages=125-126 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4119,10 +3981,8 @@ Précisions méthodologiques : Sans comptabilité analytique performante, il est
 <!-- p. 127 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 127 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p127-t143 pages=127 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -4138,7 +3998,7 @@ DÉPENSES DE PERSONNEL
 <!-- /tableau -->
 
 <!-- tableau id=p127-t345 pages=127 -->
-Catégorie AE = CP
+- **Titre** : Catégorie AE = CP
 
 |  |  |
 | --- | --- |
@@ -4149,10 +4009,8 @@ Catégorie AE = CP
 
 ### ÉVOLUTION DES EMPLOIS
 
-### 1 - Schéma d’emplois
-
 <!-- tableau id=p127-t457 pages=127 -->
-1 - Schéma d’emplois
+- **Titre** : 1 - Schéma d’emplois
 
 | Catégories | Effectifs exprimés en ETPT › PMEA 2009 | Effectifs exprimés en ETPT › Hors T2 du programme (1) | Effectifs exprimés en ETPT › T2 | Crédits en euros › Crédits demandés pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -4221,7 +4079,7 @@ Sous-officiers
 45,9%
 
 <!-- tableau id=p128-t544 pages=128 -->
-Répartition des personnels militaires du programme par armée, direction ou service
+- **Titre** : Répartition des personnels militaires du programme par armée, direction ou service
 
 |  | Prévision 2009 (1) ETPT | % des effectifs de l'armée ou du service concourant au P 178 | % des effectifs de l'armée ou du service concourant aux autres programmes du ministère |
 | --- | --- | --- | --- |
@@ -4284,10 +4142,8 @@ La population militaire est jeune, puisque relevant majoritairement du statut co
 <!-- p. 130 -->
 <!-- entete-page: 130 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 4 : Flux prévisionnel de sorties et d’entrées
-
 <!-- tableau id=p130-t139 pages=130 -->
-4 : Flux prévisionnel de sorties et d’entrées
+- **Titre** : 4 : Flux prévisionnel de sorties et d’entrées
 
 | Personnes physiques | Sorties › Prévision PAP 2008 | Sorties › Prévision PAP 2009 | Entrées › Prévision PAP 2008 | Entrées › Prévision PAP 2009 |
 | --- | --- | --- | --- | --- |
@@ -4305,7 +4161,7 @@ La population militaire est jeune, puisque relevant majoritairement du statut co
 <!-- /tableau -->
 
 <!-- tableau id=p130-t380 pages=130 -->
-Le solde des entrées et sorties est négatif  de – 7 079 personnels, dont – 6 205 militaires et – 874 civils 4 – 1 Prévisions de sorties en 2009
+- **Titre** : Le solde des entrées et sorties est négatif  de – 7 079 personnels, dont – 6 205 militaires et – 874 civils 4 – 1 Prévisions de sorties en 2009
 
 | Personnes physiques | Sorties définitives (1) › Prévision › PAP 2008 | Sorties définitives (1) › Prévision › PAP 2009 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2009 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2009 | Autres sorties (2) › Prévision › PAP 2008 | Autres sorties (2) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4327,10 +4183,8 @@ Le solde des entrées et sorties est négatif  de – 7 079 personnels, dont –
 <!-- p. 131 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 131 -->
 
-### 4 – 2 Prévisions d’entrées en 2009
-
 <!-- tableau id=p131-t139 pages=131 -->
-4 – 2 Prévisions d’entrées en 2009
+- **Titre** : 4 – 2 Prévisions d’entrées en 2009
 
 | Personnes physiques | Recrutements › Prévision › PAP 2008 | Recrutements › Prévision › PAP 2009 | Autres entrées (1) › Prévision › PAP 2008 | Autres entrées (1) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4355,10 +4209,8 @@ Le nombre de recrutement des militaires du rang et des volontaires reste toutefo
 
 Pour les personnels civils, la baisse des recrutements liée au non remplacement d’un fonctionnaire sur deux sera inégalement répartie selon les catégories ; en effet le ministère de la défense a décidé l’arrêt des recrutements d’ouvriers d’Etat en 2009.
 
-### 5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
-
 <!-- tableau id=p131-t532 pages=131 -->
-5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
+- **Titre** : 5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
 
 | € | Catégorie 21 Rémunération et indemnités (1) | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (2) | Coût moyen per capita 2009 | Coût moyen hors pensions per capita 2009 | Rappel du coût moyen hors pensions per capita du RAP 2007 (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4379,10 +4231,8 @@ Pour les personnels civils, la baisse des recrutements liée au non remplacement
 <!-- p. 132 -->
 <!-- entete-page: 132 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
-
 <!-- tableau id=p132-t139 pages=132 -->
-5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
+- **Titre** : 5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
 
 | € | Recrutements › Coût moyen per capita cat. 21 (1) | Recrutements › Coût HP et hors cat. 23 (2) | Sorties définitives › Coût moyen per capita cat.21 (1) | Sorties définitives › Coût HP et hors cat. 23 (2) |
 | --- | --- | --- | --- | --- |
@@ -4410,10 +4260,8 @@ Les coûts de sorties des personnels militaires sont sur ce programme inférieur
 
 Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT négatif (effet de noria, évalué sur la prévision de sorties définitives avec l’hypothèse d’un remplacement intégral) à – 272 M€. La ventilation par programme a été réalisée au prorata de la masse salariale de chaque catégorie de personnels (civils et militaires) ; pour le programme 178, « Préparation et emploi des forces », l’impact du GVT est évalué respectivement à + 145,40 M€ pour le GVT positif et à - 242,43 M€ pour le GVT négatif.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p132-t607 pages=132-133 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -4479,10 +4327,8 @@ Pour l’année 2009, les prévisions d’effectifs moyens mensuels déployés e
 
 ### ÉLÉMENTS SALARIAUX
 
-### 1 - Mesures générales
-
 <!-- tableau id=p134-t177 pages=134 -->
-1 - Mesures générales
+- **Titre** : 1 - Mesures générales
 
 | Mesures générales | Prévision 2009 (€) |
 | --- | --- |
@@ -4512,7 +4358,7 @@ Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point foncti
 Un effort particulier en matière de reconnaissance professionnelle du personnel civil est engagé depuis la loi de finances initiale pour 2003. Le projet de loi de finances pour 2009 s'inscrit dans la continuité de cet effort avec la mise en place de mesures de requalification de la filière administrative (requalification d'adjoints administratifs en secrétaires administratifs et de secrétaires administratifs en attachés). Le personnel militaire bénéficie de mesures statutaires générales avec la mise en œuvre d'un nouvel échelonnement indiciaire. Cette mesure se conjugue avec l'entrée en vigueur au 1er janvier 2009 des nouveaux statuts particuliers. Les grilles indiciaires associées vont alors être progressivement mises en œuvre pour l'ensemble des catégories de militaires à compter de 2009 (pour un montant de 65,5 M€ au niveau ministériel pour 2009), dans le cadre d'un plan triennal. Parallèlement, le contingent de postes en hors échelle B pour les colonels est augmenté. 2.2 - Mesures indemnitaires
 
 <!-- tableau id=p134-t716 pages=134 -->
-Mesures catégorielles liées aux évolutions indemnitaires Prévision 2009 (€)
+- **Titre** : Mesures catégorielles liées aux évolutions indemnitaires Prévision 2009 (€)
 
 | Personnel civil | Personnel civil |
 | --- | --- |
@@ -4526,7 +4372,7 @@ Mesures catégorielles liées aux évolutions indemnitaires Prévision 2009 (€
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 135 -->
 
 <!-- tableau id=p135-t130 pages=135 -->
-Mesures catégorielles liées aux évolutions indemnitaires Prévision 2009 (€)
+- **Titre** : Mesures catégorielles liées aux évolutions indemnitaires Prévision 2009 (€)
 
 | Personnel militaire | Personnel militaire |
 | --- | --- |
@@ -4553,10 +4399,8 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
-### 1- Cotisations au CAS Pensions
-
 <!-- tableau id=p136-t265 pages=136 -->
-1- Cotisations au CAS Pensions
+- **Titre** : 1- Cotisations au CAS Pensions
 
 | € | Réalisation RAP 2007 (1) | Prévision PAP 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -4633,7 +4477,7 @@ Il s’agit de dépenses, qui n’étant pas directement liées aux effectifs en
 | Autorisations d’engagement * | 87,8 | 0 | 0 | 0 | 15 | 60 | 162,8 |
 | Crédits de paiement | 18,4 | 15 | 14,6 | 14,6 | 15 | 58 | 135,6 |
 
-* Les engagements effectués intègrent 27,2 M€ engagés au titre des dédits ne devant pas, en principe, générer de paiements, ce qui explique la différence entre AE et CP pour le coût total de l’opération.
+- **Note** : * Les engagements effectués intègrent 27,2 M€ engagés au titre des dédits ne devant pas, en principe, générer de paiements, ce qui explique la différence entre AE et CP pour le coût total de l’opération.
 <!-- /tableau -->
 
 <!-- p. 138 -->
@@ -4654,7 +4498,7 @@ L’objectif est d’assurer la totalité des heures de vol prévues (environ 21
 ### 2. 2ème projet : CAPES France Présentation générale du projet
 
 <!-- tableau id=p138-t392 pages=138 -->
-CAPES France est un projet d’externalisation auprès de l’économat des armées (EdA) de la fonction « soutien » en opération extérieure en remplacement d’effectifs militaires.
+- **Titre** : CAPES France est un projet d’externalisation auprès de l’économat des armées (EdA) de la fonction « soutien » en opération extérieure en remplacement d’effectifs militaires.
 
 | Consommations (En millions d’euros) | 2007 et avant (réalisé) | 2008 | 2009 | 2010 | 2011 | 2012 et après | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4777,10 +4621,8 @@ Total P178 6 751,10 **
 <!-- p. 141 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 141 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p141-t173 pages=141 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4796,7 +4638,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 1 545 310 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 2 364 252 778 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant du reste à payer au 31 décembre 2006 (6 761,96 M€) résulte du montant du reste à payer au 31 décembre 2006 indiqué dans le rapport annuel de performances de 2006 (7 532,96 M€) corrigé de la manière suivante : - régularisation du double compte du montant des engagements juridiques sur les programmes d’armement confiés à l’OCCAR et à la NAHEMA (-21,56 M€) ; - prise en compte des montants d’engagements d’AE de la gestion 2006, définitivement arrêtés en loi de règlement 2006 (-204,08 M€) ; - correction du reste à payer au 31 décembre 2005 établi pour les opérations du niveau central, sur la base des engagements juridiques et non des engagements comptables (- 322, 31 M€) ; - transfert d’imputation d’opérations relatives aux munitions du programme 178 « préparation et emploi des forces » vers le programme 146 « équipement des forces » (- 223,05 M€).
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant du reste à payer au 31 décembre 2006 (6 761,96 M€) résulte du montant du reste à payer au 31 décembre 2006 indiqué dans le rapport annuel de performances de 2006 (7 532,96 M€) corrigé de la manière suivante : - régularisation du double compte du montant des engagements juridiques sur les programmes d’armement confiés à l’OCCAR et à la NAHEMA (-21,56 M€) ; - prise en compte des montants d’engagements d’AE de la gestion 2006, définitivement arrêtés en loi de règlement 2006 (-204,08 M€) ; - correction du reste à payer au 31 décembre 2005 établi pour les opérations du niveau central, sur la base des engagements juridiques et non des engagements comptables (- 322, 31 M€) ; - transfert d’imputation d’opérations relatives aux munitions du programme 178 « préparation et emploi des forces » vers le programme 146 « équipement des forces » (- 223,05 M€).
 <!-- /tableau -->
 
 <!-- p. 142 -->
@@ -4804,10 +4646,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Planification des moyens et conduite des opérations
-
 <!-- tableau id=p142-t207 pages=142 -->
-ACTION n° 01 : Planification  des moyens et conduite des opérations
+- **Titre** : ACTION n° 01 : Planification  des moyens et conduite des opérations
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4817,20 +4657,16 @@ ACTION n° 01 : Planification  des moyens et conduite des opérations
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p142-t346 pages=142 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 114 827 191 | 114 827 191 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p142-t434 pages=142 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4838,10 +4674,8 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations incorporelles de l’État | 2 315 000 | 2 315 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p142-t531 pages=142 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4956,10 +4790,8 @@ Au titre du PLF 2009, la principale mesure est le transfert des frais de fonctio
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p144-t362 pages=144 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5035,10 +4867,8 @@ Entretien, maintenance, formation et prestations de service : cette sous-catégo
 
 Au titre du PLF 2009, 6,55 M€ d’AE et 11,040 M€ de CP auparavant indûment positionnés sur la sous-action 14 en 2008 sont transférés sur la sous-action 13 (catégorie de coûts « autres » comme indiqué ci dessous).
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p146-t580 pages=146 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -5062,10 +4892,8 @@ Au titre du PLF 2009, la sous-action 13 a bénéficié d’un transfert de 1,866
 
 ### TRANSFERT AUX AUTRES COLLECTIVITÉS (CATÉGORIE 64)
 
-### Crédits spécifiques
-
 <!-- tableau id=p147-t262 pages=147 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | + | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5135,10 +4963,8 @@ Les évolutions notables prévues en 2009 pour la DRM, liées à la révision g�
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p148-t579 pages=148 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5182,10 +5008,8 @@ Les crédits liés à la structure sont destinés à permettre l'occupation et l
 <!-- p. 150 -->
 <!-- entete-page: 150 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p150-t152 pages=150 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5241,10 +5065,8 @@ Dans le PAP 2008, aucune demande de crédits n’avait été sollicitée au titr
 
 L'allocation est destinée à l'équipement de la DRM et des organismes extérieurs qui lui sont rattachés au profit de la chaîne de renseignement.
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51) ET INCORPORELLES (CATEGORIE 52)
-
 <!-- tableau id=p151-t403 pages=151 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51) ET INCORPORELLES (CATEGORIE 52)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51) ET INCORPORELLES (CATEGORIE 52)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -5327,10 +5149,8 @@ Les principales mesures de transfert (AE=CP) au sein du programme 178, modifiant
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p153-t161 pages=153 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5349,7 +5169,7 @@ Les principales mesures de transfert (AE=CP) au sein du programme 178, modifiant
 <!-- /tableau -->
 
 <!-- tableau id=p153-t456 pages=153 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -5357,7 +5177,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 | Télécommunications et transmissions (prestations au profit de tout le ministère) * | 968 346 |
 | Total | 1 058 346 |
 
-* Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses. Les crédits liés à l’homme sont en augmentation par rapport à 2008 compte tenu du rattachement de nouvelles unités (cette hausse n’est néanmoins pas proportionnelle aux effectifs en raison du caractère particulier du soutien de l’homme dans les organismes interarmées, qui reste en partie à la charge de l’armée d’origine). Les sous-catégories de coûts suivantes demeurent dans les actions et sous-actions des armées d’appartenance du personnel : alimentation du personnel militaire ayant droit, formation et instruction liées au cursus de chaque armée, habillement (hors équipement HSCT), compensatrice SNCF, changements de résidence.
+- **Note** : * Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses. Les crédits liés à l’homme sont en augmentation par rapport à 2008 compte tenu du rattachement de nouvelles unités (cette hausse n’est néanmoins pas proportionnelle aux effectifs en raison du caractère particulier du soutien de l’homme dans les organismes interarmées, qui reste en partie à la charge de l’armée d’origine). Les sous-catégories de coûts suivantes demeurent dans les actions et sous-actions des armées d’appartenance du personnel : alimentation du personnel militaire ayant droit, formation et instruction liées au cursus de chaque armée, habillement (hors équipement HSCT), compensatrice SNCF, changements de résidence.
 <!-- /tableau -->
 
 - Entretien du personnel : Formation et instruction : ces dépenses correspondent à des formations « métier » hors SIC (dont marchés publics, contrôle de gestion…). Habillement : cette rubrique concerne les équipements liés à la fonction « hygiène, sécurité et conditions du travail » (HSCT) et les équipements spécifiques des techniciens. Les effets militaires du paquetage commun sont réalisés par les armées d’appartenance du personnel.
@@ -5439,10 +5259,8 @@ Mesures de transfert (CP), modifiant le périmètre de l’action 1 sous-action 
 
 - 6,55 M€ d’AE et 11,04 M€ de CP transférés au profit de l’action 1 sous-action 13 pour la coordination des actions de guerre électronique, interopérabilité interarmées et simulation interarmées ; + 5 M€ en provenance du programme 146 dans le cadre de la reprise par la DIRISI, en lieu et place de la DGA/UM ESIO, des activités d’acquisition en série et de MCO des produits de sécurité étrangers et OTAN.
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p156-t287 pages=156 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -5483,10 +5301,8 @@ Les crédits de cette catégorie de coûts correspondent aux travaux d’infrast
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 1
-
 <!-- tableau id=p157-t174 pages=157 -->
-SYNTHESE ACTION 1
+- **Titre** : SYNTHESE ACTION 1
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5503,7 +5319,7 @@ SYNTHESE ACTION 1
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p157-t388 pages=157 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5518,17 +5334,15 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- /tableau -->
 
 <!-- tableau id=p157-t600 pages=157 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total action 1 Paiements associés | 348,57 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
 | Total action 1 | 234,37 | 81,64 | 32,31 | 0,25 | 348,57 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Préparation des forces terrestres
-
 <!-- tableau id=p157-t733 pages=157 -->
-ACTION n° 02 : Préparation des forces terrestres
+- **Titre** : ACTION n° 02 : Préparation des forces terrestres
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5541,20 +5355,16 @@ ACTION n° 02 : Préparation des forces terrestres
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p158-t197 pages=158 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 1 654 291 997 | 1 544 017 183 |
 <!-- /tableau -->
 
-### CONTENU DE L'ACTION 2
-
 <!-- tableau id=p158-t283 pages=158 -->
-CONTENU DE L'ACTION 2
+- **Titre** : CONTENU DE L'ACTION 2
 
 | Sous-actions | AE | CP |
 | --- | --- | --- |
@@ -5658,7 +5468,7 @@ Cette sous-action a pour vocation la gestion, le maintien en condition opératio
 Cette sous-action regroupe la composante terre de la SIMMAD (structure intégrée du maintien en condition opérationnelle des matériels aéronautiques de la défense). Elle regroupe 59 militaires et 51 civils.
 
 <!-- tableau id=p160-t396 pages=160 -->
-c. Activités principales des forces prévues en 2009
+- **Titre** : c. Activités principales des forces prévues en 2009
 
 | Matériels majeurs soutenus | Parc en unité | Age moyen |
 | --- | --- | --- |
@@ -5801,10 +5611,8 @@ S’agissant de l’entretien programmé des matériels terrestres, 2009 verra l
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p163-t388 pages=163 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5824,7 +5632,7 @@ S’agissant de l’entretien programmé des matériels terrestres, 2009 verra l
 <!-- /tableau -->
 
 <!-- tableau id=p163-t707 pages=163 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -5834,7 +5642,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 | Entretien programmé du personnel | 141 000 |
 | Total | 12 141 000 |
 
-* Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses.
+- **Note** : * Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses.
 <!-- /tableau -->
 
 <!-- p. 164 -->
@@ -5875,13 +5683,13 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- entete-page: 166 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p166-t154 pages=166 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
 | Coûts liés aux infrastructures * | 13 895 480 |
 
-* Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses. La baisse de la surface entretenue par l’armée de terre est liée à la création des bases de défense expérimentales. Energie : les actions entreprises dans le cadre du développement durable auront un impact sur les dépenses de la catégorie « énergie », y compris l'eau, qui, avec la gestion des déchets, fait partie des priorités de l'armée de terre dans ce domaine. Cette sous-catégorie de coûts a fait l'objet d'un transfert de 12,07 M€ de l'action 2 vers l'action 5 (sous-action 82) dans le cadre de l'expérimentation des bases de défense. Entretien, maintenance et travaux immobiliers : cette catégorie comprend les crédits dédiés à l’entretien des cadres de vie et de travail du personnel civil et militaire de la défense. Il s'agit principalement des différents travaux à la charge de l’attributaire de l’infrastructure imposés par la réglementation sur l’hygiène, la prévention des risques et la protection de l’environnement. Cette sous-catégorie de coûts a fait l'objet d'un transfert de 6,45 M€ de l'action 2 vers l'action 5 (sous-action 82) dans le cadre de l'expérimentation des bases de défense. 3. Autres crédits de fonctionnement
+- **Note** : * Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses. La baisse de la surface entretenue par l’armée de terre est liée à la création des bases de défense expérimentales. Energie : les actions entreprises dans le cadre du développement durable auront un impact sur les dépenses de la catégorie « énergie », y compris l'eau, qui, avec la gestion des déchets, fait partie des priorités de l'armée de terre dans ce domaine. Cette sous-catégorie de coûts a fait l'objet d'un transfert de 12,07 M€ de l'action 2 vers l'action 5 (sous-action 82) dans le cadre de l'expérimentation des bases de défense. Entretien, maintenance et travaux immobiliers : cette catégorie comprend les crédits dédiés à l’entretien des cadres de vie et de travail du personnel civil et militaire de la défense. Il s'agit principalement des différents travaux à la charge de l’attributaire de l’infrastructure imposés par la réglementation sur l’hygiène, la prévention des risques et la protection de l’environnement. Cette sous-catégorie de coûts a fait l'objet d'un transfert de 6,45 M€ de l'action 2 vers l'action 5 (sous-action 82) dans le cadre de l'expérimentation des bases de défense. 3. Autres crédits de fonctionnement
 <!-- /tableau -->
 
 <!-- tableau id=p166-t430 pages=166 -->
@@ -5902,7 +5710,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- /tableau -->
 
 <!-- tableau id=p166-t695 pages=166 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -5943,10 +5751,8 @@ OPEX. Ces consommations concernent essentiellement pour cette année des cartouc
 
 - Frais de contentieux et de réparation : Cette catégorie regroupe les crédits liés aux contentieux et aux réparations générés à l'occasion des activités en terrain libre (exercices, manœuvres) par les forces, dans le cadre de paiements effectués à leurs niveaux.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p168-t457 pages=168 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5958,10 +5764,8 @@ DÉPENSES D’INVESTISSEMENT
 
 S'agissant des équipements d'accompagnement et de cohérence, l'année 2009 s'inscrit dans la continuité des acquisitions en petites séries au profit des forces et de leur soutien. Une attention particulière sera portée au renseignement tactique d'origine électromagnétique. En ce qui concerne l'infrastructure, il s’agit de poursuivre l'effort de durcissement des installations en réaction aux nouveaux modes d'agression contre nos forces tout en maintenant une politique durable d'acquisition de structures légères redéployables et de systèmes opérationnels de fourniture d’électricité.
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p168-t688 pages=168 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -5976,7 +5780,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 169 -->
 
 <!-- tableau id=p169-t151 pages=169 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -6030,10 +5834,8 @@ Les crédits de munitions de l'année 2009 sont dédiés au soutien du missile a
 <!-- p. 170 -->
 <!-- entete-page: 170 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT (CATÉGORIE 52)
-
 <!-- tableau id=p170-t148 pages=170 -->
-DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT (CATÉGORIE 52)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT (CATÉGORIE 52)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -6044,10 +5846,8 @@ DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT (CATÉGORIE 52)
 
 Les acquisitions 2009 concernent le développement de logiciels destinés à l'évolution des outils de simulation opérationnelle ainsi que d'un ensemble de moyens de renseignement assisté par ordinateur, et à distance.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p170-t272 pages=170 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6060,10 +5860,8 @@ La principale mesure de l'année concerne le corps de réaction rapide européen
 
 ### TRANSFERT AUX AUTRES COLLECTIVITÉS (CATÉGORIE 64)
 
-### Crédits spécifiques
-
 <!-- tableau id=p170-t469 pages=170 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de AE | crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6098,7 +5896,7 @@ Reste à payer fin 2007 *
 Total action 2 1 625,08
 
 <!-- tableau id=p171-t219 pages=171 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- |
@@ -6112,7 +5910,7 @@ Total action 2 1 625,08
 Engagements 2008
 
 <!-- tableau id=p171-t303 pages=171 -->
-Total action 2 1 723,46
+- **Titre** : Total action 2 1 723,46
 
 | Paiements associés | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- |
@@ -6124,17 +5922,15 @@ Total action 2 1 723,46
 86,84 57,28 1 723,46
 
 <!-- tableau id=p171-t379 pages=171 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total action 2 Paiements associés | 1 893,41 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
 | Total action 2 | 941,60 | 506,72 | 286,51 | 158,58 | 1 893,41 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Préparation des forces navales
-
 <!-- tableau id=p171-t512 pages=171 -->
-ACTION n° 03 : Préparation des forces navales
+- **Titre** : ACTION n° 03 : Préparation des forces navales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6144,10 +5940,8 @@ ACTION n° 03 : Préparation des forces navales
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p171-t651 pages=171 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6303,7 +6097,7 @@ Pour assurer la disponibilité des sous-marins et des différentes installations
 #### b. Unités et effectifs concernés
 
 <!-- tableau id=p175-t534 pages=175 -->
-La base des sous-marins nucléaires lanceurs d'engins (SNLE) de l'Ile Longue ; la base des sous-marins nucléaires d'attaque (SNA) de Toulon.
+- **Titre** : La base des sous-marins nucléaires lanceurs d'engins (SNLE) de l'Ile Longue ; la base des sous-marins nucléaires d'attaque (SNA) de Toulon.
 
 | Bâtiments majeurs soutenus | Unités en parc | Age moyen |
 | --- | --- | --- |
@@ -6470,10 +6264,8 @@ Désignée « armée pilote du soutien » (APS) de l’implantation militaire fr
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p179-t463 pages=179 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6496,7 +6288,7 @@ Désignée « armée pilote du soutien » (APS) de l’implantation militaire fr
 <!-- entete-page: 180 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p180-t154 pages=180 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -6506,7 +6298,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 | Crédits liés à l’homme * | 1 597 441 |
 | Total | 5 757 361 |
 
-* Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses.
+- **Note** : * Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses.
 <!-- /tableau -->
 
 - Entretien du personnel : Alimentation : les dépenses d’alimentation constituent des dépenses réglementaires. Le ratio affiché est un ratio moyen pour environ 13 millions de repas servis (toutes catégories d'ayants droit confondues, tous types de repas confondus, pris en métropole et hors métropole, au sein des organismes de restauration propres à l'action ou hors de ces organismes). Une amélioration en 2006 des modalités de suivi des effectifs et du traitement des données comptables transmises directement par les unités de la marine a permis une consolidation des prévisions budgétaires en adéquation avec les résultats constatés. Dans un souci de rationalisation de la fonction restauration, la marine entend :
@@ -6538,7 +6330,7 @@ Changement de résidence : les dépenses associées sont supportées pour l’en
 <!-- /tableau -->
 
 <!-- tableau id=p181-t503 pages=181 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -6546,16 +6338,14 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 | Autres crédits liés à la structure * | 5 614 065 |
 | Total | 6 114 065 |
 
-* Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses. Energie : afin de pouvoir faire face aux augmentations de coût de l’énergie et de l’eau, un schéma directeur a été mis en place fixant des objectifs précis de réduction des consommations jusqu’à 2010. Entretien, maintenance et travaux immobiliers : la marine ne finance sur ce poste de dépenses que le petit entretien immobilier courant des unités dont 4 de ses écoles, ainsi que les prestations de services liées à l'entretien général du domaine qui lui est affecté, compte tenu du transfert vers l’action 5 des crédits destinés au fonctionnement de la base de défense (BdD) de Brest, mise sur pied à compter du 1er janvier 2009.
+- **Note** : * Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses. Energie : afin de pouvoir faire face aux augmentations de coût de l’énergie et de l’eau, un schéma directeur a été mis en place fixant des objectifs précis de réduction des consommations jusqu’à 2010. Entretien, maintenance et travaux immobiliers : la marine ne finance sur ce poste de dépenses que le petit entretien immobilier courant des unités dont 4 de ses écoles, ainsi que les prestations de services liées à l'entretien général du domaine qui lui est affecté, compte tenu du transfert vers l’action 5 des crédits destinés au fonctionnement de la base de défense (BdD) de Brest, mise sur pied à compter du 1er janvier 2009.
 <!-- /tableau -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p182-t139 pages=182 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6572,7 +6362,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- /tableau -->
 
 <!-- tableau id=p182-t384 pages=182 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -6581,7 +6371,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 | Autres crédits de fonctionnement * | 3 709 393 |
 | Total | 7 709 473 |
 
-* Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses.
+- **Note** : * Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses.
 <!-- /tableau -->
 
 - Carburants : Carburéacteur et autre carburant opérationnel : la dotation « carburéacteur » a été abondée de 2,628 M€ au titre de la TIPP. Le volume de carburants a été calculé pour permettre d’atteindre les objectifs d’activité fixés pour 2009. Autres dépenses de carburant : les autres carburants recouvrent essentiellement le carburant routier.
@@ -6637,10 +6427,8 @@ Les efforts de productivité et d’optimisation du soutien lancés depuis la di
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
-### Crédits spécifiques
-
 <!-- tableau id=p184-t405 pages=184 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6649,20 +6437,16 @@ Crédits spécifiques
 
 - Subventions pour charges de service public : Académie de marine : la marine verse une subvention à l’Académie de marine, établissement public administratif sous tutelle du ministère de la défense.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p184-t556 pages=184 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 80 440 000 | 88 475 080 |
 <!-- /tableau -->
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p184-t652 pages=184 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -6697,13 +6481,13 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p185-t489 pages=185 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * | Reste à payer fin 2007 * |
 | --- | --- |
 | Total action 3 | 2 219,58 ** |
 
-* Engagements – paiements effectués au 31/12/2007. ** Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés dans les outils comptables. A partir de 2007, la modification de la procédure de versement des crédits au CEA permet d’amorcer une régularisation progressive de cette situation. Les échéanciers présentés comprennent l’intégralité des besoins de paiements associés au reste-à-payer CEA.
+- **Note** : * Engagements – paiements effectués au 31/12/2007. ** Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés dans les outils comptables. A partir de 2007, la modification de la procédure de versement des crédits au CEA permet d’amorcer une régularisation progressive de cette situation. Les échéanciers présentés comprennent l’intégralité des besoins de paiements associés au reste-à-payer CEA.
 <!-- /tableau -->
 
 <!-- tableau id=p185-t571 pages=185 -->
@@ -6721,10 +6505,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- p. 186 -->
 <!-- entete-page: 186 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 04 : Préparation des forces aériennes
-
 <!-- tableau id=p186-t151 pages=186 -->
-ACTION n° 04 : Préparation des forces aériennes
+- **Titre** : ACTION n° 04 : Préparation des forces aériennes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6734,20 +6516,16 @@ ACTION n° 04 : Préparation des forces aériennes
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p186-t290 pages=186 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 2 250 951 912 | 1 878 791 362 |
 <!-- /tableau -->
 
-### CONTENU DE L'ACTION 4
-
 <!-- tableau id=p186-t376 pages=186 -->
-CONTENU DE L'ACTION 4
+- **Titre** : CONTENU DE L'ACTION 4
 
 | Sous-actions | AE | CP |
 | --- | --- | --- |
@@ -7038,10 +6816,8 @@ Dans le cadre du projet de loi de finances pour 2009, l’action 4 a enregistré
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p194-t161 pages=194 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7060,7 +6836,7 @@ Dans le cadre du projet de loi de finances pour 2009, l’action 4 a enregistré
 <!-- /tableau -->
 
 <!-- tableau id=p194-t477 pages=194 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7121,7 +6897,7 @@ Formation et instruction : les crédits de formation et d’instruction correspo
 <!-- entete-page: 196 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p196-t152 pages=196 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7147,14 +6923,14 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 | Munitions |  | 32 960 947 | 24 498 875 | ND | ND | ND |
 | Total |  | 1 944 838 847 | 1 571 080 296 |  |  |  |
 
-* Ce montant inclut une provision pour contrats pluriannuels de MCO de 346 M€.
+- **Note** : * Ce montant inclut une provision pour contrats pluriannuels de MCO de 346 M€.
 <!-- /tableau -->
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 197 -->
 
 <!-- tableau id=p197-t151 pages=197 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7218,20 +6994,16 @@ L’activité aérienne dont l’objectif, détaillé infra, est fixé à 238 15
 
 - Impôts et taxes : Cette sous-catégorie de coûts recouvre les redevances aéronautiques liées principalement à l’activité aérienne de la flotte de transport.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p199-t294 pages=199 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 82 648 355 | 76 168 802 |
 <!-- /tableau -->
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p199-t377 pages=199 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -7261,7 +7033,7 @@ Ces crédits permettent de répondre, au sein de domaines distincts, à des beso
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p200-t174 pages=200 -->
-SYNTHESE ACTION 4
+- **Titre** : SYNTHESE ACTION 4
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7276,7 +7048,7 @@ SYNTHESE ACTION 4
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p200-t363 pages=200 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7297,10 +7069,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- p. 201 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 201 -->
 
-### ACTION n° 05 : Logistique et soutien interarmées
-
 <!-- tableau id=p201-t151 pages=201 -->
-ACTION n° 05 : Logistique et soutien interarmées
+- **Titre** : ACTION n° 05 : Logistique et soutien interarmées
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7308,20 +7078,16 @@ ACTION n° 05 : Logistique et soutien interarmées
 | Crédits de paiement | 923 352 301 | 340 023 307 | 1 263 375 608 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p201-t247 pages=201 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 285 100 955 | 295 863 400 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p201-t334 pages=201 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7329,10 +7095,8 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations incorporelles de l’État | 565 000 | 565 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p201-t435 pages=201 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7343,7 +7107,7 @@ DÉPENSES D’INTERVENTION
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p201-t568 pages=201 -->
-SYNTHESE ACTION 5
+- **Titre** : SYNTHESE ACTION 5
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7360,13 +7124,13 @@ Ces montants intègrent les fonds de concours et attributions de produits du SSA
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p201-t755 pages=201 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * | Reste à payer fin 2007 * |
 | --- | --- |
 | Total action 5 | 142,88 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 202 -->
@@ -7379,7 +7143,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- /tableau -->
 
 <!-- tableau id=p202-t302 pages=202 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total action 5 Paiements associés | 508,25 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7451,7 +7215,7 @@ Les prévisions d’attributions de produits pour le SSA s’élèvent à 457,15
 <!-- entete-page: 204 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p204-t154 pages=204 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7469,10 +7233,8 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 <!-- p. 205 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 205 -->
 
-### 2. Crédits liés à la structure
-
 <!-- tableau id=p205-t139 pages=205 -->
-\2. Crédits liés à la structure
+- **Titre** : 2. Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7485,7 +7247,7 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 <!-- /tableau -->
 
 <!-- tableau id=p205-t302 pages=205 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7511,7 +7273,7 @@ Le volume d’unité d’œuvre retenu pour les établissements, mis en cohéren
 <!-- entete-page: 206 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p206-t154 pages=206 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7557,10 +7319,8 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 
 L’investissement est en diminution de près de 22,72 %. Cette baisse de la dépense est la conséquence d’un effort de rationalisation et d’optimisation de l’achat et de la vie des matériels en particulier du domaine technique.
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
-
 <!-- tableau id=p207-t477 pages=207 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -7574,7 +7334,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
 <!-- /tableau -->
 
 <!-- tableau id=p207-t681 pages=207 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7599,10 +7359,8 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 
 - Achat, location et entretien des matériels (fabrication) : L’achat, la location et l’entretien de matériels permettent principalement l’acquisition de matériels spécialisés du domaine de la santé. Les objectifs prioritaires pour ces équipements de service courant couvrent à la fois le domaine hospitalier et celui du soutien sanitaire des unités. Ce poste fait l’objet de nettes mesures de rationalisation et d’économies, en particulier dans le domaine non opérationnel. En 2009, dans le domaine hospitalier, la priorité est le respect des normes hospitalières de santé publique. Dans le domaine du soutien sanitaire des unités, le service poursuit la réalisation d’équipements de mise à niveau technique exigée par la bonne pratique médicale avec un objectif de rationalisation par la mise en œuvre des centres médicaux de bases de défense.. Pour les équipements opérationnels, prioritaires, l’année 2009 sera consacrée à la continuation de la réalisation de formations sanitaires de campagne et en particulier des hôpitaux mobiles de campagne (HMC). La nette augmentation constatée de la dépense est la conséquence d’une redistribution des crédits issus des attributions de produits entre les catégories de coûts et entre les titres 3 et 5.
 
-### DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ETAT (CATÉGORIE 52)
-
 <!-- tableau id=p208-t674 pages=208 -->
-DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ETAT (CATÉGORIE 52)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ETAT (CATÉGORIE 52)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -7616,10 +7374,8 @@ DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ETAT (CATÉGORIE 52)
 
 ### DÉPENSES D’INTERVENTION
 
-### TRANSFERTS AUX MENAGES (CATÉGORIE 61)
-
 <!-- tableau id=p209-t175 pages=209 -->
-TRANSFERTS AUX MENAGES (CATÉGORIE 61)
+- **Titre** : TRANSFERTS AUX MENAGES (CATÉGORIE 61)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -7628,10 +7384,8 @@ TRANSFERTS AUX MENAGES (CATÉGORIE 61)
 
 Ce poste regroupe les dépenses de bourses accordées aux stagiaires étrangers
 
-### TRANSFERTS AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
-
 <!-- tableau id=p209-t297 pages=209 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -7709,10 +7463,8 @@ Le SEA s’est engagé à développer les actions suivantes qui concourent simul
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p211-t289 pages=211 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7731,7 +7483,7 @@ Le SEA s’est engagé à développer les actions suivantes qui concourent simul
 <!-- /tableau -->
 
 <!-- tableau id=p211-t580 pages=211 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7768,7 +7520,7 @@ Habillement : les risques liés à la toxicité des produits et à leur inflamma
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 213 -->
 
 <!-- tableau id=p213-t151 pages=213 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7797,7 +7549,7 @@ FOD : la consommation de FOD sert exclusivement au chauffage d’établissements
 <!-- entete-page: 214 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p214-t154 pages=214 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7842,10 +7594,8 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 
 En 2009, le SEA lancera trois projets majeurs : l’acquisition de camions de l’avant, de moyens de stockage de campagne et de maintenance et d’approvisionnement centralisé des matériels.
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p215-t313 pages=215 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -7854,7 +7604,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 <!-- /tableau -->
 
 <!-- tableau id=p215-t411 pages=215 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -7877,10 +7627,8 @@ En 2009, le SEA lancera ou continuera les projets suivants :
 
 - participation du SEA au programme d’entretien des installations désactivées des oléoducs de défense commune : 1,1 M€. La dotation 2009 en CP est importante car la majorité des matériels commandés entre 2005 et 2008 sera livrée entre 2009 et 2010. En conséquence, le besoin de paiements est de 19,2 M€ en 2009.
 
-### DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT (CATÉGORIE 52)
-
 <!-- tableau id=p215-t671 pages=215 -->
-DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT (CATÉGORIE 52)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT (CATÉGORIE 52)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -7955,10 +7703,8 @@ Au total, cette sous-action bénéficie de crédits à hauteur de 83,36 M€ (en
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p217-t251 pages=217 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7973,7 +7719,7 @@ Au total, cette sous-action bénéficie de crédits à hauteur de 83,36 M€ (en
 <!-- /tableau -->
 
 <!-- tableau id=p217-t489 pages=217 -->
-Ces dépenses sont de même nature et caractéristique que celles figurant aux actions 2, 3 et 4. 2. Crédits liés à la structure
+- **Titre** : Ces dépenses sont de même nature et caractéristique que celles figurant aux actions 2, 3 et 4. 2. Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8051,10 +7797,8 @@ Au titre du PLF 2009, les principales mesures de transfert sont les suivantes :
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p219-t326 pages=219 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8097,10 +7841,8 @@ Entretien, maintenance, formation et prestations de service : cette sous-catégo
 <!-- p. 221 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 178 Préparation et emploi des forces 221 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p221-t139 pages=221 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8117,7 +7859,7 @@ Entretien, maintenance, formation et prestations de service : cette sous-catégo
 <!-- /tableau -->
 
 <!-- tableau id=p221-t390 pages=221 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -8125,7 +7867,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 | Transport de matériel * | 3 410 440 |
 | Total | 3 550 440 |
 
-* Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses.
+- **Note** : * Cette recette exceptionnelle sera constituée à partir du reliquat résultant de l’extinction de la procédure dérogatoire des masses.
 <!-- /tableau -->
 
 - Carburants : Autres dépenses de carburant : cette sous-catégorie de coûts rassemble les crédits dédiés aux véhicules des organismes, en augmentation par rapport à 2008 compte tenu de la hausse des prix des produits pétroliers.
@@ -8139,10 +7881,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- p. 222 -->
 <!-- entete-page: 222 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 4. Crédits spécifiques
-
 <!-- tableau id=p222-t139 pages=222 -->
-\4. Crédits spécifiques
+- **Titre** : 4. Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -8162,10 +7902,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 
 Le transfert de la BTI sur l’action 2 du P178 se traduit par une baisse des crédits de la sous-action 83 de 0,327 M€.
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p222-t460 pages=222 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -8176,7 +7914,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 ### Crédits de fabrication
 
 <!-- tableau id=p222-t609 pages=222 -->
-Il s’agit des achats de matériels pour les organismes de la sous-action. ACTION n° 06 : Surcoûts liés aux opérations extérieures
+- **Titre** : Il s’agit des achats de matériels pour les organismes de la sous-action. ACTION n° 06 : Surcoûts liés aux opérations extérieures
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8186,10 +7924,8 @@ Il s’agit des achats de matériels pour les organismes de la sous-action. ACTI
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p222-t748 pages=222 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8207,10 +7943,8 @@ Les crédits de cette action sont destinés à financer les surcoûts induits pa
 
 - hors titre 2 : la dotation 2009 (200 M€) correspond environ à 74 % des besoins si l'on se réfère au montant moyen des dépenses OPEX hors titre 2 constatées au cours des trois dernières années exécutées (2005, 2006, 2007), mais seulement 42 % des dépenses prévisionnelles 2008 (472 M€).
 
-### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
-
 <!-- tableau id=p223-t321 pages=223 -->
-DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
+- **Titre** : DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
 | Catégorie de coûts › Entretien du personnel › Déplacements et transport | Sous-catégorie de coûts › Alimentation des personnels militaires ayants droit - dont projet CAPES France - dont autres › Autres dépenses liées à l’entretien du personnel - dont projet CAPES France - dont autres › Transport stratégique - dont projet CAPES France - dont autres | Prévisions de crédits 2009 › AE › 34 500 000 12 500 000 22 000 000 › 67 500 000 25 000 000 42 500 000 › 84 000 000 12 500 000 71 500 000 | Prévisions de crédits 2009 › CP › 34 500 000 12 500 000 22 000 000 › 67 500 000 26 000 000 41 500 000 › 78 000 000 13 500 000 64 500 000 | Volume › 820 000 6 948 000 › ND ND › ND 1 200 pour 25 M€ 988 pour 35 M€ | Unité d'œuvre › Nombre de repas servis Nombre de repas servis › ND ND › ND heures de vol d’ANTONOV 124 jours de mer | Ratio (en CP) › 15,24 (1) (coût 3,17 (surcoût) › ND ND › ND 21 000 (2) 35 500 (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8229,20 +7963,16 @@ AE et 26 M€ en CP), ainsi qu’une partie des surcoûts liées aux autres dép
 
 - Déplacements et transports : Transport stratégique : la dépense de transport stratégique se décompose en une phase de projection aérienne et/ou maritime depuis la métropole ou les implantations de stationnement des forces, puis en une phase d’acheminement terrestre vers les zones de crise. Le volume de crédits estimé nécessaire pour 2009 s’élève à 84 M€ en AE et 78 M€ en CP. La différence entre les AE et les CP provient du fait qu’un certain nombre de contrats d’affrètements pluriannuels sont notifiés ou reconduits en 2009. Les crédits de transport de l’action 6 couvrent aussi le paiement à l’économat des armées (EdA) des prestations de transport multimodal dans le cadre du projet CAPES France (12,5 M€ en AE et 13,5 M€ en CP). Le transport stratégique aérien en OPEX est principalement satisfait par l’affrètement de gros porteurs (ANTONOV 124) dans le cadre du contrat SALIS, auquel participent 17 nations qui bénéficient ainsi d’une certaine autonomie dans le transport stratégique. Des affrètements ponctuels peuvent compléter ce dispositif. En attendant la mise en service de nouveaux vecteurs (A400 M), SALIS répond à un besoin opérationnel avéré, notamment dans le domaine du fret. Le coût unitaire de l'heure de vol est dégressif en fonction de l'activité réalisée par la France : pour 1 200 heures de vol effectuées dans l'année, le coût de l’heure de vol est d'environ 21 000 €, alors qu'il s'élève environ à 26 000 € pour 500 heures. Le transport stratégique maritime en OPEX est presque intégralement (97 %) mis en œuvre par l'affrètement de 3 navires rouliers (ECLIPSE, EIDER et PELICAN) à temps plein, ce qui a représenté 2/3 du coût du transport maritime OPEX en 2007. Le besoin de transport maritime dans le cadre des marchés d’affrètement, pour 2009, est estimé à 988 jours de mer avec un coût moyen du jour de mer évalué à 35 500 €. Les affrètements ponctuels aériens et maritimes représentent en moyenne 5,77 % du coût du transport stratégique annuel.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p224-t462 pages=224 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Transferts aux autres collectivités | 5 000 000 | 5 000 000 |
 <!-- /tableau -->
 
-### TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
-
 <!-- tableau id=p224-t545 pages=224 -->
-TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
+- **Titre** : TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
 | Catégorie de coûts | Prévisions de crédits 2008 › AE | Prévisions de crédits 2008 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -8250,7 +7980,7 @@ TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 <!-- /tableau -->
 
 <!-- tableau id=p224-t646 pages=224 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -8265,7 +7995,7 @@ Depuis 2008, la ressource ouverte en LFI permet de couvrir une partie des dépen
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p225-t174 pages=225 -->
-SYNTHESE ACTION 6
+- **Titre** : SYNTHESE ACTION 6
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8278,7 +8008,7 @@ SYNTHESE ACTION 6
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p225-t334 pages=225 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * Total action 6 44,32 * Engagements – paiements effectués au 31/12/2007 Paiements associés 2008 2009 2010 2011 Après 2011 Total | Reste à payer fin 2007 * Total action 6 44,32 * Engagements – paiements effectués au 31/12/2007 Paiements associés 2008 2009 2010 2011 Après 2011 Total | Reste à payer fin 2007 * Total action 6 44,32 * Engagements – paiements effectués au 31/12/2007 Paiements associés 2008 2009 2010 2011 Après 2011 Total | Reste à payer fin 2007 * Total action 6 44,32 * Engagements – paiements effectués au 31/12/2007 Paiements associés 2008 2009 2010 2011 Après 2011 Total | Reste à payer fin 2007 * Total action 6 44,32 * Engagements – paiements effectués au 31/12/2007 Paiements associés 2008 2009 2010 2011 Après 2011 Total | Reste à payer fin 2007 * Total action 6 44,32 * Engagements – paiements effectués au 31/12/2007 Paiements associés 2008 2009 2010 2011 Après 2011 Total | Reste à payer fin 2007 * Total action 6 44,32 * Engagements – paiements effectués au 31/12/2007 Paiements associés 2008 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8288,7 +8018,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 Engagements 2008
 
 <!-- tableau id=p225-t470 pages=225 -->
-Total action 6 338,27
+- **Titre** : Total action 6 338,27
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8298,7 +8028,7 @@ Total action 6 338,27
 AU TITRE DE L’EXERCICE 2009
 
 <!-- tableau id=p225-t562 pages=225 -->
-Engagements 2009
+- **Titre** : Engagements 2009
 
 | Total action 6 Paiements associés | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total | 226,00 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- |
@@ -8308,10 +8038,8 @@ Engagements 2009
 <!-- p. 226 -->
 <!-- entete-page: 226 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 07 : Surcoûts liés aux opérations intérieures
-
 <!-- tableau id=p226-t147 pages=226 -->
-ACTION n° 07 : Surcoûts liés aux opérations intérieures
+- **Titre** : ACTION n° 07 : Surcoûts liés aux opérations intérieures
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -8330,10 +8058,8 @@ Les crédits de cette action sont destinés à financer les surcoûts induits pa
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p227-t221 pages=227 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8348,7 +8074,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p227-t427 pages=227 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -8359,15 +8085,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 2 | 2 |
 | dont hors plafond d'emplois opérateurs |  | 0 | 0 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p227-t648 pages=227 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8457,10 +8181,8 @@ Surcoûts liés aux opérations intérieures
 <!-- p. 229 -->
 <!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 178 Préparation et emploi des forces 229 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p229-t171 pages=229 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -8606,10 +8328,8 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p236-t254 pages=236 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8639,10 +8359,8 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- p. 237 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 212 Soutien de la politique de la défense 237 -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p237-t254 pages=237 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8674,10 +8392,8 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p238-t255 pages=238 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8707,10 +8423,8 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- p. 239 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 212 Soutien de la politique de la défense 239 -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p239-t254 pages=239 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8740,10 +8454,8 @@ Le programme "Soutien de la politique de défense" regroupe les fonctions de dir
 <!-- p. 240 -->
 <!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p240-t237 pages=240 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8771,10 +8483,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p241-t236 pages=241 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -8930,7 +8640,7 @@ Cet objectif s’attache à mesurer la qualité des services rendus par l’admi
 ### INDICATEUR 1.1 : Proportion des décrets d’application des lois dont la préparation incombe aux services du ministère, pris ou modifiés dans le délai de six mois
 
 <!-- tableau id=p248-t583 pages=248 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8955,7 +8665,7 @@ L’objectif de la politique immobilière du ministère consiste à mettre à la
 ### INDICATEUR 2.1 : Taux d’évolution des opérations d’infrastructure programmées
 
 <!-- tableau id=p249-t526 pages=249 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8971,7 +8681,7 @@ Précisions méthodologiques : Cet indicateur a été créé en 2006, sa faibles
 ### INDICATEUR 2.2 : Taux de vacance des logements familiaux
 
 <!-- tableau id=p250-t144 pages=250 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8984,7 +8694,7 @@ Précisions méthodologiques : Jusqu'au PAP 2007, cet indicateur mesurait de man
 ### INDICATEUR 2.3 : Taux d’intervention du service d’infrastructure
 
 <!-- tableau id=p250-t488 pages=250 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9003,7 +8713,7 @@ Le renforcement de la rationalisation des projets informatiques se poursuit sur 
 ### INDICATEUR 3.1 : Part du budget annuel des projets de système d’information d’administration et de gestion allouée à des projets concernant au moins trois grands organismes subordonnés au ministre
 
 <!-- tableau id=p251-t338 pages=251 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9015,7 +8725,7 @@ Précisions méthodologiques : Il s’agit de mesurer les engagements réalisés
 ### INDICATEUR 3.2 : Taux d’évolution du coût initial des projets
 
 <!-- tableau id=p251-t611 pages=251 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9042,7 +8752,7 @@ Cet objectif vise à l'amélioration de la qualité du service rendu aux ressort
 ### INDICATEUR 4.1 : Proportion des aides accordées dans les délais fixés
 
 <!-- tableau id=p252-t578 pages=252 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9070,7 +8780,7 @@ La sensibilisation du public à la culture de la défense est un axe moteur du r
 ### INDICATEUR 5.1 : Ressources propres des trois musées rapportées à leur coût de fonctionnement
 
 <!-- tableau id=p253-t467 pages=253 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9095,7 +8805,7 @@ L’accès aux archives de la défense constitue le premier objectif du service 
 ### INDICATEUR 6.1 : Indice de satisfaction des usagers
 
 <!-- tableau id=p254-t217 pages=254 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9109,7 +8819,7 @@ L'objectif recherché est d’optimiser la vente des différents vecteurs et pro
 ### INDICATEUR 7.1 : Recettes propres des revues de la défense et des produits de communication rapportées à leur coût de fabrication
 
 <!-- tableau id=p254-t585 pages=254 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9123,10 +8833,8 @@ Précisions méthodologiques : Il s'agit de poursuivre la démarche de réductio
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p255-t221 pages=255 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9156,10 +8864,8 @@ Précisions méthodologiques : Il s'agit de poursuivre la démarche de réductio
 <!-- p. 256 -->
 <!-- entete-page: 256 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p256-t143 pages=256 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -9185,10 +8891,8 @@ DÉPENSES DE PERSONNEL
 
 ### ÉVOLUTION DES EMPLOIS
 
-### 1- Schéma d’emplois
-
 <!-- tableau id=p256-t457 pages=256 -->
-1- Schéma d’emplois
+- **Titre** : 1- Schéma d’emplois
 
 | Catégories | Effectifs exprimés en ETPT › PMEA 2009 | Effectifs exprimés en ETPT › Hors T2 du programme (1) | Effectifs exprimés en ETPT › T2 | Crédits en euros › Crédits demandés pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -9334,10 +9038,8 @@ Le solde des entrées et sorties est négatif de – 120 personnels dont – 21 
 <!-- p. 259 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 259 -->
 
-### 4 – 1 Prévisions de sorties en 2009.
-
 <!-- tableau id=p259-t131 pages=259 -->
-4 – 1 Prévisions de sorties en 2009.
+- **Titre** : 4 – 1 Prévisions de sorties en 2009.
 
 | Personnes physiques | Sorties définitives (1) › Prévision › PAP 2008 | Sorties définitives (1) › Prévision › PAP 2009 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2009 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2008 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2009 | Autres sorties (2) › Prévision › PAP 2008 | Autres sorties (2) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9356,10 +9058,8 @@ Le solde des entrées et sorties est négatif de – 120 personnels dont – 21 
 
 (1) Pour le personnel civil, les sorties définitives autres que les départs en retraites correspondent aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat, aux fins de détachement d’agents d’un autre ministère et aux départs du ministère à la suite de la réussite à un concours hors Défense. Pour le personnel militaire, les sorties définitives autres que les départs en retraite correspondent généralement aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat et aux départs intervenant en application des dispositions de l’article L4139-2 du Code de la Défense. (2) Pour le personnel civil, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés et en congés de fin d’activité, ainsi que les transferts entre les programme et les promotions inter-catégorielles. Pour le personnel militaire, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés, aux mobilités entre programmes du ministère, aux transferts entre les programmes et, surtout, à des recrutements internes, notamment d’officiers parmi les sous-officiers. (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. Les flux présentés au titre de 2008 ne comprennent pas ceux concernant le SHD et la DICOD, dont les effectifs sont transférés au programme 212 à compter du 1er janvier 2009. S’agissant du personnel civil, les flux présentés au titre de 2009 comprennent notamment les mesures de transfert d’effectifs, 54 sorties au titre de la requalification du personnel de catégorie B et C en catégorie A et B (cf ci-dessous, § 4.2), ainsi que 86 sorties au titre de l’avancement au choix. S’agissant du personnel militaire, les flux présentés correspondent à la contribution du programme aux économies liées à la révision générale des politiques publiques (RGPP). Il est à noter qu’habituellement, les entrées et sorties de personnel militaire s’effectuent au sein du BOP d’armée (programme 178), sauf pour les militaires appartenant aux corps des affaires pénales militaires, du contrôle général des armées et des ingénieurs des études et techniques des travaux maritimes, directement gérés par le programme 212.
 
-### 4 – 2 Prévisions d’entrées en 2009.
-
 <!-- tableau id=p259-t585 pages=259 -->
-4 – 2 Prévisions d’entrées en 2009.
+- **Titre** : 4 – 2 Prévisions d’entrées en 2009.
 
 | Personnes physiques | Recrutements › Prévision › PAP 2008 | Recrutements › Prévision › PAP 2009 | Autres entrées (1) › Prévision › PAP 2008 | Autres entrées (1) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9383,10 +9083,8 @@ Le solde des entrées et sorties est négatif de – 120 personnels dont – 21 
 
 Les flux présentés au titre de 2008 ne comprennent pas ceux concernant le SHD et la DICOD, dont les effectifs sont transférés au programme 212 « Soutien de la politique de la défense » à compter du 1er janvier 2009. S’agissant du personnel civil, les recrutements comprennent 178 arrivées au titre de 2009 et 126 arrivées reportées de 2008 sur 2009. Les autres entrées englobent notamment les mesures de transfert d’effectifs, 54 entrées au titre de la requalification de personnel de catégorie B et C en catégorie A et B (cf. ci-dessus § 4.1), ainsi que 85 entrées au titre de l’avancement au choix. S’agissant du personnel militaire, les recrutements présentés concernent les corps de militaires gérés directement par le programme 212 « Soutien de la politique de la défense » (15 officiers au profit du SID, 5 officiers au profit du CGA et 14 sous-officiers greffiers). De façon générale, les flux de personnels militaires correspondent à la contribution du programme aux économies liées à la révision générale des politiques publiques.
 
-### 5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
-
 <!-- tableau id=p260-t301 pages=260 -->
-5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
+- **Titre** : 5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
 
 | € | Catégorie 21 Rémunération et indemnités (1) | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (2) | Coût moyen per capita 2009 | Coût moyen hors pensions per capita 2009 | Rappel du coût moyen hors pensions per capita du RAP 2007 (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9404,10 +9102,8 @@ Les flux présentés au titre de 2008 ne comprennent pas ceux concernant le SHD 
 
 (3) Les coûts moyens par catégorie d’emplois sont des coûts moyens indiciaire, indemnitaire et de cotisations sociales hors compte d’affectation spéciale « Pensions » et hors prestations sociales et allocations diverses.
 
-### 5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
-
 <!-- tableau id=p260-t536 pages=260 -->
-5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
+- **Titre** : 5 – 2 : Coûts moyens prévisionnels annuels des recrutements et des sorties définitives 2009
 
 | € | Recrutements › Coût moyen per capita cat. 21 (1) | Recrutements › Coût HP et hors cat. 23 (2) | Sorties définitives › Coût moyen per capita cat.21 (1) | Sorties définitives › Coût HP et hors cat. 23 (2) |
 | --- | --- | --- | --- | --- |
@@ -9432,10 +9128,8 @@ Les flux présentés au titre de 2008 ne comprennent pas ceux concernant le SHD 
 
 Au niveau ministériel, le GVT positif est évalué à + 170 M€ et le GVT négatif (effet de noria, évalué sur la prévision de sorties définitives avec l’hypothèse d’un remplacement intégral) à – 272 M€. La ventilation par programme a été réalisée au prorata de la masse salariale de chaque catégorie de personnels (civils et militaires) ; pour le programme 212, Soutien de la politique de la défense, l’impact du GVT est évalué respectivement à + 8,87 M€ pour le GVT positif et à - 9,74 M€ pour le GVT négatif.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p261-t264 pages=261 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -9461,10 +9155,8 @@ L’action 1 (453 ETPT militaires et 441 ETPT civils) regroupe le personnel déd
 
 ### ÉLÉMENTS SALARIAUX
 
-### 1 - Mesures générales
-
 <!-- tableau id=p262-t177 pages=262 -->
-1 - Mesures générales
+- **Titre** : 1 - Mesures générales
 
 | Mesures générales | Prévision 2009 |
 | --- | --- |
@@ -9532,10 +9224,8 @@ Afin de permettre l'adaptation du ministère de la défense aux nouvelles missio
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
-### 1 - Cotisations au CAS Pensions
-
 <!-- tableau id=p264-t283 pages=264 -->
-1 - Cotisations au CAS Pensions
+- **Titre** : 1 - Cotisations au CAS Pensions
 
 | en euros | Réalisation RAP 2007 (1) | Prévision PAP 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -9725,7 +9415,7 @@ Le gardiennage de l’Ilot Saint-Germain (hors Hôtel de Brienne) jusqu'alors as
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p269-t411 pages=269 -->
-Crédits de paiement de la génération CPER 2000-2006 :
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006 :
 
 | Action | CP demandés pour 2009 | CP sur engagements à couvrir après 2009 |
 | --- | --- | --- |
@@ -9734,7 +9424,7 @@ Crédits de paiement de la génération CPER 2000-2006 :
 <!-- /tableau -->
 
 <!-- tableau id=p269-t482 pages=269 -->
-Génération CPER 2007-2013 :
+- **Titre** : Génération CPER 2007-2013 :
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2008 | CP réalisés au 31/12/2008 | AE demandés pour 2009 | CP demandés pour 2009 | CP sur engage-ments à couvrir après 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9744,7 +9434,7 @@ Génération CPER 2007-2013 :
 <!-- /tableau -->
 
 <!-- tableau id=p269-t580 pages=269 -->
-Totaux des crédits de paiement pour ce programme :
+- **Titre** : Totaux des crédits de paiement pour ce programme :
 
 | CP demandés pour 2009 | CP sur engagements à couvrir après 2009 |
 | --- | --- |
@@ -9882,7 +9572,7 @@ Total 1 652,06
 Engagements 2008
 
 <!-- tableau id=p271-t395 pages=271 -->
-Total 1 646,46
+- **Titre** : Total 1 646,46
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9890,7 +9580,7 @@ Total 1 646,46
 <!-- /tableau -->
 
 <!-- tableau id=p271-t476 pages=271 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 |  |
 | --- | --- |
@@ -9898,7 +9588,7 @@ AU TITRE DE L’EXERCICE 2009
 <!-- /tableau -->
 
 <!-- tableau id=p271-t533 pages=271 -->
-Le plan d’engagement 2009 intègre les fonds de concours attendus.
+- **Titre** : Le plan d’engagement 2009 intègre les fonds de concours attendus.
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9940,10 +9630,8 @@ Niveaux financiers : Source Base ACCORD/INDIA * Y compris les crédits d’entre
 
 Au cours de l’année 2007, aucune dépense d’entretien lourd concernant les emprises du périmètre SPSI n’a été enregistrée sur le CAS Immobilier Défense.
 
-### RATIO D’EFFICIENCE BUREAUTIQUE
-
 <!-- tableau id=p272-t747 pages=272 -->
-RATIO D’EFFICIENCE BUREAUTIQUE
+- **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
 
 | Ratio bureautique | 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -9959,10 +9647,8 @@ L'indicateur bureautique présenté au niveau du programme 212 est défini à pa
 <!-- p. 274 -->
 <!-- entete-page: 274 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p274-t173 pages=274 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -9978,7 +9664,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 483 570 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 1 599 595 281 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 275 -->
@@ -9986,10 +9672,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Direction et pilotage
-
 <!-- tableau id=p275-t207 pages=275 -->
-ACTION n° 01 : Direction et pilotage
+- **Titre** : ACTION n° 01 : Direction et pilotage
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10001,10 +9685,8 @@ ACTION n° 01 : Direction et pilotage
 
 L'effectif prévisionnel des cabinets et organismes rattachés est de 894 ETPT dont 441 civils et 453 militaires, y compris les 48 militaires de la gendarmerie spécialisée en charge de la mission de contrôle gouvernemental de l’arme nucléaire (GSAN). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p275-t439 pages=275 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10025,10 +9707,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p276-t188 pages=276 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10060,10 +9740,8 @@ La spécificité des organismes relevant de l'action 1 impose, dans certains cas
 <!-- p. 277 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 277 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p277-t139 pages=277 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10074,10 +9752,8 @@ La spécificité des organismes relevant de l'action 1 impose, dans certains cas
 | Total |  | 1 313 920 | 1 313 920 |  |  |  |
 <!-- /tableau -->
 
-### 4. Crédits spécifiques
-
 <!-- tableau id=p277-t316 pages=277 -->
-\4. Crédits spécifiques
+- **Titre** : 4. Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -10088,10 +9764,8 @@ Les engagements 2009 (400 000 €) du délégué à la sûreté nucléaire et à
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
-### Crédits spécifiques
-
 <!-- tableau id=p277-t507 pages=277 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -10105,10 +9779,8 @@ Subvention de fonctionnement versée au CEA : cette subvention est versée au co
 <!-- p. 278 -->
 <!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p278-t150 pages=278 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10117,10 +9789,8 @@ DÉPENSES D’INTERVENTION
 
 ### TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
-### Crédits spécifiques
-
 <!-- tableau id=p278-t266 pages=278 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -10129,10 +9799,8 @@ Crédits spécifiques
 
 Les crédits d'intervention sont destinés au soutien de certaines associations et fondations intervenant dans le domaine de la défense et de la sécurité (par exemple, la fondation pour la recherche stratégique – FRS –, la fondation nationale des sciences politiques – FNSP –, le centre d'études sur les conflits, etc.). Ces crédits ne couvriront pas en 2009 les publications stratégiques ; les crédits afférents ont été transférés au programme 144 « Environnement et prospective de la politique de défense ». Les bénéficiaires de ces subventions en 2009 seront connus en gestion 2009. COÛTS SYNTHÉTIQUES
 
-### Synthèse ACTION 01
-
 <!-- tableau id=p278-t470 pages=278 -->
-Synthèse ACTION 01
+- **Titre** : Synthèse ACTION 01
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10163,17 +9831,15 @@ Reste à payer fin 2007
 AU TITRE DE L’EXERCICE 2009
 
 <!-- tableau id=p279-t161 pages=279 -->
-Engagements 2009
+- **Titre** : Engagements 2009
 
 | Total Paiements associés | 2009 | 2010 | 14,32 2011 Après 2011 Total | 14,32 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- |
 | Total | 14,32 |  | 0,00 | 14,32 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Fonction de contrôle
-
 <!-- tableau id=p279-t296 pages=279 -->
-ACTION n° 02 : Fonction de contrôle
+- **Titre** : ACTION n° 02 : Fonction de contrôle
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10185,10 +9851,8 @@ ACTION n° 02 : Fonction de contrôle
 
 Cette action regroupe les effectifs du contrôle général des armées (CGA), civils et militaires, dont les membres du corps du CGA. L'effectif prévisionnel du contrôle général des armées représente 212 ETPT dont 90 civils et 122 militaires. L’effectif des contrôleurs actuellement gérés par le CGA est de 77 contrôleurs. En 2009, il sera de 79 (4 départs en 2ème section et 6 retours de services détachés et recrutements). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p279-t576 pages=279 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10206,10 +9870,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p280-t188 pages=280 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10232,10 +9894,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 281 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 281 -->
 
-### 2. Crédits liés à la structure
-
 <!-- tableau id=p281-t139 pages=281 -->
-\2. Crédits liés à la structure
+- **Titre** : 2. Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10262,7 +9922,7 @@ Les dépenses concernent le bâtiment occupé par le CGA à Paris (site de Saint
 - Frais de communication, documentation et relations publiques : Relations publiques : les liens entretenus par le CGA avec les organismes étrangers remplissant des fonctions analogues aux siennes ont connu un fort développement. Ainsi, dans le cadre de plans de coopération, le CGA est amené à financer le séjour de délégations étrangères, ces visites représentant une charge non négligeable pour le CGA. Documentation : ces dépenses regroupent l’achat d'ouvrages, abonnements, achats de presse à l'unité, connections aux chaînes télévisées payantes (Canal +, Satellite, câble). Ces crédits sont destinés notamment au renouvellement du fonds documentaire du contrôle et aux abonnements électroniques (qui sont plus onéreux que le format papier). COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p281-t668 pages=281 -->
-SYNTHESE ACTION 02
+- **Titre** : SYNTHESE ACTION 02
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10290,17 +9950,15 @@ Reste à payer fin 2007
 <!-- /tableau -->
 
 <!-- tableau id=p282-t365 pages=282 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total Paiements associés | 2009 | 2010 | 1,37 2011 Après 2011 Total |
 | --- | --- | --- | --- |
 | Total | 1,37 |  | 1,37 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Gestion centrale
-
 <!-- tableau id=p282-t524 pages=282 -->
-ACTION n° 03 : Gestion centrale
+- **Titre** : ACTION n° 03 : Gestion centrale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10317,10 +9975,8 @@ Cette action regroupe les effectifs du secrétariat général pour l'administrat
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p283-t197 pages=283 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10343,10 +9999,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p284-t188 pages=284 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10365,7 +10019,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p284-t480 pages=284 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -10394,7 +10048,7 @@ Le périmètre de l’action 3 allant au-delà des effectifs du SGA et des organ
 <!-- /tableau -->
 
 <!-- tableau id=p285-t614 pages=285 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -10410,10 +10064,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- p. 286 -->
 <!-- entete-page: 286 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p286-t139 pages=286 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10441,10 +10093,8 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 <!-- p. 287 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 287 -->
 
-### 4. Crédits spécifiques
-
 <!-- tableau id=p287-t139 pages=287 -->
-\4. Crédits spécifiques
+- **Titre** : 4. Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -10481,10 +10131,8 @@ En vue du PAP 2010, la DAJ devrait être en mesure de dégager des coûts moyens
 
 - Impôts et taxes : Les impôts et taxes concernent la taxe sur les bureaux (1,04 M€), la taxe de balayage (0,101 M€) et les autres taxes (0,173 M€).
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
-
 <!-- tableau id=p288-t238 pages=288 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -10509,10 +10157,8 @@ Cette subvention est destinée au service hydrographique et océanographique de 
 | Total | 42 737 235 | 42 737 235 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p288-t725 pages=288 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10522,10 +10168,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 289 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 289 -->
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p289-t152 pages=289 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -10536,7 +10180,7 @@ DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 <!-- /tableau -->
 
 <!-- tableau id=p289-t282 pages=289 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des recettes exceptionnelles par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -10567,20 +10211,16 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 
 - des véhicules techniques du centre automobile de la défense (CAD), en matière de bus, de camions poubelles, etc.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p289-t639 pages=289 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Transferts aux collectivités territoriales |  | 17 242 000 |
 <!-- /tableau -->
 
-### TRANSFERT AUX COLLECTIVITES TERRITORIALES (CATÉGORIE 63)
-
 <!-- tableau id=p289-t736 pages=289 -->
-TRANSFERT AUX COLLECTIVITES TERRITORIALES (CATÉGORIE 63)
+- **Titre** : TRANSFERT AUX COLLECTIVITES TERRITORIALES (CATÉGORIE 63)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -10593,7 +10233,7 @@ Les dépenses d'intervention correspondent aux subventions du fonds pour la rest
 <!-- entete-page: 290 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p290-t286 pages=290 -->
-SYNTHESE ACTION 3
+- **Titre** : SYNTHESE ACTION 3
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10608,7 +10248,7 @@ SYNTHESE ACTION 3
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – ACTION 3
 
 <!-- tableau id=p290-t486 pages=290 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10623,7 +10263,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- /tableau -->
 
 <!-- tableau id=p290-t686 pages=290 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 |  |
 | --- | --- |
@@ -10640,10 +10280,8 @@ AU TITRE DE L’EXERCICE 2009
 <!-- p. 291 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 291 -->
 
-### ACTION n° 04 : Politique immobilière
-
 <!-- tableau id=p291-t151 pages=291 -->
-ACTION n° 04 : Politique immobilière
+- **Titre** : ACTION n° 04 : Politique immobilière
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -10653,20 +10291,16 @@ ACTION n° 04 : Politique immobilière
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p291-t286 pages=291 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 187 159 788 | 187 159 788 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p291-t374 pages=291 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10712,10 +10346,8 @@ Au premier janvier 2008, le parc de logements familiaux mis à disposition des p
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Crédits liés à la structure
-
 <!-- tableau id=p292-t345 pages=292 -->
-Crédits liés à la structure
+- **Titre** : Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10729,10 +10361,8 @@ Le besoin, estimé à 14,29 M€, est financé par des ressources exceptionnelle
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p292-t665 pages=292 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -10833,7 +10463,7 @@ Entretien, maintenance et travaux immobiliers : ces dépenses relatives à l'ent
 <!-- /tableau -->
 
 <!-- tableau id=p296-t367 pages=296 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
 
 | Catégorie de coûts |  | Prévisions de crédits 2009 AE = CP |
 | --- | --- | --- |
@@ -10852,10 +10482,8 @@ Les loyers sont calculés par application d’un taux de 5,4 % (soit le taux moy
 <!-- p. 297 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 297 -->
 
-### 3. Autres crédits de fonctionnement Fonctionnement du SID
-
 <!-- tableau id=p297-t152 pages=297 -->
-\3. Autres crédits de fonctionnement Fonctionnement du SID
+- **Titre** : 3. Autres crédits de fonctionnement Fonctionnement du SID
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10881,10 +10509,8 @@ Carburants Autres dépenses de carburant : malgré l'augmentation très importan
 <!-- p. 298 -->
 <!-- entete-page: 298 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### Fonctionnement du SID
-
 <!-- tableau id=p298-t139 pages=298 -->
-Fonctionnement du SID
+- **Titre** : Fonctionnement du SID
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -10902,10 +10528,8 @@ Fonctionnement du SID
 
 ### DÉPENSES D’INVESTISSEMENT
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p298-t467 pages=298 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -10919,7 +10543,7 @@ Parmi ces crédits une enveloppe de 750 M€ d'autorisations d'engagement est ou
 ### 1. CRÉDITS ALLOUÉS AU SID
 
 <!-- tableau id=p298-t647 pages=298 -->
-En 2009, 2 046 000 € des crédits de la politique immobilière sont transférés au service d'infrastructure de la défense.
+- **Titre** : En 2009, 2 046 000 € des crédits de la politique immobilière sont transférés au service d'infrastructure de la défense.
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP |
 | --- | --- | --- |
@@ -11021,10 +10645,8 @@ Le coût prévisionnel global estimé du projet (hors la partie SIC du programme
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p300-t720 pages=300 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -11039,7 +10661,7 @@ Le coût prévisionnel global estimé du projet (hors la partie SIC du programme
 * Engagements – paiements effectués au 31/12/2007
 
 <!-- tableau id=p301-t179 pages=301 -->
-L'opération étant stoppée, l'ensemble des travaux déjà réalisés sera liquidé en gestion 2008. Ainsi, cette opération ne donnera pas lieu à des paiements en 2009.
+- **Titre** : L'opération étant stoppée, l'ensemble des travaux déjà réalisés sera liquidé en gestion 2008. Ainsi, cette opération ne donnera pas lieu à des paiements en 2009.
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11054,10 +10676,8 @@ L'opération étant stoppée, l'ensemble des travaux déjà réalisés sera liqu
 | Total | 1,67 |  |  |  |  | 1,67 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p301-t417 pages=301 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11101,7 +10721,7 @@ Les unités opérationnelles concernées sont le 5°RHC et le DAOS à PAU (64), 
 <!-- /tableau -->
 
 <!-- tableau id=p302-t568 pages=302 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -11111,16 +10731,14 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier. 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p302-t707 pages=302 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Total | 0,64 | 0,64 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 303 -->
@@ -11144,10 +10762,8 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 | Total | 3,00 | 5,00 |  |  |  | 8,00 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p303-t282 pages=303 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements Total Paiements associés | 2009 2,41 2009 2010 2011 Après 2011 Total | 2009 2,41 2009 2010 2011 Après 2011 Total | 2009 2,41 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- |
@@ -11188,7 +10804,7 @@ Construction du nouvel hôpital d'instruction des armées, avec toutes ses servi
 #### V – ASPECTS FINANCIERS
 
 <!-- tableau id=p304-t346 pages=304 -->
-Le coût prévisionnel total du programme est de 181,4 M€ (conditions économiques 06/97), soit 238,36 M€ (euros courants). 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
+- **Titre** : Le coût prévisionnel total du programme est de 181,4 M€ (conditions économiques 06/97), soit 238,36 M€ (euros courants). 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -11198,17 +10814,15 @@ Le coût prévisionnel total du programme est de 181,4 M€ (conditions économi
 
 Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier. 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p304-t487 pages=304 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 |  | 22,25 | 22,25 |
 | Total | 22,25 | 22,25 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p304-t572 pages=304 -->
@@ -11277,7 +10891,7 @@ Réaliser les infrastructures d'accueil nécessaires à l'arrivée des VBCI selo
 <!-- entete-page: 306 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p306-t165 pages=306 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -11287,16 +10901,14 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier. 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p306-t306 pages=306 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Total | 10,65 | 10,65 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p306-t379 pages=306 -->
@@ -11305,10 +10917,8 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 | Total | 5,897 | 8,748 |  |  |  | 14,645 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p306-t526 pages=306 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements Total Paiements associés | 2009 25 2009 2010 2011 Après 2011 Total | 2009 25 2009 2010 2011 Après 2011 Total | 2009 25 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- |
@@ -11341,7 +10951,7 @@ L’opération comprend des constructions neuves et des travaux d’adaptation d
 <!-- /tableau -->
 
 <!-- tableau id=p307-t634 pages=307 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -11356,16 +10966,14 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p308-t159 pages=308 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Total | 0,00 | 0,00 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p308-t235 pages=308 -->
@@ -11386,10 +10994,8 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 | Total | 4,65 | 3,78 | 2,52 | 0 | 0 | 10,95 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p308-t398 pages=308 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements Total Paiements associés | 2009 27,5 2009 2010 2011 Après 2011 Total | 2009 27,5 2009 2010 2011 Après 2011 Total | 2009 27,5 2009 2010 2011 Après 2011 Total | 2009 27,5 2009 2010 2011 Après 2011 Total | 2009 27,5 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11416,7 +11022,7 @@ III - DESCRIPTION TECHNIQUE 3.1 – Performances Les travaux qui seront réalis�
 #### IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p309-t268 pages=309 -->
-Le Commissariat à l'énergie atomique (CEA) est maître d'œuvre de l'opération, qui devrait être achevée en 2015. 3.1 - Calendrier
+- **Titre** : Le Commissariat à l'énergie atomique (CEA) est maître d'œuvre de l'opération, qui devrait être achevée en 2015. 3.1 - Calendrier
 
 | Événements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -11429,7 +11035,7 @@ Le Commissariat à l'énergie atomique (CEA) est maître d'œuvre de l'opératio
 #### V – ASPECTS FINANCIERS
 
 <!-- tableau id=p309-t425 pages=309 -->
-Les premiers besoins de crédits apparaissent en 2011. 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
+- **Titre** : Les premiers besoins de crédits apparaissent en 2011. 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -11441,16 +11047,14 @@ Les premiers besoins de crédits apparaissent en 2011. 5.1 - Autorisations d'eng
 
 L'absence d'engagements est liée à l'attente des décisions relatives aux ports d'entretien des sous-marins.
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p309-t551 pages=309 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Total | 0,00 | 0,00 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p309-t627 pages=309 -->
@@ -11467,7 +11071,7 @@ L'absence d'engagements est liée à l'attente des décisions relatives aux port
 Engagements 2009
 
 <!-- tableau id=p310-t184 pages=310 -->
-Total 0
+- **Titre** : Total 0
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11499,7 +11103,7 @@ L'opération porte principalement sur :
 #### V – ASPECTS FINANCIERS
 
 <!-- tableau id=p310-t741 pages=310 -->
-Le coût de l'opération est estimé à environ 61 M€ (7,93 M€ d'étude et 52,9 M€ de travaux). 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
+- **Titre** : Le coût de l'opération est estimé à environ 61 M€ (7,93 M€ d'étude et 52,9 M€ de travaux). 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -11512,17 +11116,15 @@ Le coût de l'opération est estimé à environ 61 M€ (7,93 M€ d'étude et 5
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p311-t159 pages=311 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 |  | 0,28 | 0,28 |
 | Total | 0,28 | 0,28 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p311-t247 pages=311 -->
@@ -11541,7 +11143,7 @@ Le coût de l'opération est estimé à environ 61 M€ (7,93 M€ d'étude et 5
 Engagements 2009
 
 <!-- tableau id=p311-t475 pages=311 -->
-Total
+- **Titre** : Total
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11595,7 +11197,7 @@ Un travail d'harmonisation des infrastructures d'accueil du NH 90 et du Tigre es
 #### V – ASPECTS FINANCIERS
 
 <!-- tableau id=p312-t755 pages=312 -->
-Le coût global du projet est estimé actuellement à près de 134 M€ (courants) sur la période 2008 – 2015. 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
+- **Titre** : Le coût global du projet est estimé actuellement à près de 134 M€ (courants) sur la période 2008 – 2015. 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en M€)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -11608,17 +11210,15 @@ Le coût global du projet est estimé actuellement à près de 134 M€ (courant
 
 Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier. 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p313-t197 pages=313 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 |  | 0 | 0 |
 | Total | 0 | 0 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p313-t285 pages=313 -->
@@ -11632,10 +11232,8 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 | Total | 0,1 | 0 | 0 | 0 | 0 | 0,1 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p313-t467 pages=313 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements Total Paiements associés | 2009 7,00 2009 2010 2011 Après 2011 Total | 2009 7,00 2009 2010 2011 Après 2011 Total | 2009 7,00 2009 2010 2011 Après 2011 Total | 2009 7,00 2009 2010 2011 Après 2011 Total | 2009 7,00 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11646,7 +11244,7 @@ Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en p
 AUTRES OPERATIONS D’INFRASTRUCTURE :
 
 <!-- tableau id=p313-t670 pages=313 -->
-Les autres opérations d'infrastructures sont représentées par les travaux des catégories 2 et 3. Les opérations de catégorie 2 :
+- **Titre** : Les autres opérations d'infrastructures sont représentées par les travaux des catégories 2 et 3. Les opérations de catégorie 2 :
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -11683,10 +11281,8 @@ Transferts aux autres collectivités
 
 ### TRANSFERT AUX COLLECTIVITES TERRITORIALES (CATÉGORIE 63)
 
-### Crédits liés à la structure
-
 <!-- tableau id=p315-t309 pages=315 -->
-Crédits liés à la structure
+- **Titre** : Crédits liés à la structure
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -11697,7 +11293,7 @@ Crédits liés à la structure
 Commentaires : Le besoin exprimé en 2009 sera financé à partir de ressources, provenant en particulier du produit de cessions immobilières rattaché au CAS immobilier. Les subventions d'investissements accordées aux collectivités concernent pour l'armée de terre l'entretien des chemins vicinaux des camps militaires. Pour l'armée de l'air et la marine, les subventions sont allouées au fur et à mesure des besoins : elles concernent généralement les voies d'accès aux bases aériennes pour l'armée de l'air et les entretiens des digues au large et des stations d'épuration d'eau dans les ports. Pour 2009, il est prévu le financement de travaux sur le réseau d'eau de l'agglomération toulonnaise (projet d'usine de traitement de l'eau sur un barrage), ce réseau alimentant également les unités de la Marine basées dans l'agglomération. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p315-t616 pages=315 -->
-SYNTHESE ACTION 4
+- **Titre** : SYNTHESE ACTION 4
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11737,17 +11333,15 @@ Engagements 2009
 Total 1 391,29
 
 <!-- tableau id=p316-t459 pages=316 -->
-Le plan d’engagement 2009 intègre les fonds de concours attendus.
+- **Titre** : Le plan d’engagement 2009 intègre les fonds de concours attendus.
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 552,54 | 468,00 | 152,28 | 218,47 | 1 391,29 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Systèmes d’information, d’administration et de gestion
-
 <!-- tableau id=p316-t559 pages=316 -->
-ACTION n° 05 : Systèmes d’information, d’administration et de gestion
+- **Titre** : ACTION n° 05 : Systèmes d’information, d’administration et de gestion
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11764,10 +11358,8 @@ L’action 5 SIAG ne comporte aucune ressource sur le titre 2 (les emplois sont 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p317-t197 pages=317 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11782,10 +11374,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Crédits liés à l'homme
-
 <!-- tableau id=p317-t515 pages=317 -->
-Crédits liés à l'homme
+- **Titre** : Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11802,10 +11392,8 @@ Télécommunications et transmissions : cette rubrique comprend les dépenses d'
 
 Entretien, maintenance, formation et prestations de service : cette sous-catégorie correspond à des activités externalisées de maintenance curative ou adaptative d'outils de traitement de l'information nécessaires au fonctionnement des organismes soutenus (exemple : logiciel de gestion de courrier ou de gestion de dossiers, organisation et suivi des  opérations d'élection des représentants du personnel aux organismes paritaires…), d’infogérance d'exploitation de certains systèmes d'information métiers ou d'infrastructures réseaux, d’entretien de matériels bureautiques hors garantie, d’études ou d’audit, des formations courtes des informaticiens à l'informatique (méthodes et formations produits) ou encore la formation ou le perfectionnement des utilisateurs à la bureautique. L’unité d’œuvre est fondée sur le nombre de personnes ou « utilisateurs » affectés dans les organismes soutenus ou les directions et services du SGA. L'effectif total s'élève à 5 718 personnes pour le SGA hors DSN, hors SID, hors SHD et hors directions interdépartementales et interrégionales (DI) de la DSPRS, ces organismes disposant de leur propre dotation en crédits de fonctionnement informatique (titre 3).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p318-t314 pages=318 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11827,10 +11415,8 @@ Les principales mesures de l’année ont pour objectifs :
 <!-- p. 319 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 319 -->
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
-
 <!-- tableau id=p319-t152 pages=319 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -11916,7 +11502,7 @@ Les crédits d'investissement de cette action couvrent les besoins pour la ratio
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p321-t199 pages=321 -->
-SYNTHESE ACTION 5
+- **Titre** : SYNTHESE ACTION 5
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11928,7 +11514,7 @@ SYNTHESE ACTION 5
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p321-t342 pages=321 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11950,10 +11536,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- p. 322 -->
 <!-- entete-page: 322 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 06 : Accompagnement de la politique des ressources humaines
-
 <!-- tableau id=p322-t151 pages=322 -->
-ACTION n° 06 : Accompagnement de la politique des ressources humaines
+- **Titre** : ACTION n° 06 : Accompagnement de la politique des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -11965,10 +11549,8 @@ ACTION n° 06 : Accompagnement de la politique des ressources humaines
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p322-t340 pages=322 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12004,10 +11586,8 @@ Ces dépenses de fonctionnement recouvrent les dépenses suivantes :
 
 DÉPENSES DE FONCTIONNEMENT
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p323-t263 pages=323 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12040,10 +11620,8 @@ Ce poste regroupe l’ensemble des dépenses liées au soutien et à l’entreti
 <!-- p. 324 -->
 <!-- entete-page: 324 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p324-t139 pages=324 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12070,7 +11648,7 @@ Ce poste, dont la dotation est reconduite par rapport à la LFI 2008, retrace le
 <!-- /tableau -->
 
 <!-- tableau id=p324-t564 pages=324 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -12117,10 +11695,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p326-t546 pages=326 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12135,10 +11711,8 @@ Il est prévu de consacrer 196 000 € aux dépenses de fonctionnement des centr
 <!-- p. 327 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 327 -->
 
-### 2. Crédits liés à la structure
-
 <!-- tableau id=p327-t139 pages=327 -->
-\2. Crédits liés à la structure
+- **Titre** : 2. Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12187,7 +11761,7 @@ Les dépenses liées à la structure concernent l'entretien courant des 8 CIR, q
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p328-t670 pages=328 -->
-SYNTHESE ACTION 6
+- **Titre** : SYNTHESE ACTION 6
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 2 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 2 | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12204,13 +11778,13 @@ SYNTHESE ACTION 6
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p329-t175 pages=329 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * |  |
 | --- | --- |
 | Total | 10,26 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p329-t246 pages=329 -->
@@ -12238,10 +11812,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 | Total | 98,29 | 5,76 | 1,07 | 0,47 | 105,59 |
 <!-- /tableau -->
 
-### ACTION n° 08 : Promotion et valorisation du patrimoine culturel
-
 <!-- tableau id=p329-t604 pages=329 -->
-ACTION n° 08 : Promotion et valorisation du patrimoine culturel
+- **Titre** : ACTION n° 08 : Promotion et valorisation du patrimoine culturel
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12251,10 +11823,8 @@ ACTION n° 08 : Promotion et valorisation du patrimoine culturel
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p329-t746 pages=329 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12265,20 +11835,16 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 330 -->
 <!-- entete-page: 330 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p330-t163 pages=330 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Transferts aux autres collectivités | 160 000 | 160 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p330-t262 pages=330 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12295,10 +11861,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Autres crédits de fonctionnement
-
 <!-- tableau id=p330-t560 pages=330 -->
-Autres crédits de fonctionnement
+- **Titre** : Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12322,10 +11886,8 @@ Autres crédits de fonctionnement
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC (CATÉGORIE 32)
 
-### Crédits spécifiques
-
 <!-- tableau id=p331-t631 pages=331 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégories de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -12346,10 +11908,8 @@ DÉPENSES D’INTERVENTION
 
 ### TRANSFERT AUX AUTRES COLLECTIVITES (CATÉGORIE 64)
 
-### Crédits spécifiques
-
 <!-- tableau id=p333-t188 pages=333 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -12360,10 +11920,8 @@ Les crédits d'intervention de cette sous-action sont consacrés aux organismes 
 
 DÉPENSES D’OPÉRATIONS FINANCIERES
 
-### DOTATION EN FONDS PROPRES (CATÉGORIE 72)
-
 <!-- tableau id=p333-t373 pages=333 -->
-DOTATION EN FONDS PROPRES (CATÉGORIE 72)
+- **Titre** : DOTATION EN FONDS PROPRES (CATÉGORIE 72)
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP |
 | --- | --- | --- |
@@ -12416,10 +11974,8 @@ Les ressources du SHD se répartissent entre crédits budgétaires (4 720 181 �
 <!-- p. 335 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 335 -->
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p335-t139 pages=335 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12463,10 +12019,8 @@ Ces crédits intègrent le financement des dépenses incompressibles en énergie
 <!-- p. 337 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 337 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p337-t139 pages=337 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d’œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12491,7 +12045,7 @@ Ces crédits intègrent le financement des dépenses incompressibles en énergie
 <!-- /tableau -->
 
 <!-- tableau id=p337-t589 pages=337 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -12518,7 +12072,7 @@ Production : cette rubrique prévoit des opérations exclusivement « cœur de m
 - conversion rétrospective des fichiers : les opérations de catalogage programmées s’élèvent à 221 667 € - Achat, location et entretien des matériels : La ligne « autres matériels » intègre l’ensemble des acquisitions des matériels spécifiques tels que les meubles à plan, les fournitures pour le laboratoire photo et l’ensemble des équipements évoqués plus haut et dont le financement est assuré par la mesure nouvelle (mobilier spécifique de stockage et équipements/aménagements de la salle de lecture) ; l’ensemble de ces dépenses prévisionnelles s’élève à 77 600 €. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p338-t510 pages=338 -->
-SYNTHESE ACTION 8
+- **Titre** : SYNTHESE ACTION 8
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12538,7 +12092,7 @@ SYNTHESE ACTION 8
 AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 <!-- tableau id=p339-t170 pages=339 -->
-Reste à payer fin 2007 *
+- **Titre** : Reste à payer fin 2007 *
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12553,17 +12107,15 @@ Reste à payer fin 2007 *
 <!-- /tableau -->
 
 <!-- tableau id=p339-t357 pages=339 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total Le plan d’engagement 2009 intègre les fonds de concours attendus. Paiements associés | 27,72 2009 2010 2011 Après 2011 Total | 27,72 2009 2010 2011 Après 2011 Total | 27,72 2009 2010 2011 Après 2011 Total | 27,72 2009 2010 2011 Après 2011 Total | 27,72 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 27,08 | 0,64 | 0,00 | 0,00 | 27,72 |
 <!-- /tableau -->
 
-### ACTION n° 09 : Communication
-
 <!-- tableau id=p339-t500 pages=339 -->
-ACTION n° 09 : Communication
+- **Titre** : ACTION n° 09 : Communication
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12575,10 +12127,8 @@ ACTION n° 09 : Communication
 
 Le plafond d’emplois autorisé de l’action s’élève en 2009 à 199 équivalents temps plein travaillé (ETPT) (110 militaires et 89 civils), soit une réduction de 11 postes par rapport aux deux années précédentes afin de contribuer à la réduction globale des effectifs décidée dans le cadre de la révision générale des politiques publiques (RGPP). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p339-t732 pages=339 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12595,10 +12145,8 @@ Les crédits de cette action couvrent les besoins de fonctionnement et d’équi
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p340-t297 pages=340 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12626,10 +12174,8 @@ Cette sous-catégorie regroupe les crédits d’entretien et de maintenance du b
 <!-- p. 341 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 341 -->
 
-### 3. Autres crédits de fonctionnement
-
 <!-- tableau id=p341-t139 pages=341 -->
-\3. Autres crédits de fonctionnement
+- **Titre** : 3. Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12652,7 +12198,7 @@ Cette sous-catégorie regroupe les crédits d’entretien et de maintenance du b
 <!-- /tableau -->
 
 <!-- tableau id=p341-t490 pages=341 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -12672,10 +12218,8 @@ Des dépenses sont programmées au profit de la communication de la présidence 
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Crédits spécifiques
-
 <!-- tableau id=p342-t537 pages=342 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | AE | CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -12712,20 +12256,16 @@ La subvention pour charges de service public versée à l’ECPAD est en légèr
 
 - des contraintes opérationnelles (climat, environnements hostiles) qui imposent également de programmer chaque année le renouvellement des matériels. Les crédits liés à l' « infrastructure » sont notamment destinés à la transformation de l’ancienne imprimerie des revues officielles de la défense en bâtiment administratif et en local commercial.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p343-t495 pages=343 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 233 850 | 233 850 |
 <!-- /tableau -->
 
-### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
-
 <!-- tableau id=p343-t591 pages=343 -->
-DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
+- **Titre** : DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CATÉGORIE 51)
 
 | Catégorie de coûts | AE | CP |
 | --- | --- | --- |
@@ -12739,10 +12279,8 @@ Les crédits vont être affectés à la rénovation de la salle de projection et
 
 ### COÛTS SYNTHÉTIQUES
 
-### SYNTHESE ACTION 9
-
 <!-- tableau id=p344-t174 pages=344 -->
-SYNTHESE ACTION 9
+- **Titre** : SYNTHESE ACTION 9
 
 | Attributs/ Catégories de coûts | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12758,7 +12296,7 @@ SYNTHESE ACTION 9
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p344-t387 pages=344 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Reste à payer fin 2007 * | Reste à payer fin 2007 * |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12777,10 +12315,8 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 | Total | 30,18 |  |  |  |  | 30,18 |  |
 <!-- /tableau -->
 
-### ACTION n° 10 : Restructurations
-
 <!-- tableau id=p344-t730 pages=344 -->
-ACTION n° 10 : Restructurations
+- **Titre** : ACTION n° 10 : Restructurations
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -12798,7 +12334,7 @@ ACTION n° 10 : Restructurations
 Catégorie Autorisations d’engagement
 
 <!-- tableau id=p345-t218 pages=345 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 |  |  |  |
 | --- | --- | --- |
@@ -12832,10 +12368,8 @@ Au total, 11,92 M€ (hors crédits de titre 2) vont être dédiés à l'accompa
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### Autres crédits de fonctionnement
-
 <!-- tableau id=p346-t428 pages=346 -->
-Autres crédits de fonctionnement
+- **Titre** : Autres crédits de fonctionnement
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12856,7 +12390,7 @@ Le plan de stationnement établi par le ministère de la défense implique des r
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 212 Soutien de la politique de la défense 347 -->
 
 <!-- tableau id=p347-t170 pages=347 -->
-Le tableau suivant répartit cette enveloppe en volume, par type de dépenses et par services attributaires : Plan de stationnement – dépenses 2009 de restructurations Infrastructure en AE
+- **Titre** : Le tableau suivant répartit cette enveloppe en volume, par type de dépenses et par services attributaires : Plan de stationnement – dépenses 2009 de restructurations Infrastructure en AE
 
 |  | Hébergement | Commandement et bureaux | Bâtiments techniques | Alimentation | Sauvegarde ICPE | Voiries et réseaux | Coût total (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12895,10 +12429,8 @@ En CP 6 M€ sont inscrits sur cette action, dont 3M€ au titre des mesures RGP
 
 ### TRANSFERT AUX COLLECTIVITÉS TERRITORIALES (CATÉGORIE 63)
 
-### Crédits spécifiques
-
 <!-- tableau id=p348-t289 pages=348 -->
-Crédits spécifiques
+- **Titre** : Crédits spécifiques
 
 | Catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -12919,7 +12451,7 @@ Piloté par la Délégation aux Restructurations (DAR), les crédits gérés par
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS – ACTION 10
 
 <!-- tableau id=p348-t629 pages=348 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements 2009 Total Paiements associés | 255,36 2009 2010 2011 Après 2011 Total | 255,36 2009 2010 2011 Après 2011 Total | 255,36 2009 2010 2011 Après 2011 Total | 255,36 2009 2010 2011 Après 2011 Total | 255,36 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12931,10 +12463,8 @@ AU TITRE DE L’EXERCICE 2009
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p349-t221 pages=349 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12949,7 +12479,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p349-t427 pages=349 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -12960,15 +12490,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 1 205 | 1 203 |
 | dont hors plafond d'emplois opérateurs |  | 16 | 22 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p349-t648 pages=349-350 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13132,10 +12660,8 @@ GENDARMERIE NATIONALE ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- p. 352 -->
 <!-- entete-page: 352 Soutien de la politique de la défense Programme n° 212 ANALYSE DES COÛTS PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p352-t171 pages=352 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -13327,10 +12853,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p361-t254 pages=361-363 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13410,10 +12934,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- p. 364 -->
 <!-- entete-page: 364 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p364-t254 pages=364-366 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13495,10 +13017,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p367-t255 pages=367-369 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13578,10 +13098,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- p. 370 -->
 <!-- entete-page: 370 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p370-t254 pages=370-372 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13661,10 +13179,8 @@ La présentation des crédits par destination du programme 146 permet d'éclaire
 <!-- p. 373 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 146 Équipement des forces 373 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p373-t237 pages=373 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13688,10 +13204,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p374-t236 pages=374 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -14007,7 +13521,7 @@ Cinq indicateurs, correspondant aux 5 premières actions (systèmes de forces), 
 ### INDICATEUR 1.1 : Taux de réalisation des équipements du système de forces dissuasion
 
 <!-- tableau id=p384-t373 pages=384 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14025,7 +13539,7 @@ Les programmes ou opérations d’armement concernés sont :
 ### INDICATEUR 1.2 : Taux de réalisation des équipements du système de forces commandement et maîtrise de l’information
 
 <!-- tableau id=p384-t713 pages=384 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14051,7 +13565,7 @@ Les programmes ou opérations d’armement concernés sont :
 ### INDICATEUR 1.3 : Taux de réalisation des équipements du système de forces projection-mobilité-soutien
 
 <!-- tableau id=p385-t415 pages=385 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14069,7 +13583,7 @@ Les programmes ou opérations d’armement concernés sont :
 ### INDICATEUR 1.4 : Taux de réalisation des équipements du système de forces engagement et combat
 
 <!-- tableau id=p385-t733 pages=385 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14097,7 +13611,7 @@ Les programmes ou opérations d’armement concernés sont :
 ### INDICATEUR 1.5 : Taux de réalisation des équipements du système de forces protection et sauvegarde
 
 <!-- tableau id=p386-t533 pages=386 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14120,7 +13634,7 @@ Les programmes ou opérations d’armement concernés sont :
 ### INDICATEUR 2.1 : Taux de coopération européenne en matière de programmes d’armement
 
 <!-- tableau id=p387-t596 pages=387 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14137,7 +13651,7 @@ Précisions méthodologiques : Les données ne prennent pas en compte à ce stad
 ### INDICATEUR 3.1 : Qualité de la dépense pour l’équipement des forces
 
 <!-- tableau id=p388-t219 pages=388 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14150,7 +13664,7 @@ Précisions méthodologiques : Sous-indicateur 3.1.1 : Montants des intérêts m
 ### INDICATEUR 3.2 : Evolution annuelle moyenne des devis à terminaison des opérations d’armement principales du programme Equipement des forces
 
 <!-- tableau id=p388-t606 pages=388-389 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14171,10 +13685,8 @@ Précisions méthodologiques : Sous-indicateurs 3.2.1 à 3.2.5 : évolution annu
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p390-t221 pages=390-392 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14251,10 +13763,8 @@ Précisions méthodologiques : Sous-indicateurs 3.2.1 à 3.2.5 : évolution annu
 <!-- p. 392 -->
 <!-- entete-page: 392 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p392-t503 pages=392 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -14283,10 +13793,8 @@ DÉPENSES DE PERSONNEL
 
 ### ÉVOLUTION DES EMPLOIS
 
-### 1- Schéma d’emplois
-
 <!-- tableau id=p393-t163 pages=393 -->
-1- Schéma d’emplois
+- **Titre** : 1- Schéma d’emplois
 
 | Catégories | Effectifs exprimés en ETPT › PMEA 2009 | Effectifs exprimés en ETPT › Hors T2 du programme (1) | Effectifs exprimés en ETPT › T2 | Crédits en euros › Crédits demandés pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -14401,10 +13909,8 @@ Le personnel civil du programme 146 « Equipement des forces » représente prè
 
 - une moyenne plus élevée pour les officiers et sous-officiers à 38 ans et 2 mois.
 
-### 4 : Flux prévisionnel de sorties et d’entrées
-
 <!-- tableau id=p395-t504 pages=395 -->
-4 : Flux prévisionnel de sorties et d’entrées
+- **Titre** : 4 : Flux prévisionnel de sorties et d’entrées
 
 | Personnes physiques | Sorties › Prévision PAP 2008 | Sorties › Prévision PAP 2009 | Entrées › Prévision PAP 2008 | Entrées › Prévision PAP 2009 |
 | --- | --- | --- | --- | --- |
@@ -14426,10 +13932,8 @@ Le solde des entrées et sorties est négatif de – 275 personnels dont – 199
 <!-- p. 396 -->
 <!-- entete-page: 396 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### 4 – 1 Prévisions de sorties en 2009
-
 <!-- tableau id=p396-t139 pages=396 -->
-4 – 1 Prévisions de sorties en 2009
+- **Titre** : 4 – 1 Prévisions de sorties en 2009
 
 | Personnes physiques | Sorties définitives (1) › Prévision | Sorties définitives (1) › Prévision | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Sorties définitives (1) › dont % de départs en retraite (3) | Autres sorties (2) › Prévision | Autres sorties (2) › Prévision | Total › Prévision | Total › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14451,10 +13955,8 @@ Le solde des entrées et sorties est négatif de – 275 personnels dont – 199
 
 (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. S’agissant du personnel militaire, les 55 départs à la retraite prévus sur des bases statistiques se répartissent en 33 officiers et 22 sous-officiers. S’agissant du personnel civil, les départs à la retraite s’élèvent à 458 dont 203 pour les ouvriers de l’Etat, 89, 104 et 62 respectivement pour les catégories A, B et C. Ces éléments sont déterminés à partir des projections tirées de l’examen des pyramides des âges.
 
-### 4 – 2 Prévisions d’entrées en 2009.
-
 <!-- tableau id=p396-t571 pages=396 -->
-4 – 2 Prévisions d’entrées en 2009.
+- **Titre** : 4 – 2 Prévisions d’entrées en 2009.
 
 | Personnes physiques | Recrutements › Prévision › PAP 2008 | Recrutements › Prévision › PAP 2009 | Autres entrées (1) › Prévision › PAP 2008 | Autres entrées (1) › Prévision › PAP 2009 | Total › Prévision › PAP 2008 | Total › Prévision › PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14478,10 +13980,8 @@ Le solde des entrées et sorties est négatif de – 275 personnels dont – 199
 
 Le volume très important des « autres entrées » intègre le rattachement à la DGA des 298 gendarmes composants la brigade de gendarmerie de l’armement.
 
-### 5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
-
 <!-- tableau id=p397-t203 pages=397 -->
-5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
+- **Titre** : 5 - Coûts moyens prévisionnels 5 – 1 : Coût moyen prévisionnel annuel par catégorie d’emploi per capita 2009
 
 | € | Catégorie 21 Rémunération et indemnités (1) | Catégorie 22 Cotisations employeur pensions | Catégorie 22 Cotisations employeur hors pensions (2) | Coût moyen per capita 2009 | Coût moyen hors pensions per capita 2009 | Rappel du coût moyen hors pensions per capita du RAP 2007 (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14521,10 +14021,8 @@ Le volume très important des « autres entrées » intègre le rattachement à 
 
 La ventilation par programme a été réalisée au prorata de la masse salariale de chaque catégorie de personnels (civils et militaires) ; pour le programme 146, « Equipement des forces », l’impact du GVT est évalué respectivement à + 8,95 M€ pour le GVT positif et à - 10,64 M€ pour le GVT négatif.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p398-t200 pages=398 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -14548,10 +14046,8 @@ prendre en compte leurs activités respectives.
 
 ### ÉLÉMENTS SALARIAUX
 
-### 1 - Mesures générales
-
 <!-- tableau id=p398-t470 pages=398 -->
-1 -  Mesures générales
+- **Titre** : 1 -  Mesures générales
 
 | Mesures générales | Prévision 2009 |
 | --- | --- |
@@ -14565,7 +14061,7 @@ prendre en compte leurs activités respectives.
 Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point fonction publique de 54,8474 € le 1er janvier 2009. L’impact en 2009 de la hausse du point fonction publique intervenue le 1er mars 2008 (0,5%) et le 1er octobre 2008 (0,3%) est estimé à 1,092 M€ au titre de l’extension en année pleine. Les hausses du point fonction publique de 0,5% au 1er juillet 2009 et de 0,3% au 1er octobre 2009 sont évaluées à 1,141 M€. 2 - Mesures catégorielles
 
 <!-- tableau id=p398-t668 pages=398 -->
-2.1 - Mesures statutaires
+- **Titre** : 2.1 - Mesures statutaires
 
 | Mesures catégorielles liées aux évolutions statutaires | Prévision 2009 |
 | --- | --- |
@@ -14585,7 +14081,7 @@ Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point foncti
 Un effort particulier en matière de reconnaissance professionnelle du personnel civil est engagé depuis la loi de finances initiale pour 2003. Le projet de loi de finances pour 2009 s'inscrit dans la continuité de cet effort avec la mise en place de mesures de requalification de la filière administrative (requalification d'adjoints administratifs en secrétaires administratifs et de secrétaires administratifs en attachés). Le personnel militaire bénéficie de mesures statutaires générales avec la mise en œuvre d'un nouvel échelonnement indiciaire. Cette mesure se conjugue avec l'entrée en vigueur au 1er janvier 2009 des nouveaux statuts particuliers. Les grilles indiciaires associées vont alors être progressivement mises en œuvre pour l'ensemble des catégories de militaires à compter de 2009 (pour un montant de 65,5 M€ au niveau ministériel en 2009), dans le cadre d'un plan triennal. Parallèlement, le contingent de postes en hors échelle B pour les colonels est augmenté. 2.2 - Mesures indemnitaires
 
 <!-- tableau id=p399-t318 pages=399 -->
-Mesures catégorielles liées aux évolutions indemnitaires Prévision 2009
+- **Titre** : Mesures catégorielles liées aux évolutions indemnitaires Prévision 2009
 
 | Personnel civil | Personnel civil |
 | --- | --- |
@@ -14620,10 +14116,8 @@ Outre les besoins inhérents à la mobilité "ordinaire", ces mesures nouvelles 
 
 ### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
-### 1- Cotisations au CAS Pensions
-
 <!-- tableau id=p400-t377 pages=400 -->
-1- Cotisations au CAS Pensions
+- **Titre** : 1- Cotisations au CAS Pensions
 
 | en euros | Réalisation RAP 2007 | Prévision PAP 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -14722,13 +14216,13 @@ Outre la responsabilité des prestations de maintenance, l'opérateur assure le 
 Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) associés aux hypothèses d'engagements 2008 et 2009 sont construits sur la base d'une ressource incluant les crédits ouverts en loi de finances initiale, les fonds de concours ou attributions de produits attendus et les reports de crédits issus des gestions précédentes. Ces échéanciers ne préjugent pas de l'exécution effective des années concernées.
 
 <!-- tableau id=p403-t327 pages=403 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | P146 | 34 086,48 |  |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p403-t394 pages=403 -->
@@ -14746,7 +14240,7 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- /tableau -->
 
 <!-- tableau id=p403-t680 pages=403 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -14758,10 +14252,8 @@ AU TITRE DE L’EXERCICE 2009
 <!-- p. 404 -->
 <!-- entete-page: 404 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p404-t173 pages=404 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -14777,7 +14269,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 5 770 030 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 26 105 910 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant des engagements sur années antérieures non couverts par des paiements au 31/12/2007 peut être légèrement différent du montant du reste à payer fin 2007 (cf. pages précédentes) en raison d’un décalage de mise à jour des outils comptables.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant des engagements sur années antérieures non couverts par des paiements au 31/12/2007 peut être légèrement différent du montant du reste à payer fin 2007 (cf. pages précédentes) en raison d’un décalage de mise à jour des outils comptables.
 <!-- /tableau -->
 
 <!-- p. 405 -->
@@ -14785,10 +14277,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 06 : Dissuasion
-
 <!-- tableau id=p405-t207 pages=405 -->
-ACTION n° 06 : Dissuasion
+- **Titre** : ACTION n° 06 : Dissuasion
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -14796,20 +14286,16 @@ ACTION n° 06 : Dissuasion
 | Crédits de paiement |  | 3 297 003 432 | 3 297 003 432 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p405-t303 pages=405 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 270 184 122 | 521 221 866 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p405-t388 pages=405 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14819,7 +14305,7 @@ DÉPENSES D’INVESTISSEMENT
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p405-t512 pages=405 -->
-SYNTHESE ACTION 6
+- **Titre** : SYNTHESE ACTION 6
 
 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14829,7 +14315,7 @@ SYNTHESE ACTION 6
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p405-t624 pages=405 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -14867,7 +14353,7 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 ### SNLE NG - SOUS-MARINS NUCLÉAIRES LANCEUR D’ENGIN
 
 <!-- tableau id=p406-t536 pages=406 -->
-I - BESOINS OPERATIONNELS 1.1 - Nature Assurer le renouvellement des sous-marins nucléaires lanceurs d’engins. 1.2 – Cible
+- **Titre** : I - BESOINS OPERATIONNELS 1.1 - Nature Assurer le renouvellement des sous-marins nucléaires lanceurs d’engins. 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -14909,7 +14395,7 @@ Sous-marins à propulsion nucléaire de 138 mètres de long et 14120 tonnes de d
 <!-- /tableau -->
 
 <!-- tableau id=p407-t405 pages=407 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2004 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14918,7 +14404,7 @@ Sous-marins à propulsion nucléaire de 138 mètres de long et 14120 tonnes de d
 <!-- /tableau -->
 
 <!-- tableau id=p407-t526 pages=407 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -14934,10 +14420,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p407-t717 pages=407 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -14950,7 +14434,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- entete-page: 408 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p408-t157 pages=408 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14971,10 +14455,8 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 | Total | 70,25 | 33,57 | 21,47 |  |  | 125,29 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p408-t501 pages=408 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |
 | --- | --- |
@@ -15073,10 +14555,8 @@ Total 777 642 060
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p410-t545 pages=410 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -15084,7 +14564,7 @@ Total 777 642 060
 | Autres | 98,33 | 98,33 |
 | Total | 2 111,28 | 2 111,28 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p410-t647 pages=410 -->
@@ -15116,10 +14596,8 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 | Total | 95,76 | 50,88 | 19,17 |  |  | 165,81 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p411-t279 pages=411 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |
 | --- | --- |
@@ -15168,7 +14646,7 @@ L'adaptation des infrastructures de l'Ile Longue au missile M51 n'est plus inclu
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p412-t295 pages=412 -->
-Maîtrise d'œuvre DCNS, sous-traitance à la société Cnim pour la partie SNLE. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Maîtrise d'œuvre DCNS, sous-traitance à la société Cnim pour la partie SNLE. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -15179,7 +14657,7 @@ Maîtrise d'œuvre DCNS, sous-traitance à la société Cnim pour la partie SNLE
 <!-- /tableau -->
 
 <!-- tableau id=p412-t428 pages=412 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | Après 2008 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15188,7 +14666,7 @@ Maîtrise d'œuvre DCNS, sous-traitance à la société Cnim pour la partie SNLE
 <!-- /tableau -->
 
 <!-- tableau id=p412-t549 pages=412 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -15202,10 +14680,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p412-t753 pages=412 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -15217,7 +14693,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 413 -->
 
 <!-- tableau id=p413-t154 pages=413 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15229,10 +14705,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 29,71 | 37,19 | 26,01 | 24,53 | 10,19 | 127,63 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p413-t352 pages=413 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -15281,7 +14755,7 @@ Le marché principal est passé en co-traitance à Dassault Aviation, MBDA-F et 
 <!-- /tableau -->
 
 <!-- tableau id=p414-t397 pages=414 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15290,7 +14764,7 @@ Le marché principal est passé en co-traitance à Dassault Aviation, MBDA-F et 
 <!-- /tableau -->
 
 <!-- tableau id=p414-t515 pages=414 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -15304,10 +14778,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p414-t671 pages=414 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -15315,7 +14787,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Autres | 0,000 | 0,00 |
 | Total | 69,46 | 69,46 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 415 -->
@@ -15335,10 +14807,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 6,76 | 3,90 | 1,84 | 0,27 | 0,05 | 12,82 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p415-t350 pages=415 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements |  | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15386,7 +14856,7 @@ Maître d'œuvre industriel : MBDA France ; Principaux sous-traitants et coopér
 <!-- /tableau -->
 
 <!-- tableau id=p416-t475 pages=416 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2004 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15412,10 +14882,8 @@ Maître d'œuvre industriel : MBDA France ; Principaux sous-traitants et coopér
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p417-t159 pages=417 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -15423,7 +14891,7 @@ Maître d'œuvre industriel : MBDA France ; Principaux sous-traitants et coopér
 | Autres | 24,57 | 24,57 |
 | Total | 581,58 | 581,58 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p417-t262 pages=417 -->
@@ -15447,10 +14915,8 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 | Total | 78,25 | 38,42 | 9,55 | 5,64 | 2,65 | 134,51 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p417-t577 pages=417 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements |  | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15497,17 +14963,15 @@ Les travaux sont principalement mis en œuvre par la Direction des applications 
 
 4.2 - Utilisation des crédits (en M€)
 
-##### 4.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p418-t697 pages=418 -->
-4.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 4.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | 2008 | Total |
 | --- | --- | --- | --- |
 | Simulation | 0,00 |  | 0,00 |
 | Total | 0,00 |  | 0,00 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 419 -->
@@ -15531,10 +14995,8 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 | Total | 332,11 | 105,07 | 10,12 | 1,05 |  | 448,35 |
 <!-- /tableau -->
 
-##### 4.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p419-t396 pages=419 -->
-4.2.2 – Au titre de l’exercice 2009
+- **Titre** : 4.2.2 – Au titre de l’exercice 2009
 
 | Engagements Simulation Total Paiements associés | 2009 544,20 544,20 2009 2010 2011 Après 2011 Total | 2009 544,20 544,20 2009 2010 2011 Après 2011 Total | 2009 544,20 544,20 2009 2010 2011 Après 2011 Total | 2009 544,20 544,20 2009 2010 2011 Après 2011 Total | 2009 544,20 544,20 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15591,7 +15053,7 @@ Aspects industriels et commerciaux Pour les infrastructures dédiées à la comp
 <!-- /tableau -->
 
 <!-- tableau id=p420-t586 pages=420 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -15605,17 +15067,15 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p420-t725 pages=420 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Autres opérations | 275,12 | 275,12 |
 | Total | 275,12 | 275,12 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 421 -->
@@ -15639,10 +15099,8 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 | Total | 383,56 | 129,89 | 12,87 | 1,03 | 1,27 | 528,62 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p421-t378 pages=421 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -15660,7 +15118,7 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 ### DISSUASION – SOUTIEN
 
 <!-- tableau id=p421-t732 pages=421 -->
-I - BESOINS OPERATIONNELS 1.1 - Nature Assurer l’entretien et le soutien des moyens des forces aériennes et navales nécessaires à la réalisation de la mission de dissuasion. 1.2 – Cible
+- **Titre** : I - BESOINS OPERATIONNELS 1.1 - Nature Assurer l’entretien et le soutien des moyens des forces aériennes et navales nécessaires à la réalisation de la mission de dissuasion. 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -15702,7 +15160,7 @@ La sous-action finance :
 <!-- /tableau -->
 
 <!-- tableau id=p422-t587 pages=422 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15715,7 +15173,7 @@ La sous-action finance :
 <!-- /tableau -->
 
 <!-- tableau id=p422-t756 pages=422-423 -->
-V – ASPECTS FINANCIERS .1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS .1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -15731,17 +15189,15 @@ V – ASPECTS FINANCIERS .1 - Autorisations d'engagement et crédits de paiement
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p423-t245 pages=423 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Soutien | 988,67 | 988,67 |
 | Total | 988,67 | 988,67 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p423-t334 pages=423 -->
@@ -15762,10 +15218,8 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 | Total | 118,08 | 130,37 | 12,73 | 1,80 | 0,27 | 263,25 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p423-t613 pages=423 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements Soutien Total Paiements associés | 2009 273,56 273,56 2009 2010 2011 Après 2011 Total | 2009 273,56 273,56 2009 2010 2011 Après 2011 Total | 2009 273,56 273,56 2009 2010 2011 Après 2011 Total | 2009 273,56 273,56 2009 2010 2011 Après 2011 Total | 2009 273,56 273,56 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15836,7 +15290,7 @@ La sous-action recouvre :
 <!-- /tableau -->
 
 <!-- tableau id=p425-t395 pages=425 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2008 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2008 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -15850,17 +15304,15 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p425-t577 pages=425 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Posture | 148,73 | 148,73 |
 | Total | 148,73 | 148,73 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p425-t662 pages=425 -->
@@ -15876,7 +15328,7 @@ Les engagements antérieurs à 2006 réalisés au CEA ne sont pas comptabilisés
 <!-- entete-page: 426 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p426-t125 pages=426 -->
-Engagements 2008 Total
+- **Titre** : Engagements 2008 Total
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15886,10 +15338,8 @@ Engagements 2008 Total
 | Total | 34,46 | 34,72 | 20,85 | 1,39 | 3,64 | 95,06 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p426-t257 pages=426 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15900,10 +15350,8 @@ Engagements 2008 Total
 | Total |  | 53,98 | 90,41 | 73,01 | 27,64 | 245,04 |
 <!-- /tableau -->
 
-### ACTION n° 07 : Commandement et maîtrise de l’information
-
 <!-- tableau id=p426-t405 pages=426 -->
-ACTION n° 07 : Commandement et maîtrise de l’information
+- **Titre** : ACTION n° 07 : Commandement et maîtrise de l’information
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -15913,20 +15361,16 @@ ACTION n° 07 : Commandement et maîtrise de l’information
 
 ### EFFECTIFS
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p426-t557 pages=426 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 249 716 246 | 92 542 893 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p426-t641 pages=426 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15936,7 +15380,7 @@ DÉPENSES D’INVESTISSEMENT
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p426-t766 pages=426 -->
-SYNTHESE ACTION 7
+- **Titre** : SYNTHESE ACTION 7
 
 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15951,13 +15395,13 @@ Une enveloppe de 250 M€ d’autorisations d’engagement est ouverte permettan
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p427-t422 pages=427 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Action 7 | 3 061,70 | 3 061,70 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p427-t488 pages=427 -->
@@ -16033,10 +15477,8 @@ Concernant le programme MARTHA, il reste à mener les actions pour réceptionner
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p429-t712 pages=429 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -16050,7 +15492,7 @@ Concernant le programme MARTHA, il reste à mener les actions pour réceptionner
 <!-- entete-page: 430 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p430-t154 pages=430 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16073,10 +15515,8 @@ Concernant le programme MARTHA, il reste à mener les actions pour réceptionner
 | Total | 3,69 | 30,42 | 26,91 | 6,10 | 5,82 | 72,94 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p430-t430 pages=430 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |
 | --- | --- | --- |
@@ -16138,7 +15578,7 @@ La livraison des applications mutualisées (cartographie, éditeur graphique, s�
 <!-- entete-page: 432 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p432-t350 pages=432 -->
-3.2 - Aspects industriels et commerciaux
+- **Titre** : 3.2 - Aspects industriels et commerciaux
 
 |  |  |
 | --- | --- |
@@ -16150,7 +15590,7 @@ La livraison des applications mutualisées (cartographie, éditeur graphique, s�
 <!-- /tableau -->
 
 <!-- tableau id=p432-t481 pages=432 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -16162,7 +15602,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrie
 <!-- /tableau -->
 
 <!-- tableau id=p432-t741 pages=432-433 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 |  | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16185,7 +15625,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrie
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 433 -->
 
 <!-- tableau id=p433-t302 pages=433 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -16208,10 +15648,8 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p433-t554 pages=433 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -16223,7 +15661,7 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 | Autres | 0,00 | 0,00 |
 | Total | 288,68 | 288,68 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p433-t720 pages=433-434 -->
@@ -16255,10 +15693,8 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 <!-- p. 434 -->
 <!-- entete-page: 434 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p434-t443 pages=434 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -16319,7 +15755,7 @@ Opération Événements Dates Référence initiale
 <!-- /tableau -->
 
 <!-- tableau id=p436-t213 pages=436 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Années | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16330,7 +15766,7 @@ Opération Événements Dates Référence initiale
 <!-- /tableau -->
 
 <!-- tableau id=p436-t351 pages=436 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -16344,17 +15780,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p436-t501 pages=436 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | SIC21 | 33,25 | 33,25 |
 | Total | 33,25 | 33.25 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p436-t598 pages=436 -->
@@ -16371,10 +15805,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- p. 437 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 437 -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p437-t148 pages=437 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements SIC21 Total Paiements associés | 2009 19,80 19,80 2009 2010 | 2009 19,80 19,80 2009 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -16417,7 +15849,7 @@ La réalisation V1, aujourd’hui terminée, reposait sur des contrats avec SPOT
 <!-- /tableau -->
 
 <!-- tableau id=p438-t497 pages=438 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Apres 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16443,10 +15875,8 @@ La réalisation V1, aujourd’hui terminée, reposait sur des contrats avec SPOT
 <!-- p. 439 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 439 -->
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p439-t151 pages=439 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Reste à payer Engagements fin 2007* |  |  |  |  |  | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16460,10 +15890,8 @@ La réalisation V1, aujourd’hui terminée, reposait sur des contrats avec SPOT
 | Total | 3,97 | 8,18 | 4,98 | 0,91 |  | 18,04 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p439-t461 pages=439 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements DNG 3D Total Paiements associés | 2009 12,78 12,78 2009 2010 2011 Après 2011 Total | 2009 12,78 12,78 2009 2010 2011 Après 2011 Total | 2009 12,78 12,78 2009 2010 2011 Après 2011 Total | 2009 12,78 12,78 2009 2010 2011 Après 2011 Total | 2009 12,78 12,78 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -16496,7 +15924,7 @@ Les industriels titulaires des contrats liés à ces opérations assurent la ma�
 <!-- /tableau -->
 
 <!-- tableau id=p440-t658 pages=440 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | 2006 | 2007 | 2008 | 2009 | Apres 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16512,7 +15940,7 @@ Les industriels titulaires des contrats liés à ces opérations assurent la ma�
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 441 -->
 
 <!-- tableau id=p441-t139 pages=441 -->
-5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
+- **Titre** : 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -16526,10 +15954,8 @@ Les industriels titulaires des contrats liés à ces opérations assurent la ma�
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p441-t329 pages=441 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -16537,7 +15963,7 @@ Les industriels titulaires des contrats liés à ces opérations assurent la ma�
 | Autres | 263,09 | 263,09 |
 | Total | 263,09 | 263,09 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p441-t436 pages=441 -->
@@ -16562,10 +15988,8 @@ Les industriels titulaires des contrats liés à ces opérations assurent la ma�
 | Total | 23,95 | 36,29 | 23,54 | 11,83 | 7,66 | 103,28 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p441-t692 pages=441 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |
 | --- | --- |
@@ -16611,7 +16035,7 @@ La maîtrise d’œuvre industrielle est confiée à THALES Communications. La c
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 443 -->
 
 <!-- tableau id=p443-t178 pages=443 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -16623,7 +16047,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrie
 <!-- /tableau -->
 
 <!-- tableau id=p443-t351 pages=443 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2006 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -16632,7 +16056,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrie
 <!-- /tableau -->
 
 <!-- tableau id=p443-t471 pages=443 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -16642,17 +16066,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p443-t579 pages=443 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | SOCRATE | 32,91 | 32,91 |
 | Total | 32,91 | 32.91 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p443-t679 pages=443-444 -->
@@ -16670,7 +16092,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- entete-page: 444 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p444-t206 pages=444 -->
-.2.2 – Au titre de l’exercice 2009
+- **Titre** : .2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16736,7 +16158,7 @@ Segment sol : maîtrise d'œuvre industrielle par Thales Communications France /
 <!-- /tableau -->
 
 <!-- tableau id=p446-t570 pages=446 -->
-COMCEPT/ATHENA :
+- **Titre** : COMCEPT/ATHENA :
 
 | Événements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -16770,7 +16192,7 @@ COMCEPT/ATHENA :
 <!-- /tableau -->
 
 <!-- tableau id=p447-t336 pages=447 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -16780,17 +16202,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p447-t444 pages=447 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Syracuse III | 315,39 | 315,39 |
 | Total | 315,39 | 315,39 |
 
-* Engagements – paiements effectués au 31/12/2007 (ok)
+- **Note** : * Engagements – paiements effectués au 31/12/2007 (ok)
 <!-- /tableau -->
 
 <!-- tableau id=p447-t548 pages=447 -->
@@ -16804,10 +16224,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 8,60 | 19,47 | 13,28 | 2,40 | 1,75 | 45,49 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p447-t754 pages=447 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |
 | --- | --- |
@@ -16853,7 +16271,7 @@ Le programme MELCHIOR est un programme d’armement livrant aux armées un syst�
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p449-t396 pages=449 -->
-Maître d’oeuvre industriel : THALES Communications SA IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Maître d’oeuvre industriel : THALES Communications SA IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -16863,7 +16281,7 @@ Maître d’oeuvre industriel : THALES Communications SA IV - CALENDRIER - DATES
 <!-- /tableau -->
 
 <!-- tableau id=p449-t503 pages=449 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | APRES 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16872,7 +16290,7 @@ Maître d’oeuvre industriel : THALES Communications SA IV - CALENDRIER - DATES
 <!-- /tableau -->
 
 <!-- tableau id=p449-t619 pages=449 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -16885,17 +16303,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- p. 450 -->
 <!-- entete-page: 450 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p450-t149 pages=450 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Melchior | 41,70 | 41,70 |
 | Total | 41,70 | 41,70 |
 
-* Engagements – paiements effectués au 31/12/2007 Total OK
+- **Note** : * Engagements – paiements effectués au 31/12/2007 Total OK
 <!-- /tableau -->
 
 <!-- tableau id=p450-t239 pages=450 -->
@@ -16911,10 +16327,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 Gros écart entre SG n°1 et 2010 : 19,95 M€
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p450-t444 pages=450 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements Melchior Total Paiements associés | 2009 73,14 73,14 2009 2010 2011 Après 2011 Total | 2009 73,14 73,14 2009 2010 2011 Après 2011 Total | 2009 73,14 73,14 2009 2010 2011 Après 2011 Total | 2009 73,14 73,14 2009 2010 2011 Après 2011 Total | 2009 73,14 73,14 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -16952,7 +16366,7 @@ Le programme PR4G VS4-IP est un programme d’armement livrant aux armées un sy
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p451-t538 pages=451 -->
-Maître d’œuvre industriel : THALES Communications SA IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Maître d’œuvre industriel : THALES Communications SA IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -16963,7 +16377,7 @@ Maître d’œuvre industriel : THALES Communications SA IV - CALENDRIER - DATES
 <!-- /tableau -->
 
 <!-- tableau id=p451-t654 pages=451 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16977,7 +16391,7 @@ Maître d’œuvre industriel : THALES Communications SA IV - CALENDRIER - DATES
 <!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p452-t139 pages=452 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -16987,10 +16401,8 @@ Maître d’œuvre industriel : THALES Communications SA IV - CALENDRIER - DATES
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p452-t240 pages=452 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -16998,7 +16410,7 @@ Maître d’œuvre industriel : THALES Communications SA IV - CALENDRIER - DATES
 | Autres | 2,34 | 2,34 |
 | Total | 102,76 | 102.76 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p452-t334 pages=452 -->
@@ -17020,10 +16432,8 @@ Maître d’œuvre industriel : THALES Communications SA IV - CALENDRIER - DATES
 | Total | 2,72 | 11,49 | 2,94 | 0,77 | 0,00 | 17,92 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p452-t635 pages=452 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements PR4G–VS4IP Autres Total Paiements associés | 2009 21,96 21,96 2009 2010 2011 Après 2011 Total | 2009 21,96 21,96 2009 2010 2011 Après 2011 Total | 2009 21,96 21,96 2009 2010 2011 Après 2011 Total | 2009 21,96 21,96 2009 2010 2011 Après 2011 Total | 2009 21,96 21,96 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17054,7 +16464,7 @@ Ces programmes et opérations sont menés au profit des trois armées, ainsi que
 Elle comprend également le suivi en service de moyens de communication navals et aéroportés.
 
 <!-- tableau id=p453-t404 pages=453 -->
-1.2 – Cible
+- **Titre** : 1.2 – Cible
 
 | Opération › RIFAN étape 1 › RIFAN étape 2 › TEOREM (OCTOPUS) | Matériels bâtiments › A préciser en 2009 équipements | Initiale › 52 bâtiments › 13 000 * | Actuelle › 51 bâtiments › 13 000 * | Raisons de la modification › Modification du périmètre de l’opération avec la suppression des CMT et 1 bâtiment retiré de la cible dont la commande était prévue initialement en 2008 › Stade de conception a débuté fin 2007. Le périmètre de la réalisation sera établi en 2009 |
 | --- | --- | --- | --- | --- |
@@ -17062,7 +16472,7 @@ Elle comprend également le suivi en service de moyens de communication navals e
 | TELCOMARSAT | Stations Navales et téléports | 56 stations et 4 téléports | 56 stations et 6 téléports |  |
 | ASTRIDE | stations | 198 | 170 | Réduction du périmètre prenant en compte le nouveau format de l’Armée de Terre suite au livre blanc |
 
-* une partie de ces équipements est financée par un programme civil (SGDN).
+- **Note** : * une partie de ces équipements est financée par un programme civil (SGDN).
 <!-- /tableau -->
 
 II - CONTENU PHYSIQUE
@@ -17164,7 +16574,7 @@ Opération Événements Dates Référence initiale
 (*) : permettant de définir les échéances détaillées.
 
 <!-- tableau id=p455-t319 pages=455 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17185,7 +16595,7 @@ Opération Événements Dates Référence initiale
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p455-t586 pages=455 -->
-5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -17198,10 +16608,8 @@ V – ASPECTS FINANCIERS
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p456-t159 pages=456 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -17218,7 +16626,7 @@ V – ASPECTS FINANCIERS
 | Autres | 527,28 | 527,28 |
 | Total | 659,89 | 659,89 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p456-t426 pages=456-457 -->
@@ -17266,10 +16674,8 @@ V – ASPECTS FINANCIERS
 <!-- p. 457 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 457 -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p457-t351 pages=457 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -17342,7 +16748,7 @@ Organisation industrielle satellite : Maîtrise d'ouvrage : CNES Maîtrise d'oeu
 <!-- /tableau -->
 
 <!-- tableau id=p459-t268 pages=459 -->
-(*) : décalage lié à un problème technique sur le lanceur. 4.2 – Échéancier commandes-livraisons (ok)
+- **Titre** : (*) : décalage lié à un problème technique sur le lanceur. 4.2 – Échéancier commandes-livraisons (ok)
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17351,7 +16757,7 @@ Organisation industrielle satellite : Maîtrise d'ouvrage : CNES Maîtrise d'oeu
 <!-- /tableau -->
 
 <!-- tableau id=p459-t383 pages=459 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -17363,17 +16769,15 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p459-t514 pages=459 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | HELIOS II | 57,53 | 57,53 |
 | Total | 57,53 | 57,53 |
 
-* Engagements – paiements effectués au 31/12/2007 (ok)
+- **Note** : * Engagements – paiements effectués au 31/12/2007 (ok)
 <!-- /tableau -->
 
 <!-- tableau id=p459-t600 pages=459 -->
@@ -17402,7 +16806,7 @@ Engagements 2009
 HELIOS II 6,40
 
 <!-- tableau id=p460-t198 pages=460 -->
-Total 6,40
+- **Titre** : Total 6,40
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17486,7 +16890,7 @@ L’organisation industrielle pour la composante sol utilisateurs impliquera un 
 <!-- entete-page: 464 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p464-t152 pages=464 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17525,7 +16929,7 @@ L’organisation industrielle pour la composante sol utilisateurs impliquera un 
 <!-- /tableau -->
 
 <!-- tableau id=p464-t622 pages=464-465 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -17571,7 +16975,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 Engagements Reste à payer fin 2007*
 
 <!-- tableau id=p465-t435 pages=465 -->
-Total
+- **Titre** : Total
 
 |  |
 | --- |
@@ -17604,7 +17008,7 @@ Autres 336,49
 Total 673,88 673,88
 
 <!-- tableau id=p465-t620 pages=465 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés › JIVAROS (ROEM) | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17650,10 +17054,8 @@ Total 673,88 673,88
 | Total | 36,28 | 126,48 | 62,42 | 34,92 | 3,32 | 263,42 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p466-t420 pages=466 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -17696,30 +17098,24 @@ Total 673,88 673,88
 | Total | 80,26 | 135,97 64,41 | 482,15 | 762,78 |
 <!-- /tableau -->
 
-### ACTION n° 08 : Projection - mobilité - soutien
-
 <!-- tableau id=p467-t203 pages=467 -->
-ACTION n° 08 : Projection - mobilité - soutien
+- **Titre** : ACTION n° 08 : Projection - mobilité - soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
 | Autorisations d’engagement Crédits de paiement |  | 1 334 965 632 900 203 658 | 1 334 965 632 900 203 658 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p467-t299 pages=467 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 21 300 000 | 40 220 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p467-t387 pages=467 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -17743,7 +17139,7 @@ Engagements Reste à payer
 Total
 
 <!-- tableau id=p467-t666 pages=467 -->
-fin 2007*
+- **Titre** : fin 2007*
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -17764,7 +17160,7 @@ fin 2007*
 <!-- /tableau -->
 
 <!-- tableau id=p468-t178 pages=468 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements › Action 8 Paiements associés | 2009 › 1 956,23 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17818,7 +17214,7 @@ La réalisation du programme s'est faite selon une approche de type commercial p
 <!-- /tableau -->
 
 <!-- tableau id=p469-t591 pages=469 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -17854,7 +17250,7 @@ fin 2007*
 <!-- /tableau -->
 
 <!-- tableau id=p470-t203 pages=470 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17869,10 +17265,8 @@ fin 2007*
 | Total | 0,35 | 1,80 | 1,60 | 0,40 |  | 4,15 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p470-t432 pages=470 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -17926,7 +17320,7 @@ Le contrat TLRA a été notifié. Il se compose d’une tranche ferme de 5 ans e
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 473 -->
 
 <!-- tableau id=p473-t165 pages=473 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -17944,7 +17338,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrie
 <!-- /tableau -->
 
 <!-- tableau id=p473-t382 pages=473 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17968,7 +17362,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrie
 <!-- entete-page: 474 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p474-t165 pages=474 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 | AE | Opérations › TLRA | 2009 |
 | --- | --- | --- |
@@ -17987,10 +17381,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p474-t421 pages=474 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -18001,7 +17393,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Autres | 112,39 | 112,39 |
 | Total | 249,60 | 249,60 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p474-t551 pages=474-475 -->
@@ -18028,10 +17420,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- p. 475 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 475 -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p475-t233 pages=475 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements TLRA Avions gouv. DIRCM EPC Autres Total Paiements associés | 2009 0,14 21,48 19,00 15,00 31,19 86,81 2009 2010 2011 Après 2011 Total | 2009 0,14 21,48 19,00 15,00 31,19 86,81 2009 2010 2011 Après 2011 Total | 2009 0,14 21,48 19,00 15,00 31,19 86,81 2009 2010 2011 Après 2011 Total | 2009 0,14 21,48 19,00 15,00 31,19 86,81 2009 2010 2011 Après 2011 Total | 2009 0,14 21,48 19,00 15,00 31,19 86,81 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18071,7 +17461,7 @@ La rénovation des COUGAR de l’armée de terre consiste à :
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p476-t370 pages=476 -->
-La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Événements | Dates | Référence initiale (*) |
 | --- | --- | --- |
@@ -18082,7 +17472,7 @@ La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIE
 <!-- /tableau -->
 
 <!-- tableau id=p476-t489 pages=476 -->
-(*) calendrier au lancement du stade de réalisation 4.2 – Échéancier commandes-livraisons
+- **Titre** : (*) calendrier au lancement du stade de réalisation 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18092,7 +17482,7 @@ La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIE
 <!-- /tableau -->
 
 <!-- tableau id=p476-t606 pages=476 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -18125,7 +17515,7 @@ fin 2007*
 <!-- /tableau -->
 
 <!-- tableau id=p477-t190 pages=477 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18137,10 +17527,8 @@ fin 2007*
 | Total | 0,00 | 0,10 | 0,00 | 0,00 | 0,00 | 0,10 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p477-t393 pages=477 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |
 | --- | --- |
@@ -18149,7 +17537,7 @@ fin 2007*
 <!-- /tableau -->
 
 <!-- tableau id=p477-t471 pages=477 -->
-L’écart entre AE 2009 et engagements 2009 est dû à l’utilisation d’un report d’AE.
+- **Titre** : L’écart entre AE 2009 et engagements 2009 est dû à l’utilisation d’un report d’AE.
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18169,7 +17557,7 @@ I - BESOINS OPERATIONNELS 1.1 – Nature Le NH-90 est un hélicoptère de la cla
 <!-- entete-page: 478 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p478-t152 pages=478 -->
-1.2 – Cible
+- **Titre** : 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -18213,7 +17601,7 @@ Le programme est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO
 <!-- /tableau -->
 
 <!-- tableau id=p479-t231 pages=479 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -18227,17 +17615,15 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p479-t360 pages=479 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | NH90 | 1 431,42 | 1 431,42 |
 | Total | 1 431,42 | 1 431,42 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p479-t440 pages=479 -->
@@ -18251,10 +17637,8 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 | Total | 7,00 | 38,43 | 17,30 | 8,58 |  | 71,31 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p479-t624 pages=479 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |
 | --- | --- | --- |
@@ -18263,7 +17647,7 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 <!-- /tableau -->
 
 <!-- tableau id=p479-t696 pages=479 -->
-L’écart entre AE 2009 et engagements 2009 est dû à l’utilisation d’un report d’AE.
+- **Titre** : L’écart entre AE 2009 et engagements 2009 est dû à l’utilisation d’un report d’AE.
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18289,7 +17673,7 @@ L’objectif est de disposer, pour l’armée de Terre, d’un véhicule offrant
 ### COUGAR
 
 <!-- tableau id=p480-t466 pages=480 -->
-La sous-action comprend la rénovation de 3 hélicoptères COUGAR de l’armée de l’air (GAM). 1.2 – Cible
+- **Titre** : La sous-action comprend la rénovation de 3 hélicoptères COUGAR de l’armée de l’air (GAM). 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -18334,7 +17718,7 @@ L’industriel est la société Panhard General Defense issue du rachat de Panha
 ### COUGAR
 
 <!-- tableau id=p481-t526 pages=481 -->
-Le maître d’œuvre industriel est Eurocopter IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Le maître d’œuvre industriel est Eurocopter IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -18367,7 +17751,7 @@ Commentaires : les premiers PVP ont été livrés aux forces début 2008 plutôt
 <!-- /tableau -->
 
 <!-- tableau id=p482-t281 pages=482 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -18385,10 +17769,8 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p482-t488 pages=482 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -18398,7 +17780,7 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 | autres | 236,86 | 236,86 |
 | Total | 311,97 | 311,97 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p482-t620 pages=482-483 -->
@@ -18424,10 +17806,8 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 <!-- p. 483 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 483 -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p483-t239 pages=483 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |
 | --- | --- |
@@ -18455,7 +17835,7 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 ### SIGLE OU ACRONYME : PPT NOM DU PRG : PORTEUR POLYVALENT TERRESTRE
 
 <!-- tableau id=p483-t633 pages=483 -->
-I - BESOINS OPERATIONNELS 1.1 – Nature Donner aux forces terrestres les moyens de transport et de déplacement nécessaires à leur action. 1.2 – Cible
+- **Titre** : I - BESOINS OPERATIONNELS 1.1 – Nature Donner aux forces terrestres les moyens de transport et de déplacement nécessaires à leur action. 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -18474,7 +17854,7 @@ Le porteur polyvalent terrestre est un porteur logistique adapté, disposant d�
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p484-t254 pages=484 -->
-Le choix du ou des industriels devrait intervenir en 2009, à l'issue des consultations en cours. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Le choix du ou des industriels devrait intervenir en 2009, à l'issue des consultations en cours. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -18486,7 +17866,7 @@ Le choix du ou des industriels devrait intervenir en 2009, à l'issue des consul
 <!-- /tableau -->
 
 <!-- tableau id=p484-t374 pages=484 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opératio n | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18496,7 +17876,7 @@ Le choix du ou des industriels devrait intervenir en 2009, à l'issue des consul
 <!-- /tableau -->
 
 <!-- tableau id=p484-t495 pages=484 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -18508,17 +17888,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p484-t622 pages=484 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | PPT | 0,00 | 0,00 |
 | Total | 0,00 |  |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p484-t712 pages=484 -->
@@ -18542,10 +17920,8 @@ Engagements 2008 Total
 | Total | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p485-t254 pages=485 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements PPT Total Paiements associés | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total | 2009 65,00 65,00 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- |
@@ -18596,7 +17972,7 @@ Les travaux de rénovation avionique (phase 1 et phase 2) sont réalisés dans l
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 487 -->
 
 <!-- tableau id=p487-t139 pages=487 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18631,17 +18007,15 @@ Objectifs de performance assignés au partenaire privé : Outre la responsabilit
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p487-t656 pages=487 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Autres | 87,40 | 87,40 |
 | Total | 87,40 | 87,40 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p487-t742 pages=487 -->
@@ -18665,10 +18039,8 @@ Engagements 2008 Total
 | Total | 6,23 | 8,01 | 11,78 | 14,41 | 98,16 | 138,59 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p488-t243 pages=488 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18690,10 +18062,8 @@ Les crédits indiqués dans les parties 5.2.1 et 5.2.2 intègrent les crédits l
 | Crédits de paiement | 0,06 | 0,7 | 14,00 | 26,00 | 189,47 |
 <!-- /tableau -->
 
-### ACTION n° 09 : Engagement et combat
-
 <!-- tableau id=p488-t538 pages=488 -->
-ACTION n° 09 : Engagement et combat
+- **Titre** : ACTION n° 09 : Engagement et combat
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -18701,20 +18071,16 @@ ACTION n° 09 : Engagement et combat
 | Crédits de paiement |  | 4 100 720 356 | 4 100 720 356 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p488-t635 pages=488 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 3 350 000 | 66 888 685 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p488-t722 pages=488 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18727,7 +18093,7 @@ DÉPENSES D’INVESTISSEMENT
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p489-t174 pages=489 -->
-SYNTHESE ACTION 9
+- **Titre** : SYNTHESE ACTION 9
 
 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18739,7 +18105,7 @@ L'action 9 bénéficiera de recettes exceptionnelles à hauteur de 15 M€ au ti
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p489-t331 pages=489 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Engagements | Reste à payer fin 2007* |  |  |  |  |  | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18754,7 +18120,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- /tableau -->
 
 <!-- tableau id=p489-t547 pages=489 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -18802,7 +18168,7 @@ La société MBDA est la seule en Europe à même d'assurer la maîtrise d'œuvr
 <!-- /tableau -->
 
 <!-- tableau id=p490-t606 pages=490 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | CIBLE TOTAL E |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18812,7 +18178,7 @@ La société MBDA est la seule en Europe à même d'assurer la maîtrise d'œuvr
 <!-- /tableau -->
 
 <!-- tableau id=p490-t730 pages=490 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -18830,17 +18196,15 @@ Total 97 360 000
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p491-t202 pages=491 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | MDCN | 594,62 | 594,62 |
 | Total | 594,62 |  |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p491-t290 pages=491 -->
@@ -18854,10 +18218,8 @@ Total 97 360 000
 | Total | 4,50 | 1,70 |  |  |  | 6,20 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p491-t496 pages=491 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18900,7 +18262,7 @@ Navire de type porte aéronefs à catapultes et brins d'arrêt, tonnage approxim
 <!-- /tableau -->
 
 <!-- tableau id=p492-t576 pages=492 -->
-En juin 2008, le livre blanc « Défense et Sécurité nationale » propose de reporter à 2011-2012 la décision sur la question du lancement du programme PA2. 4.2 – Échéancier commandes-livraisons
+- **Titre** : En juin 2008, le livre blanc « Défense et Sécurité nationale » propose de reporter à 2011-2012 la décision sur la question du lancement du programme PA2. 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Apres 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18909,7 +18271,7 @@ En juin 2008, le livre blanc « Défense et Sécurité nationale » propose de r
 <!-- /tableau -->
 
 <!-- tableau id=p492-t692 pages=492 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -18928,17 +18290,15 @@ Les crédits de paiement sont destinés à solder les marchés en cours.
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p493-t175 pages=493 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | PA2 | 89,09 | 89,09 |
 | Total | 89,09 | 89,09 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p493-t261 pages=493 -->
@@ -18977,7 +18337,7 @@ III - DESCRIPTION TECHNIQUE 3.1 - Performances Il existe deux kits de guidage of
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p494-t307 pages=494 -->
-Maître d'oeuvre industriel : SAFRAN pour le développement et la production des kits. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Maître d'oeuvre industriel : SAFRAN pour le développement et la production des kits. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -18989,7 +18349,7 @@ Maître d'oeuvre industriel : SAFRAN pour le développement et la production des
 <!-- /tableau -->
 
 <!-- tableau id=p494-t436 pages=494 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | APRES 2009 | CIBLE TOTAL E |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18999,7 +18359,7 @@ Maître d'oeuvre industriel : SAFRAN pour le développement et la production des
 <!-- /tableau -->
 
 <!-- tableau id=p494-t559 pages=494 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -19035,7 +18395,7 @@ fin 2007*
 <!-- /tableau -->
 
 <!-- tableau id=p495-t191 pages=495 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19050,10 +18410,8 @@ fin 2007*
 | Total | 5,17 | 8,60 | 5,00 | 0,10 | 1,90 | 20,77 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p495-t427 pages=495 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements AASM Autres Total Paiements associés | 2009 210,34 10,7 221,04 2009 2010 2011 Après 2011 Total | 2009 210,34 10,7 221,04 2009 2010 2011 Après 2011 Total | 2009 210,34 10,7 221,04 2009 2010 2011 Après 2011 Total | 2009 210,34 10,7 221,04 2009 2010 2011 Après 2011 Total | 2009 210,34 10,7 221,04 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -19093,7 +18451,7 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 497 -->
 
 <!-- tableau id=p497-t139 pages=497 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -19112,7 +18470,7 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 <!-- /tableau -->
 
 <!-- tableau id=p497-t364 pages=497 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | APRE S 2009 | CIBLE TOTALE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19121,7 +18479,7 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 <!-- /tableau -->
 
 <!-- tableau id=p497-t488 pages=497 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -19137,10 +18495,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p497-t677 pages=497 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -19149,7 +18505,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Autres | 0,09 | 0,09 |
 | Total | 4 239,75 |  |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 498 -->
@@ -19177,10 +18533,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 153,84 | 282,67 | 140,58 | 207,28 | 446,52 | 1230,90 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p498-t381 pages=498 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements Intégration MIDE au RAFALE RAFALE Autres Total Paiements associés | 2009 2,60 4 519,00 187,58 4 709,18 2009 2010 2011 Après 2011 Total | 2009 2,60 4 519,00 187,58 4 709,18 2009 2010 2011 Après 2011 Total | 2009 2,60 4 519,00 187,58 4 709,18 2009 2010 2011 Après 2011 Total | 2009 2,60 4 519,00 187,58 4 709,18 2009 2010 2011 Après 2011 Total | 2009 2,60 4 519,00 187,58 4 709,18 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -19204,7 +18558,7 @@ I - BESOINS OPERATIONNELS – Nature Fournir des feux d'appui directs et indirec
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 499 -->
 
 <!-- tableau id=p499-t184 pages=499 -->
-Pouvoir être aisément projeté et en particulier par C 130 et A400M sous court préavis. 1.2 – Cible
+- **Titre** : Pouvoir être aisément projeté et en particulier par C 130 et A400M sous court préavis. 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -19261,7 +18615,7 @@ Livraisons 8 34 35 77
 <!-- entete-page: 500 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p500-t165 pages=500 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -19273,17 +18627,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p500-t296 pages=500 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | CAESAR | 144,76 | 144,76 |
 | Total | 144,76 | 144.76 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p500-t383 pages=500 -->
@@ -19297,10 +18649,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total |  | 2,00 |  |  |  | 2,00 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p500-t578 pages=500 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19385,7 +18735,7 @@ Opération Années Avant 2003 2004 2005 2006 2007 2008 2009 Après Cible
 <!-- /tableau -->
 
 <!-- tableau id=p503-t232 pages=503 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -19399,10 +18749,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 Les prévisions de rattachement de crédits par voie de fonds de concours et d’attributions de produits s’élèvent à 1 M€ pour 2009. 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p503-t419 pages=503 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -19410,7 +18758,7 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 | Autres | 742,50 | 742,50 |
 | TOTAL | 742,50 | 742,50 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p503-t539 pages=503 -->
@@ -19486,7 +18834,7 @@ La maîtrise d'oeuvre est assurée par la société SAGEM DEFENSE SECURITE, à l
 <!-- /tableau -->
 
 <!-- tableau id=p505-t463 pages=505 -->
-Des difficultés techniques rencontrées lors du développement de la solution technique ont conduit à décaler le calendrier. 4.2 – Échéancier commandes-livraisons
+- **Titre** : Des difficultés techniques rencontrées lors du développement de la solution technique ont conduit à décaler le calendrier. 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19495,7 +18843,7 @@ Des difficultés techniques rencontrées lors du développement de la solution t
 <!-- /tableau -->
 
 <!-- tableau id=p505-t578 pages=505 -->
-V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -19509,10 +18857,8 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p505-t734 pages=505 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -19524,7 +18870,7 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 <!-- entete-page: 506 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p506-t155 pages=506 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19536,10 +18882,8 @@ V – ASPECTS FINANCIERS 5.1 – Autorisations d’engagement et crédits de pai
 | Total | 15,71 | 105,00 | 69,45 | 0,01 |  | 190,17 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p506-t364 pages=506 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19603,7 +18947,7 @@ La maîtrise d’œuvre est assurée par un groupement momentané d’entreprise
 <!-- /tableau -->
 
 <!-- tableau id=p507-t582 pages=507 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19614,7 +18958,7 @@ La maîtrise d’œuvre est assurée par un groupement momentané d’entreprise
 <!-- /tableau -->
 
 <!-- tableau id=p507-t725 pages=507 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -19632,10 +18976,8 @@ Total 311 823 564
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p508-t188 pages=508 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -19643,7 +18985,7 @@ Total 311 823 564
 | Autres ( PE & EAC) | 0,16 | 0,16 |
 | Total | 490,53 | 490,53 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p508-t314 pages=508 -->
@@ -19660,10 +19002,8 @@ Total 311 823 564
 | Total | 25,01 | 108,01 | 133,01 | 43,01 | 106,61 | 415,64 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p508-t549 pages=508 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements VBCI Autres ( PE & EAC) Total Paiements associés | 2009 1 079,75 0,00 1 079,75 2009 2010 2011 Après 2011 Total | 2009 1 079,75 0,00 1 079,75 2009 2010 2011 Après 2011 Total | 2009 1 079,75 0,00 1 079,75 2009 2010 2011 Après 2011 Total | 2009 1 079,75 0,00 1 079,75 2009 2010 2011 Après 2011 Total | 2009 1 079,75 0,00 1 079,75 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -19682,7 +19022,7 @@ Total 311 823 564
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 509 -->
 
 <!-- tableau id=p509-t203 pages=509 -->
-I - BESOINS OPERATIONNELS 1.1 – Nature Maintenir la capacité opérationnelle de l'AMX 10RC jusqu'à l'horizon 2020 et accroître l'efficacité de la fonction commandement à bord du véhicule. 1.2 – Cible
+- **Titre** : I - BESOINS OPERATIONNELS 1.1 – Nature Maintenir la capacité opérationnelle de l'AMX 10RC jusqu'à l'horizon 2020 et accroître l'efficacité de la fonction commandement à bord du véhicule. 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -19707,7 +19047,7 @@ Maître d’œuvre : NEXTER Systems pour le char rénové et le SIT-V1. Coopéra
 <!-- /tableau -->
 
 <!-- tableau id=p509-t650 pages=509 -->
-Commentaire  : Le report de la qualification de l’outil de production est dû au transfert à Roanne de l’outil de production de Nexter. 4.2 – Échéancier commandes-livraisons
+- **Titre** : Commentaire  : Le report de la qualification de l’outil de production est dû au transfert à Roanne de l’outil de production de Nexter. 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19733,17 +19073,15 @@ Opérations 2009
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p510-t230 pages=510 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | AMX 10 RC | 94,24 | 94,24 |
 | Total | 94,24 | 94.24 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p510-t316 pages=510 -->
@@ -19762,10 +19100,8 @@ Opérations 2009
 | Total | 2,31 | 3,57 | 5,77 | 3,46 | 4,14 | 19,25 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p510-t511 pages=510 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19788,7 +19124,7 @@ I - BESOINS OPERATIONNELS 1.1 - Nature
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 511 -->
 
 <!-- tableau id=p511-t177 pages=511 -->
-Lutte de jour et de nuit contre des objectifs terrestres (dont chars) et aériens lents. Mission d’appui- protection et d’appui- destruction. 1.2 – Cible
+- **Titre** : Lutte de jour et de nuit contre des objectifs terrestres (dont chars) et aériens lents. Mission d’appui- protection et d’appui- destruction. 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -19812,7 +19148,7 @@ Programme réalisé en coopération avec l’Allemagne et à partir de 2004 avec
 <!-- /tableau -->
 
 <!-- tableau id=p511-t589 pages=511 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19821,7 +19157,7 @@ Programme réalisé en coopération avec l’Allemagne et à partir de 2004 avec
 <!-- /tableau -->
 
 <!-- tableau id=p511-t704 pages=511 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -19838,17 +19174,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 Les prévisions de rattachement de crédits par voie de fonds de concours et d’attributions de produits s’élèvent à 44,5 M€ pour 2009. 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p512-t223 pages=512 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | TIGRE | 1 521,27 | 1 521,27 |
 | Total | 1 521,27 | 1 521,27 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p512-t312 pages=512 -->
@@ -19872,10 +19206,8 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 | Total | 7,00 | 10,00 | 13,20 | 13,00 | 56,53 | 99,73 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p512-t536 pages=512 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19924,7 +19256,7 @@ Le programme ARTEMIS comprend l’acquisition de 93 torpilles de combat, le syst
 <!-- /tableau -->
 
 <!-- tableau id=p513-t655 pages=513 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | APRES 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19953,17 +19285,15 @@ Opérations 2009
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p514-t240 pages=514 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | ARTEMIS | 0,00 | 0,00 |
 | Total | 0,00 | 0,00 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p514-t333 pages=514 -->
@@ -19977,10 +19307,8 @@ Opérations 2009
 | Total | 14,85 | 43,58 | 48,63 | 19,10 | 15,94 | 142,11 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p514-t516 pages=514 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20029,7 +19357,7 @@ Ce programme est conduit en coopération avec l'Italie. La maîtrise d'œuvre in
 <!-- /tableau -->
 
 <!-- tableau id=p515-t596 pages=515 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | APRES 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20041,7 +19369,7 @@ Ce programme est conduit en coopération avec l'Italie. La maîtrise d'œuvre in
 <!-- entete-page: 516 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p516-t165 pages=516 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en M€)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en M€)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -20055,17 +19383,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 Les prévisions de rattachement de crédits par voie de fonds de concours et d’attributions de produits s’élèvent à 0,425 M€ pour 2009. 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p516-t350 pages=516 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | MU90 | 95,69 | 95,69 |
 | Total | 95,69 | 95,69 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p516-t436 pages=516 -->
@@ -20079,10 +19405,8 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 | Total | 0,60 | 0,90 | 0,90 | 0,60 |  | 3,00 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p516-t623 pages=516 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20103,7 +19427,7 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 ### SIGLE OU ACRONYME : EVOLUTION EXOCET NOM DU PRG : EVOLUTION EXOCET
 
 <!-- tableau id=p517-t350 pages=517 -->
-I - BESOINS OPERATIONNELS 1.1 - Nature L’objectif est l’adaptation de la capacité des unités de la marine nationale à lutter sur mer contre des menaces, maritimes. 1.2 – Cible
+- **Titre** : I - BESOINS OPERATIONNELS 1.1 - Nature L’objectif est l’adaptation de la capacité des unités de la marine nationale à lutter sur mer contre des menaces, maritimes. 1.2 – Cible
 
 | Matériels › Missiles MM40 Block 3 | Initiale › 31+45 rétrofits | Actuelle › 0+80 retrofits (*) | Raisons de la modification › Mise en cohérence avec les travaux de programmation |
 | --- | --- | --- | --- |
@@ -20119,7 +19443,7 @@ L’objectif de l’opération Evolution Exocet est d’une part de traiter les 
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p517-t661 pages=517 -->
-La maîtrise d’œuvre industrielle est confiée à la société MBDA France IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : La maîtrise d’œuvre industrielle est confiée à la société MBDA France IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Opération | Événements | Dates | Référence initiale |
 | --- | --- | --- | --- |
@@ -20133,7 +19457,7 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA France IV
 <!-- entete-page: 518 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p518-t152 pages=518 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20145,7 +19469,7 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA France IV
 <!-- /tableau -->
 
 <!-- tableau id=p518-t297 pages=518 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -20157,17 +19481,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 Les prévisions de rattachement de crédits par voie de fonds de concours et d’attributions de produits s’élèvent à 0,1 € pour 2009. 5.2 – Utilisation des crédits (en M€) 5.2.1 – Au titre des exercices antérieurs à 2009
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p518-t488 pages=518 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Exocet | 20,14 | 20,14 |
 | Total | 20,14 | 20,14 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p518-t574 pages=518 -->
@@ -20184,10 +19506,8 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 <!-- p. 519 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 519 -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p519-t146 pages=519 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20205,7 +19525,7 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 ### SIGLE OU ACRONYME : VHM NOM DU PRG : VEHICULE HAUTE MOBILITE
 
 <!-- tableau id=p519-t496 pages=519 -->
-I - BESOINS OPERATIONNELS – Nature Mener le combat avec les unités d'infanterie, au contact de l'adversaire, contre des troupes débarquées et des blindés. 1.2 – Cible
+- **Titre** : I - BESOINS OPERATIONNELS – Nature Mener le combat avec les unités d'infanterie, au contact de l'adversaire, contre des troupes débarquées et des blindés. 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -20230,7 +19550,7 @@ initiale
 <!-- /tableau -->
 
 <!-- tableau id=p520-t205 pages=520 -->
-Le report de la décision de lancement de la réalisation a conduit à décaler le calendrier des premières livraisons. 4.2 – Échéancier commandes-livraisons
+- **Titre** : Le report de la décision de lancement de la réalisation a conduit à décaler le calendrier des premières livraisons. 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20239,7 +19559,7 @@ Le report de la décision de lancement de la réalisation a conduit à décaler 
 <!-- /tableau -->
 
 <!-- tableau id=p520-t313 pages=520 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -20251,17 +19571,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p520-t452 pages=520 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | VHM | 0,00 | 0,00 |
 | Total | 0,00 | 0.00 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p520-t546 pages=520 -->
@@ -20280,10 +19598,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p520-t767 pages=520 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |
 | --- | --- | --- |
@@ -20351,7 +19667,7 @@ Le programme est conduit au sein de l’OCCAR en coopération avec l’Italie. L
 <!-- /tableau -->
 
 <!-- tableau id=p522-t456 pages=522 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20360,7 +19676,7 @@ Le programme est conduit au sein de l’OCCAR en coopération avec l’Italie. L
 <!-- /tableau -->
 
 <!-- tableau id=p522-t572 pages=522 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -20374,17 +19690,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p522-t718 pages=522 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | FREMM | 4 100,90 | 4 100,90 |
 | Total | 4 100,90 | 4 100,90 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 523 -->
@@ -20401,10 +19715,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 17,30 | 27,27 | 3,77 |  | 9,96 | 58,30 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p523-t325 pages=523 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20449,7 +19761,7 @@ III - DESCRIPTION TECHNIQUE 3.1 – Performances Mobilité : informations classi
 <!-- /tableau -->
 
 <!-- tableau id=p524-t451 pages=524 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20458,7 +19770,7 @@ III - DESCRIPTION TECHNIQUE 3.1 – Performances Mobilité : informations classi
 <!-- /tableau -->
 
 <!-- tableau id=p524-t567 pages=524 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -20472,17 +19784,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p524-t713 pages=524 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | BARRACUDA | 1 867,46 | 1 867,46 |
 | Total | 1 867,46 | 1 867,46 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 525 -->
@@ -20504,10 +19814,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 60,31 | 68,67 | 68,73 | 29,46 | 777,78 | 1 004,96 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p525-t334 pages=525 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20598,7 +19906,7 @@ le SA SPIKE d’origine Israélienne (société RAFAEL) ; le SA JAVELIN d’orig
 <!-- /tableau -->
 
 <!-- tableau id=p528-t274 pages=528 -->
-(*) Seuls le calendrier et l’échéancier de commandes-livraisons de la phase 1 sont actuellement stabilisés et, donc, détaillés ci-après. 4.2 – Échéancier commandes-livraisons
+- **Titre** : (*) Seuls le calendrier et l’échéancier de commandes-livraisons de la phase 1 sont actuellement stabilisés et, donc, détaillés ci-après. 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20625,10 +19933,8 @@ A titre indicatif la répartition des fonds de concours et des attributions de p
 
 Les prévisions de rattachement de crédits par voie de fonds de concours et d’attributions de produits s’élèvent à 1,3 M€ pour 2009. 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p528-t632 pages=528 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -20637,7 +19943,7 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 | Autres | 1 120,73 | 1 120,73 |
 | Total | 1 175,77 | 1 175,77 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- p. 529 -->
@@ -20665,10 +19971,8 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 | Total | 52,57 | 88,85 | 86,30 | 48,64 | 25,82 | 302,19 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p529-t411 pages=529 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20685,10 +19989,8 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 | Total |  | 77,19 | 118,29 | 117,30 | 250,07 | 562,84 |
 <!-- /tableau -->
 
-### ACTION n° 10 : Protection et sauvegarde
-
 <!-- tableau id=p529-t653 pages=529 -->
-ACTION n° 10 : Protection et sauvegarde
+- **Titre** : ACTION n° 10 : Protection et sauvegarde
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -20696,10 +19998,8 @@ ACTION n° 10 : Protection et sauvegarde
 | Crédits de paiement |  | 867 804 174 | 867 804 174 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p529-t749 pages=529 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20712,7 +20012,7 @@ DÉPENSES D’INVESTISSEMENT
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p530-t187 pages=530 -->
-SYNTHESE ACTION 10
+- **Titre** : SYNTHESE ACTION 10
 
 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20722,7 +20022,7 @@ SYNTHESE ACTION 10
 ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p530-t335 pages=530 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Engagements Reste à payer fin 2007* |  |  |  |  |  | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20737,7 +20037,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- /tableau -->
 
 <!-- tableau id=p530-t567 pages=530 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements |  | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20771,7 +20071,7 @@ Le MICA est un missile air-air à ailes longues, d'une longueur de 3,1m, d'une m
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p531-t633 pages=531 -->
-Le maître d'œuvre industriel est MBDA-France. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : Le maître d'œuvre industriel est MBDA-France. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Événements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -20780,7 +20080,7 @@ Le maître d'œuvre industriel est MBDA-France. IV - CALENDRIER - DATES CLES - E
 <!-- /tableau -->
 
 <!-- tableau id=p531-t701 pages=531 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20796,7 +20096,7 @@ Le maître d'œuvre industriel est MBDA-France. IV - CALENDRIER - DATES CLES - E
 <!-- entete-page: 532 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p532-t165 pages=532 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -20809,17 +20109,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 Les prévisions de rattachement de crédits par voie de fonds de concours et d’attributions de produits s’élèvent à 0,71 M€ 2009. 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p532-t350 pages=532 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | MICA | 284,64 | 284,64 |
 | Total | 284,64 | 284,64 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p532-t439 pages=532 -->
@@ -20833,10 +20131,8 @@ Les prévisions de rattachement de crédits par voie de fonds de concours et d�
 | Total | 12,35 | 7,10 | 5,08 | 3,73 | 2,49 | 30,75 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p532-t634 pages=532 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -20906,7 +20202,7 @@ MIDE : programme mené en coopération avec Allemagne, Italie, Suède, Espagne e
 <!-- /tableau -->
 
 <!-- tableau id=p535-t607 pages=535 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20922,7 +20218,7 @@ MIDE : programme mené en coopération avec Allemagne, Italie, Suède, Espagne e
 <!-- entete-page: 536 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p536-t165 pages=536 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -20940,10 +20236,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p536-t385 pages=536 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -20953,7 +20247,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Autres | 326,84 | 326,84 |
 | Total | 379,65 | 379,65 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p536-t514 pages=536-537 -->
@@ -20979,10 +20273,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- p. 537 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 537 -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p537-t228 pages=537 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |
 | --- | --- | --- |
@@ -20994,7 +20286,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p537-t359 pages=537 -->
-L’écart entre AE 2009 et engagements 2009 est dû à l’utilisation d’un report d’AE.
+- **Titre** : L’écart entre AE 2009 et engagements 2009 est dû à l’utilisation d’un report d’AE.
 
 | Paiements associés | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -21047,7 +20339,7 @@ Programme en coopération franco-italienne, intégré à l'OCCAR depuis 1999, et
 <!-- /tableau -->
 
 <!-- tableau id=p538-t588 pages=538 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération › SAMP/T / Aster 30T | Années › Commandes › Livraisons | Avant 2003 | 2003 › 2 / 70 | 2004 › 4 / 205 | 2005 | 2006 | 2007 › 4 / 100 | 2008 › 2 / 64 | 2009 › 3 / 84 | Après 2009 › 5 / 227 | Cible totale › 10 / 375 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21072,17 +20364,15 @@ L’organisation de la production prévoit la livraison d’un premier lot de 17
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p539-t223 pages=539 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | FSAF | 1 226,07 | 1 226,07 |
 | Total | 1 226,07 | 1 226,07 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p539-t309 pages=539 -->
@@ -21096,10 +20386,8 @@ L’organisation de la production prévoit la livraison d’un premier lot de 17
 | Total | 27,22 | 47,57 | 15,00 | 2,60 | 4,00 | 96,39 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p539-t496 pages=539 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements FSAF Total Paiements associés | 2009 137,30 137,30 2009 2010 2011 Après 2011 Total | 2009 137,30 137,30 2009 2010 2011 Après 2011 Total | 2009 137,30 137,30 2009 2010 2011 Après 2011 Total | 2009 137,30 137,30 2009 2010 2011 Après 2011 Total | 2009 137,30 137,30 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -21119,7 +20407,7 @@ I - BESOINS OPERATIONNELS 1.1 - Nature L’objectif est d’assurer la relève d
 <!-- entete-page: 540 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p540-t139 pages=540 -->
-1.2 – Cible
+- **Titre** : 1.2 – Cible
 
 | Matériels | Initiale | Actuelle | Raisons de la modification |
 | --- | --- | --- | --- |
@@ -21133,7 +20421,7 @@ Le programme RMV Mistral comprend le développement, la production du missile r�
 #### 3.2 - Aspects industriels et commerciaux
 
 <!-- tableau id=p540-t417 pages=540 -->
-La maîtrise d’œuvre industrielle est confiée à la société MBDA. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
+- **Titre** : La maîtrise d’œuvre industrielle est confiée à la société MBDA. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 | Événements | Dates | Référence initiale |
 | --- | --- | --- |
@@ -21143,7 +20431,7 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA. IV - CAL
 <!-- /tableau -->
 
 <!-- tableau id=p540-t520 pages=540 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21153,7 +20441,7 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA. IV - CAL
 <!-- /tableau -->
 
 <!-- tableau id=p540-t622 pages=540 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -21165,10 +20453,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p540-t740 pages=540 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -21180,7 +20466,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 541 -->
 
 <!-- tableau id=p541-t154 pages=541 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21192,10 +20478,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 1,62 | 19,41 | 12,26 | 10,81 | 12,93 | 57,03 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p541-t356 pages=541 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -21248,7 +20532,7 @@ Programme mené en coopération franco-italienne. La joint venture de tête, HOR
 <!-- /tableau -->
 
 <!-- tableau id=p542-t580 pages=542 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21257,7 +20541,7 @@ Programme mené en coopération franco-italienne. La joint venture de tête, HOR
 <!-- /tableau -->
 
 <!-- tableau id=p542-t696 pages=542 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -21272,17 +20556,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p543-t162 pages=543 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | FDA HORIZON | 274,54 | 274,54 |
 | Total | 274,54 | 274,54 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p543-t248 pages=543 -->
@@ -21296,10 +20578,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 19,23 | 11,09 | 0,95 |  |  | 31,27 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p543-t451 pages=543 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -21358,7 +20638,7 @@ La définition atteinte à la fin des essais de qualification mi-2007 n’a pas 
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 545 -->
 
 <!-- tableau id=p545-t139 pages=545 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | APR2S 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21372,7 +20652,7 @@ La définition atteinte à la fin des essais de qualification mi-2007 n’a pas 
 <!-- /tableau -->
 
 <!-- tableau id=p545-t306 pages=545 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009(en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -21384,17 +20664,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 – Utilisation des crédits (en M€) 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p545-t462 pages=545 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | PAAMS | 139,70 | 139,70 |
 | Total | 139,70 | 139,70 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p545-t552 pages=545 -->
@@ -21408,10 +20686,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 4,34 | 21,91 | 3,50 |  |  | 29,75 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p545-t735 pages=545 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 |  | Engagements | 2009 |
 | --- | --- | --- |
@@ -21480,7 +20756,7 @@ Le choix de l'industriel titulaire devrait intervenir en 2010, à l'issue de la 
 <!-- /tableau -->
 
 <!-- tableau id=p548-t460 pages=548 -->
-4.2 – Échéancier commandes-livraisons
+- **Titre** : 4.2 – Échéancier commandes-livraisons
 
 | Opération | Années | Avant 2003 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | Après 2009 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21493,7 +20769,7 @@ Le choix de l'industriel titulaire devrait intervenir en 2010, à l'issue de la 
 <!-- /tableau -->
 
 <!-- tableau id=p548-t623 pages=548 -->
-V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -21518,17 +20794,15 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p549-t162 pages=549 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Autres | 139,55 | 139,55 |
 | Total | 139,55 | 139,55 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p549-t250 pages=549 -->
@@ -21542,7 +20816,7 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 <!-- /tableau -->
 
 <!-- tableau id=p549-t386 pages=549 -->
-* Engagements – paiements effectués au 31/12/2007
+- **Titre** : * Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21551,10 +20825,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 9,95 | 45,06 | 9,81 | 9,80 | 1,54 | 76,16 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p549-t479 pages=549 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements Detecbio SPECTRE SHARK ISSAN Autres Total Paiements associés | 2009 14,87 6,24 35,57 2,00 92,60 151,28 2009 2010 2011 Après 2011 Total | 2009 14,87 6,24 35,57 2,00 92,60 151,28 2009 2010 2011 Après 2011 Total | 2009 14,87 6,24 35,57 2,00 92,60 151,28 2009 2010 2011 Après 2011 Total | 2009 14,87 6,24 35,57 2,00 92,60 151,28 2009 2010 2011 Après 2011 Total | 2009 14,87 6,24 35,57 2,00 92,60 151,28 2009 2010 2011 Après 2011 Total |
 | --- | --- | --- | --- | --- | --- |
@@ -21566,10 +20838,8 @@ V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiemen
 | Total | 36,22 | 74,67 | 24,15 | 16,24 | 151,28 |
 <!-- /tableau -->
 
-### ACTION n° 11 : Préparation et conduite des opérations d’armement
-
 <!-- tableau id=p549-t728 pages=549 -->
-ACTION n° 11 : Préparation et conduite des opérations d’armement
+- **Titre** : ACTION n° 11 : Préparation et conduite des opérations d’armement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -21580,30 +20850,24 @@ ACTION n° 11 : Préparation et conduite des opérations d’armement
 <!-- p. 550 -->
 <!-- entete-page: 550 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p550-t154 pages=550 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 224 146 505 | 161 659 376 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p550-t238 pages=550 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 127 152 000 | 136 113 987 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p550-t326 pages=550 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -21613,7 +20877,7 @@ DÉPENSES D’INTERVENTION
 ### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p550-t450 pages=550 -->
-SYNTHESE ACTION 11
+- **Titre** : SYNTHESE ACTION 11
 
 | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21629,7 +20893,7 @@ Engagements Reste à payer
 Total
 
 <!-- tableau id=p550-t626 pages=550 -->
-fin 2007*
+- **Titre** : fin 2007*
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -21643,7 +20907,7 @@ fin 2007*
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 146 Équipement des forces 551 -->
 
 <!-- tableau id=p551-t155 pages=551 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements | 2009 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -21664,10 +20928,8 @@ Cette sous-action recouvre les dépenses de fonctionnement de la délégation g�
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l’homme
-
 <!-- tableau id=p551-t500 pages=551 -->
-\1. Crédits liés à l’homme
+- **Titre** : 1. Crédits liés à l’homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21706,7 +20968,7 @@ Cette sous-action recouvre les dépenses de fonctionnement de la délégation g�
 <!-- /tableau -->
 
 <!-- tableau id=p552-t735 pages=552 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -21730,7 +20992,7 @@ FOD et Energie : ces rubriques sont constituées des dépenses de chauffage, d�
 <!-- /tableau -->
 
 <!-- tableau id=p553-t395 pages=553 -->
-A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours et des attributions de produits attendus par catégorie de coûts est la suivante :
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE = CP |
 | --- | --- |
@@ -21765,10 +21027,8 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 
 ### DÉPENSES D’INTERVENTION
 
-### TRANSFERT AUX AUTRES COLLECTIVITÉS (CATÉGORIE 64)
-
 <!-- tableau id=p554-t380 pages=554 -->
-TRANSFERT AUX AUTRES COLLECTIVITÉS (CATÉGORIE 64)
+- **Titre** : TRANSFERT AUX AUTRES COLLECTIVITÉS (CATÉGORIE 64)
 
 | Catégorie de coûts | Prévisions de crédits 2009 AE CP | Volume | Unité d'œuvre | Coût unitaire (en CP) |
 | --- | --- | --- | --- | --- |
@@ -21817,7 +21077,7 @@ Elimination de composants et assainissement du site d’Angoulême : SNPE assure
 #### 4.2 Echéancier commandes-livraisons
 
 <!-- tableau id=p556-t282 pages=556 -->
-Sans objet V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
+- **Titre** : Sans objet V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2009 (en €)
 
 |  | Opérations | 2009 |
 | --- | --- | --- |
@@ -21837,10 +21097,8 @@ Sans objet V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits
 
 5.2 - Utilisation des crédits (en M€)
 
-##### 5.2.1 – Au titre des exercices antérieurs à 2009
-
 <!-- tableau id=p556-t497 pages=556 -->
-5.2.1 – Au titre des exercices antérieurs à 2009
+- **Titre** : 5.2.1 – Au titre des exercices antérieurs à 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
@@ -21852,7 +21110,7 @@ Sans objet V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits
 <!-- /tableau -->
 
 <!-- tableau id=p556-t632 pages=556 -->
-Engagements – paiements effectués au 31/12/2007
+- **Titre** : Engagements – paiements effectués au 31/12/2007
 
 | Paiements associés | 2008 | 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21886,10 +21144,8 @@ Engagements – paiements effectués au 31/12/2007
 | Total | 22,48 | 71,91 | 39,91 | 0,96 |  | 135,26 |
 <!-- /tableau -->
 
-##### 5.2.2 – Au titre de l’exercice 2009
-
 <!-- tableau id=p557-t241 pages=557 -->
-5.2.2 – Au titre de l’exercice 2009
+- **Titre** : 5.2.2 – Au titre de l’exercice 2009
 
 | Engagements | 2009 |
 | --- | --- |
@@ -21937,10 +21193,8 @@ L’effectif global de la sous-action 93 est de 675 personnes, parmi lesquels 41
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p558-t338 pages=558 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22046,10 +21300,8 @@ Pour le PLF 2009, la répartition prévisionnelle des crédits alloués a été 
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p561-t589 pages=561 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22148,10 +21400,8 @@ Les principales expérimentations programmées pour 2009 concernent :
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL (CATÉGORIE 31)
 
-### 1. Crédits liés à l'homme
-
 <!-- tableau id=p564-t188 pages=564 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2009 › AE | Prévisions de crédits 2009 › CP | Volume | Unité d'œuvre | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22204,7 +21454,7 @@ Les différents travaux menés au CEAM engendrent de nombreuses visites de hauts
 ### SYNTHESE ACTION 12
 
 <!-- tableau id=p565-t212 pages=565 -->
-AE (M€) CP (M€)
+- **Titre** : AE (M€) CP (M€)
 
 | Titre 3 | Titre 5 | Titre 6 | Total | Titre 3 | Titre 5 | Titre 6 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22214,13 +21464,13 @@ AE (M€) CP (M€)
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 <!-- tableau id=p565-t337 pages=565 -->
-AU TITRE DES EXERCICES ANTERIEURS A 2009
+- **Titre** : AU TITRE DES EXERCICES ANTERIEURS A 2009
 
 | Engagements | Reste à payer fin 2007* | Total |
 | --- | --- | --- |
 | Action 12 | 97,65 | 97,65 |
 
-* Engagements – paiements effectués au 31/12/2007
+- **Note** : * Engagements – paiements effectués au 31/12/2007
 <!-- /tableau -->
 
 <!-- tableau id=p565-t390 pages=565 -->
@@ -22242,7 +21492,7 @@ AU TITRE DES EXERCICES ANTERIEURS A 2009
 <!-- /tableau -->
 
 <!-- tableau id=p565-t572 pages=565 -->
-AU TITRE DE L’EXERCICE 2009
+- **Titre** : AU TITRE DE L’EXERCICE 2009
 
 | Engagements › Action 12 Paiements associés | 2009 › 0,00 2009 | 2010 | 2011 | Après 2011 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -22346,10 +21596,8 @@ Parts étrangères et programmes civils
 <!-- p. 568 -->
 <!-- entete-page: 568 Équipement des forces Programme n° 146 ANALYSE DES COÛTS PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p568-t184 pages=568 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

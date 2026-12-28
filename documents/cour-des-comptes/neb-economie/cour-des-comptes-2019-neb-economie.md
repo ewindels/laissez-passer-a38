@@ -241,10 +241,8 @@ Pour le programme 134, les transferts en PLF s’élèvent à 0,52 M€ : un au 
 
 #### 1.1.3 Une budgétisation en nette baisse par rapport à 2018 hors programme France Très haut débit, facilitée par des débudgétisations
 
-##### Tableau n° 1 : Comparaison LFI 2019 à LFI 2018 (périmètre courant)
-
 <!-- tableau id=p015-t262 pages=15 -->
-Tableau n° 1 : Comparaison LFI 2019 à LFI 2018 (périmètre courant)
+- **Titre** : Tableau n° 1 : Comparaison LFI 2019 à LFI 2018 (périmètre courant)
 
 | AE | 2018 | 2019 | Variation › % | CP | 2018 | 2019 | Variation › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -253,9 +251,9 @@ Tableau n° 1 : Comparaison LFI 2019 à LFI 2018 (périmètre courant)
 | P220 | 463,4 | 443,0 | -4,4% | P220 | 453,9 | 441,5 | -2,7% |
 | P305 | 429,5 | 427,0 | -0,6% | P305 | 429,4 | 422,5 | -1,6% |
 | Total | 2127,4 | 1773,5 | -16,6% | Total | 1865,3 | 1939,6 | 3,98% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires
+- **Source** : Cour des comptes d’après les documents budgétaires
+<!-- /tableau -->
 
 Par rapport à 2018, les crédits de la mission en LFI ont diminué de - 16,6 % en AE et de 3,98 % en CP (- 4,8 % en CP hors programme 343). Cette baisse est le fait de tous les programmes, sauf le programme 343 doté pour la première fois de crédits de paiement (+163,4 M€).
 
@@ -309,7 +307,7 @@ Pour le programme 305, la LFI pour 2019 est en baisse de 1,6 % en CP. Outre le t
 La réserve de précaution initiale (0,5 % pour les dépenses de personnel, et 3 % pour les crédits HT2, sauf le programme 343 relevant du grand plan d’investissement) a été rapidement ajustée afin d’être totalement mobilisable pour une annulation en LFR prévue dès le début de la gestion, avec une actualisation des documents de répartition initiale des crédits et des emplois. La LFR pour 2019 a annulé -29,44 M€ en AE et -35,14 M€ en CP sur les programmes 134, 220 et 305. Ces annulations ont porté sur la totalité de la réserve initiale actualisée et sur des crédits inutilisés du fait d’une gestion attentive6.
 
 <!-- tableau id=p018-t520 pages=18 -->
-Tableau n° 2 : Utilisation de la réserve de la mission Économie
+- **Titre** : Tableau n° 2 : Utilisation de la réserve de la mission Économie
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -318,9 +316,9 @@ Tableau n° 2 : Utilisation de la réserve de la mission Économie
 | Surgel des reports |  | Dégels en gestion | 1,2 |
 | Autres surgels | 9,1 | Annulations | 29,7 |
 | Surgels techniques |  | Réserve en fin de gestion | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget. * Dégel mis en place dans le cadre des documents de répartition initiale des crédits et des emplois actualisés. Montants hors surgels techniques LFR
+- **Source** : Cour des comptes d’après les données de la direction du budget. * Dégel mis en place dans le cadre des documents de répartition initiale des crédits et des emplois actualisés. Montants hors surgels techniques LFR
+<!-- /tableau -->
 
 [^6]: 6 S’agissant du programme 220, l’annulation des crédits de titre 2 n’a porté que sur les crédits hors CAS Pensions. La réserve T2 CAS Pensions a été dégelée en fin d’exercice, mais n’a pas été consommée.
 
@@ -349,7 +347,7 @@ Entreprises » correspondant à une contribution de l’Institut national de la 
 La loi de programmation des finances publiques (LPFP) 2018-2022 a fixé le plafond de la mission à 1 792 M€ en CP (à périmètre constant, hors contribution au CAS Pensions). La LFI pour 2019 a fixé le plafond à 1 939,62 M€ en CP et l’exécution s’est élevée à 1 786,14 M€, dans les deux cas à périmètre courant et y compris le CAS Pensions. Après retraitements, le plafond de dépense de la LPFP est respecté (marge de 0,22 Md€).
 
 <!-- tableau id=p020-t441 pages=20 -->
-Tableau n° 3 : Respect du plafond de dépenses (LPFP 2018-2022)
+- **Titre** : Tableau n° 3 : Respect du plafond de dépenses (LPFP 2018-2022)
 
 |  | En CP (Md€) | 2019 |
 | --- | --- | --- |
@@ -361,9 +359,9 @@ Tableau n° 3 : Respect du plafond de dépenses (LPFP 2018-2022)
 | › Contribution de la mission au CAS pensions (e) |  | 0,23 |
 | Exécution 2019 hors fonds de concours et pensions (II = c-d-e) |  | 1,55 |
 |  | Écart Exécution-LPFP (III=I-II) | 0,22 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION ÉCONOMIE 21 -->
@@ -380,15 +378,15 @@ L’écart est faible entre la LFI pour 2019 et son exécution : 40,48 M€ en A
 <!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t198 pages=22 -->
-Tableau n° 4 : Total des dépenses de la mission Économie
+- **Titre** : Tableau n° 4 : Total des dépenses de la mission Économie
 
 | Nature dépense › (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 format › 2019 | Exéc. 2018 format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total AE | 2 127,43 | 2 021,99 | 2 111,41 | 2 005,97 | 1 773,25 | 1 732,77 | -16,6 % | -14,3 % | -16,0 % | -13,6 % |
 | Total CP | 1 865,31 | 1 812,10 | 1 849,29 | 1 796,09 | 1 939,62 | 1 786,14 | 4,0 % | -1,4 % | 4,9 % | -0,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les crédits consommés entre 2018 et 2019 baissent à périmètre constant de 13,6 % en AE et 0,6 % en CP, baisse moindre qu’en 2018 (-12,6 % en AE et 8,8 % en CP). L’exécution 2019 a été marquée, comme en 2018, par la prise en charge par le programme 134 de dépenses exceptionnelles pour 6,6 M€ (cf. annexe n° 4).
 
@@ -490,16 +488,16 @@ Graphique n° 7 : Plafond d’emplois de la mission et exécution
 14 000
 
 <!-- tableau id=p027-t588 pages=27 -->
-2013 2014 2015 2016 2017 2018 2019
+- **Titre** : 2013 2014 2015 2016 2017 2018 2019
 
 |  |
 | --- |
 | Plafond d'emploi LFI 12 999 12 776 12 556 12 299 12 157 12 018 11 540 |
 | Transferts en gestion 3 3 2 15 2 -2 -4 |
 | Exécution du plafond 12 397 12 107 12 003 11 890 11 884 11 692 11 381 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du SG des ministères économiques et financiers
+- **Source** : Cour des comptes, d’après les données du SG des ministères économiques et financiers
+<!-- /tableau -->
 
 [^13]: 13 000
 
@@ -538,7 +536,7 @@ Si le plafond d’emplois tel que défini en LFI 2019 s’élève à 11 540 ETPT
 Les trois programmes comportant des dépenses de personnel ont respecté leur plafond d’emploi, qui s’établit au total à 11 381 ETPT (tableau n° 5), soit un taux d’exécution de 98,6 %. Les programmes présentent un taux de vacances moyen de 1,3 % sensiblement inférieur à celui constaté en 2018, qui était de 2 %, compte tenu de la durée moyenne des recrutements, notamment pour les profils rares et très techniques.
 
 <!-- tableau id=p029-t338 pages=29 -->
-Tableau n° 5 : Plafond d’emplois par programme (en ETPT)
+- **Titre** : Tableau n° 5 : Plafond d’emplois par programme (en ETPT)
 
 | Mission Économie | LFI 2018 | Exécuté 2018 | Écart exécuté/LFI | LFI 2019 | Exécuté 2019 | Écart exécuté/LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -546,11 +544,10 @@ Tableau n° 5 : Plafond d’emplois par programme (en ETPT)
 | P. 220 | 5 308 | 5 263 | - 45 | 5 255 (a) | 5 208 | - 47 |
 | P. 305 | 1 593 | 1 565 | - 28 | 1 483 (b) | 1 467 | - 16 |
 | Total | 12 018 | 11 692 | - 326 | 11 540 | 11 381 | - 159 |
+
+- **Note** : (a) S’agissant du programme 220 (Insee), une erreur matérielle, au moment de l’élaboration de la loi de finances, s’est traduite par un plafond relevé à tort de 10 ETPT (soit 5 255 ETPT au lieu de 5 245), (b) Si le plafond des emplois autorisés (PEA) du programme 305 – Stratégie économique et fiscale mentionné dans la LFI 2019 est bien de 1 483 ETPT, il résulte d’une erreur matérielle et devrait s’établir à 1 488 ETPT (soit 1 518 ETPT du PLF moins les 30 ETPT en application de l’article 11 de la LPFP évoquée précédemment).
+- **Source** : Cour des comptes, d’après données SG des MEF, DB et documents budgétaires
 <!-- /tableau -->
-
-Note : (a) S’agissant du programme 220 (Insee), une erreur matérielle, au moment de l’élaboration de la loi de finances, s’est traduite par un plafond relevé à tort de 10 ETPT (soit 5 255 ETPT au lieu de 5 245), (b) Si le plafond des emplois autorisés (PEA) du programme 305 – Stratégie économique et fiscale mentionné dans la LFI 2019 est bien de 1 483 ETPT, il résulte d’une erreur matérielle et devrait s’établir à 1 488 ETPT (soit 1 518 ETPT du PLF moins les 30 ETPT en application de l’article 11 de la LPFP évoquée précédemment).
-
-Source : Cour des comptes, d’après données SG des MEF, DB et documents budgétaires
 
 Ainsi, les objectifs fixés dans le cadre de la LFI ont été atteints et même dépassés (baisse de 2,6 % entre l’exécution 2018 et 2019), avec une diminution des ETP supérieure aux objectifs fixés dans le cadre du schéma d’emplois (- 326 ETP en exécution 2019, par rapport à une cible de -264, cf. tableau n° 6), qui a contribué à diminuer la masse salariale à hauteur de 13,2 M€ (infra). C’est en particulier le cas pour le programme 134 – Développement des entreprises et régulations, dont la sur-exécution du schéma d’emploi (graphique n° 8) s’inscrit dans un contexte de profonde réforme de la DGE, marquée par la réorganisation des activités des « pôles 3E » des Direccte et la transformation de l’administration centrale. Ainsi, les départs de la DGE ont été supérieurs à la cible sur les « pôles 3 E » et, dans le même temps, les recrutements induits par la transformation de la direction générale n’ont pas été réalisés en 2019 et seront reportés sur 2020, selon la direction du budget.
 
@@ -564,7 +561,7 @@ Total mission
 0 P. 134 P. 220 P. 305
 
 <!-- tableau id=p030-t225 pages=30 -->
-LFI 2019
+- **Titre** : LFI 2019
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -584,7 +581,7 @@ Exécuté 2019
 Écart LFI /exécution
 
 <!-- tableau id=p030-t359 pages=30 -->
-Tableau n° 6 : Exécution du schéma d’emploi de la mission (en ETP)
+- **Titre** : Tableau n° 6 : Exécution du schéma d’emploi de la mission (en ETP)
 
 | En exécution et LFI 2019 | 2017 | 2018 | LFI 2019 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -592,9 +589,9 @@ Tableau n° 6 : Exécution du schéma d’emploi de la mission (en ETP)
 | dont sorties pour retraite | 502 | 487 | 462 | 443 |
 | Entrées (2) | 1 463 | 1 370 | 1 128 | 1 487 |
 | Variation des ETP (2-1) | -145 | -192 | - 264 | - 326 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données de la DB et SG des ministères économiques
+- **Source** : Cour des comptes, d’après données de la DB et SG des ministères économiques
+<!-- /tableau -->
 
 S’agissant des quatre opérateurs de l’État relevant de ce programme, dont l’INPI et Business France (cf. section 3.2), les objectifs fixés en matière de plafonds d’emplois ont été respectés (2 439 ETPT) et la baisse se poursuivrait en exécution (- 2,7 %).
 
@@ -602,7 +599,7 @@ S’agissant des quatre opérateurs de l’État relevant de ce programme, dont 
 <!-- entete-page: MISSION ÉCONOMIE 31 -->
 
 <!-- tableau id=p031-t198 pages=31 -->
-Tableau n° 7 : Plafonds et exécution par opérateur en 2018-2019
+- **Titre** : Tableau n° 7 : Plafonds et exécution par opérateur en 2018-2019
 
 | Mission | Effectifs (plafond d’emplois) en ETPT › LFI 2018 | Effectifs (plafond d’emplois) en ETPT › Exécution 2018 | Effectifs (plafond d’emplois) en ETPT › LFI 2019 | Effectifs (plafond d’emplois) en ETPT › Exécution 2019 | Effectifs (plafond d’emplois) en ETPT › Exécution 2019/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -611,9 +608,9 @@ Tableau n° 7 : Plafonds et exécution par opérateur en 2018-2019
 | ANFr | 302 | 292 | 299 | 292 | 97,6 % |
 | Business France | 1 513 | 1 493 | 1 493 | 1 434 | 96,05 % |
 | Total | 2 591 | 2 507 | 2 563 | 2 439 | 95,16 % |
-<!-- /tableau -->
 
-Source : Cour et direction du budget
+- **Source** : Cour et direction du budget
+<!-- /tableau -->
 
 Graphique n° 9 : Plafond d’emplois des opérateurs (en ETPT)
 
@@ -649,14 +646,14 @@ Note : données prévisionnelle s’agissant de 2019. Source : Cour et direction
 Globalement, les dépenses de personnel de la mission Économie ont diminué de 1,5 % à périmètre constant (tableau n° 8).
 
 <!-- tableau id=p031-t593 pages=31 -->
-Tableau n° 8 : Évolution des dépenses de personnel 2018/2019, à périmètre courant et constant (crédits de T2, en M€ et en %)
+- **Titre** : Tableau n° 8 : Évolution des dépenses de personnel 2018/2019, à périmètre courant et constant (crédits de T2, en M€ et en %)
 
 | 2018 › LFI 2018 | 2018 › Exécut. | 2018 › Taux d’exéc. | LFI 2018 / format 2019 | Exécution 2018 format 2019 | 2019 › LFI | 2019 › Exéc. | 2019 › Taux d’exéc. | Évolution brute 2019/2018 › LFI | Évolution brute 2019/2018 › Exéc. | À périmètre constant › LFI retraité | À périmètre constant › Exéc. retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 930,5 | 917,7 | 98,6 % | 928,3 | 915,5 | 914,2 | 901,5 | 98,6 % | -1,7% | - 1,8% | -1,5% | - 1,5% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus et RFFIM (crédits en AE = CP)
+- **Source** : Cour des comptes, d’après données Chorus et RFFIM (crédits en AE = CP)
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -699,7 +696,7 @@ Selon les précisions apportées par la direction du budget, le dépassement de 
 <!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t208 pages=34 -->
-Tableau n° 9 : Consommation des crédits de T2 du programme 134
+- **Titre** : Tableau n° 9 : Consommation des crédits de T2 du programme 134
 
 | (CP, en M€) | Exécution 2018 | LFI 2019 | Exécution 2019 | Écart exécution/LFI |
 | --- | --- | --- | --- | --- |
@@ -709,21 +706,21 @@ Tableau n° 9 : Consommation des crédits de T2 du programme 134
 | Arcep | 15,2 | 15,6 | 15,2 | - 0,4 |
 | Autorité de la concurrence | 16,6 | 17,2 | 16,6 | - 0,7 |
 | Total P. 134 | 397,3 | 389,4 | 385,9 | - 3,6 |
+
+- **Source** : Cour des comptes, d’après les données du responsable de programme
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du responsable de programme
-
 <!-- tableau id=p034-t378 pages=34 -->
-Tableau n° 10 : Crédits de T2 relatifs à la DGCCRF en 2019
+- **Titre** : Tableau n° 10 : Crédits de T2 relatifs à la DGCCRF en 2019
 
 | (CP, en euros) | LFI 2019 | Exécution 2019 | Écarts |
 | --- | --- | --- | --- |
 | HCAS | 150 769 541 | 152 406 799 | 1 637 258 |
 | CAS | 65 016 394 | 66 245 150 | 1 228 756 |
 | Total T2 | 215 785 935 | 218 651 949 | 2 866 014 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La contribution de la mission au compte d’affectation spéciale (CAS) Pensions (230,9 M€ en 2019) est restée en deçà des crédits ouverts à ce titre en LFI (237,4 M€), avec un taux d’exécution de 97,3 %, contre 99,1 % s’agissant des dépenses hors CAS. Les dépenses de CAS Pensions diminuent depuis 2017 (- 2,1 % en 2019), cette baisse étant plus marquée que pour les autres crédits de personnel. Concernant le programme 220, qui porte les crédits de l’Insee, la proportion de personnels contractuels a progressé au cours de l’exercice, entraînant un besoin supplémentaire de crédits hors CAS et, corrélativement, une moindre dépense sur le CAS Pensions.
 
@@ -731,16 +728,16 @@ La contribution de la mission au compte d’affectation spéciale (CAS) Pensions
 <!-- entete-page: MISSION ÉCONOMIE 35 -->
 
 <!-- tableau id=p035-t199 pages=35 -->
-Tableau n° 11 : Évolution des dépenses de CAS Pensions depuis 2017
+- **Titre** : Tableau n° 11 : Évolution des dépenses de CAS Pensions depuis 2017
 
 | (en M€) | Exécution 2017 | Exécution 2018 | LFI 2019 | Exécution 2019 | Exécution 2019/18 | Taux d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
 | HCAS | 682,2 | 681,9 | 676,8 | 670,6 | -1,6 % | 99,1 % |
 | CAS | 238,0 | 235,9 | 237,4 | 230,9 | -2,1 % | 97,3 % |
 | Total T2 | 920,2 | 917,7 | 914,2 | 901,5 | -1,8 % | 98,6 % |
-<!-- /tableau -->
 
-Source : Cour, d’après données Chorus, documents budgétaires et direction du budget
+- **Source** : Cour, d’après données Chorus, documents budgétaires et direction du budget
+<!-- /tableau -->
 
 Par ailleurs, si les dépenses de personnel n’ont pas excédé les enveloppes de crédits disponibles en 2019, une fongibilité entre ses deux composantes est intervenue en toute fin d’exercice (CAS vers dépenses de T2 hors CAS), sur des montants limités, s’agissant des programmes 134 et 305 (respectivement de 0,44 M€ et 0,54 M€). Or les montants budgétés pour financer les contributions au CAS Pensions ne peuvent pas en principe servir au financement de dépenses hors CAS Pensions, comme le souligne le recueil des règles de comptabilité budgétaire10, afin de ne pas dégrader la norme de dépense11. Tout recyclage des crédits de titre 2 CAS vers le hors CAS doit donc être évité ou gagé par des crédits sous norme (HT2 ou HCAS) du même programme ou d’un autre.
 
@@ -758,15 +755,15 @@ Cela étant, les montants concernés par cette fongibilité en 2019 restent limi
 Les dépenses de fonctionnement représentent 29,5 % des crédits de la mission en AE et 29,6 % en CP, soit une baisse de 12,7 % en AE et 1,7 % en CP. Deux programmes en représentent près de 90 % : le programme 305 (49,0 %) et le programme 134 (41,3 %).
 
 <!-- tableau id=p036-t290 pages=36 -->
-Tableau n° 12 : Évolution des dépenses de fonctionnement 2018/2019
+- **Titre** : Tableau n° 12 : Évolution des dépenses de fonctionnement 2018/2019
 
 | Nature dépense (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T3 AE | 604,9 | 601,2 | 588,8 | 585,1 | 529,1 | 510,6 | -12,5 % | -15,1% | -10,1 % | -12,7 % |
 | T3 CP | 551,6 | 553,6 | 535,4 | 537,5 | 531,1 | 528,2 | -3,7 % | -4,6% | -0,8 % | -1,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour le programme 305, les dépenses de fonctionnement comprennent la rémunération de la Banque de France pour les prestations réalisées pour le compte de l’État qui s’est élevée à 240,7 M€, contre 243,97 M€ en 2018, soit une baisse de 1,34 %, ainsi que celle des instituts d’émission d’outre-mer pour 5,19 M€. Ces dépenses comprennent également les dépenses d’études de l’APE qui sous-consomme son enveloppe de 10 M€ en AE=CP avec une exécution à 6,8 M€ en AE et 5,5 M€ en CP (économie de constatation).
 
@@ -789,15 +786,15 @@ Les dépenses d’intervention représentent encore 18,3 % des crédits de la mi
 <!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t198 pages=38 -->
-Tableau n° 13 : Évolution des dépenses d’intervention 2018/2019
+- **Titre** : Tableau n° 13 : Évolution des dépenses d’intervention 2018/2019
 
 | Nature dépense (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T6 AE | 583,2 | 517,1 | 585,7 | 519,6 | 323,8 | 317,2 | -44,5 % | -38,6 % | -44,7 % | -38,9 % |
 | T6 CP | 374,4 | 353,0 | 376,9 | 355,5 | 488,2 | 353,4 | 30,4 % | 0,1 % | 29,5 % | -0,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Au sein du programme 134, en l’absence de crédits budgétaires pour l’activité de garantie de prêts de Bpifrance financement, trois dépenses sont particulièrement importantes : l’aide au transport de presse (103,8 M€), le dispositif de compensation carbone accordée aux entreprises électro-intensives (102,12 M€) et la dotation au commissariat aux communications électroniques de défense à la DGE, CCED (16,17 M€).
 
@@ -822,15 +819,15 @@ Pour le programme 220, les dépenses d’intervention relèvent exclusivement du
 Les dépenses d’investissement représentent 0,5 % des crédits de la mission en AE et en CP, soit une hausse de 16,9 % en AE et en baisse de 34,0 % en CP. Deux programmes représentent 94,6 % des crédits d’investissement en CP : les programmes 220 (49,5 %) et 134 (45,1 %).
 
 <!-- tableau id=p040-t290 pages=40 -->
-Tableau n° 14 : Évolution des dépenses d’investissement 2018/2019
+- **Titre** : Tableau n° 14 : Évolution des dépenses d’investissement 2018/2019
 
 | Nature dépense (en › M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 format › 2019 | Exéc. 2018 format › 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T5 AE | 8,9 | 3,1 | 8,7 | 2,9 | 6,1 | 3,3 | -31,3 % | 9,3 % | -29,7 % | 16,9 % |
 | T5 CP | 8,9 | 4,8 | 8,7 | 4,6 | 6,1 | 3,0 | -32,0 % | -36,7 % | -30,4 % | -34,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour le programme 220, les dépenses d’investissement s’élèvent à 1,7 M€ en AE et 1,5 M€ en CP, contre 5,6 M€ en AE/CP en LFI. L’écart correspond souvent à des changements d’imputation comptable, certaines dépenses programmées sur les crédits d’investissement ayant finalement été comptabilisées en dépenses de fonctionnement. Le seul projet significatif ayant connu un report en 2019 est celui du déménagement du datacenter de l’Insee.
 
@@ -844,7 +841,7 @@ Comme les années précédentes, près de 95 % des restes à payer reposent sur 
 <!-- entete-page: MISSION ÉCONOMIE 41 -->
 
 <!-- tableau id=p041-t198 pages=41 -->
-Tableau n° 15 : Évolution des restes à payer 2019/2020
+- **Titre** : Tableau n° 15 : Évolution des restes à payer 2019/2020
 
 | En M€ | 2017 | 2018 | 2019 | Évolution 2019/20 |
 | --- | --- | --- | --- | --- |
@@ -853,9 +850,9 @@ Tableau n° 15 : Évolution des restes à payer 2019/2020
 | P 305 | 7,33 | 9,53 | 15,36 | 61,2 % |
 | P 343 | 2 225,33 | 2 394,75 | 2 364,75 | - 1,3 % |
 | Total | 2 329,08 | 2 555,87 | 2 502,51 | - 2,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de Chorus
+- **Source** : Cour des comptes d’après les données de Chorus
+<!-- /tableau -->
 
 Les restes à payer du programme 343 s’élèvent à 2 364,75 M€, en baisse de 1,3 %, mais leur montant reste élevé. À court terme, le risque majeur pesant sur la mission Économie reste la couverture en CP des engagements du programme, sur laquelle la visibilité n’est pas optimale, tant en montant qu’en cadencement de la dépense, comme le montre la sous-consommation marquée de 2019.
 
@@ -887,7 +884,7 @@ Depuis 2013, l’activité garantie de prêts de Bpifrance financement est parti
 <!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t198 pages=44 -->
-Tableau n° 16 : Financement de l’activité de garantie de Bpifrance (M€)
+- **Titre** : Tableau n° 16 : Financement de l’activité de garantie de Bpifrance (M€)
 
 | Financement | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -896,9 +893,9 @@ Tableau n° 16 : Financement de l’activité de garantie de Bpifrance (M€)
 | Réaffectations internes entre fonds de garantie | 167 | 337 | 223 | 133 | 102 | 333 | 84 |
 | Redéploiements dividendes EPIC | 0 | 0 | 133 | 194 | 282 | 0 | 150 |
 | Total | 167 | 362 | 377 | 350 | 397 | 373 | 238 |
-<!-- /tableau -->
 
-Source : Bpifrance. Le delta du total 2018 avec 2019 s’explique par la politique de tarification à la hausse des commissions facturées aux banques, ce qui diminue les besoins.
+- **Source** : Bpifrance. Le delta du total 2018 avec 2019 s’explique par la politique de tarification à la hausse des commissions facturées aux banques, ce qui diminue les besoins.
+<!-- /tableau -->
 
 #### 2.1.2 Une démarche de profonde transformation de deux directions à réseau (DGE et DGCCRF)
 
@@ -923,16 +920,16 @@ En budgétisation 2019, à la mi-2018, les services du responsable de programme 
 <!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t346 pages=46 -->
-Tableau n° 17 : Consommation du FSN et du P343 au 31/12/2019 (en M€)
+- **Titre** : Tableau n° 17 : Consommation du FSN et du P343 au 31/12/2019 (en M€)
 
 |  | Consommation crédits Etat › PIA 1 | Consommation crédits Etat › P 343 au 31/12/2019 | Consommation fonds FSN › Consommé PIA 1 au 31/12/2019 | Consommation fonds FSN › Consommé P343 au 31/12/2019 | Consommation fonds FSN › Solde disponible au 31/12/19 |
 | --- | --- | --- | --- | --- | --- |
 | RIP | 641,2 | 30,0 | 626,2 | 0,0 | 45 |
 | Dispositifs hors RIP et frais de gestion | 268,8 |  | 53,4 |  | 215 |
 | Total | 910 | 30,0 | 679,6 | 0,0 | 260 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données CDC et DGE. Les 10 M€ supplémentaires de l’enveloppe du PIA1 proviennent d’un redéploiement de crédits PIA au titre du financement d’équipements numériques des collèges ruraux.
+- **Source** : Cour des comptes d’après les données CDC et DGE. Les 10 M€ supplémentaires de l’enveloppe du PIA1 proviennent d’un redéploiement de crédits PIA au titre du financement d’équipements numériques des collèges ruraux.
+<!-- /tableau -->
 
 Cette forte sous-exécution résulte du retard de plusieurs projets compte tenu des contraintes opérationnelles inhérentes au déploiement de réseaux fixes. Si, de par leur nature, il est difficile de prévoir le rythme de décaissements de ces opérations, un travail de fiabilisation des prévisions est cependant nécessaire et devrait être mené en 2020.
 
@@ -963,7 +960,7 @@ En gestion, les dépenses du PFTHD et hors PFTHD sont suivies par les services d
 Tableau n° 18 : Écarts entre programmation, crédits disponibles et
 
 <!-- tableau id=p048-t387 pages=48 -->
-exécution des crédits de l’année 2019 (en M€ en AE et CP)
+- **Titre** : exécution des crédits de l’année 2019 (en M€ en AE et CP)
 
 | AE en M€ | Prévisions | Crédits disponibles | Exécution | dont « EJ différentiel » | PTHD ? |
 | --- | --- | --- | --- | --- | --- |
@@ -981,9 +978,9 @@ exécution des crédits de l’année 2019 (en M€ en AE et CP)
 | CP en M€ |  |  |  |  |  |
 | Crédits de paiement du P323/PIA 1 | NR |  | 190 |  | PFTHD |
 | Crédits de paiement du P343 | 163,4 | 163,4 | 30 |  | PFTHD |
-<!-- /tableau -->
 
-Source : DGE et Cour des comptes. * : retrait d’engagement
+- **Source** : DGE et Cour des comptes. * : retrait d’engagement
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: MISSION ÉCONOMIE 49 -->
@@ -997,7 +994,7 @@ Pour libérer des marges de manœuvre au sein du FSN, l’exécution 2019 est ma
 L’exercice 2019 est marqué par la forte sous-exécution des CP ouverts, mais les services du responsable de programme estiment que la dynamique des versements devrait s’accélérer à compter de 2020 avec une prévision d’exécution à 385 M€ pour le programme 343.
 
 <!-- tableau id=p049-t436 pages=49 -->
-Tableau n° 19 : Dépenses réalisées par le FSN complétés par le programme 343 pour les RIP ou compensés hors RIP (en M€ en AE)
+- **Titre** : Tableau n° 19 : Dépenses réalisées par le FSN complétés par le programme 343 pour les RIP ou compensés hors RIP (en M€ en AE)
 
 |  |  | Type de dépenses | Dépenses cumulées à fin 2019 |  | Dépenses annuelles prévisionnelles › 2020 | Enveloppe cible 2022 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1013,9 +1010,9 @@ Tableau n° 19 : Dépenses réalisées par le FSN complétés par le programme 3
 | › |  | Programme Mobile OM | 0 | 10 |  | 10 |  |
 | › |  | Transfert de crédits OM | 19,894 |  |  | 19,894 |  |
 |  | Total hors PIA |  | 2 317,78 |  | 148,69 | 2 475,17 |  |
-<!-- /tableau -->
 
-Source : DGE
+- **Source** : DGE
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
@@ -1040,16 +1037,16 @@ Cette responsabilisation du gestionnaire, corrélée à un assouplissement de ce
 <!-- entete-page: MISSION ÉCONOMIE 51 -->
 
 <!-- tableau id=p051-t250 pages=51 -->
-Tableau n° 20 : Trajectoire des crédits et des emplois de l’Insee
+- **Titre** : Tableau n° 20 : Trajectoire des crédits et des emplois de l’Insee
 
 | En M€ | LFI 2019 | 2020 | 2021 | 2022 | Schéma | LFI 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE HT2 | 71,5 | 61,8 | 70,5 | 63,9 | d’emplois | – 67 | – 67 | – 67 | – 67 |
 | CP HT2 | 69,9 | 64,3 | 65,9 | 66,8 | (ETP) |  |  |  |  |
 | CP T2 HCAS | 269,5 | 268,5 | 269,4 | 268,1 | Plafond d’emplois (ETPT) | 5 245 | 5 178 | 5 111 | 5 044 |
-<!-- /tableau -->
 
-Source : Insee
+- **Source** : Insee
+<!-- /tableau -->
 
 #### 2.3.2 La dématérialisation des enquêtes de l’Insee
 
@@ -1067,16 +1064,16 @@ Le décret du 15 décembre 2015 relatif aux modalités de calcul de la dotation 
 Tableau n° 21 : Impact du taux de réponse par internet sur la baisse de la
 
 <!-- tableau id=p052-t379 pages=52 -->
-dotation forfaitaire de recensement (DFR)
+- **Titre** : dotation forfaitaire de recensement (DFR)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de réponse par internet fixé par arrêté | Néant | 18 % | 33 % | 39 % | 46 % |
 | › Taux de réponse par internet réalisé | 33 % | 39 % | 46 % | 48 % | 52 % |
 | ›› Total DFR | 22,54 M€ | 20,99 M€ | 20,03 M€ | 19,55 M€ | 19,45 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Insee
+- **Source** : Cour des comptes d’après les données Insee
+<!-- /tableau -->
 
 ### 2.4 Programme n°305 – Stratégie économique et fiscale
 
@@ -1092,7 +1089,7 @@ Comme prévu en LFI, 240,7 M€ ont effectivement été versés à la Banque de 
 Tableau n° 22 : Coûts engagés par la Banque de France pour les missions
 
 <!-- tableau id=p053-t327 pages=53 -->
-effectuées pour le compte de l’État (en M€)
+- **Titre** : effectuées pour le compte de l’État (en M€)
 
 | Prestations | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1106,9 +1103,9 @@ effectuées pour le compte de l’État (en M€)
 | Montant remboursé par l’État | 316,6 | 316,7 | 304,6 | 290,0 | 272,7 | 250,0 | 249,2 | 244,0 | 240,7 |
 | Déficit de compensation | 14,3 | 1,9 | 5,3 | 14,9 | 31,2 | 51,1 | 34,5 | 8,1 | 0 |
 | Minoration du dividende | - | - | 0,7 | 2,8 | 5,8 | 9,5 | 6,8 | 1,62 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGT
+- **Source** : Cour des comptes d’après les données de la DGT
+<!-- /tableau -->
 
 Le nombre de dossiers de surendettement reçus et traités (132 605 dossiers déposés sur les 11 premiers mois de l’année 2019 contre 151 310 fin novembre 2018 sur 11 mois) confirme la baisse des années antérieures (-12,4 % par rapport à fin novembre 2018 ; -42,5 % par rapport à 2014). Cette baisse, bien supérieure à celle du coût des prestations, doit conduire à réexaminer les modalités de traitement des dossiers de surendettement pour en réduire le coût.
 
@@ -1135,14 +1132,14 @@ Au cours des dernières années, la Cour a formulé plusieurs observations sur l
 Dans les PAP pour 2019 et 2020 de la mission, 12 objectifs ont été définis, assortis de 18 indicateurs, dont les deux tiers mesurant l’efficacité socio-économique (pour les citoyens), outre quatre indicateurs relatifs à la qualité de service (usagers) et seulement 11 % concernant l’efficience, alors que cette proportion atteignait plus du tiers des indicateurs en 2018 (34 %) pour l’ensemble des 26 missions du budget général examinées dans le cadre de la publication annuelle de la DB sur Les données de la performance (juillet 2019).
 
 <!-- tableau id=p055-t522 pages=55 -->
-Graphique n° 11 : Indicateurs de performance de la mission en 2019
+- **Titre** : Graphique n° 11 : Indicateurs de performance de la mission en 2019
 
 |  |  |  |
 | --- | --- | --- |
 | 11% 22% | 67% | Efficacité socio-économique (pour le citoyen) Qualité de service (pour l'usager) Efficience (pour le contribuable) |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le projet annuel de performances (PAP) pour 2019
+- **Source** : Cour des comptes, d’après le projet annuel de performances (PAP) pour 2019
+<!-- /tableau -->
 
 Les résultats de la mission s’améliorent, selon les dernières données disponibles portant sur l’exercice 2018 (graphique n° 12) : ainsi, 82 % des indicateurs avaient atteint leur cible ou étaient en amélioration, contre 61 % en 2017. En particulier, les résultats des deux indicateurs identifiés comme particulièrement représentatifs de la mission15 ont progressé en 2018. Ils concernent les entreprises aidées par Bpifrance et la position de la France dans un classement international établi par l’OCDE (« Doing Business »), ce dernier constituant un indicateur ad hoc au niveau de la mission, complétant les 17 autres indicateurs de performance des programmes (graphiques n° 13).
 
@@ -1220,14 +1217,14 @@ D’autre part, le programme 305 – Stratégie économique et fiscale comporte 
 Graphique n° 14 : Crédits budgétaires (en M€) et nombre d’indicateurs
 
 <!-- tableau id=p058-t286 pages=58 -->
-de performance par programme en 2019
+- **Titre** : de performance par programme en 2019
 
 |  |  |
 | --- | --- |
 | 1000 800 600 400 200 0 P. 134 P. 220 P. 305 - Insee CP en 2019 (échelle de gauche) Nombre d'objectifs | 8 6 4 2 0 P. 343 - France très haut débit Nombre d'indicateurs |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après PAP 2019 et données Chorus
+- **Source** : Cour des comptes, d’après PAP 2019 et données Chorus
+<!-- /tableau -->
 
 À cet égard, les administrations concernées ont indiqué que le nombre, la pertinence et les modalités de suivi des indicateurs feraient l’objet d’une analyse lors du cycle des conférences de performance, en lien avec la direction du budget et le responsable de la fonction financière ministérielle (RFFiM).
 
@@ -1292,14 +1289,14 @@ Note : une dépense fiscale est rattachée au programme 343 – Plan France trè
 La montée en puissance du CICE (de 6,4 Md€ en 2014 à 19,4 Md€ en 2018), avec une imputation progressive et cumulative des créances, explique l’augmentation significative des dépenses fiscales de la mission au cours des dernières années. Hors CICE, le coût des autres dépenses fiscales peut être estimé à 8,7 Md€ pour 2019, ce qui correspondrait à une légère diminution, de l’ordre de 2 %, par rapport à 2018, étant toutefois précisé que les documents budgétaires retiennent des méthodologies de chiffrage annuel non homogènes (infra), rendant plus complexe leur suivi dans le temps.
 
 <!-- tableau id=p062-t325 pages=62 -->
-Graphique n° 17 : Coûts des dépenses fiscales du P. 134 (en M€)
+- **Titre** : Graphique n° 17 : Coûts des dépenses fiscales du P. 134 (en M€)
 
 |  |  |
 | --- | --- |
 | 30 000 25 000 20 000 15 000 10 000 5 000 0 2013 2014 2015 2016 2017 2018 2019 2020 | Total des dépenses fiscales rattachées à titre principal au programme 134 Dont CICE |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les PAP du programme 134, et direction de la législation fiscale20
+- **Source** : Cour des comptes, d’après les PAP du programme 134, et direction de la législation fiscale20
+<!-- /tableau -->
 
 [^20]: 20 Ce graphique retrace la chronique des dépenses fiscales du programme 134 entre 2013 et 2020, sur la base des données publiées dans les PAP 2015 à 2020 dudit programme et en se fondant sur la méthode d’évaluation suivante : pour les prévisions publiées en PAP n + 1, lorsqu’une dépense est non chiffrée, il a été repris, lorsqu’il existe, le dernier montant chiffré (l’exécution n-1 ou la prévision n).
 
@@ -1463,19 +1460,19 @@ Les subventions pour charges de service public (SCSP) versées aux trois opérat
 Graphique n° 18 : Part des CP consommés de la mission au titre des
 
 <!-- tableau id=p072-t211 pages=72 -->
-subventions aux opérateurs en 2019 (en %)
+- **Titre** : subventions aux opérateurs en 2019 (en %)
 
 |  |
 | --- |
 | Agence nationale des fréquences ; 2,2% (38,8 M€) EPARECA: 0,3 % 5,2% (92,3 M€) 92,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus (programme 134)
+- **Source** : Cour des comptes d’après données Chorus (programme 134)
+<!-- /tableau -->
 
 Tableau n° 23 : Ressources budgétaires des opérateurs au titre du
 
 <!-- tableau id=p072-t381 pages=72 -->
-programme 134 – Développement des entreprises et régulations
+- **Titre** : programme 134 – Développement des entreprises et régulations
 
 | (en M €) | 2018 | 2018 › LFI | 2018 › Exéc. | 2019 | 2019 › LFI | 2019 › Exéc. | LFI › 2019/ › 2018 | Exécution 2019/ 2018 | Taux d’exécution › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1499,7 +1496,7 @@ En exécution, les subventions aux opérateurs de la mission ont progressé de 4
 Tableau n° 24 : Évolution comparée des dotations budgétaires et des
 
 <!-- tableau id=p073-t308 pages=73 -->
-taxes affectées perçues par l’Agence nationale des fréquences
+- **Titre** : taxes affectées perçues par l’Agence nationale des fréquences
 
 | Exécution (en M€) | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -1507,9 +1504,9 @@ taxes affectées perçues par l’Agence nationale des fréquences
 | - Taxe additionnelle à l’imposition forfaitaire des entreprises de réseaux des stations radio (TA-IFER) | 3 | 3 | Néant |
 | - Affectation d’une partie du produit de cession de la bande des 700 mhz | 27 | 10 | 0 |
 | Crédits budgétaires (subvention, CP) | 30,6 | 31,6 | 38,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après documents budgétaires
+- **Source** : Cour des comptes, d’après documents budgétaires
+<!-- /tableau -->
 
 ###### 3.2.1.2 Une exécution qui se rapproche de la prévision
 
@@ -1533,7 +1530,7 @@ des subventions aux opérateurs (en M€, exécution)
 -15
 
 <!-- tableau id=p074-t327 pages=74 -->
-2015 2016 2017 2018 2019
+- **Titre** : 2015 2016 2017 2018 2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -1541,7 +1538,7 @@ des subventions aux opérateurs (en M€, exécution)
 | Exécution (SCSP) 142,1 132,7 128,4 | 131,1 | 136,5 |
 | Écart exécution/LFI en -3,7 -4,8 -5,2 % (échelle de droite) | -1,5 | -1,2 |
 
-Source : Cour des comptes (Chorus et documents budgétaires)
+- **Source** : Cour des comptes (Chorus et documents budgétaires)
 <!-- /tableau -->
 
 Un calendrier infra-annuel de versement des subventions a été mis en place en 2016, en fonction du niveau de trésorerie des organismes. Pérennisé depuis 2017, ce dispositif s’applique aux établissements des ministères économiques et financiers dont le montant total annuel de subvention est supérieur à 20 M€. Dans ce cadre, la subvention à l’ANFR (38,8 M€) a été versée en une fois, en septembre 2019, et celle de Business France a fait l’objet de deux versements de 50 %, en juin et en novembre. S’agissant de l’EPARECA, non concerné par ce dispositif, les versements sont intervenus pour moitié en juillet, le solde en septembre et en octobre.
@@ -1594,15 +1591,15 @@ Business France est un EPIC chargé de favoriser le développement des entrepris
 Dans le cadre du programme 134 – Développement des entreprises et régulations, les crédits consommés en 2019 au titre de la SCSP s’élèvent à 92,3 M€ (-1,6 % par rapport à 2018), dans le prolongement de la baisse observée depuis plusieurs années (- 12,4 % sur cinq ans). L’opérateur connaît également une baisse de son plafond d’emplois (supra).
 
 <!-- tableau id=p077-t544 pages=77 -->
-Tableau n° 25 : Subvention du P. 134 à Business France (en M€)
+- **Titre** : Tableau n° 25 : Subvention du P. 134 à Business France (en M€)
 
 | Subvention P. 134 | 2015 | 2016 | 2017 | 2018 | 2019 | 2019/2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 108,8 | 101,4 | 97,8 | 95,1 | 92,8 | - 14,8% |
 | Exécution | 105,4 | 96,2 | 92,1 | 93,8 | 92,3 | - 12,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette évolution s’inscrit dans le cadre d’une nouvelle démarche de contractualisation pluriannuelle avec ses autorités de tutelle et la direction du budget. Signé en décembre 2018, le nouveau contrat d’objectifs et de moyens (COM) fixe à l’agence des objectifs dans chacun de ses métiers et lui garantit, en contrepartie d’engagements en matière de gestion, la prévisibilité de la trajectoire de ses subventions publiques. S’agissant de la
 
@@ -1693,7 +1690,7 @@ En 2019, les crédits des CTI ont diminué par rapport à 2018 (supra), avec le 
 Tableau n° 26 : Évolution des dotations budgétaires et des plafonds des
 
 <!-- tableau id=p081-t254 pages=81 -->
-taxes affectées pour les centres techniques industriels (1)
+- **Titre** : taxes affectées pour les centres techniques industriels (1)
 
 | (exécution, en M€) | 2016 | 2017 | 2018 | LFI 2019 |
 | --- | --- | --- | --- | --- |
@@ -1716,7 +1713,7 @@ Les CCI et chambres régionales des métiers et de l’artisanat (CRMA) bénéfi
 Tableau n° 27 : Taxes affectées aux CCI et CRMA, plafonds et
 
 <!-- tableau id=p082-t211 pages=82 -->
-reversements au budget général (en M€)
+- **Titre** : reversements au budget général (en M€)
 
 | Taxes– prévisions 2019 et exécution 2018 | Produit | Plafond | Rever-sement |
 | --- | --- | --- | --- |
@@ -1729,9 +1726,9 @@ reversements au budget général (en M€)
 | Fraction de la taxe additionnelle à la CFE des | 230,8 | 243,0 |  |
 | entreprises pour frais de CRMA + participation |  |  | 27,7 |
 | au financement de la formation | 259,0 | 243,0 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données de l’annexe du PLF 2020 « Voies et moyens »
+- **Source** : Cour des comptes, d’après données de l’annexe du PLF 2020 « Voies et moyens »
+<!-- /tableau -->
 
 La loi du 22 mai 2019 relative à la croissance et à la transformation des entreprises (« loi Pacte ») a engagé une réforme importante des CCI, concernant leurs missions comme leurs financements (encadré ci-après). La LFI 2020 poursuit cette réforme du financement des CCI, avec notamment la baisse du taux de la TA-CFE payée par les entreprises38.
 
@@ -1764,7 +1761,7 @@ Aucun rétablissement de crédits issus du PIA n’est intervenu en 2019 en gest
 <!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t212 pages=84 -->
-Tableau n° 28 : Dépenses réalisées au titre du PIA en 2019, P. 134 - Développement des entreprises et régulations (en K€)
+- **Titre** : Tableau n° 28 : Dépenses réalisées au titre du PIA en 2019, P. 134 - Développement des entreprises et régulations (en K€)
 
 | Service concerné | Exécution 2019 AE CP | Exécution 2019 AE CP | Projets et descriptifs |
 | --- | --- | --- | --- |
@@ -1774,9 +1771,9 @@ Tableau n° 28 : Dépenses réalisées au titre du PIA en 2019, P. 134 - Dévelo
 | + | 25,3 | 12,6 | Projet Data Tourisme : projet de mise à disposition des données touristiques en open data. |
 | + | 110,0 | 88,0 | Déploiement d’une plateforme collaborative pour le réseau des chambres de métiers et de l’artisanat de Nouvelle-Aquitaine |
 | Total | 637,3 | 587,7 | Financeur : Caisse des dépôts et consignations (fonds de concours). |
-<!-- /tableau -->
 
-Source : SG des MEF
+- **Source** : SG des MEF
+<!-- /tableau -->
 
 En particulier, la mission « French Tech » de l’Agence du numérique a bénéficié de financements PIA (0,4 M€), pour des actions d’attractivité (location d’espaces dans un salon, étude de marketing, etc.). Or l’agence perçoit des crédits de fonctionnement dans le cadre de la mission Économie, tels que des crédits correspondant à des marchés de prestations (pôle French Tech ; 3,8 M€ de CP prévus en 2019), notamment pour des actions de communication, évènements et opérations d’influence en faveur des start-ups, selon le PAP du programme 134. Ainsi, la spécificité des actions financées, et partant la justification du recours à des fonds PIA, apparaît mal établie.
 
@@ -1888,10 +1885,8 @@ Référé du 27 mai 2019 sur l’Institut national de la propriété industriell
 
 MISSION ÉCONOMIE 91
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p091-t205 pages=91 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2019 |  | Recommandation formulée au sein de la NEB 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1901,7 +1896,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 92 -->
 
 <!-- tableau id=p092-t178 pages=92 -->
-92 COUR DES COMPTES
+- **Titre** : 92 COUR DES COMPTES
 
 |  |  | en première lecture à l’Assemblée nationale, que des travaux seront lancés en 2020. La direction du budget veillera dans ce cadre à ce que les modifications proposées permettent une plus grande lisibilité des dépenses, sans compromettre les facultés de gestion des responsables de programme. |  |  |
 | --- | --- | --- | --- | --- |
@@ -1911,7 +1906,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 93 -->
 
 <!-- tableau id=p093-t178 pages=93 -->
-MISSION ÉCONOMIE 93
+- **Titre** : MISSION ÉCONOMIE 93
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1951,7 +1946,7 @@ mises en place depuis plusieurs années visant à simplifier les modalités de d
 #### Annexe n° 3 : Détails des mouvements de gestion 2019 de la mission Économie et liste des principaux transferts
 
 <!-- tableau id=p097-t243 pages=97 -->
-Tableau n° 29 : Des crédits initiaux aux crédits consommés 2019
+- **Titre** : Tableau n° 29 : Des crédits initiaux aux crédits consommés 2019
 
 | En M€ LFI | Programme AE 898,23 | 134 CP 912,27 | Programme AE 5,00 | 343 CP 163,37 | Programme AE 443,03 | 220 CP 441,50 | Programme AE 426,99 | 305 CP 422,49 | Total AE 1773,25 | mission CP 1939,62 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1972,9 +1967,9 @@ Tableau n° 29 : Des crédits initiaux aux crédits consommés 2019
 | Blocges REJB | 21,07 |  |  |  | 3,89 |  | 0,03 |  | 25,00 |  |
 | Crédits disponibles | 882,59 | 919,16 | 76,61 | 163,37 | 454,26 | 449,51 | 424,12 | 418,29 | 1837,58 | 1950,32 |
 | Crédits consommés | 872,69 | 902,33 | 0,00 | 30,00 | 444,28 | 443,83 | 415,80 | 409,98 | 1732,77 | 1786,14 |
-<!-- /tableau -->
 
-Source : Cour des comptes., d’après les données Chorus, Légifrance et CBCM. Comme les crédits du programme 343 sont labélisés au titre du grand plan d’investissement, aucune mise en réserve n’est appliquée. REJB : retraits d’engagements d’années antérieures.
+- **Source** : Cour des comptes., d’après les données Chorus, Légifrance et CBCM. Comme les crédits du programme 343 sont labélisés au titre du grand plan d’investissement, aucune mise en réserve n’est appliquée. REJB : retraits d’engagements d’années antérieures.
+<!-- /tableau -->
 
 ##### Liste des principaux transferts en gestion de la mission Économie :
 
@@ -2018,8 +2013,9 @@ L’exécution 2019 a été marquée, comme en 2018, par la prise en charge par 
 
 #### Annexe n° 5 : Dépenses d’intervention du programme 134 – Développement des entreprises et régulations
 
-<!-- tableau id=p101-t256 pages=101 unite="(en M€ en CP)" -->
-Tableau n° 30 : Exécution des dépenses d’intervention du programme 134
+<!-- tableau id=p101-t256 pages=101 -->
+- **Titre** : Tableau n° 30 : Exécution des dépenses d’intervention du programme 134
+- **Unité** : (en M€ en CP)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Variation 2018/19 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2204,10 +2200,8 @@ Source : jaune budgétaire relatif à la mise en œuvre et au suivi des programm
 
 110 COUR DES COMPTES
 
-#### Annexe n° 8 : Exemples de fonds sans personnalité juridique (FSPJ) en lien avec la mission Économie
-
 <!-- tableau id=p110-t204 pages=110 -->
-Annexe n° 8 : Exemples de fonds sans personnalité juridique (FSPJ) en lien avec la mission Économie
+- **Titre** : Annexe n° 8 : Exemples de fonds sans personnalité juridique (FSPJ) en lien avec la mission Économie
 
 |  | Fonds |  | Textes constitutifs |  | Géré par |  | Données chiffrées et observations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,7 +2213,7 @@ Annexe n° 8 : Exemples de fonds sans personnalité juridique (FSPJ) en lien ave
 <!-- p. 111 -->
 
 <!-- tableau id=p111-t178 pages=111 -->
-MISSION ÉCONOMIE 111
+- **Titre** : MISSION ÉCONOMIE 111
 
 |  | convention du 29 novembre 2013 entre l’État et BPI |  | investiront dans des entreprises innovantes à fort potentiel de croissance. Selon le rapport précité d’évaluation du PIA 1 (novembre 2019) sur l’enveloppe de 600 M€, les décaissements s’élevaient à 324 M€ en 2019. |
 | --- | --- | --- | --- |
@@ -2228,6 +2222,6 @@ MISSION ÉCONOMIE 111
 | ›› Fonds à l’internationalisation des PME |  | CDC | Fonds d’investissement rattaché au PIA 3 (mission Investissements d’avenir). |
 | ››› Fonds de garantie « Transmission des entreprises » | Une convention est signée entre l’État et Bpifrance Financement, précisant les conditions de mise en œuvre du partenariat au titre du fonds de garantie. | Bpifrance Financement | Les fonds de garanties Bpifrance Financement s'intègrent dans le cadre de missions d'intérêt économique général de soutien aux entreprises dans de multiples domaines (PME, TPE, investissements, industrie, développement durable, etc.) |
 | ››› Fonds de garantie « Création des PME et TPE » | Convention État-Bpifrance Financement | Bpifrance financement | À l'issue du remboursement des opérations de garanties par Bpifrance au titre du fonds de garantie, à la demande de l’État le solde est soit affecté à d'autres fonds, soit reversé à l’État. |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->

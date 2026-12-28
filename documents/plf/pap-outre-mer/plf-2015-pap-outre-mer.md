@@ -111,10 +111,9 @@ La politique de l’État dans les outre-mer vise à favoriser la création de r
 
 -contribuer à combler le retard des outre-mer en matière d’équipements structurants par la poursuite d’un programme spécifique d’investissements publics.
 
-### ÉVOLUTION DES CRÉDITS POUR 2015-2017
-
-<!-- tableau id=p008-t653 pages=8 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS POUR 2015-2017
+<!-- tableau id=p008-t653 pages=8 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2015-2017
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2014 au format 2015 (1) CP | PLF 2015 CP | 2016 CP | 2017 CP |
 | --- | --- | --- | --- | --- |
@@ -168,7 +167,7 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 ### Indicateur P138.1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l’évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p010-t312 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -183,7 +182,7 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 ### Indicateur P138.2.1 : Taux d’insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p010-t550 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -198,7 +197,7 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 ### Indicateur P123.1.1 : Fluidité du parc de logements sociaux
 
 <!-- tableau id=p010-t715 pages=10-11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,7 +383,7 @@ Les prévisions inscrites au PAP 2014 pour l’année 2014 présentaient un taux
 ### INDICATEUR 2.2 : Taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p020-t626 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,10 +412,8 @@ La prévision 2014 a été revue à 53 %, en raison des difficultés actuelles d
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t254 pages=22 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -426,10 +423,8 @@ La prévision 2014 a été revue à 53 %, en raison des difficultés actuelles d
 | Total |  | 141 836 941 | 43 383 377 | 28 000 000 | 1 179 703 199 | 1 392 923 517 | 15 000 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t413 pages=22 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -444,10 +439,8 @@ La prévision 2014 a été revue à 53 %, en raison des difficultés actuelles d
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -457,10 +450,8 @@ La prévision 2014 a été revue à 53 %, en raison des difficultés actuelles d
 | Total |  | 144 874 683 | 44 998 000 | 29 000 000 | 1 183 525 408 | 1 402 398 091 | 12 800 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t413 pages=23 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -473,10 +464,8 @@ La prévision 2014 a été revue à 53 %, en raison des difficultés actuelles d
 <!-- p. 24 -->
 <!-- entete-page: 24 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p024-t237 pages=24 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -507,10 +496,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p025-t342 pages=25-26 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p025-t342 pages=25-26 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -563,10 +551,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -576,10 +562,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 | Total |  | 141 836 941 | 1 251 086 576 | 1 392 923 517 | 141 836 941 | 1 237 836 576 | 1 379 673 517 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p027-t392 pages=27 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,10 +580,8 @@ Précisions méthodologiques
 
 Les corrections techniques correspondent à un ajustement entre catégories d’emplois du fait de personnel non comptabilisé dans la rubrique adéquate. Le Service militaire adapté (SMA) poursuit sa montée en puissance dans le cadre du plan SMA 6000 avec un flux d’entrées légèrement supérieur au flux de sorties, générant 2 ETPT supplémentaires par rapport à 2014. Cette variation concerne du personnel d’encadrement dédié à la formation. Le volume des ETPT des volontaires reste identique à celui de la gestion 2014. Le plafond d’emplois du SMA est ainsi fixé à 5 309 ETPT pour la gestion 2015.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p027-t705 pages=27 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -612,10 +594,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 28 -->
 <!-- entete-page: 28 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p028-t150 pages=28 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p028-t150 pages=28 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -646,10 +627,8 @@ Les flux d’entrées-sorties des volontaires du SMA ne génèrent pas d’ETPT 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p029-t162 pages=29 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -668,10 +647,8 @@ Les emplois des services régionaux correspondent à l’encadrement civil et mi
 
 Les emplois classés dans la catégorie «Autres» correspondent aux volontaires bénéficiaires du dispositif SMA.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p029-t404 pages=29 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -681,10 +658,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le plafond d’emplois indiqué pour le programme 138 correspond à celui du SMA, soit 5 309 ETPT pour 2015. Les dépenses de personnel de ce programme, civil et militaire, sont intégralement imputées sur l’action 02 « Aide à l’insertion et à la qualification professionnelle ».
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p029-t550 pages=29 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -702,7 +677,7 @@ Les effectifs consacrés à la gestion des ressources humaines (RH), à la forma
 <!-- entete-page: 30 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p030-t126 pages=30 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | intégralement gérés (CLD, disponibilité, etc.) | partiellement gérés (agents en détachement sortant et en MAD entrante) |
 | --- | --- | --- | --- |
@@ -711,10 +686,8 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 Cet indicateur permet de singulariser la gestion et l’administration RH directement effectuées en régie par le SMA (engagés volontaires et volontaires du SMA) de celles partiellement et indirectement partagées avec le ministère de la défense (Cadres militaires et personnel civil).
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p030-t289 pages=30 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -742,10 +715,8 @@ La masse salariale hors CAS Pensions progresse de 1,1 % entre 2014 et 2015, ce q
 
 Le schéma d’emplois représente une hausse de 0,13 M€ par rapport à 2014 et s’inscrit dans la logique de la montée en puissance du SMA 6000.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p030-t636 pages=30 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -769,10 +740,8 @@ Les mesures générales portent essentiellement sur les mesures dites « bas sal
 
 Il est à noter que la rémunération des volontaires n’est pas « indicée » ; son évolution ne dépend pas de la progression du point d’indice de la fonction publique mais d’arrêtés spécifiques du ministère de la Défense. Néanmoins les volontaires bénéficient des mesures dites « bas salaires », évaluées à 1 M€ en 2015.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p031-t315 pages=31 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -796,10 +765,8 @@ Le GVT positif appliqué pour la gestion 2015 est estimé à +0,52 %, ce qui rep
 
 Compte tenu du faible nombre de sorties et d’entrées du personnel civil, de l’important mouvement de l’encadrement militaire et du type de rémunération des volontaires, le GVT négatif est nul. Le GVT solde est donc estimé à 0,349 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p031-t669 pages=31 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -822,10 +789,8 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement est
 
 Le montant de la contribution employeur au compte d’affectation spéciale (CAS) Pensions est estimé à 44,821 M€ en 2015. Le taux de 74,6 % a été appliqué pour les fonctionnaires civils et le taux de 126,07 % a été appliqué aux militaires. L’assiette CAS Pensions est déterminée à partir du traitement indiciaire brut et de la NBI des personnels cotisant. Pour le personnel militaire, l’assiette CAS était structurellement surévaluée du fait de la prise en compte, dans l’outil de calcul, de personnels qui ne cotisaient pas au CAS parmi la catégorie des volontaires. Au titre de la gestion 2015, l’assiette CAS a été ajustée en conséquence, expliquant la variation entre 2014 et 2015 du montant de CAS. La cotisation employeur FSPOEIE n’est pas incluse dans le CAS mais dans la catégorie 22 hors CAS.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p032-t340 pages=32 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -851,10 +816,8 @@ Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L�
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p033-t180 pages=33 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -871,10 +834,12 @@ INDICATEURS IMMOBILIERS
 | + | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 0 CP 0 | AE 26,23 CP 26,23 | AE 26,23 CP 26,23 |
 | + | 12 | Coût des travaux structurants | € | AE 0 CP 0 | AE 1 125 000 CP 1 125 000 | AE 1 125 000 CP 1 125 000 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Le commandement du SMA en administration centrale est intégré au sein des locaux de la DGOM et entièrement soutenu par le ministère des Outre-mer. Les items inscrits dans la colonne « services déconcentrés » correspondent aux dépenses effectuées au profit des régiments du SMA. SUBVENTIONS AUX OPÉRATEURS
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État" et ceux financés sur le programme 309. Le commandement du SMA en administration centrale est intégré au sein des locaux de la DGOM et entièrement soutenu par le ministère des Outre-mer. Les items inscrits dans la colonne « services déconcentrés » correspondent aux dépenses effectuées au profit des régiments du SMA. SUBVENTIONS AUX OPÉRATEURS
 <!-- /tableau -->
 
-<!-- tableau id=p033-t524 pages=33 unite="(en milliers d’euros)" -->
+<!-- tableau id=p033-t524 pages=33 -->
+- **Unité** : (en milliers d’euros)
+
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
 | LADOM - L’agence de l’Outre-mer pour la mobilité (ex-ANT) (P138) | 43 266 | 32 266 |
@@ -886,20 +851,16 @@ INDICATEURS IMMOBILIERS
 <!-- p. 34 -->
 <!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p034-t170 pages=34 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 50 043 229 |  | 1 284 614 010 | 1 267 702 581 | 62 429 659 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p034-t313 pages=34 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -912,10 +873,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 1 252 836 576 | 46 522 283 | 18 909 375 | 10 248 001 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p034-t535 pages=34 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -936,7 +895,7 @@ Les restes à payer portent pour l’essentiel sur :
 ### ACTION n° 01 Soutien aux entreprises
 
 <!-- tableau id=p035-t213 pages=35 -->
-81,6 %
+- **Titre** : 81,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -989,7 +948,7 @@ Différentes mesures d’aide sont mises en œuvre afin de favoriser le dévelop
 Afin de concentrer la dépense publique sur les aides aux entreprises les plus efficaces, l’aide à la rénovation du secteur hôtelier sera exclusivement assurée à partir de 2015 par le dispositif existant d’incitation fiscale. L’aide sous forme de subvention, peu sollicitée par les professionnels depuis 2011, est supprimée en raison de son caractère peu incitatif et de faible impact. Les crédits de paiement prévus permettront le règlement des travaux antérieurement engagés au titre de ce dispositif. La dotation totale allouée à l’ensemble de ces mesures d’aides est de 6 500 000 € en AE et 7 000 000 € en CP. ACTION n° 02 Aide à l’insertion et à la qualification professionnelle
 
 <!-- tableau id=p037-t270 pages=37 -->
-18,2 %
+- **Titre** : 18,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1185,7 +1144,7 @@ Le ministère des outre-mer contribue à la structuration et à la promotion du 
 Le ministère des outre-mer participe financièrement au développement de la formation professionnelle en Nouvelle-Calédonie au travers d'une convention cadre triennale État-Nouvelle-Calédonie-AFPA. Cette convention cadre a pour objet d'apporter à la Nouvelle-Calédonie l'expertise et les appuis extérieurs destinés à professionnaliser les différents acteurs de la formation professionnelle et d'améliorer les pratiques pédagogiques, les systèmes de formation et les pratiques de validation, par l’intervention de conseillers techniques et pédagogiques de l'association nationale pour la formation professionnelle des adultes (AFPA). ACTION n° 03 Pilotage des politiques des outre-mer
 
 <!-- tableau id=p042-t396 pages=42 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1212,10 +1171,9 @@ Les crédits inscrits à l’action n°03 permettent de couvrir les dépenses co
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p044-t234 pages=44 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p044-t234 pages=44 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1227,10 +1185,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les crédits de transferts (T6) sont destinés à l’Agence de l’outre-mer pour la mobilité (LADOM). CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p044-t454 pages=44 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1202,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- p. 45 -->
 <!-- entete-page: PLF 2015 OPÉRATEURS Programme n° 138 Emploi outre-mer 45 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p045-t154 pages=45 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1364,10 +1318,9 @@ Le contrat de performance 2013-2015, signé le 15 avril 2013, fixe les principau
 
 Ces différentes orientations s’inscrivent dans la stratégie de performance du programme 138 en matière de formation professionnelle en mobilité. Pour le programme 138, LADOM contribue, depuis 2010, à la réalisation de l’objectif stratégique « Lutter contre l’exclusion du marché du travail des publics les plus éloignés de l’emploi par des actions de formation professionnelle adaptées », associé à l’indicateur relatif au « taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, six mois après la sortie de la mesure ». Cet indicateur de performance est par ailleurs complété par des indicateurs d’activités précis. Les objectifs fixés à LADOM par l’État en termes d’activité et de missions sont affirmés dans le contrat de performance 2013-2015. L’objectif majeur est d’optimiser le fonctionnement de LADOM en l’adaptant à son périmètre d’activités. L’effort de productivité demandé s’inscrit dans le cadre de la norme fixée à l’ensemble des opérateurs de l’État ainsi qu’aux différents ministères, et plus généralement des orientations de la modernisation de l’action publique (MAP).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p049-t353 pages=49 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p049-t353 pages=49 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1393,7 +1346,7 @@ S’agissant de l’exercice 2014, la différence entre les subventions inscrite
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p050-t155 pages=50 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1410,7 +1363,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p050-t345 pages=50 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1429,8 +1382,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p051-t182 pages=51 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p051-t182 pages=51 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1439,10 +1393,8 @@ Avertissement : Les dépenses 2014 présentées par destination n’incluent pas
 | Total | 9 443 | 3 611 | 87 107 | 400 | 100 561 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p051-t300 pages=51 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -1481,10 +1433,8 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 
 ### MISSION ADMINISTRATION GÉNÉRALE ET
 
-### MISSION ADMINISTRATION GÉNÉRALE ET
-
 <!-- tableau id=p052-t331 pages=52 -->
-MISSION ADMINISTRATION GÉNÉRALE ET
+- **Titre** : MISSION ADMINISTRATION GÉNÉRALE ET
 
 |  |
 | --- |
@@ -1495,7 +1445,7 @@ MISSION ADMINISTRATION GÉNÉRALE ET
 P216 Conduite et pilotage des politiques de l’intérieur
 
 <!-- tableau id=p052-t409 pages=52 -->
-P216 Conduite et pilotage des politiques de l’intérieur
+- **Titre** : P216 Conduite et pilotage des politiques de l’intérieur
 
 |  |
 | --- |
@@ -1521,10 +1471,9 @@ En effet, l’activité du programme 138 contribue à l’action du programme 12
 <!-- p. 53 -->
 <!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 138 Emploi outre-mer 53 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p053-t157 pages=53 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p053-t157 pages=53 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1533,10 +1482,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 03 - Pilotage des politiques des outre-mer | 2 745 | -1 294 | \+951 | 2 403 | -12,5 % |
 | Total | 1 394 674 | 0 | \+5 305 | 1 399 979 | \+0,4 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p053-t299 pages=53 unite="(en milliers d’euros)" -->
+<!-- tableau id=p053-t299 pages=53 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -5 305 |
@@ -1551,10 +1502,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
-
 <!-- tableau id=p053-t507 pages=53 -->
-INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 
 |  |  |
 | --- | --- |
@@ -1563,10 +1512,8 @@ INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p053-t592 pages=53 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -1714,7 +1661,7 @@ L’indicateur relatif à la « fluidité du parc de logement sociaux » a été
 ### INDICATEUR 1.2 : Durée moyenne de réalisation des opérations locatives
 
 <!-- tableau id=p060-t148 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,7 +1692,7 @@ Le sous-indicateur relatif aux bonifications de prêts accordés par l’AFD aux
 ### INDICATEUR 2.1 : Montant de l’investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p061-t222 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1771,10 +1718,8 @@ Un euro de subvention publique investi en 2013 a généré 2,1 € d’investiss
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t254 pages=62 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1789,10 +1734,8 @@ Un euro de subvention publique investi en 2013 a généré 2,1 € d’investiss
 | Total |  | 1 606 340 | 700 413 442 | 702 019 782 | 150 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t492 pages=62 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1812,10 +1755,8 @@ Un euro de subvention publique investi en 2013 a généré 2,1 € d’investiss
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1830,10 +1771,8 @@ Un euro de subvention publique investi en 2013 a généré 2,1 € d’investiss
 | Total |  | 1 690 884 | 741 013 152 | 742 704 036 | 150 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t492 pages=63 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1851,10 +1790,8 @@ Un euro de subvention publique investi en 2013 a généré 2,1 € d’investiss
 <!-- p. 64 -->
 <!-- entete-page: 64 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p064-t237 pages=64 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1880,10 +1817,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (15)
-
-<!-- tableau id=p065-t342 pages=65-67 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
+<!-- tableau id=p065-t342 pages=65-67 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1988,10 +1924,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
 <!-- p. 67 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 123 Conditions de vie outre-mer 67 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (5)
-
-<!-- tableau id=p067-t427 pages=67-68 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (5)
+<!-- tableau id=p067-t427 pages=67-68 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (5)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -2033,10 +1968,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p069-t221 pages=69 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2056,7 +1989,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p069-t523 pages=69 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2014 | CP réalisés au 31/12/2014 | AE demandées pour 2015 | CP demandés pour 2015 | CP sur engage-ments à couvrir après 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2065,17 +1998,16 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p069-t606 pages=69 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2015 | CP sur engagements à couvrir après 2015 |  |
 | --- | --- | --- |
 | 49 912 037 |  | 127 541 394 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p069-t702 pages=69 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p069-t702 pages=69 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
@@ -2087,20 +2019,16 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 70 -->
 <!-- entete-page: 70 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p070-t170 pages=70 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 1 580 844 959 |  | 750 584 251 | 686 100 388 | 1 622 094 277 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p070-t313 pages=70 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -2113,10 +2041,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 684 761 283 | 435 794 083 | 357 810 135 | 845 898 558 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p070-t535 pages=70 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -2141,7 +2067,7 @@ Les travaux d’apurement des autorisations d’engagement menés annuellement d
 ### ACTION n° 01 Logement
 
 <!-- tableau id=p071-t213 pages=71 -->
-35,3 %
+- **Titre** : 35,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2247,7 +2173,7 @@ La lutte contre l’habitat indigne et insalubre fait partie des priorités d’
 ### ACTION n° 02 Aménagement du territoire
 
 <!-- tableau id=p076-t183 pages=76 -->
-20,8 %
+- **Titre** : 20,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2266,7 +2192,7 @@ Cette action vise à contribuer au développement économique et social des terr
 - le financement d’actions dans le domaine de la protection de l’environnement et de préservation de la biodiversité ou du développement économique.
 
 <!-- tableau id=p076-t514 pages=76 -->
-À cette action sont également rattachés les crédits relatifs aux travaux d’études et d’évaluation des politiques publiques. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : À cette action sont également rattachés les crédits relatifs aux travaux d’études et d’évaluation des politiques publiques. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2423,7 +2349,7 @@ En 2015, 500 000 € en AE et CP seront alloués à leur fonctionnement.
 ### ACTION n° 03 Continuité territoriale
 
 <!-- tableau id=p081-t159 pages=81 -->
-5,9 %
+- **Titre** : 5,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2476,7 +2402,7 @@ Seule la prise en charge du transport est financée sur le programme 123, les au
 Le dispositif de l’aide à la continuité territoriale, qui est octroyée sans motif de déplacement particulier, est réformé en 2015 afin d’assurer sa soutenabilité budgétaire tout en préservant à l’identique les aides pour les étudiants et les stagiaires en formation professionnelle. Cette réforme de l’ACT se traduit par l’instauration d’un droit triennal et d’une révision du montant des aides. Cependant, les plafonds de ressources rendant éligible à l’aide ne sont pas modifiés.
 
 <!-- tableau id=p082-t430 pages=82 -->
-Le tableau ci-dessous recense les différents critères d’éligibilité du fonds de continuité territoriale.
+- **Titre** : Le tableau ci-dessous recense les différents critères d’éligibilité du fonds de continuité territoriale.
 
 |  | Aide à la continuité territoriale | Passeport-mobilité études | Passeport-mobilité formation professionnelle |
 | --- | --- | --- | --- |
@@ -2536,7 +2462,7 @@ Créé par les articles 40 et 63 de la loi n° 2000-1207 du 13 décembre 2000 d�
 Dans la continuation d’une initiative prise en 2013, et concrétisée en 2014, le FEBECS devrait bénéficier en 2015 d’un abondement de 500 000 € en provenance des contributions ultra-marines au fonds d’expérimentation pour la jeunesse (FEJ). Cette action s’inscrit dans le cadre de l’action 34 du comité interministériel pour la jeunesse intitulée « lutter contre les inégalités liées à la discontinuité territoriale pour les jeunes ultramarins », qui a prévu un doublement des moyens dédiés à la mobilité des jeunes ultramarins dans le domaine associatif, culturel et sportif.
 
 <!-- tableau id=p084-t364 pages=84 -->
-0,9 % ACTION n° 04 Sanitaire, social, culture, jeunesse et sports
+- **Titre** : 0,9 % ACTION n° 04 Sanitaire, social, culture, jeunesse et sports
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2604,7 +2530,7 @@ Pour 2015, le ministère des outre-mer poursuivra son effort dans les domaines s
 Le ministère des outre-mer accorde des subventions à certaines associations sur la base de projets relatifs aux sports ou à la jeunesse. Il participe également au financement de grandes manifestations sportives ultra-marines ou s’inscrivant dans l’environnement géographique des collectivités d’outre-mer. En 2015, le ministère des outre-mer continuera à soutenir des manifestations sportives à dimension régionale et des projets en faveur de la jeunesse qui répondent à un objectif éducatif. ACTION n° 06 Collectivités territoriales
 
 <!-- tableau id=p086-t501 pages=86 -->
-27,3 %
+- **Titre** : 27,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2629,10 +2555,8 @@ L’objectif général de cette action est le suivant :
 <!-- p. 87 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 87 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p087-t160 pages=87 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2716,7 +2640,7 @@ L’ADECAL est une association créée le 20 janvier 1995 dont les membres de dr
 ### ACTION n° 07 Insertion économique et coopération régionales
 
 <!-- tableau id=p090-t196 pages=90 -->
-0,1 %
+- **Titre** : 0,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2758,7 +2682,7 @@ La loi du 13 décembre 2000 d’orientation pour l’outre-mer a créé quatre f
 Ils contribuent au financement de projets facilitant l’insertion de ces territoires dans leur région géographique sous réserve que les projets satisfassent aux conditions suivantes : - opération associant un partenaire étranger, collectivité, organismes publics, entreprises ou associations et un ou plusieurs maîtres d’ouvrage des DOM ; - opération s’inscrivant dans les priorités retenues par le comité de gestion bénéficiaire, présidé par le représentant de l’État et associant toutes les parties intéressées au développement régional (services de l’État, départements, régions, communes). Ce comité de gestion décide de l’utilisation de ces fonds qui cofinancent des projets de coopération avec d’autres outils (contrats de plan État-Régions, programmes opérationnels européens notamment) dans le prolongement des orientations observées en 2014 (santé, éducation et formation professionnelle, développement économique, actions culturelles et sportives, prévention des risques naturels et soutien aux activités agricoles). En outre, les fonds employés pourront constituer la contrepartie nationale des programmes de coopération territoriale européenne. La collectivité de Saint-Pierre-et-Miquelon, la Polynésie française et Wallis-et-Futuna disposeront également d’une enveloppe leur permettant d’accroître leur insertion régionale. Comme chaque année, la répartition de ces crédits fera l’objet d’une concertation avec les préfets et résultera de l’importance et du degré de maturité des projets affichés par chaque territoire concerné. ACTION n° 08 Fonds exceptionnel d’investissement
 
 <!-- tableau id=p091-t433 pages=91 -->
-5,7 %
+- **Titre** : 5,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2788,7 +2712,7 @@ L’objet du fonds exceptionnel d’investissement (FEI) est d’apporter une ai
 L’isolement, l’éloignement et la dimension réduite des territoires ultramarins, associés parfois à une croissance démographique forte, génèrent à la fois un besoin élevé d’équipements publics et d’infrastructures pour assurer l’autonomie indispensable à un fonctionnement régulier de la société, et conduit au constat d’un niveau insuffisant d’équipements collectifs comparé à celui dont bénéficient les populations de l’hexagone. Conformément aux engagements du Président de la République, le programme d’investissements publics destinés à rattraper le retard des outre-mer en matière d’équipements structurants sera poursuivi en 2015. Ce programme mobilise le FEI à hauteur de 40 M€. Décliné et adapté au plus près des réalités et des potentialités de développement de chaque collectivité, le plan de rattrapage est fondé sur l’identification pour chacun des territoires de domaines d’intervention prioritaires spécifiques en matière d’infrastructures de base, à partir de diagnostics partagés menés en concertation avec les élus. L’appel à projets, lancé en 2013, décliné sur trois années, a confirmé l’importance des besoins en faisant émerger des projets fortement structurants, dont nombre de dossiers pluriannuels. La démarche initiée en 2013 et poursuivie en 2014 a conduit à la sélection de 82 opérations représentant un volume d’investissement de plus de 283 M€. Ces investissements s’inscrivent notamment dans les thèmes suivants : - adduction d’eau potable et assainissement ; - traitement et gestion des déchets ; - désenclavement du territoire ; - prévention des risques naturels ; - équipements publics de proximité dans le domaine sanitaire et social ; - énergies renouvelables et développement durable ; - infrastructures d’accueil des entreprises ; - constructions scolaires. Outre ce dispositif, il convient de rappeler que le FEI constitue le vecteur de la participation financière du ministère des outre-mer aux plans locaux de redynamisation et contrats de restructuration des sites de défense, en cofinancement avec le ministère de la défense. Les crédits inscrits sur le FEI s’élèvent pour 2015 à 40 M€ en AE et à 26,2 M€ en CP. Une part majoritaire des CP sera affectée au mandatement des opérations engagées en 2013 et 2014, et durant les années antérieures. ACTION n° 09 Appui à l’accès aux financements bancaires
 
 <!-- tableau id=p092-t675 pages=92 -->
-4 %
+- **Titre** : 4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2881,10 +2805,9 @@ Le schéma ci-dessus présente les déversements du programme 123 « Conditions 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 123 Conditions de vie outre-mer 95 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p095-t157 pages=95 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p095-t157 pages=95 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2898,10 +2821,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 09 - Appui à l’accès aux financements bancaires | 9 638 |  | \+606 | 10 244 | \+6,3 % |
 | Total | 684 761 |  | \+8 949 | 693 710 | \+1,3 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p095-t370 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t370 pages=95 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -8 949 |
@@ -2914,10 +2839,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p095-t551 pages=95 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -2926,10 +2849,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p095-t635 pages=95 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |

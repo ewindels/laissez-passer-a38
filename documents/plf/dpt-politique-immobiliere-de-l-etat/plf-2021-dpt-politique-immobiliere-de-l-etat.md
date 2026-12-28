@@ -237,9 +237,9 @@ Les principaux éléments sont les suivants :
 | Bâtiments | 92 000 | 49 millions m² SUB |
 | Terrains | 8 000 | 47 000 ha |
 | Total | 100 000 |  |
-<!-- /tableau -->
 
-Source : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
+- **Source** : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
+<!-- /tableau -->
 
 Pour les terrains :
 
@@ -248,15 +248,15 @@ La surface totale de terrains non bâtis est au 31 décembre 2019 de 4 millions 
 L’essentiel est occupé par les opérateurs, soit 3,8 millions d’hectares (95 %), dont 3,5 millions d’hectares sont des propriétés de l’État. Le Parc national de Guyane (1,9 millions ha), l’Office national des forêts (1,7 millions ha) et le Conservatoire de l'espace littoral et des rivages lacustres (208 000 ha) couvrent la majeure partie de cette superficie.
 
 <!-- tableau id=p012-t359 pages=12 -->
-Pour les bâtiments :
+- **Titre** : Pour les bâtiments :
 
 | superficie des bâtiments inventoriés, occupés par l’État, ses opérateurs et/ ou établissements | 31-déc-12 | 31-déc-13 | 31-déc-14 | 31-déc-15 | 31-déc-16 | 31-déc-17 | 31-déc-18 | 31-déc-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État en m² bâtis SUB | 65 328 387 | 67 242 288 | 67 037 687 | 65 453 646 | 66 472 080 | 64 255 561 | 58 398 060 | 59 487 706 |
 | Total en m² bâtis SUB | 100 566 836 | 101 199 169 | 100 424 562 | 97 460 580 | 97 213 227 | 99 075 916 | 96 611 946 | 96 795 576 |
-<!-- /tableau -->
 
-Source : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
+- **Source** : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 13 -->
@@ -274,9 +274,9 @@ De manière globale, les surfaces sont tendanciellement baissières. Ces chiffre
 | culte et monument | 1 300 189 | 1 259 188 | 1 264 833 |
 | infrastructure | 3 811 381 | 4 029 154 | 4 027 794 |
 | Total en m² bâtis SUB | 99 075 916 | 96 611 946 | 96 795 576 |
-<!-- /tableau -->
 
-Source : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
+- **Source** : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
+<!-- /tableau -->
 
 L’évolution de la surface des logements entre 2018 et 2019 est liée à une fiabilisation de l’inventaire réalisée par la DIE avec un changement de mesurage de surface consistant à homogénéiser pour ne retenir que la SUB.
 
@@ -300,9 +300,9 @@ L’essentiel des surfaces est occupée par le ministère des armées avec une f
 | cultes et monuments | 700 | 1 469 | 1 468 |
 | infrastructures | 51 068 | 53 707 | 54 118 |
 | Total | 191 033 | 191 335 | 190 965 |
-<!-- /tableau -->
 
-Source : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
+- **Source** : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
+<!-- /tableau -->
 
 ### Évolution du parc occupé par les opérateurs et/ou établissements publics nationaux
 
@@ -334,9 +334,9 @@ Source : inventaire immobilier Chorus RE-Fx au 31 décembre 2019
 | Parc national du Mercantour | 1 070 |
 | […] | […] |
 | Total général : | 3,8 millions |
-<!-- /tableau -->
 
-Source : inventaire immobilier Chorus RE-Fx au 31/12/2019
+- **Source** : inventaire immobilier Chorus RE-Fx au 31/12/2019
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 15 -->
@@ -349,9 +349,9 @@ La valeur comptable du patrimoine immobilier contrôlé par l’État est de 65,
 | Valeur comptable du patrimoine contrôlé | 31-déc-12 | 31-déc-13 | 31-déc-14 | 31-déc-15 | 31-déc-16 | 31-déc-17 | 31-déc-18 | 31-déc-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | En M€ | 59 064 | 58 568 | 58 425 | 60 910 | 59 988 | 63 124 | 65 213 | 65 716 |
-<!-- /tableau -->
 
-Source : inventaire immobilier au 31/12/2019
+- **Source** : inventaire immobilier au 31/12/2019
+<!-- /tableau -->
 
 Depuis 2016, l’évolution à la hausse de la valeur du parc contrôlé par l’État se concentre essentiellement sur les ministères de la Justice et de la Transition écologique. Au cours de l’année 2018, ont été mis en service  : la direction régionale de la police judiciaire de la Préfecture de police de Paris (pour 162,5  M€), les établissements pénitentiaires de la Santé à Paris (211 M€), d’Aix-Luynes 2 à Aix-en-Provence (120 M€) et des Baumettes 2 à Marseille (117 M€).
 
@@ -374,9 +374,9 @@ Les méthodes comptables d’évaluation sont néanmoins hétérogènes conform�
 | Justice | 12 674 | 13 886 | 14 191 |
 | Services du Premier ministre | 1 356 | 1 325 | 1 420 |
 | Total : | 63 124 | 65 213 | 65 716 |
-<!-- /tableau -->
 
-Source : inventaire immobilier au 31/12/2019
+- **Source** : inventaire immobilier au 31/12/2019
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
@@ -468,7 +468,7 @@ Par ailleurs, le déploiement prochain de l’outil de suivi des fluides intermi
 ### Dépenses globales de l’État relatives à l’immobilier
 
 <!-- tableau id=p018-t286 pages=18 -->
-Entre 2012 et 2018, les dépenses immobilières de l’ensemble des programmes de l’État évoluent ainsi :
+- **Titre** : Entre 2012 et 2018, les dépenses immobilières de l’ensemble des programmes de l’État évoluent ainsi :
 
 | Décaissements (en M€) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Moyenne | Variation 2012 (base 100) / 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,7 +502,7 @@ Les dépenses d'investissement immobilisées (projets immobiliers structurants, 
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 19 -->
 
 <!-- tableau id=p019-t152 pages=19 -->
-L'effort d'investissement supporté par le CAS immobilier représente en moyenne annuelle 15 % des dépenses d'investissement de l’État.
+- **Titre** : L'effort d'investissement supporté par le CAS immobilier représente en moyenne annuelle 15 % des dépenses d'investissement de l’État.
 
 | Investissement en M€ (décaissement s) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -515,10 +515,8 @@ Source de données : Comptabilité générale de l’État  - RAP pour le CAS 
 
 Le CAS immobilier élargi à l’entretien du propriétaire, qui a une vocation interministérielle, ne financera, comme c’est déjà le cas en 2019, qu’une partie des dépenses relevant des objectifs de la politique immobilière de l’État (hors dépenses immobilières de fonctionnement courant et d’entretien courant). La plupart des ministères financent en effet sur leurs programmes supports des dépenses d’investissement immobilier relevant du propriétaire sur le parc domanial qu’ils occupent.
 
-### Acquisitions immobilières de l’État
-
 <!-- tableau id=p019-t614 pages=19 -->
-Acquisitions immobilières de l’État
+- **Titre** : Acquisitions immobilières de l’État
 
 | Acquisitions immobilières de l’État | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -526,7 +524,7 @@ Acquisitions immobilières de l’État
 <!-- /tableau -->
 
 <!-- tableau id=p019-t694 pages=19-20 -->
-Acquisitions de plus de 0,5 million d’euros de l’État et de ses opérateurs en 2019
+- **Titre** : Acquisitions de plus de 0,5 million d’euros de l’État et de ses opérateurs en 2019
 
 | Département | Ville | Date signature | Ministère | Prix acquisition (€) |
 | --- | --- | --- | --- | --- |
@@ -573,7 +571,7 @@ Prises à bail (ou renouvellement de contrat) les plus importantes depuis le 1er
 Il s’agit des prises à bail (ou renouvellement de contrat) intervenues depuis le 1er janvier 2019, par l’État et ses opérateurs, dont le loyer est supérieur
 
 <!-- tableau id=p021-t152 pages=21 -->
-à un million d’euros dans la région Île-de-France et à 0,5 M€ hors taxe dans les autres régions.
+- **Titre** : à un million d’euros dans la région Île-de-France et à 0,5 M€ hors taxe dans les autres régions.
 
 | Ministère | Date de prise d'effet du bail | Surface louée PAB | Occupation | Loyer annuel actuel HT | Département | Prix au m² |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -595,15 +593,15 @@ Il s’agit des prises à bail (ou renouvellement de contrat) intervenues depuis
 <!-- /tableau -->
 
 <!-- tableau id=p021-t412 pages=21 -->
-Source de données : PAB Web.
+- **Titre** : Source de données : PAB Web.
 
 | Emphytéoses et baux à construction dont l’État est titulaire | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
 | Nombre | 155 | 148 | 156 |
 | Valeur comptable, État ( M€) | 427 | 393 | 410 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État.
+- **Source** : inventaire immobilier de l’État.
+<!-- /tableau -->
 
 Les baux emphytéotiques (BE) constituent des cessions de droits immobiliers. Le propriétaire délivre le bail à l’État, le titre étant constitutif de droits réels. Pendant la durée du titre, l’État contrôle comptablement le bien (il est à son bilan) mais ne peut céder le bien. Le nombre et le montant des baux emphytéotiques au profit de l’État sont stables sur les trois dernières années.
 
@@ -635,14 +633,14 @@ Ces travaux sont appelés à être poursuivis :
 ### Nombre et type de biens cédés
 
 <!-- tableau id=p022-t418 pages=22 -->
-En 2019, 704 biens ont été cédés pour un prix de vente moyen de 887 784 € (365 722  € en 2018).
+- **Titre** : En 2019, 704 biens ont été cédés pour un prix de vente moyen de 887 784 € (365 722  € en 2018).
 
 | Cessions (flux) | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
 | nombre | 667 | 655 | 704 |
-<!-- /tableau -->
 
-Source : Outil de suivi des cessions.
+- **Source** : Outil de suivi des cessions.
+<!-- /tableau -->
 
 En 2019, la répartition, en nombre de biens, par catégories, est la suivante :
 
@@ -653,17 +651,15 @@ La répartition par ministère des cessions en 2019 et en nombre est la suivante
 
 Une grande part des cessions en masse en non en valeur correspond à la vente de terrains («  délaissés » routiers ou espaces naturels) relevant du ministère de la transition écologique.
 
-### Produits de cessions
-
 <!-- tableau id=p023-t438 pages=23 -->
-Produits de cessions
+- **Titre** : Produits de cessions
 
 | Encaissemen ts des cessions des droits réels immobiliers de l’État | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Encaissements en M€ | 821 | 395 | 475 | 502 | 598 | 514 | 391 | 506 | 609 | 559 | 339 | 256 | 613 |
-<!-- /tableau -->
 
-Source : Comptabilité de l’État.
+- **Source** : Comptabilité de l’État.
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
@@ -676,9 +672,9 @@ La loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 prévoyait un pr
 | Valeur des biens cédés (montant des actes de cession signés) en flux | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Valeur des biens cédés en M€ | 507 | 391 | 450 | 574 | 533 | 357 | 240 | 625 |
-<!-- /tableau -->
 
-Source : Outil de suivi des cessions.
+- **Source** : Outil de suivi des cessions.
+<!-- /tableau -->
 
 Il n’est néanmoins guère pertinent d’aborder ces cessions par une comparaison mensuelle des valeurs des biens cédés de 2012 à 2019, et qui ne connaissant aucune réelle saisonnalité. Le tableau ci-après a cependant l’intérêt de faire figurer les cessions exceptionnelles dont la prévision tant sur la date que sur le montant est souvent complexe à établir avec précision :
 
@@ -690,7 +686,7 @@ Source : Outil de suivi des cessions.
 À la différence de la masse des cessions, les bureaux correspondant au trois quarts des biens cédés en valeur en 2019 (répartition en € des biens cédés, par catégorie d’utilisation avant cession) :
 
 <!-- tableau id=p025-t460 pages=25 -->
-Les cessions 2019 dont les montants sont supérieurs à 2 M€ sont indiquées ci-dessous :
+- **Titre** : Les cessions 2019 dont les montants sont supérieurs à 2 M€ sont indiquées ci-dessous :
 
 | Pays / Département | Commune | Ministère occupant | Prix de cession |
 | --- | --- | --- | --- |
@@ -739,10 +735,8 @@ Source : Outil de suivi des cessions.
 <!-- p. 27 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 27 -->
 
-### Du 1 janvier 2017 au 31 décembre 2019, la répartition du parc immobilier cédé par l’État par ministère (en euros) est la suivante :
-
 <!-- tableau id=p027-t154 pages=27 -->
-Du 1 janvier 2017 au 31 décembre 2019, la répartition du parc immobilier cédé par l’État par ministère (en euros) est la suivante :
+- **Titre** : Du 1 janvier 2017 au 31 décembre 2019, la répartition du parc immobilier cédé par l’État par ministère (en euros) est la suivante :
 
 | Ministère | Année | Prix de cession (€) |
 | --- | --- | --- |
@@ -828,7 +822,7 @@ Source de données : Outil de suivi des cessions au 3 août 2020.
 Le graphique ci-dessous du nombre de cessions par mois (avec les montants des recettes impactés par les cessions exceptionnelles du 1er semestre 2019), de janvier à juillet 2020 et 2019 met en évidence les effets de la crise sanitaire.
 
 <!-- tableau id=p029-t407 pages=29 -->
-La répartition des cessions par type de biens (en valeur de cessions) au 3 août 2020 est la suivante :
+- **Titre** : La répartition des cessions par type de biens (en valeur de cessions) au 3 août 2020 est la suivante :
 
 | Nature du bien | Nombre de biens cédés | Somme des prix de vente (€) |
 | --- | --- | --- |
@@ -845,9 +839,9 @@ La répartition des cessions par type de biens (en valeur de cessions) au 3 aoû
 | Réseaux et voiries | 11 | 482 240 |
 | Support de parcelle | 14 | 45 760 |
 | Total général | 271 | 47 162 416 |
-<!-- /tableau -->
 
-Source : Outil de suivi des cessions au 3 août 2020
+- **Source** : Outil de suivi des cessions au 3 août 2020
+<!-- /tableau -->
 
 ### Mise en œuvre de la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement
 
@@ -859,7 +853,7 @@ Le bilan d'application, arrêté au 31 décembre 2019, fait état de 120 foncier
 <!-- entete-page: 30 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 <!-- tableau id=p030-t140 pages=30 -->
-En 2019, les biens de l’état cédés en faveur du logement social avec décote sont les suivants :
+- **Titre** : En 2019, les biens de l’état cédés en faveur du logement social avec décote sont les suivants :
 
 | Dpt | Ville | Date de cession | Service occupant | Opérateur social › Brest | Nombre de logements programmés (dont sociaux) | Programme prévisionnel › PLAI | Valeur vénale | Décote et déductions | Prix de cession (€) | taux global de décote |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -894,7 +888,7 @@ En 2019, 13 biens domaniaux ont été vendus dans le cadre du dispositif de déc
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 31 -->
 
 <!-- tableau id=p031-t140 pages=31 -->
-Les taux moyens de décote des biens oscillent entre 2014 à 2019 de la manière suivante (2013 étant non significatif) :
+- **Titre** : Les taux moyens de décote des biens oscillent entre 2014 à 2019 de la manière suivante (2013 étant non significatif) :
 
 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -902,7 +896,7 @@ Les taux moyens de décote des biens oscillent entre 2014 à 2019 de la manière
 <!-- /tableau -->
 
 <!-- tableau id=p031-t214 pages=31 -->
-Les montants en millions d’euros de décote des biens sont les suivants entre 2013 et 2019 :
+- **Titre** : Les montants en millions d’euros de décote des biens sont les suivants entre 2013 et 2019 :
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -923,7 +917,7 @@ Le montant atypique en 2018 est en grande partie constitué de la décote (56,7 
 <!-- entete-page: 32 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 <!-- tableau id=p032-t152 pages=32 -->
-relatives aux terrains militaires) pour un prix de cession fixe de 1 € et un taux de décote de 100 % représentant une décote de 18 M€.
+- **Titre** : relatives aux terrains militaires) pour un prix de cession fixe de 1 € et un taux de décote de 100 % représentant une décote de 18 M€.
 
 | département | commune | ministère | évaluation domaniale (€) | date acte de vente |
 | --- | --- | --- | --- | --- |
@@ -961,14 +955,14 @@ La DIE a également initié en 2019 deux expérimentations, l’une avec une pla
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 33 -->
 
 <!-- tableau id=p033-t140 pages=33 -->
-Enfin, cette orientation s'inscrit également dans le contexte plus large d'une revalorisation des redevances domaniales.
+- **Titre** : Enfin, cette orientation s'inscrit également dans le contexte plus large d'une revalorisation des redevances domaniales.
 
 | Valorisations par des baux à très long terme (bail emphytéotique, bail à construction….) au profit de tiers (biens domaniaux) | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
 | Nombre | 766 | 789 | 751 |
-<!-- /tableau -->
 
-Source : Inventaire immobilier de l’État.
+- **Source** : Inventaire immobilier de l’État.
+<!-- /tableau -->
 
 Ces baux emphytéotiques (BE) constituent des cessions de droits immobiliers. L’État délivre le bail au preneur, le titre étant constitutif de droits réels. Pendant la durée du titre, l’État reste propriétaire, le preneur ne peut céder le bien. Au terme du bail, l’État devient propriétaire des immeubles éventuellement édifiés sur la parcelle.
 
@@ -982,10 +976,8 @@ Chaque année, est prévue une réunion à l'échelon régional entre les servic
 
 Enfin, la revalorisation des redevances domaniales se fait notamment par une meilleure valorisation des points hauts ainsi que des terrains devenus inutiles (antennes mobiles, panneaux photovoltaïques). Cette démarche s'articule avec les engagements du Gouvernement en faveur d'une meilleure couverture numérique des territoires et du développement de l’énergie solaire.
 
-### Les redevances domaniales supérieures à 0,5 M€ comptabilisées sur le CAS en 2019 sont les suivantes :
-
 <!-- tableau id=p033-t538 pages=33-34 -->
-Les redevances domaniales supérieures à 0,5 M€ comptabilisées sur le CAS en 2019 sont les suivantes :
+- **Titre** : Les redevances domaniales supérieures à 0,5 M€ comptabilisées sur le CAS en 2019 sont les suivantes :
 
 | Montant annuel de la redevance (€) | Département | Adresse du bien | Nature du bien occupé | Nature juridique du titre d'occupation | Occupant | Périodicité |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1013,9 +1005,9 @@ Les données présentées, qui sont issues de retraitements de données et de cr
 | Budget général | 150 |
 | CAS immobilier | 107 |
 | Pour le compte de tiers | 366 |
-<!-- /tableau -->
 
-Source : comptabilité de l’État.
+- **Source** : comptabilité de l’État.
+<!-- /tableau -->
 
 En 2019, le montant des redevances domaniales (redevances exclusivement liées à l’occupation du Domaine, quel que soit par ailleurs le destinataire) s’est établi à 623 M€. 150 M€ ont été encaissés sur le budget général, 107 M€ sur le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » et 366 M€ pour le compte de tiers. L’augmentation sensible des recettes affectées sur le CAS s’explique notamment par la création d’un nouveau compte budgétaire sur lequel sont enregistrées les redevances perçues en contrepartie de l’occupation du domaine géré par le Ministère des Armées. Ces recettes étaient jusques là enregistrées sur un compte au budget général.
 
@@ -1131,7 +1123,7 @@ Au global, la DIE pilote :
 ### Structures de gouvernance
 
 <!-- tableau id=p037-t362 pages=37 -->
-Le tableau ci-après récapitule la gouvernance au niveau central :
+- **Titre** : Le tableau ci-après récapitule la gouvernance au niveau central :
 
 | Nom | Rôle | Présidence et composition | Texte |
 | --- | --- | --- | --- |
@@ -1178,7 +1170,7 @@ La principale caractéristique de ces schémas est de partir d’un diagnostic d
 ### Schémas pluriannuels de stratégie immobilière ministériels
 
 <!-- tableau id=p039-t412 pages=39-40 -->
-Le tableau ci-dessous présente, pour chaque ministère, l’état d’avancement de son SPSI d’administration centrale :
+- **Titre** : Le tableau ci-dessous présente, pour chaque ministère, l’état d’avancement de son SPSI d’administration centrale :
 
 | Ministères | Statut du SPSI d’administration centrale | Observations |
 | --- | --- | --- |
@@ -1207,7 +1199,7 @@ Les travaux réalisés dans les régions ont gagné en qualité, tant pour ce qu
 Les circulaires du Premier ministre du 24 juillet 2018 relatives à l'organisation territoriale de l’État et à la déconcentration ont appelé une déclinaison de ces schémas et, le cas échéant, à certaines adaptations en fonction des évolutions de la cartographie des services déconcentrés de l’État. Il en est de même des circulaires du 5 juin 2019 relatives à la transformation des administrations centrales et aux nouvelles méthodes de travail et du 12 juin 2019 relative à la mise en œuvre de la réforme de l'organisation territoriale de l’État qui sont prises en compte dans les SDIR et conduisent à leur mise à jour régulière ainsi qu’à leur approfondissement.
 
 <!-- tableau id=p040-t488 pages=40 -->
-Le tableau d’avancement détaillé des SDIR est le suivant :
+- **Titre** : Le tableau d’avancement détaillé des SDIR est le suivant :
 
 |  |  |
 | --- | --- |
@@ -1372,7 +1364,7 @@ La circulaire du Premier ministre du 24 juillet 2018 relative à l'organisation 
 Pour produire tous leurs effets, ces opérations de regroupement doivent être optimisées en termes de densification, faciliter la mutualisation des services communs (accueil, personnel d’entretien, salle de réunion…) et générer des économies substantielles, notamment en matière d'énergie.
 
 <!-- tableau id=p045-t350 pages=45 -->
-La surface des biens occupés par plusieurs services de l’État est non seulement en augmentation tendancielle, mais également en proportion croissante au sein de son parc immobilier.
+- **Titre** : La surface des biens occupés par plusieurs services de l’État est non seulement en augmentation tendancielle, mais également en proportion croissante au sein de son parc immobilier.
 
 | Surface utile brute (m2) des biens multi-occupés (tous biens y compris bureaux, logement, bâtiments techniques…) par les services de l’État | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1380,9 +1372,9 @@ La surface des biens occupés par plusieurs services de l’État est non seulem
 | Dont surface bureaux multi-occupée | 1 825 052 | 1 888 152 | 2 102 826 | 2 313 000 | 2 453 749 |
 | Total État | 65 453 646 | 66 472 080 | 64 255 561 | 58 398 060 | 59 487 706 |
 |  | 4,6 % | 4,9 % | 5,8 % | 6,6 % | 6,9 % |
-<!-- /tableau -->
 
-Source : Inventaire immobilier de l’État.
+- **Source** : Inventaire immobilier de l’État.
+<!-- /tableau -->
 
 La circulaire du Premier ministre du 12 juin 2019 relative à la mise en œuvre de la réforme de l'organisation territoriale de l'État (OTE) aborde la mutualisation en matière immobilière ; elle précise que trente projets immobiliers significatifs traduiront cette orientation. Dans ce cadre, la DIE a inventorié, en lien avec les préfets, les responsables régionaux de la politique immobilière de l’État, la mission de coordination nationale pour la réforme de l'État (MICORE, placée auprès de la secrétaire générale du Gouvernement) et le ministère de l’Intérieur, les projets immobiliers liés à l’OTE afin d’en évaluer la pertinence et le besoin de financement. Une part importante des projets significatifs concerne l’outre-mer, en raison d'un retard dans la rationalisation et la mutualisation des surfaces et d’un probable rattrapage sur des travaux de gros entretiens.
 
@@ -1417,14 +1409,14 @@ Plus globalement, au-delà des orientations qui figurent dans les SPSI et les SD
 ### Source Chorus RE FX
 
 <!-- tableau id=p046-t662 pages=46 -->
-Les surfaces de bureaux sont en baisse tendancielle comme l’ensemble des surfaces occupées par l’État.
+- **Titre** : Les surfaces de bureaux sont en baisse tendancielle comme l’ensemble des surfaces occupées par l’État.
 
 | Densification des espaces de bureaux (SUN par poste de travail) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | m² SUN/poste | 15,98 | 14,33 | 14,06 | 13,97 | 14,54 | 14,86 | 14,63 | 14,40 |
-<!-- /tableau -->
 
-Source : OAD. Ces données sont issues des informations déclaratives portées par les administrations occupantes dans le RT. Elles ne peuvent actuellement avoir le même niveau de fiabilité et d’exhaustivité que celles de l’inventaire immobilier de l’État qui, en tant que données comptables, entrent dans le périmètre de la procédure de certification des comptes de l’État par la Cour des comptes. Pour autant, le niveau de complétude du RT et la stabilité de ces données permettent d’en dégager nettement la tendance.
+- **Source** : OAD. Ces données sont issues des informations déclaratives portées par les administrations occupantes dans le RT. Elles ne peuvent actuellement avoir le même niveau de fiabilité et d’exhaustivité que celles de l’inventaire immobilier de l’État qui, en tant que données comptables, entrent dans le périmètre de la procédure de certification des comptes de l’État par la Cour des comptes. Pour autant, le niveau de complétude du RT et la stabilité de ces données permettent d’en dégager nettement la tendance.
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique immobilière de l'État DPT 47 -->
@@ -1445,9 +1437,9 @@ Source : OAD. Ces données sont issues des informations déclaratives portées 
 | Multi-occupants | 15,58 |
 | Services du Premier ministre | 15,17 |
 | Affaires sociales - Travail | 13,45 |
-<!-- /tableau -->
 
-Source : OAD. Périmètre : Bureaux, Hors étranger, État + MO, SUN > 0, Postes de travail > 0. Indicateur calculé sur 9 326 composants pour 6 610 329 m² SUN et 459 018 postes de travail = 14,40 m² SUN/PdT.
+- **Source** : OAD. Périmètre : Bureaux, Hors étranger, État + MO, SUN > 0, Postes de travail > 0. Indicateur calculé sur 9 326 composants pour 6 610 329 m² SUN et 459 018 postes de travail = 14,40 m² SUN/PdT.
+<!-- /tableau -->
 
 Dans les prochaines années, le suivi de la SUN sera progressivement abandonné au profit de celui de la SUB, La DIE envisage en effet pour l'avenir de se focaliser sur un indicateur plus pertinent calculé à partir du rapport entre le nombre de m² de surface utile brute et le nombre de postes de travail, en raison de l'évolution des agencements des espaces de travail (la distinction des surfaces nettes devient moins pertinente) et d'une approche plus économique et énergétique (les surfaces payées, entretenues, éclairées et chauffées sont les surfaces brutes).
 
@@ -1455,9 +1447,9 @@ Dans les prochaines années, le suivi de la SUN sera progressivement abandonné 
 | Densification des espaces de bureaux (SUB par poste de travail) | 2019 |
 | --- | --- |
 | m² SUB/poste | 24,57 |
-<!-- /tableau -->
 
-Source : Inventaire immobilier et OAD. L’indicateur au 31 décembre 2019 est calculé en fonction des données renseignées dans l’OAD, soit sur 11 274 878 m² SUB. Ces données sont issues des informations déclaratives portées par les administrations occupantes dans le RT. Elles ne peuvent actuellement avoir le même niveau de fiabilité et d’exhaustivité que celles de l’inventaire immobilier de l’État qui, en tant que données comptables, entrent dans le périmètre de la procédure de certification des comptes de l’État par la Cour des comptes.
+- **Source** : Inventaire immobilier et OAD. L’indicateur au 31 décembre 2019 est calculé en fonction des données renseignées dans l’OAD, soit sur 11 274 878 m² SUB. Ces données sont issues des informations déclaratives portées par les administrations occupantes dans le RT. Elles ne peuvent actuellement avoir le même niveau de fiabilité et d’exhaustivité que celles de l’inventaire immobilier de l’État qui, en tant que données comptables, entrent dans le périmètre de la procédure de certification des comptes de l’État par la Cour des comptes.
+<!-- /tableau -->
 
 ### Conventions d’utilisation
 
@@ -1473,7 +1465,7 @@ L’objectif est de couvrir par CDU l’ensemble des biens immobiliers appartena
 Par ailleurs, les premières CDU conclues en 2010 et 2011 par l’État propriétaire avec les administrations occupantes sont arrivées à expiration les 31 décembre 2018 et 2019 (les CDU étant conclues pour 9 ans pour une grande majorité d’entre elles). Depuis fin 2018, les occupants des biens domaniaux sont donc également mis à contribution par la direction de l’immobilier de l’État afin de renouveler les CDU arrivées à terme et éviter de nombreuses occupations sans titre au sein des immeubles appartenant à l’État.
 
 <!-- tableau id=p048-t206 pages=48 -->
-Déploiement des conventions d’utilisation par ministère au 11 juillet 2020 [4]
+- **Titre** : Déploiement des conventions d’utilisation par ministère au 11 juillet 2020 [4]
 
 | Ministère | Surfaces restant à couvrir par une CDU (Services de l’État) + Surfaces restant à couvrir par une CDU (Établissements publics nationaux) | Surfaces couvertes par une CDU signée et enregistrée dans l’inventaire immobilier | Total | % |
 | --- | --- | --- | --- | --- |
@@ -1489,9 +1481,9 @@ Déploiement des conventions d’utilisation par ministère au 11 juillet 2020 [
 | Sociaux | 6 | 950 | 956 | 99,37 % |
 | Services du Premier ministre | 60 | 734 | 794 | 92,44 % |
 | Multi-occupants | 2 | 660 | 662 | 99,70 % |
-<!-- /tableau -->
 
-Source : Chorus RE-Fx.
+- **Source** : Chorus RE-Fx.
+<!-- /tableau -->
 
 À partir d’un modèle de CDU adapté, élaboré avec la DIE, le ministère de l’Europe et des Affaires étrangères a lancé en 2019 une campagne générale d’établissement des CDU pour le parc immobilier à l’étranger.
 
@@ -1541,7 +1533,7 @@ Les biens immeubles et terrains domaniaux inoccupés détenus par l’État et s
 Au 31 août 2019, 3 060 sites comportaient des biens remis au Domaine (2 561) ou des biens vacants et sans maître (499).
 
 <!-- tableau id=p050-t300 pages=50 -->
-Le taux entre le total des surfaces de bureaux remis au Domaine depuis 36 mois et plus et le total des surfaces de bureaux remis au Domaine à la fin de chaque exercice est le suivant :
+- **Titre** : Le taux entre le total des surfaces de bureaux remis au Domaine depuis 36 mois et plus et le total des surfaces de bureaux remis au Domaine à la fin de chaque exercice est le suivant :
 
 | Réduction du stock de bureaux remis au Domaine - Surfaces de bureaux remis au Domaine, non réutilisés depuis 36 mois ou plus | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -1762,9 +1754,9 @@ Ces données déclaratives – et sujettes à fortes variations – donnent une 
 | Santé/Travail | 5,0 | 5,1 | 4,9 | 4,9 | 2,2 | 2,2 |
 | Services du Premier ministre | 44,1 | 42,2 | 39,9 | 40,2 | 40,9 | 6,1 |
 | TOTAL | 663,1 | 621,9 | 594,4 | 637,7 | 666,8 | 687,0 |
-<!-- /tableau -->
 
-Source : Comptabilité générale de l’État. Données exprimées en euros, donc sujettes aux variations des prix de l’énergie. Les variations importantes constatées entre le 31 décembre 2018 et le 31 décembre 2019 pour le ministère de l’Intérieur et les services du Premier ministre sont liées à des modifications de périmètres ministériels.
+- **Source** : Comptabilité générale de l’État. Données exprimées en euros, donc sujettes aux variations des prix de l’énergie. Les variations importantes constatées entre le 31 décembre 2018 et le 31 décembre 2019 pour le ministère de l’Intérieur et les services du Premier ministre sont liées à des modifications de périmètres ministériels.
+<!-- /tableau -->
 
 <!-- tableau id=p056-t372 pages=56 -->
 | Par type d’énergie (en M€) | 2019 |
@@ -1775,9 +1767,9 @@ Source : Comptabilité générale de l’État. Données exprimées en euros, d
 | Chauffage Climatisation | 45,5 |
 | Autres énergies | 13,5 |
 | TOTAL | 687,0 |
-<!-- /tableau -->
 
-Source : Comptabilité générale de l’État. Données exprimées en euros, donc sujettes aux variations des prix de l’énergie.
+- **Source** : Comptabilité générale de l’État. Données exprimées en euros, donc sujettes aux variations des prix de l’énergie.
+<!-- /tableau -->
 
 ### Décret tertiaire
 
@@ -1816,7 +1808,7 @@ Après sélection des projets en CNIP, les programmes de travaux sont rédigés 
 <!-- entete-page: 58 Politique immobilière de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 <!-- tableau id=p058-t140 pages=58 -->
-L'état d'avancement des projets est le suivant :
+- **Titre** : L'état d'avancement des projets est le suivant :
 
 | Projets | Labellisations | Programmes de travaux validés | Travaux immobiliers engagés |
 | --- | --- | --- | --- |
@@ -1906,7 +1898,7 @@ Ces démarches s'inscrivent dans l'action plus globale de professionnalisation d
 ### INDICATEUR P354-20008-12441
 
 <!-- tableau id=p061-t407 pages=61 -->
-Optimisation de l'occupation de l'immobilier de bureau (du point de vue du contribuable)
+- **Titre** : Optimisation de l'occupation de l'immobilier de bureau (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1966,7 +1958,7 @@ En 2021 et au-delà, le ratio reste stable. Il est en effet projeté de minorer
 ### INDICATEUR P129-268-3372
 
 <!-- tableau id=p062-t570 pages=62 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+- **Titre** : Efficience de la gestion immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2034,7 +2026,7 @@ Les prévisions 2022 et 2023 ne peuvent pas être renseignées compte tenu des p
 ### INDICATEUR P308-11043-12211
 
 <!-- tableau id=p064-t158 pages=64 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+- **Titre** : Efficience de la gestion immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2077,7 +2069,7 @@ Le ratio susmentionné ne prend pas en compte le potentiel d’évolution lié a
 ### INDICATEUR P216-59-11988
 
 <!-- tableau id=p064-t683 pages=64 -->
-Efficience immobilière (du point de vue du contribuable)
+- **Titre** : Efficience immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2169,7 +2161,7 @@ Les cibles 2023 évoluent respectivement de 15 à 18 et de 8 à 10, conformémen
 ### INDICATEUR P218-449-11928
 
 <!-- tableau id=p066-t403 pages=66 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+- **Titre** : Efficience de la gestion immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2210,7 +2202,7 @@ Enfin, les dépenses d’entretien lourd, imputées sur le CAS « Gestion du pa
 ### INDICATEUR P124-10898-11896
 
 <!-- tableau id=p067-t247 pages=67 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+- **Titre** : Efficience de la gestion immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,7 +2253,7 @@ La prévision pour 2021 tient compte de la réalisation d’opérations immobili
 ### INDICATEUR P215-92-4347
 
 <!-- tableau id=p068-t295 pages=68 -->
-Efficience de la fonction immobilière (du point de vue du contribuable)
+- **Titre** : Efficience de la fonction immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2324,7 +2316,7 @@ Le taux d'écart calendaire s'explique par une mise à jour du planning des trav
 ### INDICATEUR P217-10728-11846
 
 <!-- tableau id=p069-t473 pages=69 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+- **Titre** : Efficience de la gestion immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,7 +2370,7 @@ Cet indicateur est estimé à 11,70 pour les années suivantes. La densification
 ### INDICATEUR P214-401-11711
 
 <!-- tableau id=p070-t428 pages=70 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+- **Titre** : Efficience de la gestion immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2478,7 +2470,7 @@ En ce qui concerne les services déconcentrés, le ratio prévisionnel actualis�
 ### INDICATEUR P105-12-12248
 
 <!-- tableau id=p072-t499 pages=72 -->
-Efficience de la gestion immobilière (du point de vue du contribuable)
+- **Titre** : Efficience de la gestion immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2560,7 +2552,7 @@ En parallèle, le ministère continue de mobiliser des ressources supplémentair
 ### INDICATEUR P212-10875-11884
 
 <!-- tableau id=p074-t172 pages=74 -->
-Efficience immobilière (du point de vue du contribuable)
+- **Titre** : Efficience immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2596,7 +2588,7 @@ Les dépenses d'entretien courant et d'entretien lourd sont comprises dans le p�
 ### INDICATEUR P150-2351-609
 
 <!-- tableau id=p074-t700 pages=74 -->
-Qualité de la gestion immobilière (du point de vue du contribuable)
+- **Titre** : Qualité de la gestion immobilière (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2661,7 +2653,7 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 ### INDICATEUR P310-528-11795
 
 <!-- tableau id=p076-t300 pages=76 -->
-Respect des coûts et des délais des grands projets immobiliers (du point de vue du contribuable)
+- **Titre** : Respect des coûts et des délais des grands projets immobiliers (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2851,7 +2843,7 @@ Les prévisions 2021 sont les mêmes que les prévisions actualisées de 2020.
 ### INDICATEUR P175-134-2683
 
 <!-- tableau id=p079-t681 pages=79 -->
-Qualité de la maîtrise d'ouvrage État (du point de vue du contribuable)
+- **Titre** : Qualité de la maîtrise d'ouvrage État (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2884,7 +2876,7 @@ Le ministère s’engage sur le respect des coûts des opérations immobilières
 ### INDICATEUR P212-2044-13369
 
 <!-- tableau id=p080-t439 pages=80 -->
-Respect des délais et des coûts des grands projets d'infrastructure (du point de vue du contribuable)
+- **Titre** : Respect des délais et des coûts des grands projets d'infrastructure (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3074,10 +3066,8 @@ P103 Accompagnement des mutations économiques et développement de l'emploi
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
-
 <!-- tableau id=p086-t269 pages=86 -->
-P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
+- **Titre** : P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3142,10 +3132,8 @@ Afin de préserver le financement des investissements immobiliers des établisse
 
 Le programme 104 contribue à la politique transversale à travers son opérateur, l'office français de l'immigration et de l'intégration  (OFII), pour lequel les dépenses immobilières sont désormais portées par le P216.
 
-### P303 IMMIGRATION ET ASILE
-
 <!-- tableau id=p088-t251 pages=88 -->
-P303 IMMIGRATION ET ASILE
+- **Titre** : P303 IMMIGRATION ET ASILE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3184,10 +3172,8 @@ En ce qui concerne en particulier les opérations d’investissement, les crédi
 <!-- p. 89 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État DPT 89 -->
 
-### P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p089-t152 pages=89 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3250,10 +3236,8 @@ Favoriser l’accès des sites aux personnes en situation de handicap
 
 Les unités de gendarmerie ouvertes au public font progressivement l’objet d’une mise aux normes d’accessibilité au profit des personnes à mobilité réduite. Les agendas d’accessibilité programmée ont ainsi été établis en 2015 par les préfectures avec un financement partiel à partir du programme 309, du 1er janvier 2017 au 31 décembre 2017 à partir du programme 724 et, depuis le 1er janvier 2018, à partir du programme 723. Pour le parc domanial de la gendarmerie, une partie des travaux, relevant de l’utilisateur, est financée par le programme 152. Pour le parc locatif, si une grande partie des travaux d’accessibilité est financée par les propriétaires-bailleurs, la gendarmerie prend à sa charge ceux qui relèvent du locataire.
 
-### P161 SÉCURITÉ CIVILE
-
 <!-- tableau id=p090-t701 pages=90 -->
-P161 SÉCURITÉ CIVILE
+- **Titre** : P161 SÉCURITÉ CIVILE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3343,10 +3327,8 @@ Pas d’évolution des emplois : 1 cadre A (ingénieur contractuel) responsable
 
 Ä ces effectifs entièrement dédiés à l’immobilier s’ajoutent les militaires, qui au sein des formations militaires de sécurité civile, assurent les tâches de casernement.
 
-### P176 POLICE NATIONALE
-
 <!-- tableau id=p092-t549 pages=92 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3444,10 +3426,8 @@ En ce qui concerne les crédits alloués à la police nationale (125 M€), hor
 
 - en crédits de paiement, 60,6 M€ sont destinés à financer une partie des restes à payer des opérations engagées antérieurement.
 
-### P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
-
 <!-- tableau id=p094-t619 pages=94 -->
-P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
+- **Titre** : P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3521,10 +3501,8 @@ Il est également prévu la construction de nouveaux centres d’examen qui s’
 
 Les crédits du PLF 2021 sont globalement stables par rapport à la LFI 2020. La variation n’intervient que lors de l’exécution qui est dépendante du bon avancement des travaux.
 
-### P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
-
 <!-- tableau id=p096-t347 pages=96 -->
-P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
+- **Titre** : P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3568,10 +3546,8 @@ En vertu du régime concordataire, l’État est propriétaire de 4 implantation
 
 Les 680 K€ d’AE récurrents chaque année correspondent à l’enveloppe nécessaire à la sécurité des biens et des personnes et à la pérennité de ce patrimoine historique. Ces actions contribuent au maintien de la valeur des biens.
 
-### P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
 <!-- tableau id=p097-t598 pages=97 -->
-P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
+- **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3626,10 +3602,8 @@ Les crédits d’investissement (titre 5) représentent 17,81 M€ en AE et 34,
 
 - AOT de la DGGN à Issy-les-Moulineaux, Crédits-bails immobilier des sites de Garance et de Levallois : 29,14 M€ en CP.
 
-### P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
-
 <!-- tableau id=p098-t686 pages=98 -->
-P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
+- **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3683,10 +3657,8 @@ Les crédits immobiliers portés par le programme 354 progressent AE (+ 32,4 %)
 
 Le programme 354 connaît une baisse de 52 ETP dédiés à l’immobilier entre 2019 et 2020. Ce solde s’explique principalement par une diminution du nombre d’emplois de catégorie C de 51. Celle-ci correspond à la poursuite des mesures d’externalisations des fonctions logistiques (dispositif EFLIR), consistant en une allocation de crédits de fonctionnement complémentaires pour appel à des prestations externalisées, en contrepartie de réduction d’emplois sur les fonctions logistiques et résidentielles.
 
-### P138 EMPLOI OUTRE-MER
-
 <!-- tableau id=p100-t353 pages=100 -->
-P138 EMPLOI OUTRE-MER
+- **Titre** : P138 EMPLOI OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3884,10 +3856,8 @@ Les projets relatifs au siège de l’établissement sont également à mention
 
 - le développement de ses propres projets, consistant à renouveler et par là même à rationaliser ses différents laboratoires comme la restructuration du bâtiment MONOD.
 
-### P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
-
 <!-- tableau id=p104-t635 pages=104 -->
-P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
+- **Titre** : P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4016,10 +3986,8 @@ Les mouvements intervenus en 2019 sur les comptes d'immobilisations inscrits au 
 
 Ainsi l'évolution constatée retrace la différence entre l'évaluation des biens reçue de la direction de l’immobilier de l’État et le montant préalablement inscrit dans les comptes.
 
-### P167 LIENS ENTRE LA NATION ET SON ARMÉE
-
 <!-- tableau id=p107-t521 pages=107 -->
-P167 LIENS ENTRE LA NATION ET SON ARMÉE
+- **Titre** : P167 LIENS ENTRE LA NATION ET SON ARMÉE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4060,10 +4028,8 @@ Le reste de la dotation a été employé aux travaux d’entretien dans les dép
 
 En outre, en 2019, 0,03 M€ en AE et en CP ont été alloués à l’ONAC-VG pour poursuivre les travaux du cimetière militaire d’Oran Petit-Lac, en Algérie. En 2020, cette enveloppe a été portée à 0,21 M€ pour achever ces travaux ainsi que pour conduire ceux du cimetière Bologhine d’Alger et la restauration du cimetière d’Alnif au Maroc.
 
-### P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
-
 <!-- tableau id=p108-t503 pages=108 -->
-P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
+- **Titre** : P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4133,10 +4099,8 @@ Concernant les investissements, la priorité est toujours donnée à la mise en 
 <!-- p. 110 -->
 <!-- entete-page: 110 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P178 PRÉPARATION ET EMPLOI DES FORCES
-
 <!-- tableau id=p110-t152 pages=110 -->
-P178 PRÉPARATION ET EMPLOI DES FORCES
+- **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4169,10 +4133,8 @@ Depuis le 1er janvier 2020, le programme 178 a repris d’une part, les dépense
 <!-- p. 111 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 111 DPT -->
 
-### P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p111-t152 pages=111 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4267,10 +4229,8 @@ Restaurer et valoriser le patrimoine immobilier historique
 
 Le ministère des Armées poursuit également ses actions destinées à valoriser son patrimoine qui comprend plusieurs lieux à forte valeur historique, notamment l’hôtel des Invalides et l’école militaire. Ces sites particuliers, présentant un intérêt historique et architectural majeur, sont régulièrement restaurés, pour certains dans le cadre du protocole « Culture-Défense »[4], et peuvent être mis à la disposition d’opérateurs privés pour l’organisation de divers événements contre le versement d’une redevance.
 
-### P146 ÉQUIPEMENT DES FORCES
-
 <!-- tableau id=p114-t572 pages=114 -->
-P146 ÉQUIPEMENT DES FORCES
+- **Titre** : P146 ÉQUIPEMENT DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4346,10 +4306,8 @@ Pour les prochaines années, le principal chantier dans le cadre de l’action 1
 <!-- p. 116 -->
 <!-- entete-page: 116 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P175 PATRIMOINES
-
 <!-- tableau id=p116-t152 pages=116 -->
-P175 PATRIMOINES
+- **Titre** : P175 PATRIMOINES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4485,10 +4443,8 @@ En 2020, l’établissement prévoit dans son budget rectificatif 80,5 M€ en 
 <!-- p. 120 -->
 <!-- entete-page: 120 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P131 CRÉATION
-
 <!-- tableau id=p120-t152 pages=120 -->
-P131 CRÉATION
+- **Titre** : P131 CRÉATION
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4555,10 +4511,8 @@ Ces travaux d’environ 4 M€ comprennent notamment :
 
 Par ailleurs, le marché de maîtrise d’œuvre du projet d’aménagement de la salle modulable de l’Opéra Bastille, mené par le cabinet Henning Larsen Architects, entame la phase d’avant-projet détaillé. Le chantier devrait s’étendre de 2022 à 2024.
 
-### P224 SOUTIEN AUX POLITIQUES DU MINISTÈRE DE LA CULTURE
-
 <!-- tableau id=p121-t506 pages=121 -->
-P224 SOUTIEN AUX POLITIQUES DU MINISTÈRE DE LA CULTURE
+- **Titre** : P224 SOUTIEN AUX POLITIQUES DU MINISTÈRE DE LA CULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4663,10 +4617,8 @@ Le programme 334 ne supporte que marginalement des dépenses immobilières. Les 
 <!-- p. 124 -->
 <!-- entete-page: 124 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P126 CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
-
 <!-- tableau id=p124-t152 pages=124 -->
-P126 CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
+- **Titre** : P126 CONSEIL ÉCONOMIQUE, SOCIAL ET ENVIRONNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4715,10 +4667,8 @@ Du fait des contraintes budgétaires depuis deux ans, les dépenses d’investis
 
 Les emplois dédiés à la fonction immobilière restent stables.
 
-### P164 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
-
 <!-- tableau id=p125-t213 pages=125 -->
-P164 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
+- **Titre** : P164 COUR DES COMPTES ET AUTRES JURIDICTIONS FINANCIÈRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4775,10 +4725,8 @@ Ces opérations seront achevées en 2021.
 
 Les dépenses immobilières 2019 se sont élevées à 10,27 M€ en CP soit une augmentation de 8,8 % par rapport aux dépenses enregistrées en 2018 (9,96 M€ de dépenses totales mais 9,44 M€ à périmètre constant, pour tenir compte de la suppression en 2019 du mécanisme des loyers budgétaires). Cette évolution résulte en partie du rythme de décaissement relatif aux opérations structurantes engagées. En effet, les paiements 2018 s’élevaient à 0,67  M€ s’agissant de l’entretien lourd et des travaux structurants contre 1,23 M€ en 2019. Le niveau d’engagement a été, quant à lui,  supérieur en 2019 de 13,77 M€ par rapport à 2018 en raison notamment de l'engagement pluriannuel de 2,3 M€ sur les marchés interministériels d'énergie et du réengagement de plusieurs baux immobiliers concernant les sièges des chambres régionales et territoriales des comptes d'Auvergne-Rhône-Alpes (réengagé sur sept ans pour un total de 6,3 M€), d'Antilles - Guyane (réengagé sur 9 ans pour un total de 3,8 M€) et de Corse (réengagé sur 3 ans pour un total de 0,7 M€).
 
-### P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
-
 <!-- tableau id=p126-t670 pages=126 -->
-P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
+- **Titre** : P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4850,10 +4798,8 @@ L’année 2021 sera principalement caractérisée par les travaux de réhabilit
 
 L’évolution des emplois et des crédits de masse salariale liés aux fonctions immobilières est relativement stable d’un exercice à l’autre.
 
-### P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p128-t339 pages=128 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4951,10 +4897,8 @@ Pour établir la comptabilisation des emplois, la méthode retenue consiste au r
 
 Les dépenses de personnel consacrées à la mise en œuvre de la politique immobilière au sein du programme 129 sont principalement circonscrites à l’action 10 « soutien » et 02 « coordination de la sécurité et de la défense » et sont relativement stables. Elles représentent environ 45 emplois, pour un budget de l’ordre de 2,5 M€.
 
-### P308 PROTECTION DES DROITS ET LIBERTÉS
-
 <!-- tableau id=p130-t677 pages=130 -->
-P308 PROTECTION DES DROITS ET LIBERTÉS
+- **Titre** : P308 PROTECTION DES DROITS ET LIBERTÉS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5010,10 +4954,8 @@ Le CSA
 
 Le CSA a renouvelé le bail pour les locaux qu’il occupe Tour Mirabeau le 1 er juillet 2019. Ce nouveau bail de 5 ans et 6 mois fermes permet de rester dans le plafond de 400 €/m² déjà budgété par le CSA.
 
-### P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
 <!-- tableau id=p132-t236 pages=132 -->
-P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
+- **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5025,10 +4967,8 @@ P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 Le programme 203 porte à la fois sur les infrastructures et sur les services de transport routiers, ferroviaires, fluviaux, portuaires, maritimes et aéroportuaires, sur la sécurité, la sûreté et la régulation des secteurs économiques concernés, à l’exception de la sécurité du transport maritime qui relève du programme 205 « affaires maritimes » et du secteur aérien qui fait l’objet du budget annexe « contrôle et exploitation aériens ». Ce programme fait appel aux financements de l’agence de financement des infrastructures de transport de France (AFITF) sous forme de fonds de concours.
 
-### P205 AFFAIRES MARITIMES
-
 <!-- tableau id=p132-t517 pages=132 -->
-P205 AFFAIRES MARITIMES
+- **Titre** : P205 AFFAIRES MARITIMES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5072,10 +5012,8 @@ Le programme 159 ne participe pas directement à la politique immobilière de l'
 <!-- p. 134 -->
 <!-- entete-page: 134 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P181 PRÉVENTION DES RISQUES
-
 <!-- tableau id=p134-t172 pages=134 -->
-P181 PRÉVENTION DES RISQUES
+- **Titre** : P181 PRÉVENTION DES RISQUES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5122,10 +5060,8 @@ Des échanges en ce sens ont déjà eu lieu avec les différents interlocuteurs 
 
 Le SCHAPI dispose d’un bâtiment à Toulouse (Météopôle), géré par Météo-France. Dans ce cadre, les consommations de fluides et la majorité des actions d’entretien du bâtiment du service font l’objet d’une convention d’hébergement entre le SCHAPI et Météo-France, signée et engagée pour une durée de 3 ans. La convention en cours couvre la période du 01/01/2018 au 31/12/2020. Celle-ci permet une prise en charge du bâtiment SCHAPI au sein des marchés passés par Météo-France pour l’entretien des bâtiments situés sur la Météopole. Le SCHAPI rembourse Météo-France selon les termes de la convention. Le SCHAPI gère en direct les travaux de maintenance propres au bâtiment.
 
-### P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
 <!-- tableau id=p135-t356 pages=135 -->
-P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
+- **Titre** : P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5179,10 +5115,8 @@ Le programme 197 contribue à la politique transversale à travers son opérateu
 <!-- p. 137 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique immobilière de l'État 137 DPT -->
 
-### P613 SOUTIEN AUX PRESTATIONS DE L'AVIATION CIVILE
-
 <!-- tableau id=p137-t152 pages=137 -->
-P613 SOUTIEN AUX PRESTATIONS DE L'AVIATION CIVILE
+- **Titre** : P613 SOUTIEN AUX PRESTATIONS DE L'AVIATION CIVILE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5217,10 +5151,8 @@ Cette action s'insère dans les orientations du plan stratégique 2016-2020 du S
 <!-- p. 138 -->
 <!-- entete-page: 138 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p138-t152 pages=138 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5283,10 +5215,8 @@ L’Autorité de la concurrence occupe 3 sites à Paris. Deux sites sont en loca
 
 Les effectifs sont stables et ne connaîtront pas d’évolution majeure.
 
-### P220 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
-
 <!-- tableau id=p139-t574 pages=139 -->
-P220 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
+- **Titre** : P220 STATISTIQUES ET ÉTUDES ÉCONOMIQUES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5374,10 +5304,8 @@ L’INSEE consacre tendanciellement 3 M€ à l’entretien de son parc immobil
 
 Plusieurs opérations en cours poursuivent la stratégie de rationalisation des surfaces occupées qui, initiée il y a plusieurs années déjà, fait qu’aujourd’hui la plupart des sites de l’INSEE sont partagés avec d’autres services de l’État. Ainsi, le personnel de l’établissement de Bordeaux s’installera au printemps 2022 dans un immeuble situé sur la rive droite de la Garonne, partagé avec le CSRH de la DGDDI, la délégation interrégionale du SG du ministère de la Justice, la mission nationale d’audit et de contrôle des organismes de sécurité sociale et un service de la police nationale. Les agents de la direction régionale de Besançon rejoindront dès l’année prochaine un site multi-occupant (site de Viotte) regroupant des services de la préfecture, de l’ARS ainsi que de la DGCCRF. La stratégie immobilière de l’INSEE vise également à faire diminuer la charge des loyers et donc le nombre de ses implantations dans le secteur du locatif. Dans cet objectif, l’INSEE a acquis en 2019 des locaux à Mayotte ; le Centre Statistique de Metz quittera ses locaux actuels pour rejoindre le site rénové de l’ancienne gare dans le courant de l’année 2021, tandis qu’une étude est lancée concernant l’établissement de Marseille.
 
-### P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
-
 <!-- tableau id=p141-t448 pages=141 -->
-P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
+- **Titre** : P156 GESTION FISCALE ET FINANCIÈRE DE L'ÉTAT ET DU SECTEUR PUBLIC LOCAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5466,10 +5394,8 @@ Le nombre d'emplois en charge de fonctions immobilières reste globalement stabl
 <!-- p. 144 -->
 <!-- entete-page: 144 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P218 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
-
 <!-- tableau id=p144-t152 pages=144 -->
-P218 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
+- **Titre** : P218 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5549,10 +5475,8 @@ Pour 2021, les crédits du PLF sont estimés à 102,5 M€ en AE et à 97,92 M
 
 Les effectifs sont stables et le repyramidage des emplois se poursuit, permettant la poursuite de la professionnalisation de la fonction immobilière.
 
-### P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- tableau id=p146-t236 pages=146 -->
-P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
+- **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5659,7 +5583,7 @@ Le budget rectificatif (BR) 2019 enregistre une baisse de 1,4 % des autorisatio
 - les dépenses d’investissement atteignent en AE 2 842 428 € et 2 856 000 € en CP. Elles sont en diminution par rapport au budget rectificatif 2019. En effet, elles prennent mieux en compte le rythme des décaissements afférents à la programmation immobilière observés ces dernières années, qui étaient marqués par une sous-exécution par rapport aux prévisions de décaissements.
 
 <!-- tableau id=p148-t704 pages=148 -->
-Au regard de ces mouvements, les dépenses inscrites au budget initial 2020 sont ventilées comme suit par nature :
+- **Titre** : Au regard de ces mouvements, les dépenses inscrites au budget initial 2020 sont ventilées comme suit par nature :
 
 | Enveloppe (en €) | BR 2019 › AE | BR 2019 › CP | BI 2020 › AE | BI 2020 › CP | Variation BI/BR › AE | Variation BI/BR › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5736,10 +5660,8 @@ Le SPSI de Mines Paris a fait l’objet d’un avis favorable de la tutelle en d
 
 Le SPSI présenté intègre des réflexions très structurantes avec 4 opérations impactantes : le projet « Grand Quartz » de restructuration et de densification du site historique du boulevard Saint Michel impliquant l’université Paris Sciences et Lettres, l’optimisation du site de Sophia Antipolis, la densification de celui de Fontainebleau et, enfin, la rationalisation des implantations d’Evry et de Palaiseau avec un projet de déménagement à Satory dans un immeuble du conseil départemental des Yvelines.
 
-### P723 OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
-
 <!-- tableau id=p150-t669 pages=150 -->
-P723 OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
+- **Titre** : P723 OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5779,10 +5701,8 @@ Le programme ne participe pas directement à la politique immobilière de l’É
 <!-- p. 152 -->
 <!-- entete-page: 152 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P348 RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS
-
 <!-- tableau id=p152-t152 pages=152 -->
-P348 RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS
+- **Titre** : P348 RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5818,7 +5738,7 @@ La DIE a par la suite expertisé ces dossiers afin de proposer le choix des cit�
 Après sélection des projets en CNIP, les programmes de travaux ont été rédigés par les différentes maîtrises d’ouvrage. La conformité de ces programmes de travaux est vérifiée par la DIE avant mise à disposition des crédits nécessaires à la poursuite des études. Ainsi, au 4 septembre 2020, 30 projets ont été validés par la DIE en phase programme et ont fait l’objet de mise à disposition des AE et CP correspondants.
 
 <!-- tableau id=p153-t555 pages=153 -->
-L'État d'avancement des projets est le suivant :
+- **Titre** : L'État d'avancement des projets est le suivant :
 
 | Projets | Labellisations | Programmes de travaux validés | Travaux immobiliers engagés |
 | --- | --- | --- | --- |
@@ -5847,10 +5767,8 @@ La DIE a maintenu et parfois renforcé, quand cela était nécessaire, l’accom
 
 La rénovation de la cité administrative de Rouen, dont les travaux ont débuté préalablement à la crise sanitaire, a été l'exemple le plus significatif. Des négociations avec l'entreprise titulaire du marché global de performance ont dû être menées afin d'adapter le calendrier de réalisation, de répartir les surcoûts liés à l'interruption de chantier et envisager également contractuellement les effets d'une nouvelle crise.
 
-### P166 JUSTICE JUDICIAIRE
-
 <!-- tableau id=p154-t628 pages=154 -->
-P166 JUSTICE JUDICIAIRE
+- **Titre** : P166 JUSTICE JUDICIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5982,10 +5900,8 @@ Les dépenses immobilières (travaux d’aménagement des bâtiments et acquisit
 
 - remplacement bouteilles azote serveurs : 8 000 € en AE / CP.
 
-### P107 ADMINISTRATION PÉNITENTIAIRE
-
 <!-- tableau id=p158-t415 pages=158 -->
-P107 ADMINISTRATION PÉNITENTIAIRE
+- **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6063,10 +5979,8 @@ Par ailleurs, l’école doit faire face à un afflux considérable d’élèves
 
 À cet effet, 4,3 M€ en CP ont été dépensés en 2019, notamment pour financer la construction d’un nouveau bâtiment d’hébergement. Ce projet de construction est piloté par l’agence publique pour l’immobilier de la justice (APIJ) et intégré dans l’action n° 1 du programme 107 dans la brique « immobilier du propriétaire » et non dans le budget de l’opérateur. En 2020, 26,6 M€ en AE et 4 M€ en CP sont prévus pour couvrir les dépenses liées à ce projet.
 
-### P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p160-t676 pages=160 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6116,10 +6030,8 @@ La DPJJ veille à ce que les nouvelles normes, liées à l’évolution de la r�
 
 Enfin, les conditions de santé et de sécurité au travail (SST) restent une préoccupation majeure et leur amélioration continue doit être un objectif permanent. Les directions interrégionales assurent une surveillance constante de l’état bâtimentaire de leurs locaux, notamment ceux accueillants du public (ERP), veillent à la mise à jour des contrôles obligatoires (amiante, radon) et effectuent sans délai les travaux qui s’imposent.
 
-### P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
-
 <!-- tableau id=p162-t359 pages=162 -->
-P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
+- **Titre** : P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6179,10 +6091,8 @@ Concernant les moyens humains du programme, le nombre des emplois de l'État en 
 <!-- p. 164 -->
 <!-- entete-page: 164 Politique immobilière de l'État DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-### P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
 <!-- tableau id=p164-t172 pages=164 -->
-P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
+- **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6290,10 +6200,8 @@ Parmi les opérations majeures en cours à Mayotte, on peut citer : l’extensi
 
 Par ailleurs, la construction de deux lycées en Nouvelle-Calédonie, dans le cadre de l’obligation légale correspondante (loi organique du 3 août 2009), est achevée. Les deux établissements ont été livrés après des ouvertures par tranches successives.
 
-### P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
 <!-- tableau id=p166-t569 pages=166 -->
-P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
+- **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7263,10 +7171,8 @@ Dans le contexte spatial mondial en pleine évolution, avec de nouveaux acteurs 
 
 Les dépenses immobilières réalisées sur ce programme le sont uniquement par l’opérateur de l’État, le Centre national d’études spatiales (CNES) qui est amené, dans le cadre des missions qui lui sont confiées, à acquérir, entretenir, rénover, rationaliser un patrimoine immobilier assez important et très spécialisé. Ces dépenses immobilières sont réalisées sur le budget de cet organisme, qui est alimenté en partie par une subvention pour charge de service public.
 
-### P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
-
 <!-- tableau id=p188-t680 pages=188 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7471,10 +7377,8 @@ L’article 39 de la loi n° 2015-994 du 17 août 2015 relative au dialogue soci
 
 Le programme ne supporte pas directement de dépenses immobilières. Ces dépenses sont exécutées par les opérateurs financés par le programme.
 
-### P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
-
 <!-- tableau id=p193-t491 pages=193 -->
-P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
+- **Titre** : P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7764,11 +7668,9 @@ En 2019, l’évolution à la hausse des surfaces du parc domanial s’explique 
 |  | 2018 | 46 933 323 | 291 524 | 5 073 024 | 6 100 189 | 58 398 060 |
 |  | 2019 | 46 915 552 | 285 540 | 5 267 647 | 7 018 967 | 59 487 707 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » =  « Travail » + « Santé Sport » + « Logement Ville ».
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
-
-*** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’État.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ».
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
+- **Note** : *** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’État.
 <!-- /tableau -->
 
 <!-- p. 202 -->
@@ -7930,7 +7832,7 @@ Les opérateurs de l’État occupent majoritairement des surfaces qui sont la p
 Les variations importantes constatées entre 2017 et 2018 sur le parc immobilier des opérateurs de l’État se justifient notamment par les importants travaux de fiabilisation des données dans Chorus RE-Fx, en particulier sur les parcs conséquents de l’ONF (office national des forêts) et de Pôle emploi.
 
 <!-- tableau id=p206-t446 pages=206-207 -->
-Les variations à la baisse constatées entre 2018 et 2019 concernent principalement le ministère de l’Éducation nationale et de l’Enseignement supérieur.
+- **Titre** : Les variations à la baisse constatées entre 2018 et 2019 concernent principalement le ministère de l’Éducation nationale et de l’Enseignement supérieur.
 
 | Ministère | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l'unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7994,11 +7896,9 @@ Les variations à la baisse constatées entre 2018 et 2019 concernent principale
 |  | 2018 | 19 551 488 | 5 779 792 | 2 294 027 | 3 567 860 | 31 193 167 |
 |  | 2019 | 19 336 769 | 5 659 746 | 2 176 349 | 3 429 564 | 30 602 427 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » =  « Travail » + « Santé Sport » + « Logement Ville »
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
-
-*** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
+- **Note** : *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
 <!-- /tableau -->
 
 <!-- p. 207 -->
@@ -8144,7 +8044,7 @@ Les surfaces occupées par les opérateurs de l'État sont majoritairement des b
 |  | 2018 | 19 551 488 | 5 779 792 | 2 294 027 | 3 567 860 | 31 193 167 |
 |  | 2019 | 19 336 769 | 5 659 746 | 2 176 349 | 3 429 564 | 30 602 427 |
 
-* À compter de 2019, les bâtiments d'enseignement ne sont plus inclus dans les locaux d'activités.
+- **Note** : * À compter de 2019, les bâtiments d'enseignement ne sont plus inclus dans les locaux d'activités.
 <!-- /tableau -->
 
 <!-- p. 211 -->
@@ -8239,7 +8139,7 @@ Le parc immobilier de type « bureau » est principalement occupé par le minist
 ### VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
 <!-- tableau id=p213-t168 pages=213-214 -->
-Plus du quart du parc immobilier de type « bureau » occupé par l’État est situé en Île-de-France (27 %).
+- **Titre** : Plus du quart du parc immobilier de type « bureau » occupé par l’État est situé en Île-de-France (27 %).
 
 | Région | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l'unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8396,11 +8296,9 @@ Le parc immobilier de type « bureau » est majoritairement occupé par les opé
 |  | 2018 | 1 053 149 | 1 318 155 | 163 818 | 1 262 830 | 3 797 952 |
 |  | 2019 | 1 049 081 | 1 356 145 | 167 801 | 1 262 265 | 3 835 291 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » =  « Travail » + « Santé Sport » + « Logement Ville ».
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
-
-*** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ».
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
+- **Note** : *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
 <!-- /tableau -->
 
 <!-- p. 215 -->
@@ -8504,9 +8402,8 @@ Depuis 2016, l’évolution à la hausse de la valeur du parc contrôlé par l�
 |  | 2018 | 55 411 723 684 | 9 801 564 710 | 65 213 288 394 |
 |  | 2019 | 55 822 693 371 | 9 893 260 965 | 65 715 954 336 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » =  « Travail » + « Santé Sport » + « Logement Ville ».
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ».
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
 <!-- /tableau -->
 
 <!-- p. 218 -->
@@ -8739,9 +8636,8 @@ A contrario, la valeur du parc de type « bureau » mis à la disposition de l�
 |  | 2018 | 20 696 560 293 | 6 420 398 777 | 27 116 959 070 |
 |  | 2019 | 21 333 926 362 | 6 488 634 192 | 27 822 560 554 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » =  « Travail » + « Santé Sport » + « Logement Ville ».
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ».
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
 <!-- /tableau -->
 
 <!-- p. 223 -->
@@ -9731,10 +9627,8 @@ Il convient de noter que dans le cadre de la nouvelle politique immobilière de 
 
 ### TABLEAU DE BORD IMMOBILIER
 
-### PRÉSENTATION DES INDICATEURS D’ACTIVITÉS ET DES SOURCES ASSOCIÉES
-
 <!-- tableau id=p252-t257 pages=252-253 -->
-PRÉSENTATION DES INDICATEURS D’ACTIVITÉS ET DES SOURCES ASSOCIÉES
+- **Titre** : PRÉSENTATION DES INDICATEURS D’ACTIVITÉS ET DES SOURCES ASSOCIÉES
 
 | Type | Catégorie | Libellé | Objectif | Périmètre | Périmètre | Donnée 1 |
 | --- | --- | --- | --- | --- | --- | --- |

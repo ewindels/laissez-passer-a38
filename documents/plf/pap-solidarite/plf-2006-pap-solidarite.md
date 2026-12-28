@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -131,18 +130,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Solidarité et intégration -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Solidarité et intégration -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | Ministre intéressé | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- |
@@ -158,12 +153,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Solidarité et intégration -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t129 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -211,12 +203,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Solidarité et intégration -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -262,7 +251,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 9 -->
 
 # Programme 177 :
 
@@ -270,16 +258,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -290,10 +275,8 @@ Autorisations d’engagement
 | Totaux |  | 1.660.963 | 1.009.090.822 | 1.010.751.785 | 12.200.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t400 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -306,14 +289,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -324,10 +304,8 @@ Autorisations d’engagement
 | Totaux | 1.660.963 | 865.213.122 | 866.874.085 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t330 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -340,12 +318,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -364,14 +339,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 13 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p013-t180 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p013-t180 pages=13 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -379,10 +352,9 @@ Dépenses fiscales dont l’objet principal contribue au programme
 | 140108 Exonération des intérêts des titres d’indemnisation remis aux Français rapatriés d’outre-mer | _ | _ | _ |
 <!-- /tableau -->
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p013-t324 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p013-t324 pages=13 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -405,14 +377,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 14 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p014-t222 pages=14 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -435,7 +404,6 @@ Action n°04 (17,59%)
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 15 -->
 
 ### Présentation du programme
 
@@ -471,7 +439,6 @@ Le programme se décline en un budget opérationnel de programme (BOP) central e
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 16 -->
 
 ###### Structuration en actions
 
@@ -517,7 +484,6 @@ PARADS et PAEJ sont des éléments du programme 18 du plan de cohésion sociale,
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 17 -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -531,10 +497,8 @@ Choix de l’indicateur n° 1 : les PARADS visant à améliorer le fonctionnemen
 
 Choix de l’indicateur n° 2 : Les PARADS ayant pour objectif de créer ou de développer le traitement en réseau des demandes des personnes en difficulté, l’indicateur cherche à mesurer la capacité du dispositif à limiter le nombre de démarches des usagers.
 
-###### Indicateur n° 1 : Nombre de PARADS comportant au moins trois partenaires et s’appuyant sur l’expérience des usagers
-
 <!-- tableau id=p017-t553 pages=17 -->
-Indicateur n° 1 : Nombre de PARADS comportant au moins trois partenaires et s’appuyant sur l’expérience des usagers
+- **Titre** : Indicateur n° 1 : Nombre de PARADS comportant au moins trois partenaires et s’appuyant sur l’expérience des usagers
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -547,10 +511,8 @@ Indicateur faisant l’objet d’un suivi dans le cadre des Budgets Opérationne
 
 ###### Source des données : DGAS.
 
-###### Indicateur n° 2 : Taux de satisfaction des usagers sur le caractère de guichet unique des PARADS
-
 <!-- tableau id=p017-t690 pages=17 -->
-Indicateur n° 2 : Taux de satisfaction des usagers sur le caractère de guichet unique des PARADS
+- **Titre** : Indicateur n° 2 : Taux de satisfaction des usagers sur le caractère de guichet unique des PARADS
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -559,7 +521,6 @@ Indicateur n° 2 : Taux de satisfaction des usagers sur le caractère de guichet
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 18 -->
 
 ###### Précisions méthodologiques :
 
@@ -611,7 +572,6 @@ La mise en œuvre de ces différents dispositifs est majoritairement confiée à
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 19 -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -625,10 +585,8 @@ Choix des indicateurs 1 et 2 : Les indicateurs ont pour objet de mesurer l’eff
 
 Choix de l’indicateur 3 : Afin de conforter et d’apporter une certaine fluidité dans les dispositifs d’hébergement, il est primordial que les personnes hébergées puissent accéder à un logement ordinaire, voire adapté comme les maisons-relais-pensions de famille. La loi de cohésion sociale a acté l’accès prioritaire aux logements sociaux donné aux personnes sortant d’hébergement.
 
-###### Indicateur n° 1 : Taux de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé (ASI et accompagnement social dans SIAE) accédant à une insertion professionnelle (emploi et formation).
-
 <!-- tableau id=p019-t588 pages=19 -->
-Indicateur n° 1 : Taux de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé (ASI et accompagnement social dans SIAE) accédant à une insertion professionnelle (emploi et formation).
+- **Titre** : Indicateur n° 1 : Taux de personnes ayant bénéficié d’une mesure d’accompagnement social renforcé (ASI et accompagnement social dans SIAE) accédant à une insertion professionnelle (emploi et formation).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -643,12 +601,9 @@ Source des données : Enquête annuelle de la DGAS.
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 20 -->
-
-###### Indicateur n° 2 : Taux de personnes sorties d’une mesure d’accompagnement social renforcé (ASI et accompagnement social dans SIAE) et bénéficiant d’une meilleure insertion sociale (logement, santé, accès aux droits)
 
 <!-- tableau id=p020-t107 pages=20 -->
-Indicateur n° 2 : Taux de personnes sorties d’une mesure d’accompagnement social renforcé (ASI et accompagnement social dans SIAE) et bénéficiant d’une meilleure insertion sociale (logement, santé, accès aux droits)
+- **Titre** : Indicateur n° 2 : Taux de personnes sorties d’une mesure d’accompagnement social renforcé (ASI et accompagnement social dans SIAE) et bénéficiant d’une meilleure insertion sociale (logement, santé, accès aux droits)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +616,8 @@ Pourcentage de personnes ayant bénéficié d’une prise en charge d’accompag
 
 Source des données : Enquête annuelle de la DGAS.
 
-###### Indicateur n° 3 : Taux de sortie des personnes accueillies en hébergement vers le logement.
-
 <!-- tableau id=p020-t244 pages=20 -->
-Indicateur n° 3 : Taux de sortie des personnes accueillies en hébergement vers le logement.
+- **Titre** : Indicateur n° 3 : Taux de sortie des personnes accueillies en hébergement vers le logement.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -689,10 +642,8 @@ Choix de l’indicateur n° 1 : L’accueil téléphonique 115 peut, voire doit 
 
 Choix de l’indicateur n° 2 : Le développement du dispositif maisons relais-pensions de famille tel que figurant dans le programme 14 du Plan de cohésion sociale va permettre d’optimiser le ciblage des populations les plus directement visées sur un territoire donné. Le dispositif vise à mesurer l’adéquation entre l’offre de maisons relais et les publics potentiels.
 
-###### Indicateur n° 1 : Nombre de personnes hébergées grâce au 115
-
 <!-- tableau id=p020-t680 pages=20 -->
-Indicateur n° 1 : Nombre de personnes hébergées grâce au 115
+- **Titre** : Indicateur n° 1 : Nombre de personnes hébergées grâce au 115
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -706,12 +657,9 @@ Indicateur n° 1 : Nombre de personnes hébergées grâce au 115
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 21 -->
-
-###### Indicateur n° 2 : Taux de dispersion des maisons relais-pensions de famille
 
 <!-- tableau id=p021-t097 pages=21 -->
-Indicateur n° 2 : Taux de dispersion des maisons relais-pensions de famille
+- **Titre** : Indicateur n° 2 : Taux de dispersion des maisons relais-pensions de famille
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -734,10 +682,8 @@ Choix de l’objectif : Il convient de s’assurer que la prise en charge des pe
 
 Choix de l’indicateur : Le choix de l’indicateur fait suite aux travaux engagés par la DGAS sur un référentiel Accueil-hébergement-insertion et au rapport IGAS-IGF sur les CHRS.
 
-###### Indicateur n° 1 : Coût moyen de la prise en charge d’une personne hébergée dans un centre d’hébergement d’insertion par type de prestation : hébergement d’insertion; hébergement d’urgence.
-
 <!-- tableau id=p021-t376 pages=21 -->
-Indicateur n° 1 : Coût moyen de la prise en charge d’une personne hébergée dans un centre d’hébergement d’insertion par type de prestation : hébergement d’insertion; hébergement d’urgence.
+- **Titre** : Indicateur n° 1 : Coût moyen de la prise en charge d’une personne hébergée dans un centre d’hébergement d’insertion par type de prestation : hébergement d’insertion; hébergement d’urgence.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -768,7 +714,6 @@ Par ailleurs, la DGAS encourage le développement de travaux d’observation soc
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 22 -->
 
 Elle pilote le programme 18 du plan de cohésion sociale “ Restaurer le lien social ” et notamment la conclusion des chartes territoriales de la cohésion sociale. Elle crée et organise les diplômes du travail social et est à ce titre responsable de la qualification des professionnels qui interviennent auprès des personnes en situation de fragilité : personnes exclues, en situation de maltraitance ou de perte d'autonomie, handicapées ou inadaptées.
 
@@ -792,7 +737,6 @@ Choix de l’objectif : La mobilisation des acteurs et la mise en cohérence des
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 23 -->
 
 Choix de l’indicateur n° 1 : L’indicateur vise à mesurer les actions menées dans une approche  transversale de la lutte contre l’exclusion par les différents ministères.
 
@@ -800,10 +744,8 @@ Choix de l’indicateur n° 2 : Afin de favoriser l’émergence d’une observa
 
 Choix de l’indicateur n° 3 : les chartes territoriales de la cohésion sociale doivent s’appuyer sur plusieurs des thématiques contribuant à la cohésion sociale : logement, emploi, insertion, accès aux droits, à la culture, accès aux soins, accompagnement éducatif (…) et définir la manière d'agir ensemble pour élaborer un projet de territoire. Elles doivent prévoir outre l'implication de l’Etat et des collectivités locales, celle des acteurs locaux : associations, partenaires sociaux et monde économique et favoriser la participation des personnes qui connaissent des difficultés d'insertion sociale. C’est pourquoi, il apparaît pertinent de mesurer le nombre de chartes qui répondent à ces orientations.
 
-###### Indicateur n° 1 : Nombre de travaux coordonnés ou animés par la DGAS, concernant la situation des populations vulnérables et mis en oeuvre par les ministères sectoriels
-
 <!-- tableau id=p023-t269 pages=23 -->
-Indicateur n° 1 : Nombre de travaux coordonnés ou animés par la DGAS, concernant la situation des populations vulnérables et mis en oeuvre par les ministères sectoriels
+- **Titre** : Indicateur n° 1 : Nombre de travaux coordonnés ou animés par la DGAS, concernant la situation des populations vulnérables et mis en oeuvre par les ministères sectoriels
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -816,10 +758,8 @@ Indicateur n° 1 : Nombre de travaux coordonnés ou animés par la DGAS, concern
 
 ###### Sources des données : DGAS.
 
-###### Indicateur n° 2 : Nombre de régions dotées d’un programme de travail concerté entre les différents partenaires des plates- formes régionales de coordination de l’observation sociale, constituées à minima de quatre collèges (services de l’Etat, collectivités locales, organismes de protection sociale, associations)
-
 <!-- tableau id=p023-t416 pages=23 -->
-Indicateur n° 2 : Nombre de régions dotées d’un programme de travail concerté entre les différents partenaires des plates- formes régionales de coordination de l’observation sociale, constituées à minima de quatre collèges (services de l’Etat, collectivités locales, organismes de protection sociale, associations)
+- **Titre** : Indicateur n° 2 : Nombre de régions dotées d’un programme de travail concerté entre les différents partenaires des plates- formes régionales de coordination de l’observation sociale, constituées à minima de quatre collèges (services de l’Etat, collectivités locales, organismes de protection sociale, associations)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -832,10 +772,8 @@ Remontée annuelle via les Directions Régionales des Affaires Sanitaires et Soc
 
 ###### Source des données : DGAS/DREES/DRASS.
 
-###### Indicateur n° 3 : Nombre de chartes territoriales de cohésion sociale adoptées portant sur au moins 2 des 3 piliers du plan de cohésion sociale et avec au moins 3 partenaires (collectivité et Etat, autre)
-
 <!-- tableau id=p023-t573 pages=23 -->
-Indicateur n° 3 : Nombre de chartes territoriales de cohésion sociale adoptées portant sur au moins 2 des 3 piliers du plan de cohésion sociale et avec au moins 3 partenaires (collectivité et Etat, autre)
+- **Titre** : Indicateur n° 3 : Nombre de chartes territoriales de cohésion sociale adoptées portant sur au moins 2 des 3 piliers du plan de cohésion sociale et avec au moins 3 partenaires (collectivité et Etat, autre)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -854,7 +792,6 @@ La lutte contre l’exclusion repose en partie sur le travail de proximité des 
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 24 -->
 
 Choix de l’indicateur : L’indicateur  permet de rendre compte du développement de la qualité de l’intervention des associations en mesurant les efforts réalisés pour la formation des bénévoles et l’amélioration de la participation des usagers. La formation des bénévoles et la possibilité qui leur est offerte par la loi du 17 janvier 2002 de faire prendre en compte le temps de bénévolat dans une démarche de validation des acquis de l’expérience sont un élément fort pour améliorer le service rendu aux usagers et ouvrent des perspectives de qualification susceptibles de déboucher sur un emploi notamment dans les métiers du travail social. La participation des usagers à la définition, à la conduite et à l’évaluation des actions mises en œuvre à leur intention est une caractéristique forte de l’action des associations dont le développement doit être encouragé par les pouvoirs publics. C’est par ailleurs un gage de qualité des interventions.
 
@@ -882,16 +819,13 @@ L’un des principaux enjeux pour l’avenir dans le champ des formations social
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 25 -->
 
 Il appartient à l'Etat, dans le cadre des diplômes de travail social qu'il crée et organise, de déterminer les compétences professionnelles nécessaires à l'exercice des métiers du travail social et de garantir ainsi une qualification adaptée à la prise en charge et à l'accompagnement de personnes en situation de fragilité.
 
 Choix de l’indicateur n°1 : Cet indicateur doit permettre de vérifier la pertinence de l’action de l’Etat en matière de certification en s’assurant que les professionnels diplômés permettent de répondre qualitativement aux besoins.
 
-###### Indicateur n° 1 : Taux d’insertion professionnelle des diplômés de travail social dans un emploi correspondant au métier ciblé par le diplôme
-
 <!-- tableau id=p025-t180 pages=25 -->
-Indicateur n° 1 : Taux d’insertion professionnelle des diplômés de travail social dans un emploi correspondant au métier ciblé par le diplôme
+- **Titre** : Indicateur n° 1 : Taux d’insertion professionnelle des diplômés de travail social dans un emploi correspondant au métier ciblé par le diplôme
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -928,7 +862,6 @@ Les anciens harkis et membres des formations supplétives ont particulièrement 
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 26 -->
 
 - Principaux moyens d’intervention : - l’allocation de reconnaissance, revalorisée en 2004, et dont les dispositions ont été améliorées par la loi du 23 février 2005, assure maintenant des revenus réguliers pour tous les anciens supplétifs et leurs conjoints survivants. - le maintien pendant 5 ans des mesures d’aide au logement (aide à l’accession à la propriété, aide à l’amélioration de l’habitat, aide à la résorption du surendettement immobilier) issues de la loi du 11 juin 1994 mettra cette population à un niveau au moins égal à la moyenne des Français en permettant d’améliorer leurs conditions de logement et de désendetter les familles encore en difficulté. - pour ce qui concerne l’emploi des enfants, les préfectures, en liaison avec les services de l’Office national des anciens combattants (ONAC), les “ groupes départementaux de suivi ” et les “ cellules inter-services de l’État dans les départements ” ont organisé le recensement des demandeurs d’emploi et mobilisent les dispositifs de droit commun et les acteurs locaux sur ce thème.
 
@@ -954,10 +887,8 @@ Les crédits inscrits au titre du financement des allocations de reconnaissance 
 
 Ces 700 dossiers doivent donner lieu à l’élaboration par les rapatriés de plans d’apurement des dettes qui doivent être mis en œuvre avec l’aide des préfectures et des trésoreries générales et bénéficier d’une aide de l’Etat, après validation par la CNAIR ; la prévision de clôture de cette dernière action doit intervenir début 2007.
 
-###### Indicateur n° 1 : Taux cumulé de traitement des plans d’apurement par la Commission nationale d’aide au désendettement des rapatriés réinstallés dans une profession non-salariée (CNAIR)
-
 <!-- tableau id=p026-t556 pages=26 -->
-Indicateur n° 1 : Taux cumulé de traitement des plans d’apurement par la Commission nationale d’aide au désendettement des rapatriés réinstallés dans une profession non-salariée (CNAIR)
+- **Titre** : Indicateur n° 1 : Taux cumulé de traitement des plans d’apurement par la Commission nationale d’aide au désendettement des rapatriés réinstallés dans une profession non-salariée (CNAIR)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -974,7 +905,6 @@ L’objectif est de régler l’ensemble des plans d’apurement d’ici début 
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 27 -->
 
 ###### Objectif n° 9 (du point de vue du citoyen) : Matérialiser la reconnaissance de la Nation à l’égard des harkis et membres des formations supplétives.
 
@@ -984,10 +914,8 @@ Les bénéficiaires de l’allocation de reconnaissance devront à partir du 1er
 
 Les bénéficiaires de l’allocation de reconnaissance auront tous effectué leur choix au 1er  octobre 2005, à l’exception de quelques nouveaux entrants qui n’auraient pas encore atteint l’âge requis pour bénéficier de la mesure.
 
-###### Indicateur n° 1 : Suivi de la mise en oeuvre des mesures de reconnaissance (article 6 de la loi portant reconnaissance de la Nation et contribution nationale en faveur des rapatriés).
-
 <!-- tableau id=p027-t286 pages=27 -->
-Indicateur n° 1 : Suivi de la mise en oeuvre des mesures de reconnaissance (article 6 de la loi portant reconnaissance de la Nation et contribution nationale en faveur des rapatriés).
+- **Titre** : Indicateur n° 1 : Suivi de la mise en oeuvre des mesures de reconnaissance (article 6 de la loi portant reconnaissance de la Nation et contribution nationale en faveur des rapatriés).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,10 +934,8 @@ La complexité des situations vécues, l'urgence des réponses à apporter impos
 
 L’indicateur retenu a pour finalité de mesurer l’écart entre la population cible et la population qui a réellement retrouvé un emploi.
 
-###### Indicateur n° 1 : Pourcentage de personnes inscrites dans le dispositif qui bénéficient d’un retour vers l’emploi
-
 <!-- tableau id=p027-t501 pages=27 -->
-Indicateur n° 1 : Pourcentage de personnes inscrites dans le dispositif qui bénéficient d’un retour vers l’emploi
+- **Titre** : Indicateur n° 1 : Pourcentage de personnes inscrites dans le dispositif qui bénéficient d’un retour vers l’emploi
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,16 +944,13 @@ Indicateur n° 1 : Pourcentage de personnes inscrites dans le dispositif qui bé
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 28 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p028-t240 pages=28 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +974,8 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 
 ##### Action n° 01 : Prévention de l’exclusion
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p028-t637 pages=28 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1064,7 +985,6 @@ Crédits demandés pour 2006
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 29 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1108,7 +1028,6 @@ Les crédits inscrits en loi de finances bénéficient annuellement de crédits 
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 30 -->
 
 Les PAEJ offrent aux jeunes en difficulté des lieux d’accueil, d’écoute, de soutien, et de médiation. Le financement de l’État est décisif : il joue un rôle de levier en entraînant des cofinancements des collectivités locales et des organismes de protection sociale. La part de l’État est en moyenne du tiers du budget moyen d’un PAEJ qui est évalué à 108 000 €. 174 PAEJ existaient fin 2004 répartis sur 64 départements. 100 points nouveaux (ou antennes) ont été créés en 2005 pour un coût total de 2,9 M€. C’est au total 10,1 M€ qui sont consacrés aux PAEJ sur un montant “ actions jeunes ” évalué à 14,55 M€ en 2006. D’autres actions sont financées en faveur des jeunes au plan local pour un montant de 4,45M€.
 
@@ -1127,10 +1046,8 @@ Les PAEJ offrent aux jeunes en difficulté des lieux d’accueil, d’écoute, d
 
 ##### Action n° 02 : Actions en faveur des plus vulnérables
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p030-t438 pages=30 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1143,7 +1060,7 @@ Crédits demandés pour 2006
 ##### DÉPENSES D’INTERVENTION
 
 <!-- tableau id=p030-t603 pages=30 -->
-Les interventions financées par cette action sont les suivantes :
+- **Titre** : Les interventions financées par cette action sont les suivantes :
 
 | En millions d’euros Dispositifs d’intervention AE = CP | Titre 6 – catégorie 1 | Titre 6 – catégorie 3 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- | --- |
@@ -1159,7 +1076,6 @@ Les interventions financées par cette action sont les suivantes :
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 31 -->
 
 <!-- tableau id=p031-t092 pages=31 -->
 | En millions d’euros Dispositifs d’intervention › AE <> CP | Titre 6 – catégorie 3 › AE | Titre 6 – catégorie 3 › CP | Titre 6 – catégorie 4 › AE | Titre 6 – catégorie 4 › CP | Total › AE | Total › CP |
@@ -1197,7 +1113,6 @@ L’objectif poursuivi par ce dispositif est d’offrir un accompagnement social
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 32 -->
 
 Au cours de l’année 2004, 75 000 personnes ont bénéficié d’une mesure ASI pour une durée moyenne de 4 à 6 mois. La demande présentée en projet de loi de finances 2006 permettra de reconduire l’activité 2004 pour un coût moyen d’une mesure pratiquée sur 6 mois et par bénéficiaire de 732 €.
 
@@ -1211,10 +1126,8 @@ Les dispositifs relatifs à la prévention de la prostitution (6,53M€), l’ai
 
 ##### Action n° 03 : Conduite et animation de la politique de lutte contre l’exclusion
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p032-t409 pages=32 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1231,7 +1144,7 @@ Il est prévu une subvention pour charges de service public à l’Institut de f
 ##### DÉPENSES D’INTERVENTION
 
 <!-- tableau id=p032-t665 pages=32 -->
-L’action n°03 concerne des crédits qui ont pour objet de financer :
+- **Titre** : L’action n°03 concerne des crédits qui ont pour objet de financer :
 
 | En millions d’euros Dispositifs d’intervention AE = CP | Titre 6 – catégorie 3 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -1242,7 +1155,6 @@ L’action n°03 concerne des crédits qui ont pour objet de financer :
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 33 -->
 
 Ces dépenses concernent :
 
@@ -1254,10 +1166,8 @@ Ces dépenses concernent :
 
 ##### Action n° 04 : Rapatriés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p033-t356 pages=33 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1287,7 +1197,6 @@ Au 31 juillet 2005, le nombre de dossiers des rapatriés réinstallés reconnus 
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 34 -->
 
 En supposant le même taux de rejet, il resterait sur les 542 plans non encore examinés, 412 plans qui pourraient bénéficier d’une aide de l’État d’environ 75 000 € (moyenne du montant de l’aide de l’État depuis la mise en place du dispositif).
 
@@ -1313,10 +1222,8 @@ La loi prévoit que le règlement des sommes sera échelonné sur plusieurs ann�
 
 L’ANIFOM est chargée pour l’article 12 de la loi du 23 février 2005 de rembourser aux rapatriés réinstallés les prélèvements effectués sur les prêts de réinstallation. Le montant des remboursements devrait avoisiner 61,8 M€ pour environ 17.880 dossiers de bénéficiaires qui se seront fait connaître.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p034-t466 pages=34 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1324,21 +1231,18 @@ L’ANIFOM est chargée pour l’article 12 de la loi du 23 février 2005 de rem
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 1.010.751.785 |  | 1.010.720.000 | 31.785 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 35 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p035-t241 pages=35 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1353,7 +1257,6 @@ Le montant demandé en 2006 correspond à la reconduction de la subvention allou
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 36 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1385,12 +1288,9 @@ Rapatriés
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 177 : Politiques en faveur de l’inclusion sociale -->
-<!-- pied-page: 37 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p037-t133 pages=37 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1422,7 +1322,6 @@ Le personnel de la mission interministérielle aux rapatriés est imputé sur l�
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 39 -->
 
 # Programme 104 :
 
@@ -1430,16 +1329,13 @@ Le personnel de la mission interministérielle aux rapatriés est imputé sur l�
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 40 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p040-t244 pages=40 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1450,10 +1346,8 @@ Autorisations d’engagement
 | Totaux |  | 5.787.049 | 44.046.807 | 511.128.871 | 560.962.727 | 3.968.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p040-t416 pages=40 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1466,14 +1360,11 @@ Crédits de paiement
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 41 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p041-t174 pages=41 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -1484,10 +1375,8 @@ Autorisations d’engagement
 | Totaux | 6.955.000 | 42.544.916 | 516.992.625 | 566.492.541 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p041-t346 pages=41 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -1500,12 +1389,9 @@ Crédits de paiement
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 42 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p042-t131 pages=42 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1530,14 +1416,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 43 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p043-t222 pages=43 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1560,7 +1443,6 @@ Action n°05 (1,91%)
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 44 -->
 
 ### Présentation du programme
 
@@ -1608,7 +1490,6 @@ Les acteurs participant à ce programme sont :
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 45 -->
 
 er
 
@@ -1668,19 +1549,18 @@ c) mise en œuvre : services de la main-d’œuvre étrangère - SMOE- des direc
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 46 -->
 
 <!-- tableau id=p046-t091 pages=46 -->
-d) nombre d’autorisations délivrées :
+- **Titre** : d) nombre d’autorisations délivrées :
 
 |  | Travailleurs permanents › Introductions | Travailleurs permanents › Changements de statut | Temporaires | Saisonniers |
 | --- | --- | --- | --- | --- |
 | 2002 | 3.896 | 3.573 | 9.822 | 13.543 |
 | 2003 | 3.224 | 3.266 | 10.138 | 14.566 |
 | 2004 | 3.053 | 3.687 | 9.950 | 15.743 |
-<!-- /tableau -->
 
-Notes : Temporaires = Détenteurs d’une autorisation de travail inférieure à un an. Changement de statut = Étrangers résidant régulièrement en France à un autre titre, obtenant une autorisation de travail.
+- **Note** : Temporaires = Détenteurs d’une autorisation de travail inférieure à un an. Changement de statut = Étrangers résidant régulièrement en France à un autre titre, obtenant une autorisation de travail.
+<!-- /tableau -->
 
 e) principales actions à conduire :
 
@@ -1748,7 +1628,6 @@ L’Agence nationale de l’accueil des étrangers et des migrations (ANAEM) qui
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 47 -->
 
 ###### Présentation du contenu de l’action
 
@@ -1806,7 +1685,6 @@ e) actions à conduire :
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 48 -->
 
 ###### Opérateurs participant à la mise en œuvre de l’action :
 
@@ -1864,7 +1742,6 @@ e) principales actions à conduire :
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 49 -->
 
 ###### 3. Promotion sociale et professionnelle
 
@@ -1920,7 +1797,6 @@ II. - La demande d’asile a connu, au cours des dernières années, une croissa
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 50 -->
 
 Trois indicateurs seront associés à cet objectif : 1) l’évolution du pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure, 2) la proportion de demandeurs d’asile qui sont hébergés en CADA  par rapport à l’ensemble des demandeurs d’asile hébergés au titre de l’aide sociale de l’État, 3) la réduction de l’écart à la moyenne nationale du taux régional d’hébergement des demandeurs d’asile primo arrivants le plus faible.
 
@@ -1938,10 +1814,8 @@ Trois objectifs majeurs portent sur :
 
 L’immigration “ de travail ” et le regroupement familial représentent une part importante des entrées régulières d’étrangers en France. Les décisions sur les demandes d’autorisation sont prises par les préfets. Les recours hiérarchiques (auprès du ministre) - en 2004, 1.260 pour les refus d’autorisations de travail et 1.160 pour ceux portant sur le regroupement familial - sont instruits au niveau central par la Direction de la population et des migrations. Les recours qui n’ont pas fait l’objet d’une réponse explicite sont considérés comme rejetés implicitement. Une démarche qualité a été menée et un système informatique de gestion sera mis en place en 2005-2006 pour augmenter le taux de réponse effective aux usagers.
 
-###### Indicateur n° 1 : Nombre de réponses par agent aux recours hiérarchiques intervenus dans l’année.
-
 <!-- tableau id=p050-t558 pages=50 -->
-Indicateur n° 1 : Nombre de réponses par agent aux recours hiérarchiques intervenus dans l’année.
+- **Titre** : Indicateur n° 1 : Nombre de réponses par agent aux recours hiérarchiques intervenus dans l’année.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1960,7 +1834,6 @@ La prise en charge sociale des demandeurs d’asile, que l’Etat est tenu d’a
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 51 -->
 
 Il convient donc d’augmenter le pourcentage d’hébergement en CADA tout en assurant une répartition équilibrée des prises en charges en CADA sur l’ensemble du territoire.
 
@@ -1980,10 +1853,8 @@ L’indicateur n° 2 rend compte de l’évolution de la qualité de la prise en
 
 L’indicateur n° 3 traduit l'effort de création de places de CADA et les orientations relatives à leur implantation géographique rapportées à la répartition des flux entrants. Il montre qu'en 2004, le nombre de créations de places de la région la moins dotée (il s'agit en 2003 et 2004 de la région Ile de France) au regard des entrées a crû moins vite que ces flux d'arrivée. Pour traduire la réalité de la situation, l'indicateur devra cependant  prendre en compte l’impact des transferts de demandeurs entre les régions par le dispositif national d'accueil (DNA) qui organise la solidarité nationale. Les données nécessaires à cette amélioration de l'indicateur seront construites en 2006.
 
-###### Indicateur n° 1 : Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure.
-
 <!-- tableau id=p051-t456 pages=51 -->
-Indicateur n° 1 : Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure.
+- **Titre** : Indicateur n° 1 : Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1996,10 +1867,8 @@ Le taux est apprécié sur la population présente au 31 décembre de l’année
 
 Sources des données : OFPRA,  CRR, ANAEM et DRASS. Production annuelle.
 
-###### Indicateur n° 2 : Proportion des demandeurs d’asile hébergés en CADA sur la totalité des personnes en cours de procédure hébergées dans un dispositif pour demandeurs d’asile financé par l’Etat.
-
 <!-- tableau id=p051-t592 pages=51 -->
-Indicateur n° 2 : Proportion des demandeurs d’asile hébergés en CADA sur la totalité des personnes en cours de procédure hébergées dans un dispositif pour demandeurs d’asile financé par l’Etat.
+- **Titre** : Indicateur n° 2 : Proportion des demandeurs d’asile hébergés en CADA sur la totalité des personnes en cours de procédure hébergées dans un dispositif pour demandeurs d’asile financé par l’Etat.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2008,16 +1877,13 @@ Indicateur n° 2 : Proportion des demandeurs d’asile hébergés en CADA sur la
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 52 -->
 
 ###### Précisions méthodologiques :
 
 L’appréciation de cet indicateur doit se fonder sur l’analyse de l’évolution de chacun des éléments qui le composent : il traduit une amélioration de la qualité de la prise en charge si l’augmentation du taux est lié à l’accroissement du numérateur (nombre de demandeurs d’asile accueillis en CADA). Par contre, une amélioration liée à la baisse du dénominateur peut tenir à deux phénomènes, soit une diminution du besoin global d’hébergement, ce qui est positif, soit une insuffisance de moyens pour assurer l’hébergement complémentaire en structures d’urgence.
 
-###### Indicateur n° 3 : Ecart à la moyenne nationale du taux d’équipement en places de CADA de la région ayant le plus de difficultés à assurer l’hébergement des demandeurs d’asile nouveaux arrivants.
-
 <!-- tableau id=p052-t190 pages=52 -->
-Indicateur n° 3 : Ecart à la moyenne nationale du taux d’équipement en places de CADA de la région ayant le plus de difficultés à assurer l’hébergement des demandeurs d’asile nouveaux arrivants.
+- **Titre** : Indicateur n° 3 : Ecart à la moyenne nationale du taux d’équipement en places de CADA de la région ayant le plus de difficultés à assurer l’hébergement des demandeurs d’asile nouveaux arrivants.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2040,10 +1906,8 @@ La principale innovation dans la politique de l’accueil est, depuis juillet 20
 
 La réalisation de l’objectif implique la participation, aux côtés de la DPM, des opérateurs : “ Agence nationale de l’accueil des étrangers et des migrations ” (ANAEM) et : “ Fonds d’action et de soutien pour l’intégration et la lutte contre les discriminations ” (FASILD).
 
-###### Indicateur n° 1 : Taux de primo-arrivants bénéficiaires de l’accueil suivant la formation civique.
-
 <!-- tableau id=p052-t573 pages=52 -->
-Indicateur n° 1 : Taux de primo-arrivants bénéficiaires de l’accueil suivant la formation civique.
+- **Titre** : Indicateur n° 1 : Taux de primo-arrivants bénéficiaires de l’accueil suivant la formation civique.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2062,7 +1926,6 @@ Les données pour l’établissement de l’indicateur seront disponibles dans l
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 53 -->
 
 De ce fait, le pourcentage inscrit dans le tableau en colonne 2004 est une évaluation qui devrait être remplacée par une donnée basée sur des statistiques fiabilisées, après extension du SPA à l’ensemble du territoire métropolitain, début 2006, et passation de marchés coïncidant avec l’année civile à l’horizon 2008.  On doit par ailleurs prendre en considération le fait que tous les étrangers reçus sur les plates formes d’accueil ne sont pas signataires du contrat d’accueil et d’intégration ou que certains sont convoqués plusieurs fois avant de se rendre en formation.
 
@@ -2074,10 +1937,8 @@ La maîtrise du français est une condition majeure de la réussite de l’inté
 
 La réalisation de l’objectif implique la participation, aux côtés de la DPM,  du FASILD, qui organise et suit la formation linguistique des bénéficiaires et de l’Agence nationale de l’accueil des étrangers et des migrations (ANAEM).
 
-###### Indicateur n° 1 : Taux de primo-arrivants non francophones bénéficiaires des prestations du service public de l’accueil qui obtiennent une certification élémentaire attestant un niveau de base de maîtrise du français à l’oral, à l’issue de la formation.
-
 <!-- tableau id=p053-t341 pages=53 -->
-Indicateur n° 1 : Taux de primo-arrivants non francophones bénéficiaires des prestations du service public de l’accueil qui obtiennent une certification élémentaire attestant un niveau de base de maîtrise du français à l’oral, à l’issue de la formation.
+- **Titre** : Indicateur n° 1 : Taux de primo-arrivants non francophones bénéficiaires des prestations du service public de l’accueil qui obtiennent une certification élémentaire attestant un niveau de base de maîtrise du français à l’oral, à l’issue de la formation.
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2106,12 +1967,9 @@ La sous-direction des naturalisations a augmenté très fortement en 2003 le nom
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 54 -->
-
-###### Indicateur n° 1 : Nombre de dossiers de demande de naturalisation ayant fait l’objet d’une décision par ETP d’agent instructeur.
 
 <!-- tableau id=p054-t107 pages=54 -->
-Indicateur n° 1 : Nombre de dossiers de demande de naturalisation ayant fait l’objet d’une décision par ETP d’agent instructeur.
+- **Titre** : Indicateur n° 1 : Nombre de dossiers de demande de naturalisation ayant fait l’objet d’une décision par ETP d’agent instructeur.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2126,16 +1984,13 @@ Source des données : Sous-direction des naturalisations de la DPM. Production a
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 55 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p055-t240 pages=55 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2150,10 +2005,8 @@ Source des données : Sous-direction des naturalisations de la DPM. Production a
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p055-t478 pages=55 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2162,13 +2015,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  | 3 | 3 | 0 | 80.000 |
 | Total |  | 50 | 66 | \+16 | 5.787.049 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p055-t680 pages=55 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- |
@@ -2181,7 +2032,6 @@ Effectifs et activité des services
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 56 -->
 
 Les emplois inscrits sur le présent programme concernent exclusivement la HALDE. Les emplois nécessaires aux autres actions sont inscrits sur le programme “ Conduite et soutien des politiques sanitaires et sociales ”.
 
@@ -2191,10 +2041,8 @@ Pour les catégories d’emplois A administratifs, les crédits demandés pour l
 
 ##### Action n° 01 : Population et participation à la régulation des migrations
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p056-t265 pages=56 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2228,7 +2076,6 @@ Le décret n° 2005-617 du 30 mai 2005 relatif à la rétention administrative e
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 57 -->
 
 La sous-action intègre également des interventions sanitaires sur la zone d'attente pour personnes en instance de Roissy (ZAPI). La ZAPI a pour objet d'accueillir et d'isoler à leur entrée sur le territoire français des personnes cliniquement indemnes mais susceptibles de développer une affection, par exemple en période de maladie épidémique de type SRAS ou grippe aviaire et de répondre aux problèmes de santé des personnes présentes.
 
@@ -2270,7 +2117,6 @@ Le crédit inscrit pour 2006 permettra la reconduction du montant du marché con
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 58 -->
 
 Autorisations d'engagement : 1.786.697 €
 
@@ -2298,10 +2144,8 @@ Crédits de paiement : 220.490 €
 
 ##### Action n° 02 : Prise en charge sociale des demandeurs d’asile
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p058-t486 pages=58 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2321,7 +2165,6 @@ Pour les exercices 2003, 2004 et 2005, les crédits inscrits pour héberger les 
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 59 -->
 
 ##### A1 : SOUTIEN À DES ACTIONS D'ACCOMPAGNEMENT DE DEMANDEURS D'ASILE
 
@@ -2354,7 +2197,7 @@ La composition des coûts : Les CADA sont des structures hétérogènes, ce qui 
 Le financement de l'État est apporté sous forme d'une dotation globale annuelle, qui résulte d'une analyse contradictoire d'un projet de budget basé sur ces variables. Le coût de 24,82 €/jour (base 2005) qui est utilisé pour déterminer l'enveloppe est donc un prix moyen de référence.
 
 <!-- tableau id=p059-t636 pages=59 -->
-La répartition des coûts 2004 en pourcentage pour trois CADA de tailles différentes donne les pourcentages de coûts par activités suivants :
+- **Titre** : La répartition des coûts 2004 en pourcentage pour trois CADA de tailles différentes donne les pourcentages de coûts par activités suivants :
 
 | Capacité | 55 places | 70 places | 440 places * |
 | --- | --- | --- | --- |
@@ -2369,7 +2212,6 @@ La répartition des coûts 2004 en pourcentage pour trois CADA de tailles diffé
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 60 -->
 
 Le poste “ hébergement ” varie sensiblement selon le mode de restauration proposé par le CADA et inclut un petit pécule versé aux demandeurs d'asile pour leurs besoins quotidiens : l’allocation sociale globale.
 
@@ -2413,7 +2255,6 @@ Les crédits déconcentrés à la disposition des préfets permettent le finance
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 61 -->
 
 Le crédit prévu soit 26 143 956 en LFI 2006, estimé sur la base d'un prix moyen journalier, correspond à 3 572 places et à divers secours d’urgence dont la part représente environ 13 % de ces crédits.
 
@@ -2461,7 +2302,6 @@ La dépense prévue en 2005 est de 156,93 M€ correspondant à environ 51 000 e
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 62 -->
 
 Pour 2006, il est proposé, pour tenir compte de l’adaptation des conditions et modalités de versement de cette allocation (et principalement des économies attendues de la réduction des délais d’instruction des demandes d’asile), de redéployer 27,96 M € de l'enveloppe 2005 au profit de la création de places de CADA, permettant ainsi l'hébergement et la prise en charge sociale en CADA d'un plus grand nombre de demandeurs d'asile et réduisant d'autant le besoin au titre de la nouvelle allocation temporaire d’attente.
 
@@ -2473,10 +2313,8 @@ Crédits de paiement : 128 970 000 €
 
 ##### Action n° 03 : Intégration
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p062-t288 pages=62 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2514,7 +2352,6 @@ Le budget primitif du FASILD pour 2005 est d'un montant de 181 289 500 €. Les 
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 63 -->
 
 Par subvention, l'État apporte, en 2005, 94,7 % du total des recettes attendues du FASILD. La subvention de l'Etat est d'un montant de 171 606 457 € en 2005. Elle est répartie entre subvention pour charges de service public (subvention de fonctionnement de l'opérateur) : 22 315 474 € et en dépenses d'intervention (transfert aux autres collectivités) : 149 296 983 €. Cette répartition par le responsable de programme entre ces deux types de dépenses est indicative.
 
@@ -2564,14 +2401,13 @@ Crédits de paiement : 10 556 074 €
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 64 -->
 
 ##### B : FONDS D’ACTION ET DE SOUTIEN POUR L’INTÉGRATION ET LA LUTTE CONTRE LES DISCRIMINATIONS (FASILD)
 
 Les interventions du FASILD se font principalement par des subventions. En 2003, près de 8.400 décisions de financement ont été prises par le FASILD qui a financé 5.151 associations et organismes. En 2004, la baisse du nombre des subventions engagée depuis 2001 se poursuit avec le financement de 4.474 organismes (-13%). Les subventions supérieures à 46.000 euros représentent 47 % des financements distribués et 3 % du nombre des décisions.
 
 <!-- tableau id=p064-t198 pages=64 -->
-Les grandes masses du budget d'intervention du FASILD pour 2005 sont retracées par le tableau ci-après  :
+- **Titre** : Les grandes masses du budget d'intervention du FASILD pour 2005 sont retracées par le tableau ci-après  :
 
 | DOMAINES | BP 2005 EN M€ | % BP |
 | --- | --- | --- |
@@ -2610,7 +2446,6 @@ Crédits de paiement : 10 280 159 €
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 65 -->
 
 ##### D : PROMOTION SOCIALE ET PROFESSIONNELLE
 
@@ -2658,14 +2493,11 @@ Crédits de paiement : 2 533 504 €
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 66 -->
 
 ##### Action n° 05 : Haute autorité de lutte contre les discriminations et pour l’égalité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p066-t147 pages=66 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2695,12 +2527,9 @@ Les crédits 2005 affectés à l'installation de la HALDE sont redéployés en 2
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 67 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p067-t125 pages=67 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2708,21 +2537,18 @@ Les crédits 2005 affectés à l'installation de la HALDE sont redéployés en 2
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 560.962.727 |  | 560.962.727 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 68 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p068-t241 pages=68 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2735,10 +2561,8 @@ Ligne subventions pour charge de service public : En LFI 2005, estimation de la 
 
 Ligne transferts ou dotations : Estimation de la part des crédits inscrits en LFI 2005 et PLF 2006 au titre de la subvention de l’État au FASILD affectée au programme des interventions de cet établissement.
 
-### Consolidation des emplois
-
 <!-- tableau id=p068-t483 pages=68 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2751,22 +2575,19 @@ Emplois rémunérés par les opérateurs en 2005 : 590 emplois OMI-ANAEM sur l�
 
 L’estimation des effectifs des opérateurs pour 2006, réalisée par le responsable de programme, est fondée sur une hypothèse de reconduction des moyens avec prise en compte en année pleine de personnes venues du SSAE. Elle ne préjuge pas les décisions des instances délibératives des opérateurs en la matière.
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p068-t678 pages=68 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 |  | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT |
 | --- | --- | --- |
 | FASILD |  | 287 |
 |  | Total général | 287 |
-<!-- /tableau -->
 
-Note : seul l’effectif budgétaire 2004 du FASILD est ici répertorié, l’ANAEM ayant été créée en 2005.
+- **Note** : seul l’effectif budgétaire 2004 du FASILD est ici répertorié, l’ANAEM ayant été créée en 2005.
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 69 -->
 
 ### Présentation des principaux opérateurs
 
@@ -2794,10 +2615,9 @@ L’agence est placée sous la tutelle des ministres chargés de l’emploi et d
 
 Un contrat d’objectifs et de moyens est en cours d’élaboration. Il devrait être conclu fin 2005-début 2006.
 
-#### Financements de l’État
-
-<!-- tableau id=p069-t472 pages=69 unite="(en milliers d’euros)" -->
-Financements de l’État
+<!-- tableau id=p069-t472 pages=69 -->
+- **Titre** : Financements de l’État
+- **Unité** : (en milliers d’euros)
 
 | Action n° 03 : Intégration › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n° 03 : Intégration › Subventions pour charges de service public | Exécution 2004 (1) › Autorisations d’engagement | Exécution 2004 (1) › Crédits de paiement | ND ND | LFI 2005 (2) › Autorisations d’engagement › ND ND | LFI 2005 (2) › Crédits de paiement › ND ND | 16 484 16 484 | PLF 2006 › Autorisations d’engagement › 16 484 16 484 | PLF 2006 › Crédits de paiement › 16 484 16 484 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2810,7 +2630,9 @@ er octobre 2005 (prévision : 4,121 M€ pour la période octobre-décembre 2005
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p069-t650 pages=69 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p069-t650 pages=69 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources
 
 Budget prévisionnel 2005
@@ -2824,10 +2646,10 @@ Budget prévisionnel 2005
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 70 -->
 
-<!-- tableau id=p070-t088 pages=70 unite="(en milliers  d’euros)" -->
-Dépenses
+<!-- tableau id=p070-t088 pages=70 -->
+- **Titre** : Dépenses
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -2836,10 +2658,8 @@ Dépenses
 
 (1) - Montant des emplois prévus (décaissements) au tableau de financement. (2) - Hors dotation aux amortissements et provisions (4 831) et apport au fonds de roulement (3 039).
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p070-t214 pages=70 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 | Emplois (ETPT) rémunérés par l’opérateur | Exécution 2004 › 495 (1) | Prévision 2005 › 678 (2) | Prévision 2006 › 942 (3) |
 | --- | --- | --- | --- |
@@ -2865,10 +2685,9 @@ Le FASILD est placé sous la tutelle du ministre chargé de l'intégration.
 
 Un contrat d’objectifs et de moyens est en cours d’élaboration. Il devrait être conclu fin 2005-début 2006.
 
-#### Financements de l’État
-
-<!-- tableau id=p070-t623 pages=70 unite="(en milliers d’euros)" -->
-Financements de l’État
+<!-- tableau id=p070-t623 pages=70 -->
+- **Titre** : Financements de l’État
+- **Unité** : (en milliers d’euros)
 
 | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2880,13 +2699,14 @@ Financements de l’État
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 71 -->
 
 La ventilation entre subvention pour charge de service public et transferts est une estimation de la part de la subvention de l’État affectée aux dépenses des services administratifs du FASILD et de celle affectée aux interventions de ce fonds sur la base du rapport constaté subvention/ressources totales.
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p071-t169 pages=71 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p071-t169 pages=71 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -2898,7 +2718,9 @@ Budget prévisionnel 2005
 
 (1) - Fonds social européen.
 
-<!-- tableau id=p071-t304 pages=71 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p071-t304 pages=71 -->
+- **Unité** : (en milliers d’euros)
+
 Dépenses de l’opérateur
 
 Ce tableau retrace les différentes recettes de l’opérateur (produits donnant lieu à encaissement en trésorerie). ” (idem)
@@ -2910,10 +2732,8 @@ Ce tableau retrace les différentes recettes de l’opérateur (produits donnant
 
 Les dépenses sont réparties entre “ personnel ”, “ fonctionnement ” et “ investissements ”. Elles ne tiennent compte que des dépenses décaissables et n’incluent donc pas notamment les dotations aux amortissements et dépréciations d’actif. ” (idem)
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p071-t429 pages=71 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2926,7 +2746,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 72 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2958,12 +2777,9 @@ Haute autorité de lutte contre les discriminations et pour l’égalité
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 104 : Accueil des étrangers et intégration -->
-<!-- pied-page: 73 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p073-t129 pages=73 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2993,7 +2809,6 @@ L’on rappelle notamment que les crédits de personnel qui figurent sur le prog
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 75 -->
 
 # Programme 106 :
 
@@ -3001,16 +2816,13 @@ L’on rappelle notamment que les crédits de personnel qui figurent sur le prog
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 76 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p076-t244 pages=76 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3020,10 +2832,8 @@ Autorisations d’engagement
 | Totaux |  | 5.930.000 | 1.096.970.000 | 1.102.900.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p076-t395 pages=76 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3035,14 +2845,11 @@ Crédits de paiement
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 77 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p077-t174 pages=77 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -3052,10 +2859,8 @@ Autorisations d’engagement
 | Totaux | 1.930.000 | 1.058.727.590 | 1.060.657.590 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p077-t325 pages=77 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -3067,12 +2872,9 @@ Crédits de paiement
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 78 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p078-t131 pages=78 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3090,14 +2892,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 79 -->
 
 #### Évaluation des dépenses fiscales2
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p079-t180 pages=79 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p079-t180 pages=79 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -3115,10 +2915,9 @@ Dépenses fiscales dont l’objet principal contribue au programme
 | 400201 Réduction de droits en raison du nombre d’enfants du déclarant | 15 | 15 | 15 |
 <!-- /tableau -->
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p079-t544 pages=79-80 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p079-t544 pages=79-80 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -3132,24 +2931,19 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 80 -->
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 79 -->
 
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 81 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p081-t222 pages=81 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3169,7 +2963,6 @@ Action n°03 (18,57%)
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 82 -->
 
 ### Présentation du programme
 
@@ -3231,7 +3024,6 @@ Le programme est structuré autour de trois axes, qui correspondent à un niveau
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 83 -->
 
 - le 2ème niveau vise à garantir un minimum de ressources aux familles monoparentales, lorsqu’elles ont de jeunes enfants ou que les conjoints se sont récemment séparés (action 2 : soutien en faveur des familles monoparentales) ;
 
@@ -3277,7 +3069,6 @@ L’exercice d’une activité professionnelle par les deux parents implique par
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 84 -->
 
 L’action intervient, de manière différenciée, à différents moments clés de la vie des individus et des familles :
 
@@ -3309,12 +3100,9 @@ Un indicateur d’efficacité à court terme de la maîtrise par les jeunes de l
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 85 -->
-
-###### Indicateur n° 1 : Nombre de femmes de 15-17 ans ayant recours à une interruption volontaire de grossesse (IVG)/population des femmes de 15-17 ans.
 
 <!-- tableau id=p085-t107 pages=85 -->
-Indicateur n° 1 : Nombre de femmes de 15-17 ans ayant recours à une interruption volontaire de grossesse (IVG)/population des femmes de 15-17 ans.
+- **Titre** : Indicateur n° 1 : Nombre de femmes de 15-17 ans ayant recours à une interruption volontaire de grossesse (IVG)/population des femmes de 15-17 ans.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3333,10 +3121,8 @@ Le taux est en augmentation constante de 0,3 % par an en moyenne depuis 1995. L�
 
 Aucune étude/donnée ne permettant de connaître le nombre d’enfants n’ayant plus de relations ou que très peu de relations avec un de leurs parents suite à une séparation conjugale, on a retenu un indicateur mettant en évidence l’efficacité d’une partie des actions de médiation que sont les médiations entérinées par le juge aux affaires familiales.
 
-###### Indicateur n° 1 : Nombre de conventions de médiations signées par les familles/nombre de médiations suivies jusqu’à leur terme
-
 <!-- tableau id=p085-t364 pages=85 -->
-Indicateur n° 1 : Nombre de conventions de médiations signées par les familles/nombre de médiations suivies jusqu’à leur terme
+- **Titre** : Indicateur n° 1 : Nombre de conventions de médiations signées par les familles/nombre de médiations suivies jusqu’à leur terme
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3355,10 +3141,8 @@ L’indicateur retenu porte sur la mise à disposition au plus grand nombre de p
 
 Cet indicateur mesure la recherche d’une répartition équilibrée sur le territoire des actions.
 
-###### Indicateur n° 1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans.
-
 <!-- tableau id=p085-t620 pages=85 -->
-Indicateur n° 1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans.
+- **Titre** : Indicateur n° 1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3375,7 +3159,6 @@ L’enquête menée par la DIF ne permet de disposer des données de l’année 
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 86 -->
 
 ##### Action n° 02 : Soutien en faveur des familles monoparentales
 
@@ -3419,10 +3202,8 @@ Cet objectif revêt une double dimension : sur le plan financier, il s’agit pe
 
 Afin de mesurer l’atteinte de cet objectif, ont été retenus deux indicateurs répondant aux deux dimensions précédemment évoquées. Un premier indicateur ciblé sur l’insertion des allocataires vise à apprécier la proportion des allocataires de l’API qui cumulent cette prestation avec un revenu d’activité. Un second indicateur vise à mesurer l’efficacité de l’API comme instrument de sortie de la pauvreté dans la durée.
 
-###### Indicateur n° 1 : Pourcentage des allocataires de l’Allocation Parent Isolé (API) qui disposent d’un revenu d’activité avec ou sans intéressement.
-
 <!-- tableau id=p086-t697 pages=86 -->
-Indicateur n° 1 : Pourcentage des allocataires de l’Allocation Parent Isolé (API) qui disposent d’un revenu d’activité avec ou sans intéressement.
+- **Titre** : Indicateur n° 1 : Pourcentage des allocataires de l’Allocation Parent Isolé (API) qui disposent d’un revenu d’activité avec ou sans intéressement.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3431,7 +3212,6 @@ Indicateur n° 1 : Pourcentage des allocataires de l’Allocation Parent Isolé 
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 87 -->
 
 ###### Précisions méthodologiques :
 
@@ -3439,10 +3219,8 @@ Données estimées à partir de l’échantillon national des allocataires de la
 
 ###### Sources des données : CNAF.
 
-###### Indicateur n° 2 : Pourcentage de bénéficiaires de l’Allocation de Parent Isolé (API), courte et longue, basculant vers le RMI, autres minima, activités, autre...
-
 <!-- tableau id=p087-t176 pages=87 -->
-Indicateur n° 2 : Pourcentage de bénéficiaires de l’Allocation de Parent Isolé (API), courte et longue, basculant vers le RMI, autres minima, activités, autre...
+- **Titre** : Indicateur n° 2 : Pourcentage de bénéficiaires de l’Allocation de Parent Isolé (API), courte et longue, basculant vers le RMI, autres minima, activités, autre...
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3482,7 +3260,6 @@ En ce qui concerne l’accès aux origines personnelles, le Conseil national pou
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 88 -->
 
 La protection de l’enfance relève de la responsabilité partagée des départements et du ministère de la justice. Un de ses axes majeurs est la prévention et la lutte contre la maltraitance des enfants. A côté d’actions de sensibilisation du grand public et d’actions de soutien et de formation des professionnels au contact des enfants, le programme finance un numéro vert et un observatoire national.
 
@@ -3518,12 +3295,9 @@ En ce qui concerne l’adoption, on a retenu non seulement la proportion d’enf
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 89 -->
-
-###### Indicateur n° 1 : Nombre et proportion d’enfants « à particularité » adoptés.
 
 <!-- tableau id=p089-t097 pages=89 -->
-Indicateur n° 1 : Nombre et proportion d’enfants « à  particularité » adoptés.
+- **Titre** : Indicateur n° 1 : Nombre et proportion d’enfants « à  particularité » adoptés.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3539,10 +3313,8 @@ Source des données : ministère de la santé et des solidarités, DGAS, enquêt
 
 L’indicateur sera disponible en 2006, date à laquelle pourront être définies des valeurs cibles.
 
-###### Indicateur n° 2 : Proportion de familles adoptantes passées par un organisme autorisé pour l’adoption.
-
 <!-- tableau id=p089-t262 pages=89 -->
-Indicateur n° 2 : Proportion de familles adoptantes passées par un organisme autorisé pour l’adoption.
+- **Titre** : Indicateur n° 2 : Proportion de familles adoptantes passées par un organisme autorisé pour l’adoption.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3563,10 +3335,8 @@ Elle vise d’autre part à aider les enfants en danger à trouver de l’aide e
 
 Le ministère de la famille mène également des actions visant à l’amélioration des prises en charge des enfants confiés à l’ASE par l’accompagnement de la réflexion des services et des professionnels (animation d’un dispositif de bien-traitance institutionnelle, subvention d’actions de formation et de sensibilisation).
 
-###### Indicateur n° 1 : Taux d’appels traités par le Service national d’accueil téléphonique de l’enfance maltraitée.
-
 <!-- tableau id=p089-t586 pages=89 -->
-Indicateur n° 1 : Taux d’appels traités par le Service national d’accueil téléphonique de l’enfance maltraitée.
+- **Titre** : Indicateur n° 1 : Taux d’appels traités par le Service national d’accueil téléphonique de l’enfance maltraitée.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3583,16 +3353,13 @@ Cet objectif vise à développer l’action des services déconcentrés en mati�
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 90 -->
 
 Les indicateurs retenus permettent d’apprécier la fréquence et l’efficacité des contrôles. L’indicateur n° 1 montre le ciblage de l’activité de contrôle des établissements ayant fait l’objet d’un signalement sur le délai de réalisation des inspections.  L’indicateur n° 2 montre le ciblage des contrôles sur les injonctions prises par l’administration (sous-indicateur 2a pour les inspections suite à signalement ; sous-indicateur 2b pour les inspections à titre préventif du programme de repérage des risques).
 
 La mise en œuvre d’un système d’information (“ PRISME ”) permettra au ministère de disposer d’une base de données nationale sur les situations de maltraitance en établissement et sur les contrôles diligentés et notamment sur l’identification des facteurs de risque et des suites apportées.
 
-###### Indicateur n° 1 : Pourcentage des établissements pour lesquels il y a eu signalement de maltraitance contrôlés dans les 2 mois suivant le signalement.
-
 <!-- tableau id=p090-t238 pages=90 -->
-Indicateur n° 1 : Pourcentage des établissements pour lesquels il y a eu signalement de maltraitance contrôlés dans les 2 mois suivant le signalement.
+- **Titre** : Indicateur n° 1 : Pourcentage des établissements pour lesquels il y a eu signalement de maltraitance contrôlés dans les 2 mois suivant le signalement.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3607,10 +3374,8 @@ Source des données : Direction générale de l’action sociale (système d’i
 
 L’indicateur prend en compte les inspections diligentées sur site dans les deux mois suite à des signalements de maltraitance, rapportées au nombre de signalements de maltraitance.
 
-###### Indicateur n° 2 : Ciblage des contrôles sur les établissements à risque.
-
 <!-- tableau id=p090-t432 pages=90 -->
-Indicateur n° 2 : Ciblage des contrôles sur les établissements à risque.
+- **Titre** : Indicateur n° 2 : Ciblage des contrôles sur les établissements à risque.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3633,12 +3398,9 @@ La réforme du dispositif doit permettre de mieux maîtriser à terme l’évolu
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 91 -->
-
-###### Indicateur n° 1 : Taux de sortie du dispositif de protection juridique des majeurs.
 
 <!-- tableau id=p091-t097 pages=91 -->
-Indicateur n° 1 : Taux de sortie du dispositif de protection juridique des majeurs.
+- **Titre** : Indicateur n° 1 : Taux de sortie du dispositif de protection juridique des majeurs.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3652,10 +3414,8 @@ Indicateur n° 1 : Taux de sortie du dispositif de protection juridique des maje
 
 Explications sur la construction de l’indicateur : l’indicateur sera annuel et sera renseigné à partir des données relatives au nombre prévisionnel de sorties du dispositif de protection judiciaire en N et des personnes sous mesure de protection en N.
 
-###### Indicateur n° 2 : Part des services tutélaires pour lesquels le ratio : moyens alloués/mesures gérées est supérieur à la moyenne de plus de 20%.
-
 <!-- tableau id=p091-t254 pages=91 -->
-Indicateur n° 2 : Part des services tutélaires pour lesquels le ratio : moyens alloués/mesures gérées est supérieur à la moyenne de plus de 20%.
+- **Titre** : Indicateur n° 2 : Part des services tutélaires pour lesquels le ratio : moyens alloués/mesures gérées est supérieur à la moyenne de plus de 20%.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3673,16 +3433,13 @@ Explications sur la construction de l’indicateur : l’indicateur sera renseig
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 92 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p092-t240 pages=92 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3705,10 +3462,8 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 
 ##### Action n° 01 : Accompagnement des familles dans leur rôle de parents
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p092-t632 pages=92 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3718,7 +3473,6 @@ Crédits demandés pour 2006
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 93 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3733,7 +3487,7 @@ Les crédits déconcentrés sont constituées à hauteur de 86 % des dispositifs
 -l’accompagnement à la scolarité : il associe de nombreux acteurs aux plans national et local et a pour but d’apporter un soutien à la scolarité des enfants qui ne bénéficient pas de cet appui dans leur milieu familial pour des raisons d’ordre social ou culturel, grâce à un outil, le contrat local d’accompagnement scolaire. Cet accompagnement est extra – scolaire.
 
 <!-- tableau id=p093-t338 pages=93 -->
--les actions ayant pour objet l’insertion sociale des jeunes : les chantiers Jeunes Bénévoles et les actions Scop’Ados.
+- **Titre** : -les actions ayant pour objet l’insertion sociale des jeunes : les chantiers Jeunes Bénévoles et les actions Scop’Ados.
 
 | En millions d’euros › Dispositifs d’intervention › AE = CP | Titre 6 – catégorie 3 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -3746,10 +3500,8 @@ Les crédits déconcentrés sont constituées à hauteur de 86 % des dispositifs
 
 ##### Action n° 02 : Soutien en faveur des familles monoparentales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p093-t519 pages=93 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3773,7 +3525,6 @@ On distingue deux types d'API :
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 94 -->
 
 Afin d'inciter les allocataires à reprendre une activité, le dispositif d'intéressement valant pour le RMI a été ouvert à l'API en 1998 puis étendu en 2001, permettant ainsi aux allocataires de cumuler leur allocation avec des revenus d'activité en totalité (sur deux trimestres) ou en partie (abattement de 50 % sur la moyenne mensuelle des revenus d'activité pour les trois trimestres suivants). Les titulaires de l’API seront également éligibles à la nouvelle prime pour le retour à l’emploi créée en septembre 2005.
 
@@ -3820,7 +3571,6 @@ Ce volet permettra ainsi un suivi de proximité systématique et efficace ainsi 
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 95 -->
 
 - Le volet “garde d’enfant et soutien familial” des allocataires
 
@@ -3840,10 +3590,8 @@ L’objectif de ces mesures est de permettre à l’ensemble des allocataires de
 
 ##### Action n° 03 : Protection des enfants et des familles
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p095-t399 pages=95 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3875,7 +3623,6 @@ Elles financent par ailleurs :
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 96 -->
 
 <!-- tableau id=p096-t091 pages=96 -->
 | En millions d’euros › Dispositifs d’intervention › AE = CP | Titre 6 – catégorie 4 | Total |
@@ -3909,7 +3656,6 @@ Actuellement, ces indicateurs ne permettent de suivre que les besoins financiers
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 97 -->
 
 Trois indicateurs sont particulièrement représentatifs :
 
@@ -3937,10 +3683,8 @@ La variation à la hausse de l’indicateur “valeur du point service ” (1,6%
 
 La baisse du nombre de points par ETP (-0,3% chaque année) montre que le passage en DGF a permis, grâce à une réallocation des ressources entre les services, de stabiliser les moyens en personnel consacrés à une unité de mesure ainsi que la qualité de prise en charge, voire de l’améliorer très légèrement.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p097-t532 pages=97 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3948,21 +3692,18 @@ La baisse du nombre de points par ETP (-0,3% chaque année) montre que le passag
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 1.102.900.000 |  | 1.102.900.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 98 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p098-t241 pages=98 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3981,10 +3722,8 @@ Deux types de mission sont ainsi assurés par le GIP à la fois préventive et c
 
 -en amont du phénomène :  une mission d’observation et d’évaluation des politiques publiques mises en œuvre en matière de protection de l’enfance assurée par l’ONED. A terme, l'observatoire devrait permettre de répondre aux questions essentielles pour lesquelles il n’existe pas – aujourd'hui – de réponse satisfaisante : le nombre d’enfants maltraités en France, les caractéristiques de ces mineurs et leurs contextes familiaux, leur devenir, l’efficacité des mesures de protection.
 
-### Consolidation des emplois
-
 <!-- tableau id=p098-t584 pages=98 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3995,12 +3734,9 @@ Consolidation des emplois
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 99 -->
-
-#### Tableau des emplois des opérateurs – année 2004
 
 <!-- tableau id=p099-t179 pages=99 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -4014,7 +3750,6 @@ Les chiffres des tableaux ci-dessus correspondent à des emplois budgétaires.
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 100 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4038,10 +3773,8 @@ Soutien en faveur des familles monoparentales
 
 Protection des enfants et des familles
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p100-t543 pages=100 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -4060,7 +3793,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Programme 106 : Actions en faveur des familles vulnérables -->
-<!-- pied-page: 101 -->
 
 ##### Observations
 
@@ -4074,7 +3806,6 @@ L’on rappelle notamment que les crédits de personnel qui figurent sur le prog
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 103 -->
 
 # Programme 157 :
 
@@ -4082,16 +3813,13 @@ L’on rappelle notamment que les crédits de personnel qui figurent sur le prog
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 104 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p104-t244 pages=104 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4104,10 +3832,8 @@ Autorisations d’engagement
 | Totaux |  | 317.683.075 | 1.220.000 | 7.542.065.230 | 7.860.968.305 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p104-t434 pages=104 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4122,14 +3848,11 @@ Crédits de paiement
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 105 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p105-t174 pages=105 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -4142,10 +3865,8 @@ Autorisations d’engagement
 | Totaux | 312.283.468 | 1.220.000 | 7.074.025.843 | 7.387.529.311 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p105-t364 pages=105 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -4160,12 +3881,9 @@ Crédits de paiement
 
 <!-- p. 106 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 106 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p106-t131 pages=106 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4185,14 +3903,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 107 -->
 
 #### Évaluation des dépenses fiscales3
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p107-t180 pages=107 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p107-t180 pages=107 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -4218,12 +3934,10 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 108 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 108 -->
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p108-t115 pages=108 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p108-t115 pages=108 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -4240,14 +3954,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 109 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p109-t222 pages=109 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4276,7 +3987,6 @@ Action n°06 (0,07%)
 
 <!-- p. 110 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 110 -->
 
 ### Présentation du programme
 
@@ -4308,12 +4018,9 @@ Les actions 1 (Évaluation et orientation personnalisée des personnes handicap�
 
 <!-- p. 111 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 111 -->
-
-#### Dépense publique en faveur des personnes handicapées et dépendantes (2005)
 
 <!-- tableau id=p111-t118 pages=111 -->
-Dépense publique en faveur des personnes handicapées et dépendantes (2005)
+- **Titre** : Dépense publique en faveur des personnes handicapées et dépendantes (2005)
 
 |  | Montants (millions €) | % |
 | --- | --- | --- |
@@ -4352,7 +4059,6 @@ Sources des données : Budget de l’État, de la CNSA et de l’AGEFIPH, enquê
 
 <!-- p. 112 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 112 -->
 
 ### Présentation des actions
 
@@ -4398,7 +4104,6 @@ Une amélioration importante repose sur la modernisation de systèmes de gestion
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 113 -->
 
 le suivi des décisions. A ce titre, elles doivent nécessairement prendre des dispositions pour s’assurer de la qualité de service aux usagers aux différentes étapes : accueil adapté, informations fiables, aide à la formulation du projet de vie, évaluation individualisée pertinente, décisions rapides de la commission des droits et de l’autonomie, conciliation, taux de contentieux perdu et effectivité des décisions.
 
@@ -4416,10 +4121,8 @@ Aussi, en vérifiant l’effectivité des décisions de la commission, nous avon
 
 Cet indicateur est particulièrement important car il va permettre de mesurer la mise en place du suivi des décisions et de leur effectivité ; cet indicateur ne sera opérationnel qu’après une période de fonctionnement des maisons départementales des personnes handicapées et l’adaptation des systèmes d’information OPALES et ITAC, avant que ne soit mis en œuvre un système plus performant.
 
-###### Indicateur n° 1 : Délai moyen de traitement des dossiers
-
 <!-- tableau id=p113-t381 pages=113 -->
-Indicateur n° 1 : Délai moyen de traitement des dossiers
+- **Titre** : Indicateur n° 1 : Délai moyen de traitement des dossiers
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4430,10 +4133,8 @@ Indicateur n° 1 : Délai moyen de traitement des dossiers
 
 Cet indicateur ne sera disponible qu’à partir de 2007, lorsque la maison départementale aura fonctionné.
 
-###### Indicateur n° 2 : Délai moyen de réalisation des mesures décidées par la commission des droits et de l’autonomie
-
 <!-- tableau id=p113-t491 pages=113 -->
-Indicateur n° 2 : Délai moyen de réalisation des mesures décidées par la commission des droits et de l’autonomie
+- **Titre** : Indicateur n° 2 : Délai moyen de réalisation des mesures décidées par la commission des droits et de l’autonomie
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4458,7 +4159,6 @@ La loi pour l’égalité des droits et des chances, la participation et la cito
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 114 -->
 
 Le droit à l’emploi est donc une donnée fondamentale de la citoyenneté des personnes handicapées.
 
@@ -4510,7 +4210,6 @@ Comme pour l’action 1, de nombreuses étapes amont méritent un suivi de pilot
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 115 -->
 
 Le résultat global de cette action peut être évalué par le taux de chômage comparé des personnes handicapées par rapport au reste de la population. Cette mesure doit être corrigée des effets de structure : démographie, qualifications.
 
@@ -4522,10 +4221,8 @@ De plus, des éléments contextuels influencent à la baisse le taux de particip
 
 De façon synthétique, la mesure du résultat de l’action peut être opérée à l’aide de deux indicateurs complémentaires, dont il faudra analyser simultanément les évolutions.
 
-###### Indicateur n° 1 : Taux de chômage des travailleurs handicapés / Taux de chômage des travailleurs valides à niveau de qualification et âge équivalents.
-
 <!-- tableau id=p115-t239 pages=115 -->
-Indicateur n° 1 : Taux de chômage des travailleurs handicapés / Taux de chômage des travailleurs valides à niveau de qualification et âge équivalents.
+- **Titre** : Indicateur n° 1 : Taux de chômage des travailleurs handicapés / Taux de chômage des travailleurs valides à niveau de qualification et âge équivalents.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4537,10 +4234,8 @@ Indicateur n° 1 : Taux de chômage des travailleurs handicapés / Taux de chôm
 
 Sources des données : Statistiques DARES.
 
-###### Indicateur n° 2 : Proportion de personnes handicapées passant d’un Centre d’Aide par le Travail (CAT) vers le milieu ordinaire (via une mise à disposition ou directement) ou une entreprise adaptée
-
 <!-- tableau id=p115-t360 pages=115 -->
-Indicateur n° 2 : Proportion de personnes handicapées passant d’un Centre d’Aide par le Travail (CAT) vers le milieu ordinaire (via une mise à disposition ou directement) ou une entreprise adaptée
+- **Titre** : Indicateur n° 2 : Proportion de personnes handicapées passant d’un Centre d’Aide par le Travail (CAT) vers le milieu ordinaire (via une mise à disposition ou directement) ou une entreprise adaptée
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4553,10 +4248,8 @@ Indicateur n° 2 : Proportion de personnes handicapées passant d’un Centre d�
 
 Sources des données : Statistiques DREES et DGAS.
 
-###### Indicateur n° 3 : Part de la rémunération directe (y compris compléments de rémunération) dans la rémunération totale des travailleurs employés en Centre d’Aide par le Travail (CAT).
-
 <!-- tableau id=p115-t496 pages=115 -->
-Indicateur n° 3 : Part de la rémunération directe (y compris compléments de rémunération) dans la rémunération totale des travailleurs employés en Centre d’Aide par le Travail (CAT).
+- **Titre** : Indicateur n° 3 : Part de la rémunération directe (y compris compléments de rémunération) dans la rémunération totale des travailleurs employés en Centre d’Aide par le Travail (CAT).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4569,10 +4262,8 @@ Sources des données : Statistiques DGAS.
 
 ###### Indicateur n° 4 : Pourcentage de conventions de mise à disposition de travailleurs de centre d’aide par le travail (CAT)
 
-###### vers le milieu ordinaire
-
 <!-- tableau id=p115-t617 pages=115 -->
-vers le milieu ordinaire
+- **Titre** : vers le milieu ordinaire
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4587,7 +4278,6 @@ Cet indicateur qui comporte plusieurs données concerne la mise en œuvre de nou
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 116 -->
 
 Source des données : statistiques DGAS.
 
@@ -4631,7 +4321,6 @@ Depuis 1999, le nombre d’allocataires de l’AAH pour un taux d’incapacité 
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 117 -->
 
 (AAH accordée au titre de l’article L. 821-2 du code de la sécurité sociale) le taux d’évolution moyen a été de 4 %. Le critère de l’impossibilité de se procurer un emploi compte tenu du handicap pose des difficultés d’interprétation ce qui engendre des inégalités de traitement sur le territoire national. La loi pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées clarifie la notion en apportant un critère objectif supplémentaire pour l’octroi de l’AAH au titre de l’article L. 821-2 du code de la sécurité sociale : ne pas avoir occupé d’emploi depuis une durée égale à deux ans. Par ailleurs, une circulaire viendra préciser cette notion.
 
@@ -4654,10 +4343,8 @@ Cette action est complémentaire de l’action 2. En favorisant l’intégration
 
 L’action 3 consiste principalement à mettre en cohérence les mesures d’aide au revenu d’existence, à savoir le minimum social qu’est l’AAH, avec l’incitation à l’activité professionnelle.
 
-###### Indicateur n° 1 : Proportion d’allocataires de l’allocation adultes handicapés percevant une rémunération d’activité (distinction articles L821-1 et L821-2; distinction entre flux et stock)
-
 <!-- tableau id=p117-t523 pages=117 -->
-Indicateur n° 1 : Proportion d’allocataires de l’allocation adultes handicapés percevant une rémunération d’activité (distinction articles L821-1 et L821-2; distinction entre flux et stock)
+- **Titre** : Indicateur n° 1 : Proportion d’allocataires de l’allocation adultes handicapés percevant une rémunération d’activité (distinction articles L821-1 et L821-2; distinction entre flux et stock)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4678,12 +4365,9 @@ Les données nécessaires au renseignement de l’indicateur sont présentes dan
 
 <!-- p. 118 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 118 -->
-
-###### Indicateur n° 2 : Devenir des bénéficiaires de l’allocation adultes handicapés cinq ans après leur entrée dans le dispositif
 
 <!-- tableau id=p118-t097 pages=118 -->
-Indicateur n° 2 : Devenir des bénéficiaires de l’allocation adultes handicapés cinq ans après leur entrée dans le dispositif
+- **Titre** : Indicateur n° 2 : Devenir des bénéficiaires de l’allocation adultes handicapés cinq ans après leur entrée dans le dispositif
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4725,7 +4409,6 @@ En outre, l’État participera au fonds départemental de compensation mis en p
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 119 -->
 
 Pour les dépenses retenues dans le plan personnalisé de compensation,  la loi plafonne le reste à charge de la
 
@@ -4748,10 +4431,8 @@ Sur le plan qualitatif, la demande vers une offre “ moins médicale ” est fo
 
 Une attente forte des personnes handicapées est de pouvoir obtenir des aides à la vie autonome. La mise en place de la prestation de compensation répond à cette demande. Toutefois, d’autres mesures contribuent à l’accompagnement à la vie autonome, notamment les services médico-sociaux de proximité.
 
-###### Indicateur n° 1 : Taux de dispersion pour les établissements médico-sociaux pour adultes et enfants handicapés (Ecarts - types régionaux ou interdépartementaux du taux de couverture offre/demande)
-
 <!-- tableau id=p119-t469 pages=119 -->
-Indicateur n° 1 : Taux de dispersion pour les établissements médico-sociaux pour adultes et enfants handicapés (Ecarts - types régionaux ou interdépartementaux du taux de couverture offre/demande)
+- **Titre** : Indicateur n° 1 : Taux de dispersion pour les établissements médico-sociaux pour adultes et enfants handicapés (Ecarts - types régionaux ou interdépartementaux du taux de couverture offre/demande)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4765,10 +4446,8 @@ Indicateur n° 1 : Taux de dispersion pour les établissements médico-sociaux p
 
 Indicateur disponible pour 2008.
 
-###### Indicateur n° 2 : Taux de dispersion pour les services d’accompagnement à domicile (écarts - types régionaux ou interdépartementaux du taux de couverture offre/demande)
-
 <!-- tableau id=p119-t616 pages=119 -->
-Indicateur n° 2 : Taux de dispersion pour les services d’accompagnement à domicile (écarts - types régionaux ou interdépartementaux du taux de couverture offre/demande)
+- **Titre** : Indicateur n° 2 : Taux de dispersion pour les services d’accompagnement à domicile (écarts - types régionaux ou interdépartementaux du taux de couverture offre/demande)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4784,7 +4463,6 @@ Indicateur disponible pour 2008.
 
 <!-- p. 120 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 120 -->
 
 ##### Action n° 05 : Personnes âgées
 
@@ -4826,16 +4504,13 @@ L’indicateur est en construction.
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 121 -->
 
 ###### Objectif n° 6 (du point de vue de l’usager) : Permettre à toute personne âgée victime de maltraitance ou à toute personne témoin de tels actes d’accéder à un service d’accueil téléphonique et de traitement des situations de maltraitance.
 
 Les leviers utilisés pour améliorer le taux des appels traités (c’est-à-dire décrochés et ayant donné lieu à une information de l’appelant) sont les antennes départementales de l’association ALMA “ Allô maltraitance personnes âgées ” (ou de tout autre opérateur spécialisé). Toutefois, seules les données de la plate-forme d’Ile-de-France gérée par l’association AFBAH permettent, actuellement de renseigner l’indicateur.
 
-###### Indicateur n° 1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées.
-
 <!-- tableau id=p121-t249 pages=121 -->
-Indicateur n° 1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées.
+- **Titre** : Indicateur n° 1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4890,7 +4565,6 @@ L’État est garant des nouveaux droits des personnes et de la cohésion social
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 122 -->
 
 Il est nécessaire de remédier à une certaine inégalité dans l’offre en établissements et services sur le territoire. Une régulation des réponses et des équipements doit être effectuée, notamment par une appréciation fine des besoins et une démarche prospective reposant en particulier sur une planification temporelle et spatiale. Cette planification tiendra compte des taux d’équipement dans les départements, des listes et délais d’attente d’accueil en établissement, de la démographie des populations concernées et la prise en compte de types de handicaps spécifiques. Une planification permettant de corriger les écarts constatés est indispensable pour garantir l’équilibre des territoires. Il est important que les fonds départementaux de compensation puissent continuer à mobiliser des financements extérieurs volontaires et ceci ne peut être effectué que si l’État et les départements contribuent à ce fonds destiné à financer les dépenses résiduelles non couvertes par la prestation de compensation.
 
@@ -4900,10 +4574,8 @@ Il est nécessaire de remédier à une certaine inégalité dans l’offre en é
 
 La mise en place de la CNSA constitue une amorce de la création d’une cinquième branche de protection sociale avec un pilotage opérationnel unifié sous la responsabilité de la CNSA . Ceci contribue à installer une prise en charge durable de la dépendance sous toutes ses formes.  L’Etat, comme le prévoit la loi du 11 février 2005, conclura une convention d’objectifs et de gestion avec la CNSA .
 
-###### Indicateur n° 1 : Ecart entre la réalisation et la prévision sur les effectifs par forme de dépendance
-
 <!-- tableau id=p122-t380 pages=122 -->
-Indicateur n° 1 : Ecart entre la réalisation et la prévision sur les effectifs par forme de dépendance
+- **Titre** : Indicateur n° 1 : Ecart entre la réalisation et la prévision sur les effectifs par forme de dépendance
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4916,16 +4588,13 @@ Personnes âgées Personnes handicapées
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 123 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p123-t240 pages=123 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4947,10 +4616,8 @@ Personnes âgées Personnes handicapées
 | Action n° 01 : Évaluation et orientation personnalisée des personnes handicapées |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p123-t648 pages=123 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4960,7 +4627,6 @@ Crédits demandés pour 2006
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 124 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -4982,10 +4648,8 @@ Il est proposé de reconduire le montant de la dotation 2005, afin d’attribuer
 
 ##### Action n° 02 : Incitation à l’activité professionnelle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p124-t472 pages=124 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5009,7 +4673,6 @@ Cette action recouvre exclusivement des crédits d’intervention répartis entr
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 125 -->
 
 Leur but est de permettre aux personnes handicapées accueillies d’être acteurs de la vie économique, mais aussi plus autonomes dans leur vie sociale. L'encadrement est assuré par une équipe pluridisciplinaire en capacité d’apporter un appui sur le plan:
 
@@ -5038,14 +4701,11 @@ L’année 2006 permettra de finaliser la réforme de la GRTH, via une rémunér
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 126 -->
 
 ##### Action n° 03 : Ressources d’existence
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p126-t147 pages=126 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5055,10 +4715,8 @@ Crédits demandés pour 2006
 
 ##### Justification des éléments de la dépense par nature
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p126-t278 pages=126 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 |  | En millions d’euros › Dispositifs d’intervention › AE = CP | Titre 3 – catégorie 2 | Titre 6 – catégorie 1 | Total |
 | --- | --- | --- | --- | --- |
@@ -5076,7 +4734,7 @@ L’évaluation de la dotation proposée en projet de loi de finances repose sur
 Ces dépenses sont exclusivement consacrées au financement de l’Allocation Adultes Handicapés (AAH).
 
 <!-- tableau id=p126-t586 pages=126 -->
-La demande en projet de loi de finances se décompose comme suit :
+- **Titre** : La demande en projet de loi de finances se décompose comme suit :
 
 |  | En millions d’euros | Titre 3 – catégorie 2 | Titre 6 – catégorie 1 | Total |
 | --- | --- | --- | --- | --- |
@@ -5097,7 +4755,6 @@ Pour ouvrir droit à l'AAH, la personne handicapée doit être atteinte d'un tau
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 127 -->
 
 - ou compris entre 50 % et 80 % (article L821-2 du CSS). Dans ce dernier cas, le droit à l'AAH ne sera ouvert que si l'intéressé est reconnu dans l'impossibilité de se procurer un emploi en raison de son handicap.
 
@@ -5143,10 +4800,9 @@ Ainsi 5 096 M€ sont affectés au financement de l’AAH pour 798 250 bénéfic
 
 <!-- p. 128 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 128 -->
 
 <!-- tableau id=p128-t107 pages=128 -->
-Au total près de 5 187 M€ financeront les dépenses d’AAH en 2006 (+ 7 % par rapport à la LFI 2005).
+- **Titre** : Au total près de 5 187 M€ financeront les dépenses d’AAH en 2006 (+ 7 % par rapport à la LFI 2005).
 
 | Déterminants de dépenses | 2003 (constaté) | 2004 (constaté) | 2005 (prévisions) | 2006 (prévisions) |
 | --- | --- | --- | --- | --- |
@@ -5162,10 +4818,8 @@ Au total près de 5 187 M€ financeront les dépenses d’AAH en 2006 (+ 7 % pa
 
 ##### Action n° 04 : Compensation des conséquences du handicap
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p128-t327 pages=128 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5175,10 +4829,8 @@ Crédits demandés pour 2006
 
 ##### Justification des éléments de la dépense par nature
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p128-t459 pages=128 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 |  | En millions d’euros › Dispositifs d’intervention › AE = CP | Titre 3 – catégorie 2 | Titre 6 – catégorie 3 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5200,7 +4852,6 @@ Les crédits que recouvre cette action concernent principalement les services d'
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 129 -->
 
 <!-- tableau id=p129-t078 pages=129 -->
 | En millions d’euros Dispositifs d’intervention › AE <> CP | Titre 6 – catégorie 3 › AE | Titre 6 – catégorie 3 › CP | Titre 6 – catégorie 4 › AE | Titre 6 – catégorie 4 › CP | Total › AE | Total › CP |
@@ -5216,10 +4867,8 @@ Les crédits que recouvre cette action concernent principalement les services d'
 
 ##### Action n° 05 : Personnes âgées
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p129-t441 pages=129 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5241,7 +4890,6 @@ Cette action recouvre trois types de financement :
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 130 -->
 
 Départementales des Affaires Sanitaires et Sociales. Fin 2005, la programmation a été exécutée à hauteur de 68 %. Les crédits demandés en loi de finances permettront de poursuivre la programmation pour atteindre 80 % fin 2006.
 
@@ -5263,10 +4911,8 @@ Départementales des Affaires Sanitaires et Sociales. Fin 2005, la programmation
 
 ##### Action n° 06 : Pilotage du programme
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p130-t333 pages=130 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5298,12 +4944,9 @@ Cette action couvre 2 types de financements :
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 131 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p131-t125 pages=131 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5311,23 +4954,20 @@ Cette action couvre 2 types de financements :
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 67.590.000 |  | 14.914.000 | 52.676.000 |
 |  | Total pour le programme | 7.928.558.305 |  | 7.848.490.305 | 80.068.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Les crédits demandés en autorisations d’engagement différentes des crédits de paiement concernent les subventions d’investissement qui s’inscrivent dans le cadre des contrats de plan Etat – Région 2000 – 2006. Le montant d’autorisations d’engagement proposé à ce titre permettra de poursuivre lesdits contrats de plan et de porter en 2006 leur taux d’exécution à 90 % s’agissant des établissements pour personnes handicapées et à 80 % pour les établissements pour personnes âgées.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Les crédits demandés en autorisations d’engagement différentes des crédits de paiement concernent les subventions d’investissement qui s’inscrivent dans le cadre des contrats de plan Etat – Région 2000 – 2006. Le montant d’autorisations d’engagement proposé à ce titre permettra de poursuivre lesdits contrats de plan et de porter en 2006 leur taux d’exécution à 90 % s’agissant des établissements pour personnes handicapées et à 80 % pour les établissements pour personnes âgées.
 <!-- /tableau -->
 
 Les crédits de paiement sollicités en 2006 permettront de couvrir d’une part, 20 % des anciennes autorisations d’engagement, d’autre part 20 % des nouvelles autorisations d’engagement.
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 132 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p132-t241 pages=132 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5344,10 +4984,8 @@ L’organisation administrative et le régime financier de ces  instituts nation
 
 Les deux instituts nationaux de Paris gardent à ce jour encore une place encore particulière dans ce milieu, en termes de recrutement  et d’édition adaptée (INJA), de recherche dans la prise en charge ou de relation avec l’étranger.
 
-### Consolidation des emplois
-
 <!-- tableau id=p132-t536 pages=132 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -5356,10 +4994,8 @@ Consolidation des emplois
 | Total général |  | 702 | 702 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p132-t659 pages=132 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Effectifs employés |
 | --- | --- |
@@ -5372,7 +5008,6 @@ Les chiffres des tableaux ci-dessus correspondent à des emplois budgétaires.
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 133 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -5406,12 +5041,9 @@ Pilotage du programme
 
 <!-- p. 134 -->
 <!-- entete-page: PLF 2006 Programme 157 : Handicap et dépendance -->
-<!-- pied-page: 134 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p134-t136 pages=134 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -5445,7 +5077,6 @@ L’on rappelle notamment que les crédits de personnel qui figurent sur le prog
 
 <!-- p. 135 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 135 -->
 
 # Programme 183 :
 
@@ -5453,16 +5084,13 @@ L’on rappelle notamment que les crédits de personnel qui figurent sur le prog
 
 <!-- p. 136 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 136 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p136-t244 pages=136 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5472,10 +5100,8 @@ Autorisations d’engagement
 | Totaux |  | 500 | 607.012.650 | 607.013.150 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p136-t395 pages=136 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5487,14 +5113,11 @@ Crédits de paiement
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 137 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p137-t174 pages=137 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -5504,10 +5127,8 @@ Autorisations d’engagement
 | Totaux | 500 | 894.057.167 | 894.057.667 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p137-t325 pages=137 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -5519,12 +5140,9 @@ Crédits de paiement
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 138 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p138-t131 pages=138 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5539,14 +5157,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 139 -->
 
 #### Évaluation des dépenses fiscales4
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p139-t180 pages=139 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p139-t180 pages=139 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -5560,14 +5176,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 140 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p140-t222 pages=140 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5587,7 +5200,6 @@ Action n°03 (8,24%)
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 141 -->
 
 ### Présentation du programme
 
@@ -5631,7 +5243,6 @@ L’absence de couverture complémentaire est majoritairement liée à des consi
 
 <!-- p. 142 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 142 -->
 
 La loi du 27 juillet 1999 a généralisé, d'une part, la couverture maladie de base et, d’autre part, créé la CMUc, qui confère une protection complémentaire publique, complète et gratuite, sous condition de revenu et de résidence. Les bénéficiaires de cette couverture voient leurs soins pris en charge à 100%, sans possibilité de dépassement de la part des professionnels et n’ont pas à consentir d’avance de frais (tiers payant). Il s’agit de garantir et d’améliorer un haut niveau de protection complémentaire pour les personnes dont les revenus sont les plus faibles, en maîtrisant l’évolution de la dépense.
 
@@ -5677,12 +5288,9 @@ La loi a prévu des dispositifs pour favoriser l’accès aux soins des personne
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 143 -->
-
-###### Indicateur n° 1 : Indice de satisfaction des bénéficiaires de la CMUc
 
 <!-- tableau id=p143-t097 pages=143 -->
-Indicateur n° 1 : Indice de satisfaction des bénéficiaires de la CMUc
+- **Titre** : Indicateur n° 1 : Indice de satisfaction des bénéficiaires de la CMUc
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5700,10 +5308,8 @@ Indicateur n° 1 : Indice de satisfaction des bénéficiaires de la CMUc
 
 L'indicateur est en construction. Les premières données, relatives à l'année 2006, seront disponibles dans le PAP joint au PLF 2007.
 
-###### Indicateur n° 2 : Pourcentage d’organismes complémentaires participant au dispositif CMUc
-
 <!-- tableau id=p143-t276 pages=143 -->
-Indicateur n° 2 : Pourcentage d’organismes complémentaires participant au dispositif CMUc
+- **Titre** : Indicateur n° 2 : Pourcentage d’organismes complémentaires participant au dispositif CMUc
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5722,10 +5328,8 @@ Il s’agit de rapporter le nombre d’organismes complémentaires gérant les b
 
 L’évolution des dépenses moyennes par bénéficiaire de la CMUc doit être compatible avec l’évolution générale des dépenses de santé de l’ensemble de la population. A ce titre, il convient d’une part de lutter efficacement contre les fraudes à l’accès au droit à la CMUc et d’autre part de veiller à prévenir les abus dans le recours aux soins. A ce titre, des échanges de fichiers pourront être développés avec la DGI et avec les CAF.
 
-###### Indicateur n° 1 : Part des contrôles des bénéficiaires de la CMUc par la Caisse nationale de l’assurance maladie des travailleurs salariés consacrés aux priorités suivantes :
-
 <!-- tableau id=p143-t543 pages=143 -->
-Indicateur n° 1 : Part des contrôles des bénéficiaires de la CMUc par la Caisse nationale de l’assurance maladie des travailleurs salariés consacrés aux priorités suivantes :
+- **Titre** : Indicateur n° 1 : Part des contrôles des bénéficiaires de la CMUc par la Caisse nationale de l’assurance maladie des travailleurs salariés consacrés aux priorités suivantes :
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5737,10 +5341,8 @@ Précisions méthodologiques : nombre de contrôles effectués pour 100 dossiers
 
 - Sources des données : CNAMTS.
 
-###### Indicateur n° 2 : Dépense totale et complémentaire moyenne comparée entre un bénéficiaire du régime général et un bénéficiaire de la CMUc à âge et sexe équivalents
-
 <!-- tableau id=p143-t713 pages=143 -->
-Indicateur n° 2 : Dépense totale et complémentaire moyenne comparée entre un bénéficiaire du régime général et un bénéficiaire de la CMUc à âge et sexe équivalents
+- **Titre** : Indicateur n° 2 : Dépense totale et complémentaire moyenne comparée entre un bénéficiaire du régime général et un bénéficiaire de la CMUc à âge et sexe équivalents
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5753,7 +5355,6 @@ Dépense totale - Ecart Dépense complémentaire - Ecart
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 144 -->
 
 ###### Précisions méthodologiques : comparaison entre l’évolution des deux niveaux et mesure de l’écart
 
@@ -5809,7 +5410,6 @@ Après l’édiction des décrets n°2005-859 et 860 du 28 juillet 2005 (actuali
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 145 -->
 
 -une nouvelle convention nationale relative à l’aide médicale entre l’État et la Caisse nationale de l'assurance maladie des travailleurs salariés.
 
@@ -5822,10 +5422,8 @@ La mise en œuvre de l’article L. 254-1 instituant une prise en charge forfait
 | Objectif n° 3 (du point de vue de l’usager) : Ouvrir, dans les meilleures délais et avec les meilleurs garanties de rigueur dans l’instruction de la demande, le bénéfice de l’aide médicale de l’Etat aux personnes qui remplissent les conditions fixées par la loi. |
 <!-- /tableau -->
 
-###### Indicateur n° 1 : Délai moyen d’instruction des dossiers
-
 <!-- tableau id=p145-t310 pages=145 -->
-Indicateur n° 1 : Délai moyen d’instruction des dossiers
+- **Titre** : Indicateur n° 1 : Délai moyen d’instruction des dossiers
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5842,10 +5440,8 @@ Ces données ne sont actuellement pas disponibles ; relevant de la CNAMTS, elles
 
 Une politique de contrôle adaptée doit contribuer à garantir que les droits à l’AME ne bénéficient qu’aux personnes qui en remplissent les conditions légales.
 
-###### Indicateur n° 1 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
-
 <!-- tableau id=p145-t536 pages=145 -->
-Indicateur n° 1 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
+- **Titre** : Indicateur n° 1 : Taux de contrôle des dossiers des bénéficiaires de l’aide médicale de l’Etat par la Caisse nationale de l’assurance maladie des travailleurs salariés
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5869,7 +5465,6 @@ Cette législation ancienne (1898), qui fut la première législation en matièr
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 146 -->
 
 Les études scientifiques et notamment le rapport INSERM de 1996 ont mis en évidence la nocivité de l’amiante et l’ampleur de la catastrophe sanitaire liée à son utilisation massive.
 
@@ -5900,7 +5495,7 @@ Le financement du FIVA est assuré par :
 -une contribution de la branche accidents du travail et maladies professionnelles qui s’élevait à 190M€ en 2003 et à 100M€ en 2004.
 
 <!-- tableau id=p146-t331 pages=146 -->
-Depuis sa création, le FIVA a été financé comme suit :
+- **Titre** : Depuis sa création, le FIVA a été financé comme suit :
 
 | Année | État | Branche AT/MP | Total ressources FIVA (en M€) |
 | --- | --- | --- | --- |
@@ -5917,10 +5512,8 @@ Depuis sa création, le FIVA a été financé comme suit :
 
 La volonté du législateur est d’assurer une indemnisation rapide, juste et équitable des victimes d’une maladie liée à l’amiante. Il a ainsi prévu que le FIVA doit présenter une offre d’indemnisation dans un délai maximum de 6 mois à compter de la demande. Il est légitime que parmi toutes les victimes de l’amiante, un traitement privilégié soit réservé à celles d’entre elles qui présentent les pathologies les plus lourdes et dont, malheureusement, l'espérance de vie est réduite. Un délai maximum de 4 mois peut raisonnablement être envisagé pour les pathologies malignes. De même le délai de paiement des offres acceptées ne devrait en aucun cas  dans ces situations excéder un mois.
 
-###### Indicateur n° 1 : Pourcentage des offres présentées dans un délai maximum de 4 mois pour les pathologies malignes
-
 <!-- tableau id=p146-t696 pages=146 -->
-Indicateur n° 1 : Pourcentage des offres présentées dans un délai maximum de 4 mois pour les pathologies malignes
+- **Titre** : Indicateur n° 1 : Pourcentage des offres présentées dans un délai maximum de 4 mois pour les pathologies malignes
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5929,16 +5522,13 @@ Indicateur n° 1 : Pourcentage des offres présentées dans un délai maximum de
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 147 -->
 
 Précisions méthodologiques : suivi mensuel de l’évolution des délais moyens des offres d’indemnisation en mois.
 
 - Sources des données : FIVA.
 
-###### Indicateur n° 2 : Pourcentage des offres payées dans un délai inférieur à 1 mois
-
 <!-- tableau id=p147-t139 pages=147 -->
-Indicateur n° 2 : Pourcentage des offres payées dans un délai inférieur à 1 mois
+- **Titre** : Indicateur n° 2 : Pourcentage des offres payées dans un délai inférieur à 1 mois
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5951,16 +5541,13 @@ Précisions méthodologiques : suivi mensuel de l'évolution des délais de paie
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 148 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p148-t240 pages=148 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Accès à la protection maladie complémentaire 02 Aide médicale de l’Etat 03 Fonds d’indemnisation des victimes de l’amiante Total | 323.533.150 323.533.150 › 233.480.000 233.480.000 › 50.000.000 50.000.000 | Autorisations d’engagement › Titre 2 › 323.533.150 323.533.150 › 233.480.000 233.480.000 › 50.000.000 50.000.000 | Autorisations d’engagement › Autres titres › 323.533.150 323.533.150 › 233.480.000 233.480.000 › 50.000.000 50.000.000 | Autorisations d’engagement › Total › 323.533.150 323.533.150 › 233.480.000 233.480.000 › 50.000.000 50.000.000 | Crédits de paiement › 323.533.150 323.533.150 › 233.480.000 233.480.000 › 50.000.000 50.000.000 | Crédits de paiement › Titre 2 › 323.533.150 323.533.150 › 233.480.000 233.480.000 › 50.000.000 50.000.000 | Crédits de paiement › Autres titres › 323.533.150 323.533.150 › 233.480.000 233.480.000 › 50.000.000 50.000.000 | Crédits de paiement › Total › 323.533.150 323.533.150 › 233.480.000 233.480.000 › 50.000.000 50.000.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5976,10 +5563,8 @@ Précisions méthodologiques : suivi mensuel de l'évolution des délais de paie
 | Action n° 01 : Accès à la protection maladie complémentaire |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p148-t602 pages=148 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5995,7 +5580,6 @@ Les crédits d’intervention de l’action “Accès à la protection maladie c
 
 <!-- p. 149 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 149 -->
 
 Le montant des crédits ouverts au titre de cette contribution de l’État est établi par différence entre :
 
@@ -6027,10 +5611,8 @@ Les recettes totales du fonds s’élèveraient à 1.082M€, l’équilibre ét
 
 ##### Action n° 02 : Aide médicale de l’Etat
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p149-t528 pages=149 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6046,7 +5628,6 @@ L’aide médicale de l’État est un dispositif destiné à prendre en charge 
 
 <!-- p. 150 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 150 -->
 
 <!-- tableau id=p150-t078 pages=150 -->
 | Année | LFI (€) | Constaté |
@@ -6084,10 +5665,8 @@ L’application de ces mesures permettra donc d’assurer l’accès aux droits 
 
 ##### Action n° 03 : Fonds d’indemnisation des victimes de l’amiante
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p150-t652 pages=150 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6097,7 +5676,6 @@ Crédits demandés pour 2006
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 151 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -6107,10 +5685,8 @@ Compte tenu des réserves disponibles du FIVA estimées fin 2005 entre 85 et 140
 
 Le financement du FIVA est assuré majoritairement par une contribution de la branche accidents du travail du régime général de la sécurité sociale et par une participation du budget de l’Etat, soit 50 M€.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p151-t280 pages=151 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -6118,21 +5694,18 @@ Le financement du FIVA est assuré majoritairement par une contribution de la br
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 607.013.150 |  | 607.013.150 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 152 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 152 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p152-t241 pages=152 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6185,12 +5758,9 @@ Voir la partie “ Justification des éléments de la dépense par nature ” de
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 153 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p153-t102 pages=153 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6203,7 +5773,9 @@ Financements de l’État
 
 #### Budget prévisionnel en 2006 (indicatif)
 
-<!-- tableau id=p153-t281 pages=153 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p153-t281 pages=153 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel en 2006 (indicatif)
@@ -6219,8 +5791,9 @@ Budget prévisionnel en 2006 (indicatif)
 
 - transfert, d’un montant de 178 M€ de droits tabacs, au titre de la compensation de l’extension, en année pleine, de la décentralisation du financement des instituts de formation des sages-femmes et infirmières (IFSI). (3) Rendements bruts : 390 M€ de produit de la taxe alcools + 470,8 M€ de produit de la taxe OC. (4) Excédent prévisionnel cumulé 2004-2005 du fonds CMU.
 
-<!-- tableau id=p153-t455 pages=153 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p153-t455 pages=153 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -6229,10 +5802,8 @@ Dépenses de l’opérateur
 
 Dépenses de transfert non retracées dans le tableau des dépenses : 1 535 333,15  milliers d’euros (1 435 333,15 milliers au titre de la CMUC, après déduction de l’économie de 20 M€ réalisée grâce à la mesure “ forfait logement ” + 100 000 milliers au titre du crédit d’impôt pour l’aide à l’acquisition d’une complémentaire santé (ASC)).
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p153-t607 pages=153 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -6243,7 +5814,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 154 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 154 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -6267,10 +5837,8 @@ Aide médicale de l’État
 
 Fonds d’indemnisation des victimes de l’amiante
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p154-t508 pages=154 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -6289,7 +5857,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 155 -->
 <!-- entete-page: PLF 2006 Programme 183 : Protection maladie -->
-<!-- pied-page: 155 -->
 
 ##### Observations
 
@@ -6303,7 +5870,6 @@ L’on rappelle notamment que les crédits de personnel qui figurent sur le prog
 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 157 -->
 
 # Programme 137 :
 
@@ -6311,16 +5877,13 @@ L’on rappelle notamment que les crédits de personnel qui figurent sur le prog
 
 <!-- p. 158 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 158 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p158-t244 pages=158 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6332,10 +5895,8 @@ Autorisations d’engagement
 | Totaux |  | 9.472.180 | 970.000 | 17.000.000 | 27.442.180 | 249.039 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p158-t421 pages=158 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6349,14 +5910,11 @@ Crédits de paiement
 
 <!-- p. 159 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 159 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p159-t174 pages=159 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -6368,10 +5926,8 @@ Autorisations d’engagement
 | Totaux | 8.718.560 | 1.154.101 | 17.008.500 | 26.881.161 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p159-t351 pages=159 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -6385,12 +5941,9 @@ Crédits de paiement
 
 <!-- p. 160 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 160 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p160-t131 pages=160 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6414,14 +5967,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 161 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 161 -->
 
 #### Évaluation des dépenses fiscales5
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p161-t180 pages=161 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p161-t180 pages=161 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -6436,14 +5987,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 162 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 162 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p162-t222 pages=162 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6469,7 +6017,6 @@ Action n°05 (38,05%)
 
 <!-- p. 163 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 163 -->
 
 ### Présentation du programme
 
@@ -6523,7 +6070,6 @@ Le programme comprend également une action n° 5, dans laquelle sont présenté
 
 <!-- p. 164 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 164 -->
 
 ### Présentation des actions
 
@@ -6585,7 +6131,6 @@ L’action du ministère de la parité et de l’égalité professionnelle est c
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 165 -->
 
 ##### Action n° 02 : Égalité professionnelle
 
@@ -6659,7 +6204,6 @@ Les entreprises qui s’engagent dans la mise en œuvre des contrats de mixité 
 
 <!-- p. 166 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 166 -->
 
 La plupart des départements ministériels sont partenaires de cette action au travers de leurs engagements dans la Charte de l’égalité entre les femmes et les hommes.
 
@@ -6721,7 +6265,6 @@ Les interventions et les activités du ministère de la parité et de l’égali
 
 <!-- p. 167 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 167 -->
 
 ###### Les partenaires de l’action
 
@@ -6779,7 +6322,6 @@ Les interventions et les activités du ministère de la parité et de l’égali
 
 <!-- p. 168 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 168 -->
 
 ###### Les partenaires de l’action
 
@@ -6829,7 +6371,6 @@ Le ministère met en pratique, pour sa part, la méthode de l’approche intégr
 
 <!-- p. 169 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 169 -->
 
 \3.  l’intégration d’actions concrètes de promotion de l’égalité dans les diverses politiques, accompagnées d’objectifs quantifiés de progression ;
 
@@ -6853,30 +6394,24 @@ Il dispose de deux instruments contractuels à cet effet :
 
 -Le contrat pour la mixité des emplois concerne les entreprises de moins de 600 salariés. Ce contrat, le plus souvent individuel et nominatif, est passé entre l’État, la personne salariée et l’entreprise pour permettre à l’employeur de faciliter l’embauche, la mutation ou la promotion d’une femme dans l’entreprise. Cette aide ne peut  dépasser 50 % du montant des actions de formation ou d’amélioration des conditions de travail et 30 % du montant des salaires versés aux salariées en formation. L’objectif est d’utiliser ce contrat pour favoriser la mixité dans les secteurs où les métiers sont traditionnellement masculins, tels que le secteur de l’industrie, du bâtiment, du transport ou de la restauration.
 
-###### Indicateur n° 1 : Nombre d’accords de branche incluant une clause visant à la réduction des inégalités / nombre total d’accords de branche
-
 <!-- tableau id=p169-t528 pages=169 -->
-Indicateur n° 1 : Nombre d’accords de branche incluant une clause visant à la réduction des inégalités  / nombre total d’accords de branche
+- **Titre** : Indicateur n° 1 : Nombre d’accords de branche incluant une clause visant à la réduction des inégalités  / nombre total d’accords de branche
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 2,5 | 3,3 |  | 3,5 | 4 | 6 |
 <!-- /tableau -->
 
-###### Indicateur n° 2 : Nombre d’accords d’entreprise spécifiques sur l’égalité professionnelle / nombre total d’accords d’entreprise
-
 <!-- tableau id=p169-t616 pages=169 -->
-Indicateur n° 2 : Nombre d’accords d’entreprise spécifiques sur l’égalité professionnelle / nombre total d’accords d’entreprise
+- **Titre** : Indicateur n° 2 : Nombre d’accords d’entreprise spécifiques sur l’égalité professionnelle / nombre total d’accords d’entreprise
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 0,11 |  | 0,17 |  |  |  |
 <!-- /tableau -->
 
-###### Indicateur n° 3 : Evolution du nombre de femmes ayant bénéficié d’une amélioration des conditions de travail ou d’une promotion, quatre ans après la signature des contrats d’égalité professionnelle
-
 <!-- tableau id=p169-t703 pages=169 -->
-Indicateur n° 3 : Evolution du nombre de femmes ayant bénéficié d’une amélioration des conditions de travail ou d’une promotion, quatre ans après la signature des contrats d’égalité professionnelle
+- **Titre** : Indicateur n° 3 : Evolution du nombre de femmes ayant bénéficié d’une amélioration des conditions de travail ou d’une promotion, quatre ans après la signature des contrats d’égalité professionnelle
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6886,12 +6421,9 @@ Indicateur n° 3 : Evolution du nombre de femmes ayant bénéficié d’une amé
 
 <!-- p. 170 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 170 -->
-
-###### Indicateur n° 4 : Taux de contrats pour la mixité des emplois signés dans les secteurs de l’industrie et du bâtiment, du transport et de la restauration
 
 <!-- tableau id=p170-t107 pages=170 -->
-Indicateur n° 4 : Taux de contrats pour la mixité des emplois signés dans les secteurs de l’industrie et du bâtiment, du transport et de la restauration
+- **Titre** : Indicateur n° 4 : Taux de contrats pour la mixité des emplois signés dans les secteurs de l’industrie et du bâtiment, du transport et de la restauration
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6918,10 +6450,8 @@ La mixité au sein des filières de formation initiale scientifique et technique
 
 L’indicateur choisi permet d’apprécier l’ampleur de la diffusion de la communication sur ce prix et les effets de cette communication sur les choix d’orientation des filles. La sensibilisation de chaque établissement à ce prix représente le résultat d’une démarche auprès de la collectivité qui le compose.
 
-###### Indicateur n° 1 : Ecart entre la proportion de filles parmi les inscrits en terminale dans les filières scientifiques et techniques (séries S et STI) dans les lycées ayant eu au moins une lauréate du Prix de la vocation scientifique et technique deux ans auparavant et dans ceux qui n’en ont pas
-
 <!-- tableau id=p170-t546 pages=170 -->
-Indicateur n° 1 : Ecart entre la proportion de filles parmi les inscrits en terminale dans les filières scientifiques et techniques (séries S et STI) dans les lycées ayant eu au moins une lauréate du Prix de la vocation scientifique et technique deux ans auparavant et dans ceux qui n’en ont pas
+- **Titre** : Indicateur n° 1 : Ecart entre la proportion de filles parmi les inscrits en terminale dans les filières scientifiques et techniques (séries S et STI) dans les lycées ayant eu au moins une lauréate du Prix de la vocation scientifique et technique deux ans auparavant et dans ceux qui n’en ont pas
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6946,7 +6476,6 @@ L’indicateur est en construction. Les premières données, relatives à l’an
 
 <!-- p. 171 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 171 -->
 
 ###### Objectif n° 3 (du point de vue du citoyen) : Contribuer à augmenter la part des femmes parmi les créateurs ou repreneurs d’entreprise.
 
@@ -6964,10 +6493,8 @@ Favoriser l'accès des femmes aux prêts bancaires, c'est permettre à plus de f
 
 L’indicateur retenu permet d’évaluer indirectement dans quelle mesure l’action du FGIF contribue à accroître la part des femmes parmi les créateurs.
 
-###### Indicateur n° 1 : Part des femmes dans les créations et reprises d’entreprises
-
 <!-- tableau id=p171-t403 pages=171 -->
-Indicateur n° 1 : Part des femmes dans les créations et reprises d’entreprises
+- **Titre** : Indicateur n° 1 : Part des femmes dans les créations et reprises d’entreprises
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6990,12 +6517,9 @@ Il s’agit, dans le cadre de dispositions contractuelles à définir avec les a
 
 <!-- p. 172 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 172 -->
-
-###### Indicateur n° 1 : Taux de réponse des permanences téléphoniques nationales
 
 <!-- tableau id=p172-t097 pages=172 -->
-Indicateur n° 1 : Taux de réponse des permanences téléphoniques nationales
+- **Titre** : Indicateur n° 1 : Taux de réponse des permanences téléphoniques nationales
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7038,10 +6562,8 @@ Le levier d’action sera de compléter les critères d’agrément établis par
 
 ###### Indicateur n° 1 : Pourcentage de centres dont le coût par personne accueillie est inférieur de x % à la moyenne ;
 
-###### pourcentage de centres dont le coût par personne accueillie est supérieur de x % à la moyenne
-
 <!-- tableau id=p172-t705 pages=172 -->
-pourcentage de centres dont le coût par personne accueillie est supérieur de x % à la moyenne
+- **Titre** : pourcentage de centres dont le coût par personne accueillie est supérieur de x % à la moyenne
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7054,7 +6576,6 @@ coût inférieur coût supérieur
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 173 -->
 
 ###### Précisions méthodologiques :
 
@@ -7064,16 +6585,13 @@ coût inférieur coût supérieur
 
 <!-- p. 174 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 174 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p174-t240 pages=174 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7089,10 +6607,8 @@ coût inférieur coût supérieur
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p174-t491 pages=174 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7101,7 +6617,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  |  | 39 | 39 | 0 | 1.216.910 |
 |  | Total |  | 205 | 204 | -1 | 9.472.180 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -7116,7 +6632,6 @@ Le coût moyen indiciaire et indemnitaire hors charges sociales d’un agent de 
 
 <!-- p. 175 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 175 -->
 
 Le coût moyen indiciaire et indemnitaire hors charges sociales d’un agent de catégorie C est de  21 199 € (dont agents occasionnels et vacataires).
 
@@ -7152,12 +6667,9 @@ Les dépenses d’action sociale progressent de 50 754€. Elles sont détermin�
 
 <!-- p. 176 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 176 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p176-t122 pages=176 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -7183,10 +6695,8 @@ Les crédits d’action sociale incluent toutes les aides versées directement a
 
 ##### Action n° 01 : Accès des femmes aux responsabilités et à la prise de décision
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p176-t566 pages=176 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7204,7 +6714,6 @@ Dans le cadre de cette action, les crédits d’intervention sont consacrés au 
 
 <!-- p. 177 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 177 -->
 
 L’ensemble de ces actions sont conduites par des associations qui sont subventionnées au niveau central quand les actions sont d’intérêt national et au niveau local quand les actions sont conduites au niveau régional ou infra-régional.
 
@@ -7212,10 +6721,8 @@ Vingt-cinq associations nationales et cent associations locales sont subventionn
 
 ##### Action n° 02 : Égalité professionnelle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p177-t203 pages=177 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7247,7 +6754,6 @@ En 2003, 79 garanties FGIF ont été mises en place (soit 79 créatrices qui ont
 
 <!-- p. 178 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 178 -->
 
 Malgré l’augmentation prévue du nombre de garanties, l’abondement du FGIF sera limité à 100 000 € en 2006, ce fonds étant désormais également abondé par le fonds de cohésion sociale.
 
@@ -7263,10 +6769,8 @@ Par ailleurs, les crédits qui seront consacrés au financement des autres assoc
 
 ##### Action n° 03 : Égalité en droit et en dignité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p178-t332 pages=178 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7296,14 +6800,11 @@ Pour 2006, il est envisagé de maintenir le nombre d’associations subventionn�
 
 <!-- p. 179 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 179 -->
 
 ##### Action n° 04 : Articulation des temps de vie
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p179-t147 pages=179 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7325,10 +6826,8 @@ Pour 2006, il est envisagé de maintenir le nombre d’associations subventionn�
 
 ##### Action n° 05 : Soutien du programme égalité entre les hommes et les femmes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p179-t507 pages=179 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7338,10 +6837,8 @@ Crédits demandés pour 2006
 
 ##### Justification des éléments de la dépense par nature
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p179-t638 pages=179 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 |  |  |
 | --- | --- |
@@ -7355,12 +6852,9 @@ Outre les 204 agents rémunérés sur le programme, 18 sont mis à disposition. 
 
 <!-- p. 180 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 180 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p180-t147 pages=180 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -7368,12 +6862,11 @@ Outre les 204 agents rémunérés sur le programme, 18 sont mis à disposition. 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 27.442.180 |  | 27.442.180 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 181 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -7407,12 +6900,9 @@ Soutien du programme égalité entre les hommes et les femmes
 
 <!-- p. 182 -->
 <!-- entete-page: PLF 2006 Programme 137 : Égalité entre les hommes et les femmes -->
-<!-- pied-page: 182 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p182-t136 pages=182 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -7443,7 +6933,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 183 -->
 
 # Programme 124 :
 
@@ -7451,16 +6940,13 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 184 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 184 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p184-t244 pages=184 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7483,10 +6969,8 @@ Autorisations d’engagement
 | Totaux |  | 776.219.252 | 265.300.650 | 25.314.500 | 5.883.000 | 1.072.717.402 | 1.659.401 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p184-t662 pages=184-185 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7511,18 +6995,14 @@ Crédits de paiement
 
 <!-- p. 185 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 185 -->
 
 <!-- p. 186 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 186 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p186-t174 pages=186 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7535,10 +7015,8 @@ Autorisations d’engagement
 | Totaux |  | 755.329.953 | 240.792.444 | 17.216.000 | 3.683.000 | 1.017.021.397 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p186-t364 pages=186 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7553,12 +7031,9 @@ Crédits de paiement
 
 <!-- p. 187 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 187 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p187-t131 pages=187 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7584,14 +7059,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 188 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 188 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p188-t222 pages=188 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7620,7 +7092,6 @@ Action n°06 (35,74%)
 
 <!-- p. 189 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 189 -->
 
 ### Présentation du programme
 
@@ -7668,7 +7139,6 @@ Les finalités, les stratégies, les huit objectifs et les quatorze indicateurs 
 
 <!-- p. 190 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 190 -->
 
 ### Présentation des actions
 
@@ -7720,7 +7190,6 @@ Quatre objectifs de performance ont été déterminés dans le cadre de cette st
 
 <!-- p. 191 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 191 -->
 
 - améliorer la mise à disposition des informations utiles à la compréhension des enjeux des politiques sanitaires et sociales ;
 
@@ -7732,10 +7201,8 @@ Quatre objectifs de performance ont été déterminés dans le cadre de cette st
 
 L’activité de contrôle et d’inspection des DRASS et DDASS est une fonction essentielle sur laquelle l’Etat est fortement attendu. C’est de plus une fonction en constant développement. Elle est animée par la Mission d’animation des fonctions d’inspection (MAFI), mise en place au sein de l’Inspection générale des affaires sociales. Le champ de contrôle potentiel est considérable : environ 80 000 établissements de santé, sociaux et médico-sociaux recensés dans le fichier FINESS ; s’y ajoutent près d’un millier d’organismes de sécurité sociale et de mutuelles. L’indicateur retenu met l’accent sur les priorités de contrôle fixées aux services de l’Etat dans le champ sanitaire, social et médico-social arrêtées chaque année par la directive nationale d’orientation (DNO). Il mesure et rend ainsi compte de la proportion des structures et organismes contrôlés dans le cadre de ces thèmes prioritaires de contrôle. Les principaux leviers d’action permettant la réalisation de l’objectif sont la professionnalisation des moyens humains consacrés à la fonction contrôle dans les services déconcentrés et l’élaboration de référentiels de contrôle permettant leur pleine efficacité.
 
-###### Indicateur n° 1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO).
-
 <!-- tableau id=p191-t356 pages=191 -->
-Indicateur n° 1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO).
+- **Titre** : Indicateur n° 1 : Proportion des structures contrôlées dans le cadre de certains des thèmes prioritaires pluriannuels de contrôle arrêtés chaque année par la directive nationale d’orientation (DNO).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7753,12 +7220,9 @@ L’indicateur retenu pour mesurer la progression vers cet objectif est l’indi
 
 <!-- p. 192 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 192 -->
-
-###### Indicateur n° 1 : Impact des campagnes nationales
 
 <!-- tableau id=p192-t097 pages=192 -->
-Indicateur n° 1 : Impact des campagnes nationales
+- **Titre** : Indicateur n° 1 : Impact des campagnes nationales
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7790,10 +7254,8 @@ Les actions de ce GIP s’inscrivent dans les objectifs et stratégies développ
 
 L’indicateur global se propose de mesurer l’effet de levier financier de la subvention versée au GIP sur la contribution de partenaires à la coopération pour le développement tels que mentionnés ci-dessus et de contribuer ainsi à l’effort de la France en faveur des pays en développement.
 
-###### Indicateur n° 1 : Effet de levier de la subvention au GIP Esther auprès des partenaires (hôpitaux, ONG et autres partenaires nationaux et internationaux)
-
 <!-- tableau id=p192-t607 pages=192 -->
-Indicateur n° 1 : Effet de levier de la subvention au GIP Esther auprès des partenaires (hôpitaux, ONG et autres partenaires nationaux et internationaux)
+- **Titre** : Indicateur n° 1 : Effet de levier de la subvention au GIP Esther auprès des partenaires (hôpitaux, ONG et autres partenaires nationaux et internationaux)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7807,7 +7269,6 @@ L’effet de levier financier sur les partenaires conventionnels du GIP (ONG et 
 
 <!-- p. 193 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 193 -->
 
 L’effet de levier sur les partenaires extérieurs mesure la capacité du GIP à mobiliser des apports de financement en dehors des membres du GIP par le rapport entre la subvention allouée au GIP ESTHER (en appui financier direct non ciblé ou pour contribution à un projet) par un partenaire hors GIP (collectivité territoriale, entreprise privée, fondation, partenaire international comme l’OMS, le Fonds mondial, une banque de développement, ou les partenaires du réseau, etc.) et le montant de la subvention du ministère de la santé au GIP.
 
@@ -7827,10 +7288,8 @@ La production normative intervenant dans le champ des missions “Santé”, ”
 
 Les leviers d’action permettant la réalisation de l’objectif renvoient à l’ensemble de l’amélioration du processus de production réglementaire qui irrigue toute l’administration centrale et a fait l’objet de l’adoption d’une charte sur la qualité de la réglementation en avril 2005 ainsi que d’un guide pour chaque rédacteur. La performance en la matière dépend aussi de la maîtrise du nombre de normes au niveau de tous les acteurs et de leur application.
 
-###### Indicateur n° 1 : Retard moyen de transposition des directives
-
 <!-- tableau id=p193-t509 pages=193 -->
-Indicateur n° 1 : Retard moyen de transposition des directives
+- **Titre** : Indicateur n° 1 : Retard moyen de transposition des directives
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7861,12 +7320,9 @@ La valeur exacte de l’indicateur pour une année donnée est établie en tout 
 
 <!-- p. 194 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 194 -->
-
-###### Indicateur n° 2 : Délai moyen d’application des lois et ordonnances
 
 <!-- tableau id=p194-t122 pages=194 -->
-Indicateur n° 2 : Délai moyen d’application des lois et ordonnances
+- **Titre** : Indicateur n° 2 : Délai moyen d’application des lois et ordonnances
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7923,7 +7379,6 @@ Les services statistiques et d’études inscrivent leur production dans le cadr
 
 <!-- p. 195 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 195 -->
 
 -leur cohérence et leur non redondance avec les autres systèmes d’information (notamment pour ce qui est des statistiques) impliquant coordination avec les autres départements ministériels et les partenaires multiples des politiques sanitaires et sociales, au niveau national et au plan régional.
 
@@ -7943,10 +7398,8 @@ Le programme statistique de la DREES doit être validé par le Conseil national 
 
 Cet indicateur traduit la réponse apportée par la DREES à la demande sociale.
 
-###### Indicateur n° 1 : Taux d’évolution du nombre de citations des travaux de la DREES
-
 <!-- tableau id=p195-t448 pages=195 -->
-Indicateur n° 1 : Taux d’évolution du nombre de citations des travaux de la DREES
+- **Titre** : Indicateur n° 1 : Taux d’évolution du nombre de citations des travaux de la DREES
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7957,10 +7410,8 @@ Indicateur n° 1 : Taux d’évolution du nombre de citations des travaux de la 
 
 Source des données : indicateur calculé par le ministère à partir du nombre de retombées médias comptabilisées par l’Argus de la presse.
 
-###### Indicateur n° 2 : Part des avis du Conseil national de l’information statistique ayant fait l’objet d’une suite effective.
-
 <!-- tableau id=p195-t571 pages=195 -->
-Indicateur n° 2 : Part des avis du Conseil national de l’information statistique ayant fait l’objet d’une suite effective.
+- **Titre** : Indicateur n° 2 : Part des avis du Conseil national de l’information statistique ayant fait l’objet d’une suite effective.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7981,7 +7432,6 @@ En effet, par exception à la règle précédemment posée, le programme “éga
 
 <!-- p. 196 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 196 -->
 
 Cette action n’a pas d’autres finalités, stratégies ni objectifs de résultat que ceux des programmes de politique publique correspondants.
 
@@ -8027,7 +7477,6 @@ L’environnement de la fonction de pilotage de la sécurité sociale est marqu�
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 197 -->
 
 Cet environnement rend particulièrement complexe et exigeant le pilotage des politiques de sécurité sociale vis à vis de :
 
@@ -8067,7 +7516,6 @@ Les conventions d’objectifs et de gestion déterminent le cadre des relations 
 
 <!-- p. 198 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 198 -->
 
 L’indicateur retenu est un indicateur synthétique donnant la performance globale toutes caisses et tous type d’indicateurs confondus sur la base d’une sélection de 4 objectifs principaux pour 4 conventions d’objectifs et de gestion (CNAMTS – CNAVTS – CNAF – ACOSS) : deux indicateurs au titre de la qualité du service public, un au titre de la productivité et un au titre de la maîtrise des risques.
 
@@ -8081,10 +7529,8 @@ Après adoption par le Parlement de la réforme de la loi organique sur les lois
 
 Les principaux leviers d’action de la direction de la sécurité sociale seront la bonne définition d’une méthodologie (en cours avec l’IGAS), d’une programmation dans le temps, d’une animation des travaux par les divers acteurs impliqués dans la description du PQE.
 
-###### Indicateur n° 1 : Performance du pilotage des objectifs de gestion du régime général de sécurité sociale fixés dans les conventions d’objectifs et de gestion
-
 <!-- tableau id=p198-t396 pages=198 -->
-Indicateur n° 1 : Performance du pilotage des objectifs de gestion du régime général de sécurité sociale fixés dans les conventions d’objectifs et de gestion
+- **Titre** : Indicateur n° 1 : Performance du pilotage des objectifs de gestion du régime général de sécurité sociale fixés dans les conventions d’objectifs et de gestion
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8096,10 +7542,8 @@ Indicateur n° 1 : Performance du pilotage des objectifs de gestion du régime g
 
 Source des données : DSS.
 
-###### Indicateur n° 2 : Part du champ de la loi de financement de la sécurité sociale couvert par des projets de qualité et d’efficience
-
 <!-- tableau id=p198-t520 pages=198 -->
-Indicateur n° 2 : Part du champ de la loi de financement de la sécurité sociale couvert par des projets de qualité et d’efficience
+- **Titre** : Indicateur n° 2 : Part du champ de la loi de financement de la sécurité sociale couvert par des projets de qualité et d’efficience
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8123,7 +7567,6 @@ Les responsables de cette action sont les services support de l’administration
 
 <!-- p. 199 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 199 -->
 
 La direction soutien de l’administration centrale s’attachera à une mise à disposition des dépenses de personnel et des dépenses de fonctionnement vers les directions d’administration centrale et vers les directions des services déconcentrés (ces dernières étant titulaires d’un budget opérationnel de programme).
 
@@ -8169,7 +7612,6 @@ Les principaux leviers d’action sont les suivants : l’accélération des pro
 
 <!-- p. 200 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 200 -->
 
 ###### Indicateur n° 2 : Taux de satisfaction des chefs des services déconcentrés sur la qualité des formations initiales dispensées à l’ENSP
 
@@ -8197,10 +7639,8 @@ Le suivi de cet indicateur permettra d’agir sur les leviers suivants :
 
 - l’adaptation des compétences des enseignants.
 
-###### Indicateur n° 1 : Délai global entre les flux d’entrée et de sortie d’effectifs
-
 <!-- tableau id=p200-t381 pages=200 -->
-Indicateur n° 1 : Délai global entre les flux d’entrée et de sortie d’effectifs
+- **Titre** : Indicateur n° 1 : Délai global entre les flux d’entrée et de sortie d’effectifs
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8217,10 +7657,8 @@ Cet indicateur sera calculé au début de l’année n+1 pour l’année de cons
 
 L’indicateur sera déterminé pour la première fois en 2006, le pilotage de la performance des services de ressources humaines se mesurant dans le cadre de l’ordonnance organique de 1959 autour d’un indicateur qui n’aura plus cours à partir de 2006, le taux de vacance.
 
-###### Indicateur n° 2 : Taux de satisfaction des chefs de services déconcentrés sur la qualité des formations initiales dispensées à l’ENSP
-
 <!-- tableau id=p200-t608 pages=200 -->
-Indicateur n° 2 : Taux de satisfaction des chefs de services déconcentrés sur la qualité des formations initiales dispensées à l’ENSP
+- **Titre** : Indicateur n° 2 : Taux de satisfaction des chefs de services déconcentrés sur la qualité des formations initiales dispensées à l’ENSP
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8235,7 +7673,6 @@ Les indicateurs d’efficience retenus couvrent l’essentiel des dépenses de f
 
 <!-- p. 201 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 201 -->
 
 Les principaux leviers d’action sont les suivants : réunions plus fréquentes du comité de pilotage de chaque projet, notamment dans les phases critiques ; amélioration du système de fiches et d’indicateurs de suivi de projet ; exigences accrues en ce qui concerne les plans d’assurance qualité ; mise en place plus fréquente d’une assistance extérieure pour la réalisation des tests des nouvelles applications.
 
@@ -8251,10 +7688,8 @@ Les principaux leviers d’action sont :
 
 Les principaux leviers d’action concernent la disposition d’une base de données relative au patrimoine immobilier, la maîtrise des volumes par une sensibilisation permanente aux comportements économes (ex : fluides) ; la maîtrise des coûts par une politique d’achat active notamment pour les prestations externalisées (ex : nettoyage, gardiennage) ; la recherche de locaux et d’équipement moins coûteux car moins vétustes, l’optimisation du nombre de m² par agent, l’amélioration de la part de maintenance préventive.
 
-###### Indicateur n° 1 : Taux de dépassement des coûts et des délais en matière de grandes applications informatiques
-
 <!-- tableau id=p201-t334 pages=201 -->
-Indicateur n° 1 : Taux de dépassement des coûts et des délais en matière de grandes applications informatiques
+- **Titre** : Indicateur n° 1 : Taux de dépassement des coûts et des délais en matière de grandes applications informatiques
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8275,10 +7710,8 @@ Cet indicateur sera calculé ainsi :
 
 L’indicateur sera déterminé pour la première fois au début 2006.
 
-###### Indicateur n° 2 : Dépenses de fonctionnement
-
 <!-- tableau id=p201-t630 pages=201 -->
-Indicateur n° 2 : Dépenses de fonctionnement
+- **Titre** : Indicateur n° 2 : Dépenses de fonctionnement
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8292,12 +7725,9 @@ Les dépenses de fonctionnement concernent les frais de déplacement, de représ
 
 <!-- p. 202 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 202 -->
-
-###### Indicateur n° 3 : Coût d’exploitation et d’entretien - maintenance au m²
 
 <!-- tableau id=p202-t156 pages=202 -->
-Indicateur n° 3 : Coût d’exploitation et d’entretien - maintenance au m²
+- **Titre** : Indicateur n° 3 : Coût d’exploitation et d’entretien - maintenance au m²
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8316,16 +7746,13 @@ La nature de l’indicateur et sa cible chiffrée seront déterminées en 2006 p
 
 <!-- p. 203 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 203 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p203-t240 pages=203 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8350,16 +7777,13 @@ La nature de l’indicateur et sa cible chiffrée seront déterminées en 2006 p
 
 <!-- p. 204 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 204 -->
 
 ##### Dépenses de personnel (titre 2)
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p204-t165 pages=204 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8370,7 +7794,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  |  | 5.840 | 5.779 | -61 | 205.820.000 |
 |  | Total |  | 14.915 | 14.921 | \+6 | 770.420.000 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -8379,10 +7803,8 @@ Les commentaires qui suivent ne prennent pas en compte les transferts de personn
 
 Le programme “conduite et soutien des politiques sanitaires et sociales comprend l’ensemble du personnel de l’administration sanitaire et sociale, soit 14.839 ETPT, dont 290 agents de catégorie A fonctionnel, 3148 agents de catégorie A administratif, 1448 agents de catégorie A technique, 4173 agents de catégorie B, 5780 agents de catégorie C.
 
-###### Coût moyen indiciaire et indemnitaire hors charges sociales d’un agent
-
 <!-- tableau id=p204-t477 pages=204 -->
-Coût moyen indiciaire et indemnitaire hors charges sociales d’un agent
+- **Titre** : Coût moyen indiciaire et indemnitaire hors charges sociales d’un agent
 
 |  |  |
 | --- | --- |
@@ -8405,7 +7827,6 @@ Coût moyen indiciaire et indemnitaire hors charges sociales d’un agent
 
 <!-- p. 205 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 205 -->
 
 318 départs définitifs sont prévus pour la catégorie C, dont 113 au titre des départs à la retraite, 205 au titre des fins de contrat, détachement, disponibilité, congés parentaux … à la date moyenne du 1er juillet. Le coût moyen indiciaire et indemnitaire hors charges sociales des sortants est de 22.227 €.
 
@@ -8453,7 +7874,6 @@ Le GVT positif est estimé à 1,6% (inférieur donc à la moyenne de la fonction
 
 <!-- p. 206 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 206 -->
 
 ##### Éléments salariaux
 
@@ -8477,10 +7897,8 @@ La cinquième et dernière tranche du protocole prévoyant la revalorisation des
 
 Par ailleurs, d’autres mesures catégorielles et indemnitaires pourront être mises en œuvre en 2006 en fonction des disponibilités budgétaires, notamment une réforme des modalités d’avancement de grade par l’application de la technique du ratio promus / promouvables rendue nécessaire par le passage à la LOLF.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p206-t457 pages=206 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -8501,7 +7919,6 @@ Elle n’est pas reliée à des ratios d’activité, l’administration sanitai
 
 <!-- p. 207 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 207 -->
 
 ##### Autres éléments
 
@@ -8539,7 +7956,6 @@ Pour 2006, l’ensemble des crédits d’action sociale sont reconduits en valeu
 
 <!-- p. 208 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 208 -->
 
 ##### AUTRES ÉLÉMENTS
 
@@ -8561,10 +7977,8 @@ Ces crédits s’élèvent en 2006 à 4,844 M€ (hors maintien des rémunérati
 
 ##### Action n° 01 : État-major de l’administration sanitaire et sociale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p208-t526 pages=208 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8578,10 +7992,8 @@ Crédits demandés pour 2006
 
 Les principaux postes de dépenses concernent la communication, la coopération internationale et le programme civil de défense.
 
-###### 1. Les crédits de communication.
-
 <!-- tableau id=p208-t700 pages=208 -->
-\1. Les crédits de communication.
+- **Titre** : 1. Les crédits de communication.
 
 | Crédits demandés pour 2006 |  |
 | --- | --- |
@@ -8591,7 +8003,6 @@ Les principaux postes de dépenses concernent la communication, la coopération 
 
 <!-- p. 209 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 209 -->
 
 Ces crédits sont maintenus en valeur de 2005 à 2006.
 
@@ -8645,7 +8056,6 @@ Le déterminant de la dépense est le nombre de visites significatives de ces si
 
 <!-- p. 210 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 210 -->
 
 ###### Presse
 
@@ -8656,7 +8066,7 @@ Les déterminants sont difficiles à définir car le travail est très qualitati
 ###### 2. Les crédits de coopération internationale.
 
 <!-- tableau id=p210-t183 pages=210 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  |  |
 | --- | --- |
@@ -8690,7 +8100,6 @@ Les crédits sollicités pour 2006 (4 M€) correspondent à une légère baisse
 
 <!-- p. 211 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 211 -->
 
 La convention constitutive du GIP ESTHER a fait l'objet d'une reconduction pour une durée de trois ans à compter du 29 mars 2005 par arrêté conjoint du ministre de la santé et du ministre du budget en date du 25 mars 2005.
 
@@ -8713,7 +8122,7 @@ Les crédits d'intervention de cette action couvrent les financements afférents
 -aux programmes de coopération pluriannuels en cours de préparation entre la France et le Bureau international du travail pour les années 2006 / 2008.
 
 <!-- tableau id=p211-t376 pages=211 -->
-Le tableau suivant récapitule les crédits sollicités par programme (AE = CP).
+- **Titre** : Le tableau suivant récapitule les crédits sollicités par programme (AE = CP).
 
 | Bénéficiaires | Programmes | Crédits en 2006 |
 | --- | --- | --- |
@@ -8738,7 +8147,7 @@ La contribution de la France est fixée dans le cadre des négociations internat
 Les crédits sont maintenus en valeur de 2005 à 2006.
 
 <!-- tableau id=p211-t732 pages=211 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  |  |
 | --- | --- |
@@ -8748,7 +8157,6 @@ Crédits demandés pour 2006
 
 <!-- p. 212 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 212 -->
 
 Les crédits couvrent des dépenses consacrées essentiellement, d’une part, à la mise en place d’unités mobiles de décontamination, d’autre part, au renforcement du potentiel d’intervention médicale d’urgence pour les situations exceptionnelles. Les opérations projetées s’intègrent dans les plans de défense élaborés récemment ou en cours de réalisation.
 
@@ -8762,10 +8170,8 @@ Les crédits du programme civil de défense se décomposent comme suit :
 
 ##### Action n° 02 : Statistiques, études et recherche
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p212-t262 pages=212 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8795,7 +8201,6 @@ Ce programme comprend :
 
 <!-- p. 213 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 213 -->
 
 Deux évolutions significatives sont à souligner dans une perspective pluriannuelle. La part prise dans ce programme statistique par les opérations visant à l’évaluation des politiques publiques est de plus en plus importante, en nombre et en coût, et représentera plus de la moitié des crédits demandés en 2006. La proportion d’enquêtes réalisées en population ou auprès des usagers connaît également une montée en charge importante (là encore en nombre et en coût) par rapport aux enquêtes réalisées auprès des structures ou établissements intervenant dans le champ du ministère. Cette deuxième évolution est liée à la première dans la mesure où les opérations visant à l’évaluation des politiques publiques sont, pour une part importante, réalisées auprès des usagers.
 
@@ -8837,7 +8242,6 @@ Les opérations nouvelles dont la réalisation est envisagée concernent quant �
 
 <!-- p. 214 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 214 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -8849,10 +8253,8 @@ Ces dépenses sont destinées à financer des activités relatives à la coordin
 
 ##### Action n° 03 : Gestion des politiques sociales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p214-t369 pages=214 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8867,10 +8269,8 @@ Crédits demandés pour 2006
 | Action n° 04 : Gestion des politiques sanitaires |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p214-t568 pages=214 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8884,14 +8284,11 @@ Cette action ne comporte que des dépenses de personnel qui ont été justifiée
 
 <!-- p. 215 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 215 -->
 
 ##### Action n° 05 : Pilotage de la sécurité sociale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p215-t147 pages=215 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8906,10 +8303,8 @@ Crédits demandés pour 2006
 | Action n° 06 : Soutien de l’administration sanitaire et sociale |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p215-t346 pages=215 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8937,7 +8332,6 @@ S’il y a des dépenses les unes strictement dépendantes du nombre de personne
 
 <!-- p. 216 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 216 -->
 
 Un certain nombre de services énumérés en 1) et 2) nécessitent l’achat préalable d’équipement (ex : matériel audiovisuel, mobilier, véhicules).
 
@@ -8963,12 +8357,11 @@ Il est rappelé enfin que les crédits de titre 3 relatifs à la formation et au
 
 <!-- p. 217 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 217 -->
 
 ##### DÉPENSES D’IMMOBILIER
 
 <!-- tableau id=p217-t134 pages=217 -->
-L’administration sanitaire et sociale dispose pour l’exercice de ses missions des surfaces suivantes :
+- **Titre** : L’administration sanitaire et sociale dispose pour l’exercice de ses missions des surfaces suivantes :
 
 | Administration centrale, dont ministres et cabinets Services déconcentrés | Superficie |
 | --- | --- |
@@ -8995,10 +8388,8 @@ Les déterminants de la dépense immobilière sont analysés dans les trois poin
 
 Les crédits demandés pour 2006 s’élèvent aux montants suivants :
 
-###### M€
-
 <!-- tableau id=p217-t431 pages=217 -->
-M€
+- **Titre** : M€
 
 | Dépenses d’investissement immobilier | AE | CP |
 | --- | --- | --- |
@@ -9027,12 +8418,9 @@ Les crédits demandés pour 2006 s’élèvent aux montants suivants, strictemen
 
 <!-- p. 218 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 218 -->
-
-###### M€
 
 <!-- tableau id=p218-t091 pages=218 -->
-M€
+- **Titre** : M€
 
 | Dépenses de location | AE | CP |
 | --- | --- | --- |
@@ -9070,10 +8458,8 @@ Globalement l’ensemble de ces dépenses sont externalisées soit dans des cont
 
 Celles-ci s’élèvent en 2006 aux montants suivants :
 
-###### M€
-
 <!-- tableau id=p218-t560 pages=218 -->
-M€
+- **Titre** : M€
 
 | Dépenses d’exploitation et d’entretien immobilier | AE | CP |
 | --- | --- | --- |
@@ -9089,7 +8475,6 @@ Sur la période 2005 - 2008, c’est un programme de près de 30 M€ qui est po
 
 <!-- p. 219 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 219 -->
 
 ##### DÉPENSES D’INFORMATIQUE
 
@@ -9117,7 +8502,7 @@ Ces crédits se décomposent ainsi étant précisé que le socle des dépenses i
 <!-- /tableau -->
 
 <!-- tableau id=p219-t462 pages=219 -->
-Les principales applications en cours de développement sont les suivantes :
+- **Titre** : Les principales applications en cours de développement sont les suivantes :
 
 | Domaine et nom de l’application | Objet | Inclusion dans plan Adèle | Échéancier financier › 2006 | Échéancier financier › 2007 | Échéancier financier › Au delà | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9140,7 +8525,6 @@ Dans le domaine des systèmes d’information, les déterminants de la dépense 
 
 <!-- p. 220 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 220 -->
 
 1) Les évolutions technologiques, qui sont très rapides et qui constituent le facteur principal expliquant le niveau de tous les postes de dépense, qu’il s’agisse des infrastructures (serveurs, réseaux, logiciels de base, dispositifs de sécurité, exploitation et administration des systèmes, formation, etc.) ou des applications (développements initiaux et évolutions, progiciels, etc.). A titre d’exemple, on peut citer, entre autres, l’obsolescence rapide des matériels et des logiciels ; le rythme nécessaire des changements de version des progiciels et des applications ; les deux changements majeurs des méthodes et des techniques de développement intervenus en moins de 10 ans (client-serveur, puis applications web) ; l’explosion du trafic sur les réseaux ; l’accroissement de l’insécurité (tentatives d’intrusion sur les serveurs web, très forte activité virale sur internet….) ; le caractère foisonnant et souvent éphémère de l’offre des constructeurs de matériels et des éditeurs de logiciels.
 
@@ -9178,7 +8562,6 @@ Le budget prévisionnel de l’école pour 2006 s’élève à 49,5 M€ en term
 
 <!-- p. 221 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 221 -->
 
 L’État assure globalement les charges de fonctionnement permanentes ainsi que les traitements et indemnités des élèves non fonctionnaires, soit 28 % du budget. Sa subvention globale s’élèvera en 2006 comme en 2005 à 11 431 868 €.
 
@@ -9209,7 +8592,7 @@ Le programme des années 2006 à 2010 inclut, outre la fin des installations tec
 Cette opération est particulièrement lourde (travaux sur site occupé avec leurs nuisances, imposant de nombreux resserrements et déménagements – soit internes à Ségur-Fontenoy, soit vers le site de repli loué à Montparnasse) et longue (plus de 10 ans), afin de minimiser les coûts de la réhabilitation totale (l’achat de m2 neufs aurait conduit à un coût au moins 4 fois supérieur).
 
 <!-- tableau id=p221-t587 pages=221 -->
-L’échéancier indicatif de l’opération est le suivant :
+- **Titre** : L’échéancier indicatif de l’opération est le suivant :
 
 |  | Coût global de l’opération | Affecté et dépensé jusqu’en 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9219,12 +8602,9 @@ L’échéancier indicatif de l’opération est le suivant :
 
 <!-- p. 222 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 222 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p222-t125 pages=222 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -9232,21 +8612,18 @@ L’échéancier indicatif de l’opération est le suivant :
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 20.500.000 |  | 123.472 | 20.376.528 |
 |  | Total pour le programme | 1.093.217.402 |  | 1.065.662.797 | 27.554.605 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 223 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 223 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p223-t241 pages=223 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9257,10 +8634,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 Ces crédits correspondent aux subventions versées à l’ENSP et au GIP Esther.
 
-### Consolidation des emplois
-
 <!-- tableau id=p223-t419 pages=223 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -9269,10 +8644,8 @@ Consolidation des emplois
 | Total général |  | 15.223 | 15.229 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p223-t551 pages=223 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -9293,7 +8666,6 @@ Créé en 2002, et renouvelé en 2005 pour 3 ans,  le GIP ESTHER  est un des out
 
 <!-- p. 224 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 224 -->
 
 Le GIP ESTHER agit en lien avec la stratégie internationale mise en œuvre pour lutter contre le VIH / SIDA (diminution du prix des médicaments, création d’un fonds mondial pour la santé et le SIDA) et à coté des financements octroyés dans le cadre multilatéral. Le GIP est constitué initialement entre l’État, la FHF, la Croix Rouge française, la coordination des réseaux ville – hôpital et les associations Tulipe et Coordination Sud.
 
@@ -9315,10 +8687,8 @@ Par ailleurs, le contrat d’objectifs et de moyens pourra mesurer d’une part 
 
 Comme il l’est développé dans la partie spécifique à cette justification, le montant de la subvention est calculé ainsi : Coût unitaire moyen d’un traitement anti-rétroviral de qualité * nombre de personnes prise en charge * part de la subvention du ministère de la Santé dans les dépenses du GIP.
 
-#### Financements de l’État
-
 <!-- tableau id=p224-t535 pages=224 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9341,7 +8711,6 @@ Budget prévisionnel 2005
 
 <!-- p. 225 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 225 -->
 
 <!-- tableau id=p225-t088 pages=225 -->
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
@@ -9353,10 +8722,8 @@ Budget prévisionnel 2005
 | Total | 340.491 |  |  | 5.515.949 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p225-t243 pages=225 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -9367,7 +8734,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 226 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 226 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -9431,12 +8797,9 @@ VEILLE ET SÉCURITÉ SANITAIRES
 
 <!-- p. 227 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 227 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p227-t132 pages=227 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -9491,7 +8854,6 @@ Les dépenses des actions “ État-major de l’administration sanitaire et soc
 
 <!-- p. 228 -->
 <!-- entete-page: PLF 2006 Programme 124 : Conduite et soutien des politiques sanitaires et sociales -->
-<!-- pied-page: 228 -->
 
 Â au prorata de la masse financière de chaque
 

@@ -268,10 +268,8 @@ Le coût annuel moyen par contrat d’apprentissage s’élève à 19 200 € (
 
 L’apprentissage est de loin le dispositif le plus coûteux de la politique de l’emploi (hors activité partielle de crise).
 
-###### Tableau n° 1 : coût de l’alternance pour les finances publiques en 2022
-
 <!-- tableau id=p014-t415 pages=14 -->
-Tableau n° 1 : coût de l’alternance pour les finances publiques en 2022
+- **Titre** : Tableau n° 1 : coût de l’alternance pour les finances publiques en 2022
 
 | Financeurs et dispositifs d’intervention | Montant (en M€) |
 | --- | --- |
@@ -316,10 +314,8 @@ Depuis le 1er janvier 2020, la formation professionnelle des salariés et l’al
 
 la mise en place d’un financement stable des priorités (cf. tableaux n° 2 et 3). Depuis 2020, les budgets ont été votés chaque année avec un déséquilibre conséquent, qui s’est accru en cours de gestion.
 
-###### Tableau n° 2 : évolution du déficit de France compétences
-
 <!-- tableau id=p016-t223 pages=16 -->
-Tableau n° 2 : évolution du déficit de France compétences
+- **Titre** : Tableau n° 2 : évolution du déficit de France compétences
 
 | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -327,13 +323,11 @@ Tableau n° 2 : évolution du déficit de France compétences
 | Subventions exceptionnelles de l’État | - |  | 2 750 | 4 000 | 1 596 (LFI) |
 | Résultat de fin de gestion | 240 | - 4 621 | - 2 906 | - 1 568 |  |
 
-*  dont 3 600 M€ d’engagements afférents aux contrats d’apprentissage conclus avant la fin de l’année 2019. Source : France compétences
+- **Note** : * dont 3 600 M€ d’engagements afférents aux contrats d’apprentissage conclus avant la fin de l’année 2019. Source : France compétences
 <!-- /tableau -->
 
-###### Tableau n° 3 : recours de France compétences aux emprunts de court terme
-
 <!-- tableau id=p016-t382 pages=16 -->
-Tableau n° 3 : recours de France compétences aux emprunts de court terme
+- **Titre** : Tableau n° 3 : recours de France compétences aux emprunts de court terme
 
 | En M€ | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -341,7 +335,7 @@ Tableau n° 3 : recours de France compétences aux emprunts de court terme
 | Emprunt à court terme négocié | 400 | 1 500 | 1 725 | 2 600 |
 | Concours bancaires efef ctivement mobilisés | 369 | 876 | 1 350 | 1 050* |
 
-* montant utilisé de septembre 2022 à mars 2023. Nota bene : le conseil d’administration a autorisé le directeur général de France compétences à négocier des concours bancaires à hauteur de 3 Md€ pour la période courant de septembre 2023 à septembre 2024. Source : France compétences
+- **Note** : * montant utilisé de septembre 2022 à mars 2023. Nota bene : le conseil d’administration a autorisé le directeur général de France compétences à négocier des concours bancaires à hauteur de 3 Md€ pour la période courant de septembre 2023 à septembre 2024. Source : France compétences
 <!-- /tableau -->
 
 Privilégiant une montée en puissance rapide et massive de l’apprentissage et du compte personnel de formation, les pouvoirs publics ont d’abord mis en place les mesures favorisant un recours accru à ces deux dispositifs (libéralisation de l’offre de formation, parcours d’achat direct de formation avec la plateforme Mon compte formation, aides incitatives à l’embauche d’apprentis) avant que n’entrent en vigueur les principales mesures visant à réguler le système de formation professionnelle et d’alternance par la qualité.

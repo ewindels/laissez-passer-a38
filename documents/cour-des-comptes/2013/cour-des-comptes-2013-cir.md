@@ -418,10 +418,8 @@ Le rapporteur général de la commission des finances du Sénat souligne, dans s
 
 ###### Tableau n° 1 : prévision du coût du nouveau dispositif proposée par
 
-###### l’administration en 2007
-
 <!-- tableau id=p023-t324 pages=23 -->
-l’administration en 2007
+- **Titre** : l’administration en 2007
 
 | Année | Dépense fiscale estimée (en M€) | Dont coût du dispositif proposé par le présent article (en M€) |
 | --- | --- | --- |
@@ -431,9 +429,9 @@ l’administration en 2007
 | 2011 | 2 447 | 947 |
 | 2012 | 2 823 | 1 323 |
 | 2013 | 2 823 | 1 323 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’industrie (extrait du rapport du rapporteur général du Sénat)
+- **Source** : ministère de l’économie, des finances et de l’industrie (extrait du rapport du rapporteur général du Sénat)
+<!-- /tableau -->
 
 En réalité, le surcroît de dépense sera bien supérieur. Dès 2008, la créance constituée par les entreprises au titre du CIR s’élève à 4,155 Md€, pour atteindre 4,7 Md€ en 2009, puis 5,05 Md€ en 2010. Or c’est bien le niveau de la créance annuellement constituée par les entreprises qui détermine le coût du dispositif pour les finances publiques.
 
@@ -470,19 +468,17 @@ La dépense fiscale a deux composantes : d’une part, de moindres recettes fisc
 
 ###### Tableau n° 2 : montant des imputations et des restitutions au titre du
 
-###### CIR par année fiscale (en M€)
-
 <!-- tableau id=p025-t360 pages=25 -->
-CIR par année fiscale (en M€)
+- **Titre** : CIR par année fiscale (en M€)
 
 |  | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
 | Imputations (1) | 932,9 | 1 582,5 | 1 382,2 | 1 652,2 |
 | Restitutions (2) | 562,4 | 4 634,4 | 3 519,7 | 1 420,6 |
 | Dépenses fiscales (1)+(2) | 1 495,2 | 6 216,9 | 4 902,0 | 3 072,8 |
-<!-- /tableau -->
 
-Source : DGFiP/GF3C
+- **Source** : DGFiP/GF3C
+<!-- /tableau -->
 
 Le coût budgétaire strict du CIR, correspondant à des décaissements de la part de l’État (à savoir les restitutions), a été très fortement rehaussé par la mise en place du plan de relance : 562,4 M€ en 2008, 4 634,4 M€ en 2009, 3 519,7 M€ en 2010. Les entreprises n’ont toutefois pas utilisé à plein les facultés de remboursement ouvertes dans le plan de relance, le niveau de remboursement étant, par exemple, de 92 et 93 % pour les créances 2009 et 2010.
 
@@ -558,10 +554,8 @@ En réalité, il apparaît d’importants écarts entre la prévision de dépens
 
 ###### Tableau n° 3 : évaluation de la dépense fiscale dans les lois de
 
-###### finances initiales
-
 <!-- tableau id=p029-t288 pages=29 -->
-finances initiales
+- **Titre** : finances initiales
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,9 +564,9 @@ finances initiales
 | Projet de loi de finances 2011 |  |  | 6 200 | 4 500 | 2 100 |  |  |
 | Projet de loi de finances 2012 |  |  |  | 4 900 | 2 275 | 2 300 |  |
 | Projet de loi de finances 2013 |  |  |  |  | 3 070 | 2 853 | 3 350 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des fascicules voies et moyens
+- **Source** : Cour des comptes à partir des fascicules voies et moyens
+<!-- /tableau -->
 
 L’écart avec la prévision de dépense fiscale est de 900 M€ en 2010, 970 M€ en 2011, et 1 070 M€ en 2012, sur la base d’une dépense fiscale qui s’est finalement élevée à 3 370 M€. L’écart est donc en moyenne de 980 M€, soit 26 % de la dépense fiscale prévue.
 
@@ -884,10 +878,8 @@ Les simulations effectuées sur ces bases ont présenté des écarts importants 
 
 ###### Tableau n° 4 : estimations de la créance par la direction générale du Trésor et la direction générale de la recherche et l’innovation en 2011
 
-###### (en M€)
-
 <!-- tableau id=p047-t469 pages=47 -->
-(en M€)
+- **Titre** : (en M€)
 
 |  |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -896,9 +888,9 @@ Les simulations effectuées sur ces bases ont présenté des écarts importants 
 | › | DGRI estimation moyenne | 4 727 | 4 935 | 5 153 |  |
 | › | DGRI intervalle de confiance | 4 600-4 854 | 4 671-4 742 | 5 207-5 586 |  |
 | ›› Chiffre retenu dans le projet de loi de finances 2012 |  | 5 094 | 5 268 | 5 476 |  |
-<!-- /tableau -->
 
-Source : réponses de la direction général du Trésor et de la direction générale pour la recherche et l’innovation à la Cour
+- **Source** : réponses de la direction général du Trésor et de la direction générale pour la recherche et l’innovation à la Cour
+<!-- /tableau -->
 
 Ainsi pour la préparation du projet de loi de finances pour 2012, le scénario bas de la direction générale du Trésor (5,1 Md€ pour la créance 2011) n’était pas compris dans l’intervalle de confiance des résultats de la 24 Les données sont celles de la base GECIR de la direction générale pour la recherche et l’innovation. 25 Les méthodologies sont présentées de façon plus détaillée en annexe « Les méthodes d’estimation de la créance de la direction générale pour la recherche et l’innovation et de la direction générale du Trésor ».
 
@@ -925,10 +917,8 @@ UN INSTRUMENT AVANTAGEUX, D’UN COUT ELEVE POUR LES FINANCES PUBLIQUES 49
 
 ###### Tableau n° 5 : clé constatée pour les imputations (I) et les restitutions
 
-###### (R) (en M€)
-
 <!-- tableau id=p049-t203 pages=49 -->
-(R) (en M€)
+- **Titre** : (R) (en M€)
 
 | Année | Créance | N+1 › I | N+1 › R | N+1 › % | N+2 › I | N+2 › R | N+2 › % | N+3 › I | N+3 › R | N+3 › % | N+4 › I | N+4 › R | N+4 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -963,10 +953,8 @@ Dans ce contexte, les estimations de créances effectuées à l’été 2012 par
 
 ###### Tableau n° 6 : estimation de la DGRI et de la direction générale du
 
-###### Trésor (été 2012, M€)
-
 <!-- tableau id=p050-t360 pages=50 -->
-Trésor (été 2012, M€)
+- **Titre** : Trésor (été 2012, M€)
 
 |  | Estimation moyenne de la DGRI | Intervalle de confiance pour la DGRI (95 %) | Estimation DG Trésor › Scénario haut : effet de levier de 2 | Estimation DG Trésor › Scénario bas : effet d’addition pur |
 | --- | --- | --- | --- | --- |
@@ -974,9 +962,9 @@ Trésor (été 2012, M€)
 | 2012 | 5 527 | (5 430 – 5625) | 5 488 | 4 988 |
 | 2013 | 5 751 | (5 591 – 5915) | 5 782 | 5 132 |
 | 2014 | 6 012 | (5 792 – 6238) | 5 982 | 5 309 |
-<!-- /tableau -->
 
-Source : direction générale de la recherche et de l’innovation et direction générale du Trésor
+- **Source** : direction générale de la recherche et de l’innovation et direction générale du Trésor
+<!-- /tableau -->
 
 La dépense fiscale qui en résulte est de 3,4 à 3,7 Md€ en 2013 et de 5,1 à 5,5 Md€ en 2014 pour la direction générale du Trésor. La projection sous forme de dépense fiscale des estimations de la direction générale pour la recherche et l’innovation aboutit à un résultat comparable pour 2014 (5,4 Md€) et inférieur pour 2013 (3,2 Md€).
 
@@ -1021,10 +1009,8 @@ Dans tous les cas de figure, le niveau de la dépense fiscale associée au CIR r
 
 En effet, à cet horizon, quatre années de dispositif post-plan de relance se seront écoulées et les entreprises pourront obtenir le remboursement de leurs créances non imputées sur l’impôt sur les sociétés des exercices précédents. Ce sera donc dans le projet de loi de finances pour 2014 que, pour la première fois depuis la fin du plan de relance, la dépense fiscale correspondra à l’équivalent de 100 % de la créance constituée par les entreprises.
 
-###### Tableau n° 7 : passage de la créance à la dépense fiscale
-
 <!-- tableau id=p052-t530 pages=52 -->
-Tableau n° 7 : passage de la créance à la dépense fiscale
+- **Titre** : Tableau n° 7 : passage de la créance à la dépense fiscale
 
 | millésime de créance | Dépense fiscale › 2011 | Dépense fiscale › 2012 | Dépense fiscale › 2013 | Dépense fiscale › 2014 |
 | --- | --- | --- | --- | --- |
@@ -1033,9 +1019,9 @@ Tableau n° 7 : passage de la créance à la dépense fiscale
 | › 2012 |  |  | 45,38 % | 8,2 % |
 | › 2013 |  |  |  | 45,38 % |
 | › Dépense fiscale en % de créance | 45,38 % | 53,58 % | 61,78 % | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de la clé de répartition de la DLF
+- **Source** : Cour des comptes à partir de la clé de répartition de la DLF
+<!-- /tableau -->
 
 Ce résultat n’est pas sensible à la clé de répartition retenue pour imputer les créances sur les quatre exercices possibles. Le rythme auquel se fera la remontée entre 2012 et 2014 y est, en revanche, sensible.
 
@@ -1084,10 +1070,8 @@ UN INSTRUMENT AVANTAGEUX, D’UN COUT ELEVE POUR LES FINANCES PUBLIQUES 55
 
 #### Tableau n° 8 : simulation de créance crédit d’impôt recherche 2010, en cas de convergence de déclaration avec
 
-#### l’enquête R&D
-
 <!-- tableau id=p055-t221 pages=55 -->
-l’enquête R&D
+- **Titre** : l’enquête R&D
 
 | A partir des données 2010 SD en milliards d'euros | Dépenses éligibles au CIR* | Créance de convergence à l’enquête estimée à s tructure de déclaration constante | Créance de convergence à l’enquête estimée sous hypothèse que tout est déclaré sous le seuil des 100M € |
 | --- | --- | --- | --- |
@@ -1165,10 +1149,8 @@ En 2011, le nombre d’entreprises déclarant des dépenses de R&D pour bénéfi
 
 ###### Tableau n° 9 : évolution des déclarants et bénéficiaires du CIR, 2007-
 
-###### 2011
-
 <!-- tableau id=p059-t437 pages=59 -->
-2011
+- **Titre** : 2011
 
 | année fiscale | déclarants au CIR › nombre | déclarants au CIR › évolution n/n-1 | bénéficiaires du CIR › nombre | bénéficiaires du CIR › évolution n/n-1 |
 | --- | --- | --- | --- | --- |
@@ -1179,7 +1161,7 @@ En 2011, le nombre d’entreprises déclarant des dépenses de R&D pour bénéfi
 | ›› 2011 | 19 690 | 11% | 14 880 | 16% |
 | › évolution 2007-2011 | 100% |  | 112% |  |
 
-Sources : Chiffres du CIR 2010 , MESR mai 2012 et calculs Cour des Comptes
+- **Source** : Chiffres du CIR 2010 , MESR mai 2012 et calculs Cour des Comptes
 <!-- /tableau -->
 
 ###### Déclarants/bénéficiaires
@@ -1410,10 +1392,8 @@ Si l’on raisonne par activité principale des entreprises, on constate un glis
 
 LA DIFFICILE MESURE DE L’EFFICACITÉ DU CIR 65
 
-###### Tableau n° 12 : dépenses de R&D déclarées au crédit d’impôt recherche par secteur d’activité des bénéficiaires, 2007 et 2011
-
 <!-- tableau id=p065-t203 pages=65 -->
-Tableau n° 12 : dépenses de R&D déclarées au crédit d’impôt recherche par secteur d’activité des bénéficiaires, 2007 et 2011
+- **Titre** : Tableau n° 12 : dépenses de R&D déclarées au crédit d’impôt recherche par secteur d’activité des bénéficiaires, 2007 et 2011
 
 | dépenses déclarées (en %) | distribution selon la nomenclature* des déclarations › 2007 | distribution selon la nomenclature* des déclarations › 2011 | distribution après réaffectation des secteurs holdings et R&D › 2011 |
 | --- | --- | --- | --- |
@@ -1449,10 +1429,8 @@ Au sein des services, les entreprises des secteurs de la banque et de l’assura
 
 ###### Tableau n° 13 : principaux postes des déclarations de dépenses
 
-###### au CIR
-
 <!-- tableau id=p066-t228 pages=66 -->
-au CIR
+- **Titre** : au CIR
 
 |  |  |
 | --- | --- |
@@ -1495,15 +1473,13 @@ Sur la période 2007-2011, le montant global du crédit d’impôt recherche est
 
 La part de la créance qui revient aux entreprises déclarantes de moins de 250 salariés est restée stable sur la période autour de 35 %. On observe un glissement dans la répartition de la créance entre les entreprises de 500 à 5 000 salariés et celles de plus de 5 000 salariés : ces dernières bénéficient de 17 % de la créance en 2011 contre 15 % en 2007. En 2011, comme en 2007, les entreprises indépendantes bénéficient du tiers de la créance, les entreprises de groupes fiscalement intégrés des deux tiers.
 
-###### Tableau n° 14 : montant de la créance CIR par taille d’entreprises
-
 <!-- tableau id=p067-t438 pages=67 -->
-Tableau n° 14 : montant de la créance CIR par taille d’entreprises
+- **Titre** : Tableau n° 14 : montant de la créance CIR par taille d’entreprises
 
 | Entreprises Toutes entreprises indépendantes fiscalement en millions d'euros 2007 2011 2007 2011 moins de 10 salariés 301 246 10 à 49 salariés 673 528 50 à 99 salariés 306 193 100 à 249 salariés 522 251 moins de 250 salariés 636 1 802 424 1 218 250 à 499 salariés 183 484 62 157 500 à 1 999 salariés 1 138 230 634 91 2 000 à 4 999 salariés 480 59 5 000 salariés et plus 276 867 5 21 1 730 395 51 137 TOTAL 1 810 5 166 634 1 821 Ne sont ventilées par taille que les entreprises pour lesquelles la taille de l'entreprise est renseignée dans GECIR | Entreprises indépendantes fiscalement |
 | --- | --- |
 
-Source : MESR, GECIR - retraitements Cour des Comptes
+- **Source** : MESR, GECIR - retraitements Cour des Comptes
 <!-- /tableau -->
 
 Rapportée aux dépenses déclarées, la créance est passée de 12 % à 28 %, ce mouvement étant intervenu en 200837. Ce ratio varie relativement peu avec la taille de l’entreprise sauf pour les cas extrêmes : en 2011, les entreprises de moins de 10 salariés ont une créance correspondant à 33 % des dépenses de R&D déclarées ; pour celles de plus de 5 000 salariés, ce ratio est de 20 %.
@@ -1769,7 +1745,7 @@ Cette évolution, + 0,14 pt de pourcentage, est inférieure à celle de l’Alle
 ###### Tableau n° 15 :
 
 <!-- tableau id=p079-t354 pages=79 -->
-Effort de recherche des entreprises des principaux pays de l'OCDE
+- **Titre** : Effort de recherche des entreprises des principaux pays de l'OCDE
 
 | Etats-Unis | 2000 › 2,02 (j) | DIRDE/PIB en % › 2007 2008 › 1,93 (j) 2,04 (j) | 2009 › 2,03 (j) | 2010 › 1,93 (j) | 2011 › 1,89 (j, p) |
 | --- | --- | --- | --- | --- | --- |
@@ -1787,14 +1763,14 @@ Effort de recherche des entreprises des principaux pays de l'OCDE
 (a) Discontinuité dans la série avec l'année précédente pour laquelle les données sont disponibles.
 
 <!-- tableau id=p079-t496 pages=79 -->
-(b) Estimation ou projection du Secrétariat fondée sur des sources nationales.
+- **Titre** : (b) Estimation ou projection du Secrétariat fondée sur des sources nationales.
 
 | (j) Dépenses en capital exclues (toutes ou en partie). | (g) Sciences sociales et humaines exclues. |
 | --- | --- |
 | (p) Provisoire. | (n.d.) non disponible |
-<!-- /tableau -->
 
-Source : OCDE (PIST 2013-1), MESR-SIES Pôle Recherche et INSEE
+- **Source** : OCDE (PIST 2013-1), MESR-SIES Pôle Recherche et INSEE
+<!-- /tableau -->
 
 En France, l’évolution de la dépense de R&D des entreprises dans le PIB est légèrement inférieure à celle de la créance du CIR rapportée au PIB : 0,10 % en 2007, 0,26 % en 2011.
 
@@ -1809,10 +1785,8 @@ L’intensité en R&D des entreprises en France s'élève à 3,2 % en 2009. Elle
 
 La France a été, avec la Corée, l’un des rares pays membres de l’OCDE où les entreprises ont continué à augmenter leurs dépenses intérieures de R&D pendant la crise de 2008. Corrigées de l’évolution des prix, ces dépenses intérieures ont augmenté de 4,5 % en France sur la période 2008-2010, alors qu'elles ont stagné en Allemagne (+ 0,1 %) et diminué au Royaume-Uni (- 5,4 %) et au Japon   (- 9,6 %).
 
-###### Tableau n° 16
-
 <!-- tableau id=p080-t342 pages=80 -->
-Tableau n° 16
+- **Titre** : Tableau n° 16
 
 | Dépenses intérieures de R&D en 2008 et 2010, selon la catégorie d’entreprises en 2009 2008 2010 Contribution à (Md€) (Md€) l'évolution 2008/2010 | Dépenses intérieures de R&D en 2008 et 2010, selon la catégorie d’entreprises en 2009 2008 2010 Contribution à (Md€) (Md€) l'évolution 2008/2010 | Dépenses intérieures de R&D en 2008 et 2010, selon la catégorie d’entreprises en 2009 2008 2010 Contribution à (Md€) (Md€) l'évolution 2008/2010 | Dépenses intérieures de R&D en 2008 et 2010, selon la catégorie d’entreprises en 2009 2008 2010 Contribution à (Md€) (Md€) l'évolution 2008/2010 |
 | --- | --- | --- | --- |
@@ -1855,7 +1829,7 @@ nouvelles catégories d’entreprises
 | Grandes entreprises | 16,8 | 4 | 2,3 | 14% | 200 |
 | Ensemble | 27,4 | 7,7 | 5,2 | 19% | 13 000 |
 
-* Nombre d’entreprises arrondi à la centaine. Sources : enquête R&D, GECIR, MESR ; Esane et Lifi, Insee ; Acoss ; Note Information 13-01 MESR
+- **Note** : * Nombre d’entreprises arrondi à la centaine. Sources : enquête R&D, GECIR, MESR ; Esane et Lifi, Insee ; Acoss ; Note Information 13-01 MESR
 <!-- /tableau -->
 
 La France doit cette meilleure résistance de la recherche des entreprises au dynamisme de l’activité de recherche des PME53. Corrigées de l’évolution des prix, leurs dépenses ont augmenté de 26 % entre 2008 et 2010 et ont contribué, pour plus des deux tiers, à la croissance de la R&D des entreprises (3,2 %). Les entreprises de taille intermédiaire ont, quant à elles, contribué à hauteur de 0,9 % et les grandes entreprises de 0,3 %, en lien avec une diminution des investissements en R&D dans l’industrie automobile et l’industrie pharmaceutique.
@@ -1943,10 +1917,8 @@ Le tableau ci-dessous montre une hausse de la part de la R&D des filiales d’en
 
 ###### Tableau n° 18 : les dépenses de recherche en France des entreprises
 
-###### étrangères
-
 <!-- tableau id=p086-t248 pages=86 -->
-étrangères
+- **Titre** : étrangères
 
 | Millions d'euros | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1955,9 +1927,9 @@ Le tableau ci-dessous montre une hausse de la part de la R&D des filiales d’en
 | DIRDE | 22 503 | 23 911 | 24 753 | 25 761 | 26 426 | 27 403 |
 | Part de la DIRDE étrangère dans la | 23% | 21% | 21% | 23% | 28% | 29% |
 | DIRDE en France |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : MESR, Sies Enquêtes R&D
+- **Source** : MESR, Sies Enquêtes R&D
+<!-- /tableau -->
 
 À 29 %, la France est maintenant proche de la moyenne de l’OCDE (32,6 %) et du niveau observé dans d’autres pays européens : Pays-Bas (33 %), Suède (30 %), Espagne (34 %) ou Canada (32 %). Alors qu’auparavant, la part de la R&D des filiales étrangères en Allemagne était supérieure au niveau observé en France, la France dépasse l’Allemagne à partir de 2009 (28 % contre 27 %).
 
@@ -1987,10 +1959,8 @@ Les chiffres de l’agence française pour les investissements internationaux fi
 
 ###### Tableau n° 19 : projets d’implantation de centres de R&D
 
-###### (2001-2012)
-
 <!-- tableau id=p087-t441 pages=87 -->
-(2001-2012)
+- **Titre** : (2001-2012)
 
 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | Evolution des centres de R&D en France (2001-2012) Projets 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 | 2012 | Croissance 2001-2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2001,9 +1971,9 @@ Les chiffres de l’agence française pour les investissements internationaux fi
 | Emplois | 2001 2002 2003 | 2001 2002 2003 | 2001 2002 2003 | 2004 2005 2006 | 2004 2005 2006 | 2004 2005 2006 | 2007 2008 | 2007 2008 | 2009 | 2010 | 2011 | 2012 | Croissance 2001-2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R&D | 1251 | 1885 | 854 | 2 046 | 659 | 1 054 | 938 | 720 | 1 645 | 1 640 | 1 173 | 1 557 | 2% |
-<!-- /tableau -->
 
-Source : Bilan France AFII, 2012
+- **Source** : Bilan France AFII, 2012
+<!-- /tableau -->
 
 Toutefois, cette statistique ne dit rien des implantations finalement réalisées et ne tient pas compte des départs (fermetures ou délocalisations des centres de R&D). Il n’existe pas d’outil de suivi des investissements étrangers en matière de R&D, tenant compte des entrées et sorties.
 
@@ -2252,10 +2222,8 @@ Avec une dépense fiscale de 5,1 Md€, le CIR représenterait 3,3 points d’IS
 
 ###### Tableau n° 20 : équivalence d’une dépense fiscale de CIR en point
 
-###### d’impôt sur les sociétés
-
 <!-- tableau id=p100-t441 pages=100 -->
-d’impôt sur les sociétés
+- **Titre** : d’impôt sur les sociétés
 
 |  | 2011 | LFI 2013 | H1 | H2 |
 | --- | --- | --- | --- | --- |
@@ -2384,10 +2352,8 @@ Depuis 2011, les rémunérations allouées à des tiers au titre de prestations 
 
 ###### Tableau n° 21 : le recours aux consultants en 2011 déduit de l’assiette
 
-###### du CIR
-
 <!-- tableau id=p108-t451 pages=108 -->
-du CIR
+- **Titre** : du CIR
 
 | Salariés | Entreprises déclarant des prestations de conseil | Distribution des entreprises | Part dans le total des déclarants | Créance concernée (en M€) |
 | --- | --- | --- | --- | --- |
@@ -2397,9 +2363,9 @@ du CIR
 | > ou égal à 2000 | 50 | 1% | 24% | 356,2 |
 | Non renseigné | 360 | 11% | 12% | 131,9 |
 | Total | 3400 | 100% | 17% | 1 106,1 |
-<!-- /tableau -->
 
-Source : base GECIR
+- **Source** : base GECIR
+<!-- /tableau -->
 
 Parmi les 19 700 déclarants au CIR répertoriés dans la base GECIR du ministère de la recherche en 2011, 3 400 entreprises ont déduit des rémunérations de conseil, soit 17 % d’entre elles. Il s’agit pour les trois-quarts de PME. Les déclarations de créance concernées s’élèvent au total à 1 106 Md€ (soit 21,5 % de la créance totale) 69. Toutes les prestations de consultants ne faisant pas l’objet d’une déduction, ces données constituent une valeur minimale du recours à ces consultants.
 
@@ -2524,10 +2490,8 @@ impôts n° 63 du 26 juin 2009. Voir annexe « Éléments complémentaires sur l
 
 ###### Tableau n° 22 : synthèse des procédures de rescrits applicables au
 
-###### CIR
-
 <!-- tableau id=p114-t203 pages=114 -->
-CIR
+- **Titre** : CIR
 
 |  | Dépôt de la demande | Interlocuteur auprès duquel la demande est déposée | Opposabilité de la décision à l'administration fiscale | Accord tacite/expresse | Délai |
 | --- | --- | --- | --- | --- | --- |
@@ -2554,10 +2518,8 @@ UNE GESTION LOURDE, DES RISQUES DE FRAUDE 115
 
 ###### Tableau n° 23 : évolution des demandes de rescrits CIR de 2010 à
 
-###### 2012
-
 <!-- tableau id=p115-t203 pages=115 -->
-2012
+- **Titre** : 2012
 
 |  | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -2573,9 +2535,9 @@ UNE GESTION LOURDE, DES RISQUES DE FRAUDE 115
 | › - ANR | 18 | 13 | 20 |
 | › - MESR | 43 | 46 | 52 |
 | Total demandes de rescrit CIR (1) + (2) | 489 | 369 | 423 |
-<!-- /tableau -->
 
-Source : DGFIP, MESR, Oséo, ANR
+- **Source** : DGFIP, MESR, Oséo, ANR
+<!-- /tableau -->
 
 On enregistre moins de 500 demandes par an entre 2010 et 2012 tous interlocuteurs confondus, soit moins de 2 % des déclarants au CIR en 2011. Ce chiffre est faible en valeur absolue.
 
@@ -2594,10 +2556,8 @@ Des rescrits traités par la DGFiP, l’ANR et Oséo en 2012, il ressort que plu
 
 ###### Tableau n° 24 : suites données aux demandes de rescrits78 auprès de
 
-###### la DGFiP, de l’ANR et d’Oséo
-
 <!-- tableau id=p116-t246 pages=116 -->
-la DGFiP, de l’ANR et d’Oséo
+- **Titre** : la DGFiP, de l’ANR et d’Oséo
 
 |  | DGFIP(¹ ) › 2010 | DGFIP(¹ ) › 2011 | DGFIP(¹ ) › 2012 | ANR(²) › 2010 | ANR(²) › 2011 | ANR(²) › 2012 | OSEO(²) › 2010 | OSEO(²) › 2011 | OSEO(²) › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2605,9 +2565,9 @@ la DGFiP, de l’ANR et d’Oséo
 | › Demande refusée (travaux en cours, ...) | 6% | 15% | 16% |  |  |  | 39% | 31% | 39% |
 | › Acceptation totale | 44% | 42% | 40% | 44% | 31% | 11% | 24% | 33% | 29% |
 | › Acceptation partielle | 13% | 13% | 9% | 0% | 8% | 5% | 29% | 29% | 16% |
-<!-- /tableau -->
 
-Source : DGFIP, MESR, Oséo, ANR
+- **Source** : DGFIP, MESR, Oséo, ANR
+<!-- /tableau -->
 
 (¹ ) : saisine en vertu des dispositions des articles L.80 B 1. et L. 80 B. 3. LPF, rescrits traités par les directions
 
@@ -2660,10 +2620,8 @@ UNE GESTION LOURDE, DES RISQUES DE FRAUDE 119
 
 ###### Tableau n° 25 : choix d’affectation de la créance CIR des entreprises
 
-###### déposant auprès de la direction des grandes entreprises (en euros)
-
 <!-- tableau id=p119-t203 pages=119 -->
-déposant auprès de la direction des grandes entreprises (en euros)
+- **Titre** : déposant auprès de la direction des grandes entreprises (en euros)
 
 |  | Créances CIR Installées | Créances CIR Imputées | Créances CIR restituées | Créances CIR Disponibles |
 | --- | --- | --- | --- | --- |
@@ -2671,9 +2629,9 @@ déposant auprès de la direction des grandes entreprises (en euros)
 | CIR 2009 | 3 044 783 436 | 1 002 852 115 | 2 034 552 965 | 7 378 356 |
 | CIR 2010 | 3 155 152 139 | 1 266 025 450 | 14 576 125 | 1 874 550 564 |
 | CIR 2011 | 3 042 281 225 | 1 391 269 527 | 5 497 742 | 1 645 513 956 |
-<!-- /tableau -->
 
-Source : DGFIP/ DGE
+- **Source** : DGFIP/ DGE
+<!-- /tableau -->
 
 Comme l’illustre le tableau ci-dessus, au titre de 2011, la créance de CIR imputée par les entreprises déposant leurs déclarations de résultats à la direction des grandes entreprises (DGE) s’élève à près de 1,4 Md€ et la créance reportable à 1,6 Md€. Ces créances font l’objet d’un examen simplifié, sans qu’il soit procédé à des vérifications spécifiques sur pièces.
 
@@ -2741,18 +2699,16 @@ UNE GESTION LOURDE, DES RISQUES DE FRAUDE 123
 
 ###### Tableau n° 26 : nombre de demandes de restitutions de CIR et
 
-###### montants concernés
-
 <!-- tableau id=p123-t203 pages=123 -->
-montants concernés
+- **Titre** : montants concernés
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de demandes | 2 808 | 16 035 | 12 103 | 11 118 | 11 525 |
 | Montant restitué (en Md€) | 0,22 | 4,5 | 3,4 | 1,42 | 1,16 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 L’examen des résultats de l’activité des services fiscaux fait ressortir des écarts dans les délais de traitement des demandes de restitution. Par exemple, la direction régionale des finances publiques Rhône-Alpes a remboursé les créances CIR de sa compétence dans un délai moyen de 47 jours au cours de l’année 2011 contre un délai moyen de 126 jours à la direction régionale des finances publiques de Paris pôle fiscal de Paris-Centre la même année.
 
@@ -2760,10 +2716,8 @@ Les remboursements rejetés ont également été analysés. Ainsi la direction r
 
 ###### Tableau n° 27 : demandes de restitution de CIR supérieures à
 
-###### 50 000 € reçues et traitées (2008-2012)
-
 <!-- tableau id=p123-t511 pages=123 -->
-50 000 € reçues et traitées (2008-2012)
+- **Titre** : 50 000 € reçues et traitées (2008-2012)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2845,27 +2799,23 @@ UNE GESTION LOURDE, DES RISQUES DE FRAUDE 127
 
 ###### Tableau n° 28 : détail des restitutions pour les entreprises
 
-###### informatiques
-
 <!-- tableau id=p127-t203 pages=127 -->
-informatiques
+- **Titre** : informatiques
 
 | (en M€) | Restitutions en 2008 | Restitutions en 2009 | Restitutions en 2010 | Restitutions en 2011 |
 | --- | --- | --- | --- | --- |
 | CIR | 44,5 | 319,3 | 262,4 | 184,6 |
 | Ensemble des restitutions | 51,6 | 354,3 | 266,5 | 187,5 |
-<!-- /tableau -->
 
-Source : DGFiP GF- 3C
+- **Source** : DGFiP GF- 3C
+<!-- /tableau -->
 
 En termes de contrôles, les entreprises de l’informatique ont été moins contrôlées entre 2009 et 2011 qu’en 2008, année particulièrement haute en termes de droits rappelés (153 M€ contre 80 M€ en 2011). Pour autant sur les trois dernières années, la part des montants rappelés au titre du CIR augmente significativement (10 % en 2009 ; 26 % en 2012). Elle est de 18 M€ en 2012, soit l’équivalent de 10 % des restitutions de CIR de l’année précédente.
 
 ###### Tableau n° 29 : récapitulation des résultats du contrôle fiscal
 
-###### externe concernant les entreprises de l’informatique
-
 <!-- tableau id=p127-t418 pages=127 -->
-externe concernant les entreprises de l’informatique
+- **Titre** : externe concernant les entreprises de l’informatique
 
 | Les entreprises du secteur informatique (APE 62.0 et 63.1) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2874,9 +2824,9 @@ externe concernant les entreprises de l’informatique
 | au titre de l' Impôt sur les sociétés (en milliers d'euros ) |  | 48 245 | 24 257 | 23 176 | 21 411 | 70 838 |
 | dont crédit impot recherche (en milliers d'euros) |  | 0 | 2 429 | 3 869 | 5 618 | 18 146 |
 | part du CIR dans les droits rappelés au titre de l'IS |  | 0% | 10% | 17% | 26% | 26% |
-<!-- /tableau -->
 
-Source : DGFiP CF1
+- **Source** : DGFiP CF1
+<!-- /tableau -->
 
 D’une manière générale, la part des secteurs de services dans le crédit d’impôt recherche, plus élevée que celle qu’ils représentent dans la dépense intérieure de R&D des entreprises, appelle une certaine vigilance.
 
@@ -3018,10 +2968,8 @@ Depuis 2008, le nombre d’expertises demandées au ministère de l’enseigneme
 
 ###### Tableau n° 30 : nombre de contrôles fiscaux faisant appel au
 
-###### ministère de l’enseignement supérieur et de la recherche
-
 <!-- tableau id=p134-t520 pages=134 -->
-ministère de l’enseignement supérieur et de la recherche
+- **Titre** : ministère de l’enseignement supérieur et de la recherche
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | Évolution 2012/2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3029,9 +2977,9 @@ ministère de l’enseignement supérieur et de la recherche
 | Dont DVNI | 13 | 15 | 35 | 44 | 40 | \+ 208 % |
 | DRRT | 265 | 332 | 824 | 1098 | 1241 | \+ 368 % |
 | Total | 458 | 570 | 1069 | 1382 | 1578 | \+ 244 % |
-<!-- /tableau -->
 
-Source : DGRI  En 2010, le ministère de l’enseignement supérieur et de la recherche a réalisé 57 contrôles pour des régions hors Ile de France, qui sont comptabilisés à la ligne DRRT. Pour 2011, ce chiffre a été de 47.
+- **Source** : DGRI En 2010, le ministère de l’enseignement supérieur et de la recherche a réalisé 57 contrôles pour des régions hors Ile de France, qui sont comptabilisés à la ligne DRRT. Pour 2011, ce chiffre a été de 47.
+<!-- /tableau -->
 
 [^100]: 100 Des éléments plus détaillés sur la procédure de contrôle figurent en annexe « Éléments complémentaires sur la procédure fiscale en matière de CIR ».
 
@@ -3091,10 +3039,8 @@ De même, les contrôles fiscaux externes progressent en matière de CIR alors q
 
 ###### Tableau n° 31 : résultats du contrôle fiscal externe des entreprises au
 
-###### régime réel d’imposition
-
 <!-- tableau id=p138-t203 pages=138 -->
-régime réel d’imposition
+- **Titre** : régime réel d’imposition
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3112,7 +3058,7 @@ régime réel d’imposition
 | 12) Nombre de rectifications CIR en contrôle externe avec autres rappels | 179 | 163 | 183 | 176 | 213 | 223 | 323 | 484 | 691 |
 | 13) Contrôles avec rectification CIR et autres rappels / Total (12/5) | 76,82% | 77,99% | 75,00% | 75,86% | 79,18% | 75,59% | 74,08% | 68,95% | 58,66% |
 
-* reprise des données 2011 en l'absence des données 2012 Source : DGFIP/CF1
+- **Note** : * reprise des données 2011 en l'absence des données 2012 Source : DGFIP/CF1
 <!-- /tableau -->
 
 La montée en puissance du contrôle fiscal en matière de CIR touche toutes les entreprises, des PME aux très grandes entreprises. Ainsi sur 1178 rectifications en contrôle externe réalisées en 2012 en matière de CIR, 150 ont concerné des grandes sociétés ou des groupes intégrés fiscalement, 610 des sociétés de taille intermédiaire et 418 des PME.
@@ -3123,10 +3069,8 @@ UNE GESTION LOURDE, DES RISQUES DE FRAUDE 139
 
 ###### Tableau n° 32 : évolution du nombre de contrôles fiscaux en
 
-###### matière de CIR
-
 <!-- tableau id=p139-t203 pages=139 -->
-matière de CIR
+- **Titre** : matière de CIR
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3144,9 +3088,9 @@ matière de CIR
 | échelon National | 1,6% | 2,0% | 3,1% | 2,7% | 5,1% | 7,7% | 10,6% |
 | Montant total des rectifications sur CIR (M€) | 29 | 44 | 36 | 33 | 66 | 109 | 162 |
 | Montant moyen des rectifications sur CIR (M€) | 0,119 | 0,190 | 0,134 | 0,112 | 0,151 | 0,155 | 0,138 |
-<!-- /tableau -->
 
-Lecture : par année de réalisation du contrôle fiscal. Source : DGFIP, base Alpage, retraitée Cour des comptes
+- **Lecture** : par année de réalisation du contrôle fiscal. Source : DGFIP, base Alpage, retraitée Cour des comptes
+<!-- /tableau -->
 
 Si le nombre de rectifications notifiées aux sociétés en matière de CIR progresse, les montants financiers associés suivent la même évolution. Les montants des rectifications de CIR progressent nettement entre 2006 et 2012, avec toutefois une rupture durant les années 2008 et 2009 marquées par la mise en œuvre du plan de relance et du remboursement anticipé des créances de CIR qui s’est répercutée sur la pratique de contrôle a posteriori.
 
@@ -3220,10 +3164,8 @@ Au fil du temps, l’assiette des dépenses éligibles pour bénéficier du cré
 
 ###### Tableau n° 33 : détail des dépenses déclarées au titre de la
 
-###### gestion des brevets ou de la veille technologique
-
 <!-- tableau id=p144-t294 pages=144 -->
-gestion des brevets ou de la veille technologique
+- **Titre** : gestion des brevets ou de la veille technologique
 
 | 2007 2010 2011 2009 en millions d'euros courants Dépenses engagées au titre de | 2007 2010 2011 2009 en millions d'euros courants Dépenses engagées au titre de |
 | --- | --- |
@@ -3235,7 +3177,7 @@ gestion des brevets ou de la veille technologique
 | Veille technologique (<60 000€) | 23 57 82 101 |
 | Sous total | 443 566 600 679 |
 
-Sources : MESR, GECIR - retraitements Cour des Comptes
+- **Source** : MESR, GECIR - retraitements Cour des Comptes
 <!-- /tableau -->
 
 En 2011, ces dépenses représentent 680 M€ soit 4 % de l’assiette totale, et correspondent à une créance d’environ 190 M€. Elles ne constituent pas des activités de R&D au sens des références internationales et on peut s’interroger sur le bien-fondé du maintien de leur caractère éligible dans le cadre du CIR.
@@ -3390,10 +3332,8 @@ LES PARAMETRES D’EVOLUTION POSSIBLES DU CIR 153
 
 ###### Tableau n° 34 : simulations* de créance CIR, selon le mode de
 
-###### déclaration de la sous-traitance
-
 <!-- tableau id=p153-t204 pages=153 -->
-déclaration de la sous-traitance
+- **Titre** : déclaration de la sous-traitance
 
 | À partir des données R&D 2010 SD En milliards d’euros | Dépenses éligibles au CIR** | Créance associée |
 | --- | --- | --- |
@@ -3422,19 +3362,17 @@ La réforme de 2007, en mettant en place un crédit d’impôt fondé sur le vol
 
 ###### Tableau n° 35 : frais de fonctionnement retenus dans le CIR et
 
-###### créance associée
-
 <!-- tableau id=p154-t336 pages=154 -->
-créance associée
+- **Titre** : créance associée
 
 | (en M€) | 2007 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
 | montant déclaré | 5 625 | 6 045 | 6 546 | 5 529 |
 | taux de CIR effectif | 12,11 % | 28,04 % | 27,79 % | 28,09 % |
 | créance associée | 681 | 1 723 | 1 820 | 1 555 |
-<!-- /tableau -->
 
-Source : GECIR, retraitements et calculs Cour des comptes
+- **Source** : GECIR, retraitements et calculs Cour des comptes
+<!-- /tableau -->
 
 Le forfait retenu pour le calcul des dépenses de fonctionnement représente ainsi un paramètre important, qui mérite d’être établi au plus près de ce qui est réellement constaté par les entreprises.
 
@@ -3459,7 +3397,7 @@ La simulation du taux effectif de frais de fonctionnement résultant de ce mode 
 ###### de fonctionnement entre 2010 et 2011
 
 <!-- tableau id=p155-t491 pages=155 -->
-en milliards d'euros et en %
+- **Titre** : en milliards d'euros et en %
 
 | Régime 2010 | Régime 2010 |
 | --- | --- |
@@ -3471,7 +3409,7 @@ en milliards d'euros et en %
 | › dépenses de fonctionnement déclarées (soit 50% des dépenses de personnel, 200% jeunes chercheurs, et 75 % des dotations aux amortissements) | 5,53 |
 | Taux effectif de frais de fonctionnement | 59% |
 
-Source : GECIR 2010 et 2011, retraitements Cour des comptes
+- **Source** : GECIR 2010 et 2011, retraitements Cour des comptes
 <!-- /tableau -->
 
 Pour la créance 2011, le forfait de frais de fonctionnement retenu à compter de 2011 aboutit à un taux de 59 % de frais de fonctionnement par rapport aux dépenses de personnel. L’écart entre la simulation sur la créance de 2010 et le taux de 2011 s’explique par une forte hausse des dépenses de rémunération des chercheurs et techniciens déclarés entre 2010 et 2011 (+ 9,5 %), qui augmente la base sur laquelle le forfait de fonctionnement est établi.
@@ -3520,10 +3458,8 @@ La réforme de 2007 a maintenu ces avantages et en a porté la durée à vingt-q
 
 La combinaison de ces deux modalités de calcul dérogatoires aboutit à un crédit d’impôt correspondant à 120 % de la dépense de personnel engagée par l’entreprise. Un tel taux de soutien public, supérieur à la dépense engagée, n’apparaît pas justifié.
 
-###### Tableau n° 37 : premier recrutement d'un docteur
-
 <!-- tableau id=p158-t346 pages=158 -->
-Tableau n° 37 : premier recrutement d'un docteur
+- **Titre** : Tableau n° 37 : premier recrutement d'un docteur
 
 |  |  |
 | --- | --- |
@@ -3533,9 +3469,9 @@ Tableau n° 37 : premier recrutement d'un docteur
 | total | 120 000 € |
 | › montant du crédit d'impôt (taux de 30 %) | 36 000 € |
 | Taux du crédit d'impôt = 120 % de la rémunération avec charges sociales |  |
-<!-- /tableau -->
 
-Source: Cour des comptes, à partir de l’article 244 quater B du code général des impôts
+- **Source** : Cour des comptes, à partir de l’article 244 quater B du code général des impôts
+<!-- /tableau -->
 
 En 2011, 1 140 entreprises ont déclaré des dépenses dans ce cadre, correspondant à des rémunérations de 63,5 M€ (avant doublement). Compte tenu des deux mécanismes de doublement pratiqués, la créance associée se monte à 71 M€.
 
@@ -3549,36 +3485,31 @@ LES PARAMETRES D’EVOLUTION POSSIBLES DU CIR 159
 
 ###### Tableau n° 38 : évolution du nombre d’entreprises déclarant des
 
-###### jeunes docteurs
-
 <!-- tableau id=p159-t204 pages=159 -->
-jeunes docteurs
+- **Titre** : jeunes docteurs
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d’entreprises déclarantes au CIR ayant utilisé les doublements jeunes docteurs | 439 | 700 | 781 | 886 | 1 143 |
 | Taux de croissance |  | 59 % | 12 % | 13 % | 23 % |
 | Proportion d’entreprises déclarantes au CIR ayant utilisé les doublements jeunes docteurs | 4,5 % | 5,2 % | 4,7 % | 5,0 % | 5,8 % |
-<!-- /tableau -->
 
-Sources : Bilan du CIR 2010 et Base GECIR 2011, retraitement Cour des comptes
+- **Source** : Bilan du CIR 2010 et Base GECIR 2011, retraitement Cour des comptes
+<!-- /tableau -->
 
 Les effectifs d’entreprises concernées par ce dispositif sont ainsi limités. Ils ne rendent d’ailleurs pas compte de la croissance de l’emploi dans le domaine de la R&D.
 
-###### Tableau n° 39 : effectifs de recherche dans les entreprises
-
 <!-- tableau id=p159-t366 pages=159 -->
-Tableau n° 39 : effectifs de recherche dans les entreprises
+- **Titre** : Tableau n° 39 : effectifs de recherche dans les entreprises
 
 | en ETP | 2007 | 2010 | Evolution |
 | --- | --- | --- | --- |
 | Effectif de chercheurs | 124 577 | 139 885 | 12,3 % |
 | Effectif total de R&D | 215 891 | 230 735 | 6,9 % |
+
+- **Source** : MESR-SIES
+- **Note** : Parmi les chercheurs en entreprise, la part des docteurs est stable sur longue période, soit environ 13 % entre 1997 et 2009.
 <!-- /tableau -->
-
-Source : MESR-SIES
-
-NB : Parmi les chercheurs en entreprise, la part des docteurs est stable sur longue période, soit environ 13 % entre 1997 et 2009.
 
 L’étude actuellement conduite sous l’égide du ministère de l’enseignement supérieur et de la recherche sur l’impact des doublements pratiqués pour l’embauche des docteurs pourrait permettre d’éclairer les motifs de cette situation131.
 
@@ -3638,7 +3569,7 @@ Montant de l'IS brut (IS+CSB+CRL) 7 772,60 9 129,60 4 570,20 5 978,20 5 507,60
 ENTREPRISES DU CAC40
 
 <!-- tableau id=p161-t427 pages=161 -->
-2010
+- **Titre** : 2010
 
 |  |
 | --- |
@@ -3674,10 +3605,8 @@ Pour la créance 2011, les restitutions effectuées en 2012 se montent à près 
 
 ###### Tableau n° 41 : montant des restitutions d’impôt sur les sociétés au
 
-###### titre du CIR par année fiscale et millésime
-
 <!-- tableau id=p163-t235 pages=163 -->
-titre du CIR par année fiscale et millésime
+- **Titre** : titre du CIR par année fiscale et millésime
 
 | en millions d’euros | Restitutions en 2008 | Restitutions en 2009 | Restitutions en 2010 | Restitutions en 2011 | Restitutions en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -3691,9 +3620,9 @@ titre du CIR par année fiscale et millésime
 | Millésime 2010 | - | - | 5 | 938 | 173 |
 | Millésime 2011 | - | - | - | - | 868 |
 | Total des restitutions | 562 | 4 634 | 3 520 | 1 421 | 1 163 |
-<!-- /tableau -->
 
-Source : DGFIP/GF3C
+- **Source** : DGFIP/GF3C
+<!-- /tableau -->
 
 ##### 1 - Le remboursement anticipé pour les PME
 
@@ -3822,14 +3751,14 @@ LES PARAMETRES D’EVOLUTION POSSIBLES DU CIR 169
 
 ###### Tableau n° 42 : impact de trois hypothèses de plafonnement de la
 
-###### créance (3, 8 et 17 M€) par taille d’entreprise
-
 <!-- tableau id=p169-t216 pages=169 -->
-créance (3, 8 et 17 M€) par taille d’entreprise
+- **Titre** : créance (3, 8 et 17 M€) par taille d’entreprise
 
 | en millions d'euros | Situation réelle 2011 Montant taux Créance RD de CIR | Plafonnement de le créance à 3M€ taux Créance de CIR | Plafonnement de le créance à 8M€ taux Créance de CIR | Plafonnement de le créance à 17M€ taux Créance de CIR |
 | --- | --- | --- | --- | --- |
 | moins de 10 salariés | 916 301 33% 2 212 673 30% 1 022 306 30% 1 737 522 30% 5 886 1 802 31% 1 577 484 31% 3 751 1 138 30% 1 599 480 30% 4 346 867 20% 1229 395 32% 18 388 5 166 28% | 286 31% 655 30% 304 30% 467 27% 1 713 29% 370 23% 654 17% 186 12% 140 3% 247 20% 3 310 18% | 299 33% 669 30% 306 30% 516 30% 1 789 30% 454 29% 941 25% 340 21% 310 7% 318 26% 4 152 23% | 301 33% 673 30% 306 30% 522 30% 1 802 31% 484 31% 1 084 29% 460 29% 539 12% 367 30% 4 736 26% |
+
+- **Source** : Calculs Cour des comptes à partir des données GECIR
 
 10 à 49 salariés
 
@@ -3845,8 +3774,6 @@ créance (3, 8 et 17 M€) par taille d’entreprise
 
 5 000 salariés et plus
 <!-- /tableau -->
-
-Sources : Calculs Cour des comptes à partir des données GECIR
 
 Le plafonnement du CIR à 17 M€ est peu discriminant : il ne concerne de façon significative que les entreprises de plus de 500 salariés, engendrant une réduction modeste de la créance (- 400 M€, soit 4,74 Md€2011) et un taux de CIR moyen de 26 %. Des plafonnements plus sévères ont un impact plus fort. Le plafond à 8 M€ fait porter sur les entreprises de plus de 250 salariés près d’un milliard de baisse de créance, celui à 3 M€ impacte significativement la créance des entreprises dès qu’elles ont plus de 100 salariés (- 1,86 Md€).
 
@@ -3865,10 +3792,8 @@ L’appréciation du bénéfice coût/avantage d’une telle évolution dépend 
 
 ###### Tableau n° 43 : impact de l’abaissement du taux de CIR (16 %, 20 %
 
-###### et 25 %), par taille d’entreprise
-
 <!-- tableau id=p170-t282 pages=170 -->
-et 25 %), par taille d’entreprise
+- **Titre** : et 25 %), par taille d’entreprise
 
 | en millions d'euros | Situation réelle 2011 | 1 taux : 16% pour tous | 2 taux : 16% jusqu'à 100M€ 5% au-delà | 1 taux : 20% pour tous | 2 taux : 20% jusqu'à 100M€ 5% au-delà | 2 taux : 25% jusqu'à 100M€ 5% au-delà |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3877,6 +3802,8 @@ et 25 %), par taille d’entreprise
 | ›› moins 250 sal. |  |  |  |  |  |  |
 | ››› > 5 000 sal. |  |  |  |  |  |  |
 | ›››› non renseigné TOTAL |  |  |  |  |  |  |
+
+- **Source** : Calculs Cour des comptes à partir des données GECIR
 
 10 à 49 salariés
 
@@ -3889,8 +3816,6 @@ et 25 %), par taille d’entreprise
 500 à 1 999 sal.
 
 2 000-4 999 sal.
-
-Sources : Calculs Cour des comptes à partir des données GECIR
 <!-- /tableau -->
 
 Une baisse générale du taux de CIR pour les dépenses inférieures à 100 M€ a un impact quasi-uniforme sur toutes les entreprises, quelle que soit leur taille. Un taux à 25 % conduit à une baisse de la créance totale de 900 M€, un taux à 16 % à une baisse de 2,3 Md€. Le seuil des 100 M€ avec passage à taux de 5 % concerne essentiellement les entreprises de plus de 5 000 salariés : supprimer ce seuil leur apporte un gain proportionnel au taux général retenu (200 M€ pour un taux de 16 % ; 270 M€ pour un taux de 20 %).
@@ -3938,10 +3863,8 @@ Le troisième scénario est une variante du premier, dans lequel le taux de 30 %
 
 ###### Tableau n° 44 : impact de modulation du taux de CIR selon les
 
-###### dépenses déclarées, par taille d’entreprise
-
 <!-- tableau id=p172-t396 pages=172 -->
-dépenses déclarées, par taille d’entreprise
+- **Titre** : dépenses déclarées, par taille d’entreprise
 
 | en millions d'euros | Situation réelle 2011 | 3 taux 30% jusqu'à 2M€ 15% de 2 à 160M€ 8% au-delà | 2 taux 30% jusqu'à 2M€ 15% de 2 à 100M€ | 3 taux 30% jusqu'à 10M€ 15% de 10 à 160M€ 8% au-delà | 2 taux 30% jusqu'à 10M€ 15% de 10 à 100M€ |
 | --- | --- | --- | --- | --- | --- |
@@ -3950,6 +3873,8 @@ dépenses déclarées, par taille d’entreprise
 | ›› moins 250 sal. |  |  |  |  |  |
 | ››› > 5 000 sal. |  |  |  |  |  |
 | ›››› ille non renseignée TOTAL |  |  |  |  |  |
+
+- **Source** : Calculs Cour des comptes à partir des données GECIR
 
 10 à 49 salariés
 
@@ -3962,8 +3887,6 @@ dépenses déclarées, par taille d’entreprise
 500 à 1 999 sal.
 
 2 000-4 999 sal.
-
-Sources : Calculs Cour des comptes à partir des données GECIR
 <!-- /tableau -->
 
 Les taux de CIR appliqués par tranche de dépense permettent de discriminer de façon relativement linéaire le soutien public, évitant ainsi les effets de seuil.
@@ -4615,10 +4538,8 @@ La comparaison des différents dispositifs fiscaux proposée par le MESR indique
 <!-- p. 199 -->
 <!-- entete-page: ANNEXES 199 -->
 
-###### Différences dans les schémas des CIR dans les pays de l’OCDE
-
 <!-- tableau id=p199-t192 pages=199 -->
-Différences dans les schémas des CIR dans les pays de l’OCDE
+- **Titre** : Différences dans les schémas des CIR dans les pays de l’OCDE
 
 | Conception du dispositif |  | Volume de R&D | Volume de R&D |  | Australie, Autriche, Belgique (capital), Canada, Chili |
 | --- | --- | --- | --- | --- | --- |
@@ -4638,9 +4559,9 @@ Différences dans les schémas des CIR dans les pays de l’OCDE
 | › | Couverture des opérations d’investissement |  |  | Pologne, Espagne, Canada (jusqu’à 2013) |  |
 | › Pas de CIR |  |  |  |  | Estonie, Allemagne, Israël, Mexique (abrogé), Nouvelle- |
 | › |  |  |  |  | Zélande (abrogé), Suède |
-<!-- /tableau -->
 
-Source : OCDE 2013
+- **Source** : OCDE 2013
+<!-- /tableau -->
 
 Un financement fiscal des investissements de R&D qui place la France en tête dans les classements
 
@@ -4729,10 +4650,8 @@ Différences avec la France
 
 En 2008 (dernières données disponibles), le Research Credit (RETC) codifié en 1981 au §41 de l'Internal Revenue Code, concerne 12 736 entreprises pour un montant de crédit d’impôt de 8,3 Md$154.
 
-###### Évolution du coût du RETC entre 1997 et 2008 en M$155
-
 <!-- tableau id=p202-t465 pages=202 -->
-Évolution du coût du RETC entre 1997 et 2008 en M$155
+- **Titre** : Évolution du coût du RETC entre 1997 et 2008 en M$155
 
 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4932,7 +4851,7 @@ Sources :
 Synthèse des différentes mesures fiscales en faveur de la R&D dans le
 
 <!-- tableau id=p212-t215 pages=212 -->
-monde
+- **Titre** : monde
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4973,7 +4892,7 @@ non
 non
 
 <!-- tableau id=p213-t230 pages=213 -->
--
+- **Titre** : -
 
 |  |
 | --- |
@@ -5039,7 +4958,7 @@ Les
 non
 
 <!-- tableau id=p214-t203 pages=214 -->
-(2)
+- **Titre** : (2)
 
 |  |
 | --- |
@@ -5149,9 +5068,9 @@ Pays Réforme
 | Taux d'IS |  |  | 17% |  |  |  | 20% |  |  |  |  |
 | Réforme récente |  |  | - |  | 2008 |  |  |  |  |  |  |
 | Pays | Singapour |  |  |  | Turquie |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de l’OCDE et de l’enquête Deloitte.
+- **Source** : Cour des comptes à partir des données de l’OCDE et de l’enquête Deloitte.
+<!-- /tableau -->
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
@@ -5168,9 +5087,9 @@ Elle se fonde sur une estimation de la dépense intérieure de recherche et dév
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CIR/DIRDE | 17,1% | 18,3% | 18,4% | 18,6% | 18,7% | 18,9% | 19,0% |
-<!-- /tableau -->
 
-Source : MESR, réponse au questionnaire juin 2012
+- **Source** : MESR, réponse au questionnaire juin 2012
+<!-- /tableau -->
 
 L’estimation d’une relation entre PIB et DIRDE sur la période 1986-2010 permet d’intégrer partiellement deux effets à savoir l’impact de la réduction de la part de l’industrie dans le PIB, notamment depuis 2003, et l’impact du CIR. L’impact du CIR est réputé accroître la corrélation entre DIRDE et PIB, alors que l’impact de la réduction de la part de l’industrie tend à l’amenuiser. L’équation économétrique utilisée par la DGRI intègre implicitement ces effets.
 
@@ -5244,10 +5163,8 @@ a. une dépense extérieure vers les entreprises du groupe
 
 ###### Dépenses éligibles au CIR en 2010, estimées à partir de
 
-###### l’enquête R&D (étapes 1 et 2)
-
 <!-- tableau id=p224-t203 pages=224 -->
-l’enquête R&D (étapes 1 et 2)
+- **Titre** : l’enquête R&D (étapes 1 et 2)
 
 | 2010 SD En milliards d’euros | Dépenses internes éligibles | Dépenses externalisées vers des entités EN LIEN plafonnées | Dépenses externalisées vers des entités SANS LIEN plafonnées |
 | --- | --- | --- | --- |
@@ -5270,10 +5187,8 @@ Hypothèse haute : la sous-traitance en France est déclarée par les sous-trait
 
 ###### Simulations de créance CIR 2010, en cas de convergence de
 
-###### déclaration avec l’enquête R&D (étapes 1 et 2)
-
 <!-- tableau id=p224-t494 pages=224 -->
-déclaration avec l’enquête R&D (étapes 1 et 2)
+- **Titre** : déclaration avec l’enquête R&D (étapes 1 et 2)
 
 | A partir des données 2010 SD En milliards d’euros | Dépenses éligibles au CIR* | Créance de convergence à l’enquête estimée à structure de déclaration constante | Créance de convergence à l’enquête estimée sous hypothèse que tout est déclaré sous le seuil des 100M€ |
 | --- | --- | --- | --- |
@@ -5295,7 +5210,7 @@ Si on se place dans le cas d’une adaptation des déclarations fiscales pour in
 L’exercice suivant consiste à projeter cette créance « de convergence » vers l’atteinte entière ou partielle de la cible fixée par Europe 2020 (2 % du PIB consacrés aux dépenses des R&D des entreprises). Pour ce faire le raisonnement se fera en « instantané », c'est-à-dire à partir du PIB 2010, exprimé en euros 2010, pour plus de facilité de comparaison avec la créance actuelle constatée.
 
 <!-- tableau id=p225-t354 pages=225 -->
-En 2010, le PIB est estimé à 1 937,261 Md€, une DIRDE atteignant la cible des 2% du PIB s’élèverait donc à 38,7 Md€.
+- **Titre** : En 2010, le PIB est estimé à 1 937,261 Md€, une DIRDE atteignant la cible des 2% du PIB s’élèverait donc à 38,7 Md€.
 
 | A partir des données 2010 SD en milliards d'euros | A partir des données 2010 SD en milliards d'euros › DIRDE cible 2% | Total | entreprises ayant des dépenses éligibles au CIR* < 100M€ | entreprises ayant des dépenses éligibles au CIR* < 100M€ |
 | --- | --- | --- | --- | --- |
@@ -5308,9 +5223,9 @@ En 2010, le PIB est estimé à 1 937,261 Md€, une DIRDE atteignant la cible de
 | › 100M€ de dépenses éligibles au CIR- | Créance de |  |  | 1,2 |
 | + | convergence à cible 2% | 9,7 | 8,5 |  |
 | › -estimations sous l’hypothèse que tout est déclaré sous le seuil des 100M€- | Créance de convergence à cible 2% | 12,0 | 12,0 | 0,0 |
-<!-- /tableau -->
 
-Sources : MESR-Sies, calculs Cour des comptes
+- **Source** : MESR-Sies, calculs Cour des comptes
+<!-- /tableau -->
 
 En 2010, le PIB est estimé à 1 937,261 Md€, une DIRDE atteignant la cible des 1,6 % du PIB s’élèverait donc à 31,0 Md€.
 
@@ -5329,9 +5244,9 @@ En 2010, le PIB est estimé à 1 937,261 Md€, une DIRDE atteignant la cible de
 | Estimations à partir du PIB 2010, sous hypothèse d’un rattrapage par des entreprises ayant moins de 100M€ de dépenses éligibles au CIR | DIRDE cible 1,6% | 31,0 | 19,6 | 11,3 |
 |  | Créance de convergence à cible 1,6% | 7,3 | 6,1 | 1,2 |
 | Estimations sous l’hypothèse que tout est déclaré sous le seuil des 100M€- | Créance de convergence à cible 1,6% | 9,6 | 9,6 | 0,0 |
-<!-- /tableau -->
 
-Source : MESR-Sies, calculs Cour des comptes
+- **Source** : MESR-Sies, calculs Cour des comptes
+<!-- /tableau -->
 
 \3. Les dépenses éligibles au CIR dépassent néanmoins le seul cadre des dépenses de rémunération, de fonctionnement et externalisées présentes dans la DIRDE.
 
@@ -5352,10 +5267,8 @@ S’agissant de la créance de CIR en cas de remontée du taux de DIRDE sur PIB,
 
 ###### Simulations de créance CIR 2010, en cas d’atteinte de l’objectif de
 
-###### 2 % de DIRDE/PIB (étapes 1, 2 et 3)
-
 <!-- tableau id=p227-t324 pages=227 -->
-2 % de DIRDE/PIB (étapes 1, 2 et 3)
+- **Titre** : 2 % de DIRDE/PIB (étapes 1, 2 et 3)
 
 | A partir des données 2010 SD en milliards d'euros | A partir des données 2010 SD en milliards d'euros › DIRDE cible 2% | Total |
 | --- | --- | --- |
@@ -5365,9 +5278,9 @@ S’agissant de la créance de CIR en cas de remontée du taux de DIRDE sur PIB,
 | -estimations à partir du PIB 2010, sous hypothèse d’un rattrapage par des entreprises ayant moins de 100M€ de dépenses éligibles au CIR- | DIRDE cible 2% | 38,7 |
 |  | Créance de convergence à cible 2% | 10,7 |
 | -estimations sous l’hypothèse que tout est déclaré sous le seuil des 100M€- | Créance de convergence à cible 2% | 13,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Même au cas où l’objectif des 2 % ne serait pas pleinement rempli et où le ratio DIRD sur PIB se stabiliserait à 2,6 % avec pour hypothèse un taux de DIRD des administrations sur PIB de 1 %, le coût du dispositif se situerait entre une hypothèse basse de 8,0 Md€2010 et une hypothèse haute de 10,6 Md€2010, avec une hypothèse médiane à 9 Md€2010.
 
@@ -5376,10 +5289,8 @@ Même au cas où l’objectif des 2 % ne serait pas pleinement rempli et où le 
 
 ###### Simulations de créance CIR 2010, au cas où le ratio DIRDE/PIB
 
-###### serait limité à 1,6 % (étapes 1, 2 et 3)
-
 <!-- tableau id=p228-t203 pages=228 -->
-serait limité à 1,6 % (étapes 1, 2 et 3)
+- **Titre** : serait limité à 1,6 % (étapes 1, 2 et 3)
 
 | A partir des données 2010 SD en milliards d'euros | A partir des données 2010 SD en milliards d'euros › DIRDE cible 1,6 % | Total |
 | --- | --- | --- |
@@ -5389,9 +5300,9 @@ serait limité à 1,6 % (étapes 1, 2 et 3)
 | -estimations à partir du PIB 2010, sous hypothèse d’un rattrapage par des entreprises ayant moins de 100M€ de dépenses éligibles au CIR- | DIRDE cible 1,6 % | 31,0 |
 |  | Créance de convergence à cible 1,6% | 8,3 |
 | -estimations sous l’hypothèse que tout est déclaré sous le seuil des 100M€- | Créance de convergence à cible 1,6% | 10,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 229 -->
 <!-- entete-page: ANNEXES 229 -->
@@ -5603,7 +5514,7 @@ Le MESR réalise chaque année un reclassement de ces deux secteurs pour offrir 
 | Services | 13 297 | 46% |
 | Ensemble | 28 766 | 100% |
 
-Source : MESR- SIES Pôle recherche
+- **Source** : MESR- SIES Pôle recherche
 <!-- /tableau -->
 
 ##### 4 - Les postes de dépenses déclarées au CIR
@@ -5617,10 +5528,8 @@ Que ce soit en 2007 ou en 2011, les dépenses de R&D engagées en interne par l�
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
 
-###### Dépenses de R&D déclarées au CIR par secteur d’activité
-
 <!-- tableau id=p234-t191 pages=234 -->
-Dépenses de R&D déclarées au CIR par secteur d’activité
+- **Titre** : Dépenses de R&D déclarées au CIR par secteur d’activité
 
 | 2007 2010 2011 2009 en milliards d'euros courants Dépenses de R&D engagées en propre | 2007 2010 2011 2009 en milliards d'euros courants Dépenses de R&D engagées en propre |
 | --- | --- |
@@ -5671,10 +5580,8 @@ Les dépenses retenues dans l’assiette167 correspondent en 2011 à un peu plus
 
 Le tableau ci-dessous distingue les dépenses externalisées auprès d’entités présentant un lien de dépendance (partie supérieure) de celles qui sont confiées à des entités indépendantes (partie inférieure).
 
-###### La déclaration de dépenses de sous-traitance au CIR 2011
-
 <!-- tableau id=p236-t345 pages=236 -->
-La déclaration de dépenses de sous-traitance au CIR 2011
+- **Titre** : La déclaration de dépenses de sous-traitance au CIR 2011
 
 |  | en millions d'euros | 2011 |
 | --- | --- | --- |
@@ -6133,7 +6040,7 @@ Les effectifs ont été renforcés au sein de la DGRI au cours des deux dernièr
 Le tableau ci-dessous précise les types d’avis rendus lors des contrôles MESR. Il a été établi à partir d’un échantillon d’une majorité de contrôles, mais pas de la totalité.
 
 <!-- tableau id=p259-t450 pages=259 -->
-Avis rendus lors des contrôles CIR faisant appel au MESR
+- **Titre** : Avis rendus lors des contrôles CIR faisant appel au MESR
 
 | Répartition des avis rendus par les experts(*) | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -6171,10 +6078,8 @@ Les experts externes sont rémunérés forfaitairement pour les expertises, en f
 
 Si l’on prend en compte le coût horaire moyen d’un expert tel qu’il a été calculé par le service de gestion d’Oséo pour déterminer le coût d’un expert sectoriel dans le cadre d’un rescrit, soit 55 € par heure, on obtient le nombre d’heures moyens rémunérées passées sur l’examen d’un dossier CIR (colonne 3, tableau ci-dessous)
 
-###### Rémunération des expertises
-
 <!-- tableau id=p261-t316 pages=261 -->
-Rémunération des expertises
+- **Titre** : Rémunération des expertises
 
 |  | Examen sur pièces du dossier CIR (en brut) | Rencontre avec l'entreprise | Temps rémunéré pour l'expertise (base brute) |
 | --- | --- | --- | --- |
@@ -6186,9 +6091,9 @@ Rémunération des expertises
 | › R & D entre 1.500.001€ et 4.000.000 € | 700 € | 800 € | 12.72 heures |
 | › R & D entre 4.000.001€ et 10.000.000 € | 800 € | 900 € | 14.54 heures |
 | › R & D supérieure à 10.000.001 € | 900 € | 1 000 € | 16.36 heures |
-<!-- /tableau -->
 
-Source : délégué régional à la recherche et à la technologie de Lille retraité cour des comptes
+- **Source** : délégué régional à la recherche et à la technologie de Lille retraité cour des comptes
+<!-- /tableau -->
 
 Ce barème n’a pas évolué depuis plusieurs années alors que, depuis la réforme de 2008, certains contrôles portent sur des dépenses éligibles de plusieurs dizaines de millions d’euros, posant la question de l’ajout de nouvelles tranches au barème. D’ores et déjà, certains contrôles de créances importantes nécessitent l’intervention de deux, voire de trois experts de spécialités différentes.
 
@@ -6213,9 +6118,9 @@ Un nouvel article L. 172 G du livre des procédures fiscales a vu le jour avec l
 | 2010 | 2010 | 15/04/2011 | 31/12/2014 |
 | 2011 | 2011 | 15/04/2012 | 31/12/2015 |
 | 2012 | 2012 | 15/04/2013 | 31/12/2016 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cependant, pour les CIR 2005, 2006 et 2007, l’administration continue à appliquer la règle selon laquelle le délai de reprise expirera au terme de la troisième année qui suit l’année du remboursement de la créance CIR179. Ainsi les créances CIR 2005, 2006 et 2007 remboursées en 2009 pourront être contrôlées jusqu’au 31 décembre 2012.
 
@@ -6245,10 +6150,8 @@ Fin mai 2013, une charte a été signée au Ministère de l’Economie et des Fi
 
 ### Annexe n° 21 : dépenses de fonctionnement dans les
 
-### dépenses courantes (enquête R&D 2010)
-
 <!-- tableau id=p264-t209 pages=264 -->
-dépenses courantes (enquête R&D 2010)
+- **Titre** : dépenses courantes (enquête R&D 2010)
 
 | LES DÉPENSES INTÉRIEURES DE R&D DES ENTREPRISES PAR NATURE DE CHARGE EN 2010(*) RÉPARTITION PAR BRANCHE D'ACTIVITÉ ÉCONOMIQUE En millions d'euros (M€) DÉPENSES COURANTES (M€) Branches d'activité économique ratio frais Frais généraux / Personnel Total généraux dépenses de personnel Agriculture, sylviculture et pêche 201 137 68% 338 Industries extractives 101 105 104% 206 | LES DÉPENSES INTÉRIEURES DE R&D DES ENTREPRISES PAR NATURE DE CHARGE EN 2010(*) RÉPARTITION PAR BRANCHE D'ACTIVITÉ ÉCONOMIQUE En millions d'euros (M€) DÉPENSES COURANTES (M€) Branches d'activité économique ratio frais Frais généraux / Personnel Total généraux dépenses de personnel Agriculture, sylviculture et pêche 201 137 68% 338 Industries extractives 101 105 104% 206 |
 | --- | --- |
@@ -6257,9 +6160,9 @@ dépenses courantes (enquête R&D 2010)
 | › Fab. instrum. & appar. de mesure, essai & navigation, horlogerie 804 525 1 329 Fab. équipts d'irradiation médic., électromédic. & électrothérapeut. 62 55 117 Fab. d'équipts électriques 473 240 713 Fab. de machines et équipts non compris ailleurs 604 257 860 Industrie automobile 1 964 1 139 3 102 Construction navale, ferroviaire et militaire 165 87 252 Construction aéronautique et spatiale 1 288 1 331 2 619 | 65% 88% 51% 43% 58% 52% 103% |
 | › Autres industries manufacturières non comprises ailleurs 232 110 342 Prod. & distrib. électricité, gaz, vapeur & air conditionné 263 157 420 Prod. & distrib. eau assainisst, gestion déchets & dépollution 30 25 55 Construction 63 25 88 Transports et entreposage 30 14 44 Édition, audiovisuel et diffusion 596 178 773 Télécommunications 581 129 710 | 48% 60% 81% 40% 47% 30% 22% |
 | › Activités informatiques et services d'information 1 122 442 1 564 Activités spécialisées, scientifiques et techniques 910 340 1 250 Activités financières et d'assurance 129 68 196 Autres activités non comprises ailleurs 67 36 103 TOTAL BRANCHES 15 687 8 759 24 446 (*) Données semi-définitives s : secret statistique | 39% 37% 53% 53% 56% |
-<!-- /tableau -->
 
-Source : enquête R&D 2010, ministère de l’enseignement supérieur et de la recherche
+- **Source** : enquête R&D 2010, ministère de l’enseignement supérieur et de la recherche
+<!-- /tableau -->
 
 <!-- p. 265 -->
 <!-- entete-page: ANNEXES 265 -->

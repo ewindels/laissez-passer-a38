@@ -141,7 +141,7 @@ Enfin, le PLF 2019 poursuivra une politique mémorielle visant à accompagner la
 #### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p009-t214 pages=9 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -178,7 +178,7 @@ L’ambition de recentrer les différentes structures concernées par la gestion
 #### OBJECTIF MMB.1 (P167.1) : Sensibiliser chaque classe d'âge à l'esprit de défense par une JDC de qualité et pour un coût maîtrisé
 
 <!-- tableau id=p010-t351 pages=10 -->
-Indicateur P167.1.1 : Taux de satisfaction de l'"usager" de la JDC (du point de vue de l'usager)
+- **Titre** : Indicateur P167.1.1 : Taux de satisfaction de l'"usager" de la JDC (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Indicateur P167.1.1 : Taux de satisfaction de l'"usager" de la JDC (du point de 
 #### OBJECTIF MMB.2 (P169.1) : Liquider les dossiers avec la meilleure efficacité et la meilleure qualité possibles
 
 <!-- tableau id=p010-t489 pages=10 -->
-Indicateur P169.1.1 : Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité (du point de vue de l'usager)
+- **Titre** : Indicateur P169.1.1 : Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -342,7 +342,7 @@ L’objectif qui consiste à sensibiliser chaque classe d’âge par une journé
 #### INDICATEUR 1.1 mission Taux de satisfaction de l'"usager" de la JDC
 
 <!-- tableau id=p018-t465 pages=18 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,7 +376,7 @@ La prévision 2019 et la cible 2020 s’inscrivent dans le cadre d’une évolut
 #### INDICATEUR 1.2 Coût moyen par participant
 
 <!-- tableau id=p019-t336 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -402,10 +402,8 @@ Le BOP DSNJ du programme 167 n’étant constitué que de dépenses « métier �
 
 #### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -414,10 +412,8 @@ Le BOP DSNJ du programme 167 n’étant constitué que de dépenses « métier �
 | Total | 26 302 623 | 7 510 000 | 33 812 623 | 56 902 |
 <!-- /tableau -->
 
-#### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t388 pages=20 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -431,10 +427,8 @@ Le BOP DSNJ du programme 167 n’étant constitué que de dépenses « métier �
 
 #### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -443,10 +437,8 @@ Le BOP DSNJ du programme 167 n’étant constitué que de dépenses « métier �
 | Total | 19 787 483 | 23 056 938 | 42 844 421 | 53 817 |
 <!-- /tableau -->
 
-#### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t387 pages=21 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -458,10 +450,8 @@ Le BOP DSNJ du programme 167 n’étant constitué que de dépenses « métier �
 <!-- p. 22 -->
 <!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p022-t237 pages=22 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -480,10 +470,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p023-t224 pages=23 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -499,10 +487,8 @@ REPARTITION  PAR OPERATIONS STRATEGIQUES DES CREDITS DU PROGRAMME 167 « LIENS E
 <!-- p. 24 -->
 <!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-#### SYNTHÈSE PAR OS ET PAR TITRE (M€)
-
 <!-- tableau id=p024-t413 pages=24 -->
-SYNTHÈSE PAR OS ET PAR TITRE (M€)
+- **Titre** : SYNTHÈSE PAR OS ET PAR TITRE (M€)
 
 | OS | Répartition des crédits par OS - AE 2019 › Titre 3 | Répartition des crédits par OS - AE 2019 › Titre 5 | Répartition des crédits par OS - AE 2019 › Titre 6 | Répartition des crédits par OS - AE 2019 › Titre 7 | Répartition des crédits par OS - AE 2019 › Total | Répartition des crédits par OS - CP 2019 › Titre 3 | Répartition des crédits par OS - CP 2019 › Titre 5 | Répartition des crédits par OS - CP 2019 › Titre 6 | Répartition des crédits par OS - CP 2019 › Titre 7 | Répartition des crédits par OS - CP 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,10 +499,8 @@ SYNTHÈSE PAR OS ET PAR TITRE (M€)
 | Total | 26,30 | - | 7,51 | - | 33,81 | 26,30 | - | 7,51 | - | 33,81 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
-
 <!-- tableau id=p024-t559 pages=24 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 | Opérations stratégiques | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Engagements › Eng 2019 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › 2021 | Paiements › >2021 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -542,7 +526,7 @@ SYNTHÈSE PAR OS ET PAR TITRE (M€)
 #### TABLEAU DES FdC-AdP (EN €)
 
 <!-- tableau id=p025-t177 pages=25 -->
-Prévisions de crédits 2019
+- **Titre** : Prévisions de crédits 2019
 
 | OS | AE | CP |
 | --- | --- | --- |
@@ -553,10 +537,8 @@ Prévisions de crédits 2019
 
 #### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-#### MESURES DE TRANSFERTS
-
 <!-- tableau id=p025-t342 pages=25 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,10 +549,9 @@ MESURES DE TRANSFERTS
 
 L’intégration du dispositif « service militaire volontaire – volontariat militaire d’insertion » (SMV-VMI) aux missions du directeur du service national et de la jeunesse conduit au transfert, pour le fonctionnement de ce dispositif militaire d’accompagnement intensif et d’insertion des jeunes de 18 à 25 ans, de 2,5 M€ en AE et CP depuis la mission Défense. Comme suite à la décision prise par la présidence de la République du 2 juillet 2018, les opérations logistiques du défilé du 14 juillet sont entièrement confiées au ministère des armées (programme 167) à compter de 2019. A ce titre, le ministère des armées se voit confier les opérations antérieurement prises en charge par le ministère de la culture (programme 175 « Patrimoines »). En conséquence, le programme 167 bénéficie d’un transfert de 2,4 M€ en AE et CP depuis le programme 175.
 
-#### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p025-t625 pages=25 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p025-t625 pages=25 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -587,20 +568,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p026-t191 pages=26 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 3 491 980 |  | 42 953 703 | 43 818 052 | 2 627 631 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p026-t308 pages=26 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -612,10 +589,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 33 866 801 | 2 485 271 | 13 096 | 131 988 |
 <!-- /tableau -->
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p026-t527 pages=26 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -631,10 +606,8 @@ L'estimation des engagements non couverts par les paiements au 31 décembre 2018
 
 ACTION N° 01 52,6 %
 
-#### Liens armées-jeunesse
-
 <!-- tableau id=p027-t222 pages=27 -->
-Liens armées-jeunesse
+- **Titre** : Liens armées-jeunesse
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -648,10 +621,8 @@ La journée « défense et citoyenneté » (JDC) assure la diffusion de l’espr
 
 Le service militaire volontaire (SMV) accueille des jeunes en difficulté afin de leur assurer une formation professionnelle dans une perspective de retour à l'emploi.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t571 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -684,7 +655,7 @@ Ces dépenses sont en légère hausse par rapport à 2018, principalement en rai
 #### 2. Aspects financiers :
 
 <!-- tableau id=p028-t589 pages=28 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -710,7 +681,7 @@ Les crédits de l’OB « Rayonnement et recrutement » s’élèvent à 0,7 M�
 #### 2. Aspects financiers :
 
 <!-- tableau id=p029-t254 pages=29 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -719,10 +690,8 @@ Autorisations d’engagement et crédits de paiement (en €)
 | Total |  | 2 500 000 | 2 500 000 |  |  |  |
 <!-- /tableau -->
 
-#### SYNTHÈSE ACTION 01
-
 <!-- tableau id=p029-t443 pages=29 -->
-SYNTHÈSE ACTION 01
+- **Titre** : SYNTHÈSE ACTION 01
 
 | Opérations stratégiques | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -731,10 +700,8 @@ SYNTHÈSE ACTION 01
 | Total | 17,79 | - | - | - | 17,79 | 17,79 | - | - | - | 17,79 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p029-t575 pages=29 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Engagements › Eng 2019 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › 2021 | Paiements › >2021 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -753,10 +720,8 @@ SYNTHÈSE ACTION 01
 
 ACTION N° 02 47,4 %
 
-#### Politique de mémoire
-
 <!-- tableau id=p030-t164 pages=30 -->
-Politique de mémoire
+- **Titre** : Politique de mémoire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -776,10 +741,8 @@ La politique de mémoire vient en soutien des fondations de mémoire et des asso
 
 La politique de mémoire est conçue et conduite, pour le ministère des armées, par la direction des patrimoines, de la mémoire et des archives (DPMA). L’Office national des anciens combattants et victimes de guerre (ONAC-VG) participe à sa mise en œuvre en tant qu’opérateur sur le territoire, chargé notamment d’assurer l’entretien des sépultures de guerre en France, ainsi qu’en Algérie, au Maroc et en Tunisie, et des hauts lieux de la mémoire nationale.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t637 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -804,10 +767,8 @@ A partir de 2019, l’organisation logistique du défilé du 14 juillet, jusqu�
 
 Le budget de la politique de mémoire en 2019 s’établit à un total 16,02 M€ en AE et CP. Par rapport à 2018, il diminue de 12,18 M€ et de 14,58 M€ à périmètre constant, c’est-à-dire sans prendre en compte le transfert budgétaire de 2,4 M€. Cette baisse résulte, d’une part, de la fin de la mission de commémoration confiée au GIP « Mission du centenaire de la Première Guerre mondiale », dégageant une économie de 7,4 M€ et, d’autre part, d’un ajustement à la baisse de la dotation de 7,18 M€ lié à la reprise d’un rythme de rénovation des sépultures de guerre et lieux de mémoire plus habituel après l’effort important mis en œuvre dans le cadre du cycle du Centenaire.
 
-#### OPÉRATION STRATÉGIQUE : MÉMOIRE
-
 <!-- tableau id=p031-t372 pages=31 -->
-OPÉRATION STRATÉGIQUE : MÉMOIRE
+- **Titre** : OPÉRATION STRATÉGIQUE : MÉMOIRE
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -852,10 +813,8 @@ Le budget des subventions et transferts s’élève à 2,74 M€, en diminution 
 
 - 0,15 M€ permettront à l’ONAC-VG de poursuivre en 2019 le développement de ses actions pédagogiques : participation à l’organisation dans chaque département du concours national de la Résistance et de la Déportation, pédagogie autour des cérémonies patriotiques, actions de mémoire dans les territoires rendant hommage aux combattants et victimes de tous les conflits.
 
-#### OPÉRATION STRATÉGIQUE : SÉPULTURES DE GUERRE ET LIEUX DE MÉMOIRE
-
 <!-- tableau id=p032-t553 pages=32 -->
-OPÉRATION STRATÉGIQUE : SÉPULTURES DE GUERRE ET LIEUX DE MÉMOIRE
+- **Titre** : OPÉRATION STRATÉGIQUE : SÉPULTURES DE GUERRE ET LIEUX DE MÉMOIRE
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -890,7 +849,7 @@ A titre indicatif, la répartition des fonds de concours, des attributions de pr
 #### TABLEAU DES FdC-AdP (EN €)
 
 <!-- tableau id=p033-t531 pages=33 -->
-Prévisions de crédits 2019
+- **Titre** : Prévisions de crédits 2019
 
 | OS | AE | CP |
 | --- | --- | --- |
@@ -900,10 +859,8 @@ Prévisions de crédits 2019
 
 Ce fonds de concours provient du remboursement par la Belgique des dépenses d’entretien des sépultures militaires belges situées en France.
 
-#### SYNTHÈSE ACTION 02
-
 <!-- tableau id=p033-t719 pages=33 -->
-SYNTHÈSE ACTION 02
+- **Titre** : SYNTHÈSE ACTION 02
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,10 +872,8 @@ SYNTHÈSE ACTION 02
 <!-- p. 34 -->
 <!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p034-t149 pages=34 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Engagements › Eng 2019 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › 2021 | Paiements › >2021 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,7 +974,7 @@ Pour y parvenir, la sous-direction des pensions (SDP) s’est engagée dans une 
 #### INDICATEUR 1.1 mission Délai moyen de traitement du flux des dossiers de pension militaire d'invalidité
 
 <!-- tableau id=p038-t423 pages=38 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1066,7 +1021,7 @@ Cet objectif de performance montre les gains de productivité obtenus dans la ge
 #### INDICATEUR 2.1 Nombre moyen de dossiers de soins médicaux gratuits traités par agent
 
 <!-- tableau id=p039-t376 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,7 +1062,7 @@ L’objectif de performance de l’office national des anciens combattants et de
 #### INDICATEUR 3.1 Nombre moyen de dossiers de cartes et titres traités par agent
 
 <!-- tableau id=p040-t324 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,7 +1095,7 @@ L’objectif de performance fixe à l’Institution nationale des Invalides (INI
 #### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
 <!-- tableau id=p041-t319 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,10 +1125,8 @@ Il a été inscrit dans le contrat d'objectifs et de performance (COP) 2017-2021
 
 #### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t255 pages=42 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1200,10 +1153,8 @@ Il a été inscrit dans le contrat d'objectifs et de performance (COP) 2017-2021
 <!-- p. 43 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 43 -->
 
-#### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t256 pages=43 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1232,10 +1183,8 @@ Il a été inscrit dans le contrat d'objectifs et de performance (COP) 2017-2021
 
 #### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t255 pages=44 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1262,10 +1211,8 @@ Il a été inscrit dans le contrat d'objectifs et de performance (COP) 2017-2021
 <!-- p. 45 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 45 -->
 
-#### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t132 pages=45 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1292,10 +1239,8 @@ Il a été inscrit dans le contrat d'objectifs et de performance (COP) 2017-2021
 <!-- p. 46 -->
 <!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p046-t237 pages=46 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1321,10 +1266,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p047-t408 pages=47-48 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p047-t408 pages=47-48 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1355,10 +1299,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p049-t224 pages=49 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1387,10 +1329,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 #### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-#### Crédits de paiement du programme 169 inscrits au PLF 2017 (M€)
-
 <!-- tableau id=p050-t171 pages=50 -->
-Crédits de paiement du programme 169 inscrits au PLF 2017 (M€)
+- **Titre** : Crédits de paiement du programme 169 inscrits au PLF 2017 (M€)
 
 |  | CP | % |
 | --- | --- | --- |
@@ -1407,10 +1347,8 @@ Crédits de paiement du programme 169 inscrits au PLF 2017 (M€)
 <!-- p. 51 -->
 <!-- entete-page: PLF 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 51 -->
 
-#### Dépenses d’intervention (titre 6) inscrites au PLF 2017 (M€)
-
 <!-- tableau id=p051-t140 pages=51 -->
-Dépenses d’intervention (titre 6) inscrites au PLF 2017 (M€)
+- **Titre** : Dépenses d’intervention (titre 6) inscrites au PLF 2017 (M€)
 
 |  | CP | % |
 | --- | --- | --- |
@@ -1452,10 +1390,8 @@ Effectifs PMI 336 272 308 940 295 073 280 793 266 914 254 668 241 360 230 285 21
 <!-- p. 52 -->
 <!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-#### SYNTHÈSE PAR OS ET PAR TITRE (M€)
-
 <!-- tableau id=p052-t149 pages=52 -->
-SYNTHÈSE PAR OS ET PAR TITRE (M€)
+- **Titre** : SYNTHÈSE PAR OS ET PAR TITRE (M€)
 
 | OS | Répartition des crédits par OS - AE 2019 › Titre 3 | Répartition des crédits par OS - AE 2019 › Titre 5 | Répartition des crédits par OS - AE 2019 › Titre 6 | Répartition des crédits par OS - AE 2019 › Titre 7 | Répartition des crédits par OS - AE 2019 › Total | Répartition des crédits par OS - CP 2019 › Titre 3 | Répartition des crédits par OS - CP 2019 › Titre 5 | Répartition des crédits par OS - CP 2019 › Titre 6 | Répartition des crédits par OS - CP 2019 › Titre 7 | Répartition des crédits par OS - CP 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1463,10 +1399,8 @@ SYNTHÈSE PAR OS ET PAR TITRE (M€)
 | Total | 76,13 | - | 2 083,33 | 35,00 | 2 194,46 | 76,13 | - | 2 083,33 | 2,70 | 2 162,16 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
-
 <!-- tableau id=p052-t297 pages=52 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
 | Opérations stratégiques | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Engagements › Eng 2019 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › 2021 | Paiements › >2021 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1477,10 +1411,9 @@ SYNTHÈSE PAR OS ET PAR TITRE (M€)
 |  | Somme Eng. |  | 4 493,04 | Somme des paiements |  |  |  |  | 4 489,69 |
 <!-- /tableau -->
 
-#### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p052-t490 pages=52 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p052-t490 pages=52 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -1505,20 +1438,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p053-t187 pages=53 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | 5 078 568 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | 2 317 207 476 | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | 2 318 007 476 | Évaluation des engagements non couverts par des paiements au 31/12/2018 | 4 269 600 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p053-t304 pages=53 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1530,10 +1459,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 Totaux 2 162 390 492 18 969 600 3 520 000 14 080 000
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p053-t527 pages=53 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -1547,10 +1474,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 76,3 %
 
-#### Administration de la dette viagère
-
 <!-- tableau id=p054-t222 pages=54 -->
-Administration de la dette viagère
+- **Titre** : Administration de la dette viagère
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1570,10 +1495,8 @@ Les principaux intervenants de ces dépenses sont la DRH-MD (instruction des PMI
 
 Le paiement des pensions et de la retraite du combattant est assuré par l’intermédiaire du compte d’affectation spéciale (CAS) « Pensions » du programme 743.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t570 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1593,10 +1516,8 @@ La dotation au PLF 2019 s’établit à 965,3 M€, soit une diminution de 108,6
 <!-- p. 55 -->
 <!-- entete-page: PLF 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 55 -->
 
-#### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
-
 <!-- tableau id=p055-t136 pages=55 -->
-OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
+- **Titre** : OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1608,10 +1529,8 @@ Les dépenses prévisionnelles de pensions 2019 sont calculées selon une métho
 
 Cette prévision repose sur une hypothèse de diminution des effectifs des pensionnés de 11 407 en 2018 et 10 807 en 2019, soit une diminution moyenne de 5,27 % par an et d’une valeur moyenne du point PMI en 2019 évaluée à 14,50 €.
 
-#### Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
-
 <!-- tableau id=p055-t338 pages=55 -->
-Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
+- **Titre** : Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1641,10 +1560,8 @@ La dotation repose sur une valeur moyenne du point PMI à 14,50 € en 2019 et p
 <!-- p. 56 -->
 <!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-#### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
-
 <!-- tableau id=p056-t136 pages=56 -->
-OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
+- **Titre** : OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1654,10 +1571,8 @@ OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 Les conséquences financières de la baisse du nombre de bénéficiaires restent atténuées par les flux d’entrées. Les hypothèses de sorties, déterminées de manière statistique, à partir des données réelles du Service des retraites de l’État (SRE), sur la base d’une moyenne géométrique, sont de 59 100 sorties brutes en 2019 contre 40 491 entrants en 2019, dont 3 700 au titre des OPEX et 34 873 au titre de la carte du combattant 1962-1964.
 
-#### Évolution des effectifs et des crédits consacrés à la retraite du combattant
-
 <!-- tableau id=p056-t312 pages=56 -->
-Évolution des effectifs et des crédits consacrés à la retraite du combattant
+- **Titre** : Évolution des effectifs et des crédits consacrés à la retraite du combattant
 
 | Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1676,10 +1591,8 @@ Les conséquences financières de la baisse du nombre de bénéficiaires restent
 
 COÛTS SYNTHÉTIQUES
 
-#### SYNTHÈSE ACTION 01
-
 <!-- tableau id=p056-t622 pages=56 -->
-SYNTHÈSE ACTION 01
+- **Titre** : SYNTHÈSE ACTION 01
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,10 +1603,8 @@ SYNTHÈSE ACTION 01
 <!-- p. 57 -->
 <!-- entete-page: PLF 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 57 -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p057-t136 pages=57 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Engagements › Eng 2019 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › 2021 | Paiements › >2021 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1706,10 +1617,8 @@ SYNTHÈSE ACTION 01
 
 ACTION N° 02 5,9 %
 
-#### Gestion des droits liés aux pensions militaires d'invalidité
-
 <!-- tableau id=p057-t357 pages=57 -->
-Gestion des droits liés aux pensions militaires d'invalidité
+- **Titre** : Gestion des droits liés aux pensions militaires d'invalidité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1727,10 +1636,8 @@ Cette action recouvre les droits accessoires ouverts aux titulaires d’une pens
 
 Les principaux intervenants dans la gestion des droits liés aux pensions militaires d’invalidité sont la caisse nationale militaire de sécurité sociale (CNMSS) et l’office national des anciens combattants et victimes de guerre (ONAC-VG) pour les soins médicaux gratuits et l’appareillage, ainsi que la caisse nationale d’assurance maladie (CNAM) pour le régime de sécurité sociale des pensionnés de guerre.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p057-t711 pages=57 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1763,7 +1670,7 @@ Une revalorisation de 0,3 M€ des tarifs de rémunération des expertises PMI e
 #### Aspects financiers :
 
 <!-- tableau id=p058-t483 pages=58 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,10 +1690,8 @@ La dotation du PLF 2019 s’élève à 50,5 M€, soit une diminution de 1,9 M�
 
 ##### 1) Soins médicaux gratuits
 
-#### Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et suivi sanitaire des anciens militaires
-
 <!-- tableau id=p059-t177 pages=59 -->
-Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et suivi sanitaire des anciens militaires
+- **Titre** : Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et suivi sanitaire des anciens militaires
 
 | Année | LFI | Evolution % | Crédits consommés | Evolution % | Effectif au 31 décembre N-1 Bénéficiaires actifs | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,10 +1714,8 @@ Les bénéficiaires potentiels des soins gratuits sont les titulaires d'une pens
 
 ##### 2) Appareillage des mutilés
 
-#### Evolution des crédits consacrés à l'appareillage des mutilés (y compris les crédits dédiés au CERAH jusqu'en 2009)
-
 <!-- tableau id=p059-t522 pages=59 -->
-Evolution des crédits consacrés à l'appareillage des mutilés (y compris les crédits dédiés au CERAH jusqu'en 2009)
+- **Titre** : Evolution des crédits consacrés à l'appareillage des mutilés (y compris les crédits dédiés au CERAH jusqu'en 2009)
 
 | Année | LFI | Evolution % | Crédits consommés | Evolution % |
 | --- | --- | --- | --- | --- |
@@ -1853,7 +1756,7 @@ La dotation 2019, fixée à 10,4 M€, est stable par rapport à celle de 2018 (
 #### Fonds de concours et attribution de produits
 
 <!-- tableau id=p060-t491 pages=60 -->
-A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
+- **Titre** : A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
 
 | ACT | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP |
 | --- | --- | --- |
@@ -1879,7 +1782,7 @@ Pas de mesure nouvelle.
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p061-t184 pages=61 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1890,10 +1793,8 @@ Autorisations d’engagement et crédits de paiement (en €) :
 
 La dotation diminue de 0,5 M€ par rapport à la LFI 2018 (2,7 M€), pour s’établir à 2,2 M€.
 
-#### Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
-
 <!-- tableau id=p061-t345 pages=61 -->
-Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
+- **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
 
 | Année | LFI | Evolution % | Crédits consommés | Evolution % | Effectif au 31 décembre N-1 Bénéficiaires actifs | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1924,7 +1825,7 @@ Pas de mesure nouvelle.
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p062-t162 pages=62 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,10 +1837,8 @@ La dotation 2019, fixée à 76,9 M€, est en diminution de 4,0 M€ par rapport
 
 Cette dotation tient compte d'un trop versé prévisionnel constitué en 2018 de 4,9 M€, qui compte tenu des règles de paiement des factures à la CNAMTS, devrait minorer la consommation budgétaire pour l’année 2019. Il n'est pas précisé de ratio, l’effectif rapporté aux crédits budgétaires n’étant pas pertinent. Toutefois, sur la base de charges prévisibles égales à 81,8 M€, le coût unitaire moyen par pensionné serait de 12 923 €, pour un effectif prévisionnel moyen de 6 330 en 2019.
 
-#### Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
-
 <!-- tableau id=p062-t405 pages=62 -->
-Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
+- **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des prestations de sécurité sociale aux invalides
 
 | Année | LFI | Evolution % | Dépenses d'exercice * | Evolution % | Dépenses exécutées | Evolution % | Effectifs (N-1) | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1953,17 +1852,15 @@ Evolution des effectifs et des crédits consacrés au remboursement des prestati
 | 2018** | 80 900 000 | -5,0% | 85 759 070 | -4,2% | 83 025 539 | -1,6% | 6 748 | -12,4% |
 | 2019** | 76 900 000 | -4,9% | 80 689 948 | -5,9% | 76 900 000 | -7,4% | 5 911 | -12,4% |
 
-* Les dépenses d'exercice correspondent aux dépenses N-1 facturées en année N par la CNAMTS
+- **Note** : * Les dépenses d'exercice correspondent aux dépenses N-1 facturées en année N par la CNAMTS
 
 **Consommation et effectifs prévisionnels
 <!-- /tableau -->
 
 COÛTS SYNTHÉTIQUES
 
-#### SYNTHÈSE ACTION 02
-
 <!-- tableau id=p062-t680 pages=62 -->
-SYNTHÈSE ACTION 02
+- **Titre** : SYNTHÈSE ACTION 02
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1974,10 +1871,8 @@ SYNTHÈSE ACTION 02
 <!-- p. 63 -->
 <!-- entete-page: PLF 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 63 -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p063-t136 pages=63 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Engagements › Eng 2019 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › 2021 | Paiements › >2021 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1990,10 +1885,8 @@ SYNTHÈSE ACTION 02
 
 ACTION N° 03 16,8 %
 
-#### Solidarité
-
 <!-- tableau id=p063-t340 pages=63 -->
-Solidarité
+- **Titre** : Solidarité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2005,10 +1898,8 @@ Cette action concerne les prestations et avantages particuliers couverts au titr
 
 Les principaux intervenants sont la DRH-MD (rentes mutualistes), la DPMA (subventions aux associations) et les trois opérateurs.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t589 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2042,7 +1933,7 @@ Pas de mesure nouvelle.
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p064-t322 pages=64 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2054,10 +1945,8 @@ La dotation 2019, fixée à 234,7 M€, est en baisse de 12,7 M€ par rapport �
 
 Cette dotation tient compte de l'augmentation du coût moyen de la majoration par bénéficiaire observée ces dernières années, qui résulte en partie de la revalorisation annuelle des taux de majoration légale. Toutefois, cette augmentation est compensée par la diminution du nombre de bénéficiaires, permettant de prévoir pour 2019 une baisse du montant des remboursements aux organismes mutualistes.
 
-#### Evolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
-
 <!-- tableau id=p064-t543 pages=64 -->
-Evolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
+- **Titre** : Evolution des effectifs et des crédits consacrés aux majorations des rentes mutualistes des anciens combattants et victimes de guerre
 
 | Année | LFI | Evolution % | Dépenses d'exercice * | Evolution % | Dépenses exécutées | Evolution % | Effectifs (N-1) | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2072,7 +1961,7 @@ Evolution des effectifs et des crédits consacrés aux majorations des rentes mu
 | 2018** | 247 400 000 | -1,8% | 237 000 000 | -3,1% | 237 000 000 | 1,3% | 340 918 | -3,4% |
 | 2019** | 234 700 000 | -5,1% | 234 700 000 | -1,0% | 234 700 000 | 1,3% | 330 757 | -3,0% |
 
-* Les dépenses d'exercice correspondent uax dépenses N-1 facturées en année N par les sociétés mutualistes
+- **Note** : * Les dépenses d'exercice correspondent uax dépenses N-1 facturées en année N par les sociétés mutualistes
 
 **Consommation et effectifs prévisionnels
 <!-- /tableau -->
@@ -2091,7 +1980,7 @@ La dotation de 260 000 € versée les années précédentes est réévaluée à
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p065-t321 pages=65 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre › Nombre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2112,7 +2001,7 @@ Les crédits de cette sous-action, soit 50 000€, sont redéployés en 2019 ver
 #### Aspects financiers :
 
 <!-- tableau id=p065-t631 pages=65 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2137,7 +2026,7 @@ La dotation de la sous-action est reconduite en 2019, à hauteur de 26,4 M€.
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p066-t272 pages=66 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2164,7 +2053,7 @@ La subvention pour charges de service public (SCSP) est réduite de 0,4M € par
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p066-t645 pages=66 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2191,7 +2080,7 @@ La dotation 2019 du P169 en appui à la mise en œuvre du nouveau projet d’ét
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p067-t272 pages=67 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2222,7 +2111,7 @@ La subvention pour charge de service public de l'Ordre de la Libération - CNCCL
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p068-t162 pages=68 -->
-Autorisations d’engagement et crédits de paiement (en €) :
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €) :
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2235,10 +2124,8 @@ La dotation de 1,7 M€ correspond à la subvention pour charge de service publi
 
 COÛTS SYNTHÉTIQUES
 
-#### Synthèse ACTION 03
-
 <!-- tableau id=p068-t343 pages=68 -->
-Synthèse ACTION 03
+- **Titre** : Synthèse ACTION 03
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2246,10 +2133,8 @@ Synthèse ACTION 03
 | Total | 71,43 | - | 261,41 | 35,00 | 367,84 | 71,43 | - | 261,41 | 2,70 | 335,54 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p068-t461 pages=68 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Engagements › Eng 2019 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › 2021 | Paiements › >2021 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2262,10 +2147,8 @@ Synthèse ACTION 03
 
 ACTION N° 07 1,1 %
 
-#### Actions en faveur des rapatriés
-
 <!-- tableau id=p068-t662 pages=68 -->
-Actions en faveur des rapatriés
+- **Titre** : Actions en faveur des rapatriés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2276,10 +2159,8 @@ Actions en faveur des rapatriés
 <!-- p. 69 -->
 <!-- entete-page: PLF 2019 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 69 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t156 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2305,7 +2186,7 @@ La dotation accordée aux autres mesures en faveur des rapatriés s’établit �
 #### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
 <!-- tableau id=p069-t638 pages=69 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2019 › AE | Prévisions de crédits 2019 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2322,10 +2203,8 @@ La dotation 2019 de l’action 7 s’établit à 23,22 M€ en crédits budgéta
 
 COÛTS SYNTHÉTIQUES
 
-#### Synthèse ACTION 07
-
 <!-- tableau id=p070-t178 pages=70 -->
-Synthèse ACTION 07
+- **Titre** : Synthèse ACTION 07
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2333,10 +2212,8 @@ Synthèse ACTION 07
 | Total | - | - | 23,22 | - | 23,22 | - | - | 23,22 | - | 23,22 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
-
 <!-- tableau id=p070-t279 pages=70 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
 | Opérations stratégiques | Engagements › RàP à fin 2017 | Engagements › Eng 2018 | Engagements › Eng 2019 | Paiements › 2018 | Paiements › 2019 | Paiements › 2020 | Paiements › 2021 | Paiements › >2021 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2350,17 +2227,17 @@ Synthèse ACTION 07
 <!-- p. 71 -->
 <!-- entete-page: PLF 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 71 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p071-t127 pages=71 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p071-t267 pages=71 unite="(en milliers d’euros)" -->
+<!-- tableau id=p071-t267 pages=71 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 71 451 | 71 451 | 71 426 | 71 426 |
@@ -2371,10 +2248,8 @@ OPÉRATEURS
 
 #### CONSOLIDATION DES EMPLOIS
 
-#### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p071-t470 pages=71 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2389,10 +2264,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 72 -->
 <!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2019 -->
 
-#### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p072-t151 pages=72 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2440,10 +2313,9 @@ Concernant l’infrastructure, la mise en œuvre du nouveau projet d’établiss
 
 La période de mise en œuvre du nouveau projet d’établissement, correspondant à la réalisation de la totalité des travaux immobiliers et d’infrastructure, a été évaluée à 7 ans, avec un début prévisionnel des travaux lourds au premier semestre 2019. Le coût global du projet est estimé à environ 50 M€, dont 11,2 M€ seront financés sur la trésorerie de l’établissement, etpar des subventions d’investissement en provenance du programme 169.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p073-t684 pages=73 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p073-t684 pages=73 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2465,10 +2337,9 @@ La ligne « dotations en fonds propres » correspond au soutien apporté en 2019
 
 La différence entre le montant de la dotation en fonds propre du tableau de financement de l’État (0,8 M€) et le mon-tant du financement de l'actif par l’État (0,896 M€) du tableau de financement abrégé s'explique par l'existence de contrats de recherche financés par d'autres ministères que celui des armées.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p074-t364 pages=74 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p074-t364 pages=74 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2495,10 +2366,9 @@ Créé en 1916, l’ONAC-VG apporte depuis un siècle un soutien moral et matér
 
 L’action 7 « action en faveur des rapatriés » du programme 169 regroupe les crédits budgétaires visant à financer les prestations en faveur des rapatriés et des harkis, dont l’ONAC-VG est le pôle unique de gestion. En 2019, les crédits budgétaires versés par le programme 169 pour financer l’allocation de reconnaissance s'élèveront à 13,67 M€. Par ailleurs, les crédits affectés à l’activité budgétaire « aides et mesures en faveur des rapatriés » augmentent de 7,3 M€, passant de 2,2 M€ en 2018 à 9,5 M€. Cette augmentation est liée aux mesures nouvelles de reconnaissance et de solidarité décidées à la suite du rapport du groupe de travail « Harkis » remis au secrétaire d’État auprès du ministre des armées le 17 juillet 2018. L'ONAC-VG instruit également les demandes et procède au paiement des indemnités, rentes viagères ou capital, versés aux victimes des persécutions antisémites et des actes de barbarie durant la seconde guerre mondiale dont les crédits sont portés par le programme 158 dédié à ces indemnisations. Par ailleurs, l’Office assure l’entretien et la rénovation des hauts lieux de la mémoire nationale et des nécropoles de guerre en France, ainsi qu’en Algérie, au Maroc et en Tunisie. Il contribue également à la transmission de la « mémoire combattante », par l’organisation d’expositions, de voyages pédagogiques et de colloques. Les crédits relatifs à ces activités sont retracés par l’action 2 « Politique de mémoire » du programme 167 « Liens entre la Nation et son armée ». En 2019, les crédits dédiés à l’entretien du patrimoine mémoriel réalisé par l’ONAC-VG (OS « Sépulture de guerre et lieux de mémoire » de l’action 2 « Politique de mémoire ») diminuent de 6,3 M€ par rapport à la LFI 2018, passant de 10,16 M€ à 3,87 M€. Cette diminution s’explique par la reprise d’un rythme de rénovation des sépultures de guerre et lieux de mémoire plus habituel après l’effort important mis en œuvre dans le cadre du cycle du centenaire. L’année 2019 sera par ailleurs marquée par la poursuite de la mise en œuvre de la programmation de rénovation des nécropoles de guerre et le déploiement de projets scientifiques et culturels dans les hauts lieux de la mémoire nationale (HLMN) qui fixeront les axes stratégiques de leur gestion et de leur valorisation. En outre, 0,15 M€ seront versés par le P167 au titre de la transmission de la mémoire combattante. Un nouveau contrat d’objectifs et de performance est en cours de préparation.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p075-t466 pages=75 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p075-t466 pages=75 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2518,10 +2388,9 @@ Les crédits prévus par le programme 169 sont en hausse de 5%. Cette augmentati
 <!-- p. 76 -->
 <!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2019 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p076-t162 pages=76 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p076-t162 pages=76 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2552,10 +2421,9 @@ L'article 48 de la loi n°2018-607 du 13 juillet 2018 relative à la programmati
 <!-- p. 77 -->
 <!-- entete-page: PLF 2019 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 77 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p077-t159 pages=77 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p077-t159 pages=77 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2566,10 +2434,9 @@ FINANCEMENT DE L’ÉTAT
 | Total |  |  | 1 334 | 1 334 | 1 710 | 1 710 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p077-t340 pages=77 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p077-t340 pages=77 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2622,10 +2489,8 @@ Le programme « Indemnisation des victimes des persécutions antisémites et des
 
 - par le département Reconnaissance et réparations de la direction des missions de l’Office national des anciens combattants et des victimes de guerre (ONAC-VG) pour ce qui concerne les dossiers d’indemnisation des orphelins. Conformément aux dispositions réglementaires, les décisions accordant les mesures de réparation financière sont prises par le Premier ministre. Le paiement des indemnisations est assuré par l’ONAC-VG. Dans ce cadre, le versement des crédits à l’ONAC-VG est assuré par les services du Premier ministre en vertu des trois décrets instituant les indemnisations et au vu d’une convention-cadre entre les différents organismes. L’objectif prioritaire est de régler les dossiers avec un profond souci d'équité et d’apporter une réponse aux intéressés dans les délais aussi satisfaisants que possible. Les dispositifs d’indemnisation des victimes de la Seconde Guerre mondiale portés par le programme 158 se poursuivent. L’activité demeure soutenue en ce qui concerne le dispositif d’indemnisation mis en place par le décret n° 2004-751 précité, pour lequel les services enregistrent encore de nouvelles demandes. L’activité est stable pour le dispositif d’indemnisation mis en place par le décret n° 2000-657 précité, avec néanmoins un net ralentissement du dépôt de nouveaux dossiers. S’agissant de l’indemnisation des victimes de spoliations, il est constaté depuis quelques années un ralentissement progressif de l’activité de la CIVS. De nouvelles demandes continuent néanmoins à être enregistrées et s’ajoutent aux dossiers encore en instruction.
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p080-t703 pages=80 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2651,7 +2516,7 @@ Calculé entre la date d’émission de la recommandation favorable par la commi
 #### INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- tableau id=p081-t512 pages=81 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2697,10 +2562,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 
 #### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p083-t255 pages=83 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2709,10 +2572,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 | Total | 1 534 987 | 728 763 | 103 644 752 | 105 908 502 |  |
 <!-- /tableau -->
 
-#### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p083-t430 pages=83 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2726,10 +2587,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 
 #### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p084-t255 pages=84 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -2738,10 +2597,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 | Total | 1 749 981 | 745 854 | 98 296 347 | 100 792 182 |  |
 <!-- /tableau -->
 
-#### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p084-t430 pages=84 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -2753,10 +2610,8 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- p. 85 -->
 <!-- entete-page: PLF 2019 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 85 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p085-t237 pages=85 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -2780,10 +2635,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p086-t352 pages=86 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p086-t352 pages=86 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -2800,10 +2654,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p087-t224 pages=87 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2821,10 +2673,8 @@ Les autorisations d'engagement et les crédits de paiement demandés se réparti
 
 #### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-#### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p088-t176 pages=88 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2018 (1) | Effet des mesures de périmètre pour 2019 (2) | Effet des mesures de transfert pour 2019 (3) | Effet des corrections techniques pour 2019 (4) | Impact des schémas d’emplois pour 2019 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2018 sur 2019 (7) | dont impact des schémas d'emplois 2019 sur 2019 (8) | Plafond demandé pour 2019 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2837,10 +2687,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Les seuls emplois figurant au programme 158 sont ceux de la CIVS, instituée par le décret n° 99-778 du 10 septembre 1999. La gestion des agents de la CIVS et la définition de la politique salariale sont intégralement assurées par la direction des services administratifs et financiers du Premier ministre. Un schéma d'emplois de – 7 ETP est prévu pour 2019 au titre de la participation de la CIVS à l'effort de maîtrise des dépenses publiques ; il tient compte du ralentissement de l'activité constatée depuis ces dernières années ainsi que de la prise en charge, annoncée par le Premier ministre le 16 juillet 2018, par le ministère de la culture, de l'instruction des dossiers de restitution d’œuvres d'art spoliées. Le plafond d'emplois de la CIVS est de 19 ETPT pour 2019, contre 23 ETPT en 2018.
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p088-t456 pages=88 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p088-t456 pages=88 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties dont départs en retraite | Mois moyen des sorties | Entrées dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
@@ -2854,10 +2703,8 @@ Un schéma d'emplois de – 7 ETP est prévu en 2019. Il se réalisera intégral
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p088-t654 pages=88 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2018 ETPT | PLF 2019 ETPT |
 | --- | --- | --- |
@@ -2873,10 +2720,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- p. 89 -->
 <!-- entete-page: PLF 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 89 -->
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p089-t136 pages=89 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -2884,10 +2729,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 19 |
 <!-- /tableau -->
 
-#### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p089-t258 pages=89 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -2906,10 +2749,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FDC et ADP prévus |  |  |
 <!-- /tableau -->
 
-#### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p089-t497 pages=89-90 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p089-t497 pages=89-90 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -2945,10 +2787,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le rebasage des dépenses au profil atypique correspond à l'indemnisation des jours de CET pour 770 €.
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p090-t272 pages=90 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2960,10 +2800,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le coût moyen global par catégories ventilé ci-dessus ne comprend pas les dépenses de collaborateurs et les dépenses hors paiement sans ordonnancement préalable (HPSOP).
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p090-t440 pages=90 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2019 | Coût 2019 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2983,10 +2821,9 @@ L'action sociale du programme 158 (en hors titre 2) est prise en charge par l'ac
 <!-- p. 91 -->
 <!-- entete-page: PLF 2019 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 91 -->
 
-#### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p091-t168 pages=91 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p091-t168 pages=91 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -3003,10 +2840,8 @@ SUBVENTIONS AUX OPÉRATEURS
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p092-t191 pages=92 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -3022,10 +2857,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux |  | 104 373 515 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p092-t527 pages=92 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -3043,10 +2876,8 @@ Aucun reste à payer au 31 décembre 2018 n'est attendu. Ainsi, l'ensemble des r
 
 ACTION N° 01 50,5 %
 
-#### Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
-
 <!-- tableau id=p093-t234 pages=93 -->
-Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
+- **Titre** : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3060,10 +2891,8 @@ Cette action recouvre les dispositifs mis en place par les décrets de 1999 et 2
 
 - le décret n° 2000-657 du 13 juillet 2000 modifié institue une mesure de réparation pour les orphelins dont les parents ont été victimes de persécutions antisémites. Ce dispositif prévoit l’indemnisation des personnes, mineures de moins de vingt-et-un ans au moment des faits, dont le père ou la mère a été déporté à partir de la France dans le cadre des persécutions antisémites durant l’Occupation et a trouvé la mort en déportation. Le bénéfice de ce décret échappe aux personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits. Pour ces orphelins, la mesure de réparation prend la forme, au choix du bénéficiaire, d'une indemnité en capital de 27 440,82 € ou d’une rente viagère mensuelle dont le montant est revalorisé chaque année de 2,5 % depuis le 1er janvier 2009 en application du décret n°2009-1005 du 24 août 2009 (468,78 € en 2009 ; 480,50 € en 2010 ; 492,50 € en 2011 ; 504,83 € en 2012 ; 517,44 € en 2013 ; 530,38 € en 2014 ; 543,64 € en 2015 ; 557,23 € en 2016 ; 571,16 € en 2017, 585,44 € en 2018 et 600,08 € en 2019). Depuis 2009, la rente a été revalorisée de 28 %. Les emplois de la CIVS sont les seuls à figurer au programme 158. La gestion administrative de ces agents relève de la direction des services administratifs et financiers du Premier ministre. Afin de clarifier la procédure de recherche et de restitution des biens culturels (livres, œuvres d'art…) spoliés pendant la Seconde Guerre mondiale, une réorganisation des démarches est en cours confiant au ministère de la Culture l'instruction des dossiers.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p093-t656 pages=93 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3086,7 +2915,7 @@ Les crédits de fonctionnement s'élèvent à 461 956 € en AE et CP, répartis
 - les crédits destinés au fonctionnement de la CIVS s'élèvent à 275 476 € en AE et CP. Ils se répartissent entre la CIVS à Paris (230 476 € en AE et CP) et l'antenne de la CIVS à Berlin (45 000 € en AE et CP).
 
 <!-- tableau id=p094-t254 pages=94 -->
-Les crédits de fonctionnement courant de la CIVS à Paris sont destinés à couvrir les postes de dépenses suivants :
+- **Titre** : Les crédits de fonctionnement courant de la CIVS à Paris sont destinés à couvrir les postes de dépenses suivants :
 
 | CIVS – Paris | AE = CP |
 | --- | --- |
@@ -3104,7 +2933,7 @@ Les crédits de fonctionnement courant de la CIVS à Paris sont destinés à cou
 <!-- /tableau -->
 
 <!-- tableau id=p094-t470 pages=94 -->
-Les crédits de fonctionnement de l’antenne de la CIVS à Berlin se répartissent comme suit :
+- **Titre** : Les crédits de fonctionnement de l’antenne de la CIVS à Berlin se répartissent comme suit :
 
 | CIVS – Antenne de Berlin | AE = CP |
 | --- | --- |
@@ -3162,10 +2991,8 @@ Le coût moyen prévisionnel s’élève à 20 000 € par recommandation, hors 
 
 ACTION N° 02 49,5 %
 
-#### Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
-
 <!-- tableau id=p096-t164 pages=96 -->
-Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
+- **Titre** : Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3175,10 +3002,8 @@ Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
 
 Cette action concerne la mise en œuvre du décret n° 2004-751 du 27 juillet 2004 modifié qui prévoit une aide financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d'actes de barbarie durant la seconde guerre mondiale. Ce dispositif prévoit l’indemnisation de toute personne, dont le père ou la mère, de nationalité française ou étrangère, a été déporté, à partir du territoire national, durant l’Occupation dans les conditions prévues aux articles L. 272 et L. 286 du code des pensions militaires d’invalidité et des victimes de la guerre. Le bénéfice de cette indemnisation est également ouvert aux personnes, mineures de moins de vingt-et-un ans au moment des faits, dont le père ou la mère, de nationalité française, a, durant l’Occupation, été exécuté dans les circonstances définies aux articles L. 274 et L. 290 du code des pensions militaires d’invalidité et des victimes de la guerre. En revanche, ce dispositif d'indemnisation n'est pas ouvert aux personnes qui perçoivent une indemnité viagère versée par la République fédérale d’Allemagne ou par la République d’Autriche à raison des mêmes faits. Pour ces orphelins, l'aide financière prend la forme, au choix du bénéficiaire, d'une indemnité en capital de 27 440,82 € ou d'une rente viagère mensuelle dont le montant est revalorisé chaque année de 2,5 % depuis le 1er janvier 2009 en application du décret n°2009-1003 du 24 août 2009 (468,78 € en 2009 ; 480,50 € en 2010 ; 492,50 € en 2011 ; 504,83 € en 2012 ; 517,44 € en 2013 ; 530,38 € en 2014 ; 543,64 € en 2015 ; 557,23 € en 2016 ; 571,16 € en 2017 ; 585,44 € en 2018 et 600,08 € en 2019). Depuis 2009, la rente a été revalorisée de 28 %.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p096-t497 pages=96 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

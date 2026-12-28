@@ -6742,7 +6742,6 @@ NOR : MTRX1808061L/Bleue-1
 26 avril 2018
 
 <!-- p. 165 -->
-<!-- pied-page: 3 -->
 
 ### Table des matières
 
@@ -6809,7 +6808,6 @@ Article 24 - Dispositions diverses _____________________________________________
 TITRE 2 - UNE INDEMNISATION DU CHÔMAGE PLUS UNIVERSELLE ET PLUS JUSTE ______________________________________________________________________________ 218
 
 <!-- p. 166 -->
-<!-- pied-page: 4 -->
 
 ER – CRÉER DE NOUVEAUX DROITS POUR SÉCURISER LES PARCOURS ET LES TRANSITIONS
 
@@ -6878,7 +6876,6 @@ LE TRAVAIL ILLÉGAL ___________________________________________________________ 
 Articles 50 et 51 - Adaptation des exigences administratives pour certaines situations de détachement _______________________________________________________________ 393
 
 <!-- p. 167 -->
-<!-- pied-page: 5 -->
 
 Articles 52 à 55 - Renforcement des outils de contrôle et de l’effectivité des sanctions administratives _____________________________________________________________ 402
 
@@ -6909,7 +6906,6 @@ CHAPITRE 6 – DISPOSITIONS D’APPLICATION ____________________________________
 Article 66 – Habilitation : mise en cohérence, correction et adaptation outre-mer _________ 454
 
 <!-- p. 168 -->
-<!-- pied-page: 6 -->
 
 ### INTRODUCTION GÉNÉRALE
 
@@ -6926,12 +6922,9 @@ L’objectif est double :
 Structuré autour de trois titres, le présent projet de loi entend poursuivre la dynamique de transformation du marché du travail, en organisant une rénovation en profondeur du système de formation professionnelle et d’apprentissage, en révisant les droits, les contributions et les devoirs en matière d’assurance chômage, en ajustant la gouvernance de la politique de l’emploi et en adaptant et simplifiant la politique d’insertion professionnelle des travailleurs handicapés.
 
 <!-- p. 169 -->
-<!-- pied-page: 7 -->
-
-##### TABLEAU SYNOPTIQUE DES CONSULTATIONS
 
 <!-- tableau id=p169-t126 pages=169-171 -->
-TABLEAU SYNOPTIQUE DES CONSULTATIONS
+- **Titre** : TABLEAU SYNOPTIQUE DES CONSULTATIONS
 
 | Article › 1er | Objet de l’article › Rénovation du compte personnel de formation | Consultations obligatoires › Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil d'administration de Pôle emploi Conseil national d’évaluation des normes Commission nationale de la négociation collective | Consultations facultatives |
 | --- | --- | --- | --- |
@@ -6951,10 +6944,8 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- pied-page: 9 -->
 
 <!-- p. 172 -->
-<!-- pied-page: 10 -->
 
 <!-- tableau id=p172-t073 pages=172 -->
 | Article | Objet de l’article | Consultations obligatoires et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire | Consultations facultatives |
@@ -6965,7 +6956,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- pied-page: 11 -->
 
 <!-- tableau id=p173-t073 pages=173 -->
 | Article | Objet de l’article | Consultations obligatoires › Conseil d’administration de l’ACOSS Conseil d’administration de la CCMSA | Consultations facultatives |
@@ -6981,7 +6971,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p174-t073 pages=174 -->
 | Article | Objet de l’article | Consultations obligatoires › Conseil d’administration de l’ACOSS Conseil d’administration de la CCMSA Conseil d’administration de Pôle emploi | Consultations facultatives |
@@ -6998,7 +6987,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- pied-page: 13 -->
 
 <!-- tableau id=p175-t073 pages=175 -->
 | Article | Objet de l’article | Consultations obligatoires et de l’orientation professionnelles | Consultations facultatives |
@@ -7015,7 +7003,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- pied-page: 14 -->
 
 <!-- tableau id=p176-t073 pages=176 -->
 | Article | Objet de l’article relative à la participation des missions locales aux maisons de l’emploi | Consultations obligatoires et de l’orientation professionnelles | Consultations facultatives |
@@ -7030,12 +7017,9 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- pied-page: 15 -->
-
-##### TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 <!-- tableau id=p177-t112 pages=177 -->
-TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
+- **Titre** : TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 | Article › 1er | Objet de l’article › Rénovation du compte personnel de formation | Textes d’application › - Décrets en Conseil d’État - Décrets | Administration compétente › Ministère du travail |
 | --- | --- | --- | --- |
@@ -7058,7 +7042,6 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- pied-page: 16 -->
 
 <!-- tableau id=p178-t073 pages=178 -->
 | Article | Objet de l’article l’apprentissage | Textes d’application | Administration compétente |
@@ -7083,7 +7066,6 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- pied-page: 17 -->
 
 <!-- tableau id=p179-t073 pages=179 -->
 | Article | Objet de l’article ligne des organismes du secteur public | Textes d’application les critères de la charge disproportionnée. | Administration compétente handicapées Secrétariat d’État chargé du numérique |
@@ -7100,7 +7082,6 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- pied-page: 18 -->
 
 <!-- tableau id=p180-t073 pages=180 -->
 | Article | Objet de l’article période de disponibilité dans le déroulement de carrière des fonctionnaires de la fonction publique territoriale | Textes d’application du 13 janvier 1986 relatif aux positions de détachement, hors cadres, de disponibilité, de congé parental des fonctionnaires territoriaux et à l'intégration - Décret en Conseil d’État afin de modifier les décrets portant statuts particuliers des corps qui possèdent un grade à accès fonctionnel | Administration compétente |
@@ -7110,7 +7091,6 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- pied-page: 19 -->
 
 ### TITRE 1ER - VERS UNE NOUVELLE SOCIÉTÉ DE
 
@@ -7137,7 +7117,6 @@ Par l’accord national interprofessionnel du 14 décembre 2013, les partenaires
 Le compte personnel de formation est ouvert à toute personne en emploi ou à la recherche d’emploi. C’est un droit, converti en nombre d’heures portées au compte du salarié chaque année, alimenté dans des conditions fixées à l’article L. 6323-11 du code du travail et mobilisables jusqu’à la retraite : 24 heures par année de travail à temps complet jusqu’à un maximum de 120 heures, puis de 12 heures par année de travail à temps complet jusqu’à 150 heures. Par ailleurs, les anciens droits DIF accumulés jusqu’à la fin 2014 peuvent être convertis en heures au sein du compte personnel de formation depuis le 1er janvier 2015 et pourront être mobilisés jusqu’au 1er janvier 2021
 
 <!-- p. 182 -->
-<!-- pied-page: 20 -->
 
 Au-delà de ces heures acquises, l’article L. 6323-4 du code du travail prévoit la possibilité, à la demande du titulaire du compte, d’abondements en heures complémentaires pour assurer la formation et la possibilité d’un financement notamment par l’État, les régions, Pôle emploi, l’Association de gestion du fonds pour l'insertion professionnelle des personnes handicapées – Agefiph, et le fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
@@ -7152,7 +7131,6 @@ L’usage des droits est étendu au-delà du champ initial de la formation quali
 Une modulation des droits est aussi introduite au bénéfice des publics ayant le plus besoin d’accéder à la formation : doublement du rythme d’acquisition des droits (48 h au lieu de 24 h et plafond porté à 400 h au lieu de 150 h) pour les salariés et agents publics non qualifiés.
 
 <!-- p. 183 -->
-<!-- pied-page: 21 -->
 
 Enfin, le portefeuille de droits mobilisables est enrichi à travers la création du compte d’engagement citoyen, qui permet d’acquérir des droits à formation par la réalisation d’activités d’intérêt général (bénévolat associatif, maître d’apprentissage, diverses activités de réserves citoyennes, service civique, etc.). Les droits acquis par ce biais peuvent soit compléter le financement d’une formation à vocation professionnelle, soit financer des formations destinées à professionnaliser l’exercice de l’activité citoyenne.
 
@@ -7167,7 +7145,6 @@ Au 1er février 2018, 5 368 534 comptes étaient ouverts contre 2 496 809 à fin
 S’agissant des formations utilisées dans le cadre du compte personnel de formation, le SI CPF permet d’extraire les 10 certifications les plus choisies par les salariés et demandeurs d’emploi depuis la mise en place du compte personnel de formation.
 
 <!-- p. 184 -->
-<!-- pied-page: 22 -->
 
 Source : SI CPF - TOP 10 des certifications mobilisées par les salariés et demandeurs d’emploi depuis la mise en place du CPF – données au 18 février 2018
 
@@ -7176,7 +7153,6 @@ Le rapport de l’Inspection générale des affaires sociales  de juillet1 préc
 [^1]: 1 Sabine Fourcade, Eve Robert et Véronique Wallon, Bilan d’étape du déploiement du compte personnel de formation (CPF), Rapport de l’inspection générale des affaires sociales, n°2016-140R, juillet 2017, http://www.igas.gouv.fr/IMG/pdf/2016-140R.pdf.
 
 <!-- p. 185 -->
-<!-- pied-page: 23 -->
 
 Plus précisément, au regard des données du SI CPF, les certifications de langues étrangères sont les plus souvent choisies par les salariés (le TOEIC et le BULATS), suivies par les certifications liées à la bureautique (le TOSA et le PCIE) et l’accompagnement à la validation des acquis de l’expérience (VAE). Cette typologie d’usages se vérifie quel que soit le niveau de qualification.
 
@@ -7195,7 +7171,6 @@ Des expériences nationales de comptes individuels de formation se sont multipli
 S’agissant de la première catégorie, de très nombreuses expériences ont eu lieu, souvent au niveau local ou régional, dans différents États européens. Ainsi, le Royaume Uni, suite à une expérimentation dans le Kent, a mis en place un dispositif national (Individual Learning Account – ILA) à partir de septembre 2000 : toute personne âgée de plus de 19 ans qui décidait d’ouvrir un compte formation dans une banque en versant au moins £25 recevait une bourse du gouvernement de £150. Le bénéficiaire devait dépenser ce compte pour financer une formation auprès d’un prestataire enregistré. Le compte pouvait servir pour financer plusieurs formations mais expirait au bout d’un an s’il n’était pas utilisé. Le gouvernement espérait ouvrir un million de comptes en 2 ans, pour une dépense de £150 millions. En un an plus de 2 millions et demi de comptes étaient finalement ouverts. Le programme fut suspendu essentiellement à cause des nombreuses fraudes dues à une absence de réglementation. Des évaluations permirent de détecter les motifs de ces fraudes (notamment l’absence de contrôle réel des prestataires et de leur activité) et conclure qu’il ne fallait pas abandonner le concept des ILA mais améliorer leur fonctionnement.
 
 <!-- p. 186 -->
-<!-- pied-page: 24 -->
 
 Reposant sur des idées attrayantes, mais insuffisamment pensées et testées en amont, implémenté en une période de temps trop courte, l’expérience du dispositif ILA a été de courte durée. Elle est toutefois riche d’enseignements. L’ILA a montré que le public peut avoir une grande appétence pour la formation professionnelle tout au long de la vie. Son succès florissant en témoigne : une offre de formation individualisée qui repose sur l’autonomie et la responsabilisation des bénéficiaires peut être une stratégie gagnante dans le cadre d’une politique publique qui cherche à accroître les compétences des actifs. Toutefois, la question du cadre réglementaire est primordiale pour s’assurer de la qualité des formations dispensées, et pour se prémunir contre les abus et les fraudes.
 
@@ -7210,7 +7185,6 @@ Les expériences de véritables comptes épargne formation sont finalement assez
 Même si le compte personnel de formation est installé, des critiques récurrentes sont portées sur des modalités d’accès encore difficiles aux formations, un système de listes dont l’enchevêtrement n’apparait plus compréhensible, d’un plafond d’acquisition jugé trop bas, ainsi qu’une gouvernance éclatée donnant peu de lisibilité et de possibilité de régulation financière d’ensemble. Ces limites identifiées freinent le recours au dispositif.
 
 <!-- p. 187 -->
-<!-- pied-page: 25 -->
 
 ###### L’unité de compte actuelle, en heures 2.1.1.
 
@@ -7229,7 +7203,6 @@ Toutefois, ce dispositif est :
 En outre, la complexité et un manque de lisibilité persistent sur les possibilités réelles d’utilisation. Au-delà du nombre d’heures inscrites et consultables sur le compte personnel, il reste difficile pour les usagers de savoir à quoi cela leur donne droit. Selon les financeurs, une heure de compte personnel de formation peut avoir un taux de prise en charge allant de 10 à 85 € par heure, ce qui peut provoquer du découragement et du renoncement de la part d’usagers à s’engager dans un projet de formation. Des mécanismes d’abondement existent, mais sont méconnus et très opaques pour les usagers. Enfin, les démarches concrètes de mobilisation des heures restent excessivement complexes et quasiment impossibles sans l’intermédiation de l’employeur ou d’un conseil en évolution professionnelle, ce qui freine l’objectif pourtant recherché et assumé d’autonomisation des personnes dans la construction de leur parcours.
 
 <!-- p. 188 -->
-<!-- pied-page: 26 -->
 
 ###### Le contenu des objets éligibles au compte personnel de formation 2.1.2.
 
@@ -7248,7 +7221,6 @@ Le système des listes éligibles ne met pas au centre du dispositif le projet p
 L’organisation du marché de la formation ne permet pas non plus aux usagers de choisir réellement l’organisme de formation avec lequel ils vont se former, les financeurs ayant une influence forte sur l’élaboration des catalogues de formation.
 
 <!-- p. 189 -->
-<!-- pied-page: 27 -->
 
 a) La gouvernance du compte personnel de formation
 
@@ -7267,7 +7239,6 @@ Le financement du compte personnel de formation est assuré par deux leviers dis
 [^2]: 2 Noté ci-après M€. 3 Données définitives issues des états statistiques et financiers de 2016 des OPCA.
 
 <!-- p. 190 -->
-<!-- pied-page: 28 -->
 
 Compte tenu des règles d’accumulation des heures dans le cadre de ce dispositif, le régime de croisière sera atteint en 2023 pour les salariés du secteur privé. À cette date, au regard du nombre d’heures accumulées par les actifs et sous une hypothèse réaliste de recours au CPF avec maintien des conditions actuelles de prise en charge, les demandes de formation engendreraient des dépenses qui ne pourraient être financées par les OPCA pour la partie CPF salariés, comme prévu actuellement par la loi, car ils dépassent largement les ressources que ces institutions peuvent consacrer au financement du CPF. Par conséquent, à moins de restreindre considérablement l’accès aux formations suivies dans le cadre du CPF, ces demandes de formation ne pourront être réalisées qu’à condition de réorienter vers le CPF les autres fonds de la formation professionnelle (plan formation, CIF, etc.).
 
@@ -7284,7 +7255,6 @@ Dans ce souci d’accessibilité et de lisibilité, il est mis fin à l’unité
 Avant la création du CPF, le congé individuel de formation (CIF) a longtemps représenté le seul droit de formation à la main du salarié, faisant l’objet d’un financement propre. De la création du DIF à sa transformation progressive en compte personnel de formation, les partenaires sociaux et le législateur ont construit des dispositifs alliant droits individuels et personnels. L’un, le CIF, est passé d’une logique de promotion sociale à une logique de reconversion professionnelle. L’autre, le CPF, s’est construit dans une logique de sécurisation des parcours professionnels actant les évolutions du marché du travail et s’inscrivant dans une perspective de droit attaché à la personne plutôt qu’au statut. Par leur finalité, assurer l’exercice d’un véritable droit de liberté professionnelle sorti du lien de subordination juridique, les deux droits se rapprochent de plus en plus. Cependant, par sa construction même, le CIF peine à remplir de manière collective et générale une véritable fonction de reconversion professionnelle (39 000 CIF par an environ pour 19 millions de salariés).
 
 <!-- p. 191 -->
-<!-- pied-page: 29 -->
 
 Le CPF doit donc devenir l’unique droit personnel à la main des individus dans une logique d’appropriation directe, c’est-à-dire d’autonomie sans intermédiaire obligatoire. Ses possibilités de mobilisation doivent devenir simples et transparentes. À cette fin, le gouvernement s’est donné pour objectif de mettre à disposition de tous les salariés et demandeurs d’emploi une application numérique permettant de connaître en temps réel les droits individuels acquis sur le compte personnel de formation, les offres d’emploi disponibles, les formations préparant à l’acquisition des compétences requises par ces emplois et les taux d’insertion dans l’emploi à l’issue des formations proposées. L’application permettra également de connaître les dates des sessions de formation et de s’inscrire en formation, sans avoir à solliciter obligatoirement un intermédiaire et sans avoir à effectuer de démarches administratives et de déclencher, à terme, le paiement direct de l'organisme de formation par la caisse des dépôts et consignations.
 
@@ -7299,7 +7269,6 @@ Appelées à négocier par la Ministre du travail suite à la diffusion du docum
 Les parties signataires de l’accord ont souligné que si l’usage du compte personnel de formation (CPF) connait, depuis sa création, une progression constante pour les salariés comme pour les demandeurs d’emploi, l’information des personnes doit encore être améliorée pour permettre à chacun de connaître et mobiliser ses droits. Aussi, l’accord propose de simplifier l’accès et la lisibilité du CPF en faisant du CPF le réceptacle unique de l’ensemble des droits liés à la formation, rattachés à l’individu et mobilisables à son initiative ou avec son accord et en facilitant ses modalités d’accès dans un cadre individuel ou co-construit avec l’employeur ou avec des tiers.
 
 <!-- p. 192 -->
-<!-- pied-page: 30 -->
 
 Parmi les propositions des organisations représentatives de salariés et d’employeurs relevées dans l’accord, il faut citer une augmentation du rythme d’alimentation et du plafond de droits (35 heures par an avec un plafond de 400 heures) , la fin du système de listes de formations éligibles au CPF, la création d’une nouvelle modalité de mobilisation du CPF en vue d’un projet de transition professionnelle ou encore la modification du montant de la contribution dédiée au financement du compte personnel de formation.
 
@@ -7320,7 +7289,6 @@ La contribution sera collectée par les opérateurs de compétences (qui remplac
 [^4]: 4 Noté ci-après Md€.
 
 <!-- p. 193 -->
-<!-- pied-page: 31 -->
 
 - le CPF transition professionnelle : il bénéficiera d’une fraction de la contribution CPF selon des modalités à déterminer. Cette fraction de la contribution CPF est attribuée aux opérateurs de compétences
 
@@ -7341,7 +7309,6 @@ Si la plupart des principes communs du compte personnel de formation (CPF) édic
 Cette monétisation permet à chaque actif d’avoir une connaissance précise de la valeur du capital acquis et d’être mis en responsabilité s’agissant de l’achat de la prestation choisie. De plus, le montant du capital acquis ne varie pas d’un statut à un autre, d’une branche à une autre contrairement aux pratiques rencontrées avec le mécanisme en heures. La portabilité des droits, ou la lisibilité de celle-ci, est donc favorisée.
 
 <!-- p. 194 -->
-<!-- pied-page: 32 -->
 
 L’alimentation sera fixée par décret  à hauteur de 500 € par année de travail dans la limite d’un plafond de 5 000 € pour le salarié ayant effectué une durée de travail supérieure ou égale à la moitié de la durée légale ou conventionnelle du travail sur l’ensemble de l’année. Lorsque le salarié a effectué une durée de travail inférieure à la moitié de la durée légale ou conventionnelle du travail sur l’ensemble de l’année, l'alimentation est calculée à due proportion du temps de travail effectué.
 
@@ -7352,7 +7319,7 @@ Ce rythme d’acquisition des droits plus favorable vise à atténuer les inéga
 - un plus faible accès à la formation pour les salariés à temps partiel : le taux d’accès à la formation professionnelle des salariés à temps partiel (7,8 %) est divisé par deux par rapport aux salariés à temps complet (14,4 %) ;
 
 <!-- tableau id=p194-t380 pages=194 -->
-Taux (en %) d'accès à la formation professionnelle certifiante par niveau de diplôme
+- **Titre** : Taux (en %) d'accès à la formation professionnelle certifiante par niveau de diplôme
 
 |  | Temps complet | Temps partiel | Ensemble |
 | --- | --- | --- | --- |
@@ -7362,14 +7329,13 @@ Taux (en %) d'accès à la formation professionnelle certifiante par niveau de d
 | B- CAP, BEP ou équivalent | 15,3 | 6,6 | 13,9 |
 | A- Sans diplôme ou BEPC | 11,0 | 4,7 | 9,5 |
 | Ensemble | 14,4 | 7,8 | 13,3 |
-<!-- /tableau -->
 
-Source : AES 2016
+- **Source** : AES 2016
+<!-- /tableau -->
 
 - un plus faible niveau de qualification général des salariés à temps partiel subi : ils sont près des deux tiers (64 %) à avoir un diplôme de niveau inférieur au baccalauréat ou à n’avoir aucun diplôme, contre 45 % des temps complets ou des salariés à temps partiel « choisi » qui ont un profil similaire en termes de niveau de formation aux salariés à temps complet.
 
 <!-- p. 195 -->
-<!-- pied-page: 33 -->
 
 Source : Insee, enquête Emploi 2011 ; calculs Dares
 
@@ -7378,7 +7344,6 @@ Le choix du seuil de 50 % du temps de travail s’est effectué en tenant compte
 Source : Insee, enquête Emploi 2011 ; calculs Dares
 
 <!-- p. 196 -->
-<!-- pied-page: 34 -->
 
 Pour les salariés non qualifiés visés à l’article L. 6323-11-1 du code du travail, l’alimentation sera fixée par décret à hauteur de 800 € par année de travail dans la limite d’un plafond de 8 000 €.
 
@@ -7399,7 +7364,6 @@ Le projet de loi simplifie l’éligibilité des formations au compte personnel 
 - l’article prévoit que sont également éligibles au CPF : les actions permettant de faire valider les acquis de l'expérience ; les bilans de compétences ; la préparation de l'épreuve théorique du code de la route et de l'épreuve pratique du permis de conduire des véhicules du groupe léger ; les actions de formation d'accompagnement et de conseil dispensées aux créateurs ou repreneurs d'entreprises ayant pour objet de réaliser le projet de création ou de reprise d'entreprise et de pérenniser son activité ; les actions de formation destinées à permettre aux bénévoles et aux volontaires en service civique d'acquérir les compétences nécessaires à l'exercice de leurs missions, ainsi que celles destinées à permettre aux sapeurs-pompiers volontaires d'acquérir des compétences nécessaires à l'exercice des missions mentionnées à l'article L. 1424-2 du code général des collectivités territoriales, seuls les droits acquis au titre du compte d'engagement citoyen peuvent financer ces actions.
 
 <!-- p. 197 -->
-<!-- pied-page: 35 -->
 
 d)  Une nouvelle gouvernance pour une meilleure régulation plus efficace et plus efficiente
 
@@ -7418,7 +7382,6 @@ La Caisse des dépôts et consignations a vocation à devenir un acteur central 
 Les nouveaux articles L. 6333-1 à L. 6333-9 du code du travail encadrent ce nouveau rôle de la Caisse des dépôts et consignations. L’article L. 6333-1 du code du travail prévoit les ressources que la Caisse des dépôts et consignations est habilitée à recevoir ainsi que leurs finalités notamment le financement des droits acquis des dossiers CPF. L’article L. 6333-3 du code du travail prévoit également que la Caisse des dépôts et consignations conclut avec l’État une convention triennale d’objectifs et de performance qui définit la part des ressources mentionnées à l’article L 6333-1 du code du travail destinée à financer les frais de mise en œuvre de ses missions.
 
 <!-- p. 198 -->
-<!-- pied-page: 36 -->
 
 b) La consécration d’un compte personnel de formation désintermédié pour l’ensemble des actifs, par le recours à une application numérique « compte personnel de formation »
 
@@ -7437,7 +7400,6 @@ Le projet de loi permet ainsi de répondre à la situation actuelle des demandeu
 Dans une logique de renforcements des droits et des devoirs des demandeurs d’emploi, le projet de loi prévoit dans la nouvelle rédaction de l’article L. 6323-22 du code du travail que lorsque le demandeur d’emploi accepte une formation financée par la région, Pôle emploi ou l’Association de gestion du fonds pour l'insertion des personnes handicapées (Agefiph), son CPF est débité du montant de l’action de formation réalisée. Il est rappelé que Pôle emploi ne pourra jamais contraindre un demandeur d’emploi à suivre une formation. Le projet de loi supprime en effet le refus de formation par un demandeur d’emploi comme un motif de radiation.
 
 <!-- p. 199 -->
-<!-- pied-page: 37 -->
 
 d) Le CPF Transition professionnelle
 
@@ -7462,7 +7424,6 @@ Par ailleurs, en supprimant la section consacrée au congé individuel de format
 Les deux premiers congés de formation précités sont intégrés de fait dans le CPF transition professionnelle. En premier lieu, le bilan de compétence est une action de formation éligible au CPF et donc au CPF de transition professionnelle. Un salarié pourra ainsi bénéficier d’un congé dans ce cadre pour suivre un bilan de compétence. Compte tenu de la faible durée de ce bilan (24 heures) et des possibilités de modulation (notamment en conjonction avec un CEP rénové), il est probable que les personnes voulant suivre un bilan de compétences le fassent dans le cadre de l’usage du CPF hors temps de travail ou pendant le temps de travail. En second lieu, le congé de formation pour les salariés de 25 ans et moins est une variante du CIF et, à ce titre, est repris par le CPF de transition professionnelle. Les conditions d’ancienneté du CPF de transition professionnelle doivent être définies par décret et il pourra être spécifié une obligation d’ancienneté moindre pour les moins de 25 ans sans diplôme.
 
 <!-- p. 200 -->
-<!-- pied-page: 38 -->
 
 Enfin, concernant le congé d’enseignement ou de recherche, celui-ci n’a pas de justification formelle au sein des sections consacrées à la formation professionnelle et son financement par l’obligation légale dans la mesure où ce congé ne bénéficie pas de financement dédié pour son bénéficiaire. Il s'agit, avant tout, d’un accord entre le salarié et son employeur visant à octroyer au salarié un temps d’absence en vue de dispenser un enseignement ou de réaliser des recherches. Le salarié n’a ainsi pas le statut de stagiaire de la formation professionnelle, mais de formateur ou de chercheur et sa rémunération relève, le cas échéant, de dispositions conventionnelles.
 
@@ -7483,7 +7444,6 @@ Les articles L. 6323-5, L. 6323-7 et L. 6322-1 à L. 6322-64 du code du travail 
 Des modifications interviendront enfin dans la rédaction de l’article L. 432-12 du code de la sécurité sociale.
 
 <!-- p. 201 -->
-<!-- pied-page: 39 -->
 
 ###### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -7508,7 +7468,6 @@ La mise en œuvre des dispositions du projet de loi relatives au compte personne
 L’URSSAF se substitue aux opérateurs de compétences en tant que collecteur de la contribution dédiée au financement de la formation professionnelle, ce à partir de 2021.
 
 <!-- p. 202 -->
-<!-- pied-page: 40 -->
 
 ###### 4.5. IMPACTS SOCIAUX
 
@@ -7533,7 +7492,6 @@ Le projet de loi renforce l’autonomie des individus dans le recours au compte 
 En application de l’article L. 1 du code du travail, les consultations préalables ont été menées suite à la diffusion par la Ministre du travail du document d’orientation relatif à la réforme de la formation professionnelle le 15 novembre 2017. Elles ont permis de recueillir les points de vue des partenaires sociaux, des régions, de branches professionnelles. Un accord national interprofessionnel pour l’accompagnement des évolutions professionnelles, l’investissement dans les compétences et le développement de l’alternance a été adopté par les organisations représentatives de salariés et d’employeurs le 22 février 2018.
 
 <!-- p. 203 -->
-<!-- pied-page: 41 -->
 
 La Caisse des dépôts et consignations a été associée à la réflexion afin de s’assurer de la faisabilité et de la viabilité du nouveau schéma de gestion du compte personnel de formation et du nouveau rôle qui lui est confié.
 
@@ -7562,7 +7520,6 @@ Ces mesures transitoires sont nécessaires afin de permettre à la Caisse des d�
 Les dispositions proposées s’appliquent en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte, à Saint-Barthélemy, Saint-Martin et à Saint-Pierre-et-Miquelon, collectivités soumises au principe de l’identité législative. Ces collectivités bénéficieront dès lors de l’application de ces dispositions dans les mêmes conditions qu’en métropole.
 
 <!-- p. 204 -->
-<!-- pied-page: 42 -->
 
 Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna, ainsi qu’aux Terres australes et antarctiques françaises qui sont régies par le principe de la spécialité législative et où le code du travail n’est pas applicable. Les relations du travail y sont organisées par d’autres textes.
 
@@ -7589,7 +7546,6 @@ S’agissant de la monétisation du CPF, il conviendra de prévoir par décret :
 - le montant de l’alimentation par année de travail et le plafond total associé sont fixés par voie réglementaire ainsi que les modalités particulières d’alimentation et de plafond pour les salariés peu ou pas qualifiés.
 
 <!-- p. 205 -->
-<!-- pied-page: 43 -->
 
 #### Article 3 - Conseil en évolution professionnelle
 
@@ -7606,7 +7562,6 @@ L’offre de service du CEP est définie par un arrêté ministériel en date du
 - 3ème niveau : un accompagnement personnalisé à la mise en œuvre du projet. Il permet la co-construction d’un plan d’actions à conduire, y compris en terme de formation, d’un plan de financement et d’un calendrier prévisionnel éventuellement associés, ainsi qu’un programme de suivi du plan d’actions.
 
 <!-- p. 206 -->
-<!-- pied-page: 44 -->
 
 Les services rendus aux bénéficiaires sont répartis quantitativement comme suit5 :
 
@@ -7617,7 +7572,6 @@ Le nombre de bénéficiaires du CEP a doublé entre 2015 et 2016 passant ainsi d
 [^5]: 5 CNEFOP, Rapport 2017 sur le suivi et la mise en œuvre du Conseil en Évolution Professionnelle (CEP) et du Compte Personnel de Formation (CPF), juin 2017
 
 <!-- p. 207 -->
-<!-- pied-page: 45 -->
 
 Les statistiques montrent par ailleurs que la grande majorité des prestations d’accompagnement du CEP est réalisée au bénéfice des demandeurs d’emploi :
 
@@ -7632,7 +7586,6 @@ Le rapport du conseil national de l'emploi, de la formation et de l'orientation 
 Les opérateurs nationaux et régionaux doivent cependant être en capacité d'assurer une offre de service commune, indépendamment de leurs spécificités. Si la professionnalisation « croisée » des conseillers CEP reste, selon le rapport publié en 2017 par le CNEFOP, l’un des enjeux majeurs de la mise en œuvre du CEP, la mise en œuvre des plans de professionnalisation du CEP reste principalement  basée sur des démarches propres à chaque réseau et continue donc à poser la question des complémentarités tant entre opérateurs qu’entre le niveau national et territorial. Par ailleurs, le rapport du CNEFOP pointe une communication insuffisante auprès du grand public, ainsi que la question des moyens dont disposent les opérateurs du CEP afin d’assurer la montée en charge du dispositif. Cette montée en charge du CEP pour les actifs, et notamment les actifs occupés, ne pourra ainsi se réaliser qu’avec la prise en compte de ces enjeux.
 
 <!-- p. 208 -->
-<!-- pied-page: 46 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -7657,7 +7610,6 @@ Enfin, le nouveau conseil en évolution professionnelle doit permettre de rédui
 Afin d’améliorer l’accès des actifs et notamment des actifs occupés au conseil en évolution professionnelle (CEP), il a notamment été envisagé de réinterroger la liste des opérateurs pouvant délivrer le conseil en évolution professionnelle, aujourd’hui définis « de droit » par la loi. Les partenaires sociaux, dans le cadre de l’accord national interprofessionnel pour l’accompagnement des évolutions professionnelles, l’investissement dans les compétences et le développement de l’alternance du 22 février 2018, se sont accordés sur le fait que les actuels opérateurs CEP devaient être confirmés dans leur mission d’accompagnement des évolutions professionnelles des actifs. En matière d’accompagnement de l’évolution professionnelle des salariés, la démarche privilégiée par les partenaires sociaux est celle qui consiste à affecter, en priorité, plus de moyens au CEP et non d’agir sur les acteurs déjà en place
 
 <!-- p. 209 -->
-<!-- pied-page: 47 -->
 
 ###### 3.2. OPTION RETENUE
 
@@ -7674,7 +7626,6 @@ Enfin, un nouvel article de cohérence est prévu afin d’assurer que les opér
 La rédaction du chapitre Ier du titre Ier du livre Ier de la sixième partie du code du travail sera modifiée.
 
 <!-- p. 210 -->
-<!-- pied-page: 48 -->
 
 ###### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -7699,7 +7650,6 @@ La structure chargée de sélectionner, après appels d’offres régionaux, les
 [^6]: 6 Terra nova, Rapport sur la formation professionnelle : entrer et rester dans l’emploi : un levier de compétitivité, un enjeu citoyen, juin 2014.
 
 <!-- p. 211 -->
-<!-- pied-page: 49 -->
 
 ###### 4.5. IMPACTS SUR LES PARTICULIERS
 
@@ -7732,7 +7682,6 @@ Les dispositions proposées s’appliquent en Guadeloupe, en Guyane, en Martiniq
 Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna, ainsi qu’aux Terres australes et antarctiques françaises qui sont régies par le principe de la spécialité législative et où le code du travail n’est pas applicable. Les relations du travail y sont organisées par d’autres textes.
 
 <!-- p. 212 -->
-<!-- pied-page: 50 -->
 
 ###### Textes d’application 5.2.3.
 
@@ -7745,7 +7694,6 @@ Une disposition règlementaire devra également être prise afin de déterminer 
 Un décret devra enfin être pris afin de définir les conditions dans lesquelles les opérateurs du CEP transmettent les données relatives à leur activité de conseil.
 
 <!-- p. 213 -->
-<!-- pied-page: 51 -->
 
 ##### CHAPITRE 2 - LIBÉRER ET SÉCURISER LES INVESTISSEMENTS
 
@@ -7770,7 +7718,6 @@ Les actions de formation peuvent être organisées sous la forme d'un parcours c
 [^8]: 8 Cf. Annexe Formation professionnelle au projet de loi de finances pour 2018.
 
 <!-- p. 214 -->
-<!-- pied-page: 52 -->
 
 Elle peut s'effectuer en tout ou partie à distance, le cas échéant en dehors de la présence des personnes chargées de l'encadrement. Dans ce cas, le programme mentionné au premier alinéa précise […]. »
 
@@ -7791,7 +7738,6 @@ La loi du 5 mars 2014 susmentionnée accorde donc davantage de latitude aux entr
 Ce nouvel espace de liberté s’accompagne aussi de repères plus exigeants s’agissant de l’accès aux fonds publics et aux fonds mutualisés (renforcement de la priorité donnée à la qualification professionnelle, individualisation des parcours - compte personnel d'activité / compte personnel de formation -, renforcement des critères de prise en charge, qualité des actions de la formation).
 
 <!-- p. 215 -->
-<!-- pied-page: 53 -->
 
 Toutefois, cette liberté se heurte à une typologie des actions de formation décomposée en quatorze catégories d’actions. Entre également dans le champ d'application des dispositions relatives à la formation professionnelle continue la participation d'un salarié, d'un travailleur non salarié ou d'un retraité à un jury d'examen ou de validation des acquis de l'expérience. La régulation du marché de la formation relève d’une responsabilité partagée avec les financeurs de la formation (y compris par les individus eux-mêmes) pour que les fonds destinés à la prise en charge des actions de formation permettent d’atteindre les objectifs d’évolution professionnelle et de sécurisation des parcours assignés par le législateur. Cette régulation nécessite des repères juridiques clairs pour les acteurs amenés à financer des actions de formation ou assimilées permettant de développer les compétences des actifs.
 
@@ -7812,7 +7758,6 @@ Selon le CLA, une formation doit satisfaire les critères suivants :
 Une activité est considérée comme un apprentissage informel pourvu que le critère (a) soit respecté (qu’il y a bien l’intention d’apprendre). Ainsi, le fait d’apprendre au hasard sans en avoir eu l’intention n’est pas considéré comme de l’apprentissage au sens de la CLA.
 
 <!-- p. 216 -->
-<!-- pied-page: 54 -->
 
 Par ailleurs, le centre européen pour le développement de la formation professionnelle a établi un glossaire pour harmoniser les concepts et définitions9.
 
@@ -7837,7 +7782,6 @@ L’adaptation du droit a pour objectif favoriser l’émergence des nouvelles m
 [^9]: 9 http://www.cedefop.europa.eu/fr/publications-and-resources/publications/4106.
 
 <!-- p. 217 -->
-<!-- pied-page: 55 -->
 
 Encadré – le nécessaire accompagnement des formations en situation de travail :
 
@@ -7862,7 +7806,6 @@ Les actions de formation en situation de travail (AFEST) représentent une modal
 Elles répondent aux préoccupations des entreprises de trouver des solutions plus adaptées à leurs besoins et leur offre la possibilité de valoriser le lieu de travail comme espace de formation de leurs collaborateurs.
 
 <!-- p. 218 -->
-<!-- pied-page: 56 -->
 
 Elles permettent aussi, dans certaines conditions, de compléter l’offre de formation externe (à laquelle les entreprises françaises ont communément recours, contrairement à nos voisins européens) reconnaissant l’entreprise comme lieu apprenant. Ces expérimentations ont été soutenues par le Fonds paritaire de sécurisation des parcours professionnels et organisées par le réseau Agence nationale pour l'amélioration des conditions de travail (ANACT) – Association régionale pour l'amélioration des conditions de travail (ARACT). Elles ont été mises en œuvre par 11 onze organismes paritaires collecteurs agréés (OPCA), dans 21 vingt-et-un projets mobilisant plus de 50 cinquante TPE - PME.
 
@@ -7891,7 +7834,6 @@ Le présent projet d’article poursuit plusieurs objectifs :
 Dans ce cadre du document d’orientation remis en novembre 2017 aux partenaires sociaux pour réformer notre système de formation professionnelle, le Gouvernement a proposé de réorganiser les modalités par lesquelles l’entreprise contribue à la formation de ses salariés, tant par obligation que pour des raisons de compétitivité.
 
 <!-- p. 219 -->
-<!-- pied-page: 57 -->
 
 Dans cette perspective, les partenaires sociaux ont été invités à négocier sur la question suivante : « Quelle doit être la nouvelle définition simple et opérationnelle de l’action de formation, favorisant toutes les formes de formation et l’innovation pédagogique ? ».
 
@@ -7912,7 +7854,6 @@ La définition de l’action de formation vise à répondre à cette exigence en
 Il est retenu une définition simple et opérationnelle : l’action de formation se définit comme un processus pédagogique permettant l’atteinte d’un objectif professionnel. Elle fait l’objet de modalités d’apprentissage identifiées pouvant comprendre des séquences de positionnement pédagogique, de formation et d’accompagnement de la personne qui suit l’action, dont les acquis sont évalués. Elle peut être réalisée en tout ou partie à distance. Elle peut être réalisée en situation de travail.
 
 <!-- p. 220 -->
-<!-- pied-page: 58 -->
 
 L’apprentissage entre désormais dans la catégorie des actions de formation et est créée, par ailleurs, une préparation à l’apprentissage qui doit permettre de bien préparer un jeune à l’entrée en apprentissage et d’éviter ainsi le nombre de ruptures précoces du contrat. Cette disposition répond, en outre, à une demande exprimée lors de la concertation sur l’apprentissage  par l’ensemble des acteurs du champ.
 
@@ -7933,7 +7874,6 @@ Les entreprises, principal financeur de la formation professionnelle (avec 14,3 
 Les collectivités territoriales disposeront comme tout financeur de formation de points de repères utiles pour assurer leurs achats de formation.
 
 <!-- p. 221 -->
-<!-- pied-page: 59 -->
 
 ###### 4.4. IMPACTS SUR LES PARTICULIERS
 
@@ -7962,7 +7902,6 @@ Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polyné
 Un décret en Conseil d’État pris en application de l’article L. 6313-18 du code du travail précise les conditions d’application du présent chapitre.
 
 <!-- p. 222 -->
-<!-- pied-page: 60 -->
 
 #### Article 5 - Qualité des actions de formation
 
@@ -7981,7 +7920,6 @@ Les financeurs doivent également :
 [^10]: 10 Donnée issue du bilan pédagogique et financier (BPF).
 
 <!-- p. 223 -->
-<!-- pied-page: 61 -->
 
 - s'assurer du respect des obligations légales des organismes de formation : établissement d’un règlement intérieur, établissement d’un programme de formation, remise au stagiaire avant son inscription définitive d’un certain nombre d’informations et de documents) ;
 
@@ -8004,7 +7942,6 @@ Les financeurs n’ayant pas choisi Datadock comme base de données pour structu
 La coopération européenne en termes de formation professionnelle est orientée par le processus de Copenhague de 2002. Il a pour objectifs de soutenir la qualité des systèmes, de favoriser la mobilité et de faciliter l’accès à la formation tout au long de la vie. Le processus de Copenhague est amendé tous les deux ans et son évolution peut être suivie au travers des communiqués de Maastricht (2004), d’Helsinki (2006), de Bordeaux (2008) et de Bruges (2010).
 
 <!-- p. 224 -->
-<!-- pied-page: 62 -->
 
 Ce processus  a permis d’élaborer des outils communs en faveur de la transparence des systèmes de formation professionnelle et de qualifications :
 
@@ -8031,7 +7968,6 @@ Enfin, le centre européen pour le développement de la formation professionnel 
 Le degré d’engagement dans les démarches qualité pour les prestataires de formation varie selon les pays. Ainsi, en Allemagne, depuis 2009, la loi de promotion de perfectionnement professionnel impose aux organismes de formation de faire la preuve de leur capacité à conduire des actions de formation continue. Cette preuve doit être établie au moyen d’un certificat attestant que l’organisme de formation est agréé selon le règlement d’accréditation et d’agrément AZAV (accréditation et agrément en matière de promotion de l’emploi) ou qu’il met en œuvre un système d’assurance qualité. La norme AZAV est gérée par le département en charge du travail au sein du gouvernement fédéral allemand. Elle s’inspire des principes énoncés par les normes ISO 9001 et ISO 29990 (désormais caduque), mais ses exigences sont inférieures à ces deux normes ISO. Ainsi, un organisme de formation devra obtenir la certification AZAV pour chaque action de formation qu’il souhaite faire prendre en charge par l'Agence fédérale pour l'emploi (Bundesagentur für Arbeit). En effet, les « bons de formation » accordés aux demandeurs d’emploi par l'Agence fédérale pour l'emploi ne peuvent être utilisés que dans un organisme de formation et pour une formation certifiée sur la base de la norme AZAV.
 
 <!-- p. 225 -->
-<!-- pied-page: 63 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -8048,7 +7984,6 @@ Ce référentiel prendra en compte les spécificités de l’apprentissage : alt
 [^11]: 11 http://www.centre-inffo.fr/IMG/pdf/focus_decret_qualite_4e_e_dition_20102017.pdf. 12 CNEFOP, Rapport faisant synthèse des démarches Qualité menées dans le champ de la formation professionnelle, en liaison avec les financeurs 2017, mars 2018.
 
 <!-- p. 226 -->
-<!-- pied-page: 64 -->
 
 ###### 2.2. OBJECTIFS POURSUIVIS
 
@@ -8075,7 +8010,6 @@ Il a été envisagé de laisser le choix de la certification à l’organisme de
 L’article L. 6316-1 du code du travail est réécrit en transformant l’ancienne obligation des financeurs à s’assurer de la capacité de l’organisme qu’ils financent à dispenser une action de qualité par une nouvelle obligation pour les organismes dispensateurs de formation d’être certifiés. Cette obligation ne concerne que les organismes qui dispensent des actions financées par des fonds publics (État, régions) et les fonds mutualisés (les nouveaux opérateurs de compétence créés par la réforme, Pôle emploi, l’Association de gestion du fonds pour l'insertion professionnelle des personnes handicapées – Agefiph, la Caisse de dépôt et consignation qui financera le compte personnel de formation).
 
 <!-- p. 227 -->
-<!-- pied-page: 65 -->
 
 Les certifications doivent être délivrées par des organismes dûment 3.2.2. accrédités ou par des instances de labellisation reconnues par France Compétence
 
@@ -8086,7 +8020,6 @@ Il existe en revanche des labels portés par des instances publiques qui, sans �
 [^13]: 13 http://www.cnefop.gouv.fr/qualite/
 
 <!-- p. 228 -->
-<!-- pied-page: 66 -->
 
 Par ailleurs les établissements secondaires ou supérieurs publics ou établissements supérieurs privés d’intérêt général dont les actions sont déjà évaluées par des services ministériels ou par la Commission des titres d’ingénieurs sont réputés satisfaire à l’obligation de certification pour les actions dispensées par apprentissage. Ces établissements notamment sont évalués au moment de la reconnaissance, du grade par le ministère, puis par le Haut Conseil de l’évaluation de la recherche et de l’enseignement supérieur (HCERES) pour le renouvellement du grade et enfin par la commission consultative des établissements d'enseignement supérieur privés (CCESP) qui examine le degré de participation de ces établissements à une mission de service public.
 
@@ -8107,7 +8040,6 @@ Pour laisser le temps nécessaire aux différents acteurs concernés de se mettr
 La présente mesure conduira à modifier la rédaction du chapitre VI du titre Ier du livre III de la sixième partie du code du travail.
 
 <!-- p. 229 -->
-<!-- pied-page: 67 -->
 
 Il est à noter que l’article 26, paragraphe 1, de la directive du 12 décembre 2006 relative aux services dans le marché intérieur, dite « directive Services », prévoit que :
 
@@ -8132,7 +8064,6 @@ Les collectivités territoriales devront prévoir pour leurs achats de formation
 Le handicap sera pris en compte dans les indicateurs du nouveau référentiel national sur la qualité.
 
 <!-- p. 230 -->
-<!-- pied-page: 68 -->
 
 ###### 4.5. IMPACTS SUR LES PARTICULIERS
 
@@ -8165,7 +8096,6 @@ Sont consultés au titre des dispositions du présent article du projet de loi :
 Les dispositions proposées rentrent en vigueur au 1er janvier 2021.
 
 <!-- p. 231 -->
-<!-- pied-page: 69 -->
 
 ###### Application dans l’espace 5.2.2.
 
@@ -8178,7 +8108,6 @@ Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polyné
 Un décret en Conseil d’État pris en application de l’article L. 6316-4 du code du travail déterminera les modalités d’application de l’article.
 
 <!-- p. 232 -->
-<!-- pied-page: 70 -->
 
 #### Article 6 - Plan de développement des compétences
 
@@ -8195,12 +8124,11 @@ En effet, l’article L. 6331-1 du code du travail rappelle que tout employeur c
 Dans le cas du financement direct par l’employeur, le plan de formation vise l’enveloppe financière consacrée par l’entreprise à la réalisation de toutes les actions de formation engagées ou réalisées. Aucune exigence de dépenses minimum n’est imposée à l’entreprise en la matière. En défiscalisant partiellement le financement de la formation professionnelle continue des entreprises occupant au moins 11 salariés, la loi du 5 mars 2014 a permis aux entreprises de définir les conditions de leur investissement formation pour tenir compte de leurs caractéristiques propres.
 
 <!-- p. 233 -->
-<!-- pied-page: 71 -->
 
 Pour information, d’un point de vue quantitatif, le plan de formation tel que mutualisé par les organismes paritaires collecteurs agréés (OPCA), correspond à une contribution de 0,40 % de la masse salariale brute pour les entreprises de moins de 11 salariés ; de 0,20 % de la masse salariale brute pour les entreprises de 11 à 49 salariés et de 0,10 % de la masse salariale brute pour les entreprises de 50 à 299 salariés. Les entreprises de 300 salariés et plus contribuent au développement de la formation professionnelle continue à hauteur de 1 % de la masse salariale, comme toutes les entreprises occupant 11 salariés et plus, mais leur contribution ne fait l’objet d’aucune affectation au titre du plan de formation ; c’est donc par le biais de financement direct de la formation ou de versements conventionnels ou volontaires à un OPCA que les entreprises assurent le financement de leur plan de formation.
 
 <!-- tableau id=p233-t270 pages=233 -->
-Les états statistiques et financiers des OPCA au titre de l’année 2016 font état des données suivantes relatives au plan de formation :
+- **Titre** : Les états statistiques et financiers des OPCA au titre de l’année 2016 font état des données suivantes relatives au plan de formation :
 
 | Sections | Plan 50 à moins de 300 | Plan 11 à 49 | Plan < inférieur à 11 |
 | --- | --- | --- | --- |
@@ -8210,12 +8138,11 @@ Les états statistiques et financiers des OPCA au titre de l’année 2016 font 
 | Nombre de salariés concernés | 3,5 millions de salariés | 3 millions de salariés | 6,3 millions de salariés |
 | Actions de formation financées | 163 160 | 227 685 | 415 648 |
 | Nombre de bénéficiaires d’une action de formation* | 597 969 | 470 961 | 390 019 |
+
+- **Source** : Annexe au projet de loi de finances pour 2018 - Formation professionnelle
 <!-- /tableau -->
 
-Source : Annexe au projet de loi de finances pour 2018 - Formation professionnelle
-
 <!-- p. 234 -->
-<!-- pied-page: 72 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -8232,7 +8159,6 @@ Cela suppose aussi pour l’État une vigilance sur la qualité des formations, 
 Les entreprises, les salariés et les partenaires sociaux rencontrent des difficultés récurrentes pour distinguer effectivement les différentes catégories du plan. Dans les dernières années, plusieurs modifications ont été apportées, par les partenaires sociaux et le législateur, à cette classification. À titre d’exemple, la loi du 4 mai 2004 susmentionnée définissait trois types de catégories d’actions (action d’adaptation au poste de travail, actions liées à l’évolution des emplois ou au maintien dans l’emploi, actions liées au développement des compétences). Dans un contexte de mondialisation et de mutation à grande échelle de l’appareil productif (un métier sur deux est appelé à être fortement impacté par les transitions numériques et écologiques sur les prochaines années selon le Conseil d’orientation pour l’emploi en 2017), la distinction entre les adaptations au poste de travail ou liées à l’évolution ou au maintien dans l’emploi dans l’entreprise et les actions de développement des compétences ne se justifie plus. De fait, les entreprises, comme les salariés, peinent à classer les actions et le font, de plus, de façon « générique », alors que fondamentalement, cette classification est individuelle : une même action peut être d’adaptation pour un salarié, et correspondre à un développement de compétences pour un autre. Pour être comprise et opérante, la classification doit correspondre à une réalité. Les partenaires sociaux, dans l’accord national interprofessionnel du 23 février 2018, en « rebaptisant » le plan de formation, « plan de développement des compétences », traduisent cette évolution.
 
 <!-- p. 235 -->
-<!-- pied-page: 73 -->
 
 Le plan de formation ( comme la définition de l’action de formation) doit pouvoir répondre à une évolution considérable des modalités d’acquisition, de développement et de validation des compétences en situation de travail ou hors temps de travail, en présentiel ou en non-présentiel (formation à distance, formation digitale, formation en situation de travail (FEST) et/ou entre pairs, blended learning….). . Il devient donc indispensable de favoriser  des modalités d’accès à la formation plus souples, en tenant en compte des avancées pédagogiques et de la rapidité des évolutions du marché du travail et des besoins en compétences des salariés qui y répondent.
 
@@ -8247,7 +8173,6 @@ L’entreprise se voit au contraire renforcée dans son rôle central d’acquis
 Il en résulte un plan de développement des compétences recouvrant tout à la fois les deux anciennes catégories du plan et visant, avec l’appui des opérateurs de compétences et des travaux des différents observatoires de branche à appuyer une stratégie de développement des compétences pour faire face aux évolutions techniques, réglementaires et organisationnelles auxquelles les entreprises doivent faire face.
 
 <!-- p. 236 -->
-<!-- pied-page: 74 -->
 
 ###### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -8270,7 +8195,6 @@ Le plan est financé par une contribution assise sur la masse salariale brute de
 Le projet de loi modifie l’article L. 6312-1 du code du travail en supprimant les périodes de professionnalisation et le congé individuel de formation, dans l’objectif de faire du compte personnel de formation le seul outil de mobilisation à l’initiative du salarié. L’accès des salariés à des actions de formation professionnelle, à l’initiative de l’employeur, est désormais assuré dans le cadre d’un plan de développement des compétences.
 
 <!-- p. 237 -->
-<!-- pied-page: 75 -->
 
 L’article L. 6321-1 du code du travail simplifie les obligations de l’employeur, tenu d’assurer l’adaptation des salariés à leur poste de travail et de veiller au maintien de leur capacité à occuper un emploi, au regard notamment de l’évolution des emplois, des technologies et des organisations.
 
@@ -8293,7 +8217,6 @@ Enfin, il est laissé à la négociation collective, en accord avec l’esprit d
 Les dispositions envisagées visent à simplifier la gestion du plan de développement des compétences pour les employeurs et les organisations syndicales, mais également d’en rendre plus intelligible le fonctionnement pour les salariés. L’objectif final étant de favoriser le développement d’actions de formation au sein des entreprises, particulièrement pour les petites et moyennes entreprises. La fusion des catégories de plan de formation commencée par la loi n° 2009-1437 du 24 novembre 2009 relative à l'orientation et à la formation professionnelle tout au long de la vie est ainsi achevée.
 
 <!-- p. 238 -->
-<!-- pied-page: 76 -->
 
 Par ailleurs, l’ensemble des règles de consultation des représentants du personnel sur le sujet de la formation, de l’égalité femmes-hommes et de la lutte contre les discriminations, de la gestion prévisionnelle des emplois, des effectifs et des compétences demeure, tout comme les modalités d’entretien professionnel à l’article L. 6315-1 du code du travail (périodicité de deux ans, état des lieux du parcours professionnel tous les six ans et modalité d’abondement du compte personnel de formation du salarié en cas de carence de l’employeur).
 
@@ -8322,7 +8245,6 @@ Les dispositions du projet de loi relatives au plan de développement des compé
 Les dispositions proposées s’appliquent en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte, à Saint-Barthélemy, Saint-Martin et à Saint-Pierre-et-Miquelon, collectivités soumises au principe de l’identité législative. Ces collectivités bénéficieront dès lors de l’application de ces dispositions dans les mêmes conditions qu’en métropole.
 
 <!-- p. 239 -->
-<!-- pied-page: 77 -->
 
 Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna, ainsi qu’aux Terres australes et antarctiques françaises qui sont régies par le principe de la spécialité législative et où le code du travail n’est pas applicable. Les relations du travail y sont organisées par d’autres textes.
 
@@ -8331,7 +8253,6 @@ Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polyné
 Pour les actions de formation pouvant se dérouler hors du temps de travail effectif, avec l’accord du salarié, un décret en Conseil d’État doit venir préciser les conditions dans lesquelles l’accord du salarié peut être dénoncé.
 
 <!-- p. 240 -->
-<!-- pied-page: 78 -->
 
 ##### CHAPITRE 3 - TRANSFORMER L’ALTERNANCE
 
@@ -8346,7 +8267,6 @@ Un rapport pour le développement de l’apprentissage établi par Madame Brunet
 Ce rapport a permis de dégager les mesures relatives à l’apprentissage portées par le présent chapitre du projet de loi.
 
 <!-- p. 241 -->
-<!-- pied-page: 79 -->
 
 #### Articles 7 à 9 - Conditions contractuelles de travail par apprentissage
 
@@ -8371,7 +8291,6 @@ L’apprenti dispose également du régime d’ « étudiant des métiers » 17 
 [^17]: 17 Article L. 6222-36-1 du code du travail.
 
 <!-- p. 242 -->
-<!-- pied-page: 80 -->
 
 ###### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -8398,7 +8317,6 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- pied-page: 81 -->
 
 <!-- tableau id=p243-t073 pages=243 -->
 | Principale caractéristique / différence avec le système français | L’alternance est une filière |  | Système d'apprentissage accessible dans le cadre de la Formation professionnelle continue, marqué par un haut degré de flexibilité. |
@@ -8445,7 +8363,6 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- pied-page: 82 -->
 
 <!-- tableau id=p244-t073 pages=244-246 -->
 |  | (BIBB) | décisionnaire pour la partie de la formation en établissement d'enseignement professionnel | Ministère de l'emploi). |
@@ -8505,10 +8422,8 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- pied-page: 84 -->
 
 <!-- p. 247 -->
-<!-- pied-page: 85 -->
 
 <!-- tableau id=p247-t073 pages=247 -->
 | Accompagnement (tuteur) |  | Le tuteur programme et | Le tuteur doit avoir une qualification en lien avec le métier visé. Il est supposé avoir plusieurs années d’expérience professionnelle. |
@@ -8562,7 +8477,6 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- pied-page: 86 -->
 
 <!-- tableau id=p248-t073 pages=248 -->
 | Rémunération | Le salaire est négocié entre les branches et les syndicats. Le salaire moyen pour un apprenti est de 700 €. Toutefois le salaire étant en fonction des accords collectifs, il peut être très différent selon les métiers préparés (de 400 à 1500 € par mois) | Rémunération des apprentis par l'entreprise définie par les accords de branche Rémunération croissante au fur et à mesure des années pour atteindre la dernière année en moyenne 80 % du niveau de rémunération d'un salarié (de 225 à 790 € pour la première année, de 541 € à 1468 € pour la dernière année, suivant les postes et l'ancienneté). | Le niveau de rémunération est négocié par branche. Le salaire d'un apprenti s'élève à environ 40 % du salaire d'un adulte qualifié et augmente au fur et à mesure du parcours, pour atteindre 50 % du salaire d'un adulte |
@@ -8573,7 +8487,6 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- pied-page: 87 -->
 
 <!-- tableau id=p249-t073 pages=249 -->
 | Pays | Finlande | Pologne | Espagne |
@@ -8628,7 +8541,6 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- pied-page: 88 -->
 
 <!-- tableau id=p250-t073 pages=250-252 -->
 |  | Partenaires sociaux | Employeurs | sociaux |
@@ -8731,10 +8643,8 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- pied-page: 90 -->
 
 <!-- p. 253 -->
-<!-- pied-page: 91 -->
 
 <!-- tableau id=p253-t073 pages=253 -->
 | Accompagnement (tuteur) | Le temps passé sur le lieu de travail l'est sous la tutelle d’un ou de plusieurs instructeurs. Les qualifications et capacités d'encadrement des instructeurs varient d'une entreprise à l'autre. | Données non disponibles | Le modèle type de contrat d'apprentissage précise le rôle du tuteur, et la procédure d'habilitation |
@@ -8747,7 +8657,6 @@ En Espagne, plusieurs types de contrats sont possibles (soit contrat de formatio
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- pied-page: 92 -->
 
 <!-- tableau id=p254-t073 pages=254 -->
 | pour l'entreprise |  | Prise en charge partielle du coût salarial des tuteurs en entreprises Prise en charge du coût de la formation et remboursement possible à l'employeur de la rémunération versée à l'apprenti | Dans le cas d’un contrat |
@@ -8816,7 +8725,6 @@ Le contrat d’apprentissage présente la particularité d’être fortement enc
 En matière de droit du travail de l’apprenti, l’apprenti dispose des mêmes droits que les autres salariés dans l’entreprise dans la mesure où ils ne sont pas contraires à ceux qui sont liés à sa situation de jeune travailleur en formation, d’où la mise en place d’adaptations.
 
 <!-- p. 255 -->
-<!-- pied-page: 93 -->
 
 Ainsi le contrat d’apprentissage comprend de très nombreuses particularités qui ne sont pas toujours comprises  par les jeunes et apparaissent complexes et sont donc souvent mal appliquées par les employeurs. Cette complexité peut avoir pour conséquence de freiner l’embauche d’apprentis Parmi les principales différences entre les contrats de travail de droit commun et le contrat d’apprentissage figurent : l’ouverture du contrat d’apprentissage pour les 16-25 ans ; la rémunération de l’apprenti assise sur un pourcentage du salaire minimum de croissance (SMIC) comprise entre 25 % et 78 % en fonction de l’âge et de l’année d’exécution du contrat ; une durée d’enseignement théorique obligatoire en centre de formation d’apprentis (CFA) d’au moins 400 heures par an en moyenne sur la durée du contrat ; un formalisme du contrat imposé et qui en cas de non-respect sera sanctionné par le juge ; un contrôle en amont du contrat par les chambres consulaires et les DIRECCTE (procédure d’enregistrement du contrat). En outre, le contrat d’apprentissage n’ouvre pas droit à licenciement mais à une possibilité de demande de résiliation devant le conseil de prud’hommes (pour manquements répétés des obligations de l’apprenti). Il n'existe pas  de période d’essai mais une période probatoire durant laquelle chaque partie peut mettre fin unilatéralement au contrat.
 
@@ -8835,7 +8743,6 @@ Il ressort ainsi du rapport de synthèse de cette concertation les propositions 
 [^18]: 18 Brunet, Sylvie, Rapport pour le développement de l'apprentissage – synthèse de la concertation, janvier 2018.
 
 <!-- p. 256 -->
-<!-- pied-page: 94 -->
 
 - supprimer l’obligation d’enregistrement du contrat d’apprentissage et la remplacer par un contrôle non suspensif du contrat par les organismes paritaires collecteurs agréés / organismes collecteurs de la taxe d'apprentissage (OPCA/PTCA), en introduisant la possibilité d’une transmission dématérialisée de celui-ci par les entreprises ;
 
@@ -8852,7 +8759,6 @@ Il ressort ainsi du rapport de synthèse de cette concertation les propositions 
 - prévoir la possibilité d’une rupture à l’initiative de l’apprenti par démission conditionnée à un entretien préalable avec l’employeur au cours duquel l’apprenti serait assisté par un représentant du personnel ou par le conseiller du salarié.
 
 <!-- p. 257 -->
-<!-- pied-page: 95 -->
 
 ###### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -8873,7 +8779,6 @@ Les dispositions portées par le projet de loi concernant le contrat d’apprent
 - la possibilité au bénéfice de l’employeur de rompre le contrat du fait de l’exclusion définitive de l’apprenti de son établissement de formation théorique, mais dans un cadre non disciplinaire cette fois est ouverte (création de l’article L. 6222-18-1 du code du travail) ;
 
 <!-- p. 258 -->
-<!-- pied-page: 96 -->
 
 - le droit à la démission pour les apprentis est rendue possible : en contrepartie de l’assouplissement de la rupture à l’initiative de l’employeur, il est proposé de prévoir la possibilité d’une rupture à l’initiative de l’apprenti. Ce droit à la rupture devrait être assorti d’un entretien préalable du médiateur consulaire, afin de s’assurer que la démission ne se fait pas sur un coup de tête du jeune ;
 
@@ -8894,7 +8799,6 @@ Cette réforme simplifie très fortement les formalités administratives liées 
 Un régime propre aux employeurs publics d’apprentis est fixé à l’article L. 6227-12 du code du travail. Ce régime consiste à appliquer l’ensemble des dispositions relatives à l’apprentissage sauf exceptions spécifiques (incompétence de l’inspection du travail, par exemple).
 
 <!-- p. 259 -->
-<!-- pied-page: 97 -->
 
 Des effets positifs sont attendus sur les collectivités territoriales en matière d’allègement de charges administratives.
 
@@ -8927,7 +8831,6 @@ Sont consultés au titre des dispositions du présent article du projet de loi :
 - le Conseil national d’évaluation des normes (au titre de l’article L. 1212-2 du code général des collectivités territoriales).
 
 <!-- p. 260 -->
-<!-- pied-page: 98 -->
 
 ###### 5.2. MODALITÉS D’APPLICATION
 
@@ -8962,14 +8865,12 @@ Les dispositions prévues dans le projet de loi nécessitent les textes d’appl
 - un décret relatif aux conditions de compétences professionnelles exigées du maître d’apprentissage dans le secteur public non industriel et commercial ;
 
 <!-- p. 261 -->
-<!-- pied-page: 99 -->
 
 - un décret relatif au montant du salaire prévu à l'article L. 6222-27 du code du travail et aux conditions dans lesquelles les avantages en nature peuvent être déduits du salaire ;
 
 - un décret en Conseil d’État relatif à la rupture du contrat d’apprentissage.
 
 <!-- p. 262 -->
-<!-- pied-page: 100 -->
 
 #### Article 10 - Orientation
 
@@ -8984,7 +8885,6 @@ La politique d’orientation des élèves définie par l’État se caractérise
 Après deux années de mise en œuvre, il s’avère que le parcours Avenir peine à s’inscrire dans l’action pédagogique menée auprès des élèves. Sa dimension liée à la découverte du monde professionnel est en particulier insuffisamment développée, ce qui ne permet pas aux jeunes et aux familles de formuler des choix éclairés contribuant à un parcours de formation réussi et situé à la convergence des emplois de demain et des talents et aspirations personnels. Le positionnement des professeurs à l’égard des missions d’accompagnement des élèves pour leur orientation n’est pas encore suffisamment affirmé. On relève souvent que leurs représentations de l’enseignement supérieur et du monde professionnel pourraient être enrichies et mieux tenir compte des évolutions récentes.
 
 <!-- p. 263 -->
-<!-- pied-page: 101 -->
 
 Compte tenu de ces constats et de l’importance des enjeux pour chaque individu comme pour la Nation tout entière, il apparaît nécessaire d’envisager des changements importants. Ces changements sont souhaités par les régions qui demandent de pouvoir intervenir de manière plus efficace dans le champ de l’orientation, notamment à destination des élèves, dès le collège, et des étudiants, en intégrant la mission d’information sur les métiers et les évolutions de l’emploi dans les missions du SPRO. Cette requête s’accompagne par ailleurs d’une demande de pilotage de l’ensemble de l’enseignement professionnel.
 
@@ -9003,7 +8903,6 @@ Afin de donner aux régions plus de responsabilité concernant l’information d
 Le modèle actuel qui repose sur un établissement national pilotant des délégations régionales en lien avec les autorités académiques, mais sans liaison effective avec les régions est un modèle qui s’essouffle. Pour lui donner un nouvel élan, il convient donc de mettre en place une politique partenariale forte entre l’ONISEP et les régions, à la fois en renforçant le rôle de ces dernières dans l’action de l’office national et en leur confiant l’entière responsabilité des actuelles délégations de l’office au niveau régional.
 
 <!-- p. 264 -->
-<!-- pied-page: 102 -->
 
 Le projet de loi prévoit ainsi de renforcer l’implication des régions dans la production et la diffusion de l’information à l’attention des publics scolaires et universitaires portant sur les métiers et les formations, d’une part en instaurant expressément un lien entre l’office national et les régions en matière de diffusion de la documentation, d’autre part, en transférant aux régions les missions actuellement exercées par les délégations régionales de l’ONISEP en matière de diffusion régionale de la documentation et d’élaboration des publications à portée régionale.
 
@@ -9024,7 +8923,6 @@ Les dispositions législatives prévues sont les suivantes :
 L’article L. 6111-3 du code du travail précise que la région organise des actions d’information sur les métiers et les formations en direction des élèves et des étudiants, notamment dans les établissements scolaires et qu’avec le concours de l'Office national d'information sur les enseignements et les professions, elle élabore la documentation de portée régionale sur les enseignements et les professions et, en lien avec les services de l’État, diffuse cette information et la met à disposition des établissements de l’enseignement scolaire et supérieur. En outre, le conseil en évolution professionnelle est supprimé.
 
 <!-- p. 265 -->
-<!-- pied-page: 103 -->
 
 L’article L. 313-6 du code de l’Éducation définit le rôle de de l’office national d’information sur les enseignements et les professions. Le lien avec les régions est ajouté dans le cadre de la mission de l’office relative à l’élaboration et la diffusion d’une documentation nécessaire à l’orientation scolaire et professionnelle.
 
@@ -9047,7 +8945,6 @@ Elles se traduiront par une modification de la rédaction des articles L. 6111-3
 Par un lien plus étroit avec l’office national d’enseignement sur les enseignements et les professions (ONISEP) et une nouvelle responsabilité de pilotage des actuelles délégations régionales de l’office, qui seront détachées de l’Office et perdront leur dénomination, les régions pourront définir et mettre en œuvre les modalités d’information des élèves et des étudiants sur les métiers et les formations en tenant compte des spécificités de l’offre de formation et des besoins économiques régionaux.
 
 <!-- p. 266 -->
-<!-- pied-page: 104 -->
 
 Les dispositions prévues par le projet de loi viennent ainsi compléter les compétences déjà dévolues aux régions en matière de pilotage de la concertation entre tous les acteurs et opérateurs régionaux dans le domaine de l’emploi, de l’orientation et de la formation professionnelle, notamment dans le cadre de l’élaboration du contrat de plan régional de développement des formations et de l’orientation professionnelles. Ce faisant, les actions d’information pourront être définies de façon progressive et continue, du collège à la vie active, au sein d’un service public régional de l’orientation plus cohérent qui ne cloisonne pas l’information des publics scolaires et étudiants de celle des publics de salariés ou de demandeurs d’emploi.
 
@@ -9066,7 +8963,6 @@ Les liens plus étroits entre les établissements scolaires et d’enseignement 
 La région pourra faire des interventions dans ces établissements dans le cadre de l’horaire dédié inscrit à l’emploi du temps des élèves au collège et au lycée (54 heures annuelles), sous la supervision des professeurs principaux et des PsyEN.
 
 <!-- p. 267 -->
-<!-- pied-page: 105 -->
 
 Ce rapprochement permettra en effet de mieux inscrire les actions d’information sur les métiers et les formations professionnelles dans le cadre de l’action pédagogique des établissements. Il favorisera en outre la construction de représentations réalistes et exhaustives sur le monde professionnel chez les personnels en charge de l’accompagnement des élèves et des étudiants.
 
@@ -9089,7 +8985,6 @@ Dans ce cadre, le volume d’emplois transférable aux régions depuis les dél�
 Sont consultés au titre des dispositions du présent article du projet de loi :
 
 <!-- p. 268 -->
-<!-- pied-page: 106 -->
 
 - le Conseil national de l’emploi, de la formation et de l’orientation professionnelles (au titre du a) du 1° de l’article L. 6123-1 du code du travail) ;
 
@@ -9116,7 +9011,6 @@ Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polyné
 La mise en œuvre de cet article nécessitera des décrets d’application définissant notamment les modalités de répartition entre les collectivités bénéficiaires du droit à compensation des charges d'investissement transférées et les modalités de l’expérimentation visant à conclure une convention fixant les modalités de participation des services et établissements de l’État au service public régional de l’orientation pour l’exercice de la mission d’information des élèves et des étudiants sur les formations et les métiers, ainsi que de son évaluation.
 
 <!-- p. 269 -->
-<!-- pied-page: 107 -->
 
 #### Article 11 - Nouveau régime juridique des centres de formation d’apprentis
 
@@ -9137,7 +9031,6 @@ Le CFA est le lieu où est dispensé l’enseignement général et technologique
 Ainsi, la section d’apprentissage répond à un besoin précis pour un cycle de formation. Plus simple à mettre en place qu’un CFA, elle est mise en œuvre par un établissement d’enseignement ou de formation.
 
 <!-- p. 270 -->
-<!-- pied-page: 108 -->
 
 Par ailleurs, l’unité de formation par apprentissage (UFA) permet à plusieurs établissements de s’appuyer, d’un point de vue administratif et financier, sur la structure d’un CFA pour mettre en œuvre la formation, tout en gardant la responsabilité pédagogique.
 
@@ -9154,7 +9047,6 @@ Quelle que soit la modalité pratique choisie, la région est la seule, in fine,
 En matière de planification de l’offre de formation, chaque année, après accord du Recteur, la région arrête la carte régionale des formations professionnelles initiales, conformément aux choix retenus par convention et aux décisions d'ouverture et de fermeture de formations par l'apprentissage qu'elle aura prises. Cette carte est mise en œuvre par la région et par l'État dans l'exercice de leurs compétences respectives, notamment celles qui résultent de l'article L. 211-2 du code de l’éducation et de l'article L. 814-2 du code rural et de la pêche maritime. Elle est communiquée aux organismes et services participant au service public de l'orientation. Les autorités académiques mettent en œuvre les ouvertures et fermetures de sections de formation professionnelle initiale sous statut scolaire en fonction des moyens disponibles et conformément au classement par ordre de priorité établi. Enfin, la carte régionale fait l’objet d’une concertation en comité régional de l’emploi, formation et orientations professionnelles (CREFOP). Celui-ci est l’instance quadripartite dont le rôle en région est d’organiser la concertation entre les acteurs des politiques d’emploi, de formation et d’orientation professionnelles pour coordonner leurs actions, assurer en particulier la cohérence des programmes de formation, des politiques d’emploi et de formation et des programmes d’intervention du Fonds social européen (FSE).
 
 <!-- p. 271 -->
-<!-- pied-page: 109 -->
 
 ###### Panorama des centres de formation d’apprentis en France 1.1.3.
 
@@ -9171,7 +9063,6 @@ Le rapport pour le développement de l'apprentissage21 pointe le fait que les mo
 [^20]: 20 Cf. 1.2 des articles 7 à 9.
 
 <!-- p. 272 -->
-<!-- pied-page: 110 -->
 
 forte des branches et des partenaires sociaux dans la gouvernance et le financement du système avec un rôle majeur des pouvoirs publics pour promouvoir l’apprentissage auprès des jeunes, les accompagner dans leur parcours et évaluer les résultats de cette politique publique. L’implication forte des branches professionnelles dans la nouvelle architecture de l’apprentissage français devrait également être source de dynamisme.
 
@@ -9196,7 +9087,6 @@ La nature juridique même des CFA et le processus de régulation territoriale de
 [^21]: 21 Brunet, Sylvie, Rapport pour le développement de l'apprentissage – synthèse de la concertation, janvier 2018.
 
 <!-- p. 273 -->
-<!-- pied-page: 111 -->
 
 Un rapport de l’Inspection générale des affaires sociales de 2014 sur les freins non financiers au développement de l’apprentissage22 pointait que la gouvernance de la politique de l’apprentissage implique un trop grand nombre d’acteurs : les entreprises qui embauchent les jeunes et financent leur formation via la taxe d’apprentissage, l’État pour ce qui concerne son cadre juridique et pédagogique, les conseils régionaux en charge de déterminer les objectifs de la politique régionale de l’apprentissage, de la régulation des flux et du financement des CFA, les partenaires sociaux pour ce qui concerne la promotion de l’apprentissage dans les outils de gestion de l’emploi et de la formation des branches professionnelles et des entreprises.
 
@@ -9213,7 +9103,6 @@ Le présent projet de loi se donne pour objectif de simplifier la création de c
 [^22]: 22 IGAS, Les freins non financiers au développement de l'apprentissage, n° 2013-145R, février 2014.
 
 <!-- p. 274 -->
-<!-- pied-page: 112 -->
 
 L’objectif est de rendre le système beaucoup plus réactif aux attentes du monde économique. Ainsi, avec ce nouveau modèle, les CFA pourront désormais adapter leurs formations en fonction de la demande des entreprises, de façon réactive sans être soumis à une autorisation administrative. Ils pourront ainsi se développer en fonction des besoins en compétences des entreprises avec une garantie de financement pour chaque jeune formé.
 
@@ -9236,7 +9125,6 @@ Suppression de l’autorisation administrative d’ouverture et de 3.2.1. dével
 Il est proposé que les centres de formation d'apprentis (CFA) soient dorénavant affranchis d’une procédure longue et préalable à leur création se clôturant par la signature d’une convention avec la région posant le cadre de leur intervention en matière d’apprentissage. Ils seront, comme, tout organisme de formation professionnelle, présupposés être en capacité de former, et autoriser à s’ouvrir et à proposer toute formation en apprentissage qui leur semble correspondre aux besoins du territoire et du secteur. La région n’interviendra plus dans le champ de leur création ni dans celui des formations proposées. Leur création sera libre et sans contrôle a priori.
 
 <!-- p. 275 -->
-<!-- pied-page: 113 -->
 
 ###### Ouverture de centres de formation d’apprentis par tout organisme de 3.2.2. formation déclaré, certifié qualité
 
@@ -9259,7 +9147,6 @@ Outre les obligations de droit commun des organismes de formation professionnell
 Celles-ci dépassent le champ de la simple formation : mise en place d'un conseil de perfectionnement ; exigence d’un comptabilité séparée ; le maintien d’un certain nombre de missions particulières (assister les postulants à l'apprentissage dans leur recherche d'un employeur, et les apprentis en rupture de contrat dans la recherche d'un nouvel employeur, en lien avec le service public de l'emploi) ; accompagnement, en lien avec le service public de l'emploi, en particulier avec les missions locales, des apprentis pour prévenir ou résoudre les difficultés d'ordre social et matériel susceptibles de mettre en péril le déroulement du contrat d'apprentissage.
 
 <!-- p. 276 -->
-<!-- pied-page: 114 -->
 
 Les organismes de formation professionnelle souhaitant former en apprentissage devront modifier l’objet de leur statut pour faire apparaître clairement leur volonté d’intégrer  la formation en apprentissage à leur activité. Cela permettra d’assurer une réelle transparence sur les types de formations dispensées par les organismes et garantira une reconnaissance à former en apprentissage entraînant ainsi des sujétions particulières.
 
@@ -9284,7 +9171,6 @@ L’impact sur les collectivités territoriales s’intègre dans la mise en coh
 Ainsi, l’intervention des régions sur les centres de formation d'apprentis (CFA) est recentrée sur leurs compétences en matière d’aménagement du territoire et de promotion des innovations. 23 Cf. chapitre du présent projet de loi dédié à la gouvernance.
 
 <!-- p. 277 -->
-<!-- pied-page: 115 -->
 
 ###### 4.4. IMPACTS SUR LES SERVICES ADMINISTRATIFS
 
@@ -9303,7 +9189,6 @@ Le développement, tant quantitatif que qualitatif, de la formation en apprentis
 Aussi, le rapprochement de l’offre de formation avec les besoins exprimés des entreprises et les attentes des jeunes, permettra de leur proposer  un plus large éventail de formations répondant à leurs attentes ainsi qu'à celles de leur famille. En effectuant ce rapprochement, l’insertion des jeunes en emploi ne pourra qu’être amélioré car elle résultera  de besoins recensés au niveau sectoriel et territorial. Par ailleurs, l’amélioration des modalités d’évaluation  des formations en alternance garantie ainsi aux jeunes et aux familles une pleine connaissance des débouchés et des taux d’insertion dans l’emploi associés aux formations existantes. Le développement puissant de la formation en apprentissage devrait ainsi contribuer à réduire fortement le taux de chômage des jeunes.
 
 <!-- p. 278 -->
-<!-- pied-page: 116 -->
 
 ###### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -9336,7 +9221,6 @@ S’agissant des aspects financiers, les excédents issus des fonds de la taxe d
 [^24]: 24 Cf. introduction du chapitre.
 
 <!-- p. 279 -->
-<!-- pied-page: 117 -->
 
 ###### Application dans l’espace 5.2.2.
 
@@ -9361,7 +9245,6 @@ Par ailleurs, l’application du régime des organismes de formation aux centres
 - un arrêté conjoint des ministres en charge de la formation professionnelle, de l’éducation nationale, de l’enseignement supérieur et de l’enseignement agricole fixant la liste des établissements organisant la préparation à l’apprentissage prévue à l’article L. 6211-5 du code du travail.
 
 <!-- p. 280 -->
-<!-- pied-page: 118 -->
 
 #### Article 12 - Aide unique aux employeurs d’apprentis
 
@@ -9380,7 +9263,6 @@ Ces aides sont donc mises en œuvre par des acteurs différents (État, régions
 Pour les aides en faveur des employeurs d’apprentis relevant de l’État, la valorisation financière prévisionnelle pour 2018 est détaillée ici :
 
 <!-- p. 281 -->
-<!-- pied-page: 119 -->
 
 <!-- tableau id=p281-t074 pages=281 -->
 | Dispositif | + | Valorisation financière 2018 en M€ | Valorisation financière 2018 en M€ | Dernière donnée disponible sur les bénéficiaires | Dernière donnée disponible sur les bénéficiaires |
@@ -9396,9 +9278,9 @@ Pour les aides en faveur des employeurs d’apprentis relevant de l’État, la 
 | › | l’apprentissage |  |  |  | en 2016 |
 | › | Prime apprenti « Travailleur | 1 |  | ND |  |
 | › handicapé » |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : Loi de finances 2018, loi de financement de la sécurité sociale pour 2018 et données DGEFP
+- **Source** : Loi de finances 2018, loi de financement de la sécurité sociale pour 2018 et données DGEFP
+<!-- /tableau -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -9409,12 +9291,11 @@ Le rapport de l’Inspection générale des finances et de l’Inspection géné
 [^25]: 25 IGF/IGAS, Les aides financières à la formation en alternance, juin 2013.
 
 <!-- p. 282 -->
-<!-- pied-page: 120 -->
 
 A l’occasion de la concertation sur la transformation de l’apprentissage organisée à l’hiver 2017, le constat d’un système d’aides peu lisible a été formulé : des aides trop nombreuses, peu incitatives au recours à l’apprentissage pour l’entreprise, compte tenu d’une concentration des aides sur la première année de formation et sur un seuil d’effectif de moins de onze salariés. Aussi la proposition n° 33 du rapport issu de la concertation préconise la mise en place d’une aide unique ciblée sur les très petites entreprises et les petites et moyennes entreprises (TPE/PME) et les premiers niveaux de diplômes.
 
 <!-- tableau id=p282-t217 pages=282 -->
-Ce constat d’aides diverses et peu lisible était déjà formulé en 2016 par le conseil de la simplification pour les entreprises.
+- **Titre** : Ce constat d’aides diverses et peu lisible était déjà formulé en 2016 par le conseil de la simplification pour les entreprises.
 
 |  | Critères de seuil | Critère | Critère de | Critère de durée |
 | --- | --- | --- | --- | --- |
@@ -9455,7 +9336,6 @@ Ce constat d’aides diverses et peu lisible était déjà formulé en 2016 par 
 Enfin, les entreprises ne disposent pas forcément d’une information adaptée pour leur permettre d’ouvrir leur droit aux aides. Ainsi, le taux de recours à l’aide « TPE Jeunes apprentis » est de l’ordre de 75 %. Par ailleurs, pour bénéficier de ces aides, les entreprises sont soumises à de nombreuses formalités à remplir. L’octroi de la prime à l’apprentissage est conditionné, de manière générale26, au respect des formalités suivantes : l’enregistrement du contrat d’ apprentissage (fourniture du numéro d’enregistrement par la chambre consulaire), la confirmation de l’embauche par l’employeur à l’issue de la période d’essai (déclaration sur l’honneur dans le formulaire de demande de prime), le renvoi du formulaire de demande de prime par l’employeur à la région accompagné d’un relevé d’identité bancaire, la validation de l’assiduité de l’apprenti par le centres de formation d'apprentis (CFA) (justificatif apporté par le CFA pour chaque année de formation). Des proratisations au montant de la prime sont appliquées dans le cas de rupture du contrat (non imputable à l’employeur) sur la base de justificatifs supplémentaires.
 
 <!-- p. 283 -->
-<!-- pied-page: 121 -->
 
 ###### 2.2. OBJECTIFS POURSUIVIS
 
@@ -9476,7 +9356,6 @@ Les options envisagées ont porté sur la détermination du périmètre des entr
 [^26]: 26 À partir de l’analyse des règlements d’intervention relatifs à la gestion de la prime adoptés par les Conseil régionaux.
 
 <!-- p. 284 -->
-<!-- pied-page: 122 -->
 
 ###### 3.2. OPTION RETENUE
 
@@ -9489,7 +9368,6 @@ La révision du régime des aides financées par l’État présentée visant à
 [^28]: 28 Décrit à l’article 244 quater G du code général des impôts 29 Créée par décret n° 2015-773 du 29 juin 2015 portant création d'une aide en faveur des très petites entreprises embauchant des jeunes apprentis
 
 <!-- p. 285 -->
-<!-- pied-page: 123 -->
 
 L’option de gestion privilégiée permet d’envisager un paiement plus rapide que les aides à l’apprentissage actuelles grâce à une automatisation du déclenchement de l’aide basée sur une transmission du contrat d’apprentissage via un guichet unique et un contrôle de la présence de l’apprenti dans l’entreprise au cours de l’exécution du contrat par le biais de la déclaration sociale nominative (DSN). À travers cette complète rénovation du système d’aides, l’objectif poursuivi est de renforcer l’attractivité du recours à l’apprentissage pour les entreprises de moins de 250 salariés sur les premiers niveaux de qualification. En effet, en 2016, toutes catégories d’entreprises confondues, près de 65 % des contrats d’apprentissage conclus portaient sur la préparation d’un diplôme équivalent au niveau IV. Cette proportion, certes importante est en recul depuis plusieurs années. La conclusion de contrats d’apprentissage dans les entreprises de moins de 250 salariés est également en recul (81,6 % des contrats conclus dans les entreprises de moins de 250 salariés en 2016 contre 85,6 % en 2011)
 
@@ -9512,14 +9390,13 @@ Cette refonte implique la modification de deux articles du code du travail, l’
 La mise en place d’une seule aide est plus lisible pour les entreprises. Par ailleurs, le périmètre des entreprises concernées par un accompagnement tout au long du contrat est élargi. Enfin, l’utilisation de la déclaration sociale nominative pour déclencher le versement mensuel de l’aide allègera la charge déclarative de l’entreprise.
 
 <!-- p. 286 -->
-<!-- pied-page: 124 -->
 
 L’aide, telle que dimensionnée, concernerait plus de 60 % des contrats d’apprentissage. Le recours à deux critères d’octroi écarterait de fait certaines catégories d’entreprise. L’automatisation des versements permettrait un taux prévisionnel de recours de 95 %.
 
 ###### Impact budgétaire 4.2.2.
 
 <!-- tableau id=p286-t180 pages=286 -->
-Le dimensionnement budgétaire de l’aide est réalisé par redéploiement des moyens actuellement consacrés aux différentes aides. Il n’y aura donc pas d’impact budgétaire.
+- **Titre** : Le dimensionnement budgétaire de l’aide est réalisé par redéploiement des moyens actuellement consacrés aux différentes aides. Il n’y aura donc pas d’impact budgétaire.
 
 | Coût nouvelle aide unique apprentissage | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9545,7 +9422,6 @@ L’État confiera la gestion de cette aide à un opérateur national de gestion
 Les employeurs d’apprentis reconnus travailleurs handicapés bénéficieront, comme précédemment, du régime de droit commun en matière d’aide à l’apprentissage. Le mécanisme d’aide unique ne devrait par ailleurs pas être incompatible avec une prise en compte spécifique des besoins liés au handicap.
 
 <!-- p. 287 -->
-<!-- pied-page: 125 -->
 
 ###### Impact sur la jeunesse 4.5.2.
 
@@ -9578,7 +9454,6 @@ L’aide nouvellement créée entrera en vigueur à compter du 1er janvier 2019.
 [^30]: 30 Cf. introduction du chapitre.
 
 <!-- p. 288 -->
-<!-- pied-page: 126 -->
 
 ###### Application dans l’espace 5.2.2.
 
@@ -9591,7 +9466,6 @@ Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polyné
 Un décret définira les modalités d’applications de l’aide unique aux employeurs d’apprentis ainsi que l’abrogation, à compter du 31 décembre 2018, du décret n° 2015-773 du 29 juin 2015 portant création d'une aide en faveur des très petites entreprises embauchant des jeunes apprentis.
 
 <!-- p. 289 -->
-<!-- pied-page: 127 -->
 
 #### Article 13 - Autres formes d’alternance et de professionnalisation
 
@@ -9614,7 +9488,6 @@ Dans le cadre de l’accord national interprofessionnel (ANI) conclu en septembr
 [^31]: 31 DARES, Le contrat de professionnalisation en 2016, mars 2018.
 
 <!-- p. 290 -->
-<!-- pied-page: 128 -->
 
 La loi du 4 mai 2004 relative à la formation professionnelle tout au long de la vie et au dialogue social reprend les principales dispositions de l’ANI et substitue aux différents contrats de formation en alternance (contrat d'orientation, contrat d'adaptation, contrat de qualification jeune et adulte) un dispositif unifié, le contrat de professionnalisation. Par ailleurs, les partenaires sociaux créent un outil afin de mobiliser la formation en alternance au bénéfice de salariés menacés dans leur emploi : la période de professionnalisation.
 
@@ -9635,7 +9508,6 @@ Chaque salarié bénéficiaire d'une période de professionnalisation doit suivr
 En 2016, 406 105 périodes de professionnalisation ont été mobilisées, pour un engagement financier total de de 687 M€, dont 501 M€ issus de la section financière « professionnalisation ». Le nombre de salariés bénéficiaires d’une période de professionnalisation est de 678 041. 31 % des bénéficiaires avaient entre 35 et 44 ans. Ce sont les entreprises de 50-199 salariés qui présentent le plus de bénéficiaires (82 622).
 
 <!-- p. 291 -->
-<!-- pied-page: 129 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -9654,7 +9526,6 @@ La période de professionnalisation s’est largement déployée depuis sa créa
 À contrario, il convient de noter que d’autres branches professionnelles ont su circonscrire précisément les conditions d’accès au dispositif : exclusion des actions de formation visant à la promotion d’un collaborateur (sauf cas de disparition potentielle du poste occupé) ; analyse du contexte précis du poste dans l’entreprise pour déterminer la nature des menaces sur l’emploi ; demandes de taux de financement par l’organisme paritaire collecteur agréé différenciés selon les priorités de branches ; respect strict de la modalité alternante.
 
 <!-- p. 292 -->
-<!-- pied-page: 130 -->
 
 Malgré les efforts réalisés par certains acteurs, la saturation progressive des fonds de la professionnalisation et les règles d’accès à la péréquation du Fonds Paritaire de Sécurisation des Parcours Professionnels ont progressivement limité le recours aux périodes de professionnalisation.
 
@@ -9675,7 +9546,6 @@ Les travaux conduits par le gouvernement ont permis en 2016 la mise en place d�
 [^32]: 32 DARES, Le contrat de professionnalisation en 2016, n°009, mars 2018.
 
 <!-- p. 293 -->
-<!-- pied-page: 131 -->
 
 Le bilan de cette expérimentation montre que 60 % des contrats de professionnalisation expérimentaux ont été conclus avec des demandeurs d’emploi. Par ailleurs, le degré de qualification à l’entrée en contrat de professionnalisation expérimental est largement supérieur à celui escompté, en cela que seulement 22 % avaient au maximum un diplôme ou titre de niveau CAP/BEP et 11 % avaient déjà un niveau bac + 5.
 
@@ -9702,7 +9572,6 @@ Ces publics disposent par ailleurs déjà dans la loi de dérogations concernant
 Contrairement à l’expérimentation de la loi du 8 août 2016, la présente expérimentation prévoit que les compétences qui devront être développées au cours du contrat seront définies par l’entreprise et l’opérateur de compétences, en accord avec le salarié. Cette définition des besoins en qualification au plus proche des réalités de l’entreprise doit permettre une meilleure insertion professionnelle des bénéficiaires.
 
 <!-- p. 294 -->
-<!-- pied-page: 132 -->
 
 ###### Professionnalisation 3.2.2.
 
@@ -9727,7 +9596,6 @@ L’expérimentation sur le contrat de professionnalisation permettra aux entrep
 Les besoins de financement des actions d’accompagnement et de formation liées à la période de professionnalisation se reporteront, par un mécanisme de transfert, vers des besoins de financement supplémentaires dans le cadre d’actions de bilan de compétences, de conseil en évolution professionnelle et d’actions de formation financées via le compte personnel de formation.
 
 <!-- p. 295 -->
-<!-- pied-page: 133 -->
 
 ###### 5. CONSULTATION ET MODALITÉS D’APPLICATION
 
@@ -9756,7 +9624,6 @@ Les modalités réglementaires relatives aux périodes de professionnalisation s
 Plusieurs dispositions règlementaires devront être abrogées : articles D. 6324-1 à D. 6324-6 du code du travail.
 
 <!-- p. 296 -->
-<!-- pied-page: 134 -->
 
 ##### CHAPITRE 4 – REFONDER LE SYSTÈME DE CONSTRUCTION ET
 
@@ -9779,7 +9646,6 @@ Avec 10 864 certifications actives enregistrées, au 31 décembre 2017, au répe
 [^33]: 33 France Stratégie, Élaborer une stratégie nationale de compétences, février 2017. 34 La Commission nationale de la certification professionnelle ne possède pas de personnalité juridique, elle est placée auprès du ministre chargé de la formation professionnelle qui accomplit tous les actes juridiques la concernant. À ce titre, l’enregistrement dans le répertoire national des certifications professionnelles est prononcé par arrêté. Pour instruire les dossiers du Répertoire national de la certification professionnelle et de l’inventaire, la Commission nationale de la certification professionnelle dispose de 17 ETP et s’appuie sur 28 correspondants régionaux placés auprès des DIRECCTE ou des recteurs.
 
 <!-- p. 297 -->
-<!-- pied-page: 135 -->
 
 En sus des certifications publiques enregistrées de droit au Répertoire national de la certification professionnelle, le paysage de la certification professionnelle est aussi composé des certifications enregistrées sur demande au répertoire35 : les certificats de qualification professionnelle (CQP) établis par les branches professionnelles pour la formation de leurs salariés, les certifications établies par les établissements d’enseignement et, enfin, les certifications privées, portées soit par des organismes de formation soit par des organismes consulaires.
 
@@ -9798,7 +9664,6 @@ Malgré ses insuffisances, le répertoire et l’inventaire portés par la Commi
 [^36]: 36 En quatre ans, 1 400 certifications supplémentaires ont été enregistrées au Répertoire national de la certification professionnelle dans le cadre de la procédure d’enregistrement sur demande. 37 À titre d’exemple, il existe actuellement 26 certifications de coach, classées aux niveaux I et II, enregistrées au Répertoire national de la certification professionnelle.
 
 <!-- p. 298 -->
-<!-- pied-page: 136 -->
 
 ###### 1.2. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -9819,7 +9684,6 @@ Les systèmes de certification européens s’articulent autour de trois axes :
 [^38]: 38 Trois systèmes peuvent être distingués : les systèmes de certification centrés sur un acteur unique, le plus souvent le ministère en charge de l'éducation ; les systèmes de certification duaux, comme ceux en vigueur en Allemagne, en Autriche, aux Pays-Bas ou au Luxembourg ; les systèmes de certification pluriels avec coexistence de certifications d’État, de certifications émanant d’organismes de formation et de certifications de branches, à l’image du système français. 39 Les partenaires sociaux interviennent dans la création des certifications d’État via les commissions professionnelles consultatives (CPC) chargées d’émettre un avis sur les créations et révisions de diplômes ou de titres professionnels. Le poids des partenaires sociaux y est significatif (près de 40 % des membres des CPC du ministère chargé de l’agriculture et du ministère chargé de la jeunesse et des sports, 50 % des membres des CPC
 
 <!-- p. 299 -->
-<!-- pied-page: 137 -->
 
 - la place laissée à l'initiative privée, à travers les certifications sur demande en France et la décentralisation des programmes détaillés au niveau des branches en Allemagne ;
 
@@ -9840,7 +9704,6 @@ Il convient enfin d’observer que les systèmes pluriels comme le système fran
 du ministère chargé de l’éducation nationale et du ministère chargé des affaires sociales et 56 % des membres de la CPC du ministère chargé de l’emploi).
 
 <!-- p. 300 -->
-<!-- pied-page: 138 -->
 
 voute de l’identification des besoins en compétences sous le contrôle et la régulation des pouvoirs publics.
 
@@ -9861,7 +9724,6 @@ Par ailleurs les leviers d’action juridique pour l’examen des demandes d’e
 [^40]: 40 La classification française des niveaux de qualification repose sur une circulaire interministérielle de 1967. 41 Les dispositions relatives à la certification professionnelle sont actuellement codifiées, de manière peu intuitive, dans le chapitre « Dispositions communes aux formations technologiques et aux formations professionnelles » du code de l’éducation.
 
 <!-- p. 301 -->
-<!-- pied-page: 139 -->
 
 Enfin, la gouvernance doit être mieux articulée stratégiquement avec les problématiques plus globales de pilotage des publiques de l’emploi, de la formation et de l’orientation professionnelles en vue d’appuyer la stratégie nationale de développement des compétences.
 
@@ -9884,7 +9746,6 @@ Le renforcement du niveau de régulation de l’offre privée doit s’appuyer s
 [^42]: 42 CESE, Les certificats de qualification professionnelle, Avis, septembre 2016.
 
 <!-- p. 302 -->
-<!-- pied-page: 140 -->
 
 - Dans le même temps, le système doit être assoupli pour permettre des conditions d’enregistrement simplifiées pour les métiers et compétences identifiées comme particulièrement en évolution.
 
@@ -9907,7 +9768,6 @@ La vision stratégique portée par le Gouvernement est très largement partagée
 [^43]: 43 En l’absence de commission professionnelle consultative, les partenaires sociaux ne sont par ailleurs pas associés à la construction des diplômes de l’enseignement supérieur.
 
 <!-- p. 303 -->
-<!-- pied-page: 141 -->
 
 Inscrire la certification des compétences dans la gouvernance des politiques de l’emploi, de la formation et de l’orientation professionnelles.
 
@@ -9932,7 +9792,6 @@ Le projet de loi propose donc de confier la tenue du répertoire national de la 
 [^44]: 44 La Commission nationale de la certification professionnelle est rebaptisée Conseil national de la certification professionnelle en adéquation avec le renforcement de sa dimension stratégique.
 
 <!-- p. 304 -->
-<!-- pied-page: 142 -->
 
 Au-delà de ce volet gouvernance, le projet de loi prévoit pour l’ensemble des certifications, publiques et privées :
 
@@ -9951,7 +9810,6 @@ Pour les certifications publiques, trois évolutions majeures vont mettre en mou
 [^45]: 45 Sauf lorsque le projet de certification porte sur un diplôme ou titre à finalité professionnelle requis pour l’exercice d’une profession en application d’une règle internationale ou d’une loi. Dans ce cas, la commission professionnelle consultative ou le conseil sectoriel national compétents émettent un avis simple. 46 Cet avis est rendu dans le cadre des CPC ou des conseils sectoriels nationaux (structures équivalentes aux CPC que le ministère chargé de l’enseignement supérieur prévoit de mettre en place) pour lesquels le projet de loi prévoit par ailleurs qu’ils sont composés, au moins pour moitié de leurs membres, de représentants d’organisations syndicales de salariés représentatives au niveau national et interprofessionnel et d’organisations professionnelles d'employeurs représentatives au niveau national. Ces instances peuvent être saisies par une commission paritaire nationale de l'emploi d'une branche professionnelle de toute question portant sur leur domaine de compétences.
 
 <!-- p. 305 -->
-<!-- pied-page: 143 -->
 
 Pour les certifications privées, la montée en gamme du système est porteuse de plus d’exigences de qualité, d’évaluation et de transparence selon les critères suivants :
 
@@ -9972,7 +9830,6 @@ Pour conforter la commission en charge de la certification professionnelle de Fr
 [^48]: 48 L’inventaire est rebaptisé répertoire spécifique.
 
 <!-- p. 306 -->
-<!-- pied-page: 144 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -9997,7 +9854,6 @@ La mise en place, par décret, d’un cadre national des certifications visant �
 La réingénierie du système de certification portée par le projet de loi permettra d’en améliorer la régulation et la réactivité et de clarifier le rôle des acteurs. En assignant à France compétences un objectif stratégique plus orientée vers la régulation et la transparence de l’offre, elle renforcera l’acculturation des acteurs de la formation professionnelle à la logique de certification des compétences et permettra des progrès en matière d’adaptation des certifications aux besoins évolutifs de l’économie.
 
 <!-- p. 307 -->
-<!-- pied-page: 145 -->
 
 Dans ce système rénové, l’État sera porteur d’une stratégie de développement des compétences qui, au-delà de la formation scolaire et universitaire, viendra appuyer celle des entreprises en utilisant la capacité de l’État à produire un « effet de signal ».
 
@@ -10026,7 +9882,6 @@ Sont consultés au titre des dispositions du présent article du projet de loi :
 - le Conseil national de l'enseignement agricole (au titre de l’article L. 814-3 du code rural et de la pêche maritime) ;
 
 <!-- p. 308 -->
-<!-- pied-page: 146 -->
 
 - le Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire (au titre de l’article L. 814-3 du code rural et de la pêche maritime).
 
@@ -10051,12 +9906,10 @@ Les conditions d’application du nouveau chapitre III introduit au titre premie
 - les conditions d'enregistrement au Répertoire national de la certification professionnelle, sur demande, des certifications professionnelles et au répertoire spécifique des certifications et habilitations correspondant à des compétences exercées en situation professionnelle, ainsi que les conditions simplifiées de leur enregistrement pour les métiers et compétences identifiées comme particulièrement en évolution par la commission et certaines professions où une certification est requise en application d’une règle internationale ou d’une loi.
 
 <!-- p. 309 -->
-<!-- pied-page: 147 -->
 
 Un décret simple définira par ailleurs, en application de l’article L. 6113-1 du code du travail, le cadre national des certifications permettant d’établir la classification des certifications professionnelles par niveau de qualification et fixera les critères de gradation des compétences attendues au regard des emplois et permettant des comparaisons avec les certifications des pays membres de l’Union européenne.
 
 <!-- p. 310 -->
-<!-- pied-page: 148 -->
 
 ##### CHAPITRE 5 – SIMPLIFIER LA GOUVERNANCE ET RÉNOVER LE
 
@@ -10075,7 +9928,6 @@ Amplifiant ce processus, la loi n° 2004-809 du 13 août 2004 relative aux liber
 Enfin, la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale a entériné les derniers transferts de financements pérennes de l’État relatifs à des publics spécifiques (formation des travailleurs handicapés, personnes sous-main de justice, Français établis hors de France, le programme « compétence clés ». Elle a créé un service public régional de la formation professionnelle. Celui-ci garantit un droit d’accès gratuit à une formation professionnelle pour toute personne cherchant à s'insérer sur le marché du travail afin d'acquérir un premier niveau de qualification, de faciliter son insertion professionnelle, sa mobilité ou sa reconversion. Par ailleurs, la loi a précisé le rôle de Pôle emploi en matière de formation professionnelle des demandeurs d’emploi en lui confiant l’attribution des aides individuelles et en lui donnant la possibilité de réaliser des achats de formations collectives dans le cadre d’une convention conclue avec la région, permettant ainsi à la région d’assurer la cohérence des actions de formation même pour celles à l’initiative de l’opérateur national.
 
 <!-- p. 311 -->
-<!-- pied-page: 149 -->
 
 Dans ce cadre, il incombe depuis lors aux régions d’assurer le rôle de coordinateur des interventions en matière de formation des demandeurs d’emploi. Cet historique explicite le positionnement croissant des régions depuis 1983 en matière de financement de la formation des demandeurs d’emploi. Ainsi, sur les 5,6 Md€ consacrés à la formation (et à la rémunération) des personnes en recherche d’emploi, les régions sont les principaux financeurs à hauteur de 2,2 Md€, Pôle emploi étant le deuxième contributeur.
 
@@ -10088,7 +9940,6 @@ Enfin, postérieurement à l’adoption de la loi du 5 mars 2014, la loi n° 201
 C’est par la même loi du 7 janvier 1983 relative à la répartition des compétences entre les communes, les départements, les régions et l'État, qu’a été accordée aux régions une compétence de droit commun pour la mise en œuvre des actions d'apprentissage. Il leur revient d'élaborer, en toute autonomie, leur politique d'apprentissage. Cette compétence s’est vue renforcée par la loi quinquennale du 20 décembre 1993 relative au travail, à l'emploi et à la formation professionnelle qui instaure une compétence de coordination en matière de formation professionnelle initiale et continue des jeunes au profit des régions avec la création d'un plan régional de développement des formations professionnelles des jeunes (PRDFP). En 2004, la loi n° 2004-809 du 13 août relative aux libertés et aux responsabilités locales d'une part, confie aux régions une responsabilité sur l'enregistrement des contrats d'apprentissage pour ceux qui ressortent de la région. D'autre part, elles obtiennent la liberté de déterminer la nature, le niveau et les conditions d'attribution de la prime d'apprentissage versée aux employeurs d'apprentis. La loi n° 2005-32 du 18 janvier 2005 de programmation pour la cohésion sociale crée un fonds national de développement et de modernisation de l'apprentissage qui accueille directement le produit de la taxe d'apprentissage afin de mieux satisfaire les besoins des régions au regard des efforts réels qu'elles déploient en faveur de l'apprentissage et qui sont inscrits dans des contrats d’objectifs et de moyens État-région. En fin la loi du 5 mars 2014, a permis de mobiliser des financements supplémentaires en faveur de l’apprentissage, en dotant les régions de ressources dynamiques, de décentraliser des centres de formation d’apprentis (CFA) nationaux et de rendre les régions responsables des contrats d’objectifs et de moyens.
 
 <!-- p. 312 -->
-<!-- pied-page: 150 -->
 
 En conséquence, l’organisation de l’apprentissage relève de la compétence de droit commun des régions. Ce sont elles qui subventionnent les CFA (en disposant de 51 % du produit de la taxe d’apprentissage), qui portent les conventions de création des CFA et qui mettent en œuvre les cartes régionales des formations professionnelles initiales.
 
@@ -10101,7 +9952,6 @@ En matière de planification de l’offre de formation, chaque année, après ac
 Le financement de l’apprentissage représente un montant global de 8,2 Md€ en 2014, assumé principalement par les entreprises (3,782 Md€), l’État (1,9 Md€) et les régions (1,9 Md€ avant réforme de 2014). Ces dépenses cumulent le financement de l’offre de formation (subvention aux centres de formation d’apprentis et sections d’apprentissage - CFA/SA) et les aides et incitations aux employeurs et aux apprentis. Construite pour financer les formations initiales professionnelles et technologiques, la taxe d’apprentissage est une imposition de toute nature due essentiellement par les entreprises redevables de l’impôt sur les sociétés (0,68 % de la masse salariale), finançant désormais principalement l’apprentissage. La contribution supplémentaire à l’apprentissage (CSA) est due par les entreprises de 250 salariés et plus ne respectant pas un seuil de 5 % de contrats favorisant l’insertion professionnelle dans leur effectif. Son taux varie de 0,05 % à 0,6 % de la masse salariale selon le seuil atteint. Cette contribution est également considérée comme une imposition de toute nature.
 
 <!-- p. 313 -->
-<!-- pied-page: 151 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -10128,7 +9978,6 @@ Le plan est budgété à hauteur de 13,8 Md€ sur une période de cinq ans. Cet
 [^49]: 49 Pisani-Ferry, Jean, Le Grand Plan d'Investissement 2018-2022, Rapport au Premier ministre, septembre 2017.
 
 <!-- p. 314 -->
-<!-- pied-page: 152 -->
 
 - une programmation pluriannuelle au plus près des territoires, et assise sur une identification partagée des besoins, permettant notamment d’approcher les différents coûts réels (en fonction des types de formations) à couvrir pour les formations les plus nécessaires pour les publics (notamment ceux les plus éloignés de l’emploi) et efficaces pour les besoins de l’économie ;
 
@@ -10155,7 +10004,6 @@ Le système doit être responsabilisant pour les entreprises, car elles ont un r
 Le projet de loi se donne pour objectif de confier davantage la gestion du système d’apprentissage aux entreprises et au monde professionnel, afin de mettre fin à la complexité du mécanisme de « cogestion » (régions/entreprises) mis en œuvre lors de la loi du 5 mars 2014.
 
 <!-- p. 315 -->
-<!-- pied-page: 153 -->
 
 Concernant la formation des demandeurs d’emploi, la loi vise à permettre à l’État de prendre toute sa place notamment s’agissant de la formation de ceux dont le niveau de qualification est le plus faible, dans le respect des compétences décentralisées aux régions. Plus précisément, la loi doit permettre à l’État d’agir dans le cadre de son programme national destiné à couvrir des besoins additionnels de formation même en l’absence de participation de la région. La mise en place de ce mécanisme garantira au plan national de se déployer dans le respect du principe d’égalité des droits des citoyens.
 
@@ -10176,7 +10024,6 @@ En matière de formation professionnelle des demandeurs d’emploi
 Dans le cadre d’un programme national défini par l’État, pour répondre à un besoin additionnel de qualification au profit de jeunes sortis du système scolaire sans qualification et des personnes à la recherche d’emploi disposant d’un niveau de qualification inférieur ou égal au baccalauréat, à défaut de conventionnement avec la région, l’État peut organiser et financer ces actions de formation avec Pôle emploi ou l'une des institutions mentionnées à l’article L. 5311-4. Ce conventionnement peut être prévu dans le contrat de plan régional de développement des formations et de l'orientation professionnelles mentionné à l’article L. 214-13 du code de l’éducation.
 
 <!-- p. 316 -->
-<!-- pied-page: 154 -->
 
 Dans ce cadre, il est fixé que Pôle emploi peut procéder ou contribuer, pour le compte de l’État, à l'achat des formations mentionnées ci-dessus.
 
@@ -10201,7 +10048,6 @@ Les opérateurs de compétences pourront, pour le compte des branches profession
 La révision des responsabilités des régions en matière de financement de l’apprentissage nécessite la révision deux articles du code du travail au titre des compétences des régions, quatre articles du code de l’éducation relatifs au partage des compétences entre les régions et l’État en matière de formation et d’orientation professionnelles, du contrat de plan régional de développement des formations et d'orientation professionnelles (CPRDFOP) et de la carte des formations professionnelles initiales et deux articles du Code général des collectivités territoriales en matière de règles de transfert de crédits aux régions.
 
 <!-- p. 317 -->
-<!-- pied-page: 155 -->
 
 Concernant la formation professionnelle des demandeurs d’emploi, la réforme nécessite l’adaptation de deux articles du code du travail.
 
@@ -10230,7 +10076,6 @@ En conséquence, le compte d'affectation spéciale (CAS) pour le développement 
 Il convient de rappeler que, pour l’essentiel, le financement de l’apprentissage sera effectué par les opérateurs de compétences (ex OPCA) sur la base de la collecte réalisée sur la contribution unique formation et alternance versée par les entreprises.
 
 <!-- p. 318 -->
-<!-- pied-page: 156 -->
 
 ###### 4.3. IMPACTS SUR LES COLLECTIVITÉS TERRITORIALES
 
@@ -10261,7 +10106,6 @@ Sont consultés au titre des dispositions du présent article du projet de loi :
 - le Conseil national d’évaluation des normes (au titre de l’article L. 1212-2 du code général des collectivités territoriales.
 
 <!-- p. 319 -->
-<!-- pied-page: 157 -->
 
 ###### 5.2. MODALITÉS D’APPLICATION
 
@@ -10284,7 +10128,6 @@ La mise en œuvre du présent article nécessite plusieurs décrets :
 - un décret relatif aux conditions dans lesquelles les organismes de formation informent Pôle emploi de l’entrée effective en stage de formation, de l'interruption et de la sortie effective d'une personne inscrite sur la liste des demandeurs d'emploi.
 
 <!-- p. 320 -->
-<!-- pied-page: 158 -->
 
 #### Article 16 : Gouvernance et France compétences
 
@@ -10303,7 +10146,6 @@ Il marque l’investissement des entreprises aux côtés des puissances publique
 Ainsi, en 2017, le Fonds paritaire de sécurisation des parcours professionnels a engagé plus de 200 M€  pour financer la mise en œuvre du compte personnel de formation (CPF) des demandeurs d’emploi, 350 M€ pour assurer la péréquation des fonds de la professionnalisation des organismes paritaires collecteurs agréés au bénéfice des branches professionnelles les plus actives en matière d’insertion / réinsertion dans l’emploi, 110 M€ pour financer des projets de mutations économiques sur les territoires, 110 M€ de préparation opérationnelle à l’emploi individuelle ou collective, 45 M€ de contrats de sécurisation professionnelle (CSP), 102 M€ au titre de la rémunération de fin de formation (RFF) des demandeurs d’emploi et près de 70 M€ pour des appels à projets en matière numérique, de formation à destination des migrants et de formations rares ou émergentes.
 
 <!-- p. 321 -->
-<!-- pied-page: 159 -->
 
 Le Conseil national de l’emploi, de la formation et de l’orientation 1.1.2. professionnelles et le Comité régional de l’emploi, de la formation et de l’orientation professionnelles.
 
@@ -10332,7 +10174,6 @@ Au niveau territorial, les politiques sont mises en œuvre :
 - par la région en tant que responsable du service public régional de la formation professionnelle défini à l’article L. 6121-2 et de la coordination de l’action des organismes participant au service public régional de l’orientation ainsi que de la mise en place du conseil en évolution professionnelle prévue à l’article L. 6111-3, et en coordination avec l’État compte tenu de sa compétence à l’égard des publics scolaires et universitaires en y associant les partenaires sociaux pour la formation et l’orientation des jeunes et des adultes à la recherche d’un emploi et d’une nouvelle orientation professionnelle ;
 
 <!-- p. 322 -->
-<!-- pied-page: 160 -->
 
 - par les partenaires sociaux, via notamment le fonds paritaire de sécurisation des parcours professionnels, pour la formation des salariés, pour la formation des demandeurs d’emploi ainsi que pour leur implication dans la mise en place du conseil en évolution professionnelle.
 
@@ -10351,7 +10192,6 @@ Le CREFOP a ainsi pour mission :
 Cette  instance associe les représentants de l’État en région, des organisations professionnelles et syndicales membres du comité paritaire interprofessionnel régional pour l’emploi et la formation, multiprofessionnelles ou intéressées, de la région ainsi que les principaux opérateurs du champ de l’emploi, de la formation et de l’orientation professionnelles.
 
 <!-- p. 323 -->
-<!-- pied-page: 161 -->
 
 Le Comité paritaire interprofessionnel national pour l’emploi et la 1.1.3. formation et le Comité paritaire interprofessionnel régional pour l’emploi et la formation.
 
@@ -10376,7 +10216,6 @@ Pour rappel : « La Nation garantit l’égal accès de l’enfant et de l’adu
 Dans ce cadre, la gouvernance de la formation professionnelle répond concrètement à cet impératif fixé à la Nation dans les conditions décrites plus haut.
 
 <!-- p. 324 -->
-<!-- pied-page: 162 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -10401,7 +10240,6 @@ Cette proximité fonctionnelle est telle qu’aujourd’hui le COPANEF est direc
 Cette dualité entre instance d’orientation politique et instrument financier existait déjà au temps du Fonds unique de péréquation (FUP) avec les mêmes questions sur la responsabilité juridique des administrateurs – l’essentiel du pouvoir de pilotage étant alors détenu par le CPNFP (Comité paritaire national pour la formation professionnelle).
 
 <!-- p. 325 -->
-<!-- pied-page: 163 -->
 
 Au regard de l’interpénétration des deux organisations, cette dualité ne se justifie plus et apparait être une source de complexité inutile dans la gouvernance paritaire et le financement des politiques sous sa responsabilité.
 
@@ -10420,7 +10258,6 @@ L’appel à projets mutations économiques, normalement destiné en priorité a
 [^50]: 50 La collecte annuelle légale des OPCA sur le plan des – de 11 salariés était de 389 M€.
 
 <!-- p. 326 -->
-<!-- pied-page: 164 -->
 
 De même, la mise en œuvre du compte personnel de formation des demandeurs d’emploi donne lieu à des processus de conventionnement avec Pôle emploi et l’ensemble des Conseils régionaux selon une ingénierie administrative complexe et difficilement lisible pour les pouvoirs publics. De nombreuses difficultés d’accrochage des systèmes d’information des régions à ceux de Pôle emploi et de la Caisse des dépôts et consignation ont ainsi été reportées sans que les montants conventionnés soient modulés en conséquence.
 
@@ -10441,7 +10278,6 @@ La Commission nationale de la certification professionnelle est une instance cr�
 - sur les demandes d’enregistrement des diplômes et titres à finalité professionnelle des certificateurs n’ayant pas la qualité de certificateurs de droit d’une part et des certificats de qualification professionnelle délivrés par les branches professionnelles d’autre part.
 
 <!-- p. 327 -->
-<!-- pied-page: 165 -->
 
 La Commission nationale de la certification professionnelle est placée auprès du ministre chargé de la formation professionnelle (article R. 335-24 du code de l’éducation).
 
@@ -10464,7 +10300,6 @@ Dans ce document d’orientation, le constat a été fait d’un « système tro
 Ce constat d’échec invite à repenser les instances de gouvernance et de gestion au niveau national dans un objectif de simplification, d’efficacité, de renforcement de la coordination des acteurs afin de renforcer tout à la fois la gouvernance nationale et l’évaluation par l’intermédiaire d’un établissement public unique, quadripartite, sous la tutelle du ministre en charge de la formation professionnelle et titulaire de l’ensemble des leviers à même de mener à bien ses différentes missions.
 
 <!-- p. 328 -->
-<!-- pied-page: 166 -->
 
 ###### Une rationalisation des missions par acteur 2.2.1.
 
@@ -10477,7 +10312,6 @@ La liberté de choisir et la capacité de construire son parcours professionnel 
 Enfin, l’investissement massif dans les compétences des salariés relève de la responsabilité de l’entreprise, dans le cadre refondé du dialogue économique et social impulsé par la réforme du code du travail de l’été 2017. La substitution du Fonds paritaire de sécurisation des parcours professionnels par France compétences vise à répondre pleinement au rôle premier de péréquation de l’institution, afin de permettre aux branches les plus actives de financer aussi efficacement que possible l’alternance dans leur champ de compétence, de participer à l’équilibre du territoire par la création d’un fonds d’innovation destiné aux régions sur ce même champs, d’opérer une péréquation entre organismes paritaires collecteurs agréés s’agissant du fonds mutualisé à destination des TPE-PME, de financer le conseil en évolution professionnelle (CEP) sur les territoires et de participer à une l’évaluation de l’ensemble des réalisations menées, à travers notamment la mise en réseau des systèmes d’information des différents opérateurs. Les autres appels à projets du Fonds paritaire de sécurisation des parcours professionnels ne sont pas repris, soit qu’ils visent des demandeurs d’emploi, soit qu’ils empiètent sur la responsabilité de l’entreprise dans le maintien et développement des compétences de ses salariés.
 
 <!-- p. 329 -->
-<!-- pied-page: 167 -->
 
 ###### Une gouvernance nationale et régionale simplifiée et quadripartite 2.2.2.
 
@@ -10496,7 +10330,6 @@ L’objectif est de réunir dans un format relativement réduit l’ensemble des
 [^51]: 51 Assemblée nationale - Comité d’évaluation et de contrôle des politiques publiques, Rapport d’information sur l’évaluation de l’adéquation entre l’offre et les besoins de formation professionnelle, janvier 2014.
 
 <!-- p. 330 -->
-<!-- pied-page: 168 -->
 
 Au niveau régional, CREFOP et COPAREF seront fusionnés, les partenaires sociaux pouvant exercer leur compétence de déploiement des accords nationaux interprofessionnels au sein du CREFOP, au sein d’une commission dédiée.
 
@@ -10517,7 +10350,6 @@ Cela ne permettrait donc pas de consolider les données des différents opérate
 La seconde option envisagée consistait en l’absorption du Fonds paritaire de sécurisation des parcours professionnels par le CNEFOP. Cette option, allant de pair avec une simplification du CNEFOP, impliquerait la création d’une section financière au sein de l’institution. Le nouvel organisme de péréquation dépendrait en dernier ressort des services du Premier Ministre.
 
 <!-- p. 331 -->
-<!-- pied-page: 169 -->
 
 Cette option, privilégiée dans le rapport de MM. Jean-Patrick GILLE et Gérard CHERPION sur la mise en œuvre de la loi du 5 mars 201452 tire sa force de l’extension des missions du fonds paritaire à l’issue de la loi précitée, notamment s’agissant de la gestion de droits universels comme celui des heures acquises par les demandeurs d’emploi au titre de leur compte personnel de formation, du financement des préparations opérationnelles à l’emploi (POE individuelles et collectives), des contrats de sécurisation professionnelle (CSP) et autres dispositifs et expérimentations à destination des demandeurs d’emploi.
 
@@ -10542,7 +10374,6 @@ S’agissant d’une compétence avant tout paritaire, il est proposé de créer
 [^52]: 52 Assemblée nationale - commission des affaires sociales, Rapport d’information sur la mise en application de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale, mars 2016.
 
 <!-- p. 332 -->
-<!-- pied-page: 170 -->
 
 Cette structure à la fois nationale et légère permettra d’affecter de manière partagée et ouverte trois types de péréquation auprès des opérateurs compétences :
 
@@ -10561,7 +10392,6 @@ Il convient de noter que la mission consultative du CNEFOP sera confiée à l’
 Au niveau territorial le CREFOP et COPAREF seront fusionnés. Les partenaires sociaux pourront exercer leur compétence de déploiement des accords nationaux interprofessionnels au sein du CREFOP par l’intermédiaire d’une commission spécifique du CREFOP. Cette commission aura un pouvoir d’instruction et approuvera la mise en œuvre du projet de transition professionnelle donnant lieu à un financement par un opérateur de compétences et elle attestera du caractère réel et sérieux du projet de reconversion professionnelle nécessitant le suivi d’une formation.
 
 <!-- p. 333 -->
-<!-- pied-page: 171 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -10586,7 +10416,6 @@ D’autre part, la péréquation sur l’alternance élargie (contrats de profes
 Cette nouvelle présentation financière garantit davantage de transparence et permet de fixer des niveaux stables d’engagements financiers pour chacun des financeurs et chacune des politiques publiques ou économique ciblée : une contribution destinée aux demandeurs d’emploi garantie à l’État et aux régions, une péréquation au service des entreprises et des politiques d’alternance portées par les branches, un fonds d’incitation territorial destiné à permettre aux régions de conduire une politique d’alternance cohérente sur les territoires, un conseil en évolution professionnel gratuit et de qualité garanti sur l’ensemble du territoire.
 
 <!-- p. 334 -->
-<!-- pied-page: 172 -->
 
 ###### Impact sur les entreprises 4.2.2.
 
@@ -10611,7 +10440,6 @@ Il est envisagé, conformément à l’article 1224-1 du code du travail une rep
 La création de France compétences fait suite à la négociation des partenaires sociaux et à l’accord national interprofessionnel du 22 février 2018.
 
 <!-- p. 335 -->
-<!-- pied-page: 173 -->
 
 Sont consultés au titre des dispositions du présent article du projet de loi :
 
@@ -10644,7 +10472,6 @@ Les dispositions proposées s’appliquent en Guadeloupe, en Guyane, en Martiniq
 Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna, ainsi qu’aux Terres australes et antarctiques françaises qui sont régies par le principe de la spécialité législative et où le code du travail n’est pas applicable. Les relations du travail y sont organisées par d’autres textes.
 
 <!-- p. 336 -->
-<!-- pied-page: 174 -->
 
 ###### Textes d’application 5.2.3.
 
@@ -10661,7 +10488,6 @@ Les mesures envisagées nécessiteront des décrets d’application :
 - un décret en Conseil d’État relatif à l’organisation de France Compétences.
 
 <!-- p. 337 -->
-<!-- pied-page: 175 -->
 
 #### Articles 17 et 18 - Obligations des employeurs relatives au financement de la formation professionnelle et à l’apprentissage et contributions spécifiques pour certaines catégories d’employeurs
 
@@ -10684,7 +10510,6 @@ Le produit de la taxe d’apprentissage est actuellement réparti en trois fract
 [^53]: 53 Rapport du CNEFOP, Le financement et les effectifs de l’apprentissage – données 2015, octobre 2017.
 
 <!-- p. 338 -->
-<!-- pied-page: 176 -->
 
 - une fraction attribuée aux régions (51 %), pour le développement de l’apprentissage (article L. 6241-2 du code du travail) et principalement utilisée par les régions pour le financement des centres de formation d’apprentis ; elle transite par le compte d’affectation spéciale « Financement national du développement et de la modernisation de l’apprentissage » (CAS FNDMA) ;
 
@@ -10722,7 +10547,6 @@ La contribution supplémentaire à l’apprentissage est intégralement affecté
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- pied-page: 177 -->
 
 Sources : État de collecte et de répartition 2016
 
@@ -10741,7 +10565,6 @@ La loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à 
 Cette loi avait pour objectif d’inciter les entreprises à sortir d’une logique principale de dépense liée à l’obligation légale de participation au financement, au profit d’une logique d’investissement (suppression partielle ou totale de l’obligation de financer le plan de formation pour les grandes entreprises), et de recentrer les financements sur les formations certifiantes et qualifiantes (création du compte personnel de formation avec un financement dédié, augmentation des ressources du congé individuel de formation, maintien de la professionnalisation).
 
 <!-- p. 340 -->
-<!-- pied-page: 178 -->
 
 Par ailleurs, le cadre de collecte de la formation professionnelle continue a été simplifié par l’instauration d’une collecte unique assuré par les seuls organismes paritaires collecteurs agréés (OPCA), cette mission étant auparavant également assurée par les fonds de gestion des congés individuels de formation (FONGECIF) pour une contribution au titre du congé individuel de formation.
 
@@ -10757,7 +10580,7 @@ Ainsi, de nouvelles obligations légales de contribution à la formation profess
 | ›› Compte personnel de formation | - | 0,20% | 0,20 % | 0,20 % |
 | TOTAL | 0,55 % | 1 %* | 1 %* | 1 %* |
 
-* 1 % ou 0.80 % si un accord d’entreprise triennal prévoit la gestion interne du 0.20% CPF. ** S’ajoute à cette contribution au titre du CIF-CDI, une contribution CIF-CDD de 1% de la masse salariale des CDD. Ces deux contributions sont reversées par l’OPCA au Fongecif, via le FPSPP.
+- **Note** : * 1 % ou 0.80 % si un accord d’entreprise triennal prévoit la gestion interne du 0.20% CPF. ** S’ajoute à cette contribution au titre du CIF-CDI, une contribution CIF-CDD de 1% de la masse salariale des CDD. Ces deux contributions sont reversées par l’OPCA au Fongecif, via le FPSPP.
 <!-- /tableau -->
 
 L’intégralité de la participation doit être versée avant le 1er mars de l’année suivant le versement des salaires auprès d’un unique organisme paritaire collecteur agréé (OPCA), désigné par l’accord de la branche dont relève l’employeur ou, à défaut, à l’organisme collecteur paritaire agréé au niveau interprofessionnel.
@@ -10767,14 +10590,11 @@ Cette contribution, une fois collectée, est répartie entre la part directement
 Ainsi, pour les employeurs de 11 salariés et plus, une part (0,2 % ou 0,15 % selon la taille de l’entreprise) est affectée au fonds paritaire de sécurisation des parcours professionnels et une autre part (0,2 % ou 0,15 % selon la taille de l’entreprise) l’est vers les organismes agréés pour prendre en charge le congé individuel de formation. Le solde est géré directement par l’organisme collecteur paritaire pour financer des actions de professionnalisation, du plan de formation et du compte personnel de formation.
 
 <!-- p. 341 -->
-<!-- pied-page: 179 -->
 
 Parallèlement à cette contribution légale, l’organisme paritaire collecteur agréé peut également percevoir une contribution conventionnelle versée au-delà du 1% minimum légal. Elle s’applique aux entreprises appartenant à une branche ou secteur professionnel ayant conclu un accord relatif à la formation, prévoyant un effort supplémentaire pour tout ou partie de leurs salariés. Enfin, des contributions volontaires, non mutualisées, peuvent être versées librement par l’entreprise en dehors de toute obligation légale ou de branche. Elles permettent à l’entreprise de financer des actions de formation et de bénéficier des services proposés par l’organisme paritaire collecteur agréé, dans le respect des conditions fixées par ce dernier et pouvant donner lieu à une contractualisation spécifique.
 
-###### Collecte relative à la masse salariale 2016
-
 <!-- tableau id=p341-t243 pages=341 -->
-Collecte relative à la masse salariale 2016
+- **Titre** : Collecte relative à la masse salariale 2016
 
 |  | TOTAL 2016 |
 | --- | --- |
@@ -10792,16 +10612,15 @@ Collecte relative à la masse salariale 2016
 | Versements volontaires | 1 306 578 056 |
 | Total collecte supplémentaire | 1 801 413 504 |
 | TOTAL COLLECTE FPC | 6 998 614 416 |
-<!-- /tableau -->
 
-Source : États statistiques et financiers 2016 des OPCA
+- **Source** : États statistiques et financiers 2016 des OPCA
+<!-- /tableau -->
 
 Une augmentation globale de la collecte de la contribution pour la formation professionnelle continue perçue par les OPCA est constatée malgré une révision des taux en 2015 et une modification des règles relatives aux seuils des entreprises en 2016.
 
 Cette augmentation s’explique par l’évolution mécanique de la masse salariale assujettie, la modernisation des procédures de collecte des OPCA et le dynamisme de la collecte conventionnelle et volontaire, permettant aux OPCA d’afficher une collecte totale en 2016 en hausse par rapport à 2015 (6,7 Md€) et même 2013 (6,8 Md€), année de la collecte la plus importante pour les OPCA avant réforme.
 
 <!-- p. 342 -->
-<!-- pied-page: 180 -->
 
 ###### Cadre spécifique 1.1.3.
 
@@ -10822,7 +10641,6 @@ Enfin, il faut rappeler qu’il existe des règles relatives à la contribution 
 Depuis sa création avec la loi n° 71-575 du 16 juillet 1971 issue de l’accord national interprofessionnel du 9 juillet 1970 portant sur la formation et le perfectionnement professionnel, le système de formation professionnelle continue est basé sur trois piliers : une obligation de financement, une gestion paritaire de la collecte et enfin la recherche d’un équilibre entre les besoins des entreprises à travers le plan de formation et ceux des salariés avec la création du congé individuel de formation. Dès l’origine, l’enjeu était d’assurer un financement pérenne et suffisant du système de formation pour permettre à la France, comme le prévoit le préambule de la Constitution de 1946, de garantir l’égal accès des adultes à la formation professionnelle.
 
 <!-- p. 343 -->
-<!-- pied-page: 181 -->
 
 ###### 1.3. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -10843,7 +10661,6 @@ Conseil constitutionnel n° 2013-684 DC du 29 décembre 2013.
 [^54]: 54 Conseil constitutionnel n° 2014-708 DC du 29 décembre 2014 ;
 
 <!-- p. 344 -->
-<!-- pied-page: 182 -->
 
 ###### Pour le financement de l’apprentissage 2.1.1.
 
@@ -10858,7 +10675,6 @@ En janvier 2018, le rapport55 issu de la concertation relative au développement
 [^55]: 55 Sylvie Brunet, Rapport pour le développement de l’apprentissage - Synthèse de la concertation, janvier 2018, « Gouvernance et financement », p. 31.
 
 <!-- p. 345 -->
-<!-- pied-page: 183 -->
 
 Le souhait du Gouvernement à travers le projet de loi est la mise en place d’un système de financement de l’apprentissage simplifié, transparent et sécurisant pour les entreprises et les apprentis, dans le cadre plus large d’un investissement maintenu dans la formation et les compétences.
 
@@ -10883,7 +10699,6 @@ L’objectif principal est de favoriser une augmentation de l’effort de format
 En effet, en 2016, en France métropolitaine, un peu moins de la moitié des salariés du secteur privé ont suivi une formation à but professionnel (y compris les formations diplômantes). Sur ce champ très large et très hétérogène, les taux d’accès par catégorie sociale et par taille d’entreprise varient fortement. Ainsi, la France se situe à un niveau intermédiaire en Europe lorsqu’on mesure de façon similaire l’accès à la formation professionnelle (taux d’accès de 50 % contre 71 % concernant la Suède). Ce sont, de loin, les pays scandinaves qui ont réussi à faire de la formation tout au long de la vie une réalité. Même les non-diplômés s’y forment fréquemment : 50 % y accèdent chaque année en Suède ou en Norvège,
 
 <!-- p. 346 -->
-<!-- pied-page: 184 -->
 
 Le taux de chômage des français sans diplôme est de 18 %, contre 6 % pour ceux ayant un diplôme bac + 2 et équivalent. Par ailleurs, selon une enquête européenne56 de 2012, l’effort de formation en France était plus de deux fois inférieur à celui de l’Allemagne. Suite aux différents plans d’investissement pour la formation des demandeurs d’emploi, le taux d’accès à la formation des demandeurs d’emploi (10 % en 2015, 15,4 % en 2016)57 a augmenté et se situe dans la moyenne européenne, devant la Finlande, l’Espagne et les Pays-Bas mais derrière la Belgique et l’Allemagne.
 
@@ -10908,7 +10723,6 @@ Les principaux objectifs poursuivis sont de :
 [^57]: 57 Données issues d’Eurostat - DARES.
 
 <!-- p. 347 -->
-<!-- pied-page: 185 -->
 
 - garantir au financement de la formation des demandeurs d’emploi des ressources stables (1,5 Md€ en début de période) : Les fonds de la contribution pour la formation professionnelle peuvent aujourd’hui bénéficier aux demandeurs d’emploi. Toutefois, ces financements sont éclatés entre divers acteurs (FPSPP, OPCA, Pôle emploi, régions…), leurs montants ne sont pas stables dans le temps et donnent lieu à une mise en œuvre par divers dispositifs (contrat de professionnalisation, préparation opérationnelle à l’emploi, congé individuel de formation pour les salariés ayant terminé leurs contrats à durée déterminée, etc.). Cette grande dispersion ne permet pas une vision claire sur l’effort de formation pour les demandeurs d’emploi par les fonds pour la formation professionnelle ;
 
@@ -10925,7 +10739,6 @@ L’option de conserver les deux contributions (formation professionnelle et tax
 Une autre option écartée était la fin immédiate de l’ensemble des exonérations relatives à la taxe d’apprentissage. En effet, certains type d’entreprises sont actuellement exonérées du paiement de la taxe (0,68 % de la masse salariale) soit en raison des caractéristiques de l’entreprise (les petites entreprises occupant un ou plusieurs apprentis et dont la masse salariale est inférieure à six SMIC annuels), soit en raison de leur nature (personnes morales intégralement exonérées de l’impôt sur les sociétés, personnes imposées au titre des bénéfices non commerciaux). Près de 890 000 entreprises sont assujetties à la taxe d’apprentissage et près de 1,4 million d’entreprises contribuent en matière de formation professionnelle continue. L’écart le plus important en nombre d’entreprises se porte sur les entreprises de moins de 11 salariés du fait notamment des exonérations applicables. Une fin immédiate du régime de ces exonérations aurait conduit à une augmentation de l’ordre de 600 M€ de prélèvements obligatoires.
 
 <!-- p. 348 -->
-<!-- pied-page: 186 -->
 
 ###### Option retenue 2.3.2.
 
@@ -10938,7 +10751,6 @@ Pour une meilleure lisibilité du système de financement, l’ancienne fraction
 In fine, en 2024, les entreprises de moins de 11 salariés devront ainsi s’acquitter d’un versement égal à 0,99 % de leur masse salariale, contre 1,23 % actuellement, et les entreprises de 11 à 250 salariés 1,56 % de leur masse salariale contre 1,68 % aujourd’hui. Les entreprises de plus de 250 salariées resteront soumises à une obligation de financement égale à 1,68 % de leur masse salariale.
 
 <!-- p. 349 -->
-<!-- pied-page: 187 -->
 
 <!-- tableau id=p349-t074 pages=349 -->
 | Système actuellement en vigueur | Effectif des entreprises › 1 à moins de 11 salarié(s) | Effectif des entreprises › 11 à moins de 50 salariés | Effectif des entreprises › de 50 à moins de 300 salariés | Effectif des entreprises › plus de 300 salariés |
@@ -10962,10 +10774,8 @@ In fine, en 2024, les entreprises de moins de 11 salariés devront ainsi s’acq
 | TOTAL | 1,23 % | 1,68 % | 1,68 % | 1,68 % |
 <!-- /tableau -->
 
-###### Réforme
-
 <!-- tableau id=p349-t396 pages=349 -->
-Réforme
+- **Titre** : Réforme
 
 | Nouveau système après réforme 2024 | Effectif des entreprises › Inférieure à 11 salariés › Taux (%) | Effectif des entreprises › 11 à moins de 250 salariés › Taux (%) | Effectif des entreprises › 250 salariés et plus › Taux (%) |
 | --- | --- | --- | --- |
@@ -10982,7 +10792,6 @@ Trois minorations de cette contribution sont prévues pour certains employeurs :
 - pour les employeurs de moins de 11 salariés employant un apprenti : leur contribution est diminuée des montants dédiés à l’alternance, soit 0,64 % de la masse salariale. Cette diminution est destinée à favoriser et encourager les employeurs d’entreprises de petite taille à recourir davantage à l’apprentissage. En effet, en 2016, dans le secteur privé, 56,7 % des entrées en apprentissage se font dans une entreprise de moins de 11 salariés, notamment dans le domaine de l’artisanat. La prise en compte de cette particularité est aujourd’hui prévue par l’existence d’une exonération de la taxe d’apprentissage, au périmètre complexe et plus réduit : elle dispense de la taxe les petites entreprises occupant un ou plusieurs apprentis et dont la masse salariale est inférieure à six SMIC annuels ;
 
 <!-- p. 350 -->
-<!-- pied-page: 188 -->
 
 - pour les employeurs soumis à l'imposition sur les bénéfices non commerciaux : il s’agit de professions qui exercent une activité indépendante : médecin, vétérinaire, avocat, conseil juridique et fiscal… La diminution est d’un montant équivalent de 0,48 % à 0,60 % de la masse salariale de ces entreprises. Ces exonérations doivent se comprendre au regard de la nature non commerciale de l’activité et de la faiblesse de la masse salariale ;
 
@@ -11003,7 +10812,6 @@ Le processus d’unification de la collecte sera mené sur cinq ans avec deux pa
 L’année 2019 fera en outre l’objet d’un traitement particulier. En effet, les contributions au titre de la formation professionnelle continue (compte personnel de formation, plan de formation, contrat de professionnalisation) de l’année N et servant à couvrir les dépenses de l’année N sont versées avant le 28 février de l’année N+1. En revanche, la taxe d’apprentissage de l’année N est comptabilisée de façon identique dans les entreprises et organisme collecteur de taxe d’apprentissage, mais elle couvre les dépenses de l’année N+1. En 2019, le montant appelé au titre de la masse salariale 2019 sera donc minoré du montant de la taxe d’apprentissage perçue au titre de la masse salariale 2018 au premier trimestre 2019.
 
 <!-- p. 351 -->
-<!-- pied-page: 189 -->
 
 <!-- tableau id=p351-t143 pages=351 -->
 | 2019 : neutralisation d’une part équivalente à la taxe d’apprentissage | Effectif des entreprises › Inférieure à 11 salariés | Effectif des entreprises › 11 à moins de 250 salariés | Effectif des entreprises › 250 salariés et plus |
@@ -11031,7 +10839,6 @@ Pour les entreprises, la collecte est facilitée et systématisée par la nouvel
 La collecte sera ensuite répartie par France compétences pour le financement du compte personnel de formation, de la formation des demandeurs d’emploi, de l’aide au développement des compétences dans les entreprises de moins de 50 salariés et de l’alternance. Hors ce qui est affecté pour la péréquation, les sommes collectées sont directement versées aux opérateurs de compétences qui, pour le compte des branches, assurent le paiement des contrats de professionnalisation et d’apprentissage. Par ailleurs, une partie des fonds est versée aux régions par France compétences pour la prise en charge de la majoration des coûts des contrats et l’investissement.
 
 <!-- p. 352 -->
-<!-- pied-page: 190 -->
 
 Contribution au développement des
 
@@ -11086,7 +10893,6 @@ les DE
 Du fait du mécanisme d’équilibre général de l’effort financier des entreprises au financement de la formation professionnelle et de l’alternance, la mise en œuvre de la réforme ne représentera pas une augmentation des prélèvements obligatoires pour les entreprises. Pour les entreprises de moins de 250 salariés auparavant assujetties à la taxe d’apprentissage, l’effet de réduction des taux de contribution permettra même un redéploiement des ressources ainsi obtenues (326 M€ estimés en 2024).
 
 <!-- p. 353 -->
-<!-- pied-page: 191 -->
 
 La réforme du financement de l’alternance et tout particulièrement de l’apprentissage permettra aux entreprises de faire plus souvent appel à cette voie de formation et d’insertion dans l’emploi.
 
@@ -11109,7 +10915,6 @@ Les régions se voient par ailleurs reconnaitre une place au sein du conseil d�
 En matière de formation professionnelle des demandeurs d’emploi, les régions, à l’appui des conventions passées avec l’État au titre de la mise en œuvre du plan d’investissement pour les compétences, se verront conventionnellement confier des ressources supplémentaires (à celles déjà perçues au titre des décentralisations) issues de la nouvelle contribution unique pour le financement de la formation professionnelle et de l’alternance.
 
 <!-- p. 354 -->
-<!-- pied-page: 192 -->
 
 Le nouveau contexte de mise en œuvre de l’apprentissage et de la formation professionnelle des demandeurs d’emploi impliquera une réorganisation des services concernés au sein des régions.
 
@@ -11128,7 +10933,6 @@ L’économie française présente un profil atypique au sein des pays de l’OC
 [^58]: 58 Évaluation des compétences des adultes (étude PIAAC), données 2012, traitement OCDE 2015.
 
 <!-- p. 355 -->
-<!-- pied-page: 193 -->
 
 ###### 4. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -11157,7 +10961,7 @@ Sont consultés au titre des dispositions du présent article du projet de loi :
 ###### Application dans le temps 4.2.1.
 
 <!-- tableau id=p355-t494 pages=355 -->
-L’application dans le temps des dispositions est échelonnée sur les années 2019 à 2024, certaines dispositions étant applicables à compter du 1er janvier 2019 :
+- **Titre** : L’application dans le temps des dispositions est échelonnée sur les années 2019 à 2024, certaines dispositions étant applicables à compter du 1er janvier 2019 :
 
 | Collecte opérateurs de compétences | 2019 | Collecte diminuée de la part apprentissage |
 | --- | --- | --- |
@@ -11169,7 +10973,6 @@ L’application dans le temps des dispositions est échelonnée sur les années 
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- pied-page: 194 -->
 
 ###### Application dans l’espace 4.2.2.
 
@@ -11184,7 +10987,6 @@ Un décret en Conseil d’État doit déterminer les dispositions d’applicatio
 Deux décrets doivent déterminer les modalités et critères d’affectation de la contribution à la formation professionnelle et à l’apprentissage des employeurs qui fait l’objet de taux dérogatoires.
 
 <!-- p. 357 -->
-<!-- pied-page: 195 -->
 
 #### Articles 19 et 20 - Opérateurs de compétences
 
@@ -11211,7 +11013,6 @@ En effet les employeurs sont soumis à une obligation annuelle de participation 
 Les organismes paritaires collecteurs agréés (OPCA) sont, depuis la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale, collecteurs uniques des contributions des entreprises destinées au développement de la formation professionnelle. L’ensemble des versements au titre de la contribution unique est géré paritairement au sein de sections consacrées respectivement au financement du Fonds paritaire de sécurisation des parcours professionnels ; du congé individuel de formation ; du compte personnel de formation ; des actions de professionnalisation et du plan de formation.
 
 <!-- p. 358 -->
-<!-- pied-page: 196 -->
 
 Une fois collectés, les versements au titre de la contribution unique pour les entreprises sont répartis en fonction de l’effectif de l’entreprise dans les sections et sous-sections, où ils sont ensuite mutualisés.
 
@@ -11222,7 +11023,7 @@ Les OPCA peuvent également recevoir des ressources complémentaires du fonds pa
 Par ailleurs, les OPCA peuvent demander à être habilités en qualité d’organismes collecteurs de la taxe d’apprentissage. À ce jour, 19 OPCA ont été habilités à collecter la taxe d’apprentissage (seul UNIFAF n’est pas collecteur de la taxe).
 
 <!-- tableau id=p358-t394 pages=358 -->
-Depuis 2005, la part des dépenses de formation transitant chaque année par les OPCA est en augmentation. En 2016, plus de 7 Md€ ont été collectés par les OPCA (+ 3,5 % par rapport à 2015).
+- **Titre** : Depuis 2005, la part des dépenses de formation transitant chaque année par les OPCA est en augmentation. En 2016, plus de 7 Md€ ont été collectés par les OPCA (+ 3,5 % par rapport à 2015).
 
 | OPCA | TOTAL COLLECTE › FPC 2016 | OPCA | TOTAL › COLLECTE FPC |
 | --- | --- | --- | --- |
@@ -11239,7 +11040,6 @@ Depuis 2005, la part des dépenses de formation transitant chaque année par les
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- pied-page: 197 -->
 
 <!-- tableau id=p359-t073 pages=359 -->
 | TRANSPORTS |  |  |  |
@@ -11272,7 +11072,6 @@ Il peut prendre en charge les coûts de diagnostics de ces entreprises selon les
 Dans les limites posées par la loi, le règlement et le ou les accords collectifs qui le régissent, le conseil d’administration paritaire de l’OPCA détermine librement les règles de financement des formations : montant de prise en charge des coûts pédagogiques et/ou des frais annexes, type et durée des actions de formation jugées prioritaires, paiement direct à l’organisme de formation ou remboursement à l’entreprise, etc.
 
 <!-- p. 360 -->
-<!-- pied-page: 198 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -11293,7 +11092,6 @@ Il vise par ailleurs à rénover le réseau des OPCA, avec la création d’un r
 Les mesures proposées visent à permettre des économies d'échelle, une meilleure gestion des fonds collectés et une meilleure prise en compte des mobilités professionnelles et plus de transparence.
 
 <!-- p. 361 -->
-<!-- pied-page: 199 -->
 
 ###### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -11318,7 +11116,6 @@ Il est rappelé que les OPCA constituent aujourd’hui un des outils techniques 
 Ils contribuent activement au développement de l’emploi et des compétences par leur service de proximité aux entreprises et à la simplification en matière de financement de la politique d’alternance. Ils ont notamment un rôle :
 
 <!-- p. 362 -->
-<!-- pied-page: 200 -->
 
 - d’information, de sensibilisation, d’outillage et d’accompagnement des entreprises, en particulier des très petites entreprises et des petites et moyennes entreprises (TPE/PME), dans l’analyse de leurs besoins, en matière de développement des compétences, et de choix de formations adaptées, au regard de la stratégie de l’entreprise ;
 
@@ -11345,7 +11142,6 @@ Une réflexion a été engagée sur le système de collecte de la contribution u
 La loi prévoit que la collecte de la contribution unique reste de la compétence des opérateurs de compétences jusqu’en 2020. À compter de 2021, la collecte de la cotisation unique (apprentissage et formation) sera confiée au réseau des unions de recouvrement des cotisations de sécurité sociale et d’allocations familiales (URSSAF) et de la mutualité sociale agricole (MSA) pour le secteur agricole. Au vu de l’importance des travaux à mener et des impacts législatifs qui dépassent le domaine de la formation professionnelle, la réforme du réseau de collecte sera réalisée par voie d’ordonnance. La demande d’habilitation est incluse dans le projet de loi et établit la date de basculement à la collecte URSSAF à compter du 1er janvier 2021.
 
 <!-- p. 363 -->
-<!-- pied-page: 201 -->
 
 b) Les possibilités de financement transitant par les comptes des opérateurs de compétences
 
@@ -11366,7 +11162,6 @@ Ainsi, ils ont désormais pour mission d’assurer le financement des contrats d
 Pour les salariés, et notamment ceux dont l’emploi est menacé au regard des mutations technologiques, organisationnelles et professionnelles, les opérateurs de compétences devront assurer la mise en œuvre du projet de transition professionnelle, une modalité spécifique d’utilisation du compte personnel de formation sur des certifications longues liées à une reconversion notamment.
 
 <!-- p. 364 -->
-<!-- pied-page: 202 -->
 
 Pour les très petites, petites et moyennes entreprises, le rôle des opérateurs de compétences est réaffirmé, avec un service de proximité au bénéfice des très petites, petites et moyennes entreprises permettant d'améliorer l'information et l'accès des salariés de ces entreprises à la formation professionnelle et d'accompagner ces entreprises dans l'analyse et la définition de leurs besoins en matière de formation professionnelle, notamment au regard des mutations économiques et techniques de leur secteur d’activité. Les opérateurs de compétences permettront auront pour objectif de permettre une articulation et une intégration accrue entre le travail et le processus de formation lui-même, dans une logique d’ingénierie des compétences.
 
@@ -11389,7 +11184,6 @@ Une démarche volontariste de négociation sera engagée entre les organisations
 Si les branches peuvent choisir librement l’organisme paritaire collecteur agréé (OPCA) auquel elles appartiennent, le rôle de l’État en tant que garant de « la cohérence du champ d’intervention professionnel » (article R. 6332-8) est réaffirmé, et employé dans le cadre d’une procédure de ré-agrément telle que menée suite à la réforme du 24 novembre 2009 qui avait retiré l’ensemble des agréments aux OPCA. Pour rappel, la réforme du 24 novembre
 
 <!-- p. 365 -->
-<!-- pied-page: 203 -->
 
 2009 a modifié en profondeur le réseau de collecte de la formation professionnelle continue en faisant passer de 90 à 20 le nombre d’OPCA. En l’absence d’accord, l’autorité administrative désignera l’organisme paritaire agréé en fonction de la cohérence du champ professionnel.
 
@@ -11412,7 +11206,6 @@ Ainsi les COP deviennent un levier de transformation des relations entre l’Ét
 Ces COP déclineront le projet stratégique que l’exécutif et la gouvernance de chaque opérateur de compétences mettra en œuvre pour accompagner la mise en œuvre de la réforme. Ces conventions seront dans la durée une garantie de bonne transition, de bonne compréhension réciproque, et d’équilibre vertueux entre pilotage stratégique des pouvoirs publics et autonomie du paritarisme.
 
 <!-- p. 366 -->
-<!-- pied-page: 204 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -11435,7 +11228,6 @@ Par ailleurs, les coûts de collecte devraient diminuer : représentant actuelle
 Par ailleurs, les URSSAF, dans le cadre des reversements de la contribution aux opérateurs de compétences, pourront également leur transmettre des informations précises sur le périmètre des entreprises collectées et leurs effectifs. Ce qui permettra aux opérateurs de compétence d’adapter leur offre de service, notamment pour accompagner les entreprises dans leurs mutations économiques.
 
 <!-- p. 367 -->
-<!-- pied-page: 205 -->
 
 ###### 5. CONSULTATION ET MODALITÉS D’APPLICATION
 
@@ -11468,7 +11260,6 @@ Les modalités réglementaires relatives aux organismes paritaires collecteurs a
 - la gestion des fonds : R. 6332-22-1 à R. 6332-29 du code du travail ;
 
 <!-- p. 368 -->
-<!-- pied-page: 206 -->
 
 - les frais de mission et de gestion : R. 6332-36 à R. 6232-42 du code du travail ;
 
@@ -11483,7 +11274,6 @@ Les dispositions relatives au transfert du recouvrement de la contribution à la
 Les dispositions relatives au transfert du recouvrement de la contribution à la formation professionnelle nécessitent un délai d’habilitation de dix-huit mois afin de mener à terme et de sécuriser juridiquement les opérations nécessaires au sein des différents réseaux concernés (opérateurs de compétences, URSSAF et caisses de mutualité sociale agricole).
 
 <!-- p. 369 -->
-<!-- pied-page: 207 -->
 
 #### Article 21 - Contrôle
 
@@ -11504,14 +11294,13 @@ Pour assurer les contrôles, 160 inspecteurs du travail, contrôleurs du travail
 - sur la base du rapport et des observations formulées par l’intéressé, le préfet de région ou le ministre peut prononcer des sanctions financières ;
 
 <!-- p. 370 -->
-<!-- pied-page: 208 -->
 
 - en cas de désaccord avec la décision, une réclamation préalable à tout contentieux doit être formulée par l’intéressé auprès de son signataire. Une seconde décision sera prise suite à la réclamation.
 
 Lors des contrôles les agents s’assurent que les fonds dédiés à la formation professionnelle continue ou à l’apprentissage ont été utilisées conformément aux dispositions législatives, réglementaires et conventionnelles.
 
 <!-- tableau id=p370-t199 pages=370 -->
-Dans ce cadre, les inspecteurs et contrôleurs engagent chaque année entre 1600 et 2000 contrôles.
+- **Titre** : Dans ce cadre, les inspecteurs et contrôleurs engagent chaque année entre 1600 et 2000 contrôles.
 
 | Année | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11536,7 +11325,6 @@ La cour des comptes dans son rapport sur la lutte contre la fraude en matière d
 La réforme conduit à mettre en place une contribution à la formation professionnelle à la place de la contribution unique au développement de la formation professionnelle continue d’une part et à la taxe d’apprentissage d’autre part. Par ailleurs, le champ de la formation professionnelle est étendu aux formations d’apprentis et ces formations pourront être dispensées par les organismes de formation. Enfin, d’importantes évolutions sont introduites concernant les organismes financeurs et leurs missions.
 
 <!-- p. 371 -->
-<!-- pied-page: 209 -->
 
 Pour ces raisons, il est nécessaire d’adapter les dispositions relatives au contrôle de la formation professionnelle continue et au contrôle de l’apprentissage.
 
@@ -11561,7 +11349,6 @@ Dans les deux options, la nature même des modifications à opérer relèvent de
 Afin de ne pas multiplier les textes de compétences, les obligations de justifications et les sanctions, il a été fait le choix d’identifier les acteurs de la formation professionnelle continue et les acteurs de la formation professionnelle initiale en apprentissage dans le champ commun de la formation professionnelle au sens de la sixième partie du code du travail.
 
 <!-- p. 372 -->
-<!-- pied-page: 210 -->
 
 ###### 3.2. OPTION RETENUE
 
@@ -11592,7 +11379,6 @@ a) La suppression des textes dédiés au contrôle des acteurs de l’apprentiss
 b) Le contrôle des centres de formation d’apprentis et des organismes liés à eux par une convention de partenariat sera exercé lors du contrôle des organismes qui réalisent tout ou partie des actions mentionnées à l’article L. 6313-1 y compris les actions d’apprentissage.
 
 <!-- p. 373 -->
-<!-- pied-page: 211 -->
 
 c) La suppression du mot « continue » dans les dispositions législatives du titre VI. Tel est notamment l’objet des 1°, b) du 3°, 4°, a) du 10° et 15° du I.
 
@@ -11609,7 +11395,6 @@ De plus, s’agissant du contrôle des employeurs, ils sont amenés à mettre en
 Ces évolutions conduisent à modifier l’obligation des employeurs de présenter les documents et pièces établissant le respect des obligations mentionné à l’article L. 6323-13. Les sanctions applicables en cas de non-respect des obligations sont précisées. Cette conséquence est inscrite à l’article L. 6362-2 modifié dans un souci de clarification. Tel est l’objet du 7° du I du projet d’article.
 
 <!-- p. 374 -->
-<!-- pied-page: 212 -->
 
 De même, il convient d’adapter les obligations de justification qui pèsent sur les employeurs lorsqu’ils conduisent des actions financées par l’État, les collectivités territoriales, Pole emploi ou les opérateurs de compétences qui prendront en charge les formations en lieu et place des organismes paritaires collecteurs agréés. Tel est l’objet du 9° du I du présent article.
 
@@ -11630,7 +11415,6 @@ Il convient donc d’introduire ces financeurs dans les dispositions relatives a
 Ainsi sont modifiées dans le présent article les dispositions faisant référence aux organismes paritaires agréés pour collecter ou gérer les fonds de la formation professionnelle et au fonds paritaire de sécurisation des parcours tandis que sont introduites les références aux « opérateurs de compétences », à « la Caisse des dépôts et consignation » et à « France compétences (2°, a) du 3°, 6°, 9° et 17° du I).
 
 <!-- p. 375 -->
-<!-- pied-page: 213 -->
 
 ###### Définir les obligations auxquelles sont soumis les nouveaux acteurs et les 3.2.4. sanctions en l’absence de respect des obligations
 
@@ -11653,7 +11437,6 @@ Au c) du 11° du I, il est proposé d’ajuster la rédaction du second alinéa 
 Le troisième alinéa du 12° du I prévoit la création d’un article L. 6362-6-2 du code du travail qui reprend les dispositions de l’article L. 6354-3. Ces dispositions constituent la sanction au contrôle mentionné au 2° de l’article L. 6361-2 du code du travail. Ce contrôle porte sur les activités d'accueil, d'information, d'orientation et d'évaluation, en matière de formation professionnelle, au financement desquelles l'État concourt par voie de convention. Il est proposé que la sanction soit codifiée dans le titre VI qui traite du contrôle et des sanctions plutôt que dans le titre V.
 
 <!-- p. 376 -->
-<!-- pied-page: 214 -->
 
 Le b) du 14° du I vise à supprimer à l’article L. 6362-7-2 toute référence à l’utilisation dans le cadre de la participation des employeurs de documents en vue d’éluder une obligation de financement ou pour imputer à tort des dépenses. En effet, avec la suppression de toute gestion par les employeurs, en interne, des fonds dédiés à la formation professionnelle, les employeurs sont dorénavant tenu d’effectuer le versement intégral des contributions.
 
@@ -11678,7 +11461,6 @@ Le Conseil national de l’emploi, de la formation et de l’orientation profess
 Le conseil d’administration de Pôle emploi est saisi pour information.
 
 <!-- p. 377 -->
-<!-- pied-page: 215 -->
 
 ###### 5.2. MODALITÉS D’APPLICATION
 
@@ -11699,7 +11481,6 @@ Enfin, ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polyné
 Un décret en Conseil d’État pris en application de l’article L. 6362-13 procèdera aux adaptations et suppressions nécessaires (R. 6362-5 et R. 6362-9 du code du travail).
 
 <!-- p. 378 -->
-<!-- pied-page: 216 -->
 
 #### Article 22 - Dispositions outre-mer
 
@@ -11716,7 +11497,6 @@ Enfin, il est prévu un décret qui fixera à compter du 1er janvier 2019, les m
 Les dispositions du présent article ont fait l’objet d’une consultation des collectivités territoriales concernées.
 
 <!-- p. 379 -->
-<!-- pied-page: 217 -->
 
 #### Article 24 - Dispositions diverses
 
@@ -11739,7 +11519,6 @@ Il n’y a ainsi plus lieu de les conserver dans le corpus juridique, leur survi
 - dans le code du travail et dans le code général des impôts, la « contribution supplémentaire à l’apprentissage » est remplacée par la « contribution supplémentaire à l’alternance ».
 
 <!-- p. 380 -->
-<!-- pied-page: 218 -->
 
 ### TITRE 2 - UNE INDEMNISATION DU CHÔMAGE PLUS
 
@@ -11770,7 +11549,6 @@ Le régime d’assurance chômage repose actuellement, en application des articl
 [^59]: 59 France Stratégie, le compte personnel d’activité, de l’utopie au concret, octobre 2015. 60 Enquête IFOP sur la mobilité professionnelle, février 2017.
 
 <!-- p. 381 -->
-<!-- pied-page: 219 -->
 
 Pour autant, certaines situations de démissions sont aujourd’hui assimilées à des privations involontaires d’emploi et permettent ainsi l’ouverture de droits à l’assurance chômage.
 
@@ -11789,7 +11567,6 @@ Aussi, seule une faible part des démissions donne aujourd’hui lieu à attribu
 [^61]: 61 Loi n° 2008-596 du 25 juin 2008 portant modernisation du marché du travail. 62 Ordonnance n° 2017-1387 du 22 septembre 2017 relative à la prévisibilité et la sécurisation des relations de travail. 63 L’accord d’application n°14 du 14 avril 2017 prévoit ainsi quinze cas de démissions légitimes. À titre d’illustration, sont notamment concernées la démission du mineur suite au changement du lieu de résidence de ses parents, la démission suite à un mariage ou un pacte civil de solidarité (Pacs) ayant entrainé un changement de lieu de résidence, ou encore la démission intervenue pour cause de changement de résidence justifié par une situation de violences conjugales ayant donné lieu à dépôt d’une plainte. 64 §1er de l’accord d'application n° 12 du 14 avril 2017 pris pour l’application de l'article 46 du règlement général annexé à la convention du 14 avril 2017 relative à l'assurance chômage.
 
 <!-- p. 382 -->
-<!-- pied-page: 220 -->
 
 - 22 000 au titre des démissionnaires s’ouvrant des droits du fait de la reprise d’une activité ultérieure de plus de trois mois.
 
@@ -11810,7 +11587,6 @@ Dans les pays européens qui font de la privation involontaire d’emploi une co
 Dans la plupart des règlementations (à l’exception de l’Espagne), une démission, même non considérée comme légitime, n’exclut pas toute indemnisation. L’ouverture du droit est alors généralement assortie de sanctions pécuniaires qui peuvent prendre la forme d’un délai de carence (report du versement de l’allocation) variable selon les pays (trois semaines maximum au Danemark, quatre semaines maximum en Autriche, neuf semaines en Suède, quatre-vingt-dix jours en Finlande…). Dans certains cas, le délai de carence appliqué au salarié démissionnaire prend la forme d’un délai de franchise qui s’impute sur la durée de l’indemnisation (franchise d’un à soixante jours en Suisse, de une à vingt-six semaines en Grande-Bretagne, de douze semaines maximum en Allemagne).
 
 <!-- p. 383 -->
-<!-- pied-page: 221 -->
 
 Certains pays appliquent par ailleurs des sanctions renforcées en cas de démissions successives : augmentation du délai de carence ou de franchise en cas de nouvelle démission dans un certain délai, voire inéligibilité en cas de deuxième démission (République Tchèque).
 
@@ -11827,7 +11603,6 @@ Ces différentes limites de la règlementation actuelle rendent nécessaire la m
 Une mesure législative est, dans ce cadre, nécessaire, afin d’introduire dans le code du travail (article L. 5422-1) la possibilité, pour les salariés dont la privation d’emploi résulte d’une démission, de bénéficier de l’allocation d’assurance chômage, par dérogation au principe selon lequel l’indemnisation est aujourd’hui réservée aux cas de privation involontaire d’emploi ou assimilés (démissions légitimes).
 
 <!-- p. 384 -->
-<!-- pied-page: 222 -->
 
 Le recours à la loi s’impose par ailleurs afin d’apporter, pour ces nouveaux bénéficiaires, les aménagements nécessaires au régime d’assurance chômage de droit commun, notamment la définition de conditions d’accès spécifiques à l’allocation d’assurance.
 
@@ -11850,7 +11625,6 @@ Une première option aurait consisté, en l’absence d’intervention législat
 Une seconde option aurait consisté à ouvrir l’assurance chômage aux démissionnaires dans les mêmes conditions que celles applicables aux autres salariés. Outre son coût important, une telle mesure n’aurait pas permis de s’assurer de la volonté du salarié démissionnaire d’engager une nouvelle étape de son parcours professionnel. Elle était par ailleurs susceptible et créer des effets d’aubaine chez certains demandeurs d’emploi et apparaissait peu adaptée à l’esprit du dispositif, qui vise spécifiquement à sécuriser les démarches d’évolution professionnelle des salariés. Cette option n’a donc pas été retenue.
 
 <!-- p. 385 -->
-<!-- pied-page: 223 -->
 
 Une troisième option consistant à mettre en place un régime ad hoc dérogeant très largement aux dispositions de droit commun (notamment plafonnement de l’indemnité, durée de carence spécifique, durée d’indemnisation limitée…) a également été écartée. De telles mesures étaient en effet de nature à restreindre les effets de la mesure en termes de sécurisation des périodes de transition professionnelles et d’incitation des salariés à la prise de risque.
 
@@ -11869,7 +11643,6 @@ Par ailleurs, conformément à l’objectif de cette mesure qui vise à accompag
 Afin de prévenir les démissions insuffisamment préparées qui pourraient conduire à l’échec du projet de mobilité professionnelle du salarié et risqueraient de réduire ses chances de retrouver rapidement un emploi, le salarié devra passer, en amont de son éventuelle démission, par une double phase de formalisation de son projet et de reconnaissance du caractère réel et sérieux de celui-ci.
 
 <!-- p. 386 -->
-<!-- pied-page: 224 -->
 
 Le salarié qui souhaiterait mettre en œuvre un tel projet de reconversion professionnelle devra ainsi avoir sollicité, préalablement à sa démission, un accompagnement au titre du conseil en évolution professionnelle (CEP) mentionné à l’article L. 6111-6 du code du travail. Cette étape préalable à la démission offre au salarié la possibilité de bénéficier d’un appui personnalisé pour préparer son projet, cerner les compétences ou les qualifications à faire reconnaître, à acquérir ou à développer et construire un plan d’actions pour la mise en œuvre du projet. La phase de conseil en évolution professionnelle doit également permettre au salarié d’étudier les dispositifs alternatifs à la démission. À cette fin, l’opérateur en charge du CEP informe le salarié des droits qu’il pourrait faire valoir pour mettre en œuvre son projet dans le cadre de son contrat de travail actuel.
 
@@ -11888,7 +11661,6 @@ Un renvoi au droit commun s’agissant des paramètres de l’indemnisation 3.2.
 Une fois le droit ouvert, l’allocation versée au bénéficiaire sera calculée dans les conditions prévues s’agissant de l’allocation d’aide au retour à l’emploi (ARE).
 
 <!-- p. 387 -->
-<!-- pied-page: 225 -->
 
 Il sera également renvoyé au droit commun s’agissant de la durée d’indemnisation du démissionnaire65. En fonction de la durée d’affiliation spécifique qui sera retenue pour les démissionnaires, cette durée d’indemnisation pourrait correspondre à la durée maximale d’indemnisation prévue dans le cadre de l’ARE, soit vingt-quatre mois (730 jours calendaires) pour un salarié de moins de 53 ans.
 
@@ -11907,7 +11679,6 @@ Enfin, afin de s’assurer de l’effectivité de la mise en œuvre du projet po
 [^65]: 65 Pour un salarié d’au moins 53 ans et de moins de 55 ans, cette durée est portée à trente mois (913 jours calendaires) et trente-six mois (1 095 jours calendaires) au-delà de 55 ans. 66 Cette reprise du versement des reliquats de droit pourrait être autorisée à l’issue d’une période de 122 jours suivant la décision de radiation, à un examen par l’instance paritaire régionale des efforts accomplis par l’intéressé durant cette période en vue de retrouver un emploi.
 
 <!-- p. 388 -->
-<!-- pied-page: 226 -->
 
 Un droit complémentaire aux dispositifs existants en matière 3.2.4. d’indemnisation des démissionnaires
 
@@ -11932,7 +11703,6 @@ La mesure procède par ailleurs à un toilettage de divers articles du code du t
 En ce qu’elle augmente le salaire de réserve des salariés démissionnaires, la mesure permet d’inciter ces derniers de consacrer davantage de temps à la recherche d’emploi et à la formation entre deux périodes d’emploi. À terme, une telle mesure doit permettre aux salariés démissionnaires d’augmenter leur probabilité de trouver un emploi en adéquation avec leurs qualifications et ainsi améliorer l’appariement entre l’offre et la demande de travail. Il devrait dès lors en résulter un impact positif sur la productivité du travail, la durée passée en emploi et le montant des salaires.
 
 <!-- p. 389 -->
-<!-- pied-page: 227 -->
 
 ###### Impact sur les entreprises 4.2.2.
 
@@ -11961,7 +11731,6 @@ Les chiffrages réalisés par la DARES s’appuient sur les résultats de l’en
 - renforcement des contrôles sur les démissionnaires ;
 
 <!-- p. 390 -->
-<!-- pied-page: 228 -->
 
 - condition d’ancienneté supérieure ou égale à cinq ans continus ;
 
@@ -11990,7 +11759,6 @@ Toutefois, l’obligation faite aux salariés d’avoir eu recours au CEP avant 
 [^67]: 67 Chiffrage DARES.
 
 <!-- p. 391 -->
-<!-- pied-page: 229 -->
 
 En outre, l’opérateur en charge du CEP pourra, le cas échéant, réorienter le salarié envisageant de démissionner vers des alternatives à la démission, plus adaptées au projet professionnel envisagé et compatibles avec un maintien dans l’emploi actuel (CPF - transition notamment). Dans ce cadre, il reviendra au secrétariat permanent de chaque CREFOP d’examiner les dossiers des candidats à la démission, sur la base d’un projet qui aura été co-construit avec un conseiller en évolution professionnelle et d’organiser la tenue des réunions de la commission paritaire, selon des modalités qui seront définies par décret en Conseil d’État. Les CARIF OREF seront chargés du secrétariat permanent des CREFOP qui pourra également être assuré par les DIRECCTE.
 
@@ -12003,7 +11771,6 @@ S’agissant de la phase de conseil en évolution professionnelle, la mesure ne 
 [^68]: 68 21 000 à 38 000 dossiers présentés / 18 régions / 47 semaines travaillées.
 
 <!-- p. 392 -->
-<!-- pied-page: 230 -->
 
 La mesure aura également un impact sur les frais de fonctionnement et la charge de travail des services de Pôle emploi, dans la mesure où elle implique une augmentation du nombre de dossiers de demande d’allocation à traiter, et du nombre de demandeurs d’emploi à suivre.
 
@@ -12022,7 +11789,6 @@ En outre le projet de loi maintient le régime juridique associé aux démission
 [^69]: 69 CNEFOP, Rapport 2017 sur le suivi et la mise en œuvre du Conseil en Évolution Professionnelle (CEP) et du Compte Personnel de Formation (CPF). 70 Fichier national des allocataires, Unédic-Pôle emploi.
 
 <!-- p. 393 -->
-<!-- pied-page: 231 -->
 
 ###### Impacts sur la jeunesse 4.3.2.
 
@@ -12045,7 +11811,6 @@ La mesure donne lieu à consultation du Conseil national de l’emploi, de la fo
 Le conseil d’administration de Pôle emploi est saisi pour information. 71 Pôle emploi, État des lieux sur l’indemnisation des démissionnaires. 72 Note d’analyse du Conseil d’analyse stratégique, La rupture conventionnelle du contrat de travail, octobre 2010.
 
 <!-- p. 394 -->
-<!-- pied-page: 232 -->
 
 ###### 5.2. MODALITÉS D’APPLICATION
 
@@ -12066,7 +11831,6 @@ Le projet de loi laisse aux accords relatifs à l’assurance chômage mentionn�
 Un décret en Conseil d’État devra par ailleurs définir les conditions de la reconnaissance du caractère réel et sérieux du projet de reconversion professionnelle présenté par le salarié (critères d’appréciation notamment).
 
 <!-- p. 395 -->
-<!-- pied-page: 233 -->
 
 #### Article 28 - Indemnisation des travailleurs indépendants en cessation d’activité
 
@@ -12085,7 +11849,6 @@ Au-delà de l’évolution des effectifs, les métiers et formes d’exercice de
 [^73]: 73 Rapport de la mission IGF/IGAS, L’ouverture de l’assurance chômage aux travailleurs indépendants, octobre 2017.
 
 <!-- p. 396 -->
-<!-- pied-page: 234 -->
 
 Corollaire de la tertiarisation de l’économie, le travail indépendant a connu un renouveau essentiellement dans le secteur des services, avec l’essor des stratégies de sous-traitance des entreprises. Ces nouvelles formes de travail indépendant sont davantage à la lisière du lien de subordination propre au contrat de travail, quand il y a un donneur d’ordre majoritaire voire unique. Plus récemment, l’apparition de plateformes numériques mettant directement en relation des prestataires de services et les consommateurs a pu accélérer cette évolution. Enfin, les travailleurs indépendants comme les salariés sont concernés par la discontinuité accrue des parcours professionnels, qui sont davantage heurtés, assortis de changement de statut, d’épisodes de chômages et de pluriactivité récurrents. Ceci est particulièrement vrai en période de crise : le passage par le non-salariat se présente alors comme un moyen de sortir du chômage. Ainsi le nombre de chômeurs devenus indépendants a augmenté de près de 45 % entre la période 2003-2008 et la période 2008-201475. Deux formes de non-salariat semblent en effet s’opposer selon la position dans le cycle économique : il y aurait ainsi un « non-salariat entrepreneurial » en période de croissance et un « non-salariat par défaut » en période de conjoncture défavorable.
 
@@ -12096,7 +11859,6 @@ En l’absence de protection obligatoire, les travailleurs indépendants peuvent
 [^74]: 74 France Stratégie, Salarié ou indépendant : une question de métiers ?, septembre 2017. 75 France Stratégie, Dix ans de transitions professionnelles, mars 2016. 76 Certaines catégories de travailleurs indépendants « assimilés salariés » au sens de l’article L. 311-3 du code de la sécurité sociale et certaines catégories de dirigeants d’entreprises bénéficient de la couverture prévue par le régime d’assurance chômage, mais ils représentent une part très réduite de la population indépendante.
 
 <!-- p. 397 -->
-<!-- pied-page: 235 -->
 
 Il est donc prévu de modifier l’article L. 5421-1 du code du travail, afin qu’il puisse couvrir à la fois les travailleurs salariés et les travailleurs indépendants. En outre, l’article L. 5421-2, qui précise les différentes formes des revenus de remplacement, est modifié afin d’y introduire l’allocation des travailleurs indépendants.
 
@@ -12113,7 +11875,6 @@ La couverture du risque de perte d’emploi des travailleurs indépendants exist
 [^77]: 77 Rapport de la mission IGF/IGAS, L’ouverture de l’assurance chômage aux travailleurs indépendants, octobre 2017. 78 En outre, les dispositions de la Convention n°102 ont été reprises dans le Code européen de sécurité sociale établi par le Conseil de l’Europe en 1964, dont la version révisée a été ratifiée par la France en 1990. 79 IGF/IGAS, L’ouverture de l’assurance chômage aux travailleurs indépendants, octobre 2017.
 
 <!-- p. 398 -->
-<!-- pied-page: 236 -->
 
 En Allemagne, Autriche, Suède, Danemark et Espagne, la couverture demeure facultative, qu’elle prenne la forme d’une adhésion au régime des salariés ou d’un dispositif distinct. A l’inverse, la Belgique, le Luxembourg, le Portugal et l’Italie ont fait le choix d’une couverture obligatoire, parfois ciblées sur la catégorie des travailleurs économiquement dépendants (Italie).
 
@@ -12130,7 +11891,6 @@ Au regard des données disponibles, les différents régimes couvrent à ce stad
 Les systèmes sont majoritairement financés par des cotisations sociales comme en Allemagne, Autriche, Espagne, Italie et le Portugal. Dans ces systèmes – qui se rapprochent le plus souvent de systèmes dits « contributifs », en lien avec les modalités d’indemnisation- les assiettes et taux de cotisation sont soit identiques à ceux du régime général, soit inférieures. Le Danemark, la Suède et le Luxembourg font reposer tout ou partie du financement sur l’État.
 
 <!-- p. 399 -->
-<!-- pied-page: 237 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -12147,7 +11907,6 @@ La création d’un dispositif public de compensation de la perte d’activité 
 Plus largement, la mesure s’inscrit dans la dynamique d’harmonisation de la protection sociale des salariés et des indépendants à l’œuvre au cours des dernières années, qui tend à rapprocher les droits sociaux des travailleurs indépendants de ceux des salariés, tout en tenant compte de leurs spécificités professionnelles.
 
 <!-- p. 400 -->
-<!-- pied-page: 238 -->
 
 ###### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -12166,7 +11925,6 @@ La diversité des situations des travailleurs indépendants au regard du risque 
 Afin de limiter les effets d’aubaine et d’aléa moral, il convient de ne pas retenir des faits générateurs d’indemnisation qui dépendraient directement d’un choix des travailleurs indépendants, et d’écarter ainsi ceux qui ne permettent pas de caractériser avec certitude le caractère volontaire de la perte d’activité. C’est pourquoi l’option d’un dispositif ouvert à tous les travailleurs indépendants ayant fait une déclaration de situation d’activité n’est pas retenue, celle-ci pouvant résulter d’une décision volontaire du chef d’entreprise. 80 L’aléa moral est une notion économique désignant la situation dans laquelle un assuré ne fournit pas l’effort nécessaire pour prévenir un risque se sachant couvert (V. à cet effet, Landais, Camille (2013), 11. L’avenir de l’assurance chômage en question…, Regards croisés sur l’économie, vol. 13).
 
 <!-- p. 401 -->
-<!-- pied-page: 239 -->
 
 ###### Concernant les caractéristiques de la prestation 3.1.3.
 
@@ -12187,7 +11945,6 @@ Une nouvelle forme de revenu de remplacement est créée pour les travailleurs i
 D’une part, afin de qualifier la privation d’emploi des travailleurs indépendants, des critères spécifiques sont retenus caractérisant une cessation involontaire et définitive d’activité afin de prévenir des comportements opportunistes de recours à l’indemnisation du chômage. Seuls auront droit à l’allocation  les travailleurs indépendants dont l’activité a fait l’objet d’un jugement de liquidation judiciaire ou d’une procédure de redressement judiciaire, lorsque l’arrêté du plan de redressement est subordonné par le tribunal au départ du dirigeant,  ou ceux qui bénéficiaient du statut de conjoint associé en cas de divorce ou de rupture d’un pacte civil de solidarité. En outre, afin d’attester de l’existence d’une activité établie et économiquement active et ainsi dissuader les faillites organisées voire frauduleuses, il est proposé que les mesures d’application puissent introduire des conditions de durée et de revenus d’activité minimaux. Enfin, pourra également être prévue une condition de ressources pour pouvoir bénéficier de la prestation. Il s’agit de pouvoir exclure du bénéfice de l’allocation les travailleurs indépendants qui disposeraient d’autres ressources, par exemple, dans le cas de salariés qui n’exerçaient leur activité indépendante qu’à titre accessoire.
 
 <!-- p. 402 -->
-<!-- pied-page: 240 -->
 
 D’autre part, le projet de loi prévoit que l’allocation des travailleurs indépendants  revête un caractère forfaitaire et soit versée pendant une période fixe, dans l’objectif d’éviter les comportements d’optimisation et de privilégier la solution la plus simple à mettre à œuvre.
 
@@ -12214,7 +11971,6 @@ En outre :
 - l’article L. 5312-1 relatif à Pôle Emploi et l’article L. 5427-1 relatif à l’Unédic sont complétés pour prévoir que Pôle emploi assure le versement de l’allocation des travailleurs indépendants pour le compte de l’Unédic ;
 
 <!-- p. 403 -->
-<!-- pied-page: 241 -->
 
 - l’article L. 5425-14 relatif aux modalités de cumul d’un revenu de remplacement avec d’autres revenus est complété pour y inclure l’allocation des travailleurs indépendants.
 
@@ -12239,7 +11995,7 @@ Les catégories de travailleurs indépendants retenues sont les suivantes :
 - les travailleurs assujettis au régime général de la sécurité sociale, mais qui ne sont pas affiliés au régime général d’assurance chômage, soit principalement des dirigeants d’entreprises.
 
 <!-- tableau id=p403-t528 pages=403-404 -->
-Ce ciblage conduit à un effectif de la population cible d’environ 3,3 millions de travailleurs indépendants répartis comme suit :
+- **Titre** : Ce ciblage conduit à un effectif de la population cible d’environ 3,3 millions de travailleurs indépendants répartis comme suit :
 
 |  |  |
 | --- | --- |
@@ -12252,7 +12008,6 @@ Ce ciblage conduit à un effectif de la population cible d’environ 3,3 million
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- pied-page: 242 -->
 
 Paramétrage de l’indemnisation :
 
@@ -12293,7 +12048,6 @@ Sont donc retenus in fine dans la population cible 90 % des entrepreneurs classi
 Paramétrage des faits générateurs :
 
 <!-- p. 405 -->
-<!-- pied-page: 243 -->
 
 Pour évaluer l’impact de l’application de « faits générateurs stricts » sur la population cible, le chiffrage utilise les données relatives aux défaillances d’entreprises. Il est retenu les taux suivants :
 
@@ -12320,7 +12074,6 @@ Chez les jeunes, il existe une aspiration forte à l’exercice d’un travail i
 [^81]: 81 CREDOC, Enquête « Conditions de vie et aspiration », avril 2017.
 
 <!-- p. 406 -->
-<!-- pied-page: 244 -->
 
 ###### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -12347,7 +12100,6 @@ Le département d’outre-mer de Mayotte ne fait pas l’objet de dispositions s
 Les mesures d’application seront prises par décret en Conseil d’État, à l’exception du montant et de la durée de versement qui seront fixés par décret simple, et des mesures de coordination avec l’allocation d’assurance qui seront déterminées par la convention d’assurance chômage. Toutefois, en application de l’article 33 du projet de loi, ces mesures de coordination seront déterminées à titre transitoire par décret en Conseil d’État du 1er janvier 2019 au 30 septembre 2020.
 
 <!-- p. 407 -->
-<!-- pied-page: 245 -->
 
 #### Article 29 - Lutte contre la précarité et la permittence
 
@@ -12366,7 +12118,6 @@ En effet, les allocataires indemnisés par l’assurance chômage sont pour 45 %
 [^82]: 82 Unédic, Comprendre l’Assurance chômage en 9 fiches, septembre 2017. 83 Unédic, La majorité des embauches en contrats courts se font chez un ancien employeur, Éclairages, Études et analyses, n°14, janvier 2016.
 
 <!-- p. 408 -->
-<!-- pied-page: 246 -->
 
 Pour favoriser la progression de l’emploi stable, les partenaires sociaux ont prévu une modulation des contributions des contributions patronales d’assurance chômage dans le cadre de l’accord national interprofessionnel (ANI) du 11 janvier 2013 sur la sécurisation des parcours professionnels. La faculté de modulation des taux de contribution est aujourd’hui prévue à l’article L. 5422-12 du code du travail. Cette modulation des taux a pour objectif principal d’inciter les employeurs à allonger la durée des contrats à durée déterminée. En effet, la part patronale des contributions d’assurance chômage qui était de 4 %, a été augmentée :
 
@@ -12387,7 +12138,6 @@ Ces sur-contributions ne semblent pas avoir eu un impact sur le recours à des c
 [^84]: 84 Unédic, évolution des CDD de moins d’un mois et de l’intérim par secteur d’activité, février 2018.
 
 <!-- p. 409 -->
-<!-- pied-page: 247 -->
 
 Graphique – Évolution des demandes préalables à l’embauche (DPAE) pour les secteurs contribuant à au moins 5 % de la hausse des CDD de moins d’un mois.
 
@@ -12400,7 +12150,6 @@ La nouvelle convention d’assurance chômage 2017 a modifié les cotisations de
 [^85]: 85 Unédic, évolution des CDD de moins d’un mois et de l’intérim par secteur d’activité, février 2018.
 
 <!-- p. 410 -->
-<!-- pied-page: 248 -->
 
 Dans l’accord national interprofessionnel et la convention de 2017, les partenaires sociaux ont en revanche choisi de renvoyer aux branches la responsabilité de traiter le sujet du recours aux contrats de courte durée dans le cadre de négociations. Il était prévu que l’application de la convention soit suivie par un comité de pilotage réuni chaque année, ayant notamment pour objet de dresser un bilan des négociations de branches, en particulier celles portant sur les incitations sectorielles qui visent à limiter le recours aux contrats de travail courts.
 
@@ -12421,7 +12170,6 @@ Les États-Unis ont mis en place une modulation des cotisations au niveau de cha
 [^86]: 86 Unédic, le financement de l’indemnisation du chômage en Europe, février 2016.
 
 <!-- p. 411 -->
-<!-- pied-page: 249 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -12440,7 +12188,6 @@ En l’état actuel du droit, les contributions patronales peuvent être modulé
 Aussi, le présent article vise à permettre l’introduction de règles plus responsabilisantes pour les employeurs. La possibilité de moduler les contributions en fonction du taux de fins de contrats a en effet pour objectif d’inciter les employeurs à intégrer dans leurs décisions de recruter, de former et de se séparer de salariés, les conséquences que celles-ci induisent sur le coût financier et social du chômage.
 
 <!-- p. 412 -->
-<!-- pied-page: 250 -->
 
 ###### 3. OPTIONS ET DISPOSITIF RETENU
 
@@ -12465,7 +12212,6 @@ Le ratio de chaque entreprise est ensuite comparé au taux moyen de recours aux 
 Cette seconde option a l’avantage d’inciter à la progression de l’emploi stable en accroissant le recours au CDI, d’une part, et en rallongeant la durée des CDD, d’autre part. Toutefois, cette option ne permet pas de responsabiliser les employeurs par rapport aux conséquences de leur gestion de la main d’œuvre sur l’assurance chômage et elle pénalise indûment les entreprises qui utiliseraient les contrats courts pour des raisons structurelles tenant à la nature de leur activité. Par ailleurs, elle pourrait induire des contournements possibles en incitant les employeurs à proposer des CDI et à y mettre fin pendant la période d’essai. Cette option a été écartée pour ces raisons.
 
 <!-- p. 413 -->
-<!-- pied-page: 251 -->
 
 ###### 3.2. OPTION RETENUE : UNE FACULTÉ DE MODULATION DE LA CONTRIBUTION
 
@@ -12484,7 +12230,6 @@ L’introduction d’un nouveau critère de modulation suppose de modifier l’a
 [^87]: 87 Cette exclusion implique une évolution de l’article L. 5424-20 du code du travail. Cette modification apparaît à l’article 30 du projet de loi.
 
 <!-- p. 414 -->
-<!-- pied-page: 252 -->
 
 ###### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -12503,7 +12248,6 @@ En cas de mise en œuvre d’un bonus-malus, un enjeu opérationnel résidera é
 Enfin, la mise en en place de ce bonus-malus n’impliquera aucune démarche de la part de l’employeur. De plus, l’employeur sera parfaitement informé sur les modalités de calcul du taux qui lui ont été appliqués. Les données et les sources ayant été utilisées pour ce calcul pourront lui être transmis à sa demande.
 
 <!-- p. 415 -->
-<!-- pied-page: 253 -->
 
 ###### 4.5. IMPACTS SUR LES PARTICULIERS
 
@@ -12538,7 +12282,6 @@ Les dispositions nouvelles s’appliquent en France métropolitaine, dans les d�
 Le département d’outre-mer de Mayotte ne fait pas l’objet de dispositions spécifiques.
 
 <!-- p. 416 -->
-<!-- pied-page: 254 -->
 
 ##### CHAPITRE 2 – UN NOUVEAU CADRE D’ORGANISATION DE
 
@@ -12567,7 +12310,6 @@ b) Les salariés détachés et expatriés
 Les salariés détachés ainsi que les salariés expatriés, quelle que soit leur nationalité, occupés par des entreprises entrant dans le champ d’application territorial de l’assurance chômage (en France, dans les départements d’outre-mer, à Saint-Pierre et Miquelon, à Saint-Barthélemy ou à Saint-Martin) sont affiliés obligatoirement à l’assurance chômage. Les autres salariés expatriés peuvent être affiliés et contribuer à l’Assurance chômage, mais à titre facultatif (selon le choix de leur employeur).
 
 <!-- p. 417 -->
-<!-- pied-page: 255 -->
 
 Dans les deux cas, les règles de droit commun s’appliquent en matière de contribution chômage avec toutefois des spécificités en matière d’assiette.
 
@@ -12590,7 +12332,6 @@ Du fait des règles spécifiques d’indemnisation plus favorables applicables a
 - un taux de contribution résultant de l’application de règles dérogatoires et spécifiques à ces professions fixé à 7,4 %, réparti à raison de 5 % à la charge des employeurs et 2,40 % à la charge des salariés.
 
 <!-- p. 418 -->
-<!-- pied-page: 256 -->
 
 ###### La situation financière de l’assurance chômage 1.1.2.
 
@@ -12616,7 +12357,6 @@ L’indemnisation par l’assurance chômage est fondée sur un double principe 
 La situation financière du régime s’est fortement dégradée sur la période récente, notamment sous l’effet de la crise économique qui a entraîné une forte hausse du chômage à partir de 2009. Le solde financier a ainsi atteint - 4,357 M€ en 2016. Le montant de la dette s’est élevé à  29,985 Md€. Les prévisions les plus récentes de l’Unédic font apparaître une réduction du déficit prévue jusqu’en 2019. Toutefois, le régime restera déficitaire à cette échéance, de sorte que la dette continuera d’augmenter sur la période.
 
 <!-- p. 419 -->
-<!-- pied-page: 257 -->
 
 Source : Unédic
 
@@ -12635,7 +12375,6 @@ Un schéma transitoire de financement du régime d’assurance chômage a été 
 Le Conseil constitutionnel, tout en rappelant que « les dispositions relatives aux contributions salariales d’assurance chômage sont étrangères au domaine de la loi de financement de la sécurité sociale », a validé ce dispositif, à titre exceptionnel,  en tenant compte de ce que « le législateur a entendu procéder à une réforme d’ensemble consistant à diminuer les cotisations sociales des actifs et, à cette fin, à faire prendre en charge par l’agence centrale des organismes de sécurité sociale le financement, en 2018, de la réduction des contributions salariales d’assurance chômage ». Il en a déduit que, « dans les circonstances particulières de l’espèce », les paragraphes VI et VII de l’article 8 trouvent leur place dans la loi de financement de la sécurité sociale.
 
 <!-- p. 420 -->
-<!-- pied-page: 258 -->
 
 Le Conseil d’État, dans le cadre de l’examen du projet de loi de financement de sécurité sociale, a particulièrement souligné la nécessité de porter une réflexion globale sur le financement du régime d’assurance chômage afin de veiller à sa cohérence.
 
@@ -12652,7 +12391,6 @@ Outre le principe d’égalité, la modification du financement de l’assurance
 [^88]: 88 Conseil constitutionnel, Décision n° 2014-698 DC du 6 août 2014.
 
 <!-- p. 421 -->
-<!-- pied-page: 259 -->
 
 ###### 1.3. CADRE CONVENTIONNEL
 
@@ -12665,7 +12403,6 @@ Le financement du régime d’assurance chômage prend selon les pays des modali
 [^89]: 89 DARES, Documents d’études, Comparaisons internationales des régimes d’assurance chômage : quels enseignements ? Un exercice de comparaison au 1er janvier 2015, mai 2017.
 
 <!-- p. 422 -->
-<!-- pied-page: 260 -->
 
 Concernant le schéma de financement du régime d’assurance chômage, le système de contributions appliqué en France, avec des cotisations sociales à la charge des employeurs et des salariés, est également observé en Allemagne, en Autriche, en Espagne et en Suède.
 
@@ -12680,7 +12417,6 @@ En Italie, aux États-Unis et aux Pays-Bas, à l’inverse, les cotisations soci
 Lorsque les contributions sont acquittées par les salariés et les employeurs, la part prise en charge par les employeurs est en général supérieure à celle des salariés. En effet, une exception est recensée au Danemark, où seuls les salariés contribuent ; en Allemagne et en Autriche, les parts employeurs et salariés sont identiques.
 
 <!-- p. 423 -->
-<!-- pied-page: 261 -->
 
 Concernant l’assiette des cotisations (constituée du salaire brut), la moitié des pays considérés n’applique aucun plafond et calcule ainsi les cotisations sur l’intégralité de l’assiette. L’assiette est en revanche plafonnée dans certains pays, comme aux États-Unis, qui se distinguent par un plafond très faible (un peu moins de 1 000 € par mois, soit un niveau inférieur au salaire minimum à temps complet), tandis que le plafond en France est élevé. Par ailleurs, dans certains pays, des systèmes d’exonération sur les bas salaires rendent les taux de cotisations progressifs sur le bas de la distribution des salaires. C’est le cas en Autriche, Irlande, Royaume-Uni, Belgique.
 
@@ -12703,7 +12439,6 @@ L’État participe directement au financement de l’assurance chômage dans to
 Le mode de financement de l’assurance chômage est aujourd’hui fixé aux articles L. 5422-9 et suivants. Le système transitoire mis en place pour 2018 n’a pas nécessité de modification de ces articles. En effet, le système d’exonération des cotisations salariales et la prise en charge de ces cotisations par l’Agence centrale des organismes de sécurité sociale instaurés par la loi de financement pour la sécurité sociale pour 2018 ont conduit à maintenir les cotisations salariales.
 
 <!-- p. 424 -->
-<!-- pied-page: 262 -->
 
 La suppression des cotisations salariales à partir de 2019 nécessite une modification des articles concernés.
 
@@ -12724,7 +12459,6 @@ La réforme du financement de l’assurance chômage doit être conforme aux obj
 [^90]: 90 L’article L. 5424-20 est modifié afin d’exclure les fins de contrat de travail des travailleurs, artistes ou techniciens, relevant des professions de la production cinématographique, de l'audiovisuel ou du spectacle donnant lieu au paiement de la contribution spécifique prévue au présent article ne sont pas prises en compte au titre du 1° de l’article L. 5422-12 (modifié par l’article 29 du projet de loi).
 
 <!-- p. 425 -->
-<!-- pied-page: 263 -->
 
 En outre, la réforme du financement doit s’inscrire dans le cadre plus large de la réforme de l’assurance chômage, qui passe notamment par l’ouverture de nouveaux droits et par le renforcement du rôle de l’État dans la gouvernance du régime.
 
@@ -12751,7 +12485,6 @@ Elle présenterait des inconvénients majeurs :
 [^91]: 91 Conseil constitutionnel, Décision n° 2014-698 DC du 6 août 2014.
 
 <!-- p. 426 -->
-<!-- pied-page: 264 -->
 
 Pour ces différentes raisons, cette option a été écartée.
 
@@ -12774,7 +12507,6 @@ Les contributions chômage salariales sont supprimées et remplacées, de maniè
 La suppression des contributions salariales chômage a des précédents dans le champ de la sécurité sociale. Le Conseil constitutionnel a validé la suppression des cotisations maladie des fonctionnaires prévue par la loi n° 97-1164 du 19 décembre 1997 de financement de la sécurité sociale pour 199892, tout comme celle des cotisations maladie des salariés prévue par la loi n°2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018, alors même que, notamment dans ce dernier cas, il s’agissait de cotisations liées à des prestations proportionnelles au revenu (les indemnités journalières). Par ailleurs, les branches famille et accidents du travail ont toujours été financées par les seules cotisations patronales.
 
 <!-- p. 427 -->
-<!-- pied-page: 265 -->
 
 Selon le Conseil constitutionnel, « doivent être compris au nombre des principes fondamentaux de la sécurité sociale la détermination des catégories de personnes assujetties à l'obligation de cotiser ainsi que le partage de cette obligation entre employeurs et salariés » ; en particulier « la mise à la charge intégrale de l'employeur de la cotisation des allocations familiales constitue un des principes fondamentaux de la sécurité sociale et relève, comme telle, de la compétence législative »93. L’existence d’une cotisation salariale chômage relève des principes fondamentaux de la sécurité sociale et donc de la compétence du législateur. Il est donc également de sa compétence d’y mettre fin.
 
@@ -12791,7 +12523,6 @@ Il apparait dans ce cadre essentiel de prendre en compte la dynamique de la ress
 [^92]: 92 Conseil constitutionnel, Décision n° 97-393 DC du 18 décembre 1997. 93 Conseil constitutionnel, Décision n° 60-10 L du 20 décembre 1960.
 
 <!-- p. 428 -->
-<!-- pied-page: 266 -->
 
 Le Conseil constitutionnel a précisé qu’« aucun principe fondamental reconnu par les lois de la République n'interdit que le produit d'une imposition soit attribué à un établissement public ou à une personne privée chargée d'une mission de service public. ».94 Il est donc possible d’affecter une imposition de toute nature, comme la CSG, à l’Unédic au titre de la gestion du régime d’assurance chômage.
 
@@ -12816,7 +12547,6 @@ La mesure envisagée modifie profondément le mode de financement de l’assuran
 [^94]: 94 Conseil constitutionnel, Décision n°98-405 DC du29 décembre 1998, cons. 63, 64 et 67.
 
 <!-- p. 429 -->
-<!-- pied-page: 267 -->
 
 Le montant affecté à l’assurance chômage sera déterminé chaque année en loi de financement de la sécurité sociale. Cette affectation de CSG devra être réalisée à la fois en cohérence avec le cadrage financier du régime d’une part et avec la stratégie globale de finances publiques d’autre part.
 
@@ -12839,7 +12569,6 @@ La suppression des contributions chômage salariales et leur remplacement par un
 [^95]: 95 CJUE, aff.C-623/13, Ministre de l’Économie et des Finances / Gérard de Ruyter, 26 février 2015. 96 À noter que la Cour de cassation a récemment reconnu la double nature de la CSG : imposition de toutes natures et cotisation : Soc. 31 mai 2012, FS-P+B, n° 11-10.762.
 
 <!-- p. 430 -->
-<!-- pied-page: 268 -->
 
 Cette évolution prolonge et renforce les impacts de la substitution de la CSG aux cotisations salariales chômage et maladie initiées par la loi de financement de la sécurité sociale en 2018. Ainsi, le transfert de pouvoir d’achat des retraités et des ménages percevant des revenus du capital vers les salariés permet de rendre le travail plus rémunérateur et donc d’encourager l’offre de travail.
 
@@ -12852,7 +12581,6 @@ Pour rappel, en année pleine, ce gain de pouvoir d’achat est estimé à 263 �
 [^97]: 97 Écart entre le salaire super brut (ce qui est versé par l’entreprise) et le salaire super net (ce qui est perçu par le salarié). 98 Annexe 10 de la loi de financement de la sécurité sociale pour 2018.
 
 <!-- p. 431 -->
-<!-- pied-page: 269 -->
 
 Source : Direction de la sécurité sociale
 
@@ -12873,7 +12601,6 @@ Le produit de la CSG et la masse salariale du secteur privé semblent réagir di
 Cette modification des sources de financement de l’assurance chômage est sans incidence pour l’Unédic en matière de gestion.
 
 <!-- p. 432 -->
-<!-- pied-page: 270 -->
 
 ###### 4.3. IMPACTS SUR LES EMPLOYEURS PUBLICS DONT LES COLLECTIVITÉS TERRITORIALES
 
@@ -12894,7 +12621,6 @@ L’affectation d’une recette de cette nature aura un impact sur la nature du 
 Il n’y a pas d’impact spécifique pour les femmes, les jeunes et les travailleurs handicapés s’agissant de la suppression des contributions salariales, celle-ci s’appliquant à tous les salariés.
 
 <!-- p. 433 -->
-<!-- pied-page: 271 -->
 
 ###### 4.6. IMPACTS SUR LES PARTICULIERS
 
@@ -12915,7 +12641,6 @@ Sont consultés au titre des dispositions du présent article du projet de loi :
 [^99]: 99 Données issues de Pôle emploi, Estimation à partir de la masse salariale 2017 des salariés relevant des annexes VIII et X. 100 Données issues de Pôle emploi, Estimation à partir de la masse salariale 2017 des salariés expatriés affiliés à titre individuel.
 
 <!-- p. 434 -->
-<!-- pied-page: 272 -->
 
 - le Conseil national de l’emploi, de la formation et de l’orientation professionnelles (au titre du a) du 1° de l’article L. 6123-1 du code du travail) ;
 
@@ -12934,7 +12659,6 @@ Les dispositions nouvelles s’appliquent en France métropolitaine, dans les d�
 Le département d’outre-mer de Mayotte ne fait pas l’objet de dispositions spécifiques concernant les dispositions législatives relatives au financement de l’assurance chômage.
 
 <!-- p. 435 -->
-<!-- pied-page: 273 -->
 
 #### Articles 32 et 33 - Gouvernance du régime d’assurance chômage et période transitoire
 
@@ -12959,7 +12683,6 @@ En premier lieu, certaines règles et principes fondamentaux sont inscrits dans 
 [^101]: 101 Articles L. 5422-20 et L. 5427-1 du code du travail. 102 Convention nationale du 31 décembre 1958 créant un régime national interprofessionnel d’allocations spéciales aux travailleurs sans-emplois de l’industrie et du commerce et des textes qui lui sont annexés agréée par l’arrêté du ministre du travail du 12 mai 1959 (JORF du 15 mai 1959 p. 5021). 103 Articles L. 5422-1 à L. 5422-25 et l’article L. 5425-1 du code du travail. 104 Articles R. 5422-1 à R. 5422-17 du code du travail.
 
 <!-- p. 436 -->
-<!-- pied-page: 274 -->
 
 - au niveau réglementaire figure par exemple les conditions de mise en œuvre du rechargement des droits.
 
@@ -12980,7 +12703,6 @@ Huit organisations syndicales et patronales gèrent l’Assurance chômage au se
 - pour les salariés : la Confédération française démocratique du travail (CFDT), la Confédération française des travailleurs chrétiens (CFTC), la Confédération française de l'encadrement – Confédération générale des cadres (CFE-CGC), la Confédération générale du travail (CGT) et Force ouvrière (FO) ;
 
 <!-- p. 437 -->
-<!-- pied-page: 275 -->
 
 - pour les employeurs : la Confédération des Petites et Moyennes Entreprises (CPME), le Mouvement des entreprises de France (Medef) et l'Union des entreprises de proximité (l’U2P).
 
@@ -12997,7 +12719,6 @@ La loi105 délègue les activités opérationnelles de recouvrement des cotisati
 [^105]: 105 Articles L. 5422-16 et L. 5427-1 du code du travail.
 
 <!-- p. 438 -->
-<!-- pied-page: 276 -->
 
 ###### Les négociations récentes témoignent des limites du schéma actuel de 1.1.3. gouvernance du régime d’assurance chômage
 
@@ -13016,7 +12737,6 @@ En outre, les négociations récentes ainsi que les réformes conduites par l’
 [^106]: 106 Unédic, perspectives financières de l’assurance-chômage 2016-2019 et 2017-2020.
 
 <!-- p. 439 -->
-<!-- pied-page: 277 -->
 
 La modification du mode de financement de l’assurance chômage rend nécessaire un renforcement du rôle de l’État dans sa gouvernance.
 
@@ -13035,7 +12755,6 @@ Elle précise également que chaque État « doit assumer une responsabilité g�
 [^107]: 107 Conseil constitutionnel, Décision n°71-44 DC du 16 juillet 1971 portant sur la loi complétant les dispositions des articles 5 et 7 de la loi du 1er juillet 1901 relative au contrat d’association ; Conseil constitutionnel, Décision n°74-54 DC du 15 janvier 1975 portant sur la loi relative à l’interruption volontaire de la grossesse.
 
 <!-- p. 440 -->
-<!-- pied-page: 278 -->
 
 ###### 1.4. ÉLÉMENTS DE DROIT COMPARÉ108
 
@@ -13054,7 +12773,6 @@ L’affiliation au régime d’assurance-chômage est obligatoire pour les salar
 [^108]: 108 DARES, Document d’études, Comparaisons internationales des régimes d’assurance chômage : quels enseignements ? Un exercice de comparaison au 1er janvier 2015, mai 2017.
 
 <!-- p. 441 -->
-<!-- pied-page: 279 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -13069,7 +12787,6 @@ Un nouvel article L. 5422-20-1 du code du travail est également créé pour pr�
 L’article L. 5422-22 du code du travail, qui prévoit les conditions que l’accord doit respecter pour être agréé, est en outre modifié pour ajouter une nouvelle condition : la compatibilité des accords avec les objectifs et la trajectoire financière fixés par l’État dans son document de cadrage.
 
 <!-- p. 442 -->
-<!-- pied-page: 280 -->
 
 Les articles L. 5424-22 et L. 5424-23 du code de travail relatifs aux règles spécifiques en matière de négociation des accords relatifs à l’assurance chômage pour les professions de la production cinématographique, de l’audiovisuel et du spectacle sont légèrement modifiés pour assurer la coordination entre les évolutions apportées à la négociation nationale et interprofessionnelle et la négociation des partenaires sociaux des professions du spectacle.
 
@@ -13092,7 +12809,6 @@ Le lien très étroit entre l’assurance chômage et le fonctionnement du march
 L’article L. 5422-20 du code du travail délègue aux partenaires sociaux la compétence de définir les mesures d’application relatives à l’allocation d’assurance chômage dans le cadre d’accords. Ces derniers sont agréés par l’État. Dès lors, un renforcement du rôle de l’État nécessite impérativement de modifier les dispositions législatives en vigueur – sans quoi les demandes de l’État ne serait pas contraignantes pour les partenaires sociaux, d’autant moins que ces derniers sont historiquement attachés à leur autonomie sur le champ de l’assurance chômage. Aucun dispositif incitatif ou librement consenti par les acteurs n’apparait comme une option envisageable au regard des objectifs poursuivis.
 
 <!-- p. 443 -->
-<!-- pied-page: 281 -->
 
 ###### Les options envisagées dans le cadre de la loi 3.1.2.
 
@@ -13115,7 +12831,6 @@ Il est proposé d’écarter ces différentes sous options pour plusieurs raison
 - la répartition historique des compétences entre l’Unédic et Pôle emploi en matière d’assurance chômage rend la création d’une caisse de sécurité sociale difficile ;
 
 <!-- p. 444 -->
-<!-- pied-page: 282 -->
 
 - l’étatisation du régime d’assurance chômage induirait une importante réorganisation des services de l’État et une restructuration de l’Unédic qui s’avérerait complexe et potentiellement coûteuse au regard des objectifs poursuivis par la réforme. De plus, l’étatisation n’est pas en soi une garantie de meilleure gestion du régime.
 
@@ -13138,7 +12853,6 @@ Si ce cadrage initial est respecté, l’État agrée la convention dans les mê
 En complément, un mécanisme spécifique est prévu pour assurer, si l’État le demande, la correction d’éventuels écarts entre la trajectoire financière du régime et celle arrêtée par les partenaires sociaux dans leur accord, ou encore dans l’hypothèse où la trajectoire financière décidée par le législateur dans le cadre de la loi de programmation des finances publiques évolue significativement. Ce mécanisme spécifique implique alors pour le Premier Ministre de transmettre aux partenaires sociaux un nouveau document de cadrage.
 
 <!-- p. 445 -->
-<!-- pied-page: 283 -->
 
 Un meilleur suivi des négociations par l’État est également prévu – notamment par la création d’une obligation d’information pour l’Unédic et Pôle emploi.
 
@@ -13157,7 +12871,6 @@ Les partenaires sociaux conserveront leurs prérogatives sur les autres mesures 
 Cette option permet ainsi d’améliorer fortement l’efficacité des négociations. Elle concilie également deux objectifs principaux de la réforme : renforcer le rôle de l’État dans le pilotage du régime d’assurance chômage et préserver un rôle central aux partenaires sociaux dans la détermination des règles du régime.
 
 <!-- p. 446 -->
-<!-- pied-page: 284 -->
 
 Pour ces différentes raisons, cette option a été privilégiée.
 
@@ -13182,7 +12895,6 @@ De surcroît, ces légers coûts administratifs seront compensés par les impact
 Les mesures proposées n’ont pas d’incidences en matière de dépenses d’investissement et de coûts d’équipement.
 
 <!-- p. 447 -->
-<!-- pied-page: 285 -->
 
 ###### 4.3. IMPACTS SOCIAUX
 
@@ -13217,7 +12929,6 @@ Les dispositions relatives à la gouvernance du régime d’assurance chômage e
 La détermination par l’État des mesures d’application de certaines dispositions de la présente loi entre en vigueur à compter du 1er janvier 2019 et s’applique jusqu’au 30 septembre 2020.
 
 <!-- p. 448 -->
-<!-- pied-page: 286 -->
 
 ###### Application dans l’espace 5.2.2.
 
@@ -13230,7 +12941,6 @@ Le département d’outre-mer de Mayotte bénéficie d’un régime d’assuranc
 Un décret d’application devra être publié pour préciser les modalités de mise en œuvre du cadrage des négociations des accords d’assurance chômage par l’État.
 
 <!-- p. 449 -->
-<!-- pied-page: 287 -->
 
 ##### CHAPITRE 3 – UN ACCOMPAGNEMENT PLUS PERSONNALISÉ
 
@@ -13255,7 +12965,6 @@ Le cadre législatif actuel de l’accompagnement des demandeurs d’emploi en v
 Dans cette perspective, la mise en place d’une obligation de déclaration des démarches de recherche d’emploi sous la forme d’un journal de bord viendrait compléter les modalités d’accompagnement et de suivi existantes des demandeurs d’emploi. Ce journal de bord serait renseigné chaque mois lors de l’actualisation de l’inscription du demandeur d’emploi. Il permettrait ainsi à Pôle emploi d’accroître la personnalisation de l’accompagnement du demandeur d’emploi et de détecter et prévenir le risque de décrochage dans la recherche d’emploi, en adaptant l’accompagnement du demandeur d’emploi de façon plus réactive et plus personnalisée, en réponse à ses besoins.
 
 <!-- p. 450 -->
-<!-- pied-page: 288 -->
 
 ###### 1.2. CADRE CONSTITUTIONNEL
 
@@ -13280,7 +12989,6 @@ La traduction opérationnelle pour Pôle emploi consiste à :
 L’ensemble de ces éléments nouveaux pour les demandeurs d’emploi et pour Pôle emploi conduisent ainsi à privilégier, avant une éventuelle généralisation, l’expérimentation législative. Cette dernière permettrait de sécuriser l’ensemble de ce processus appliqué dans quelques directions régionales et d’estimer les impacts statistiques sur le nombre de demandeurs d’emploi inscrits à Pôle emploi au regard du risque de cessation d’inscription en cas de non renseignement du journal de bord. L’expérimentation permettra également de tester et d’affiner les évolutions en termes d’approche métier (captation, traitement et restitution de l’information nouvelle, transformation de cette information en processus d’accompagnement au bénéfice du demandeur d’emploi) ainsi que les dispositifs mis en œuvre pour accompagner les demandeurs d’emploi les moins à l’aise avec les outils numériques.
 
 <!-- p. 451 -->
-<!-- pied-page: 289 -->
 
 L’expérimentation permettra en tant que de besoin de pouvoir ajuster le dispositif pour qu’il soit, le cas échéant, utilement généralisé.
 
@@ -13301,7 +13009,6 @@ Les éléments de droit comparé existants permettent de montrer que ce disposit
 Ainsi, aux Pays-Bas, les services en ligne sont au cœur du service public de l’emploi néerlandais (UWV). En 2016, près de 80 % des demandeurs d’emploi étaient suivis uniquement de façon dématérialisée au cours des trois premiers mois d’inscription. Après ces trois premiers mois, s’ils sont toujours inscrits, ils sont convoqués pour un entretien.
 
 <!-- p. 452 -->
-<!-- pied-page: 290 -->
 
 Cette évolution stratégique a conduit à intégrer de nombreux outils digitaux, notamment la mise en place d’un « Personal Work Folder » ou plan d’action digital et personnalisé qui se concentre sur la recherche d’emploi mais tient aussi lieu de rapport d’activité. Toutes ces informations et activités sont visibles par le conseiller à l’aide d’un tableau de bord.
 
@@ -13324,7 +13031,6 @@ L’instauration de ce dispositif à titre expérimental permettra de demander a
 Le projet de mise en place d’un journal de bord du demandeur d’emploi a pour objet d’améliorer l’accompagnement personnalisé des demandeurs d’emploi, de détecter les demandeurs d’emploi en situation de fragilité dans leur processus de recherche d’emploi, d’assurer un suivi en continu de l’intensité de la recherche d’emploi et d’enclencher, le cas échéant, une dynamique de remobilisation. Ainsi, cet outil permettra au conseiller référent d’adapter, avec une meilleure réactivité, l’accompagnement aux besoins du demandeur d’emploi, en particulier en cas de décrochage.
 
 <!-- p. 453 -->
-<!-- pied-page: 291 -->
 
 Cette démarche renouvellerait le mode de relations entre demandeurs d’emploi et conseillers :
 
@@ -13347,7 +13053,6 @@ Trois possibilités ont été envisagées :
 - un journal de bord proposé aux demandeurs d’emploi comme outil dans le cadre de leurs démarches actives de recherche d’emploi et instauré par le biais d’une instruction interne de Pôle emploi. Il n’aurait pas de caractère contraignant mais s’inscrirait dans une logique de mobilisation et d’incitation comportementale. En application de l’article R. 5411-12 du code du travail, l’appréciation de l’effectivité de la recherche d’emploi demeurerait fondée uniquement sur le caractère réel et sérieux des démarches entreprises, compte-tenu de la situation du demandeur d’emploi et du marché du travail local. Sa non-tenue aurait constitué un indice parmi d’autres. Aucune modification législative n’aurait été nécessaire.
 
 <!-- p. 454 -->
-<!-- pied-page: 292 -->
 
 ###### 3.2. OPTION RETENUE
 
@@ -13364,7 +13069,6 @@ La deuxième option ne permet pas de suivre l’intensité de recherche du deman
 L’expérimentation législative sera prévue dans le présent projet de loi ordinaire et ne sera pas codifiée. En cas de généralisation du journal de bord, après évaluation de l'expérimentation, les articles L. 5411-2 et L. 5411-10 du code du travail devront être modifiés.
 
 <!-- p. 455 -->
-<!-- pied-page: 293 -->
 
 ###### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -13387,7 +13091,6 @@ Le renseignement mensuel du journal de bord va s’accompagner, durant la phase 
 Par ailleurs, le journal de bord nécessitera en amont des développements du système d’information importants, en particulier sur le traitement des données qui apparaîtront dans le journal de bord. Ce traitement permettra ensuite un accompagnement plus personnalisé du demandeur d’emploi. Enfin, les missions des conseillers Pôle emploi des territoires concernés par l’expérimentation devront s’adapter à cette évolution afin que les informations renseignées par les demandeurs d’emploi permettent une amélioration effective de l’accompagnement en vue d’un retour à l’emploi plus rapide. Le renseignement du journal de bord par le demandeur d’emploi, en amont de son entretien avec son conseiller référent, constituera un gain de temps et permettra de centrer l’entretien davantage sur les actes métiers à plus forte valeur ajoutée pour l’aide à la recherche d’emploi.
 
 <!-- p. 456 -->
-<!-- pied-page: 294 -->
 
 ###### 4.5. IMPACTS SUR LES PARTICULIERS
 
@@ -13410,14 +13113,12 @@ Cette expérimentation entrera en vigueur à compter du 1er juin 2019 et concern
 L’expérimentation sera applicable aux demandeurs d’emploi domiciliés dans les régions désignées par arrêté.
 
 <!-- p. 457 -->
-<!-- pied-page: 295 -->
 
 ###### Textes d’application 5.2.3.
 
 Les modalités de l’expérimentation, en particulier les conditions de la cessation d’inscription des demandeurs d’emploi n’ayant pas renseigné le journal de bord lors de l’évaluation, et de son évaluation seront définies par décret en Conseil d’État.
 
 <!-- p. 458 -->
-<!-- pied-page: 296 -->
 
 #### Article 35 - Dispositions relatives aux obligations de recherche d’emploi
 
@@ -13436,7 +13137,6 @@ Le dispositif de l’offre raisonnable d’emploi, tel qu’il existe aujourd’
 L’offre raisonnable d’emploi est ainsi définie aux articles L. 5411-6-2 et L. 5411-6-3 du code du travail et s’articule complètement avec le projet personnalisé d’accès à l’emploi (PPAE) élaboré conjointement entre Pôle emploi et le demandeur d’emploi. Le PPAE retrace le champ de la recherche du demandeur d’emploi. Il précise ainsi la nature et les caractéristiques de l'emploi ou des emplois recherchés, la zone géographique privilégiée et le niveau de salaire attendu. Ces trois critères précis sont constitutifs de l’offre raisonnable d’emploi.
 
 <!-- p. 459 -->
-<!-- pied-page: 297 -->
 
 Par nature et caractéristiques de l’emploi, il faut entendre : le métier, le type de mission confiée, le niveau de responsabilité, le type de contrat de travail (CDI, CDD, contrat de mission…), la durée du contrat, le temps de travail (temps complet, temps partiel). La nature et les caractéristiques du ou des emplois recherchés inscrits dans les PPAE peuvent être modifiés lors de chaque actualisation du projet. Concernant la zone de recherche d’emploi privilégiée par le demandeur d’emploi, elle est librement déterminée par le demandeur d’emploi au cours des six premiers mois d’inscription. Après six mois d’inscription, la zone de recherche doit répondre aux critères fixés à l’article L. 5411-6-3 du code du travail. Enfin, sur le niveau de salaire attendu, il s’agit du niveau de salaire recherché par le demandeur d’emploi. Il permet de déterminer l’offre raisonnable d’emploi des demandeurs d’emploi au moins pendant les trois premiers mois d’inscription. Après trois mois d’inscription, le niveau de salaire attendu doit répondre aux critères fixés à l’article L. 5411-6-3 du code du travail.
 
@@ -13453,7 +13153,6 @@ La notion d’emploi convenable est définie dans différentes conventions de l�
 Dans la convention de l’Organisation internationale du travail n° 44 du chômage de 1934 (ratifiée par la France en 1949), l’article 10 prévoit que le demandeur d’emploi « peut être disqualifié du droit aux indemnités ou aux allocations pendant une période appropriée s'il refuse d'accepter un emploi convenable » et fixe les critères des emplois qui ne « doivent pas être considérés comme convenables » : conditions de logement approprié, de salaire, d’une situation d’arrêt de travail lié à un conflit professionnel, tenant compte de motif « raisonnable » de refus lié à toutes circonstances y compris la situation personnelle du demandeur d’emploi. Il peut également être disqualifié « si, délibérément ou par négligence, il n’a pas profité d’une occasion raisonnable d’emploi ».
 
 <!-- p. 460 -->
-<!-- pied-page: 298 -->
 
 Dans la convention de l’Organisation internationale du travail n° 88 sur le service de l'emploi de 1948 (ratifiée par la France en 1952) et en application de l’article 6, le service de l'emploi doit notamment « aider les travailleurs à trouver un emploi convenable et les employeurs à recruter des travailleurs qui conviennent aux besoins des entreprises » et « prendre des mesures appropriées pour faciliter la mobilité géographique en vue d'aider au déplacement de travailleurs vers les régions offrant des possibilités d'emploi convenables ».
 
@@ -13468,7 +13167,6 @@ Il ressort de ces dispositions qu’en vertu de la convention de l’Organisatio
 En Allemagne, deux définitions de l’emploi convenable sont prévues par les textes, l’une s’applique dans le cadre du dispositif d’assurance chômage, l’autre dans le cadre du dispositif d’assistance.
 
 <!-- p. 461 -->
-<!-- pied-page: 299 -->
 
 Pour les bénéficiaires de l’allocation d’assurance, parmi les emplois considérés comme convenables figure un contrat à durée déterminée, un contrat impliquant temporairement une séparation du ménage, ou n’entrant pas dans la catégorie des emplois pour lesquels l’intéressé a été formé.
 
@@ -13491,7 +13189,6 @@ Pour les bénéficiaires de l’allocation de solidarité, la notion d’emploi 
 Au Danemark, la notion législative de l’emploi convenable a été abandonnée en 2003. Néanmoins, certains critères sont prévus par voie d’instructions pour aider les agents du service public de l’emploi à déterminer quelles offres d’emploi proposer aux demandeurs d’emploi. Ces instructions demandent aux agents de tenir compte de la nature de l’emploi (le demandeur d’emploi doit accepter tout emploi qu’il est en mesure d’occuper ou tout emploi qu’il serait en mesure d’occuper après une formation de courte durée, si la formation requise lui est proposée) et du temps de trajet (qui doit être inférieur ou égal à 3 heures par jour en transports publics avant trois mois de chômage).
 
 <!-- p. 462 -->
-<!-- pied-page: 300 -->
 
 Le demandeur d’emploi ne peut être contraint d’accepter un emploi dont la rémunération serait inférieure au montant de ses allocations chômage.
 
@@ -13512,7 +13209,6 @@ De fait, le dispositif apparaît inopérant dans les faits avec des sanctions pa
 La modification de ce dispositif se traduit par une modification législative du code du travail, dans ses articles L. 5411-6 et suivants.
 
 <!-- p. 463 -->
-<!-- pied-page: 301 -->
 
 ###### 2.2. OBJECTIFS POURSUIVIS
 
@@ -13531,7 +13227,6 @@ Par ailleurs, entre le quatrième et le treizième mois d’indemnisation, la r�
 Enfin, la réalité du marché du travail n’est pas la même sur l’ensemble du territoire, et appliquer des critères d’ORE uniformes apparaît inéquitable. De même, l’ensemble des demandeurs d’emploi ne sont pas dans la même situation personnelle (mobilité, enfants à charges..). L’uniformité des critères apparait à cet égard également injuste.
 
 <!-- p. 464 -->
-<!-- pied-page: 302 -->
 
 Pour l’ensemble de ces raisons, il est envisagé de supprimer les délais d’évolution des critères de l’ORE. Le contenu de l’ORE, tel que prévu à l’article L. 5411-6-2 du code du travail, reste inchangé : l’ORE est constituée par « la nature et les caractéristiques de l’emploi ou des emplois recherchés, la zone géographique privilégiée et le salaire attendu, tels que mentionnés dans le PPAE ». L’ORE continuera d’être révisée à l’occasion de  l’actualisation du PPAE (article L. 5411-6-3 du code du travail) mais l’ensemble des dispositions relatives aux délais et aux critères automatiques et généraux d’évolution de l’ORE sont supprimées car peu opérationnelles. Ceci permettra également d’améliorer la relation de confiance entre le demandeur d’emploi et le conseiller pour faire évoluer, de façon personnalisée, les critères entrant dans le cadre de l’offre raisonnable d’emploi à travers une actualisation du PPAE.
 
@@ -13554,7 +13249,6 @@ La première option a été retenue. Elle correspond à la suppression des palie
 L’ORE reposera alors davantage sur les échanges éclairés et la relation de confiance entre le demandeur d’emploi et son conseiller référent avec pour principe que les critères retenus conjointement dans le projet personnalisé d’accès à l’emploi (PPAE) constitueront les critères de l’ORE. Les garanties relatives au niveau de salaire minimum et à la quotité de travail souhaitée sont conservées. La loi prévoit également une garantie sur la base du ainsi que le critère de compatibilité de l’offre raisonnable d’emploi avec les qualifications et les compétences professionnelles du demandeur d’emploi. La garantie liée aux qualifications et aux compétences professionnelles découle du PPAE et vise à encadrer davantage la définition de l’ORE et à protéger les droits de la personne dans le cadre de la relation de confiance entre le demandeur d’emploi et le conseiller référent.
 
 <!-- p. 465 -->
-<!-- pied-page: 303 -->
 
 Il convient de souligner qu’en cas de difficulté, la loi continue de prévoir (dispositions inchangées) :
 
@@ -13577,7 +13271,6 @@ La codétermination, entre le demandeur d’emploi et son conseiller référent,
 La suppression des conditions d’évolution mécaniques de l’offre raisonnable d’emploi (ORE) ainsi que le renforcement de la relation de confiance entre le demandeur d’emploi et son conseiller-référent impliquent un rôle plus soutenu des conseillers de Pôle emploi dans l’accompagnement des demandeurs d’emploi. Il leur appartiendra en effet de faire évoluer le projet professionnel des demandeurs d’emploi en fonction de la réalité du marché du travail et de leur situation individuelle. Leur capacité à faire « accepter » une modification du projet personnalisé d’accès à l’emploi (PPAE) intégrant une éventuelle baisse des prétentions salariales ou une distance plus lointaine sera importante dans la dynamique de recherche du demandeur d’emploi. Cela va se traduire par une confiance mutuelle beaucoup plus forte et un accompagnement plus personnalisé.
 
 <!-- p. 466 -->
-<!-- pied-page: 304 -->
 
 ###### 4.4. IMPACTS SUR LES PARTICULIERS
 
@@ -13602,14 +13295,12 @@ Les évolutions relatives à l’offre raisonnable d’emploi entreront en vigue
 Le présent article est applicable sur l’ensemble du territoire de la République française, y compris dans les départements et régions d’outre-mer ainsi que dans les collectivités d’outre-mer.
 
 <!-- p. 467 -->
-<!-- pied-page: 305 -->
 
 ###### Textes d’application 5.2.3.
 
 Les éventuelles adaptations nécessaires du code du seront définies par décret en Conseil d’État.
 
 <!-- p. 468 -->
-<!-- pied-page: 306 -->
 
 #### Article 36 - Dispositions relatives au transfert du contrôle de la recherche d’emploi et aux sanctions
 
@@ -13628,7 +13319,6 @@ Actuellement, 215 conseillers répartis dans 32 équipes sont dédiés au contr�
 [^109]: 109 Lois n° 2008-126 du 13 février 2008 relative à la réforme de l’organisation du service public de l’emploi et n° 2008-758 du 1er août 2008 relative aux droits et aux devoirs des demandeurs d’emploi. 110 Article L. 5426-1 du code du travail. 111 Articles L. 5426-2 et L. 5426-5 à 8 et L. 5426-9.
 
 <!-- p. 469 -->
-<!-- pied-page: 307 -->
 
 Au sein des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi (DIRECCTE), les moyens résiduels dévolus au contrôle de la recherche d’emploi s’élèvent uniquement à vingt-sept équivalents temps plein (ETP) répartis sur l’ensemble des départements. Les équipes affectées au contrôle de la recherche d’emploi et à la lutte contre la fraude aux allocations traitent en réalité quasi-exclusivement des sanctions liées aux signalements de fraude transmis par Pôle emploi113. Leur mission consiste principalement, après instruction des dossiers transmis par Pôle emploi, à mettre en œuvre la procédure contradictoire préalable à la sanction et à traiter les recours, le cas échéant.
 
@@ -13643,7 +13333,6 @@ Le Conseil constitutionnel a admis « qu'aucun principe ou valeur constitutionne
 [^112]: 112 Données issues de Pôle emploi. 113 Données issues de la Délégation générale à l'emploi et à la formation professionnelle. 114 Cour des comptes, Rapports publics annuels 2010 et 2014. 115 Conseil constitutionnel, Décision n° 89-260 DC du 28 juillet 1989.
 
 <!-- p. 470 -->
-<!-- pied-page: 308 -->
 
 En revanche, les principes constitutionnels applicables aux sanctions pénales s’appliquent également aux sanctions administratives et devront être respectés dans le cadre du transfert du pouvoir de sanction à Pôle emploi : il s’agit, pour les règles de fond, du principe de légalité des délits et des peines, du principe de non rétroactivité des lois répressives plus sévères et d’application immédiate des lois répressives plus douces, du principe de nécessité et de proportionnalité des sanctions, du principe de présomption d’innocence, du principe d’individualisation des peines, du principe de personnalité des peines et du principe d’égalité devant la loi.
 
@@ -13658,7 +13347,6 @@ En matière de cumul des sanctions, la pénalité administrative prévue par l�
 [^116]: 116 Conseil constitutionnel, Décision n° 2016-550 QPC du 1er juillet 2016. 117 Conseil constitutionnel, Décision n° 2016-572 QPC du 30 septembre 2016.
 
 <!-- p. 471 -->
-<!-- pied-page: 309 -->
 
 ###### 1.3. CADRE CONVENTIONNEL
 
@@ -13673,7 +13361,6 @@ Enfin, le principe non bis in idem est aussi consacré par l’article 4 du prot
 [^118]: 118 Conseil d’État, 3 décembre 1999, Didier, n° 207434 ; Conseil constitutionnel, Décision n° 2012-280 QPC du 12 octobre 2012. 119 Conseil d’État, 26 février 2003, Daveze, n° 237297. 120 Cour européenne des droits de l'homme, 21 février 1984, Oztürk c/ R.F.A., n° 8544/79.
 
 <!-- p. 472 -->
-<!-- pied-page: 310 -->
 
 La règle européenne non bis in idem ne trouve à s'appliquer, selon les réserves faites par la France en marge de ce protocole, que pour les infractions relevant en droit français de la compétence des tribunaux statuant en matière pénale (au sens du droit interne). La Cour européenne des droits de l’homme n’a pas déclaré invalide cette réserve, jusqu’à ce jour, mais a toutefois écarté la réserve émise par l’Italie et rédigée en termes identiques122.
 
@@ -13690,7 +13377,6 @@ Au Danemark, les demandeurs d’emploi indemnisés sont tenus d'accepter tout tr
 En Allemagne, l’obligation de recherche d’emploi pour le demandeur d’emploi est contrôlée par le conseiller du demandeur d’emploi. Il existe deux types d’abattement, en fonction du régime d’indemnisation du demandeur d’emploi : un abattement en durée pour les bénéficiaires de l’assurance chômage, c’est-à-dire des périodes d’interruption des droits (« Sperrzeit ») d’une semaine à douze semaines en fonction des manquements commis, et un 121 Cour européenne des droits de l'homme, 15 novembre 2016, A et B c/ Norvège, n° 24130/11. 122 Cour européenne des droits de l'homme, 4 mars 2014, Grande Stevens c/ Italie, n° 18640/10, 18647/10, 18663/10, 18668/10 et 18698/10. 123 Langenbucher, Kristine (2015), How demanding are eligibility criteria for unemployment benefits, quantitative indicators for OECD and EU countries, OECD Social, Employment and Migration Working Papers, n° 166. 124 DG Trésor, note, Trésor–Eco.
 
 <!-- p. 473 -->
-<!-- pied-page: 311 -->
 
 abattement en pourcentage du montant de leur allocation pour les bénéficiaires de l’assistance chômage dite Hartz-IV (équivalente du revenu de solidarité active).
 
@@ -13709,7 +13395,6 @@ Afin de transférer la compétence en matière de sanctions financières portant
 L’article L. 5426-2 du code du travail sera également modifié : il ne sera plus possible d’appliquer des sanctions de réduction du revenu du remplacement. La possibilité d’appliquer des sanctions de suppression du revenu de remplacement sera conservée.
 
 <!-- p. 474 -->
-<!-- pied-page: 312 -->
 
 ###### 2.2. OBJECTIFS POURSUIVIS
 
@@ -13722,7 +13407,6 @@ Par ailleurs, la suppression de la capacité de réduire le revenu du remplaceme
 Enfin, dans le cadre de la révision des motifs de sanction, la liste des motifs des sanctions doit être actualisée. Sur la base de cette liste actualisée, un décret en Conseil d’État viendra fixer le niveau des sanctions appliquées, l’objectif étant de déterminer une peine proportionnée au manquement du demandeur d’emploi. Cela devrait se traduire par la création d’un groupe de sanctions, en isolant le motif lié à l’absence à une convocation de Pôle emploi ou à un rendez-vous sollicité par le demandeur d’emploi auprès de Pôle emploi. Parmi les autres modifications qui seraient apportées, la création d’un niveau supplémentaire de manquement est envisagée (actuellement, il en existe deux : premier manquement et manquements répétés). Afin d’introduire plus de progressivité dans le nouveau dispositif, il est envisagé d’afficher trois niveaux : premier manquement, deuxième manquement et manquements répétés au-delà. Ces différents niveaux se traduisent par une graduation de la sanction et permettront au demandeur d’emploi d’adapter son comportement avant de subir des peines beaucoup plus lourdes.
 
 <!-- p. 475 -->
-<!-- pied-page: 313 -->
 
 ###### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -13751,7 +13435,6 @@ Pour la révision des motifs de sanction le choix s’est porté sur l’option 
 La révision des motifs de sanction se traduit par :
 
 <!-- p. 476 -->
-<!-- pied-page: 314 -->
 
 - la suppression des motifs concernant le refus de contrat d’apprentissage ou de professionnalisation, le refus d’action d’insertion ou de contrat aidé ;
 
@@ -13778,7 +13461,6 @@ La clarification des motifs de sanction et une application plus proportionnée d
 En outre, l’organisation simplifiée et plus efficace de l’application des sanctions devrait contribuer, en les rendant plus effectives, à inciter davantage encore les demandeurs d’emploi à suivre les recommandations qui leur sont faites dans le cadre de leur accompagnement.
 
 <!-- p. 477 -->
-<!-- pied-page: 315 -->
 
 ###### Impact sur les entreprises 4.2.2.
 
@@ -13803,7 +13485,6 @@ Ces mesures auront un impact sur les demandeurs d’emploi inscrits à Pôle emp
 La mesure donne lieu à consultation du Conseil national de l’emploi, de la formation et de l’orientation professionnelles.
 
 <!-- p. 478 -->
-<!-- pied-page: 316 -->
 
 ###### 5.2. MODALITÉS D’APPLICATION
 
@@ -13826,7 +13507,6 @@ Un décret en Conseil d’État déterminera la procédure contradictoire préal
 Ce décret précisera également la gradation des sanctions révisée dans une logique de souplesse, de proportionnalité par rapport à la gravité des manquements constatés et d’effectivité avec un effet d’incitation au retour à l’emploi : des sanctions pouvant être moins lourdes mais plus effectives et plus efficaces. Notamment, ce décret prévoira des sanctions plus légères pour le motif d’absence à convocation que pour celui d’insuffisance de recherche d’emploi, contrairement à la situation actuelle.
 
 <!-- p. 480 -->
-<!-- pied-page: 318 -->
 
 ##### CHAPITRE 4 – DISPOSITIONS OUTRE-MER
 
@@ -13847,7 +13527,6 @@ Suite à l’extension et à l’adaptation du code du travail de droit commun �
 Le présent article loi modifie l’article L. 5524-3 du code du travail afin de prévoir les mêmes modalités de cadrage des négociations de la convention assurance chômage mahoraise par l’État que celles qui seront instaurées pour les négociations assurance chômage de droit commun.
 
 <!-- p. 481 -->
-<!-- pied-page: 319 -->
 
 ###### 1.2. CADRE CONSTITUTIONNEL
 
@@ -13870,7 +13549,6 @@ La prise en compte du document de cadrage défini par l’État dans le cadre de
 Plusieurs évolutions du régime d’indemnisation chômage applicable à Mayotte peuvent ainsi être citées. La durée maximale d’indemnisation a été portée à 12 mois pour les demandeurs d’emploi âgés de moins de 50 ans, contre 7 mois dans l’accord national interprofessionnel (ANI) précédemment en vigueur (ANI du 26 octobre 2012 relatif à l’indemnisation du chômage à Mayotte). En France métropolitaine, la durée maximale d’indemnisation s’élève à 24 mois pour cette population. Parallèlement à l’augmentation de la durée maximale d’indemnisation, le taux de contribution employeur a été augmenté de 0,35 point chaque année depuis 2016 pour atteindre 2,80 % au 1er juillet 2018 (contre 1,75 % dans l’ANI du 26 octobre 2012). En France métropolitaine, le taux de la contribution employeur s’élève à 4,05 %.
 
 <!-- p. 482 -->
-<!-- pied-page: 320 -->
 
 ###### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -13897,7 +13575,6 @@ L’application du document de cadrage à Mayotte ne comporte pas d’impact sup
 L’application du document de cadrage à Mayotte ne comporte pas d’impact social supplémentaire à ceux identifiés pour le régime de droit commun.
 
 <!-- p. 483 -->
-<!-- pied-page: 321 -->
 
 ###### 5. CONSULTATION ET MODALITÉS D’APPLICATION
 
@@ -13920,7 +13597,6 @@ Cette disposition nouvelle s’applique au département d’outre-mer de Mayotte
 Un décret d’application devra être publié pour préciser les modalités de mise en œuvre du cadrage des négociations des accords d’assurance chômage par l’État.
 
 <!-- p. 484 -->
-<!-- pied-page: 322 -->
 
 ##### CHAPITRE 5 – DISPOSITIONS DIVERSES
 
@@ -13937,7 +13613,6 @@ Plusieurs dispositions du code de travail et du code de la sécurité sociale re
 La convention d’assurance chômage du 14 avril 2017 a adapté les règles d’indemnisation applicables aux seniors pour leur permettre d’acquérir les compétences requises par l’évolution du marché du travail et tenir compte du recul de l’âge de départ à la retraite. Ainsi, l’âge d’entrée dans la filière, aujourd’hui fixé à 50 ans, est relevé à 53 ans. Les demandeurs d’emploi âgés entre 50 et 52 ans bénéficient désormais d’une durée maximale d’indemnisation alignée sur la durée de droit commun, soit 24 mois. Pour les demandeurs d’emploi séniors âgés de 53 et 54 ans, la durée maximale d’indemnisation s’élève à 30 mois. Toutefois, la convention prévoit la possibilité d’allonger la durée d’indemnisation jusqu’à 36 mois lorsqu’ils ont suivi une formation. Ce critère n’étant pas expressément prévu par la loi, le projet de loi prévoit une disposition permettant d’adopter des durées d’indemnisation différentes entre demandeurs d’emploi en fonction de ce critère (le suivi d’une formation).
 
 <!-- p. 485 -->
-<!-- pied-page: 323 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -13966,7 +13641,6 @@ Les dispositions diverses du projet de loi visent à :
 L’option initialement adoptée lors des travaux relatifs à l’agrément de la convention d’assurance chômage de 2017 consistait à adapter la rédaction figurant dans le texte final du règlement général afin de prévoir que la durée d’indemnisation à laquelle le demandeur d’emploi pourrait prétendre dépendrait de sa durée totale d’activité pendant la période de référence, sachant qu’au sein de cette durée, la période allant au-delà de trente mois d’indemnisation ne serait activée en cas de formation suivie par le demandeur au cours de sa période d’indemnisation. En atténuant le lien entre la durée d’indemnisation et la condition de suivi d’une formation, la fragilité juridique du dispositif était réduite.
 
 <!-- p. 486 -->
-<!-- pied-page: 324 -->
 
 Une intervention législative est privilégiée pour sécuriser définitivement la légalité les règles conventionnelles applicables à la filière senior de l’assurance chômage.
 
@@ -13995,14 +13669,12 @@ Le département d’outre-mer de Mayotte bénéficie d’un régime d’assuranc
 [^125]: 125 Unédic, Impact de la convention d’assurance chômage 2017.
 
 <!-- p. 487 -->
-<!-- pied-page: 325 -->
 
 ###### Textes d’application 5.2.3.
 
 Un décret en Conseil d’État sera nécessaire.
 
 <!-- p. 488 -->
-<!-- pied-page: 326 -->
 
 ### TITRE 3 - DISPOSITIONS RELATIVES À L’EMPLOI
 
@@ -14027,7 +13699,6 @@ Elle fixe une obligation de résultat, pour le secteur privé et public, à tout
 Dans le secteur privé, si cet objectif n’est pas respecté, l’entreprise doit verser une contribution libératoire à un organisme créé à cet effet, l’association de gestion du fonds pour l’insertion professionnelle des personnes handicapées qui a pour fonction de collecter les contributions des entreprises qui ne remplissent pas leur obligation d’emploi. Le fonds est destiné à financer des actions visant à favoriser l’emploi des personnes handicapées : aides au recrutement, aides au maintien dans l’emploi, aides visant à compenser un handicap. Ces aides s’adressent aux personnes en situation de handicap comme aux employeurs. Elles peuvent être versées directement ou via des organismes spécialisés, financés par l’association de gestion du fonds pour l’insertion professionnelle des personnes handicapées. Ce fonds intervient en complémentarité avec les dispositifs de droit commun et/ou pour favoriser l’accessibilité à ces dispositifs : Pôle emploi dans le champ de l’insertion professionnelle et les services de santé-sécurité au travail dans le champ du maintien en emploi.
 
 <!-- p. 489 -->
-<!-- pied-page: 327 -->
 
 La loi n° 2005-102 du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées fait de l’insertion professionnelle des personnes handicapées une question sociétale. Elle introduit des changements qui ont amené les entreprises et les collectivités publiques à se réinterroger sur leur politique en matière d’emploi des personnes handicapées. Cette loi a permis de grandes avancées, notamment dans le domaine de l’obligation d’emploi d’au moins 6 % de travailleurs handicapés qui a été réaffirmée pour les entreprises d’au moins 20 salariées et renforcée par des sanctions financières de non-respect de cette obligation. Elle a transposé aux trois versants de la fonction publique ces principes en instituant notamment une contribution financière pour les employeurs publics n’atteignant pas la cible de 6 % de personnes en situation de handicap dans leur effectif. C’est dans ce contexte qu’a été créé le fonds pour l’insertion des personnes handicapées dans la fonction publique, sous forme d’établissement public à caractère administratif, afin d’assurer en particulier la gestion et l’utilisation des contributions collectées auprès des employeurs publics.
 
@@ -14044,7 +13715,6 @@ En application de l’article L. 5212-2 du code du travail, tout employeur (publ
 À défaut, l’employeur public ou privé qui ne satisfait pas à ses obligations s’acquitte, en application de l’article L. 5212-2 du code du travail, d’une contribution. Cette contribution est versée, s’il relève du secteur privé, à l’association de gestion du fonds pour l’insertion des personnes handicapées et, s’il relève du secteur public, au fonds pour l’insertion des personnes handicapées dans la fonction publique.
 
 <!-- p. 490 -->
-<!-- pied-page: 328 -->
 
 L’employeur transmet sa déclaration à l’association de gestion du fonds pour l’insertion des personnes handicapées au plus tard le 1er mars de l’année n+1  ou au fonds pour l’insertion des personnes handicapées dans la fonction publique au plus tard le 30 avril et doit verser sa contribution au plus tard à ces mêmes dates.
 
@@ -14065,7 +13735,6 @@ Les entreprises concernées sont celles du secteur privé, ainsi que les établi
 Dans les entreprises à établissements multiples, l'obligation d'emploi s'applique établissement par établissement, sous réserve que le chef d’établissement dispose du pouvoir de recrutement et de licenciement.
 
 <!-- p. 491 -->
-<!-- pied-page: 329 -->
 
 Selon les règles fixées à l’article L. 1111-2 du code du travail, le nombre de contrats à durée indéterminée est comptabilisé au 31 décembre. Ils ne sont pas comptabilisés s’ils ne sont plus dans l’entreprise au 31 décembre.
 
@@ -14100,7 +13769,6 @@ Les critères de calcul de la contribution au titre de l’année n sont les sui
 Ces différents calculent permettent de déterminer un nombre d’unités bénéficiaires employées directement ou indirectement par l’entreprise.
 
 <!-- p. 492 -->
-<!-- pied-page: 330 -->
 
 Si ce nombre est inférieur à l’effectif cible, l’employeur peut faire valoir :
 
@@ -14141,7 +13809,6 @@ En fonction des règles de détermination de l’effectif d’assujettissement, 
 3ème étape : mise en œuvre de l’obligation d’emploi
 
 <!-- p. 493 -->
-<!-- pied-page: 331 -->
 
 L’employeur déclare les modalités d’acquittement de son obligation et calcule s’il y satisfait. A défaut, il paiera une contribution à l’Agefiph.
 
@@ -14184,7 +13851,6 @@ Le coefficient de minoration, au titre des efforts consentis par l'employeur en 
 - Le pourcentage d’emploi exigeant des conditions d’aptitude particulière (ECAP) employés dont il indique le nombre et le code PCS (professions et catégories socioprofessionnelles) correspondant.
 
 <!-- p. 494 -->
-<!-- pied-page: 332 -->
 
 5ème étape : calcul de la contribution
 
@@ -14219,7 +13885,6 @@ L’entrepreneur déduit du montant de sa contribution des dépenses déductible
 13° Aux démarches précédant l'ouverture de la négociation collective en vue de la conclusion d'un accord mentionné à l'article L. 5212-8. Dès lors que ces démarches aboutissent à l'agrément d'un premier accord, ces dépenses sont imputées au titre de la déclaration obligatoire de l'emploi des travailleurs handicapés de l'année précédant la première année de l'agrément de l'accord.
 
 <!-- p. 495 -->
-<!-- pied-page: 333 -->
 
 ###### Règles spécifiques au secteur public 1.1.3.
 
@@ -14250,7 +13915,6 @@ Lorsque le taux d’emploi de travailleurs handicapés (taux d’emploi direct) 
 Ce nombre initial d’unités manquantes peut être diminué d’un nombre d’unités déductibles, dont le nombre est déterminé par le montant des dépenses éligibles à ce titre au vu des dispositions du code du travail et de l’article 6 du décret n° 2006-501 du 3 mai 2006 relatif au fonds pour l'insertion des personnes handicapées dans la fonction publique. Le nombre d’unités déductibles est plafonné à la moitié du nombre légal de bénéficiaires qui devraient être rémunéré par l’employeur.
 
 <!-- p. 496 -->
-<!-- pied-page: 334 -->
 
 ###### 5ème étape : Calcul de la contribution avant réduction et détermination du nombre d’unités manquantes après déduction
 
@@ -14281,7 +13945,6 @@ Encadré - chiffres clé de l’obligation d’emploi dans le secteur prive
 [^126]: 126 Note DARES n°071 de septembre 2017.
 
 <!-- p. 497 -->
-<!-- pied-page: 335 -->
 
 11 500 établissements, soit 11 % du total des établissements assujettis, sont couverts par un accord agrée (pas d’évolution).
 
@@ -14320,7 +13983,6 @@ Le recours aux accords agréés varie également selon les secteurs : les établ
 Différents facteurs participent du choix de réponse des établissements à l’obligation d'emploi des travailleurs handicapés : taille de l’établissement, secteur d’activité, présence ou non d’un accord, stratégies propres à l’établissement,  plus ou moins grande maîtrise de la loi, politique des ressources humaines proche de l’entreprise.
 
 <!-- p. 498 -->
-<!-- pied-page: 336 -->
 
 Une étude de la DARES127 en date de septembre 2016, fondée sur 23 monographies d’établissements, permet d’éclairer les logiques d’action des entreprises par rapport à l’obligation d’emploi des travailleurs handicapés.
 
@@ -14337,7 +13999,6 @@ L’analyse de la direction de l’animation de la recherche, des études et des
 [^127]: 127 Étude DARES « Entreprises et Handicap : les modalités de mise en œuvre de l’OEHT », septembre 2016.
 
 <!-- p. 499 -->
-<!-- pied-page: 337 -->
 
 Ainsi l’obligation d’emploi des travailleurs handicapés apparait largement incitative pour accroître le taux d’emploi. Elle s’avère toutefois, à elle seule, peu pertinente pour les entreprises qui atteignent ce niveau sans stratégie globale, notamment si leurs salariés développent un handicap d’origine professionnelle en cours de carrière. Elle ne s’accompagne pas nécessairement d’une politique de prévention des handicaps, de recrutement ou d’insertion des travailleurs handicapés. »
 
@@ -14364,7 +14025,6 @@ En dépit d’évolutions positives, trente ans après la loi n° 87-517 du 10 j
 En 2016, 36 % des personnes reconnues handicapées sont en emploi contre 64 % dans l’ensemble de la population et 18 % des personnes reconnues handicapées sont au chômage, contre 10 % de l’ensemble de la population. Les personnes handicapées ont trois fois moins de chances d’être en emploi et deux fois plus de chances d’être au chômage que les personnes non handicapées ayant les mêmes caractéristiques. Leurs périodes de chômage sont plus longues. La part des personnes handicapées en recherche d’emploi depuis au moins un an atteint 63 % (contre 45 % pour l’ensemble des chômeurs). Le taux de retour à l’emploi des travailleurs handicapés ne représente que 44 % de celui des autres demandeurs d’emploi. En comparant les taux de chômage par âge et niveau de qualification, ce sont les travailleurs reconnus handicapés les plus âgés qui sont le plus pénalisés.
 
 <!-- p. 500 -->
-<!-- pied-page: 338 -->
 
 Il s’agit donc de changer d’échelle et de revisiter l’ensemble des outils de la politique d’emploi des personnes en situation de handicap.
 
@@ -14389,7 +14049,6 @@ En effet, le processus de gestion actuelle de la déclaration obligatoire d’em
 Les recettes cumulées du fonds pour l'insertion des personnes handicapées dans la fonction publique et de l’association de gestion du fonds pour l’insertion professionnelle des personnes handicapées ont atteint leur point haut en 2007. Elles diminuent depuis 2010, année du début de la baisse des recettes pour le fonds pour l'insertion des personnes handicapées dans la fonction publique : elles ont ainsi diminué de 233 M€ entre 2010 et 2016. En moyenne, les contributions ont baissé de 39 M€ par an depuis 2010, 25 M€ pour l’association de gestion du fonds pour l’insertion professionnelle des personnes handicapées et 13 M€ pour le fonds pour l'insertion des personnes handicapées dans la fonction publique.
 
 <!-- p. 501 -->
-<!-- pied-page: 339 -->
 
 ###### Collecte des deux fonds depuis 2004* (en M€) :
 
@@ -14410,7 +14069,6 @@ L’ambition du Gouvernement est donc de redonner à l’obligation d’emploi d
 Les principes retenus pour la redéfinition du dispositif d’obligation d’emploi des travailleurs handicapés sont relatifs au maintien d’une obligation d’emploi, à l’évolution des règles de calcul et des modalités de déclaration de l’obligation d’emploi de travailleurs handicapés.
 
 <!-- p. 502 -->
-<!-- pied-page: 340 -->
 
 ###### Le maintien d’une obligation d’emploi, assortie d’une contribution 2.2.1. libératoire
 
@@ -14429,7 +14087,6 @@ Il convient donc de rechercher un mode de calcul de l’obligation d’emploi de
 Ainsi, dans le secteur privé, il existe aujourd’hui 13 motifs de déduction. En 2013, 5 % des établissements ayant des unités bénéficiaires manquantes déclarent des dépenses déductibles. Les dépenses les plus déclarées concernant le partenariat avec des organismes œuvrant pour l’insertion sociale et professionnelle des personnes handicapées (36 %), la formation et la 128 Rapport IGAS-IGF n° 2017-M-044 et n° 2017-083 de décembre 2017.
 
 <!-- p. 503 -->
-<!-- pied-page: 341 -->
 
 sensibilisation des salariés de l’entreprise au handicap (21 %) et la mise en œuvre de moyens pour le maintien dans l’emploi (13 %). En 2016, les déductions concernaient seulement 3 300 entreprises environ pour un montant cumulé de plus de 14 M€.
 
@@ -14448,7 +14105,6 @@ Concernant le secteur privé, il est prévu que les nouvelles règles de l’obl
 [^129]: 129 DARES, l’obligation d’emploi des travailleurs handicapés, comment les établissements s’en acquittent-ils ?, novembre 2016.
 
 <!-- p. 504 -->
-<!-- pied-page: 342 -->
 
 Les entreprises et les employeurs publics disposeront ainsi d’un délai utile pour développer une stratégie de ressources humaines permettant de se rapprocher de l’objectif fixé à travers le recrutement et le maintien en emploi de travailleurs handicapés.
 
@@ -14479,7 +14135,6 @@ Afin de conforter l’emploi direct des travailleurs handicapés dans le secteur
 Pour autant la volonté de ne pas déséquilibrer le secteur des établissements ou services d’aide par le travail, des entreprises adaptées et des travailleurs handicapés indépendants, fortement encouragé par le décompte actuel des achats qui leur sont faits au titre de l’emploi indirect des travailleurs handicapés conduira à recherche un mode de valorisation rénové, strictement neutre pour ce secteur. Ces modalités seront précisées dans un décret en Conseil d’État (abrogation de l’article L. 5212-6 du code du travail pour le secteur privé et de l’article L. 323-8 du code du travail pour le secteur public - insertion d’un article L. 5212-10-1 dans le code du travail et modification de l’article L. 323-2 du code du travail).
 
 <!-- p. 505 -->
-<!-- pied-page: 343 -->
 
 2) Une redéfinition des dépenses réalisées par l’employeur pouvant être déduites du montant de sa contribution : afin d’éviter tout effet d’aubaine, il paraît nécessaire de limiter ces dépenses déductibles aux dépenses destinées à favoriser l’accueil, l’insertion ou le maintien dans l’emploi des travailleurs handicapés qui n’ i incombent pas déjà à l’employeur en application d’une disposition législative ou réglementaire. Ces dépenses, et les conditions dans lesquelles elles peuvent être déduites du montant de la contribution, seront déterminées par décret (modification de l’article L. 5212-11 du code du travail pour le secteur privé et de l’article L. 323-8-6-1 du code du travail pour le secteur public).
 
@@ -14504,7 +14159,6 @@ La présente disposition conduira à une simplification des normes attachées à
 - la modification de la rédaction des articles L. 5212-2, L. 5212-5, L. 5212-9, L. 5212-11, L. 323-2 et L. 323-8-6-1 du code du travail ;
 
 <!-- p. 506 -->
-<!-- pied-page: 344 -->
 
 - l’abrogation des articles L. 5212-6 et L. 323-8 du code du travail ;
 
@@ -14535,7 +14189,6 @@ a) Pour le secteur privé
 Les mesures proposées pourraient avoir un impact sur le montant de la contribution versée par les employeurs et donc sur le budget de l’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées, et ce pour plusieurs raisons :
 
 <!-- p. 507 -->
-<!-- pied-page: 345 -->
 
 - la modification du comportement des entreprises, l’un des objectifs étant de les inciter à recruter davantage de travailleurs handicapés ;
 
@@ -14568,7 +14221,6 @@ Aujourd’hui, en application de l’article 208 de la loi de finances pour 2011
 Deux modalités de déclaration sont proposées aux établissements :
 
 <!-- p. 508 -->
-<!-- pied-page: 346 -->
 
 - le renseignement et la transmission d’un Cerfa papier à l’Association de gestion du fonds pour l’insertion professionnelle des personnes handicapées ;
 
@@ -14601,7 +14253,6 @@ Du point de vue des pouvoirs publics, les avantages attendus de l’accomplissem
 - une simplification des démarches pour les entreprises, avec la mise en place d’un « guichet unique de déclaration » ;
 
 <!-- p. 509 -->
-<!-- pied-page: 347 -->
 
 - une espérance de meilleur recouvrement du fait de l’amélioration des contrôles, le recours à la déclaration sociale nominative permettant de fiabiliser les données ;
 
@@ -14630,7 +14281,6 @@ Ces mesures ont pour objectif de faire diminuer le taux de chômage des travaill
 Une concertation sur la réforme des politiques d’emploi des travailleurs handicapés a été lancée le 18 février dernier par le ministre de l’économie et des finances Bruno LE MAIRE, le ministre du travail Muriel PENICAUD, la secrétaire d’État aux personnes handicapées Sophie CLUZEL et le secrétaire d’État auprès du ministre de l’action et des comptes publics Olivier DUSSOPT. L’objectif est d’engager une refondation globale de la politique de l’emploi des personnes en situation de handicap et de ses outils, en partant de leurs besoins et de ceux de leurs employeurs, pour sortir d’une politique aujourd’hui cloisonnée, complexe et non harmonisée entre secteur public et secteur privé.
 
 <!-- p. 510 -->
-<!-- pied-page: 348 -->
 
 Cette concertation associe les partenaires sociaux et les associations représentant les personnes en situation de handicap et porte sur deux chantiers :
 
@@ -14659,7 +14309,6 @@ Dans le secteur public, une concertation sur l’insertion professionnelle et le
 Sont consultés :
 
 <!-- p. 511 -->
-<!-- pied-page: 349 -->
 
 - le Conseil national de l’emploi, de la formation et de l’orientation professionnelles (CNEFOP), au titre de l’article L. 6123-1 du code du travail ;
 
@@ -14692,7 +14341,6 @@ Il est prévu cinq textes d’application :
 - deux décrets, un pour le secteur privé et un pour le secteur public, définissant la nature des dépenses supportées directement par l'entreprise et destinées à favoriser l’accueil, l’insertion ou le maintien dans l’emploi des travailleurs handicapés qui ne lui incombent pas en application d’une disposition législative ou réglementaire, et les conditions dans lesquelles celles-ci peuvent être déduites du montant de la contribution.
 
 <!-- p. 513 -->
-<!-- pied-page: 351 -->
 
 #### Article 43 - Renforcement du cadre d’intervention des entreprises adaptées
 
@@ -14709,7 +14357,6 @@ Les entreprises adaptées constituent une voie médiane132 au service de l’ins
 [^130]: 130 Article 21 de la loi n° 57-1223 du 23 novembre 1957 sur le reclassement professionnel des travailleurs handicapés. 131 Données issues de l’agence de services de paiement (ASP-extranet) au 6 mars 2018 et enquêtes ciblées auprès de trois DIRECCTE par la délégation générale à l’emploi et à la formation (DGEFP). 132 Expression issue du rapport Sénat, n° 210, tome 1, Blanc, Paul février 2004, p. 137.
 
 <!-- p. 514 -->
-<!-- pied-page: 352 -->
 
 Les entreprises adaptées ont une obligation d’employer au sein de leurs effectifs de production au moins 80 % de travailleurs reconnus handicapés par la Commission des droits et de l'autonomie des personnes handicapées (CDAPH), ayant une orientation « marché du travail », et doivent leur proposer un accompagnement social et professionnel spécifique133, contrairement aux travailleurs handicapés employés en entreprise « classique » au titre de l’obligation d’emploi des travailleurs handicapés (OETH).
 
@@ -14730,7 +14377,6 @@ Ces entreprises concluent alors un contrat d’objectifs triennal avec l’État
 En l’état de la législation applicable et des crédits inscrits en loi de finances pour l’année 2018, l’aide au poste s’élève à 14 385 € par équivalent temps plein (au taux du SMIC au 1er 133 Sans se confondre avec un accompagnement médico-social permanent caractéristique des établissements et services d’aide au travail (ESAT). 134 Code du travail, articles L. 5213-19 et D. 5213-77.
 
 <!-- p. 515 -->
-<!-- pied-page: 353 -->
 
 janvier 2018) et le niveau moyen de subvention spécifique à 1 380 € par équivalent temps plein (ETP) soit un montant unitaire agrégé de 15 765 € par équivalent temps plein (temps de travail annuel de 1 607 heures).
 
@@ -14751,7 +14397,6 @@ Les entreprises privées et le secteur public peuvent remplir partiellement leur
 [^135]: 135 Créé par l’article 59 de la loi n° 2014-856 du 31 juillet relative à l’économie sociale et solidaire.
 
 <!-- p. 516 -->
-<!-- pied-page: 354 -->
 
 - 59 % des entreprises adaptées déclarent réaliser de la sous-traitance et en retirer en moyenne 37 % de leur chiffre d’affaires ;
 
@@ -14770,7 +14415,6 @@ De plus, les acheteurs publics peuvent faire de l’insertion professionnelle un
 [^136]: 136 IGF/IGAS, Les entreprises adaptées, septembre 2016 ; Voir également IGF/IGAS, Le mode de financement de l’insertion professionnelle des travailleurs handicapés, décembre 2017. 137 La mise à disposition est encadrée par les articles D. 5213-81 à D. 5213-86 du code du travail. 138 Observatoire économique de l’achat public, données issue du recensement 2013 des marchés publics assemblée plénière, novembre 2014.
 
 <!-- p. 517 -->
-<!-- pied-page: 355 -->
 
 ###### Le financement direct en progression entre 2011 et 2018 1.1.3.
 
@@ -14781,7 +14425,6 @@ Le soutien de l’État aux entreprises adaptées s’est traduit par une dynami
 [^139]: 139 Les 3000 aides au poste supplémentaires prévues au Pacte pour l’emploi ont été créées entre 2012 et 2016.
 
 <!-- p. 518 -->
-<!-- pied-page: 356 -->
 
 ###### 1.2. UN OUTIL AU SERVICE DE L’INSERTION PROFESSIONNELLE DES PERSONNES
 
@@ -14800,7 +14443,6 @@ Leurs performances économiques sont par ailleurs hétérogènes (positionnement
 [^140]: 140 IGF/IGAS, Les entreprises adaptées, septembre 2016.
 
 <!-- p. 519 -->
-<!-- pied-page: 357 -->
 
 Enfin, la mission souligne un mouvement de diversification essentiellement porté par les nouvelles entreprises adaptées conventionnées dans le secteur tertiaire et les services aux entreprises :
 
@@ -14821,7 +14463,6 @@ L’État entend regarder le dispositif des entreprises adaptées à la fois com
 [^141]: 141 L’échantillon comprend 194 entreprises adaptées associatives et 166 entreprises adaptées sous forme commerciale, soit 54 % d’entreprises adaptées associatives et 46 % d’entreprises adaptées commerciales. 142 L’excédent brut d’exploitation (EBE) exprime la capacité d’une entreprise à générer des ressources de trésorerie du seul fait de son exploitation, c’est-à-dire sans tenir compte de sa politique de financement, ni de sa politique d’amortissement, ni des événements exceptionnels. L’EBE permet de porter un jugement sur l’activité d’une entreprise en analysant la performance de ses activités opérationnelles.
 
 <!-- p. 520 -->
-<!-- pied-page: 358 -->
 
 Or, la performance sociale des entreprises adaptées est contrastée faute d’un encadrement clair des missions d’accompagnement socioprofessionnel et d’indicateurs associés. Le secteur adapté pris globalement présente des fragilités économiques.
 
@@ -14856,7 +14497,6 @@ Les dispositions de cet article s’organisent autour de trois principes :
 -positionner l’entreprise adaptée comme acteur économique concourant au développement des territoires.
 
 <!-- p. 521 -->
-<!-- pied-page: 359 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -14891,7 +14531,6 @@ Les bénéfices suivants sont attendus au profit des entreprises adaptées :
 Bien que les entreprises adaptées soient des acteurs économiques ancrés dans les territoires et contribuent à leur développement par la création d’activités économiques, les dispositions du présent article du projet de loi ne créent aucune obligation à la charge des collectivités territoriales.
 
 <!-- p. 522 -->
-<!-- pied-page: 360 -->
 
 Si les dispositions de l’article n’interdisent pas aux collectivités territoriales dans le périmètre de leurs compétences de déployer des interventions en faveur des entreprises adaptées, celles-ci seraient décidées dans l’exercice de leur libre administration. Ces interventions volontaires des collectivités n’appellent pas de mesure d’impact.
 
@@ -14908,7 +14547,6 @@ La gestion des contrats d’objectif triennaux (première demande, suivi d’ex�
 En premier lieu, les dispositions du présent article sont exclusivement conçues pour favoriser l’accès ou la conservation d’un emploi aux travailleurs handicapés « sans emploi ou en risque de perte d’emploi ». La nouvelle rédaction notamment de l’article L. 5213-13-1 du code du travail doit permettre un recentrage des recrutements des entreprises adaptées sur les travailleurs handicapés présentant les caractéristiques d’éloignement voire d’exclusion du marché du travail en raison des conséquences de leur handicap.
 
 <!-- p. 523 -->
-<!-- pied-page: 361 -->
 
 En second lieu, les dispositions visant à reconnaitre aux entreprises adaptées une contribution au développement des territoires notamment par la création d’activités économiques, ouvrent la perspective d’une nouvelle perception des travailleurs handicapés comme une ressource et source de transformation des organisations de travail et de production pour devenir des environnements apprenants et d’acquisition de compétences en situation de travail.
 
@@ -14929,7 +14567,6 @@ Le rapport de l’Inspection générale des finances et de l’Inspection géné
 [^143]: 143 IGF/IGAS, Les entreprises adaptées, septembre 2016.
 
 <!-- p. 524 -->
-<!-- pied-page: 362 -->
 
 De manière générale, la part des travailleurs handicapés dans l’ensemble des entrées en contrats d’alternance reste marginale : moins de 1 % en 2014 (0,98 % pour l’apprentissage et 1,53 % pour les contrats de professionnalisation)144.
 
@@ -14952,7 +14589,6 @@ Selon les hypothèses retenues par la mission des inspections148 :
 [^144]: 144 Données issues de la DARES (V. à cet effet, DARES, Synthèse.stat’, Emploi et chômage des personnes handicapées, n° 17, novembre 2015). 145 IGF/IGAS, Les entreprises adaptées, septembre 2016. Ce taux de sortie est calculé en analysant les montants alloués par les DIRECCTE au titre du critère « valorisation de la mobilité externe » de la subvention spécifique (4 600 € par ETP). 146 Aide au poste et subvention spécifique. 147 Aide au logement, prime d’activité, allocation aux adultes handicapés et complément de ressources. 148 Personne handicapée qui vit seule, sans enfant, résidant en zone 2 (agglomération de plus 100 000 habitants) et qui loue un appartement non meublé dont le loyer mensuel est de 500 €.
 
 <!-- p. 525 -->
-<!-- pied-page: 363 -->
 
 ###### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -14973,12 +14609,10 @@ Les dispositions de cet article entreront en vigueur au 1er janvier 2019.
 Le présent article de loi s’applique sur l’ensemble du territoire, dans les départements d’outre-mer (y compris Mayotte pour lequel le code du travail est désormais applicable depuis le 1er janvier 2018), à Saint-Barthélemy, Saint-Martin et à Saint-Pierre-et-Miquelon, collectivités soumises au principe de l’identité législative posé par l’article 73 de la Constitution. Ces collectivités bénéficieront dès lors de l’application du présent projet de loi dans les mêmes conditions qu’en métropole.
 
 <!-- p. 526 -->
-<!-- pied-page: 364 -->
 
 Le présent article ne s’applique pas en Nouvelle-Calédonie, en Polynésie française, à Wallis-et-Futuna, ainsi que aux terres australes et antarctiques françaises.
 
 <!-- p. 527 -->
-<!-- pied-page: 365 -->
 
 #### Article 44 - Accessibilité des services de communication au public en ligne des organismes du secteur public
 
@@ -14995,7 +14629,6 @@ Depuis 2005, il est précisé que « les recommandations internationales pour l'
 L’entrée en vigueur de l’obligation d’accessibilité a été fixée, respectivement, à deux et trois ans après la publication du décret de 2009, pour l’État et les établissements publics qui en dépendent et pour les collectivités territoriales et leurs établissements. Un délai de dix-huit mois est accordé pour faire la mise à jour vers toute nouvelle version du RGAA à compter de sa publication officielle.
 
 <!-- p. 528 -->
-<!-- pied-page: 366 -->
 
 Conformément à ce dispositif, le contrôle de conformité des sites internet au référentiel d’accessibilité se fait sur la base d’une déclaration en ligne des services publics. Depuis 2016, outre la déclaration, est prévue la publication d’un schéma pluriannuel de mise en accessibilité (trois ans) et d’une mention sur l’accessibilité à afficher sur la page d’accueil. Des sanctions sont prévues pour les sites non-conformes. Le décret d’application de l’article 106 de la loi n° 2016-1321 du 7 octobre 2016 n’a pas encore été publié : il doit permettre également d’opérer le reste de la transposition.
 
@@ -15012,7 +14645,6 @@ Elle précise que cette action doit consister en des « aménagements raisonnabl
 [^149]: 149 Voir infra Cadre conventionnel.
 
 <!-- p. 529 -->
-<!-- pied-page: 367 -->
 
 ###### raisonnablement impossible à un organisme du secteur public de rendre un contenu totalement accessible. ».
 
@@ -15041,7 +14673,6 @@ Le présent article du projet de loi étend le champ de l’obligation d’acces
 Pour reprendre strictement le champ prévu par la directive, il convient cependant de faire des modifications au regard de l’ordonnance n° 2015-899.
 
 <!-- p. 530 -->
-<!-- pied-page: 368 -->
 
 En effet, la définition d’organisme du secteur public, telle qu’elle ressort de la directive 2014/24/UE du 26 février 2014 et qui figure dans l’ordonnance n° 2015-899, ne couvre pas les associations « qui ont été créées pour satisfaire spécifiquement des besoins d'intérêt général ayant un caractère autre qu’industriel ou commercial » mais tous les organismes constitués « en vue de réaliser certaines activités en commun ».
 
@@ -15058,7 +14689,6 @@ Pour mémoire, la définition d’organismes du secteur public issue de la direc
 En introduisant en 2016 dans le champ de l’obligation d’accessibilité, tous les organismes délégataires d’une mission de service public, la loi n° 2016-1321 avait déjà élargi fortement le champ des tributaires de cette obligation.
 
 <!-- p. 531 -->
-<!-- pied-page: 369 -->
 
 Parmi les « nouveaux entrants » dans le champ d’application de l’article 47 de la loi n° 2005-102 du 11 février 2005, non couverts jusqu’à maintenant, on dénombre :
 
@@ -15079,7 +14709,6 @@ En second lieu, il supprime la référence aux recommandations internationales, 
 Or, la directive dans son article 6 inscrit une présomption de conformité pour le contenu des sites internet et des applications mobiles conformes à des normes harmonisées dont les références seront publiées au Journal officiel de l’Union européenne. À ce stade, cette publication n’a pas eu lieu, si bien que, comme le prescrit la directive, le niveau d'accessibilité doit être équivalent à celui garanti par la norme européenne EN 301 549 V1.1.2 (2015-04). Dans ce cadre, les normes de référence pour le secteur public français doivent évoluer : ce sont désormais ces normes européennes (quand bien même concrètement ces normes seront, d’après les annonces de la Commission européenne, compatibles avec les WCAG 2.0). La présomption liée aux normes européennes a vocation à apparaître dans le décret prévu au IV de l’article et les références précises figureront dans le référentiel fixé par arrêté (qui sera prévu dans le décret, comme c’est le cas dans le cadre du décret de 2009).
 
 <!-- p. 532 -->
-<!-- pied-page: 370 -->
 
 Enfin, le présent article modifie à la marge les matières dévolues au décret d’application.
 
@@ -15098,7 +14727,6 @@ Pour mémoire, l’objet de la directive est de constituer un marché unique de 
 Il s’agit d’une obligation de transposition d’une directive européenne. On peut cependant souligner que le Gouvernement fait le choix d’opérer une transposition a minima et de maintenir donc les équilibres trouvés par ailleurs en 2016.
 
 <!-- p. 533 -->
-<!-- pied-page: 371 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -15123,7 +14751,6 @@ Cette mesure a un impact marginal sur les organismes entrant d’ores et déjà 
 S’agissant des charges de mise en conformité des « nouveaux entrants » dans le champ d’application de l’article 47, l’obligation d’accessibilité s’applique sous réserve d’une charge disproportionnée pour l’organisme en question, celle-ci devant être régulièrement réexaminée, ce qui devrait permettre de limiter les situations de transition brutale problématiques. En outre, pour ces mêmes organismes, une entrée en vigueur progressive est prévue par la voie du décret d’application.
 
 <!-- p. 534 -->
-<!-- pied-page: 372 -->
 
 ###### 4.4. IMPACTS SUR LES COLLECTIVITÉS TERRITORIALES
 
@@ -15144,7 +14771,6 @@ Le Conseil national d’évaluation des normes (CNEN) a été consulté au titre
 Le Gouvernement prévoit de prendre, afin d’assurer l’application de l’article, un décret en Conseil d’État permettant de modifier le décret n° 2009-546 du 14 mai 2009 pris en application de l'article 47 de la loi n° 2005-102 du 11 février 2005 (décret en Conseil d’État qui doit également être modifié dans le cadre de l’application de la loi n° 2016-1321 du 7 octobre 2016 pour une République numérique).
 
 <!-- p. 535 -->
-<!-- pied-page: 373 -->
 
 #### Article 45 - Amélioration de la disponibilité de documents adaptés
 
@@ -15163,7 +14789,6 @@ Dans le domaine de l’édition (livres, partitions musicales, presse), l’exce
 Le dispositif de l’exception handicap n’a toutefois été mis en œuvre que quelques années plus tard, les dispositions réglementaires d’application ayant été prises, s’agissant du dispositif général, par le décret n° 2008-1391 du 19 décembre 2008, et, s’agissant du dispositif particulier relatif au dépôt des fichiers numériques, par le décret n° 2009-131 du 6 février 2009 qui désigne la Bibliothèque nationale de France comme organisme dépositaire de ces fichiers. En pratique, le dispositif n’est pleinement opérationnel que depuis juin 2010, date de l’ouverture de la plate-forme « PLATON » de la Bibliothèque nationale de France, sur laquelle les fichiers numériques des œuvres déposés par les éditeurs peuvent être téléchargés par les organismes agréés afin d'être adaptés dans différents formats accessibles (la lecture en braille ou en très gros caractères écoute en synthèse vocale).
 
 <!-- p. 536 -->
-<!-- pied-page: 374 -->
 
 La ministre de la culture et de la communication a souhaité disposer d’un bilan de la mise en œuvre de ce dispositif et d’une analyse des besoins non couverts dans le cadre juridique actuel, ainsi que de propositions permettant d’améliorer le dispositif.
 
@@ -15186,7 +14811,6 @@ Le traité de l’Organisation mondiale de la propriété intellectuelle du 27 j
 Le traité établit un ensemble de règles internationales qui garantissent l’existence, au niveau national, de limitations ou d’exceptions au droit d’auteur en faveur des aveugles, des déficients visuels et des personnes ayant d’autres difficultés de lecture des textes imprimés, et qui permettent l’échange transfrontière des exemplaires en format accessible d’œuvres publiées qui ont été réalisés en application d’une limitation ou d’une exception au droit d’auteur sur le territoire d'un État partie au traité.
 
 <!-- p. 537 -->
-<!-- pied-page: 375 -->
 
 Le traité exige ainsi des Parties contractantes qu’elles autorisent, dans certaines conditions, l’importation et l’exportation d'exemplaires en format accessible. En ce qui concerne l’importation, lorsqu’un exemplaire en format accessible peut être réalisé conformément à la législation nationale, un exemplaire peut aussi être importé sans l'autorisation du titulaire du droit. Pour ce qui est de l'exportation, les exemplaires en format accessible réalisés en vertu d'une limitation, d'une exception ou d'une autre disposition législative peuvent être distribués ou mis à la disposition d'une personne bénéficiaire ou d'une entité autorisée dans une autre partie contractante par une entité autorisée. Cette limitation ou exception impose que les œuvres soient utilisées exclusivement par les personnes bénéficiaires.
 
@@ -15197,7 +14821,6 @@ Le règlement (UE) 2017/1563 du Parlement européen et du Conseil du 13 septembr
 La directive (UE) 2017/1564 du Parlement européen et du Conseil du 13 septembre 2017 sur certaines utilisations autorisées de certaines œuvres et d'autres objets protégés par le droit d'auteur et les droits voisins en faveur des aveugles, des déficients visuels et des personnes ayant d'autres difficultés de lecture des textes imprimés et modifiant la directive 2001/29/CE sur l'harmonisation de certains aspects du droit d'auteur et des droits voisins dans la société de l'information : la directive met en œuvre, de manière harmonisée, les obligations qui incombent à l'Union au titre du traité de Marrakech afin que les mesures correspondantes soient appliquées de façon cohérente dans l'ensemble du marché intérieur. La directive consacre donc une exception obligatoire aux droits qui sont harmonisés par le droit de l'Union et qui sont pertinents pour les utilisations et les œuvres régies par le traité de Marrakech. Elle vise, par ailleurs, à garantir que les exemplaires en format accessible réalisés dans un État membre puissent être disponibles dans tous les États membres, afin d'en assurer une plus grande disponibilité dans l'ensemble du marché intérieur.
 
 <!-- p. 538 -->
-<!-- pied-page: 376 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -15226,7 +14849,6 @@ Les options sont précisément arrêtées par le traité de Marrakech et la dire
 Le traité de Marrakech maintient néanmoins la possibilité de définir, en partie, les conditions dans lesquelles une entité peut être qualifiée d’« entité autorisée » au sens du traité et procéder à des adaptations d’œuvres et à des échanges transfrontières de formats adaptés.
 
 <!-- p. 539 -->
-<!-- pied-page: 377 -->
 
 Le guide de l’Organisation mondiale de la propriété intellectuelle « Principales dispositions et avantages du traité de Marrakech » de 2016 précise en effet que « le Traité de Marrakech n’exige pas d’une organisation qu’elle accomplisse des formalités ou qu’elle suive une procédure particulière pour être reconnue en tant qu’« entité autorisée ». Cependant, le traité n’interdit pas de telles mesures et donne par conséquent aux États membres une certaine marge de manœuvre quant aux procédures pouvant être prévues à l’échelle national ».
 
@@ -15249,7 +14871,6 @@ Le présent article du projet de loi modifie le 7° de l’article L. 122-5 du c
 [^150]: 150 Voir, notamment, la mise en place de mesures appropriées pour prévenir la reproduction, la distribution, la communication au public ou la mise à disposition du public non autorisées d'exemplaires en format accessible et garantir le respect plein et entier des règles applicables au traitement des données à caractère personnel.
 
 <!-- p. 540 -->
-<!-- pied-page: 378 -->
 
 Il modifie également l’article L. 122-5-1 du code de la propriété intellectuelle pour encadrer les échanges transfrontières des documents adaptés au sein de l’Union européenne
 
@@ -15276,7 +14897,6 @@ Le paysage des structures adaptatrices est largement dominé par la présence d'
 La possibilité d’échanger des fichiers adaptés au sein de l’Union européenne va alléger la charge de travail de ces structures, permettre d’accroître le nombre d’œuvres adaptées et contribuer à rationaliser le travail d'adaptation des structures.
 
 <!-- p. 541 -->
-<!-- pied-page: 379 -->
 
 ###### 4.3. IMPACTS SUR LES PERSONNES EN SITUATION DE HANDICAP
 
@@ -15301,7 +14921,6 @@ Il ne s’appliquera ni en Polynésie française, ni en Nouvelle-Calédonie.
 [^151]: 151 IGAS / IGAC / IGAENR, Les structures ayant une activité d'adaptation des œuvres au bénéfice des personnes en situation de handicap - réalités observées et perspectives, décembre 2016.
 
 <!-- p. 542 -->
-<!-- pied-page: 380 -->
 
 En application du principe de spécialité législative, le texte comprend une mention expresse d’applicabilité aux îles Wallis et Futuna, à l’image des dispositions déjà existantes concernant l’exception au droit d’auteur en faveur des personnes handicapées, qui ont fait l’objet d’une extension à cette collectivité et y sont donc applicables.
 
@@ -15312,7 +14931,6 @@ La mise en œuvre du dispositif légal envisagé appelle l’intervention d’un
 Il conviendra notamment de modifier le 3° de l’article R. 122-13, le III de l’article R. 122-16, le III de l’article R. 122-17 du code de la propriété intellectuelle qui tiraient la conséquence de la possibilité offerte depuis 2017 aux structures agrées de procéder à des échanges transfrontières de formats adaptés mais uniquement sur une base conventionnelle.
 
 <!-- p. 543 -->
-<!-- pied-page: 381 -->
 
 #### Article 46 - Inclure dans la représentation des salariés les bénéficiaires de contrats uniques d’insertion
 
@@ -15331,7 +14949,6 @@ L’article 27 de la charte des droits fondamentaux de l’Union européenne, se
 Ainsi, l’exclusion en droit français, des titulaires de contrats d’accompagnement dans l’emploi (CAE) et de contrats initiative emploi (CIE) du calcul des effectifs pour ce qui est de la mise en place des institutions représentatives du personnel prévu par l’article L. 1111-3 du code du travail, a été jugé contraire à ce cadre conventionnel.
 
 <!-- p. 544 -->
-<!-- pied-page: 382 -->
 
 ###### 2. OBJECTIFS POURSUIVIS
 
@@ -15354,7 +14971,6 @@ Le Gouvernement a privilégié l’insertion un titre préliminaire dans le livr
 Cette solution rend applicable en droit français l’article 27 de la charte des droits fondamentaux de l’Union européenne. Ainsi, les titulaires de contrats d’accompagnement dans l’emploi (CAE) et de contrats initiative emploi (CIE) seront pris en compte dans le calcul des effectifs mais pour les seules dispositifs du livre III de la 2ème partie du code du travail, c’est-à-dire celles relatives aux instances représentatives du personnel sans incidence sur les charges sociales et fiscales de ces entreprises.
 
 <!-- p. 545 -->
-<!-- pied-page: 383 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -15379,7 +14995,6 @@ Sont consultés :
 - la Commission nationale de la négociation collective, au titre de l’article L. 2271-1 du code du travail.
 
 <!-- p. 546 -->
-<!-- pied-page: 384 -->
 
 ##### CHAPITRE 2 – MODERNISER LA GOUVERNANCE ET LES
 
@@ -15412,7 +15027,6 @@ Le conseil est composé de quarante-deux membres répartis en quatre collèges :
 - un collège composé de dix représentants de l’administration.
 
 <!-- p. 547 -->
-<!-- pied-page: 385 -->
 
 Les personnalités qualifiées, les représentants des partenaires sociaux et les élus, ainsi que le président du Conseil national de l’insertion par l’activité économique, sont nommés pour trois ans par arrêté du Premier ministre.
 
@@ -15435,7 +15049,6 @@ En complément, un  lieu d’échange avec les acteurs de l’insertion par l’
 [^152]: 152 Borello Jean-Marc, Rapport, Donnons-nous les moyens de l’inclusion, janvier 2018.
 
 <!-- p. 548 -->
-<!-- pied-page: 386 -->
 
 La suppression du Conseil national de l’insertion par l’activité économique conduira à une modification des règles de composition de certaines instances telles que le Conseil supérieur de l’économie sociale et solidaire au sein duquel le Conseil national de l’insertion par l’activité économique dispose en droit positif de deux sièges.
 
@@ -15454,7 +15067,6 @@ La Délégation générale à l'emploi et à la formation professionnelle assura
 Le Conseil national de l’emploi, de la formation et de l’orientation professionnelle (CNEFOP) est consulté en application de l’article L. 6123-1 du code du travail.
 
 <!-- p. 549 -->
-<!-- pied-page: 387 -->
 
 #### Article 48 - Suppression de la mention relative à la participation des missions locales aux maisons de l’emploi
 
@@ -15477,7 +15089,6 @@ Aujourd’hui, les relations qu’entretiennent les maisons de l’emploi avec l
 La suppression de cet article augmenterait les possibilités d’évolution des relations entre les maisons de l’emploi et les missions locales.
 
 <!-- p. 550 -->
-<!-- pied-page: 388 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -15510,7 +15121,6 @@ La disposition législative entrera en vigueur au lendemain de la publication de
 Le présent article est applicable sur l’ensemble du territoire de la République française, y compris dans les départements et régions d’outre-mer ainsi que dans les collectivités d’outre-mer.
 
 <!-- p. 551 -->
-<!-- pied-page: 389 -->
 
 #### Article 49 - Gouvernance de Pôle emploi
 
@@ -15537,7 +15147,6 @@ La modification de cet article L. 5312-5 du code du travail permettrait un fonct
 La mesure envisagée a un impact administratif sur le fonctionnement du conseil d’administration de Pôle emploi : elle permet de réunir plus aisément la majorité qualifiée de deux tiers des membres pour le vote du budget et les décisions relatives aux emprunts et encours maximaux des crédits de trésorerie. Elle permet également d’étendre à ces décisions les possibilités de vote par procuration déjà existantes dans les autres matières. La mesure nécessitera de modifier le règlement intérieur du conseil d’administration de Pôle emploi.
 
 <!-- p. 552 -->
-<!-- pied-page: 390 -->
 
 ###### 4. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -15560,7 +15169,6 @@ La disposition législative entrera en vigueur dès sa publication.
 Le présent article est applicable sur l’ensemble du territoire de la République française, y compris dans les départements et régions d’outre-mer ainsi que dans les collectivités d’outre-mer.
 
 <!-- p. 553 -->
-<!-- pied-page: 391 -->
 
 ##### Mesure 2 : Organisation de Pôle emploi
 
@@ -15585,7 +15193,6 @@ La modification de cet article L. 5312-10 permettrait un fonctionnement sécuris
 La mesure envisagée a un impact juridique et organisationnel sur le fonctionnement de Pôle emploi : elle sécurise les pouvoirs propres (autorité hiérarchique sur le personnel, représentation de Pôle emploi dans ses relations avec les usagers et dans les actions en justice)
 
 <!-- p. 554 -->
-<!-- pied-page: 392 -->
 
 et les possibilités de délégation aux directeurs de Pôle emploi services et de la direction des systèmes d’information, au même titre qu’un directeur régional de Pôle emploi.
 
@@ -15600,7 +15207,6 @@ La disposition législative entrera en vigueur dès sa publication.
 Le présent article est applicable sur l’ensemble du territoire de la République française, y compris dans les départements et régions d’outre-mer ainsi que dans les collectivités d’outre-mer.
 
 <!-- p. 555 -->
-<!-- pied-page: 393 -->
 
 ##### CHAPITRE 3 - MESURES RELATIVES AU DÉTACHEMENT DES
 
@@ -15623,7 +15229,6 @@ L’activité économique dans les zones frontalières est particulièrement int
 Il apparait nécessaire d’évoquer le programme de révision de la directive 96/71/CE sur le détachement de travailleurs. Lancé en 2016, le « paquet mobilité » annoncé par la commissaire Thyssen comprenait une révision « ciblée » de la  directive 96/71/CE ainsi qu’une révision du règlement de coordination des systèmes de sécurité sociale (Règlements 883/2004 et 987/2009), finalement scindée pour suivre des négociations indépendantes.
 
 <!-- p. 556 -->
-<!-- pied-page: 394 -->
 
 La France s’est très fortement mobilisée tout au long du processus de négociation au sein des instances du Conseil de l’Union pour que des améliorations nettes soient apportées à la réglementation applicable au détachement de travailleurs, afin de garantir un ensemble de droits étendus et effectifs pour protéger les salariés détachés et de lutter plus efficacement contre les pratiques frauduleuses de détachement.
 
@@ -15646,7 +15251,6 @@ Cet accord politique portera, dès le vote définitif  dans le cadre de la proc�
 L’adoption définitive du texte, actuellement en cours, devrait ouvrir une période de transposition de ces nouvelles notions par les États membres, dans un délai encadré de deux ans. Les autorités se sont engagées pour une transposition rapide de ce nouveau socle de droits fondamentaux du salarié détaché.
 
 <!-- p. 557 -->
-<!-- pied-page: 395 -->
 
 ###### 1.3. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -15673,7 +15277,6 @@ Il est donc apparu nécessaire d’adapter les exigences administratives aux ré
 La participation de salariées d’entreprises étrangères ne doit pas être dissuadée par l’imposition d’exigences administratives présentant peu d’enjeu pour l’action de contrôle et la lutte contre la fraude.  Il en est de même pour les situations de détachement pour compte propre, dans lesquelles un employeur établi à l’étranger envoie un salarié effectuer une prestation à destination de sa propre entreprise. Cette catégorie, très large, comprend notamment les participations à des foires et salons ou à des réunions. La réforme envisagée vise à proposer un cadre adapté en matière de formalités préalables à l’égard des entreprises étrangères, respectueuses des normes sociales françaises et désireuses de tisser un partenariat économique durable avec nos entreprises nationales.
 
 <!-- p. 558 -->
-<!-- pied-page: 396 -->
 
 Tout d’abord, les mesures de simplification prévues pour les zones frontalières permettront d’aménager, par des dispenses, des allègements ou le cas échéant des renforcements ciblés, certaines obligations administratives telles que la déclaration préalable de détachement, la désignation d’un représentant en France, la présentation sur le lieu de la prestation des documents obligatoires ou la demande de carte BTP pour chaque intervention en France (une demande de carte étant générée à chaque déclaration de détachement sur le portail SIPSI153) pour ces catégories d’entreprises.
 
@@ -15692,7 +15295,6 @@ Il est apparu délicat de définir un aménagement commun, dans la loi, des exig
 [^153]: 153 Système d'Information sur les Prestations de Service Internationales : https://www.sipsi.travail.gouv.fr/SipsiCasFo/login?service=https%3A%2F%2Fwww.sipsi.travail.gouv.fr%2FSip siFO.
 
 <!-- p. 559 -->
-<!-- pied-page: 397 -->
 
 Il en va de même pour les activités de courte durée et les évènements ponctuels. Afin d’adapter de la manière la plus précise possible les formalités déclaratives, tout en limitant les abus, l’option visant à fixer la liste des secteurs concernés dans la loi a été écartée.
 
@@ -15711,7 +15313,6 @@ Il est également donné, au pouvoir réglementaire, la possibilité d’aménag
 Il est enfin précisé que les dispositions prévues ne sont pas applicables aux entreprises de travail temporaire et aux agences de mannequins.
 
 <!-- p. 560 -->
-<!-- pied-page: 398 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -15738,7 +15339,6 @@ Les mesures envisagées ne contreviennent pas au droit international et au droit
 Les dispositions du présent projet de loi visent les mesures de contrôle des travailleurs détachés qui ont été introduites depuis 2014 dans le respect des dispositions de la directive d’exécution 2014/67/UE. Ces dispositions n’affectent pas et ne sont pas non plus affectées par les évolutions envisagées au niveau européen par la révision de la directive 96/71/CE, qui portent davantage sur les conditions de travail et d’emploi applicables aux travailleurs détachés que sur leur contrôle (« noyau dur », application des conventions collectives, création d’un régime plus favorable pour les détachés de longue durée, situation des travailleurs intérimaires détachés…).
 
 <!-- p. 561 -->
-<!-- pied-page: 399 -->
 
 Par ailleurs, les dispositions relatives aux conditions de détachement des salariés, à la présentation sur le lieu de la prestation de documents obligatoires ou à la déclaration des salariés du bâtiment et des travaux publics peuvent être aménagés par voie d’accord international pour les employeurs qui sont établis et accomplissent leur activité dans une zone frontalière et détachent un ou plusieurs salariés.
 
@@ -15763,7 +15363,6 @@ Cependant, dans le cadre d’une prestation pour le seul compte de l’employeur
 Des informations seront mises en place sur le site internet du ministère et sur le portail de télé-déclaration SIPSI (système d'information sur les prestations de service internationales) à destination des entreprises concernées par ces allégements et par la suppression de l’obligation d’effectuer une déclaration préalable de détachement.
 
 <!-- p. 562 -->
-<!-- pied-page: 400 -->
 
 Ces mesures de simplification s’accompagnent d’une économie pour certaines entreprises puisqu’elles se verront exempter des formalités liées au détachement de travailleurs qui représentent des coûts financier et humain non négligeables.
 
@@ -15792,14 +15391,12 @@ Ces mesures d’adaptation des exigences administratives pour certaines situatio
 Un arrêté du ministre chargé du travail doit fixer la liste des entreprises entrant dans le champ de l’article L. 1262-7 du code du travail.
 
 <!-- p. 563 -->
-<!-- pied-page: 401 -->
 
 Un décret en Conseil d’État doit prévoir, le cas échéant, les aménagements de l’obligation prévue à l’article L. 1263-7 (présentation des documents obligatoires en cas de contrôle) pour les prestataires détachant des salariés dans des « conditions particulières ».
 
 Ces textes d’application seront pris par le ministère du travail.
 
 <!-- p. 564 -->
-<!-- pied-page: 402 -->
 
 #### Articles 52 à 55 - Renforcement des outils de contrôle et de l’effectivité des sanctions administratives
 
@@ -15820,7 +15417,6 @@ La directive 2014/67 d’exécution a donné la possibilité aux États membres 
 - « l'obligation, pour un prestataire de services établi dans un autre État membre, de procéder à une simple déclaration auprès des autorités nationales compétentes, au plus tard au début de la prestation de services, dans la langue officielle ou l'une des langues officielles de l'État membre d'accueil ou dans une autre langue ou d'autres langues acceptées par l'État membre d'accueil, contenant les informations nécessaires pour permettre des contrôles factuels sur le lieu de travail » ;
 
 <!-- p. 565 -->
-<!-- pied-page: 403 -->
 
 - « l'obligation de désigner une personne chargée d'assurer la liaison avec les autorités compétentes dans l'État membre d'accueil dans lequel les services sont fournis et, si nécessaire, de transmettre et de recevoir des documents et/ou des avis ».
 
@@ -15839,7 +15435,6 @@ En premier lieu, la nécessité de légiférer provient de la volonté de suppri
 Ensuite, le fondement des amendes administratives en matière de fraude au détachement et ses modalités d’application (plafond et période de prise en compte de la réitération) sont fixées aux articles L. 1264-3 et L. 8115-3 du code du travail. Dans la mesure où l’autorité nationale désirait revoir le plafond et la durée de prise en compte de la réitération, il est donc nécessaire de recourir à une modification par un véhicule législatif.
 
 <!-- p. 566 -->
-<!-- pied-page: 404 -->
 
 Enfin, l’optimisation du recouvrement des amendes administratives et la création d’un nouveau mécanisme de suspension des prestations internationales nécessitent un ajout dans la partie législative du code du travail, les autres cas de suspension étant déjà prévus dans cette partie.
 
@@ -15860,7 +15455,6 @@ Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du di
 [^154]: 154 Loi n° 2014-790 du 10 juillet 2014 visant à lutter contre la concurrence sociale déloyale ;
 
 <!-- p. 567 -->
-<!-- pied-page: 405 -->
 
 ###### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -15883,7 +15477,6 @@ Enfin, le caractère suspensif du recours contre les amendes administratives en 
 Ce nouveau dispositif devrait créer une incitation forte au paiement des amendes administratives par les prestataires envisageant à l’avenir de nouvelles prestations de services en France. Il donne aussi la possibilité aux DIRECCTE d’intervenir plus en amont, dès qu’ils ont connaissance grâce au système dématérialisé de déclaration et de contrôle de situations irrégulières. Il assure également une capacité plus immédiate de recouvrement en écartant le caractère suspensif du recours contre les amendes administratives.
 
 <!-- p. 568 -->
-<!-- pied-page: 406 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -15908,7 +15501,6 @@ Il est également intégré le nouveau cas de suspension de prestation de servic
 Enfin, les dispositions envisagées visent à ajouter dans les articles portant sur la procédure de mise en recouvrement des diverses amendes administratives en matière de détachement et de droits des salariés la suppression du caractère suspensif du recours formé contre les titres de perception d’amendes administratives.
 
 <!-- p. 569 -->
-<!-- pied-page: 407 -->
 
 ###### Articulation avec le droit international et le droit de l’Union européenne 4.1.2.
 
@@ -15929,7 +15521,6 @@ La création de dispositions adaptées poursuit donc un objectif de proportionna
 Ainsi, le chapitre présenté assure donc globalement une meilleure conformité du droit interne en matière de détachement  avec le cadre juridique européen, tant pour ce qui concerne les directives de 1996 et 2014 que les principes garantis par les traités.
 
 <!-- p. 570 -->
-<!-- pied-page: 408 -->
 
 ###### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -15952,7 +15543,6 @@ Tout d’abord, la suppression de l’article L. 1262-4-6 du code du travail, et
 Cependant, le rehaussement du plafond des sanctions de 2 000 € à 3 000 € et de 4 000 € à 6 000 € générera un coût supplémentaire uniquement pour les entreprises se voyant notifier ces amendes administratives. Toutefois, il n’est pas possible d’estimer la progression du montant moyen des amendes prononcées par les DIRECCTE, qui s’établit en 2017 à 1 241 € par salarié détaché concerné, essentiellement pour les amendes relatives aux manquements aux obligations déclaratives.
 
 <!-- p. 571 -->
-<!-- pied-page: 409 -->
 
 ###### 4.3. IMPACTS SUR LES COLLECTIVITÉS TERRITORIALES
 
@@ -15979,14 +15569,12 @@ Ces dispositions sont soumises au Conseil national d’évaluation des normes su
 Ces articles sont applicables dès le lendemain de la publication de la loi.
 
 <!-- p. 572 -->
-<!-- pied-page: 410 -->
 
 ###### Application dans l’espace 5.2.2.
 
 Ces dispositions s’appliquent pour l’ensemble des entreprises réalisant des prestations de service dont les situations sont mentionnées et régies par ces dernières sur l’espace du territoire national.
 
 <!-- p. 573 -->
-<!-- pied-page: 411 -->
 
 #### Article 56 - Extension des cas de décision préfectorale de cessation d’activité pour des faits de travail illégal
 
@@ -16015,7 +15603,6 @@ L’article 7 de la directive 2009/52/CE du Parlement et du Conseil du 18 juin 2
 d) fermeture temporaire ou définitive d’établissements ayant servi à commettre l’infraction, ou retrait temporaire ou définitif de la licence permettant de mener l’activité en question, si cela est justifié par la gravité de l’infraction.
 
 <!-- p. 574 -->
-<!-- pied-page: 412 -->
 
 Or, le travail illégal concernant également des travailleurs étrangers en situation irrégulière, la mesure proposée est conforme aux dispositions du droit communautaire.
 
@@ -16042,7 +15629,6 @@ L’article L. 8272-2 du code du travail est modifié afin d’élargir le champ
 La mesure envisagée pourrait avoir un effet positif sur les entreprises respectant la législation du travail puisqu’elle s’applique à toutes les infractions de travail illégal, lesquelles compromettent l'exercice loyal de la concurrence.
 
 <!-- p. 575 -->
-<!-- pied-page: 413 -->
 
 #### Article 57 - Création d’un nouveau cas d’infraction de travail dissimulé par dissimulation d’activité en cas d’activité habituelle, stable et continue en France
 
@@ -16063,7 +15649,6 @@ Très récemment, les éléments constitutifs de la fraude dépassant le simple 
 [^156]: 156 CJUE, C-359/16, Altun e.a, 6 février 2018.
 
 <!-- p. 576 -->
-<!-- pied-page: 414 -->
 
 ###### 1.2. CADRE CONVENTIONNEL
 
@@ -16090,7 +15675,6 @@ a) les tâches qui sont accomplies dans un autre État membre pour une durée li
 b) la date à laquelle le détachement commence;
 
 <!-- p. 577 -->
-<!-- pied-page: 415 -->
 
 c) le travailleur qui est détaché dans un État membre autre que celui dans lequel ou depuis lequel il accomplit habituellement son travail, conformément au règlement (CE) no 593/2008 (Rome I) et/ou à la convention de Rome;
 
@@ -16117,7 +15701,6 @@ La commission nationale de lutte contre le travail illégal (CNLTI) du 12 févri
 Cette jonction juridique explicite la situation du recours frauduleux aux dispositions en matière de détachement et ses conséquences directe en matière de constatation d’une situation de travail illégal.
 
 <!-- p. 578 -->
-<!-- pied-page: 416 -->
 
 Ainsi, le fait que le recours frauduleux au détachement  relève du travail illégal et caractérise une situation de travail dissimulé indépendamment de l’apparence licite du recours au détachement (par le respect des dispositions en matière de déclarations préalables notamment) sécurisera d’une part les procédures engagées en cas d’activité habituelle, stable et continue sur le territoire national, et d’autre part visera à introduire un nouveau cas distinct de travail dissimulé par dissimulation d’activité (nouveau 3° à l’article L. 8221-5 du code du travail) lorsque ces constats sont opérés, au regard par exemple du chiffre d’affaires, des contrats commerciaux, du recrutement des salariés concernés, c’est-à-dire de l’ensemble des indices de licéité du recours au détachement listés à l’article 4 de la directive d’exécution 2014/67/UE.
 
@@ -16138,7 +15721,6 @@ Dans ces situations, l'employeur est assujetti aux dispositions du code du trava
 La commission nationale de lutte contre le travail illégal (CNLTI) du 12 février 2018 a formulé une proposition claire de simplification du constat de fraude avérée dans le recours au détachement de salariés permettant de tirer directement les conséquences de l’article L. 1262-3  du code du travail, et d’en créer un nouveau cas de travail dissimulé par dissimulation d’activité (création d’un 3°).
 
 <!-- p. 579 -->
-<!-- pied-page: 417 -->
 
 ###### 3.2. OPTION RETENUE
 
@@ -16163,7 +15745,6 @@ Le présent article vise à créer un nouveau cas d’infraction de travail diss
 La mesure énoncée ne contrevient pas au droit international et au droit de l’Union européenne puisqu’elle vise à faciliter et rendre de manière plus explicite et intelligible par les prestataires de service les dispositions présentées par la directive 2014/67 sur la licéité du recours du détachement, et à contrario les cas où ces dispositions sont dévoyées.
 
 <!-- p. 580 -->
-<!-- pied-page: 418 -->
 
 ###### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -16194,7 +15775,6 @@ En leur qualité de donneur d’ordre ou maître d’ouvrage, les collectivités
 Ces dispositions s’appliquent dès le lendemain de la publication de la loi.
 
 <!-- p. 581 -->
-<!-- pied-page: 419 -->
 
 #### Article 58 - Création d’une amende administrative pour absence de déclaration d’un chantier forestier ou sylvicole
 
@@ -16215,7 +15795,6 @@ Il s’agit d’une peine accessoire à d’autres sanctions pénales encourues 
 Parallèlement, les modes de sanction en matière de droit du travail ont évolué. Les entreprises qui se montrent récalcitrantes pour appliquer la loi et créent ainsi une distorsion de concurrence se voient appliquer des sanctions administratives permettant à l’administration de prononcer elle-même des amendes en cas de manquements à certaines dispositions du code du travail nécessitant une action plus rapide que la réponse judiciaire.
 
 <!-- p. 582 -->
-<!-- pied-page: 420 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -16246,7 +15825,6 @@ Un impact financier n’intervient qu’à la suite d’un manquement à l’obl
 De plus, il convient de noter qu’à la suite d’un contrôle, les agents de l’inspection du travail émettent principalement des lettres d’observations invitant les employeurs à se conformer à la réglementation et n’émettent des procès-verbaux d’infractions que pour les entreprises récalcitrantes.
 
 <!-- p. 583 -->
-<!-- pied-page: 421 -->
 
 Au vu de cette pratique professionnelle privilégiant les actions de conseil envers les entreprises, et des statistiques concernant les infractions pénales, le nombre d’amendes administratives susceptibles d’être prononcées devrait être faible.
 
@@ -16255,7 +15833,6 @@ Au vu de cette pratique professionnelle privilégiant les actions de conseil env
 En ce qui concerne les agents de contrôle de l’inspection du travail, la création de cette amende administrative est de nature à renforcer l’effectivité des déclarations de chantiers et à faciliter l’exercice de leur mission de contrôle de la réglementation du travail.
 
 <!-- p. 584 -->
-<!-- pied-page: 422 -->
 
 #### Article 59 - Diffusion automatique de certaines condamnations de travail dissimulé
 
@@ -16280,7 +15857,6 @@ Or, force est de constater que le prononcé de cette peine complémentaire par l
 La notion de bande organisée pour les délits de travail illégal a été également introduite dans le code du travail par l’article 13 de la loi du 10 juillet 2014 visant à lutter contre la concurrence sociale déloyale. Elle constitue une circonstance aggravante dans la commission de l’infraction, entraînant pour cela l'aggravation des peines. Comme l’emploi d’étranger sans titre en bande organisée, le travail dissimulé, le marchandage et le prêt de main-d’œuvre commis en bande organisée sont désormais punis de dix ans d’emprisonnement et 100 000 € d’amende (art L. 8224-2, L. 8234-1 et L. 8243-1 du code du travail). L’amende est portée à 500 000 € pour les personnes morales. La bande organisée a vocation à s’appliquer à l’ensemble des coauteurs ou complices du délit de travail dissimulé.
 
 <!-- p. 585 -->
-<!-- pied-page: 423 -->
 
 Actuellement, sur des dossiers d’envergure nationale en cours d’investigations suivis par le Groupe national de veille, d’appui et de contrôle (GNVAC), une dizaine sont susceptibles de caractériser un délit de travail dissimulé en bande organisée.
 
@@ -16303,7 +15879,6 @@ La Suisse a mis en place une liste des employeurs qui ont fait l’objet d’une
 [^157]: 157 Conseil constitutionnel, décision n° 2010-72/75/82 QPC du 10 décembre 2010.
 
 <!-- p. 586 -->
-<!-- pied-page: 424 -->
 
 Cette liste est mise en ligne sur le site internet du secrétariat d’État à l’économie (SECO). Dans son rapport d’application des mesures de la loi du 17 juin 2005 pour l’année 2016, le SECO qu’en cas de sanction exécutoire d’employeurs pour cause de violation grave ou répétée de leurs obligations en matière d’annonce et d’autorisation prévues dans la législation sur les assurances sociales ou les étrangers, l’autorité cantonale compétente peut exclure pour cinq ans ces employeurs des futurs marchés publics ou peut réduire les aides financières qui leur sont accordées. La liste des entreprises sanctionnées est publiée sur internet. Le nombre de sanctions de ce type était de 68 en 2012, 52 en 2013, 13 en 2014 et 27 en 2015. En 2016, le nombre des sanctions est monté à 50. Les cantons de Vaud (14) et du Valais (9) ont prononcé le plus de sanctions, suivis par les cantons de Genève (7) et de Zurich (4).
 
@@ -16322,7 +15897,6 @@ La mesure retenue s’avère la plus satisfaisante au regard des critères du d�
 Elle ne s’appliquera donc que pour des infractions de travail dissimulé commis en bande organisée et le juge pourra soit ne pas la prononcer soit réduire la durée de la diffusion sur le site internet du ministère du travail.
 
 <!-- p. 587 -->
-<!-- pied-page: 425 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -16349,7 +15923,6 @@ La mesure s’applique sur l’ensemble du territoire national.
 Un décret en Conseil d’État sera pris après avis de la Commission nationale Informatique et libertés.
 
 <!-- p. 588 -->
-<!-- pied-page: 426 -->
 
 #### Article 60 - Renforcement des pouvoirs d’enquête et droit de communication de l’inspection du travail en matière de travail illégal
 
@@ -16366,7 +15939,6 @@ Le droit de communication est la possibilité légale pour un service de contrô
 [^158]: 158 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre IV, « La lutte contre la fraude aux cotisations sociales : des enjeux sous-estimés, une action à intensifier », p. 123-150.
 
 <!-- p. 589 -->
-<!-- pied-page: 427 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -16385,7 +15957,6 @@ Le droit de communication dans sa forme actuelle est surtout extrêmement limit�
 [^159]: 159 Direction générale du travail, Analyse de la verbalisation du travail illégal en 2016 », février 2018.
 
 <!-- p. 590 -->
-<!-- pied-page: 428 -->
 
 À titre d’illustration, le droit de communication faciliterait considérablement l’action de l’inspection du travail contre la fraude à l’établissement qui consiste pour une entreprise à se prévaloir abusivement du régime du travail détaché pour ne pas payer de cotisations sociales ni la majeure partie des impôts en France alors qu’elle exerce sur notre territoire une activité stable, habituelle et continue. En recueillant un faisceau d’indices auprès de fournisseurs, clients ou partenaires, l’inspection du travail pourrait ainsi faire échec aux montages artificiels déployés par ces entités pour dissimuler leur activité en France. Aujourd’hui, l’inspection du travail est dépendante des informations qui leur sont fournies par l’entreprise ou par d’autres services lorsqu’ils en disposent.
 
@@ -16406,7 +15977,6 @@ Pour le premier objectif (pouvoir d’enquête lors des contrôles), le disposit
 [^160]: 160 Article L. 215-3 du code de la consommation et article L. 450-3 du code de commerce.
 
 <!-- p. 591 -->
-<!-- pied-page: 429 -->
 
 Pour le deuxième objectif, le choix a été fait de s’aligner sur les pouvoirs dont disposent déjà de longue date, les services fiscaux et sur lesquels se sont alignés les organismes sociaux en 2007, puis en 2015 pour l’élargissement aux personnes non identifiées161. Ces dispositions en effet ont fait leurs preuves tant du point de vue de leur sécurité juridique que de la réponse aux besoins des agents de contrôle. Cet alignement offre l’avantage de couvrir un périmètre large, et de pouvoir évoluer sans avoir besoin de  modifier les textes spécifiques de chaque corps de contrôle.
 
@@ -16431,7 +16001,6 @@ Bien qu’elle dépasse dans son périmètre et dans son degré de précision le
 [^161]: 161 Loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016. 162 Lorsque le destinataire est un autre service de contrôle, le droit de communication peut être considéré une des mesures appropriées favorisant une « coopération effective entre les services d'inspection, […] et d'autres
 
 <!-- p. 592 -->
-<!-- pied-page: 430 -->
 
 Le droit de l’Union européenne ne prévoit aucune mesure imposant aux États  membres une harmonisation des pouvoirs d’enquête des agents de contrôle de l’inspection du travail.
 
@@ -16448,7 +16017,6 @@ Pour les entreprises destinataires, le droit de communication représente une ce
 services gouvernementaux et les institutions publiques et privées exerçant des activités analogues » prévue à l’article 5 de la Convention n°81.  Quant aux pouvoirs d’obtenir communication de document pendant le contrôle, les stipulations de l’article 12 qui inspirent les dispositions françaises existantes,  vont moins loin que la mesure proposée mais se trouvent de fait obsolètes ou inadaptées à la mission de lutte contre le travail illégal. 163 Estimation du temps moyen passé pour répondre au droit de communication : 2 heures ; coût salarial horaire moyen d’un cadre majoré d’une estimation de frais généraux : 67,5 €.
 
 <!-- p. 593 -->
-<!-- pied-page: 431 -->
 
 ###### Impact budgétaire 4.2.3.
 
@@ -16467,7 +16035,6 @@ L’impact sur les collectivités territoriales est jugé marginal dans la mesur
 L’impact concerne exclusivement les agents de contrôle de l’inspection du travail, soit 2188 agents de contrôle, dont 135 agents affectés en unité de contrôle à compétence régionale chargée de la lutte contre le travail Illégal (URACTI). L’impact de la mesure leur est 164 ACOSS, Note d’étude et de prévision, Évaluation de l’évasion sociale, note d’étude et de prévision, avril 2016. 165  Cour des comptes, rapport  public  annuel 2018, p. 249, février 2018. 166  Ministères de l’Économie, des Finances, de l’Action et des Comptes publics, L'évasion fiscale en chiffres.
 
 <!-- p. 594 -->
-<!-- pied-page: 432 -->
 
 favorable dans la mesure où ces pouvoirs leur permettront d’avancer plus rapidement et plus efficacement dans leurs enquêtes, sans être pénalisés par des obstacles ou mesures dilatoires des personnes contrôlées.
 
@@ -16498,7 +16065,6 @@ Les dispositions légales visées par le projet de texte ne prévoient aucune di
 Application du texte en Polynésie française, en Nouvelle-Calédonie et à Wallis-et-Futuna
 
 <!-- p. 595 -->
-<!-- pied-page: 433 -->
 
 Ces collectivités disposent de codes du travail et d’inspection du travail spécifiques. Elles appliquent le principe de spécialité législative : les textes métropolitains ne s’appliquent que sur mention expresse. En l’occurrence, il n’a pas été jugé opportun de rendre cette mesure applicable à ces territoires, compte tenu de la spécificité de la mission et de l’organisation de l’inspection du travail.
 
@@ -16507,7 +16073,6 @@ Ces collectivités disposent de codes du travail et d’inspection du travail sp
 Un décret en Conseil d’État sera pris après avis de la Commission nationale de l’informatique et des libertés, concernant les informations relatives à des personnes non identifiées.
 
 <!-- p. 596 -->
-<!-- pied-page: 434 -->
 
 ##### CHAPITRE 4 – ÉGALITÉ DE RÉMUNÉRATION ENTRE LES
 
@@ -16532,7 +16097,6 @@ Au niveau des branches, la loi impose également de prendre en compte « l'objec
 [^167]: 167 Articles L. 2242-8 et R. 2242-2 du code du travail.
 
 <!-- p. 597 -->
-<!-- pied-page: 435 -->
 
 ###### 1.2. CADRE CONSTITUTIONNEL
 
@@ -16555,7 +16119,6 @@ Plusieurs pays européens ont introduits récemment dans leurs législations de 
 [^168]: 168 Article L. 2241-1 du code du travail.
 
 <!-- p. 598 -->
-<!-- pied-page: 436 -->
 
 Le Royaume-Uni a ainsi décidé d’obliger les entreprises de plus de 250 salariés à rendre public les écarts de salaires moyens entre les femmes et les hommes constatés, en taux horaire, à leur niveau en publiant cette information sur leur site et sur un site officiel national. Les entreprises pourront compléter ce chiffre par des éléments de contexte susceptibles d’expliquer les différences de rémunérations observées et décrire les mesures qu’elles ont déjà mises en œuvre afin de corriger les écarts. Les pouvoirs publics contrôleront certaines de ces déclarations et publieront des comparaisons par secteur. Ces dispositions sont applicables à partir d’avril 2017 pour de premières publications en 2018.
 
@@ -16564,7 +16127,6 @@ En Allemagne, une loi portant sur la transparence des structures salariales (Ent
 En Islande, les nouvelles dispositions de la loi de 2008 sur l’égalité de statut et de droits des hommes et des femmes entrées en vigueur au 1er janvier 2018. Elles obligent les entreprises de plus de 25 salariés à obtenir une certification, renouvelable tous les trois ans, prouvant qu’elles accordent les mêmes rémunérations pour des tâches similaires, sous peine de se voir appliquer une amende pouvant aller jusqu’à 50 000 couronnes, soit 400 € environ, par jour. La certification est établie à la suite d’un audit externe réalisé sur la base de critères définis en 2012 par l’office islandais de normalisation et inspirés par les standards internationaux, en particulier, ISO 9001 relative à la qualité du système de management. A l’origine incitative, cette norme (IST 85) a été élaborée suite à une large consultation, à laquelle ont notamment participé les syndicats et les fédérations d’employeurs. Son développement, initié en 2008, a pris quatre ans. Un organisme public, le Centre pour l’égalité des genres tient un registre des entreprises assujetties précisant si elles sont certifiées ou non. Ce registre est accessible aux partenaires sociaux. Les entreprises ou institutions de plus de 250 salariés ont jusqu’à la fin de l’année 2018 pour obtenir leur certification tandis que celles employant entre 25 et 89 salariés ont jusqu’à la fin de l’année 2021 pour remplir cette obligation.
 
 <!-- p. 599 -->
-<!-- pied-page: 437 -->
 
 ###### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -16587,7 +16149,6 @@ Aussi, malgré l’ancienneté de l’affirmation de ce principe et un taux d’
 [^169]: 169 DARES, « Ségrégation professionnelle et écarts de salaires femmes-hommes », DARES Analyses, n° 82, novembre 2015. 170 DARES, « La répartition des femmes et des hommes par métiers : une baisse de la ségrégation depuis 30 ans », DARES Analyses, n° 79, décembre 2013 171 DARES, « Femmes et hommes sur le marché du travail », DARES Analyses, n° 17, mars 2015
 
 <!-- p. 600 -->
-<!-- pied-page: 438 -->
 
 Devant ce constat d’inertie, il paraît donc nécessaire de passer d’une obligation de moyens à une obligation de résultats afin que la mise en œuvre du principe « à travail de valeur égale, salaire égal » devienne enfin effective.
 
@@ -16612,7 +16173,6 @@ Le cadre réglementaire paraît en outre le plus adapté à la définition d’u
 Enfin, un renforcement du contrôle par les services de l’inspection du travail est également prévu pour s’assurer de la mise en œuvre effective de ce cadre légal et réglementaire rénové.
 
 <!-- p. 601 -->
-<!-- pied-page: 439 -->
 
 ###### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -16637,7 +16197,6 @@ Dans un rapport de septembre 2016 consacré au « coût économique des discrimi
 [^172]: 172 Commission européenne, COM(2017) 678 final, 20 novembre 2017.
 
 <!-- p. 602 -->
-<!-- pied-page: 440 -->
 
 La mise en œuvre effective de l’égalité salariale entre les femmes et les hommes pourrait donc avoir un effet positif quant à la quantité de richesses produites à l’échelle nationale.
 
@@ -16662,7 +16221,6 @@ La mise en œuvre du nouveau cadre normatif posé par le projet de loi pourra n�
 [^173]: 173 DARES, Portrait statistique des principales conventions collectives de branche en 2015, DARES Résultats, n° 10, mars 2018.
 
 <!-- p. 603 -->
-<!-- pied-page: 441 -->
 
 ###### 4.5. IMPACT SUR L’ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
@@ -16693,7 +16251,6 @@ L’application des articles sera identique sur le territoire.
 Un décret devra préciser les modalités de mesure des écarts éventuels de rémunération.
 
 <!-- p. 604 -->
-<!-- pied-page: 442 -->
 
 #### Article 62 - Obligation pour l’employeur d’afficher les voies de recours civiles et pénales ouvertes en matière de harcèlement sexuel et des coordonnées des services compétents.
 
@@ -16720,7 +16277,6 @@ L’objectif de la mesure est de renforcer l’obligation d’affichage, en pré
 - les coordonnées des services compétents (sont visés la médecine du travail, le défenseur des droits et l’inspection du travail).
 
 <!-- p. 605 -->
-<!-- pied-page: 443 -->
 
 ###### 3. DISPOSITIF RETENU
 
@@ -16757,7 +16313,6 @@ L’application des articles sera identique sur le territoire.
 Un décret simple sera nécessaire pour préciser les services compétents visés par la disposition.
 
 <!-- p. 606 -->
-<!-- pied-page: 444 -->
 
 ##### CHAPITRE 5 - MESURES RELATIVES AU PARCOURS
 
@@ -16786,7 +16341,6 @@ En premier lieu, les dispositions règlementaires actuellement applicables dans 
 - pour aider son conjoint ou un ascendant atteint d’une maladie grave ou d’un handicap ;
 
 <!-- p. 607 -->
-<!-- pied-page: 445 -->
 
 - pour suivre son conjoint.
 
@@ -16807,12 +16361,9 @@ La position de disponibilité est la deuxième position de mobilité dans laquel
 [^174]: 174 DGAFP, Rapport annuel sur l’état de la fonction publique, 2017, p. 366.
 
 <!-- p. 608 -->
-<!-- pied-page: 446 -->
-
-###### Répartition des disponibilités par catégorie175
 
 <!-- tableau id=p608-t095 pages=608 -->
-Répartition des disponibilités par catégorie175
+- **Titre** : Répartition des disponibilités par catégorie175
 
 |  | 2014 | 2015 |
 | --- | --- | --- |
@@ -16838,12 +16389,9 @@ Concernant la fonction publique de l’État, entre 2010 et 2017, la commission 
 [^177]: 177 Centre national de gestion des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière, Rapport d’activité 2016.
 
 <!-- p. 609 -->
-<!-- pied-page: 447 -->
-
-###### Saisines de la commission de déontologie de la fonction publique relatives à la fonction publique de l’État entre 2010 et 2017178
 
 <!-- tableau id=p609-t140 pages=609 -->
-Saisines de la commission de déontologie de la fonction publique relatives à la fonction publique de l’État entre 2010 et 2017178
+- **Titre** : Saisines de la commission de déontologie de la fonction publique relatives à la fonction publique de l’État entre 2010 et 2017178
 
 |  | Saisines adressées à la commission de déontologie Pourcentage de Nombre l’ensemble des saisines | Saisines adressées à la commission de déontologie Pourcentage de Nombre l’ensemble des saisines |
 | --- | --- | --- |
@@ -16860,12 +16408,9 @@ La série statistique relative à la fonction publique territoriale porte sur un
 [^178]: 178 Chiffres transmis par le secrétariat de la commission de déontologie de la fonction publique.
 
 <!-- p. 610 -->
-<!-- pied-page: 448 -->
-
-###### Saisines la commission de déontologie de la fonction publique relatives à la fonction publique territoriale entre 2015 et 2017179
 
 <!-- tableau id=p610-t106 pages=610 -->
-Saisines la commission de déontologie de la fonction publique relatives à la fonction publique territoriale entre 2015 et 2017179
+- **Titre** : Saisines la commission de déontologie de la fonction publique relatives à la fonction publique territoriale entre 2015 et 2017179
 
 |  | Saisines transmises à la commission de déontologie Pourcentage de Nombre l’ensemble des saisines | Saisines transmises à la commission de déontologie Pourcentage de Nombre l’ensemble des saisines |
 | --- | --- | --- |
@@ -16890,7 +16435,6 @@ Il s’agit de permettre aux fonctionnaires de choisir leur parcours professionn
 [^179]: 179 Ibid.
 
 <!-- p. 611 -->
-<!-- pied-page: 449 -->
 
 Ces mesures améliorent ainsi les conditions de réintégration des agents qui ont choisi de quitter temporairement la fonction publique, en garantissant la poursuite du déroulement de leur carrière ainsi que la prise en compte des activités exercées au cours de cette période passée hors de leur administration d’origine, lors de leur retour au sein de celle-ci.
 
@@ -16911,12 +16455,9 @@ Cette prise de contact sera également une opportunité pour le fonctionnaire co
 Depuis 2013, la part des fonctionnaires civils de l’État en disponibilité est inférieure à 3 %.
 
 <!-- p. 612 -->
-<!-- pied-page: 450 -->
-
-###### Part des agents en disponibilité entre 2013 et 2015180
 
 <!-- tableau id=p612-t094 pages=612 -->
-Part des agents en disponibilité entre 2013 et 2015180
+- **Titre** : Part des agents en disponibilité entre 2013 et 2015180
 
 |  | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -16942,7 +16483,6 @@ En cela, elles constituent une mesure forte en faveur de l’égalité professio
 [^180]: 180 DGAFP, op.cit., p. 366.
 
 <!-- p. 613 -->
-<!-- pied-page: 451 -->
 
 Ainsi, au 31 décembre 2015, 67 % des fonctionnaires civils de l’État en disponibilité étaient des femmes181. Concernant la fonction publique territoriale, en 2013, 68,1 % des fonctionnaires et contractuels de la fonction publique territoriale en position de disponibilité étaient des femmes et 83,2 % des agents publics territoriaux bénéficiant d’une disponibilité de droit étaient des femmes182.
 
@@ -16952,10 +16492,8 @@ Dans la fonction publique de l’État, les saisines de la commission effectuée
 
 Les femmes ne représentent, en revanche, qu’un tiers des saisines de la commission effectuées par des fonctionnaires bénéficiant d’une disponibilité pour convenances personnelles et 40 % des saisines relatives à la reprise ou à la création d’une entreprise.
 
-###### Statistiques relatives à la répartition femmes-hommes des saisines de la commission de déontologie de la fonction publique relative à la fonction publique de l’État entre 2010 et 2017183
-
 <!-- tableau id=p613-t336 pages=613 -->
-Statistiques relatives à la répartition femmes-hommes des saisines de la commission de déontologie de la fonction publique relative à la fonction publique de l’État entre 2010 et 2017183
+- **Titre** : Statistiques relatives à la répartition femmes-hommes des saisines de la commission de déontologie de la fonction publique relative à la fonction publique de l’État entre 2010 et 2017183
 
 |  | Hommes | Femmes | Total | % de femmes |
 | --- | --- | --- | --- | --- |
@@ -16972,16 +16510,13 @@ Statistiques relatives à la répartition femmes-hommes des saisines de la commi
 [^183]: 183 Chiffres transmis par le secrétariat de la commission de déontologie de la fonction publique.
 
 <!-- p. 614 -->
-<!-- pied-page: 452 -->
 
 Dans la fonction publique territoriale, les saisines de la commission effectuées par des fonctionnaires bénéficiant d’une disponibilité de droit pour suivre son conjoint émanent encore plus majoritairement de femmes (81 % de ces saisines).
 
 Il faut également souligner que les femmes sont à l’origine de plus de la moitié des saisines de la commission effectuées par des fonctionnaires territoriaux alors qu’elles ne représentent que le tiers des saisines émanant des fonctionnaires civils de l’État. Ainsi, s’agissant de la fonction publique territoriale, les femmes sont à l’origine de 53 % des saisines relatives à des disponibilités pour convenances personnelles et de 43 % de celles relatives à la création ou à la reprise d’une entreprise.
 
-###### Statistiques relatives à la répartition femmes-hommes des saisines de la commission de déontologie de la fonction publique relative à la fonction publique territoriale entre 2015 et 2017184
-
 <!-- tableau id=p614-t246 pages=614 -->
-Statistiques relatives à la répartition femmes-hommes des saisines de la commission de déontologie de la fonction publique relative à la fonction publique territoriale entre 2015 et 2017184
+- **Titre** : Statistiques relatives à la répartition femmes-hommes des saisines de la commission de déontologie de la fonction publique relative à la fonction publique territoriale entre 2015 et 2017184
 
 |  | Hommes | Femmes | Total | % de femmes |
 | --- | --- | --- | --- | --- |
@@ -17002,7 +16537,6 @@ Le Conseil national d’évaluation des normes (CNEN) est consulté sur les disp
 [^184]: 184 Ibid.
 
 <!-- p. 615 -->
-<!-- pied-page: 453 -->
 
 ###### 4.2. MODALITÉS D’APPLICATION
 
@@ -17025,7 +16559,6 @@ Des décrets en Conseil d’État sont nécessaires afin de modifier :
 - les décrets portant statuts particuliers des corps qui possèdent un grade à accès fonctionnel.
 
 <!-- p. 616 -->
-<!-- pied-page: 454 -->
 
 ##### CHAPITRE 6 – DISPOSITIONS D’APPLICATION
 
@@ -17044,7 +16577,6 @@ Au titre des dispositions relatives aux collectivités d’outre-mer, il convien
 Dans ce contexte, au-delà des dispositions portées par l’article 22 du projet de loi, il convient de permettre, le cas échéant, postérieurement au vote de la loi, d’intégrer un temps d’expertise et de concertation avec les territoires ultramarins afin de mesurer l’étendue des possibles mesures d’adaptation. Ces mesures permettront, le cas échéant, à la réforme de la formation professionnelle de produire un effet optimum sur ces territoires.
 
 <!-- p. 617 -->
-<!-- pied-page: 455 -->
 
 ###### 2. JUSTIFICATION DU DÉLAI D’HABILITATION
 

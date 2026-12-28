@@ -37,7 +37,6 @@ errata: []
 # SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -410,9 +409,9 @@ En 2010, pour accompagner la montée en charge du RSA tant auprès de nombreuses
 | Intensité de la pauvreté relative | -1,4 | -8,3% |
 | Taux de pauvreté ancrée en 2006 | -0,6 | -5,3% |
 | chez les travailleurs | -0,5 | -9,1% |
-<!-- /tableau -->
 
-Sources : Ines, Drees Champ : ménage ordinaire de France métropolitaine, dont les revenus déclarés sont positifs ou nuls et dont la personne de référence n’est pas étudiante Note de lecture : D'après le modèle de microsimulation INES, le taux de pauvreté relatif à 60% aurait baissé de 0,5 point en 2009 si le RSA était en vigueur toute l’année avec un taux de recours de 100% et en l’absence des autres mesures spécifiques à 2009. Pour 2009, le choix avait été fait de maintenir au titre des indicateurs de performance du programme des indicateurs associés à l’expérimentation du dispositif. Ce sont donc eux qui seront commentés, sur la base notamment des données du rapport définitif d’évaluation du RSA expérimental, transmis au Parlement en appui du projet de loi généralisant le RSA, conformément aux termes de la loi qui avait autorisé l’expérimentation de ce dispositif.
+- **Source** : Ines, Drees Champ : ménage ordinaire de France métropolitaine, dont les revenus déclarés sont positifs ou nuls et dont la personne de référence n’est pas étudiante Note de lecture : D'après le modèle de microsimulation INES, le taux de pauvreté relatif à 60% aurait baissé de 0,5 point en 2009 si le RSA était en vigueur toute l’année avec un taux de recours de 100% et en l’absence des autres mesures spécifiques à 2009. Pour 2009, le choix avait été fait de maintenir au titre des indicateurs de performance du programme des indicateurs associés à l’expérimentation du dispositif. Ce sont donc eux qui seront commentés, sur la base notamment des données du rapport définitif d’évaluation du RSA expérimental, transmis au Parlement en appui du projet de loi généralisant le RSA, conformément aux termes de la loi qui avait autorisé l’expérimentation de ce dispositif.
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
@@ -450,10 +449,8 @@ INDICATEUR 1.2 Différentiel entre la part des emplois à temps plein dans ceux 
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -470,10 +467,8 @@ INDICATEUR 1.2 Différentiel entre la part des emplois à temps plein dans ceux 
 | Total des AE consommées |  |  | 5 128 664 | 439 545 688 | 444 674 352 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t479 pages=23 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -495,10 +490,8 @@ INDICATEUR 1.2 Différentiel entre la part des emplois à temps plein dans ceux 
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -510,10 +503,8 @@ INDICATEUR 1.2 Différentiel entre la part des emplois à temps plein dans ceux 
 | Total des AE consommées |  |  | 3 849 938 | 32 907 667 |  | 36 757 605 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t418 pages=24 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -546,10 +537,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 26 -->
 <!-- entete-page: 26 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 CRÉDITS DU PROGRAMME PLR 2009 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p026-t236 pages=26 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2008 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées en 2009 (*) | Crédits de paiement › Consommés en 2008 (*) | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés en 2009 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -572,10 +561,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p027-t274 pages=27 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -584,20 +571,16 @@ ARRÊTÉ DE REPORT
 | Total |  | 1 352 400 |  | 1 352 400 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p027-t403 pages=27 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/12/2009 |  |  |  |  |  | 137 985 145 |  | 137 985 145 |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p027-t498 pages=27 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -609,10 +592,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p028-t236 pages=28 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -663,7 +644,7 @@ ACTION n° 03 : Généralisation du revenu de Solidarité active
 #### INDICATEUR 1.1 : Différentiel entre le taux d’emploi des allocataires de minima en territoire expérimental et celui des allocataires hors territoire expérimental
 
 <!-- tableau id=p030-t274 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -712,7 +693,7 @@ S’agissant de l’indicateur 1.1, le rapport final sur l’évaluation de l’
 #### INDICATEUR 2.1 : Différentiel entre le taux de sortie du dispositif des allocataires en territoire expérimental et de ceux hors territoire expérimental
 
 <!-- tableau id=p031-t221 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -729,7 +710,7 @@ Les travaux du comité d’évaluation n’ont pas permis de renseigner cet indi
 #### INDICATEUR 3.1 : Différentiel entre le taux de pérennisation des contrats uniques d’insertion et des contrats aidés
 
 <!-- tableau id=p031-t564 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -748,7 +729,7 @@ En métropole, six mois après sa sortie d’un contrat aidé, un bénéficiaire
 #### INDICATEUR 4.1 : Part des expérimentations d’actions publiques innovantes luttant contre la pauvreté et évaluées par un évaluateur externe positivement au regard des objectifs fixés
 
 <!-- tableau id=p032-t233 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -758,7 +739,7 @@ En métropole, six mois après sa sortie d’un contrat aidé, un bénéficiaire
 #### INDICATEUR 4.2 : Taux de projets menés à terme dans le calendrier prévisionnel
 
 <!-- tableau id=p032-t368 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -774,10 +755,8 @@ S’agissant de l’indicateur 4.1, l’ensemble des projets conduits dans le ca
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p033-t221 pages=33 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -799,10 +778,8 @@ S’agissant de l’indicateur 4.1, l’ensemble des projets conduits dans le ca
 <!-- p. 34 -->
 <!-- entete-page: 34 Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t184 pages=34 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -832,9 +809,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 5 442 337 |
 | AE reportées sur 2010 |  | 0 |
 | CP reportés sur 2010 |  | 4 014 942 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -847,10 +824,8 @@ Expérimentation du RSA pour 382.097 € Autres expériences en matière sociale
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Expérimentation du revenu de solidarité active
-
 <!-- tableau id=p035-t204 pages=35 -->
-ACTION n° 01 : Expérimentation du revenu de solidarité active
+- **Titre** : ACTION n° 01 : Expérimentation du revenu de solidarité active
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -860,10 +835,8 @@ ACTION n° 01 : Expérimentation du revenu de solidarité active
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p035-t353 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -901,10 +874,8 @@ Sur les 4,85 M€ prévus, 4,81 M€ ont été consommés en AE et 4,20 M€ en 
 
 Les frais de gestion - 0,15 M€ - pour le versement de l’allocation de parent isolé entrant dans le champ d’expérimentation du RSA sont également imputés sur cette action. A noter qu’une erreur d’imputation a porté à 5,13 M€ le montant des CP consommées en titre 3. En effet, un paiement de 0,24 M€ a été exécuté par erreur en dépense de fonctionnement alors que la dépense relevait du titre 6 (expérimentation du RMI).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p036-t407 pages=36 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -954,10 +925,8 @@ Sur les 3,5 M€ prévus en LFI, 1,52 M€ en AE=CP ont été consommés dont :
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p037-t536 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -987,10 +956,8 @@ Sur les 30 000 € prévus, 22 133 € ont été consommés en AE et 20 510 € 
 
 En fin d’année 2009, 110 315 € ont été engagés pour la promotion du service civique au sein du secteur associatif initié par le Haut commissaire à la jeunesse. Un versement de CP a été effectué pour couvrir des restes à payer sur la gestion 2008 (fin de PFUE) pour un montant de 44 384 €. Sources : Tableau de bord interne programme 304 et données INDIA
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p038-t306 pages=38 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1031,10 +998,8 @@ Les prévisions du PAP 2009 à hauteur de 880 000 € ont été revues en légè
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p039-t514 pages=39 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1132,10 +1097,8 @@ Généralisation du revenu de solidarité active
 
 Généralisation du revenu de solidarité active
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p042-t635 pages=42 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2009 Crédits directs y.c. FDC et ADP | LFI 2009 après ventilation interne | LFI 2009 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1163,10 +1126,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 441 167 021 |  | 441 167 021 | -141 381 335 | \+403 710 036 |
 <!-- /tableau -->
 
-#### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p043-t422 pages=43 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action |  | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1318,10 +1279,8 @@ La mise en œuvre des trois actions de ce programme s’inscrit le plus souvent 
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t254 pages=51 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,10 +1297,8 @@ La mise en œuvre des trois actions de ce programme s’inscrit le plus souvent 
 | Total des AE consommées |  |  | 5 963 592 | 904 775 653 | 910 739 245 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t479 pages=51 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1363,10 +1320,8 @@ La mise en œuvre des trois actions de ce programme s’inscrit le plus souvent 
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t255 pages=52 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1380,10 +1335,8 @@ La mise en œuvre des trois actions de ce programme s’inscrit le plus souvent 
 | Total des AE consommées |  |  | 5 308 543 | 1 328 229 506 |  | 1 333 538 049 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t441 pages=52 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1418,10 +1371,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 54 -->
 <!-- entete-page: 54 Actions en faveur des familles vulnérables Programme n° 106 CRÉDITS DU PROGRAMME PLR 2009 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p054-t236 pages=54 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2008 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées en 2009 (*) | Crédits de paiement › Consommés en 2008 (*) | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés en 2009 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1446,20 +1397,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p055-t274 pages=55 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20/11/2009 |  |  |  |  |  |  |  | 223 280 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p055-t369 pages=55 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1468,20 +1415,16 @@ ARRÊTÉ DE REPORT
 | Total |  | 1 924 129 |  | 2 266 879 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p055-t498 pages=55 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/12/2009 |  | 80 109 420 |  | 80 109 420 |  |  |  |  |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p055-t594 pages=55 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1497,10 +1440,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2009 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2009.
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (11)
-
-<!-- tableau id=p056-t342 pages=56-57 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
+<!-- tableau id=p056-t342 pages=56-57 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -1575,10 +1517,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
 <!-- p. 58 -->
 <!-- entete-page: 58 Actions en faveur des familles vulnérables Programme n° 106 CRÉDITS DU PROGRAMME PLR 2009 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p058-t137 pages=58 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p058-t137 pages=58 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -1619,10 +1560,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p059-t236 pages=59 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1696,7 +1635,7 @@ ACTION n° 03 : Protection des enfants et des familles
 #### INDICATEUR 1.1 : Pourcentage de départements ayant au moins deux actions de soutien à la fonction parentale pour 10.000 jeunes de moins de 20 ans
 
 <!-- tableau id=p062-t286 pages=62 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1723,7 +1662,7 @@ Le pourcentage de départements ayant au moins deux actions de soutien à la fon
 #### INDICATEUR 2.1 : Pourcentage des allocataires de l’Allocation Parent Isolé (API) qui disposent d’une aide au retour à l’emploi (intéressement, contrats aidés)
 
 <!-- tableau id=p063-t233 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1741,7 +1680,7 @@ Données estimées à partir de l’échantillon national des allocataires de la
 #### INDICATEUR 2.2 : Pourcentage d’allocataires de l’API bénéficiant d’une sortie des minima sociaux
 
 <!-- tableau id=p063-t579 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1770,7 +1709,7 @@ Les modalités de calcul de l’indicateur ne permettent de disposer que des ré
 #### INDICATEUR 3.1 : Proportion d’adoptions internationales réalisées par l’intermédiaire de l’Agence française pour l’adoption
 
 <!-- tableau id=p064-t505 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1797,7 +1736,7 @@ L’adoption internationale devient de plus en plus difficile du fait du dévelo
 #### INDICATEUR 4.1 : Pourcentage des comptes rendus d’appels téléphoniques transmis par le Service national d’accueil téléphonique de l’enfance en danger (SNATED) aux conseils généraux ayant donné lieu à une décision de protection de l’enfance
 
 <!-- tableau id=p065-t543 pages=65 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1816,7 +1755,7 @@ Source des données : DGCS, GIPED.   Enquête annuelle sur échantillon représe
 #### INDICATEUR 4.2 : Pourcentage des établissements faisant l’objet d’un contrôle dans les deux mois suivant un signalement de maltraitance
 
 <!-- tableau id=p066-t216 pages=66 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1839,7 +1778,7 @@ Les résultats du premier sous-indicateur révèlent une activité ainsi qu’un
 #### INDICATEUR 5.1 : Taux de sortie des mesures de protection judiciaire
 
 <!-- tableau id=p067-t221 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1855,7 +1794,7 @@ La sortie des mesures de protection juridique doit être facilitée par les disp
 #### INDICATEUR 5.2 : Part des services mandataires à la protection judiciaire des majeurs pour lesquels le ratio : moyens alloués/mesures gérées est supérieur à la moyenne de plus de 20%
 
 <!-- tableau id=p067-t581 pages=67 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1878,10 +1817,8 @@ Les valeurs de l’indicateur 5-1 sont supérieures aux prévisions et notamment
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p069-t221 pages=69 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1905,10 +1842,8 @@ Une enveloppe complémentaire d’un montant de 82,4 M€ est venue abonder les 
 <!-- p. 70 -->
 <!-- entete-page: 70 Actions en faveur des familles vulnérables Programme n° 106 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p070-t184 pages=70 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1936,9 +1871,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 918 611 154 |
 | AE reportées sur 2010 |  | 7 752 437 |
 | CP reportés sur 2010 |  | 7 885 627 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -1949,10 +1884,8 @@ Le solde des engagements non couverts par des paiements au 31/12/2009 (8) concer
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Accompagnement des familles dans leur rôle de parents
-
 <!-- tableau id=p071-t204 pages=71 -->
-ACTION n° 01 : Accompagnement des familles dans leur rôle de parents
+- **Titre** : ACTION n° 01 : Accompagnement des familles dans leur rôle de parents
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1962,10 +1895,8 @@ ACTION n° 01 : Accompagnement des familles dans leur rôle de parents
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p071-t353 pages=71 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1974,10 +1905,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les montants figurants en AE et CP sont des erreurs d’imputations comptables des services déconcentrés. En effet, il s’agit de dépenses d’intervention et non de fonctionnement : 61 973 € en AE et 58 173 € en CP € au titre des réseaux d’écoute d’appui et d’accompagnement des parents, ainsi que 9 000 € en AE pour le financement d’actions de conseil conjugal et familiale.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t511 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2004,10 +1933,8 @@ Les montants qui apparaissent dans la catégorie « Transferts aux autres collec
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t193 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2054,7 +1981,7 @@ Différents éléments ont altéré cette prévision :
 #### Ecart exécution / prévision
 
 <!-- tableau id=p074-t365 pages=74 -->
-en M€ Prévision Exécution
+- **Titre** : en M€ Prévision Exécution
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2068,10 +1995,8 @@ en M€ Prévision Exécution
 
 Total 601,6 647,6
 
-#### ACTION n° 03 : Protection des enfants et des familles
-
 <!-- tableau id=p074-t526 pages=74 -->
-ACTION n° 03 : Protection des enfants et des familles
+- **Titre** : ACTION n° 03 : Protection des enfants et des familles
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2081,10 +2006,8 @@ ACTION n° 03 : Protection des enfants et des familles
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t676 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2099,10 +2022,8 @@ Les dépenses de titre III de cette action concernent le versement de subvention
 
 Pour ces derniers, une somme de 93 853 € a été réglée pour un disponible voté en LFI de 100 000 €. Le reliquat (21 824 €) résulte d’erreurs d’imputation sur le titre III au lieu du titre VI de certains services déconcentrés (dépenses de tutelles curatelles). Les deux opérateurs du programme 106, le GIP Enfance en danger (GIPED) et l’agence française de l’adoption ont respectivement bénéficié d’une subvention de 2 158 800 € et de 3 618 342 €. Des éléments complémentaires sur ces GIP figurent dans la partie « Opérateurs » de ce rapport annuel de performance. *le GIP enfance en danger ayant perdu son statut d’opérateur à la fin 2009.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t270 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2149,10 +2070,8 @@ Toutefois, l’amélioration de la valeur de ces indicateurs n’a pas été ide
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p078-t221 pages=78 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2167,7 +2086,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p078-t440 pages=78 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (RAP) | Prévision 2009 (Budget prévisionnel) | Réalisation 2009 (Compte financier) |
 | --- | --- | --- | --- |
@@ -2182,10 +2101,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p078-t640 pages=78 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2262,10 +2179,8 @@ Protection des enfants et des familles
 
 Protection des enfants et des familles
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p081-t620 pages=81 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2009 Crédits directs y.c. FDC et ADP | LFI 2009 après ventilation interne | LFI 2009 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2293,10 +2208,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 910 725 527 |  | 910 725 527 | \+74 267 392 | -422 801 236 |
 <!-- /tableau -->
 
-#### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p082-t419 pages=82 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2438,10 +2351,8 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p091-t254 pages=91 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2464,10 +2375,8 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 | Total des AE consommées |  |  | 16 285 537 | -145 293 | 8 979 087 904 | 8 995 228 148 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p091-t530 pages=91 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2495,10 +2404,8 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p092-t255 pages=92 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2518,10 +2425,8 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 | Total des AE consommées |  |  | 18 487 345 |  | 8 399 963 333 |  | 8 418 450 678 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p092-t516 pages=92 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2565,10 +2470,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 94 -->
 <!-- entete-page: 94 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2009 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p094-t236 pages=94 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2008 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées en 2009 (*) | Crédits de paiement › Consommés en 2008 (*) | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés en 2009 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2590,10 +2493,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p094-t608 pages=94 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2008 | Autorisations d’engagement › Prévues en LFI pour 2009 | Autorisations d’engagement › Ouvertes en 2009 | Crédits de paiement › Ouverts en 2008 | Crédits de paiement › Prévus en LFI pour 2009 | Crédits de paiement › Ouverts en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2607,10 +2508,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p095-t274 pages=95 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2619,30 +2518,24 @@ DÉCRET DE TRANSFERT
 | Total |  |  |  |  |  | 2 841 645 |  | 4 412 072 |
 <!-- /tableau -->
 
-#### DÉCRET DE VIREMENT
-
 <!-- tableau id=p095-t403 pages=95 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/07/2009 |  |  |  |  |  | 297 400 |  | 297 400 |
 <!-- /tableau -->
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p095-t498 pages=95 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13/07/2009 |  |  |  |  |  | 6 250 000 |  | 6 250 000 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p095-t594 pages=95 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,10 +2544,8 @@ ARRÊTÉ DE REPORT
 | Total |  | 23 343 290 |  | 56 008 665 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p095-t723 pages=95 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2664,10 +2555,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 96 -->
 <!-- entete-page: 96 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2009 -->
 
-#### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p096-t137 pages=96 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2676,10 +2565,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 344 957 594 |  | 344 957 594 |  |  |  |  |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p096-t266 pages=96 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2695,10 +2582,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2009 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2009.
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (14)
-
-<!-- tableau id=p097-t342 pages=97-99 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
+<!-- tableau id=p097-t342 pages=97-99 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -2783,10 +2669,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 <!-- p. 99 -->
 <!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 157 Handicap et dépendance 99 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (4)
-
-<!-- tableau id=p099-t290 pages=99 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
+<!-- tableau id=p099-t290 pages=99 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -2818,10 +2703,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- p. 100 -->
 <!-- entete-page: 100 Handicap et dépendance Programme n° 157 CRÉDITS DU PROGRAMME PLR 2009 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (9)
-
-<!-- tableau id=p100-t137 pages=100-101 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (9)
+<!-- tableau id=p100-t137 pages=100-101 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (9)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -2877,10 +2761,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (9)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p102-t236 pages=102 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2944,7 +2826,7 @@ ACTION n° 06 : Pilotage du programme
 #### INDICATEUR 1.1 : Délai moyen de traitement des dossiers
 
 <!-- tableau id=p104-t274 pages=104 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2961,7 +2843,7 @@ Depuis 2007, la CNSA fournit les indicateurs du “Délai moyen de traitement de
 #### INDICATEUR 1.2 : Délai moyen de réalisation des mesures décidées par la commission des droits et de l’autonomie
 
 <!-- tableau id=p104-t507 pages=104 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2981,7 +2863,7 @@ Source des données : CNSA/MDPH La CNSA n’a pas été en mesure de fournir l�
 #### INDICATEUR 1.3 : Taux de réformation par les tribunaux des décisions d’attribution d’AAH ayant fait l’objet d’un recours
 
 <!-- tableau id=p105-t166 pages=105 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3001,7 +2883,7 @@ Le taux de réformation des décisions d’attribution d’AAH par les tribunaux
 #### INDICATEUR 2.1 : Part de la rémunération directe versée aux travailleurs employés en ESAT par rapport au SMIC
 
 <!-- tableau id=p105-t658 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3020,7 +2902,7 @@ Cet indicateur doit permettre de mesurer la part de l’implication des ESAT dan
 #### INDICATEUR 2.2 : Nombre de travailleurs d’ESAT concernés par des conventions de mise à disposition conclues dans l’année rapporté au nombre d’entrées en ESAT de l’année de référence
 
 <!-- tableau id=p106-t166 pages=106 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3050,7 +2932,7 @@ La réalisation 2009 des indicateurs modifiés témoigne d’une légère progre
 #### INDICATEUR 3.1 : Proportion d’allocataires de l’allocation adultes handicapés percevant une rémunération d’activité (distinction articles L821-1 et L821-2;)
 
 <!-- tableau id=p107-t233 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3066,7 +2948,7 @@ On a repris la réalisation des années 2007 et 2008 en se limitant aux seuls al
 La prévision du PAP 2009 et la cible 2011 du PAP 2009 s’entendaient sur un public de bénéficiaires de l’AAH quel que soit leur âge. A l’occasion du PAP 2010, de nouveaux indicateurs ont été créés : ils mesurent toujours la proportion d’allocataires de l’AAH de moins de 60 ans en emploi, mais la distinction s’effectue désormais entre emploi en milieu protégé et emploi en milieu ordinaire. Les prévisions pour 2009 étaient ainsi de 12,1 % d’allocataires en milieu protégé et 9 % en milieu ordinaire, soit un total de 21,1 % en 2009.
 
 <!-- tableau id=p107-t446 pages=107 -->
-En revanche la prévision mi-2009 est une prévision circonscrite aux allocataires de moins de 60 ans, et actualisée en fonction des informations connues mi 2009.
+- **Titre** : En revanche la prévision mi-2009 est une prévision circonscrite aux allocataires de moins de 60 ans, et actualisée en fonction des informations connues mi 2009.
 
 | % | 2007 tous âges réalisation | 2007 moins de 60 ans réalisation | 2008 tous âges réalisation | 2008 moins de 60 ans réalisation | 2009 tous âges réalisation | 2009 moins de 60 ans réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3089,7 +2971,7 @@ En un an, près de 6 000 personnes supplémentaires ont cumulé un emploi avec l
 #### INDICATEUR 4.1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- tableau id=p108-t221 pages=108 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3123,10 +3005,8 @@ Deux raisons principales expliquent l’amélioration du taux de réponse aux ap
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p109-t221 pages=109 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3159,7 +3039,7 @@ Une enveloppe complémentaire d’un montant de 345 M€ est venue abonder les c
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p110-t165 pages=110 -->
-Crédits de paiement génération CPER 2000-2006
+- **Titre** : Crédits de paiement génération CPER 2000-2006
 
 | Action | CP 2009 › Prévision | CP 2009 › Consommation | CP sur engagements à couvrir après 2009 › Prévision | CP sur engagements à couvrir après 2009 › Prévision actualisée |
 | --- | --- | --- | --- | --- |
@@ -3169,7 +3049,7 @@ Crédits de paiement génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p110-t272 pages=110 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2009 › Rappel du montant initial | Prévision 2009 › Autorisations d’engagement | Prévision 2009 › Crédits de paiement | Consommation 2009 › Autorisations d’engagement | Consommation 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -3179,7 +3059,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p110-t384 pages=110 -->
-Consommation 2009 (synthèse)
+- **Titre** : Consommation 2009 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -3189,10 +3069,8 @@ Consommation 2009 (synthèse)
 <!-- p. 111 -->
 <!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 157 Handicap et dépendance 111 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p111-t184 pages=111 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3222,9 +3100,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 58 164 894 |
 | AE reportées sur 2010 |  | 160 327 |
 | CP reportés sur 2010 |  | 7 057 184 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -3235,10 +3113,8 @@ La majorité des engagements restant à couvrir par des CP correspond aux opéra
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Évaluation et orientation personnalisée des personnes handicapées
-
 <!-- tableau id=p112-t207 pages=112 -->
-ACTION n° 01 : Évaluation et orientation personnalisée des personnes handicapées
+- **Titre** : ACTION n° 01 : Évaluation et orientation personnalisée des personnes handicapées
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -3248,10 +3124,8 @@ ACTION n° 01 : Évaluation et orientation personnalisée des personnes handicap
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p112-t353 pages=112 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3275,10 +3149,8 @@ Les crédits de cette action concernent la participation au fonctionnement des m
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t193 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3287,10 +3159,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits consommés correspondent aux frais de gestion de l’aide au poste géré par l’Agence de services et de paiement.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t327 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3320,10 +3190,8 @@ En 2009, la rémunération versée par les ESAT sur ses ressources est en moyenn
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p114-t386 pages=114 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3380,10 +3248,8 @@ En 2009, le montant des crédits consommés s’est élevé à 274 830 102 € e
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p116-t673 pages=116 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3399,10 +3265,8 @@ Le montant de 3 760 € en AE et CP des dépenses de fonctionnement autres que c
 
 La consommation de 14,98 M€, au titre des subventions pour charge de service public, finance les dépenses de personnel des professeurs des instituts nationaux pour jeunes handicapés sensoriels. Ce montant se répartit entre l'Institut national pour jeunes aveugles de Paris (3 M€) et les quatre Instituts nationaux pour jeunes sourds (Paris : 3,61 M€ - Bordeaux : 2,22 M€ - Chambéry : 4 M€ et Metz : 2,15 M€). Les instituts de Paris sont historiquement un pôle de référence et d'animation de recherche (pédagogique notamment) vis-à-vis des autres établissements pour déficients sensoriels, y compris à l'étranger. L’INJA, disposant d’un centre de transcription et d'adaptation, est également doté d’une subvention pour l’édition adaptée permettant aux élèves déficients visuels d’accéder à l’ensemble des ouvrages qui leurs sont nécessaires. Les dépenses de subventions aux groupes d’entraide mutuelle relèvent du titre VI et sont par conséquent des dépenses d’intervention et non de fonctionnement. Les crédits issus du fonds de concours prévus en 2009 ont donc été imputés en dépenses d’intervention.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p117-t311 pages=117 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3434,10 +3298,8 @@ L’augmentation des subventions de financeurs autres que l’Etat démontre que
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p118-t524 pages=118 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3447,10 +3309,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Cette dépense « négative » est due aux opérations d’investissement engagées antérieurement à 2009 qui ont été clôturées sur cet exercice, portant pour l’ensemble de l’action à 2,87 M€.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p118-t670 pages=118 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3484,10 +3344,8 @@ Les crédits mobilisés dans le cadre de la lutte contre la maltraitance se sont
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p120-t193 pages=120 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3496,10 +3354,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Cette dépense recouvre les frais d’interprétariat pour les épreuves du CAPEJS – Certificat de professorat de l’enseignement des jeunes sourds – pour un montant de 1 244 € et les frais de justice relatifs aux différents contentieux liés au programme pour un montant de 134 159 €.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p120-t339 pages=120 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3515,10 +3371,8 @@ Ces centres ont une vocation générale d’information sur les problèmes liés
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p121-t221 pages=121 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3533,7 +3387,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p121-t440 pages=121 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (RAP) | Prévision 2009 (Budget prévisionnel) | Réalisation 2009 (Compte financier) |
 | --- | --- | --- | --- |
@@ -3548,10 +3402,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p121-t640 pages=121-122 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3648,10 +3500,8 @@ Pilotage du programme
 
 Pilotage du programme
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p123-t649 pages=123 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2009 Crédits directs y.c. FDC et ADP | LFI 2009 après ventilation interne | LFI 2009 après ventilation externe |
 | --- | --- | --- | --- |
@@ -3685,10 +3535,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 9 036 208 589 |  | 9 036 208 589 | \+386 925 478 | \+583 398 195 |
 <!-- /tableau -->
 
-#### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p124-t470 pages=124 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3827,10 +3675,8 @@ En matière d’égalité professionnelle, la priorité du service porte sur l�
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p132-t254 pages=132 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3851,10 +3697,8 @@ En matière d’égalité professionnelle, la priorité du service porte sur l�
 | Total des AE consommées |  |  | 9 371 889 | 1 171 774 | 15 930 418 | 26 474 081 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p132-t530 pages=132 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3880,10 +3724,8 @@ En matière d’égalité professionnelle, la priorité du service porte sur l�
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p133-t255 pages=133 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3901,10 +3743,8 @@ En matière d’égalité professionnelle, la priorité du service porte sur l�
 | Total des AE consommées |  |  | 9 337 003 | 1 152 455 | -1 | 16 582 908 |  | 27 072 365 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p133-t493 pages=133 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3945,10 +3785,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 135 -->
 <!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 137 Égalité entre les hommes et les femmes 135 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p135-t236 pages=135 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2008 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées en 2009 (*) | Crédits de paiement › Consommés en 2008 (*) | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés en 2009 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3974,10 +3812,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p135-t652 pages=135 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2008 | Autorisations d’engagement › Prévues en LFI pour 2009 | Autorisations d’engagement › Ouvertes en 2009 | Crédits de paiement › Ouverts en 2008 | Crédits de paiement › Prévus en LFI pour 2009 | Crédits de paiement › Ouverts en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3991,10 +3827,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p136-t274 pages=136 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4003,10 +3837,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  | 321 508 |  | 294 592 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p136-t403 pages=136 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4015,20 +3847,16 @@ ARRÊTÉ DE REPORT
 | Total |  |  |  | 58 375 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p136-t532 pages=136 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/06/2009 | 0 | 39 049 | 0 | 39 049 |  |  |  |  |
 <!-- /tableau -->
 
-#### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p136-t627 pages=136 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4040,10 +3868,8 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- p. 137 -->
 <!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 137 Égalité entre les hommes et les femmes 137 -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p137-t137 pages=137 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4059,10 +3885,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2009 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2009.
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p138-t256 pages=138 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p138-t256 pages=138 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -4096,10 +3921,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p139-t236 pages=139 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4179,7 +4002,7 @@ ACTION n° 05 : Soutien du programme égalité entre les hommes et les femmes
 #### INDICATEUR 1.1 : Part des filles, au niveau national, parmi les élèves des terminales des filières scientifiques et technologiques (séries S et STI) dans les lycées. Indicateur associé : nombre de candidatures au Prix de la vocation scientifique et technique des filles
 
 <!-- tableau id=p142-t298 pages=142 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4199,7 +4022,7 @@ Commentaires : Les données concernant la part des filles en terminal scientifiq
 #### INDICATEUR 1.2 : Proportion d’accords collectifs (de branche ou d’entreprise) incluant une clause visant à la réduction des inégalités / nombre total d’accords
 
 <!-- tableau id=p142-t544 pages=142 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4227,7 +4050,7 @@ Définition accords d’entreprise : accords portant sur le thème de « l’ég
 #### INDICATEUR 1.3 : Taux de contrats pour la mixité des emplois signés dans les secteurs de l’industrie et du bâtiment, du transport et de la restauration
 
 <!-- tableau id=p143-t166 pages=143 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4246,7 +4069,7 @@ Dans l’indicateur 1.1, l’objectif poursuivi d’encourager les jeunes filles
 #### INDICATEUR 2.1 : Taux de réponse des permanences téléphoniques nationales
 
 <!-- tableau id=p144-t233 pages=144 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4267,7 +4090,7 @@ Appels traités : appels auxquels une personne de la permanence a répondu.
 #### INDICATEUR 2.2 : Pourcentage de centres dont le coût par personne accueillie est supérieur de 60% au coût moyen des centres
 
 <!-- tableau id=p144-t437 pages=144 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4287,10 +4110,8 @@ La stabilité du taux de réponse de la permanence téléphonique nationale de l
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p145-t221 pages=145 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4314,7 +4135,7 @@ La stabilité du taux de réponse de la permanence téléphonique nationale de l
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- tableau id=p145-t555 pages=145 -->
-Total des autorisations de fongibilité asymétrique délivrées au programme : 156 200 DÉPENSES DE PERSONNEL
+- **Titre** : Total des autorisations de fongibilité asymétrique délivrées au programme : 156 200 DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4339,10 +4160,9 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- p. 146 -->
 <!-- entete-page: 146 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p146-t137 pages=146 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p146-t137 pages=146 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
@@ -4354,10 +4174,8 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p146-t309 pages=146 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP au 31/12/2009 |
 | --- | --- | --- |
@@ -4369,10 +4187,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 180 | 183 |
 <!-- /tableau -->
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p146-t470 pages=146 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -4401,10 +4217,8 @@ En 2009, la consommation en moyenne annuelle s’est élevée à 180 ETPT (sourc
 
 25 entrées ont été enregistrées en 2009 dont 20 en catégorie A et 5 en catégorie B. La date moyenne des entrées est le 16 mai 2009 pour les catégories A et le 4 août 2009 pour les catégories B. Le coût moyen indiciaire et indemnitaire chargé, hors cas pension et prestation sociales d’un agent de catégorie A entrant est de l’ordre de 41 385 euros et 30 650 euros pour un agent de catégorie B. Est également à prendre en compte le recrutement de 3 vacataires de catégorie A à la date moyenne du 11 août 2009 et de 2 catégorie C à la date moyenne du 27 juin 2009.
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p147-t540 pages=147 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- | --- |
@@ -4459,10 +4273,8 @@ Les mesures catégorielles envisagées au titre de 2009 ont été de deux ordres
 
 - l’extension de cette indemnité aux adjoint(e)s de délégués régionaux aux droits des femmes. Toutefois, le dispositif réglementaire instaurant ces mesures n’a pu aboutir en 2009 et les primes concernées, contrairement aux prévisions inscrites dans le PAP 2009, n’ont pu être instaurées.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p148-t595 pages=148 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2008 | LFI 2009 | Réalisation 2009 |
 | --- | --- | --- | --- |
@@ -4479,10 +4291,8 @@ Les montants de la cotisation employeur à la Caisse nationale d’allocations f
 <!-- p. 149 -->
 <!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les hommes et les femmes 149 -->
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p149-t137 pages=149 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévisions | Réalisations |
 | --- | --- | --- | --- |
@@ -4499,10 +4309,8 @@ PRESTATIONS SOCIALES
 <!-- p. 150 -->
 <!-- entete-page: 150 Égalité entre les hommes et les femmes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p150-t184 pages=150 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4530,9 +4338,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 17 060 938 |
 | AE reportées sur 2010 |  | 516 514 |
 | CP reportés sur 2010 |  | 530 405 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -4543,10 +4351,8 @@ Le montant négatif des AE non affectées au 31 décembre 2009 est technique, le
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Accès des femmes aux responsabilités et à la prise de décision
-
 <!-- tableau id=p151-t204 pages=151 -->
-ACTION n° 01 : Accès des femmes aux responsabilités et à la prise de décision
+- **Titre** : ACTION n° 01 : Accès des femmes aux responsabilités et à la prise de décision
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4556,10 +4362,8 @@ ACTION n° 01 : Accès des femmes aux responsabilités et à la prise de décisi
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p151-t353 pages=151 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement C › Prévision LFI | Autorisations d’engagement C › Consommation | rédits de paiement › Prévision LFI | rédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4582,10 +4386,8 @@ Cette action a fait l’objet d’une fongibilité au bénéfice de l’action 3
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p152-t193 pages=152 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4630,10 +4432,8 @@ Les transferts aux autres collectivités comprennent l’attribution de subventi
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p153-t407 pages=153 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4664,10 +4464,8 @@ En 2009, les financements ont concerné également des actions d’accompagnemen
 | Total |  | 10 598 529 | 10 593 531 |
 <!-- /tableau -->
 
-#### ACTION n° 04 : Articulation des temps de vie
-
 <!-- tableau id=p154-t404 pages=154 -->
-ACTION n° 04 : Articulation des temps de vie
+- **Titre** : ACTION n° 04 : Articulation des temps de vie
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4677,10 +4475,8 @@ ACTION n° 04 : Articulation des temps de vie
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p154-t554 pages=154 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement C › Prévision LFI | Autorisations d’engagement C › Consommation | rédits de paiement › Prévision LFI | rédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4703,10 +4499,8 @@ Au niveau local, 152 955 € ont permis de financer 70 associations pour un coû
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p155-t206 pages=155 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4723,10 +4517,8 @@ Le titre 3 a bénéficié d’une fongibilité asymétrique de 0,12 M€ pour pe
 
 - une prestation de service afin de réaliser le fascicule « les chiffres clés de l’égalité 2009 » - le prestataire de service chargé de la plate-forme de pré-accueil du 39 19 durant la campagne d’information à hauteur de 0, 05 M€ - l’impression d’une plaquette dédiée au FGIF - la convention avec la CNAV en vue de la réalisation d’un tableau portant sur la situation comparée des femmes et des hommes d’un établissement à hauteur de 0,06 M€.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p155-t603 pages=155 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4796,10 +4588,8 @@ Soutien du programme égalité entre les hommes et les femmes
 
 Soutien du programme égalité entre les hommes et les femmes
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p156-t676 pages=156 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2009 Crédits directs y.c. FDC et ADP | LFI 2009 après ventilation interne | LFI 2009 après ventilation externe |
 | --- | --- | --- | --- |
@@ -4831,10 +4621,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 26 524 076 | 0 | 26 524 076 | -2 591 268 | -676 253 |
 <!-- /tableau -->
 
-#### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p157-t457 pages=157 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -5021,10 +4809,8 @@ L’organisation territoriale de l’État sur le champ des politiques sanitaire
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p168-t254 pages=168 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5068,10 +4854,8 @@ L’organisation territoriale de l’État sur le champ des politiques sanitaire
 <!-- p. 169 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 169 -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p169-t131 pages=169 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5117,10 +4901,8 @@ L’organisation territoriale de l’État sur le champ des politiques sanitaire
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p170-t255 pages=170 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5164,10 +4946,8 @@ L’organisation territoriale de l’État sur le champ des politiques sanitaire
 <!-- p. 171 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 171 -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p171-t254 pages=171 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5232,10 +5012,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 173 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 173 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p173-t236 pages=173 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2008 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées en 2009 (*) | Crédits de paiement › Consommés en 2008 (*) | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés en 2009 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5267,10 +5045,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 174 -->
 <!-- entete-page: 174 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 CRÉDITS DU PROGRAMME PLR 2009 -->
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p174-t237 pages=174 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2008 | Autorisations d’engagement › Prévues en LFI pour 2009 | Autorisations d’engagement › Ouvertes en 2009 | Crédits de paiement › Ouverts en 2008 | Crédits de paiement › Prévus en LFI pour 2009 | Crédits de paiement › Ouverts en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5284,10 +5060,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p175-t274 pages=175 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5305,10 +5079,8 @@ DÉCRET DE TRANSFERT
 | Total | 1 875 323 | 6 560 138 | 1 875 323 | 1 510 138 | 2 117 432 | 46 079 | 2 117 432 | 111 455 |
 <!-- /tableau -->
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p175-t510 pages=175 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5317,10 +5089,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  | 1 952 497 |  | 1 273 000 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p175-t639 pages=175 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5332,10 +5102,8 @@ ARRÊTÉ DE REPORT
 <!-- p. 176 -->
 <!-- entete-page: 176 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 CRÉDITS DU PROGRAMME PLR 2009 -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p176-t137 pages=176 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5379,10 +5147,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Total | 171 132 | 2 454 187 | 171 132 | 2 454 187 |  |  |  |  |
 <!-- /tableau -->
 
-#### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p176-t685 pages=176 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5394,10 +5160,8 @@ LOI DE FINANCES RECTIFICATIVE
 <!-- p. 177 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales CRÉDITS DU PROGRAMME Programme n° 124 177 -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p177-t137 pages=177 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5409,10 +5173,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p178-t236 pages=178 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5468,7 +5230,7 @@ ACTION n° 06 : Soutien de l’administration sanitaire et sociale
 #### INDICATEUR 1.1 : Taux de personnels de DRASS et de DDASS ayant vocation à rejoindre les ARS affectés en ARS au 31/12/2009
 
 <!-- tableau id=p180-t274 pages=180 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5487,7 +5249,7 @@ Le conseil de modernisation des politiques publiques du 4 avril 2008 a décidé 
 #### INDICATEUR 2.1 : Impact des campagnes nationales
 
 <!-- tableau id=p181-t209 pages=181 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5507,7 +5269,7 @@ La délégation à l’information et à la communication conçoit et met en œu
 #### INDICATEUR 3.1 : Dépassement moyen du délai de transposition des directives
 
 <!-- tableau id=p182-t221 pages=182 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5528,7 +5290,7 @@ L’indicateur de dépassement moyen du délai de transposition des directives s
 #### INDICATEUR 4.1 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition
 
 <!-- tableau id=p183-t233 pages=183 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5551,7 +5313,7 @@ Cet  indicateur a comme cible le respect des engagements affichés pour la mise 
 #### INDICATEUR 5.1 : Performance du pilotage des objectifs de gestion du régime général de sécurité sociale fixés dans les conventions d’objectifs et de gestion
 
 <!-- tableau id=p184-t233 pages=184 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5569,7 +5331,7 @@ Commentaires : L’indicateur 5.1 permet de mesurer la performance du pilotage d
 #### INDICATEUR 5.2 : Proportion des indicateurs des programmes de qualité et d’efficience auxquels une trajectoire d’évolution a été assignée
 
 <!-- tableau id=p184-t502 pages=184 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5604,7 +5366,7 @@ Pour ce qui concerne l’indicateur 1 de l’objectif 5, le score provisoire s�
 #### INDICATEUR 6.1 : Délai moyen de pourvoiement des emplois
 
 <!-- tableau id=p185-t566 pages=185 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2009 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5627,7 +5389,7 @@ Cet indicateur ne suppose pas le remplacement systématique d’une entrée par 
 #### INDICATEUR 7.1 : Dépenses de fonctionnement
 
 <!-- tableau id=p186-t394 pages=186 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5647,7 +5409,7 @@ L’année de référence pour l’analyse de l’évolution des dépenses de fo
 #### INDICATEUR 7.2 : Coût d’exploitation et d’entretien - maintenance au m²
 
 <!-- tableau id=p186-t619 pages=186 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2011 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5678,10 +5440,8 @@ Les objectifs 2009 ont été atteints dans leur totalité puisque, pour l’indi
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p188-t221 pages=188 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5729,10 +5489,8 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- p. 189 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 189 -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p189-t156 pages=189 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5757,10 +5515,9 @@ DÉPENSES DE PERSONNEL
 | FDC et ADP prévus | 285 000 |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p189-t472 pages=189 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p189-t472 pages=189 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
@@ -5782,10 +5539,8 @@ Le schéma d’emploi du programme (hors transfert et décentralisation) s’ét
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p190-t552 pages=190 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP au 31/12/2009 |
 | --- | --- | --- |
@@ -5797,10 +5552,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 13 673 | 13 771 |
 <!-- /tableau -->
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p190-t713 pages=190-191 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -5828,10 +5581,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 L’effectif du programme se répartit entre les actions : état major de l’administration sanitaire et sociale, statistiques, études et recherche, pilotage de la sécurité sociale, soutien de l’administration sanitaire et sociale, gestion des politiques sociales et  gestion des politiques sanitaires. Ces deux dernières concentrent plus des deux tiers de l’effectif du programme et se subdivisent en sous-actions miroirs des programmes de politique. En 2009, la répartition de la consommation d’ETPT entre actions s’est appuyée sur les résultats de l’exercice de répartition entrepris en vue de la partition des effectifs entre les ARS et les DRJSCS. En conséquence, l’écart de la consommation avec la prévision s’explique par l’amélioration en précision de l’instrument de mesure. Par ailleurs, pour certaines actions ou sous actions, l’effectif est entaché d’approximation. C’est le cas lorsque l’action a un effectif faible, ou que son périmètre peut donner lieu à interprétation différente ou encore lorsque l’ETPT d’une action est formé de fractions d’ETPT d’agents polyvalents qui contribuent à plusieurs programmes. Or l’effectif des services déconcentrés est faible (près de 100 agents en moyenne par structure), la proportion d’agents polyvalents y est très forte, et chacun d’eux contribue à plusieurs programmes de politique. On note un effectif inférieur à la prévision pour l’action pilotage de la sécurité sociale ; cet écart coïncide avec la restructuration de cette activité. La mission nationale de contrôle mise en place en 2010 concentre, au niveau national et dans ses pôles régionaux, les effectifs qui étaient dévolus à cette activité dans l’ensemble des services déconcentrés.
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p191-t595 pages=191 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -5852,10 +5603,8 @@ L'effectif géré comprend :
 
 - l'effectif du plafond d'emplois intégralement géré de 13 166, - l'effectif du plafond correspondant aux mises à disposition sortantes (1 292). Il s'agit d'agents mis à disposition d’autres administrations ou d’opérateurs qui contribuent aux missions du secteur santé-solidarité. L'effectif géré pris en compte au dénominateur des ratios est l'effectif compris dans le plafond des emplois. Ce périmètre entraînant une réduction significative du nombre d'agents effectivement gérés (compte tenu de l'importance des effectifs gérés pour d'autres administrations – Travail, Immigration - ou d'autres organismes - soit près de 8 000), un coefficient a été appliqué à l'ensemble de l'effectif gérant pour évaluer la part de cet effectif qui concerne la seule gestion des agents du plafond. Cette évaluation a été faite pour chacune des fonctions RH du tableau. Toutes fonctions RH confondues, l'effectif gérant les agents du plafond d’emploi est de 590 et représente 64 % de la totalité de l'effectif gérant (781 gérant les agents hors plafonds et sous plafond). Les effectifs gérants recensés proviennent de nouvelles remontées d’informations effectuées fin 2009 à l’occasion des travaux préparatoires à la mise en place des ARS. Elles ont fourni une nouvelle photographie de la répartition des agents entre les différentes activités exercées.
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p192-t338 pages=192 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- |
@@ -5918,10 +5667,8 @@ Le GVT positif est évalué à 1,41 % en 2009, ce qui représente une progressio
 | › Catégorie C : | 28 437 € |
 <!-- /tableau -->
 
-#### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p193-t617 pages=193 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2009 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -5940,10 +5687,8 @@ Le niveau des dépenses catégorielles s’explique principalement par l’effor
 
 De plus, ces dépenses sont liées à la mise en application de protocoles d’accord signés par les ministres concernant la revalorisation de la situation de certains corps (médecins et pharmaciens inspecteurs de santé publique et secrétaires administratifs). Enfin, l’impact de la mise en application des taux promus/promouvables se traduit par une dépense liée aux transformations d’emplois occasionnées.
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p194-t225 pages=194 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2008 | LFI 2009 | Réalisation 2009 |
 | --- | --- | --- | --- |
@@ -5957,10 +5702,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 L’écart entre la dépense et la prévision de -10,7 M€ s’explique en grande partie par la réduction de près de 5,48 M€ de la cotisation patronale de décembre au CAS pension entraînée par la décision d’abaissement de 20% du taux de cotisation pour ce mois. L’écart restant de -5,2 M€ pour les civils est à mettre en regard de la surconsommation hors CAS pensions de 4,4 M€ (la dépense hors CAS pension prend en compte le total du montant de 6,17 M€ de la fongibilité asymétrique pour le paiement des emplois vacants des Maisons départementales des personnes handicapées et les mises à disposition de Mayotte) et des 0,8 M€ de crédits du titre 2 non consommés.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p194-t465 pages=194 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévisions | Réalisations |
 | --- | --- | --- | --- |
@@ -5976,10 +5719,8 @@ PRESTATIONS SOCIALES
 
 #### PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
 
-#### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p194-t681 pages=194 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Numéro de décret | Date de signature | Objet | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6021,7 +5762,7 @@ Les crédits restant disponibles sur le programme s’élèvent à 16 981 071 �
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p196-t360 pages=196 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2009 › Rappel du montant initial | Prévision 2009 › Autorisations d’engagement | Prévision 2009 › Crédits de paiement | Consommation 2009 › Autorisations d’engagement | Consommation 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -6030,7 +5771,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p196-t459 pages=196 -->
-Consommation 2009 (synthèse)
+- **Titre** : Consommation 2009 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -6042,10 +5783,8 @@ Le contrat de projet Etat-région de ce programme concerne l’observation socia
 <!-- p. 197 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 197 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p197-t184 pages=197 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -6075,9 +5814,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 50 346 510 |
 | AE reportées sur 2010 |  | 18 673 505 |
 | CP reportés sur 2010 |  | 20 767 394 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -6088,10 +5827,8 @@ Le solde des engagements non couverts par des CP au 31/12/2009, concerne princip
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : État-major de l’administration sanitaire et sociale
-
 <!-- tableau id=p198-t204 pages=198 -->
-ACTION n° 01 : État-major de l’administration sanitaire et sociale
+- **Titre** : ACTION n° 01 : État-major de l’administration sanitaire et sociale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6101,10 +5838,8 @@ ACTION n° 01 : État-major de l’administration sanitaire et sociale
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p198-t353 pages=198 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6118,7 +5853,7 @@ Les dépenses d’état-major regroupent des dépenses de communication (1), de 
 #### 1 - CRÉDITS DE COMMUNICATION
 
 <!-- tableau id=p198-t585 pages=198 -->
-La consommation des crédits de communication interne et externe s’établit comme suit pour 2009 :
+- **Titre** : La consommation des crédits de communication interne et externe s’établit comme suit pour 2009 :
 
 |  |  |
 | --- | --- |
@@ -6145,10 +5880,8 @@ Les dépenses de communication externe se décomposent ainsi :
 
 - colloques et autres opérations (présence sur les salons professionnels) rattachées. Le solde des dépenses a été consacré aux frais d’éditions, routage, PAO, aux actions multimédia (sites internet et intranet et enfin à la presse (abonnements, veille des médias, conférences de presse).
 
-#### 2 – CRÉDITS DE LA COOPÉRATION INTERNATIONALE
-
 <!-- tableau id=p199-t340 pages=199 -->
-2 – CRÉDITS DE LA COOPÉRATION INTERNATIONALE
+- **Titre** : 2 – CRÉDITS DE LA COOPÉRATION INTERNATIONALE
 
 |  |  |
 | --- | --- |
@@ -6164,10 +5897,8 @@ Les dépenses de communication externe se décomposent ainsi :
 
 - la liquidation de factures correspondant à des manifestations organisées dans les dernières semaines de la Présidence française du Conseil de l’Union européenne, par report de crédits de paiement de fonds de concours.
 
-#### 3 - LES DÉPENSES DE FONCTIONNEMENT DE L’INSPECTION GÉNÉRALE DES AFFAIRES SOCIALES (IGAS)
-
 <!-- tableau id=p199-t545 pages=199 -->
-3 - LES DÉPENSES DE FONCTIONNEMENT DE L’INSPECTION GÉNÉRALE DES AFFAIRES SOCIALES (IGAS)
+- **Titre** : 3 - LES DÉPENSES DE FONCTIONNEMENT DE L’INSPECTION GÉNÉRALE DES AFFAIRES SOCIALES (IGAS)
 
 |  |  |
 | --- | --- |
@@ -6177,10 +5908,8 @@ Les dépenses de communication externe se décomposent ainsi :
 
 Les crédits consommés correspondent pour l’essentiel à des paiements de frais de déplacements et de remboursement d’états de frais des inspecteurs de l’Inspection générale des affaires sociales (IGAS).
 
-#### 4 – SUBVENTION POUR CHARGES DE SERVICE PUBLIC DU GIP ESTHER
-
 <!-- tableau id=p199-t645 pages=199 -->
-4 – SUBVENTION POUR CHARGES DE SERVICE PUBLIC DU GIP ESTHER
+- **Titre** : 4 – SUBVENTION POUR CHARGES DE SERVICE PUBLIC DU GIP ESTHER
 
 |  |  |
 | --- | --- |
@@ -6193,10 +5922,8 @@ Il a été alloué au groupement d’intérêt public Ensemble pour une solidari
 <!-- p. 200 -->
 <!-- entete-page: 200 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p200-t150 pages=200 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6238,10 +5965,8 @@ Enfin, 118 820 € ont été versés à des établissements de santé au titre d
 <!-- p. 201 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 201 -->
 
-#### ACTION n° 02 : Statistiques, études et recherche
-
 <!-- tableau id=p201-t147 pages=201 -->
-ACTION n° 02 : Statistiques, études et recherche
+- **Titre** : ACTION n° 02 : Statistiques, études et recherche
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6251,10 +5976,8 @@ ACTION n° 02 : Statistiques, études et recherche
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p201-t297 pages=201 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6289,10 +6012,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les engagements de l'année 2009 sont de 1,5 M€ et les crédits de paiement de 1,23 M€. Un effort particulier a été fait dans ce domaine pour automatiser la production d’enquêtes, renforcer l’utilisation des technologies Web afin d’améliorer la restitution d’informations (exemple des données APA ou du site PLATINE), et informatiser plus efficacement les comptes de la protection sociale.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p202-t471 pages=202 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6313,10 +6034,8 @@ L’important écart entre prévision et réalisation de ces dépenses s’expli
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p203-t193 pages=203 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6326,10 +6045,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement de l’action 3 sont celles engagées par le Défenseur des Enfants pour son fonctionnement courant. Elles se sont élevées à 942 313 € en AE et  943 119 € en CP. L'écart entre la prévision et la consommation est imputable à la prise en charge de manifestations  exceptionnelles incombant à la Défenseure des enfants en 2009 (20ème  anniversaire de la Convention internationale des droits de l'enfant / secrétariat du réseau des Défenseurs en Europe). Il a été  financé par  redéploiement depuis l'action 6. Le solde, soit 400 416 € en AE et 33 904 € en CP correspond à une erreur d’imputation. Ces montants relèvent de la catégorie 64 et non 31 (cf. infra).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p203-t437 pages=203 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6343,7 +6060,7 @@ Le montant de 11 694 471 € couvre le montant versé aux maisons départemental
 <!-- entete-page: 204 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p204-t227 pages=204 -->
-L’écart entre AE et CP relève d’une erreur d’imputation (cf. supra imputation action 4 catégorie 31 et infra imputation action 5 catégorie 64). ACTION n° 04 : Gestion des politiques sanitaires
+- **Titre** : L’écart entre AE et CP relève d’une erreur d’imputation (cf. supra imputation action 4 catégorie 31 et infra imputation action 5 catégorie 64). ACTION n° 04 : Gestion des politiques sanitaires
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6351,10 +6068,8 @@ L’écart entre AE et CP relève d’une erreur d’imputation (cf. supra imput
 | Crédits de paiement 333 419 192 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 0 | 333 419 192 | 335 741 119 | 0 | 335 741 119 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p204-t374 pages=204 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6363,20 +6078,16 @@ DÉPENSES D’INTERVENTION
 
 L’exécution de dépenses d’intervention sur cette action relève d’une erreur d’imputation. Ce montant relève de l'action 3  (transfert aux autres collectivités).
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p204-t506 pages=204 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dotations en fonds propres |  | -394 |  | 0 |
 <!-- /tableau -->
 
-#### ACTION n° 05 : Pilotage de la sécurité sociale
-
 <!-- tableau id=p204-t612 pages=204 -->
-ACTION n° 05 : Pilotage de la sécurité sociale
+- **Titre** : ACTION n° 05 : Pilotage de la sécurité sociale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6389,10 +6100,8 @@ ACTION n° 05 : Pilotage de la sécurité sociale
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p205-t193 pages=205 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6406,10 +6115,8 @@ Les crédits dépensés sur cette action regroupent l’ensemble des projets con
 
 - un transfert de 176 143 € en AE et CP destiné au financement de l’informatique du CEPS par la a été effectué en gestion vers l’action 6 « soutien de l’administration sanitaire et sociale » du programme.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p205-t486 pages=205 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6430,10 +6137,8 @@ Ces dépenses correspondent au financement de la part de l’Etat au fonctionnem
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p206-t193 pages=206 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6443,10 +6148,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Précision méthodologique : 959 351 € ont été imputés par erreur sur le titre des opérations financières. Le montant réel de la consommation d’AE en dépenses de fonctionnement est donc de 219 001 103 €. Par ailleurs, la consommation d’AE retracée ci-dessus au titre de l’action 6 ne tient pas compte des AE annulées sur exercice antérieur (-1 267 259  €) qui sont venues diminuer la consommation réelle. L’écart entre prévision et réalisation pour la consommation des crédits de l’action 6 (hors titre 2) s’explique par l’exécution d’une partie de la dépense sur l’action 3 « soutien des politiques sociales » au profit des Maisons départementales des personnes handicapées (cf. supra).
 
-#### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p206-t375 pages=206 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  | Administration Centrale | Service Déconcentrés | Total |
 | --- | --- | --- | --- |
@@ -6466,10 +6169,8 @@ Les systèmes d'information retracent les consommations des crédits  selon les 
 <!-- p. 207 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 207 -->
 
-#### DÉPENSES D’IMMOBILIER
-
 <!-- tableau id=p207-t135 pages=207 -->
-DÉPENSES D’IMMOBILIER
+- **Titre** : DÉPENSES D’IMMOBILIER
 
 |  | Administration Centrale | Service Déconcentrés | Total |
 | --- | --- | --- | --- |
@@ -6495,10 +6196,8 @@ Les systèmes d'information retracent les consommations des crédits  selon les 
 
 - Rationalisation des implantations : abandon de surfaces à Montparnasse là encore pour atteindre la norme nationale de 12m². Ces efforts conjugués à une politique de maîtrise des coûts sur les dépenses immobilières hors loyers ont permis de contenir en 2009 les dépenses immobilières.
 
-#### DÉPENSES D’INFORMATIQUE
-
 <!-- tableau id=p207-t685 pages=207 -->
-DÉPENSES D’INFORMATIQUE
+- **Titre** : DÉPENSES D’INFORMATIQUE
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6510,10 +6209,8 @@ Une partie des achats informatiques constitue des immobilisations et est comptab
 <!-- p. 208 -->
 <!-- entete-page: 208 Conduite et soutien des politiques sanitaires et sociales Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-#### AUTRES DEPENSES
-
 <!-- tableau id=p208-t286 pages=208 -->
-AUTRES DEPENSES
+- **Titre** : AUTRES DEPENSES
 
 |  | REALISATIONS |
 | --- | --- |
@@ -6538,10 +6235,8 @@ AUTRES DEPENSES
 <!-- p. 209 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales JUSTIFICATION AU PREMIER EURO Programme n° 124 209 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p209-t150 pages=209 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6551,10 +6246,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Il n’y avait pas de prévision d’exécution inscrite au PAP 2009. Figurent au titre des dépenses pour immobilisations corporelles de l’État  le paiement de loyers avec option d’achat pour un montant de 2 568 055 €  en CP. L’engagement antérieur à 2009 des baux concernés justifie de l’important écart de consommation entre AE et CP sur ce titre. Sont également comptabilisés les dépenses liées aux locaux, telles que désamiantage, sécurité incendie et sécurité électrique à hauteur de  ainsi que les achats de véhicules, de matériels de bureaux et de mobiliers pour un montant de 2 274 052 €. Les dépenses du domaine informatique telles que matériel informatique appartenant à l’État et acquisitions de logiciels se partagent entre dépenses pour immobilisations corporelles et incorporelles. Elles se sont élevées à  3 166 084 € en AE et  1 789 809 € en CP.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p209-t409 pages=209 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6576,10 +6269,8 @@ L’écart entre prévision et réalisation résulte de plusieurs facteurs : Le 
 
 - Enfin, 1 149 5467 € en AE et 1 878 6578 € en CP ont été versés par les services déconcentrés à divers établissements publics et organismes au titre notamment du remboursement de personnels mis à disposition.
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p210-t374 pages=210 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6845,10 +6536,8 @@ ET REFORME DE L’ETAT
 <!-- p. 213 -->
 <!-- entete-page: PLR 2009 Conduite et soutien des politiques sanitaires et sociales ANALYSE DES COÛTS Programme n° 124 213 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p213-t171 pages=213 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2009 Crédits directs y.c. FDC et ADP | LFI 2009 après ventilation interne | LFI 2009 après ventilation externe |
 | --- | --- | --- | --- |
@@ -6879,10 +6568,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 1 048 948 377 | 0 | 1 048 948 377 | -11 740 502 | -6 772 169 |
 <!-- /tableau -->
 
-#### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p213-t662 pages=213 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -6958,7 +6645,7 @@ Globalement, 89,66% des crédits du programme 124 « Conduite et soutien des pol
 <!-- /tableau -->
 
 <!-- tableau id=p215-t523 pages=215 -->
-La part des crédits à répartir du programme 124 vers les  programmes destinataires est  de :
+- **Titre** : La part des crédits à répartir du programme 124 vers les  programmes destinataires est  de :
 
 |  |  |
 | --- | --- |

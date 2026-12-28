@@ -267,10 +267,8 @@ Partagé par tous les services intervenant pour la mise en œuvre du programme, 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -288,10 +286,8 @@ Partagé par tous les services intervenant pour la mise en œuvre du programme, 
 | Totaux |  | 6 651 487 073 | 1 365 044 493 | 236 646 655 | 490 000 | 8 253 668 221 | 8 010 190 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t535 pages=17 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -314,10 +310,8 @@ Partagé par tous les services intervenant pour la mise en œuvre du programme, 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -335,10 +329,8 @@ Partagé par tous les services intervenant pour la mise en œuvre du programme, 
 | Totaux |  | 6 602 120 960 | 1 241 247 408 | 457 454 664 | 82 000 | 8 300 905 032 | 9 277 400 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t535 pages=18 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -359,10 +351,8 @@ Partagé par tous les services intervenant pour la mise en œuvre du programme, 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2007 Gestion fiscale et financière de l’État et du secteur public local CRÉDITS DU PROGRAMME Programme n° 156 19 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -388,10 +378,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
-## DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p020-t254 pages=20 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p020-t254 pages=20 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -408,10 +397,8 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -751,10 +738,8 @@ Cette action comporte, en premier lieu, les dépenses correspondant à des fonct
 
 Le civisme fiscal s’exprime par l’accomplissement volontaire de leurs démarches et obligations fiscales par les contribuables. Il constitue un enjeu stratégique à l’horizon de la décennie pour la DGI et la DGCP. Il concerne en premier lieu le civisme déclaratif, mais aussi et surtout le civisme de paiement, garant du niveau et de la régularité des rentrées fiscales attendues par l’État. La réalisation de cet objectif s’appuie, d’une part, sur un traitement efficace des déclarations et moyens de paiement et d’autre part, sur le développement des téléprocédures offertes aux usagers, gage d’un surcroît de simplicité et de fiabilité des démarches. Les indicateurs traduisent la mise en œuvre de l’objectif en mesurant la part des impôts acquittés spontanément à la DGI (indicateur 1), la part d’usagers particuliers respectant leurs obligations en matière d’impôt sur le revenu (indicateur 2) et le civisme de paiement des contribuables par le taux brut de recouvrement des impôts sur rôle (indicateur 3).
 
-## INDICATEUR 1.1 : Part des impôts acquittés spontanément à la DGI
-
 <!-- tableau id=p034-t409 pages=34 -->
-INDICATEUR 1.1 : Part des impôts acquittés spontanément à la DGI
+- **Titre** : INDICATEUR 1.1 : Part des impôts acquittés spontanément à la DGI
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -763,10 +748,8 @@ INDICATEUR 1.1 : Part des impôts acquittés spontanément à la DGI
 
 Précisions méthodologiques : Source des données : DGI Exprimé en taux, cet indicateur comporte au numérateur le montant total des paiements effectués dans les délais et au dénominateur les créances brutes, c’est-à-dire le total des paiements intervenus dans les délais auquel s’ajoute celui des prises en charge correspondant aux déclarations non accompagnées du paiement, total ou partiel, de l’impôt déclaré comme dû par l’usager. Compte tenu des enjeux financiers pour l’État, la cible est d’abord de consolider les bons résultats déjà atteints (entre 98 et 98,5 %). Cet indicateur est décliné dans chaque DSF et fait l’objet d’une mesure tous les trimestres. A compter de 2006, son périmètre intègre l’impôt sur les sociétés et la taxe sur les salaires.
 
-## INDICATEUR 1.2 : Part d’usagers particuliers respectant leurs obligations en matière d’impôt sur le revenu.
-
 <!-- tableau id=p034-t605 pages=34 -->
-INDICATEUR 1.2 : Part d’usagers particuliers respectant leurs obligations en matière d’impôt sur le revenu.
+- **Titre** : INDICATEUR 1.2 : Part d’usagers particuliers respectant leurs obligations en matière d’impôt sur le revenu.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -778,10 +761,8 @@ Précisions méthodologiques : Source des données : DGI Exprimé en taux, cet i
 <!-- p. 35 -->
 <!-- entete-page: PLF 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 35 -->
 
-## INDICATEUR 1.3 : Taux brut de recouvrement des impôts sur rôle.
-
 <!-- tableau id=p035-t143 pages=35 -->
-INDICATEUR 1.3 : Taux brut de recouvrement des impôts sur rôle.
+- **Titre** : INDICATEUR 1.3 : Taux brut de recouvrement des impôts sur rôle.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -792,10 +773,8 @@ Précisions méthodologiques : Le taux brut de recouvrement des impôts sur rôl
 
 Souhaitant être une administration de service de référence en France, l’administration fiscale, s’engage à mettre en œuvre une série d’engagements précis, mesurables, applicables dans tous les domaines et visant à faciliter l’impôt pour l’usager, chaque fois qu’il est en contact avec elle. Différents indicateurs ont été définis à cet effet dans le cadre du programme «Pour vous faciliter l’impôt» (PVFI). Par ailleurs, et grâce à la refonte de leurs systèmes d’information, la DGI et la DGCP s’engagent à devenir des administrations multi-accès, de sorte que les usagers aient à leur disposition, outre les canaux plus traditionnels du guichet, du courrier et du téléphone, des possibilités de liaisons dématérialisées via Internet. Ces nouveaux services s’inscrivent pleinement dans la mise en place d’une e-administration qui, par ailleurs, permettra à l’usager, particulier comme professionnel, d’avoir accès à distance à son compte fiscal dématérialisé. Les indicateurs associés à cet objectif mesurent la mise en œuvre effective des engagements du programme «Pour vous faciliter l’impôt» (indicateur 1) et le développement des procédures dématérialisées (indicateur 2).
 
-## INDICATEUR 2.1 : Niveau de mise en oeuvre effective des engagements du programme « Pour vous faciliter l’impôt », commun à la DGI et à la DGCP.
-
 <!-- tableau id=p035-t542 pages=35 -->
-INDICATEUR 2.1 : Niveau de mise en oeuvre effective des engagements du programme « Pour vous faciliter l’impôt », commun à la DGI et à la DGCP.
+- **Titre** : INDICATEUR 2.1 : Niveau de mise en oeuvre effective des engagements du programme « Pour vous faciliter l’impôt », commun à la DGI et à la DGCP.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -826,10 +805,8 @@ Précisions méthodologiques : L’indicateur correspond à l’agrégation pond
 
 Source des données : Selon les engagements du programme PVFI, les mesures sont effectuées soit par un prestataire externe, soit par des enquêtes diligentées par les corps d’audit interne de la DGI et de la DGCP. (*) l’engagement concernant les réponses à tous les appels aboutis est mesuré par deux indicateurs PVFI13 et PVFI14
 
-## INDICATEUR 2.2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
-
 <!-- tableau id=p036-t273 pages=36 -->
-INDICATEUR 2.2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
+- **Titre** : INDICATEUR 2.2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -847,10 +824,8 @@ La mise en œuvre de cet objectif repose d’une part sur la détection, puis la
 <!-- p. 37 -->
 <!-- entete-page: PLF 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 37 -->
 
-## INDICATEUR 3.1 : Pourcentage des contrôles réprimant les fraudes les plus graves.
-
 <!-- tableau id=p037-t143 pages=37 -->
-INDICATEUR 3.1 : Pourcentage des contrôles réprimant les fraudes les plus graves.
+- **Titre** : INDICATEUR 3.1 : Pourcentage des contrôles réprimant les fraudes les plus graves.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -859,10 +834,8 @@ INDICATEUR 3.1 : Pourcentage des contrôles réprimant les fraudes les plus grav
 
 Précisions méthodologiques : A compter de 2006-2008, les modalités de calcul de l’indicateur sont plus exigeantes, ce qui explique les cibles retenues. Cet indicateur, exprimé en taux, comprend au dénominateur, le nombre des opérations de contrôle fiscal sur place réalisées au cours d’une année, et au numérateur, les opérations dites à caractère répressif, c’est-à-dire ayant abouti à l’application d’un niveau élevé de sanctions exclusives de bonne foi, défaillance déclarative, et/ou ayant donné lieu à propositions de poursuites pénales. Commun à toutes les catégories d’usagers, cet indicateur est décliné dans chaque direction des services fiscaux et fait l’objet d’une mesure chaque trimestre. Source des données : DGI
 
-## INDICATEUR 3.2 : Taux brut de recouvrement DGI et DGCP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2.
-
 <!-- tableau id=p037-t331 pages=37 -->
-INDICATEUR 3.2 : Taux brut de recouvrement DGI et DGCP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2.
+- **Titre** : INDICATEUR 3.2 : Taux brut de recouvrement DGI et DGCP en droits et pénalités sur créances de contrôle fiscal externe au titre de l’année N-2.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -871,10 +844,8 @@ INDICATEUR 3.2 : Taux brut de recouvrement DGI et DGCP en droits et pénalités 
 
 Précisions méthodologiques : Exprimé en taux, cet indicateur comprend au dénominateur, le total des créances issues du contrôle fiscal externe, au titre d’une année et, au numérateur, les droits et pénalités encaissés sur lesdites créances, total arrêté au 31 décembre de la 2e année suivant celle de la prise en charge. Cette mesure de la qualité du contrôle fiscal porte sur la totalité des créances y compris celles en procédures collectives, mais à l’exception des créances relatives aux impôts directs locaux. Jusqu’en 2005, les créances de contrôle fiscal sur des entreprises faisant l’objet d’une procédure de redressement judiciaire ou de liquidation judiciaire étaient exclues du champ de l’indicateur. La décision de les intégrer à compter de 2006 a répondu au souci de disposer d’un indicateur global sur la performance du contrôle fiscal externe, notamment en termes de recouvrement. Toutefois, en raison de leur nature particulière, ces créances présentent des perspectives de recouvrement affectées d’un fort aléa, sur lesquelles les comptables de l’État ne disposent quasiment pas de leviers d’action. Cela s’est traduit par une révision de la performance attendue, qui représente environ 8 à 10 points par rapport à la définition antérieure de l’indicateur. Sur le long terme, et bien qu’en retrait par rapport aux performances 2003-2004 (exceptionnellement élevées), les cibles 2005-2006 traduisent néanmoins une progression continue de la performance des administrations fiscales. Source des données : DGI et DGCP
 
-## INDICATEUR 3.3 : Taux de recouvrement contentieux des amendes et condamnations pécuniaires.
-
 <!-- tableau id=p037-t561 pages=37 -->
-INDICATEUR 3.3 : Taux de recouvrement contentieux des amendes et condamnations pécuniaires.
+- **Titre** : INDICATEUR 3.3 : Taux de recouvrement contentieux des amendes et condamnations pécuniaires.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -890,10 +861,8 @@ Précisions méthodologiques : Le taux de recouvrement contentieux des amendes r
 
 Les administrations financières s’engagent à améliorer les conditions dans lesquelles elles exercent leurs actions tout en en réduisant le coût pour la collectivité, ce dont témoignent, de manière complémentaire, les taux d’intervention et la mesure de la productivité. La production annuelle des taux d’intervention (indicateurs 1 et 2) permet de mesurer le rapport entre les coûts des administrations financières et les masses financières qu’elles sont chargées de collecter ou de payer. Initiée dès 1999 dans le domaine fiscal (taux d’intervention sur l’impôt), cette démarche a été étendue aux recettes non fiscales des collectivités locales, aux recettes douanières et, enfin, au paiement des dépenses publiques. La mesure des gains de productivité réalisés, quelle que soit leur source (dispositions législatives ou réglementaires, projets de modernisation conduits en interne, modification des méthodes de travail, etc) est évaluée à travers l'évolution comparée des principales charges et des effectifs affectés aux missions, désormais traduite, depuis 2005, dans un nouvel indicateur synthétique (indicateur 3). Cet indicateur de productivité est calculé selon une base méthodologique homogène, dans chacun des deux réseaux de la DGI et de la DGCP, ce qui permet au final de rendre compte de l’évolution globale de la productivité de ces deux administrations.
 
-## INDICATEUR 4.1 : Taux d’intervention sur les recettes.
-
 <!-- tableau id=p038-t384 pages=38 -->
-INDICATEUR 4.1 : Taux d’intervention sur les recettes.
+- **Titre** : INDICATEUR 4.1 : Taux d’intervention sur les recettes.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -919,10 +888,8 @@ Précisions méthodologiques : Taux d’intervention sur les recettes : Les chif
 
 - Coûts de gestion des impôts (DGI et DGCP) : Ce sous indicateur indique la valeur absolue du numérateur du taux d’intervention global sur les recettes fiscales, à savoir, les coûts complets de gestion des impôts par la DGI et la DGCP, calculés selon la méthodologie issue de la mission Lépine. Les prévisions effectuées pour 2008 s’entendent à valeur du point fonction publique constante par rapport à celle en vigueur dans le PLF 2007. Source des données : DGI et DGCP - Coûts de gestion des recettes douanières (DGDDI) : Ce sous indicateur indique la valeur absolue du numérateur du taux d’intervention sur les recettes douanières, à savoir, les coûts complets des services douaniers intervenant directement dans le processus fiscal d’établissement de l’assiette, de contrôle et du recouvrement des impôts, complété par une quote-part des coûts des services "soutien" de la DGDDI (calculée au prorata des effectifs). Les chiffres du PAP 2006 ont été actualisés compte tenu des travaux menés dans le cadre de l'élaboration du contrat pluriannuel de performance (2006-2008). Source des données : DGDDI
 
-## INDICATEUR 4.2 : Taux d’intervention sur les dépenses.
-
 <!-- tableau id=p039-t528 pages=39 -->
-INDICATEUR 4.2 : Taux d’intervention sur les dépenses.
+- **Titre** : INDICATEUR 4.2 : Taux d’intervention sur les dépenses.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -943,10 +910,8 @@ Précisions méthodologiques :
 <!-- p. 40 -->
 <!-- entete-page: 40 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 4.3 : Taux annuel d’évolution de la productivité globale DGI-DGCP.
-
 <!-- tableau id=p040-t164 pages=40 -->
-INDICATEUR 4.3 : Taux annuel d’évolution de la productivité globale DGI-DGCP.
+- **Titre** : INDICATEUR 4.3 : Taux annuel d’évolution de la productivité globale DGI-DGCP.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -966,10 +931,8 @@ Cet objectif, décliné au niveau local dans l’ensemble du réseau de la DGCP,
 <!-- p. 41 -->
 <!-- entete-page: PLF 2007 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 41 -->
 
-## INDICATEUR 5.1 : Indice des jours-anomalies constatés dans la comptabilité de l’Etat.
-
 <!-- tableau id=p041-t143 pages=41 -->
-INDICATEUR 5.1 : Indice des jours-anomalies constatés dans la comptabilité de l’Etat.
+- **Titre** : INDICATEUR 5.1 : Indice des jours-anomalies constatés dans la comptabilité de l’Etat.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -978,10 +941,8 @@ INDICATEUR 5.1 : Indice des jours-anomalies constatés dans la comptabilité de 
 
 Année de référence = 2005 = base 100 Précisions méthodologiques : L’indicateur mesure le délai de régularisation des anomalies constatées sur les soldes des comptes à tout moment de l’année. La valeur obtenue représente le cumul sur une année du nombre de jours durant lesquels les comptes sont en anomalie (exemple : une anomalie régularisée en j+4 par rapport à sa date de révélation par le système se traduit par 4 jours/anomalie). Le résultat est mis en base 100 en 2005 afin de mesurer les progrès par rapport à cette référence initiale. Source des données : DGCP
 
-## INDICATEUR 5.2 : Volumes financiers des processus comptables fiabilisés par l’audit comptable et financier.
-
 <!-- tableau id=p041-t340 pages=41 -->
-INDICATEUR 5.2 : Volumes financiers des processus comptables fiabilisés par l’audit comptable et financier.
+- **Titre** : INDICATEUR 5.2 : Volumes financiers des processus comptables fiabilisés par l’audit comptable et financier.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -990,10 +951,8 @@ INDICATEUR 5.2 : Volumes financiers des processus comptables fiabilisés par l�
 
 Précisions méthodologiques : Cet indicateur, mis en place en 2006, parallèlement au volet comptable de la LOLF, représente le rapport, exprimé en % cumulés, entre les volumes financiers correspondant aux processus comptables audités (en milliards d'euros) et les volumes financiers globaux soumis à certification (total du bilan et du compte de résultat de l’État en milliards d’euros). Exemples de processus comptable qui seront soumis à audit : paye des agents de l’État, recouvrement des impôts sur rôles. Source des données : DGCP
 
-## INDICATEUR 5.3 : Indice agrégé de suivi qualitatif des comptes locaux.
-
 <!-- tableau id=p041-t506 pages=41 -->
-INDICATEUR 5.3 : Indice agrégé de suivi qualitatif des comptes locaux.
+- **Titre** : INDICATEUR 5.3 : Indice agrégé de suivi qualitatif des comptes locaux.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,10 +966,8 @@ La qualité du service rendu aux ordonnateurs et aux fournisseurs de l’État e
 <!-- p. 42 -->
 <!-- entete-page: 42 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 6.1 : Délai de paiement des dépenses publiques.
-
 <!-- tableau id=p042-t323 pages=42 -->
-INDICATEUR 6.1 : Délai de paiement des dépenses publiques.
+- **Titre** : INDICATEUR 6.1 : Délai de paiement des dépenses publiques.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,10 +991,8 @@ Acteur de la décentralisation, le Trésor public oriente ses actions autour de 
 
 A l’horizon 2008, ces conventions devraient couvrir 50% du nombre des collectivités ciblées. Le pilotage local s’appuie sur un indicateur mesurant le taux de réalisation effective des actions prévues dans les CSCF (indicateur n°1). Par ailleurs et de manière plus générale, la promotion de la dématérialisation des principaux flux relatifs à la gestion financière et comptable du secteur local (titres de recettes, mandats et pièces justificatives, paye) constitue un axe fort de modernisation des processus et d’optimisation des moyens. La conduite d’une action résolue en matière de dématérialisation s’appuie elle aussi sur une dynamique partenariale, dont l’efficacité sera mesurée par le taux de couverture de la dématérialisation dans le secteur public local (indicateur n°2). Le potentiel ciblé de la dématérialisation est constitué de plus de 4700 unités, soit pour chaque domaine (recettes, dépenses, paye), les collectivités et établissements publics locaux les plus importants, au sein desquels la diffusion de procédures dématérialisées représente un intérêt et un enjeu privilégiés.
 
-## INDICATEUR 7.1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF).
-
 <!-- tableau id=p043-t298 pages=43 -->
-INDICATEUR 7.1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF).
+- **Titre** : INDICATEUR 7.1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF).
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1046,10 +1001,8 @@ INDICATEUR 7.1 : Taux de réalisation des actions des conventions de service com
 
 Précisions méthodologiques : L’indicateur rapporte le nombre d’actions dont la réalisation est devenue effective avant le 31/12/n, s’agissant des conventions signées au 31/12/n-1, au nombre total d’actions prévues dans les conventions de services comptable et financier conclues au 31/12/n-1. Source des données : DGCP
 
-## INDICATEUR 7.2 : Taux de couverture de la dématérialisation dans le secteur public local.
-
 <!-- tableau id=p043-t460 pages=43 -->
-INDICATEUR 7.2 : Taux de couverture de la dématérialisation dans le secteur public local.
+- **Titre** : INDICATEUR 7.2 : Taux de couverture de la dématérialisation dans le secteur public local.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1065,10 +1018,8 @@ Le principal dysfonctionnement qui peut affecter la chaîne de traitement des pe
 
 Le second indicateur complète le précédent en mesurant le taux de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine. L’indicateur correspond à des situations humaines difficiles, dans lesquelles il est important que les ayants cause n’aient pas à souffrir de dysfonctionnements administratifs. Au demeurant, il s’agit de dossiers rendus de plus en plus complexes du fait de la recomposition des familles : le Service doit donc, dans des délais extrêmement brefs, effectuer des vérifications de situations familiales parfois lourdes. Il sera également rendu compte en exécution de la dispersion des résultats obtenus par rapport à la cible fixée. Le troisième indicateur mesure la capacité du service à répondre aux usagers dans des délais rapides et prévisibles. Il s'agit, depuis 2005, d'un indicateur composite, qui évalue le pourcentage de courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques. Cet indicateur doit être enrichi par un item supplémentaire intégrant la qualité de la réponse téléphonique. Une étude est en cours afin de définir les éléments à prendre en compte ainsi que les modalités de mise en œuvre. Dans les prochaines années, le Service des Pensions aura à faire face aux conséquences du « papy-boom » de la fonction publique. De 2003 à 2008, le nombre annuel de départs en retraite devrait passer de 85.000 à 98.000. Dans ces conditions, les cibles de résultats doivent être fixées à des niveaux réalistes, le maintien ou une progression limitée de la valeur des cibles des  indicateurs de qualité de service représentant, dans un tel contexte d’accroissement des dossiers à traiter, un niveau de performance élevé.
 
-## INDICATEUR 8.1 : Pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines.
-
 <!-- tableau id=p044-t371 pages=44 -->
-INDICATEUR 8.1 : Pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines.
+- **Titre** : INDICATEUR 8.1 : Pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1077,10 +1028,8 @@ INDICATEUR 8.1 : Pourcentage de dossiers de départs en retraite urgents traité
 
 Les cibles fixées pour 2006 et 2007 tiennent compte de l'augmentation attendue du nombre de dossiers à traiter par le service des pensions. Précisions méthodologiques : Mode de calcul : l'indicateur prend en compte les dossiers en instance un mois avant la date d'effet de la pension, augmentés des dossiers reçus au Service des Pensions dans le mois précédant l'entrée en vigueur de la pension et mesure le taux de ces dossiers traités par le service des pensions dans un délai de deux semaines. Source des données : service des pensions.
 
-## INDICATEUR 8.2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine.
-
 <!-- tableau id=p044-t570 pages=44 -->
-INDICATEUR 8.2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine.
+- **Titre** : INDICATEUR 8.2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1089,10 +1038,8 @@ INDICATEUR 8.2 : Pourcentage de dossiers de demandes de pensions de réversion t
 
 Les cibles fixées pour 2006 et 2007 tiennent compte de l'augmentation attendue du nombre de dossiers à traiter par le service des pensions. Précisions méthodologiques : Mode de calcul : l’indicateur mesure le taux des dossiers de demandes de pensions de réversion traités dans le délai d’une semaine. Source des données : service des pensions.
 
-## INDICATEUR 8.3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
-
 <!-- tableau id=p044-t741 pages=44 -->
-INDICATEUR 8.3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
+- **Titre** : INDICATEUR 8.3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,10 +1069,8 @@ Source des données : service des pensions.
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p046-t221 pages=46 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1143,10 +1088,8 @@ Source des données : service des pensions.
 | Totaux |  | 6 651 487 073 | 1 602 181 148 | 8 253 668 221 | 6 651 487 073 | 1 485 750 788 | 8 137 237 861 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p046-t524 pages=46 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1173,7 +1116,7 @@ La répartition des emplois pour 2006 mentionnée dans le premier tableau relati
 <!-- entete-page: PLF 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 47 -->
 
 <!-- tableau id=p047-t168 pages=47 -->
-Toutefois, l'effet de diverses décisions prises en fin de gestion 2005 et cette année a conduit à actualiser la ventilation des emplois par catégorie de la façon suivante :
+- **Titre** : Toutefois, l'effet de diverses décisions prises en fin de gestion 2005 et cette année a conduit à actualiser la ventilation des emplois par catégorie de la façon suivante :
 
 | Catégorie d’emplois | Répartition actualisée pour 2006 |
 | --- | --- |
@@ -1186,10 +1129,8 @@ Toutefois, l'effet de diverses décisions prises en fin de gestion 2005 et cette
 
 C’est à partir de la répartition ci-dessus, plus fidèle à la réalité, que sont indiqués les différents éléments mentionnés ci-après (hypothèse de flux d’entrée et de sortie, calcul du GVT, calcul des coûts moyens). Pour 2007, le plafond d’emplois du programme s’élève à 129.083 ETPT qui se répartissent pour 1,51% en agents de catégorie A+, 22,08% de catégories A,  33,30% de catégorie B et 43,11% d’agents de catégorie C. Les coûts moyens des agents du programme sont de 87.782 euros pour un agent de catégorie A+, 51.547 euros pour un agent de catégorie A, 34.065 euros pour un agent de catégorie B, et 26.505 euros pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales. Le programme connaît une diminution de son plafond d’emplois par rapport à 2006 de 2.458 ETPT. Pour l’année 2007, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
-## HYPOTHESES DE SORTIE
-
 <!-- tableau id=p047-t505 pages=47 -->
-HYPOTHESES DE SORTIE
+- **Titre** : HYPOTHESES DE SORTIE
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -1203,10 +1144,8 @@ Toutes catégories confondues, 3.793 départs définitifs sont prévus, dont 3.4
 <!-- p. 48 -->
 <!-- entete-page: 48 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## HYPOTHESES D’ENTREES
-
 <!-- tableau id=p048-t152 pages=48 -->
-HYPOTHESES D’ENTREES
+- **Titre** : HYPOTHESES D’ENTREES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -1251,10 +1190,8 @@ Une enveloppe pour les mesures catégorielles de 41,82 millions d’euros a ét�
 
 - la prise en considération de la performance par un intéressement lié aux résultats.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p049-t413 pages=49 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1311,7 +1248,7 @@ A) Le programme « Gestion fiscale et financière de l’État et du secteur pub
 ## 1 - Le programme Copernic
 
 <!-- tableau id=p051-t154 pages=51 -->
-Crédits hors dépenses de personnel
+- **Titre** : Crédits hors dépenses de personnel
 
 | Programme Copernic | Titre 3 | Titre 5 | Total |
 | --- | --- | --- | --- |
@@ -1328,7 +1265,7 @@ Initié début 2001 et d'une durée prévisionnelle de 9 ans, le programme Coper
 Ces équipes (pour l’essentiel celles des 7 bureaux du SCN COPERNIC et celles de la sous-direction de l’informatique en charge de la maîtrise d'œuvre de COPERNIC) sont installées sur des sites distincts (Bercy, Val-de-Fontenay, Noisiel, Nantes). Les autorisations d’engagement et crédits de paiements correspondants sont imputés sur l’action soutien dont la présentation figure dans la justification au premier euro par action. 2 - Le programme Hélios
 
 <!-- tableau id=p052-t242 pages=52 -->
-Crédits hors dépenses de personnel
+- **Titre** : Crédits hors dépenses de personnel
 
 | Programme Hélios | Titre 3 | Titre 5 | Total |
 | --- | --- | --- | --- |
@@ -1377,10 +1314,8 @@ Dans le contexte de la mise en œuvre de la loi organique relative aux lois de f
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Fiscalité des grandes entreprises
-
 <!-- tableau id=p055-t231 pages=55 -->
-ACTION n° 01 : Fiscalité des grandes entreprises
+- **Titre** : ACTION n° 01 : Fiscalité des grandes entreprises
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1388,10 +1323,8 @@ ACTION n° 01 : Fiscalité des grandes entreprises
 | Crédits de paiement | 45 570 340 | 8 869 035 | 54 439 375 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p055-t359 pages=55 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1404,10 +1337,8 @@ VENTILATION DES EFFECTIFS
 
 Les emplois affectés à l’action Fiscalité des grandes entreprises correspondent aux personnels de la direction des grandes entreprises et de la direction des vérifications nationales et internationales affectés à 100% sur l’action, soit un total de 798 ETPT, contre 932 en loi de finances pour 2006. Bien que les effectifs de la DGE soient en augmentation, cette baisse correspond à la sortie du périmètre d'agents de divers services support (centres informatiques, directions des services fiscaux, école nationale des impôts, école nationale du cadastre, CNFP, etc) qui étaient ventilés de manière forfaitaire pour le PLF 2006 sur l'ensemble des actions, et qui figurent aujourd’hui dans l'action soutien. L’action n°01 mobilise 0,69 % du total des crédits du titre 2 du programme, compte tenu du volume global des ETPT prévus pour cette action et leur structure par catégorie. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p055-t650 pages=55 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1432,10 +1363,8 @@ La direction des grandes entreprises (DGE) assure la gestion des dossiers des en
 | Crédits de paiement | 1 549 785 745 | 59 512 930 | 1 609 298 675 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p056-t521 pages=56 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1455,10 +1384,8 @@ Les emplois affectés à l’action Fiscalité des PME correspondent :
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t197 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1511,7 +1438,7 @@ BIC/IS : bénéfices industriels et commerciaux/impôt sur les sociétés BNC : 
 <!-- /tableau -->
 
 <!-- tableau id=p058-t556 pages=58 -->
-Ces chiffres et leur évolution font partie des éléments de références utilisés dans le cadre du dialogue de gestion. ACTION n° 03 : Fiscalité des particuliers et fiscalité directe locale
+- **Titre** : Ces chiffres et leur évolution font partie des éléments de références utilisés dans le cadre du dialogue de gestion. ACTION n° 03 : Fiscalité des particuliers et fiscalité directe locale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1519,10 +1446,8 @@ Ces chiffres et leur évolution font partie des éléments de références utili
 | Crédits de paiement | 1 704 761 321 | 74 692 973 | 1 779 454 294 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p058-t667 pages=58 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT totaux | DGI | DGCP |
 | --- | --- | --- | --- |
@@ -1560,10 +1485,8 @@ L’action n° 03 mobilise 25,63 % des crédits du titre 2 du programme compte t
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t171 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1602,7 +1525,7 @@ La direction nationale des vérifications de situations fiscales (DNVSF), le SCN
 <!-- /tableau -->
 
 <!-- tableau id=p061-t302 pages=61 -->
-Ces chiffres et leur évolution font partie des éléments de référence utilisés dans le cadre du dialogue de gestion. ACTION n° 04 : Fiscalité des marchandises et des moyens de transport
+- **Titre** : Ces chiffres et leur évolution font partie des éléments de référence utilisés dans le cadre du dialogue de gestion. ACTION n° 04 : Fiscalité des marchandises et des moyens de transport
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1610,10 +1533,8 @@ Ces chiffres et leur évolution font partie des éléments de référence utilis
 | Crédits de paiement | 46 852 407 | 0 | 46 852 407 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p061-t433 pages=61 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1637,10 +1558,8 @@ Les dépenses concourant à cette action sont des dépenses indivises inscrites 
 <!-- p. 62 -->
 <!-- entete-page: 62 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ACTION n° 05 : Gestion financière de l’État hors fiscalité
-
 <!-- tableau id=p062-t177 pages=62 -->
-ACTION n° 05 : Gestion financière de l’État hors fiscalité
+- **Titre** : ACTION n° 05 : Gestion financière de l’État hors fiscalité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1648,10 +1567,8 @@ ACTION n° 05 : Gestion financière de l’État hors fiscalité
 | Crédits de paiement | 473 239 684 | 26 803 263 | 500 042 947 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p062-t292 pages=62 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1685,10 +1602,8 @@ L'action comporte cinq activités principales : * quatre relèvent de longue dat
 <!-- p. 63 -->
 <!-- entete-page: PLF 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t321 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1723,10 +1638,8 @@ La direction nationale d’interventions domaniales (DNID), a notamment pour mis
 | Crédits de paiement | 58 263 219 | 2 491 593 | 60 754 812 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p064-t370 pages=64 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1738,7 +1651,7 @@ VENTILATION DES EFFECTIFS
 <!-- /tableau -->
 
 <!-- tableau id=p064-t497 pages=64 -->
-Explicitation de la ventilation des ETPT de l’action.
+- **Titre** : Explicitation de la ventilation des ETPT de l’action.
 
 |  | ETPT |
 | --- | --- |
@@ -1761,10 +1674,8 @@ Le service des Pensions concède les pensions de retraite, d’invalidité (civi
 
 Il s'agit là d'une mission entièrement nouvelle confiée spécifiquement au service des pensions. Afin de satisfaire à cette obligation légale, le service des pensions a dû porter son plafond d'emplois à 449 ETPT pour 2007 (+7). L'effectif consacré au secteur liquidation n'a pas été majoré, malgré l'augmentation du nombre de départs en retraite attendue dans les prochaines années. En effet, afin de gérer cette montée en charge, le service a mené une politique d'adaptation fonctionnelle par la mise en place d'une polyvalence des agents, des actions de formation métiers très fortement accrues et la définition d'indicateurs informatisés de complexité permettant de moduler la profondeur des contrôles en fonction du risque. D'autres actions concourent à stabiliser l'effectif de liquidation malgré le « papy-boom » : création d'un pôle d'accueil téléphonique, d'une cellule spécialisée de réponses aux courriers électroniques, d'outils de simulation de calcul de pensions. Les tâches exercées dans les 27 centres régionaux des pensions (CRP) du Trésor public concernent la mise en paiement (et la liquidation de certains droits annexes) des pensions concédées par le service des pensions, ainsi que le paiement d’émoluments liquidés par les directions interrégionales des Anciens Combattants et par la Grande Chancellerie de la légion d’honneur. Les autres ETPT de la DGCP correspondent pour partie à des fonctions de soutien au métier (informaticiens dédiés par exemple), mais aussi à des tâches spécifiques au réseau de la trésorerie générale pour l’étranger (paiement de pensions dites « cristallisées »). L’action n°06 mobilise 0,88 % du total des crédits du titre II du programme, compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p065-t456 pages=65 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1780,10 +1691,8 @@ Les dépenses d’investissement contribuant à cette action sont des dépenses 
 <!-- p. 66 -->
 <!-- entete-page: 66 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p066-t141 pages=66 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1799,10 +1708,8 @@ Il est prévu, pour la réalisation en 2006-2007 d'un nouveau collecteur inter-r
 | Crédits de paiement | 1 260 740 061 | 15 100 000 | 1 275 840 061 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p066-t421 pages=66 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1834,10 +1741,8 @@ Symétriquement à l’action 5 (gestion financière de l’État), l’action 7
 
 L’action 07 mobilise 18,95 % du total des crédits du titre 2 du programme, compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p067-t235 pages=67 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1857,10 +1762,8 @@ Les dépenses d’investissement contribuant à cette action sont des dépenses 
 | Crédits de paiement | 72 579 918 | 0 | 72 579 918 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p067-t627 pages=67 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1903,10 +1806,8 @@ Les dépenses d’investissement contribuant à cette action sont des dépenses 
 | Crédits de paiement | 1 439 694 378 | 1 298 280 994 | 2 737 975 372 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p068-t603 pages=68 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 | A+ › A › B › C | Action n° 09 › 1 430 DGI : 895 ; DGCP : 535 › 6 773 DGI : 5 350 ; DGCP : 1 423 › 6 106 DGI : 4 471 ; DGCP : 1 635 › 8 651 DGI : 6 322 ; DGCP : 2 329 | Sous-action n° 01 Soutien Copernic › 21 DGI : 16 ; DGCP : 5 › 266 DGI : 208 ; DGCP : 58 › 23 DGI : 15 ; DGCP : 8 › 40 DGI : 40 ; DGCP : 0 | Sous-action n° 02 Soutien autre que Copernic › 1 409 DGI : 879 ; DGCP : 530 › 6 507 DGI : 5 142 ; DGCP : 1 365 › 6 083 DGI : 4 456 ; DGCP : 1 627 › 8 611 DGI : 6 282 ; DGCP : 2 329 |
 | --- | --- | --- | --- |
@@ -1930,10 +1831,8 @@ Cette action comprend des ETPT de la DGI et de la DGCP. Pour la DGI ont été af
 
 - les services centraux. Soit un total de 16 759 ETPT. Le total des effectifs de la DGI sur l’action 09 s’élève à 17 038 ETPT. Pour ce qui concerne la DGCP, cette action comprend les personnels affectés sur des fonctions transversales, qui participent de ce fait indirectement à l’ensemble des actions conduites par le réseau de la DGCP. Les principales fonctions concernées sont les suivantes : fonctions d’état-major, de pilotage transversal, d’audit interne, de gestion des ressources humaines, de gestion logistique et immobilière, fonctions de service (restauration, gardiennage, agents travaillant à l’entretien des locaux), fonctions informatiques non dédiées à un domaine métier, et toutes autres fonctions transversales dont l’exercice ne relève pas directement des 5 actions de politique publique conduites par la DGCP (actions 3, 5, 6, 7 ou 8 du présent programme). Au total, ces fonctions transversales correspondent à 5 922 ETPT, incluant les ETPT de la DGCP en fonction au SCN Copernic. L’action n° 09 mobilise 21,65 % des crédits du titre 2 du programme compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p069-t460 pages=69 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1952,10 +1851,8 @@ L’action soutien du programme 156 se subdivise en deux sous-actions : La sous-
 <!-- p. 71 -->
 <!-- entete-page: PLF 2007 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 71 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p071-t141 pages=71 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1972,10 +1869,8 @@ L’action soutien du programme 156 se subdivise en deux sous-actions : Les cré
 <!-- p. 72 -->
 <!-- entete-page: 72 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p072-t141 pages=72 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2112,10 +2007,8 @@ REFORME DE L’ETAT
 <!-- p. 75 -->
 <!-- entete-page: PLF 2007 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 75 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p075-t168 pages=75 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2249,10 +2142,8 @@ ministère, - d’accroître les résultats, au niveau économique, social et en
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p084-t255 pages=84 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2264,10 +2155,8 @@ ministère, - d’accroître les résultats, au niveau économique, social et en
 | Totaux |  | 380 773 534 | 382 034 693 | 76 259 696 | 4 015 000 | 740 000 | 843 822 923 | 1 458 000 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p084-t461 pages=84 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2284,10 +2173,8 @@ ministère, - d’accroître les résultats, au niveau économique, social et en
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p085-t255 pages=85 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2299,10 +2186,8 @@ ministère, - d’accroître les résultats, au niveau économique, social et en
 | Totaux |  | 358 532 899 | 339 592 137 | 20 272 346 | 718 397 382 | 5 970 000 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p085-t451 pages=85 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2317,10 +2202,8 @@ ministère, - d’accroître les résultats, au niveau économique, social et en
 <!-- p. 86 -->
 <!-- entete-page: 86 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p086-t237 pages=86 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2346,10 +2229,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p087-t236 pages=87 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2555,10 +2436,8 @@ Les fonctions support des services centraux. La Direction des personnels et de l
 
 L’information des publics externes et internes est une priorité du programme inscrite dans l’axe stratégique visant à renforcer la cohérence et la convergence des politiques menées par l’ensemble des programmes du ministère. Cet objectif inscrit l'action dans une stratégie d'accompagnement de la mise en œuvre des politiques ministérielles auprès des publics internes et externes. La finalité de la communication conduite à partir des crédits de ce programme est d'assurer l'information du grand public sur l'action conduite par le ministère et celle des agents sur les évolutions internes du ministère. Elle vise également à favoriser l'adhésion des publics, notamment grâce à des actions à contenu pédagogique (exemple : le jeu "cyberbudget" pour sensibiliser le public à la gestion des finances publiques). Accroître la connaissance des actions du ministère et faire savoir que le ministère évolue en développant la notoriété des actions et réformes est donc le principal levier dont dispose le SIRCOM afin d’améliorer l’information du public et de faciliter les relations de l’usager avec l’administration. Le choix des indicateurs : Pour la communication, l'outil de mesure global permet d’apprécier le niveau d’atteinte de l’objectif auprès des différents publics concernés en s’appuyant sur les résultats des observatoires externes et internes, réalisés auprès respectivement du grand public et des agents du ministère. Deux indicateurs en sont extraits : le « taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public » et  le « taux de connaissance déclaré par les agents des évolutions du Minéfi ».
 
-## INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
-
 <!-- tableau id=p096-t495 pages=96 -->
-INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
+- **Titre** : INDICATEUR 1.1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,10 +2450,8 @@ Du fait des élections présidentielle et législative, la communication gouvern
 
 - signification des résultats : pourcentage moyen des Français ayant entendu parler des différents actions ou projets du Minéfi ayant fait l’objet d’une action de communication auprès du grand public menée par le service central de communication. L'interprétation de l'évolution de l'indicateur n°1 sur les trois années passées (50,50 % en 2003, 51,64 % en 2004, 50,92 % en 2005) doit être prudente. Cet indicateur fournit en effet une mesure indirecte, partielle et approximative de l'impact des actions de communication. Par exemple, l'éloignement de la mesure par rapport à la date de la communication peut expliquer une diminution de ce taux ; la multiplicité des émetteurs sur le même sujet ou sur des sujets connexes peut, à l’inverse, générer une hausse de ce taux.
 
-## INDICATEUR 1.2 : Taux de connaissance déclaré par les agents des évolutions du Minéfi.
-
 <!-- tableau id=p096-t738 pages=96-97 -->
-INDICATEUR 1.2 : Taux de connaissance déclaré par les agents des évolutions du Minéfi.
+- **Titre** : INDICATEUR 1.2 : Taux de connaissance déclaré par les agents des évolutions du Minéfi.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2604,10 +2481,8 @@ L’amélioration de la qualité des services rendus à destination des usagers 
 <!-- p. 98 -->
 <!-- entete-page: 98 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 2.1 : Taux de satisfaction des commanditaires des missions d’inspection de l’IGF.
-
 <!-- tableau id=p098-t229 pages=98 -->
-INDICATEUR 2.1 : Taux de satisfaction des commanditaires des missions d’inspection de l’IGF.
+- **Titre** : INDICATEUR 2.1 : Taux de satisfaction des commanditaires des missions d’inspection de l’IGF.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2616,10 +2491,8 @@ INDICATEUR 2.1 : Taux de satisfaction des commanditaires des missions d’inspec
 
 Précisions méthodologiques : La mesure de la satisfaction s’appuie sur un dispositif basé sur un questionnaire adressé à l’ensemble des commanditaires d’une mission. La satisfaction des commanditaires est mesurée sur le respect des délais, la qualité du dialogue entre le commanditaire et les équipes réalisant la mission, ainsi que sur la qualité des travaux. Chaque item est apprécié sur une échelle allant de 3 (« très bon ») à 0 (« très insuffisant »). L’indicateur est la moyenne pondérée des notes obtenues ramenée à 100. Source des données : IGF
 
-## INDICATEUR 2.2 : Taux de satisfaction des commanditaires et directions partenaires du CGEFI.
-
 <!-- tableau id=p098-t404 pages=98 -->
-INDICATEUR 2.2 : Taux de satisfaction des commanditaires et directions partenaires du CGEFI.
+- **Titre** : INDICATEUR 2.2 : Taux de satisfaction des commanditaires et directions partenaires du CGEFI.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2628,10 +2501,8 @@ INDICATEUR 2.2 : Taux de satisfaction des commanditaires et directions partenair
 
 Précisions méthodologiques : L’indicateur est calculé à partir des fiches de satisfaction adressées aux commanditaires en même temps que le rapport pour les activités d’étude, de conseil, d’audit ou d’inspection, ou annuellement à la direction du budget et à l’APE, en ce qui concerne les activités de contrôle. A partir d’une notation de 1 à 3, sont mesurées la mise en œuvre des programmes de travail et la qualité des analyses ou informations fournies pour les fonctions de contrôle économique et financier, la gestion des délais, l’utilité du diagnostic et la pertinence des recommandations pour les activités d’inspection. Cet indicateur remplace celui publié dans le PAP 2006 qui portait sur le taux de suivi des préconisations. En effet, l'indicateur précédent s'est révélé insuffisamment opérationnel à la suite de l'expérimentation 2005. Source des données : CGEFI
 
-## INDICATEUR 2.3 : Taux de satisfaction des structures clientes sur les consultations juridiques, tant sur le fond et la forme que sur les délais de traitement.
-
 <!-- tableau id=p098-t601 pages=98 -->
-INDICATEUR 2.3 : Taux de satisfaction des structures clientes sur les consultations juridiques, tant sur le fond et la forme que sur les délais de traitement.
+- **Titre** : INDICATEUR 2.3 : Taux de satisfaction des structures clientes sur les consultations juridiques, tant sur le fond et la forme que sur les délais de traitement.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2645,10 +2516,8 @@ La recherche de l’optimisation de l’exercice des missions, dans un contexte 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2007 Conduite et pilotage des politiques économique, financière et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 99 -->
 
-## INDICATEUR 3.1 : Nombre d’entretiens d’évaluation-notation réalisés au premier trimestre rapporté à l’effectif total.
-
 <!-- tableau id=p099-t473 pages=99 -->
-INDICATEUR 3.1 : Nombre d’entretiens d’évaluation-notation réalisés au premier trimestre rapporté à l’effectif total.
+- **Titre** : INDICATEUR 3.1 : Nombre d’entretiens d’évaluation-notation réalisés au premier trimestre rapporté à l’effectif total.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2661,10 +2530,8 @@ L’effort important de formation et de sensibilisation des chefs de service et 
 
 - au dénominateur : le nombre total d’agents en fonction au 31 décembre de l’année n-1. Source des données : Secrétariat général.
 
-## INDICATEUR 3.2 : Part des agents de catégorie C ayant suivi au moins une formation dans l’année.
-
 <!-- tableau id=p099-t726 pages=99 -->
-INDICATEUR 3.2 : Part des agents de catégorie C ayant suivi au moins une formation dans l’année.
+- **Titre** : INDICATEUR 3.2 : Part des agents de catégorie C ayant suivi au moins une formation dans l’année.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2684,10 +2551,8 @@ En matière d’action sociale au profit des agents du Minéfi, le développemen
 
 - maintenir et rationaliser les structures de restauration collective du Minéfi, - poursuivre une politique active de restauration interministérielle par le biais notamment des Restaurants Inter Administratifs (RIA), - développer une politique de conventionnement avec les structures de restauration collective publiques ou privées. L’indicateur retenu pour le suivi de cet objectif doit permettre, dans un premier temps, de mesurer la part des agents du Minéfi ayant accès à une solution de restauration collective. Dans le projet annuel de performance pour 2008, la dimension qualitative de cet objectif sera enrichie par les résultats des enquêtes de satisfaction qui seront menées annuellement auprès des usagers à partir de l’année 2006.
 
-## INDICATEUR 4.1 : Part des agents du Minéfi ayant accès à une solution de restauration collective.
-
 <!-- tableau id=p100-t552 pages=100 -->
-INDICATEUR 4.1 : Part des agents du Minéfi ayant accès à une solution de restauration collective.
+- **Titre** : INDICATEUR 4.1 : Part des agents du Minéfi ayant accès à une solution de restauration collective.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2707,10 +2572,8 @@ Le résultat 2004 a été consolidé fin 2005 par des statistiques tardives ce q
 
 Cet objectif s’inscrit dans l’axe stratégique d’optimisation des résultats au niveau économique, social et environnemental des activités de gestion des moyens porté par ce programme pour l’ensemble du ministère. Le programme « conduite et pilotage des politiques économique, financière et industrielle » porte ainsi une stratégie ministérielle d’optimisation des dépenses affectées aux fonctions support, parallèle à celle de développement de l’autonomie des responsables de programmes. Les leviers d’action identifiés pour contribuer à la réalisation de cet objectif de maîtrise des coûts des fonctions support reposent sur trois axes d’optimisation de la dépense que constituent la globalisation et la standardisation des achats, la rationalisation des dépenses immobilières et la professionnalisation des fonctions support. La création de l’agence centrale des achats en 2004 vise à globaliser les achats du Minéfi afin de permettre la réalisation d’économies d’échelle et d’assurer un pilotage centralisé des politiques d’achat favorisant la normalisation des consommations, génératrice de nouveaux gains à moyen terme. L’indicateur n°1 permet un suivi des gains générés par la globalisation et par la standardisation des achats. Par ailleurs, les dépenses de structures liées à l’immobilier représentant un tiers de l’ensemble des dépenses de fonctionnement du ministère, une attention particulière a été portée à ce poste de dépenses au travers de l’indicateur n°2, qui rapporte les dépenses de fonctionnement du plateau technique au nombre d’agents en fonction au sein du ministère. Cet indicateur transversal est décliné dans l’ensemble des directions du ministère. Enfin, les actions engagées en vue de professionnaliser et moderniser l’exercice des fonctions de gestion des moyens en terme d’organisation, de méthodes et d’outils de travail doivent se traduire par une optimisation des ressources humaines affectées à ces activités au sein de l’ensemble des services du ministère. Cet effort d’optimisation est mesuré par l’indicateur n°3.
 
-## INDICATEUR 5.1 : Gains réalisés par la globalisation et la standardisation des achats.
-
 <!-- tableau id=p101-t432 pages=101 -->
-INDICATEUR 5.1 : Gains réalisés par la globalisation et la standardisation des achats.
+- **Titre** : INDICATEUR 5.1 : Gains réalisés par la globalisation et la standardisation des achats.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2719,10 +2582,8 @@ INDICATEUR 5.1 : Gains réalisés par la globalisation et la standardisation des
 
 Précisions méthodologiques : Cet indicateur vise à mesurer les gains induits par la nouvelle organisation et les nouvelles procédures d’achat au sein du Minéfi. L’indicateur synthétique s’appuie sur deux données de base qui doivent être mesurées : les prix obtenus (comparaison dans le temps des prix contractualisés pour des produits ou services identiques ou similaires) et les niveaux de dépenses (suivi dans le temps des évolutions, le plus souvent sous forme d’un ratio €/agent s’appliquant à un produit ou un service déterminé). Il permet donc d’additionner les gains obtenus à volume de dépenses constant avec ceux résultant d’une diminution des volumes commandés qui résultent également d’une amélioration de la gestion. Le périmètre de la mesure correspond à la totalité des crédits de fonctionnement du ministère. L'année 2007 est la dernière du programme initial d'action fixé par l'agence centrale des achats, avec une mesure de gains effectuée par rapport à l'année de référence 2004. A compter de 2008 devront être mis en œuvre de nouveaux indicateurs, avec des bases actualisées et des méthodes de mesure complétées pour permettre en particulier des comparaisons à l'échelle interministérielle. Source des données : Agence centrale des achats.
 
-## INDICATEUR 5.2 : Dépenses de fonctionnement du plateau technique de base par agent.
-
 <!-- tableau id=p101-t645 pages=101 -->
-INDICATEUR 5.2 : Dépenses de fonctionnement du plateau technique de base par agent.
+- **Titre** : INDICATEUR 5.2 : Dépenses de fonctionnement du plateau technique de base par agent.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,10 +2595,8 @@ Précisions méthodologiques : Les dépenses de fonctionnement du plateau techni
 <!-- p. 102 -->
 <!-- entete-page: 102 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 5.3 : Effectifs affectés à la gestion des ressources humaines rapportés aux effectifs gérés et à la gestion des fonctions logistiques rapportés à l’effectif total.
-
 <!-- tableau id=p102-t166 pages=102 -->
-INDICATEUR 5.3 : Effectifs affectés à la gestion des ressources humaines rapportés aux effectifs gérés et à la gestion des fonctions logistiques rapportés à l’effectif total.
+- **Titre** : INDICATEUR 5.3 : Effectifs affectés à la gestion des ressources humaines rapportés aux effectifs gérés et à la gestion des fonctions logistiques rapportés à l’effectif total.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2752,10 +2611,8 @@ Cet indicateur se décompose en deux sous-indicateurs : l’un se rapportant aux
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p103-t221 pages=103 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2767,10 +2624,8 @@ Cet indicateur se décompose en deux sous-indicateurs : l’un se rapportant aux
 | Totaux |  | 380 773 534 | 463 049 389 | 843 822 923 | 380 773 534 | 394 352 272 | 775 125 806 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p103-t443 pages=103 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2795,10 +2650,8 @@ Le plafond d’emplois du programme s’élève à 5 193 ETPT et se caractérise
 
 Cet accroissement des effectifs s’explique notamment par le rattachement au MINEFI des missions d’inspection et de secrétariat de la Commission interministérielle contrôles communautaires (CICC) opéré dans le cadre de la réforme des offices d’interventions agricoles en provenance de l’ACOFA. Par ailleurs, l’ensemble des ETPT au Contrôle général économique et financier (CGEFI) sont désormais inscrits sur le programme 218 afin d’assurer l’unité de gestion du corps. Parallèlement, le mouvement de suppression d’emplois se poursuit (-60 ETPT) et s’accompagne d’un dispositif de réduction des mises à disposition des fonctionnaires de l’Etat auprès des organismes tiers. Ce dispositif affecte principalement les catégories B et C à hauteur de 43 ETPT. Les coûts moyens des agents du programme sont de 97 408 euros pour un agent de catégorie A+, 63 048 euros pour un agent de catégorie A, 47 174 euros pour un agent de catégorie B, et 39 256 euros pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales. Le programme connaît une diminution de son plafond d’emplois par rapport à 2006 de – 20 ETPT. Pour l’année 2007, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
-## HYPOTHESES DE SORTIES
-
 <!-- tableau id=p104-t417 pages=104 -->
-HYPOTHESES DE SORTIES
+- **Titre** : HYPOTHESES DE SORTIES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -2814,10 +2667,8 @@ Toutes catégories confondues, 194 départs définitifs sont prévus, dont 124 a
 <!-- p. 105 -->
 <!-- entete-page: PLF 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 105 -->
 
-## HYPOTHESES D’ENTREES
-
 <!-- tableau id=p105-t152 pages=105 -->
-HYPOTHESES D’ENTREES
+- **Titre** : HYPOTHESES D’ENTREES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -2862,10 +2713,8 @@ Une enveloppe pour les mesures catégorielles de 4,73 millions d’euros a été
 
 - la prise en considération de la performance par un intéressement lié aux résultats.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p106-t415 pages=106 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2911,10 +2760,8 @@ L’action sociale du MINÉFI est mise en œuvre dans le cadre d’une politique
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Etat-major, médiation et politiques transversales
-
 <!-- tableau id=p108-t231 pages=108 -->
-ACTION n° 01 : Etat-major, médiation et politiques transversales
+- **Titre** : ACTION n° 01 : Etat-major, médiation et politiques transversales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2922,10 +2769,8 @@ ACTION n° 01 : Etat-major, médiation et politiques transversales
 | Crédits de paiement | 163 138 489 | 141 981 579 | 305 120 068 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p108-t359 pages=108 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -2938,10 +2783,8 @@ VENTILATION DES EFFECTIFS
 
 L’action Etat-major, médiation et politiques transversales regroupe les effectifs des cabinets ministériels et du bureau des cabinets, du secrétariat général, du médiateur du ministère, du haut fonctionnaire de défense, de l’agence centrale des achats ainsi que les effectifs des services de la direction des personnels et de l’adaptation de l’environnement professionnel (DPAEP) dont l’action est transversale à l’ensemble du ministère de l’économie, des finances et de l’industrie : politiques sociales et conditions de travail d’une part et missions rattachées au directeur d’autre part (mission Parlement européen, mission SIRH, mission nouveaux processus et systèmes d’information, mission de facilitation de l’accueil). Enfin, sont rattachés à cette action les agents d’administration centrale mis à disposition. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p108-t664 pages=108 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2994,10 +2837,8 @@ Elle dispose de moyens budgétaires affectés auprès des 132 comités d’hygi�
 
 - médecine de prévention : 0,97 million d’euros notamment pour les conventions de prestations de médecine inter entreprises et examens médicaux (amiante notamment).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p110-t269 pages=110 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3006,10 +2847,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Au sein de l’action 01, les dépenses d’investissement concernent uniquement l’action sociale. Ces crédits sont destinés à financer la rénovation/construction d’installations (restaurants administratifs, centres de vacances, locaux des délégations départementales).
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p110-t447 pages=110 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3028,10 +2867,8 @@ Les crédits relatifs aux opérations financières relèvent de l’action socia
 <!-- p. 111 -->
 <!-- entete-page: PLF 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 111 -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p111-t147 pages=111 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -3055,10 +2892,8 @@ Les moyens de fonctionnement des différents services précités sont inscrits, 
 | Crédits de paiement | 13 151 185 | 10 450 000 | 23 601 185 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p111-t603 pages=111 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -3076,10 +2911,8 @@ L’action Promotion de l’action du ministère regroupe les effectifs et les m
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p112-t171 pages=112 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3111,10 +2944,8 @@ Les crédits inscrits sur l’action 03 « promotion de l’action du ministère
 <!-- p. 113 -->
 <!-- entete-page: PLF 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 113 -->
 
-## ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
-
 <!-- tableau id=p113-t151 pages=113 -->
-ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
+- **Titre** : ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3122,10 +2953,8 @@ ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
 | Crédits de paiement | 15 815 106 | 6 340 000 | 22 155 106 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p113-t266 pages=113 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -3138,10 +2967,8 @@ VENTILATION DES EFFECTIFS
 
 L’action Contribution au respect du droit et à la sécurité juridique regroupe les agents et les moyens de la direction des affaires juridiques (DAJ) du Minéfi et des commissions qui lui sont rattachées. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t472 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3153,10 +2980,8 @@ Les crédits de fonctionnement inscrits sur l’action 04 représentent les moye
 <!-- p. 114 -->
 <!-- entete-page: 114 Conduite et pilotage des politiques économique, financière et industrielle Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ACTION n° 05 : Prestations d’appui et support
-
 <!-- tableau id=p114-t151 pages=114 -->
-ACTION n° 05 : Prestations d’appui et support
+- **Titre** : ACTION n° 05 : Prestations d’appui et support
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3164,10 +2989,8 @@ ACTION n° 05 : Prestations d’appui et support
 | Crédits de paiement | 119 639 211 | 235 580 693 | 355 219 904 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p114-t266 pages=114 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -3186,10 +3009,8 @@ L’action Prestations d’appui et de support regroupe l’ensemble des effecti
 
 - à la formation des agents. Cette action regroupe, pour l’essentiel, les services de la direction des personnels et de l’adaptation de l’environnement professionnel en charge de ces prestations. Les effectifs et les crédits de rémunération, de fonctionnement et d’investissement inscrits sur cette action correspondent à la mise en œuvre de prestations bénéficiant à une population d’environ 12 800 agents. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p114-t575 pages=114 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3288,10 +3109,8 @@ Le programme « Conduite et pilotage » supporte un certain nombre de dépenses 
 
 Il s’agit des crédits de fonctionnement des services, dont l’IGF, et de prestations ponctuelles.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p118-t180 pages=118 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3303,10 +3122,8 @@ Les crédits demandés sur le titre 5 pour l’action « Prestations d’appui e
 <!-- p. 119 -->
 <!-- entete-page: PLF 2007 Conduite et pilotage des politiques économique, financière et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 218 119 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p119-t141 pages=119 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3489,10 +3306,8 @@ Prestations d’appuis et supports
 <!-- p. 121 -->
 <!-- entete-page: PLF 2007 Conduite et pilotage des politiques économique, financière et industrielle ANALYSE DES COÛTS Programme n° 218 121 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p121-t184 pages=121 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

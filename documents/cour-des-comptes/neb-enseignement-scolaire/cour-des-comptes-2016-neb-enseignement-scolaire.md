@@ -70,10 +70,8 @@ Nombre de dépenses fiscales : 2
 
 ## Synthèse
 
-#### Les principales données de la mission
-
 <!-- tableau id=p005-t274 pages=5 -->
-Les principales données de la mission
+- **Titre** : Les principales données de la mission
 
 |  | LFI | Crédits ouverts Exécution |
 | --- | --- | --- |
@@ -176,10 +174,8 @@ La mission interministérielle Enseignement scolaire (MIES) est composée de six
 
 Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission interministérielle Enseignement scolaire.
 
-###### Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2016
-
 <!-- tableau id=p010-t515 pages=10 -->
-Tableau n° 1 :  Plafonds de crédits et d’emplois adoptés en LFI 2016
+- **Titre** : Tableau n° 1 :  Plafonds de crédits et d’emplois adoptés en LFI 2016
 
 | en M€ | Crédits (CP) | % des CP | Dont titre 2 | % du titre 2 | T2/Total des crédits | Effectifs (en ETPT) | % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -191,9 +187,9 @@ Tableau n° 1 :  Plafonds de crédits et d’emplois adoptés en LFI 2016
 | s/total ministère de l'éducation nationale | 65 684,99 | 97,9% | 61 052,75 | 98,5% | 92,9% | 987 298 | 98,5% |
 | 143-Enseignement technique agricole | 1 384,52 | 2,1% | 908,29 | 1,5% | 65,6% | 15 123 | 1,5% |
 | Total mission | 67 069,51 |  | 61 961,04 |  | 92,4% | 1 002 421 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MENESR
+- **Source** : Cour des comptes, d’après MENESR
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 11 -->
@@ -221,10 +217,8 @@ Les hypothèses structurantes retenues pour la construction du budget 2016 n’o
 
 L’arrêté du 26 décembre 2013 pris en application de l’article 105 du décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique établit la liste des documents de programmation et de suivi budgétaire qui doivent être adressés par les ministères au CBCM et fixe le calendrier de transmission de ces documents. En 2016, les délais de transmission ont été globalement mieux respectés qu’en 2015.
 
-###### Tableau n° 2 : Transmission des documents de programmation et de suivi au CBCM
-
 <!-- tableau id=p012-t437 pages=12 -->
-Tableau n° 2 : Transmission des documents de programmation et de suivi au CBCM
+- **Titre** : Tableau n° 2 : Transmission des documents de programmation et de suivi au CBCM
 
 |  | Date prévisionnelle de transmission au CBCM | Date d'envoi par le ministère |
 | --- | --- | --- |
@@ -257,10 +251,8 @@ Les comptes rendus de gestion produits par le ministère en mai et en septembre 
 
 Le tableau suivant détaille les AE affectées non engagées fin 2016 à reporter sur 2017.
 
-###### Tableau n° 3 : Situation des AE affectées au 31/12/2016 (en M€)
-
 <!-- tableau id=p014-t357 pages=14 -->
-Tableau n° 3 : Situation des AE affectées au 31/12/2016 (en M€)
+- **Titre** : Tableau n° 3 : Situation des AE affectées au 31/12/2016 (en M€)
 
 |  |  |
 | --- | --- |
@@ -272,9 +264,9 @@ Tableau n° 3 : Situation des AE affectées au 31/12/2016 (en M€)
 | Clôture de tranches fonctionnelles | -0,28 |
 | Annulation (article 158 du décret GBCP) | -0,12 |
 | AE affectées non engagées fin 2016 à reporter sur 2017 | 41,14 |
-<!-- /tableau -->
 
-Source : réponse du MENESR
+- **Source** : réponse du MENESR
+<!-- /tableau -->
 
 Sur le programme 214, les AE affectées et non engagées au 31/12/2015 s’élevaient à 48,8 M€. Sur ce montant, 0,3 M€ n’ont pas été reportés, correspondant à des opérations abandonnées, conformément aux dispositions prévues pour les opérations d’investissement non mouvementées pendant deux ans (art 158 du décret GBCP7).
 
@@ -301,10 +293,9 @@ Le solde, soit 48,5 M€, a fait l’objet d’un report de crédits sur 2016 po
 
 ###### 1.2.1.1 La réserve de précaution sur les programmes relevant du ministère de l’éducation nationale
 
-###### Tableau n° 4 : Mise en réserve des crédits pour 2016
-
-<!-- tableau id=p015-t415 pages=15 unite="(en M€)" -->
-Tableau n° 4 :  Mise en réserve des crédits pour 2016
+<!-- tableau id=p015-t415 pages=15 -->
+- **Titre** : Tableau n° 4 :  Mise en réserve des crédits pour 2016
+- **Unité** : (en M€)
 
 | AE Programme | + | Titre 2 › Crédits | Titre 2 › Mise en réserve initiale (hors reports) | Titre 2 › Levée de la réserve | Titre 2 › Annulations de crédits | Autres titres › Crédits | Autres titres › Mise en réserve initiale (hors reports) | Autres titres › Surgel des reports +autres | Autres titres › Levée de la réserve | Autres titres › Annulations de crédits* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -327,7 +318,7 @@ Tableau n° 4 :  Mise en réserve des crédits pour 2016
 | n°143 | Enseignement technique agricole | 908,29 | 4,54 | 0,56 | 3,98 | 476,23 | 35,39 | 0,13 | 35,52 | 0,00 |
 | Total |  | 61 961,04 | 309,80 | 305,82 | 3,98 | 5 108,47 | 215,45 | 25,44 | 188,93 | 51,96 |
 
-Source : Ministère de l'éducation nationale, ministère de l'agriculture
+- **Source** : Ministère de l'éducation nationale, ministère de l'agriculture
 <!-- /tableau -->
 
 Au titre de l’année 2016, la mise en réserve initiale des crédits (480 M€ en AE et 485 M€ en CP) a été effectuée conformément aux dispositions de la circulaire 1BE-15-3512 du 15 décembre 2015 de la direction du budget :
@@ -442,10 +433,9 @@ Un tableau récapitulatif des mouvements de crédits ayant impacté la mission e
 
 Les mouvements de fongibilité asymétrique se sont élevés à 12,97 M€ pour les programmes relevant du MENESR. Le tableau ci-dessous en fournit le détail :
 
-###### Tableau n° 5 : Mouvements de fongibilité asymétrique 2016
-
-<!-- tableau id=p021-t368 pages=21 unite="(en euros)" -->
-Tableau n° 5 : Mouvements de fongibilité asymétrique 2016
+<!-- tableau id=p021-t368 pages=21 -->
+- **Titre** : Tableau n° 5 : Mouvements de fongibilité asymétrique 2016
+- **Unité** : (en euros)
 
 | Programme | + | Montant | Motif › Financement du droit d'accueil pour les élèves des écoles |
 | --- | --- | --- | --- |
@@ -459,9 +449,9 @@ Tableau n° 5 : Mouvements de fongibilité asymétrique 2016
 | + |  | 83 900 | Financement de la rémunérationde personneles mis à disposition de la MDPH de Seine et Marne |
 | › n°214 | Soutie n | 8 000 000 | Financement de la transformation des contrats aidés en emplois d'AESH |
 | Total |  | 12 971 944 |  |
-<!-- /tableau -->
 
-Source : ministère de l'éducation nationale
+- **Source** : ministère de l'éducation nationale
+<!-- /tableau -->
 
 Les mesures de fongibilité réalisées par le ministère de l’éducation nationale constituent des mesures de fongibilité technique : elles correspondent à des dépenses budgétées en titre 2 et exécutées sur d’autres titres.
 
@@ -489,10 +479,8 @@ D’après le CBCM du MENESR, au 29 février 2017, les charges à payer hors pro
 
 ### 1.3 L’évolution de la dépense
 
-###### Tableau n° 6 : Exécution budgétaire en AE/CP
-
 <!-- tableau id=p023-t246 pages=23 -->
-Tableau n° 6 : Exécution budgétaire en AE/CP
+- **Titre** : Tableau n° 6 : Exécution budgétaire en AE/CP
 
 | Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
@@ -519,9 +507,9 @@ Tableau n° 6 : Exécution budgétaire en AE/CP
 | Mission " Enseignement scolaire " |  | 67 069,5 | 67 841,5 | 67 728,5 |
 | (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits |  |  |  |  |
 | (b) Dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements |  |  |  |  |
-<!-- /tableau -->
 
-Sources : LFI 2016, Chorus
+- **Source** : LFI 2016, Chorus
+<!-- /tableau -->
 
 Au titre de la gestion 2016, les AE ont été abondées de 821,8 M€ et les CP de 772 M€ soit une hausse de 1,2 % des crédits disponibles. Cette hausse est portée pour l’essentiel par les crédits ouverts par le décret d’avance de fin d’année pour un montant total de 583,9 M€ en AE et 575,8 M€ en CP.
 
@@ -552,9 +540,9 @@ Au titre de la gestion 2016, les AE ont été abondées de 821,8 M€ et les CP 
 | s/total ministère de l'éducation nationale 65 026,30 65 684,99 1,0% 65 037,59 66 358,28 2,0% |
 | n°143 Enseignement agricole 1 377,32 1 384,52 0,5% 1 357,70 1 370,26 0,9% |
 | Total mission 66 403,62 67 069,51 1,0% 66 395,30 67 728,54 2,0% |
-<!-- /tableau -->
 
-Source : MENESR et MAAF
+- **Source** : MENESR et MAAF
+<!-- /tableau -->
 
 En 2016 et à périmètre constant, les crédits de la mission ont progressé de 1 % en AE comme en CP par rapport aux crédits votés en LFI 2015. Cette nouvelle hausse reflète la priorité budgétaire donnée à la mission (+7,7 % en A€ et +7,8 % en CP).
 
@@ -606,7 +594,7 @@ LFI 2014
 (format
 
 <!-- tableau id=p025-t287 pages=25 -->
-2015)
+- **Titre** : 2015)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -648,10 +636,8 @@ Le plafond d’emplois de la mission Enseignement scolaire pour 2016 adopté en 
 
 Les programmes 140 – Enseignement scolaire du premier degré public et 141 – Enseignement scolaire du second degré public portent l’essentiel de l’augmentation du plafond (64,8 %) avec respectivement + 4 839 ETP et + 3 499 ETP. Les corrections techniques sur les programmes 140 (+ 567 ETP) et 214 (+ 2 754 ETP) correspondent au plan d’apprentissage dans la fonction publique.
 
-###### Tableau n° 9 : Plafond d’emplois 2016 par programme, en ETPT
-
 <!-- tableau id=p026-t439 pages=26 -->
-Tableau n° 9 : Plafond d’emplois 2016 par programme, en ETPT
+- **Titre** : Tableau n° 9 : Plafond d’emplois 2016 par programme, en ETPT
 
 |  | 140 1er degré public | 141 2nd degré public | 230 Vie de l'élève | 139 Enseigne-ment privé | 214 Soutien | S/Total MEN | 143 Enseigne-ment agricole | Total MIES |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -663,19 +649,17 @@ Tableau n° 9 : Plafond d’emplois 2016 par programme, en ETPT
 | Total | 331 924 | 457 042 | 38 544 | 133 227 | 26 561 | 987 298 | 15 123 | 1 002 421 |
 | Ecart entre plafond LFI 2015 et plafond LFI 2016 | 4 839 | 3 499 | 763 | 837 | 2 801 | 12 739 | 136 | 12 875 |
 | Evolution plafond LFI 2015 et LFI 2016 | 1,48% | 0,77% | 2,02% | 0,63% | 11,79% | 1,31% | 0,91% | 1,30% |
-<!-- /tableau -->
 
-Sources : PAP 2016
+- **Source** : PAP 2016
+<!-- /tableau -->
 
 Depuis 2012 et l’inflexion de la politique de recrutement mise en œuvre par le ministère, le plafond d’emplois de la mission a progressé de 32 838 ETPT soit une hausse totale de 3,4 % en quatre exercices. La consommation du plafond d’emplois est néanmoins restée en retrait et n’a progressé que de 3 % sur la même période.
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 27 -->
 
-###### Tableau n° 10 : Évolution du plafond d’emplois depuis 2012
-
 <!-- tableau id=p027-t211 pages=27 -->
-Tableau n° 10 : Évolution du plafond d’emplois depuis 2012
+- **Titre** : Tableau n° 10 : Évolution du plafond d’emplois depuis 2012
 
 | en ETPT | 2012 | 2013 | 2014 | 2015 | 2016 | ∆ 2016/2012 en ETPT | ∆ 2016/2012 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -687,9 +671,9 @@ Tableau n° 10 : Évolution du plafond d’emplois depuis 2012
 | ∆ (N-1 - N) en % |  | -0,14% | 0,82% | 1,05% | 1,29% |  |  |
 | Ecart plafond / Exécution | -9 179 | -10 959 | -12 784 | -12 461 | -12 702 | -3 523 | 38,38% |
 | ∆ (N-1 - N) en ETPT |  | -1 780 | -1 825 | 323 | -241 |  |  |
-<!-- /tableau -->
 
-Sources : NEB 2012 à 2015 et MENESR
+- **Source** : NEB 2012 à 2015 et MENESR
+<!-- /tableau -->
 
 L’exécution est également de nouveau marquée par une sous-réalisation du plafond d’emplois, à hauteur de 12 702 ETPT non utilisés (12 784 ETPT en 2014 et 12 461 ETPT en 2015). Le plafond d’emplois a cependant été consommé à hauteur de 98,7 % de la prévision, niveau d’exécution proche de celui observé les précédents exercices. Cette sous-consommation résulte essentiellement de la gestion du MENESR, en particulier sur le programme 141 qui concentre plus des deux tiers des ETPT non consommés.
 
@@ -698,10 +682,8 @@ Ce phénomène récurrent résulterait d’après le ministère de facteurs tech
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Consommation du plafond d’emplois 2015 et 2016 par programme
-
 <!-- tableau id=p028-t206 pages=28 -->
-Tableau n° 11 : Consommation du plafond d’emplois 2015 et 2016 par programme
+- **Titre** : Tableau n° 11 : Consommation du plafond d’emplois 2015 et 2016 par programme
 
 | Programmes | 2015 Prévision Exécution | 2015 Prévision Exécution | 2016 LFI 2016 Mvts en Total Réalisation Ecart à la LFI gestion | 2016 LFI 2016 Mvts en Total Réalisation Ecart à la LFI gestion | 2016 LFI 2016 Mvts en Total Réalisation Ecart à la LFI gestion | 2016 LFI 2016 Mvts en Total Réalisation Ecart à la LFI gestion | 2016 LFI 2016 Mvts en Total Réalisation Ecart à la LFI gestion | ∆2015-2016 Prévision Réalisation | ∆2015-2016 Prévision Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -714,7 +696,7 @@ Tableau n° 11 : Consommation du plafond d’emplois 2015 et 2016 par programme
 | 143 - ens.tech.agricole | 14 987 | 15 090 | 15 123 | 1 | 15 124 | 15 232 | 109 | 0,91% | 0,94% |
 | Total MIES | 989 546 | 977 085 | 1 002 421 | 43 | 1 002 464 | 989 719 | -12 702 | 1,31% | 1,29% |
 
-Source : MENESR et MAAF
+- **Source** : MENESR et MAAF
 <!-- /tableau -->
 
 Cette sous-consommation chronique réduit l’utilité du plafond d’emplois comme outil de pilotage budgétaire, et se conjugue à une consommation quasi-intégrale des crédits de masse salariale. En toute rigueur, le MENESR devrait donc proposer un ajustement technique à la baisse du plafond d’emplois pour la mission, afin de limiter l’écart entre prévision et exécution du plafond d’emplois.
@@ -747,7 +729,7 @@ COUR DES COMPTES
 Schéma d'emplois de la mission, toutes catégories de personnels Les enseignants Les enseignants stagiaires Personnels non enseignants
 
 <!-- tableau id=p030-t210 pages=30 -->
-(en ETP) (en ETP) (en ETP) (en ETP)
+- **Titre** : (en ETP) (en ETP) (en ETP) (en ETP)
 
 |  |
 | --- |
@@ -808,7 +790,7 @@ prévu
 prévu
 
 <!-- tableau id=p030-t229 pages=30 -->
-prévu
+- **Titre** : prévu
 
 |  |  |
 | --- | --- |
@@ -874,10 +856,8 @@ La mise en œuvre des dispositions de la loi d’orientation et de programmation
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Bilan des créations d’emplois et de la réalisation des schémas d’emplois, en ETP depuis la LFR-2 2012
-
 <!-- tableau id=p032-t206 pages=32 -->
-Tableau n° 13 : Bilan des créations d’emplois et de la réalisation des schémas d’emplois, en ETP depuis la LFR-2 2012
+- **Titre** : Tableau n° 13 : Bilan des créations d’emplois et de la réalisation des schémas d’emplois, en ETP depuis la LFR-2 2012
 
 | Exercice | 2012 | 2013 | 2014 | 2015 | 2016* |
 | --- | --- | --- | --- | --- | --- |
@@ -891,9 +871,9 @@ Tableau n° 13 : Bilan des créations d’emplois et de la réalisation des sch�
 | Reste à créer sur 2017 |  |  |  |  | 11 662 |
 | Réalisation du schéma d'emplois entre 2012 et 2016 |  |  |  |  | 36 624 |
 | Reste à pourvoir sur 2017 |  |  |  |  | 17 376 |
-<!-- /tableau -->
 
-Source : RAP 2012 à 2015 et MENESR.
+- **Source** : RAP 2012 à 2015 et MENESR.
+<!-- /tableau -->
 
 *Pour 2016, ce tableau intègre 2150 AED HT2 et donc hors plafond.
 
@@ -910,10 +890,8 @@ Les informations relatives aux créations de postes, ainsi qu’à leur affectat
 <!-- p. 33 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
-###### Tableau n° 14 : Tableau de création prévisionnelle des emplois programmés par la loi de refondation
-
 <!-- tableau id=p033-t293 pages=33 -->
-Tableau n° 14 : Tableau de création prévisionnelle des emplois programmés par la loi de refondation
+- **Titre** : Tableau n° 14 : Tableau de création prévisionnelle des emplois programmés par la loi de refondation
 
 |  |  |
 | --- | --- |
@@ -930,9 +908,9 @@ Tableau n° 14 : Tableau de création prévisionnelle des emplois programmés pa
 | › Amélioration de l’équité territoriale interacadémique | 3 000 |
 | Accompagnement des élèves en situation de handicap, CPE, personnels administratifs, médico-sociaux, vie scolaire | 6 000 |
 | Total | 54 000 |
-<!-- /tableau -->
 
-Source : annexe à la loi n°2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République
+- **Source** : annexe à la loi n°2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République
+<!-- /tableau -->
 
 Ce constat, déjà formulé dans les NEB 2014 et 2015, doit donc être reconduit, ainsi que la recommandation associée.
 
@@ -952,10 +930,8 @@ Après prise en compte de l’ensemble des mouvements intervenus en cours d’an
 <!-- p. 35 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 35 -->
 
-###### Tableau n° 15 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
-
 <!-- tableau id=p035-t209 pages=35 -->
-Tableau n° 15 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
+- **Titre** : Tableau n° 15 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
 
 | C ré dits T2 HORS C A S › T2 hors CAS / Programmes | C ré dits T2 HORS C A S › LFI | Exécution | en M € › Ecart exé / LFI | en M € › Taux d'exécutio n |
 | --- | --- | --- | --- | --- |
@@ -994,26 +970,22 @@ Entre les exercices 2015 et 2016, la masse salariale a progressé de 1,9 % soit 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 16 : Évolution des crédits T2 de la mission entre 2015 et 2016
-
 <!-- tableau id=p036-t233 pages=36 -->
-Tableau n° 16 : Évolution des crédits T2 de la mission entre 2015 et 2016
+- **Titre** : Tableau n° 16 : Évolution des crédits T2 de la mission entre 2015 et 2016
 
 | en Md€ | 2015 | 2016 | ∆ en Mds € | ∆ en % |
 | --- | --- | --- | --- | --- |
 | T2 | 61,33 | 62,50 | 1,17 | 1,9% |
 | dont hors CAS pensions | 42,57 | 43,42 | 0,854 | 2,0% |
 | dont CAS pensions | 18,76 | 19,08 | 0,32 | 1,7% |
-<!-- /tableau -->
 
-Sources : NEB 2015, MENESR et MAAF
+- **Source** : NEB 2015, MENESR et MAAF
+<!-- /tableau -->
 
 Cette évolution est supérieure à celle des emplois consommés, qui n’ont progressé que de 1,3 %. Elle est plus ou moins marquée selon les programmes : les programmes 139, 140 et 141 voient la masse salariale progresser à un rythme presque deux fois supérieur à celui des emplois.
 
-###### Tableau n° 17 : Évolution des emplois et de la masse salariale entre 2015 et 2016
-
 <!-- tableau id=p036-t461 pages=36 -->
-Tableau n° 17 : Évolution des emplois et de la masse salariale entre 2015 et 2016
+- **Titre** : Tableau n° 17 : Évolution des emplois et de la masse salariale entre 2015 et 2016
 
 |  |  |
 | --- | --- |
@@ -1034,10 +1006,8 @@ Entre 2012 et 2016, sur le périmètre du MENESR, la masse salariale a progress�
 
 En réalité, l’analyse détaillée de l’évolution de la masse salariale montre que le schéma d’emplois n’est responsable que d’un tiers environ de l’évolution de la masse salariale hors CAS Pensions, soit 247,5 M€ sur un peu moins de 812 M€.
 
-###### Tableau n° 19 : Les différentes composantes de l’évolution de la masse salariale au MENESR
-
 <!-- tableau id=p037-t462 pages=37 -->
-Tableau n° 19 :  Les différentes composantes de l’évolution de la masse salariale au MENESR
+- **Titre** : Tableau n° 19 :  Les différentes composantes de l’évolution de la masse salariale au MENESR
 
 | Socle exécution 2015 (périmètre 2016), en M€ | programmes hors P143 | P143 |
 | --- | --- | --- |
@@ -1049,9 +1019,9 @@ Tableau n° 19 :  Les différentes composantes de l’évolution de la masse sal
 | GVT négatif (effet noria) | -382,8 | -6,6 |
 | mesures diverses | -58,3 | 2,6 |
 | Exécution 2016 | 42 760,8 | 663,5 |
-<!-- /tableau -->
 
-Source : MENESR
+- **Source** : MENESR
+<!-- /tableau -->
 
 Outre l’augmentation du volume des emplois rémunérés, l’évolution de la masse salariale est également affectée par celle du glissement vieillesse technicité (GVT). Le GVT est depuis plusieurs années sous-budgétisé en loi de finances initiale.
 
@@ -1077,10 +1047,8 @@ L’exécution est en deçà de l’autorisation accordée en LFI, à hauteur de
 
 Environ trois quarts de ces dépenses sont exécutées sur le programme 214 – Soutien de la politique de l’éducation, qui regroupe l’essentiel des crédits relatifs à la gestion du parc immobilier, des systèmes d’information et projets informatiques, et de l’organisation des concours et examens.
 
-###### Tableau n° 20 : Dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p039-t320 pages=39 -->
-Tableau n° 20 : Dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 20 : Dépenses de fonctionnement (en M€)
 
 | en M€ | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
@@ -1092,9 +1060,9 @@ Tableau n° 20 : Dépenses de fonctionnement (en M€)
 | S/total ministère de l'éducation nationale | 746,96 | 664,81 | 757,74 | 681,75 |
 | n°143 | 5,41 | 9,83 | 5,34 | 9,09 |
 | Total | 752,36 | 674,64 | 763,07 | 690,84 |
-<!-- /tableau -->
 
-Source : PAP, RAP et données Chorus.
+- **Source** : PAP, RAP et données Chorus.
+<!-- /tableau -->
 
 ### 2.3 Les dépenses d’intervention
 
@@ -1103,19 +1071,17 @@ Les dépenses d’intervention se sont élevées à 4 417,8 M€ en 2016, répar
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 21 : Dépenses d’intervention par catégorie
-
 <!-- tableau id=p040-t204 pages=40 -->
-Tableau n° 21 :  Dépenses d’intervention par catégorie
+- **Titre** : Tableau n° 21 :  Dépenses d’intervention par catégorie
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 2 426,5 | 2 427,2 | 2 357,3 | 2 433,1 |
 | Dépenses discrétionnaires | 1 724,7 | 1 842,6 | 1 894,4 | 1 984,7 |
 | Total des dépenses d'intervention | 4 151,2 | 4 269,8 | 4 251,6 | 4 417,8 |
-<!-- /tableau -->
 
-Source: réponses des ministères
+- **Source** : réponses des ministères
+<!-- /tableau -->
 
 Les dépenses dites « de guichet » sont des aides et prestations versées automatiquement dès lors que les bénéficiaires répondent aux conditions d’éligibilité définies par la réglementation. Elles concernent notamment le forfait d’externat, le fonds de soutien pour le développement des activités périscolaires, les droits d’auteur et les bourses d’études. Ces dépenses ne sont pas encadrées par une norme de progression. Pour le MENESR, elles se sont élevées en 2016 à 1,96 Md€, au-delà de l’autorisation donnée en LFI, à 1,90 Md€. Par rapport à l’exécution 2015, les dépenses sont en progression de 8,9 M€14, soit + 0,5 %. Les dépenses de guichet relevant du MAAF se sont élevées à 472,6 M€, soit une diminution de 3,0 %, malgré une exécution supérieure de 13,8 M€ à l’inscription en LFI.
 
@@ -1134,10 +1100,8 @@ Les dépenses d’assistance éducative s’établissent à 1,46 Md€ et progre
 
 L’évolution détaillée des effectifs relatifs à l’assistance éducative sont détaillés dans le tableau ci-dessous.
 
-###### Tableau n° 22 : Répartition des effectifs et de la masse salariale de l’assistance éducative
-
 <!-- tableau id=p041-t402 pages=41 -->
-Tableau n° 22 : Répartition des effectifs et de la masse salariale de l’assistance éducative
+- **Titre** : Tableau n° 22 : Répartition des effectifs et de la masse salariale de l’assistance éducative
 
 |  | Exécution 2015 › ETPT | Exécution 2015 › Crédits (en M€) | LFI 2016 › ETPT | LFI 2016 › Crédits (en M€) | Exécution 2016 › ETPT | Exécution 2016 › Crédits (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1145,9 +1109,9 @@ Tableau n° 22 : Répartition des effectifs et de la masse salariale de l’assi
 | AESH-CO Action 03 | 3 069 | 81,0 | 1 942 | 51,7 | 2 670 | 72,2 |
 | AESH-M Action 03 | 3 516 | 92,8 | 4 300 | 114,5 | 3 862 | 104,4 |
 | Total | 54 048 | 1 426,5 | 54 942 | 1 460,0 | 53 930 | 1 458,0 |
-<!-- /tableau -->
 
-Source : réponse du ministère
+- **Source** : réponse du ministère
+<!-- /tableau -->
 
 Au MAAF, les dépenses d’intervention représentent 35 % des crédits de paiement du programme en 2015. Les principales correspondent aux subventions accordées aux établissements privés du « rythme approprié » puis du « temps plein ».
 
@@ -1164,18 +1128,16 @@ Le programme 214 - Soutien de la politique de l’éducation nationale est le se
 
 Les crédits exécutés en 2016, très supérieurs aux crédits ouverts en LFI, s’élèvent à 87,2 M€ en AE et 118,8 M€ en CP. Les principaux postes de dépenses d’investissement concernent les constructions scolaires outre-mer (51,8 M€ en AE et 70,2 M€ en CP), les grands projets informatiques (18,7 M€ en AE et 19,8 M€ en CP) et l’immobilier administratif (10,7 M€ en AE et 16,5 M€ en CP).
 
-###### Tableau n° 23 : Dépenses d’investissement
-
 <!-- tableau id=p042-t470 pages=42 -->
-Tableau n° 23 : Dépenses d’investissement
+- **Titre** : Tableau n° 23 : Dépenses d’investissement
 
 | En M€ | LFI 2015 | Exé 2015 | LFI 2015 format 2016 | Exé 2015 format 2016 | LFI 2016 | Exé 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Investissements (AE) | 80,92 | 139,19 | 80,92 | 139,19 | 52,54 | 87,29 |
 | Investissements (CP) | 102,62 | 116,25 | 102,62 | 116,25 | 93,75 | 118,8 |
-<!-- /tableau -->
 
-Source : réponse du MENESR
+- **Source** : réponse du MENESR
+<!-- /tableau -->
 
 Les écarts observés entre la LFI et les montants constatés en exécution résultent principalement de la budgétisation en titre 3 (fonctionnement) et de l’exécution en titre 5 (investissement) des dépenses relatives aux infrastructures et grands projets informatiques, ainsi que des ajustements dans les calendriers opérationnels de certains projets immobiliers administratifs et de construction scolaire outre-mer.
 
@@ -1192,10 +1154,8 @@ Cette diminution des dépenses résulte en premier lieu d’une subvention pour 
 
 Le montant des subventions versées aux opérateurs de l’enseignement scolaire est supérieur de 2,6 M€ au montant prévu en LFI 2016, sous l’effet principal d’un versement complémentaire de 3,5 M€ au CNED au titre de la refonte des programmes dans le cadre de la réforme des collèges.
 
-###### Tableau n° 24 : Le financement des opérateurs
-
 <!-- tableau id=p043-t356 pages=43 -->
-Tableau n° 24 : Le financement des opérateurs
+- **Titre** : Tableau n° 24 : Le financement des opérateurs
 
 | En M€ | LFI 2015 | Exéc. 2015 | LFI 2015 format 2016 | Exéc. 2015 format 2016 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1209,14 +1169,12 @@ Tableau n° 24 : Le financement des opérateurs
 | Prélèvement sur le FDR | 0 | 0 | 0 | 0 | 0 | 0 |
 | Concours nets de la mission | 161,82 | 116,35 | 161,82 | 117,03 | 154,74 | 109,78 |
 | P.m. concours autres missions (opérateurs multi-imputés) |  |  |  |  |  | 1,015 |
+
+- **Source** : réponse du ministère
 <!-- /tableau -->
 
-Source : réponse du ministère
-
-###### Tableau n° 25 : Crédits des opérateurs en LFI et en exécution (en M€)
-
 <!-- tableau id=p043-t563 pages=43 -->
-Tableau n° 25 : Crédits des opérateurs en LFI et en exécution (en M€)
+- **Titre** : Tableau n° 25 : Crédits des opérateurs en LFI et en exécution (en M€)
 
 | Tous opérateurs de la mission | LFI 2015 | Exécution 2015 | LFI 2015 format 2016 | Exécution 2015 format 2016 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1228,7 +1186,7 @@ Tableau n° 25 : Crédits des opérateurs en LFI et en exécution (en M€)
 | ONISEP- Office national d'information sur les enseignements et les professions | 29,85 | 30,88 | 29,85 | 30,88 | 29,63 | 29,34 |
 | Réseau Canopé (ex SCEREN) | 92,89 | 92,07 | 92,89 | 92,07 | 91,22 | 91,01 |
 
-Sources : LFI et réponses du ministère
+- **Source** : LFI et réponses du ministère
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1240,10 +1198,8 @@ La LFI 2016 présente une diminution de 70 ETPT du plafond des opérateurs inscr
 
 Le CIEP a en revanche vu son plafond d’emplois inchangé entre 2015 et 2016, à 229 ETP.
 
-###### Tableau n° 26 : Emplois des opérateurs en LFI et en exécution (en ETPT)
-
 <!-- tableau id=p044-t381 pages=44 -->
-Tableau n° 26 : Emplois des opérateurs en LFI et en exécution (en ETPT)
+- **Titre** : Tableau n° 26 : Emplois des opérateurs en LFI et en exécution (en ETPT)
 
 | Tous opérateurs de la mission | LFI 2015 | Exécution 2015 | LFI 2015 format 2016 | Exécution 2015 format 2016 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1254,7 +1210,7 @@ Tableau n° 26 : Emplois des opérateurs en LFI et en exécution (en ETPT)
 | ONISEP- Office national d'information sur les enseignements et les professions | 500 | 478 | 500 | 478 | 494 | 462 |
 | Réseau Canopé (ex SCEREN) | 1 596 | 1 456 | 1 596 | 1 456 | 1 538 | 1 414 |
 
-Sources : LFI et réponses du ministère
+- **Source** : LFI et réponses du ministère
 <!-- /tableau -->
 
 L’exécution constatée en 2016 présente un écart de 261 ETPT par rapport au plafond prévu en LFI 2016. Celle-ci résulte, d’une part, des vacances de postes sur lesquels les établissements ne sont pas parvenus à recruter dans les délais prévus et, d’autre part, des gels d’emplois effectués pour maîtriser la masse salariale.
@@ -1298,10 +1254,8 @@ Les exonérations des indemnités de stage en entreprise versées aux élèves e
 <!-- p. 47 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 47 -->
 
-###### Tableau n° 27 : Évolution des dépenses fiscales entre 2014 et 2016
-
 <!-- tableau id=p047-t194 pages=47 -->
-Tableau n° 27 : Évolution des dépenses fiscales entre 2014 et 2016
+- **Titre** : Tableau n° 27 : Évolution des dépenses fiscales entre 2014 et 2016
 
 | en M€ › N° dispositif | en M€ › Programme 141 | Dépenses fiscales contribuant au programme de manière principale › Réalisation 2014 | Dépenses fiscales contribuant au programme de manière principale › Réalisation 2015 | Dépenses fiscales contribuant au programme de manière principale › Réalisation 2016 | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation 2014 | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation 2015 | Dépenses fiscales contribuant au programme de manière subsidiaire › réalisation 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1312,7 +1266,7 @@ Tableau n° 27 : Évolution des dépenses fiscales entre 2014 et 2016
 | › 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire (1) | 196 | 172 | 170 |  |  |  |
 | 730207 | Taux de 5,5% pour les recettes provenant de la fourniture par les cantines d’entreprises ou d’administrations ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  | 768 | 770 | 779 |
 
-(1) La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n'est pas connu. Source : réponse du ministère, PAP 2017 et RAP 2016
+- **Note** : (1) La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n'est pas connu. Source : réponse du ministère, PAP 2017 et RAP 2016
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1349,10 +1303,8 @@ Par ailleurs, des objectifs très généraux sont fixés dans la présentation s
 
 Le PAP 2016 retient deux objectifs comme étant « les plus représentatifs » de la mission (« conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire », assorti de deux indicateurs, et « conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants », assorti de trois indicateurs). Ils sont considérés comme tels depuis 2014.
 
-###### Tableau n° 28 : Indicateurs « représentatifs » de la mission
-
 <!-- tableau id=p049-t468 pages=49 -->
-Tableau n° 28 : Indicateurs « représentatifs » de la mission
+- **Titre** : Tableau n° 28 : Indicateurs « représentatifs » de la mission
 
 | Obje c tif | Indic a te urs dits « re pré s e nta tifs » de la m is s io n | R é fé re nc e (P A P 2 0 16 ) | C ible 2 0 16 (P A P 2 0 16 ) | R é a lis a tio n 2 0 16 |
 | --- | --- | --- | --- | --- |
@@ -1361,9 +1313,9 @@ Tableau n° 28 : Indicateurs « représentatifs » de la mission
 | 2 | Taux d’accès au diplôme national du brevet | Indicateur de mission | 84 | 84,5 |
 |  | Taux d’accès au baccalauréat | Indicateur de mission | 78,6 | 78,8 |
 |  | Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP | Indicateur de mission | 8 | 8,9 |
-<!-- /tableau -->
 
-Sources : RAP 2015, PAP 2016, RAP 2016, PAP 2017
+- **Source** : RAP 2015, PAP 2016, RAP 2016, PAP 2017
+<!-- /tableau -->
 
 Dans le cadre de la refonte du dispositif de mesure de la performance introduite à compter du PLF 2015, trois des cinq indicateurs représentatifs ne constituent désormais plus des indicateurs relevant d’un programme, mais sont des indicateurs relevant de la mission (dits « ad hoc »). En revanche, deux indicateurs représentatifs demeurent à la fois des indicateurs de mission et de programme. La définition d’indicateurs de mission renforce la transversalité de la démarche de performance.
 
@@ -1385,10 +1337,8 @@ S’agissant du programme 143 – Enseignement technique agricole, le PAP 2016 c
 <!-- p. 51 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 51 -->
 
-###### Tableau n° 29 : Récapitulatif du nombre d’objectifs et d’indicateurs
-
 <!-- tableau id=p051-t194 pages=51 -->
-Tableau n° 29 : Récapitulatif du nombre d’objectifs et d’indicateurs
+- **Titre** : Tableau n° 29 : Récapitulatif du nombre d’objectifs et d’indicateurs
 
 | Programme | PAP 2014 › Obj. | PAP 2014 › Indic. | PAP 2015 › Obj. | PAP 2015 › Indic. | PAP 2016 › Obj. | PAP 2016 › Indic. | PAP 2017 › Obj. | PAP 2017 › Indic. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1402,7 +1352,7 @@ Tableau n° 29 : Récapitulatif du nombre d’objectifs et d’indicateurs
 | 408 - Internats de la réussite | 3 | 6 |  |  |  |  |  |  |
 | Total | 22 | 82 | 16 | 57 | 16 | 55 | 16 | 55 |
 
-Sources : documents budgétaires, PAP et RAP
+- **Source** : documents budgétaires, PAP et RAP
 <!-- /tableau -->
 
 Malgré cet effort de rationalisation et de réduction du nombre d’objectifs et d’indicateurs, les observations formulées dans les précédentes NEB peuvent être reconduites. Le nombre d’objectifs et d’indicateurs reste trop important pour garantir une bonne articulation entre performance et processus budgétaire. Les indicateurs d’efficience financière restent par ailleurs trop peu représentés, ne permettant pas d’apprécier la performance du système éducatif du point de vue de son utilité socio-économique.
@@ -1446,10 +1396,9 @@ Recommandation n°6 – reconduction : restreindre le nombre d’indicateurs des
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-##### Annexe n° 1 : Mouvements administratifs en gestion
-
-<!-- tableau id=p054-t203 pages=54 unite="(en euros)" -->
-Annexe n° 1 : Mouvements administratifs en gestion
+<!-- tableau id=p054-t203 pages=54 -->
+- **Titre** : Annexe n° 1 : Mouvements administratifs en gestion
+- **Unité** : (en euros)
 
 | Référence du décret | Nature | Motif | Programme | T2 | HT2 |
 | --- | --- | --- | --- | --- | --- |
@@ -1492,7 +1441,7 @@ Annexe n° 1 : Mouvements administratifs en gestion
 |  |  |  | 230 | -400 |  |
 | Total |  |  |  | 600 063 721 | 49 294 655 |
 
-Source : textes réglementaires
+- **Source** : textes réglementaires
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1501,10 +1450,8 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE
 
 55
 
-##### Annexe n° 2 : Crédits ouverts en AE et CP et consommation de crédits par programme
-
 <!-- tableau id=p055-t202 pages=55 -->
-Annexe n° 2 : Crédits ouverts en AE et CP et consommation de crédits par programme
+- **Titre** : Annexe n° 2 : Crédits ouverts en AE et CP et consommation de crédits par programme
 
 | AE en M€ | Programme 140 › Total | Programme 140 › Dont titre 2 | Programme 141 › Total | Programme 141 › Dont titre 2 | Programme 230 › Total | Programme 230 › Dont titre 2 | Programme 139 › Total | Programme 139 › Dont titre 2 | Programme 214 › Total | Programme 214 › Dont titre 2 | S/total MENESR › Total | S/total MENESR › Dont titre 2 | Programme 143 › Total | Programme 143 › Dont titre 2 | Total mission › Total | Total mission › Dont titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1539,10 +1486,8 @@ Annexe n° 2 : Crédits ouverts en AE et CP et consommation de crédits par prog
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### Annexe n° 3 : Évolution des objectifs stratégiques de la mission Enseignement scolaire
-
 <!-- tableau id=p056-t216 pages=56-57 -->
-Annexe n° 3 : Évolution des objectifs stratégiques de la mission Enseignement scolaire
+- **Titre** : Annexe n° 3 : Évolution des objectifs stratégiques de la mission Enseignement scolaire
 
 |  | Nombre d’objectifs stratégiques | Libellés des objectifs stratégiques |
 | --- | --- | --- |

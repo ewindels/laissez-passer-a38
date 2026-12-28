@@ -28,7 +28,6 @@ errata: []
 ##### Juin 2023
 
 <!-- p. 3 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - Chapitre III Étendre les usages de la déclaration sociale nominative et poursuivre les réorganisations de la collecte — p. 83
@@ -85,7 +83,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédures et méthodes
 
@@ -105,7 +102,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le présent rapport est issu d’une enquête conduite sur le fondement de l’article L. 143-6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
@@ -120,7 +116,6 @@ Des éléments de comparaison internationale ont été repris de publications de
 Le projet de rapport  a été préparé, puis délibéré le 6 avril 2023, par la formation interchambres relative à la collecte des prélèvements versés par les entreprises, présidée par M. Laboureix, conseiller maître, et composée de MM. Belluteau, Kesler, Mme Lignot-Leloup, M. Fourrier, conseillers maîtres, ainsi que, en tant que rapporteur général, M. Louis-Paul Pelé, conseiller maître en service extraordinaire, en tant que rapporteurs, M. Perrin, conseiller référendaire, Mme Chaffard, M. Vacchino, conseillers référendaires en service extraordinaire et, en tant que contre-rapporteur, M. Jean-Pierre Viola, conseiller maître.
 
 <!-- p. 7 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -133,7 +128,6 @@ des programmes de la Cour des comptes, composé de M. Moscovici, Premier présid
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 9 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Synthèse
 
@@ -149,7 +143,6 @@ Les formalités déclaratives des entreprises ont en revanche sensiblement évol
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Alors que la Cour avait constaté que l’organisation de la collecte des prélèvements était dispersée entre de nombreux organismes, imposant aux entreprises de nouer des liens avec un grand nombre d’interlocuteurs, le Gouvernement a affiché en 2018, dans le cadre du projet Action Publique 2022, l’objectif de centraliser la collecte au sein d’une agence unique de recouvrement. Au terme d’une réflexion approfondie, il a été décidé non pas l’unification complète du recouvrement fiscal et social, mais des regroupements de la collecte des prélèvements autour de la DGFiP dans la sphère fiscale et du réseau des Urssaf dans le secteur social, comme la Cour le proposait dans son rapport de 2016.
 
@@ -160,7 +153,6 @@ Dans la sphère sociale, la loi de financement de la sécurité sociale pour 202
 Toutefois, le Gouvernement a retiré, par un article de la loi de financement rectificative de la sécurité sociale pour 2023 portant réforme des retraites, les dispositions prévoyant le transfert aux Urssaf en 2024 de la collecte des cotisations de retraite complémentaire des salariés (76,8 Md€ en 2021) et celle, en 2025, des prélèvements concernant les agents publics gérés par la Caisse des dépôts et consignations (28,1 Md€ en 2021). Le Conseil
 
 <!-- p. 11 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -178,7 +170,6 @@ Les coûts de gestion de la collecte ont évolué sur la période 2014-2021 de m
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Un accompagnement des entreprises à faire progresser
 
@@ -191,7 +182,6 @@ Par ailleurs, plusieurs dispositifs de la sphère fiscale ont été étendus au 
 Enfin, la personnalisation de la relation avec les entreprises a progressé dans les Urssaf au cours des années récentes. Plus ancienne à la DGFIP, elle y a bénéficié de nouveaux services. Cependant, la qualité du service rendu aux entreprises reste encore imparfaitement mesurée. Des indicateurs plus complets devraient ainsi être mis en place à la DGFiP comme dans les Urssaf. Ils devraient faire l’objet d’une définition homogène entre les réseaux lorsque leurs cibles sont communes.
 
 <!-- p. 13 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -213,7 +203,6 @@ Un autre enjeu concerne le transfert aux Urssaf de la collecte des cotisations d
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour s’est exprimée à plusieurs reprises en faveur d’un tel transfert4. Le retrait souhaité par le Gouvernement dans le cadre du projet de loi de financement rectificative de la sécurité sociale pour 2023 laisserait sans solution le fait que les assiettes des cotisations déclarées par les entreprises à ce titre, soit environ trois points du PIB de prélèvements obligatoires, ne font toujours l’objet d’aucun contrôle malgré des dispositions législatives en ce sens jamais appliquées depuis 2007. Par ailleurs, les entreprises continueraient à avoir deux interlocuteurs distincts sans claire hiérarchisation des responsabilités, pour leur signaler et demander la correction d’erreurs de déclaration des salaires et des cotisations. Enfin, la duplication maintenue de certaines tâches entre les Urssaf et l’Agirc-Arrco réduirait les perspectives de gains d’efficience. À cette recommandation en faveur du transfert, la Cour a associé certaines conditions pour assurer l’exactitude du calcul des cotisations et des droits à retraite complémentaire, pour articuler les responsabilités et les modes opératoires des Urssaf et de l’Agirc-Arrco et sécuriser la future organisation par des tests à grande échelle.
 
@@ -222,7 +211,6 @@ La Cour réitère en conséquence sa recommandation de confier aux Urssaf la col
 [^4]: 4 Cour des comptes, Simplifier la collecte des prélèvements versés par les entreprises, rapport public thématique, juillet 2016 ; RALFSS, chapitre XI, le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis, octobre 2020.
 
 <!-- p. 15 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -237,7 +225,6 @@ Afin d’en développer l’usage, il convient d’ajouter de nouvelles fonction
 Enfin, les axes de coopération mis en œuvre entre le réseau de la DGFiP et les Urssaf, au niveau national et local, notamment pour la fiabilisation des populations de déclarants, les contrôles, le recouvrement et l’accompagnement des entreprises en difficulté, ont vocation à être approfondis. S’agissant du recouvrement forcé des prélèvements, le rapprochement des procédures distinctes mises en œuvre par les réseaux de collecte fiscal et social soulève des questions juridiques à expertiser et à surmonter. Les coopérations à développer devraient être dotées d’une gouvernance structurée.
 
 <!-- p. 17 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Récapitulatif des recommandations
 
@@ -261,7 +248,6 @@ Enfin, les axes de coopération mis en œuvre entre le réseau de la DGFiP et le
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Renforcer l’organisation de la collecte autour de la DGFiP et des Urssaf
 
@@ -274,7 +260,6 @@ Enfin, les axes de coopération mis en œuvre entre le réseau de la DGFiP et le
 \10. Progresser dans l’harmonisation des procédures de recouvrement forcé entre les administrations fiscale et sociale de collecte, en priorité pour les saisies auprès de tiers détenteurs, les délais de prescription, les délais maximaux de recouvrement et la flagrance sociale (ministère des comptes publics, ministère de la santé et de la prévention, Acoss).
 
 <!-- p. 19 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -286,7 +271,6 @@ Depuis lors, des évolutions importantes sont intervenues : la généralisation 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Compte tenu de ces évolutions, la Cour a souhaité examiner de nouveau la question de la collecte des prélèvements versés par les entreprises, sur un périmètre similaire à celui de 2016 : un champ large des prélèvements5 ; une analyse des différentes étapes de la collecte (formalités déclaratives, paiement, recouvrement, contrôles) ; une réflexion à la fois du point de vue des organismes de collecte (efficience, efficacité) et de celui des entreprises (notamment en termes d’obligations administratives). Toutefois, comme en 2016, la Cour n’a pas cherché à analyser les incidences des prélèvements versés par les entreprises sur l’emploi, la compétitivité ou la croissance économique, ni à s’interroger sur la pertinence de certains de ces prélèvements. Elle n’a pas non plus examiné les stratégies de contrôle en réponse à la fraude aux prélèvements fiscaux et sociaux.
 
@@ -297,7 +281,6 @@ La Cour a par ailleurs constitué un comité de suivi comprenant des acteurs con
 [^5]: 5 Dans le secteur social, la Cour s’est intéressée à la branche recouvrement du régime général (Acoss). Elle n’a pas inclus dans le périmètre d’analyse les missions de collecte de la Mutualité sociale agricole, ni celles d’Action Logement s’agissant de la participation des employeurs à l’effort de construction. Sur le premier sujet, la Cour s’est exprimée en 2020 (cf. Cour des comptes, La Mutualité sociale agricole, rapport public thématique, mai 2020) et en 2022 (cf. Cour des comptes, La protection sociale des travailleurs indépendants à la suite de la suppression du RSI : des objectifs globalement atteints, de nouvelles évolutions à envisager, rapport sur l’application des lois de financement de la sécurité sociale (Ralfss), chapitre X, octobre 2022). Sur le second, elle s’est exprimée en 2016 et en 2021 (cf. Cour des comptes, Simplifier la collecte des prélèvements versés par les entreprises, rapport public thématique, juillet 2016 ; Cour des comptes, Action Logement : un premier bilan de la réforme, observations définitives, octobre 2021).
 
 <!-- p. 21 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -306,7 +289,6 @@ INTRODUCTION
 Les investigations réalisées dans le cadre de cette nouvelle enquête ont porté sur trois thèmes : la connaissance des prélèvements et des modalités de leur collecte (chapitre I) ; l’organisation des organismes de collecte et leurs relations avec les entreprises (chapitre II) ; les voies d’évolution à envisager pour améliorer et simplifier le processus de collecte des prélèvements versés par les entreprises (chapitre III).
 
 <!-- p. 23 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -326,7 +308,6 @@ Comme en 2016, la Cour a souhaité disposer d’une vision large - sans prétend
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Une multiplicité de prélèvements
 
@@ -341,16 +322,13 @@ Sous ces réserves, un recensement des prélèvements versés par les entreprise
 [^7]: 7 Ainsi, les administrations de l’État, les collectivités territoriales et les hôpitaux publics cotisent en tant qu’employeurs aux Urssaf au titre de certains risques sociaux (famille, maladie) et leur versent la CSG et les autres contributions sociales précomptées sur les rémunérations des fonctionnaires. Un impôt, la taxe sur les salaires, est en grande partie acquitté par les collectivités locales, les hôpitaux publics et les caisses de sécurité sociale. Les travailleurs indépendants sont assujettis à l’impôt sur le revenu, sur l’ensemble de leurs sources de revenus d’origine professionnelle ou non, en tant que particuliers. Les taxes foncières sur les propriétés bâties et non bâties sont acquittées par les entreprises et par les particuliers. 8 Le tome 1 comprend une liste de taxes affectées aux administrations publiques. 9 Annexe 6 au PLFSS pour 2022.
 
 <!-- p. 25 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
 25
 
-###### Tableau n° 1 : tableau de synthèse des prélèvements versés par les entreprises
-
 <!-- tableau id=p025-t210 pages=25 -->
-Tableau n° 1 : tableau de synthèse des prélèvements versés par les entreprises
+- **Titre** : Tableau n° 1 : tableau de synthèse des prélèvements versés par les entreprises
 
 | Prélèvements | Montant 2021 (en M€) | en % du total |
 | --- | --- | --- |
@@ -375,9 +353,9 @@ Tableau n° 1 : tableau de synthèse des prélèvements versés par les entrepri
 | › Autres | 35 427 | 3,7 % |
 | Autres organismes | 12 786 | 1,3 % |
 | Total | 969 628 | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les prélèvements sont assez similaires à ce qu’ils étaient en 2016, très nombreux mais très concentrés en termes de rendement. Six prélèvements représentent ainsi à eux seuls 79 % du montant total (la taxe sur la valeur ajoutée ; le prélèvement à la source de l'impôt sur le revenu ; l’impôt sur les sociétés ; la taxe intérieure de consommation sur les produits énergétiques – TICPE ; les cotisations sociales ; les contributions sociales comme la CSG et la CRDS). À l’inverse, 96 prélèvements de moins de 100 M€ ont un rendement total de 3,2 Md€, soit 0,3 % de l’ensemble.
 
@@ -385,7 +363,6 @@ Les prélèvements sont assez similaires à ce qu’ils étaient en 2016, très 
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, le recensement met en évidence la coexistence de deux ensembles de prélèvements d’un poids comparable : ceux qui relèvent des administrations fiscales (480 Md€) et ceux qui relèvent des organismes sociaux (477 Md€). Deux réseaux de collecte ont un rôle prépondérant : la DGFiP dans la sphère fiscale, l’Acoss dans la sphère sociale.
 
@@ -400,7 +377,6 @@ Source : OCDE (2022), Administration fiscale 2021 : Informations comparatives su
 Dans son rapport de 2016, la Cour observait que les prélèvements versés par les entreprises, au-delà de leur nombre élevé, se caractérisent par une grande complexité normative : les dispositions législatives et réglementaires qui fixent les règles d’assujettissement, d’assiette et de taux
 
 <!-- p. 27 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -418,7 +394,6 @@ La mise en œuvre du régime de l’« assujetti unique » en matière de TVA (c
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les rares indicateurs disponibles n’indiquent donc pas de réduction de la complexité des dispositions législatives et réglementaires.
 
@@ -435,7 +410,6 @@ Prévue par la loi du 22 mars 2012 sur la simplification du droit, la DSN est un
 La DSN s’est progressivement substituée à plusieurs dizaines de formalités souvent redondantes et obéissant à des calendriers et périodicités hétérogènes : pour les Urssaf, la déclaration annuelle des données sociales unifiée (DADS-U) de début d’année, les 12 bordereaux récapitulatifs des
 
 <!-- p. 29 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -455,14 +429,12 @@ Parmi les services proposés par le site « Net-Entreprises », placé sous la r
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dressant un premier bilan en 201817, la Cour relevait néanmoins plusieurs axes d’amélioration visant à tirer profit des potentialités de simplification et de collecte de données à la source de la DSN. Depuis lors, une partie des évolutions recommandées par la Cour ont été prises en compte. En particulier, en 202218, les employeurs publics ont rejoint la DSN, portant à 28 millions le nombre de déclarations mensuelles émises. Ce basculement n’a toutefois pas été complet : près de 10 % des employeurs publics19 n’étaient pas encore passés dans le régime de la DSN au 1er janvier 2022 et devaient le faire au 1er janvier 202320.
 
 15 Le GIP-MDS a été créé au début des années 2000 pour organiser la simplification des formalités déclaratives des entreprises. Il a été le responsable de la maîtrise d’ouvrage opérationnelle de la DSN. 16 Cette communication retenait la moitié des « gains en cible » estimés en mars 2014 par le comité d’orientation stratégique sur la DSN. Cette instance a alors évalué le gain à « 20 % de la charge déclarative des entreprises », aboutissant à un montant global de l’ordre de 3 Md€ par an. 17 Cour des comptes, La déclaration sociale nominative : une première étape réussie, une nouvelle impulsion nécessaire, rapport sur l’application des lois de financement de la sécurité sociale (Ralfss) pour 2018, chapitre IX, octobre 2018. 18 En application de l’article 43 de la loi n° 2018-727 du 10 août 2018 pour un État au service d’une société de confiance, dite « loi Essoc », et selon un calendrier prévu par le décret n° 2018-1048 du 28 novembre 2018. 19 Il s’agit de collectivités territoriales et d’établissements publics. 20 Ces employeurs ne pouvaient pas basculer dans le système DSN en cours d’année 2022. Ils devaient donc encore utiliser les anciens supports déclaratifs (PASRAU et la déclaration unifiée de cotisations sociales - DUCS). Depuis 2023, ces supports ne sont plus utilisables : la seule modalité de déclaration est désormais la DSN (cf. Le bilan de l’entrée en DSN de la Fonction publique à avril 2022, direction générale de la fonction publique - DGAFP).
 
 <!-- p. 31 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -482,7 +454,6 @@ Pour les entreprises du secteur privé, la retenue à la source appliquée aux s
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En pratique, l’intégration du prélèvement à la source se traduit par l’ajout dans la DSN d’au plus cinq informations pour chaque salarié : le montant du prélèvement, le taux, le type de taux24, l’identifiant du taux25, le montant de la rémunération soumise au prélèvement.
 
@@ -495,7 +466,6 @@ Source : OCDE (2022), Administration fiscale 2021 : Informations comparatives su
 [^24]: 24 Personnalisé ou non. 25 Transmis à l’entreprise par la DGFiP dans le compte-rendu métier (CRM).
 
 <!-- p. 33 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -517,7 +487,6 @@ La déclaration unifiée a amélioré la connaissance des revenus des non-salari
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cependant, le déploiement de ces nouvelles modalités déclaratives ne s’est pas accompagné d’un rapprochement des fichiers des cotisants et des contribuables entre DGFiP et Urssaf, permettant de détecter des cotisants ou contribuables non répertoriés. En outre, le calcul des cotisations et des contributions sociales demeure complexe et appelle des modifications s’agissant notamment de la définition de l’assiette31.
 
@@ -530,7 +499,6 @@ Il existe, pour les plus petites entreprises unipersonnelles, le régime de la m
 [^31]: 31 Cour des comptes, La protection sociale des travailleurs indépendants à la suite de la suppression du RSI : des objectifs globalement atteints, de nouvelles évolutions à envisager, Ralfss 2022, chapitre X, pp. 346-348, octobre 2022. 32 176 200 € HT pour une activité d'achat/revente, de vente à consommer sur place et de prestation d'hébergement ; 72 600 € HT pour les prestations de services et les professions libérales. 33 Taux de cotisation en métropole (dans les DOM) : vente de marchandises, objets, fournitures et denrées à emporter ou à consommer sur place et fourniture de logement : 12,3 % (8,2 %) ; autres prestations de services commerciales ou artisanales : 21,2 % (14,2 %) ; professions libérales relevant de la sécurité sociale des indépendants au titre de l'assurance vieillesse : 21,2 % (14,1 %) ; professions libérales relevant de la CIPAV au titre de l'assurance vieillesse : 21,2 % (14,2 %) ; location de meublés de tourisme classés : 6% (4 %). 34 71 % pour les activités d'achat-revente, fourniture de logement, vente à consommer sur place ; 50 % pour les prestations de service commerciales ; 34 % pour les prestations de service non commerciales (type activités libérales).
 
 <!-- p. 35 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -548,7 +516,6 @@ Au-delà des régimes simplifiés, et pour toutes les entreprises, le déploieme
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Un important mouvement de transferts de collecte vers la DGFiP et les Urssaf
 
@@ -565,7 +532,6 @@ Au terme de ces transferts, la DGDDI conservera la responsabilité de la collect
 De 2019 à 2022, ces transferts ont porté sur des impôts et taxes d’un rendement croissant d’environ 30 Md€, dont principalement la TVA sur les
 
 <!-- p. 37 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -585,7 +551,6 @@ Pour les premiers mouvements, l’ensemble des missions de gestion des taxes (é
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DGFiP les bases imposables et les taux de TVA pour pré-remplir les déclarations. Par ailleurs, les deux directions s’informent mutuellement des résultats de leurs contrôles (pour la DGDDI, sur les déclarations en douane ; pour la DGFiP, sur les déclarations de TVA).
 
@@ -598,7 +563,6 @@ Le maintien de certaines responsabilités à la DGDDI nécessite une bonne artic
 [^40]: 40 La DGDDI demeurera également compétente pour l’agrément des opérateurs, la mise en place de cautionnements et le suivi de l’apurement des titres de mouvement lié à la surveillance de la circulation des produits. 41 En particulier, les contrôles douaniers à la circulation seront toujours possibles et donneront lieu, en cas de non-conformité, à une information de la DGFiP et à une taxation par celle-ci. 42 La DGDDI transmet à la DGFiP les montants de TVA calculés au moment du passage des marchandises à la douane. La DGFiP pré-remplit les déclarations CA3 de TVA des entreprises à partir de ces informations. 43 Il s’agissait en particulier d’erreurs sur le numéro de TVA, qui empêchaient de rattacher les opérations à la bonne entreprise.
 
 <!-- p. 39 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -620,7 +584,6 @@ Un nouvel élargissement des compétences des Urssaf a été organisé au-delà 
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Compétences, le nouveau mode de collecte se serait traduit par une augmentation de 31 % du nombre d’entreprises contributrices et de 8 % du montant des contributions, soit 700 M€.
 
@@ -631,7 +594,6 @@ La loi de financement de la sécurité sociale pour 2020 a prévu une nouvelle e
 [^47]: 47 Cour des comptes, La protection sociale des travailleurs indépendants à la suite de la suppression du RSI : des objectifs globalement atteints, de nouvelles évolutions à envisager, Ralfss 2022, chapitre X, octobre 2022. En particulier, la Cour considère que la réussite de cette réforme devrait conduire à envisager l’extension à l’ensemble des professions libérales du recouvrement des cotisations de retraite par le régime général. Elle peut aussi inspirer une évolution des modalités de gestion des régimes agricoles de sécurité sociale, en faveur de laquelle la Cour a récemment formulé des recommandations (cf. Cour des comptes, La Mutualité sociale agricole, rapport public thématique, mai 2020).
 
 <!-- p. 41 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -649,7 +611,6 @@ Toutefois, ces dispositions ont été rétablies par le Conseil constitutionnel 
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Des progrès en termes de simplification et d’efficacité du recouvrement
 
@@ -664,7 +625,6 @@ Enfin, le regroupement de la collecte doit permettre d’améliorer l’exhausti
 [^49]: 49 S’agissant de la contribution à la formation professionnelle continue, les règles de calcul des effectifs et de franchissement de seuil d’effectif ont été alignés par la loi du 22 mai 2019 relative à la croissance et la transformation des entreprises (loi Pacte). En matière d’obligation d’emploi des travailleurs handicapés, le nombre de catégories de dépenses déductibles de la contribution a été réduit de 13 à 3 (décret du 27 mai 2019).
 
 <!-- p. 43 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES TRANSFORMATIONS DE GRANDE AMPLEUR DANS LA COLLECTE DES PRÉLÈVEMENTS VERSÉS PAR LES ENTREPRISES
 
@@ -682,7 +642,6 @@ Dans le domaine fiscal, les lois de finances pour 2019 et 2020 ont organisé le 
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans la sphère sociale, la loi de financement de la sécurité sociale pour 2020 et d’autres textes ont poursuivi le mouvement d’unification du recouvrement auprès des Urssaf marqué, lors de la décennie précédente, par celui des contributions d’assurance chômage. En particulier, les Urssaf assument désormais la collecte des contributions légales à la formation professionnelle et à l’apprentissage et celle de certaines cotisations de régimes particuliers (Cnieg, Cipav, marins notamment) pour un total d’environ 15 Md€. En outre, l’intégration du régime social des indépendants au régime général a unifié la responsabilité de la collecte au sein des Urssaf (26,5 Md€ en 2019), menant ainsi à leur terme les rapprochements fonctionnels antérieurs entre les caisses du RSI et les Urssaf.
 
@@ -691,7 +650,6 @@ Toutefois, les dispositions prévoyant le transfert aux Urssaf de la collecte de
 Au total, le paysage de la collecte des prélèvements fiscaux et sociaux versés par les entreprises a continué d’évoluer significativement depuis le précédent rapport de la Cour en juillet 2016. Les transferts de compétences vers la DGFiP portent encore d’ici 2025 sur des impôts d’un rendement important. En revanche, les transferts envisagés vers les Urssaf en 2024 et 2025 sont désormais à l’arrêt, bien qu’une décision du Conseil constitutionnel ait eu pour effet d’en rétablir la base juridique.
 
 <!-- p. 45 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -709,7 +667,6 @@ Les efforts d’efficience des réseaux de la DGFiP et des Urssaf se sont tradui
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Des réorganisations des réseaux territoriaux dans les deux sphères, des efforts d’efficience à poursuivre
 
@@ -730,7 +687,6 @@ Une campagne de l’Acoss visant à développer le versement volontaire en un li
 [^50]: 50 Document intitulé Nos engagements au service des employeurs en VLU accessible sur le site VLU-Charte.pdf (urssaf.fr).
 
 <!-- p. 47 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -754,7 +710,6 @@ Les entreprises ou leurs établissements dont les obligations déclaratives et d
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le réseau des Urssaf est composé d’un organisme national, établissement public de l’État, l’agence centrale des organismes de sécurité sociale (Acoss), d’unions régionales de recouvrement (Urssaf) en France métropolitaine et d’organismes exerçant les missions de ces dernières dans les départements et régions d’outre-mer53. Ces différentes structures sont dotées de la personnalité morale.
 
@@ -769,7 +724,6 @@ En 2020, la Cour avait constaté que certains sites d’Urssaf étaient dépourv
 [^53]: 53 Caisses générales de sécurité sociale à La Guadeloupe, à la Martinique, en Guyane et à la Réunion (CGSS) et Caisse de sécurité sociale de Mayotte (CSSM), qui collectent les prélèvements sociaux et versent des prestations. 54 Hors l’Urssaf Île-de-France, qui comprend 3 200 collaborateurs.
 
 <!-- p. 49 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -781,10 +735,8 @@ S’agissant de la DGFiP, le maillage du territoire demeure principalement organ
 
 Le réseau des SIE et SIP-SIE a connu depuis 2014 un resserrement significatif55. Ainsi, le nombre de services a été divisé de plus de moitié (il est passé de 755 en 2014 à 357 en 2022). Dans le même temps, le nombre moyen d’agents par structure a augmenté, passant de 11,7 en 2014 à 15,4 en 2021.
 
-###### Tableau n° 2 : nombres de SIE et de SIP-SIE et d’agents affectés à la fiscalité des professionnels
-
 <!-- tableau id=p049-t442 pages=49 -->
-Tableau n° 2 : nombres de SIE et de SIP-SIE et d’agents affectés à la fiscalité des professionnels
+- **Titre** : Tableau n° 2 : nombres de SIE et de SIP-SIE et d’agents affectés à la fiscalité des professionnels
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,14 +746,13 @@ Tableau n° 2 : nombres de SIE et de SIP-SIE et d’agents affectés à la fisca
 | Nombre d’agents affectés à la fiscalité des professionnels * | 8 836 | 8 675 | 8 397 | 8 120 | 7 830 | 7 612 | 7 534 | 7 196 | ND |
 | Nombre moyen d’agents par structure SIE et SIP-SIE | 11,7 | 11,6 | 11,9 | 12,4 | 12,7 | 13,3 | 13,8 | 15,4 | ND |
 
-* Effectifs SAGERFIP (force de travail) des SIP-SIE et SIE travaillant uniquement à la fiscalité des professionnels Source : Cour des comptes - données DGFiP
+- **Note** : * Effectifs SAGERFIP (force de travail) des SIP-SIE et SIE travaillant uniquement à la fiscalité des professionnels Source : Cour des comptes - données DGFiP
 <!-- /tableau -->
 
 [^55]: 55 Conformément à une recommandation formulée en 2016 par la Cour dans son RPT intitulé Simplifier la collecte des prélèvements versés par les entreprises - recommandation n° 9 (cf. l’annexe n° 2).
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le déploiement par la DGFiP du projet de « nouveau réseau de proximité » (NRP), annoncé en 2019 et mis en œuvre à partir de 2020, a poursuivi le mouvement engagé de concentration des structures locales (SIP, SIE, trésoreries) avec, en contrepartie, le développement de nouvelles modalités d’accueil et d’accompagnement des particuliers et des collectivités locales56. Au terme de la mise en place du NRP, aujourd’hui fixée à fin 2025, le réseau de la DGFiP devrait compter 276 SIE et plus aucune structure mixte SIP-SIE.
 
@@ -814,7 +765,6 @@ Parallèlement à la mise en place du NRP, la DGFiP a engagé une démarche de r
 [^56]: 56 Des points d’accueil des particuliers sont prévus dans les espaces France Services. Pour les collectivités locales, les petites trésoreries (comptant parfois moins de cinq agents) sont regroupées au sein de nouveaux services de gestion comptable (dotés d’une vingtaine de personnes) et une nouvelle fonction de conseiller aux décideurs locaux est confiée à des agents de la DGFiP spécifiquement formés. 57 3 % des emplois de la DGFiP seront transférés progressivement jusqu'en 2026 dans les 66 villes sélectionnées (rapport annuel de performance 2021 du programme 156 – Gestion fiscale et financière de l’État et du secteur public local). 58 La gestion des Avisirs (formalités de créations/modifications des entreprises) ; la création et la gestion des liens d’occupation des locaux dans l’application Gespro ; le contentieux de la CFE et de l’IFER ; la liquidation de l’IS dans l’application ACIS V2 ; les remboursements de crédits de TVA ; le traitement de la défaillance ; certains travaux réalisés sous l’application Médoc de la fiscalité professionnelle.
 
 <!-- p. 51 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -832,7 +782,6 @@ Dans les trois réseaux, l’évolution des coûts de gestion est étroitement l
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Des réductions des coûts de gestion d’ampleur variable selon les réseaux
 
@@ -842,10 +791,8 @@ Dans les services de la DGFiP, le coût budgétaire de la gestion de la fiscalit
 
 Les dépenses des actions 01 et 02 se sont élevées à 1,58 Md€ en 2021 (des données détaillées figurent dans l’annexe n° 7). Elles ont baissé de 15,1 % entre 2014 et 2021 (soit 2,3 % en moyenne annuelle). Les effectifs rattachés à ces deux actions, soit 20 014 ETPT60 en 2021, ont connu une diminution plus marquée, de 21,7 % (soit 3,4 % en moyenne annuelle). Les premiers transferts à la DGFiP de la collecte de taxes relevant précédemment de la DGDDI (cf. supra, Chapitre I III -A -) n’avaient eu qu’une incidence mineure sur les effectifs de la DGFiP à la fin de l’année 2021 (+ 18 ETP). La réduction des dépenses et des effectifs de gestion de la fiscalité des professionnels sur la période 2014-2021 a été un peu plus forte que pour la DGFiP dans son ensemble.
 
-###### Tableau n° 3 : dépenses et effectifs de la DGFiP relevant de la gestion de la fiscalité des professionnels (2014-2021) *
-
 <!-- tableau id=p052-t509 pages=52 -->
-Tableau n° 3 : dépenses et effectifs de la DGFiP relevant de la gestion de la fiscalité des professionnels (2014-2021) *
+- **Titre** : Tableau n° 3 : dépenses et effectifs de la DGFiP relevant de la gestion de la fiscalité des professionnels (2014-2021) *
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | variation 2021/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -861,7 +808,6 @@ Sur l’ensemble de la période examinée, les dépenses de personnel (titre 2) 
 [^60]: 60 Équivalent temps plein travaillé (une personne qui travaille à temps plein toute l’année).
 
 <!-- p. 53 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -881,14 +827,11 @@ b) La DGDDI
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 401 ETP. Les transferts à la DGFiP de la collecte de taxes relevant précédemment de la DGDDI (cf. supra, dans le Chapitre I III -A -) ont contribué à la diminution des effectifs à hauteur de 122 ETP à la fin de l’année 202163. La part de la fiscalité des professionnels dans l’ensemble des dépenses et des effectifs de la DGDDI a légèrement diminué sur la période 2014-2021.
 
-###### Tableau n° 4 : dépenses et effectifs de la DGDDI relevant de la gestion de la fiscalité des professionnels (2014-2021) *
-
 <!-- tableau id=p054-t303 pages=54 -->
-Tableau n° 4 : dépenses et effectifs de la DGDDI relevant de la gestion de la fiscalité des professionnels (2014-2021) *
+- **Titre** : Tableau n° 4 : dépenses et effectifs de la DGDDI relevant de la gestion de la fiscalité des professionnels (2014-2021) *
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | variation 2021/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -906,7 +849,6 @@ Comme pour la DGFiP, les coûts de gestion de la DGDDI, issus des documents budg
 [^63]: 63 La réduction des effectifs liées aux transferts de collecte à la DGDDI à la fin de l’année 2021 (- 122 ETP) dépasse l’augmentation des effectifs à la DGFiP (+ 18 ETP). Cet écart a une double origine : un moindre besoin d'agents à la DGFiP du fait de la réorganisation du mode de collecte et un décalage temporel entre la réduction des effectifs à la DGDI et leur augmentation à la DGFiP.
 
 <!-- p. 55 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -916,10 +858,8 @@ c) Les Urssaf
 
 Entre 2014 et 2021, le montant des charges de gestion du réseau des Urssaf64 est passé de 1,42 Md€ à 1,51 Md€, soit une progression de 6,1 % (+ 0,86 % en moyenne annuelle). Les charges de personnel ont augmenté dans une proportion similaire, de 6 % (+ 0,84 % en moyenne annuelle).
 
-###### Tableau n° 5 : charges de gestion et effectifs des Urssaf (2014-2021)
-
 <!-- tableau id=p055-t291 pages=55 -->
-Tableau n° 5 : charges de gestion et effectifs des Urssaf (2014-2021)
+- **Titre** : Tableau n° 5 : charges de gestion et effectifs des Urssaf (2014-2021)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | variation 2021/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,7 +871,7 @@ Tableau n° 5 : charges de gestion et effectifs des Urssaf (2014-2021)
 | CDD | 306 | 404 | 523 | 509 | 425 | 510 | 552 | 698 |  |
 | Intérim | 20 | 23 | 35 | 40 | 38 | 38 | 120 | 136 |  |
 
-* : hors intérim. ** : les effectifs sont décomptés en équivalent temps plein annuel moyen (ETPMA) Source : Cour des comptes à partir des comptes combinés de la branche recouvrement de 2014 à 2021 – informations Acoss pour intérim
+- **Note** : * : hors intérim. ** : les effectifs sont décomptés en équivalent temps plein annuel moyen (ETPMA) Source : Cour des comptes à partir des comptes combinés de la branche recouvrement de 2014 à 2021 – informations Acoss pour intérim
 <!-- /tableau -->
 
 Contrairement à la DGFiP et à la DGDDI, pour lesquelles on ne dispose pas des « coûts complets », les charges de gestion des Urssaf comprennent l’ensemble des dépenses de fonctionnement des organismes. Cela explique la moindre proportion des dépenses de personnel (60 % contre environ 95 % dans les administrations fiscales). Sauf exception65, les charges de gestion se rapportent à la collecte des prélèvements sociaux versés par les employeurs de salariés et les travailleurs indépendants.
@@ -940,7 +880,6 @@ Contrairement à la DGFiP et à la DGDDI, pour lesquelles on ne dispose pas des 
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À périmètre constant66, les charges de gestion du réseau des Urssaf ont augmenté de 4,4 % sur la période 2014-2021 (+ 0,6 % en moyenne par an) et les charges de personnel de 3,1 % sur la même période (+ 0,4 % en moyenne par an). Sur cette même période, les effectifs totaux ont légèrement baissé, de 0,6 % (0,1 % en moyenne annuelle). Cette diminution a résulté de deux mouvements de sens contraire : une réduction des effectifs en CDI (dont le nombre est passé de 13 244 en 2014 à 12 658 en 2021, soit ‑ 586 emplois) et, à l’opposé, une augmentation presque continue des effectifs en CDD et en intérim (dont le nombre est passé de 326 en 2014 à 834 en 2021, soit + 508 emplois), en principe affectés à la réalisation de tâches temporaires.
 
@@ -953,7 +892,6 @@ Les différences entre les niveaux des taux d’intervention ne peuvent pas simp
 [^66]: 66 Deux modifications de périmètre sont intervenues. À partir de 2018, la mise à la charge de l’assurance maladie de la totalité du financement des dépenses de gestion des CGSS a réduit les charges de gestion des Urssaf de près de 50 M€. En outre, l’intégration du RSI au régime général s’est traduite par des transferts d’agents à partir de 2019 (178 ETPMA) et plus encore en 2020 (1 902 ETPMA) et a augmenté les charges de gestion des Urssaf de 9 M€ en 2019 et de 74 M€ à partir de 2020. 67 Les rapports d’évaluation des politiques de sécurité sociale, qui portent chacun sur l’une des branches de la sécurité sociale, sont joints à partir de 2023 aux projets de lois d’approbation des comptes de la sécurité sociale. Ils étaient annexés jusqu’en 2022 aux projets de lois de financement de la sécurité sociale.
 
 <!-- p. 57 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -971,7 +909,6 @@ En ce qui concerne la DGFiP, le taux d’intervention a continûment baissé de 
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant de la DGDDI, le taux d’intervention est passé de 0,45 % en 201470 à 0,39 % en 2019 (-13 %). Il est remonté à 0,45 % en 2020, puis à 0,46 % en 2021. Sur l’ensemble de la période, les coûts de gestion ont donc été stables. Les variations du taux d’intervention s’expliquent par celles des recettes : elles ont continûment augmenté de 2014 à 2019, puis diminué en 2020 du fait de la crise sanitaire et en 2021 en raison du transfert à la DGFiP de la collecte de plusieurs taxes. Ainsi, la baisse du taux d’intervention ne traduit pas une efficience accrue de la collecte.
 
@@ -986,7 +923,6 @@ Pour la DGFiP, les coûts de gestion au numérateur ont été modifiés depuis 2
 [^70]: 70 C’est-à-dire un coût de gestion de 0,45 € pour 100 € de recettes encaissées. 71 Une cinquantaine de taxes et contributions diverses ont été ajoutées, d’un rendement total de près de 35 Md€. Cette modification induit mécaniquement une amélioration de l’indicateur.
 
 <!-- p. 59 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1002,7 +938,6 @@ Cette correction a fait disparaître un biais à l’effet croissant au cours de
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 pas le montant net d’une partie des produits de gestion courante77 ; d’autre part, le montant des prélèvements sociaux figurant au dénominateur devrait être celui des encaissements, et non pas celui des produits comptables, qui ne sont pas recouvrés en totalité. Ces deux ajustements porteraient, pour 2021, le taux d’intervention à 41 centimes pour 100 euros, soit 0,41 %.
 
@@ -1015,7 +950,6 @@ La loi n° 2018-727 du 10 août 2018 pour un État au service d’une société 
 [^77]: 77 Les produits retenus dans ce calcul ne sont pas précisés dans le REPSS 2022.
 
 <!-- p. 61 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1037,7 +971,6 @@ Elle est destinée au contribuable, particulier comme entreprise, qui, à jour d
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En dehors du cadre de la loi Essoc, mais dans le même esprit, le réseau des Urssaf a actualisé son offre de visite-conseil81 en 2019 et mis en place fin 2018 le contrôle à la demande, avec redressement éventuel, à l’initiative du cotisant.
 
@@ -1052,7 +985,6 @@ Il a pour objet d’assurer un traitement homogène des déclarations rectificat
 [^81]: 81 Depuis 2004, le réseau des Urssaf propose des diagnostics-conseil permettant une sécurisation juridique pour les entreprises nouvelles ou celles mettant en place un dispositif nouveau (exonération ciblée de cotisations par exemple). Il a cherché à redynamiser ce dispositif, en l’étendant aux entreprises ayant récemment embauché. 82 Un dispositif avait été mis en place entre 2013 et 2017 pour les particuliers, le service de traitement des déclarations rectificatives (STDR), en vue d’inciter à la régularisation d’avoirs non déclarés détenus à l’étranger.
 
 <!-- p. 63 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1074,7 +1006,6 @@ L’information des entreprises sur les prélèvements sociaux a été significa
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dès 2021, plus de 800 000 visites ont été enregistrées sur le site
 
@@ -1093,7 +1024,6 @@ Au-delà des réponses ponctuelles, l’instauration d’une relation suivie est
 [^85]: 85 Le rescrit est une prise de position formelle de l’administration : si l’entreprise applique l’analyse proposée, elle ne fera pas l’objet d’un redressement fiscal sur le point traité si les faits constatés sont identiques à ceux examinés dans le rescrit. 86 L’administration fiscale s’engage ainsi sur plusieurs points : désigner un référent, interlocuteur de l’entreprise, au sein de la DRFiP de rattachement de l’entreprise (sauf pour l’Île-de-France, DDFiP des Hauts-de-Seine); identifier et formaliser avec l’entreprise les questions sur lesquelles une prise de position formelle de l’administration serait utile (restructuration, valorisation d’actifs etc.) ; adapter le calendrier des échéances économiques et fiscales de l’entreprise ; se déplacer au sein de l’entreprise si besoin ; traiter avec rapidité les demandes de remboursement de crédits d’imposition.
 
 <!-- p. 65 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1113,7 +1043,6 @@ Appliquée dans plus de 18 400 dossiers en 2022 (contre 17 200 en 2021), cette p
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’examen de conformité fiscale (ECF) est entré en vigueur en 202187. Il permet à une entreprise de s’assurer, auprès d’un tiers certificateur (souvent un expert-comptable), de la bonne application de la législation fiscale sur des points particuliers. En cas de contrôle donnant lieu à un redressement après un examen de conformité, l’entreprise n’est pas redevable de pénalités, ni d’intérêts de retard sur le point validé par l’ECF, mais uniquement d’une correction de l’impôt (si sa bonne foi n’est pas remise en cause).
 
@@ -1128,7 +1057,6 @@ Dans la sphère fiscale, la pratique, ancienne (elle date de 1987), est encadré
 [^87]: 87 Décret n° 2021-15 du 13 janvier 2021.
 
 <!-- p. 67 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1144,7 +1072,6 @@ En matière de délais de réponse l’Urssaf dispose d’un délai unique de tr
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans la sphère fiscale, le délai dont dispose l’administration dépend de la catégorie du rescrit (cf. l’annexe n° 9). Pour la catégorie « rescrit général »88, l’administration doit en principe répondre dans un délai de trois mois mais, en tout état de cause (y compris au-delà de ce délai), seule une réponse expresse de sa part l’engage. Pour les autres rescrits, l’absence de réponse dans le délai légal vaut accord tacite de l’administration. Ce délai est de trois mois pour les « rescrits spécifiques » et de six mois pour les rescrits en matière de mécénat.
 
@@ -1157,7 +1084,6 @@ Toutefois, la rapidité de la réponse aux demandes de sécurité juridique cons
 [^88]: 88 La catégorie « rescrit général » regroupe les trois premières sous-catégories du graphique précédent : « Général », « Entreprises nouvelles déjà en activité », « Organismes sans but lucratif » (cf. également l’annexe n° 9).
 
 <!-- p. 69 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1179,7 +1105,6 @@ Il ressort des premières évaluations conduites par les administrations90 que l
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, la mesure ne permet pas de garantir une meilleure sécurité juridique du fait de la crispation des parties, relevées par certains conseils, notamment à l’approche de l’échéance du délai de 270 jours. Par ailleurs, la DGFiP est déjà tenue à des limitations de délais91 et l’article 6 de la LFSS pour 2023 a généralisé la limitation à trois mois de la durée des contrôles pour les entreprises de 10 à 20 salariés92.
 
@@ -1188,7 +1113,6 @@ En revanche, les entreprises souhaitent bénéficier de plus d’explications en
 [^91]: 91 L’article L. 52 du Livre des procédures fiscales limite à 3 mois la durée de vérification sur place dans le cadre d’un contrôle. 92 Article L. 243-13 du code de la sécurité sociale modifié. 93 Visée à l’article R. 243-59 du code de la sécurité sociale. 94 Mentionnée à l’article L. 47 du code des procédures fiscales.
 
 <!-- p. 71 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1210,7 +1134,6 @@ Plus largement, la personnalisation de la relation avec les entreprises a fait l
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Dans les Urssaf, une meilleure connaissance des besoins des cotisants
 
@@ -1225,7 +1148,6 @@ L’Acoss a également fait évoluer les recueils annuels de satisfaction, en aj
 [^96]: 96 L’introduction de la COG 2018-2022 précise ainsi que « cet accompagnement des entreprises par la branche doit être construit à partir des besoins des cotisants et intervenir notamment à certaines étapes essentielles de leur vie : création, premières embauches, développement, difficultés économiques, cessions et reprises… ». 97 Acronyme de « Collaboration entre services pour une meilleure offre de services ». 98 Modéliser les parcours clients, fiabiliser et développer les outils de la relation de service, améliorer l’expérience et l’écoute client, simplifier les paiements et les remboursements, simplifier et optimiser la prise de contact, et rendre tous les métiers de l’Urssaf acteurs de la relation de service.
 
 <!-- p. 73 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1243,7 +1165,6 @@ L’Acoss a en outre généralisé en 2020 des accueils physiques de proximité 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - À la DGFiP, une spécialisation croissante des structures
 
@@ -1256,7 +1177,6 @@ Enfin, après l’expérimentation durant plusieurs mois (d’octobre 2021 à ju
 [^103]: 103 Il existe cependant d’autres sites d’informations, tels que entreprendre.service-public.fr ou le site « entreprises.gouv.fr » (qui dépend de la direction générale des entreprises) ou encore « place-des-entreprises.beta.gouv.fr » pour les TPE et PME. Enfin, tous les intervenants auprès des entreprises disposent également de sites ad hoc (collectivités territoriales, BPI France, Pôle Emploi etc.). 104 Par ailleurs, la part acquittée par télérèglement s’établit à 99,3 % pour l’impôt sur les sociétés, 99,7 % pour la TVA et 95,7 % pour la taxe sur les salaires, (rapport d’activité de la DGFiP en 2021). Elle est globalement en progression depuis 2019.
 
 <!-- p. 75 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1288,7 +1208,6 @@ Plusieurs résultats sont supérieurs aux objectifs conventionnels. Le taux d’
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutefois, entre 2018 et 2021, le taux global de satisfaction des cotisants est demeuré stable à 85,4 %, alors que la cible a progressé, passant de 85 à 88 % sur la même période. Il recouvre des populations hétérogènes - employeurs de salariés et particuliers employeurs - qui ont des caractéristiques distinctes et bénéficient d’offres de service différenciées. À cet égard, le taux de satisfaction des contacts (hors travailleurs indépendants)107 a baissé, passant de 79,6 % à 74 % (cible de 78 % en 2021).
 
@@ -1301,7 +1220,6 @@ Par ailleurs, le taux de réitération des contacts108, publié uniquement depui
 [^106]: 106 Taux d’appels aboutis (Acoss) : nombre d’appels de cotisants aboutissant au décroché d’un conseiller offre de services (COS) ou sur un serveur vocal interactif rapporté au nombre d’appels ayant pris la file d’attente, qu’ils aient abouti, que le cotisant ait abandonné ou qu’il ait été dissuadé d’attendre. 107 Le taux de satisfaction des contacts (hors TI) mesure le rapport entre le nombre de cotisants qui s’estiment « très satisfaits » ou « plutôt satisfaits » de leurs contacts selon les différents modes (téléphone, courriel, courrier, internet, accueil physique), et le nombre de répondants complets. Source : enquête annuelle de satisfaction auprès des cotisants Urssaf, Cesu, Pajemploi et Cgss. 108 Taux de réitération des contacts (Acoss) : rapport entre le nombre de cotisants qui déclarent avoir dû réitérer un appel téléphonique pour obtenir une réponse et le nombre de répondants complets – un niveau élevé traduit une insatisfaction croissante.
 
 <!-- p. 77 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1321,7 +1239,6 @@ Le contrat d’objectifs et de moyens prévoit également certains chantiers qui
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, la DGFiP diligente un sondage BVA110 annuel de mesure de la satisfaction des usagers, distinguant entre types d’usagers (y compris les tiers déclarants). Les éléments apportés par la première partie du sondage relèvent davantage de la mesure de l’activité (le nombre de contacts) que de celle de la qualité de service. La deuxième partie met en évidence une satisfaction élevée des entreprises (94 %) à l’égard du contact avec la DGFiP (par l’intermédiaire du site internet ou d’un agent). Dans le détail, plusieurs indicateurs s’inscrivent en-deçà de ce taux global, notamment en ce qui concerne la qualité de la réponse apportée à la demande : la capacité des agents à comprendre les besoins s’élève à 88 % et la rapidité de traitement de la demande à 84 %. Outre la simplification des démarches (58 %), les attentes d’amélioration des entreprises portent à 55 % sur l’apport d’une réponse plus claire et 54 % sur la réduction des délais de réponse et de traitement des dossiers. Le taux de satisfaction des professionnels à l’issue de leur rendez-vous dans le cadre de l’accueil personnalisé sur rendez-vous (APRDV), qui atteignait 73,4 % en 2021111, est moins élevé que celui des particuliers.
 
@@ -1332,7 +1249,6 @@ La compréhension des résultats de « Services Publics + » complémentaires de
 [^110]: 110 https://www.impots.gouv.fr/resultats-des-enquetes 111 Bilan du contrat d’objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, IGF. 112 cf. la « démarche de transparence » sur le site « Services Publics + ». 113 https://www.impots.gouv.fr/indicateurs-de-qualite-des-services-des-impots-des-entreprises et Indicateurs de qualité de service - Urssaf.org.
 
 <!-- p. 79 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1348,7 +1264,6 @@ Les indicateurs de qualité de service devraient être revus et complétés afin
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ___________CONCLUSION ET RECOMMANDATIONS___________
 
@@ -1361,7 +1276,6 @@ Les coûts de gestion de la collecte ont évolué sur la période 2014-2021 de m
 Les relations entre les administrations et les usagers ont connu une évolution importante avec la mise en œuvre de la loi du 10 août 2018 pour un État au service d’une société de confiance, dite « loi Essoc ». Elle s’est
 
 <!-- p. 81 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES GAINS D’EFFICIENCE DES RÉSEAUX DE COLLECTE ET UN ACCOMPAGNEMENT DES ENTREPRISES À RENFORCER
 
@@ -1377,7 +1291,6 @@ La mesure de la qualité de service soulève toutefois des interrogations liées
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour formule les recommandations suivantes :
 
@@ -1390,7 +1303,6 @@ La Cour formule les recommandations suivantes :
 \4. enrichir les indicateurs publiés qui mesurent la qualité du service rendu aux entreprises et harmoniser leur définition entre les réseaux fiscal et social lorsqu’ils visent une finalité identique (ministère des comptes publics, ministère de la santé et de la prévention, Acoss).
 
 <!-- p. 83 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1404,7 +1316,6 @@ Afin d’améliorer la fiabilité des déclarations des entreprises, plusieurs �
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Fiabiliser les données de la déclaration sociale nominative, un enjeu pour la collecte des prélèvements et le versement des prestations
 
@@ -1421,7 +1332,6 @@ Le DRM permet ainsi à l’administration fiscale et aux organismes sociaux de c
 [^115]: 115 Salaires déclarés par les particuliers employeurs dans le cadre des dispositifs de chèque emploi service universel (Cesu) et prestation d’accueil du jeune enfant (Paje). 116 Prestations de retraite de base et complémentaire, allocations chômage, prestations familiales ou d’action sociale, prestations de solidarité (RSA, prime d’activité, aides au logement), indemnités journalières, congés payés, prévoyance. 117 Pasrau pour « prélèvement à la source revenus autres ». Cette base de données a initialement été déployée pour le prélèvement à la source de l’impôt sur le revenu.
 
 <!-- p. 85 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1441,7 +1351,6 @@ Ces évolutions soulignent l’enjeu de la fiabilité des déclarations de donn�
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant des prestations contributives, dont l’attribution et le calcul sont fonction de périodes travaillées et cotisées (retraites, allocations chômage, indemnités journalières, pensions d’invalidité et rentes d’accidents du travail – maladies professionnelles), l’enjeu est double : il s’agit d’assurer l’exactitude des données de salaire brut par salarié déclarées par les employeurs dans la DSN qui sont prises en compte pour calculer ces prestations ; il s’agit aussi que les données de salaire brut déclarées par les employeurs au titre des cotisations exigibles coïncident avec celles retenues pour le calcul des prestations.
 
@@ -1456,7 +1365,6 @@ Devant l’enjeu croissant de la fiabilité des données de la DSN, le GIP-MDS, 
 [^119]: 119 Des enjeux similaires vont affecter les éditeurs de logiciels de facturation avec la mise en place de la facturation électronique et du pré-remplissage de la déclaration de TVA (cf. l’annexe n° 4).
 
 <!-- p. 87 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1472,7 +1380,6 @@ La relation du GIP-MDS avec les éditeurs s’inscrit dans l’esprit de la dém
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La labellisation ou certification obligatoire des versions des logiciels vendues par les éditeurs a été proposée par un rapport sénatorial du 21 juin 2022 sur l’unification du recouvrement social123, dans le double objectif de garantir la qualité des déclarations et d’éviter que la conformité aux dernières évolutions de la norme DSN ne fasse l’objet d’une tarification différenciée de plusieurs versions du même logiciel. Une évolution de cette nature a été examinée par l’Igas dans un rapport de juillet 2022124, qui a constaté l’importance et la complexité du chantier à engager, compte tenu de la fréquence d’évolution de la norme NEODeS.
 
@@ -1485,7 +1392,6 @@ Pour donner au référencement des éditeurs de logiciels une garantie approchan
 [^123]: 123 Rapport d'information n° 725 (2021-2022) de M. René-Paul Savary et Mme Cathy Apourceau-Poly, fait au nom de la mission d'évaluation et de contrôle de la sécurité sociale et de la commission des affaires sociales du Sénat, déposé le 21 juin 2022. 124 Inspection générale des affaires sociales, La gouvernance du GIP-MDS et des dispositifs de déclarations sociales, Eric Ginesy, Laurent Gratieux, 2022-021R, juillet 2022.
 
 <!-- p. 89 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1507,7 +1413,6 @@ L’installation d’une instance interministérielle ayant pour mission d’ins
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Une collecte toujours assurée au niveau agrégé par établissement
 
@@ -1520,7 +1425,6 @@ En pratique, les employeurs de salariés déclarent aux Urssaf des montants tota
 Les erreurs de paramétrages des sommes à déclarer sous les différents CTP peuvent affecter non seulement le montant total des cotisations et contributions sociales déclarées, mais aussi les montants notifiés et versés par l’Acoss aux différents organismes attributaires de la collecte des Urssaf.
 
 <!-- p. 91 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1542,7 +1446,6 @@ D’une part, elle alourdit la charge déclarative des entreprises, ce qui peut 
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 D’autre part, elle suscite des distorsions entre données, les données agrégées par établissement n’étant pas nécessairement égales à la somme des données par salarié et réciproquement. Cinq années après la généralisation de la DSN à l’ensemble des entreprises, les données agrégées ne peuvent toujours pas être reconstituées à partir des données individuelles par salarié, la norme technique de la DSN n’ayant été que partiellement adaptée afin de permettre cette reconstitution.
 
@@ -1553,7 +1456,6 @@ En revanche, il n’existe pas de risque d’écart entre l’assiette déclaré
 [^127]: 127 Cour des comptes, La lutte contre les fraudes aux prestations sociales : des progrès trop lents, un changement d’échelle indispensable, communication à la commission des affaires sociales du Sénat, septembre 2020.
 
 <!-- p. 93 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1573,7 +1475,6 @@ Il pourrait s’accompagner soit d’un maintien de l’autoliquidation par les 
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les données agrégées nécessaires à l’affectation des sommes dues aux organismes attributaires seraient reconstituées automatiquement à partir des données individuelles.
 
@@ -1594,7 +1495,6 @@ Deux évolutions sont nécessaires afin de favoriser une fiabilité accrue des d
 [^129]: 129 Par exemple, les données individuelles ne permettent pas à l’heure actuelle de déclarer d’assiette forfaitaire de cotisations.
 
 <!-- p. 95 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1616,7 +1516,6 @@ Huit contrôles de cohérence entre les données agrégées et individuelles vis
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les contrôles de cohérence des données déclaratives mis en œuvre depuis octobre 2022 par les Urssaf prennent place dans le cadre d’un référentiel commun de contrôles convenu avec l’Agirc-Arrco dans la perspective du transfert aux Urssaf de la collecte des cotisations de retraite complémentaire des salariés. Indépendamment des perspectives de ce transfert (voir III – infra), il importe que le réseau des Urssaf poursuive le déploiement des contrôles de cohérence des données, en portant une attention particulière aux contrôles des données individuelles et à la comparaison de ces dernières avec les données agrégées.
 
@@ -1631,7 +1530,6 @@ La LFSS pour 2023130 a renforcé le cadre juridique des vérifications et contr�
 [^130]: 130 Ces dispositions sont codifiées à l’article L. 133-5-3-1 du code de la sécurité sociale.
 
 <!-- p. 97 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1649,7 +1547,6 @@ Initialement fixé au 1er janvier 2022, ce transfert a été reporté une premi�
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’annulation par le Conseil constitutionnel, pour des raisons de procédure, des dispositions de la loi de financement rectificative de la sécurité sociale supprimant les deux transferts précités a pour effet de maintenir en vigueur la base juridique et le calendrier du transfert aux Urssaf de la collecte des cotisations d’Agirc-Arrco. Au vu des coûts collectifs de l’absence d’un tel transfert, la Cour réitère sa recommandation de confier aux Urssaf la collecte des cotisations de retraite complémentaire des salariés dans des conditions sécurisées.
 
@@ -1664,7 +1561,6 @@ Contrairement aux Urssaf, les groupes privés de protection sociale (GPS) qui g�
 [^133]: 133 CNRACL (retraites des fonctionnaires territoriaux et hospitaliers), Ircantec (retraites des agents contractuels des fonds publics), ERAFP (retraite additionnelle de la fonction publique) et Fonds pour l’emploi hospitalier (FEH). S’agissant d’employeurs publics, ces transferts ne sont pas traités dans le cadre du présent rapport.
 
 <!-- p. 99 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1686,7 +1582,6 @@ Au regard du montant net des redressements réalisés par les Urssaf en faveur d
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Urssaf (contrôles comptables d’assiette et actions de lutte contre le travail non déclaré) a pour effet de minorer d’environ 300 M€ le montant annuel des créances émises par les organismes sociaux sur les entreprises.
 
@@ -1703,7 +1598,6 @@ Les groupes de protection sociale (GPS) qui gèrent les cotisations et prestatio
 L’Agirc-Arrco et les Urssaf portent à la connaissance des déclarants (entreprises ou leurs experts comptables), dans le cadre de compte rendus métier (CRM) normalisés, les anomalies à corriger. De surcroît, les GPS
 
 <!-- p. 101 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1727,7 +1621,6 @@ En l’absence de transfert, plusieurs tâches restent dupliquées entre les Urs
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Mettre en place une organisation cible commune aux Urssaf et à l’Agirc-Arrco
 
@@ -1742,7 +1635,6 @@ Au contraire, les cotisations Agirc-Arrco étant déclarées à un niveau détai
 À partir des données de montants de salaires et d’assiette des cotisations déclarées par les employeurs dans les DSN au titre de chaque salarié pris individuellement, les GPS effectuent deux opérations : ils recouvrent l’ensemble des cotisations dues auprès de chaque employeur et calculent avant de porter au compte de carrière de chaque salarié le nombre de points correspondant aux cotisations déclarées comme étant dues, ou, le cas échéant, corrigées à la suite de la détection d’anomalies. Avant 2019, les GPS vérifiaient la cohérence des données individuelles sur des périmètres variables de déclarations et de données. Depuis lors, ils mènent à la demande du GIE Agirc-Arrco des campagnes mensuelles de fiabilisation des données individuelles. À la suite de leur automatisation, elles couvrent depuis 2021 la totalité des DSN reçues. Les vérifications sont effectuées à un moment aussi proche que possible de celui de la réception des DSN mensuelles, afin
 
 <!-- p. 103 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1764,7 +1656,6 @@ En vue du transfert de collecte, le référentiel commun des contrôles automati
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Urssaf (sur les données agrégées, les données individuelles et la cohérence réciproque des deux catégories de données) et 97 contrôles du ressort d’Agirc-Arrco, sur les seules données individuelles.
 
@@ -1779,7 +1670,6 @@ Enfin, pour que les détections d’anomalies déclaratives par Agirc-Arrco sur 
 [^137]: 137 Par exemple quand elles portent sur des éléments de rémunération entrant dans l’assiette des prélèvements ou la nature du contrat salarial.
 
 <!-- p. 105 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1799,7 +1689,6 @@ La Cour recommande ainsi de mener à bien le transfert aux Urssaf de la collecte
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## IV - Des rapprochements fonctionnels entre les réseaux de collecte fiscaux et sociaux à amplifier
 
@@ -1820,7 +1709,6 @@ Fin 2022, l’ensemble des conventions locales avaient été signées. Trois dom
 [^138]: 138 Le détail et l’historique de la convention sont présentés dans l’annexe n° 8.
 
 <!-- p. 107 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1838,7 +1726,6 @@ Dans son rapport d’activité pour 2021, la DGFiP comptabilise près de 24 000 
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Outil transversal, l’application « Signaux Faibles » gagnerait à être enrichie d’informations fiscales utiles qui n’y ont pas été intégrées à ce jour (déclarations de TVA pour détecter une baisse d’activité, non-paiement des dettes fiscales par exemple). Par ailleurs, les conditions de son extension aux entreprises de moins de 10 salariés seraient à examiner.
 
@@ -1855,7 +1742,6 @@ Après une phase de tests, la première version a été proposée à l’ensembl
 [^140]: 140 Selon les partenaires, il peut exister un écart de plusieurs mois entre la production de la donnée et son affichage dans l’application.
 
 <!-- p. 109 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1875,7 +1761,6 @@ En avril 2022, le coût total de « Portail Pro » a été chiffré par la Direc
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 (Acoss, DGFiP et DGDDI) par le développement d’interfaces de programmation d'application (API).
 
@@ -1888,7 +1773,6 @@ La DGDDI souhaite proposer des services en exclusivité ou nouveaux sur le porta
 [^143]: 143 Contrat de transformation Grand plan d’investissement/ Fonds pour la transformation de l’action publique (FTAP) « Portail Commun du Recouvrement », 2021.
 
 <!-- p. 111 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1910,7 +1794,6 @@ Au vu des enjeux et des potentialités de cet outil, les travaux de développeme
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Rapprocher les procédures de recouvrement entre les deux sphères
 
@@ -1929,7 +1812,6 @@ Le projet informatique ROCSP vise à unifier à terme le recouvrement forcé des
 [^146]: 146 En remplacement de plusieurs procédures de saisie préexistantes, notamment l’avis à tiers détenteur, l’opposition à tiers détenteur, l’opposition administrative et la saisie à tiers détenteur.
 
 <!-- p. 113 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1949,7 +1831,6 @@ En outre, la loi de finances pour 2021150 a fixé des règles communes pour le r
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - La mise en place de conventions de mandat pour les débiteurs communs aux sphères fiscale et sociale : un projet ambitieux, des contraintes juridiques à lever
 
@@ -1964,7 +1845,6 @@ Les réflexions en cours font toutefois apparaître des difficultés juridiques,
 [^151]: 151 Le comptable doit désormais imputer le paiement partiel d’une créance en priorité sur le principal de celle-ci, puis sur les sanctions et autres accessoires de la dette hors intérêts, et enfin sur les intérêts. La mise en œuvre de cette mesure s’échelonne du 26 juin 2021 au 1er janvier 2024. 152 Au premier semestre 2018, 30 % du montant total des nouvelles créances de la DGFiP, de la DGDDI et des Urssaf passées en recouvrement forcé concernaient des entreprises débitrices d’au moins deux de ces trois réseaux. 153 Le dispositif a fait l’objet d’une présentation détaillée lors de l’une des réunions bilatérales entre la DGFiP et l’Acoss en janvier 2022.
 
 <!-- p. 115 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -1992,7 +1872,6 @@ Dans la sphère fiscale, comme indiqué supra, la saisie administrative à tiers
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OTD sociale présente des différences importantes avec la SATD fiscale. En premier lieu, elle ne peut être faite qu’avec un titre exécutoire définitif non frappé de recours157. Ainsi, sauf en cas de fraude sociale (voir infra), l’OTD ne peut être mise en œuvre qu’à la suite de l’échec successif de deux procédures (mise en demeure puis contrainte), alors que la SATD peut être notifiée dès l’échec de la seule mise en demeure dès lors que l’administration fiscale dispose d’un titre exécutoire. En outre, les SATD sont adressées en masse par la DGFiP, alors que les OTD ont un caractère exceptionnel en raison notamment de leur coût de gestion158.
 
@@ -2005,7 +1884,6 @@ La lutte contre la fraude doit être renforcée dans les deux réseaux par le d�
 [^156]: 156 Article L. 133-4-9 du code de la sécurité sociale. Destinée initialement aux travailleurs indépendants puis étendue aux Urssaf en 1999. 157 Article L. 111-3 du code des procédures civiles d’exécution. 158 Les Urssaf recourant à des huissiers de justice, contrairement à l’administration fiscale qui dispose de ses propres huissiers, l’Acoss recommande de privilégier les saisies attribution par voie d’huissier (et les cessions de créances) et de réserver l’OTD à un nombre limité de cas, essentiellement pour le recouvrement de créances liées à des fraudes et de créances sur les praticiens et auxiliaires médicaux conventionnés, auprès des CPAM. 159 Des procédures d’échanges de données sont en cours de déploiement entre les réseaux, via notamment des accès croisés aux bases de données et des transmissions d’informations sur les redressements effectués (cf. l’annexe n° 10).
 
 <!-- p. 117 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -2027,7 +1905,6 @@ Ces procédures demeurent toutefois très peu utilisées par les organismes du r
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 c) Des voies de rapprochement pour harmoniser les délais
 
@@ -2042,7 +1919,6 @@ Au motif du statut de droit privé des Urssaf et des dispositions du code de la 
 [^167]: 167 Même si elle est plus rapide que la saisie-attribution, l’OTD doit respecter un délai de mise en œuvre significatif, d’au moins 75 jours après la communication de la lettre d’observation issue du contrôle (30 jours entre la lettre d’observation et la mise en demeure, 30 jours entre la mise en demeure et la contrainte, 15 jours après la contrainte). 168 Ces développements ne prennent pas en compte le cas des suspensions des délais de prescription, toujours possibles, notamment en cas de recours contentieux. 169 Article L. 274 du livre des procédures fiscales. 170 Article L. 244-9 du code de la sécurité sociale.
 
 <!-- p. 119 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -2060,7 +1936,6 @@ Alors que la convention d’objectifs et de gestion de l’Acoss pour les année
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ___________CONCLUSION ET RECOMMANDATIONS___________
 
@@ -2073,7 +1948,6 @@ Un second enjeu porte sur le recouvrement des prélèvements sociaux par les Urs
 Un troisième enjeu concerne la collecte des cotisations de retraite complémentaire obligatoire des salariés, aujourd’hui assurée par des groupements de protection sociale pour le compte de l’Agirc-Arrco. La Cour s’est exprimée à plusieurs reprises en faveur d’un transfert aux Urssaf des compétences de recouvrement de ces prélèvements sous certaines conditions. Organisé par la LFSS pour 2020, reporté à plusieurs reprises, ce projet a en définitive été retiré par le Gouvernement dans le PLFRSS pour 2023, bien que distinct de la réforme des retraites. L’annulation de cette disposition par le Conseil constitutionnel pour des raisons de procédure rétablit la base juridique et le calendrier de ce transfert. En rester à l’organisation qui a prévalu jusqu’ici conduirait à faire perdurer, au détriment du régime de retraite complémentaire et des assurés, l’absence de tout contrôle d’assiette sur l’équivalent de trois points de PIB de prélèvements obligatoires. L’organisation actuellement
 
 <!-- p. 121 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ÉTENDRE LES USAGES DE LA DÉCLARATION SOCIALE NOMINATIVE ET POURSUIVRE LES RÉORGANISATIONS DE LA COLLECTE
 
@@ -2093,7 +1967,6 @@ La Cour formule les recommandations suivantes :
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \8. prolonger le mandat de la mission France Recouvrement, en le recentrant sur l’extension des fonctionnalités de « portailpro.gouv.fr » pour les entreprises et la mutualisation des informations relatives aux entreprises entre les administrations de collecte (ministère des comptes publics, ministère de la santé et de la prévention, Acoss) ;
 
@@ -2102,7 +1975,6 @@ La Cour formule les recommandations suivantes :
 \10. progresser dans l’harmonisation des procédures de recouvrement forcé entre les administrations fiscale et sociale de collecte, en priorité sur les saisies auprès de tiers détenteurs, les délais de prescription, les délais maximaux de recouvrement et la flagrance sociale (ministère des comptes publics, ministère de la santé et de la prévention, Acoss).
 
 <!-- p. 123 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -2112,14 +1984,12 @@ Association pour le régime de retraite complémentaire des salariés AGS ......
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CRPCEN ...... Caisse de retraite et de prévoyance des clercs et employés de notaire CSG .............. Contribution sociale généralisée CTP .............. Code type personnel DA ................ Données agrégées (dans la DSN) DADS-U....... Déclaration annuelle des données sociales unifiée DDFiP .......... Direction départementale des finances publiques DFSU ........... Déclaration fiscale et sociale unifiée DGDDI ......... Direction générale des douanes et droits indirects DGE ............. Direction des grandes entreprises (service à compétence nationale de la DGFiP) DGEFP ......... Délégation générale à l’emploi et à la formation professionnelle DGFiP .......... Direction générale des finances publiques DI ................. Données individuelles (dans la DSN) Dinum .......... Direction interministérielle du numérique DITP ............. Direction interministérielle de la transformation publique DREETS....... Directions régionales de l'économie, de l'emploi, du travail et des solidarités DRFiP .......... Direction régionale des finances publiques DRM ............ Dispositif ressources mensuelles DSN .............. Déclaration sociale nominative DSS .............. Direction de la sécurité sociale Enim ............. Établissement national des invalides de la marine Erafp ............. Établissement de retraite additionnelle de la fonction publique Essoc ............ (loi pour un) État au service d’une société de confiance ETI ............... Entreprise de taille intermédiaire ETP .............. Équivalent temps plein ETPMA ........ Équivalent temps plein en moyenne annuelle ETPT ............ Équivalent temps plein travaillé FTAP ............ Fonds pour la transformation de l'action publique GIE ............... Groupement d’intérêt économique GIP-MDS ..... Groupement d’intérêt public Modernisation des données sociales GPS .............. Groupe paritaire de protection sociale Igas ............... Inspection générale des affaires sociales IGF ............... Inspection générale des finances IRC ............... Institution de retraite complémentaire Ircantec ......... Institution de retraite complémentaire des agents non titulaires
 
 de l’État et des collectivités publiques
 
 <!-- p. 125 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -2128,7 +1998,6 @@ LISTE DES ABRÉVIATIONS
 IS .................. Impôt sur les sociétés LFSS ............ Loi de financement de la sécurité sociale LOLF ............ Loi organique relative aux lois de finances MFR ............. Mission France recouvrement MSA ............. Mutualité sociale agricole NEODeS....... Norme d'échanges optimisée des données sociales (norme DSN) NRP .............. Nouveau réseau de proximité (DGFiP) OCDE ........... Organisation de coopération et de développement économiques OTD ............. Opposition à tiers détenteur Paje ............... Prestation d’accueil du jeune enfant PA ................ Prime d’activité PAP .............. Projet annuel de performances (annexes aux projets de loi de finances) PAS .............. Prélèvement à la source Pasrau ........... Passage des revenus autres PLF ............... Projet de loi de finances PLFSS .......... Projet de loi de financement de la sécurité sociale PME ............. Petite et moyenne entreprise PRS .............. Pôle de recouvrement spécialisé RALFSS ....... Rapport sur l’application des lois de financement de la sécurité sociale RAP .............. Rapport annuel de performances (annexes aux projets de lois de règlement) REPSS .......... Rapport d’évaluation des politiques de sécurité sociale RNCPS ......... Répertoire national commun de la protection sociale ROCSP ......... Recouvrement optimisé des créances du secteur Public RSA .............. Revenu de solidarité active RSI ............... Régime social des indépendants SATD ........... Saisie administrative à tiers détenteur SIE................ Service des impôts des entreprises SIP ................ Service des impôts des particuliers TGAP ........... Taxe générale sur les activités polluantes TI .................. Travailleur indépendant TICPE .......... Taxe intérieure de consommation sur les produits énergétiques TPE .............. Très petite entreprise Urssaf ........... Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales VLU ............. Versement en lieu unique (Urssaf)
 
 <!-- p. 127 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
@@ -2147,7 +2016,6 @@ IS .................. Impôt sur les sociétés LFSS ............ Loi de finance
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : liste des prélèvements
 
@@ -2157,10 +2025,8 @@ Ce recensement effectué selon la même méthodologie que dans le rapport de la 
 
 Dans les tableaux qui suivent, les prélèvements sont regroupés selon le collecteur : les administrations d’État (DGDDI et DGFiP), les organismes de protection sociale, les attributaires qui collectent eux-mêmes leurs taxes.
 
-###### Tableau n° 6 : administrations fiscales de l’État DGFiP et DGDDI – 2021 (M€)
-
 <!-- tableau id=p128-t478 pages=128 -->
-Tableau n° 6 : administrations fiscales de l’État DGFiP et DGDDI – 2021 (M€)
+- **Titre** : Tableau n° 6 : administrations fiscales de l’État DGFiP et DGDDI – 2021 (M€)
 
 | Prélèvements | Part État | Sécurité sociale | Collect. locales | Autres |
 | --- | --- | --- | --- | --- |
@@ -2178,12 +2044,11 @@ Tableau n° 6 : administrations fiscales de l’État DGFiP et DGDDI – 2021 (M
 [^171]: 171 Parmi les cinq sources d’information utilisées, l’annexe Voies et moyens au projet de loi de finances présente des montants de recettes correspondant aux encaissements. Dans les autres sources, les montants sont établis en droits constatés.
 
 <!-- p. 129 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p129-t176 pages=129-130 -->
-129
+- **Titre** : 129
 
 | Prélèvements | Part État | Sécurité sociale | Collect. locales | Autres |
 | --- | --- | --- | --- | --- |
@@ -2236,15 +2101,13 @@ ANNEXES
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 131 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p131-t176 pages=131-132 -->
-131
+- **Titre** : 131
 
 | Prélèvements | Part État | Sécurité sociale | Collect. locales | Autres |
 | --- | --- | --- | --- | --- |
@@ -2289,15 +2152,13 @@ ANNEXES
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 133 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p133-t176 pages=133-134 -->
-133
+- **Titre** : 133
 
 | Prélèvements | Part État | Sécurité sociale | Collect. locales | Autres |
 | --- | --- | --- | --- | --- |
@@ -2333,21 +2194,17 @@ ANNEXES
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Source : Cour des comptes
 
 <!-- p. 135 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 135
 
-###### Tableau n° 7 : organismes sociaux de collecte – 2021 (M€)
-
 <!-- tableau id=p135-t198 pages=135-136 -->
-Tableau n° 7 : organismes sociaux de collecte – 2021 (M€)
+- **Titre** : Tableau n° 7 : organismes sociaux de collecte – 2021 (M€)
 
 | Organisme de collecte et prélèvement | Montant | Attributaire |
 | --- | --- | --- |
@@ -2403,15 +2260,13 @@ Tableau n° 7 : organismes sociaux de collecte – 2021 (M€)
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 137 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p137-t176 pages=137-138 -->
-137
+- **Titre** : 137
 
 | Organisme de collecte et prélèvement | Montant | Attributaire |
 | --- | --- | --- |
@@ -2467,15 +2322,13 @@ ANNEXES
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 139 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p139-t176 pages=139-140 -->
-139
+- **Titre** : 139
 
 | Organisme de collecte et prélèvement | Montant | Attributaire |
 | --- | --- | --- |
@@ -2513,21 +2366,17 @@ ANNEXES
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Source : Cour des comptes
 
 <!-- p. 141 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 141
 
-###### Tableau n° 8 : autres organismes de collecte – 2021 (M€)
-
 <!-- tableau id=p141-t198 pages=141-142 -->
-Tableau n° 8 : autres organismes de collecte – 2021 (M€)
+- **Titre** : Tableau n° 8 : autres organismes de collecte – 2021 (M€)
 
 | Prélèvement | Montant | Organisme collecteur et attributaire |
 | --- | --- | --- |
@@ -2570,15 +2419,13 @@ Tableau n° 8 : autres organismes de collecte – 2021 (M€)
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 143 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p143-t176 pages=143 -->
-143
+- **Titre** : 143
 
 | Prélèvement | Montant | Organisme collecteur et attributaire |
 | --- | --- | --- |
@@ -2589,18 +2436,15 @@ ANNEXES
 | Taxe pour le développement des |  | Centre technique de |
 | industries de fabrication du papier, du carton et de la pâte de cellulose. | 2 | l’industrie des papiers, cartons et celluloses |
 | Taxe sur les spectacles perçue au profit de l'Association pour le soutien du théâtre privé | 3 | Association pour le soutien du théâtre privé |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-### Annexe n° 2 : les suites des recommandations du rapport de la Cour de juillet 2016
 
 <!-- tableau id=p144-t223 pages=144 -->
-Annexe n° 2 : les suites des recommandations du rapport de la Cour de juillet 2016
+- **Titre** : Annexe n° 2 : les suites des recommandations du rapport de la Cour de juillet 2016
 
 | Recommandations | Suites données |
 | --- | --- |
@@ -2613,7 +2457,6 @@ Annexe n° 2 : les suites des recommandations du rapport de la Cour de juillet 2
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2655,7 +2498,6 @@ Devenue sans objet.
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p146-t176 pages=146 -->
 | Recommandations |
@@ -2689,25 +2531,23 @@ Non mise en œuvre.
 Mise en œuvre. En 2022 pour les artisans-commerçants et libéraux non réglementés relevant des Urssaf. Prévu pour 2023 pour les
 
 <!-- p. 147 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p147-t176 pages=147 -->
-147
+- **Titre** : 147
 
 | Recommandations | Suites données |
 | --- | --- |
 |  | praticiens et auxiliaires médicaux et les exploitants agricoles |
 | › 20. harmoniser les procédures de recouvrement forcé au sein et entre les administrations fiscales et sociales de collecte, mutualiser certaines procédures de recouvrement forcé (prises de garantie, saisies ventes) et prévenir les remboursements aux débiteurs d’autres administrations de collecte | Non mise en œuvre. |
 | › 21. renforcer les signalements spontanés entre la DGFiP et les organismes sociaux en matière de contrôle d’assiette et de lutte contre le travail illégal | Mise en œuvre partielle. Quelques échanges existent, à développer. |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 3 : l’assujettissement unique à la TVA
 
@@ -2718,7 +2558,6 @@ Ce régime de l’assujetti unique, désormais prévu à l’article 256 C du co
 [^172]: 172 Ces décisions mettent fin à l’exonération de TVA prévue à l’article 261b du CGI en ce qui concerne les groupements constitués dans le domaine de la banque et de l’assurance, en limitant le bénéfice de cette exonération expressément et uniquement aux « groupements autonomes de personnes dont les membres exercent une activité d’intérêt général » (CJUE, 21 septembre 2017, affaire C-326-15 DNB Benka et affaire C 605-15 Aviva). 173 La taxe sur les salaires doit être acquittée par les employeurs établis en France non soumis à la TVA. Ils sont ainsi redevables de cette taxe lorsqu’ils ne sont pas assujettis à la TVA l’année du versement des rémunérations à leurs salariés, ou ne l’ont pas été sur 90 % au moins de leur chiffre d’affaires au cours de l'année civile précédant celle du paiement de ces rémunérations.
 
 <!-- p. 149 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2742,7 +2581,6 @@ Cette obligation nouvelle poursuit plusieurs objectifs :
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ « e-reporting » est essentiel à l’administration afin de reconstituer la situation d’une entreprise en matière de TVA et donc de mieux connaître l’ensemble des revenus à soumettre à TVA afin de prévenir les risques de fraude : les transactions avec les opérateurs étrangers (notamment dans le cadre de la lutte contre la « fraude au carrousel »), les données concernant les transactions vers les particuliers (B2C), ainsi que le statut de paiement des factures afin de connaître la date d’exigibilité et de déductibilité.
 
@@ -2753,7 +2591,6 @@ En matière de collecte des prélèvements, la facturation électronique devrait
 [^175]: 175 Le déploiement se fait en plusieurs phases : au 1er juillet 2024, toutes les entreprises, quelle que soit leur taille, doivent pouvoir réceptionner des factures électroniques. Pour les émissions, les grandes entreprises sont concernées à compter du 1er juillet 2024, les ETI à compter de 2025 et les PME/TPE à compter de 2026. 176 Cf. ordonnance n° 2021-1190 du 15 septembre 2021. 177 Rapport au Parlement sur la TVA, DGFiP, octobre 2020 : ce calcul prend en compte le volume estimé de factures reçues et émises, les coûts du progiciel facturier, de la maintenance, de l’opérateur de dématérialisation et du système informatique. 178 Inspection générale des finances, Bilan du contrat d'objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, septembre 2022.
 
 <!-- p. 151 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2775,7 +2612,6 @@ Un rapport d’étape remis en décembre 2018 rappelait l’organisation fractio
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À la suite d’une seconde lettre de mission des ministres (avril 2019), le rapport final de juin 2019 invitait à prolonger le transfert d’activités de collecte au sein de chacune des sphères fiscale et sociale, d’une part, et à créer une mission interministérielle qui porterait la construction d’un portail commun du recouvrement, d’autre part.
 
@@ -2792,7 +2628,6 @@ Dans les faits, la mission France Recouvrement s’est principalement impliquée
 [^181]: 181 Décret n° 2019-949 du 10 septembre 2019. 182 La direction de la mission a été confiée par arrêté du 13 septembre 2019 à M. Alexandre Gardette, jusqu’à son départ en juillet 2022, sans qu’un successeur n’ait été désigné à ce jour.
 
 <!-- p. 153 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2802,10 +2637,8 @@ ANNEXES
 
 Les tableaux ci-dessous présentent les transferts de collecte récents ou à venir, qui concernent la sphère fiscale (transfert à la DGFiP), et la sphère sociale (transfert aux Urssaf). Le dernier tableau rappelle les transferts au sein de la sphère sociale dont l’annulation prévue dans la loi de financement rectificative de la sécurité sociale pour 2023 a été censurée par le Conseil constitutionnel pour des raisons de procédure (« cavalier social »).
 
-###### Tableau n° 9 : transferts de collecte réalisés et à venir dans la sphère fiscale
-
 <!-- tableau id=p153-t362 pages=153-154 -->
-Tableau n° 9 : transferts de collecte réalisés et à venir dans la sphère fiscale
+- **Titre** : Tableau n° 9 : transferts de collecte réalisés et à venir dans la sphère fiscale
 
 | Texte | impôt / taxe | partage des missions après transfert | enjeu financier | changements des formalités à l'occasion du transfert | date du transfert |
 | --- | --- | --- | --- | --- | --- |
@@ -2823,33 +2656,28 @@ Tableau n° 9 : transferts de collecte réalisés et à venir dans la sphère fi
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 [^183]: 183 La DGDDI est chargée de constater l’exactitude des éléments déclarés sur la déclaration d’importation et entrant dans la base d’imposition de la TVAI. Elle ne contrôle plus si le taux de TVAI sélectionné par l’opérateur est correct, et n’est plus compétente pour se prononcer sur le bien-fondé des exonérations.
 
 <!-- p. 155 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p155-t176 pages=155 -->
-155
+- **Titre** : 155
 
 | Texte › LFI 2020 | impôt / taxe (contributions indirectes) › Taxe intérieure de consommations sur les produits énergétiques (TICPE) – 2024, report à 2025 par LFI 2023 › Taxe spéciale de consommation (TSC) – 2024, report à 2025 par LFI 2023 | partage des missions après transfert transféré à la DGFiP › DGDDI conserve l’agrément des opérateurs, le cautionnement ; déclaration et paiement auprès de la DGFiP ; contrôles partagés par les deux directions idem | enjeu financier › 31,2 Md€ en 2021 › 533 M€ en 2021 | changements des formalités à l'occasion du transfert une nouvelle application de déclaration est prévue, resterait gérée par la Douane idem | date du transfert › 2025 |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2020 | Taxe incitative relative à l’incorporation de biocarburants (TIRIB) – 2024, report à 2025 par LFI 2023 | idem | 1 M€ | idem | 2025 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 10 : transferts réalisés dans la sphère sociale
 
 <!-- tableau id=p156-t198 pages=156 -->
-Tableau n° 10 : transferts réalisés dans la sphère sociale
+- **Titre** : Tableau n° 10 : transferts réalisés dans la sphère sociale
 
 | Texte | Impôt/taxe/cotisation/contribution | Ancien organisme de collecte | Nouvel organisme de collecte | Enjeu financier | Date du transfert |
 | --- | --- | --- | --- | --- | --- |
@@ -2863,21 +2691,18 @@ Tableau n° 10 : transferts réalisés dans la sphère sociale
 | LFSS 2022 | Cotisations de retraite de certaines professions libérales (Cipav - partiellement) | Cipav | Urssaf | 1,2 Md€ en 2021 | 2023 |
 | LFSS 2020 | Cotisations de retraite des clercs et employés de notaires | CRPCEN | Urssaf | 74,9 M€ en 2021 | 2023 |
 | LFSS 2020 | Cotisations de retraite des ministres du culte | Cavimac | Urssaf | 5,2 M€ en 2021 | 2023 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 157 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 157
 
-###### Tableau n° 11 : transferts dans la sphère sociale dont l’annulation prévue dans la loi de financement rectificative de la sécurité sociale pour 2023 a été censurée par le Conseil constitutionnel
-
 <!-- tableau id=p157-t222 pages=157 -->
-Tableau n° 11 : transferts dans la sphère sociale dont l’annulation prévue dans la loi de financement rectificative de la sécurité sociale pour 2023 a été censurée par le Conseil constitutionnel
+- **Titre** : Tableau n° 11 : transferts dans la sphère sociale dont l’annulation prévue dans la loi de financement rectificative de la sécurité sociale pour 2023 a été censurée par le Conseil constitutionnel
 
 | Texte | Impôt/taxe/cotisation/contribution | Ancien organisme de collecte | Nouvel organisme de collecte | Enjeu financier | Date prévue du transfert |
 | --- | --- | --- | --- | --- | --- |
@@ -2886,13 +2711,12 @@ Tableau n° 11 : transferts dans la sphère sociale dont l’annulation prévue 
 | LFSS 2020 | Cotisations de retraite des agents non titulaires du secteur public (Ircantec) - report à 2025 par LFSS 2023 | CDC | Urssaf | 3,7 Md€ en 2021 | 2025 |
 | LFSS 2020 | Retraite additionnelle de la fonction publique (ERAFP) - report à 2025 par LFSS 2023 | CDC | Urssaf | 2,0 Md€ en 2021 | 2025 |
 | LFSS 2020 | Cotisations dues au fonds pour l’emploi hospitalier - report à 2025 par LFSS 2023 | CDC | Urssaf | 229 M€ en 2021 | 2025 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 7 : les coûts de gestion de la fiscalité des professionnels à la DGFiP et à la DGDDI
 
@@ -2903,7 +2727,6 @@ Les dépenses regroupées dans l’action « 01 – Fiscalité des grandes entre
 Les dépenses regroupées dans l’action « 02 – Fiscalité des PME » proviennent de différents services : les services des impôts des entreprises (SIE), les services des impôts des particuliers et services des impôts des entreprises (SIP-SIE), les pôles de contrôle et d’expertise (PCE), les pôles de recouvrement spécialisé (PRS), les DiRCOFi, la DNEF, la DNVSF, les brigades départementales de vérification (BDV), le service départemental de l’enregistrement (SDE), les brigades de contrôle et de recherche (BCR), la direction des impôts des non-résidents (DINR), les services centraux, les établissements de services informatiques (ESI), les centres des impôts fonciers (CDIF), les centres de contact (CDC), les équipes départementales de renfort (EDR), les directions régionales et départementales des finances publiques (DR/DDFiP), les pôles de contrôle revenus/patrimoine (PCRP) et la direction des créances spéciales du Trésor (DCST).
 
 <!-- p. 159 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2911,10 +2734,8 @@ ANNEXES
 
 ###### Tableau n° 12 : dépenses et effectifs de la DGFiP (programme 156)
 
-###### et des actions de fiscalité des professionnels*
-
 <!-- tableau id=p159-t210 pages=159 -->
-et des actions de fiscalité des professionnels*
+- **Titre** : et des actions de fiscalité des professionnels*
 
 |  |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2930,13 +2751,11 @@ et des actions de fiscalité des professionnels*
 | › | (e) ETPT | 25 564 | 24 209 | 23 574 | 22 708 | 22 078 | 21 639 | 21 121 | 20 014 |
 | › | (f) = e/b | 23,4% | 22,6% | 22,4% | 21,9% | 21,8% | 21,8% | 21,8% | 21,0% |
 
-* Actions « 01 – Fiscalité des grandes entreprises » et « 02 – Fiscalité des PME » Source : Cour des comptes, à partir des rapports annuels de performance 2014 à 2021 de la mission Gestion des finances publiques
+- **Note** : * Actions « 01 – Fiscalité des grandes entreprises » et « 02 – Fiscalité des PME » Source : Cour des comptes, à partir des rapports annuels de performance 2014 à 2021 de la mission Gestion des finances publiques
 <!-- /tableau -->
 
-###### Tableau n° 13 : dépenses totales, dépenses de personnel et coût par ETPT des actions de fiscalité des professionnels* de la DGFiP
-
 <!-- tableau id=p159-t451 pages=159 -->
-Tableau n° 13 : dépenses totales, dépenses de personnel et coût par ETPT des actions de fiscalité des professionnels* de la DGFiP
+- **Titre** : Tableau n° 13 : dépenses totales, dépenses de personnel et coût par ETPT des actions de fiscalité des professionnels* de la DGFiP
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2951,14 +2770,11 @@ Tableau n° 13 : dépenses totales, dépenses de personnel et coût par ETPT des
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 14 : dépenses et effectifs de la DGDDI (programme 302)
 
-###### et des actions de fiscalité des professionnels*
-
 <!-- tableau id=p160-t210 pages=160 -->
-et des actions de fiscalité des professionnels*
+- **Titre** : et des actions de fiscalité des professionnels*
 
 |  |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2979,13 +2795,11 @@ et des actions de fiscalité des professionnels*
 | › | Effectifs (ETPT) (e) | 5 087 | 4 950 | 4 823 | 4 868 | 4 816 | 4 777 | 4 758 | 4 686 |
 | › | (f)=(e)/(b) | 30,8 % | 30,5 % | 29,7 % | 29,3 % | 28,7 % | 28,2 % | 28,1 % | 28,2 % |
 
-* Actions 04 – "Promotion des échanges internationaux et qualité du dédouanement" et 05 – "Fiscalité douanière, énergétique et environnementale" ** Jusqu’en 2018, les dépenses de l’action 05 intégraient les aides aux débitants de tabac. À partir de 2019, ces aides ont été isolées dans une nouvelle action (n°  08). Source : Cour des comptes, à partir des rapports annuels de performance 2014 à 2021 de la mission Gestion des finances publiques
+- **Note** : * Actions 04 – "Promotion des échanges internationaux et qualité du dédouanement" et 05 – "Fiscalité douanière, énergétique et environnementale" ** Jusqu’en 2018, les dépenses de l’action 05 intégraient les aides aux débitants de tabac. À partir de 2019, ces aides ont été isolées dans une nouvelle action (n° 08). Source : Cour des comptes, à partir des rapports annuels de performance 2014 à 2021 de la mission Gestion des finances publiques
 <!-- /tableau -->
 
-###### Tableau n° 15 : dépenses totales, dépenses de personnel et coût par ETPT des actions de fiscalité des professionnels* de la DGDDI
-
 <!-- tableau id=p160-t555 pages=160 -->
-Tableau n° 15 : dépenses totales, dépenses de personnel et coût par ETPT des actions de fiscalité des professionnels* de la DGDDI
+- **Titre** : Tableau n° 15 : dépenses totales, dépenses de personnel et coût par ETPT des actions de fiscalité des professionnels* de la DGDDI
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2999,7 +2813,6 @@ Tableau n° 15 : dépenses totales, dépenses de personnel et coût par ETPT des
 * Actions 04 – "Promotion des échanges internationaux et qualité du dédouanement" et 05 – "Fiscalité douanière, énergétique et environnementale" Source : Cour des comptes, à partir des rapports annuels de performance 2014 à 2021 de la mission Gestion des finances publiques
 
 <!-- p. 161 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3023,7 +2836,6 @@ Le deuxième axe concerne la mutualisation des actions entre les deux réseaux. 
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le troisième axe vise le partage des informations autour des contrôles, avec en particulier l’ouverture de bases de données aux agents de l’autre réseau, et des échanges sur la programmation ou les résultats des contrôles.
 
@@ -3040,7 +2852,6 @@ Compte tenu de la nature même des informations détenues par les deux réseaux,
 Fin 2022, les demandes d’informations de part et d’autre restent peu nombreuses. En région PACA, qui a joué un rôle précurseur, l’Urssaf a formulé depuis la signature de la convention une centaine de demandes par an à la DRFiP/DDFiP des Bouches-du-Rhône (pour un enjeu financier d’environ 50 M€) et entre 120 et 140 par an à la DDFiP des Alpes-Maritimes (avec un enjeu plus faible), mais aucune auprès des DDFiP des quatre autres départements (Var, Vaucluse, Hautes-Alpes et Alpes de Haute Provence). Au total, la DDFiP des Alpes Maritimes a émis 100 demandes et la DR/DDFiP des Bouches-du-Rhône 13 ; les autres DDFiP n’en ont pas formulé. Au plan national, trois régions représentent à elles seules 50 % des demandes d’informations (Corse, Nord-Pas-de-Calais et Bretagne) ; pour les autres régions, ces demandes concernent uniquement cinq dossiers en moyenne par département.
 
 <!-- p. 163 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3048,10 +2859,8 @@ ANNEXES
 
 ### Annexe n° 9 : données sur les rescrits traités par la DGFiP en 2021
 
-###### Tableau n° 16 : délais moyens (en jours) de traitement des demandes de rescrits par les services déconcentrés de la DGFiP
-
 <!-- tableau id=p163-t262 pages=163 -->
-Tableau n° 16 : délais moyens (en jours) de traitement des demandes de rescrits par les services déconcentrés de la DGFiP
+- **Titre** : Tableau n° 16 : délais moyens (en jours) de traitement des demandes de rescrits par les services déconcentrés de la DGFiP
 
 | Délai légal 184 | Article du LPF › Rescrit général | Types de rescrits* | Délais moyens de traitement (en jours) |
 | --- | --- | --- | --- |
@@ -3069,19 +2878,16 @@ Tableau n° 16 : délais moyens (en jours) de traitement des demandes de rescrit
 | › | Catégorie de revenus (IR/IS) | L. 80 B-8° | 63 |
 | ›› 6 mois (tacite) | Mécénat | L. 80 C | 95 |
 
-* Référence dans le Livre des procédures fiscales **Délai imputable à un seul dossier Source : DGFiP, rapport sur l’activité en matière de rescrits, année 2021
+- **Note** : * Référence dans le Livre des procédures fiscales **Délai imputable à un seul dossier Source : DGFiP, rapport sur l’activité en matière de rescrits, année 2021
 <!-- /tableau -->
 
 [^184]: 184 Exprès : l’administration doit en principe se prononcer dans le délai prévu et, en tout état de cause, seule une réponse expresse de sa part l’engage. Tacite : l’absence de réponse de l’administration dans le délai prévu vaut accord.
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 17 : délais de traitements des demandes de rescrits généraux par les services centraux de la DGFiP
 
 <!-- tableau id=p164-t210 pages=164 -->
-Tableau n° 17 : délais de traitements des demandes de rescrits généraux par les services centraux de la DGFiP
+- **Titre** : Tableau n° 17 : délais de traitements des demandes de rescrits généraux par les services centraux de la DGFiP
 
 |  | Nombre | Pourcentage |
 | --- | --- | --- |
@@ -3090,12 +2896,11 @@ Tableau n° 17 : délais de traitements des demandes de rescrits généraux par 
 | dont entre 3 et 6 mois | 112 | 47 % |
 | dont entre 6 et 9 mois | 51 | 21 % |
 | dont plus de 9 mois | 75 | 32 % |
+
+- **Source** : DGFiP, rapport sur l’activité en matière de rescrits, année 2021
 <!-- /tableau -->
 
-Source : DGFiP, rapport sur l’activité en matière de rescrits, année 2021
-
 <!-- p. 165 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3115,7 +2920,6 @@ Par ailleurs, la loi n° 2018-898 du 23 octobre 2018 relative à la lutte contre
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La DGFiP transmet par ailleurs aux Urssaf des informations susceptibles de les intéresser192 : en 2021, 3 222 opérations de contrôle fiscal externe ont donné lieu à l’envoi d’un bulletin de recoupement.
 
@@ -3130,7 +2934,6 @@ Ces travaux ont débouché sur la transmission à l’Acoss, en  2022, d’un fi
 [^192]: 192 En application des dispositions de l’article L. 152 du livre des procédures fiscales. 193 Cette expérimentation permet le rapprochement entre le chiffre d’affaires fiscal et le chiffre d’affaires déclaré à l’Urssaf. Dans un sens opposé, l’Urssaf Île-de-France a transmis des SIREN d’entreprises individuelles défaillantes au prélèvement forfaitaire. 194 Une plateforme de régularisation située à Valbonne a contacté 800 entreprises pour lesquelles les discordances dépassaient 10 000 €. 50 % ont réagi auprès de l’Urssaf, généralement en reconnaissant l’existence d’une erreur. Cette régularisation spontanée a concerné 200 entreprises pour un montant d’un million d’euros. 25 % ont contesté la différence. Les autres se verront proposer d’office un échéancier de paiement en fonction du revenu fiscal.
 
 <!-- p. 167 -->
-<!-- pied-page: La collecte des prélèvements versés par les entreprises - juin 2023 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

@@ -189,10 +189,8 @@ La programmation initiale effectuée par le ministère intègre des mouvements �
 <!-- p. 15 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 15 -->
 
-##### Tableau n° 1 : Exécution des crédits de la mission en 2019 (y compris crédits T2, M€)
-
 <!-- tableau id=p015-t238 pages=15 -->
-Tableau n° 1 : Exécution des crédits de la mission en 2019 (y compris crédits T2, M€)
+- **Titre** : Tableau n° 1 : Exécution des crédits de la mission en 2019 (y compris crédits T2, M€)
 
 | En M€ | Programme 149 AE CP | Programme 206 AE CP | Programme 215 AE CP | Total mission AE CP |
 | --- | --- | --- | --- | --- |
@@ -203,9 +201,9 @@ Tableau n° 1 : Exécution des crédits de la mission en 2019 (y compris crédit
 | Réserve en fin de gestion ( e ) = (a) + (b) - (c) - (d) Gel initial ( a ) Surgels (b) Dégels en gestion ( c ) Annulation de crédits gelés ( d ) | 0 0 36,5 37,5 0 0 0 0 36,5 37,5 | 0 0 8,0 8,0 0 0 8,0 8,0 0 0 | 5,6 5,6 5,6 5,6 0 0 2,9 2,9 2,7 2,7 | 5,6 5,6 50,1 51,0 0 0 10,9 10,8 39,2 40,2 |
 | Crédits disponibles | 1 702 1 783 | 563 560 | 639 645 | 2 904 2 988 |
 | Crédits consommés | 1 609 1 768 | 548 551 | 618 625 | 2 776 2 944 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 La programmation initiale, une fois corrigée des changements de périmètre, s’inscrit donc à des niveaux proches de ceux de 2018. Elle ne fait globalement apparaître aucune sous-budgétisation manifeste et précisément identifiable, même si une exécution tendue était anticipée par le ministère et le CBCM.
 
@@ -259,19 +257,17 @@ En conséquence, le schéma de fin de gestion a affecté les programmes de faço
 <!-- p. 19 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 19 -->
 
-##### Tableau n° 2 : Effet net du schéma de fin de gestion (réserve de précaution et LFR, M€)
-
 <!-- tableau id=p019-t234 pages=19 -->
-Tableau n° 2 :  Effet net du schéma de fin de gestion (réserve de précaution et LFR, M€)
+- **Titre** : Tableau n° 2 :  Effet net du schéma de fin de gestion (réserve de précaution et LFR, M€)
 
 | en M€ (HT2) | Prog. 149 › AE | Prog. 149 › CP | Prog. 206 › AE | Prog. 206 › CP | Prog. 215 › AE | Prog. 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dégels sur la réserve de précaution | 0 | 0 | 6,5 | 6,4 | 0,1 | 0,1 | 6,6 | 6,5 |
 | Ouvertures/ annulations en LFR | -46,5 | -46,4 | 13,4 | 7,2 | -3,5 | -3,6 | -36,7 | -42,7 |
 | Solde net du schéma de fin de gestion | -46,5 | -46,4 | 19,8 | 13,6 | -3,4 | -3,5 | -30,1 | -36,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MAA
+- **Source** : Cour des comptes, MAA
+<!-- /tableau -->
 
 ##### Graphique n° 3 : de la LFI à l’exécution (CP, en M €)
 
@@ -412,10 +408,8 @@ Les principales composantes des dépenses de fonctionnement de la mission resten
 
 Les autres dépenses de fonctionnement, portées essentiellement par le programme 206, ne représentent au final qu’une part minoritaire du budget total de la mission (6,3 %).
 
-##### Tableau n° 3 : Autres dépenses de fonctionnement, hors SCSP et refus d’apurement (M€, AE et CP)
-
 <!-- tableau id=p028-t545 pages=28 -->
-Tableau n° 3 : Autres dépenses de fonctionnement, hors SCSP et refus d’apurement (M€, AE et CP)
+- **Titre** : Tableau n° 3 : Autres dépenses de fonctionnement, hors SCSP et refus d’apurement (M€, AE et CP)
 
 | Programme | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Variation 2019/2018 › AE | Variation 2019/2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -423,9 +417,9 @@ Tableau n° 3 : Autres dépenses de fonctionnement, hors SCSP et refus d’apure
 | 206 | 105,2 | 105,8 | 97,1 | 98,4 | -7,7 % | -7,0 % |
 | 215 | 77,6 | 82,2 | 62,4 | 68,3 | --19,5 % | -16,8 % |
 | Total | 207,2 | 212,4 | 180,2 | 186,6 | -13,0 % | -12,1 % |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 29 -->
@@ -562,10 +556,8 @@ A horizon 2021-2022, la transition entre l’actuel et le futur cadre pluriannue
 
 La fiabilisation du paiement des aides communautaires se poursuit en 2019, avec le déploiement de moyens d’investissement afin de renforcer les systèmes de paiement de l’ASP, l’actualisation du registre parcellaire graphique des aides par l’IGN et le recrutement d’effectifs supplémentaires pour la gestion des aides et les contrôles dans les services déconcentrés, pour un total de près de 40 M€.
 
-##### Tableau n° 4 : Moyens consacrés à la fiabilisation du dispositif de paiement des aides communautaires
-
 <!-- tableau id=p033-t400 pages=33 -->
-Tableau n° 4 : Moyens consacrés à la fiabilisation du dispositif de paiement des aides communautaires
+- **Titre** : Tableau n° 4 : Moyens consacrés à la fiabilisation du dispositif de paiement des aides communautaires
 
 | Programme | Nature de dépense | Nature de dépense | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -575,9 +567,9 @@ Tableau n° 4 : Moyens consacrés à la fiabilisation du dispositif de paiement 
 | › |  | ETPT programmés | 340 | 340 | 480 | 556 | 300 | 250 |  |
 | ›› |  | ETPT exécutés | 344 | 394 | 445 | 525 | 285 | 268 |  |
 | ›› total 2014 - 2019 - M€ |  |  |  |  |  |  |  |  | 177,30 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Après plusieurs exercices marqués par des retards importants dans le paiement des aides (ICHN, agriculture biologique, MAEC notamment), l’année 2019 est marqué par le retour à un calendrier de paiement normal.
 
@@ -838,17 +830,15 @@ FAM a également bénéficié d’une dotation en fonds propres depuis le progra
 
 Hormis la suppression de la taxe affectée « céréales » et « produits de la mer » bénéficiant jusqu’alors à FAM, les produits des autres taxes affectées (détail en annexe n°5) n’appellent pas de remarques particulières. Ils sont pour la plupart conformes voire supérieurs aux prévisions, et, à défaut, ne pèsent qu’à la marge sur le budget des opérateurs qui en bénéficient.
 
-##### Tableau n° 5 : Tableau n° 2 : Taxes affectées aux opérateurs de la mission
-
 <!-- tableau id=p044-t632 pages=44 -->
-Tableau n° 5 : Tableau n° 2 : Taxes affectées aux opérateurs de la mission
+- **Titre** : Tableau n° 5 : Tableau n° 2 : Taxes affectées aux opérateurs de la mission
 
 | En M€ | Exécution 2017 | Revers. Etat 2017 | Exécution 2018 | Revers. Etat 2018 | Plafond LFI 2019 | Exécution 2019 Prev. |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taxes affectées | 79,6 | 14,5 | 84,8 | 13,5 | 55,3 | 61,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MAA
+- **Source** : Cour des comptes, MAA
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 45 -->
@@ -991,10 +981,8 @@ Enfin, la démarche de développement des projets alimentaires territoriaux (PAT
 
 52 COUR DES COMPTES
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p052-t202 pages=52 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1005,7 +993,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 53 -->
 
 <!-- tableau id=p053-t177 pages=53 -->
-MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 53
+- **Titre** : MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 53
 
 |  |  | formalisation des modalités d'utilisation de la provision pour aléas dans ce cadre. En revanche, l'extrême diversité des situations de crise ainsi que la nécessité d'apporter une réponse opérationnelle et rapide aux besoins de financement des agriculteurs impliquent de conserver une certaine souplesse pour ce deuxième usage. | requise face aux aléas climatiques et sanitaires affectant la mission. |  |
 | --- | --- | --- | --- | --- |
@@ -1049,25 +1037,21 @@ Les organismes payeurs font l’avance des dépenses. Les dépenses réalisées 
 
 Pour compenser cette correction, le ministère de l’agriculture met des crédits supplémentaires, résultant d’un redéploiement de ses crédits, d’un abondement du programme 149 en loi de finances rectificative ou d’une combinaison des deux. Ces crédits transitent par le compte mutualisé du Trésor Public puis sont versés in fine aux organismes payeurs de la PAC en compensation des crédits européens non versés.
 
-##### Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2019 (en M€)
-
 <!-- tableau id=p056-t448 pages=56 -->
-Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2019 (en M€)
+- **Titre** : Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2019 (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant réglé | 123 | 172 | 37 | 78 | 46 | 429 | 812 | 357 | 721 | 177 | 125 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 57 -->
 
-#### Décisions imputées sur le budget 2019
-
 <!-- tableau id=p057-t213 pages=57 -->
-Décisions imputées sur le budget 2019
+- **Titre** : Décisions imputées sur le budget 2019
 
 |  | Décision ad hoc | Fonds | Mesure | Mesure |  | Exercice(s) d’origine |  | Type d'anomalie |  | Type de correction |  | Montant › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,10 +1088,8 @@ Décisions imputées sur le budget 2019
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-#### Annexe n° 4 : Actions financées entre 2018 et 2020 par la mission AAFAR dans le cadre du grand plan d’investissement (AE en M€)
-
 <!-- tableau id=p058-t230 pages=58 -->
-Annexe n° 4 : Actions financées entre 2018 et 2020 par la mission AAFAR dans le cadre du grand plan d’investissement (AE en M€)
+- **Titre** : Annexe n° 4 : Actions financées entre 2018 et 2020 par la mission AAFAR dans le cadre du grand plan d’investissement (AE en M€)
 
 | M€ › Action | 2018 › LFI 2018 | 2018 › Redéploiement 2018 | 2019 › LFI 2019 | 2020 › LFI 2020 |
 | --- | --- | --- | --- | --- |
@@ -1131,10 +1113,8 @@ Annexe n° 4 : Actions financées entre 2018 et 2020 par la mission AAFAR dans l
 <!-- p. 59 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 59 -->
 
-#### Annexe n° 5 : Taxes affectées relevant des politiques publiques financées par la mission – 2018 et 2019 (en M€)
-
 <!-- tableau id=p059-t227 pages=59 -->
-Annexe n° 5 : Taxes affectées relevant des politiques publiques financées par la mission – 2018 et 2019 (en M€)
+- **Titre** : Annexe n° 5 : Taxes affectées relevant des politiques publiques financées par la mission – 2018 et 2019 (en M€)
 
 | Opérateur | M€ | M€ › Taxes affectées | Plafond | 2018 | 2018 › Exécution | 2018 | 2018 › Revers. › Etat | Plafond | 2019 | 2019 › Prévision d’exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

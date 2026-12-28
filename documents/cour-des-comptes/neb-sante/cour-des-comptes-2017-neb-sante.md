@@ -286,10 +286,8 @@ Le montant de la réserve de précaution a été établi conformément aux taux 
 
 Le programme 183 a ainsi fait l’objet d’une mise en réserve de 65,86 M€ en AE=CP, soit 8 % du montant des crédits ouverts en LFI 2017, le programme ne comprenant que des dépenses d’intervention.
 
-###### Tableau n° 1 : Gestion de la réserve du programme 183
-
 <!-- tableau id=p017-t526 pages=17 -->
-Tableau n° 1 : Gestion de la réserve du programme 183
+- **Titre** : Tableau n° 1 : Gestion de la réserve du programme 183
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -298,9 +296,9 @@ Tableau n° 1 : Gestion de la réserve du programme 183
 | Crédits annulés par le décret du 30 novembre 2017 | - 9 755 293 | - 9 153 541 |
 | Dégel en fin de gestion | 58 601 762 | 59 203 514 |
 | Montant de la réserve en fin de gestion | 0 | 0 |
-<!-- /tableau -->
 
-Source : DSS, DFAS
+- **Source** : DSS, DFAS
+<!-- /tableau -->
 
 La réserve de précaution a été répartie proportionnellement entre les BOP « AME », pour 65,21 M€, et « FIVA », pour 0,65 M€. Au sein du
 
@@ -315,10 +313,8 @@ Après dégel des crédits mis en réserve le 20 novembre 2017, une partie a fai
 
 Sur le programme 204, la mise en réserve a quant à elle été effectuée à hauteur de 23 M€ en CP et 22,96 M€ en AE, représentant 5,2 % des crédits de paiement et autorisations d’engagement ouverts en LFI 2017.
 
-###### Tableau n° 2 : Gestion de la réserve du programme 204
-
 <!-- tableau id=p018-t417 pages=18 -->
-Tableau n° 2 : Gestion de la réserve du programme 204
+- **Titre** : Tableau n° 2 : Gestion de la réserve du programme 204
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -327,9 +323,9 @@ Tableau n° 2 : Gestion de la réserve du programme 204
 | Crédits annulés par le décret du 20 juillet 2017 | 12 708 842 | 14 808 842 |
 | Dégel en fin de gestion | 11 747 856 | 9 705 305 |
 | Montant de la réserve en fin de gestion | 0 | 0 |
-<!-- /tableau -->
 
-Source : DGS, DGOS, DFAS
+- **Source** : DGS, DGOS, DFAS
+<!-- /tableau -->
 
 Ce taux correspond à l’application d’un taux de 8 % aux crédits du programme à l’exception des subventions pour charges de service public (SCSP) allouées aux opérateurs et à l’Agence de santé de Wallis-et-Futuna, qui bénéficient d’un taux réduit.
 
@@ -350,10 +346,8 @@ L’année 2017 a été marquée par de nombreux mouvements de crédits sur les 
 
 Les annulations de crédits sur le programme 183, pour un montant de 9,15 M€ en CP et 9,76 M€ en AE, se sont certainement traduites par une prise de risque excessive. La dette de l’État à l’égard de la sécurité sociale au titre de l’AME s’est en effet accrue de 37,8 M€ en 2017, à la suite d’une hausse surprise des dépenses d’AME en fin d’année.
 
-###### Tableau n° 3 : Mouvements de crédits du programme 183
-
 <!-- tableau id=p019-t488 pages=19 -->
-Tableau n° 3 :  Mouvements de crédits du programme 183
+- **Titre** : Tableau n° 3 :  Mouvements de crédits du programme 183
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -362,9 +356,9 @@ Tableau n° 3 :  Mouvements de crédits du programme 183
 | Total des crédits disponibles | 813 457 900 | 814 059 652 |
 | Crédits consommés | 811 711 502 | 811 703 009 |
 | Taux d’exécution | 99,8 % | 99,7 % |
-<!-- /tableau -->
 
-Source : Chorus, DSS, DFAS
+- **Source** : Chorus, DSS, DFAS
+<!-- /tableau -->
 
 Ces annulations, seul mouvement de crédits du programme en 2017, contrastent avec les exercices précédents, qui avaient donné lieu à des ouvertures de crédits en LFR pour financer l’AME de droit commun. Elles font suite à la baisse constatée en conférence de gestion de septembre du nombre de bénéficiaires consommants de l’AME de droit commun au premier semestre 2017 et reposent sur une hypothèse de baisse globale du nombre de bénéficiaires consommants sur l’ensemble de l’année 2017.
 
@@ -375,10 +369,8 @@ Cependant, cette hypothèse a vraisemblablement conduit à une prise de risque e
 
 Le programme 204 a pour sa part fait l’objet de nombreux mouvements de crédits, bien que pour la plupart de faible montant.
 
-###### Tableau n° 4 : Mouvements de crédits du programme 204
-
 <!-- tableau id=p020-t315 pages=20 -->
-Tableau n° 4 : Mouvements de crédits du programme 204
+- **Titre** : Tableau n° 4 : Mouvements de crédits du programme 204
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -392,9 +384,9 @@ Tableau n° 4 : Mouvements de crédits du programme 204
 | Total des crédits disponibles | 443 162 456 | 437 032 726 |
 | Crédits consommés | 441 386 666 | 436 877 259 |
 | Taux d’exécution | 99,6 % | 99,9 % |
-<!-- /tableau -->
 
-Source : Chorus, DGS, DGOS, DFAS
+- **Source** : Chorus, DGS, DGOS, DFAS
+<!-- /tableau -->
 
 Les deux principaux mouvements de crédits du programme concernent l’annulation de 24,5 M€ en CP et 22,4 M€ en AE, afin de financer les ouvertures de crédits du décret d’avance du 20 juillet 2017 et le virement de 5,33 M€ en AE des programmes 124 et 183 vers le programme 204, pour le financement de la construction du nouveau siège du Centre international de recherche sur le cancer (CIRC).
 
@@ -430,19 +422,17 @@ Les dépenses de la mission santé apparaissent en baisse de 4,6 % en 2017 si l�
 
 Entre 2016 et 2017, les crédits de paiement consommés sont ainsi passés de 1,315 à 1,249 Md€ à périmètre courant, mais atteignent en réalité 1,316 Md€ en 2017 sur la base du périmètre de la mission en 2016.
 
-###### Tableau n° 5 : Évolution des dépenses de la mission (en CP)
-
 <!-- tableau id=p022-t420 pages=22 -->
-Tableau n° 5 : Évolution des dépenses de la mission (en CP)
+- **Titre** : Tableau n° 5 : Évolution des dépenses de la mission (en CP)
 
 | En Md€ | Exécution 2015 | Exécution 2016 | Exécution 2017 périmètre courant | Exécution 2017 périmètre 2016 |
 | --- | --- | --- | --- | --- |
 | Mission Santé | 1,252 | 1,315 | 1,249 | 1,316 |
 | Programme 183 | 0,774 | 0,838 | 0,812 | 0,812 |
 | Programme 204 | 0,478 | 0,477 | 0,437 | 0,504 |
-<!-- /tableau -->
 
-Source : Chorus, DFAS
+- **Source** : Chorus, DFAS
+<!-- /tableau -->
 
 Malgré la baisse des dépenses de la mission à périmètre courant, celles-ci s’écartent encore de 1 M€ en CP hors fonds de concours du plafond de 1,23 Md€ prévu par la LPFP 2014-2019 pour 2017. Cet écart atteint 68 M€ après retraitement du plafond LPFP pour tenir compte du changement de périmètre et s’établirait même à 106 M€ si l’on intégrait le surcroît de dette de l’État à l’égard de l’assurance maladie au titre de l’AME
 
@@ -451,10 +441,8 @@ Malgré la baisse des dépenses de la mission à périmètre courant, celles-ci 
 
 ###### Tableau n° 6 : Comparaison de l’exécution aux plafonds prévus dans
 
-###### la LFPP 2014-2019 (en CP)
-
 <!-- tableau id=p023-t206 pages=23 -->
-la LFPP 2014-2019 (en CP)
+- **Titre** : la LFPP 2014-2019 (en CP)
 
 | En Md€ | Mission Santé |
 | --- | --- |
@@ -466,9 +454,9 @@ la LFPP 2014-2019 (en CP)
 | Contribution de la mission au CAS pensions (e) | 0 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 1,231 |
 | Écart Exécution LPFP (III = I-II) | - 0,068 |
-<!-- /tableau -->
 
-Source : Chorus, DFAS
+- **Source** : Chorus, DFAS
+<!-- /tableau -->
 
 ##### 1.3.2 Une hausse des dépenses à périmètre constant principalement imputable au programme 204
 
@@ -493,18 +481,16 @@ Les restes à payer résultent de dossiers à portée pluriannuelle dans le cadr
 
 ###### Tableau n° 7 : Évolution des restes à payer en 2016 et 2017, hors
 
-###### remboursement de la dette à l’égard de Wallis-et-Futuna
-
 <!-- tableau id=p024-t480 pages=24 -->
-remboursement de la dette à l’égard de Wallis-et-Futuna
+- **Titre** : remboursement de la dette à l’égard de Wallis-et-Futuna
 
 | En M€ | 2016 | 2017 |
 | --- | --- | --- |
 | Programme 204 | 3,25 | 3,27 |
 | Programme 183 | 0 | 0 |
-<!-- /tableau -->
 
-Source : PAP mission santé PLF 2017 et PLF 2018, DFAS, DGS, DSS
+- **Source** : PAP mission santé PLF 2017 et PLF 2018, DFAS, DGS, DSS
+<!-- /tableau -->
 
 ##### 1.4.2 Des engagements pluriannuels de dépenses qui pèseront sur les exercices futurs
 
@@ -546,19 +532,17 @@ Dans sa note du 8 février 2017, le CBCM du ministère de la santé émettait un
 
 ###### Tableau n° 8 : Évolution des crédits alloués à l’agence de santé de
 
-###### Wallis-et-Futuna depuis 2015 (en CP)
-
 <!-- tableau id=p026-t412 pages=26 -->
-Wallis-et-Futuna depuis 2015 (en CP)
+- **Titre** : Wallis-et-Futuna depuis 2015 (en CP)
 
 | En M€ | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | LFI (avec réserve de précaution) | 28,5 | 29,8 | 31,8 |
 | Exécution | 30,2 | 32,8 | 38,23 |
 | Différence | \+ 1,7 | \+ 3 | \+ 6,4 |
-<!-- /tableau -->
 
-Source : Chorus, DGS, DFAS
+- **Source** : Chorus, DGS, DFAS
+<!-- /tableau -->
 
 ###### 1.4.3.2 Un risque de dépassement des dépenses prévues pour le contentieux lié à la Dépakine
 
@@ -605,10 +589,8 @@ Cette hausse s’explique par l’augmentation des dépenses d’AME de droit co
 
 ###### Tableau n° 9 : Évolution des dépenses d’intervention du programme
 
-###### 183 (en CP)
-
 <!-- tableau id=p029-t487 pages=29 -->
-183 (en CP)
+- **Titre** : 183 (en CP)
 
 | En euros | Exécution 2015 | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -620,9 +602,9 @@ Cette hausse s’explique par l’augmentation des dépenses d’AME de droit co
 | Dont FIVA | 9 200 000 | 12 328 000 | 7 360 000 |
 | Total AME | 764 301 837 | 825 119 445 | 803 879 263 |
 | Total | 773 501 837 | 837 447 445 | 811 239 263 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 [^5]: 5 Le RAP 2017 indique des dépenses de l’ordre de 801,1 M€ pour l’aide médicale d’Etat en 2017.
 
@@ -635,19 +617,17 @@ Enfin, la baisse des dépenses allouées aux autres AME et au FIVA, après une h
 
 ###### Tableau n° 10 : Évolution de la dette de l’État à l’égard de
 
-###### l’assurance maladie
-
 <!-- tableau id=p030-t346 pages=30 -->
-l’assurance maladie
+- **Titre** : l’assurance maladie
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Écart dépenses d’AME/crédits disponibles | 12,9 | 5,7 | 12,5 | 8,6 | 37,8 |
 | Apurement | 0 | 0 | -57,3 | 0 | 0 |
 | Dette au 31/12 | 51,7 | 57,3 | 12,5 | 21,1 | 58,9 |
-<!-- /tableau -->
 
-Source : DSS, DFAS
+- **Source** : DSS, DFAS
+<!-- /tableau -->
 
 ##### 2.1.2 Une hausse des dépenses d’intervention du programme 204 à périmètre constant
 
@@ -668,10 +648,8 @@ La DGS a indiqué que dans le cadre de la mise en place d’un comité stratégi
 
 ###### Tableau n° 11 : Évolution des dépenses d’intervention du programme
 
-###### 204 (en CP)
-
 <!-- tableau id=p031-t443 pages=31 -->
-204 (en CP)
+- **Titre** : 204 (en CP)
 
 | En euros | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- |
@@ -685,9 +663,9 @@ La DGS a indiqué que dans le cadre de la mise en place d’un comité stratégi
 | Dont Agence de santé de Wallis-et-Futuna | 32 887 888 | 38 236 159 |
 | Modernisation de l’offre de soins | 3 274 684 | 21 045 800 |
 | Total | 205 745 307 | 92 329 168 |
-<!-- /tableau -->
 
-Source : DGS, DGOS, DFAS
+- **Source** : DGS, DGOS, DFAS
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -717,10 +695,8 @@ Les 6 M€ d’économies obtenues en programmation sur les opérateurs devaient
 
 ###### Tableau n° 12 : Évolution de la SCSP depuis 2016, en euros (en
 
-###### AE=CP), avec réserve de précaution
-
 <!-- tableau id=p033-t329 pages=33 -->
-AE=CP), avec réserve de précaution
+- **Titre** : AE=CP), avec réserve de précaution
 
 | Opérateurs de la mission | LFI 2016 | Exécution 2016 | LFI 2017 | Exécution 2017 | Évol. Exéc. 2016-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -735,9 +711,9 @@ AE=CP), avec réserve de précaution
 | ANSP | 0 | 82 897 077 | 150 167 119 | 145 051 402 | 62 154 325 |
 | Total | 285 478 599 | 258 977 173 | 344 603 918 | 329 610 213 | \+ 70 633 040 |
 | Diff. LFI 16-17 |  |  | \+ 59 125 319 |  |  |
-<!-- /tableau -->
 
-Source : DGS, Chorus
+- **Source** : DGS, Chorus
+<!-- /tableau -->
 
 S’agissant des cinq opérateurs qui n’ont pas évolué entre 2016 et 2017, on observe que malgré une programmation de la SCSP en baisse entre 2016 et 2017, l’exécution a été en hausse pour l’ensemble des opérateurs, à l’exception de l’ANSM (- 2 M€) et l’ABM (- 0,08 M€). Toutefois, hormis pour l’INCa dont les dépenses ont augmenté de 10 M€, la hausse des dépenses des autres opérateurs reste mesurée. Elle tient pour l’essentiel à l’élargissement des missions de ces opérateurs qui a découlé de la loi de modernisation de notre système de santé.
 
@@ -756,19 +732,17 @@ Les moyens en personnels de la mission santé sont financés par le programme 12
 
 ###### Tableau n° 13 : Évolution du plafond d’emplois de la mission santé
 
-###### depuis 2015
-
 <!-- tableau id=p034-t445 pages=34 -->
-depuis 2015
+- **Titre** : depuis 2015
 
 | En ETPT | 2015 | 2016 | 2017 | Évolution 2017/2016 |
 | --- | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs (LFI) | 2 299,00 | 2 295,00 | 2 253,00 | -42,00 |
 | Exécution du plafond d'emplois des opérateurs | 2 294,00 | 2 234,74 | 2 203,00 | -29,21 |
 | Écart | - 5,00 | - 60,26 | - 50 | 12,79 |
-<!-- /tableau -->
 
-Source : DGS, DFAS
+- **Source** : DGS, DFAS
+<!-- /tableau -->
 
 Le programme 204 a porté en 2017 d’importantes baisses d’effectifs sous plafond. La LFI prévoyait en effet une baisse de 42 ETPT du schéma d’emplois par rapport à la LFI 2016, soit un schéma d’emplois à 2 253 ETPT. Au titre de la LFI, les baisses d’effectifs devaient se décliner de la façon suivante :
 
@@ -783,10 +757,8 @@ L’exécution prévue pour 2017 montre que la réduction a été plus important
 
 Cette baisse a concerné l’ensemble des agences du programme 204.
 
-###### Tableau n° 14 : Évolution des emplois sous plafond des opérateurs
-
 <!-- tableau id=p035-t351 pages=35 -->
-Tableau n° 14 :  Évolution des emplois sous plafond des opérateurs
+- **Titre** : Tableau n° 14 :  Évolution des emplois sous plafond des opérateurs
 
 | Schéma d'emplois en ETPT | + | Exécution 2015 | Exécution 2016 | LFI 2017 | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -799,9 +771,9 @@ Tableau n° 14 :  Évolution des emplois sous plafond des opérateurs
 | INPES |  | 126,00 |  |  |  |
 | InVS |  | 386,00 |  |  |  |
 | Total |  | 2 294,00 | 2 234,74 | 2 253,00 | 2 203 |
-<!-- /tableau -->
 
-Source : DGS, DFAS
+- **Source** : DGS, DFAS
+<!-- /tableau -->
 
 En exécution, les effectifs hors-plafond sont de 95,81 ETPT, contre 93 inscrits en LFI. Cette exécution supérieure s’explique par la non-prise en compte au moment de la programmation des contrats d’apprentissage de l’ANSP (6 ETPT en tout).
 
@@ -810,10 +782,8 @@ En exécution, les effectifs hors-plafond sont de 95,81 ETPT, contre 93 inscrits
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 15 : Évolution des effectifs hors-plafond de la mission
-
 <!-- tableau id=p036-t194 pages=36 -->
-Tableau n° 15 :  Évolution des effectifs hors-plafond de la mission
+- **Titre** : Tableau n° 15 :  Évolution des effectifs hors-plafond de la mission
 
 | Schéma d'emplois en ETPT |  | Exécution 2015 | Exécution 2016 | LFI 2017 | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -828,9 +798,9 @@ Tableau n° 15 :  Évolution des effectifs hors-plafond de la mission
 | INPES |  | 5,00 |  |  |  |
 | InVS |  | 9,00 |  |  |  |
 | Total |  | 73,00 | 88,29 | 93,00 | 95,81 |
-<!-- /tableau -->
 
-Source : DGS, DFAS
+- **Source** : DGS, DFAS
+<!-- /tableau -->
 
 ##### 2.2.3 Des économies encore peu perceptibles à la suite de la création de l’Agence nationale de santé publique
 
@@ -851,19 +821,17 @@ Les dépenses de fonctionnement de la mission santé relèvent principalement de
 
 ###### Tableau n° 16 : Évolution des dépenses de fonctionnement du
 
-###### programme 204 hors opérateurs (en CP)
-
 <!-- tableau id=p037-t281 pages=37 -->
-programme 204 hors opérateurs (en CP)
+- **Titre** : programme 204 hors opérateurs (en CP)
 
 | En euros | Exécution 2015 | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- | --- |
 | Actions juridiques et contentieuses | 8 493 363 | 7 013 745 | 8 926 362 |
 | Autres dépenses | 6 394 562 | 5 004 783 | 5 805 517 |
 | Total | 14 887 925 | 12 018 528 | 14 731 879 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 ### 2.4 Des dépenses fiscales qui demeurent non évaluées
 

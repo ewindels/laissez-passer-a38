@@ -43,7 +43,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 1 - -->
 
 # TABLE DES MATIERES
 
@@ -73,7 +72,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 2 – -->
 
 <!-- sommaire -->
     - 2.2.7. L’influence de la zone d’habitation — p. 63
@@ -101,7 +99,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 3 -->
-<!-- pied-page: - 3 - -->
 
 ### 4.LES SCENARIOS DE HAUSSE DE LA FISCALITE CARBONE RETENUS ET
 
@@ -142,7 +139,6 @@ errata: []
 
 <!-- p. 6 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 4 – -->
 
 ### 5.2.3. Impacts par taille d’unité urbaine d’habitation, selon la modalité de
 
@@ -172,7 +168,6 @@ errata: []
 
 <!-- p. 7 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 5 -->
-<!-- pied-page: - 5 - -->
 
 # SYNTHESE
 
@@ -196,7 +191,6 @@ errata: []
 
 <!-- p. 8 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 6 – -->
 
 9] La fiscalité totale est en moyenne deux fois plus élevée sur les carburants que sur les énergies du logement : les taxes, y compris TVA, représentent 60 % de la facture de carburant et 30 % de la facture des énergies du logement en 2019. En particulier, la composante carbone, qui s’applique à tous les carburants mais pas à l’ensemble des énergies domestiques (gaz et fioul uniquement), représente un poids deux fois plus grand pour le transport que pour le logement (8 % versus 4 % hors TVA en moyenne).
 
@@ -218,7 +212,6 @@ errata: []
 
 <!-- p. 9 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 7 -->
-<!-- pied-page: - 7 - -->
 
 17] De nombreux secteurs (ou usages) bénéficient par ailleurs de taux réduits ou exonérations de TICs, ce qui accroit la disparité de fiscalité entre les entreprises, pour un même carburant ou combustible et un même usage. Certaines catégories d’entreprises bénéficient également de remboursements des TICs1.
 
@@ -244,7 +237,6 @@ errata: []
 
 <!-- p. 10 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 8 – -->
 
 24] La dépense fiscale bénéficiant aux transports routiers de marchandises de plus de 7,5 tonnes a beaucoup crû avec l’augmentation de la taxe carbone, pour atteindre plus d’un milliard d’euros. La suppression ou la réduction de la dépense fiscale poserait toutefois la question de la compétitivité du pavillon français. Un outil tel que l’écotaxe poids-lourds pourrait être plus adapté pour tarifer le secteur du transport routier de marchandises hors autoroutes, car il permettrait notamment de faire contribuer les poids lourds étrangers.
 
@@ -266,7 +258,6 @@ errata: []
 
 <!-- p. 11 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 9 -->
-<!-- pied-page: - 9 - -->
 
 Le modèle de microsimulation Prometheus7, développé par le CGDD, a été mobilisé pour ces simulations.
 
@@ -292,13 +283,11 @@ Le modèle de microsimulation Prometheus7, développé par le CGDD, a été mobi
 
 <!-- p. 12 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 10 – -->
 
 37] Ce type de modalité de compensation, assis directement sur la consommation énergétique des ménages et donc le niveau de leurs émissions carbone, apparaît plus difficile à mettre en œuvre d’un point de vue opérationnel et n’apparaît envisageable que de manière transitoire, à moins d’effacer l’effet incitatif de la taxation en ce qui concerne la transition énergétique des ménages modestes en termes de mobilité. Ce caractère transitoire revient alors à accorder plus de temps aux ménages modestes contraints d’utiliser leur voiture pour se rendre à leur travail pour effectuer cette transition, et a vocation à s’accompagner des mesures complémentaires nécessaires à cette transition (prime à la conversion, etc.). En effet, les barrières à l’investissement dans des équipements plus sobres en carbone représentent un obstacle important à l’adaptation des ménages les plus vulnérables : ce type de compensation, qui reconnait la difficulté pour certains ménages de changer de comportement, aurait probablement une acceptabilité sociale forte.
 
 <!-- p. 13 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 11 -->
-<!-- pied-page: - 11 - -->
 
 # INTRODUCTION
 
@@ -316,12 +305,9 @@ Le modèle de microsimulation Prometheus7, développé par le CGDD, a été mobi
 
 <!-- p. 14 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 12 – -->
-
-#### Tableau n° 1 : Montants et parts relatives des principaux instruments de fiscalité environnementale
 
 <!-- tableau id=p014-t113 pages=14 -->
-Tableau n° 1 :  Montants et parts relatives des principaux instruments de fiscalité environnementale
+- **Titre** : Tableau n° 1 :  Montants et parts relatives des principaux instruments de fiscalité environnementale
 
 | Nom de la taxe | Montant en 2017 en M€ | Pourcentage par rapport au total |
 | --- | --- | --- |
@@ -333,9 +319,9 @@ Tableau n° 1 :  Montants et parts relatives des principaux instruments de fisca
 | Taxes sur la pollution | 2 809 | 5 % |
 | Taxes sur les ressources | 17 | 0 % |
 | Total (champ Eurostat) | 53 682 | 100 % |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 42] La fiscalité énergétique, à travers les TICs, a été instaurée historiquement dans une perspective de rendement budgétaire.
 
@@ -347,7 +333,6 @@ Source : CPO.
 
 <!-- p. 15 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 13 -->
-<!-- pied-page: - 13 - -->
 
 #### Graphique n° 1 : Répartition par sources des émissions de GES en France en 2016 (hors secteur UTCF – utilisation des terres, leur changement et la forêt)
 
@@ -371,7 +356,6 @@ Source : Chiffres clés du climat, MTES et I4CE, édition 2018, d’après CITEP
 
 <!-- p. 16 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 14 – -->
 
 #### 50] Enfin, il propose une quantification de l’effet de scénarios de hausse de fiscalité énergétique sur les ménages, avec et sans mesures compensatoires.
 
@@ -397,7 +381,6 @@ Source : Chiffres clés du climat, MTES et I4CE, édition 2018, d’après CITEP
 
 <!-- p. 17 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 15 -->
-<!-- pied-page: - 15 - -->
 
 58] Les micro-simulations relatives aux ménages sont en revanche réalisées à l’horizon 2023. En effet, le modèle Prometheus a vocation à estimer l’impact net sur le budget des ménages de l’augmentation de leurs factures. Cet horizon de court terme est celui pour lequel les capacités d’adaptation des ménages sont limitées, et pour lequel il est par conséquent intéressant de proposer des compensations directes à certains ménages et d’étudier leur impact. À moyen terme, les ménages pourraient modifier leurs stratégies d’investissement, de mobilité et de localisation par exemple pour s’engager dans la transition énergétique. Cependant, le modèle de micro-simulation Prometheus ne permettrait pas de rendre compte, à lui seul, de ces stratégies d’investissement de moyen et long terme.
 
@@ -421,7 +404,6 @@ cibler ou non uniquement les « perdants », diminuer le nombre de « perdants �
 
 <!-- p. 19 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 17 -->
-<!-- pied-page: - 17 - -->
 
 # 1. LES GRANDS EQUILIBRES ECONOMIQUES DE LA FISCALITE ENERGETIQUE
 
@@ -435,7 +417,6 @@ cibler ou non uniquement les « perdants », diminuer le nombre de « perdants �
 
 <!-- p. 20 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 18 – -->
 
 #### La tarification des externalités dans le domaine des transports
 
@@ -451,7 +432,6 @@ Les externalités des transports sont nombreuses. Il y a tout d’abord les exte
 
 <!-- p. 21 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 19 -->
-<!-- pied-page: - 19 - -->
 
 64] La fiscalité sur les énergies fossiles, que ce soit via sa composante carbone ou via la partie de cette fiscalité hors composante carbone, encourage une diminution des consommations d’énergies fossiles ; elle permet de réduire les émissions de CO2 et donc de lutter contre le changement climatique. Le projet de Stratégie nationale bas carbone (SNBC)18 identifie ainsi le levier de cette fiscalité pour atteindre les objectifs de réduction des émissions de GES et de consommation d’énergie que la France s’est fixés dans la loi de transition énergétique pour une croissance verte en 2015.
 
@@ -461,7 +441,6 @@ Les externalités des transports sont nombreuses. Il y a tout d’abord les exte
 
 <!-- p. 22 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 20 – -->
 
 66] Une complémentarité existe entre les différents instruments de politique publique et leur articulation est nécessaire pour l’atteinte des objectifs de réduction des externalités environnementales et plus particulièrement des émissions de gaz à effet de serre. L’articulation des ces instruments et l’impact relatif qui pouvait être attendu de ceux-ci a été évalué dans une étude récente de l’ADEME sur des « Propositions de mesures publiques pour un scénario bas carbone »19. Celle-ci concluait notamment que « l’augmentation de la composante carbone joue un rôle essentiel de catalyseur pour renforcer l’impact des autres mesures » .
 
@@ -479,7 +458,6 @@ Les externalités des transports sont nombreuses. Il y a tout d’abord les exte
 
 <!-- p. 23 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 21 -->
-<!-- pied-page: - 21 - -->
 
 #### Le modèle RES-IRF
 
@@ -499,7 +477,6 @@ Le modèle fournit les résultats en énergie dite « conventionnelle », c’es
 
 <!-- p. 24 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 22 – -->
 
 69] En termes d’efficacité, l’analyse des interactions entre politiques, en énergie conventionnelle, montre que le crédit d’impôt transition énergétique (CITE) est l’instrument qui a l’effet le plus net sur la structure du parc à court et moyen terme. À plus long terme, une montée en puissance de la taxe carbone (TC) fait de cette dernière le plus gros générateur d’économies d’énergie. Ce constat est valable sur toute la période lorsqu’on considère les économies d’énergie réelles (Graphique n° 2).
 
@@ -511,7 +488,6 @@ Note : TP-1 représente la situation dans laquelle on compare le scénario « to
 
 <!-- p. 25 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 23 -->
-<!-- pied-page: - 23 - -->
 
 70] En termes de coût efficacité, la taxe carbone présente le niveau d’efficience le plus élevé en énergie réelle (Graphique n° 3)28.
 
@@ -523,7 +499,6 @@ Source : CIRED, évaluation prospective des politiques de réduction de la deman
 
 <!-- p. 26 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 24 – -->
 
 Caractères régressifs comparés de la taxe et des autres instruments de politique publique Plusieurs travaux académiques, notamment aux États-Unis, se sont posés la question des effets distributifs comparés d’une taxe et d’une réglementation sur le même objet (réglementation de type « standard d’efficacité énergétique »). A. Levinson s’est notamment penché sur la question dans sa recherche intitulée « Energy efficiency standards are more regressive than energy taxes : theory and evidence », datée de mars 201829. Il rappelle que la littérature académique existante a démontré que : (1) les taxes énergétiques sont régressives, (2) les taxes sont plus efficientes que les standards d’efficacité énergétique (EE), (3) les standards d’EE sont également régressifs. En comparant alors le caractère régressif des deux instruments, il montre que les taxes énergétiques sont plus progressives que les standards d’EE, parce que les ménages les plus riches dépensent déjà plus sur les biens les plus efficients énergétiquement. Il n’y a donc pas d’arbitrage à faire entre l’efficience et l’équité : les deux plaident en faveur du recours à la taxe. Aux États-Unis, S. Borenstein and L. Davis30 avaient quant à eux travaillé, dès 2015, à l’analyse des bénéficiaires des dispositifs de crédits d’impôts américains pour l’incitation aux technologies bas-carbone (mesures d’EE du logement, installation de panneaux solaires, achat de véhicules hybrides électriques). Ils montrent que ces crédits d’impôts ont particulièrement bénéficié aux américains disposant des revenus les plus élevés : les trois premiers quintiles ont reçu environ 10 % des crédits d’impôts, alors que le dernier quintile en a reçu 60 %. Concernant les véhicules électriques, le dernier quintile a même reçu 90 % de tous les crédits. Ils concluent donc que ces politiques de subventionnement à travers les crédits d’impôt, qui sont moins efficientes que des taxes, n’apportent par ailleurs pas de bénéfices en termes distributifs. Ils soulignent enfin que beaucoup de contribuables sont exclus de ces dispositifs car ceux-ci ne peuvent pas être transformés en remboursement du Trésor public. Ainsi de nombreux ménages n’ont pas la base fiscale nécessaire pour pouvoir bénéficier de ces dispositifs.
 
@@ -539,7 +514,6 @@ Caractères régressifs comparés de la taxe et des autres instruments de politi
 
 <!-- p. 27 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 25 -->
-<!-- pied-page: - 25 - -->
 
 72] Stéphane Gloriant de la chaire Économie du climat s’est penché sur l’évaluation de l’impact de la mise en œuvre d’un tel outil sur le secteur du transport en France32, en se restreignant aux voitures particulières et véhicules utilitaires légers (VUL). Il s’agit d’une évaluation ex ante, s’appuyant sur le calcul d’élasticités au prix et à la taxe.
 
@@ -557,7 +531,6 @@ Caractères régressifs comparés de la taxe et des autres instruments de politi
 
 <!-- p. 28 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 26 – -->
 
 ## 1.2. Une tarification du carbone encore éloignée des niveaux permettant d’atteindre les objectifs climatiques
 
@@ -573,7 +546,6 @@ Caractères régressifs comparés de la taxe et des autres instruments de politi
 
 <!-- p. 29 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 27 -->
-<!-- pied-page: - 27 - -->
 
 #### Graphique n° 4 : Déficit de tarification du carbone dans les pays de l’OCDE
 
@@ -583,7 +555,6 @@ Caractères régressifs comparés de la taxe et des autres instruments de politi
 
 <!-- p. 30 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 28 – -->
 
 #### Le modèle Elfe du Commissariat général au développement durable (CGDD)
 
@@ -595,7 +566,6 @@ Le modèle Elfe, développé par le CGDD (publication à paraître), permet de r
 
 <!-- p. 31 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 29 -->
-<!-- pied-page: - 29 - -->
 
 83] La décomposition par composante de la tarification effective est représentée sur le graphique n° 5(a). En ce qui concerne les outils conçus dès leur origine pour lutter contre les externalités climatiques, à savoir la composante carbone et les quotas ETS, et avec les niveaux de prix actuels, on constate que la composante carbone est plus ambitieuse que les quotas ETS dans la lutte climatique, que ce soit en termes d’assiettes ou de taux effectif.
 
@@ -613,7 +583,6 @@ Note : « entreprise » désigne les entreprises et les administrations.
 
 <!-- p. 32 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 30 – -->
 
 85] La traduction numérique de cette représentation graphique est que les entreprises et administrations représentent 61 % des émissions et les ménages 39 %.
 
@@ -631,7 +600,6 @@ Note : « entreprise » désigne les entreprises et les administrations.
 
 <!-- p. 33 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 31 -->
-<!-- pied-page: - 31 - -->
 
 ## 1.3. Les accises sur les produits fossiles reposent davantage sur les ménages que sur les entreprises
 
@@ -653,7 +621,6 @@ Note : « entreprise » désigne les entreprises et les administrations.
 
 <!-- p. 34 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 32 – -->
 
 #### Graphique n° 6 : Évolution et décomposition de la dépense nationale en énergie
 
@@ -665,7 +632,6 @@ Note : « entreprise » désigne les entreprises et les administrations.
 
 <!-- p. 35 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 33 -->
-<!-- pied-page: - 33 - -->
 
 #### Graphique n° 7 : Évolution des recettes des principales taxes environnementales sur les produits énergétiques
 
@@ -697,7 +663,6 @@ Source : rapporteurs, d’après DGDDI.
 
 <!-- p. 37 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 35 -->
-<!-- pied-page: - 35 - -->
 
 # 2. LES EFFETS ECONOMIQUES DE LA FISCALITE ENERGETIQUE SUR LES MENAGES
 
@@ -713,7 +678,6 @@ Source : rapporteurs, d’après DGDDI.
 
 <!-- p. 38 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 36 – -->
 
 ## 2.1. Les évolutions des assiettes de la fiscalité énergétique pour les ménages depuis 30 ans
 
@@ -737,7 +701,6 @@ Source : rapporteurs, d’après DGDDI.
 
 <!-- p. 39 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 37 -->
-<!-- pied-page: - 37 - -->
 
 #### Graphique n° 8 : Postes de consommation des ménages en 1960, 1990 et 2017
 
@@ -871,7 +834,6 @@ Note : il s’agit de la consommation en valeur, taxes incluses.
 
 <!-- p. 40 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 38 – -->
 
 108] Les autres principaux postes de consommation sont l’alimentation (produits alimentaires et boissons non alcoolisées, 13,4 %) puis les « loisirs et culture » et « hôtels, cafés, restaurants » autour de 7 à 8 %.
 
@@ -917,7 +879,6 @@ facture "réelle" de carburants par UC
 
 <!-- p. 41 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 39 -->
-<!-- pied-page: - 39 - -->
 
 Source : rapporteurs à partir des Comptes nationaux - Insee.
 
@@ -977,7 +938,6 @@ Source : rapporteurs à partir des Comptes nationaux - Insee.
 
 <!-- p. 42 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 40 – -->
 
 115] La fiscalité sur l’électricité a aussi augmenté depuis 2010. Au total, en 2018, la fiscalité hors TVA représente une part équivalente du prix total pour l’électricité (17,6 %) et pour le fioul (17,4 %). Cette part est néanmoins plus faible pour le gaz de ville (12,2 %).
 
@@ -1151,7 +1111,6 @@ Source : rapporteurs à partir de données de prix - MTES, SDES et DGEC.
 
 <!-- p. 43 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 41 -->
-<!-- pied-page: - 41 - -->
 
 #### Graphique n° 13 : Évolution des prix HT et TTC des carburants depuis 1990
 
@@ -1196,7 +1155,6 @@ Source : rapporteurs à partir des données de prix MTES-DGEC.
 
 <!-- p. 44 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 42 – -->
 
 #### Graphique n° 14 : Le parc de chauffage entre 2006 et 2015
 
@@ -1268,7 +1226,6 @@ Source : rapporteurs à partir de Bilan de la circulation – SDES (d’après S
 
 <!-- p. 45 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 43 -->
-<!-- pied-page: - 43 - -->
 
 121] La consommation unitaire moindre pour les véhicules diesel et un prix du gazole moindre que celui de l’essence engendrent un coût d’usage des véhicules diesel plus faible au km (cf. supra), ce qui a encouragé l’achat, par les ménages, des véhicules diesels : alors qu’ils représentaient 15 % des voitures particulières en 1990, leur part avait plus que doublé en 2000 (35 %, Graphique n° 16). Elle a été multipliée par quatre entre 1990 et aujourd’hui : elle a atteint 62 % en 2015, pour diminuer légèrement à 61 % en 2017. La France dispose encore aujourd’hui du parc de véhicules particuliers le plus « diéselisé » en Europe.
 
@@ -1313,7 +1270,6 @@ Source : rapporteurs à partir de Bilan de la circulation – SDES (d’après S
 
 <!-- p. 46 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 44 – -->
 
 #### Tableau n° 2 : Immatriculations des voitures particulières électriques et hybrides
 
@@ -1357,7 +1313,6 @@ Lecture : voir note de bas de page 37.
 
 <!-- p. 47 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 45 -->
-<!-- pied-page: - 45 - -->
 
 ## 2.2. La facture énergétique des ménages en 2019
 
@@ -1367,7 +1322,6 @@ Lecture : voir note de bas de page 37.
 
 <!-- p. 48 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 46 – -->
 
 #### Le modèle de microsimulation Prometheus
 
@@ -1379,7 +1333,6 @@ Prometheus est un modèle de microsimulation développé par le service de l’�
 
 <!-- p. 49 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 47 -->
-<!-- pied-page: - 47 - -->
 
 carburants : ils pèsent chacun pour de l’ordre de 1 500 euros par an et par ménage en moyenne49.
 
@@ -1391,17 +1344,15 @@ carburants : ils pèsent chacun pour de l’ordre de 1 500 euros par an et par m
 
 132] La composante carbone, qui s’applique à tous les carburants mais pas à l’ensemble des énergies domestiques (gaz et fioul uniquement), représente un poids deux fois plus grand pour le transport que pour le logement (8 % contre 4 % hors TVA en moyenne).
 
-#### Tableau n° 3 : Composition des factures énergétiques moyennes des ménages pour le logement et le transport en 2019
-
 <!-- tableau id=p049-t348 pages=49 -->
-Tableau n° 3 : Composition des factures énergétiques moyennes des ménages pour le logement et le transport en 2019
+- **Titre** : Tableau n° 3 : Composition des factures énergétiques moyennes des ménages pour le logement et le transport en 2019
 
 | Facture annuelle moyenne par ménage (en €) | Facture Facture Taxes TTC HTT | dont : Part fiscalité Composante carbone Taxes hors TVA (CC) hors TVA TVA et CC |
 | --- | --- | --- |
 | Totale Énergies du logement Carburants | 3050 1640 1410 1530 1050 480 1520 590 930 | 46% 16% 6% 24% 31% 15% 4% 12% 61% 17% 8% 37% |
-<!-- /tableau -->
 
-Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017, prix et législation janvier 2019, revenus 2018, cf. Encadré sur le modèle).
+- **Source** : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017, prix et législation janvier 2019, revenus 2018, cf. Encadré sur le modèle).
+<!-- /tableau -->
 
 ### 2.2.2. Des factures énergétiques trois fois plus hétérogènes pour les carburants que pour les énergies domestiques
 
@@ -1413,7 +1364,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 50 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 48 – -->
 
 134] L’hétérogénéité des factures parmi les ménages est plus grande pour les factures de carburants que pour les factures des énergies domestiques (Graphique n° 18). Alors que les factures énergétiques moyennes sont quasi égales pour les deux postes logement et transport (de l’ordre de 1 500 euros), le rapport interquartile (Q3/Q1), qui donne une information synthétique sur cette dispersion des factures au sein de la population des ménages, est près de trois fois plus élevé pour les factures de carburant que pour les factures énergétiques du logement (5,8 contre 2,0).
 
@@ -1533,13 +1483,11 @@ Lecture : La facture énergétique totale des ménages s’élève à 3 000 € 
 
 <!-- p. 51 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 49 -->
-<!-- pied-page: - 49 - -->
 
 139] Les principaux déterminants des dépenses énergétiques du logement et du transport recouvrent des problématiques distinctes : caractéristiques du logement (et en premier lieu sa taille), mode de chauffage (et accessibilité à un mode de chauffage alternatif), zone climatique pour la facture logement ; mobilité du ménage, choix des carburants et consommations unitaires des véhicules utilisés pour la facture transport. Dans un premier temps, ces deux factures et leurs déterminants directs sont donc étudiés de manière successive.
 
 <!-- p. 52 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 50 – -->
 
 #### Le chèque énergie
 
@@ -1549,7 +1497,6 @@ Source : service-public.fr Lecture : les unités de consommations qui servent au
 
 <!-- p. 53 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 51 -->
-<!-- pied-page: - 51 - -->
 
 Les chiffres non définitifs du taux de recours pour 2018 sont à la mi-mars de 76 % (contre 79 % en 2016 et 83 % en 2017 lors de la phase d’expérimentation dans quatre départements). En 2017, les ménages qui n’avaient pas utilisé leur chèque énergie ont été interrogés. Ils disaient majoritairement ne pas l’avoir reçu ou l’avoir perdu, certains n’ont pas compris son utilisation ou l’ont oublié et d’autres avaient essuyé un refus de la part de leur fournisseur. La très grande majorité (94 %) des chèques utilisés en 2018 a servi à payer des factures de gaz ou d’électricité, le restant étant alloué à d’autres énergies comme le fioul ou le bois.
 
@@ -1567,7 +1514,6 @@ Les chiffres non définitifs du taux de recours pour 2018 sont à la mi-mars de 
 
 <!-- p. 54 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 52 – -->
 
 #### Graphique n° 19 : Composition de la facture énergétique du logement selon l’énergie de chauffage du ménage
 
@@ -1605,7 +1551,6 @@ Lecture : ici on ne présente pas des coûts et poids de fiscalité par énergie
 
 <!-- p. 55 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 53 -->
-<!-- pied-page: - 53 - -->
 
 #### Graphique n° 20 : Surface et facture du logement selon l’énergie de chauffage
 
@@ -1659,7 +1604,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 56 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 54 – -->
 
 148] Même en prenant en compte les contraintes budgétaires ou le statut d’occupation (statut de locataire ou de propriétaire), les ménages ne sont pas libres de choisir leur énergie de chauffage  : ce choix est également contraint selon le type de logement occupé (maison ou appartement) et le type de chauffage (individuel ou collectif) qui équipe le logement (Annexe 3, 6.3.2).
 
@@ -1757,7 +1701,6 @@ Note : 18 % des ménages ne possèdent pas de véhicule.
 
 <!-- p. 57 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 55 -->
-<!-- pied-page: - 55 - -->
 
 151] La part de la fiscalité et le poids de chaque composante (carbone, non carbone et TVA) dans la facture de carburant des ménages, en fonction des véhicules possédés, sont directement liés à l’équipement du ménage (Graphique n° 22) : la fiscalité sur le gazole étant un peu plus faible (60 % de la facture TTC) que celle sur l’essence (64 %), plus le ménage est équipé en véhicule(s) essence(s) et moins il est équipé en véhicule(s) gazole(s), plus la part de la fiscalité augmente dans l’intervalle [60 ; 64 %]
 
@@ -1835,7 +1778,6 @@ Note : 18 % des ménages ne possèdent pas de véhicule.
 
 <!-- p. 58 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 56 – -->
 
 #### Mobilité contrainte et voiture individuelle
 
@@ -1847,7 +1789,6 @@ Les transports en communs minoritaires Les transports en commun ne supplantent l
 
 <!-- p. 59 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 57 -->
-<!-- pied-page: - 57 - -->
 
 La moitié des salariés habitant et travaillant dans la même commune vont travailler en voiture (cette proportion s’élève à huit salariés sur dix pour ceux travaillant hors de leur commune de résidence). La voiture est le moyen de transport le plus utilisé pour aller travailler même pour des trajets très courts54 : 58 % des actifs y ont recours pour un trajet inférieur à un kilomètre (figure). Ils sont 60 % pour des distances de 1 à 4 km, 75 à 80 % pour 4 à 8 km et plus de 80 % au-delà de 8 km. Sachant que parmi les travailleurs qui travaillent dans une autre commune que leur commune de résidence, plus d’un tiers travaillent dans une commune distante de moins de 10 kilomètres de celle de leur domicile55. La voiture concerne moins de 45 % des salariés à Grenoble, Strasbourg et Bordeaux, les trois villes où l’usage du vélo pour aller travailler est le plus développé, ainsi qu’à Lille, troisième ville après Lyon et Paris où les transports en commun sont les plus utilisés.
 
@@ -1861,7 +1802,6 @@ Près d’un tiers des français pratiquent régulièrement ou ont déjà pratiq
 
 <!-- p. 60 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 58 – -->
 
 Par ailleurs, l’offre de véhicules électriques ou hybrides se développe et leur poids dans le parc de véhicule des ménages augmente rapidement ces dernières années (cf. supra).
 
@@ -1883,7 +1823,6 @@ Par ailleurs, l’offre de véhicules électriques ou hybrides se développe et 
 
 <!-- p. 61 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 59 -->
-<!-- pied-page: - 59 - -->
 
 157] Le taux d’effort moyen de la facture d’énergie pour l’ensemble de la population s’élève à 7,4 % du revenu total39 des ménages : 3,7 % pour le taux d’effort énergétique du logement, et 3,7 % pour le taux d’effort des carburants. Le taux d’effort de la fiscalité énergétique totale s’élève à 3,4 % en moyenne : 1,25 % pour la fiscalité sur les énergies domestiques et 2,25 % pour la fiscalité sur les carburants.
 
@@ -1903,7 +1842,6 @@ Par ailleurs, l’offre de véhicules électriques ou hybrides se développe et 
 
 <!-- p. 62 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 60 – -->
 
 #### Graphique n° 23 : Factures, taux d’effort énergétique et taux d’effort de la fiscalité énergétique selon les revenus du ménage
 
@@ -1976,7 +1914,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 63 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 61 -->
-<!-- pied-page: - 61 - -->
 
 #### Graphique n° 24 : Taux d’effort de la composante carbone selon les revenus du ménage
 
@@ -2044,7 +1981,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 64 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 62 – -->
 
 164] On s’intéresse plus particulièrement aux ménages pour lesquels la composante carbone a un poids relativement plus élevé que la moyenne : les ménages « vulnérables » à la composante carbone. Pour ce faire, on définit les ménages « vulnérables » comme les ménages pour lesquels le taux d’effort de la composante carbone est supérieur à deux fois la médiane60 du taux d’effort moyen observé sur l’ensemble de la population.
 
@@ -2090,7 +2026,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 65 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE 63 -->
-<!-- pied-page: - 63 - -->
 
 ### 2.2.7. L’influence de la zone d’habitation
 
@@ -2106,7 +2041,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 66 -->
 <!-- entete-page: L ES EFF ETS M AC RO EC O NO MI Q UES ET ENVI RO NNEM ENTAUX DE LA FI SCA LI TE CA R BO NE -->
-<!-- pied-page: - 64 – -->
 
 #### Graphique n° 27 : Factures, taux d’effort énergétique et taux d’effort de la fiscalité énergétique selon la zone d’habitation du ménage
 
@@ -2193,7 +2127,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 67 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 65 -->
-<!-- pied-page: - 65 - -->
 
 #### Graphique n° 28 : Taux d’effort de la composante carbone logement et transport selon la zone d’habitation
 
@@ -2268,7 +2201,6 @@ Source : rapporteurs, à partir du modèle Prometheus (MTES-CGDD, actualisé 201
 
 <!-- p. 68 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 66 – -->
 
 173] On s’intéresse plus particulièrement aux ménages « vulnérables » à la composante carbone, comme définis dans l’analyse des résultats selon les revenus à la section précédente (les ménages qui ont un taux d’effort énergétique de la composante carbone plus élevé que deux fois la médiane). On constate que, hormis dans l’unité urbaine de Paris où les ménages vulnérables à la composante carbone sont moins de 10 %, dans les autres tailles d’unité urbaine entre 16 et 22 % des ménages sont touchés (Graphique n° 30). Les ménages vulnérables à la composante carbone sont à peine plus fréquents en zone rurale que dans les unités urbaines de taille moyenne (entre 20 000 et 2 000 000 d’habitants).
 
@@ -2301,7 +2233,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 69 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 67 -->
-<!-- pied-page: - 67 - -->
 
 ### 2.2.8. Les ménages ayant un effort budgétaire de la composante carbone élevé selon le revenu et la zone d’habitation
 
@@ -2323,7 +2254,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 70 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 68 – -->
 
 183] D’autre part, en ce qui concerne l’impact de la composante carbone sur le gaz et le fioul : il s’agit de deux énergies utilisées dans des logements et donc des zones très différents. La taille de l’unité urbaine n’est pas nécessairement un indicateur pertinent.
 
@@ -2451,7 +2381,6 @@ en %
 
 <!-- p. 71 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 69 -->
-<!-- pied-page: - 69 - -->
 
 Unité urbaine de Paris (17%)
 
@@ -2497,7 +2426,6 @@ Note : les seuils au-dessus duquel le taux d’effort de la composante carbone e
 
 <!-- p. 72 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 70 – -->
 
 187] Les résultats présentés dans cette section sont issus du modèle Ines (Insee-Drees-Cnaf) (Encadré) et relatifs à l’année 2017. Par symétrie avec les résultats issus du modèle Prometheus (CGDD) des sections précédentes, les résultats d’Ines sont exprimés en rapportant les montants de prélèvements ou de prestations par UC au revenu total63 par UC. Ce revenu total est composé de l’ensemble des revenus et des prestations.
 
@@ -2521,7 +2449,6 @@ Le modèle Ines est un modèle de microsimulation développé conjointement par 
 
 <!-- p. 73 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 71 -->
-<!-- pied-page: - 71 - -->
 
 Via un module de taxation indirect, il est possible de simuler « pour chaque ménage les montants de taxes indirectes qu’il acquitte : taxe sur la valeur ajoutée (TVA), taxe intérieure de consommation sur les produits énergétiques (TICPE), taxe sur les conventions d’assurance (TCA) et accises sur les tabacs et alcools. Les données de consommation, non disponibles dans l’enquête ERFS sur laquelle est basée Ines, sont imputées dans le modèle par pseudo-appariement avec les données de l’enquête Budget de famille 2011 ». Le lecteur intéressé par davantage d’informations sur ce module de taxation indirect pourra se reporter au document de travail de la Drees de novembre 2016 « Module de taxation indirecte du modèle Ines, hypothèses, principes et aspects pratiques ».
 
@@ -2537,7 +2464,6 @@ Via un module de taxation indirect, il est possible de simuler « pour chaque m�
 
 <!-- p. 74 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 72 – -->
 
 #### Graphique n° 32 : Structure de la redistribution monétaire en 2017 : prélèvements, TVA, TICPE et prestations, pour l’ensemble des ménages
 
@@ -2553,7 +2479,6 @@ Note : les prestations, prélèvements et revenus considérés sont tous exprim�
 
 <!-- p. 75 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 73 -->
-<!-- pied-page: - 73 - -->
 
 #### Graphique n° 33 : Structure de la redistribution monétaire en 2017 : prélèvements, TVA, TICPE et prestations, par quintile de revenu total
 
@@ -2569,7 +2494,6 @@ Note : les prestations, prélèvements et revenus considérés sont tous exprim�
 
 <!-- p. 76 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 74 – -->
 
 TICPE. A l’inverse, du troisième au dernier quintile, la TVA serait légèrement moins régressive que la TICPE.
 
@@ -2583,7 +2507,6 @@ Note : TCA = taxe sur les conventions d’assurance.
 
 <!-- p. 77 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 75 -->
-<!-- pied-page: - 75 - -->
 
 196] En 2018, a eu lieu une bascule des cotisations sociales vers la CSG. Parallèlement, l’accélération de la trajectoire carbone ajoutée au rattrapage de la fiscalité du gazole sur celle de l’essence, ont conduit à une hausse de la TICPE. L’Insee a produit une analyse de ces réformes, en incluant la hausse du prix hors taxe des carburants, dans sa publication Insee Focus de mars 2019 : « En octobre 2018, les gains des réformes des prélèvements sociaux contrebalancés par le renchérissement du pétrole ». Ces évolutions ont conduit à une baisse du niveau de vie de 0,4% en moyenne. L’Insee indique que « les ménages en emploi sont légèrement gagnants (+ 0,2 % en moyenne), alors que les ménages retraités sont perdants (– 2,0 % en moyenne) ». Par ailleurs, « les effets conjugués de ces évolutions sont plus défavorables dans les territoires ruraux et les petites unités urbaines. ». En effet comme montré avec les résultats du modèle Prometheus, la facture énergétique est plus élevée dans ces cas, et le budget des ménages plus sensible à une double hausse de la TICPE et des prix hors taxe.
 
@@ -2605,7 +2528,6 @@ Note : TCA = taxe sur les conventions d’assurance.
 
 <!-- p. 78 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 76 – -->
 
 #### Graphique n° 36 : Structure de la redistribution monétaire en 2017 : prélèvements, TVA, TICPE et prestations, par taille de l’unité urbaine
 
@@ -2615,7 +2537,6 @@ Note : les prestations, prélèvements et revenus considérés sont tous exprim�
 
 <!-- p. 79 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 77 -->
-<!-- pied-page: - 77 - -->
 
 # 3. LES EFFETS ECONOMIQUES DE LA FISCALITE ENERGETIQUE SUR LES ENTREPRISES
 
@@ -2641,7 +2562,6 @@ Note : les prestations, prélèvements et revenus considérés sont tous exprim�
 
 <!-- p. 80 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 78 – -->
 
 211] Or les industries grandes consommatrices d’énergie68 (IGCE) incluses dans le dispositif d’échange de quotas d’émissions (SEQE ou EU-ETS) sont soumises à des taux réduits de TICs (cf. infra).
 
@@ -2661,20 +2581,16 @@ Note : le secteur de la sidérurgie est inclus dans la branche énergie. Le pér
 
 <!-- p. 81 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 79 -->
-<!-- pied-page: - 79 - -->
 
 214]  D’autres entreprises (ou usages) sont également bénéficiaires d’exonérations, de remboursements ou de taux réduits (voir infra sur l’industrie manufacturière et les dépenses fiscales associées aux TICs). Les différents combustibles et secteurs bénéficient ainsi de taux effectifs de taxation très hétéroclites. Ceux-ci sont présentés dans le tableau n° 4 ci-dessous, pour l’année 2019, rapportés en €/tCO2.
 
 <!-- p. 82 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 80 – -->
 
 #### Tableau n° 4 : Taux effectif par tonne de CO2 des TICs (dont composante carbone)
 
-#### et prix de l’ETS payables par les entreprises en 2019, par secteur et par combustible, sur la base des consommations 2016
-
 <!-- tableau id=p082-t128 pages=82-83 -->
-et prix de l’ETS payables par les entreprises en 2019, par secteur et par combustible, sur la base des consommations 2016
+- **Titre** : et prix de l’ETS payables par les entreprises en 2019, par secteur et par combustible, sur la base des consommations 2016
 
 | Secteurs | Energies Fossiles | TIC | Tarifications Couvertur e ETS | Tarifications Couvertur e ETS | TIC en €/tCO2 | dont Composante Carbone | Prix ETS en €/tCO2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2744,7 +2660,6 @@ et prix de l’ETS payables par les entreprises en 2019, par secteur et par comb
 
 <!-- p. 83 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 81 -->
-<!-- pied-page: - 81 - -->
 
 Source : rapporteurs d’après modèle ELFE – CGDD – Calculs provisoires. Notes :
 
@@ -2754,7 +2669,6 @@ Source : rapporteurs d’après modèle ELFE – CGDD – Calculs provisoires. N
 
 <!-- p. 84 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 82 – -->
 
 - Pour les consommations couvertes par l’ETS, l’ensemble des quotas (gratuits et sous enchères) est valorisé par hypothèse au prix moyen du marché 2018 (16,2 €/t CO2). (voir encadré sur le modèle Elfe).
 
@@ -2780,7 +2694,6 @@ Source : Chiffres clés du climat, Edition 2019, CGDD, MTES
 
 <!-- p. 85 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE 83 -->
-<!-- pied-page: - 83 - -->
 
 #### Graphique n° 39 : Montants de TICs (dont composante carbone) payables par les entreprises, par secteur, sur la base des consommations 2016
 
@@ -2798,7 +2711,6 @@ https://www.statistiques.developpement-durable.gouv.fr/bilan-et-chiffres-cles-de
 
 <!-- p. 86 -->
 <!-- entete-page: LES EFFETS MACROECONOMIQUES ET ENVIRONNEMENTAUX DE LA FISCALITE CARBONE -->
-<!-- pied-page: - 84 – -->
 
 #### Graphique n° 40 : Parts respectives des émissions de CO2 et des TICs payables pour les secteurs hors ETS
 
@@ -2812,7 +2724,6 @@ Source : rapporteurs à partir du Modèle ELFE - CGDD Note: le secteur de la sid
 
 <!-- p. 87 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 85 – -->
 
 221] Ce graphique met en exergue le fait que la composante carbone représente l’essentiel des montants collectés pour le fioul domestique ou le gaz par exemple. Cela signifie que les niveaux historiques des taux de TICs pour ces combustibles étaient très faibles avant l’introduction de la composante carbone.
 
@@ -2834,7 +2745,6 @@ Source : rapporteurs à partir du Modèle ELFE - CGDD Note: le secteur de la sid
 
 <!-- p. 88 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 86 – -->
 
 226] Le taux plein des TICs est donc payé par les installations industrielles qui ne sont pas des industries grandes consommatrices d’énergie soumises au SEQE ou au risque de fuite carbone, et qui n’utilisent pas les énergies fossiles à des fins de double usage, fabrication de produits minéraux non métalliques ou production de produits énergétiques. Les émissions correspondantes représentent environ 8 % des émissions du secteur industriel (métallurgie incluse, hors décarbonatation73).
 
@@ -2854,12 +2764,9 @@ Source : rapporteurs à partir du Modèle ELFE - CGDD Note: le secteur de la sid
 
 <!-- p. 89 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 87 – -->
-
-#### Tableau n° 5 : Impact financier de la composante carbone sur les secteurs industriels, sous-secteurs d’activités pour lesquels la part payable de composante carbone dépasse 0,5 % de la VA du sous-secteur.
 
 <!-- tableau id=p089-t128 pages=89-90 -->
-Tableau n° 5 :  Impact financier de la composante carbone sur les secteurs industriels, sous-secteurs d’activités pour lesquels la part payable de composante carbone dépasse 0,5 % de la VA du sous-secteur.
+- **Titre** : Tableau n° 5 :  Impact financier de la composante carbone sur les secteurs industriels, sous-secteurs d’activités pour lesquels la part payable de composante carbone dépasse 0,5 % de la VA du sous-secteur.
 
 | Secteurs d'activités | Numéro et dénomination du secteur NAF | Assiette compo-sante carbone (CC) en t CO2 | Coût de la compo-sante carbone en M€ | EBE en M€ | VA en M€ | CC/EBE | CC/VA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2896,7 +2803,6 @@ Tableau n° 5 :  Impact financier de la composante carbone sur les secteurs indu
 
 <!-- p. 90 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 88 – -->
 
 Source : rapporteurs d’après données ADEME, basées sur les données CEREN et ESANE, 2014
 
@@ -2916,7 +2822,6 @@ Taux de composante carbone appliqué = 44,6 €/tCO2.
 
 <!-- p. 91 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 89 – -->
 
 234] Selon les simulations de l’OFCE, une augmentation de 10 % des prix de l’énergie entraîne à l’échelle des établissements une réduction de la consommation d’énergie de 6,4 % et une baisse des émissions de 11,5 %. L’impact sur l’emploi est quant à lui de -2,6 %, et les impacts sur les salaires et la productivité sont encore moindres : ils s’élèvent respectivement à -0,4 % et -1,1 %.
 
@@ -2934,7 +2839,6 @@ Source : I4CE, Point Climat n°56, 2018.
 
 <!-- p. 92 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 90 – -->
 
 236] L’évaluation du montant des dépenses et mesures fiscales est établie selon la méthodologie suivante :
 
@@ -2948,10 +2852,8 @@ Source : I4CE, Point Climat n°56, 2018.
 
 238] Les dépenses et mesures fiscales ne doivent pas être interprétées comme une dépense nette pour l’État. En effet, le maintien d’une dépense fiscale peut permettre la survie d’une activité économique, ce qui garantit le maintien de recettes fiscales pour l’État (impôts sur les sociétés, TVA, etc.), qui peuvent être supérieures aux dépenses fiscales.
 
-#### Tableau n° 6 : Liste des principales dépenses et mesures fiscales applicables aux TICs sur les énergies fossiles
-
 <!-- tableau id=p092-t551 pages=92 -->
-Tableau n° 6 :  Liste des principales dépenses et mesures fiscales applicables aux TICs sur les énergies fossiles
+- **Titre** : Tableau n° 6 :  Liste des principales dépenses et mesures fiscales applicables aux TICs sur les énergies fossiles
 
 | Intitulé de la dépense/mesure fiscale | Numéro | Carburant concerné | secteurs concernés | Source de la dépense / mesure | Montant en 2017 en M€ | Montant en 2018 en M€ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2965,7 +2867,6 @@ Tableau n° 6 :  Liste des principales dépenses et mesures fiscales applicables
 
 <!-- p. 93 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 91 – -->
 
 <!-- tableau id=p093-t078 pages=93 -->
 | Réduction de TIC de consommation sur le gaz |  |  |  | indice 36 du |  |  |
@@ -2991,13 +2892,12 @@ Tableau n° 6 :  Liste des principales dépenses et mesures fiscales applicables
 | Exonération des produits énergétiques consommés dans l'enceinte des établissements de production de produits énergétiques | 800102 | Produits pétroliers | Raffineries | article 265 C ; 266 quinquies ; 266 quiquies B | 272 | 336 |
 | Total |  |  |  |  | 8 306 | 9 782 |
 | Total recensé dans le PLF 2019 |  |  |  |  | 8 659 | 10 170 |
-<!-- /tableau -->
 
-Source :rapporteurs, d’après les voies et moyens du PLF 2019.
+- **Source** : rapporteurs, d’après les voies et moyens du PLF 2019.
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 92 – -->
 
 ### Des dépenses fiscales défavorables à l’environnement
 
@@ -3013,7 +2913,6 @@ Source : Cour des comptes, l’efficience des dépenses fiscales relatives au d�
 
 <!-- p. 95 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 93 – -->
 
 241] Cette évaluation souligne que les dépenses ou mesures fiscales 800109 (aviation) et 800201 (gazole sous condition d’emploi) représentent les principaux montants financiers de soutien sectoriel – ce qui est encore vrai en 2018, mais également qu’elles représentaient dès 2014 un soutien aux émissions de CO2 de l’ordre de 100 €/tonne CO2 – à comparer au taux de la composante carbone de 2018 et 2019 à 44,6 €/tonne CO2. Un intérêt particulier devrait ainsi être porté à ces deux dépense/mesure.
 
@@ -3031,7 +2930,6 @@ Source : Cour des comptes, l’efficience des dépenses fiscales relatives au d�
 
 <!-- p. 96 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 94 – -->
 
 #### Schéma n° 4 : Analyse de la sensibilité des dépenses fiscales relatives au tarif de la TICPE
 
@@ -3045,7 +2943,6 @@ Source : Direction du Budget.
 
 <!-- p. 97 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 95 – -->
 
 #### Graphique n° 42 : Trajectoire de la dépense fiscale pour le gazole routier
 
@@ -3061,7 +2958,6 @@ Note : les prix moyens de vente hors taxes du gazole sont obtenus à partir de l
 
 <!-- p. 98 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 96 – -->
 
 247] D’après la DGDDI, le montant des remboursements imputables à la dépense fiscale 800403 se sont élevées à 645 M€ en 2017 (dont 590 M€ pour les transporteurs français), pour une quantité correspondante de 76 Mhl de gazole. Ce montant correspond à la somme des dépenses engagées en 2017 pour le remboursement des transporteurs, toutes périodes de remboursement confondues. En revanche le montant des remboursements effectués au titre des deux périodes semestrielles de 2017 s’élève à 830 M€80 (dont 770 M€ pour les transporteurs français), pour 73 Mhl. Cela signifie que le montant du soutien (dépense fiscale) effectif par tonne de CO2 s’est élevé pour l’année 2017 à 43,06 €/tCO2. Ce montant de soutien est à mettre en regard du taux de taxation effectif du carbone de 163 €/tCO2 pour le secteur (niveau de TICPE à 43,19 €/hl).
 
@@ -3081,7 +2977,6 @@ Note : les prix moyens de vente hors taxes du gazole sont obtenus à partir de l
 
 <!-- p. 99 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 97 – -->
 
 ### 3.2.3. L’exonération du transport aérien, un défi à relever à l’échelle européenne
 
@@ -3103,7 +2998,6 @@ Note : les prix moyens de vente hors taxes du gazole sont obtenus à partir de l
 
 <!-- p. 100 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 98 – -->
 
 #### en 2018, la dépense fiscale correspondant aux seuls vols intérieurs (incluant les vols entre la métropole et les DOM) peut donc être évaluée à 810 M€ pour 2018.
 
@@ -3129,7 +3023,6 @@ Note : les prix moyens de vente hors taxes du gazole sont obtenus à partir de l
 
 <!-- p. 101 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 99 – -->
 
 capter les impacts environnementaux des différents vols (impact relatif fort des vols très courts et impact important des longs courriers) ; (2) d’éviter d’être en contradiction avec la convention de Chicago (qui ne porte que sur la taxation du carburant) ; (3) en étant appliquée à l’échelle européenne, d’éviter une concurrence à la baisse entre États sur le niveau de la taxe90.
 
@@ -3149,7 +3042,6 @@ capter les impacts environnementaux des différents vols (impact relatif fort de
 
 <!-- p. 102 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 100 – -->
 
 ### 3.2.4. Les dépenses fiscales concernant les carburants non routiers concernent principalement les agriculteurs
 
@@ -3167,12 +3059,9 @@ capter les impacts environnementaux des différents vols (impact relatif fort de
 
 <!-- p. 103 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 101 – -->
-
-#### Tableau n° 8 : Récapitulatif des dépenses fiscales liées au gazole non routier
 
 <!-- tableau id=p103-t098 pages=103 -->
-Tableau n° 8 : Récapitulatif des dépenses fiscales liées au gazole non routier
+- **Titre** : Tableau n° 8 : Récapitulatif des dépenses fiscales liées au gazole non routier
 
 | Carburant non routier | Niche fiscale correspondante | Niveau de TIC pour le carburant routier en €/hl pour 2018 | Niveau de TIC pour le carburant non routier en €/hl pour 2018 | Évaluation de la dépense fiscale pour 2018* en M€ | Estimation des quantités concernées en Mtep | Consommation totale du produit en 2017 selon bilan énergie en Mtep |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3184,9 +3073,9 @@ Tableau n° 8 : Récapitulatif des dépenses fiscales liées au gazole non routi
 | Remboursement additionnel | 800405 |  | 3,86 | 240 | 1,81 |  |
 | GPL | 800203 | 20,71 | 15,90 | 104 | 1,28 | 1,93 |
 | Total |  |  |  | 2 367 |  | 6,35 |
-<!-- /tableau -->
 
-Source : CPO à partir des Voies et moyens du PLF 2019, de l’article 265 du code des douanes, des comptes des transports 2017.
+- **Source** : CPO à partir des Voies et moyens du PLF 2019, de l’article 265 du code des douanes, des comptes des transports 2017.
+<!-- /tableau -->
 
 * Montants reconstitués pour la décomposition 2018.
 
@@ -3198,7 +3087,6 @@ Source : CPO à partir des Voies et moyens du PLF 2019, de l’article 265 du co
 
 <!-- p. 104 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 102 – -->
 
 Graphique n° 44 : Taux de TICPE pour le gazole classique et pour le GNR
 
@@ -3218,14 +3106,11 @@ Source : rapporteurs à partir de l’article 265 du code des douanes.
 
 <!-- p. 105 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 103 – -->
 
 281] La Direction générale des entreprises (DGE) a réalisé une évaluation de l’impact d’une éventuelle suppression de la dépense fiscale 800201 sur le secteur de l’industrie. Les principaux résultats de cette évaluation sont présentés dans le tableau n° 9 ci-dessous. Elle conclut que le coût de la mesure serait élevé pour les industries extractives de matériaux de construction. Parmi les autres branches les plus affectées, le coût en proportion de la valeur ajoutée serait relativement élevé pour la métallurgie. Toutefois, le secteur de la métallurgie étant identifié comme un secteur considéré comme exposé à un risque important de fuite de carbone, conformément à l'article 10 bis, paragraphe 13, de la directive 2003/87/CE, celle-ci ne devrait pas être concernée par une suppression éventuelle de la dépense fiscale.
 
-#### Tableau n° 9 : Impact sur les sous-secteurs industriels d’une éventuelle suppression de la dépense fiscale relative au GNR
-
 <!-- tableau id=p105-t271 pages=105 -->
-Tableau n° 9 :  Impact sur les sous-secteurs industriels d’une éventuelle suppression de la dépense fiscale relative au GNR
+- **Titre** : Tableau n° 9 :  Impact sur les sous-secteurs industriels d’une éventuelle suppression de la dépense fiscale relative au GNR
 
 |  | Poids dans la consommat ion de GNR dans l’industrie | Coût de la mesure (M€) | Taux de marge de la branche (en %) | Coût de la mesure en proportion de la valeur ajoutée (en points de %) |
 | --- | --- | --- | --- | --- |
@@ -3240,9 +3125,9 @@ Tableau n° 9 :  Impact sur les sous-secteurs industriels d’une éventuelle su
 | Fabrication de produits métalliques, à l'exception des machines et des équipements | 4% | 10 | 26 | 0,05 |
 | Autres | 15% | 42 | 45 | 0,02 |
 | Total industrie | 100% | 286 | 41 | 0,10 |
-<!-- /tableau -->
 
-Source : Insee, Enquête annuelle sur les consommations d’énergie dans l’industrie (2017), comptes nationaux (valeur ajoutée et taux de marge, 2016) ; calculs DGE.
+- **Source** : Insee, Enquête annuelle sur les consommations d’énergie dans l’industrie (2017), comptes nationaux (valeur ajoutée et taux de marge, 2016) ; calculs DGE.
+<!-- /tableau -->
 
 282] L’impact sur le principal secteur qui serait touché par la suppression de la dépense fiscale telle qu’elle avait été proposée dans le PLF 2019, serait donc suffisamment faible pour que le secteur du BTP puisse a priori faire face à la mesure. Sauf pour les industries extractives de matériaux de construction, ce serait également le cas pour les industries qui seraient touchées par la mesure.
 
@@ -3250,7 +3135,6 @@ Source : Insee, Enquête annuelle sur les consommations d’énergie dans l’in
 
 <!-- p. 106 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 104 – -->
 
 ### 3.2.5. Les propositions de scénarios d’évolution de la fiscalité pour les entreprises
 
@@ -3268,7 +3152,6 @@ Source : Insee, Enquête annuelle sur les consommations d’énergie dans l’in
 
 <!-- p. 107 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 105 – -->
 
 288] Le PLF 2019 avait envisagé de supprimer cet avantage pour les secteurs autres que l’agriculture et le ferroviaire. L’impact de cette suppression sur le secteur du BTP représenterait 0,4% de la valeur ajoutée du secteur. Le secteur pourrait donc a priori faire face à une telle suppression, quitte à ce qu’elle soit progressive ou qu’elle soit accompagnée par des mesures compensatoires transitoires. De même, à part les industries extractives de matériaux de construction, les industries éventuellement concernées par la mesure devrait également être en capacité de supporter celle-ci.
 
@@ -3280,7 +3163,6 @@ Source : Insee, Enquête annuelle sur les consommations d’énergie dans l’in
 
 <!-- p. 108 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 106 – -->
 
 # 4. LES SCENARIOS DE HAUSSE DE LA FISCALITE CARBONE RETENUS ET L’ARTICULATION AVEC LES DISPOSITIFS DE COMPENSATION POUR LES MENAGES
 
@@ -3304,14 +3186,11 @@ Source : Insee, Enquête annuelle sur les consommations d’énergie dans l’in
 
 <!-- p. 109 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 107 – -->
 
 298] Les taux de taxe intérieure sur la consommation de produits énergétiques (TICPE, intégrant la composante carbone) de l’essence E5 (jusqu’à 5 % d’éthanol intégré) et du gazole projetés (par la LFI 2018) et réels sont rappelés dans le tableau n° 10 ci-dessous.
 
-#### Tableau n° 10 : Tarifs de TICPE
-
 <!-- tableau id=p109-t194 pages=109 -->
-Tableau n° 10 : Tarifs de TICPE
+- **Titre** : Tableau n° 10 : Tarifs de TICPE
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3320,12 +3199,11 @@ Tableau n° 10 : Tarifs de TICPE
 | Essence E5 en c€/l | 60,69 | 62,41 | 64,12 | 65,07 | 68,29 | 68,29 |
 | Gazole en c€/l | 42,84 | 46,82 | 49,81 | 53,07 | 59,4 | 59,4 |
 
-*  Le premier chiffre correspond à la variation de TICPE sur le diesel, le second à la variation de TICPE sur l’essence
+- **Note** : * Le premier chiffre correspond à la variation de TICPE sur le diesel, le second à la variation de TICPE sur l’essence
+- **Source** : rapporteurs à partir des documents budgétaires (PLF et LFI) et de l’article 265 du code des douanes. Tarifs donnés hors TVA.
 
 **Mesure de compensation de l’abandon de l’écotaxe poids lourds.
 <!-- /tableau -->
-
-Source : rapporteurs à partir des documents budgétaires (PLF et LFI) et de l’article 265 du code des douanes. Tarifs donnés hors TVA.
 
 299] Le scénario de référence à retenir doit permettre d’évaluer les impacts d’une hausse de la fiscalité des énergies fossiles. Le scénario de référence retenu prend donc la situation de 2019 comme base, tant en termes de taux que d’assiettes des taxes considérées : il retient donc la stabilisation des tarifs de TIC à leur niveau de 2019 sur toute la période de simulation, en euros courants.
 
@@ -3339,7 +3217,6 @@ Source : rapporteurs à partir des documents budgétaires (PLF et LFI) et de l�
 
 <!-- p. 110 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 108 – -->
 
 303] Pour les micro-simulations, il est proposé de comparer les impacts des scénarios de hausse de la fiscalité directement avec la situation 2019. Cela permet une lecture plus aisée et immédiate de l’impact pour chaque catégorie de ménage de la hausse des taxes : l’écart est présenté par rapport à leur facture actuelle plutôt que par rapport à une facture future si le ménage n’avait pas subi de hausse de taxe (facture fictive qui en réalité diminue entre 2019 et 2023 en euros constants dans le scénario de référence, car la composante carbone est maintenue à son niveau de 2019 en euros courants sans être indexée sur l’inflation).
 
@@ -3347,19 +3224,17 @@ Source : rapporteurs à partir des documents budgétaires (PLF et LFI) et de l�
 
 304] Plusieurs hypothèses du scénario de référence et non directement liées au choix de politiques publiques nécessitent, en outre, d’être précisées. C’est en particulier le cas des trajectoires de prix hors taxes de l’énergie. Pour les simulations macroéconomiques, qui utilisent le prix international des énergies fossiles comme référence, il s’agit des hypothèses du scénario « current policies » de l’AIE (cf. tableau n° 11 infra), qui reflète un cas où seules les politiques climatiques actuelles sont appliquées97.. Cette trajectoire n’inclut pas de manière détaillée d’éventuels chocs conjoncturels sur les prix liés à la conjoncture internationale mais reflète la vision de l’AIE sur l’évolution de l’offre et de la demande d’énergie. Les micro-simulations utilisent des prix hors taxes applicables aux consommateurs particuliers98. Ceux-ci sont supposés constants sur toute la période 2019-2023 (en euros constants), aux niveaux de janvier 2019.
 
-#### Tableau n° 11 : Trajectoire de prix des énergies fossiles retenue dans les simulations macroéconomiques
-
 <!-- tableau id=p110-t532 pages=110 -->
-Tableau n° 11 : Trajectoire de prix des énergies fossiles retenue dans les simulations macroéconomiques
+- **Titre** : Tableau n° 11 : Trajectoire de prix des énergies fossiles retenue dans les simulations macroéconomiques
 
 | Énergie | 2025 | 2040 |
 | --- | --- | --- |
 | Pétrole ($2017/baril) | 101 | 137 |
 | Gaz ($2017/MBtu) | 3,4 | 5,3 |
 | Charbon (« coastal China steam coal », $2017/t) | 95 | 106 |
-<!-- /tableau -->
 
-Source : AIE, World Energy Outlook 2018.
+- **Source** : AIE, World Energy Outlook 2018.
+<!-- /tableau -->
 
 [^97]: 97 AIE, World Energy Outlook, 2018.
 
@@ -3367,7 +3242,6 @@ Source : AIE, World Energy Outlook 2018.
 
 <!-- p. 111 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 109 – -->
 
 305] L’inflation est endogène dans la simulation macroéconomique.  Dans les micro-simulations, la trajectoire d’inflation utilisée est celle du programme de stabilité99.
 
@@ -3389,7 +3263,6 @@ Source : AIE, World Energy Outlook 2018.
 
 <!-- p. 112 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 110 – -->
 
 #### Graphique n° 45 : Parts des différentes composantes de l’évolution du taux de la TICPE sur l’essence E5 pour le scénario « central »
 
@@ -3409,7 +3282,6 @@ Source : rapporteurs. Tarifs donnés hors TVA.
 
 <!-- p. 113 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 111 – -->
 
 315] La valeur de l’action pour le climat à l’horizon 2030 a été revue par une commission présidée par Alain Quinet102, qui a proposé une valeur de 250€ la tonne de CO2 en 2030 en euros constants (c’est-à-dire 250€2018, alors que la cible fixée en 2008 pour cette même date était de 100€2008).
 
@@ -3429,7 +3301,6 @@ Source : rapporteurs. Tarifs donnés hors TVA.
 
 <!-- p. 114 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 112 – -->
 
 Source : rapporteurs.
 
@@ -3451,7 +3322,6 @@ Source : rapporteurs. Tarifs donnés hors TVA.
 
 <!-- p. 115 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 113 – -->
 
 319] À partir du prix HT moyen constaté en 2018107, considéré inchangé en euros courants et appliqué à toutes les années, les graphiques suivants illustrent l’impact des hypothèses sur le prix TTC du gazole en euros courants.
 
@@ -3459,7 +3329,6 @@ Source : rapporteurs. Tarifs donnés hors TVA.
 
 <!-- p. 116 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 114 – -->
 
 #### Graphique n° 48 : Impacts des hypothèses sur le prix TTC du gazole sur la base des prix HT moyens de 2018
 
@@ -3547,7 +3416,6 @@ Source : rapporteurs.
 
 <!-- p. 117 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 115 – -->
 
 322] Cette hypothèse ne constitue pas nécessairement un usage optimal des recettes. En effet, si on avait choisi d’autres modalités de redistribution (une redistribution à 100% aux ménages des recettes supplémentaires collectées auprès des ménages par exemple), il est possible que le gain de PIB ou de bien-être ait été supérieur.
 
@@ -3559,14 +3427,11 @@ Source : rapporteurs.
 
 <!-- p. 118 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 116 – -->
 
 ### 4.1.5. Récapitulatif des variantes transversales aux deux simulations
 
-#### Tableau n° 12 : Récapitulatif des scénarios proposés
-
 <!-- tableau id=p118-t135 pages=118 -->
-Tableau n° 12 : Récapitulatif des scénarios proposés
+- **Titre** : Tableau n° 12 : Récapitulatif des scénarios proposés
 
 | Scénario | Composante carbone en 2030 | Hypothèses d’évolution des TICs complémentaires | Recyclage des recettes |
 | --- | --- | --- | --- |
@@ -3575,13 +3440,12 @@ Tableau n° 12 : Récapitulatif des scénarios proposés
 | ›› Scénario « central » | 2019-2030 : la composante carbone augmente linéairement jusqu’à 100 € en 2030 en euros courants (83,2 € en euros constants) |  | 50 % des recettes supplémentaires acquittées par les ménages reversées aux ménages, le reste recyclé en baisse de l’impôt sur les sociétés |
 | ››› Variante 1 : scénario « composante carbone haute » | Niveaux de taxe carbone alignés sur la trajectoire de valeur tutélaire du carbone issue du rapport Quinet 2019 (250 € en 2030 en euros constants, 317 € en 2030 en euros courants) |  | 50 % des recettes supplémentaires acquittées par les ménages reversées aux ménages, le reste recyclé en baisse de l’impôt sur les sociétés |
 | ››› Variante 2 : scénario « central + rattrapage » | 2019-2030 : niveaux taxe carbone augmente linéairement jusqu’à 100 € en 2030 en euros courants. | Rattrapage du gazole sur l’essence : +1 c€ de TIC sur le gazole pendant 7 ans + 0,4 c€ la dernière année en euros courants. | 50 % des recettes supplémentaires acquittées par les ménages reversées aux ménages, le reste recyclé en baisse de l’impôt sur les sociétés |
-<!-- /tableau -->
 
-Source : rapporteurs.
+- **Source** : rapporteurs.
+<!-- /tableau -->
 
 <!-- p. 119 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 117 – -->
 
 ## 4.2. La conception d’un dispositif de compensation pour les ménages d’une hausse de la fiscalité carbone
 
@@ -3603,7 +3467,6 @@ Source : rapporteurs.
 
 <!-- p. 120 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 118 – -->
 
 330] Ces difficultés pourraient également justifier d’utiliser une partie des recettes de la composante carbone des TICs pour des dispositifs de compensation provisoires à destination des ménages les plus vulnérables, afin d’accompagner le développement des solutions bas-carbone. Ce constat a été réaffirmé dans une publication de la chaire Économie du climat en novembre 2018112, qui souligne que le « chèque énergie » – actuellement présenté comme le principal dispositif de compensation de la hausse de la composante carbone de TICs113 – ne permet pas, dans sa forme actuelle, d’accompagner les ménages les plus vulnérables face au renchérissement des carburants. C’est également un résultat qui ressort de l’état des lieux présenté plus haut. Cette publication propose ainsi de concevoir des mesures complémentaires d’accompagnement à court terme des ménages vulnérables face au renchérissement des carburants.
 
@@ -3623,7 +3486,6 @@ Source : rapporteurs.
 
 <!-- p. 121 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 119 – -->
 
 333] À cet égard, il est intéressant de décrypter les déterminants des clivages autour de la taxe carbone. Ceux-ci sont notamment illustrés par les enquêtes d’opinion des français sur les questions environnementales et leurs pratiques dans ce domaine.
 
@@ -3643,7 +3505,6 @@ Source : rapporteurs.
 
 <!-- p. 122 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 120 – -->
 
 340] Dans le cadre d’une politique de compensation « transitoire » de la hausse de fiscalité énergétique aux ménages dont le caractère temporaire est clairement annoncé, et qui s’accompagne de politiques publiques efficientes pour soutenir la transition énergétique déjà citées, on peut espérer réconcilier enjeux économiques et sociaux du dimensionnement de la compensation, et envisager une compensation non pérenne qui retienne des critères plus larges que le revenu et la composition du ménage.
 
@@ -3665,14 +3526,11 @@ Puisque les taxes énergétiques portent sur la consommation, il peut être tent
 
 <!-- p. 123 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 121 – -->
 
 344]  Le récapitulatif de ces différents scénarios de compensation permet d’identifier les critères de compensation possibles et pertinents selon les auteurs (Tableau n° 13).
 
-#### Tableau n° 13 : Récapitulatif des scénarios de compensation des ménages étudiés
-
 <!-- tableau id=p123-t160 pages=123 -->
-Tableau n° 13 : Récapitulatif des scénarios de compensation des ménages étudiés
+- **Titre** : Tableau n° 13 : Récapitulatif des scénarios de compensation des ménages étudiés
 
 |  | A. Berry (2018) | T. Douenne (2018) | IDDRI (2019) | CAE (2019) | OFCE (2019) |
 | --- | --- | --- | --- | --- | --- |
@@ -3685,7 +3543,6 @@ Tableau n° 13 : Récapitulatif des scénarios de compensation des ménages étu
 
 <!-- p. 124 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 122 – -->
 
 <!-- tableau id=p124-t078 pages=124 -->
 | \+ Ciblage zone géographique | Scénario 3 : facteur multiplicatif de 1 à 1,4 selon son appartenance à une ville ou à une zone d’habitat moins dense, niveau moyen de 93€ | Scénario 1 : ménages ruraux éligibles au chèque énergie version 2018 reçoivent 10€ supplémentaires par unité de consommation |  | Scénario 5 : redistribution avec transferts décroissants avec les revenus et avec une différenciation sur critères géographiques | Scénario 2 : transfert ajusté selon la localisation résidentielle et la composition du ménage, ciblé sur les 6 premiers déciles Scénario 3 : idem scénario 2 + transfert ajusté selon le décile de niveau de vie, avec un montant plus élevé pour le 1er décile et décroissant linéairement jusqu’à être nul à partir du 7e décile. |
@@ -3698,7 +3555,6 @@ Tableau n° 13 : Récapitulatif des scénarios de compensation des ménages étu
 
 <!-- p. 125 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 123 – -->
 
 #### 345] Les critères étudiés dans la littérature, et leurs « dimensionnements », sont donc les suivants :
 
@@ -3742,7 +3598,6 @@ o Objectif de nombre de perdants par décile de revenu ;
 
 <!-- p. 126 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 124 – -->
 
 d’effort budgétaire, c’est-à-dire le fait que toute hausse de la fiscalité énergétique représentera un effort budgétaire d’autant plus élevé que le ménage dispose de revenus modestes. Les travaux académiques précités semblent d’ailleurs convergents pour conclure qu’un ciblage des compensations sur les ménages les plus modestes permet de diminuer fortement cette régressivité verticale à un moindre coût global de la politique de compensation.
 
@@ -3762,7 +3617,6 @@ d’effort budgétaire, c’est-à-dire le fait que toute hausse de la fiscalit�
 
 <!-- p. 127 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 125 – -->
 
 355] On exclut en revanche des critères tels que 1) l’énergie utilisée pour le chauffage : car cela diminuerait seulement les écarts entre ménages soumis à la composante carbone et ménages non soumis, ce qui n’apparaît pas pertinent au regard de l’objectif suivi ; par ailleurs, pour le fioul en particulier, les aides à la substitution d’équipement apparaissent plus efficaces ; 2) les performances du véhicule : de même les aides à la conversion apparaissent plus efficaces ; 3) la taille du logement : pour la même raison que les ménages les plus modestes occupent des logements plus petits et seraient perdants.
 
@@ -3782,7 +3636,6 @@ d’effort budgétaire, c’est-à-dire le fait que toute hausse de la fiscalit�
 
 <!-- p. 128 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 126 – -->
 
 358] Les élasticités sont plus fortes dans le cadre d’une variation de fiscalité que dans le cadre d’une variation de prix hors taxes120. Cela pourrait venir notamment du fait que « le changement de prix induit par une variation de taxe est plus visible pour les consommateurs car cette dernière donne lieu à de nombreux débats et fait donc l’objet d’une grande attention médiatique ». Par ailleurs, « les consommateurs perçoivent les augmentations de taxe comme plus durables et moins volatiles que l’augmentation du prix du pétrole. Leurs décisions, et notamment les décisions de long-terme (achat véhicule, système de chauffage), sont ainsi davantage influencées »121. Pour la France elles n’ont pu être estimées dans les travaux sur données observées que dans le cadre d’une variation de prix hors taxes.
 
@@ -3810,7 +3663,6 @@ d’effort budgétaire, c’est-à-dire le fait que toute hausse de la fiscalit�
 
 <!-- p. 129 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 127 – -->
 
 des résultats sans élasticités ; (2) par ailleurs, la réduction des consommations énergétiques consécutive à une hausse de prix que traduisent ces élasticités de court terme recouvre différents changements de comportement :
 
@@ -3840,7 +3692,6 @@ des résultats sans élasticités ; (2) par ailleurs, la réduction des consomma
 
 <!-- p. 130 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 128 – -->
 
 369] À noter que les factures énergétiques sont présentées TVA comprise (ce que les ménages payent), même si la compensation a été dimensionnée selon des recettes fiscales qui n’intègrent pas les recettes supplémentaires de TVA (cf. supra).
 
@@ -3860,7 +3711,6 @@ des résultats sans élasticités ; (2) par ailleurs, la réduction des consomma
 
 <!-- p. 131 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 129 – -->
 
 375] Le récapitulatif des variantes proposées dans les deux rapports sur les impacts micro et macroéconomiques est présenté en annexe 7 (6.7).
 
@@ -3888,7 +3738,6 @@ des résultats sans élasticités ; (2) par ailleurs, la réduction des consomma
 
 <!-- p. 132 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 130 – -->
 
 Comme les résultats sont présentés en quintiles (dans le prolongement du chapitre 2), cela veut dire que les quintiles 1 et 2 sont concernés, et la moitié du 3ème quintile.
 
@@ -3900,24 +3749,20 @@ Comme les résultats sont présentés en quintiles (dans le prolongement du chap
 
 #### Tableau n° 14 : Modalité de compensation n° 1 – fonction du revenu :
 
-#### montants de compensation distribués
-
 <!-- tableau id=p132-t334 pages=132 -->
-montants de compensation distribués
+- **Titre** : montants de compensation distribués
 
 | Modalité de compensation n°1 : revenu seul | décile de revenu total par unité de consommation (UC) › 1er décile | décile de revenu total par unité de consommation (UC) › 2e décile | décile de revenu total par unité de consommation (UC) › 3e décile | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la compensation en euros, par UC | 60 | 46 | 33 | 21 | 10 | 0 |
-<!-- /tableau -->
 
-Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
+- **Source** : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
+<!-- /tableau -->
 
 \3. Pour la modalité de compensation n° 2 (revenu & taille de l’unité urbaine),  les niveaux de compensation par décile et UC diffèrent par ailleurs selon la taille de l’unité urbaine ; ils sont dégressifs lorsque la taille de l’unité urbaine augmente et cette dégressivité est déterminée en fonction des écarts de surcoût moyen mesurés entre les 5 zones (Tableau n° 15).
 
-#### Tableau n° 15 : Modalité de compensation n° 2 – fonction du revenu et de la taille de l’unité urbaine : montants de compensation distribués
-
 <!-- tableau id=p132-t572 pages=132 -->
-Tableau n° 15 : Modalité de compensation n° 2 – fonction du revenu et de la taille de l’unité urbaine : montants de compensation distribués
+- **Titre** : Tableau n° 15 : Modalité de compensation n° 2 – fonction du revenu et de la taille de l’unité urbaine : montants de compensation distribués
 
 | Modalité de compensation n°2 : revenu et taille de l'unité urbaine (UU) | décile de revenu total par unité de consommation (UC) › 1er décile | décile de revenu total par unité de consommation (UC) › 2e décile | décile de revenu total par unité de consommation (UC) › 3e décile | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3926,15 +3771,14 @@ Tableau n° 15 : Modalité de compensation n° 2 – fonction du revenu et de la
 | UU < 20 000 habitants UU 20 000 - 200 000 hab. | 63 | 48 | 34,5 | 22 | 10,5 | 0 |
 | UU 200 000 - 2 millions hab. | 52,5 | 40 | 29 | 18,5 | 9 | 0 |
 | UU de Paris | 40 | 31 | 22 | 14 | 7 | 0 |
-<!-- /tableau -->
 
-Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
+- **Source** : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
+<!-- /tableau -->
 
 [^126]: 126 Pour rappel (cf. chapitre 2), les revenus des ménages pris en compte intègrent l’ensemble des revenus et prestations perçues par les ménages (revenu total), avant la redistribution opérée par les prélèvements directs (impôt sur le revenu en particulier).
 
 <!-- p. 133 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 131 – -->
 
 \4. Pour la modalité de compensation n° 3 (revenu & mobilité routière contrainte), le niveau des compensations est déterminé en fonction du revenu ainsi que de la mobilité contrainte :
 
@@ -3942,26 +3786,21 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 -Un tiers des recettes est réservé à la compensation des seuls ménages ayant des déplacements en véhicule contraints (c’est-à-dire des déplacements pour se rendre au travail ou emmener les enfants à l’école qui sont réalisés avec un véhicule personnel). Pour ces ménages, une compensation supplémentaire vient s’ajouter à la part forfaitaire : elle est proportionnelle au kilométrage réalisé par chaque personne ayant des déplacements contraints dans le ménage. Comme pour la part forfaitaire, le niveau de l’indemnisation au km dépend du décile de revenu du ménage (cf. encadré ci-dessous pour le détail du calcul de cette modalité de compensation).
 
-#### Tableau n° 16 : Modalité de compensation n° 3 – fonction du revenu et de la mobilité contrainte : montants de compensation distribués
-
 <!-- tableau id=p133-t422 pages=133 -->
-Tableau n° 16 : Modalité de compensation n° 3 – fonction du revenu et de la mobilité contrainte : montants de compensation distribués
+- **Titre** : Tableau n° 16 : Modalité de compensation n° 3 – fonction du revenu et de la mobilité contrainte : montants de compensation distribués
 
 | Modalité de compensation n°3 : revenu et mobilité contrainte | décile de revenu total par unité de consommation (UC) › 1er décile | décile de revenu total par unité de consommation (UC) › 2e décile | décile de revenu total par unité de consommation (UC) › 3e décile | décile de revenu total par unité de consommation (UC) › 4e décile | décile de revenu total par unité de consommation (UC) › 5e décile | décile de revenu total par unité de consommation (UC) › >5e décile |
 | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la compensation Pour tous les ménages Compensation forfaitaire (€ par UC) + | 40 | 30 | 22 | 14 | 7 | 0 |
 | Pour les ménages ayant des déplacements-véhicule contraints Compensation unitaire (c€ par proxi km/personne "contrainte"*) | 0,32 | 0,25 | 0,18 | 0,12 | 0,06 | 0 |
 
-* les montants d’indemnisation sont ici indiqués de manière indicative mais ne représentent pas un niveau réel à redistribuer par kilomètre « contraint ». Tous les kilomètres du ménage sont en effet effectivement pris en compte ici et un proxi du kilométrage « contraint » est recalculé pour chaque personne ayant une mobilité contrainte dans le ménage (cf encadré).
+- **Note** : * les montants d’indemnisation sont ici indiqués de manière indicative mais ne représentent pas un niveau réel à redistribuer par kilomètre « contraint ». Tous les kilomètres du ménage sont en effet effectivement pris en compte ici et un proxi du kilométrage « contraint » est recalculé pour chaque personne ayant une mobilité contrainte dans le ménage (cf encadré).
+- **Note** : la compensation totale du ménage est alors égale à compensation forfaitaire * nb UC du ménage + compensation unitaire * proxi nombre de km/personne « contrainte » * nb de personnes contraintes dans le ménage.
+- **Source** : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 <!-- /tableau -->
-
-Note : la compensation totale du ménage est alors égale à compensation forfaitaire * nb UC du ménage + compensation unitaire * proxi nombre de km/personne « contrainte » * nb de personnes contraintes dans le ménage.
-
-Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 <!-- p. 134 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 132 – -->
 
 #### Modalité de compensation n° 3 : méthode de calcul de la part de la compensation
 
@@ -3969,7 +3808,6 @@ fonction de la mobilité contrainte pour les ménages « contraints » Les donn�
 
 <!-- p. 135 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 133 – -->
 
 # 5. LES EFFET D’UNE EVOLUTION DE LA FISCALITE ENERGETIQUE : RESULTATS DES SIMULATIONS SUR LES MENAGES
 
@@ -3993,7 +3831,6 @@ fonction de la mobilité contrainte pour les ménages « contraints » Les donn�
 
 <!-- p. 136 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 134 – -->
 
 ### 5.1.1. Impacts moyens sur la facture entre 2019 et 2023
 
@@ -4049,26 +3886,21 @@ Note : factures en euros constants, avec prise en compte des changements de comp
 
 <!-- p. 137 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 135 – -->
 
 391] La variante n° 2 ou scénario « central + convergence gazole/essence » représente une hausse moyenne de 2,1 % de la facture énergétique en euros constants en 2023 relativement à 2019, contre 1,6 % dans le scénario central sans rattrapage de la fiscalité du gazole sur celle de l’essence.
 
-#### Tableau n° 17 : Surcoûts de factures énergétiques annuelles entre 2020 et 2023 (en écart par rapport à 2019)
-
 <!-- tableau id=p137-t223 pages=137 -->
-Tableau n° 17 : Surcoûts de factures énergétiques annuelles entre 2020 et 2023 (en écart par rapport à 2019)
+- **Titre** : Tableau n° 17 : Surcoûts de factures énergétiques annuelles entre 2020 et 2023 (en écart par rapport à 2019)
 
 | Surcoût de facture relativement à 2019 | 2020 | 2021 | 2022 | 2023 | en 2023, sans prise en compte des évolutions de comportements |
 | --- | --- | --- | --- | --- | --- |
 |  | en € en % | en € en % | en € en % | en € en % | en € |
 | Scénario central Facture énergétique moyenne dont : énergies domestiques carburants Variante 1 (composante carbone "haute") Facture énergétique moyenne dont : énergies domestiques carburants Variante 2 (central avec convergence gazole) Facture énergétique moyenne dont : énergies domestiques carburants | 13 0,4 6 0,4 7 0,5 56 1,9 25 1,7 31 2,0 18 0,6 6 0,4 12 0,8 | 26 0,9 12 0,8 14 0,9 109 3,6 50 3,3 59 3,9 35 1,2 12 0,8 23 1,5 | 38 1,3 17 1,1 21 1,4 158 5,3 74 5,0 84 5,5 50 1,7 17 1,1 33 2,2 | 49 1,6 22 1,5 27 1,8 205 6,8 97 6,5 108 7,1 65 2,1 22 1,5 43 2,8 | 81 28 54 375 128 247 116 28 88 |
+
+- **Source** : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
+- **Note** : surcoûts en euros constants, avec prise en compte des changements de comportements estimés (élasticités), sauf dernière colonne.
+- **Lecture** : dans le scénario central, avec prise en compte des changements de comportements estimés, le surcoût moyen de facture énergétique totale supporté par les ménages s’élève à 49 euros en 2023 relativement à 2019 (cf. Graphique n° 50 pour le détail des composantes de la facture) : + 22 euros pour la facture des énergies du logement (cf. Graphique n° 51.a) et + 27 euros pour la facture de carburants (cf. Graphique n° 51.b). A comportements de consommation d’énergie des ménages inchangés, ce surcoût serait supérieur : 81 euros contre 49 euros.
 <!-- /tableau -->
-
-Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
-
-Note : surcoûts en euros constants, avec prise en compte des changements de comportements estimés (élasticités), sauf dernière colonne.
-
-Lecture : dans le scénario central, avec prise en compte des changements de comportements estimés, le surcoût moyen de facture énergétique totale supporté par les ménages s’élève à 49 euros en 2023 relativement à 2019 (cf. Graphique n° 50 pour le détail des composantes de la facture) : + 22 euros pour la facture des énergies du logement (cf. Graphique n° 51.a) et + 27 euros pour la facture de carburants (cf. Graphique n° 51.b). A comportements de consommation d’énergie des ménages inchangés, ce surcoût serait supérieur : 81 euros contre 49 euros.
 
 ### 5.1.2. Décomposition des impacts moyens sur les factures en 2023
 
@@ -4078,7 +3910,6 @@ Lecture : dans le scénario central, avec prise en compte des changements de com
 
 <!-- p. 138 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 136 – -->
 
 #### Graphique n° 50 : Décomposition du surcoût de facture énergétique TOTALE en 2023
 
@@ -4153,7 +3984,6 @@ Lecture : dans le scénario central, avec prise en compte des changements de com
 
 <!-- p. 139 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 137 – -->
 
 les travaux de T. Douenne dont les estimations d’élasticités de court-terme sont ici reprises, cf. Annexe 4, 6.4).
 
@@ -4217,7 +4047,6 @@ Note : surcoûts en euros constants, avec prise en compte des changements de com
 
 <!-- p. 140 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 138 – -->
 
 #### b. Carburants
 
@@ -4288,7 +4117,6 @@ Note : surcoûts en euros constants, avec prise en compte des changements de com
 
 <!-- p. 141 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 139 – -->
 
 400] Dans la variante n° 1 « composante carbone haute », la réduction des émissions est logiquement plus forte : - 8,3 MtCO2 (-6,0 %), dont 6,3 MtCO2 pour le transport (soit l’équivalent de 2,8 millions de véhicules) et 2,0 MtCO2 pour le logement.
 
@@ -4302,7 +4130,6 @@ Note : surcoûts en euros constants, avec prise en compte des changements de com
 
 <!-- p. 142 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 140 – -->
 
 #### Graphique n° 52 : Distributions des surcoûts d’effort énergétique en 2023 par rapport à 2019
 
@@ -4358,7 +4185,6 @@ Notes :
 
 <!-- p. 143 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 141 – -->
 
 ### 5.1.5. Impacts selon le quintile de revenu
 
@@ -4427,7 +4253,6 @@ quintiles de revenu total par unité de consommation
 
 <!-- p. 144 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 142 – -->
 
 #### b. Variante 1 – Composante carbone « haute »
 
@@ -4547,7 +4372,6 @@ Note :  surcoûts avec prise en compte des changements de comportements estimés
 
 <!-- p. 145 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 143 – -->
 
 ## 5.2. Impact des modalités de compensation
 
@@ -4563,26 +4387,21 @@ Note :  surcoûts avec prise en compte des changements de comportements estimés
 
 408] Les trois modalités de compensation (cf.4.3) ont des impacts globaux comparables sur l’ensemble de la population (Tableau n° 18) : elles permettent de diminuer la proportion de ménages « perdants », c’est-à-dire tous les ménages pour lesquels la facture énergétique augmente suite à la hausse de fiscalité : elle recule de 93 % à 76 % des ménages. Le surcoût moyen est diminué d’un tiers (55 €2019 contre 81 €2019), le supplément de taux d’effort moyen également (0,13 % du revenu contre 0,20 %).
 
-#### Tableau n° 18 : Impact des modalités de compensation sur l’ensemble des ménages : moyenne, « perdants », « gagnants »
-
 <!-- tableau id=p145-t509 pages=145 -->
-Tableau n° 18 : Impact des modalités de compensation sur l’ensemble des ménages : moyenne, « perdants », « gagnants »
+- **Titre** : Tableau n° 18 : Impact des modalités de compensation sur l’ensemble des ménages : moyenne, « perdants », « gagnants »
 
 |  | Surcoût moyen pour l'ensemble des ménages | Ménages perdants | Ménages neutres ou gagnants |
 | --- | --- | --- | --- |
 | Modalités de compensation CPO central sans compensation Compensation 1 revenu Compensation 2 - revenu & taille de l'unité urbaine Compensation 3 - revenu & mobilité contrainte | en % du revenu en euros (surcoût d'effort énergétique) | surcoût moyen % de (en % du perdants revenu) | % de surcoût moyen neutres & (en % du gagnants revenu) |
 | › | 81 0,20 55 0,13 55 0,13 55 0,13 | 93 0,21 76 0,18 76 0,17 76 0,17 | 7 0,00 24 -0,14 24 -0,14 24 -0,12 |
+
+- **Source** : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
+- **Note** : surcoûts en euros constants, sans prise en compte des changements de comportements estimés (élasticités) + cf. notes 1 à 3 du graphique n° 52.
+- **Lecture** : sans changements de comportements de consommation, on estime que le surcoût moyen supporté par les ménages dans le scénario central s’élève à 81 euros en 2023 relativement à 2019, soit 0,20 % de leur revenu total. La compensation 1, sur le revenu seul, permet de diminuer ce surcoût à 55 euros en moyenne (0,13 % du revenu total) : 76 % des ménages restent « perdants » (contre 93 % sans compensation), c’est-à-dire qu’ils supportent toujours un surcoût, mais celui-ci est inférieur en moyenne à celui sans compensation (respectivement 0,18 % du revenu total contre 0,21 %). Symétriquement, 24 % des ménages ne subissent pas de surcoût (ménages neutres) voire sont « gagnants » avec la compensation 1.
 <!-- /tableau -->
-
-Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
-
-Note :  surcoûts en euros constants, sans prise en compte des changements de comportements estimés (élasticités) + cf. notes 1 à 3 du graphique n° 52.
-
-Lecture : sans changements de comportements de consommation, on estime que le surcoût moyen supporté par les ménages dans le scénario central s’élève à 81 euros en 2023 relativement à 2019, soit 0,20 % de leur revenu total. La compensation 1, sur le revenu seul, permet de diminuer ce surcoût à 55 euros en moyenne (0,13 % du revenu total) : 76 % des ménages restent « perdants » (contre 93 % sans compensation), c’est-à-dire qu’ils supportent toujours un surcoût, mais celui-ci est inférieur en moyenne à celui sans compensation (respectivement 0,18 % du revenu total contre 0,21 %). Symétriquement, 24 % des ménages ne subissent pas de surcoût (ménages neutres) voire sont « gagnants » avec la compensation 1.
 
 <!-- p. 146 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 144 – -->
 
 409] Si l’on s’intéresse plus particulièrement aux ménages pour lesquels l’impact de la hausse de fiscalité est le plus fort, on constate que toutes les modalités de compensation réduisent de plus de la moitié la proportion de ménages « grands perdants » (les ménages qui subissent un surcoût d’effort énergétique supérieur à deux fois la médiane des surcoûts sans compensation) : de 20 % avant compensation, elle recule à moins de 10 % après compensation dans les 3 modalités (graphiques n° 54 a et b).
 
@@ -4596,7 +4415,6 @@ Lecture : sans changements de comportements de consommation, on estime que le su
 
 <!-- p. 147 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 145 – -->
 
 #### Graphique n° 54 : « Perdants » et « grands perdants » dans chacune des modalités de compensation
 
@@ -4703,7 +4521,6 @@ Lecture : sans changements de comportements de consommation, avec la compensatio
 
 <!-- p. 148 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 146 – -->
 
 #### Graphique n° 55 : Distribution des impacts en termes de taux d’effort énergétique, dans chacune des modalités de compensation
 
@@ -4759,7 +4576,6 @@ Lecture : sans changements de comportements de consommation, sans compensation, 
 
 <!-- p. 149 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 147 – -->
 
 #### Graphique n° 56 : Impacts moyens en termes d’effort énergétique selon le revenu, dans chacune des modalités de compensation
 
@@ -4802,7 +4618,6 @@ Lecture : sans changements de comportements de consommation, sans compensation, 
 
 <!-- p. 150 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 148 – -->
 
 #### Graphique n° 57 : Distributions des impacts et « grands perdants » dans chacune des modalités de compensation, au sein de chaque quintile de revenu (revenu total par unité de consommation)
 
@@ -5008,7 +4823,6 @@ médiane
 
 <!-- p. 151 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 149 – -->
 
 #### 3e quintile de revenu
 
@@ -5297,7 +5111,6 @@ Lecture : sans changements de comportements de consommation, sans compensation, 
 
 <!-- p. 152 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 150 – -->
 
 ### 5.2.3. Impacts par taille d’unité urbaine d’habitation, selon la modalité de compensation
 
@@ -5342,7 +5155,6 @@ Lecture : sans changements de comportements de consommation, sans compensation, 
 
 <!-- p. 153 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 151 – -->
 
 419] Les résultats sur les distributions d’impacts et les ménages « grands perdants »soulignent que la modalité de compensation n° 2 n’est pas plus efficace que les autres pour corriger l’hétérogénéité au sein de chaque zone géographique (qui est forte, cf. chapitre 2). Elle augmente le nombre de « gagnants » en zone rurale et diminue légèrement plus le nombre de « grands perdants » que la modalité n° 1 (mais pas plus que la modalité de compensation n° 3), et inversement elle diminue le nombre de « gagnants » et augmente le nombre de « grands perdants » relativement aux deux autres modalités dans l’unité urbaine de Paris (graphique n° 59).
 
@@ -5542,7 +5354,6 @@ médiane
 
 <!-- p. 154 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 152 – -->
 
 #### Unité urbaine de 20 000 à 200 000 habitants
 
@@ -5836,7 +5647,6 @@ Note : surcoûts sans prise en compte des changements de comportements estimés 
 
 <!-- p. 155 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 153 – -->
 
 Lecture : sans changements de comportements de consommation, sans compensation, la moitié des ménages vivant en commune rurale perdent plus de 0,23 % de revenu total en 2023 relativement à 2019 (médiane). Avec la compensation 1, la médiane est diminuée et la moitié des ménages du 1er quintile perdent plus de 0,16 % de revenu total. Sans compensation, 25 % des ménages du 1er quintile sont « grands perdants » ; avec la compensation 1, 14 % d’entre eux le sont toujours (ils subissent une perte de 0,56 % de leur revenu total).
 
@@ -5846,7 +5656,6 @@ Lecture : sans changements de comportements de consommation, sans compensation, 
 
 <!-- p. 156 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 154 – -->
 
 #### Graphique n° 60 : Distributions des impacts dans chacune des modalités de compensation, selon la taille de l’unité urbaine, pour les 20 % des ménages les plus modestes (1er quintile)
 
@@ -6072,7 +5881,6 @@ Note : surcoûts sans prise en compte des changements de comportements estimés 
 
 <!-- p. 157 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 155 – -->
 
 ### 5.2.5. Analyse de sensibilité avec 100 % des recettes redistribuées, sur la modalité de compensation n° 1
 
@@ -6134,7 +5942,6 @@ médiane
 
 <!-- p. 158 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 156 – -->
 
 "perdants", en % surcoût d'effort énergétique moyen
 
@@ -6239,7 +6046,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 <!-- p. 159 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 157 – -->
 
 ## 5.3. Conclusions sur les modalités de compensation
 
@@ -6261,7 +6067,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 <!-- p. 160 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 158 – -->
 
 - De plus, une telle modalité de compensation apparaît plus difficile à mettre en œuvre d’un point de vue opérationnel que la modalité n° 1 sur le seul revenu : elle pourrait par exemple reposer sur les employeurs (les plus à même de connaître la distance domicile-travail de leurs employés), mais nécessiterait une prise en compte en parallèle d’un dispositif ciblé sur les non-salariés.
 
@@ -6283,7 +6088,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 <!-- p. 161 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 159 – -->
 
 # 6. ANNEXES
 
@@ -6333,7 +6137,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 <!-- p. 162 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 160 – -->
 
 -Charbon utilisé pour la production de biomasse pour les installations couvertes par le système d’échange de quotas de carbone ;
 
@@ -6361,7 +6164,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 <!-- p. 163 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 161 – -->
 
 ## 6.2. Annexe 2 : dépenses énergétiques des ménages et périurbanisation
 
@@ -6385,7 +6187,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 <!-- p. 164 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 162 – -->
 
 ### 6.2.2. L’impact de la périurbanisation sur les dépenses énergétiques des ménages
 
@@ -6397,7 +6198,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD).
 
 <!-- p. 165 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 163 – -->
 
 ## 6.3. Annexe 3 : les énergies de chauffage des ménages
 
@@ -6468,7 +6268,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 166 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 164 – -->
 
 Graphique n° 63 : Répartition des ménages selon les types de logement et de chauffage :
 
@@ -6522,7 +6321,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 167 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 165 – -->
 
 ### 6.3.3. L’énergie de chauffage selon la taille de l’unité urbaine
 
@@ -6576,7 +6374,6 @@ Source : rapporteurs à partir du modèle Prometheus (MTES-CGDD, actualisé 2017
 
 <!-- p. 168 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 166 – -->
 
 ## 6.4. Annexe 4 : poids des secteurs économiques dans les émissions ETS
 
@@ -6590,7 +6387,6 @@ Source : MTES.
 
 <!-- p. 169 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 167 – -->
 
 ## 6.5. Annexe 5 : travaux académiques sur l’impact de la fiscalité carbone pour les ménages
 
@@ -6610,7 +6406,6 @@ Source : MTES.
 
 <!-- p. 170 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 168 – -->
 
 452] Elle a notamment étudié le dimensionnement nécessaire de mécanismes de compensation pour atteindre deux objectifs distincts : 1/ compenser la régressivité de l’application d’une composante carbone ; 2/ réduire la précarité énergétique.
 
@@ -6626,7 +6421,6 @@ Source : Audrey Berry, 2018.
 
 <!-- p. 171 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 169 – -->
 
 peut noter par ailleurs que le pourcentage des revenus de la taxe devant être recyclé pour compenser la régressivité verticale ne change pas selon le niveau de la taxe carbone.
 
@@ -6644,7 +6438,6 @@ peut noter par ailleurs que le pourcentage des revenus de la taxe devant être r
 
 <!-- p. 172 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 170 – -->
 
 Source : T. Douenne, 2016.
 
@@ -6664,7 +6457,6 @@ Source : FAERE, 2018.
 
 <!-- p. 173 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 171 – -->
 
 463] L’auteur considère ainsi que compte tenu de l’hétérogénéité des facteurs explicatifs, la stratégie de ciblage précis des compensations selon les caractéristiques des ménages offre peu de perspectives. De plus ces compensations ciblent les ménages les plus polluants et ont donc un effet négatif sur la politique mise en œuvre.
 
@@ -6680,12 +6472,9 @@ Source : T. Douenne, 2018.
 
 <!-- p. 175 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 173 - -->
-
-## 6.7. Annexe 7 : récapitulatif des variantes proposées dans les rapports sur les impacts microéconomiques et macroéconomiques
 
 <!-- tableau id=p175-t194 pages=175 -->
-6.7. Annexe 7 : récapitulatif des variantes proposées dans les rapports sur les impacts microéconomiques et macroéconomiques
+- **Titre** : 6.7. Annexe 7 : récapitulatif des variantes proposées dans les rapports sur les impacts microéconomiques et macroéconomiques
 
 |  | Scénario | Fiscalité | Modalités de compensation simulations micros | Recyclage des recettes simulations macro |
 | --- | --- | --- | --- | --- |
@@ -6698,7 +6487,6 @@ Source : T. Douenne, 2018.
 
 <!-- p. 176 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 174 – -->
 
 <!-- tableau id=p176-t078 pages=176 -->
 |  |  | Scénario "central" + | idem scénario central | 50% des recettes |  |  |
@@ -6724,7 +6512,6 @@ Source : T. Douenne, 2018.
 
 <!-- p. 177 -->
 <!-- entete-page: LES EFFETS ECONOMIQUES DE LA FISCALITE ENVIRONNEMENTALE SUR LES MENAGES ET LES ENTREPRISES -->
-<!-- pied-page: - 175 – -->
 
 ## 6.8. Annexe 8 : liste des personnes rencontrées
 

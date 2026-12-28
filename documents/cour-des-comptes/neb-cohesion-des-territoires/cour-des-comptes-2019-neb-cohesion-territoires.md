@@ -288,10 +288,8 @@ La DHUP établit, à partir des données comptables et de l’intégralité des 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Évolution tendancielle à périmètre constant des aides personnelles au logement (en M€)
-
 <!-- tableau id=p018-t265 pages=18 -->
-Évolution tendancielle à périmètre constant des aides personnelles au logement (en M€)
+- **Titre** : Évolution tendancielle à périmètre constant des aides personnelles au logement (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -299,9 +297,9 @@ La DHUP établit, à partir des données comptables et de l’intégralité des 
 | dont APL | 8 219 | 8 328 | 8 434 | 8 580 | 8 785 | 8 993 |
 | dont ALS | 5 327 | 5 297 | 5 232 | 5 167 | 5 147 | 5 130 |
 | dont ALF | 4 466 | 4 447 | 4 421 | 4 428 | 4 469 | 4 514 |
-<!-- /tableau -->
 
-Source : DHUP, tableau élaboré en 2018
+- **Source** : DHUP, tableau élaboré en 2018
+<!-- /tableau -->
 
 S’agissant du programme 177, la DGCS établit un tendanciel de dépenses, qui sert de support aux demandes formulées en conférence de budgétisation. Bien que majoritairement composées de dépenses « discrétionnaires », dans la mesure où ils sont principalement versés sous forme de subventions à des opérateurs de l’État, les crédits du programme financent des actions qui répondent à l’obligation légale de l’État d’accueillir de façon inconditionnelle les personnes sans abri9. La demande d’hébergement dépend de facteurs conjoncturels : situation socio-économique, parcours de vie individuels, flux migratoires... Les nouveaux bénéficiaires d’un hébergement ou d’un logement adapté financé par le programme 177 s’ajoutent aux personnes déjà présentes dans les dispositifs d’accueil, souvent depuis longtemps. Le « flux » annuel des nouveaux bénéficiaires accroît donc le « stock » de bénéficiaires ».
 
@@ -474,10 +472,8 @@ L’application de la réserve de précaution sur les crédits d’hébergement 
 
 La totalité des crédits gelés des programmes 112, 147 et 162 a été annulée par la LFR.
 
-###### Mise en réserve (HT2) pour les programmes de la Mission Cohésion des territoires (En CP, M€)
-
 <!-- tableau id=p027-t508 pages=27 -->
-Mise en réserve (HT2) pour les programmes de la Mission Cohésion des territoires (En CP, M€)
+- **Titre** : Mise en réserve (HT2) pour les programmes de la Mission Cohésion des territoires (En CP, M€)
 
 | Réserve | Réserve | Utilisation | Utilisation |
 | --- | --- | --- | --- |
@@ -485,9 +481,9 @@ Mise en réserve (HT2) pour les programmes de la Mission Cohésion des territoir
 | Surgel des reports | 13,9 | Dégel en gestion | 443,01 |
 | Surgels supplémentaires | 6,1 | Annulations | 43,74 |
 |  |  | Réserve fin de gestion | 0,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DB
+- **Source** : Cour des comptes d’après données DB
+<!-- /tableau -->
 
 [^18]: 18 Cour des comptes, Note sur l’exécution budgétaire de la mission Cohésion des territoires, 2018.
 
@@ -622,27 +618,23 @@ L’exécution des crédits s’avère plus rigide à la baisse que la LFI ne le
 
 La trajectoire effective de la mission s’écarte par ailleurs du cadrage de la loi de programmation des finances publiques pour 2018-2022. Cet écart est d’autant plus marqué que le périmètre de la mission a été réduit en 2018 (transfert du financement des CAO au programme 303) et 2019 (transfert du financement des CHUM).
 
-###### Écart entre le cadrage de la LPFP 2018-2022 et l’exécution de la mission Cohésion des territoires
-
 <!-- tableau id=p033-t274 pages=33 -->
-Écart entre le cadrage de la LPFP 2018-2022 et l’exécution de la mission Cohésion des territoires
+- **Titre** : Écart entre le cadrage de la LPFP 2018-2022 et l’exécution de la mission Cohésion des territoires
 
 | LFI | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
 | LFPP 2018-2022 | 18,26 | 17,22 | 15,65 | 15,14 |
 | Exécution | 18,72 | 17,83 | 17,57 | ND |
-<!-- /tableau -->
 
-Source : LFPP pour 2018-2022 et CHORUS. Exécution à périmètre non constant
+- **Source** : LFPP pour 2018-2022 et CHORUS. Exécution à périmètre non constant
+<!-- /tableau -->
 
 ###### 1.3.1.2 Un taux d’exécution global supérieur à 98 % ; des disparités entre programmes
 
 Le taux d’exécution des crédits disponibles de la mission s’établit à 98,2 % en AE et 98,4 % en CP.
 
-###### Taux d’exécution de la mission en 2019 (en €)
-
 <!-- tableau id=p033-t434 pages=33 -->
-Taux d’exécution de la mission en 2019 (en €)
+- **Titre** : Taux d’exécution de la mission en 2019 (en €)
 
 | Programme | + | Crédits disponibles 2019 | Exécution 2019 | Taux d'exécution en % |
 | --- | --- | --- | --- | --- |
@@ -660,9 +652,9 @@ Taux d’exécution de la mission en 2019 (en €)
 | › P162 | CP | 59 772 365 | 47 417 215 | 79,3 |
 |  | AE | 17 887 534 347 | 17 560 682 103 | 98,17 |
 | › Mission | CP | 17 865 720 811 | 17 579 965 505 | 98,40 |
-<!-- /tableau -->
 
-Source : CHORUS (extraction du 12 février 2020) et RPROG
+- **Source** : CHORUS (extraction du 12 février 2020) et RPROG
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -720,17 +712,15 @@ Source : Cour des comptes d’après CHORUS. Les dépenses correspondant au remb
 
 Les dépenses d’intervention représentent, en 2019, 98,90 % des crédits exécutés de la mission.
 
-###### Dépenses d’intervention (en CP, M€)
-
 <!-- tableau id=p035-t600 pages=35 -->
-Dépenses d’intervention (en CP, M€)
+- **Titre** : Dépenses d’intervention (en CP, M€)
 
 | LFI 2018 | Exécution 2018 | LFI 2018 format 2019 | Exécution 2018 format 2019 | LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- | --- | --- |
 | 17 501,1 | 17 654,3 | 17 382,4 | 17 535,3 | 16 212,9 | 17 348,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CHORUS. Périmètre constant.
+- **Source** : Cour des comptes d’après CHORUS. Périmètre constant.
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -741,10 +731,8 @@ Seuls deux programmes financent des dépenses dites de guichet : le programme 10
 
 Les dépenses de fonctionnement de la mission exécutées en 2019 s’établissent à 142,2 M€ en AE et 159,4 M€ en CP, en hausse par rapport à 2018 (125,5 M€ en AE soit + 13,4 % et 143, 4 M€ soit 11,2 % en CP., et par rapport à la LFI 2019.
 
-###### Évolution des dépenses de fonctionnement entre 2018 et 2019 (En M€)
-
 <!-- tableau id=p036-t335 pages=36 -->
-Évolution des dépenses de fonctionnement entre 2018 et 2019 (En M€)
+- **Titre** : Évolution des dépenses de fonctionnement entre 2018 et 2019 (En M€)
 
 |  | En M€ | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -754,9 +742,9 @@ Les dépenses de fonctionnement de la mission exécutées en 2019 s’établisse
 | + |  |  | 27.5 |  |  |  | 34,7 |
 | Total des | AE | 137,7 | 125,5 | 137,7 | 125,5 | 134,1 | 142,2 |
 | dépenses de titre 3 | CP | 138,4 | 143,4 | 138,4 | 143,4 | 129,6 | 159,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CHORUS (hypothèse retenue selon laquelle la mesure de périmètre du programme 177 n’a pas affectée le montant des dépenses de fonctionnement)
+- **Source** : Cour des comptes d’après CHORUS (hypothèse retenue selon laquelle la mesure de périmètre du programme 177 n’a pas affectée le montant des dépenses de fonctionnement)
+<!-- /tableau -->
 
 La hausse des dépenses de fonctionnement par rapport à la LFI est surtout observée sur le programme 177 : la LFI ne prévoyait que 0,26 M€ de CP au titre du BOP central ; l’exécution du titre 3 s’établit à 6,3 M€ d’AE et 30,2 M€ de CP s’agissant des dépenses de la catégorie 31 et à 0,04 M€ en CP uniquement au titre de la catégorie 32. Rappelant que la quasi-totalité des crédits était exécutée au niveau déconcentré, la DGCS indiquait n’être pas en mesure d’expliquer ce différentiel. Il est possible néanmoins que certaines de ces dépenses aient été imputées par erreur sur le titre 3, au lieu du titre 6.
 
@@ -784,10 +772,8 @@ Le programme 147 dispose des crédits permettant, sur la base d’un montant for
 
 Le plafond d’emploi de la mission s’inscrit en baisse continue depuis 2015. Il est composé du plafond d’emploi du CGET (265 en LFI 2019), d’une part, et de la reconstitution d’un plafond théorique pour le programme 147 (299 en 2019), les personnels mis à disposition du programme demeurant gérés par le ministère d’origine. La sous-exécution du plafond constatée fin 2019 (251 ETPT) s’explique notamment par la perspective de la création de l’Agence nationale de la cohésion des territoires : dans un contexte où l’organigramme de l’établissement n’était pas encore arrêté, la décision fut prise en gestion de ne pas pourvoir tous les postes vacants du CGET. La DGCL indique également que, s’agissant des délégués du préfet, des difficultés de recrutement sont observées de façon récurrente.
 
-###### Évolution du plafond d’emploi en LFI et en exécution par programme au 31 décembre
-
 <!-- tableau id=p038-t394 pages=38 -->
-Évolution du plafond d’emploi en LFI et en exécution par programme au 31 décembre
+- **Titre** : Évolution du plafond d’emploi en LFI et en exécution par programme au 31 décembre
 
 | En ETPT | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution 2018/2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -795,19 +781,17 @@ Le plafond d’emploi de la mission s’inscrit en baisse continue depuis 2015. 
 | Transferts prévus en gestion | 30 | 34 | 35 | 33 | 6 |  |
 | Exécution du plafond d’emplois | 578 | 558 | 556 | 536 | 543 | 7 |
 | Écart entre plafond et exécution | -41 | -40 | -41 | -37 | -21 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGCL. Les données cumulent les plafonds d’emplois des programmes 112 et 147.
+- **Source** : Cour des comptes d’après DGCL. Les données cumulent les plafonds d’emplois des programmes 112 et 147.
+<!-- /tableau -->
 
 Le plafond d’emploi des délégués du préfet n’a pas été révisé lors du lancement de la Mobilisation nationale pour les quartiers. Le schéma d’emplois s’est avéré beaucoup plus dynamique qu’escompté s’agissant des délégués du préfet : l’important renouvellement des délégués du préfet correspond pour partie au cycle naturel de durée en poste sur ce type de fonctions.
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 39 -->
 
-###### Schéma d’emplois des programmes 147 et 162
-
 <!-- tableau id=p039-t193 pages=39 -->
-Schéma d’emplois des programmes 147 et 162
+- **Titre** : Schéma d’emplois des programmes 147 et 162
 
 | En ETP | Exécution 2017 | Exécution 2018 | LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -815,9 +799,9 @@ Schéma d’emplois des programmes 147 et 162
 | Dont sorties pour retraite | 8 | 27 | 21 | 11 |
 | Entrées | 268 | 261 | 139 | 132 |
 | Variation des ETP | -17 | -24 | -22 | -16 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGLC
+- **Source** : Cour des comptes d’après DGLC
+<!-- /tableau -->
 
 Au total, les crédits de personnel consommés en 2019 s’élèvent à 19,4 M€ pour le CGET (programme 112).
 
@@ -855,7 +839,7 @@ Les reports de crédits 2019 en 2020 sollicités par les responsables de program
 Le montant des charges à payer s’élève, au 31 décembre 2019, à 21,7 M€ contre 20,5 M€ en 2018. Elles sont portées pour l’essentiel par les programmes 135 (8,15 M€) et 112 (8,01 M€), en forte hausse pour ce dernier programme.
 
 <!-- tableau id=p040-t414 pages=40 -->
-Évolution du niveau des charges à payer entre 2018 et 2019
+- **Titre** : Évolution du niveau des charges à payer entre 2018 et 2019
 
 | En M€, au 31 décembre | 2018 | 2019 |
 | --- | --- | --- |
@@ -866,9 +850,9 @@ Le montant des charges à payer s’élève, au 31 décembre 2019, à 21,7 M€ 
 | Programme 112 | 1,83 | 8,01 |
 | Programme 162 | 4,54 | 4,5 |
 | Mission | 20,48 | 21,68 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les responsables de programmes
+- **Source** : Cour des comptes d’après les responsables de programmes
+<!-- /tableau -->
 
 ##### 1.4.2 La soutenabilité à moyen terme : un niveau structurellement important de restes à payer ; un enjeu de pilotage central
 
@@ -877,10 +861,8 @@ Au 31 décembre 2019, le montant des restes à payer (RAP) de la mission s’ét
 <!-- p. 41 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 41 -->
 
-###### Évolution des restes à payer entre 2015 et 2019 (en M€)
-
 <!-- tableau id=p041-t206 pages=41 -->
-Évolution des restes à payer entre 2015 et 2019 (en M€)
+- **Titre** : Évolution des restes à payer entre 2015 et 2019 (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -891,9 +873,9 @@ Au 31 décembre 2019, le montant des restes à payer (RAP) de la mission s’ét
 | Programme 112 | 461,5 | 408,8 | 516,5 | 428,2 | 381,2 |
 | Programme 162 | 209,1 | 211,5 | 207,7 | 201,2 | 192,3 |
 | Mission | 2678,3 | 2650,4 | 2789,9 | 2680,4 | 2641,9 |
-<!-- /tableau -->
 
-Source : CHORUS et RPROG
+- **Source** : CHORUS et RPROG
+<!-- /tableau -->
 
 L’existence d’un niveau élevé de RAP issus des programmes 112, 135 et 162 s’explique par la nature même des dispositifs et des projets qu’ils financent, dont la mise en œuvre s’étale sur plusieurs années, le plus souvent dans un cadre conventionnel ou contractuel. La gestion de ces programmes s’inscrit de facto dans un cadre pluriannuel. Elle dépend du dynamisme des projets, variable d’un territoire à l’autre, de l’implication des acteurs et de la rigueur du suivi opéré au niveau déconcentré.
 
@@ -916,17 +898,15 @@ La stabilité globale des RAP ne révèle pas de tensions particulières sur la 
 
 L’actualisation des plafonds 2020 annoncée dans la LFPF 2018-2020 s’est traduite par la présentation dans le projet de loi de finances pour 2020 d’un nouveau budget triennal 2020-2022. Celui-ci revoit à la hausse le plafond de crédits de la mission.
 
-###### Évolution des plafonds de CP (budget triennal 2020- 2022)
-
 <!-- tableau id=p042-t425 pages=42 -->
-Évolution des plafonds de CP (budget triennal 2020- 2022)
+- **Titre** : Évolution des plafonds de CP (budget triennal 2020- 2022)
 
 | Exécution 2017 | Exécution 2018 | LFI 2019 | Mesures de périmètre et transfert | PLF courant 2020 | Courant 2021 | Courant 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 19,4 | 18,5 | 17,7 | 0,2 | 16,6 | 16,8 | 17,0 |
-<!-- /tableau -->
 
-Source : budget triennal 2020-2022 et Cour des comptes
+- **Source** : budget triennal 2020-2022 et Cour des comptes
+<!-- /tableau -->
 
 Le montant inscrit en LFI 2020 pour le programme 109, de 12 038,9 M€, est en deçà du montant prévu par la LPFP pour 2020 fixé à 12 255,6 M€. Toutefois, la prévision de consommation de LFI avait pour sous-jacent une mise en œuvre de la réforme des APL en temps réel au 1er janvier 2020. La mise en œuvre de cette réforme ayant été décalée au 1er avril 2020 puis, en mars 2020, sine die du fait de la crise sanitaire, un abondement en LFR du programme 109 sera nécessaire et le niveau des dépenses d’intervention du programme sera supérieur au plafond de dépense prévu en LPFP au titre de l’année 2020.
 
@@ -941,10 +921,8 @@ Le tendanciel des dépenses d’intervention du programme 135 est supérieur au 
 
 Les crédits de la mission votés en LFI pour 2020 sont orientés à la baisse en comparaison de la LFI 2019, à 15 017,9 M€ en AE (16 510,7 M€ en LFI 2019) et 15 153, 6 M€ en CP (16 055,2 M€).
 
-###### Évolution des crédits entre la LFI 2019 et la LFI 2020 (en M€)
-
 <!-- tableau id=p043-t353 pages=43 -->
-Évolution des crédits entre la LFI 2019 et la LFI 2020 (en M€)
+- **Titre** : Évolution des crédits entre la LFI 2019 et la LFI 2020 (en M€)
 
 |  | En M€ | LFI 2019 | Exécution 2019 | LFI 2020 |
 | --- | --- | --- | --- | --- |
@@ -962,9 +940,9 @@ Les crédits de la mission votés en LFI pour 2020 sont orientés à la baisse e
 | › Programme 147 | CP | 508,9 | 473,3 | 494,4 |
 |  | AE | 16 510,7 | 17 541,8 | 15 072,0 |
 | › Mission | CP | 16 390,4 | 17 580,0 | 15 153,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et LFR
+- **Source** : Cour des comptes d’après LFI et LFR
+<!-- /tableau -->
 
 La diminution des crédits de la mission votée en LFI 2020 résulte de la baisse des crédits du programme 109. La LFI prévoit en effet une baisse de 1,4 Md€ des crédits d’aides personnelles au logement (en incluant la mesure de périmètre de la loi PACTE, à hauteur de 166 M€) du montant des aides personnelles au logement par rapport à la LFI 2019. Cette baisse tient particulièrement compte :
 
@@ -1080,17 +1058,15 @@ Cette augmentation à périmètre constant traduit notamment la montée en puiss
 <!-- p. 51 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 51 -->
 
-###### Graphique n° 8 : Évolution des ouvertures de crédits en LFR sur le programme 177
-
 <!-- tableau id=p051-t205 pages=51 -->
-Graphique n° 8 : Évolution des ouvertures de crédits en LFR sur le programme 177
+- **Titre** : Graphique n° 8 : Évolution des ouvertures de crédits en LFR sur le programme 177
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | 300 200 En M€ 100 0 | 2015 | 2016 | AE | 2017 CP | 2018 | 2019 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’ouverture de crédits supplémentaires a été notamment rendue nécessaire pour :
 
@@ -1109,18 +1085,16 @@ Les dépenses exécutées du programme progressent de 0,77 % entre 2018 et 2019,
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Évolution des crédits exécutés sur le programme 177 entre 2018 et 2019
-
 <!-- tableau id=p052-t206 pages=52 -->
-Évolution des crédits exécutés sur le programme 177 entre 2018 et 2019
+- **Titre** : Évolution des crédits exécutés sur le programme 177 entre 2018 et 2019
 
 | En M€ | LFI 2018 | Exécution 2018 | LFI 2018 format 2019 | Exécution 2018 format 2019 | LFI 2019 | Exécution 2019 | Exécution 2019 hors convention franco-suisse | Évolution exécution 2019 hors convention/ exécution 2018 format 2019, en M€ | Évolution exécution 2019 hors convention/ exécution 2018 format 2019, en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 1 953,7 | 2 075,2 | 1 835,0 | 1 956,5 | 1 873,1 | 2 091,7 | 2 053,9 | 97,4 | 5 |
 | CP | 1 953,7 | 2 099,5 | 1 835,0 | 1 980,8 | 1 891,2 | 2 115,7 | 2 077,9 | 97,1 | 4,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CHORUS. Exécution 2018 format 2019 : exécution 2018 minorée de la mesure de périmètre inscrite au PLF 2019 (transfert des CHUM et des CPH pour 118,2 M€). Exécution 2019 hors convention franco-suisse : exécution 2019 minorée du transfert exceptionnel de 37,8 M€ en AE et CP dont le programme a bénéficié en cours de gestion pour le règlement définitif de la convention franco-suisse.
+- **Source** : Cour des comptes d’après CHORUS. Exécution 2018 format 2019 : exécution 2018 minorée de la mesure de périmètre inscrite au PLF 2019 (transfert des CHUM et des CPH pour 118,2 M€). Exécution 2019 hors convention franco-suisse : exécution 2019 minorée du transfert exceptionnel de 37,8 M€ en AE et CP dont le programme a bénéficié en cours de gestion pour le règlement définitif de la convention franco-suisse.
+<!-- /tableau -->
 
 ###### 2.2.1.2 Des difficultés persistantes dans le rythme de consommation des engagements, liées à la disponibilité des crédits
 
@@ -1146,17 +1120,15 @@ Projet de recommandation n° 2. (DGCS, DB) : Améliorer le rythme d’engagement
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-###### Évolution des crédits exécutés du programme 177 entre 2016 et 2019
-
 <!-- tableau id=p054-t205 pages=54 -->
-Évolution des crédits exécutés du programme 177 entre 2016 et 2019
+- **Titre** : Évolution des crédits exécutés du programme 177 entre 2016 et 2019
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | 2150 2050 En M€ 1950 1850 1750 1650 | 1752,05 2016 | 2071,03 2017 | 2075,2 2018 | 2091,68 2019 |
-<!-- /tableau -->
 
-Source : CHORUS. Périmètre courant.
+- **Source** : CHORUS. Périmètre courant.
+<!-- /tableau -->
 
 Le tableau figurant en annexe 11 retrace l’évolution des capacités d’accueil dans les structures d’hébergement et de logement adapté, et les crédits correspondants, entre 2010 et 2019. Il montre la très forte progression des places dans les structures d’hébergement temporaire (CHU, nuitées hôtelières) et de logement adapté (hors AGLS) et celle, plus modérée, des places en CHRS.
 
@@ -1266,10 +1238,8 @@ Source : Cour des comptes d’après DGCS
 
 Selon les données disponibles au 30 juin 2019, le nombre de nuitées hôtelières réservées par l’État a poursuivi sa progression.
 
-###### Évolution du nombre de places d’hébergement en hôtel
-
 <!-- tableau id=p058-t497 pages=58 -->
-Évolution du nombre de places d’hébergement en hôtel
+- **Titre** : Évolution du nombre de places d’hébergement en hôtel
 
 | Au 31 décembre | Nombre de places d'hôtel | Évolution en valeur absolue | Évolution relative d'une année sur l'autre en % |
 | --- | --- | --- | --- |
@@ -1281,9 +1251,9 @@ Selon les données disponibles au 30 juin 2019, le nombre de nuitées hôtelièr
 | 2014 | 32 300 | 6 804 | 27 |
 | 2013 | 25 496 | 4 769 | 23 |
 | 2012 | 20 727 |  |  |
-<!-- /tableau -->
 
-Source : DGCS, à partir des données de l’enquête AHI
+- **Source** : DGCS, à partir des données de l’enquête AHI
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 59 -->
@@ -1446,19 +1416,17 @@ L’analyse de l’évolution des indicateurs met en lumière les difficultés d
 
 L’indicateur 1.2 mesure le taux de réponse positive du SIAO aux demandeurs d’hébergement et de logement. La prévision inscrite au PAP 2019 fixait à 52 % le taux de réponse positive aux demandeurs d’hébergement et à 6 % le taux de réponse positive aux demandeurs d’un logement adapté. Comme le montre le rapport annuel de performances, les résultats 2019 s’inscrivent bien en-deçà de cet objectif : le taux de réponse positive aux demandes d’hébergement est de 45,2% et de 0,75% s’agissant des demandes de logement adapté. On note toutefois une progression de ce taux depuis 2017 s’agissant des seules demandes d’hébergement (la capacité à répondre aux demandes de logement adapté se dégrade quant à elle fortement, passant de 6% des demandes satisfaites à 0,75%).
 
-###### Taux de réponse positive des SIAO aux demandes d’hébergement et de logement (indicateur 1.2)
-
 <!-- tableau id=p067-t354 pages=67 -->
-Taux de réponse positive des SIAO aux demandes d’hébergement et de logement (indicateur 1.2)
+- **Titre** : Taux de réponse positive des SIAO aux demandes d’hébergement et de logement (indicateur 1.2)
 
 |  | Objectif n°1: améliorer la qualité de l'offre de services pour les personnes les plus vulnérables. | 2016 | 2017 | 2018 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Indicateur 1.2. Taux de réponse positive du SIAO aux demandeurs d'hébergement et de logement |  |  |  |  |  |  |
 | Taux de réponse positive du SIAO aux demandeurs d'hébergement |  | 20 | 19 | 22 | 34 | 45,2 |
 | Taux de réponse positive du SIAO aux demandeurs de logement adapté |  | 0 | 6 | 2 | 1 | 0,75 |
-<!-- /tableau -->
 
-Source : PAP et RAP
+- **Source** : PAP et RAP
+<!-- /tableau -->
 
 Par ailleurs, la construction en taux de cet indicateur ne permet pas de mesurer l’ampleur concrète des demandes ni le volume des demandes non satisfaites. L’enquête hivernale 2019/2020 réalisée par la DGCS révèle qu’entre le 9 décembre 2019 et le 12 janvier 2020, le dispositif national d’hébergement d’urgence a été chaque jour dans l’incapacité de mettre à l’abri plus de 3 100 demandes de mise à l’abri en moyenne, et ce malgré le nombre en constante progression de places d’accueil au sein des structures d’hébergement d’urgence. Plus de 40 % des demandes non satisfaites ont été enregistrées en Île-de-France, Auvergne-Rhône-Alpes, les Hauts-de-France et le Grand Est comptant parmi les autres régions les plus concernées. À l’échelle nationale, selon les données des SIAO renseignées dans le SI commun (hors Samu social de Paris), sur 1,4 million de demandes non satisfaites en 2019, l’absence de places disponibles était le motif avancé dans 66 % des cas, suivi par l’absence de places compatibles avec la composition du ménage (14 %). Les motifs relevant des usagers du 115 n’intervenaient que dans 7 % des situations.
 
@@ -1467,18 +1435,16 @@ Par ailleurs, la construction en taux de cet indicateur ne permet pas de mesurer
 
 L’indicateur 1.1 permet de suivre la trajectoire vers le logement des personnes accueillies en CHRS. En 2019, 8,9% des personnes en CHRS sont sorties vers le logement adapté contre 14 % en 2016, et 437,4 % vers un logement autonome contre 31 % en 2016. Cet indicateur ne précise pas, toutefois, la durée du séjour préalable en CHRS des personnes concernées.
 
-###### Part des personnes accueillies en CHRS qui accèdent à un logement autonome ou adapté
-
 <!-- tableau id=p068-t346 pages=68 -->
-Part des personnes accueillies en CHRS qui accèdent à un logement autonome ou adapté
+- **Titre** : Part des personnes accueillies en CHRS qui accèdent à un logement autonome ou adapté
 
 | Objectif n°1: améliorer la qualité de l'offre de services pour les personnes les plus vulnérables. | RAP 2016 | RAP 2017 | PAP 2018 | RAP 2018 | PAP 2019 | RAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Part des personnes sortant de CHRS qui accèdent à un logement adapté | 14 | 12 | 16 | 11 | 16 | 8,9 |
 | Part des personnes sortant de CHRS qui accèdent à un logement autonome | 31 | 43 | 33 | 40 | 47 | 37,4 |
-<!-- /tableau -->
 
-Source : PAP et RAP
+- **Source** : PAP et RAP
+<!-- /tableau -->
 
 L’interprétation des évolutions de l’indicateur 1.3 relatif à la proportion de places en logement adapté par rapport au nombre de places d’hébergement est compliquée par la forte progression des places d’hébergement. Comme la Cour l’avait relevé en 2018, l’indicateur ne permet pas de rendre compte de façon claire de l’effort réalisé en matière d’offre de logements adaptés.
 
@@ -1549,10 +1515,8 @@ La programmation pour l’année 2019 du FNAP, telle que votée au budget initia
 
 En 2019, les montant de reports de crédits budgétaires et de fonds de concours se sont élevés à 43,81 M€ en AE (dont 32,52 M€ de fonds de concours) et 163,37 M€ en CP (dont 154,97 M€ de fonds de concours).
 
-###### Répartition des reports fonds de concours (en €)
-
 <!-- tableau id=p071-t570 pages=71 -->
-Répartition des reports fonds de concours (en €)
+- **Titre** : Répartition des reports fonds de concours (en €)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1561,9 +1525,9 @@ Répartition des reports fonds de concours (en €)
 | Dont FNAP opérations nouvelles | 9 987 813,00 | 14 376 641,00 |
 | Dont FNAP PLAI A et IML | 19 405 440,00 | 36 628 433,00 |
 | Dont actions d’accompagnement | 2 891 946,00 | 1 719 906,00 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
@@ -1678,10 +1642,8 @@ Compte-tenu des importantes annulations de crédits opérées en cours d’exerc
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### Évolution de la consommation des crédits selon les principales composantes du P112, entre 2018 et 2019 (en M€)
-
 <!-- tableau id=p078-t206 pages=78 -->
-Évolution de la consommation des crédits selon les principales composantes du P112, entre 2018 et 2019 (en M€)
+- **Titre** : Évolution de la consommation des crédits selon les principales composantes du P112, entre 2018 et 2019 (en M€)
 
 |  |  |  | En M€ |  | Exécution › 2018 |  | Exécution 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1712,9 +1674,9 @@ Compte-tenu des importantes annulations de crédits opérées en cours d’exerc
 | › |  | CP |  | 5,7 |  | 5,2 |  |
 | › Dépenses de personnel (T2) | CGET | AE |  | 20,2 |  | 19,4 |  |
 | › |  | CP |  | 20,2 |  | 19,4 |  |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Selon la DGCL, la sous-consommation en CP n’est pas liée à un déficit de projets à financer mais s’explique notamment par un rattachement tardif (18 décembre 2019) de crédits de fonds de concours d’un opérateur, au titre des maisons de services au public et par le décalage dans le temps des arbitrages sur le dossier Synergie.
 
@@ -1784,10 +1746,8 @@ Elle est attribuée aux entreprises, au regard de la situation socio-économique
 
 Les moyens consacrés par l’État à la PAT sont en diminution constante sur les quatre dernières années, tant s’agissant des crédits autorisés par la LFI que des crédits effectivement exécutés.
 
-###### Évolution des crédits relatifs à la PAT 2016 - 2020
-
 <!-- tableau id=p082-t317 pages=82 -->
-Évolution des crédits relatifs à la PAT 2016 - 2020
+- **Titre** : Évolution des crédits relatifs à la PAT 2016 - 2020
 
 | En M€ | 2016 › AE | 2016 › CP | 2017 › AE | 2017 › CP | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,9 +1755,9 @@ Les moyens consacrés par l’État à la PAT sont en diminution constante sur l
 | Inscription PLF | 25 | 27,4 | 20 | 19 | 10 | 20,7 | 10 | 19,4 |
 | LFI | 20 | 23,9 | 20 | 19 | 15 | 20,7 | 10 | 19,4 |
 | Exécution | 13,6 | 21,5 | 18,5 | 18 | 14,6 | 19,1 | 10 | 7,8 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 En 2019 comme en 2018, la LFI a prévu un niveau de CP supérieur à celui des AE pour permettre d’honorer les décisions d’attribution prises antérieurement. Au contraire de 2018, l’année 2019 se distingue par une sous-exécution massive des crédits de paiement (7,8 M€ pour 19,4 M€ autorisés en LFI). Deux principaux facteurs expliquent cette situation selon le RPROG :
 
@@ -1858,10 +1818,8 @@ Au 31 décembre 2019, le taux d’exécution du programme s’élève à 74,4 % 
 
 Le haut niveau de consommation des CP a été atteint grâce à d’importants redéploiements internes de crédits au titre de la fongibilité. La progression des CP consommés observée sur certaines actions couvre en réalité une nette dégradation du taux d’exécution des crédits ouverts en LFI : celui-ci chute à 76,8 % en 2019 contre 90,7 % en 2018, du fait de la montée en puissance moins rapide qu’escompté des crédits supplémentaires ouverts au titre de la Mobilisation nationale et de la réorientation des crédits dédiés à ce titre en LFI vers l’action 2, au titre de la fongibilité.
 
-###### Consommation des crédits du P147 selon les principaux dispositifs (hors délégués du préfet)
-
 <!-- tableau id=p085-t472 pages=85 -->
-Consommation des crédits du P147 selon les principaux dispositifs (hors délégués du préfet)
+- **Titre** : Consommation des crédits du P147 selon les principaux dispositifs (hors délégués du préfet)
 
 | En M€ | LFI 2018 › AE | LFI 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1871,9 +1829,9 @@ Consommation des crédits du P147 selon les principaux dispositifs (hors délég
 | EPIDE | 28,8 | 28,8 | 24,8 | 24,8 | 26,2 | 26,2 | 26,2 | 26,2 |
 | Exonérations ZFU | 21,5 | 21,5 | 30,9 | 30,9 | 15,4 | 15,4 | 54,4 | 54,4 |
 | NPNRU | 15 | 15 | 14,6 | 14,6 | 185 | 25 | 24,3 | 24,3 |
-<!-- /tableau -->
 
-Source : Cour des Comptes d’après CHORUS
+- **Source** : Cour des Comptes d’après CHORUS
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
@@ -1935,10 +1893,8 @@ Une partie de ces mesures nouvelles sont financées par l’intermédiaire du pr
 
 La montée en puissance du plan s’est avérée plus faible qu’escomptée. Selon les données du RPROG, fin 2019, seuls 41,3 M€, soit un peu plus de la moitié des crédits, ont été effectivement consommés.
 
-###### Crédits en LFI 2019 et exécutés de la Mobilisation nationale pour les quartiers
-
 <!-- tableau id=p089-t342 pages=89 -->
-Crédits en LFI 2019 et exécutés de la Mobilisation nationale pour les quartiers
+- **Titre** : Crédits en LFI 2019 et exécutés de la Mobilisation nationale pour les quartiers
 
 | En M€ | Action | LFI 2019 › AE | LFI 2019 › CP | AE | Exécution › 2019 › AE | Exécution › 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1994,10 +1950,8 @@ Compte-tenu de la montée en puissance moins rapide qu’escompté des consommat
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-###### Dette de l’État vis-à-vis des organismes de sécurité sociale, au titre des compensations des exonérations de cotisations sociales accordées dans le cadre du dispositif des ZFU
-
 <!-- tableau id=p092-t218 pages=92 -->
-Dette de l’État vis-à-vis des organismes de sécurité sociale, au titre des compensations des exonérations de cotisations sociales accordées dans le cadre du dispositif des ZFU
+- **Titre** : Dette de l’État vis-à-vis des organismes de sécurité sociale, au titre des compensations des exonérations de cotisations sociales accordées dans le cadre du dispositif des ZFU
 
 | En M€ | 2018 | 2019 | 2020 prévisionnel | 2021 prévisionnel |
 | --- | --- | --- | --- | --- |
@@ -2005,9 +1959,9 @@ Dette de l’État vis-à-vis des organismes de sécurité sociale, au titre des
 | Crédits inscrits en LFI pour financer les compensations | 21,5 | 15,4 | 4 |  |
 | Compensations effectivement versées par l'État | 30,88 | 54,4 | ND | ND |
 | Dette de l'État vis-à-vis des organismes de Sécurité sociale | 38,76 | -0,24 | 3,71 | ND |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Seuls 4 M€ ont été inscrits au document de répartition initiale des crédits de la LFI 2020, pour un montant de compensations dues estimé à 8,8 M€. Des redéploiements internes de crédits devront donc être réalisés par le RPROG pour éviter la reconstitution d’une dette de l’État.
 
@@ -2113,10 +2067,8 @@ Le niveau de consommation des crédits du programme 162 est maintenu à un nivea
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-###### Taux de consommation des crédits par action du programme 162 au 31 décembre 2019 (en €)
-
 <!-- tableau id=p098-t284 pages=98 -->
-Taux de consommation des crédits par action du programme 162 au 31 décembre 2019 (en €)
+- **Titre** : Taux de consommation des crédits par action du programme 162 au 31 décembre 2019 (en €)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2129,9 +2081,9 @@ Taux de consommation des crédits par action du programme 162 au 31 décembre 20
 | ›› Action 09 - Plan littoral 21 | 100 % | 100 % |
 | › Total P162 | 66 % | 79 % |
 | › dont crédits LFI | 98 % | 99 % |
-<!-- /tableau -->
 
-Source : DMAT
+- **Source** : DMAT
+<!-- /tableau -->
 
 Comme les années précédentes, le volume de crédits reportés dans le cadre du fonds de concours versé au PEI Corse est important.
 
@@ -2150,27 +2102,23 @@ En parallèle, la dotation en CP du noyau budgétaire de l’action est faible. 
 
 Le volume des restes à payer, en baisse par rapport à 2018, concerne principalement l’action 04 – PEI Corse (182,38 M€).
 
-###### Évolution du montant des restes à payer du programme 162 en fin d’exercice (en €)
-
 <!-- tableau id=p099-t455 pages=99 -->
-Évolution du montant des restes à payer du programme 162 en fin d’exercice (en €)
+- **Titre** : Évolution du montant des restes à payer du programme 162 en fin d’exercice (en €)
 
 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | 209 114 579 | 211 497 479 | 207 678 484 | 201 157 102 | 192 259 229 |
-<!-- /tableau -->
 
-Source : Réponse de l’administration au questionnaire parlementaire relatif au PLF 2020 ; question de Monsieur Louis-Jean de NICOLAŸ
+- **Source** : Réponse de l’administration au questionnaire parlementaire relatif au PLF 2020 ; question de Monsieur Louis-Jean de NICOLAŸ
+<!-- /tableau -->
 
 55Espace Gaudin - Parc de stationnement ; Développement des réseaux d'eau brute agricole sur la commune de Sarrola Carcopino- Restructuration du réseau d'eau potable de Lozzi ; Aéroport de Figari ; Aménagement du cœur d'îlot Letteron, Bd Gaudin, place et rue Vattalapesca, rue de la Miséricorde (Bastia PRQAD ) ; Réalisation de la place publique P2 ; Quartier Aurore (Bastia PRU ) ; Amélioration de la qualité des eaux brutes du barrage de Codole ; Parc paysager à Ajaccio ; Restructuration et renforcement de l'alimentation en eau potable - Tranche 1 - St Lucie de Tallano.
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
 
-###### Répartition par action des restes à payer (en €) du programme 162 au 31 décembre 2019
-
 <!-- tableau id=p100-t206 pages=100 -->
-Répartition par action des restes à payer (en €) du programme 162 au 31 décembre 2019
+- **Titre** : Répartition par action des restes à payer (en €) du programme 162 au 31 décembre 2019
 
 |  | Total |
 | --- | --- |
@@ -2182,9 +2130,9 @@ Répartition par action des restes à payer (en €) du programme 162 au 31 déc
 | Action 08 - Plan chlordécone | 953 017,76 |
 | Action 09 - Plan littoral 21 | 2 332 894,57 |
 | Total Programme 162 | 192 259 228,66 |
-<!-- /tableau -->
 
-Source : DMAT
+- **Source** : DMAT
+<!-- /tableau -->
 
 Le CBCM souligne dans son avis du 18 février 2019 sur la programmation des crédits 2019, comme lors des deux exercices précédents, la nécessité de procéder à une évaluation détaillée des RAP issus notamment de la gestion du PEI Corse et notamment le suivi de la facturation de la collectivité de Corse. Ainsi, le secrétariat général aux affaires corses poursuit une démarche volontariste de liquidation des subventions. Les mandats liés à des clôtures d’opérations se sont ainsi élevés en 2019 à 2,76 M€, soit 16 % de la dotation disponible, répartis sur 15 opérations et le montant des restes à payer rendus caducs à l’issue du versement de soldes s’est élevé à 0,6 M€.
 
@@ -2285,10 +2233,8 @@ Pour 2020, le PLF prévoit également 84 dépenses fiscales rattachées mais en 
 
 Sur la base des montants prévisionnels pour 2019 et 2020, les dépenses fiscales de la mission sont essentiellement constituées par celles du programme 135, qui compte 46 dépenses fiscales sur 984 et 83,7 % du montant total de ces dépenses (44 dépenses fiscales sur 84 en 2020 et 84 % des dépenses correspondantes).
 
-###### Répartition et évolution des dépenses fiscales de la mission Cohésion des territoires (en M€)
-
 <!-- tableau id=p105-t545 pages=105 -->
-Répartition et évolution des dépenses fiscales de la mission Cohésion des territoires (en M€)
+- **Titre** : Répartition et évolution des dépenses fiscales de la mission Cohésion des territoires (en M€)
 
 | (En M€) | 2016 | 2017 | 2018 | 2019 (prévision) | 2020 (prévision) |
 | --- | --- | --- | --- | --- | --- |
@@ -2298,9 +2244,9 @@ Répartition et évolution des dépenses fiscales de la mission Cohésion des te
 | 112 | 442 | 464 | 562 | 593 | 611 |
 | 147 | 475 | 441 | 1 741 | 1 741 | 1 738 |
 | Total Mission | 14 520 | 14 276 | 14 681 | 15 052 | 15 400 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Voies et moyens Tome 2 PLF 2020
+- **Source** : Cour des comptes d’après Voies et moyens Tome 2 PLF 2020
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
@@ -2446,10 +2392,8 @@ En application de l’article L. 342-21 du code de la construction et de l’hab
 
 En 2019, les dépenses inscrites au budget initial 2018 de l’Agence, approuvé lors du conseil d’administration du 29 novembre 2018, s’élèvent à 18,6 M€ d’AE et 19,8 M€ de CP, soit un solde budgétaire déficitaire de 1,96 M€, couvert par un fonds de roulement et une trésorerie de l’Agence s’élevant respectivement à 7,2 M€ et 6,6 M€ au 31 décembre 2018. L’ANCOLS prévoit pour le 31 décembre 2019 un niveau de trésorerie à 4,7 M€ et de fonds de roulement à 3,9 M€.
 
-###### Budget de l’ANCOLS en 2018-2019 (en M€)
-
 <!-- tableau id=p115-t322 pages=115 -->
-Budget de l’ANCOLS en 2018-2019 (en M€)
+- **Titre** : Budget de l’ANCOLS en 2018-2019 (en M€)
 
 |  | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 (prév.) |
 | --- | --- | --- | --- | --- |
@@ -2459,9 +2403,9 @@ Budget de l’ANCOLS en 2018-2019 (en M€)
 | dont personnels (titre 2) | 15 | 15 | 16 | 14 |
 | dont fonctionnement (T3) | 3 | 4 | 4 | 3 |
 | dont investissement (T7) | 1 | 1 | 1 | 1 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 Le principal poste de dépenses est constitué des dépenses de personnel. Conformément au schéma d’emplois, le plafond d’emploi sera passé de 145 ETP en 2018 à 142 en 2019 et 139 en 2020. Entre 2020 et 2022, l’ANCOLS réorganisera ses implantations territoriales, passant de sept à trois, pour respecter le schéma d’emploi prévu à -3 ETP par an jusqu’en 2022.
 
@@ -2482,10 +2426,8 @@ La cotisation principale est assise sur les loyers perçus par les organismes HL
 
 La cotisation additionnelle est basée d’une part sur le nombre de logements locatifs recensés en fin d'année N-2 et d’autre part en proportion de l'autofinancement net des organismes, garantissant une certaine solidarité entre bailleurs. Les paramètres du calcul sont encadrés par la loi et fixés annuellement par arrêté. Le produit de la cotisation additionnelle est hiératique : 130,9 M€ en 2015, 137,6 M€ en 2016, 122,4 M€ en 2017, 77,2 M€ en 2018. Un montant de 75 M€ de cotisation additionnelle est perçu en 2019.
 
-###### Budget de la CGLLS en 2018-2019 (en M€)
-
 <!-- tableau id=p116-t509 pages=116-117 -->
-Budget de la CGLLS en 2018-2019 (en M€)
+- **Titre** : Budget de la CGLLS en 2018-2019 (en M€)
 
 |  | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 (prév.) |
 | --- | --- | --- | --- | --- |
@@ -2538,17 +2480,15 @@ Le FNAP est alimenté par une contribution des bailleurs sociaux (versée par la
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
 
-###### Évolution des recettes du FNAP (en M€)
-
 <!-- tableau id=p118-t201 pages=118 -->
-Évolution des recettes du FNAP (en M€)
+- **Titre** : Évolution des recettes du FNAP (en M€)
 
 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
 | 401,1 | 372,9 | 492,6 | 462,4 | 453,8 |
-<!-- /tableau -->
 
-Source : DHUP ; Les données 2016, 2017 et 2018 proviennent des comptes financiers, les données 2019 du budget initial 2019 et les données 2020 sont prévisionnelles.
+- **Source** : DHUP ; Les données 2016, 2017 et 2018 proviennent des comptes financiers, les données 2019 du budget initial 2019 et les données 2020 sont prévisionnelles.
+<!-- /tableau -->
 
 Son secrétariat est assuré par la DHUP, justifiant le maintien d’un plafond d’emplois à 0 ETP. En effet, conformément à l’article R.435-8 du CCH, le ministère du logement « met à disposition de l’établissement à titre gratuit les moyens humains et matériels à son fonctionnement ».
 
@@ -2556,10 +2496,8 @@ La quasi-totalité des dépenses du FNAP sont des dépenses d’intervention76. 
 
 105 491 logements sociaux ont été agréés en 2019 hors ANRU, soit 85 % de l’objectif 2019 (2018 : 108 612 logements), dont 31 781 PLAI (2018 : 32 747), 45 009 PLUS (2018 : 48 776) et 28 701 PLS (2018 : 27 089). La baisse entre 2018 et 2019 peut s’expliquer, selon la DHUP, par la période pré-électorale et la concurrence avec les dossiers ANRU.
 
-###### Budget du FNAP en 2018-2019 (en M€)
-
 <!-- tableau id=p118-t502 pages=118 -->
-Budget du FNAP en 2018-2019 (en M€)
+- **Titre** : Budget du FNAP en 2018-2019 (en M€)
 
 |  | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 (prév.) |
 | --- | --- | --- | --- | --- |
@@ -2568,9 +2506,9 @@ Budget du FNAP en 2018-2019 (en M€)
 | Dépenses | 487 | 440 | 468 | 468 |
 | dont fonctionnement (T3) | 0 | 0 | 0 | 0 |
 | dont intervention (T6) | 487 | 440 | 468 | 468 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 [^76]: 76 Les dépenses de fonctionnement ne représentant qu’une fraction minime du budget (2018 : 10 000 € au BI et 4 000 € exécutés).
 
@@ -2613,18 +2551,16 @@ La loi ELAN a supprimé le plafond d’emploi de l’Anru et le budget 2019 s’
 <!-- p. 121 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 121 -->
 
-###### Évolution des emplois – Période 2014-2019
-
 <!-- tableau id=p121-t199 pages=121 -->
-Évolution des emplois – Période 2014-2019
+- **Titre** : Évolution des emplois – Période 2014-2019
 
 | (En ETPT) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total des emplois validés par le CA | 87,32 | 94,00 | 113,00 | 115,82 | 115,49 | 131,2 |
 | Emplois ETPT au 31/12 | 90,40 | 90,90 | 106,50 | 110,90 | 113,00 | 129,80 |
-<!-- /tableau -->
 
-Source : Anru – note RH – Octobre 2019
+- **Source** : Anru – note RH – Octobre 2019
+<!-- /tableau -->
 
 Le fonctionnement de l’Agence présente un déficit d’environ 17 M€ à la clôture de chaque exercice depuis 2014. Les dépenses de fonctionnement doivent pouvoir être circonscrites, pour garantir un cadre de gestion plus solide et transparent.
 
@@ -2680,10 +2616,8 @@ Au 31 décembre 2019, la situation de trésorerie de l’Anah s’établit ainsi
 
 Au global, la trésorerie diminue du fait de la diminution de la trésorerie du FART. Une estimation prévisionnelle du fonds de roulement à date du 9 janvier 2020 le situe à 435 M€ (contre 420 M€ en 2018).
 
-###### Budget de l’Anah en 2018-2019 (en M€)
-
 <!-- tableau id=p123-t377 pages=123 -->
-Budget de l’Anah en 2018-2019 (en M€)
+- **Titre** : Budget de l’Anah en 2018-2019 (en M€)
 
 |  | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 (prév.) |
 | --- | --- | --- | --- | --- |
@@ -2694,19 +2628,17 @@ Budget de l’Anah en 2018-2019 (en M€)
 | dont fonctionnement (T3) | 7 | 6 | 8 | 7 |
 | dont intervention (T6) | 555 | 511 | 643 | 611 |
 | dont investissement (T7) | 6 | 3 | 4 | 7 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 Les ressources de l’Agence en 2018 et 2019 se répartissent de la manière suivante.
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
 
-###### Ressources de l’Anah en 2018 et 2019 (M€)
-
 <!-- tableau id=p124-t192 pages=124 -->
-Ressources de l’Anah en 2018 et 2019 (M€)
+- **Titre** : Ressources de l’Anah en 2018 et 2019 (M€)
 
 |  | Compte financier 2018 | Budget 2019 après BR1 | Projection réalisation 2019 |
 | --- | --- | --- | --- |
@@ -2718,9 +2650,9 @@ Ressources de l’Anah en 2018 et 2019 (M€)
 | Reversements de subventions et autres produits divers85 | 6,63 | 18,19 | 13,70 |
 | GRDF | 0 | 0 | 100 |
 | Total des recettes | 745,89 | 669,39 | 665,00 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 80 Dans le cadre du Grand Plan d’Investissement, le gouvernement consacre comme priorité l’accélération de la transition énergétique. À ce titre, l’Agence bénéficie d’une enveloppe de 110 M€ par an sur la période 2018-2022 en provenance du programme 135 afin de contribuer au financement des aides à la rénovation thermique dans le cadre du programme « Habiter Mieux ». Dans le cadre de la réforme du CITE, cette enveloppe sera portée à 170 M€ par an à compter de 2020, afin d’adapter et de bonifier le programme « Habiter Mieux ». À compter de 2019, l’État comptabilise également au titre du GPI le relèvement du plafond de la taxe sur les logements vacants (40 M€), ainsi que la hausse des recettes issus des quotas carbone entre l’exécuté 2017 (310 M€) et le plafond 2019 (429 M€). 81 La quote-part de TLV allouée à l’Anah a été portée de 21 M€ à 61 M€ en 2019 et maintenue à ce niveau au titre de l’exercice 2020. 82 L'article 43 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 modifié par la loi n°2014-1654 du 29 décembre 2014 de finances pour 2015 prévoyait que le produit de la vente d’actifs carbone et le produit de la mise aux enchères des quotas d’émission de gaz à effet de serre sont affectés à l’Anah, dans la limite de 550 M€ par an. Ce plafond a été revu à 420 M€ dans le PLF 2019. 83 La loi relative à l’adaptation de la société au vieillissement impose de fournir un effort particulier pour améliorer les conditions de logement des personnes âgées. Cette priorité a consisté à soutenir les travaux d’adaptation des logements privés, dans le cadre d’un « plan » pour l’adaptation de 80.000 logements privés sur la période 2013-2017 dont le financement était assuré notamment par l’Anah. À ce titre, le budget de l’Agence a été abondé entre 2015 et 2018 d’un versement de la Caisse nationale de solidarité pour l’autonomie (CNSA) d’un montant de 20 M€/an. Cette contribution n’a pas été reconduite à compter de l’exercice 2019. 84 Le total des recettes provenant des contributions des principaux fournisseurs d’énergie (EDF, Total, Engie) a été fixé dans les conventions bilatérales avec l’Anah de la manière suivante : 38,2 M€ pour 2018, 60,2 M€ pour 2019 et 65,6 M€ pour 2020. 85 Abondement prévisionnel exceptionnel, de la part du programme 135, de 7 M€ au titre des mesures exceptionnelles relatives à la lutte contre l’habitat indigne sur six territoires « d’accélération » et à l’expérimentation d’un financement de prestations d’AMO sans obligation de réalisation de travaux.
 
@@ -2773,10 +2705,8 @@ FGURL. Ces derniers n’ont pas vocation à être re-budgétisé, présentant l�
 <!-- p. 127 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 127 -->
 
-###### Ressources et dépenses des FSPJ de la mission Cohésion des territoires pour l’exercice 2019
-
 <!-- tableau id=p127-t206 pages=127 -->
-Ressources et dépenses des FSPJ de la mission Cohésion des territoires pour l’exercice 2019
+- **Titre** : Ressources et dépenses des FSPJ de la mission Cohésion des territoires pour l’exercice 2019
 
 |  | Fonds |  | Recettes |  | Dépenses |
 | --- | --- | --- | --- | --- | --- |
@@ -2788,9 +2718,9 @@ Ressources et dépenses des FSPJ de la mission Cohésion des territoires pour l�
 | › FUL |  | Reversement de France Horizon d’un trop versé : 610 706 € |  | - Frais de gestion : 5 782 € - Mobilisation du FUL : 3,08 M€ |  |
 | › FART |  | NEANT |  | - État : 71,29 M€ (crédits non engagés du fonds) - Bénéficiaires Anah : 22,7 M€ |  |
 | › FCAC |  | NEANT |  | - Indemnisation des sinistres : 45 k€ - Actions de prévention : 12 848 k€ |  |
-<!-- /tableau -->
 
-Source : réponse à une question parlementaire par la DHUP. *Taxe affectée
+- **Source** : réponse à une question parlementaire par la DHUP. *Taxe affectée
+<!-- /tableau -->
 
 [^87]: 87 Montants provisoires car ils ne prennent pas en compte le paiement de décembre 2018 et a contrario le non-paiement de décembre 2019.
 
@@ -2801,10 +2731,8 @@ Source : réponse à une question parlementaire par la DHUP. *Taxe affectée
 
 Le FNAL a pour objet une gestion partenariale des aides au logement avec les organismes payeurs. En 2019, le FNAL est alimenté par des contributions budgétaires et des taxes affectées. Le versement effectif des APL est ensuite réalisé par les Caisses d’allocations familiales et les caisses de la Mutualité sociale agricole.
 
-###### Répartition des financeurs du FNAL 2016-2019
-
 <!-- tableau id=p128-t288 pages=128 -->
-Répartition des financeurs du FNAL 2016-2019
+- **Titre** : Répartition des financeurs du FNAL 2016-2019
 
 |  | Financement des différentes aides | M€ | 2016 › M€ | 2016 › % | M€ | 2017 | 2017 › % | M€ | 2018 › M€ | 2018 › % | M€ | 2019 › M€ | 2019 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2814,9 +2742,9 @@ Répartition des financeurs du FNAL 2016-2019
 | Taxe sur les plus-values immobilières |  |  | 45 | 0,24 |  | 45 | 0,24 |  | 43 | 0,25 |  | 43,2 | 0,25 |
 | Taxe sur les bureaux |  |  | - | - |  | 116 | 0,63 |  | 116 | 0,67 |  | 116,1 | 0,68 |
 | TOTAL FINANCEMENTS |  | 18621 |  | 100 | 18376 |  | 100 | 17249 |  | 100 | 16990 |  | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DHUP (réponse au question parlementaire)
+- **Source** : Cour des comptes d’après DHUP (réponse au question parlementaire)
+<!-- /tableau -->
 
 La subvention d’équilibre versée par l’État au FNAL est fixée en loi de finances et le FNAL verse par acompte (16 versements en 2019) les sommes disponibles aux organismes payeurs des aides. De ce fait, il existe chaque année un décalage entre les crédits versés par le FNAL aux organismes et les dépenses. Chaque année, une régularisation est versée au titre de cette dette par le FNAL aux organismes payeurs (ou par les organismes au FNAL le cas échéant) dans les conditions fixées par les conventions financières.
 
@@ -3007,10 +2935,8 @@ Annexe 14 : Liste des personnes rencontrées
 
 136 COUR DES COMPTES
 
-##### Annexe 3 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p136-t203 pages=136 -->
-Annexe 3 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe 3 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -3021,7 +2947,7 @@ Annexe 3 : Suivi des recommandations formulées au titre de l’exécution budg�
 <!-- p. 137 -->
 
 <!-- tableau id=p137-t177 pages=137 -->
-MISSION COHÉSION DES TERRITOIRES 137
+- **Titre** : MISSION COHÉSION DES TERRITOIRES 137
 
 |  |  | complété des mouvements intervenus durant l’année 2019 et une enquête sera réalisée auprès des DREAL. Leur retour permettra ensuite de mettre en œuvre, le cas échant, les opérations d’apurement. Cet important chantier permettra par ailleurs d’améliorer sensiblement la connaissance des dynamiques budgétaires du programme (taux de retrait d’engagement par brique, échéanciers de paiements, etc.). |  |  |
 | --- | --- | --- | --- | --- |
@@ -3032,7 +2958,7 @@ MISSION COHÉSION DES TERRITOIRES 137
 <!-- p. 138 -->
 
 <!-- tableau id=p138-t177 pages=138 -->
-138 COUR DES COMPTES
+- **Titre** : 138 COUR DES COMPTES
 
 |  | l’eau » de la dépense du programme 177 par une délégation plus précoce des crédits, notamment aux BOP régionaux. | sauf la DRIHL (90 %). Par ailleurs, afin d'optimiser leur programmation, les RBOP sont invités à constituer une réserver régional de précaution de 3 % des crédits BBZ afin de piloter leur programmation et pouvoir faire face à des impondérables (évacuation de campements par exemple). » | possibilité de déléguer les crédits aux RBOP en début de gestion, avant visa du document prévisionnel de gestion, au-delà du seuil des 25 %. La centralisation de la réserve sur le BOP DRIHL permet de limiter le phénomène de non-engagement. Ce dernier est cependant pour partie lié aux manques de crédits disponibles à l’échelle du programme, compte-tenu de l’insuffisante budgétisation initiale. La recommandation conserve donc tout son sens mais doit être aussi adressée à la DB. | Proposition de maintien et de reformulation |
 | --- | --- | --- | --- | --- |
@@ -3058,7 +2984,7 @@ cours
 <!-- p. 140 -->
 
 <!-- tableau id=p140-t177 pages=140 -->
-140 COUR DES COMPTES
+- **Titre** : 140 COUR DES COMPTES
 
 |  |  | constatée pour s’orienter progressivement vers leur extinction (horizon 2026). |  |  |
 | --- | --- | --- | --- | --- |
@@ -3093,10 +3019,8 @@ Non mise en
 
 142 COUR DES COMPTES
 
-##### Annexe 4 : Gestion 2019 des six programmes de la mission Cohésion des territoires
-
 <!-- tableau id=p142-t202 pages=142 -->
-Annexe 4 : Gestion 2019 des six programmes de la mission Cohésion des territoires
+- **Titre** : Annexe 4 : Gestion 2019 des six programmes de la mission Cohésion des territoires
 
 | En M€ | Programme 109 AE | Programme 112 AE | Programme 135 AE | Programme 147 AE | Programme 162 AE | Programme 177 AE | Total mission AE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3128,7 +3052,7 @@ Annexe 4 : Gestion 2019 des six programmes de la mission Cohésion des territoir
 <!-- p. 143 -->
 
 <!-- tableau id=p143-t176 pages=143 -->
-MISSION COHÉSION DES TERRITOIRES 143
+- **Titre** : MISSION COHÉSION DES TERRITOIRES 143
 
 | En M€ | Programme 109 CP | Programme 112 CP | Programme 135 CP | Programme 147 CP | Programme 162 CP | Programme 177 CP | Total mission CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3154,9 +3078,9 @@ MISSION COHÉSION DES TERRITOIRES 143
 | Crédits disponibles | 14 069,54 | 238,59 | 899,88 | 479,70 | 59,77 | 2 118,05 | 17 865,53 |
 | Crédits consommés | 14 069,54 | 229,28 | 644,65 | 473,35 | 47,42 | 2 115,72 | 17 579,97 |
 | Solde d'exécution | 0,00 | -9,30 | -255,22 | -6,35 | -12,36 | -2,33 | -285,57 |
-<!-- /tableau -->
 
-Sources : Cour des comptes, retraitement avec les données DHUP-CHORUS
+- **Source** : Cour des comptes, retraitement avec les données DHUP-CHORUS
+<!-- /tableau -->
 
 <!-- p. 144 -->
 
@@ -3164,10 +3088,8 @@ Sources : Cour des comptes, retraitement avec les données DHUP-CHORUS
 
 ##### Annexe 5 : Données relatives aux APL
 
-###### Ensemble des bénéficiaires d’une aide personnelle au logement
-
 <!-- tableau id=p144-t223 pages=144 -->
-Ensemble des bénéficiaires d’une aide personnelle au logement
+- **Titre** : Ensemble des bénéficiaires d’une aide personnelle au logement
 
 | Nombre en milliers au 31/12 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,10 +3099,8 @@ Ensemble des bénéficiaires d’une aide personnelle au logement
 | Ensemble | 6 339 | 6 309 | 6 401 | 6 421 | 6 501 | 6 541 | 6 521 | 6 482 | 6 517 | 6 606 |
 <!-- /tableau -->
 
-###### Les prestations versées en 2018
-
 <!-- tableau id=p144-t350 pages=144 -->
-Les prestations versées en 2018
+- **Titre** : Les prestations versées en 2018
 
 | (en M€) | Locatif | Foyers | Accession | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -3188,18 +3108,16 @@ Les prestations versées en 2018
 | ALS | 4 661 | 359 | 84 | 5 104 |
 | ALF | 3 800 | <1 | 417 | 4 217 |
 | Ensemble | 15 134 | 1 119 | 706 | 16 960 |
-<!-- /tableau -->
 
-Source : CNAF et CCMSA, ventilation entre Locatif et Foyers estimée par la DHUP pour l’ALS
+- **Source** : CNAF et CCMSA, ventilation entre Locatif et Foyers estimée par la DHUP pour l’ALS
+<!-- /tableau -->
 
 <!-- p. 145 -->
 
 MISSION COHÉSION DES TERRITOIRES 145
 
-##### Annexe 6 : Évolution des crédits ouverts en LFR entre 2015 et 2019
-
 <!-- tableau id=p145-t202 pages=145 -->
-Annexe 6 : Évolution des crédits ouverts en LFR entre 2015 et 2019
+- **Titre** : Annexe 6 : Évolution des crédits ouverts en LFR entre 2015 et 2019
 
 | En M€ | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP | 2017 › AE | 2017 › CP | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3210,28 +3128,26 @@ Annexe 6 : Évolution des crédits ouverts en LFR entre 2015 et 2019
 | P135 | 43,00 | 43,00 | -0,01 | -0,01 | 0 | 0 | -13,20 | -9,40 | -0,37 | -16,58 |
 | P147 | 0 | 0 | 5,00 | 5,00 | 0 | 0 | -12,30 | -12,30 | -19,17 | -15,40 |
 | P16290 | 0 | 0 | 0 |  | 0 | 0 | -1,00 | -0,82 | -1,07 | -0,77 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFR de la mission « Cohésion des territoires » pour 2018 et 2019 ; LFR des missions « Egalité des territoires et logement » et « Politique des territoires » pour les exercices 2015 à 2017.
+- **Source** : Cour des comptes d’après LFR de la mission « Cohésion des territoires » pour 2018 et 2019 ; LFR des missions « Egalité des territoires et logement » et « Politique des territoires » pour les exercices 2015 à 2017.
+<!-- /tableau -->
 
 [^90]: 90 Annulations de crédits intervenues en 2017 (3,51 M€ en AE et 8,02 M€ en CP), 2016 (1,83M€ en AE et 9,99 M€ en CP) et 2015 (3,41 M€ en AE et 3,69 M€ en CP).
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
 
-##### Annexe 7 : Économies attendues de la réforme de la tarification des CHRS (convergence et plafonnement)
-
 <!-- tableau id=p146-t246 pages=146 -->
-Annexe 7 : Économies attendues de la réforme de la tarification des CHRS (convergence et plafonnement)
+- **Titre** : Annexe 7 : Économies attendues de la réforme de la tarification des CHRS (convergence et plafonnement)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Estimation DB été 2017 | 19 | 19 | 19 | 19 | 19 | 95 |
 | Estimation DB été 2018 | 20 | 12 | 12 | 12 | 0 | 56 |
 | › Estimation MCT 2018 | 19 | 12 | 5,1 | 5,1 | 0 | 41,2 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 <!-- p. 147 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 147 -->
@@ -3250,10 +3166,8 @@ Source : rapport annuel du CBCM auprès du ministère de la santé et des solida
 
 148 COUR DES COMPTES
 
-##### Annexe 9 : Évolution des capacités d’accueil et des crédits d’hébergement et de logement entre 2010 et 2019 (programme 177)
-
 <!-- tableau id=p148-t216 pages=148 -->
-Annexe 9 : Évolution des capacités d’accueil et des crédits d’hébergement et de logement entre 2010 et 2019 (programme 177)
+- **Titre** : Annexe 9 : Évolution des capacités d’accueil et des crédits d’hébergement et de logement entre 2010 et 2019 (programme 177)
 
 |  |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Juin 2019 | 2020 prévisions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3274,7 +3188,7 @@ Annexe 9 : Évolution des capacités d’accueil et des crédits d’hébergemen
 <!-- p. 149 -->
 
 <!-- tableau id=p149-t176 pages=149 -->
-MISSION COHÉSION DES TERRITOIRES 149
+- **Titre** : MISSION COHÉSION DES TERRITOIRES 149
 
 |  |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Juin 2019 | 2020 prévisions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3285,19 +3199,17 @@ MISSION COHÉSION DES TERRITOIRES 149
 | Dont FJT | Places | ND | ND | ND | 13 933 | 19 193 | 21 301 | 40 656 | 16 603 | 12 526 | 10 452 | ND |
 | Dont FTM | Places | ND | ND | ND | 43 188 | 43 327 | 43 841 | 45 071 | 40 302 | 35 862 | 34 306 | ND |
 | Sous-total logements - foyers | Places | ND | ND | ND | 154 503 | 174 068 | 178 009 | 183 475 | 181 112 | 176 728 | 177 734 |  |
-<!-- /tableau -->
 
-Source : DGCS. Nuitées hôtelières : moyenne journalière annualisée. Logements-foyers : FJT, FTM, résidences sociale. Logement adapté : hors capacités financées par l’aide à la gestion locative sociale (AGLS) et l’ALT 1 (aide au logement temporaire d’urgence de personnes défavorisées).
+- **Source** : DGCS. Nuitées hôtelières : moyenne journalière annualisée. Logements-foyers : FJT, FTM, résidences sociale. Logement adapté : hors capacités financées par l’aide à la gestion locative sociale (AGLS) et l’ALT 1 (aide au logement temporaire d’urgence de personnes défavorisées).
+<!-- /tableau -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
 
 ##### Annexe 10 : Comparaison de l’offre de services proposée par les Maisons de service public (MSAP)
 
-##### et les maisons France Services
-
 <!-- tableau id=p150-t231 pages=150 -->
-et les maisons France Services
+- **Titre** : et les maisons France Services
 
 |  |  | Maison de services au public (MSAP) |  | Maison France Services |
 | --- | --- | --- | --- | --- |
@@ -3316,17 +3228,15 @@ et les maisons France Services
 | Outillage numérique | Certaines MSAP sont dotées d’équipements de visio ou de webconférence, mais la plupart d’entre elles offre avant tout un poste informatique en libre-accès | La Banque des territoires et la DINSIC mettent à disposition plusieurs applications qui facilitent le pilotage de la structure par les agents. Chaque France Services est par ailleurs équipée au minimum d’un poste en libre-accès, d’un ordinateur équipé de webcam, et d’un service de visioconférence avec les 9 opérateurs-socles. |
 | › Ergonomie des locaux | Une MSAP n’est pas tenue de respecter un cahier des charges précis en matière d’optimisation de son local | Chaque France Services est équipée d’une borne d’accueil, ou d’un bureau accessible à partir duquel l’agent verra arriver l’usager. Un espace de confidentialité clos permettra d’assurer des rendez-vous, en présentiel ou à distance, en toute intimité. Toutes les structures fixes sont accessibles aux personnes à mobilité réduite. |
 | ›› Garantie de qualité de service | Une MSAP peut être labellisée sans vérification préalable de la qualité de service | L’ouverture de chaque France Services est conditionnée au respect de 30 critères obligatoires de qualité de service. Un audit qualité est conduit en amont de toute labellisation, et des enquêtes annuelles permettent de mesurer le niveau de satisfaction des usagers du service. |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
 
-##### Annexe 11 : Modalités de répartition du financement des MSAP et maisons France Services
-
 <!-- tableau id=p152-t216 pages=152 -->
-Annexe 11 : Modalités de répartition du financement des MSAP et maisons France Services
+- **Titre** : Annexe 11 : Modalités de répartition du financement des MSAP et maisons France Services
 
 |  | % de participation | Crédits en M€ |
 | --- | --- | --- |
@@ -3345,17 +3255,15 @@ Annexe 11 : Modalités de répartition du financement des MSAP et maisons France
 | État (FNADT) |  | 14,6 |
 | Fonds postal de péréquation territorial |  | 13,1 |
 | Total |  | 42,2 |
-<!-- /tableau -->
 
-Source : accord-cadre national France Services du 2 novembre 2019
+- **Source** : accord-cadre national France Services du 2 novembre 2019
+<!-- /tableau -->
 
 <!-- p. 153 -->
 <!-- entete-page: MISSION COHÉSION DES TERRITOIRES 153 -->
 
-##### Annexe 12 : Principales dépenses fiscales des programmes 135 et 147 (en M€)
-
 <!-- tableau id=p153-t216 pages=153 -->
-Annexe 12 : Principales dépenses fiscales des programmes 135 et 147 (en M€)
+- **Titre** : Annexe 12 : Principales dépenses fiscales des programmes 135 et 147 (en M€)
 
 | « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable | Programme budgetaire | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale (en M€) (Source PAP 2020) › Taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que les travaux de | Taxe › Taxe sur la | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 | Chiffrage pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3372,9 +3280,9 @@ Annexe 12 : Principales dépenses fiscales des programmes 135 et 147 (en M€)
 | › 110261 | 135 | l'investissement locatif intermédiaire (dispositifs Duflot et Pinel) | Impôt sur le revenu | 191 | 351 | 555 | 784 | 1 009 |
 | › |  | Taux de 5,5 % pour certaines opérations relatives à l’accession sociale à la propriété à usage de résidence principale : livraisons de logements dans le cadre de la location-accession, livraisons d’immeubles et travaux | Taxe sur la |  |  |  |  |  |
 | 730216 | 147 | réalisés en application d’un contrat unique de construction de logement dans certains quartiers ciblés par la politique de la ville ou à leur proximité, certaines opérations destinées à la conclusion d’un bail réel solidaire et apports aux sociétés civiles immobilières d’accession progressive à la propriété. | valeur ajoutée | 120 | 150 | 1460 | nc | nc |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP 2020 (En M€)
+- **Source** : Cour des comptes d’après PAP 2020 (En M€)
+<!-- /tableau -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->

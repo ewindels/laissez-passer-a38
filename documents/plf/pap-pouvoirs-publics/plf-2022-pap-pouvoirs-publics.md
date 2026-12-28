@@ -210,7 +210,7 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 ## LES DÉPENSES
 
 <!-- tableau id=p011-t716 pages=11 -->
-Les dépenses sont ventilées en quatre grandes catégories :
+- **Titre** : Les dépenses sont ventilées en quatre grandes catégories :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -313,7 +313,7 @@ Dans le domaine de la gestion immobilière, la poursuite de la mise en œuvre du
 | Fin des travaux pour la relocalisation de l’EMP à l’Hôtel de Marigny | 400 000* |
 | Remplacement d'armoires électriques au Palais de l’Alma | 150 000 |
 
-* Pour mémoire, 3 M€ ont été prévus au budget initial en 2021 et 0,4 M€ en 2022 pour la relocalisation de l’EMP à l’Hôtel de Marigny. En 2022, le solde à payer (CP) sera de 1,8M€.
+- **Note** : * Pour mémoire, 3 M€ ont été prévus au budget initial en 2021 et 0,4 M€ en 2022 pour la relocalisation de l’EMP à l’Hôtel de Marigny. En 2022, le solde à payer (CP) sera de 1,8M€.
 <!-- /tableau -->
 
 Pour rappel, afin de respecter la recommandation de la Cour des comptes de préserver et d’entretenir les différentes emprises présidentielles, il a été décidé d’allouer 1 M€ de crédits par an au soutien de ces actions jusqu’en 2022 inclus.
@@ -461,10 +461,8 @@ Le budget de l’Assemblée nationale pour 2022 prévoit un total de dépenses d
 
 Alors que le budget pour 2021 s’inscrivait en baisse tant pour les dépenses de fonctionnement (- 0,55 %) que pour celles d’investissement (- 8,63 %), malgré le report, en 2021, d’opérations dont l’avancement a été perturbé par la crise sanitaire en 2020, le budget pour 2022, marque une inflexion notable, tant en fonctionnement (+  6,5 %), du fait des dépenses liées au renouvellement de l’Assemblée nationale en juin 2022 (notamment les indemnités de licenciement des collaborateurs de députés non réélus), qu’en investissement.
 
-## Tableau n° 1 : Estimation des surcoûts en fonctionnement liés au renouvellement de l’Assemblée nationale en 2022 (avec l’hypothèse d’un renouvellement des députés de 50 %)
-
 <!-- tableau id=p020-t306 pages=20 -->
-Tableau n° 1 : Estimation des surcoûts en fonctionnement liés au renouvellement de l’Assemblée nationale en 2022 (avec l’hypothèse d’un renouvellement des députés de 50 %)
+- **Titre** : Tableau n° 1 : Estimation des surcoûts en fonctionnement liés au renouvellement de l’Assemblée nationale en 2022 (avec l’hypothèse d’un renouvellement des députés de 50 %)
 
 | Objet | Montant |
 | --- | --- |
@@ -492,9 +490,9 @@ Tableau n° 1 : Estimation des surcoûts en fonctionnement liés au renouvelleme
 | Personnels intérimaires divers | 25 000 |
 | Autres (divers) | 92 000 |
 | Total | 34 555 318 |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 L’hypothèse d’un taux de renouvellement de 50 % qui fonde la construction du projet de budget 2022, est conventionnelle. Le pourcentage de députés réélus a été de 25 % en 2017 mais de 60 % en 2002, 65 % en 2007 et 60 % en 2012, le taux de renouvellement (proportion de députés non-réélus) ayant donc été de 38  % pour la moyenne des trois élections précédant celle de 2017. De 1958 à 2017, en moyenne, 48,6 % des députés ont été renouvelés d’une législature sur l’autre.
 
@@ -505,10 +503,8 @@ Les investissements seraient en hausse de 37,9 %, en partie à cause de l’imp
 
 Le tableau ci-après donne les principaux postes du budget et leur évolution depuis 2020.
 
-## Tableau n° 2 : Budget 2022 de l’Assemblée nationale (synthèse)
-
 <!-- tableau id=p021-t168 pages=21 -->
-Tableau n° 2 : Budget 2022 de l’Assemblée nationale (synthèse)
+- **Titre** : Tableau n° 2 : Budget 2022 de l’Assemblée nationale (synthèse)
 
 |  |  | Budget 2020 | Réalisé 2020 | Taux exécution | Budget 2021 | Budget 2022 | Var. budget 2022/2021 › Δ absolu | Var. budget 2022/2021 › Δ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -536,9 +532,9 @@ Tableau n° 2 : Budget 2022 de l’Assemblée nationale (synthèse)
 | D - RECETTES BUDGÉTAIRES PROPRES |  | 1 416 000 | 2 040 219 | 144,1% | 1 835 500 | 4 949 000 | 3 113 500 | 169,63 % |
 | E - DOTATION DE L'ÉTAT |  | 517 890 000 | 517 890 000 | 100,0% | 517 890 000 | 552 490 000 | 34 600 000 | 6,7 % |
 | F - SOLDE BUDGÉTAIRE (D+E-C) |  | -49 070 306 | -20 687 574 | 42,2% | -42 897 616 | -51 289 138 | -8 391 522 | 19,6 % |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 Les dépenses de fonctionnement seraient très supérieures à celles de l’exécution de 2020 (+ 8,8 %), de même que les dépenses d’investissement (+ 118 %). Hors dépenses exceptionnelles liées au renouvellement des députés, elles augmenteraient de 11,3 M€ soit 2 %.
 
@@ -549,10 +545,8 @@ L’Assemblée nationale réfléchit à l’établissement d’une programmation
 <!-- p. 22 -->
 <!-- entete-page: 22 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2022 -->
 
-## Tableau n° 3 : Dépenses budgétaires de 2012 à 2022
-
 <!-- tableau id=p022-t126 pages=22 -->
-Tableau n° 3 : Dépenses budgétaires de 2012 à 2022
+- **Titre** : Tableau n° 3 : Dépenses budgétaires de 2012 à 2022
 
 | (En M€) | Dépenses de fonctionnement | Dépenses d’investissement | Total |
 | --- | --- | --- | --- |
@@ -568,9 +562,9 @@ Tableau n° 3 : Dépenses budgétaires de 2012 à 2022
 | 2021 budget initial | 532,7 | 29,9 | 562,6 |
 | 2022 budget initial (hors renouvellement) | 532,9 | 36,1 | 569,1 |
 | 2022 budget initial (y compris renouvellement) | 567,5 | 41,2 | 608,7 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 ## Graphique n° 2 : Évolution des dépenses de l’Assemblée nationale depuis 2012
 
@@ -739,10 +733,8 @@ Compte tenu de la baisse de l’effectif des fonctionnaires (- 41) et de la hau
 
 Le coût total des agents contractuels de la présidence est évalué à 4,5 M€[22] pour un effectif de 55 agents[23]. Cette enveloppe de crédits couvre les salaires (rémunérations brutes et cotisations employeur) des membres du cabinet de la présidence (15 agents), des secrétaires (17 agents) et des employés attachés au fonctionnement logistique de la présidence (23 agents).
 
-## Tableau n° 4 : Personnel employé à l’Assemblée nationale
-
 <!-- tableau id=p027-t629 pages=27 -->
-Tableau n° 4 : Personnel employé à l’Assemblée nationale
+- **Titre** : Tableau n° 4 : Personnel employé à l’Assemblée nationale
 
 | En effectif physique au 31/12 | 2017 | 2018 | 2019 | 2020 | 2021 (est.) | 2022 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -750,9 +742,9 @@ Tableau n° 4 : Personnel employé à l’Assemblée nationale
 | Agents contractuels (présidence et services) | 155 | 183 | 239 | 268 | 304 | 336 |
 | Fonctionnaires | 1 105 | 1 057 | 1 012 | 958 | 921 | 880 |
 | Total | 3 287 | 3 365 | 3 422 | 3 347 | 3 355 | 3 316 |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 *Note de lecture : un très grand nombre (40 %) de collaborateurs travaillent à temps partiel dont 24 % à 50 % ou moins de 50 % et certains travaillent pour 2 députés. Par conséquent, l’agrégation des effectifs physiques des personnels et des collaborateurs doit être interprétée avec prudence
 
@@ -872,10 +864,8 @@ Les crédits d’immobilier pour des opérations « non identifiées » (trava
 <!-- p. 31 -->
 <!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 31 -->
 
-## Tableau n° 5 : Programmation pluriannuelle des travaux immobiliers actualisée
-
 <!-- tableau id=p031-t126 pages=31 -->
-Tableau n° 5 : Programmation pluriannuelle des travaux immobiliers actualisée
+- **Titre** : Tableau n° 5 : Programmation pluriannuelle des travaux immobiliers actualisée
 
 | (Arrondis en M€) | 2020 › PPTI Juin 2018 | 2020 › PPTI Mars 2019 | 2020 › Réalisé 2020 | 2021 › PPTI Juin 2020 | 2021 › PPTI Janvier 2021 | 2021 › Estimation consommation 2021 | 2022 › PPTI Janvier 2021 | 2022 › Budget 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,9 +873,9 @@ Tableau n° 5 : Programmation pluriannuelle des travaux immobiliers actualisée
 | Investissements hors opérations identifiées | 1,5 | 1,5 | 2,85 | - | - | 1 | - | 0,9 |
 | « Réserve programmatique » à affecter | 0,4 | 0,7 | - | 1 | 1 | - | 1 | 1,557 |
 | Total | 18 | 24,8 | 12,19 | 21,8 | 21,7 | 25,5[34] | 33 | 28,15 |
-<!-- /tableau -->
 
-Source : Assemblée nationale. PPTI : Programmation pluriannuelle des travaux immobiliers
+- **Source** : Assemblée nationale. PPTI : Programmation pluriannuelle des travaux immobiliers
+<!-- /tableau -->
 
 Les investissements relatifs aux systèmes d’information passent de 7,61 M€ dans le budget pour 2021 à 12,44 M€ en 2022, soit une hausse de 63,4 %.
 
@@ -926,10 +916,8 @@ Il convient de rappeler que la définition du solde budgétaire utilisée par l�
 
 Il existe aussi des différences significatives entre le solde budgétaire prévu et le solde budgétaire constaté. Ainsi le solde effectif pour 2020 s’est établi à - 20,7 M€ pour un solde anticipé à - 42,9 M€, soit une amélioration de 22,9 M€ due principalement à une surévaluation des charges parlementaires et des dépenses d’investissement[37]. Une telle surestimation a été fréquente dans la période récente et n’est pas à écarter pour le budget prévu pour 2021[38].
 
-## Tableau n° 6 : passage des données budgétaires au résultat comptable (2017-2020)
-
 <!-- tableau id=p032-t621 pages=32 -->
-Tableau n° 6 : passage des données budgétaires au résultat comptable (2017-2020)
+- **Titre** : Tableau n° 6 : passage des données budgétaires au résultat comptable (2017-2020)
 
 | Arrondis en M€ | Comptes 2017 | Comptes 2018 | Comptes 2019 | Comptes 2020 |
 | --- | --- | --- | --- | --- |
@@ -944,26 +932,24 @@ Tableau n° 6 : passage des données budgétaires au résultat comptable (2017-2
 | Produits extrabudgétaires (E) | 20,6 | 19,9 | 19,8 | 19,9 |
 | Charges extrabudgétaires (F) | 30,0 | 30,3 | 30 | 32,7 |
 | Résultat comptable (C+D+E-F) | - 26,9 | - 8,1 | - 10,1 | - 14,6 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2022 ASSEMBLÉE NATIONALE Pouvoirs publics Mission 33 -->
 
 Il est par ailleurs rappelé que la valeur nette des disponibilités de l’Assemblée nationale au sens comptable, au 31 décembre 2020, était de 5,5 M€ (contre 0,5 M€ au 31 décembre 2019)[39]. En outre, l’Assemblée disposait également à cette date de valeurs mobilières de placement d’une valeur de 4,2 M€ (contre 21,1 M€, fin 2019) et de titres placés dans un fonds commun de placement, inscrit au bilan pour sa valeur historique (104,60 M€), mais dont la valeur liquidative était de 285,9 M€ au 31 décembre 2020 (contre 283,2 M€ au 31 décembre 2019). Même si l’évolution de ces actifs au 31 décembre 2022 - actifs inégalement mobilisables - est difficile à prévoir[40], ils permettront de financer les besoins de trésorerie liés au déficit comptable et aux investissements.
 
-## Tableau n° 7 : Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
-
 <!-- tableau id=p033-t241 pages=33 -->
-Tableau n° 7 : Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
+- **Titre** : Tableau n° 7 : Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (mai) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres immobilisés | 281,2 | 310,8 | 319,5 | 262,3 | 270,3 | 261,1 | 283,2 | 285,9 | 290,2 |
-<!-- /tableau -->
 
-Source : rapport de certification des comptes de l’Assemblée nationale
+- **Source** : rapport de certification des comptes de l’Assemblée nationale
+<!-- /tableau -->
 
 Depuis la fin de la précédente législature, les réserves ont augmenté de près de 28 M€ soit 10,6 %.
 
@@ -1032,19 +1018,17 @@ Les principaux chantiers de 2020 se sont partagés entre construction pour 7,1 
 <!-- p. 36 -->
 <!-- entete-page: 36 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
-## Évolution des dépenses constatées du Sénat
-
 <!-- tableau id=p036-t126 pages=36 -->
-Évolution des dépenses constatées du Sénat
+- **Titre** : Évolution des dépenses constatées du Sénat
 
 | (en M€) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 4,2 | 5,7 | 11,2 | 17,0 | 7,9 | 24,4 | 19,6 | 18,4 | 14,4 |
 | Fonctionnement | 326,4 | 321,7 | 320,8 | 316,4 | 317,0 | 320,7 | 308,2 | 315,2 | 318,2 |
 | Total des dépenses | 330,6 | 327,4 | 332,1 | 333,4 | 324,9 | 345,1 | 327,8 | 333,6 | 332,7 |
-<!-- /tableau -->
 
-Source : Sénat, présentation Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, présentation Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 L’écart entre budget et exécution est de 7,52 % en 2020 (27,1 M€ de sous-exécution par rapport au budget réparti[4]). Cette moindre consommation des crédits budgétés est plus importante qu’en 2019 (- 5,7 %), 2018 (- 6,6 %) et 2017 (- 5,1 %). La sous-exécution marquée observée depuis 2017 tient notamment aux décalages d’exécution du programme complexe de travaux d’investissement. Cet effet a été amplifié en 2020 par l’impact de la crise sanitaire. Les crédits d’investissement du budget réparti 2020 étaient de 27,6 M€, pour une exécution de 14,4 M€, ce qui correspond à un écart de 13,2 M€. Sur cet écart, 6 M€, soit près de la moitié, sont directement imputables à la crise sanitaire.
 
@@ -1163,10 +1147,8 @@ Outre les indemnités versées aux sénateurs, ces dépenses au titre des 348 s�
 <!-- p. 41 -->
 <!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 41 -->
 
-## Dépenses liées au mandat parlementaire
-
 <!-- tableau id=p041-t126 pages=41 -->
-Dépenses liées au mandat parlementaire
+- **Titre** : Dépenses liées au mandat parlementaire
 
 | En M€ | Budget exécuté 2019 | Budget exécuté 2020 | Budget réparti 2021 | Projet de budget 2022 |
 | --- | --- | --- | --- | --- |
@@ -1174,9 +1156,9 @@ Dépenses liées au mandat parlementaire
 | Charges de sécurité sociale, de prévoyance, de retraite et les accessoires de pensions | 14,3 | 14,2 | 14,9 | 14,7 |
 | Aides à l’exercice du mandat parlementaire | 101,1 | 103,0 | 102,6 | 104,5 |
 | Total | 147,1 | 148,8 | 149,5 | 150,9 |
-<!-- /tableau -->
 
-Source : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 - Les indemnités des sénateurs
 
@@ -1201,17 +1183,15 @@ L’AGAS assure, pour le compte du Sénat, la gestion administrative, salariale 
 <!-- p. 42 -->
 <!-- entete-page: 42 Pouvoirs publics Mission SÉNAT PLF 2022 -->
 
-## Collaborateurs des sénateurs (moyenne annuelle, en personnel physique)
-
 <!-- tableau id=p042-t147 pages=42 -->
-Collaborateurs des sénateurs (moyenne annuelle, en personnel physique)
+- **Titre** : Collaborateurs des sénateurs (moyenne annuelle, en personnel physique)
 
 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | 882 | 875 | 897 | 900 |
-<!-- /tableau -->
 
-Source : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 - L’avance pour frais de mandat Le montant inscrit au titre de l’avance pour frais de mandat au compte 658310 « Frais de mandat des sénateurs » pour 2022, soit 23 551 680 €, est en baisse de 1,5 M€ par rapport au budget initial pour 2021 et de 0,5 M€ par rapport au budget réparti pour 2021, afin de se rapprocher de la consommation habituellement constatée.
 
@@ -1260,17 +1240,15 @@ Les effectifs des personnels payés par le Sénat seraient de 1 114 fin 2022, d
 
 Le total des dépenses de rémunération atteindrait 97,56 M€ (87,74 M€ pour les titulaires et stagiaires et 9,84 M€ pour les contractuels), contre 98,83 M€ dans le budget réparti 2021 (-1,27 %). Sous l’effet du renouvellement des effectifs, la tendance à la baisse globale de la masse indiciaire[12] se poursuit, avec une diminution de 0,52 % dans le budget 2022 (contre -0,80 % dans le budget 2021). La construction du budget n’intègre aucune évolution de la valeur du point d’indice de la fonction publique.
 
-## Agents et contractuels employés par le Sénat (fin d’année)
-
 <!-- tableau id=p043-t414 pages=43 -->
-Agents et contractuels employés par le Sénat (fin d’année)
+- **Titre** : Agents et contractuels employés par le Sénat (fin d’année)
 
 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | 1 108 | 1 105 | 1 122 | 1 114 |
-<!-- /tableau -->
 
-Source : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 - Charges de sécurité sociale et de prévoyance
 
@@ -1330,10 +1308,8 @@ Les produits divers sont marqués par des prévisions budgétaires traditionnell
 <!-- p. 45 -->
 <!-- entete-page: PLF 2022 SÉNAT Pouvoirs publics Mission 45 -->
 
-## Ressources du Sénat (action n° 1)
-
 <!-- tableau id=p045-t140 pages=45 -->
-Ressources du Sénat (action n° 1)
+- **Titre** : Ressources du Sénat (action n° 1)
 
 | Ressources pour missions institutionnelles (en €) | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -1341,9 +1317,9 @@ Ressources du Sénat (action n° 1)
 | Produits divers | 4 885 224 | 4 866 974 | 4 622 459 | 4 973 932 |
 | Prélèvement sur disponibilités | 25 031 394 | 29 248 524 | 20 101 492 | 17 134 896 |
 | Ressources totales | 342 144 318 | 346 343 198 | 336 951 651 | 349 336 528 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat à partir des données du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat à partir des données du Sénat
+<!-- /tableau -->
 
 Le montant annuel de la dotation de l’État de 2012 à 2021, de 327,23 M€, et les produits, ne couvrant que les dépenses de fonctionnement, il est prévu que le financement de l’investissement élevé de 2022 soit financé par une hausse de la dotation de l’État de 15 M€ et un prélèvement sur les disponibilités de 17,13 M€.
 
@@ -1424,10 +1400,8 @@ Il convient de rappeler que la définition du résultat budgétaire utilisée pa
 
 Ainsi, le résultat budgétaire réalisé de 2020 (- 1,4 M€), sur lequel l’impact des investissements était très important (près de 20 M€ par exercice, 15 M€ en 2022 du fait de la crise sanitaire), était différent du résultat comptable pour ce même exercice (+ 7,27 M€) et par construction, il est très probable qu’il en sera de même en 2021 et 2022.
 
-## Passage des données budgétaires au résultat comptable (2018-2020)
-
 <!-- tableau id=p048-t218 pages=48 -->
-Passage des données budgétaires au résultat comptable (2018-2020)
+- **Titre** : Passage des données budgétaires au résultat comptable (2018-2020)
 
 | Arrondis en M€ | Comptes 2018 | Comptes 2019 | Comptes 2020 |
 | --- | --- | --- | --- |
@@ -1442,9 +1416,9 @@ Passage des données budgétaires au résultat comptable (2018-2020)
 | Produits extrabudgétaires (E) | 991 546 | 2 144 839 | 2 264 195 |
 | Charges extrabudgétaires (F) | 9 153 821 | 9 630 989 | 8 081 805 |
 | Résultat comptable (C+D+E-F) | 14 888 317 | 9 873 448 | 7 271 365 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 ## 2. Résultat budgétaire prévu et résultat budgétaire constaté
 
@@ -1456,18 +1430,16 @@ Les disponibilités du Sénat sont inscrites à l’actif du bilan du Sénat « 
 
 Le prélèvement sur disponibilités peut différer entre son montant inscrit au budget et son montant constaté en exécution compte tenu des conditions d’exécution dudit budget (reports dans l’exécution des investissements, économies réalisées sur le budget de fonctionnement).
 
-## Prélèvement sur disponibilités inscrit et exécuté 2016-2020
-
 <!-- tableau id=p048-t686 pages=48 -->
-Prélèvement sur disponibilités inscrit et exécuté 2016-2020
+- **Titre** : Prélèvement sur disponibilités inscrit et exécuté 2016-2020
 
 | Prélèvement sur disponibilité | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Budget initial | 3 407 410 € | 29 299 464 € | 22 239 064 € | 24 975 594 € | 30 662 224 € |
 | › Exécuté | -4 860 558 € | 8 450 764 € | -3 451 331 € | 992 375 € | 1 360 781 € |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 Comme indiqué précédemment, la valeur nette des disponibilités du Sénat en valeur de marché s’élève à 133,2 M€ fin 2020. Le Sénat ne dispose pas d’autres disponibilités. À la clôture 2020, en valeur comptable, les actifs mobilisables s’élèvent à 136,31 M€ (immobilisations financières nettes ou RSI, créances diverses et autres disponibilités) desquels il faut déduire les dettes à court terme (notamment factures non parvenues à la clôture) pour 24,54 M€.
 
@@ -1591,10 +1563,8 @@ Le budget d’investissement s’établit à 530 000 € (intégralement financ
 
 Le tableau suivant récapitule les crédits demandés pour 2022 par l’Assemblée nationale et le Sénat, soit des dotations de l’État inchangées par rapport à celles de l’exercice 2021 pour « La Chaîne parlementaire », et en augmentation pour l’Assemblée nationale et le Sénat, par des majorations de dotations de respectivement 34,6 M€ et 15 M€.
 
-## Les crédits demandés pour 2022 par l’Assemblée nationale et le Sénat
-
 <!-- tableau id=p055-t244 pages=55 -->
-Les crédits demandés pour 2022 par l’Assemblée nationale et le Sénat
+- **Titre** : Les crédits demandés pour 2022 par l’Assemblée nationale et le Sénat
 
 | (en €) | Dotation 2018 | Dotation 2019 | Dotation 2020 | Dotation 2021 | Dotation 2022 | Variation 2021/2022 › en valeur absolue | Variation 2021/2022 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1608,9 +1578,9 @@ Les crédits demandés pour 2022 par l’Assemblée nationale et le Sénat
 | Dotation « La Chaîne parlementaire » | 34 687 162 | 34 289 162 | 34 289 162 | 34 289 162 | 34 289 162 | 0 | 0,0 % |
 | › Action « LCP-AN » | 16 641 162 | 16 641 162 | 16 641 162 | 16 641 162 | 16 641 162 | 0 | 0,0 % |
 | › Action « Public Sénat » | 18 046 000 | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 | 0 | 0,0 % |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat * Dotation versée au 1er juillet 2022, ajustable à la baisse.
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat * Dotation versée au 1er juillet 2022, ajustable à la baisse.
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2022 CONSEIL CONSTITUTIONNEL Pouvoirs publics Mission 57 -->
@@ -1621,10 +1591,8 @@ La dotation budgétaire à prévoir au titre de l’année 2022 dans le projet d
 
 Une dépense exceptionnelle évaluée à 0,9 M€ est à inclure aux fins de déploiement d’ici la fin de l’année 2022 d’un portail de référence de la QPC.
 
-## RÉPARTITION DU BUDGET PRÉVISIONNEL 2022 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p057-t271 pages=57 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2022 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2022 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1660,7 +1628,7 @@ Le budget prévoit les dépenses pour l’élection présidentielle sur le modè
 Les prévisions budgétaires pour l’année 2022 sont supérieures aux sommes allouées pour l’exercice 2021.
 
 <!-- tableau id=p058-t259 pages=58 -->
-La somme demandée est 984 000 € soit une augmentation de 12,9 % par rapport à la dotation 2021, hors prise en compte du solde 2021.
+- **Titre** : La somme demandée est 984 000 € soit une augmentation de 12,9 % par rapport à la dotation 2021, hors prise en compte du solde 2021.
 
 | Dotation demandée (en €) | PLF 2021 | PLF 2022 |
 | --- | --- | --- |

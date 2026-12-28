@@ -37,7 +37,6 @@ errata: []
 # PENSIONS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -455,7 +454,7 @@ Pour faire face aux dépenses du programme 741 « Pensions civiles et militaires
 Au terme de l’exercice considéré, le programme 741 présente un solde d’exécution budgétaire s’établissant à + 331 M€.
 
 <!-- tableau id=p020-t365 pages=20 -->
-L'équilibre d'un CAS s'évalue au niveau du compte selon les termes de l'article 21-II de la LOLF. Le tableau ci-dessous présente le solde cumulé, programme par programme, et pour l'ensemble du CAS.
+- **Titre** : L'équilibre d'un CAS s'évalue au niveau du compte selon les termes de l'article 21-II de la LOLF. Le tableau ci-dessous présente le solde cumulé, programme par programme, et pour l'ensemble du CAS.
 
 |  | Solde cumulé fin 2008 * | Solde 2009 | Solde cumulé fin 2009 * |
 | --- | --- | --- | --- |
@@ -464,7 +463,7 @@ L'équilibre d'un CAS s'évalue au niveau du compte selon les termes de l'articl
 | P 743 | 36 426 108 | - 3 251 466 | 33 174 642 |
 | Ensemble | 800 665 846 | 345 537 706 | 1 146 203 552 |
 
-* calculé avec les montants affichés dans les RAP. Les montants strictement comptables repris en loi de règlement diffèrent, au plus, d’une cinquantaine d'euros, du fait des arrondis.
+- **Note** : * calculé avec les montants affichés dans les RAP. Les montants strictement comptables repris en loi de règlement diffèrent, au plus, d’une cinquantaine d'euros, du fait des arrondis.
 <!-- /tableau -->
 
 ### Dépenses de l’exercice
@@ -550,10 +549,8 @@ Concernant les dépenses, la création du Service des retraites de l'État en ao
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -570,10 +567,8 @@ Concernant les dépenses, la création du Service des retraites de l'État en ao
 | Total des AE consommées |  |  | 44 936 883 419 | 132 934 | 44 937 016 353 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t490 pages=23 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -595,10 +590,8 @@ Concernant les dépenses, la création du Service des retraites de l'État en ao
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -612,10 +605,8 @@ Concernant les dépenses, la création du Service des retraites de l'État en ao
 | Total des AE consommées |  |  | 43 335 338 350 | 208 428 |  | 43 335 546 778 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t452 pages=24 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -632,10 +623,8 @@ Concernant les dépenses, la création du Service des retraites de l'État en ao
 <!-- p. 25 -->
 <!-- entete-page: PLR 2009 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité CRÉDITS DU PROGRAMME Programme n° 741 25 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2008 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées en 2009 (*) | Crédits de paiement › Consommés en 2008 (*) | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés en 2009 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -657,20 +646,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p026-t274 pages=26 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2009 | 103 671 651 | 291 572 | 103 671 651 | 291 572 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t369 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,10 +667,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p027-t236 pages=27 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -794,7 +777,7 @@ ACTION n° 03 : Allocations temporaires d’invalidité
 ### INDICATEUR 1.1 : Coût unitaire d’une primo-liquidation
 
 <!-- tableau id=p031-t262 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -820,7 +803,7 @@ La différence entre la valeur affichée dans le PAP 2009 (655 €) et le réali
 ### INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres
 
 <!-- tableau id=p031-t726 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,7 +821,7 @@ Cet indicateur est établi sur la base des seuls départs en retraite pour raiso
 ### INDICATEUR 2.2 : Durée moyenne de cotisation
 
 <!-- tableau id=p032-t226 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -853,7 +836,7 @@ L’indicateur est établi sur les mêmes bases de calcul et le même modèle de
 ### INDICATEUR 2.3 : Part des agents concernés par la décote et par la surcote
 
 <!-- tableau id=p032-t407 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -874,10 +857,8 @@ L'âge moyen à la radiation des cadres liquidant pour ancienneté augmente de p
 <!-- p. 33 -->
 <!-- entete-page: PLR 2009 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 33 -->
 
-### Âge moyen de radiation des cadres de 2004 à 2009 pour les hommes et les femmes, les actifs et les sédentaires
-
 <!-- tableau id=p033-t290 pages=33 -->
-Âge moyen de radiation des cadres de 2004 à 2009 pour les hommes et les femmes, les actifs et les sédentaires
+- **Titre** : Âge moyen de radiation des cadres de 2004 à 2009 pour les hommes et les femmes, les actifs et les sédentaires
 
 |  |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -890,28 +871,26 @@ L'âge moyen à la radiation des cadres liquidant pour ancienneté augmente de p
 | › ensemble | hommes | 58,24 | 58,29 | 58,61 | 58,75 | 58,95 | 59,29 |
 | › | femmes | 59,13 | 59,19 | 59,43 | 59,64 | 59,85 | 60,11 |
 |  | ensemble | 58,67 | 58,72 | 59,01 | 59,19 | 59,39 | 59,70 |
-<!-- /tableau -->
 
-Source : MBCpFp – Service des Retraites de l'État, bases des pensions 2004 à 2009 (provisoire pour 2009). Champ : flux de nouveaux retraités civils ayants droit entrés en paiement en 2004 à 2009 ayant liquidé leur pension pour ancienneté. Militaires
+- **Source** : MBCpFp – Service des Retraites de l'État, bases des pensions 2004 à 2009 (provisoire pour 2009). Champ : flux de nouveaux retraités civils ayants droit entrés en paiement en 2004 à 2009 ayant liquidé leur pension pour ancienneté. Militaires
+<!-- /tableau -->
 
 L’âge moyen de radiation des cadres des militaires a augmenté nettement en 2009 (+ 8 mois) après une stagnation en 2008. Pour l’analyse, il convient de prendre en compte à la fois les effets de la réforme des retraites et ceux liés à la réforme de leur statut ayant pris effet au 1er juillet 2005 qui a introduit notamment un recul des limites d'âge. Pour le moment, l'impact de ces réformes n'est pas aisé à percevoir. De plus, les départs à la retraite des militaires sont largement déterminés par des facteurs propres à la politique de gestion des personnels militaires. Ainsi, les plans qui sont intervenus et les mesures d'incitation au départ qui les accompagnaient ont entraîné un fort volume de départs enregistrés annuellement entre 1996 et 2002 (de l’ordre de 13 000 départs notamment en 2000, 2001 et 2002). Puis, jusqu'en 2006, le nombre de mises à la retraite diminue régulièrement, par simple contrecoup du mouvement d'accélération qui a précédé. Le nombre de pensions militaires d’ayants-droit entrées en paiement repart ensuite fortement à la hausse (+ 11 % en 2007, puis +15 % en 2008). En 2009, le nombre de pensions se maintient au-dessus de 12 000 entrées en paiement annuelles. L’article 95 du statut général des militaires du 24 mars 2005 a modifié les modalités de mise à la retraite pour invalidité (article L. 6 du code des pensions civiles et militaires de retraite). Dorénavant, le droit à pension est ouvert sans condition de durée et pour tous les militaires officiers et non officiers radiés des cadres par suite d’infirmités alors qu’antérieurement seuls les officiers et les militaires non officiers possédant le statut de militaire de carrière pouvaient prétendre au bénéfice d’une telle pension. Cette mesure s’est traduite par un accroissement du flux des pensionnés militaires n’ayant pas atteint 15 ans de services et qui, pour l’essentiel, ont des âges de radiation moyens très inférieurs aux autres militaires. De ce fait, en 2006, l'âge de départ moyen et les durées moyennes de services et bonifications sont nettement inférieurs à ceux observés en 2005 puis il progresse légèrement par la suite. En 2007 et 2008, la progression de l'âge moyen à la radiation des cadres a été peu perceptible ; en revanche l'année 2009 a connu une forte accélération de l’âge à la radiation des cadres des liquidant pour ancienneté, avec près de 8 mois de report supplémentaire par rapport à 2008 (contre moins d’un mois entre 2007 et 2008). Cette progression est beaucoup plus importante chez les non-officiers (+ 9,2 mois) que chez les officiers (+ 0,7 mois). Elle se répercute nettement sur l’ensemble des militaires puisque les non officiers représentent près de 87 % des nouveaux pensionnés militaires.
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
-### Age moyen à la radiation des cadres pour les militaires officiers et non officiers
-
 <!-- tableau id=p034-t136 pages=34 -->
-Age moyen à la radiation des cadres pour les militaires officiers et non officiers
+- **Titre** : Age moyen à la radiation des cadres pour les militaires officiers et non officiers
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | officiers | 50,50 | 50,67 | 49,83 | 50,33 | 50,50 | 50,58 |
 | non officiers | 44,92 | 45,17 | 44,42 | 44,67 | 44,75 | 45,50 |
 | tous militaires | 45,67 | 45,92 | 45,22 | 45,46 | 45,50* | 46,17 |
-<!-- /tableau -->
 
-Source : MBCpFp – Service des Retraites de l'État, bases des pensions 2004 à 2009 (provisoire pour 2009). Champ : nouveaux retraités militaires ayants droit entrés en paiement en 2004 à 2009 ayant liquidé leur pension pour ancienneté (hors soldes de réserve). * : le chiffre présenté dans le RAP 2008 était provisoire. Le passage à la base définitive a réduit cet âge de 0,01.
+- **Source** : MBCpFp – Service des Retraites de l'État, bases des pensions 2004 à 2009 (provisoire pour 2009). Champ : nouveaux retraités militaires ayants droit entrés en paiement en 2004 à 2009 ayant liquidé leur pension pour ancienneté (hors soldes de réserve). * : le chiffre présenté dans le RAP 2008 était provisoire. Le passage à la base définitive a réduit cet âge de 0,01.
+<!-- /tableau -->
 
 Hors modification de l’article L. 6 du code des pensions civiles et militaires de retraite et politique particulière de la gestion des ressources humaines du ministère de la défense, l’augmentation des âges à la radiation des cadres trouve une partie de son explication dans l’augmentation des limites d’âges introduites par l’ordonnance 2007-465 (qui a abrogé certains articles du statut général des militaires de 2005). Ces nouvelles limites d’âges, entrées en vigueur au 1er juillet 2005, étant supérieures pour la majorité d’entre elles à celles découlant de la loi n° 72-662 du 13 juillet 1972, l’âge à la radiation des cadres devrait en être rehaussé. Les premiers effets de la réforme des retraites sur les départs des militaires devraient globalement être modérés, compte tenu du rythme de montée en charge. Dans le flux 2004, près de 90 % des militaires liquidant pour ancienneté conservaient une durée de référence de 150 trimestres. Cette proportion est depuis en constante diminution : 81 % pour le flux 2005, 73 % pour le flux 2006, 68 % pour le flux 2007, 64 % pour le flux 2008 et se stabilise à 63 % pour le flux 2009. Il faut noter également que les militaires ne bénéficient pas du dispositif de la surcote.
 
@@ -940,9 +919,9 @@ Après avoir légèrement baissé entre 2007 et 2008, la durée moyenne retenue 
 | officiers | 151,08 | 153,92 | 154,84 | 154,15 |
 | non officiers | 127,89 | 128,72 | 128,39 | 130,56 |
 | tous militaires | 131,19 | 132,28 | 131,96 | 133,69 |
-<!-- /tableau -->
 
-Source : MBCpFp – Service des Retraites de l'État, bases des pensions 2006 à 2009 (provisoire pour 2009). Champ : nouveaux retraités militaires ayants droit entrés en paiement en 2006 à 2009 ayant liquidé leur pension pour ancienneté (hors soldes de réserve).
+- **Source** : MBCpFp – Service des Retraites de l'État, bases des pensions 2006 à 2009 (provisoire pour 2009). Champ : nouveaux retraités militaires ayants droit entrés en paiement en 2006 à 2009 ayant liquidé leur pension pour ancienneté (hors soldes de réserve).
+<!-- /tableau -->
 
 ### Indicateur 2.3
 
@@ -970,7 +949,7 @@ En 2009, 17 % des nouveaux retraités civils voient leur pension réduite par la
 ### INDICATEUR 3.1 : Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution
 
 <!-- tableau id=p036-t221 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -996,10 +975,8 @@ Ainsi, le niveau élevé de l’indicateur d’écart entre prévision LFI et ex
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p037-t221 pages=37 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1017,7 +994,7 @@ Ainsi, le niveau élevé de l’indicateur d’écart entre prévision LFI et ex
 <!-- /tableau -->
 
 <!-- tableau id=p037-t447 pages=37 -->
-(*) hors FDC et ADP pour les montants de la LFI
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -1028,10 +1005,8 @@ Ainsi, le niveau élevé de l’indicateur d’écart entre prévision LFI et ex
 <!-- p. 38 -->
 <!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t184 pages=38 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1061,9 +1036,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 0 |
 | AE reportées sur 2010 |  | 848 546 600 |
 | CP reportés sur 2010 |  | 848 552 149 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
@@ -1072,10 +1047,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p039-t204 pages=39 -->
-ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,7 +1067,7 @@ D'abord, la revalorisation des pensions au titre de l'article L. 16 était prév
 De plus, les prévisions d'effectifs pour 2008 comme pour 2009 retenues au moment de l'élaboration du projet de loi de finances étaient trop élevées. En 2009, il n'y a eu que 68 000 nouvelles pensions alors que 84 000 étaient anticipées à l'été 2008 avec le modèle PACO, tenant compte des effets de la démographie. Des changements importants de comportements expliquent en grande partie cette baisse. Elle a un impact majeur sur la dépense, évalué à 172 M€. L'erreur sur les effectifs 2008 a un impact de l'ordre de 100 M€, avec des écarts sur les effectifs bien moindres que pour 2009.
 
 <!-- tableau id=p039-t594 pages=39 -->
-Par ailleurs, le nombre de décès d'ayants-droit et d'ayants cause a été sous-estimé pour 2008, ce qui est moins le cas pour 2009.
+- **Titre** : Par ailleurs, le nombre de décès d'ayants-droit et d'ayants cause a été sous-estimé pour 2008, ce qui est moins le cas pour 2009.
 
 |  | PAP 2009 | Évaluation pour la LFI | RAP 2009 | Écart entre la LFI et l'exécuté |
 | --- | --- | --- | --- | --- |
@@ -1114,10 +1087,8 @@ Par ailleurs, le nombre de décès d'ayants-droit et d'ayants cause a été sous
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t193 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1126,10 +1097,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Il s'agit des dépenses d'intérêts moratoires ordonnancées par le Service des retraites de l'État après jugement des recours contentieux déposés contre l'État et des condamnations prononcées. Certaines reconstitutions de carrière peuvent représenter des montants relativement importants. Les centres régionaux des pensions règlent également des dépenses d'intérêts moratoires suite à demande gracieuse des pensionnés. La part relative aux dépenses après recours contentieux représente  67 % pour les civils et 16 % pour les militaires.
 
-### ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p040-t415 pages=40 -->
-ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
+- **Titre** : ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1144,7 +1113,7 @@ Les considérations de méthode sont identiques en ce qui concerne les dépenses
 Les effectifs de nouveaux retraités militaires ayant été légèrement sous-estimés en prévision, la dépense est majorée en exécution de ce fait.
 
 <!-- tableau id=p040-t635 pages=40 -->
-Comme pour les civils, la prévision d'effectifs de sortants militaires était un peu sous-estimée, ce qui minore la dépense.
+- **Titre** : Comme pour les civils, la prévision d'effectifs de sortants militaires était un peu sous-estimée, ce qui minore la dépense.
 
 |  | PAP 2009 | Évaluation pour la LFI | RAP 2009 | Écart entre la LFI et l'exécuté |
 | --- | --- | --- | --- | --- |
@@ -1164,20 +1133,16 @@ Comme pour les civils, la prévision d'effectifs de sortants militaires était u
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t193 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 70 000 | 28 687 | 70 000 | 28 687 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Allocations temporaires d’invalidité
-
 <!-- tableau id=p041-t350 pages=41 -->
-ACTION n° 03 : Allocations temporaires d’invalidité
+- **Titre** : ACTION n° 03 : Allocations temporaires d’invalidité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1256,10 +1221,8 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t254 pages=45 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1279,10 +1242,8 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 | Total des AE consommées |  |  | 1 777 959 961 | 7 292 441 | 1 785 252 402 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t530 pages=45 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1307,10 +1268,8 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t255 pages=46 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,10 +1286,8 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 | Total des AE consommées |  |  | 1 757 165 174 | 8 448 391 |  | 1 765 613 565 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t493 pages=46 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,10 +1307,8 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- p. 47 -->
 <!-- entete-page: PLR 2009 Ouvriers des établissements industriels de l’État CRÉDITS DU PROGRAMME Programme n° 742 47 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p047-t236 pages=47 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2008 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées en 2009 (*) | Crédits de paiement › Consommés en 2008 (*) | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés en 2009 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1375,20 +1330,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p048-t274 pages=48 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2009 | 19 689 575 | 290 285 | 19 689 575 | 290 285 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p048-t369 pages=48 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1400,10 +1351,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p049-t236 pages=49 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1476,7 +1425,7 @@ ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établisseme
 ### INDICATEUR 1.1 : Âge moyen de la radiation des cadres
 
 <!-- tableau id=p051-t262 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1490,7 +1439,7 @@ Précisions méthodologiques : l’indicateur est calculé à partir des départ
 ### INDICATEUR 1.2 : Durée moyenne de cotisation
 
 <!-- tableau id=p051-t437 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1513,7 +1462,7 @@ L’indicateur 1.2 présente un résultat supérieur à la prévision et conform
 ### INDICATEUR 2.1 : Coût du contrôle d’une liquidation
 
 <!-- tableau id=p052-t209 pages=52 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1527,7 +1476,7 @@ Précisions méthodologiques : les premières opérations de liquidation des pen
 ### INDICATEUR 2.2 : Rapport entre la rémunération versée par l’État et le montant des prestations servies
 
 <!-- tableau id=p052-t438 pages=52 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,7 +1505,7 @@ La forte baisse des frais de gestion s’explique notamment  par la prise en com
 ### INDICATEUR 3.1 : Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p053-t227 pages=53 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision mi 2009 | 2009 Réalisation | 2010 Cible PAP 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1574,10 +1523,8 @@ Malgré une amélioration du taux de récupération des indus et trop versés en
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p054-t221 pages=54 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1598,7 +1545,7 @@ Malgré une amélioration du taux de récupération des indus et trop versés en
 <!-- /tableau -->
 
 <!-- tableau id=p054-t538 pages=54 -->
-(*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -1636,10 +1583,8 @@ Les crédits consommés au titre de cette action correspondent aux dépenses des
 <!-- p. 56 -->
 <!-- entete-page: 56 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t180 pages=56 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1664,9 +1609,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | CP consommés en 2009 sur engagements antérieurs à 2009 (5) = (7) - (6) | CP consommés en 2009 sur engagements 2009 (6) | Total des CP consommés en 2009 (7) |
 | --- | --- | --- |
 | 0 0 | 1 785 252 402 7 292 441 | 1 785 252 402 7 292 441 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
@@ -1675,10 +1620,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prestations vieillesse et invalidité
-
 <!-- tableau id=p057-t204 pages=57 -->
-ACTION n° 01 : Prestations vieillesse et invalidité
+- **Titre** : ACTION n° 01 : Prestations vieillesse et invalidité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,10 +1633,8 @@ ACTION n° 01 : Prestations vieillesse et invalidité
 
 Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la justification des crédits consommés s’y rapportant est développée plus haut, sous la rubrique « Éléments transversaux au programme ».
 
-### ACTION n° 02 : Cessations anticipées d’activité
-
 <!-- tableau id=p057-t411 pages=57 -->
-ACTION n° 02 : Cessations anticipées d’activité
+- **Titre** : ACTION n° 02 : Cessations anticipées d’activité
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1703,10 +1644,8 @@ ACTION n° 02 : Cessations anticipées d’activité
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### ACTION n° 03 : Autres dépenses spécifiques
-
 <!-- tableau id=p057-t574 pages=57 -->
-ACTION n° 03 : Autres dépenses spécifiques
+- **Titre** : ACTION n° 03 : Autres dépenses spécifiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 |  | Prévision LFI › Autres titres | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1714,10 +1653,8 @@ ACTION n° 03 : Autres dépenses spécifiques
 | Crédits de paiement 800 000 ÉLÉMENTS DE LA DÉPENSE PAR NATURE |  |  |  | 30 000 | 830 000 | 968 397 | 13 785 | 982 182 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t720 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1727,10 +1664,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 58 -->
 <!-- entete-page: 58 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
-### ACTION n° 04 : Gestion du régime
-
 <!-- tableau id=p058-t173 pages=58 -->
-ACTION n° 04 : Gestion du régime
+- **Titre** : ACTION n° 04 : Gestion du régime
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1740,20 +1675,16 @@ ACTION n° 04 : Gestion du régime
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t323 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 8 017 000 | 7 278 656 | 8 017 000 | 7 278 656 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
-
 <!-- tableau id=p058-t468 pages=58 -->
-ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
+- **Titre** : ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1761,10 +1692,8 @@ ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établisseme
 | Crédits de paiement | 53 000 000 | 700 000 | 53 700 000 | 55 023 151 | 0 | 55 023 151 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t574 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1797,10 +1726,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t254 pages=62 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1828,10 +1755,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 63 -->
 <!-- entete-page: PLR 2009 Pensions militaires d’invalidité et des victimes de guerre et autres pensions CRÉDITS DU PROGRAMME Programme n° 743 63 -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t254 pages=63 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1861,10 +1786,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1886,10 +1809,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Total des AE consommées |  |  | 14 385 990 | 1 659 670 | 2 735 507 184 |  | 2 751 552 844 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t539 pages=64 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1914,10 +1835,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 65 -->
 <!-- entete-page: PLR 2009 Pensions militaires d’invalidité et des victimes de guerre et autres pensions CRÉDITS DU PROGRAMME Programme n° 743 65 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p065-t236 pages=65 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2008 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées en 2009 (*) | Crédits de paiement › Consommés en 2008 (*) | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés en 2009 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1942,30 +1861,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p066-t274 pages=66 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2009 | 114 010 | 77 261 711 | 114 010 | 77 447 543 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p066-t369 pages=66 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/12/2009 | 300 000 |  | 300 000 |  |  | 300 000 |  | 300 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p066-t465 pages=66 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1977,10 +1890,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p067-t236 pages=67 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2075,10 +1986,8 @@ ACTION n° 07 : Pensions de l’ORTF
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p070-t221 pages=70 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2104,7 +2013,7 @@ ACTION n° 07 : Pensions de l’ORTF
 <!-- /tableau -->
 
 <!-- tableau id=p070-t531 pages=70 -->
-(*) hors FDC et ADP pour les montants de la LFI
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -2114,10 +2023,8 @@ ACTION n° 07 : Pensions de l’ORTF
 <!-- p. 71 -->
 <!-- entete-page: PLR 2009 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 71 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p071-t184 pages=71 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2147,9 +2054,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 208 466 |
 | AE reportées sur 2010 |  | 33 187 972 |
 | CP reportés sur 2010 |  | 33 187 972 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
@@ -2158,10 +2065,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Reconnaissance de la Nation
-
 <!-- tableau id=p072-t204 pages=72 -->
-ACTION n° 01 : Reconnaissance de la Nation
+- **Titre** : ACTION n° 01 : Reconnaissance de la Nation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2171,10 +2076,8 @@ ACTION n° 01 : Reconnaissance de la Nation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p072-t353 pages=72 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2183,10 +2086,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits consommés sur le titre 3 : « Dépenses de fonctionnement » correspondent à des dépenses d'intérêts moratoires réglées par les centres régionaux des pensions (CRP) de la DGFiP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p072-t498 pages=72 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2208,10 +2109,8 @@ La justification des crédits consommés afférents à cette action est dévelop
 <!-- p. 73 -->
 <!-- entete-page: PLR 2009 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
-### ACTION n° 02 : Réparation
-
 <!-- tableau id=p073-t147 pages=73 -->
-ACTION n° 02 : Réparation
+- **Titre** : ACTION n° 02 : Réparation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2221,10 +2120,8 @@ ACTION n° 02 : Réparation
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p073-t297 pages=73 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2233,10 +2130,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits consommés sur le titre 3 : « Dépenses de fonctionnement » correspondent à des dépenses d'intérêts moratoires réglées par les centres régionaux des pensions (CRP) de la DGFiP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t438 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2249,10 +2144,8 @@ Pour 2009, ces dépenses représentent 69,21 % des dépenses totales du programm
 
 La justification des crédits consommés afférents à cette action est développée dans le rapport annuel de performance du programme du budget général 169 : « Mémoire, reconnaissance et réparation en faveur du monde combattant », relevant de la mission « Anciens combattants, mémoire et liens avec la nation », à l'action 01, sous-action 10.
 
-### ACTION n° 03 : Pensions d’Alsace-Lorraine
-
 <!-- tableau id=p073-t688 pages=73 -->
-ACTION n° 03 : Pensions d’Alsace-Lorraine
+- **Titre** : ACTION n° 03 : Pensions d’Alsace-Lorraine
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2273,10 +2166,8 @@ Les crédits ouverts en titre 2 en 2009 et les reports 2008 n'ont pas été suff
 
 Les crédits inscrits à cette action sont retracés au programme 216 : « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État ».
 
-### ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
-
 <!-- tableau id=p074-t371 pages=74 -->
-ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
+- **Titre** : ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2286,20 +2177,16 @@ ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p074-t521 pages=74 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | -3 187 |  | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t617 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2323,10 +2210,8 @@ Enfin, le montant négatif de consommation d'AE qui apparaît sur le titre 3 ré
 
 La justification des crédits consommés afférents à cette action est développée dans le rapport annuel de performance du programme n° 177 du budget général : « Prévention de l'exclusion et insertion des personnes vulnérables » de la mission ministérielle « Ville et logement ».
 
-### ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
-
 <!-- tableau id=p075-t430 pages=75 -->
-ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
+- **Titre** : ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2336,10 +2221,8 @@ ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p075-t580 pages=75 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2348,10 +2231,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses correspondent aux frais de gestion du régime. Prévues en titre 6 en loi de finances initiale, elles ont été correctement imputées en titre 3 lors de la réintégration, conformément à l'objet de la dépense afin de respecter les principes de sincérité comptable.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t736 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2365,10 +2246,8 @@ Ces dépenses correspondent strictement aux pensions des anciens agents du chemi
 
 Les crédits inscrits à cette action sont également retracés au programme du budget général n° 198 : « Régimes sociaux et de retraite des transports terrestres », relevant de la mission interministérielle « Régimes sociaux et de retraite ». La justification des crédits consommés relatifs à la présente action est développée au sein de ce programme du budget général.
 
-### ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
-
 <!-- tableau id=p076-t280 pages=76 -->
-ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
+- **Titre** : ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,10 +2257,8 @@ ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense p
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t430 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2390,10 +2267,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces dépenses correspondent aux frais de gestion du régime. Prévues en titre 6 en loi de finances initiale, elles ont été correctement imputées en titre 3 lors de la réintégration, conformément à l'objet de la dépense afin de respecter les principes de sincérité comptable.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t586 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2409,10 +2284,8 @@ Les crédits inscrits à cette action sont également retracés au programme du 
 <!-- p. 77 -->
 <!-- entete-page: PLR 2009 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 77 -->
 
-### ACTION n° 07 : Pensions de l’ORTF
-
 <!-- tableau id=p077-t147 pages=77 -->
-ACTION n° 07 : Pensions de l’ORTF
+- **Titre** : ACTION n° 07 : Pensions de l’ORTF
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2422,10 +2295,8 @@ ACTION n° 07 : Pensions de l’ORTF
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p077-t297 pages=77 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2436,10 +2307,8 @@ Ces dépenses correspondent aux frais de gestion de l'APC qui liquide et paie po
 
 Les crédits nécessaires sont portés par le programme 195 : « Régime de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t495 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

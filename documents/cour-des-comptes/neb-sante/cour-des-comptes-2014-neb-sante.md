@@ -42,10 +42,8 @@ errata: []
 
 ### Programme 204 – Prévention, sécurité sanitaire et offre de soins
 
-### Programme 183 – Protection maladie
-
 <!-- tableau id=p002-t335 pages=2 -->
-Programme 183 – Protection maladie
+- **Titre** : Programme 183 – Protection maladie
 
 |  | LFI | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -221,10 +219,8 @@ Les crédits du programme 204 se sont trouvés quelque peu diminués à la suite
 <!-- p. 11 -->
 <!-- entete-page: MISSION SANTE 11 -->
 
-###### Tableau n° 1 : De la programmation à l’exécution en 201418
-
 <!-- tableau id=p011-t227 pages=11 -->
-Tableau n° 1 : De la programmation à l’exécution en 201418
+- **Titre** : Tableau n° 1 : De la programmation à l’exécution en 201418
 
 | En € | Programme 204 › AE | Programme 204 › CP | Programme 183 › AE | Programme 183 › CP | Mission santé › AE | Mission santé › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -241,18 +237,16 @@ Tableau n° 1 : De la programmation à l’exécution en 201418
 | Total des crédits disponibles | 631 465 910 | 632 713 733 | 760 000 000 | 760 000 000 | 1 391 465 910 | 1 392 713 733 |
 | Crédits consommés | 630 769 247 | 629 973 340 | 759 902 939 | 759 902 939 | 1 390 672 186 | 1 389 876 279 |
 | Taux d'exécution | 99,89% | 99,57% | 99,99% | 99,99% | 99,94% | 99,80% |
-<!-- /tableau -->
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
+<!-- /tableau -->
 
 Par la suite, l’enveloppe de crédits initiale a été quasi-exclusivement modifiée par les lois de finances rectificatives (LFR), celle du 8 août qui a procédé à une annulation de crédits de 47,9 M€ sur le programme 204, puis celle du 29 décembre 2014 qui a simultanément annulé de nouveau des crédits sur le programme 204 (11,3 M€) et augmenté de 155,1 M€ ceux du programme 183.
 
 Hormis ces LFR, seul un arrêté de report de crédits du 27 mars 2014 a impacté le programme 204, à hauteur de 30 000 € en AE et de 1 2660 704 € en CP. La mission Santé n’a été concernée par aucun virement ni transfert de crédits.
 
-###### Tableau n° 2 : Programmation et exécution comparée 2013-2014
-
 <!-- tableau id=p011-t549 pages=11 -->
-Tableau n° 2 : Programmation et exécution comparée 2013-2014
+- **Titre** : Tableau n° 2 : Programmation et exécution comparée 2013-2014
 
 | Crédits de paiement (CP) en € | Programme 204 › 2013 | Programme 204 › 2014 | Programme 183 › 2013 | Programme 183 › 2014 | Mission Santé › 2013 | Mission Santé › 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -262,9 +256,9 @@ Tableau n° 2 : Programmation et exécution comparée 2013-2014
 | Total mouvements | 2 431 332 | 1 260 704 |  |  | 2 431 332 | 1 260 704 |
 | Crédits disponibles (a) | 637 496 317 | 632 713 733 | 744 000 000 | 760 000 000 | 1 381 496 317 | 1 392 713 733 |
 | Crédits consommés | 635 004 396 | 629 973 340 | 743 980 404 | 759 902 939 | 1 378 984 801 | 1 389 876 279 |
-<!-- /tableau -->
 
-Source : Cour d’après données du ministère 17 Il faut noter que le programme 183 a aussi été concerné, à hauteur de 100 000 €. 18 Ce tableau n’intègre pas les incidences financières des retraits d’AE sur exercices antérieurs dans la consommation des AE, ainsi artificiellement minorée de 815 056 € (consommation réelle 2014 = 631 584 303 €).
+- **Source** : Cour d’après données du ministère 17 Il faut noter que le programme 183 a aussi été concerné, à hauteur de 100 000 €. 18 Ce tableau n’intègre pas les incidences financières des retraits d’AE sur exercices antérieurs dans la consommation des AE, ainsi artificiellement minorée de 815 056 € (consommation réelle 2014 = 631 584 303 €).
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -357,19 +351,17 @@ Le PLF 2014 fixe le taux de mise en réserve à 0,5% des crédits ouverts sur le
 
 Dans le cas du programme 204, le taux de 7% a été appliqué à l’ensemble des crédits, à l’exception de la partie des subventions pour charges de service public versée aux opérateurs pour couvrir des dépenses de personnel, pour laquelle il a été convenu d’appliquer le taux de 0,5 %, comme l’indique le tableau qui suit :
 
-###### Tableau n° 3 : Réserve de précaution initiale du programme 204
-
 <!-- tableau id=p016-t385 pages=16 -->
-Tableau n° 3 :   Réserve de précaution initiale du programme 204
+- **Titre** : Tableau n° 3 :   Réserve de précaution initiale du programme 204
 
 |  | AE | CP |
 | --- | --- | --- |
 | Mise en réserve théorique calculée à partir de l’assiette | 48 227 987 € | 48 227 987 € |
 | › Réduction au titre des dépenses de personnel des opérateurs | 9 374 551 € | 9 374 551 € |
 | › Mise en réserve 2014 initiale | 38 853 436 € | 38 853 436 € |
-<!-- /tableau -->
 
-Source : Document de répartition initiale des crédits et des emplois
+- **Source** : Document de répartition initiale des crédits et des emplois
+<!-- /tableau -->
 
 S'agissant  de la ventilation de cette réserve, elle a été répartie sur l'ensemble des dispositifs, à l’exception de l’Agence nationale de sécurité du médicament et des produits de santé (ANSM) : le montant de la mise en réserve appliqué à cette agence a en effet été diminué de 350 000 €, diminution compensée par une augmentation équivalente de la réserve de précaution appliquée à 1'Agence de biomédecine (ABM)27. L’opération n'a eu aucune incidence sur le montant total de la réserve de précaution. On peut noter que le taux de réserve appliqué aux crédits destinés aux ARS est de 7% dans la mesure où le programme 204 ne gère pas leurs crédits de personnel.
 
@@ -393,9 +385,9 @@ L’évolution de la réserve initiale en cours de gestion est résumée dans le
 | Dégel du surgel 2 | -534 056 | 16 781 757 |
 | Annulation d'une partie de la réserve par LFR 29/12 | -11 262 798 | 5 518 959 |
 | Dégel réserve résiduelle | -5 518 959 | 0 |
-<!-- /tableau -->
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
+<!-- /tableau -->
 
 b) Programme 183
 
@@ -405,10 +397,8 @@ S'agissant de  la ventilation  de la réserve de précaution, l'AME « soins urg
 
 L’évolution de la réserve initiale en cours de gestion est résumée dans le tableau suivant :
 
-###### Tableau n° 5 : Gestion de la réserve du programme 183
-
 <!-- tableau id=p017-t523 pages=17 -->
-Tableau n° 5 :  Gestion de la réserve du programme 183
+- **Titre** : Tableau n° 5 :  Gestion de la réserve du programme 183
 
 | Réserve programme 183 | Mouvement | Solde |
 | --- | --- | --- |
@@ -425,10 +415,8 @@ Le programme 204 a bénéficié d’un report, essentiellement en AE, par arrêt
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Mouvements de crédits du programme 20428
-
 <!-- tableau id=p018-t197 pages=18 -->
-Tableau n° 6 : Mouvements de crédits du programme 20428
+- **Titre** : Tableau n° 6 : Mouvements de crédits du programme 20428
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -440,18 +428,16 @@ Tableau n° 6 : Mouvements de crédits du programme 20428
 | Total des crédits disponibles | 631 465 910 | 632 713 733 |
 | Crédits consommés | 630 769 247 | 629 973 340 |
 | Taux d'exécution | 99,89 % | 99,57 % |
-<!-- /tableau -->
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
+<!-- /tableau -->
 
 Pour le programme 183, les projections actualisées ont conduit à solliciter une ouverture de crédits en LFR à hauteur de 155,1 M€ afin de financer la dépense prévisionnelle de l'AME de droit commun alors estimée à 717 M€.
 
 Les crédits disponibles au titre de l'AME de droit commun, d'un montant de 562,1 M€, se décomposaient en effet comme suit : i) la dotation initiale de 518,0 M€29, ii) le dégel de la réserve de précaution de 42,3 M€ sur les dispositifs "AME de droit commun" et "autres AME", iii) le redéploiement des crédits "autres AME" à hauteur de 1,8 M€.
 
-###### Tableau n° 7 : Mouvements de crédits du programme 183
-
 <!-- tableau id=p018-t484 pages=18 -->
-Tableau n° 7 : Mouvements de crédits du programme 183
+- **Titre** : Tableau n° 7 : Mouvements de crédits du programme 183
 
 | CP (en €) | 2014 | 2013 |
 | --- | --- | --- |
@@ -513,10 +499,8 @@ Il faut néanmoins noter la meilleure qualité du calibrage de la LFR -  et la r
 
 La loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017 fixe les plafonds de crédits alloués à la mission Santé en 2013, 2014 et 2015 aux montants suivants, exprimés en milliards d’euros :
 
-###### Tableau n° 8 : Exécution comparée aux plafonds fixés par la LPFP
-
 <!-- tableau id=p020-t541 pages=20 -->
-Tableau n° 8 :  Exécution comparée aux plafonds fixés par la LPFP
+- **Titre** : Tableau n° 8 :  Exécution comparée aux plafonds fixés par la LPFP
 
 | Mission Santé (CP en M€) | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -525,9 +509,9 @@ Tableau n° 8 :  Exécution comparée aux plafonds fixés par la LPFP
 | CP consommés | 1 317 | 1 379 | 1 390 |
 | Insuffisance annuelle « AME de droit commun » vis-à-vis de la CNAMTS | 32,5 | 12,9 | 5,7 |
 | Total (ex post) des besoin de l'année | 1 350 | 1 392 | 1 396 |
-<!-- /tableau -->
 
-Source : Cour d’après loi de programmation des finances publiques
+- **Source** : Cour d’après loi de programmation des finances publiques
+<!-- /tableau -->
 
 [^31]: 31 Partie qu’elle chiffrait à 13,3 M€. 32En 2013, cette insuffisance était de 13 M€.
 
@@ -553,10 +537,8 @@ Depuis 2012, la structure de ces dépenses a été modifiée : les crédits allo
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Dépenses 2014 par titre et catégorie (en CP)
-
 <!-- tableau id=p022-t197 pages=22 -->
-Tableau n° 9 :  Dépenses 2014 par titre et catégorie (en CP)
+- **Titre** : Tableau n° 9 :  Dépenses 2014 par titre et catégorie (en CP)
 
 | CP en € | Catégorie | Programme 204 | Programme 183 | Mission | % |
 | --- | --- | --- | --- | --- | --- |
@@ -574,9 +556,9 @@ Tableau n° 9 :  Dépenses 2014 par titre et catégorie (en CP)
 | › |  |  |  |  | 24,49% |
 |  | Total titre 6 | 340 643 219 | 759 603 088 | 1 100 246 307 | 79,16% |
 | TOTAL MISSION |  | 629 973 340 | 759 902 939 | 1 389 876 279 | 100,00% |
-<!-- /tableau -->
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
+<!-- /tableau -->
 
 En 2014, le titre 6 représente ainsi 79 % des dépenses de l’exercice. Si l’on y ajoute les subventions pour charges de service public versées aux opérateurs (20 %), on constate que les « transferts » représentent la quasi-totalité (98,75 %) de la mission Santé.
 
@@ -595,10 +577,8 @@ L’action « accès à la protection complémentaire » du programme 183 ayant 
 <!-- p. 23 -->
 <!-- entete-page: MISSION SANTE 23 -->
 
-###### Tableau n° 10 : Onze opérateurs36
-
 <!-- tableau id=p023-t233 pages=23 -->
-Tableau n° 10 :  Onze opérateurs36
+- **Titre** : Tableau n° 10 :  Onze opérateurs36
 
 | Sigle | Nom | Statut | Imputation SCSP | Observations |
 | --- | --- | --- | --- | --- |
@@ -613,9 +593,9 @@ Tableau n° 10 :  Onze opérateurs36
 | INCa | Institut national du cancer | GIP | 14-02 |  |
 | INPES | Institut national de prévention et d'éducation pour la santé | EPA | 12-01 | Fusion prévue avec l'EPRUS et l'InVS |
 | InVS | Institut de veille anitaire | EPA | 11-02 | Fusion prévue avec l'EPRUS et l'INPES |
-<!-- /tableau -->
 
-Source : Cour, d’après « Jaune opérateurs »
+- **Source** : Cour, d’après « Jaune opérateurs »
+<!-- /tableau -->
 
 Dix opérateurs bénéficient d’une subvention pour charges de service public, dont l’un (ANSèS) n’a pas pour chef de file le programme 204 mais le programme 206 Sécurité et qualité sanitaires de l’alimentation.
 
@@ -632,10 +612,8 @@ Les PAP et RAP de la mission font état de dix opérateurs pour lesquels le prog
 
 opérateur multi-imputé. Mais les tableaux renseignés par le ministère n’incluent pas le GIP Addictions drogues alcool info service (ADALIS37), subventionné par l’INPES.
 
-###### Tableau n° 11 : Evolution des emplois sous plafond des opérateurs
-
 <!-- tableau id=p024-t246 pages=24 -->
-Tableau n° 11 :  Evolution des emplois sous plafond des opérateurs
+- **Titre** : Tableau n° 11 :  Evolution des emplois sous plafond des opérateurs
 
 | Opérateurs de la mission | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- |
@@ -650,9 +628,9 @@ Tableau n° 11 :  Evolution des emplois sous plafond des opérateurs
 | INPES | 138 | 135 | 129 | 128 |
 | InVS | 408 | 403 | 402 | 402 |
 | Total emplois sous plafond (ETP) | 3855 | 3 819 | 3 797 | 3 789 |
-<!-- /tableau -->
 
-Source : Ministère, PAP et RPA 2013, PAP 2014
+- **Source** : Ministère, PAP et RPA 2013, PAP 2014
+<!-- /tableau -->
 
 Selon le responsable de programme, « les arbitrages finaux [de la programmation 2014], tout en respectant les contraintes budgétaires, ont tenu compte des projections et des prévisions que chaque opérateur a présentées à la DGS lors d’échanges bilatéraux. L’analyse des données de progression et d’évolution par opérateur a permis de définir une répartition du plafond d’emplois à la baisse pour 9 opérateurs sur 1038, d’où une baisse globale du nombre d’emplois sous plafond qui, en LFI 2014, a diminué de 58 ETP et, en exécution 2014, de huit ETP supplémentaires39. Mais, l’exécution 2013 ayant été encore plus contrainte (36 ETP), la diminution constatée entre le réalisé 2013 et le réalisé 2014 est de 30 ETP.
 
@@ -675,10 +653,8 @@ Outre la réserve de précaution, certains opérateurs – en fonction de leurs 
 
 ###### Tableau n° 12 : Subventions pour charges de service public versées
 
-###### aux opérateurs en 2013 et 2014
-
 <!-- tableau id=p025-t500 pages=25 -->
-aux opérateurs en 2013 et 2014
+- **Titre** : aux opérateurs en 2013 et 2014
 
 | Opérateurs de la mission | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- |
@@ -693,9 +669,9 @@ aux opérateurs en 2013 et 2014
 | INPES | 24 200 000 | 12 892 582 | 24 100 000 | 21 195 101 |
 | InVS | 55 600 000 | 54 660 642 | 55 500 000 | 49 469 450 |
 | Total | 330 100 000 | 297 322 062 | 321 740 120 | 272 324 992 |
-<!-- /tableau -->
 
-Source : Ministère, CBCM, PAP et extractions Chorus
+- **Source** : Ministère, CBCM, PAP et extractions Chorus
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -710,16 +686,14 @@ Il faut néanmoins noter que certains opérateurs ont par ailleurs bénéficié 
 
 Le titre 3 est dominé par la catégorie 32, qui regroupe les subventions pour charges de service public versées aux dix opérateurs du programme 204. La catégorie 31, celle des dépenses de fonctionnement, est très réduite, en particulier parce que le programme support 124 dépend d’une autre mission.
 
-###### Tableau n° 13 : Evolution des dépenses de fonctionnement
-
 <!-- tableau id=p026-t455 pages=26 -->
-Tableau n° 13 :  Evolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 13 :  Evolution des dépenses de fonctionnement
 
 | Exec. 2012 Exec. 2013 PLF 2014 Dépenses de fonctionnement | Exec. 2014 |
 | --- | --- |
 | 18 332 558 € 11 569 181 € 23 207 114 € | 17 304 980 € |
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
 <!-- /tableau -->
 
 Le montant du budget de fonctionnement n’apparaît pas dans le PLF ; mais il se calcule en déduisant du titre 3 (345 237 114 €) le cumul des subventions pour charges de service public des opérateurs (322 030 000 €). S’agissant de l’exécution 2014, il faut joindre au montant des dépenses de fonctionnement du programme 204 (17 005 129 €) les 299 851 € qui ont été imputés sur le programme 183.
@@ -764,10 +738,8 @@ Depuis le rapport de l’IGAS de 2010, des mesures ont été prises pour conteni
 
 Compte tenu de cette réforme, les dépenses du programme 183 ont évolué de la façon suivante :
 
-###### Tableau n° 14 : Evolution des dépenses du programme 183
-
 <!-- tableau id=p028-t505 pages=28 -->
-Tableau n° 14 :  Evolution des dépenses du programme 183
+- **Titre** : Tableau n° 14 :  Evolution des dépenses du programme 183
 
 | CP en € | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -782,9 +754,9 @@ Tableau n° 14 :  Evolution des dépenses du programme 183
 | AME soins urgents | 40 000 000 | 40 000 000 | 40 000 000 |
 | AME humanitaire | 1 272 527 | 1 746 625 | 2 707 610 |
 | FIVA | 47 002 618 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
+<!-- /tableau -->
 
 Mais ces chiffres ne correspondent pas à la réalité de la dépense AME, contrainte chaque année par le plafond des crédits disponibles ;
 
@@ -795,18 +767,16 @@ ainsi la dette vis-à-vis de la CNAMTS n’a-t-elle cessé d’augmenter depuis 
 
 ###### Tableau n° 15 : Evolution de la dette de l’Etat vis-à-vis de la
 
-###### CNAMTS
-
 <!-- tableau id=p029-t245 pages=29 -->
-CNAMTS
+- **Titre** : CNAMTS
 
 | Sommes dues par l'Etat à la CNAMTS au titre de l'AME de droit commun (en M€) | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | Insuffisance annuelle | 21,2 | 32,5 | 12,9 | 5,7 |
 | Dette cumulée au 31/12 | 6,2 | 38,7 | 51,7 | 57,3 |
-<!-- /tableau -->
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
+<!-- /tableau -->
 
 Seule l’AME de droit commun donne lieu à la comptabilisation d’une dette ; l’AME soins urgents, pour lesquels l’Etat s’acquitte d’un forfait de 40 M€ quel que soit le niveau des dépenses engagées par la CNAMTS42, n’a pas de système équivalent. En 2014, les dépenses de la CNAMTS à ce titre se sont élevées à 105 188 612,37 € ; leur montant était de 129 M€ en 2013.
 
@@ -869,26 +839,22 @@ Pour compenser la baisse des crédits en provenance du programme 204, les ressou
 
 Les dotations versées au FIR sur le programme 204 ont évolué de la façon suivante :
 
-###### Tableau n° 16 : Evolution des dotations FIR
-
 <!-- tableau id=p032-t228 pages=32 -->
-Tableau n° 16 :  Evolution des dotations FIR
+- **Titre** : Tableau n° 16 :  Evolution des dotations FIR
 
 | Dotation au FIR (en €) | Exec. 2012 | Exec. 2013 | PLF 2014 | Exec. 2014 |
 | --- | --- | --- | --- | --- |
 |  | 173 392 354 € | 137 383 401 € | 130 871 236 € | 121 208 144 € |
-<!-- /tableau -->
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
+<!-- /tableau -->
 
 b) Autres subventions versées aux ARS
 
 En dehors des versements au FIR, le programme 204 a subventionné directement certaines actions des ARS :
 
-###### Tableau n° 17 : Subventions directes aux ARS (ou équivalent)
-
 <!-- tableau id=p032-t354 pages=32 -->
-Tableau n° 17 :  Subventions directes aux ARS (ou équivalent)
+- **Titre** : Tableau n° 17 :  Subventions directes aux ARS (ou équivalent)
 
 | Sous-action | Objet | Subvention | Agences bénéficiaires › Nombre | Agences bénéficiaires › ARS › Aquitaine, Corse, Guadeloupe, Guyane, |
 | --- | --- | --- | --- | --- |
@@ -897,9 +863,9 @@ Tableau n° 17 :  Subventions directes aux ARS (ou équivalent)
 | 19-01 | Formations médicales initiales | 145 637 780 € | 25 | Toutes sauf Corse |
 | 19-08 | Agence de Wallis et Futuna | 28 970 000 € |  | Cas particulier |
 | TOTAL |  | 175 694 204 € |  |  |
-<!-- /tableau -->
 
-Source : Cour, d’après données du ministère
+- **Source** : Cour, d’après données du ministère
+<!-- /tableau -->
 
 On relèvera l’imputation à l’action 18, en principe consacrée au FIR, de subventions versées à l’ARS Guyane (670 000 €) et à l’ARS Guadeloupe (358 614 €) pour la lutte contre le chikungunya47, ainsi qu’à ARS Ile-de-France (50 000€) « dans le cadre du développement de l’outil AGHGOS pour financer un module sur l’éducation thérapeutique48.
 
@@ -974,10 +940,8 @@ Par ailleurs, malgré l’obligation posée par l’article 18 de la loi de prog
 
 36 COUR DES COMPTES
 
-###### Tableau n° 19 : Evolution de l’estimation des dépenses fiscales de la mission Santé
-
 <!-- tableau id=p036-t230 pages=36 -->
-Tableau n° 19 :  Evolution de l’estimation des dépenses fiscales de la mission Santé
+- **Titre** : Tableau n° 19 :  Evolution de l’estimation des dépenses fiscales de la mission Santé
 
 | Programme | N° DF | Mesure | Impôt concerné | Bénéficiaires | 2013 (estim PAP 2013) | 2013 (estim PAP 2014) | 2013 (estim PAP 2015) | 2014 (estim PAP 2014) | 2014 (estim PAP 2015) | 2015 (estim PAP 2015) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -993,9 +957,9 @@ Tableau n° 19 :  Evolution de l’estimation des dépenses fiscales de la missi
 | + | 320132 | Réserve spéciale de solvabilité constituée par les mutuelles à hauteur d'une fraction dégressive de leurs résultats imposables | IS | Entreprises | 225 | 180 | 180 | 120 | 130 | 0 |
 | + | 520401 | Déduction de l'actif successoral des indemnités versées en réparation des dommages corporeles liés à un accident ou à une maladie | Droits timbre | Ménages | nc | nc | nc | nc | nc | nc |
 | Total en M€ |  |  |  |  | 2 892 | 2 440 | 2 507 | 3 327 | 3 393 | 3 267 |
-<!-- /tableau -->
 
-Source : Cour, à partir des PAP 2014 et 2015 + Tomes 2 des VM 2014 et 2015
+- **Source** : Cour, à partir des PAP 2014 et 2015 + Tomes 2 des VM 2014 et 2015
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION SANTE 37 -->
@@ -1086,10 +1050,8 @@ Les indicateurs 1.1 (taux de participation des associations aux instances de san
 
 ###### Tableau n° 20 : Programme 204 - Objectifs, indicateurs, cibles et
 
-###### résultats
-
 <!-- tableau id=p041-t209 pages=41 -->
-résultats
+- **Titre** : résultats
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2012 | Cibles › 2013 | Cibles › 2014 | Résultats › 2012 | Résultats › 2013 | Résultats › 2014 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1108,19 +1070,17 @@ résultats
 | Optimiser le pilotage |  | Qualité de la projection |  |  |  |  |  |  |
 | de l'offre de soins | 8.1 | annuelle réalisée chaque mois par l'ATIH (écart) | [-0,2;0,6] |  |  | [-0,2;0,6] [-0,2;0,6] -[0,14;0,3] [-0,2;0,6] |  | [-0,2;0,6] |
 | Adapter la formation des étudiants en fonctions des besoins de santé | 9.1 | % étudiants en médecine s'orientant vers MG de premier recours. | 50 | 50 | 50 | 46,8 | 50 | 50 |
-<!-- /tableau -->
 
-Source : Ministère b) Programme 183
+- **Source** : Ministère b) Programme 183
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Tableau n° 21 : Programme 183 - Objectifs, indicateurs, cibles et
 
-###### résultats
-
 <!-- tableau id=p042-t234 pages=42 -->
-résultats
+- **Titre** : résultats
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › Cible 2013 › 2012 | Cibles › Cible 2015 › 2013 | Cibles › Cible 2015 › 2014 | Résultats › 2012 | Résultats › 2013 | Résultats › 2014 (P) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,9 +1090,9 @@ résultats
 |  | 2.1 |  |  |  |  |  |  |  |
 | paiement des offres d’indemnisation du |  |  |  |  |  |  |  |  |
 | FIVA | 2.2 |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 Les indicateurs 1.1 (délai moyen d’attribution de l’AME), 1.2 (contrôle des ressources déclarées des bénéficiaires de l’AME) et 2.2 (pourcentage des offres payée dans le délai réglementaire de deux mois) associent chacun un indicateur et un sous-indicateur ; la DSS a choisi de retenir soit l’indicateur (1.1 et 2.2), soit le sous-indicateur (1.2).
 

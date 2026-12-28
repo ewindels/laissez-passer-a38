@@ -36,7 +36,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires.
 ### Novembre 2025
 
 <!-- p. 3 -->
-<!-- pied-page: - 2 - -->
 
 ### SOMMAIRE
 
@@ -70,7 +69,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires.
 
 <!-- p. 4 -->
 <!-- entete-page: 3 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 3 - -->
 
 <!-- sommaire -->
   - 2.2. Des réformes de la fiscalité sur les revenus du capital permettraient de limiter l’optimisation et de rendre plus neutre la fiscalité sur certaines sous-assiettes — p. 35
@@ -100,7 +98,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires.
 
 <!-- p. 5 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 4 -->
-<!-- pied-page: - 4 - -->
 
 ### Synthèse
 
@@ -132,7 +129,6 @@ Par ailleurs, les réformes de la fiscalité du capital de 2013 et 2018 ont mis 
 
 <!-- p. 6 -->
 <!-- entete-page: 5 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 5 - -->
 
 Par ailleurs, en matière de revenus locatifs, les réformes récentes (loi Le Meur de 2024, loi de finances pour 2025) ont apporté des améliorations, mais gagneraient à être complétées par une fusion des régimes de la location meublée et de la location nue, afin de restaurer une neutralité fiscale entre les deux régimes. À cet effet, les rapporteurs suggèrent d’aligner le régime de la location meublée non professionnelle (LMNP) sur le régime des revenus fonciers. Cette mesure générerait un rendement de l’ordre de 0,4 Md€, principalement lié à la suppression de la possibilité, dans le régime LMNP réel, de déduire des charges l’amortissement du bâti.
 
@@ -158,7 +154,6 @@ L’effacement des plus-values latentes lors du décès génère une économie d
 
 <!-- p. 7 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 6 -->
-<!-- pied-page: - 6 - -->
 
 Les rapporteurs constatent en outre que les plans d’épargne retraite bénéficient d’un régime particulièrement avantageux en cas de transmission sans liquidation préalable du plan. En effet, dans ce cas, l’ensemble des sommes disponibles, y compris les plus-values, sont transmises en exonération totale d’impôt sur le revenu et de prélèvements sociaux. Cet état de fait constitut un enjeu supplémentaire d’inefficience économique dans la mesure où il est possible de cumuler à la fois le bénéfice de la déduction des versements du revenu imposable à l’entrée sur le PER, et l’exonération totale d’impôt sur le capital du PER à la sortie en cas de décès, alors même que l’objectif du PER est de servir de réserve d’épargne pour financer les dépenses des retraités et notamment la dépendance. Pour corriger cette situation, les rapporteurs suggèrent d’imposer un âge limite, par exemple, 75 ans, à partir duquel la liquidation du PER deviendrait obligatoire. Cette mesure viserait à empêcher l’utilisation du PER comme outil d’optimisation successorale, tout en conservant son rôle initial de préparation à la retraite.
 
@@ -176,7 +171,6 @@ Le démembrement de propriété constitue un manque à gagner significatif pour 
 
 <!-- p. 8 -->
 <!-- entete-page: 7 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 7 - -->
 
 Indépendamment de son régime fiscal avantageux au titre de l’impôt sur le revenu, l’assurance-vie dispose d’un régime fiscal très favorable à la succession, aux effets économiques indirects et difficilement mesurables. Les rapporteurs estiment que le régime de l’assurance-vie à la succession aurait un coût d’environ 5 Md€ en 2024. Ainsi, il est proposé d’aligner le barème de l’assurance-vie sur celui du droit commun en ligne directe, à partir de la tranche marginale d’imposition à 20 %, tout en maintenant l’abattement de 152 500 € par bénéficiaire. Cette réforme générerait un gain estimé à 1,25 Md€ à comportement inchangé, qui pourrait permettre de financer une réforme paramétrique de baisse des abattements pour le régime de droit commun.
 
@@ -186,7 +180,6 @@ Les propositions formulées dans le présent rapport visent à améliorer l’ef
 
 <!-- p. 9 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 8 -->
-<!-- pied-page: - 8 - -->
 
 ### Liste des propositions
 
@@ -212,7 +205,6 @@ Les propositions formulées dans le présent rapport visent à améliorer l’ef
 
 <!-- p. 10 -->
 <!-- entete-page: 9 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 9 - -->
 
 Le choix d’imposer ou non les plus-values latentes ne semble par ailleurs pas directement corrélé au niveau de DMTG en vigueur dans le pays. S’il apparaît souhaitable, pour des raisons d’équité et d’efficacité économique, de mettre fin à l’exonération d’IR des plus-values latentes lors des transmissions à titre gratuit, il est important de prendre en compte l’impossibilité juridique de faire peser sur l’héritier ou le donataire une imposition liée à une plus-value qu’il n’a pas lui-même réalisée, dans la mesure où celle-ci ne constitue pas un enrichissement propre. Pour contourner cette limite, une solution consisterait à considérer que la plus-value est effectivement constatée au moment de la transmission, et que l’impôt dû sur cette plus-value est calculé comme s’il était supporté par le donateur, à la date de la transmission. Cette option s’inscrit dans l’approche « Transfer-as-realisation basis » telle que décrite par l’OCDE. L’imposition peut alors être transférée au donataire ou à l’héritier, tout en laissant la possibilité d’un report d’imposition, afin de tenir compte des éventuelles contraintes de liquidité. Cette approche a déjà été reconnue comme constitutionnellement recevable, notamment dans le cadre des dispositifs de report existants prévus par l’article 150-0 B ter du CGI, le Conseil constitutionnel ayant validé en 2019 le principe d’un transfert de la charge fiscale dès lors que le montant de la dette est connu et que le donataire peut en tenir compte dans sa décision d’accepter ou non la transmission.
 
@@ -228,7 +220,6 @@ Le choix d’imposer ou non les plus-values latentes ne semble par ailleurs pas 
 
 <!-- p. 11 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 10 -->
-<!-- pied-page: - 10 - -->
 
 ### Introduction
 
@@ -250,7 +241,6 @@ Au-delà de ce panorama, la mission confiée aux rapporteurs oriente leurs trava
 
 <!-- p. 12 -->
 <!-- entete-page: 11 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 11 - -->
 
 -Réaliser une évaluation de l’efficacité économique d’ensemble des prélèvements obligatoires sur le patrimoine des ménages ;
 
@@ -272,7 +262,6 @@ Les rapporteurs tiennent à remercier Pierre Boyer, pour sa relecture et ses con
 
 <!-- p. 13 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 12 -->
-<!-- pied-page: - 12 - -->
 
 # 1. La fiscalité sur le patrimoine des ménages représente en 2023 112 Md€ de recettes fiscales, soit 4 % du PIB, assis sur différents faits générateurs
 
@@ -283,7 +272,7 @@ En 2023, en comptabilité nationale, le patrimoine net total des ménages repré
 En 2023, l’ensemble de la fiscalité sur le patrimoine des ménages représente un montant de recettes de 112 Md€. Celle-ci repose à 42 % sur les revenus du capital2 et les plus-values, à 34 % sur les transactions et transmissions et à 24 % sur la détention de patrimoine (cf. Tableau 1Erreur ! Source du renvoi introuvable.) et bénéficie à l’ensemble des sous-secteurs des administrations publiques.
 
 <!-- tableau id=p013-t365 pages=13 -->
-Tableau 1 : Prélèvements obligatoires sur le patrimoine des ménages en 2023
+- **Titre** : Tableau 1 : Prélèvements obligatoires sur le patrimoine des ménages en 2023
 
 | Fait générateur | Impôt | Recettes (en Md€) | Part du total |
 | --- | --- | --- | --- |
@@ -296,9 +285,9 @@ Tableau 1 : Prélèvements obligatoires sur le patrimoine des ménages en 2023
 | › Mutations de patrimoine | Droits de mutation à titre gratuit | 20,8 | 19 % |
 |  | Droits de mutation à titre onéreux | 16,8 | 15 % |
 | Total |  | 111,8 | 100 % |
-<!-- /tableau -->
 
-Source : Comptes nationaux 2023 – Base 2020, Insee.
+- **Source** : Comptes nationaux 2023 – Base 2020, Insee.
+<!-- /tableau -->
 
 Le montant des prélèvements obligatoires portant sur le patrimoine des ménages a été multiplié par 4,5 depuis 1995, soit une croissance proche de l’évolution de la valeur du patrimoine (× 4,0) sur la période. La croissance du patrimoine ayant été plus rapide que celle du produit intérieur brut (PIB, × 2,3), les prélèvements obligatoires sur le patrimoine ont été plus dynamiques que l’ensemble des prélèvements obligatoires (× 2,4), qui ont suivi la même tendance que le PIB sur la période (cf. Graphique 1).
 
@@ -306,7 +295,6 @@ Le montant des prélèvements obligatoires portant sur le patrimoine des ménage
 
 <!-- p. 14 -->
 <!-- entete-page: 13 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 13 - -->
 
 Encadré 1 : Ventilation des prélèvements obligatoires sur les revenus du capital
 
@@ -322,7 +310,6 @@ En 2023, les recettes portant sur les revenus du capital ont représenté 13,2 %
 
 <!-- p. 15 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 14 -->
-<!-- pied-page: - 14 - -->
 
 Graphique 1 : Évolution des prélèvements obligatoires sur le patrimoine des ménages, de la valeur du patrimoine net des ménages, de l’ensemble des prélèvements obligatoires et du PIB (base 100
 
@@ -402,7 +389,6 @@ Source : Rapporteurs d’après Insee, comptes nationaux 2023, base 2020, et Com
 
 <!-- p. 16 -->
 <!-- entete-page: 15 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 15 - -->
 
 ## 1.2. Les prélèvements sur la détention de patrimoine ne portent plus que sur les actifs immobiliers depuis la réforme de 2018
 
@@ -422,7 +408,6 @@ La détention d’un logement peut également donner lieu à d’autres taxes, s
 
 <!-- p. 17 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 16 -->
-<!-- pied-page: - 16 - -->
 
 ### 1.2.2. L’impôt sur la fortune immobilière
 
@@ -452,7 +437,6 @@ secondaires (THRS), avec un rendement de 3,8 Md€ en 2023. Le calcul du montant
 
 <!-- p. 18 -->
 <!-- entete-page: 17 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 17 - -->
 
 Cette imposition forfaitaire à l’impôt sur le revenu peut être remplacée, sur option du contribuable, par l’imposition au barème progressif de l’impôt sur le revenu18.
 
@@ -478,7 +462,6 @@ Les contrats souscrits entre le 26 septembre 1997 et le 26 septembre 2017 sont �
 
 <!-- p. 19 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 18 -->
-<!-- pied-page: - 18 - -->
 
 Par ailleurs, certains contrats d’assurance-vie bénéficient d’exonérations supplémentaires. C’est notamment le cas des contrats se dénouant par une rente viagère ou à la suite de situations professionnelles dégradées, lorsque le dénouement résulte du licenciement du bénéficiaire, de sa mise à la retraite anticipée, de son invalidité ou de celle de son conjoint par exemple.
 
@@ -510,7 +493,6 @@ La déductibilité des versements du revenu imposable à l’entrée est avantag
 
 <!-- p. 20 -->
 <!-- entete-page: 19 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 19 - -->
 
 Si les versements sur le PER ne sont pas déduits du revenu imposable :
 
@@ -544,7 +526,6 @@ Les gains et plus-values réalisés dans le cadre des PEAC sont exonérés d’i
 
 <!-- p. 21 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 20 -->
-<!-- pied-page: - 20 - -->
 
 ### 1.3.2.5. Les livrets d’épargne réglementés
 
@@ -570,7 +551,6 @@ Bien que la majorité des pays de l'OCDE n'imposent pas les loyers imputés, cer
 
 <!-- p. 22 -->
 <!-- entete-page: 21 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 21 - -->
 
 Les revenus locatifs sont soumis à deux régimes fiscaux distincts, en fonction de la nature du bien loué, qu’il soit nu ou meublé. Cette différence fiscale provient de la qualification juridique distincte de ces deux activités au sens du code général des impôts : alors que la location nue est regardée comme une activité civile de gestion du patrimoine foncier imposable dans la catégorie des revenus fonciers, la location meublée est quant à elle qualifiée d’activité commerciale29. Les revenus tirés de la location meublée sont ainsi assimilés à des bénéfices industriels et commerciaux.
 
@@ -600,17 +580,15 @@ Le régime réel s’applique aux revenus locatifs tirés des locations meublée
 
 <!-- p. 23 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 22 -->
-<!-- pied-page: - 22 - -->
 
 Si les revenus locatifs annuels du foyer fiscal sont supérieurs à 23 000 € et que les revenus locatifs sont supérieurs au montant total des autres revenus d’activité du foyer, le statut LMP s’applique. Là encore, deux régimes fiscaux sont à distinguer. Le régime micro-entreprise s’applique aux revenus locatifs des meublés de tourisme, qu’ils soient classés ou non, avec les mêmes seuils de revenus et abattements forfaitaires que le régime micro-BIC du statut LMNP. Le régime réel s’applique aux revenus locatifs dépassant ces-mêmes seuils (77 700€ pour les meublés de tourisme classés et 15 000€ pour les meublés de tourisme non classés).
 
 Dans le cadre du régime réel, applicable aussi bien en LMNP qu’en LMP, il est possible de déduire l’ensemble des charges liées à l’activité, et notamment les intérêts d’emprunt, ainsi que de pratiquer des amortissements sur le bâti et le mobilier. En cas de déficit (hors amortissement), celui-ci est imputable sur les revenus BIC de même nature en LMNP, avec un report possible sur 10 ans, tandis qu’en LMP, il est imputable sur le revenu global et peut également être reporté sur plusieurs années, offrant un levier fiscal plus important.
 
 <!-- p. 24 -->
-<!-- pied-page: - 23 - -->
 
 <!-- tableau id=p024-t114 pages=24 -->
-Tableau 2 : Synthèse des régimes fiscaux applicables aux revenus tirés du patrimoine immobilier (avant loi de finances pour 2026)
+- **Titre** : Tableau 2 : Synthèse des régimes fiscaux applicables aux revenus tirés du patrimoine immobilier (avant loi de finances pour 2026)
 
 |  | Type de location |  | Meublé |  | Non meublé (nu) |
 | --- | --- | --- | --- | --- | --- |
@@ -624,7 +602,6 @@ Tableau 2 : Synthèse des régimes fiscaux applicables aux revenus tirés du pat
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- pied-page: - 24 - -->
 
 ### 1.3.4. L’imposition des revenus du capital dans le haut de la distribution renforcée par la CEHR et la CDHR
 
@@ -640,10 +617,9 @@ Le Tableau 2 récapitule la fiscalité applicable aux revenus récurrents38 issu
 
 <!-- p. 26 -->
 <!-- entete-page: 25 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 25 - -->
 
 <!-- tableau id=p026-t096 pages=26 -->
-Tableau 2 : Fiscalité applicable aux revenus du patrimoine
+- **Titre** : Tableau 2 : Fiscalité applicable aux revenus du patrimoine
 
 | Type de capital | Assiette | Assiette | Impôt sur le revenu | Impôt sur le revenu | Prélèvements sociaux | CEHR / CDHR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -664,15 +640,14 @@ Tableau 2 : Fiscalité applicable aux revenus du patrimoine
 | ›› |  | (livret A, livret jeune, LEP, |  |  |  |  |
 | › |  | LDDS, PEAC) |  |  |  |  |
 | ›› Capital immobilier | Revenus locatifs |  | Barème progressif après abattement forfaitaire (régime micro) ou déduction des charges réelles (régime réel) |  | 17,2 % |  |
-<!-- /tableau -->
 
-Source : Rapporteurs.
+- **Source** : Rapporteurs.
+<!-- /tableau -->
 
 [^39]: 39 Le contribuable peut également opter pour l’imposition au barème progressif de l’impôt sur le revenu, auquel cas un abattement de 40 % s’applique. De manière générale, pour l’ensemble des revenus soumis au
 
 <!-- p. 27 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 26 -->
-<!-- pied-page: - 26 - -->
 
 ## 1.4. La fiscalité sur les plus-values s’applique à la cession des actifs et diffère pour les biens immobiliers et mobiliers
 
@@ -698,7 +673,6 @@ PFU, le contribuable peut toujours opter pour l’imposition au barème progress
 
 <!-- p. 28 -->
 <!-- entete-page: 27 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 27 - -->
 
 finalité est de favoriser la transmission d’entreprises, estimée à 215 M€ en 2025 d’après le Voies et Moyens Tome 2 annexé au PLF 2025.
 
@@ -728,7 +702,6 @@ Les droits de mutation à titre onéreux (DMTO) sont dus par l’acquéreur lors
 
 <!-- p. 29 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 28 -->
-<!-- pied-page: - 28 - -->
 
 En 2024, le taux de droit commun était de 5,09 % pour les logements achevés depuis plus de 5 ans, se décomposant en 3,8 % de part départementale, avec possibilité de hausse jusqu’à 4,5 % sur option, à laquelle s’ajoute 2,37 % de cette part revenant à l’Etat au titre des frais d’assiette et de recouvrement (FAR) soit 0,09 %, et 1,2 % de part communale. En pratique, la plupart des départements appliquent le taux maximal : ainsi, fin 2024, tous les départements appliquaient le taux maximal, à l’exception de l’Indre et de Mayotte. La loi de finances pour 2025 a permis un relèvement temporaire des DMTO de 0,5 point de pourcentage pour les transactions conclues entre le 1er avril 2025 et le 31 mars 2028 (hors primo-accédants à la propriété). Au 1er juin 2025, 83 départements avaient délibéré pour appliquer le taux de 5 %.
 
@@ -744,10 +717,9 @@ Le barème est progressif selon la valeur du patrimoine transmis. Il est égalem
 
 <!-- p. 30 -->
 <!-- entete-page: 29 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 29 - -->
 
 <!-- tableau id=p030-t096 pages=30 -->
-Tableau 4 : Barème des DMTG
+- **Titre** : Tableau 4 : Barème des DMTG
 
 |  | Part taxable après abattement | Taux d'imposition |
 | --- | --- | --- |
@@ -766,9 +738,9 @@ Tableau 4 : Barème des DMTG
 | › | Sur l'intégralité | 55 % |
 | Sans lien familial (succession et donation) |  |  |
 | › | Sur l'intégralité | 60 % |
-<!-- /tableau -->
 
-Source : CGI
+- **Source** : CGI
+<!-- /tableau -->
 
 L’assiette des droits de mutation à titre gratuit fait par ailleurs l’objet d’exonérations qui viennent diminuer l’assiette imposable, et donc contribuent à diminuer le taux d’imposition effectif. Les principaux dispositifs en ce sens sont :
 
@@ -784,7 +756,6 @@ L’assiette des droits de mutation à titre gratuit fait par ailleurs l’objet
 
 <!-- p. 31 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 30 -->
-<!-- pied-page: - 30 - -->
 
 Les droits de mutation sur les donations suivent des règles similaires. En particulier, le barème des taux applicables est identique à celui des droits de successions. En outre, un abattement s’applique également, dont le montant dépend du lien entre le donateur et le donataire (cf. Tableau 5).
 
@@ -793,7 +764,7 @@ Un délai de rappel fiscal de 15 ans s’applique pour pouvoir profiter des abat
 Le dispositif de don familial de somme d’argent permet en outre des donations exonérées d’impôt dans le cadre familial52 si le donateur a moins de 80 ans et le bénéficiaire est majeur, dans la limite de 31 865 € tous les 15 ans, cumulable avec l’abattement de droit commun (100 000€ pour les donations aux enfants par exemple).
 
 <!-- tableau id=p031-t262 pages=31 -->
-Tableau 5 : Abattements applicables au patrimoine transmis (donation et succession)
+- **Titre** : Tableau 5 : Abattements applicables au patrimoine transmis (donation et succession)
 
 |  | Donation | Succession |
 | --- | --- | --- |
@@ -805,9 +776,9 @@ Tableau 5 : Abattements applicables au patrimoine transmis (donation et successi
 | Entre frères et sœurs | 15 932 € | 15 932 € |
 | Neveux/nièces | 7 967 € | 7 967 € |
 | Autres | Aucun abattement | 1 594 € |
-<!-- /tableau -->
 
-Source : CGI
+- **Source** : CGI
+<!-- /tableau -->
 
 Les recettes issues des DMTG ont plus que doublé en dix ans : elles ont augmenté de 120 % entre 2013 et 2023, pour atteindre 20,8 Md€. Sur la période, les DMTG liés aux donations ont presque été multipliés par quatre (passant de 1,1 Md€ en 2013 à 4,3 Md€ en 2023), tandis que les DMTG liés aux successions ont été multipliés par deux (de 8,4 Md€ à 16,6 Md€ en 2023). La hausse du montant des DMTG a été plus rapide que la croissance du nombre de décès, qui a été de 12 % sur la même période53.
 
@@ -817,7 +788,6 @@ Sur une perspective plus longue, Piketty (2011)54 montre que le flux de l’hér
 
 <!-- p. 32 -->
 <!-- entete-page: 31 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 31 - -->
 
 ### Les recettes de DMTG devraient encore augmenter à l’avenir du fait de la conjonction de plusieurs facteurs :
 
@@ -859,7 +829,6 @@ Source : INSEE, Enquête Patrimoine 1997-1998 et Enquête Histoire de Vie et Pat
 
 <!-- p. 33 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 32 -->
-<!-- pied-page: - 32 - -->
 
 # 2. La fiscalité est nécessaire sur les revenus du capital et peut se justifier sur le stock de patrimoine mais nécessite d’être calibrée de manière à garantir une neutralité
 
@@ -889,7 +858,6 @@ Malgré ces progrès notables, certains dispositifs de la fiscalité du patrimoi
 
 <!-- p. 34 -->
 <!-- entete-page: 33 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 33 - -->
 
 En outre, le statut des données collectées par les notaires gagnerait à être clarifié. En particulier, la loi prévoit que les notaires exercent la « mission de service public » de « contribu[er] à la diffusion des informations relatives aux mutations d'immeubles à titre onéreux »59. La transmission de données sur les transactions immobilières au Conseil supérieur du notariat (CSN) fait l’objet d’émoluments perçus par les notaires60. Or, ces données font ensuite l’objet d’une exploitation commerciale par le CSN, qui vend l’accès à la base complète, y compris aux administrations publiques. Du fait de leur coût, les données notariales sur les transactions immobilières sont peu utilisées par des équipes de recherche, ou alors sur des échantillons restreints61. Le réinvestissement du champ de la production et de la diffusion de données par les notaires pourrait également permettre de collecter et de diffuser de nouvelles données sur les transmissions patrimoniales, dont les héritages.
 
@@ -911,7 +879,6 @@ Ces résultats permettent de rappeler que le travail et le capital n’ont ni la
 
 <!-- p. 35 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 34 -->
-<!-- pied-page: - 34 - -->
 
 La littérature économique récente a en effet largement remis en cause ces résultats, en fournissant plusieurs arguments déterminants en faveur d’une imposition du patrimoine, du point de vue de l’équité mais aussi de l’efficience économique.
 
@@ -929,7 +896,6 @@ Le contexte de hausse des inégalités de patrimoine a remis en avant l’intér
 
 <!-- p. 36 -->
 <!-- entete-page: 35 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 35 - -->
 
 ### 2.1.2. Les réformes de la fiscalité du capital de 2013 et 2018 ont permis de conclure à des effets de comportement importants
 
@@ -949,7 +915,6 @@ En revanche, aucune des réformes n'aurait eu d'effet causal significatif sur l'
 
 <!-- p. 37 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 36 -->
-<!-- pied-page: - 36 - -->
 
 ## 2.2. Des réformes de la fiscalité sur les revenus du capital permettraient de limiter l’optimisation et de rendre plus neutre la fiscalité sur certaines sous-assiettes
 
@@ -971,7 +936,6 @@ D’une part, le montant des plus-values placées en report d’imposition a dou
 
 <!-- p. 38 -->
 <!-- entete-page: 37 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 37 - -->
 
 Graphique 4 : Plus-values nouvellement placées en report d'imposition au titre de l'article 150-0 B
 
@@ -1037,12 +1001,11 @@ Source : données fiscales (POTE 2022 et 2023), DGFiP. Note de lecture : les plu
 
 <!-- p. 39 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 38 -->
-<!-- pied-page: - 38 - -->
 
 Tableau 6 : Caractéristiques de ménages ayant recours à l’apport-cession en 2023, pour l’ensemble
 
 <!-- tableau id=p039-t108 pages=39 -->
-des bénéficiaires et pour les bénéficiaires du dernier centile de plus-values
+- **Titre** : des bénéficiaires et pour les bénéficiaires du dernier centile de plus-values
 
 |  | Bénéficiaires du dernier centile de plus-values | Ensemble des bénéficiaires |
 | --- | --- | --- |
@@ -1052,9 +1015,9 @@ des bénéficiaires et pour les bénéficiaires du dernier centile de plus-value
 | ››› Part moyenne des revenus du capital dans le revenu déclaré | 69 % | 25 % |
 | ››› IR avant réduction d’impôt moyen | 3,6 M€ | 0,1 M€ |
 | ›› Nombre de bénéficiaires | 84 foyers | 8 400 foyers |
-<!-- /tableau -->
 
-Source : données fiscales (POTE 2023), DGFiP. Note de lecture : 70% des plus-values placées en report d’imposition sont concentrées sur 1 % des bénéficiaires du dispositif, soit 84 foyers fiscaux, dont le revenu déclaré moyen (hors plus-values placées en report d’imposition) est de 21,9 M€.
+- **Source** : données fiscales (POTE 2023), DGFiP. Note de lecture : 70% des plus-values placées en report d’imposition sont concentrées sur 1 % des bénéficiaires du dispositif, soit 84 foyers fiscaux, dont le revenu déclaré moyen (hors plus-values placées en report d’imposition) est de 21,9 M€.
+<!-- /tableau -->
 
 Les données présentées supra actualisent et renforcent les constats du rapport du CPO de 2024. En ce sens, la proposition ci-dessous prolonge la proposition précédemment émise.
 
@@ -1076,7 +1039,6 @@ Ces deux textes modifient certains aspects de la fiscalité locative (meublés d
 
 <!-- p. 40 -->
 <!-- entete-page: 39 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 39 - -->
 
 -L’activité de location nue est rattachée aux revenus fonciers, ce qui implique la possibilité d’imputer le déficit foncier éventuellement constaté en régime réel sur le revenu global. Pourtant, sur le plan économique, l’activité de location meublée ne se distingue que marginalement de la location nue.
 
@@ -1110,7 +1072,6 @@ Le rendement global de la mesure d’unification serait donc de l’ordre de 0,4
 
 <!-- p. 41 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 40 -->
-<!-- pied-page: - 40 - -->
 
 S’agissant des meublés de tourisme, qui font actuellement l’objet d’un traitement fiscal différencié au sein du régime LMNP84, il conviendrait d’examiner la pertinence de leur inclusion dans la réforme de rapprochement de la fiscalité de la location nue et meublée, ce qui permettrait d’aller davantage vers l’unification et l’harmonisation des régimes.
 
@@ -1120,7 +1081,6 @@ Proposition n° 3 : Unifier la fiscalité des revenus tirés de la location meub
 
 <!-- p. 42 -->
 <!-- entete-page: 41 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 41 - -->
 
 ## 2.3. La fiscalité sur le stock peut compléter celle sur les revenus du capital, avec des conséquences nuancées
 
@@ -1140,7 +1100,6 @@ En outre, l’imposition du stock de capital n’étant pas directement corrél�
 
 <!-- p. 43 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 42 -->
-<!-- pied-page: - 42 - -->
 
 En outre, l’application d’une taxe sur le stock de patrimoine peut être justifiée par l’objectif général de taxer les assiettes les moins élastiques (règle dite « de Ramsey »)88. Le patrimoine étant une variable économique « de stock », il présente une variabilité a priori moindre que les variables « de flux » comme les revenus, du moins à court terme. Dans le cas de la fiscalité du patrimoine, un impôt sur la fortune des ménages peut mener à des comportements de mobilité fiscale ; les études empiriques récentes montrent que de tels effets existent mais sont d’ampleur limitée (cf. Erreur ! Source du renvoi introuvable.). Cette recommandation générale a par ailleurs conduit à deux déclinaisons plus spécifiques :
 
@@ -1156,7 +1115,6 @@ Fin 2023, la valeur brute totale des terrains bâtis détenus par les ménages, 
 
 <!-- p. 44 -->
 <!-- entete-page: 43 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 43 - -->
 
 Graphique 6 : Valeur des terrains bâtis détenus par les ménages, montant du produit total de la
 
@@ -1198,7 +1156,6 @@ La fiscalité sur le foncier nu pourrait alors être étendue. Une montée en ch
 
 <!-- p. 45 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 44 -->
-<!-- pied-page: - 44 - -->
 
 -les nombreux dispositifs de réduction contribuent en outre à diminuer les recettes fiscales99.
 
@@ -1234,7 +1191,6 @@ Elle présente plusieurs avantages en termes d’efficacité, d’équité et de
 
 <!-- p. 46 -->
 <!-- entete-page: 45 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 45 - -->
 
 Toutefois, cette solution présente également des limites. Le recours aux valeurs de marché comme assiette conduirait à des distorsions dans l’assiette et à un risque d’iniquité entre contribuables en raison de la déconnexion observée entre niveaux de prix immobiliers et niveaux de loyers. En outre, cela pourrait amoindrir la prévisibilité des recettes des collectivités locales et la prévisibilité de l’impôt pour les contribuables, compte tenu de la volatilité des prix immobiliers103. La mise en place d’un mode de calcul fondé sur des moyennes pluriannuelles pourrait toutefois atténuer ces fluctuations. En outre, dans les territoires ruraux ou dans les zones où le marché immobilier est peu dynamique, les références de transactions sont rares, parfois obsolètes, et susceptibles de biais, ce qui rend l’estimation des valeurs vénales complexe et potentiellement contestable.
 
@@ -1250,7 +1206,6 @@ Proposition n° 4 : Actualiser les valeurs locatives cadastrales utilisées pour
 
 <!-- p. 47 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 46 -->
-<!-- pied-page: - 46 - -->
 
 ### 2.3.3. La fiscalité sur le stock de patrimoine pourrait permettre d’imposer les revenus non distribués, qui échappent actuellement à l’imposition
 
@@ -1278,7 +1233,6 @@ Un dispositif d’imposition minimale sur le stock de patrimoine, à taux bas, p
 
 <!-- p. 48 -->
 <!-- entete-page: 47 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 47 - -->
 
 Le principal effet négatif potentiel d’un renforcement de la fiscalité sur le patrimoine des ménages les plus aisés est le risque d’engendrer un phénomène de migration des ménages hors du territoire national, dont l’ampleur diffère selon la nature des actifs détenus :
 
@@ -1304,7 +1258,6 @@ La transposition de ces résultats pour inférer les effets futurs d’une taxe 
 
 <!-- p. 49 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 48 -->
-<!-- pied-page: - 48 - -->
 
 Des mesures complémentaires peuvent en outre atténuer les effets négatifs liés à l’exil fiscal. D’une part, l’exil fiscal est plus faible si la taxation du patrimoine est proche entre plusieurs pays, en particulier des pays voisins ou présentant des caractéristiques similaires. Cependant, l’harmonisation au niveau international de cette fiscalité reste peu probable à court terme, même si le sujet figurait parmi les priorités de la présidence brésilienne du G20 en 2024, et est soutenu par la France. D’autre part, des dispositions spécifiques peuvent prévoir de maintenir une forme d’imposition pendant une période transitoire après un déplacement du domicile fiscal hors de France114.
 
@@ -1318,7 +1271,6 @@ Entre 1998 et 2021, l’âge auquel le patrimoine atteint son maximum a augment�
 
 <!-- p. 50 -->
 <!-- entete-page: 49 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 49 - -->
 
 Graphique 7 : Montant moyen de patrimoine brut selon l’âge de la personne de référence du
 
@@ -1364,7 +1316,6 @@ La sur-représentation des ménages âgés dans la détention de patrimoine est 
 
 <!-- p. 51 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 50 -->
-<!-- pied-page: - 50 - -->
 
 Ce phénomène peut conduire à rendre plus difficile l’accès à la propriété pour les jeunes ménages. Celui-ci apparaît notamment de plus en plus corrélé au niveau de revenus. Ainsi, en 2021, 85 % des ménages du dernier quartile de revenu disponible étaient propriétaires de leur résidences principales, contre 80 % en 2010. À l’inverse, pour le quart des ménages avec les revenus les plus faibles, le taux de détention diminue : de 34 % à 29 %. Sur une période plus longue, deux études montrent que l’accès à la propriété est de moins en moins répandu pour les jeunes dont les parents ne sont pas eux-mêmes propriétaires, et pour ceux qui ne reçoivent pas de transferts de la part de leurs parents118.
 
@@ -1384,7 +1335,6 @@ Pour autant, certaines dispositions du système fiscal semblent créer des disto
 
 <!-- p. 52 -->
 <!-- entete-page: 51 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 51 - -->
 
 ### 2.4.2. La fiscalité des plus-values immobilières crée des distorsions sous sa forme actuelle
 
@@ -1410,7 +1360,6 @@ En repartant des données fiscales fournies sur les masses de plus-values immobi
 
 <!-- p. 53 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 52 -->
-<!-- pied-page: - 52 - -->
 
 ### o Hypothèse 1 : on suppose que le pic de plus-values brutes est atteint à 21 ans
 
@@ -1430,7 +1379,6 @@ de détention, comme observé dans les données fiscales (cf. courbe grise dans 
 
 <!-- p. 54 -->
 <!-- entete-page: 53 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 53 - -->
 
 Graphique 9 : Répartition des plus-values immobilières brutes (avant abattement) par durée de
 
@@ -1477,21 +1425,20 @@ Sous ces hypothèses, et à comportement inchangé, le coût budgétaire des aba
 
 <!-- p. 55 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 54 -->
-<!-- pied-page: - 54 - -->
 
 Tableau 7 : Coût des abattements pour durée de détention sur les plus-values immobilières, en
 
 <!-- tableau id=p055-t109 pages=55 -->
-Md€
+- **Titre** : Md€
 
 | Scénario d'évolution des plus-values au-delà de 22 ans | Scénario 1 | Scénario 2 | Scénario 3 |
 | --- | --- | --- | --- |
 | Coût budgétaire total | 4,9 | 4,2 | 3,7 |
 | dont impôt sur le revenu | 3,1 | 2,7 | 2,5 |
 | dont prélèvements sociaux | 1,7 | 1,5 | 1,2 |
-<!-- /tableau -->
 
-Source : données DLF (2022) vieillies sur 2024, calculs des rapporteurs.
+- **Source** : données DLF (2022) vieillies sur 2024, calculs des rapporteurs.
+<!-- /tableau -->
 
 Le précédent rapport du CPO sur l’imposition des revenus des personnes physiques (2024)126 suggérait de remplacer les abattements pour durée de détention par un coefficient reflétant l’érosion monétaire, en s’appuyant sur des indicateurs tels que la cible d’inflation annuelle de la BCE ou l’inflation réelle. Le taux d’imposition resterait quant à lui inchangé, à 36,2 % pour l’ensemble IR et prélèvements sociaux.
 
@@ -1519,7 +1466,6 @@ Dans la situation actuelle, le taux moyen d’imposition, au sens de l’impôt 
 
 <!-- p. 56 -->
 <!-- entete-page: 55 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 55 - -->
 
 Sous la réforme de remplacement des abattements par un coefficient d’érosion monétaire :
 
@@ -1561,7 +1507,6 @@ Source : Calculs des rapporteurs.
 
 <!-- p. 57 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 56 -->
-<!-- pied-page: - 56 - -->
 
 Graphique 11 : Impôt total (impôt sur le revenu et prélèvements sociaux) avant et après réforme
 
@@ -1613,7 +1558,6 @@ Dans le cas où la valorisation des biens augmente de 3 % par an, qui est le sc�
 
 <!-- p. 58 -->
 <!-- entete-page: 57 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 57 - -->
 
 Cette fourchette masque toutefois des effets de composition importants, la réforme entraînant à la fois des gagnants et des perdants. Les principaux bénéficiaires seraient les contribuables détenant leurs biens immobiliers moins de 20 ans, qui réaliseraient une économie d’impôt totale estimée à 1 Md€, compensée par une perte équivalente, d’environ 1 Md€, pour les contribuables vendant leur bien immobilier au-delà de 20 ans.
 
@@ -1622,7 +1566,7 @@ Dans le cas où la valorisation des biens est largement supérieure au coefficie
 Tableau 8 : Rendement budgétaire d'un remplacement des abattements par un coefficient
 
 <!-- tableau id=p058-t231 pages=58 -->
-d'érosion monétaire de 2% (en Md€)
+- **Titre** : d'érosion monétaire de 2% (en Md€)
 
 | Scénario d'évolution des plus-values au-delà de 22 ans | Scénario 1 | Scénario 2 | Scénario 3 |
 | --- | --- | --- | --- |
@@ -1630,9 +1574,9 @@ d'érosion monétaire de 2% (en Md€)
 | 2/ Hausse de la valeur des biens de 3 % | 0,3 | -0,1 | -0,2 |
 | 3/ Hausse de la valeur des biens de 5 % | 2,7 | 2,1 | 1,8 |
 | 4/ Hausse de la valeur des biens de 10 % | 4,2 | 3,4 | 3,1 |
-<!-- /tableau -->
 
-Source : données DLF (2022) vieillies sur 2024, calculs des rapporteurs.
+- **Source** : données DLF (2022) vieillies sur 2024, calculs des rapporteurs.
+<!-- /tableau -->
 
 Afin d’éviter les éventuels risques de spéculation immobilière, il pourrait être envisagé d’assortir la réforme d’un dispositif de bouclier les premières années de détention du bien. En cas de vente en deçà d’une certaine période de détention, par exemple, 5 ans, comme c’est le cas actuellement avec le système d’abattement, le coefficient d’érosion monétaire ne s’appliquerait pas sur le prix d’achat initial. Passé cette durée de détention minimale, l’équivalent de l’érosion totale sur la période serait alors défalqué du prix d’achat.
 
@@ -1646,7 +1590,6 @@ L’exonération des plus-values immobilières sur la résidence principale est 
 
 <!-- p. 59 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 58 -->
-<!-- pied-page: - 58 - -->
 
 L’exonération sur les résidences principales inciterait à l’accession à la propriété immobilière, et contribuerait à fluidifier le marché immobilier en limitant les éventuels effets de blocage des transactions. Même si son avantage ne se concrétise que lors de la vente du bien, l’exonération des plus-values contribue au traitement fiscal préférentiel des résidences principales (Millar-Powell et al., 2022129). Par ailleurs, la propriété immobilière représentant une part importante du patrimoine des ménages de la classe moyenne, l’exonération des plus-values contribue à une forme d’épargne de précaution, notamment pour préparer la retraite (Poterba, Venti & Wise, 2011130). Enfin, plusieurs études ont mis en évidence l’effet négatif de l’imposition des plus-values immobilières sur les transactions immobilières et la mobilité résidentielle (Cunningham et Engelhardt, 2008 ; Shan, 2011131).
 
@@ -1662,7 +1605,6 @@ Enfin, cette exonération représente un manque à gagner pour les finances publ
 
 <!-- p. 60 -->
 <!-- entete-page: 59 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 59 - -->
 
 ### 2.4.2.3. Une fiscalisation, même partielle, des plus-values sur les résidences principales pourrait, selon plusieurs hypothèses, dégager un rendement suffisant pour diminuer les DMTO
 
@@ -1680,7 +1622,6 @@ Or, les ressources des DMTO sont volatiles, en fonction de l’évolution des pr
 
 <!-- p. 61 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 60 -->
-<!-- pied-page: - 60 - -->
 
 Graphique 12 : Recettes des droits de mutations à titre onéreux (en Md€)
 
@@ -1722,7 +1663,6 @@ Une autre possibilité, étant donné les limites de la taxe foncière sous sa f
 
 <!-- p. 62 -->
 <!-- entete-page: 61 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 61 - -->
 
 Une telle réforme aurait pour conséquence :
 
@@ -1748,12 +1688,11 @@ Pour l’extension de la fiscalité sur les plus-values immobilières aux résid
 
 <!-- p. 63 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 62 -->
-<!-- pied-page: - 62 - -->
 
 Graphique 13 : Répartition du montant des acquisitions de logements anciens par type
 
 <!-- tableau id=p063-t128 pages=63 -->
-d’acquéreur, en 2023
+- **Titre** : d’acquéreur, en 2023
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1761,9 +1700,9 @@ d’acquéreur, en 2023
 | › Propriétaires occupants accédants | Propriétaires | occupants non accédants |  |  |  |  |
 | › Bailleurs personnes physiques | Résidences secondaires |  |  |  |  |  |
 | Bailleurs personnes morales |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Rapporteurs d’après CGDD, comptes du logement 2023. Note : Les propriétaires occupants accédants sont les propriétaires en cours d’accession à la propriété, c’est-à-dire remboursant un emprunt immobilier.
+- **Source** : Rapporteurs d’après CGDD, comptes du logement 2023. Note : Les propriétaires occupants accédants sont les propriétaires en cours d’accession à la propriété, c’est-à-dire remboursant un emprunt immobilier.
+<!-- /tableau -->
 
 Le Tableau 9Erreur ! Source du renvoi introuvable. présente les résultats de l’estimation de l’impact d’une baisse du taux des DMTO des départements. Une diminution de 1 point de pourcentage (pp) contribuerait à réduire les recettes fiscales de 2,7 Md€, et 5,3 Md€ pour une diminution de 2 pp (par rapport au taux en vigueur en 2023, soit 4,5 %).
 
@@ -1774,7 +1713,7 @@ On introduit également un abattement supplémentaire sur la valeur de la plus-v
 Tableau 9 : Estimation des effets en termes de recettes fiscales d’une baisse du taux maximum des
 
 <!-- tableau id=p063-t493 pages=63 -->
-DMTO, en 2023
+- **Titre** : DMTO, en 2023
 
 | Montants en Md€ pour 2023 | Scénario 1 | Scénario 2 | Source / commentaire |
 | --- | --- | --- | --- |
@@ -1787,18 +1726,17 @@ DMTO, en 2023
 | › Recettes des DMTO post-réforme | 10,3 | 7,7 |  |
 | › Écart | - 2,7 | - 5,3 | Résultats |
 | › dont baisse d’impôt pour les primo-accédants | - 1,6 | - 3,4 |  |
-<!-- /tableau -->
 
-Source : Rapporteurs d’après CGDD, comptes du logement et IGEDD, séries temporelles sur les droits de mutation immobiliers.
+- **Source** : Rapporteurs d’après CGDD, comptes du logement et IGEDD, séries temporelles sur les droits de mutation immobiliers.
+<!-- /tableau -->
 
 [^142]: 142 L’écart avec les DMTO exécutés des comptes nationaux s’explique par le périmètre du compte du logement, limité aux seules ventes de logement, tandis que le total intègre également la part attribuable aux locaux professionnels et commerciaux.
 
 <!-- p. 64 -->
 <!-- entete-page: 63 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 63 - -->
 
 <!-- tableau id=p064-t108 pages=64 -->
-Tableau 10 : Estimation des effets en termes de recettes fiscales d’une extension de l’assiette de l’impôt, des prélèvements et des taxes sur les plus-values sur les résidences principales, en 2023
+- **Titre** : Tableau 10 : Estimation des effets en termes de recettes fiscales d’une extension de l’assiette de l’impôt, des prélèvements et des taxes sur les plus-values sur les résidences principales, en 2023
 
 | Montants en Md€ pour 2023 | Scénario 1 | Scénario 2 | Source / commentaire |
 | --- | --- | --- | --- |
@@ -1811,9 +1749,9 @@ Tableau 10 : Estimation des effets en termes de recettes fiscales d’une extens
 | Recettes sur les PVI post-réforme | 5,4 | 8,7 |  |
 | Résultats |  |  |  |
 | Écart | \+ 3,3 | \+ 6,5 |  |
-<!-- /tableau -->
 
-Source : Rapporteurs d’après CGDD, comptes du logement.
+- **Source** : Rapporteurs d’après CGDD, comptes du logement.
+<!-- /tableau -->
 
 Ainsi, le remplacement de l’exonération de fiscalité sur les plus-values par un abattement de 50 % pour les résidences principales pourrait permettre de financer, à terme, une baisse du taux des DMTO de l’ordre de 2 pp, représentant notamment un gain de pouvoir d’achat pour les primo-accédants de 3,4 Md€. Ce résultat doit néanmoins être considéré avec prudence dans la mesure où l’estimation repose sur plusieurs hypothèses, que des travaux complémentaires pourraient étayer.
 
@@ -1835,7 +1773,6 @@ La fiscalisation des plus-values immobilières sur les résidences principales p
 
 <!-- p. 65 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 64 -->
-<!-- pied-page: - 64 - -->
 
 Proposition n° 6 : Étudier la possibilité de diminuer les DMTO pour fluidifier le marché immobilier, en compensant la perte de recettes fiscales par une fiscalisation des plus-values immobilières sur les résidences principales.
 
@@ -1857,7 +1794,6 @@ Par rapport au cadre général de la taxation des plus-values, l’effacement de
 
 <!-- p. 66 -->
 <!-- entete-page: 65 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 65 - -->
 
 Graphique 34 : Schéma explicatif de la purge des plus-values latentes lors d’une transmission
 
@@ -1877,7 +1813,6 @@ Dans une étude menée en 2021, l’OCDE147 identifie trois approches distinctes
 
 <!-- p. 67 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 66 -->
-<!-- pied-page: - 66 - -->
 
 Le choix d’imposer ou non les plus-values latentes ne semble par ailleurs pas directement corrélé au niveau de DMTG en vigueur dans le pays. S’il apparaît souhaitable, pour des raisons d’équité et d’efficacité économique, de mettre fin à l’exonération d’IR des plus-values latentes lors des transmissions à titre gratuit, il est important de prendre en compte l’impossibilité juridique de faire peser sur l’héritier ou le donataire une imposition liée à une plus-value qu’il n’a pas lui-même réalisée, dans la mesure où celle-ci ne constitue pas un enrichissement propre148. Pour contourner cette limite, une solution consisterait à considérer que la plus-value est effectivement constatée au moment de la transmission, et que l’impôt dû sur cette plus-value est calculé comme s’il était supporté par le donateur, à la date de la transmission. Cette option s’inscrit dans l’approche « Transfer-as-realisation basis » telle que décrite par l’OCDE. L’imposition peut alors être transférée au donataire ou à l’héritier, tout en laissant la possibilité d’un report d’imposition, afin de tenir compte des éventuelles contraintes de liquidité. Cette approche a déjà été reconnue comme constitutionnellement recevable, notamment dans le cadre des dispositifs de report existants prévus par l’article 150-0 B ter du CGI, le Conseil constitutionnel149 ayant validé en 2019 le principe d’un transfert de la charge fiscale dès lors que le montant de la dette est connu et que le donataire peut en tenir compte dans sa décision d’accepter ou non la transmission.
 
@@ -1899,12 +1834,11 @@ Dans le cas où le contribuable n’aurait pas choisi la déduction des versemen
 
 <!-- p. 68 -->
 <!-- entete-page: 67 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 67 - -->
 
 Tableau 11 : Cas-types illustratif du gain fiscal résultant de l’absence de liquidation d’un PER avant
 
 <!-- tableau id=p068-t107 pages=68 -->
-sa transmission
+- **Titre** : sa transmission
 
 |  |  | 1. Déductibilité des versements à l'entrée | 1. Déductibilité des versements à l'entrée › Sortie en capital à 70 ans | 1. Déductibilité des versements à l'entrée › Pas de liquidation | 2. Non déductibilité à l'entrée | 2. Non déductibilité à l'entrée › Sortie en capital à 70 ans | 2. Non déductibilité à l'entrée › Pas de liquidation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1917,9 +1851,9 @@ sa transmission
 | PFU sur la plus-value (30 %) |  |  | 60 000 | 0 |  | 60 000 | 0 |
 | Impôt total dû |  |  | 60 000 | -123 000 |  | 60 000 | 0 |
 |  | Perte de recettes fiscales liée à la non-liquidation | -183 000 |  |  | -60 000 |  |  |
-<!-- /tableau -->
 
-Source : Calculs des rapporteurs.
+- **Source** : Calculs des rapporteurs.
+<!-- /tableau -->
 
 Ainsi, au-delà de son effet incitatif à la rétention du capital, le régime fiscal particulièrement favorable des PER ouvre la voie à des stratégies d’optimisation importantes, sans que cela semble justifié d’un point de vue économique, et à un risque de dévoiement du PER par rapport à son objectif initial.
 
@@ -1941,7 +1875,6 @@ Cette seconde solution présente l’avantage de forcer la réalisation des plus
 
 <!-- p. 69 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 68 -->
-<!-- pied-page: - 68 - -->
 
 Nous proposons ainsi de rendre obligatoire la liquidation des PER à partir d’un certain âge, par exemple 75 ans. Cette borne d’âge permet de tenir compte de l’allongement de l’espérance de vie, ainsi que de certaines situations particulières comme celles des individus exerçant des professions libérales ou en situation de cumul emploi-retraite.
 
@@ -1949,7 +1882,6 @@ Proposition n° 8 : Rendre obligatoire la liquidation des PER à partir de 75 an
 
 <!-- p. 70 -->
 <!-- entete-page: 69 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 69 - -->
 
 # 3. La fiscalité sur le patrimoine fait l’objet de dispositifs dérogatoires qui témoignent d’une multiplicité d’objectifs et peuvent nuire à l’efficacité d’ensemble
 
@@ -1983,7 +1915,6 @@ Dans le cadre de ce rapport, deux catégories de dispositifs fiscaux dérogatoir
 
 <!-- p. 71 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 70 -->
-<!-- pied-page: - 70 - -->
 
 ## 3.2. Le champ de l’épargne réglementée, qui bénéficie d’une exonération fiscale dont le coût est croissant, doit être apprécié à l’aune des objectifs de politique publique et d’une analyse coûts-avantages
 
@@ -2039,7 +1970,6 @@ L’encours de l’épargne réglementée reste en revanche en progression const
 
 <!-- p. 72 -->
 <!-- entete-page: 71 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 71 - -->
 
 Graphique 16 : Estimation des dépenses fiscales et sociales associées à l’épargne réglementée
 
@@ -2130,7 +2060,6 @@ En ce sens, le recours aux livrets d’épargne réglementés, en particulier le
 
 <!-- p. 73 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 72 -->
-<!-- pied-page: - 72 - -->
 
 La comparaison du rendement de l’épargne réglementée par rapport à d’autres types de placements financiers n’est pas univoque et dépend de l’horizon temporel considéré. L’épargne réglementée offre des rendements bruts plus élevés que la moyenne des dépôts bancaires157 sur le temps long (cf. Graphique 8). Par rapport à l’inflation, l’Insee souligne que les produits d’épargne réglementés ont eu des taux de rendements réels bruts moyen négatifs entre 2017 et 2023 (à l’exception du livret d’épargne populaire, et du plan épargne logement en 2019158), mais, en 2024, les taux de rendement ont été supérieurs à l’inflation. Sur longue période, la comparaison des performances des rendements sur 40 ans (1983-2023) réalisée par l’Institut de l’épargne immobilière et foncière (IEIF) suggère que le rendement du livret A était près de deux fois supérieur à l’inflation, mais près de deux fois inférieur à l’assurance-vie et de quatre fois inférieur aux actions159.
 
@@ -2146,7 +2075,6 @@ Ainsi, l’exonération fiscale sur les livrets peut en partie représenter un e
 
 <!-- p. 74 -->
 <!-- entete-page: 73 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 73 - -->
 
 Graphique 18 : Taux de rémunération du livret A et du LEP par rapport au taux directeur central, à
 
@@ -2190,10 +2118,9 @@ Le livret d’épargne populaire permet en outre d’offrir un meilleur rendemen
 
 <!-- p. 75 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 74 -->
-<!-- pied-page: - 74 - -->
 
 <!-- tableau id=p075-t096 pages=75 -->
-Tableau 12 : Règles d’ouverture et plafonds des trois principaux livrets d’épargne réglementée
+- **Titre** : Tableau 12 : Règles d’ouverture et plafonds des trois principaux livrets d’épargne réglementée
 
 | Livret | Règle de détention | Plafond (hors capitalisation des intérêts) | Taux de rémunération au 1er février 2025 |
 | --- | --- | --- | --- |
@@ -2202,16 +2129,16 @@ Tableau 12 : Règles d’ouverture et plafonds des trois principaux livrets d’
 | ›› LEP | Idem que le LDDS, sous plafond de revenus161. | 10 000 € | 3,5 % |
 |  |  |  | Variable selon les |
 | Livret jeune | Un seul livret par personne physique âgée de plus de 12 ans et de moins de 25 ans. | 1 600 € | établissements, mais supérieur ou égal au livret A |
-<!-- /tableau -->
 
-Source : Rapporteurs, d’après Banque de France.
+- **Source** : Rapporteurs, d’après Banque de France.
+<!-- /tableau -->
 
 Le cumul possible des livrets au sein d’un foyer fiscal permet d’atteindre des plafonds de dépôts s’éloignant des besoins de constitution d’une épargne de précaution. Pour une personne seule, le cumul des plafonds du livret A et du LDDS représente 34 950 €, soit 1,4 fois le revenu disponible annuel moyen de cette catégorie. Pour un couple avec trois enfants, le cumul des livrets A, LDDS et livrets jeunes permet de déposer sur des livrets jusqu’à 143 550 €, soit une épargne correspondant à plus de deux ans de revenus par rapport à la moyenne pour cette catégorie de ménage (cf. Tableau 13).
 
 Tableau 13 : Plafonds de dépôts du livret A, LDDS et livrets jeunes pour le foyer selon la
 
 <!-- tableau id=p075-t435 pages=75 -->
-configuration familiale
+- **Titre** : configuration familiale
 
 |  | Personne seule | Couple avec un enfant de plus de 12 ans | Couple avec deux enfants de plus de 12 ans | Couple avec trois enfants de plus de 12 ans |
 | --- | --- | --- | --- | --- |
@@ -2221,9 +2148,9 @@ configuration familiale
 | Total | 34 950 € | 82 450 € | 119 000 € | 143 550 € |
 | Revenu disponible moyen en 2021 | 24 160 € | 56 790 € | 64 500 € | 61 330 € |
 | Plafond exprimé en nombre d’année du revenu moyen | 1,4 | 1,5 | 1,8 | 2,3 |
-<!-- /tableau -->
 
-Source : Rapporteurs, données de revenu issues de Insee (2024), « Revenus et patrimoine des ménages ».
+- **Source** : Rapporteurs, données de revenu issues de Insee (2024), « Revenus et patrimoine des ménages ».
+<!-- /tableau -->
 
 Ainsi, si les livrets réglementés sont en partie utilisés comme produit d’épargne populaire, permettant des mouvements d’abondements et de décaissements réguliers, les plafonds élevés permettent également une utilisation comme produit de placement, en particulier pour les ménages aisés.
 
@@ -2231,21 +2158,20 @@ Ainsi, si les livrets réglementés sont en partie utilisés comme produit d’�
 
 <!-- p. 76 -->
 <!-- entete-page: 75 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 75 - -->
 
 Le niveau des plafonds a un effet sur les flux vers l’épargne réglementée. En 2024, 15 % des livrets A ont des encours supérieurs au plafond de dépôts, représentant 47 % de l’encours total sur ces livrets. Cette proportion est plus importante pour le LDDS ou le LEP (cf. Tableau 14). Les relèvements des plafonds de ces trois livrets ont conduit à des flux positifs trimestriels élevés, en particulier le relèvement du plafond du livret A de 15 300 € à 19 125 € au 1er octobre 2012 et du LDDS de 6 000 € à 12 000 € a conduit à un pic à plus de 35 M€ de flux au quatrième trimestre 2012 (cf. Graphique 19).
 
 <!-- tableau id=p076-t202 pages=76 -->
-Tableau 14 : Livrets dont l’encours est supérieur au plafond de dépôts en 2024
+- **Titre** : Tableau 14 : Livrets dont l’encours est supérieur au plafond de dépôts en 2024
 
 | Livret | Plafond de dépôts | Part des livrets dont l’encours est supérieur | Part de l’encours sur des livrets au plafond |
 | --- | --- | --- | --- |
 | Livret A | 22 950 € | 15 % | 47 % |
 | › LDDS | 12 000 € | 30 % | 63 % |
 | › LEP | 10 000 € | 39 % | 62 % |
-<!-- /tableau -->
 
-Source : Banque de France, rapport annuel sur l’épargne réglementée 2024.
+- **Source** : Banque de France, rapport annuel sur l’épargne réglementée 2024.
+<!-- /tableau -->
 
 Graphique 19 : Flux trimestriels nets de l’épargne réglementée des ménages (en M€) et évolutions
 
@@ -2331,7 +2257,6 @@ L’analyse par tranche d’âge montre une concentration des livrets réglement
 
 <!-- p. 77 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 76 -->
-<!-- pied-page: - 76 - -->
 
 Graphique 20 : Répartition des livrets réglementés dépassant le plafond (nombre et encours) par
 
@@ -2405,12 +2330,11 @@ Le chiffrage du gain de ces deux options peut se faire de manière équivalente 
 
 <!-- p. 78 -->
 <!-- entete-page: 77 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 77 - -->
 
 Tableau 15 : Chiffrage du coût de l’exonération des sommes excédant les plafonds des livrets
 
 <!-- tableau id=p078-t108 pages=78 -->
-réglementés
+- **Titre** : réglementés
 
 | 2023 | Livret A | LDDS | LEP | Total |
 | --- | --- | --- | --- | --- |
@@ -2426,9 +2350,9 @@ réglementés
 | Encours total dépassant le plafond (en Md€) | 7 | 6 | 4 | 17 |
 | Intérêts à 2% | 136 | 122 | 89 | 347 |
 | Coût de l'exonération (en M€) | 41 | 37 | 27 | 104 |
-<!-- /tableau -->
 
-Source : calculs des rapports d’après Banque de France, rapport annuel sur l’épargne réglementée 2024.
+- **Source** : calculs des rapports d’après Banque de France, rapport annuel sur l’épargne réglementée 2024.
+<!-- /tableau -->
 
 ## 3.2.3. Le dispositif de l’épargne réglementée vise à financer certaines politiques publiques, avec néanmoins un coût non nul, qui doit être mis en regard de besoins identifiés
 
@@ -2452,7 +2376,6 @@ L’utilisation de l’épargne réglementée doit néanmoins faire l’objet d�
 
 <!-- p. 79 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 78 -->
-<!-- pied-page: - 78 - -->
 
 ⬩ le manque à gagner lié aux exonérations fiscales, plus important dès lors que les taux
 
@@ -2482,7 +2405,6 @@ En outre, les nombreux dispositifs dérogatoires adossés aux DMTG vont à l’e
 
 <!-- p. 80 -->
 <!-- entete-page: 79 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 79 - -->
 
 Dans son rapport sur les droits de succession169, la Cour des comptes relève qu’une réforme à rendement constant pourrait être mise en œuvre, via un élargissement de l’assiette et une baisse ciblée des taux d’imposition afin de mieux prendre en compte les évolutions familiales et sociétales, de limiter les comportements d’optimisation fiscale et la concentration du patrimoine. La Cour précise qu’une telle réforme pourrait prendre la forme d’un resserrement des dispositifs dérogatoires dont la justification économique semble peu avérée, en particulier le pacte Dutreil et l’assurance-vie, toujours selon la Cour.
 
@@ -2502,7 +2424,6 @@ Le dispositif aurait un coût significatif, bien qu’incertain, pour les financ
 
 <!-- p. 81 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 80 -->
-<!-- pied-page: - 80 - -->
 
 Bien que la littérature économique sur le sujet ne traite pas du Pacte Dutreil en tant que tel, mais de la transmission familiale de manière générale, il semble difficile de conclure à des retombées économiques à la hauteur du coût engendré pour les finances publiques.
 
@@ -2528,7 +2449,6 @@ Ainsi, la littérature économique suggère que le pacte Dutreil renforce un mod
 
 <!-- p. 82 -->
 <!-- entete-page: 81 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 81 - -->
 
 ### 3.3.2. Le démembrement de propriété, un dispositif d’anticipation de la transmission dont la finalité est principalement fiscale
 
@@ -2562,7 +2482,6 @@ Ces cas-types amènent à plusieurs constats. Tout d’abord, plus la donation a
 
 <!-- p. 83 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 82 -->
-<!-- pied-page: - 82 - -->
 
 En outre, la valeur des biens immobiliers ayant tendance à augmenter plus vite que l’inflation179, l’avantage fiscal lié à la donation anticipée est mécaniquement renforcée, et ce même en euros constants, augmentant ainsi le manque à gagner en termes de recettes lié à la prise en valeur de l’usufruit, qui n’est in fine jamais imposé.
 
@@ -2634,21 +2553,20 @@ Source : Calculs des rapporteurs. Note de lecture : En cas de donation de la nue
 
 <!-- p. 84 -->
 <!-- entete-page: 83 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 83 - -->
 
 Tableau 16 : Taux moyen implicite d’imposition selon la valeur du bien immobilier et le type de
 
 <!-- tableau id=p084-t108 pages=84 -->
-transmission (en %)
+- **Titre** : transmission (en %)
 
 |  | Donation en › démembrement à 55 ans | Donation en › démembrement à 75 ans | Succession à 80 ans |
 | --- | --- | --- | --- |
 | Cas-type 1 : 200 000 € | 0% | 0% | 7% |
 | › Cas-type 2 : 500 000 € | 1% | 10% | 15% |
 | › Cas-type 3 : 1 000 000€ | 6% | 13% | 19% |
-<!-- /tableau -->
 
-Source : calculs des rapporteurs. Note de lecture : En cas de donation de la nue-propriété d'un bien de 1 M€ à 55 ans (Cas-type 3), le taux moyen implicite d’imposition, soit les droits de mutation rapportés à la valeur du bien au décès, s’élève à 6 %. En cas de transmission du bien au décès, le taux moyen implicite d’imposition s’élève à 19 %.
+- **Source** : calculs des rapporteurs. Note de lecture : En cas de donation de la nue-propriété d'un bien de 1 M€ à 55 ans (Cas-type 3), le taux moyen implicite d’imposition, soit les droits de mutation rapportés à la valeur du bien au décès, s’élève à 6 %. En cas de transmission du bien au décès, le taux moyen implicite d’imposition s’élève à 19 %.
+<!-- /tableau -->
 
 Par ailleurs, le règlement des droits de mutation lors de la donation peut également contribuer à diminuer le montant de DMTG total en étalant la transmission de patrimoine entre mêmes parties dans le temps, ce qui permet de tirer profit du renouvellement des abattements180 lié à l’écoulement du délai de rappel fiscal de 15 ans.
 
@@ -2694,7 +2612,6 @@ Source : André, M. et al. (2021), « 24 % des ménages détiennent 68 % des log
 
 <!-- p. 85 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 84 -->
-<!-- pied-page: - 84 - -->
 
 Si le démembrement de propriété peut poursuivre d’autres objectifs que l’optimisation fiscale, les résultats préliminaires de Lei et Planterose (2024)181 montrent que le flux de transmission en démembrement de propriété a été particulièrement élevé (près de six fois son rythme moyen) suite à l’élection de François Hollande en 2012, celui-ci ayant annoncé une réforme visant à durcir les droits de donation et de succession, comportant notamment un allongement du délai de rappel fiscal de 10 à 15 ans, et un abaissement de l’abattement en ligne directe à 100 000 €182. La part du stock total de logements correspondant à des logements démembrés est ainsi passée de 10,5 % en 2011 à 11,25 % en moyenne entre 2013 et 2019 (cf. Graphique ).
 
@@ -2706,7 +2623,6 @@ Source : Calculs à partir des Fichiers Fonciers et DV3F par Bluebery Planterose
 
 <!-- p. 86 -->
 <!-- entete-page: 85 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 85 - -->
 
 Tableau 17 : Statistiques descriptives relatives aux transmissions en 2019
 
@@ -2732,7 +2648,6 @@ ii) Le patrimoine transmis à la succession est composé de l’ensemble du patr
 
 <!-- p. 87 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 86 -->
-<!-- pied-page: - 86 - -->
 
 iii) Le patrimoine transmis à la succession est composé du patrimoine immobilier et du patrimoine financier du défunt. Pour cela, les propriétaires sont classés selon leur percentile de richesse immobilière, puis appariés aux données de l’enquête Patrimoine, afin de leur assigner le patrimoine financier correspondant.
 
@@ -2788,7 +2703,6 @@ En excluant le scénario conservateur de donation en pleine propriété et les a
 
 <!-- p. 88 -->
 <!-- entete-page: 87 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 87 - -->
 
 Le démembrement de propriété ne profitant, par construction, qu’aux patrimoines les plus élevés185, ce coût est vraisemblablement concentré dans le haut de la distribution.
 
@@ -2814,20 +2728,19 @@ Jusqu’à présent, l’usufruitier pouvait en outre déduire du passif success
 
 <!-- p. 89 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 88 -->
-<!-- pied-page: - 88 - -->
 
 Prenons l’exemple d’un individu ayant 100 000 € de liquidités et un patrimoine immobilier s’élevant à 1 M€ (cf. Tableau 318). Il souhaite réaliser une donation de la nue-propriété de cette somme d’argent à son seul enfant à ses 60 ans (on suppose que l’abattement de 100 000 € a déjà été utilisé auparavant, par souci de simplicité). Les droits de donation, calculés sur la valeur de la nue-propriété, soit 50 % de 100 000 €, s’élèvent à 8 194 €. Avant l’entrée en vigueur de l’article 774 bis, il était possible de déduire du patrimoine du défunt la dette de restitution, s’élevant à 100 000 €. Si la somme n’était pas dépensée au moment du décès, l’actif net imposable restait de 1 M€186. Les droits de succession nets (après imputation des droits déjà acquittés lors du démembrement) s’élevaient alors à 244 483 €, soit une économie d’impôt de 40 000 € par rapport au scénario contrefactuel dans lequel la somme d’argent n’est pas démembrée.
 
 <!-- tableau id=p089-t244 pages=89 -->
-Tableau 38 : Cas-types illustratif du mécanisme de démembrement de somme d’argent
+- **Titre** : Tableau 38 : Cas-types illustratif du mécanisme de démembrement de somme d’argent
 
 | Donation › Décès | DMTG donation › Actif brut Passif Actif net taxable DMTG succession bruts Crédit d'imputation | Situation de référence : pas de Avant article 774 bis : démembrement démembrement de somme d'argent Cash présent au Cash présent au Cash dépensé Cash dépensé décès décès › 0 0 8 194 8 194 › 1 100 000 1 000 000 1 100 000 1 000 000 0 0 100 000 100 000 1 100 000 1 000 000 1 000 000 900 000 292 677 252 677 252 677 212 677 - - 8 194 8 194 | Après article 774 bis : démembrement de somme d'argent Cash présent au Cash dépensé décès › 8 194 8 194 › 1 100 000 1 000 000 0 0 1 100 000 1 000 000 292 677 252 677 8 194 8 194 |
 | --- | --- | --- | --- |
 |  | DMTG succession nets | 292 677 252 677 244 483 204 483 | 284 483 244 483 |
 |  | DMTG total Economie d'impôt | 292 677 252 677 252 677 212 677 40 000 40 000 | 292 677 252 677 0 0 |
-<!-- /tableau -->
 
-Source : calculs des rapporteurs, barème des DMTG en vigueur en 2025.
+- **Source** : calculs des rapporteurs, barème des DMTG en vigueur en 2025.
+<!-- /tableau -->
 
 Par ailleurs, avant l’entrée en vigueur de l’article 774 bis, il appartenait à l’administration de démontrer l’utilisation à des fins exclusivement fiscales du démembrement de somme d’argent pour prouver l’existence d’un abus de droit. Désormais, la déductibilité est exclue de plein droit, et il incombe à l’usufruitier de démontrer que la dette n’a pas été contractée dans un objectif principalement fiscal s’il souhaite faire valoir la déductibilité de la créance.
 
@@ -2843,7 +2756,6 @@ Cette disposition réduit donc fortement l’intérêt fiscal du démembrement d
 
 <!-- p. 90 -->
 <!-- entete-page: 89 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 89 - -->
 
 Il convient de souligner que le quasi-usufruit de sommes d’argent et l’usufruit classique sont deux régimes distincts d’un point de vue juridique. Les liquidités étant consomptibles par l’usufruitier librement, une dette de restitution envers le nu-propriétaire est due lors de la succession, et est taxée comme si la pleine-propriété de cette somme était transmise. Dans le cas d’un usufruit classique, l’usufruitier jouit du bien jusqu’à son décès, mais la pleine-propriété se reconstitue automatiquement sans qu’aucune mutation ne soit reconnue, d’où l’absence de droit de succession. Le législateur pourrait néanmoins assimiler la réunion de l’usufruit et de la nue-propriété à une mutation entraînant une imposition aux droits de succession.
 
@@ -2873,14 +2785,13 @@ L’assurance-vie est un produit répandu en France : 41 % des ménages détienn
 
 <!-- p. 91 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 90 -->
-<!-- pied-page: - 90 - -->
 
 -L’assurance-vie permet de s’affranchir des règles de la réserve héréditaire, puisque les sommes transmises via une assurance-vie sont exclues de la transmission188.
 
 Tableau 49 : Fiscalité des contrats d’assurance-vie à la succession
 
 <!-- tableau id=p091-t158 pages=91 -->
-a) Contrats souscrits avant le 20/11/1991
+- **Titre** : a) Contrats souscrits avant le 20/11/1991
 
 | Âge de l'épargnant au moment du versement | Âge de l'épargnant au moment du versement | Âge de l'épargnant au moment du versement |
 | --- | --- | --- |
@@ -2890,16 +2801,16 @@ a) Contrats souscrits avant le 20/11/1991
 <!-- /tableau -->
 
 <!-- tableau id=p091-t298 pages=91 -->
-b) Contrats souscrits après le 20/11/1991
+- **Titre** : b) Contrats souscrits après le 20/11/1991
 
 | Âge de l'épargnant au moment du versement | Âge de l'épargnant au moment du versement | Âge de l'épargnant au moment du versement |
 | --- | --- | --- |
 | Date du versement | Moins de 70 ans | 70 ans et plus |
 | › Avant le 13/10/1998 | Pas de taxation | Abattement global de 30 500 €189 puis barème de droit commun des DMTG |
 | ›› Après le 13/10/1998 | Abattement de 152 500 €190 par bénéficiaire puis taxation de 20% jusqu'à 700 000€ et 31,25% au-delà |  |
-<!-- /tableau -->
 
-Source : Bofip.
+- **Source** : Bofip.
+<!-- /tableau -->
 
 A partir du modèle de microsimulation de la DG Trésor (cf. Encadré 5 infra), le présent rapport propose une estimation du coût de ce régime fiscal. Pour ce faire, on simule l’application du barème et des abattements de droit commun des DMTG, différenciés par héritier, aux contrats d’assurance-vie des défunts. Les hypothèses de répartition des transmissions d’assurance-vie entre héritiers sont identiques à celles permettant de répartir le reste des successions. On calcule ensuite la différence de recettes entre la situation de référence et le scénario contrefactuel, à comportement inchangé, c’est-à-dire sans tenir compte des potentiels effets de réallocation de portefeuille des ménages.
 
@@ -2909,7 +2820,6 @@ Les montants d’assurance-vie déclarés dans l’enquête n’étant pas disti
 
 <!-- p. 92 -->
 <!-- entete-page: 91 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 91 - -->
 
 Par ailleurs, l’enquête Patrimoine ne permet pas de reconstituer le montant total des encours d’assurance-vie détenus par les ménages. Afin de refléter le bon niveau de masses transmises, on augmente l’encours de manière uniforme pour atteindre le montant de sinistres en 2024, soit environ 43 Md€ d’après l’ACPR191.
 
@@ -2935,7 +2845,6 @@ Plusieurs étapes sont nécessaires pour reconstituer les droits de succession d
 
 <!-- p. 93 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 92 -->
-<!-- pied-page: - 92 - -->
 
 -Application de la législation : Le modèle de microsimulation applique la législation fiscale (abattements et barèmes différenciés selon le lien de parenté, régime dérogatoire de l’assurance-vie, etc.) pour calculer le montant des droits de succession par héritier, ensuite agrégé en pondérant par la probabilité de mortalité de chaque individu ainsi que sa pondération dans l’enquête Patrimoine.
 
@@ -2954,7 +2863,7 @@ Cette réforme paramétrique n’impacterait que les transmissions d’assurance
 Tableau 20 : Barème après abattement applicable à l’assurance-vie à la succession, avant et après
 
 <!-- tableau id=p093-t532 pages=93 -->
-réforme
+- **Titre** : réforme
 
 | Barème actuel après abattement › Tranche d’imposition | Barème actuel après abattement › Taux | Barème microsimulé › Tranche d’imposition | Barème microsimulé › Taux |
 | --- | --- | --- | --- |
@@ -2962,15 +2871,14 @@ réforme
 | › Au-delà de 700 000 € | 31,25% | De 552 325 € à 902 838 € | 30% |
 | › |  | De 902 839 € à 1 805 677 € | 40% |
 |  |  | Au-delà de 1 805 677 € | 45% |
-<!-- /tableau -->
 
-Source : Rapporteurs.
+- **Source** : Rapporteurs.
+<!-- /tableau -->
 
 [^195]: 195 Source : Insee, Comptes de la Nation 2024. 196 Les produits des contrats de plus de huit ans bénéficient notamment d’un abattement annuel de 4 600 € (9 200 € pour un couple soumis à imposition commune).
 
 <!-- p. 94 -->
 <!-- entete-page: 93 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 93 - -->
 
 Le rendement théorique à terme et à comportement inchangé d’une telle réforme est estimé à 1,25 Md€.
 
@@ -2981,7 +2889,7 @@ Par ailleurs, le régime dérogatoire de l’assurance-vie rend actuellement pos
 Tableau 21 : Statistiques descriptives sur les contribuables impactés par la réforme du barème de
 
 <!-- tableau id=p094-t287 pages=94 -->
-l’assurance-vie chiffrée dans ce rapport
+- **Titre** : l’assurance-vie chiffrée dans ce rapport
 
 | Caractéristiques de la population concernée | Caractéristiques de la population concernée |
 | --- | --- |
@@ -2994,9 +2902,9 @@ l’assurance-vie chiffrée dans ce rapport
 | › Taux moyen d’imposition après la réforme | 25 % |
 | › DMTG moyen avant la réforme | 1,3 M€ |
 | Surplus moyen de DMTG à payer par héritier | 0,4 M€ |
-<!-- /tableau -->
 
-Source : modèle de microsimulation des DMTG de la DG Trésor et enquête HVP 2017.
+- **Source** : modèle de microsimulation des DMTG de la DG Trésor et enquête HVP 2017.
+<!-- /tableau -->
 
 D’un point de vue de la faisabilité juridique, il n’existe pas d’obstacle à une modification du régime fiscal applicable à la transmission des contrats d’assurance-vie, et ce y compris pour les contrats déjà ouverts, dès lors que la réforme ne s’applique qu’aux décès postérieurs à son entrée en vigueur.
 
@@ -3008,7 +2916,6 @@ Ainsi, la réforme introduite par la loi de finances rectificatives pour 2013197
 
 <!-- p. 95 -->
 <!-- entete-page: E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S 94 -->
-<!-- pied-page: - 94 - -->
 
 D’un point de vue de l’efficacité économique, bien que le régime successoral de l’assurance-vie ne réponde pas directement à l’objectif de financement de l’économie, l’impact de son resserrement sur ce financement ainsi que sur la stabilité financière devrait être mesuré. Une telle mesure pourrait rendre l’assurance-vie moins attractive au bénéfice de produits d’épargne plus à même de contribuer au financement de l’économie (PER, PEA), avec toutefois des effets décalés dans le temps et difficiles à calibrer, qui pourraient en outre impacter l’équilibre des assureurs.
 
@@ -3016,7 +2923,6 @@ Proposition n° 11 : Renforcer le barème de l’assurance-vie à la succession 
 
 <!-- p. 96 -->
 <!-- entete-page: 95 E FFI CA CI T É ÉC ON O MI Q UE D ES P R ÉLÈV EM EN TS OB LI GA T OI R ES S UR L E P A TR I M OI N E D ES M ÉN A G E S -->
-<!-- pied-page: - 95 - -->
 
 ### Annexe : Liste des personnes auditionnées
 

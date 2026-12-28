@@ -42,7 +42,6 @@ NOR : MTRT2311707L/Bleue-1
 23 mai 2023
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # TABLE DES MATIÈRES
 
@@ -87,7 +86,6 @@ Article 12 : Permettre à la branche du travail temporaire d’aménager les mod
 TITRE IV – DEVELOPPER L’ACTIONNARIAT SALARIÉ _________________________ 131
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Article 13 : Rehausser les plafonds globaux d’attribution gratuite d’actions et permettre le rechargement du plafond individuel d’attribution gratuite d’actions ____________________ 131
 
@@ -98,7 +96,6 @@ Article 15 : Améliorer la gouvernance des fonds _______________________________
 ANNEXE – COMPARATIF DES DISPÔSITIFS D’EPARGNE SALARIALE ____________ 153
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # INTRODUCTION GÉNÉRALE
 
@@ -115,7 +112,6 @@ Tous les articles de l’ANI n’ont pas reçu une transposition législative ca
 1Le Medef, la CPME, l'U2P, la CFDT, la CFTC, FO, la CFE-CGC existant ou appellent à des mesures de communication (articles 1, 2, 4, 5, 14, 16, 18, 22, 29, 30), d’autres relèvent de la circulaire ou de la doctrine administrative (articles 17, 23, 25, 26 et 27) ou du réglementaire (articles 312 et 333), certains relèvent d’un accompagnement renforcé à mettre en place par l’administration (article 15), certains relèvent de mesure internationale (article 28) et enfin certains sont plutôt des suggestions qui n’impliquent pas de traduction immédiate (article 11). Ces différents travaux seront menés en parallèle de la transposition législative portée par le présent projet de loi.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 * * * *
 
@@ -144,7 +140,6 @@ L’article 3 facilite la généralisation des dispositifs de partage de la vale
 [^3]: 3 Trois nouveaux cas de déblocage anticipé des plans d’épargne d’entreprise (rénovation énergétique de la résidence principale, aide à un proche aidant, acquisition d’un véhicule « propre » seront ajoutés à l’article R. 3324-22 du code du travail.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Les articles 2 et 3 revêtent un caractère expérimental pendant une durée de cinq ans à compter de l’entrée en vigueur de la loi. Un bilan de ces expérimentations sera réalisé par le Gouvernement ainsi qu’un suivi annuel qui sera transmis aux organisations syndicales et patronales représentatives au niveau national et interprofessionnel.
 
@@ -157,7 +152,6 @@ L’article 6 renforce l’inscription de la prime de partage de la valeur (PPV)
 L’article 7 met en place un nouveau dispositif facultatif de partage de la valeur dans l’entreprise. Il s’agit des plans de valorisation de l’entreprise. Cet outil étant collectif, tous les salariés ayant au moins une certaine ancienneté dans l’entreprise doivent en bénéficier. Il permet à ces derniers de percevoir une prime, qui ne peut excéder un montant égal aux trois quarts du montant du plafond annuel moyen retenu pour le calcul des cotisations de sécurité sociale. Le montant de cette prime correspond à un montant indicatif attribué la première année auquel est appliqué le pourcentage de valorisation de l’entreprise sur un cycle de trois ans. Ce nouvel outil permet donc d’intéresser financièrement les salariés à la croissance de la valeur de leur entreprise, tout en les fidélisant. Ce même article prévoit un régime social spécifique aux sommes versées dans le cadre de plans de partage de la valorisation de l’entreprise : les primes sont exonérées de toutes les contributions et cotisations sociales d’origine légale et conventionnelle et ne sont assujetties qu’à la contribution sociale patronale de 20 % prévue dans le cadre des attributions gratuites d’actions. Elles sont par ailleurs exonérées d’impôt sur le revenu dans la limite de 5% du plafond maximum égal aux 3/4 du plafond annuel de la sécurité sociale lorsqu’elles sont placées et bloquées sur un plan d’épargne salaire ou un plan d’épargne retraite d’entreprise.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 L’article 8 procède aux coordinations rendues nécessaires dans le code du travail et le code monétaire et financier par les articles 6 et 7 s’agissant du placement de la prime de partage de la valeur et de la prime de valorisation de l’entreprise sur les plans d’épargne salariale ou d’épargne retraite d’entreprise et de la mise en place du régime fiscal correspondant. Les articles du code du travail et du code monétaire et financier relatifs à ces différents plans sont ainsi complétés pour ajouter ces deux primes comme sources possibles de versement.
 
@@ -176,19 +170,15 @@ Le titre IV facilite le développement de l’actionnariat salarié.
 L’article 13 prévoit de rehausser le plafond global général d’attribution d’actions gratuites, de 10 à 15% pour les grandes entreprises et les ETI et de 15 à 20% pour les PME. Il prévoit également de rehausser de 30 à 40 % le plafond global d’attribution pour les distributions bénéficiant à l’ensemble des salariés et instaure un plafond global intermédiaire pour les distributions bénéficiant à des salariés représentant plus de 25 % de la masse salariale et plus de 50 % de l’effectif salarié, conditionné au respect du même ratio d’écart maximal de 1 à 5 que le plafond global d’attribution d’actions à l’ensemble des salariés. Enfin, il permet d’exclure les actions détenues depuis plus de sept ans du calcul du pourcentage maximal du capital social que peut détenir un salarié ou mandataire social pour avoir le droit de se voir attribuer des actions gratuites.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 L’article 14 prévoit d’imposer aux règlements des plans d’épargne entreprise (PEE) et des plans d’épargne retraite (PER) de proposer un fonds supplémentaire ayant obtenu un label reconnu par l’Etat et satisfaisant aux critères de financement de la transition énergétique et écologique ou d’investissement socialement responsable, en complément du fonds solidaire qui doit déjà être proposé dans ces plans.
 
 L’article 15 prévoit que, dans le cas où les droits de vote liés à un fonds d’actionnariat salarié sont délégués à la société de gestion de ce fonds, cette société présente chaque année au conseil de surveillance sa politique d’engagement actionnarial, ainsi que le compte-rendu de la mise en œuvre de cette politique afin d’assurer l’information de l’épargnant salarié.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
-
-### TABLEAU SYNOPTIQUE DES CONSULTATIONS
 
 <!-- tableau id=p010-t118 pages=10 -->
-TABLEAU SYNOPTIQUE DES CONSULTATIONS
+- **Titre** : TABLEAU SYNOPTIQUE DES CONSULTATIONS
 
 | Articl e | Objet de l’article | Consultations obligatoires | Consultations facultatives |
 | --- | --- | --- | --- |
@@ -198,7 +188,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 <!-- tableau id=p011-t071 pages=11-15 -->
 |  | place de la participation | Conseils d’administration de la Caisse nationale de l'assurance maladie (CNAM), de la Caisse nationale d'assurance vieillesse (CNAV), de la Caisse nationale des allocations familiales (CNAF), de la Caisse nationale de solidarité pour l'autonomie (CNSA), de l'Agence centrale des organismes de sécurité sociale (ACOSS), la commission AT-MP du régime général de sécurité sociale, ainsi que le conseil central d’administration de la MSA (CCMSA) |
@@ -218,15 +207,11 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
-
-### TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 <!-- tableau id=p016-t118 pages=16 -->
-TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
+- **Titre** : TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 | Article | Objet de l’article | Textes d’applicatio n | Administration compétente |
 | --- | --- | --- | --- |
@@ -237,12 +222,9 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
-
-### TABLEAU D’INDICATEURS
 
 <!-- tableau id=p017-t092 pages=17 -->
-TABLEAU D’INDICATEURS
+- **Titre** : TABLEAU D’INDICATEURS
 
 | Indicateur | Objectif et modalités de l’indicateur | Objectif visé (en valeur et/ou en tendance) | Horizon temporel de l’évaluation (période ou année) | Identification et objectif des dispositions concernées |
 | --- | --- | --- | --- | --- |
@@ -252,7 +234,6 @@ TABLEAU D’INDICATEURS
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 <!-- tableau id=p018-t071 pages=18 -->
 |  | (publication annuelle) |  |  | doit permettre un développement de la couverture de ces entreprises par l’un des dispositifs |
@@ -263,7 +244,6 @@ TABLEAU D’INDICATEURS
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 # TITRE 1ER – RENFORCER LE DIALOGUE SOCIAL SUR LES CLASSIFICATIONS
 
@@ -282,7 +262,6 @@ A partir des années 80 ont été négociées des grilles mixtes dont la spécif
 [^4]: 4 Loi n° 50-205 du 11 février 1950 relative aux conventions collectives et aux procédures de règlement des conflits collectifs de travail
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Pour tenter de se repérer, une typologie en quatre groupes a été proposée par le chercheur en sociologie, M. Jean SAGLIO5 :
 
@@ -319,7 +298,6 @@ L’ordonnance n°2017-1385 du 22 septembre 2017 relative au renforcement de la 
 [^5]: 5 SAGLIO Jean, « Les négociations de branche et l’unité du système français de relations professionnelles : le cas des négociations de classifications », Droit social, n°1, janvier, 1987.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 Selon les différentes vagues des enquêtes REPONSE, de la Direction de l'Animation de la recherche, des Études et des Statistiques (DARES)6, les employeurs déclarent ainsi majoritairement se référer à la convention collective de branche pour déterminer la hiérarchie salariale de l'entreprise. Or, sur le moyen-terme, les revalorisations salariales n’ont de sens que si elles s’inscrivent dans le cadre de grilles de classification adaptées et régulièrement renouvelées. En pratique, l’ancienneté moyenne des grilles révisées en 2021 est d’environ 12 ans (18 ans en 2017, 14 ans en 2019)7.
 
@@ -346,7 +324,6 @@ Ces négociations de branche sur les classifications nécessitent très souvent 
 [^7]: 7 Source : bilan de la négociation collective en 2021, p. 327.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 #### 1.2. CADRE CONSTITUTIONNEL
 
@@ -365,7 +342,6 @@ Les mesures proposées dans cette étude d’impact s’inscrivent dans le respe
 8https://www.conseil-constitutionnel.fr/nouveaux-cahiers-du-conseil-constitutionnel/les-normes-constitutionnelles-en-matiere-sociale 9 De façon concordante, le Conseil d'État et le Conseil constitutionnel déduisent du principe d'égalité deux types d'obligations : l'interdiction de certaines discriminations et l'application uniforme de la règle de droit. L'égalité est un principe constitutionnel comme cela a été rappelé dans un arrêt du 23 juillet 1996 (DC, 23 juillet 1996, n°96-380)
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 #### 1.3. CADRE CONVENTIONNEL
 
@@ -386,7 +362,6 @@ Les mesures proposées dans cette étude d’impact s’inscrivent dans le respe
 Néant.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 #### 2. NECESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -421,7 +396,6 @@ hiérarchie des rémunérations ;
 [^11]: 11 +0,9% en janvier 2022, +2,65% en mai 2022, +2,01% en août 2022
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 #### 2.2. OBJECTIFS POURSUIVIS
 
@@ -444,7 +418,6 @@ La présente mesure prévoit par la loi que les partenaires sociaux doivent ouvr
 [^12]: 12 Un métier est « sous tension » quand il y a un déséquilibre entre l’offre et la demande d’emploi dans un métier donné. Cette notion est utilisée depuis 2011 environ par la DARES.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 #### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -477,7 +450,6 @@ De meilleures rémunération et un meilleur déroulement de carrière contribuen
 [^13]: 13 Article 4 relatif à la rémunération équitable
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 #### 4.2.2. Impacts sur les entreprises
 
@@ -512,7 +484,6 @@ Le présent article a un impact sur l’égalité entre les femmes et les hommes
 La loi n°2014-873 du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes (article 2) a posé de nouvelles obligations dans le cadre de la négociation en matière de classifications visant l’objectif d’égalité professionnelle et de mixité des emplois. Ces obligations sont maintenues par l’ordonnance n°2017-1385 du 22 septembre 2017 relative au renforcement de la négociation collective à l’article L. 2241-15 du code du travail dont les dispositions s’appliquent, conformément à l’article L. 2241-5 du code du travail, en l’absence d’un accord de méthode précisant la périodicité, les thèmes et les modalités de négociation dans cette branche.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 Ainsi, conformément à l’alinéa 2 de l’article L. 2241-15, les négociations sur les classifications doivent prendre en compte, en plus de l’objectif d’égalité entre les femmes et les hommes, celui de mixité des emplois.
 
@@ -541,7 +512,6 @@ Néant.
 Conformément à l’article L. 2271-1 2° du code du travail, la commission nationale de la négociation collective, de l'emploi et de la formation professionnelle (CNNCEFP) a été consultée le 12 mai 2023.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 #### 5.2. MODALITÉS D’APPLICATION
 
@@ -560,7 +530,6 @@ Ces dispositions ne s’appliquent pas en Nouvelle-Calédonie, en Polynésie fra
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 # TITRE II – FACILITER LA GÉNÉRALISATION DES DISPOSITIFS DE PARTAGE DE LA VALEUR
 
@@ -591,7 +560,6 @@ Le cadre fiscal et social de la participation est favorable et attractif pour le
 [^17]: 17 Un accord de participation peut être ainsi conclu :
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Dans cette seconde hypothèse, les sommes versées sont exonérées d’impôt sur le revenu et de cotisations sociales et peuvent être abondées par l’employeur en contrepartie du blocage des avoirs sur une certaine durée (5 ans dans le cadre du PEE, et jusqu’au départ à la retraite de l’intéressé pour le Perco et le PERECO sauf en cas de déblocages anticipés limitativement énumérés par les dispositions réglementaires du code du travail).
 
@@ -618,12 +586,9 @@ Selon une enquête de la direction de l’animation de la recherche, des études
 [^24]: 24 Dares, enquêtes Acemo-Pipa 2011, 2019, 2020 et 2021
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
-
-#### Prime moyenne par salarié (en euros)
 
 <!-- tableau id=p032-t143 pages=32 -->
-Prime moyenne par salarié (en euros)
+- **Titre** : Prime moyenne par salarié (en euros)
 
 |  | Participation › % des entreprises ayant distribué › 2015 | Participation › % des entreprises ayant distribué › 2016 | Participation › % des entreprises ayant distribué › 2017 | Participation › % des entreprises ayant distribué › 2018 | Participation › % des entreprises ayant distribué › 2019 | Participation › % des entreprises ayant distribué › 2020 | Participation › Prime moyenne distribuée › 2015 | Participation › Prime moyenne distribuée › 2016 | Participation › Prime moyenne distribuée › 2017 | Participation › Prime moyenne distribuée › 2018 | Participation › Prime moyenne distribuée › 2019 | Participation › Prime moyenne distribuée › 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -634,16 +599,14 @@ Prime moyenne par salarié (en euros)
 | 250 à 499 salariés | 47,1 | 50,4 | 44,1 | 43,2 | 45,8 | 41,9 | 1399 | 1507 | 1486 | 1486 | 1478 | 1518 |
 | 500 à 999 salariés | 51,3 | 52,4 | 45,0 | 48,4 | 46,4 | 43,5 | 1378 | 1430 | 1419 | 1280 | 1539 | 1451 |
 | 1000 salariés et plus | 55,3 | 59,2 | 48,2 | 47,8 | 51,5 | 47,5 | 1226 | 1217 | 1264 | 1335 | 1408 | 1271 |
-<!-- /tableau -->
 
-Source : enquêtes Acemo Pipa de la Dares
+- **Source** : enquêtes Acemo Pipa de la Dares
+<!-- /tableau -->
 
 Le dispositif de participation est surtout présent dans les grandes entreprises (cf. tableau ci-dessous).
 
-#### Part des salariés ayant accès à un dispositif de participation en 2020 (%)
-
 <!-- tableau id=p032-t636 pages=32-33 -->
-Part des salariés ayant accès à un dispositif de participation en 2020 (%)
+- **Titre** : Part des salariés ayant accès à un dispositif de participation en 2020 (%)
 
 | Taille d'entreprise | Participation |
 | --- | --- |
@@ -658,7 +621,6 @@ Part des salariés ayant accès à un dispositif de participation en 2020 (%)
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 Champ : ensemble des entreprises privées hors agriculture, particuliers employeurs et activités extraterritoriales ; France hors Mayotte. Sources : Dares, enquêtes ACEMO-PIPA et ACEMO-TPE 2021.
 
@@ -681,7 +643,6 @@ Néant.
 Néant.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 #### 2. NÉCESSITÉ DE LÉGIFÉRÉR ET OBJECTIFS POURSUIVIS
 
@@ -704,7 +665,6 @@ Pour cela, le présent article permet la négociation de formules de participati
 [^26]: 26 Enquête annuelle Acemo-Pipa de la Dares : La participation, l’intéressement et l’épargne salariale de 2006 à 2020. https://dares.travail-emploi.gouv.fr/donnees/participation-interessement-et-epargne-salariale
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -739,7 +699,6 @@ Avant le 30 juin 2024, l’ensemble des branches a l’obligation d’ouvrir une
 Les entreprises déjà couvertes par un accord de participation conclu à leur niveau ne peuvent pas mettre en place la formule dérogeant à la règle de l’équivalence des avantages, sauf à négocier un nouvel accord.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Le Gouvernement remettra au Parlement un rapport d'évaluation de l’expérimentation prévue au présent article au plus tard six mois avant le terme de l’expérimentation. Un suivi annuel sera transmis aux organisations syndicales et patronales représentatives au niveau national et interprofessionnel.
 
@@ -772,7 +731,6 @@ Néant.
 [^28]: 28 Voir notamment F. Fakhfakh et V. Perotin (2000), et P. Cahuc et B. Dormont (1992).
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 #### 4.3. IMPACTS SUR LES COLLECTIVITÉS TERRITORIALES
 
@@ -801,7 +759,6 @@ Néant.
 [^30]: 30 Enquête annuelle Acemo-Pipa de la Dares : La participation, l’intéressement et l’épargne salariale de 2006 à 2020. https://dares.travail-emploi.gouv.fr/donnees/participation-interessement-et-epargne-salariale
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 #### 4.5.4. Impacts sur la jeunesse
 
@@ -832,7 +789,6 @@ Les avis ont été rendus les 2 mai (CNAV), 9 mai (CNAF, CNAM, CNSA), 10 mai (CA
 Conformément à l’article L. 723-12 II bis du code rural et de la pêche maritime, le Conseil central d’administration de la Mutualité sociale agricole a été consulté le 10 mai 2023.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 #### 5.2. MODALITÉS D’APPLICATION
 
@@ -853,7 +809,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 ## Article 3 : Faciliter la généralisation des dispositifs de partage de la valeur dans les entreprises d’au moins 11 salariés et de moins de 50 salariés non couvertes par l’obligation de mise en place de la participation
 
@@ -872,7 +827,6 @@ L’intéressement est un dispositif facultatif, qui permet à toute entreprise 
 [^31]: 31 La durée a été portée de 3 à 5 ans par la loi n° 2022-1158 du 16 août 2022 portant mesures d'urgence pour la protection du pouvoir d'achat
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 La participation est quant à elle un dispositif collectif qui consiste à redistribuer aux salariés une partie des bénéfices qu’ils ont contribué, par leur travail, à faire réaliser à leur entreprise. Ce dispositif est obligatoire pour les entreprises d’au moins 50 salariés, facultatif pour les autres.
 
@@ -889,12 +843,11 @@ Sauf exceptions dans certains cas pour le PEE, le PERECO ou l’intéressement, 
 L’épargne salariale est dynamique et participe au financement de l’économie puisqu’elle est principalement investie en actions. En effet, au-delà de l’actionnariat salarié qui représente 38% de l’encours des fonds d’épargne salariale, soit 61,3 Md€ - une part stable depuis 2013 - la part des fonds actions et mixtes (qui combinent différentes classes d’actifs) représente désormais 35% de l’encours des fonds d’épargne salariale, soit 56,8 Md€, alors que ces fonds ne représentaient que 29% des encours en 2013. Fin 2022, l’encours des fonds d’épargne salariale s’élevait à 162,2 milliards d’euros selon l’Association française de la gestion financière (AFG, communiqué de mars 202332).
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 En pratique, les sommes distribuées aux salariés sont significatives : en 2020, le complément de rémunération dégagé par l’ensemble des dispositifs s’est établi en moyenne à 2 440€ par salarié bénéficiaire dans les entreprises de 10 salariés et plus, pour un montant total versé s’élevant à 18,6 milliards d’euros 33.
 
 <!-- tableau id=p042-t234 pages=42 -->
-Le tableau ci-dessous détaille les montants moyens versés par salariés (en euros) selon la taille d’entreprise :
+- **Titre** : Le tableau ci-dessous détaille les montants moyens versés par salariés (en euros) selon la taille d’entreprise :
 
 |  | Participation | Intéressement | Abondement PEE | Abondement Perco |
 | --- | --- | --- | --- | --- |
@@ -906,9 +859,9 @@ Le tableau ci-dessous détaille les montants moyens versés par salariés (en eu
 | › 250 à 499 salariés | 1518 | 1699 | 1699 | 719 |
 | › 500 à 999 salariés | 1451 | 1752 | 1752 | 570 |
 | › 1000 salariés et plus | 1271 | 1942 | 1942 | 568 |
-<!-- /tableau -->
 
-Source : enquêtes Acemo Pipa de la Dares
+- **Source** : enquêtes Acemo Pipa de la Dares
+<!-- /tableau -->
 
 D’après les enquêtes Dares34, en 2020, la diffusion des dispositifs d’épargne salariale croît avec la taille de l’entreprise. Parmi les entreprises de 1 000 salariés ou plus 70,7% permettent à leurs salariés d’accéder à la participation, 60,1% à l’intéressement, 74,6% ont mis en place un PEE et 47,2% un Perco ou PERE-CO tandis que parmi les entreprises de 10 à 49 salariés, ces proportions ne sont respectivement que de 4,8% pour la participation (non obligatoire en dessous de 50 salariés), 10,9% pour l’intéressement, 13,9% pour la mise en place d’un PEE et 5,7% pour celle d’un Perco ou PERE-CO. De ce fait les salariés travaillant dans les entreprises de 1 000 salariés et plus sont ceux qui ont la plus forte possibilité d’en bénéficier :
 
@@ -919,7 +872,6 @@ D’après les enquêtes Dares34, en 2020, la diffusion des dispositifs d’épa
 [^34]: 34 Résultats 2022 n° 19 Participation, intéressement et épargne salariale en 2020 et Acemo-Pipa et Acemo-TPE 2021
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 en 2020, 51,7 % des salariés des entreprises de 1 000 salariés reçoivent de l’intéressement contre 7,9% de celles entre 10 et 49 salariés.
 
@@ -928,7 +880,6 @@ Par ailleurs, la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence 
 Elle peut être mise en place chaque année par accord d’entreprise selon les modalités des accords d’intéressement ou par décision unilatérale de l’employeur qui en informe dans ce cas, au préalable, le comité social et économique, lorsqu’il existe. Cette prime est exonérée de toutes cotisations sociales à la charge du salarié et de l’employeur, ainsi que des autres taxes, contributions et participations dues sur le salaire. Cette exonération s’applique dans la limite de 3 000 euros par bénéficiaire et par année civile ou de 6 000 euros en présence d’un accord d’intéressement pour les entreprises assujetties à la participation ou, dans les entreprises non assujetties à la participation, d’un accord d’intéressement ou de participation. Afin de soutenir plus particulièrement le pouvoir d’achat des salariés faiblement rémunérés dans un contexte de forte inflation, cette même prime est de plus exonérée des prélèvements sociaux (CSG-CRDS) et fiscaux (impôt sur le revenu) jusqu’au 31 décembre 2023 lorsqu’elle est versée à des salariés dont la rémunération est inférieure à 3 fois le salaire minimum interprofessionnel de croissance (SMIC).
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 La prime de partage de la valeur a bénéficié à 5,5 millions de salariés en 2022 pour un montant total de près de 4,4 milliards d'euros35. Le montant moyen de prime versée était de 789 euros, en augmentation par rapport aux années précédentes (545 euros en 2021). Les petites entreprises sont celles qui ont versé la plus grande part de la prime de partage de la valeur en 2022. Les entreprises de neuf salariés ou moins ont versé un montant total de 1,04 milliard d'euros à 989 000 salariés. Celles de 10 à 19 salariés ont quant à elles versé 379 millions d'euros à 429 000 salariés et les 20 à 49 salariés, 485 millions d’euros à 611 000 salariés.
 
@@ -947,7 +898,6 @@ Enfin, la création d’une obligation de négociation a pour effet d’institue
 [^35]: 35 Source ACOSS
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 #### 1.3. CADRE CONVENTIONNEL
 
@@ -964,7 +914,6 @@ D'après l'enquête européenne sur les conditions de travail en 2015, avec 21 %
 Source: EWCS (European Working Conditions Survey) 2015;
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 #### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -991,7 +940,6 @@ Comme cela est prévu par l’ANI, la mesure sera expérimentale.
 Le présent article met en place une expérimentation pour cinq ans. Il prévoit, qu’à compter de l’entrée en vigueur de la loi, les entreprises entre 11 et 49 salariés mettent en place au moins un dispositif de partage de la valeur (participation, intéressement, prime de partage de la valeur, abondement à un plan d’épargne salariale) dès lors :
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 -qu’elles sont constituées sous forme de société ;
 
@@ -1022,7 +970,6 @@ d’intéressement ;
 [^39]: 39 Le patrimoine personnel peut être saisi lorsque l’entrepreneur individuel a été condamné pour fraude fiscale ou en cas de manquements à ses obligations fiscales et sociales. L'entrepreneur individuel peut également renoncer à la séparation de ses patrimoines, par exemple pour garantir un crédit bancaire. Ce cas est loin d’être anecdotique. En effet, il est très fréquent que les banques sollicitées par les entrepreneurs individuels conditionnent l’octroi de leur prêt à une sûreté affectant leur patrimoine personnel ; classiquement, les banques demandent fréquemment, avant d’octroyer un prêt, une hypothèque sur la résidence de l’entrepreneur individuel.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 -verser au cours de l’exercice suivant la prime de partage de la valeur.
 
@@ -1053,7 +1000,6 @@ Le présent article a un impact sur les entreprises constituées sous forme de s
 [^40]: 40 Voir notamment F. Fakhfakh et V. Perotin (2000), et P. Cahuc et B. Dormont (1992).
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 Une évaluation de l’impact de la généralisation des dispositifs de partage de la valeur dans les entreprises d’au moins 11 salariés et de moins de 50 salariés, est possible en utilisant les données du fichier FARE de l’Insee41 sur les années 2017, 2018, 2019. Ces données sont privilégiées par rapport à celles aussi disponibles sur les années 2020 et 2021, ces deux dernières années étant trop atypiques en raison de la crise Covid. Il y a 130 000 entreprises (unités légales) dont la taille en effectifs salariés (en EQTP) se situe entre 11 et 49 salariés inclus en 2019 et qui sont des personnes morales. Avec les données disponibles, il est seulement possible d’approximer le bénéfice fiscal tel qu’il est retenu pour calculer la réserve spéciale de participation, soit celui mentionné au 1° de l’article. L.3324-1 du code du travail et explicité dans le bulletin officiel des finances publiques. L'option la plus pertinente, bien qu'imparfaite, est d’utiliser la formule sur les variables présentes dans FARE : "Bénéfice [XN] – Impôts sur les bénéfices [HK]". Ce chiffrage ne tient pas compte des éventuels bénéfices exonérés en application de certains dispositifs du code général des impôts, qu'il aurait théoriquement convenu d'ajouter au bénéfice fiscal imposé, en application de l'article L3324-1 du code du travail.
 
@@ -1070,7 +1016,6 @@ Néant.
 [^41]: 41 Le fichier FARE est accessible via le centre d’accès sécurisé aux données (CASD) à travers une habilitation au secret : https://www.casd.eu/source/statistique-structurelle-annuelle-dentreprises-issue-du-dispositif-esane/.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 #### 4.4. IMPACTS SUR LES SERVICES ADMINISTRATIFS
 
@@ -1105,7 +1050,6 @@ Néant.
 [^42]: 42 Dares Résultats n°129 – 28 avril 2022
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 #### 4.5.5. Impacts sur les professions réglementées
 
@@ -1136,7 +1080,6 @@ Les avis ont été rendus les 2 mai (CNAV), 9 mai (CNAF, CNAM, CNSA), 10 mai (CA
 Les présentes dispositions entreront en vigueur le lendemain de la publication de la loi au Journal officiel de la République française et pour une durée de cinq ans, sachant que l’obligation de mise en place d’un dispositif entre en vigueur pour les exercices ouverts postérieurement au 31 décembre 2024.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 #### 5.2.2. Application dans l’espace
 
@@ -1151,7 +1094,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 ## Article 4 : Assouplir les règles de franchissement du seuil de 50 salariés conduisant à la mise en place obligatoire de la participation
 
@@ -1168,7 +1110,6 @@ Depuis la loi du 6 août 2015, les entreprises qui ont déjà conclu un accord d
 Ainsi, lorsque l’entreprise a un effectif égal ou supérieur à 50 salariés en 2020, 2021, 2022, 2023 et 2024, mais que l’exercice 2025 est couvert par un accord d’intéressement, conclu avant 2020 et renouvelé sans discontinuité - date à laquelle l’entreprise en est venue à employer au moins 50 salariés - l’assujettissement à la participation peut être décalé de 8 ans au total. Dans le présent exemple, l’entreprise sera effectivement soumise à la participation au titre de l’exercice 2028. D’une façon générale, lorsque l’entreprise a atteint pour la première fois un effectif de 50 salariés et qu’elle est déjà couverte par un accord d’intéressement à ce moment-là, alors s’ouvre un délai de 5 années civiles auquel s’ajoutent 3 exercices clos pour la mise en place de la participation.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 Ce report explique en partie que la participation ne soit pas complètement généralisée dans les entreprises de 50 salariés ou plus. Selon la Dares, en 2020, 56% des salariés des entreprises de taille intermédiaire et 75% de ceux des grandes entreprises ont accès au dispositif de la participation.
 
@@ -1199,7 +1140,6 @@ La règle reportant l’obligation de participation en présence d’un accord d
 Le présent article vise à accélérer la généralisation de la participation dans les entreprises de plus de 50 salariés.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -1228,7 +1168,6 @@ Le présent article abroge l’article L. 3322-3 du code du travail et crée un 
 Néant.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 #### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -1267,7 +1206,6 @@ Néant.
 Néant.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 #### 4.5.4. Impacts sur la jeunesse
 
@@ -1302,7 +1240,6 @@ Conformément à l’article L. 723-12 II bis du code rural et de la pêche mari
 Les présentes dispositions entreront en vigueur le lendemain de la publication de la loi au Journal officiel de la République française. Le report supplémentaire de 3 ans ne sera plus ouvert aux entreprises qui viendront à remplir les conditions d’assujettissement à la participation alors qu’elles disposent d’un dispositif d’intéressement en cours. Seules les entreprises actuellement couvertes par cette disposition de report pourront continuer à en bénéficier jusqu’au terme de ce report.
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 #### 5.2.2. Application dans l’espace
 
@@ -1317,7 +1254,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ## Article 5 : Mieux prendre en compte les bénéfices exceptionnels
 
@@ -1340,7 +1276,6 @@ La loi comprend également des mesures relatives au partage des résultats autor
 [^45]: 45 Art. L. 3324-9 du code du travail
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 La participation est versée aux salariés avant le dernier jour du cinquième mois suivant la clôture de l’exercice comptable (soit avant le 31 mai pour les entreprises dont l’exercice démarre le 1er janvier), l’attribution des suppléments de participation, quant à elle, résulte d’une décision unilatérale de l’assemblée générale ou du chef d’entreprise, prise au plus tard six mois après la clôture des comptes (au plus tard le 30 juin pour les entreprises dont l’exercice démarre le 1er janvier).
 
@@ -1361,7 +1296,6 @@ Le droit du travail repose sur un socle constitutionnel qui énonce les droits e
 [^47]: 47 « La croissance résiste, l’inflation aussi », Note de conjoncture, Insee, Mars 2023, dossier « Résultats des entreprises ».
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 Le Conseil constitutionnel a confirmé la positivité et la valeur constitutionnelle des droits sociaux en se référant principalement à la Déclaration de 1789 ainsi qu’au préambule de 1946.
 
@@ -1384,7 +1318,6 @@ La participation, l’intéressement lorsque la formule de calcul repose sur les
 Il s’agit donc, par cette mesure, d’imposer à l’entreprise de se poser la question d’automatiser le versement de supplément de participation ou d’intéressement ou d’ouvrir d’une discussion sur la mise en place d’un dispositif de partage de la valeur en cas de réalisation d’un bénéfice exceptionnel, pour aller au-delà de ce que pourrait donner la formule légale de participation, dès lors que cette entreprise réalise un bénéfice exceptionnel.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 #### 2.2. OBJECTIFS POURSUIVIS
 
@@ -1407,7 +1340,6 @@ Les conséquences d’un bénéfice exceptionnel sont soit le versement d’un s
 Les entreprises qui ont mis en place un accord de participation ou d’intéressement intégrant déjà une clause spécifique prenant en compte les bénéfices exceptionnels ou un régime de participation comportant une base de calcul telle que prévue à l’article L. 3324-2 du code du travail (une formule dérogatoire) plus favorable que la participation légale, ne sont pas soumises à cette obligation.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 Les entreprises déjà couvertes par un accord d’intéressement ou de participation au moment de la promulgation de la présente loi doivent engager cette négociation avant le 30 juin 2024.
 
@@ -1440,7 +1372,6 @@ Le présent article a un impact sur les entreprises de plus de 50 salariés car 
 [^50]: 50 Source DARES : enquête annuelle sur le Dialogue social en entreprise
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 #### 4.2.3. Impacts budgétaires
 
@@ -1467,7 +1398,6 @@ La participation financière (notamment l’intéressement, la participation et 
 [^52]: 52 Diaye & Benhamou (2011)
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 #### 4.5.2. Impacts sur les personnes en situation de handicap
 
@@ -1504,7 +1434,6 @@ Conformément à l’article L. 2271-1 2° du code du travail, la commission nat
 Les conseils d’administration de la Caisse nationale de l'assurance maladie (CNAM), de la Caisse nationale d'assurance vieillesse (CNAV), de la Caisse nationale des allocations familiales (CNAF), de la Caisse nationale de solidarité pour l'autonomie (CNSA), de l'Agence centrale des organismes de sécurité sociale (ACOSS), la commission AT-MP du régime général de sécurité sociale, ont été consultés en application des articles L. 200-3 du code de la sécurité sociale prévoyant une saisine de ces organismes pour les mesures législatives qui entrent dans leur champ de compétence.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 Les avis ont été rendus les 2 mai (CNAV), 9 mai (CNAF, CNAM, CNSA), 10 mai (CAT-AT) et 12 mai 2023 (ACOSS). Conformément à l’article L. 723-12 II bis du code rural et de la pêche maritime, le Conseil central d’administration de la Mutualité sociale agricole a été consulté le 10 mai 2023.
 
@@ -1527,7 +1456,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 ## Article 6 : Inscrire la prime de partage de la valeur dans le champ du partage de la valeur et de l’épargne salariale, permettre l’octroi de deux primes de partage de la valeur au plus chaque année dans la limite du plafond total et prolonger le régime fiscal et social temporaire pour les entreprises de moins de 50 salariés
 
@@ -1548,7 +1476,6 @@ Ce dispositif temporaire avait ensuite été reconduit, à des conditions légè
 [^54]: 54 Article 7 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 dans sa version initiale et modifiée par l’article 3 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 ; article 4 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 La loi portant mesures d’urgences pour la protection du pouvoir d’achat (MUPPA) du 16 août 202255 a pérennisé cette prime à compter du 1er juillet 2022, renommée prime de partage de la valeur (PPV), en augmentant les plafonds à 3 000 € maximum par an et par bénéficiaire sans condition et à 6 000 € dans les entreprises mettant en œuvre un accord d’intéressement ou de participation volontaire.
 
@@ -1577,7 +1504,6 @@ Au total, plus de 8 milliards d’euros56 ont été versés au titre des différ
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 La prime de partage de la valeur a quant à elle bénéficié à 5,5 millions de salariés en 2022 pour un montant total de près de 4,4 milliards d'euros. Le montant moyen de prime versée était de 789 euros, en augmentation par rapport aux années précédentes.
 
@@ -1598,7 +1524,6 @@ Les petites entreprises sont celles qui ont versé la plus grande part de la pri
 - et enfin, les entreprises de plus de 250 salariés ont versé un montant total de 1,5 milliard d’euros à 2,5 millions de salariés. Au regard de ces données, il apparaît que les entreprises de moins de 50 salariés non soumises à l’obligation de mettre en œuvre un dispositif de partage de la valeur versent en général un montant moyen de prime plus important que les autres entreprises. Ce dispositif, facile à mettre en œuvre et bien connu des employeurs, semble donc répondre à un besoin de redistribution de la valeur au sein de ces entreprises. Ainsi, plus de 25 % des salariés percevant une rémunération inférieure à 3 SMIC ont perçu une prime exceptionnelle au titre d’au moins une des trois PEPA. S’agissant de la PPV, en 2022, 20 % des salariés dont la rémunération est inférieure à 3 SMIC ont bénéficié de la prime.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 #### 1.2. CADRE CONSTITUTIONNEL
 
@@ -1615,7 +1540,6 @@ Il est de jurisprudence constante par la Cour de justice de l'Union européenne 
 -De déterminer les conditions du droit ou de l'obligation de s'affilier à un régime de sécurité sociale ou à telle ou telle branche de pareil régime ; - De définir les conditions requises pour l'octroi des prestations de sécurité sociale, du moment qu'il n'est pas fait, à cet égard, de discrimination entre nationaux et ressortissants des autres États membres.
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 Par conséquent, le champ d’application et l’organisation de la protection sociale obligatoire relevant de compétence exclusive des Etats membres (jurisprudence constante de la CJUE), la mesure n’est pas contraire aux règles fixées par les traités ou en découlant.
 
@@ -1642,7 +1566,6 @@ Enfin les partenaires sociaux ont souhaité inscrire la PPV au sein des disposit
 [^57]: 57 URSSAF caisse nationale
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -1673,7 +1596,6 @@ La mesure proposée modifie les modalités d’attribution et de versement de la
 d’épargne entreprise (PEE) et/ou un plan d’épargne retraite d’entreprise (PER) lorsqu’il(s) existe(nt), afin de faire de cette prime un véritable outil relevant de l’épargne salariale, à l’instar de l’intéressement ou de la participation. Cette mesure permettra aux salariés de bénéficier d’une exonération fiscale dans les conditions et limites prévues pour ces dispositifs ;
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 -enfin, il est proposé de reconduire pour trois ans, à compter du 1er janvier 2024,
 
@@ -1690,7 +1612,6 @@ Dans les entreprises de moins de 50 salariés, la PPV apparait comme une alterna
 Par ailleurs, juridiquement, les salariés des entreprises d’au-moins 50 salariés se voient garantir l’accès à un dispositif de partage de la valeur, ce qui n’est pas le cas des salariés des entreprises de moins de 50 salariés. La participation est en effet obligatoire dans les entreprises d’au-moins 50 salariés (articles L. 3322-1 à L.3322-5 du code du travail).
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 #### 4. ANALYSE DES IMPACTS DES DISPOSITIFS ENVISAGÉES
 
@@ -1721,7 +1642,6 @@ La possibilité de procéder à l’attribution de deux primes par an offrira é
 Permettre le versement d’une deuxième prime au cours de l’année introduit donc une souplesse au dispositif qui permettra sûrement aux entreprises de pouvoir verser des sommes plus importantes à leurs salariés, dans le respect des plafonds globaux d’exonérations.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 Pour les entreprises de moins de 50 salariés, la prolongation jusqu’au 31 décembre 2026 du régime social et fiscal applicable aux salariés dont la rémunération est inférieure à 3 SMIC ((62 899,20 € par an au 1er mai 2023), soit près de 15 millions de salariés58, sera un outil de pouvoir d’achat facilement mobilisable.
 
@@ -1748,7 +1668,6 @@ Cette prime donne lieu à un suivi par l’agence centrale des organismes de sé
 Néant.
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 #### 4.5.2. Impacts sur les personnes en situation de handicap
 
@@ -1785,7 +1704,6 @@ Néant.
 Même si en application de l’article L. 2271-1 2° du code du travail, la consultation de la commission nationale de la négociation collective, de l'emploi et de la formation professionnelle (CNNCEFP) n’est pas juridiquement nécessaire, celle-ci a été consultée le 12 mai 2023.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 Les conseils d’administration de la Caisse nationale de l'assurance maladie (CNAM), de la Caisse nationale d'assurance vieillesse (CNAV), de la Caisse nationale des allocations familiales (CNAF), de la Caisse nationale de solidarité pour l'autonomie (CNSA), de l'Agence centrale des organismes de sécurité sociale (ACOSS), la commission AT-MP du régime général de sécurité sociale, ont été consultés en application des articles L. 200-3 du code de la sécurité sociale prévoyant une saisine de ces organismes pour les mesures législatives qui entrent dans leur champ de compétence.
 
@@ -1802,7 +1720,7 @@ Les présentes dispositions entreront en vigueur le lendemain de la publication 
 Modalités d’application dans les départements et régions d’outre-mer :
 
 <!-- tableau id=p077-t507 pages=77 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1822,7 +1740,6 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 Les dispositions relatives à l'exonération d'impôt sur le revenu ne sont pas applicables à Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon, Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie ainsi que dans les Terres australes et antarctiques françaises.
 
@@ -1831,7 +1748,6 @@ Les dispositions relatives à l'exonération d'impôt sur le revenu ne sont pas 
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 ## Article 7 : Mettre en place un plan de partage de la valorisation de l’entreprise avec les salariés
 
@@ -1866,10 +1782,9 @@ L’actionnariat salarié permet aux salariés de posséder des actions de leur 
 [^59]: 59 Source : DARES Focus n° 7 de février 2020
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 <!-- tableau id=p080-t302 pages=80-82 -->
-Le tableau ci-dessous illustre l’impact des différents dispositifs d’épargne salariale dans les entreprises de 10 salariés ou plus :
+- **Titre** : Le tableau ci-dessous illustre l’impact des différents dispositifs d’épargne salariale dans les entreprises de 10 salariés ou plus :
 
 | Participation | 2020 | 2020 |
 | --- | --- | --- |
@@ -1907,15 +1822,12 @@ Le tableau ci-dessous illustre l’impact des différents dispositifs d’éparg
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 [^60]: 60 A titre illustratif, en 2020, 55 % des unités légales sont des entreprises individuelles (personnes physiques), les autres étant des sociétés (personnes morales), en particulier 13 % des unités légales sont des sociétés par actions simplifiée (SAS), 0,3 % des sociétés anonymes (SA) et 18 % des sociétés à responsabilité limitée (SARL, qui ne sont pas des sociétés par actions). Source : « Les entreprises en France », Insee Références, édition 2022, page 79 (https://www.insee.fr/fr/statistiques/fichier/6667157/ENTFRA22.pdf).
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 Le tableau ci-dessous illustre les principales formes d’actionnariat salariés61 :
 
@@ -1930,7 +1842,6 @@ Le Conseil constitutionnel a confirmé la positivité et la valeur constitutionn
 [^61]: 61 Source : DARES Focus n° 7 de février 2023
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 #### 1.3. CADRE CONVENTIONNEL
 
@@ -1961,7 +1872,6 @@ Une transcription fidèle aurait cependant empêché de porter ce dispositif en 
 [^62]: 62 Article 1 de la loi organique n° 2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 En conséquence, deux options existaient :
 
@@ -1988,7 +1898,6 @@ Le montant de référence attribué à chaque salarié peut différer selon les 
 Le pourcentage de variation de la valeur de l’entreprise correspond au taux de variation entre la valeur de l’entreprise déterminée à une date fixée par l’accord et la valeur de l’entreprise à l’issue d’un délai de trois ans débutant le lendemain de la date précitée. Pour les entreprises constituées sous forme de société dont les titres sont admis aux négociations sur un marché réglementé, la valeur de l’entreprise correspond à sa capitalisation boursière moyenne sur les trente derniers jours de bourse précédant chacune des deux dates. Pour les autres entreprises, la formule de valorisation de l’entreprise retenue est déterminée par l’accord et est la même aux deux dates d’appréciation de la valeur de l’entreprise.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 Le montant des primes distribuées à un même salarié ne peut, au titre d'un même exercice, excéder une somme égale aux trois quarts du montant du plafond annuel moyen retenu pour le calcul des cotisations de sécurité sociale.
 
@@ -2027,7 +1936,6 @@ l’entreprise;
 aux négociations sur un marché réglementé ;
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 -la date d’appréciation de la valeur de l’entreprise à l’entrée et la date trois ans plus tard
 
@@ -2058,7 +1966,6 @@ Le Gouvernement remettra au Parlement un rapport d’évaluation du dispositif a
 Le présent article n’a pas d’impact sur l’ordre juridique interne puisqu’il n’est pas codifié. Les dispositions seront codifiées avec la pérennisation du régime fiscal et social dans la loi de financement de la sécurité sociale pour 2024.
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 #### 4.1.2. Articulation avec le droit international et le droit de l’Union européenne
 
@@ -2071,7 +1978,6 @@ Néant.
 La mesure a un impact macroéconomique car elle devrait, d’une part favoriser le développement du partage de la valeur, au sein des entreprises et permettant une hausse de la productivité liée à la plus forte incitation des salariés à s’investir dans la performance de leur entreprise pourrait, à long terme, améliorer le PIB et d’autre part, en fidélisant les salariés bénéficiaires du plan de partage de la valorisation et donc en limitant les mouvements de main-d’œuvre qui ont connu, en 2022 un niveau record comme le montre le graphique ci-dessous.
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 #### 4.2.2. Impacts sur les entreprises
 
@@ -2102,7 +2008,6 @@ Le présent article crée un nouveau dispositif de partage de la valeur et renfo
 [^63]: 63 Source : DARES Focus n° 7 de février 2023
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 #### 4.5.2. Impacts sur les personnes en situation de handicap
 
@@ -2137,7 +2042,6 @@ Conformément à l’article L. 2271-1 2° du code du travail, la commission nat
 Les conseils d’administration de la Caisse nationale de l'assurance maladie (CNAM), de la Caisse nationale d'assurance vieillesse (CNAV), de la Caisse nationale des allocations familiales (CNAF), de la Caisse nationale de solidarité pour l'autonomie (CNSA), de l'Agence centrale des organismes de sécurité sociale (ACOSS), la commission AT-MP du régime général de sécurité sociale ont été consultés en application des articles L. 200-3 du code de la sécurité sociale prévoyant une saisine de ces organismes pour les mesures législatives qui entrent dans leur champ de compétence.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 Les avis ont été rendus les 2 mai (CNAV), 9 mai (CNAF, CNAM, CNSA), 10 mai (CAT-AT) et 12 mai 2023 (ACOSS).
 
@@ -2152,7 +2056,7 @@ Les présentes dispositions entreront en vigueur le lendemain de la publication 
 #### 5.2.2. Application dans l’espace
 
 <!-- tableau id=p090-t336 pages=90 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2178,7 +2082,6 @@ Les dispositions relatives à l'exonération d'impôt sur le revenu ne sont quan
 Des mesures d’application devront être prises par décret.
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 ## Article 8 : Coordination relative au placement de la prime de partage de la valeur et de la prime de valorisation de l’entreprise sur les plans d’épargne salariale et les plans d’épargne retraite d’entreprise et à leur traitement fiscal
 
@@ -2197,7 +2100,6 @@ Les articles 6 et 7 du présent projet de loi prévoient d’aligner, en tout ou
 Par ailleurs, si, pour ce qui concerne les PEE, PEI et les PERCO, le régime fiscal des prestations correspondantes versées pendant la phase de constitution des droits correspond bien à celui applicable à l’intéressement sans qu’il y ait lieu de modifier d’autres textes, ce n’est pas le cas pour les PERECO ainsi que pour les PERO.
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 #### 1.2. CADRE CONSTITUTIONNEL
 
@@ -2222,7 +2124,6 @@ Le présent article tire les conséquences de l'affectation sur les plans décid
 Le présent article garantit la cohérence des textes législatifs dans les différents codes qui sont nécessaires pour permettre l’alignement du régime fiscal applicable aux primes de partage de la valeur et aux primes de partage de valorisation de l’entreprise versées dans des plans d’épargne salariale ou des plans d’épargne retraite d’entreprise sur celui de l’intéressement dans les conditions prévues aux articles 6 et 7 du présent projet de loi. Il garantit ainsi que les sommes versées pendant la phase de constitution des droits suivent le régime fiscal prévu pour les versements effectués sur ces plans respectifs, et que les prestations versées pendant la phase de restitution des droits de ces plans issus des droits correspondant au versement de la prime de partage de la valeur ou de la prime de partage de la valorisation de l’entreprise sont exonérées lorsqu’elles sont versées sous forme de capital ou, en cas de versement sous forme de rente, imposées selon les règles applicables aux rentes viagères à titre onéreux.
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -2247,7 +2148,6 @@ Le présent article modifie les articles L. 3332-3 (PEE), L. 3333-4 (PEI) et L. 
 Néant.
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 #### 4.2. IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -2274,7 +2174,6 @@ Néant.
 [^64]: 64 Source : AFG - Gestion Info - Printemps 2023 du 27 mars 2023
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 #### 4.5. IMPACTS SOCIAUX
 
@@ -2303,7 +2202,6 @@ Néant.
 [^65]: 65 BENHAMOU S. ET DIAYE M.-A., 2011, « Participation des salariés et performance sociale : de nouveaux enjeux pour les entreprises françaises dans un contexte de sortie de crise », La Note d’analyse, n°210, Centre d’analyse stratégique, janvier.
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 #### 4.6. IMPACTS SUR LES PARTICULIERS
 
@@ -2334,7 +2232,6 @@ Les présentes dispositions entreront en vigueur le lendemain de la publication 
 Les dispositions du présent article seront applicables dans les collectivités relevant de l’article 73 de la Constitution ainsi que dans les collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, qui sont soumis au principe de l’identité législative.
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 En application de l’article L. 3431-1 du code du travail, les dispositions du présent article seront également applicables à Wallis-et-Futuna et dans les Terres australes et antarctiques dans les mêmes conditions que dans les autres départements de métropole, en Guadeloupe, Guyane, Martinique et à La Réunion, et dans les collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon.
 
@@ -2347,7 +2244,6 @@ Les dispositions relatives à l'exonération d'impôt sur le revenu ne seront qu
 Les modalités d’application seront précisées par décret.
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 # TITRE III- SIMPLIFIER LA MISE EN PLACE DES DISPOSITIFS DE PARTAGE DE LA VALEUR
 
@@ -2372,7 +2268,6 @@ Le salarié qui ne dispose que d’un accord d’intéressement perçoit immédi
 [^66]: 66 Art. L. 3314-9 du code du travail pour l'intéressement, D. 3324-21-2 et D. 3324-25 pour la participation
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 Ce dispositif semble surtout être utilisé au sein de grands groupes, l’administration ne possédant pas de données chiffrées sur son utilisation.
 
@@ -2389,7 +2284,6 @@ L’accord d’intéressement et l’accord de participation doivent prévoir le
 -l’affectation d’une quote-part de ces sommes au plan d’épargne pour la retraite collectif (Perco) ou au nouveau plan d’épargne retraite d’entreprise collectif, en cas d’absence de réponse de sa part.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 #### 1.2. CADRE CONSTITUTIONNEL
 
@@ -2416,7 +2310,6 @@ Dans la pratique, la loi étant silencieuse au sujet du versement d’avances d�
 [^67]: 67 C. cass. soc., 23 mai 2007, n° 1144 FS
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 #### 2.2. OBJECTIFS POURSUIVIS
 
@@ -2441,7 +2334,6 @@ Lorsque le trop-perçu a été affecté à un plan d’épargne salariale, il ne
 Un décret déterminera les conditions d’information des bénéficiaires.
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 #### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -2480,7 +2372,6 @@ Néant.
 Néant.
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 #### 4.5. IMPACTS SOCIAUX
 
@@ -2517,7 +2408,6 @@ Les salariés pourront bénéficier d’avances sur la participation et l’int�
 Néant.
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 #### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -2548,7 +2438,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Un décret déterminera les conditions d’information des bénéficiaires.
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 ## Article 10 : Sécuriser les accords d’intéressement qui prévoient des primes plus favorables aux bas salaires
 
@@ -2567,7 +2456,6 @@ Dans le cadre de la répartition en fonction de la présence et en fonction du s
 La mesure s’inscrit en conformité avec le principe constitutionnel de participation défini au huitième alinéa du préambule de la Constitution de 1946 qui dispose que « Tout travailleur participe par l’intermédiaire de ses délégués, à la détermination collective des conditions de travail ainsi qu’à la gestion des entreprises ».
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 Le droit du travail repose sur un socle constitutionnel qui énonce les droits et les libertés fondamentales. De nombreuses normes sociales figurent dans le Préambule de la Constitution de 1946 qui proclame les principes économiques et sociaux « particulièrement nécessaires à notre temps », parmi lesquels se trouvent le « droit d’obtenir un emploi », la liberté syndicale, le droit de grève, etc.
 
@@ -2598,7 +2486,6 @@ Instaurer cette disposition dans la loi au niveau de l’intéressement permettr
 Le présent article vise à sécuriser les dispositifs d’intéressement prévoyant une atténuation de la hiérarchie des salaires dans leurs modalités de répartition en fixant une règle claire au niveau de la loi, comme c’est déjà le cas pour la participation.
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -2631,7 +2518,6 @@ Néant.
 Le présent article n’a pas d’impact macroéconomique spécifique étant donné que l’enveloppe globale distribuée au titre de l’intéressement n’évolue pas.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 #### 4.2.2. Impacts sur les entreprises
 
@@ -2672,7 +2558,6 @@ Néant.
 Néant.
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 #### 4.6. IMPACTS SUR LES PARTICULIERS
 
@@ -2705,7 +2590,6 @@ Les dispositions du présent article seront applicables dans les collectivités 
 En application de l’article L. 3431-1 du code du travail, les dispositions du présent article seront également applicables à Wallis-et-Futuna et dans les Terres australes et antarctiques dans les mêmes conditions que dans les autres départements de mtropole, en Guadeloupe,
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 Guyane, Martinique et à La Réunion, et dans les collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon.
 
@@ -2716,7 +2600,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 ## Article 11 : Simplifier la procédure de révision du contenu des plans interentreprises
 
@@ -2735,7 +2618,6 @@ Les entreprises entrant dans le champ d’application géographique ou professio
 La modification de ces plans se fait par voie d’avenant qui doit en principe être conclu selon les mêmes formes que le plan initial. En application de l’article L. 3333-2 du code du travail, par renvoi aux articles L. 3332-3, L. 3332-4 et L. 3322-6 du même code, les plans d’épargne interentreprises peuvent être mis en place par accord avec les délégués syndicaux, un ou plusieurs salariés mandatés par une ou plusieurs organisations syndicales représentatives au sein de l’entreprise, le comité d’entreprise, directement avec les salariés à la majorité des 2/3 ou par décision unilatérale de l’employeur sous certaines conditions, cette dernière possibilité étant un ajout de la loi n° 2020-1525 du 7 décembre 2020 d'accélération et de simplification de l'action publique La règle veut que toute modification doit être approuvée par l’ensemble des entreprises adhérentes au plan.
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 Toutefois, pour les plans institués entre plusieurs entreprises prise individuellement et ouverts à l’adhésion d’autres entreprises, une procédure simplifié a été instituée par la loi n° 2015-990 du 06 août 2015, lorsque la modification concerne l’intégration de dispositions législatives ou règlementaires postérieures à l’institution du plan, la nature des sommes susceptibles d’être versées au plan, les différentes possibilités d’affectation des sommes recueillies et les différentes taux et plafond d’abondement proposés.
 
@@ -2762,7 +2644,6 @@ Néant.
 [^68]: 68 Article L. 3333-7 du code du travail
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 #### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -2787,7 +2668,6 @@ La procédure de modification simplifiée actuelle, oblige les organismes gestio
 Au vu de la faiblesse du taux de réponse des entreprises adhérentes, la procédure simplifiée reste complexe et lourde à mettre en œuvre et ne permet pas aux entreprises parties prenantes, et à leurs salariés, de pouvoir bénéficier rapidement des évolutions d’un plan d’épargne interentreprises, principalement au regard de l’offre financière notamment lorsqu’il s’agit d’ajouter de nouveaux supports de placement.
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -2812,7 +2692,6 @@ Par ailleurs, pour les modifications consistant uniquement en l’ajout de nouve
 #### Le présent article modifie l’article L. 3333-7 du code du travail.
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 #### 4.1.2. Articulation avec le droit international et le droit de l’Union européenne
 
@@ -2851,7 +2730,6 @@ Néant.
 Néant.
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 #### 4.5.3. Impacts sur l’égalité entre les femmes et les hommes
 
@@ -2884,7 +2762,6 @@ Conformément à l’article L. 200-3 du code de la sécurité sociale, le conse
 Conformément à l’article L. 723-12 II bis du code rural et de la pêche maritime, le Conseil central d’administration de la Mutualité sociale agricole a été saisi consulté le 10 mai 2023.
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 #### 5.2. MODALITÉS D’APPLICATION
 
@@ -2905,7 +2782,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 ## Article 12 : Permettre à la branche du travail temporaire d’aménager les modalités d’attribution de l’intéressement et de la participation
 
@@ -2930,7 +2806,6 @@ Est considérée comme salarié d’une entreprise toute personne ayant un contr
 En effet, l'emploi intérimaire correspond à la mise à disposition temporaire d'un salarié par une entreprise de travail temporaire auprès d’une entreprise cliente utilisatrice, afin d'exécuter une mission dans le cadre d'un remplacement temporaire d'un salarié, de travaux saisonniers ou d'un accroissement temporaire de l'activité.
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 D’après Prism’emploi70, chaque année près de 2,9 millions de salariés intérimaires sont mis à disposition d’entreprises utilisatrices pour des missions d’une durée variable comprise entre quelques heures et 18 mois. La durée moyenne des missions est de 2 semaines et la durée cumulée d’emploi annuelle est d’environ 3 mois.
 
@@ -2945,7 +2820,6 @@ La mobilisation des informations de la DSN peut apporter des éléments de quant
 [^70]: 70 Prism’emploi est l’organisation professionnelle patronale de la branche du travail temporaire. Représentant plus de 600 entreprises et groupes de travail temporaire, elle assure à ses adhérents une information et une analyse juridique, sociale et économique du secteur.
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 Les salariés dits « permanents » sont, quant à eux, les professionnels du recrutement et de l’intérim travaillant de façon fixe (non intérimaire) dans les agences d’emploi ou les sièges des établissements de travail temporaire (ETT). En 2020, ils étaient 28850 d’après le rapport de branche 2021 réalisé par Prism’emploi.
 
@@ -2960,7 +2834,6 @@ A. Les bénéficiaires :
 La part des salariés bénéficiant de la participation représente (en % des effectifs des entreprises versant de la participation) : environ 1/3 des CTT ; près de 80% des CDII ; la quasi-totalité des salariés permanents.
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 #### Part des bénéficiaires dans les effectifs des entreprises versant de la participation selon leur support contractuel
 
@@ -2973,7 +2846,7 @@ Salariés permanents 90%
 Au total et compte-tenu des volumes d’effectifs comparés, les salariés en CTT comptent pour 91% du nombre total de bénéficiaires des ETT tous types de contrats confondus.
 
 <!-- tableau id=p121-t411 pages=121 -->
-Par rapport à ce total, le nombre de bénéficiaires selon les types de salariés se répartit comme suit :
+- **Titre** : Par rapport à ce total, le nombre de bénéficiaires selon les types de salariés se répartit comme suit :
 
 | Répartition des salariés percevant de la répartition selon les types de contrats | Répartition des salariés percevant de la répartition selon les types de contrats |
 | --- | --- |
@@ -2984,7 +2857,6 @@ Par rapport à ce total, le nombre de bénéficiaires selon les types de salari�
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
 
 B. Les montants versés :
 
@@ -3017,12 +2889,9 @@ L’observation des bénéficiaires selon les types de contrats et par tranche d
 [^71]: 71 Dares enquête sur la participation
 
 <!-- p. 123 -->
-<!-- pied-page: 123 -->
-
-#### Répartition des bénéficiaires de la participation selon les montants et les catégories de salariés
 
 <!-- tableau id=p123-t159 pages=123 -->
-Répartition des bénéficiaires de la participation selon les montants et les catégories de salariés
+- **Titre** : Répartition des bénéficiaires de la participation selon les montants et les catégories de salariés
 
 | Montants | Salariés en CTT | Salariés en CDII | Salariés permanents | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -3048,7 +2917,6 @@ Répartition des bénéficiaires de la participation selon les montants et les c
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 L’analyse de la distribution des montants pour chaque catégorie de salariés en fonction de leur support contractuel, également déterminée par la durée des contrats, met en lumière des tendances distinctes. Ainsi, le montant de la participation des salariés en CTT est pour plus de 82% d’entre eux inférieur à 150€, c’est également le cas pour 61% des CDII et 41% des salariés permanents.
 
@@ -3057,7 +2925,7 @@ L’analyse de la distribution des montants pour chaque catégorie de salariés 
 Ce tableau permet de visualiser la répartition des montants sur une base 100 pour chaque type de contrat.
 
 <!-- tableau id=p124-t322 pages=124-125 -->
-A noter, près de 30% des intérimaires en CTT sont concernés par une participation inférieure à 50 euros.
+- **Titre** : A noter, près de 30% des intérimaires en CTT sont concernés par une participation inférieure à 50 euros.
 
 | Montants | Salariés en CTT | Salariés en CDII | Salariés permanents |
 | --- | --- | --- | --- |
@@ -3083,7 +2951,6 @@ A noter, près de 30% des intérimaires en CTT sont concernés par une participa
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- pied-page: 125 -->
 
 Les modalités actuelles d’attribution des primes de participation et d’intéressement sont donc peu adaptées au secteur du travail temporaire. Elles conduisent d’une part, à un très fort effet de dilution des sommes versées aux salariés, ce qui se traduit par le versement de sommes relativement faibles en matière d’épargne salariale, et d’autre part, à désinciter les entreprises du secteur de s’engager dans la négociation d’accords d’intéressement. La présence de très nombreux intérimaires dans l’entreprise conduit à répartir les sommes d’intéressement et de participation entre un très grand nombre de salariés, qui touchent donc individuellement des montants de primes relativement plus faibles.
 
@@ -3108,7 +2975,6 @@ d’intéressement ou d’un plan d’épargne salariale compte tenu du trop gra
 Ainsi, les entreprises de travail temporaire ne sont pas en mesure de développer une véritable politique RH en matière d’épargne salariale et ce au détriment des salariés.
 
 <!-- p. 126 -->
-<!-- pied-page: 126 -->
 
 #### 1.2. CADRE CONSTITUTIONNEL
 
@@ -3137,7 +3003,6 @@ La condition d’ancienneté pour bénéficier des dispositifs d’intéressemen
 L’article L. 3342-1 du code du travail prévoit en effet que le salarié doit avoir été mis à disposition d’entreprises utilisatrices pendant une durée minimale de 60 jours pour remplir la condition d’ancienneté permettant de bénéficier de l’intéressement ou de la participation.
 
 <!-- p. 127 -->
-<!-- pied-page: 127 -->
 
 Le souhait des signataires de l’ANI est de permettre à la branche du travail temporaire de pouvoir négocier sur ce sujet pour adapter cette règle fixée par la loi. Le législateur doit néanmoins encadrer cette négociation pour ne pas risquer une incompétence négative. De ce fait, la mesure relève du niveau législatif.
 
@@ -3158,7 +3023,6 @@ Le présent article prévoit que la branche du travail temporaire, par un accord
 Les organisations patronales et syndicales représentatives dans la branche constituent en effet le niveau adéquat pour fixer, le cas échéant, une condition d’ancienneté plus adaptée à la réalité sociale et économique de ce secteur et que devront respecter, une fois l’accord étendu, toutes les entreprises de travail temporaire souhaitant mettre en place un dispositif d’intéressement ou de participation.
 
 <!-- p. 128 -->
-<!-- pied-page: 128 -->
 
 #### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -3195,7 +3059,6 @@ Néant.
 Néant.
 
 <!-- p. 129 -->
-<!-- pied-page: 129 -->
 
 #### 4.5. IMPACTS SOCIAUX
 
@@ -3234,7 +3097,6 @@ Néant.
 Conformément à l’article L. 2271-1 2° du code du travail, la commission nationale de la négociation collective, de l'emploi et de la formation professionnelle (CNNCEFP) a consultée le 12 mai 2023.
 
 <!-- p. 130 -->
-<!-- pied-page: 130 -->
 
 Conformément à l’article L. 200-3 du code de la sécurité sociale, le conseil d’administration de l’Agence centrale des organismes de sécurité sociale a été consulté le 12 mai 2023.
 
@@ -3257,7 +3119,6 @@ En application de l’article L. 3431-1 du code du travail, les dispositions du 
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 131 -->
-<!-- pied-page: 131 -->
 
 # TITRE IV – DEVELOPPER L’ACTIONNARIAT SALARIÉ
 
@@ -3280,7 +3141,6 @@ La loi n° 2015-990 du 6 août 2015 pour la croissance, l'activité et l'égalit
 [^73]: 73 Communiqué de presse de la Fédération française des Associations d’Actionnaires Salariés et Anciens Salariés (FAS), 11ème édition de l’enquête « Benchmark FAS » de l’Actionnariat Salarié, 2022, Fédération française des Associations d’Actionnaires Salariés et Anciens Salariés : 11e édition du Benchmark FAS de l'actionnariat salarié - FAS.
 
 <!-- p. 132 -->
-<!-- pied-page: 132 -->
 
 La loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises a poursuivi cette facilitation de l’actionnariat salarié, notamment par une baisse du forfait social applicable à ce dernier pour toutes les entreprises de plus de 50 salariés.
 
@@ -3299,7 +3159,6 @@ En particulier, la détention d’actions gratuites permet aux salariés et aux 
 Le droit du travail repose sur un socle constitutionnel qui énonce les droits et les libertés fondamentales. De nombreuses normes sociales figurent dans le Préambule de la Constitution de 1946 qui proclame les principes économiques et sociaux « particulièrement nécessaires à notre temps », parmi lesquels se trouvent le « droit d’obtenir un emploi », la liberté syndicale, le droit de grève, etc.
 
 <!-- p. 133 -->
-<!-- pied-page: 133 -->
 
 Le Conseil constitutionnel a confirmé la positivité et la valeur constitutionnelle des droits sociaux en se référant principalement à la Déclaration de 1789 ainsi qu’au préambule de 1946.
 
@@ -3326,7 +3185,6 @@ La nécessité de légiférer se justifie par l’objectif de consolider l’ava
 [^75]: 75 Fédération européenne de l’actionnariat salarié dans les pays européens, Recensement.) économique annuel de l’actionnariat salarié dans les pays européens, 2022.
 
 <!-- p. 134 -->
-<!-- pied-page: 134 -->
 
 #### 2.2. OBJECTIFS POURSUIVIS
 
@@ -3353,7 +3211,6 @@ S’agissant de la possibilité de permettre le « rechargement » du plafond in
 -limiter ou non le plafond et son rechargement aux actions gratuites ou l’étendre aux actions onéreuses ;
 
 <!-- p. 135 -->
-<!-- pied-page: 135 -->
 
 -ou permettre ce rechargement au bout d’une durée plus ou moins longue.
 
@@ -3386,7 +3243,6 @@ capital social en ne tenant compte, pour l’appréciation de ce pourcentage, qu
 Le présent article modifie les articles L. 225-197-1 et L. 225-197-2 du code de commerce afin d’y modifier les plafonds globaux d’attribution gratuite d’actions conformément à l’option retenue et d’y ajouter un principe de renouvellement du plafond individuel tous les sept ans.
 
 <!-- p. 136 -->
-<!-- pied-page: 136 -->
 
 #### 4.1.2. Articulation avec le droit international et le droit de l’Union européenne
 
@@ -3413,7 +3269,6 @@ Pour mémoire, aux termes des dispositions du II de l’article 80 quaterdecies 
 [^76]: 76 Les salariés capitalistes et la performance de l'entreprise, Revue française de gestion 2008/3 (n°183), Xavier Hollandts et Zied Guedri, pages 35 à 50. Sur le même thème : Nicolas Aubert, Virgile Chassagnon et Xavier Hollandts, « Actionnariat salarié, gouvernance et performance de la firme : une étude de cas économétrique portant sur un groupe français coté », Revue d'économie industrielle, 154 | 2016, 151-176.
 
 <!-- p. 137 -->
-<!-- pied-page: 137 -->
 
 Dans une limite annuelle fixée à 300 000 €, le gain d’acquisition – non soumis au prélèvement à la source – est, par ailleurs, imposé au barème progressif de l’impôt sur le revenu dans la catégorie des traitements et salaires après application d’un abattement systématique de 50 % ou, le cas échéant, de l’abattement fixe applicable aux cessions de titres de PME réalisées par les dirigeants lors de leur départ à la retraite (abattement fixe de 500 000 € prévu à l’article 150‑0-D ter du CGI) complété, pour le surplus éventuel, de l’abattement de 50 %. Ce gain d’acquisition est soumis aux prélèvements sociaux sur les revenus du patrimoine au taux de 17,2 %.
 
@@ -3442,7 +3297,6 @@ Néant.
 Néant.
 
 <!-- p. 138 -->
-<!-- pied-page: 138 -->
 
 #### 4.5.4. Impacts sur la jeunesse
 
@@ -3471,7 +3325,6 @@ Conformément à l’article L. 2271-1 2° du code du travail, la commission nat
 Les conseils d’administration de la Caisse nationale de l'assurance maladie (CNAM), de la Caisse nationale d'assurance vieillesse (CNAV), de la Caisse nationale des allocations familiales (CNAF), de la Caisse nationale de solidarité pour l'autonomie (CNSA), de l'Agence centrale des organismes de sécurité sociale (ACOSS), la commission AT-MP du régime général de sécurité sociale, ont été consultés en application des articles L. 200-3 du code de la sécurité sociale prévoyant une saisine de ces organismes pour les mesures législatives qui entrent dans leur champ de compétence.
 
 <!-- p. 139 -->
-<!-- pied-page: 139 -->
 
 Les avis ont été rendus les 2 mai (CNAV), 9 mai (CNAF, CNAM, CNSA), 10 mai (CAT-AT) et 12 mai 2023 (ACOSS).
 
@@ -3492,7 +3345,6 @@ En revanche, dans les collectivités de Polynésie française et de Wallis-et-Fu
 Les présentes dispositions n’appellent aucune mesure d’application.
 
 <!-- p. 140 -->
-<!-- pied-page: 140 -->
 
 ## Article 14 : Promouvoir une épargne verte en demandant aux gestionnaires de fond de proposer des fonds verts
 
@@ -3513,7 +3365,6 @@ L'intéressement est un dispositif d'épargne salariale lié aux résultats ou a
 [^78]: 78 Source : Dares résultat n°19, op.cit.
 
 <!-- p. 141 -->
-<!-- pied-page: 141 -->
 
 Le salarié bénéficiaire de l'intéressement perçoit une prime dont le montant et les conditions de versement sont fixés par l'accord d'entreprise ou par la décision unilatérale. Le salarié peut demander le versement immédiat des sommes ou leur placement sur un plan d’épargne. Dans ce second cas, les sommes sont indisponibles pendant 5 ans, sauf cas de déblocage exceptionnel, mais sont exonérées d’impôt sur le revenu à l’issue de cette période de blocage. Les entreprises de moins de 250 salariés sont exonérées de forfait social sur les sommes versées dans le cadre de l’intéressement. En 2020, le montant total de brut d’intéressement distribué atteint 8,2 Md€ soit 1 850 € par bénéficiaire en moyenne (source : Dares, op. cit.).
 
@@ -3524,7 +3375,6 @@ Le plan d’épargne retraite collectif d’entreprise (PERECO) est un produit d
 A l’épargne salariale est également associée l’actionnariat salarié, un dispositif permettant d’associer les salariés au capital de leur entreprise. Il permet d’améliorer le partage de la valeur au sein de l’entreprise, d’associer les salariés à la stratégie de l’entreprise et de favoriser le développement d’une épargne de long-terme au service du financement des entreprises. Plusieurs dispositifs permettent d’accéder à l’actionnariat salarié : l’utilisation de l’épargne salariale et de l’abondement employeur pour investir dans des titres de l’entreprise, l’augmentation de capital réservée aux salariés adhérents au plan d'épargne d'entreprise, l’attribution d’actions gratuites et l’octroi de stock-options. Il convient de noter que l’abondement employeur pour des versements en actionnariat salarié est soumis à un taux de forfait social réduit à 10%, qui est même totalement supprimé en cas de versement volontaire des salariés. La France compte 3,5 millions d’actionnaires salariés (source : FAS). La moyenne de l’actionnariat salarié sur les entreprises du CAC40 est de 3,3 %. L’actionnariat salarié se matérialise principalement par la détention par le salarié de parts de FCPE d’actionnariat salarié (FCPE-AS) logées sur un plan d’épargne d’entreprise.
 
 <!-- p. 142 -->
-<!-- pied-page: 142 -->
 
 #### Statistiques 2022 (source : AFG)
 
@@ -3543,7 +3393,6 @@ L’introduction de l’obligation de présenter davantage de fonds prenant en c
 Néant.
 
 <!-- p. 143 -->
-<!-- pied-page: 143 -->
 
 #### 1.4. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -3568,7 +3417,6 @@ L’objectif visé au travers de cette mesure est de soutenir le développement 
 Néant.
 
 <!-- p. 144 -->
-<!-- pied-page: 144 -->
 
 #### 3.2. OPTION RETENUE
 
@@ -3601,7 +3449,6 @@ Sur les plus de 100 Mds€ d’épargne salariale qui ne sont pas déjà placés
 [^79]: 79 Crée par décret en janvier 2016, le label ISR est destiné à faciliter la sélection de placements responsables et durables. Créé et soutenu par le ministère de l'Économie et des Finances, il vise à promouvoir les produits d'investissement socialement responsables (ISR) pour les épargnants en France et en Europe
 
 <!-- p. 145 -->
-<!-- pied-page: 145 -->
 
 #### 4.2.3. Impacts budgétaires
 
@@ -3642,7 +3489,6 @@ Néant.
 Néant.
 
 <!-- p. 146 -->
-<!-- pied-page: 146 -->
 
 #### 4.7. IMPACTS ENVIRONNEMENTAUX
 
@@ -3673,7 +3519,6 @@ En revanche, dans les collectivités de Polynésie française et de Wallis-et-Fu
 La liste des labels éligibles, ainsi que leurs modalités de délivrance le cas échéant, seront précisées par décret.
 
 <!-- p. 147 -->
-<!-- pied-page: 147 -->
 
 ## Article 15 : Améliorer la gouvernance des fonds
 
@@ -3702,7 +3547,6 @@ Néant.
 Néant.
 
 <!-- p. 148 -->
-<!-- pied-page: 148 -->
 
 #### 1.4. ÉLÉMENTS DE DROIT COMPARÉ
 
@@ -3737,7 +3581,6 @@ Il est proposé de modifier l’article L.214-164 du code monétaire et financie
 #### Le présent article modifie l’article L.214-164 du code monétaire et financier.
 
 <!-- p. 149 -->
-<!-- pied-page: 149 -->
 
 #### 4.1.2. Articulation avec le droit international et le droit de l’Union européenne
 
@@ -3780,7 +3623,6 @@ Néant.
 Néant.
 
 <!-- p. 150 -->
-<!-- pied-page: 150 -->
 
 #### 4.5.4. Impacts sur la jeunesse
 
@@ -3817,7 +3659,6 @@ Les présentes dispositions entreront en vigueur le lendemain de la publication 
 Ces dispositions sont applicables dans les collectivités relevant de l’article 73 de la Constitution ainsi que dans les collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, qui sont soumises à l’article 74 de la Constitution régies par le principe d’identité législative s’agissant des matières relevant de la compétence de l’Etat. Or, en matière économique et financière, l’Etat est bien compétent dans ces trois collectivités.
 
 <!-- p. 151 -->
-<!-- pied-page: 151 -->
 
 S’agissant des collectivités du Pacifique régies par le principe de spécialité législative (Wallis-et-Futuna, de la Polynésie française, de la Nouvelle-Calédonie) et pour lesquelles la compétence en matière économique et financière est bien dévolue à l’Etat, la mesure envisagée nécessite, en revanche, l’insertion d’une mention expresse d’applicabilité pour les collectivités de Wallis-et-Futuna, de la Polynésie française, de la Nouvelle-Calédonie.
 
@@ -3841,7 +3682,6 @@ Les présentes dispositions n’appellent aucune mesure d’application.
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- pied-page: 154 -->
 
 <!-- tableau id=p154-t071 pages=154 -->
 |  |  | par l’inspection du travail * Pour les entreprises non soumise à l’obligation de participation : accord collectif ou décision unilatérale exclusivement en cas de désaccord |  | d’entreprise |  |  | CRDS Exonération forfait social pour les entreprises de moins de 50 salariés Si régime d’autorité aucune exonération sociale possible | exonération d’IR dans la limite du plafond si placement Pour les salariés, les sommes bloquées dans le cadre de l’application du régime d’autorité sont exonérées d’impôt sur le revenu (BOI-RSA-ES-10-20, § 60). |
@@ -3850,7 +3690,6 @@ Les présentes dispositions n’appellent aucune mesure d’application.
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- pied-page: 155 -->
 
 <!-- tableau id=p155-t074 pages=155 -->
 |  |  |
@@ -3879,7 +3718,6 @@ Les présentes dispositions n’appellent aucune mesure d’application.
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- pied-page: 156 -->
 
 Exonération de cotisations sociales dans la limite du plafond
 

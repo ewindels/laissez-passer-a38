@@ -347,7 +347,7 @@ Pour remplir ces objectifs sont mis à contribution les programmes suivants : 15
 ### Délais de traitement des documents administratifs et des demandes de titres, de la prise de rendez-vous jusqu’à la délivrance au demandeur
 
 <!-- tableau id=p021-t341 pages=21 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -382,7 +382,7 @@ Le délai moyen de délivrance des visas de court séjour correspond à la moyen
 ### Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p022-t177 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -412,7 +412,7 @@ La montée en puissance des moyens de traitement s’est poursuivie en 2026 grâ
 ### Part des étudiants étrangers en mobilité internationale inscrits en Licence, en Master et en Doctorat sur l'ensemble des inscrits de ces mêmes formations
 
 <!-- tableau id=p022-t589 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -450,7 +450,7 @@ Depuis 2018, le plan « Bienvenue en France » a permis de proposer des simplifi
 ### Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
 <!-- tableau id=p023-t601 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -491,7 +491,7 @@ La proportion d’étrangers dans les recrutements d’enseignants-chercheurs a 
 ### Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p024-t584 pages=24 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -520,7 +520,7 @@ S’agissant de l’instruction des demandes en outre-mer, pour la caisse géné
 ### Pourcentage des dossiers d'aide médicale de l'Etat contrôlés
 
 <!-- tableau id=p025-t409 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,7 +551,7 @@ Pour l’année 2026, il a été demandé aux services de l’agent comptable de
 ### Nombre de retours forcés exécutés
 
 <!-- tableau id=p026-t242 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -594,7 +594,7 @@ Le « plan CRA 3000 » prévoit une augmentation du nombre de places de rétenti
 ### Nombre d'éloignements et de départs aidés exécutés
 
 <!-- tableau id=p027-t177 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,7 +626,7 @@ Pour 2028, la cible est portée à 12 000 éloignements et départs. Le dévelop
 ### DPT-Lutte contre les filières
 
 <!-- tableau id=p027-t709 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -687,7 +687,7 @@ Pour remplir ces objectifs, le programme 104 - Intégration et accès à la nati
 ### Efficience de la formation linguistique dans le cadre du CIR
 
 <!-- tableau id=p031-t327 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -738,7 +738,7 @@ Sous-indicateur 3 : Un taux de conformité de 89 % aux exigences de la grille d�
 ### Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p032-t438 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -807,7 +807,7 @@ Pour remplir ces objectifs sont mis à contribution les programmes suivants : 16
 ### Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p037-t327 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -855,7 +855,7 @@ Ainsi, l’Office pourra significativement réduire le délai d’instruction en
 ### Délai moyen constaté de jugement des affaires devant le Conseil d’État, les cours administratives d’appel, les tribunaux administratifs et la Cour nationale du droit d’asile et délai prévisible moyen de jugement devant le Tribunal du stationnement payant
 
 <!-- tableau id=p038-t426 pages=38 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -885,7 +885,7 @@ Devant la Cour nationale du droit d’asile, le délai moyen constaté global, d
 ### Proportion d'affaires en stock enregistrées depuis plus de 2 ans au Conseil d'État, dans les cours administratives d'appel et dans les tribunaux administratifs et depuis plus d'un an à la Cour nationale du droit d'asile et au Tribunal du stationnement payant
 
 <!-- tableau id=p039-t205 pages=39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -911,7 +911,7 @@ Pour la Cour nationale du droit d’asile la proportion d’affaires en stock en
 ### Taux d'annulation des décisions juridictionnelles
 
 <!-- tableau id=p039-t583 pages=39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -940,7 +940,7 @@ Le taux d’annulation par le Conseil d’État des décisions de la Cour nation
 ### Nombre d'affaires réglées par agent de greffe
 
 <!-- tableau id=p040-t278 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -972,7 +972,7 @@ Pour ce qui concerne les agents de greffe, l’utilisation de données brutes da
 ### Nombre d'affaires réglées par membre du Conseil d'État, par magistrat des tribunaux administratifs et des cours administratives d'appel, ou par rapporteur de la Cour nationale du droit d'asile
 
 <!-- tableau id=p040-t675 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,7 +1009,7 @@ L’effectif réel moyen permet de mesurer la capacité de travail réelle dont 
 ### Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p041-t457 pages=41 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1056,7 +1056,7 @@ Pour 2028 et 2029, la cible est maintenue à 85 %. Ce niveau élevé doit permet
 ### Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p042-t537 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1102,7 +1102,7 @@ La mise en œuvre progressive de ces mesures devrait contribuer à réduire les 
 ### PROGRAMME P303 – Immigration et asile
 
 <!-- tableau id=p046-t203 pages=46 -->
-Mission : Immigration, asile et intégration Responsable du programme : Laurent TOUVET, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Laurent TOUVET, Directeur général des étrangers en France
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,10 +1128,8 @@ Les crédits de l’action s’élèvent à 0,52 M€ en AE et en CP au PLF 2027
 
 Les dépenses de fonctionnement propres à la sous-direction des visas sont quant à elle en partie transférées depuis le 1er janvier 2016, sur le programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
-#### Action 02 « Garantie de l’exercice du droit d’asile »
-
 <!-- tableau id=p047-t233 pages=47 -->
-Action 02 « Garantie de l’exercice du droit d’asile »
+- **Titre** : Action 02 « Garantie de l’exercice du droit d’asile »
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2025 › Autorisations d’engagement | Exécution 2025 › Crédits de paiement | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1148,10 +1146,8 @@ Cette action finance également l’allocation pour demandeurs d’asile (ADA), 
 
 Les bénéficiaires de la protection temporaire (BPT) sont également éligibles à cette allocation. La dotation programmée au PLF 2027 s’élève à 1 526,6 M€ en AE et 1 315,0 M€ en CP. Les AE augmentent de 15 % par rapport à la LFI 2026 (+196,4 M€), tandis que les CP diminuent de 4,0 % (−54,6 M€).
 
-#### Action 3 – Lutte contre l’immigration irrégulière
-
 <!-- tableau id=p047-t712 pages=47 -->
-Action 3 – Lutte contre l’immigration irrégulière
+- **Titre** : Action 3 – Lutte contre l’immigration irrégulière
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2025 › Autorisations d’engagement | Exécution 2025 › Crédits de paiement | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1203,7 +1199,7 @@ Au total, 164,1 M€ en AE et 164,2 M€ en CP ont été disponibles et intégra
 ### PROGRAMME P104 – Intégration et accès à la nationalité française
 
 <!-- tableau id=p049-t451 pages=49 -->
-Mission : Immigration, asile et intégration Responsable du programme : Laurent TOUVET, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Laurent TOUVET, Directeur général des étrangers en France
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1312,7 +1308,7 @@ Sur le programme 104, les crédits délégués aux RBOP régionaux pour l’accu
 ### PROGRAMME P151 – Français à l'étranger et affaires consulaires
 
 <!-- tableau id=p054-t424 pages=54 -->
-Mission : Action extérieure de l'État Responsable du programme : Pauline CARMONA, Directrice des Français à l’étranger et de l'administration consulaire (DFAE)
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Pauline CARMONA, Directrice des Français à l’étranger et de l'administration consulaire (DFAE)
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1342,7 +1338,7 @@ L’instruction des demandes de visa s’inscrit dans le cadre d’un processus 
 Depuis le 1er janvier 2025, l’ensemble des effectifs ainsi que la masse salariale des programmes 151, 185 et 209 (et les crédits associés) ont été transférés vers le programme 105. Les crédits de titre 2 sont donc imputés sur l’action 10 - Personnel concourant à l’action « instruction des demandes de visa » du programme 105.
 
 <!-- tableau id=p055-t401 pages=55 -->
-Les crédits hors titre 2 (HT2) sont ceux alloués aux fins de règlement des frais de contentieux de refus de visa, activité rattachée au programme 151 HT2 depuis le 1er janvier 2022.
+- **Titre** : Les crédits hors titre 2 (HT2) sont ceux alloués aux fins de règlement des frais de contentieux de refus de visa, activité rattachée au programme 151 HT2 depuis le 1er janvier 2022.
 
 | Programme 151 « Français à l’étranger et affaires consulaires » | Exécution 2025 › Autorisations d’engagement | Exécution 2025 › Crédits de paiement | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1401,7 +1397,7 @@ Cette action concerne le personnel mobilisé pour l’activité d’instruction 
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p057-t256 pages=57 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1461,7 +1457,7 @@ Depuis 2024, il n’y a plus d’agents affectés à la cellule « Ukraine » au
 ### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p059-t298 pages=59 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1499,16 +1495,16 @@ Les crédits consacrés par ce programme à la politique transversale correspond
 Sous l’autorité des recteurs d’académie, l’enseignement primaire est piloté au niveau départemental par les inspecteurs d’académie, directeurs académiques des services de l’éducation nationale (IA-DASEN). En 2023-2024, 38 461 élèves allophones nouvellement arrivés relevant d’un besoin pédagogique d’enseignement en français langue seconde étaient scolarisés en école élémentaire, soit une diminution d’environ 6 % par rapport à l’année précédente.
 
 <!-- tableau id=p060-t544 pages=60 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premier degré au cours des six dernières années :
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premier degré au cours des six dernières années :
 
 | Premier degré | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombres d’élèves allophones nouvellement arrivés (EANA) | 30 854 | nd | 28 748 | 35 374 | 40 954 | 38 461 |
 | Dont effectifs d’EANA en UPE2A et UPE2A-NSA | 18 868 | nd | 16 994* | 20 291 | 24 421 | 24 615 |
 | Dont effectifs d’élèves en modules de suivi FLS | 7 689 | nd | 6 958* | 9 189 | 9 491 | 8 846 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : France métropolitaine + DOM
+- **Source** : MEN-DEPP Champ : France métropolitaine + DOM
+<!-- /tableau -->
 
 NSA : non scolarisés antérieurement *Hors Bouches du Rhône dont les données, incomplètes sur ces items, n’ont pu être exploitées pour l’année scolaire 2020/2021
 
@@ -1520,7 +1516,7 @@ Les nouvelles modalités d’enquête pour l’année 2016 - 2017 ont permis de 
 ### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p061-t190 pages=61 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1552,18 +1548,17 @@ Certains nouveaux arrivants, âgés de 16 à 18 ans, peuvent être accueillis da
 <!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p062-t153 pages=62 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des six dernières années :
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des six dernières années :
 
 | Second degré | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombres d’élèves allophones nouvellement arrivés (EANA) | 37 055 | nd | 35 816 | 42 061 | 48 507 | 50 038 |
 | Dont effectifs d’EANA en UPE2A et UPE2A-NSA | 25 920 | nd | 25 056* | 30 060 | 33 417 | 35 872 |
 | Dont effectifs d’élèves en modules de suivi FLS | 7 903 | nd | 6 204* | 8 434 | 9 830 | 8 834 |
+
+- **Source** : MEN-DEPP
+- **Champ** : France métropolitaine + DOM NSA : non scolarisés antérieurement
 <!-- /tableau -->
-
-Source : MEN-DEPP
-
-Champ : France métropolitaine + DOM NSA : non scolarisés antérieurement
 
 *Hors Bouches du Rhône dont les données, incomplètes sur ces items, n’ont pu être exploitées pour l’année scolaire 2020/2021
 
@@ -1572,7 +1567,7 @@ Les nouvelles modalités d’enquête pour l’année 2016 - 2017 ont permis de 
 ### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p062-t489 pages=62 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1606,7 +1601,7 @@ Les ateliers OEPRE proposés sont des formations gratuites au sein des écoles e
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p063-t400 pages=63 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1671,7 +1666,7 @@ Les principaux opérateurs de ce programme sont les établissements publics à c
 ### PROGRAMME P165 – Conseil d'État et autres juridictions administratives
 
 <!-- tableau id=p066-t410 pages=66 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Marc GUILLAUME, Vice-président du Conseil d'État
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Marc GUILLAUME, Vice-président du Conseil d'État
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1737,7 +1732,7 @@ Dans ce contexte, et compte tenu de la réforme territoriale de la Cour qui a n�
 ### PROGRAMME P101 – Accès au droit et à la justice
 
 <!-- tableau id=p068-t498 pages=68 -->
-Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1821,7 +1816,7 @@ L’action 02 est mise en œuvre par l’administration centrale du ministère d
 ### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p071-t346 pages=71 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Étienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Étienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1877,7 +1872,7 @@ Dans un contexte migratoire en tension, les services des préfectures en charge 
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p073-t190 pages=73 -->
-Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1978,7 +1973,7 @@ Pour répondre au défi des transferts de retenus de longue distance, la directi
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p078-t190 pages=78 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2105,7 +2100,7 @@ Au sein de la direction de la gendarmerie nationale, les actions présentées ci
 ### PROGRAMME P183 – Protection maladie
 
 <!-- tableau id=p082-t282 pages=82 -->
-Mission : Santé Responsable du programme : Pierre Pribile, Directeur de la sécurité sociale
+- **Titre** : Mission : Santé Responsable du programme : Pierre Pribile, Directeur de la sécurité sociale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2167,7 +2162,7 @@ Concernant les autres dispositifs :
 ### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p084-t190 pages=84 -->
-Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2225,7 +2220,7 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 ### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
 <!-- tableau id=p086-t200 pages=86 -->
-Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Jérôme D'HARCOURT, Délégué interministériel pour l’hébergement et l’accès au logement des personnes sans abri ou mal logées
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2299,7 +2294,7 @@ En 2026, l’extinction progressive des dispositifs exceptionnels se poursuit, a
 ### PROGRAMME P155 – Soutien des ministères sociaux
 
 <!-- tableau id=p089-t190 pages=89 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2338,7 +2333,7 @@ LFI 2026 et PLF 2027 : les moyens consacrés en 2026 et 2027 à la politique tra
 ### PROGRAMME P304 – Inclusion sociale et protection des personnes
 
 <!-- tableau id=p090-t334 pages=90 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2362,10 +2357,8 @@ L’action 18 du programme 304 « Aide à la vie familiale et sociale » des anc
 <!-- p. 91 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
-#### CONTRIBUTION DU PROGRAMME À LA POLITIQUE DE L’IMMIGRATION ET DE L’INTEGRATION
-
 <!-- tableau id=p091-t141 pages=91 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE DE L’IMMIGRATION ET DE L’INTEGRATION
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE DE L’IMMIGRATION ET DE L’INTEGRATION
 
 |  | Exécution 2025 | Exécution 2025 | LFI 2026 | LFI 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |

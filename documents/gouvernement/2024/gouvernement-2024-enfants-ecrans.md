@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # Enfants et écrans
 
@@ -27,7 +26,6 @@ errata: []
 # Avril 2024
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## PRÉAMBULE
 
@@ -50,7 +48,6 @@ Face à la marchandisation de nos enfants, la Commission propose de reprendre le
 Ce qui fait la richesse d’une Nation, c’est sa jeunesse, et la nôtre n’est pas à vendre.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 # Sommaire
 
@@ -77,7 +74,6 @@ Ce qui fait la richesse d’une Nation, c’est sa jeunesse, et la nôtre n’es
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 <!-- sommaire -->
   - 4.2- Axe n°2 : Protéger, plutôt que contrôler, les enfants : une bataille qui doit se mener et peut se gagner auprès des acteurs économiques — p. 87
@@ -91,7 +87,6 @@ Ce qui fait la richesse d’une Nation, c’est sa jeunesse, et la nôtre n’es
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ## SYNTHESE
 
@@ -110,12 +105,10 @@ Au cours de ces travaux, les membres de la Commission ont acquis la conviction q
 -les enfants, à l’image de leurs parents, évoluent dans  un univers dans lequel les écrans et le numérique occupent une place prépondérante. Les enfants sont ainsi très largement exposés (10 écrans en moyenne par foyer !), et de plus en plus jeunes, aux écrans, que ce soit au sein de leur domicile, à l’école, dans l’espace public, ou compte tenu des équipements dont ils peuvent disposer pour leurs usages propres ; - un consensus scientifique net se dégage sur les conséquences néfastes des écrans sur plusieurs aspects de la santé somatique des enfants et des adolescents. En particulier, l’utilisation des écrans contribue, directement ou indirectement, selon une relation dose-effet, aux déficits de sommeil, à la sédentarité et au manque d’activité physique, à l’obésité et à l’ensemble des pathologies chroniques qui en découlent, ainsi qu’aux problèmes de vue (développement de la myopie et risques possibles pour la rétine liés à l’exposition à la lumière bleue). Des interrogations, non encore tranchées par la science, sur les effets de l’exposition aux ondes électromagnétiques ainsi que sur l’impact éventuel de l’exposition à des substances présentes dans les terminaux numériques et reconnues comme étant des perturbateurs endocriniens invitent, à ce stade, à la prudence, en particulier dans les périodes de forte vulnérabilité comme la grossesse ; - les études sur les conséquences des écrans sur le neurodéveloppement des enfants et des adolescents nécessitent encore d’être approfondies ; et tout en reconnaissant les difficultés attachées aux conditions de ces études pour établir des liens de causalité, et l’importance d’autres facteurs environnementaux, les données nous incitent à aller vers une régulation des usages. La Commission souhaite en particulier appeler à une grande vigilance, a minima jusqu’aux 4 ans de l’enfant, dans l’usage qui est fait des outils en leur présence par les parents, mais aussi plus généralement par les professionnels en lien avec la petite enfance : mécaniquement, cette « technoférence » qui affecte la quantité et la qualité des interactions avec l’enfant peut altérer, en cascade, les capacités socio-émotionnelles et le développement du langage. L’adolescence est aussi une période vulnérable à ce titre sur le plan psycho-comportemental ; - la notion « d’addiction aux écrans » en tant que telle n’est pas encore reconnue par la science, mais les « écrans », et en particulier l’utilisation des réseaux sociaux, semblent être, au-delà des bénéfices qu’ils peuvent apporter, des facteurs de risque supplémentaires lorsqu’il y a une vulnérabilité préexistante chez un enfant ou un adolescent, notamment de dépression ou d’anxiété. Dans un contexte de diffusion massive des usages numériques, et de forte fragilisation ces dernières années du bien-être mental des adolescents, notamment des jeunes filles, la recherche doit progresser pour éclairer les décideurs, mais l’attention doit être acquise dès à présent à l’endroit des conceptions délétères de certains services numériques ; - l’accès non maitrisé des enfants aux écrans et l’insuffisante régulation des contenus auxquels les mineurs peuvent être exposés, en matière de pornographie et d’extrême violence, font peser un risque élevé sur leur équilibre, voire parfois leur sécurité, a fortiori si le dialogue avec les adultes n’est que peu construit. Ils soulèvent, plus largement, des questions sur le plan sociétal, par exemple avec la diffusion massive de certains stéréotypes ou représentations délétères sur les relations entre les hommes et les femmes, sur la sexualité, sur le « vivre ensemble ». Les risques d’enfermement provoqués par les bulles algorithmiques doivent être davantage considérés, et les représentations délétères déconstruites. Les dangers liés à la pédocriminalité n’ont jamais été aussi élevés, et peuplent tous les espaces numériques sur lesquels se retrouvent les mineurs (jeux vidéo, forums et messageries notamment).
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Les pouvoirs publics et les différents acteurs du numérique ne sont pas restés inactifs face à l’émergence et à l’amplification de ces différents risques. Mais le sujet est hautement complexe, favorisant un sentiment d’impuissance voire de renoncement. À ce titre, les engagements européens nouveaux attachés au Digital Services Act (DSA) tout juste entré en vigueur, portés par la France au moment de sa présidence, constituent une fenêtre d’opportunité essentielle pour agir. Ils doivent s’articuler avec une intention politique en France qui grandit et se traduit dans plusieurs initiatives législatives récentes, qui ont l’intérêt de porter cette question à l’agenda public, mais gagneraient en efficacité en étant attachées à une stratégie collective clarifiée.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 *
 
@@ -132,7 +125,6 @@ Le premier axe recommande de s’attaquer avec force aux conceptions addictogèn
 Le deuxième axe vise à sortir de l’ornière du seul contrôle parental, qui présente ses limites, pour privilégier, grâce à la mobilisation de tous, des solutions technologiques permettant de passer à l’échelle la protection des mineurs contre les contenus illégaux, et ce quelle que soit la porte d’entrée dans le numérique (portable, box, Wi-Fi, à domicile, dans les établissements scolaires…). Ces solutions gagneront en efficacité si le choix est fait d’avancer plus avant sur les impératifs de mise en interopérabilité des différents services numériques, et notamment des grandes plateformes. Elles devront veiller à encadrer l’expérience des mineurs, ce qu’ils demandent, tout en respectant les espaces qui doivent être les leurs. La protection doit aussi être celle de la santé physique des enfants, et des programmes de recherche et d’innovation doivent mieux émerger pour traiter des questions somatiques, comme de la vision par exemple. Pour chaque étape du déploiement de services numériques devra en outre être intégrée l’évaluation de leur impact environnemental.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Le troisième axe assume de promouvoir une progressivité dans l’accès aux écrans et les usages qui en sont faits par les mineurs, en fonction de leur âge. Cette logique de « parcours » échelonné, raisonné et accompagné, doit permettre de ne plus « lâcher » les enfants et les adolescents dans le monde numérique sans soutien, ni éducation. Elle doit permettre de sécuriser au mieux les enfants, en les préparant, et de les conduire vers une conquête progressive de leur autonomie numérique en protégeant tout particulièrement les plus jeunes des usages et pratiques inappropriés. Dans cette logique, la Commission propose des bornes d’âge « repères », qu’il s’agira de réévaluer régulièrement pour tenir compte des avancées de la science, comme des enjeux de protection.
 
@@ -147,7 +139,6 @@ Cette approche progressive doit se décliner dans le cadre scolaire, avec la né
 Le quatrième axe insiste sur l’urgence à former et accompagner les enfants et les adolescents au numérique, à l’école comme en dehors. Cette formation doit gagner en ampleur, en progressivité et en articulation avec les enjeux propres aux enfants et aux adolescents ; elle doit s’accompagner sur le terrain par la mise en visibilité d’adultes référents capables de répondre aux interrogations des enfants et des adolescents, y compris s’ils souhaitent les évoquer dans un cadre plus intime que la salle de classe. L’éducation à toutes les humanités doit aussi faire place aux phénomènes d’amplification des difficultés poussés par le numérique. Au-delà des enjeux de formation, la Commission insiste sur le besoin de déployer des « contre-mesures » pour compenser ou limiter certains des effets des écrans sur le sommeil et la sédentarité notamment. Enfin, la Commission appelle à massifier, par un engagement majeur et volontariste de toute la société, toutes les propositions alternatives aux écrans, pour donner envie et possibilité aux enfants et aux adolescents de s’investir autrement. La Commission a la conviction que les seules limitations, même bien comprises, ne seront pas suffisantes : les enfants et les adolescents ont besoin de retrouver l’intérêt que la société leur doit, de renouer avec le contact humain, de voir des aires de jeux, y compris de société, peupler les espaces urbains, les lieux d’attente et de transport. C’est cela faire place aux besoins des enfants.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Le cinquième axe s’intéresse aux adultes, et en particulier à tous ceux qui interviennent auprès des enfants et des adolescents, à commencer par leurs parents. Il convient en particulier d’amplifier le mouvement d’aide à la parentalité, mais aussi d’outiller et de former les enseignants et plus largement l’ensemble des professionnels ou bénévoles au contact des jeunes. Dans le même temps, l’ensemble de la société doit donner l’exemple, sans lequel les mineurs auront du mal à suivre. Il convient de promouvoir des lieux et des temps « déconnectés », d’organiser des rituels et défis symboliques de déconnexion, de veiller au respect de la vie des parents alors que le télétravail s’est largement diffusé brouillant ainsi la frontière entre vie personnelle et vie professionnelle. C’est à cette condition, dans l’intérêt de tous, et des mineurs en particulier, que les « écrans » pourront retrouver leur juste place.
 
@@ -158,7 +149,6 @@ Enfin, le sixième axe présente les propositions nécessaires, selon la Commiss
 La Commission formule le vœu que ces principes puissent être mobilisés ensemble, et fonder la première étape d’une vision collective et transpartisane, qui seule pourra créer le dépassement salutaire pour l’évolution durable des comportements et l’émergence d’une proposition à hauteur du périple de l’enfance et de l’adolescence.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ## INTRODUCTION
 
@@ -177,7 +167,6 @@ L’essentiel est de prendre conscience, dans une société vieillissante, que p
 Nous ne pouvons accepter que les enfants deviennent des marchandises, cibles de notifications infinies, scotchés à des systèmes de récompense pensés par des experts en sciences du comportement pour être irrésistibles, avec un temps libre qui devient fortement digitalisé. Nous ne pouvons accepter que leur esprit, leur temps, leur vie, soient assimilables à des données monnayables à l’envie. Là où le numérique peut être utile, là où il est susceptible de changer en mieux la vie des enfants, il faut l’utiliser sans risque pour leur santé physique et mentale. Là où les enfants deviennent la proie de mécaniques enfermantes, il faut le refuser.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 Cette ambition est exigeante ; elle réclame un engagement de tous : elle ne peut se concevoir qu’en réinvestissant la parole et les besoins des enfants eux-mêmes, qu’en redonnant du sens et un cadre à l’expérience numérique, qu’en organisant un passage à grande échelle de la formation au numérique et à ses codes, et qu’en assumant de faire des changements et des investissements parfois radicaux du côté des adultes.
 
@@ -188,7 +177,6 @@ Dans ses travaux, la Commission s’est fondée sur les principes clés suivants
 -la recherche de cohérence et de progressivité : les injonctions paradoxales et les confusions qui sont pléthores ne permettent ni aux enfants ni à leurs familles de mettre du sens dans les libertés et les limites qui doivent être posées et expliquées. Il faut absolument un investissement majeur dans la recherche, avec toutes les disciplines, avec des coalitions fortes entre les acteurs de la société civile, pour mieux éclairer du point de vue de la science les impacts des « écrans » sur les enfants. Des controverses existent aujourd’hui sur le plan scientifique, notamment car passer de la mise en évidence de corrélations à la démonstration d’une relation de causalité est difficile. La Commission considère néanmoins que le temps de la recherche et de ces incertitudes ne sont pas incompatibles, y compris en mobilisant le principe de précaution, avec la fixation dès à présent d’un projet et de recommandations fortes et lisibles par la société. Il s’agit d’une responsabilité politique majeure de porter une intention à haute voix, partout où cela est nécessaire, pour ne pas accepter ce qui n’est pas compatible avec l’émancipation et la santé des enfants ; - l’affirmation d’un impératif d’ordre public de protection des enfants dans la vie numérique, équivalent dans ses objectifs à celui qui vaut dans les autres sphères de la vie collective et individuelle, et ce quand bien même cette vie numérique soulève une complexité particulière par l’absence de frontière « géographique » et « temporelle » dans un environnement mondialisé non régulé. La responsabilité première n’est pas celle des individus et des familles. Si la vie numérique peut apporter loisirs, lien social, connaissance, émancipation, rien ne justifie qu’elle ne soit pas régie par des règles protectrices de la santé physique, du développement et de la santé mentale des enfants. Il ne viendrait à personne l’idée de confier les clés d’une voiture à un enfant, trop jeune, sans apprentissage sérieux, sans accompagnement préalable, sans vérification de la qualité du véhicule, sans code de la route commun à tous ; - la nécessité de mettre la lutte contre les inégalités au cœur du projet : cette exigence peut tout à la fois justifier de mettre un niveau d’effort plus important en direction des enfants vulnérables, et les plus exposés aux risques de santé ; comme de mobiliser des réponses particulières, y compris numériques, quand elles sont susceptibles d’améliorer la vie des enfants, qu’ils soient en situation de handicap ou isolés ; - le besoin urgent d’une acculturation au numérique et à ses usages pour redonner à chacun la capacité de choisir, d’agir et d’équilibrer sa vie numérique : pour les enfants et leurs familles, pour les communautés professionnelles et en particulier éducatives, pour les acteurs locaux, pour le régulateur, pour les chercheurs et acteurs vertueux de la société civile ; - l’identification d’un impératif jumeau de la reprise de contrôle des écrans, celui de la massification et de la mise en visibilité et en accessibilité des réponses alternatives aux « écrans », pour réinvestir les activités qui sont essentielles et incontournables au développement des enfants.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 ##### *
 
@@ -213,7 +201,6 @@ La Commission, co-présidée par Servane Mouton, neurologue, et Amine Benyamina,
 -Grégory Veret, fondateur de la société Xooloo, spécialisée dans la protection des enfants sur Internet ;
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 -Célia Zolynski, professeure de droit privé à l’Université Paris 1 Panthéon-Sorbonne, membre du Comité national d'éthique du numérique (CNPEN) et personnalité qualifiée de la Commission nationale consultative des droits de l’homme (CNCDH).
 
@@ -236,7 +223,6 @@ La Commission souhaite ici insister sur quelques marqueurs qui conditionnent sel
 -l’efficacité se gagnera progressivement : il est utile de se fixer un horizon long, et d’assumer d’améliorer pas à pas la situation. Chaque levier d’action aura ses imperfections et ses limites, mais cela ne doit pas être un frein à leur implémentation ni à leur évaluation systématique pour orienter les politiques publiques sur ce sujet.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 *
 
@@ -253,7 +239,6 @@ Les travaux de la Commission sont présentés ci-dessous en quatre volets :
 Ces travaux constituent une étape qui doit soutenir l’émergence d’une politique publique offensive et cohérente, à la hauteur des enjeux ; ainsi que favoriser une mobilisation sociétale et transpartisane impliquant l’ensemble des acteurs, dont les jeunes eux-mêmes. La réflexion engagée par la Commission en trois mois devra naturellement se poursuivre et s’approfondir, comme se structurer dans une organisation à la fois pérenne, agile et dotée des moyens d’agir.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 ## PARTIE 1 – « EXPOSITION DES ENFANTS ET DES ADOLESCENTS AUX ÉCRANS » : DE QUOI PARLE-T-ON ?
 
@@ -286,7 +271,6 @@ Cet équipement des foyers en écrans se composait de la façon suivante :
 -1,07 console de jeu portable ;
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 -0,71 montre ou bracelet connecté.
 
@@ -309,12 +293,9 @@ Les enfants ont également accès aux outils numériques via l’école, qu’il
 S’agissant des niveaux d’équipement en milieu scolaire, les données les plus actualisées auxquelles la Commission a pu accéder concernent l’équipement numérique du secteur public pour les années scolaires 2021-2022 et 2022-2023. Ces principales données sont reprises dans le tableau ci-dessous.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
-
-#### Tableau 1 : Équipement numérique du secteur public en 2021-2022 et 2022-2023
 
 <!-- tableau id=p018-t094 pages=18 -->
-Tableau 1 : Équipement numérique du secteur public en 2021-2022 et 2022-2023
+- **Titre** : Tableau 1 : Équipement numérique du secteur public en 2021-2022 et 2022-2023
 
 |  | Nombre de terminaux fixes pour 100 élèves | Nombre de terminaux mobiles pour 100 élèves | Nombre d’outils de vidéo-projectoi n pour 100 élèves |
 | --- | --- | --- | --- |
@@ -326,9 +307,9 @@ Tableau 1 : Équipement numérique du secteur public en 2021-2022 et 2022-2023
 | Lycées d’enseignement généraux et technologiques | 43 | 23 | 7 |
 | Lycées professionnels | 71 | 26 | 11 |
 | ENSEMBLE 2nd DEGRE (2021-2022) | 33 | 20 | 7 |
-<!-- /tableau -->
 
-Source : Données communiquées à la Commission par la Direction du numérique pour l’éducation (DNE) du ministère de l’Éducation nationale reprenant les travaux de la Direction de l'évaluation, de la prospective et de la performance (DEPP) du même ministère.
+- **Source** : Données communiquées à la Commission par la Direction du numérique pour l’éducation (DNE) du ministère de l’Éducation nationale reprenant les travaux de la Direction de l'évaluation, de la prospective et de la performance (DEPP) du même ministère.
+<!-- /tableau -->
 
 Il peut en complément être signalé que :
 
@@ -347,7 +328,6 @@ Par ailleurs, toujours selon la DEPP, même si le nombre d’élèves par ordina
 [^2]: 2 Source : Le numérique éducatif : que nous apprennent les données de la DEPP ? Document de travail n° 2021.S03 – Série Synthèses, Août, 2021.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ### 1.1-3. Les enfants et les adolescents disposent en outre bien souvent d’équipements qui leur sont propres
 
@@ -376,12 +356,9 @@ S’agissant du temps total cumulé, la dernière étude qui fait référence en
 [^3]: 3 Source : Enquête TALIS, 2018. 4 Source : Etude IPSOS, Junior Connect’, Edition 2022. 5 Source : Ined-Inserm, Cohorte Elfe, Enquête 10,5 ans 2022. 6 Selon la DEPP (2021), on observe que 34 % des collégiens scolarisés dans un établissement privé ont leur propre ordinateur, contre 26 % pour ceux scolarisés en éducation prioritaire.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
-
-#### Tableau 2 : Temps d’écran moyens par jour (en heures et minutes) dans les grandes enquêtes de l’Anses et de Santé publique France
 
 <!-- tableau id=p020-t107 pages=20 -->
-Tableau 2 : Temps d’écran moyens par jour (en heures et minutes) dans les grandes enquêtes de l’Anses et de Santé publique France
+- **Titre** : Tableau 2 : Temps d’écran moyens par jour (en heures et minutes) dans les grandes enquêtes de l’Anses et de Santé publique France
 
 | Tranches d’âge | Étude ENNS (2006-2007) | Étude INCA2 (2006-2007) | Étude INCA3 (2014-2015) | Étude Esteban (2014-2016) |
 | --- | --- | --- | --- | --- |
@@ -390,9 +367,9 @@ Tableau 2 : Temps d’écran moyens par jour (en heures et minutes) dans les gra
 | ›› 11-14 ans | 3h31 | 3h12 | 3h38 | 4h48 |
 | ››› 15-17 ans | 3h27 | 3h50 | 4h50 | 5h24 |
 | ›››› Ensemble des mineurs | 2h57 | 2h48 | 3h05 | 4h11 |
-<!-- /tableau -->
 
-Source : Commission à partir des données des études réalisées pour l’ANSES et Santé publique France
+- **Source** : Commission à partir des données des études réalisées pour l’ANSES et Santé publique France
+<!-- /tableau -->
 
 L’étude 2024 sur les jeunes et la lecture réalisée par l’institut IPSOS pour le Centre national du Livre (CNL) révèle que les jeunes âgés de 7 à 19 ans passent en moyenne 3h11 min sur les écrans chaque jour. Elle précise, concernant la tranche des 16-19 ans, que les garçons passent plus de 5h12 min sur les écrans (en plus du temps passé devant un écran pour l’école, les études ou le travail) et les filles 5h09 min. Chez les enfants âgés de 7 à 9 ans, la moyenne quotidienne de temps d’écran s’élève à 1h50 min pour les garçons et 2h20 min pour les filles.
 
@@ -409,7 +386,6 @@ La fréquentation d’Internet se fait de plus en plus jeune, parfois même avan
 [^7]: 7 La « cohorte Elfe » est la première étude longitudinale française d’envergure nationale consacrée au suivi des enfants, qui aborde les multiples aspects de leur vie sous l’angle des sciences sociales, de la santé et de l’environnement. Les enfants de cette cohorte sont nés en 2011.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 Lorsque les écrans, quel que soit l’appareil utilisé, sont utilisés pour accéder à Internet, les usages divergent selon l’âge. D’après la même enquête de e-Enfance avec Toluna-Harris Interactive, les premiers usages d’Internet par les 6-10 ans concernent surtout des activités en lien avec le divertissement, dans le but de se détendre, de s’amuser et d’assouvir sa curiosité : 44 % pour regarder des vidéos, 34 % pour utiliser des applications créatives et 33 % pour écouter de la musique. Les adolescents de 13 ans et plus ont pour leur part davantage recours à Internet pour un usage social. Ils privilégient ainsi les réseaux sociaux, essentiellement ceux qui sont portés par la vidéo, les services de messagerie instantanée, les jeux vidéo ou encore l’écoute de la musique.
 
@@ -424,7 +400,6 @@ Concernant l’usage fait des écrans par les enfants et les adolescents en lien
 [^8]: 8 Enquête « Les pratiques numériques des 11 – 18 ans » présentées par l’association Génération numérique - Février 2022.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 En 20199, l’outil numérique le plus utilisé par les collégiens de 3e en mathématiques reste la calculatrice : 56 % des enseignants déclarent faire « très souvent » travailler leurs élèves avec une calculatrice, alors qu’ils ne sont qu’entre 3 et 5 % à faire utiliser « très souvent » un logiciel de géométrie dynamique, un tableur ou même une banque d’exercices en ligne. Il est à noter que, de même que les tests PISA, les évaluations nationales menées notamment à l’entrée en 6e se font sur écran. Ainsi, l’étude PISA de l’OCDE relève que « le capital numérique de l’élève favorise l’amélioration des résultats obtenus aux tests de compétences de PISA ». Or, « la possession par les élèves d’outils numériques personnels semble différer selon l’origine sociale des parents et leur établissement de scolarisation. Par exemple, on observe que 34 % des collégiens scolarisés dans un établissement privé ont leur propre ordinateur, contre 26 % pour ceux scolarisés en éducation prioritaire ». Si les enseignants français restent peu formés à l’usage pédagogique du numérique, le confinement a favorisé leur appropriation et fait légèrement progresser les usages du numérique dans le cadre scolaire. Ainsi, toujours selon la DEPP, près de 80 % des enseignants du premier degré et plus de 85 % des enseignants de collège ont déclaré que le confinement avait contribué à développer leurs compétences numériques, et près de 80 % des enseignants pensent que la mise en place de l’enseignement à distance a eu un impact positif sur leur innovation pédagogique (différenciation, travaux de groupes, pédagogie de projets).
 
@@ -435,12 +410,9 @@ Enfin, l’étude INSEE, sur « L'économie et la société à l'ère du numéri
 [^9]: 9 Selon l’enquête PRAESCO (Pratiques d’Enseignement Spécifiques aux Contenus), qui s’intéresse spécifiquement aux pratiques pédagogiques mises en place dans l’enseignement des mathématiques. 10 Etude ICILS (International Computer and Information Literacy Study) 2018 de l’IEA (Association internationale pour l’évaluation du rendement scolaire).
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
-
-#### Tableau 3 : Part des établissements (en %) proposant des services accessibles hors établissement via Internet
 
 <!-- tableau id=p023-t107 pages=23 -->
-Tableau 3 : Part des établissements (en %) proposant des services accessibles hors établissement via Internet
+- **Titre** : Tableau 3 : Part des établissements (en %) proposant des services accessibles hors établissement via Internet
 
 | Services accessibles | Écoles maternelles | Écoles élémentaires | Collèges | Lycées d’enseignement général et technologique | Lycées professionnels |
 | --- | --- | --- | --- | --- | --- |
@@ -452,12 +424,11 @@ Tableau 3 : Part des établissements (en %) proposant des services accessibles h
 | Absences des élèves sur Internet | - | - | 95,3 | 96,9 | 97,7 |
 | Cahier de texte sur Internet | - | - | 99,5 | 99,1 | 100,0 |
 | Autres services sur Internet | 47,0 | 19,3 | - | - | - |
+
+- **Source** : Commission à partir des données publiées par l’INSEE (« L'économie et la société à l'ère du numérique »), 2019
 <!-- /tableau -->
 
-Source : Commission à partir des données publiées par l’INSEE (« L'économie et la société à l'ère du numérique »), 2019
-
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 ## PARTIE 2 – « EXPOSITION DES ENFANTS ET DES ADOLESCENTS AUX ÉCRANS » : EST-CE GRAVE ?
 
@@ -488,7 +459,6 @@ Les données disponibles révèlent que les jeunes Français manquent de sommeil
 [^11]: 11 Institut national du sommeil et de la vigilance. 20Ème journée du Sommeil. Le sommeil des français en 2020.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Le sommeil constitue pourtant un élément essentiel de la santé, quel que soit l’âge. Il ne représente pas seulement un temps de repos, indispensable à l’organisme, il est aussi un temps durant lequel se produisent des processus physiologiques cruciaux sur les plans endocriniens, métaboliques et cognitifs.
 
@@ -509,7 +479,6 @@ nombreux enfants et adolescents disposent désormais d’un appareil connecté e
 [^12]: 12 Hirshkowitz M, Whiton K, Albert SM, et al. National Sleep Foundation's sleep time duration recommendations: methodology and results summary. Sleep Health. 2015 Mar;1(1):40-43. 13 La mémoire déclarative (celle qui enregistre les faits et dont le contenu peut être exprimé verbalement) se consolide pendant le sommeil profond et la mémoire procédurale (ou « mémoire des automatismes » qui permet par exemple de marcher ou de faire du vélo sans avoir à réapprendre chaque jour) se consolide pendant le sommeil paradoxal. La qualité du sommeil conditionne la qualité de la mémorisation du lendemain. 14 Il existe une relation directe entre ressources attentionnelles et privation aigüe ou chronique de sommeil. Plus la privation de sommeil est importante ou longue, plus le déficit attentionnel sera important. Ceci concerne l’attention soutenue comme l’attention focale ainsi que la mémoire de travail.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 à rester volontairement éveillés, voire à programmer un réveil en pleine nuit, pour utiliser un écran (échanger avec des amis, suivre une actualité sur un réseau social, regarder des vidéos, jouer aux jeux vidéo…). Une enquête récente a ainsi permis de relever que 31% des jeunes âgés de 11 à 18 ans disaient rester éveillés ou se réveiller la nuit à cette fin16. - l’exposition à un défilement rapide d’images, de sons, de lumières et de mouvements diffusés sur écrans, comme la pratique de jeux vidéo, qui stimulent l’éveil. Le visionnage de contenus violents ou inadaptés à l’âge peut avoir ainsi un effet particulièrement négatif sur le processus d’endormissement et sur la qualité du sommeil ; - l’exposition à la « lumière bleue » émise par les écrans de la plupart des terminaux actuels, qui décale le pic de mélatonine, hormone essentielle à la synchronisation des rythmes biologiques17. Normalement, la diminution de luminosité en soirée s’accompagne d’une augmentation de la sécrétion de cette hormone, avec un pic en milieu de nuit, vers 3 - 4 heures du matin. Or, l’usage des écrans en soirée, et particulièrement dans l’heure précédant le coucher, prolonge la période de suppression de synthèse de mélatonine, ce qui décale d’autant l’endormissement et la survenue du pic. Cela perturbe le rythme circadien (ou « horloge interne » du corps humain) et les fonctions physiologiques qui en dépendent (fonctions endocriniennes, cardiovasculaires, métaboliques, immunitaires et cognitives) ; - des perturbations du rythme circadien en lien avec le temps passé sur les écrans, y compris en journée. En effet, ce rythme est également influencé par les activités physiques. Si ces dernières ne sont pas suffisantes, le sommeil sera altéré. Or l’usage récréatif des écrans chez les enfants et adolescents peut souvent empiéter sur ces activités, avec donc un effet perturbateur sur l’horloge interne18.
 
@@ -520,7 +489,6 @@ Pour les trois premiers points, les effets délétères de l’exposition aux é
 [^18]: 18 « Les troubles du sommeil » Yves Dauvilliers. Editions Elsevier. 2019.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 20 heures, se couchent plus tardivement et voient leur temps de sommeil réduit19, sous l’effet cumulé des différents facteurs évoqués plus haut.
 
@@ -528,10 +496,8 @@ Il convient de signaler que chez les adolescents, ces phénomènes de perturbati
 
 Face à ces constats préoccupants, la Commission a relevé au cours de ses travaux que la prise de conscience des effets des écrans sur le sommeil des enfants et des adolescents était très insuffisante. Ainsi, une enquête récente a révélé que 49 % des parents d’enfants de moins de 11 ans pensaient que l’usage des écrans n’avait aucun impact sur le sommeil de leurs enfants, et que 8 % pensaient même que cet impact était bénéfique20. De façon générale, les réalités biologiques attachées au sommeil ne sont aujourd’hui pas suffisamment prises en compte par l’ensemble de la société, notamment s’agissant des pré-adolescents et adolescents.
 
-#### Tableau 4 : Recommandations de durées de sommeil par la National Sleep Foundation21
-
 <!-- tableau id=p027-t339 pages=27 -->
-Tableau 4 : Recommandations de durées de sommeil par la National Sleep Foundation21
+- **Titre** : Tableau 4 : Recommandations de durées de sommeil par la National Sleep Foundation21
 
 | Age | Temps de sommeil en heures/24h |
 | --- | --- |
@@ -556,7 +522,6 @@ Les études réalisées par l’Anses en 2020 à partir de données de 2016 sur 
 [^21]: 21 Hirshkowitz M, Whiton K, Albert SM, et al. National Sleep Foundation's sleep time duration recommendations: methodology and results summary. Sleep Health. 2015 Mar;1(1):40-43. 22 La sédentarité est définie par une « situation d’éveil caractérisée par une dépense énergétique faible en position assise ou allongée ». A noter : le temps passé assis devant un écran pour les loisirs a été l’indicateur le plus utilisé depuis les années 1970-1980 dans les études pour évaluer la sédentarité chez les jeunes de moins de 18 ans.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 La dernière enquête épidémiologique nationale « Obépi-Roche » disponible sur le surpoids et l’obésité, révélait que 21 % des 8-17 ans étaient en surpoids, dont 6 % en situation d’obésité. Chez les 2-7 ans, le surpoids et l’obésité sont en hausse. Ces données alarmantes et observées dans la plupart des pays à haut revenu, ont conduit à parler « d’épidémie d’obésité ». Il convient ici encore de souligner l’existence d’un fort gradient social, avec des taux de surpoids et d’obésité plus élevés dans les familles à plus faible niveau socio-éducatif.
 
@@ -575,7 +540,6 @@ Les facteurs à l’origine de comportements sédentaires chez les jeunes sont m
 [^23]: 23 La notion de maladie cardio-vasculaires rassemble un ensemble de pathologies : infarctus du myocarde et autres maladies coronariennes, accidents vasculaires cérébraux (AVC), insuffisance rénale chronique d’origine vasculaire, artérite des membres inférieurs, maladies veineuses. 24 A titre d’exemple, la selon l’étude INTERSTROKE, la sédentarité serait en cause dans 35% des cas d’AVC. 25 La sédentarité ne doit pas être confondue avec l’absence de pratique sportive, ni l’insuffisance d’activité physique. On peut à la fois être sédentaire (trop de temps passé sans activité) et pratiquer par ailleurs de l’activité physique ou sportive. 26 Selon l’étude INTERSTROKE, le risque d’AVC augmente de 22% en cas de surpoids et de 64 % en cas d’obésité. 27 Li W, Liu Q, Deng X, Chen Y, Liu S, Story M. Association between Obesity and Puberty Timing: A Systematic Review and Meta-Analysis. Int J Environ Res Public Health. 2017 Oct 24;14(10):1266.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 Si l’épidémie de surpoids et d’obésité ne saurait être imputable aux seuls écrans, leur utilisation excessive y contribue.
 
@@ -588,7 +552,6 @@ Plusieurs facteurs peuvent expliquer ce lien :
 [^28]: 28 Fang K, Mu M, Liu K, He Y. Screen time and childhood overweight/obesity: A systematic review and meta-analysis. Child Care Health Dev. 2019 Sep;45(5):744-753. doi: 10.1111/cch.12701. 29 Lanningham-Foster L, Jensen TB, Foster RC, Redmond AB, Walker BA, Heinz D et al. Energy expenditure of sedentary screen time compared with active screen time for children. Pediatrics. 2006;118:e1831-1835. 30 Courbet D, Fourquet-Courbet MP. Usage des écrans, surpoids et obésité. Obésité. 2019;14:131-138; Cessna T, Raudenbush B, Reed A, Hunker R. Effects of video game play on snacking behavior. Appetite. 2007.49:282. 31 Courbet D, Fourquet-Courbet MP. Usage des écrans, surpoids et obésité. Obésité. 2019;14:131-138. 32 Bellissimo N, Pencharz PB, Thomas SG, Anderson GH. Effect of television viewing at mealtime on food intake after a glucose preload in boys. Pediatr. Res. 2007;61:745-749, Higgs S, Woodward M. Television watching during lunch increases afternoon snack intake in young women. Appetite. 2009;52:39-43. 33 Boyland EJ, Nolan S, Kelly B, Tudur-Smith C, Jones A, Halford JCG et al. Advertising as a crue to consume: a systematic review and meta-analysis of the effects of acute exposure to unhealthy food and nonalcoholic beverage advertising on intake in children and adults. Am. J. Clin . Nutr. 2016;103:519-533.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 ### 2.1.3- Le visionnage intensif d’écrans a des effets néfastes pour la vue et pourrait entrainer des conséquences préoccupantes à long terme
 
@@ -609,7 +572,6 @@ Les causes de l’épidémie de myopie sont diverses et liées notamment à plus
 [^34]: 34 Rapports de l’ANSES. Effets sanitaires potentiels des technologies audiovisuelles en 3D stéréoscopique, 2014. 35 https://www.sciencedirect.com/science/article/pii/S0161642016000257 36 Andrzej Grzybowski, Piotr Kanclerz, Kazuo Tsubota, Carla Lanca, Seang-Mei Saw. A review on the epidemiology of myopia in school children worldwide. BMC Ophthalmol. 2020 Jan 14;20(1):27. 37 Matamoros E, Ingrand P, Pelen F, et al. Prevalence of myopia in France: a cross-sectional analysis. Medicine. 2015;94:e1976. 38 Haarman AEG, Enthoven CA, Tideman JWL, Tedja MS, Verhoeven VJM, Klaver CCW. The Complications of Myopia: A Review and Meta-Analysis. Invest Ophthalmol Vis Sci. 2020 Apr 9;61(4):49. doi: 10.1167/iovs.61.4.49.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Depuis leur apparition, les écrans sont suspectés d’avoir renforcé ces tendances et ainsi accéléré l’épidémie de myopie. L’exposition à la lumière artificielle émise par les écrans, riche en longueurs d’ondes dans la gamme du bleu et appauvrie en rouge, est impliquée dans l’incidence de la myopie. De même, les efforts continus d’accommodation sur de petites écrans utilisés à proximité de l’œil (tablettes, smartphones, consoles de jeux portables) pourraient favoriser l’apparition et l’aggravation de la myopie chez les enfants. Une méta-analyse de 33 études examinant l’association entre le temps d’écran et la myopie chez l’enfant a montré que le temps d’écran – pris dans son ensemble – n’est pas associé au risque de myopie, mais que le temps passé sur smartphone ou ordinateur, – des écrans utilisés proches des yeux - est associé à une augmentation du risque de myopie, d’un facteur compris entre 30 à 145 %. L’étude souligne en outre que la littérature est encore insuffisante et contradictoire, et qu’il est indispensable d’améliorer la robustesse des études pour être plus conclusif40.
 
@@ -626,7 +588,6 @@ Les seuils de toxicité de la lumière bleue restent en revanche à déterminer.
 [^39]: 39 Jones-Jordan LA, Sinnott LT, Cotter SA, Kleinstein RN, Manny RE, Mutti DO, et al. Time outdoors, visual activity, and myopia progression in juvenile-onset myopes. Invest Ophthalmol Vis Sci. 2012 Oct 1;53(11):7169-75; Wu PC, Tsai CL, Wu HL, Yang YH, Kuo HK. Outdoor activity during class recess reduces myopia onset and progression in school children. Ophthalmology. 2013 May;120(5):1080-5. 40 Association between digital smart device use and myopia: a systematic review and meta-analysis. Foreman J, Salim AT, Praveen A, Fonseka D, Ting DSW, Guang He M, Bourne RRA, Crowston J, Wong TY, Dirani M. Lancet Digit Health. 2021 Dec;3(12):e806-e818. 41 Cao K, Wan Y, Yusufu M, Wang N. Significance of Outdoor Time for Myopia Prevention: A Systematic Review and Meta-Analysis Based on Randomized Controlled Trials. Ophthalmic Res. 2020;63(2):97-105. doi: 10.1159/000501937. 42 Jaadane I, Boulenguez P, Chahory S, Carré S, Savoldelli M, Jonet L, et al. Retinal damage induced by commercial light emitting diodes (LEDs). Free Radical Biology and Medicine. 2015;84:373-84; Eells JT, Gopalakrishnan S, Valter K. Near-Infrared Photobiomodulation in Retinal Injury and Disease. Adv Exp Med Biol. 2016;854:437-41 43 Organisciak DT, Darrow RM, Barsalou L, Kutty RK, Wiggert B. Circadian-dependent retinal light damage in rats. Invest Ophthalmol Vis Sci. 2000 Nov;41(12):3694-701; Ribelayga C, Cao Y, Mangel SC. The circadian clock in the retina controls rod-cone coupling. Neuron. 2008 Sep 11;59(5):790-801; Ribelayga C, Mangel SC. Circadian clock regulation of cone to horizontal cell synaptic transfer in the goldfish retina. PLoS One. 2019;14(8):e0218818. 44 Artigas JM, Felipe A, Navea A, Fandino A, Artigas C. Spectral transmission of the human crystalline lens in adult and elderly persons: color and total transmission of visible light. Invest Ophthalmol Vis Sci. 2012 Jun 26;53(7):4076-84.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 L’usage prolongé des écrans peut également être associé à divers symptômes, désignés par le terme « digital eye strain »46, dont la prévalence est estimée a minima à 50% chez les usagers d’ordinateurs tels qu’une augmentation de la sensation d’œil sec47,  des sensations de fatigue visuelle, un flou visuel. L’arrêt de l’utilisation d’écran et le repos visuel suffisent généralement à amender ces symptômes. S’ils sont bénins, leur retentissement fonctionnel et économique nécessite qu’ils soient identifiés, afin d’être pris en charge de façon adéquate en termes de prévention et de traitement.
 
@@ -653,7 +614,6 @@ les filles :
 [^45]: 45 Rapport de l’Anses. Effets sur la Santé Humaine et sur L’environnement (faune et flore) des Diodes Électroluminescentes (LED). 2019. 46 Sheppard AL, Wolffsohn JS. Digital eye strain: prevalence, measurement and amelioration. BMJ Open Ophthalmol. 2018 Apr 16;3(1):e000146. 47 Miura DL, Hazarbassanov RM, Yamasato CK, Bandeira e Silva F, Godinho CJ, Gomes JA. Effect of a light-emitting timer device on the blink rate of non-dry eye individuals and dry eye patients. Br J Ophthalmol. 2013 Aug;97(8):965-7. 48 AVIS et RAPPORT de l'Anses relatif à l'expertise "Exposition aux radiofréquences et santé des enfants". 2016. 49 Avis de l’ANSES relatif aux lignes directrices visant à limiter l’exposition des personnes aux champs électromagnétiques (100 kHz – 300 GHz). 2023. 50 Bartholomew J, Gilligan C, Spence A. Contemporary Variables that Impact Sleep and Development in Female Adolescent Swimmers and Gymnasts. Sports Med Open. 2021 Aug 9;7(1):57.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 - via la sédentarité favorisant le surpoids voire l’obésité51 ;
 
@@ -664,7 +624,6 @@ Sur l’ensemble de ces sujets, la Commission recommande de poursuivre et d’am
 51 Chioma L, Bizzarri C, Verzani M, Fava D, Salerno M, Capalbo D, Guzzetti C, Penta L, Di Luigi L, di Iorgi N, Maghnie M, Loche S, Cappa M. Sedentary lifestyle and precocious puberty in girls during the COVID-19 pandemic: an Italian experience. Endocr Connect. 2022 Feb 14;11(2):e210650. 52 Gnocchi M, D'Alvano T, Lattanzi C, Messina G, Petraroli M, Patianna VD, Esposito S, Street ME. Current evidence on the impact of the COVID-19 pandemic on paediatric endocrine conditions. Front Endocrinol (Lausanne). 2022 Aug 5;13:913334; 53 Uğurlu AK, Bideci A, Demirel AM, Kaplanoğlu GT, Dayanır D, Özlem Gülbahar O, Deveci Bulut TS, Döğer E, Çamurdan MO Blue Light Exposure and Exposure Duration Effects on Rats' Puberty Process ESPE 2022, Abstract P1-361; Kılınç Uğurlu A, Bideci A, Demirel MA, Take Kaplanoğlu G, Dayanır D, Gülbahar Ö, Deveci Bulut TS, Döğer E, Çamurdan MO. Effects of Blue Light on Puberty and Ovary in Female Rats. J Clin Res Pediatr Endocrinol. 2023 Nov 22;15(4):365-374. 54 Abdallah, M. A. and Harrad, S. (2018). Dermal contact with furniture fabrics is a significant pathway of human exposure to brominated flame retardants. Environment International, 118, 26–33; Gallen C, Banks A, Brandsma S, Baduel C, Thai P, Eaglesham G, Heffernan A, Leonards P, Bainton P, Mueller JF. Towards development of a rapid and effective non-destructive testing strategy to identify brominated flame retardants in the plastics of consumer products. Sci Total Environ. 2014 Sep 1;491-492:255-65; Hammel SC, Hansen KK, Madsen AM, Kolstad HA, Schlünssen V, Frederiksen M. Organophosphate ester (OPE) exposure among waste recycling and administrative workers in Denmark using silicone wristbands. Chemosphere. 2023 Dec;345:140449; Ni, H.-G., and Zeng, H. (2013). HBCD and TBBPA in particulate phase of indoor air in Shenzhen, China. Science of the Total Environment, 458, 15–19; Skogheim TS, Weyde KVF, Aase H, Engel SM, Surén P, Øie MG, Biele G, Reichborn-Kjennerud T, Brantsæter AL, Haug LS, Sabaredzovic A, Auyeung B, Villanger GD. Prenatal exposure to per- and polyfluoroalkyl substances (PFAS) and associations with attention-deficit/hyperactivity disorder and autism spectrum disorder in children. Environ Res. 2021 Nov;202:111692; Sun, J., Chen, Q., Han, Y., Zhou, H. and Zhang, A. (2018). Emissions of selected brominated flame retardants from consumer materials: The effects of content, temperature, and timescale. Environmental Science and Pollution Research International, 25, 24201–24209; Svendsen, M., 2021. Occurrence of Legacy and Novel Per- and Polyfluoroalkyl Substances (PFAS) in , E-Waste Plastics and Mobile Phone Waste. Master thesis. Norwegian University of Science and Technology (NTNU); Tansel B. PFAS use in electronic products and exposure risks during handling and processing of e-waste: A review. J Environ Manage. 2022 Aug 15;316:115291; Wang J, Lou Y, Mo, K, Zheng X and Zheng Q (2023). Occurrence of hexabromocyclododecanes (HBCDs) and tetrabromobisphenol A (TBBPA) in indoor dust from different microenvironments: levels, profiles, and human exposure Environ Geochem Health (2023) 45:6043–6052; Yang C, Harris SA, Jantunen LM, Siddique S, Kubwabo C, Tsirlin D, Latifovic L, Fraser B, St-Jean M, De La Campa R, You H, Kulka R, Diamond ML. Are cell phones an indicator of personal exposure to organophosphate flame retardants and plasticizers? Environ Int. 2019 Jan;122:104-116; Zheng X, Sun R, Qiao L, Guo H, Zheng J, Mai B. Flame retardants on the surface of phones and personal computers. Sci Total Environ. 2017 Dec 31;609:541-545.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 dangerosité des technologies, procédés, matériaux ou substances concernés sur les différents aspects précédemment évoqués.
 
@@ -683,7 +642,6 @@ En remarque préliminaire, la Commission tient à revenir sur les limitations gl
 En complément de cette approche par la science, il convient en outre de considérer les retours exprimés par les professionnels, du champ de la santé et de l’éducation principalement, avec les limites là aussi de ces observations qui sont peu en prise dans le champ de la santé avec la population générale.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 Ces aspects méthodologiques étant posés, la Commission a tenu à exposer les éléments incitant à limiter l’exposition des enfants de moins de 6 ans aux écrans récréatifs, en résonnance avec les recommandations de l’OMS55 et de plusieurs sociétés savantes dont l’Association Américaine de Pédiatrie (AAP) 56 et l’Association Française de Pédiatrie Ambulatoire (AFPA) 57.
 
@@ -708,7 +666,6 @@ Durant cette phase de développement, plusieurs périodes « sensibles » interv
 [^55]: 55 L’OMS publie les premières lignes directrices sur les interventions de santé numérique. Communiqué de presse. https://www.who.int/fr/news/item/17-04-2019-who-releases-first-guideline-on-digital-health-interventions, 2019. 56 Reid Chassiakos YL, Radesky J, Christakis D, Moreno MA, Cross C ; Council on communications and media. Children and Adolescents and Digital Media. Pediatrics, Nov;138(5), 2016. 57 https://afpa.org/dossier/ecrans
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Les perturbations susceptibles d’intervenir durant les moments clés du développement des systèmes perceptifs, notamment chez le très jeune enfant, entraîneront parfois des conséquences irréversibles. À titre d’illustration, des troubles importants de l’audition non compensés intervenant au moment du développement du langage auront des conséquences définitives sur le langage et/ou sur l’audition elle-même. De même, une faiblesse importante de l’un des deux yeux au plus jeune âge, si elle n’est pas prise en charge, pourra conduire à une perte définitive de la vision pour cet œil, les connexions nécessaires à son bon fonctionnement pour le reste de l’existence ne se réalisant pas. De manière similaire l'exposition à des substance psychoactives (alcool, cannabis et autres drogues) chez les jeunes adolescents avant 15 ans produisent des effets non réversibles sur le cerveau et les systèmes de régulation de l’impulsivité.
 
@@ -727,7 +684,6 @@ La diffusion massive de l’usage par les adultes des outils mobiles, essentiell
 [^58]: 58 Braune-Krickau K, Schneebeli L, Pehlke-Milde J, Gemperle M, Koch R, von Wyl A. Smartphones in the nursery: Parental smartphone use and parental sensitivity and responsiveness within parent-child interaction in early childhood (0-5 years): A scoping review. Infant Ment Health J. 2021 Mar;42(2):161-175.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 -chez l’enfant5960: d’une altération du développement du langage, de la régulation des émotions et des compétences socio-relationnelles.
 
@@ -744,7 +700,6 @@ Le consensus actuel provient de la méta-analyse de Madigan et al. (2020)61 qui 
 [^59]: 59 Corkin MT, Henderson AME, Peterson ER, Kennedy-Costantini S, Sharplin HS, Morrison S. Associations between technoference, quality of parent-infant interactions, and infants' vocabulary development. Infant Behav Dev. 2021 Aug;64:101611. 60 McDaniel BT, Radesky JS. Technoference: Parent Distraction With Technology and Associations With Child Behavior Problems. Child Dev. 2018 Jan;89(1):100-109. 61 Source : Madigan S, McArthur BA, Anhorn C, Eirich R, Christakis DA. Associations Between Screen Use and Child Language Skills: A Systematic Review and Meta-analysis. JAMA Pediatr. Juillet 2020. 62 Massaroni V, Delle Donne V, Marra C, Arcangeli V, Chieffo DPR. The Relationship between Language and Technology: How Screen Time Affects Language Development in Early Life-A Systematic Review. Brain Sci. 2023 Dec 25;14(1):27.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 #### Principaux repères sur les moments clés dans le processus d’apprentissage du langage
 
@@ -771,7 +726,6 @@ Dans le contexte français, on recense deux études chez les enfants d’âge pr
 [^63]: 63 Madigan S, Browne D, Racine N et al. Association Between Screen Time and Children's Performance on a Developmental Screening Test. JAMA Pediatr 2019 Mar 1;173(3):244-250. 64 Martinot P, Bernard JY, Peyre H, De Agostini M, Forhan A, Charles MA, Plancoulaine S, Heude B. Exposure to screens and children's language development in the EDEN mother-child cohort. Sci Rep. Juin 2021. 65 Yang S, Saïd M, Peyre H, Ramus F, Taine M, Law EC, Dufourg MN, Heude B, Charles MA, Bernard JY. Associations of screen use with cognitive development in early childhood: the ELFE birth cohort. J Child Psychol Psychiatry. 2024.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 Plusieurs éléments sont avancés pour rendre compte de cet effet négatif.
 
@@ -790,7 +744,6 @@ L’acquisition de la lecture s’appuie sur la qualité du langage oral, et né
 [^66]: 66 Poncet L, Saïd M, Gassama M, Dufourg MN, Müller-Riemenschneider F, Lioret S, Dargent-Molina P, Charles MA, Bernard JY. Sociodemographic and behavioural factors of adherence to the no-screen guideline for toddlers among parents from the French nationwide Elfe birth cohort. Int J Behav Nutr Phys Act. Août 2022. 67 1. Barr R. Transfer of learning between 2D and 3D sources during infancy: Informing theory and practice Dev Rev 2010 Jun 1;30(2):128-154. 68 Strouse GA, Troseth GL, O'Doherty KD et al. Co-viewing supports toddlers' word learning from contingent and noncontingent video. J Exp Child Psychol. 2018 Feb;166:310-326. 69 Le système de récompense désigne un réseau de neurones dont l’activation entraine une sensation de plaisir. De ce fait, il joue un rôle essentiel dans les processus de motivation, et est fortement impliqué dans l’apparition de comportements compulsifs et/ou addictifs. Le neurotransmetteur clé en est la dopamine. 70 Lachaux, JP Le cerveau attentif, Edd Odile Jacob, 2011 ; Lachaux, JP Le cerveau funambule, Edd Odile Jacob, 2015.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 Pour les pré-adolescents de 9-10 ans et adolescents jusqu’à 17 ans, certaines études, y compris longitudinales, suggèrent qu’un temps d’usage récréatif des écrans dépassant des recommandations actuelles (2 heures par jour) ou élevé, serait associé à de moindres performances cognitives globales et à de moins bonnes performances scolaires74757677. Pour autant, l’une des dernières études longitudinales, étude d’imagerie fonctionnelle, anatomique et de diffusion, sur la cohorte ABCD qui suit sur 15 ans à partir de 8 ans 13 000 adolescents, n'observent pas d’effet du temps passé sur les écrans à un âge donné sur le développement cérébral des adolescents de 9 à 12 ans78. Que les résultats soient négatifs ou nuls, ces études n’établissent pas de liens de causalité et les effets restent faibles. D’autre part, comme chez les enfants plus jeunes, le milieu social d’origine est la variable la plus explicative des différences observées dans le domaine cognitif et le temps d’écran peut avoir des effets positifs sur la qualité des interactions avec les pairs. Notons aussi que le temps d’écran peut refléter des usages très différents du numérique qui sont souvent plus explicatifs des effets observés. A titre d’exemple, l’utilisation des jeux vidéo pourrait avoir des effets positifs sur le développement de l’intelligence entre 8 et 10 ans alors que les réseaux sociaux auraient des effets nuls79. Enfin à l’adolescence, il faut interpréter les effets des écrans et notamment des réseaux sociaux au regard de vulnérabilité neuropsychologique préexistante80. Une étude suggère notamment que l’activité dans certaines structures du cortex préfrontales en réaction à des récompenses sociales et leur développement de 9 à 12 ans constituent des facteurs de risques d’une utilisation excessive ; utilisation excessive qui constitue un facteur de risque de développer des symptômes dépressifs chez les filles mais pas chez les garçons. Les relations entre les écrans et le développement cognitif et émotionnel des adolescents sont donc complexes et usages-dépendants.
 
@@ -801,7 +754,6 @@ Pour les pré-adolescents de 9-10 ans et adolescents jusqu’à 17 ans, certaine
 [^80]: 80 https://doi.org/10.1093/scan/nsae008
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 À l’adolescence, la technoférence intervient à nouveau dans la relation entre les parents et le jeune adolescent et pourrait être associée à une moins bonne santé mentale81.
 
@@ -820,7 +772,6 @@ A contrario, l’une des dernières méta-analyses publiées rapportent des effe
 [^81]: 81 Dixon D, Sharp CA, Hughes K, Hughes JC.Parental technoference and adolescents' mental health and violent behaviour: a scoping review. BMC Public Health. 2023 Oct 19;23(1):2053. 82 Santos RMS, Mendes CG, Marques Miranda D, Romano-Silva MA. The Association between Screen Time and Attention in Children: A Systematic Review. Dev Neuropsychol. 2022 Jul;47(4):175-192. 83 Ra CK, Cho J, Stone MD, De La Cerda J, Goldenson NI, Moroney E, Tung I, Lee SS, Leventhal AM. Association of Digital Media Use With Subsequent Symptoms of Attention-Deficit/Hyperactivity Disorder Among Adolescents. JAMA. 2018 Jul 17;320(3):255-263. 84 Madore KP, Khazenzon AM, Backes CW, Jiang J, Uncapher MR, Norcia AM, Wagner AD. Memory failure predicted by attention lapsing and media multitasking. Nature. 2020 Nov;587(7832):87-91.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 2.2.4- Les écrans ne sont pas à l’origine des troubles du neurodéveloppement (TND), TDA/H (trouble déficitaire de l’attention avec ou sans hyperactivité) ou trouble du spectre de l’autisme (TSA) mais une vigilance est requise par rapport à leur usage excessif pour éviter l’amplification des symptômes liés à ces TND
 
@@ -839,7 +790,6 @@ Résumé des effets présumés des écrans chez l’enfant et l’adolescent - a
 [^85]: 85 https://tmb.apaopen.org/pub/qj0c4ij2/release/3 86 Oei AC, Patterson MD. Are videogame training gains specific or general? Front Syst Neurosci. 2014 Apr 8;8:54. 87 Bavelier D., Green C. S., Pouget A., Schrater P. (2012b). Brain plasticity through the life span: learning to learn and action video games. Annu. Rev. Neurosci. 35, 391–416 10.1146/annurev-neuro-060909-152832 88 Green C. S., Pouget A., Bavelier D. (2010b). Improved probabilistic inference as a general learning mechanism with action video games. Curr. Biol. 20, 1573–1579 10.1016/j.cub.2010.07.040 89 Beyens I, Valkenburg PM, Piotrowski JT. Screen media use and ADHD-related behaviors: Four decades of research. Proc Natl Acad Sci U S A. 2018 Oct 2;115(40):9875-9881. 90 Nikkelen SW, Valkenburg PM, Huizinga M, Bushman BJ. Media use and ADHD-related behaviors in children and adolescents: A meta-analysis. Dev Psychol. 2014 Sep;50(9):2228-41. doi: 10.1037/a0037318.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 ### 2.3- En matière de santé mentale, notamment de dépression et d’anxiété, l’utilisation des réseaux sociaux semble être un facteur de risque lorsqu’il y a une vulnérabilité préexistante.
 
@@ -856,7 +806,6 @@ Santé publique France a en outre publié en avril 2024 les résultats sur la sa
 -si la grande majorité des élèves interrogés expriment une satisfaction vis-à-vis de leur vie actuelle et se perçoivent en bonne santé, seule la moitié présente un bon niveau de bien-être mental. On observe une part non négligeable de jeunes présentant un risque de dépression et déclarant un sentiment de solitude, des plaintes psychologiques et/ou somatiques ou des pensées suicidaires ; - environ un quart des élèves interrogés ont éprouvé un sentiment de solitude au cours des 12 derniers mois ; ce sentiment étant davantage présent chez les lycéens que chez les collégiens (27 % vs. 21 %) ; - plus de la moitié des jeunes interrogés (51 % des collégiens et 58 % des lycéens) formulent des plaintes psychologiques ou somatiques récurrentes (c’est-à-dire au moins deux plaintes plus d’une fois par semaine durant les six derniers mois). Les plaintes les plus fréquemment rapportées sont la difficulté à s’endormir, la nervosité, l’irritabilité et le mal de dos ;
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 -14 % des collégiens et 15 % des lycéens présentent un risque important de dépression2. Le fait de manquer d’énergie, de se sentir découragé et d’avoir du mal à réfléchir sont les trois principaux symptômes dépressifs déclarés par les adolescents ; - les comportements suicidaires ont également été mesurés, mais uniquement parmi les lycéens. Un quart d’entre eux (24 %) a déclaré avoir eu des pensées suicidaires au cours des 12 derniers mois. Les filles sont nettement plus concernées que les garçons (31 % contre 17 %), et ce quelle que soit la classe. Environ un lycéen sur dix a déclaré avoir fait une tentative de suicide au cours de sa vie.
 
@@ -877,7 +826,6 @@ Le lien entre réseaux sociaux et santé mentale ne paraît pas univoque. La sci
 Ce débat n’a pas cours uniquement en France. En octobre 2021, l’Académie américaine de pédiatrie a déclaré une « urgence nationale pour la santé mentale des enfants » ; et le Centre américain de prévention et de contrôle des maladies (CDC) a relayé une alerte similaire en 2022. Le rôle des médias sociaux a ainsi été largement débattu aux Etats-Unis. Certains chercheurs, comme Jean Twenge et
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 Jonathan Haidt, défendent l’hypothèse que les médias sociaux fournissent l’explication la plus plausible pour rendre compte des problèmes tels que l’augmentation de la solitude des adolescents. D’autres chercheurs, tels que Jeff Hancock, sont moins catégoriques, et évoquent une association (et non une causalité), limitée, entre la consommation des médias sociaux et l’augmentation de la dépression et de l’anxiété, et valorisent surtout les effets positifs dans le sentiment d’appartenance et de connexion à des communautés, ainsi que dans la création de nouveaux espaces d’expression. Amy Orben et Andrew Przybylski en Angleterre suggèrent quant à eux que si un lien existe entre les réseaux sociaux et les symptômes dépressifs, il est extrêmement limité et ne nécessite pas de politique de santé publique à ce stade.
 
@@ -892,7 +840,6 @@ Le rapport d’Amnesty International « Poussé·e·s vers les ténèbres : Comm
 #### À ces constats attachés à la construction algorithmique de certains réseaux, s’ajoute le débat sur le caractère addictif ou non de ces derniers (cf. ci-dessous l’encadré sur l’addiction).
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 #### Le processus addictif et le système de récompense (à partir de l’article « l’addiction expliquée par les neurosciences » paru dans MAAD-DIGITAL91 (dispositif de l’Arbre des connaissances))
 
@@ -913,7 +860,6 @@ Une fois l’addiction installée, « la réversibilité des modifications des c
 [^91]: 91 Cet encadré a été réalisé à partir de la source suivante : B. Nalpas & S. Elmestikawi. "L'addiction expliquée par les neurosciences", article en 3 parties publié dans MAAD-DIGITAL.fr (https://www.maad-digital.fr/dossiers/laddiction-expliquee-par-les-neurosciences-13.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 La classification sur le plan international est souvent longue et les données probantes devront être renforcées pour armer le dialogue, mais il ne fait que peu de doute que cette reconnaissance sera acquise, à fonctionnement constant des réseaux, d’ici quelques années. L’addiction, constituée par l’impossibilité répétée de contrôler un comportement amenant du plaisir et permettant d’échapper à un inconfort psychique, est elle-aussi multifactorielle ; elle s’installe toujours dans une relation complexe entre l’individu et son environnement. Mais là aussi, l’économie de la captation de l’attention mobilise précisément des « réflexes » de type addictogène qui renforcent ces risques préexistants, et il importe de protéger les plus jeunes et les plus vulnérables de ces risques.
 
@@ -930,7 +876,6 @@ L’adolescence étant une période critique à bien des titres, les enfants et 
 #### D’après les éléments qu’elle a pu recueillir, la Commission déplore que les mineurs aient trop souvent accès à des contenus choquants et/ou inadaptés à leur âge. Ainsi, selon une enquête rendue publique
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 début 2023, 7 jeunes sur 10 âgés de 11 à 18 ans considéraient eux-mêmes avoir déjà été exposés à des « contenus choquants sur Internet ou sur les réseaux sociaux » 92.
 
@@ -943,7 +888,6 @@ Parmi les divers contenus inappropriés auxquels les mineurs ont accès, via les
 [^92]: 92 Source : Génération numérique, Enquête sur les contenus choquants accessibles aux mineurs, Février 2023. 93 Source : Etude de l’ARCOM sur la Fréquentation des sites adultes par les mineurs - mars 2023, données assises sur les mesures d’audience Internet de Médiamétrie. 94 Enquête « Les pratiques numériques des 11 – 18 ans » présentées par l’association Génération numérique - Février 2022.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 ### 2.4.2- Les enfants et adolescents peuvent être exposés de façon préoccupante à de graves menaces pour leur propre sécurité
 
@@ -954,7 +898,6 @@ Ainsi, 19 % des 11-18 ans disent avoir déjà « rencontré un problème sur Int
 L’hyper-présence des écrans dans la vie quotidienne des mineurs fait par exemple que ces outils constituent désormais un vecteur, voire un amplificateur, des phénomènes de harcèlement. Si ce problème du harcèlement n’est pas nouveau, et que le harcèlement n’est jamais nativement numérique, la possibilité de démultiplier massivement la diffusion de ces messages sans aucun moment de répit pour ceux qui en sont victimes (y compris la nuit ou lorsque la victime n’est plus en proximité de ses agresseurs) est facilitée par la place et les usages principaux des écrans. Le cyberharcèlement constitue ainsi une réalité très présente pour les mineurs. Une étude réalisée par l’association « e-Enfance 3018 » et la Caisse d’Epargne révèle que 24 % des familles ont déjà été confrontées au moins une fois au cyberharcèlement. Et d’après les enquêtes de l’association Génération numérique, 6 % des jeunes reconnaissent avoir été auteurs ou avoir participé, même involontairement, à du cyberharcèlement. Dans certains cas, ces phénomènes ininterrompus de harcèlement peuvent conduire à la survenue de situations dramatiques pour les jeunes qui en sont victimes.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 L’exposition des mineurs aux écrans et l’insuffisance de dispositifs pleinement opérants à ce stade de protection les exposent à d’autres types de situations extrêmement graves, notamment d’exploitation et d’abus sexuels en ligne. Ainsi, la Commission a-t-elle pu relever à l’occasion de ses travaux :
 
@@ -971,7 +914,6 @@ Il ne s’agit pas là de faire un procès à charge contre le numérique en gé
 [^96]: 96 We protect-Global Alliance - Evaluation globale de la menace, 2021.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 Il s’agit, en miroir de ces logiques d’émancipation, d’appeler à la vigilance collective sur les mécaniques qui, à l’inverse, jouent fondamentalement contre cette liberté de se réaliser selon ses choix, et par là même pourraient nuire au « vivre ensemble ».
 
@@ -992,7 +934,6 @@ En revanche, il est beaucoup plus ardu d’agir contre les « représentations �
 [^97]: 97 Mouvement social conservateur ou réactionnaire qui prétend que les hommes souffrent d’une crise identitaire parce que les femmes en général, et les féministes en particulier, dominent la société et ses institutions.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 Le sexisme est en outre à l’origine d'un continuum des violences, des plus anodines en apparence aux plus graves, et « c’est précisément pour cette raison qu’il faut s’y attaquer ». Selon le rapport annuel de 2020 du Plan international, 39 % des femmes déclarent avoir été victimes de body shaming, et 73 % de violences en ligne. Les recommandations algorithmiques participent de ce phénomène et le renforcent. « Les femmes sont les premières victimes de ce mécanisme : ainsi, selon le baromètre sexisme, quasiment une jeune femme sur deux de 15-24 ans (45 %) déclare avoir été personnellement moins bien traitée sur les réseaux sociaux. Le sexisme présent dans les contenus est reproduit à grande vitesse permettant sa banalisation et son ancrage profond dans la société ». Le Haut conseil alerte sur le fait que ces stéréotypes sont encore plus présents sur les services dédiés aux enfants, faisant courir le risque de représentations ancrées durablement chez ces derniers. Enfin, le Haut conseil met le projecteur sur la diffusion via le numérique des contenus pornographiques, alertant sur le fait que « l’initiation précoce au porno semble avoir des effets réels sur les représentations que se font les hommes des femmes dans les relations sexuelles qu’ils et elles peuvent entretenir. Et, selon l’Ifop encore, plus les jeunes hommes ont été exposés tôt à du contenu « hard », plus ils adhèrent à des représentations violentes. »
 
@@ -1005,7 +946,6 @@ L’avènement du numérique constitue une opportunité en ce qu’il offre une 
 A ce titre, une étude de 2024 du Pew Research Center indique que les populations des pays émergents sont particulièrement enclines à valoriser positivement l’accès aux médias sociaux pour la vitalité de la démocratie. La France se distingue toutefois dans cette étude, comme les autres pays européens et les Etats-Unis, par le sentiment majoritaire que les médias sociaux sont davantage une « mauvaise chose » qu’une « bonne chose » pour le fonctionnement démocratique.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 En effet, les géants du numérique ont pleinement envahi l’espace informationnel en 25 ans, sans assumer sur le plan juridique de responsabilité éditoriale sur les contenus diffusés. Si certains médias sociaux font le choix de sanctuariser des espaces d’information conformes à des lignes directrices, les algorithmes des fils d’information des réseaux sociaux sont construits avec les seuls objectifs du temps passé en ligne et de la satisfaction des préférences. Ils n’ont pas pour objet de présenter une information pertinente, ni de trier l’information, ni de la diversifier, mais de choisir celle qui va le plus capter l’attention de l’utilisateur, ce qui conduit à mettre en avant des messages provoquant des réactions émotionnelles fortes.
 
@@ -1020,7 +960,6 @@ Plusieurs études montrent en outre que les fausses nouvelles de nature politiqu
 Aussi, si le niveau de viralité des « infox » encouragé par la facilité du clic, si la quantité de ces informations et leurs effets délétères sont aujourd’hui incertains à défaut de recul suffisant, il n’en reste pas moins que l’objectif de lutter contre ces phénomènes au nom des équilibres à protéger n’est pas contesté.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 Il est difficile de déterminer si les jeunes sont plus ou moins sensibles et moteurs dans ces phénomènes. Plusieurs études montrent que les séniors sont plus actifs dans la viralité des fausses informations ; un sondage IFOP de mars 2024 relaie que 46 % des 18-24 ans ont déjà relayé des fake news en 2024, soit moins que les 50-64 ans (77 %) mais plus que la moyenne des Français (31 %). Quel que soit le niveau réel de cette sensibilité des enfants et des adolescents, il est de la responsabilité des adultes de bâtir les bonnes digues en termes d’esprit critique, ainsi que de faire connaître, pour mieux les déjouer, les biais cognitifs possibles dans le traitement de l’information.
 
@@ -1041,7 +980,6 @@ C’est finalement surtout cette accumulation de confrontations à la violence �
 [^98]: 98 CNPEN , Avis n°9, Métavers : enjeux d’éthiques, avril 2024 : https://www.ccne-ethique.fr/fr/publications/avis-9-du-cnpen-metavers-enjeux-dethique
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 ### 2.5.5- Le numérique, pour être promoteur d’égalité chez les enfants, doit être accompagné.
 
@@ -1062,7 +1000,6 @@ Un récent rapport du Shift Project100 illustre bien le couplage entre infrastru
 99Theshiftproject.org/wp-content/uploads/2021/03/Note-danalyse_Numerique-et-5G_30-mars-2021.pdf. Empreinte environnementale du numérique mondial | GreenIT 100 Synthese-Reseaux-The-Shift-Project.pdf (theshiftproject.org
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 #### jusqu’à atteindre de prochains paliers, appelant alors de nouvelles capacités et de nouveaux besoins. »
 
@@ -1081,7 +1018,6 @@ Par ailleurs, les minerais stratégiques utilisés notamment dans les technologi
 [^101]: 101 Etude Numérique et Environnement - Note de synthèse de l'Arcep au gouvernement mars 2023 102 https://www.strategie.gouv.fr/publications/consommation-de-metaux-numerique-un-secteur-loin-detre-dematerialise 103 https://ewastemonitor.info/wp-content/uploads/2024/03/GEM_2024_18-03_web_page_per_page_web.pdf 104 Rapport d'étude | Controverses minières · Volet 1 - Caractère prédateur et dangereux · Techniques minières · Déversements volontaires en milieux aquatiques · Anciens sites miniers | SystExt.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 Mukwege105 et son appel à la construction d’un monde plus juste, à l’occasion de la cérémonie de son prix Nobel en 2019 a pourtant été largement diffusé, mais si vite remplacé par une autre information.
 
@@ -1092,7 +1028,6 @@ C'est maintenant que l'on peut limiter la dépendance stricte au numérique et c
 [^105]: 105 https://www.youtube.com/watch?v=whsRdYLvMw4
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 ## PARTIE 3 – « EXPOSITION DES ENFANTS ET DES ADOLESCENTS AUX ÉCRANS » : QU’A-T-ON FAIT JUSQU’À PRESENT ?
 
@@ -1105,7 +1040,6 @@ Plusieurs des éléments de constat présentés dans la partie précédente conc
 La protection des mineurs en ligne a conduit à l’élaboration au cours des dernières années d’un cadre juridique important, tant au niveau européen qu’au niveau national.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ### 3.1.1 L’Union européenne a récemment déployé tout un arsenal juridique pour commencer à encadrer l’activité des acteurs du numérique et limiter les risques pour les mineurs
 
@@ -1118,7 +1052,6 @@ La Directive SMA du 14 novembre 2018 prévoit que les plateformes de partage de 
 [^106]: 106 Conclusions du Conseil sur l’autonomisation numérique pour protéger et faire respecter les droits fondamentaux à l’ère numérique, 14309/23, 20 octobre 2023. 107 Conclusions du Conseil sur le soutien au bien-être dans l’éducation numérique, 14982/22, 28 novembre 2022. 108 Communication de la Commission «Une décennie numérique pour les enfants et les jeunes: la nouvelle stratégie européenne pour un Internet mieux adapté aux enfants» COM(2022) 212 final. 109 Communication de la Commission «Une initiative de l’UE sur le web 4.0 et les mondes virtuels: prendre de l’avance pour la prochaine transition technologique, COM(2023) 442. 110 Recommandation de la Commission européenne relative au développement et au renforcement de systèmes intégrés de protection de l’enfance dans l’intérêt supérieur de l’enfant, C(2024) 2680 final. 111 À titre d’illustration, le considérant 38 du RGPD souligne ainsi que « les mineurs méritent une protection spécifique en ce qui concerne leurs données à caractère personnel parce qu'ils peuvent être moins conscients des risques, des conséquences et des garanties concernées et de leurs droits liés au traitement des données à caractère personnel ».
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 -une responsabilisation accrue des plateformes numériques pour la mise en œuvre de mesures de modération efficaces contre les contenus illicites ou préjudiciables (cyberharcèlement, haine en ligne, pédopornographie…) et des obligations graduées et cumulatives fonction de la taille et de l’audience de ces acteurs ; - une évolution des conditions générales d’utilisation (CGU) des plateformes en ligne de façon à les rendre facilement compréhensibles pour les enfants (article 14) ; - un renforcement de l’obligation de transparence sur le fonctionnement des systèmes de recommandation (article 27) ; - l’obligation pour les plateformes accessibles aux mineurs de prendre toutes mesures utiles pour garantir le plus haut niveau de protection de la vie privée, de la sécurité et de la sûreté des mineurs avec des interfaces adaptées. Elles ont en outre l’interdiction de présenter aux mineurs de la publicité ciblée, utilisant leurs données personnelles (article 28) ; - l’obligation pour les plateformes d’analyser chaque année les « risques systémiques » induits par la conception et le fonctionnement de leurs services et d’adopter en conséquence les mesures de remédiation des conséquences négatives graves engendrées sur le bien-être physique et mental des mineurs (articles 34 et 35) ; - le traitement prioritaire, et dans des délais rapides des contenus signalés par des signaleurs de confiance » (dont les associations de défense des enfants) ; - une interdiction pour les plateformes de recourir à des interfaces trompeuses et manipulatrices (article 25) ; - l’obligation pour les très grandes plateformes d’offrir une option pour un « système de recommandation neutre », qui ne soit  pas fondé sur le profilage, ce qui permettrait de réduire la survenue et les effets de possibles « bulles addictives » liées à une personnalisation très poussée des fils de contenu (article 38).
 
@@ -1129,7 +1062,6 @@ Le DSA représente donc une étape importante pour la protection des plus jeunes
 #### Une première série de dispositions vise à limiter explicitement l’accès des mineurs à des sites ou contenus inappropriés pour des enfants ou des jeunes. Ainsi, le droit français :
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 -pose le principe de la responsabilité des sites pornographiques concernant l’accès des mineurs à leurs contenus. Le cadre progressivement déployé a abouti à ce que la consultation de ces sites nécessite que l’utilisateur confirme au préalable qu’il est bien majeur ou encore au floutage par défaut des images et photos de ces sites lorsqu’ils sont proposés par les moteurs de recherche. Ce cadre reste cependant très largement insuffisant, comme le révèlent les statistiques présentées plus haut sur la consultation des sites « adultes » par des mineurs. Le contrôle de l’âge reposant sur une simple démarche déclarative, il est très simple pour des mineurs de contourner le dispositif. La loi du 30 juillet 2020 visant à protéger les victimes de violences conjugales a renforcé les pouvoirs de l’ARCOM, qui peut désormais adresser des mises en demeure aux sites pornographiques qui ne respectent pas leurs obligations et saisir le tribunal judiciaire pour demander leur blocage. La loi visant à sécuriser et réguler l’espace numérique (loi «SREN»)  définitivement adoptée le 10 avril 2024, et à l’heure de la rédaction du présent rapport soumise à la saisine du Conseil constitutionnel, vient compléter le cadre en renforçant à  nouveau les pouvoirs de l’ARCOM (qui peut désormais adresser des mises en demeure et dispose d’un pouvoir d’injonction à l’égard des sites sans passer par le juge) et l’élaboration d’un référentiel contraignant déterminant les exigences auxquelles devront répondre les systèmes de vérification d’âge pour être fiables tout en respectant la vie privée des utilisateurs. Les travaux devront cependant probablement être poursuivis pour garantir une véritable effectivité de ces dispositions et préserver les mineurs de l’accès aux sites et contenus pornographiques ; - impose aux opérateurs de jeux d'argent et de hasard «  de faire obstacle à la participation des mineurs, même émancipés, aux activités de jeu et de pari qu'ils proposent (loi du 12 mai  2010) ;
 
@@ -1140,7 +1072,6 @@ Aussi, la loi du 9 juin 2023 visant à encadrer l'influence commerciale et à lu
 De façon plus globale, des dispositions ont été prises pour permettre de renforcer le contrôle parental et limiter les possibilités d’accès des jeunes aux contenus inappropriés. Des dispositions en la matière existaient déjà depuis le milieu des années 2000 et les outils de contrôle parental étaient déjà présents. Mais, en 2019, seuls 44% des parents avaient paramétré l’appareil de leur enfant, et 38% seulement recouraient à des dispositifs dits de contrôle parental. Il a donc été nécessaire de renforcer les obligations en la matière. C’est ce qui a été fait récemment par la loi du 2 mars 2022 (dite « loi Studer ») qui oblige désormais les fabricants d'appareils connectés à installer un dispositif de contrôle parental et à proposer son activation gratuite lors de la première mise en service de l'appareil. Il est encore trop tôt pour apprécier les conséquences de ces nouvelles dispositions mais, d’après les retours que la Commission a pu avoir, elles ne garantissent toujours pas un niveau optimal de protection des plus jeunes.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 Concernant la lutte contre la haine en ligne, la loi déjà évoquée du 7 juillet 2023 dite « loi Marcangeli » ainsi que la loi SREN récemment adoptée, et en cours d’examen par le Conseil constitutionnel à  l’heure de la rédaction du présent rapport, ont visé à renforcer l’arsenal en prévoyant notamment, pour la loi SREN que les personnes condamnées pour haine en ligne, cyberharcèlement ou d'autres infractions graves pourront être bannies des réseaux sociaux par un juge pendant 6 mois, un an en cas de récidive.
 
@@ -1159,7 +1090,6 @@ Autre recommandation, celle des « quatre pas » émise par la psychologue clini
 Des recommandations sur les temps d’écran par âge ont également pu être proposées. Mais, en la matière, les références sont plurielles et insuffisamment harmonisées. Ainsi, Serge Tisseron, précisant que la règle des « 3-6-9-12 » est nécessaire, mais qu’ « elle n’est pas suffisante à elle seule », recommande en complément de « cadrer le temps d’écran à tout âge » et, en particulier proscrit un temps d’écran supérieur à 1 h 30 min par jour pour les enfants de 3 à 5 ans et à 2 heures pour les plus de 6 ans. De son côté, l’Association française de pédiatrie ambulatoire (AFPA) ne donne pas de bornes de temps par âge mais conseille comme base aux parents de se référer à la capacité d’attention moyenne de la tranche d’âge de leur enfant (soit 20 minutes de 3 à 6 ans, 30 minutes de 6 à 8 ans, 45 minutes de 8 à 10 ans et 1 heure après 10 ans). Au niveau international, l’OMS a émis de premières « lignes directrices » sur les interventions de santé numérique en 2019 dans lesquelles elle recommande de ne pas du tout exposer les enfants aux écrans avant 2 ans et de les exposer « pas plus d’une heure » par jour, en précisant que « moins c’est mieux », entre 2 et 5 ans.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 Dans le même temps, des actions de communication et des outils d’accompagnement, des parents notamment, ont été déployés sous l’égide des pouvoirs publics. En particulier, pour les actions les plus récentes :
 
@@ -1178,7 +1108,6 @@ Un besoin de clarification des messages semble s’imposer, ainsi qu’une déma
 [^112]: 112 De nombreux autres sites proposent par ailleurs des conseils et présentent des recommandations en matière d’usage des écrans par les enfants et les jeunes comme, par exemple, le site de l’UNAF « mon-enfant-et-le-écrans »
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 ### 3.3- Face aux situations les plus graves, des outils de modération, de signalement et de répression existent mais sont mis au défi de l’explosion des contenus choquants
 
@@ -1201,7 +1130,6 @@ Si les effets du DSA sur la modération peuvent difficilement être anticipés �
 -sur le fond, la modération s’organise selon des critères propres à chaque plateforme. A ce titre, certains réseaux acceptent par exemple les contenus à caractère pornographique ;
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 -en termes d’organisation, l’intelligence artificielle est très largement mobilisée, et le nombre de modérateurs humains reste compliqué à connaître, et plutôt en décroissance. Aussi, le nombre de modérateurs en langue française paraît en retrait par rapport à d’autres langues, et a fortiori extrêmement faible au regard du nombre d’utilisateurs et de contenus échangés chaque jour.
 
@@ -1222,7 +1150,6 @@ Si l’évolution attendue de l’application du DSA va dans le bon sens, plusie
 -le parcours du signalement sur les plateformes / jeux vidéo etc. existe mais d’une part, il tend à être insuffisamment visible ; d’autre part, il est structuré par un vocabulaire technique et juridique difficilement compatible avec une compréhension accessible à tous. Le mésusage de ces procédures, y compris du fait de signalements inadaptés (ex : chasse à l’homme via la demande massive de fermeture d’un compte), contribue à une saturation rapide du dispositif.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 Les utilisateurs ne sont en outre que rarement informés des suites données à leur signalement, ce qui peut décourager les jeunes de réitérer la démarche : - s’agissant des procédures de signalement portées par l’Etat, et les acteurs de confiance en cours de désignation par l’ARCOM, leur efficacité doit être renforcée par l’obligation faite aux plus grandes plateformes, au titre du DSA, de traiter en priorité et dans des délais rapides les signalements.  Ces procédures de signalement ne sont toutefois pas suffisamment connues, et en même temps saturent déjà les capacités à faire des associations qui se voient contraintes de freiner la publicité de leur action en direction des jeunes publics. De la même façon, le 3018 porté par l’association E-enfance, qui permet une écoute active des enfants, n’a pas la capacité d’absorber toutes les sollicitations.
 
@@ -1241,7 +1168,6 @@ Le droit existant prévoit un renforcement des obligations à l’endroit de cha
 [^113]: 113 Selon l’article 5 bis A de la loi SREN, l’article 312-10 du Code pénal est modifié pour sanctionner de 7 ans de prison et 100 000€ d’amende tout chantage exercé par un service de communication en ligne “au moyen d’images ou de vidéos à caractère sexuel” (1°) ; “en vue d’obtenir des images ou des vidéos à caractère sexuel” (2°). 114 Selon l’article 5 ter de la loi SREN, un nouvel article 226-8-1 du Code pénal est inséré pour sanctionner de deux ans d’emprisonnement et de 60 000 euros d’amende « le fait de publier, sans son consentement, par quelque voie que ce soit, le montage réalisé avec les paroles ou l’image d’une personne, et présentant un caractère sexuel. Est assimilé à l’infraction mentionnée au présent alinéa et puni des mêmes peines le fait de publier par quelque voie que ce soit, un contenu visuel ou sonore généré par un traitement algorithmique et reproduisant l’image ou les paroles d’une personne, sans son consentement, et présentant un caractère sexuel ».
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 -En matière de norme technique s’imposant aux constructeurs de terminaux, il semble que le champ soit relativement vierge s’agissant en particulier de protéger la santé somatique des utilisateurs (standards relatifs à la lumière diffusée par les appareils, relatifs à la distance de lecture de l’écran, relatifs au positionnement des composants en fonction du point d’écoute, etc.). Les dernières évolutions de la réglementation se sont concentrées sur le contrôle parental. A compter de juillet 2024, les fabricants des équipements terminaux vendus en France devront, en application de la loi dite « Studer » du 2 mars 2022, comme évoqué plus haut prévoir l’intégration des logiciels de contrôle parental et permettre leur activation gratuite dès la première mise en service de l’appareil. Le décret d’application du 11 juillet 2023 a précisé le régime d’obligations applicable aux fabricants d’équipements terminaux, et formulé les fonctionnalités et caractéristiques techniques minimales que doivent respecter les dispositifs de contrôle parental installés sur leurs équipements. Les dispositifs de contrôle parental doivent, au minimum, permettre le blocage du téléchargement de contenus mis à disposition par des boutiques d'applications logicielles ou l’accès aux contenus préinstallés dont l'accès est légalement interdit aux mineurs. Les dispositifs de contrôle parental doivent permettre de bloquer l’accès aux contenus interdits aux mineurs, tels notamment la pornographie. Ce décret ne prévoit pas en revanche de dispositions spécifiques en matière de limitation du temps d’utilisation des écrans par les mineurs mais prévoit que des fonctionnalités supplémentaires (optionnelles) puissent être proposées. Le décret a par ailleurs précisé les obligations des opérateurs économiques en vue de la commercialisation de dispositifs de contrôle parental sur les équipements terminaux, ainsi qu’élargi les pouvoirs de surveillance de l’Agence nationale des fréquences afin d’intégrer le contrôle de ces exigences sur les terminaux mis sur le marché. La loi SREN va plus loin en imposant aux plateformes fournisseurs de service de transmettre chaque année les statistiques d’utilisation en France du dispositif de contrôle parental, chiffres que la Commission n’a pas réussi à obtenir à travers l’ensemble de ces auditions, ce qui masque certainement une mobilisation aujourd’hui faible de ces outils.
 
@@ -1250,7 +1176,6 @@ Le droit existant prévoit un renforcement des obligations à l’endroit de cha
 Ils sont par ailleurs des interlocuteurs depuis longtemps identifiés par les pouvoirs publics et les autorités judiciaires dans la lutte contre les pratiques illicites sur Internet. A ce titre, ils coopèrent afin d’aider à l’identification des auteurs d’infractions en ligne ou de mettre en œuvre, à la demande des autorités administratives et judiciaires, des mesures de blocage de sites sur l’ensemble du territoire à des fins de protection des publics, notamment mineurs (blocage à l’accès de sites pédopornographiques et terroristes, de sites hébergeant des contenus haineux, de jeux d’argent, de contrefaçon, etc.). Ces mesures de blocage restent toutefois contournables sur le plan technique par divers procédés type « VPN ».
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 -Les grandes plateformes relèvent essentiellement du DSA. Alors que nous ne sommes pas en mesure d’anticiper le niveau d’intervention qui pèsera in fine sur elles en application de ce nouveau droit, nous pouvons relever diverses initiatives prises par les réseaux et médias sociaux pour progresser au service de la protection de l’enfance.  Ces initiatives permettent par exemple d’accéder à un récapitulatif de temps d’écran, de planifier des limites de temps, de paramétrer légèrement les contenus suggérés. Mais, ces initiatives poursuivent des objectifs globalement antinomiques aux stratégies de captation attentionnelle, ce qui peut expliquer que les dispositifs soient tout à la fois encore limités, peu ergonomiques, et qu’ils restent difficilement accessibles. On peut anticiper un niveau d’utilisation encore très faible de ces dispositifs (aucune donnée n’a là non plus été communiquée sur leur mobilisation effective). Au surplus, il apparaît peu probable que l'industrie promeuve d’elle-même, contre ses intérêts à court terme, des dispositifs qui donnent à l’utilisateur un contrôle poussé sur son utilisation du service. L’intervention du régulateur paraît difficilement contournable pour y parvenir.
 
@@ -1265,7 +1190,6 @@ Ainsi, on peut regretter que l’intérêt supérieur des enfants ne constitue p
 La problématique du numérique est prégnante dans le champ de la petite enfance, sans toutefois de débat réel de fond sur les pratiques à promouvoir s’agissant de la protection des plus jeunes enfants, l’enjeu étant plutôt celui de l’identification d’un cadre de référence visible et connu, et sa mise en application. Si dans les crèches, l’exposition aux écrans paraît plutôt maitrisée, la question de l’usage des écrans en interférence à la relation aux enfants paraît plus problématique chez les assistantes maternelles ou les « nounous » recrutées par les familles.
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 Dans le champ éducatif, en l’absence de débat et de concertation, la problématique du numérique ne fait pas l’objet d’un consensus partagé et explicite parmi les parties prenantes (familles, communautés éducatives, collectivités, soignants) quant au bon niveau à déployer d’équipements selon les âges, quant à l’apport de l’outil numérique pour les apprentissages, ou son impact sur la relation entre enseignants, parents et élèves.
 
@@ -1282,7 +1206,6 @@ Des avancées importantes ont été en revanche réalisées pour mieux maîtrise
 9Le numérique éducatif : que nous apprennent les données de la DEPP ?– Série Synthèses, Août, 2021 toilettes, les échanges massifs de contenus sur ce qui se passe aux abords ou dans les collèges (scènes de bagarres par exemple) ont lieu ; les téléphones ne sont pas toujours éteints lors des cours (les enfants indiquent vouloir regarder l’heure par exemple, ou encore devoir répondre à des messages de leurs parents, pour expliquer la consultation des téléphones en journée).
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 ##### *
 
@@ -1301,7 +1224,6 @@ Les usages numériques se diffusent enfin dans le champ périscolaire, notamment
 [^116]: 116 La littératie numérique est la capacité d’un individu à utiliser les technologies numériques pour collecter et gérer, produire et échanger des informations.
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 *
 
@@ -1316,7 +1238,6 @@ Au total, si la stratégie numérique a été formalisée par le ministère de l
 En particulier, la concertation autour du déploiement des politiques d’équipement par les collectivités territoriales et des solutions numériques éducatives devrait être organisée entre les représentants des parties prenantes et s’articuler autour des enjeux éducatifs portés par les équipes pédagogiques, tenir compte des impacts de santé et pour l’environnement, de l’impératif de la cohérence des actions et des messages entre le champ éducatif et les autres politiques publiques, ainsi qu’inclure un accompagnement des familles. L’éducation au numérique devrait quant à elle occuper un espace plus lisible, avec une articulation entre les parties relatives à l’EMC, l’EMI qui sont à renforcer, la SNT et PIX.
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 ### 3.6- Une gouvernance insuffisante de tous les acteurs, en l’absence de stratégie structurelle, collective et interministérielle
 
@@ -1337,12 +1258,10 @@ Aussi, les différentes administrations ont organisé des espaces d’échanges 
 En outre, ces organisations nationales ne trouvent pas nécessairement d’écho à l’échelle des territoires, et en particulier la place des élus locaux et des acteurs terrain est aujourd’hui peu établie, alors même qu’elle doit jouer un rôle d’entraînement, de démultiplication des leviers d’action, et de mise en visibilité des messages, sans lequel les changements de comportement et la promotion des alternatives aux « écrans » auront du mal à émerger.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 Enfin, la Commission souhaite insister sur les modalités de financement de cette politique publique. En l’absence de sanctuarisation de budgets publics, le cas échéant alimentés par les contributions des acteurs économiques responsables des externalités négatives des « écrans », les acteurs institutionnels et surtout les acteurs associatifs, y compris désignés par les autorités comme responsables de missions particulières (cf. signalement par exemple), se trouvent en situation de dépendance des acteurs économiques eux-mêmes. Cette situation est contestable au plan de l’éthique et de l’efficacité : elle insécurise les acteurs, elle offre un discours aux acteurs économiques à rebours de l’exercice effectif de leurs responsabilités, elle peut créer des conflits d’intérêt défavorables à l’action auprès des mineurs. A ce titre, la protection numérique des enfants échappe aux schémas classiques qui prévalent sur d’autres enjeux, que l’on pense par exemple à la lutte contre le tabac et plus largement contre les addictions, dont le financement est intermédié par un fonds public.
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 ## PARTIE 4 : « EXPOSITION DES ENFANTS ET DES ADOLESCENTS AUX ÉCRANS » : QUELLE AMBITION ET COMMENT LA CONCRETISER ?
 
@@ -1359,7 +1278,6 @@ La stratégie d’action qui en résulte est sous-tendue par plusieurs principes
 Cette stratégie d’action se décline en une trentaine de principes directeurs, présentés sous la forme de « propositions », eux-mêmes éclairés par des recommandations de mesures plus opérationnelles. Ces principes/propositions et mesures opérationnelles font « système » ; seule leur mobilisation concomitante et cohérente permettra d’avoir un impact réel sur la vie des enfants.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 Dans la formulation de ses recommandations, la Commission s’est attachée à :
 
@@ -1374,7 +1292,6 @@ Ces recommandations se structurent autour de six axes :
 La Commission a fait le choix à dessein de faire débuter ses recommandations par cet impératif, pour situer la responsabilité là où elle est première, c’est-à-dire à l’endroit des acteurs économiques eux-mêmes qui, pour partie, produisent des services prédateurs, à la conception délétère pour les enfants. Le DSA porte d’ailleurs une première reconnaissance de cette responsabilité, même s’il renvoie largement auxdits services le soin de l’évaluation de leurs effets.
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 La Commission considère qu’il y a là une évolution à clairement refuser pour les enfants, qui n’ont en aucun cas à devenir le produit marchand de stratégies de conquête de marchés et de maximisation de leur temps passé en ligne.
 
@@ -1399,7 +1316,6 @@ La construction juridique européenne a très largement renvoyé aux plateformes
 S’agissant d’un enjeu de santé publique, le modèle retenu pour le médicament par exemple pourrait à ce titre être éclairant, à savoir exiger des acteurs économiques qu’ils démontrent, avant la mise sur le marché, l’absence d’effet nocif et une balance bénéfice- risque favorable.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 Compte tenu des évolutions permanentes des services, il n’est certainement pas accessible de reproduire à l’identique le système en vigueur pour le médicament, mais la Commission considère toutefois possible de s’approcher de ses objectifs en en adaptant les modalités. En particulier, et dans le prolongement des obligations imposées par le DSA à l’égard des très grandes plateformes de réaliser des analyses de risques (article 34) et d’adopter des mesures d’atténuation de ces risques (article 35), éclairées par les considérants 81 et 83, l’exigence pourrait être posée aux plateformes de procéder régulièrement (voire avant tout développement d’une nouvelle fonctionnalité) à des tests comparatifs selon des procédures dites d’« AB testing » afin d’évaluer les effets des différents composants des algorithmes, notamment sur la nature de l’engagement de l’utilisateur pour en mesurer l’éventuel impact délétère, et forcer les choix les plus protecteurs de la santé des individus, et des jeunes en particulier.  Aussi, et maintenant que l’obligation de partage des données est posée en direction des personnes « qualifiées » (administrations, chercheurs), il conviendra de renforcer le système d’audit prévu par le DSA afin de s’assurer de son caractère régulier et indépendant, en articulant les échelons européens et nationaux : il s’agit d’éviter l’effet « tunnel » des procédures d’enquête qui sont certes puissantes sur le plan de la sanction, mais longues à faire aboutir.
 
@@ -1416,7 +1332,6 @@ Les travaux relatifs au design des plateformes et aux éléments algorithmiques 
 Si l’évaluation des interfaces et des mécaniques algorithmiques doit encore progresser, les membres de la Commission estiment que cela ne doit pas freiner une action forte permettant déjà de mettre un terme aux éléments de conception les plus délétères, et ce de façon consensuelle dans le monde académique. La construction, voulue par les réseaux sociaux, d’un environnement de passivité numérique est plutôt bien comprise des adolescents. Mais, cette prise de conscience peut difficilement à elle seule soutenir une modification des comportements de consommation, compte tenu, de surcroît, de la sensibilité au système de récompense qui caractérise le cerveau des adolescents.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 À titre d’exemple, les mécanismes de « fil déroulement infini », de « lancement automatique et sans fin » des vidéos, d’hyper notifications posent sans controverse des difficultés sur le plan éthique, en effaçant tout choix de l’utilisateur et en poussant à une consommation de contenus sans effort ni engagement actif.
 
@@ -1433,7 +1348,6 @@ Dans le même mouvement, la Commission recommande de créer les conditions, avec
 [^117]: 117 Conseil national du numérique, Cultiver la richesse des réseaux, 2024 : https://cnnumerique.fr/nos-travaux/cultiver-la-richesse-des-reseaux – Assurer notre liberté à l’heure de l’Intelligence artificielle, 2024 : https ://cnnumerique.fr/assurer-nos-libertes-lere-de-lintelligence-artificielle. 118 Conseil national du numérique, Votre attention s’il vous plait !, 2022 : https://cnnumerique.fr/votre-attention-sil-vous-plait-quels-leviers-face-leconomie-de-lattention.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 Il est impératif de redonner à l’utilisateur la possibilité de reprendre la main sur son usage des réseaux sociaux. Dans cette perspective, la Commission recommande d’inscrire une action visant à l’ouverture et au paramétrage personnalisé des réseaux sociaux, dans le prolongement de la proposition portée par le Parlement européen en décembre dernier dans sa résolution sur le design addictif119. Proposition n°2 : Proscrire les pratiques délétères en termes de conception et faire émerger un standard éthique européen
 
@@ -1454,7 +1368,6 @@ La protection des mineurs (et des adultes avec eux) sur les réseaux sociaux pou
 [^119]: 119 Parlement européen, Addictive design of online services and consumer protection in the EU single market, 12 décembre 2023 (2023-2042 (INI)). 120 CNCDH, Avis A-2021-9 relatif à la lutte contre la haine en ligne, juil. 2021. 121 Conseil national du numérique, Votre attention s’il vous plait !, 2022. 122 Conseil d’Etat, Etude annuelle 2022, Réseaux sociaux : enjeux et opportunités pour la puissance publique.
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 Il conviendrait également de proposer une modalité de choix permettant de ne pas devoir le réitérer à chaque connexion, notamment en proposant une commande « faire de cette liste ma valeur par défaut ». Il permettrait à l’utilisateur, d’une part, d’être informé sur son utilisation du service en termes de consommation de contenu et de temps d’écran et, d’autre part, de pouvoir paramétrer les types de contenus qu’il souhaite voir et la manière dont ils lui sont proposés, sans que ces derniers ne lui soient imposés. Il s’agirait aussi d’offrir la possibilité à l’utilisateur de pouvoir paramétrer le temps passé sur le service de façon granulaire et d’aménager les plages horaires d’utilisation.
 
@@ -1479,7 +1392,6 @@ De telles pistes de réflexion pourraient être portées au niveau européen en 
 - un paramétrage par défaut assurant la protection de la sphère d’émission et de réception de l’utilisateur final lorsqu’il s’agit d’un mineur.
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 ##### *
 
@@ -1500,7 +1412,6 @@ Le développement non régulé depuis plusieurs années de modèles économiques
 [^123]: 123 Pouvant aller jusqu’à l’addiction. Le « trouble du jeu vidéo sur Internet » (« Internet gaming disorder») a été intégré dans la dernière Classification Internationale des Maladies et dans le DSM-V. (American Psychiatric APA - Diagnostic and Statistical Manual of Mental Disorders Fifth Edition Text Revision DSM-5-TR (appi.org). 1% d’usager addicts, ce sont en France environ 380000 joueurs.
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 Conjointement à cela, l’intégration d’aléatoire dans les achats en jeu peut aussi contribuer à un comportement de jeu excessif et un surinvestissement psychologique. Le cas des lootbox (éléments qui peuvent être achetés en jeu mais qui donnent une récompense aléatoire et une valeur dans le jeu incertaine) pose question, mais le fait de les considérer comme quelque chose d’associé au jeu d’argent reste encore controversé, notamment sur la considération de valeur (pour le joueur) de la récompense obtenue.
 
@@ -1515,7 +1426,6 @@ Cet objectif d’une nouvelle régulation pourrait ainsi s’articuler, aux nive
 Si les jeux vidéo sont construits sur une logique d’engagement du joueur, il faut préserver les jeunes d’une dérive de cet engagement dans certains jeux vers des mécaniques plus délétères de captation de l’attention et de captation du temps passé à jouer (exemples : pratique de bannissement en cas de retrait d’un joueur, peerstripping, etc.).
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 Pour parer efficacement à cela :
 
@@ -1524,7 +1434,6 @@ Pour parer efficacement à cela :
 #### Proposition n°4 : Renforcer les « garde-fous » dans les jeux vidéo pour sécuriser l’expérience des jeunes joueurs, et ainsi mieux les protéger des contenus inappropriés et lutter contre le développement des microtransactions et designs trompeurs
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 ##### Exemples de mesures opérationnelles à déployer :
 
@@ -1549,7 +1458,6 @@ Pour armer les ambitions évoquées ci-dessus, et plus globalement la stratégie
 Néanmoins, la recherche comme l’action associative « spécialisée » sont aujourd’hui trop fortement dépendantes des financements du secteur lui-même, ce qui nuit à la pérennité, à l’intensité et à l’indépendance de l’action.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 Alors que s’ouvrent les opportunités de confronter les modèles des plateformes, qu’il s’agisse de la multiplication des enquêtes et procès intentés aux réseaux sociaux à l’échelle européenne et mondiale, comme des évolutions du cadre juridique en faveur d’un renforcement de la régulation, la Commission considère essentiel de libérer les énergies complémentaires constituant un soutien incontournable de l’action de l’Etat. Le concours de ces acteurs apparaît en effet indispensable au renforcement du pouvoir d’agir du régulateur lui-même.
 
@@ -1562,7 +1470,6 @@ En outre, compte tenu des enjeux, la Commission considère qu’il serait utile 
 Enfin, la Commission signale que la loi SREN, déjà présentée, prévoit la création d’une « réserve citoyenne du numérique » ayant pour objet de concourir à la transmission des valeurs de la République, au respect de l’ordre public et à la lutte contre la haine dans les interfaces numériques ainsi qu’à des missions d’éducation, d’inclusion et d’amélioration de l’information en ligne. A ce titre, elle a pour vocation d’accueillir « des volontaires en raison de leurs compétences, de leur expérience ou de leur intérêt pour les questions relevant du numérique, pour un engagement d’une durée d’un an renouvelable après accord explicite des parties ». Une telle mobilisation citoyenne pourrait s’avérer vertueuse sur les sujets de protection de l’enfance, de la jeunesse et des publics les plus exposés aux risques véhiculés par certains des usages du numérique, à condition toutefois que cette mobilisation soit bien soutenue par l’Etat, animée, accompagnée, nourrie et rendue visible, et que des équipes des services de l’Etat soient bien expressément désignées pour accompagner ce déploiement. Les bénéfices de cet engagement au service de l’implication citoyenne pourraient être importants, à la fois pour assurer un lien démocratique renforcé dans l’ensemble du pays mais aussi impliquer l’ensemble de la population, assurer une montée en compétence collective et finalement mieux comprendre et donc protéger.
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 #### Proposition n°5 : Sécuriser, structurer et amplifier l’action de la société civile, comme relai incontournable de gestion des externalités négatives des plateformes
 
@@ -1581,7 +1488,6 @@ Cette recherche doit ainsi pouvoir s’intensifier dans chacune des disciplines 
 Pour soutenir cette ambition, la Commission souligne qu’il apparaît nécessaire d’engager des moyens appropriés. Ces moyens peuvent bien évidemment concerner des aspects de financement. Sur ce point, la Commission considère qu’une partie des contributions des plateformes versées au titre du DSA pourrait aider à la structuration d’un programme de recherche, européen en premier lieu, sur, notamment, les risques systémiques des médias sociaux, que les plateformes doivent désormais évaluer et atténuer. Au-delà de la question des financements, ces moyens doivent également concerner la possibilité pour les chercheurs d’accéder, dans le respect des règles fondamentales qui régissent la communication des données automatisées et personnelles, aux données nécessaires pour réaliser leurs travaux et fonder leurs analyses.
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 Il y a sur cet aspect de l’accès aux données, un véritable enjeu, ne serait-ce que de mise en œuvre des dispositions du DSA. Ainsi, l’accès aux données privées des grandes plateformes est indispensable pour évaluer les processus à l’œuvre, mesurer les impacts d’amplification des algorithmes et les phénomènes de captologie. À l’échelle de la France, un circuit dédié et connu de remontée des blocages des plateformes à l’encontre des demandes de données formulées dans le cadre des obligations fixées par le DSA doit être élaboré sur le modèle, par exemple, de ce qui est fait en Allemagne.
 
@@ -1602,7 +1508,6 @@ Le mot « contrôle parental » est un terme fourre-tout dans lequel chacun des 
 Les acteurs économiques proposent du contrôle parental pour entrer dans les familles en rassurant les parents mais ils n’ont pas forcément de considération pour leur efficacité réelle. Aucune donnée sur l’utilisation de ces solutions n’a pu nous être communiquée, ce qui laisse présager d’une utilisation très limitée.
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 Tout miser sur le contrôle parental, ce que l’ensemble des acteurs économiques tend à plébisciter pour mettre à distance leur propre responsabilité, peut nous leurrer. Cela fait courir le risque d’exonérer les entreprises de services numériques des exigences et normes de protection qui existent dans tout autre secteur (exemple : jeux d’argent et de hasard, production télévisuelle, production de jouets, sécurité routière, etc.).
 
@@ -1625,7 +1530,6 @@ Cette solution permettrait d’aborder la protection des enfants de façon plus 
 En particulier, le soutien à l’émergence d’autres solutions permettrait d’arrêter de confier la protection des enfants aux géants du numérique, qui se voient ainsi transférés en échange de la fourniture de leur solution gratuite, l’ensemble des données d’usages des enfants, qui peuvent leur permettre de poursuivre d’autres objectifs que celui de la seule protection.
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 L’intervention d’acteurs innovants, au service d’un objectif de protection de l’enfant, permettrait de changer de doctrine en ne laissant plus aux géants économiques les clefs de son « bien-être », ni aux parents le soin en bout de course d’absorber et gérer la complexité des expériences et des modèles.
 
@@ -1640,7 +1544,6 @@ Cette protection pourrait en outre s’étendre aux réseaux sociaux eux-mêmes,
 -garantir l’interopérabilité des systèmes, et lever la barrière que constitue aujourd’hui la fermeture des API tels que déployés par certains acteurs économiques à leur seul profit ; le risque est en effet important, pour des avantages concurrentiels, d’une fermeture du marché, à rebours de l’objectif à poursuivre de la conception et la mise en production de solutions efficaces car systémiques ; la garantie à apporter à l’ouverture du marché doit constituer un objectif de régulation économique du côté des autorités publiques ; - soutenir le modèle économique des acteurs innovants pour renforcer leur liberté d’agir, et garantir le déploiement systématique des mesures de protection pour les parents, sans coût supplémentaire pour l’usager ; en veillant à établir un cahier des charges de référence « éthique » pour autoriser ce soutien ; - faire émerger des acteurs vertueux, dans le champ des solutions technologiques de protection comme dans le champ des usages au bénéfice des enfants.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 #### Proposition n°7 : Faire émerger et promouvoir des solutions privées de protection plus efficientes et accessibles, notamment pour les familles
 
@@ -1673,7 +1576,6 @@ L’accès aux contenus pornographiques par des mineurs de plus en plus jeunes e
 Face à l’accès en ligne aux contenus pornographiques, les pouvoirs publics se retrouvent dans une position complètement défensive, et subissent les contournements juridiques et les arguments technologiques du secteur en l’absence de contre-mesures précisément établies. La récente saisine de la Cour de justice de l’Union européenne par le Conseil d’Etat, sur pression des sites pornographiques, en atteste : elle vise à vérifier la conformité au droit européen du décret du 7 octobre 2021 confiant au président de l’ARCOM un pouvoir de mise en demeure et de saisine du juge en matière d’interdiction de diffusion d‘un message à caractère pornographique susceptible d’être vu par un mineur. A l’obligation de résultat des services numériques eux-mêmes, s’est substituée sous la pression des acteurs économiques une obligation de définition des moyens technologiques à l’endroit des États.
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 L’accès à la pornographie constitue certainement le domaine dans lequel l’asymétrie d’information est la plus forte.
 
@@ -1692,7 +1594,6 @@ Proposition n°8 : Soutenir le déploiement ferme du DSA à l’égard des sites
 Alors que les jeunes publics se trouvent captifs de contenus toxiques en ligne, ils n’ont qu’une faible confiance dans les outils de signalement, quand ils en ont connaissance. Les outils de signalement n’ont pas suffisamment d’efficacité à ce jour, et ne représentent qu’une part minime de la modération effective des contenus en ligne.  Si les clefs d’entrée dans le parcours du signalement se diversifient (plateformes elles-mêmes, Pharos, justice, associations signaleurs de confiance…), ce qui est favorable à un renforcement des effets, il est important d’agir à plusieurs endroits pour garantir plus d’efficacité : l’accessibilité des signalements, en adaptant le langage aux enfants et en facilitant le parcours de l’utilisateur de façon la plus uniformisée possible pour créer du « réflexe » ; tenir informés les utilisateurs sur les conséquences du signalement, sans lequel les jeunes risquent fort de se décourager en considérant vaine la démarche ; le renforcement du partage d’informations entre l’ensemble des réseaux ; l’application la plus ferme du DSA à l’égard des obligations des plateformes.
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 #### Proposition n°9 : Garantir le passage à l’échelle de la politique de signalement pour en faire un levier important d’action en direction des plateformes
 
@@ -1709,7 +1610,6 @@ A ces considérations doivent s’ajouter celles du défi environnemental, dans 
 Sur toutes ces problématiques, les travaux sont soit insuffisants, soit trop confidentiels. Il est important que la recherche et l’innovation soient mises au service de la réduction des risques pour la santé humaine, et celle des enfants en développement en particulier. A travers l’accompagnement des comportements « vertueux », à travers l’émergence de nouveaux standards technologiques plus protecteurs, à travers le renforcement des engagements attachés au référentiel d’écoconception des services numériques, à travers l’engagement résolu en faveur de la maîtrise du nombre et de la durée des équipements dans les lieux collectifs, et au final d’une approche qui remet le besoin et l’utilité au centre de l’analyse, quel que soit le lieu de vie (professionnel, scolaire, familial, service public…).
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 #### Proposition n°10 : Promouvoir activement les meilleurs standards de protection de la santé physique et de l’environnement pour les outils technologiques et services numériques
 
@@ -1724,7 +1624,6 @@ Au regard des différents constats établis dans les parties qui précèdent, no
 124https://cheminsdetransition.org/les-ressources/defi-numerique/ ; https://www.gouvernement.fr/upload/media/content/0001/06/b2be9a22d052f9e36065e4a6ad765c6536942939.pdf 125 7 ans par exemple est la durée de garantie obtenue via le marchés public Matinfo (https://www.matinfo-esr.fr/ecoinfo)
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 progressivité tout au long de l’enfance puis de la jeunesse dans l’usage fait des écrans et dans l’accès aux contenus qu’ils permettent. Il s’agit de proposer un certain nombre de règles et d’accompagnements de bon usage des écrans dans une logique de processus, aussi sécurisé et formateur que possible, adapté au niveau de maturité du jeune. Cette progressivité vise à accompagner l’enfant, puis l’adolescent, d’une situation dans laquelle il est, au départ de sa vie, fortement préservé de l’exposition aux écrans à une conquête progressive de son autonomie dans les usages et en termes d’équipements. Ce processus proposé par la Commission est jalonné d’étapes à des moments symboliques de la vie du jeune, de façon à constituer autant de bornes claires devant permettre d’étayer et de soutenir les parents dans leur nécessaire dialogue avec leurs enfants sur le numérique. Dans cette perspective, il est ainsi proposé de définir un certain nombre de grands principes permettant de piloter les pratiques dès la petite enfance et jusqu’à l’adolescence (4.3.1) et de bâtir dans le même temps un cadre aussi approprié que possible, et cohérent, dans les usages faits des écrans et du numérique à l’école (4.3.2).
 
@@ -1747,14 +1646,12 @@ La Commission se garde, en l’état actuel des connaissances, d’émettre des 
 [^126]: 126 L'importance de maitriser le temps d'écran des enfants - Dossier (afpa.org).
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 Cela doit donc se traduire, en premier lieu, par des comportements appropriés dès les premiers jours de l’enfant où le lien qu’il doit construire avec ses parents est essentiel et primordial. De ce point de vue, la Comission recommande de limiter autant que possible l’usage des téléphones portables dans les maternités et d’accompagner les parents à un usage aussi modéré que possible des écrans de télévision dans les chambres en évitant en particulier leur fonctionnement parfois ininterrompu : un environnement calme est en effet indispensable tant pour le nouveau-né que pour la maman. La démarche doit être poursuivie au domicile et dans le cercle familial, où les écrans sont déconseillés jusqu’aux 6 ans de l’enfant, sans exclure quelques usages ciblés et accompagnés autour de contenus de très bonne qualité (des actions spécifiques, présentées plus bas, en matière de sensibilisation, de communication et d’accompagnement des parents doivent donc être envisagées pour cela). Il est précisé que cette recommandation de bonne pratique, formulée déjà depuis longtemps, ne conduit naturellement pas à condamner quelques usages ponctuels et limités en termes de durée, au cours desquels l’enfant pourra, par exemple, avoir un échange avec un membre de sa famille par l’intermédiaire d’un outil numérique avec écran (l’exemple de l’échange avec les grands-parents en format visio via un écran est souvent revenu dans les auditions et les échanges de la Commission). La Commission propose par ailleurs d’interdire l’usage des « jouets connectés » destinés aux enfants de moins de 6 ans à l’exclusion des boites à histoire connectées. Au-delà de la question de la situation du jeune enfant à son domicile ou dans le cadre familial, l’un des enjeux essentiels au regard des constats faits sur l’état des pratiques concerne la nécessité de davantage préserver les jeunes enfants des écrans dans les lieux qui les accueillent en dehors de leur temps de présence au domicile familial. Cela vaut tout particulièrement pour les jeunes enfants pris en charge entre 0 et 3 ans, que l’accueil soit collectif, dans un établissement d’accueil du jeune enfant (EAJE) (crèches y compris parentales, microcrèches, haltes-garderies, jardins d’enfants…) ou individuel (assistantes maternelles, à leur domicile ou dans une maison d’assistantes maternelles, gardes au domicile des parents, nourrices…), enjeu dont se sont saisis les parlementaires. Les écrans doivent être bannis des espaces dédiés aux enfants au sein de ces lieux d’accueil du jeune enfant (pas d’écrans dans les crèches par exemple, en dehors bien entendu des bureaux ou services administratifs auxquels les enfants ne sont pas supposés avoir accès). Dans les situations pour lesquelles les enfants sont pris en charge dans des espaces équipés d’écrans, par exemple chez les professionnels qui font de l’accueil à domicile, ces écrans ne doivent pas être utilisés en présence des enfants, que ce soit en simple « fond » ou pour les « occuper ». La Commission plaide donc en faveur de la mise en place d’actions renforcées auprès des assistantes maternelles et des « nounous », via les collectivités territoriales127, les caisses d’allocation familiales (CAF) et les services de protection maternelle et infantile (PMI) notamment, pour sensibiliser davantage encore les professionnels qu’ils ne le sont actuellement sur les dangers des écrans pour les tout-petits et sur les pratiques vertueuses à adopter en la matière. Une attention particulière doit en outre être réservée aux usages faits de leurs propres écrans personnels (téléphones portables essentiellement) par les professionnels de la petite enfance, y compris dans les EAJE, lorsqu’ils sont au contact du jeune enfant. Ces outils ne doivent pas être utilisés en présence de l’enfant, tant pour des questions de sécurité (l’usage du téléphone peut mobiliser de façon excessive l’attention du professionnel et le détourner de son devoir de vigilance vis-à-vis du jeune enfant) qu’au regard du risque de technoférence évoqué plus haut. Dans la même logique, lorsque l’enfant grandit et entre à l’école maternelle, il doit demeurer aussi peu soumis que possible aux écrans. Les écrans de télévision et d’ordinateurs n’ont ainsi pas leur place dans les salles de classe en maternelle. Le recours à la diffusion de dessins animés à la place des temps de récréation, par mauvais temps par exemple, ou lors de certains temps de la journée doit être évité. Quelques exceptions doivent naturellement être possibles dans certaines situations, en particulier celle des enfants présentant des troubles du neurodéveloppement et pour lesquels, sur recommandation des professionnels des plateformes de coordination et d’orientation, l’usage d’écrans adaptés et permettant d’accéder à des contenus appropriés serait requis. Enfin, comme en matière d’accueil de la petite enfance, et pour les mêmes raisons, l’ensemble du personnel intervenant au sein de ces établissements (enseignants, ATSEM, agents d’entretien, intervenants extérieurs…) doit éviter d’utiliser son téléphone personnel en présence des enfants.
 
 [^127]: 127 Des collectivités territoriales, départements et communes, ont d’ores-et-déjà prévu d’inclure la régulation de l’usage des écrans dans les contrats d’accueil des enfants par une assistante maternelle (la Commission a eu connaissance par exemple, d’initiatives de ce type dans le département de l’Ain).
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 #### Proposition n°11 : Protéger les jeunes enfants de moins de 6 ans de l’exposition aux écrans, notamment dans les lieux d’accueil (crèches, assistantes maternelles, école maternelle…)
 
@@ -1765,7 +1662,6 @@ Cela doit donc se traduire, en premier lieu, par des comportements appropriés d
 *
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 Un deuxième jalon important du point de vue de la Commission dans le processus de conquête progressive par les jeunes de leur autonomie face aux outils et usages numériques et de renforcement de leur protection face aux menaces auxquelles ils pourraient être exposés concerne la question de l’accès aux réseaux sociaux.
 
@@ -1782,7 +1678,6 @@ La Commission considère que, s’il faut accompagner les jeunes dans les besoin
 Sur la première condition, l’âge de 15 ans a été retenu par la Commission car il est cohérent au regard tout à la fois de l’âge actuel de la majorité sexuelle et de l’âge de la majorité numérique instauré par la loi « dite Marcangeli » déjà présentée plus haut. Cet âge de 15 ans correspond en outre à une borne d’âge importante déjà fixée par le RGPD en matière d’échange de données personnelles. Enfin, et ce n’est pas accessoire, l’âge de 15 ans correspond le plus souvent à l’âge de passage au lycée, qui représente une étape importante dans l’adolescence et dans le parcours du jeune vers son autonomie progressive. Au-delà du signal, qui en lui-même pourra produire des effets, l’un des enjeux consistera naturellement à être en mesure de faire respecter cette borne d’âge de 15 ans. De ce point de vue, la Commission considère que les évolutions en cours, avec la mise en œuvre du DSA ainsi que les mesures qu’elle propose plus haut dans les axes 1 et 2, devraient permettre de renforcer la possibilité de faire respecter cet âge minimal.
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 Concernant la deuxième condition, la Commission n’est naturellement pas en mesure matériellement de dresser elle-même une « liste blanche » des « réseaux éthiques » sur lesquels les adolescents pourraient s’inscrire à partir de l’âge de 15 ans et considère que, quand bien même elle aurait été en mesure matériellement de le faire, cette tâche ne saurait lui incomber.
 
@@ -1811,7 +1706,6 @@ Un faisceau d’indices pourrait être défini à cette fin et composé par exem
 [^128]: 128 Sur cette nécessité de cibler des environnements, fonctions et modèles en particulier et non pas des catégories générales de services, voir le rapport du Conseil national du numérique sur l’économie de l’attention. 129 CJUE 9 novembre 2023, Google Ireland e.a., C-376/22.
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 -porter atteinte aux enfants par des fonctions d'incitation ou d'engagement, notamment l'exposition aux likes et aux commentaires ;
 
@@ -1832,7 +1726,6 @@ La Commission insiste enfin sur l’importance qu’il y aurait à ses yeux à c
 De ce point de vue, la Commission considère que l’équipement des enfants de moins de 11 ans en téléphones, et a fortiori en smartphones, doit être vivement déconseillé. Un tel outil possédé avant l’âge de 11 ans expose en effet trop fortement les enfants aux différents risques sanitaires évoqués plus haut, à un âge où ils sont tout particulièrement vulnérables, qu’il s’agisse par exemple des risques de myopie, d’exposition à la lumière bleue, de troubles du sommeil ou encore des risques de sédentarité. Elle les expose en outre, lorsque le téléphone permet un accès Internet, à des usages et des contenus choquants, pouvant créer des difficultés durables.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 Une première étape est envisageable à l’âge de 11 ans. Cet âge correspond à une étape importante dans la vie du jeune qui sort progressivement de l’enfance et prépare son entrée dans l’adolescence. C’est l’âge à partir duquel, le plus souvent, il fait son entrée au collège. Le lien avec les parents évolue et le jeune commence à entrer dans un cycle de vie dans lequel il sera un peu plus autonome. L’éloignement du collège du domicile familial, l’usage des transports sans accompagnement des parents ou encore le début de certaines activités en autonomie (loisirs extérieurs ou activités sportives par exemple) peuvent justifier un besoin souvent plus important de pouvoir joindre ou être joint ses parents, ses éducateurs, voire ses amis. Pour l’ensemble de ces raisons, il paraît cohérent de proposer que le cap des 11 ans s’accompagne de la possibilité pour les jeunes de disposer de leur premier téléphone. Ce téléphone doit cependant être limité à la seule possibilité de téléphoner et d’envoyer de messages, avec des forfaits limités, mais pas encore de pouvoir aller sur Internet de façon autonome. La Commission recommande donc de privilégier plutôt des téléphones « briques » ou « à clapet » à cet âge. Elle considère que les acteurs du numérique ont un rôle essentiel à jouer en termes d’offre en appareils adaptés et de forfaits limités aux communications téléphoniques et aux textos, et ce faisant moins chers. Un marché existe et la mise en œuvre de cette recommandation devrait le renforcer. Un soutien politique fort est nécessaire pour accompagner les acteurs du monde économique à investir ce marché.
 
@@ -1845,7 +1738,6 @@ Mais, dans le même temps, à 13 ans déjà, les enfants sont pleinement entrés
 Ces bornes d’âge mériteront d’être régulièrement réévaluées pour tout à la fois qualifier les améliorations effectivement acquises dans la protection des mineurs, et tirer bénéfice des dernières avancées de la science.
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 #### Proposition n°13 : Organiser une prise en main progressive des téléphones :
 
@@ -1872,7 +1764,6 @@ Il ne s’est ainsi pas dégagé de consensus général au sein de la Commission
 Ce débat étant posé, la Commission a souhaité mettre en avant son accord sur le principe selon lequel il est absolument nécessaire de retrouver une maîtrise des écrans et du numérique proposé aux enfants, en termes d’équipement et en matière pédagogique. Cela lui permet de présenter, dans les développements qui suivent, quatre propositions fortes, pleinement consensuelles entre les membres, et ayant permis de rassembler l’ensemble de la Commission au-delà des divergences évoquées plus haut.
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 Plusieurs principes ont guidé la réflexion de la Commission sur la place des écrans à l’école et l’ont conduite à la formulation de ses recommandations ; parmi ces principes, il convient de signaler prioritairement :
 
@@ -1881,7 +1772,6 @@ Plusieurs principes ont guidé la réflexion de la Commission sur la place des �
 En effet, comme cela a pu être constaté plus haut, le partage des compétences entre acteurs (Etat, collectivités territoriales, établissements…) conduit à des politiques en matière d’équipements des établissements en matériels numériques insuffisamment coordonnées, trop peu reliées aux projets et aux usages pédagogiques qui devraient en être pourtant le fait générateur, parfois insuffisamment accompagnées en termes de formation de leurs utilisateurs (enseignants sou élèves) et coûteuses pour les deniers publics quand elles ne sont pas reliées à un besoin avéré et à des usages réels, comme à une formation. La Commission propose ainsi d’organiser une véritable remise à plat des principes devant guider les initiatives de l’ensemble des acteurs en matière d’équipement numérique à l’école afin que chaque écran qui rentre à l’école soit associé à des finalités pédagogiques identifiées, soit proportionné aux besoins et soit accompagné de l’information et de la formation nécessaires à son utilisation. Dans le même temps, il importe que les besoins réels puissent être satisfaits et que le niveau d’équipement soit calibré en conséquence et avec des ressources pédagogiques de qualité, à la hauteur des enjeux. Un ensemble de principes généraux peut d’ores-et-déjà être évoqué concernant la stratégie globale à redéfinir en matière d’équipement donc, en particulier le fait que cette stratégie doit être soucieuse des impératifs sanitaires (la politique de déploiement des écrans en milieu scolaire doit être définie en tenant compte des enjeux en termes de santé), de pédagogie et d’éducation (les écrans et appareils numériques associés à l’école doivent correspondre à une finalité pédagogique), mais aussi en termes d’environnement (prise en compte de l’impact environnemental) et même de deniers publics (utilité réelle de l’outil et du matériel déployé par rapport aux coûts engagés).
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 La Commission insiste sur le fait que, dans tous les cas, le déploiement des équipements doit s’effectuer en lien et dans le cadre d’un projet d’établissement, éducatif et pédagogique, construit, et partagé avec les parents. Sur un volet plus opérationnel, s’il n’appartient pas à la Commission de rentrer dans le détail de ce que devrait être la future stratégie d’équipement, elle propose toutefois que celle-ci soit bâtie en respectant les considérations suivantes, cohérentes par rapport aux usages par âge des écrans que la Commission entend promouvoir :
 
@@ -1902,7 +1792,6 @@ o fixer un cadre strict d’évaluation de tout nouvel outil ayant vocation à �
 Au-delà de la question des écrans comme outils, la Commission s’est également intéressée aux contenus numériques éducatifs et pédagogiques proposés, à l’école notamment.
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 Le constat s’agissant des contenus proposés par les différents programmes et ressources numériques éducatifs est proche de celui fait précédemment pour les équipements en matériels. Beaucoup de choses peuvent être déployées, alors même que le cadre et la stratégie qui devaient guider ce déploiement ont été insuffisamment définis, voire n’ont pas été définis, en amont. En outre, l’apport, et la plus-value de ces programmes et ressources numériques sont bien souvent insuffisamment analysés et portés par les décideurs publics.
 
@@ -1921,7 +1810,6 @@ Proposition n°15 : Associer systématiquement le déploiement des programmes et
 -Engager un état des lieux précis de la place du numérique dans la stratégie pédagogique et éducative actuelle ; - Réaliser des études d’impact systématiques permettant d’analyser au cas par cas l’apport pédagogique et éducatif réel des ressources numériques pédagogiques et éducatives avant leur généralisation en particulier ; - Garantir l’accès aux contenus numériques éducatifs appropriés aux « enfants à besoins particuliers » ; - Garantir la continuité pédagogique par la mobilisation et la disponibilité de ressources numériques adaptées ;
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 -Créer un label permettant de distinguer les solutions numériques éducatives qui ont fait la preuve de leur impact positif sur les apprentissages.
 
@@ -1944,7 +1832,6 @@ Pour les élèves au-delà du primaire (collégiens et lycéens), il est précon
 Plus largement, il est apparu important que les familles puissent être davantage informées de ce que sont les ENT, de leur fonctionnement et de leurs usages. Une heure de formation en début d’année répondrait à un véritable besoin et pourrait ainsi leur être proposée de façon systématique pour une séance « prise en main de l’outil », avec possibilité en parallèle d’accéder à tout moment à une formation en ligne. Le message selon lequel il n’est pas nécessaire de doter son enfant d’un terminal numérique individuel pour accéder à l’ENT pourrait être diffusé à cette occasion puis régulièrement ensuite.
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 #### Proposition n°16 : Fixer un cadre strict d’utilisation pour « Pronote » et les ENT avec mise en place de paramétrages par défaut protecteurs des enfants
 
@@ -1967,7 +1854,6 @@ Il est donc proposé de chercher à renforcer encore l’effectivité de la mesu
 -la présentation d’un panel d’outils mobilisables, inspirés notamment des pratiques de certains établissements, pouvant aller de mesures « souples » (rituel d’extinction du téléphone en début de journée) à la mise en place de mesures plus contraignantes (de type mise en place dans un établissement donné de « boites à portables » ou de casiers sécurisés à l’entrée des collèges dans lesquels les élèves devraient laisser leur téléphone). Les responsables de collèges auraient la pleine liberté, s’ils l’estiment nécessaire, de puiser dans cette « boîte à outils » pour envisager, après concertation avec les personnels éducatifs et les parents d’élèves de l’établissement, voire les élèves eux-mêmes, la mise en place dans leur établissement de certaines des mesures proposées ; - des actions concrètes visant à réduire les incitations à la consultation du téléphone en classe. À ce titre, deux des motifs principaux de consultation du téléphone en classe étant les messages envoyés par les parents eux-mêmes à leurs enfants pendant le temps scolaire et le fait de pouvoir consulter l’heure pour les élèves pourraient être limités en :
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 o faisant signer une charte à tous les parents leur rappelant la règle d’interdiction des téléphones portables dans l’établissement, présentant les bonnes pratiques recommandées, voire le cas échéant les règles propres à l’établissement, et leur demandant de s’engager à ne pas envoyer de messages en journée aux collégiens ; o remettre des horloges dans toutes les salles de classe pour renseigner les enfants sur
 
@@ -1994,7 +1880,6 @@ o proposer des espaces « sans portable » en lien et autour du projet d’étab
 sans smartphone » et en évaluer les impacts.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 ### 4.4- Axe n°4 : Préparer sérieusement les jeunes à leur autonomie sur les écrans, leur donner le pouvoir d’agir et, dans le même temps, redonner toute leur place aux enfants et aux jeunes dans la vie collective
 
@@ -2013,7 +1898,6 @@ L’action en matière d’information et de formation des jeunes sur le numéri
 L’école doit permettre de préparer les jeunes à grandir, à travailler,  à maitriser la grammaire du monde numérique et à s’approprier les connaissances et les compétences techniques indispensables de « littératie numérique » : savoir utiliser un ordinateur, disposer des compétences basiques en traitement de texte, savoir apprendre et faire des recherches sur Internet, savoir réaliser les actions les plus courantes utiles tant pour la vie personnelle que dans un univers professionnel, connaître les rudiments du codage et désormais maitriser le « prompt », c’est-à-dire l’expression d’une commande à une intelligence artificielle générative….. La formation au numérique doit ainsi irriguer l’ensemble du parcours scolaire de l’élémentaire au lycée, adossée à un solide corpus scientifique et humaniste.
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 Les évolutions récentes (refonte des programmes d’éducation morale et civique, renforcement de l’éducation au media et à l’information130, introduction d’une spécialité numérique et sciences informatiques (NSI) au lycée, développement de l’apprentissage du code et déploiement de la certification numérique PIX) sont, en ce sens, à citer et à saluer. Ces évolutions doivent néanmoins être pensées et intégrées à un continuum ambitieux, moins fragmenté et cohérent, de l’usage pédagogique proportionné et raisonné du numérique, à la maîtrise et à la connaissance progressive du numérique comme environnement et medium, et ce de l’élémentaire au lycée.
 
@@ -2032,7 +1916,6 @@ d’usages excessifs) et aux enjeux environnementaux en lien avec le numérique 
 [^130]: 130 De nouveaux programmes ont été publiés en janvier 2024 par le conseil supérieur des programmes du Ministère de l’Education nationale. Ils prévoient un renforcement horaire de l’enseignement de l’EMI au sein des programmes d’enseignement moral et civique, et encouragent une approche interdisciplinaire, du cours préparatoire au lycée.
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 o le modèle économique du secteur numérique et une connaissance des principes de conception et les ressorts de certains réseaux sociaux, des algorithmes, des jeux vidéo, des systèmes d’intelligence artificielle ; o les droits et devoirs dans la vie numérique afin que les jeunes aient bien conscience que l’espace numérique n’est pas une zone de non-droit et que les dérives qu’ils peuvent subir ou dont ils pourraient être à l’origine ont la même gravité, et les mêmes conséquences potentielles, que dans la vie réelle ; o les compétences « clés » ou dites du « XXIe siècle » pour permettre de s’émanciper :
 
@@ -2043,7 +1926,6 @@ De manière non exhaustive, pour mettre en œuvre concrètement ces différents 
 -l’éducation aux médias et à l’information inclue dans les programmes d’éducation morale ou civique, de même que le programme PHARE de lutte contre le harcèlement, soient adaptés afin de davantage les centrer sur les besoins de l’enfant et la réalité de son rapport aux médias numériques, par exemple en intégrant dans l’EMI les informations sur le fonctionnement du cerveau de l’enfant et de l’adolescent, sa sensibilité aux mécaniques de récompense, les biais cognitifs pouvant être présents dans l’accès et le tri de l’information, ou encore le fonctionnement des réseaux sociaux et des plateformes numériques ; - les professeurs documentalistes au collège et au lycée puissent être mobilisés, reconnus pour cette mission et valorisés pour coordonner un projet pédagogique au service des enfants, garantissant une compréhension plus intégrée et plus pratique des enjeux du numérique aujourd’hui parcellaire et trop éclatée entre différentes matières ou programmes ; - chaque établissement identifie en son sein une équipe d’adultes référents au service des enfants s’agissant de leurs problématiques numériques, permettant à la fois réactivité et confidentialité dans les échanges. Cette équipe pourra notamment faire appel aux surveillants, aux CPE, aux professeurs documentalistes, aux psychologues, etc. en fonction des ressources humaines présentes localement disponibles et formées pour cela  ; - chaque révision de programme intègre systématiquement une réflexion sur les moyens de faire valoir, à travers les disciplines enseignées, les compétences nécessaires à la vie numérique comme dans la vie réelle (empathie par exemple), ainsi que les ressorts des fonctionnements et des usages des outils et supports numériques. Proposition n°18 : Former et informer les élèves dès l’école élémentaire puis tout au long de leur scolarité, de façon appropriée selon leur âge, au numérique, à son modèle, à ses contenus, à ses usages, aux opportunités qu’il offre et aux dangers qu’il peut présenter
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 ##### Exemples de mesures opérationnelles à déployer :
 
@@ -2058,7 +1940,6 @@ o les démarche des « promeneurs du net » qui permet d’accompagner des jeune
 proposer une approche différente, puissent aussi être mobilisés dans cette démarche, comme c’est déjà le cas sur certains territoires ; - de mieux faire connaitre aux enfants et aux jeunes, par tous moyens (école, mairie, associations sportives et culturelles…) la cartographie des adultes référents pour les aider face à une demande ou une difficulté en rapport avec leur vie numérique. Cela implique au préalable la réalisation de diagnostics et d’évaluation de l’état de l’existant. Cette mission de diagnostic territorial et de cartographie pourrait être assurée par communes (par les services « jeunesse » pour ceux qui en disposent) ; - de veiller à multiplier les modalités d’accès à ce dialogue confidentiel et sécurisé (en ligne mais aussi hors ligne via des permanences physiques, par exemple dans des salles communales, ou dans les lieux qui accueillent habituellement des jeunes : MJC, médiathèques, maisons de quartiers…) ; - de chercher à davantage structurer et coordonner les actions déployées au niveau local en organisant, sous l’égide des collectivités qui souhaitent s’engager et/ou des CAF par exemple, voire des associations elles-mêmes. Des rencontres régulières des acteurs engagés sur la question pourraient ainsi être prévues pour échanger sur les problématiques du territoire, sur les pratiques, et partager des ressources. Dans la même logique, il pourrait être envisagé des formations communes et uniformes des acteurs, avec un cahier des charges ; - d’inciter les collectivités à se saisir des grands rendez-vous annuels de la sensibilisation au numérique (par exemple le « Safer Internet Day », la journée « Non harcèlement », les 10 jours sans écran…) pour mener des actions auprès des jeunes, en lien avec des professionnels et des lieux d’accueil jeunesse des communes. Proposition n°19 :  Avoir des adultes et des étudiants référents sur le numérique en ligne et hors ligne et créer des espaces de dialogue sécurisés pour les enfants Exemples de mesures opérationnelles à déployer :
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 -Réaliser localement des diagnostics et une cartographie des acteurs et dispositifs actifs sur le territoire pour accompagner les jeunes dans leur découverte de la vie numérique : - Diffuser largement auprès des jeunes et des familles, par tous les moyens (mairie, écoles, associations…) la cartographie des acteurs présents sur le territoire et les modalités pour les contacter ; - Structurer partout, sous l’égide notamment des CAF, les « promeneurs du net » et les faire connaître ; - Valoriser l’engagement des étudiants, animateurs et autres professionnels et bénévoles dans ces démarches, leur permettant tout à la fois de mieux comprendre les usages des jeunes, et de se sentir plus à l’aise dans leur rôle de conseil et d’appui ; - Garantir l’accès à des ressources de référence pour accompagner cet engagement et organiser des échanges réguliers pluri professionnels entre les acteurs à l’échelle des territoires - Organiser des lieux permettant les « écrans ensemble », notamment pour le jeu vidéo, avec l’objectif de mieux accompagner les jeunes, de mieux leur faire comprendre les fonctionnements de ces écosystèmes.
 
@@ -2067,7 +1948,6 @@ proposer une approche différente, puissent aussi être mobilisés dans cette d�
 En dehors de la formation et du soutien qui peuvent être apportés, un meilleur accompagnement des enfants et des jeunes implique aussi de mieux prendre en compte leurs besoins essentiels et de déployer toute une série de « contre-mesures » pour compenser les effets négatifs pour la santé de l’usage des écrans et contrecarrer certains des messages ou tendances de fond délétères qui prospèrent en ligne.
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 Ainsi, des mesures doivent tout d’abord être proposées pour compenser au maximum certains des effets néfastes des écrans pour la santé des enfants et des jeunes. Comme évoqué plus haut, les écrans ont des effets néfastes avérés et significatifs en termes de sommeil, de sédentarité et de moindre activité physique ainsi que sur la vision. Au-delà de mesures précises, nécessaires, visant à agir sur ces différents aspects de la santé somatique, c’est plus généralement tout un message de reprise en main de la santé des enfants qui semble devoir s’imposer avec, pour fil directeur, la nécessité de renforcer l’éducation à la santé chez les jeunes, qui dépasse de beaucoup le périmètre de la présente réflexion et la question des seuls écrans.
 
@@ -2076,7 +1956,6 @@ La Commission propose en conséquence de renforcer l’éducation à la santé d
 -aux enjeux du sommeil et à la nécessité de mieux prendre en compte les « cycles naturels » des enfants et des adolescents. Sur ce point, la Commission recommande des actions de communication fortes sur l’importance du sommeil tout au long de la vie, et au moment de l’enfance notamment. Cela peut notamment passer par une diffusion d’information et par une mobilisation des réseaux de professionnels de santé sur le sujet. Elle propose aussi, que toutes les conséquences soient tirées, dans l’organisation sociale, de la nécessité de redonner une place plus importante au sommeil des jeunes. Elle suggère d’envisager en particulier un changement des rythmes scolaires au collège et au lycée de façon à les adapter aux véritables besoins physiologiques des jeunes (y compris sans l’impact des écrans) en repoussant par exemple à 10 heures l’horaire de début des cours au collège et au lycée ; - aux enjeux de l’activité physique et de la lutte contre la sédentarité. Sur ce volet beaucoup a déjà été fait, qu’il s’agisse des campagnes de sensibilisation et des messages de type « manger-bouger » ou de ce qui a été entrepris pour valoriser la pratique sportive. La Commission recommande sur ce point d’aller plus loin et, notamment, d’étudier les possibilités de renforcement de l’activité physique dans l’enceinte scolaire, en particulier chez les moins de 10 ans avec l’idée d’aller au-delà de l’objectif des 30 minutes par jour ; - aux enjeux de la vision chez les jeunes et notamment, pour lutter contre la myopie, à la nécessité d’accroître les temps en extérieur (au minimum 2 heures par jour), que ce soit dans le cadre familial ou à l’école. Dans le cadre du plan proposé par la Commission, il est en outre préconisé de faire un bilan systématique sur la condition physique en élémentaire, puis chaque année au collège, pour avoir des données annuelles sur l’état de santé des enfants, et pour repérer les enfants fragilisés. Cela pourrait par exemple être fait dans le cadre des cours d’EPS.
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 #### Proposition n°20 : Renforcer l’éducation à la santé, et spécifiquement :
 
@@ -2095,7 +1974,6 @@ La Commission propose en conséquence de renforcer l’éducation à la santé d
 * Des mesures doivent ensuite être conçues pour lutter contre les messages et certaines tendances délétères qui se développent en ligne et peuvent fortement marquer les jeunes. En effet, comme évoqué plus haut dans les constats, et sans que la liste soit exhaustive, les jeunes sont régulièrement exposés via les écrans à des contenus violents, haineux, sexistes, trompeurs, orientés dans un objectif de manipulation par celui qui les émet ou encore à caractère pornographiques. Or, ils se trouvent à un moment de leur vie où ils manquent encore de références, ont un besoin d’expérimentation et de recherche de validation, et peuvent recevoir ces messages comme étant l’expression de la « norme » à laquelle s’identifier. Ils peuvent être ainsi particulièrement perturbés par ces contenus et affectés dans leur propre processus de construction. De façon plus globale, c’est toute la question du « vivre ensemble » qui est posée et parfois compromise de façon amplifiée par certains contenus. Les mesures à bâtir devront donc permettre de poser de véritables « contre-messages » en matière d’égalité entre les sexes, de respect de la femme, de sexualité, d’empathie, d’acceptation et de respect d’autrui ou encore de lutte contre la haine pour permettre aux jeunes concernés de savoir qu’il existe une « autre réalité » que celle qui leur est proposée par les contenus auxquels ils accèdent.
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 Proposition n°21 : Faire une place sérieuse et complète à toutes les éducations « au vivre ensemble » (l’éducation à la vie sexuelle et affective, l’éducation aux enjeux de genre, l’éducation aux compétences psycho sociales, l’éducation civique…) qui sont systématiquement traversées par des enjeux d’amplification face au numérique
 
@@ -2118,7 +1996,6 @@ Parmi les pistes possibles à exploiter, en plus de ce qui peut déjà être pro
 -aménager des aires de jeux (sans écrans) dans tous les lieux d’attente, notamment dans le secteur des transports (gares, stations de métro, abribus, aéroports) et dans les administrations et organismes recevant du public ; - garantir la disponibilité d’espaces aménagés pour les enfants (avec présence de jeux de société et de boîtes à livres) dans différents espaces publics ou lieux dans lesquels les enfants sont susceptibles de passer du temps (centres commerciaux, trains par exemple) ;
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 -repeupler l’espace public de mobilier urbain ludique, « bon et utile » pour les enfants (en remplaçant par exemple certains écrans publicitaires numériques dans les abris bus et dans les villes par des jeux de types bouliers/jeux en bois ; boîtes à livres…) ;
 
@@ -2137,7 +2014,6 @@ Au-delà des actions d’accompagnement et de formation au numérique à destina
 Il convient ainsi de rendre aux parents et aux familles, via des actions déterminées de soutien à la parentalité notamment, le pouvoir d’agir et de nourrir un dialogue constructif et raisonné avec les jeunes sur le numérique (4.5.1). Dans le même temps, l’ensemble des professionnels et des bénévoles au contact des jeunes et des enfants doivent eux aussi être outillés pour s’inscrire dans la même dynamique positive d’accompagnement global des jeunes face au numérique et vers le numérique (4.5.2). Plus largement enfin, compte tenu des enjeux sanitaires, environnementaux et même anthropologiques soulevés par l’omniprésence du numérique dans notre monde moderne, c’est toute la question de la place des écrans dans notre  société qui mérite d’être posée, afin de remettre ces outils à leur juste place, c’est-à-dire au service de l’humain (4.5.3).
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 ### 4.5.1- Redonner du pouvoir d’agir aux parents et aux familles
 
@@ -2152,7 +2028,6 @@ Pour cela, la Commission considère que les parents doivent être accompagnés e
 -la systématisation des mesures de sensibilisation, d’accompagnement et de soutien à l’attention des futurs parents et des parents de très jeunes enfants avec, notamment, la diffusion d’informations adaptées dès la période de la grossesse concernant les enjeux liés aux écrans et les risques de technoférence, la sensibilisation aux bonnes pratiques, la présentation des recommandations concernant l’exposition des enfants aux écrans dans les premiers mois puis les premières années de leur vie et des explications relatives aux usages raisonnés des écrans en présence de jeunes enfants. En termes de mesures opérationnelles, le carnet de santé remis à la naissance de l’enfant doit être un vecteur d’informations utiles sur le sujet des écrans et les informations qu’il permet de dispenser doivent être actualisées autant que nécessaire sur la version « en ligne » du carnet. La Commission a pris note des travaux engagés sur ce point sous l’égide du ministère de la Santé. Une « grille de suivi » de l’usage et du temps d’écran à compléter et à questionner à chaque visite prénatale puis dans les temps qui suivent la naissance et tout au long de la petite enfance constituerait également un outil très utile pour apprécier la réalité des situations et être en mesure d’accompagner davantage et d’apporter les conseils appropriés aux familles qui en auraient le plus besoin ; - l’organisation de temps d’échange, tout au long de l’enfance puis de l’adolescence, sur l’état d’exposition de l’enfant aux écrans. Ce temps pourrait ainsi être organisé à certaines des étapes clés du parcours de santé, par exemple lors des « visites annuelles » de santé prévues de l’âge de 3 ans à l’âge de 6 ans puis aux trois « périodes » prévues jusqu’à l’âge de 16 ans : 8-9 ans ; 11-13 ans ; 15-16 ans. Ces moments seraient aussi l’occasion pour les parents de bénéficier d’un regard extérieur sur l’état des usages fait des écrans par leur enfant (et par toute la famille éventuellement), d’être à nouveau sensibilisés aux côtés de leurs enfants, aux bonnes pratiques et d’être conseillés et accompagnés si besoin par les professionnels de santé ;
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 -le renforcement et la systématisation d’une offre de qualité appropriée d’actions de soutien à la « parentalité numérique » mises en œuvre dans l’ensemble des territoires par les pouvoirs publics, les différents acteurs engagés et le secteur associatif notamment. Cela implique :
 
@@ -2171,7 +2046,6 @@ La Commission précise enfin que dans l’éducation de leurs enfants sur la que
 [^131]: 131 La Commission propose de s’inspirer pour cela de la démarche « Programme Malin » qui lui a été présentée au cours de ces travaux et qui vise à promouvoir auprès de familles en situation de fragilité socio-économique l’accès à une alimentation infantile adaptée aux besoins du jeune enfant.
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 #### Proposition n°23 : Déployer une véritable politique d’aide et de soutien à la parentalité en matière d’écrans et de numérique
 
@@ -2188,7 +2062,6 @@ Parmi l’ensemble des adultes intervenant auprès des jeunes, et en cohérence 
 Ces impératifs doivent donc être pleinement intégrés, tant au cours de la formation initiale des enseignants, durant laquelle il importe de mettre en cohérence l’approche du numérique dans la formation avec le cœur du métier d’enseignant, qu’à l’occasion de la formation continue, qui doit notamment leur permettre d’être toujours sensibilisés aux évolutions à l’œuvre.
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 À cette occasion, la Commission a souligné qu’au-delà de la seule maîtrise pratique de l’outil numérique, il importait que les enseignants soient sensibilisés aux impacts sanitaires et environnementaux des écrans, aux enjeux de citoyenneté numérique ainsi qu’aux différents usages pédagogiques qui ont pu faire leur preuve.
 
@@ -2209,7 +2082,6 @@ En plus des seuls enseignants, l’ensemble des adultes conduits à intervenir a
 -Déployer chez toutes les personnes en contact avec les enfants une vigilance nouvelle au sujet de la technoférence ; - Définir un cadre d’utilisation strict pour tous les professionnels en contact avec les enfants sur leurs propres usages en présence des enfants (hors besoins qui seraient spécifiquement attachés à leur geste professionnel) ;
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 -Responsabiliser les adultes intervenant auprès des jeunes, professionnels comme bénévoles (via les réseaux professionnels, les fédérations sportives, les réseaux associatifs…) en leur rappelant le devoir d’exemplarité qu’ils ont à l’égard de jeunes en construction ; - Garantir de façon adaptée à chacun des publics d’intervenants des sensibilisations/formations.
 
@@ -2228,7 +2100,6 @@ o dans les espaces et lieux publics susceptibles d’accueillir des enfants, à 
 label « restaurants/bars sans écrans » pourrait être créé, en réponse aux espaces sans enfants qui se développent de plus en plus fréquemment faisant fi du caractère discriminatoire de tels espaces.
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
 
 -encourager des temps de déconnexion, sans écran. Dans la même logique, il pourrait être :
 
@@ -2247,7 +2118,6 @@ Enfin, même si cela sort du périmètre strict de son champ d’analyse, la Com
 -Dénormalisation de l’usage de l’écran dans les espaces et lieux publics susceptibles d’accueillir des enfants, à l’exception des services d’urgences pédiatriques, en privilégiant dans ce cas un espace dédié pour ne pas imposer les écrans à l’ensemble des familles ; - Création d’espaces « zéro connexion » en entreprise, dans les administrations et lieux publics ; - Déployer un nouveau label « restaurants/bars sans écrans » ; - Instituer des rituels de déconnexion ; - Promouvoir le droit à la déconnexion des parents ; - Instaurer un « mois de la sobriété numérique » ; - Limiter la place des écrans (publicitaires, informatifs, récréatifs) dans l’espace public.
 
 <!-- p. 123 -->
-<!-- pied-page: 123 -->
 
 4.6- Axe n°6 : Mettre en place un dispositif ambitieux de gouvernance permettant à la puissance publique de définir une véritable stratégie, de disposer de capacités de pilotage, de pouvoir mieux soutenir les acteurs qui interviennent auprès des jeunes et des familles, et d’informer les citoyens
 
@@ -2268,7 +2138,6 @@ Pour porter une stratégie structurelle et collective au service des enfants et 
 La Commission estime en effet que l’absence de cadre stratégique et de feuille de route collective constitue aujourd’hui un frein majeur à l’atteinte des résultats recherchés, de même que l’absence de force reconnue et légitime de pilotage de cette stratégie au plan interministériel et en lien avec tout l’écosystème, de recherche, associatif, économique.
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 Aussi, il est important qu’un travail soit conduit pour identifier la meilleure configuration administrative permettant de décliner cette ambition, étant entendu qu’il conviendra de lui garantir des moyens de fonctionnement à hauteur des enjeux, d’en trouver un ambassadeur visible et audible dans l’opinion publique, et d’organiser le concours des différentes administrations et organisations dotées de compétences établies, et engagées au service du collectif. Un format de type agence, à l’image de la eSafety Commissioner australienne, paraîtrait une piste intéressante.
 
@@ -2285,7 +2154,6 @@ Ensuite, la Commission appelle à l’identification d’un Observatoire indépe
 Enfin, la Commission défend d’enrichir le dispositif par l’installation d’un Comité de la prospective dédié, permettant de faire travailler plusieurs disciplines et expertises ensemble sur le long cours, dans un objectif de veille et d’anticipation. Les technologies évoluent à ce point rapidement qu’il est primordial de consacrer un espace et un temps dédié à ces travaux. Un tel comité pourrait plus largement être missionné sur quelques enjeux autour de l’impact du numérique sur des grands champs ouverts de réflexion, comme le fonctionnement de nos démocraties.
 
 <!-- p. 125 -->
-<!-- pied-page: 125 -->
 
 #### Proposition n°27 : Installer une gouvernance et une force d’organisation nouvelles au service d’un projet global pour la maîtrise du numérique, la protection et l’émancipation des jeunes
 
@@ -2306,7 +2174,6 @@ S’il s’agit d’un débat habituel, a fortiori dans un contexte de très for
 -Le premier, c’est de créer de l’étanchéité entre le financement des acteurs de la protection de l’enfance, les programmes de recherche, les initiatives des pouvoirs publics, notamment de communication, et les contributions des acteurs économiques eux-mêmes. Comme dit plus haut, l’action collective est aujourd’hui largement tributaire des concours obtenus auprès des acteurs économiques eux-mêmes, les personnes motivées étant chacune tenues à un dialogue bilatéral avec ces acteurs pour garantir la pérennité de leur engagement et trouver les moyens de développement de leurs projets. Sans parler de l’insécurité que ce système crée pour une action soutenue dans la durée, et sans parler de l’énergie qui est ainsi à dépenser à cet endroit plutôt que sur les objectifs finaux, la Commission veut attirer l’attention sur les risques qu’une telle situation fait porter en termes d’indépendance, et de caution dans les discours de ceux qui ont les modèles les plus prédateurs à l’endroit des enfants. Il convient absolument de faire évoluer le système en créant un fonds d’Etat, alimenté le cas échéant par le concours des acteurs économiques, et en cherche d’allouer les moyens, en cohérence avec la stratégie globale. Ce modèle est celui retenu dans bien d’autres champs, notamment celui de la lutte contre les addictions, et paraît accessible pour remettre de la clarté dans le système, et avoir un échange sur le niveau des moyens investis et les résultats attendus.
 
 <!-- p. 126 -->
-<!-- pied-page: 126 -->
 
 -Le second, c’est de défendre la vision selon laquelle cette politique, dans tous ses aspects, doit être en grande partie au moins financée par ceux qui produisent les externalités négatives. A ce titre, deux axes sont à privilégier. Le premier, déjà évoqué plus haut, tient à la discussion à ouvrir de façon énergique avec les autres États membres et la Commission européenne sur les possibilités de partage des gains attendus des frais de supervision dont les grandes plateformes sont redevables au titre du DSA, et des amendes qui seront imposées par le juge et le régulateur, à l’échelle européenne mais aussi à celle des États membres hébergeant les sièges desdites entreprises (comme l’Irlande, qui a par exemple obtenu par Max Schrems plus d’1 milliard de dollars). Si le DSA prévoit que les frais de supervision viennent consolider les missions du régulateur européen, ce dernier ne peut agir seul et a besoin que le collectif d’acteurs au service de ces objectifs européens se structure en réseau actif et réactif dans chacun des États. Le second axe de financement, certainement moins accessible à court terme, tiendrait à la reconnaissance générale en droit d’un principe de pollueur / payeur, sur le modèle du droit environnemental. Nous sommes face à des puissances capitalistiques jamais connues, et nous demandons à des associations et des bénévoles sans soutien sécurisé de s’épuiser jour et nuit pour gérer les externalités négatives. Proposition n°28 : Assurer la soutenabilité des moyens nécessaires par la déclinaison du principe pollueur payeur alimentant un fonds dédié de financement de la recherche, des politiques publiques et acteurs vertueux Exemples de mesures opérationnelles à déployer :
 
@@ -2319,26 +2186,21 @@ L’information et la prévention constituent des clés incontournables de souti
 -Ne pas limiter la démarche de communication aux seuls « écrans » : il y a un très fort besoin de faire mieux connaître les enjeux attachés au développement de l’enfant, au fonctionnement de son cerveau, aux enjeux de santé physique notamment s’agissant du sommeil et de l’activité physique, aux besoins qui lui sont indispensables, à ce qu’il est important de promouvoir dans son « parcours quotidien ». Les messages doivent s’attacher à promouvoir une ambition positive pour les enfants.
 
 <!-- p. 127 -->
-<!-- pied-page: 127 -->
 
 -La communication sur les « écrans » doit englober tous les aspects, y compris ceux nécessaires à la compréhension du monde numérique, de ses modèles ; aux droits et devoirs ; aux comportements à promouvoir (aussi du point de vue de la préservation de l’environnement) ; aux personnes ressources. - Elle doit faire valoir le besoin de dialogue entre les enfants et les adultes, qui est un horizon indépassable pour donner leur juste place aux écrans, dans le respect de l’expérience des enfants. - La communication pourrait utilement ne pas centrer son propos sur les seuls usages des enfants, mais aussi faire davantage de lumière sur les enjeux attachés à l’exemplarité et la disponibilité des adultes. - Il importera d’éviter toute démarche « one shot », car seule la routinisation des campagnes et des actions créera de l’impact. En particulier, cette stratégie de communication aura tout intérêt à s’articuler avec les moments clés de la vie de l’enfant (que ce soit par exemple aux temps forts type rentrée scolaire, Noël, départ en vacances qui rythment la vie de tous les enfants globalement ; ou de façon plus déconcentrée à l’échelon local au moment de passages importants, comme l’accès au collège, le franchissement du cap des 15 ans, etc.). - Il conviendra de déployer une force de frappe dédiée à la prise en compte en temps réel des phénomènes émergents et à risque sur les médias sociaux (promotion de pratiques ou de challenges, diffusion de représentations contestables par exemple). - Il conviendra de veiller encore et toujours à la cohérence des messages. A titre d’exemple, la promotion du « e-sport » à la sémantique troublante quand on veut inciter les enfants à des activités physiques, ou encore à l’enrichissement de leur « hors écran », peut poser question. En termes d’organisation, la Commission recommande une particulière attention aux conditions suivantes :
 
 -La communication publique doit être construite sous une marque et une ligne éditoriale communes, garantes de la cohérence des messages et de leur identification comme faisant référence. Aujourd’hui, les démarches sont totalement éclatées entre les diverses administrations, agences et opérateurs, ce qui peut nuire à l’efficacité collective. De la même façon, la consolidation des budgets aujourd’hui dispersés permettrait de renforcer l’ambition. - Tous les canaux doivent être mobilisés pour diffuser ces messages, à la fois dans une logique de communication très grand public et d’une communication plus ciblée au plus près des besoins. - Il convient de veiller à l’accessibilité des messages, pour garantir leur bonne appropriation par tous les publics. Enfin, la Commission tenait à appeler l’attention de l’ensemble des responsables publics et politiques sur l’intérêt de mettre en cohérence leur propre stratégie de communication, lorsqu’ils s’adressent aux enfants, en évitant par exemple la mobilisation des réseaux sociaux non vertueux dont l’utilisation serait dissonante avec les orientations fixées dans ce rapport. Proposition n°29 : Déployer une stratégie de communication massive, récurrente, grand public de sensibilisation et d’information sur les enjeux de santé, d’éducation et d’environnement attachés largement aux « écrans », ainsi que de promotion des besoins de l’enfant et des réponses alternatives
 
 <!-- p. 128 -->
-<!-- pied-page: 128 -->
 
 ##### Exemples de mesures opérationnelles à déployer :
 
 -Bâtir une stratégie de communication multi canal et multi dimensionnelle faisant une place importante à l’éducation à la santé et aux enjeux attachés au développement de l’enfant, et faisant la promotion positivement des ingrédients essentiels au parcours quotidien de l’enfant ; - Soutenir une dynamique de communication et d’information structurée dans le temps, permettant de routiniser des moments clés de diffusion des messages en lien avec la vie des enfants et des jeunes ; - Construire une ligne éditoriale et une marque commune à l’Etat, soutenue par un fonds dédié permettant de consolider l’ensemble des investissements et d’aligner les initiatives des différentes administrations et organismes publics ; - Installer un dispositif de communication dédié à la maîtrise en temps réel des phénomènes émergents à risque (ex : challenges diffusés sur les médias sociaux) ; - Mobilisation, par l’intermédiaire des préfets, en lien avec les agences régionales de santé et le monde académique, de tous les réseaux locaux pour décliner la stratégie nationale au plus près des personnes.
 
 <!-- p. 130 -->
-<!-- pied-page: 130 -->
-
-## Tableau récapitulatif des propositions
 
 <!-- tableau id=p130-t108 pages=130-131 -->
-Tableau récapitulatif des propositions
+- **Titre** : Tableau récapitulatif des propositions
 
 |  |
 | --- |
@@ -2376,10 +2238,8 @@ Tableau récapitulatif des propositions
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- pied-page: 131 -->
 
 <!-- p. 132 -->
-<!-- pied-page: 132 -->
 
 ## Annexe 1 : Présentation des membres de la Commission
 
@@ -2394,7 +2254,6 @@ Jonathan Bernard est épidémiologiste et chercheur à l’Institut national de 
 Grégoire Borst est Professeur de psychologie du Développement et de neurosciences cognitives de l’éducation à l'Université Paris Cité et Directeur du Laboratoire de Psychologie du Développement et de l’Éducation de l’enfant (CNRS). Il a obtenu sa thèse en 2005 à l'Université Paris Sud et a intégré le LaPsyDÉ en 2010 après 4 ans de de post-doctorat à l’Université d’Harvard. Ces recherches s’intéressent au rôle des fonctions cognitives de haut niveau (métacognition, résistance aux automatismes, régulation émotionnelle) dans le développement cognitif et socio-émotionnel et dans les apprentissages scolaires chez l'enfant, l'adolescent et le jeune adulte en combinant des approches comportementales et de neuroimagerie (EEG, NIRS, IRM). Auteur de plus de 90 articles scientifiques, il est également auteur de différents ouvrages de pédagogie (Le cerveau et les apprentissages) mais aussi d’ouvrages grand public (Mon cerveau – Questions/Réponses, C’est pas moi c’est mon cerveau).  Il est membre sénior du Bureau International de l'Education (IBE - UNESCO), membre sénior de l'Institut Universitaire de France (IUF), membre du Conseil International de la Science, dirige le Réseau
 
 <!-- p. 133 -->
-<!-- pied-page: 133 -->
 
 Thématique Pluridisciplinaire "Recherche autour des questions d'éducation" au CNRS, membre du comité d'experts jeune public auprès de l'ARCOM, et membre de la commission « Développement de la lecture auprès de publics spécifiques » au CNL. Il a reçu en 2021 le Prix Dagnan-Bouveret de l'Académie des Sciences Morales et Politiques (Institut de France) pour son programme de recherche sur la psychologie cognitive et de l’éducation contemporaine.
 
@@ -2409,7 +2268,6 @@ Catherine Rolland, docteur et ingénieur de formation, a travaillé 12 ans dans 
 Grégory Véret est fondateur et président de la société Xooloo, une entreprise française spécialisée dans la protection des enfants sur Internet. Ses équipes inventent les nouveaux services numériques sécurisés pour aider les enfants à développer leur propre autonomie et à prendre le contrôle de leur vie numérique. L’entreprise édite notamment la première application mobile pour les enfants de 8 à
 
 <!-- p. 134 -->
-<!-- pied-page: 134 -->
 
 12 ans en France. Xooloo est lauréat du « Best of Innovation Award » du CES à Las Vegas et du Programme d’Investissement d’Avenir du gouvernement pour sa solution d’analyse de contenus en temps réel pour protéger les enfants sur Internet. La société est membre du laboratoire de la protection des enfants sur Internet. Grégory a commencé sa carrière dans l’unité de programme pour enfants du groupe TF1. Passionné par ce que les technologies peuvent apporter aux enfants, il a ensuite créé la société Xooloo. Animé par les enjeux écologiques, Grégory est également agriculteur biologique.
 
@@ -2418,7 +2276,6 @@ Célia Zolynski est Professeur Agrégée de droit privé à l'Ecole de Droit de 
 Les rapporteurs de la Commission étaient Carole Bousquet-Bérard (Administratrice de l’État) et Alexandre Pascal (membre de l’Inspection générale des Affaires sociales – IGAS).
 
 <!-- p. 135 -->
-<!-- pied-page: 135 -->
 
 ## Annexe 2 : Liste des personnes auditionnées et des contributions reçues
 
@@ -2435,7 +2292,6 @@ La Commission tient à remercier très sincèrement l’ensemble des interlocute
 -M. CERQUEIRA Lloyd, Directeur des affaires institutionnelles de Dell France et président du groupe Affaires publiques de l’AFNUM - M. DE CUETOS Philippe, Directeur des affaires techniques et réglementaires de l’AFNUM - Mme MARXER Eva, Chargée des Affaires Publiques et de la Communication - Mme MORABITO Stella, Déléguée générale de l’AFNUM - Mme PRAS Emma, Chargée de mission audiovisuel et protection des publics
 
 <!-- p. 136 -->
-<!-- pied-page: 136 -->
 
 #### Autorité de Régulation des Communications Electroniques, des Postes et de la distribution de la Presse (ARCEP) :
 
@@ -2476,7 +2332,6 @@ La Commission tient à remercier très sincèrement l’ensemble des interlocute
 -M. CATTAN Jean, Secrétaire général
 
 <!-- p. 137 -->
-<!-- pied-page: 137 -->
 
 #### Collectif « CoLINE » (Collectif de Lutte contre l'Invasion Numérique à l'Ecole) :
 
@@ -2507,7 +2362,6 @@ La Commission tient à remercier très sincèrement l’ensemble des interlocute
 -Contribution écrite
 
 <!-- p. 138 -->
-<!-- pied-page: 138 -->
 
 #### EdTech :
 
@@ -2534,7 +2388,6 @@ La Commission tient à remercier très sincèrement l’ensemble des interlocute
 -Mme ROMERO Margarida, Professeure des universités à l'Université Côte d'Azur en France,  professeure associée à l'Université Laval au Canada La quadrature du Net
 
 <!-- p. 139 -->
-<!-- pied-page: 139 -->
 
 #### La voix de l’enfant :
 
@@ -2567,7 +2420,6 @@ La Commission tient à remercier très sincèrement l’ensemble des interlocute
 -Mme JANVIER Caroline, Députée du Loiret - M. MARCANGELI Laurent, Député de Corse-du-Sud
 
 <!-- p. 140 -->
-<!-- pied-page: 140 -->
 
 -M. MIDY Paul, Député de l’Essonne - M. STUDER Bruno, Député du Bas-Rhin - Mme VAN SPARRENTAK Kim Députée européenne des Pays-Bas - M. VOJETTA Stéphane, Député représentant les Français établis hors de France Parquet des mineurs de Paris :
 
@@ -2596,7 +2448,6 @@ La Commission tient à remercier très sincèrement l’ensemble des interlocute
 -M. GARANDEAU Eric, Directeur des relations publiques - Mme KHEMIS Sarah, Responsable des relations institutionnelles et affaires publiques France
 
 <!-- p. 141 -->
-<!-- pied-page: 141 -->
 
 #### Union nationale des associations familiales (UNAF) :
 
@@ -2647,7 +2498,6 @@ La Commission tient à remercier très sincèrement l’ensemble des interlocute
 -Mme HARTZOG, Woody Professor de droit à l’Université de boston
 
 <!-- p. 142 -->
-<!-- pied-page: 142 -->
 
 -M. HERCBERG Serge, Epidémiologiste et professeur de nutrition à l’Université Sorbonne Paris Nord
 

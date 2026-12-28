@@ -26,7 +26,6 @@ errata: []
 ##### Novembre 2016
 
 <!-- p. 3 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -69,7 +68,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 II - DES AIDES À MIEUX ARTICULER AVEC LES POLITIQUES LOCALES ...................................... 66 A - Mieux préciser le ciblage territorial des aides à l’accession ............................................................................ 67 B - Coordonner les actions de l’État déconcentré et des collectivités locales ........................................................ 69
 
@@ -78,7 +76,6 @@ CONCLUSION GÉNÉRALE ..........................................................
 ANNEXES ............................................................................................................................................................ 77
 
 <!-- p. 5 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Avertissement
 
@@ -100,7 +97,6 @@ L’enquête a été conduite auprès des trois principales administrations cent
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Afin de renforcer la dimension évaluative de l’enquête, il a été jugé utile d’y associer la recherche universitaire, en confiant une étude4 à l’Institut des politiques publiques de l’École d’économie de Paris (IPP-PSE), qui sera publiée sous la responsabilité de cet organisme.
 
@@ -121,7 +117,6 @@ Le rapport a ensuite été examiné et approuvé le 8 novembre 2016 par le comit
 [^4]: 4 Cf. annexe n° 4 pour une synthèse de cette étude.
 
 <!-- p. 7 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -139,7 +134,6 @@ En réformant ces aides en 2011, l’État a cherché à réduire leur nombre, �
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Des objectifs à clarifier, des défis multiples, un effort public mal mesuré
 
@@ -170,7 +164,6 @@ L’ensemble de ces constats débouche sur les pistes éventuelles de réforme s
 Le maintien en l’état des dispositifs actuels conduira assurément à un accroissement de la charge pour les finances publiques, au cours des prochaines années, compte tenu notamment des effets de l’élargissement du PTZ+ en 2016.
 
 <!-- p. 9 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -181,7 +174,6 @@ Les pistes de réforme proposées par la Cour, en revanche, permettent au minimu
 À l’intérieur de la marge de manœuvre définie par les deux chiffres susmentionnés, il revient à l’État, en précisant le ciblage des aides sur les catégories de ménages qui doivent être particulièrement encouragées, par exemple en modifiant les plafonds des aides personnelles, et en recourant à des simulations fines qui nécessitent une collaboration entre les organismes gestionnaires, de définir le montant de l’économie de dépenses.
 
 <!-- p. 11 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Recommandations
 
@@ -198,7 +190,6 @@ Les pistes de réforme proposées par la Cour, en revanche, permettent au minimu
 \6. développer la coordination de l’action des services déconcentrés de l’État avec celle des collectivités territoriales en mettant en place une gestion déconcentrée d’enveloppes d’aides à l’accession à la propriété permettant de compléter les interventions locales.
 
 <!-- p. 13 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -218,7 +209,6 @@ Le nombre de ménages a ainsi augmenté de 17,7 millions en 1975 à 27,8 million
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En outre, les marchés du logement et du crédit immobilier se caractérisent par une situation très différente de celle qui prévalait, tant à la création du premier PTZ en 1995 que lors de sa transformation en crédit d’impôt en 2005.
 
@@ -235,7 +225,6 @@ Source : SGFGAS
 [^7]: 7 Tous logements neufs confondus, pour une base 100 au 1er trimestre 2010, l’indice des prix était, selon l’INSEE, en moyenne de 92 en 2006, 97 en 2008 et 2009, 104 en 2011 et 2012, et 103 en 2013 et 2014 (Source : Crédit Foncier). En revanche dans l’ancien, en valeur constante et pour une base égale à 1 en 1965, l’indice était de 1,5 en 1995, 2,8 en 2005, 3,2 en 2008 et 2,91 en 2014. Source : J. FRIGGIT (CGEDD), « Le prix de l’immobilier d’habitation sur le long terme », 2015. 8 Cf. Cour des comptes, Rapport public thématique : Le logement en Île-de-France, donner de la cohérence à l’action publique. La Documentation française, avril 2015, 224 p., disponible sur www.ccomptes.fr 9 Cette baisse reste d’ampleur comparable sur tous les marchés : 2,17 % sur le marché du neuf ; 2,13 % sur celui de l’ancien, et 2,06 % pour celui des travaux (mars 2015). Les taux pratiqués dépendent également de la durée : 2,63 % sur 25 ans à taux fixe, 1,97 % sur 15 ans. Source : Observatoire Crédit Logement / CSA. 10 Source : www.empruntis.com
 
 <!-- p. 15 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -271,7 +260,6 @@ L’aide personnalisée au logement (APL-accession)16
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette aide est destinée à apporter une aide financière périodique aux ménages accédant à la
 
@@ -290,7 +278,6 @@ De manière synthétique, le présent rapport souligne le décalage important en
 [^17]: 17 Articles R. 331-76-5-1 à R. 331-76-5-4 du code de la construction et de l’habitat. 18 L’IPP-PSE devrait publier, sous sa propre responsabilité, cette étude avant la fin de l’année.
 
 <!-- p. 17 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -324,7 +311,6 @@ Les grandes étapes de la politique d’aide à l’accession à la propriété
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une des caractéristiques de ces aides est qu’elles ont toujours représenté une part relativement modeste de l’ensemble des dépenses publiques en faveur du logement. En revanche, ce qui est nouveau, depuis le début des années 2000, est que cette part tend à diminuer, comme le montre le graphique suivant. Leur montant cumulé s’élève à environ 2 Md€ sur les 40,9 Md€ retracés en 2014 par les comptes du logement, dont environ la moitié au titre du PTZ. Elles ne représentent plus que 5 % environ des dépenses rattachées à la politique du logement, qui demeurent donc majoritairement concentrées sur les aides au logement locatif des ménages.
 
@@ -339,7 +325,6 @@ Les aides à l’accession à la propriété utilisent différents leviers. Cert
 [^19]: 19 La répartition aides à la pierre/aides à la personne découle des choix méthodologiques qui ont été adoptés. 20 L’avantage peut aussi résider dans un différé, comme dans le cas du PTZ.
 
 <!-- p. 19 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES TRADITIONNELLES CONFRONTÉES À DE NOUVEAUX DÉFIS
 
@@ -369,7 +354,6 @@ Source : IPP.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 4 - Une définition imprécise de l’« accession sociale »
 
@@ -398,7 +382,6 @@ On observe que ces quatre axes sont reliés pour trois d’entre eux à des disp
 [^21]: 21 L’indicateur associé (4.1) mesure le pourcentage des bénéficiaires du PTZ+ par catégorie de revenu en distinguant « revenus modestes » et « revenus moyens ». 22 Source : Projet annuel de performance de la mission Égalité des territoires et logement. 23 Source : communication de la DHUP à la Cour des comptes.
 
 <!-- p. 21 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES TRADITIONNELLES CONFRONTÉES À DE NOUVEAUX DÉFIS
 
@@ -420,7 +403,6 @@ Par ailleurs, si les effets des aides à l’accession à la propriété sur l�
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, l’impact économique des aides à l’accession sur le secteur de la construction est probable, mais également insuffisamment mesuré. Bien qu’il représente 8 % de l’emploi en France33, aucune évaluation ne confirme un effet spécifique des aides à l’accession à la propriété sur l’emploi34 dans ce secteur. Rien n’exclut, en particulier, que d’autres interventions puissent aboutir à moindre coût à un effet comparable. On observe, toutefois, que tous les plans de relance lancés au cours de la période récente ont comporté des mesures portant sur les aides à l’accession à la propriété.
 
@@ -445,7 +427,6 @@ Toutefois, si le ministère du logement admet la nécessité d’intégrer la ma
 [^33]: 33 AVOUYI-DOVI et al., (2014), cité par IPP 8,3 %, chiffre 2012. 34 IPP, mai 2016. 35 En 2013, 80 % des propriétaires vivaient en maison individuelle et 80 % des maisons individuelles étaient occupées par un propriétaire (Source : INSEE). Les trois-quarts (78 %) des accédants choisissent une maison individuelle (Source : comptes du logement). 36 Commissariat Général au développement durable, « Urbanisation et consommation de l’espace, une question de mesure », mars 2012.
 
 <!-- p. 23 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES TRADITIONNELLES CONFRONTÉES À DE NOUVEAUX DÉFIS
 
@@ -469,7 +450,6 @@ Aux États-Unis, le risque d’un encouragement imprudent à l’accession à la
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À partir de 1994, le gouvernement fédéral des États-Unis, en accordant de larges garanties
 
@@ -479,19 +459,17 @@ En Espagne, où la politique du logement social a reposé exclusivement sur l’
 
 Une conséquence de cette politique prudente d’encouragement à l’accession à la propriété est que, lors de la crise de 2008 et 2009, le taux de défaillance n’a pas augmenté en France - de même qu’aux Pays-Bas, en Allemagne, ou au Canada -, alors qu’aux États-Unis, au Royaume-Uni et en Espagne, ce taux s’est au contraire fortement accru, en entraînant à son tour un net recul de la proportion de propriétaires dans la population.
 
-###### Tableau n° 1 : part des ménages propriétaires
-
 <!-- tableau id=p024-t348 pages=24 -->
-Tableau n° 1 : part des ménages propriétaires
+- **Titre** : Tableau n° 1 : part des ménages propriétaires
 
 |  | France | Allemagne | Royaume-Uni | Espagne | Irlande | États-Unis |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2007 | 57 % | 57 % | 74 % | 82 % | 78 % | 68 % |
 | › 2013 | 58 % | 57 % | 64 % | 76 % | 68 % | 64 % |
 | ›› Évolution | stable | stable | - 10 points | - 6 points | - 10 points | - 4 points |
-<!-- /tableau -->
 
-Source : OCDE 2012, Eurostat 2015.
+- **Source** : OCDE 2012, Eurostat 2015.
+<!-- /tableau -->
 
 ###### 2 - Une augmentation maîtrisée du taux de propriétaires
 
@@ -502,7 +480,6 @@ En dehors des périodes de crise (cf. supra), l’impact sur le long terme des p
 [^41]: 41 Si on y ajoute les locataires qui possèdent une résidence secondaire, voire un logement qu’ils mettent en location, on atteint un taux global de 63 % de ménages propriétaires d’un logement. 42 Enquête nationale logement de l’INSEE 2015, chiffres 2013. 43 Selon le Conseil général de l'environnement et du développement durable (CGEDD), à structure par âges constante, cette stagnation recouvre une diminution. Par ailleurs, 3 % des ménages ne sont pas propriétaires de leur logement principal, mais possèdent quand même un logement.
 
 <!-- p. 25 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES TRADITIONNELLES CONFRONTÉES À DE NOUVEAUX DÉFIS
 
@@ -528,7 +505,6 @@ Entre 1996 et 2012, les prix de l’immobilier ont augmenté en moyenne de 6 % p
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En 2015, la France est le pays où le rapport entre l’indice du prix des logements et le revenu disponible des ménages a augmenté le plus vite, soit, pour une référence de 1,0 en 1965, un taux de 1,6 contre 1,5 au Royaume-Uni, 1,1 aux États-Unis et 0,9 en Allemagne. Ce ratio a d’abord augmenté de manière homogène entre 2000 et 2005, passant d’environ 1 à 1,7, puis de façon différente selon les zones, tout en restant stable en moyenne : de 2005 et 2015, il a diminué de 10 % en province, mais a progressé de 41 % Paris et de 16 % en Île-de-France. Au total, le pouvoir d’achat immobilier est devenu inférieur de 22 % à celui de la période 1965-200045.
 
@@ -543,7 +519,6 @@ Dans ces conditions, alors que dans les comptes de patrimoine publiés par l’I
 [^45]: 45 INSEE, enquêtes revenus et patrimoines. 46 CGEDD, 2016. 47 S. LEVASSEUR, OFCE, débats et politiques 128 (2013). RENARD (2007). 48 Source : Assemblée nationale, rapport sur la mobilisation du foncier privé en faveur du logement, M. Daniel GOLDBERG, février 2016.
 
 <!-- p. 27 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES TRADITIONNELLES CONFRONTÉES À DE NOUVEAUX DÉFIS
 
@@ -563,7 +538,6 @@ En outre, l’absence de données statistiques fiables sur les prix et la dispon
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Une disparité des territoires mal prise en compte
 
@@ -571,10 +545,8 @@ Dans ce contexte très contraint, la politique d’aide à l’accession à la p
 
 En effet, si le prix du foncier et celui du logement ont globalement augmenté depuis une vingtaine d’années, cette augmentation n’a pas eu partout la même intensité, à tel point que des disparités très fortes sont aujourd’hui observables.
 
-###### Tableau n° 2 : évolution entre 2006 et 2014 du prix du foncier par région et part du coût d’une acquisition
-
 <!-- tableau id=p028-t277 pages=28 -->
-Tableau n° 2 : évolution entre 2006 et 2014 du prix du foncier par région et part du coût d’une acquisition
+- **Titre** : Tableau n° 2 : évolution entre 2006 et 2014 du prix du foncier par région et part du coût d’une acquisition
 
 | Région | Prix moyen du m² foncier en € (2014) | Évolution (2014/2006) | % du coût total acquisition |
 | --- | --- | --- | --- |
@@ -602,23 +574,20 @@ Tableau n° 2 : évolution entre 2006 et 2014 du prix du foncier par région et 
 | Rhône-Alpes | 108 | \+52 % | 37 % |
 | DOM | 113 | \+51 % | 43 % |
 | France entière | 79 | \+76 % | 32 % |
-<!-- /tableau -->
 
-Source : MEEDDM/SOeS/Enquête EPTB.
+- **Source** : MEEDDM/SOeS/Enquête EPTB.
+<!-- /tableau -->
 
 Comme le montre le tableau suivant, on observe également une grande disparité des prix immobiliers dans l’ancien, selon les villes et les départements.
 
 <!-- p. 29 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES TRADITIONNELLES CONFRONTÉES À DE NOUVEAUX DÉFIS
 
 29
 
-###### Tableau n° 3 : disparité des prix immobiliers dans l’ancien (prix médians)
-
 <!-- tableau id=p029-t137 pages=29 -->
-Tableau n° 3 : disparité des prix immobiliers dans l’ancien (prix médians)
+- **Titre** : Tableau n° 3 : disparité des prix immobiliers dans l’ancien (prix médians)
 
 | Ville/département | Appartements anciens (prix au m2) | Maisons anciennes (montant total de l’acquisition) |
 | --- | --- | --- |
@@ -645,9 +614,9 @@ Tableau n° 3 : disparité des prix immobiliers dans l’ancien (prix médians)
 | Nancy | 1 790 | 173 300 |
 | Poitiers | 1 500 | 155 200 |
 | Limoges | 1 110 | 142 000 |
-<!-- /tableau -->
 
-Source : Notaires de France, 2016.
+- **Source** : Notaires de France, 2016.
+<!-- /tableau -->
 
 Ainsi, des écarts de prix significatifs subsistent entre Paris, l’Île-de-France et la plupart des territoires en province, même s’ils ne se sont pas accrus depuis 2011.
 
@@ -661,7 +630,6 @@ La direction de l'habitat, de l'urbanisme et des paysages (DHUP) estime que le z
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour sa part, le zonage « A/B/C » a enregistré des révisions globales en 2009, 2010 (création de la zone A bis en Île-de-France) et 2014. Plusieurs critères de tension ont été retenus pour aboutir à cette dernière révision : part des locataires du parc privé et allocataires des aides au logement dont le taux d’effort dépasse 39 %, écart de loyer entre le parc social et le parc privé chez les allocataires des aides au logement, part des ménages « potentiellement décohabitants », niveau des prix et notamment plafond de loyer de l’aide à l’investissement locatif, taille de l’unité urbaine, etc. Le zonage « A/B/C » est utilisé pour de nombreux dispositifs : investissement locatif, PTZ, PSLA, taxe sur les loyers élevés des logements de petites surfaces, aide à la pierre du logement social54. Ce zonage s’applique donc notamment à deux aides à l’accession, le PTZ et le PSLA. Il correspond en réalité à cinq zones distinctes.
 
@@ -690,7 +658,6 @@ Au total, la disparité des territoires n’est pas prise en compte de façon su
 [^54]: 54 Jusqu’en 2014 seulement.
 
 <!-- p. 31 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES TRADITIONNELLES CONFRONTÉES À DE NOUVEAUX DÉFIS
 
@@ -709,7 +676,6 @@ En définitive, sur l’ensemble du territoire, les prix immobiliers ont évolu�
 Pour autant, l’intensité de ces tendances varie fortement d’un territoire à l’autre, faisant apparaître une pluralité de marchés immobiliers. Or les possibilités de prise en compte de cette disparité par les critères de zonage appliqués aux aides apparaissent aujourd’hui insuffisantes.
 
 <!-- p. 33 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -733,7 +699,6 @@ La direction de l’habitat, de l’urbanisme et des paysages définit pour sa p
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La direction de la sécurité sociale intervient en supervision des APL « accession » et en raison de leur gestion, au même titre que l’ensemble des aides au logement, par le réseau territorial de la caisse nationale des allocations familiales (CNAF).
 
@@ -754,7 +719,6 @@ La connaissance des bénéficiaires des aides à l’accession au logement est d
 Les ministères analysent peu le profil des ménages qui bénéficient de plusieurs dispositifs. Ainsi, le nombre des bénéficiaires d’une APL-accession adossée à un PAS n’est pas connu, faute d’appariement entre les bases de données de la CNAF et de la SGFGAS, alors que cette information serait nécessaire pour mesurer l’articulation des dispositifs et évaluer leurs effets cumulés.
 
 <!-- p. 35 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -784,7 +748,6 @@ L’entrée en garantie de l’État au titre des aides à l’accession à la p
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le programme 109 Aide à l'accès au logement retrace enfin les crédits correspondant aux aides personnelles au logement, dont les aides à l’accession ne constituent qu’une partie.
 
@@ -792,10 +755,8 @@ b) Les dépenses fiscales liées aux aides à l’accession n’ont pas le même
 
 Comme le montre le tableau suivant, l’information du Parlement reste donc largement perfectible.
 
-###### Tableau n° 4 : principales aides à l’accession retracées au budget de l’État
-
 <!-- tableau id=p036-t287 pages=36 -->
-Tableau n° 4 : principales aides à l’accession retracées au budget de l’État
+- **Titre** : Tableau n° 4 : principales aides à l’accession retracées au budget de l’État
 
 | Aide | Mission/ programme | Mode d’intervention | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 PLF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -812,7 +773,6 @@ Tableau n° 4 : principales aides à l’accession retracées au budget de l’�
 Nota : (1) Le coût annuel du PSLA pour l’État en 2015 est estimé par la DHUP entre 11,3 et 11,9 M€. Source : documents budgétaires, reconstitution Cour des comptes. M€- NC : non identifié au budget.
 
 <!-- p. 37 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -836,10 +796,8 @@ On doit de même distinguer pour une même année N le coût générationnel des
 
 Cette incidence différée des aides n’est pas clairement présentée dans les documents budgétaires. Au demeurant, les chiffrages effectués par la DGFiP et la DHUP ne concordent pas, y compris en ce qui concerne la mesure ex post du coût générationnel des prêts accordés une année donnée. Pour la bonne information du Parlement, le schéma ci-dessous devrait être renseigné chaque année par la DGFiP.
 
-###### Graphique n° 5 : dépenses fiscales et coût générationnel
-
 <!-- tableau id=p037-t586 pages=37 -->
-Graphique n° 5 : dépenses fiscales et coût générationnel
+- **Titre** : Graphique n° 5 : dépenses fiscales et coût générationnel
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -849,27 +807,24 @@ Graphique n° 5 : dépenses fiscales et coût générationnel
 | 2014 |  |  |  | -----> |  |  |  |  |  |  |  |
 | 2015 |  |  |  |  | -----> |  |  |  |  |  |  |
 | 2016 |  |  |  |  |  | -----> |  |  |  |  |  |
-<!-- /tableau -->
 
-Lecture : horizontalement coût générationnel des prêts accordées l’année considérée ; verticalement : total des dépenses fiscales de l’exercice. Source : Cour des comptes.
+- **Lecture** : horizontalement coût générationnel des prêts accordées l’année considérée ; verticalement : total des dépenses fiscales de l’exercice. Source : Cour des comptes.
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 5 : dépense fiscale et coût générationnel du PTZ+ depuis 2012
 
 <!-- tableau id=p038-t138 pages=38 -->
-Tableau n° 5 : dépense fiscale et coût générationnel du PTZ+ depuis 2012
+- **Titre** : Tableau n° 5 : dépense fiscale et coût générationnel du PTZ+ depuis 2012
 
 | (millions d’euros) | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Montant de la dépense fiscale estimée en LFI | 1 380 | 1 370 | 1 210 | 1 175 | 956 |
 | Montant de la dépense fiscale réalisée | 1 257 | 1 241 | 1 182 | 1 065 | 875 |
 | Coût générationnel plafonné en LFI | 820 | 820 | 820 | 1 000 | 2 100 |
-<!-- /tableau -->
 
-Source : PLF, LFI
+- **Source** : PLF, LFI
+<!-- /tableau -->
 
 Par ailleurs, les informations données au Parlement ne peuvent rendre compte des recettes induites par les aides à l’accession à la propriété. Les ressources budgétaires (tous budgets confondus, État et collectivités locales) liées à une augmentation de la construction comprennent en effet un surcroît de taxe foncière sur les propriétés bâties (TFPB) après deux ans, un surcroît de droits de mutation à titre onéreux (DMTO) dans l’année, et un surcroît de TVA sur construction neuve et sur travaux. Il ressort de l’enquête de la Cour qu’une mesure fiable de ces recettes est en l’état matériellement impossible pour les constructions qui bénéficient des aides à l’accession à la propriété.
 
@@ -896,7 +851,6 @@ Qualifié d’universel à l’origine en raison de son absence de plafond de re
 [^59]: 59 En dehors du doublement des quotités engagées par le plan de relance de 2009, les montants de PTZ n’avaient en effet pas été réévalués depuis 2005, date de la création du « nouveau PTZ ». 60 À l’exception des logements HLM.
 
 <!-- p. 39 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -944,7 +898,6 @@ Toutefois, ces moyennes masquent de fortes disparités du montant des prêts acc
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 7 : évolution par zone du montant moyen des PTZ accordés 2005-2016
 
@@ -957,7 +910,6 @@ Une analyse des montants moyens de PTZ+ accordés par département confirme que 
 Source : IPP.
 
 <!-- p. 41 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -981,12 +933,11 @@ C’est pourquoi, la Cour a choisi de conduire son analyse sur la base des stati
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 6 : nombre de bénéficiaires d’un PTZ+ selon les catégories de revenus,
 
 <!-- tableau id=p042-t152 pages=42 -->
-2011-2015
+- **Titre** : 2011-2015
 
 |  | en nb | 2011 | 2011 › en % | en nb | 2012 › Toutes opérations | 2012 › Toutes opérations › en % | 2012 › en nb | 2012 › Neuf performant seul | 2012 › Neuf performant seul › en % | 2013 › en nb | 2013 › en % | en nb | 2014 | 2014 › en % | en nb | 2015 | 2015 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -995,9 +946,9 @@ C’est pourquoi, la Cour a choisi de conduire son analyse sur la base des stati
 | Revenus « intermédiaires » |  | 131 280 | 38,05% |  | 36 188 | 45,89% |  | 10 526 | 39,19% | 18 100 | 42,02% |  | 19 144 | 43,79% |  | 24 107 | 44,67% |
 | Revenus « aisés » |  | 93 173 | 27,01% |  | 14 675 | 18,61% |  | 6 963 | 25,92% | 6 880 | 15,97% |  | 7 402 | 16,93% |  | 8 963 | 16,61% |
 | Total |  | 345 014 | 100,00% |  | 78 862 | 100,00% |  | 26 859 | 100,00% | 43 075 | 100,00% |  | 43 721 | 100,00% |  | 53 962 | 100,00% |
-<!-- /tableau -->
 
-Source : SGFGAS ; reconstitution Cour des comptes. NB : la SGFGAS définit ainsi les catégories de revenus figurant ci-dessus : « revenus modestes » : moins de 1,5 SMIC pour les ménages de 1 ou 2 personnes, et moins de 2 SMIC pour les ménages d’au moins 3 personnes ; « revenus moyens » : de 1,5 à 2 SMIC pour les ménages de 1 ou 2 personnes, de 2 à 2,5 SMIC pour les ménages de 3 personnes au moins ; « revenus intermédiaires » : de 2 à 3 SMIC pour les ménages de 1 ou 2 personnes, de 2,5 à 3,5 SMIC au-delà ; « revenus aisés » : plus de 3 SMIC pour les ménages de 1 ou 2 personnes, plus de 3,5 SMIC au-delà.
+- **Source** : SGFGAS ; reconstitution Cour des comptes. NB : la SGFGAS définit ainsi les catégories de revenus figurant ci-dessus : « revenus modestes » : moins de 1,5 SMIC pour les ménages de 1 ou 2 personnes, et moins de 2 SMIC pour les ménages d’au moins 3 personnes ; « revenus moyens » : de 1,5 à 2 SMIC pour les ménages de 1 ou 2 personnes, de 2 à 2,5 SMIC pour les ménages de 3 personnes au moins ; « revenus intermédiaires » : de 2 à 3 SMIC pour les ménages de 1 ou 2 personnes, de 2,5 à 3,5 SMIC au-delà ; « revenus aisés » : plus de 3 SMIC pour les ménages de 1 ou 2 personnes, plus de 3,5 SMIC au-delà.
+<!-- /tableau -->
 
 Il apparaît ainsi que le nombre de ménages bénéficiaires à revenus modestes a diminué de 26 % entre 2012 et 2015, ce que la SGFGAS impute au recentrage du PTZ+ sur les opérations neuves à forte performance énergétique. Le nombre de ménages à revenus moyens a diminué dans une proportion quasiment identique (-24,5 %) sur la même période.
 
@@ -1005,10 +956,8 @@ Il apparaît ainsi que le nombre de ménages bénéficiaires à revenus modestes
 
 L’analyse par catégorie socioprofessionnelle confirme cette tendance, comme le montre le tableau ci-dessous.
 
-###### Tableau n° 7 : CSP des bénéficiaires d’un PTZ+ entre 2011 et 2015
-
 <!-- tableau id=p042-t524 pages=42 -->
-Tableau n° 7 : CSP des bénéficiaires d’un PTZ+ entre 2011 et 2015
+- **Titre** : Tableau n° 7 : CSP des bénéficiaires d’un PTZ+ entre 2011 et 2015
 
 | en % | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1020,14 +969,13 @@ Tableau n° 7 : CSP des bénéficiaires d’un PTZ+ entre 2011 et 2015
 | Ouvrier | 20,6 | 26,0 | 21,6 | 22,8 | 22,6 |
 | Retraité | 1,1 | 0,6 | 0,4 | 0,5 | 0,5 |
 | Inactif | 2,0 | 1,5 | 1,6 | 1,6 | 2,5 |
-<!-- /tableau -->
 
-Source : statistiques SGFGAS, retraitements Cour des comptes.
+- **Source** : statistiques SGFGAS, retraitements Cour des comptes.
+<!-- /tableau -->
 
 La part de cadres est très élevée en 2011, en raison de la brève universalité initiale du PTZ+. La part des ouvriers se redresse légèrement en fin de période, mais on observe surtout une forte progression des professions intermédiaires et des employés. Ces deux dernières catégories représentent presque six bénéficiaires sur dix en 2015.
 
 <!-- p. 43 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -1043,17 +991,15 @@ Cette baisse dépasse 80 % pour l’ensemble des opérations - neuf et ancien - 
 
 Il n’en demeure pas moins que l’impact sur l’économie apprécié en regard du nombre d’opérations aidées a été peu probant au cours de la période examinée par la Cour.
 
-###### Tableau n° 8 : volume des opérations neuves financées par un PTZ+
-
 <!-- tableau id=p043-t361 pages=43 -->
-Tableau n° 8 : volume des opérations neuves financées par un PTZ+
+- **Titre** : Tableau n° 8 : volume des opérations neuves financées par un PTZ+
 
 | (en nb) | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
 | PTZ+ neuf | 92 995 | 78 754 | 42 957 | 46 294 | 55 554 |
-<!-- /tableau -->
 
-Source : SGFGAS, retraitement Cour des comptes.
+- **Source** : SGFGAS, retraitement Cour des comptes.
+<!-- /tableau -->
 
 Au-delà de ces chiffres globaux, le recentrage du PTZ+ sur la construction neuve à partir de 2012 n’est pas non plus parvenu à orienter durablement les investissements vers les zones tendues, comme cela était souhaité, en dépit une légère inflexion observable en 2013 et 2014.
 
@@ -1085,7 +1031,6 @@ Source : SGFGAS, retraitements Cour des comptes.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des risques d’effets inflationnistes
 
@@ -1106,7 +1051,6 @@ Jusqu’en 2015, le PTZ+ ne pouvait financer dans l’ancien que l’achat de lo
 [^62]: 62 Kevin E. BEAUBRUN-DIANT et Tristan-Pierre MAURY, op. cit., février 2015. 63 Impact des conditions de crédit sur l’accession à la propriété et les prix de l’immobilier, Claire LABONNE, Cécile WELTER-NICOL. 64 En 2010, les 2/3 des ménages du 1er quartile de niveau de vie étaient locataires contre 39 % pour l’ensemble des ménages et seulement 19 % des ménages du dernier quartile (les plus riches). 65 Cour des comptes : Rapport public thématique : Le logement en Île-de-France. La Documentation française, avril 2015, 224 p., disponible sur www.ccomptes.fr
 
 <!-- p. 45 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -1138,7 +1082,6 @@ Une analyse par tranches de revenus montre que la part du PTZ+ est sensiblement 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 11 : part du PTZ dans l'opération financée par tranche de revenus, entre 2012 et 2015
 
@@ -1179,7 +1122,6 @@ La SGFGAS estime pour sa part que l’élasticité du nombre de PTZ+ par rapport
 [^66]: 66 « Quelques effets économiques du prêt à taux zéro », MM. GOBILLON et LEBLANC, INSEE. 2005. 67 Le taux d’aide est défini comme le montant de l’aide rapporté au montant de l’opération. 68 Dans les logements anciens, l’élasticité serait très faible, sauf avec une quotité de travaux d’au moins 35 %. 69 Pour la mission conjointe IGF, CGEDD, IGAS, ces taux ne contredisent pas l’étude INSEE de 2005.
 
 <!-- p. 47 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -1205,7 +1147,6 @@ Le mode de calcul des aides à l’accession s’est peu à peu éloigné des r�
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 12 : bénéficiaires d’une aide au logement accession
 
@@ -1224,7 +1165,6 @@ Elles restent toutefois plus redistributives que le PTZ ou le PAS, en raison de 
 [^71]: 71 C’est-à-dire les bénéficiaires du régime général (CNAF) et du régime agricole (CCMSA). 72 La part des accédants dans le 1er quartile de revenu de la population générale est statistiquement non significative, ce qui signifie qu’un ménage ne peut envisager d’accéder à la propriété que si ses revenus se situent au minimum au milieu du 3ème décile de revenu. 73 Bernard COLOOS, Réforme des aides personnelles au logement : une mise en perspective, octobre 2015.
 
 <!-- p. 49 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -1252,7 +1192,6 @@ Le nombre d’opérations financées par un PAS est passé de 60 300 en 2010 à 
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 13 : nombre d’opérations financées par un PAS
 
@@ -1267,7 +1206,6 @@ Néanmoins, le PAS est de moins en moins attractif pour plusieurs raisons : son 
 De fait, la part du PAS dans l’accession est faible depuis 2010, avec 10 % seulement du total des accédants et 12 à 14 % des primo-accédants, alors que ceux-ci constituent pourtant sa cible potentielle.
 
 <!-- p. 51 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -1293,10 +1231,8 @@ La production est concentrée sur quelques régions : par ordre d’importance, 
 
 Le PSLA connait une progression plus importante depuis 2011 (6 700 logements, soit 132 % de plus qu’en 2010) et a atteint plus de 8 100 prêts en rythme annuel en 2015. Pour autant, ces chiffres restent marginaux dans le contexte général de l’accession à la propriété
 
-###### Tableau n° 9 : évolution du nombre de bénéficiaires de chacune des aides (2011-2015)
-
 <!-- tableau id=p051-t607 pages=51 -->
-Tableau n° 9 : évolution du nombre de bénéficiaires de chacune des aides (2011-2015)
+- **Titre** : Tableau n° 9 : évolution du nombre de bénéficiaires de chacune des aides (2011-2015)
 
 | (en nb) | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1304,13 +1240,12 @@ Tableau n° 9 : évolution du nombre de bénéficiaires de chacune des aides (20
 | Aides au logement-accession | 537 000 | 524 000 | 494 000 | 483 000 | 460 000 |
 | Opérations PAS | 51 765 | 52 141 | 60 809 | 60 076 | 72 221 |
 | PSLA | 6 735 | 5 768 | 7 232 | 7 355 | 8 080 |
-<!-- /tableau -->
 
-Source : SGFGAS, DHUP, retraitements Cour des comptes. Nombre annuel de nouveaux bénéficiaires, sauf pour aides au logement : nombre total en fin d’année.
+- **Source** : SGFGAS, DHUP, retraitements Cour des comptes. Nombre annuel de nouveaux bénéficiaires, sauf pour aides au logement : nombre total en fin d’année.
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### III - Des aides mal articulées et peinant à atteindre leur objectif social
 
@@ -1333,7 +1268,6 @@ Ce cumul est cependant rendu difficile par la déconnexion des plafonds de resso
 Les travaux de l’IPP confirment cette évolution en montrant, à partir d’une analyse des droits à l’APL ouverts au moment où le PTZ+-PAS est accordé, que la part des bénéficiaires d’un PTZ+ percevant l’APL-accession a fortement baissé depuis 1995, malgré une légère reprise depuis 2007.
 
 <!-- p. 53 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -1381,7 +1315,6 @@ Les montants perçus au titre de l’APL-accession apparaissent enfin limités. 
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De même, une étude de l’ADIL du Maine-et-Loire montre qu’en zone B2 et pour un ménage de trois personnes, le PTZ+, dans sa configuration de 2016, permet de diminuer de 400 € le niveau de revenu mensuel permettant d’accéder à la propriété dans l’agglomération d’Angers. Cette simulation montre que le revenu d’exclusion de l’APL-accession se situe pour ce même ménage à 2 000 € mensuels. Or, ce niveau de ressources est bien inférieur au minimum requis pour accéder à la propriété dans cette agglomération (cf. infra chapitre III, I, C).
 
@@ -1389,10 +1322,8 @@ De même, une étude de l’ADIL du Maine-et-Loire montre qu’en zone B2 et pou
 
 Le cumul d’un PTZ+ et d’un PSLA est également devenu très difficile, faute d’harmonisation des plafonds du PTZ+, du PAS et du PSLA, ces derniers étant plus bas et beaucoup plus stables dans le temps.
 
-###### Tableau n° 10 : comparaison plafonds PSLA / PTZ+ et PAS au 1/01/2015 et au 1/01/2016
-
 <!-- tableau id=p054-t305 pages=54 -->
-Tableau n° 10 : comparaison plafonds PSLA / PTZ+ et PAS au 1/01/2015 et au 1/01/2016
+- **Titre** : Tableau n° 10 : comparaison plafonds PSLA / PTZ+ et PAS au 1/01/2015 et au 1/01/2016
 
 | (en €) › Nombre de personnes | Zone A › PAS/ PTZ+ 2015 | Zone A › PAS/ PTZ+ 2016 | Zone A › PSLA | Zone B1 › PAS/ PTZ+ 2015 | Zone B1 › PAS/ PTZ+ 2016 | Zone B1 › PSLA | Zone B2 › PAS/ PTZ+ 2015 | Zone B2 › PAS/ PTZ+ 2016 | Zone B2 › PSLA | Zone C › PAS/ PTZ+ 2015 | Zone C › PAS/ PTZ+ 2016 | Zone C › PSLA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1403,28 +1334,25 @@ Tableau n° 10 : comparaison plafonds PSLA / PTZ+ et PAS au 1/01/2015 et au 1/01
 | 5 personnes | 82 800 | 85 100 | 62 123 | 59 800 | 69 000 | 44 595 | 55 200 | 62 100 | 44 595 | 50 600 | 55 200 | 44 595 |
 | 6 personnes | 93 600 | 96 200 | - | 67 600 | 78 000 | - | 62 400 | 70 200 | - | 57 200 | 62 400 | - |
 | Par pers. supp. | 10 800 | 11 100 | - | 7 800 | 9 000 | - | 7 200 | 8 100 | - | 6 600 | 7 200 | - |
-<!-- /tableau -->
 
-Source : USH et DHUP.
+- **Source** : USH et DHUP.
+<!-- /tableau -->
 
 Au total, en raison de la disparité de leurs critères d’éligibilité, le cumul des aides à l’accession à la propriété s’avère très difficile en pratique. Dans ces conditions, l’intervention d’un tiers expert, conseiller de l’ADIL ou conseiller bancaire, s’avère presque toujours déterminante pour éclairer les accédants face à une réglementation extrêmement complexe.
 
-###### Tableau n° 11 : comparaison des aides directes de l’État à l’accession
-
 <!-- tableau id=p054-t592 pages=54 -->
-Tableau n° 11 : comparaison des aides directes de l’État à l’accession
+- **Titre** : Tableau n° 11 : comparaison des aides directes de l’État à l’accession
 
 | Dispositif › Date création › Nature › Objet › Opérations finançables | PTZ › 1995 › Subvention puis crédit d’impôt › Prêt à taux zéro › Neuf / ancien avec travaux Primo-accession | PAS › 1993 › Prêt conventionné › Prêt à taux d’intérêt privilégié › Neuf et opération agrée par État / ancien / certains travaux | APL-accession › 1977 › Crédit budgétaire › Aide financière › Neuf ou ancien | PSLA › 2004 › Prêt conventionné › Prêt à taux privilégié › Neuf |
 | --- | --- | --- | --- | --- |
 | Profil des bénéficiaires | 3 tranches de revenus selon zones et composition familiale | Plafonds de ressources, alignés depuis octobre 2014 sur PTZ | Plafond de ressources | Plafonds de ressources, différents du PTZ |
 | › Cumul PTZ | - | oui | oui | oui |
 | ›› Cumul APL-accession | oui | oui | - | oui |
+
+- **Source** : Cour des comptes.
 <!-- /tableau -->
 
-Source : Cour des comptes.
-
 <!-- p. 55 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -1450,7 +1378,6 @@ La part des opérations de primo-accession financées par un PAS ou un PTZ - soi
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 16 : opérations de primo-accession financées : part de PTZ et PAS
 
@@ -1489,7 +1416,6 @@ en %
 Source : INSEE, retraitement Cour des comptes.
 
 <!-- p. 57 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES PEU EFFICACES ET MAL ARTICULÉES
 
@@ -1539,7 +1465,6 @@ Dans ces conditions, comme le souligne l’IPP dans l’étude commandée par la
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’enquête de la Cour conduit de même à s’interroger sur la nécessité de pérenniser dans leur configuration actuelle ces instruments d’aide à l’accession qui ont montré de fortes limites, dont l’évolution des marchés du logement affaiblit l’impact, et dont l’ensemble des bénéficiaires est mal connu.
 
@@ -1554,7 +1479,6 @@ La Cour formule la recommandation suivante :
 \1. mettre en place les liaisons nécessaires entre les bases de données (SGFGAS, CNAF, etc.) pour permettre un suivi précis de l’efficacité et de l’efficience des différentes aides à l’accession (PTZ+, PAS, APL-accession et PSLA).
 
 <!-- p. 59 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1578,7 +1502,6 @@ Dans un objectif d’efficacité et d’efficience, les aides à l’accession p
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Différentes références peuvent être sollicitées pour définir ce nouveau plafond de ressources. La pratique des banques, qui limite le plus souvent à 33 % le taux d’endettement, permet tout d’abord d’estimer que les ménages pour lesquels l’aide serait efficace sont ceux qui verraient leur taux d’effort passer sous ce seuil.
 
@@ -1599,7 +1522,6 @@ Par souci d’efficacité, il importe par ailleurs de s’assurer que le rôle d
 [^78]: 78 Cf. annexe n° 7.
 
 <!-- p. 61 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES À REDÉFINIR ET À ARTICULER AVEC LES POLITIQUES LOCALES
 
@@ -1609,19 +1531,17 @@ Une étude de la SGFGAS datée de 2013 fournit à cet égard d’utiles repères
 
 Cette étude relève, dès le deuxième décile, l’existence d’élasticités positives fortes pour toutes les catégories de familles et pour toutes les zones80, ce qui signifie que, plus le taux d’aide est élevé, plus le nombre de bénéficiaires augmente. Cette observation aboutit en conséquence au constat selon lequel l’élimination des taux d’aide inférieurs à la médiane (7,32 %) permettrait d’aboutir à des niveaux d’élasticité élevés, ainsi que l’indique le tableau suivant.
 
-###### Tableau n° 12 : comparaison des résultats globaux et des résultats reconstitués après élimination des taux d’aide inférieurs à la médiane (7,32 %)
-
 <!-- tableau id=p061-t315 pages=61 -->
-Tableau n° 12 : comparaison des résultats globaux et des résultats reconstitués après élimination des taux d’aide inférieurs à la médiane (7,32 %)
+- **Titre** : Tableau n° 12 : comparaison des résultats globaux et des résultats reconstitués après élimination des taux d’aide inférieurs à la médiane (7,32 %)
 
 | Résultat élasticité › Composition du ménage | Zone A › Échantillon global | Zone A › Élimination cas avant médiane | Zone B1 › Échantillon global | Zone B1 › Élimination cas avant médiane | Zone B2 › Échantillon global | Zone B2 › Élimination cas avant médiane | Zone C › Échantillon global | Zone C › Élimination cas avant médiane |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 et 2 personnes | 0,444 | 3,653 | 0,182 | 4,09 |  | 4,348 |  | 6,112 |
 | 3 et 4 personnes | 0,315 | 4,642 |  | 2,597 | 0,317 | 2,485 |  | 2,871 |
 | 5 personnes et plus | 0,403 | 3,004 | 0,308 | 1,088 | 0,505 | 1,377 |  | 1,068 |
-<!-- /tableau -->
 
-Source : SGFGAS.
+- **Source** : SGFGAS.
+<!-- /tableau -->
 
 Ces résultats permettent de déduire qu’un seuil minimal de quotité de subvention devrait être fixé, selon les zones et les tranches du barème, afin d’assurer un meilleur effet déclencheur.
 
@@ -1631,7 +1551,6 @@ Par ailleurs, d’autres facteurs permettraient d’assurer un effet déclencheu
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 3 - Des effets inflationnistes évités
 
@@ -1646,7 +1565,6 @@ Dans ce contexte, une réforme du PTZ+ ne devrait pas conduire à allonger les d
 [^81]: 81 S.LE BAYON et P.MADEC, Évolution en Europe du profil des ménages propriétaires pendant la crise de 2008 ; S.AVOUYI-DOVI, C. LABONNE et R.LECAT, Logement, crédit et surveillance macro-prudentielle, Revue d’économie financière, 2014. 82 Ce constat a été confirmé par une étude de l’Institut CSA portant sur le 4ème trimestre 2015 : « Le niveau de l’apport personnel s’est fortement dégradé (-6,8 % en 2015, après deux années d’un recul déjà rapide). Ces évolutions expriment le retour de ménages plus jeunes et de primo-accédants faiblement dotés en apport personnel, alors que les conditions de crédit restent très bonnes (…). Le retour des primo-accédants a été rendu possible par un allongement des durées moyennes de cinq mois en 2015 (neuf mois depuis le 1er trimestre 2014) ». 83 0,4 selon CALDERA et JOHANSSON, 2011. 84 ANTIPA et LECAT, 2013. 85 Cette influence déterminante des conditions de crédit est à rapprocher, selon les auteurs, des autres caractéristiques du marché du crédit immobilier en France : le niveau d’endettement des ménages est maîtrisé et les défauts de remboursement sont très peu nombreux.
 
 <!-- p. 63 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES À REDÉFINIR ET À ARTICULER AVEC LES POLITIQUES LOCALES
 
@@ -1672,7 +1590,6 @@ Enfin le PAS est mal connu des bénéficiaires potentiels. Selon une étude du C
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour l’ensemble de ces raisons, l’hypothèse de la suppression du PAS pourrait être étudiée au regard de sa faible efficacité. Certes, les ministères du logement et économiques et financiers ont estimé, lors de la contradiction menée avec la Cour, que le PAS gardait encore aujourd’hui sa pertinence, mais cette position n’emporte pas la conviction, au vu des conditions de crédit actuelles. À l’issue de la présente enquête de la Cour, l’intérêt du PAS n’apparaît pas confirmé, en dehors de la garantie d’État qui lui est associée et qui pourrait être transférée à un PTZ+ reconfiguré.
 
@@ -1693,7 +1610,6 @@ Une étude de l’ADIL du Maine-et-Loire éclaire à cet égard les enjeux d’u
 [^88]: 88 Cour des comptes, Communication à la commission des finances du Sénat : Les aides personnelles au logement. juillet 2015, 108 p., disponible sur www.ccomptes.fr
 
 <!-- p. 65 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES À REDÉFINIR ET À ARTICULER AVEC LES POLITIQUES LOCALES
 
@@ -1715,7 +1631,6 @@ Enfin, le PSLA est un instrument intéressant, mais qui, en raison de sa complex
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De ce fait, l’utilisation du PSLA pourrait théoriquement être facilitée par la fusion des phases de location et d’accession. Mais une telle évolution, comme l’ont souligné le ministère du logement et le ministère des finances, ferait précisément perdre à cet instrument toute son originalité qui est de permettre aux ménages de tester leurs capacités de remboursement durant une phase locative préparatoire à l’accession et socialement accompagnée. Ces observations plaident donc en faveur d’un maintien de cet instrument dans sa configuration actuelle.
 
@@ -1727,10 +1642,8 @@ Pour répondre à la demande du comité d’évaluation et de contrôle, la Cour
 
 Ces exemples sont développés sous une forme détaillée dans l’annexe n°6 du présent rapport. Ils rendent compte de la variété des initiatives prises par les collectivités locales dans le domaine des aides à l’accession à la propriété. Pour situer ses observations de terrain dans le contexte général des aides à l’accession des collectivités locales, la Cour a également tiré parti des informations recueillies par l’ANIL dans le cadre d’une enquête menée en 2016.
 
-###### Tableau n° 13 : aides des collectivités locales à l’accession
-
 <!-- tableau id=p066-t562 pages=66 -->
-Tableau n° 13 : aides des collectivités locales à l’accession
+- **Titre** : Tableau n° 13 : aides des collectivités locales à l’accession
 
 | 2016 | Nombre de collectivités étudiées | Collectivités proposant des aides à l’accession |
 | --- | --- | --- |
@@ -1738,14 +1651,13 @@ Tableau n° 13 : aides des collectivités locales à l’accession
 | Communauté urbaines | 9 | 3 |
 | Communautés d’agglomération | 163 | 45 |
 | Départements | 79 | 21 |
-<!-- /tableau -->
 
-Source : ANIL. Enquête menée en 2016 dans les 79 départements disposant d’une ADIL, soit 78 % des départements et 84 % des EPCI et portant sur les aides directes.
+- **Source** : ANIL. Enquête menée en 2016 dans les 79 départements disposant d’une ADIL, soit 78 % des départements et 84 % des EPCI et portant sur les aides directes.
+<!-- /tableau -->
 
 Cette analyse amène la Cour à émettre des observations sur les précisions qui pourraient être apportées au ciblage territorial des aides à l’accession et sur la nécessité d’une implication plus soutenue et d’une meilleure coordination des administrations déconcentrées de l’État avec les politiques menées par les collectivités territoriales.
 
 <!-- p. 67 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES À REDÉFINIR ET À ARTICULER AVEC LES POLITIQUES LOCALES
 
@@ -1773,7 +1685,6 @@ L’État aide l’accession à la propriété dans ces quartiers par des subven
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En ce qui concerne le PTZ, un mécanisme de bonification a été mis en place dans les ZUS en 200095, en portant de 20 % à 30 % la part d’un bien finançable par ce type de prêt. Cette disposition n’a pas eu le succès escompté : restée méconnue des établissements bancaires et des opérateurs immobiliers, elle a été supprimée en 2010. Le ministère du logement explique l’échec de ce dispositif par les difficultés techniques de sa mise en œuvre par les établissements de crédit.
 
@@ -1785,10 +1696,8 @@ De nombreuses communes se préoccupent de la dévitalisation de leur centre anci
 
 Les accédants à la propriété peuvent bénéficier de différentes aides à l’amélioration de l’habitat, souvent sous conditions de ressources, mais le plus souvent sans critère géographique. Une partie des aides allouées par les collectivités locales dans le parc ancien, recensées par l’ANIL, vise ainsi l’amélioration énergétique des logements. Certaines collectivités destinent des aides à des biens vacants depuis plus de deux ans, ou à de jeunes ménages qui s’installent dans le périmètre d’une opération programmée de l’habitat (OPAH), ou bien encore, dans de grandes agglomérations, à des quartiers où une mixité des statuts d’occupation est recherchée.
 
-###### Tableau n° 14 : synthèse des principales aides nationales à l’amélioration de l’habitat pour les accédants à la propriété (2015)
-
 <!-- tableau id=p068-t502 pages=68 -->
-Tableau n° 14 : synthèse des principales aides nationales à l’amélioration de l’habitat pour les accédants à la propriété (2015)
+- **Titre** : Tableau n° 14 : synthèse des principales aides nationales à l’amélioration de l’habitat pour les accédants à la propriété (2015)
 
 | Instrument › Eco-PTZ › PTZ › CITE › AL-APL | Nature de l’aide › Prêt à taux zéro jusqu’à 30 000 € sur 3 à 15 ans › Prêt de 18 000 à 89 700 € max, selon la taille du ménage et la zone › Crédit d’impôt de 30 % d’un montant plafonné de dépenses › Allocation selon barème national, prise en charge d’une partie de la mensualité | Contenu en travaux › Bouquet de travaux ou atteinte d’un seuil de performance énergétique › 25 % du coût d’acquisition : agrandissement, rénovation, économie énergie › Dépenses de rénovation énergétique › Tous travaux et acquisition | Géographie › National › Selon zonage ABC › National › Selon zonage |
 | --- | --- | --- | --- |
@@ -1801,7 +1710,6 @@ Tableau n° 14 : synthèse des principales aides nationales à l’amélioration
 [^95]: 95 Décret n° 2000-1338 du 26 décembre 2000 modifiant le code de la construction et de l'habitation et relatif à l'avance aidée par l’État pour l'acquisition d'une résidence principale.
 
 <!-- p. 69 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES À REDÉFINIR ET À ARTICULER AVEC LES POLITIQUES LOCALES
 
@@ -1814,9 +1722,9 @@ DES AIDES À REDÉFINIR ET À ARTICULER AVEC LES POLITIQUES LOCALES
 | › Aides locales | Prêts bonifiés ou subventions, selon barèmes locaux | Variable | Selon délibérations |
 | ›› Subvention ANAH | Subvention 35 à 50 % des travaux (plafond de 20 000 € de travaux), selon les ressources | Réhabilitation, sécurité, salubrité, adaptation au vieillissement, performance énergétique | Selon le programme |
 | ››› Prime « Habiter mieux » - Aide de solidarité écologique (ASE) | Subventions de 2 000 € (ménage très modeste) ou 1 600 € (ménage modeste), associée à une subvention ANAH | Performance énergétique | d’action territorial des délégations de l’ANAH |
-<!-- /tableau -->
 
-Source : ANIL.
+- **Source** : ANIL.
+<!-- /tableau -->
 
 Dans les quartiers anciens dégradés faisant l’objet d’une opération programmée d’amélioration de l’habitat (OPAH) ou d’une opération de l’ANRU impliquant l’intercommunalité, le PTZ+ pourrait être mobilisé. Toutefois, alors que le dispositif relatif au PTZ+ institué à partir de 2011 n’interdit pas de bénéficier d’autres aides, une règle de non-cumul reste toujours inscrite dans la règlementation de l'ANAH, même si la période de non-cumul pour un même logement et un même bénéficiaire a été ramenée de dix à cinq ans. Une seule exception est prévue pour les travaux d'adaptation du logement ou d'accessibilité rendus nécessaires par une situation de perte d'autonomie (handicap, vieillesse) survenue après l'entrée dans les lieux.
 
@@ -1832,7 +1740,6 @@ Pour que les aides de l’État à l’accession à la propriété puissent teni
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 1 - Des administrations déconcentrées insuffisamment impliquées
 
@@ -1853,7 +1760,6 @@ De même, l’État ne promeut pas suffisamment le PSLA, outil jugé complexe et
 [^96]: 96 L’ANRU intervient dans le cadre d’un règlement général approuvé par décret, en passant par les délégués territoriaux que sont les préfets de département. Les crédits ANRU sont contractualisés directement avec les territoires. Les directions régionales de l’environnement, de l’aménagement et du logement (DREAL) ont la responsabilité de mettre en œuvre les aides de l’ANAH ou de suivre leur délégation ou leur contractualisation dans le cadre des OPAH par exemple. 97 Instruction du 16 mars 2016.
 
 <!-- p. 71 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES À REDÉFINIR ET À ARTICULER AVEC LES POLITIQUES LOCALES
 
@@ -1877,7 +1783,6 @@ Des initiatives récentes du ministère du logement montrent que ce dernier a d�
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - Rapprocher l’aide à l’accession des politiques locales de l’habitat
 
@@ -1900,7 +1805,6 @@ De cette manière, l’État pourrait être en mesure de définir les grandes li
 L’instance dans laquelle pourrait s’élaborer cette politique concertée pourrait être le comité régional pour l’habitat et l’hébergement (CRHH), qui a vocation à coordonner les politiques du logement. L’animation de cette politique devrait également mobiliser les DDT, ainsi que les DDCS, afin que les politiques d’habitat et d’urbanisme intercommunales intègrent pleinement ces priorités à l’échelle des bassins de vie.
 
 <!-- p. 73 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AIDES À REDÉFINIR ET À ARTICULER AVEC LES POLITIQUES LOCALES
 
@@ -1926,7 +1830,6 @@ L’État doit tenir compte de ces interventions locales, qu’il doit identifie
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans ces conditions, la Cour formule les recommandations suivantes :
 
@@ -1941,7 +1844,6 @@ Dans ces conditions, la Cour formule les recommandations suivantes :
 \6. développer la coordination de l’action des services déconcentrés de l’État avec celle des collectivités territoriales en mettant en place une gestion déconcentrée d’enveloppes budgétaires d’aides à l’accession à la propriété permettant de compléter les interventions locales.
 
 <!-- p. 75 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Conclusion générale
 
@@ -1961,7 +1863,6 @@ Il paraît en effet nécessaire d’aboutir à l’échéance du PTZ+ actuel, c�
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette démarche devrait passer par des orientations qui sont les conditions de réussite d’un nouveau système d’aides à l’accession : définir des objectifs globaux précis, resserrer les critères de ressources, définir un ciblage zonal privilégié (actions dans les QPV, opérations ANAH, etc.), élaborer des barèmes cohérents ou communs entre les instruments, maximiser l’effet déclencheur, minimiser l’effet inflationniste, simplifier le nombre d’instruments99, stabiliser leur définition, et établir une cohérence avec l’aide à la personne.
 
@@ -1972,7 +1873,6 @@ Cette réforme ne produirait cependant pleinement ses effets que si ces disposit
 [^99]: 99 En ne conservant que deux outils, destinés pour l’un à ouvrir l’accès au crédit bancaire (aide de taux) et pour l’autre à assurer une meilleure solvabilisation des ménages accédants (aide à la personne).
 
 <!-- p. 77 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -1989,19 +1889,16 @@ Cette réforme ne produirait cependant pleinement ses effets que si ces disposit
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : échange de courriers entre le président de l’Assemblée nationale et le Premier président
 
 <!-- p. 79 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 79
 
 <!-- p. 81 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2015,12 +1912,10 @@ IAURIF : Institut d’aménagement et d’urbanisme de la région Île-de-France
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PLUi : plan local d’urbanisme intercommunal PNRQAD : programme national de requalification des quartiers anciens dégradés PSLA : prêt social location- accession PTZ : prêt à taux zéro PTZ : prêt à taux zéro PTZ+ : prêt à taux zéro renforcé, créé en 2011 QPV : quartier de la politique de la ville SCOT : schéma de cohérence territoriale SDRIF : schéma directeur de la région Île-de-France SGFGAS : société de gestion des financements et de la garantie de l’accession sociale à la propriété SGP : Société du Grand Paris SRU : loi relative à la solidarité et au renouvellement urbain STIF : Syndicat des transports d’Île-de-France USH : Union sociale pour l’habitat
 
 <!-- p. 83 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2076,7 +1971,6 @@ Mme Florence Thibault, directrice adjointe direction des statistiques, des étud
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Médiation à la construction de logement en IDF M. Jean Rebuffel, médiateur ;
 
@@ -2101,7 +1995,6 @@ Mairie de Paris Mme Caroline Grandjean, Directrice, Direction du logement et de 
 Saint-Denis : Communauté d’agglomération Plaine Commune M. Benjamin Berthon, responsable du service habitat ; Mme Anne Vauvray, Directrice de la coopérative CAPS ; Lille : Ville de Lille et Métropole européenne de Lille M.Francis Chassard, directeur ADIL ; M. Jean-Noël Verfaillie, président ADIL ;
 
 <!-- p. 85 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2117,12 +2010,10 @@ DREAL des Hauts-de-France M. Vincent Motyka, DREAL ; M. Yann Gourio, DREAL-adjoi
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Mme Chrystel Drouillet, secrétaire de M. Puil et de Mme Demeslay ; M. Pierrick Domain, Directeur de la DDTM 35 ; M. Lionel Bras, Responsable du service Habitat et Urbanisme DDTM 35 ; M.Marc Navez, Directeur de la DREAL ; M. Pascal Leveau, Responsable de la division Logement ; Mme Carole Contamine, Directrice de l’EPF Foncier de Bretagne ; M. Patrice Faure, Secrétaire général de la préfecture 35 ; M. Olivier Bernicot, Chargé de mission SGAR ; M. Yann Godet, responsable habitat et développement sociétal, Communauté de communes Côte d’Émeraude.
 
 <!-- p. 87 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2154,7 +2045,6 @@ En revanche, il a été montré que le statut de propriétaire était source d�
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Résultats des évaluations menées sur les dispositifs d’aide à l’accession
 
@@ -2179,7 +2069,6 @@ Nos estimations semblent plaider en faveur d’un effet positif sur le recours a
 L’effet sur la qualité des biens acquis est positif et significatif pour les zones les plus tendues alors qu’il est négatif en zone B2.
 
 <!-- p. 89 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2201,7 +2090,6 @@ Les aides à l’accession contribuent à soutenir les ménages dans la constitu
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 5 : description détaillée des aides étudiées
 
@@ -2236,7 +2124,6 @@ Les mensualités plafonds ne sont pas déterminées selon les mêmes critères p
 Le "PTZ+" (prêt à taux zéro renforcé) est un prêt complémentaire sans intérêts et sans frais aidé par l’État. Il est accordé, aux personnes, qui souhaitent, pour la première fois, devenir propriétaire de leur résidence principale, sous condition de ressources, de qualité du bien, de coût de l’opération, de composition familiale et de zonage géographique.
 
 <!-- p. 91 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2269,7 +2156,7 @@ Le montant du plafond d’opération pris en compte dans le calcul du PTZ est fo
 Par ailleurs, le montant du PTZ ne peut excéder le montant du ou des autres prêts, d’une durée au moins égale à deux ans, concourant au financement de l’opération.
 
 <!-- tableau id=p091-t516 pages=91 -->
-Par exemple, en 2015, pour l’achat d’un logement neuf, les quotités de PTZ étaient les suivantes :
+- **Titre** : Par exemple, en 2015, pour l’achat d’un logement neuf, les quotités de PTZ étaient les suivantes :
 
 | Zone | Zone A | Zone B1 | Zone B2 | Zone C |
 | --- | --- | --- | --- | --- |
@@ -2286,7 +2173,6 @@ L’accédant rembourse son PTZ sur une durée comprise entre 12 et 25 ans. Plus
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - Prêt principal et apport personnel :
 
@@ -2329,7 +2215,6 @@ Le PAS peut être couplé avec d’autres prêts ou aides. Ainsi, il peut se cum
 - un éco-PTZ sous certaines conditions.
 
 <!-- p. 93 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2350,7 +2235,7 @@ S’il fait jouer son droit d’option pour la propriété, le ménage mobiliser
 L’accédant bénéficie en outre des avantages fiscaux auxquels avait droit l’organisme HLM (TVA réduite et exonération de TFPB pendant 15 ans, pour la durée restant à courir), au titre de l’opération PSLA agréée par l’État.
 
 <!-- tableau id=p093-t499 pages=93 -->
-Les plafonds de ressources pour bénéficier d’un PSLA (au 1er janvier 2016) dépendent de la composition du ménage et de la zone d’habitation.
+- **Titre** : Les plafonds de ressources pour bénéficier d’un PSLA (au 1er janvier 2016) dépendent de la composition du ménage et de la zone d’habitation.
 
 | Ménage composé : | Zone A | Zones B1, B2 et C |
 | --- | --- | --- |
@@ -2363,7 +2248,6 @@ Les plafonds de ressources pour bénéficier d’un PSLA (au 1er janvier 2016) d
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 6 : les aides à l’accession des collectivités territoriales
 
@@ -2376,16 +2260,13 @@ Parfois, ces aides sont soumises à des critères de ressources plus favorables 
 Les aides indirectes, de plus en plus diverses, visent à soutenir la production de logements abordables en minorant les coûts fonciers.
 
 <!-- p. 95 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 95
 
-###### Exemples d’actions locales d’aides à l’accession
-
 <!-- tableau id=p095-t138 pages=95 -->
-Exemples d’actions locales d’aides à l’accession
+- **Titre** : Exemples d’actions locales d’aides à l’accession
 
 |  | Aides directes |  | Actions visant à atténuer |  | Actions menées via | Actions visant à modérer les prix |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2394,13 +2275,12 @@ Exemples d’actions locales d’aides à l’accession
 | › Aides aux accédants - En 1995 : doublement du PTZ État sous réserve de 3 ans de résidence ; - En 2004 : Prêt Paris logement 0 % pour logements anciens aux accédants à la propriété à revenus moyens ; - En 2009 : Prêt parcours résidentiel pour locataires du parc social ; En 2016 : - relèvement des plafonds de ressource du PPL et du PPR ; - limitation du taux d’apport personnel à 10 %. |  | Décote sur les cessions de terrains et minoration des charges foncières - Décotes sur les terrains cédés et minoration des charges foncières pour les opérateurs engagés dans la production de logements à un prix encadré ; - Subvention de 4000€ à 7000€ par logement pour les opérateurs intervenant dans le champ de l’accession sociale ou abordable. |  | Requalification de l’habitat dégradé - Requalification et revitalisation des quartiers d’habitant anciens dégradés ; - Création en 2010 d’une société publique d’aménagement locale (SPLA). - Rachat et réhabilitation par la SPLA de l’habitat insalubre, et rôle social dans le relogement et l’accompagnement des ménages dont le logement est racheté. |  | - Convention qualité encadrant les prix de sortie des logements. - Limitation des copropriétés sociales sécurisées à 55 logements. - plafonnement des prix de vente des logements aidés par secteur. - création d’une coopérative d’accession sociale à la propriété Rennes métropole - Conventionnement avec les promoteurs pour encadrer les prix de production. - Limitation de la TVA à 5,5 % aux opérateurs publics partenaires et agréés par l’État. - Encadrement des prix de sortie. Ville de Lille - Limitation du coût d’achat en faveur des ménages aux ressources inférieures aux plafonds du PLS accession du PTZ. - Servitude sociale de 30 % de logements sociaux ou à accession sociale pour les programmes de construction de plus de 17 logements. - Encadrement des prix de revente par des clauses anti-spéculatives. |
 | › | Rennes métropole |  | Plaine commune |  | Angers Loire métropole |  |
 | › Recours au PSLA - Attribution des logements sur avis d’une commission associant la métropole, les communes et les opérateurs. - Attribution prioritaire aux accédants les plus modestes, utilisation intensive du PSLA. - Aides supplémentaires accordées pour permettre aux ménages de sécuriser leur plan de financement. - Encadrement des prix de revente par des clauses anti-spéculatives imposant aux ménages revendant leur bien de rembourser l’aide publique perçue. |  | Contrat de développement territorial (CDT) et veille foncière - Plan stratégique foncier : identification des fonciers mobilisables et définition du cadre d’intervention des acteurs, dont la filiale de l’EPF Foncière commune. -Conventions de veille foncière couvrant 12 % du territoire. - Mise à disposition d’une offre foncière à prix maitrisé pour les programmes d’accession. |  | Lutte contre la consommation foncière et l’étalement urbain - Organisation intégrée du développement du territoire par le PLUi (habitat, déplacement et urbanisme). - Lutte contre l’étalement urbain : objectif de réduction de 30 % par rapport à 2005-2015 de la consommation foncière 2015 -2027. |  |  |
-<!-- /tableau -->
 
-Source : Collectivités citées (cf. liste des personnes rencontrées).
+- **Source** : Collectivités citées (cf. liste des personnes rencontrées).
+<!-- /tableau -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des aides à l’accession intégrées dans les programmations locales
 
@@ -2421,7 +2301,6 @@ Au total, toutefois, l’action foncière des collectivités reste encore limit�
 [^100]: 100 Enquête AdCF/Espacité, octobre 2014. 101 Loi n° 2014-366 du 24 mars 2014 pour l'accès au logement et un urbanisme rénové.
 
 <!-- p. 97 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2435,25 +2314,22 @@ Le Pass-Foncier102, en vigueur de 2007 à 2011, était conditionné à une aide 
 
 La loi ALUR vise à sécuriser l’investissement public en faveur de l’accession sociale en rendant possible la dissociation du foncier et du bâti, notamment par la création d’organismes fonciers solidaires (OFS). Ces derniers peuvent, d’une part, consentir des droits réels aux opérateurs pour la construction ou la réhabilitation de logements destinés à l’accession, et, d’autre part, céder aux ménages accédants les droits réels relatifs au bien sans leur vendre la propriété foncière. Il est trop tôt pour se prononcer sur l’impact de ces nouveaux dispositifs, encouragés dans leur principe par le ministère du logement, dont l’effet pourrait être limité en raison notamment des moyens financiers importants qui devront être consacrés à leur développement.
 
-###### La dissociation du foncier et du bâti : deux exemples expérimentaux
-
 <!-- tableau id=p097-t430 pages=97 -->
-La dissociation du foncier et du bâti : deux exemples expérimentaux
+- **Titre** : La dissociation du foncier et du bâti : deux exemples expérimentaux
 
 |  | Type de |  | Organismes intervenant | Statut du ménage | Avantage |
 | --- | --- | --- | --- | --- | --- |
 |  | dispositifs |  | dans la mise en œuvre |  |  |
 | › Dissociation du foncier et du bâti |  | L’opérateur ayant contracté le prêt (coopérative HLM, SEM), l’EPF ou l’opérateur qui porte le foncier |  | À l’achat, le ménage est propriétaire du bâti. Il achète le foncier après remboursement du prêt initial pour le bâti | La dissociation permet de différer dans le temps une partie du coût de l’acquisition. Elle a un fort effet solvabilisateur |
 | › Baux réels solidaires |  | L’OFS et les collectivités qui peuvent en être actionnaires ou lui céder des terrains à prix maîtrisés |  | Le ménage est propriétaire du seul bâti | Le bail permet de réduire le coût de l’acquisition en supprimant le coût du foncier. |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 [^102]: 102 Les dispositifs popularisés sous les noms de « maison à 100 000 € » (en 2005) et de « maison à 15 € par jour » (après 2007) sont en partie une préfiguration ou une variante du Pass-foncier. Destinée à permettre à une population aux revenus modestes, surtout composée de locataires de logement sociaux, d'accéder à la propriété, la « maison à 100 000 € » était dotée d’une charte qui prévoyait trois types de montages possibles. La troisième voie consistait à utiliser le Pass-foncier. La DHUP a indiqué qu’elle n’a « pas de réelle connaissance de ces expérimentations aujourd'hui achevées ». La « maison à 100 000 € » a concerné très peu de communes en Île-de-France, essentiellement en Seine-et-Marne (Montereau) et en Seine-Saint-Denis (Epinay-sur-Seine).
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le recours à l’urbanisme négocié
 
@@ -2472,7 +2348,6 @@ Cette action foncière est complétée par un dispositif de soutien aux ménages
 Les responsables locaux rencontrés lors de l‘enquête de la Cour estiment que cette politique a eu sur le long terme un effet déflationniste sur le marché immobilier métropolitain.
 
 <!-- p. 99 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2488,10 +2363,8 @@ L’expansion continue du marché de l’accession depuis les années 2000, sous
 
 Malgré le renforcement progressif du PTZ au bénéfice des catégories plus modestes, de 2011 à 2015, l’effet déclencheur des aides à l’accession a été limité. L’augmentation des prix a entraîné, même avec une quotité de PTZ élevée, une exclusion des ménages les plus modestes, tandis qu’un montant d’aide plus réduit pour les autres ménages a renforcé les effets d’aubaine.
 
-###### PTZ émis en 2014 en Île-de-France
-
 <!-- tableau id=p099-t386 pages=99 -->
-PTZ émis en 2014 en Île-de-France
+- **Titre** : PTZ émis en 2014 en Île-de-France
 
 |  | Département | Nombre de prêts émis |
 | --- | --- | --- |
@@ -2504,9 +2377,9 @@ PTZ émis en 2014 en Île-de-France
 |  | Essonne | 1 932 |
 | Val-d’Oise |  | 1 444 |
 |  | TOTAL | 11 554 |
-<!-- /tableau -->
 
-Source : ANIL, SGFGAS.
+- **Source** : ANIL, SGFGAS.
+<!-- /tableau -->
 
 Dans ces conditions, il est permis de s'interroger sur l’intérêt d’une nouvelle augmentation dans cette région103 des aides à l’accession pour les ménages les plus modestes, dont les taux d’effort sont déjà très importants, alors que cette évolution risquerait d’accroître le caractère inflationniste de ces aides.
 
@@ -2514,7 +2387,6 @@ Dans ces conditions, il est permis de s'interroger sur l’intérêt d’une nou
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une accession qui s’oriente davantage vers le collectif
 
@@ -2543,7 +2415,6 @@ Alors que les difficultés particulières liées à la construction de l’inter
 En premier lieu, le conseil régional a élaboré le schéma directeur de la région Île-de-France (SDRIF), document d’urbanisme dont la version 2014-2030 a conduit à un important mouvement de mise en compatibilité des SCOTS ou des PLU, notamment pour prendre en compte les objectifs du Grenelle de l’environnement et de la loi ALUR.
 
 <!-- p. 101 -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2557,7 +2428,6 @@ Enfin, la loi MAPTAM de 2014 a créé la Métropole du Grand Paris (MGP), EPCI �
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Les aides de l’État à l'accession à la propriété - novembre 2016 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 8 : l’aide allemande au développement urbain
 

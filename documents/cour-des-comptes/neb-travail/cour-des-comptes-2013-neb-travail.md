@@ -190,10 +190,8 @@ En revanche, la « garantie jeunes », expérimentée à partir du 1er octobre  
 
 Les crédits non consommés s'élèvent à 281 M€ en AE (dont 27 %  au titre du programme 102, 32 % au titre du programme 103, 15 % au titre du programme 111, et 26 % au titre du programme 155). En CP, ils s’élèvent à 273 M€ (dont 15 % pour le programme 102 et 64% pour le programme 103). Ces montants sont équivalents à 2012 (278 M€ en AE et 274 M€ en CP). Le taux de consommation des crédits progresse légèrement pour les AE (97,8% contre 97,5 % en 2011) et stagne pour les CP (97,4 % en 2013 comme  en 2012).
 
-##### Aperçu général de l’exécution des crédits
-
 <!-- tableau id=p010-t352 pages=10 -->
-Aperçu général de l’exécution des crédits
+- **Titre** : Aperçu général de l’exécution des crédits
 
 | Mission/programmes | Autorisations d’engagement (AE) en M€ › LFI | Autorisations d’engagement (AE) en M€ › Crédits disponibles* | Autorisations d’engagement (AE) en M€ › Crédits consommés |
 | --- | --- | --- | --- |
@@ -203,7 +201,7 @@ Aperçu général de l’exécution des crédits
 | P 155 | 819,96 | 842,02 | 767,91 |
 | Mission Travail et emploi | 12 422,81 | 12 771,26 | 12 494,60 |
 
-* crédits disponibles = lois de finances et décret d’avances + solde des mouvements de toute nature + fonds de concours et attribution de produits Sources : DGEFP / DFAS / Chorus
+- **Note** : * crédits disponibles = lois de finances et décret d’avances + solde des mouvements de toute nature + fonds de concours et attribution de produits Sources : DGEFP / DFAS / Chorus
 <!-- /tableau -->
 
 <!-- tableau id=p010-t524 pages=10 -->
@@ -215,7 +213,7 @@ Aperçu général de l’exécution des crédits
 | P 155 | 782,67 | 813,38 | 778,45 |
 | Mission Travail et emploi | 10 316,12 | 10 795,55 | 10 527,00 |
 
-* crédits disponibles = LF et décret d’avances + solde des mouvements + fonds de concours et attribution de produits     Sources : DGEFP / DFAS / Chorus
+- **Note** : * crédits disponibles = LF et décret d’avances + solde des mouvements + fonds de concours et attribution de produits Sources : DGEFP / DFAS / Chorus
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -225,10 +223,8 @@ Les crédits non consommés dépassent les ouvertures de crédits en décret d'a
 
 #### 2 - Evolution des dépenses : la progression en AE en 2013
 
-##### Evolution des dépenses sur la période 2011-2013
-
 <!-- tableau id=p011-t264 pages=11 -->
-Evolution des dépenses sur la période 2011-2013
+- **Titre** : Evolution des dépenses sur la période 2011-2013
 
 | En M€ | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -237,9 +233,9 @@ Evolution des dépenses sur la période 2011-2013
 | P 111 | 115 | 67 | 68 | 87 | 37 | 66 |
 | P 155 | 838 | 748 | 747 | 762 | 768 | 778 |
 | Mission | 12 285 | 11 746 | 10 631 | 10 344 | 12 494 | 10 527 |
-<!-- /tableau -->
 
-Source : INDIA, puis Chorus, CBCM / RAP 2011
+- **Source** : INDIA, puis Chorus, CBCM / RAP 2011
+<!-- /tableau -->
 
 Entre 2012 et 2013, on observe une remontée de la dépense en AE, due aux augmentations opérées sur le programme le plus lourd (+ 44 % sur le programme 102 en LFI). Sur l’ensemble de la mission, sauf pour le programme 111, les AE progressent : elles sont passées de 10,63 Md€ à 12,49 Md€ (+ 15 %). En revanche, la dépense en CP a diminué de 10 % entre 2011 et 2013.
 
@@ -254,10 +250,8 @@ La LFI 2013 marque une priorité en faveur de l’augmentation des aides à l’
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-##### Crédits inscrits en LFI au titre des programmes 102 et 103
-
 <!-- tableau id=p012-t191 pages=12 -->
-Crédits inscrits en LFI au titre des programmes 102 et 103
+- **Titre** : Crédits inscrits en LFI au titre des programmes 102 et 103
 
 |  | LFI 2012 › AE | LFI 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -300,7 +294,7 @@ le CAS « participation financière de l’État ». Il a souligné  également 
 #### 1 - Une mise en réserve de crédits conforme aux instructions
 
 <!-- tableau id=p014-t316 pages=14 -->
-Crédits mis en réserve en 2013 (y compris le surgel)
+- **Titre** : Crédits mis en réserve en 2013 (y compris le surgel)
 
 | Prog | Type de réserve | AE | CP |
 | --- | --- | --- | --- |
@@ -321,15 +315,15 @@ Crédits mis en réserve en 2013 (y compris le surgel)
 <!-- /tableau -->
 
 <!-- tableau id=p014-t545 pages=14 -->
-source : DGEFP et DAFS(aperçu général de l’exécution) et Chorus (gel)
+- **Titre** : source : DGEFP et DAFS(aperçu général de l’exécution) et Chorus (gel)
 
 | En M€ | AE › LFI | AE › réserve | AE › % | CP › LFI | CP › réserve | CP › % |
 | --- | --- | --- | --- | --- | --- | --- |
 | P 102 | 7 822,68 | 418,50 | 5,3 | 5 715,6 | 292,07 | 5,1 |
 | P 103 | 3 721,60 | 246,87 | 6,6 | 3 739,04 | 247,92 | 6,6 |
-<!-- /tableau -->
 
-source : DGEFP et DAFS(aperçu général de l’exécution) et Chorus (gel)
+- **Source** : DGEFP et DAFS(aperçu général de l’exécution) et Chorus (gel)
+<!-- /tableau -->
 
 Une réserve de droit commun de 6 % a été appliquée sur les quatre programmes, conformément à la circulaire du ministère du budget du 29 novembre 2012 relative à la mise en œuvre des mesures visant à assurer le respect en gestion du plafond de dépense global de la loi de finances initiale pour 2013. Sur les programmes 102 et 103, cette  réserve a été appliquée de façon homogène sur l’ensemble des lignes budgétaires.
 
@@ -418,10 +412,8 @@ Le plafond d’emplois de la mission est fixé en LFI à 10 072 en 2013 (contre 
 
 Les économies enregistrées sur les emplois de la mission sont réelles en 2013 comme en 2012, mais il faut compter avec le transfert des personnels entrants (+314 ETPT dont +262 pour la DGEFP). Elles pèsent néanmoins peu en comparaison des variations touchant le plafond d’ETP de Pôle emploi qui a obtenu 2 000 embauches en CDI supplémentaires pour faire face à la hausse continue du chômage.
 
-##### Respect du plafond d’emplois
-
 <!-- tableau id=p019-t306 pages=19 -->
-Respect du plafond d’emplois
+- **Titre** : Respect du plafond d’emplois
 
 | Plafond d’emplois LFI 2012 | Exécution 2012 | Plafond d’emplois LFI 2013 | Exécution 2013 | Evolution 2013/2012 |
 | --- | --- | --- | --- | --- |
@@ -441,10 +433,8 @@ Au total, entre 2010 et 2013, le plafond d’emplois de la mission Travail et em
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-##### Evolution du plafond d’emplois de la mission
-
 <!-- tableau id=p020-t201 pages=20 -->
-Evolution du plafond d’emplois de la mission
+- **Titre** : Evolution du plafond d’emplois de la mission
 
 | LFI 2010 | LFI 2011 | LFI 2012 | LFI 2013 | LFI 2014 |
 | --- | --- | --- | --- | --- |
@@ -524,7 +514,7 @@ Les dépenses d'intervention, d'un montant d’environ 8 Md€ en CP en  LFI 201
 - dépenses dites discrétionnaires (3,15 Md€ en CP) : principalement financement des contrats aidés, mais aussi des maisons de l'emploi, par exemple.
 
 <!-- tableau id=p022-t275 pages=22 -->
-Après une forte diminution des dépenses d'intervention entre 2010 et 2012, de l’ordre de 30 %, malgré la dégradation du contexte économique, une remontée a été amorcée en 2013 (+ 2%).
+- **Titre** : Après une forte diminution des dépenses d'intervention entre 2010 et 2012, de l’ordre de 30 %, malgré la dégradation du contexte économique, une remontée a été amorcée en 2013 (+ 2%).
 
 | Dépenses d'intervention | 2009 › CP | 2010 › CP | 2011 › CP | 2012 › CP | 2013 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -535,9 +525,9 @@ Après une forte diminution des dépenses d'intervention entre 2010 et 2012, de 
 | P 102 |  | 21,8% | -19,1% | -12,2% | 2,3% |
 | P 103 |  | -11,3% | -21,6% | -18,2% | -2,0% |
 | TOTAL |  | 2,6% | -20,3% | -15,2% | 0,2% |
-<!-- /tableau -->
 
-Sources : RAP 2009, 2010, 2011, 2012 - Chorus pour l'exécution 2013
+- **Source** : RAP 2009, 2010, 2011, 2012 - Chorus pour l'exécution 2013
+<!-- /tableau -->
 
 L’évolution des dépenses d’intervention sur les programmes 102 et 103 montre l’effet du Plan de relance en 2009 et 2010. Les dépenses d’intervention (en CP) ont augmenté en 2010 sous l’effet du déploiement de mesures nouvelles (recours renforcé aux contrats aidés, plan jeunes, effort supplémentaire en faveur des dispositifs de reclassement et pour l’activité partielle). Hors cette situation exceptionnelle, et après règlement en 2011 des restes à payer liés à ce plan et aux transferts correspondants dont ont bénéficié les programmes 102 et 103, ceux-ci sont revenus à un niveau d’exécution en intervention de l’ordre de 8 Md€.
 
@@ -584,9 +574,9 @@ En ce qui concerne les dépenses fiscales rattachées au programme 103, elles n�
 | › Exonération de la participation des employeurs au financement des titres-restaurant | 300 |
 | › Réduction d'impôt au titre des cotisations versées aux organisations syndicales représentatives des salariés | 148 |
 | › Exonération partielle de la prise en charge par l'employeur des frais de transport entre le domicile et le lieu de travail | 100 |
-<!-- /tableau -->
 
-Source : programme annuel de performance de la mission Travail et emploi pour 2013
+- **Source** : programme annuel de performance de la mission Travail et emploi pour 2013
+<!-- /tableau -->
 
 La DLF  a annoncé l’an passé différentes mesures pour améliorer le pilotage des dépenses fiscales. D’une part, la loi de programmation des finances publiques pour les années 2012 à 2017 a tracé une trajectoire en recettes et en dépenses qui « nécessite une maîtrise accrue des dépenses fiscales », dont le montant total doit être stabilisé en valeur absolue.
 
@@ -633,10 +623,8 @@ Les opérateurs des programmes 155 et 111 ont appliqué ces dispositions. De 201
 
 Les opérateurs rattachés aux programmes 102 et 103 se sont également vu appliquer les objectifs de maîtrise des dépenses publiques figurant dans le budget triennal 2011-2013.
 
-##### Evolution des crédits inscrits en LFI au titre des opérateurs rattachés aux programmes 102 et 103
-
 <!-- tableau id=p027-t324 pages=27 -->
-Evolution des crédits inscrits en LFI au titre des opérateurs rattachés aux programmes 102 et 103
+- **Titre** : Evolution des crédits inscrits en LFI au titre des opérateurs rattachés aux programmes 102 et 103
 
 | En M€ | LFI 2011 | LFI 2012 | Evolution 2012/2011 | LFI 2013 | Evolution 2013/2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -646,9 +634,9 @@ Evolution des crédits inscrits en LFI au titre des opérateurs rattachés aux p
 | Pôle emploi | 1 360,0 | 1 360,0 | 0 % | 1 467,0 | \+8 % |
 | Fonds de solidarité | 1 515,9 | 1 146,3 | - 24 % | 834,2 | - 27 % |
 | Total | 2 971,6 | 2 600,5 | -29% | 2 395,1 | -6,4% |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 S'agissant de Pôle emploi, le montant de la subvention pour charges de service public est fixé par la convention tripartite Etat-Unedic-Pôle emploi (sous réserve de l'ouverture des crédits correspondants en LFI, ce qui est le cas), soit 1 467 Md€ en 2013 (augmentation de 107 M€ liée aux 2 000 emplois  supplémentaires, ce qui portera le nombre d’ETP à 47 422).
 
@@ -688,10 +676,8 @@ De manière générale, il est nécessaire de mieux expliquer dans les projets d
 
 La mission Travail et emploi est très sensible à la conjoncture économique. L’année 2013 a également été marquée par la loi du 1er mars  et la mise en place des contrats de génération, ainsi que la poursuite de la dégradation du marché de l’emploi. Les objectifs de fin d’année en termes d’inflexion de la courbe du chômage n’ont pas pu être tenus.
 
-##### Ecart par rapport au budget triennal sur les programmes 102 et 103
-
 <!-- tableau id=p029-t516 pages=29 -->
-Ecart par rapport au budget triennal sur les programmes 102 et 103
+- **Titre** : Ecart par rapport au budget triennal sur les programmes 102 et 103
 
 | P 102 – en M€ | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -720,9 +706,9 @@ Ecart par rapport au budget triennal sur les programmes 102 et 103
 | Ecart | 69 | 67 | 4 332 | 2 425 |  |  |
 | Dépenses exéc. | 9 817 | 9 495 | 12 494 | 10 527 |  |  |
 | Ecart | 616 | 292 | 4 056 | 2 152 |  |  |
-<!-- /tableau -->
 
-Source : DFAS – Chorus
+- **Source** : DFAS – Chorus
+<!-- /tableau -->
 
 La LFI 2013 s’est écartée de la trajectoire prévue au titre de l’exercice 2013 par le budget triennal 2011-2013. Les écarts avec la loi de programmation des finances publiques (LPFP)  s’élèvent à 740,4 M€ en AE et CP sur l’année 2013. La DGEFP explique que les écarts entre l’annuité 2013 de la LPFP 2013-2015 et la LFI 2013 sont dus à la prise en compte d’amendements parlementaires visant à doter de manière complémentaire des dispositifs émargeant sur le programme 102 (IAE, FIPJ) et gagés sur des dispositifs du programme 103 (ATPE). L’écart entre la budgétisation (que la référence soit le budget triennal ou la LFI) et l’exécution s’explique par différentes causes :
 

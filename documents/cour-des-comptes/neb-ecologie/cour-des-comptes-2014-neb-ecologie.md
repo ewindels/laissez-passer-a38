@@ -66,7 +66,7 @@ errata: []
 <!-- p. 3 -->
 
 <!-- tableau id=p003-t181 pages=3 -->
-MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 3
+- **Titre** : MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 3
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -326,10 +326,8 @@ Pour deux programmes, le programme 113 – Paysages, eau et biodiversité et le 
 
 ###### Taux d’annulation de crédits pour les programmes 113 et 181
 
-###### (2012-2014)
-
 <!-- tableau id=p015-t431 pages=15 -->
-(2012-2014)
+- **Titre** : (2012-2014)
 
 | En M€ A périmètre courant | + | 2012 › P 113 HT2 | 2012 › P 181 HT2 | 2013 › P 113 HT2 | 2013 › P 181 HT2 | 2014 › P 113 HT2 | 2014 › P 181 HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,9 +339,9 @@ Pour deux programmes, le programme 113 – Paysages, eau et biodiversité et le 
 | › | CP | -17,24 | -44,51 | -34,84 | -45,96 | -38,38 | -30,80 |
 | ›› Taux d'annulation (en % de LFI) | AE | -4,80% | -34,97% | -12,51% | -34,91% | -13,88% | -23,50% |
 | › | CP | -5,05% | -16,70% | -12,54% | -18,80% | -13,90% | -14,77% |
-<!-- /tableau -->
 
-Source : Chorus, calculs Cour des comptes.
+- **Source** : Chorus, calculs Cour des comptes.
+<!-- /tableau -->
 
 S’agissant du programme 113, les annulations approchent 14 % des crédits initiaux en AE et CP. Le ministère a fait porter les annulations sur la mise en œuvre de la trame verte et bleue (- 8 M€), sur la préservation de la biodiversité (- 5,72 M€), sur les actions Natura 2000 (- 4,5 M€) et sur la protection du littoral (- 3,16 M€). Il considère que ces annulations répondent à une sous-consommation structurelle de ces dispositifs, liée à la difficulté de mobiliser des maîtres d’ouvrage sur des projets dont le financement de l’État n’est pas acquis et d’un effet de stop-and-go.
 
@@ -494,10 +492,8 @@ Le recyclage de crédits du PIA 1 destinés à compenser les annulations abondan
 
 Les arbitrages gouvernementaux dans le cadre de la préparation de la loi de finances pour 2014 ont abouti à une réduction de 187,9 M€ en CP par rapport à l’annuité 2014 de la LPFP7.
 
-###### Comparaison LPFP 2014 – LFI 2014 – exécution 2014
-
 <!-- tableau id=p024-t311 pages=24 -->
-Comparaison LPFP 2014 – LFI 2014 – exécution 2014
+- **Titre** : Comparaison LPFP 2014 – LFI 2014 – exécution 2014
 
 | CP en M€ | Annuité 2014 de la LPFP | LFI 2014 | Ecart LFI-LPFP | Exécution (à périmètre constant) | Exécution (à périmètre courant) | Ecart exécution (courante) - LPFP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -510,9 +506,9 @@ Comparaison LPFP 2014 – LFI 2014 – exécution 2014
 | P 174 | 648,4 | 595,8 | -52,6 | nc | 546,6 | -101,8 |
 | P 217 | 1 846,4 | 1 865,5 | 19,1 | nc | 2 582,0 | 735,6 |
 | Mission EDMD | 7 294,4 | 7 106,5 | -187,9 | nc | 9 141,5 | 1 847,1 |
-<!-- /tableau -->
 
-Source : ministère, Cour des comptes. Les données relatives aux crédits de titre 2 des programmes 181 et 217 sont hors contribution au CAS Pensions.
+- **Source** : ministère, Cour des comptes. Les données relatives aux crédits de titre 2 des programmes 181 et 217 sont hors contribution au CAS Pensions.
+<!-- /tableau -->
 
 À structure courante, l’exécution excède de 1,85 Md€ l’annuité 2014 de la LPFP. Le ministère n’a pas été en mesure de fournir une exécution 2014 retraitée au périmètre de l’annuité 2014 de la LPFP.
 
@@ -613,10 +609,8 @@ La consommation s’élève à 46 732 ETPT, soit une sous-exécution du plafond 
 
 Une partie de cette sous-consommation est toutefois optique. En effet, le PAE 2014 de la mission n’a pas été diminué des 271 ETPT transférés aux collectivités en 2013 dans le cadre des mesures de décentralisation.
 
-###### Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
-
 <!-- tableau id=p029-t375 pages=29 -->
-Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
+- **Titre** : Évolution de la marge sous plafond (au périmètre EDMD et ETLV)
 
 | En ETPT | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -625,9 +619,9 @@ Une partie de cette sous-consommation est toutefois optique. En effet, le PAE 20
 | Correction technique 2014 |  |  | -271 |
 | Exécution plafond d'emploi | 58 813 | 51 536 | 46 732 |
 | Marge sous plafond | -736 | -838 | -935 |
-<!-- /tableau -->
 
-Source : MEDDE, Chorus pour l’année 2014
+- **Source** : MEDDE, Chorus pour l’année 2014
+<!-- /tableau -->
 
 Les nécessités de la gestion de l’évolution des services et des organisations, invoquées par le ministère pour justifier l’existence d’une marge sous plafond, n’expliquent pas son évolution. La progression observée depuis deux exercices pourrait conduire  à s’interroger  sur une correction technique du plafond d’emploi.
 
@@ -704,10 +698,8 @@ Réseau ferré de France (RFF) perçoit des subventions du programme 203 pour co
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Évolution des concours à RFF entre 2011 et 2014
-
 <!-- tableau id=p034-t194 pages=34 -->
-Évolution des concours à RFF entre 2011 et 2014
+- **Titre** : Évolution des concours à RFF entre 2011 et 2014
 
 | Évolution concours à RFF 2011-2014 | 2011 › AE=CP | 2012 › AE=CP | 2013 › AE=CP | 2014 › AE=CP |
 | --- | --- | --- | --- | --- |
@@ -723,9 +715,9 @@ Réseau ferré de France (RFF) perçoit des subventions du programme 203 pour co
 | 576,43 |  |  |  |  |
 | › Subvention opérateurs fret |  | 257,14 | 137,12 | 0,00 |
 | % exécution/LFI | 94,20% | 92,02% | 88,56% | 89,78% |
-<!-- /tableau -->
 
-Sources : LFI, CHORUS et MEDDE.
+- **Source** : LFI, CHORUS et MEDDE.
+<!-- /tableau -->
 
 Le soutien au transport combiné ferroviaire fait l’objet, depuis 2011, de reports de crédits en AE au titre des autoroutes ferroviaires (alpine et atlantique), dont les projets ont pris du retard. Cette année, sur les 173 M€ reportés de 2013 en 2014, seuls 4,7 M€ ont été engagés, et le report des 168 M€ restants demandés. Le dispositif transitoire de l’autoroute ferroviaire alpine, toujours en attente d’une validation par la commission européenne, fait l’objet d’avenants annuels récurrents de reconduction sans mise en concurrence depuis 200321. Les dépenses de compensation aux tarifs sociaux de la SNCF continuent de baisser, à hauteur de 30 % soit une dépense de 27,9 M€, sans qu’il ne soit possible de déterminer si cette baisse est corrélée à l’incidence même de ces tarifs.
 
@@ -751,19 +743,17 @@ Sur le programme 113, les dépenses de titre 6 sont constituées uniquement de d
 
 Sur le programme 181, l’évolution des dépenses d’intervention est notamment marquée par la mise en place des plans de prévention des risques technologiques (PPRT).
 
-###### Programmation et exécution des dépenses pour les PPRT
-
 <!-- tableau id=p036-t237 pages=36 -->
-Programmation et exécution des dépenses pour les PPRT
+- **Titre** : Programmation et exécution des dépenses pour les PPRT
 
 | Evolution PPRT 2010-2014 | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI (en M€) | 56 | 12 | 91,3 | 22,4 | 128,7 | 23,7 | 123,6 | 34,02 | 180 | 41,5 |
 | Exécution (en M€) | 41,1 | 0,01 | 35,64 | 5,8 | 1,75 | 13,73 | 10,33 | 14,43 | 41,5 | 9,9 |
 | % exécution/LFI | 73,40% | 0,08% | 39% | 25,90% | 1,40% | 57,90% | 8,36% | 42,42% | 23,06% | 23,86% |
-<!-- /tableau -->
 
-Sources : LFI, CHORUS et MEDDE.
+- **Source** : LFI, CHORUS et MEDDE.
+<!-- /tableau -->
 
 En 2014, les dépenses relatives aux PPRT progressent fortement en AE (+302 %) et reculent plus nettement en CP (- 31,4 %). Cette évolution confirme l’avancée, quoique modérée, de la mise en œuvre des dispositions relatives aux PPRT comportant des mesures foncières (environ 50 % des 420 PPRT), votées en LFI 2012. Pour autant, la programmation initiale de ces crédits demeure excessive.
 
@@ -920,9 +910,9 @@ Il s’agit, pour une très grande majorité, de titulaires de contrats aidés e
 | Transferts (T 6) | 1,459 | 1,195 | 1,131 |
 | Taxes affectées | 3,646 | 3,696 | 3,787 |
 | Total | 5,793 | 5,738 | 5,975 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MEDDE a) Les transferts aux opérateurs
+- **Source** : Cour des comptes, d’après MEDDE a) Les transferts aux opérateurs
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION ECOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 45 -->
@@ -1030,10 +1020,8 @@ Les ressources totales de l’AFITF constatées en 2014 sont en progression de 1
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Ressources de l’AFITF (2012-2014)
-
 <!-- tableau id=p050-t194 pages=50 -->
-Ressources de l’AFITF (2012-2014)
+- **Titre** : Ressources de l’AFITF (2012-2014)
 
 | En M€ | 2012 | 2013 | BP 2014 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -1044,16 +1032,14 @@ Ressources de l’AFITF (2012-2014)
 | Subvention budgétaire (P203) | 900,00 | 559,81 | 655,90 | 655,99 |
 | Autres produits | 1,53 | 0,02 | 0,00 | 0,00 |
 | Total | 1 907,08 | 1 568,24 | 1 730,90 | 1 742,80 |
-<!-- /tableau -->
 
-Source : ministère, AFITF, Cour des comptes
+- **Source** : ministère, AFITF, Cour des comptes
+<!-- /tableau -->
 
 Cependant, l’augmentation de ces ressources, qui a permis d’assurer les échéances de paiements 2014 sur engagements antérieurs, n’a été assurée qu’au prix du versement d’une subvention d’équilibre du programme 203 au-delà de ce qui était prévu en LFI (334 M€).
 
-###### Compte de résultat simplifié de l’AFITF (2012-2014)
-
 <!-- tableau id=p050-t370 pages=50 -->
-Compte de résultat simplifié de l’AFITF (2012-2014)
+- **Titre** : Compte de résultat simplifié de l’AFITF (2012-2014)
 
 | En M€ | 2012 | 2013 | BP 2014 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -1063,9 +1049,9 @@ Compte de résultat simplifié de l’AFITF (2012-2014)
 | - dont recettes fiscales et autres recettes | 1 005,54 | 1 008,42 | 1 075,00 | 1 086,81 |
 | - dont subvention budgétaire | 900,00 | 559,81 | 655,90 | 655,99 |
 | Prélèvement (-) / Apport (+) au fonds de roulement | 33,56 | -360,72 | -82,62 | -19,19 |
-<!-- /tableau -->
 
-Source : ministère, AFITF, CBCM, Cour des comptes.
+- **Source** : ministère, AFITF, CBCM, Cour des comptes.
+<!-- /tableau -->
 
 b) Un niveau d’engagements très faible
 
@@ -1358,9 +1344,9 @@ En fin de gestion 2014, les restes à payer atteignent 5,92 Md€, dont 4,58 Md�
 | LFI 2014 (HT2) | 276,03 | 96,96 | 595,79 | 208,55 | 3 662,67 | 192,61 | 534,96 |
 | Restes à payer | 95,05 | 0,05 | 18,65 | 195,44 | 4 578,28 | 107,20 | 926,58 |
 | Rapport RàP / LFI | 34% | 0% | 3% | 94% | 125% | 56% | 173% |
-<!-- /tableau -->
 
-Source : Chorus.
+- **Source** : Chorus.
+<!-- /tableau -->
 
 Ce fort volume de restes à payer s’explique par la nature pluriannuelle des opérations conduites par les programmes de la mission, en particulier d’investissements, voire d’interventions.
 

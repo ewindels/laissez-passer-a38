@@ -109,10 +109,8 @@ errata: []
 
 ## Synthèse
 
-###### Tableau n° 1 : les chiffres clés de la mission au 31 décembre 2022 (en M€)
-
 <!-- tableau id=p005-t227 pages=5 -->
-Tableau n° 1 : les chiffres clés de la mission au 31 décembre 2022 (en M€)
+- **Titre** : Tableau n° 1 : les chiffres clés de la mission au 31 décembre 2022 (en M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -122,9 +120,9 @@ Tableau n° 1 : les chiffres clés de la mission au 31 décembre 2022 (en M€)
 | Crédits de paiement ouverts en LFI depuis 2017 | 1 398 | 2 786 | 3 427 | 5 578 | 1 979 | 15 168 |
 | Crédits de paiement exécutés depuis 2017* | 1 085 | 2 872 | 3 523 | 5 488 | 1 921 | 14 888 |
 | Décaissements au 31/09/2022 | 999 | 1 404 | 1 036 | 430 | 460 | 4 329 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après chorus et le relevé du troisième trimestre 2022 *Durant les exercices 2017-2021, il y a eu des redéploiements et des transferts d’autorisations d’engagement (AE) et de crédits de paiement (CP) en gestion et en lois de finances rectificative expliquant que les AE et CP exécutés peuvent être supérieurs aux crédits votés.
+- **Source** : Cour des comptes d’après chorus et le relevé du troisième trimestre 2022 *Durant les exercices 2017-2021, il y a eu des redéploiements et des transferts d’autorisations d’engagement (AE) et de crédits de paiement (CP) en gestion et en lois de finances rectificative expliquant que les AE et CP exécutés peuvent être supérieurs aux crédits votés.
+<!-- /tableau -->
 
 ##### Une mission nouvellement nommée Investir pour la France de 2030 au périmètre élargi reposant sur la doctrine d’investissement et les programmes existants
 
@@ -428,10 +426,8 @@ La programmation avant l’adoption de l’amendement n° II – 2389 relatif au
 
 L’amendement n° 926 présenté par le Gouvernement a, en nouvelle lecture après la commission mixte paritaire, réduit de 1,70 M€ la demande initiale de crédits afin d’abonder le programme 129 - Coordination du travail gouvernemental, au bénéfice notamment du renforcement des moyens du SGPI et de la mise en place de l’agence pour l’innovation en santé (AIS). Cette diminution a porté sur le programme 424.
 
-###### Tableau n° 2 : évolution des demandes d’ouvertures de CP entre PLF 2022 et LFI 2022 (en M€)
-
 <!-- tableau id=p023-t505 pages=23 -->
-Tableau n° 2 : évolution des demandes d’ouvertures de CP entre PLF 2022 et LFI 2022 (en M€)
+- **Titre** : Tableau n° 2 : évolution des demandes d’ouvertures de CP entre PLF 2022 et LFI 2022 (en M€)
 
 | Programmes | PLF 2022 | Amendement France 2030 | LFI 2022 | Écart |
 | --- | --- | --- | --- | --- |
@@ -441,9 +437,9 @@ Tableau n° 2 : évolution des demandes d’ouvertures de CP entre PLF 2022 et L
 | 424 – Financement des investissements stratégiques | 1 500,00 | 2 580,00 | 4 078,30 | 2 578,30 * |
 | 425 – Financement structurel des écosystèmes d'innovation | 495,82 | 920,00 | 1 415,82 | 920,00 |
 | Total mission | 3 505,32 | 3 500,00 | 7 003,62 | 3 498,30 |
-<!-- /tableau -->
 
-Source : PLF, amendement France 2030 et LFI 2022-*La différence d’1,7 M€ est liée à l’amendement n° 926
+- **Source** : PLF, amendement France 2030 et LFI 2022-*La différence d’1,7 M€ est liée à l’amendement n° 926
+<!-- /tableau -->
 
 [^23]: 23 Les crédits des aides à l’innovation du programme 172 relatifs au concours « i-Lab » ont été transférés en cours de gestion au P 425 en 2021 (cf. décret n° 2021-1509 du 19 novembre 2021).
 
@@ -485,10 +481,8 @@ Participations financières de l’État (CAS PFE) (titre 3) ;
 
 De manière largement majoritaire, les investissements d’avenir prennent la forme de subventions et de dotations décennales versées aux porteurs de projets (81,10 % des AE ouvertes depuis 2017). Les prises de participation sont le deuxième mode de financement le plus utilisé et représentent 17,33 % des crédits d’AE ouverts depuis 2017. Seul le PIA 3 a eu recours à des crédits d’AE de type « prêts et avances remboursables », qui sont largement minoritaires (1,57 % de l’ensemble des crédits ouverts depuis 2017). Tous ces types de financement peuvent générer des retours financiers pour l’État (cf. partie 3.3.1).
 
-###### Tableau n° 3 : répartition par titre des modes de financement des crédits en AE ouverts par les différents plans d’investissement rattachés à la mission (en M€ et %)
-
 <!-- tableau id=p025-t280 pages=25 -->
-Tableau n° 3 : répartition par titre des modes de financement des crédits en AE ouverts par les différents plans d’investissement rattachés à la mission (en M€ et %)
+- **Titre** : Tableau n° 3 : répartition par titre des modes de financement des crédits en AE ouverts par les différents plans d’investissement rattachés à la mission (en M€ et %)
 
 | PIA | Année d’ouverture des AE | Subventions et dotations décennales (titre 6) | Prêts et avances remboursables (titre 7) | Prises de participation (titre 3) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -501,9 +495,9 @@ Tableau n° 3 : répartition par titre des modes de financement des crédits en 
 | France 2030 | 2022 | 88,24 % | 0,00 % | 11,76 % | 100,00 % |
 | + |  | 49 121,80 | 950,00 | 10 500,00 | 60 571,80 |
 | Total mission au 31/12/2022 |  | 81,10 % | 1,57 % | 17,33 % | 100,00 % |
-<!-- /tableau -->
 
-Source : Programmes annuels de performance de la mission Investir pour la France de 2030 et SGPI
+- **Source** : Programmes annuels de performance de la mission Investir pour la France de 2030 et SGPI
+<!-- /tableau -->
 
 Pour 2022, ont été ouvertes :
 
@@ -511,10 +505,8 @@ Pour 2022, ont été ouvertes :
 
 - au titre de France 2030, 34,01 Md€ d’AE, dont 30,01 Md€ sur titre 6 (subventions exclusivement), et 4,00 Md€ d’AE au titre 3 (prises de participation).
 
-###### Tableau n° 4 : répartition de l’enveloppe des fonds propres (en AE et en Md€)
-
 <!-- tableau id=p025-t589 pages=25 -->
-Tableau n° 4 : répartition de l’enveloppe des fonds propres (en AE et en Md€)
+- **Titre** : Tableau n° 4 : répartition de l’enveloppe des fonds propres (en AE et en Md€)
 
 | Programme | Action | Objet | Répartition |
 | --- | --- | --- | --- |
@@ -522,9 +514,9 @@ Tableau n° 4 : répartition de l’enveloppe des fonds propres (en AE et en Md�
 | 424 | 05 | Métaux critiques durables | 0,50 |
 | 425 | 03 | Accélérer les implantations de start-ups industrielles | 1,00 |
 | 425 | 03 | Accélérer la croissance des start-ups | 2,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du SGPI
+- **Source** : Cour des comptes, d’après les données du SGPI
+<!-- /tableau -->
 
 [^29]: 29 Elles constituent une aide financière à un projet devant être remboursée en cas de succès de celui-ci.
 
@@ -572,10 +564,8 @@ Les prises de participation ont la particularité, dès lors que ces opérations
 
 Le recours aux prises de participation est en net recul depuis le lancement du PIA 3, et les crédits non maastrichtiens ne représentaient plus qu’un quart des crédits de paiement ouverts en 2022, alors qu’ils représentaient plus des deux tiers des crédits en 2018 (cf. tableau n° 5).
 
-###### Tableau n° 5 : crédits de paiement ouverts en LFI pour les PIA 3, PIA 4 et le plan France 2030 (%)
-
 <!-- tableau id=p027-t274 pages=27 -->
-Tableau n° 5 : crédits de paiement ouverts en LFI pour les PIA 3, PIA 4 et le plan France 2030 (%)
+- **Titre** : Tableau n° 5 : crédits de paiement ouverts en LFI pour les PIA 3, PIA 4 et le plan France 2030 (%)
 
 | CP LFI (M€) | Crédits maastrichtiens | Crédits non maastrichtiens |
 | --- | --- | --- |
@@ -585,9 +575,9 @@ Tableau n° 5 : crédits de paiement ouverts en LFI pour les PIA 3, PIA 4 et le 
 | 2021 | 74,85 | 25,15 |
 | 2022 | 74,58 | 25,42 |
 | Total | 67,30 | 32,70 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et PAP
+- **Source** : Cour des comptes d’après LFI et PAP
+<!-- /tableau -->
 
 #### C - Des crédits de paiement s’inscrivant dans une trajectoire pluriannuelle dont le calibrage a été affiné en 2022
 
@@ -602,10 +592,8 @@ Enfin, un changement méthodologique du calibrage des crédits de paiement est i
 
 Si les AE sont toutes ouvertes l’année de lancement d’un nouveau programme d’investissements, et engagées sur plusieurs années avec des reports, l’ouverture des crédits de paiement est lissée sur la durée du programme, en fonction des besoins et de l’avancée des projets. Au total, l’État s’engageait au 1er janvier 2022 à couvrir 54,46 Md€ d’AE par l’ouverture de CP entre 2022 et 2030, dont 18,18 Md€ d’AE déjà engagées non couvertes par des CP, et 36,28 Md€ d’AE nouvelles à engager (cf. tableau n° 6).
 
-###### Tableau n° 6 : répartition des 54,46 Md€ d’AE au 1er janvier 2022
-
 <!-- tableau id=p028-t445 pages=28 -->
-Tableau n° 6 : répartition des 54,46 Md€ d’AE au 1er janvier 2022
+- **Titre** : Tableau n° 6 : répartition des 54,46 Md€ d’AE au 1er janvier 2022
 
 | Programme | AE engagées non couvertes par des CP au 31/12/2021 (en M€) | Report d’AE de 2021 sur 2022 | Nouvelles AE ouvertes en LFI 2022 (en M€) |
 | --- | --- | --- | --- |
@@ -617,9 +605,9 @@ Tableau n° 6 : répartition des 54,46 Md€ d’AE au 1er janvier 2022
 | 425- PIA 4 | 3 500 | 270 | 11 |
 | 425- France 2030 | 0 |  | 6 000 |
 | Total | 18 182 | 2 270 | 34 009 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SGPI
+- **Source** : Cour des comptes d’après SGPI
+<!-- /tableau -->
 
 [^35]: 35 Cf. compte-rendu de la réunion interministérielle du 8 avril 2022. « Le cabinet du Premier ministre demande au SGPI : d’inclure dans les conventions financières en cours de discussion liant l’État aux opérateurs une clause leur demandant de fournir, sans frais de gestions supplémentaires, une information régulière sur leur niveau de trésorerie par action ; de se mettre en capacité, au plus tard en avril 2023, d’effectuer un suivi trimestriel de la trésorerie dont bénéficient les opérateurs pour chaque action PIA et France 2030 dont ils sont chargés. »
 
@@ -690,10 +678,8 @@ Au-delà de ces appels à projets spécifiques, la territorialisation se matéri
 
 Source : Cour des comptes d’après LFI, LFR, données Chorus et SGPI
 
-###### Tableau n° 7 : des autorisations d’engagement ouvertes à l’exécution en 2022 (en M€)
-
 <!-- tableau id=p033-t411 pages=33 -->
-Tableau n° 7 : des autorisations d’engagement ouvertes à l’exécution en 2022 (en M€)
+- **Titre** : Tableau n° 7 : des autorisations d’engagement ouvertes à l’exécution en 2022 (en M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -714,9 +700,9 @@ Tableau n° 7 : des autorisations d’engagement ouvertes à l’exécution en 2
 | Solde des crédits ouverts et annulés (*) (a)+(b)+(c)+(d)+(e) | 0 | 0 | 50 | 29 908 | 6 220 | 36 177 |
 | Exécution (crédits consommés) | 0 | 0 | 50 | 22 605 | 3 960 | 26 615 |
 | Dont rétablissement de crédits | 0 | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus, SGPI, LFI, LFR
+- **Source** : Cour des comptes d’après données Chorus, SGPI, LFI, LFR
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -808,10 +794,8 @@ En outre, il apparait un report d’AE ouvertes en 2021 pour le PIA 4, inclus da
 <!-- p. 37 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
-###### Tableau n° 8 : bilan d’engagements et de reports des AE sur les programmes 424 et 425 (en Md€)
-
 <!-- tableau id=p037-t151 pages=37 -->
-Tableau n° 8 : bilan d’engagements et de reports des AE sur les programmes 424 et 425 (en Md€)
+- **Titre** : Tableau n° 8 : bilan d’engagements et de reports des AE sur les programmes 424 et 425 (en Md€)
 
 |  | 2021 | 2022 | 2021-2022 |
 | --- | --- | --- | --- |
@@ -820,9 +804,9 @@ Tableau n° 8 : bilan d’engagements et de reports des AE sur les programmes 42
 | AE disponibles | 2,32 | 9,56 | 9,56 |
 | AE reportées | 2,27 | 9,52 | 9,52 |
 | Taux des AE restant à engager (%) | 13,71 % | 18,52 % | 18,83 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SGPI
+- **Source** : Cour des comptes d’après SGPI
+<!-- /tableau -->
 
 Il reste donc, fin 2022, 18,83 % des AE à engager deux ans après le lancement du PIA 4. Ces reports sont dus principalement aux provisions nécessaires pour la délégation de gestion avec la direction générale de l’aviation civile (DGAC), aux outils en fonds propres élaborés progressivement et aux crédits dits « réservés » pour des dépenses liées à de l’innovation de rupture et dont les modalités restent encore à déterminer. Du fait des interrogations sur la forme de mise en œuvre, les crédits n’ont pas été ni engagés ni attribués à un opérateur.
 
@@ -860,10 +844,8 @@ L’évolution entre 2017 et 2022 des enveloppes montre une augmentation de 5,11
 <!-- p. 39 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
-###### Tableau n° 9 : évolution des enveloppes en AE des programmes du PIA 3 entre 2017 et 2022 (en M€)
-
 <!-- tableau id=p039-t151 pages=39 -->
-Tableau n° 9 : évolution des enveloppes en AE des programmes du PIA 3 entre 2017 et 2022 (en M€)
+- **Titre** : Tableau n° 9 : évolution des enveloppes en AE des programmes du PIA 3 entre 2017 et 2022 (en M€)
 
 | Programmes | Montant initial | Montant 2022 | Évolution |
 | --- | --- | --- | --- |
@@ -871,9 +853,9 @@ Tableau n° 9 : évolution des enveloppes en AE des programmes du PIA 3 entre 20
 | 422 | 3 000 | 3 685 | 22,83 % |
 | 423 | 4 100 | 4 457 | 8,71 % |
 | Total | 10 000 | 10 511 | 5,11 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 ##### Une convergence PIA 4 / France 2030 à l’origine d’un changement d’échelle des enveloppes des programmes 424 et 425
 
@@ -913,10 +895,8 @@ Le SGPI estime qu’en 2022, 11,40 Md€ d’AE consacrées au plan de relance (
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
-###### Tableau n° 10 : montant des crédits engagés dans le plan de relance (en M€)
-
 <!-- tableau id=p041-t134 pages=41 -->
-Tableau n° 10 : montant des crédits engagés dans le plan de relance (en M€)
+- **Titre** : Tableau n° 10 : montant des crédits engagés dans le plan de relance (en M€)
 
 | Programme du PIA | Action du programme | Montant programmé | Montant engagé en 2021 | Montant engagé en 2022 | Montant total engagé |
 | --- | --- | --- | --- | --- | --- |
@@ -926,9 +906,9 @@ Tableau n° 10 : montant des crédits engagés dans le plan de relance (en M€)
 |  | Action 01 Soutien à l’ESR | 2 550 | 1 299 | 577 | 1 876 |
 | › Programme 425 - volet structurel | Action 02 Aides à l’innovation « bottom up » (subventions et prêts) | 1 950 | 1 095 | 668 | 1 763 |
 | Total |  | 11 000 | 5 748 | 5 620 | 11 398 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SGPI
+- **Source** : Cour des comptes d’après SGPI
+<!-- /tableau -->
 
 Néanmoins, il s’agit uniquement d’une labellisation des AE et CP pour le plan de relance établie par le SGPI. Le mode de suivi budgétaire et comptable dérogatoire, exclu du champ d’application des circulaires de gestion budgétaire Chorus sur le sujet63, mène à une incapacité à déterminer la contribution exacte de la mission au plan de relance et d’analyser la conformité aux engagements initiaux et aux objectifs poursuivis. La convergence du PIA 4 et de France 2030 peut mener à des doubles comptes et risque d’oblitérer la capacité à évaluer l’impact des dispositifs sur le plan de relance, dont les objectifs sont différents, si un suivi spécifique n’est pas mis en œuvre. Il est à noter que les opérateurs poursuivent un suivi différencié entre PIA 4 et France 2030 ce qui pourrait être appliqué de manière similaire au plan de relance.
 
@@ -945,10 +925,8 @@ Le plan national de relance et de résilience (PNRR) constitue la part des inves
 
 Le remboursement est conditionné à l’atteinte de jalons et cibles dans la mise en œuvre de réformes validées par la Commission européenne. L’atteinte de ces objectifs est auditée par l’autorité d’audit pour les fonds européens en France et l’inspection générale des finances. Par la décision d’exécution de la Commission du 24 février 2022 relative à l’autorisation de versement de la première tranche du soutien de 8,51 Md€ pour la France dans le cadre de la « facilité pour la reprise et la résilience », la Commission ainsi que le comité économique et financier ont estimé que les quatre jalons et cibles relatifs aux programmes d’investissements d’avenir avaient été atteints. En 2022, l’audit a permis de certifier l’atteinte des deux jalons pour 2022. Néanmoins la France a demandé un report de demande de remboursement au premier trimestre 2023.
 
-###### Tableau n° 11 : les jalons du plan national de relance et de résilience pour les PIA (en M€)
-
 <!-- tableau id=p042-t341 pages=42 -->
-Tableau n° 11 : les jalons du plan national de relance et de résilience pour les PIA (en M€)
+- **Titre** : Tableau n° 11 : les jalons du plan national de relance et de résilience pour les PIA (en M€)
 
 | Mesures › Gouvernance › Innover pour la | Montants | Jalons 2021 › Réforme de la gouvernance › Valider les sept stratégies d’accélération | Jalons 2022 › Lancer l’ensemble des appels à proposition ou |
 | --- | --- | --- | --- |
@@ -960,9 +938,9 @@ Tableau n° 11 : les jalons du plan national de relance et de résilience pour l
 |  |  |  | Lancer l’appel à |
 | Entreprises innovantes | 750 |  | propositions ou à manifestation d’intérêt au titre de la mesure |
 | Total | 5 000 | Atteint | Atteint |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 [^64]: 64 Stratégie d’accélération : hydrogène, décarbonation de l’industrie, systèmes agricoles durables, recyclage et réincorporation de matériaux recyclés, villes durables et bâtiments innovants, numérisation et décarbonation des mobilités, produits biosourcés et biotechnologies industrielles-carburants durables. 65 Stratégie d’accélération : technologies quantiques, cybersécurité, éducation numérique, industries culturelles et créatives, 5G, et cloud.
 
@@ -1110,10 +1088,8 @@ Le SGPI propose une trajectoire pluriannuelle ambitieuse pour l’exécution des
 
 ###### Tableau n° 12 : état des ouvertures (AE et CP), des exécutions (AE et CP)
 
-###### et des décaissements au 31/12/2022
-
 <!-- tableau id=p046-t260 pages=46 -->
-et des décaissements au 31/12/2022
+- **Titre** : et des décaissements au 31/12/2022
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1123,16 +1099,14 @@ et des décaissements au 31/12/2022
 | CP votés en LFI depuis 2017 | 1 398 | 2 786 | 3 427 | 5 578 | 1 979 | 15 168 |
 | CP exécutés depuis 2017 | 1 085 | 2 872 | 3 523 | 5 488 | 1 921 | 14 888 |
 | Décaissements au 30/09/2022 | 999 | 1 404 | 1 036 | 430 | 460 | 4 329 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 Selon l’échéancier publié dans le PAP 2023 (cf. graphique n° 12), c’est le programme 424 - Financement des investissements stratégiques qui portera l’essentiel des crédits au-delà de 2025 (de l’ordre de 20 Md€), tandis que le programme 421 - Soutien des progrès de l’enseignement et de la recherche du PIA 3 continuera à nécessiter des ouvertures de crédits de manière relativement stable jusqu’à 2028, de l’ordre de 250 M€ par an, ce qui correspond approximativement au montant annuel des dotations décennales prévues (cf. tableau n° 13).
 
-###### Graphique n° 12 : échéancier prévisionnel d’ouvertures de crédits de paiement (en M€)
-
 <!-- tableau id=p046-t516 pages=46 -->
-Graphique n° 12 : échéancier prévisionnel d’ouvertures de crédits de paiement (en M€)
+- **Titre** : Graphique n° 12 : échéancier prévisionnel d’ouvertures de crédits de paiement (en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1160,10 +1134,8 @@ Si le versement des dotations décennales est assuré jusqu’à 2028 (cf. table
 <!-- p. 47 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
-###### Tableau n° 13 : échéancier de versement des dotations décennales (en M€)
-
 <!-- tableau id=p047-t138 pages=47 -->
-Tableau n° 13 : échéancier de versement des dotations décennales (en M€)
+- **Titre** : Tableau n° 13 : échéancier de versement des dotations décennales (en M€)
 
 | Programmes | Actions PIA | AE à date | DD versées 2018-2021 | DD versées 2022 | DD 2023-2028 |
 | --- | --- | --- | --- | --- | --- |
@@ -1175,9 +1147,9 @@ Tableau n° 13 : échéancier de versement des dotations décennales (en M€)
 |  | Constitution d'Écoles universitaires de recherche | 300 | 100 | 30 | 170 |
 | › 422 | Accélérer le développement des écosystèmes d'innovation performants (ADEIP) - RHU 2 | 82 | 32,8 | 14 | 35 |
 | Total |  | 1 830 | 442,8 | 179 | 1 208 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SGPI
+- **Source** : Cour des comptes d’après SGPI
+<!-- /tableau -->
 
 ### VIII - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -1192,19 +1164,17 @@ L’objectif de croissance verte et de durabilité de l’économie a été affi
 
 Lors du lancement du PIA 4, la transition écologique a été inscrite dans la doctrine d’investissement de la mission (cf. 0), aux côtés des objectifs de croissance et de souveraineté. Cette doctrine prévoit également un retour sur investissement financier ou extra - financier71 renforçant les besoins d’évaluation de l’impact environnemental des crédits de la mission. En participant également au volet Écologie du Plan France Relance à hauteur de 3,90 Md€72, le PIA 4 doit contribuer à la transition écologique tout en s’assurant qu’aucune dépense ne détériore l’environnement (principe du Do Not Significant Harm). Pour bénéficier de la FRR, la France doit être en mesure de prouver qu’au moins 37 % des crédits du plan national de relance et résilience au global contribuent à la transition écologique. Cette doctrine a été formalisée lors de la mise en œuvre de France 2030 par un engagement complémentaire que 50 % des dépenses visent à la décarbonation de la société.
 
-###### Tableau n° 14 : objectifs et chiffres clés de la contribution à la transition écologique (en Md€)
-
 <!-- tableau id=p048-t446 pages=48 -->
-Tableau n° 14 : objectifs et chiffres clés de la contribution à la transition écologique (en Md€)
+- **Titre** : Tableau n° 14 : objectifs et chiffres clés de la contribution à la transition écologique (en Md€)
 
 |  | Montant | Objectifs | Principes |
 | --- | --- | --- | --- |
 | PIA 3 | 6,00 | 60 % des crédits | Ecoconditionnalité |
 | PIA 4/Plan de relance (11 Md€) | 3,90 | 37 % de dépenses favorables à la transition écologique au global | Aucune dépense significativement défavorable à l’environnement au |
 | France 2030 | 27,00* | 50 % des dépenses consacrées à la décarbonation | sens du principe Do No Significant Harm73 |
-<!-- /tableau -->
 
-Source : Cour des comptes. * La contribution du PIA4/ Plan de relance est également incluse dans les 27Md€ de France 2030
+- **Source** : Cour des comptes. * La contribution du PIA4/ Plan de relance est également incluse dans les 27Md€ de France 2030
+<!-- /tableau -->
 
 Dès lors, les instances de gouvernance, en particulier le COMEX, sont responsables du respect de l’obligation prévue par la doctrine et les objectifs de la mission (cf. tableau n° 14) lors de l’élaboration des priorités stratégiques d’investissement et de la sélection des projets.
 
@@ -1228,10 +1198,8 @@ Pour y remédier, la méthode du budget vert au travers des six thématiques env
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 15 : cotation des CP selon l’impact environnemental (en Md€)
-
 <!-- tableau id=p050-t138 pages=50 -->
-Tableau n° 15 : cotation des CP selon l’impact environnemental (en Md€)
+- **Titre** : Tableau n° 15 : cotation des CP selon l’impact environnemental (en Md€)
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -1241,9 +1209,9 @@ Tableau n° 15 : cotation des CP selon l’impact environnemental (en Md€)
 | dont PIA 3 | 0,22 | 0,25 | 0,02 |
 | CP neutres |  |  | 0,60 |
 | CP non cotés | 3,76 | 3,26 | 4,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après « jaunes » budget vert et documentation budgétaire
+- **Source** : Cour des comptes d’après « jaunes » budget vert et documentation budgétaire
+<!-- /tableau -->
 
 Conformément aux objectifs affichés, aucun crédit de paiement n’est qualifié de défavorable à l’environnement, seuls 2,09 Md€ de CP de la mission Investir pour la France de 2030 ont été cotés et 1,49 Md€ ont un impact déterminé comme favorable (cf. tableau n° 15). Cette couverture montre une amélioration de la cotation tout en soulignant le besoin de rendre plus robuste la cotation de cette mission.
 
@@ -1258,19 +1226,17 @@ En 2023, 1,47 Md€ sont cotés favorablement pour les programmes 424 et 425. L�
 <!-- p. 51 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 51 -->
 
-###### Tableau n° 16 : évaluation de l’impact environnemental des programmes 424 et 425 (en M€)
-
 <!-- tableau id=p051-t151 pages=51 -->
-Tableau n° 16 : évaluation de l’impact environnemental des programmes 424 et 425 (en M€)
+- **Titre** : Tableau n° 16 : évaluation de l’impact environnemental des programmes 424 et 425 (en M€)
 
 |  | Ademe | ANR | BPI | CDC | Total |
 | --- | --- | --- | --- | --- | --- |
 | CP | 711,00 | 586,00 | 2 448,13 | 423,00 | 5 718,13 |
 | CP favorables | 711,00 | 30,60 | 304,00 | 419,80 | 1 465,40 |
 | % favorables | 100,00 | 5,22 | 12,42 | 99,24 | 25,63 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après « Jaune » Budget vert et données SGPI
+- **Source** : Cour des comptes d’après « Jaune » Budget vert et données SGPI
+<!-- /tableau -->
 
 En outre, l’évaluation de la cotation des actions est présentée par opérateur selon des règles de calcul qui manquent de transparence. La cotation par appels à projets (AAP) n’est en effet pas disponible dans la présentation du budget vert. La Cour a pu néanmoins avoir accès aux cotations de chaque AAP et comprendre les proratas réalisés dans le cadre du budget vert. Le tableau n° 16 montre que l’ensemble des AAP opérés par l’Ademe et quasiment tous ceux de la CDC contribuent favorablement à l’environnement alors que l’ANR alors que ceux de Bpifrance n’excèdent pas les 15 % d’impacts favorables.
 
@@ -1314,10 +1280,8 @@ La Cour formule les recommandations suivantes :
 
 Créé en loi de finances initiale pour 2017, abondé en CP dès 2018, le PIA 3 est dans une phase de mise en œuvre qui a vu 73,89 % de son enveloppe de 10 511 M€ engagés (cf. tableau n° 17). Le taux de contractualisation auprès des bénéficiaires s’élève à 86,99 % ce qui indique des délais réduits entre l’engagement des CP et la contractualisation. Néanmoins, le décaissement des crédits reste plus limité à hauteur de 3 439 M€ au troisième trimestre 2022, soit 32,72 % de l’enveloppe globale et 50,90 % des montants contractualisés auprès des bénéficiaires. Ce constat, qui est une conséquence du caractère pluriannuel de ces programmes, illustre les enjeux de suivi budgétaire de cette mission sur le long terme. En effet, si une trajectoire est proposée pour les CP pour les exercices suivants, aucune prévision n’est disponible sur la temporalité des décaissements futurs.
 
-###### Tableau n° 17 : vision synthétique de la mise en œuvre du PIA 3 (en M€)
-
 <!-- tableau id=p055-t505 pages=55 -->
-Tableau n° 17 : vision synthétique de la mise en œuvre du PIA 3 (en M€)
+- **Titre** : Tableau n° 17 : vision synthétique de la mise en œuvre du PIA 3 (en M€)
 
 | Programmes | Enveloppe | Engagements | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- |
@@ -1325,9 +1289,9 @@ Tableau n° 17 : vision synthétique de la mise en œuvre du PIA 3 (en M€)
 | 422 | 3 685 | 2 655 | 2 193 | 1 404 |
 | 423 | 4 457 | 2 967 | 2 594 | 1 036 |
 | Total | 10 511 | 7 767 | 6 757 | 3 439 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du tableau de suivi des PIA produit par le SGPI au 30septembre 2022
+- **Source** : Cour des comptes à partir du tableau de suivi des PIA produit par le SGPI au 30septembre 2022
+<!-- /tableau -->
 
 #### A - Le programme 421 - Soutien des progrès de l'enseignement et de la recherche qui est en fin d’engagement
 
@@ -1463,18 +1427,16 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 l’implantation de start-ups ainsi que le développement de filières stratégiques comme la santé. En 2022, la création de l’action 03 Aide à l’innovation « bottom-up » (fonds propres) vise à renforcer les moyens d’action de ce programme. Elle est dotée de 3,00 Md€ et est mise en œuvre par Bpifrance au travers de la convention État-opérateur adoptée le 14 septembre 2022. Cette action vise à simplifier le paysage de l’accompagnement de l’écosystème ESR et d’innovation.
 
-###### Tableau n° 18 : appels à projets du programme 425 en 2021 et 2022
-
 <!-- tableau id=p063-t218 pages=63 -->
-Tableau n° 18 : appels à projets du programme 425 en 2021 et 2022
+- **Titre** : Tableau n° 18 : appels à projets du programme 425 en 2021 et 2022
 
 |  | 2021 | 2022 |
 | --- | --- | --- |
 | Action 01 | Excellences sous toutes ses formes – vagues 1 et 2 Accélération des stratégies de développement des établissements d’enseignement supérieur et de recherche Innovation dans la forme scolaire | Excellences sous toutes ses formes – vagues 3 Instituts Hospitalo-Universitaires Recherche hospitalo-universitaire en santé (RHU) Bioclusters |
 | › Action 02 | i-Démo-soutien aux projets structurants de R&D i-Nov – vague 8 | I-Démo Europe et vague 2022 I-Nov vagues 9, 10 et 11 1ère usine Société de recherche sous contrat Pôle universitaire d’innovation |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 Au 31 décembre 2022, le programme 425 est doté de 9,96 Md€ en AE après abondement France 2030 et transferts (cf. partie 1.2.2). 2,26 Md€ d’AE n’ont pas été engagées fin 2022 démontrant que le programme est encore en phase de définition, notamment concernant les dispositifs en fonds propres. Ce programme est également abondé par les intérêts du FII à hauteur de 87,50 M€ par an et par les dotations non consommables à hauteur de 600 M€ par an.
 
@@ -1548,10 +1510,8 @@ Conformément à l'article 8 de la loi de finances rectificative pour 2010, chac
 
 #### A - Des enveloppes gérées par chaque opérateur qui ne couvrent pas encore l’ensemble des crédits de la mission
 
-###### Tableau n° 19 : répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs des PIA 3 et 4 au 31/12/2022
-
 <!-- tableau id=p068-t197 pages=68 -->
-Tableau n° 19 : répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs des PIA 3 et 4 au 31/12/2022
+- **Titre** : Tableau n° 19 : répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs des PIA 3 et 4 au 31/12/2022
 
 | Programme | CDC | Bpifrance [1] | ANR [2] | ADEME | Total | Non attribué |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1562,9 +1522,9 @@ Tableau n° 19 : répartition des enveloppes de crédits (AE en M€) par progra
 | 425- Financement structurel des écosystèmes d'innovation | 325,00 | 4 645,00 | 2 740,00 | 0,00 | 7 710,00 | 2 249,00 |
 | Total mission | 4 430,20 | 25 845,49 | 11 465,00 | 9 085,00 | 50 825,69 | 10 052,00 |
 | Répartition | 8,72 % | 50,85 % | 22,56 % | 17,87 % | 100,00 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI * 200 M€ ont été attribué au CCF 876 ** Ce montant inclus les 300 M€ à destination de la DGAC [1] Les enveloppes ne prennent pas en compte les intérêts du FII. [2] Les enveloppes ne prennent pas en compte les intérêts des dotations non consommables.
+- **Source** : Cour des comptes d’après des données du SGPI * 200 M€ ont été attribué au CCF 876 ** Ce montant inclus les 300 M€ à destination de la DGAC [1] Les enveloppes ne prennent pas en compte les intérêts du FII. [2] Les enveloppes ne prennent pas en compte les intérêts des dotations non consommables.
+<!-- /tableau -->
 
 Le tableau n° 19 rappelle les moyens dévolus à chaque opérateur. Ces enveloppes d’AE ont été actualisées au 31 décembre 2022.
 
@@ -1590,10 +1550,8 @@ Selon le « jaune » France 2030 et investissements d’avenir, la CDC a enregis
 
 Les modalités de facturation des frais de gestion sont distinctes selon les plans d’investissements d’avenir. Pour les PIA 1 à 3, le modèle de facturation retenu est la facturation à prix coûtant et la non prise en compte des dépenses de personnel. Le plafond des frais de gestion correspond à l’ensemble de la période de mise en œuvre du PIA (conventions sur 10 ans ou 15 ans), en proportion de l’enveloppe des actions. Les coûts sont encadrés par un indicateur de performance qui prévoit pour l’année 2022 une cible de 2,2 % de part de frais de gestion dans les dépenses annuelles du PIA, pourcentage qui s’est établi à 1,90 % en 2021 selon le projet annuel de performance pour 202296 (cf. tableau n° 20). Il s’est finalement établi à 2,0 % en 2022 selon le rapport annuel de performance 2022.
 
-###### Tableau n° 20 : évolution des frais de gestion réalisés 2020-2021 et prévisionnels pour 2022 (en k€)
-
 <!-- tableau id=p069-t516 pages=69-70 -->
-Tableau n° 20 : évolution des frais de gestion réalisés 2020-2021 et prévisionnels pour 2022 (en k€)
+- **Titre** : Tableau n° 20 : évolution des frais de gestion réalisés 2020-2021 et prévisionnels pour 2022 (en k€)
 
 | En k€ | Enveloppe totale PIA 1 à 3 au 30 juin 2022 (1) | Définition du plafond des frais de gestion | Frais de gestion réalisés 2020 | Frais de gestion réalisés 2021 | Frais de gestion prévisionnels 2022* |
 | --- | --- | --- | --- | --- | --- |
@@ -1728,10 +1686,8 @@ Deux nouveaux fonds sont également créés : le fonds « écotechnologies 2 » 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Tableau n° 21 : enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
-
 <!-- tableau id=p074-t177 pages=74 -->
-Tableau n° 21 : enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
+- **Titre** : Tableau n° 21 : enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
 
 | Nom | AE | CP | Contractualisé | Décaissé |
 | --- | --- | --- | --- | --- |
@@ -1755,9 +1711,9 @@ Tableau n° 21 : enveloppes et niveau d’exécution des FSPJ de la mission (en 
 | Programme 425 – Financement structurel des écosystèmes d'innovation |  |  |  |  |
 | Action 03 Aides à l'innovation “bottom-up” (fonds propres) |  |  |  |  |
 | Multicap croissance n° 3 (MC4) | 1 100 | 600 | 0 | 0 |
-<!-- /tableau -->
 
-Source : « jaune » France 2030 et investissements d’avenir, complété de données fournies par le SGPI
+- **Source** : « jaune » France 2030 et investissements d’avenir, complété de données fournies par le SGPI
+<!-- /tableau -->
 
 La Cour regrette que l’information donnée au Parlement concernant les FSPJ et les investissements en fonds propres manque de clarté. En effet, la complexité de ces objets et la spécificité des modes d’engagement et de versement, rendent difficile le suivi des FSPJ sans que l’information budgétaire proposée dans le « jaune » ne permettent de surmonter ces difficultés.
 
@@ -1777,10 +1733,8 @@ technique et commercial du projet. Enfin, les prises de participation peuvent é
 
 Globalement, les retours financiers sont en baisse en comparaison de l’année 2021 alors qu’une hausse globale était annoncée dans les « jaunes » 2022 et 2023 en raison « de la maturité des projets du PIA engagés depuis plus de 10 ans et d’une montée en puissance des remboursements de prêts et de dividendes ». En effet, les retours prévisionnels pour 2022 s’établissent à 615 M€ alors qu’ils étaient de 865 M€ l’an dernier. Les dividendes et produits assimilés ont cependant significativement augmenté en 2022, passant de 175 M€ à 601 M€.
 
-###### Tableau n° 22 : retours financiers réalisés et prévisionnels par nature (en M€)
-
 <!-- tableau id=p075-t266 pages=75 -->
-Tableau n° 22 : retours financiers réalisés et prévisionnels par nature (en M€)
+- **Titre** : Tableau n° 22 : retours financiers réalisés et prévisionnels par nature (en M€)
 
 | Nature des retours | + | Retours réalisés 2010-2021 | Retours réalisés 2010-2021 | 2022 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › 2023 | Retours prévisionnels › 2024 | Retours prévisionnels › 2024 | Retours prévisionnels › 2025 | Retours prévisionnels › 2025 | Retours prévisionnels | Retours prévisionnels › Après › 2026 | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1793,9 +1747,9 @@ Tableau n° 22 : retours financiers réalisés et prévisionnels par nature (en 
 | Les investissements en fonds propres |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | Dividendes et produits assimilés |  | 601 |  | 193 |  |  |  |  |  |  |  |  |  | 794 |
 |  | Total |  | 2 443 |  | 615 |  | 654 |  | 367 |  | 464 |  | 2 067 |  | 6 610 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du « jaune » France 2030 et investissements d’avenir, PLF 2023
+- **Source** : Cour des comptes d’après les données du « jaune » France 2030 et investissements d’avenir, PLF 2023
+<!-- /tableau -->
 
 En dépit des recommandations antérieures de la Cour101, la fiabilité de l’information relative aux retours financiers souffre encore de dysfonctionnements qui sont de nature à nuire à l’information parlementaire. À titre d’exemple, l’action « refinancement de l’OSEO » devait conduire en 2021, d’après le « jaune » budgétaire 2022 à un remboursement d’actif de 500 M€, soit 98 % du total des remboursements d’actifs. Dans le « jaune » 2023, ces 500 M€ n’apparaissent ni dans les retours réalisés en 2021, ni dans aucun retour prévisionnel ultérieur ce qui laisserait penser à une situation de défaut sans qu’aucune explication ne soit apportée. Une comparaison entre les documents budgétaires 2022 et 2023 permet de se rendre compte de la faiblesse des prévisions sur le volet aides d’État. Sur les 14 prévisions proposées en 2022, les retours financiers concernant 13 actions avaient été surévalués conduisant à un réalisé parfois largement en-deçà du prévisionnel. Concernant la prévision des retours sous forme de dividendes et de cessions d’actifs, le montant indiqué par le SGPI à la fin de l’année n’a pas évolué depuis juin et ne correspond pas par ailleurs à celui proposé par l’agence des participations de l’État102. Interrogée par la Cour dans le cadre de la contradiction, cette dernière n’a pas souhaité s’exprimer sur le sujet des retours financiers relatifs aux investissements en fonds propres effectués dans le cadre de cette mission.
 
@@ -1835,10 +1789,8 @@ Concernant le programme 424, les deux anciens indicateurs sont abandonnés au pr
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### Tableau n° 23 : indicateurs de performance du programme 424
-
 <!-- tableau id=p078-t138 pages=78 -->
-Tableau n° 23 : indicateurs de performance du programme 424
+- **Titre** : Tableau n° 23 : indicateurs de performance du programme 424
 
 | Adapter le capital humain aux filières d'avenir | Objectifs › Adapter le capital humain aux filières d'avenir | Mobiliser la recherche sur les innovations | Indicateur › Mobiliser la recherche sur les innovations |  | Sous-indicateur › Part des publications issues des laboratoires participant aux PEPR des stratégies validées dans le total des publications des domaines concernés les plus citées (top 10 %) au niveau | Aucune | Cible 2023 › Aucune |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1855,9 +1807,9 @@ Tableau n° 23 : indicateurs de performance du programme 424
 |  | Soutenir |  | Création de |  | Création de nouveaux sites industriels soutenus | Non déterminé |  |
 |  | l'industrialisation dans |  | nouveaux sites |  | par France 2030 dans le total des nouveaux |  |  |
 |  | les filières d'avenir |  | industriels |  | sites industriels créés en France |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP 2023
+- **Source** : Cour des comptes d’après PAP 2023
+<!-- /tableau -->
 
 La Cour regrette que seuls deux indicateurs sur six disposent d’une cible pour les prochaines années dans le projet annuel de performance. Elle s’interroge sur la capacité du SGPI à mettre en œuvre les dispositifs de collecte de données nécessaires à la production de ces indicateurs en 2023 et à déterminer des cibles réalistes et fiables pour les années futures. La Cour encourage également à nouer des partenariats avec des organismes experts pour rendre ces indicateurs aussi robustes que possible, notamment pour ceux relevant de la scientométrie ou de l’analyse des brevets.
 
@@ -1875,19 +1827,17 @@ AUTRES ÉLÉMENTS EN VUE DE L’ÉVALUATION BUDGÉTAIRE D’ENSEMBLE
 
 effets de levier dans l’action de financement de l’écosystème de l’enseignement supérieur, de la recherche et de l’innovation. Pour être le plus pertinent possible, cet indicateur devra être analysé pour chaque type de co-financement afin d’éviter des effets de substitution entre sources de financement et démontrer un effet de levier réel de France 2030. Comme pour le programme 424, il n’existe pas d’indicateurs spécifiques pour l’action en fonds propres et le projet annuel de performance indique le lien fort entre la maquette de performance et la démarche d’évaluation in itinere en cours de construction. Lors des prochains exercices, la Cour s’assurera de la mise en œuvre opérationnelle de cette démarche.
 
-###### Tableau n° 24 : indicateurs de performance du programme 425
-
 <!-- tableau id=p079-t260 pages=79 -->
-Tableau n° 24 : indicateurs de performance du programme 425
+- **Titre** : Tableau n° 24 : indicateurs de performance du programme 425
 
 | Objectifs › Transformer le | Indicateur › Effet de levier des financements de | Sous-indicateur › Part Effet de levier des financements de l'enseignement supérieur et de la recherche sur des cofinancements publics et privés | Cible 2023 |
 | --- | --- | --- | --- |
 | paysage académique | l'enseignement supérieur et de la recherche sur des cofinancements publics et privés | des publications issues des laboratoires participant aux PEPR des stratégies validées dans le total des publications des domaines concernés les plus citées (top 10 %) au niveau international | 0,5 |
 | Soutenir l’émergence et | Financement des start-ups industrielles | Part des start-ups industrielles accompagnées dans le total des nouvelles start-ups industrielles créées en France | Non déterminée |
 | le développement des start-ups et nouveaux sites industriels | Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables | Écart entre le taux de croissance à 3 ans du CA des entreprises soutenues par les aides à l'innovation de Bpifrance Financement et celui des entreprises similaires | >0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP 2023
+- **Source** : Cour des comptes d’après PAP 2023
+<!-- /tableau -->
 
 La Cour salue ainsi l’effort effectué en vue d’avoir un nombre limité d’indicateurs servant à la maquette de performance pour les PAP. Néanmoins, plusieurs points d’attention doivent être pris en compte.
 
@@ -2014,10 +1964,8 @@ ANNEXES
 
 85
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p085-t128 pages=85 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2025,7 +1973,7 @@ Annexe n° 2. suivi des recommandations formulées au titre de l’exécution bu
 | 2 | (2020, reconduite en 2021, SGPI en liaison avec la direction du budget) : Produire une documentation relative aux retours financiers qui permette de comparer les prévisions du gestionnaire aux retours constatés par les opérateurs et effectivement recouvrés par l’État. | Le chantier de fiabilisation du niveau d’exécution des retours financiers sur investissement se poursuivra en 2023 afin de compléter la méthode de suivi de ces retours effectivement constatés. Une première réunion s’est tenue à l’été 2022 pour identifier les difficultés et les écarts entre les données déclarées par les opérateurs et les recettes enregistrées. Le principal écart consiste au décalage temporel entre le montant déclaré par les opérateurs dans le SI et l’enregistrement effectif de ces dépenses. | L’information sur les retours financiers apportée dans les documents budgétaires souffre encore d’importantes faiblesses qui font douter de la capacité réelle du SGPI à suivre de façon fiable et efficace les retours financiers réalisés par les opérateurs et leur intégration au budget de l’État. Le SGPI a informé la Cour que des travaux ont été lancés pour remédier à ces problèmes. Une fiabilisation chez les opérateurs et une refonte du système d’information devraient améliorer la qualité du suivi des retours, mais les conséquences n’en sont pas encore visibles. La recommandation est reconduite. | Mise en œuvre partielle |
 | 3 | (2021, SGPI) : Finaliser la maquette des indicateurs, du PIA 4 et de la nouvelle mission Investir pour la France de 2030 en recherchant une harmonisation et une simplification permettant d’apprécier l’atteinte des objectifs stratégiques qui leur sont assignés. | La maquette de performance du PLF 2023 a été profondément revue pour (i) élargir les indicateurs transverses au périmètre de France 2030, et (ii) proposer de nouveaux indicateurs sur les programmes 424 et 425 permettant d’embarquer les objectifs de France 2030 et cohérents avec la démarche d’évaluation in itinere amorcée dans le PIA 4 et adoptée dans France 2030 dans le cadre de sa gouvernance renouvelée. Elle a vocation à être pérenne sur toute la durée de mise en œuvre du programme. | La Cour constate les travaux de refonte de la maquette de performance pour prendre en compte les nouveaux objectifs de la mission. La Cour sera attentive à la qualité des informations produites pour cette maquette et à leur réalité effective au-delà du déclaratif. | Totalement mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, refus, devenue sans objetdoctrine d’investissement de la mission Investir pour la France de 2030
+- **Note** : * Totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, refus, devenue sans objetdoctrine d’investissement de la mission Investir pour la France de 2030
 <!-- /tableau -->
 
 85
@@ -2129,10 +2077,8 @@ déterminés selon un référentiel refondu et forfaitaire.
 
 ##### Annexe n° 6. conventions tripartites de France 2030 régionalisé
 
-###### Tableau n° 25 : répartition des financements État-Région par région (en M€)
-
 <!-- tableau id=p090-t155 pages=90 -->
-Tableau n° 25 : répartition des financements État-Région par région (en M€)
+- **Titre** : Tableau n° 25 : répartition des financements État-Région par région (en M€)
 
 | Régions | État convention | Part État maximale | Part région | Engagements total |
 | --- | --- | --- | --- | --- |
@@ -2155,9 +2101,9 @@ Tableau n° 25 : répartition des financements État-Région par région (en M�
 | Corse | Non signée | 3 | 0 | 0 |
 | Martinique | Non signée | 3 | 0 | 0 |
 | Total |  | 500 | 395 | 728 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du SGPI
+- **Source** : Cour des comptes d’après les données du SGPI
+<!-- /tableau -->
 
 <!-- p. 91 -->
 
@@ -2167,10 +2113,8 @@ ANNEXES
 
 ##### Annexe n° 7. évolution des enveloppes des actions de 2017 à 2022 (en M€)
 
-###### Tableau n° 26 : Suivi des enveloppes du PIA 3 (en M€)
-
 <!-- tableau id=p091-t160 pages=91 -->
-Tableau n° 26 :  Suivi des enveloppes du PIA 3 (en M€)
+- **Titre** : Tableau n° 26 :  Suivi des enveloppes du PIA 3 (en M€)
 
 | Actions | + | Opérateur | LFI 2017 | Au 31/12/2018 | Au 31/12/2019 | Au 31/12/2020 | Au 31/12/2021 | Au 31/12/2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2214,19 +2158,17 @@ Tableau n° 26 :  Suivi des enveloppes du PIA 3 (en M€)
 | 8 | Multi cap croissance n° 2 (MC3) | BPI | 400 | 400 | 400 | 600 | 600 | 600 |
 | 9 | Grands défis | CDC/BPI | 700 | 700 | 500 | 650 | 650 | 650 |
 | Sous-total - programme 423 |  |  | 4 100 | 3 884 | 3 879 | 4 033 | 4 407 | 4 457 |
-<!-- /tableau -->
 
-Sources : Cour des comptes à partir du « jaune » budgétaire 2022 et SGPI
+- **Source** : Cour des comptes à partir du « jaune » budgétaire 2022 et SGPI
+<!-- /tableau -->
 
 91
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-###### Tableau n° 27 : suivi des enveloppes de France 2030 (en M€)
-
 <!-- tableau id=p092-t120 pages=92 -->
-Tableau n° 27 : suivi des enveloppes de France 2030 (en M€)
+- **Titre** : Tableau n° 27 : suivi des enveloppes de France 2030 (en M€)
 
 | Actions | Actions | Actions | Actions | Opérateur | PIA 4 (LFI 2021) | France 2030 (LFI 2022) | Au 31/12/2022 | Au 31/12/2022 | Au 31/12/2022 | Évolution | Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2269,9 +2211,9 @@ Tableau n° 27 : suivi des enveloppes de France 2030 (en M€)
 | › | Total |  |  |  | 16 560 | 33 998 | 50 367 |  | 50 367 |  | 304% |
 |  | Dotations non consommables |  |  |  | 3 000 |  |  |  |  |  |  |
 |  | Fonds pour l’innovation et l’industrie |  |  |  | 479 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : Cour des comptes à partir du « jaune » budgétaire 2022 et SGPI
+- **Source** : Cour des comptes à partir du « jaune » budgétaire 2022 et SGPI
+<!-- /tableau -->
 
 <!-- p. 93 -->
 
@@ -2281,10 +2223,8 @@ ANNEXES
 
 ##### Annexe n° 8. budgétisation initiale 2022
 
-###### Tableau n° 28 : répartition des crédits adoptés en AE et CP par action des programmes 424 et 425 au titre de l’amendement n° II – 2389 (en Md€)
-
 <!-- tableau id=p093-t158 pages=93 -->
-Tableau n° 28 : répartition des crédits adoptés en AE et CP par action des programmes 424 et 425 au titre de l’amendement n° II – 2389 (en Md€)
+- **Titre** : Tableau n° 28 : répartition des crédits adoptés en AE et CP par action des programmes 424 et 425 au titre de l’amendement n° II – 2389 (en Md€)
 
 |  | Programme | Action |  | AE |  | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2300,14 +2240,12 @@ Tableau n° 28 : répartition des crédits adoptés en AE et CP par action des p
 | › |  | 02 - Aides à l'innovation « bottom-up » |  | 1,00 |  | 0,20 |
 | › |  | 03 - Aides à l’innovation « bottom-up » (fonds propres) |  | 3,00 |  | 0,60 |
 |  | Total |  |  | 34,00 |  | 3,50 |
+
+- **Source** : Cour des comptes d’après données SGPI
 <!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
-
-###### Tableau n° 29 : montant des CP ouverts en LFI 2022 par titre et par programme (en M€)
-
 <!-- tableau id=p093-t444 pages=93 -->
-Tableau n° 29 : montant des CP ouverts en LFI 2022 par titre et par programme (en M€)
+- **Titre** : Tableau n° 29 : montant des CP ouverts en LFI 2022 par titre et par programme (en M€)
 
 | Programme | Subventions et dotations décennales (T6) | Avances remboursables (T7) | Prises de participation (T3) |
 | --- | --- | --- | --- |
@@ -2317,19 +2255,17 @@ Tableau n° 29 : montant des CP ouverts en LFI 2022 par titre et par programme (
 | 424 | 3 518,30 | 0,00 | 560,00 |
 | 425 | 815,82 | 0,00 | 600,00 |
 | Total | 5 127,12 | 96,50 | 1 780,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->
 
 93
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
 
-##### Annexe n° 9. enveloppes prévisionnelles et exécution par objectifs et par leviers (en M€)
-
 <!-- tableau id=p094-t153 pages=94 -->
-Annexe n° 9. enveloppes prévisionnelles et exécution par objectifs et par leviers (en M€)
+- **Titre** : Annexe n° 9. enveloppes prévisionnelles et exécution par objectifs et par leviers (en M€)
 
 | Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Enveloppe prévisionnelle France 2030* | Engagements au 30 novembre (et grands projets décembre) |
 | --- | --- | --- | --- | --- |
@@ -2351,9 +2287,9 @@ Annexe n° 9. enveloppes prévisionnelles et exécution par objectifs et par lev
 |  | 6 | Soutien à l'écosystème d'enseignement sup., de recherche et d'innovation | 5 700 | 1 996 |
 |  | 7 | France 2030 régionalisé | 500 | 347 |
 | Total |  |  | 57 000 | 9 601 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SGPI
+- **Source** : Cour des comptes d’après SGPI
+<!-- /tableau -->
 
 <!-- p. 95 -->
 
@@ -2361,10 +2297,8 @@ ANNEXES
 
 95
 
-##### Annexe n° 10. budgétisation et consommation des CP en 2022 (en M€)
-
 <!-- tableau id=p095-t128 pages=95 -->
-Annexe n° 10. budgétisation et consommation des CP en 2022 (en M€)
+- **Titre** : Annexe n° 10. budgétisation et consommation des CP en 2022 (en M€)
 
 | Programmes et actions | CP LFI | CP consommés |
 | --- | --- | --- |
@@ -2404,19 +2338,17 @@ Annexe n° 10. budgétisation et consommation des CP en 2022 (en M€)
 | › 2 - Aides à l'innovation « bottom-up » | 570,82 | 570,82 |
 | › 3 – Aide à l’innovation « bottom-up » - fonds propres | 600,00 | 600,00 |
 | Total Mission Investir pour la France de 2030 | 3 976,50 | 6 902,87 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et Chorus
+- **Source** : Cour des comptes d’après LFI et Chorus
+<!-- /tableau -->
 
 95
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-##### Annexe n° 11. consommation des AE et des CP de la mission sur la période 2017-2022 (en M€)
-
 <!-- tableau id=p096-t138 pages=96 -->
-Annexe n° 11. consommation des AE et des CP de la mission sur la période 2017-2022 (en M€)
+- **Titre** : Annexe n° 11. consommation des AE et des CP de la mission sur la période 2017-2022 (en M€)
 
 | Année › Prog. | 2017 › AE › LFI | 2017 › AE › Ex | 2017 › CP › LFI | 2017 › CP › Ex | 2018 › AE › LFI | 2018 › AE › Ex | 2018 › CP › LFI | 2018 › CP › Ex | 2019 › AE › LFI | 2019 › AE › Ex | 2019 › CP › LFI | 2019 › CP › Ex | 2020 › AE › LFI | 2020 › AE › Ex | 2020 › CP › LFI | 2020 › CP › Ex |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2441,9 +2373,9 @@ Annexe n° 11. consommation des AE et des CP de la mission sur la période 2017-
 | Total | 16 563,0 | 14 094,0 |  |  | 34 009,3 | 26 615,0 |  |  | 60 572,3 | 50 465,0 | 15 167,6 | 14 886,8 |
 | + |  |  | 3 977,00 | 3 823,00 |  |  | 7 003,62 | 6 902,87 |  |  |  |  |
 | + | 0 | 0 |  |  | 0 | 0 |  |  | 0 | 0 | 2 | 7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après loi de finances et données Chorus
+- **Source** : Cour des comptes d’après loi de finances et données Chorus
+<!-- /tableau -->
 
 <!-- p. 97 -->
 
@@ -2451,10 +2383,8 @@ ANNEXES
 
 97
 
-##### Annexe n° 12. maquette de performance de la mission Investir pour la France de 2030
-
 <!-- tableau id=p097-t128 pages=97 -->
-Annexe n° 12. maquette de performance de la mission Investir pour la France de 2030
+- **Titre** : Annexe n° 12. maquette de performance de la mission Investir pour la France de 2030
 
 | Programmes | N° | Objectifs | Évolution › 2022 | Intitulé | Périmètres › PIA3/4 | Sous-indicateurs | Unité | Source des données › SGPI › Ministère |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2605,6 +2535,6 @@ Annexe n° 12. maquette de performance de la mission Investir pour la France de 
 | › | 2.2 |  | Maintien | Bpifrance financement et | Action 02 | par les aides à l'innovation de | Points | Bpifrance |
 | › |  |  |  | celle des entreprises |  | Bpifrance Financement et celui des |  |  |
 | › |  |  |  | comparables |  | entreprises similaires |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI
+- **Source** : Cour des comptes d’après données SGPI
+<!-- /tableau -->

@@ -255,7 +255,7 @@ Pour remplir ces objectifs sont mis à contribution les programmes suivants : 1
 ## INDICATEUR DPT-2303-2730
 
 <!-- tableau id=p014-t304 pages=14 -->
-DPT-Délais de délivrance des visas de court séjour (du point de vue du citoyen)
+- **Titre** : DPT-Délais de délivrance des visas de court séjour (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -281,7 +281,7 @@ En 2020, le délai de traitement des demandes de visas court séjour s'établit 
 ## INDICATEUR P150-598-2625
 
 <!-- tableau id=p014-t607 pages=14 -->
-Part des étudiants étrangers en mobilité internationale inscrits en Licence, en Master et en Doctorat sur l'ensemble des inscrits de ces mêmes formations (du point de vue du citoyen)
+- **Titre** : Part des étudiants étrangers en mobilité internationale inscrits en Licence, en Master et en Doctorat sur l'ensemble des inscrits de ces mêmes formations (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,7 +313,7 @@ Historique des valeurs de l'indicateur :
 ## INDICATEUR DPT-2303-3129
 
 <!-- tableau id=p015-t265 pages=15 -->
-DPT-Nombre de visas délivrés par ETPT (du point de vue du citoyen)
+- **Titre** : DPT-Nombre de visas délivrés par ETPT (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -335,7 +335,7 @@ Après une importante baisse de la demande de visas en 2020 en raison des restri
 ## INDICATEUR P150-598-2475
 
 <!-- tableau id=p015-t524 pages=15 -->
-Proportion d'étrangers dans les recrutements d'enseignants-chercheurs (du point de vue du citoyen)
+- **Titre** : Proportion d'étrangers dans les recrutements d'enseignants-chercheurs (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -366,7 +366,7 @@ Par ailleurs, l’indicateur, tel qu’il est construit, ne renseigne pas sur le
 Historique des valeurs de l'indicateur :
 
 <!-- tableau id=p016-t174 pages=16 -->
-1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
+- **Titre** : 1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,7 +376,7 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- tableau id=p016-t274 pages=16 -->
-2- Historique des données primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année  :
+- **Titre** : 2- Historique des données primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année  :
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,7 +400,7 @@ La crise sanitaire liée au COVID-19 aura des conséquences négatives sur la ci
 ## INDICATEUR DPT-2524-2689
 
 <!-- tableau id=p016-t669 pages=16 -->
-DPT-Délai moyen d'instruction des demandes d'AME (du point de vue du citoyen)
+- **Titre** : DPT-Délai moyen d'instruction des demandes d'AME (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -427,7 +427,7 @@ S’agissant de l’instruction des demandes en Outre-Mer, pour la CGSS de Guyan
 ## INDICATEUR DPT-2524-2691
 
 <!-- tableau id=p017-t429 pages=17 -->
-DPT-Pourcentage des dossiers d'aide médicale de l'État (AME) contrôlés (du point de vue du citoyen)
+- **Titre** : DPT-Pourcentage des dossiers d'aide médicale de l'État (AME) contrôlés (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -462,7 +462,7 @@ Toutefois, l’activité de contrôle ayant été suspendue durant le confinemen
 ## INDICATEUR DPT-2524-2708
 
 <!-- tableau id=p018-t225 pages=18 -->
-DPT-Nombre de retours forcés exécutés (du point de vue du citoyen)
+- **Titre** : DPT-Nombre de retours forcés exécutés (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,7 +505,7 @@ La prévision 2021 est identique à la réalisation 2019. L'année 2020 n'étant
 ## INDICATEUR DPT-2524-7951
 
 <!-- tableau id=p019-t174 pages=19 -->
-DPT-Lutte contre les filières (du point de vue du citoyen)
+- **Titre** : DPT-Lutte contre les filières (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -553,7 +553,7 @@ Afin d’améliorer la lutte contre les filières, la gendarmerie nationale :
 ## INDICATEUR DPT-2524-7971
 
 <!-- tableau id=p019-t707 pages=19 -->
-DPT-Lutte contre les filières (du point de vue du citoyen)
+- **Titre** : DPT-Lutte contre les filières (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -582,7 +582,7 @@ Pour maintenir à la hausse le nombre de procédures réalisées à l’encontre
 ## INDICATEUR DPT-2524-8932
 
 <!-- tableau id=p020-t375 pages=20 -->
-DPT-Nombre d'éloignements et de départs aidés exécutés (du point de vue du citoyen)
+- **Titre** : DPT-Nombre d'éloignements et de départs aidés exécutés (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,7 +613,7 @@ Pour 2021, la prévision repartirait à la hausse, en intégrant les effets plei
 ## INDICATEUR DPT-2524-9277
 
 <!-- tableau id=p021-t170 pages=21 -->
-DPT-Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal (du point de vue du citoyen)
+- **Titre** : DPT-Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -661,7 +661,7 @@ Cette réévaluation de l’objectif conduit à le porter sur 2020 à 11% des in
 ## INDICATEUR DPT-2524-9278
 
 <!-- tableau id=p022-t283 pages=22 -->
-DPT-Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement (du point de vue du citoyen)
+- **Titre** : DPT-Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -729,7 +729,7 @@ Pour remplir ces objectifs, le programme 104 - Intégration et accès à la nati
 ## INDICATEUR DPT-1413-2734
 
 <!-- tableau id=p025-t311 pages=25 -->
-DPT-Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine) (du point de vue du citoyen)
+- **Titre** : DPT-Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine) (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -785,7 +785,7 @@ Sous-indicateur 2  : Pour 2021, il est attendu que le taux de conformité des o
 ## INDICATEUR P104-754-17021
 
 <!-- tableau id=p026-t458 pages=26 -->
-Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR (du point de vue du citoyen)
+- **Titre** : Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -830,7 +830,7 @@ Pour 2021, l’objectif est d’atteindre un nombre plus important qu’en 2020 
 ## INDICATEUR DPT-2206-2735
 
 <!-- tableau id=p027-t376 pages=27 -->
-DPT-Efficacité de la procédure d'instruction d'un dossier de naturalisation (du point de vue du citoyen)
+- **Titre** : DPT-Efficacité de la procédure d'instruction d'un dossier de naturalisation (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -908,7 +908,7 @@ Pour remplir ces objectifs sont mis à contribution les programmes suivants : 1
 ## INDICATEUR DPT-1432-2738
 
 <!-- tableau id=p030-t291 pages=30 -->
-DPT-Délai de l'examen d'une demande d'asile par l'OFPRA (du point de vue du citoyen)
+- **Titre** : DPT-Délai de l'examen d'une demande d'asile par l'OFPRA (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -967,7 +967,7 @@ A compter de la fin de l'année 2022, une fois le déstockage terminé et dans c
 ## INDICATEUR DPT-1432-2907
 
 <!-- tableau id=p031-t640 pages=31 -->
-DPT-Proportion d’affaires en stock enregistrées depuis plus d'un an à la Cour nationale du droit d'asile (du point de vue du citoyen)
+- **Titre** : DPT-Proportion d’affaires en stock enregistrées depuis plus d'un an à la Cour nationale du droit d'asile (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1000,7 +1000,7 @@ Ce phénomène s’est amplifié du fait de la crise sanitaire qui ne permettra 
 ## INDICATEUR DPT-1432-3107
 
 <!-- tableau id=p032-t361 pages=32 -->
-DPT-Taux d’annulation par le Conseil d'Etat des décisions de la Cour nationale du droit d'asile (du point de vue du citoyen)
+- **Titre** : DPT-Taux d’annulation par le Conseil d'Etat des décisions de la Cour nationale du droit d'asile (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1026,7 +1026,7 @@ Le taux d’annulation des décisions de la Cour nationale du droit d’asile de
 ## INDICATEUR DPT-1432-6754
 
 <!-- tableau id=p032-t670 pages=32 -->
-DPT-Nombre d'affaires réglées par agent de greffe à la Cour nationale du droit d'asile (du point de vue du citoyen)
+- **Titre** : DPT-Nombre d'affaires réglées par agent de greffe à la Cour nationale du droit d'asile (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1061,7 +1061,7 @@ Compte tenu des événements récents, le taux de renvoi sera fortement dégrad�
 ## INDICATEUR DPT-1432-6755
 
 <!-- tableau id=p033-t406 pages=33 -->
-DPT-Nombre d'affaires réglées par rapporteur de la Cour nationale du droit d'asile (du point de vue du citoyen)
+- **Titre** : DPT-Nombre d'affaires réglées par rapporteur de la Cour nationale du droit d'asile (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1085,7 +1085,7 @@ Les nombreuses annulations d’audience et le taux de renvoi très élevé en 20
 ## INDICATEUR DPT-1432-8952
 
 <!-- tableau id=p033-t698 pages=33 -->
-DPT-Délai moyen constaté de jugement des affaires (du point de vue du citoyen)
+- **Titre** : DPT-Délai moyen constaté de jugement des affaires (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1123,7 +1123,7 @@ En 2021, la capacité de la Cour à se rapprocher, en moyenne annuelle, des dél
 ## INDICATEUR DPT-1431-2736
 
 <!-- tableau id=p034-t592 pages=34 -->
-DPT-Part des demandeurs d'asile hébergés (du point de vue du citoyen)
+- **Titre** : DPT-Part des demandeurs d'asile hébergés (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,7 +1170,7 @@ La cible 2023 s’élève à 90%. Son amélioration est due à la baisse substan
 ## INDICATEUR DPT-1431-2737
 
 <!-- tableau id=p035-t744 pages=35 -->
-DPT-Part des places occupées par des demandeurs d'asile et autres personnes autorisées (du point de vue du citoyen)
+- **Titre** : DPT-Part des places occupées par des demandeurs d'asile et autres personnes autorisées (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1289,10 +1289,8 @@ P111 Amélioration de la qualité de l'emploi et des relations du travail
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P303 IMMIGRATION ET ASILE
-
 <!-- tableau id=p040-t269 pages=40 -->
-P303 IMMIGRATION ET ASILE
+- **Titre** : P303 IMMIGRATION ET ASILE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1363,10 +1361,8 @@ Le responsable du programme est le directeur général des étrangers en France.
 
 Les politiques portées par le programme 303 « immigration et asile » sont mises en œuvre par les services des préfectures et notamment les services de l’immigration et de l’intégration (SII), les directions régionales des entreprises de la concurrence de la consommation du travail et de l'emploi (DIRRECTE), l’office français de protection des réfugiés et apatrides (OFPRA), l’office français de l’immigration et de l’intégration (OFII), ainsi que par le réseau des ambassades et consulats.
 
-## P104 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
-
 <!-- tableau id=p042-t587 pages=42 -->
-P104 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
+- **Titre** : P104 INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1478,10 +1474,8 @@ Le responsable du programme est le directeur général des étrangers en France.
 
 Le programme est mis en œuvre par les services de la direction de de l’intégration et de l’accès à la nationalité et la direction de l’asile au sein de la direction générale des étrangers en France, les préfectures de région et de département, les services déconcentrés sociaux de l’État (DRJSCS et DDCS) et l’office français de l’immigration et de l’intégration (OFII).
 
-## P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
-
 <!-- tableau id=p046-t263 pages=46 -->
-P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
+- **Titre** : P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1522,10 +1516,8 @@ La responsable du programme est la directrice des Français à l'étranger et de
 
 Les services d’administration centrale de la direction des Français à l'étranger et de l’administration consulaire établissent, conformément aux orientations gouvernementales, la réglementation destinée au réseau consulaire et accompagnent les postes dans son application. En ce qui concerne l’instruction des demandes de visas, la sous-direction pour la politique des visas (SDPV) participe pour le compte du programme 151, et conjointement avec le ministère de l’intérieur, à l’élaboration de la politique d’attribution des visas. Le pilotage et l’organisation des postes consulaires demeurent de la responsabilité du ministère de l’Europe et des affaires étrangères.
 
-## P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
 <!-- tableau id=p047-t389 pages=47 -->
-P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
+- **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,10 +1562,8 @@ L'action n°08 « Immigration, asile et intégration » du programme 216 porte l
 
 Le responsable du programme est le secrétaire général du ministère de l'intérieur.
 
-## P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
 <!-- tableau id=p048-t489 pages=48 -->
-P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
+- **Titre** : P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1605,18 +1595,17 @@ L’école est un droit pour tous les enfants résidant sur le territoire nation
 Les unités pédagogiques pour élèves allophones arrivants (UPE2A) sont confiées à des enseignants formés à l’apprentissage du français langue seconde (FLS) ou langue de scolarisation, qui ont la possibilité de passer une certification complémentaire dans ce domaine.
 
 <!-- tableau id=p049-t382 pages=49 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premier degré au cours des six dernières années :
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premier degré au cours des six dernières années :
 
 |  | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombres d’élèves allophones nouvellement arrivés (EANA) | 21 600 | nd | 25 500 | nd | 29 700 | 29 446 |
 | Effectifs d’EANA en UPE2A et UPE2A-NSA* | 16 022 | nd | 16 900 | nd | 18 702 | 17 398 |
 | Effectifs d’élèves en modules de suivi FLS | nd | nd | nd | nd | 7 624 | 6 772 |
+
+- **Source** : MENJS-DEPP
+- **Champ** : France métropolitaine + DOM (hors Mayotte de 2012 à 2016)
 <!-- /tableau -->
-
-Source : MENJS-DEPP
-
-Champ : France métropolitaine + DOM (hors Mayotte de 2012 à 2016)
 
 *NSA : non scolarisés antérieurement
 
@@ -1637,10 +1626,8 @@ L'action 03 – « Besoins éducatifs particuliers », qui porte les crédits en
 
 La mise en œuvre de ce programme, placé sous la responsabilité du directeur général de l’enseignement scolaire (DGESCO) est fortement déconcentrée : sous l’autorité des recteurs d’académie, l’enseignement primaire est piloté au niveau départemental par les directeurs académiques des services de l’éducation nationale (DASEN). Les centres académiques pour la scolarisation des élèves allophones nouvellement arrivés et des enfants issus de familles itinérantes et de voyageurs (CASNAV) apportent, sous l’autorité des recteurs et des DASEN, leur expertise pédagogique aux écoles qui scolarisent des élèves allophones nouvellement arrivés (EANA) et/ou des enfants issus de familles itinérantes et de voyageurs (EFIV).
 
-## P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p050-t353 pages=50 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1676,18 +1663,17 @@ Dans le cas où la dispersion des élèves ne leur permet pas de bénéficier du
 Les élèves allophones nouvellement arrivés (EANA), non scolarisés antérieurement (NSA), ou très peu, dans leur pays d’origine, sont inscrits dans des unités pédagogiques pour élèves allophones arrivants non scolarisés antérieurement (UPE2A-NSA) pour acquérir dans un premier temps le français oral courant, puis des bases en lecture et écriture. Certains nouveaux arrivants âgés de 16 ans à 18 ans, avec un niveau scolaire trop faible pour suivre un cursus de lycée général ou professionnel, peuvent être accueillis dans le cadre de la mission de lutte contre le décrochage scolaire (MLDS) dans des dispositifs spécifiques visant l’apprentissage du français langue seconde et un parcours de pré-insertion professionnelle. En 2017-2018, 34 255 élèves allophones étaient scolarisés dans le second degré : 27 110 en collège et 6 855 en lycée d’enseignement général et technologique ou en lycée professionnel, soit des augmentations respectives de 10 % et 6 % par rapport à 2016-2017; parallèlement, 1  983 EANA âgés de 16 à 18 ans et de tout petit niveau scolaire (soit + 10 % par rapport à 2016-2017) ont pu être pris en charge et suivis par la mission de lutte contre le décrochage scolaire (MLDS). Les données de l’enquête 2018-2019, en cours de traitement, ne sont pas encore stabilisées.
 
 <!-- tableau id=p051-t615 pages=51 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des sept dernières années :
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des sept dernières années :
 
 |  | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves allophones nouvellement arrivés (EANA) | 23 613 | nd | 27 048 | nd | 30 970 * | 34 255 |
 | Effectifs d’EANA en UPE2A et UPE2A-NSA | 21 232 | nd | 18 601 | nd | 21 755 | 21 516 |
 | Effectifs d’élèves en modules de suivi FLS | nd | nd | nd | nd | 6 577 | nd |
+
+- **Source** : MENJS-DEPP
+- **Champ** : France métropolitaine + DOM (hors Mayotte de 2012 à2016)
 <!-- /tableau -->
-
-Source : MENJS-DEPP
-
-Champ : France métropolitaine + DOM (hors Mayotte de 2012 à2016)
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
@@ -1710,10 +1696,8 @@ Les centres académiques pour la scolarisation des élèves allophones nouvellem
 
 Sont notamment concernés les établissements publics locaux d’enseignement (EPLE) : collèges, lycées d'enseignement général et technologique (LEGT) et lycées d'enseignement professionnel (LP), les services de la mission de lutte contre le décrochage scolaire (MDLS), et le Centre national d’enseignement à distance (CNED).
 
-## P230 VIE DE L'ÉLÈVE
-
 <!-- tableau id=p052-t697 pages=52 -->
-P230 VIE DE L'ÉLÈVE
+- **Titre** : P230 VIE DE L'ÉLÈVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1726,10 +1710,8 @@ P230 VIE DE L'ÉLÈVE
 
 L’action 06 « Actions éducatives complémentaires aux enseignements » du programme 230 « vie de l’élève » porte le financement du dispositif « Ouvrir l’école aux parents », qui favorise le suivi de la scolarité des élèves allophones nouvellement arrivés (EANA) par leurs parents, dans le cadre d’un dialogue confiant avec l’école qui contribue à leur adhésion aux valeurs de la République.
 
-## P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
 <!-- tableau id=p053-t221 pages=53 -->
-P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
+- **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,10 +1791,8 @@ L’EPIC Campus France, sous tutelle du ministère de l’Europe et des affaires
 
 [1] Les étudiants étrangers en mobilité internationale sont des étudiants de nationalité étrangère titulaires d’un diplôme de fin d’études secondaires étranger ou d'un baccalauréat français à l’étranger (lycée AEFE).
 
-## P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
-
 <!-- tableau id=p056-t273 pages=56 -->
-P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
+- **Titre** : P165 CONSEIL D'ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1880,10 +1860,8 @@ Afin de répondre à l’objectif gouvernemental de réduction à six mois du d�
 
 Le relogement de la juridiction sur un site unique, dans les anciens locaux de l’AFPA à Montreuil, doit intervenir courant 2026, le calendrier de cette opération ayant été retardé par l’occupation des bâtiments puis par la crise sanitaire.
 
-## P101 ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- tableau id=p058-t389 pages=58 -->
-P101 ACCÈS AU DROIT ET À LA JUSTICE
+- **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1968,10 +1946,8 @@ L’action 01 « aide juridictionnelle » est mise en œuvre à l'administrati
 
 L’action 02 est mise en œuvre au niveau déconcentré par les cours d’appel qui attribuent des crédits aux CDAD.
 
-## P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
-
 <!-- tableau id=p060-t586 pages=60 -->
-P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
+- **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2025,10 +2001,8 @@ L’estimation 2021 repose sur les hypothèses d’évolution des crédits du pr
 
 Les services participant à l’action sont les services de l’immigration et de l’intégration (SII) mis en place dans 26 départements (préfectures chef-lieu de région et préfectures des départements à enjeu spécifique), les 38 guichets uniques d'accueil des demandeurs d'asile, les 11 pôles régionaux spécialisés pour le traitement de la procédure Dublin, les 42 plateformes de naturalisation ainsi que les services compétents des autres préfectures et des sous-préfectures.
 
-## P176 POLICE NATIONALE
-
 <!-- tableau id=p062-t421 pages=62 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2127,10 +2101,8 @@ Pour répondre au défi des escortes longue distance, la DCSP a mis en place ave
 <!-- p. 66 -->
 <!-- entete-page: 66 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p066-t290 pages=66 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2188,10 +2160,8 @@ Depuis plusieurs années, qu’il agisse seul ou en appui d’autres unités, l'
 
 En outre, l’OCLTI est de plus en plus souvent confronté à des enquêtes portant sur les différentes formes d'exploitation au travail, sources de précarité pour les salariés portant atteinte tant à leurs droits qu’à leur dignité. A cette occasion, l’OCLTI est appelé à détecter des situations de traite des êtres humains aux fins d’exploitation par le travail qui se manifestent sous des intensités diverses allant des conditions de travail ou d’hébergement contraires à la dignité humaine, à la réduction en esclavage, en passant par le travail forcé. Depuis plus de quatre ans, l’OCLTI constate ainsi une nette augmentation des enquêtes en lien avec ce contentieux au cours desquelles plusieurs filières d’immigration irrégulière ont été mises à jour.
 
-## P183 PROTECTION MALADIE
-
 <!-- tableau id=p068-t685 pages=68 -->
-P183 PROTECTION MALADIE
+- **Titre** : P183 PROTECTION MALADIE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2377,10 +2347,8 @@ L’impact de ces mesures exceptionnelles, ainsi que l’impact de la crise sur 
 <!-- p. 74 -->
 <!-- entete-page: 74 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
-
 <!-- tableau id=p074-t147 pages=74 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2394,10 +2362,8 @@ Utilisation des données relatives aux ETPT dédiés aux politiques en faveur de
 
 Les moyens consacrés en 2020 aux politiques en faveur de l'immigration ont été diminués au prorata du schéma d'emploi en ETPT appliqué au programme 124 (-2,5%).  Ces moyens sont reconduits en 2021.
 
-## P147 POLITIQUE DE LA VILLE
-
 <!-- tableau id=p074-t412 pages=74 -->
-P147 POLITIQUE DE LA VILLE
+- **Titre** : P147 POLITIQUE DE LA VILLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2456,10 +2422,8 @@ Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction 
 <!-- p. 76 -->
 <!-- entete-page: 76 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
-
 <!-- tableau id=p076-t152 pages=76 -->
-P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
+- **Titre** : P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2525,10 +2489,8 @@ La responsabilité du programme incombe au directeur général du travail. Il s�
 <!-- p. 78 -->
 <!-- entete-page: 78 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
-
 <!-- tableau id=p078-t152 pages=78 -->
-P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
+- **Titre** : P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

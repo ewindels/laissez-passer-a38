@@ -288,10 +288,8 @@ L’exécution 2015 se caractérise par une consommation d’AE et de CP très s
 <!-- p. 11 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION , FORËT ET AFFAIRES RURALES 11 -->
 
-###### Tableau n° 1 : Synthèse de la gestion des crédits 2015 de la mission AAFAR (en M€)
-
 <!-- tableau id=p011-t268 pages=11 -->
-Tableau n° 1 : Synthèse de la gestion des crédits 2015 de la mission AAFAR (en M€)
+- **Titre** : Tableau n° 1 : Synthèse de la gestion des crédits 2015 de la mission AAFAR (en M€)
 
 |  | Programme 149 › AE | Programme 149 › CP | Programme 154 › AE | Programme 154 › CP | Programme 206 › AE | Programme 206 › CP | Programme 215 › AE | Programme 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -307,9 +305,9 @@ Tableau n° 1 : Synthèse de la gestion des crédits 2015 de la mission AAFAR (e
 | Fonds de concours et attr. produits | 0,01 | 0,01 | 0,36 | 0,36 | 9,58 | 9,58 | 8,72 | 8,72 | 18,68 | 18,68 |
 | Total des crédits disponibles | 271,11 | 253,80 | 2 603,74 | 2 529,78 | 520,21 | 519,86 | 720,55 | 726,62 | 4 115,61 | 4 030,07 |
 | Crédits consommés | 270,10 | 252,61 | 2 601,88 | 2 516,70 | 510,15 | 506,17 | 713,11 | 720,40 | 4 095,24 | 3 995,88 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Les principales impasses sur le programme 154 ont été : le refus d’apurement communautaire (812,4 M€)1, le plan de soutien à l’élevage2 (156,5 M€ en AE et 61,5 M€ en CP), les dépassements par rapport à la prévision sur le dispositif TO-DE (94 M€)3, et les crédits de paiement nécessaires pour mobiliser la contrepartie de crédits du FEADER 2007-2013 pour les prêts bonifiés (40,5 M€) et la modernisation des exploitations (30 M€), ainsi que pour financer les restes à payer des années antérieures de FranceAgriMer (FAM) et de l’ODEADOM (90,7 M€ pour 28,1 M€ de crédits reportés)4.
 
@@ -346,17 +344,15 @@ Comme les années précédentes, la LFI n’a pas doté le fonds national de ges
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Refus d’apurement communautaire (en M€)
-
 <!-- tableau id=p014-t194 pages=14 -->
-Tableau n° 2 : Refus d’apurement communautaire (en M€)
+- **Titre** : Tableau n° 2 : Refus d’apurement communautaire (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant du refus d’apurement | 123,2 | 172,4 | 37,6 | 78,1 | 46,1 | 429,3 | 812,4 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Alors qu’en réponse au relevé d’observations provisoires de la Cour sur la NEB 2014, le MAAF avait indiqué qu’il avait, dans le cadre de la conférence technique d’élaboration du PLF 2016, demandé la budgétisation de 359,4 M€ correspondant à la somme dont l’impact était d’ores et déjà certain sur le budget 2016, aucune somme n’a été prévue en LFI 2016 : 300 M€ ont été pris en charge par anticipation par la LFR 2015 et les 59,4 M€ restants n’ont pas été budgétés.
 
@@ -384,18 +380,16 @@ La Cour s’interroge sur les modalités d’application de la réserve de préc
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Crédits gelés finalement restitués ou annulés hors titre 2 (en M€)
-
 <!-- tableau id=p016-t257 pages=16 -->
-Tableau n° 3 : Crédits gelés finalement restitués ou annulés hors titre 2 (en M€)
+- **Titre** : Tableau n° 3 : Crédits gelés finalement restitués ou annulés hors titre 2 (en M€)
 
 |  | Prog. 149 › AE | Prog. 149 › CP | Prog. 154 › AE | Prog. 154 › CP | Prog. 206 › AE | Prog. 206 › CP | Prog. 215 › AE | Prog. 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits annulés | 7,74 | 27,58 |  |  | 6,00 | 6,00 | 0,46 | 0,06 | 14,2 | 33,64 |
 | Crédits dégelés | 6,22 | 6,22 | 127,87 | 99,97 | 13,77 | 16,78 | 6,35 | 5,15 | 154,21 | 128,12 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Le schéma de fin de gestion a mobilisé la réserve de précaution du programme 154 qui a été intégralement dégelée pour financer une partie du plan élevage (60 M€), un certain nombre de dispositifs sensibles (Sucre DOM, IVD, ICHN, assurance récolte), et l’engagement d’une partie des crédits nécessaires à la mise en place de nouvelles mesures agro-environnementales climatiques (MAEC). Sur le programme 149, un dégel de 6,2 M€ en AE et en CP a été décidé pour l’Office national des forêts (ONF) compte tenu des difficultés rencontrées à l’automne sur les ventes de bois. Sur le programme 206, compte tenu des crises sanitaires et des annulations intervenues en gestion, la part non annulée de la réserve a été dégelée. Sur le programme 215, deux dégels, pour un montant global de 6,35 M€ en AE et 5,15 M€ en CP, ont été nécessaires en fin de gestion pour assurer le financement de loyers et de charges locatives, de frais juridiques et de dépenses informatiques. Les annulations de crédits ont conduit, pour le programme 149, à une baisse des aides allouées aux investissements forestiers. Sur le titre 2, les crédits gelés (1,4 M€ sur le programme 206 et 3,2 M€ sur le programme 215) ont été dégelés en fin d’année pour contribuer au financement de la seconde tranche du litige relatif aux retraites de vétérinaires sanitaires.
 
@@ -432,17 +426,15 @@ La masse salariale (hors contribution au CAS pensions) augmente de 2,1 % par rap
 
 Les autres dépenses de fonctionnement sont essentiellement portées par le programme 206 et le programme 21513. Au niveau de la mission, elles sont accrues en exécution par le montant des refus d’apurement (812,4 M€) qui s’imputent sur les dépenses de fonctionnement du programme 154, ainsi que par le contexte sanitaire dégradé et l’occurrence de crises. Dans cette partie, l’analyse sera faite hors refus d’apurement.
 
-###### Tableau n° 4 : Dépenses de fonctionnement hors T2 (en M€)
-
 <!-- tableau id=p019-t431 pages=19 -->
-Tableau n° 4 :  Dépenses de fonctionnement hors T2 (en M€)
+- **Titre** : Tableau n° 4 :  Dépenses de fonctionnement hors T2 (en M€)
 
 |  | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 186,5 | 191,4 | 234,4 | 182,9 | 144,9 | 149,3 | 195,9 | 212,9 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Par rapport à l’exécution 2014, les AE diminuent de 16 % tandis que les CP augmentent de 16 %. Hors refus d’apurement, les dépenses de fonctionnement représentent 135 % des crédits ouverts en LFI pour les AE et 143 % pour les CP.
 
@@ -459,19 +451,17 @@ Sur le programme 215, les dépenses de fonctionnement s’élèvent à 78,1 M€
 
 Les dépenses d’intervention se montent à 1 575 M€ en AE et 1 466 M€ en CP en 2015 : elles représentent 37 % des crédits de la mission AAFAR, mais 47 % hors refus d’apurement. Ces dépenses sont majoritairement portées par le programme 154 (1 363 M€ en CP) et s’inscrivent souvent en cofinancement de crédits européens. En dépit des évolutions apportées par la réforme de la PAC ou de décisions nationales, ces dépenses restent donc rigides.
 
-###### Tableau n° 5 : Dépenses d’intervention par catégorie (en M€)
-
 <!-- tableau id=p020-t510 pages=20 -->
-Tableau n° 5 :  Dépenses d’intervention par catégorie (en M€)
+- **Titre** : Tableau n° 5 :  Dépenses d’intervention par catégorie (en M€)
 
 |  | Exécution 2013 | Exécution 2014 | LFI 2015 | Exécution 2015 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 1 326,1 | 1 099,4 | 994,7 | 1 161,1 |
 | Dépenses discrétionnaires | 341,3 | 401,2 | 303,4 | 305,1 |
 | Total | 1 667,4 | 1 500,5 | 1 298,1 | 1 466,2 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Le montant des dépenses d’intervention continue de diminuer depuis 2012 (2 105 M€ contre 1 466 M€ en 2015 soit une baisse de 30 %). L’exécution 2015 diminue encore de 2 % par rapport à 2014. Cette baisse globale est toutefois principalement imputable à l’évolution des taux de cofinancement européens et à la réforme de la PAC, plus qu’à des décisions relevant du périmètre national. C’est le cas du transfert de la PNSVA sur le 1er pilier de la PAC (économie de 66 M€ en LFI 2015) et de l’augmentation des taux de cofinancement sur l’ICHN, les prêts à l’installation ou les dotations jeunes agriculteurs.
 
@@ -495,17 +485,15 @@ Comme en 2014, le manque de pilotage de certaines dépenses d’intervention con
 
 #### 2.4 Les dépenses d’investissement
 
-###### Tableau n° 6 : Dépenses d’investissement (M€)
-
 <!-- tableau id=p022-t344 pages=22 -->
-Tableau n° 6 :  Dépenses d’investissement (M€)
+- **Titre** : Tableau n° 6 :  Dépenses d’investissement (M€)
 
 |  | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total mission | 10,1 | 12,3 | 9,2 | 9,9 | 15,6 | 19,7 | 7,8 | 8,6 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Par rapport à l’exécution 2014, les dépenses d’investissement sont en baisse de 15 % en AE et 14 % en CP. Cette baisse est marquée sur le programme 215 (-18 % en AE et - 44 % en CP). Pour la mission AAFAR, les investissements représentent, en LFI, 15,6 M€ en AE et 19,7 M€ en CP soit moins de 1 % des crédits ouverts. L’exécution est marquée par des écarts importants avec la LFI puisque le taux d’exécution s’établit à 50 % pour les AE et 44 % pour les CP. Cette sous-exécution s’explique principalement par des projets de rénovation des infrastructures techniques (systèmes d’information) qui n’ont pas pu être totalement menés à bien sur le réseau de l’administration centrale. Le programme 149 a fait l’objet d’annulations importantes en gestion.
 
@@ -520,18 +508,16 @@ Les opérateurs restent une composante essentielle de la mission AAFAR avec 88 %
 
 Le montant des subventions pour charges de service public (SCSP) enregistre des évolutions comptables en 2015, puisqu’une partie des versements auparavant comptabilisés comme transferts sont désormais comptabilités comme SCSP (18,5 M€).
 
-###### Tableau n° 7 : Le financement des opérateurs de la mission (en M€)
-
 <!-- tableau id=p023-t287 pages=23 -->
-Tableau n° 7 :  Le financement des opérateurs de la mission (en M€)
+- **Titre** : Tableau n° 7 :  Le financement des opérateurs de la mission (en M€)
 
 |  | Exécution 2013 | Exécution 2014 | LFI 2015 | Exécution 2015 |
 | --- | --- | --- | --- | --- |
 | Crédits budgétaires à périmètre courant | 514,7 | 538,2 | 539,3 | 543,4 |
 | Taxes affectées | 127 | 65 | 73,3 | ND |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 À périmètre courant, les crédits budgétaires versés aux opérateurs se montent à 543,4 M€ dont 530,9 M€ de SCSP et 12,5 M€ de dotation en fonds propres versés à l’ASP15. La LFI est légèrement dépassée (+4 M€).
 
@@ -548,29 +534,25 @@ Les taxes affectées augmentent de 42 % entre 2014 et 2015 (prévisionnel) mais 
 
 Entre 2014 et 2015, le nombre d’emplois rémunérés sous plafond diminue de 277 ETP (après - 400 ETP entre 2013 et 2014)19. Les effectifs hors plafond s’établissent à 800 ETPT, dont 372 au sein de l’ASP et 243 au sein de l’ONF20. La masse salariale des opérateurs augmente néanmoins de 0,6 % : cette légère augmentation relève principalement de l’ONF, de l’ASP et de l’Anses (+1% chacun).
 
-###### Tableau n° 8 : Masse salariale des opérateurs de la mission (en M€)
-
 <!-- tableau id=p024-t351 pages=24 -->
-Tableau n° 8 :  Masse salariale des opérateurs de la mission (en M€)
+- **Titre** : Tableau n° 8 :  Masse salariale des opérateurs de la mission (en M€)
 
 |  | BI 2014 | Exécution 2014 | BI 2015 | Exécution 2015 |
 | --- | --- | --- | --- | --- |
 | Masse salariale totale | 909,3 | 905,0 | 915,0 | ND |
+
+- **Source** : MAAF
 <!-- /tableau -->
 
-Source : MAAF
-
-###### Tableau n° 9 : Plafond d’emplois des opérateurs de la mission
-
 <!-- tableau id=p024-t448 pages=24 -->
-Tableau n° 9 :  Plafond d’emplois des opérateurs de la mission
+- **Titre** : Tableau n° 9 :  Plafond d’emplois des opérateurs de la mission
 
 |  | Exécution 2014 | LFI 2015 | Exécution 2015 | LFI 2016 |
 | --- | --- | --- | --- | --- |
 | Plafond d’emplois (ETPT) | 14 798 | 15 005 | ND | 14 456 |
-<!-- /tableau -->
 
-Source : MAAF
+- **Source** : MAAF
+<!-- /tableau -->
 
 Les dépenses de fonctionnement des opérateurs sont stables entre 2014 et 2015 (448,8 M€ contre 448,4 M€ en 2014)21.
 
@@ -776,10 +758,8 @@ Depuis le bilan 2013 de l’Etat, sont passées au titre des dépenses d’apure
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Annexe n° 2 : Principales dépenses fiscales de la mission AAFAR
-
 <!-- tableau id=p036-t216 pages=36 -->
-Annexe n° 2 :  Principales dépenses fiscales de la mission AAFAR
+- **Titre** : Annexe n° 2 :  Principales dépenses fiscales de la mission AAFAR
 
 | Intitulé de la mesure | Intitulé de la mesure | 2014 | 2015 (prev) | 2016 (prev) |
 | --- | --- | --- | --- | --- |
@@ -794,6 +774,6 @@ Annexe n° 2 :  Principales dépenses fiscales de la mission AAFAR
 | Remboursement partiel de la TICPE | 800405 | 116 | 105 | 160 |
 | Taux réduit de TVA sur l’alimentation du bétail | 730212 | 26 | 26 | 26 |
 | Total |  | 2 866 | 2 891 | 2 884 |
-<!-- /tableau -->
 
-Source : PAP 2016
+- **Source** : PAP 2016
+<!-- /tableau -->

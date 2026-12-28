@@ -25,7 +25,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 PATRIMOINE I
 
@@ -42,7 +41,6 @@ Situé, comme la Cour des comptes, à équidistance du Gouvernement et du Parlem
 Le CPO peut être chargé, à la demande du Premier ministre ou des commissions de l’Assemblée nationale et du Sénat chargées des finances et des affaires sociales, de réaliser des études relatives à toute question relevant de sa compétence. Il peut également être saisi pour avis, dans les mêmes conditions, en vue d'apprécier les incidences économiques, sociales, budgétaires et financières de toute modification de la législation ou de la réglementation en matière d'impositions de toutes natures ou de cotisations sociales (article L. 411-3 du CJF).
 
 <!-- p. 4 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 II CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -64,14 +62,11 @@ Le rapport général comme les rapports particuliers, sont rendus publics et son
 
 <!-- p. 5 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 PATRIMOINE III
 
-## Les rapports du Conseil des prélèvements obligatoires
-
 <!-- tableau id=p005-t243 pages=5 -->
-Les rapports du Conseil des prélèvements obligatoires
+- **Titre** : Les rapports du Conseil des prélèvements obligatoires
 
 |  |  |
 | --- | --- |
@@ -93,10 +88,9 @@ Les rapports du Conseil des prélèvements obligatoires
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p006-t182 pages=6 -->
-IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
+- **Titre** : IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
 |  |  |
 | --- | --- |
@@ -109,10 +103,8 @@ IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 | › Septembre 2005 | Fiscalité et environnement |
 <!-- /tableau -->
 
-## Les études et avis à la demande du Premier ministre et du Parlement
-
 <!-- tableau id=p006-t453 pages=6 -->
-Les études et avis à la demande du Premier ministre et du Parlement
+- **Titre** : Les études et avis à la demande du Premier ministre et du Parlement
 
 |  |  |
 | --- | --- |
@@ -128,7 +120,6 @@ Les études et avis à la demande du Premier ministre et du Parlement
 
 <!-- p. 7 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 PATRIMOINE V
 
@@ -175,7 +166,6 @@ Juillet 2021 Note n° 2 – Les enjeux pour la France des négociations à l’O
 Juillet 2021 Note n° 1 – Quel taux pour l’impôt sur les sociétés en France ?
 
 <!-- p. 8 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -202,10 +192,9 @@ VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
 <!-- p. 9 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p009-t182 pages=9 -->
-PATRIMOINE VII
+- **Titre** : PATRIMOINE VII
 
 |  |  |
 | --- | --- |
@@ -221,7 +210,6 @@ PATRIMOINE VII
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p010-t142 pages=10 -->
 | VIII › Le | CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES › Conseil des prélèvements obligatoires est présidé par |
@@ -254,7 +242,6 @@ Ont participé à la première phase des travaux sur ce rapport en tant que memb
 
 <!-- p. 11 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 PATRIMOINE IX
 
@@ -291,7 +278,6 @@ Les études préliminaires au rapport (« rapports particuliers ») ont été ef
 Par ailleurs, ont été auditionnés par le Conseil :
 
 <!-- p. 12 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 X CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -309,7 +295,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 13 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 1 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 # Sommaire
 
@@ -341,7 +326,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 14 -->
 <!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
     - 4.3. Des incitations fiscales peu adaptées aux besoins à venir de l’économie — p. 93
@@ -372,7 +356,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 15 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
   - 3.3. Mettre fin à la dégressivité de l’imposition des plus hauts patrimoines — p. 192
@@ -381,7 +364,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 17 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 5 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 # Synthèse du rapport
 
@@ -399,7 +381,6 @@ L’imposition de la détention, recentrée sur l’immobilier, demeure très in
 
 <!-- p. 18 -->
 <!-- entete-page: 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La taxation des donations et successions reste contrainte par des taux élevés et une assiette fortement réduite par différents dispositifs dérogatoires dont l’impact est croissant, surtout lorsqu’il se cumule : assurance-vie, démembrement de propriété, pacte Dutreil notamment.
 
@@ -415,7 +396,6 @@ Les données disponibles sur l’imposition de la détention et de la transmissi
 
 <!-- p. 19 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 7 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le contexte démographique, juridique et économique justifie cependant pleinement de ne pas retarder d’autres réformes visant à corriger les principales distorsions d’imposition qui nuisent à l’efficacité économique, créent un sentiment d’injustice et fragilisent l’acceptation de l’impôt. En l’absence d’un consensus sur le bon niveau des prélèvements obligatoires sur le patrimoine, le présent rapport présente des recommandations dont l’impact serait globalement neutre pour les finances publiques.
 
@@ -429,7 +409,6 @@ La deuxième exigence est d’accompagner les évolutions démographiques et soc
 
 <!-- p. 20 -->
 <!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Cela permettrait de répondre aux enjeux démographiques du vieillissement de la population, notamment lors des successions, mais aussi d’adapter la fiscalité aux enjeux de familles où les enfants sont moins nombreux ou totalement absents, et où les testateurs souhaitent transmettre leur patrimoine dans un cercle plus large. L’adaptation des modalités de paiement des droits de mutation à titre gratuit, la limitation des droits sur les partages, une évolution mesurée de la réserve héréditaire, un nouvel abattement pour la transmission à l’enfant du conjoint, enfin une réduction des taux de DMTG (droits de mutation à titre gratuit) en ligne indirecte constituent des réponses utiles à ces défis.
 
@@ -443,7 +422,6 @@ Une imposition de la détention mieux conçue est également souhaitable afin de
 
 <!-- p. 21 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 9 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 n’interdit pas d’intégrer les biens professionnels dans l’assiette d’une imposition sur le patrimoine, mais s’assure que ces biens sont, dans les faits, à la disposition du contribuable et que celle-ci n’est pas confiscatoire au regard des revenus réellement perçus par le contribuable. Sa jurisprudence rend l’intervention d’un plafonnement obligatoire, au moins au-delà d’un taux marginal de 1,8 % : ce plafonnement réduit mécaniquement la progressivité de l’impôt. Au plan économique, une imposition récurrente des biens professionnels est de nature à peser sur les décisions d’investissement et la compétitivité de l’économie française. Une imposition de ces biens à la transmission présente des effets économiques plus limités, dans un cadre constitutionnel beaucoup plus ouvert.
 
@@ -457,7 +435,6 @@ Ces deux scénarios chiffrés diffèrent en termes d’ambition des mesures d’
 
 <!-- p. 22 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 10 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 # Synthèse des recommandations
 
@@ -477,7 +454,6 @@ Recommandation n° 4 : continuer à rapprocher l’imposition des revenus tirés
 
 <!-- p. 23 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 11 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Recommandation n° 6 : rapprocher le traitement fiscal des sommes transmises au titre de l’assurance-vie de celui de l’ensemble des transmissions en appliquant le barème des droits de mutation à titre gratuit (DMTG) en ligne directe à partir de la tranche marginale à 20 %.
 
@@ -501,7 +477,6 @@ Recommandation n° 11 : pour renforcer la liberté de tester tout en préservant
 
 <!-- p. 24 -->
 <!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Recommandation n° 14 : engager une réflexion sur le traitement fiscal des donations en nue-propriété.
 
@@ -521,7 +496,6 @@ Recommandation n° 17.2 : restreindre le champ du pacte Dutreil aux seuls actifs
 
 <!-- p. 25 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 13 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 # Introduction
 
@@ -535,7 +509,6 @@ Après 1945, alors que la progressivité atteint l’ensemble des revenus, capit
 
 <!-- p. 26 -->
 <!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 À partir du milieu des années 1970, le retour du débat sur la création d’un impôt sur le patrimoine va précipiter l’imposition des plus-values à l’IR en 1976, avec un taux de 15 % moyennant un abattement très élevé. En 1981, l’imposition sur la détention du patrimoine voit le jour, avec un débat marqué dès l’origine par la tension entre des taux élevés et des abattements massifs, notamment sur les biens professionnels, débat encadré par les nombreuses décisions du Conseil constitutionnel conduisant au plafonnement de l’impôt sur la fortune par rapport au revenu. Les taux augmentent sur l’imposition des successions et donations, alors que les abattements sont rognés par l’inflation.
 
@@ -551,12 +524,9 @@ L’ensemble de la fiscalité sur le patrimoine des ménages représente en 2024
 
 <!-- p. 27 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 15 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 1 : Prélèvements obligatoires sur le patrimoine des ménages en 2024
 
 <!-- tableau id=p027-t212 pages=27 -->
-Tableau n° 1 : Prélèvements obligatoires sur le patrimoine des ménages en 2024
+- **Titre** : Tableau n° 1 : Prélèvements obligatoires sur le patrimoine des ménages en 2024
 
 | Fait générateur | Impôt | Recettes (en Md€) | Part du total |
 | --- | --- | --- | --- |
@@ -569,9 +539,9 @@ Tableau n° 1 : Prélèvements obligatoires sur le patrimoine des ménages en 20
 | Mutations de patrimoine | Droits de mutation à titre gratuit | 20,8 | 18 % |
 |  | Droits de mutation à titre onéreux | 14,7 | 13 % |
 | Total |  | 113,2 | 100 % |
-<!-- /tableau -->
 
-Source : Comptes nationaux 2024 – Base 2020, Insee.
+- **Source** : Comptes nationaux 2024 – Base 2020, Insee.
+<!-- /tableau -->
 
 Ces recettes sont amputées de 10,8 Md€ de dépenses fiscales classées comme telles dans le tome 2 du Recueil des Voies et moyens5 et de 8,1 Md€ de dépenses fiscales déclassées.
 
@@ -579,7 +549,6 @@ Ces recettes sont amputées de 10,8 Md€ de dépenses fiscales classées comme 
 
 <!-- p. 28 -->
 <!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le précédent rapport du Conseil des prélèvements obligatoires6 relevait en 2018 quatre séries de défauts principaux du système d’imposition du capital des ménages : son excessive complexité et sa faible lisibilité, sa difficulté à atténuer la dynamique déjà forte de concentration du capital, les insuffisantes adaptations aux évolutions économiques et démographiques, enfin l’inadaptation de l’imposition des non-résidents dans un contexte de mobilité internationale croissante.
 
@@ -591,7 +560,6 @@ Le rapport se compose de trois chapitres. L’imposition du patrimoine demeure e
 
 <!-- p. 29 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 17 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 # Chapitre I – Une imposition complexe, inégalitaire et source de distorsions économiques
 
@@ -609,7 +577,6 @@ En France, la valeur du patrimoine des ménages a presque triplé en euros coura
 
 <!-- p. 30 -->
 <!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Cette évolution s’est cependant fortement infléchie depuis la crise financière. Depuis 2010, le patrimoine net des ménages n’a progressé que de 2,3% en moyenne en euros courants, contre 2,0% pour le revenu disponible net.
 
@@ -655,7 +622,6 @@ Source : CPO, à partir des données de l’OCDE
 
 <!-- p. 31 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 19 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 De récents travaux de recherche du World inequality lab8 confirment l’augmentation extrêmement forte, à l’échelle mondiale du ratio richesse/revenu, passant d'environ 391 % du produit intérieur net mondial en 1980 à plus de 627 % en 2025, une augmentation sans précédent dans l'histoire. Les rendements moyens du capital ont légèrement diminué, passant de 7,5 % à 5,6 %, mais sont restés bien supérieurs aux taux de croissance des revenus. Pour la France, l’étude du WID montre que la richesse privée nette est passée de 200 % à 300 % entre 1950 et 1995, puis a fortement augmenté dans les trente dernières années pour atteindre 600%.
 
@@ -669,7 +635,6 @@ Les dettes représentent une part limitée du patrimoine brut des ménages. La F
 
 <!-- p. 32 -->
 <!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 3 : dette et patrimoine moyen des ménages en 2022
 
@@ -715,7 +680,6 @@ En France, le patrimoine financier représente seulement 30 % du patrimoine des 
 
 <!-- p. 33 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 21 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 4 : taux de détention par grand type d'actifs et endettement en France, entre 2010 et 2024
 
@@ -725,7 +689,6 @@ La détention d’une assurance-vie est corrélée à l’âge. 26% des moins de
 
 <!-- p. 34 -->
 <!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 5 : taux de détention de certains produits financiers en 2024
 
@@ -763,7 +726,6 @@ L’importance du patrimoine immobilier est commune à l’ensemble des pays mem
 
 <!-- p. 35 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 23 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 France et 58 % en Italie9. Le recours à l’emprunt pour financer l’acquisition de la résidence principale dépend également des pays considérés10.
 
@@ -777,7 +739,6 @@ Source : Insee Références, Revenus et patrimoine des ménages, édition 2024, 
 
 <!-- p. 36 -->
 <!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La courbe de Lorenz11 ,qui reprend les données de l’enquête Histoire de vie et patrimoine réalisée par l’Insee, montre encore plus clairement ces différences dans la composition des patrimoines : en 2021, les 10 % les plus aisés détenaient environ 50 % du patrimoine brut hors reste12 en France (courbe rouge), tandis que les 50 % les plus pauvres n’en détenaient que 8 %. Ces même 10 % les plus aisés détenaient 99 % du patrimoine professionnel total en France.
 
@@ -791,7 +752,6 @@ Note : Les ménages sont classés par ordre croissant de patrimoine (brut hors r
 
 <!-- p. 37 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 25 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 A contrario, les individus les plus jeunes et ceux exerçant des professions d’ouvriers ou d’employés détiennent en moyenne un patrimoine plus faible et moins diversifié que la population décrite précédemment, avec une concentration du patrimoine sur les livrets.
 
@@ -805,7 +765,6 @@ Ces différences de richesse peuvent aussi refléter des effets de cohorte : la 
 
 <!-- p. 38 -->
 <!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 En France, en moyenne, la tranche d’âge 60-69 ans, en 2021, détient le plus haut montant de patrimoine net (361 400 €16). Cette agrégation du patrimoine brut cache des disparités selon la catégorie de patrimoine. La courbe de patrimoine détenu est ainsi, pour les actifs financiers, constamment croissante avec l’âge jusqu’à 75 ans, puis stable. Elle est, pour le patrimoine professionnel, croissante jusqu’à 50 ans, puis résolument décroissante au-delà et, pour le patrimoine immobilier, croissante jusqu’à 53 ans, stable jusqu’à 75 ans, et décroissante au-delà.
 
@@ -829,7 +788,6 @@ Note : Les courbes sont lissées pour rendre les tendances plus visibles. Champ 
 
 <!-- p. 39 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 27 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 1.2.3. Les écarts de patrimoine s’accroissent en fonction du genre
 
@@ -847,7 +805,6 @@ Arrondel et Masson19 rappelaient en 2016 les trois facteurs importants influant 
 
 <!-- p. 40 -->
 <!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Ils montraient, suite à la crise de 2008, un changement important de pratiques, avec une diminution de 50 % du nombre d’actionnaires entre 2008 et 2015, et une progression concomitante des dépôts sur les livrets réglementés. Plutôt que les ressources disponibles, l’aversion au risque ou la préférence temporelle, l’enquête réalisée mettait en lumière le poids déterminant de la perception de l’avenir dégradée, après la crise des dettes souveraines de 2011, qui avait pour conséquence des anticipations négatives sur la rentabilité des actions.
 
@@ -861,7 +818,6 @@ La hiérarchie n’est pas la même sur le placement de l’épargne dans ces di
 
 <!-- p. 41 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 29 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’approche est radicalement différente chez les épargnants américains qui, selon une enquête récente22, mettent au premier rang le marché boursier (27 %), devant l’immobilier (24 %), l’épargne liquide et les certificats de dépôt (21 %).
 
@@ -875,7 +831,6 @@ En termes de placements, la préférence va par ailleurs à des produits peu ren
 
 <!-- p. 42 -->
 <!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 1.4. Le patrimoine se concentre et la part de la richesse héritée croît
 
@@ -889,7 +844,6 @@ Selon les données du World Inequality Lab, en 2023, 10 % de la population adult
 
 <!-- p. 43 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 31 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 9 : distribution du patrimoine personnel dans une sélection de pays de l’OCDE
 
@@ -943,7 +897,6 @@ Source : CPO d’après Insee Focus n°287, 25 janvier 2023, et Histoire de vie 
 
 <!-- p. 44 -->
 <!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 1.3.2. Une concentration croissante en France depuis 2009
 
@@ -987,7 +940,6 @@ L’inégale répartition des revenus du patrimoine s’est également renforcé
 
 <!-- p. 45 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 33 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 1.3.3. Des écarts de niveau de richesse amplifiés par les différences de composition
 
@@ -1007,7 +959,6 @@ de revenus par an en 2022 et les foyers à très haut patrimoine (THP) qui poss�
 
 <!-- p. 46 -->
 <!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 détenu est en forte croissance depuis les années 1990 dans les pays étudiés à l’exception de la Suède30.
 
@@ -1059,7 +1010,6 @@ En France, la part d’héritages d’une valeur au moins égale à 100 000 € 
 
 <!-- p. 47 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 35 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 13 : répartition des héritages selon leur montant et le revenu disponible du ménage des héritiers
 
@@ -1075,7 +1025,6 @@ Plusieurs tendances démographiques vont amplifier ces phénomènes dans un proc
 
 <!-- p. 48 -->
 <!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 En outre, l’allongement de la durée de vie va reporter les transmissions patrimoniales, accentuant le rythme de diminution du patrimoine relatif des jeunes générations. Les projections de l’Insee sur l'âge moyen auquel on hérite (par donation ou succession) sont de 55 ans en 2035 et 60 ans en 2070, alors que cet âge était de 42 ans en 198037. La facilitation des donations, notamment la loi TEPA de 2007, ne semble pas avoir limité la concentration patrimoniale par âge.
 
@@ -1087,12 +1036,9 @@ Le patrimoine des ménages est imposé à plusieurs étapes : lors de sa détent
 
 <!-- p. 49 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 37 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 2 : schéma simplifié de l’architecture des prélèvements obligatoires sur le patrimoine des ménages
 
 <!-- tableau id=p049-t224 pages=49 -->
-Tableau n° 2 :  schéma simplifié de l’architecture des prélèvements obligatoires sur le patrimoine des ménages
+- **Titre** : Tableau n° 2 :  schéma simplifié de l’architecture des prélèvements obligatoires sur le patrimoine des ménages
 
 | Motif de taxation | Motif de taxation | Motif de taxation | Motif de taxation | Assiette | Assiette | Impôt | Impôt | PS |  | Rendement (2024, en Md€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,13 +1055,12 @@ Tableau n° 2 :  schéma simplifié de l’architecture des prélèvements oblig
 | › | Transmission |  | Transactions |  | Prix d’achat du | DMTO |  | / | 14,7 |  |
 | › |  |  | immobilières |  | bien |  |  |  |  |  |
 | › |  | Donations et successions |  |  | Valeur du patrimoine transmis | DMTG |  | / | 20,8 |  |
-<!-- /tableau -->
 
-Source : comptabilité nationale Insee, Data on taxation trends, Commission européenne
+- **Source** : comptabilité nationale Insee, Data on taxation trends, Commission européenne
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le rendement de ces prélèvements représente 113,2 Md€ en 2024, soit 3,9 % du PIB, qui se répartissent comme suit : 64,3 Md€ sur la détention et la transmission, soit 0,4 % du patrimoine net des ménages ; 48,9 Md€ sur les revenus du patrimoine, soit 11,6 % des revenus du patrimoine des ménages.
 
@@ -1137,7 +1082,6 @@ Note : Les prélèvements obligatoires sur les revenus du capital et plus-values
 
 <!-- p. 51 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 39 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La part des prélèvements sur les revenus du patrimoine dans le PIB qui avait diminué après l’imposition des revenus mobiliers au barème en 2014 est d’abord remontée depuis l’instauration du prélèvement forfaitaire unique (PFU) en 2018, mais est retombée à 1,5 % du PIB en 2023.
 
@@ -1153,7 +1097,6 @@ La France se caractérise au sein de l’OCDE par une imposition du patrimoine f
 
 <!-- p. 52 -->
 <!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’imposition de la détention et des mutations du patrimoine représente, en 2022, en moyenne 1,8 % du PIB des pays membres de l’OCDE. La France arrive en quatrième position à 3,7 % du PIB, juste derrière Israël, le Royaume-Uni (4,0 %) et la Corée (3,8%), et nettement au-dessus de la Belgique (3,3 %), de l’Espagne (2,6 %), de l’Italie (2,5 %), de la Suisse (2,2 %) ou de l’Allemagne (1,1 %). En parts relatives de l’ensemble des prélèvements obligatoires, la France ne se classe qu’au huitième rang, avec 8,1 %, loin derrière le Royaume-Uni (11,3 %) et les États-Unis (10,6 %), mais significativement au-dessus de la moyenne de l’OCDE (5,3 %).
 
@@ -1165,7 +1108,6 @@ Par rapport à ses voisins européens, la France continue cependant à se distin
 
 <!-- p. 53 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 41 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 16 : impôts sur le stock de capital en % du PIB (impôts sur propriété immobilière, successions, donations, transactions immobilières, …)
 
@@ -1183,7 +1125,6 @@ Pour l’imposition des revenus du capital, les données de l’Union européenn
 
 <!-- p. 54 -->
 <!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 17 : impôts sur les revenus du capital des ménages (en % du PIB)
 
@@ -1209,7 +1150,6 @@ Depuis la suppression de l’impôt de solidarité sur la fortune (ISF) en 2018,
 
 <!-- p. 55 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 43 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 18 : rendement des PO sur la détention de patrimoine depuis 2012
 
@@ -1225,7 +1165,6 @@ Le rendement des taxes foncières croît en euros constants de 15,9 Md€ en 201
 
 <!-- p. 56 -->
 <!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Les montants de la TFPB et de la TFPNB correspondent à la valeur locative cadastrale (VLC)41 fixée par l’administration fiscale multiplié par le taux fixé par les collectivités locales. La loi de finances pour 2020 a prévu une révision des VLC pour mieux prendre en compte la réalité économique. La réforme a été reportée pour les locaux particuliers au 1er janvier 2028 par la loi de finances pour 2023. Un nouveau report au 1er janvier 2031 est envisagé dans le PLF 2026.
 
@@ -1239,7 +1178,6 @@ ménagère. Les logements vacants ou les résidences secondaires font l’objet 
 
 <!-- p. 57 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 45 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 19 : taxe foncière nette en pourcentage du patrimoine immobilier brut, en 2017
 
@@ -1261,7 +1199,6 @@ Depuis la loi de finances pour 2018, l’impôt sur la fortune immobilière (IFI
 
 <!-- p. 58 -->
 <!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 C’est un impôt progressif doté de six tranches d’imposition, avec un taux marginal maximal de 1,5 % (au-dessus de 10 M€). Un abattement de 30% est prévu sur la résidence principale, tandis que le redevable peut imputer sur son imposition 75% du montant de dons effectués au profit de certains organismes d’intérêt général44, dans la limite de 50 000 €. Le montant d’IFI est plafonné à hauteur de 75% des revenus.
 
@@ -1275,7 +1212,6 @@ La littérature scientifique avait relevé des effets importants des dernières 
 
 <!-- p. 59 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 47 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 2.3. Une simplification inachevée des prélèvements sur les revenus du patrimoine
 
@@ -1315,7 +1251,6 @@ Institut des politiques publiques, octobre. Bach L., Bozio A., Fize É., Guillou
 
 <!-- p. 60 -->
 <!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Avant la réforme de 2018, la principale évolution de cette imposition était l’augmentation particulièrement forte du taux global des prélèvements sociaux sur les revenus du capital et les plus-values de cession, passé en plusieurs étapes de 2,9 % en 1996 à 17,2 % en 201848. De ce fait, la part de ces prélèvements dans le PIB a augmenté de 0,68 % en 2010 à 1,2 % en 2024.
 
@@ -1333,7 +1268,6 @@ Les réformes de la fiscalité des revenus du capital de 2013 et 2018 ont entra�
 
 <!-- p. 61 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 49 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Il ressort des analyses conduites par le CPO comme par le comité d’évaluation des réformes de la fiscalité du capital piloté par France Stratégie51 , que les taux marginaux et moyens d’imposition des revenus du capital en France se sont rapprochés de ceux des autres pays membres de l’OCDE, que la mise en place du PFU a encouragé la distribution de dividendes (les dividendes déclarés par les ménages sont passés d’environ 14 Md€ de 2013 à 2017 à 23 Md€ entre 2018 et 2020) et les cessions de valeurs mobilières, avec des recettes fiscales supérieures aux anticipations. Les données fiscales disponibles confirment ces effets.
 
@@ -1373,7 +1307,6 @@ Contrairement au remplacement de l’ISF par l’IFI, la mise en place du PFU, c
 
 <!-- p. 62 -->
 <!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Des mouvements opposés des flux de dividendes en réponse aux réformes, il peut être tiré la conclusion que la réforme du PFU s’est auto-financée à court terme, comme le CPO l’a observé dans son rapport d’octobre 2025 sur l’imposition des revenus. Ces mouvements illustrent aussi l’importance, d’une part, d’évaluer l’efficacité des réformes sur la fiscalité du patrimoine à l’aune des effets de comportement qu’elles induisent et, d’autre part, d’apporter une certaine stabilité dans la fiscalité du capital afin d’orienter les anticipations des agents économiques et d’éviter des comportements de thésaurisation dans l’attente d’une fiscalité future espérée plus avantageuse.
 
@@ -1389,7 +1322,6 @@ Pour les revenus issus de la location nue, le régime micro-foncier s’applique
 
 <!-- p. 63 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 51 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Pour les revenus issus de la location meublée, si les revenus locatifs annuels du foyer fiscal sont inférieurs à 23 000 € ou si les revenus locatifs sont inférieurs au montant total des autres revenus d’activité du foyer, le statut de loueur en meublé non professionnel (LMNP) s’applique. Le régime micro-BIC s’applique53 d’une part, avec un abattement forfaitaire de 50 %, aux revenus locatifs tirés des locations meublées de longue durée, des chambres d’hôtes et des meublés de tourisme classés lorsque ces revenus sont inférieurs à 77 700 €, d’autre part, avec un abattement forfaitaire de 30% aux revenus locatifs tirés des meublés de tourisme non classés lorsqu’ils sont inférieurs à 15 000 €. Au-delà de ces deux seuils, le régime réel s’applique : les revenus sont soumis au barème de l’IR après déduction des charges réelles et de l’amortissement (logement et meubles).
 
@@ -1401,7 +1333,6 @@ Les revenus fonciers déclarés ont fortement augmenté de 2012 à 201854. À co
 
 <!-- p. 64 -->
 <!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 22 : montant total de revenus fonciers (régime réel + micro) déclarés depuis 2012
 
@@ -1431,7 +1362,6 @@ Dans son rapport Pour une fiscalité du logement plus cohérente, publié en dé
 
 <!-- p. 65 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 53 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 2.3.3. Un traitement spécifique des plus-values immobilières
 
@@ -1443,7 +1373,6 @@ Le régime de droit commun des plus-values immobilières prévoit une imposition
 
 <!-- p. 66 -->
 <!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 2.3.4. Des régimes dérogatoires nombreux et coûteux
 
@@ -1451,10 +1380,8 @@ Les dépenses fiscales liées à l’imposition des revenus du patrimoine repré
 
 Les principales dépenses fiscales portent sur l’immobilier et l’épargne réglementée.
 
-##### Tableau n° 3 : les dix principales dépenses fiscales liées à l’imposition des revenus du patrimoine en 2023
-
 <!-- tableau id=p066-t448 pages=66 -->
-Tableau n° 3 :  les dix principales dépenses fiscales liées à l’imposition des revenus du patrimoine en 2023
+- **Titre** : Tableau n° 3 :  les dix principales dépenses fiscales liées à l’imposition des revenus du patrimoine en 2023
 
 |  | N° DF | Dépense fiscale |  | En M€ |
 | --- | --- | --- | --- | --- |
@@ -1473,21 +1400,18 @@ Tableau n° 3 :  les dix principales dépenses fiscales liées à l’imposition
 
 <!-- p. 67 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 55 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p067-t176 pages=67 -->
 |  |  |  |
 | --- | --- | --- |
 | 140102 | Exonération des intérêts des livrets A | 395 |
 | 110252 | Réduction d'impôt sur le revenu, majorée, en faveur de l'investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu'au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l'offre et la demande de logements accompagnée d'une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire | 239 |
+
+- **Source** : CPO d’après PLF 2025, annexe 2 Voies et moyens
 <!-- /tableau -->
 
-Source : CPO d’après PLF 2025, annexe 2 Voies et moyens
-
-##### Tableau n° 4 : les quatre principales dépenses fiscales déclassées liées à l’imposition des revenus du patrimoine, 2023
-
 <!-- tableau id=p067-t399 pages=67 -->
-Tableau n° 4 :  les quatre principales dépenses fiscales déclassées liées à l’imposition des revenus du patrimoine, 2023
+- **Titre** : Tableau n° 4 :  les quatre principales dépenses fiscales déclassées liées à l’imposition des revenus du patrimoine, 2023
 
 | N° DF | Dépense fiscale déclassée | En M€ |
 | --- | --- | --- |
@@ -1495,15 +1419,14 @@ Tableau n° 4 :  les quatre principales dépenses fiscales déclassées liées �
 | 100112 | Déduction des cotisations versées au titre de l'épargne individuelle et facultative : PERP et produits assimilés (PREFON, COREM et CGOS) | 1 605 |
 | 150113 | Exonération des plus-values de cession des résidences principales | 1 345 |
 | 190101 | Déduction du revenu imposable des cotisations de retraite ou de prévoyance complémentaire versées à titre facultatif par les non-salariés et leurs conjoints collaborateurs | 1 166 |
-<!-- /tableau -->
 
-Source : CPO d’après PLF 2025, annexe 2 Voies et moyens
+- **Source** : CPO d’après PLF 2025, annexe 2 Voies et moyens
+<!-- /tableau -->
 
 Les revenus fonciers et les réductions ou crédits d’impôts (RI/CI) afférents aux investissements locatifs constituent la part la plus importante des dépenses fiscales liées à l’imposition des revenus du patrimoine. Ce sont notamment la déduction des dépenses de réparations et d'amélioration, les réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel) ou le dispositif Scellier intermédiaire d’investissement locatif. Deux éléments déclassés s’y ajoutent : l’abattement par année de détention pour la cession de biens ou droits immobiliers et l’exonération pour la cession de la résidence principale. Le coût de l’absence de taxation des loyers implicites n’est pas évalué dans le cadre des annexes au projet de loi de finances. Botey et Chapelle (2024) l’estiment entre 9 et 11 Md€ en 201061.
 
 <!-- p. 68 -->
 <!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Encadré 1 : le traitement fiscal dérogatoire des bois et forêts et des
 
@@ -1519,7 +1442,6 @@ Les exonérations de revenus de capitaux mobiliers représentent un total de 2,8
 
 <!-- p. 69 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 57 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Parmi les différents produits faisant l’objet d’un traitement dérogatoire, on peut mettre en avant :
 
@@ -1535,7 +1457,6 @@ Le traitement fiscal de l’épargne retraite mérite une attention particulièr
 
 <!-- p. 70 -->
 <!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Ces dispositifs dérogatoires peuvent nuire aux objectifs globaux assignés à la politique fiscale. La multiplicité des objectifs de la politique fiscale risque de mener à des effets non souhaités, en particulier une faible incitation à la diversification patrimoniale. Entre le cinquième et le neuvième décile de patrimoine, les ménages possèdent plus de 70 % de leur patrimoine sous forme immobilière (Cheloudko et al., 202464). Les dispositifs fiscaux de soutien à l’investissement locatif ont notamment contribué à orienter l’épargne des ménages de cette catégorie vers une allocation de l’épargne très peu diversifiée (Levy, 202265). Les ménages les plus aisés ont, en revanche, un patrimoine plus diversifié.
 
@@ -1551,7 +1472,6 @@ Les droits de mutation à titre onéreux (DMTO) portent sur les transactions imm
 
 <!-- p. 71 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 59 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 -la taxe de publicité foncière (TPF) ou droit d’enregistrement, perçue par le département, à un taux maximal de 4,5 % pour les primo-accédants et 5 % pour les autres acquéreurs66 ;
 
@@ -1567,7 +1487,6 @@ Les DMTO représentent, en 2024, un montant de 14,8 Md€, soit 0,15% des actifs
 
 <!-- p. 72 -->
 <!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 23 : rendement des PO sur les mutations du patrimoine depuis 2012
 
@@ -1579,7 +1498,6 @@ Avant la hausse de 2025, la France se situait au quatrième rang de l’OCDE (en
 
 <!-- p. 73 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 61 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 24 : recettes des taxes sur les transactions immobilières en 2022
 
@@ -1601,7 +1519,6 @@ La rigidité des prix tient au maintien d’un rendement locatif élevé en l’
 
 <!-- p. 74 -->
 <!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 2.5. Des droits de mutation à titre gratuit caractérisés par une assiette étroite et des taux élevés
 
@@ -1639,7 +1556,6 @@ Le barème des DMTG a été modifié en dernier lieu par la loi de finances rect
 
 <!-- p. 75 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 63 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 2014 reflète l’augmentation des patrimoines transmis et, après 2020, la hausse du taux de mortalité.
 
@@ -1655,7 +1571,6 @@ Au sein de l’OCDE, la France se caractérise par les droits de succession et d
 
 <!-- p. 76 -->
 <!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 26 : recettes des droits de succession et donation en 2022, OCDE
 
@@ -1679,12 +1594,9 @@ Pour les héritiers en ligne directe, le taux varie entre 5 % et 45 %. Les frèr
 
 <!-- p. 77 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 65 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 5 : abattements sur l’assiette des droits de succession selon le lien de parenté
 
 <!-- tableau id=p077-t249 pages=77 -->
-Tableau n° 5 :  abattements sur l’assiette des droits de succession selon le lien de parenté
+- **Titre** : Tableau n° 5 :  abattements sur l’assiette des droits de succession selon le lien de parenté
 
 | Pays | Conjoint | Enfants | Sans lien de parenté |
 | --- | --- | --- | --- |
@@ -1694,25 +1606,22 @@ Tableau n° 5 :  abattements sur l’assiette des droits de succession selon le 
 | ››› France | Exonération totale | 100 000 € | 1594 € |
 | ›› Italie | 1 000 000 € | 1 000 000 € | 0 € |
 | ››› Royaume-Uni | Exonération totale | Exonération de 325 000 GBP par succession |  |
+
+- **Source** : M. -A. Barbara, J. Mazière, CPO, 2025, d’après sites officiels nationaux, cabinets d’avocats fiscalistes et d’experts-comptables (KPMG, PwC) et OCDE. Les exonérations présentées ne tiennent pas compte des abattements supplémentaires qui pourraient s’appliquer à une partie de l’actif successoral (résidence principale, entreprise, etc.).
 <!-- /tableau -->
 
-Source : M. -A. Barbara, J. Mazière, CPO, 2025, d’après sites officiels nationaux, cabinets d’avocats fiscalistes et d’experts-comptables (KPMG, PwC) et OCDE. Les exonérations présentées ne tiennent pas compte des abattements supplémentaires qui pourraient s’appliquer à une partie de l’actif successoral (résidence principale, entreprise, etc.).
-
-##### Tableau n° 6 : taux effectif d’imposition des successions selon le lien de parenté pour un montant illustratif de patrimoine hérité
-
 <!-- tableau id=p077-t486 pages=77 -->
-Tableau n° 6 :  taux effectif d’imposition des successions selon le lien de parenté pour un montant illustratif de patrimoine hérité
+- **Titre** : Tableau n° 6 :  taux effectif d’imposition des successions selon le lien de parenté pour un montant illustratif de patrimoine hérité
 
 | Pays | Patrimoine moyen hérité (USD) | Taux effectif d’imposition |
 | --- | --- | --- |
 | Allemagne Belgique Espagne France Italie | Conjoint Enfants Sans lien de parenté 68 616 0 % 0 % 20,5 % 64 014 3 % 3 % 42 % 128 100 11 % 11 % 13 % 82 097 0 % 0 % 59 % 128 928 0 % 0 % 8 % |  |
-<!-- /tableau -->
 
-Source : M. -A. Barbara, J. Mazière, CPO, 2025 d’après les données de l’OCDE sur les patrimoines hérités en 2015. Le taux effectif d’imposition est calculé comme le rapport entre l’impôt total dû et la valeur du patrimoine. Seul est pris en compte le barème (seuils d’exonération et taux d’imposition applicable, éventuellement par tranches). Des dispositions spéciales liées par exemple à la nature des actifs ne sont pas prises en compte.
+- **Source** : M. -A. Barbara, J. Mazière, CPO, 2025 d’après les données de l’OCDE sur les patrimoines hérités en 2015. Le taux effectif d’imposition est calculé comme le rapport entre l’impôt total dû et la valeur du patrimoine. Seul est pris en compte le barème (seuils d’exonération et taux d’imposition applicable, éventuellement par tranches). Des dispositions spéciales liées par exemple à la nature des actifs ne sont pas prises en compte.
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Les mutations sont soumises à la règle dite du « rappel fiscal », qui prend en compte au moment de la succession ou de la donation les libéralités déjà consenties entre un même transmettant et un même bénéficiaire. Depuis la LFR pour 2012, le délai de déclaration et de rappel des donations antérieures est passé de dix à quinze ans. Le don familial de somme d’argent permet, en outre, des donations exonérées d’impôt dans le cadre familial70 dans la limite de 31 865 € tous les 15 ans, cumulable avec l’abattement de droit commun.
 
@@ -1728,7 +1637,6 @@ Des dispositifs dérogatoires puissants permettent de compenser les taux élevé
 
 <!-- p. 79 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 67 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 -les capitaux issus d’un contrat d’assurance-vie : versés au décès de l’assuré ils bénéficient d’une fiscalité favorable par rapport au droit commun, avec, dans le cas général, un abattement de 152 500 €, puis l’application d’un taux de 20 %, sans contrainte sur le lien de parenté72.
 
@@ -1738,7 +1646,6 @@ Selon les estimations faites par le Conseil d’analyse économique (CAE) en 202
 
 <!-- p. 80 -->
 <!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Dans une évaluation de politique publique, la Cour des comptes a chiffré le coût du dispositif Dutreil à 5,3 Md€ en 202476, année marquée par certaines grosses opérations. Le PLF 2026 estime pour sa part le coût du dispositif à 4 Md€.
 
@@ -1754,7 +1661,6 @@ Les différences de fiscalité entre différentes catégories de revenus du patr
 
 <!-- p. 81 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 69 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ## 3.1. Une imposition plus faible des revenus du capital, à rebours des objectifs de redistribution
 
@@ -1766,7 +1672,6 @@ La concentration des revenus sur les 1 % les plus aisés découle de manière tr
 
 <!-- p. 82 -->
 <!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 27 : scénarios contrefactuels relatifs à l’évolution de la part de revenu total détenue par les 1 % les plus aisés, de 1984 à 2019
 
@@ -1780,7 +1685,6 @@ Le suivi des réformes de politiques fiscales menées par l’OCDE montre néanm
 
 <!-- p. 83 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 71 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La France illustre cette tendance avec une imposition renforcée des revenus du patrimoine dans le haut de la distribution. Cela concerne la contribution exceptionnelle sur les hauts revenus (CEHR), impôt progressif intégré à l’impôt sur le revenu net : une personne seule devra payer 3 % pour la fraction de revenu fiscal de référence (RFR) comprise entre 250 001 € et 500 000 €, puis 4 % au-delà.
 
@@ -1796,7 +1700,6 @@ L’impôt sur la détention du patrimoine représente en théorie un levier pui
 
 <!-- p. 84 -->
 <!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 FMI de 202187 estime ainsi que l’imposition de la fortune en Norvège améliore l’égalité des chances dans la génération suivante, une richesse parentale de 1 million de dollars étant associée, toutes choses égales par ailleurs, à un gain de 14 000 dollars en salaire annuel chez les enfants. La taxation de la richesse des parents permet ainsi de rendre la distribution de revenus avant imposition des enfants plus égalitaire et d’augmenter la mobilité intergénérationnelle de revenus.
 
@@ -1810,7 +1713,6 @@ Au total, les recettes tirées de ces impôts restent faibles. En 2022, selon l�
 
 <!-- p. 85 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 73 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 28 : évolution des recettes tirées de l’impôt sur le patrimoine global dans une sélection de pays de l’OCDE
 
@@ -1836,7 +1738,6 @@ Dans les pays qui ont maintenu leur impôt sur le patrimoine global, les simulat
 
 <!-- p. 86 -->
 <!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 3.2.2. Une imposition de la transmission plus prometteuse en termes de redistribution que les impôts fonciers et les taxes sur les transactions immobilières
 
@@ -1850,7 +1751,6 @@ Plusieurs travaux empiriques rappellent que les héritages en eux-mêmes peuvent
 
 <!-- p. 87 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 75 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 En Suède, Elinder, Erixson et Waldenström (2018)95 révèlent, à l’appui de simulations intergénérationnelles, qu’un impôt successoral progressif influence les comportements d’épargne dans un sens qui limite l’accumulation de patrimoine sur plusieurs générations : anticipant de recevoir mais aussi de transmettre des legs plus petits, les individus ajustent à la hausse leur offre de travail et leur consommation de loisirs, ce qui réduit la capitalisation et finit par entraîner une baisse de la concentration des richesses96. L’effet redistributif dépend cependant de la conception de l’impôt et de son caractère suffisamment progressif pour les grosses successions. Morelli et al. (2025)97 simulent l’impact que différents seuils d’exonération pourraient avoir sur les inégalités. Un seuil trop bas pénalise davantage les héritiers défavorisés, ce qui accroît les inégalités. Selon les auteurs, les abattements actuellement appliqués en Grande-Bretagne et en Allemagne seraient assez proches de l’optimum. En revanche, les seuils d’exonération seraient trop bas en France et en Espagne.
 
@@ -1862,7 +1762,6 @@ Différentes techniques d’optimisation fiscale conduisent à une dégressivit�
 
 <!-- p. 88 -->
 <!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 3.3.1. Une frontière brouillée entre revenus et patrimoines pour les ménages très fortunés
 
@@ -1876,7 +1775,6 @@ Le taux d’imposition total sur le revenu économique est croissant jusqu’au 
 
 <!-- p. 89 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 77 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 29 : taux d’imposition total rapporté au revenu économique, en 2016
 
@@ -1888,7 +1786,6 @@ Cette situation n’est pas propre à la France. En tenant compte de l’ensembl
 
 <!-- p. 90 -->
 <!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 30 : taux effectifs d’imposition en % du revenu avant impôts aux États-Unis, en France et aux Pays-Bas
 
@@ -1902,7 +1799,6 @@ Le profil d’imposition sur le revenu économique évoqué ci-dessus ne reprend
 
 <!-- p. 91 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 79 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La dégressivité du taux moyen d’imposition au sein des 0,01 % les plus fortunés (soit environ 3 780 foyers fiscaux), mesurée par l’IPP (voir supra), s’explique en grande partie par la capacité de ces contribuables de piloter leurs revenus imposables.
 
@@ -1916,7 +1812,6 @@ Le fort développement des volumes de rachats d’actions (32,3 Md€ en 2023) a
 
 <!-- p. 92 -->
 <!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Pour les sociétés cotées de grande taille, les distributions immédiates de dividendes sont souvent la norme pour garantir l’attractivité de l’entreprise pour les investisseurs externes Les dirigeants d’entreprises peuvent alors, au lieu de se verser des dividendes soumis au PFU, remonter les dividendes de l’entreprise dans une société-mère, dite « holding », qu’ils contrôlent directement et qui s’interposent entre leur société opérationnelle et leur foyer fiscal.
 
@@ -1928,7 +1823,6 @@ si le rachat et l’annulation d’actions est réalisée en raison d’une règ
 
 <!-- p. 93 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 81 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 net de la société. Cette quote-part étant soumise à l’impôt sur les sociétés, le transfert de la fille vers la holding est ainsi imposé à un taux effectif de 1,25 % au maximum106.
 
@@ -1944,7 +1838,6 @@ Pour garantir la neutralité fiscale des opérations de restructuration du capit
 
 <!-- p. 94 -->
 <!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Aucune exception n’était cependant prévue pour les opérations d’apport à des sociétés contrôlées par les apporteurs, ce qui a favorisé l’élaboration de montages patrimoniaux à des fins d’optimisation fiscale. Dans ces montages, un chef d’entreprise détenteur de son entreprise (« société A ») apporte des titres dans une holding qu’il contrôle (« société B ») contre des titres de la société B. Il peut alors bénéficier d’un sursis d’imposition automatique des plus-values induites par l’opération, alors que cette dernière n’avait pas toujours un réel intérêt économique.
 
@@ -1956,7 +1849,6 @@ Bien qu’ayant été adopté comme un dispositif anti-abus, ce report condition
 
 <!-- p. 95 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 83 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le régime de l’apport-cession peut également être utilisé pour optimiser le règlement des droits de succession. En effet, en cas de succession (transmission des titres de la holding à l’occasion du décès de l’apporteur), les plus-values transmises ne sont pas imposées, en conformité avec l’article 150-0 A du CGI. Le régime est certes plus strict en cas de donation – car la plus-value mise en report demeure imposable dans un délai de 5 à 10 ans à compter de leur acquisition – mais l’effacement de ces plus-values reste acquis au-delà de ce délai.
 
@@ -1968,7 +1860,6 @@ Surtout, l’existence d’un plafonnement de l’impôt dû en fonction du reve
 
 <!-- p. 96 -->
 <!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 31 : taux d’imposition du patrimoine ISF en 2017, par quantile de patrimoine ISF
 
@@ -1982,7 +1873,6 @@ Lors de l’examen de la loi de finances rectificative pour 2012 qui réaugmenta
 
 <!-- p. 97 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 85 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Par ailleurs, le Conseil constitutionnel a censuré les dispositions du projet de loi de finances pour 2013112 incluant les revenus « latents » dans les revenus pris en compte dans le calcul du plafonnement, en estimant que le critère de la disposition effective des biens et droits en cause constituait un critère déterminant de leur inclusion dans l’assiette du plafonnement.
 
@@ -1998,7 +1888,6 @@ L’analyse comparative du flux successoral total et des recettes fiscales perme
 
 <!-- p. 98 -->
 <!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Comme l’ont montré les travaux du CPO, si les taux effectifs d’imposition sur l’héritage économique total115 et l’héritage fiscal déclaré sont similaires jusqu’au cinquième dixième de la distribution, l’écart se creuse de manière exponentielle dans les tranches supérieures. Cet écart atteint environ 20 points de pourcentage au niveau du 0,01 % des héritages les plus élevés, révélant ainsi une fraction croissante de l’héritage des ménages les plus fortunés échappant à l’imposition.
 
@@ -2014,7 +1903,6 @@ Faute de données exhaustives sur la fiscalité du patrimoine, il est nécessair
 
 <!-- p. 99 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 87 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’enquête réalisée par le CPO118 avec le Conseil supérieur du notariat auprès de l’ensemble des notaires de France sur la perception de la fiscalité applicable au patrimoine par leur clientèle confirme cette analyse. En effet 53 % de l’ensemble des offices interrogés considèrent que leur clientèle est, en moyenne, peu voire très peu, informée sur le fonctionnement des droits de successions et seuls 2,1 % d’entre eux relèvent à l’inverse que leur clientèle est, en moyenne, très bien informée. Surtout, le degré de connaissance est très variable selon le type économique des offices. Ceux situés dans l’aire urbaine de Paris, avec une clientèle plus aisée, sont très bien informés, contrairement aux offices en zone rurale, ou dans des villes plus petites.
 
@@ -2024,7 +1912,6 @@ Ce niveau d’information supérieur des ménages urbains et plus aisés corresp
 
 <!-- p. 100 -->
 <!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Il n’en reste pas moins que même si certaines dépenses fiscales ne sont pas explicitement pensées pour bénéficier aux catégories les plus aisées, elles tendent majoritairement à leur bénéficier, tant en raison de la composition de leur patrimoine que de l’asymétrie d’information qui peut exister sur la connaissance de ces leviers fiscaux. Les family offices constituent un cas extrême121, avec des retours sur investissement plus élevés que le reste de la population. D’après une étude de HSBC et de Campden Wealth, sur 360 familles bénéficiant des services de ces family offices en Europe en 2024, 89 % disposaient d’au moins 100 M$ de patrimoine et 39 % d’au moins 1 Md$ de patrimoine122. 89 % des ménages ayant recours aux services d’un family office ont connu une hausse de leur patrimoine total en 2023, dont 39 % une hausse supérieure à 10 %. Ces chiffres sont à mettre à perspective avec la baisse de 4,2 % du patrimoine économique national en France sur cette même année 2023, en lien avec la baisse des prix immobiliers123.
 
@@ -2042,7 +1929,6 @@ Les prélèvements obligatoires portant sur le patrimoine s’inscrivent dans la
 
 <!-- p. 101 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 89 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 -contribuer à la correction des inégalités par la redistribution,
 
@@ -2058,7 +1944,6 @@ Au-delà de tous les débats pesant sur l’équité et l’efficacité économi
 
 <!-- p. 102 -->
 <!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 32 : rendement des PO sur le patrimoine, €2023, 1999- 2023
 
@@ -2094,7 +1979,6 @@ En termes d’incitation aux comportements économiques, le dispositif fiscal da
 
 <!-- p. 103 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 91 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 4.2. Des incitations fiscales prioritairement orientées vers le soutien de politiques publiques de plus en plus diversifiées
 
@@ -2108,7 +1992,6 @@ Cela s’opère d’une part via la Caisse des dépôts et consignations (CDC) q
 
 <!-- p. 104 -->
 <!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Parmi ces prêts, 35 % financent des investissements liés à la transition énergétique et écologique129.
 
@@ -2122,7 +2005,6 @@ Enfin, les besoins de financement liés à la dépendance ont amené plusieurs r
 
 <!-- p. 105 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 93 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 4.3. Des incitations fiscales peu adaptées aux besoins à venir de l’économie
 
@@ -2136,7 +2018,6 @@ Dans les exemples français et suédois cependant, les montants mobilisés demeu
 
 <!-- p. 106 -->
 <!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La problématique semble cependant moins être ici l’invention de nouveaux produits attractifs dont la montée en régime serait freinée par l’ampleur des dispositifs existants que le retour à une plus grande neutralité fiscale qui permette aux épargnants un arbitrage éclairé entre risque et rendement, dans lequel un biais fiscal ne favoriserait pas systématiquement les produits les moins risqués qui contribuent le moins au financement de l’économie.
 
@@ -2144,7 +2025,6 @@ Au total, l’imposition du patrimoine en France est à la fois complexe, inéga
 
 <!-- p. 107 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 95 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 # Chapitre II – Un cadre politique, économique et juridique contraint qui laisse un espace à la réforme
 
@@ -2162,7 +2042,6 @@ Au niveau international, l’OCDE et l’Union européenne publient des données
 
 <!-- p. 108 -->
 <!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Quatre sources statistiques principales permettent d’évaluer le stock patrimonial en France :
 
@@ -2178,7 +2057,6 @@ S’y ajoutent les autres données administratives principalement produites par 
 
 <!-- p. 109 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 97 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Des progrès substantiels ont été faits au cours des dernières années : numérisation des déclarations fiscales, démarches d’échanges de données entre administrations (notamment de la direction générale des finances publiques (DGFiP) vers l’Insee et les services statistiques ministériels), mise en place du centre d’accès sécurisé aux données (CASD), qui permet un accès sécurisé aux données confidentielles à des fins de recherche et d'évaluation de politiques publiques.
 
@@ -2190,7 +2068,6 @@ Les informations sur les donations et les successions se distinguent par leur ca
 
 <!-- p. 110 -->
 <!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Afin de remédier à ce manque de données, un groupe de travail porté par la DGFiP a été mis en place en 2023 avec les notaires pour faciliter la prévision économique et améliorer les bases de données existantes. Par ailleurs, le Département des études et statistiques fiscales (DESF) de la DGFiP a lancé une mission de numérisation visant à extraire les actes notariaux de la Base nationale des données patrimoniales (BNDP), afin de les rendre statistiquement traitables.
 
@@ -2206,7 +2083,6 @@ La théorie économique a traditionnellement défendu l’intérêt de limiter l
 
 <!-- p. 111 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 99 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 1985139 et Chamley, 1986140), l’imposition des revenus capital limite à terme le stock de capital productif accumulé, et il est nécessaire de l’éviter pour ne pas pénaliser l’investissement et la croissance141.
 
@@ -2218,7 +2094,6 @@ Mais la littérature économique récente relativise ces résultats, tant du poi
 
 <!-- p. 112 -->
 <!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Différents travaux exposent la frontière floue entre revenus du capital et revenus du travail, qui peut inciter à se rémunérer en dividendes plutôt qu’en salaires, avec un impact en cas de différentiel d’imposition trop important entre différentes sources de revenus, tant en termes d’allocation optimale du capital que de réduction de l’assiette fiscale. D’autre part, la fiscalité du capital peut corriger les externalités négatives, si la régulation ou les normes n’ont pas permis d’éviter les phénomènes de rentes telles que les situations de monopoles, de positions dominantes et de marchés imparfaitement compétitifs143. Enfin, en cas de revenus du capital insuffisamment taxés, la charge fiscale repose sur les revenus du travail, et peut dissuader l’accumulation de capital humain144 et nuire à l’offre de travail, l’investissement et la croissance économique, en renforçant les phénomènes de rentes et en freinant l’innovation145.
 
@@ -2234,7 +2109,6 @@ Source : Direction générale du Trésor, La fiscalité duale en vigueur en Suè
 
 <!-- p. 113 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 101 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 S’agissant de la fiscalité des dividendes, la littérature économique classique distingue deux principales théories quant à l’impact de la fiscalité sur l’investissement des entreprises :
 
@@ -2250,7 +2124,6 @@ L’imposition des transactions fait l’objet de critiques unanimes. Elle crée
 
 <!-- p. 114 -->
 <!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Il ressort des travaux préparatoires au présent rapport qu’en France, la hausse du taux départemental des DMTO de 3,80 % à 4,50 %, possible à compter de 2014, aurait entraîné un effet net (effet de rétention diminué de l’effet d’anticipation) négatif d’environ 6 % sur le volume de transactions immobilières les trois premiers mois suivant la réforme (Bérard et Trannoy, 2018150). Des coûts de transactions élevés pourraient également avoir un effet négatif sur la mobilité professionnelle et la qualité de l’appariement sur le marché du travail151.
 
@@ -2264,7 +2137,6 @@ La littérature économique est partagée sur l’arbitrage entre la taxation du
 
 <!-- p. 115 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 103 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Mais les rendements du capital varient selon les années et selon les actifs. Une taxe à taux fixe portant sur les revenus du capital pénalise dès lors moins le patrimoine à plus faible rendement et peut se justifier au regard de l’objectif d’équité (Rotschild & Scheuer, 2016 ; Gerritsen et al., 2024152), voire d’efficacité, si elle corrige les avantages liés à des situations de rente, à un meilleur accès aux informations financières ou à de la chance. Elle tend cependant à renforcer l’aversion au risque des agents économiques. Une taxe annuelle sur le stock pénalise, quant à elle, davantage le patrimoine à faible rendement et peut inciter à une meilleure allocation du patrimoine, plus efficiente économiquement.
 
@@ -2276,7 +2148,6 @@ Au-delà, des raisons d’efficacité fiscale peuvent conduire à privilégier l
 
 <!-- p. 116 -->
 <!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Une attention particulière mérite d’être portée à la coordination des deux taxations. De forts taux d’imposition sur le revenu du capital pèsent sur la valeur actuelle nette des actifs et la base imposable de l’impôt sur la fortune nette. Des mécanismes de coordination sont par ailleurs nécessaires pour éviter une double imposition d’un même rendement, d’abord sur le flux de revenus, puis sur la valeur accrue du stock.
 
@@ -2288,7 +2159,6 @@ L’idée d’un impôt annuel sur la fortune ciblant les plus hauts patrimoines
 
 <!-- p. 117 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 105 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le sujet de la taxation des plus-values latentes fait l’objet d’une attention spécifique. Bastani et Waldenström (2023)162 estiment que celles-ci sont le principal angle mort de la fiscalité des plus fortunés, mais considèrent que ni l’imposition des revenus du capital ni l’imposition du stock de patrimoine n’offrent de solution satisfaisante, eu égard aux difficultés de définition d’assiette et de liquidité posées.
 
@@ -2300,7 +2170,6 @@ Les effets sur la concentration patrimoniale apparaissent toutefois modestes dan
 
 <!-- p. 118 -->
 <!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 1.4. L’apport de la littérature scientifique sur les successions patrimoniales
 
@@ -2318,7 +2187,6 @@ Les impôts sur les successions, prélevés au moment du décès du donateur, co
 
 <!-- p. 119 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 107 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La littérature économique dans son ensemble relativise toutefois l’ampleur des réactions comportementales, mesurées en termes d’élasticité des donations. Ohlsson (2007)166 montre, à partir de l’exemple d’un allègement spécifique mis en place en Suède en 2004, que seul un quart des héritiers éligibles a cherché à bénéficier du dispositif. Les réticences peuvent être expliquées en partie par une méconnaissance des stratégies de minimisation possibles (surtout pour les ménages ne disposant pas d’un très gros patrimoine) et par un certain aveuglement à la perspective de sa propre mort.
 
@@ -2330,7 +2198,6 @@ Dans son livre sur l’héritage au XXIème siècle168, il souligne l’abondanc
 
 <!-- p. 120 -->
 <!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Plus récemment, Dherbécourt171 et Atkinson172 proposent une taxation progressive portant, à l’exemple du dispositif irlandais de Capital Acquisitions Tax, sur le patrimoine total reçu au cours de la vie (voir ChIII.2), avec un objectif de redistribution intragénérationnelle (égalité des chances) et intergénérationnelle, en faveur des plus jeunes (encouragée par un système d’exonération forfaitaire en fonction de l’âge de l’héritier).
 
@@ -2350,7 +2217,6 @@ Selon l’article 6 de la Déclaration des droits de l’homme et du citoyen de 
 
 <!-- p. 121 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 109 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Selon l’article 13 de la Déclaration de 1789 : « Pour l’entretien de la force publique, et pour les dépenses d’administration, une contribution commune est indispensable : elle doit être également répartie entre tous les citoyens, en raison de leurs facultés ». Le Conseil constitutionnel juge que pour assurer le respect du principe d’égalité, le législateur doit fonder son appréciation sur des critères objectifs et rationnels en fonction des buts qu’il se propose. Cette appréciation ne doit cependant pas entraîner de rupture caractérisée de l’égalité devant les charges publiques : l’impôt ne doit pas revêtir un caractère confiscatoire ni faire peser sur les contribuables une charge excessive au regard de leurs facultés contributives173.
 
@@ -2364,7 +2230,6 @@ Le Conseil a développé, depuis sa décision du 29 décembre 2012 sur la loi de
 
 <!-- p. 122 -->
 <!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La jurisprudence du Conseil constitutionnel, notamment par sa décision du 29 décembre 2012 précitée, a également donné un cadre précis au caractère confiscatoire du taux marginal, qui ne peut excéder 72 %. Le Conseil a ainsi censuré l’application aux rentes issues des régimes de « retraite chapeau » d’un taux marginal maximal de 75,04 %. Pour sa part, le Conseil d’État176, saisi pour avis par le Gouvernement le 21 mars 2013 sur la contribution sur les très hauts revenus, a retenu un taux maximal de 2/3 comme seuil au-delà duquel une mesure fiscale risquait d’être censurée comme étant confiscatoire.
 
@@ -2378,7 +2243,6 @@ En revanche, l’approche de la disponibilité fiscale retenue par le Conseil co
 
 <!-- p. 123 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 111 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La jurisprudence du Conseil exclut l’imposition à l’IR des revenus latents ou de tout bénéfice d’une société contrôlée par le contribuable. Les seules exceptions concernent le cas des mécanismes de remboursement de l’impôt prévus si le revenu imposé n’a finalement pas été effectivement perçu, ou les motifs de lutte contre la fraude ou l’évasion fiscales. Le Conseil constitutionnel a ainsi validé la constitutionnalité de l’exit tax, remise en vigueur en 2012, qui vise à imposer les plus-values latentes lors du transfert par les contribuables de leur domicile fiscal hors de France, jugeant que le législateur avait « entendu favoriser la lutte contre l’évasion fiscale qui constitue un objectif de valeur constitutionnelle »179.
 
@@ -2390,7 +2254,6 @@ Le Conseil juge depuis 2010 que la seule détention des biens, au-delà des reve
 
 <!-- p. 124 -->
 <!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Dans sa décision de 2012184 il a considéré que le plafonnement de l’ISF devait permettre au contribuable d’acquitter l’impôt au moyen de son revenu disponible, sans le contraindre à aliéner une partie de son patrimoine. Il a ainsi jugé que « si dans la loi du 29 juillet 2011 susvisée, le législateur a pu abroger, à compter de l’année 2012, l’article 885 V bis du code général des impôts relatif au plafonnement de l’impôt de solidarité sur la fortune sans méconnaître la Constitution, c’est en raison de la forte baisse concomitante des taux de cet impôt ; que le législateur ne saurait établir un barème de l’impôt de solidarité sur la fortune tel que celui qui était en vigueur avant l’année 2012 sans l’assortir d’un dispositif de plafonnement ou produisant des effets équivalents destiné à éviter une rupture caractérisée de l’égalité devant les charges publiques ». Il en résulte que le législateur a l’obligation d’assortir l’ISF/IFI d’un plafonnement en fonction des revenus, sauf si les taux appliqués sont si faibles qu’ils suffisent par eux-mêmes à prévenir le risque de donner à cet impôt un caractère confiscatoire.
 
@@ -2400,7 +2263,6 @@ Jusqu’en 2012, l’article 885 U du CGI prévoyait un barème de l’ISF à 6 
 
 <!-- p. 125 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 113 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 On peut aussi envisager que le Conseil constitutionnel apprécierait différemment le caractère confiscatoire du taux sans plafonnement selon la tranche de patrimoine à laquelle il s’appliquerait. Il n’a pour l’heure pas eu l’occasion de clarifier les liens entre le taux, le nombre et le niveau des tranches.
 
@@ -2412,7 +2274,6 @@ Dans la prise en compte des revenus à la disposition du contribuable et permett
 
 <!-- p. 126 -->
 <!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Au total, si le législateur souhaitait mettre en place un impôt sur les très hauts patrimoines, il lui serait loisible d’inclure les biens professionnels dans l’assiette, mais dans un cadre contraint. Un taux faible (0,5% et peut-être au-delà en fonction du seuil d’entrée dans l’imposition) lui permettrait de s’affranchir du mécanisme du plafonnement. En cas de taux plus élevé (et en tout état de cause à partir de 1,8 % pour un seuil fixé à 17 millions d’euros), la mise en place d’un plafonnement (jusqu’à 85 % des revenus) assurerait la constitutionnalité de l’imposition mais en limiterait très significativement la portée, dès lors que les revenus pris en compte pour le calcul du plafonnement se limiteraient aux seuls revenus considérés comme « disponibles ». Dans une telle hypothèse, il n’est pas certain que sous l’empire de sa jurisprudence établie en 2012, le Conseil constitutionnel validerait à nouveau le mécanisme de « plafonnement du plafonnement », comme il a pu le faire en 2011191.
 
@@ -2422,7 +2283,6 @@ Il importe aussi de rappeler que la prise en compte des biens professionnels est
 
 <!-- p. 127 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 115 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 2.2. Une application encadrée dans le temps de la loi fiscale
 
@@ -2436,7 +2296,6 @@ La Cour européenne des droits de l’homme a quant à elle développé une juri
 
 <!-- p. 128 -->
 <!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Ce cadre permet cependant une certaine marge d’action pour les décideurs publics. Ainsi, le Conseil constitutionnel, face au principe d’égalité dans le temps, admet que « la différence de traitement qui résulte de la succession de deux régimes juridiques dans le temps n’est pas, en elle-même, contraire au principe d’égalité »203, même s’il en résulte que deux contribuables placés dans des situations identiques soient traités différemment selon la date à laquelle ils réalisent l’opération taxable. En matière de fiscalité comportementale, dès lors que la règle fiscale nouvelle poursuit un objectif incitatif, elle ne peut s’appliquer qu’aux contribuables qui adoptent à compter de son entrée en vigueur le comportement souhaité ou réprouvé.
 
@@ -2446,7 +2305,6 @@ Pour les autres mesures fiscales poursuivant un simple objectif de rendement, le
 
 <!-- p. 129 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 117 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La loi fiscale ne peut être rétroactive que si elle poursuit un « motif impérieux d’intérêt général »205 : conséquences sur la continuité du service public d’un afflux de contestations des contribuables206 ; motif financier à condition que l’enjeu soit suffisamment important ou associé à d’autres motifs d’intérêt général ; objectif de lutte contre l’évasion et la fraude fiscales207.
 
@@ -2458,7 +2316,6 @@ La jurisprudence sur les situations légalement acquises rejoint celle qui encad
 
 <!-- p. 130 -->
 <!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Seule la protection des « attentes légitimes », issue de la CEDH, encadre la modification de la loi pour l’avenir. Le Conseil constitutionnel prend acte de la jurisprudence de la CEDH et de la CJUE sur ce point. Il estime désormais que les modifications pour l’avenir ne doivent pas porter atteinte aux attentes légitimes sans motif d'intérêt général suffisant. Par une décision du 15 novembre 2019, il juge ainsi que le législateur ne saurait, sans motif d’intérêt général suffisant, ni porter atteinte aux situations légalement acquises ni remettre en cause « les effets qui pouvaient légitimement être attendus de situations nées sous l’empire de textes antérieurs »212. Il avait en 2013 censuré le législateur qui avait voulu relever le taux de prélèvements sociaux applicable aux contribuables titulaires d’un contrat d’assurance-vie ayant respecté la durée de conservation de six ou huit ans de leur contrat, au-delà de laquelle les rachats faisaient jusqu’alors l’objet d’un régime fiscal favorable. Le Conseil a jugé que le motif de la mesure, exclusivement financier, ne constituait pas un objectif d’intérêt général suffisant213 .
 
@@ -2468,7 +2325,6 @@ Cette jurisprudence, dans son ensemble, rend ainsi possible la modification de r
 
 <!-- p. 131 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 119 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 2.3. Une nécessaire articulation de la fiscalité des donations et successions avec le droit civil
 
@@ -2482,23 +2338,20 @@ Les droits de succession sont assis sur la part de l’actif successoral net re�
 
 <!-- p. 132 -->
 <!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Lorsque le défunt a rédigé un testament, celui-ci est appliqué dans la mesure compatible avec la réserve héréditaire (articles 912 et suivants), qui alloue une quotité minimale de la succession au conjoint et à ses enfants, empêchant ainsi à un défunt de les « déshériter ». La réserve héréditaire, qui date de l’instauration du code civil, varie en fonction de l’existence d’un conjoint survivant et du nombre d’enfants.
 
-##### Tableau n° 7 : règles relatives à la réserve héréditaire
-
 <!-- tableau id=p132-t314 pages=132 -->
-Tableau n° 7 :  règles relatives à la réserve héréditaire
+- **Titre** : Tableau n° 7 :  règles relatives à la réserve héréditaire
 
 | Nombre d’enfants › Existence d’un conjoint Aucun successible enfant Absence de conjoint successible | Réserve héréditaire › 1/4 pour le conjoint › Aucune | Quotité disponible › ¾ › Totalité |
 | --- | --- | --- |
 | 1 | ½ | ½ |
 | › 2 | 2/3 | 1/3 |
 | ›› 3 ou plus | ¾ | ¼ |
-<!-- /tableau -->
 
-Source : articles 913, 914-1 et 916 du code civil
+- **Source** : articles 913, 914-1 et 916 du code civil
+<!-- /tableau -->
 
 Par rapport à d’autres législations européennes, la réserve héréditaire contribue à une forte prévisibilité de la succession et à une modération du nombre de contentieux. Si, en présence de plusieurs enfants, la réserve héréditaire se partage à parts égales entre chacun d’eux, cette réserve n’empêche pas cependant de privilégier un enfant au détriment d’un autre, par le biais de la quotité disponible, qui pourra être librement attribuée de manière exclusive à l’un des enfants.
 
@@ -2508,7 +2361,6 @@ Dans le cas particulier de l’adoption simple, les adoptés simples bénéficie
 
 <!-- p. 133 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 121 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ## 3. Des enjeux d’acceptation et de contrôle forts
 
@@ -2526,7 +2378,6 @@ DMTG-10-50-80 n° 60, 24-8-2017). Il n’existe pas de jurisprudence sur le cas 
 
 <!-- p. 134 -->
 <!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 particulièrement intéressant d’examiner ce sujet dans une perspective internationale.
 
@@ -2540,7 +2391,6 @@ Au vu des études disponibles pour les États-Unis ou la Suisse, l’impact de l
 
 <!-- p. 135 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 123 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’imposition du stock de patrimoine est, en revanche, un champ très important d’évitement. Les travaux préparatoires du CPO au présent rapport identifient une littérature empirique très riche dans ce domaine, avec une évaluation de l’érosion de la base imposable très variable, du fait des contextes différents dans lesquels ces taxes s’inscrivent. La recomposition du patrimoine est par exemple mise en avant en Espagne, en faveur d’actifs professionnels exonérés221.
 
@@ -2552,7 +2402,6 @@ Dans les juridictions où l’impôt est décentralisé, comme en Suisse ou en E
 
 <!-- p. 136 -->
 <!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Une étude récente du Conseil d’analyse économique 226 analyse l’évolution des départs et des retours en France durant les « chocs » fiscaux de 2013 (barémisation des revenus du capital) et 2017 (création de l’IFI et du PFU). Il en ressort qu’une augmentation d’un point de pourcentage du taux effectif d'imposition sur les revenus entrainerait à long terme l’expatriation supplémentaire de 0,02 à 0,23% des hauts patrimoines soumis à cette hausse d’impôt (soit entre 90 et 900 foyers environ pour un impôt ciblant le top 1%).
 
@@ -2566,7 +2415,6 @@ La libre circulation des capitaux offre la possibilité de délocaliser un porte
 
 <!-- p. 137 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 125 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 D’une manière générale, l’absence de déclaration de donations, la dissimulation d’actifs détenus, la sous-évaluation du patrimoine, l’abus des déductions au titre des charges et des dettes peuvent alimenter la fraude. Un rapport de l’OCDE de 2007229 qualifie le secteur de l’immobilier comme l’un des plus touchés par la fraude fiscale et le blanchiment d’argent. Dans le cas des transactions immobilières, le contournement le plus classique est la manipulation du prix de vente, acquéreur et vendeur s’entendant pour déclarer un montant inférieur au prix réel et régler la différence en espèces, permettant de réduire les droits de mutation de l’un et l’éventuelle plus-value imposable de l’autre. Différentes études ont mis en évidence la fréquence de ces comportements portant sur ces comportements en Espagne, en Israël et au Royaume-Uni 230.
 
@@ -2578,7 +2426,6 @@ Concernant l’imposition de la détention du patrimoine, une stratégie répand
 
 <!-- p. 138 -->
 <!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’évasion dans des paradis fiscaux, à la frontière de la légalité en fonction de la déclaration des montants concernés, est potentiellement l’une des principales réponses à la taxation du patrimoine chez les plus fortunés. Alstadsæter et al. (2019)234  calculent qu’environ 8 % de la richesse financière mondiale se trouverait dans les paradis fiscaux, échappant ainsi tant à l’impôt sur le revenu que sur le patrimoine. Les variations entre régions sont très marquées : la proportion s’élève à environ 15 % en Europe continentale et à plus de 50 % en Russie, dans certains pays d’Amérique latine et dans les pays du Golfe. À partir de fuites de données d’établissements financiers « offshore » et de fichiers d’amnistie fiscale, croisés avec des registres administratifs, les auteurs constatent qu’en Norvège, en Suède et au Danemark, le top 0,01 % place l’équivalent de la moitié de sa fortune enregistrée à l’étranger, ne s’acquittant qu’à hauteur d’environ 75 % de leurs impôts dus en dissimulant ainsi à l’étranger des actifs et des revenus de placements. Ces résultats reposent toutefois sur des données antérieures à la mise en œuvre de l’échange automatique de renseignements.
 
@@ -2586,7 +2433,6 @@ L’évasion dans des paradis fiscaux, à la frontière de la légalité en fonc
 
 <!-- p. 139 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 127 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 3.2. Des progrès dans le contrôle mais de nouveaux défis, notamment les actifs numériques
 
@@ -2602,7 +2448,6 @@ Selon les évaluations de l’OCDE235, l’AEOI a permis de recouvrer 130 millia
 
 <!-- p. 140 -->
 <!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### années. La détention de patrimoine dans des paradis fiscaux reste massive, mais seulement un quart de cette richesse échapperait désormais à l’impôt, selon les auteurs.
 
@@ -2618,7 +2463,6 @@ Les enjeux financiers couverts par la fiscalité du patrimoine imposent de dépl
 
 <!-- p. 141 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 129 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La stratégie de contrôle de la DGFiP a évolué, passant d’un examen exhaustif des dossiers à fort enjeux financier, à une approche par les risques de fraude à partir des années 2010. Cela permet de mieux cibler les contrôles ; mais cette stratégie n’a pas intégré de contrôles aléatoires, conduisant parfois à un taux de couverture de l’ensemble du portefeuille de contribuables assez faible : la Cour des comptes relevait en 2024 qu’il était de moins de 2% pour l’IFI241. Cette nouvelle approche s’appuie sur de nouvelles technologies (intelligence artificielle par exemple) et le croisement de données en masse détenues par la DGFiP ou communiquées par d’autres administrations ou des tiers, afin de relever les incohérences avec les déclarations déposées par les particuliers.
 
@@ -2632,7 +2476,6 @@ Une brigade spécialisée dans le contrôle des successions et des donations sur
 
 <!-- p. 142 -->
 <!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 3.2.3. L’exit tax, un impôt complexe dont l’efficacité n’est pas prouvée
 
@@ -2646,7 +2489,6 @@ Le recouvrement des sommes soumises à l’exit tax, confié à une cellule déd
 
 <!-- p. 143 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 131 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Les opérations de contrôle, peu nombreuses, sont conditionnées à la capacité de l’administration fiscale à recueillir des données en provenance de pays tiers. S’agissant d’un impôt déclaratif, le champ des contribuables soumis à l’exit tax qui ne déclareraient pas leur départ de France ni leur portefeuille de titres est très peu investigué. Cela rend difficile l’évaluation de l’efficacité du mécanisme en termes de dissuasion de comportements relevant de l’évasion fiscale.
 
@@ -2660,7 +2502,6 @@ Ces actifs numériques génèrent, sous forme de plus-values, de rémunération,
 
 <!-- p. 144 -->
 <!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 33 : plus-values des actifs numériques en fonction du RFR
 
@@ -2690,10 +2531,8 @@ Source : CPO à partir des données fiscales, base POTE
 
 ##### Graphique n° 34 : plus-values des actifs numériques en fonction de l’âge
 
-## PV actifs numériques en fonction de l’âge
-
 <!-- tableau id=p144-t554 pages=144 -->
-PV actifs numériques en fonction de l’âge
+- **Titre** : PV actifs numériques en fonction de l’âge
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2724,7 +2563,6 @@ Source : CPO à partir des données fiscales, base POTE
 
 <!-- p. 145 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 133 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’enjeu fiscal associé à l’utilisation de ces actifs est encore faiblement estimé : les données sur le nombre et la valeur des actifs numériques détenus par les Français restent fragmentaires. Une enquête de Chainalysis a estimé la valeur des plus-values réalisées en France par des détenteurs d’actifs numériques à 3,5 Md€ en 2021, en ne prenant en compte que les transactions réalisées via les plateformes de services (PSAN)247. Or, la DGFiP indiquait à la Cour des comptes que 20 000 contribuables avaient déclaré 400 M€ de plus-values imposables aux services fiscaux au titre de l’année 2021248. Cet écart significatif semble indiquer, comme la Cour le constatait en 2023, qu’une part non évaluée des plus-values de cessions d’actifs numériques n’est pas déclarée à l’administration fiscale.
 
@@ -2736,7 +2574,6 @@ Les particuliers, qui bénéficient d’un régime simplifié, doivent déclarer
 
 <!-- p. 146 -->
 <!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Il subsiste par ailleurs des angles morts dans la réglementation : les transactions effectuées via des comptes auto-hébergés (l’administration fiscale ne dispose alors d’aucun tiers pour confirmer l’existence d’un portefeuille d’actifs numériques non déclaré et appréhender sa valeur) et les transactions effectuées via des PSAN extra-européens (hébergés à Singapour ou à Hong-Kong par exemple, et qui ne répondent pas aux sollicitations de l’administration fiscale). Au regard de la faiblesse des informations détenues par l’administration fiscale, il paraît nécessaire, comme la Cour des comptes l’avait formulé dans son rapport en 2023, de créer une obligation pour les particuliers de déclarer la détention d’actifs numériques dépassant un certain seuil lorsque ces derniers sont détenus sur des comptes auto-hébergés.
 
@@ -2746,7 +2583,6 @@ Les actifs numériques ne constituent pas encore un axe à proprement parler du 
 
 <!-- p. 147 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 135 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 3.3. Un comportement ambivalent des Français vis-à-vis de la fiscalité du patrimoine
 
@@ -2756,7 +2592,6 @@ Les différentes enquêtes et sondages conduits sur la fiscalité des succession
 
 <!-- p. 148 -->
 <!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 35 : réponses des personnes interrogées par Toluna Harris interactive (2025) sur leurs opinions concernant l’impôt sur les successions
 
@@ -2770,7 +2605,6 @@ Les enquêtes d’opinion disponibles au niveau international montrent la même 
 
 <!-- p. 149 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 137 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Dans une enquête Ifop254 portant sur les perspectives des Français par rapport aux hausses potentielles d’impôt réalisée en 2024, 64 % estimaient que les hauts revenus sont avantagés au regard de leur niveau d’impôt. Ils sont à 77 % favorables à une surtaxe sur les revenus pour les plus gros contribuables, tout en rejetant une imposition supplémentaire des plans d’épargne type PEA ou PER (à 66 %), de l’assurance-vie (à 63 %) et des revenus issus de donations ou successions (à 61 %). La réticence est moindre pour taxer actions et obligations (35 %) ou crypto monnaies (25 %).Enfin, la taxation récurrente des hauts patrimoines (plus de 100 M€), très présente dans le débat public au cours des dernières semaines, reçoit un assez large soutien (68% des personnes interrogées)255.
 
@@ -2780,7 +2614,6 @@ Au total, l’information sur l’épargne et sa fiscalité est très inégaleme
 
 <!-- p. 151 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 139 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 # Chapitre III – Vers un impôt plus neutre, plus simple et mieux accepté
 
@@ -2798,7 +2631,6 @@ La troisième exigence est de renforcer l’acceptabilité de l’impôt, en par
 
 <!-- p. 152 -->
 <!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ## 1. Une imposition plus neutre, permettant des investissements efficients
 
@@ -2818,7 +2650,6 @@ Dans son rapport sur la fiscalité du logement (2023)256, le CPO observait que c
 
 <!-- p. 153 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 141 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Dans son rapport récent sur l’imposition des plus-values immobilières257, la Cour des comptes notait toutefois que, pendant la période d’imposition (jusqu’à la 30ème année d’imposition), les effets de seuil ne concernent que la cinquième année (début des abattements) et à la 22ème année (dernière année d’application de la surtaxe sur les plus-values élevées). Elle constate en revanche que l’exploitation des bases de données notariales sur les transactions fait apparaître une augmentation des plus-values moyennes après la 30ème année de détention qui pourrait refléter une stratégie d’évitement de l’impôt de certains propriétaires mais pourrait aussi correspondre aux répercussions de la baisse des prix immobiliers observée au début des années 1990. La Cour note par ailleurs que l’effacement des plus-values à la succession pourrait être un facteur plus important de rétention que le système des abattements.
 
@@ -2832,14 +2663,11 @@ L’impact financier du remplacement du système d’abattements par la prise en
 
 <!-- p. 154 -->
 <!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Dans le cas où la valorisation des biens augmente à hauteur de l’inflation, les plus-values réelles sont nulles et la réforme aurait un rendement négatif à hauteur des recettes actuelles, soit 2,8 Md€ en 2024. Dans le cas où la valorisation des bien est largement supérieure au coefficient d’érosion monétaire (entre 5 et 10 %), le rendement de la réforme devient positif, entre 1,8 et 4,2 Md€ selon les paramètres retenus. La Cour des comptes a ainsi estimé la différence de rendement entre le dispositif actuel et un dispositif intégrant l’érosion monétaire mesurée par référence à l’indice des prix à la consommation à 1,9 Md€ sur la base des transactions 2022, année précédant le retournement du marché immobilier.
 
-##### Tableau n° 8 : rendement budgétaire d'un remplacement des abattements par un coefficient d'érosion monétaire de 2% (en Md€)
-
 <!-- tableau id=p154-t377 pages=154 -->
-Tableau n° 8 :  rendement budgétaire d'un remplacement des abattements par un coefficient d'érosion monétaire de 2% (en Md€)
+- **Titre** : Tableau n° 8 :  rendement budgétaire d'un remplacement des abattements par un coefficient d'érosion monétaire de 2% (en Md€)
 
 | Scénario d'évolution des plus-values au-delà de 22 ans | Scénario 1 | Scénario 2 | Scénario 3 |
 | --- | --- | --- | --- |
@@ -2851,9 +2679,9 @@ Tableau n° 8 :  rendement budgétaire d'un remplacement des abattements par un 
 | + |  |  | 1,8 |
 | 4/ Hausse de la valeur des biens de 10 % | 4,2 | 3,4 |  |
 | + |  |  | 3,1 |
-<!-- /tableau -->
 
-Note de lecture : dans le scénario 1 ,  on suppose que le pic de plus-values brutes est atteint à 21 ans ; dans le scénario 2 à 23 ans et dans le scénario 3 à 24 ans. Source : données DLF (2022) vieillies sur 2024, calculs CPO.
+- **Lecture** : dans le scénario 1 , on suppose que le pic de plus-values brutes est atteint à 21 ans ; dans le scénario 2 à 23 ans et dans le scénario 3 à 24 ans. Source : données DLF (2022) vieillies sur 2024, calculs CPO.
+<!-- /tableau -->
 
 Avec une valorisation des biens de 3 % par an, ce qui est conforme à l’évolution des prix immobiliers observée sur les 20 dernières années, le coefficient de 2 % serait, en revanche, globalement neutre pour les finances publiques, variant entre -0,2 et +0,3 Md€ selon l’hypothèse de pic du marché.
 
@@ -2861,7 +2689,6 @@ Il est cependant nécessaire de prendre en compte l’état du marché de l’im
 
 <!-- p. 155 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 143 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Recommandation n° 2 : remplacer les abattements pour durée de détention sur les plus-values immobilières par un coefficient destiné à rendre compte de l’érosion monétaire, en prévoyant une application différée d’un an.
 
@@ -2877,7 +2704,6 @@ Dans son rapport sur la fiscalité du logement (2023)262, le CPO recommandait de
 
 <!-- p. 156 -->
 <!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Une autre possibilité, étant donné le caractère régressif de la taxe foncière sous sa forme actuelle, serait de compenser une diminution des DMTO par un élargissement de l’assiette de la fiscalité sur les plus-values pour y inclure, dans la limite d’un plafond, les résidences principales.
 
@@ -2891,7 +2717,6 @@ Dans son étude sur la fiscalité immobilière publiée en 2022, l’OCDE266 sug
 
 <!-- p. 157 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 145 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Ses conséquences -probablement temporaires mais significatives-sur certains segments du marché immobilier, demanderaient à être étudiées attentivement. Dans ces conditions, le CPO ne recommande pas cette mesure à court terme.
 
@@ -2909,7 +2734,6 @@ Suite à la mise en place du prélèvement forfaitaire unique en 2018, qui a uni
 
 <!-- p. 158 -->
 <!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Deux textes de 2024 ont certes effectué un premier rapprochement entre le régime de la location nue et celui de la location meublée, mais des écarts substantiels demeurent. L’activité des loueurs en meublés non professionnels (LMNP) reste rattachée au régime des bénéfices industriels et commerciaux (BIC) et permet toujours de déduire l’amortissement du bâti, tandis que l’activité de location nue est rattachée aux revenus fonciers. Enfin, en régime micro-BIC, les meublés ordinaires et de tourisme classés bénéficient encore d’un abattement plus avantageux que le régime micro-foncier (50 % contre 30 %), et les seuils de revenus pour bénéficier du régime micro diffèrent.
 
@@ -2921,7 +2745,6 @@ Recommandation n° 4 : continuer à rapprocher l’imposition des revenus tirés
 
 <!-- p. 159 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 147 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ### 1.2. Limiter les distorsions fiscales
 
@@ -2937,7 +2760,6 @@ Sur ce sujet particulièrement sensible pour la reprise de petites et moyennes e
 
 <!-- p. 160 -->
 <!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Les recettes sur les droits dus au titre des cessions d’actions, de parts de fondateur et parts sociales sont estimées à 470 M€ pour 2025. La baisse proposée pourrait représenter environ les deux tiers de la recette.
 
@@ -2955,7 +2777,6 @@ Elle bénéficie d’un régime fiscal avantageux à l’impôt sur le revenu, c
 
 <!-- p. 161 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 149 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Pour assurer plus de neutralité dans l’orientation vers les produits d’épargne, plusieurs rapports récents ont proposé, soit de taxer provisoirement l’assurance-vie en s’appuyant sur le constat d’un niveau élevé d’épargne274, soit de  soumettre l’assurance-vie au droit commun des successions et libéralités (rapport du groupe de travail sur la réserve héréditaire de 2019), ou encore de déterminer la fiscalité applicable aux revenus d’assurance-vie en fonction de l’ancienneté réelle des versements et non de la date d’ouverture du contrat et d’aligner le taux marginal supérieur sur celui des DMTG en ligne directe (rapport parlementaire275 de 2023, reprenant une recommandation formulée par le CPO en 2018).
 
@@ -2967,7 +2788,6 @@ Le barème spécifique combiné à l’abattement par bénéficiaire contribue �
 
 <!-- p. 162 -->
 <!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le maintien d’un tel avantage lors de la transmission de contrats d’assurance-vie semble peu justifié d’un point de vue économique.
 
@@ -2975,10 +2795,8 @@ Resserrer le régime successoral de l’assurance-vie pourrait être envisagé e
 
 Cette réforme paramétrique ne s’appliquerait qu’aux transmissions d’assurance-vie supérieures à 552 324 € après abattement par bénéficiaire. En effet, en dessous de ce seuil, les transmissions resteraient imposées au taux de 20 %. Le taux d’imposition augmenterait ensuite progressivement jusqu’à atteindre 45 % (avant un éventuel ajustement du barème, Ch.III, 3.1), comme l’esquisse le tableau ci-dessous.
 
-##### Tableau n° 9 : barème après abattement applicable à l’assurance-vie à la succession, avant et après réforme
-
 <!-- tableau id=p162-t442 pages=162 -->
-Tableau n° 9 :  barème après abattement applicable à l’assurance-vie à la succession, avant et après réforme
+- **Titre** : Tableau n° 9 :  barème après abattement applicable à l’assurance-vie à la succession, avant et après réforme
 
 | Barème actuel après abattement › Tranche d’imposition | Barème actuel après abattement › Taux | Barème microsimulé › Tranche d’imposition | Barème microsimulé › Taux |
 | --- | --- | --- | --- |
@@ -2986,15 +2804,14 @@ Tableau n° 9 :  barème après abattement applicable à l’assurance-vie à la
 | › Au-delà de 700 000 € | 31,25% | De 552 325 € à 902 838 € | 30% |
 |  |  | De 902 839 € à 1 805 677 € | 40% |
 |  |  | Au-delà de 1 805 677 € | 45% |
-<!-- /tableau -->
 
-Source : Eupherte A., Pfeiffer B.. (2025). L’efficacité économique de l’imposition du patrimoine des ménages.
+- **Source** : Eupherte A., Pfeiffer B.. (2025). L’efficacité économique de l’imposition du patrimoine des ménages.
+<!-- /tableau -->
 
 À partir du modèle de micro-simulation de la DG Trésor, il est possible d’appréhender le coût du régime fiscal actuel, en supposant que tous les versements sur les contrats d’assurance-vie ont été effectués après 1998 et avant les 70 ans de l’épargnant, avec donc un abattement de 152 500 € dans la situation de référence. Le coût statique du régime de l’assurance-vie est estimé à environ 5 Md€ en 2024. Ce chiffrage est cohérent avec celui du CAE compris entre 4 et 5 Md€ en 2021277.
 
 <!-- p. 163 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 151 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le rendement théorique à terme, à comportement inchangé, de la réforme proposée du barème est estimé à 1,25 Md€. La mesure serait concentrée sur environ 2 000 défunts dont l’encours moyen d’assurance-vie transmis s’élève à 7 M€. Cela impacterait ainsi environ 3 500 héritiers, qui verraient leur taux moyen d’imposition augmenter de 3 points, passant de 22 % à 25 %.
 
@@ -3012,7 +2829,6 @@ Un autre produit particulièrement utilisé lors de la transmission est le plan 
 
 <!-- p. 164 -->
 <!-- entete-page: 152 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Il est ainsi possible de cumuler, à la fois, le bénéfice de la déduction des versements du revenu imposable à l’entrée et l’exonération totale d’impôt sur le revenu sur le capital du PER à la sortie en cas de décès. Les travaux préparatoires au présent rapport évaluent, pour un contribuable ayant versé 300 000 € sur un PER au cours de sa vie, et qui réalise au total une plus-value de 200 000 € sur ce capital, une économie d’impôt de 183 000 € en cas de non-liquidation préalablement à la transmission (ou de 60 000 € s’il n’a pas choisi la déduction des versements de son revenu imposable à l’entrée).
 
@@ -3026,7 +2842,6 @@ Une autre option pourrait être de placer la borne d’âge à 75 ans afin de te
 
 <!-- p. 165 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 153 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le CPO avait déjà recommandé, dans son rapport d’octobre 2024 sur l’imposition des revenus, de recentrer le plan d’épargne retraite sur sa fonction d’épargne retraite en encadrant son âge de liquidation279.
 
@@ -3042,7 +2857,6 @@ La comparaison du rendement de l’épargne réglementée par rapport à d’aut
 
 <!-- p. 166 -->
 <!-- entete-page: 154 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### a) Les besoins de financement des politiques publiques concernées ne sont pas détachables du coût du dispositif de l’épargne réglementée
 
@@ -3058,7 +2872,6 @@ L’évaluation des besoins et une analyse en termes de coût social et d’exis
 
 <!-- p. 167 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 155 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### b) Une exonération qui favorise l’épargne de précaution, mais qui conduit également à faire de cette épargne un produit de placement
 
@@ -3108,7 +2921,6 @@ Au vu du caractère préjudiciable pour les petits épargnants, la Cour des comp
 
 <!-- p. 168 -->
 <!-- entete-page: 156 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’exonération fiscale des livret réglementés, qui permet de constituer une épargne de précaution de premier niveau, tout en la faisant fructifier, est justifiée au vu du profil des épargnants et des fréquents mouvements qui affectent ces livrets. Cela vaut notamment pour le livret A, certes détenu par 83 % de la population, mais qui ne représente que 7 % du montant du patrimoine financier des ménages, car son encours moyen est faible (7 482 € en 2024). Cela vaut également pour le LDDS (24 % des livrets ont un encours inférieur à 150 €) ou pour le livret d’épargne populaire, avec un taux de rémunération supérieur à celui du livret A286 qui offre un meilleur rendement pour les ménages sous plafonds de revenus.
 
@@ -3118,12 +2930,9 @@ Le cumul possible des livrets au sein d’un foyer fiscal permet d’atteindre d
 
 <!-- p. 169 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 157 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 10 : plafonds de dépôts du livret A, LDDS et livrets jeunes pour le foyer selon la configuration familiale
 
 <!-- tableau id=p169-t224 pages=169 -->
-Tableau n° 10 :  plafonds de dépôts du livret A, LDDS et livrets jeunes pour le foyer selon la configuration familiale
+- **Titre** : Tableau n° 10 :  plafonds de dépôts du livret A, LDDS et livrets jeunes pour le foyer selon la configuration familiale
 
 |  | Personne seule | Couple avec un enfant de plus de 12 ans | Couple avec deux enfants de plus de 12 ans | Couple avec trois enfants de plus de 12 ans |
 | --- | --- | --- | --- | --- |
@@ -3133,15 +2942,14 @@ Tableau n° 10 :  plafonds de dépôts du livret A, LDDS et livrets jeunes pour 
 | Total | 34 950 € | 82 450 € | 119 000 € | 143 550 € |
 | Revenu disponible moyen | 24 160 € | 56 790 € | 64 500 € | 61 330 € |
 | Plafond exprimé en nombre | 1,4 | 1,5 | 1,8 | 2,3 |
-<!-- /tableau -->
 
-Source : Eupherte A., Pfeiffer B. (2025). Les effets économiques de l’imposition du patrimoine des ménages, CPO. Données de revenus extraites de Insee (2024), « Revenus et patrimoine des ménages ».
+- **Source** : Eupherte A., Pfeiffer B. (2025). Les effets économiques de l’imposition du patrimoine des ménages, CPO. Données de revenus extraites de Insee (2024), « Revenus et patrimoine des ménages ».
+<!-- /tableau -->
 
 Le niveau des plafonds a un effet sur les flux vers l’épargne réglementée. En 2024, 15 % des livrets A ont des encours supérieurs au plafond de dépôts, représentant 47 % de l’encours total sur ces livrets. Cette proportion est plus importante pour le LDDS (63 %) ou le LEP (62 %). Cet effet de placement est attesté par les réactions aux relèvements des plafonds de ces trois livrets, qui ont conduit à des flux positifs trimestriels élevés, en particulier en 2013 et 2023.
 
 <!-- p. 170 -->
 <!-- entete-page: 158 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Dans son rapport de 2022288 sur l’épargne réglementée, la Cour des comptes présente plusieurs options de révision des plafonds du livret A et du LDDS, notamment la fusion des deux livrets et la mise en œuvre d’un plafonnement global, tout en soulignant les potentielles difficultés de mise en œuvre. Le CPO préconise d’harmoniser les plafonds du livret A et du LDDS à 19 125 € et de soumettre à l’imposition de droit commun les dépôts excédant ce plafond. La direction générale du Trésor estime à 150 M€, hors effet de comportement, une harmonisation des plafonds à 19 125 € et la soumission à l’imposition de droit commun, et à 80 M€ une simple fiscalisation au-delà des plafonds actuels.
 
@@ -3157,7 +2965,6 @@ Depuis lors l’utilisation du RFR s’est élargie. Il sert désormais à appr�
 
 <!-- p. 171 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 159 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le RFR ne retranscrit pourtant pas l’ensemble des revenus effectivement perçus290 : 222 dispositifs exonérés d’impôt sur le revenu n’étaient ainsi pas réintégrés en 2023 dans le revenu fiscal de référence, dont 31 dispositifs relatifs aux revenus sur le patrimoine291. Ces lacunes peuvent amener à traiter de manière différente deux contribuables ayant pourtant un même revenu global pour l’accès aux aides ou prestations. L’accès au livret d’épargne populaire (LEP) nécessite un RFR inférieur à 22 823 € pour un célibataire : celui qui touchera une partie de son revenu en intérêts d’un LDDS et en cession de crypto-actifs, qui ne rentrent pas dans le RFR, pourra avoir accès au LEP, alors que celui qui touche le même revenu en salaires n’y aura pas accès.
 
@@ -3169,7 +2976,6 @@ Le CPO avait recommandé, dans son rapport d’octobre 2024 sur l’imposition d
 
 <!-- p. 172 -->
 <!-- entete-page: 160 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Recommandation n° 8 : réintégrer l’ensemble des revenus du patrimoine dans le revenu fiscal de référence afin de mieux refléter les revenus patrimoniaux réels des ménages.
 
@@ -3187,7 +2993,6 @@ Après 65 ans, les ménages français détiennent près de 42 % du patrimoine im
 
 <!-- p. 173 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 161 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le Conseil d’analyse économique a proposé dans sa note sur la réforme des donations et successions294, la mise en place d’une politique de taxation sur le flux successoral total perçu par l’individu tout au long de sa vie. Cela se traduirait par le rappel fiscal illimité et élargi des donations pour le calcul de l’imposition des suivantes, que le donateur soit ou non le même. Le CAE s’inspirait de l’Irlande qui met en œuvre un impôt sur l’ensemble des donations et héritages reçus à l’échelle d’une vie (la Capital Acquisitions Tax) que l’OCDE avait distingué dans un rapport de 2021295. Cette réforme systémique présente l’intérêt de mieux prendre en compte, dans une perspective d’équité verticale, l’ensemble des transmission reçues. Mais elle supposerait la mise en place d’un suivi administratif complexe des transmissions patrimoniales, compliqué dans le cas de la France par la progressivité de l’imposition et des abattements plus bas qu’en Irlande296. Même avec un barème favorable aux donataires et héritiers les plus jeunes, cette réforme ne favoriserait pas la transmission anticipée puisque les abattements ne seraient plus « régénérés » au bout d’un certain temps.
 
@@ -3201,7 +3006,6 @@ Face à des obstacles administratifs non négligeables, il serait utile de fluid
 
 <!-- p. 174 -->
 <!-- entete-page: 162 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### a) Fluidifier les mutations et en améliorer l’acceptabilité
 
@@ -3215,7 +3019,6 @@ Une proposition de loi déposée par l’Assemblée nationale en juin 2025 vise 
 
 <!-- p. 175 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 163 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 D’autres leviers existent.
 
@@ -3229,7 +3032,6 @@ Une autre mesure viserait à mieux accompagner les successions où l’actif suc
 
 <!-- p. 176 -->
 <!-- entete-page: 164 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Les demandes de paiements fractionnés et/ou différés acceptées par l’administration fiscale ne représentent cependant qu’une proportion très faible du nombre total de successions : de 3 000 à 4 000 pour les mutations par décès et de 20 à 40 pour les transmissions d’entreprises entre 2015 et 2024. Les données de l’enquête du Conseil supérieur du notariat menée pour le CPO montrent que les offices, majoritairement, ne mettent en œuvre qu’« assez rarement » le paiement fractionné, à l’exception des offices majoritairement situés en région parisienne et ayant la clientèle la plus aisée. Ce recours aux solutions de paiements fractionnés et/ou différés n’est pas accessible aux ménages ne disposant d’aucune garantie à fournir à l’administration, la priorité étant de garantir le recouvrement. Pour les transmissions d’entreprises, ces solutions sont peu attractives face à l’avantage proposé notamment pas le « pacte Dutreil ».
 
@@ -3243,7 +3045,6 @@ La donation-partage permet de répartir tout ou partie de son patrimoine de son 
 
 <!-- p. 177 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 165 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Étendre cette décision aux autres opérations assujetties au droit de partage permettrait de les fluidifier. Le coût de l’application d’un droit de 1,1 % à tous les partages est évalué à 0,3 Md€301.
 
@@ -3259,7 +3060,6 @@ La diminution continue de l’indice de fécondité (l’indicateur conjoncturel
 
 <!-- p. 178 -->
 <!-- entete-page: 166 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Cette évolution contribue à une augmentation du montant moyen de patrimoine hérité, car les baby-boomers ont eu moins d’enfants que la génération de leurs parents. À l’horizon 2050, selon l’Insee, plus du tiers de la population sera âgée de plus de 60 ans, contre une sur cinq en 2000. La part des plus de 60 ans dans la population totale sera plus élevée que celle des moins de 20 ans dans tous les cas.
 
@@ -3275,7 +3075,6 @@ Plusieurs intervenants, et en particulier le CSN, proposent pour répondre à ce
 
 <!-- p. 179 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 167 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Ces propositions renforceraient les transmissions intergénérationnelles. Elles ont un coût potentiellement important, croissant avec les perspectives liées à la démographie de transmissions massives dans les décennies à venir. Elles bénéficieraient à des ménages aisés, plus enclins que les donataires à avoir un comportement d’épargnant plus orienté vers le risque, et le financement d’investissements plus risqués et innovants. Le bénéfice d’une mesure portant sur les abattements serait par ailleurs moins concentré sur les très hauts patrimoines.  Mais elles auraient pour effet immédiat de renforcer les inégalités verticales dans les jeunes générations de donataires, en bénéficiant majoritairement aux ménages les mieux dotés en patrimoine.
 
@@ -3289,7 +3088,6 @@ Plusieurs évolutions des modèles familiaux amènent à reconsidérer le dispos
 
 <!-- p. 180 -->
 <!-- entete-page: 168 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 En conséquence, en 2023, 10 % des enfants vivent en famille recomposée (dans laquelle au moins un enfant n’est pas issu du couple).
 
@@ -3307,7 +3105,6 @@ La réserve héréditaire réserve une partie de la succession d’un défunt à
 
 <!-- p. 181 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 169 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La réserve héréditaire limite en France, davantage que dans d’autres pays, les marges de manœuvre des familles souhaitant transmettre leurs biens à d’autres personnes : la réserve est de la moitié du patrimoine en Suède, d’un tiers en Espagne et n’existe pas aux États-Unis ou au Danemark, ce qui permet de léguer l’intégralité de ses biens à des fondations. L’attachement à la réserve héréditaire semble décliner. Selon une enquête Odoxa de 2024311, 45 % des français sont favorables à ce que l’on puisse déshériter ses enfants, plus 14 pts depuis 2012. Dans un cadre marqué par une baisse constante de la part des fondations créées par legs312, ce mécanisme de réserve héréditaire, qui, comme le rappelle le ChII.2.3, ne bénéficie pas d’une protection constitutionnelle ou conventionnelle, a fait l’objet de plusieurs propositions de réforme, notamment dans un rapport de l’IGF de 2017 et dans un rapport remis à la Garde des sceaux, Mme Beloubet, en 2019313.
 
@@ -3317,7 +3114,6 @@ Ce dernier rapport rappelle plusieurs vertus protectrices de la réserve. Celle-
 
 <!-- p. 182 -->
 <!-- entete-page: 170 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Ces éléments conduisent à privilégier le maintien de la réserve héréditaire pour son caractère protecteur. La part des libéralités pourrait cependant être augmentée pour limiter la concentration de patrimoine hérité et favoriser les legs aux fondations, sans garantie toutefois qu’une suppression de la réserve héréditaire se traduise nécessairement par des vocations philanthropiques. Le rapport de 2019 proposait ainsi « d’envisager l’éventualité d’une limitation à deux branches du montant de la réserve héréditaire de manière à ce qu’elle soit de la moitié de la succession en présence d’un enfant et des deux tiers en présence de deux enfants ou plus ». Il résulterait d’une telle modification un renforcement de la liberté de disposer pour ceux qui ont trois enfants et plus, puisque la réserve ne pourrait représenter plus des deux tiers de la succession315.
 
@@ -3331,7 +3127,6 @@ Les évolutions sociétales évoquées plus haut amènent à examiner le cas des
 
 <!-- p. 183 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 171 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 En droit civil, le ministère de la justice ne paraît pas favorable à un statut spécifique des beaux-parents, qui pourrait emporter des risques d’exacerbation de conflits entre parents ou amplifier le désintérêt d’un parent pour son enfant issu d’une précédente union. En droit fiscal, les familles recomposées ne se voient pas appliquer de régime spécifique : le barème des DMTG prévoit une imposition à 60 % sur le patrimoine transmis au-delà du 4e degré de parenté. Près de 69 % des offices notariaux ayant répondu à l’enquête transmise par le CSN pour le CPO ont ainsi indiqué que ce barème a déjà conduit certaines familles de leur clientèle à renoncer ou à revoir à la baisse des transmissions au profit de leurs beaux-enfants.
 
@@ -3341,7 +3136,6 @@ Le dispositif de l’adoption simple offre certes la possibilité de conférer d
 
 <!-- p. 184 -->
 <!-- entete-page: 172 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 38 : taux d’imposition des héritages reçus, par montant reçu et selon le degré de parenté
 
@@ -3353,7 +3147,6 @@ Certaines hypothèses portent sur une révision profonde du barème des DMTG. L�
 
 <!-- p. 185 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 173 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Compte tenu de la tradition juridique française plus favorable à la transmission directe, il peut paraître préférable, s’agissant du poids croissant des recompositions familiales, de privilégier la création d’un abattement spécifique pour l’enfant du conjoint, placé au même niveau que celui des neveux et nièces.
 
@@ -3369,7 +3162,6 @@ Le recours systématique aux régimes dérogatoires, qu’il s’agisse de la d�
 
 <!-- p. 186 -->
 <!-- entete-page: 174 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La fiscalité des revenus et des mutations de patrimoine ne permet pas d’imposer les revenus latents, qui constituent un facteur déterminant de la concentration croissante du patrimoine. Un impôt minimum effectif sur le stock de patrimoine peut alors contribuer à capter ces revenus non distribués. La littérature économique n’est pas univoque pour conclure sur l’opportunité d’appliquer une fiscalité sur l’ensemble du patrimoine des plus riches. Mais elle s’accorde pour relever le potentiel d’un tel impôt pour limiter les inégalités en matière d’imposition du patrimoine des plus fortunés.
 
@@ -3387,7 +3179,6 @@ L’amélioration de l’information de ces derniers, quels que soient leur form
 
 <!-- p. 187 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 175 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La première est de ne pas négliger l’épargne dans les apprentissages scolaires. La notion d’épargne n’est présente qu’en une occurrence dans le programme du lycée général et technologique (seconde, première, terminale), pour les élèves de première ayant choisi la spécialité de sciences économiques et sociales318, mais reste absente en seconde, où cette matière est proposée à tous. À titre de comparaison, la notion de salaire est présente à sept reprises dans les programmes de ces trois années.
 
@@ -3399,7 +3190,6 @@ Un cadre d’information accru doit également s’accompagner d’un principe, 
 
 <!-- p. 188 -->
 <!-- entete-page: 176 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’orientation proposée alors n’a en rien perdu de sa validité. Il est toujours pertinent de renforcer la prévisibilité des prélèvements obligatoires sur le patrimoine des ménages, notamment par le recours aux clauses dites « de grand-père » permettant de maintenir, de manière définitive ou pour une durée déterminée suffisante, le régime fiscal existant pour les situations en cours. Les modifications de régime doivent être limitées aux opérations effectivement nouvelles. Enfin leur mise en œuvre doit se faire avec une période de transition suffisante afin de permettre aux ménages de s’adapter.
 
@@ -3417,7 +3207,6 @@ La question de son rendement est débattue : entre 1995 et 2023, la valeur des t
 
 <!-- p. 189 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 177 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 -de nombreux dispositifs de réduction contribuent à diminuer les recettes fiscales324 ou à en transférer la charge à l’État.
 
@@ -3431,7 +3220,6 @@ Une deuxième option de valorisation de l’assiette consisterait à substituer 
 
 <!-- p. 190 -->
 <!-- entete-page: 178 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 En outre, dans les zones où le marché immobilier est peu dynamique, la rareté des transactions nécessiterait une estimation adaptée.
 
@@ -3447,14 +3235,11 @@ Cette réforme permettrait de répondre à des évolutions démographiques et so
 
 <!-- p. 191 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 179 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 En ligne indirecte la première hypothèse aboutit à un coût de 0,2 Md€, la seconde, plus ambitieuse, à un coût de 0,5  Md€.
 
-##### Tableau n° 11 : tarif des droits applicables en ligne collatérale et entre non-parents
-
 <!-- tableau id=p191-t278 pages=191 -->
-Tableau n° 11 :  tarif des droits applicables en ligne collatérale et entre non-parents
+- **Titre** : Tableau n° 11 :  tarif des droits applicables en ligne collatérale et entre non-parents
 
 | Fraction de part nette taxable | Tarif 2025 (en %) | Tarif proposé (en %, scén 1) | Coût estimé (en M€) | Tarif proposé (en %, scén 2) | Coût estimé (en M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -3466,20 +3251,17 @@ Tableau n° 11 :  tarif des droits applicables en ligne collatérale et entre no
 | Entre parents au-delà du 4e degré et entre personnes non-parentes | 60 | 55 | 0,03 | 55 | 0,03 |
 | TOTAL autres |  |  | 0,1 |  | 0,1 |
 | TOTAL ligne indirecte |  |  | 0,2 |  | 0,5 |
-<!-- /tableau -->
 
-Source : microsimulation, direction générale du Trésor
+- **Source** : microsimulation, direction générale du Trésor
+<!-- /tableau -->
 
 En ligne directe, la première hypothèse propose une diminution répartie sur l’ensemble du barème, pour un coût de 1,3Md€. La deuxième, plus ambitieuse, propose une réduction de 5 à 10 points en fonction des tranches, pour un coût de 2 Md€.
 
 <!-- p. 192 -->
 <!-- entete-page: 180 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 12 : tarif des droits applicables en ligne directe
 
 <!-- tableau id=p192-t212 pages=192 -->
-Tableau n° 12 :  tarif des droits applicables en ligne directe
+- **Titre** : Tableau n° 12 :  tarif des droits applicables en ligne directe
 
 | Fraction de part nette taxable | Tarif en 2025 (en %) | Tarif proposé 1 (en %) | Coût estimé (Md€) | Tarif proposé 2 - (en %) | Coût estimé (Md€) |
 | --- | --- | --- | --- | --- | --- |
@@ -3493,9 +3275,9 @@ Tableau n° 12 :  tarif des droits applicables en ligne directe
 | › Comprise entre 902 838 € et 1 805 677 € | 40 | 35 | 0,2 | 30 | 0,4 |
 | › Au-delà de 1 805 677 € | 45 | 40 | 0,1 | 35 | 0,2 |
 | TOTAL |  |  | 0,8 |  | 2,0 |
-<!-- /tableau -->
 
-Source : micro-simulation, direction générale du Trésor
+- **Source** : micro-simulation, direction générale du Trésor
+<!-- /tableau -->
 
 L’allègement du barème et des abattements des DMTG en ligne directe et indirecte, selon les modèles de micro-simulation de la direction générale du Trésor, entraînerait, si tous ces éléments étaient réunis, un coût global de l’ordre de 1 à 2,5 Md€ en fonction des hypothèses de barème retenues.
 
@@ -3503,7 +3285,6 @@ Ce coût global serait financé par un élargissement de l’assiette, réalisé
 
 <!-- p. 193 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 181 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Recommandation n° 13 : Alléger les taux des DMTG en révisant les barèmes pour les transmissions en ligne directe et indirecte dans le cadre d’une réforme équilibrée pour les finances publiques.
 
@@ -3521,7 +3302,6 @@ En droit français, lors des transmissions de patrimoine, si le bien est revendu
 
 <!-- p. 194 -->
 <!-- entete-page: 182 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 DMTG sur le numéraire reçu en contrepartie de la vente (350 000 €) : les prélèvements totaux sont alors de 425 000 €. Cette économie d’impôts est d’autant plus importante que les actifs ont enregistré une forte appréciation préalablement à la transmission, et peut ainsi inciter à la rétention au détriment de la fluidité du capital.
 
@@ -3535,7 +3315,6 @@ Une imposition des plus-values latentes à l’impôt sur le revenu aurait plusi
 
 <!-- p. 195 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 183 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 En France, taxer les plus-values latentes à l’impôt sur le revenu au décès, comme dans le cas danois, irait à l’encontre du principe de prise en compte des capacités contributives auquel le Conseil constitutionnel est très attentif334. Ce dernier a par ailleurs écarté l’option de calculer différemment les DMTG dus pour les transmissions à titre gratuit qui sont rapidement suivies par les cessions à titre onéreux. Le critère de la durée entre donation et cession à titre onéreux est insuffisant pour présumer d’une opération s’apparentant à une simple optimisation fiscale335. Certes, 15 pays membres de l’OCDE336 pratiquent une réévaluation du montant imposé à la succession lorsque la cession à titre onéreux suit la transmission à titre gratuit dans un délai court (18 mois ou moins, en général). Une telle solution pourrait être compatible avec la jurisprudence constitutionnelle.
 
@@ -3545,16 +3324,13 @@ En tout état de cause, la taxation des plus-values latentes alourdirait les pr�
 
 <!-- p. 196 -->
 <!-- entete-page: 184 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 3.2.2. Le défi de la révision du régime fiscal du démembrement de propriété
 
 Le code civil prévoit depuis 1804 la possibilité de démembrer la propriété entre un usufruitier et un nu-propriétaire. Ce démembrement scinde la propriété d'un bien entre deux droits distincts : l'usufruit, qui confère le droit d'utiliser le bien et d’en percevoir les revenus (comme les loyers), et la nue-propriété, qui confère le droit de disposer du bien, notamment en le vendant. Sur un plan fiscal, les droits de donation au moment du démembrement sont calculés en déduisant de l’assiette la valeur de l’usufruit calculée sur la base de l’espérance de vie de l’usufruitier donateur : plus l’âge de l’usufruitier est élevé, plus l’usufruit perd de sa valeur. Le barème a été revu en 2003 pour tenir compte de l’allongement de l’espérance de vie. Au décès du donateur usufruitier, le donataire récupère la pleine propriété du bien sans que le calcul de la valeur de l’usufruit effectué au moment de la donation soit modifié pour tenir compte de sa durée réelle et de la variation du prix du bien entre la donation et le décès.
 
-##### Tableau n° 13 : barème de la valeur de la nue-propriété en fonction de l’âge de l’usufruitier
-
 <!-- tableau id=p196-t508 pages=196 -->
-Tableau n° 13 : barème de la valeur de la nue-propriété en fonction de l’âge de l’usufruitier
+- **Titre** : Tableau n° 13 : barème de la valeur de la nue-propriété en fonction de l’âge de l’usufruitier
 
 | Age usufruitier | Valeur de la nue-propriété – loi 1901 | Valeur de la nue-propriété – depuis 2003 |
 | --- | --- | --- |
@@ -3567,37 +3343,33 @@ Tableau n° 13 : barème de la valeur de la nue-propriété en fonction de l’�
 | ›› 71-80 | 90% | 70% |
 | ›› 81-90 | id. | 80% |
 | ›› >90 | id. | 90% |
-<!-- /tableau -->
 
-Source : article 669 du CGI et article 13 de la loi du 25 février 1901 sur les successions
+- **Source** : article 669 du CGI et article 13 de la loi du 25 février 1901 sur les successions
+<!-- /tableau -->
 
 <!-- p. 197 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 185 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Le démembrement permet ainsi d’anticiper la transmission, tout en conservant le droit de disposer de son bien, et donne la possibilité de protéger un conjoint survivant. Il est largement répandu : à 55 ans, près d’un quart des ménages sont nus-propriétaires d’un logement occupé à titre de résidence principale par un autre ménage en ayant l’usufruit.
 
 Les travaux préparatoires au présent rapport illustrent l’avantage fiscal de ce dispositif par différents cas-types.
 
-##### Tableau n° 14 : taux moyen implicite d’imposition selon la valeur du bien immobilier et le type de transmission (en %)
-
 <!-- tableau id=p197-t351 pages=197 -->
-Tableau n° 14 :  taux moyen implicite d’imposition selon la valeur du bien immobilier et le type de transmission (en %)
+- **Titre** : Tableau n° 14 :  taux moyen implicite d’imposition selon la valeur du bien immobilier et le type de transmission (en %)
 
 |  | Donation en › démembrement à 55 | Donation en › démembrement à 75 | Succession à 90 ans |
 | --- | --- | --- | --- |
 | Cas-type 1 : 200 000 € | 0% | 0% | 7% |
 | › Cas-type 2 : 500 000 € | 1% | 10% | 15% |
 | › Cas-type 3 : 1 000 000€ | 6% | 13% | 19% |
-<!-- /tableau -->
 
-Note de lecture : En cas de donation de la nue-propriété d'un bien de 1 M€ à 55 ans (Cas-type 3), le taux moyen implicite d’imposition, soit les droits de mutation rapportés à la valeur du bien au décès, s’élève à 6 %. En cas de transmission du bien au décès, le taux moyen implicite d’imposition s’élève à 19 %. Source : Eupherte A., Pfeiffer B., (2025).
+- **Lecture** : En cas de donation de la nue-propriété d'un bien de 1 M€ à 55 ans (Cas-type 3), le taux moyen implicite d’imposition, soit les droits de mutation rapportés à la valeur du bien au décès, s’élève à 6 %. En cas de transmission du bien au décès, le taux moyen implicite d’imposition s’élève à 19 %. Source : Eupherte A., Pfeiffer B., (2025).
+<!-- /tableau -->
 
 Plus la donation avec réserve d’usufruit sera précoce, plus les DMTG seront faibles ; l’avantage fiscal lié à la donation anticipée est renforcé par l’augmentation du prix du bien immobilier transmis, cette revalorisation de l’usufruit n’étant pas imposée. Entre une transmission intégrale à 90 ans et une donation en démembrement à 55 ans, le taux moyen implicite d’imposition (droits de mutation rapportés à la valeur du bien au décès, en euros constants) est réduit de 15 à 1 % pour un bien valant 500 000 €, et de 19 à 6 % pour un bien valant 1 M€.
 
 <!-- p. 198 -->
 <!-- entete-page: 186 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Les résultats préliminaires de Lei et Planterose (2024)337 montrent que le flux de transmission en démembrement de propriété a été particulièrement élevé (près de six fois son rythme moyen) suite à l’annonce en 2012 d’un durcissement des droits de donations et succession, ce qui accrédite l’idée de l’utilisation du dispositif en tant qu’outil d’optimisation338. Les travaux préparatoires au présent rapport339 estiment, à partir du croisement des bases sur les transactions immobilières et des fichiers fonciers réalisé par Lei et Planterose (2025)340, le coût du démembrement de propriété immobilière : il varie entre 2013 et 2020 en moyenne de 0,9 à 3,2 Md€, en fonction des hypothèses contrefactuelles341. Ces chiffrages portent exclusivement sur le démembrement de propriété appliqué à des biens immobiliers : le coût total du dispositif est certainement supérieur.
 
@@ -3609,7 +3381,6 @@ Compte tenu de l’absence de justification économique probante du démembremen
 
 <!-- p. 199 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 187 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’article 1133 du CGI, qui prévoit cette exonération de droits au moment de la récupération de la pleine propriété, est issu de l’article 13 de la loi du 25 février 1901 relative aux successions. Le droit fiscal mentionne, depuis la loi de 1901, la « réunion de l’usufruit à la nue-propriété ». Le droit civil considère cependant que l’usufruit s’éteint par la mort de l’usufruitier (article 617 du code civil). C’est probablement pour s’aligner sur cette construction juridique que le droit fiscal a prévu une non taxation de l’usufruit lors de sa « réunion » à la nue-propriété : il n’y a rien à taxer au décès, dès lors que l’usufruit n’est pas un bien qui se transmet.
 
@@ -3621,7 +3392,6 @@ Une option pourrait être de mettre fin au délai de répétition de 15 ans pour
 
 <!-- p. 200 -->
 <!-- entete-page: 188 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Enfin, réintégrer l’usufruit dans le calcul des droits de succession lors du décès, en s’inspirant du traitement désormais prévu pour les quasi-usufruits sur sommes d’argent, réduirait l’intérêt fiscal du démembrement. Les droits de mutation s’appliqueraient sur la pleine propriété : d’abord via les droits de donation sur la nue-propriété lors du démembrement, puis via les droits de succession sur la valeur de la créance diminuée des droits déjà acquittés.
 
@@ -3639,7 +3409,6 @@ La réforme de 2018 et la création du PFU conduisent à appliquer un taux unifo
 
 <!-- p. 201 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 189 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Plus de 16 Md€ de plus-values ont ainsi été placées en report d’imposition en 2021 au titre de l’article 150-0 B ter (dont 13 Md€ pour le dernier dix-millième de revenus), alors que seuls 0,5 Md€ de plus-values ont vu leur report d’imposition expirer cette même année. La dérive s’est depuis lors accentuée :  les données POTE suggèrent un quasi-doublement des montants entre 2022 et 2023, avec 34 Md€ en 2023. Les plus-values dont le report a expiré (« sortant » du dispositif) restent marginales. Au total, le stock de plus-values dont l’imposition est reportée- soit le montant total de plus-values toujours placées en report d’imposition depuis 2012346 - représente 127 Md€ en 2023.
 
@@ -3673,7 +3442,6 @@ D’autre part, les plus-values déclarées sont de plus en plus concentrées da
 
 <!-- p. 202 -->
 <!-- entete-page: 190 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Graphique n° 40 : distribution des plus-values placées en report d'imposition au titre du 150-0-B-ter par centile du montant des plus-
 
@@ -3705,7 +3473,6 @@ Le doublement du montant des plus-values placées en report d’imposition en 20
 
 <!-- p. 203 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 191 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Sur un plan économique, un tel durcissement pourrait pénaliser la France par rapport à ses partenaires européens, les sociétés holdings contribuant à soutenir la compétitivité des groupes d’entreprises. Afin de faciliter une meilleure coordination européenne sur ce sujet, une piste pourrait être de clarifier les dispositions de la directive « Fusions » pour préciser qu’elles ne s’opposent pas à un mécanisme d’imposition, avec report, de la cession ultérieure des titres apportés dans le cadre de l’opération d’apport-cession, en s’appuyant sur la jurisprudence de la Cour de justice de l’Union européenne348, qui « n’empêche pas les États membres d’imposer le profit résultant de la cession ultérieure des titres reçus de la même manière que le profit qui résulte de la cession des titres existant avant l’acquisition »349.
 
@@ -3717,7 +3484,6 @@ Plusieurs options sont également possibles : soit renforcer les conditions actu
 
 <!-- p. 204 -->
 <!-- entete-page: 192 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Cette seconde solution apparaît préférable pour encadrer les stratégies d’optimisation en matière de fiscalité patrimoniale, car elle mettrait un terme aux possibilités d’effacer définitivement la plus-value mise en report après la transmission.
 
@@ -3733,7 +3499,6 @@ Les débats autour du PLF 2026 ont abordé à la fois la question d’une taxe d
 
 <!-- p. 205 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 193 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### 3.3.1. L’enjeu de l’imposition de la détention des très hauts patrimoines
 
@@ -3751,7 +3516,6 @@ La taxation des très grandes fortunes a été mise à l’ordre du jour du somm
 
 <!-- p. 206 -->
 <!-- entete-page: 194 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 2024351, le rapport propose d’établir une taxe différentielle sur les particuliers ayant un patrimoine supérieur à 1 Md$ qui ne serait payée que si l’ensemble des impôts qu’ils versent à titre individuel est inférieur à 2 % de leur patrimoine total. Les impôts pris en compte dans l’assiette de cette taxe de 2 % incluraient les impositions sur le revenu (y compris les prélèvements sociaux) et celles sur la fortune, mais excluraient les impôts sur les salaires et sur les sociétés et les impositions indirectes. De même, le patrimoine pris en compte correspondrait à l’intégralité des actifs détenus par ces particuliers fortunés, y compris les plus-values latentes. Cette taxe permettrait selon les calculs de l’économiste de corriger la baisse observée du taux effectif d’imposition sur les plus fortunés, selon le graphique suivant.
 
@@ -3759,7 +3523,6 @@ La taxation des très grandes fortunes a été mise à l’ordre du jour du somm
 
 <!-- p. 207 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 195 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 31 : taux moyen d’imposition par groupes de revenus, avec la création d’un impôt minimum de 2 % sur les milliardaires et les centimillionaires (% du revenu avant impôt)
 
@@ -3771,7 +3534,6 @@ Ce projet s’inscrit dans un débat économique très vif. L’imposition du pa
 
 <!-- p. 208 -->
 <!-- entete-page: 196 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Seuls quatre pays membres de l’OCDE disposent encore d’un impôt récurrent sur le patrimoine net global, pour un rendement faible, Suisse exceptée. Plusieurs travaux théoriques et empiriques ont porté sur ces exemples : la transposition des résultats obtenus pour inférer les effets futurs d’une taxe sur les patrimoines reste cependant délicate, tant ces effets sont dépendants des modalités d’application de cette taxe ou encore de la composition du patrimoine des ménages imposés. Ces résultats suggèrent néanmoins que les effets de la mobilité internationale sont quantitativement plus limités que les comportements d’optimisation et de restructuration de l’assiette, en réponse à la fiscalité du patrimoine. Dans les différents pays concernés, le recouvrement de ces impôts présente enfin des enjeux importants : liquidité du patrimoine disponible, modalités de valorisation des actifs détenus (titres non cotés par exemple).
 
@@ -3781,7 +3543,6 @@ L’évolution de la situation géopolitique, en particulier la politique menée
 
 <!-- p. 209 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 197 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### b) Un impôt confronté à la prise en compte de l’assiette professionnelle
 
@@ -3793,7 +3554,6 @@ fortune et d'imposition de certaines plus-values, afin d'éviter que certains bi
 
 <!-- p. 210 -->
 <!-- entete-page: 198 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Néanmoins, le Conseil constitutionnel s’assure que les biens inclus dans l’assiette de l’impôt sont, dans les faits, à la disposition du contribuable et que l’imposition sur le stock de patrimoine n’est pas confiscatoire au regard des revenus réellement perçus par le contribuable, afin de garantir le respect du principe d’égalité devant les charges publiques. Il a ainsi porté une attention constante au rapport entre taux marginal, composition de l’assiette, existence d’un plafonnement et poids sur les revenus (voir ChII.2.1.).
 
@@ -3805,7 +3565,6 @@ Au-delà du cadre constitutionnel, les effets de la taxe sur le départ possible
 
 <!-- p. 211 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 199 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 D’autres pistes peuvent être explorées pour augmenter la contribution fiscale des plus hauts patrimoines, dans un cadre constitutionnellement et économiquement moins risqué.
 
@@ -3823,7 +3582,6 @@ Le débat sur l’appréhension fiscale des très hauts patrimoines, destinée �
 
 <!-- p. 212 -->
 <!-- entete-page: 200 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La première est d’intégrer les modalités d’appréhension du patrimoine professionnel, stocké sous forme de revenus non distribués, qui caractérise ces plus hauts patrimoines. Ce débat se décline au niveau international comme en France, mais sa concrétisation suppose un cadre extrêmement précis.
 
@@ -3839,7 +3597,6 @@ Une alternative à une taxe sur les holdings permettant d’appréhender les act
 
 <!-- p. 213 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 201 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La suppression de l’ISF en 2017 a en effet participé à la baisse des taux effectifs d’imposition des patrimoines supérieurs à 10 millions d’euros, selon des travaux de l’IPP360. La réintégration des placements mobiliers et des liquidités des holdings dans un tel impôt différentiel permettrait de limiter en partie la dégressivité de la fiscalité sur les  hauts patrimoines. L’absence de plafonnement permettrait de prolonger ses effets sur les très hauts patrimoines malgré l’exclusion des biens professionnels.
 
@@ -3849,7 +3606,6 @@ Le patrimoine déclaré qui est l’objet du graphique n°36 correspond à la va
 
 <!-- p. 214 -->
 <!-- entete-page: 202 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 41 : taux effectifs d’imposition du patrimoine déclaré parmi les contribuables déclarant plus de 10 millions d’euros de patrimoine à l’ISF
 
@@ -3861,7 +3617,6 @@ Le taux de cet impôt devrait être déterminé de manière à ce qu’un plafon
 
 <!-- p. 215 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 203 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Un dispositif différentiel permettrait de limiter le caractère dégressif pour les plus hauts patrimoines, en l’absence de plafonnement, tout en restant dans des taux très limités et en n’appliquant pas d’impôt sur la détention sur les biens professionnels.
 
@@ -3877,7 +3632,6 @@ P., Panorama général des prélèvements obligatoires sur le patrimoine des mé
 
 <!-- p. 216 -->
 <!-- entete-page: 204 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 biens professionnels, est cependant plus réaliste au moment de la transmission.
 
@@ -3893,7 +3647,6 @@ Le risque de voir censurer un impôt différentiel sur le patrimoine transmis au
 
 <!-- p. 217 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 205 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Il serait cependant logique que cet impôt différentiel qui vise à limiter les effets des dispositifs d’optimisation sur la concentration du patrimoine (plus-values latentes, démembrement), concerne seulement les plus hauts patrimoines, au-dessus de 2,667 M€, seuil des foyers à très hauts patrimoines immobiliers au sens de la DGFiP.
 
@@ -3907,7 +3660,6 @@ Pour éviter de porter atteinte aux situations légalement acquises, cet impôt 
 
 <!-- p. 218 -->
 <!-- entete-page: 206 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Recommandation n° 17.1 : Plafonner les possibilités d’optimisation de l’imposition des transmissions de patrimoine en établissant une contribution différentielle sur les hauts patrimoines pour les successions et les donations, hors transmissions au conjoint survivant
 
@@ -3923,7 +3675,6 @@ Plusieurs conditions sont posées à l’application du dispositif Dutreil : dé
 
 <!-- p. 219 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 207 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 La Cour des comptes366 a estimé la dépense fiscale à 5,3 Md€ en 2024. Le PLF 2026 retient une estimation de 4 Md€.
 
@@ -3939,7 +3690,6 @@ Dans son évaluation avec le soutien de l’IPP, la Cour compare les trajectoire
 
 <!-- p. 220 -->
 <!-- entete-page: 208 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Une partie des critiques portant sur le pacte tient à son approche très large : il permet la transmission d’actifs familiaux, d’immobilier ou d’œuvres d’art. La totalité de la valeur de la société est en effet éligible à l’abattement, dès lors que l’activité qu’elle exerce est éligible, y compris si cette société exerce également, de manière accessoire, des activités non professionnelles. La doctrine fiscale371 s’est d’ailleurs assouplie en 2021 pour les bénéficiaires, l’administration fiscale devant désormais démontrer pour remettre en cause l’application du pacte que les actifs patrimoniaux non professionnels sont d’une importance telle qu’ils changent la nature de l’activité, alors qu’auparavant, un seuil de 50 % de l’actif concerné était applicable.
 
@@ -3951,16 +3701,13 @@ Il semble ainsi difficile de conclure à des retombées économiques du pacte à
 
 <!-- p. 221 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 209 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 L’abaissement du taux d’exonération partielle prévu par le pacte Dutreil de 75 % à 50 % (taux applicable à la création du dispositif en 2003) réduirait la dépense fiscale d’un montant estimé à 1,3 Md€.
 
 Le tableau ci-dessous récapitule différents cas-types de transmission de biens professionnels pour un enfant, en prenant en compte une réduction des barèmes des DMTG, et un impôt différentiel ou un Dutreil réduit. L’abaissement du taux conduirait, pour un patrimoine professionnel de 50 M€ transmis avant 60 ans dans le cadre d’un pacte Dutreil avec démembrement à un enfant à augmenter le taux d’imposition effectif de 5,1 à 8,3 %, dans le scénario 2 de réduction du barème présenté plus haut. À 5 M€, le taux d’imposition effectif, aujourd’hui proche de 2,1%, s’établirait à 4,9 %. À 500 000 €, l’imposition, aujourd’hui nulle, représenterait 2 157 €.
 
-##### Tableau n° 15 : taux effectif d’imposition (donateur âgé de moins de 60 ans, avec démembrement)
-
 <!-- tableau id=p221-t484 pages=221-222 -->
-Tableau n° 15 :  taux effectif d’imposition (donateur âgé de moins de 60 ans, avec démembrement)
+- **Titre** : Tableau n° 15 :  taux effectif d’imposition (donateur âgé de moins de 60 ans, avec démembrement)
 
 |  | Sans Dutreil et démembrement, barème actuel | Avec Dutreil, démembrement et barème actuel | Avec Dutreil, démembrement, taux DMTG réduits, hypothèse 1, et impôt différentiel (7,5 % au-dessus de 5 M€) | Avec Dutreil à 50 %, démembrement et taux DMTG réduits, hypothèse 2 |
 | --- | --- | --- | --- | --- |
@@ -3977,7 +3724,6 @@ Tableau n° 15 :  taux effectif d’imposition (donateur âgé de moins de 60 an
 
 <!-- p. 222 -->
 <!-- entete-page: 210 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Source : CPO.
 
@@ -3985,7 +3731,6 @@ Recommandation n° 17.2 : restreindre le champ du pacte Dutreil aux seuls actifs
 
 <!-- p. 223 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 211 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 # Conclusion
 
@@ -4007,7 +3752,6 @@ Une réforme de l’imposition du patrimoine devrait avoir comme souci premier d
 
 <!-- p. 224 -->
 <!-- entete-page: 212 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 Au-delà, l’imposition de la transmission du patrimoine serait mieux comprise si ses taux apparents, les plus élevés de l’OCDE, se rapprochaient de ses taux effectifs, ce qui implique une diminution du barème mais aussi, de manière concomitante et équilibrée pour les finances publiques, un élargissement des assiettes, mitées par des dispositifs dérogatoires comme l’assurance-vie déjà évoquée, mais aussi les différentes modalités de transmission des biens professionnels.
 
@@ -4023,7 +3767,6 @@ Ces deux scénarios chiffrés diffèrent en termes d’ambition des mesures d’
 
 <!-- p. 225 -->
 <!-- entete-page: CORRIGER LES PRINCIPALES DISTORSIONS DE L’IMPOSITION DU PATRIMOINE 213 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p225-t176 pages=225-226 -->
 |  | Scénario 1 | Scénario 2 |
@@ -4075,4 +3818,3 @@ Ces deux scénarios chiffrés diffèrent en termes d’ambition des mesures d’
 
 <!-- p. 226 -->
 <!-- entete-page: 214 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Corriger les principales distorsions de l'imposition du patrimoine - décembre 2025 Conseil des prélèvements obligatoires -->

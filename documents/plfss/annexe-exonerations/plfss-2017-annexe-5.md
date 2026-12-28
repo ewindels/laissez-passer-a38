@@ -39,7 +39,6 @@ errata:
 # PLFSS 2017
 
 <!-- p. 3 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 3 -->
 
 ## SOMMAIRE
 
@@ -87,7 +86,6 @@ errata:
 
 <!-- p. 4 -->
 <!-- entete-page: SOMMAIRE -->
-<!-- pied-page: 4 • PLFSS 2017 - Annexe 5 -->
 
 <!-- sommaire -->
   - Fiche n°17. Réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer — p. 106
@@ -146,7 +144,6 @@ errata:
 
 <!-- p. 5 -->
 <!-- entete-page: SOMMAIRE -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 5 -->
 
 <!-- sommaire -->
     - Fiche n°60. Avantages tarifaires accordés par les entreprises à leurs salariés — p. 228
@@ -191,7 +188,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 7 -->
 
 ## INTRODUCTION
 
@@ -217,7 +213,6 @@ La nécessité d’appréhender simultanément dans cette annexe 5 l’ensemble 
 
 <!-- p. 8 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: 8 • PLFSS 2017 - Annexe 5 -->
 
 Plus récemment, la LPFP 2014-2019 a prévu le principe d’une limitation dans le temps des niches sociales, en introduisant, d’une part, d’une limitation à trois années de la durée des nouvelles niches sociales créées et, d’autre part, d’une évaluation systématique à l’issue de cette période couplée, en cas de décision de les pérenniser, à une obligation de justification. Dans ce cadre, l’Inspection générale des affaires sociales (IGAS) et l’Inspection générale des finances (IGF) ont conjointement mené en juin 2015 la première revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques. Cette revue des dépenses, menée avec l’appui de la direction de la sécurité sociale et de l’agence centrale des organismes de sécurité sociale, a permis une amélioration de la connaissance financière de certains dispositifs, la réalisation d’une étude de l’impact du renforcement de la réduction générale des cotisations patronales sur l’avantage différentiel offerts par les dispositifs spécifiques, ainsi que la construction d’une méthode d’analyse transversale de la pertinence et de l’efficacité de ces dispositifs. Cette revue de dépenses a également formalisé des recommandations pour enrichir la présente annexe. Celle-ci reprend donc certains éléments du référentiel utilisé dans le cadre de ces travaux pour améliorer la présentation de chacun des dispositifs. Parmi les recommandations du rapport, l’annexe 5 est désormais complétée d’une analyse transversale de l’ensemble des dispositifs évalués (II-4° de la partie I de l’annexe 5). Par ailleurs, les fiches relatives à chaque dispositif (partie III de l’annexe 5) ont été complétées pour indiquer de façon plus détaillée les principales conclusions issues des évaluations réalisées ces dernières années sur l’efficacité et la pertinence des dispositifs au regard des objectifs qui leur sont initialement assignés.
 
@@ -239,7 +234,6 @@ L’augmentation du coût de ces dispositifs en 2015 et 2016 est principalement 
 
 <!-- p. 9 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 9 -->
 
 L’évolution dynamique de certains dispositifs, telle que retracée dans le tableau ci-après, explique également la hausse du coût des dispositifs constatée à court terme :
 
@@ -257,16 +251,13 @@ Ces évolutions incitent à poursuivre l’effort de rationalisation des disposi
 
 <!-- p. 10 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: 10 • PLFSS 2017 - Annexe 5 -->
 
 A cet égard, elles invitent à un meilleur suivi budgétaire des dispositifs dont le coût s’avère aujourd’hui très dynamique : c’est en ce sens que le présent PLFSS pour 2017 prévoit une vague de compensations par le budget de l’Etat de dispositifs actuellement non compensés, principalement les exonérations visant les aides à domicile, certains dispositifs au bénéfice des exploitants agricoles, l’ACCRE, les arbitres et juges sportifs, ainsi que les exonérations spécifiques visant les structures d’insertion par l’activité économique, et dont le coût total est de l’ordre de 2,8 milliards d’euros.
 
 Les tableaux ci-après retracent l’évolution attendue entre 2015 et 2016 pour les principaux dispositifs d’exonération et d’exemption d’assiette présentés dans cette annexe.
 
-###### (1) Coût total des exonérations compensées
-
 <!-- tableau id=p010-t229 pages=10 -->
-(1) Coût total des exonérations compensées
+- **Titre** : (1) Coût total des exonérations compensées
 
 | CODE | MESURES | 2015 | 2016 | 2016 › Evolution | 2017 | 2017 › Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -319,12 +310,9 @@ Les tableaux ci-après retracent l’évolution attendue entre 2015 et 2016 pour
 
 <!-- p. 11 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 11 -->
-
-###### (2) Coût total des exonérations non compensées
 
 <!-- tableau id=p011-t087 pages=11 -->
-(2) Coût total des exonérations non compensées
+- **Titre** : (2) Coût total des exonérations non compensées
 
 | CODE | MESURES | 2015 | 2016 | 2016 › Evolution | 2017 | 2017 › Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -338,10 +326,8 @@ Les tableaux ci-après retracent l’évolution attendue entre 2015 et 2016 pour
 | 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 36 | 28 | -22% | 28 | -3% |
 <!-- /tableau -->
 
-###### (3) Coût total des exemptions d’assiette
-
 <!-- tableau id=p011-t257 pages=11 -->
-(3) Coût total des exemptions d’assiette
+- **Titre** : (3) Coût total des exemptions d’assiette
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -357,11 +343,10 @@ Les tableaux ci-après retracent l’évolution attendue entre 2015 et 2016 pour
 | › 15100 | Indemnités de licenciement | 1 087 | 1 121 3% | 1 168 4% |
 | › 15100 15105 | Indemnités de mise à la retraite | -12 | -17 46% | -17 -1% |
 | › | Indemnités de rupture conventionnelle | 69 | 68 0% | 72 5% |
+
+- **Source** : Exécution budgétaire
+- **Note** : Compensation par affectation de TVA nette en 2014 pour les déductions heures supplémentaires et par dotation budgétaire en 2015 et 2016 ; Compensation par affectation de TVA nette en 2014 et 2015 pour les déductions forfaitaire service à la personne et par crédits budgétaires en 2016.
 <!-- /tableau -->
-
-Sources : Exécution budgétaire
-
-NB : Compensation par affectation de TVA nette en 2014 pour les déductions heures supplémentaires et par dotation budgétaire en 2015 et 2016 ; Compensation par affectation de TVA nette en 2014 et 2015 pour les déductions forfaitaire service à la personne et par crédits budgétaires en 2016.
 
 <!-- p. 13 -->
 
@@ -370,7 +355,6 @@ NB : Compensation par affectation de TVA nette en 2014 pour les déductions heur
 # GÉNÉRALE
 
 <!-- p. 14 -->
-<!-- pied-page: 14 • PLFSS 2017 - Annexe 5 -->
 
 ### I - Principes généraux
 
@@ -384,10 +368,8 @@ Il en va de même des dispositions dérogatoires pour lesquelles, par renvoi à 
 
 Les règles généralement applicables en matière de prélèvement social, auxquelles dérogent les dispositifs recensés dans la présente annexe visent à assurer un traitement équitable entre revenus du travail, revenus du capital et revenus de remplacement, afin de concourir au financement de la protection sociale. Ces règles peuvent s’appréhender, compte tenu du caractère universel de l’assiette sociale, au travers des différents niveaux de prélèvements qui pèsent sur les principales catégories de revenus, tels que décrits à titre indicatif dans les tableaux ci-dessous.
 
-###### Règles générales en matière de prélèvements sociaux
-
 <!-- tableau id=p014-t520 pages=14 -->
-Règles générales en matière de prélèvements sociaux
+- **Titre** : Règles générales en matière de prélèvements sociaux
 
 | Nature des revenus et produits › Revenus d’activité et assimilés (incluant le cas échéant les sommes qui se substituent aux revenus professionnels) › Revenus de remplacement et de substitution des revenus d’activité (pensions de retraite et d’invalidité, avantages de préretraite et allocations de chômage) › Revenus du capital › Produits dont la consommation excessive nuit à la santé | Règle d’assujettissement › Cotisations appliquées à l’intégralité de la rémunération (sauf en matière de vieillesse où une partie est plafonnée) + CSG-CRDS › CSG………………………………. CRDS…..……………...…………… CASA …………………………….. Cotisation maladie (hors retraites de base)…… Cotisation maladie (sur préretraite)………… Taxe sur les préretraites d’entreprise…. › CSG-CRDS et prélèvements complémentaires qui y sont associés › Taxes spécifiques | Principaux taux actuels › Salariés : 63,22 % (1) Artisans et commerçants : entre 45,90 % et 50,35 % (2) Professionnels libéraux : 35,85 % (3) › Les taux applicables sont fonction du RFR ………………..…………….6,2% ou 6,6% …………………………………….0.5% ……………………………………0,30% ………………………………………1% ……………………………………1,70 % (ou 1 %) …………………………………….50% › Taux global de 15,5% › Cotisation sur les boissons alcooliques : 551,82 € par hectolitre d’alcool pur pour les boissons définies au b du I de l'article 401 du code général des impôts ; 46,59 € par hectolitre pour les autres boissons Contribution sur les boissons sucrées : 7,45 € par hectolitre de produit |
 | --- | --- | --- |
@@ -396,7 +378,6 @@ Règles générales en matière de prélèvements sociaux
 
 <!-- p. 15 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 15 -->
 
 (1) Taux applicables au salaire brut au 31/12/2016. Soit 45,37 % de cotisations et contributions sociales (parts patronale et salariale) et 17,85 % de prélèvements d’origine légale ou conventionnelle. Taux applicables à un salarié, non cadre, dont la rémunération est inférieure au plafond de la sécurité sociale (38 016 €) pour une entreprise de moins de 11 salariés. Les taux pris en compte pour les cotisations AT-MP et le versement transport sont des taux moyens. Pour une entreprise d’au moins 20 salariés le taux global s’établit à 65,72 % (45,37 % de cotisations et contributions sociales et 20,35 % de prélèvements d’origine légale ou conventionnelle).
 
@@ -407,7 +388,7 @@ Règles générales en matière de prélèvements sociaux
 S’agissant spécifiquement des revenus d’activité, l’affiliation à un régime de sécurité sociale, qui dépend de la nature de l’activité (salariée ou assimilée, indépendante, agricole ou non) aboutit à des niveaux de prélèvements sociaux applicables qui diffèrent, compte tenu des spécificités de chacun de ces régimes.
 
 <!-- tableau id=p015-t302 pages=15 -->
-1) A titre d’illustration, pour le régime général des salariés et assimilés, les taux applicables en 2016 sont les suivants :
+- **Titre** : 1) A titre d’illustration, pour le régime général des salariés et assimilés, les taux applicables en 2016 sont les suivants :
 
 | Cotisations et contributions › Cotisations de sécurité sociale | Taux (en %) › Salarié Employeur › Cotisations de sécurité sociale | Total | Cotisations et contributions › Cotisations de retraite | Salarié complémentaire | Taux (en %) › Employeur complémentaire | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -436,10 +417,9 @@ S’agissant spécifiquement des revenus d’activité, l’affiliation à un r�
 
 <!-- p. 16 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 16 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p016-t083 pages=16 -->
-Pour les régimes des travailleurs indépendants :
+- **Titre** : Pour les régimes des travailleurs indépendants :
 
 | Risque | Exploitants agricoles Assiette Taux 2016 | Exploitants agricoles Assiette Taux 2016 | TI Artisans et commerçants Assiette Taux 2016 | TI Artisans et commerçants Assiette Taux 2016 | Professionnels libéraux Assiette Taux 2016 | Professionnels libéraux Assiette Taux 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -460,7 +440,7 @@ Pour les régimes des travailleurs indépendants :
 Par ailleurs, pour les travailleurs indépendants non agricoles affiliés au régime social des indépendants ou à la caisse interprofessionnelle de prévoyance et d’assurance vieillesse, la possibilité est offerte d’opter pour le dispositif micro-social qui permet l’application d’un taux unique assis sur le chiffre d’affaires ou les recettes (et non l’application de taux assis sur les revenus), de façon à garantir un niveau équivalent entre le taux effectif des cotisations et des contributions sociales dues sur le chiffre d’affaires et celui dont ils auraient été redevables sur les revenus, après prise en compte d’un abattement forfaitaire représentatif des charges professionnelles. Dans la présente annexe, ce dispositif micro-social est considéré comme une méthode simplifiée de calcul et de recouvrement des cotisations et contributions sociales dues, et ne constitue donc pas, en tant que tel, un dispositif dérogatoire à la règle générale.
 
 <!-- tableau id=p016-t442 pages=16 -->
-En 2016, les taux de cotisation du dispositif micro-social sont les suivants :
+- **Titre** : En 2016, les taux de cotisation du dispositif micro-social sont les suivants :
 
 | Micro-social | Artisans | Commerçants | Professionnels libéraux |
 | --- | --- | --- | --- |
@@ -479,7 +459,6 @@ Il appartient toutefois au Gouvernement et au législateur de confirmer au fil d
 
 <!-- p. 17 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 17 -->
 
 Cependant, cette annexe ne conduit pas à évaluer l’ensemble des pertes occasionnées à la protection sociale, au sens large, par ces dispositifs dérogatoires. Ainsi, les pertes de cotisations d’origine légale ou conventionnelle (assurance chômage et cotisations de retraite complémentaire), dont les taux sont fixés par les partenaires sociaux et qui ne peuvent pas faire l’objet d’aménagements en loi de financement de la sécurité sociale, ne sont pas prises en compte comme elles peuvent l’être dans diverses évaluations réalisées par ailleurs.
 
@@ -513,7 +492,6 @@ Depuis la loi organique du 2 août 2005, 19 mesures non compensées ont fait l�
 
 <!-- p. 18 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 18 • PLFSS 2017 - Annexe 5 -->
 
 Article LO. 111-3, IV : Seules des lois de financement peuvent créer ou modifier des mesures de réduction ou d’exonération des cotisations de sécurité sociale non compensées aux régimes obligatoires de base.
 
@@ -525,10 +503,8 @@ Cette disposition s’applique également :
 
 3° À toute modification des mesures non compensées à la date d’entrée en vigueur de la loi organique  n° 2005-881 du 2 août 2005 relative aux lois de financement de la sécurité sociale.
 
-###### Mesures non compensées mises en place depuis la LO du 2 août 2005
-
 <!-- tableau id=p018-t233 pages=18-19 -->
-Mesures non compensées mises en place depuis la LO du 2 août 2005
+- **Titre** : Mesures non compensées mises en place depuis la LO du 2 août 2005
 
 | Intitulé de la mesure | Support législatif ayant créé ou modifié la mesure |
 | --- | --- |
@@ -569,7 +545,6 @@ Mesures non compensées mises en place depuis la LO du 2 août 2005
 
 <!-- p. 19 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 19 -->
 
 Plusieurs exonérations créées antérieurement à 1994, ou ayant fait l’objet d’une disposition expresse de non-compensation, sont demeurées non compensées.
 
@@ -595,7 +570,6 @@ Cette nouvelle compensation, qui s’élève à 2,8 Md€ en 2017, concerne les 
 
 <!-- p. 20 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 20 • PLFSS 2017 - Annexe 5 -->
 
 Cette compensation ne porte cependant que sur une partie des exonérations non compensées, plusieurs exonérations demeurant encore en-dehors du champ de la compensation (contrats aidés, contrats de sécurisation professionnelle, stagiaires de la formation professionnelle, aide en faveur des jeunes exploitants agricoles, part non compensée de l’exonération versée au titre de l’apprentissage).
 
@@ -619,7 +593,6 @@ Depuis la mise en place de ces conventions, le nombre d’incidents de règlemen
 
 <!-- p. 21 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 21 -->
 
 Enfin, afin d’améliorer la qualité des prévisions servant notamment à la préparation du projet de loi de finances en matière de crédits consacrés à la compensation des exonérations de cotisations, une disposition de la convention a instauré un processus d’échanges d’informations entre les partenaires devant conduire à l’adoption de prévisions partagées. Des échanges sont ainsi réalisés chaque trimestre sur la base des prévisions des régimes.
 
@@ -645,7 +618,6 @@ Cette revue de dépenses a également recommandé d’enrichir la présente anne
 
 <!-- p. 22 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 22 • PLFSS 2017 - Annexe 5 -->
 
 LPFP pour les années 2014 à 2019
 
@@ -681,7 +653,6 @@ o La préservation d’un régime spécifique d’assujettissement pour les élu
 
 <!-- p. 23 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 23 -->
 
 ### II - Définition et évolution des dispositifs d’exonérations et exemptions
 
@@ -693,10 +664,8 @@ Les exonérations visent dans la plupart des cas à soutenir l’emploi, que ce 
 
 Les exonérations sont largement diffusées dans l’ensemble des entreprises, notamment du fait de dispositifs transversaux comme les allègements généraux (elles bénéficient en effet à 10,9 millions de salariés et 1,54 million d’employeurs, pour un coût de 21 Md€ en 2015). En pratique, les exonérations, qu’il s’agisse des de la réduction générale ou des exonérations ciblées, bénéficient la plupart du temps aux entreprises quelle que soit leur taille, mais avec un avantage relatif pour les plus petites, du fait d’une plus forte proportion de salariés éligibles aux exonérations sur les bas salaires et de l’existence de dispositifs ciblés en leur faveur.
 
-###### Structure de la masse salariale du secteur privé et des exonérations par taille d'entreprise en 2015
-
 <!-- tableau id=p023-t316 pages=23 -->
-Structure de la masse salariale du secteur privé et des exonérations par taille d'entreprise en 2015
+- **Titre** : Structure de la masse salariale du secteur privé et des exonérations par taille d'entreprise en 2015
 
 | Taille de l'entreprise | Structure de la masse salariale (secteur privé) (%) | Structure des exonérations générales (%) | Structure des exonérations ciblées (%) |
 | --- | --- | --- | --- |
@@ -708,9 +677,9 @@ Structure de la masse salariale du secteur privé et des exonérations par taill
 | 250 à 499 | 8,3 | 6,2 | 6,9 |
 | 500 et plus | 38,7 | 22,9 | 21,3 |
 | Total | 100,0 | 100,0 | 100,0 |
-<!-- /tableau -->
 
-Source : ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 Ces exonérations présentent les caractéristiques suivantes :
 
@@ -722,7 +691,6 @@ Ces exonérations présentent les caractéristiques suivantes :
 
 <!-- p. 24 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 24 • PLFSS 2017 - Annexe 5 -->
 
 -Les montants d’exonération sont suivis chaque mois ou chaque trimestre, pour chaque cotisant qui en bénéficie. Ces sommes figurent, pour les exonérations compensées par le budget de l’État, dans la comptabilité des organismes et font l’objet d’une facturation à l’euro près. Les exonérations non compensées par le budget de l’État concernant les salariés du régime général font, quant à elles, l’objet d’un suivi statistique régulier et exhaustif.
 
@@ -764,7 +732,6 @@ Initialement calculé sur une base horaire, le taux de l’allègement général
 
 <!-- p. 25 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 25 -->
 
 L’article 2 de la loi du 8 août 2014 mettant en œuvre le pacte de responsabilité et de solidarité a poussé à son terme la logique de l’allègement général, en le renforçant de façon à créer un « zéro cotisations URSSAF » : depuis 2015, cet allègement prend la forme d’une exonération complète, au niveau du SMIC, de l’ensemble des cotisations patronales de sécurité sociale recouvrées par les URSSAF (à l’exception des cotisations AT-MP dont l’exonération se fait dans la limite de la part mutualisée de 1 %, afin de conserver la logique incitative de ces cotisations représentatives de l’accidentalité propre à l’entreprise ou aux entreprises de sa catégories de tarification), ce qui conduit à exonérer 1,4 Md€ de cotisations supplémentaires. Cette évolution s’accompagne d’une « normalisation » du régime applicable aux sommes afférentes à la rémunération des temps de pause, d’habillage ou de déshabillage versées en application d'un accord collectif étendu en vigueur au 11 octobre 2007. Cette évolution renforce encore, après l’annualisation réalisée en 2011, le principe selon lequel, à rémunération égale, le montant de l’exonération doit être identique dans toutes les entreprises.
 
@@ -778,7 +745,6 @@ Les allègements généraux gardent un poids prépondérant au sein des exonéra
 
 <!-- p. 26 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 26 • PLFSS 2017 - Annexe 5 -->
 
 ###### Evolution historique du poids des cotisations sociales au niveau du salaire minimum
 
@@ -868,12 +834,11 @@ Source : ACOSS * Les montants des allègements généraux présentés ici n'int�
 
 <!-- p. 27 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 27 -->
 
 Le coût de l’ensemble des mesures d’exonération de cotisations et contributions de sécurité sociale, qu’elles soient compensées ou non, a atteint 33 Md€ en 2015. Il est estimé à 36,2 Md€ en 2016 et devrait s’élever à 37,3 Md€ en 2017.6 Cette hausse par rapport aux données communiquées dans l’annexe 5 du PLFSS pour 2016 s’explique principalement par une nouvelle méthode de chiffrage des exemptions d’assiette, détaillée ci-dessous.
 
 <!-- tableau id=p027-t137 pages=27 -->
-en millions d'€
+- **Titre** : en millions d'€
 
 |  | 2015 › Coût | 2016 (P) › Coût | 2016 (P) › Evolution | 2017 (P) › Coût | 2017 (P) › Evolution |
 | --- | --- | --- | --- | --- | --- |
@@ -899,7 +864,6 @@ En 2016, la mise en œuvre du pacte de responsabilité et de solidarité se pour
 
 <!-- p. 28 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 28 • PLFSS 2017 - Annexe 5 -->
 
 ##### Les déductions sur les heures supplémentaires
 
@@ -937,7 +901,6 @@ Le tableau (F) en annexe retrace la compensation par l’État des différents d
 
 <!-- p. 29 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 29 -->
 
 Les montants de la compensation par l’État ne peuvent pas directement être rapprochés des de coûts des exonérations figurant dans les tableaux présentés ci-après : la compensation est en effet estimée sur la base des coûts des exonérations « en encaissement », c'est-à-dire correspondant aux montants supplémentaires de cotisations qui auraient été encaissés entre le 1er janvier et le 31 décembre de l’année sans mise en œuvre de l’exonération, tandis que les montants enregistrés dans les comptes des régimes et qui sont présentés ci-après sont en droits constatés.
 
@@ -969,7 +932,6 @@ La forte baisse du montant d’exonérations ciblées non compensées à compter
 
 <!-- p. 30 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 30 • PLFSS 2017 - Annexe 5 -->
 
 #### 2° Les exemptions d’assiette sociale
 
@@ -997,7 +959,6 @@ Les exemptions d’assiette présentent les caractéristiques suivantes :
 
 <!-- p. 31 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 31 -->
 
 -Enfin, ces exemptions d’assiette ne sont généralement pas déclarées par les employeurs (sauf pour une partie d’entre elles dans les DADS) ni enregistrées en comptabilité : par voie de conséquence, leurs montants financiers ont, jusqu’à présent, été peu documentés. C’est notamment le cas de la déduction forfaitaire spécifique (DFS), qui concerne un nombre important de secteurs d’activité et occasionne des pertes de recettes d’un montant global très significatif, mais dont les objectifs et les effets sont particulièrement difficiles à évaluer avec précision (cf. la fiche n° 45). Cette lacune a été partiellement comblée par les travaux de la Cour des comptes et de l’administration7.
 
@@ -1017,7 +978,6 @@ Une manière complémentaire d'apprécier ces chiffres consiste à considérer l
 
 <!-- p. 32 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 32 • PLFSS 2017 - Annexe 5 -->
 
 ##### c) Historique des exemptions d’assiette
 
@@ -1041,7 +1001,6 @@ Parmi les rémunérations versées aux salariés, on peut distinguer en effet :
 
 <!-- p. 33 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 33 -->
 
 Cette diversification des modes de rémunération a abouti à un développement progressif des exemptions d’assiette sociale. L’intéressement et la participation sont, au sein des dispositifs dérogatoires, ceux qui sont les plus anciens. Ils résultent de deux ordonnances de 1959 et 1967. Dans la continuité de ces ordonnances, plusieurs textes furent adoptés, élargissant le cadre juridique de la participation et créant ce qui est communément appelé l’épargne salariale (plans d’épargne d’entreprise, dits PEE, en 1967). À ces dispositifs d’épargne s’est ajouté l’actionnariat salarié par le biais des stock-options (loi du 31 décembre 1970 relative à l’ouverture d’options de souscription ou d’achat d’actions).
 
@@ -1059,12 +1018,9 @@ En outre, s’agissant plus spécifiquement de l’épargne salariale, le rappor
 
 <!-- p. 34 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 34 • PLFSS 2017 - Annexe 5 -->
-
-###### Evolution des principales exemptions d'assiette entre 2000 et 2014 :
 
 <!-- tableau id=p034-t087 pages=34 -->
-Evolution des principales exemptions d'assiette entre 2000 et 2014 :
+- **Titre** : Evolution des principales exemptions d'assiette entre 2000 et 2014 :
 
 |  | Montants des assiettes concernées en M€ au titre de l'exercice 2000 2005 2008 2009 2010 2011 2012 2013 2014 |  |  |  |  |  |  |  |  | Taux d’évolution annuel moyen 2000-2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,9 +1031,9 @@ Evolution des principales exemptions d'assiette entre 2000 et 2014 :
 | Titres restaurant | 1 483 | 1 978 | 2 508 | 2 609 | 2 702 | 2 840 | 2 936 | 3 046 | 3 215 | 5,7% |
 | Retraite supplémentaire et | n.d. | 12 904 | 15 945 | 16 614 | 15 678 | 16 339 | 17 917 | 17 878 | 19 367 | 4,6% |
 | prévoyance complémentaire Masse salariale | 356 982 | 421 768 | 477 834 | 471 809 | 480 819 | 498 367 | 509 085 | 515 211 | 523 211 | 2,8% |
-<!-- /tableau -->
 
-Source : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, PQE financement (titres restaurants, retraite et prévoyance complémentaire ; Acoss (masse salariale).
+- **Source** : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, PQE financement (titres restaurants, retraite et prévoyance complémentaire ; Acoss (masse salariale).
+<!-- /tableau -->
 
 ###### Comparaison de l’évolution de la masse salariale et des sommes versées au titre de l’épargne salariale (base 100 en 1999)
 
@@ -1111,12 +1067,9 @@ Le dynamisme combiné des exonérations et des exemptions portant sur les revenu
 
 <!-- p. 35 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 35 -->
-
-###### Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen :
 
 <!-- tableau id=p035-t111 pages=35 -->
-Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen :
+- **Titre** : Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen :
 
 | Taux des cotisations et contributions patronal | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,9 +1081,8 @@ Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen :
 | ›› Part du revenu exemptée des cotisations patronales | 7,1% | 7,5% | 7,3% | 7,0% | 7,1% | 6,2% | 6,1% | 5,9% |
 | › Taux global de prélèvement patronal sécurité sociale (portant sur le salaire | 28,51% | 28,64% | 28,94% | 29,88% | 29,93% | 30,12% | 28,52% | 28,58% |
 
-* Hausse de 0,1 point du taux de cotisation AT-MP au 1er janvier 2011, hausse de 0,1 point de la cotisation vieillesse plafonnée au 1er novembre 2012, hausse de 0,05 point du taux de cotisation AT-MP au 1er janvier 2013, hausse de 0,05 point de la cotisation vieillesse plafonnée, hausse de 0,15 point de la cotisation vieillesse déplafonnée et baisse de 0,15 point de la cotisation famille au 1er janvier 2014, hausse de 0,05 point de la cotisation vieillesse plafonnée et déplafonnée au 1er janvier 2015 et 2016, hausse du taux de cotisation maladie de 0,04 point et baisse de 0,06 point du taux de cotisation AT-MP au 1er janvier 2016, baisse de 1,8 point de la cotisation famille au 1er avril 2016, hausse de 0,05 point de la cotisation vieillesse déplafonnée au 1er janvier 2017.
-
-** Hausse du taux du forfait social de 8 % à 20 % au 1er août 2012, hors prévoyance qui continue de bénéficier d'un taux dérogatoire de 8 %. A compter de 2016, le forfait social à 20 % ne concerne pas les entreprises qui concluent pour la première fois un accord de participation ou d'intéressement (taux de 8 %) ni les versements versés sur les PERCO investis en titre de PME-ETI (taux de 16 %).
+- **Note** : * Hausse de 0,1 point du taux de cotisation AT-MP au 1er janvier 2011, hausse de 0,1 point de la cotisation vieillesse plafonnée au 1er novembre 2012, hausse de 0,05 point du taux de cotisation AT-MP au 1er janvier 2013, hausse de 0,05 point de la cotisation vieillesse plafonnée, hausse de 0,15 point de la cotisation vieillesse déplafonnée et baisse de 0,15 point de la cotisation famille au 1er janvier 2014, hausse de 0,05 point de la cotisation vieillesse plafonnée et déplafonnée au 1er janvier 2015 et 2016, hausse du taux de cotisation maladie de 0,04 point et baisse de 0,06 point du taux de cotisation AT-MP au 1er janvier 2016, baisse de 1,8 point de la cotisation famille au 1er avril 2016, hausse de 0,05 point de la cotisation vieillesse déplafonnée au 1er janvier 2017.
+- **Note** : ** Hausse du taux du forfait social de 8 % à 20 % au 1er août 2012, hors prévoyance qui continue de bénéficier d'un taux dérogatoire de 8 %. A compter de 2016, le forfait social à 20 % ne concerne pas les entreprises qui concluent pour la première fois un accord de participation ou d'intéressement (taux de 8 %) ni les versements versés sur les PERCO investis en titre de PME-ETI (taux de 16 %).
 <!-- /tableau -->
 
 Le coût des exemptions d’assiette s’est élevé à 8,41 Md€ en 2015. En 2016, il atteindrait 8,30 Md€ soit une baisse de 1,3 %. Cette baisse résulte principalement de la diminution des exemptions relatives à la participation (-50 M€), l’intéressement (-40 M€) et la retraite supplémentaire (-30 M€).
@@ -1165,7 +1117,6 @@ En revanche, les prévisions pour 2017 (8,69 Md€) font apparaître une augment
 
 <!-- p. 36 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 36 • PLFSS 2017 - Annexe 5 -->
 
 ##### f) La création de prélèvements spécifiques sur les exemptions d’assiette
 
@@ -1185,7 +1136,6 @@ Ces contributions portent :
 
 <!-- p. 37 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 37 -->
 
 Taux de prélèvement de droit commun sur les salaires et taux spécifiques
 
@@ -1257,7 +1207,6 @@ Avant l’entrée en vigueur de la LFSS pour 2013, des règles particulières s�
 
 <!-- p. 38 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 38 • PLFSS 2017 - Annexe 5 -->
 
 ##### b) Les règles particulières d’assiette et de taux
 
@@ -1279,7 +1228,6 @@ De cette analyse, il peut être dégagé les principaux éléments suivants :
 
 <!-- p. 39 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 39 -->
 
 2) Un recensement des principaux objectifs sous-jacents à ces dispositifs montre également l’importance des enjeux liés au soutien aux revenus et à l’emploi, par une baisse du coût du travail. Il convient de noter que près de la moitié des dispositifs (47 %) se trouvent sans réel objectif explicitement décrit dans le texte normatif qui les institue. Le graphique ci-dessous présente la répartition (en % du coût) selon la nature de l’objectif, parmi les dispositifs ayant un objectif clairement défini.
 
@@ -1303,7 +1251,6 @@ d'achat 6333 M€ 42%
 
 <!-- p. 40 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: 40 • PLFSS 2017 - Annexe 5 -->
 
 3) Un classement par origine normative des dispositifs montre que 64 mesures (69 %) ont été créées par des dispositions législatives ou réglementaires, ces dispositifs représentant l’essentiel du coût des niches sociales (82 %), alors qu’à l’inverse, 28 dispositifs (31 %) sont définis par voie infra-décrétale (arrêté, instruction ministérielle, lettre ministérielle) pour un coût de 18 %. Le graphique ci-dessous présente la répartition (en % du coût) par origine normative de ces dispositifs.
 
@@ -1342,7 +1289,6 @@ Loi ordinaire
 
 <!-- p. 41 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonérations et exemptions -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 41 -->
 
 6)  En termes de compensation, il ressort que la part des dispositifs non compensés est largement majoritaire en nombre (71 %) comme en coût global (78 %) mais, paradoxalement, leur taux d’évaluation apparaît plus faible (28 %) que pour les autres dispositifs.
 
@@ -1362,7 +1308,6 @@ Loi ordinaire
 
 <!-- p. 42 -->
 <!-- entete-page: Recensement des dispositifs -->
-<!-- pied-page: 42 • PLFSS 2017 - Annexe 5 -->
 
 ### III - Recensement des dispositifs
 
@@ -1386,10 +1331,8 @@ La classification des dispositifs privilégie une présentation par politique pu
 
 -l’abattement de l’assiette de la CSG au titre des frais professionnels pour les salariés, en cohérence avec l’abattement pour frais professionnel réalisé sur l’assiette brute par les travailleurs indépendants.
 
-#### 2° Adaptations à venir des dispositifs inventoriés dans la présente annexe
-
 <!-- tableau id=p042-t487 pages=42-43 -->
-2° Adaptations à venir des dispositifs inventoriés dans la présente annexe
+- **Titre** : 2° Adaptations à venir des dispositifs inventoriés dans la présente annexe
 
 | N° du dispositif | Intitulé | Contenu de la réforme proposée | Vecteur |
 | --- | --- | --- | --- |
@@ -1401,22 +1344,17 @@ La classification des dispositifs privilégie une présentation par politique pu
 
 <!-- p. 43 -->
 <!-- entete-page: Recensement des dispositifs -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 43 -->
 
 <!-- p. 42 -->
 <!-- entete-page: Recensement des dispositifs -->
-<!-- pied-page: 42 • PLFSS 2017 - Annexe 5 -->
 
 [^14]: 14 Il n’est pas apparu opportun, comme pour la numérotation des niches fiscales, de donner un numéro correspondant au prélèvement faisant l’objet d’une dérogation : en matière sociale, les exonérations ou exemptions d’assiette présentent la particularité de concerner plusieurs prélèvements à la fois (CSG, cotisations etc.). De même, un numéro permettant d’identifier le type de dérogation (exonération, exemption d’assiette, taux ou assiette dérogatoire) a semblé peu opérationnel, du fait du cumul observé pour certaines populations (cas des porteurs de presse qui bénéficient d’une assiette forfaitaire et d’une exonération de cotisations sociales patronales sur l’assiette assujettie).
 
 <!-- p. 44 -->
 <!-- entete-page: Tableaux annexes -->
-<!-- pied-page: 44 • PLFSS 2017 - Annexe 5 -->
-
-### IV - Tableaux annexes
 
 <!-- tableau id=p044-t104 pages=44 -->
-IV - Tableaux annexes
+- **Titre** : IV - Tableaux annexes
 
 | Coût des exonérations – branche maladie (A) | MESURES | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -1476,12 +1414,9 @@ IV - Tableaux annexes
 
 <!-- p. 45 -->
 <!-- entete-page: Tableaux annexes -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 45 -->
-
-###### Coût des exonérations – branche accident du travail et maladies professionnelles (B)
 
 <!-- tableau id=p045-t078 pages=45 -->
-Coût des exonérations – branche accident du travail et maladies professionnelles (B)
+- **Titre** : Coût des exonérations – branche accident du travail et maladies professionnelles (B)
 
 | MESURES | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -1506,12 +1441,9 @@ Coût des exonérations – branche accident du travail et maladies professionne
 
 <!-- p. 46 -->
 <!-- entete-page: Tableaux annexes -->
-<!-- pied-page: 46 • PLFSS 2017 - Annexe 5 -->
-
-###### Coût des exonérations - branche famille (C )
 
 <!-- tableau id=p046-t087 pages=46 -->
-Coût des exonérations  - branche famille (C )
+- **Titre** : Coût des exonérations  - branche famille (C )
 
 | MESURES | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -1572,12 +1504,9 @@ Coût des exonérations  - branche famille (C )
 
 <!-- p. 47 -->
 <!-- entete-page: Tableaux annexes -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 47 -->
-
-###### Coût des exonérations – branche vieillesse (D)
 
 <!-- tableau id=p047-t078 pages=47 -->
-Coût des exonérations – branche vieillesse (D)
+- **Titre** : Coût des exonérations – branche vieillesse (D)
 
 | MESURES | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -1636,12 +1565,9 @@ Coût des exonérations – branche vieillesse (D)
 
 <!-- p. 48 -->
 <!-- entete-page: Tableaux annexes -->
-<!-- pied-page: 48 • PLFSS 2017 - Annexe 5 -->
-
-###### Coût des exonérations – ventilation par régimes (E)
 
 <!-- tableau id=p048-t089 pages=48 -->
-Coût des exonérations – ventilation par régimes (E)
+- **Titre** : Coût des exonérations – ventilation par régimes (E)
 
 |  | TOTAL › 2015 › COÛT | TOTAL › 2016 › COÛT | TOTAL › 2016 › EVOLUTION 2016/2015 | TOTAL › 2017 › COÛT | TOTAL › 2017 › EVOLUTION 2017/2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1674,12 +1600,9 @@ Coût des exonérations – ventilation par régimes (E)
 
 <!-- p. 49 -->
 <!-- entete-page: Tableaux annexes -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 49 -->
-
-###### Montant de la compensation 2015-2017 (F)
 
 <!-- tableau id=p049-t078 pages=49 -->
-Montant de la compensation 2015-2017 (F)
+- **Titre** : Montant de la compensation 2015-2017 (F)
 
 | MESURES | Versements 2015 | LFI 2016 | PLF 2017 |
 | --- | --- | --- | --- |
@@ -1721,7 +1644,6 @@ Montant de la compensation 2015-2017 (F)
 
 <!-- p. 50 -->
 <!-- entete-page: Tableaux annexes -->
-<!-- pied-page: 50 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p050-t054 pages=50 -->
 | Solde de c | ompensation des exonérations compensées au 31/12/2015 (G) › DISPOSITIFS | ompensation des exonérations compensées au 31/12/2015 (G) › P r o g r a m m e | ompensation des exonérations compensées au 31/12/2015 (G) › Situation nette au 31 décembre 2015 (a) | ompensation des exonérations compensées au 31/12/2015 (G) › Versements effectués entre le 1er janvier et le 30 juin 2016 et se rattachant aux exercices 2015 et antérieurs (b) | ompensation des exonérations compensées au 31/12/2015 (G) › Situation au 30 juin 2016 (c)=(a-b) |
@@ -1776,7 +1698,6 @@ Montant de la compensation 2015-2017 (F)
 # D’ACTIVITÉ
 
 <!-- p. 52 -->
-<!-- pied-page: 52 • PLFSS 2017 - Annexe 5 -->
 
 ### 1. Dispositions générales relatives aux modalités de calcul des cotisations
 
@@ -1810,7 +1731,6 @@ aires complément et aires supplément heures d nb heures horaire smic
 
 <!-- p. 53 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 53 -->
 
 - En 2016, dans les entreprises d’au moins 20 salariés, pour lesquelles la contribution FNAL est de 0,5 %, le calcul du coefficient de réduction générale est le suivant :
 
@@ -1842,12 +1762,9 @@ La réduction est en outre cumulable avec le crédit d’impôt emploi-compétit
 
 <!-- p. 54 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 54 • PLFSS 2017 - Annexe 5 -->
-
-##### Historique du dispositif
 
 <!-- tableau id=p054-t101 pages=54 -->
-Historique du dispositif
+- **Titre** : Historique du dispositif
 
 | Base légale | Dispositif | Taux maximal d'exonération | d'exonération Seuil de sortie |
 | --- | --- | --- | --- |
@@ -1882,7 +1799,6 @@ Historique du dispositif
 
 <!-- p. 55 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 55 -->
 
 <!-- tableau id=p055-t063 pages=55 -->
 | Loi n° 2006-1666 du 21 décembre 2006 de finances Taux maximal majoré de 2,1 points pour les entreprises de moins de 20 26,0% / 28,1% 1,6 SMIC pour 2007 salariés | Loi n° 2006-1666 du 21 décembre 2006 de finances Taux maximal majoré de 2,1 points pour les entreprises de moins de 20 26,0% / 28,1% 1,6 SMIC pour 2007 salariés | Loi n° 2006-1666 du 21 décembre 2006 de finances Taux maximal majoré de 2,1 points pour les entreprises de moins de 20 26,0% / 28,1% 1,6 SMIC pour 2007 salariés |
@@ -1923,23 +1839,21 @@ Ce dispositif n’a pas fait l’objet d’évaluation dans sa version issue de 
 
 <!-- p. 56 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 56 • PLFSS 2017 - Annexe 5 -->
 
 <!-- champs id=p056-t054 -->
-- **Entrée en vigueur :** 1er juillet 2003 pour le régime général Dernière modification entrant en vigueur le 1er janvier 2015
-- **Données chiffrées :**
-- **Effectifs salariés 2015 :** 10,92 millions (10,8 millions en 2014, 10,8 millions en 2013, 10,36 millions en 2012)
-- **Effectifs employeurs 2015 :** 1,80 million (1,54 million en 2014, 1,55 million en 2013, 1,56 million en 2012)
-- **Coût 2015 :** 21 184 M€ (20 883 M€ en 2014, 20 698,7 M€ en 2013, 20 582 M€ en 2012)
-- **Source :** ACOSS, CCMSA, et autres régimes concernés données comptables
-- **Fiabilité du chiffrage :** très bonne
-- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales
-- **Textes :** Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2014-1688 du 29 décembre 2014 relatif à la mise en œuvre de la réduction générale des cotisations et contributions patronales. Décret n° 2015-1852 du 29 décembre 2015 relatif au taux des cotisations d'assurance maladie du régime général et de divers régimes de sécurité sociale. Circulaire N° DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire DSS/5B/2016/71 du 1er janvier 2016 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales.
+- **Entrée en vigueur** : 1er juillet 2003 pour le régime général Dernière modification entrant en vigueur le 1er janvier 2015
+- **Données chiffrées** :
+- **Effectifs salariés 2015** : 10,92 millions (10,8 millions en 2014, 10,8 millions en 2013, 10,36 millions en 2012)
+- **Effectifs employeurs 2015** : 1,80 million (1,54 million en 2014, 1,55 million en 2013, 1,56 million en 2012)
+- **Coût 2015** : 21 184 M€ (20 883 M€ en 2014, 20 698,7 M€ en 2013, 20 582 M€ en 2012)
+- **Source** : ACOSS, CCMSA, et autres régimes concernés données comptables
+- **Fiabilité du chiffrage** : très bonne
+- **Compensation** : Mesure en contrepartie de laquelle la sécurité sociale a été affectataire de ressources fiscales
+- **Textes** : Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2014-1688 du 29 décembre 2014 relatif à la mise en œuvre de la réduction générale des cotisations et contributions patronales. Décret n° 2015-1852 du 29 décembre 2015 relatif au taux des cotisations d'assurance maladie du régime général et de divers régimes de sécurité sociale. Circulaire N° DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire DSS/5B/2016/71 du 1er janvier 2016 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales.
 <!-- /champs -->
 
 <!-- p. 57 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 57 -->
 
 #### Fiche n°2. Réduction du taux de cotisations d’allocations familiales pour les salariés dont les rémunérations n’excèdent pas 3,5 SMIC annuel
 
@@ -1973,7 +1887,6 @@ La réduction générale des cotisations et contributions patronales sur les ré
 
 <!-- p. 58 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 58 • PLFSS 2017 - Annexe 5 -->
 
 Des exonérations ciblées renforcent les effets de la réduction dans les zones et secteurs en difficulté ou prioritaires. Le CICE contribue à l’objectif d’amélioration de l’emploi, dans un cadre non limité aux salaires les plus faibles, puisqu’il est calculé en fonction des rémunérations allant jusqu’à 2,5 fois le SMIC annuel.
 
@@ -1982,7 +1895,7 @@ De manière globale, la mesure de réduction du taux des cotisations d’allocat
 ##### Evaluation
 
 <!-- tableau id=p058-t210 pages=58 -->
-Ce dispositif récent n’a pas encore fait l’objet d’une évaluation.
+- **Titre** : Ce dispositif récent n’a pas encore fait l’objet d’une évaluation.
 
 | Entrée en vigueur | 1er janvier 2015 |
 | --- | --- |
@@ -1994,7 +1907,6 @@ Ce dispositif récent n’a pas encore fait l’objet d’une évaluation.
 
 <!-- p. 59 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 59 -->
 
 #### Fiche n°3. Réduction du taux de cotisations d’allocations familiales pour les travailleurs indépendants
 
@@ -2022,7 +1934,6 @@ Le bénéfice de cette réduction ne peut être cumulé avec tout autre disposit
 
 <!-- p. 60 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 60 • PLFSS 2017 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -2035,7 +1946,7 @@ Pour les salariés, la baisse du taux de cotisations d’allocations familiales 
 ##### Evaluation
 
 <!-- tableau id=p060-t285 pages=60 -->
-Ce dispositif récent n’a pas encore fait l’objet d’une évaluation.
+- **Titre** : Ce dispositif récent n’a pas encore fait l’objet d’une évaluation.
 
 | Entrée en vigueur | 1er janvier 2015 |
 | --- | --- |
@@ -2047,7 +1958,6 @@ Ce dispositif récent n’a pas encore fait l’objet d’une évaluation.
 
 <!-- p. 61 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 61 -->
 
 #### Fiche n°4. Déduction patronale forfaitaire de 1,50 € sur les heures supplémentaires dans les entreprises de moins de 20 salariés
 
@@ -2081,7 +1991,6 @@ La deuxième loi de finances rectificative pour 2012 a supprimé le dispositif d
 
 <!-- p. 62 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 62 • PLFSS 2017 - Annexe 5 -->
 
 La loi n° 2014-892 du 8 août 2014 de financement rectificative de la sécurité sociale pour 2014 relative au Pacte de responsabilité et de solidarité n’a pas modifié ce dispositif.
 
@@ -2098,20 +2007,19 @@ Le dispositif a été jugé peu efficient dans sa version antérieure à la loi 
 Il n’a pas fait l’objet d’une évaluation dans sa nouvelle configuration dans le cadre du rapport IGAS-IGF sur la revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015.
 
 <!-- champs id=p062-t303 -->
-- **Entrée en vigueur :** Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007
-- **Données chiffrées :**
-- **Effectifs exonérés en 2015 :** 1 994 734 (2 019 896 en 2014, 2 082 600 en 2013)
-- **Établissements déclarants en 2015 :** 641 683 (538 453 en 2014, 551 112 en 2013)
-- **Coût en 2015 :** 479 € (494 M€ en 2014, 560,6 M€ en 2013)
-- **Source :** ACOSS et CCMSA
-- **Fiabilité du chiffrage :** très bonne
-- **Compensation :** Mesure compensée par l’affectation d’une part de TVA nette en 2013 (0,33% en 2013 et 0,34% en 2014).
-- **Textes :** Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire N°DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
+- **Entrée en vigueur** : Mesure applicable aux rémunérations perçues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées** :
+- **Effectifs exonérés en 2015** : 1 994 734 (2 019 896 en 2014, 2 082 600 en 2013)
+- **Établissements déclarants en 2015** : 641 683 (538 453 en 2014, 551 112 en 2013)
+- **Coût en 2015** : 479 € (494 M€ en 2014, 560,6 M€ en 2013)
+- **Source** : ACOSS et CCMSA
+- **Fiabilité du chiffrage** : très bonne
+- **Compensation** : Mesure compensée par l’affectation d’une part de TVA nette en 2013 (0,33% en 2013 et 0,34% en 2014).
+- **Textes** : Articles L. 241-18 et D. 241-24 et 25 du code de la sécurité sociale. Circulaire N°DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire N°DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
 <!-- /champs -->
 
 <!-- p. 63 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 63 -->
 
 #### Fiche n°5. Réduction représentative de frais professionnels pour l’assujettissement à la CSG et à la CRDS
 
@@ -2135,10 +2043,8 @@ L’abattement ne concerne que les salaires et primes attachées aux salaires, l
 
 Cette réduction se cumule avec d’autres mesures d’exonération qui pourraient s’appliquer sur cette assiette.
 
-##### Historique du dispositif
-
 <!-- tableau id=p063-t596 pages=63 -->
-Historique du dispositif
+- **Titre** : Historique du dispositif
 
 | Véhicule législatif | Champ d’application | Plafonnement | Taux |
 | --- | --- | --- | --- |
@@ -2150,14 +2056,13 @@ Historique du dispositif
 
 <!-- p. 64 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 64 • PLFSS 2017 - Annexe 5 -->
 
 L’abaissement du taux d’abattement est la contrepartie de la prise en charge croissante des frais professionnels des salariés directement par leurs employeurs, notamment en matière de transport, de frais de repas et de téléphonie mobile.
 
 ##### Evaluation
 
 <!-- tableau id=p064-t171 pages=64 -->
-Le dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Le dispositif n’a fait l’objet d’aucune évaluation.
 
 | Entrée en vigueur | 1er janvier 1991 pour le taux à 5 % 17 août 2004 pour le taux à 3 % 1er janvier 2011 pour le plafonnement à 4 PASS 1er janvier 2012 pour la réduction du champ d’application aux éléments de rémunération pour lesquels des frais professionnels sont engagés. |
 | --- | --- |
@@ -2169,7 +2074,6 @@ Le dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 65 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 65 -->
 
 #### Fiche n°6. Synthèse des dérogations au principe d’assujettissement à la CSG
 
@@ -2195,10 +2099,9 @@ Le Conseil constitutionnel a confirmé les grands principes régissant la CSG :
 
 <!-- p. 66 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 66 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p066-t086 pages=66 -->
-Tableau de synthèse
+- **Titre** : Tableau de synthèse
 
 |  |  | Assiette |  | Taux |  | Affectation 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2217,12 +2120,9 @@ Dès lors, dans le respect de la jurisprudence du Conseil constitutionnel, toute
 
 <!-- p. 67 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 67 -->
-
-###### 1. Exclusions de l’assiette de la CSG sur les revenus d’activité et de remplacement prévue à l’article L. 136-2 du CSS
 
 <!-- tableau id=p067-t094 pages=67 -->
-\1. Exclusions de l’assiette de la CSG sur les revenus d’activité et de remplacement prévue à l’article L. 136-2 du CSS
+- **Titre** : 1. Exclusions de l’assiette de la CSG sur les revenus d’activité et de remplacement prévue à l’article L. 136-2 du CSS
 
 | Sommes exonérées de |  | Champ de l’exclusion |
 | --- | --- | --- |
@@ -2238,7 +2138,6 @@ Dès lors, dans le respect de la jurisprudence du Conseil constitutionnel, toute
 
 <!-- p. 68 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 68 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p068-t054 pages=68-69 -->
 | Sommes et | Sont exclues de l’assiette de la CSG les sommes suivantes : - prestations familiales (prestation d'accueil du jeune enfant ; allocations familiales ; complément familial ; allocation de logement ; allocation d'éducation de l'enfant handicapé ; allocation de soutien familial ; allocation de rentrée scolaire ; allocation journalière de présence parentale, l'allocation de salaire unique, l'allocation de la mère au foyer et l'allocation pour frais de garde instituant le complément familial), l'allocation aux adultes handicapés, l'allocation personnalisée d'autonomie - allocation de logement ainsi que le montant de l'aide personnalisée au logement - pensions servies en vertu des dispositions du code des pensions militaires d’invalidité et des victimes de guerre, retraite du combattant, allocation de reconnaissance - allocation de reconnaissance versée aux rapatriés anciens membres des formations supplétives et assimilés ou victimes de la captivité en Algérie - allocation viagère au profit des conjoints et ex-conjoints, mariés ou ayant conclu un pacte civil de solidarité, survivants de harkis, moghaznis et personnels des autres formations supplétives de statut civil de droit local ayant servi en Algérie qui ont fixé leur domicile en France - traitements attachés à la légion d'honneur et à la médaille militaire - allocations, indemnités et prestations servies par l'État, les collectivités et les établissements publics, en application des lois et décrets d'assistance et d'assurance - rentes viagères servies en représentation de dommages-intérêts en vertu d'une condamnation prononcée judiciairement pour la réparation d'un préjudice corporel ayant entraîné pour la victime une incapacité permanente totale l'obligeant à avoir recours à l'assistance d'une tierce personne pour effectuer les actes ordinaires de la vie - prime forfaitaire pour les bénéficiaires de l’allocation spécifique de solidarité lors de la reprise d’une activité - prime d’activité - rentes viagères servies par application de l'article 96 de la loi du 30 décembre 1928, de l'article 5 de la loi du 17 septembre 1932, de l'article 1er de la loi du 1er octobre 1936 et de l'article 6 de la loi n° 652 du 26 juin 1942, - retraites mutuelles du combattant - fraction des pensions temporaires d'orphelins qui correspond au montant des prestations familiales auxquelles aurait eu droit le parent décédé ; - les pensions temporaires d'orphelin, à concurrence de l'allocation aux adultes handicapés, lorsqu'elles remplacent cette allocation en tout ou partie du fait de la loi - indemnité pour la recherche biomédicale - prestations dans le cadre de l'entraide entre agriculteurs - prestations de subsistance, d’équipement et de logement et indemnité forfaitaire d’entretien allouées au personnel accomplissant le service national actif dans le service de la coopération ou dans le service de l’aide technique - indemnité mensuelle et indemnité supplémentaire versées dans le cadre de l’accomplissement d’un volontariat international - allocation et la prime versées dans le cadre du contrat de volontariat pour l'insertion conformément à l'article L. 130-3 du code du service national - indemnité versée dans le cadre d'un contrat de volontariat de solidarité internationale |
@@ -2253,16 +2152,12 @@ Dès lors, dans le respect de la jurisprudence du Conseil constitutionnel, toute
 
 <!-- p. 69 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 69 -->
 
 <!-- p. 70 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 70 • PLFSS 2017 - Annexe 5 -->
-
-###### 2. Exclusions ou réductions d’assiette prévues par la loi
 
 <!-- tableau id=p070-t081 pages=70 -->
-\2. Exclusions ou réductions d’assiette prévues par la loi
+- **Titre** : 2. Exclusions ou réductions d’assiette prévues par la loi
 
 | Sommes exonérées de CSG par renvoi au L. 242-1 CSS ou autre dispositions légale expresse | Champ de l’exclusion ou de la réduction d’assiette |
 | --- | --- |
@@ -2279,7 +2174,6 @@ Dès lors, dans le respect de la jurisprudence du Conseil constitutionnel, toute
 
 <!-- p. 71 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 71 -->
 
 <!-- tableau id=p071-t054 pages=71 -->
 | amortis | prix de revient global des matériels et logiciels de 2 000 € par salarié et par an. |
@@ -2295,7 +2189,6 @@ Dès lors, dans le respect de la jurisprudence du Conseil constitutionnel, toute
 
 <!-- p. 72 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 72 • PLFSS 2017 - Annexe 5 -->
 
 ###### 3. Règle d’assujettissement à la contribution pour le remboursement de la dette sociale
 
@@ -2324,7 +2217,6 @@ Les critères d'assujettissement à la CSG et à la CRDS des titulaires de reven
 -contribution au taux de 3 % sur la totalité du produit brut des jeux des casinos réalisés à compter du 1er février 1996.
 
 <!-- p. 73 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 73 -->
 
 ### 2. Alternance, stages et volontariat
 
@@ -2346,10 +2238,8 @@ La rémunération horaire minimale de l’apprenti est définie en fonction du S
 
 Les cotisations et contributions dues par l’employeur ou l’apprenti sont calculées sur une assiette mensuelle égale à 151,67 fois le SMIC en vigueur au 1er janvier diminuée de 11 points. Cet abattement est de 20 points dans les départements d’outre-mer. Ainsi, pour un apprenti dont la rémunération minimale est de 25 % du Smic, l’assiette est de 14 % du SMIC ; dans les départements d’outre-mer, l’assiette est de 5 %.
 
-###### Rémunération et assiette sociale des apprentis (cas de la France métropolitaine) :
-
 <!-- tableau id=p073-t397 pages=73 -->
-Rémunération et assiette sociale des apprentis (cas de la France métropolitaine) :
+- **Titre** : Rémunération et assiette sociale des apprentis (cas de la France métropolitaine) :
 
 | Avant 18 ans | De 18 à 20 ans | 21 ans et plus |
 | --- | --- | --- |
@@ -2378,7 +2268,6 @@ En outre, les entreprises de moins de onze salariés ou les artisans sont exoné
 
 <!-- p. 74 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 74 • PLFSS 2017 - Annexe 5 -->
 
 Ainsi, seule la cotisation AT-MP reste due quel que soit l’employeur.
 
@@ -2414,7 +2303,6 @@ Cette loi a permis en effet, grâce à des contrats d’apprentissage successifs
 
 <!-- p. 75 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 75 -->
 
 La loi n° 2004-391 du 4 mai 2004 relative à la formation professionnelle tout au long de la vie contient plusieurs dispositions sur l’apprentissage dont, notamment, la possibilité de conclure un contrat d’apprentissage au-delà de 25 ans et de suspendre un CDI en cours pour conclure un contrat d’apprentissage.
 
@@ -2448,7 +2336,6 @@ En sus des dispositifs dérogatoires aux règles sociales de droit commun, d’a
 
 <!-- p. 76 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 76 • PLFSS 2017 - Annexe 5 -->
 
 -l’exonération d’impôt sur le revenu des salaires versés aux apprentis munis d’un contrat (répondant aux conditions prévues par le code du travail), dans une limite égale au montant annuel du SMIC).
 
@@ -2477,7 +2364,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 77 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 77 -->
 
 #### Fiche n°8. Contrats de professionnalisation
 
@@ -2487,10 +2373,8 @@ Numéro du dispositif : 02105 Réf. annexe  2016 : fiche n° 7
 
 Favoriser l’insertion ou la réinsertion professionnelle en vue d’acquérir une qualification professionnelle via la formation continue et un emploi des jeunes âgés de 16 à 25 ans en difficulté et des demandeurs d’emploi âgés de 45 ans et plus. L’objectif est de faire de la formation professionnelle un levier de sécurisation de l’emploi et de la compétitivité des entreprises.
 
-##### Description de l’avantage social
-
 <!-- tableau id=p077-t240 pages=77 -->
-Description de l’avantage social
+- **Titre** : Description de l’avantage social
 
 |  |  | Bénéficiaires du contrat de professionnalisation | Bénéficiaires du contrat de professionnalisation | Bénéficiaires du contrat de professionnalisation |
 | --- | --- | --- | --- | --- |
@@ -2514,7 +2398,6 @@ Les employeurs éligibles sont ceux établis ou domiciliés en France à l’exc
 
 <!-- p. 78 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 78 • PLFSS 2017 - Annexe 5 -->
 
 Depuis la loi n° 2011-893 du 28 juillet 2011, les entreprises de travail temporaire peuvent également embaucher des apprentis tout comme deux employeurs distincts dans le cadre du travail saisonnier.
 
@@ -2558,7 +2441,6 @@ Le décret n° 2015-443 du 17 avril 2015 simplifie la procédure de dérogation 
 
 <!-- p. 79 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 79 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -2579,7 +2461,7 @@ Le dispositif a néanmoins été jugé pleinement efficient par le Comité d’�
 L’enquête de la DARES, Analyse n°33, d’avril 2014 indique que six mois après un contrat de professionnalisation arrivé à échéance, 75 % des bénéficiaires sont en emploi.
 
 <!-- tableau id=p079-t443 pages=79 -->
-Le rapport IGAS-IGF de revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015 a donné une évaluation globalement positive de la pertinence de ce dispositif.
+- **Titre** : Le rapport IGAS-IGF de revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015 a donné une évaluation globalement positive de la pertinence de ce dispositif.
 
 |  |  |
 | --- | --- |
@@ -2595,7 +2477,6 @@ Le rapport IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 80 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 80 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°9. Stagiaires en milieu professionnel
 
@@ -2627,7 +2508,6 @@ Par ailleurs, dans le cadre des chantiers et stages à caractère éducatif insc
 
 <!-- p. 81 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 81 -->
 
 -les gratifications en espèces ne peuvent excéder 15 euros par jour et par jeune. En outre, elles ne peuvent au global excéder la franchise de cotisations et contributions sociales prévue pour les sommes versées aux stagiaires au cours d’un mois, dans les conditions fixées par l’article L. 242-4-1 du code de la sécurité sociale. Il n’est pas tenu compte des avantages en nature repas fixés dans les conditions prévues par l’arrêté du 10 décembre 2002 ; - la nature du projet pédagogique et le montant des gratifications ainsi que des avantages en nature doivent être mentionnés dans le dossier de demande de subvention ; - les jeunes concernés par les chantiers éducatifs « VVV » respectant ces conditions n’étant ni salariés ni stagiaires de la formation professionnelle, ils doivent être assurés par les structures dans lesquelles s’insère leur activité, au moyen d’une couverture individuelle contre le risque d’accident.
 
@@ -2661,7 +2541,6 @@ Le rapport du Comité d'évaluation des dépenses fiscales et des niches sociale
 
 <!-- p. 82 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 82 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p082-t070 pages=82 -->
 | Entrée en vigueur | 31 juillet 2006 |
@@ -2674,7 +2553,6 @@ Le rapport du Comité d'évaluation des dépenses fiscales et des niches sociale
 
 <!-- p. 83 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 83 -->
 
 #### Fiche n°10. Volontaires dans les armées
 
@@ -2721,7 +2599,6 @@ Le rapport IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 84 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 84 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°11. Sapeurs-pompiers volontaires
 
@@ -2736,7 +2613,7 @@ Clarifier et conforter la place du volontariat dans le dispositif de sécurité 
 Ce dispositif constitue une exclusion d’assiette : les indemnités perçues par les volontaires pour l'exercice des fonctions et activités au sein des services d'incendie et de secours ne sont assujetties à aucune cotisation et contribution sociale.
 
 <!-- tableau id=p084-t288 pages=84 -->
-Le montant de base de l’indemnité horaire est fonction du grade des sapeurs-pompiers volontaires. Il est compris entre 7,61 € et 11,45 € depuis le 30 mai 2016 (réévaluation tous les 3 ans).
+- **Titre** : Le montant de base de l’indemnité horaire est fonction du grade des sapeurs-pompiers volontaires. Il est compris entre 7,61 € et 11,45 € depuis le 30 mai 2016 (réévaluation tous les 3 ans).
 
 |  | Grades | Montant de l'indemnité horaire |
 | --- | --- | --- |
@@ -2764,7 +2641,6 @@ Les sapeurs-pompiers professionnels ayant souscrit un contrat de volontariat peu
 
 <!-- p. 85 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 85 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -2787,7 +2663,7 @@ L’arrêté du 30 mai 2016 fixant le taux de l’indemnité horaire de base des
 ##### Evaluation
 
 <!-- tableau id=p085-t518 pages=85 -->
-Ce dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Ce dispositif n’a fait l’objet d’aucune évaluation.
 
 | Entrée en vigueur | 27 décembre 1975 |
 | --- | --- |
@@ -2801,7 +2677,6 @@ Ce dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 86 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 86 • PLFSS 2017 - Annexe 5 -->
 
 sapeurs-pompiers modifiée par la loi n°2004-811 du 13 août 2004 de modernisation de la sécurité civile.
 
@@ -2820,7 +2695,6 @@ Décret n° 2016-709 du 30 mai 2016 modifiant le décret n° 2012-492 du 16 avri
 Arrêté du 30 mai 2016 fixant le taux de l'indemnité horaire de base des sapeurs-pompiers volontaires
 
 <!-- p. 87 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 87 -->
 
 ### 3. Territoires et publics en difficulté
 
@@ -2846,10 +2720,8 @@ L’exonération s’applique sur chaque embauche, tant que cette dernière ne p
 
 -les cotisations AT-MP, les cotisations salariales de sécurité sociale, la CSG-CRDS, la contribution solidarité autonomie, le FNAL, la contribution au versement transport, les cotisations salariales et patronales de retraite complémentaire (AGIRC/ARRCO), les cotisations salariales et patronales d’assurance chômage.
 
-###### Montant annuel de l'exonération ZRR en fonction de la rémunération (exprimée en multiples de SMIC)
-
 <!-- tableau id=p087-t566 pages=87 -->
-Montant annuel de l'exonération ZRR en fonction de la rémunération (exprimée en multiples de SMIC)
+- **Titre** : Montant annuel de l'exonération ZRR en fonction de la rémunération (exprimée en multiples de SMIC)
 
 |  |
 | --- |
@@ -2876,7 +2748,6 @@ Montant annuel de l'exonération ZRR en fonction de la rémunération (exprimée
 
 <!-- p. 88 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 88 • PLFSS 2017 - Annexe 5 -->
 
 ##### Condition d’éligibilité
 
@@ -2910,7 +2781,6 @@ Le dispositif a été modifié par la loi de finances pour 2008, avec l’introd
 
 <!-- p. 89 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 89 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -2940,7 +2810,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 90 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 90 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°13. Organismes d’intérêt général et associations en ZRR
 
@@ -2996,7 +2865,6 @@ Restent dues : cotisation AT-MP, cotisations salariales de sécurité sociale, C
 
 <!-- p. 91 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 91 -->
 
 Depuis le 1er janvier 2013, seuls les établissements de l’OIG dont l’effectif est inférieur à 500 salariés au 31 décembre de l’année précédente au titre de laquelle ils prétendent à l’exonération peuvent continuer à bénéficier de l’exonération (pour les contrats conclus avant le 1er novembre 2007).
 
@@ -3028,7 +2896,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 92 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 92 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p092-t054 pages=92 -->
 | Entrée en vigueur | 23 février 2005 |
@@ -3044,7 +2911,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 93 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 93 -->
 
 #### Fiche n°14. Bassin d’emploi à redynamiser (BER)
 
@@ -3100,7 +2966,6 @@ Durée de l’exonération : pour les entreprises implantées en BER à compter 
 
 <!-- p. 94 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 94 • PLFSS 2017 - Annexe 5 -->
 
 - Salariés recrutés à l’occasion d’une extension d’établissement (ouvrant droit à l’exonération de taxe professionnelle prévue au I quinquies A de l’article 1466 du code général des impôts) ayant eu lieu avant le 31 décembre 2017, sous réserve que ceux-ci soient recrutés sous CDI ou CDD d’au moins douze mois, dans un délai de douze mois suivant la date d’effet de l’extension, et que l’employeur n’ait pas procédé à un licenciement pour motif économique dans les douze mois précédant cette date d’effet.
 
@@ -3138,7 +3003,6 @@ L’article 29 de la loi n°2013-1279 du 29 décembre 2013 de finances rectifica
 
 <!-- p. 95 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 95 -->
 
 L’article 66 de la loi de finances n°2014-1655 rectificative pour 2014 a prorogé l’entrée dans le dispositif jusqu’au 31 décembre 2017.
 
@@ -3166,7 +3030,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 96 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 96 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°15. Zones de restructuration de la défense (ZRD)
 
@@ -3228,7 +3091,6 @@ Ces territoires doivent en outre répondre à l’un des critères suivants :
 
 <!-- p. 97 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 97 -->
 
 - un rapport entre la perte locale d’emplois directs du fait de la réorganisation des unités militaires sur le territoire national et la population salariée d’au moins 5 %.
 
@@ -3262,7 +3124,6 @@ Les employeurs qui bénéficient pour leurs salariés de cette exonération ne p
 
 <!-- p. 98 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 98 • PLFSS 2017 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -3293,7 +3154,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions so
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 99 -->
 
 ###### 3.2. DISPOSITIFS SPECIFIQUES A L’OUTRE-MER
 
@@ -3341,7 +3201,6 @@ B. Employeurs éligibles au CICE ;
 
 <!-- p. 100 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 100 • PLFSS 2017 - Annexe 5 -->
 
 - totale (sauf AT-MP) jusqu’à 1,3 Smic ;
 
@@ -3373,7 +3232,6 @@ B. Employeurs éligibles au CICE ;
 
 <!-- p. 101 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 101 -->
 
 ###### Montant annuel d'exonération en fonction de la rémunération (exprimée en multiples de SMIC) pour les employeurs éligibles au CICE
 
@@ -3459,7 +3317,6 @@ L’éligibilité est déterminée  par l’appartenance de l’entreprise à ce
 
 <!-- p. 102 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 102 • PLFSS 2017 - Annexe 5 -->
 
 Par ailleurs, pour bénéficier de l’exonération, l’employeur doit être à jour de ses obligations déclaratives et de paiement à l’égard de l’URSSAF.
 
@@ -3505,7 +3362,6 @@ L’exonération a ainsi été applicable :
 
 <!-- p. 103 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 103 -->
 
 - aux cotisations patronales de sécurité sociale, à l’exclusion de celles dues au titre des accidents du travail et des maladies professionnelles (loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009).
 
@@ -3551,7 +3407,6 @@ Le dispositif en faveur des entreprises implantées en outre-mer fait partie d�
 
 <!-- p. 104 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 104 • PLFSS 2017 - Annexe 5 -->
 
 ##### Evaluation
 
@@ -3573,7 +3428,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 106 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 106 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°17. Réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer
 
@@ -3607,7 +3461,6 @@ Pour les micro-entrepreneurs, le taux unique de cotisations et contributions de 
 
 <!-- p. 107 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 107 -->
 
 Enfin, les travailleurs indépendants artisans ou commerçants sont exonérés du versement de toute cotisation au titre de la vieillesse de base lorsque leur revenu d’activité est égal ou inférieur à un plafond fixé à 390 euros.
 
@@ -3649,7 +3502,6 @@ Pas d’autres dispositifs.
 
 <!-- p. 108 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 108 • PLFSS 2017 - Annexe 5 -->
 
 ##### Evaluation
 
@@ -3669,7 +3521,6 @@ La mission IGAS-IGF dans le cadre de la revue de dépenses sur les exonérations
 
 <!-- p. 109 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 109 -->
 
 #### Fiche n°18. Réduction générale des cotisations patronales applicable à Mayotte
 
@@ -3700,7 +3551,7 @@ Aucun autre dispositif ne vise à baisser le coût du travail des salariés à M
 ##### Évaluation
 
 <!-- tableau id=p109-t571 pages=109 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation spécifique.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation spécifique.
 
 | Entrée en vigueur | 1er janvier 2012 |
 | --- | --- |
@@ -3711,10 +3562,9 @@ Ce dispositif n’a pas fait l’objet d’une évaluation spécifique.
 
 <!-- p. 110 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 110 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p110-t069 pages=110 -->
-Taux des cotisations et de la contribution sociale applicables à Mayotte de 2012 à 2037
+- **Titre** : Taux des cotisations et de la contribution sociale applicables à Mayotte de 2012 à 2037
 
 | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Salariale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Patronale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Salariale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Patronale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Salariale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Patronale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Applicable › aux entreprises de 1 à 19 salariés | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Applicable › aux entreprises de plus de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3749,7 +3599,6 @@ Taux des cotisations et de la contribution sociale applicables à Mayotte de 201
 
 <!-- p. 111 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 111 -->
 
 #### Fiche n°19. Déduction forfaitaire pour les particuliers employeurs en outre-mer
 
@@ -3789,7 +3638,6 @@ Dans un rapport public de juillet 2014 (Le développement des services à la per
 
 <!-- p. 112 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 112 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p112-t070 pages=112 -->
 | Entrée en vigueur | 1er janvier 2014 |
@@ -3800,7 +3648,6 @@ Dans un rapport public de juillet 2014 (Le développement des services à la per
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 113 -->
 
 ###### 3.3. DISPOSITIFS CIBLANT DES PUBLICS VULNERABLES
 
@@ -3836,7 +3683,6 @@ Lorsque du fait d’un décalage du début de la première année universitaire 
 
 <!-- p. 114 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 114 • PLFSS 2017 - Annexe 5 -->
 
 Toutefois, l’étudiant qui perd en cours d’année le statut qui lui avait permis d’être exonéré est redevable de la cotisation sauf si cet événement intervient le 30 juin de l’année universitaire. Le montant de la cotisation due est divisé par deux si la perte de statut intervient après le 29 février de l’année.
 
@@ -3873,7 +3719,6 @@ Par ailleurs, des innovations et souplesses ont été introduites par le décret
 
 <!-- p. 115 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 115 -->
 
 Décret n° 2015-1865 du 30 décembre 2015
 
@@ -3885,7 +3730,6 @@ Circulaire N° 2003-281 du 11 juin 2003 relative aux modalités de gestion du r�
 
 <!-- p. 116 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 116 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°21. Contrats unique d’insertion sous forme de contrats d’accompagnement dans l’emploi
 
@@ -3921,7 +3765,6 @@ Employeurs : les employeurs concernés sont les collectivités territoriales et 
 
 <!-- p. 117 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 117 -->
 
 Sont exclus les employeurs ayant licencié pour motif économique dans les six mois précédant l’embauche et n’étant pas à jour du versement de ses cotisations et contributions sociales.
 
@@ -3951,7 +3794,6 @@ Forme du contrat : CDI ou CDD de 1 an, renouvelable dans la limite de 3 ans.  Co
 
 <!-- p. 118 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 118 • PLFSS 2017 - Annexe 5 -->
 
 ##### Règles de cumul
 
@@ -3985,10 +3827,9 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions so
 
 <!-- p. 119 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 119 -->
 
 <!-- tableau id=p119-t072 pages=119 -->
-Tableau comparatif des différents types de CUI-CAE (droit commun et emplois d’avenir) :
+- **Titre** : Tableau comparatif des différents types de CUI-CAE (droit commun et emplois d’avenir) :
 
 | Emplois d’avenir | Emploi d’avenir professeur | CUI de droit commun (hors emplois d’avenir) |
 | --- | --- | --- |
@@ -4005,7 +3846,6 @@ Tableau comparatif des différents types de CUI-CAE (droit commun et emplois d�
 
 <!-- p. 120 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 120 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°22. Structures d’aide sociale
 
@@ -4045,7 +3885,6 @@ Pas de règle spécifique de non-cumul.
 
 <!-- p. 121 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 121 -->
 
 ##### Historique du dispositif
 
@@ -4058,7 +3897,7 @@ Un objectif d’insertion professionnelle des titulaires de minima sociaux ou de
 ##### Evaluation
 
 <!-- tableau id=p121-t248 pages=121 -->
-Ce dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Ce dispositif n’a fait l’objet d’aucune évaluation.
 
 |  |  |
 | --- | --- |
@@ -4073,7 +3912,6 @@ Ce dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 122 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 122 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°23. Associations intermédiaires
 
@@ -4109,7 +3947,6 @@ Une association intermédiaire qui a bénéficié de l'exonération de cotisatio
 
 <!-- p. 123 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 123 -->
 
 ##### Historique du dispositif
 
@@ -4147,11 +3984,9 @@ Le rapport IGAS-IGF de janvier 2013 sur le financement de l’insertion par l’
 
 <!-- p. 124 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 124 • PLFSS 2017 - Annexe 5 -->
 
 <!-- p. 125 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 125 -->
 
 #### Fiche n°24. Ateliers et chantiers d’insertion
 
@@ -4195,7 +4030,6 @@ L’embauche des personnes en insertion par les organismes conventionnés au tit
 
 <!-- p. 126 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 126 • PLFSS 2017 - Annexe 5 -->
 
 L’aide financière est versée à l’organisme conventionné au titre de l’ACI pour chaque poste de travail occupé à temps plein. Le cas échéant, le montant de l’aide est réduit à due proportion de l’occupation des postes. Cette aide au poste ne peut se cumuler pour un même poste avec une autre aide à l’emploi financée par l’État.
 
@@ -4229,7 +4063,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions so
 
 <!-- p. 127 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 127 -->
 
 <!-- tableau id=p127-t054 pages=127 -->
 |  |  |
@@ -4242,7 +4075,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions so
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- pied-page: 128 • PLFSS 2017 - Annexe 5 -->
 
 ### 4. Entreprenariat et innovation
 
@@ -4294,7 +4126,6 @@ Ouvrent droit à l’exonération les salaires versés aux salariés chercheurs,
 
 <!-- p. 129 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 129 -->
 
 En application de l’article 44 sexies-0 A, les entreprises éligibles au dispositif doivent remplir les critères suivants :
 
@@ -4326,7 +4157,6 @@ Le décret n°2014-1179 a instauré une proratisation du plafond du montant maxi
 
 <!-- p. 130 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: 130 • PLFSS 2017 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -4351,7 +4181,6 @@ En revanche, la mission IGAS-IGF a porté une évaluation négative sur le dispo
 
 <!-- p. 131 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 131 -->
 
 #### Fiche n°26. Chômeurs créateurs ou repreneurs d’entreprise (ACCRE)
 
@@ -4387,7 +4216,6 @@ L’ACCRE trouve son origine dans les articles 2 et 4 de la loi n° 79-10 du 3 j
 
 <!-- p. 132 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: 132 • PLFSS 2017 - Annexe 5 -->
 
 En 1995, par la loi n° 95-116 du 4 février 1995 portant diverses dispositions d’ordre social, est créé l’article L. 161-1-1 du code de la sécurité sociale, qui permet aux chômeurs non indemnisés depuis une certaine durée qui créent une entreprise de bénéficier d’une exonération des cotisations maladie, maternité, invalidité, décès, allocations familiales et vieillesse pour douze mois auprès du régime auquel ils sont affiliés en raison de l’exercice de leur nouvelle activité.
 
@@ -4416,7 +4244,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 133 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 133 -->
 
 <!-- tableau id=p133-t054 pages=133 -->
 | Compensation | Mesure non compensée |
@@ -4428,7 +4255,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- pied-page: 134 • PLFSS 2017 - Annexe 5 -->
 
 ### 5. Services à la personne
 
@@ -4472,7 +4298,6 @@ Le crédit d’impôt sur le revenu et la réduction d’impôt sur le revenu de
 
 <!-- p. 135 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 135 -->
 
 20 000 € si l’un des membres du foyer est titulaire de la carte d'invalidité, perçoit une pension d'invalidité de 3ème catégorie ou l'allocation d'éducation de l'enfant handicapé).
 
@@ -4494,7 +4319,6 @@ Dans un rapport public de juillet 2014 (le développement des services à la per
 
 <!-- p. 136 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 136 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°28. Aide à domicile employée par un particulier fragile (emploi direct ou mandataire)
 
@@ -4534,7 +4358,6 @@ La loi n° 48-1522 du 29 septembre 1948 (article 8), mise en œuvre par le décr
 
 <!-- p. 137 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 137 -->
 
 Le décret n° 85-1353 du 17 décembre 1985 (art. 6) a créé l’article L. 241-10 avec reprise des dispositions existantes et ajout d’un critère supplémentaire permettant aux personnes ayant dépassé un certain âge de bénéficier de l’exonération (âge fixé à 70 ans par décret ; cf. art. R. 241-4).
 
@@ -4562,7 +4385,6 @@ Plusieurs mesures de soutien et de solvabilisation, tant au plan social qu’au 
 
 <!-- p. 138 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 138 • PLFSS 2017 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -4584,7 +4406,6 @@ Le rapport des députés Pinville et Poletti (rapport n° 2437 déposé à l’A
 
 <!-- p. 139 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 139 -->
 
 #### Fiche n°29. Aide à domicile employée par une association ou une entreprise auprès d’une personne fragile (prestataire)
 
@@ -4626,7 +4447,6 @@ Les employeurs doivent être des personnes morales de droit public ou de droit p
 
 <!-- p. 140 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 140 • PLFSS 2017 - Annexe 5 -->
 
 ##### Règles de cumul
 
@@ -4660,7 +4480,6 @@ Plusieurs mesures de soutien et de solvabilisation, tant au plan social qu’au 
 
 <!-- p. 141 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 141 -->
 
 ##### Évaluation
 
@@ -4681,7 +4500,6 @@ Le rapport des députées Pinville et Poletti (rapport n° 2437 déposé à l’
 
 <!-- p. 142 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 142 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°30. Accueillants familiaux
 
@@ -4733,7 +4551,6 @@ Les indemnités journalières des services rendus, l’indemnité de congés pay
 
 <!-- p. 143 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 143 -->
 
 ##### Règles de cumul
 
@@ -4769,7 +4586,6 @@ Ce dispositif a été jugé peu efficient selon le comité d’évaluation des d
 
 <!-- p. 144 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 144 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°31. Personnes employées au pair et stagiaires aides-familiaux
 
@@ -4813,7 +4629,6 @@ Arrêté du 22 octobre 1985 fixant les cotisations de sécurité sociale dues au
 
 <!-- p. 145 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 145 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -4822,7 +4637,7 @@ L'emploi d'un salarié au pair relevant de la convention collective du particuli
 ##### Évaluation
 
 <!-- tableau id=p145-t180 pages=145 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 | Données chiffrées | Non disponibles |
 | --- | --- |
@@ -4830,7 +4645,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- pied-page: 146 • PLFSS 2017 - Annexe 5 -->
 
 ### 6. Secteur agricole
 
@@ -4866,7 +4680,6 @@ Restent dues : cotisations d’allocations familiales et AT-MP, cotisations patr
 
 <!-- p. 147 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 147 -->
 
 ###### Montant de l'exonération TO-DE en fonction de la rémunération (exprimée en multiples de SMIC)
 
@@ -4918,7 +4731,6 @@ L’article 93 de loi n° 2012-1509 du 29 novembre 2012 de finances pour 2013 a 
 
 <!-- p. 148 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: 148 • PLFSS 2017 - Annexe 5 -->
 
 L’article 84 de la loi de finances pour 2015 a exclu les travaux forestiers du dispositif.
 
@@ -4946,7 +4758,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 149 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 149 -->
 
 #### Fiche n°33. Exonération en faveur des jeunes chefs d’exploitation ou d’entreprise agricole
 
@@ -4992,7 +4803,6 @@ L’ordonnance n° 2000-550 du 15 juin 2000 a abrogé l’article 8 de la loi du
 
 <!-- p. 150 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: 150 • PLFSS 2017 - Annexe 5 -->
 
 L’article 10 de la loi n° 2000-1257 du 23 décembre 2000 de financement de la sécurité sociale pour 2001 a porté la durée d’exonération de 3 à 5 ans.
 
@@ -5019,7 +4829,6 @@ Le rapport d’information déposé par la commission des finances, de l’écon
 
 <!-- p. 151 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 151 -->
 
 #### Fiche n°34. Exploitants agricoles (1) : déduction du revenu implicite du capital foncier de l’assiette sociale
 
@@ -5065,7 +4874,6 @@ Les exploitants agricoles bénéficient de mesures fiscales et non fiscales qui 
 
 <!-- p. 152 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: 152 • PLFSS 2017 - Annexe 5 -->
 
 ##### Evaluation
 
@@ -5084,7 +4892,6 @@ Il fait également l’objet d’observations dans le rapport d’information d�
 
 <!-- p. 153 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 153 -->
 
 #### Fiche n°35. Exploitants agricoles (2) : déductions pour investissement et déductions pour aléas
 
@@ -5124,7 +4931,6 @@ Il fait également l’objet d’observations dans le rapport d’information d�
 
 <!-- p. 154 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: 154 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p154-t070 pages=154 -->
 | Entrée en vigueur | 1995 pour la DPI ; 2002 pour la DPA |
@@ -5135,7 +4941,6 @@ Il fait également l’objet d’observations dans le rapport d’information d�
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 155 -->
 
 ### 7. Secteur culturel et sportif
 
@@ -5175,7 +4980,6 @@ Le dispositif n’est pas cumulable avec le bénéfice de la réduction généra
 
 <!-- p. 156 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: 156 • PLFSS 2017 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -5207,7 +5011,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 157 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 157 -->
 
 <!-- tableau id=p157-t054 pages=157 -->
 |  |  |
@@ -5224,7 +5027,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 158 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: 158 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°37. Correspondants locaux de presse
 
@@ -5264,7 +5066,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 159 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 159 -->
 
 <!-- tableau id=p159-t070 pages=159 -->
 | Entrée en vigueur | 1987 |
@@ -5277,7 +5078,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 160 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: 160 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°38. Journalistes
 
@@ -5319,7 +5119,6 @@ Ce champ est susceptible de dépasser celui des textes relatifs à la presse (lo
 
 <!-- p. 161 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 161 -->
 
 ##### Règles de cumul
 
@@ -5349,7 +5148,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions so
 
 <!-- p. 162 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: 162 • PLFSS 2017 - Annexe 5 -->
 
 ###### Montant d’exonération annuelle en faveur des journalistes en 2015 (en fonction des niveaux de salaire exprimés en multiples du SMIC) en comparaison du bénéfice de la réduction générale
 
@@ -5474,7 +5272,7 @@ Effectifs
 ETP 2013 (ech. droite) Montant AG 2014 Montant AG 2015 Niche 2015
 
 <!-- tableau id=p162-t426 pages=162 -->
-Source : DSS
+- **Titre** : Source : DSS
 
 |  |
 | --- |
@@ -5495,7 +5293,6 @@ Textes
 
 <!-- p. 163 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 163 -->
 
 #### Fiche n°39. Artistes du spectacle et mannequins
 
@@ -5529,7 +5326,6 @@ Sont concernés les artistes du spectacle et les mannequins visés au 15° de l�
 
 <!-- p. 164 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: 164 • PLFSS 2017 - Annexe 5 -->
 
 ###### Artistes du spectacle éligibles :
 
@@ -5569,7 +5365,6 @@ Certains artistes du spectacle et certains mannequins bénéficient d’une déd
 
 <!-- p. 165 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 165 -->
 
 ##### Evaluation
 
@@ -5694,7 +5489,7 @@ Effectifs
 4.8 à 5.0
 
 <!-- tableau id=p165-t498 pages=165 -->
-ETP 2013 (ech. droite) Montant AG 2014 Montant AG 2015 Niche 2015
+- **Titre** : ETP 2013 (ech. droite) Montant AG 2014 Montant AG 2015 Niche 2015
 
 | Entrée en vigueur | 1er janvier 1975 |
 | --- | --- |
@@ -5706,7 +5501,6 @@ ETP 2013 (ech. droite) Montant AG 2014 Montant AG 2015 Niche 2015
 
 <!-- p. 166 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: 166 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°40. Revenus tirés de la diffusion ou de la commercialisation des œuvres d’art (« contribution diffuseurs »)
 
@@ -5741,7 +5535,6 @@ Pas de règle spécifique de non-cumul.
 
 <!-- p. 167 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 167 -->
 
 ##### Historique du dispositif
 
@@ -5771,7 +5564,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- pied-page: 168 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°41. Arbitres et juges sportifs, sportifs de haut niveau (SHN)
 
@@ -5813,7 +5605,6 @@ Antérieurement, le régime social des sommes versées aux arbitres consistait e
 
 <!-- p. 169 -->
 <!-- entete-page: 7 Secteur culturel et sportif -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 169 -->
 
 Le dispositif applicable aux sportifs de haut niveau a été créé par la circulaire interministérielle du 28 juillet 1994.
 
@@ -5837,7 +5628,6 @@ La Cour des comptes dans son rapport annuel pour 2011 ainsi que la mission IGAS-
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- pied-page: 170 • PLFSS 2017 - Annexe 5 -->
 
 ### 8. Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias)
 
@@ -5869,7 +5659,6 @@ La liste de ces professions a été reprise dans l’arrêté du 20 décembre 20
 
 <!-- p. 171 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 171 -->
 
 annulée par le Conseil d’État, qui l’a jugée imprécise17, ce qui a nécessité un arrêté modificatif18, aujourd’hui en vigueur, dans lequel subsiste une référence plutôt elliptique aux professions listées à l’article concerné – désormais abrogé - du CGI.
 
@@ -5909,7 +5698,6 @@ La prise en compte de la DFS dans le calcul de la réduction générale permet a
 
 <!-- p. 172 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: 172 • PLFSS 2017 - Annexe 5 -->
 
 brute ne rendait pas éligibles à la réduction générale (supérieur au point de sortie de 1,6 SMIC) d’en bénéficier du fait de l’abattement d’assiette. Ainsi, pour un salarié dont la rémunération est équivalente à 1,8 SMIC travaillant dans un secteur bénéficiant d’une DFS au taux de 30%, les cotisations seront calculées cotise sur une assiette de 1,26 SMIC, ce qui ouvre droit à un avantage social annuel de 3 021€ en 2016 (dont 1 935€ du fait de la réduction générale de cotisations patronales, et 1 087€ du fait de cotisations salariales calculées sur une assiette réduite), alors qu’un salarié rémunéré au même niveau de salaire sans DFS n’ouvre droit à aucune réduction de cotisations et contributions sociales.
 
@@ -6151,7 +5939,6 @@ particulier, ainsi que les ouvriers occupés
 
 <!-- p. 173 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 173 -->
 
 ##### Historique du dispositif
 
@@ -6173,10 +5960,8 @@ La mission IGAS-IGF de revue des dépenses sur les exonérations et exemptions d
 
 ##### Cet effet majorant sur la réduction générale doit s’ajouter à la perte de cotisations et de contributions sociales (salariales et patronales) du fait de l’exemption d’assiette induite par la DFS et qui peut être estimée, sur le champ retenu par la mission, à environ 0,8 Md€.
 
-##### Effet de l’exemption d’assiette liée à l’application de la DFS
-
 <!-- tableau id=p173-t567 pages=173 -->
-Effet de l’exemption d’assiette liée à l’application de la DFS
+- **Titre** : Effet de l’exemption d’assiette liée à l’application de la DFS
 
 | Taux de DFS | Montant des AG | Perte de recettes induite par la DFS | Dont effet de l'abattement d'assiette | Dont effet amplificateur sur les AG | Cout DFS (net des AG) |
 | --- | --- | --- | --- | --- | --- |
@@ -6184,15 +5969,14 @@ Effet de l’exemption d’assiette liée à l’application de la DFS
 | 20% | 50 | 130 | 60 | 20 | 80 |
 | 30% | 30 | 270 | 200 | 40 | 240 |
 | Total* | 2570 | 4240 | 960 | 710 | 1670 |
-<!-- /tableau -->
 
-Source : Calculs DSS sur données ACOSS (DADS 2013) à législation 2016.
+- **Source** : Calculs DSS sur données ACOSS (DADS 2013) à législation 2016.
+<!-- /tableau -->
 
 * les secteurs pris en compte pour effectuer ces calculs sont celui de l’aviation, du bâtiment, du nettoyage, les journalistes, les mannequins et les artistes, ce champ est donc un peu plus large que celui examiné par la mission IGAS-IGF de 2015 et commenté infra.
 
 <!-- p. 174 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: 174 • PLFSS 2017 - Annexe 5 -->
 
 En 2013, la perte d’assiette induite par l’abattement appliqué au titre de la DFS – sur les secteurs de l’aviation, du bâtiment, du nettoyage, ainsi que sur les journalistes, les mannequins et les artistes – était estimée à 2,7 Md€.
 
@@ -6256,7 +6040,6 @@ Compensation Mesure non compensée
 
 <!-- p. 175 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 175 -->
 
 Articles 5 et 5A de l'annexe IV du code général des impôts dans leur version antérieure au 1er janvier 2001
 
@@ -6270,7 +6053,6 @@ Lettres circulaires de l’Acoss du 7 janvier 2003 et du 3 mai 2005
 
 <!-- p. 176 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: 176 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°43. Assiettes forfaitaires
 
@@ -6308,7 +6090,6 @@ Ces assiettes forfaitaires concernent :
 
 <!-- p. 177 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 177 -->
 
 Répartition des assiettes forfaitaires par secteur
 
@@ -6378,7 +6159,6 @@ Objectif : favoriser la formation professionnelle des demandeurs d’emploi inde
 
 <!-- p. 178 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: 178 • PLFSS 2017 - Annexe 5 -->
 
 Description de l’avantage social : assiette forfaitaire fixée à 1,61€ par heure de stage en 2015 (soit un montant de total des cotisations de 0,62€ par heure de stage).
 
@@ -6438,12 +6218,11 @@ Données chiffrées : 1 867 € de masse salariale pour 2 déclarants en 2015
 
 <!-- p. 179 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 179 -->
 
 Objectif : Garantir un minimum de droits, assiette protectrice.
 
 <!-- tableau id=p179-t100 pages=179 -->
-Description de l’avantage social : Assiette forfaitaire fixée en fonction de la durée de l’activité pour le compte de l’État.
+- **Titre** : Description de l’avantage social : Assiette forfaitaire fixée en fonction de la durée de l’activité pour le compte de l’État.
 
 | Rémunération brute/questionnaire | Assiette forfaitaire |
 | --- | --- |
@@ -6481,7 +6260,7 @@ Données chiffrées : Coût de 15,7 M€ pour 12 582 personnes en 2015.
 Objectif : Réduction du coût du travail.
 
 <!-- tableau id=p179-t549 pages=179 -->
-Description de l’avantage social : assiette forfaitaire en SMIC horaire, fixée en fonction de la durée de travail et de l’activité.
+- **Titre** : Description de l’avantage social : assiette forfaitaire en SMIC horaire, fixée en fonction de la durée de travail et de l’activité.
 
 | Assiette forfaitaire (en SMIC horaire) › Type de personnel | Assiette journalière | Assiette hebdomadaire | Assiette mensuelle |
 | --- | --- | --- | --- |
@@ -6503,7 +6282,6 @@ Description de l’avantage social : assiette forfaitaire mensuelle, en SMIC hor
 
 <!-- p. 180 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: 180 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p180-t054 pages=180 -->
 | Rémunération mensuelle brute | Assiette forfaitaire |
@@ -6571,7 +6349,6 @@ Données chiffrées : non disponibles
 
 <!-- p. 181 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 181 -->
 
 ##### Travailleurs indépendants non agricoles
 
@@ -6604,7 +6381,7 @@ Description de l’avantage social : Sous réserve qu'ils n'interviennent pas pl
 Texte : Arrêté du 28 décembre 1987 modifié.
 
 <!-- tableau id=p181-t438 pages=181 -->
-Données chiffrées : non disponibles
+- **Titre** : Données chiffrées : non disponibles
 
 | Base forfaitaire par journée civile d’activité | Base forfaitaire par journée civile d’activité | Base forfaitaire par journée civile d’activité |
 | --- | --- | --- |
@@ -6614,7 +6391,6 @@ Données chiffrées : non disponibles
 
 <!-- p. 182 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: 182 • PLFSS 2017 - Annexe 5 -->
 
 ###### Vendeurs à domicile indépendants non immatriculés au registre du commerce ou au registre spécial des agents commerciaux
 
@@ -6625,7 +6401,7 @@ Description de l’avantage social : Cotisations forfaitaires en deçà de 8 PJS
 Texte : loi n°94-637 du 25 juillet 1994 et arrêté du 31 mai 2001.
 
 <!-- tableau id=p182-t181 pages=182 -->
-Données chiffrées : 14,9 M€ de masse salariale pour 576 déclarants en 2015.
+- **Titre** : Données chiffrées : 14,9 M€ de masse salariale pour 576 déclarants en 2015.
 
 | Rémunération brute trimestrielle | Assiette forfaitaire trimestriel |
 | --- | --- |
@@ -6650,7 +6426,6 @@ Objectif : réduction coût du travail.
 
 <!-- p. 183 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 183 -->
 
 Description de l’avantage social : le montant des cotisations et des contributions dues par les travailleurs procédant à l’extraction à domicile des cerneaux de noix s’élève à huit centimes d’euro par kilo de noix traité (6 centimes à la charge de l’employeur et 2 centimes à la charge du salarié).
 
@@ -6669,7 +6444,6 @@ Texte : arrêté du 14 janvier 1975.
 Données chiffrées : non disponibles
 
 <!-- p. 184 -->
-<!-- pied-page: 184 • PLFSS 2017 - Annexe 5 -->
 
 ### 9. Salariés des régimes spéciaux
 
@@ -6711,7 +6485,6 @@ Pas de cumul avec une autre exonération de cotisations, des taux spécifiques, 
 
 <!-- p. 185 -->
 <!-- entete-page: 9 Salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 185 -->
 
 ##### Historique du dispositif
 
@@ -6738,7 +6511,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 186 -->
 <!-- entete-page: 9 Salariés des régimes spéciaux -->
-<!-- pied-page: 186 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°45. Marins : exonération de cotisations patronales
 
@@ -6782,7 +6554,6 @@ La mission IGAS-IGF dans le cadre de sa revue des dépenses sur les exonération
 
 <!-- p. 187 -->
 <!-- entete-page: 9 Salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 187 -->
 
 <!-- tableau id=p187-t100 pages=187 -->
 |  |  |
@@ -6799,12 +6570,9 @@ La mission IGAS-IGF dans le cadre de sa revue des dépenses sur les exonération
 
 <!-- p. 188 -->
 <!-- entete-page: 9 Salariés des régimes spéciaux -->
-<!-- pied-page: 188 • PLFSS 2017 - Annexe 5 -->
-
-###### Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2016) :
 
 <!-- tableau id=p188-t072 pages=188 -->
-Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2016) :
+- **Titre** : Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2016) :
 
 | NAVIGATION (1) AU COMMERCE ET A LA PLAISANCE (dernier texte modificatif : › Décret N° 2007-941 du 15 mai 2007) | CAISSE DE RETRAITES DES MARINS › marin | CAISSE DE RETRAITES DES MARINS › armateur | CAISSE GENERALE DE PREVOYANCE marin armateur | ENSEMBLE › marin | ENSEMBLE › armateur | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6835,7 +6603,7 @@ Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2016) 
 | - au tonnage pour les navires dotés d'un certificat de jauge antérieur au 1er janvier 1986, ou à la longueur si l'exonération « propriétaire |  |  |  | embarqué » est plus favorable (Loi |  |  |
 | - à la longueur pûour les autres navires. |  |  |  |  |  |  |
 
-(1) Référence :
+- **Note** : (1) Référence :
 <!-- /tableau -->
 
 <!-- tableau id=p188-t393 pages=188 -->
@@ -6870,7 +6638,6 @@ Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2016) 
 
 <!-- p. 189 -->
 <!-- entete-page: 9 Salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 189 -->
 
 #### Fiche n°46. Fonctionnaires : rémunérations accessoires liées à la participation à des activités de formation ou de recrutement au profit d’une personne publique
 
@@ -6912,7 +6679,6 @@ La circulaire n°2157 du 11 mars 2008 relative au cumul d'activités des fonctio
 
 <!-- p. 190 -->
 <!-- entete-page: 9 Salariés des régimes spéciaux -->
-<!-- pied-page: 190 • PLFSS 2017 - Annexe 5 -->
 
 Le décret n° 2010-235 du 5 mars 2010 fixe les conditions dans lesquelles sont rémunérés les agents publics participant, à titre accessoire, à des activités de formation et de recrutement. Il prévoit des modalités spéciales de rétribution à l’égard des membres et auxiliaires de tous les jurys de concours ou d’examens de l’État, ainsi que, sous réserve de certaines conditions, des indemnités spéciales pour les fonctionnaires et agents civils et militaires de l’État assurant à titre d’occupation accessoire soit une tâche d’enseignement, soit le fonctionnement de jurys d’examens ou de concours.
 
@@ -6933,7 +6699,6 @@ Ce dispositif a fait l’objet d’une évaluation partielle dans le rapport de 
 
 <!-- p. 191 -->
 <!-- entete-page: 9 Salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 191 -->
 
 #### Fiche n°47. Ministres du culte et membres de congrégations religieuses affiliés à la CAVIMAC.
 
@@ -6970,12 +6735,9 @@ Taux et assiette de la cotisation maladie
 
 <!-- p. 192 -->
 <!-- entete-page: 9 Salariés des régimes spéciaux -->
-<!-- pied-page: 192 • PLFSS 2017 - Annexe 5 -->
-
-###### Assiette de la CSG-CRDS
 
 <!-- tableau id=p192-t086 pages=192 -->
-Assiette de la CSG-CRDS
+- **Titre** : Assiette de la CSG-CRDS
 
 | Catégorie | Taux CSG imposable | CSG-CRDS Taux CSG déductible | Total CSG | Taux CRDS imposable | Assiette | Base légale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6999,7 +6761,6 @@ Données chiffrées
 Texte
 
 <!-- p. 193 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 193 -->
 
 ### 10. Participation financière et actionnariat salarié
 
@@ -7043,7 +6804,6 @@ Supplément d’intéressement : créé par l’article 2 de la loi du 30 décem
 
 <!-- p. 194 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: 194 • PLFSS 2017 - Annexe 5 -->
 
 Intéressement de projet : créé par l’article 4 de la loi du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié.
 
@@ -7068,7 +6828,7 @@ La participation aux résultats de l’entreprise (L. 3321-1 à L. 3326-2 du cod
 Le dispositif a été jugé peu efficient par le comité d’évaluation des dépenses fiscales et des niches sociales (rapport de juin 2011).
 
 <!-- tableau id=p194-t498 pages=194 -->
-La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations et exemptions de cotisations sociales spécifiques de juin 2015 n’a pas évalué spécifiquement ce dispositif.
+- **Titre** : La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations et exemptions de cotisations sociales spécifiques de juin 2015 n’a pas évalué spécifiquement ce dispositif.
 
 |  |  |
 | --- | --- |
@@ -7081,7 +6841,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 195 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 195 -->
 
 #### Fiche n°49. Participation aux résultats de l’entreprise et supplément de réserve spéciale de participation
 
@@ -7119,7 +6878,6 @@ Le droit à participation donne lieu à la constitution d’une réserve spécia
 
 <!-- p. 196 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: 196 • PLFSS 2017 - Annexe 5 -->
 
 La répartition de la réserve spéciale de participation s’effectue selon les critères déterminés dans l’accord : répartition uniforme, répartition proportionnelle aux salaires, répartition proportionnelle à la durée de présence, ou combinaison de ces critères.
 
@@ -7157,14 +6915,13 @@ L’intéressement, l’intéressement de projet (L.3311-1 à L.3315-5 CT) et le
 
 <!-- p. 197 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 197 -->
 
 ##### Evaluation
 
 Le dispositif a été jugé peu efficient par le comité d’évaluation des dépenses fiscales et des niches sociales (rapport de juin 2011, fiche NS45)
 
 <!-- tableau id=p197-t150 pages=197 -->
-La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015 n’a pas évalué spécifiquement ce dispositif.
+- **Titre** : La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015 n’a pas évalué spécifiquement ce dispositif.
 
 | Entrée en vigueur | 1967 pour la participation 1er janvier 2007 pour le supplément de réserve de participation | 1967 pour la participation 1er janvier 2007 pour le supplément de réserve de participation |
 | --- | --- | --- |
@@ -7178,7 +6935,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 198 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: 198 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°50. Plan d’épargne entreprise (PEE) et plan d’épargne interentreprises (PEI)
 
@@ -7224,7 +6980,6 @@ A la suite de la remise du rapport du Conseil d’orientation de la participatio
 
 <!-- p. 199 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 199 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -7245,7 +7000,6 @@ Le dispositif a été jugé peu efficient par le Comité d’évaluation des dé
 
 <!-- p. 200 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: 200 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°51. Stock-options
 
@@ -7281,7 +7035,6 @@ Les bénéficiaires des options de souscription peuvent être :
 
 <!-- p. 201 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 201 -->
 
 -le président du conseil d’administration, le directeur général les directeurs généraux délégués, les membres du directoire ou le gérant d’une société en commandite par actions ; - les membres du personnel salarié des sociétés liées à la société attributrice (mère, sœur ou filiales).
 
@@ -7308,7 +7061,7 @@ Les attributions d’actions gratuites (L. 242-1 CSS, 80 quaterdecies et L. 225-
 Le dispositif n’a pas été évalué par le Comité d’évaluation des dépenses fiscales et des niches sociales en juin 2011 (fiche n° NS47)
 
 <!-- tableau id=p201-t570 pages=201 -->
-La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015 n’a pas évalué spécifiquement ce dispositif.
+- **Titre** : La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015 n’a pas évalué spécifiquement ce dispositif.
 
 |  |  |
 | --- | --- |
@@ -7321,7 +7074,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 202 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: 202 • PLFSS 2017 - Annexe 5 -->
 
 Article 80 bis et 150 0-A du code général des impôts.
 
@@ -7333,7 +7085,6 @@ Guide de l’épargne salariale, (Direction générale du travail, Direction de 
 
 <!-- p. 203 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 203 -->
 
 #### Fiche n°52. Attributions gratuites d’actions
 
@@ -7367,7 +7118,6 @@ L’avantage social est conditionné au respect de certaines règles :
 
 <!-- p. 204 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: 204 • PLFSS 2017 - Annexe 5 -->
 
 -la période d’acquisition au terme de laquelle l’attribution des actions à leurs bénéficiaires est définitive ne peut être inférieure à un an ; - la durée minimale de l’obligation de conservation des actions par leurs bénéficiaires ne peut être inférieure à un an et court à compter de l’attribution définitive des actions.
 
@@ -7404,7 +7154,6 @@ La mission IGAS-IGF n’a pas évalué spécifiquement ce dispositif dans le cad
 
 <!-- p. 205 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 205 -->
 
 <!-- tableau id=p205-t070 pages=205 -->
 |  |  |
@@ -7417,12 +7166,9 @@ La mission IGAS-IGF n’a pas évalué spécifiquement ce dispositif dans le cad
 
 <!-- p. 206 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: 206 • PLFSS 2017 - Annexe 5 -->
-
-###### Tableau récapitulatif du régime applicable aux stock-options et attributions gratuites
 
 <!-- tableau id=p206-t087 pages=206 -->
-Tableau récapitulatif du régime applicable aux stock-options et attributions gratuites
+- **Titre** : Tableau récapitulatif du régime applicable aux stock-options et attributions gratuites
 
 | STOCK-OPTIONS ACTIONS GRATUITES | STOCK-OPTIONS ACTIONS GRATUITES | STOCK-OPTIONS ACTIONS GRATUITES | STOCK-OPTIONS ACTIONS GRATUITES |
 | --- | --- | --- | --- |
@@ -7436,7 +7182,6 @@ Tableau récapitulatif du régime applicable aux stock-options et attributions g
 
 <!-- p. 207 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 207 -->
 
 #### Fiche n°53. Carried interests
 
@@ -7474,7 +7219,6 @@ Les fonds communs de placement à risques constituent une des modalités de la g
 
 <!-- p. 208 -->
 <!-- entete-page: 10 Participation financière et actionnariat salarié -->
-<!-- pied-page: 208 • PLFSS 2017 - Annexe 5 -->
 
 Le régime fiscal des parts de carried interest que ces organismes de gestion collective peuvent émettre a d’abord été prévu par voie doctrinale en 2002 et a été légalisé et aménagé par l’article 15 de la loi de finances pour 2009 (n° 2008-1425 du 27 décembre 2009).
 
@@ -7491,7 +7235,7 @@ S’agissant de gains issus d’un investissement financier consenti à des cond
 S’agissant de formes de rémunération complémentaire accordées sous certaines conditions en contrepartie d’un travail salarié, elles peuvent être assimilées à de l’intéressement ou de la participation. Evaluation
 
 <!-- tableau id=p208-t388 pages=208 -->
-Cette mesure n’a pas fait l’objet d’évaluation.
+- **Titre** : Cette mesure n’a pas fait l’objet d’évaluation.
 
 |  |  |
 | --- | --- |
@@ -7502,7 +7246,6 @@ Cette mesure n’a pas fait l’objet d’évaluation.
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 209 -->
 
 ### 11. Accessoires de rémunérations versés aux salariés
 
@@ -7544,7 +7287,6 @@ Depuis sa création par l’ordonnance du 27 septembre 1967, le titre restaurant
 
 <!-- p. 210 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 210 • PLFSS 2017 - Annexe 5 -->
 
 Dès 1975, une tolérance d’utilisation de 2 titres restaurant par repas a été admise, à la condition que le commerçant ne rende pas la monnaie.
 
@@ -7580,7 +7322,6 @@ Pour faire suite à l’entrée sur le marché à d’une offre dématérialisé
 
 <!-- p. 211 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 211 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -7591,7 +7332,7 @@ La participation de l’employeur à l’acquisition de titres restaurant n’es
 Le dispositif a été jugé inefficace par le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales (rapport de juin 2011, fiche NS 51).
 
 <!-- tableau id=p211-t200 pages=211 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-IGF de revue de dépenses de juin 2015 sur les exonérations de cotisations sociales spécifiques.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-IGF de revue de dépenses de juin 2015 sur les exonérations de cotisations sociales spécifiques.
 
 | Entrée en vigueur | 1er janvier 1975 |
 | --- | --- |
@@ -7603,7 +7344,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-I
 
 <!-- p. 212 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 212 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°55. Chèque-repas du bénévole et titre-repas du volontaire
 
@@ -7639,10 +7379,9 @@ Les titres-repas du volontaire ne peuvent être attribués qu’à des volontair
 
 <!-- p. 213 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 213 -->
 
 <!-- tableau id=p213-t054 pages=213 -->
-Titres repas servis aux bénévoles et volontaires ou engagés (non distingués)
+- **Titre** : Titres repas servis aux bénévoles et volontaires ou engagés (non distingués)
 
 | Année | Nombre de titres délivrés | Valeur totale des titres |
 | --- | --- | --- |
@@ -7680,7 +7419,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation par le comité d’é
 
 <!-- p. 214 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 214 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°56. Chèques vacances
 
@@ -7712,7 +7450,6 @@ En revanche, la CSG et la CRDS sont prélevées sur la contribution patronale. L
 
 <!-- p. 215 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 215 -->
 
 ##### Condition d’éligibilité
 
@@ -7756,7 +7493,6 @@ La participation de l’employeur aux chèques vacances est exonérée d’impô
 
 <!-- p. 216 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 216 • PLFSS 2017 - Annexe 5 -->
 
 ##### Evaluation
 
@@ -7783,7 +7519,6 @@ Le rapport de la mission IGAS-IGF sur la revue des dépenses sur les exonératio
 
 <!-- p. 217 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 217 -->
 
 #### Fiche n°57. Avantages accordés par les comités d’entreprise dans le cadre de leurs activités sociales et culturelles
 
@@ -7815,7 +7550,6 @@ A contrario, bien qu’elles soient versées par un comité d’entreprise, les 
 
 <!-- p. 218 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 218 • PLFSS 2017 - Annexe 5 -->
 
 ###### Champ des activités sociales et culturelles :
 
@@ -7843,7 +7577,6 @@ Par dérogation au principe édicté par la jurisprudence de la Cour de cassatio
 
 <!-- p. 219 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 219 -->
 
 ###### La liste des avantages ouvrant droit à une exemption de cotisations et contributions de sécurité sociale a été étendu au-delà du périmètre initialement limité au secours :
 
@@ -7873,7 +7606,6 @@ Au plan fiscal, les sommes et avantages versés par le comité d’entreprise au
 
 <!-- p. 220 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 220 • PLFSS 2017 - Annexe 5 -->
 
 Les sommes versées par l’employeur au comité d’entreprise (subvention de fonctionnement et contribution au financement des œuvres sociales) sont déductibles de l’impôt sur les sociétés.
 
@@ -7892,7 +7624,6 @@ Le rapport de la mission IGAS-IGF portant sur la revue des dépenses sur les exo
 
 <!-- p. 221 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 221 -->
 
 <!-- tableau id=p221-t056 pages=221 -->
 | Typologie des activités |  | Régime social |
@@ -7916,7 +7647,6 @@ Le rapport de la mission IGAS-IGF portant sur la revue des dépenses sur les exo
 
 <!-- p. 222 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 222 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°58. Aide du comité d’entreprise ou de l’entreprise pour le financement d’activités de services à domicile – CESU préfinancé
 
@@ -7956,7 +7686,6 @@ Extension du dispositif aux prestations ou services fournis pas les émetteurs d
 
 <!-- p. 223 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 223 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -7969,7 +7698,7 @@ Exonération de l’aide financière versée par l’employeur ou par le comité
 Le dispositif a été jugé inefficace par le comité d’évaluation des dépenses fiscales et des niches sociales (rapport de juin 2011, fiche NS54)
 
 <!-- tableau id=p223-t267 pages=223 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-IGF de juin 2015 dans le cadre sa revue des dépenses sur les exonérations et exemptions de charges sociales spécifiques.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-IGF de juin 2015 dans le cadre sa revue des dépenses sur les exonérations et exemptions de charges sociales spécifiques.
 
 | Entrée en vigueur | 17 novembre 2005 |
 | --- | --- |
@@ -7981,7 +7710,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-I
 
 <!-- p. 224 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 224 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°59. Dispositifs pour le transport domicile-travail
 
@@ -8021,7 +7749,6 @@ Sont éligibles à l’indemnité kilométrique vélo les salariés qui utilisen
 
 <!-- p. 225 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 225 -->
 
 -La déduction spécifique pour frais professionnels pour les professions prévues à l’article 5 de l’annexe IV du code général des impôts dans sa rédaction en vigueur au 31 décembre 2000.
 
@@ -8053,7 +7780,6 @@ L’article 15 de la loi n°2015-1786 du 29 décembre 2015 de finances rectifica
 
 <!-- p. 226 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 226 • PLFSS 2017 - Annexe 5 -->
 
 - précise les conditions de cumul avec la prise en charge des abonnements de transport collectif ou de service public de location de vélo pour les trajets de rabattement.
 
@@ -8083,7 +7809,6 @@ S’agissant de l’indemnité kilométrique vélo, l’étude réalisée pour l
 
 <!-- p. 227 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 227 -->
 
 Articles L. 3261-3 à L. 3261-5  et R. 3261-11 à R. 3261-15 du code du travail.
 
@@ -8099,7 +7824,6 @@ Circulaire interministérielle n° DSS/DGT/5B/2009/30 du 28 janvier 2009 portant
 
 <!-- p. 228 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 228 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°60. Avantages tarifaires accordés par les entreprises à leurs salariés
 
@@ -8137,7 +7861,6 @@ Les sommes exclues de l’assiette des cotisations et contributions sociales son
 
 <!-- p. 229 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 229 -->
 
 ##### Evaluation
 
@@ -8153,7 +7876,6 @@ Le dispositif n’a pas été évalué dans le cadre du rapport du comité d’�
 
 <!-- p. 230 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 230 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°61. Rémunérations versées par un tiers
 
@@ -8187,7 +7909,6 @@ Les sommes et avantages versés par l’entreprise tierce au salarié peuvent ê
 
 <!-- p. 231 -->
 <!-- entete-page: 11 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 231 -->
 
 -ils sont versés en contrepartie d’une activité accomplie dans l’intérêt de ladite personne et dans le cadre de l’exercice de l’activité du salarié. N’entrent pas dans le champ d’application du dispositif les sommes ou avantages versés à raison du statut du salarié ou de sa situation personnelle (fonds d’action sociale, catalogue cadeau…). Le dispositif ne s’applique pas non plus aux sommes ou avantages qui, s’ils avaient été versés par l’employeur à son salarié, auraient été qualifiés de frais professionnels ou de frais d’entreprise. En revanche, le prêt de produits ou de services s’analyse comme une gratification entrant dans le champ de l’article L. 242-1-4 dès lors que le salarié peut en faire un usage hors de son temps de travail (par exemple : prêt d’un véhicule le week-end à un salarié d’une concession automobile).
 
@@ -8210,7 +7931,7 @@ Néant.
 ##### Evaluation
 
 <!-- tableau id=p231-t594 pages=231 -->
-Ce dispositif n’a fait l’objet d’aucune évaluation
+- **Titre** : Ce dispositif n’a fait l’objet d’aucune évaluation
 
 | Entrée en vigueur | 1er janvier 2012 |
 | --- | --- |
@@ -8220,7 +7941,6 @@ Ce dispositif n’a fait l’objet d’aucune évaluation
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- pied-page: 232 • PLFSS 2017 - Annexe 5 -->
 
 ### 12. Prévoyance et retraite
 
@@ -8260,7 +7980,6 @@ Le financement patronal des dispositifs de protection sociale complémentaire es
 
 <!-- p. 233 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 233 -->
 
 Le montant du versement correspond, pour la période concernée, à la contribution que l’employeur aurait versée pour la couverture collective de la catégorie de salariés à laquelle appartient le salarié concerné, à due proportion de la d’emploi.
 
@@ -8310,7 +8029,6 @@ Le versement n’est pas cumulable avec d’autres dispositifs pour lesquels le 
 
 <!-- p. 234 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: 234 • PLFSS 2017 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -8344,7 +8062,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 235 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 235 -->
 
 <!-- tableau id=p235-t054 pages=235 -->
 | Entrée en vigueur | 1er janvier 2005 |
@@ -8357,7 +8074,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 236 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: 236 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°63. Plan d’épargne pour la retraite collectif (PERCO)
 
@@ -8393,7 +8109,6 @@ Le PERCO est alimenté par :
 
 <!-- p. 237 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 237 -->
 
 ##### Règles de cumul
 
@@ -8421,7 +8136,6 @@ Le plan d’épargne entreprise (L. 3331-1 à L. 3333-8 du code du travail) et l
 
 <!-- p. 238 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: 238 • PLFSS 2017 - Annexe 5 -->
 
 ##### Evaluation
 
@@ -8430,7 +8144,7 @@ Le dispositif a été jugé peu efficient par le comité d’évaluation des dé
 Le rapport de la Cour des Comptes sur la sécurité sociale de 2011 a pointé sur l’ensemble des dispositifs d’épargne retraite l’insuffisance des données statistiques et les risques liés à certains placements, ainsi qu’un taux de diffusion inégale parmi les salariés.
 
 <!-- tableau id=p238-t190 pages=238 -->
-La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015 n’a pas évalué spécifiquement ce dispositif.
+- **Titre** : La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations et exemptions de charges sociales spécifiques de juin 2015 n’a pas évalué spécifiquement ce dispositif.
 
 | Entrée en vigueur | 1er janvier 2004. |
 | --- | --- |
@@ -8442,7 +8156,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 239 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 239 -->
 
 #### Fiche n°64. Retraites à prestations définies à droits aléatoires (« retraites chapeau »)
 
@@ -8484,7 +8197,6 @@ Ce sont des systèmes spécifiques de retraite supplémentaire à prestation dé
 
 <!-- p. 240 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: 240 • PLFSS 2017 - Annexe 5 -->
 
 -leur bénéfice est subordonné à la présence du salarié dans l’entreprise lors de l’achèvement de sa carrière. Il en résulte que jusqu’à son départ à la retraite, le salarié n’a aucun droit acquis au régime mis en place dans l’entreprise. Il n’y a pas de portabilité des droits ; - ces régimes, à financement exclusivement patronal, donnent lieu à la constitution d’un fonds collectif dans lequel les droits aléatoires des salariés ne sont pas individualisés.
 
@@ -8512,7 +8224,6 @@ Avant la loi du 21 août 2003 portant réforme des retraites, les contributions 
 
 <!-- p. 241 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 241 -->
 
 ###### Evolution du régime social applicable aux retraites chapeau :
 
@@ -8564,7 +8275,6 @@ Application à compter de la décision
 
 <!-- p. 242 -->
 <!-- entete-page: 12 Prévoyance et retraite -->
-<!-- pied-page: 242 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p242-t057 pages=242 -->
 |  |  |  |  |  | 45% sur les rentes au-delà de 8 PASS |
@@ -8587,7 +8297,6 @@ Le rapport IGAS-IGF sur « l’encadrement des retraites chapeau » (décembre 2
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 243 -->
 
 ### 13. Fin du contrat de travail et du mandat social
 
@@ -8621,7 +8330,6 @@ Ces indemnités sont exclues de l’assiette de la CSG et, par voie de conséque
 
 <!-- p. 244 -->
 <!-- entete-page: 13 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: 244 • PLFSS 2017 - Annexe 5 -->
 
 ###### Cas particulier des ruptures conventionnelles
 
@@ -8649,7 +8357,6 @@ Pas de règle spécifique de non-cumul. Les avantages versés ne sont pas compri
 
 <!-- p. 245 -->
 <!-- entete-page: 13 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 245 -->
 
 <!-- tableau id=p245-t052 pages=245 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -8663,7 +8370,6 @@ Pas de règle spécifique de non-cumul. Les avantages versés ne sont pas compri
 
 <!-- p. 246 -->
 <!-- entete-page: 13 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: 246 • PLFSS 2017 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -8693,7 +8399,6 @@ Le dispositif a été jugé inefficace par le comité d’évaluation des dépen
 
 <!-- p. 247 -->
 <!-- entete-page: 13 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 247 -->
 
 <!-- tableau id=p247-t052 pages=247 -->
 |  |  |
@@ -8707,7 +8412,6 @@ Le dispositif a été jugé inefficace par le comité d’évaluation des dépen
 
 <!-- p. 248 -->
 <!-- entete-page: 13 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: 248 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°66. Contrats de sécurisation professionnelle
 
@@ -8743,12 +8447,11 @@ Les indemnités de rupture du contrat de travail accordées en cas de licencieme
 
 <!-- p. 249 -->
 <!-- entete-page: 13 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 249 -->
 
 ##### Évaluation
 
 <!-- tableau id=p249-t104 pages=249 -->
-Ce dispositif n’a pas fait l’objet d’évaluation.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’évaluation.
 
 | Entrée en vigueur | 1er septembre 2011 |
 | --- | --- |
@@ -8759,7 +8462,6 @@ Ce dispositif n’a pas fait l’objet d’évaluation.
 
 <!-- p. 250 -->
 <!-- entete-page: 13 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: 250 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°67. Allocations de préretraites d’entreprise
 
@@ -8797,7 +8499,6 @@ Dans le cadre de la politique d’encouragement à l’emploi des seniors, les d
 
 <!-- p. 251 -->
 <!-- entete-page: 13 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 251 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -8806,7 +8507,7 @@ Les indemnités de mise à la retraite relèvent du régime applicable aux indem
 ##### Evaluation
 
 <!-- tableau id=p251-t162 pages=251 -->
-Ce dispositif n’a pas fait l’objet d’évaluation.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’évaluation.
 
 | Entrée en vigueur | 2003 |
 | --- | --- |
@@ -8816,7 +8517,6 @@ Ce dispositif n’a pas fait l’objet d’évaluation.
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- pied-page: 252 • PLFSS 2017 - Annexe 5 -->
 
 ### 14. Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire
 
@@ -8864,7 +8564,6 @@ La loi n° 92-108 du 3 février 1992 relative aux conditions d’exercice des ma
 
 <!-- p. 253 -->
 <!-- entete-page: 14 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 253 -->
 
 La loi n° 96-142 du 21 février 1996 relative à la partie législative du code général des collectivités territoriales a organisé la retraite complémentaire des élus : tous les élus qui perçoivent une indemnité de fonction en application du CGCT sont affiliés au régime complémentaire de retraite institué au profit des agents non titulaires des collectivités publiques. La loi n° 2002-76 du 27 février 2002 relative à la démocratie de proximité a étendu ces dispositions aux élus des structures intercommunales.
 
@@ -8892,7 +8591,6 @@ La fiche n° NS76 du rapport du Comité d’évaluation des dépenses fiscales e
 
 <!-- p. 254 -->
 <!-- entete-page: 14 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 254 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°69. Membres du conseil économique, social et environnemental (CESE)
 
@@ -8934,7 +8632,6 @@ Les membres du CESE relèvent d’un régime particulier pour le risque vieilles
 
 <!-- p. 255 -->
 <!-- entete-page: 14 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 255 -->
 
 ##### Evaluation
 
@@ -8950,7 +8647,6 @@ Le dispositif n’a pas fait l’objet d’une évaluation dans le cadre du rapp
 
 <!-- p. 256 -->
 <!-- entete-page: 14 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 256 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°70. Personnes résidant en France et travaillant en Suisse ou titulaires de pension ou de rente suisses
 
@@ -8986,7 +8682,6 @@ La loi n° 99-641 du 27 juillet 1999 portant création de la CMU en France a rem
 
 <!-- p. 257 -->
 <!-- entete-page: 14 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 257 -->
 
 A compter du 1er juin 2002, l’accord du 21 juin 1999 signé entre la Communauté européenne et la Suisse sur la libre circulation des personnes, complété par le règlement communautaire 883/2004, prévoit que l’affiliation des frontaliers à l’assurance maladie suisse devient obligatoire. Il introduit toutefois un droit d’option selon lequel les frontaliers ont la possibilité de refuser cette affiliation au profit d’une couverture maladie française et ce, dans les trois mois suivant l’obligation de s’affilier en Suisse.
 
@@ -9006,7 +8701,6 @@ Le dispositif actuel n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 258 -->
 <!-- entete-page: 14 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 258 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p258-t054 pages=258 -->
 | Entrée en vigueur | 21 décembre 2002 |
@@ -9018,7 +8712,6 @@ Le dispositif actuel n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 259 -->
 <!-- entete-page: 14 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 259 -->
 
 #### Fiche n°71. Loueurs de chambres d’hôtes
 
@@ -9052,12 +8745,11 @@ Sans objet
 
 <!-- p. 260 -->
 <!-- entete-page: 14 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 260 • PLFSS 2017 - Annexe 5 -->
 
 ##### Evaluation
 
 <!-- tableau id=p260-t124 pages=260 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 | Entrée en vigueur | 1er janvier 2011 |
 | --- | --- |
@@ -9068,7 +8760,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 261 -->
 
 ### 15. Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016
 
@@ -9104,7 +8795,6 @@ Employeurs concernés : collectivités territoriales ; personnes morales de droi
 
 <!-- p. 262 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: 262 • PLFSS 2017 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -9115,7 +8805,7 @@ Employeurs concernés : collectivités territoriales ; personnes morales de droi
 -Prime de cohésion sociale dégressive correspondant, la première année, à 75 % du solde restant à la charge de l’employeur résultant du différentiel entre la rémunération mensuelle brute versée au salarié dans la limite du SMIC et l’aide forfaitaire, et à 50 % de ce solde pour la deuxième et la troisième année ainsi que pour la quatrième et cinquième année pour certains publics (personnes de plus de 50 ans, travailleur handicapé). Taux de l’aide fixée à 90 % pour les ateliers et chantiers d’insertion. Taux de l’aide fixée à 100 % pour l’embauche des bénéficiaires de l’allocation de solidarité spécifique de plus de cinquante ans éloignés durablement du marché du travail (bénéfice de l’allocation spécifique de solidarité depuis une durée minimale de 2 ans).
 
 <!-- tableau id=p262-t273 pages=262 -->
--Aide supplémentaire de l’État de 1 500 € versée à l’employeur en cas d’embauche en CDI à l’issue du contrat.
+- **Titre** : -Aide supplémentaire de l’État de 1 500 € versée à l’employeur en cas d’embauche en CDI à l’issue du contrat.
 
 |  |  |
 | --- | --- |
@@ -9148,12 +8838,11 @@ Pour les seuls contrats qui bénéficient encore de l’exonération :
 
 <!-- p. 263 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 263 -->
 
 ##### Employeurs concernés
 
 <!-- tableau id=p263-t118 pages=263 -->
-Employeurs du secteur privé pour leurs salariés au regard du droit du travail ainsi que les employeurs de pêche maritime non couverts par le code du travail.
+- **Titre** : Employeurs du secteur privé pour leurs salariés au regard du droit du travail ainsi que les employeurs de pêche maritime non couverts par le code du travail.
 
 | Entrée en vigueur | 1995. Dispositif rénové par la loi du 18 janvier 2005 de programmation pour la cohésion sociale (champ des bénéficiaires, modalités d’aide et suppression de la franchise de cotisations, application de Fillon), L’entrée dans le dispositif est fermée depuis le 31 décembre 2001 Néanmoins, l’exonération reste applicable pour certaines catégories de salariés sous CDI, jusqu’au terme du contrat si celui-ci bénéficie du CIE au 1er janvier 2002 Sont concernés les salariés âgés de plus de 50 ans et de moins de 65 ans. Ces salariés doivent en outre, soit être demandeurs d’emploi depuis plus d’un an avant leur embauche soit être handicapés Les derniers salariés pouvant en bénéficier entrent dans le dispositif en 2001, à l’âge de 50 ans, et bénéficient du CIE jusqu’à l’âge limite de 65 ans, soit en 2016. La loi portant réforme des retraites reculant cet âge limite à 67 ans, les derniers contrats peuvent en bénéficier jusqu’en 2018 |
 | --- | --- |
@@ -9183,7 +8872,6 @@ Restent dues la cotisation d’assurance maladie sur la partie du revenu excéda
 
 <!-- p. 264 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: 264 • PLFSS 2017 - Annexe 5 -->
 
 ##### Condition d’éligibilité
 
@@ -9214,7 +8902,7 @@ Les établissements créés dans ces zones bénéficient en outre, en matière d
 ##### Evaluation
 
 <!-- tableau id=p264-t668 pages=264-265 -->
-Le dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Le dispositif n’a fait l’objet d’aucune évaluation.
 
 | Entrée en vigueur | 1997 |
 | --- | --- |
@@ -9232,7 +8920,6 @@ Le dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 265 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 265 -->
 
 #### IV - Zones franches urbaines (ZFU)
 
@@ -9256,7 +8943,6 @@ Le dispositif est fermé depuis le 31 décembre 2014 pour les entreprises et dep
 
 <!-- p. 266 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: 266 • PLFSS 2017 - Annexe 5 -->
 
 ###### Montant annuel de l'exonération ZFU en 2016 en fonction de la rémunération (exprimée en multiples de SMIC)
 
@@ -9320,7 +9006,6 @@ Pour les entreprises : salariés au regard du droit du travail, sous CDI ou CDD 
 
 <!-- p. 267 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 267 -->
 
 Pour les associations : salariés pour lesquels l’association cotise obligatoirement à l’assurance chômage :
 
@@ -9364,7 +9049,6 @@ L’exonération est enfin soumise aux règles relatives à la conditionnalité 
 
 <!-- p. 268 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: 268 • PLFSS 2017 - Annexe 5 -->
 
 ###### Pour les associations :
 
@@ -9406,7 +9090,6 @@ Les établissements installés dans les ZFU bénéficient en outre d’exonérat
 
 <!-- p. 269 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 269 -->
 
 Depuis le 1er janvier 2015, sont supprimées les exonérations en matière d'impôts locaux.
 
@@ -9431,7 +9114,6 @@ Enfin, la mission IGAS-IGF de juin 2015 de revue de dépenses sur les exonérati
 
 <!-- p. 270 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: 270 • PLFSS 2017 - Annexe 5 -->
 
 Circulaires DSS/DIV/DGFAR 2004/366 du 30 juillet 2004 relative à l’exonération de cotisations sociales patronales applicable aux entreprises implantées en zones franches urbaines, DSS/DIV/DGFAR 2004/367 du 30 juillet 2004 relative à l’exonération de cotisations sociales patronales en faveur des associations implantées dans une zone de redynamisation urbaine ou dans une zone franche urbaine, DSS/5B/2009/274 du 27 août 2009 portant modification de la circulaire interministérielle, DSS/DIV/DGFAR/2004/367 du 30 juillet 2004, DSS/SD5B/SGCIV/SGSA/FSL/2012/238 du 18 juin 2012 relative à la prorogation de trois ans du dispositif d’exonération de cotisations sociales patronales applicable aux entreprises et aux associations implantées en zones franches urbaines et au renforcement de la clause d’embauche
 
@@ -9471,7 +9153,6 @@ Le CAE-DOM est réservé aux personnes rencontrant des difficultés particulièr
 
 <!-- p. 271 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 271 -->
 
 -demandeurs d’emploi inscrits pendant au moins 12 mois dans les 18 mois précédant la date d’embauche ;
 
@@ -9509,7 +9190,6 @@ En métropole, le CUI prend la forme du contrat d’accompagnement dans l’empl
 
 <!-- p. 272 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: 272 • PLFSS 2017 - Annexe 5 -->
 
 ##### Evaluation
 
@@ -9517,7 +9197,6 @@ Le dispositif a été jugé comme peu efficient par le comité d’évaluation d
 
 <!-- p. 273 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 273 -->
 
 <!-- tableau id=p273-t054 pages=273 -->
 | Entrée en vigueur | 25 juillet 1994 et 1er janvier 2011 |
@@ -9528,10 +9207,8 @@ Le dispositif a été jugé comme peu efficient par le comité d’évaluation d
 | › Textes | Article L. 522-8 du code de l’action sociale et des familles. Articles L. 5134-20 et suivants, L. 5522-5 à L. 5522-20 et R. 5522-12 et suivants du code du travail. Art L. 322-1 et suivants du code du travail applicable à Mayotte. Circulaire DGEFP n°2011-02 du 12 janvier 2011 relatives aux modalités de mise en œuvre du contrat unique d'insertion (CUI) en outre-mer au 1er janvier 2011. |
 <!-- /tableau -->
 
-###### Comparaison des contrats aidés applicables en outre-mer et ouvrant droit à exonérations
-
 <!-- tableau id=p273-t397 pages=273-274 -->
-Comparaison des contrats aidés applicables en outre-mer et ouvrant droit à exonérations
+- **Titre** : Comparaison des contrats aidés applicables en outre-mer et ouvrant droit à exonérations
 
 |  |  | Contrat unique d’insertion (CUI) en outre-mer | Contrat unique d’insertion (CUI) en outre-mer | Contrat unique d’insertion (CUI) en outre-mer |
 | --- | --- | --- | --- | --- |
@@ -9549,10 +9226,8 @@ Comparaison des contrats aidés applicables en outre-mer et ouvrant droit à exo
 
 <!-- p. 274 -->
 <!-- entete-page: 15 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2016 -->
-<!-- pied-page: 274 • PLFSS 2017 - Annexe 5 -->
 
 <!-- p. 275 -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 275 -->
 
 ### 16. Dispositifs clos au 31 décembre 2016
 
@@ -9568,7 +9243,6 @@ La présente sous-partie résume les principales caractéristiques des dispositi
 
 <!-- p. 276 -->
 <!-- entete-page: 16 Dispositifs clos au 31 décembre 2016 -->
-<!-- pied-page: 276 • PLFSS 2017 - Annexe 5 -->
 
 forfaitaires et
 
@@ -9607,7 +9281,6 @@ trimestre
 # REMPLACEMENT
 
 <!-- p. 278 -->
-<!-- pied-page: 278 • PLFSS 2017 - Annexe 5 -->
 
 ### 17. Revenus de substitution ou de remplacement
 
@@ -9634,7 +9307,7 @@ Taux de CSG de droit commun : les sommes versées aux bénéficiaires dont le RF
 Lorsque les pensions de retraite et d’invalidité sont assujetties à la CSG au taux de 6,6 %, elles sont en outre assujetties à la contribution de solidarité pour l’autonomie (CASA) au taux de 0,3 % et à la cotisation d’assurance maladie au taux de 1 % applicable aux avantages de retraites autres que ceux servis par le régime de base de la sécurité sociale.
 
 <!-- tableau id=p278-t621 pages=278 -->
-Le régime suivant est appliqué aux pensions de retraite ou d’invalidité, allocations de chômage (pour une personne en métropole en 2016) :
+- **Titre** : Le régime suivant est appliqué aux pensions de retraite ou d’invalidité, allocations de chômage (pour une personne en métropole en 2016) :
 
 | RFR de l’année N-2 | Cotisations et contributions sociales |
 | --- | --- |
@@ -9647,7 +9320,6 @@ Le régime suivant est appliqué aux pensions de retraite ou d’invalidité, al
 
 <!-- p. 279 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 279 -->
 
 Cotisation maladie au taux de 1 % (avantages de retraite complémentaire et supplémentaire)
 
@@ -9687,7 +9359,6 @@ Ces deux dispositifs issus de l’article 11 de la loi du 14 juin 2013 relative 
 
 <!-- p. 280 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 280 • PLFSS 2017 - Annexe 5 -->
 
 ##### Règles de cumul
 
@@ -9724,14 +9395,13 @@ L’article 7 de la loi de financement de la sécurité sociale pour 2015 a réf
 
 <!-- p. 281 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 281 -->
 
 ##### Evaluation
 
 Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 <!-- tableau id=p281-t150 pages=281 -->
-Le dispositif attaché aux indemnités journalières a été jugé inefficace par le rapport du comité d’évaluation des dépenses fiscales et des niches sociales (rapport de juin 2011, fiche NR 5).
+- **Titre** : Le dispositif attaché aux indemnités journalières a été jugé inefficace par le rapport du comité d’évaluation des dépenses fiscales et des niches sociales (rapport de juin 2011, fiche NR 5).
 
 |  |  |
 | --- | --- |
@@ -9744,12 +9414,9 @@ Le dispositif attaché aux indemnités journalières a été jugé inefficace pa
 
 <!-- p. 282 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 282 • PLFSS 2017 - Annexe 5 -->
-
-###### Rendement des contributions sociales selon la nature du revenu de remplacement en 2015 (en millions d’euros)
 
 <!-- tableau id=p282-t100 pages=282 -->
-Rendement des contributions sociales selon la nature du revenu de remplacement en 2015 (en millions d’euros)
+- **Titre** : Rendement des contributions sociales selon la nature du revenu de remplacement en 2015 (en millions d’euros)
 
 |  | CSG | CRDS | Casa | Total |  |
 | --- | --- | --- | --- | --- | --- |
@@ -9763,9 +9430,9 @@ Rendement des contributions sociales selon la nature du revenu de remplacement e
 | T t l t d l t | 18 709 | 1 480 | 721 | 20 910 | 100% |
 | oa - ous revenus e rempacemen | 89% | 7% | 3% | 100% |  |
 | SDEPF/6Csurdonnéescom tablesdesré imesde sécuritésocialeetdel’Unedic |  |  |  |  |  |
-<!-- /tableau -->
 
-Lecture : En 2015, la CSG assise sur les revenus de remplacement a rapporté 18 709 M€, dont 5 280 M€ au titre de la CSG prélevée sur les pensions de retraites de base du secteur privé versées par la CNAV.
+- **Lecture** : En 2015, la CSG assise sur les revenus de remplacement a rapporté 18 709 M€, dont 5 280 M€ au titre de la CSG prélevée sur les pensions de retraites de base du secteur privé versées par la CNAV.
+<!-- /tableau -->
 
 ###### Structure des revenus de remplacement du secteur privé et du rendement des contributions sociales, en 2015
 
@@ -9819,10 +9486,8 @@ Arrco 5 110 M€ 40%
 
 Source : DSS/SDEPF/6C
 
-###### Assujettissement aux contributions sociales des bénéficiaires de pensions de retraite du régime général en 2015
-
 <!-- tableau id=p282-t588 pages=282 -->
-Assujettissement aux contributions sociales des bénéficiaires de pensions de retraite du régime général en 2015
+- **Titre** : Assujettissement aux contributions sociales des bénéficiaires de pensions de retraite du régime général en 2015
 
 |  | Effectif (en milliers) | Effectif (en milliers) | Rendement (M€) |  | Assiette (Md€) |  | Taux effectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9834,20 +9499,16 @@ Assujettissement aux contributions sociales des bénéficiaires de pensions de r
 | Casa | 8 050 | 58% | 220 | 100% | 72,7 | 67% | 0,3% |
 | Casa exonérée | 5 810 | 42% |  |  | 35,2 | 33% | 0,0% |
 | Total | 13 850 | 100% | 5 980 |  | 107,9 |  | 5,5% |
+
+- **Source** : Cnav (effectif et rendement), estimation DSS/SDEPF/6C pour l'assiette.
+- **Champ** : Effectif de bénéficiaires au 31/12/2015, rendement perçu sur l'année 2015. Ce rendement diffère légèrement de celui figurant dans le graphique 1, ce dernier reposant sur des données comptables en droits constatés, tandis que le tableau 3 repose sur des données fournies par le régime.
 <!-- /tableau -->
-
-Source: Cnav (effectif et rendement), estimation DSS/SDEPF/6C pour l'assiette.
-
-Champs: Effectif de bénéficiaires au 31/12/2015, rendement perçu sur l'année 2015. Ce rendement diffère légèrement de celui figurant dans le graphique 1, ce dernier reposant sur des données comptables en droits constatés, tandis que le tableau 3 repose sur des données fournies par le régime.
 
 <!-- p. 283 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 283 -->
-
-###### Assujettissement aux contributions sociales (CSG et CRDS) des bénéficiaires d’allocations d’aide au retour à l’emploi (ARE), en 2015
 
 <!-- tableau id=p283-t084 pages=283 -->
-Assujettissement aux contributions sociales (CSG et CRDS) des bénéficiaires d’allocations d’aide au retour à l’emploi (ARE), en 2015
+- **Titre** : Assujettissement aux contributions sociales (CSG et CRDS) des bénéficiaires d’allocations d’aide au retour à l’emploi (ARE), en 2015
 
 |  | Effectif (en milliers) | Effectif (en milliers) | Rendement (M€) | Rendement (M€) | Assiette (Md€) | Assiette (Md€) | Taux effectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9855,13 +9516,12 @@ Assujettissement aux contributions sociales (CSG et CRDS) des bénéficiaires d�
 | Taux réduits * | 60 | 2% | 50 | 10% | 0,8 | 3% | 6,3% |
 | Exonéré | 2 300 | 87% |  |  | 19,8 | 73% | 0,0% |
 | Total | 2 650 | 100% | 490 | 100% | 27,1 | 100% | 1,8% |
-<!-- /tableau -->
 
-Champs: allocataires bénéficiant de l’ARE au 31/12 pour les effectifs, et bénéficiaires sur l’ensemble de l'année pour les masses financières, tous régimes de l’Assurance chômage, France entière. * Les prélèvements sociaux ne pouvant diminuer l'allocation chômage à un montant inférieur au SMIC brut (cf. tableau 2), le taux de CSG-CRDS peut ainsi atteindre un niveau compris, selon le cas, entre 0% (exonération) et 4,3% (taux réduit) ou 4,3% et 6,7% (taux plein).
+- **Champ** : allocataires bénéficiant de l’ARE au 31/12 pour les effectifs, et bénéficiaires sur l’ensemble de l'année pour les masses financières, tous régimes de l’Assurance chômage, France entière. * Les prélèvements sociaux ne pouvant diminuer l'allocation chômage à un montant inférieur au SMIC brut (cf. tableau 2), le taux de CSG-CRDS peut ainsi atteindre un niveau compris, selon le cas, entre 0% (exonération) et 4,3% (taux réduit) ou 4,3% et 6,7% (taux plein).
+<!-- /tableau -->
 
 <!-- p. 284 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 284 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°73. Capital décès bénéficiant d’un financement de l’employeur et versés par un organisme habilité
 
@@ -9892,7 +9552,7 @@ Cette exemption a été confirmée par la lettre ministérielle du 4 novembre 19
 ##### Evaluation
 
 <!-- tableau id=p284-t644 pages=284 -->
-Le dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Le dispositif n’a fait l’objet d’aucune évaluation.
 
 |  |  |
 | --- | --- |
@@ -9904,7 +9564,6 @@ Le dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 285 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 285 -->
 
 Fiche n°74. Exemption de l’assiette de la CSG pour les compléments parentaux : le complément de libre choix d’activité (CLCA) ou prestation partagée d’éducation de l’enfant (PREPARE), le complément optionnel de libre choix d’activité (COLCA) ou la PREPARE majorée et l’allocation journalière de présence parentale (AJPP)
 
@@ -9936,7 +9595,6 @@ La loi de financement de la sécurité sociale pour 2014 a supprimé cette major
 
 <!-- p. 286 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 286 • PLFSS 2017 - Annexe 5 -->
 
 Tout comme le CLCA, la PREPARE est attribuée lorsque l’un des parents n’exerce pas d’activité professionnelle ou travaille à temps partiel pour s’occuper d’un enfant de moins de trois ans. Il doit avoir antérieurement exercé une activité et justifier à ce titre de huit trimestres de cotisations vieillesse dans les deux années qui précèdent la naissance ou l’adoption d’un enfant de rang 1, dans les quatre années s’il s’agit d’un deuxième enfant ou dans les cinq années pour les enfants de rang 3 ou plus.
 
@@ -9966,7 +9624,6 @@ Dans le cadre d’une adoption, comme c’était le cas pour le CLCA, la PREPARE
 
 <!-- p. 287 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 287 -->
 
 Tout comme le COLCA, la PREPARE majorée est attribuée aux familles ayant à charge au moins trois enfants, qui interrompent intégralement leur activité professionnelle pour s’occuper d’un enfant né ou adopté à compter du 1er janvier 2015. Au titre de la PREPARE majorée, chaque parent bénéficie de huit mois de prestation dans la limite du premier anniversaire de l’enfant. Le parent bénéficiaire renonce alors définitivement au bénéfice de la PREPARE, sauf en cas de nouvelle naissance ou adoption durant la période de perception de la prestation.
 
@@ -10000,7 +9657,6 @@ Le congé parental d’éducation est l’une des modalités juridiques les plus
 
 <!-- p. 288 -->
 <!-- entete-page: 17 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 288 • PLFSS 2017 - Annexe 5 -->
 
 Des aides à la garde d’enfant, également exonérées de CSG, sont par ailleurs attribuées aux parents qui décident de maintenir leur activité. Ces aides reposent principalement sur deux dispositifs :
 
@@ -10034,12 +9690,9 @@ Le dispositif, dans sa configuration antérieure à la mise en place de la PREPA
 # AFFECTÉS À LA SÉCURITÉ SOCIALE
 
 <!-- p. 290 -->
-<!-- pied-page: 290 • PLFSS 2017 - Annexe 5 -->
-
-#### 18. Revenus du capital et des jeux
 
 <!-- tableau id=p290-t104 pages=290-291 -->
-\18. Revenus du capital et des jeux
+- **Titre** : 18. Revenus du capital et des jeux
 
 | Catégorie | Description | Prélèvements existants | Données chiffrées |
 | --- | --- | --- | --- |
@@ -10050,16 +9703,12 @@ Le dispositif, dans sa configuration antérieure à la mise en place de la PREPA
 
 <!-- p. 291 -->
 <!-- entete-page: 18 Revenus du capital et des jeux -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 291 -->
 
 <!-- p. 292 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 292 • PLFSS 2017 - Annexe 5 -->
-
-### 19. Impôts affectés à la sécurité sociale
 
 <!-- tableau id=p292-t104 pages=292-293 -->
-\19. Impôts affectés à la sécurité sociale
+- **Titre** : 19. Impôts affectés à la sécurité sociale
 
 | Catégorie › Taxe sur les salaires | Description › Les salaires versés aux enseignants des centres de formation d’apprentis (CFA) sont exonérés › N° du dispositif : 23120 | Données chiffrées › Coût : 75 M€ |
 | --- | --- | --- |
@@ -10078,11 +9727,9 @@ Le dispositif, dans sa configuration antérieure à la mise en place de la PREPA
 
 <!-- p. 293 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 293 -->
 
 <!-- p. 294 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 294 • PLFSS 2017 - Annexe 5 -->
 
 <!-- tableau id=p294-t054 pages=294 -->
 | Taxe de solidarité additionnelle (TSA) (modifiée par l’article 22 de la LFSS pour 2015) Entrée en vigueur le 1er janvier 2016 | Le taux de TSA de droit commun applicable aux contrats santé est fixé à 13,27 %. Taux réduit de 6,27% applicable aux : - contrats responsables d’assurance maladie complémentaire des professions agricoles (article L. 862-4 II bis 2°, dans sa version en vigueur à compter du 1er janvier 2016) ; - Contrats de l’article 998 1° du CGI (contrats collectifs dont les garanties santé n’excèdent pas 20% du contrat). | Coût : 36 M€ Coût : Nc |
@@ -10092,7 +9739,6 @@ Le dispositif, dans sa configuration antérieure à la mise en place de la PREPA
 
 <!-- p. 295 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 295 -->
 
 #### Fiche n°75. Taxe sur les salaires – taux spécifiques applicables dans les DOM
 
@@ -10118,7 +9764,7 @@ Pour les redevables de la taxe sur les salaires domiciliés ou établis en Franc
 La taxe sur les salaires due par les personnes physiques ou morales, associations et organismes domiciliés ou établis dans les départements d'outre-mer, conformément au 2 bis de l'article 231, est calculée au moyen d'un seul taux, dont le montant est différent suivant le département.
 
 <!-- tableau id=p295-t469 pages=295 -->
-Les taux applicables outre-mer sont les suivants :
+- **Titre** : Les taux applicables outre-mer sont les suivants :
 
 | Département d’outre-mer | Taux applicable |
 | --- | --- |
@@ -10141,14 +9787,13 @@ La loi de financement de la sécurité sociale pour 2013, qui a institué le tau
 
 <!-- p. 296 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 296 • PLFSS 2017 - Annexe 5 -->
 
 L’ordonnance du 19 septembre 2013 relative à l’adaptation du code des douanes, du code général des impôts, du livre des procédures fiscales et d’autres dispositions législatives fiscales et douanières applicables à Mayotte a fixé le taux unique de taxe sur les salaires applicable à Mayotte à 2,55 %.
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
 <!-- tableau id=p296-t166 pages=296 -->
-Aucun autre dispositif.
+- **Titre** : Aucun autre dispositif.
 
 | Entrée en vigueur | Création de la taxe sur les salaires |
 | --- | --- |
@@ -10159,7 +9804,6 @@ Aucun autre dispositif.
 
 <!-- p. 297 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 297 -->
 
 #### Fiche n°76. Dispositions particulières aux contributions sur les dépenses de promotion des médicaments et dispositifs médicaux en vue de favoriser le développement et l’innovation
 
@@ -10199,7 +9843,6 @@ Combinaison de mesures d’exonération ou d’abattements d’assiette pour les
 
 <!-- p. 298 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 298 • PLFSS 2017 - Annexe 5 -->
 
 2) au titre de l’encouragement à la recherche pour certains types de médicaments : un abattement d'assiette correspondant à 30 % du CAHT réalisé au titre des médicaments orphelins, à l'exception de ceux dont le CAHT excède 30 millions d'euros (voir fiche n° 82) ainsi qu’un abattement de 30 % du CAHT réalisé au titre des médicaments génériques (voir fiche n°81).
 
@@ -10237,7 +9880,6 @@ Les industriels du secteur de la santé bénéficient très largement du Crédit
 
 <!-- p. 299 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 299 -->
 
 - le « crédit d’impôt innovation » (CII) instauré en 2013 (article 71 de la loi de finances pour 2013) réservé aux PME, et qui étend les dépenses éligibles au crédit d’impôt recherche à la conception de prototypes et installations de pilotes de produits nouveaux.
 
@@ -10254,7 +9896,6 @@ Les industriels du secteur de la santé bénéficient très largement du Crédit
 
 <!-- p. 300 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 300 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°77. Livrets réglementés – exonération de prélèvements sociaux
 
@@ -10302,7 +9943,6 @@ Durée d’exonération : illimitée.
 
 <!-- p. 301 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 301 -->
 
 LEP : toute personne ayant son domicile fiscal en France et dont le montant d’imposition est inférieur au plafond fixé annuellement par l’administration fiscale peut en bénéficier. Il est possible d’ouvrir un LEP par contribuable dans la limite de deux par foyer fiscal. Le plafond des sommes qui peuvent être déposées sur un compte sur livret d'épargne populaire est fixé à 7 700 euros.
 
@@ -10340,7 +9980,6 @@ Il est également possible, en principe, de cumuler ces livrets. Cependant, il e
 
 <!-- p. 302 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 302 • PLFSS 2017 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -10368,7 +10007,6 @@ Le dispositif a évolué en 1994 pour élargir le dispositif à l’acquisition 
 
 <!-- p. 303 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 303 -->
 
 Une autre évolution a eu lieu en 2003 pour assouplir les conditions de retrait des sommes. Désormais, il est possible de retirer les sommes figurant sur le LEE de manière anticipée lorsqu’elles sont affectées, dans les six mois suivant le retrait, au financement de la création ou de la reprise d'une entreprise dont le titulaire du livret, son conjoint, son ascendant ou son descendant assure personnellement l'exploitation ou la direction. Dans ce cas, le retrait peut intervenir sans délai ni remise en cause de l'exonération fiscale pour les LEE ouverts avant le 1er janvier 2014.
 
@@ -10390,7 +10028,6 @@ D’autres dispositifs d’épargne poursuivant des objectifs similaires existen
 
 <!-- p. 304 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 304 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°78. Exclusion de l’assiette de la contribution sociale de solidarité des sociétés (C3S) des cotisations, primes et acceptations provenant des contrats d’assurance maladie solidaires et responsables
 
@@ -10424,7 +10061,6 @@ Toutefois, pour ne pas remettre en cause l’équilibre financier des mutuelles 
 
 <!-- p. 305 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 305 -->
 
 du champ de la C3S n’est plus liée à la forme juridique de l’organisme mais à son activité et elle ne risque donc plus d’être assimilée à une aide d’État.
 
@@ -10446,7 +10082,6 @@ Dispositif d’exclusion de l’assiette des cotisations de sécurité sociale d
 
 <!-- p. 306 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 306 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°79. Les taux plafonnés de la contribution sociale de solidarité des sociétés (C3S) concernant certains secteurs d’activité
 
@@ -10484,7 +10119,6 @@ Ces mécanismes de plafonnement visent à tenir compte de la spécificité du ch
 
 <!-- p. 307 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 307 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -10501,7 +10135,6 @@ La loi de financement rectificative de la sécurité sociale pour 2014 a instaur
 
 <!-- p. 308 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 308 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°80. Exonération de contribution sociale de solidarité des sociétés (C3S) de certaines coopératives
 
@@ -10541,14 +10174,13 @@ L’article L. 651-1 du code de la sécurité sociale (CSS) assujettissait les c
 
 <!-- p. 309 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 309 -->
 
 L’article 3 de la loi de financement rectificative de la sécurité sociale a exonéré de C3S les coopératives agricoles et leurs Unions. L’article 21 de la loi de financement de la sécurité sociale pour 2015 a exonéré de C3S les coopératives artisanales, maritime et les sociétés coopératives d’entreprises de transport. Ces articles ont été codifiés à l’article L 651-1 du CSS. Ces mesures ont été adoptées comme une contrepartie à la non éligibilité au crédit d’impôt pour la compétitivité et l’emploi (CICE) de ces coopératives. En effet, dès lors qu’elles ne sont pas redevables de l’impôt sur les sociétés, elles ne peuvent bénéficier de cet avantage applicable au montant de cet impôt.
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
 <!-- tableau id=p309-t236 pages=309 -->
-Il n’y a pas d’autre mesure concourant au même objectif.
+- **Titre** : Il n’y a pas d’autre mesure concourant au même objectif.
 
 | Entrée en vigueur | 1er janvier 2015 |
 | --- | --- |
@@ -10559,7 +10191,6 @@ Il n’y a pas d’autre mesure concourant au même objectif.
 
 <!-- p. 310 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 310 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°81. Abattement de taxe sur les salaires des organismes à but non lucratif
 
@@ -10595,14 +10226,13 @@ Enfin, le décret du 3 juin 2015 puis celui du 10 juin 2016 portant incorporatio
 
 <!-- p. 311 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 311 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
 L’application de cet abattement n’est pas subordonnée au caractère désintéressé de la gestion : un cumul entre CICE et abattement de taxe sur les salaires est donc possible pour les organismes à but non lucratif fiscalisés (assujettis à l’impôt sur les sociétés). En effet, ces organismes peuvent être soumis aux impôts commerciaux sur tout ou partie de leur activité et sont donc à ce titre éligibles au CICIE pour les rémunérations qu’ils versent à leurs salariés affectés à ces mêmes activités. Ainsi, 30 % bénéficiaires de l’abattement de TS31 prévu par l’article 1679 A du CGI perçoivent également le CICE.
 
 <!-- tableau id=p311-t204 pages=311 -->
-Le secteur non lucratif bénéficie par ailleurs également des mesures d’allègement des cotisations sociales prévues par le pacte de responsabilité et de solidarité.
+- **Titre** : Le secteur non lucratif bénéficie par ailleurs également des mesures d’allègement des cotisations sociales prévues par le pacte de responsabilité et de solidarité.
 
 |  |  |
 | --- | --- |
@@ -10616,7 +10246,6 @@ Le secteur non lucratif bénéficie par ailleurs également des mesures d’all�
 
 <!-- p. 312 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 312 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°82. Médicaments génériques et contributions pharmaceutiques
 
@@ -10660,7 +10289,6 @@ Pas de règles spécifiques de non-cumul.
 
 <!-- p. 313 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 313 -->
 
 ##### Historique du dispositif
 
@@ -10692,7 +10320,6 @@ Il existe par ailleurs un certain nombre d’incitations à la substitution par 
 
 <!-- p. 314 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 314 • PLFSS 2017 - Annexe 5 -->
 
 #### Fiche n°83. Médicaments orphelins et contributions pharmaceutiques
 
@@ -10734,7 +10361,6 @@ Selon ce règlement, sont désignés comme médicaments orphelins :
 
 <!-- p. 315 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2017 - Annexe 5 • 315 -->
 
 -soit, au diagnostic, à la prévention ou au traitement, dans la Communauté, d’une maladie mettant la vie en danger, d’une maladie très invalidante ou d’une affection grave et chronique, et qu’il est peu probable que, en l’absence de mesures d’incitation, la commercialisation de ce médicament dans la Communauté génère des bénéfices suffisants pour justifier l’investissement nécessaire. Et, d’autre part, il n’existe pas de méthode satisfaisante de diagnostic, de prévention ou de traitement de cette affection ayant été autorisée dans la Communauté, ou, s’il en existe, que le médicament en question procurera un bénéfice notable à ceux atteints de cette affection.
 
@@ -10772,7 +10398,6 @@ Le règlement (CE) n° 141/2000 précité comporte également d’autres mesures
 
 <!-- p. 316 -->
 <!-- entete-page: 19 Impôts affectés à la sécurité sociale -->
-<!-- pied-page: 316 • PLFSS 2017 - Annexe 5 -->
 
 Ainsi dans le cadre des programmes et initiatives mis en place par la Communauté européenne et des Etats membres pour encourager la recherche et le développement, des crédits peuvent notamment être alloués aux structures développant des médicaments orphelins.
 

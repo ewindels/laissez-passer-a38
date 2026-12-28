@@ -128,10 +128,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## RECETTES CONSTATÉES
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p008-t187 pages=8 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -147,10 +145,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux recettes de fonctionnement |  | 92 504 614 | 86 991 422 | -5 513 192 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p008-t400 pages=8 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -252,10 +248,8 @@ Il est à noter par ailleurs que l’évolution des cours de métaux observée e
 
 ## RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p012-t244 pages=12 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme et section | Autorisations d’engagement › Exécution 2005 | Autorisations d’engagement › Exécution 2006 | Crédits de paiement › Exécution 2005 | Crédits de paiement › Exécution 2006 |
 | --- | --- | --- | --- | --- |
@@ -264,10 +258,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation |  | 97 234 387 |  | 93 546 357 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p012-t372 pages=12 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme et section | Autorisations d’engagement › Exécution 2005 | Autorisations d’engagement › Exécution 2006 | Crédits de paiement › Exécution 2005 | Crédits de paiement › Exécution 2006 |
 | --- | --- | --- | --- | --- |
@@ -306,10 +298,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## PRÉSENTATION DES CRÉDITS CONSOMMÉS SELON LA NOMENCLATURE COMPTABLE
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p014-t245 pages=14 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -327,10 +317,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation | 97 234 387 | 93 546 357 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p014-t470 pages=14 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -410,10 +398,8 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -438,10 +424,8 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 <!-- p. 22 -->
 <!-- entete-page: 22 Activités régaliennes Programme n° 631 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t280 pages=22 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -468,10 +452,8 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -485,10 +467,8 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 | Totaux hors résultat d’exploitation et variation du fonds de roulement |  | 40 427 381 | 7 931 091 | 48 358 472 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t532 pages=23 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -507,10 +487,8 @@ Au cours de l’année 2006, des résultats significatifs ont été atteints dan
 
 ## PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p024-t252 pages=24 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -528,10 +506,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP prévus |  | 41 354 614 | 40 427 381 |  | 41 354 614 | 39 877 467 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p024-t515 pages=24 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -545,10 +521,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- p. 25 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 631 Activités régaliennes 25 -->
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p025-t237 pages=25 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -562,10 +536,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p026-t274 pages=26 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -577,10 +549,8 @@ ARRÊTÉS DE REPORT
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p027-t236 pages=27 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -711,10 +681,8 @@ Ce ratio est fortement influencé par le plan de charge et la répartition entre
 <!-- p. 32 -->
 <!-- entete-page: 32 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-# JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p032-t127 pages=32 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -743,10 +711,8 @@ Il faut rappeler qu’en raison du caractère industriel et commercial de la Mon
 <!-- p. 33 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 33 -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p033-t150 pages=33 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -770,7 +736,7 @@ La structure des emplois du programme se caractérise ainsi par une prédominanc
 EN EFFECTIFS PHYSIQUES
 
 <!-- tableau id=p033-t506 pages=33 -->
-CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
+- **Titre** : CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
 
 | ANNÉE 2006 | P.A.P. | R.A.P. | P.A.P. | R.A.P. | P.A.P. | R.A.P. | P.A.P. | R.A.P. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -784,7 +750,7 @@ Toutes catégories confondues, 35 départs (au lieu de 6 dans le PAP) sont inter
 ### LES ENTREES REALISEES EN 2006
 
 <!-- tableau id=p033-t747 pages=33 -->
-EN ETP CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
+- **Titre** : EN ETP CATÉGORIE A + CATÉGORIE A CATÉGORIE B CATÉGORIE C
 
 | ANNÉE 2006 | P.A.P. | R.A.P. | P.A.P. | R.A.P. | P.A.P. | R.A.P. | P.A.P. | R.A.P. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -847,10 +813,8 @@ Consécutivement au départ, en 2006, des deux contrôleurs de gestion recrutés
 <!-- p. 36 -->
 <!-- entete-page: 36 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t170 pages=36 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -881,10 +845,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer
-
 <!-- tableau id=p037-t216 pages=37 -->
-ACTION n° 01 : Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer
+- **Titre** : ACTION n° 01 : Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -892,10 +854,8 @@ ACTION n° 01 : Frappe des monnaies métalliques en euros pour la métropole et 
 | Crédits de paiement | 13 296 000 | 27 369 614 | 13 378 675 | 26 824 278 | 40 202 953 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p037-t357 pages=37 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -915,7 +875,7 @@ Fixé à 818 millions de pièces métalliques en euros, le programme de frappe a
 MONNAIES FRANCAISES COURANTES 2006
 
 <!-- tableau id=p037-t616 pages=37 -->
-situation au 31 décembre 2006
+- **Titre** : situation au 31 décembre 2006
 
 | 10 CENTS Prix de cession 0,065 › Nb › 36.230.400 1.200 1.000 11.995.000 11.772.200 223.000 | 10 CENTS Prix de cession 0,065 › MONT. › 2.354.976,00 78,00 65,00 779.688,00 765.193,00 14.495,00 | 5 CENTS Prix de cession 0,046 › Nb › 11.340.000 24.444.000 6.300.000 4.285.000 32.508.000 8.568.000 14.112.000 3.024.000 12.348.000 15.071.000 49.000 | 5 CENTS Prix de cession 0,046 › MONT. › 521.640,00 1.124.424,00 289.800,00 197.110,00 1.495.368,00 394.128,00 649.152,00 139.104,00 568.008,00 693.266,00 2.254,00 | 2 CENTS Prix de cession 0,039 › Nb › 102.060.000 6.480.000 48.924.000 32.400.000 18.794.000 18.792.000 12.636.000 15.228.000 27.864.000 | 2 CENTS Prix de cession 0,039 › MONT. › 3.980.340,00 252.720,00 1.908.036,00 1.263.600,00 732.946,50 732.888,00 492.804,00 593.892,00 1.086.696,00 | 1 CENT Prix de cession 0,034 › Nb › 101.520.000 51.840.000 32.832.000 17.280.000 25.922.000 27.648.000 15.984.000 36.720.000 21.600.000 9.504.000 2.150.000 10.000 | 1 CENT Prix de cession 0,034 › MONT. › 3.451.680,00 1.762.560,00 1.116.288,00 587.520,00 881.348,00 940.032,00 543.456,00 1.248.480,00 734.400,00 323.136,00 73.100,00 340,00 | Totaux › Délivrances › 251.150.400 82.764.000 81.756.000 55.980.000 49.002.200 78.948.000 37.189.000 0 66.060.000 52.488.000 33.847.000 28.993.200 282.000 | Totaux › Recettes › 10.308.636,00 3.139.704,00 3.024.324,00 2.140.920,00 1.811.482,50 3.168.288,00 1.430.453,00 0,00 2.491.524,00 1.960.200,00 1.670.832,00 1.531.559,00 17.089,00 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,7 +886,9 @@ situation au 31 décembre 2006
 <!-- p. 38 -->
 <!-- entete-page: 38 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-<!-- tableau id=p038-t152 pages=38 unite="(en milliers de pièces)" -->
+<!-- tableau id=p038-t152 pages=38 -->
+- **Unité** : (en milliers de pièces)
+
 |  |  |
 | --- | --- |
 | 2 € | 61 281,50 |
@@ -949,10 +911,8 @@ Les achats de flans ont fait l’objet de la passation de plusieurs marchés qui
 | Crédits de paiement | 299 000 | 753 000 | 310 153 | 861 624 | 1 171 777 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p038-t480 pages=38 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -972,10 +932,8 @@ Le chiffre d’affaires s’est élevé à 0,882 M€, en nette progression par 
 <!-- p. 39 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 39 -->
 
-## ACTION n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
-
 <!-- tableau id=p039-t147 pages=39 -->
-ACTION n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
+- **Titre** : ACTION n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
 
 |  | Prévision | Prévision | Réalisation | Réalisation | Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -989,7 +947,7 @@ ACTION n° 03 : Fabrication de flans utilisés pour la frappe de certaines monna
 ## DÉPENSES DE FONCTIONNEMENT
 
 <!-- tableau id=p039-t393 pages=39 -->
-Aucun institut monétaire étranger n’a passé commande de flans destinés à la frappe. ACTION n° 04 : Prestations de services liées à l’activité monétaire
+- **Titre** : Aucun institut monétaire étranger n’a passé commande de flans destinés à la frappe. ACTION n° 04 : Prestations de services liées à l’activité monétaire
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -997,10 +955,8 @@ Aucun institut monétaire étranger n’a passé commande de flans destinés à 
 | Crédits de paiement | 645 000 | 982 000 | 178 007 | 424 950 | 602 957 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p039-t534 pages=39 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1020,10 +976,8 @@ Conformément aux accords passés avec la Direction Générale du Trésor et des
 <!-- p. 40 -->
 <!-- entete-page: 40 Activités régaliennes Programme n° 631 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## ACTION n° 05 : Lutte contre la contrefaçon
-
 <!-- tableau id=p040-t187 pages=40 -->
-ACTION n° 05 : Lutte contre la contrefaçon
+- **Titre** : ACTION n° 05 : Lutte contre la contrefaçon
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1031,10 +985,8 @@ ACTION n° 05 : Lutte contre la contrefaçon
 | Crédits de paiement | 203 000 | 42 000 | 196 777 | 94 987 | 291 764 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p040-t328 pages=40 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1054,10 +1006,8 @@ En 2006, le Centre National d’Analyse des Pièces français a analysé et enre
 <!-- p. 41 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 631 Activités régaliennes 41 -->
 
-## ACTION n° 06 : Fabrication d’instruments de marque et de garantie
-
 <!-- tableau id=p041-t147 pages=41 -->
-ACTION n° 06 : Fabrication d’instruments de marque et de garantie
+- **Titre** : ACTION n° 06 : Fabrication d’instruments de marque et de garantie
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1065,10 +1015,8 @@ ACTION n° 06 : Fabrication d’instruments de marque et de garantie
 | Crédits de paiement | 304 000 | 28 000 | 262 302 | 95 600 | 357 902 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p041-t289 pages=41 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1092,10 +1040,8 @@ La réforme de la Garantie Française étant finalisée, une baisse sensible du 
 | Crédits de paiement | 692 000 | 153 000 | 756 661 | 301 831 | 1 058 492 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p041-t708 pages=41 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1122,10 +1068,8 @@ Des monnaies remarquables (dont un des premiers  statères d’or de la populati
 | Crédits de paiement | 1 961 000 | 2 332 000 | 1 690 995 | 2 431 718 | 4 122 713 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p042-t518 pages=42 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1217,10 +1161,8 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t254 pages=48 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1243,10 +1185,8 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 <!-- p. 49 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 632 Activités commerciales 49 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t280 pages=49 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1271,10 +1211,8 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p050-t255 pages=50 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1286,10 +1224,8 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 | Totaux hors résultat d’exploitation et variation du fonds de roulement |  | 56 807 006 | 10 916 414 | 67 723 420 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p050-t483 pages=50 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -1306,10 +1242,8 @@ Le programme « Activités commerciales » de la mission « Monnaies et médaill
 
 ## PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p051-t252 pages=51 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,10 +1261,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP prévus |  | 51 150 000 | 56 807 006 |  | 51 150 000 | 53 668 890 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p051-t515 pages=51 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1344,10 +1276,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- p. 52 -->
 <!-- entete-page: 52 Activités commerciales Programme n° 632 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p052-t237 pages=52 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1361,10 +1291,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p053-t236 pages=53 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1447,10 +1375,8 @@ Calcul  du premier sous-indicateur : nombre de coupures de monnaies métalliques
 
 Pour le premier sous-indicateur, les volumes réalisés en 2005 et 2006 ont permis d’atteindre un niveau quasiment optimum pour ce ratio : un stock de coupure représentant moins de 10% du nombre de coupures de monnaies métalliques pour le compte d’états étrangers commandées. La dégradation constatée en 2005 est exclusivement due à l’anticipation de la commande passée par la Banque des Etats de l’Afrique Centrale. S’agissant de l’évolution du ratio du second indicateur, celle-ci est liée à l’augmentation du volume de commandes obtenues et aux stocks de produits finis résultant des exercices antérieurs. Le niveau de ce ratio est directement lié à la quantité de pièces différentes commandées ; son amélioration serait  le reflet d’une meilleure gestion des stocks et notamment des stocks - tampons, mais pourrait être aussi imputable à la diminution du nombre de thèmes traités, à la diminution du nombre de modèles distincts au sein de chaque thème et à une meilleure connaissance et donc anticipation du volume potentiel de chaque coupure. OBJECTIF n° 3 :  Améliorer le service rendu aux clients (du point de vue de l’usager)
 
-## INDICATEUR 3.1 : Taux de respect des délais de livraisons
-
 <!-- tableau id=p056-t492 pages=56 -->
-INDICATEUR 3.1 : Taux de respect des délais de livraisons
+- **Titre** : INDICATEUR 3.1 : Taux de respect des délais de livraisons
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,10 +1385,8 @@ INDICATEUR 3.1 : Taux de respect des délais de livraisons
 
 Commentaires techniques : Calcul : moyenne de l’écart, en nombre de jours, entre la date de livraison réelle par la Monnaie de Paris et la date attendue par le client pour les monnaies de collection françaises et étrangères. Unité : nombre de jours Source : Monnaie de Paris, outil G.P.A.O. et outil commercial
 
-## INDICATEUR 3.2 : Nombre de retours en quantité et en montant
-
 <!-- tableau id=p056-t676 pages=56 -->
-INDICATEUR 3.2 : Nombre de retours en quantité et en montant
+- **Titre** : INDICATEUR 3.2 : Nombre de retours en quantité et en montant
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1481,10 +1405,8 @@ Calcul : Nombre de retours constatés (moyenne mensuelle) concernant les monnaie
 
 L’amélioration amorcée courant 2004 sur les résultats du premier indicateur, grâce notamment à l’informatisation et à la nouvelle appréhension  du service « Logistique », s’est poursuivie en 2005 et 2006. L’évolution du ratio du second indicateur repose sur la performance des fonctions « Production » et  « Logistique » de la Monnaie de Paris, dans sa capacité à tendre vers la qualité totale des produits et des livraisons effectuées. Depuis 2 exercices, les avoirs concernent presque exclusivement les monnaies de collection françaises ; leur nombre a diminué de plus de 40 % entre 2004 et 2006. Par ailleurs, depuis 2 exercices, les avoirs concernent presque exclusivement les monnaies de collection françaises ; le montant total correspondant a diminué de 11,50 % entre 2004 et 2006. OBJECTIF n° 4 : Améliorer le taux de marge sur les activités commerciales (du point de vue du contribuable)
 
-## INDICATEUR 4.1 : Taux de marge par famille de produits
-
 <!-- tableau id=p057-t420 pages=57 -->
-INDICATEUR 4.1 : Taux de marge par famille de produits
+- **Titre** : INDICATEUR 4.1 : Taux de marge par famille de produits
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1500,10 +1422,8 @@ Le départ des contrôleurs de gestion senior et junior en cours d’année 2006
 
 ## OBJECTIF n° 5 : Accroître la productivité (du point de vue du contribuable)
 
-## INDICATEUR 5.1 : Chiffre d’affaires/effectif
-
 <!-- tableau id=p058-t187 pages=58 -->
-INDICATEUR 5.1 : Chiffre d’affaires/effectif
+- **Titre** : INDICATEUR 5.1 : Chiffre d’affaires/effectif
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1517,10 +1437,8 @@ Le niveau de ce taux dépend principalement de la capacité de la Monnaie de Par
 <!-- p. 59 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 632 Activités commerciales 59 -->
 
-# JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p059-t127 pages=59 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -1542,10 +1460,8 @@ JUSTIFICATION AU PREMIER EURO
 
 Il faut rappeler qu’en raison du caractère industriel et commercial de la Monnaie, la plupart des agents effectuent leurs missions alternativement dans les 2 programmes en fonction des nécessités de la production et que les services transversaux (direction, budget, ressources humaines, informatique, maintenance, etc) travaillent indifféremment pour les 2 programmes. Il en résulte que le détail des affectations aux tâches régaliennes et commerciales s’avère difficilement mesurable agent par agent. Leur répartition ainsi que la répartition des crédits entre les programmes est analytique. La dépense du programme est sensiblement inférieure aux crédits votés, en parallèle les effectifs en ETPT des catégories les plus élevées se sont avérés inférieurs aux prévisions ce qui explique pour partie l’écart constaté en crédits qui provient des abattements sur salaire liés aux mouvements sociaux : 3838 jours de salaire abattus répartis sur les 2 programmes. La prévision de consommation d’emplois du programme 632 s’élevait en 2006 à 377 ETPT. La consommation moyenne annuelle s’est élevée à 375 ETPT.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p059-t631 pages=59 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -1579,7 +1495,7 @@ Toutes catégories confondues, 14 départs (contre 32 dans le PAP) sont interven
 ### LES ENTREES REALISEES EN 2006
 
 <!-- tableau id=p060-t560 pages=60 -->
-Le PAP 2006 prévoyait 1 entrée. In fine, les mouvements réellement intervenus sont récapitulés ci-dessous.
+- **Titre** : Le PAP 2006 prévoyait 1 entrée. In fine, les mouvements réellement intervenus sont récapitulés ci-dessous.
 
 | EN ETP › ANNÉE 2006 | CATÉGORIE A + › P.A.P. | CATÉGORIE A + › R.A.P. | CATÉGORIE A › P.A.P. | CATÉGORIE A › R.A.P. | CATÉGORIE B › P.A.P. | CATÉGORIE B › R.A.P. | CATÉGORIE C › P.A.P. | CATÉGORIE C › R.A.P. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1658,7 +1574,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p063-t349 pages=63 -->
-63 595 000
+- **Titre** : 63 595 000
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -1708,10 +1624,8 @@ sur 2007
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Frappe de monnaies métalliques pour le compte d’États étrangers
-
 <!-- tableau id=p064-t204 pages=64 -->
-ACTION n° 01 : Frappe de monnaies métalliques pour le compte d’États étrangers
+- **Titre** : ACTION n° 01 : Frappe de monnaies métalliques pour le compte d’États étrangers
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1719,10 +1633,8 @@ ACTION n° 01 : Frappe de monnaies métalliques pour le compte d’États étran
 | Crédits de paiement | 3 498 000 | 14 616 000 | 3 692 284 | 18 859 238 | 22 551 522 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p064-t345 pages=64 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1749,10 +1661,8 @@ La majeure partie des pièces frappées et délivrées a concerné l’exécutio
 <!-- p. 65 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 632 Activités commerciales 65 -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p065-t175 pages=65 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1776,10 +1686,8 @@ La politique d’assainissement du marché entreprise depuis 2004 par La Monnaie
 | Crédits de paiement | 615 000 | 1 372 000 | 640 225 | 942 047 | 1 582 272 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p065-t656 pages=65 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1806,10 +1714,8 @@ Si la frappe des jetons de casino a subi un net ralentissement, celle des jetons
 | Crédits de paiement | 9 875 000 | 10 745 000 | 9 533 104 | 13 352 863 | 22 885 967 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p066-t457 pages=66 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1829,10 +1735,8 @@ Malgré un chiffre d’affaires inférieur aux estimations arrêtées en L.F.I. 
 <!-- p. 67 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 632 Activités commerciales 67 -->
 
-## ACTION n° 05 : Fabrication d’instruments de marque et de garantie
-
 <!-- tableau id=p067-t147 pages=67 -->
-ACTION n° 05 : Fabrication d’instruments de marque et de garantie
+- **Titre** : ACTION n° 05 : Fabrication d’instruments de marque et de garantie
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1840,10 +1744,8 @@ ACTION n° 05 : Fabrication d’instruments de marque et de garantie
 | Crédits de paiement | 189 000 | 87 000 | 189 263 | 258 229 | 447 492 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p067-t289 pages=67 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |

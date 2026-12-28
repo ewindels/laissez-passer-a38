@@ -410,7 +410,7 @@ b) Le droit à un repos compensateur
 Outre une rémunération majorée, les heures supplémentaires ouvrent droit à un repos compensateur, selon les modalités rappelées dans le tableau suivant. Ce dispositif est indépendant du remplacement du paiement des heures supplémentaires par un repos compensateur intégral.
 
 <!-- tableau id=p018-t202 pages=18 -->
-Les règles de repos compensateur
+- **Titre** : Les règles de repos compensateur
 
 | Les heures supplémentaires effectuées | Dans les entreprises | Donnent droit à un repos compensateur égal à |
 | --- | --- | --- |
@@ -420,9 +420,9 @@ Les règles de repos compensateur
 | ›› |  | Exemple : l'entreprise applique les 35 heures, les 36 e et 37 e heures donnent droit à un repos d'une heure |
 | ›› | de plus de 20 salariés | 100 % des heures effectuées au-delà de la durée légale |
 | ›› |  | Exemple : l'entreprise applique les 35 heures, les 36 e et 37 e heures donnent droit à un repos de 2 heures |
-<!-- /tableau -->
 
-Source: ministère du travail, des relations sociales et de la solidarité
+- **Source** : ministère du travail, des relations sociales et de la solidarité
+<!-- /tableau -->
 
 c) Une imposition de droit commun
 
@@ -595,7 +595,7 @@ L’assiette de la réduction correspond ainsi à la rémunération majorée de 
 Le taux de la réduction sera fixé par décret. Il s’agirait d’un taux unique maximal de 21,5 %, soit environ le taux global des cotisations et contributions sociales dues par un cadre rémunéré à un niveau inférieur au plafond de la sécurité sociale, fixé, pour 2007, à 2.682 euros par mois, sachant que les contributions sociales sont assises sur 97 % de la rémunération du salarié et que leur taux effectif cumulé sur la rémunération est donc de 7,76 % et non de 8 %, qui correspond à la somme des taux apparents.
 
 <!-- tableau id=p026-t331 pages=26 -->
-Taux des charges sociales salariales en vigueur depuis le 1er janvier 2007
+- **Titre** : Taux des charges sociales salariales en vigueur depuis le 1er janvier 2007
 
 | Charges sociales | Taux |
 | --- | --- |
@@ -622,9 +622,9 @@ Taux des charges sociales salariales en vigueur depuis le 1er janvier 2007
 | › | (2.682 euros par mois) |
 | Total pour un cadre | 21,59 % sur la fraction de la rémunération jusqu’au plafond de la sécurité sociale |
 |  | (2.682 euros par mois) |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: - 27 - -->
@@ -954,7 +954,7 @@ Les tableaux qui suivent, extraits du rapport de notre collègue député Gilles
 Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1 SMIC travaillant dans une entreprise
 
 <!-- tableau id=p041-t408 pages=41 -->
-de 20 salariés au plus et portant sa durée hebdomadaire de travail de 35 à 39 heures
+- **Titre** : de 20 salariés au plus et portant sa durée hebdomadaire de travail de 35 à 39 heures
 
 |  |  | Base | Taux horaire |  | Taux horaire | Montant mensuel | Montant mensuel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,9 +974,9 @@ de 20 salariés au plus et portant sa durée hebdomadaire de travail de 35 à 39
 | › | 364 € |  |  | 499 € |  |  |  |
 | › Gain fiscal |  |  |  | 135 € |  |  |  |
 | Gain annuel total |  |  |  | 799,72 € |  |  |  |
-<!-- /tableau -->
 
-Source: direction de la législation fiscale
+- **Source** : direction de la législation fiscale
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: - 42 - -->
@@ -984,7 +984,7 @@ Source: direction de la législation fiscale
 Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1,6 SMIC travaillant dans une entreprise
 
 <!-- tableau id=p042-t125 pages=42 -->
-de 20 salariés au plus et portant sa durée hebdomadaire de travail de 35 à 39 heures
+- **Titre** : de 20 salariés au plus et portant sa durée hebdomadaire de travail de 35 à 39 heures
 
 |  |  | Base | Taux horaire | Taux horaire | Taux horaire | Montant mensuel | Montant mensuel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,12 +1002,12 @@ de 20 salariés au plus et portant sa durée hebdomadaire de travail de 35 à 39
 | › Impôt dû |  | 1 518 € |  | 1 220 € |  |  |  |
 | › Gain fiscal |  |  |  | 298 € |  |  |  |
 | Gain annuel total |  |  |  | 1 361,80 € |  |  |  |
+
+- **Source** : direction de la législation fiscale
 <!-- /tableau -->
 
-Source: direction de la législation fiscale
-
 <!-- tableau id=p042-t451 pages=42 -->
-Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1 SMIC travaillant dans une entreprise de plus de 20 salariés et portant sa durée hebdomadaire de travail de 35 à 39 heures
+- **Titre** : Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1 SMIC travaillant dans une entreprise de plus de 20 salariés et portant sa durée hebdomadaire de travail de 35 à 39 heures
 
 |  | Base | Taux horaire | Montant |
 | --- | --- | --- | --- |
@@ -1026,15 +1026,15 @@ Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1 SM
 | Montant restituable | 284 € |  | 499 € |
 | › Gain fiscal |  | 215 € |  |
 | Gain annuel total |  | 676,40 € |  |
-<!-- /tableau -->
 
-Source: direction de la législation fiscale
+- **Source** : direction de la législation fiscale
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: - 43 - -->
 
 <!-- tableau id=p043-t126 pages=43 -->
-Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1,6 SMIC travaillant dans une entreprise de plus de 20 salariés et portant sa durée hebdomadaire de travail de 35 à 39 heures
+- **Titre** : Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1,6 SMIC travaillant dans une entreprise de plus de 20 salariés et portant sa durée hebdomadaire de travail de 35 à 39 heures
 
 |  | Base | Taux horaire | Montant |
 | --- | --- | --- | --- |
@@ -1052,9 +1052,9 @@ Effet de l'exonération fiscale sur le revenu d'un salarié célibataire à 1,6 
 | › Impôt dû | 1 561 € | 1 220 € |  |
 | › Gain fiscal |  | 341 € |  |
 | Gain annuel total |  | 1 079,36 € |  |
-<!-- /tableau -->
 
-Source: direction de la législation fiscale
+- **Source** : direction de la législation fiscale
+<!-- /tableau -->
 
 ## 2. Pour les employeurs
 
@@ -1073,8 +1073,9 @@ Il convient toutefois de relever que la dérogation dont bénéficiaient les ent
 
 En pratique, on observe que plus le salaire est faible, plus les mesures proposées diminuent le coût du travail, comme le montrent les cas-types présentés ci-après, qui intègrent, pour les entreprises de 20 salariés au plus, la majoration de la réduction générale des cotisations patronales (de 26 % à 28,1 % au niveau du SMIC) prévue par la loi de finances pour 2007.
 
-<!-- tableau id=p044-t262 pages=44 unite="(en euros)" -->
-Impact mensuel pour une entreprise de moins de 20 salariés, pour 188 heures supplémentaires effectuées au cours de l'année
+<!-- tableau id=p044-t262 pages=44 -->
+- **Titre** : Impact mensuel pour une entreprise de moins de 20 salariés, pour 188 heures supplémentaires effectuées au cours de l'année
+- **Unité** : (en euros)
 
 | Salaire en nombre de SMIC | Mesure proposée › Majoration Fillon LFI 2007 | Mesure proposée › Neutralisation de la majoration des HS dans le calcul de la réduction Fillon | Mesure proposée › Déduction forfaitaire de charges sociales patronales | Mesure proposée › Relèvement de la majoration salariale | Mesure proposée › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1086,15 +1087,16 @@ Impact mensuel pour une entreprise de moins de 20 salariés, pour 188 heures sup
 | 1,5 | 4 | 9 | 23,5 | -43,1 | -6,6 |
 | 1,6 | 0 | 0 | 23,5 | -46 | -22,5 |
 | 1,7 | 0 | 0 | 23,5 | -48,9 | -25,4 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale. Calcul effectué, sur la base du SMIC horaire au 1 er juillet 2007 (8,44 euros) pour une entreprise qui subirait le relèvement de la majoration salariale des quatre premières heures supplémentaires et bénéficierait de la majoration de la déduction forfaitaire.
+- **Source** : direction de la sécurité sociale. Calcul effectué, sur la base du SMIC horaire au 1 er juillet 2007 (8,44 euros) pour une entreprise qui subirait le relèvement de la majoration salariale des quatre premières heures supplémentaires et bénéficierait de la majoration de la déduction forfaitaire.
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: - 45 - -->
 
-<!-- tableau id=p045-t136 pages=45 unite="(en euros)" -->
-Impact mensuel pour une entreprise de moins de 20 salariés, pour 55 heures supplémentaires effectuées au cours de l'année
+<!-- tableau id=p045-t136 pages=45 -->
+- **Titre** : Impact mensuel pour une entreprise de moins de 20 salariés, pour 55 heures supplémentaires effectuées au cours de l'année
+- **Unité** : (en euros)
 
 | Salaire en nombre de SMIC | Mesure proposée › Majoration Fillon LFI 2007 | Mesure proposée › Neutralisation de la majoration des HS dans le calcul de la réduction Fillon | Mesure proposée › Déduction forfaitaire de charges sociales patronales | Mesure proposée › Relèvement de la majoration salariale | Mesure proposée › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1106,12 +1108,13 @@ Impact mensuel pour une entreprise de moins de 20 salariés, pour 55 heures supp
 | 1,5 | 3,4 | 2,9 | 7,6 | -14 | -0,1 |
 | 1,6 | 0 | 0 | 7,6 | -14,9 | -7,3 |
 | 1,7 | 0 | 0 | 7,6 | -15,8 | -8,2 |
+
+- **Source** : direction de la sécurité sociale. Calcul effectué, sur la base du SMIC horaire au 1 er juillet 2007 (8,44 euros) pour une entreprise qui subirait le relèvement de la majoration salariale des quatre premières heures supplémentaires et bénéficierait de la majoration de la déduction forfaitaire.
 <!-- /tableau -->
 
-Source : direction de la sécurité sociale. Calcul effectué, sur la base du SMIC horaire au 1 er juillet 2007 (8,44 euros) pour une entreprise qui subirait le relèvement de la majoration salariale des quatre premières heures supplémentaires et bénéficierait de la majoration de la déduction forfaitaire.
-
-<!-- tableau id=p045-t419 pages=45 unite="(en euros)" -->
-Impact mensuel pour une entreprise de plus de 20 salariés, pour 188 heures supplémentaires effectuées au cours de l'année
+<!-- tableau id=p045-t419 pages=45 -->
+- **Titre** : Impact mensuel pour une entreprise de plus de 20 salariés, pour 188 heures supplémentaires effectuées au cours de l'année
+- **Unité** : (en euros)
 
 | Salaire en nombre de SMIC | Mesure proposée › Majoration Fillon LFI 2007 | Mesure proposée › Neutralisation de la majoration des HS dans le calcul de la réduction Fillon | Mesure proposée › Déduction forfaitaire de charges sociales patronales | Mesure proposée › Relèvement de la majoration salariale | Mesure proposée › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1123,15 +1126,16 @@ Impact mensuel pour une entreprise de plus de 20 salariés, pour 188 heures supp
 | 1,5 | 0 | 22,5 | 7,8 | 0 | 30,3 |
 | 1,6 | 0 | 0 | 7,8 | 0 | 7,8 |
 | 1,7 | 0 | 0 | 7,8 | 0 | 7,8 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale. Calcul effectué, sur la base du SMIC horaire au 1 er juillet 2007 (8,44 euros).
+- **Source** : direction de la sécurité sociale. Calcul effectué, sur la base du SMIC horaire au 1 er juillet 2007 (8,44 euros).
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: - 46 - -->
 
-<!-- tableau id=p046-t146 pages=46 unite="(en euros)" -->
-Impact mensuel pour une entreprise de plus de 20 salariés, pour 55 heures supplémentaires effectuées au cours de l'année
+<!-- tableau id=p046-t146 pages=46 -->
+- **Titre** : Impact mensuel pour une entreprise de plus de 20 salariés, pour 55 heures supplémentaires effectuées au cours de l'année
+- **Unité** : (en euros)
 
 | Salaire en nombre de SMIC | Mesure proposée › Majoration Fillon LFI 2007 | Mesure proposée › Neutralisation de la majoration des HS dans le calcul de la réduction Fillon | Mesure proposée › Déduction forfaitaire de charges sociales patronales | Mesure proposée › Relèvement de la majoration salariale | Mesure proposée › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1143,9 +1147,9 @@ Impact mensuel pour une entreprise de plus de 20 salariés, pour 55 heures suppl
 | 1,5 | 0 | 7,3 | 2,5 | 0 | 9,8 |
 | 1,6 | 0 | 0 | 2,5 | 0 | 2,5 |
 | 1,7 | 0 | 0 | 2,5 | 0 | 2,5 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale. Calcul effectué, sur la base du SMIC horaire au 1 er juillet 2007 (8,44 euros).
+- **Source** : direction de la sécurité sociale. Calcul effectué, sur la base du SMIC horaire au 1 er juillet 2007 (8,44 euros).
+<!-- /tableau -->
 
 C. UN COÛT ÉLEVÉ POUR LES FINANCES PUBLIQUES
 
@@ -1487,7 +1491,7 @@ Ce système de déduction des intérêts d’emprunts est aussi un des régimes 
 <!-- entete-page: - 61 - -->
 
 <!-- tableau id=p061-t147 pages=61 -->
-Systèmes d’aides fiscales à l’accession  à la propriété
+- **Titre** : Systèmes d’aides fiscales à l’accession  à la propriété
 
 |  |  |
 | --- | --- |
@@ -1499,9 +1503,9 @@ Systèmes d’aides fiscales à l’accession  à la propriété
 | › Italie | Réduction d'impôt égale à 19 % d'un emprunt plafonné à 3 615 euros (soit 687 euros en cas d’acquisition). En cas de construction, la réduction d'impôt est limitée à 19 % de 2 582 euros (490 euros). |
 | › Pays-Bas | Déduction des intérêts d'emprunt des revenus fonciers fictifs imposables (de 0,3 % à 0,8 % de la valeur de marché de la résidence principale. Montant des revenus fonciers fictifs limité à 8 000 euros). |
 | › Royaume-Uni | Non. |
-<!-- /tableau -->
 
-Source : ministère du logement et de la ville (DGHUC)
+- **Source** : ministère du logement et de la ville (DGHUC)
+<!-- /tableau -->
 
 ## II. LE DISPOSITIF PROPOSÉ
 
@@ -1577,16 +1581,17 @@ En outre, le crédit d’impôt est doublement plafonné :
 
 Le plafond du crédit d’impôt au titre d’une année d’imposition s’établirait donc comme suit :
 
-<!-- tableau id=p065-t241 pages=65 unite="(en euros)" -->
-Plafond du crédit d’impôt
+<!-- tableau id=p065-t241 pages=65 -->
+- **Titre** : Plafond du crédit d’impôt
+- **Unité** : (en euros)
 
 |  | Personne célibataire, veuve ou divorcée | Couple soumis à imposition commune | Couple soumis à imposition commune avec une personne à charge | Couple soumis à imposition commune avec deux personnes à charge |
 | --- | --- | --- | --- | --- |
 | Plafond des intérêts | 3.750 | 7.500 | 8.000 | 8.500 |
 | Plafond du crédit d’impôt | 750 | 1.500 | 1.600 | 1.700 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’emploi
+- **Source** : ministère de l’économie, des finances et de l’emploi
+<!-- /tableau -->
 
 Le VII du nouvel article 200 quaterdecies applique à ce nouveau crédit d’impôt les règles d’imputation classiques en la matière et, surtout, précise que « s’il excède l’impôt dû, l’excédent est restitué ». Cette précision constitue un progrès certain par rapport au système de la réduction d’impôt qui était en vigueur avant 1997, et qui excluait les ménages les plus modestes de son bénéfice.
 
@@ -1730,17 +1735,18 @@ Il serait également souhaitable de confirmer que le nouveau dispositif ne sera 
 
 Plus fondamentalement, compte tenu du coût budgétaire global que représenteront, en année pleine, les deux mesures principales d’aides fiscales à l’accession à la propriété, dans leur définition actuelle, la question se posera nécessairement d’un choix entre le maintien de la déduction des intérêts d’emprunt et celui du prêt à taux zéro.
 
-<!-- tableau id=p069-t516 pages=69 unite="(en millions d’euros)" -->
-Coût budgétaire comparé du PTZ et de la déduction des intérêts d’emprunt
+<!-- tableau id=p069-t516 pages=69 -->
+- **Titre** : Coût budgétaire comparé du PTZ et de la déduction des intérêts d’emprunt
+- **Unité** : (en millions d’euros)
 
 |  | 2008 | « En rythme de croisière » |
 | --- | --- | --- |
 | PTZ | 770 | 1.400 |
 | Déduction des intérêts d’emprunt | 1.890 | 3.730 |
 | Total | 2.660 | 5.130 |
-<!-- /tableau -->
 
-Sources : projet annuel de performances « Ville et logement » annexé au projet de loi de finances 2007, ministère de l’économie, des finances et de l'emploi.
+- **Source** : projet annuel de performances « Ville et logement » annexé au projet de loi de finances 2007, ministère de l’économie, des finances et de l'emploi.
+<!-- /tableau -->
 
 Au minimum, un recentrage de chacune des aides devra être réalisé, au vu d’une évaluation de leur impact social et de leur efficacité économique. Il devra notamment trancher la question des publics bénéficiaires de l’aide fiscale à l’accession et celle de l’objectif visé – faciliter l’acte d’acquisition ou en compenser partiellement la charge en termes de pouvoir d’achat.
 
@@ -1752,14 +1758,14 @@ Au minimum, un recentrage de chacune des aides devra être réalisé, au vu d’
 Actuellement, les deux systèmes ont une logique économique et sociale qui diverge sensiblement et se manifeste par des caractéristiques différentes s’agissant notamment des publics visés et des conditions d’application. On pourrait ainsi considérer que le PTZ est une aide à l’accession alors que la déduction des intérêts d’emprunt serait une aide aux accédants.
 
 <!-- tableau id=p070-t285 pages=70 -->
-Caractéristiques comparées du PTZ et de la déduction des intérêts d’emprunt
+- **Titre** : Caractéristiques comparées du PTZ et de la déduction des intérêts d’emprunt
 
 | Bénéficiaires › Conditions de ressources | PTZ › Primo accédants › Oui | Déduction des intérêts d’emprunt › Accédants depuis moins de 6 ans › Non |
 | --- | --- | --- |
 | Nombre annuel de nouveaux bénéficiaires | 236.000 | 714.000 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 La réponse apportée par le gouvernement à ces interrogations consiste aujourd’hui à confirmer la possibilité de cumuler les deux avantages. Pour votre rapporteur général, cette réponse ne peut être que temporaire.
 
@@ -1849,7 +1855,7 @@ Entre 1959 et 1998, le taux moyen d'imposition a été multiplié par 14,3 pour 
 Certes, en apparence, le nombre de successions imposées apparaît faible, comme le montre le tableau ci-joint : le pourcentage de déclarations imposables rapportés au nombre de décès chaque année est de 27 %.
 
 <!-- tableau id=p075-t594 pages=75 -->
-Répartition des successions ouvertes en 2005
+- **Titre** : Répartition des successions ouvertes en 2005
 
 |  |  |
 | --- | --- |
@@ -1859,17 +1865,18 @@ Répartition des successions ouvertes en 2005
 | › Nombre de déclarations imposables | 144.719 |
 | ›› % de déclarations imposables/déclarations | 41 % |
 | › déposées % de déclarations imposables /décès | 27 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’emploi/commission des finances
+- **Source** : ministère de l’économie, des finances et de l’emploi/commission des finances
+<!-- /tableau -->
 
 Ces 27 % de successions imposables sont néanmoins taxées lourdement, selon le barème et les abattements présentés ci-après. Ceci explique que les droits de successions soient douloureusement perçus par les familles, qui assimilent fréquemment ces droits à un impôt sur la mort.
 
 <!-- p. 76 -->
 <!-- entete-page: - 76 - -->
 
-<!-- tableau id=p076-t135 pages=76 unite="(en %)" -->
-Tarif applicable aux droits de mutation  à titre gratuit
+<!-- tableau id=p076-t135 pages=76 -->
+- **Titre** : Tarif applicable aux droits de mutation  à titre gratuit
+- **Unité** : (en %)
 
 |  | Ligne directe | Entre époux | Entre frères et soeurs | Entre partenaires d’un PACS | Parents jusqu’au 4e degré | Parents au-delà du 4e degré et personnes non-parentes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1882,12 +1889,13 @@ Tarif applicable aux droits de mutation  à titre gratuit
 | ›› Entre 520.000 et 850.000 euros | 30 % | 30 % |  |  |  |  |
 | ›› Entre 850.000 et 1.700.000 euros | 35 % | 35 % |  |  |  |  |
 | › Au-delà de 1.700.000 euros | 40 % | 40 % |  |  |  |  |
+
+- **Source** : articles 777 et 777 bis du code général des impôts
 <!-- /tableau -->
 
-Source : articles 777 et 777 bis du code général des impôts
-
-<!-- tableau id=p076-t381 pages=76 unite="(en euros)" -->
-Les abattements sur les donations et les successions
+<!-- tableau id=p076-t381 pages=76 -->
+- **Titre** : Les abattements sur les donations et les successions
+- **Unité** : (en euros)
 
 |  |  |
 | --- | --- |
@@ -1913,7 +1921,7 @@ Comme le souligne votre rapporteur général dans son rapport d’information pr
 Répartition des droits de succession par tranche d’imposition en fonction du lien de parenté en 2006
 
 <!-- tableau id=p077-t170 pages=77 -->
-(montant des droits en millions d’euros)
+- **Titre** : (montant des droits en millions d’euros)
 
 |  | Taux | Conjoint | Ligne directe | Parents jusqu'au 4ème degré | Parents au - delà du 4ème degré et non - parents | Frères et sœurs | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1941,9 +1949,9 @@ Répartition des droits de succession par tranche d’imposition en fonction du 
 |  | 50 | - | - | - | 110 | - | 110 |
 |  | 55 | - | - | 51.384 | - | - | 51.384 |
 |  | 60 | - | - | - | 21.063 | - | 21.063 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’emploi
+- **Source** : ministère de l’économie, des finances et de l’emploi
+<!-- /tableau -->
 
 Les allègements récents ont concerné pour l’essentiel les successions en ligne directe et les droits de succession au conjoint survivant. Ainsi, pour 7,4 milliards d’euros de droits de succession acquittés en 2006, 55,7 % concernent les frères et sœurs (25,7 % du total), les héritiers en ligne collatérale jusqu’au 4e degré (15 % du total) et  les parents au-delà du 4e degré et à des non-parents (15 % du total). Ces héritiers sont lourdement taxés. Les 51.384 héritiers parents jusqu’au 4e degré sont ainsi taxés au taux de 55 %, pour un montant moyen de droits payés de 21.700 euros. Les 21.063 héritiers, parents au-delà du 4e degré ou non-parents, sont taxés à hauteur de 60 %, pour un montant moyen de 52.700 euros. Les frères et sœurs sont, eux, taxées au-delà de 40 % : ces successions, au nombre de 110.268, supportent une cotisation moyenne de 17.160 euros.
 
@@ -1966,16 +1974,16 @@ Pour inciter les Français à transmettre leur patrimoine le plus tôt possible,
 <!-- entete-page: - 79 - -->
 
 <!-- tableau id=p079-t138 pages=79 -->
-Abattements applicables aux donations  en fonction de l’âge du donateur
+- **Titre** : Abattements applicables aux donations  en fonction de l’âge du donateur
 
 | Age du donateur | Donations en pleine-propriété | Donations en nue-propriété ou avec réserve du droit d’usage et d’habitation | Donations en usufruit |
 | --- | --- | --- | --- |
 | Moins de 70 ans | 50 % | 35 % | 50 % |
 | › Plus de 70 ans et moins de 80 ans | 30 % | 10 % | 30 % |
 | › A partir de 80 ans | 0 % | 0 % | 0 % |
-<!-- /tableau -->
 
-Source : article 790 du code général des impôts
+- **Source** : article 790 du code général des impôts
+<!-- /tableau -->
 
 Des mesures temporaires d’exonération de droits ont été mis en œuvre, jusqu’au 31 décembre 2005, à hauteur de 50 %, pour accélérer les dons. En outre a été mise en œuvre une mesure d’exonération des dons en numéraire, sous un plafond de 20.000 euros, puis 30.000 euros par donation. L'article 1er de la loi n° 2004-804 du 9 août 2004 relative au soutien à la consommation et à l'investissement avait ainsi prévu une franchise temporaire de droits, dans la limite de 20.000 euros, pour les dons familiaux en sommes d'argent jusqu'au 31 mai 2005. Les formalités liées à ces dons exceptionnels se sont voulues très simples, un imprimé d'une page ayant été mis à la disposition des donateurs intéressés.
 
@@ -1993,7 +2001,7 @@ Les droits et les contribuables concernés se concentrent dans le barème en lig
 Répartition des droits de donation par tranche d’imposition en fonction du lien de parenté en 2006
 
 <!-- tableau id=p080-t156 pages=80 -->
-(montant des droits en milliers d’euros)
+- **Titre** : (montant des droits en milliers d’euros)
 
 | Droits bruts | Taux | Conjoint | Ligne directe | Parents jusqu'au 4ème degré | Parents au - delà du 4ème degré et non - parents | Frères et sœurs | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2020,9 +2028,9 @@ Répartition des droits de donation par tranche d’imposition en fonction du li
 |  | 50 | - | - | - | 9 | - | 9 |
 |  | 55 | - | - | 1.166 | - | - | 1.166 |
 |  | 60 | - | - | - | 3.737 | - | 3.737 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’emploi
+- **Source** : ministère de l’économie, des finances et de l’emploi
+<!-- /tableau -->
 
 C. L’ABSENCE DE RÉFORME DU BARÈME
 
@@ -2038,7 +2046,7 @@ Cette réforme aurait représenté, selon les estimations fournies par la direct
 Récapitulation du tarif proposé par votre commission des finances
 
 <!-- tableau id=p081-t228 pages=81 -->
-pour les droits de mutation à titre gratuit
+- **Titre** : pour les droits de mutation à titre gratuit
 
 | Fractions de part nette taxable | Taux |
 | --- | --- |
@@ -2063,9 +2071,9 @@ pour les droits de mutation à titre gratuit
 | Non-parents |  |
 | › N’excédant pas 10.000 euros | 0 % |
 | › Au-delà de 10.000 euros | 50 % |
-<!-- /tableau -->
 
-Source : rapport d’information précité n° 65 (2002-2003)
+- **Source** : rapport d’information précité n° 65 (2002-2003)
+<!-- /tableau -->
 
 Les gouvernements de la précédente législature n’ont pas suivi votre rapporteur général dans cette voie, apportant certes des aménagements notables, à commencer par l’introduction d’un abattement global sur les successions de 50.000 euros qui a permis l’exonération toute succession en ligne directe à concurrence de 100.000 euros (grâce à la prise en compte en plus de l’abattement globale, de l’abattement de 50.000 euros par enfant), sans procéder à une réforme d’ampleur du barème des droits de mutation à titre gratuit.
 
@@ -2543,7 +2551,7 @@ Au final, le tableau suivant récapitule le mode de prise en compte des revenus 
 <!-- entete-page: - 104 - -->
 
 <!-- tableau id=p104-t126 pages=104 -->
-REVENU À PRENDRE EN COMPTE POUR LA DÉTERMINATION DU DROIT À RESTITUTION (4 de l’article 1649-0 A)
+- **Titre** : REVENU À PRENDRE EN COMPTE POUR LA DÉTERMINATION DU DROIT À RESTITUTION (4 de l’article 1649-0 A)
 
 |  |
 | --- |
@@ -2568,7 +2576,7 @@ Sous réserve des exceptions mentionnées supra, les revenus français ou étran
 <!-- entete-page: - 106 - -->
 
 <!-- tableau id=p106-t117 pages=106 -->
-ÉLÉMENTS VENANT EN DIMINUTION DU REVENU À PRENDRE EN COMPTE POUR LA DÉTERMINATION DU DROIT À RESTITUTION
+- **Titre** : ÉLÉMENTS VENANT EN DIMINUTION DU REVENU À PRENDRE EN COMPTE POUR LA DÉTERMINATION DU DROIT À RESTITUTION
 
 |  |
 | --- |
@@ -2654,7 +2662,7 @@ b) Pourquoi laisser subsister le plafonnement et le plafonnement du plafonnement
 Le nombre de redevables plafonnés ne cesse de croître puisqu’il est passé de 2.804 en 1997 à 6.300 en 2006. 2.360 redevables faisaient l’objet en 2006 d’une limitation de leur plafonnement.
 
 <!-- tableau id=p110-t240 pages=110 -->
-Les redevables plafonnés et « plafonnés plafonnés » au sein de chaque tranche du barème de l’ISF en 2006
+- **Titre** : Les redevables plafonnés et « plafonnés plafonnés » au sein de chaque tranche du barème de l’ISF en 2006
 
 | Tranche de barème (en euros) | Nombre de redevables plafonnés | Nombre de redevables plafonnés plafonnés |
 | --- | --- | --- |
@@ -2664,9 +2672,9 @@ Les redevables plafonnés et « plafonnés plafonnés » au sein de chaque tranc
 | De 3.730.000 à 7.140.000 | 1.416 | 636 |
 | De 7.140.000 à 15.530.000 | 1.394 | 673 |
 | Supérieur à 15.530.000 | 927 | 636 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’emploi
+- **Source** : ministère de l’économie, des finances et de l’emploi
+<!-- /tableau -->
 
 Il peut paraître inopportun de conserver un dispositif de plafonnement à 85 % pour l’ISF, en sachant que le périmètre des impositions qui viennent au numérateur ne prend pas en compte les impositions locales, mais inclut les impositions sociales, alors que le bouclier fiscal retient lui un autre taux, un autre mode de calcul du revenu et des impositions différentes.
 
@@ -2795,15 +2803,15 @@ Les mesures correctrices prises sous la précédente législature ont eu un effe
 Les engagements collectifs de conservation connaissent néanmoins désormais un succès certain. S’agissant des engagements collectifs de conservation, la loi de finances pour 2006 a augmenté le taux d’exonération de 50 % à 75 %. Par ailleurs, les conseils en patrimoine, ainsi d’ailleurs que les entreprises concernées, ont pu convaincre les redevables à l’ISF de l’intérêt des engagements collectifs de conservation, éventuellement liés à des pactes d’actionnaires. Le nombre d’engagements collectifs de conservation est désormais de 7.400, portant sur 6,4 milliards d’euros de bases.
 
 <!-- tableau id=p114-t578 pages=114 -->
-Les engagements collectifs de conservation : évolution 2004/2005
+- **Titre** : Les engagements collectifs de conservation : évolution 2004/2005
 
 |  | 2004 | 2005 |
 | --- | --- | --- |
 | Nombre | 5.281 | 7.400 |
 | › Montants avant abattement (en millions d’euros) | 4.689 | 6.472 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’emploi/Sénat
+- **Source** : ministère de l’économie, des finances et de l’emploi/Sénat
+<!-- /tableau -->
 
 Tout laisse cependant à penser que ces mesures auront été nécessaires, mais non suffisantes, en faisant abstraction du « bouclier fiscal » qui vient tout juste d’entrer en application, et qui pourrait avoir un effet sensible sur la situation des contribuables si son taux était adapté. Le renforcement du « bouclier fiscal », et la nécessité d’en développer le caractère incitatif, se mesure au nombre de redevables ayant déposé une demande de restitution auprès de l’administration fiscale par rapport au nombre de redevables potentiels.
 
@@ -2824,7 +2832,7 @@ Le présent article constitue une réponse encore perfectible aux difficultés d
 Redevables concernés par la version du bouclier fiscal introduite en loi de finances initiale pour 2006
 
 <!-- tableau id=p116-t142 pages=116 -->
-(nombre de redevables et millions d’euros)
+- **Titre** : (nombre de redevables et millions d’euros)
 
 | Déciles de revenu fiscal de référence | + | Patrimoine <720.000 | Patrimoine <1.160.000 | Patrimoine <2.300.000 | Patrimoine <3.600.000 | Patrimoine <6.900.000 | Patrimoine <15.000.000 | Patrimoine >15.000.000 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2850,9 +2858,9 @@ Redevables concernés par la version du bouclier fiscal introduite en loi de fin
 |  | Impact budgétaire | 14,62 | 3,50 | 1,49 | 1,20 | 32,63 | 68,23 | 160,58 | 282,25 |
 | Total des redevables concernés |  | 77.077 | 2.741 | 4.144 | 2.688 | 3.887 | 1.923 | 909 | 93.371 |
 | Impact budgétaire total |  | 51 | 8 | 15 | 16 | 55 | 80 | 176 | 401 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’emploi
+- **Source** : ministère de l’économie, des finances et de l’emploi
+<!-- /tableau -->
 
 <!-- p. 117 -->
 <!-- entete-page: - 117 - -->
@@ -2915,7 +2923,7 @@ Le nombre de bénéficiaires potentiels du bouclier fiscal pour 2008 serait de l
 Les bénéficiaires du bouclier fiscal selon les nouvelles règles du présent article
 
 <!-- tableau id=p120-t160 pages=120 -->
-(coût en millions d’euros)
+- **Titre** : (coût en millions d’euros)
 
 | Déciles de RFR (tranches sup.) |  | Patrimoine < 750 000 | Patrimoine < 1 200 000 | Patrimoine < 2 380 000 | Patrimoine <3 730 000 | Patrimoine < 7 140 000 | Patrimoine < 15 530 000 | Patrimoine > 15 530 000 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3091,8 +3099,9 @@ Evolution du patrimoine immobilier des redevables à l’ISF entre 1998 et 2006
 
 La résidence principale constitue une part importante du patrimoine net imposable pour les premières tranches. Elle représente pour la première tranche 26,2 % de l’assiette imposable après prise en compte de l’abattement de 20 %.
 
-<!-- tableau id=p128-t558 pages=128 unite="(en %)" -->
-Part de la résidence principale dans le patrimoine net taxable à l’ISF en 2006
+<!-- tableau id=p128-t558 pages=128 -->
+- **Titre** : Part de la résidence principale dans le patrimoine net taxable à l’ISF en 2006
+- **Unité** : (en %)
 
 |  | Part de la résidence principale dans le patrimoine net imposable |
 | --- | --- |
@@ -3102,9 +3111,9 @@ Part de la résidence principale dans le patrimoine net taxable à l’ISF en 20
 | ›› De 3.730.000 à 7.140.000 | 9,2% |
 | ›› De 7.140.000 à 15.530.000 | 6,3% |
 | › Supérieur à 15.530.000 | 2,7% |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de l’emploi
+- **Source** : ministère de l’économie, des finances et de l’emploi
+<!-- /tableau -->
 
 L’importance de la résidence principale est moindre dans le dernier décile. Pour les patrimoines imposables supérieurs à 15,53 millions d’euros, la part de la résidence principale dans l’assiette de l’impôt est seulement de 2,7 %.
 
@@ -3344,7 +3353,7 @@ Evolution du nombre de redevables à l’ISF
 456.856
 
 <!-- tableau id=p141-t155 pages=141 -->
-394.518
+- **Titre** : 394.518
 
 |  |  |
 | --- | --- |
@@ -4119,8 +4128,9 @@ Parallèlement, le montant moyen des « parachutes dorés » a subi une rapide i
 
 Les indemnités de départ sont aujourd’hui devenues une composante usuelle de la part variable de la rémunération des dirigeants de grandes sociétés, et représentent une proportion considérable des émoluments de base de ces derniers. Selon les résultats d’une étude menée par le cabinet Hay Group, en France, en 2006, ces indemnités atteignaient en moyenne deux années de la rémunération de référence1.
 
-<!-- tableau id=p177-t447 pages=177 unite="(en % de la rémunération de référence)" -->
-Montant des indemnités de départ des mandataires sociaux en 2006
+<!-- tableau id=p177-t447 pages=177 -->
+- **Titre** : Montant des indemnités de départ des mandataires sociaux en 2006
+- **Unité** : (en % de la rémunération de référence)
 
 | Pays | Indemnités de départ des dirigeants |
 | --- | --- |
@@ -4129,9 +4139,9 @@ Montant des indemnités de départ des mandataires sociaux en 2006
 | › France | 200 % de la rémunération en espèces |
 | › Pays-Bas | 100 % à 200 % du salaire de base |
 | › Royaume-Uni | 100 % de la rémunération en espèces |
-<!-- /tableau -->
 
-Source : Hay Group, publication par La Tribune
+- **Source** : Hay Group, publication par La Tribune
+<!-- /tableau -->
 
 Il convient ici d’indiquer que les dirigeants des sociétés de l’indice CAC 40, en 2005, ont reçu en moyenne une rémunération de 2,2 millions d’euros (hors « stock-options » ; 4,85 millions d’euros options comprises2).
 
@@ -4279,7 +4289,7 @@ Le système des minima sociaux a fait l’objet d’une analyse détaillée de l
 - enfin, l’allocation équivalent retraite (AER), qui bénéficie aux chômeurs de moins de 60 ans totalisant déjà 160 trimestres de cotisation à l’assurance vieillesse.
 
 <!-- tableau id=p186-t356 pages=186 -->
-(en euros) Montants mensuels des différents minima sociaux au 1er janvier 2007
+- **Titre** : (en euros) Montants mensuels des différents minima sociaux au 1er janvier 2007
 
 |  | Pour une personne seule... › célibataire | Pour une personne seule... › avec un ou plusieurs enfants | Pour un couple... › sans enfants | Pour un couple... › avec un ou plusieurs enfants |
 | --- | --- | --- | --- | --- |
@@ -4295,9 +4305,9 @@ Le système des minima sociaux a fait l’objet d’une analyse détaillée de l
 | › Allocation aux adultes handicapés (AAH) | 621,27 | Idem | Idem | Idem |
 | › Allocation supplémentaire vieillesse | 365,97 | - | 603,9 | Idem |
 | › Allocation équivalent retraite (AER) | 939,6 | Idem | Idem | Idem |
-<!-- /tableau -->
 
-Note: la mensualisation des montants journaliers fixés pour certaines prestations s'est effectuée sur la base de 30 jours. Source: commission des finances du Sénat d'après les données du mémo social 2007 (Liaisons sociales quotiden, hors-série, mars 2007) et de l'assurance vieillesse
+- **Note** : la mensualisation des montants journaliers fixés pour certaines prestations s'est effectuée sur la base de 30 jours. Source: commission des finances du Sénat d'après les données du mémo social 2007 (Liaisons sociales quotiden, hors-série, mars 2007) et de l'assurance vieillesse
+<!-- /tableau -->
 
 Comme le relevait notre ancienne collègue Valérie Létard, dans son rapport précité,  « l’existence de neuf minima sociaux différents témoigne d’une approche de la pauvreté par catégorie de population, chacune bénéficiant finalement d’un statut sur mesure. Une autre attitude aurait pu consister à ne s’attacher qu'aux besoins de l’intéressé, quel que soit son statut, pour définir un revenu minimum universel, éventuellement modulé en fonction de besoins spécifiques. La comparaison avec les systèmes de minima sociaux de nos voisins européens est, à cet égard, édifiante, puisqu’elle met en lumière une spécificité française dans cette approche par statut qui se traduit par un nombre de dispositifs de minima sociaux nettement plus important qu’ailleurs ».
 
@@ -4307,7 +4317,7 @@ Comme le relevait notre ancienne collègue Valérie Létard, dans son rapport pr
 On dénombrait, en 2005, plus de 3,5 millions d’allocataires de minima sociaux, comme le montre le tableau qui suit :
 
 <!-- tableau id=p187-t204 pages=187 -->
-Les allocataires de minima sociaux en 2005 (France entière)
+- **Titre** : Les allocataires de minima sociaux en 2005 (France entière)
 
 | Minimum social | Nombre de bénéficiaires | Variation 2005/2004 (en %) |
 | --- | --- | --- |
@@ -4322,9 +4332,9 @@ Les allocataires de minima sociaux en 2005 (France entière)
 | Allocation veuvage | 7 000 | - 38,6 % |
 | Revenu de solidarité (en outre-mer uniquement) | 10 000 | \+ 9,9 % |
 | Total | 3 514 600 | \+ 2,6 % |
-<!-- /tableau -->
 
-Source : « Les allocataires de minima sociaux en 2005 », DREES, Etudes et  résultats n° 539, novembre 2006
+- **Source** : « Les allocataires de minima sociaux en 2005 », DREES, Etudes et résultats n° 539, novembre 2006
+<!-- /tableau -->
 
 ## 2. Des droits connexes qui revêtent une importance essentielle
 
@@ -4553,7 +4563,7 @@ Les dépenses actuelles de RMI et d’API
 La dépense liée à l’API s’est élevée à 1,05 milliard d’euros en 2006, supérieure aux crédits inscrits en loi de finances pour 20061, pour un total d’environ 212.000 bénéficiaires.
 
 <!-- tableau id=p196-t313 pages=196 -->
-Principales caractéristiques de l'API
+- **Titre** : Principales caractéristiques de l'API
 
 | Déterminants de dépenses | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- |
@@ -4561,9 +4571,9 @@ Principales caractéristiques de l'API
 | Montant moyen mensuel de l'allocation | 375 € | 389 € | 397 € | 411 € |
 | API courte | 20 % des allocataires |  | 19,1% | 17,8% |
 | API longue | 80 % des allocataires |  | 80,9% | 82,2% |
-<!-- /tableau -->
 
-Source: rapport annuel de performances "Solidarité et intégration" annexé au projet de loi de règlement pour 2006 La dépense liée au RMI s’élève, en 2006, à 6 milliards d’euros environ pour l’ensemble des départements. D’après les dernières statistiques du ministère de la santé, on dénombrait 1,21 million de foyers percevant une allocation de RMI au 31 mars 2007.
+- **Source** : rapport annuel de performances "Solidarité et intégration" annexé au projet de loi de règlement pour 2006 La dépense liée au RMI s’élève, en 2006, à 6 milliards d’euros environ pour l’ensemble des départements. D’après les dernières statistiques du ministère de la santé, on dénombrait 1,21 million de foyers percevant une allocation de RMI au 31 mars 2007.
+<!-- /tableau -->
 
 Il convient de noter que le nombre d’allocataires du RMI est en baisse (- 3,9 % entre mars 2006 et 2007), la moitié de cette diminution étant liée à la modification du dispositif d’intéressement à la reprise d’activité2 intervenue dans le cadre de la loi n° 2006-339 du 23 mars 2006 relative au retour à l’emploi et sur les droits et les devoirs de bénéficiaires de minima sociaux.
 
@@ -4747,16 +4757,16 @@ Par ailleurs, treize autres départements ont pris une délibération avant le 3
 Départements candidats à l’expérimentation issue de l’article 142
 
 <!-- tableau id=p205-t477 pages=205 -->
-de  la  loi de finances pour 2007
+- **Titre** : de  la  loi de finances pour 2007
 
 | Expérimentation envisagée | Départements |
 | --- | --- |
 | Intéressement | Loir-et-Cher, Oise, Nord, Côtes-d’Armor |
 | › Contrats aidés | Côte-d’Or, Bouches-du-Rhône |
 | › Intéressement et contrats aidés | Marne, Eure, Charente, Val d’Oise, Vienne, Haute-Saône, Loire-Atlantique, Hérault, Meurthe-et-Moselle, Ille-et-Vilaine, Aisne |
-<!-- /tableau -->
 
-Source : Haut commissariat aux solidarités actives contre la pauvreté
+- **Source** : Haut commissariat aux solidarités actives contre la pauvreté
+<!-- /tableau -->
 
 La formule de l’expérimentation a donc suscité une vraie mobilisation de la part des départements, qui y ont vu l’occasion de mettre en œuvre une politique plus ambitieuse en matière d’insertion.
 
@@ -5845,7 +5855,7 @@ Le bénéfice des présentes dispositions ne peut être cumulé avec celui d’u
 V ter (nouveau).– Le sixième alinéa de l’article L. 981-6 du code du
 
 <!-- tableau id=p264-t376 pages=264 -->
-Alinéa sans modification.
+- **Titre** : Alinéa sans modification.
 
 |  |
 | --- |

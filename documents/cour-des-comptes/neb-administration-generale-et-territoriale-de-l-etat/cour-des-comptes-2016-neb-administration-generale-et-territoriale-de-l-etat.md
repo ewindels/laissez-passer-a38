@@ -225,10 +225,8 @@ Dans ce contexte, la seule méthode d’anticipation possible, d’ailleurs appl
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Évolution des dépenses de contentieux
-
 <!-- tableau id=p014-t211 pages=14 -->
-Évolution des dépenses de contentieux
+- **Titre** : Évolution des dépenses de contentieux
 
 | M€ | LFI | Réalisation | Part des crédits ouverts en LFI dans le réalisé |
 | --- | --- | --- | --- |
@@ -240,9 +238,9 @@ Dans ce contexte, la seule méthode d’anticipation possible, d’ailleurs appl
 | 2015 | 63,3 | 97,9 | 64,66 % |
 | 2016 | 43,3 | 84,09 | 50,6 % |
 | 2017 | 55,00 | 115,3* | 47,7 %* |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de l’intérieur et LFI *Estimation ministère de l’intérieur
+- **Source** : Cour des comptes, d’après ministère de l’intérieur et LFI *Estimation ministère de l’intérieur
+<!-- /tableau -->
 
 Cette sous budgétisation chronique est préoccupante. Malgré le plan d’action mis en place, le maintien du niveau des dépenses de contentieux à un niveau supérieur aux crédits prévus en LFI pendant plusieurs années au moins est certain. Les hypothèses de budgétisation ne respectent donc pas le principe de sincérité budgétaire et engendrent chaque année des ouvertures de crédits en cours de gestion.
 
@@ -277,10 +275,8 @@ Le CBCM a donné son visa au document prévisionnel de gestion des emplois et de
 <!-- p. 17 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 17 -->
 
-### 1.2 La gestion des crédits
-
 <!-- tableau id=p017-t239 pages=17 -->
-1.2 La gestion des crédits
+- **Titre** : 1.2 La gestion des crédits
 
 | En M€ | Programme 216 › AE | Programme 216 › CP | Programme 232 › AE | Programme 232 › CP | Programme 307 › AE | Programme 307 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -437,24 +433,22 @@ La LFR a consenti au programme 216 une autorisation d’engagement de 228,6 M€
 ##### 1.3.1 Évolution de la dépense exécutée 2016/2015
 
 <!-- tableau id=p025-t426 pages=25 -->
-Évolution de la dépense 2015-2016
+- **Titre** : Évolution de la dépense 2015-2016
 
 | M€ | LFI 2015 | Crédits disponibles 2015 | Exéc. 2015 | LFI 2016 | Crédits disponibles 2016 | Exéc 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission AGTE | 2 898 | 3 009 | 2 788 | 2 549 | 2 752 | 2 700 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 Les crédits accordés à la mission en 2016 sont inférieurs à ceux de 2015 : -12 % en LFI, -8,5% en crédits disponibles. L’exécution budgétaire reflète cette tendance à la baisse mais dans des proportions moindres (-3,3 %), qui correspond à une consommation des crédits de 98,1 %, traduisant une nette augmentation par rapport à 2015 où seulement 92,65 % des crédits disponibles avaient été consommés.
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### 1.3.2 Comparaison LPFP- exécution 2016
-
 <!-- tableau id=p026-t219 pages=26 -->
-1.3.2 Comparaison LPFP- exécution 2016
+- **Titre** : 1.3.2 Comparaison LPFP- exécution 2016
 
 | En CP (M€) | P216 | P 232 | P307 | Total mission |
 | --- | --- | --- | --- | --- |
@@ -466,9 +460,9 @@ Les crédits accordés à la mission en 2016 sont inférieurs à ceux de 2015 : 
 | Contribution de la mission au CAS pensions (e) | 127,54 | 0,35 | 444,23 | 572,12 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 663,39 | 232,45 | 1 005,20 | 1 901,04 |
 | Ecart Exécution-LPFP (III=I-II) | -19,24 | -154,65 | 8,98 | - 164,91 |
-<!-- /tableau -->
 
-Source :  Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 La comparaison entre l’exécution 2016 et la LPFP 2016 montre une surconsommation de crédits de près de 165 M€. Cependant celle-ci est essentiellement expliquée par le programme 232-VPCA et les dépenses liées au report des élections régionales, initialement prévues en mars 2015, à décembre 2015, qui ont impliqué un report des crédits et des charges sur l’année 2016.
 
@@ -513,10 +507,8 @@ Le bon déploiement du PPNG est conditionné, ainsi que le démontrent des trava
 
 ##### 2.1.1 Le plafond d’emplois et le schéma d’emplois
 
-###### Évolution et exécution du plafond d’emplois 2014-2016 (en ETPT)
-
 <!-- tableau id=p029-t326 pages=29-30 -->
-Évolution et exécution du plafond d’emplois 2014-2016 (en ETPT)
+- **Titre** : Évolution et exécution du plafond d’emplois 2014-2016 (en ETPT)
 
 |  | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
@@ -586,10 +578,8 @@ Comme en 2015, une enveloppe consacrée au recrutement de contractuels infra-ann
 
 ##### 2.1.2 L’évolution de la masse salariale
 
-###### Evolution de la masse salariale
-
 <!-- tableau id=p032-t229 pages=32 -->
-Evolution de la masse salariale
+- **Titre** : Evolution de la masse salariale
 
 | en M € | P 216-CPPI | P 232-VPCA | P 307-AT | Total mission |
 | --- | --- | --- | --- | --- |
@@ -604,10 +594,8 @@ La masse salariale de la mission a été majorée de 0.4 % par l’évolution du
 
 ### 2.2 Les dépenses de fonctionnement
 
-###### Dépenses de fonctionnement de la mission par programme 2015-2016
-
 <!-- tableau id=p032-t427 pages=32 -->
-Dépenses de fonctionnement de la mission par programme 2015-2016
+- **Titre** : Dépenses de fonctionnement de la mission par programme 2015-2016
 
 | En M€ | LFI 2015 | LFI 2015 format 2016 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- |
@@ -615,9 +603,9 @@ Dépenses de fonctionnement de la mission par programme 2015-2016
 | Programme 232 | 295,9 | 2,5 | 2,6 | 134,9 |
 | Programme 307 | 141,56 | 140,6 | 135,10 | 159,49 |
 | Total Mission AGTE | 722,23 | 433,48 | 425,26 | 628,82 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 La LFI 2016 prévoit une diminution de 1,9 % des crédits de fonctionnement par rapport à la LFI 2015 au format 2016. Cette diminution pèse particulièrement sur le programme 307-AT (-4%), dans la continuité d’une évolution amorcée en 2013 pour ce programme.
 
@@ -648,10 +636,8 @@ En gestion 2016, les dépenses de fonctionnement ont été exécutées à hauteu
 
 ### 2.3 Les dépenses d’intervention
 
-###### Dépenses d’intervention de la mission 2016
-
 <!-- tableau id=p035-t247 pages=35 -->
-Dépenses d’intervention de la mission 2016
+- **Titre** : Dépenses d’intervention de la mission 2016
 
 | Catégorie | Liste | Montant 2016 (M€) |
 | --- | --- | --- |
@@ -667,9 +653,9 @@ Dépenses d’intervention de la mission 2016
 |  | Autres dépenses | 0,95 |
 | Redevance ANTS pour services rendus |  | 24,89 |
 | Total |  | 109,07 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses d’intervention de la mission exécutées se sont élevées en 2016 à 109,07 M€ en CP, et ont été effectuées en grande majorité par le programme 232 -VPCA  (83,94 M €). Il s’agit, pour 96 % d’entre elles, de dépenses de guichet constituées pour les trois quarts des subventions versées aux partis politiques et pour 19 % du remboursement aux communes des frais engagés pour la tenue des bureaux de vote.
 
@@ -728,10 +714,8 @@ Les ressources de l’ANTS sont exclusivement composées de ressources propres e
 
 Compte tenu du fait qu’ils participent tous les deux au processus de délivrance des titres sécurisés, le programme 307-AT et l’ANTS connaissent des flux financiers croisés. En l’absence de relance du projet de carte nationale d’identité électronique, le programme 307-AT continue de supporter les dépenses de production des CNI puis bénéficie d’un remboursement de l’ANTS aux termes d’une convention conclue entre le ministère de l’intérieur et l’ANTS. Les flux entre le programme 307-AT et et l’ANTS sont retracés ci-dessous :
 
-###### Flux financiers en le programme 307-AT et l’ANTS 2015-12016
-
 <!-- tableau id=p038-t582 pages=38 -->
-Flux financiers en le programme 307-AT et l’ANTS 2015-12016
+- **Titre** : Flux financiers en le programme 307-AT et l’ANTS 2015-12016
 
 | Montants versés par le programme 307 - AT à l’ANTS (M€) | Montants versés par le programme 307 - AT à l’ANTS (M€) | Montants versés par le programme 307 - AT à l’ANTS (M€) |
 | --- | --- | --- |
@@ -749,9 +733,9 @@ Flux financiers en le programme 307-AT et l’ANTS 2015-12016
 |  | Remboursement des dépenses supportées par le programme 307 pour produire et acheminer la carte nationale d’identité | 22.7 (AE/CP) |
 | 2016 | Participation aux dépenses supportées par l'administration territoriale pour la production des titres sécurisés | 3,1 (AE/CP) |
 |  | Remboursement des dépenses supportées par le programme 307 pour produire et acheminer la carte nationale d’identité | 16,9 (AE/CP) |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 ###### 2.5.2.2 Un plafond d’emplois et des effectifs en augmentation
 

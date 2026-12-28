@@ -411,16 +411,14 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 | Académie des technologies |  |  |  |  | 9 | 0 % |
 | Autres opérateurs ou catégories d’opérateurs |  |  |  |  | 402 174 | 100 % |
 | Total emplois sous plafond |  |  |  |  | 402 218 | 100 % |
-<!-- /tableau -->
 
-Sources : PAP 2025
+- **Source** : PAP 2025
+<!-- /tableau -->
 
 #### UNE DIVERSITE QUANT AU POIDS DES SUBVENTIONS DE L’ÉTAT
 
-#### Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 20 198 M€ en crédits de paiements dans le PLF 2025, soit 57 % des crédits de SCSP.
-
 <!-- tableau id=p016-t622 pages=16 -->
-Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 20 198 M€ en crédits de paiements dans le PLF 2025, soit 57 % des crédits de SCSP.
+- **Titre** : Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 20 198 M€ en crédits de paiements dans le PLF 2025, soit 57 % des crédits de SCSP.
 
 | SCSP en CP | LFI 2024 SCSP | PLF 2025 SCSP | Nbre d’opérateurs | Pourcentage du total de SCSP 2024 |
 | --- | --- | --- | --- | --- |
@@ -432,9 +430,9 @@ Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de S
 | Sous total des 5 opérateurs | 20 618 762 960 | 20 197 711 452 | 74 | 57 % |
 | Autres opérateurs | 15 070 258 927 | 15 182 892 007 | 360 | 43 % |
 | Total | 35 689 021 887 | 35 380 603 459 | 434 | 100 % |
-<!-- /tableau -->
 
-Sources : PAP 2025
+- **Source** : PAP 2025
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 17 -->
@@ -451,10 +449,8 @@ Sources : PAP 2025
 
 Source : PAP 2025 (somme des CP issus du tableau « Récapitulation des crédits alloués par le programme aux opérateurs » / total des crédits du programme y compris le titre 2)
 
-##### Pourcentage des financements aux opérateurs dans les crédits des programmes
-
 <!-- tableau id=p017-t674 pages=17-19 -->
-Pourcentage des financements aux opérateurs dans les crédits des programmes
+- **Titre** : Pourcentage des financements aux opérateurs dans les crédits des programmes
 
 | Programme | LFI 2024 | PLF 2025 | Opérateur |
 | --- | --- | --- | --- |
@@ -507,7 +503,7 @@ La diversité des missions confiées aux opérateurs est illustrée par la multi
 ** Cinémathèque française, ENSMIS - École nationale supérieure des métiers de l’image et du son, EPRNDP - Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris, FNAP - Fonds national des aides à la pierre.
 
 <!-- tableau id=p020-t266 pages=20 -->
-Nombre de programmes financeurs
+- **Titre** : Nombre de programmes financeurs
 
 | Nombre d’opérateurs | 0 programme | 1 programme | 2 programmes | 3 programmes | 4 programmes | 5 programmes | 6 programmes | 7 programmes | 8 programmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,9 +519,9 @@ Nombre de programmes financeurs
 | › ANR - Agence nationale de la recherche |  |  |  |  |  |  |  |  | 5 |
 | › Autres opérateurs d’enseignement supérieur et de recherche |  |  |  |  |  |  |  |  | 5 |
 | › INRAE - Institut national pour la recherche en agriculture, alimentation et environnement |  |  |  |  |  |  |  |  | 4 |
-<!-- /tableau -->
 
-Source : PAP 2025
+- **Source** : PAP 2025
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 21 -->
@@ -551,10 +547,8 @@ Par ailleurs, le nombre des opérateurs peut varier en fonction de la nouvelle o
 
 #### FINANCEMENT DE L’ÉTAT AUX OPERATEURS DE L’ÉTAT A PERIMETRE COURANT
 
-#### En PLF 2025, les 434 opérateurs de l’État bénéficieront d’un total de 77 022 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
-
 <!-- tableau id=p023-t300 pages=23 -->
-En PLF 2025, les 434 opérateurs de l’État bénéficieront d’un total de 77 022 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
+- **Titre** : En PLF 2025, les 434 opérateurs de l’État bénéficieront d’un total de 77 022 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
 
 |  | LFI 2024 | LFI 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- |
@@ -568,9 +562,9 @@ En PLF 2025, les 434 opérateurs de l’État bénéficieront d’un total de 77
 | Total budget général | 59 096 850 877 | 60 114 947 993 | 55 344 254 422 | 56 496 369 468 |
 | Taxes affectées |  | 20 467 066 945 |  | 20 525 945 865 |
 | Total financement public |  | 80 582 014 938 |  | 77 022 315 333 |
-<!-- /tableau -->
 
-Sources : PLF 2025 PAP et Voies et moyens
+- **Source** : PLF 2025 PAP et Voies et moyens
+<!-- /tableau -->
 
 #### Les subventions pour charges de service public (SCSP)
 
@@ -595,9 +589,9 @@ Depuis le jaune opérateurs de l’État annexé au PLF pour 2022, les modalité
 | ›› 22 423 893 631 | 19 015 863 000 | 1 956 826 686 | 20 467 066 945 |
 | ››› Prévision 2025 | Plafond 2025 | Prévision de reversement au BG 2025 | Prévision de versements effectifs aux opérateurs en 2025 |
 | ››› 22 508 671 657 | 18 648 222 240 | 1 982 725 792 | 20 525 945 865 |
-<!-- /tableau -->
 
-Sources : PLF 2025 Voies et moyens
+- **Source** : PLF 2025 Voies et moyens
+<!-- /tableau -->
 
 #### Par rapport à la prévision pour 2024, les prévisions de versement des taxes affectées aux opérateurs augmentent de 58 M€ (+0,3 %) et représentent, en PLF 2025, 27 % de l’effort financier de l’État en faveur des opérateurs, soit 20 526 M€.
 
@@ -609,10 +603,8 @@ La création, à compter du PLF 2023, d’une nouvelle catégorie de dépenses -
 
 #### FINANCEMENT DE L’ÉTAT AUX OPERATEURS DE L’ÉTAT A PERIMETRE CONSTANT
 
-#### CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2025
-
 <!-- tableau id=p024-t543 pages=24-25 -->
-CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2025
+- **Titre** : CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2025
 
 |  |  | Dotations en fonds propre | SCI | SCSP | Transferts | Taxes affectées plafonnées | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -646,10 +638,8 @@ CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2025
 
 En Euros. Sources : PAP 2025 et Annexe Du PLF 2025 « Évaluations Des Voies Et Moyens » - Tome 1 – Les évaluations de recettes
 
-#### EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2025 A CHAMP CONSTANT
-
 <!-- tableau id=p025-t604 pages=25 -->
-EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2025 A CHAMP CONSTANT
+- **Titre** : EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2025 A CHAMP CONSTANT
 
 |  | LFI 2024 | Mesures de périmètre et de transfert PLF 2025 | LFI 2024 au format PLF 2025 | PLF 2025 | Écarts PLF 2025/LFI 2024 au format PLF 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -670,10 +660,8 @@ En Euros. Sources : PAP 2025 et annexe du PLF 2025 « Évaluations des voies et 
 
 #### EMPLOIS DES OPERATEURS DE L’ÉTAT
 
-#### En PLF 2025, le plafond d’emplois des opérateurs s’établit à 402 218 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2024 et le projet de loi de finances 2025 à champ courant :
-
 <!-- tableau id=p026-t255 pages=26 -->
-En PLF 2025, le plafond d’emplois des opérateurs s’établit à 402 218 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2024 et le projet de loi de finances 2025 à champ courant :
+- **Titre** : En PLF 2025, le plafond d’emplois des opérateurs s’établit à 402 218 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2024 et le projet de loi de finances 2025 à champ courant :
 
 |  |  |
 | --- | --- |
@@ -686,9 +674,9 @@ En PLF 2025, le plafond d’emplois des opérateurs s’établit à 402 218 équ
 | Abattements techniques | -453 |
 | Emplois sous plafond en PLF 2025 | 402 218 |
 | Schéma d’emplois 2025 en ETP | -1 005 |
-<!-- /tableau -->
 
-Source : PAP 2025 L’évolution courante des autorisations d’emplois des opérateurs entre la loi de finances initiale pour 2024 et le projet de loi de finances pour 2025 est de -2 712 emplois, en équivalents temps plein travaillé (ETPT).
+- **Source** : PAP 2025 L’évolution courante des autorisations d’emplois des opérateurs entre la loi de finances initiale pour 2024 et le projet de loi de finances pour 2025 est de -2 712 emplois, en équivalents temps plein travaillé (ETPT).
+<!-- /tableau -->
 
 #### Cette évolution intègre :
 
@@ -701,7 +689,7 @@ Source : PAP 2025 L’évolution courante des autorisations d’emplois des opé
 - l’effet en année pleine du schéma d’emplois de l’année 2024 (-123 ETPT).
 
 <!-- tableau id=p026-t598 pages=26 -->
-Structure des emplois des opérateurs de l’État
+- **Titre** : Structure des emplois des opérateurs de l’État
 
 | En ETPT | LFI 2024 | PLF 2025 |
 | --- | --- | --- |
@@ -714,9 +702,9 @@ Structure des emplois des opérateurs de l’État
 | Emplois rémunérés par l’État par d’autres programmes | 3 548 | 3 535 |
 | Emplois rémunérés par d’autres collectivités | 241 | 228 |
 | Total des emplois en fonction dans les opérateurs de l’État | 483 287 | 491 613 |
-<!-- /tableau -->
 
-Source : PAP 2025
+- **Source** : PAP 2025
+<!-- /tableau -->
 
 <!-- p. 29 -->
 
@@ -729,10 +717,8 @@ Source : PAP 2025
 
 Pour faciliter la lecture de cette liste, les 434 opérateurs figurant au PLF 2025 sont présentés dans plusieurs tableaux. Le premier récapitule les entités par ordre alphabétique. Leur statut est précisé dans la seconde colonne. La quatrième colonne mentionne le programme chef de file et la mission auxquels l’opérateur est rattaché. La dernière colonne a pour simple but de rappeler, pour les opérateurs regroupés dans une catégorie, le nombre d’entités qui appartiennent à cette catégorie. Le second tableau, répertorie pour chaque catégorie d’opérateurs figurant au PLF 2025, le nom des entités qui la composent et leur statut. La liste ci-dessous est téléchargeable en format Excel sur : https ://www.budget.gouv.fr
 
-#### LISTE DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p030-t354 pages=30-38 -->
-LISTE DES OPERATEURS DE L’ÉTAT
+- **Titre** : LISTE DES OPERATEURS DE L’ÉTAT
 
 | Opérateur ou catégorie d'opérateurs au 01/10/2024 | Statut | Comptabilité budgétaire | Mission et Programme chefs de file | Nombre d'opérateurs de la catégorie |
 | --- | --- | --- | --- | --- |
@@ -934,10 +920,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Agences de l'eau
 
-###### (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
-
 <!-- tableau id=p038-t623 pages=38 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -954,10 +938,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : ARS - Agences régionales de santé
 
-###### (rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
-
 <!-- tableau id=p039-t163 pages=39 -->
-(rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
+- **Titre** : (rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -983,10 +965,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Associations de coordination technique agricole et des industries agroalimentaires
 
-###### (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p039-t537 pages=39 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -996,10 +976,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Autres opérateurs d'enseignement supérieur et de recherche
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p039-t677 pages=39-40 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1047,10 +1025,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Communautés d'universités et d'établissements
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p040-t687 pages=40-41 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1067,10 +1043,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
-###### (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
-
 <!-- tableau id=p041-t253 pages=41 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1098,10 +1072,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'art en Région
 
-###### (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
-
 <!-- tableau id=p041-t657 pages=41 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1119,10 +1091,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'enseignement supérieur agricole et vétérinaire
 
-###### (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p042-t176 pages=42 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1140,10 +1110,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles et formations d'ingénieurs
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p042-t460 pages=42-43 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1187,10 +1155,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles nationales des sports
 
-###### (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
-
 <!-- tableau id=p043-t400 pages=43 -->
-(rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
+- **Titre** : (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1200,10 +1166,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Groupe Mines Télécom
 
-###### (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p043-t550 pages=43 -->
-(rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1213,10 +1177,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : IRA - Instituts régionaux d'administration
 
-###### (rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
-
 <!-- tableau id=p043-t689 pages=43 -->
-(rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
+- **Titre** : (rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1232,10 +1194,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p044-t190 pages=44 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1255,10 +1215,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Parcs nationaux
 
-###### (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
-
 <!-- tableau id=p044-t485 pages=44 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1319,10 +1277,8 @@ CENTRE NATIONAL DES OEUVRES UNIVERSITAIRES ET SCOLAIRES - CNOUS EPA
 
 #### CATÉGORIE : Universités et assimilés
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p045-t605 pages=45-47 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -2446,7 +2402,7 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p074-t451 pages=74 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2465,7 +2421,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 75 -->
 
 <!-- tableau id=p075-t134 pages=75 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2479,7 +2435,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p075-t353 pages=75 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2489,7 +2445,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p075-t492 pages=75 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2506,7 +2462,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
 <!-- tableau id=p076-t193 pages=76 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2526,7 +2482,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p076-t555 pages=76 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2541,7 +2497,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 77 -->
 
 <!-- tableau id=p077-t134 pages=77 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2560,7 +2516,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p077-t445 pages=77 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2578,7 +2534,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p078-t193 pages=78 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2590,7 +2546,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p078-t361 pages=78 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2604,7 +2560,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p078-t590 pages=78 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2626,7 +2582,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p079-t237 pages=79 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2640,7 +2596,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p079-t476 pages=79 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2659,7 +2615,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 80 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p080-t134 pages=80 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2673,7 +2629,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
 <!-- tableau id=p080-t371 pages=80 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2687,7 +2643,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p080-t583 pages=80 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2712,7 +2668,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p081-t323 pages=81 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2725,7 +2681,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p081-t515 pages=81 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2743,7 +2699,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: 82 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p082-t134 pages=82 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2758,7 +2714,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p082-t350 pages=82 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2781,7 +2737,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p083-t193 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2791,7 +2747,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p083-t341 pages=83 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2805,7 +2761,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p083-t553 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2820,7 +2776,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 84 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p084-t134 pages=84 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2840,7 +2796,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p084-t474 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2852,7 +2808,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p084-t642 pages=84 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2869,7 +2825,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p085-t193 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2879,7 +2835,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p085-t350 pages=85 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2893,7 +2849,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
 <!-- tableau id=p085-t552 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2913,7 +2869,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p086-t183 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2927,7 +2883,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p086-t413 pages=86 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2944,7 +2900,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p086-t687 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2957,7 +2913,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 87 -->
 
 <!-- tableau id=p087-t160 pages=87 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -2972,7 +2928,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
 <!-- tableau id=p087-t377 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2986,7 +2942,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
 <!-- tableau id=p087-t606 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3007,7 +2963,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p088-t224 pages=88 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3025,7 +2981,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
 <!-- tableau id=p088-t565 pages=88 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3046,7 +3002,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p089-t206 pages=89 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3060,7 +3016,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquaculture » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p089-t471 pages=89 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3074,7 +3030,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p089-t673 pages=89 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3091,7 +3047,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
 <!-- tableau id=p090-t210 pages=90 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3105,7 +3061,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
 <!-- tableau id=p090-t448 pages=90 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3128,7 +3084,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p091-t210 pages=91 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3142,7 +3098,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
 <!-- tableau id=p091-t412 pages=91 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3162,7 +3118,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 93 -->
 
 <!-- tableau id=p093-t134 pages=93-94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3196,7 +3152,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
 <!-- tableau id=p094-t416 pages=94 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3213,7 +3169,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p095-t193 pages=95 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3227,7 +3183,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p095-t436 pages=95 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3246,7 +3202,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p096-t193 pages=96 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3260,7 +3216,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p096-t432 pages=96 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3277,7 +3233,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p097-t193 pages=97 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3292,7 +3248,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p097-t441 pages=97 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3309,7 +3265,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p098-t193 pages=98 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3326,7 +3282,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p098-t516 pages=98 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3343,7 +3299,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p099-t193 pages=99 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3355,7 +3311,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p099-t379 pages=99 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3375,7 +3331,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p100-t193 pages=100 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3404,7 +3360,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
 <!-- tableau id=p101-t183 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3420,7 +3376,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p101-t451 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3437,7 +3393,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 102 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p102-t134 pages=102 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3451,7 +3407,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p102-t345 pages=102 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3475,7 +3431,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p103-t193 pages=103 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3489,7 +3445,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p103-t400 pages=103 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3508,7 +3464,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p104-t193 pages=104 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3523,7 +3479,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p104-t450 pages=104 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3541,7 +3497,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p105-t193 pages=105 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3552,7 +3508,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p105-t382 pages=105 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3566,7 +3522,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p105-t602 pages=105 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3584,7 +3540,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p106-t193 pages=106 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3600,7 +3556,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p106-t461 pages=106 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3614,7 +3570,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p106-t695 pages=106 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3631,7 +3587,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p107-t250 pages=107 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3660,7 +3616,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p108-t183 pages=108 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3677,7 +3633,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p108-t452 pages=108 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3695,7 +3651,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p109-t193 pages=109 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3706,7 +3662,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p109-t374 pages=109 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3724,7 +3680,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
 <!-- tableau id=p109-t679 pages=109 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3742,7 +3698,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p110-t210 pages=110 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3759,7 +3715,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p110-t555 pages=110 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3776,7 +3732,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
 <!-- tableau id=p111-t183 pages=111 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3786,7 +3742,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p111-t340 pages=111 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3803,7 +3759,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p111-t586 pages=111 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3824,7 +3780,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p112-t237 pages=112 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3838,7 +3794,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p112-t466 pages=112 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3863,7 +3819,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p113-t237 pages=113 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2023 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3874,7 +3830,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p113-t426 pages=113 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2023 |
 | --- | --- | --- |
@@ -3893,7 +3849,9 @@ Engagements hors bilan (en milliers d'euros)
 
 Les financements apportés par le budget de l’État aux opérateurs de l’État en 2021, 2022 et 2023 figurent dans les tableaux ci-dessous. Les données ont été saisies par les responsables des programmes financeurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Ces dernières sont classées dans l’ordre alphabétique des opérateurs. Le ou les programmes budgétaires financeurs sont précisés sur la ligne grise au-dessus des montants. Pour mémoire, un opérateur de l’État peut être financé par d’autres programmes budgétaires que son programme de rattachement. Il peut bénéficier d’une subvention pour charges de service public (SCSP) destinée à financer son personnel et son fonctionnement, de crédits d’intervention (transferts), de subventions pour charges d’investissement et de dotation en fonds propres destinées à financer ses investissements.
 
-<!-- tableau id=p114-t338 pages=114 unite="(en milliers d'euros)" -->
+<!-- tableau id=p114-t338 pages=114 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Académie des technologies |  |  |  |  |  |  |
@@ -3932,7 +3890,9 @@ P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations écono
 <!-- p. 115 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 115 -->
 
-<!-- tableau id=p115-t124 pages=115 unite="(en milliers d'euros)" -->
+<!-- tableau id=p115-t124 pages=115 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Autorisations d'engagement | de paiement | Crédits de paiement | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |  |  |
@@ -4251,7 +4211,9 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- p. 121 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 121 -->
 
-<!-- tableau id=p121-t124 pages=121 unite="(en milliers d'euros)" -->
+<!-- tableau id=p121-t124 pages=121 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs › Programmes budgétaires financeurs | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement | Exécution 2022 › Autorisations d'engagement |  | Crédits de paiement | de paiement | Exécution 2023 › Autorisations d'engagement |  | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |  |  |  |
@@ -4887,7 +4849,7 @@ P113 - Paysages, eau et biodiversité | P119 - Concours financiers aux collectiv
 <!-- /tableau -->
 
 <!-- tableau id=p134-t513 pages=134 -->
-P150 - Formations supérieures et recherche universitaire | P185 - Diplomatie culturelle et d'influence | P310 - Conduite et pilotage de la politique de la justice
+- **Titre** : P150 - Formations supérieures et recherche universitaire | P185 - Diplomatie culturelle et d'influence | P310 - Conduite et pilotage de la politique de la justice
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5572,7 +5534,9 @@ Transferts
 
 ## Financement 2021/2023 des opérateurs par les taxes affectées
 
-<!-- tableau id=p148-t230 pages=148 unite="(en milliers d'euros)" -->
+<!-- tableau id=p148-t230 pages=148 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2021 | Exécution 2022 | Exécution 2023 |
 | --- | --- | --- | --- |
 | AFITF - Agence de financement des infrastructures de transport de France | 1 852 | 2 013 | 2 863 |
@@ -5608,7 +5572,9 @@ Transferts
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat et évolution de la situation patrimoniale) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de ressources propres retenu correspond à la somme : des "Autres produits" auxquels sont soustraits les produits calculés (produits de cession d’éléments d’actif, reprises sur amortissements et provision, quote-part des subventions d’investissement virée au résultat de l’exercice) et des "Autres ressources".
 
-<!-- tableau id=p149-t306 pages=149-153 unite="(en milliers d'euros)" -->
+<!-- tableau id=p149-t306 pages=149-153 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2021 | Exécution 2022 | Exécution 2023 |
 | --- | --- | --- | --- |
 | Académie des technologies | 11 | 283 | 12 |
@@ -5799,10 +5765,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Emplois 2021/2023 des opérateurs de l'État
 
-#### Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
-
-<!-- tableau id=p154-t256 pages=154-158 unite="(en ETPT)" -->
-Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p154-t256 pages=154-158 -->
+- **Titre** : Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en ETPT)
 
 | Opérateur | Exécution 2021 › Sous plafond | Exécution 2021 › Hors plafond | Exécution 2022 › Sous plafond | Exécution 2022 › Hors plafond | Exécution 2023 › Sous plafond | Exécution 2023 › Hors plafond |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5997,7 +5962,9 @@ Les données emplois qui figurent ci-dessous ont été saisies par les responsab
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de la masse salariale retenu correspond aux "Charges de personnel".
 
-<!-- tableau id=p159-t281 pages=159-163 unite="(en milliers d'euros)" -->
+<!-- tableau id=p159-t281 pages=159-163 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2021 | Exécution 2022 | Exécution 2023 |
 | --- | --- | --- | --- |
 | Académie des technologies | 448 | 558 | 579 |
@@ -6187,10 +6154,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Trésorerie 2021/2023 des opérateurs de l'État
 
-#### Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
-
-<!-- tableau id=p164-t256 pages=164-168 unite="(en milliers d'euros)" -->
-Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p164-t256 pages=164-168 -->
+- **Titre** : Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en milliers d'euros)
 
 | Opérateur | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -6387,25 +6353,21 @@ Les données qui figurent ci-dessous sont présentées telle qu’elles ont ét�
 
 ## Données immobilières relatives aux opérateurs de l'État
 
-#### ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p169-t234 pages=169 -->
-ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
+- **Titre** : ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
 
 |  | Au 31/12/2021 | Au 31/12/2022 | Au 31/12/2023 |
 | --- | --- | --- | --- |
 | m² SUB* (en millions) | 32,41 | 32,70 | 33,06 |
 | Variation n-1 / n | 0,5 % | 0,9 % | 1,1 % |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2022 et 2023
+- **Source** : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2022 et 2023
+<!-- /tableau -->
 
 #### En 2023, 58 % des surfaces occupées par les opérateurs de l’État sont la propriété de l’État, 25 % sont des biens propres et 17 % appartiennent à d’autres propriétaires (collectivités territoriales, multipropriété, autres).
 
-#### ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p169-t380 pages=169-170 -->
-ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
+- **Titre** : ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
 
 | Ministère | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6450,11 +6412,9 @@ Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2022 et
 | + | 2022 | 19 317 101 | 7 819 774 | 2 107 768 | 3 456 822 | 32 701 465 |
 | + | 2023 | 19 223 076 | 8 298 824 | 2 031 665 | 3 512 666 | 33 066 231 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
-
-*** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
+- **Note** : *** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
 <!-- /tableau -->
 
 <!-- p. 170 -->
@@ -6465,10 +6425,8 @@ Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2022 et
 
 ## Somme des dix plus importantes rémunérations brutes totales
 
-#### Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
-
 <!-- tableau id=p171-t248 pages=171-210 -->
-Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
+- **Titre** : Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
 
 | Opérateur – Statut › Année | Opérateur – Statut › Montant en k€ | Commentaire |
 | --- | --- | --- |
@@ -8558,10 +8516,9 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p221-t416 pages=221 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p221-t416 pages=221 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8581,10 +8538,9 @@ COMPTE DE RESULTAT
 <!-- p. 222 -->
 <!-- entete-page: 222 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p222-t170 pages=222 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p222-t170 pages=222 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -8596,10 +8552,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 448 | Total des ressources Diminution du fonds de roulement | 448 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p222-t402 pages=222 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p222-t402 pages=222 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8618,10 +8573,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 223 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 223 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p223-t170 pages=223 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p223-t170 pages=223 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8637,8 +8591,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p223-t473 pages=223 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p223-t473 pages=223 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8655,10 +8610,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p224-t244 pages=224 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p224-t244 pages=224 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8673,10 +8627,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 82 158 | Total : équilibre du CR | 82 158 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p224-t558 pages=224 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p224-t558 pages=224 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -8692,10 +8645,9 @@ COMPTE DE RESULTAT
 <!-- p. 225 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 225 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p225-t170 pages=225 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p225-t170 pages=225 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8711,10 +8663,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 52 750 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p225-t452 pages=225 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p225-t452 pages=225 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8749,10 +8700,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p226-t440 pages=226 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p226-t440 pages=226 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8773,10 +8723,9 @@ COMPTE DE RESULTAT
 <!-- p. 227 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 227 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p227-t170 pages=227 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p227-t170 pages=227 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -8789,10 +8738,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 47 205 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p227-t402 pages=227 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p227-t402 pages=227 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8811,10 +8759,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 228 -->
 <!-- entete-page: 228 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p228-t170 pages=228 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p228-t170 pages=228 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8831,8 +8778,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p228-t473 pages=228-229 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p228-t473 pages=228-229 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8871,10 +8819,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p229-t558 pages=229 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p229-t558 pages=229 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8895,10 +8842,9 @@ COMPTE DE RESULTAT
 <!-- p. 230 -->
 <!-- entete-page: 230 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p230-t183 pages=230 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p230-t183 pages=230 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -8911,10 +8857,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 354 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p230-t416 pages=230 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p230-t416 pages=230 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8933,10 +8878,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 231 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 231 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p231-t170 pages=231 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p231-t170 pages=231 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8952,8 +8896,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p231-t473 pages=231 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p231-t473 pages=231 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8970,10 +8915,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p232-t234 pages=232 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p232-t234 pages=232 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -8986,10 +8930,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 4 614 344 | Total : équilibre du CR | 4 614 344 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p232-t548 pages=232 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p232-t548 pages=232 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9004,10 +8947,9 @@ COMPTE DE RESULTAT
 <!-- p. 233 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 233 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p233-t170 pages=233 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p233-t170 pages=233 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9023,10 +8965,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 63 982 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p233-t452 pages=233 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p233-t452 pages=233 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9058,10 +8999,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p234-t406 pages=234 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p234-t406 pages=234 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9082,10 +9022,9 @@ COMPTE DE RESULTAT
 <!-- p. 235 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 235 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p235-t170 pages=235 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p235-t170 pages=235 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9100,8 +9039,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p235-t423 pages=235 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p235-t423 pages=235 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9116,10 +9056,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p236-t234 pages=236 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p236-t234 pages=236 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9137,10 +9076,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 9 728 | Total : équilibre du CR | 9 728 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p236-t548 pages=236 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p236-t548 pages=236 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9156,10 +9094,9 @@ COMPTE DE RESULTAT
 <!-- p. 237 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 237 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p237-t170 pages=237 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p237-t170 pages=237 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9175,10 +9112,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 980 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p237-t452 pages=237 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p237-t452 pages=237 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9213,10 +9149,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p238-t448 pages=238 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p238-t448 pages=238 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2024 › 125 897 5 400 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9234,10 +9169,9 @@ COMPTE DE RESULTAT
 <!-- p. 239 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 239 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p239-t170 pages=239 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p239-t170 pages=239 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9250,10 +9184,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 108 185 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p239-t402 pages=239 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p239-t402 pages=239 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9272,10 +9205,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 240 -->
 <!-- entete-page: 240 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p240-t170 pages=240 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p240-t170 pages=240 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9292,8 +9224,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p240-t473 pages=240-241 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p240-t473 pages=240-241 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9319,10 +9252,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p241-t381 pages=241 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p241-t381 pages=241 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9342,10 +9274,9 @@ COMPTE DE RESULTAT
 <!-- p. 242 -->
 <!-- entete-page: 242 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p242-t170 pages=242 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p242-t170 pages=242 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9358,10 +9289,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 131 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p242-t402 pages=242 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p242-t402 pages=242 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9380,10 +9310,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 243 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 243 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p243-t170 pages=243 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p243-t170 pages=243 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9399,8 +9328,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p243-t473 pages=243 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p243-t473 pages=243 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9418,10 +9348,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 111 « Amélioration de la qualité de l'emploi et des relations du travail » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p244-t244 pages=244 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p244-t244 pages=244 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9436,10 +9365,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 42 791 | Total : équilibre du CR | 42 791 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p244-t558 pages=244 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p244-t558 pages=244 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9454,10 +9382,9 @@ COMPTE DE RESULTAT
 <!-- p. 245 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 245 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p245-t170 pages=245 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p245-t170 pages=245 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9473,10 +9400,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 816 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p245-t452 pages=245 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p245-t452 pages=245 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9513,10 +9439,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p246-t478 pages=246 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p246-t478 pages=246 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9537,10 +9462,9 @@ COMPTE DE RESULTAT
 <!-- p. 247 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 247 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p247-t170 pages=247 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p247-t170 pages=247 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9552,10 +9476,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 173 049 | Total des ressources Diminution du fonds de roulement | 173 049 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p247-t402 pages=247 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p247-t402 pages=247 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9574,10 +9497,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 248 -->
 <!-- entete-page: 248 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p248-t170 pages=248 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p248-t170 pages=248 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9594,8 +9516,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p248-t473 pages=248 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p248-t473 pages=248 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9612,10 +9535,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p249-t234 pages=249 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p249-t234 pages=249 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2024 › 14 062 1 688 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9630,10 +9552,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 19 074 | Total : équilibre du CR | 19 074 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p249-t548 pages=249 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p249-t548 pages=249 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9649,10 +9570,9 @@ COMPTE DE RESULTAT
 <!-- p. 250 -->
 <!-- entete-page: 250 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p250-t170 pages=250 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p250-t170 pages=250 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9666,10 +9586,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 349 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p250-t452 pages=250 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p250-t452 pages=250 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9703,10 +9622,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p251-t435 pages=251 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p251-t435 pages=251 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9727,10 +9645,9 @@ COMPTE DE RESULTAT
 <!-- p. 252 -->
 <!-- entete-page: 252 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p252-t170 pages=252 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p252-t170 pages=252 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9743,10 +9660,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 7 297 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p252-t402 pages=252 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p252-t402 pages=252 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9765,10 +9681,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 253 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 253 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p253-t170 pages=253 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p253-t170 pages=253 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9785,8 +9700,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p253-t473 pages=253 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p253-t473 pages=253 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9808,10 +9724,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p254-t234 pages=254 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p254-t234 pages=254 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9829,10 +9744,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 329 029 | Total : équilibre du CR | 329 029 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p254-t548 pages=254 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p254-t548 pages=254 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9867,10 +9781,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p255-t457 pages=255 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p255-t457 pages=255 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9891,10 +9804,9 @@ COMPTE DE RESULTAT
 <!-- p. 256 -->
 <!-- entete-page: 256 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p256-t170 pages=256 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p256-t170 pages=256 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -9907,10 +9819,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 8 280 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p256-t402 pages=256 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p256-t402 pages=256 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9929,10 +9840,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 257 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 257 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p257-t170 pages=257 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p257-t170 pages=257 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9948,8 +9858,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p257-t473 pages=257 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p257-t473 pages=257 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9969,10 +9880,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p258-t234 pages=258 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p258-t234 pages=258 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -9990,10 +9900,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 241 159 | Total : équilibre du CR | 241 159 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p258-t548 pages=258 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p258-t548 pages=258 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10009,10 +9918,9 @@ COMPTE DE RESULTAT
 <!-- p. 259 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 259 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p259-t170 pages=259 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p259-t170 pages=259 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10028,10 +9936,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 927 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p259-t452 pages=259 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p259-t452 pages=259 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10070,10 +9977,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p260-t508 pages=260 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p260-t508 pages=260 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10094,10 +10000,9 @@ COMPTE DE RESULTAT
 <!-- p. 261 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 261 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p261-t170 pages=261 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p261-t170 pages=261 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10109,10 +10014,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 197 310 | Total des ressources Diminution du fonds de roulement | 197 310 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p261-t402 pages=261 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p261-t402 pages=261 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10131,10 +10035,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 262 -->
 <!-- entete-page: 262 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p262-t170 pages=262 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p262-t170 pages=262 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10150,8 +10053,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p262-t473 pages=262 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p262-t473 pages=262 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10170,10 +10074,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p263-t234 pages=263 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p263-t234 pages=263 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10188,10 +10091,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 490 747 | Total : équilibre du CR | 490 747 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p263-t548 pages=263 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p263-t548 pages=263 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10206,10 +10108,9 @@ COMPTE DE RESULTAT
 <!-- p. 264 -->
 <!-- entete-page: 264 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p264-t170 pages=264 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p264-t170 pages=264 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10225,10 +10126,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 70 287 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p264-t452 pages=264 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p264-t452 pages=264 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10263,10 +10163,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 161 « Sécurité civile » de la mission « Sécurités »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p265-t425 pages=265 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p265-t425 pages=265 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10286,10 +10185,9 @@ COMPTE DE RESULTAT
 <!-- p. 266 -->
 <!-- entete-page: 266 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p266-t170 pages=266 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p266-t170 pages=266 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10302,10 +10200,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 12 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p266-t402 pages=266 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p266-t402 pages=266 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10324,10 +10221,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 267 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 267 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p267-t170 pages=267 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p267-t170 pages=267 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10343,8 +10239,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p267-t473 pages=267 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p267-t473 pages=267 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10362,10 +10259,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p268-t244 pages=268 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p268-t244 pages=268 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10383,10 +10279,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 174 899 | Total : équilibre du CR | 174 899 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p268-t558 pages=268 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p268-t558 pages=268 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10402,10 +10297,9 @@ COMPTE DE RESULTAT
 <!-- p. 269 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 269 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p269-t170 pages=269 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p269-t170 pages=269 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10421,10 +10315,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 12 085 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p269-t452 pages=269 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p269-t452 pages=269 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10459,10 +10352,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » de la mission « Contrôle de la circulation et du stationnement routiers »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p270-t444 pages=270 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p270-t444 pages=270 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10483,10 +10375,9 @@ COMPTE DE RESULTAT
 <!-- p. 271 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 271 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p271-t170 pages=271 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p271-t170 pages=271 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10499,10 +10390,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 26 587 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p271-t402 pages=271 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p271-t402 pages=271 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10521,10 +10411,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 272 -->
 <!-- entete-page: 272 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p272-t170 pages=272 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p272-t170 pages=272 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10540,8 +10429,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p272-t473 pages=272 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p272-t473 pages=272 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10561,10 +10451,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 354 « Administration territoriale de l'État » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p273-t234 pages=273 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p273-t234 pages=273 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10581,10 +10470,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 353 463 | Total : équilibre du CR | 353 463 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p273-t548 pages=273 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p273-t548 pages=273 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10600,10 +10488,9 @@ COMPTE DE RESULTAT
 <!-- p. 274 -->
 <!-- entete-page: 274 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p274-t170 pages=274 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p274-t170 pages=274 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10619,10 +10506,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 39 998 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p274-t452 pages=274 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p274-t452 pages=274 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10667,10 +10553,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p275-t571 pages=275 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p275-t571 pages=275 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10688,10 +10573,9 @@ COMPTE DE RESULTAT
 <!-- p. 276 -->
 <!-- entete-page: 276 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p276-t183 pages=276 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p276-t183 pages=276 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10704,10 +10588,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 9 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p276-t416 pages=276 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p276-t416 pages=276 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10726,10 +10609,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 277 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 277 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p277-t170 pages=277 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p277-t170 pages=277 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10745,8 +10627,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p277-t473 pages=277 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p277-t473 pages=277 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10763,10 +10646,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p278-t234 pages=278 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p278-t234 pages=278 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10784,10 +10666,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 833 870 | Total : équilibre du CR | 833 870 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p278-t548 pages=278 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p278-t548 pages=278 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10803,10 +10684,9 @@ COMPTE DE RESULTAT
 <!-- p. 279 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 279 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p279-t170 pages=279 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p279-t170 pages=279 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10822,10 +10702,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 20 376 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p279-t452 pages=279 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p279-t452 pages=279 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10865,10 +10744,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p280-t507 pages=280 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p280-t507 pages=280 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10888,10 +10766,9 @@ COMPTE DE RESULTAT
 <!-- p. 281 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 281 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p281-t170 pages=281 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p281-t170 pages=281 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -10903,10 +10780,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 80 238 | Total des ressources Diminution du fonds de roulement | 80 238 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p281-t402 pages=281 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p281-t402 pages=281 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10925,10 +10801,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 282 -->
 <!-- entete-page: 282 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p282-t170 pages=282 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p282-t170 pages=282 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10944,8 +10819,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p282-t473 pages=282 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p282-t473 pages=282 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10969,10 +10845,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p283-t244 pages=283 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p283-t244 pages=283 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -10990,10 +10865,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 434 512 | Total : équilibre du CR | 434 512 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p283-t558 pages=283 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p283-t558 pages=283 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11009,10 +10883,9 @@ COMPTE DE RESULTAT
 <!-- p. 284 -->
 <!-- entete-page: 284 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p284-t170 pages=284 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p284-t170 pages=284 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11028,10 +10901,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 28 506 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p284-t452 pages=284 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p284-t452 pages=284 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11071,10 +10943,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p285-t558 pages=285 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p285-t558 pages=285 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11094,10 +10965,9 @@ COMPTE DE RESULTAT
 <!-- p. 286 -->
 <!-- entete-page: 286 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p286-t183 pages=286 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p286-t183 pages=286 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11111,8 +10981,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p286-t427 pages=286 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p286-t427 pages=286 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11127,10 +10998,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p287-t234 pages=287 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p287-t234 pages=287 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11147,10 +11017,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 87 088 | Total : équilibre du CR | 87 088 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p287-t548 pages=287 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p287-t548 pages=287 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11187,10 +11056,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p288-t486 pages=288 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p288-t486 pages=288 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11211,10 +11079,9 @@ COMPTE DE RESULTAT
 <!-- p. 289 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 289 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p289-t170 pages=289 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p289-t170 pages=289 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11227,10 +11094,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 94 037 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p289-t402 pages=289 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p289-t402 pages=289 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11249,10 +11115,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 290 -->
 <!-- entete-page: 290 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p290-t170 pages=290 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p290-t170 pages=290 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11269,8 +11134,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p290-t473 pages=290-291 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p290-t473 pages=290-291 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11300,10 +11166,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p291-t487 pages=291 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p291-t487 pages=291 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11324,10 +11189,9 @@ COMPTE DE RESULTAT
 <!-- p. 292 -->
 <!-- entete-page: 292 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p292-t170 pages=292 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p292-t170 pages=292 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11340,10 +11204,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 941 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p292-t402 pages=292 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p292-t402 pages=292 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11362,10 +11225,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 293 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 293 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p293-t170 pages=293 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p293-t170 pages=293 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11382,8 +11244,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p293-t473 pages=293 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p293-t473 pages=293 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11401,10 +11264,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p294-t234 pages=294 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p294-t234 pages=294 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11422,10 +11284,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 8 158 | Total : équilibre du CR | 8 158 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p294-t548 pages=294 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p294-t548 pages=294 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11441,10 +11302,9 @@ COMPTE DE RESULTAT
 <!-- p. 295 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 295 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p295-t170 pages=295 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p295-t170 pages=295 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11460,10 +11320,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 773 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p295-t452 pages=295 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p295-t452 pages=295 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11499,10 +11358,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p296-t464 pages=296 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p296-t464 pages=296 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11523,10 +11381,9 @@ COMPTE DE RESULTAT
 <!-- p. 297 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 297 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p297-t170 pages=297 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p297-t170 pages=297 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11541,8 +11398,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p297-t423 pages=297 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p297-t423 pages=297 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11561,10 +11419,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p298-t234 pages=298 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p298-t234 pages=298 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11582,10 +11439,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 610 749 | Total : équilibre du CR | 610 749 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p298-t548 pages=298 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p298-t548 pages=298 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11601,10 +11457,9 @@ COMPTE DE RESULTAT
 <!-- p. 299 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 299 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p299-t170 pages=299 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p299-t170 pages=299 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11618,10 +11473,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 10 711 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p299-t452 pages=299 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p299-t452 pages=299 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11656,10 +11510,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p300-t440 pages=300 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p300-t440 pages=300 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11679,10 +11532,9 @@ COMPTE DE RESULTAT
 <!-- p. 301 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 301 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p301-t170 pages=301 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p301-t170 pages=301 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11695,10 +11547,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 380 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p301-t402 pages=301 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p301-t402 pages=301 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11717,10 +11568,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 302 -->
 <!-- entete-page: 302 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p302-t170 pages=302 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p302-t170 pages=302 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11737,8 +11587,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p302-t473 pages=302 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p302-t473 pages=302 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11757,10 +11608,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p303-t234 pages=303 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p303-t234 pages=303 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11778,10 +11628,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 27 151 | Total : équilibre du CR | 27 151 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p303-t548 pages=303 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p303-t548 pages=303 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11797,10 +11646,9 @@ COMPTE DE RESULTAT
 <!-- p. 304 -->
 <!-- entete-page: 304 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p304-t170 pages=304 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p304-t170 pages=304 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11816,10 +11664,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 410 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p304-t452 pages=304 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p304-t452 pages=304 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11856,10 +11703,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p305-t473 pages=305 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p305-t473 pages=305 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11880,10 +11726,9 @@ COMPTE DE RESULTAT
 <!-- p. 306 -->
 <!-- entete-page: 306 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p306-t170 pages=306 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p306-t170 pages=306 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11898,8 +11743,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p306-t423 pages=306 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p306-t423 pages=306 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11926,10 +11772,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p307-t234 pages=307 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p307-t234 pages=307 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -11947,10 +11792,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 54 265 | Total : équilibre du CR | 54 265 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p307-t548 pages=307 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p307-t548 pages=307 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -11966,10 +11810,9 @@ COMPTE DE RESULTAT
 <!-- p. 308 -->
 <!-- entete-page: 308 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p308-t170 pages=308 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p308-t170 pages=308 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11985,10 +11828,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 456 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p308-t452 pages=308 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p308-t452 pages=308 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12024,10 +11866,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p309-t450 pages=309 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p309-t450 pages=309 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12048,10 +11889,9 @@ COMPTE DE RESULTAT
 <!-- p. 310 -->
 <!-- entete-page: 310 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p310-t170 pages=310 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p310-t170 pages=310 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12066,8 +11906,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p310-t423 pages=310 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p310-t423 pages=310 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12082,10 +11923,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p311-t258 pages=311 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p311-t258 pages=311 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12103,10 +11943,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 295 449 | Total : équilibre du CR | 295 449 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p311-t571 pages=311 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p311-t571 pages=311 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12122,10 +11961,9 @@ COMPTE DE RESULTAT
 <!-- p. 312 -->
 <!-- entete-page: 312 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p312-t170 pages=312 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p312-t170 pages=312 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12141,10 +11979,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 36 471 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p312-t452 pages=312 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p312-t452 pages=312 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12181,10 +12018,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p313-t478 pages=313 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p313-t478 pages=313 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12204,10 +12040,9 @@ COMPTE DE RESULTAT
 <!-- p. 314 -->
 <!-- entete-page: 314 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p314-t170 pages=314 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p314-t170 pages=314 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12220,10 +12055,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 036 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p314-t402 pages=314 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p314-t402 pages=314 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12242,10 +12076,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 315 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 315 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p315-t170 pages=315 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p315-t170 pages=315 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12262,8 +12095,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p315-t473 pages=315 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p315-t473 pages=315 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12280,10 +12114,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p316-t234 pages=316 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p316-t234 pages=316 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12299,10 +12132,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 446 859 | Total : équilibre du CR | 446 859 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p316-t548 pages=316 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p316-t548 pages=316 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12318,10 +12150,9 @@ COMPTE DE RESULTAT
 <!-- p. 317 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 317 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p317-t170 pages=317 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p317-t170 pages=317 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12335,10 +12166,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 669 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p317-t452 pages=317 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p317-t452 pages=317 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12375,10 +12205,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p318-t469 pages=318 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p318-t469 pages=318 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12399,10 +12228,9 @@ COMPTE DE RESULTAT
 <!-- p. 319 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 319 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p319-t170 pages=319 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p319-t170 pages=319 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12415,10 +12243,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 842 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p319-t402 pages=319 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p319-t402 pages=319 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12437,10 +12264,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 320 -->
 <!-- entete-page: 320 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p320-t170 pages=320 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p320-t170 pages=320 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12457,8 +12283,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p320-t473 pages=320 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p320-t473 pages=320 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12476,10 +12303,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p321-t234 pages=321 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p321-t234 pages=321 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12490,10 +12316,9 @@ COMPTE DE RESULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p321-t548 pages=321 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p321-t548 pages=321 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget | Ressources | Budget |
 | --- | --- | --- | --- |
@@ -12524,10 +12349,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p322-t394 pages=322 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p322-t394 pages=322 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12548,10 +12372,9 @@ COMPTE DE RESULTAT
 <!-- p. 323 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 323 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p323-t170 pages=323 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p323-t170 pages=323 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12566,8 +12389,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p323-t423 pages=323 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p323-t423 pages=323 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12586,10 +12410,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p324-t234 pages=324 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p324-t234 pages=324 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12607,10 +12430,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 197 053 | Total : équilibre du CR | 197 053 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p324-t548 pages=324 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p324-t548 pages=324 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12626,10 +12448,9 @@ COMPTE DE RESULTAT
 <!-- p. 325 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 325 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p325-t170 pages=325 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p325-t170 pages=325 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12645,10 +12466,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 38 244 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p325-t452 pages=325 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p325-t452 pages=325 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12684,10 +12504,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p326-t448 pages=326 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p326-t448 pages=326 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12708,10 +12527,9 @@ COMPTE DE RESULTAT
 <!-- p. 327 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 327 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p327-t170 pages=327 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p327-t170 pages=327 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12726,8 +12544,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p327-t423 pages=327 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p327-t423 pages=327 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12741,10 +12560,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p328-t234 pages=328 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p328-t234 pages=328 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12762,10 +12580,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 155 706 | Total : équilibre du CR | 155 706 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p328-t548 pages=328 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p328-t548 pages=328 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12781,10 +12598,9 @@ COMPTE DE RESULTAT
 <!-- p. 329 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 329 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p329-t170 pages=329 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p329-t170 pages=329 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12798,10 +12614,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 176 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p329-t452 pages=329 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p329-t452 pages=329 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12837,10 +12652,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p330-t454 pages=330 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p330-t454 pages=330 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12861,10 +12675,9 @@ COMPTE DE RESULTAT
 <!-- p. 331 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 331 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p331-t170 pages=331 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p331-t170 pages=331 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12877,10 +12690,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 958 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p331-t402 pages=331 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p331-t402 pages=331 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12899,10 +12711,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 332 -->
 <!-- entete-page: 332 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p332-t170 pages=332 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p332-t170 pages=332 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12919,8 +12730,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p332-t473 pages=332 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p332-t473 pages=332 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12939,10 +12751,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p333-t244 pages=333 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p333-t244 pages=333 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -12959,10 +12770,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 19 851 | Total : équilibre du CR | 19 851 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p333-t558 pages=333 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p333-t558 pages=333 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -12978,10 +12788,9 @@ COMPTE DE RESULTAT
 <!-- p. 334 -->
 <!-- entete-page: 334 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p334-t170 pages=334 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p334-t170 pages=334 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12997,10 +12806,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 982 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p334-t452 pages=334 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p334-t452 pages=334 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13035,10 +12843,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p335-t440 pages=335 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p335-t440 pages=335 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13059,10 +12866,9 @@ COMPTE DE RESULTAT
 <!-- p. 336 -->
 <!-- entete-page: 336 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p336-t170 pages=336 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p336-t170 pages=336 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13075,10 +12881,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 27 749 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p336-t402 pages=336 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p336-t402 pages=336 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13097,10 +12902,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 337 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 337 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p337-t170 pages=337 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p337-t170 pages=337 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13117,8 +12921,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p337-t473 pages=337 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p337-t473 pages=337 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13139,10 +12944,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p338-t234 pages=338 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p338-t234 pages=338 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13160,10 +12964,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 13 250 | Total : équilibre du CR | 13 250 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p338-t548 pages=338 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p338-t548 pages=338 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13179,10 +12982,9 @@ COMPTE DE RESULTAT
 <!-- p. 339 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 339 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p339-t170 pages=339 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p339-t170 pages=339 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13198,10 +13000,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 053 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p339-t452 pages=339 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p339-t452 pages=339 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13239,10 +13040,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p340-t478 pages=340 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p340-t478 pages=340 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13263,10 +13063,9 @@ COMPTE DE RESULTAT
 <!-- p. 341 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 341 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p341-t170 pages=341 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p341-t170 pages=341 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13279,10 +13078,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 577 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p341-t402 pages=341 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p341-t402 pages=341 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13301,10 +13099,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 342 -->
 <!-- entete-page: 342 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p342-t170 pages=342 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p342-t170 pages=342 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13320,8 +13117,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p342-t473 pages=342 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p342-t473 pages=342 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13341,10 +13139,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p343-t234 pages=343 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p343-t234 pages=343 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13362,10 +13159,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 2 003 688 | Total : équilibre du CR | 2 003 688 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p343-t548 pages=343 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p343-t548 pages=343 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13381,10 +13177,9 @@ COMPTE DE RESULTAT
 <!-- p. 344 -->
 <!-- entete-page: 344 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p344-t170 pages=344 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p344-t170 pages=344 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13400,10 +13195,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 240 366 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p344-t452 pages=344 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p344-t452 pages=344 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13440,10 +13234,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p345-t454 pages=345 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p345-t454 pages=345 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13464,10 +13257,9 @@ COMPTE DE RESULTAT
 <!-- p. 346 -->
 <!-- entete-page: 346 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p346-t170 pages=346 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p346-t170 pages=346 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13480,10 +13272,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 817 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p346-t402 pages=346 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p346-t402 pages=346 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13502,10 +13293,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 347 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 347 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p347-t170 pages=347 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p347-t170 pages=347 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13521,8 +13311,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p347-t473 pages=347 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p347-t473 pages=347 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13540,10 +13331,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p348-t234 pages=348 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p348-t234 pages=348 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13560,10 +13350,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 145 319 | Total : équilibre du CR | 145 319 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p348-t548 pages=348 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p348-t548 pages=348 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13578,10 +13367,9 @@ COMPTE DE RESULTAT
 <!-- p. 349 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 349 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p349-t170 pages=349 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p349-t170 pages=349 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13597,10 +13385,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 64 454 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p349-t452 pages=349 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p349-t452 pages=349 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13638,10 +13425,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p350-t502 pages=350 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p350-t502 pages=350 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13662,10 +13448,9 @@ COMPTE DE RESULTAT
 <!-- p. 351 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 351 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p351-t170 pages=351 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p351-t170 pages=351 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13678,10 +13463,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 025 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p351-t402 pages=351 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p351-t402 pages=351 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13700,10 +13484,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 352 -->
 <!-- entete-page: 352 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p352-t170 pages=352 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p352-t170 pages=352 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13719,8 +13502,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p352-t473 pages=352 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p352-t473 pages=352 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13738,10 +13522,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p353-t244 pages=353 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p353-t244 pages=353 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13759,10 +13542,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 4 048 038 | Total : équilibre du CR | 4 048 038 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p353-t558 pages=353 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p353-t558 pages=353 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13778,10 +13560,9 @@ COMPTE DE RESULTAT
 <!-- p. 354 -->
 <!-- entete-page: 354 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p354-t170 pages=354 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p354-t170 pages=354 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13795,10 +13576,9 @@ COMPTE DE RESULTAT
 | Total des besoins | 477 178 | Total des financements | 477 178 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p354-t452 pages=354 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p354-t452 pages=354 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13821,10 +13601,9 @@ DEPENSES DE L'EPST
 <!-- p. 355 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 355 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p355-t170 pages=355 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p355-t170 pages=355 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2024 |
 | --- | --- |
@@ -13839,10 +13618,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p355-t492 pages=355 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p355-t492 pages=355 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13863,10 +13641,9 @@ COMPTE DE RESULTAT
 <!-- p. 356 -->
 <!-- entete-page: 356 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p356-t170 pages=356 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p356-t170 pages=356 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13879,10 +13656,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 507 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p356-t402 pages=356 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p356-t402 pages=356 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13899,10 +13675,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 357 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 357 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p357-t170 pages=357 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p357-t170 pages=357 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13919,8 +13694,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p357-t473 pages=357 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p357-t473 pages=357 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13938,10 +13714,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p358-t234 pages=358 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p358-t234 pages=358 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -13959,10 +13734,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 18 113 | Total : équilibre du CR | 18 113 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p358-t548 pages=358 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p358-t548 pages=358 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -13978,10 +13752,9 @@ COMPTE DE RESULTAT
 <!-- p. 359 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 359 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p359-t170 pages=359 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p359-t170 pages=359 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13997,10 +13770,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 096 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p359-t452 pages=359 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p359-t452 pages=359 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14036,10 +13808,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p360-t448 pages=360 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p360-t448 pages=360 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14060,10 +13831,9 @@ COMPTE DE RESULTAT
 <!-- p. 361 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 361 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p361-t170 pages=361 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p361-t170 pages=361 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14076,10 +13846,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 9 122 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p361-t402 pages=361 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p361-t402 pages=361 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14096,10 +13865,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 362 -->
 <!-- entete-page: 362 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p362-t170 pages=362 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p362-t170 pages=362 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14116,8 +13884,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p362-t473 pages=362 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p362-t473 pages=362 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14135,10 +13904,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p363-t234 pages=363 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p363-t234 pages=363 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14156,10 +13924,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 43 883 | Total : équilibre du CR | 43 883 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p363-t548 pages=363 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p363-t548 pages=363 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14175,10 +13942,9 @@ COMPTE DE RESULTAT
 <!-- p. 364 -->
 <!-- entete-page: 364 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p364-t170 pages=364 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p364-t170 pages=364 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14192,10 +13958,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 583 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p364-t452 pages=364 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p364-t452 pages=364 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14231,10 +13996,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p365-t458 pages=365 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p365-t458 pages=365 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14255,10 +14019,9 @@ COMPTE DE RESULTAT
 <!-- p. 366 -->
 <!-- entete-page: 366 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p366-t170 pages=366 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p366-t170 pages=366 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14271,10 +14034,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 24 907 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p366-t402 pages=366 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p366-t402 pages=366 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14293,10 +14055,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 367 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 367 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p367-t170 pages=367 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p367-t170 pages=367 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14313,8 +14074,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p367-t473 pages=367-368 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p367-t473 pages=367-368 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14344,10 +14106,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p368-t473 pages=368 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p368-t473 pages=368 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14368,10 +14129,9 @@ COMPTE DE RESULTAT
 <!-- p. 369 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 369 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p369-t170 pages=369 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p369-t170 pages=369 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14384,10 +14144,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 698 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p369-t402 pages=369 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p369-t402 pages=369 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14404,10 +14163,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 370 -->
 <!-- entete-page: 370 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p370-t170 pages=370 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p370-t170 pages=370 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14423,8 +14181,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p370-t473 pages=370 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p370-t473 pages=370 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14440,10 +14199,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p371-t234 pages=371 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p371-t234 pages=371 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14460,10 +14218,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 30 230 | Total : équilibre du CR | 30 230 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p371-t548 pages=371 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p371-t548 pages=371 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14479,10 +14236,9 @@ COMPTE DE RESULTAT
 <!-- p. 372 -->
 <!-- entete-page: 372 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p372-t170 pages=372 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p372-t170 pages=372 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14498,10 +14254,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 11 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p372-t452 pages=372 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p372-t452 pages=372 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14537,10 +14292,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p373-t463 pages=373 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p373-t463 pages=373 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14561,10 +14315,9 @@ COMPTE DE RESULTAT
 <!-- p. 374 -->
 <!-- entete-page: 374 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p374-t170 pages=374 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p374-t170 pages=374 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14577,10 +14330,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 463 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p374-t402 pages=374 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p374-t402 pages=374 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14599,10 +14351,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 375 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 375 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p375-t170 pages=375 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p375-t170 pages=375 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14618,8 +14369,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p375-t473 pages=375 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p375-t473 pages=375 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14637,10 +14389,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p376-t234 pages=376 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p376-t234 pages=376 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14658,10 +14409,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 38 147 | Total : équilibre du CR | 38 147 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p376-t548 pages=376 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p376-t548 pages=376 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14677,10 +14427,9 @@ COMPTE DE RESULTAT
 <!-- p. 377 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 377 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p377-t170 pages=377 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p377-t170 pages=377 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14694,10 +14443,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 969 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p377-t452 pages=377 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p377-t452 pages=377 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14733,10 +14481,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p378-t484 pages=378 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p378-t484 pages=378 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14757,10 +14504,9 @@ COMPTE DE RESULTAT
 <!-- p. 379 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 379 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p379-t170 pages=379 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p379-t170 pages=379 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14773,10 +14519,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 32 656 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p379-t402 pages=379 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p379-t402 pages=379 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14795,10 +14540,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 380 -->
 <!-- entete-page: 380 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p380-t170 pages=380 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p380-t170 pages=380 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14814,8 +14558,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p380-t473 pages=380 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p380-t473 pages=380 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14830,10 +14575,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p381-t234 pages=381 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p381-t234 pages=381 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14851,10 +14595,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 18 448 | Total : équilibre du CR | 18 448 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p381-t548 pages=381 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p381-t548 pages=381 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14870,10 +14613,9 @@ COMPTE DE RESULTAT
 <!-- p. 382 -->
 <!-- entete-page: 382 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p382-t170 pages=382 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p382-t170 pages=382 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14889,10 +14631,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 241 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p382-t452 pages=382 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p382-t452 pages=382 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14925,10 +14666,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p383-t396 pages=383 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p383-t396 pages=383 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -14949,10 +14689,9 @@ COMPTE DE RESULTAT
 <!-- p. 384 -->
 <!-- entete-page: 384 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p384-t170 pages=384 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p384-t170 pages=384 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -14965,10 +14704,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 19 825 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p384-t402 pages=384 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p384-t402 pages=384 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14987,10 +14725,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 385 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 385 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p385-t170 pages=385 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p385-t170 pages=385 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15007,8 +14744,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p385-t473 pages=385 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p385-t473 pages=385 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15029,10 +14767,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p386-t234 pages=386 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p386-t234 pages=386 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15050,10 +14787,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 559 262 | Total : équilibre du CR | 1 559 262 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p386-t548 pages=386 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p386-t548 pages=386 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15069,10 +14805,9 @@ COMPTE DE RESULTAT
 <!-- p. 387 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 387 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p387-t170 pages=387 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p387-t170 pages=387 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15088,10 +14823,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 133 542 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p387-t452 pages=387 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p387-t452 pages=387 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15143,10 +14877,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p389-t234 pages=389 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p389-t234 pages=389 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15164,10 +14897,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 31 169 | Total : équilibre du CR | 31 169 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p389-t548 pages=389 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p389-t548 pages=389 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15183,10 +14915,9 @@ COMPTE DE RESULTAT
 <!-- p. 390 -->
 <!-- entete-page: 390 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p390-t170 pages=390 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p390-t170 pages=390 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15202,10 +14933,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 323 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p390-t452 pages=390 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p390-t452 pages=390 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15238,10 +14968,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p391-t396 pages=391 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p391-t396 pages=391 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15262,10 +14991,9 @@ COMPTE DE RESULTAT
 <!-- p. 392 -->
 <!-- entete-page: 392 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p392-t170 pages=392 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p392-t170 pages=392 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15278,10 +15006,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 916 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p392-t402 pages=392 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p392-t402 pages=392 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15300,10 +15027,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 393 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 393 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p393-t170 pages=393 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p393-t170 pages=393 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15320,8 +15046,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p393-t473 pages=393 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p393-t473 pages=393 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15342,10 +15069,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 613 « Soutien aux prestations de l'aviation civile » de la mission « Contrôle et exploitation aériens »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p394-t234 pages=394 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p394-t234 pages=394 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15363,10 +15089,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 140 563 | Total : équilibre du CR | 140 563 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p394-t548 pages=394 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p394-t548 pages=394 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15382,10 +15107,9 @@ COMPTE DE RESULTAT
 <!-- p. 395 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 395 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p395-t170 pages=395 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p395-t170 pages=395 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15401,10 +15125,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 986 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p395-t452 pages=395 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p395-t452 pages=395 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15439,10 +15162,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 107 « Administration pénitentiaire » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p396-t425 pages=396 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p396-t425 pages=396 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15463,10 +15185,9 @@ COMPTE DE RESULTAT
 <!-- p. 397 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 397 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p397-t170 pages=397 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p397-t170 pages=397 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15479,10 +15200,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 991 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p397-t402 pages=397 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p397-t402 pages=397 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15501,10 +15221,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 398 -->
 <!-- entete-page: 398 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p398-t170 pages=398 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p398-t170 pages=398 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15520,8 +15239,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p398-t473 pages=398 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p398-t473 pages=398 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15539,10 +15259,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p399-t234 pages=399 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p399-t234 pages=399 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15560,10 +15279,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 541 116 | Total : équilibre du CR | 1 541 116 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p399-t548 pages=399 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p399-t548 pages=399 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15579,10 +15297,9 @@ COMPTE DE RESULTAT
 <!-- p. 400 -->
 <!-- entete-page: 400 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p400-t170 pages=400 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p400-t170 pages=400 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15598,10 +15315,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 226 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p400-t452 pages=400 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p400-t452 pages=400 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15638,10 +15354,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p401-t469 pages=401 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p401-t469 pages=401 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15662,10 +15377,9 @@ COMPTE DE RESULTAT
 <!-- p. 402 -->
 <!-- entete-page: 402 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p402-t170 pages=402 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p402-t170 pages=402 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15678,10 +15392,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 056 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p402-t402 pages=402 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p402-t402 pages=402 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15700,10 +15413,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 403 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 403 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p403-t170 pages=403 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p403-t170 pages=403 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15719,8 +15431,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p403-t473 pages=403 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p403-t473 pages=403 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15740,10 +15453,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p404-t244 pages=404 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p404-t244 pages=404 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15761,10 +15473,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 55 725 | Total : équilibre du CR | 55 725 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p404-t558 pages=404 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p404-t558 pages=404 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15780,10 +15491,9 @@ COMPTE DE RESULTAT
 <!-- p. 405 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 405 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p405-t170 pages=405 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p405-t170 pages=405 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15803,10 +15513,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 586 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p405-t452 pages=405 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p405-t452 pages=405 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15841,10 +15550,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p406-t440 pages=406 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p406-t440 pages=406 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15865,10 +15573,9 @@ COMPTE DE RESULTAT
 <!-- p. 407 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 407 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p407-t170 pages=407 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p407-t170 pages=407 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15881,10 +15588,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 038 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p407-t402 pages=407 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p407-t402 pages=407 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15903,10 +15609,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 408 -->
 <!-- entete-page: 408 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p408-t170 pages=408 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p408-t170 pages=408 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15923,8 +15628,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p408-t473 pages=408 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p408-t473 pages=408 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15942,10 +15648,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p409-t234 pages=409 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p409-t234 pages=409 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -15963,10 +15668,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 15 044 | Total : équilibre du CR | 15 044 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p409-t548 pages=409 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p409-t548 pages=409 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -15982,10 +15686,9 @@ COMPTE DE RESULTAT
 <!-- p. 410 -->
 <!-- entete-page: 410 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p410-t170 pages=410 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p410-t170 pages=410 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16001,10 +15704,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 675 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p410-t452 pages=410 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p410-t452 pages=410 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16039,10 +15741,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p411-t440 pages=411 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p411-t440 pages=411 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16063,10 +15764,9 @@ COMPTE DE RESULTAT
 <!-- p. 412 -->
 <!-- entete-page: 412 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p412-t170 pages=412 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p412-t170 pages=412 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16079,10 +15779,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 481 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p412-t402 pages=412 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p412-t402 pages=412 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16101,10 +15800,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 413 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 413 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p413-t170 pages=413 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p413-t170 pages=413 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16120,8 +15818,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p413-t473 pages=413 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p413-t473 pages=413 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16139,10 +15838,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p414-t234 pages=414 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p414-t234 pages=414 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16153,10 +15851,9 @@ COMPTE DE RESULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p414-t548 pages=414 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p414-t548 pages=414 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget | Ressources | Budget |
 | --- | --- | --- | --- |
@@ -16187,10 +15884,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquaculture » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p415-t384 pages=415 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p415-t384 pages=415 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16211,10 +15907,9 @@ COMPTE DE RESULTAT
 <!-- p. 416 -->
 <!-- entete-page: 416 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p416-t170 pages=416 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p416-t170 pages=416 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16227,10 +15922,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 838 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p416-t402 pages=416 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p416-t402 pages=416 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16253,10 +15947,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 417 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 417 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p417-t170 pages=417 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p417-t170 pages=417 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16272,8 +15965,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p417-t473 pages=417 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p417-t473 pages=417 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16289,10 +15983,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p418-t234 pages=418 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p418-t234 pages=418 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16310,10 +16003,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 13 288 | Total : équilibre du CR | 13 288 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p418-t548 pages=418 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p418-t548 pages=418 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16329,10 +16021,9 @@ COMPTE DE RESULTAT
 <!-- p. 419 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 419 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p419-t170 pages=419 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p419-t170 pages=419 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16348,10 +16039,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 181 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p419-t452 pages=419 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p419-t452 pages=419 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16386,10 +16076,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 176 « Police nationale » de la mission « Sécurités »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p420-t458 pages=420 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p420-t458 pages=420 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16410,10 +16099,9 @@ COMPTE DE RESULTAT
 <!-- p. 421 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 421 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p421-t170 pages=421 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p421-t170 pages=421 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16426,10 +16114,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 851 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p421-t402 pages=421 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p421-t402 pages=421 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16448,10 +16135,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 422 -->
 <!-- entete-page: 422 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p422-t170 pages=422 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p422-t170 pages=422 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16467,8 +16153,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p422-t473 pages=422 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p422-t473 pages=422 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16487,10 +16174,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p423-t234 pages=423 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p423-t234 pages=423 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16508,10 +16194,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 27 506 | Total : équilibre du CR | 27 506 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p423-t548 pages=423 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p423-t548 pages=423 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16527,10 +16212,9 @@ COMPTE DE RESULTAT
 <!-- p. 424 -->
 <!-- entete-page: 424 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p424-t170 pages=424 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p424-t170 pages=424 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16550,10 +16234,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 441 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p424-t452 pages=424 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p424-t452 pages=424 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16589,10 +16272,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p425-t440 pages=425 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p425-t440 pages=425 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16613,10 +16295,9 @@ COMPTE DE RESULTAT
 <!-- p. 426 -->
 <!-- entete-page: 426 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p426-t170 pages=426 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p426-t170 pages=426 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16629,10 +16310,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 352 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p426-t402 pages=426 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p426-t402 pages=426 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16654,10 +16334,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 427 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 427 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p427-t170 pages=427 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p427-t170 pages=427 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16674,8 +16353,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p427-t473 pages=427 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p427-t473 pages=427 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16693,10 +16373,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p428-t244 pages=428 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p428-t244 pages=428 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16714,10 +16393,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 28 872 | Total : équilibre du CR | 28 872 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p428-t558 pages=428 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p428-t558 pages=428 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16733,10 +16411,9 @@ COMPTE DE RESULTAT
 <!-- p. 429 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 429 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p429-t170 pages=429 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p429-t170 pages=429 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16755,10 +16432,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 219 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p429-t452 pages=429 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p429-t452 pages=429 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16793,10 +16469,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p430-t440 pages=430 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p430-t440 pages=430 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16816,10 +16491,9 @@ COMPTE DE RESULTAT
 <!-- p. 431 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 431 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p431-t170 pages=431 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p431-t170 pages=431 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16832,10 +16506,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 408 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p431-t402 pages=431 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p431-t402 pages=431 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16852,10 +16525,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 432 -->
 <!-- entete-page: 432 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p432-t170 pages=432 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p432-t170 pages=432 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16871,8 +16543,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p432-t473 pages=432 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p432-t473 pages=432 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16890,10 +16563,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p433-t234 pages=433 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p433-t234 pages=433 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16911,10 +16583,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 8 766 | Total : équilibre du CR | 8 766 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p433-t548 pages=433 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p433-t548 pages=433 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -16930,10 +16601,9 @@ COMPTE DE RESULTAT
 <!-- p. 434 -->
 <!-- entete-page: 434 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p434-t170 pages=434 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p434-t170 pages=434 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16947,10 +16617,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 099 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p434-t452 pages=434 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p434-t452 pages=434 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -16988,10 +16657,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p435-t478 pages=435 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p435-t478 pages=435 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17012,10 +16680,9 @@ COMPTE DE RESULTAT
 <!-- p. 436 -->
 <!-- entete-page: 436 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p436-t170 pages=436 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p436-t170 pages=436 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17028,10 +16695,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 13 568 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p436-t402 pages=436 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p436-t402 pages=436 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17050,10 +16716,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 437 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 437 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p437-t170 pages=437 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p437-t170 pages=437 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17070,8 +16735,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p437-t473 pages=437 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p437-t473 pages=437 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17091,10 +16757,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p438-t234 pages=438 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p438-t234 pages=438 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17112,10 +16777,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 140 766 | Total : équilibre du CR | 140 766 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p438-t548 pages=438 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p438-t548 pages=438 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17131,10 +16795,9 @@ COMPTE DE RESULTAT
 <!-- p. 439 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 439 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p439-t170 pages=439 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p439-t170 pages=439 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17150,10 +16813,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 263 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p439-t452 pages=439 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p439-t452 pages=439 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17189,10 +16851,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p440-t454 pages=440 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p440-t454 pages=440 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17213,10 +16874,9 @@ COMPTE DE RESULTAT
 <!-- p. 441 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 441 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p441-t170 pages=441 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p441-t170 pages=441 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17229,10 +16889,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 500 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p441-t402 pages=441 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p441-t402 pages=441 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17251,10 +16910,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 442 -->
 <!-- entete-page: 442 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p442-t170 pages=442 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p442-t170 pages=442 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17270,8 +16928,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p442-t473 pages=442 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p442-t473 pages=442 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17292,10 +16951,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p443-t234 pages=443 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p443-t234 pages=443 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17313,10 +16971,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 22 391 | Total : équilibre du CR | 22 391 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p443-t548 pages=443 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p443-t548 pages=443 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17332,10 +16989,9 @@ COMPTE DE RESULTAT
 <!-- p. 444 -->
 <!-- entete-page: 444 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p444-t170 pages=444 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p444-t170 pages=444 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17351,10 +17007,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 382 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p444-t452 pages=444 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p444-t452 pages=444 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17389,10 +17044,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p445-t448 pages=445 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p445-t448 pages=445 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17413,10 +17067,9 @@ COMPTE DE RESULTAT
 <!-- p. 446 -->
 <!-- entete-page: 446 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p446-t170 pages=446 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p446-t170 pages=446 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17429,10 +17082,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 108 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p446-t402 pages=446 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p446-t402 pages=446 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17449,10 +17101,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 447 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 447 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p447-t170 pages=447 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p447-t170 pages=447 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17468,8 +17119,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p447-t473 pages=447 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p447-t473 pages=447 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17489,10 +17141,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p448-t234 pages=448 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p448-t234 pages=448 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17510,10 +17161,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 66 920 | Total : équilibre du CR | 66 920 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p448-t548 pages=448 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p448-t548 pages=448 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17529,10 +17179,9 @@ COMPTE DE RESULTAT
 <!-- p. 449 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 449 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p449-t170 pages=449 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p449-t170 pages=449 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17548,10 +17197,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 8 218 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p449-t452 pages=449 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p449-t452 pages=449 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17587,10 +17235,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p450-t477 pages=450 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p450-t477 pages=450 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17611,10 +17258,9 @@ COMPTE DE RESULTAT
 <!-- p. 451 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 451 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p451-t170 pages=451 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p451-t170 pages=451 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17627,10 +17273,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 12 000 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p451-t402 pages=451 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p451-t402 pages=451 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17647,10 +17292,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 452 -->
 <!-- entete-page: 452 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p452-t170 pages=452 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p452-t170 pages=452 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17666,8 +17310,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p452-t473 pages=452 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p452-t473 pages=452 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17684,10 +17329,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p453-t234 pages=453 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p453-t234 pages=453 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17704,10 +17348,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 15 876 | Total : équilibre du CR | 15 876 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p453-t548 pages=453 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p453-t548 pages=453 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17722,10 +17365,9 @@ COMPTE DE RESULTAT
 <!-- p. 454 -->
 <!-- entete-page: 454 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p454-t170 pages=454 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p454-t170 pages=454 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17741,10 +17383,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 579 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p454-t452 pages=454 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p454-t452 pages=454 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17780,10 +17421,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p455-t454 pages=455 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p455-t454 pages=455 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17804,10 +17444,9 @@ COMPTE DE RESULTAT
 <!-- p. 456 -->
 <!-- entete-page: 456 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p456-t170 pages=456 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p456-t170 pages=456 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17820,10 +17459,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 31 400 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p456-t402 pages=456 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p456-t402 pages=456 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17840,10 +17478,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 457 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 457 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p457-t170 pages=457 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p457-t170 pages=457 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17859,8 +17496,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p457-t473 pages=457 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p457-t473 pages=457 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17878,10 +17516,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p458-t234 pages=458 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p458-t234 pages=458 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17899,10 +17536,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 10 752 | Total : équilibre du CR | 10 752 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p458-t548 pages=458 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p458-t548 pages=458 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -17918,10 +17554,9 @@ COMPTE DE RESULTAT
 <!-- p. 459 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 459 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p459-t170 pages=459 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p459-t170 pages=459 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17937,10 +17572,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 080 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p459-t452 pages=459 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p459-t452 pages=459 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17976,10 +17610,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p460-t463 pages=460 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p460-t463 pages=460 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -17999,10 +17632,9 @@ COMPTE DE RESULTAT
 <!-- p. 461 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 461 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p461-t170 pages=461 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p461-t170 pages=461 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18014,10 +17646,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 371 | Total des ressources Diminution du fonds de roulement | 371 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p461-t402 pages=461 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p461-t402 pages=461 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18036,10 +17667,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 462 -->
 <!-- entete-page: 462 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p462-t170 pages=462 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p462-t170 pages=462 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18056,8 +17686,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p462-t473 pages=462 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p462-t473 pages=462 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18074,10 +17705,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p463-t234 pages=463 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p463-t234 pages=463 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18095,10 +17725,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 33 131 | Total : équilibre du CR | 33 131 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p463-t548 pages=463 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p463-t548 pages=463 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18114,10 +17743,9 @@ COMPTE DE RESULTAT
 <!-- p. 464 -->
 <!-- entete-page: 464 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p464-t170 pages=464 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p464-t170 pages=464 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18131,10 +17759,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 293 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p464-t452 pages=464 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p464-t452 pages=464 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18171,10 +17798,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p465-t454 pages=465 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p465-t454 pages=465 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18195,10 +17821,9 @@ COMPTE DE RESULTAT
 <!-- p. 466 -->
 <!-- entete-page: 466 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p466-t170 pages=466 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p466-t170 pages=466 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18211,10 +17836,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 017 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p466-t402 pages=466 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p466-t402 pages=466 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18233,10 +17857,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 467 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 467 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p467-t170 pages=467 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p467-t170 pages=467 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18252,8 +17875,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p467-t473 pages=467 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p467-t473 pages=467 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18272,10 +17896,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p468-t234 pages=468 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p468-t234 pages=468 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2024 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18287,10 +17910,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 379 600 | Total : équilibre du CR | 379 600 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p468-t548 pages=468 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p468-t548 pages=468 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18305,10 +17927,9 @@ COMPTE DE RESULTAT
 <!-- p. 469 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 469 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p469-t170 pages=469 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p469-t170 pages=469 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18324,10 +17945,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 124 100 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p469-t452 pages=469 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p469-t452 pages=469 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18367,10 +17987,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p470-t568 pages=470 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p470-t568 pages=470 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18390,10 +18009,9 @@ COMPTE DE RESULTAT
 <!-- p. 471 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 471 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p471-t183 pages=471 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p471-t183 pages=471 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18407,8 +18025,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p471-t436 pages=471 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p471-t436 pages=471 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18423,10 +18042,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p472-t234 pages=472 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p472-t234 pages=472 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18443,10 +18061,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 7 032 600 | Total : équilibre du CR | 7 032 600 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p472-t548 pages=472 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p472-t548 pages=472 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18476,10 +18093,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p473-t394 pages=473 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p473-t394 pages=473 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18497,10 +18113,9 @@ COMPTE DE RESULTAT
 <!-- p. 474 -->
 <!-- entete-page: 474 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p474-t170 pages=474 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p474-t170 pages=474 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18513,10 +18128,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 31 292 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p474-t402 pages=474 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p474-t402 pages=474 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18535,10 +18149,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 475 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 475 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p475-t170 pages=475 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p475-t170 pages=475 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18555,8 +18168,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p475-t473 pages=475-476 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p475-t473 pages=475-476 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18593,10 +18207,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p476-t497 pages=476 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p476-t497 pages=476 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18617,10 +18230,9 @@ COMPTE DE RESULTAT
 <!-- p. 477 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 477 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p477-t170 pages=477 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p477-t170 pages=477 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18632,10 +18244,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 1 378 | Total des ressources Diminution du fonds de roulement | 1 378 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p477-t402 pages=477 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p477-t402 pages=477 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18653,10 +18264,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 478 -->
 <!-- entete-page: 478 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p478-t170 pages=478 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p478-t170 pages=478 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins › Solde budgétaire (déficit) | Budget Initial 2024 | Financement › Solde budgétaire (excédent) | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18671,8 +18281,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p478-t473 pages=478 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p478-t473 pages=478 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18691,10 +18302,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p479-t244 pages=479 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p479-t244 pages=479 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18712,10 +18322,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 16 909 | Total : équilibre du CR | 16 909 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p479-t558 pages=479 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p479-t558 pages=479 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18756,10 +18365,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p480-t545 pages=480 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p480-t545 pages=480 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2024 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2024 › 6 196 6 196 |
 | --- | --- | --- | --- |
@@ -18776,10 +18384,9 @@ COMPTE DE RESULTAT
 <!-- p. 481 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 481 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p481-t170 pages=481 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p481-t170 pages=481 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18793,8 +18400,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p481-t423 pages=481 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p481-t423 pages=481 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18810,10 +18418,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p482-t244 pages=482 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p482-t244 pages=482 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18830,10 +18437,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 26 699 | Total : équilibre du CR | 26 699 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p482-t558 pages=482 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p482-t558 pages=482 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18848,10 +18454,9 @@ COMPTE DE RESULTAT
 <!-- p. 483 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 483 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p483-t170 pages=483 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p483-t170 pages=483 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18867,10 +18472,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 798 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p483-t452 pages=483 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p483-t452 pages=483 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18909,10 +18513,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 304 « Inclusion sociale et protection des personnes » de la mission « Solidarité, insertion et égalité des chances »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p484-t508 pages=484 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p484-t508 pages=484 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18932,10 +18535,9 @@ COMPTE DE RESULTAT
 <!-- p. 485 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 485 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p485-t170 pages=485 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p485-t170 pages=485 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -18947,10 +18549,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 2 773 | Total des ressources Diminution du fonds de roulement | 2 773 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p485-t402 pages=485 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p485-t402 pages=485 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18969,10 +18570,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 486 -->
 <!-- entete-page: 486 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p486-t170 pages=486 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p486-t170 pages=486 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -18988,8 +18588,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p486-t473 pages=486 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p486-t473 pages=486 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19004,10 +18605,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p487-t244 pages=487 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p487-t244 pages=487 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19018,10 +18618,9 @@ COMPTE DE RESULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p487-t558 pages=487 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p487-t558 pages=487 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget | Ressources | Budget |
 | --- | --- | --- | --- |
@@ -19058,10 +18657,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p488-t499 pages=488 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p488-t499 pages=488 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19079,10 +18677,9 @@ COMPTE DE RESULTAT
 <!-- p. 489 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 489 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p489-t170 pages=489 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p489-t170 pages=489 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19097,8 +18694,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p489-t423 pages=489 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p489-t423 pages=489 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -19114,10 +18712,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p490-t234 pages=490 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p490-t234 pages=490 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19135,10 +18732,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 35 237 | Total : équilibre du CR | 35 237 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p490-t548 pages=490 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p490-t548 pages=490 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19172,10 +18768,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p491-t453 pages=491 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p491-t453 pages=491 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19196,10 +18791,9 @@ COMPTE DE RESULTAT
 <!-- p. 492 -->
 <!-- entete-page: 492 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p492-t170 pages=492 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p492-t170 pages=492 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19212,10 +18806,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 25 510 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p492-t402 pages=492 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p492-t402 pages=492 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19234,10 +18827,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 493 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 493 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p493-t170 pages=493 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p493-t170 pages=493 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19253,8 +18845,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p493-t473 pages=493 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p493-t473 pages=493 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19272,10 +18865,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p494-t234 pages=494 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p494-t234 pages=494 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19292,10 +18884,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 699 | Total : équilibre du CR | 1 699 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p494-t548 pages=494 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p494-t548 pages=494 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois › Insuffisance d'autofinancement | Budget › Initial › 2024 | Ressources › Capacité d'autofinancement | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19330,10 +18921,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p495-t496 pages=495 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p495-t496 pages=495 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19354,10 +18944,9 @@ COMPTE DE RESULTAT
 <!-- p. 496 -->
 <!-- entete-page: 496 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p496-t170 pages=496 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p496-t170 pages=496 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19370,10 +18959,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 7 265 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p496-t402 pages=496 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p496-t402 pages=496 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19392,10 +18980,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 497 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 497 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p497-t170 pages=497 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p497-t170 pages=497 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19411,8 +18998,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p497-t473 pages=497-498 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p497-t473 pages=497-498 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19448,10 +19036,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p499-t244 pages=499 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p499-t244 pages=499 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19469,10 +19056,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 298 496 | Total : équilibre du CR | 298 496 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p499-t558 pages=499 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p499-t558 pages=499 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19510,10 +19096,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p500-t511 pages=500 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p500-t511 pages=500 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19534,10 +19119,9 @@ COMPTE DE RESULTAT
 <!-- p. 501 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 501 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p501-t170 pages=501 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p501-t170 pages=501 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19550,10 +19134,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 25 008 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p501-t402 pages=501 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p501-t402 pages=501 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19572,10 +19155,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 502 -->
 <!-- entete-page: 502 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p502-t170 pages=502 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p502-t170 pages=502 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19591,8 +19173,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p502-t473 pages=502 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p502-t473 pages=502 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19609,10 +19192,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p503-t244 pages=503 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p503-t244 pages=503 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19630,10 +19212,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 193 388 | Total : équilibre du CR | 193 388 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p503-t558 pages=503 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p503-t558 pages=503 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19649,10 +19230,9 @@ COMPTE DE RESULTAT
 <!-- p. 504 -->
 <!-- entete-page: 504 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p504-t170 pages=504 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p504-t170 pages=504 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19668,10 +19248,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 665 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p504-t452 pages=504 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p504-t452 pages=504 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19708,10 +19287,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p505-t505 pages=505 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p505-t505 pages=505 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19732,10 +19310,9 @@ COMPTE DE RESULTAT
 <!-- p. 506 -->
 <!-- entete-page: 506 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p506-t170 pages=506 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p506-t170 pages=506 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19748,10 +19325,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 47 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p506-t402 pages=506 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p506-t402 pages=506 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19768,10 +19344,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 507 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 507 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p507-t170 pages=507 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p507-t170 pages=507 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19787,8 +19362,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p507-t473 pages=507 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p507-t473 pages=507 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19806,10 +19382,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p508-t244 pages=508 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p508-t244 pages=508 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19827,10 +19402,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 26 082 | Total : équilibre du CR | 26 082 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p508-t558 pages=508 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p508-t558 pages=508 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19845,10 +19419,9 @@ COMPTE DE RESULTAT
 <!-- p. 509 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 509 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p509-t170 pages=509 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p509-t170 pages=509 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19864,10 +19437,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 629 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p509-t452 pages=509 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p509-t452 pages=509 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19911,10 +19483,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et offre de soins » de la mission « Santé »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p510-t571 pages=510 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p510-t571 pages=510 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19934,10 +19505,9 @@ COMPTE DE RESULTAT
 <!-- p. 511 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 511 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p511-t183 pages=511 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p511-t183 pages=511 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -19949,10 +19519,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 9 109 | Total des ressources Diminution du fonds de roulement | 9 109 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p511-t416 pages=511 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p511-t416 pages=511 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19971,10 +19540,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 512 -->
 <!-- entete-page: 512 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p512-t170 pages=512 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p512-t170 pages=512 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -19990,8 +19558,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p512-t473 pages=512 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p512-t473 pages=512 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20016,10 +19585,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p513-t244 pages=513 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p513-t244 pages=513 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20037,10 +19605,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 31 725 | Total : équilibre du CR | 31 725 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p513-t558 pages=513 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p513-t558 pages=513 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20056,10 +19623,9 @@ COMPTE DE RESULTAT
 <!-- p. 514 -->
 <!-- entete-page: 514 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p514-t170 pages=514 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p514-t170 pages=514 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20074,10 +19640,9 @@ COMPTE DE RESULTAT
 |  |  | Total des financements | 7 322 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p514-t452 pages=514 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p514-t452 pages=514 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20099,10 +19664,9 @@ DEPENSES DE L'EPST
 <!-- p. 515 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 515 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p515-t170 pages=515 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p515-t170 pages=515 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2024 |
 | --- | --- |
@@ -20117,10 +19681,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p515-t492 pages=515 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p515-t492 pages=515 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20141,10 +19704,9 @@ COMPTE DE RESULTAT
 <!-- p. 516 -->
 <!-- entete-page: 516 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p516-t170 pages=516 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p516-t170 pages=516 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20157,10 +19719,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 281 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p516-t402 pages=516 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p516-t402 pages=516 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20179,10 +19740,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 517 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 517 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p517-t170 pages=517 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p517-t170 pages=517 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20198,8 +19758,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p517-t473 pages=517 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p517-t473 pages=517 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20219,10 +19780,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de l'agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p518-t244 pages=518 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p518-t244 pages=518 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20240,10 +19800,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 2 334 | Total : équilibre du CR | 2 334 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p518-t558 pages=518 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p518-t558 pages=518 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20259,10 +19818,9 @@ COMPTE DE RESULTAT
 <!-- p. 519 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 519 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p519-t170 pages=519 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p519-t170 pages=519 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20276,10 +19834,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 439 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p519-t452 pages=519 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p519-t452 pages=519 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20314,10 +19871,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p520-t450 pages=520 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p520-t450 pages=520 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20338,10 +19894,9 @@ COMPTE DE RESULTAT
 <!-- p. 521 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 521 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p521-t170 pages=521 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p521-t170 pages=521 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20354,10 +19909,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 006 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p521-t402 pages=521 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p521-t402 pages=521 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20376,10 +19930,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 522 -->
 <!-- entete-page: 522 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p522-t170 pages=522 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p522-t170 pages=522 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20395,8 +19948,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p522-t473 pages=522 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p522-t473 pages=522 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20414,10 +19968,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p523-t234 pages=523 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p523-t234 pages=523 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20435,10 +19988,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 11 308 | Total : équilibre du CR | 11 308 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p523-t548 pages=523 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p523-t548 pages=523 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20454,10 +20006,9 @@ COMPTE DE RESULTAT
 <!-- p. 524 -->
 <!-- entete-page: 524 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p524-t170 pages=524 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p524-t170 pages=524 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20473,10 +20024,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 787 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p524-t452 pages=524 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p524-t452 pages=524 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20512,10 +20062,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p525-t448 pages=525 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p525-t448 pages=525 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2024 › 57 000 1 077 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20533,10 +20082,9 @@ COMPTE DE RESULTAT
 <!-- p. 526 -->
 <!-- entete-page: 526 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p526-t170 pages=526 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p526-t170 pages=526 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20548,10 +20096,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 38 257 | Total des ressources Diminution du fonds de roulement | 38 257 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p526-t402 pages=526 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p526-t402 pages=526 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20568,10 +20115,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 527 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 527 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p527-t170 pages=527 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p527-t170 pages=527 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20587,8 +20133,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p527-t473 pages=527 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p527-t473 pages=527 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20606,10 +20153,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p528-t244 pages=528 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p528-t244 pages=528 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20627,10 +20173,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 156 834 | Total : équilibre du CR | 1 156 834 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p528-t558 pages=528 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p528-t558 pages=528 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20646,10 +20191,9 @@ COMPTE DE RESULTAT
 <!-- p. 529 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 529 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p529-t170 pages=529 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p529-t170 pages=529 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20663,10 +20207,9 @@ COMPTE DE RESULTAT
 | Total des besoins | 97 690 | Total des financements | 97 690 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p529-t452 pages=529 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p529-t452 pages=529 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20689,10 +20232,9 @@ DEPENSES DE L'EPST
 <!-- p. 530 -->
 <!-- entete-page: 530 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p530-t170 pages=530 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p530-t170 pages=530 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2024 |
 | --- | --- |
@@ -20707,10 +20249,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p530-t492 pages=530 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p530-t492 pages=530 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20731,10 +20272,9 @@ COMPTE DE RESULTAT
 <!-- p. 531 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 531 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p531-t170 pages=531 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p531-t170 pages=531 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20747,10 +20287,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 18 617 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p531-t402 pages=531 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p531-t402 pages=531 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20769,10 +20308,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 532 -->
 <!-- entete-page: 532 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p532-t170 pages=532 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p532-t170 pages=532 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20788,8 +20326,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p532-t473 pages=532 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p532-t473 pages=532 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20808,10 +20347,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p533-t244 pages=533 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p533-t244 pages=533 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20829,10 +20367,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 351 227 | Total : équilibre du CR | 351 227 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p533-t558 pages=533 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p533-t558 pages=533 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20848,10 +20385,9 @@ COMPTE DE RESULTAT
 <!-- p. 534 -->
 <!-- entete-page: 534 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p534-t170 pages=534 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p534-t170 pages=534 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20865,10 +20401,9 @@ COMPTE DE RESULTAT
 | Total des besoins | 43 705 | Total des financements | 43 705 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p534-t452 pages=534 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p534-t452 pages=534 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20893,10 +20428,9 @@ DEPENSES DE L'EPST
 <!-- p. 535 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 535 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p535-t170 pages=535 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p535-t170 pages=535 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2024 |
 | --- | --- |
@@ -20911,10 +20445,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p535-t492 pages=535 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p535-t492 pages=535 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20932,10 +20465,9 @@ COMPTE DE RESULTAT
 <!-- p. 536 -->
 <!-- entete-page: 536 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p536-t170 pages=536 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p536-t170 pages=536 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -20948,10 +20480,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 425 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p536-t402 pages=536 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p536-t402 pages=536 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20970,10 +20501,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 537 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 537 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p537-t170 pages=537 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p537-t170 pages=537 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -20989,8 +20519,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p537-t473 pages=537 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p537-t473 pages=537 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21017,10 +20548,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p538-t298 pages=538 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p538-t298 pages=538 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21038,10 +20568,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 261 128 | Total : équilibre du CR | 1 261 128 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p538-t612 pages=538 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p538-t612 pages=538 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21057,10 +20586,9 @@ COMPTE DE RESULTAT
 <!-- p. 539 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 539 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p539-t170 pages=539 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p539-t170 pages=539 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21075,10 +20603,9 @@ COMPTE DE RESULTAT
 |  |  | Total des financements | 217 663 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p539-t452 pages=539 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p539-t452 pages=539 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -21101,10 +20628,9 @@ DEPENSES DE L'EPST
 <!-- p. 540 -->
 <!-- entete-page: 540 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p540-t170 pages=540 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p540-t170 pages=540 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2024 |
 | --- | --- |
@@ -21119,10 +20645,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p540-t492 pages=540 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p540-t492 pages=540 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21143,10 +20668,9 @@ COMPTE DE RESULTAT
 <!-- p. 541 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 541 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p541-t170 pages=541 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p541-t170 pages=541 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21158,10 +20682,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 8 125 | Total des ressources Diminution du fonds de roulement | 8 125 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p541-t402 pages=541 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p541-t402 pages=541 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21180,10 +20703,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 542 -->
 <!-- entete-page: 542 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p542-t170 pages=542 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p542-t170 pages=542 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21199,8 +20721,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p542-t473 pages=542 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p542-t473 pages=542 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21221,10 +20744,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p543-t234 pages=543 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p543-t234 pages=543 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21242,10 +20764,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 36 287 | Total : équilibre du CR | 36 287 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p543-t548 pages=543 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p543-t548 pages=543 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21261,10 +20782,9 @@ COMPTE DE RESULTAT
 <!-- p. 544 -->
 <!-- entete-page: 544 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p544-t170 pages=544 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p544-t170 pages=544 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21278,10 +20798,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 375 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p544-t452 pages=544 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p544-t452 pages=544 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21316,10 +20835,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p545-t425 pages=545 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p545-t425 pages=545 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21340,10 +20858,9 @@ COMPTE DE RESULTAT
 <!-- p. 546 -->
 <!-- entete-page: 546 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p546-t170 pages=546 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p546-t170 pages=546 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21356,10 +20873,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 893 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p546-t402 pages=546 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p546-t402 pages=546 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21376,10 +20892,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 547 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 547 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p547-t170 pages=547 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p547-t170 pages=547 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21396,8 +20911,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p547-t473 pages=547 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p547-t473 pages=547 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21415,10 +20931,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p548-t244 pages=548 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p548-t244 pages=548 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21436,10 +20951,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 23 472 | Total : équilibre du CR | 23 472 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p548-t558 pages=548 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p548-t558 pages=548 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21454,10 +20968,9 @@ COMPTE DE RESULTAT
 <!-- p. 549 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 549 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p549-t170 pages=549 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p549-t170 pages=549 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21473,10 +20986,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 995 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p549-t452 pages=549 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p549-t452 pages=549 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21511,10 +21023,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p550-t448 pages=550 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p550-t448 pages=550 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21535,10 +21046,9 @@ COMPTE DE RESULTAT
 <!-- p. 551 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 551 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p551-t170 pages=551 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p551-t170 pages=551 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21551,10 +21061,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 475 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p551-t402 pages=551 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p551-t402 pages=551 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21573,10 +21082,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 552 -->
 <!-- entete-page: 552 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p552-t170 pages=552 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p552-t170 pages=552 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21592,8 +21100,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p552-t473 pages=552 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p552-t473 pages=552 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21608,10 +21117,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p553-t234 pages=553 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p553-t234 pages=553 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21629,10 +21137,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 52 434 | Total : équilibre du CR | 52 434 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p553-t548 pages=553 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p553-t548 pages=553 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21648,10 +21155,9 @@ COMPTE DE RESULTAT
 <!-- p. 554 -->
 <!-- entete-page: 554 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p554-t170 pages=554 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p554-t170 pages=554 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21667,10 +21173,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 880 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p554-t452 pages=554 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p554-t452 pages=554 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21704,10 +21209,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p555-t435 pages=555 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p555-t435 pages=555 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21727,10 +21231,9 @@ COMPTE DE RESULTAT
 <!-- p. 556 -->
 <!-- entete-page: 556 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p556-t170 pages=556 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p556-t170 pages=556 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21743,10 +21246,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 9 207 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p556-t402 pages=556 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p556-t402 pages=556 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21764,10 +21266,9 @@ COMPTE DE RESULTAT
 <!-- p. 557 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 557 -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p557-t170 pages=557 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p557-t170 pages=557 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -21789,10 +21290,9 @@ DEPENSES DE L'EPST
 | Total des dépenses | 297 477 | 296 449 |
 <!-- /tableau -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p557-t484 pages=557 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p557-t484 pages=557 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2024 |
 | --- | --- |
@@ -21810,10 +21310,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p558-t244 pages=558 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p558-t244 pages=558 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21831,10 +21330,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 325 811 | Total : équilibre du CR | 325 811 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p558-t558 pages=558 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p558-t558 pages=558 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21850,10 +21348,9 @@ COMPTE DE RESULTAT
 <!-- p. 559 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 559 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p559-t170 pages=559 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p559-t170 pages=559 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21869,10 +21366,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 18 358 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p559-t452 pages=559 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p559-t452 pages=559 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21919,10 +21415,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p561-t234 pages=561 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p561-t234 pages=561 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -21940,10 +21435,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 75 345 | Total : équilibre du CR | 75 345 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p561-t548 pages=561 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p561-t548 pages=561 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -21959,10 +21453,9 @@ COMPTE DE RESULTAT
 <!-- p. 562 -->
 <!-- entete-page: 562 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p562-t170 pages=562 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p562-t170 pages=562 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21982,10 +21475,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 731 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p562-t452 pages=562 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p562-t452 pages=562 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22020,10 +21512,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission « Outre-mer »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p563-t440 pages=563 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p563-t440 pages=563 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22043,10 +21534,9 @@ COMPTE DE RESULTAT
 <!-- p. 564 -->
 <!-- entete-page: 564 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p564-t170 pages=564 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p564-t170 pages=564 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22059,10 +21549,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 303 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p564-t402 pages=564 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p564-t402 pages=564 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22081,10 +21570,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 565 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 565 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p565-t170 pages=565 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p565-t170 pages=565 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22100,8 +21588,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p565-t473 pages=565 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p565-t473 pages=565 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22120,10 +21609,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p566-t244 pages=566 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p566-t244 pages=566 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22141,10 +21629,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 76 564 | Total : équilibre du CR | 76 564 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p566-t558 pages=566 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p566-t558 pages=566 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22177,10 +21664,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p567-t438 pages=567 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p567-t438 pages=567 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22201,10 +21687,9 @@ COMPTE DE RESULTAT
 <!-- p. 568 -->
 <!-- entete-page: 568 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p568-t170 pages=568 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p568-t170 pages=568 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22216,10 +21701,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 25 912 | Total des ressources Diminution du fonds de roulement | 25 912 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p568-t402 pages=568 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p568-t402 pages=568 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22237,10 +21721,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 569 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 569 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p569-t170 pages=569 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p569-t170 pages=569 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins › Solde budgétaire (déficit) › Remboursements d'emprunts (capital), nouveaux prêts (capital), dépôts et cautionnements | Budget Initial 2024 | Financement › Solde budgétaire (excédent) › Nouveaux emprunts (capital), remboursements de prêts (capital), dépôts et cautionnements | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22254,8 +21737,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p569-t473 pages=569 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p569-t473 pages=569 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22278,10 +21762,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p570-t234 pages=570 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p570-t234 pages=570 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22296,10 +21779,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 4 458 | Total : équilibre du CR | 4 458 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p570-t548 pages=570 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p570-t548 pages=570 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22315,10 +21797,9 @@ COMPTE DE RESULTAT
 <!-- p. 571 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 571 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p571-t170 pages=571 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p571-t170 pages=571 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22332,10 +21813,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 217 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p571-t452 pages=571 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p571-t452 pages=571 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22370,10 +21850,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p572-t448 pages=572 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p572-t448 pages=572 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22394,10 +21873,9 @@ COMPTE DE RESULTAT
 <!-- p. 573 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 573 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p573-t170 pages=573 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p573-t170 pages=573 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22410,10 +21888,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 432 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p573-t402 pages=573 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p573-t402 pages=573 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22430,10 +21907,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 574 -->
 <!-- entete-page: 574 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p574-t170 pages=574 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p574-t170 pages=574 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22449,8 +21925,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p574-t473 pages=574 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p574-t473 pages=574 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22469,10 +21946,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p575-t234 pages=575 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p575-t234 pages=575 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22490,10 +21966,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 86 723 | Total : équilibre du CR | 86 723 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p575-t548 pages=575 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p575-t548 pages=575 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22509,10 +21984,9 @@ COMPTE DE RESULTAT
 <!-- p. 576 -->
 <!-- entete-page: 576 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p576-t170 pages=576 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p576-t170 pages=576 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22528,10 +22002,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 14 158 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p576-t452 pages=576 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p576-t452 pages=576 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22568,10 +22041,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p577-t454 pages=577 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p577-t454 pages=577 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22592,10 +22064,9 @@ COMPTE DE RESULTAT
 <!-- p. 578 -->
 <!-- entete-page: 578 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p578-t170 pages=578 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p578-t170 pages=578 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22608,10 +22079,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 2 662 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p578-t402 pages=578 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p578-t402 pages=578 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22630,10 +22100,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 579 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 579 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p579-t170 pages=579 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p579-t170 pages=579 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22649,8 +22118,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p579-t473 pages=579 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p579-t473 pages=579 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22668,10 +22138,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p580-t234 pages=580 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p580-t234 pages=580 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22689,10 +22158,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 23 647 | Total : équilibre du CR | 23 647 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p580-t548 pages=580 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p580-t548 pages=580 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22708,10 +22176,9 @@ COMPTE DE RESULTAT
 <!-- p. 581 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 581 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p581-t170 pages=581 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p581-t170 pages=581 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22725,10 +22192,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 190 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p581-t452 pages=581 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p581-t452 pages=581 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22784,10 +22250,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p583-t234 pages=583 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p583-t234 pages=583 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22805,10 +22270,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 43 542 | Total : équilibre du CR | 43 542 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p583-t548 pages=583 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p583-t548 pages=583 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22839,10 +22303,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p584-t399 pages=584 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p584-t399 pages=584 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22863,10 +22326,9 @@ COMPTE DE RESULTAT
 <!-- p. 585 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 585 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p585-t170 pages=585 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p585-t170 pages=585 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22879,10 +22341,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 16 276 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p585-t402 pages=585 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p585-t402 pages=585 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22901,10 +22362,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 586 -->
 <!-- entete-page: 586 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p586-t170 pages=586 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p586-t170 pages=586 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22920,8 +22380,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p586-t473 pages=586 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p586-t473 pages=586 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22940,10 +22401,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p587-t234 pages=587 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p587-t234 pages=587 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -22958,10 +22418,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 11 597 | Total : équilibre du CR | 11 597 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p587-t548 pages=587 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p587-t548 pages=587 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -22977,10 +22436,9 @@ COMPTE DE RESULTAT
 <!-- p. 588 -->
 <!-- entete-page: 588 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p588-t170 pages=588 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p588-t170 pages=588 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22996,10 +22454,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 507 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p588-t452 pages=588 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p588-t452 pages=588 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23035,10 +22492,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p589-t463 pages=589 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p589-t463 pages=589 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23058,10 +22514,9 @@ COMPTE DE RESULTAT
 <!-- p. 590 -->
 <!-- entete-page: 590 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p590-t170 pages=590 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p590-t170 pages=590 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23074,10 +22529,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 126 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p590-t402 pages=590 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p590-t402 pages=590 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23096,10 +22550,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 591 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 591 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p591-t170 pages=591 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p591-t170 pages=591 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23115,8 +22568,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p591-t473 pages=591 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p591-t473 pages=591 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23135,10 +22589,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p592-t234 pages=592 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p592-t234 pages=592 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23156,10 +22609,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 21 904 | Total : équilibre du CR | 21 904 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p592-t548 pages=592 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p592-t548 pages=592 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23175,10 +22627,9 @@ COMPTE DE RESULTAT
 <!-- p. 593 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 593 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p593-t170 pages=593 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p593-t170 pages=593 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23194,10 +22645,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 625 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p593-t452 pages=593 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p593-t452 pages=593 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23233,10 +22683,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p594-t472 pages=594 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p594-t472 pages=594 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23257,10 +22706,9 @@ COMPTE DE RESULTAT
 <!-- p. 595 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 595 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p595-t170 pages=595 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p595-t170 pages=595 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23273,10 +22721,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 892 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p595-t402 pages=595 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p595-t402 pages=595 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23295,10 +22742,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 596 -->
 <!-- entete-page: 596 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p596-t170 pages=596 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p596-t170 pages=596 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23314,8 +22760,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p596-t473 pages=596 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p596-t473 pages=596 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23334,10 +22781,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p597-t244 pages=597 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p597-t244 pages=597 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23354,10 +22800,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 13 290 | Total : équilibre du CR | 13 290 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p597-t558 pages=597 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p597-t558 pages=597 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23373,10 +22818,9 @@ COMPTE DE RESULTAT
 <!-- p. 598 -->
 <!-- entete-page: 598 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p598-t170 pages=598 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p598-t170 pages=598 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23390,10 +22834,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 268 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p598-t452 pages=598 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p598-t452 pages=598 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23429,10 +22872,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p599-t454 pages=599 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p599-t454 pages=599 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23453,10 +22895,9 @@ COMPTE DE RESULTAT
 <!-- p. 600 -->
 <!-- entete-page: 600 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p600-t170 pages=600 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p600-t170 pages=600 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23469,10 +22910,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 1 381 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p600-t402 pages=600 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p600-t402 pages=600 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23490,10 +22930,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 601 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 601 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p601-t170 pages=601 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p601-t170 pages=601 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins › Solde budgétaire (déficit) › Remboursements d'emprunts (capital), nouveaux prêts (capital), dépôts et cautionnements | Budget Initial 2024 | Financement › Solde budgétaire (excédent) › Nouveaux emprunts (capital), remboursements de prêts (capital), dépôts et cautionnements | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23507,8 +22946,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p601-t473 pages=601 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p601-t473 pages=601 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23528,10 +22968,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p602-t234 pages=602 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p602-t234 pages=602 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23548,10 +22987,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 4 821 | Total : équilibre du CR | 4 821 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p602-t548 pages=602 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p602-t548 pages=602 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23567,10 +23005,9 @@ COMPTE DE RESULTAT
 <!-- p. 603 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 603 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p603-t170 pages=603 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p603-t170 pages=603 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23586,10 +23023,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 554 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p603-t452 pages=603 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p603-t452 pages=603 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23623,10 +23059,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 104 « Intégration et accès à la nationalité française » de la mission « Immigration, asile et intégration »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p604-t425 pages=604 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p604-t425 pages=604 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23647,10 +23082,9 @@ COMPTE DE RESULTAT
 <!-- p. 605 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 605 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p605-t170 pages=605 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p605-t170 pages=605 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23663,10 +23097,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 2 686 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p605-t402 pages=605 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p605-t402 pages=605 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23685,10 +23118,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 606 -->
 <!-- entete-page: 606 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p606-t170 pages=606 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p606-t170 pages=606 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23705,8 +23137,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p606-t473 pages=606 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p606-t473 pages=606 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23725,10 +23158,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 303 « Immigration et asile » de la mission « Immigration, asile et intégration »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p607-t234 pages=607 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p607-t234 pages=607 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23746,10 +23178,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 103 263 | Total : équilibre du CR | 103 263 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p607-t548 pages=607 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p607-t548 pages=607 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23765,10 +23196,9 @@ COMPTE DE RESULTAT
 <!-- p. 608 -->
 <!-- entete-page: 608 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p608-t170 pages=608 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p608-t170 pages=608 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23784,10 +23214,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 586 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p608-t452 pages=608 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p608-t452 pages=608 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23821,10 +23250,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p609-t435 pages=609 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p609-t435 pages=609 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23845,10 +23273,9 @@ COMPTE DE RESULTAT
 <!-- p. 610 -->
 <!-- entete-page: 610 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p610-t170 pages=610 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p610-t170 pages=610 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23861,10 +23288,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 8 033 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p610-t402 pages=610 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p610-t402 pages=610 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23881,10 +23307,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 611 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 611 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p611-t170 pages=611 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p611-t170 pages=611 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23901,8 +23326,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p611-t473 pages=611 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p611-t473 pages=611 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23923,10 +23349,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p612-t234 pages=612 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p612-t234 pages=612 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -23944,10 +23369,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 320 170 | Total : équilibre du CR | 320 170 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p612-t548 pages=612 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p612-t548 pages=612 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -23963,10 +23387,9 @@ COMPTE DE RESULTAT
 <!-- p. 613 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 613 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p613-t170 pages=613 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p613-t170 pages=613 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23982,10 +23405,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 28 259 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p613-t452 pages=613 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p613-t452 pages=613 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24020,10 +23442,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p614-t453 pages=614 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p614-t453 pages=614 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24044,10 +23465,9 @@ COMPTE DE RESULTAT
 <!-- p. 615 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 615 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p615-t170 pages=615 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p615-t170 pages=615 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24062,8 +23482,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p615-t423 pages=615 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p615-t423 pages=615 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24084,10 +23505,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p616-t234 pages=616 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p616-t234 pages=616 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24105,10 +23525,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 32 825 | Total : équilibre du CR | 32 825 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p616-t548 pages=616 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p616-t548 pages=616 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24124,10 +23543,9 @@ COMPTE DE RESULTAT
 <!-- p. 617 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 617 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p617-t170 pages=617 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p617-t170 pages=617 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24143,10 +23561,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 728 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p617-t452 pages=617 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p617-t452 pages=617 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24182,10 +23599,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p618-t490 pages=618 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p618-t490 pages=618 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24206,10 +23622,9 @@ COMPTE DE RESULTAT
 <!-- p. 619 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 619 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p619-t170 pages=619 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p619-t170 pages=619 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24222,10 +23637,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 538 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p619-t402 pages=619 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p619-t402 pages=619 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24244,10 +23658,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 620 -->
 <!-- entete-page: 620 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p620-t170 pages=620 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p620-t170 pages=620 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24264,8 +23677,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p620-t473 pages=620 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p620-t473 pages=620 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24284,10 +23698,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p621-t234 pages=621 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p621-t234 pages=621 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24305,10 +23718,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 245 702 | Total : équilibre du CR | 245 702 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p621-t548 pages=621 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p621-t548 pages=621 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24324,10 +23736,9 @@ COMPTE DE RESULTAT
 <!-- p. 622 -->
 <!-- entete-page: 622 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p622-t170 pages=622 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p622-t170 pages=622 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24343,10 +23754,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 535 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p622-t452 pages=622 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p622-t452 pages=622 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24383,10 +23793,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p623-t472 pages=623 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p623-t472 pages=623 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24407,10 +23816,9 @@ COMPTE DE RESULTAT
 <!-- p. 624 -->
 <!-- entete-page: 624 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p624-t170 pages=624 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p624-t170 pages=624 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24423,10 +23831,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 6 768 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p624-t402 pages=624 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p624-t402 pages=624 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24445,10 +23852,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 625 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 625 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p625-t170 pages=625 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p625-t170 pages=625 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24465,8 +23871,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p625-t473 pages=625 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p625-t473 pages=625 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24485,10 +23892,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 224 « Soutien aux politiques du ministère de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p626-t234 pages=626 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p626-t234 pages=626 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24505,10 +23911,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 13 659 | Total : équilibre du CR | 13 659 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p626-t548 pages=626 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p626-t548 pages=626 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24523,10 +23928,9 @@ COMPTE DE RESULTAT
 <!-- p. 627 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 627 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p627-t170 pages=627 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p627-t170 pages=627 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24542,10 +23946,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 525 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p627-t452 pages=627 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p627-t452 pages=627 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24581,10 +23984,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p628-t440 pages=628 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p628-t440 pages=628 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24605,10 +24007,9 @@ COMPTE DE RESULTAT
 <!-- p. 629 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 629 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p629-t170 pages=629 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p629-t170 pages=629 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24621,10 +24022,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 648 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p629-t402 pages=629 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p629-t402 pages=629 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24647,10 +24047,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 630 -->
 <!-- entete-page: 630 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p630-t170 pages=630 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p630-t170 pages=630 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24666,8 +24065,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p630-t473 pages=630 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p630-t473 pages=630 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24687,10 +24087,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p631-t234 pages=631 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p631-t234 pages=631 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24708,10 +24107,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 140 307 | Total : équilibre du CR | 140 307 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p631-t548 pages=631 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p631-t548 pages=631 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24727,10 +24125,9 @@ COMPTE DE RESULTAT
 <!-- p. 632 -->
 <!-- entete-page: 632 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p632-t170 pages=632 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p632-t170 pages=632 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24746,10 +24143,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 406 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p632-t452 pages=632 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p632-t452 pages=632 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24785,10 +24181,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p633-t466 pages=633 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p633-t466 pages=633 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24809,10 +24204,9 @@ COMPTE DE RESULTAT
 <!-- p. 634 -->
 <!-- entete-page: 634 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p634-t170 pages=634 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p634-t170 pages=634 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24825,10 +24219,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 106 343 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p634-t402 pages=634 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p634-t402 pages=634 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24851,10 +24244,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 635 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 635 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p635-t170 pages=635 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p635-t170 pages=635 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24871,8 +24263,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p635-t473 pages=635 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p635-t473 pages=635 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24890,10 +24283,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p636-t234 pages=636 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p636-t234 pages=636 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24911,10 +24303,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 163 403 | Total : équilibre du CR | 163 403 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p636-t548 pages=636 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p636-t548 pages=636 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24944,10 +24335,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p637-t384 pages=637 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p637-t384 pages=637 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -24967,10 +24357,9 @@ COMPTE DE RESULTAT
 <!-- p. 638 -->
 <!-- entete-page: 638 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p638-t170 pages=638 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p638-t170 pages=638 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -24983,10 +24372,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 62 145 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p638-t402 pages=638 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p638-t402 pages=638 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25003,10 +24391,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 639 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 639 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p639-t170 pages=639 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p639-t170 pages=639 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25022,8 +24409,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p639-t473 pages=639 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p639-t473 pages=639 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25046,10 +24434,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p640-t234 pages=640 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p640-t234 pages=640 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25067,10 +24454,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 68 622 | Total : équilibre du CR | 68 622 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p640-t548 pages=640 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p640-t548 pages=640 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25086,10 +24472,9 @@ COMPTE DE RESULTAT
 <!-- p. 641 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 641 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p641-t170 pages=641 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p641-t170 pages=641 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25105,10 +24490,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 4 828 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p641-t452 pages=641 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p641-t452 pages=641 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25146,10 +24530,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 350 « Jeux olympiques et paralympiques 2024 » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p642-t537 pages=642 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p642-t537 pages=642 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25167,10 +24550,9 @@ COMPTE DE RESULTAT
 <!-- p. 643 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 643 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p643-t170 pages=643 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p643-t170 pages=643 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25184,8 +24566,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p643-t423 pages=643 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p643-t423 pages=643 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -25203,10 +24586,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p644-t234 pages=644 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p644-t234 pages=644 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25224,10 +24606,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 14 782 | Total : équilibre du CR | 14 782 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p644-t548 pages=644 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p644-t548 pages=644 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25243,10 +24624,9 @@ COMPTE DE RESULTAT
 <!-- p. 645 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 645 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p645-t170 pages=645 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p645-t170 pages=645 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25262,10 +24642,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 364 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p645-t452 pages=645 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p645-t452 pages=645 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25300,10 +24679,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p646-t434 pages=646 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p646-t434 pages=646 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25324,10 +24702,9 @@ COMPTE DE RESULTAT
 <!-- p. 647 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 647 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p647-t170 pages=647 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p647-t170 pages=647 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25340,10 +24717,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 894 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p647-t402 pages=647 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p647-t402 pages=647 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25362,10 +24738,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 648 -->
 <!-- entete-page: 648 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p648-t170 pages=648 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p648-t170 pages=648 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25382,8 +24757,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p648-t473 pages=648 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p648-t473 pages=648 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25401,10 +24777,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p649-t234 pages=649 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p649-t234 pages=649 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25422,10 +24797,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 13 243 | Total : équilibre du CR | 13 243 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p649-t548 pages=649 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p649-t548 pages=649 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25441,10 +24815,9 @@ COMPTE DE RESULTAT
 <!-- p. 650 -->
 <!-- entete-page: 650 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p650-t170 pages=650 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p650-t170 pages=650 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25460,10 +24833,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 843 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p650-t452 pages=650 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p650-t452 pages=650 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25501,10 +24873,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p651-t496 pages=651 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p651-t496 pages=651 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25525,10 +24896,9 @@ COMPTE DE RESULTAT
 <!-- p. 652 -->
 <!-- entete-page: 652 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p652-t170 pages=652 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p652-t170 pages=652 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25541,10 +24911,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 26 208 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p652-t402 pages=652 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p652-t402 pages=652 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25563,10 +24932,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 653 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 653 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p653-t170 pages=653 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p653-t170 pages=653 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25582,8 +24950,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p653-t473 pages=653 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p653-t473 pages=653 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25602,10 +24971,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p654-t234 pages=654 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p654-t234 pages=654 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25623,10 +24991,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 17 520 584 | Total : équilibre du CR | 17 520 584 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p654-t548 pages=654 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p654-t548 pages=654 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25642,10 +25009,9 @@ COMPTE DE RESULTAT
 <!-- p. 655 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 655 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p655-t170 pages=655 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p655-t170 pages=655 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25665,10 +25031,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 168 136 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p655-t452 pages=655 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p655-t452 pages=655 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25720,10 +25085,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p657-t234 pages=657 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p657-t234 pages=657 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25741,10 +25105,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 650 516 | Total : équilibre du CR | 650 516 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p657-t548 pages=657 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p657-t548 pages=657 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25760,10 +25123,9 @@ COMPTE DE RESULTAT
 <!-- p. 658 -->
 <!-- entete-page: 658 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p658-t170 pages=658 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p658-t170 pages=658 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25779,10 +25141,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 17 833 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p658-t452 pages=658 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p658-t452 pages=658 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25816,10 +25177,9 @@ Avertissement : les dépenses 2024 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p659-t425 pages=659 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p659-t425 pages=659 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2024 | Produits | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25840,10 +25200,9 @@ COMPTE DE RESULTAT
 <!-- p. 660 -->
 <!-- entete-page: 660 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p660-t170 pages=660 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p660-t170 pages=660 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2024 | Ressources | Budget › Initial › 2024 |
 | --- | --- | --- | --- |
@@ -25856,10 +25215,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 20 302 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p660-t402 pages=660 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p660-t402 pages=660 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25880,10 +25238,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 661 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 661 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p661-t170 pages=661 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p661-t170 pages=661 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2024 | Financement | Budget Initial 2024 |
 | --- | --- | --- | --- |
@@ -25899,8 +25256,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p661-t473 pages=661 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p661-t473 pages=661 -->
+- **Titre** : Avertissement : les dépenses 2024 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

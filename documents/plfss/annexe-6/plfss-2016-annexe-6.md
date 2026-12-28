@@ -33,7 +33,6 @@ errata: []
 # PLFSS 2016
 
 <!-- p. 3 -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 3 -->
 
 # SOMMAIRE
 
@@ -57,7 +56,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: 4 • PLFSS 2016 - Annexe 6 -->
 
 L’article LO 111-4 III-6° du code de la sécurité sociale prévoit qu’est joint au projet de loi de financement de l’année une annexe « détaillant les mesures ayant affecté les champs respectifs d’intervention de la sécurité sociale, de l’Etat et des autres collectivités publiques, ainsi que l’effet de ces mesures sur les recettes, les dépenses et les tableaux d’équilibre de l’année des régimes obligatoires de base de sécurité sociale, du régime général et des organismes concourant au financement de ces régimes, et présentant les mesures destinées à assurer la neutralité des opérations pour compte de tiers effectuées par les régimes obligatoires de base de sécurité sociale et les organismes concourant à leur financement pour la trésorerie desdits régimes et organismes ».
 
@@ -79,7 +77,6 @@ L’article L.139-2 du code de la sécurité sociale définit le principe de neu
 
 <!-- p. 5 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 5 -->
 
 # 1. Relations entre les organismes de sécurité sociale
 
@@ -131,7 +128,6 @@ En dehors du régime général, seuls les régimes des professions libérales (C
 
 <!-- p. 6 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: 6 • PLFSS 2016 - Annexe 6 -->
 
 Une partie des transferts qui structurent la branche vieillesse relève des relations entre les organismes de sécurité sociale et l’Etat (cf. infra) dans la mesure où il s’agit des subventions que l’Etat verse aux régimes spéciaux pour en équilibrer les comptes. La branche vieillesse bénéficie également de transferts depuis le Fonds de solidarité vieillesse (FSV) ou la CNAF pour le financement de dépenses non contributives ou de solidarité.
 
@@ -163,7 +159,6 @@ Le PLFSS pour 2016 prévoit la création d’une protection universelle maladie.
 
 <!-- p. 7 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 7 -->
 
 Les dispositions de l’article 20 du PLFSS 2016 visent à supprimer la compensation bilatérale maladie et à réviser le mécanisme actuel de répartition de la contribution sociale généralisée (CSG) affectée aux régimes obligatoires d’assurance maladie. Il est ainsi prévu que la CNAMTS assure directement par le moyen unique de dotations, l’équilibre financier des nouveaux régimes qui lui seront intégrés (le régime des personnels de la SNCF, le régime des personnels de la RATP, le régime des clercs et employés de notaires et le régime des mines). La mesure consiste ainsi à substituer au mécanisme actuel de compensation bilatérale une dotation d’équilibre de la CNAM. L’article 20 du PLFSS pour 2016 porte plus spécifiquement une mesure de suppression progressive du régime spécial du grand port maritime de Bordeaux qui participe également à l’achèvement de l’unification financière de l’assurance maladie.
 
@@ -185,7 +180,6 @@ Le PLF et le PLFSS pour 2016 portent des dispositions qui visent à assurer la c
 
 <!-- p. 8 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: 8 • PLFSS 2016 - Annexe 6 -->
 
 <!-- tableau id=p008-t117 pages=8 -->
 | en Md€ | Maladie | Régime général AT-MP Vieillesse Famille | Régime général AT-MP Vieillesse Famille | Régime général AT-MP Vieillesse Famille | Toutes branches | TR Toutes branches | FSV | Impact CNSA | Impact CADES | Sphère ASSO |
@@ -231,12 +225,9 @@ Le PLFSS pour 2016 prévoit une réaffectation des prélèvements sociaux dans l
 
 <!-- p. 9 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 9 -->
-
-#### Affectation des prélèvements sociaux sur les revenus du capital - Situation actuelle
 
 <!-- tableau id=p009-t092 pages=9 -->
-Affectation des prélèvements sociaux sur les revenus du capital - Situation actuelle
+- **Titre** : Affectation des prélèvements sociaux sur les revenus du capital - Situation actuelle
 
 |  | Total | CNAM | CNAF | CNAV | CNSA | CADES | FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -248,10 +239,8 @@ Affectation des prélèvements sociaux sur les revenus du capital - Situation ac
 | Total | 15,5% | 9,95% | 0,87% | 1,15% | 0,4% | 2,28% | 0,85% |
 <!-- /tableau -->
 
-#### en Md€
-
 <!-- tableau id=p009-t279 pages=9 -->
-en Md€
+- **Titre** : en Md€
 
 |  | Total | CNAM | CNAF | CNAV | CNSA | CADES | FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -274,7 +263,6 @@ Les comptes du FSV sépareront donc désormais dans deux sections distinctes et 
 
 <!-- p. 10 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: 10 • PLFSS 2016 - Annexe 6 -->
 
 #### 1.2.2.4. Réaffectation des prélèvements sociaux et rationalisation du financement de la Caisse d’amortissement de la dette sociale (CADES) et de la Caisse nationale de solidarité pour l’autonomie (CNSA).
 
@@ -300,7 +288,6 @@ Dans ce cadre et aussi du fait de la dynamique propre des différents types de C
 
 <!-- p. 11 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 11 -->
 
 14% de CSSS
 
@@ -376,10 +363,8 @@ Note de lecture : Ce schéma retrace les différents transferts de recettes entr
 
 Au terme des réaffectations mentionnées plus haut, les prélèvements sociaux seraient répartis ainsi entre les différents attributaires de la sphère sociale :
 
-#### Affectation des prélèvements sociaux sur les revenus du capital - Scénario cible
-
 <!-- tableau id=p011-t591 pages=11 -->
-Affectation des prélèvements sociaux sur les revenus du capital - Scénario cible
+- **Titre** : Affectation des prélèvements sociaux sur les revenus du capital - Scénario cible
 
 |  | Total | CNAM | CNAF | CNAV | CNSA | CADES | FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +378,6 @@ Affectation des prélèvements sociaux sur les revenus du capital - Scénario ci
 
 <!-- p. 12 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 12 • PLFSS 2016 - Annexe 6 -->
 
 # 2. Relations entre l’Etat et la sécurité sociale
 
@@ -407,10 +391,8 @@ Les années 1970 voient la mise en place des premières prestations versées par
 
 Les principales prestations versées par les organismes de sécurité sociale pour le compte de l’Etat sont aujourd’hui l’allocation pour adulte handicapé (AAH), l’allocation supplémentaire d’invalidité (ASI), l’aide médicale d’Etat (AME), les prestations du fonds national d’aide au logement (FNAL) et du Fonds national des solidarités actives (FNSA) et l’aide au logement temporaire (ALT). Le montant de ces prestations, qui représentaient 97% de l'ensemble des dépenses de prestations effectuées en 2013 pour le compte de l'Etat, s’élève désormais à plus de 20 Md€ par an (et augmentera encore en 2016 avec le transfert au budget de l’Etat de l’allocation de logement familial pour un montant de 4,7 Md€ dans le cadre des lois financières pour 2016).
 
-## Tableau 1 – Evolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
-
 <!-- tableau id=p012-t556 pages=12 -->
-Tableau 1 – Evolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
+- **Titre** : Tableau 1 – Evolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
 
 | Prestations versées | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -421,13 +403,12 @@ Tableau 1 – Evolution des montants des prestations versées par les organismes
 | FNAL | 8,5 | 8,4 | 9,0 |
 | ALT | 0,1 | 0,1 | 0,1 |
 | Total | 19,3 | 19,8 | 20,9 |
-<!-- /tableau -->
 
-Source: DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 13 -->
 
 ## Encadré 2 – La compensation des frais de gestion de la CNAF
 
@@ -453,12 +434,9 @@ Pour l’exercice 2015, le montant global des crédits de l’Etat affectés aux
 
 <!-- p. 14 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 14 • PLFSS 2016 - Annexe 6 -->
-
-## Tableau 2 – Subventions d’équilibre de l’Etat versées aux régimes spéciaux (en M€)
 
 <!-- tableau id=p014-t112 pages=14 -->
-Tableau 2 – Subventions d’équilibre de l’Etat versées aux régimes spéciaux (en M€)
+- **Titre** : Tableau 2 – Subventions d’équilibre de l’Etat versées aux régimes spéciaux (en M€)
 
 |  | 2013 | 2014 | 2015 (p) |
 | --- | --- | --- | --- |
@@ -475,9 +453,9 @@ Tableau 2 – Subventions d’équilibre de l’Etat versées aux régimes spéc
 | Comédie française | 3 | 4 | 4 |
 | Autres régimes sociaux et de retraite* | 161 | 155 | 197 |
 | Total régimes spéciaux | 6 501 | 6 569 | 6 472 |
-<!-- /tableau -->
 
-Source: PLF pour 2015
+- **Source** : PLF pour 2015
+<!-- /tableau -->
 
 *Garantie des retraites des anciens agents d'Afrique du Nord : SNCF/RATP ; participation de l'Etat au financement du CFA des conducteurs routiers ; remboursement des pensions de retraites à la CARCEPT.
 
@@ -491,7 +469,6 @@ L’Etat présentait à fin 2014, une dette de 368 M€ vis-à-vis de la sécuri
 
 <!-- p. 15 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 15 -->
 
 Si une dette de l’Etat envers la sécurité sociale s’est ainsi reconstituée en 2013 et 2014, elle demeure relativement peu élevée, et en tout état de cause sans commune mesure avec les niveaux atteints jusqu’en 2008 (cette dette avait pu atteindre 7 Md€ fin 2006). Plusieurs opérations d’apurement ainsi que des efforts accrus, tant lors de la budgétisation initiale qu’au moment de la fin de gestion budgétaire, ont permis de rétablir une situation financière proche de l’équilibre.
 
@@ -541,7 +518,6 @@ Cette situation faisait apparaître une dette de l’Etat de 119 M€ vis-à-vis
 
 <!-- p. 16 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 16 • PLFSS 2016 - Annexe 6 -->
 
 ### 2.2.2. La situation nette de l’Etat arrêtée au 30 juin 2015
 
@@ -553,12 +529,9 @@ La situation apparaît différenciée entre les régimes. L’Etat est ainsi cr�
 
 <!-- p. 17 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 17 -->
-
-## Tableau 3 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et antérieurs, par caisse ou régime (en M€)
 
 <!-- tableau id=p017-t089 pages=17 -->
-Tableau 3 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et antérieurs, par caisse ou régime (en M€)
+- **Titre** : Tableau 3 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et antérieurs, par caisse ou régime (en M€)
 
 | NOM DU REGIME | Situation nette au 31 décembre 2014 (a) | Versements effectués entre le 1er janvier et le 30 juin 2015 et se rattachant aux exercices 2014 et antérieurs (b) | Situation au 30 juin 2015 (c)=(a-b) |
 | --- | --- | --- | --- |
@@ -596,7 +569,6 @@ Tableau 3 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et a
 
 <!-- p. 18 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 18 • PLFSS 2016 - Annexe 6 -->
 
 ### 2.2.3. Evolution de la situation nette de l’Etat arrêtée au 30 juin par catégorie de dispositifs
 
@@ -628,12 +600,9 @@ A l’inverse, on peut observer des créances de l’Etat sur les dispositifs su
 
 <!-- p. 19 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 19 -->
-
-## Tableau 4 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et antérieurs, par dispositif (en M€)
 
 <!-- tableau id=p019-t089 pages=19-23 -->
-Tableau 4 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et antérieurs, par dispositif (en M€)
+- **Titre** : Tableau 4 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et antérieurs, par dispositif (en M€)
 
 | DISPOSITIFS | P r o g r a m m e | Situation nette au 31 décembre 2014 (a) | Versements effectués entre le 1er janvier et le 30 juin 2015 et se rattachant aux exercices 2014 et antérieurs (b) | Situation au 30 juin 2015 (c)=(a-b) |
 | --- | --- | --- | --- | --- |
@@ -768,7 +737,6 @@ Tableau 4 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et a
 
 <!-- p. 23 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 23 -->
 
 ## 2.3. Les garanties de la neutralité financière des relations entre l’Etat et la sécurité sociale
 
@@ -792,7 +760,6 @@ Après ces opérations croisées de reprise de dettes, une circulaire du minist�
 
 <!-- p. 24 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 24 • PLFSS 2016 - Annexe 6 -->
 
 − les échéanciers limitent à trois le nombre des versements dans l’année à raison d’un versement par trimestre au cours des 3 premiers trimestres et au plus tard le 15 septembre (cette règle a été révisé notamment en 2015 pour échelonner les versements les plus importants et optimiser la trésorerie de l’ACOSS) ;
 
@@ -818,16 +785,13 @@ Outre la simplification pour les responsables de programme qui ne géreront plus
 
 <!-- p. 25 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 25 -->
 
 ### 2.3.3. Une budgétisation adéquate en loi de finance initiale et un ajustement en loi de finances rectificative
 
 L’article L. 131-7 du code de la sécurité sociale définit les mesures visant à garantir les ressources de la sécurité sociale dans le cadre de réductions ou d’exonérations de cotisations de sécurité sociale, prévoyant en particulier la « compensation intégrale aux régimes ». Cette compensation est effectuée dans le cadre de la loi de finances initiale par l’attribution de crédits budgétaires correspondant au montant estimé des avances de trésorerie effectuées par l’ACOSS pour le compte de l’Etat, et est ajustée lors de la loi de finances rectificative.
 
-## Tableau 5 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
-
 <!-- tableau id=p025-t273 pages=25 -->
-Tableau 5 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
+- **Titre** : Tableau 5 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
 
 | Coût des prestations et taux de couverture | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -836,18 +800,15 @@ Tableau 5 – Taux de couverture des dépenses de prestations versées par les o
 | Taux de couverture LFI | 101% | 99% | 98% |
 | › Remboursements de l’État réalisés | 19,3 | 19,7 | 20,6 |
 | Taux de couverture final | 100% | 99% | 99% |
+
+- **Source** : DSS.
+- **Lecture** : Le périmètre retenu pour le calcul est celui de l’AAH, de l’ASI, de l’AME, du FNSA, du FNAL et de l’ALT (cf. supra). Ces dépenses représentaient en 2013 97% de l'ensemble des dépenses de prestations effectuées pour le compte de l'Etat.
 <!-- /tableau -->
-
-Source: DSS.
-
-Note de lecture : Le périmètre retenu pour le calcul est celui de l’AAH, de l’ASI, de l’AME, du FNSA, du FNAL et de l’ALT (cf. supra). Ces dépenses représentaient en 2013 97% de l'ensemble des dépenses de prestations effectuées pour le compte de l'Etat.
 
 Le coût des mesures correspond aux dépenses exposées par les organismes de sécurité sociale pour le service des prestations mentionnées ci-dessus. Les remboursements de l’Etat prévus en LFI  correspondent aux dotations prévues en LFI et les remboursements de l’Etat réalisés correspondent aux versements aux régimes effectués par l'Etat au titre de l'exercice comprenant les versements faits en application de la loi de finances rectificative de l’année.
 
-## Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
-
 <!-- tableau id=p025-t592 pages=25 -->
-Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
+- **Titre** : Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
 
 | Mesures d’exonérations et taux de couverture | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -856,15 +817,14 @@ Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md�
 | Taux de couverture LFI | 101% | 96% | 100% |
 | › Remboursements de l’État réalisés | 2,8 | 3,1 | 2,9 |
 | Taux de couverture final | 92% | 98% | 92% |
-<!-- /tableau -->
 
-Source: DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 Les remboursements de l’Etat réalisés correspondent aux montants des compensations d’exonérations effectivement versées aux régimes de base intégrant les versements effectués sur les dotations votées en LFI et les abondements éventuels votés en LFR. Cet indicateur ne prend pas en compte la compensation par affectation de recettes fiscales pour les déductions heures supplémentaires et services à la personne. L’ensemble est retracé dans l’état semestriel des montants restant dus par l’État aux régimes obligatoires de base (cf. supra).
 
 <!-- p. 26 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 26 • PLFSS 2016 - Annexe 6 -->
 
 ## 2.4. L’affectation et le recouvrement des recettes, prélèvements et des impôts et taxes de sécurité sociale (cf. tableaux annexes)
 
@@ -876,7 +836,6 @@ Les tableaux annexes ci-dessous « évolution de la répartition des impositions
 
 <!-- p. 27 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 27 -->
 
 ## 2.5. La compensation des pertes de recettes du Pacte de responsabilité et de solidarité et de la loi sur la croissance et autres compensations prévues en PLF et en PLFSS pour 2016
 
@@ -908,7 +867,6 @@ Le PLF pour 2016 prévoit donc les modalités de la compensation des ces mesures
 
 <!-- p. 28 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 28 • PLFSS 2016 - Annexe 6 -->
 
 Le PLF propose par ailleurs de réformer les modalités de financement du dispositif de protection juridique des majeurs en transférant à l’Etat le financement (0,4 Md€) des mesures jusqu’alors financées essentiellement par les organismes de sécurité sociale et plus marginalement par les départements. En effet en 2014, la dotation globale de financement octroyée aux mandataires judicaires à la protection des majeurs s’est élevée à 540 M€ dont seulement 1,6 M€ à la charge des départements (0,3%).
 
@@ -946,7 +904,6 @@ Ces modalités de compensation peuvent se révéler difficilement applicables da
 
 <!-- p. 29 -->
 <!-- entete-page: Relations entre les autres collectivités publiques et la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 29 -->
 
 Pour pallier ces difficultés, il est parfois nécessaire de prévoir une compensation dite « pour solde de tous comptes » qui se traduit par l’affectation définitive d’une recette nouvelle à la sécurité sociale ou la reprise d’une dépense en compensation des pertes de recettes subies. C’est le parti qui a été pris pour la compensation des exonérations du Pacte de responsabilité et de solidarité. Celle-ci a été assurée par l’affectation de nouvelles recettes et par la diminution des dépenses mises à la charge de la CNAF (rebudgétisation de la totalité des aides personnelles au logement, de l’allocation de logement familiale, du financement de la totalité des dispositifs de protection juridique des majeurs).
 
@@ -970,7 +927,6 @@ De la même manière que le réseau des CAF assure le service des prestations fi
 
 <!-- p. 30 -->
 <!-- entete-page: Relations entre les autres collectivités publiques et la sécurité sociale -->
-<!-- pied-page: 30 • PLFSS 2016 - Annexe 6 -->
 
 <!-- tableau id=p030-t054 pages=30 -->
 | Tableau 7. Produits mis en recouvrement pour compte de tiers (en Md€) 2014 2013 évolution | Tableau 7. Produits mis en recouvrement pour compte de tiers (en Md€) 2014 2013 évolution | Tableau 7. Produits mis en recouvrement pour compte de tiers (en Md€) 2014 2013 évolution | Tableau 7. Produits mis en recouvrement pour compte de tiers (en Md€) 2014 2013 évolution |
@@ -998,12 +954,9 @@ Depuis le 1er juillet 2014, date de démarrage du dispositif, les encaissements 
 
 <!-- p. 31 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 31 -->
-
-# 4. Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale
 
 <!-- tableau id=p031-t100 pages=31 -->
-\4. Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale
+- **Titre** : 4. Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale
 
 | 2010 2009 › 2012 2011 › 2014 2013 | FISCALITE COMPORTEMENTALE | Organismes de sécurité sociale concernés par les allègements généraux de cotisations (art. L131-8 CSS) › CNAMTS | CCMSA non salariés - maladie : 18,68 % CCMSA non salariés - vieillesse RCO : 1,52 % CNAMTS : 38,81 % Financement des allègements généraux (art. L131-8 CSS) : 31,91 % Financement des heures supplémentaires (art. L241-17 et 18 CSS) : 3,99 % FNAL : 1,48 % Fonds de solidarité : 1,25% FCAATA : 0,31 % Apurement dette Etat envers la CNAMTS : 2,05% (hors DOM et Corse)* › CCMSA non salariés - maladie : 18,68 % CCMSA non salariés - vieillesse RCO : 1,89 % CNAMTS : 38,81 % Financement des allègements généraux (art. L131-8 CSS) : 17,71 % Financement des heures supplémentaires (art. L241-17 et 18 CSS) : 3,15 % Apurement dette Etat envers OSS : 13,80 % FNAL : 1,48 % Fonds de solidarité : 1,25% FCAATA : 0,31 % Etat : 2,92% (hors DOM et Corse)* › CCMSA non salariés - maladie : 15,44 % CCMSA non salariés - vieillesse RCO : 1,89 % CCMSA salariés : 10,00 % CNAMTS - Maladie : 53,52 % CNAMTS - AT-MP : 1,58 % CNAF : 12,57 % Autres régimes : 0,66 % Financement des heures supplémentaires (art. L241-17 et 18 CSS) : 1,30 % FNAL : 1,48 % Fonds de solidarité : 1,25% FCAATA : 0,31 % (hors DOM et Corse)* › CCMSA non salariés - maladie : 15,44 % CCMSA non salariés - vieillesse RCO : 1,89 % CCMSA salariés : 10,00 % CNAMTS - Maladie : 52,33 % CNAMTS - AT-MP : 1,58 % CNAF : 11,17 % Autres régimes : 0,66 % Financement des heures supplémentaires (art. L241-17 et 18 CSS) : 3,89 % FNAL : 1,48 % Fonds de solidarité : 1,25% FCAATA : 0,31 % (hors DOM et Corse)* › CCMSA non salariés - maladie : 9,46 % CCMSA non salariés - vieillesse RCO : 1,89 % CCMSA salariés : 9,18 % CNAMTS : 68,14 % CNAF : 7,27 % Autres régimes : 0,60 % Fonds CMUC: 3,15 % FCAATA : 0,31 % (hors DOM et Corse)* | CCMSA non salariés - vieillesse › CCMSA non salariés - maladie : 43,7 % CCMSA non salariés - vieillesse : 56,3 % › CCMSA non salariés - maladie : 57,8% CCMSA non salariés - vieillesse : 42,2% | CCMSA non salariés - maladie : 65,60 % CCMSA non salariés - vieillesse : 34,40 % › CCMSA non salariés - vieillesse | CCMSA non salariés - maladie › CCMSA non salariés - vieillesse | CCMSA non salariés - maladie › CCMSA non salariés - vieillesse | CCMSA non salariés - maladie › CCMSA non salariés - vieillesse | 50% Etat 50% CNAM › CCMSA non salariés - maladie | ETAT › CCMSA non salariés - maladie | CCMSA non salariés - maladie | CCMSA non salariés - maladie | CNAMTS |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,7 +969,6 @@ Depuis le 1er juillet 2014, date de démarrage du dispositif, les encaissements 
 
 <!-- p. 32 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: 32 • PLFSS 2016 - Annexe 6 -->
 
 <!-- tableau id=p032-t053 pages=32 -->
 | 2010 2009 › 2012 2011 › 2014 2013 | IMPOTS, TAXES ET CONTRIBUTIONS SUR LES SALAIRES ET LES ACCESSOIRES DE REMUNERATION | RSI de base : maladie, vieillesse commerçants, vieillesse artisans FSV FRR › RSI de base : maladie, vieillesse commerçants, vieillesse artisans FSV CCMSA non salariés - maladie | CNAMTS › FSV | CNAVTS | CNAVTS | AM | CNAMTS › CNAMTS : 1,65 pts FSV : 4,35 pts (dt 0,77 pt section 2) › Taux 8 % CNAMTS : 5 pts FSV : 3 pts (dt 0,5 pt section 2) Taux 20 % CNAMTS : 5 pts CNAVTS : 6 pts FSV : 9 pts (dt 0,5 pt section 2) › Taux 8 % CNAM : 5 pts FSV : 3 pts (dt 0,5 pt section 2) Taux 20 % CNAMTS : 6,1 pt CNAVTS : 5,6 pt FSV : 8,3 pt (dt 0,5 pt section 2) | Organismes de sécurité sociale concernés par les allègements généraux de cotisations (CSS, art. L 131-8) › CNAMTS | FSV | FSV | Organismes de sécurité sociale concernés par les allègements généraux de cotisations (art. L131-8 CSS) › Organismes de sécurité sociale concernés par les allègements généraux de cotisations (art.L131-8CSS) › CNAV : 59,9 % CNAF : 23,4 % FSV : 16,7 % › CNAV : 59,03 % CNAF : 24,27 % FSV : 16,7 % › CNAV : 56,8 % CNAF : 27,1 % FSV : 16,1 % | AM | AM |
@@ -1030,7 +982,6 @@ Depuis le 1er juillet 2014, date de démarrage du dispositif, les encaissements 
 
 <!-- p. 33 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 33 -->
 
 l'assurance maladie et maternité
 
@@ -1073,7 +1024,7 @@ servies
 2010 2009
 
 <!-- tableau id=p033-t124 pages=33 -->
-FRR
+- **Titre** : FRR
 
 |  |
 | --- |
@@ -1115,7 +1066,6 @@ prévisions
 
 <!-- p. 34 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: 34 • PLFSS 2016 - Annexe 6 -->
 
 <!-- tableau id=p034-t051 pages=34 -->
 | 2010 2009 › 2012 2011 › 2014 2013 | AUTRES IMPOTS, TAXES ET CONTRIBUTIONS | ETAT › * ETAT : 93,65 % * CNAMTS : 5,88 % + 0,14% au titre de la compensation de la déduction forfaitaire (art. L. 241-10 CSS + art. 53 loi 2012- 1509) pour les particuliers employeurs * Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2012-1509) : 0,33 % | Organismes de sécurité sociale concernés par les allègements généraux de cotisations (art. L131-8 CSS) › CNAMTS › ETAT | ETAT › CNAMTS › CNAMTS : 43 % ETAT : 67 % › ETAT | ETAT › CNAMTS › ETAT | ETAT › CNAMTS › ETAT | ETAT › CNAMTS › ETAT | ETAT › CNAMTS › ETAT | ETAT › CNAMTS › ETAT | Organismes de sécurité sociale concernés par les allègements généraux de cotisations (art. L131-8 CSS) › CNAMTS › ETAT | Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2007- 1822) › Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2007-1822) › ETAT | CNAMTS | INPES : 5 % dans la limite de 5 M€ AM : solde | ETAT › FSV | ETAT › FSV : 35 % ETAT : 65 % | Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2007- 1822) › Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2007-1822) › Organismes de sécurité sociale concernés par les allègements généraux de cotisations "heures supplémentaires" (art. L131-8 CSS + art. 53 loi 2007-1822) : 42,11 % ETAT : 57,89 % › ETAT |
@@ -1129,7 +1079,6 @@ prévisions
 
 <!-- p. 35 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 35 -->
 
 <!-- tableau id=p035-t052 pages=35 lignes=2014|2013 -->
 | 2010 2009 › 2012 2011 |  | CSG ET CRDS | AM : 5,95 pt CNAF : 1,1 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,2 pt › AM : 5,95 pt CNAF : 0,82 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,48 pt › AM : 5,95 pt CNAF : 0,82 pt FSV : 0,886 pt CNSA : 0,064 pt CADES : 0,48 pt | FRR : 65 % FSV : 5 % CNAVTS : 30 % › CADES : 1,3 % FSV : 0,3 % CNAVTS : 0,6 % › 1er semestre : CADES : 1,3 % FSV : 0,3 % CNAVTS : 1,2 % CNAF : 2,0 % 2nd semestre : CADES : 1,3 % FSV : 0,3 % CNAVTS : 1,85% CNAMTS : 0,6 % CNAF : 1,0 % FNSA : 0,35 % › CADES : 1,3 % FSV : 0,1 % CNAVTS : 2,75% CNAF : 0,35 % | FNSA › FNSA : 1,45 pt FNAL : 0,45 pt FS : 0,1 pt | CNSA | CADES | AM : 5,95 pt CNAF : 1,1 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,2 pt › AM : 5,95 pt CNAF : 0,82 pt FSV : 0,85 pt CNSA : 0,1 pt CADES : 0,48 pt › AM : 5,95 pt CNAF : 0,82 pt FSV : 0,886 pt CNSA : 0,064 pt CADES : 0,48 pt | FRR : 65 % FSV : 5 % CNAVTS : 30 % › CADES : 1,3 % FSV : 0,3 % CNAVTS : 0,6 % › CADES : 1,3 % FSV : 0,3 % CNAVTS : 2,9% CNAMTS : 0,6 % CNAF : 0,3 % › CADES : 1,3 % FSV : 0,1 % CNAVTS : 2,75% CNAF : 0,35 % | FNSA › FNSA : 1,45 pt FNAL : 0,45 pt FS : 0,1 pt | CNSA | CADES | CNAF |
@@ -1144,7 +1093,6 @@ prévisions
 
 <!-- p. 36 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: 36 • PLFSS 2016 - Annexe 6 -->
 
 AM : 5,25 pt
 
@@ -1219,7 +1167,7 @@ Taux normal chômage
 réduit
 
 <!-- tableau id=p036-t124 pages=36 -->
-Taux
+- **Titre** : Taux
 
 |  |  |  |
 | --- | --- | --- |
@@ -1243,7 +1191,7 @@ prévisions
 2016
 
 <!-- tableau id=p036-t776 pages=36 -->
-CSG ET CRDS
+- **Titre** : CSG ET CRDS
 
 |  |  |
 | --- | --- |
@@ -1252,7 +1200,6 @@ CSG ET CRDS
 
 <!-- p. 37 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: PLFSS 2016 - Annexe 6 • 37 -->
 
 <!-- tableau id=p037-t056 pages=37 -->
 |  |  |  |  |

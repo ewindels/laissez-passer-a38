@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 23 -->
 
 # Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME The Macroeconomic Effects of the Energy Price Cap: An Evaluation Conducted Using the ThreeME Multisectoral Model
 
@@ -41,7 +40,6 @@ Reçu en mars 2024, accepté en novembre 2024. Les jugements et opinions exprim�
 Citation: Malliet, P. & Saumtally, A. (2025). The Macroeconomic Effects of the Energy Price Cap: An Evaluation Conducted Using the ThreeME Multisectoral Model. Economie et Statistique / Economics and Statistics, 547, 21–47 (First published online: September 2025). doi: 10.24187/ecostat.2025.547.2137
 
 <!-- p. 2 -->
-<!-- pied-page: 24 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 # L
 
@@ -83,7 +81,6 @@ Note : les lignes horizontales représentent les moyennes annuelles (noir) et m
 
 <!-- p. 3 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 25 -->
 
 Entre décembre 2020 et décembre 2021, le prix à l’importation de l’énergie dans la zone euro a plus que doublé, entraînant une hausse de l’inflation dans les pays européens. L’inflation moyenne dans les pays de l’Union européenne s’est établie à 9,2 % en 2022, soit un triplement par rapport à l’année précédente. La France, avec un taux d’inflation de 5,9 %, fait figure d’exception, avec des taux d’inflation de 8,3 % en Espagne, 8,7 % en Allemagne et en Italie, 11,6 % aux Pays‑Bas et 13,2 % en Pologne.
 
@@ -106,7 +103,6 @@ Auparavant un monopole public, la fourniture de gaz et d’électricité s’est
 ### Ces deux approches se révèlent plus complé­ mentaires que contradictoires dans la mesure où les modèles mobilisés, par leur cadre théorique,
 
 <!-- p. 4 -->
-<!-- pied-page: 26 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 est vendue par le fournisseur historique, les prix étant déterminés par la Commission de régu­ lation de l’énergie  (CRE), indépendante de l’État. Le prix réglementé se compose de trois éléments : la juste rémunération du fournisseur d’énergie (qui dépend des prix de gros), les coûts de distribution et de réseau et les taxes (TVA et autres formes d’accises). Chaque composante représente environ un tiers du prix. Ces prix sont déterminés sur une base annuelle pour l’électricité et l’étaient sur une base mensuelle pour le gaz. Pour les prix de l’électricité, cela signifie que les consommateurs sont assurés d’un coût stable tout au long de l’année. Pour le fournisseur, si les prix de gros ont beaucoup varié au cours de l’année, de sorte que le prix réglementé n’a pas fini par couvrir ses coûts, une composante de rattrapage sera ajoutée au cours de la période suivante pour lui permettre de récupérer ses coûts. Le délai d’ajustement plus court pour les prix du gaz impliquait en revanche une plus grande volatilité pour les consommateurs, mais un facteur d’ajustement plus élevé pour les fluctuations des prix de gros. En raison de la fréquence des mises à jour, la fin des prix réglementés pour le gaz en juillet 2023 n’a pas engendré beaucoup de changements sur la dynamique des prix du gaz.
 
@@ -146,7 +142,6 @@ Note : les lignes en pointillés correspondent aux moyennes annuelles. Sources�
 
 <!-- p. 5 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 27 -->
 
 jusqu’à dix fois le prix avant crise en moyenne journalière) après être restés à des niveaux histo­ riquement bas en 2020 au milieu de la pandémie de Covid‑19. Alors que les économies redémar­ raient rapidement, en particulier en Asie, et que l’Europe connaissait un hiver froid, la tension sur la demande de gaz naturel a entraîné une première hausse importante des prix de gros. Cette crise de l’inflation énergétique n’a fait que s’aggraver en 2022 en raison de la seconde inva­ sion russe de l’Ukraine le 24 février 2022. Un embargo sur le gaz russe ayant été décrété par l’Union européenne, quoique très difficilement en raison de la forte dépendance de certains États membres, le coût des alternatives (principale­ ment le gaz liquéfié (GPL)) a augmenté d’autant plus. Sur le marché néerlandais spot pour le gaz naturel (Dutch TTF), point de référence pour les prix de gros en Europe du gaz comme de l’électricité, les prix intra‑journaliers ont atteint des sommets ponctuels au‑dessus de la barre des 1 000 euros/MWh.
 
@@ -167,7 +162,6 @@ Afin de limiter l’impact de cette baisse de prix sur les coûts des fournisseu
 6.  Pour le gaz, cette hausse des prix est limitée au premier semestre. Compte‑tenu de la baisse des prix de gros du gaz, le bouclier tarifaire pour le gaz n’a pas été étendu au reste de l’année. 7.  À l’époque, la production d’électricité en France était ralentie par la fer­ meture temporaire de certaines centrales nucléaires.
 
 <!-- p. 6 -->
-<!-- pied-page: 28 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 ##### Figure III – Tarifs réglementés de vente par le CRE du gaz et de l’électricité
 
@@ -217,7 +211,6 @@ Comme mentionné et mis en évidence par la figure III, les prix réglementés 
 
 <!-- p. 7 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 29 -->
 
 ##### Figure IV – Évaluation des coûts de la mesure du bouclier tarifaire par exercice budgétaire
 
@@ -273,7 +266,6 @@ ThreeME est un modèle néo-keynésien où, à la différence des modèles EGC c
 10.  Le modèle est en open‑source et son code est accessible à la page suivante : https://github.com/ThreeME‑org/ThreeME_V3‑open
 
 <!-- p. 8 -->
-<!-- pied-page: 30 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 ##### Figure V – Représentation schématique du modèle ThreeME
 
@@ -343,7 +335,6 @@ différentes élasticités de substitution. La SAM est une base de données comp
 
 <!-- p. 9 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 31 -->
 
 prise en compte de ce choc consiste à intégrer la hausse du Dutch TTF avec un coefficient de transmission de 50 %11. Afin de modéliser les prix à la consommation de l’énergie en France, une modification supplémentaire est apportée aux mécanismes de formation des prix à la consommation pour refléter la structure de régulation des prix mentionnée ci‑dessus. Toutes les autres équations conservent la spécification canonique du modèle ThreeME standard pour la France.
 
@@ -376,7 +367,6 @@ Le modèle ThreeME pour la France a été calibré en utilisant les données des
 11.  Ce coefficient est repris de l’étude de Hernnäs et al. (2023). Il a été estimé entre le Dutch TTF et le prix de vente sur le marché du gaz pen­ dant la période entre avril 2021 et août 2022 et pour l’ensemble des états membres de l’Union européenne.
 
 <!-- p. 10 -->
-<!-- pied-page: 32 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 de ThreeME. Cela implique que la comparaison des résultats des simulations concernant le coût de la politique avec le coût budgétaire observé ne peut pas être fait directement.
 
@@ -402,7 +392,6 @@ Le scénario de référence correspond ici à un monde sans aucune mesure d’at
 
 <!-- p. 11 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 33 -->
 
 ##### Figure VI – Aperçu de la calibration des prix énergétiques dans le modèle ThreeME
 
@@ -472,7 +461,6 @@ Le troisième scénario, dit « avec bouclier tari­ faire », inclut la mesur
 2022, et que nous ne modélisons pas non plus le choc Covid‑19 dans l’économie. L’objectif est d’isoler le choc des prix de l’énergie ainsi que sa réponse politique. Par conséquent, la plupart des résultats de la simulation doivent être appréciés en termes de différence relative entre le scénario alternatif et le scénario de référence.
 
 <!-- p. 12 -->
-<!-- pied-page: 34 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 ##### Figure VII – Les scénarios de choc des prix par rapport au scénario stationnaire de ThreeME
 
@@ -538,7 +526,6 @@ des prix de l’énergie. Cela nous indique que la politique permet en effet de 
 
 <!-- p. 13 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 35 -->
 
 tarifaire divise presque par deux la baisse de la consommation des ménages en 2023, et annule quasiment la perte d’activité en 2022 et 2023 engendrée par le choc des prix.
 
@@ -599,7 +586,6 @@ points de PIB
 −0,22 une baisse du coût du bouclier tarifaire17. Comme le précise la CRE, même si le prix théorique du gaz pourrait être plus bas, il est fixé à hauteur du prix réglementé pour le deuxième trimestre 2023, annulant de fait le coût de la politique pour l’instant jusqu’à la fin de l’année18. Cette diminution est également attribuable à la fin du bouclier tarifaire du gaz en juin 2023 ainsi qu’à la fin des tarifs réglementés.
 
 <!-- p. 14 -->
-<!-- pied-page: 36 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 ### déjà un premier choc lié à la contraction de l’activité économique.
 
@@ -664,7 +650,6 @@ Note : les montants en euros affichés sont calculés dans le cadre des simulat
 
 <!-- p. 15 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 37 -->
 
 pas à l’inflation. Ainsi, bien que l’inflation aggrave le déficit pendant la crise, la baisse des prix observée après celle‑ci exerce un effet favo­ rable sur la charge de la dette accumulée dans le calcul du solde primaire. Cependant, cet effet demeure transitoire. Par la suite, une nouvelle dégradation légère mais durable du déficit rapporté au PIB nominal est observée, attri­ buable à une relance économique insuffisante.
 
@@ -735,7 +720,6 @@ Les résultats simulés dépendent au premier ordre de la distribution des param
 Source : simulations ThreeME.
 
 <!-- p. 16 -->
-<!-- pied-page: 38 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 réalisent (les paramètres d’ajustement). Afin de pouvoir apprécier la sensibilité de nos résultats macroéconomiques au choix de ces paramètres, nous avons simulé pour le même scénario de bouclier tarifaire, plusieurs variantes se différen­ ciant par le choix de la valeur de l’élasticité de substitution η LESCES dans l’équation de propen­ sion marginale à consommer (équation 24 de l’annexe 2). Dans le scénario central, nous rete­ nons une valeur d’élasticité‑prix égale à −0 5 , et testons dans cette partie six valeurs alternatives
 
@@ -823,7 +807,6 @@ Source : simulations ThreeME.
 
 <!-- p. 17 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 39 -->
 
 le gouvernement, sans ciblage retenu. Comme nous l’observons dans nos résultats, la consom­ mation des ménages est plus élevée lorsque le bouclier est en place. Le ciblage de la mesure permettrait d’éviter de subventionner la consom­ mation de ménages relativement insensibles aux variations des prix de l’énergie, tout en aidant des ménages à faibles revenus à sortir de la pauvreté énergétique, conformément aux conclusions de Chaton & Gouraud (2020). Afin de simuler une telle spécification dans ThreeME, il aurait fallu intégrer dans le modèle une distinction entre les ménages par classe selon leur niveau de revenu, ce que la version du modèle utilisée ici n’a pas permis. Des résultats similaires, sinon meilleurs, auraient sans doute pu être obtenus si les condi­ tions de ressources des ménages avaient pu être prises en compte.
 
@@ -842,7 +825,6 @@ Bien que cela ne semble pas être un problème en soi, car une politique moins c
 ### Cela pose la question des dépenses non plani­ fiées pour les décideurs politiques, dont les
 
 <!-- p. 18 -->
-<!-- pied-page: 40 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 Une autre limite de ce travail concerne la modé­ lisation du commerce extérieur. Le modèle est construit pour la France et bien que l’économie soit ouverte, celle‑ci n’est représentée que par une composante « reste du monde » avec peu de réaction autre qu’une demande mondiale réagissant aux évolutions de prix relatifs. Dans le cadre de cet exercice, le reste du monde n’est pas affecté par le choc de prix énergétique : nous sommes donc dans un cadre d’analyse imparfait pour retranscrire l’ensemble des chocs induits par la hausse brutale des prix de l’énergie en Europe. Une des conséquences directes serait une baisse de la demande adressée à la France par ses partenaires commerciaux, au premier ordre ceux membres de l’Union européenne, ce qui aurait à priori amplifié le déficit commer­ cial via une baisse des exportations accrue. Les réponses politiques des autres pays au choc des prix sont également inexistantes, alors que nos principaux partenaires européens ont eux aussi mis en place des mesures d’atténuation des prix et de protection de leurs économies ayant des effets de contagion sur les prix de l’énergie comme le montrent Bayer et al. (2023). À ce titre, les résultats sur le commerce extérieur pourraient être moins favorables à l’économie française.
 
@@ -860,20 +842,17 @@ Il ressort de ce travail de simulation que le système de bouclier tarifaire a p
 
 <!-- p. 19 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 41 -->
 
 ##### BIBLIOGRAPHIE
 
 Ari, A., Arregui, N., Black, S., Celasun, O., Iakova, D., Mineshima, A., Mylonas, V., Parry, I., Teodoru, I. & Zhunussova, K. (2022). Surging Energy Prices in Europe in the Aftermath of the War: How to Support the Vulnerable and Speed up the Transition Away from Fossil Fuels. IMF, Working Papers 2022/152. https://www.imf.org/‑/media/Files/Publications/WP/2022/English/wpiea2022152‑print‑pdf.ashx Armington, P. S. (1969). A Theory of Demand for Products Distinguished by Place of Production (Une théorie de la demande de produits differencies d’apres leur origine) (Una teoria de la demanda de productos distin­ guiendolos segun el lugar de produccion). Staff Papers, 16(1), 159–178. https://doi.org/10.2307/3866403 Auclert, A., Monnery, H., Rognlie, M. & Straub, L. (2023). Managing an Energy Shock: Fiscal and Monetary Policy. NBER, Working Papers 31543. https://ideas.repec.org/p/nbr/nberwo/31543.html Bayer, C., Kriwoluzky, A., Müller, G. J. & Seyrich, F. (2023). Hicks in HANK: Fiscal Responses to an Energy Shock. CRC TR 224 Discussion Paper Series crctr224_2023_474. University of Bonn; University of Mannheim, Germany. https://ideas.repec.org/p/bon/boncrc/crctr224_2023_474.html Blanchard, O. & Katz, L. F. (1999). Wage Dynamics: Reconciling Theory and Evidence. American Economic Review, 89(2), 69–74. https://doi.org/10.1257/aer.89.2.69 Bourgeois, A. & Lafrogne‑Joussier, R. (2022). La flambée des prix de l’énergie : un effet sur l’inflation réduit de moitié par le « bouclier tarifaire ». Insee Analyses N° 75. https://www.insee.fr/fr/statistiques/6524161 Brown, M. & Heien, D. (1972). The S‑Branch Utility Tree: A Generalization of the Linear Expenditure System. Econometrica: Journal of the Econometric Society, 40(4), 737–747. https://doi.org/10.2307/1912967 Callonnec, G.  & Cancé, R. (2022). Évaluation macroéconomique de la Stratégie nationale bas‑carbone (SNBC2) avec le modèle ThreeME. Ministère de la Transition Écologique, Document de travail, février 2022. https://www.ecologie.gouv.fr/sites/default/files/documents/%C3%89valuation%20macro%C3%A9conomique %20de%20la%20Strat%C3%A9gie%20nationale%20bas‑carbone_0.pdf Callonnec, G., Landa, G., Malliet, P. & Reynes, F. (2013). Macro‑economic assessment of energy visions 2030‑2050 by the ADEME‑Technical document. ADEME. https://librairie.ademe.fr/ged/6711/evaluation‑macroeconomique‑visions‑energetiques‑2030‑2050‑med 00090136.pdf Chaton, C. & Gouraud, A. (2020). Simulation of fuel poverty in France. Energy Policy, 140, 111434. https://doi.org/10.1016/j.enpol.2020.111434 Fishbone, L. G. & Abilock, H. (1981). Markal, a linear‑programming model for energy systems analysis: Technical description of the BNL version. International Journal of Energy Research, 5(4), 353–375. https://doi.org/10.1002/er.4440050406 Hamdi‑Cherif, M., Malliet, P., Plane, M., Reynes, F., Saraceno, F. & Tourbah, A. (2022). Greening Europe: 2022 European Public Investment Outlook. Open Book Publishers. https://www.openbookpublishers.com/books/10.11647/obp.0328 Hernnäs, H., Johannesson‑Lindén, Å., Kasdorp, R. & Spooner, M. (2023). Pass‑through in EU electricity and gas markets. Quarterly Report on the Euro Area (QREA), 22(2), 23–34. https://ideas.repec.org/a/euf/qreuro/0222‑02.html Heyer, E., Reynès, F. & Sterdyniak, H. (2007). Structural and reduced approaches of the equilibrium rate of unemployment, a comparison between France and the United States. Economic Modelling, 24(1), 42–65. https://doi.org/10.1016/j.econmod.2006.06.005 IEA (2023). Europe’s energy crisis: Understanding the drivers of the fall in electricity demand. https://www.iea.org/commentaries/europe‑s‑energy‑crisis‑understanding‑the‑drivers‑of‑the‑fall‑in‑electri­ city‑demand Kehoe, T. J. (1996). Social Accounting Matrices And Applied General Equilibrium Models. Federal Reserve Bank of Minneapolis, Working Paper 563. https://users.econ.umn.edu/~tkehoe/papers/wp563.pdf Klein, C. & Simon, O. (2010). Le modèle MÉSANGE : nouvelle version réestimée en base 2000. Document de Travail de la DGTPE N° 2010/02, 66–205. https://www.tresor.economie.gouv.fr/Articles/c8c71bdc‑bc87‑4430‑b593‑ea0ba60c01cf/files/85b1504b‑4967‑ 4f7d‑92b0‑ec96b4d920df Langot, F., Malmberg, S., Tripier, F. & Hairault, J.‑O. (2023). The Macroeconomic and Redistributive Effects of Shielding Consumers from Rising Energy Prices: the French Experiment. CEPREMAP, Working Papers 2305. https://ideas.repec.org/p/cpm/docweb/2305.html Layard, R., Nickell, S. J. & Jackman, R. (2005). Unemployment: Macroeconomic performance and the labour market. Oxford University Press on Demand.
 
 <!-- p. 20 -->
-<!-- pied-page: 42 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 Loulou, R., Remme, U., Kanudia, A., Lehtila, A. & Goldstein, G. (2005). Documentation for the TIMES model part II. Energy Technology Systems Analysis Programme. Malliet, P., Reynès, F., Landa, G., Hamdi‑Cherif, M. & Saussay, A. (2020). Assessing short‑term and long‑term economic and environmental effects of the COVID‑19 crisis in France. Environmental and Resource Economics, 76(4), 867–883. https://link.springer.com/article/10.1007/s10640‑020‑00488‑z Reynès, F. (2010). The Phillips curve as a more general model than the Wage Setting curve. OFCE, Working Paper 2010‑28. Reynès, F. (2019). The Cobb–Douglas function as a flexible function: A new perspective on homogeneous functions through the lens of output elasticities. Mathematical Social Sciences, 97, 11–17. https://doi.org/10.1016/j.mathsocsci.2018.10.002 Reynès, F., Callonnec, G., Saussay, A., Landa, G., Malliet, P., Gueret, A., Hu, J., Hamdi‑Cherif, M. & Gouëdard, H. (2021). ThreeME Version 3 Multi‑sector Macroeconomic Model for the Evaluation of Environmental and Energy Policy: A full description. February 2021. Sgaravatti, G., Tagliapietra, S., Trasi, C. & Zachmann, G. (2023). National policies to shield consumers from rising energy prices. Bruegel Datasets. https://www.bruegel.org/dataset/national‑policies‑shield‑consumers‑rising‑energy‑prices
 
 <!-- p. 21 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 43 -->
 
 ANNEXE 1_ ____________________________________________________________________________________________
 
@@ -964,7 +943,6 @@ Importations de biens et services Exportations de biens et services
 Source : simulations ThreeME.
 
 <!-- p. 22 -->
-<!-- pied-page: 44 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 ANNEXE 2_ ____________________________________________________________________________________________
 
@@ -1122,7 +1100,6 @@ t n L t n ( ) = ( ) + + ( ) − − λ λ λ 1 1 2 1 3  (7)
 
 <!-- p. 23 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 45 -->
 
 ∆ ∆ ∆ ∆ log log log ) log L L L L t e L
 
@@ -1235,7 +1212,6 @@ Conformément aux données des comptes nationaux, ThreeME suppose que chaque bie
 Y YQ c a c a c , , =ϕ  (11)
 
 <!-- p. 24 -->
-<!-- pied-page: 46 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 a c = ∑ ,  (12)
 
@@ -1385,7 +1361,6 @@ n TM t où PYt
 
 <!-- p. 25 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 47 -->
 
 n sont respective­ ment les taux de marge réels et notionnels.
 
@@ -1608,7 +1583,6 @@ AD
 , sont leurs prix respectifs. L’élasticité de substitution ηc
 
 <!-- p. 26 -->
-<!-- pied-page: 48 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 AM par type d’utilisation A d’un bien donné c peut potentiellement varier, ce qui permet un degré élevé de flexibilité. Concernant la demande exprimée pour usage de consommation intermédiaire ou d’investissement, les équations sont définies pour chaque secteur a, les équations étant spécifiées pour chaque Ac a t , , .
 
@@ -1618,10 +1592,8 @@ La description complète du modèle est disponible en ligne sur www.threeme.org.
 
 La calibration des paramètres retient les valeurs suivantes dans le cadre de cet article, et, hormis celles concernant la part des consommations incompressibles de produits énergétiques (propres à la présente étude), les mêmes valeurs ont également été utilisées dans Malliet et al. (2020).
 
-##### Tableau A2‑1 – Calibration des paramètres de comportement
-
 <!-- tableau id=p026-t210 pages=26 -->
-Tableau A2‑1 – Calibration des paramètres de comportement
+- **Titre** : Tableau A2‑1 – Calibration des paramètres de comportement
 
 | Paramètres d’élasticité | Valeur |
 | --- | --- |
@@ -1633,10 +1605,8 @@ Tableau A2‑1 – Calibration des paramètres de comportement
 | Élasticité entre le taux de marge et la demande (σ TM) | 0,75 |
 <!-- /tableau -->
 
-##### Tableau A2‑2 – Calibration des paramètres d’ajustement
-
 <!-- tableau id=p026-t372 pages=26 -->
-Tableau A2‑2 – Calibration des paramètres d’ajustement
+- **Titre** : Tableau A2‑2 – Calibration des paramètres d’ajustement
 
 | Paramètres d’ajustement | Valeur |
 | --- | --- |
@@ -1669,10 +1639,9 @@ Tableau A2‑2 – Calibration des paramètres d’ajustement
 
 <!-- p. 27 -->
 <!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 49 -->
 
 <!-- tableau id=p027-t085 pages=27 -->
-Tableau A2‑2 – (suite)
+- **Titre** : Tableau A2‑2 – (suite)
 
 | Paramètres d’ajustement | Valeur |
 | --- | --- |
@@ -1683,10 +1652,8 @@ Tableau A2‑2 – (suite)
 | › λ3 CH | 0,2 |
 <!-- /tableau -->
 
-##### Tableau A2‑3 – Calibration de la consommation énergétique contrainte
-
 <!-- tableau id=p027-t229 pages=27 -->
-Tableau A2‑3 – Calibration de la consommation énergétique contrainte
+- **Titre** : Tableau A2‑3 – Calibration de la consommation énergétique contrainte
 
 | Part de consommation contrainte | Valeur |
 | --- | --- |
@@ -1695,7 +1662,6 @@ Tableau A2‑3 – Calibration de la consommation énergétique contrainte
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- pied-page: 50 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 547, 2025 -->
 
 ANNEXE 3_ ____________________________________________________________________________________________
 

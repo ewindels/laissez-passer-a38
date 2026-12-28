@@ -209,8 +209,9 @@ Aux termes de l’article 7 de la loi organique relative à la programmation et 
 <!-- p. 9 -->
 <!-- entete-page: — 9 — -->
 
-<!-- tableau id=p009-t094 pages=9 unite="(en % du PIB)" -->
-SOLDES DES ADMINISTRATIONS PUBLIQUES POUR LES ANNÉES 2016 À 2018
+<!-- tableau id=p009-t094 pages=9 -->
+- **Titre** : SOLDES DES ADMINISTRATIONS PUBLIQUES POUR LES ANNÉES 2016 À 2018
+- **Unité** : (en % du PIB)
 
 | Soldes | Exécution 2016 | Prévision d’exécution 2017 | Prévision 2018 |
 | --- | --- | --- | --- |
@@ -218,9 +219,9 @@ SOLDES DES ADMINISTRATIONS PUBLIQUES POUR LES ANNÉES 2016 À 2018
 | Solde conjoncturel (2) | – 0,8 | – 0,6 | – 0,4 |
 | Mesures exceptionnelles et temporaires (3) | – 0,1 | – 0,1 | – 0,1 |
 | Solde effectif (4 = 1 + 2 + 3) | – 3,4 | – 2,9 | – 2,6 |
-<!-- /tableau -->
 
-Source : article liminaire du présent projet de loi de finances.
+- **Source** : article liminaire du présent projet de loi de finances.
+<!-- /tableau -->
 
 Le Haut Conseil des finances publiques (HCFP) doit rendre un avis sur « la cohérence de l’article liminaire du projet de loi de finances de l’année au regard des orientations pluriannuelles de solde structurel définies dans la loi de programmation des finances publiques » par application de l’article 14 de la loi organique précitée (III).
 
@@ -235,15 +236,15 @@ Le point le plus bas de solde effectif a été atteint en 2009, année qui a sui
 ## Une nouvelle réduction du déficit public de 0,3 point de PIB est prévue pour 2018. Celui-ci sera ainsi ramené à 2,6 % du PIB, soit le niveau de déficit public le plus bas depuis 2007.
 
 <!-- tableau id=p009-t461 pages=9 -->
-DÉFICIT PUBLIC DEPUIS 2007
+- **Titre** : DÉFICIT PUBLIC DEPUIS 2007
 
 | Année | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | En % du PIB | 2,5 | 3,2 | 7,2 | 6,8 | 5,1 | 4,8 | 4,0 | 3,9 | 3,6 | 3,4 | 2,9 | 2,6 |
 | En milliards d’euros | 49,5 | 63,5 | 138,9 | 135,8 | 105,0 | 100,4 | 85,4 | 84,4 | 78,7 | 75,9 | nd | nd |
-<!-- /tableau -->
 
-Source : Institut national de la statistique et des études économiques (INSEE) jusqu’en 2016, présent projet de loi de finances pour les années 2017 et 2018.
+- **Source** : Institut national de la statistique et des études économiques (INSEE) jusqu’en 2016, présent projet de loi de finances pour les années 2017 et 2018.
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: — 10 — -->
@@ -260,15 +261,16 @@ La loi de programmation des finances publiques pour les années 2014 à 2019 (1)
 
 ## Conformément à cette trajectoire, la cible de déficit public pour 2018 est de 2,6 % du PIB, soit une baisse de 0,3 point de PIB par rapport à 2017.
 
-<!-- tableau id=p010-t367 pages=10 unite="(en % du PIB)" -->
-TRAJECTOIRE DE RÉDUCTION DU SOLDE PUBLIC
+<!-- tableau id=p010-t367 pages=10 -->
+- **Titre** : TRAJECTOIRE DE RÉDUCTION DU SOLDE PUBLIC
+- **Unité** : (en % du PIB)
 
 | Année | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Solde public | – 2,9 | – 2,6 | – 3,0 | – 1,5 | – 0,9 | – 0,2 |
-<!-- /tableau -->
 
-Source : projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+- **Source** : projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+<!-- /tableau -->
 
 #### La programmation pluriannuelle des finances publiques
 
@@ -339,17 +341,18 @@ L’écart de production évolue chaque année à hauteur de la différence entr
 
 HYPOTHÈSES D’ÉCART DE PRODUCTION, DE CROISSANCE EFFECTIVE
 
-<!-- tableau id=p013-t152 pages=13 unite="(en % d’évolution annuelle, sauf précision contraire)" -->
-ET DE CROISSANCE POTENTIELLE
+<!-- tableau id=p013-t152 pages=13 -->
+- **Titre** : ET DE CROISSANCE POTENTIELLE
+- **Unité** : (en % d’évolution annuelle, sauf précision contraire)
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Croissance en volume du PIB | 1,1 | 1,7 | 1,7 | 1,7 | 1,7 | 1,7 | 1,8 |
 | Croissance potentielle | 1,2 | 1,25 | 1,25 | 1,25 | 1,25 | 1,30 | 1,35 |
 | Écart de production en % du PIB | – 1,5 | – 1,1 | – 0,7 | – 0,2 | \+ 0,2 | \+ 0,6 | \+ 1,1 |
-<!-- /tableau -->
 
-Source : rapport annexé au projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+- **Source** : rapport annexé au projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+<!-- /tableau -->
 
 #### 1. Le choix d’une diminution de 0,2 point de l’estimation de la croissance potentielle et d’une division par deux de l’écart de production
 
@@ -372,22 +375,24 @@ Le Rapporteur général souligne que le Gouvernement a tenu compte de l’avis d
 
 COMPARAISON DE LA NOUVELLE HYPOTHÈSE DE CROISSANCE POTENTIELLE
 
-<!-- tableau id=p014-t106 pages=14 unite="(en % d’évolution annuelle, sauf précision contraire)" -->
-AVEC LA PRÉCÉDENTE
+<!-- tableau id=p014-t106 pages=14 -->
+- **Titre** : AVEC LA PRÉCÉDENTE
+- **Unité** : (en % d’évolution annuelle, sauf précision contraire)
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Hypothèse du programme de stabilité d’avril 2017 | 1,5 | 1,5 | 1,4 | 1,3 | 1,4 |
 | Hypothèse du projet de loi de programmation des finances publiques pour les années 2018 à 2022 | 1,2 | 1,25 | 1,25 | 1,25 | 1,25 |
 | Écart entre l’ancienne et la nouvelle hypothèse | – 0,3 | – 0,25 | – 0,15 | – 0,05 | – 0,15 |
-<!-- /tableau -->
 
-Source : rapport annexé au projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+- **Source** : rapport annexé au projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+<!-- /tableau -->
 
 L’hypothèse de croissance potentielle de 1,25 % sur la période 2017-2018 se situe à un niveau très proche de celle de la Commission européenne et de l’Organisation de coopération et de développement économiques (OCDE) qui l’estiment l’une et l’autre à 1,2 %.
 
-<!-- tableau id=p014-t259 pages=14 unite="(en points de PIB)" -->
-HYPOTHÈSES DE CROISSANCE POTENTIELLE POUR LA FRANCE
+<!-- tableau id=p014-t259 pages=14 -->
+- **Titre** : HYPOTHÈSES DE CROISSANCE POTENTIELLE POUR LA FRANCE
+- **Unité** : (en points de PIB)
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -395,9 +400,9 @@ HYPOTHÈSES DE CROISSANCE POTENTIELLE POUR LA FRANCE
 | Commission européenne | 1,1 | 1,2 | 1,2 | 1,2 | 1,1 | 1,1 | 1,1 |
 | Fonds monétaire international | 1,0 | 1,1 | 1,2 | 1,3 | 1,4 | 1,5 | 1,5 |
 | OCDE | 1,3 | 1,2 | 1,2 | – | – | – | – |
-<!-- /tableau -->
 
-Source : Haut Conseil des finances publiques, avis n° HCFP-2017-3 du 24 septembre 2017 relatif au projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+- **Source** : Haut Conseil des finances publiques, avis n° HCFP-2017-3 du 24 septembre 2017 relatif au projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+<!-- /tableau -->
 
 ## b. La révision de l’écart de production pour 2016
 
@@ -422,17 +427,18 @@ De même, il a souligné que le présent article liminaire était cohérent avec
 
 En revanche, il a observé que l’ajustement structurel prévu se limitait à 0,1 point en 2018 ce qui n’est pas conforme à la règle européenne d’ajustement structurel minimal de 0,5 point prévue par le volet préventif du pacte de stabilité et de croissance.
 
-<!-- tableau id=p015-t324 pages=15 unite="(en points de PIB)" -->
-AJUSTEMENT STRUCTUREL 2018
+<!-- tableau id=p015-t324 pages=15 -->
+- **Titre** : AJUSTEMENT STRUCTUREL 2018
+- **Unité** : (en points de PIB)
 
 |  |  |
 | --- | --- |
 | Déficit structurel 2017 (A) | 2,2 |
 | Déficit structurel 2018 (B) | 2,1 |
 | Ajustement structurel (C=A – B) | 0,1 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 ## * * *
 
@@ -528,8 +534,9 @@ Cet article a été adopté par la commission sans modification.
 
 ### Il précise également les modalités d’entrée en vigueur des dispositions fiscales de la loi de finances (II).
 
-<!-- tableau id=p019-t484 pages=19 unite="(en milliards d’euros)" -->
-RESSOURCES DE L’ÉTAT POUR 2018
+<!-- tableau id=p019-t484 pages=19 -->
+- **Titre** : RESSOURCES DE L’ÉTAT POUR 2018
+- **Unité** : (en milliards d’euros)
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -540,7 +547,7 @@ RESSOURCES DE L’ÉTAT POUR 2018
 |  |  | Ressources des comptes d’affectation spéciale |  |  |  | 78,0 |  |
 |  | Ressources des comptes de concours financiers |  |  |  | 128,2 |  |  |
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -752,16 +759,16 @@ Néanmoins, la dernière loi de finances rectificative pour 2011 (1) a procédé
 ÉVOLUTION DU TAUX D’INFLATION ET DE L’INDEXATION DU BARÈME DE L’IR
 
 <!-- tableau id=p029-t184 pages=29 -->
-DEPUIS 2011
+- **Titre** : DEPUIS 2011
 
 | Année N | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indexation du barème réalisée en PLF de l’année N | 1,5 % | 0 % (gel du barème) | 0 % (gel du barème) | 0,8 % | 0,5 % | 0,1 % | 0,1 % |
 | Coût de la mesure en année N (pertes de recettes d’IR) | 1,1 milliar d d’euros | 0 | 0 | 700 millio ns d’euros | 485 millio ns d’euros | 100 millio ns d’euros | 100 millio ns d’euros |
 | Taux d’inflation constaté en année N – 1 | 1,5 % | 2,1 % | 2 % | 0,9 % | 0,5 % | 0 % | 0,2 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 L’inflation constatée peut s’avérer légèrement différente du taux d’indexation du barème, ce qui résulte du fait que ce taux est établi sur la base des prévisions arrêtées à l’été de l’année N, lors de l’élaboration du projet de loi de finances pour l’année N + 1. En tout état de cause, au cours des dernières années, l’écart entre le taux d’indexation et le taux d’inflation constaté in fine n’a jamais dépassé 0,1 point.
 
@@ -779,7 +786,7 @@ L’inflation constatée peut s’avérer légèrement différente du taux d’i
 ## Au titre de l’imposition des revenus perçus en 2017, l’impôt sera calculé selon le barème suivant :
 
 <!-- tableau id=p030-t121 pages=30 -->
-BARÈME APPLICABLE POUR L’IMPOSITION DES REVENUS DE 2017
+- **Titre** : BARÈME APPLICABLE POUR L’IMPOSITION DES REVENUS DE 2017
 
 | Fraction du revenu imposable par part | Taux |
 | --- | --- |
@@ -847,8 +854,9 @@ Depuis la loi de finances pour 1982 (2), l’avantage fiscal qui résulte de l�
 
 INDEXATION DE PLAFONDS ASSOCIÉS AU CALCUL DE L’IMPÔT
 
-<!-- tableau id=p033-t106 pages=33 unite="(en euros)" -->
-SUR LE REVENU
+<!-- tableau id=p033-t106 pages=33 -->
+- **Titre** : SUR LE REVENU
+- **Unité** : (en euros)
 
 | Objet de la limite ou du seuil | Pour l’imposition des revenus de 2016 | Pour l’imposition des revenus de 2017 |
 | --- | --- | --- |
@@ -868,8 +876,9 @@ Par ailleurs, le rattachement au foyer fiscal d’un enfant majeur marié, pacs�
 <!-- p. 34 -->
 <!-- entete-page: — 34 — -->
 
-<!-- tableau id=p034-t092 pages=34 unite="(en euros)" -->
-PLAFONNEMENT DES EFFETS DU QUOTIENT FAMILIAL EN 2017 ET 2018
+<!-- tableau id=p034-t092 pages=34 -->
+- **Titre** : PLAFONNEMENT DES EFFETS DU QUOTIENT FAMILIAL EN 2017 ET 2018
+- **Unité** : (en euros)
 
 | Nombre de parts | Couple marié – Niveau de revenu imposable à partir duquel le plafonnement s’applique | Couple marié – Niveau de revenu imposable à partir duquel le plafonnement s’applique |
 | --- | --- | --- |
@@ -878,9 +887,9 @@ PLAFONNEMENT DES EFFETS DU QUOTIENT FAMILIAL EN 2017 ET 2018
 | ›› 3 (deux enfants) | 64 044 euros Soit des revenus salariaux de 5 930 euros/mois | 64 679 euros Soit des revenus salariaux de 5 989 euros/mois |
 | ››› 4 (trois enfants) | 74 447 euros Soit des revenus salariaux de 6 893 euros/mois | 75 185 euros Soit des revenus salariaux de 6 961 euros/mois |
 | ›› 5 (quatre enfants) | 84 849 euros Soit des revenus salariaux de 7 856 euros/mois | 85 692 euros Soit des revenus salariaux de 7 934 euros/mois |
-<!-- /tableau -->
 
-Note de lecture : par hypothèse, pour le calcul des revenus mensuels, on considère que les contribuables ne perçoivent, comme source de revenus, que des salaires. Leur revenu imposable est égal au montant des salaires déclarés, minorés de la déduction forfaitaire de 10 % au titre des frais professionnels. Source : commission des finances.
+- **Lecture** : par hypothèse, pour le calcul des revenus mensuels, on considère que les contribuables ne perçoivent, comme source de revenus, que des salaires. Leur revenu imposable est égal au montant des salaires déclarés, minorés de la déduction forfaitaire de 10 % au titre des frais professionnels. Source : commission des finances.
+<!-- /tableau -->
 
 #### C. L’INDEXATION DE LA DÉCOTE
 
@@ -901,8 +910,9 @@ De ce fait, au titre de l’impôt sur le revenu acquitté en 2018, la décote t
 
 Par ailleurs, la décote viendrait annuler l’imposition, telle qu’elle résulte du barème progressif, lorsque celle-ci serait inférieure à 707 euros, pour les contribuables célibataires, divorcés ou veufs, et à 1 142 euros pour les contribuables soumis à imposition commune.
 
-<!-- tableau id=p035-t248 pages=35 unite="(en euros)" -->
-ÉVOLUTION DU CHAMP DE LA DÉCOTE DEPUIS 2014
+<!-- tableau id=p035-t248 pages=35 -->
+- **Titre** : ÉVOLUTION DU CHAMP DE LA DÉCOTE DEPUIS 2014
+- **Unité** : (en euros)
 
 | Année d’imposition | 2014 | 2015 › Pour un célibataire | 2015 › Pour un couple | 2016 et 2017 › Pour un célibataire | 2016 et 2017 › Pour un couple | 2018 › Pour un célibataire | 2018 › Pour un couple |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,9 +920,9 @@ Par ailleurs, la décote viendrait annuler l’imposition, telle qu’elle résu
 | Montant maximal d’impôt sur le revenu issu du barème susceptible d’être effacé par la décote | 339 | 568 | 935 | 666 | 1 097 | 672 | 1 108 |
 | Montant maximal d’impôt sur le revenu issu du barème pouvant être effacé par la décote compte tenu du seuil de mise en recouvrement (égal à 61 euros) | 379 | 598 | 965 | 701 | 1 132 | 707 | 1 142 |
 | Plafond d’impôt sur le revenu issu du barème à partir duquel la décote ne joue plus | 1 016 | 1 135 | 1 870 | 1 553 | 2 560 | 1 569 | 2 585 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 #### D. L’INDEXATION DES PLAFONDS DE RFR CONDITIONNANT LE BÉNÉFICE DE LA RÉDUCTION D’IMPÔT INTRODUITE EN LOI DE FINANCES POUR 2017
 
@@ -928,7 +938,7 @@ Aux termes du dernier alinéa du b du 4 de l’article 197, les plafonds de reve
 NIVEAU DES REVENUS PERÇUS PAR LES FOYERS FISCAUX CONCERNÉS
 
 <!-- tableau id=p036-t215 pages=36 -->
-PAR LA RÉFORME, SELON LEUR COMPOSITION, EN 2017 ET EN 2018
+- **Titre** : PAR LA RÉFORME, SELON LEUR COMPOSITION, EN 2017 ET EN 2018
 
 | Configuration du foyer fiscal | IR 2017 (sur les revenus de 2016) | IR 2017 (sur les revenus de 2016) | IR 2018 (sur les revenus de 2017) | IR 2018 (sur les revenus de 2017) |
 | --- | --- | --- | --- | --- |
@@ -940,17 +950,18 @@ PAR LA RÉFORME, SELON LEUR COMPOSITION, EN 2017 ET EN 2018
 | ›››› Couple avec un enfant (2,5 parts) | RFR de 40 700 euros Soit des revenus salariaux de 3 768 euros/mois | RFR de 44 700 euros Soit des revenus salariaux de 4 139 euros/mois | RFR de 41 107 euros Soit des revenus salariaux de 3 806 euros/mois | RFR de 45 147 euros Soit des revenus salariaux de 4 180 euros/mois |
 | ›››› Couple avec deux enfants (3 parts) | RFR 44 400 euros Soit des revenus salariaux de 4 111 euros/mois | RFR de 48 400 euros Soit des revenus salariaux de 4 481 euros/mois | RFR 44 844 euros Soit des revenus salariaux de 4 152 euros/mois | RFR de 48 884 euros Soit des revenus salariaux de 4 526 euros/mois |
 | ›››› Couple avec trois enfants (4 parts) | RFR de 51 800 euros Soit des revenus salariaux de 4 796 euros/mois | RFR de 55 800 euros Soit des revenus salariaux de 5 167 euros/mois | RFR de 52 318 euros Soit des revenus salariaux de 4 844 euros/mois | RFR de 56 358 euros Soit des revenus salariaux de 5 218 euros/mois |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 - Sous les effets conjugués de la décote et de la réduction d’impôt prévue par le b du 4 de l’article 197, le point d’entrée dans l’impôt sur le revenu, soit le niveau de revenu imposable à partir duquel un contribuable acquitte de l’impôt sur le revenu, évoluerait comme suit entre 2017 et 2018 :
 
 <!-- p. 37 -->
 <!-- entete-page: — 37 — -->
 
-<!-- tableau id=p037-t093 pages=37 unite="(en euros)" -->
-ÉVOLUTION DU POINT D’ENTRÉE DANS L’IMPOSITION ENTRE 2017 ET 2016
+<!-- tableau id=p037-t093 pages=37 -->
+- **Titre** : ÉVOLUTION DU POINT D’ENTRÉE DANS L’IMPOSITION ENTRE 2017 ET 2016
+- **Unité** : (en euros)
 
 | Nombre de parts | IR 2017 Dernier revenu déclaré non imposable du fait de la décote (RFR) et de la réduction d’impôt | IR 2018 Dernier revenu déclaré non imposable du fait de la décote (RFR) et de la réduction d’impôt |
 | --- | --- | --- |
@@ -960,9 +971,9 @@ Source : commission des finances.
 | › 2,5 parts | 36 023 (32 421) Soit 3 002 euros/mois | 36 377 (32 739) Soit 3 031 euros/mois |
 | › 3 parts | 41 418 (37 276) Soit 3 451 euros/mois | 41 824 (37 642) Soit 3 485 euros/mois |
 | › 4 parts | 52 207 (46 986) Soit 4 351 euros/mois | 52 721 (47 449) Soit 4 393 euros/mois |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 #### III. L’IMPACT DE LA MESURE
 
@@ -1912,8 +1923,9 @@ Les valeurs locatives varient très fortement selon les régions, pour des raiso
 
 LES VALEURS LOCATIVES PAR HABITANT DE LA TAXE D’HABITATION
 
-<!-- tableau id=p079-t179 pages=79 unite="(en euros / habitant)" -->
-DES COMMUNES EN 2015
+<!-- tableau id=p079-t179 pages=79 -->
+- **Titre** : DES COMMUNES EN 2015
+- **Unité** : (en euros / habitant)
 
 | Taille des communes en nombre d’habitants en 2015 | Moins de 200 hab. | De 200 à 500 hab. | De 500 à 2 000 hab. | De 2 000 à 3 500 hab. | De 3 500 à 5 000 hab. | De 5 000 à 10 000 hab. | De 10 000 à 20 000 hab. | De 20 000 à 50 000 hab. | De 50 000 à 100 000 hab. | 100 000 hab. et plus | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1934,9 +1946,9 @@ DES COMMUNES EN 2015
 | Métropole | 1 199 | 1 187 | 1 319 | 1 474 | 1 658 | 1 677 | 1 791 | 1 880 | 2 027 | 2 268 | 1 720 |
 | Outre-mer | 275 | 63 | 817 | 736 | 1 054 | 875 | 1 123 | 1 210 | 1 196 | 1 753 | 1 203 |
 | France entière | 1 198 | 1 187 | 1 318 | 1 472 | 1 652 | 1 650 | 1 756 | 1 840 | 1 950 | 2 255 | 1 704 |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales (DGCL).
+- **Source** : direction générale des collectivités locales (DGCL).
+<!-- /tableau -->
 
 ## b. Leur revalorisation forfaitaire régulière, à défaut de révision
 
@@ -1976,8 +1988,9 @@ Les deux premiers de ces abattements doivent être égaux à un certain pourcent
 
 ## Les abattements, cumulés avec les exonérations, ont pour effet de réduire les valeurs locatives brutes d’environ 23 %.
 
-<!-- tableau id=p081-t281 pages=81 unite="(en millions d’euros)" -->
-DÉCOMPOSITION DES BASES COMMUNALES DE LA TAXE D’HABITATION
+<!-- tableau id=p081-t281 pages=81 -->
+- **Titre** : DÉCOMPOSITION DES BASES COMMUNALES DE LA TAXE D’HABITATION
+- **Unité** : (en millions d’euros)
 
 | Éléments des bases | 2012 | 2016 | Évolution 2012/2016 |
 | --- | --- | --- | --- |
@@ -1987,9 +2000,9 @@ DÉCOMPOSITION DES BASES COMMUNALES DE LA TAXE D’HABITATION
 | Exonérations | 8 465 | 10 952 | 29,4 % |
 | Base nette | 81 916 | 89 169 | 8,9 % |
 | Base nette/VL brute | 77,3 % | 76,6 % | – |
-<!-- /tableau -->
 
-Source : DGCL.
+- **Source** : DGCL.
+<!-- /tableau -->
 
 #### B. LES DISPOSITIFS ACTUELS D’EXONÉRATION DE TAXE D’HABITATION, ORIENTÉS VERS LES MÉNAGES AUX REVENUS MODESTES ET VERS LES PERSONNES ÂGÉES
 
@@ -2016,8 +2029,9 @@ Source : DGCL.
 
 PLAFOND DE RFR CONDITIONNANT L’EXONÉRATION DE TAXE D’HABITATION, EN 2017, EN MÉTROPOLE, POUR LES PLUS DE SOIXANTE ANS, LES VEUFS ET VEUVES, LES
 
-<!-- tableau id=p082-t414 pages=82 unite="(en euros)" -->
-TITULAIRES DE L’AAH ET LES PERSONNES INVALIDES
+<!-- tableau id=p082-t414 pages=82 -->
+- **Titre** : TITULAIRES DE L’AAH ET LES PERSONNES INVALIDES
+- **Unité** : (en euros)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2025,9 +2039,9 @@ TITULAIRES DE L’AAH ET LES PERSONNES INVALIDES
 | RFR | 10 708 | 13 567 | 16 426 | 19 285 | 2 859 |
 | Niveau de pension de retraite mensuel correspondant (pour les personnes retraitées de moins de soixante-cinq ans) | 991 | 1 256 | 1 521 | 1 786 | – |
 | Niveau de pension de retraite correspondant (pour les personnes retraitées de plus de soixante-cinq ans) | 1 210 | 1 365 | 1 739 | 2 003 | – |
-<!-- /tableau -->
 
-Note de lecture : Par hypothèse, les redevables ne perçoivent, comme source de revenus, que des pensions de retraite. Leur RFR est égal au montant des pensions déclarées, minoré de l’abattement de 10 % sur les pensions. Les personnes de plus de soixante-cinq ans de condition modeste bénéficient d’un abattement spécifique de 2 352 euros ou de 1 176 euros sur leur revenu imposable, et ce selon leur niveau de revenu (article 157 bis du CGI). Cet abattement minore leur RFR et augmente donc les plafonds de pensions en-dessous desquels ils bénéficient d’exonérations ou d’allégements. Source : commission des finances.
+- **Lecture** : Par hypothèse, les redevables ne perçoivent, comme source de revenus, que des pensions de retraite. Leur RFR est égal au montant des pensions déclarées, minoré de l’abattement de 10 % sur les pensions. Les personnes de plus de soixante-cinq ans de condition modeste bénéficient d’un abattement spécifique de 2 352 euros ou de 1 176 euros sur leur revenu imposable, et ce selon leur niveau de revenu (article 157 bis du CGI). Cet abattement minore leur RFR et augmente donc les plafonds de pensions en-dessous desquels ils bénéficient d’exonérations ou d’allégements. Source : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 83 -->
 <!-- entete-page: — 83 — -->
@@ -2059,8 +2073,9 @@ De ce fait, les redevables de plus de soixante ans, ou veufs ou veuves, qui rel�
 
 PLAFOND DE RFR CONDITIONNANT L’EXONÉRATION DE TAXE D’HABITATION, EN 2017, EN MÉTROPOLE, POUR LES BÉNÉFICIAIRES DE LA CLAUSE DE MAINTIEN
 
-<!-- tableau id=p084-t233 pages=84 unite="(en euros)" -->
-DES DROITS ACQUIS
+<!-- tableau id=p084-t233 pages=84 -->
+- **Titre** : DES DROITS ACQUIS
+- **Unité** : (en euros)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2068,9 +2083,9 @@ DES DROITS ACQUIS
 | RFR | 13 567 | 16 426 | 19 285 | 22 144 | 2 859 |
 | Niveau de pension de retraite mensuel correspondant (pour les personnes retraitées de moins de soixante-cinq ans) | 1 256 | 1 521 | 1 786 | 2 050 | – |
 | Niveau de pension de retraite correspondant (pour les personnes retraitées de plus de soixante-cinq ans) | 1 365 | 1 739 | 2 003 | 2 200 | – |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Outre le respect de ces plafonds de revenus rehaussés, ces redevables doivent bien évidemment continuer à remplir les conditions prévues pour bénéficier de l’exonération, notamment ne pas être redevables de l’ISF au titre de l’année précédant celle de l’imposition à la TH ; dans le cas contraire, ce mécanisme de maintien des droits acquis ne trouve plus à s’appliquer.
 
@@ -2096,7 +2111,7 @@ Ce mécanisme de lissage s’applique depuis l’année 2015. Il convient de not
 RÉPARTITION DU NOMBRE DE BÉNÉFICIAIRES D’EXONÉRATION DE TH
 
 <!-- tableau id=p085-t339 pages=85 -->
-SELON DIFFÉRENTES CATÉGORIES D’ÉLIGIBLES – 2010– 2017
+- **Titre** : SELON DIFFÉRENTES CATÉGORIES D’ÉLIGIBLES – 2010– 2017
 
 | Nombre de bénéficiaires d’exonérations de TH en faveur des personnes âgées, handicapées ou disposant de revenus modestes | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2108,9 +2123,9 @@ SELON DIFFÉRENTES CATÉGORIES D’ÉLIGIBLES – 2010– 2017
 | Personnes bénéficiaires de l’article 28 de la LFR-I de 2014 | – | – | 661 541 | – | – |
 | Personnes bénéficiaires de l’article 75 de la LFI pour 2016 | – | – | – | 800 000 | 893 298 |
 | Total | 3 368 121 | 3 344 631 | 3 657 830 | 3 789 647 | 3 935 294 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 Au total, en 2016, près de 4 millions de foyers ont été exonérés de TH. Sur ce total, plus 893 000 ont été exonérés au titre de l’article 75 de la loi de finances pour 2016, dont 360 000 au titre de la « clause de maintien des droits acquis » et 533 000 au titre du mécanisme de lissage.
 
@@ -2124,7 +2139,7 @@ Sur les plus de 3 millions de foyers exonérés hors dispositif de l’article 7
 VENTILATION PAR DÉCILE DE RFR DES FOYERS
 
 <!-- tableau id=p086-t214 pages=86 -->
-EXONÉRÉS DE TH 2015
+- **Titre** : EXONÉRÉS DE TH 2015
 
 | Ventilation par décile de RFR des redevables TH exonérés au titre de l’article 1414-I du CGI et pour lesquels le foyer fiscal TH en résidence principale correspond au foyer fiscal IR | Nombre de redevables (en millions) |
 | --- | --- |
@@ -2139,9 +2154,9 @@ EXONÉRÉS DE TH 2015
 | Entre 11 607 et 15 169 | 0,28 |
 | Supérieur à 15 170 | 0,28 |
 | TOTAL | 2,81 |
-<!-- /tableau -->
 
-Source : rapport du Gouvernement sur l’évaluation de l’impact, pour les bénéficiaires de prestations et minima sociaux, de revenus de remplacement et de revenus d’activité modestes, des conditions d’exonération et de dégrèvement applicables en matière de taxe d’habitation.
+- **Source** : rapport du Gouvernement sur l’évaluation de l’impact, pour les bénéficiaires de prestations et minima sociaux, de revenus de remplacement et de revenus d’activité modestes, des conditions d’exonération et de dégrèvement applicables en matière de taxe d’habitation.
+<!-- /tableau -->
 
 #### C. LE PLAFONNEMENT EN FONCTION DU REVENU
 
@@ -2162,8 +2177,9 @@ Les contribuables autres que ceux mentionnés à l’article 1414, dont le monta
 
 PLAFOND DE REVENUS POUR LE PLAFONNEMENT DE TAXE D’HABITATION,
 
-<!-- tableau id=p087-t299 pages=87 unite="(en euros)" -->
-EN 2017, EN MÉTROPOLE
+<!-- tableau id=p087-t299 pages=87 -->
+- **Titre** : EN 2017, EN MÉTROPOLE
+- **Unité** : (en euros)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2250,8 +2266,9 @@ Sont également dégrevés d’office les gestionnaires de foyers de jeunes trav
 
 ## Les montants ci-dessous comprennent ceux relatifs à la THLV et à la majoration facultative de la TH sur les résidences secondaires.
 
-<!-- tableau id=p090-t242 pages=90 unite="(en millions d’euros)" -->
-ÉVOLUTION DU PRODUIT DE TAXE D’HABITATION
+<!-- tableau id=p090-t242 pages=90 -->
+- **Titre** : ÉVOLUTION DU PRODUIT DE TAXE D’HABITATION
+- **Unité** : (en millions d’euros)
 
 | Année | + | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p) | Évolution 2012-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2262,9 +2279,9 @@ Sont également dégrevés d’office les gestionnaires de foyers de jeunes trav
 | Plus compensations d’exonérations, versées par l’État |  | 1 281 | 1 259 | 1 276 | 1 454 | 1 170 (p) | 1 711 | 8,7 % |
 | Total des recettes |  | 20 828 | 21 569 | 21 891 | 23 232 | 23 032 | – | \+ 10,6 % |
 | Part prise en charge par l’État |  | 22,4 % | 22,0 % | 21,8 % | 22,5 % | 22,31 % | – | 0,4 % |
-<!-- /tableau -->
 
-Source : DGCL.
+- **Source** : DGCL.
+<!-- /tableau -->
 
 Ainsi, les recettes totales TH pour les collectivités se sont élevées en 2016 à 23 milliards d’euros. Ce total comprend des compensations d’exonérations, à hauteur de 1,17 milliard d’euros, versées par l’État aux collectivités. Il comprend également des dégrèvements, pour près de 4 milliards d’euros. Ce montant correspond à la part du produit de TH pour laquelle l’État se substitue au contribuable local.
 
@@ -2283,8 +2300,9 @@ Les dégrèvements sont compris dans les produits votés par les collectivités,
 
 Entre 2014 et 2015, le produit de TH a augmenté en moyenne de 5,46 %. Entre 2015 et 2016, hors métropole du Grand Paris (MGP), le produit de la TH progresse de 0,2 %. Cette progression résulte d’un effet base négatif, compensé par une hausse des taux, celle-ci étant plus marquée pour les EPCI que pour les communes.
 
-<!-- tableau id=p091-t262 pages=91 unite="(en %)" -->
-ÉVOLUTION DU PRODUIT DE TAXE D’HABITATION ENTRE 2015 ET 2016*
+<!-- tableau id=p091-t262 pages=91 -->
+- **Titre** : ÉVOLUTION DU PRODUIT DE TAXE D’HABITATION ENTRE 2015 ET 2016*
+- **Unité** : (en %)
 
 | Catégorie de collectivité | Communes › Membres d’un EPCI à FA | Communes › Membres d’un EPCI à FPU | Communes › Ensembl e | EPCI › À FA | EPCI › À FPU | EPCI › Ensemble | Ensemble du secteur communal |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2300,22 +2318,23 @@ Entre 2014 et 2015, le produit de TH a augmenté en moyenne de 5,46 %. Entre 201
 <!-- p. 92 -->
 <!-- entete-page: — 92 — -->
 
-<!-- tableau id=p092-t098 pages=92 unite="(en euros par habitant)" -->
-TAXE D’HABITATION EN 2016, PAR STRATE DE POPULATION COMMUNALE
+<!-- tableau id=p092-t098 pages=92 -->
+- **Titre** : TAXE D’HABITATION EN 2016, PAR STRATE DE POPULATION COMMUNALE
+- **Unité** : (en euros par habitant)
 
 | Nombre d’habitants | Moins de 200 | Moins de 200 | De 500 à 2 000 | D e 2 000 à 3 500 | De 3 500 à 5 000 | De 5 000 à 10 000 | De 10 000 à 20 000 | De 20 000 à 50 000 | De 50 000 à 100 00 0 | 100 000 et plus | Ensembl e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produit moyen par habitant | 198 | 198 | 233 | 274 | 319 | 325 | 352 | 377 | 378 | 416 | 325 |
 | Base d’imposition moyenne par habitant | 1 004 | 989 | 1 101 | 1 228 | 1 363 | 1 335 | 1 391 | 1 395 | 1 472 | 1 601 | 1 331 |
 | Taux d’imposition moyen en % | 19,74 | 20,04 | 21,19 | 22,35 | 23,39 | 24,29 | 25,28 | 26,97 | 25,55 | 25,75 | 24,35 |
-<!-- /tableau -->
 
-Source : DGCL.
+- **Source** : DGCL.
+<!-- /tableau -->
 
 ## L’évolution de la base résulte d’une évolution spontanée et d’une revalorisation forfaitaire annuelle selon un coefficient prévu par la loi de finances.
 
 <!-- tableau id=p092-t326 pages=92 -->
-ÉVOLUTION DES BASES NETTES COMMUNALES DE TAXE D’HABITATION
+- **Titre** : ÉVOLUTION DES BASES NETTES COMMUNALES DE TAXE D’HABITATION
 
 | Bases nettes (en millions d’euros) | + | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2323,9 +2342,9 @@ Source : DGCL.
 | › Évolution N/N − 1 (en %) | totale forfaitaire | 3,9 | 3,5 | 1,2 | 4,4 | 2,5 |
 |  |  | 1,8 | 1,8 | 0,9 | 0,9 | 1 |
 | › | naturelle | 2,1 | 1,7 | 0,3 | 3,5 | 1,5 |
-<!-- /tableau -->
 
-Source : DGCL.
+- **Source** : DGCL.
+<!-- /tableau -->
 
 #### B. DU POINT DE VUE DES MÉNAGES
 
@@ -2343,7 +2362,7 @@ RFR ni de nombre de parts. Ces situations correspondent notamment aux cas d’é
 ## relatives aux émissions de TH de 2016 ; ces données ont été mises à jour des taux votés par les collectivités au titre de la TH 2017 et des valeurs locatives actualisées.
 
 <!-- tableau id=p093-t137 pages=93 -->
-RÉPARTITION DE LA TH ACQUITTÉE PAR LES FOYERS PAR DÉCILE DE RFR PAR PART
+- **Titre** : RÉPARTITION DE LA TH ACQUITTÉE PAR LES FOYERS PAR DÉCILE DE RFR PAR PART
 
 | Déciles de RFR par part sur l’ensemble de la population › Borne inférieure | Déciles de RFR par part sur l’ensemble de la population › Borne supérieure | Nombre de résidences principales* (en millions) › Total | Nombre de résidences principales* (en millions) › Avec TH >0 | Nombre de résidences principales* (en millions) › Avec TH nulle | Nombre de résidences principales* (en millions) › Avec TH exonérée | Nombre de résidences principales* (en millions) › Avec TH plafonnée | TH acquittée › Total | TH acquittée › Moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2359,7 +2378,7 @@ RÉPARTITION DE LA TH ACQUITTÉE PAR LES FOYERS PAR DÉCILE DE RFR PAR PART
 | 29 640 |  | 2,8 | 2,8 | 0,0 | 0,0 | 0,0 | 3 510 M€ | 1 246 € |
 | Total |  | 28,2 | 23,2 | 1,2 | 3,8 | 8,7 | 16 422 M€ | 583 € |
 
-* 97 % de la population totale. Source : évaluation préalable.
+- **Note** : * 97 % de la population totale. Source : évaluation préalable.
 <!-- /tableau -->
 
 - Le dernier décile de RFR par part acquitte ainsi un peu plus de 20 % du produit de la TH versée au titre des résidences principales, après application du mécanisme du plafonnement et des exonérations. Le neuvième décile en acquitte 16 %, tandis que les cinq premiers déciles en acquittent environ 26 %.
@@ -2457,7 +2476,7 @@ Seraient éligibles à ce même dégrèvement, mais seulement en partie et de fa
 SEUILS DE RFR ET DE REVENUS CONDITIONNANT L’ÉLIGIBILITÉ À LA MESURE
 
 <!-- tableau id=p099-t096 pages=99 -->
-EN FONCTION DE LA CONFIGURATION DU FOYER
+- **Titre** : EN FONCTION DE LA CONFIGURATION DU FOYER
 
 | Seuils | Personne seule (1 part) | Couple ou famille monoparentale avec un enfant (2 parts) | Couple avec un enfant (2,5 parts) | Couple avec deux enfants (3 parts) | Couple avec trois enfants (4 parts) |
 | --- | --- | --- | --- | --- | --- |
@@ -2465,9 +2484,9 @@ EN FONCTION DE LA CONFIGURATION DU FOYER
 | › Niveau de salaire mensuel correspondant | 2 500 euros | 3 980 euros | 4 540 euros | 5 090 euros | 6 200 euros |
 | ›› Point de sortie du mécanisme de lissage, au-delà duquel le dégrèvement s’annule | 28 000 euros | 45 000 euros | 51 000 euros | 57 000 euros | 69 000 euros |
 | ››› Niveau de salaire mensuel correspondant | 2 592 euros | 4 166 euros | 4 722 euros | 5 277 euros | 3 389 euros |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 ## Compte tenu des seuils de RFR retenus, se trouveraient dans le champ de la mesure environ 80 % des ménages, soit plus de 22 millions de foyers de TH.
 
@@ -2716,7 +2735,7 @@ Sur la base des chiffres de l’évaluation préalable, qui se fondent sur 97 % 
 ÉVOLUTION DE LA RÉPARTITION DES FOYERS TH ENTRE FOYERS EXONÉRÉS,
 
 <!-- tableau id=p109-t501 pages=109 -->
-PLAFONNÉS ET DÉGREVÉS ENTRE 2017 ET 2020
+- **Titre** : PLAFONNÉS ET DÉGREVÉS ENTRE 2017 ET 2020
 
 | Type de foyers › Nombre de foyers exonérés de droit | Avant réforme, en 2017 › 3,8 millions | En 2018 et 2019 › 3,8 millions | Après réforme, en 2020 › 3,8 millions |
 | --- | --- | --- | --- |
@@ -2735,9 +2754,9 @@ PLAFONNÉS ET DÉGREVÉS ENTRE 2017 ET 2020
 | › Nombre de foyers dont la cotisation est annulée par le nouveau dégrèvement |  | – | 18,4 millions |
 | ›› Nombre de foyers s’acquittant de la totalité de leur TH | 15,7 millions | 6 millions | 6 millions |
 | Total | 28,2 millions | 28,2 millions | 28,2 millions |
-<!-- /tableau -->
 
-Source : évaluation préalable et commission des finances
+- **Source** : évaluation préalable et commission des finances
+<!-- /tableau -->
 
 Sur les 17,2 millions de foyers bénéficiaires de la mesure, environ 7,5 millions se trouvaient dans le champ du plafonnement de leur TH. De l’ordre de 9,7 millions devraient bénéficier du dégrèvement partiel, puis total, de leur TH alors qu’auparavant, ils n’étaient pas éligibles au plafonnement du fait de leur niveau de RFR, et payaient leur cotisation TH dans sa totalité (après abattements). Cela résulte du fait que le champ du nouveau dégrèvement est nettement plus important que celui de l’actuel plafonnement.
 
@@ -2748,15 +2767,15 @@ Sur les 17,2 millions de foyers bénéficiaires de la mesure, environ 7,5 millio
 - Selon les informations transmises au Rapporteur général, le gain moyen retiré par les foyers bénéficiaires de la mesure en 2018, 2019 puis à compter de 2020 serait le suivant :
 
 <!-- tableau id=p110-t417 pages=110 -->
-ÉVOLUTION DU GAIN MOYEN RETIRÉ DE LA RÉFORME ENTRE 2018 ET 2020
+- **Titre** : ÉVOLUTION DU GAIN MOYEN RETIRÉ DE LA RÉFORME ENTRE 2018 ET 2020
 
 | Année | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
 | Part du dégrèvement par rapport à la cotisation de TH | 30 % | 65 % | 100 % |
 | › Gain moyen | 166 euros | 360 euros | 554 euros |
-<!-- /tableau -->
 
-Source : direction de la législation fiscale.
+- **Source** : direction de la législation fiscale.
+<!-- /tableau -->
 
 - Le gain retiré de la mesure par les ménages bénéficiaires croît avec le montant de TH qu’ils acquittent, lequel montant dépend quant à lui de trois paramètres :
 
@@ -2775,9 +2794,9 @@ Ainsi, comme l’illustre le tableau ci-après, les personnes dans le champ du m
 | Hypothèse : TH = 500 euros Pas d’augmentation de taux et d’abattement entre 2017 et 2020 › Montant de TH en 2017 après plafonnement (sans plafonnement du plafonnement) › Gain en 2018 TH acquittée › Gain en 2019 TH acquittée › Gain en 2020 | Célibataire au RFR égal à 12 000 euros › 225 euros › 67,5 euros 157,5 euros › 146 euros 79 euros › 225 euros | Célibataire au RFR égal à 18 000 euros › 430 euros › 129 euros 301 euros › 279,5 150,5 euros › 430 euros |
 | --- | --- | --- |
 | TH acquittée | 0 | 0 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Les personnes retirant le gain maximal de la mesure sont celles qui ne se trouvaient pas dans le champ du mécanisme de plafonnement, mais qui bénéficient du nouveau dégrèvement, compte tenu des plafonds de RFR plus élevés qui ont été retenus dans le cadre de ce dernier :
 
@@ -2785,9 +2804,9 @@ Les personnes retirant le gain maximal de la mesure sont celles qui ne se trouva
 | Hypothèse : TH = 700 euros Pas d’augmentation de taux et d’abattement entre 2017 et 2020 › Montant de TH en 2017 après plafonnement (sans plafonnement du plafonnement) › Gain en 2018 TH acquittée › Gain en 2019 TH acquittée › Gain en 2020 | Célibataire au RFR égal à 20 000 euros › 500 euros › 150 euros 350 euros › 325 euros 175 euros › 500 euros | Célibataire au RFR égal à 26 000 euros › 700 euros › 210 euros 490 euros › 455 euros 245 euros › 700 euros |
 | --- | --- | --- |
 | TH acquittée | 0 | 0 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 #### 3. Les bénéficiaires de la mesure relevant majoritairement des troisième à septième déciles
 
@@ -2893,16 +2912,17 @@ Pour l’État, le coût net de la mesure est de 10 milliards d’euros en 2020.
 | Seuils de RFR à compter desquels les retraités sont dans le champ de la hausse de CSG | 14 375 euros | 18 213 euros | 22 051 euros | 25 889 euros |
 | › Niveau de pension mensuelle correspondante pour les moins de soixante-cinq ans | 1 331 euros/mois | 1 686 euros/mois | 2 042 euros/mois | 2 397 euros/mois |
 | ›› Niveau de pension mensuelle correspondante pour les plus de soixante-cinq ans | 1 439 euros/mois | 1 795 euros/mois | 2 200 euros/mois | 2 397 euros/mois |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 - Les taux de CSG applicables aux différentes catégories de revenus devraient évoluer comme suit :
 
 ÉVOLUTION DU TAUX DE CSG POUR LES DIFFÉRENTES CATÉGORIES DE REVENU EN
 
-<!-- tableau id=p117-t317 pages=117 unite="(en %)" -->
-APPLICATION DE LA RÉFORME
+<!-- tableau id=p117-t317 pages=117 -->
+- **Titre** : APPLICATION DE LA RÉFORME
+- **Unité** : (en %)
 
 | Catégories de revenus | Droit existant › CSG déductible | Droit existant › CSG non déductible | Droit existant › Total | Droit proposé › CSG déductible | Droit proposé › CSG non déductible | Droit proposé › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2913,9 +2933,9 @@ APPLICATION DE LA RÉFORME
 | › Revenus de remplacement-taux réduit | 3,8 | 0 | 3,8 | 3,8 | 0 | 3,8 |
 | › Revenus de remplacement-taux nul | 0 | 0 | 0 | 0 | 0 | 0 |
 | › Revenus du capital | 5,1 | 3,1 | 8,2 | 6,8 | 3,1 | 9,9 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 - La hausse de 1,7 point de CSG a vocation à compenser une baisse de cotisations salariales, à hauteur de 3,15 points, par la suppression du paiement de la cotisation maladie (0,75 %) et de la cotisation chômage (2,4 %), soit une hausse du salaire net de 1,45 point (1). L’objectif de la mesure est de donner du pouvoir d’achat aux travailleurs.
 
@@ -2960,7 +2980,7 @@ Sous cette réserve, les tableaux ci-après présentent les différents seuils d
 SEUILS DE REVENUS CONDITIONNANT LES MÉCANISMES D’EXONÉRATION ET D’ALLÉGEMENT DE LA CSG ET DE LA TH POUR UNE PERSONNE RETRAITÉE SEULE DE
 
 <!-- tableau id=p119-t276 pages=119 -->
-PLUS DE SOIXANTE-CINQ ANS
+- **Titre** : PLUS DE SOIXANTE-CINQ ANS
 
 | Seuils › Seuils de RFR | + | Seuils › Seuils de revenus mensuels (pensions de retraite déclarées) | Seuils › Seuils de revenus mensuels (pensions de retraite déclarées) | Situation actuelle › TH acquittée | Situation actuelle › Taux de CSG | Situation après réforme en 2020 › TH acquittée | Situation après réforme en 2020 › TH acquittée | Situation après réforme en 2020 › Taux de CSG | Situation après réforme en 2020 › Taux de CSG |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2979,7 +2999,7 @@ PLUS DE SOIXANTE-CINQ ANS
 SEUILS DE REVENUS CONDITIONNANT LES MÉCANISMES D’EXONÉRATION ET D’ALLÉGEMENT DE LA CSG ET DE LA TH POUR UN COUPLE DE PERSONNES RETRAITÉES
 
 <!-- tableau id=p119-t458 pages=119 -->
-DE PLUS DE SOIXANTE-CINQ ANS
+- **Titre** : DE PLUS DE SOIXANTE-CINQ ANS
 
 | Seuils › Seuils de RFR | Seuils › Seuils de revenus mensuels (pensions de retraite déclarées) | Situation actuelle › TH acquittée | Situation actuelle › Taux de CSG | Situation après réforme en 2020 › TH acquittée | Situation après réforme en 2020 › Taux de CSG |
 | --- | --- | --- | --- | --- | --- |
@@ -2989,9 +3009,9 @@ DE PLUS DE SOIXANTE-CINQ ANS
 | 22 051 euros < RFR ≤ 35 694 euros | 2 200 euros < Pensions ≤ 3 305 euros | TH plafonnée | 6,6 % | 0 | 8,3 % |
 | 35 694 euros < RFR ≤ 43 000 euros | 3 305 euros < Pensions ≤ 3981 euros | TH intégrale | 6,6 % | 0 | 8,3 % |
 | RFR > 43 000 euros | Pensions > 3 981 euros | TH intégrale | 6,6 % | TH intégrale | 8,3 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 120 -->
 <!-- entete-page: — 120 — -->
@@ -3717,8 +3737,9 @@ En incluant un service de presse en ligne dans leur forfait téléphonique ou da
 
 EXEMPLES D’APPLICATION DU TAUX RÉDUIT À LA PRESSE EN LIGNE
 
-<!-- tableau id=p155-t099 pages=155 unite="(en euros par mois)" -->
-PAR LES OPÉRATEURS TÉLÉPHONIQUES
+<!-- tableau id=p155-t099 pages=155 -->
+- **Titre** : PAR LES OPÉRATEURS TÉLÉPHONIQUES
+- **Unité** : (en euros par mois)
 
 | Facture | Opérateur A › Sans service presse en ligne | Opérateur A › Avec service presse en ligne | Opérateur B › Sans service presse en ligne | Opérateur B › Avec service presse en ligne |
 | --- | --- | --- | --- | --- |
@@ -3733,9 +3754,9 @@ PAR LES OPÉRATEURS TÉLÉPHONIQUES
 | Total toute taxe comprise | 19,99 | 19,99 | 33,97 | 33,97 |
 | Part soumis à TVA 2,1 % | – | 59,6 % | – | 36 % |
 | › Gain TVA |  | 1,62 | 1,60 |  |
-<!-- /tableau -->
 
-Source : commission des finances, sur la base d’un échantillon de factures.
+- **Source** : commission des finances, sur la base d’un échantillon de factures.
+<!-- /tableau -->
 
 Le dispositif, dans les deux exemples ci-dessus, permet à l’opérateur un gain sur la TVA d’environ 1,60 euro par forfait téléphonique. Le même mécanisme est utilisé pour les offres « triple play », multipliant d’autant les gains puisqu’un même ménage peut avoir souscrit une offre « triple play » et plusieurs forfaits de téléphonie mobile.
 
@@ -4671,7 +4692,7 @@ La CVAE est acquittée par les entreprises au moyen de deux acomptes corresponda
 En effet, les sommes acquittées par les entreprises au titre de la CVAE sont calculées par application d’un taux dit « effectif », prévu à l’article 1586 quater du CGI et fonction du chiffre d’affaires de l’entreprise. Le taux effectif fait l’objet d’un barème progressif, reproduit ci-après.
 
 <!-- tableau id=p198-t406 pages=198 -->
-BARÈME DU TAUX EFFECTIF DE CVAE
+- **Titre** : BARÈME DU TAUX EFFECTIF DE CVAE
 
 | Chiffre d’affaires (CA) (en euros) | Taux de CVAE (en %) |
 | --- | --- |
@@ -4833,7 +4854,7 @@ La CVAE bénéficie à l’ensemble des échelons territoriaux, à hauteur de 26
 <!-- entete-page: — 204 — -->
 
 <!-- tableau id=p204-t087 pages=204 -->
-RÉPARTITION DU PRODUIT DE CVAE
+- **Titre** : RÉPARTITION DU PRODUIT DE CVAE
 
 | Collectivités territoriales | Répartition antérieure | Répartition actuelle |
 | --- | --- | --- |
@@ -4954,8 +4975,9 @@ Cette crainte a, de plus, été alimentée par le constat que la région d’Îl
 
 ## Le produit de CVAE réparti aux collectivités territoriales s’est accru de près de 2 milliards d’euros entre 2011 et 2015, ainsi que l’illustre le tableau ci-après.
 
-<!-- tableau id=p208-t352 pages=208 unite="(en milliards d’euros)" -->
-ÉVOLUTION DU PRODUIT NATIONAL DE CVAE (2011-2015
+<!-- tableau id=p208-t352 pages=208 -->
+- **Titre** : ÉVOLUTION DU PRODUIT NATIONAL DE CVAE (2011-2015
+- **Unité** : (en milliards d’euros)
 
 | Collectivités | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4963,23 +4985,24 @@ Cette crainte a, de plus, été alimentée par le constat que la région d’Îl
 | › CVAE Régions | 3,7 | 3,8 | 4,1 | 4,0 | 4,2 |
 | › CVAE Départements | 7,2 | 7,4 | 7,9 | 7,7 | 7,8 |
 | › CVAE bloc communal | 3,9 | 4,0 | 4,3 | 4,2 | 4,7 |
-<!-- /tableau -->
 
-NB : la somme des arrondis peut différer de l’arrondi de la somme. Source : ministère de l’économie et des finances.
+- **Note** : la somme des arrondis peut différer de l’arrondi de la somme. Source : ministère de l’économie et des finances.
+<!-- /tableau -->
 
 ## En 2016, la CVAE a représenté 19 % de l’ensemble des recettes fiscales des collectivités, mais 86 % de celles des régions, 37 % de celles des départements, et 7 % de celles du bloc communal.
 
-<!-- tableau id=p208-t518 pages=208 unite="(en millions d’euros)" -->
-PART DE LA CVAE DANS LES RECETTES DES COLLECTIVITÉS EN 2016
+<!-- tableau id=p208-t518 pages=208 -->
+- **Titre** : PART DE LA CVAE DANS LES RECETTES DES COLLECTIVITÉS EN 2016
+- **Unité** : (en millions d’euros)
 
 | Échelon territorial | Bloc communal | Départements | Régions | Ensemble |
 | --- | --- | --- | --- | --- |
 | Montant de CVAE | 4 466 | 8 178 | 4 216 | 16 861 |
 | Part des recettes fiscales | 7 % | 37 % | 86 % | 19 % |
 | Part des recettes totales | 3,7 % | 11,9 % | 15,8 % | 7,8 % |
-<!-- /tableau -->
 
-Source : DGCL.
+- **Source** : DGCL.
+<!-- /tableau -->
 
 <!-- p. 209 -->
 <!-- entete-page: — 209 — -->
@@ -5028,8 +5051,9 @@ Pour les entreprises industrielles, la CVAE répartie en 2016 passerait de 5,596
 <!-- p. 211 -->
 <!-- entete-page: — 211 — -->
 
-<!-- tableau id=p211-t098 pages=211 unite="(en millions d’euros)" -->
-RÉSULTATS DES SIMULATIONS PAR RÉGION
+<!-- tableau id=p211-t098 pages=211 -->
+- **Titre** : RÉSULTATS DES SIMULATIONS PAR RÉGION
+- **Unité** : (en millions d’euros)
 
 | Régions | CVAE simulée reversée en 2016 | CVAE simulée en mode groupe | Écart › (en millions d’euros) | Écart › (en %) |
 | --- | --- | --- | --- | --- |
@@ -5050,9 +5074,9 @@ RÉSULTATS DES SIMULATIONS PAR RÉGION
 | Les-Hauts-de-France | 591,7 | 622,1 | 30,4 | 5,1 % |
 | Normandie | 358,2 | 377,1 | 18,9 | 5,3 % |
 | Centre-Val de Loire | 289,4 | 312,2 | 22,8 | 7,9 % |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 S’agissant des départements, le total des gains et des pertes s’élèverait, en valeur absolue, à 174 millions d’euros, soit 4,5 % de la CVAE qu’ils perçoivent. 16 départements verraient leurs recettes de CVAE diminuer, tandis que 84 d’entre eux verraient leurs recettes augmenter. Dans les deux cas, l’évolution serait en moyenne inférieure à 5 %.
 
@@ -5077,16 +5101,16 @@ C’est également le cas, dans des proportions proches, mais pour des sommes mo
 ## Pour le bloc communal, le total des gains et des pertes enregistrés par les communes et EPCI s’élèverait, en valeur absolue, à 274 millions d’euros, soit 6,5 % de la CVAE qui leur est attribuée.
 
 <!-- tableau id=p213-t137 pages=213 -->
-EFFETS DE LA RÉFORME POUR LES EPCI
+- **Titre** : EFFETS DE LA RÉFORME POUR LES EPCI
 
 | Critère | moins de 5 % | de 5 % à 10 % | Gagnants de 10 % à 15 % | de 15 % à 20 % | plus de 20 % | moins de 5 % | de 5 % à 10 % | Perdants de 10 % à 15 % | de 15 % à 20 % | plus de 20 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 648 | 221 | 117 | 62 | 178 | 585 | 144 | 51 | 25 | 36 |
 | Moyenne (en milliers d’euros) | 39,5 | 117,8 | 124,2 | 119,8 | 282,8 | – 29,6 | – 713,6 | – 82,6 | – 85,7 | – 105,5 |
 | Médiane (en milliers d’euros) | 4 | 27,8 | 28,8 | 30 | 94,1 | – 2,3 | – 14,3 | – 28,9 | – 30,2 | – 34,1 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 #### B. L’IMPACT DE LA CENSURE CONSTITUTIONNELLE SUR LE PRODUIT DE CVAE
 
@@ -5218,14 +5242,14 @@ Ainsi, revêtent un caractère industriel au sens de l’article 1499 du CGI, le
 DÉNOMBREMENT DES LOCAUX INDUSTRIELS SELON LA MÉTHODE D’ÉVALUATION
 
 <!-- tableau id=p218-t211 pages=218 -->
-DES VALEURS LOCATIVES
+- **Titre** : DES VALEURS LOCATIVES
 
 | Part de locaux industriels évalués par méthode comptable | Part de locaux évalués d’après le bail | Part de locaux évalués par comparaison | Part de locaux évalués par voie d’appréciation directe | Part de locaux évalués spécifiquement (transformateurs électriques et appareil à gaz) | Nombre total de locaux |
 | --- | --- | --- | --- | --- | --- |
 | 75 % | 1,8 % | 19 % | 4,2 % | 0 % | 146 145 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 ## b. Le champ de la révision des valeurs locatives des locaux professionnels
 
@@ -5275,17 +5299,18 @@ industrielles de ces multi-établissements
 
 Ce gain résulte de la mesure de consolidation du chiffre d’affaires pour calculer le taux effectif de CVAE. Les modifications apportées aux règles de répartition du produit de CVAE entre collectivités, quant à elles, devraient être neutres au niveau national. Le tableau suivant fait état de la chronique budgétaire de la mesure.
 
-<!-- tableau id=p220-t252 pages=220 unite="(en millions d’euros)" -->
-IMPACT DES MODALITÉS DE CALCUL DU TAUX EFFECTIF DE CVAE
+<!-- tableau id=p220-t252 pages=220 -->
+- **Titre** : IMPACT DES MODALITÉS DE CALCUL DU TAUX EFFECTIF DE CVAE
+- **Unité** : (en millions d’euros)
 
 | Bénéficiaire | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | État | \+ 340 | 0 | \+ 340 | \+ 340 | \+ 340 |
 | Collectivités territoriales | 0 | \+ 340 | 0 | 0 | 0 |
 | TOTAL | \+ 340 | \+ 340 | \+ 340 | \+ 340 | \+ 340 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 #### 1. Un gain de 340 millions d’euros pour l’État dû à un moindre dégrèvement barémique
 
@@ -5321,8 +5346,9 @@ Les deux tableaux ci-après illustrent l’impact consolidé du dispositif propo
 <!-- p. 222 -->
 <!-- entete-page: — 222 — -->
 
-<!-- tableau id=p222-t098 pages=222 unite="(en millions d’euros)" -->
-IMPACT CONSOLIDÉ POUR L’ÉTAT DU DISPOSITIF PROPOSÉ
+<!-- tableau id=p222-t098 pages=222 -->
+- **Titre** : IMPACT CONSOLIDÉ POUR L’ÉTAT DU DISPOSITIF PROPOSÉ
+- **Unité** : (en millions d’euros)
 
 |  | Postes | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5352,8 +5378,9 @@ CVAE acquittée en N. Il est versé en N + 2 aux collectivités territoriales. S
 
 IMPACT CONSOLIDÉ POUR LES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p223-t106 pages=223 unite="(en millions d’euros)" -->
-DU DISPOSITIF PROPOSÉ
+<!-- tableau id=p223-t106 pages=223 -->
+- **Titre** : DU DISPOSITIF PROPOSÉ
+- **Unité** : (en millions d’euros)
 
 |  | Postes | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6007,8 +6034,9 @@ basculement de l’ancienne contribution au service public de l’électricité 
 
 Le code des douanes prévoit de nombreux cas d’exonérations, d’exemptions et de taux réduits de TICFE, en fonction de certaines utilisations de l’électricité. Celle-ci est exemptée ou exonérée de TICFE lorsqu’elle est utilisée par une entreprise pour laquelle la valeur de l’électricité consommée représente plus de la moitié du coût d’un produit. De même, les personnes qui exploitent des installations industrielles électro-intensives ou les personnes qui exercent une activité de transport de personnes et de marchandises par moyens de transport électriques bénéficient d’un taux réduit.
 
-<!-- tableau id=p257-t250 pages=257 unite="(en euros)" -->
-PRINCIPAUX TARIFS DE TAXES INTÉRIEURES DE CONSOMMATION
+<!-- tableau id=p257-t250 pages=257 -->
+- **Titre** : PRINCIPAUX TARIFS DE TAXES INTÉRIEURES DE CONSOMMATION
+- **Unité** : (en euros)
 
 | TIC | Produit | Unité | Tarifs 2017 |
 | --- | --- | --- | --- |
@@ -6021,9 +6049,9 @@ PRINCIPAUX TARIFS DE TAXES INTÉRIEURES DE CONSOMMATION
 | TICGN | Gaz naturel combustible (GNC) | MWh | 5,88 |
 | TICC | Charbon combustible | MWh | 9,99 |
 | TICFE | Électricité | MWh | 22,50 |
-<!-- /tableau -->
 
-Source : code des douanes.
+- **Source** : code des douanes.
+<!-- /tableau -->
 
 #### 2. La tarification des taxes intérieures de consommation comprend une composante carbone intitulée « contribution climat énergie »
 
@@ -6040,16 +6068,17 @@ Cette valeur augmente chaque année depuis la création de la composante carbone
 
 Pour la période 2016-2030, la loi du 17 août 2015 relative à la transition énergétique pour la croissance verte (LTECV) (1) a fixé une trajectoire de la composante carbone de 56 euros en 2020 et de 100 euros en 2030. La loi de finances rectificative pour 2015 (2) a fixé la valeur de la tonne de CO2 à 30,5 euros. Il était ensuite envisagé, pour parvenir à ces objectifs de manière progressive, de fixer la valeur de la tonne de carbone à 39 euros par tonne de CO2 en 2018 et à 47,5 euros en 2019.
 
-<!-- tableau id=p258-t274 pages=258 unite="(en euros par tonne de dioxyde de carbone)" -->
-TRAJECTOIRE CARBONE POUR LA PÉRIODE 2014-2022 RÉSULTANT DE LA LTECV
+<!-- tableau id=p258-t274 pages=258 -->
+- **Titre** : TRAJECTOIRE CARBONE POUR LA PÉRIODE 2014-2022 RÉSULTANT DE LA LTECV
+- **Unité** : (en euros par tonne de dioxyde de carbone)
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nouvelle trajectoire | 7 | 14,5 | 22 | 30,5 | 39 | 47,5 | 56 |
 | Hausse de la CCE | \+ 7 | \+ 7,5 | \+ 7,5 | \+ 8,5 | \+ 8,5 | \+ 8,5 | \+ 8,5 |
-<!-- /tableau -->
 
-Source : loi du 17 août 2015 relative à la transition énergétique pour la croissance verte.
+- **Source** : loi du 17 août 2015 relative à la transition énergétique pour la croissance verte.
+<!-- /tableau -->
 
 La hausse annuelle de la composante carbone devait s’établir à + 8,5 euros la tonne par an sur la même période, ce qui devait se traduire par une hausse annuelle de la TICPE d’environ 2 centimes par litre d’essence et 2,3 centimes par litre de gazole.
 
@@ -6066,8 +6095,9 @@ La fiscalité applicable aux carburants lors de leur mise à la consommation est
 <!-- p. 259 -->
 <!-- entete-page: — 259 — -->
 
-<!-- tableau id=p259-t098 pages=259 unite="(en euros par hectolitre)" -->
-TARIFS DE TICPE DES PRINCIPAUX CARBURANTS
+<!-- tableau id=p259-t098 pages=259 -->
+- **Titre** : TARIFS DE TICPE DES PRINCIPAUX CARBURANTS
+- **Unité** : (en euros par hectolitre)
 
 | Désignation du produit | Indice d’identification | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -6078,14 +6108,15 @@ TARIFS DE TICPE DES PRINCIPAUX CARBURANTS
 | Gaz naturel pour véhicules (GNV) | 36 | 1,49 | 3,09 | 3,99 | 5,80 |
 | Super-éthanol E 85 | 55 | 12,40 | 12,62 | 7,96 | 9,41 |
 | Carburant ED 95 | 56 | – | – | – | 4,40 |
-<!-- /tableau -->
 
-Source : article 265 du code des douanes.
+- **Source** : article 265 du code des douanes.
+<!-- /tableau -->
 
 La consommation sur le marché intérieur de carburant constitue également un fait générateur de la TVA au taux normal de 20 %. L’assiette retenue pour le calcul de la taxe inclut les droits d’accise : une hausse du tarif de TICPE a ainsi mécaniquement un impact sur le montant de la TVA collectée.
 
-<!-- tableau id=p259-t301 pages=259 unite="(en euros par litre)" -->
-DÉCOMPOSITION DU PRIX D’UN LITRE DE CARBURANT
+<!-- tableau id=p259-t301 pages=259 -->
+- **Titre** : DÉCOMPOSITION DU PRIX D’UN LITRE DE CARBURANT
+- **Unité** : (en euros par litre)
 
 | Carburants | SP 95 | Gazole |
 | --- | --- | --- |
@@ -6096,9 +6127,9 @@ DÉCOMPOSITION DU PRIX D’UN LITRE DE CARBURANT
 | › TVA | 0,23 | 0,20 |
 | Prix de vente toutes taxes comprises (TTC) | 1,36 | 1,20 |
 | dont part des taxes | 64,4 % | 60,8 % |
-<!-- /tableau -->
 
-Source : Comité professionnel du pétrole, Bulletin mensuel, n° 668, août 2017 (publié le 19 septembre 2017).
+- **Source** : Comité professionnel du pétrole, Bulletin mensuel, n° 668, août 2017 (publié le 19 septembre 2017).
+<!-- /tableau -->
 
 La part des taxes sur le prix de vente toutes taxes comprises (TTC) représente près de 64 % du prix de vente d’un litre d’essence SP 95-E 5 et 61 % du prix de vente d’un litre de diesel. Alors que les prix hors taxes entre les deux carburants sont quasiment similaires, la différence de traitement fiscal conduit à un décalage de 16 centimes d’euro sur les prix TTC en faveur du diesel.
 
@@ -6165,16 +6196,17 @@ Les gaz de pétrole liquéfié pour carburant (GPL-c) (indices 30 ter, 31 ter et
 
 L’écart observé s’est toutefois progressivement réduit depuis 2014 du fait, d’une part, de la convergence mécanique induite par la hausse de la composante carbone – un litre de diesel émettant davantage de dioxyde de carbone qu’un litre d’essence – et, d’autre part, de mesures spécifiques de convergence adoptées en loi de finances chaque année. L’écart est aujourd’hui de 12 centimes par litre entre le SP 95-E 5 et le gazole, et de 10 centimes par litre entre le SP 95-E 10 et le gazole. L’essence SP 95 reste soumise à un tarif de TICPE plus élevé de 22 % par rapport au gazole en 2017.
 
-<!-- tableau id=p262-t250 pages=262 unite="(en euros par hectolitre)" -->
-ÉCARTS DE TICPE ENTRE LE GAZOLE ET LES ESSENCES
+<!-- tableau id=p262-t250 pages=262 -->
+- **Titre** : ÉCARTS DE TICPE ENTRE LE GAZOLE ET LES ESSENCES
+- **Unité** : (en euros par hectolitre)
 
 | Désignation du produit | Indices d’identification | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre le supercarburant SP 95-E 5 / SP 98 et le gazole routier | 11 – 22 | 17,85 | 15,59 | 14,31 | 12 |
 | Écart entre le supercarburant SP 95-E 10 et le gazole routier | 11 ter – 22 | 17,85 | 15,59 | 12,31 | 10 |
-<!-- /tableau -->
 
-Source : article 265 du code des douanes.
+- **Source** : article 265 du code des douanes.
+<!-- /tableau -->
 
 Afin de compenser le manque à gagner lié à la suppression de l’écotaxe poids lourds, la loi de finances pour 2015 (1) a entamé un processus de rapprochement par la mise en place d’une première hausse spécifique de 2 centimes par litre du tarif de TICPE sur le gazole et une hausse de 4 centimes par litre du plancher de remboursement de la TICPE sur le gazole pour les entreprises de transport routier de marchandises. En effet, ces derniers peuvent bénéficier, sur demande de leur part, d’un remboursement partiel de TICPE sur la base de leurs consommations totales de gazole. Le remboursement est calculé soit en appliquant, au total du volume de gazole utilisé comme carburant, un taux moyen de remboursement pondéré par région, soit en appliquant, au volume de gazole utilisé, la différence entre le taux plancher de 43,19 euros et le tarif applicable dans la région d’achat (article 265 septies du code des douanes).
 
@@ -6265,8 +6297,9 @@ Au total, l’ensemble de la dépense fiscale liée à la TICPE s’élevait en 
 <!-- p. 267 -->
 <!-- entete-page: — 267 — -->
 
-<!-- tableau id=p267-t098 pages=267 unite="(en millions d’euros)" -->
-PRINCIPALES DÉPENSES FISCALES ASSOCIÉES À LA TICPE
+<!-- tableau id=p267-t098 pages=267 -->
+- **Titre** : PRINCIPALES DÉPENSES FISCALES ASSOCIÉES À LA TICPE
+- **Unité** : (en millions d’euros)
 
 | Dépense fiscale | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -6279,9 +6312,9 @@ PRINCIPALES DÉPENSES FISCALES ASSOCIÉES À LA TICPE
 | Remboursement du gazole pour les transports de voyageurs | 39 | 51 | 84 | 135 |
 | Remboursement des carburants utilisés par les agriculteurs | 116 | 103 | 153 | 197 |
 | Total des dépenses fiscales sur la TICPE | 5 613 | 6 233 | 6 809 | 7 594 |
-<!-- /tableau -->
 
-Note : le total des dépenses fiscales sur la TICPE ne prend pas en compte, en l’espèce, l’exonération de TICPE sur les carburants en outre-mer, où est en vigueur une taxe spéciale de consommation sur les carburants dont le taux est fixé par les conseils régionaux. Source : Évaluations des voies et moyens, tome II.
+- **Note** : le total des dépenses fiscales sur la TICPE ne prend pas en compte, en l’espèce, l’exonération de TICPE sur les carburants en outre-mer, où est en vigueur une taxe spéciale de consommation sur les carburants dont le taux est fixé par les conseils régionaux. Source : Évaluations des voies et moyens, tome II.
+<!-- /tableau -->
 
 ## L’ensemble de ces avantages fiscaux, couplés à un tarif de TICPE plus faible pour le gazole que pour l’essence, explique en partie la forte dépendance du parc automobile français vis-à-vis du gazole.
 
@@ -6292,8 +6325,9 @@ L’écart important de fiscalisation du gazole par rapport aux essences a forte
 <!-- p. 268 -->
 <!-- entete-page: — 268 — -->
 
-<!-- tableau id=p268-t098 pages=268 unite="(en 10 000 tonnes)" -->
-LIVRAISONS DE CARBURANS ROUTIERS
+<!-- tableau id=p268-t098 pages=268 -->
+- **Titre** : LIVRAISONS DE CARBURANS ROUTIERS
+- **Unité** : (en 10 000 tonnes)
 
 | Carburants routiers | Janvier-décembre 2015 | Janvier-décembre 2016 | Janvier-août 2017 |
 | --- | --- | --- | --- |
@@ -6304,14 +6338,15 @@ LIVRAISONS DE CARBURANS ROUTIERS
 | Gazole | 34 569,1 | 34 771,5 | 22 724,6 |
 | Total carburants routiers | 41 713 | 42 142,1 | 27 774,5 |
 | dont part du gazole | 82,9 % | 82,5 % | 81,8 % |
-<!-- /tableau -->
 
-Source : Comité professionnel du pétrole, Bulletin mensuel, n° 668, août 2017.
+- **Source** : Comité professionnel du pétrole, Bulletin mensuel, n° 668, août 2017.
+<!-- /tableau -->
 
 L’utilisation importante du gazole s’explique par une très forte diésélisation du parc automobile routier français : alors que les voitures particulières circulant au gazole ne représentaient en 1990 que 15 % du parc automobile total, leur part est passée à 69,6 % en 2016, soit 22,5 millions de voitures particulières. Toutefois, l’année 2017 marque le début d’un infléchissement dans la part du gazole au sein du parc automobile, ce dernier passant à 69,1 % en 2017, après quatre années de hausse consécutive.
 
-<!-- tableau id=p268-t336 pages=268 unite="(en milliers de voitures)" -->
-PARC DES VOITURES PARTICULIÈRES AU 1ER JANVIER
+<!-- tableau id=p268-t336 pages=268 -->
+- **Titre** : PARC DES VOITURES PARTICULIÈRES AU 1ER JANVIER
+- **Unité** : (en milliers de voitures)
 
 | Source d’énergie | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -6324,9 +6359,9 @@ PARC DES VOITURES PARTICULIÈRES AU 1ER JANVIER
 | Autres | 6 | 6 | 6 | 5 | 5 |
 | Total | 32 865 | 32 857 | 32 530 | 32 325 | 32 074 |
 | dont gazole | 66,5 % | 68 % | 69,2 % | 69,6 % | 69,1 % |
-<!-- /tableau -->
 
-Source : service de l’observation et des statistiques du ministère de la transition écologique et solidaire.
+- **Source** : service de l’observation et des statistiques du ministère de la transition écologique et solidaire.
+<!-- /tableau -->
 
 L’engouement français en faveur du diesel reposait initialement sur « l’idée que la consommation de carburant des véhicules diesel est très nettement inférieure au kilomètre parcouru à celle des véhicules circulant à l’essence » et que les émissions de dioxyde de carbone sont plus faibles au cours de la durée de vie du véhicule. La Cour des comptes souligne toutefois que « cet argument n’est plus guère recevable » au regard des progrès accomplis dans la conception des moteurs à essence, et que sur le plan environnemental, « les émissions de CO2 produites par un véhicule diesel sont du même ordre que celles des automobiles à essence ». Elle rappelle « qu’en favorisant la diésélisation du parc, responsable pour une très large part des dépassements des normes européennes pour plusieurs polluants, le différentiel de taux en faveur du gazole va à l’encontre des objectifs » de lutte contre les émissions de polluants atmosphériques. Elle conclut à la nécessité de réformer la politique fiscale de l’énergie qui répond « davantage au souci de préserver certains secteurs d’activité qu’à des objectifs environnementaux » (1).
 
@@ -6348,8 +6383,9 @@ Le présent article propose de fixer une trajectoire de la composante carbone po
 <!-- p. 270 -->
 <!-- entete-page: — 270 — -->
 
-<!-- tableau id=p270-t098 pages=270 unite="(en euros par tonne de dioxyde de carbone)" -->
-TRAJECTOIRE DE LA COMPOSANTE CARBONE POUR LA PÉRIODE 2014-2022
+<!-- tableau id=p270-t098 pages=270 -->
+- **Titre** : TRAJECTOIRE DE LA COMPOSANTE CARBONE POUR LA PÉRIODE 2014-2022
+- **Unité** : (en euros par tonne de dioxyde de carbone)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6374,8 +6410,9 @@ Le 1° du I de l’article modifie le tableau B annexé au 1 de l’article 265 
 <!-- p. 271 -->
 <!-- entete-page: — 271 — -->
 
-<!-- tableau id=p271-t098 pages=271 unite="(en euros)" -->
-PRINCIPAUX TARIFS DE TAXES INTÉRIEURES DE CONSOMMATION
+<!-- tableau id=p271-t098 pages=271 -->
+- **Titre** : PRINCIPAUX TARIFS DE TAXES INTÉRIEURES DE CONSOMMATION
+- **Unité** : (en euros)
 
 | TIC | Produit | Unité | Tarifs › 2017 | Tarifs › 2018 | Tarifs › 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -6388,9 +6425,9 @@ PRINCIPAUX TARIFS DE TAXES INTÉRIEURES DE CONSOMMATION
 | TICGN | Gaz naturel combustible (GNL / GNC) | MWh | 5,88 | 8,45 | 16,02 |
 | TICC | Charbon combustible | MWh | 9,99 | 14,62 | 28,25 |
 | TICFE | Électricité | MWh |  | 22,50 |  |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 ## Il convient toutefois de souligner que les tarifs proposés par l’article pour la période 2018-2022 prennent également en compte une hausse spécifique de la part fixe du tarif de TICPE applicable au gazole.
 
@@ -6398,16 +6435,17 @@ Source : présent projet de loi de finances.
 
 Le présent article intègre, dans les nouveaux tarifs de TICPE, une convergence du tarif du gazole vers les tarifs des essences en quatre années, soit à l’horizon 2021. Elle conduit à une hausse de la part fixe de la TICPE applicable au gazole routier de 2,6 euros par hectolitre (soit 2,6 centimes par litre) par an pendant quatre ans, hausse qui s’ajoute à celle de la part carbone programmée pour la période 2018-2022.
 
-<!-- tableau id=p271-t435 pages=271 unite="(en euros par hectolitre)" -->
-TARIFS DE TICPE SUR LE GAZOLE ET SUR L’ESSENCE
+<!-- tableau id=p271-t435 pages=271 -->
+- **Titre** : TARIFS DE TICPE SUR LE GAZOLE ET SUR L’ESSENCE
+- **Unité** : (en euros par hectolitre)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SP 95-E 5 et SP 98 | 60,69 | 62,41 | 64,12 | 65,07 | 68,29 | 70,67 | 73,05 | 75,43 | 77,80 |
 | Gazole routier | 42,84 | 46,82 | 49,81 | 53,07 | 59,4 | 64,76 | 70,12 | 75,47 | 78,23 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 La convergence fiscale entre l’essence et le gazole sera atteinte à l’horizon 2021, date à laquelle le tarif de TICPE pour le gazole sera de 75,47 centimes par litre contre 75,43 centimes par litre pour le supercarburant SP 95.
 
@@ -6441,8 +6479,9 @@ Source : présent projet de loi de finances.
 
 La convergence à la hausse du gazole vers les essences est dès lors particulièrement forte pour le gazole puisqu’elle doit, d’une part, combler le déficit historique de fiscalité entre les deux carburants, d’autre part, subir, en même temps que les essences, la hausse de la contrition climat énergie.
 
-<!-- tableau id=p273-t410 pages=273 unite="(en euros par hectolitre)" -->
-ÉVOLUTION DES TARIFS DE TICPE SUR LE GAZOLE ET SUR LES SUPERCARBURANTS
+<!-- tableau id=p273-t410 pages=273 -->
+- **Titre** : ÉVOLUTION DES TARIFS DE TICPE SUR LE GAZOLE ET SUR LES SUPERCARBURANTS
+- **Unité** : (en euros par hectolitre)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6450,9 +6489,9 @@ La convergence à la hausse du gazole vers les essences est dès lors particuli�
 | dont part fixe | – | – | – 1 | – | – | – | – | – |
 | Gazole routier | \+ 3,98 | \+ 2,99 | \+ 3,26 | \+ 6,33 | \+ 5,36 | \+ 5,36 | \+ 5,35 | \+ 2,76 |
 | dont part fixe | \+ 2 | \+ 1 | \+ 1 | \+ 2,6 | \+ 2,6 | \+ 2,6 | \+ 2,6 | – |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 La répartition de la hausse du tarif de TICPE sur le gazole pour la période 2018-2021 permet de lisser l’effort demandé aux entreprises et aux ménages, tout en les incitant à faire évoluer leurs choix vers des véhicules plus propres. Elle doit toutefois être accompagnée par un renforcement de la prime de conversion dans le cadre du dispositif du bonus-malus automobile (1).
 
@@ -6473,22 +6512,24 @@ Cette hausse de la fiscalité touche principalement les ménages mais également
 
 ## La hausse de la composante carbone de 30,5 euros par tonne de CO2 à 44,6 euros par tonne de CO2, additionnée à la hausse de 2,6 centimes de la TICPE applicable au gazole, doit rapporter à l’État près de 3,7 milliards d’euros en 2018.
 
-<!-- tableau id=p274-t335 pages=274 unite="(en milliards d’euros)" -->
-INCIDENCES BUDGÉTAIRES POUR LA PÉRIODE 2018-2022
+<!-- tableau id=p274-t335 pages=274 -->
+- **Titre** : INCIDENCES BUDGÉTAIRES POUR LA PÉRIODE 2018-2022
+- **Unité** : (en milliards d’euros)
 
 | Années | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Rendement net | 3,7 | 6,5 | 9,4 | 12,2 | 14,2 |
 | dont lié à la trajectoire carbone | 2,7 | 4,8 | 6,8 | 8,8 | 10,8 |
 | dont lié à la hausse du gazole | 0,9 | 1,8 | 2,6 | 3,4 | 3,4 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 ## Au total, le rendement de la TICPE s’élève à 34 milliards d’euros en 2018 au lieu de 30 milliards d’euros en 2017.
 
-<!-- tableau id=p274-t463 pages=274 unite="(en millions d’euros)" -->
-RÉPARTITION DE LA TICPE
+<!-- tableau id=p274-t463 pages=274 -->
+- **Titre** : RÉPARTITION DE LA TICPE
+- **Unité** : (en millions d’euros)
 
 | Années | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -6553,15 +6594,16 @@ L’impact de la hausse de la taxe carbone pour les ménages dépend également 
 
 La convergence à la hausse de la TICPE applicable au gazole touchera particulièrement les ménages utilisant un véhicule diesel – les ménages représentant les deux tiers de la consommation de ce carburant. Par ailleurs, l’INSEE estime que la proportion de ménages disposant d’un véhicule automobile ou plus s’élevait en 2012 à 83,3 %. La part du diesel dans le parc automobile des particuliers s’élevait, à la même date, à un peu plus de 61 %. Il en résulte que la proportion de ménages concernés par la hausse du gazole peut être estimée à environ 51 %, c’est-à-dire à plus d’un ménage sur deux. Toutefois, la proportion des ménages possédant un véhicule diesel varie fortement en fonction du décile de revenu disponible : la moyenne pour les trois derniers déciles était de 61 % en 2012 alors qu’elle s’établissait à 38 % pour les trois premiers déciles.
 
-<!-- tableau id=p277-t283 pages=277 unite="(en %)" -->
-PROPORTIONS DE MÉNAGES MOTORISÉS AU DIESEL SELON LES DÉCILES DE REVENU DISPONIBLE EN 2012
+<!-- tableau id=p277-t283 pages=277 -->
+- **Titre** : PROPORTIONS DE MÉNAGES MOTORISÉS AU DIESEL SELON LES DÉCILES DE REVENU DISPONIBLE EN 2012
+- **Unité** : (en %)
 
 | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 | D10 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31 | 38 | 44 | 50 | 52 | 58 | 60 | 62 | 61 | 59 |
-<!-- /tableau -->
 
-Note : Pour le premier décile de revenu, c’est-à-dire les individus dont le revenu moyen se situe au-dessous de 8 280 euros, 31 % des ménages possèdent un ou plusieurs véhicules fonctionnant au carburant diesel. Source : service de l’observation et des statistiques du ministère de la transition écologique et solidaire.
+- **Note** : Pour le premier décile de revenu, c’est-à-dire les individus dont le revenu moyen se situe au-dessous de 8 280 euros, 31 % des ménages possèdent un ou plusieurs véhicules fonctionnant au carburant diesel. Source : service de l’observation et des statistiques du ministère de la transition écologique et solidaire.
+<!-- /tableau -->
 
 Une étude publiée au mois de juin 2009 par le Commissariat général au développement durable, spécifiquement consacrée aux dépenses de carburant automobile des ménages, confirme que « les dépenses moyennes de carburant automobile varient du simple au double selon le quintile de niveau de vie » (1). Cette étude estimait, en outre, à un peu plus de 1 200 euros par an et par ménage les dépenses moyennes de carburant (gazole et essence confondus) des 20 % des ménages ayant le niveau de vie le plus élevé, et à un peu moins de 600 euros par an pour les 20 % des ménages ayant le niveau de vie le plus bas. L’étude soulignait également l’importance de la relation entre les dépenses de carburant automobile et la zone de résidence, puisqu’elles s’élèvent à 1 300 euros par ménage en zone périurbaine contre un peu moins de 800 euros pour les villes-centres de pôle urbain. Elle concluait qu’en l’absence d’adaptation des comportements, les ménages les plus affectés par une hausse des prix des carburants automobiles à proportion de leur budget sont principalement les ménages résidant en milieu périurbain ou rural (soit environ 40 % de la population) ainsi que les ménages de niveau de vie intermédiaire (deuxième et surtout troisième quintile). Les ménages les plus aisés et les ménages résidant dans l’agglomération parisienne seraient les moins touchés par une hausse sur les carburants automobiles, à proportion de leur budget.
 
@@ -6579,7 +6621,7 @@ Sachant que les véhicules fonctionnant au gazole roulaient en moyenne 18 555 ki
 - le cas d’un ménage B qui utiliserait une voiture essence relativement sobre consommant en moyenne 5,5 litres de gazole pour 100 kilomètres parcourus pour effectuer en moyenne 12 000 kilomètres par an (soit plus de 30 kilomètres par jour), soit 660 litres d’essence SP 95 par an : un tel ménage s’acquitte en 2017 de 429 euros de droits d’accise et devra s’acquitter de 451 euros de TICPE en 2018.
 
 <!-- tableau id=p278-t307 pages=278 -->
-IMPACT DE LA HAUSSE DE TICPE SUR LES CARBURANTS POUR DEUX MÉNAGES-TYPES
+- **Titre** : IMPACT DE LA HAUSSE DE TICPE SUR LES CARBURANTS POUR DEUX MÉNAGES-TYPES
 
 |  | Ménage A | Ménage B |
 | --- | --- | --- |
@@ -7475,7 +7517,7 @@ L’alignement complet des plafonds et de l’année de référence du chiffre d
 <!-- entete-page: — 314 — -->
 
 <!-- tableau id=p314-t088 pages=314 -->
-SYNTHÈSE DES RÉGIMES « MICRO » DES TRAVAILLEURS INDÉPENDANTS
+- **Titre** : SYNTHÈSE DES RÉGIMES « MICRO » DES TRAVAILLEURS INDÉPENDANTS
 
 | Activités | Catégorie de revenu | Fondement législatif (article du CGI) | Plafond normal de CA HT (en euros) | Plafond majoré de CA HT (en euros) | Abattement forfaitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -7514,7 +7556,7 @@ Toutefois, en application du a du I de l’article 1647 B sexies du CGI, la vale
 À la différence du régime social de droit commun des travailleurs indépendants, en vertu duquel les cotisations sociales sont assises sur le revenu professionnel perçu l’année précédente, le régime micro-social consiste à appliquer au chiffre d’affaires du dernier mois ou du dernier trimestre un taux forfaitaire global, variable en fonction de l’activité et indiqué dans le tableau suivant.
 
 <!-- tableau id=p315-t335 pages=315 -->
-TAUX FORFAITAIRES DU RÉGIME MICRO-SOCIAL
+- **Titre** : TAUX FORFAITAIRES DU RÉGIME MICRO-SOCIAL
 
 | Activités | Catégorie de revenu | Taux forfaitaire global |
 | --- | --- | --- |
@@ -7547,7 +7589,7 @@ matière de gestion, de leur fournir des analyses économiques, comptables et fi
 Ce régime consiste à substituer à l’imposition au barème de l’IR un dispositif simple reposant sur un versement libératoire périodique d’une somme correspondant à l’application au chiffre d’affaires réalisé sur la période considérée d’un coefficient, variable selon l’activité. Le tableau ci-après fait état des coefficients applicables.
 
 <!-- tableau id=p316-t290 pages=316 -->
-COEFFICIENTS APPLICABLES DANS LE CADRE DU VERSEMENT LIBÉRATOIRE
+- **Titre** : COEFFICIENTS APPLICABLES DANS LE CADRE DU VERSEMENT LIBÉRATOIRE
 
 | Activités | Catégorie de revenu | Coefficient |
 | --- | --- | --- |
@@ -7578,7 +7620,7 @@ D.  SYNTHÈSE DES RÈGLES APPLICABLES AUX MICRO-ENTREPRENEURS
 Le tableau suivant dresse la synthèse des différentes règles applicables aux micro-entrepreneurs, s’agissant des plafonds de chiffre d’affaires, du niveau des abattements et des taux applicables au titre du régime micro-social et, en cas d’option en ce sens, du versement libératoire.
 
 <!-- tableau id=p317-t355 pages=317 -->
-SYNTHÈSE DES RÉGIMES FISCAUX ET SOCIAUX DES MICRO-ENTREPRENEURS
+- **Titre** : SYNTHÈSE DES RÉGIMES FISCAUX ET SOCIAUX DES MICRO-ENTREPRENEURS
 
 | Activité | Catégorie | Régimes micro-fiscaux › Plafond de CA HT (en euros) | Régimes micro-fiscaux › Plafond majoré de CA HT (en euros) | Régimes micro-fiscaux › Abattement | Taux micro-social | Coefficient du versement libératoire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7628,16 +7670,16 @@ réduction d’impôt au titres des frais de comptabilité et d’adhésion s’
 Environ 670 000 micro-entreprises sont dites « économiquement actives », c’est-à-dire qu’elles ont enregistré un chiffre d’affaires positif (pour un chiffre d’affaires trimestriel moyen légèrement supérieur à 3 500 euros). Le tableau ci-après dresse la synthèse des principaux chiffres concernant les micro-entrepreneurs français à la fin de l’année 2016.
 
 <!-- tableau id=p319-t205 pages=319 -->
-PANORAMA DES MICRO-ENTREPRISES EN FRANCE À LA FIN 2016
+- **Titre** : PANORAMA DES MICRO-ENTREPRISES EN FRANCE À LA FIN 2016
 
 | Profession | Comptes administrativement actifs (en milliers) | Comptes économiquement actifs (en milliers) | Chiffre d’affaires global (en millions d’euros) | Chiffre d’affaires trimestriel moyen par redevable (en euros) |
 | --- | --- | --- | --- | --- |
 | Artisans et commerçants | 726,3 | 448,9 | 1 600 | 3 565 |
 | Professions libérales | 345,4 | 220,7 | 755 | 3 422 |
 | Total | 1 071,7 | 669,6 | 2 355 | 3 518 |
-<!-- /tableau -->
 
-NB : d’après les annexes au présent projet loi de finances, le nombre de redevables relevant d’un régime « micro-BIC » en
+- **Note** : d’après les annexes au présent projet loi de finances, le nombre de redevables relevant d’un régime « micro-BIC » en
+<!-- /tableau -->
 
 2016 s’établit à 584 000, celui des redevables relevant du « micro-BNC » à 309 500. La différence des données peut trouver sa source dans une différence de population étudiée : les exploitants relevant d’un régime micro-fiscal ne relèvent pas nécessairement d’un régime micro-social (annexe au projet de loi de finances pour 2018, Évaluations des voies et moyens, tome II, Dépenses fiscales, pages 222-223). Source : Agence centrale des organismes de sécurité sociale (ACOSS), Acosstat, n° 252, juillet 2017.
 
@@ -7705,8 +7747,9 @@ Toutefois, le dispositif proposé indique que les plafonds s’appliquent au chi
 
 ## Le tableau suivant synthétise la réforme proposée sur les plafonds.
 
-<!-- tableau id=p321-t446 pages=321 unite="(en euros)" -->
-PLAFONDS DES RÉGIMES « MICRO » DES INDÉPENDANTS
+<!-- tableau id=p321-t446 pages=321 -->
+- **Titre** : PLAFONDS DES RÉGIMES « MICRO » DES INDÉPENDANTS
+- **Unité** : (en euros)
 
 | Activité | Catégorie | Droit existant › Plafond normal (CA HT N – 1) | Droit existant › Plafond majoré (CA HT N – 2) | Droit proposé › Plafond (CA HT N – 1 ou N – 2) |
 | --- | --- | --- | --- | --- |
@@ -7763,17 +7806,18 @@ Toutefois, pour éviter que certains redevables soumis jusque-là à un régime 
 
 Le rehaussement des plafonds des régimes « micro-BIC » et micro-BNC » entraînera un coût annuel estimé à 21 millions d’euros, réparti entre l’État, du fait d’une perte de recettes d’IR, et la sécurité sociale, en raison d’une diminution du montant des cotisations sociales perçues. Le dispositif s’appliquant à compter de l’imposition des revenus perçus en 2017 et des cotisations versées en 2018, il aura un impact dès 2018, retracé dans le tableau ci-après.
 
-<!-- tableau id=p323-t444 pages=323 unite="(en millions d’euros)" -->
-IMPACT BUDGÉTAIRE DU REHAUSSEMENT DES PLAFONDS « MICRO »
+<!-- tableau id=p323-t444 pages=323 -->
+- **Titre** : IMPACT BUDGÉTAIRE DU REHAUSSEMENT DES PLAFONDS « MICRO »
+- **Unité** : (en millions d’euros)
 
 | Organisme | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
 | État | – 3 | – 3 | – 3 | – 3 |
 | Sécurité sociale | – 18 | – 18 | – 18 | – 18 |
 | Total | – 21 | – 21 | – 21 | – 21 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 L’évaluation de cet impact repose sur une estimation du nombre de contribuables rendus éligibles aux régimes micro-fiscaux et micro-social et qui auront intérêt à relever de ces régimes, et sur les pertes de recettes d’IR et de cotisations sociales associées. D’après l’évaluation préalable, cela correspond à environ 5 900 travailleurs indépendants, le coût se ventilant selon la répartition indiquée dans le tableau suivant.
 
@@ -7785,7 +7829,7 @@ L’évaluation de cet impact repose sur une estimation du nombre de contribuabl
 IMPACT BUDGÉTAIRE EN FONCTION DES REDEVABLES
 
 <!-- tableau id=p324-t096 pages=324 -->
-AYANT INTÉRÊT À RELEVER DES RÉGIMES « MICRO »
+- **Titre** : AYANT INTÉRÊT À RELEVER DES RÉGIMES « MICRO »
 
 | Catégorie de revenu | Nombre de contribuables | Impact sur les recettes d’IR (en millions d’euros) | Impact sur les cotisations sociales (en millions d’euros) | Impact total (en millions d’euros) |
 | --- | --- | --- | --- | --- |
@@ -8694,10 +8738,8 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’un comité
 
 ## À cet effet, les tableaux ci-dessous proposent une vision synoptique des volets de la fiscalité du capital concernés ou exclus du champ de cet article 11.
 
-#### 1. Les impôts ou revenus qui ne sont pas considérés comme pesant sur les revenus du capital pour la présente réforme
-
 <!-- tableau id=p362-t468 pages=362-363 -->
-\1.  Les impôts ou revenus qui ne sont pas considérés comme pesant sur les revenus du capital pour la présente réforme
+- **Titre** : 1.  Les impôts ou revenus qui ne sont pas considérés comme pesant sur les revenus du capital pour la présente réforme
 
 | Dénomination | Modalités d’impositions actuelles |
 | --- | --- |
@@ -8711,10 +8753,8 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’un comité
 <!-- p. 363 -->
 <!-- entete-page: — 363 — -->
 
-#### 2. Le champ des revenus sur le capital non concernés par le PFU
-
 <!-- tableau id=p363-t186 pages=363 -->
-\2.  Le champ des revenus sur le capital non concernés par le PFU
+- **Titre** : 2.  Le champ des revenus sur le capital non concernés par le PFU
 
 | Dénomination | Modalités d’impositions actuelles |
 | --- | --- |
@@ -8727,10 +8767,8 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’un comité
 | › 4. Actionnariat salarié : stock-options | – Imposition du rabais excédentaire (moins de 5 % en dessous du cours moyen de l’action) au barème de l’IR comme un salaire au moment de la levée de l’option – Imposition du gain de levée d’option (différence entre le prix de l’action au moment de la levée et le prix de l’option, moins le rabais excédentaire éventuellement déjà taxé) comme un salaire au moment de la cession – Imposition du gain de cession dans la catégorie des plus-values mobilières (avec abattement pour durée de détention pour les titres attribués après 2007) |
 <!-- /tableau -->
 
-#### 3. Le champ des revenus sur le capital concernés par le PFU
-
 <!-- tableau id=p363-t528 pages=363-364 -->
-\3.  Le champ des revenus sur le capital concernés par le PFU
+- **Titre** : 3.  Le champ des revenus sur le capital concernés par le PFU
 
 | Dénomination | Modalités d’impositions actuelles |
 | --- | --- |
@@ -8865,8 +8903,9 @@ Le tableau ci-dessous retrace les taux applicables aux dividendes au titre du PF
 
 ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS PROPORTIONNELS
 
-<!-- tableau id=p369-t105 pages=369 unite="(en %)" -->
-APPLICABLES AUX DIVIDENDES
+<!-- tableau id=p369-t105 pages=369 -->
+- **Titre** : APPLICABLES AUX DIVIDENDES
+- **Unité** : (en %)
 
 | Année › 1966-2007 | PFL › Barème de l’IR | Prélèvements sociaux (PS) › Barème de l’IR | dont CSG › Barème de l’IR | total PFL+PS › Barème de l’IR |
 | --- | --- | --- | --- | --- |
@@ -8877,9 +8916,9 @@ APPLICABLES AUX DIVIDENDES
 | 1er janvier 2012 | 21 | 13,5 | 8,2 | 34,5 |
 | 1er juillet 2012 | 21 | 15,5 | 8,2 | 36,5 |
 | 1er janvier 2013 | Barème de l’IR (PFO de 21 %) |  |  |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 #### 2. Les produits de placement à revenu fixe (ou intérêts d’obligations)
 
@@ -8898,8 +8937,9 @@ Compte tenu de l’évolution des taux des prélèvements sociaux, le prélèvem
 
 ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS PROPORTIONNELS
 
-<!-- tableau id=p370-t105 pages=370 unite="(en %)" -->
-APPLICABLES AUX INTÉRÊTS D’OBLIGATIONS
+<!-- tableau id=p370-t105 pages=370 -->
+- **Titre** : APPLICABLES AUX INTÉRÊTS D’OBLIGATIONS
+- **Unité** : (en %)
 
 | Année | PFL | Prélèvements sociaux (PS) | dont CSG | TOTAL PFL+PS |
 | --- | --- | --- | --- | --- |
@@ -8921,9 +8961,9 @@ APPLICABLES AUX INTÉRÊTS D’OBLIGATIONS
 | 1er janvier 2012 | 24 | 13,5 | 8,2 | 37,5 |
 | 1er juillet 2012 | 24 | 15,5 | 8,2 | 39,5 |
 | 1er janvier 2013 | Barème de l’IR (PFO de 24 %) |  |  |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Depuis le 1er janvier 2013, les produits de placement à revenu fixe sont imposés au barème de l’IR, auquel il faut ajouter les prélèvements sociaux au taux de 15,5 %. Compte tenu des autres mesures prises au titre de l’IR, le taux marginal d’imposition au barème de l’IR désormais applicable est donc également de 62 % (1).
 
@@ -8998,9 +9038,9 @@ Lorsque l’entreprise est soumise à l’IS, les plus-values de court terme (de
 | 1er octobre 2011 | 19 | 13,5 | 8,2 | 32,5 |
 | 1er janvier 2012 | 19 | 13,5 | 8,2 | 32,5 |
 | 1er juillet 2012 | 19 | 15,5 | 8,2 | 34,5 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 #### 2. L’imposition actuelle au barème s’accompagne d’abattements qui rendent la fiscalité des plus-values mobilières particulièrement complexe
 
@@ -9024,7 +9064,7 @@ Ce dispositif a toutefois été abrogé par l’article 17 de la loi de finances
 <!-- entete-page: — 374 — -->
 
 <!-- tableau id=p374-t137 pages=374 -->
-LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2013
+- **Titre** : LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2013
 
 | Projet de loi de finances initiale pour 2013 › Durée de détention | Projet de loi de finances initiale pour 2013 › Abattement | Loi de finances initiale pour 2013 › Durée de détention | Loi de finances initiale pour 2013 › Abattement |
 | --- | --- | --- | --- |
@@ -9036,23 +9076,23 @@ LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2013
 | › 10 à moins de 11 ans | 30 % | – | – |
 | › 11 à moins de 12 ans | 35 % | – | – |
 | › Plus de 12 ans | 40 % | – | – |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 À la suite des assises de l’entreprenariat et de la fronde des entrepreneurs dite « des pigeons » dans le courant de l’année 2013, la loi de finances pour 2014 (1) a revu le cadencement de l’abattement adopté dans le cadre de la loi de finances pour 2013 et créé un abattement renforcé spécifiquement applicable aux créateurs d’entreprises.
 
 <!-- tableau id=p374-t383 pages=374 -->
-LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2013
+- **Titre** : LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2013
 
 | Loi de finances pour 2014 : cas général › Durée de détention | Loi de finances pour 2014 : cas général › Abattement | Loi de finances pour 2014 : création d’entreprises › Durée de détention | Loi de finances pour 2014 : création d’entreprises › Abattement |
 | --- | --- | --- | --- |
 | 2 à moins de 8 ans | 50 % | 1 à moins de 4 ans | 50 % |
 | › Plus de 8 ans | 65 % | 4 à moins de 8 ans | 65 % |
 | › – | – | Plus de 8 ans | 85 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Le nouvel abattement renforcé s’applique lors de la cession de titres de sociétés soumises à l’IS existantes depuis moins de dix ans (n’étant pas issues d’une restructuration) entrant dans la catégorie des petites et moyennes entreprises au sens européen (moins de 250 personnes et de 50 millions de chiffre d’affaires ou 43 millions d’euros de bilan). L’entreprise doit, en outre, avoir une activité effective (commerciale, industrielle, artisanale, libérale ou agricole, à l’exception de son propre patrimoine mobilier ou immobilier).
 
@@ -9230,7 +9270,7 @@ Afin de corriger ce qui a été considéré comme un régime excessivement favor
 Ces modifications ont également entraîné un ajustement des prélèvements sociaux afférents (qui sont perçus au taux global de 8 % pour dans la catégorie traitements et salaires mais au taux de 15,5 % dans la catégorie des plus-values mobilières) ainsi que des deux contributions spécifiques (patronale et salariale) pesant sur ces gains.
 
 <!-- tableau id=p381-t282 pages=381-382 -->
-LE RÉGIME FISCAL DES ATTRIBUTIONS GRATUITES D’ACTIONS
+- **Titre** : LE RÉGIME FISCAL DES ATTRIBUTIONS GRATUITES D’ACTIONS
 
 | Imposition | Régime antérieur à la loi du 6 août 2015 | Régime prévu par la loi du 6 août 2015 | Régime prévu par la LFI 2017 |
 | --- | --- | --- | --- |
@@ -9377,7 +9417,7 @@ Dans le cadre de la présente réforme, le moment auquel le choix entre l’appl
 Compte tenu du barème de l’IR en vigueur, qui ne sera pas modifié au 1er janvier 2018, l’option pour ce barème avec un PFU à 12,8 % ne sera intéressante que pour les redevables qui ne sont pas imposables ou bénéficient d’un taux à 0 %.
 
 <!-- tableau id=p387-t433 pages=387 -->
-BARÈME DE L’IR EN VIGUEUR AU 1ER JANVIER 2018
+- **Titre** : BARÈME DE L’IR EN VIGUEUR AU 1ER JANVIER 2018
 
 | Fraction de revenu net imposable | Taux d’imposition (en %) |
 | --- | --- |
@@ -9386,9 +9426,9 @@ BARÈME DE L’IR EN VIGUEUR AU 1ER JANVIER 2018
 | De 26 818 euros à 71 898 euros | 30 |
 | De 71 898 euros à 152 260 euros | 41 |
 | Plus de 152 260 euros | 45 |
-<!-- /tableau -->
 
-Source : code général des impôts.
+- **Source** : code général des impôts.
+<!-- /tableau -->
 
 L’analyse est d’ailleurs la même en partant du taux global du PFU de 30 % qui intègre l’ensemble des prélèvements sociaux sur les revenus du capital. En effet, compte tenu de l’augmentation de la CSG par ailleurs prévue, ces prélèvements sociaux seront de 17,2 % ; dès l’entrée dans la tranche de l’IR à 14 %, le redevable sera donc imposable au taux global de 31,2 %.
 
@@ -9399,8 +9439,9 @@ L’analyse est d’ailleurs la même en partant du taux global du PFU de 30 % q
 
 Le présent exposé ne permettra pas de balayer l’ensemble des situations, mais le tableau ci-dessous permet de mettre en évidence les seuils de revenus à partir desquels il peut être intéressant d’opter pour le barème dans le cas d’un couple ou d’un couple avec enfants, en prenant par ailleurs en compte les effets de la décote applicable à l’IR dont les effets ont été fortement renforcés dans les lois de finances pour 2013 et 2014.
 
-<!-- tableau id=p388-t182 pages=388 unite="(en euros)" -->
-ÉVOLUTION DU POINT D’ENTRÉE DANS L’IMPÔT SUR LE REVENU DEPUIS 2012
+<!-- tableau id=p388-t182 pages=388 -->
+- **Titre** : ÉVOLUTION DU POINT D’ENTRÉE DANS L’IMPÔT SUR LE REVENU DEPUIS 2012
+- **Unité** : (en euros)
 
 | Nombre de parts | IR 2013 Dernier revenu déclaré non imposable (RFR) | IR 2014 Dernier revenu déclaré non imposable (RFR) | IR 2015 Dernier revenu déclaré non imposable (RFR) | IR 2016 Dernier revenu déclaré non imposable (RFR) | IR2017 Dernier revenu déclaré non imposable (RFR) |
 | --- | --- | --- | --- | --- | --- |
@@ -9411,9 +9452,9 @@ Le présent exposé ne permettra pas de balayer l’ensemble des situations, mai
 | › 3 parts | 27 159 (24 443) Soit 2 263 euros/mois | 37 117 (33 405) Soit 3 093 euros/mois | 39 962 (35 966) Soit 3 330 euros/mois | 41 313 (37 182) Soit 3 443 euros/mois | 41 418 (37 276) Soit 3 451 euros/mois |
 | › 4 parts | 33 785 (30 406) Soit 2 815 euros/mois | 43 796 (39 416) Soit 3 650 euros/mois | 50 729 (45 656) Soit 4 227 euros/mois | 52 091 (46 882) Soit 4 341 euros/mois | 52 207 (46 986) Soit 4 351 euros/mois |
 | › 5 parts | 40 410 (36 369) Soit 3 367 euros/mois | 50 475 (45 427) Soit 4 206 euros/mois | 61 496 (55 346) Soit 5 125 euros/mois | 62 869 (56 582) Soit 5 239 euros/mois | 62 996 (56 696) Soit 5 250 euros/mois |
-<!-- /tableau -->
 
-Source : DGFiP et commission des finances.
+- **Source** : DGFiP et commission des finances.
+<!-- /tableau -->
 
 L’alinéa 236 du présent article prévoit une autre différence fondamentale avec le PFL tel qu’il existait jusqu’à la barémisation des revenus du capital : l’option pour le barème doit être exercée « pour l’ensemble des revenus, gains nets, profits, plus-values ou créances » entrant dans le champ du PFU tel que décrit précédemment.
 
@@ -9561,8 +9602,9 @@ LES TAUX EFFECTIFS D’IMPOSITION DES PVM AU BARÈME DE L’IR
 
 À COMPTER DU 1ER JANVIER 2018 AVEC L’ABATTEMENT
 
-<!-- tableau id=p394-t412 pages=394 unite="(en %)" -->
-POUR DURÉE DE DÉTENTION DE DROIT COMMUN
+<!-- tableau id=p394-t412 pages=394 -->
+- **Titre** : POUR DURÉE DE DÉTENTION DE DROIT COMMUN
+- **Unité** : (en %)
 
 | Tranche de l’IR | Durée de détention inférieure à 2 ans (pas d’abattement) | Durée de détention comprise entre 2 et 8 ans (abattement de 50 %) | Durée de détention supérieure à 8 ans (abattement de 65 %) |
 | --- | --- | --- | --- |
@@ -9596,8 +9638,9 @@ Comme pour l’abattement de droit commun, certains redevables pourront se poser
 
 LES TAUX EFFECTIFS D’IMPOSITION DS PVM AU BARÈME DE L’IR À COMPTER DU
 
-<!-- tableau id=p395-t406 pages=395 unite="(en %)" -->
-1ER JANVIER 2018 AVEC L’ABATTEMENT POUR DURÉE DE DÉTENTION RENFORCÉ
+<!-- tableau id=p395-t406 pages=395 -->
+- **Titre** : 1ER JANVIER 2018 AVEC L’ABATTEMENT POUR DURÉE DE DÉTENTION RENFORCÉ
+- **Unité** : (en %)
 
 | Tranche de l’IR | Durée de détention inférieure à 1 an (pas d’abattement) | Durée de détention comprise entre 1 et 4 ans (abattement de 50 %) | Durée de détention comprise entre 4 et 8 ans (abattement de 65 %) | Durée de détention supérieure à 8 ans (abattement de 85 %) |
 | --- | --- | --- | --- | --- |
@@ -9773,15 +9816,15 @@ Toutefois, les taux de 35 % et de 15 % (soit respectivement 52,2 % et 32,2 % en 
 ## Le tableau ci-dessous synthétise les taux applicables en fonction de l’encours et de l’ancienneté du contrat.
 
 <!-- tableau id=p401-t511 pages=401 -->
-SYNTHÈSE DE L’ÉVOLUTION DES TAUX APPLICABLES AUX GAINS D’ASSURANCE-VIE
+- **Titre** : SYNTHÈSE DE L’ÉVOLUTION DES TAUX APPLICABLES AUX GAINS D’ASSURANCE-VIE
 
 | Primes | Contrat de moins de 4 ans | Contrat de moins de 8 ans | Contrat de plus de 8 ans |
 | --- | --- | --- | --- |
 | Primes versées avant le 27 septembre 2017 | 52,2 % (35 % IR et 17,2 % PS) | 32,2 % (15 % IR et 17,2 % PS) | 24,7 % (7,5 % IR et 17,2 % PS) |
 | › Primes versées après le 27 septembre 2017 Encours inférieur à 150 000 euros Encours supérieur à 150 000 euros | 52,2 % (35 % IR et 17,2 % PS) 30 % du PFU | 32,2 % (15 % IR et 17,2 % PS) 30 % du PFU | 24,7 % (7,5 % IR et 17,2 % PS) 30 % du PFU |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 402 -->
 <!-- entete-page: — 402 — -->
@@ -10601,7 +10644,7 @@ Elle a par ailleurs adopté un amendement prévoyant la création d’une missio
 ## Le tableau ci-dessous offre une vision synoptique des caractéristiques du nouvel IFI par référence aux mécanismes déjà applicables dans le cadre de l’ISF.
 
 <!-- tableau id=p438-t354 pages=438-439 -->
-IMPACT DE LA MISE EN PLACE DE L’IFI SUR LES DIFFÉRENTS VOLETS DE L’ISF
+- **Titre** : IMPACT DE LA MISE EN PLACE DE L’IFI SUR LES DIFFÉRENTS VOLETS DE L’ISF
 
 | Volet de l’ISF transformé en IFI | Nature de l’impact |
 | --- | --- |
@@ -10634,7 +10677,7 @@ En pratique, toutefois, le nouvel IFI s’appuie sur de nombreux volets existant
 <!-- entete-page: — 440 — -->
 
 <!-- tableau id=p440-t087 pages=440 -->
-PRINCIPALES ÉVOLUTIONS BUDGÉTAIRES DE L’ISF
+- **Titre** : PRINCIPALES ÉVOLUTIONS BUDGÉTAIRES DE L’ISF
 
 | Caractéristiques | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10644,9 +10687,9 @@ PRINCIPALES ÉVOLUTIONS BUDGÉTAIRES DE L’ISF
 | Produit d’ISF après plafonnement (en milliards d’euros) | 4,03 | 3,81 | 3,26 | 3,61 | 3,87 | 1,7 | 3,63 | 3,80 | 3,89 | 4,046 |
 | Contribution exceptionnelle | – | – | – | – | – | 2,26 | – | – | – | – |
 | Produit d’ISF après bouclier fiscal | – | – | 3,11 | 3,39 | 3,5 | 4,05 | 3,45 | 3,77 | 3,88 | 4,039 |
-<!-- /tableau -->
 
-Source : DGFiP, février 2017.
+- **Source** : DGFiP, février 2017.
+<!-- /tableau -->
 
 #### A. RAPPEL DES ÉVOLUTIONS SUCCESSIVES DE L’ISF
 
@@ -10771,8 +10814,9 @@ Selon les données transmises à la commission des finances de l’Assemblée na
 <!-- p. 445 -->
 <!-- entete-page: — 445 — -->
 
-<!-- tableau id=p445-t098 pages=445 unite="(en milliards d’euros)" -->
-VENTILATION DE L’ASSIETTE DE L’ISF PAR CATÉGORIE FISCALE
+<!-- tableau id=p445-t098 pages=445 -->
+- **Titre** : VENTILATION DE L’ASSIETTE DE L’ISF PAR CATÉGORIE FISCALE
+- **Unité** : (en milliards d’euros)
 
 | Année | Résidence principale | Autres immeubles | Bois et forêts (avant abattement) | Biens ruraux (avant abattement) | Parts de groupements fonciers agricoles (avant abattement) |
 | --- | --- | --- | --- | --- | --- |
@@ -10787,9 +10831,9 @@ VENTILATION DE L’ASSIETTE DE L’ISF PAR CATÉGORIE FISCALE
 | ››››› 2012 | 10,3 | 16,3 | 46,3 | 17,4 | 109,1 |
 | ››››› 2013 | 13,7 | 19,8 | 59,6 | 19,7 | 130,1 |
 | ››››› 2014 | 16,9 | 23,2 | 63,6 | 21,1 | 147 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 ## La formulation des données ci-dessus sous forme de graphique pour la seule année 2014 fait ressortir l’importance des biens mobiliers et des liquidités dans cette assiette.
 
@@ -12390,15 +12434,16 @@ Néanmoins, c’est bien l’objectif de rendement, plus que l’objectif compor
 
 ## Ainsi que l’illustre le tableau ci-après, ce rendement a connu de nombreuses variations depuis 2013 – première année de pleine application de la contribution.
 
-<!-- tableau id=p512-t135 pages=512 unite="(en millions d’euros)" -->
-RENDEMENT DE LA CONTRIBUTION DE 3 % (2013-2017)
+<!-- tableau id=p512-t135 pages=512 -->
+- **Titre** : RENDEMENT DE LA CONTRIBUTION DE 3 % (2013-2017)
+- **Unité** : (en millions d’euros)
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 (p.) |
 | --- | --- | --- | --- | --- | --- |
 | Rendement | 1 943 | 1 927 | 2 151 | 2 038 | 1 880 |
-<!-- /tableau -->
 
-NB : l’année 2012 n’est pas mentionnée dans la mesure où la contribution n’a pu porter, cette année-là, que sur les montants distribués à compter du mois d’août. Source : direction du budget et évaluation préalable.
+- **Note** : l’année 2012 n’est pas mentionnée dans la mesure où la contribution n’a pu porter, cette année-là, que sur les montants distribués à compter du mois d’août. Source : direction du budget et évaluation préalable.
+<!-- /tableau -->
 
 ## Après une légère baisse entre 2013 et 2014, le rendement s’est accru, connaissant un pic en 2015.
 
@@ -12469,15 +12514,16 @@ La suppression de la contribution sera applicable aux montants distribués dont 
 
 La disparition de la contribution de 3 % devrait entraîner une perte annuelle de recettes de 1,88 milliard d’euros à compter de l’exercice 2018, ainsi que l’illustre le tableau ci-après (cela correspond au produit annuel de la contribution).
 
-<!-- tableau id=p515-t388 pages=515 unite="(en millions d’euros)" -->
-PERTE DE RECETTES ENTRAÎNÉE PAR LA DISPARITION DE LA CONTRIBUTION DE 3 %
+<!-- tableau id=p515-t388 pages=515 -->
+- **Titre** : PERTE DE RECETTES ENTRAÎNÉE PAR LA DISPARITION DE LA CONTRIBUTION DE 3 %
+- **Unité** : (en millions d’euros)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Perte de recettes | 1 880 | 1 880 | 1 880 | 1 880 | 1 880 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 Devraient s’ajouter à cette chronique des pertes de recettes potentielles dès 2017, du fait de la date d’effet de l’abrogation décidée par le Conseil constitutionnel. La contribution est en effet acquittée lors du versement de l’acompte d’IS qui suit le mois de distribution des revenus. Le dernier acompte d’IS en 2017 ayant comme date limite de versement le 15 décembre, tous les revenus distribués à compter du 7 octobre 2017 et qui aurait pu faire l’objet d’un paiement cette même année au titre de la contribution seront exonérés. Il risque donc d’y avoir une perte de recettes supplémentaire pour l’État.
 
@@ -12496,15 +12542,16 @@ Toutefois, l’impact budgétaire de ces contentieux, à la différence de celui
 
 CHRONIQUE DE L’IMPACT ESTIMÉ DU COÛT DES CONTENTIEUX
 
-<!-- tableau id=p516-t334 pages=516 unite="(en milliards d’euros)" -->
-LIÉS À LA CONTRIBUTION DE 3 %
+<!-- tableau id=p516-t334 pages=516 -->
+- **Titre** : LIÉS À LA CONTRIBUTION DE 3 %
+- **Unité** : (en milliards d’euros)
 
 | Année | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Impact | 0 | – 0,3 | – 1,8 | – 1,8 | – 1,8 | 0 |
-<!-- /tableau -->
 
-Source : projet de loi de programmation des finances publiques pour les années 2018 à 2022, rapport annexé.
+- **Source** : projet de loi de programmation des finances publiques pour les années 2018 à 2022, rapport annexé.
+<!-- /tableau -->
 
 ## Il ressort de ces chiffres qu’en 2018, l’impact des contentieux devrait s’élever à 300 millions d’euros. Il serait ensuite de 1,8 milliard d’euros par an, pendant trois ans, avant de s’éteindre à compter de 2022.
 
@@ -12775,8 +12822,9 @@ Parallèlement à l’encadrement de la déductibilité des intérêts, l’arti
 
 APPLICATION DU DISPOSITIF DE PLAFONNEMENT DE LA DÉDUCTIBILITÉ INTÉGRALE
 
-<!-- tableau id=p527-t099 pages=527 unite="(en millions d’euros)" -->
-DES CHARGES FINANCIÈRES NETTES
+<!-- tableau id=p527-t099 pages=527 -->
+- **Titre** : DES CHARGES FINANCIÈRES NETTES
+- **Unité** : (en millions d’euros)
 
 | Société | Charges financières nettes | Montant à réintégrer |
 | --- | --- | --- |
@@ -13139,8 +13187,9 @@ Dans sa décision sur la loi de finances pour 2017 (2), le Conseil constitutionn
 
 ## Le tableau ci-dessous retrace l’évolution du rendement total de la TTF ainsi que le montant affecté respectivement à l’aide publique au développement et au budget général de l’État.
 
-<!-- tableau id=p541-t231 pages=541 unite="(en millions d’euros)" -->
-LE RENDEMENT ET L’AFFECTATION DE LA TTF
+<!-- tableau id=p541-t231 pages=541 -->
+- **Titre** : LE RENDEMENT ET L’AFFECTATION DE LA TTF
+- **Unité** : (en millions d’euros)
 
 | Bénéficiaire | 2013 | 2014 | 2015 | 2016 | PLF 2017 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13194,8 +13243,9 @@ Selon le document de politique transversale consacré à la politique en faveur 
 <!-- p. 543 -->
 <!-- entete-page: — 543 — -->
 
-<!-- tableau id=p543-t098 pages=543 unite="(en millions d’euros)" -->
-SYNTHÈSE DE L’ÉVOLUTION DE L’AIDE PUBLIQUE AU DÉVELOPPEMENT
+<!-- tableau id=p543-t098 pages=543 -->
+- **Titre** : SYNTHÈSE DE L’ÉVOLUTION DE L’AIDE PUBLIQUE AU DÉVELOPPEMENT
+- **Unité** : (en millions d’euros)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13224,16 +13274,17 @@ Le document de politique transversale consacré à la politique française en fa
 
 ## Compte tenu de ce périmètre, le montant consacré à l’aide publique au développement est retracé dans le tableau ci-dessous.
 
-<!-- tableau id=p543-t498 pages=543 unite="(en milliards d’euros)" -->
-L’EFFORT EN FAVEUR DE L’AIDE PUBLIQUE AU DÉVELOPPEMENT EN FRANCE
+<!-- tableau id=p543-t498 pages=543 -->
+- **Titre** : L’EFFORT EN FAVEUR DE L’AIDE PUBLIQUE AU DÉVELOPPEMENT EN FRANCE
+- **Unité** : (en milliards d’euros)
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant total | 9,358 | 8,540 | 8,005 | 8,149 | 8,612 | 9,136 | 9,648 |
 | En pourcentage du revenu national brut | 0,44 | 0,4 | 0,37 | 0,37 | 0,38 | 0,39 | 0,41 |
-<!-- /tableau -->
 
-Source : document de politique transversale Politique française en faveur du développement.
+- **Source** : document de politique transversale Politique française en faveur du développement.
+<!-- /tableau -->
 
 #### 4. L’engagement du Président de la République à l’horizon 2022
 
@@ -13508,16 +13559,17 @@ La dotation globale de fonctionnement (DGF), instituée par la loi du 3 janvier 
 <!-- p. 554 -->
 <!-- entete-page: — 554 — -->
 
-<!-- tableau id=p554-t098 pages=554 unite="(en millions d’euros)" -->
-ÉVOLUTION DU MONTANT DE LA DGF
+<!-- tableau id=p554-t098 pages=554 -->
+- **Titre** : ÉVOLUTION DU MONTANT DE LA DGF
+- **Unité** : (en millions d’euros)
 
 | Année | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant voté en LFI | 39 251 | 40 056 | 40 847 | 41 222 | 41 830 | 41 390 | 41 505 | 40 121 | 36 607 | 33 221 | 30 850 |
 | Taux d’évolution par rapport au montant N − 1 | \+ 2,6 % | \+ 2,1 % | \+ 2 % | \+ 0,6 % | \+ 1,5 % | – 1,1 % | \+ 0,3 % | – 3,3 % | – 8,7 % | – 9,2 % | – 7,1 % |
-<!-- /tableau -->
 
-Source : lois de finances initiales (LFI).
+- **Source** : lois de finances initiales (LFI).
+<!-- /tableau -->
 
 ## Au total, de 2007 à 2017, la DGF a diminué de 21,4 %.
 
@@ -13529,8 +13581,9 @@ La DGF se compose, en 2017 comme en 2016 et 2015, de douze dotations (quatre pou
 
 Le tableau suivant présente l’architecture actuelle de la DGF, dont la dernière modification résulte de l’article 107 de la loi de finances pour 2015 (1), qui a procédé à la consolidation des trois dotations qui composaient la dotation forfaitaire des communes.
 
-<!-- tableau id=p554-t459 pages=554 unite="(en milliards d’euros)" -->
-RÉPARTITION DE LA DGF PAR CATÉGORIE DE COLLECTIVITÉS ET GROUPEMENTS
+<!-- tableau id=p554-t459 pages=554 -->
+- **Titre** : RÉPARTITION DE LA DGF PAR CATÉGORIE DE COLLECTIVITÉS ET GROUPEMENTS
+- **Unité** : (en milliards d’euros)
 
 | Loi de finances | Communes | EPCI | Départements | Régions | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -13679,8 +13732,9 @@ SIMULATION DE LA RÉPARTITION MAXIMALE DU FONDS
 
 EXCEPTIONNEL DE SOUTIEN DES RÉGIONS EN MATIÈRE
 
-<!-- tableau id=p559-t115 pages=559 unite="(en euros)" -->
-DE DÉVELOPPEMENT ÉCONOMIQUE
+<!-- tableau id=p559-t115 pages=559 -->
+- **Titre** : DE DÉVELOPPEMENT ÉCONOMIQUE
+- **Unité** : (en euros)
 
 | Région | Montant |
 | --- | --- |
@@ -13703,9 +13757,9 @@ DE DÉVELOPPEMENT ÉCONOMIQUE
 | Pays de la Loire | 27 665 772 |
 | Provence-Alpes-Côte d’Azur | 34 298 817 |
 | Ensemble | 450 000 000 |
-<!-- /tableau -->
 
-Source : Gouvernement.
+- **Source** : Gouvernement.
+<!-- /tableau -->
 
 #### 2. Le transfert d’une fraction de TVA aux régions à compter de 2018
 
@@ -13720,8 +13774,9 @@ La fraction de TVA affectée est définie comme le ratio entre ce montant et les
 <!-- p. 560 -->
 <!-- entete-page: — 560 — -->
 
-<!-- tableau id=p560-t098 pages=560 unite="(en milliards d’euros)" -->
-ÉVOLUTION DU PRODUIT NET DE TVA
+<!-- tableau id=p560-t098 pages=560 -->
+- **Titre** : ÉVOLUTION DU PRODUIT NET DE TVA
+- **Unité** : (en milliards d’euros)
 
 | Année | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13729,9 +13784,9 @@ La fraction de TVA affectée est définie comme le ratio entre ce montant et les
 | Part sécurité sociale | 8,4 | 8,5 | 10,1 | 10,6 | 9,2 | 12,7 | 11,8 | 11,2 | 11,4 |
 | Total | 126,9 | 135,9 | 142,0 | 144,0 | 145,5 | 151,0 | 153,6 | 156,2 | 160,8 |
 | Évolution par rapport à l’année précédente | – | 7 % | 4,5 % | 1,4 % | 1 % | 3,8 % | 1,7 % | 1,7 % | 2,9 % |
-<!-- /tableau -->
 
-Source : réponse au questionnaire du Rapporteur général.
+- **Source** : réponse au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 La Corse est une région à « DGF négative » en 2017 : elle perçoit 18 millions d’euros de dotation de péréquation, mais pas de dotation forfaitaire, et subit un prélèvement sur fiscalité au titre de la CRFP, assise sur les recettes réelles de fonctionnement, mais prélevée sur la dotation forfaitaire. Cette configuration rendait la collectivité territoriale de Corse moins à même de profiter du dynamisme du produit de TVA dans le cadre de la suppression de la DGF des régions, ce dynamisme s’appliquant sur une assiette faible. Afin d’élargir cette assiette, la loi de finances pour 2017 précitée a donc prévu la prise en compte, pour la Corse, de la DGD, qui s’élève à 90 millions d’euros hors dotation de continuité territoriale (DCT), cette fraction s’élevant à 187 millions d’euros.
 
@@ -13793,7 +13848,7 @@ En 2015, le montant moyen de DCRTP pour les régions s’élevait à 37,4 millio
 ## L’article 33 de la loi de finances pour 2017 précité a appliqué pour la première fois des taux de minoration différents selon les catégories de variables.
 
 <!-- tableau id=p563-t214 pages=563 -->
-ÉVOLUTION DES VARIABLES D’AJUSTEMENT PRÉVUE PAR LA LOI DE FINANCES POUR 2017
+- **Titre** : ÉVOLUTION DES VARIABLES D’AJUSTEMENT PRÉVUE PAR LA LOI DE FINANCES POUR 2017
 
 | Collectivités | Dotations et compensations › Dot² déjà | Taux d’évolution par rapport à la LFI 2016 (en %) › PLF 2017 | Taux d’évolution par rapport à la LFI 2016 (en %) › LFI 2017 |
 | --- | --- | --- | --- |
@@ -13844,8 +13899,9 @@ Le projet de loi de programmation des finances publiques pour les années 2018 �
 <!-- p. 565 -->
 <!-- entete-page: — 565 — -->
 
-<!-- tableau id=p565-t098 pages=565 unite="(en milliards d’euros)" -->
-ÉVOLUTION DES DÉPENSES TOTALES DES COLLECTIVITÉS TERRITORIALES
+<!-- tableau id=p565-t098 pages=565 -->
+- **Titre** : ÉVOLUTION DES DÉPENSES TOTALES DES COLLECTIVITÉS TERRITORIALES
+- **Unité** : (en milliards d’euros)
 
 | Année | Communes et EPCI | Départements | Régions | Total |
 | --- | --- | --- | --- | --- |
@@ -13855,16 +13911,17 @@ Le projet de loi de programmation des finances publiques pour les années 2018 �
 | › 2015 | 127,06 | 71,92 | 30,01 | 228,98 |
 | › 2016 | 126,75 | 70,58 | 29,98 | 227,31 |
 | › Évolution 2016/2015 | – 0,2 % | – 0,4 % | – 3,4 % | – 0,7 % |
-<!-- /tableau -->
 
-Source : rapport de l’Observatoire des finances et de la gestion publique locales (OFGPL), Les finances des collectivités locales en 2017.
+- **Source** : rapport de l’Observatoire des finances et de la gestion publique locales (OFGPL), Les finances des collectivités locales en 2017.
+<!-- /tableau -->
 
 ## Au niveau national, l’article 10 du projet de loi de programmation prévoit deux objectifs en matière de finances locales.
 
 OBJECTIF D’ÉVOLUTION DES DÉPENSES DES COLLECTIVITÉS TERRITORIALES ET
 
-<!-- tableau id=p565-t316 pages=565 unite="(en %, en valeur et à périmètre constant)" -->
-GROUPEMENTS À FISCALITÉ PROPRE
+<!-- tableau id=p565-t316 pages=565 -->
+- **Titre** : GROUPEMENTS À FISCALITÉ PROPRE
+- **Unité** : (en %, en valeur et à périmètre constant)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -13873,8 +13930,9 @@ GROUPEMENTS À FISCALITÉ PROPRE
 
 OBJECTIF D’ÉVOLUTION DU BESOIN DE FINANCEMENT DES COLLECTIVITÉS
 
-<!-- tableau id=p565-t390 pages=565 unite="(en milliards d’euros)" -->
-TERRITORIALES ET GROUPEMENTS À FISCALITÉ PROPRE
+<!-- tableau id=p565-t390 pages=565 -->
+- **Titre** : TERRITORIALES ET GROUPEMENTS À FISCALITÉ PROPRE
+- **Unité** : (en milliards d’euros)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -13897,15 +13955,16 @@ Enfin, l’article 13 du projet de loi de programmation précité définit une n
 
 ÉVOLUTION DES CONCOURS FINANCIERS DE L’ÉTAT
 
-<!-- tableau id=p566-t179 pages=566 unite="(en milliards d’euros courants)" -->
-AUX COLLECTIVITÉS TERRITORIALES
+<!-- tableau id=p566-t179 pages=566 -->
+- **Titre** : AUX COLLECTIVITÉS TERRITORIALES
+- **Unité** : (en milliards d’euros courants)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Concours financiers de l’État aux collectivités territoriales | 48,11 | 48,09 | 48,43 | 48,49 | 48,49 |
-<!-- /tableau -->
 
-Source : projet de loi de programmation des finances publiques.
+- **Source** : projet de loi de programmation des finances publiques.
+<!-- /tableau -->
 
 ## Les concours financiers de l’État regroupent :
 
@@ -13920,16 +13979,16 @@ Source : projet de loi de programmation des finances publiques.
 PART DES CONCOURS ET TRANSFERTS FINANCIERS
 
 <!-- tableau id=p566-t416 pages=566 -->
-DANS LES RECETTES DES COLLECTIVITÉS EN 2016
+- **Titre** : DANS LES RECETTES DES COLLECTIVITÉS EN 2016
 
 | Recettes | En milliards d’euros | En % |
 | --- | --- | --- |
 | Concours | 49,7 | 21,8 % |
 | Transferts | 100,6 | 44,2 % |
 | Recettes totales | 227,3 | 100 % |
-<!-- /tableau -->
 
-Source : DGCL.
+- **Source** : DGCL.
+<!-- /tableau -->
 
 #### B. LA DGF REPRÉSENTE À ELLE SEULE 62 % DES CONCOURS DE L’ÉTAT EN 2017
 
@@ -13940,8 +13999,9 @@ La répartition entre les différentes catégories de collectivités est stable 
 <!-- p. 567 -->
 <!-- entete-page: — 567 — -->
 
-<!-- tableau id=p567-t114 pages=567 unite="(en euros)" -->
-RÉPARTITION PAR STRATE DÉMOGRAPHIQUE DU CUMUL DES DOTATIONS FORFAITAIRES ET DE PÉRÉQUATION COMMUNALE EN 2017
+<!-- tableau id=p567-t114 pages=567 -->
+- **Titre** : RÉPARTITION PAR STRATE DÉMOGRAPHIQUE DU CUMUL DES DOTATIONS FORFAITAIRES ET DE PÉRÉQUATION COMMUNALE EN 2017
+- **Unité** : (en euros)
 
 | Strate démographique | Dotation forfaitaire 2017 | Forfaitaire par habitant | Péréquatio n verticale 2017 | Péréquatio n par habitant | DGF 2017 (forfaitaire et péréquatio | DGF par habitant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13960,9 +14020,9 @@ RÉPARTITION PAR STRATE DÉMOGRAPHIQUE DU CUMUL DES DOTATIONS FORFAITAIRES ET DE
 | 75 000 à 99 999 habitants | 276 405 318 | 123 | 215 458 223 | 96 | 491 863 541 | 219 |
 | 100 000 à 199 999 habitants | 654 320 649 | 146 | 289 283 904 | 64 | 943 604 553 | 210 |
 | 200 000 habitants et plus | 669 227 057 | 108 | 200 922 545 | 32 | 870 149 602 | 140 |
-<!-- /tableau -->
 
-Source : DGCL, bureau des concours financiers de l’État.
+- **Source** : DGCL, bureau des concours financiers de l’État.
+<!-- /tableau -->
 
 <!-- p. 568 -->
 <!-- entete-page: — 568 — -->
@@ -13983,30 +14043,31 @@ TAUX DE COMPENSATION PAR L’ÉTAT, SELON LES RÈGLES LÉGALES,
 DES VARIABLES D’AJUSTEMENT MINORÉES
 
 <!-- tableau id=p569-t102 pages=569 -->
-Situation en 2016
+- **Titre** : Situation en 2016
 
 | Allocation compensatrice (AC) minorée › Dotation ou compensation d’exonération | Depuis 2008 › Réduction de base de CFE pour création d’établissement | Depuis 2009 › Exonération de taxe foncière personnes à revenu modeste et logement, social, QPV, ZFU, ZRR | Jusqu’en 2015 puis figée au taux de compensation 2014 › Abattement de 30 % de TFPB dans les ZUS puis QPV | Depuis 2011 › Dotations issues de la réforme de la TP | Depuis 2016 › Exonérations de CFE, CVAE, TFPB pour les commerces dans les QPV |
 | --- | --- | --- | --- | --- | --- |
 | Taux de compensation | 17 % | 22,4 % | 40 % | 28,6 % | 87,8 % |
-<!-- /tableau -->
 
-Source : annexe au projet de loi de finances 2017, Transferts financiers de l’État aux collectivités territoriales.
+- **Source** : annexe au projet de loi de finances 2017, Transferts financiers de l’État aux collectivités territoriales.
+<!-- /tableau -->
 
 Les collectivités, quant à elles, mesurent plutôt le coût total des exonérations de fiscalité locale, non par rapport au montant dû par l’État avant minoration, mais par rapport au montant total des exonérations ouvrant droit à compensation, voire par rapport au montant total des exonérations, obligatoires ou facultatives, donc compensées ou non.
 
 TAUX GLOBAL DE COMPENSATION PAR L’ÉTAT ET RESTE À CHARGE
 
-<!-- tableau id=p569-t383 pages=569 unite="(en millions d’euros)" -->
-POUR LES COLLECTIVITÉS, SITUATION EN 2015
+<!-- tableau id=p569-t383 pages=569 -->
+- **Titre** : POUR LES COLLECTIVITÉS, SITUATION EN 2015
+- **Unité** : (en millions d’euros)
 
 | Montant de l’ensemble des exonérations (A) | Montant des exonérations compensées (B) | Montant des compensations avant minoration (C) | Montant des compensations après minoration (D) | Taux global de compensation (E) |
 | --- | --- | --- | --- | --- |
 | 4 041 | 3 339 | 2 300 | 1 861 | 46 % (D/A) |
 |  |  |  |  | 56 % (D/B) |
 |  |  |  |  | 81 % (D/C) |
-<!-- /tableau -->
 
-Source : direction générale des finances publiques (DGFiP).
+- **Source** : direction générale des finances publiques (DGFiP).
+<!-- /tableau -->
 
 #### III. LES MODIFICATIONS PROPOSÉES
 
@@ -14019,8 +14080,9 @@ Source : direction générale des finances publiques (DGFiP).
 <!-- p. 570 -->
 <!-- entete-page: — 570 — -->
 
-<!-- tableau id=p570-t135 pages=570 unite="(en millions d’euros)" -->
-ÉVOLUTION DU MONTANT DE LA DGF À PÉRIMÈTRE COURANT
+<!-- tableau id=p570-t135 pages=570 -->
+- **Titre** : ÉVOLUTION DU MONTANT DE LA DGF À PÉRIMÈTRE COURANT
+- **Unité** : (en millions d’euros)
 
 | Année | 2013 | 2014 | 2016 | 2017 | 2018 | Évolution 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14029,8 +14091,9 @@ Source : direction générale des finances publiques (DGFiP).
 
 Comme l’an dernier, la fixation des montants affectés aux départements et aux régions (1) est renvoyée en seconde partie de la loi de finances, en l’espèce à l’article 60. La répartition de la DGF entre les différents niveaux de collectivités est stable depuis 2015 :
 
-<!-- tableau id=p570-t282 pages=570 unite="(en milliards d’euros)" -->
-RÉPARTITION DE LA DGF PAR CATÉGORIE DE COLLECTIVITÉS ET GROUPEMENTS
+<!-- tableau id=p570-t282 pages=570 -->
+- **Titre** : RÉPARTITION DE LA DGF PAR CATÉGORIE DE COLLECTIVITÉS ET GROUPEMENTS
+- **Unité** : (en milliards d’euros)
 
 | Loi de finances | Communes | EPCI | Départements | Régions | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -14038,9 +14101,9 @@ RÉPARTITION DE LA DGF PAR CATÉGORIE DE COLLECTIVITÉS ET GROUPEMENTS
 | LFI 2016 | 12,4 | 6,7 | 9,6 | 4,4 | 33,1 |
 | LFI 2017 | 11,7 | 6,4 | 8,5 | 4,0 | 30,8 |
 | LFI 2018 |  | n.c. |  | TVA | 27,1 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances, Observatoire des finances et de la gestion publique locales.
+- **Source** : présent projet de loi de finances, Observatoire des finances et de la gestion publique locales.
+<!-- /tableau -->
 
 En revanche, les niveaux des diverses composantes internes à la dotation ne sont pas fixés en loi de finances. C’est, en effet, au Comité des finances locales (CFL) qu’il appartient de décider – généralement au mois de février – de la répartition annuelle de la DGF. Il peut notamment fixer le montant des dotations de péréquation à un niveau supérieur à celui prévu par la loi de finances.
 
@@ -14070,8 +14133,9 @@ L’article 60 du présent projet de loi de finances, rattaché à la mission RC
 <!-- p. 572 -->
 <!-- entete-page: — 572 — -->
 
-<!-- tableau id=p572-t098 pages=572 unite="(en millions d’euros)" -->
-CLÉ DE PASSAGE DE LA DGF 2017 À LA DGF 2018
+<!-- tableau id=p572-t098 pages=572 -->
+- **Titre** : CLÉ DE PASSAGE DE LA DGF 2017 À LA DGF 2018
+- **Unité** : (en millions d’euros)
 
 | Facteurs d’évolution du montant de la DGF | Impact sur le montant de la DGF | Coût réel pour l’État | Gage |
 | --- | --- | --- | --- |
@@ -14085,9 +14149,9 @@ CLÉ DE PASSAGE DE LA DGF 2017 À LA DGF 2018
 | Minoration de la DGF de trois départements recentralisant des compétences sanitaires | – 1,6 | – 1,6 |  |
 | Abondement du fonds d’aide pour le relogement d’urgence (FARU) | \+ 1 | \+ 1 |  |
 | Montant de la DGF 2018 prévu par le PLF 2018 | 27 050 |  |  |
-<!-- /tableau -->
 
-Source : évaluation préalable du projet d’article.
+- **Source** : évaluation préalable du projet d’article.
+<!-- /tableau -->
 
 #### 3. Les propositions du Rapporteur général pour améliorer la répartition de la DGF
 
@@ -14111,14 +14175,14 @@ La population DGF est définie par l’article L. 2334-2 du code général des c
 ## La prise en compte des unités d’hébergement touristique est aujourd’hui très partielle et ne devrait pas se limiter à celle des résidences secondaires.
 
 <!-- tableau id=p573-t386 pages=573 -->
-NOMBRE D’UNITÉS D’HÉBERGEMENT TOURISTIQUE, PAR CATÉGORIES, 2016/2017
+- **Titre** : NOMBRE D’UNITÉS D’HÉBERGEMENT TOURISTIQUE, PAR CATÉGORIES, 2016/2017
 
 | Résidences secondaires | Chambres d’hôtel | Unités d’hébergement Villages vacances | Unités d’hébergement Résidences de tourisme | Unités d’hébergement Auberges de jeunesse | Total | Part des résidences secondaires dans l’ensemble des hébergements touristiques |
 | --- | --- | --- | --- | --- | --- | --- |
 | 3 286 761 | 659 773 | 65 799 | 166 521 | 8 657 | 4 187 511 | 78 % |
-<!-- /tableau -->
 
-Source : INSEE.
+- **Source** : INSEE.
+<!-- /tableau -->
 
 ## c. Renforcer le soutien au développement des communes nouvelles
 
@@ -14153,8 +14217,9 @@ Au titre des trois premiers trimestres de l’année 2018, ce ratio est calculé
 
 Les alinéas 3 et 4 suppriment du calcul de ce ratio la prise en compte des 450 millions d’euros de crédits du fonds de soutien exceptionnel au développement économique des régions. Le ratio précité est ainsi réduit de 2,78 % à 2,50 %.
 
-<!-- tableau id=p574-t515 pages=574 unite="(en millions d’euros)" -->
-CALCUL DU RATIO (DROIT EXISTANT)
+<!-- tableau id=p574-t515 pages=574 -->
+- **Titre** : CALCUL DU RATIO (DROIT EXISTANT)
+- **Unité** : (en millions d’euros)
 
 |  | Composantes | Montant |
 | --- | --- | --- |
@@ -14164,15 +14229,16 @@ CALCUL DU RATIO (DROIT EXISTANT)
 | › | Total | 4 474 |
 | › Dénominateur | Recettes nettes de TVA 2017 (prév.) | 160 800 |
 | Ratio |  | 2,78 % |
-<!-- /tableau -->
 
-Source : article 149 de la loi de finances pour 2017.
+- **Source** : article 149 de la loi de finances pour 2017.
+<!-- /tableau -->
 
 <!-- p. 575 -->
 <!-- entete-page: — 575 — -->
 
-<!-- tableau id=p575-t098 pages=575 unite="(en millions d’euros)" -->
-CALCUL DU RATIO (DROIT PROPOSÉ)
+<!-- tableau id=p575-t098 pages=575 -->
+- **Titre** : CALCUL DU RATIO (DROIT PROPOSÉ)
+- **Unité** : (en millions d’euros)
 
 |  | Composantes | Montant |
 | --- | --- | --- |
@@ -14182,9 +14248,9 @@ CALCUL DU RATIO (DROIT PROPOSÉ)
 | › | Total | 4 024 |
 | › Dénominateur | Recettes nettes de TVA 2017 (prév.) | 160 800 |
 | Ratio |  | 2,50 % |
-<!-- /tableau -->
 
-Source : présent article.
+- **Source** : présent article.
+<!-- /tableau -->
 
 ## La modification proposée correspond à la confirmation du caractère exceptionnel du fonds de 450 millions d’euros et à une baisse des fractions de TVA à transférer les années suivantes, par rapport à l’état du droit.
 
@@ -14205,8 +14271,9 @@ L’article 149 de la loi de finances pour 2017 prévoit enfin une clause planch
 
 Outre le besoin de financement de la DGF précité, les variables d’ajustement devront gager, en 2018, la hausse de certains concours financiers de l’État aux collectivités. Il s’agit principalement de la hausse des crédits de paiement de la mission RCT (dotations d’investissement et augmentation de 50 millions d’euros du fonds exceptionnel destiné aux régions, par rapport à la première tranche de crédits de paiement).
 
-<!-- tableau id=p576-t229 pages=576 unite="(en millions d’euros)" -->
-BESOIN DE FINANCEMENT COUVERT PAR LA MINORATION DES VARIABLES D’AJUSTEMENT
+<!-- tableau id=p576-t229 pages=576 -->
+- **Titre** : BESOIN DE FINANCEMENT COUVERT PAR LA MINORATION DES VARIABLES D’AJUSTEMENT
+- **Unité** : (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -14214,9 +14281,9 @@ BESOIN DE FINANCEMENT COUVERT PAR LA MINORATION DES VARIABLES D’AJUSTEMENT
 | Moitié de la hausse de la péréquation verticale au sein de la DGF | 95 |
 | Évolution spontanée des compensations d’exonération ; pour l’essentiel : prorogation et élargissement de l’exonération de taxe d’habitation pour les personnes à revenus modestes (compensation en 2018 de l’exonération en 2017) | – 35 |
 | Total | 323 |
-<!-- /tableau -->
 
-Source : évaluation préalable du projet d’article.
+- **Source** : évaluation préalable du projet d’article.
+<!-- /tableau -->
 
 S’agissant des évolutions de la mission RCT, elles résultent pour 72,3 millions d’euros de la hausse des crédits de paiement de la dotation d’équipement des territoires ruraux (DETR), pour 127,5 millions d’euros de la hausse des crédits de la dotation de soutien à l’investissement local (DSIL) et pour 13 millions d’euros de la dotation politique de la ville (DPV).
 
@@ -14257,8 +14324,9 @@ Compte tenu des plafonds fixés à compter de 2019, la hausse des crédits de pa
 
 <!-- p. 578 -->
 
-<!-- tableau id=p578-t099 pages=578 unite="(en millions d’euros)" -->
-MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
+<!-- tableau id=p578-t099 pages=578 -->
+- **Titre** : MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
+- **Unité** : (en millions d’euros)
 
 | Compensation | Compensation › Taxe foncière sur les propriétés bâties (TFPB) › Exonération de longue durée relative aux constructions | Alinéa 2018 III de l’article 16 › A à E › A (§ 6 et 7) | Alinéa prévoyant le taux de minoration 2018 › A (§ 7) | Minorée depuis | Montant de la compensation d’exonération › 2007 | Montant de la compensation d’exonération › 2012 | Montant de la compensation d’exonération › 2013 | Montant de la compensation d’exonération › 2014 | Montant de la compensation d’exonération › 2015 | Montant de la compensation d’exonération › 2016 | Montant de la compensation d’exonération › 2017 | Montant de la compensation d’exonération › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14331,9 +14399,9 @@ MONTANT DES COMPENSATIONS D’EXONÉRATION DE FDL SOUMISES À MINORATION
 | Compensation | Alinéa 2018 III de l’article 16 | Alinéa prévoyant le taux de minoration 2018 | Minorée depuis | Montant de la compensation d’exonération › 2007 | Montant de la compensation d’exonération › 2012 | Montant de la compensation d’exonération › 2013 | Montant de la compensation d’exonération › 2014 | Montant de la compensation d’exonération › 2015 | Montant de la compensation d’exonération › 2016 | Montant de la compensation d’exonération › 2017 | Montant de la compensation d’exonération › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DCRTP des communes et des EPCI | P (§ 44 à 48) | X (§ 55) | 2018 |  | 1 175 | 1 175 | 1 175 | 1 175 | 1 175 | 1 175 | 976 |
-<!-- /tableau -->
 
-Source : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
+- **Source** : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
+<!-- /tableau -->
 
 - 582
 
@@ -14344,8 +14412,9 @@ Source : annexe au présent projet de loi de finances, Transferts financiers de 
 
 ## Le montant total voté des variables minorées atteignait 1 053 millions d’euros en 2013 et a atteint un plancher de 455 millions d’euros en 2016.
 
-<!-- tableau id=p583-t165 pages=583 unite="(en millions d’euros)" -->
-ÉVOLUTION DE L’ASSIETTE DES VARIABLES D’AJUSTEMENT
+<!-- tableau id=p583-t165 pages=583 -->
+- **Titre** : ÉVOLUTION DE L’ASSIETTE DES VARIABLES D’AJUSTEMENT
+- **Unité** : (en millions d’euros)
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14361,22 +14430,24 @@ Le P du III (alinéas 44 à 48) du présent article prévoit l’application de 
 
 ## Moins de 1 850 communes perçoivent de la DCRTP, pour un montant total de 256 millions d’euros. Parmi elles, plus de 200 perçoivent de la DSU.
 
-<!-- tableau id=p583-t452 pages=583 unite="(en euros)" -->
-RÉPARTITION DE LA DCRTP DES COMMUNES ET DES EPCI EN 2016
+<!-- tableau id=p583-t452 pages=583 -->
+- **Titre** : RÉPARTITION DE LA DCRTP DES COMMUNES ET DES EPCI EN 2016
+- **Unité** : (en euros)
 
 | Collectivité | Nombre de bénéficiaires | Montant moyen | Montant médian | Montant maximal | Montant minimal | Montant total de DCRTP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Communes | 1 849 | 138 716 | 46 480 | 10 629 322 | 17 238 | 256 486 174 |
 | EPCI | 536 | 1 669 289 | 203 278 | 139 240 252 | 1 177 | 894 737 661 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 <!-- p. 584 -->
 <!-- entete-page: — 584 — -->
 
-<!-- tableau id=p584-t098 pages=584 unite="(en euros)" -->
-COMMUNES PERCEVANT PLUS D’UN MILLION D’EUROS DE DCRTP EN 2017
+<!-- tableau id=p584-t098 pages=584 -->
+- **Titre** : COMMUNES PERCEVANT PLUS D’UN MILLION D’EUROS DE DCRTP EN 2017
+- **Unité** : (en euros)
 
 | Département | Commune | Montant |
 | --- | --- | --- |
@@ -14416,9 +14487,9 @@ COMMUNES PERCEVANT PLUS D’UN MILLION D’EUROS DE DCRTP EN 2017
 | 04 | Sisteron | 1 087 003 |
 | 33 | Biganos | 1 084 260 |
 | 92 | Villeneuve-la-Garenne | 1 068 431 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 ## Mesuré en euros par habitant (population INSEE), l’impact est naturellement différent et fait apparaître un impact relativement plus important hors Île-de-France, comme l’illustre le tableau suivant.
 
@@ -14427,8 +14498,9 @@ Source : DGFiP.
 
 LISTE DES DIX COMMUNES DONT LE MONTANT DE DCRTP
 
-<!-- tableau id=p585-t106 pages=585 unite="(en euros)" -->
-PAR HABITANT EST LE PLUS ÉLEVÉ
+<!-- tableau id=p585-t106 pages=585 -->
+- **Titre** : PAR HABITANT EST LE PLUS ÉLEVÉ
+- **Unité** : (en euros)
 
 | Département | Commune | Montant par habitant |
 | --- | --- | --- |
@@ -14444,9 +14516,9 @@ PAR HABITANT EST LE PLUS ÉLEVÉ
 | 73 | Valmeinier | 421,3 |
 | 81 | Arfons | 418,9 |
 | 11 | Roquetaillade | 402,2 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 DCRTP 2017 DES COMMUNES, EN EUROS
 
@@ -14465,8 +14537,9 @@ Globalement, ce taux est calculé de telle sorte que le montant total à verser 
 
 ## Le taux de minoration des compensations d’exonération de fiscalité directe locale est quant à lui gelé, compte tenu de leur faible montant.
 
-<!-- tableau id=p586-t277 pages=586 unite="(en euros)" -->
-MINORATION DES VARIABLES D’AJUSTEMENT PROPOSÉE PAR LE PRÉSENT ARTICLE
+<!-- tableau id=p586-t277 pages=586 -->
+- **Titre** : MINORATION DES VARIABLES D’AJUSTEMENT PROPOSÉE PAR LE PRÉSENT ARTICLE
+- **Unité** : (en euros)
 
 | Catégories de variables | + | LFI 2017 | PLF 2018 | Variation | Variation |
 | --- | --- | --- | --- | --- | --- |
@@ -14481,9 +14554,9 @@ MINORATION DES VARIABLES D’AJUSTEMENT PROPOSÉE PAR LE PRÉSENT ARTICLE
 | Total variables minorées |  | 4 132 913 367 | 3 753 482 983 | – 379 430 384 | – 9,2 % |
 | Total variables non minorées |  | 1 996 666 485 | 2 018 571 599 | 21 905 114 | 1,1 % |
 | Total général |  | 6 129 579 852 | 5 772 054 582 | – 357 525 270 | – 5,8 % |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 #### IV. L’IMPACT ÉCONOMIQUE ET BUDGÉTAIRE
 
@@ -14502,8 +14575,9 @@ B.  LA PART DES COMPENSATIONS DANS LES RECETTES DE FONCTIONNEMENT DES COLLECTIVI
 
 IMPACT DE LA MINORATION DES VARIABLES D’AJUSTEMENT DANS LES RECETTES
 
-<!-- tableau id=p587-t287 pages=587 unite="(en millions d’euros)" -->
-RÉELLES DE FONCTIONNEMENT DES COLLECTIVITÉS TERRITORIALES
+<!-- tableau id=p587-t287 pages=587 -->
+- **Titre** : RÉELLES DE FONCTIONNEMENT DES COLLECTIVITÉS TERRITORIALES
+- **Unité** : (en millions d’euros)
 
 | Recettes | LFI 2017 | PLF 2018 | Écart | Pourcentage des RRF 2016 |
 | --- | --- | --- | --- | --- |
@@ -14515,9 +14589,9 @@ RÉELLES DE FONCTIONNEMENT DES COLLECTIVITÉS TERRITORIALES
 | Dotations des départements | 1 743 | 1 739 | – 4 | – 0,01 % |
 | Dotations des régions | 718 | 672 | – 45 | – 0,19 % |
 | Total | 6 130 | 5 772 | – 358 | – 0,18 % |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 ## L’écart de 358 millions d’euros, alors que le besoin de financement décrit est de 323 millions d’euros s’explique par l’évolution du montant de compensation de l’exonération de TH pour les personnes aux revenus modestes.
 
@@ -14530,8 +14604,9 @@ Toutefois, à la différence de la CRFP, qui minorait dans les mêmes proportion
 
 ÉVOLUTION DES VARIABLES D’AJUSTEMENT
 
-<!-- tableau id=p588-t107 pages=588 unite="(en millions d’euros)" -->
-PRÉVUE PAR LA LFI 2017 ET LE PLF 2018
+<!-- tableau id=p588-t107 pages=588 -->
+- **Titre** : PRÉVUE PAR LA LFI 2017 ET LE PLF 2018
+- **Unité** : (en millions d’euros)
 
 | Collectivités | Dotations et compensations | Taux d’évolution par rapport à la LFI 2016 › LFI 2017 | Montant › LFI 2016 | Montant › LFI 2017 | Montant › PLF 2018 | § PLF › PLF 2018 | Évolution par rapport à la LFI 2017 › PLF 2018 | Taux d’évolution par rapport à la LFI 2017 › PLF 2018 | Impact cumulé 2017 et 2018 › LFI 2017 et PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14823,8 +14898,9 @@ Denis et autres [Concours de l’État au financement par les départements du R
 
 ## Le produit de certains impôts est transféré partiellement par l’État aux collectivités territoriales. Au total, les collectivités territoriales perçoivent environ 35,6 milliards d’euros de fiscalité transférée.
 
-<!-- tableau id=p602-t211 pages=602 unite="(en millions d’euros)" -->
-FISCALITÉ TRANSFÉRÉE PAR L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES
+<!-- tableau id=p602-t211 pages=602 -->
+- **Titre** : FISCALITÉ TRANSFÉRÉE PAR L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES
+- **Unité** : (en millions d’euros)
 
 | Année | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -14835,9 +14911,9 @@ FISCALITÉ TRANSFÉRÉE PAR L’ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 | Taxe sur les surfaces commerciales (TASCOM) | 748 | 771 | 772 |
 | Frais de gestion | 3 982 | 4 173 | 4 185 |
 | Total | 33 941 | 34 282 | 35 606 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 L’essentiel du transfert de cette fiscalité est justifié par la compensation de transferts de compétences, soit environ 28 milliards d’euros sur 35,6 milliards d’euros. Environ 7 milliards d’euros ont été transférés en compensation de diminutions de ressources résultant de la réforme de la taxe professionnelle.
 
@@ -14851,7 +14927,7 @@ L’essentiel du transfert de cette fiscalité est justifié par la compensation
 <!-- entete-page: — 603 — -->
 
 <!-- tableau id=p603-t088 pages=603 -->
-AFFECTATION DE LA TICPE 2016-2018
+- **Titre** : AFFECTATION DE LA TICPE 2016-2018
 
 | Année | 2016 exécution | 2017 Prévision d’exécution | 2018 Prévision |
 | --- | --- | --- | --- |
@@ -14864,9 +14940,9 @@ AFFECTATION DE LA TICPE 2016-2018
 | Sous-total collectivités territoriales | 11 695 | 12 255 | 12 228 |
 | Agence de financement des infrastructures des transports de France (AFITF) | 766 | 735 | 1 076 |
 | Total | 28 339 | 30 286 | 33 811 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### 3. Les fondements juridiques sur lesquels reposent les transferts de TICPE
 
@@ -14876,8 +14952,9 @@ Les modalités de calculs de la quote-part de TICPE revenant aux collectivités 
 
 LES DIFFÉRENTES FRACTIONS DE TICPE TRANSFÉRÉES AUX COLLECTIVITÉS
 
-<!-- tableau id=p603-t390 pages=603 unite="(en millions d’euros)" -->
-TERRITORIALES EN 2017 ET 2018
+<!-- tableau id=p603-t390 pages=603 -->
+- **Titre** : TERRITORIALES EN 2017 ET 2018
+- **Unité** : (en millions d’euros)
 
 | Fondement juridique du transfert | Fraction de TICPE transférée | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -14892,9 +14969,9 @@ TERRITORIALES EN 2017 ET 2018
 | Article 59 de la loi n° 2003-1311 de finances pour 2004 | RMI (loi du 18 décembre 2003) |  |  |
 | Article 40 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 | Réforme de la formation professionnelle | 305 | 309 |
 | Total |  | 10 872 | 10 826 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 <!-- p. 604 -->
 <!-- entete-page: — 604 — -->
@@ -14908,7 +14985,7 @@ Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 L’article 39 de la loi de finances pour 2012 (2) fixe les modalités de compensation des transferts de compétence résultant de la départementalisation de Mayotte. Il a été modifié à plusieurs reprises pour tenir compte des transferts de compétence intervenus au fur et à mesure de la mise en œuvre du processus de départementalisation de Mayotte.
 
 <!-- tableau id=p604-t270 pages=604 -->
-ÉVOLUTION DU CONTENU DE L’ARTICLE 39 DE LA LOI DE FINANCES POUR 2012
+- **Titre** : ÉVOLUTION DU CONTENU DE L’ARTICLE 39 DE LA LOI DE FINANCES POUR 2012
 
 | Texte | Compétences compensées |
 | --- | --- |
@@ -14917,9 +14994,9 @@ L’article 39 de la loi de finances pour 2012 (2) fixe les modalités de compen
 | › Article 28 de la loi de finances pour 2014 | – Financement de la formation des assistants maternels – Aide sociale obligatoire à destination des personnes âgées et handicapée |
 | › Article 38 de la loi de finances pour 2016 | Protection juridique des majeurs (financement de la dotation globale par le département) |
 | › Article 1er de la loi de finances rectificative pour 2016 | Service de l’aide sociale à l’enfance |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Initialement, l’article 39 de la loi de finances pour 2012 prévoyait une fourchette de la fraction de tarif de TICPE revenant au Département de Mayotte. Cette fraction était ensuite fixée par arrêté des ministres de l’intérieur et du budget. Ces modalités de compensation particulières étaient justifiées par l’absence d’application du revenu de solidarité activité (RSA) sur ce territoire avant le 1er janvier 2012, ce qui rendait difficile l’évaluation a priori du droit à compensation dont bénéficierait le département.
 
@@ -14931,14 +15008,14 @@ Initialement, l’article 39 de la loi de finances pour 2012 prévoyait une four
 <!-- entete-page: — 605 — -->
 
 <!-- tableau id=p605-t087 pages=605 -->
-FRACTION DE TARIF DE TICPE « MAYOTTE (DÉPARTEMENTALISATION) »
+- **Titre** : FRACTION DE TARIF DE TICPE « MAYOTTE (DÉPARTEMENTALISATION) »
 
 | Catégorie de carburant | Supercarburants sans plomb | Gazole présentant un point éclair inférieur à 120° C |
 | --- | --- | --- |
 | Tarif par hectolitre | 0,068 euro | 0,048 euro |
-<!-- /tableau -->
 
-Source : article 39 de la loi de finances pour 2012 modifié par l’article 38 de la loi de finances pour 2016.
+- **Source** : article 39 de la loi de finances pour 2012 modifié par l’article 38 de la loi de finances pour 2016.
+<!-- /tableau -->
 
 ## La fraction de TICPE « Mayotte (départementalisation) » attribuée au Département de Mayotte est évaluée à 17 millions d’euros pour 2017.
 
@@ -14970,14 +15047,14 @@ Enfin, l’article mentionne la fraction du tarif de TICPE attribuée aux régio
 L’article 34 de la loi de finances pour 2016 a modifié l’article 29 de la loi de finances pour 2015 pour actualiser à 150 543 000 euros le montant de la part de la TICPE dans la ressource régionale pour l’apprentissage. Il a également actualisé la fraction de tarif correspondante.
 
 <!-- tableau id=p606-t327 pages=606 -->
-FRACTION DE TARIF DE TICPE « RÉFORME DU FINANCEMENT DE L’APPRENTISSAGE »
+- **Titre** : FRACTION DE TARIF DE TICPE « RÉFORME DU FINANCEMENT DE L’APPRENTISSAGE »
 
 | Catégorie de carburant | Supercarburants sans plomb | Gazole présentant un point éclair inférieur à 120° C |
 | --- | --- | --- |
 | Tarif par hectolitre | 0,40 euro | 0,28 euro |
-<!-- /tableau -->
 
-Source : article 29 de la loi de finances pour 2015 modifié par l’article 34 de la loi de finances pour 2016.
+- **Source** : article 29 de la loi de finances pour 2015 modifié par l’article 34 de la loi de finances pour 2016.
+<!-- /tableau -->
 
 ## c. TICPE « MAPTAM ET NOTRe » : I de l’article 38 de la loi de finances pour 2016
 
@@ -14995,14 +15072,14 @@ La fraction de TICPE transférée est calculée à partir des quantités de carb
 Ce produit est défini, d’une part, par l’article 91 de la loi MAPTAM comme la moyenne des dépenses actualisées constatées sur une période maximale de trois ans précédant le transfert de compétences et, d’autre part, par l’article 133 de la loi NOTRe comme la moyenne des dépenses actualisées, hors taxes et hors fonds de concours, constatées sur une période d’au moins cinq ans précédant le transfert de compétences.
 
 <!-- tableau id=p607-t205 pages=607 -->
-FRACTION DE TARIF DE TICPE « MAPTAM ET NOTRE »
+- **Titre** : FRACTION DE TARIF DE TICPE « MAPTAM ET NOTRE »
 
 | Catégorie de carburant | Supercarburants sans plomb | Gazole présentant un point éclair inférieur à 120° C |
 | --- | --- | --- |
 | Tarif par hectolitre | 0,123 euro | 0,092 euro |
-<!-- /tableau -->
 
-Source : article 29 de la loi de finances pour 2015 modifié par l’article 34 de la loi de finances pour 2016.
+- **Source** : article 29 de la loi de finances pour 2015 modifié par l’article 34 de la loi de finances pour 2016.
+<!-- /tableau -->
 
 La répartition du produit de la taxe entre les collectivités concernées s’effectue ensuite en appliquant à ces fractions de tarif un pourcentage : il correspond, pour chaque collectivité, à son droit à compensation rapporté à celui de l’ensemble des collectivités.
 
@@ -15040,15 +15117,15 @@ L’article 120 de la loi du 8 août 2016 relative au travail (2) prévoit l’a
 ## En conséquence des deux compensations prévues à compter de 2018, le I du présent article actualise la fraction du tarif de TICPE revenant au Département de Mayotte.
 
 <!-- tableau id=p608-t500 pages=608 -->
-FRACTION DE TARIF DE TICPE « MAYOTTE (DÉPARTEMENTALISATION) »
+- **Titre** : FRACTION DE TARIF DE TICPE « MAYOTTE (DÉPARTEMENTALISATION) »
 
 | Catégorie de carburant | Tarif par hectolitre « supercarburants sans plomb » | Tarif par hectolitre « gazole présentant un point éclair inférieur à 120° C » |
 | --- | --- | --- |
 | État du droit | 0,068 euro | 0,048 euro |
 | › Droit proposé | 0,109 euro | 0,077 euro |
-<!-- /tableau -->
 
-Source : présent article.
+- **Source** : présent article.
+<!-- /tableau -->
 
 (1) Article 2 de l’ordonnance n° 2008-859 relative à l’extension et à l’adaptation outre-mer de diverses mesures bénéficiant aux personnes handicapés et en matière d’action sociale et médico-sociale. (2) Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels.
 
@@ -15066,27 +15143,27 @@ Il modifie l’article 29 de la loi de finances pour 2015 en portant le montant 
 PRODUIT DE LA FRACTION DE TICPE « RÉFORME DU FINANCEMENT
 
 <!-- tableau id=p609-t302 pages=609 -->
-DE L’APPRENTISSAGE »
+- **Titre** : DE L’APPRENTISSAGE »
 
 | État du droit › Droit proposé | 150 543 000 euros › 154 306 110 euros |
 | --- | --- |
 | Variation en pourcentage entre l’état du droit et le droit proposé | \+ 2,4 % |
-<!-- /tableau -->
 
-Source : présent article.
+- **Source** : présent article.
+<!-- /tableau -->
 
 ## Le II du présent article ajuste en conséquence la fraction de tarif de TICPE attribuée à ce titre aux régions, à la collectivité territoriale de Corse et au Département de Mayotte.
 
 <!-- tableau id=p609-t414 pages=609 -->
-FRACTION DE TARIF DE TICPE « RÉFORME DU FINANCEMENT DE L’APPRENTISSAGE »
+- **Titre** : FRACTION DE TARIF DE TICPE « RÉFORME DU FINANCEMENT DE L’APPRENTISSAGE »
 
 | Catégorie de carburant | Tarif par hectolitre « supercarburants sans plomb » | Tarif par hectolitre « gazole présentant un point éclair inférieur à 120° C » |
 | --- | --- | --- |
 | État du droit | 0,40 euro | 0,28 euro |
 | › Droit proposé | 0,41 euro | 0,29 euro |
-<!-- /tableau -->
 
-Source : présent article.
+- **Source** : présent article.
+<!-- /tableau -->
 
 #### C. LES AJUSTEMENTS RELATIFS À LA TICPE « MAPTAM ET NOTRE »
 
@@ -15104,22 +15181,22 @@ Il actualise les modalités de calcul de la part du produit de TICPE transféré
 ## Le III du présent article ajuste en conséquence la fraction de tarif de TICPE attribuée à ce titre aux régions, à la collectivité territoriale de Corse, au Département de Mayotte et à certaines collectivités d’outre-mer.
 
 <!-- tableau id=p610-t226 pages=610 -->
-FRACTION DE TARIF DE TICPE « MAPTAM ET NOTRE »
+- **Titre** : FRACTION DE TARIF DE TICPE « MAPTAM ET NOTRE »
 
 | Catégorie de carburant | Tarif par hectolitre « supercarburants sans plomb » | Tarif par hectolitre « gazole présentant un point éclair inférieur à 120° C » |
 | --- | --- | --- |
 | État du droit | 0,123 euro | 0,092 euro |
 | › Droit proposé | 0,124 euro | 0,092 euro |
-<!-- /tableau -->
 
-Source : présent article.
+- **Source** : présent article.
+<!-- /tableau -->
 
 ## De même, il ajuste le tableau de répartition de cette quote-part de TICPE entre les différentes régions, la collectivité territoriale de Corse, le Département de Mayotte et les collectivités d’outre-mer concernées.
 
 TABLEAU DE RÉPARTITION DE LA FRACTION DE TICPE
 
 <!-- tableau id=p610-t365 pages=610 -->
-« MAPTAM ET NOTRE »
+- **Titre** : « MAPTAM ET NOTRE »
 
 | Régions | Pourcentage |
 | --- | --- |
@@ -15154,9 +15231,9 @@ TABLEAU DE RÉPARTITION DE LA FRACTION DE TICPE
 | Saint-Martin | 0,109 |
 | Saint-Barthélemy | 0,007 |
 | Saint-Pierre-et-Miquelon | 0,003 |
-<!-- /tableau -->
 
-Source : présent article.
+- **Source** : présent article.
+<!-- /tableau -->
 
 ## * * *
 
@@ -15187,20 +15264,22 @@ La commission a adopté cet article sans modification.
 
 ## Les prélèvements sur recettes de l’État (PSR) représentent près de la moitié de l’ensemble des transferts financiers de l’État et la quasi-totalité des concours financiers de l’État aux collectivités et à leurs groupements.
 
-<!-- tableau id=p612-t206 pages=612 unite="(en milliards d’euros)" -->
-ÉVOLUTION DU MONTANT DES PSR
+<!-- tableau id=p612-t206 pages=612 -->
+- **Titre** : ÉVOLUTION DU MONTANT DES PSR
+- **Unité** : (en milliards d’euros)
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Évolution 2012/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant | 55,58 | 55,69 | 54,17 | 50,73 | 47,30 | 44,37 | 40,33 | – 27,4 % |
-<!-- /tableau -->
 
-Source : lois de finances initiales et présent projet de loi de finances.
+- **Source** : lois de finances initiales et présent projet de loi de finances.
+<!-- /tableau -->
 
 PART DES PSR DANS L’ENSEMBLE DES TRANSFERTS FINANCIERS DE L’ÉTAT
 
-<!-- tableau id=p612-t304 pages=612 unite="(en milliards d’euros)" -->
-AUX COLLECTIVITÉS TERRITORIALES
+<!-- tableau id=p612-t304 pages=612 -->
+- **Titre** : AUX COLLECTIVITÉS TERRITORIALES
+- **Unité** : (en milliards d’euros)
 
 | Nature des transferts | LFI 2017 | PLF 2018 | Évolution 2017/2018 |
 | --- | --- | --- | --- |
@@ -15210,9 +15289,9 @@ AUX COLLECTIVITÉS TERRITORIALES
 | Fiscalité transférée | 33,42 | 34,80 | \+ 4,13 % |
 | Financement de la formation professionnelle et de l’apprentissage | 3,02 | 3,09 | \+ 2,32 % |
 | Total | 100,24 | 104,80 | \+ 4,55 % |
-<!-- /tableau -->
 
-Source : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
+- **Source** : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
+<!-- /tableau -->
 
 Ces montants se comprennent à la lecture de l’article 13 du projet de loi de programmation des finances publiques pour les années 2018 à 2022, qui fixe un plafond, exprimé en milliards d’euros courants, pour l’ensemble des concours financiers de l’État aux collectivités territoriales. Cet ensemble comprend :
 
@@ -15227,15 +15306,16 @@ Ces montants se comprennent à la lecture de l’article 13 du projet de loi de 
 
 PLAFOND PROPOSÉ POUR LES CONCOURS FINANCIERS DE L’ÉTAT
 
-<!-- tableau id=p613-t113 pages=613 unite="(en milliards d’euros courants)" -->
-AUX COLLECTIVITÉS TERRITORIALES
+<!-- tableau id=p613-t113 pages=613 -->
+- **Titre** : AUX COLLECTIVITÉS TERRITORIALES
+- **Unité** : (en milliards d’euros courants)
 
 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
 | 48,11 | 48,09 | 48,43 | 48,49 | 48,49 |
-<!-- /tableau -->
 
-Source : projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+- **Source** : projet de loi de programmation des finances publiques pour les années 2018 à 2022.
+<!-- /tableau -->
 
 Ainsi, la baisse du total des prélèvements sur recettes s’explique par la suppression de la DGF des régions. Le montant des concours financiers de l’État aux collectivités est quasiment stable, puisque la fraction de TVA transférée aux régions est considérée, non pas comme de la fiscalité transférée pour le financement de compétences transférées, dans le cadre de la décentralisation, mais comme un concours financier.
 
@@ -15268,8 +15348,9 @@ Conformément à l’article 34 de la LOLF, la première partie de la loi de fin
 
 ## C’est l’objet du présent article.
 
-<!-- tableau id=p614-t383 pages=614 unite="(en milliers d’euros)" -->
-ÉVOLUTION DU MONTANT DES PSR
+<!-- tableau id=p614-t383 pages=614 -->
+- **Titre** : ÉVOLUTION DU MONTANT DES PSR
+- **Unité** : (en milliers d’euros)
 
 | Prélèvement sur recettes | Montant LFI 2017 | Montant PLF 2018 | Évolution 2017/2018 |
 | --- | --- | --- | --- |
@@ -15304,9 +15385,9 @@ Conformément à l’article 34 de la LOLF, la première partie de la loi de fin
 | Compensation des pertes de recettes liées au relèvement du seuil d’assujettissement des entreprises au versement transport | 81 500 | 82 000 | 0,6 % |
 | PSR au profit de la collectivité territoriale de Guyane | – | 18 000 | – |
 | Total | 44 374 340 | 40 326 598 | – 9,1 % |
-<!-- /tableau -->
 
-Source : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
+- **Source** : annexe au présent projet de loi de finances, Transferts financiers de l’État aux collectivités territoriales.
+<!-- /tableau -->
 
 #### B. ARTICULATION AVEC LES AUTRES DISPOSITIONS DU PRÉSENT PROJET DE LOI
 
@@ -15318,7 +15399,7 @@ Le montant de la DGF et celui des variables d’ajustement, ainsi que le calcul 
 AUTRES ARTICLES DU PRÉSENT PLF RELATIFS AUX PSR AU PROFIT
 
 <!-- tableau id=p616-t096 pages=616 -->
-DES COLLECTIVITÉS TERRITORIALES
+- **Titre** : DES COLLECTIVITÉS TERRITORIALES
 
 | Prélèvement sur recettes | Article du PLF | Partie du PLF | Objet de l’article |
 | --- | --- | --- | --- |
@@ -15353,17 +15434,18 @@ Les dotations de compensation d’exonération de fiscalité directe locale, ou 
 
 La prévision d’exécution du FCTVA s’élève à 5,6 milliards d’euros en 2018 au lieu de 5,5 milliards d’euros selon l’évaluation prévue pour 2017 par la loi de finances pour 2017 précitée. Cette hausse traduit les évolutions de l’investissement local. Elle n’est pas gagée par la minoration des variables d’ajustement.
 
-<!-- tableau id=p617-t190 pages=617 unite="(en milliards d’euros)" -->
-ÉVOLUTION DES MONTANTS DU FCTVA (INVESTISSEMENT)
+<!-- tableau id=p617-t190 pages=617 -->
+- **Titre** : ÉVOLUTION DES MONTANTS DU FCTVA (INVESTISSEMENT)
+- **Unité** : (en milliards d’euros)
 
 | Année | Communes | EPCI | Départements | Régions | Total |
 | --- | --- | --- | --- | --- | --- |
 | 2016 | 2,50 | 0,75 | 0,88 | 0,52 | 4,65 |
 | 2017 | 4,18 |  | 0,80 | 0,54 | 5,52 |
 | 2018 |  |  | nc |  | 5,61 |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 L’Inspection générale des finances (IGF) et l’Inspection générale de l’administration (IGA) ont formulé en 2016, dans le cadre d’une revue de dépenses, des propositions pour simplifier et harmoniser les règles de gestion du FCTVA et améliorer la sécurité juridique et comptable de son exécution. À la suite, une mission a été confiée en 2017 à Mme Nathalie Marthien pour préciser les conditions de mise en œuvre du scénario privilégié par l’IGF et l’IGA.
 
@@ -15475,8 +15557,9 @@ En 2013, le Conseil des prélèvements obligatoires faisait le constat d’un «
 
 Le produit des impositions affectées à des personnes morales autres que l’État représente ainsi 254 milliards d’euros en 2018, dont la majorité bénéficie aux régimes de la sécurité sociale (201 milliards d’euros) et aux collectivités territoriales (53 milliards d’euros).
 
-<!-- tableau id=p621-t366 pages=621 unite="(en millions d’euros)" -->
-MONTANT DES TAXES AFFECTÉES AUX SECTEURS SOCIAUX ET LOCAUX
+<!-- tableau id=p621-t366 pages=621 -->
+- **Titre** : MONTANT DES TAXES AFFECTÉES AUX SECTEURS SOCIAUX ET LOCAUX
+- **Unité** : (en millions d’euros)
 
 | Description | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 | Exécution 2016 | Prévision 2017 | Prévision 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15507,16 +15590,17 @@ MONTANT DES TAXES AFFECTÉES AUX SECTEURS SOCIAUX ET LOCAUX
 | Logement et construction | 316 | 204 | – | – | – | – |  |
 | Transports | 6 851 | 7 027 | 7 401 | 7 474 | 183 | 213 | 213 |
 | Total | 213 574 | 212 449 | 212 443 | 227 506 | 224 516 | 227 813 | 253 589 |
-<!-- /tableau -->
 
-Source : Gouvernement.
+- **Source** : Gouvernement.
+<!-- /tableau -->
 
 ## L’augmentation sensible du niveau de taxes affectées au secteur social résulte du relèvement de taux de la CSG au 1er janvier 2018, qui représente un gain de recettes de 22,5 milliards d’euros (1).
 
 Les ressources affectées ne relevant ni de la sécurité sociale ni des collectivités territoriales représentent 24 milliards d’euros en 2017, soit 8,6 % du montant total des taxes affectées, dont 12 milliards d’euros aux organismes d’administration centrale.
 
-<!-- tableau id=p622-t322 pages=622 unite="(en millions d’euros)" -->
-MONTANT DES TAXES AFFECTÉES, EN DEHORS DES SECTEURS SOCIAUX ET LOCAUX
+<!-- tableau id=p622-t322 pages=622 -->
+- **Titre** : MONTANT DES TAXES AFFECTÉES, EN DEHORS DES SECTEURS SOCIAUX ET LOCAUX
+- **Unité** : (en millions d’euros)
 
 | Description | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 | Exécution 2016 | Prévision 2017 | Prévision 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15542,9 +15626,9 @@ MONTANT DES TAXES AFFECTÉES, EN DEHORS DES SECTEURS SOCIAUX ET LOCAUX
 | Logement et construction | – | – | – | 133 | 133 | 116 | 116 |
 | Divers | 58 | 51 | 45 | 46 | 187 | 219 | 139 |
 | Total | 30 459 | 35 287 | 38 105 | 34 667 | 24 943 | 26 186 | 23 850 |
-<!-- /tableau -->
 
-Source : Gouvernement.
+- **Source** : Gouvernement.
+<!-- /tableau -->
 
 #### 3. L’encadrement progressif de la fiscalité affectée
 
@@ -15588,7 +15672,7 @@ Source : Gouvernement.
 Néanmoins, le périmètre du plafonnement des taxes affectées s’est sensiblement élargi depuis sa mise en place en 2012. Le mécanisme du plafonnement recouvrait quarante-cinq taxes ou recettes affectées en 2012, pour un produit global des taxes soumises au plafonnement de 3 milliards d’euros. En 2018, le plafonnement devrait recouvrir 87 taxes ou recettes affectées, représentant un produit global de 9 milliards d’euros.
 
 <!-- tableau id=p624-t416 pages=624 -->
-ÉVOLUTION DU NOMBRE ET DU MONTANT DES TAXES AFFECTÉES PLAFONNÉES
+- **Titre** : ÉVOLUTION DU NOMBRE ET DU MONTANT DES TAXES AFFECTÉES PLAFONNÉES
 
 | Années | Nombre de taxes plafonnées* | Produit global des taxes plafonnées** (en millions d’euros) | Montant de l’écrêtement au profit du budget général de l’État (en millions d’euros) |
 | --- | --- | --- | --- |
@@ -15658,16 +15742,17 @@ Les lois de programmation des finances publiques de 2012 et de 2014 avaient éga
 
 DIFFÉRENCE ENTRE L’OBJECTIF ET LA RÉDUCTION ANNUELLE
 
-<!-- tableau id=p627-t106 pages=627 unite="(en millions d’euros courants)" -->
-DES PLAFONDS DES TAXES AFFECTÉES
+<!-- tableau id=p627-t106 pages=627 -->
+- **Titre** : DES PLAFONDS DES TAXES AFFECTÉES
+- **Unité** : (en millions d’euros courants)
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Objectif de réduction annuelle | – 191 | – 265 | – 283 | – 135 | – 86 |
 | Réduction effective annuelle | – 190 | – 211 | – 280 | \+ 70 | \+ 393 |
-<!-- /tableau -->
 
-Source : Gouvernement.
+- **Source** : Gouvernement.
+<!-- /tableau -->
 
 Ainsi, le projet de loi de programmation des finances publiques pour les années 2018 à 2022 ne prévoit pas d’objectif de réduction annuelle de la somme des plafonds des taxes affectées. Cela traduit la volonté du Gouvernement de piloter les plafonds plus en fonction de leur adéquation avec les missions de service public dévolues aux organismes bénéficiaires, qu’en termes de recettes supplémentaires à reverser au budget général de l’État.
 
@@ -15690,17 +15775,18 @@ Ces différentes dispositions n’ont pas été appliquées par le précédent G
 <!-- p. 628 -->
 <!-- entete-page: — 628 — -->
 
-<!-- tableau id=p628-t098 pages=628 unite="(en milliers d’euros)" -->
-NOUVEAUX PLAFONNEMENTS DE TAXES AFFECTÉES
+<!-- tableau id=p628-t098 pages=628 -->
+- **Titre** : NOUVEAUX PLAFONNEMENTS DE TAXES AFFECTÉES
+- **Unité** : (en milliers d’euros)
 
 | Imposition ou ressource affectée | Personne affectataire | Plafond proposé 2018 |
 | --- | --- | --- |
 | Article L. 6331-50 du code du travail | Chambres des métiers et de l’artisanat | 39 869 |
 | Article L. 6331-50 du code du travail | Fonds d’assurance formation des chefs d’entreprise inscrits au répertoire des métiers mentionnés au III de l’article 8 de l’ordonnance n° 2003-1213 du 18 décembre 2003 | 54 000 |
 | II de l’article L. 561-3 du code de l’environnement | Fonds de prévention des risques naturels et majeurs | 137 000 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 #### 1. Le rétablissement du plafond des contributions à la formation professionnelle des artisans
 
@@ -15773,8 +15859,9 @@ Gouvernement, qui indique une diminution globale de 302 millions d’euros du pl
 
 ## En neutralisation les mesures de périmètre, les baisses de plafonds s’élèvent à 672 millions d’euros au titre de l’année 2018.
 
-<!-- tableau id=p631-t155 pages=631 unite="(en milliers d’euros)" -->
-BAISSES DE PLAFOND DE TAXES AFFECTÉES
+<!-- tableau id=p631-t155 pages=631 -->
+- **Titre** : BAISSES DE PLAFOND DE TAXES AFFECTÉES
+- **Unité** : (en milliers d’euros)
 
 | Imposition ou ressource affectée | Personne affectataire | Plafond 2017 | Plafond proposé 2018 | Baisse |
 | --- | --- | --- | --- | --- |
@@ -15807,9 +15894,9 @@ BAISSES DE PLAFOND DE TAXES AFFECTÉES
 | Article 302 bis KH du CGI | France Télévisions | 166 066 | 86 400 | – 79 666 |
 | Article L. 4316-3 du code des transports | Voies navigables de France (VNF) | 132 844 | 127 800 | – 5 044 |
 | Total | 16 | 5 152 509 | 3 686 210 | – 672 320 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 ## a. Les mesures de périmètre
 
@@ -15924,17 +16011,18 @@ Selon les informations transmises au Rapporteur général, les ressources, issue
 
 ## En 2017, les ressources issues des taxes affectées s’élèveraient à 775,117 millions d’euros, soit un niveau en baisse de 16 % par rapport à 2017 et de 43 % par rapport à 2013.
 
-<!-- tableau id=p637-t227 pages=637 unite="(en milliers d’euros)" -->
-ÉVOLUTION DES PLAFONDS DE TAXES AFFECTÉES AUX CCI
+<!-- tableau id=p637-t227 pages=637 -->
+- **Titre** : ÉVOLUTION DES PLAFONDS DE TAXES AFFECTÉES AUX CCI
+- **Unité** : (en milliers d’euros)
 
 | Ressource affectée | 2013 | 2014 | 2015 | 2016 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taxe additionnelle à la cotisation foncière des entreprises | 549 000 | 549 000 | 549 000 | 549 000 | 549 000 | 549 000 |
 | Taxe additionnelle à la cotisation sur la valeur ajoutée | 819 000 | 719 000 | 506 117 | 376 117 | 376 117 | 226 117 |
 | Total | 1 368 000 | 1 268 000 | 1 055 117 | 925 117 | 925 117 | 775 117 |
-<!-- /tableau -->
 
-Source : article 46 de la loi de finances pour 2012.
+- **Source** : article 46 de la loi de finances pour 2012.
+<!-- /tableau -->
 
 Cette diminution du produit des taxes affectées aux chambres de commerce et d’industrie a résulté de baisses successives de plafonds d’affectation en lois de finances. Le projet de loi de finances pour 2017 prévoyait une nouvelle baisse de plafond de taxes affectées aux chambres de commerce et d’industrie, à hauteur de 60 millions d’euros. Contre l’avis du Gouvernement, le Parlement a rejeté cette baisse de plafond, celui-ci est donc resté stable entre 2016 et 2017.
 
@@ -15948,15 +16036,15 @@ Toutefois, le législateur a également procédé pendant cette période à des 
 <!-- entete-page: — 638 — -->
 
 <!-- tableau id=p638-t087 pages=638 -->
-PRÉLÈVEMENTS SUR LES RESSOURCES DES CCI
+- **Titre** : PRÉLÈVEMENTS SUR LES RESSOURCES DES CCI
 
 | Organismes | Fondement législatif | Montant du prélèvement | Entité bénéficiant du prélèvement |
 | --- | --- | --- | --- |
 | Chambres de commerce et d’industrie (CCI) | LFI 2014 | 170 millions d’euros | Budget général |
 | › | LFI 2015 | 500 millions d’euros | Budget général |
-<!-- /tableau -->
 
-Source : lois de finances initiales pour 2014 et pour 2015.
+- **Source** : lois de finances initiales pour 2014 et pour 2015.
+<!-- /tableau -->
 
 Pour l’année 2014, le prélèvement prévu a été opéré sur les ressources de la TA-CFE affectée au fonds de financement des chambres de commerce et d’industrie de région. Ce prélèvement n’a été appliqué qu’aux chambres régionales comprenant plus d’une chambre de commerce et d’industrie territoriale dans leur circonscription.
 
@@ -15985,17 +16073,18 @@ Instituée par la loi du 5 mars 2009 relative à la communication audiovisuelle 
 
 La loi de finances pour 2016 a fixé le taux de la taxe à 1,3 % et prévu l’affectation d’une part du rendement de la taxe à France Télévisions (3). La loi de finances initiale pour 2017 a posé le principe de l’affectation de la TOCE à France Télévisions, sous plafond fixé à 166 millions d’euros pour l’année 2017 aux termes de l’article 46 de la loi de finances initiale pour 2012. Le surplus de recettes de la TOCE est reversé au budget général de l’État.
 
-<!-- tableau id=p639-t284 pages=639 unite="(en millions d’euros)" -->
-RENDEMENT ET AFFECTATION DE LA TOCE
+<!-- tableau id=p639-t284 pages=639 -->
+- **Titre** : RENDEMENT ET AFFECTATION DE LA TOCE
+- **Unité** : (en millions d’euros)
 
 | Année | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | LFI 2017 | Révisé 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rendement de la TOCE | 181 | 251 | 258 | 180 | 254 | 213 | 201 | 295 | 310 | 294 | 298 |
 | Affectation à France Télévisions | – | – | – | – | – | – | – | 140,5 | 166,1 | 166,1 | 86,4 |
 | Reversement au budget général | 181 | 251 | 258 | 180 | 254 | 213 | 201 | 154,2 | 143,5 | 128 | 212 |
-<!-- /tableau -->
 
-Source : Gouvernement.
+- **Source** : Gouvernement.
+<!-- /tableau -->
 
 L’évaluation préalable du présent article précise que les ressources de France Télévisions issues de la contribution à l’audiovisuel public augmenteront de 50 millions d’euros (4). Au total, la baisse de ressources de la société s’élèverait donc à 30 millions d’euros en 2018, pour un montant de concours publics de 2 547,7 millions d’euros en 2017.
 
@@ -16008,8 +16097,9 @@ L’évaluation préalable du présent article précise que les ressources de Fr
 <!-- p. 640 -->
 <!-- entete-page: — 640 — -->
 
-<!-- tableau id=p640-t098 pages=640 unite="(en milliers d’euros)" -->
-HAUSSES DE PLAFOND DE TAXES AFFECTÉES
+<!-- tableau id=p640-t098 pages=640 -->
+- **Titre** : HAUSSES DE PLAFOND DE TAXES AFFECTÉES
+- **Unité** : (en milliers d’euros)
 
 | Imposition ou ressource affectée | Personne affectataire | Plafond 2017 | Plafond proposé 2018 | Hausse |
 | --- | --- | --- | --- | --- |
@@ -16025,9 +16115,9 @@ HAUSSES DE PLAFOND DE TAXES AFFECTÉES
 | 2° du A du XI de l’article 36 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 | Société du Grand Paris (SGP) | 385 000 | 395 000 | 10 000 |
 | Article 1599 quater A bis du CGI | SGP | 66 000 | 67 000 | 1 000 |
 | Total | 9 | 1 750 805 | 2 404 486 | 383 681 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 ## a. Une mesure de périmètre
 
@@ -16069,8 +16159,9 @@ L’augmentation de plafond de l’AFITF représente 89 % des augmentations de p
 <!-- p. 642 -->
 <!-- entete-page: — 642 — -->
 
-<!-- tableau id=p642-t098 pages=642-644 unite="(en milliers d’euros)" -->
-STABILITÉ DU PLAFOND DE 60 TAXES AFFECTÉES
+<!-- tableau id=p642-t098 pages=642-644 -->
+- **Titre** : STABILITÉ DU PLAFOND DE 60 TAXES AFFECTÉES
+- **Unité** : (en milliers d’euros)
 
 | Imposition ou ressource affectée | Personne affectataire | Plafond |
 | --- | --- | --- |
@@ -16640,8 +16731,9 @@ Les comptes de commerce retracent des opérations de caractère industriel et co
 
 Aucune création ou suppression de compte spécial n’est prévu par le présent projet de loi de finances. Pourtant, le rapport préparatoire au débat d’orientation des finances publiques, transmis au Parlement par le Gouvernement en juillet 2017, indiquait qu’« un mouvement de recentralisation sur le budget général de l’État des outils extra-budgétaires existants sera engagé » et qu’« un certain nombre de recettes affectées, de fonds sans personnalité morale et de comptes spéciaux seront rebudgétisés, afin que chaque ministre ait les moyens de piloter pleinement la politique dont il est chargé et d’en rendre compte au Parlement de façon transparente ».
 
-<!-- tableau id=p667-t452 pages=667 unite="(en millions d’euros)" -->
-SOLDE DES BUDGETS ANNEXES
+<!-- tableau id=p667-t452 pages=667 -->
+- **Titre** : SOLDE DES BUDGETS ANNEXES
+- **Unité** : (en millions d’euros)
 
 | Budgets | + | 2017 (LFI) | 2018 (PLF) |
 | --- | --- | --- | --- |
@@ -16652,12 +16744,13 @@ SOLDE DES BUDGETS ANNEXES
 | › | Charges | 177 | 173 |
 | › | Solde | \+ 15 | \+ 13 |
 | Solde de l’ensemble des budgets annexes |  | \+ 15 | \+ 13 |
+
+- **Source** : présent projet de loi de finances.
 <!-- /tableau -->
 
-Source : présent projet de loi de finances.
-
-<!-- tableau id=p667-t578 pages=667-668 unite="(en millions d’euros)" -->
-SOLDE DES COMPTES SPÉCIAUX
+<!-- tableau id=p667-t578 pages=667-668 -->
+- **Titre** : SOLDE DES COMPTES SPÉCIAUX
+- **Unité** : (en millions d’euros)
 
 | Comptes | + | 2017 (LFI) | 2018 (PLF) |
 | --- | --- | --- | --- |
@@ -16677,19 +16770,20 @@ SOLDE DES COMPTES SPÉCIAUX
 
 Source : présent projet de loi de finances.
 
-<!-- tableau id=p668-t187 pages=668 unite="(en millions d’euros)" -->
-AUTORISATION DES DÉCOUVERTS DES COMPTES SPÉCIAUX
+<!-- tableau id=p668-t187 pages=668 -->
+- **Titre** : AUTORISATION DES DÉCOUVERTS DES COMPTES SPÉCIAUX
+- **Unité** : (en millions d’euros)
 
 | Comptes | 2017 (LFI) | 2018 (PLF) |
 | --- | --- | --- |
 | Comptes de commerce | 20 471,8 | 19 880,8 |
 | Comptes d’opérations monétaires | 250,0 | 250,0 |
+
+- **Source** : présent projet de loi de finances.
 <!-- /tableau -->
 
-Source : présent projet de loi de finances.
-
 <!-- tableau id=p668-t264 pages=668-669 -->
-LISTE DES BUDGETS ANNEXES DU PLF 2018
+- **Titre** : LISTE DES BUDGETS ANNEXES DU PLF 2018
 
 |  |
 | --- |
@@ -16765,17 +16859,18 @@ PLAFOND DE RECETTES PAR SECTION DU CAS RADAR EN PROVENANCE DES AMENDES
 
 FORFAITAIRES PERÇUES PAR LA VOIE DE SYSTÈMES AUTOMATIQUES
 
-<!-- tableau id=p670-t176 pages=670 unite="(en millions d’euros)" -->
-DE CONTRÔLE ET SANCTION
+<!-- tableau id=p670-t176 pages=670 -->
+- **Titre** : DE CONTRÔLE ET SANCTION
+- **Unité** : (en millions d’euros)
 
 | Évolution juridique | Plafond de recettes global (A= B +C) | Plafond de recettes de la 1ère section Contrôle automatisé (B) | Plafond de recettes de la 2e section Circulation et stationnement routiers (C) |
 | --- | --- | --- | --- |
 | État du droit | 419 | 249 | 170 |
 | Droit proposé | 477,85 | 307,85 | 170 |
 | Variation | \+ 58,85 | \+ 58,85 | 0 |
-<!-- /tableau -->
 
-Source : présent article.
+- **Source** : présent article.
+<!-- /tableau -->
 
 ## Le présent article relève du domaine exclusif des lois de finances (articles 19, 21 et 34 de la loi organique relative aux lois de finances (1)).
 
@@ -16790,8 +16885,9 @@ Source : présent article.
 
 EXÉCUTION BUDGÉTAIRE DU CAS CONTRÔLE DE LA CIRCULATION
 
-<!-- tableau id=p671-t106 pages=671 unite="(en millions d’euros)" -->
-ET DU STATIONNEMENT ROUTIERS DEPUIS SA CRÉATION
+<!-- tableau id=p671-t106 pages=671 -->
+- **Titre** : ET DU STATIONNEMENT ROUTIERS DEPUIS SA CRÉATION
+- **Unité** : (en millions d’euros)
 
 | Années | Recettes › Amendes forfaitaires du système de contrôle-sanction automatisé | Recettes › autres amendes forfaitaires et forfaitaires majorées de la police de la circulation | Recettes › Total | Dépenses › Dépenses de sécurité routière (programmes 751, 752, 753 et 754) | Dépenses › Contribution au dés-endettement (programme 755) | Dépenses › Total | Résultat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16807,9 +16903,9 @@ ET DU STATIONNEMENT ROUTIERS DEPUIS SA CRÉATION
 | 2015 | 409,0 | 919,7 | 1 328,7 | 874,5 | 411,1 | 1 285,6 | 43,1 |
 | 2016 | 409,0 | 1 012,4 | 1 421,4 | 901,5 | 440,5 | 1 342,0 | 79,4 |
 | 2006-2016 | 3 244,1 | 5 700,0 | 8 944,1 | 5 532,3 | 2 533,8 | 8 066,1 | 878,0 |
-<!-- /tableau -->
 
-Source : lois de règlement du budget des années 2006 à 2016.
+- **Source** : lois de règlement du budget des années 2006 à 2016.
+<!-- /tableau -->
 
 ## Le solde créditeur reporté du CAS Radar, tel qu’il résulte de la loi de règlement du budget de l’exercice 2016 (1), s’élève à 878,0 millions d’euros.
 
@@ -16817,15 +16913,16 @@ Source : lois de règlement du budget des années 2006 à 2016.
 
 PRÉVISION BUDGÉTAIRE DU CAS CONTRÔLE DE LA CIRCULATION
 
-<!-- tableau id=p671-t394 pages=671 unite="(en millions d’euros)" -->
-ET DU STATIONNEMENT ROUTIERS POUR 2017
+<!-- tableau id=p671-t394 pages=671 -->
+- **Titre** : ET DU STATIONNEMENT ROUTIERS POUR 2017
+- **Unité** : (en millions d’euros)
 
 | Recettes › Amendes forfaitaires du système de contrôle-sanction automatisé | Recettes › Autres amendes de la police de la circulation | Recettes › Total | Dépenses › Dépenses de sécurité routière (programmes 751, 753 et 754) | Dépenses › Contribution au désendettement (programme 755) | Dépenses › Total | Résultat |
 | --- | --- | --- | --- | --- | --- | --- |
 | 419 | 960 | 1 379 | 940 | 439 | 1 379 | 0 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 ## Les recettes et les dépenses du CAS Radar sont ventilées au sein de deux sections, l’une dénommée Contrôle automatisé, l’autre Circulation et stationnement routiers.
 
@@ -16842,8 +16939,9 @@ VENTILATION DES RECETTES ET DES DÉPENSES AU SEIN DES DEUX SECTIONS
 
 DU COMPTE D’AFFECTATION SPÉCIALE CONTRÔLE DE LA CIRCULATION
 
-<!-- tableau id=p672-t164 pages=672 unite="(en millions d’euros)" -->
-ET DU STATIONNEMENT ROUTIERS
+<!-- tableau id=p672-t164 pages=672 -->
+- **Titre** : ET DU STATIONNEMENT ROUTIERS
+- **Unité** : (en millions d’euros)
 
 | Année | Recettes / Programmes budgétaires du CAS | Recettes / Programmes budgétaires du CAS | 1ère section Contrôle automatisé | 2e section Circulation et stationnement routiers |
 | --- | --- | --- | --- | --- |
@@ -16864,9 +16962,9 @@ ET DU STATIONNEMENT ROUTIERS
 | + |  |  | – | 665 |
 | + | programme 755 Contribution au désendettement |  | – | 439 |
 | › | Total des dépenses 2017 par section |  | 249 | 1 130 |
-<!-- /tableau -->
 
-Source : rapport annuel de performances et réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : rapport annuel de performances et réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### A. LES RECETTES DU CAS RADAR
 
@@ -16880,14 +16978,14 @@ En recettes, le CAS Radar est alimenté par une fraction du produit des amendes 
 VENTILATION DES RECETTES AU SEIN DES DEUX SECTIONS DU COMPTE D’AFFECTATION
 
 <!-- tableau id=p673-t134 pages=673 -->
-SPÉCIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
+- **Titre** : SPÉCIALE CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 | Recettes du CAS › Amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction › Autres amendes forfaitaires et | Recettes 1ère section Contrôle automatisé › 249 millions d’euros | Recettes 2e section Circulation et stationnement routiers › 170 millions d’euros › Totalité sous déduction d’une |
 | --- | --- | --- |
 | forfaitaires majorées de la police de la circulation | – | fraction de 45 millions d’euros attribuée au budget général |
-<!-- /tableau -->
 
-Source : article 49 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
+- **Source** : article 49 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006.
+<!-- /tableau -->
 
 #### 1. Le produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction
 
@@ -16901,8 +16999,9 @@ Actuellement, la fraction de recettes issues des amendes du système de contrôl
 
 AFFECTATION DES AMENDES FORFAITAIRES PERÇUES PAR LA VOIE DE SYSTÈMES
 
-<!-- tableau id=p673-t500 pages=673 unite="(en millions d’euros)" -->
-AUTOMATIQUES DE CONTRÔLE ET SANCTION
+<!-- tableau id=p673-t500 pages=673 -->
+- **Titre** : AUTOMATIQUES DE CONTRÔLE ET SANCTION
+- **Unité** : (en millions d’euros)
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* | 2018 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16912,7 +17011,7 @@ AUTOMATIQUES DE CONTRÔLE ET SANCTION
 | Sous-total CAS RADAR | 352,0 | 409,0 | 409,0 | 409,0 | 409,0 | 419,0 | 477,85 |
 | AFITF | 267,9 | 170,3 | 202,7 | 233,2 | 333,0 | 400,0 | 450,0 |
 
-* prévision actualisée Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Note** : * prévision actualisée Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 <!-- /tableau -->
 
 <!-- p. 674 -->
@@ -16924,8 +17023,9 @@ AUTOMATIQUES DE CONTRÔLE ET SANCTION
 
 AFFECTATION DES AUTRES AMENDES FORFAITAIRES ET DES AMENDES FORFAITAIRES
 
-<!-- tableau id=p674-t186 pages=674 unite="(en millions d’euros)" -->
-MAJORÉES DE LA POLICE DE LA CIRCULATION
+<!-- tableau id=p674-t186 pages=674 -->
+- **Titre** : MAJORÉES DE LA POLICE DE LA CIRCULATION
+- **Unité** : (en millions d’euros)
 
 | Année | 2012 | 2013 | 2014 | 2015 | 2016 | 2017(2) | 2018 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16960,15 +17060,15 @@ La création du CAS Radar reposait sur la volonté de faciliter la compréhensio
 UTILISATION DES RECETTES DU COMPTE D’AFFECTATION SPÉCIALE CONTRÔLE
 
 <!-- tableau id=p675-t212 pages=675 -->
-DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS DEPUIS SA CRÉATION
+- **Titre** : DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS DEPUIS SA CRÉATION
 
 | Recettes et dépenses | Recettes | Dépenses de sécurité routière | Contribution au désendettement de l’État | Solde reporté |
 | --- | --- | --- | --- | --- |
 | En millions d’euros | 8 944,1 | 5 532,3 | 2 533,8 | 878,0 |
 | En % des recettes | 100 | 61,9 | 28,3 | 9,8 |
-<!-- /tableau -->
 
-Source : calculs commission des finances sur la base des rapports annuels de performances annexés aux lois de règlement du budget des années 2006 à 2016.
+- **Source** : calculs commission des finances sur la base des rapports annuels de performances annexés aux lois de règlement du budget des années 2006 à 2016.
+<!-- /tableau -->
 
 #### II. LE CONTEXTE
 
@@ -16995,15 +17095,16 @@ Le comité interministériel de la sécurité routière (CISR) fixe les grandes 
 
 PRÉVISION BUDGÉTAIRE DU CAS CONTRÔLE DE LA CIRCULATION
 
-<!-- tableau id=p676-t106 pages=676 unite="(en millions d’euros)" -->
-ET DU STATIONNEMENT ROUTIERS POUR 2018
+<!-- tableau id=p676-t106 pages=676 -->
+- **Titre** : ET DU STATIONNEMENT ROUTIERS POUR 2018
+- **Unité** : (en millions d’euros)
 
 | Recettes › Amendes forfaitaires du système de contrôle-sanction automatisé | Recettes › Autres amendes de la police de la circulation | Recettes › Total | Dépenses › Dépenses de sécurité routière (programmes 751, 753 et 754) | Dépenses › Contribution au désendettement (programme 755) | Dépenses › Total | Résultat |
 | --- | --- | --- | --- | --- | --- | --- |
 | 478 | 859 | 1 337 | 850 | 487 | 1 337 | 0 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### A. UNE OPTION ÉCARTÉE : L’UTILISATION DU SOLDE REPORTÉ DU CAS
 
@@ -17022,16 +17123,17 @@ PLAFOND DE RECETTES PAR SECTION DU CAS RADAR EN PROVENANCE DES AMENDES
 
 FORFAITAIRES PERÇUES PAR LA VOIE DE SYSTÈMES AUTOMATIQUES
 
-<!-- tableau id=p677-t115 pages=677 unite="(en millions d’euros)" -->
-DE CONTRÔLE ET SANCTION
+<!-- tableau id=p677-t115 pages=677 -->
+- **Titre** : DE CONTRÔLE ET SANCTION
+- **Unité** : (en millions d’euros)
 
 | Évolution juridique | Plafond de recettes en provenance des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction (A= B +C) | Plafond de la 1ère section Contrôle automatisé (B) | Plafond de la 2e section Circulation et stationnement routiers (C) |
 | --- | --- | --- | --- |
 | État du droit | 419 | 249 | 170 |
 | Droit proposé | 477,85 | 307,85 | 170 |
-<!-- /tableau -->
 
-Source : présent article.
+- **Source** : présent article.
+<!-- /tableau -->
 
 ## Par ailleurs, le présent projet de loi de finances prévoit d’affecter 307,83 millions d’euros de crédits de paiement au programme 751 soit un montant très proche des recettes de la première section.
 
@@ -17041,8 +17143,9 @@ VENTILATION POUR 2018 DES RECETTES ET DES DÉPENSES AU SEIN DES DEUX SECTIONS
 
 DU COMPTE D’AFFECTATION SPÉCIALE CONTRÔLE DE LA CIRCULATION
 
-<!-- tableau id=p677-t394 pages=677 unite="(en millions d’euros)" -->
-ET DU STATIONNEMENT ROUTIERS
+<!-- tableau id=p677-t394 pages=677 -->
+- **Titre** : ET DU STATIONNEMENT ROUTIERS
+- **Unité** : (en millions d’euros)
 
 | Recettes / Programmes budgétaires du CAS | 1ère section Contrôle automatisé | 2e section Circulation et stationnement routiers |
 | --- | --- | --- |
@@ -17054,9 +17157,9 @@ ET DU STATIONNEMENT ROUTIERS
 | programme 754 Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières | – | 516,6 |
 | programme 755 Contribution au désendettement | – | 486,6 |
 | Total des dépenses 2018 par section | 307,83 | 1 029,3 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 <!-- p. 678 -->
 <!-- entete-page: — 678 — -->
@@ -17110,8 +17213,9 @@ Le Gouvernement indique toutefois, dans l’exposé des motifs du présent artic
 
 AFFECTATION DU PRODUIT DES AMENDES FORFAITAIRES ET FORFAITAIRES MAJORÉES
 
-<!-- tableau id=p679-t494 pages=679 unite="(en millions d’euros)" -->
-DE LA POLICE DE LA CIRCULATION
+<!-- tableau id=p679-t494 pages=679 -->
+- **Titre** : DE LA POLICE DE LA CIRCULATION
+- **Unité** : (en millions d’euros)
 
 | Produit global des amendes forfaitaires | Produit global des amendes forfaitaires |  | et forfaitaires majorées de la circulation |  |
 | --- | --- | --- | --- | --- |
@@ -17123,9 +17227,9 @@ DE LA POLICE DE LA CIRCULATION
 | › | 307,85 |  |  | 45 |
 | › |  |  | 1 029,3 |  |
 |  |  |  | Total CAS Radar 1 337,1 |  |
-<!-- /tableau -->
 
-Source : projet annuel de performances.
+- **Source** : projet annuel de performances.
+<!-- /tableau -->
 
 <!-- p. 680 -->
 <!-- entete-page: — 680 — -->
@@ -17202,8 +17306,9 @@ Cette taxe est due par les concessionnaires d’autoroutes à raison du nombre d
 
 ## L’objectif de la TAT est de faire contribuer les usagers des autoroutes au financement des modes alternatifs de transport.
 
-<!-- tableau id=p682-t233 pages=682 unite="(en millions d’euros)" -->
-AFFECTATION DU PRODUIT DE LA TAXE D’AMÉNAGEMENT DU TERRITOIRE DEPUIS 2011
+<!-- tableau id=p682-t233 pages=682 -->
+- **Titre** : AFFECTATION DU PRODUIT DE LA TAXE D’AMÉNAGEMENT DU TERRITOIRE DEPUIS 2011
+- **Unité** : (en millions d’euros)
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17211,9 +17316,9 @@ AFFECTATION DU PRODUIT DE LA TAXE D’AMÉNAGEMENT DU TERRITOIRE DEPUIS 2011
 | › Affectation budget général | 0,0 | 0,0 | 0,0 | 0,0 | 30,8 | 32,1 | 0,0 |
 | › Affectation CAS TET | 35,0 | 35,0 | 35,0 | 19,0 | 19,0 | 84,0 | 92,0 |
 | › Affectation AFITF | 541,9 | 535,2 | 538,2 | 570,5 | 555,4 | 509,9 | 521,0 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### 2. La contribution de solidarité territoriale
 
@@ -17229,14 +17334,14 @@ La taxe est due par les entreprises de transport ferroviaire. Elle est assise su
 <!-- entete-page: — 683 — -->
 
 <!-- tableau id=p683-t087 pages=683 -->
-ÉVOLUTION DU TAUX DE LA CONTRIBUTION DE SOLIDARITÉ TERRITORIALE DEPUIS 2011
+- **Titre** : ÉVOLUTION DU TAUX DE LA CONTRIBUTION DE SOLIDARITÉ TERRITORIALE DEPUIS 2011
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de la CST | 2,279 % | 2,888 % | 1,905 % | 1,944 % | 1,994212 % | 2,06805 % |
-<!-- /tableau -->
 
-Source : arrêtés fixant le taux de la contribution de solidarité territoriale du 13 avril 2011, du 17 septembre 2012, du 28 juin 2013, du 22 octobre 2014, du 31 août 2015 et du 30 décembre 2016.
+- **Source** : arrêtés fixant le taux de la contribution de solidarité territoriale du 13 avril 2011, du 17 septembre 2012, du 28 juin 2013, du 22 octobre 2014, du 31 août 2015 et du 30 décembre 2016.
+<!-- /tableau -->
 
 En pratique, le taux de la taxe est fixé en fonction de l’assiette déclarée pour obtenir le montant adopté en loi de finances. Pour l’année 2016, l’arrêté n’a été publié que le 31 décembre au Journal officiel si bien que la perception du produit a été décalée à l’exercice 2017.
 
@@ -17246,15 +17351,16 @@ Par ailleurs, dans le cadre de la réforme du financement des trains d’équili
 
 PRODUIT DE LA CONTRIBUTION DE SOLIDARITÉ TERRITORIALE
 
-<!-- tableau id=p683-t351 pages=683 unite="(en millions d’euros)" -->
-DEPUIS SA CRÉATION EN 2011
+<!-- tableau id=p683-t351 pages=683 -->
+- **Titre** : DEPUIS SA CRÉATION EN 2011
+- **Unité** : (en millions d’euros)
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rendement | 105,8 | 135 | 90 | 90,1 | 90,1 | 0 | 130 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### 3. La taxe sur le résultat des entreprises ferroviaires (TREF)
 
@@ -17272,15 +17378,15 @@ La taxe est assise sur le résultat imposable à l’impôt sur les sociétés. 
 ÉVOLUTION DU TAUX ET DU PLAFOND DE LA TAXE SUR LE RÉSULTAT DES ENTREPRISES
 
 <!-- tableau id=p684-t096 pages=684 -->
-FERROVIAIRES DEPUIS 2011
+- **Titre** : FERROVIAIRES DEPUIS 2011
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de la TREF (en %) | 13 | 24,5 | 30,65 | 30,65 | 12,68 | 9,613 |
 | Plafond de la TREF (en millions d’euros) | 75 | 155 | 200 | 200 | 200 | 226 |
-<!-- /tableau -->
 
-Source : arrêtés fixant le taux de la taxe sur le résultat des entreprises ferroviaires du 29 juillet 2011, du 17 septembre 2012, du 28 juin 2013, du 22 octobre 2014, du 31 août 2015 et du 30 décembre 2016.
+- **Source** : arrêtés fixant le taux de la taxe sur le résultat des entreprises ferroviaires du 29 juillet 2011, du 17 septembre 2012, du 28 juin 2013, du 22 octobre 2014, du 31 août 2015 et du 30 décembre 2016.
+<!-- /tableau -->
 
 ## En pratique, le taux de la taxe est fixé en fonction de l’assiette déclarée pour obtenir le montant voté en loi de finances.
 
@@ -17292,15 +17398,16 @@ Au titre de l’exercice fiscal 2013, le résultat imposable à l’impôt sur l
 
 PRODUIT DE LA TAXE SUR LE RÉSULTAT DES ENTREPRISES FERROVIAIRES
 
-<!-- tableau id=p684-t382 pages=684 unite="(en millions d’euros)" -->
-DEPUIS SA CRÉATION EN 2011
+<!-- tableau id=p684-t382 pages=684 -->
+- **Titre** : DEPUIS SA CRÉATION EN 2011
+- **Unité** : (en millions d’euros)
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rendement | 75,0 | 155,0 | 200,0 | 0,0 | 400,0 | 0 | 452,0 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### B. LES DÉPENSES
 
@@ -17321,8 +17428,9 @@ Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 
 EXÉCUTION BUDGÉTAIRE DU CAS SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS
 
-<!-- tableau id=p685-t205 pages=685 unite="(en millions d’euros)" -->
-DE VOYAGEURS DEPUIS SA CRÉATION
+<!-- tableau id=p685-t205 pages=685 -->
+- **Titre** : DE VOYAGEURS DEPUIS SA CRÉATION
+- **Unité** : (en millions d’euros)
 
 | Années | Recettes › Fraction TAT | Recettes › CST | Recettes › TREF | Recettes › total | Dépenses | Résultat |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17334,7 +17442,7 @@ DE VOYAGEURS DEPUIS SA CRÉATION
 | 2016 | 84,0 | 0 | 0 | 84,0 | 19,4* | 64,6 |
 | 2011– 2016 | 227,0 | 511,0 | 830,0 | 1 568,0 | 1478,1 | 89,9 |
 
-* Le faible montant des dépenses en 2016 s’explique par le fait que le paiement des compensations était suspendu à la signature d’une nouvelle convention d’exploitation. Source : lois de règlement du budget des années 2011 à 2016.
+- **Note** : * Le faible montant des dépenses en 2016 s’explique par le fait que le paiement des compensations était suspendu à la signature d’une nouvelle convention d’exploitation. Source : lois de règlement du budget des années 2011 à 2016.
 <!-- /tableau -->
 
 ## Toutefois, un déficit de 84 millions d’euros serait constaté sur l’exercice 2017 selon les prévisions actualisées transmises par le Gouvernement au Rapporteur général.
@@ -17342,14 +17450,14 @@ DE VOYAGEURS DEPUIS SA CRÉATION
 PRÉVISION D’EXÉCUTION DU CAS SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS
 
 <!-- tableau id=p685-t410 pages=685 -->
-DE VOYAGEURS POUR 2017
+- **Titre** : DE VOYAGEURS POUR 2017
 
 | Année | Fraction TAT | CST | Recettes | TREF | total | Dépenses | Résultat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2017 | 92 | 130 |  | 452 | 674 | 758 | – 84 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 L’exécution au cours de cet exercice a été marquée par de nombreuses opérations relatives à l’exercice 2016. En effet, les recettes de CST et de TREF au titre de 2016 ont été perçues en 2017. La CST et la TREF ont donc été prélevées deux fois d’où le total de 130 millions d’euros pour la CST (90 millions d’euros au titre de 2016 et 40 millions d’euros au titre de 2017) et de 452 millions d’euros pour la TREF (226 millions d’euros au titre de 2016 et 2017. De même, côté dépenses, le versement de la compensation relative à l’année 2016 est également intervenu pour un montant de 400 millions d’euros.
 
@@ -17402,7 +17510,7 @@ Dans le cadre de sa feuille de route, l’État a prévu de continuer à investi
 À ce jour, trente-quatre rames neuves sont en cours de déploiement. Elles seront complétées par trente autres rames d’Alstom (pour environ 360 millions d’euros) ainsi que par des rames Bombardier à deux niveaux destinées aux lignes normandes (720 millions d’euros). Deux autres opérations de renouvellement prévues dans les accords avec les régions Hauts-de-France et Centre-Val de Loire restent à engager. Pour les lignes TET structurantes, un appel d’offres est en cours de préparation.
 
 <!-- tableau id=p687-t454 pages=687-688 -->
-ÉTAT DES LIEUX DES LIGNES DE TRAINS D’ÉQUILIBRE DU TERRITOIRE
+- **Titre** : ÉTAT DES LIEUX DES LIGNES DE TRAINS D’ÉQUILIBRE DU TERRITOIRE
 
 | Ligne de jour |  | Nombre d’allers-retours (AR) par jour | Nombre d’allers-retours (AR) par jour | Nombre annuel de voyageurs par km (2016) | Nombre annuel de voyageurs par km (2016) | Devenir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17518,16 +17626,17 @@ En effet, à ce jour, une seule convention a été signée avec la région Norma
 
 ÉQUILIBRE DU CAS SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS
 
-<!-- tableau id=p690-t220 pages=690 unite="(en millions d’euros)" -->
-DE VOYAGEURS PRÉVU POUR 2018
+<!-- tableau id=p690-t220 pages=690 -->
+- **Titre** : DE VOYAGEURS PRÉVU POUR 2018
+- **Unité** : (en millions d’euros)
 
 | Évolution juridique | Recettes › Fraction TAT | Recettes › CST | Recettes › TREF | Recettes › total | Dépenses | Résultat |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2018 état du droit | 42 | 40 | 226 | 308 | 383,2 | – 75,2 |
 | 2018 droit proposé | 141,2 | 16 | 226 | 383,2 | 383,2 | 0 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 #### A. ACCROISSEMENT DES RECETTES
 
@@ -17603,8 +17712,9 @@ La fraction du produit de la taxe intérieure sur les houilles, les lignites, et
 
 RECETTES FISCALES PRÉVISIONNELLES POUR 2018 DU COMPTE D’AFFECTATION
 
-<!-- tableau id=p692-t556 pages=692-693 unite="(en millions d’euros)" -->
-SPÉCIALE TRANSITION ÉNERGÉTIQUE
+<!-- tableau id=p692-t556 pages=692-693 -->
+- **Titre** : SPÉCIALE TRANSITION ÉNERGÉTIQUE
+- **Unité** : (en millions d’euros)
 
 | Impôt | Rendement total prévu | Droit actuel › Quote-part affectée au CAS | Droit actuel › Montant prévisionnel affecté au CAS | Droit proposé › Quote-part affectée au CAS |
 | --- | --- | --- | --- | --- |
@@ -17634,17 +17744,18 @@ L’augmentation des dépenses pour 2018 du fait de cet élargissement se limite
 
 DÉPENSES PRÉVISIONNELLES POUR 2018 DU COMPTE D’AFFECTATION SPÉCIALE
 
-<!-- tableau id=p693-t454 pages=693 unite="(en millions d’euros)" -->
-TRANSITION ÉNERGÉTIQUE
+<!-- tableau id=p693-t454 pages=693 -->
+- **Titre** : TRANSITION ÉNERGÉTIQUE
+- **Unité** : (en millions d’euros)
 
 | Programmes du compte d’affectation spéciale Transition énergétique | Droit actuel | Droit proposé |
 | --- | --- | --- |
 | Programme 764 Soutien à la transition énergétique | 5 538,3 | 5 542,3 |
 | Programme 765 Engagements financiers liés à la transition énergétique | 1 642,0 | 1 642 |
 | Total | 7 180,3 | 7 184,3 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### I. L’ÉTAT DU DROIT
 
@@ -17657,8 +17768,9 @@ Source : réponse du Gouvernement au questionnaire du Rapporteur général.
 <!-- p. 694 -->
 <!-- entete-page: — 694 — -->
 
-<!-- tableau id=p694-t089 pages=694 unite="(en millions d’euros)" -->
-EXÉCUTION 2016 DU CAS TRANSITION ÉNERGÉTIQUE
+<!-- tableau id=p694-t089 pages=694 -->
+- **Titre** : EXÉCUTION 2016 DU CAS TRANSITION ÉNERGÉTIQUE
+- **Unité** : (en millions d’euros)
 
 | Recettes | Montant | Dépenses |  | Montant |
 | --- | --- | --- | --- | --- |
@@ -17667,9 +17779,9 @@ EXÉCUTION 2016 DU CAS TRANSITION ÉNERGÉTIQUE
 | consommation de gaz naturel (TICGN) | 24,4 | transition (programme 765) | énergétique | 357,2 |
 | Total | 4 233,8 |  | Total | 3 936,3 |
 | Résultat reporté en 2016 : 297,5 |  |  |  |  |
-<!-- /tableau -->
 
-Source : rapport annuel de performances annexé au projet de loi de règlement pour 2016.
+- **Source** : rapport annuel de performances annexé au projet de loi de règlement pour 2016.
+<!-- /tableau -->
 
 ## Le Gouvernement n’a pas été en mesure de fournir au Rapporteur général une prévision actualisée de l’exécution du CAS Transition énergétique pour 2017.
 
@@ -17691,7 +17803,7 @@ La loi de finances pour 2017 (1) a supprimé les quotes-parts de TICFE et de TIC
 <!-- entete-page: — 695 — -->
 
 <!-- tableau id=p695-t088 pages=695 -->
-AFFECTATION DE LA TICPE 2016-2018
+- **Titre** : AFFECTATION DE LA TICPE 2016-2018
 
 | Année | 2016 exécution | 2017 Prévision d’exécution | 2018 Prévision |
 | --- | --- | --- | --- |
@@ -17704,9 +17816,9 @@ AFFECTATION DE LA TICPE 2016-2018
 | Sous-total collectivités territoriales | 11 695 | 12 255 | 12 228 |
 | Agence de financement des infrastructures des transports de France (AFITF) | 766 | 735 | 1 076 |
 | Total | 28 339 | 30 286 | 33 811 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### 2. La taxe intérieure sur les houilles, les lignites, et les cokes (TICC)
 
@@ -17714,17 +17826,18 @@ La TICC est régie par l’article 266 quinquies B du code des douanes. La taxe 
 
 ## Le rendement de cet impôt est assez faible. Il est intégralement affecté à l’État. La part devant revenir au CAS Transition énergétique en 2017 est de 9,09 % de son rendement global, le solde étant affecté au budget général.
 
-<!-- tableau id=p695-t383 pages=695 unite="(en millions d’euros)" -->
-AFFECTATION DE LA TICC 2016-2018
+<!-- tableau id=p695-t383 pages=695 -->
+- **Titre** : AFFECTATION DE LA TICC 2016-2018
+- **Unité** : (en millions d’euros)
 
 | Année | 2016 exécution | 2017 Prévision d’exécution | 2018 Prévision |
 | --- | --- | --- | --- |
 | État budget général | 11 | 12 | 13 |
 | État CAS Transition énergétique | 0 | 1 | 1 |
 | Total | 11 | 13 | 14 |
-<!-- /tableau -->
 
-Source : réponse du Gouvernement au questionnaire du Rapporteur général.
+- **Source** : réponse du Gouvernement au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### B. LES DÉPENSES DU CAS TRANSITION ÉNERGÉTIQUE
 
@@ -17823,30 +17936,31 @@ Le rendement de la CSPE était insuffisant pour couvrir l’ensemble des charges
 COÛT DES DISPOSITIFS DE SOUTIEN AUX ÉNERGIES RENOUVELABLES RELEVANT
 
 <!-- tableau id=p699-t165 pages=699 -->
-DU COMPTE D’AFFECTATION SPÉCIALE TRANSITION ÉNERGÉTIQUE
+- **Titre** : DU COMPTE D’AFFECTATION SPÉCIALE TRANSITION ÉNERGÉTIQUE
 
 | Année | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
 | En millions d’euros | 4 387,6 | 4 831,3 | 5 537,3 |
-<!-- /tableau -->
 
-Source : Commission de régulation de l’énergie.
+- **Source** : Commission de régulation de l’énergie.
+<!-- /tableau -->
 
 ## Le coût total des charges de service public de l’énergie a été multiplié par dix depuis 2009.
 
 SOUTIEN AUX ÉNERGIES RENOUVELABLES DEPUIS 2009 AU TITRE DES CHARGES DE
 
-<!-- tableau id=p699-t276 pages=699 unite="(en millions d’euros)" -->
-SERVICE PUBLIC DE L’ÉLECTRICITÉ ET DU GAZ
+<!-- tableau id=p699-t276 pages=699 -->
+- **Titre** : SERVICE PUBLIC DE L’ÉLECTRICITÉ ET DU GAZ
+- **Unité** : (en millions d’euros)
 
 | Année | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Électricité | 582,2 | 755,2 | 1 464,0 | 2 673,4 | 3 156,1 | 3 749,1 | 4 205,8 | 5 092,8 | 5 650,5 |
 | Gaz | – | – | – | 0,4 | 1 | 2,7 | 7,1 | 20,9 | 49,9 |
 | total | 582,2 | 755,2 | 1 464,0 | 2 673,8 | 3 157,1 | 3 751,8 | 4 212,9 | 5 113,7 | 5 700,8 |
-<!-- /tableau -->
 
-Source : Commission de régulation de l’énergie, annexe 7 à la délibération du 13 juillet 2016 relative à l’évaluation des charges de service public de l’énergie pour 2017.
+- **Source** : Commission de régulation de l’énergie, annexe 7 à la délibération du 13 juillet 2016 relative à l’évaluation des charges de service public de l’énergie pour 2017.
+<!-- /tableau -->
 
 #### 2. La progression des engagements financiers
 
@@ -17854,8 +17968,9 @@ Source : Commission de régulation de l’énergie, annexe 7 à la délibératio
 
 ÉCHÉANCIER PRÉVISIONNEL DE REMBOURSEMENT À EDF
 
-<!-- tableau id=p699-t438 pages=699 unite="(en millions d’euros)" -->
-DU DÉFICIT DE COMPENSATION
+<!-- tableau id=p699-t438 pages=699 -->
+- **Titre** : DU DÉFICIT DE COMPENSATION
+- **Unité** : (en millions d’euros)
 
 | Année | Déficit de compensation restant dû au 31 décembre | Remboursement par le CAS Transition énergétique |
 | --- | --- | --- |
@@ -17866,9 +17981,9 @@ DU DÉFICIT DE COMPENSATION
 | 2019 | 891 | 1 839 |
 | 2020 | 0 | 891 |
 | Total | – | 5 772 |
-<!-- /tableau -->
 
-Source : arrêté du 13 mai 2016 pris en application de l’article R. 121-31 du code de l’énergie.
+- **Source** : arrêté du 13 mai 2016 pris en application de l’article R. 121-31 du code de l’énergie.
+<!-- /tableau -->
 
 ## Selon cet échéancier, l’annuité de remboursement doit s’élever en 2018 à 1,622 milliard d’euros.
 
@@ -18052,17 +18167,18 @@ Le barème du malus automobile doit, du fait du progrès technologique et de la 
 <!-- p. 707 -->
 <!-- entete-page: — 707 — -->
 
-<!-- tableau id=p707-t098 pages=707 unite="(en grammes par kilomètre)" -->
-ÉVOLUTION DU BARÈME DE TAUX D’ÉMISSION DE CO2
+<!-- tableau id=p707-t098 pages=707 -->
+- **Titre** : ÉVOLUTION DU BARÈME DE TAUX D’ÉMISSION DE CO2
+- **Unité** : (en grammes par kilomètre)
 
 | Tranche | 2008 2009 | 2010 | 2011 | 2012 | 2013 | 2014 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Première tranche | 160 | 155 | 150 | 140 | 135 | 130 | 126 |
 | Dernière tranche | 250 | 250 | 250 | 250 | 200 | 200 | 191 |
 | Tarif de la taxe pour la dernière tranche (en euros) | 2 600 | 2 600 | 2 600 | 3 600 | 6 000 | 8 000 | 10 000 |
-<!-- /tableau -->
 
-Source : article 1011 bis du code général des impôts.
+- **Source** : article 1011 bis du code général des impôts.
+<!-- /tableau -->
 
 Le malus automobile est conçu pour être le contrepoids fiscal des aides versées par le CAS Aides à l’acquisition de véhicules propres, à savoir le bonus automobile et la prime de conversion. Dans la mesure où ces dispositifs de soutien ne sont pas fiscaux mais budgétaires, ils ne sont pas régis par le CGI mais par des actes réglementaires codifiés aux articles D. 251-1 à D. 251-13 du code de l’énergie.
 
@@ -18085,14 +18201,15 @@ Le malus automobile a été créé par la loi de finances rectificative pour 200
 
 Le dispositif du bonus-malus permet de favoriser l’achat de véhicules neufs émettant moins de CO2, d’inciter au retrait de véhicules polluants et de stimuler l’innovation technologique des constructeurs de voitures. L’efficacité du dispositif peut être évaluée par la moyenne des émissions de CO2 des véhicules neufs vendus en France qui est passée de 149 grammes par kilomètre à la fin de l’année 2007 à 110 grammes par kilomètre à la fin de l’année 2016.
 
-<!-- tableau id=p708-t316 pages=708 unite="(en grammes par kilomètre)" -->
-ÉVOLUTION DES ÉMISSIONS MOYENNES DE CO2 DES VÉHICULES NEUFS
+<!-- tableau id=p708-t316 pages=708 -->
+- **Titre** : ÉVOLUTION DES ÉMISSIONS MOYENNES DE CO2 DES VÉHICULES NEUFS
+- **Unité** : (en grammes par kilomètre)
 
 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 149 | 140 | 133 | 130 | 127 | 124 | 117 | 114 | 111 | 110 | 102 * |
 
-* cible prévisionnelle. Source : Agence de l’environnement et de la maîtrise de l’énergie (ADEME).
+- **Note** : * cible prévisionnelle. Source : Agence de l’environnement et de la maîtrise de l’énergie (ADEME).
 <!-- /tableau -->
 
 L’analyse des tendances linéaires des courbes d’évolution des émissions moyennes de CO2 avant et après la mise en place du dispositif de bonus-malus démontre l’efficacité de ce dernier pour orienter la demande et l’offre vers des véhicules moins émetteurs de CO2. Le coefficient de réduction des émissions moyennes de CO2 est 1,5 fois plus fort depuis la mise en œuvre de la mesure : au cours des dix dernières années, les émissions moyennes de CO2 des véhicules neufs ont diminué de 39 grammes par kilomètre, alors qu’au cours de la période 2007-1997, elles avaient diminué de seulement 26 grammes par kilomètre.
@@ -18158,8 +18275,9 @@ Le dispositif du bonus-malus automobile fait l’objet d’un suivi budgétaire 
 
 En 2016, le CAS présente un solde d’exécution budgétaire excédentaire de 30,1 millions d’euros, portant le solde cumulé à la fin de l’année 2016 à 248,7 millions d’euros. En loi de finances pour 2017, le montant des crédits de paiement ouverts pour le CAS était de 347 millions d’euros, soit une hausse de 47 % par rapport à l’exécution 2016 qui s’élève à 235,45 millions d’euros. Cette hausse concerne principalement le programme 791 (+ 112,5 millions d’euros), en charge notamment de soutenir les achats de véhicules propres.
 
-<!-- tableau id=p713-t203 pages=713 unite="(en millions d’euros)" -->
-ÉVOLUTION DE L’ÉQUILIBRE FINANCIER DU CAS AIDES À L’ACQUISITION DE VÉHICULES PROPRES
+<!-- tableau id=p713-t203 pages=713 -->
+- **Titre** : ÉVOLUTION DE L’ÉQUILIBRE FINANCIER DU CAS AIDES À L’ACQUISITION DE VÉHICULES PROPRES
+- **Unité** : (en millions d’euros)
 
 | Poste | LR 2014 | LR 2015 | LR 2016 | PLF 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -18302,8 +18420,9 @@ La commission a adopté cet article sans modification.
 <!-- p. 720 -->
 <!-- entete-page: — 720 — -->
 
-<!-- tableau id=p720-t098 pages=720 unite="(en millions d’euros)" -->
-VENTILATION DE L’ACCROISSEMENT DES RESSOURCES DE CAP (2018/2017)
+<!-- tableau id=p720-t098 pages=720 -->
+- **Titre** : VENTILATION DE L’ACCROISSEMENT DES RESSOURCES DE CAP (2018/2017)
+- **Unité** : (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -18314,14 +18433,15 @@ VENTILATION DE L’ACCROISSEMENT DES RESSOURCES DE CAP (2018/2017)
 | TV5 Monde | – 0,5 |
 | Institut national de l’audiovisuel (INA) | – 1,1 |
 | Total | \+ 43 |
-<!-- /tableau -->
 
-Source : documents budgétaires.
+- **Source** : documents budgétaires.
+<!-- /tableau -->
 
 ## Au total, le présent projet de loi de finances implique un effort budgétaire de l’audiovisuel public de 36,5 millions d’euros par rapport à 2017.
 
-<!-- tableau id=p720-t245 pages=720 unite="(en millions d’euros)" -->
-ÉVOLUTION DE L’ÉQUILIBRE DU COMPTE DE CONCOURS FINANCIERS (2018/2017)
+<!-- tableau id=p720-t245 pages=720 -->
+- **Titre** : ÉVOLUTION DE L’ÉQUILIBRE DU COMPTE DE CONCOURS FINANCIERS (2018/2017)
+- **Unité** : (en millions d’euros)
 
 | Opérateur | LFI 2017 | PLF 2018 | Variation (PLF 2018/LFI 2017) |
 | --- | --- | --- | --- |
@@ -18332,9 +18452,9 @@ Source : documents budgétaires.
 | TV5 Monde | 90,9 | 90,4 | – 0,5 |
 | Institut national de l’audiovisuel (INA) | 80 | 78,9 | – 1,1 |
 | Total | 3 931,1 | 3 894,6 | – 36,5 |
-<!-- /tableau -->
 
-Source : états D des projets de finances 2017 et 2018.
+- **Source** : états D des projets de finances 2017 et 2018.
+<!-- /tableau -->
 
 #### I. L’ÉTAT DU DROIT
 
@@ -18414,29 +18534,30 @@ Sont exonérées de ce volet de la CAP les personnes morales de droit public pou
 Le tarif applicable est le même que celui en vigueur pour les particuliers. Il s’applique toutefois à chaque point de vision, avec un abattement de 30 % à partir du troisième et de 35 % à partir du trente et unième. Il est, en outre, multiplié par quatre pour les débits de boissons à consommer sur place.
 
 <!-- tableau id=p723-t303 pages=723 -->
-LES REDEVABLES PROFESSIONNELS DE LA CAP
+- **Titre** : LES REDEVABLES PROFESSIONNELS DE LA CAP
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de redevables (en milliers de personnes) | 100,1 | 100,8 | nc | nc | nc |
 | Produit total (en millions d’euros) | 105 | 114 | 117 | 120 | nc |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 ## c. L’augmentation tendancielle des recettes nettes de CAP et les modalités de détermination du montant effectivement versé aux opérateurs
 
 ## Le produit de la CAP a augmenté de manière tendancielle ces dernières années.
 
-<!-- tableau id=p723-t466 pages=723 unite="(en millions d’euros)" -->
-LE PRODUIT DE LA CAP EFFECTIVEMENT VERSÉ APRÈS IMPÔTS
+<!-- tableau id=p723-t466 pages=723 -->
+- **Titre** : LE PRODUIT DE LA CAP EFFECTIVEMENT VERSÉ APRÈS IMPÔTS
+- **Unité** : (en millions d’euros)
 
 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3 058,9 | 3 155,9 | 3 223,2 | 3 376,8 | 3 478 | 3 591,4 | 3 651,7 | 3 688,7 | 3 730,7 |
-<!-- /tableau -->
 
-Source : direction générale des médias et des industries culturelles (DGMIC).
+- **Source** : direction générale des médias et des industries culturelles (DGMIC).
+<!-- /tableau -->
 
 ## Les chiffres présentés dans le tableau ci-dessus retracent les montants effectivement versés aux organismes publics, toutes taxes acquittées.
 
@@ -18447,8 +18568,9 @@ Ce montant net résulte de l’addition des recettes brutes de CAP et du montant
 
 ÉVOLUTION DU MONTANT DE LA CONTRIBUTION
 
-<!-- tableau id=p724-t106 pages=724 unite="(en millions d’euros)" -->
-À L’AUDIOVISUEL PUBLIC
+<!-- tableau id=p724-t106 pages=724 -->
+- **Titre** : À L’AUDIOVISUEL PUBLIC
+- **Unité** : (en millions d’euros)
 
 | Ressources | 2013 | 2014 | 2015 | 2016 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18459,23 +18581,24 @@ Ce montant net résulte de l’addition des recettes brutes de CAP et du montant
 | Compensation pour dégrèvement | 490,2 | 507,8 | 514,1 | 617,1 | 602,3 | 594,4 |
 | Dotations aux organismes publics (TTC) | 3 447,7 | 3 551,1 | 3 666,8 | 3 728,3 | 3 766,2 | 3 809,1 |
 | Dotations aux organismes publics (HT) | 3 376,8 | 3 478,0 | 3 591,4 | 3 651,7 | 3 688,7 | 3 730,7 |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 L’augmentation du produit de la CAP résulte pour l’essentiel de l’augmentation régulière du tarif de cette contribution. Cette augmentation a concerné à la fois la métropole et l’outre-mer. Elle résulte à la fois de la revalorisation automatique en fonction de l’inflation et d’augmentations complémentaires décidées par le Gouvernement à échéances régulières.
 
-<!-- tableau id=p724-t406 pages=724 unite="(en euros)" -->
-LES AUGMENTATIONS SUCCESSIVES DE LA CAP
+<!-- tableau id=p724-t406 pages=724 -->
+- **Titre** : LES AUGMENTATIONS SUCCESSIVES DE LA CAP
+- **Unité** : (en euros)
 
 | Année | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Métropole | 118 | 121 | 123 | 125 | 131 | 133 | 136 | 137 | 138 | 139 |
 | Outre-mer | 75 | 78 | 79 | 80 | 84 | 85 | 86 | 87 | 88 | 89 |
 | Montant qui résulterait uniquement de l’indexation sur l’inflation | 118 | 119 | 121 | 123 | 125 | 127 | 128 | 129 | 130 | 131 |
-<!-- /tableau -->
 
-Source : DGMIC.
+- **Source** : DGMIC.
+<!-- /tableau -->
 
 #### 2. Les dégrèvements décidés par l’État
 
@@ -18542,17 +18665,18 @@ Le taux de la taxe a été relevé par l’article 48 précité de 0,9 à 1,3 %.
 
 PRODUITS DES TAXES SUR LA PUBLICITÉ ET SUR LES SERVICES FOURNIS
 
-<!-- tableau id=p727-t259 pages=727 unite="(en millions d’euros)" -->
-PAR LES OPÉRATEURS DE COMMUNICATIONS ÉLECTRONIQUES
+<!-- tableau id=p727-t259 pages=727 -->
+- **Titre** : PAR LES OPÉRATEURS DE COMMUNICATIONS ÉLECTRONIQUES
+- **Unité** : (en millions d’euros)
 
 | Taxe | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe sur la publicité | 13 | 14 | 15,3 | 15,3 | 15 | – | – |
 | TOCE | 179,7 | 253,9 | 212,7 | 201 | 295 | 294 | 298 |
 | Total | 192,7 | 267,9 | 228 | 228 | 310 | 294 | 298 |
-<!-- /tableau -->
 
-Source : DGMIC.
+- **Source** : DGMIC.
+<!-- /tableau -->
 
 #### II. LE CONTEXTE ÉCONOMIQUE, BUDGÉTAIRE ET FINANCIER
 
@@ -18569,8 +18693,9 @@ Le financement de l’audiovisuel public par des crédits budgétaires, rendu en
 <!-- p. 728 -->
 <!-- entete-page: — 728 — -->
 
-<!-- tableau id=p728-t090 pages=728 unite="(en millions d’euros)" -->
-LES RESSOURCES DE L’AUDIOVISUEL PUBLIC
+<!-- tableau id=p728-t090 pages=728 -->
+- **Titre** : LES RESSOURCES DE L’AUDIOVISUEL PUBLIC
+- **Unité** : (en millions d’euros)
 
 | Ressources | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18588,8 +18713,9 @@ TOCE : taxe sur les services fournis par les opérateurs de communications élec
 
 MESURES LÉGISLATIVES RÉCENTES DANS LE DOMAINE DU FINANCEMENT
 
-<!-- tableau id=p728-t354 pages=728 unite="(en millions d’euros)" -->
-DE L’AUDIOVISUEL PUBLIC
+<!-- tableau id=p728-t354 pages=728 -->
+- **Titre** : DE L’AUDIOVISUEL PUBLIC
+- **Unité** : (en millions d’euros)
 
 | Article de loi | Mesures adoptées | Impact budgétaire prévu |
 | --- | --- | --- |
@@ -18608,16 +18734,17 @@ LFI : loi de finances initiale. TOCE : taxe sur les services fournis par les op�
 
 ## La part du produit de la TOCE affectée au financement de l’audiovisuel public a enregistré une augmentation croissante entre 2015 et 2017, mais le présent projet de loi de finances tend à inverser cette tendance.
 
-<!-- tableau id=p729-t177 pages=729 unite="(en millions d’euros)" -->
-LE PRODUIT DE LA TOCE AFFECTÉ À L’AUDIOVISUEL PUBLIC
+<!-- tableau id=p729-t177 pages=729 -->
+- **Titre** : LE PRODUIT DE LA TOCE AFFECTÉ À L’AUDIOVISUEL PUBLIC
+- **Unité** : (en millions d’euros)
 
 | Ressource | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produit total | 179,7 | 253,9 | 212,7 | 201 | 295 | 294 | 298 |
 | Part affectée à l’audiovisuel public | – | – | – | – | 139,1 | 166 | 86,4 |
-<!-- /tableau -->
 
-Source : DGMIC.
+- **Source** : DGMIC.
+<!-- /tableau -->
 
 ## Il convient d’ailleurs de rappeler qu’à l’initiative de la précédente rapporteure générale, cette part a été augmentée dans le cadre de la loi de finances pour 2017 comparé à ce qui était initialement prévu dans le projet initial.
 
@@ -18625,7 +18752,9 @@ En effet, alors que le projet de loi initialement déposé prévoyait de finance
 
 LES MODALITÉS DE FINANCEMENT DE L’AUGMENTATION DES RESSOURCES
 
-<!-- tableau id=p729-t450 pages=729 unite="(en millions d’euros)" -->
+<!-- tableau id=p729-t450 pages=729 -->
+- **Unité** : (en millions d’euros)
+
 Les modalités de financement initialement envisagées en PLF 2017
 
 DE L’AUDIOVISUEL PUBLIC EN 2017
@@ -18645,7 +18774,7 @@ DE L’AUDIOVISUEL PUBLIC EN 2017
 <!-- entete-page: — 730 — -->
 
 <!-- tableau id=p730-t071 pages=730 -->
-Les modalités de financement à l’issue de la première lecture du PLF 2017
+- **Titre** : Les modalités de financement à l’issue de la première lecture du PLF 2017
 
 | Engagements | Engagements | Financement | Financement |
 | --- | --- | --- | --- |
@@ -18666,8 +18795,9 @@ Les modalités de financement à l’issue de la première lecture du PLF 2017
 
 VENTILATION DU SURCROÎT DE RECETTES DE L’AUDIOVISUEL PUBLIC RÉSULTANT
 
-<!-- tableau id=p730-t336 pages=730 unite="(en millions d’euros)" -->
-DU PRÉSENT PROJET DE LOI DE FINANCES
+<!-- tableau id=p730-t336 pages=730 -->
+- **Titre** : DU PRÉSENT PROJET DE LOI DE FINANCES
+- **Unité** : (en millions d’euros)
 
 | Structure bénéficiaire | Variation de l’affectation de CAP (2018/2017) | Variation de l’affectation de TOCE (2018/2017) | Total |
 | --- | --- | --- | --- |
@@ -18678,17 +18808,18 @@ DU PRÉSENT PROJET DE LOI DE FINANCES
 | TV5 Monde | – 0,5 | – | – 0,5 |
 | Institut national de l’audiovisuel (INA) | – 1,1 | – | – 1,1 |
 | Total | \+ 43 | – 79,6 | – 36,5 |
-<!-- /tableau -->
 
-Source : réponses au questionnaire budgétaire du présent projet de loi de finances.
+- **Source** : réponses au questionnaire budgétaire du présent projet de loi de finances.
+<!-- /tableau -->
 
 ## Le tableau ci-dessous présente par ailleurs une synthèse de l’évolution des ressources publiques des différents acteurs depuis 2013.
 
 <!-- p. 731 -->
 <!-- entete-page: — 731 — -->
 
-<!-- tableau id=p731-t098 pages=731 unite="(en millions d’euros)" -->
-LES RESSOURCES PUBLIQUES NETTES DE L’AUDIOVISUEL PUBLIC PAR BÉNÉFICIAIRE
+<!-- tableau id=p731-t098 pages=731 -->
+- **Titre** : LES RESSOURCES PUBLIQUES NETTES DE L’AUDIOVISUEL PUBLIC PAR BÉNÉFICIAIRE
+- **Unité** : (en millions d’euros)
 
 | Opérateurs | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18714,9 +18845,9 @@ LES RESSOURCES PUBLIQUES NETTES DE L’AUDIOVISUEL PUBLIC PAR BÉNÉFICIAIRE
 | ›› | TOCE | – | – | – | 139,1 | 164,4 | 85,5 |
 | ›› | Subvention | 426 | 283,2 | 189,6 | 29,0 | 30,9 | 30,8 |
 | › TOTAL GÉNÉRAL | CAP HT+Sub | 3 803,2 | 3 761,8 | 3 781 | 3 819,8 | 3 884,0 | 3 847,0 |
-<!-- /tableau -->
 
-Source : projets annuels de performances et rapports annuels de performances 2013 à 2016 ; réponses au questionnaire du Rapporteur général.
+- **Source** : projets annuels de performances et rapports annuels de performances 2013 à 2016 ; réponses au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 #### III. LE DISPOSITIF PROPOSÉ
 
@@ -18733,8 +18864,9 @@ Celui-ci prévoit en effet que le montant précité « est indexé chaque année
 
 ## Les modalités d’évolution du montant de la CAP sont donc résumées dans le tableau ci-dessous.
 
-<!-- tableau id=p732-t180 pages=732 unite="(en euros)" -->
-ÉVOLUTION DU TARIF DE LA CAP ENTRE 2017 ET 2018
+<!-- tableau id=p732-t180 pages=732 -->
+- **Titre** : ÉVOLUTION DU TARIF DE LA CAP ENTRE 2017 ET 2018
+- **Unité** : (en euros)
 
 | Base juridique | LFI 2017 | LFI 2017 après revalorisation automatique par décret du 2 mai 2017 | PLF 2018 | PLF 2018 après revalorisation automatique par décret à venir |
 | --- | --- | --- | --- | --- |
@@ -18748,15 +18880,16 @@ Celui-ci prévoit en effet que le montant précité « est indexé chaque année
 
 Le 2° présent article, tirant les conséquences de la revalorisation automatique de la CAP, augmente de 3 202,8 à 3 214,7 millions d’euros le plancher de recettes garanties de cette taxe, soit une augmentation de 11,9 millions d’euros.
 
-<!-- tableau id=p732-t395 pages=732 unite="(en millions d’euros)" -->
-LE PLANCHER DE PRODUIT DE LA CAP EN LOI DE FINANCES INITIALE
+<!-- tableau id=p732-t395 pages=732 -->
+- **Titre** : LE PLANCHER DE PRODUIT DE LA CAP EN LOI DE FINANCES INITIALE
+- **Unité** : (en millions d’euros)
 
 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 561 | 2 652 | 2 764 | 2 903,6 | 3 028,8 | 3 149,8 | 3 214,5 | 3 202,8 | 3 214,7 |
-<!-- /tableau -->
 
-Source : réponses aux questionnaires budgétaires.
+- **Source** : réponses aux questionnaires budgétaires.
+<!-- /tableau -->
 
 #### 2. L’augmentation sensible des dégrèvements de CAP
 
@@ -18764,23 +18897,25 @@ Le 1° du présent article augmente en outre de 563,3 à 594,4 millions d’euro
 
 LE PLAFOND DE REMBOURSEMENT DES DÉGRÈVEMENTS DE CAP FIXÉ
 
-<!-- tableau id=p732-t564 pages=732 unite="(en millions d’euros)" -->
-EN LOI DE FINANCES INITIALE
+<!-- tableau id=p732-t564 pages=732 -->
+- **Titre** : EN LOI DE FINANCES INITIALE
+- **Unité** : (en millions d’euros)
 
 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 561,8 | 569,8 | 526,4 | 544,1 | 527,3 | 517 | 513,8 | 563,3 | 594,4 |
-<!-- /tableau -->
 
-Source : réponses aux questionnaires budgétaires.
+- **Source** : réponses aux questionnaires budgétaires.
+<!-- /tableau -->
 
 <!-- p. 733 -->
 <!-- entete-page: — 733 — -->
 
 Cette forte augmentation résulte de la mise en œuvre, depuis 2015, des nouveaux mécanismes d’exonération de fiscalité locale mentionnés précédemment, et dont l’impact budgétaire est mis en évidence dans le tableau ci-dessous.
 
-<!-- tableau id=p733-t159 pages=733 unite="(en millions d’euros)" -->
-DÉTAIL DES MONTANTS VERSÉS AU TITRE DES DÉGRÈVEMENTS DE CAP
+<!-- tableau id=p733-t159 pages=733 -->
+- **Titre** : DÉTAIL DES MONTANTS VERSÉS AU TITRE DES DÉGRÈVEMENTS DE CAP
+- **Unité** : (en millions d’euros)
 
 | Dégrèvement | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18788,9 +18923,9 @@ DÉTAIL DES MONTANTS VERSÉS AU TITRE DES DÉGRÈVEMENTS DE CAP
 | Dégrèvement en faveur des personnes de condition modeste au titre des droits acquis | 53 | 50 | 46 | 27 | 16,8 | nc | 15,9 |
 | Dégrèvement au titre des droits acquis en 2014/2015 | – | – | – | – | nc | nc | nc |
 | Total | 499 | 521 | 528 | 517 | 513,8 | 563,3 | 594,4 |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 Selon l’étude d’impact du présent article, du fait des mécanismes de dégrèvement de CAP qui ont été renforcés en 2014 et 2015, 15,1 % du montant théorique recouvrable ne sera pas acquitté par les redevables aux revenus limités.
 
@@ -18852,8 +18987,9 @@ L’article 7 du projet de loi de financement de la sécurité sociale pour 2018
 
 ## Le décalage d’entrée en vigueur de ces différentes dispositions aurait pour effet de créer une augmentation temporaire des recettes de la sécurité sociale à hauteur de 5,9 milliards d’euros en 2018.
 
-<!-- tableau id=p735-t347 pages=735 unite="(en millions d’euros)" -->
-AUGMENTATION DES RECETTES DE LA SÉCURITÉ SOCIALE
+<!-- tableau id=p735-t347 pages=735 -->
+- **Titre** : AUGMENTATION DES RECETTES DE LA SÉCURITÉ SOCIALE
+- **Unité** : (en millions d’euros)
 
 | Mouvements en recettes | Impact sur le solde sécurité sociale |
 | --- | --- |
@@ -18863,9 +18999,9 @@ AUGMENTATION DES RECETTES DE LA SÉCURITÉ SOCIALE
 | Exonérations de cotisations des travailleurs indépendants | – 1 884 |
 | Autres effets notamment liés à la mesure CSG | – 572 |
 | Total | 5 885 |
-<!-- /tableau -->
 
-Source : évaluation préalable du présent article.
+- **Source** : évaluation préalable du présent article.
+<!-- /tableau -->
 
 #### A. L’AUGMENTATION DU TAUX DE CONTRIBUTION SOCIALE GÉNÉRALISÉE (CSG)
 
@@ -18878,8 +19014,9 @@ Source : évaluation préalable du présent article.
 <!-- p. 736 -->
 <!-- entete-page: — 736 — -->
 
-<!-- tableau id=p736-t135 pages=736 unite="(en %)" -->
-AUGMENTATION DES TAUX DE CSG
+<!-- tableau id=p736-t135 pages=736 -->
+- **Titre** : AUGMENTATION DES TAUX DE CSG
+- **Unité** : (en %)
 
 | Assiette | Taux actuel | Taux proposé |
 | --- | --- | --- |
@@ -18887,14 +19024,15 @@ AUGMENTATION DES TAUX DE CSG
 | Revenus du patrimoine et produits de placement | 8,2 | 9,9 |
 | Sommes engagées ou produits réalisés à l’occasion des jeux | 6,9 | 8,6 |
 | Pensions de retraite, et les pensions d’invalidité | 6,6 | 8,3 |
-<!-- /tableau -->
 
-Source : article 7 du projet de loi de financement de sécurité sociale pour 2018.
+- **Source** : article 7 du projet de loi de financement de sécurité sociale pour 2018.
+<!-- /tableau -->
 
 ## L’augmentation de taux devrait générer un surcroît de recettes de 22,5 milliards d’euros pour le champ de la sécurité sociale, affectataire unique de la CSG (1).
 
-<!-- tableau id=p736-t303 pages=736 unite="(en milliards d’euros)" -->
-RENDEMENT DE LA HAUSSE DES TAUX DE CSG
+<!-- tableau id=p736-t303 pages=736 -->
+- **Titre** : RENDEMENT DE LA HAUSSE DES TAUX DE CSG
+- **Unité** : (en milliards d’euros)
 
 | Assiette | Rendement |
 | --- | --- |
@@ -18902,9 +19040,9 @@ RENDEMENT DE LA HAUSSE DES TAUX DE CSG
 | Revenus du patrimoine et produits de placement | 2,1 |
 | Sommes engagées ou produits réalisés à l’occasion des jeux | 0,1 |
 | Pensions de retraite, et les pensions d’invalidité | 4,5 |
-<!-- /tableau -->
 
-Source : Gouvernement.
+- **Source** : Gouvernement.
+<!-- /tableau -->
 
 Ce surcroît massif de recettes serait amoindri par les pertes de recettes liées à un effet de bord de l’augmentation de taux de la CSG et par les exonérations ou suppressions de cotisations sociales prévues au cours de l’exercice 2018.
 
@@ -18973,8 +19111,9 @@ Les exploitants agricoles seraient soumis à un régime identique d’exonérati
 <!-- p. 739 -->
 <!-- entete-page: — 739 — -->
 
-<!-- tableau id=p739-t098 pages=739 unite="(en millions d’euros)" -->
-TRANSFERTS DE CHARGES VERS LA SÉCURITÉ SOCIALE
+<!-- tableau id=p739-t098 pages=739 -->
+- **Titre** : TRANSFERTS DE CHARGES VERS LA SÉCURITÉ SOCIALE
+- **Unité** : (en millions d’euros)
 
 | Transferts de charges | Impact sur le solde sécurité sociale |
 | --- | --- |
@@ -18988,9 +19127,9 @@ TRANSFERTS DE CHARGES VERS LA SÉCURITÉ SOCIALE
 | Financement de 80 postes de chefs de clinique universitaires de médecine générale (CCU–MG) par l’État | 2 |
 | Mise en œuvre des frais d’assiette et de recouvrement sur les impôts recouvrés par l’État pour la sécurité sociale | – 150 |
 | Total | – 307 |
-<!-- /tableau -->
 
-Source : évaluation préalable du présent article.
+- **Source** : évaluation préalable du présent article.
+<!-- /tableau -->
 
 #### 1. La suppression de la subvention de l’État à l’Agence de la biomédecine
 
@@ -19067,8 +19206,9 @@ Les lois de financement de la sécurité sociale pour 2017 (2) et de finances re
 
 MESURES AYANT UN IMPACT POSITIF SUR LE SOLDE DE LA SÉCURITÉ SOCIALE
 
-<!-- tableau id=p742-t251 pages=742 unite="(en millions d’euros)" -->
-UNIQUEMENT EN 2017
+<!-- tableau id=p742-t251 pages=742 -->
+- **Titre** : UNIQUEMENT EN 2017
+- **Unité** : (en millions d’euros)
 
 | Mesures ayant un impact | Impact sur le solde sécurité sociale |
 | --- | --- |
@@ -19076,9 +19216,9 @@ UNIQUEMENT EN 2017
 | Acompte de taxe sur les véhicules de société (TVS) | 160 |
 | Contribution supplémentaire à la contribution sociale de solidarité des sociétés (C4S) | 400 |
 | Total | 1 279 |
-<!-- /tableau -->
 
-Source : évaluation préalable du présent article.
+- **Source** : évaluation préalable du présent article.
+<!-- /tableau -->
 
 #### 1. Le prélèvement sur les réserves de la section 3 du Fonds de solidarité vieillesse (– 719 millions d’euros)
 
@@ -19126,15 +19266,16 @@ Toutefois, cette mesure a uniquement un impact de trésorerie pour la sécurité
 
 IMPACT DE LA CONTRIBUTION SUPPLÉMENTAIRE DE C3S
 
-<!-- tableau id=p744-t313 pages=744 unite="(en millions d’euros)" -->
-SUR LE BUDGET DE LA SÉCURITÉ SOCIALE
+<!-- tableau id=p744-t313 pages=744 -->
+- **Titre** : SUR LE BUDGET DE LA SÉCURITÉ SOCIALE
+- **Unité** : (en millions d’euros)
 
 | Exercice | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
 | Gain | 400 | 0 | 0 |
-<!-- /tableau -->
 
-Source : évaluation préalable annexée au projet de loi de finances rectificative pour 2016.
+- **Source** : évaluation préalable annexée au projet de loi de finances rectificative pour 2016.
+<!-- /tableau -->
 
 ## Dès lors, il convient d’adopter de nouvelles mesures de compensation des pertes de recettes de la sécurité sociale à compter de l’exercice 2018.
 
@@ -19147,17 +19288,18 @@ Le présent article et le projet de loi de financement de la sécurité sociale 
 <!-- p. 745 -->
 <!-- entete-page: — 745 — -->
 
-<!-- tableau id=p745-t098 pages=745 unite="(en millions d’euros)" -->
-TRANSFERTS DE RECETTES VERS L’ÉTAT
+<!-- tableau id=p745-t098 pages=745 -->
+- **Titre** : TRANSFERTS DE RECETTES VERS L’ÉTAT
+- **Unité** : (en millions d’euros)
 
 | Transferts de recettes | Impact sur le solde sécurité sociale |
 | --- | --- |
 | Transfert de l’affectation du prélèvement de solidarité | – 2 567 |
 | Ajustement à la baisse de la fraction de TVA affectée à la sécurité sociale | – 1 732 |
 | Total | – 4 299 |
-<!-- /tableau -->
 
-Source : évaluation préalable du présent article.
+- **Source** : évaluation préalable du présent article.
+<!-- /tableau -->
 
 #### A. LE TRANSFERT DES RECETTES DU PRÉLÈVEMENT DE SOLIDARITÉ
 
@@ -19191,8 +19333,9 @@ Le IV du présent article prévoit qu’une fraction égale à 5,64 % du produit
 
 MESURES AYANT UN IMPACT SUR LES SOLDES
 
-<!-- tableau id=p747-t106 pages=747 unite="(en millions d’euros)" -->
-DE L’ÉTAT ET LA SÉCURITÉ SOCIALE
+<!-- tableau id=p747-t106 pages=747 -->
+- **Titre** : DE L’ÉTAT ET LA SÉCURITÉ SOCIALE
+- **Unité** : (en millions d’euros)
 
 | Mesures | Impact sécurité sociale | Impact État |
 | --- | --- | --- |
@@ -19216,9 +19359,9 @@ DE L’ÉTAT ET LA SÉCURITÉ SOCIALE
 | Transfert du prélèvement de solidarité | – 2 567 | 2 567 |
 | Ajustement de la fraction de TVA | – 1 732 | 1 732 |
 | Impact total | 0 | 4 583 |
-<!-- /tableau -->
 
-Note de lecture : les impacts négatifs sont illustrés par le signe négatif, tandis que les impacts positifs sont représentés par les chiffres positifs qui correspondent soit à une baisse de dépenses, soit à une augmentation de recettes. Source : évaluation préalable du présent article.
+- **Lecture** : les impacts négatifs sont illustrés par le signe négatif, tandis que les impacts positifs sont représentés par les chiffres positifs qui correspondent soit à une baisse de dépenses, soit à une augmentation de recettes. Source : évaluation préalable du présent article.
+<!-- /tableau -->
 
 <!-- p. 748 -->
 <!-- entete-page: — 748 — -->
@@ -19249,16 +19392,17 @@ Transfert de recettes vers l’État :
 
 ÉVOLUTION DE L’IMPACT DES RELATIONS FINANCIÈRES
 
-<!-- tableau id=p748-t492 pages=748 unite="(en milliards d’euros)" -->
-ENTRE L’ÉTAT ET LA SÉCURITÉ SOCIALE
+<!-- tableau id=p748-t492 pages=748 -->
+- **Titre** : ENTRE L’ÉTAT ET LA SÉCURITÉ SOCIALE
+- **Unité** : (en milliards d’euros)
 
 | Exercice | LFI 2013 | LFI 2014 | LFRSS 2014 LFI 2015 | LFI 2016 | LFI 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Impact État | 1 | 0,9 | 6,3 | 5,3 | 2,7 | – 4,3 |
 | Impact sécurité sociale | – 1 | – 3 | – 1,2 | 0 | – 3,0 | 0 |
-<!-- /tableau -->
 
-NB : (–) moindre dépense ou hausse de recettes, (+) augmentation des dépenses ou baisse de recettes. Source : évaluation préalable annexée au projet de loi de finances rectificative pour 2016.
+- **Note** : (–) moindre dépense ou hausse de recettes, (+) augmentation des dépenses ou baisse de recettes. Source : évaluation préalable annexée au projet de loi de finances rectificative pour 2016.
+<!-- /tableau -->
 
 ## * * *
 
@@ -19285,15 +19429,16 @@ Le présent article évalue à 20,212 milliards d’euros le montant prévisionn
 
 EXÉCUTION ET PRÉVISION DE PRÉLÈVEMENT SUR LES RECETTES
 
-<!-- tableau id=p749-t378 pages=749 unite="(en milliards d’euros)" -->
-EN FAVEUR DE L’UNION EUROPÉENNE
+<!-- tableau id=p749-t378 pages=749 -->
+- **Titre** : EN FAVEUR DE L’UNION EUROPÉENNE
+- **Unité** : (en milliards d’euros)
 
 | Année | 2016 Exécution | 2017 Prévision actualisée | 2018 Prévision |
 | --- | --- | --- | --- |
 | Montant | 19,0 | 17,9 | 20,2 |
-<!-- /tableau -->
 
-Source : annexe au présent projet de loi de finances Évaluations des voies et moyens, tome I.
+- **Source** : annexe au présent projet de loi de finances Évaluations des voies et moyens, tome I.
+<!-- /tableau -->
 
 Le PSRUE est bien une dépense au sens de la comptabilité nationale même s’il est traité budgétairement comme une moindre recette. D’ailleurs, en 2008, les prélèvements sur recettes, dont celui au profit de l’Union européenne, ont été intégrés dans la norme de dépense. De même, le II de l’article 8 du projet de loi de programmation des finances publiques pour les années 2018 à 2022 prévoit d’intégrer les prélèvements sur recettes dans la norme de dépenses totales de l’État.
 
@@ -19355,8 +19500,9 @@ Le prélèvement sur recettes porte uniquement sur les ressources propres TVA et
 
 VENTILATION DU PRÉLÈVEMENT SUR RECETTES
 
-<!-- tableau id=p751-t473 pages=751 unite="(en millions d’euros)" -->
-AU PROFIT DE L’UNION EUROPÉENNE POUR 2018
+<!-- tableau id=p751-t473 pages=751 -->
+- **Titre** : AU PROFIT DE L’UNION EUROPÉENNE POUR 2018
+- **Unité** : (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -19364,9 +19510,9 @@ AU PROFIT DE L’UNION EUROPÉENNE POUR 2018
 | dont correction britannique | 1 303 |
 | Ressource RNB | 15 775 |
 | Total | 20 212 |
-<!-- /tableau -->
 
-Source : annexe au présent projet de loi de finances Évaluations des voies et moyens, tome I.
+- **Source** : annexe au présent projet de loi de finances Évaluations des voies et moyens, tome I.
+<!-- /tableau -->
 
 Il est indiqué également dans l’exposé des motifs du présent article que la contribution française prend en compte un montant de 68 millions d’euros au titre du financement de la facilité pour les réfugiés en Turquie, conformément au certificat de contribution établissant l’échéancier de paiement envoyé par la France à la Commission européenne le 31 mars 2016.
 
@@ -19375,8 +19521,9 @@ Il est indiqué également dans l’exposé des motifs du présent article que l
 
 ## Le tableau qui suit présente l’évolution depuis 2008 du prélèvement sur recettes au profit de l’Union européenne.
 
-<!-- tableau id=p752-t127 pages=752 unite="(en milliards d’euros)" -->
-PRÉLÈVEMENT SUR RECETTES AU PROFIT DE L’UNION EUROPÉENNE DEPUIS 2008
+<!-- tableau id=p752-t127 pages=752 -->
+- **Titre** : PRÉLÈVEMENT SUR RECETTES AU PROFIT DE L’UNION EUROPÉENNE DEPUIS 2008
+- **Unité** : (en milliards d’euros)
 
 | Année | Montant |
 | --- | --- |
@@ -19509,8 +19656,9 @@ Le montant net des ressources pour le budget général s’établirait à 241,5 
 
 ## Après prise en compte des fonds de concours (3,3 milliards d’euros), le montant net des ressources pour le budget général s’élèverait à 244,8 milliards d’euros.
 
-<!-- tableau id=p757-t334 pages=757 unite="(en millions d’euros)" -->
-LES RESSOURCES DU BUDGET GÉNÉRAL DE L’ÉTAT
+<!-- tableau id=p757-t334 pages=757 -->
+- **Titre** : LES RESSOURCES DU BUDGET GÉNÉRAL DE L’ÉTAT
+- **Unité** : (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -19520,9 +19668,9 @@ LES RESSOURCES DU BUDGET GÉNÉRAL DE L’ÉTAT
 | Prélèvements sur recettes | – 60 539 |
 | Fonds de concours | \+ 3 332 |
 | Montants nets pour le budget général, y compris fonds de concours | 244 801 |
-<!-- /tableau -->
 
-Source : extraits du tableau d’équilibre de l’article 28 du présent projet de loi de finances.
+- **Source** : extraits du tableau d’équilibre de l’article 28 du présent projet de loi de finances.
+<!-- /tableau -->
 
 #### A. LES RECETTES FISCALES NETTES
 
@@ -19531,8 +19679,9 @@ En 2018, les recettes fiscales nettes du budget général s’établiraient à 2
 <!-- p. 758 -->
 <!-- entete-page: — 758 — -->
 
-<!-- tableau id=p758-t098 pages=758 unite="(en milliards d’euros)" -->
-LES RECETTES FISCALES NETTES DU BUDGET GÉNÉRAL DE L’ÉTAT 2016-2018
+<!-- tableau id=p758-t098 pages=758 -->
+- **Titre** : LES RECETTES FISCALES NETTES DU BUDGET GÉNÉRAL DE L’ÉTAT 2016-2018
+- **Unité** : (en milliards d’euros)
 
 | Recettes nettes du budget général de l’État | Exécution 2016 | Prévision révisée 2017 | Prévision 2018 |
 | --- | --- | --- | --- |
@@ -19542,9 +19691,9 @@ LES RECETTES FISCALES NETTES DU BUDGET GÉNÉRAL DE L’ÉTAT 2016-2018
 | taxe sur la valeur ajoutée (TVA) | 144,4 | 150,5 | 152,8 |
 | taxe intérieure de consommation sur les produits énergétiques (TICPE) | 15,9 | 10,4 | 13,3 |
 | dont « autres recettes fiscales » | 22,0 | 28,2 | 24,6 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances, annexe Évaluations des voies et moyens, tome I.
+- **Source** : présent projet de loi de finances, annexe Évaluations des voies et moyens, tome I.
+<!-- /tableau -->
 
 #### B. RECETTES NON FISCALES
 

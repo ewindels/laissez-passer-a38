@@ -36,7 +36,6 @@ errata:
 6 juillet 2022
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # TABLE DES MATIÈRES
 
@@ -95,7 +94,6 @@ Articles 13 et 14 : Terminal méthanier flottant – régime de création d’un
 CHAPITRE II – DISPOSITIONS RELATIVES À LA SÉCURITÉ D’APPROVISIONNEMENT EN ÉLECTRICITÉ ____________________________________________________________________________ 159
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Article 15 : Reprise temporaire des centrales à charbon _____________________________ 159
 
@@ -116,7 +114,6 @@ TITRE IV – DISPOSITIONS RELATIVES AU TRANSPORT ROUTIER DE MARCHANDISES _______
 Article 20 : Transports routiers de marchandises - Extension du mécanisme d’indexation gazole à l’ensemble des produits énergétiques ____________________________________________ 198
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # INTRODUCTION GÉNÉRALE
 
@@ -137,7 +134,6 @@ Afin de soutenir plus particulièrement le pouvoir d’achat des salariés faibl
 L’exonération prévue sera applicable aux primes versées à compter du 1er août 2022.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 L’article 2 a pour objet de baisser les cotisations sociales des travailleurs indépendants afin permettre une progression du pouvoir d’achat annuel de 550 euros pour ceux ayant un revenu équivalent au niveau du salaire minimum de croissance (SMIC). Les professionnels ainsi concernés sont les artisans, les commerçants, l’ensemble des professions libérales ainsi que les chefs d’exploitation ou d’entreprise agricole.
 
@@ -156,7 +152,6 @@ Afin d’accélérer la procédure, le contrôle de forme opéré par les direct
 Afin d’inciter les branches à négocier sur les salaires et d’assurer la conformité de leur minima au salaire minimum de croissance (SMIC), l’article 4 précise les critères de restructuration des branches. Ainsi, la difficulté structurelle pour une branche de conclure un accord garantissant que ses minima soient au niveau du SMIC devient un indice de la faiblesse de la vie conventionnelle d’une branche. Cette évolution permettra ainsi de prendre en compte l’état des négociations salariales dans une branche pour évaluer la nécessité ou non d’engager un processus de restructuration.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Les retraites et prestations sociales sont revalorisées par anticipation, par dérogation au mécanisme d’indexation sur l’inflation passée (article 5 du chapitre 2).
 
@@ -175,7 +170,6 @@ La résiliation des contrats souscrits par voie électronique est facilitée (ch
 L’article 7 vise à permettre au consommateur de résilier facilement un contrat conclu par voie électronique (sur internet et sur application mobile) afin de ne pas le maintenir captif d’un opérateur économique et de l’empêcher ainsi de souscrire à une offre plus intéressante pour lui. Le dispositif proposé consiste à obliger le professionnel qui offre aux consommateurs la possibilité de souscrire un contrat par voie électronique, de prévoir une résiliation dudit contrat selon cette même modalité. En outre, cette modalité doit être d’usage facile et direct. Cet article aura un impact vertueux sur la concurrence, permettra aux consommateurs, dans un contexte inflationniste, de résilier facilement leur contrat pour en choisir un plus avantageux, notamment en termes de prix, et contribuera à améliorer les relations entre les consommateurs et les entreprises.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 L’article 8 vise à obliger les assureurs proposant la souscription de contrats d’assurance par voie électronique couvrant des consommateurs, de prévoir une résiliation desdits contrats selon cette même modalité de façon facile, directe et permanente.
 
@@ -196,7 +190,6 @@ Ce projet de loi vise aussi à renforcer la souveraineté énergétique (titre I
 Le chapitre Ier vise à renforcer la sécurité d'approvisionnement en gaz.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 L’article 10 porte sur les stockages de gaz naturel, qui sont un maillon logistique essentiel de l'approvisionnement gazier de la France. La constitution de stocks de gaz naturel à proximité des zones de consommation lors de la période estivale permet de réduire les risques de saturation des réseaux lors des périodes hivernales de forte consommation. Les stocks de gaz naturel constituent une flexibilité permettant d’adapter l’approvisionnement à la demande des consommateurs, fortement dépendante des températures. Ils permettent de couvrir environ 50% des besoins lors des périodes de pointes de consommation. Le mécanisme de régulation des infrastructures essentielles de stockage de gaz naturel, instauré en 2018, permet d’assurer le maintien en exploitation des infrastructures de stockage de gaz naturel nécessaires pour la sécurité d’approvisionnement en gaz naturel et de garantir l’utilisation effective des capacités de stockage par les fournisseurs de gaz naturel qui les ont souscrites.
 
@@ -211,7 +204,6 @@ La mesure proposée étend la possibilité de contractualisation de capacités i
 L’article 12 vise à se prémunir des effets de la faible disponibilité des centrales nucléaires. Pour mémoire, la France dispose de 12,8 GW de capacité de production d’électricité à partir de gaz naturel. Compte-tenu de la faible disponibilité des centrales nucléaires (du fait des suites de la crise sanitaire et des problèmes de corrosion sous contrainte) et des risques sur l’approvisionnement en gaz résultant de la guerre en Ukraine, la sécurité d’approvisionnement en électricité de la France pour l’hiver à venir sera sous forte vigilance. Dans ce contexte exceptionnel, le fonctionnement normal des marchés de l’énergie pourrait ne pas suffire à assurer à la fois un niveau satisfaisant de sécurité d’approvisionnement en électricité, tout en allouant au mieux les stocks disponibles de gaz naturel si la situation de l’approvisionnement en gaz empirait. Concrètement, il pourrait être nécessaire, soit de restreindre, voire suspendre, le fonctionnement des centrales à gaz pour privilégier d’autres usages, soit, sur des périodes où l’équilibre entre l’offre et la demande en électricité serait également à risque, de réquisitionner ces centrales, pour qu’elles fonctionnent uniquement lorsque cela est estimé nécessaire à la sauvegarde du système électrique et pas à d’autres moments, afin de ne consommer que le strict nécessaire. Le présent article vise à permettre à la ministre chargée de l’énergie de prendre de telles mesures exceptionnelles, si la situation l’exige du fait de menaces sur la sécurité d’approvisionnement, en électricité ou en gaz. Il prévoit par ailleurs une indemnisation de l’exploitant dans ce cas, à hauteur de la perte matérielle directe et certaine.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 L’article 13 vise à faciliter et à accélérer l’installation d’un terminal méthanier flottant. Le marché européen du gaz naturel est marqué par une baisse importante des exportations de gaz russe vers l’Union européenne, et des risques additionnels de perturbations des flux gaziers habituels. Les possibilités d’importation de gaz naturel depuis l’Allemagne, la Belgique et la Suisse sont de ce fait réduites, ce qui restreint les capacités à la disposition des fournisseurs de gaz naturel pour assurer l’approvisionnement de leurs clients. Le raccordement d’un terminal méthanier flottant est une solution pour renforcer rapidement les capacités d’importation de gaz naturel et rétablir un système gazier permettant d’assurer l’approvisionnement des consommateurs français. Il s’agit par ailleurs d’une solution réversible, compatible avec les perspectives de baisse de la consommation de gaz naturel au cours des prochaines années.
 
@@ -224,7 +216,6 @@ L’article 14 vise à accélérer la réalisation d’un projet de terminal mé
 -une dispense d’évaluation environnementale pour le projet dans le cas où l’examen cas par cas conclurait à la nécessité de réaliser une telle évaluation en s’appuyant sur la transposition de l’article 2, paragraphe 4, de la directive 2011/92 concernant l’évaluation des incidences de certains projets publics et privés sur l’environnement ;
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 -une disposition permettant, dans l’éventualité d’une destruction d’espèces protégées ou d’habitats d’espèces protégées, d’autoriser le démarrage des travaux sans attendre la validation finale des mesures de compensation, sur la base de mesures de compensation provisoires ou d’une poursuite ultérieure des travaux d’identification des mesures de compensation ; - une disposition permettant de réaliser une partie des travaux de façon anticipée, dans des zones déjà artificialisées, sans attendre l’autorisation de l’ensemble du projet ; - une disposition permettant de simplifier le contenu du dossier de demande de l’autorisation de construire et exploiter la canalisation de transport de gaz naturel visant à raccorder le terminal méthanier flottant au réseau de transport de gaz naturel ; - une disposition visant à réduire les consultations obligatoires et à raccourcir le délai de consultation des communes concernées par la canalisation de transport de gaz naturel visant à raccorder le terminal méthanier flottant au réseau de transport de gaz naturel.
 
@@ -243,7 +234,6 @@ Le III prévoit que ces dispositions dérogatoires et exceptionnelles ne sont ap
 L’article 16 encadre les conséquences des émissions de gaz à effet de serre des centrales à charbon. La France dispose encore de deux tranches ouvertes, de 600 MW chacune, de production électrique à partir de charbon (centrale de Cordemais). Une tranche supplémentaire de 600 MW (centrale de Saint Avold) s’est arrêtée fin mars 2022 et peut techniquement redémarrer.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 La loi permet à ces tranches de fonctionner, toutefois l’article L. 311-5-3 du code de l’énergie plafonne leurs émissions de gaz à effet de serre à une valeur fixée par décret. En l’état actuel du droit, ces tranches peuvent émettre jusqu’à 600 tCO2 par MW installé entre le 1er mars et le 31 décembre 2022, puis jusqu’à 700 tCO2 par MW pour chaque année à partir de 2023. Cela correspond à des limites de fonctionnement d’environ 600 h et 700 h, respectivement, pour des centrales à charbon. Compte-tenu de la faible disponibilité des centrales nucléaires (du fait des suites de la crise sanitaire et des problèmes de corrosion sous contrainte) et des risques sur l’approvisionnement en gaz résultant de la guerre en Ukraine, la sécurité d’approvisionnement en électricité de la France pour l’hiver à venir sera sous forte vigilance. Dans ces conditions, faire fonctionner les centrales à charbon plus que ce que permet le plafond actuel permettrait de limiter le risque sur la sécurité d’approvisionnement en électricité.
 
@@ -258,7 +248,6 @@ La procédure de désignation du (des) fournisseur(s) de secours en électricit�
 La mesure envisagée vient donc combler ce manque, en confiant également à la CRE le soin de fixer les conditions équitables de ce transfert, au bénéfice du consommateur impacté par la défaillance de son fournisseur d’électricité.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 L’article 18 répond également à une recommandation de la Commission de régulation de l’énergie émise dans son rapport du 18 janvier 2018 « Evaluation du dispositif ARENH entre 2011 et 2017 » et réitérée depuis. La suppression de l’obligation d’avoir un guichet infra-annuel simplifiera le fonctionnement du dispositif ARENH (accès régulé à l’électricité nucléaire historique) et éliminera les possibilités d’arbitrages opportunistes à mi-année avec le marché de gros.
 
@@ -277,17 +266,13 @@ Le mécanisme actuel n’est plus satisfaisant au regard de deux facteurs :
 - les variations des prix des différentes énergies, qui ne sont pas identiques à celle du gazole.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 L'objectif de la mesure prévue est de permettre aux cocontractants de réviser le prix initialement convenu pour prendre en compte la variation du coût du carburant entre la date de commande et la date de réalisation de l’opération de transport. Il appartient dans ce cadre aux parties aux contrats de mentionner la part relative du carburant dans le prix global retenu au moment de la signature du contrat et l’indice de référence permettant l’indexation entre la date de signature et son exécution. Ces dispositions s'imposent quel que soit le carburant utilisé. Il est à noter que si, dans le cadre de la liberté contractuelle, les parties au contrat peuvent choisir tout indicateur qu'elles souhaitent, le Comité National Routier publie, depuis plusieurs mois, des indices d'évolution du coût du carburant GNV.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
-
-### TABLEAU SYNOPTIQUE DES CONSULTATIONS
 
 <!-- tableau id=p015-t128 pages=15 -->
-TABLEAU SYNOPTIQUE DES CONSULTATIONS
+- **Titre** : TABLEAU SYNOPTIQUE DES CONSULTATIONS
 
 | Article › 1er | Objet de l’article › Prime de partage de la valeur | Consultations obligatoires › Caisse nationale d’assurance maladie Caisse nationale d'assurance vieillesse Caisse nationale des allocations familiales Caisse nationale de solidarité pour l'autonomie Agence centrale des organismes de sécurité sociale Commission accidents du travail-maladies professionnelles du régime général de sécurité sociale Conseil central d’administration de la mutualité sociale agricole | Consultations facultatives |
 | --- | --- | --- | --- |
@@ -296,7 +281,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 <!-- tableau id=p016-t071 pages=16 -->
 | Article | Objet de l’article | Consultations obligatoires › Commission nationale de la négociation collective, de l'emploi et de la formation professionnelle | Consultations facultatives |
@@ -309,7 +293,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 <!-- tableau id=p017-t071 pages=17 -->
 | Article | Objet de l’article d’assurance, couvrant les consommateurs, souscrits par voie électronique | Consultations obligatoires | Consultations facultatives |
@@ -326,7 +309,6 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 <!-- tableau id=p018-t071 pages=18 -->
 | Article | Objet de l’article historique du fournisseur défaillant | Consultations obligatoires | Consultations facultatives |
@@ -337,12 +319,9 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
-
-### TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 <!-- tableau id=p019-t128 pages=19-20 -->
-TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
+- **Titre** : TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 | Article | Objet de l’article | Textes d’application | Administration compétente |
 | --- | --- | --- | --- |
@@ -369,15 +348,11 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
-
-### TABLEAU D’INDICATEURS
 
 <!-- tableau id=p021-t128 pages=21-22 -->
-TABLEAU D’INDICATEURS
+- **Titre** : TABLEAU D’INDICATEURS
 
 | Indicateur | Objectif et modalités de l’indicateur | Objectif visé (en valeur et/ou en tendance) | Horizon temporel de l’évaluation (période ou année) | Identification et objectif des dispositions concernées |
 | --- | --- | --- | --- | --- |
@@ -390,10 +365,8 @@ TABLEAU D’INDICATEURS
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 avec d’autres
 
@@ -406,7 +379,6 @@ consommateur de
 l’OCDE
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Au niveau global, près de 9% des saisines recevables
 
@@ -503,7 +475,6 @@ années à venir
 souscription
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 <!-- tableau id=p025-t270 pages=25 -->
 | Nombre de sanctions pénales prises | La DGCCRF est compétente pour rechercher et constater les pratiques commerciales déloyales | Réduction du |  | Article 9 |
@@ -515,7 +486,6 @@ souscription
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 # TITRE I – PROTECTION DU NIVEAU DE VIE DES FRANÇAIS
 
@@ -540,7 +510,6 @@ En effet, en décembre 2018, un dispositif de prime exceptionnelle de pouvoir d�
 [^3]: 3 Article 7 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 dans sa version initiale et modifiée par l’article 3 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 ; article 4 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 Au total, plus de 8 milliards d’euros ont été versés depuis décembre 2018, à plusieurs millions de salariés. En 2021 et 2022, au titre du dernier dispositif, plus de 500 000 établissements ont versé 2,8 milliards d’euros à 5,2 millions de salariés.
 
@@ -563,7 +532,6 @@ Au regard des données chiffrées disponibles, il apparaît que les entreprises 
 [^5]: 5 Titre IIe du livre III de la troisième partie du code du travail
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 Les données disponibles sur les effets des dispositifs précédents doivent être prises avec précaution cependant. En effet, les circonstances particulières de leur mise en œuvre, les évolutions de paramètres qui en ont modifié les limites et conditions de versement et l’absence de recul significatif sur les données ne permettent pas d’en tirer des conclusions générales sur les différents dispositifs, dont celui proposé diffère par ailleurs sur plusieurs points.
 
@@ -587,7 +555,6 @@ Même si les mesures de la loi PACTE et celles prévues par le présent projet d
 [^6]: 6 Article 4 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 #### CADRE CONSTITUTIONNEL
 
@@ -616,7 +583,6 @@ Sans objet.
 #### NÉCESSITE DE LÉGIFÉRER
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 L’exonération de cotisations et contributions sociales ou d’impositions de toute nature d’une partie de la rémunération versée aux salariés relève du champ de compétence du législateur conformément à l’article 34 de la Constitution.
 
@@ -637,7 +603,6 @@ Option 1 : reconduire pour trois ans le dispositif de prime de pouvoir d’achat
 Ce dispositif serait toutefois plus contraignant que le dispositif antérieur pour les entreprises de moins de 50 salariés. En contraignant fortement le montant des primes versées aux salariés, qui serait identique pour tous et ne pourrait plus être modulé sauf en fonction de la durée de présence, ce dispositif pourrait aller à l’encontre de l’objectif poursuivi et dissuader certains employeurs de l’utiliser.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Option 2 : reconduire le dispositif de prime de pouvoir d’achat, exonérée de prélèvements sociaux et fiscaux, sous un seul plafond de 6 000 € sans condition pour l’ensemble des entreprises quelle que soit leur taille.
 
@@ -656,7 +621,6 @@ Sur l’ensemble des périodes, toute entreprise éligible pourra verser un mont
 Toutefois, le montant maximal exonéré sera porté à 6 000 € :
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 -pour toutes les entreprises de moins de 50 salariés – au sein desquelles les dispositifs de partage de la valeur sont actuellement peu mobilisés – qui auront conclu un accord d’intéressement ou de participation au titre de l’exercice concerné ;
 
@@ -683,7 +647,6 @@ Le premier dispositif d’exonération étant temporaire, la disposition n’est
 #### 4.1.2. Articulation avec le droit international et le droit de l’Union européenne
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 La mesure relève de la seule compétence de la France.
 
@@ -712,7 +675,6 @@ Le présent article n’a pas d’impact spécifique sur les collectivités terr
 [^7]: 7 En équivalent temps plein.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 Les outils déclaratifs mis en place par l’agence centrale des organismes de sécurité sociale (ACOSS) pour la déclaration des précédentes primes exceptionnelles pourront être réutilisés, et la mesure n'implique aucune charge administrative supplémentaire pérenne.
 
@@ -747,7 +709,6 @@ Le présent article n’a pas d’impact sur les professions réglementées.
 Cette prime augmentera la rémunération des salariés concernés et permettra, à court terme, de soutenir exceptionnellement le pouvoir d’achat des salariés les plus faiblement rémunérés grâce à l’exonération complète d’impôt sur le revenu et contributions sociales. Pour rappel, les anciennes versions de la prime exceptionnelle de pouvoir d’achat (PEPA) ont permis à environ 6 millions de salariés de recevoir de leur employeur au moins une prime exceptionnelle, d’un montant moyen de 500 €. Au total, près de 8 milliards d’euros de primes ont été versés par les entreprises depuis 2018 et 2,7 milliards d’euros rien qu’entre 2021 et 2022.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 Le relèvement du plafond devrait conduire à une hausse du montant moyen versé. Il est également probable qu’un plus grand nombre de salariés soit concerné du fait de l’allègement des conditions de versement pour les entreprises de 50 salariés et plus.
 
@@ -776,10 +737,9 @@ Un suivi sera réalisé par l’ACOSS afin de pouvoir établir un bilan de la di
 #### 5.2.2. Application dans l’espace
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 <!-- tableau id=p036-t090 pages=36 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -803,7 +763,6 @@ Modalités d’application dans les départements et régions d’outre-mer :
 Les présentes dispositions ne requièrent aucune mesure d’application.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 ## Article 2 : Baisse des cotisations sociales pour les travailleurs indépendants
 
@@ -828,7 +787,6 @@ Arrêté du 19 avril 2022 relatif au relèvement du salaire minimum de croissanc
 [^10]: 10 Soit 7 816 euros nets depuis le 1er mai 2022, le SIMC ayant été revalorisé à cette date à 15 632 euros nets par an.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 mais aussi de leurs salariés (suppression des cotisations maladie et chômage) ont fortement diminué11.
 
@@ -859,7 +817,6 @@ Sans objet.
 [^15]: 15 Loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 Sans objet.
 
@@ -882,7 +839,6 @@ Le présent article vise :
 [^17]: 17 Les professionnels libéraux, mentionnés à l’article L. 640-1 du code de la sécurité sociale) relève tous, à l’exception des avocats, d’une section professionnelle de la caisse nationale d’assurance vieillesse des professions libérales (CNAVPL). Ces sections professionnelles, qui sont au nombre de dix, constituent autant de caisses en charge de la gestion de la retraite complémentaire et l’assurance invalidité décès des professions libérales : CARMF (médecins), CARCDSF (chirurgiens-dentistes et sages-femmes), CARPIMKO (auxiliaires médicaux), CAVP (pharmaciens), CAVOM (officiers ministériels et officiers publics), CPRN (notaires), CARPV (vétérinaires), CAVEC (experts-comptables et commissaires aux comptes), CAVAMAC (agents généraux d’assurance) et CIPAV (qui regroupe plus d’une vingtaine de professions mentionnées à l’article R. 641-1, 11° : psychothérapeutes, psychologues, ergothérapeutes, architectes, architectes d'intérieur, économistes de la construction, géomètres-experts, ingénieurs-conseils ...). La caisse des avocats (CBF) est, elle, indépendante de la CNAVPL. Les dix sections professionnelles et la CBF disposent chacune de leurs propres paramètres de gestion (assiette, taux de cotisation …) pour la retraite complémentaire et l’invalidité décès.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 -à rapprocher les efforts contributifs entre les travailleurs indépendants d’une part, et les salariés et fonctionnaires à faibles revenus d’autre part.
 
@@ -892,10 +848,8 @@ Ainsi, malgré la mise en place d’un taux progressif de cotisations maladie et
 
 Compte tenu des réductions de cotisations en fonction du revenu dont bénéficient aujourd’hui les indépendants (entre 0 et 110 % du plafond annuel de la sécurité sociale – PASS, soit 41 136 € en 2022 – pour la cotisation maladie, entre 0 et 140 % du PASS pour la cotisation d’allocations familiales), ainsi que des assiettes minimales qui leur sont applicables à ce niveau de revenu (40 % du PASS pour les cotisations maladie et indemnités journalières – IJ – des artisans et commerçants et pour la cotisation IJ des libéraux), un indépendant disposant d’un revenu net équivalent à 15 632 €, soit 1 SMIC annuel net au 1er mai 2022, égal à 38 % du PASS, acquitte les cotisations suivantes :
 
-##### Pour les travailleurs indépendants cotisant au réel, hors libéraux, pour un revenu égal au SMIC
-
 <!-- tableau id=p040-t456 pages=40 -->
-Pour les travailleurs indépendants cotisant au réel, hors libéraux, pour un revenu égal au SMIC
+- **Titre** : Pour les travailleurs indépendants cotisant au réel, hors libéraux, pour un revenu égal au SMIC
 
 | Risques | Taux réglementaires (%) | Taux effectifs après exonérations (%) | Montant en euros |
 | --- | --- | --- | --- |
@@ -908,10 +862,8 @@ Pour les travailleurs indépendants cotisant au réel, hors libéraux, pour un r
 | Total cotisations | 36,35 | 30,11 | 4707 |
 <!-- /tableau -->
 
-##### Pour les professionnels libéraux
-
 <!-- tableau id=p040-t638 pages=40-41 -->
-Pour les professionnels libéraux
+- **Titre** : Pour les professionnels libéraux
 
 | Risques | Taux réglementaires (%) | Taux effectifs après exonérations (%) | Montant en euros |
 | --- | --- | --- | --- |
@@ -926,12 +878,9 @@ Pour les professionnels libéraux
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
-
-##### Pour les chefs d’exploitation ou d’entreprise agricole à titre principal ou exclusif pour un revenu égal au SMIC
 
 <!-- tableau id=p041-t199 pages=41 -->
-Pour les chefs d’exploitation ou d’entreprise agricole à titre principal ou exclusif pour un revenu égal au SMIC
+- **Titre** : Pour les chefs d’exploitation ou d’entreprise agricole à titre principal ou exclusif pour un revenu égal au SMIC
 
 | Risques | Taux réglementaires (%) | Taux effectifs après exonérations (%) | Montant en euros |
 | --- | --- | --- | --- |
@@ -957,7 +906,6 @@ Dès lors, pour baisser les cotisations au niveau souhaité, il est possible d�
 -Ou les cotisations d’assurance maladie maternité et invalidité décès. A noter que les taux de cotisation d’assurance maladie des artisans commerçants et professionnels libéraux sont différents : jusqu’à 6,35% pour les premiers et 6,50% pour les seconds. Quant au taux se rapportant aux indemnités journalières, il est actuellement de 0,85% pour les artisans et commerçants et de 0,3% pour les libéraux (pour ces derniers, ce taux a été créé par la LFSS 2021 et la cotisation est par ailleurs plafonnée : pas de cotisation calculée sur la fraction de revenus supérieurs à 3 PASS). Le taux de cotisation correspondant à la couverture des indemnités journalières des artisans commerçants (0,85%) est, contrairement aux professionnels libéraux, juridiquement intégré au taux maladie (le pouvoir règlementaire ne fixe qu’un seul taux). - De ce fait, le niveau et la nature des cotisations réduites pour ces deux catégories ne peuvent être parfaitement identiques. Le barème de la cotisation maladie des non-salariés agricoles est identique à celui des professionnels libéraux avec un taux progressif de 1,5% à 6,5% pour les revenus allant jusqu’à 110% du PASS (taux de 6,5% au-delà). La cotisation IJ maladie des non-salariés agricoles est forfaitaire avec un montant appelé de 180 € en 2022.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -976,7 +924,6 @@ En outre, sur la base des revenus constatés en 2019, le coût total de ce scén
 Ce scénario permet également à un travailleur indépendant dont le revenu net est inférieur ou égal au SMIC (15 632 €) de bénéficier d’une baisse de cotisations d’environ 550 €. Le gain serait ensuite décroissant et nul au-delà de 60% du PASS.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 Toutefois, dans la mesure où les cotisations d’assurance vieillesse ont un caractère contributif et s’appliquent sur une assiette minimale fixée à 11,5% du PASS, le gain serait fixe et non proportionnel au revenu pour tous les indépendants dont le revenu est inférieur à 11,5% du PASS et qui verraient leurs cotisations minimales diminuer. En outre, il n’est pas cohérent d’exonérer des cotisations sociales fixées à un niveau minimal pour garantir l’ouverture des droits. Plus généralement, il est préférable de ne pas réduire les cotisations à caractère contributif et affectées à l’assurance vieillesse, alors que les travailleurs indépendants acquittent encore, au niveau du SMIC, des cotisations d’assurance maladie qui ont été supprimées pour les mêmes niveaux de revenus pour les employeurs et les salariés.
 
@@ -1001,7 +948,6 @@ Situation actuelle Situation proposée
 [^19]: 19 Article L. 241-13 du code de la sécurité sociale
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 <!-- tableau id=p044-t071 pages=44 -->
 | Artisans et commerçants | - 0-40% PASS : 0,85% à 4,01 % - 40-110% PASS : 4,01 % à 7,2% - 110% à 5 PASS : 7,2% - > 5 PASS : 6,50% (Minimale : 40% du PASS) | - 0-40% PASS : 0,5% - 40-60% PASS : 0,50% à 4,50% - 60 à 110% PASS : 4,50% à 7,2% - 110% à 5 PASS : 7,2% - > 5 PASS : 6,50% (Minimale : 40% du PASS) |
@@ -1010,7 +956,6 @@ Situation actuelle Situation proposée
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 Evolution du Taux maladie TI hors PL
 
@@ -1057,7 +1002,6 @@ Ces réductions ne sont en revanche pas cumulables avec d’autres dispositifs d
 [^22]: 22 Pour Mayotte : ordonnance n°96-1122 du 20 décembre 1996 et décret n°2011-2085 du 30 décembre 2011 relatif à l'exonération générale sur les bas salaires et au taux des cotisations et de la contribution sociales applicables à Mayotte ; Pour SPM : ordonnance 77-1102 du 236 septembre 1977, Loi d’orientation pour l’Outre-Mer n°2000-
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 Dans les faits, compte tenu des paramètres respectifs de ces dispositifs, cette nouvelle réduction bénéficiera aux cotisants commençant, leur activité ne bénéficiant pas ou pas totalement de l’exonération ACRE, et dont l’assiette forfaitaire s’élève à 19% du PASS (40% pour les cotisations maladie).
 
@@ -1082,7 +1026,6 @@ Le présent article modifie le code de la sécurité sociale et en particulier l
 #### 4.1.2. Articulation avec le droit international et le droit de l’Union européenne
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 La mesure relève de la seule compétence de la France.
 
@@ -1111,7 +1054,6 @@ Le présent article a un impact sur toutes les catégories de travailleurs indé
 Dans la mesure où les praticiens et auxiliaires médicaux libéraux et conventionnés (PAMC) avec un régime d’assurance maladie bénéficient d’une prise en charge par l’assurance maladie du paiement d’une partie des cotisations sociales assises sur la part des revenus issus d’une activité conventionnée, leur reste à charge est déjà de 0,1% sur les cotisations d’assurance maladie. Aussi, en l’absence de cotisation payée, même si la réduction sera applicable, elle n’aura pas d’effet sur les cotisations effectivement payées, soit un effet similaire au cas des publics exonérés. Ainsi, dans ce cas, la baisse du taux de cotisation pour un montant de 17 M€ réduira les coûts pour l’assurance maladie.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 Au niveau individuel, les cotisations maladie pour un indépendant avec un revenu net de 15 632€ baisseront d’environ 550€ ; le gain effectif de revenu, compte tenu de la hausse de revenu net engendrée sera légèrement inférieur du fait des effets retour. Le gain moyen est quant à lui d’environ 240€.
 
@@ -1124,7 +1066,6 @@ Au niveau individuel, les cotisations maladie pour un indépendant avec un reven
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 - TNSA : 296 000 (79 % des TNSA)
 
@@ -1221,7 +1162,6 @@ Sur la base des revenus 2019, l’impact budgétaire de cette mesure, hors micro
 [^1]: 1 0 000
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 S’agissant des micro-entrepreneurs, un coût supplémentaire devrait résulter de l’ajustement de leur taux global de cotisation et de contribution « de manière à garantir un niveau équivalent entre le taux effectif des cotisations et des contributions sociales versées et celui applicable aux mêmes titres aux revenus des travailleurs indépendants » (article L. 613-7 du code de la sécurité sociale) pour un montant d’environ 120 M€.
 
@@ -1250,7 +1190,6 @@ La mise en œuvre pour les cotisations dues au titre de 2022 nécessitera par ai
 Le présent article n’a pas d’impact direct sur l’emploi et le marché du travail.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 #### 4.5.2. Impacts sur les personnes en situation de handicap
 
@@ -1287,7 +1226,6 @@ Conformément à l’article L. 200-3 du code de la sécurité sociale, la Caiss
 Conformément à l’article L. 612-1 du code de la sécurité sociale, le Conseil de la protection social des indépendants (CPSTI) a été saisi pour avis le 24 juin 2022 et a rendu un avis favorable le 29 juin 2022.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 Conformément à l’article L. 723-12 du code rural et de la pêche maritime, la Caisse centrale de la mutualité sociale agricole (CCMSA) a été saisie pour avis le 24 juin 2022 et a rendu un avis favorable le 29 juin 2022.
 
@@ -1310,7 +1248,7 @@ Pour les micro-entrepreneurs, la baisse de taux prévue par voie règlementaire 
 Ces dispositions s’appliquent en France, sur les territoires suivants :
 
 <!-- tableau id=p052-t680 pages=52-53 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1330,14 +1268,12 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 #### 5.2.3. Textes d’application
 
 En application des dispositions législatives prévues, un décret simple précisera les taux et modalités de réduction de ces taux.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 ## Article 3 : Favoriser la diffusion de l’intéressement
 
@@ -1356,7 +1292,6 @@ La loi n°2020-734 du 17 juin 2020 relative à diverses dispositions liées à l
 Les accords d'intéressement sont conclus pour une durée comprise entre un an et trois ans. Jusqu’au 1er janvier 2020, ils ne pouvaient être conclus que pour une durée fixée à trois ans. Une expérimentation pour permettre la conclusion d’accords d’une durée comprise entre 1 et 3 ans a été menée du 1er janvier 2020 au 30 juin 2020, dans le cadre de la loi n° 2019-1146 de financement de la sécurité sociale pour 2020. L’expérimentation a été prorogée jusqu’au 31 août 2020 par l’ordonnance n° 2020-385 du 1er avril 2020 avant d’être pérennisée à compter du 09 décembre 2020 dans la loi n° 2020-1525 du 07 décembre 2020 d’accélération et de simplification de l’action publique.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 Les accords d’épargne salariale (intéressement, participation et plans d’épargne salariale) font l’objet d’un dépôt obligatoire sur la plateforme Téléaccord du ministère du travail. Ce dépôt conditionne, pour les entreprises comme pour les salariés, le bénéfice des exonérations fiscales et sociales.
 
@@ -1369,7 +1304,6 @@ Le site « Mon-interessement.urssaf.fr », développé en 2020 par l’Agence ce
 La mesure s’inscrit en conformité avec le principe constitutionnel de participation défini au huitième alinéa du préambule de la Constitution de 1946 qui dispose que « Tout travailleur participe par l’intermédiaire de ses délégués, à la détermination collective des conditions de travail ainsi qu’à la gestion des entreprises ».
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 #### CADRE CONVENTIONNEL
 
@@ -1394,7 +1328,6 @@ S’agissant de la durée des accords d’intéressement, la durée maximale de 
 Le cadre législatif actuel ne prévoit qu’une seule procédure de contrôle et de validation. Aussi, instaurer une simplification de cette procédure nécessite de prendre une mesure du même niveau de norme en vue de prévoir une nouvelle voie de contrôle en amont de ces accords.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 #### OBJECTIFS POURSUIVIS
 
@@ -1417,7 +1350,6 @@ Par ailleurs, afin d’inciter toutes les entreprises à mettre en place de l’
 [^23]: 23 Source : Dares, résultats n°19, 28 avril 2022, Données - Participation, intéressement et épargne salariale en 2020
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 La rédaction de l’accord d’intéressement peut être vécue comme un obstacle, notamment par certains dirigeants de très petites entreprises (TPE) qui ne peuvent pas recourir aux services d’un conseil pour respecter le cadre juridique imposé. Le coût et le temps passés à la rédaction de l’accord constituent l’un des principaux freins à la mise en place de ce dispositif. Pour atteindre l’objectif de généralisation aux entreprises de moins de 50 salariés, rappelé par les pouvoirs publics, la simplicité de mise en œuvre du dispositif est essentielle notamment dans les TPE dépourvues de services des ressources humaines.
 
@@ -1438,7 +1370,6 @@ Une option envisageable pour favoriser la mise en place de l’intéressement da
 Pour assouplir davantage l’intéressement et inciter à sa mise en place, une option envisageable aurait été de permettre la conclusion d’accords d’intéressement pour une durée indéterminée. Mais il semble compliqué pour une entreprise de définir des objectifs de performance précis sur le très long terme et la loi prévoit déjà la possibilité de reconduire tacitement un accord arrivé à échéance si l’accord le prévoit.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 #### OPTION RETENUE
 
@@ -1461,7 +1392,6 @@ Le présent article modifie le code du travail et notamment les articles L. 3312
 La mesure relève de la seule compétence de la France.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 #### IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -1486,7 +1416,6 @@ Enfin, la mesure permettant le développement d’une logique d’accord-type au
 [^26]: 26 « Les effets d’incitation à l’intéressement », Economie et Statistique n° 257, septembre, pp. 45-56. Fakhfakh, F. and Perotin, V. (2000), ‘The effects of profit-sharing schemes on enterprise performance in France’, Economic Analysis 3(2), 93–111.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 Pour les autres accords, la suppression du contrôle de forme dans un délai d’un mois pour les accords d’épargne salariale aura pour effet de raccourcir d’un mois le délai global d’examen préalable.
 
@@ -1515,7 +1444,6 @@ Le présent article participe à favoriser le partage de la valeur à destinatio
 Le présent article n’a pas d’impact spécifique sur les personnes en situation de handicap.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 #### 4.5.3. Impacts sur l’égalité entre les femmes et les hommes
 
@@ -1548,7 +1476,6 @@ Conformément à l’article L. 200-3 du code de la sécurité sociale, ont ét�
 Conformément à l’article L. 723-12 du code rural et de la pêche maritime, le Conseil d’administration de la CCMSA a été consulté et a rendu un avis favorable le 29 juin 2022.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 #### MODALITÉS D’APPLICATION
 
@@ -1571,7 +1498,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Un décret en Conseil d’Etat devra être pris pour définir l’autorité administrative compétente pour l’examen de la conformité du dépôt et pour préciser le fonctionnement du processus dématérialisé ainsi que les conditions permettant de garantir le caractère acquis des exonérations (absence de fraude documentaire notamment).
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 ## Article 4 : Inciter les branches professionnelles à négocier (salaires/classifications)
 
@@ -1600,7 +1526,6 @@ En l’état actuel du droit, le non-respect du SMIC n’apparait pas un critèr
 [^30]: 30 Une grille salariale fixe pour chaque niveau de classification (coefficient) le montant minimal conventionnel de salaire applicable dans la branche (taux horaire, montant mensuel ou annuel, selon les branches).
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 Toutefois, la rédaction actuelle du texte n’apparait pas suffisamment précise pour utiliser la difficulté à signer des accords garantissant des minima au niveau du SMIC comme indice de faiblesse de la vie conventionnelle, permettant ainsi de restructurer des branches sur cette base.
 
@@ -1621,7 +1546,6 @@ Selon l’article 55 de la Constitution de 1958, « les traités ou accords rég
 Au niveau international, le droit du travail est surtout marqué par les conventions élaborées dans le cadre de l’organisation internationale du travail (OIT) lesquelles forment un véritable droit international du travail. Cette autorité du droit international lie aujourd’hui la France, qu’ils s’agissent d’accords bilatéraux ou de conventions multilatérales.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 Plus de cent conventions de l’OIT ont été ratifiées par la France. Ces conventions de l’OIT couvrent un vaste champ matériel : libertés fondamentales (Conv.n°105 de 1957, n°87 de 1948, n°98 de 1949), emploi et chômage (Conv. n°122 de 1964, n°142 de 1975). Plusieurs conventions sont consacrées aux salaires, ainsi la convention n°95 de 1949 relative à la protection des salaires ou encore la Convention n°131 de 1970 relative à la fixation des salaires. Les conventions de l’OIT sont directement appliquées par les juges français et l’emportent sur les règles nationales contraires31 .
 
@@ -1646,7 +1570,6 @@ Dans ce contexte inflationniste, tout l’enjeu pour les branches est de réussi
 [^32]: 32 CEDH, 21 nov. 2006 et 12 nov.2008, Demir et Baykara.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 Afin d’inciter les partenaires sociaux à négocier et conclure régulièrement sur les salaires, la faiblesse du nombre d’accords garantissant des minima conventionnels au niveau du SMIC pourrait devenir un élément caractérisant la faiblesse de la vie conventionnelle d’une branche.
 
@@ -1673,7 +1596,6 @@ Cette option a été écartée car la restructuration des branches demande de mo
 #### OPTION RETENUE
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 La faiblesse du nombre d’accords garantissant des minimas conventionnels au moins au niveau du SMIC est retenue comme élément d’appréciation du critère légal relatif à l’atonie conventionnelle d’une branche, pouvant conduire à engager une procédure de fusion du champ d'application des conventions collectives d'une branche avec celui d'une branche de rattachement présentant des conditions sociales et économiques analogues.
 
@@ -1700,7 +1622,6 @@ Le Parlement européen et le Conseil peuvent adopter soit des mesures encouragea
 Par conséquent, la mesure n’est pas contraire aux règles fixées par les traités ou en découlant.
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 Elle respecte également la Charte sociale européenne signée à Turin le 18 octobre 1961 et la Charte communautaire des droits sociaux fondamentaux des travailleurs de 1989.
 
@@ -1737,7 +1658,6 @@ Le présent article pourra renforcer l’attractivité de certains secteurs, en 
 Le présent article n’a pas d’impact spécifique sur les personnes en situation de handicap.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 #### 4.5.3. Impacts sur l’égalité entre les femmes et les hommes
 
@@ -1774,7 +1694,6 @@ Les nouvelles règles prévues par le présent article entrent en vigueur le len
 #### 5.2.2. Application dans l’espace
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 Les dispositions du présent article seront applicables dans les collectivités relevant de l’article 73 de la Constitution ainsi que dans les collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, qui sont soumis au principe de l’identité législative.
 
@@ -1787,7 +1706,6 @@ En revanche, dans les collectivités de Polynésie française et de Nouvelle-Cal
 Les présentes dispositions ne requièrent aucune mesure d’application.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 ### CHAPITRE II – REVALORISATION ANTICIPÉE DE PRESTATIONS SOCIALES
 
@@ -1810,7 +1728,6 @@ En revanche, une majorité des régimes complémentaires de retraite, et notamme
 - La revalorisation des prestations qui intervient au 1er avril de l’année N correspond quant à elle à la progression de la valeur moyenne de l’IPCHT publié par l’INSEE sur la période de février l’année précédente (N-1) à janvier de l’année considérée (N) par rapport à la valeur moyenne de l’indice sur la période de février de l’année N-2 à janvier de l’année N-1. Cela concerne la plupart des prestations de sécurité sociale, notamment les prestations familiales, les pensions d’invalidité, les rentes d’incapacité permanente et les plafonds d’éligibilité à la complémentaire santé solidaire.
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 Les minima sociaux, notamment le revenu de solidarité active (RSA) et le revenu de solidarité (RSO), l’allocation aux adultes handicapées (AAH) et la prime d’activité, mais aussi les allocations de solidarité telles que l’allocation de solidarité spécifique (ASS), l’allocation équivalent retraite (AER) ou l’allocation temporaire d’attente (ATA), l’allocation versée aux jeunes en établissement pour l’insertion dans l’emploi (EPIDE), l’allocation versée dans le cadre du contrat d’engagement jeune (CEJ), ainsi que l’allocation ponctuelle versée en application de l’article L.5131-5 du code du travail, la garantie jeune, ainsi que les sommes versées au titre de la rémunération des stagiaires de la formation professionnelle, sont revalorisés au 1er avril.
 
@@ -1829,7 +1746,6 @@ Enfin, la revalorisation de l’aide à la vie familiale des anciens travailleur
 La fin de l’année 2021, et plus encore le début de l’année 2022, sont marqués par une nette accélération des prix. Alors que les prix évoluaient jusqu’au début de l’automne 2021 à un rythme annualisé de l’ordre de 1½ %, et que la prévision pour l’année 2022 était étayée sur cette base sur un chiffre de 1,5 % en moyenne annuelle au sens de l’IPCHT, l’inflation a augmenté jusqu’à un taux de 5,3% en glissement annuel à fin mai (évolution de la valeur de l’indice entre le mois M de l’année N-1 et le mois M de l’année N).
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 #### CADRE CONSTITUTIONNEL
 
@@ -1854,7 +1770,6 @@ Les maitres contractuels de l’enseignement privé sous contrat bénéficient, 
 [^33]: 33 Ces agents publics relèvent pour leur retraite du régime général pour la base (CNAV) et de l’Agirc-Arrco ou l’Ircantec pour la retraite complémentaire. Conformément au principe de parité entre les maitres du privé et les enseignants du public, la loi 2005-5 du 5 janvier 2005 relative à la situation des maitres des établissements
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 #### OBJECTIFS POURSUIVIS
 
@@ -1873,7 +1788,6 @@ d’enseignement privé sous contrat a créé un régime public de retraite obli
 [^34]: 34 Ces pensions n’ont en conséquence pas été revalorisées depuis plusieurs années.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 des prix, corrigée de l’éventuel écart à la prévision retenue l’année précédente pour la revalorisation de ces prestations, régime qui prévalait jusqu’en 2016.
 
@@ -1894,14 +1808,11 @@ Cette hausse anticipée du montant des prestations constituera une avance sur le
 Le tableau ci-dessous présente une comparaison du niveau de vie relatif des retraités par rapport à la population générale d’une part et à la population des actifs d’autre part :
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 #### Tableau 1
 
-##### Évolution du pouvoir d’achat relatif des retraités sur la dernière décennie
-
 <!-- tableau id=p078-t099 pages=78 -->
-Évolution du pouvoir d’achat relatif des retraités sur la dernière décennie
+- **Titre** : Évolution du pouvoir d’achat relatif des retraités sur la dernière décennie
 
 |  | niveau de vie moyen des retraités rapporté à celui de l’ensemble de la population | pension nette moyenne de l'ensemble des retraités rapportée au revenu d'activité net moyen |
 | --- | --- | --- |
@@ -1917,9 +1828,9 @@ Le tableau ci-dessous présente une comparaison du niveau de vie relatif des ret
 | 2019 | 101,30% | 62,90% |
 | 2020 | 102,80% | 63,80% |
 | 2021 | 102,50% | 63,60% |
-<!-- /tableau -->
 
-Source : COR, rapport 2021
+- **Source** : COR, rapport 2021
+<!-- /tableau -->
 
 Les pensions de retraite ont été revalorisées de 1,1% au 1er janvier 2022, tandis que le Smic a augmenté de 5,85% depuis octobre 2021, les autres salariés bénéficient des négociations annuelles.
 
@@ -1934,7 +1845,6 @@ Ainsi, cette option n’est pas pertinente dans un contexte où les règles actu
 S’agissant du taux de la revalorisation anticipée à retenir, une option aurait été de s’appuyer sur des prévisions pour anticiper ce que seront les revalorisations réglementaires applicables en 2023, à législation inchangée. Cette option comporte toutefois des inconvénients, notamment le fait qu’asseoir un taux de revalorisation anticipée sur une prévision pourrait conduire théoriquement à un coefficient de revalorisation négatif aux dates actuellement en vigueur à législation inchangée, ce qui n’est pas permis par la loi, si les prévisions s’avéraient ex post trop élevées. Par conséquent, le différentiel entre l’avance de revalorisation et le taux applicable aux dates initialement prévues, engendrerait dans une telle situation un coût pérenne et une dégradation de la trajectoire à moyen terme des finances publiques.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 #### OPTION RETENUE
 
@@ -1955,7 +1865,6 @@ En termes de mise en œuvre opérationnelle, la date de paiement effectif des pe
 [^35]: 35 Les maitres contractuels de l’enseignement privé sous contrat bénéficient, en plus de la retraite de base et la retraite complémentaire, d’un régime additionnel obligatoire, bénéficiant aujourd’hui à environ 60 000 maitres retraités pour environ 105 M€ de prestations versées.
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 #### 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -1982,7 +1891,6 @@ Par conséquent, le champ d’application et l’organisation de la protection s
 [^36]: 36 Les caisses ayant en charge la gestion des quatre régimes spéciaux suivant prévoient le paiement de la retraite à terme échu : la caisse de retraite et de prévoyance des clercs et employés de notaires (CRPCEN), la Caisse d’assurance vieillesse, invalidité et maladie des cultes (CAVIMAC), les Caisse des dépôts et consignations assurant la gestion des retraites des Mines et de la Banque de France.
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 Elle respecte également la Convention européenne de sauvegarde des droits de l’homme et des libertés fondamentales signée le 4 novembre 1950 et entrée en vigueur le 3 septembre 1953.
 
@@ -1998,10 +1906,8 @@ Cette mesure consistant en une avance sur les revalorisations à venir en 2023, 
 
 #### Tableau 2
 
-##### Impact macroéconomique de la mesure, en milliards d’euros, en droits constatés 9
-
 <!-- tableau id=p081-t404 pages=81 -->
-Impact macroéconomique de la mesure, en milliards d’euros, en droits constatés 9
+- **Titre** : Impact macroéconomique de la mesure, en milliards d’euros, en droits constatés 9
 
 |  | 2022 | 2023 |
 | --- | --- | --- |
@@ -2022,7 +1928,6 @@ Impact macroéconomique de la mesure, en milliards d’euros, en droits constat�
 [^37]: 37 Les chiffres indiqués dans les tableaux correspondent à un impact en droits constatés (rattachement de la dépense aux mois au titre desquels les prestations sont versées, soit six mois en 2022 et trois mois supplémentaires en 2023 pour les prestations revalorisées en avril), et non en décaissements (comptabilité budgétaire, qui conduirait à retenir un impact de cinq mois sur 2022 et de quatre mois sur 2023 pour les prestations revalorisées en avril, les décaissements étant effectués au début du mois suivant le mois de droit).
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 #### 4.2.2. Impacts sur les entreprises
 
@@ -2039,7 +1944,7 @@ En effet, les dépenses supplémentaires induites par la mesure au titre des pen
 Impacts macroéconomiques et par financeur de la mesure en 2022, en milliards d’euros, en
 
 <!-- tableau id=p082-t362 pages=82 -->
-droits constatés38
+- **Titre** : droits constatés38
 
 | Impacts macroéconomiques en droits constatés, en Md€ | Etat et collectivités territoriales* | Sécurité sociale | Ménages |
 | --- | --- | --- | --- |
@@ -2053,13 +1958,12 @@ droits constatés38
 | › RSA, RSO, prime d'activité | -0,4 |  | 0,4 |
 | › Bourses nationales du second degré | -0,05 |  | 0,05 |
 
-* En 2021, les dépenses de RSA ont été couvertes à 13 % par l’Etat et à 87 % par les collectivités territoriales. Les modalités de couverture par l’Etat du surcroît de dépenses 2022 induit par la revalorisation anticipée des prestations ne sont pas encore arrêtées, le montant indiqué dans le tableau ci-dessus correspond au surcroit total de dépenses de RSA, tous financeurs publics confondus.
+- **Note** : * En 2021, les dépenses de RSA ont été couvertes à 13 % par l’Etat et à 87 % par les collectivités territoriales. Les modalités de couverture par l’Etat du surcroît de dépenses 2022 induit par la revalorisation anticipée des prestations ne sont pas encore arrêtées, le montant indiqué dans le tableau ci-dessus correspond au surcroit total de dépenses de RSA, tous financeurs publics confondus.
 <!-- /tableau -->
 
 [^38]: 38 Les chiffres indiqués dans les tableaux correspondent à un impact en droits constatés (rattachement de la dépense aux mois au titre desquels les prestations sont versées, soit 6 mois en 2022 et 3 mois en 2023 pour les prestations revalorisées en avril), et non en décaissements (comptabilité budgétaire, qui conduirait à retenir un impact de 5 mois sur 2022 et de 4 mois sur 2023 pour les prestations revalorisées en avril, les décaissements étant effectués au début du mois suivant le mois de droit.
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 ** Sur le champ des pensions de retraites, les dépenses supplémentaires induites par la mesure de revalorisation anticipée s’élèvent au total à 4,9 Md€ en 2022 sur le champ ROBSS. Le Service des retraites de l’Etat et certains régimes spéciaux étant équilibrés par une subvention ou une dotation de l’Etat, une part de ces dépenses (1,2 Md€) sera in fine à la charge de l’Etat. L’effet sur le solde ROBSS sera en conséquence limité à 3,7 Md€.
 
@@ -2086,12 +1990,11 @@ La mesure ne comporte aucune charge administrative supplémentaire pérenne pour
 #### 4.5.1. Impacts sur la société
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 Plus de 18 millions de retraités, 1,6 million de titulaires d’une rente AT-MP39 et 0,8 million de bénéficiaires d’une pension d’invalidité seront concernés par la revalorisation anticipée. 6 millions de familles bénéficieront d’une hausse des prestations familiales. Cette mesure permet de soutenir le pouvoir d’achat des personnes bénéficiaires de prestations sociales, soit environ 1,9 million de foyers au RSA, environ 4,5 millions de foyers bénéficiaires de la prime d’activité (certains ayant aussi du RSA ou de l’AAH), et environ 1,2 million de bénéficiaires de l’AAH. Une part de ces personnes cumule plusieurs prestations et bénéficiera donc de la mesure à plusieurs titres.
 
 <!-- tableau id=p084-t238 pages=84 -->
-S’agissant des bénéficiaires d’allocations pour l’emploi et l’insertion professionnelle :
+- **Titre** : S’agissant des bénéficiaires d’allocations pour l’emploi et l’insertion professionnelle :
 
 | Revalorisation anticipée 4 % au 1er juillet 2022 | Nombre de bénéficiaires | Commentaires nombre de bénéficiaires | Commentaires nombre de bénéficiaires |
 | --- | --- | --- | --- |
@@ -2116,7 +2019,6 @@ S’agissant des bénéficiaires d’allocations pour l’emploi et l’insertio
 [^39]: 39 Accidents du travail et maladies professionnelles.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 <!-- tableau id=p085-t071 pages=85 -->
 | AER 09/10 |  |  |  |
@@ -2151,7 +2053,6 @@ La mesure conduit à augmenter les prestations sociales et minima sociaux versé
 Les conséquences pour les particuliers sont variables selon la prestation concernée et la situation spécifique des bénéficiaires.
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 Cette mesure permet de soutenir le pouvoir d’achat des personnes bénéficiaires de prestations sociales, soit environ 1,9 million de foyers au RSA (certains ayant aussi la prime d’activité), environ 4,5 millions de foyers bénéficiaires de la prime d’activité (certains ayant aussi du RSA ou de l’AAH), et environ 1,2 million de bénéficiaires de l’AAH (certains ayant aussi la prime d’activité).
 
@@ -2162,7 +2063,7 @@ Cette mesure permet de soutenir le pouvoir d’achat des personnes bénéficiair
 Le tableau 3 ci-dessous présente les effets de la mesure pour un retraité dont la pension
 
 <!-- tableau id=p086-t246 pages=86 -->
-s’établissait à 1200 € en 2021.
+- **Titre** : s’établissait à 1200 € en 2021.
 
 |  | Montant mensuel 2021 | Montant mensuel après revalorisation du 1er janvier 2022 | Montant mensuel après revalorisation du 1er juillet 2022 | Impact de la revalorisation de 4% au 1er juillet | Ecart entre le montant de la pension au 31/12/21 et au 01/07/22 |
 | --- | --- | --- | --- | --- | --- |
@@ -2180,10 +2081,9 @@ Impact de la mesure pour les familles avec enfants
 Les familles peuvent bénéficier de minima sociaux, si leur niveau de ressources les y rend éligibles et de prestations familiales, dont le montant varie selon la composition familiale, l’âge des enfants et les ressources du ménage. Le tableau 4 ci-dessous illustre l’impact mensuel d’une revalorisation de 4% des prestations pour une famille avec deux enfants à charge (selon 2 cas : présence d’un enfant de moins de
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 <!-- tableau id=p087-t115 pages=87 -->
-3 ans, ou de deux enfants de plus de 14 ans) et pour 3 niveaux de ressources (revenu de chacun des parents équivalent à 0,5 Smic, à 1 Smic et à 2 Smic)
+- **Titre** : 3 ans, ou de deux enfants de plus de 14 ans) et pour 3 niveaux de ressources (revenu de chacun des parents équivalent à 0,5 Smic, à 1 Smic et à 2 Smic)
 
 | Couple avec deux enfants à charge dont 1 enfant | Depuis le 1er janvier 2022 à moins de 3 ans et l'autre entre 3 et 6 ans | après revalorisation de 4% au 1er juillet 2022 à moins de 3 ans et l'autre entre 3 et 6 ans | Impact de la revalorisation de 4% au 1er juillet 2022 à moins de 3 ans et l'autre entre 3 et 6 ans |
 | --- | --- | --- | --- |
@@ -2233,7 +2133,6 @@ Les minima sociaux ainsi que la prime d’activité sont des prestations différ
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 #### Tableau 7
 
@@ -2244,7 +2143,7 @@ professionnelle
 Le tableau ci-dessous présente le gain mensuel maximal induit par la mesure de
 
 <!-- tableau id=p088-t260 pages=88 -->
-revalorisation anticipée pour les allocataires de ces prestations
+- **Titre** : revalorisation anticipée pour les allocataires de ces prestations
 
 |  | Avant revalorisation | Après revalorisation | Gain maximal potentiel |
 | --- | --- | --- | --- |
@@ -2259,7 +2158,6 @@ revalorisation anticipée pour les allocataires de ces prestations
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 #### Tableau 8
 
@@ -2289,7 +2187,6 @@ Le calcul de son évolution se décompose de la façon suivante :
 L’application de ce coefficient de +4,0% aboutirait à une hausse de 5,98 % du montant des bourses de collège et de lycée entre les rentrées scolaires 2021 et 2022.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 <!-- tableau id=p090-t076 pages=90 -->
 | Avec revalorisation juillet 2021 |  | RS 2021 | Avec revalorisation › BMAF cumulée de 5,8% au 1er juillet 2021 | Variation › RS22/RS21 |
@@ -2335,7 +2232,6 @@ Le présent article n’a pas d’impact sur l’environnement.
 #### CONSULTATIONS MENÉES
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 Conformément à l’article L. 200-3 du code de la sécurité sociale, ont été consultés et ont émis un avis favorable sur cet article le Conseil de la CNAM (avis du 30 juin 2022), le Conseil d’administration CNAF (avis du 28 juin 2022), la Commission des accidents du travail et des maladies professionnelles (avis du 30 juin 2022), le Conseil d’administration de l’ACOSS (avis du 30 juin 2022), le Conseil d’administration de la CNAV (avis du 30 juin 2022).
 
@@ -2355,10 +2251,8 @@ Conformément à l’article L. 2271-1 du code du travail, la Commission nationa
 
 Les nouvelles règles prévues par le présent article entrent en vigueur à compter du 1er juillet 2022.
 
-#### 5.2.2. Application dans l’espace
-
 <!-- tableau id=p091-t602 pages=91 -->
-5.2.2. Application dans l’espace
+- **Titre** : 5.2.2. Application dans l’espace
 
 | Départements d'Outre mer | Départements d'Outre mer |
 | --- | --- |
@@ -2370,7 +2264,6 @@ Les nouvelles règles prévues par le présent article entrent en vigueur à com
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 Autres (Polynésie française, Nouvelle-Calédonie, Wallis-et-Futuna, TAAF) Mesure non applicable
 
@@ -2379,7 +2272,6 @@ Autres (Polynésie française, Nouvelle-Calédonie, Wallis-et-Futuna, TAAF) Mesu
 Les présentes dispositions ne requièrent aucune mesure d’application.
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 ## Annexe : prestations concernées
 
@@ -2394,12 +2286,10 @@ o Allocations familiales o Complément familial et complément familial majoré 
 - Prestation partagée d’éducation de l’enfant o Allocation d’éducation de l’enfant handicapé o Allocation de rentrée scolaire o Allocation forfaitaire versée en cas de décès d’un enfant
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 -Tarifs unitaires de la prestation spécifique de restauration scolaire (DOM et Mayotte) - Allocation de congé-solidarité - Majoration forfaitaire pour enfant à charge - Les cotisations et salaires ayant donné lieu à un versement de cotisations jusqu’au 30 juin 2022 servant de base au calcul des pensions de vieillesse dont l’entrée en jouissance est postérieure à cette même date - Capital décès - Allocation de cessation anticipée d’activité des travailleurs de l’amiante (ACAATA) - Complémentaire santé solidaire et aide médicale de l’Etat. - Allocation versée aux jeunes en EPIDE - Allocation versée dans le cadre du contrat d’engagement jeune, ainsi que l’allocation ponctuelle versée en application de l’article L. 5131-5 du code du travail - Garantie jeune - Rémunération des stagiaires de la formation professionnelle
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 ## Article 6 : Bouclier loyers et anticipation des APL
 
@@ -2435,7 +2325,6 @@ Le R0 est revalorisé au 1er janvier selon l’indice des prix à la consommatio
 Les forfaits de ressources pris en compte pour calculer l’aide personnelle au logement versée aux allocataires étudiants sont revalorisés chaque année au 1er janvier sur la base de l’évolution de l’indice de référence de loyer (dernier IRL connu au moment de la revalorisation de janvier c’est-à-dire celui publié le 15 octobre (IRL T3)) et arrondis à la centaine d’euro la plus proche.
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 La revalorisation des paramètres de ressources des APL relève du domaine règlementaire : D. 823-17 et D. 822-21 du CCH. Le Gouvernement envisage une revalorisation anticipée au 1er juillet 2022 du montant forfaitaire R0 du barème locatif ordinaire de 4,0 %, comme ce qui est prévu pour les autres prestations sociales ainsi qu’une revalorisation du forfait de ressources étudiant du montant de l’IRL plafonné, conformément aux dispositions prévues dans le présent projet d’article.
 
@@ -2454,7 +2343,6 @@ En dehors des zones tendues, lors de la signature d’un nouveau contrat de loca
 [^40]: 40 Article 17 de la loi du 6 juillet 1989: «zones d'urbanisation continue de plus de 50 000 habitants où il existe un déséquilibre marqué entre l'offre et la demande de logements, entraînant des difficultés sérieuses d'accès au logement sur l'ensemble du parc résidentiel existant, qui se caractérisent notamment par le niveau élevé des loyers, le niveau élevé des prix d'acquisition des logements anciens ou le nombre élevé de demandes de logement par rapport au nombre d'emménagements annuels dans le parc locatif social». Les communes comprises dans ces zones sont fixée par le décret n° 2015-650 du 10 juin 2015 relatif aux modalités de mise en œuvre du dispositif d'encadrement du niveau de certains loyers et modifiant l'annexe à l'article R.* 366-5 du code de la construction et de l'habitation et correspond à la liste des communes annexée au décret n° 2013-392 du 10 mai 2013 relatif au champ d'application de la taxe annuelle sur les logements vacants instituée par l'article 232 du code général des impôts.
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 Ainsi, dans les zones tendues, lorsque le logement fait l’objet d’une nouvelle location, le loyer du nouveau contrat ne peut pas excéder le montant du dernier loyer appliqué au précédent locataire. Cependant, si ce dernier loyer n’a pas fait l’objet d’une révision annuelle depuis moins d’un an, le bailleur peut revaloriser le loyer en fonction de la variation de l’indice de référence des loyers, publié trimestriellement par l’institut national de la statistique et des études économiques (INSEE).
 
@@ -2473,7 +2361,6 @@ Les parties peuvent, par ailleurs, convenir, par une clause expresse au contrat 
 Hors zones de tension du marché locatif, la réévaluation du montant du loyer au renouvellement du contrat de location n’est possible que lorsque le loyer est manifestement sous-évalué. Le bailleur propose alors au locataire un nouveau loyer par référence aux loyers habituellement constatés dans le voisinage pour des logements comparables. La procédure contradictoire permettant cette réévaluation est fixée par l’article 17-2 de la loi du 6 juillet 1989 précitée.
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 Dans les zones tendues, des aménagements sont prévus par le décret d’application de l’article 18 de la loi du 6 juillet 1989 lequel fixe le montant maximum de réévaluation du loyer manifestement sous-évalué au renouvellement du bail.
 
@@ -2498,7 +2385,6 @@ Par ailleurs, les articles L. 353-9-3 et L. 442-1 du CCH prévoient qu'en cas de
 [^41]: 41 Organismes d’habitation à loyer modéré.
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 La révision des loyers en fonction de la variation de l’IRL est par ailleurs prévue à l’article L. 411-11 du code rural pour les locaux d’habitation dans le cadre du fermage.
 
@@ -2525,10 +2411,9 @@ Sans objet.
 L'IRL publié chaque trimestre par l'Insee correspond à la moyenne, sur les douze derniers mois, de l'indice des prix à la consommation hors tabacs et hors loyers (article 17-1 de la loi 89-462 du 6 juillet 1989 issu de l’article 9 de la loi n° 2008-111 du 8 février 2008 pour le pouvoir d’achat). Il se déduit de l’indice du même trimestre de l’année précédente en appliquant à ce dernier la moyenne sur douze mois glissants de l’évolution annuelle de l'indice des prix à la consommation hors tabac et hors loyers arrondie à deux décimales. Les variations de l’IRL suivent donc, de manière décalée et lissée, les variations de l’IPC. Une accélération de la hausse des prix à la consommation a pu être observée au cours du premier semestre 2022, l’indice des prix à la consommation étant passé de 2,9 % en janvier à 5,2 % en mai. Cette inflation est due principalement à une forte augmentation des prix de l’énergie et de certains matériaux, qui s’est étendue ensuite aux prix des services, de l'alimentation et des produits manufacturés. Compte tenu de l’augmentation de l’inflation, les derniers IRL connus font état d’une forte augmentation de l’indice des références des loyers, sa variation annuelle au premier trimestre 2022 étant de 2,48% contre 1,61 % au quatrième trimestre 2021 et 0,83% au troisième trimestre 2021. Selon les prévisions, cette tendance à la hausse devrait se poursuivre au deuxième trimestre 2022 (chiffres publiés en juillet 2022) où la variation de l’IRL pourrait atteindre environ 3,55 % (soit un niveau jamais atteint par cet indice), puis aux trimestres suivants, avec un IRL qui pourrait atteindre 4,5 % à 5 % en glissement annuel au T4.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 <!-- tableau id=p100-t357 pages=100 -->
-Derniers IRL connus
+- **Titre** : Derniers IRL connus
 
 | Trimestre | Année | Date de publication au JO | Valeur de l’IRL | Variation annuelle |
 | --- | --- | --- | --- | --- |
@@ -2549,7 +2434,6 @@ Or, comme mentionné supra, l’IRL sert de base pour réviser les loyers des lo
 Dans le parc privé, la révision annuelle des loyers se fait, à la date convenue par les parties ou à la date anniversaire du contrat, en fonction de l’IRL choisi par les parties ou, à défaut, du dernier IRL publié à cette date en application de l’article 17-1 de la loi du 6 juillet 1989. Dans le parc social, la révision des loyers intervient à ce jour au 1er janvier de chaque année en fonction de l’IRL du deuxième trimestre de l’année précédente en application des articles L. 353-9-3 du CCH pour les logements conventionnés à l’APL et L. 442-1 du CCH, pour les logements non conventionnés appartenant aux OHLM. Cette révision à l’IRL s’applique également dans le cadre de dispositifs prévoyant une politique des loyers spécifique (articles L. 445-3 et L. 445-3-1 du CCH).
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 L’application de ces dispositions dans un fort contexte inflationniste est susceptible de se traduire par une forte augmentation de loyers dont devront s’acquitter les locataires, tant dans le parc privé que dans le parc social. Ainsi, dans le parc privé, pour les baux dont la date anniversaire ou le terme annuel se situe entre le 17 ou 18 avril et le 17 ou 18 juillet, les loyers peuvent être revalorisés de 2,48 %, contre une revalorisation de 0,12 % en 2021.
 
@@ -2564,7 +2448,6 @@ Anticiper la date de revalorisation au 1er juillet permet d’accompagner les m�
 Le taux de la revalorisation anticipée des APL, et du plafond d’évolution de l’IRL sur un an est fixé à 3,5 %. Ce taux de 3,5% est très proche des prévisions d’IRL disponibles pour le deuxième trimestre 2022.
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 Il est aussi prévu de revaloriser en parallèle par anticipation les paramètres de ressources de l’APL par voie réglementaire, sur le taux de 3,5 % fixé pour l’IRL du troisième trimestre et sur un taux de 4,0 % pour le R0.
 
@@ -2585,7 +2468,6 @@ Pour le parc privé, par dérogation au deuxième alinéa de l’article 17-1 de
 Elle s’appliquerait aussi à la révision des loyers pour les locaux d’habitation dans le cadre du fermage prévu à l’article L. 411-11 du code rural et de la pêche maritime et pour celle du montant des redevances et du prix de vente des biens dans le cadre de la location-accession prévue à l’article 7 de la loi n° 84-595 du 12 juillet 1984 définissant la location-accession à la propriété immobilière.
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 Pour le parc social, cette dérogation s’appliquerait aux modalités de révision de loyers dans les logements conventionnés à l’APL prévues à l’article L. 353-9-3 du CCH et à celles dans les logements non conventionnés appartenant aux OHLM prévues à l’article L. 442-1 du même code. Enfin, elle s’appliquerait aux dispositions de l’article L. 353-9-2 du CCH relatif à la fixation des loyers maximaux des logements conventionnés à l’APL et aux articles L. 445-3 et L. 445-3-1 du CCH relatifs aux dispositifs prévoyant une politique des loyers spécifique.
 
@@ -2614,7 +2496,6 @@ Sans objet - Disposition uniquement nationale.
 #### 4.2.1. Impacts macroéconomiques
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 ##### a) Revalorisation des APL
 
@@ -2645,7 +2526,6 @@ D’après les Comptes du logement, les loyers versés à des bailleurs privés 
 [^42]: 42 En effet, d’après le rapport des Comptes du logement, les loyers versés par les locataires en 2020 étaient de 78,4 Mds€, dont 53,6 Mds€ dans le parc privé, et 24,8 Mds€ dans le parc social : https://www.statistiques.developpement-durable.gouv.fr/rapport-du-compte-du-logement-2020
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 ##### a) Revalorisation des APL
 
@@ -2680,7 +2560,6 @@ Les dispositions envisagées n’ont pas d’impact sur l’activité des servic
 Les dispositions envisagées visent à modérer la révision des loyers dans les parcs locatifs privé et social dans un contexte d’accélération d’inflation des prix à la consommation et donc d’évolution à la hausse significative de l’IRL et en parallèle à augmenter par anticipation les APL. Elles contribuent ainsi à maintenir le pouvoir d’achat des consommateurs, en particulier ceux ayant les revenus ou le niveau de vie le plus faible.
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 #### 4.5.2. Impacts sur les personnes en situation de handicap
 
@@ -2703,7 +2582,7 @@ L’impact de la revalorisation anticipée des APL au 1er juillet 2022 est de l�
 Avec les mêmes hypothèses de ressources et de loyer, pour la mesure globale intégrant les paramètres modifiés par voie réglementaire, dont la revalorisation du paramètre R0 à 4%, l’impact est de l’ordre de +14 € par mois pour une personne isolée et de +23 € par mois pour un ménage avec 3 enfants à charge.
 
 <!-- tableau id=p106-t565 pages=106-107 -->
-Cas type en zone II - AL
+- **Titre** : Cas type en zone II - AL
 
 | AL locative zone II | Base ressources | Loyer | Aide janvier 2022 | Aide juillet 2022 | Avantage revalo juillet sans R0 |
 | --- | --- | --- | --- | --- | --- |
@@ -2725,7 +2604,6 @@ Cas type en zone II - AL
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 ##### b) Mesure dérogatoire sur les loyers
 
@@ -2734,7 +2612,6 @@ L’impact du plafonnement de l’évolution de l’IRL sur l’augmentation des
 Le plafonnement de la hausse l’IRL et des loyers a, à l’inverse, pour effet de faire augmenter moins vite les revenus des bailleurs que ce que permettait le mécanisme d’indexation Le parc locatif privé détenu par des personnes physiques se répartit pour moitié environ entre des grands propriétaires, détenant 5 logements ou plus, et des petits et moyens propriétaires, détenant de 1 à 4 logements en location, d’après une étude récente de l’Insee. En particulier, les petits propriétaires sont relativement nombreux : 8 % du parc locatif est détenu par des ménages avec un seul logement en location, et 18 % par des ménages avec deux logements en location. Cependant, les propriétaires ont bénéficié ces dernières années d’une dynamique de prix très positive, qui a contribué à accroître leur patrimoine en valeur. L’indice des prix Notaires-Insee indique ainsi que les prix ont augmenté de 25 % en 5 ans (entre le T4 2016 et le T4 2021).
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 Par ailleurs, d’après les Comptes du logement, les loyers versés à des bailleurs privés personnes morales représentaient 1,4 Md€ en 2020. Pour ces bailleurs, le plafonnement du glissement annuel de l’IRL à 3,5 % représente un manque à gagner pouvant aller jusqu’à 14 M€ par an (par rapport à scénario de référence où le glissement annuel est de 4,5 %).
 
@@ -2761,7 +2638,6 @@ Concernant les dispositions sur les APL :
 -Conformément à l’article L. 200-3 du code de la sécurité sociale, le conseil d’administration de la caisse nationale des allocations familiales a été consulté et a rendu un avis favorable le 28 juin 2022. - Conformément à l’article L. 723-12 du code rural et de la pêche maritime, le conseil d’administration de la caisse centrale de mutualité sociale agricole a été consulté et a rendu un avis favorable le 29 juin 2022.
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 -Conformément à l’article R. 361-2 du code de la construction et de l’habitation, le conseil national de l’habitat a été consulté et a rendu un avis favorable le 27 juin 2022.
 
@@ -2794,7 +2670,6 @@ La loi du 6 juillet 1989 précitée est rendue applicable au département de May
 Concernant les APL, un arrêté modifiant l’arrêté du 27 septembre 2019 modifié relatif au calcul des aides personnelles au logement et de la prime de déménagement sera nécessaire pour préciser les valeurs.
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 # TITRE II – PROTECTION DU CONSOMMATEUR
 
@@ -2819,7 +2694,6 @@ Les pratiques de certains professionnels consistant à complexifier abusivement 
 L’article L. 121-6 du code de la consommation dispose en effet que, pour déterminer si une pratique commerciale est agressive, doit être pris, notamment, en considération : « Tout obstacle non contractuel important ou disproportionné imposé par le professionnel lorsque le consommateur souhaite faire valoir ses droits contractuels, et notamment celui de mettre fin au contrat ou de changer de produit ou de fournisseur ».
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 Néanmoins, l’appréciation de ces pratiques doit être réalisée au cas par cas : par conséquent, les pratiques agressives visant à entraver l’exercice du droit de mettre fin au contrat ne sont pas évidentes à caractériser. Aussi, l’interdiction de ces pratiques n’est pas assez précise pour contraindre les professionnels à faciliter la résiliation des contrats souscrits en ligne. Il en résulte une certaine insécurité juridique pour les professionnels, qui ont du mal à savoir à partir de quand un parcours un peu long de résiliation en ligne pourrait être considéré comme « disproportionné » et de nature à « limiter la liberté de conduite du consommateur ».
 
@@ -2838,7 +2712,6 @@ Ce bouton, permet au consommateur d’être dirigé sur une page de confirmation
 [^43]: 43 Gesetz für faire Verbraucherverträge Vom 10 August 2021, Bundesgesetzblatt 2021 Teil I Nr. 53 vom 17 August 2021
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 Le non-respect de ces dispositions est sanctionné par la possibilité pour le consommateur de résilier le contrat à tout moment et sans préavis.
 
@@ -2865,7 +2738,6 @@ Des pratiques visant à complexifier la résiliation de contrats souscrits en li
 Il est proposé d’adopter une nouvelle disposition imposant aux professionnels de prévoir une modalité de résiliation en ligne qui soit facilement et directement accessible.
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 Le dispositif proposé consiste à obliger le professionnel qui offre aux consommateurs la possibilité de souscrire un contrat par voie électronique, de prévoir une résiliation dudit contrat selon cette même modalité, grâce à un accès facile, directe et permanent, sous réserve que le consommateur puisse résilier son contrat en application du droit commun44.
 
@@ -2888,7 +2760,6 @@ Les contractants peuvent mettre unilatéralement fin à un contrat à durée ind
 [^44]: 44 Un contrat à durée déterminée doit être exécuté jusqu’à son terme conformément à l’article 1212 du code civil.
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 La disposition prévoit qu’un décret sera pris pour définir les modalités de présentation et d’utilisation de cette fonctionnalité dédiée, afin notamment de déterminer la nécessité de son accès via le compte personnel, le nombre de clics maximum et la position du bouton sur le site ou l’application.
 
@@ -2915,7 +2786,6 @@ Cette mesure aura pour effet de favoriser la concurrence entre les entreprises. 
 Cette mesure aura essentiellement un impact sur les contrats de fourniture de services souscrits par voie électronique. Les contrats de vente à exécution instantanée ne seront pas concernés par cette disposition portant sur la résiliation des contrats.
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 Les contrats de fourniture de services souscrits selon d’autres modalités n’entrent pas dans le champ d’application de cette loi, dès lors, l’impact portera uniquement sur le secteur du e-commerce.
 
@@ -2952,7 +2822,6 @@ Cette mesure n’aura pas d’impact sur l’égalité entre les femmes et les h
 #### 4.5.4. Impacts sur la jeunesse
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 Cette mesure n’aura pas d’impact sur la jeunesse en tant que telle, mais pourra bénéficier notamment à de jeunes consommateurs.
 
@@ -2985,7 +2854,6 @@ Les dispositions entreront en vigueur à une date prévue par le décret d’app
 Les présentes dispositions s’appliquent sur l’ensemble du territoire français.
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 Dans les collectivités régies par le principe de l'identité législative (Guadeloupe, Guyane, Martinique, La Réunion, Mayotte, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon), ces dispositions sont applicables de plein droit. Aucune adaptation n’apparaît nécessaire.
 
@@ -2998,7 +2866,6 @@ Les modalités de présentation et d’utilisation de la fonctionnalité de rés
 Le décret sera soumis à consultation au sein du Conseil national de la consommation.
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 ## Article 8 : Résiliation en « trois clics » des contrats d’assurance, couvrant les consommateurs, souscrits par voie électronique
 
@@ -3017,7 +2884,6 @@ Ainsi, depuis près de vingt ans, de nombreuses lois ont été prises pour encad
 - la loi n° 2019-733 du 14 juillet 2019 introduisant la résiliation à tout moment après la première année de souscription pour les contrats de complémentaire santé et la simplification des modalités de résiliation, l’assuré pouvant résilier par lettre simple ou sur tout autre support durable. Cette dernière loi a par ailleurs prévu, à la différence du droit général de la consommation, un principe de symétrie des modalités de souscription et de résiliation des contrats d’assurance. Autrement dit, l’assureur est obligé d’offrir un mode de résiliation similaire à celui de la souscription. Pour parachever cet édifice, et dans la mesure où désormais sur 150 millions de contrats d’assurance, environ 10% des contrats sont souscrits entièrement en ligne, il apparaît nécessaire d’imposer des obligations renforcées aux assureurs dans la droite ligne de ce qui sera prévue par le droit général de la consommation, mais adaptées aux particularismes du secteur de l’assurance. En particulier, les assurés consommateurs peuvent se heurter à des difficultés pratiques pour résilier leur contrat en ligne compte tenu des multiples canaux de souscription des contrats d’assurances. La mesure impose ainsi un accès facile et permanent à un « bouton » de résiliation pour les contrats d’assurance conclus par voie électronique, et ce, dans l’ambition que l’assuré consommateur puisse résilier, dès lors qu’il en a le droit, aussi facilement qu’il a souscrit son contrat.
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 La préservation de la liberté du choix du consommateur et de sa capacité à faire jouer la concurrence est une condition déterminante pour la préservation de son pouvoir d’achat.
 
@@ -3040,7 +2906,6 @@ En l’état actuel, les articles L. 113-14 du code des assurances, L. 221-10-3 
 [^45]: 45 Gesetz für faire Verbraucherverträge, vom 10. August 2021.
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 Toutefois, pour gagner en effectivité s’agissant des contrats conclus par voie électronique, il apparaît désormais nécessaire d’aligner les conditions pratiques de la résiliation sur celles de la souscription et d’imposer aux assureurs de fournir un accès facilité et permanent à un bouton de résiliation pour que l’assuré consommateur puisse, s’il le souhaite et dès lors qu’il en a le droit, résilier son contrat dans des conditions proches de celles de la souscription.
 
@@ -3061,7 +2926,6 @@ Il s’agit d’une modalité supplémentaire obligatoire de résiliation qui n�
 La mesure adapte la mesure du droit général de la consommation, prévue au présent projet de loi et qui ne s’applique pas aux contrats des services financiers conformément à l’article L. 221-2 du code de la consommation, aux contrats d’assurance, qui seront en conséquence les seuls contrats issus des services financiers impactés par cette mesure. Cette mesure veille à ce que le parcours en ligne de résiliation soit facile, direct et permanent, grâce à une « fonctionnalité dédiée ». Contrairement à la mesure prévue pour le droit général de la consommation, la proposition ne prévoit pas un arrêté pour définir les modalités de cette fonctionnalité dédiée. En raison de leur organisation particulière en réseau, la souscription de contrats d’assurance s’effectue par de multiples canaux qui disposent de spécificités dont il faut tenir compte.
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
 
 En revanche, des discussions pourront être menées dans le cadre du Comité consultatif du secteur financier, qui réunit notamment les professionnels de l’assurance et les consommateurs, pour tirer les conséquences de la réforme et, le cas échéant, déterminer un formalisme dans un cadre autorégulé. Cette solution est d’autant plus préférable que les organismes d’assurance se sont engagés, ces dernières années, dans un processus de dématérialisation qu’elles peinent à totalement achever.
 
@@ -3091,7 +2955,6 @@ En tout état de cause, elle est en conformité avec le droit de l’Union europ
 #### 4.2.1. Impacts macroéconomiques
 
 <!-- p. 123 -->
-<!-- pied-page: 123 -->
 
 Cette mesure aura pour effet de renforcer la concurrence entre les entreprises d’assurance dans le prolongement de l’extension du principe de la résiliation infra-annuelle pour les contrats couvrant les consommateurs telle qu’elle a été consacré par un avis du Comité consultatif du secteur financier (CCSF) du 29 avril 2022, ce qui permettra, dans un contexte inflationniste, d’avoir un effet favorable sur les prix en faveur du pouvoir d’achat des consommateurs.
 
@@ -3122,7 +2985,6 @@ Ces mesures auront un impact sur les particuliers car elles permettront, en faci
 En vertu de l’article L. 614-2 du code monétaire et financier, la consultation du Comité consultatif de la législation et de la réglementation financières (CCRLF) est obligatoire. Le CCLRF a rendu un avis favorable sur ce projet le 27 juin 2022.
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 #### MODALITÉS D’APPLICATION
 
@@ -3149,7 +3011,6 @@ En revanche, des discussions pourront être menées dans le cadre du Comité con
 Enfin, l’Autorité de contrôle prudentiel et de résolution dispose, grâce à ses pouvoirs généraux de sanction du secteur de l’assurance (L. 612-1 du code monétaire et financier), des moyens nécessaires pour faire respecter cette obligation.
 
 <!-- p. 125 -->
-<!-- pied-page: 125 -->
 
 ### CHAPITRE II – LUTTE CONTRE LES PRATIQUES COMMERCIALES ILLICITES
 
@@ -3170,7 +3031,6 @@ S’agissant des échanges d’informations entre la DGCCRF et les autres corps 
 Le droit positif ne prévoit pas de dispositif général d’échange d’informations entre les agents de la DGCCRF et les officiers et agents de police judiciaire. Un tel dispositif n’existe que pour certaines matières : en matière de contrefaçon (article L. 512-21 du code de la consommation), dans le cadre de la lutte contre les activités lucratives non déclarées portant atteinte à l'ordre public et à la sécurité publique (article L. 214-4 du code de la sécurité intérieure) ou de la lutte contre le dopage (article L. 232-20 du code du sport).
 
 <!-- p. 126 -->
-<!-- pied-page: 126 -->
 
 S’agissant de la nouvelle procédure d’injonction numérique, la loi n° 2020-1508 du 3 décembre 2020 portant diverses dispositions d'adaptation au droit de l'Union européenne en matière économique et financière a donné à la DGCCRF de nouveaux pouvoirs afin de lutter plus efficacement contre les offres en ligne qui portent manifestement atteinte aux intérêts économiques des consommateurs ainsi qu’à leur sécurité et dont les auteurs ne répondent pas aux injonctions administratives de la DGCCRF de se mettre en conformité et de cesser leurs pratiques. Ainsi, le nouvel article L. 521-3-1 du code de la consommation permet à la DGCCRF d’intervenir immédiatement, dans l’univers numérique, en ordonnant aux prestataires de service de l’information (moteurs de recherche, fournisseurs d’accès à internet, bureaux d’enregistrement, etc…) un certain nombre de mesures en fonction de la gravité des faits : un message d’avertissement lorsque le consommateur se rend sur le site internet pour les manquements et infractions mineures,  et pour les infractions punies d’au moins deux ans d’emprisonnement le déréférencement ou encore la suppression du nom de domaine.
 
@@ -3185,7 +3045,6 @@ L’expérience montre que les pratiques commerciales déloyales sont particuli�
 Ainsi, la protection du pouvoir d’achat suppose d’abord de lutter efficacement contre les pratiques commerciales déloyales qui produisent leurs effets, c’est-à-dire qui conduisent les consommateurs à effectivement souscrire un contrat. Ces pratiques ont un impact négatif sur le pouvoir d’achat des victimes contractantes dans la mesure où elles se retrouvent engagées financièrement, parfois de manière significative. Les nouvelles dispositions sont donc nécessaires pour sanctionner plus sévèrement ces pratiques.
 
 <!-- p. 127 -->
-<!-- pied-page: 127 -->
 
 La protection du pouvoir d’achat suppose également de lutter contre certains types d’« arnaques » organisées, qui portent une atteinte significative et manifeste aux intérêts économiques des consommateurs. Il s’agit notamment des arnaques à la rénovation énergétique qui sont organisées par un groupe de personnes et qui associent plusieurs personnes physiques et morales tout au long de la chaîne de commercialisation des dispositifs d’économie d’énergie. Tel est aussi le cas des fraudes au compte personnel de formation (CPF) ou des arnaques de certains pronostiqueurs sportifs.
 
@@ -3200,7 +3059,6 @@ A l’exception de certaines matières, ce n’est que dans le cadre de leur dro
 Un dispositif général d’échange d’informations entre les agents de la DGCCRF et les officiers et agents de la police judiciaire existait pourtant dans le code de la consommation mais a disparu du fait des modifications de rédaction intervenues dans le cadre de la recodification de ce code en 2016 et a laissé place à deux dispositifs limités et incomplets. Il devrait être rétabli.
 
 <!-- p. 128 -->
-<!-- pied-page: 128 -->
 
 S’agissant du principe du contradictoire lorsqu’une injonction numérique est ordonnée à un prestataire de service de l’information (PSI) pour respecter le secret de l’enquête, l’injonction numérique prise en application de l’article L. 521-3-1 du code de la consommation est notifiée à l’opérateur qui n’a pas déféré à une injonction administrative ou qui ne peut être identifié. Cet opérateur, lorsqu’il est identifié, bénéficie des garanties liées au respect du principe du contradictoire. Une fois la mesure définitive prise par la DGCCRF, celle-ci est notifiée ensuite aux PSI afin qu’ils exécutent la mesure ordonnée - déréférencement, suppression de noms de domaine, blocage d’accès au site internet, etc.
 
@@ -3221,7 +3079,6 @@ En outre, les injonctions administratives sous astreinte pour pratiques commerci
 [^46]: 46 Ou « mise au pilori ».
 
 <!-- p. 129 -->
-<!-- pied-page: 129 -->
 
 Enfin, les injonctions numériques ne prévoient pas la possibilité de publier une « injonction numérique » prévue à l’article L. 521-3-1 du code de la consommation.
 
@@ -3242,7 +3099,6 @@ La première circonstance aggravante est applicable lorsque la pratique a donné
 La deuxième circonstance aggravante est applicable lorsque la pratique a été commise en bande organisée, le quantum de la peine d’emprisonnement encourue étant alors porté à sept ans, comme ce qui est déjà prévu pour le délit de tromperie (article L. 454-3 du code de la consommation).
 
 <!-- p. 130 -->
-<!-- pied-page: 130 -->
 
 L’article d’habilitation à légiférer par ordonnance a pour objet de permettre l’échange d’informations entre les agents de la DGCCRF et les officiers et agents de police judiciaire, de clarifier les modalités de mises en œuvre de l’injonction numérique et de renforcer les actions de communication de la DGCCRF sur les suites données à ses enquêtes afin de mieux sensibiliser les consommateurs (name and shame).
 
@@ -3271,7 +3127,6 @@ En outre, le code de la consommation, le code de commerce et le code de procédu
 - la transaction-injonction en matière de pratique anticoncurrentielle mentionnée à l’article L. 464-9 du même code ;
 
 <!-- p. 131 -->
-<!-- pied-page: 131 -->
 
 - l’introduction dans le code de la consommation d’une extension aux agents de la CCRF du dispositif prévu à l’article 11 du CPP modifiée par la loi pour la confiance dans l’institution judiciaire au bénéfice des officiers de police judiciaire.
 
@@ -3292,7 +3147,6 @@ Les mesures envisagées dans l’ordonnance contribueront à donner un plein eff
 Ces mesures ont pour effet d’assainir le marché en luttant contre des entreprises qui s’enrichissent au moyen de pratiques déloyales concurrençant les entreprises ayant des pratiques vertueuses et fragilisant la confiance des consommateurs envers tout un secteur (compte personnel formation CPF, travaux dans la rénovation énergétique). La DGCCRF est chargée d’une mission de régulation et de contrôle pour garantir un fonctionnement efficace et loyal des marchés. Elle assure à ce titre la protection des consommateurs et des entreprises. Cette mission se décline en trois axes complémentaires : loyauté de la concurrence, protection économique des consommateurs ainsi que sécurité et conformité des produits et des services de consommation. L’objectif qui guide son action est de contribuer à l’efficacité économique, au bénéfice des consommateurs et de la compétitivité des entreprises.
 
 <!-- p. 132 -->
-<!-- pied-page: 132 -->
 
 Cette mission s’exerce de manière transverse à l’ensemble des secteurs d’activité, ce qui garantit l’efficacité et la lisibilité de l’action publique. À cet égard, la DGCCRF est l’interlocuteur de référence pour les consommateurs.
 
@@ -3321,7 +3175,6 @@ Ces mesures n’auront pas d’impact sur les services administratifs.
 #### IMPACTS SOCIAUX
 
 <!-- p. 133 -->
-<!-- pied-page: 133 -->
 
 #### 4.5.1. Impacts sur la société
 
@@ -3360,7 +3213,6 @@ La mesure n’est pas soumise à consultations obligatoires et aucune consultati
 #### MODALITÉS D’APPLICATION
 
 <!-- p. 134 -->
-<!-- pied-page: 134 -->
 
 #### 5.2.1. Application dans le temps
 
@@ -3385,7 +3237,6 @@ Concernant la Nouvelle-Calédonie, Wallis et Futuna et la Polynésie française,
 Les présentes dispositions ne requièrent aucune mesure d’application.
 
 <!-- p. 135 -->
-<!-- pied-page: 135 -->
 
 # TITRE III – SOUVERAINETÉ ÉNERGÉTIQUE
 
@@ -3406,7 +3257,6 @@ Ce mécanisme de régulation repose sur les principes suivants :
 -une définition dans le cadre de la programmation pluriannuelle de l’énergie des infrastructures de stockage nécessaires à la sécurité d’approvisionnement en gaz naturel ; - l’obligation pour les opérateurs de stockage de maintenir en fonctionnement ces infrastructures essentielles ; - la régulation par la Commission de régulation de l’énergie des opérateurs des infrastructures de stockage essentielles, comprenant un meilleur contrôle des coûts au bénéfice du consommateur final et une garantie de couverture de ces coûts par le tarif d’utilisation des réseaux de transport de gaz naturel ;
 
 <!-- p. 136 -->
-<!-- pied-page: 136 -->
 
 -une commercialisation des capacités de stockage des infrastructures essentielles dans le cadre d’enchères publiques et l’obligation pour les fournisseurs de gaz naturel qui réservent des capacités dans les infrastructures essentielles de stockage de gaz naturel d’assurer un remplissage d’au moins 85% au 1er novembre.
 
@@ -3429,7 +3279,6 @@ Le 23 mars 2022, la Commission européenne a présenté le 23 mars 2022 le proje
 Une disposition législative est nécessaire pour obliger les opérateurs des infrastructures essentielles de stockage de gaz naturel à constituer les stocks de sécurité éventuellement nécessaires pour respecter une trajectoire de remplissage fixée par le ministre chargé de l’énergie, et pour prévoir la couverture des coûts associés à la constitution de ces stocks de sécurité par les tarifs d’utilisation des réseaux de transport de gaz naturel.
 
 <!-- p. 137 -->
-<!-- pied-page: 137 -->
 
 #### OBJECTIFS POURSUIVIS
 
@@ -3456,7 +3305,6 @@ Afin de faciliter la régulation des opérateurs des infrastructures essentielle
 Enfin, il est inséré un article L. 421-7-2 au sein du code de l’énergie permettant au ministre chargé de l’énergie de fixer, après avis de la Commission de régulation de l’énergie, une trajectoire annuelle de remplissage des infrastructures de stockage de gaz et de fixer un objectif de remplissage minimal aux opérateurs des infrastructures de stockage mentionnées à l’article L. 421-3-1 du code de l’énergie.
 
 <!-- p. 138 -->
-<!-- pied-page: 138 -->
 
 #### 4.1.2. Articulation avec le droit international et le droit de l’Union européenne
 
@@ -3485,7 +3333,6 @@ La sécurisation de la constitution de stocks de gaz naturel en amont de l’hiv
 #### 4.4.2. Impacts sur les particuliers
 
 <!-- p. 139 -->
-<!-- pied-page: 139 -->
 
 La sécurisation de la constitution de stocks de gaz naturel en amont de l’hiver permet de renforcer la sécurité d’approvisionnement en gaz naturel, et de réduire le risque de délestage. Un délestage de la consommation de gaz naturel implique des obligations de réduction ou d’arrêt de la consommation de gaz naturel.
 
@@ -3514,7 +3361,6 @@ Un décret sera nécessaire les modalités et les conditions d’application de 
 Un arrêté pourra être pris par le ministre chargé de l’énergie, après avis de la Commission de régulation de l'énergie, pour fixer la trajectoire de remplissage minimal des infrastructures de stockage mentionnées à l'article L. 421-3-1 du code énergie.
 
 <!-- p. 140 -->
-<!-- pied-page: 140 -->
 
 ## Article 11 : Extension du dispositif d’interruptibilité rémunérée de la consommation de gaz naturel
 
@@ -3537,7 +3383,6 @@ Les réseaux de gaz naturel sont constitués :
 Le code de l’énergie précise les activités que peuvent exercer les gestionnaires de réseaux de transport de gaz naturel dans un cadre régulé, dans un cadre concurrentiel, et celles qu’ils ne peuvent pas exercer.
 
 <!-- p. 141 -->
-<!-- pied-page: 141 -->
 
 L’article L. 431-6-2 du code de l’énergie, issu de la rédaction de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour une croissance verte, a introduit la possibilité pour les gestionnaires de réseau de transport de gaz naturel de contractualiser des capacités interruptibles avec des consommateurs raccordés à leurs réseaux.
 
@@ -3566,7 +3411,6 @@ L’objectif poursuivi est l’extension de la possibilité de contractualisatio
 Deux options ont été étudiées. D’une part, la contractualisation des capacités interruptibles entre les consommateurs de gaz naturel raccordés à un réseau de distribution et le gestionnaire de ce réseau et d’autre part, la contractualisation des capacités interruptibles entre les consommateurs de gaz naturel raccordés à un réseau de distribution et le gestionnaire du réseau de transport auquel le réseau de distribution est raccordé.
 
 <!-- p. 142 -->
-<!-- pied-page: 142 -->
 
 #### OPTION RETENUE
 
@@ -3589,7 +3433,6 @@ Le règlement 2019/1938 évoque la possibilité pour les consommateurs de gaz na
 #### IMPACTS ÉCONOMIQUES ET FINANCIERS
 
 <!-- p. 143 -->
-<!-- pied-page: 143 -->
 
 #### 4.2.1. Impacts macroéconomiques
 
@@ -3614,7 +3457,6 @@ L’accroissement du potentiel de flexibilité pouvant être contractualisé par
 Pour des questions d’efficacité pour l’activation éventuelle des capacités interruptibles, il est envisagé de cibler l’extension de la possibilité de signer des contrats d’interruptibilité sur les consommateurs raccordés à un réseau de distribution consommant plus de 5 GWh PCS par an. Il n’est donc pas envisagé d’étendre la possibilité de signer des contrats d’interruptibilité aux applications de l’article L. 431-6-2 du code de l’énergie aux consommateurs particuliers de gaz naturel.
 
 <!-- p. 144 -->
-<!-- pied-page: 144 -->
 
 L’accroissement du potentiel de flexibilité pouvant être contractualisé par les gestionnaires de réseaux de transport de gaz naturel permet en revanche de réduire le risque de rupture d’approvisionnement en gaz naturel.
 
@@ -3639,7 +3481,6 @@ La mesure envisagée s’appliquera sur l’ensemble du territoire de la Républ
 Une mise à jour de l’arrêté du 17 décembre 2019 relatif à l’interruptibilité de la consommation de gaz naturel sera nécessaire.
 
 <!-- p. 145 -->
-<!-- pied-page: 145 -->
 
 ## Article 12 : Contrôle de la consommation des centrales électriques à gaz
 
@@ -3668,7 +3509,6 @@ La liberté d’entreprendre et le libre usage des biens sont reconnus comme pri
 S’agissant de restriction de la liberté d’entreprendre et du libre usage des biens, une mesure législative est nécessaire pour imposer des restrictions ou des réquisitions.
 
 <!-- p. 146 -->
-<!-- pied-page: 146 -->
 
 Les articles L. 143-1 et L. 143-4 à 6 du code de l’énergie ne sont pas explicites sur la possibilité de réquisitionner des unités de production d’électricité, ni sur la possibilité de prendre des mesures exceptionnelles sur le fondement d’une double menace, à la fois sur la sécurité d’approvisionnement en gaz et en électricité. Il est donc proposé de clarifier cette possibilité.
 
@@ -3701,7 +3541,6 @@ Il est prévu une indemnisation de l’exploitant à hauteur de la perte matéri
 Il est inséré un nouvel article L. 143-6-1 dans le code de l’énergie.
 
 <!-- p. 147 -->
-<!-- pied-page: 147 -->
 
 #### 4.1.2. Articulation avec le droit international et le droit de l’Union européenne
 
@@ -3730,7 +3569,6 @@ L’impact budgétaire devrait être faible. En particulier, en cas de réquisit
 La consommation annuelle de gaz naturel en France est d’environ 500 TWh par an. Les principaux secteurs consommateurs de gaz sont le résidentiel, le tertiaire, l’industrie, la production de chaleur et d’électricité.
 
 <!-- p. 148 -->
-<!-- pied-page: 148 -->
 
 En cas de menace sur la sécurité d’approvisionnement, ces mesures permettront d’assurer à la fois un niveau satisfaisant de sécurité d’approvisionnement en électricité, tout en allouant au mieux les stocks disponibles de gaz naturel.
 
@@ -3761,7 +3599,6 @@ La mesure entrera en vigueur le lendemain de la publication de la loi au Journal
 #### 5.2.2. Application dans l’espace
 
 <!-- p. 149 -->
-<!-- pied-page: 149 -->
 
 La mesure envisagée s’appliquera sur l’ensemble du territoire de la République française, à l’exception des collectivités d’Outre-mer dans lesquelles le titre I du code de l’énergie ne s’applique pas. La disposition ne sera pas non plus applicable à Wallis-et-Futuna.
 
@@ -3770,7 +3607,6 @@ La mesure envisagée s’appliquera sur l’ensemble du territoire de la Républ
 Une décision de la ministre chargée de l’énergie sera nécessaire pour mettre en œuvre les mesures exceptionnelles de restriction, suspension ou réquisition si la situation l’exige.
 
 <!-- p. 150 -->
-<!-- pied-page: 150 -->
 
 ## Articles 13 et 14 : Terminal méthanier flottant – régime de création d’un terminal méthanier flottant pour assurer la sécurité d’approvisionnement en gaz et dérogations applicables au projet d’installation d’un terminal méthanier sur le site du grand port maritime du Havre
 
@@ -3793,7 +3629,6 @@ En cas d’impossibilité d’importer du gaz naturel depuis l’Allemagne, la B
 [^48]: 48 Le terminal méthanier de Dunkerque d’une capacité moyenne de 410 GWh PCS/j, le terminal méthanier de Montoir d’une capacité moyenne de 340 GWh PCS/j, le terminal méthanier de Fos Cavaou d’une capacité moyenne de 270 GWh PCS/j et le terminal méthanier de Fos Tonkin d’une capacité moyenne de 50 GWh PCS/an.
 
 <!-- p. 151 -->
-<!-- pied-page: 151 -->
 
 La défaillance d’une seule infrastructure ou la poursuite d’exportations vers la Belgique ou la Suisse, telles qu’elles sont actuellement observées, pourrait conduire à rompre cet équilibre. La capacité du réseau de transport de gaz naturel pourrait de ce fait devenir insuffisante pour satisfaire une demande raisonnable en hiver.
 
@@ -3818,7 +3653,6 @@ Le premier objectif est de pouvoir accroître rapidement les capacités d’impo
 #### OPTIONS ENVISAGÉES
 
 <!-- p. 152 -->
-<!-- pied-page: 152 -->
 
 Les mesures d’optimisation des terminaux méthaniers existants ont d’ores et déjà été mises en œuvre lorsque cela était possible. La capacité du terminal méthanier de Fos Cavaou a été augmentée respectivement de 11 et 13 TWh PCS sur les années 2022 et 2023 par une optimisation de l’utilisation des équipements de regazéification. Les exploitants des terminaux de Dunkerque et de Montoir ont d’ores et déjà lancé des processus d’optimisation visant à accroître dans des proportions plus modestes la capacité de ces terminaux.
 
@@ -3839,7 +3673,6 @@ L’article 13 prévoit des dispositions législatives pour sécuriser l’explo
 Il prévoit également que ce terminal méthanier flottant demeure soumis aux règles et aux contrôles de sécurité applicables, en vertu du droit international maritime, à la catégorie de navires dont il relève ainsi que, si nécessaire, à des prescriptions particulières prises par le préfet au regard de la nature et de la durée de ses activités, pour protéger la santé, la sécurité, la salubrité publique et l’environnement.
 
 <!-- p. 153 -->
-<!-- pied-page: 153 -->
 
 L’article 14 prévoit des dispositions législatives pour permettre une telle mise en service en amont de l’hiver 2023-2024 :
 
@@ -3856,7 +3689,6 @@ Le raccordement de terminaux méthaniers flottants est par ailleurs une option r
 [^49]: 49 Lorsque le terminal méthanier flottant n’est plus nécessaire, il peut être déconnecté du réseau français de transport de gaz naturel afin de continuer à être utilisé dans un autre pays.
 
 <!-- p. 154 -->
-<!-- pied-page: 154 -->
 
 L’accélération des délais d’obtention des autorisations nécessaires pour la réalisation d’un projet de terminal méthanier flottant implique de déroger aux procédures habituelles.
 
@@ -3883,7 +3715,6 @@ L'article précité précise en effet que :
 « a) examinent si une autre forme d’évaluation conviendrait ;
 
 <!-- p. 155 -->
-<!-- pied-page: 155 -->
 
 « b) mettent à la disposition du public concerné les informations obtenues dans le cadre d’autres formes d’évaluation visées au point a), les informations relatives à la décision d’accorder une exemption et les raisons pour lesquelles elle a été accordée ;
 
@@ -3910,7 +3741,6 @@ Les dispositions proposées visent à faciliter l’atteinte de l’objectif d�
 Le raccordement d’un terminal méthanier flottant au réseau de transport de gaz naturel permet si nécessaire d’accroître rapidement les capacités d’importation de gaz naturel pour assurer la capacité du réseau de transport de gaz naturel à satisfaire une demande raisonnable.
 
 <!-- p. 156 -->
-<!-- pied-page: 156 -->
 
 L’adaptation rapide du système gazier aux nouvelles conditions d’approvisionnement permet de réduire les risques de rupture d’approvisionnement en gaz naturel et les conséquences macroéconomiques associées.
 
@@ -3935,7 +3765,6 @@ L’article R. 555-14 du code de l’environnement prévoit que les communes con
 Les mesures d’accélération des délais d’obtention des autorisations nécessaires à la réalisation d’un projet de terminal méthanier flottant ne modifient pas les exigences qui sont applicables au fond. Elles n’ont donc pas d’impact sur les services administratifs.
 
 <!-- p. 157 -->
-<!-- pied-page: 157 -->
 
 En cas d’application de l’obligation de maintien en fonctionnement, le dispositif de garantie de couverture des coûts implique une surveillance des programmes d’investissement et des coûts par la Commission de régulation de l’énergie. La charge administrative est estimée à l’emploi à plein temps d’un agent de catégorie A, pour un coût d’environ 66 700 € par an.
 
@@ -3962,7 +3791,6 @@ La disposition prévue assure le respect des garanties de mise à disposition du
 #### CONSULTATIONS MENÉES
 
 <!-- p. 158 -->
-<!-- pied-page: 158 -->
 
 La mesure n’est pas soumise à consultations obligatoires et aucune consultation facultative n’a été conduite.
 
@@ -3983,7 +3811,6 @@ Pour ce qui concerne l’article 14, la mesure s’appliquera uniquement pour un
 Les présentes dispositions ne requièrent aucune mesure d’application.
 
 <!-- p. 159 -->
-<!-- pied-page: 159 -->
 
 ### CHAPITRE II – DISPOSITIONS RELATIVES À LA SÉCURITÉ D’APPROVISIONNEMENT EN ÉLECTRICITÉ
 
@@ -4008,7 +3835,6 @@ De manière dérogatoire, cette allocation est complétée par l’Etat à haute
 [^51]: 51 Gazel Energie opérait également la centrale à charbon de Gardanne, dont la reprise d’activité n’est pas prévue. Les deux autres centrales à charbon, situées à Cordemais et au Havre, sont exploitées par EDF.
 
 <!-- p. 160 -->
-<!-- pied-page: 160 -->
 
 financé par l’Etat d’une durée de 12 mois (pouvant être porté à 18 mois pour certains salariés en fonction de la date de leur départ à la retraite) en application des dispositions des articles 6 et suivants de la même ordonnance.
 
@@ -4027,7 +3853,6 @@ Le Conseil constitutionnel en a déduit, notamment dans sa décision n° 99-423 
 La Convention OIT n° 158 sur le licenciement de 1982 prévoit que « un travailleur ne devra pas être licencié sans qu'il existe un motif valable de licenciement lié à l'aptitude ou à la conduite du travailleur ou fondé sur les nécessités du fonctionnement de l'entreprise, de l'établissement ou du service » (article 4), et que « l'employeur qui envisage des licenciements pour des motifs de nature économique, technologique, structurelle ou similaire devra : (a) fournir en temps utile aux représentants des travailleurs intéressés les informations pertinentes, y compris les motifs des licenciements envisagés, le nombre et les catégories de travailleurs qu'ils sont susceptibles d'affecter et la période au cours de laquelle il est prévu d'y procéder ; (b) donner, conformément à la législation et à la pratique nationales, aussi longtemps à l'avance possible, l'occasion aux représentants des travailleurs intéressés d'être consultés sur les mesures à prendre pour prévenir ou limiter les licenciements et les mesures visant à atténuer les effets défavorables de tout licenciement pour les travailleurs intéressés, notamment les possibilités de reclassement dans un autre emploi » (article 13).
 
 <!-- p. 161 -->
-<!-- pied-page: 161 -->
 
 La directive 98/59/CE du Conseil du 20 juillet 1998 concernant le rapprochement des législations des États membres relatives aux licenciements collectifs prévoit que « lorsqu'un employeur envisage d'effectuer des licenciements collectifs, il est tenu de procéder, en temps utile, à des consultations avec les représentants des travailleurs en vue d'aboutir à un accord […] Les consultations portent au moins sur les possibilités d'éviter ou de réduire les licenciements collectifs ainsi que sur les possibilités d'en atténuer les conséquences par le recours à des mesures sociales d'accompagnement visant notamment l'aide au reclassement ou à la reconversion des travailleurs licenciés » (article 2).
 
@@ -4048,7 +3873,6 @@ Compte-tenu des risques sur l’approvisionnement en gaz résultant de la guerre
 [^52]: 52 Réseau de transport d’électricité.
 
 <!-- p. 162 -->
-<!-- pied-page: 162 -->
 
 Dans ces conditions, faire fonctionner les centrales à charbon, notamment la centrale Emile Huchet, située à Saint-Avold, plus que ce que permet le plafond actuel permettrait de limiter le risque sur la sécurité d’approvisionnement en électricité.
 
@@ -4065,7 +3889,6 @@ En effet, les actions envisagées afin de favoriser le retour des salariés se h
 - à droit constant, le congé de reclassement peut comporter des périodes de travail durant lesquelles il est suspendu. Ces périodes de travail sont effectuées pour le compte de tout employeur, à l'exception des particuliers, dans le cadre de contrats de travail à durée déterminée tels que prévus à l'article L. 1242-3 du code du travail, renouvelables une fois par dérogation aux articles L. 1243-13 et L. 1243 -13 -1, ou de contrats de mission tels que prévus à l'article L. 1251-76 du même code. Au terme de ces périodes, le congé de reclassement reprend. L'employeur peut prévoir un report du terme initial du congé à due concurrence des périodes de travail effectuées. Dans le cas de la réouverture de la centrale de Saint-Avold, la suspension du congé de reclassement nécessite de déroger aux dispositions de l’article L.1233-72-1 du code du travail afin de prévoir que le congé de reclassement est suspendu pour les salariés qui souhaiteraient venir retravailler temporairement à la centrale de Saint-Avold, et que le congé de reclassement est reporté à due concurrence des périodes ainsi travaillées. L’article L. 1233-72-1 ne permet la possibilité de suspendre le congé de reclassement que pour le salarié dont l’employeur souhaite assurer un complément de formation professionnelle dans les conditions prévues à l’article D. 1242-3, et laisse à l’appréciation de l’employeur le report du congé de reclassement à due concurrence des périodes travaillées.
 
 <!-- p. 163 -->
-<!-- pied-page: 163 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -4086,7 +3909,6 @@ En conséquence, afin de préserver les droits acquis par les anciens salariés 
 [^53]: 53 Réseau de transport d’électricité.
 
 <!-- p. 164 -->
-<!-- pied-page: 164 -->
 
 Premièrement, il s’agit d’une part, par dérogation aux articles L. 1233-72-154, L. 1242-2, L. 1242-3, L. 1251-6 et L. 1251-755 du code du travail, d’autoriser la suspension du congé de reclassement en cas de réembauchage en CDD ou en contrat de mission des salariés volontaires.
 
@@ -4111,7 +3933,6 @@ Quatrièmement, il s’agit d’autoriser, par dérogation aux articles L. 1244-
 [^55]: 55 Ces articles prévoient les motifs de recours au CDD et au contrat de mission qui permettent la suspension et non la fin du congé de reclassement. Ainsi, la réembauche en CDD permettant la suspension et non la fin du congé de reclassement n’est possible que pour les motifs suivants, limitativement énumérés à l’article L. 1242-3 du code du travail :
 
 <!-- p. 165 -->
-<!-- pied-page: 165 -->
 
 Il s’agit de prévoir que ces dérogations soient applicables aux contrats conclus à compter du 1er juillet 2022 et jusqu’au 31 décembre 2023.
 
@@ -4144,7 +3965,6 @@ En cas de menace sur la sécurité d’approvisionnement, ces mesures permettron
 La mesure en elle-même (modification du code du travail) offre une possibilité aux entreprises mais n’impose rien. Elle n’engendre donc pas de coûts spécifiques.
 
 <!-- p. 166 -->
-<!-- pied-page: 166 -->
 
 #### 4.2.3. Impacts budgétaires
 
@@ -4173,7 +3993,6 @@ Toutefois, la mesure permet également de faire appel à des compétences extér
 La CNNCEFP, qui émet notamment un avis sur les projets de loi, d'ordonnance et de décret relatifs aux règles générales portant sur les relations individuelles et collectives du travail, conformément aux dispositions de l’article L. 2271-1 du code du travail, a été consultée sur cette mesure le 29 juin 2022, comme elle l’avait été sur les dispositions de l’ordonnance n°2020-921 du 29 juillet 2020 que cette mesure vient compléter.
 
 <!-- p. 167 -->
-<!-- pied-page: 167 -->
 
 La CNNCEFP a rendu un avis le même jour. Les organisations syndicales représentants les salariés ont rendu un avis favorable, c’est le cas de la CFDT, ou se sont abstenues, comme la CGT, la CGT-FO, la CFE-CGC et la CFTC. Les organisations représentants les employeurs ont rendu un avis favorable dans le cas de la CPME ou se sont abstenues dans le cas du MEDEF.
 
@@ -4192,7 +4011,6 @@ Les dispositions s’appliquent de plein droit sur l’ensemble du territoire na
 Les présentes dispositions ne requièrent aucune mesure d’application.
 
 <!-- p. 168 -->
-<!-- pied-page: 168 -->
 
 ## Article 16 : Compensation carbone en cas de reprise des centrales à charbon
 
@@ -4217,7 +4035,6 @@ Afin de limiter l’impact climatique d’un tel rehaussement, par cohérence av
 [^56]: 56 Réseau de transport d’électricité.
 
 <!-- p. 169 -->
-<!-- pied-page: 169 -->
 
 Le droit européen n’impose pas de limiter le fonctionnement des centrales à charbon du fait de leurs émissions de gaz à effet de serre.
 
@@ -4244,7 +4061,6 @@ L’objectif poursuivi est de clarifier la possibilité de rehausser le plafond 
 [^57]: 57 Directive 2010/75/UE du Parlement européen et du Conseil du 24 novembre 2010 relative aux émissions industrielles (prévention et réduction intégrées de la pollution).
 
 <!-- p. 170 -->
-<!-- pied-page: 170 -->
 
 Une option alternative serait de prendre ses mesures, rehaussement du plafond et compensation des émissions, par voie réglementaire.
 
@@ -4273,7 +4089,6 @@ Toutefois, le coût de l’électricité perçu par le consommateur est le coût
 Un rehaussement du plafond d’émissions pour permettre l’émissions de 2 500 tCO2/MW de plus que le plafond actuel sur la période d’automne – hiver 2022 / 2023 permettrait la production d’environ 5 TWh d’électricité supplémentaire.
 
 <!-- p. 171 -->
-<!-- pied-page: 171 -->
 
 En ce qui concerne les centrales à fioul, compte-tenu de leur limitation à 500 h de fonctionnement par an du fait de la directive IED susvisée, un rehaussement du plafond d’émissions n’aura pas d’effet sur elles et elles n’auront donc pas d’obligation de compensation.
 
@@ -4304,7 +4119,6 @@ L’obligation de compensation de ces émissions supplémentaires permettra d’
 #### CONSULTATIONS MENÉES
 
 <!-- p. 172 -->
-<!-- pied-page: 172 -->
 
 La mesure n’est pas soumise à consultations obligatoires et aucune consultation facultative n’a été conduite.
 
@@ -4323,7 +4137,6 @@ Dès lors qu’en l’état du droit, il n’y a pas de plafonnement du fonction
 Un décret sera nécessaire pour rehausser le plafond et pour fixer les modalités de compensation.
 
 <!-- p. 173 -->
-<!-- pied-page: 173 -->
 
 ### CHAPITRE III –DISPOSITIONS RELATIVES À L’ACCÈS RÉGULÉ À L’ÉLECTRICITÉ NUCLÉAIRE HISTORIQUE
 
@@ -4348,7 +4161,6 @@ Le dispositif général de l’ARENH s’inscrit dans le champ des sujets de lib
 [^58]: 58 Cons. Const. Décision n°2019-791 DC du 7 novembre 2019, point 11
 
 <!-- p. 174 -->
-<!-- pied-page: 174 -->
 
 #### CADRE CONVENTIONNEL
 
@@ -4373,7 +4185,6 @@ La CRE a relevé, dans son document de consultation préalable à sa délibérat
 [^61]: 61 Décision n°SA.21918 du 12 juin 2012.
 
 <!-- p. 175 -->
-<!-- pied-page: 175 -->
 
 Faute d’une telle disposition, la protection des consommateurs serait inexistante, au moins sur le plan financier. En pratique, le prix de l’offre qui leur serait proposée par le fournisseur de secours serait le reflet strict des conditions de marché du moment, et ces conditions pourraient être bien plus défavorables que celles des offres de marché « classiques » du fournisseur de secours.
 
@@ -4394,7 +4205,6 @@ La disposition de l’article ici proposé répond à la recommandation de la CR
 Dans le cadre de la désignation de fournisseurs de secours de manière transitoire et en urgence, nécessitée par la défaillance brutale de l’un d’entre eux en novembre 2021, le ministère chargé de l’énergie a organisé la mise en place d’une mesure à effet analogue au transfert des droits ARENH62.
 
 <!-- p. 176 -->
-<!-- pied-page: 176 -->
 
 Toutefois, cette disposition ne pouvait se concevoir que dans le cadre totalement dérogatoire de cette désignation en urgence et à titre transitoire compte tenu de la situation exceptionnelle sur les marchés de l’électricité. Le fait que le fournisseur de secours désigné était EDF, elle-même producteur électronucléaire « cédant » l’ARENH a permis, pour cette mesure transitoire, d’assurer la continuité du bénéfice de l’ARENH pour les consommateurs des fournisseurs défaillants repris par EDF en fourniture de secours transitoire.
 
@@ -4417,7 +4227,6 @@ Lorsqu’un fournisseur est défaillant, EDF récupère de fait l’ARENH qui de
 [^62]: 62 Considérant la forte hausse des prix de l'électricité sur les marchés de gros, le jugement d'ouverture de redressement judiciaire de la société Hydroption par le tribunal de commerce de Toulon en date du 21 octobre 2021 et la nécessité d'assurer la continuité d'approvisionnement pour les consommateurs, par dérogation aux articles R. 333-17 à R. 333-29 et au titre des articles L. 143-4 et L. 333-3 susvisés, EDF et les Entreprises locales de distribution ont été désignées fournisseurs de secours à titre transitoire par l’arrêté du 5 novembre 2021 portant nomination à titre transitoire d'un fournisseur de secours en électricité sur les zones de dessertes des entreprises locales de distribution.
 
 <!-- p. 177 -->
-<!-- pied-page: 177 -->
 
 des consommateurs en cas de défaillance d’un fournisseur d’électricité, suivant en cela les recommandations de la CRE rappelées supra.
 
@@ -4444,7 +4253,6 @@ Dans une telle situation, le « secours » apporté au client résidera uniqueme
 Pour rappel, l’ARENH a pour objectif de permettre aux consommateurs de bénéficier de la compétitivité du parc nucléaire historique, quel que soit leur fournisseur. Le droit à l’ARENH d’un fournisseur est calculé directement en fonction de la consommation de son portefeuille de clients, un droit individuel étant attaché à chaque client en fonction de son profil de consommation.
 
 <!-- p. 178 -->
-<!-- pied-page: 178 -->
 
 La CRE considère que l’intérêt des consommateurs, qui ne portent aucune responsabilité dans la défaillance de leur fournisseur, doit primer et qu’il est donc souhaitable d’atténuer le surcoût de l’offre de secours en permettant le transfert des droits ARENH du fournisseur défaillant vers le fournisseur de secours.
 
@@ -4467,7 +4275,6 @@ La mesure bénéficiera aux collectivités territoriales en tant que consommatri
 Ce dispositif induira une charge supplémentaire marginale, dans le cas où se produisent des défaillances de fournisseurs, pour les services de la Commission de régulation de l’énergie en charge de la gestion du transfert ARENH du fournisseur défaillant vers les fournisseurs de secours.
 
 <!-- p. 179 -->
-<!-- pied-page: 179 -->
 
 #### IMPACTS SOCIAUX
 
@@ -4504,7 +4311,6 @@ Pas d’impact spécifique.
 #### CONSULTATIONS MENÉES
 
 <!-- p. 180 -->
-<!-- pied-page: 180 -->
 
 La mesure n’est pas soumise à consultations obligatoires et aucune consultation facultative n’a été conduite. Cette disposition résulte d’une recommandation formulée par le régulateur (la CRE) au travers de sa délibération du 14 octobre 2021 portant proposition de cahiers des charges des appels à candidatures portant sur la désignation de fournisseurs de secours en gaz naturel et en électricité. Pour mémoire, le processus ayant conduit à cette délibération s’est appuyé sur une consultation des parties prenantes.
 
@@ -4523,7 +4329,6 @@ La disposition s’appliquera en France métropolitaine continentale dès lors q
 Pour son application, la disposition nécessitera un arrêté du ministre chargé de l’énergie, pris sur proposition de la Commission de régulation de l’énergie.
 
 <!-- p. 181 -->
-<!-- pied-page: 181 -->
 
 ## Article 18 : Suppression du guichet ARENH de mi-année
 
@@ -4542,7 +4347,6 @@ Les dispositions encadrant l’ARENH sont codifiées aux articles L. 336-1 à L.
 #### CADRE CONSTITUTIONNEL
 
 <!-- p. 182 -->
-<!-- pied-page: 182 -->
 
 Le dispositif général de l’ARENH s’inscrit dans le champ des sujets de libertés économiques. Le Conseil Constitutionnel s’est prononcé63, à l’occasion de l’examen de la loi relative à l’énergie et au climat de 2019, sur le rehaussement du plafond de l’ARENH de 100 à 150 TWh et l’a jugé conforme, sous une réserve d’interprétation64. De cette manière il a validé l’objectif de protection des consommateurs introduit par la loi à l’art. L. 336-265. La disposition visée ne déroge pas à ce cadre.
 
@@ -4569,7 +4373,6 @@ Le parc électronucléaire français présente des spécificités uniques en Eur
 [^66]: 66 Décision n°SA.21918 du 12 juin 2012.
 
 <!-- p. 183 -->
-<!-- pied-page: 183 -->
 
 Dans son « rapport d’évaluation du dispositif ARENH entre 2011 et 2017 »67 , la Commission de régulation de l’énergie (CRE) conclut, à l’analyse de l’utilisation du guichet infra-annuel, que le système en place, ayant été très peu utilisé, ne répond pas aux besoins des acteurs en lien avec l’évolution réelle de leur portefeuille clients en cours d’année et conduit, au contraire, à des possibilités d’arbitrages de marché sur des périodes infra-annuelles68 allant à l’encontre de l’esprit du dispositif ARENH. Pour ces raisons, la CRE propose de supprimer le guichet infra-annuel.
 
@@ -4592,7 +4395,6 @@ L’article L. 336-3 du code de l’énergie imposant la tenue d’un guichet in
 [^69]: 69 Méthode de rationnement de l’ARENH, voir délibération CRE n°2021-339 du 8 novembre 2021.
 
 <!-- p. 184 -->
-<!-- pied-page: 184 -->
 
 La disposition de l’article ici proposé répond à la recommandation de la CRE, émise dans son rapport du 18 janvier 2018 « Evaluation du dispositif ARENH entre 2011 et 2017 » et réitérée depuis. La suppression de l’obligation d’avoir un guichet infra-annuel simplifiera le fonctionnement du dispositif ARENH et éliminera les possibilités d’arbitrages de marché opportunistes à mi-année avec le marché de gros. Elle évitera aux fournisseurs les éventuels dépôts de dossiers de demande d’ARENH en cours d’année et l’instruction qui en résulte pour les services de la CRE. Elle donnera de la visibilité à l’échelle d’une année sur les quantités d’ARENH effectivement mises à disposition.
 
@@ -4623,7 +4425,6 @@ La mesure évite la possibilité d’arbitrages avec le marché qui avait été 
 #### 4.2.2. Impacts sur les entreprises
 
 <!-- p. 185 -->
-<!-- pied-page: 185 -->
 
 La mesure permet une simplification du processus de l’ARENH pour les fournisseurs d’électricité.
 
@@ -4652,7 +4453,6 @@ Les dispositions s’appliqueront en France métropolitaine continentale dès lo
 Une modification de la partie réglementaire du code de l’énergie sera nécessaire pour mettre en œuvre la suppression du guichet de mi-année, en particulier les articles R. 336-2 et R. 336-16 de ce code.
 
 <!-- p. 186 -->
-<!-- pied-page: 186 -->
 
 ## Article 19 : Validation du rehaussement du volume de l’ARENH cédé (décret n° 2022-342 du 11 mars 2022)
 
@@ -4673,7 +4473,6 @@ La loi n° 2019-1147 du 8 novembre 2019 relative à l'énergie et au climat (LEC
 [^70]: 70 Le mécanisme de capacité vise à assurer la sécurité d’approvisionnement électrique en France lors des périodes de pointe. Il s’appuie sur l’obligation de couverture de la consommation en heure de pointe par les acteurs obligés et sur la certification et la valorisation des capacités de production et d’effacement. Il a été autorisé en tant qu’aide d’Etat par la Commission européenne (décision n°SA.39621 du 8 novembre 2016).
 
 <!-- p. 187 -->
-<!-- pied-page: 187 -->
 
 L’ARENH a permis, au cours de ses premières années de fonctionnement, d’accompagner le développement de la concurrence sur le marché de détail : comme l’affirme la CRE dans son rapport d’évaluation de l’ARENH de 201871 : « malgré sa complexité, le dispositif ARENH a été salué par de nombreux consommateurs, qui estiment qu’en instaurant un cadre clair et pérenne, il a redonné confiance aux consommateurs dans le fonctionnement du marché de détail. Les fournisseurs alternatifs considèrent pour leur part que l’ARENH a permis de stimuler le développement de la concurrence sur le marché de détail. »
 
@@ -4690,7 +4489,6 @@ L’augmentation à titre exceptionnel de 20 TWh du volume d’ARENH profite à 
 [^72]: 72 Méthode de rationnement de l’ARENH, lorsque le plafond est atteint, pour répartir le volume équitablement entre les fournisseurs, voir délibération CRE n°2021-339 du 8 novembre 2021.
 
 <!-- p. 188 -->
-<!-- pied-page: 188 -->
 
 La mise en œuvre de ces mesures a nécessité l’adoption de trois textes réglementaires principaux.
 
@@ -4711,7 +4509,6 @@ Ces deux textes ont été complétés par un arrêté du 11 mars 2022, pris en a
 [^73]: 73 Décret n° 2022-342 du 11 mars 2022 définissant les modalités spécifiques d'attribution d'un volume additionnel d'électricité pouvant être alloué en 2022, à titre exceptionnel, dans le cadre de l'accès régulé à l'électricité nucléaire historique (ARENH).
 
 <!-- p. 189 -->
-<!-- pied-page: 189 -->
 
 #### CADRE CONSTITUTIONNEL
 
@@ -4734,7 +4531,6 @@ Si l’acte validé contrevient à des dispositions constitutionnelles, ce que n
 [^77]: 77 Cons. const., déc. n° 97-390 DC du 19 nov. 1997, Loi organique relative à la fiscalité applicable en Polynésie française, § 3.
 
 <!-- p. 190 -->
-<!-- pied-page: 190 -->
 
 Enfin, la validation par la loi d’un acte illégal n’est possible qu’« à la condition de définir strictement la portée de cette validation, eu égard à ses effets sur le contrôle de la juridiction saisie »78.
 
@@ -4757,7 +4553,6 @@ Le parc électronucléaire français présente des spécificités uniques en Eur
 [^79]: 79 Décision n°SA.21918 du 12 juin 2012.
 
 <!-- p. 191 -->
-<!-- pied-page: 191 -->
 
 #### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -4778,7 +4573,6 @@ Cette annulation pourrait par ailleurs induire des contentieux multiples entre l
 [^80]: 80 Ordonnance du Conseil d’Etat n°462841 du 5 mai 2022.
 
 <!-- p. 192 -->
-<!-- pied-page: 192 -->
 
 Afin d’écarter tout risque contentieux sur ces dispositions, le présent article a pour objet de procéder à la validation législative de l’article 5 du décret n° 2022-342 du 11 mars 2022 définissant les modalités spécifiques d'attribution d'un volume additionnel d'électricité pouvant être alloué en 2022, à titre exceptionnel, dans le cadre de l'accès régulé à l'électricité nucléaire historique.
 
@@ -4793,7 +4587,6 @@ Ce même raisonnement a été repris par le Conseil d’Etat dans son analyse de
 [^81]: 81 Code de l’énergie, article L.121-1, dernier alinéa.
 
 <!-- p. 193 -->
-<!-- pied-page: 193 -->
 
 #### 3. OPTIONS POSSIBLES ET DISPOSITIF RETENU
 
@@ -4822,7 +4615,6 @@ La validation proposée s’inscrit dans la lignée des appréciations général
 #### 4.2.1. Impacts macroéconomiques
 
 <!-- p. 194 -->
-<!-- pied-page: 194 -->
 
 L’option retenue vient donc sécuriser le décret explicitant les modalités suivant lesquelles seront alloués les 20 TWh d’ARENH additionnels offerts exceptionnellement en 2022, au prix de 46,2 €/MWh conformément aux annonces du gouvernement du 13 janvier dernier.
 
@@ -4843,7 +4635,6 @@ Pour éviter toute confusion, il est précisé que les effets économiques de ce
 [^83]: 83 Disponible en ligne, https://www.edf.fr/sites/groupe/files/2022-02/resultats-annuels-2021-cp-fr-20220218-v2.pdf.
 
 <!-- p. 195 -->
-<!-- pied-page: 195 -->
 
 D’après les estimations internes du ministère, la mise en œuvre de la mesure permettra de sécuriser la limitation de la hausse des prix de l’électricité pour ces consommateurs à 20% en 2022 comparativement à 2021, alors que la hausse aurait été autrement de 40%.
 
@@ -4864,7 +4655,6 @@ D’après les estimations internes du ministère, la mise en œuvre de la mesur
 Comme tous les autres consommateurs d’électricité, les collectivités territoriales bénéficieront de la mesure.
 
 <!-- p. 196 -->
-<!-- pied-page: 196 -->
 
 D’après les estimations internes du ministère, la mise en œuvre de la mesure permettra de sécuriser la limitation de la hausse des prix de l’électricité pour ces consommateurs à 20% en 2022 comparativement à 2021, alors que la hausse aurait été autrement de 40%.
 
@@ -4891,7 +4681,6 @@ Le projet de texte ne crée pas d’obligations nouvelles pour les particuliers.
 D’après les estimations internes du ministère, la mise en œuvre de la mesure permettra de sécuriser la limitation de la hausse des prix de l’électricité pour ces consommateurs à 20% en 2022 comparativement à 2021, alors que la hausse aurait été autrement de 40%.
 
 <!-- p. 197 -->
-<!-- pied-page: 197 -->
 
 #### 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -4914,7 +4703,6 @@ Les dispositions s’appliqueront en France métropolitaine continentale dès lo
 Les présentes dispositions ne requièrent aucune mesure d’application.
 
 <!-- p. 198 -->
-<!-- pied-page: 198 -->
 
 # TITRE IV – DISPOSITIONS RELATIVES AU TRANSPORT ROUTIER DE MARCHANDISES
 
@@ -4939,7 +4727,6 @@ Chacun des deux articles du code des transports prévoit deux dispositifs d’in
 [^84]: 84 Règlement (UE) 2021/1119 du Parlement européen et du Conseil du 30 juin 2021 établissant le cadre requis pour parvenir à la neutralité climatique et modifiant les règlements (CE) no 401/2009 et (UE) 2018/1999 (« loi européenne sur le climat»).
 
 <!-- p. 199 -->
-<!-- pied-page: 199 -->
 
 L’article L. 3222-1 dudit code traite le cas où le contrat de transport mentionne les charges de carburant. Le prix de transport prend alors en compte la variation de ces charges entre la date du contrat et celle de la réalisation de l’opération de transport. L’article L. 3222-2 du même code précise qu’à défaut de stipulation contractuelle identifiant les charges de carburant telle qu'établie dans les indices synthétiques du Comité national routier (CNR)85, c’est la variation de l’indice gazole publié par le CNR86, entre la date de la commande et la date de réalisation de l’opération de transport, qui permet la révision du prix du transport.
 
@@ -4966,7 +4753,6 @@ Ce mécanisme ne porte pas atteinte à la liberté contractuelle. Il constitue u
 [^86]: 86 Le CNR publie notamment un indice gazole professionnel, un indice carburant groupe froid autonome, un indice carburant GNV.
 
 <!-- p. 200 -->
-<!-- pied-page: 200 -->
 
 #### 2. NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -4985,7 +4771,6 @@ Décret n° 2020-457 du 21 avril 2020 relatif aux budgets carbone nationaux et �
 [^87]: 87 Décret n° 2015-1491 du 18 novembre 2015 relatif aux budgets carbone nationaux et à la stratégie nationale bas-carbone
 
 <!-- p. 201 -->
-<!-- pied-page: 201 -->
 
 Les dispositions en vigueur relatives à l’indexation du prix du transport routier de marchandises sur l’évolution des prix des carburants sont de nature législative. La modification de ces dispositions ne peut être instaurée que par la voie législative.
 
@@ -5010,7 +4795,6 @@ Pour les groupes frigorifiques autonomes, il est proposé de remplacer la notion
 [^88]: 88 Aide à l’achat de carburant de 0,15€HT/l ; Remboursement mensuel partiel de TICPE pour les mois d’avril à juin 2022 ; Publication avancée des indices carburants du CNR ; Aide forfaitaire au véhicule pour le transport pour compte d’autrui (décret du 8 avril 2022 : montant unitaire du soutien est compris entre 300 et 1 300 euros, selon le véhicule)
 
 <!-- p. 202 -->
-<!-- pied-page: 202 -->
 
 Enfin, au II de l’article L. 3222-2, il est proposé de clarifier la date d’origine de l’indexation en référence à la date du contrat et non la date de la commande.
 
@@ -5039,7 +4823,6 @@ Le mécanisme de répercussion gazole est un dispositif essentiel à la compéti
 Alors que les marges sont très faibles dans le secteur du transport routier, le dispositif envisagé, en tenant compte de l’évolution des motorisations des flottes de poids lourds, doit permettre aux transporteurs de pratiquer une indexation des prix en adéquation avec le coût réellement supporté.
 
 <!-- p. 203 -->
-<!-- pied-page: 203 -->
 
 A titre d’exemple, alors que l’écart de prix entre le gaz et le gazole était en moyenne de 14% en 2020 à la faveur du gaz, ce dernier était 49% plus cher que le gazole en décembre 2021 et 79% plus cher au 1er trimestre 202289
 
@@ -5064,7 +4847,6 @@ Les organisations professionnelles de transporteurs routiers de marchandises (FN
 [^89]: 89 Source Comité National Routier
 
 <!-- p. 204 -->
-<!-- pied-page: 204 -->
 
 Le CNR, en charge de l’élaboration des indices d’évolution du prix des produits énergétiques de propulsion (aujourd’hui indice gazole et indice GNV), a été également été consulté par courriel et n’a pas émis de remarque sur le dispositif envisagé.
 

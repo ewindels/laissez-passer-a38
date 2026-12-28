@@ -241,10 +241,8 @@ Programme  215 – Conduite et pilotage des politiques de l’agriculture
 
 Programme  381 – Allègements du coût du travail en agriculture (TODE-AG)
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme (en M€)
-
 <!-- tableau id=p014-t294 pages=14 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme (en M€)
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme (en M€)
 
 | En M€ | AE | Évolution LFI 2024/LFI 2025 | CP | Évolution LFI 2024/LFI 2025 |
 | --- | --- | --- | --- | --- |
@@ -253,9 +251,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme (en M€)
 | Programme 215 | 715 | 2 % | 651 | - 5 % |
 | Programme 381 | 449 | 6 % | 449 | 6 % |
 | Total mission | 4 410 | - 17 % | 4 216 | - 11 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MAASA
+- **Source** : Cour des comptes, d’après MAASA
+<!-- /tableau -->
 
 ###### Graphique n° 1 : exécution de la mission par programme - 2025 (en M€)
 
@@ -304,10 +302,8 @@ Les prévisions du programme 215, pour le premier trimestre s’est effectuée s
 
 La prévision d’exécution des dépenses de personnel concerne les programmes 206 et 215 et se décompose comme indiqué ci-dessous.
 
-###### Tableau n° 2 : prévisions des ressources budgétaires en T2 (en M€)
-
 <!-- tableau id=p016-t442 pages=16 -->
-Tableau n° 2 :  prévisions des ressources budgétaires en T2 (en M€)
+- **Titre** : Tableau n° 2 :  prévisions des ressources budgétaires en T2 (en M€)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -315,9 +311,9 @@ Tableau n° 2 :  prévisions des ressources budgétaires en T2 (en M€)
 | Crédits ouverts et certains | 181,8 | 63,9 | 245,7 |
 | Hors CAS | 71,0 | 26,6 | 97,6 |
 | CAS pensions | 110,8 | 37,3 | 148,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM
+- **Source** : Cour des comptes, d’après CBCM
+<!-- /tableau -->
 
 Par rapport à 2024, le plafond d’emplois prévisionnel pour 2025 baisse de 2 ETPT (équivalent temps plein annuel travaillé) pour le programme 206 (soit 5 156 ETPT) et de 40 ETPT pour le programme 215 (soit 6 601 ETPT), conformément aux mouvements de décentralisation des aides non surfaciques du Fonds européen agricole pour le développement rural (FEADER). Le schéma d’emplois est porté à 0 ETP (équivalent temps plein) en raison d’une absence de vision détaillée durant cette période. Pour cette raison, le CBCM a demandé que les nombres d’ouvertures de postes aux concours soient les mêmes qu’en 2024.
 
@@ -338,10 +334,8 @@ Même en cas d’avis négatif, les programmes ont tous vu leurs crédits initia
 
 La consommation par programme en période de services votés, achevé le 17 février 2025, s’élève à 62 % en AE et 48 % en CP, hors titre 2 (tableau n°3).
 
-###### Tableau n° 3 : consommations et taux d’exécution en période de services votés (en M€)
-
 <!-- tableau id=p017-t499 pages=17 -->
-Tableau n° 3 : consommations et taux d’exécution en période de services votés (en M€)
+- **Titre** : Tableau n° 3 : consommations et taux d’exécution en période de services votés (en M€)
 
 | Programme | Prévision d'exécution du premier trimestre › AE | Prévision d'exécution du premier trimestre › CP | Consommation jusqu’au 17 févier › AE | Consommation jusqu’au 17 févier › CP | Taux d'exécution › AE | Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -350,9 +344,9 @@ Tableau n° 3 : consommations et taux d’exécution en période de services vot
 | 215 | 17,5 | 17,4 | 2,5 | 5,7 | 14,3 % | 32,8 % |
 | 381 | 0 | 0 | 0 | 0 | 0 %- | 0 %- |
 | Total | 350,0 | 450,4 | 215 | 215,0 | 61,5 % | 47,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM
+- **Source** : Cour des comptes, d’après CBCM
+<!-- /tableau -->
 
 La consommation des dépenses de personnel (titre 2) a été limitée à la paye du mois de janvier pour 75 M€. Les recrutements intervenus ont consisté principalement en des remplacements ciblés de départs définitifs (mobilités, retraites, fins de contrats) ou pallié des situations de crise, avec des renforts ciblés à plafond constant et en respectant les schémas d’emplois en projet de loi de finances 2025.
 
@@ -384,10 +378,8 @@ Les moyens alloués par la loi de finances initiale (LFI) pour l’année 2025 s
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
-###### Tableau n° 4 : ressources budgétaires allouées en LFI 2024 et 2025 (en M€)
-
 <!-- tableau id=p019-t136 pages=19 -->
-Tableau n° 4 : ressources budgétaires allouées en LFI 2024 et 2025 (en M€)
+- **Titre** : Tableau n° 4 : ressources budgétaires allouées en LFI 2024 et 2025 (en M€)
 
 | En M€ | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | Évolution 2024/2025 › AE | Évolution 2024/2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -399,9 +391,9 @@ Tableau n° 4 : ressources budgétaires allouées en LFI 2024 et 2025 (en M€)
 | Programme 381 | 423 | 423 | 449 | 449 | 6% | 6% |
 | Total mission | 5 338 | 4 747 | 4 410 | 4 216 | -17% | -11% |
 | dont T2 | 983 | 983 | 934 | 934 | -5% | -5% |
-<!-- /tableau -->
 
-Source : Cours des comptes
+- **Source** : Cours des comptes
+<!-- /tableau -->
 
 #### A - Une programmation fragile au regard des ressources disponibles et des besoins réels
 
@@ -512,10 +504,8 @@ Source : Cour des comptes
 
 La consommation pour la mission, hors dépenses de personnel, s’établit finalement à 86,8 % des AE et 93,9 % des CP disponibles. Comme chaque année, l’exercice a été marqué par de nombreux mouvements de crédits en gestion.
 
-###### Tableau n° 5 : bilan des mouvements de crédits en gestion (en M€)
-
 <!-- tableau id=p023-t235 pages=23 -->
-Tableau n° 5 :  bilan des mouvements de crédits en gestion (en M€)
+- **Titre** : Tableau n° 5 :  bilan des mouvements de crédits en gestion (en M€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -525,9 +515,9 @@ Tableau n° 5 :  bilan des mouvements de crédits en gestion (en M€)
 | Economies discrétionnaires (annulations + solde de virement et transfert) |  | -22,12 |
 | Reports de dépenses de 2025 vers 2026 |  | -22,17 |
 |  | Exécution 2025 | 4 051,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MAASA
+- **Source** : Cour des comptes, d’après MAASA
+<!-- /tableau -->
 
 Les mesures de gel et de surgel ont eu peu d’impact sur la consommation finale du programme (tableau n°6). La mise en réserve initiale a été effectuée sous le régime des services votés. Le MAASA a mutualisé son calcul à l’échelle ministérielle. Depuis 2024, chaque responsable de programme applique le taux défini dans la circulaire du 21 novembre 2023 et a la responsabilité de répartir la mise en réserve au sein de son programme. Le taux de mise en réserve hors dépenses de personnel (titre 2) est 4,6 % des crédits en LFI, soit 165,5 M€ en AE et 155,5 M€ en CP. Concernant le titre 2, la mise en réserve est de 0,5 %.
 
@@ -540,10 +530,8 @@ Ces gels successifs ont eu peu d’incidence du fait des dégels. Par exemple, l
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : synthèse des mouvements de crédits par programme (en M€)
-
 <!-- tableau id=p024-t136 pages=24 -->
-Tableau n° 6 :  synthèse des mouvements de crédits par programme (en M€)
+- **Titre** : Tableau n° 6 :  synthèse des mouvements de crédits par programme (en M€)
 
 |  |  | LFI | Réserve de précaution initiale | Cumul des surgels | Cumul des dégels | Effet net des mesures de précaution | Total des annulations | Total des autres mouvements | Total des crédits disponibles |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -557,9 +545,9 @@ Tableau n° 6 :  synthèse des mouvements de crédits par programme (en M€)
 | › 381 | CP | 448,5 | -25,1 | 0,4 | 25,5 | 0,8 | -25,5 | 0,0 | 423,8 |
 |  | AE | 3 475,6 | -165,5 | -255,2 | 410,7 | -10 | -315,3 | 156,8 | 3 307,1 |
 | Total | CP | 3 281,6 | -155,5 | -114,5 | 260,3 | -9,7 | -238,8 | 290,5 | 3 323,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM. *Les surgels ont eu lieu en avril, septembre et novembre.
+- **Source** : Cour des comptes, d’après CBCM. *Les surgels ont eu lieu en avril, septembre et novembre.
+<!-- /tableau -->
 
 Le décret n° 2025-374 du 25 avril 2025 a annulé des crédits, nécessitant le dégel de la mise en réserve initiale (à l’exception de celle du programme 381). Ces annulations, s’élèvent à 140 M€ en AE et de 130 M€ en CP, soit 4,5 et 4,8 % de l’effort global (1 Md€ en AE et 2,7 Md€ en CP), alors que la mission représente 0,7 % du budget de l’État. Elles concernent le programme 149 pour 111 M€ en AE et 105 M€ en CP et le programme 206 pour 29 M€ en AE et 25 M€ en CP. Pour le programme 149, toutes les actions ont été concernées par les annulations de crédits, mais les deux actions qui concernent la gestion de crise (incluant notamment le FNGRA) et la planification écologique ont été davantage réduites (respectivement - 32 M€ en AE et - 31 M€ en CP, et - 26 M€ en AE et - 22 M€ en CP). La loi de n°2025-1173 du 8 décembre 2025 de finances de fin de gestion (LFG) pour 2025 a annulé 175 M€ et 109 M€ supplémentaires. Sur l’ensemble de l’exercice, les annulations ont représenté 9 % des AE et 7 % des CP ouverts en LFI.
 
@@ -749,10 +737,8 @@ L’exercice 2025 est marqué par la baisse des trois catégories de dépenses d
 
 Hors SCSP, les dépenses de fonctionnement sont particulièrement élevées pour le programme 206. Elles atteignent 218 M€ (dont 100 M€ pour la gestion des maladies animales, 28,6 M€ pour les inspections sanitaires et 19,9 M€ pour les plans d’urgence). 24,9 M€ relèvent du programme 215, pour les systèmes d’information. Pour le programme 149, la provision pour aléas (PPA), a été suffisante pour couvrir les refus d’apurements communautaires et des frais de préfinancement de la PAC, qui s’élèvent à 69,8 M€, contre 156 M€ en 2024.
 
-###### Graphique n° 7 : évolution des dépenses de fonctionnement et composantes de la dépense entre 2022 et 2025 (en M€)
-
 <!-- tableau id=p030-t402 pages=30 -->
-Graphique n° 7 : évolution des dépenses de fonctionnement et composantes de la dépense entre 2022 et 2025  (en M€)
+- **Titre** : Graphique n° 7 : évolution des dépenses de fonctionnement et composantes de la dépense entre 2022 et 2025  (en M€)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -783,10 +769,8 @@ Les frais de préfinancement des aides européennes atteignent 41,2 M€ (contre
 
 L’exécution du programme 149 s’est établie à 1,9 Md€ en AE et à 2,57 Md€ en CP, soit une baisse respective de 39 % et 17 %. Si l’on tient compte des retraits d’engagement (REJB) et des rétablissements de crédits, la consommation s’établit à 86,8 % des AE et 97,9 % des CP par rapport à la LFI (tableau n°7).
 
-###### Tableau n° 7 : consommation du programme 149 en 2025, par action (en M€)
-
 <!-- tableau id=p031-t508 pages=31-32 -->
-Tableau n° 7 :  consommation du programme 149 en 2025, par action (en M€)
+- **Titre** : Tableau n° 7 :  consommation du programme 149 en 2025, par action (en M€)
 
 | Action | Crédits LFI › AE | Crédits LFI › CP | Crédits disponibles › AE | Crédits disponibles › CP | Consommation › AE | Consommation › CP | Consommation retraitée des REJB et rétablissements de crédits › AE | Consommation retraitée des REJB et rétablissements de crédits › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -812,10 +796,8 @@ La LFI 2025 prévoyait 927 M€ en AE et 860,5 M€ en CP, en baisse par rapport
 
 Comme en 2024, l’exercice 2025 est marqué par une forte sous-exécution de l’action de planification écologique (82 % des AE et à peine 42 % des CP), dont les crédits ont diminué en gestion de 16 % en AE et 55 % en CP. La police sanitaire unique (PSU) a réalisé son deuxième exercice sous la direction de la DGAL, désormais seule compétente. Enfin, une partie des dépenses est liée à la refonte des systèmes d’information de la DGAL.
 
-###### Tableau n° 8 : évolution des crédits disponibles et consommés du programme 206
-
 <!-- tableau id=p032-t546 pages=32-33 -->
-Tableau n° 8 : évolution des crédits disponibles et consommés du programme 206
+- **Titre** : Tableau n° 8 : évolution des crédits disponibles et consommés du programme 206
 
 |  | Crédits LFI › AE | Crédits LFI › CP | AE | Crédits ouverts › AE | Crédits ouverts › CP | AE | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -841,10 +823,8 @@ Source : Cour des comptes, d’après MAASA et CBCM.
 
 Le programme 215 a bénéficié d’une augmentation de ses ressources budgétaires en LFI, avec 80,9 M€ en AE et 2,5 M€ en CP supplémentaires par rapport à 2024. La consommation est de 168,8 M€ en AE et de 82,1 M€ en CP, soit une hausse de 22,5 M€ en AE et 2,5 M€ en CP. Le taux d’exécution progresse de 1 % par rapport à 2024, mais reste faible (72,4 % en AE et 88,9 % en CP). L’exécution chronique du programme 215 en-deçà de son prévisionnel s’explique principalement par une accumulation de retards des opérations immobilières et, désormais, informatiques (chapitre II).
 
-###### Tableau n° 9 : consommation du programme 215 par action, hors titre 2 (en M€)
-
 <!-- tableau id=p033-t442 pages=33 -->
-Tableau n° 9 :  consommation du programme 215 par action, hors titre 2 (en M€)
+- **Titre** : Tableau n° 9 :  consommation du programme 215 par action, hors titre 2 (en M€)
 
 |  | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -855,9 +835,9 @@ Tableau n° 9 :  consommation du programme 215 par action, hors titre 2 (en M€
 | Total | 190,6 | 92,4 | 202,2 | 96,3 | 100,7 | 82,1 |
 | AENE8 | 43,4 | - | 43,4 | - | 68,1 | - |
 | Total | 234,0 | 92,4 | 245,6 | 96,3 | 168,8 | 82,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MAASA et CBCM
+- **Source** : Cour des comptes, d’après MAASA et CBCM
+<!-- /tableau -->
 
 [^8]: 8 Les AENE sont des AE non engagées mais affectées à des projets immobiliers et sont conservées d’une année sur l’autre.
 
@@ -874,10 +854,8 @@ L’exécution des dépenses de personnel (T2) pour l’ensemble de la mission e
 
 Hors CAS Pensions, les dépenses de personnels ont cru de 3,5 %, passant de 673 M€ en 2024 à 696 M€ en 2025. La LFI comportait une mesure catégorielle de 15,5 M€ (5,2 M€ sur le programme 206 et 10,3 M€ sur le programme 215.) destinée à la revalorisation des barèmes de l’indemnité de fonctions, de sujétions et d'expertise (IFSE), réalisée en gestion à effet du 1er janvier 2025.
 
-###### Tableau n° 10 : exécution de la masse salariale par programme (en M€)
-
 <!-- tableau id=p034-t462 pages=34 -->
-Tableau n° 10 :  exécution de la masse salariale par programme (en M€)
+- **Titre** : Tableau n° 10 :  exécution de la masse salariale par programme (en M€)
 
 |  |  | Programme 206 | Programme 215 | Total |
 | --- | --- | --- | --- | --- |
@@ -887,9 +865,9 @@ Tableau n° 10 :  exécution de la masse salariale par programme (en M€)
 |  | Total | 376,1 | 554,6 | 930,7 |
 | › Exécution | Hors CAS | 283,1 | 413,1 | 696,2 |
 |  | CAS pensions | 93,0 | 141,5 | 234,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MAASA et CBCM
+- **Source** : Cour des comptes, d’après MAASA et CBCM
+<!-- /tableau -->
 
 ###### 1 - Une impasse budgétaire sur le programme 206
 
@@ -910,19 +888,17 @@ Le CBCM a procédé au déblocage de 0,4 M€ sur les 13 M€ bloqués en début
 
 À l’instar des deux précédentes années, le plafond d’emplois est sous-consommé (tableau n°11).
 
-###### Tableau n° 11 : exécution du plafond d’emploi (en ETPT)
-
 <!-- tableau id=p035-t580 pages=35 -->
-Tableau n° 11 :  exécution du plafond d’emploi (en ETPT)
+- **Titre** : Tableau n° 11 :  exécution du plafond d’emploi (en ETPT)
 
 |  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | LFI | 11 841 | 11 813 | 11 734 |
 | Transferts prévus | -7 | -18 | -17 |
 | Exécution | 11 394 | 11 609 | 11 564 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MAASA et CBCM
+- **Source** : Cour des comptes, d’après MAASA et CBCM
+<!-- /tableau -->
 
 Cette sous-consommation est à relativiser. D’une part, le taux d’exécution des deux programmes réunis est de 98,6 %. D’autre part, le taux d’ETPT vacants par rapport à la LFI a tendance à se réduire, passant de 3,8 % en 2023 à 1,5 % en 2025.
 
@@ -1044,10 +1020,8 @@ La cotation réalisée manque parfois de précision. Par exemple, l’évaluatio
 
 Le budget vert se fonde sur l’exécution budgétaire en année n-2, la LFI en année n-1 et le PLF de l’année n. La mission AAFAR se caractérise depuis plusieurs exercices par des différences significatives entre prévisionnel et exécuté, pour les crédits budgétaires. Le constat est identique pour les dépenses fiscales, notamment celles cotées « défavorables », qui présentent des écarts notables entre le prévisionnel et le réalisé, qui n’est connu que deux ans plus tard, et pour les taxes affectées. Les redéploiements en gestion réduisent aussi la pertinence de la cotation. Ainsi, les crédits de la planification écologique ont financé d’autres actions, qui peuvent être neutres ou défavorables (tableau n°12).
 
-###### Tableau n° 12 : prévision et exécution de la planification écologique (en M€)
-
 <!-- tableau id=p039-t560 pages=39 -->
-Tableau n° 12 :  prévision et exécution de la planification écologique (en M€)
+- **Titre** : Tableau n° 12 :  prévision et exécution de la planification écologique (en M€)
 
 |  | AE | 2024 › AE | 2024 › CP | AE | 2025 › AE | 2025 › CP | AE | Total | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,9 +1033,9 @@ Tableau n° 12 :  prévision et exécution de la planification écologique (en M
 | Programme 149 |  | 675,1 | 338,5 |  | 85,0 | 62,3 |  | 760,1 | 400,8 |
 | Programme 206 |  | 203,9 | 62,3 |  | 62,2 | 46,6 |  | 266,1 | 108,9 |
 | Exécution totale |  | 879 | 400,8 |  | 147,2 | 108,9 |  | 1 026,2 | 509,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -1090,26 +1064,22 @@ La Cour formule les recommandations suivantes :
 
 L’exercice 2025 a à nouveau été marqué par des dépenses dites « de crise », imputées sur les programmes 149 (indemnisations en soutien aux revenus des exploitants) et 206 (mesures de lutte contre les crises sanitaires). Leur montant global diminue pour s’élever à 154 M€ en AE et 249 M€ en CP (hors rétablissement de crédits) (tableau n°13).
 
-###### Tableau n° 13 : montant des aides dites « de crise » en CP entre 2021 et 2025 (en M€)
-
 <!-- tableau id=p041-t358 pages=41 -->
-Tableau n° 13 :  montant des aides dites « de crise » en CP entre 2021 et 2025 (en M€)
+- **Titre** : Tableau n° 13 :  montant des aides dites « de crise » en CP entre 2021 et 2025 (en M€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Total | 1 204 | 1 171 | 538 | 436 | 249 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MASA et CBCM
+- **Source** : Cour des comptes, d’après MASA et CBCM
+<!-- /tableau -->
 
 ### I - Le programme n° 149 : des politiques publiques sous la pression de l’indemnisation des crises
 
 En 2025, le programme 149 a financé la mise en œuvre de nouvelles mesures dites « de crise », ainsi que la poursuite de celles qui étaient déjà en place. Comparées aux années précédentes, les dépenses sont en forte baisse (63 M€ en AE, contre 591 M€ en AE en 2024 et 212 M€ en CP, contre 400 M€ en CP en 2024) (tableau n°14).
 
-###### Tableau n° 14 : dépenses relatives aux aides « de crise » en CP (en M€)
-
 <!-- tableau id=p041-t571 pages=41 -->
-Tableau n° 14 :  dépenses relatives aux aides « de crise » en CP (en M€)
+- **Titre** : Tableau n° 14 :  dépenses relatives aux aides « de crise » en CP (en M€)
 
 |  | Dispositifs | CP (M€) |
 | --- | --- | --- |
@@ -1122,9 +1092,9 @@ Tableau n° 14 :  dépenses relatives aux aides « de crise » en CP (en M€)
 | Fonds d’urgence jeunes « vignerons » |  | 9 |
 | Incendies Aude |  | 8 |
 | Total |  | 212 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MASA et CBCM
+- **Source** : Cour des comptes, d’après MASA et CBCM
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -1135,10 +1105,8 @@ Comme en 2024, et contrairement aux années précédentes, les dépenses dites d
 
 Le reste des dispositifs correspond au soutien à la viticulture et à la trésorerie des exploitations en difficulté, à la recrudescence de l’épidémie d’influenza aviaire hautement pathogène (IAHP) et à l’apparition de nouvelles épizooties.
 
-###### Graphique n° 11 : proportion des crises prises en charges par des aides directes, en fonction de leur nature (2021-2025)*
-
 <!-- tableau id=p042-t331 pages=42 -->
-Graphique n° 11 :  proportion des crises prises en charges par des aides directes, en fonction de leur nature (2021-2025)*
+- **Titre** : Graphique n° 11 :  proportion des crises prises en charges par des aides directes, en fonction de leur nature (2021-2025)*
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1173,10 +1141,8 @@ Certains dispositifs de crise sont sous-consommés (tableau n°15). Par exemple,
 
 Ces sous-consommations donnent lieu à d’importants rétablissements de crédits sur le programme 149. En 2025, 70,7 M€ ont été remontés des opérateurs (contre 217 M€ en 2024), dont 65,5 M€ imputés sur la sous-action « crises économiques et sanitaires », soit 31 % des CP versés en 2025 pour cette sous-action. 63,1 M€ proviennent de FAM.
 
-###### Tableau n° 15 : consommation réelle des enveloppes versées à FranceAgriMer et rétablissements de crédits (en M€)
-
 <!-- tableau id=p043-t362 pages=43 -->
-Tableau n° 15 : consommation réelle des enveloppes versées à FranceAgriMer et rétablissements de crédits (en M€)
+- **Titre** : Tableau n° 15 : consommation réelle des enveloppes versées à FranceAgriMer et rétablissements de crédits (en M€)
 
 | Mesures | Année de versement | Montant versé | Rétablissement de crédits | Consommation réelle |
 | --- | --- | --- | --- | --- |
@@ -1185,9 +1151,9 @@ Tableau n° 15 : consommation réelle des enveloppes versées à FranceAgriMer e
 | IAHP | 2024 | 10 | 7,76 | 22,4 % |
 | Bio Ukraine | 2023-2024 | 199 | 0,58 | 99,7 % |
 | Apiculture Ukraine | 2024 | 3,8 | 0,91 | 76,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM
+- **Source** : Cour des comptes, d’après CBCM
+<!-- /tableau -->
 
 Les rétablissements de crédits en cours d’exercice viennent minorer les consommations dans Chorus. Il est par conséquent difficile d’avoir une vision globale de l’exécution des mesures de crise et de l’adéquation entre les annonces, les montants versés aux opérateurs et les besoins réels. En 2025, la direction du budget a demandé au ministère un versement en AE ≠ CP, afin de ne plus constituer des excédents de trésorerie auprès des opérateurs qui, en cas de sous-consommation, conduisaient à des rétablissements de crédits. La pérennisation de cette modalité de versement conduirait à mieux gérer l’écart entre les annonces et les besoins réels et du principe d’annualité budgétaire. Dans sa réponse à la Cour, le CBCM ajoute que l’élaboration de conventions fixant notamment les règles relatives aux paiements des aides par les opérateurs et aux demandes d’appels de fonds de ces derniers.
 
@@ -1210,10 +1176,8 @@ Comme les années précédentes, le programme 149 a été sollicité en toute fi
 
 La trésorerie du FNGRA s’établit à 245 M€ fin 2025. Elle est en forte baisse (-32 %) et atteint son plus bas niveau depuis la mise en œuvre de la réforme (tableau n°16).
 
-###### Tableau n° 16 : évolution du solde du FNGRA de 2017 à 2024
-
 <!-- tableau id=p044-t449 pages=44 -->
-Tableau n° 16 : évolution du solde du FNGRA de 2017 à 2024
+- **Titre** : Tableau n° 16 : évolution du solde du FNGRA de 2017 à 2024
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1224,9 +1188,9 @@ Tableau n° 16 : évolution du solde du FNGRA de 2017 à 2024
 | Dépenses (v) | 402,4 | 221,1 | 234,1 | 294,2 | 459,7 |
 | Résultat (vi) = (iv)-(v) | 147,8 | 94,4 | 51,6 | 19,7 | -119,9 |
 | Solde de trésorerie | 189,4 | 283,8 | 339,1 | 358,8 | 244,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MAASA
+- **Source** : Cour des comptes, MAASA
+<!-- /tableau -->
 
 Depuis 2022, la Cour a jugé souhaitable que le MAASA transmette au CBCM chaque mois l’actualisation du tableau prévisionnel de trésorerie du FNGRA pour anticiper les éventuels besoins de financement. La fréquence des transmissions de ce tableau s’est nettement améliorée par rapport aux années précédentes. Mais les différentes versions font apparaître d’importants écarts d’un trimestre à l’autre. Ainsi, à l’occasion de l’avis sur le document de programmation unique (DPI) fin mars, le besoin prévisionnel s’élevait à 190 M€ hors
 
@@ -1388,10 +1352,8 @@ L’appui au fonctionnement des opérateurs été réduit de 0,8 % entre la LFI 
 
 Le rendement prévisionnel des huit taxes affectées aux opérateurs du MAASA est à la hausse pour deux d’entre elles et à la baisse pour quatre d’entre elles. Trois taxes ont vu leur plafonnement modifié, dont deux à la hausse (taxes relatives aux médicaments vétérinaires affectées à l’ANSES). Le plafond de la taxe sur la cession à titre onéreux des terrains nus ou des droits relatifs à des terrains nus constructibles du fait de leur classement, affectée à FAM, est stable (17 M€), alors que son rendement a reculé (12 M€ prévus en 2025, contre 24 M€ exécutés en 2024).
 
-###### Tableau n° 17 : ressources des opérateurs de la mission (en M€)
-
 <!-- tableau id=p051-t559 pages=51 -->
-Tableau n° 17 :  ressources des opérateurs de la mission (en M€)
+- **Titre** : Tableau n° 17 :  ressources des opérateurs de la mission (en M€)
 
 |  | LFI 2024 | Exécution 2024 | LFI 2025 | Exécution 2025* |
 | --- | --- | --- | --- | --- |
@@ -1402,9 +1364,9 @@ Tableau n° 17 :  ressources des opérateurs de la mission (en M€)
 | dont taxes affectées | 42,0 | 43,5 | 44,9 | 45,6 |
 | dont ressources propres | 653,8 | 66,8 | 666,5 | 674,2 |
 | autres ressources | 231,4 | 260,5 | 241,7 | 260,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MAASA. *Prévision. ** Subventions pour charges d’investissement.
+- **Source** : Cour des comptes, d’après MAASA. *Prévision. ** Subventions pour charges d’investissement.
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
@@ -1413,19 +1375,17 @@ Source : Cour des comptes, d’après MAASA. *Prévision. ** Subventions pour ch
 
 En 2025, la prévision de l’exécution des dépenses pour l’ensemble des opérateurs de la mission s’accroît de + 8 %, alors que la LFI 2025 ne prévoyait qu’une hausse de + 1 %. Les dépenses de personnel n’augmentent que de 2 %, les autres dépenses de 13 % (tableau n°18).
 
-###### Tableau n° 18 : dépenses des opérateurs du MAASA en prévisionnel et exécuté (en M€)
-
 <!-- tableau id=p052-t230 pages=52 -->
-Tableau n° 18 :  dépenses des opérateurs du MAASA en prévisionnel et exécuté (en M€)
+- **Titre** : Tableau n° 18 :  dépenses des opérateurs du MAASA en prévisionnel et exécuté (en M€)
 
 |  | LFI 2024 | Exécution 2024 | LFI 2025 | Exécution 2025* |
 | --- | --- | --- | --- | --- |
 | Dépenses | 2 393 | 2 175 | 2 409 | 2 354 |
 | dont personnel (titre 2) | 929 | 922 | 953 | 943 |
 | dont autres (hors titre 2) | 1 464 | 1 253 | 1 456 | 1 411 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MAASA. *Prévision.
+- **Source** : Cour des comptes, d’après MAASA. *Prévision.
+<!-- /tableau -->
 
 Les dépenses de l’ASP, de l’ANSES et de l’ODEADOM diminuent à cause de retards dans les investissements immobiliers et informatiques. Celles du CNPF, de FAM, de l’IFCE et de l’INAO augmentent. Pour le CNPF, la hausse concerne l’ensemble des enveloppes budgétaires et n’est pas homogène. Pour FAM, elle est essentiellement due aux dépenses d’intervention, qui progressent de 66,7 % entre 2024 et 2025. Pour l’IFCE, elle est liée aux Jeux Olympiques et à la refonte du système d’information relatif aux équidés (SIRE). À l’INAO, elle résulte d’une hausse des dépenses de personnel et de fonctionnement.
 
@@ -1447,10 +1407,8 @@ LES MOYENS CONSACRÉS À LA POLITIQUE AGRICOLE
 
 Les autorisations d’emplois ont diminué de 1,8 % entre 2024 et 2025 pour les sept opérateurs suivis par le CBCM. Ces derniers sous-exécutent légèrement leur plafond d’emploi. L’écart entre prévisions et réalisations est plus important pour les emplois hors plafond.
 
-###### Tableau n° 19 : exécution des emplois sous plafond et hors plafond (en ETPT)
-
 <!-- tableau id=p053-t215 pages=53 -->
-Tableau n° 19 :  exécution des emplois sous plafond et hors plafond (en ETPT)
+- **Titre** : Tableau n° 19 :  exécution des emplois sous plafond et hors plafond (en ETPT)
 
 |  | Emplois sous plafond › Autorisé | Emplois sous plafond › Réalisé | Hors plafond › Autorisé | Hors plafond › Réalisé | Total › Autorisé | Total › Réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1462,16 +1420,14 @@ Tableau n° 19 :  exécution des emplois sous plafond et hors plafond (en ETPT)
 | INAO | 231,5 | 231,4 | 3,7 | 3,68 | 235,2 | 235,08 |
 | ODEADOM | 41 | 40,84 | 1 | 0,25 | 42 | 41,09 |
 | Total | 5316,4 | 5262,44 | 652,31 | 397,77 | 5968,71 | 5660,21 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM
+- **Source** : Cour des comptes, d’après CBCM
+<!-- /tableau -->
 
 Sur l’ensemble des opérateurs, les effectifs sont globalement stables (tableau n°20).
 
-###### Tableau n° 20 : effectifs des opérateurs, variations entre 2025-2024 (en ETPT)
-
 <!-- tableau id=p053-t451 pages=53 -->
-Tableau n° 20 : effectifs des opérateurs, variations entre 2025-2024 (en ETPT)
+- **Titre** : Tableau n° 20 : effectifs des opérateurs, variations entre 2025-2024 (en ETPT)
 
 |  | LFI 2024 | Exécution 2024 | PLF 2025 | LFI 2025 | Exécution 2025 | Variation exécuté |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1486,9 +1442,9 @@ Tableau n° 20 : effectifs des opérateurs, variations entre 2025-2024 (en ETPT)
 | ODEADOM | 41 | 41 | 41 | 41 | 41 | 0,0 % |
 | ONF | 8 140 | 7 607 | 7 851 | 7 946 | 7 631 | 0,3 % |
 | Total | 13 474 | 12 880 | 13 224 | 13 298 | 12 956,5 | 0,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, MAASA
+- **Source** : Cour des comptes, MAASA
+<!-- /tableau -->
 
 Le MAASA indique que certains opérateurs ont manqué de visibilité, du fait de l’absence de vote de la loi de finances en 2024. Certains d’entre eux ont anticipé une baisse d’effectifs sur la base du PLF et ont voté en budget initial (BI) un schéma d’emplois qu’ils pensaient ajusté au plafond législatif de l’autorisation parlementaire. Ce schéma a été validé par la DB, en même temps que le BI. Les opérateurs n’ont pas répercuté l’écart entre la LFI finalement votée et le PLF. Certains opérateurs rencontrent également des difficultés de recrutement.
 
@@ -1523,10 +1479,8 @@ Les recettes des opérateurs ont diminué de 7,6 % entre le compte financier 202
 
 Les SCSP ne sont pas toujours calibrées en fonction des besoins réels : par exemple, la SCSP a été versée à FAM le 22 décembre 2025, ce qui implique que l’opérateur a pu fonctionner sans SCSP tout au long de l’exercice.
 
-###### Tableau n° 21 : recettes des opérateurs du MAASA en 2025, dont SCSP (en M€)
-
 <!-- tableau id=p055-t378 pages=55 -->
-Tableau n° 21 :  recettes des opérateurs du MAASA en 2025, dont SCSP (en M€)
+- **Titre** : Tableau n° 21 :  recettes des opérateurs du MAASA en 2025, dont SCSP (en M€)
 
 |  | Recettes 2025 (en €) › Recettes | Recettes 2025 (en €) › dont SCSP | Recettes 2025 (en €) › dont SCI | Comparaison 2024-2025 › Évolution des recettes | Comparaison 2024-2025 › Évolution SCSP |
 | --- | --- | --- | --- | --- | --- |
@@ -1537,9 +1491,9 @@ Tableau n° 21 :  recettes des opérateurs du MAASA en 2025, dont SCSP (en M€)
 | IFCE | 61,6 | 38,8 | - | 4 % | 6 % |
 | INAO | 24,5 | 17,2 | - | 3 % | 4 % |
 | ODEADOM | 12,6 | 5,19 | - | 0 % | 4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CBCM
+- **Source** : Cour des comptes d’après CBCM
+<!-- /tableau -->
 
 En conclusion, dans la mesure où les recettes ne devraient pas augmenter dans les prochaines années, il est nécessaire d’examiner les leviers de réduction des déficits structurels et de porter une attention aux recettes et au dépenses de l’ensemble des opérateurs. Dans sa réponse à la Cour, le MAASA considère qu’une gestion plus dynamique de la trésorerie des opérateurs peut être recherchée. Il précise que si la réalisation d’économies est un des leviers de l’équilibre budgétaire, elle doit s’étudier au regard de la conduite des missions de service public qui sont confiées à chaque opérateur. Il indique enfin que le levier des ressources propres peut être exploré.
 
@@ -1558,10 +1512,8 @@ Annexe n° 1 : suivi des recommandations .......................................
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations
-
 <!-- tableau id=p060-t145 pages=60 -->
-Annexe n° 1 :  suivi des recommandations
+- **Titre** : Annexe n° 1 :  suivi des recommandations
 
 | n° | Libellé de la recommandation | Observation de l'administration | Observation de la Cour | Appréciation du degré de mise en œuvre (totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation devenue sans objet) |
 | --- | --- | --- | --- | --- |
@@ -1593,10 +1545,8 @@ ANNEXES
 
 63
 
-##### Annexe n° 2 : mouvements de crédits de l’exercice 2025 (en M€)
-
 <!-- tableau id=p063-t146 pages=63 -->
-Annexe n° 2 : mouvements de crédits de l’exercice 2025 (en M€)
+- **Titre** : Annexe n° 2 : mouvements de crédits de l’exercice 2025 (en M€)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1627,17 +1577,15 @@ Annexe n° 2 : mouvements de crédits de l’exercice 2025 (en M€)
 | Totaux des mouvements |  |  | -187,3 | -7,9 |  | 4,4 | 54,1 |  | 39,9 | 21,0 |  | -25,5 | -24,7 |  | -168,5 | 42,0 | -4,8% | 1,3% |
 | Total crédits disponibles |  |  | 2 137,5 | 2 253,4 |  | 566,7 | 550,0 |  | 179,9 | 96,9 |  | 423,0 | 423,8 |  | 3 307,1 | 3 323,6 | 95,2% | 101,3% |
 | Total des crédits consommés |  |  | 1 862,0 | 2 143,6 |  | 485,4 | 472,0 |  | 100,7 | 82,1 |  | 423,0 | 423,0 |  | 2 871,1 | 3 120,7 | 89,8% | 95,1% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CBCM
+- **Source** : Cour des comptes d’après CBCM
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-##### Annexe n° 3 : avis du CBCM par programme* en période de services votés
-
 <!-- tableau id=p064-t161 pages=64 -->
-Annexe n° 3 :  avis du CBCM par programme* en  période de services votés
+- **Titre** : Annexe n° 3 :  avis du CBCM par programme* en  période de services votés
 
 |  | Avis | AE | CP |
 | --- | --- | --- | --- |
@@ -1655,6 +1603,6 @@ Annexe n° 3 :  avis du CBCM par programme* en  période de services votés
 | ›› | Insuffisance d'informations | 2 % | 1 % |
 | ›› Total | Accord sous réserve | 2 % | 20 % |
 | › | Accord | 94 % | 76 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM. *Pourcentage du montant d’AE et de CP en comparaison du montant total alloué à chaque programme.
+- **Source** : Cour des comptes, d’après CBCM. *Pourcentage du montant d’AE et de CP en comparaison du montant total alloué à chaque programme.
+<!-- /tableau -->

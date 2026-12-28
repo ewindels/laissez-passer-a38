@@ -145,10 +145,8 @@ Source : Cour des comptes
 
 Avec 810,5 M€ en AE et 510,5 M€ en CP en LFI, le montant des crédits est en recul par rapport à 2023, de 62,4 % en AE et 72,5 % en CP, après une hausse de 71,5 % (AE) et 110,7 % (CP) entre 2022 et 2023. Cette évolution est due à la forte baisse de la dotation du programme 552 (-74,7 % en AE et -87,3 % en CP), en dépit de la hausse pourtant importante des crédits du programme 551 (+257% en AE et CP).
 
-###### Tableau n° 1 : mission Crédits non répartis – LFI 2023 et 2024
-
 <!-- tableau id=p011-t337 pages=11 -->
-Tableau n° 1 :  mission Crédits non répartis – LFI 2023 et 2024
+- **Titre** : Tableau n° 1 :  mission Crédits non répartis – LFI 2023 et 2024
 
 | En M€ |  | PLF23 | LFI23 | PLF24 | LFI24 | variation LFI2023-LFI2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -158,9 +156,9 @@ Tableau n° 1 :  mission Crédits non répartis – LFI 2023 et 2024
 | › Prog. 552 | CP | 1 774,0 | 1 074,0 | 225,0 | 225,0 | -87,3% |
 |  | AE | 2 154,0 | 1 454,0 | 810,5 | 810,5 | -62,4% |
 | › Mission | CP | 1 854,0 | 1 154,0 | 510,5 | 510,5 | -72,5% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le montant global des crédits ouverts en LFI pour 2024 est revenu à un niveau comparable, en AE et CP, à celui de 2022, après la hausse inédite de 2023, comme le montre le graphique ci-après.
 
@@ -511,19 +509,17 @@ Concernant le programme 551, l’absence de conférence salariale en 2024 devrai
 
 Le montant prévu au titre du programme 552 n’est expliqué que par les « aléas susceptibles d’intervenir en cours de gestion ». En revanche, la différence de 300 M€ entre les AE et les CP de la DDAI du programme 552 au titre des prises à bail potentielles est conservée et expliquée par les mêmes motifs que les années précédentes17. Les CP du programme passent de 225 à 125 M€, à peine au-dessus de l’exécution 2024 (120 M€) et de celle de 2023 (33 M€).
 
-###### Tableau n° 2 : comparaison des AE et des CP de la mission entre la LFI 2024 et le PLF 2025
-
 <!-- tableau id=p025-t522 pages=25 -->
-Tableau n° 2 :  comparaison des AE et des CP de la mission entre la LFI 2024 et le PLF 2025
+- **Titre** : Tableau n° 2 :  comparaison des AE et des CP de la mission entre la LFI 2024 et le PLF 2025
 
 |  | LFI 2024 AE | LFI 2024 CP | LFI 2025 AE | LFI 2025 CP |
 | --- | --- | --- | --- | --- |
 | Mission Crédits non répartis | 810,5 | 510,5 | 525 | 225 |
 | Provision relative aux rémunérations publiques | 285,5 | 285,5 | 100 | 100 |
 | Dépenses accidentelles et imprévisibles | 525 | 225 | 425 | 125 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du projet de loi de finances transmis au Conseil constitutionnel
+- **Source** : Cour des comptes à partir du projet de loi de finances transmis au Conseil constitutionnel
+<!-- /tableau -->
 
 [^17]: 17 PAP 2025, programme 552 : « (…) constitution d’une provision spécifique en AE destinée à faire face à des besoins d’engagements imprévisibles non encore connus et donc non intégrés aux demandes de crédits des programmes du budget général. Cette provision peut, par exemple, être mobilisée lors d’éventuelles prises à bail des administrations centrales et déconcentrées. De telles situations, non prévisibles dès lors qu’elles peuvent résulter de décisions urgentes de relocalisation de certaines administrations, à l’initiative des bailleurs ou de l’administration, lorsqu’une opportunité plus efficiente de localisation se présente, ont été constatées à plusieurs reprises sur le passé. La signature d’un bail privé nécessite, dans ce cas, de disposer rapidement d’AE couvrant la totalité de la durée de ce bail, soit généralement six ou neuf ans, et dans certains cas dix, voire vingt-cinq ans ».
 
@@ -536,19 +532,17 @@ En raison de la nature particulière des crédits inscrits sur la mission Crédi
 
 La trajectoire de la programmation triennale traduit la volonté de revenir à une normalisation du niveau des crédits de la mission. La projection triennale de la mission Crédits non répartis a effectivement évolué entre le PLF 2023, préparé à l’été 2022, dans une période de crise inflationniste faisant suite à la pandémie de la Covid-19 et le PLF 2025 préparé à l’été 2024. La trajectoire triennale prévue par le PLF 2025 correspond à la trajectoire de la loi de programmation 2023-2026 (0,2 Md€ en CP prévus en 2025 et 2026).
 
-###### Tableau n° 3 : évolution de la programmation triennale entre 2023 et 2025
-
 <!-- tableau id=p026-t310 pages=26 -->
-Tableau n° 3 :  évolution de la programmation triennale entre 2023 et 2025
+- **Titre** : Tableau n° 3 :  évolution de la programmation triennale entre 2023 et 2025
 
 | (AE/CP, en M€) | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
 | PLF 2023 | 2 154/1 854 | 1 164/864 | 1 664/1 364 |  |  |
 | › PLF 2024 |  | 810,5/ 510,5 | 450/ 150 | 450/ 150 |  |
 | › PLF 2025 |  |  | 525/225 | 495/195 | 495/195 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 .
 
@@ -559,14 +553,12 @@ Source : Cour des comptes
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p028-t133 pages=28 -->
-Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | Préciser, en annexe du projet de loi de finances, les objectifs et les enjeux budgétaires des mesures de rémunération susceptibles d’être financées par le programme 551 (recommandation nouvelle). | Le PAP du programme 551 s’efforce d’exposer chaque année dans la partie « Justification au premier euro » les mesures susceptibles d’être financées par le programme. Tel est le cas dans le PLF 2024 par exemple. Les conditions exceptionnelles de présentation du PLF en 2025 n’ont en revanche pas été favorable, en raison de la nature incertaine des dispositifs, à une explicitation des crédits provisionnés sur le P551. | Malgré une amélioration dans le descriptif des mesures dans l’annexe au PLF pour 2023 et 2024, les éléments contenus dans le projet annuel de performance du programme 551 restent succincts, et non quantifiés en deçà des attentes formulées par la Cour dans sa recommandation. La recommandation prend une importance particulière au regard de la non réalisation des hypothèses de programmation 2024. | Mise en œuvre partielle Recommandation reconduite |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

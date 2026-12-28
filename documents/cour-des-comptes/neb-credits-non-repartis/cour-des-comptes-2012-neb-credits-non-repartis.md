@@ -174,16 +174,16 @@ Le budget triennal 2011-2013 ne prévoit pas de réserve de budgétisation, à l
 Le budget triennal prévoit comme dotations en crédits de paiement pour la mission Provisions, 30 M€ en 2011, et 70 M€ en 2012 et 2013.
 
 <!-- tableau id=p008-t414 pages=8 -->
-Tableau n° 1 :  Programmation de la mission Provisions dans la loi de programmation du 28 décembre 2010  (en M€)
+- **Titre** : Tableau n° 1 :  Programmation de la mission Provisions dans la loi de programmation du 28 décembre 2010  (en M€)
 
 | M€ | Autorisations d’engagement en loi de programmation | Crédits de paiement en loi de programmation | Autorisations d’engagement en LFI | Crédits de paiements en LFI |
 | --- | --- | --- | --- | --- |
 | 2011 | 30 | 30 | 340 | 34 |
 | 2012 | 70 | 70 | 333 | 34 |
 | 2013 | 70 | 70 | 334 | 34 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces montants programmés en 2011-2013, beaucoup plus faibles que ceux prévus par la programmation triennale antérieure 2009-2011 sont, pour les CP, deux fois supérieurs aux crédits votés et consommés en 2012 et à ceux votés en 2013 et pour les AE, dix fois moindre.
 
@@ -241,10 +241,8 @@ Les écarts entre les consommations de crédits et la dotation initiale sont inh
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-##### Tableau n°2 : Crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
-
 <!-- tableau id=p012-t203 pages=12 -->
-Tableau n°2 : Crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
+- **Titre** : Tableau n°2 : Crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
 
 | Année | Source | Autorisations d’engagement | Crédits de paiement | Taux de consommatio n des CP ouverts en LFI |
 | --- | --- | --- | --- | --- |
@@ -269,9 +267,9 @@ Tableau n°2 : Crédits ouverts et consommés depuis 2006 sur la dotation pour d
 |  | Consommation | 411 | 50 |  |
 | 2006 | LFR | 463 | 80 | 45,1 % |
 |  | LFI | 463 | 111 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 - 119,67 M€ en AE et 10,67 M€ en CP ont été, conformément aux dispositions de l’article 11 de la loi organique relative aux lois de finances (LOLF), répartis par décrets en cours de gestion 2012 ;
 

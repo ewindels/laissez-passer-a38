@@ -351,19 +351,17 @@ Cet effort de programmation, hors PPP, porte sur une masse de dépense peu signi
 
 Sur le programme 174 - Énergie, climat et après-mines, l'Agence Nationale pour la Garantie des Droits des Mineurs (ANGDM) présente une programmation incertaine : elle construit la programmation des prestations à verser à partir de tables de mortalité qui ne sont pas partagées avec le ministère du budget et qui conduisent depuis plusieurs années à une sur-programmation.
 
-##### Programmation et exécution de la subvention à l’ANGDM
-
 <!-- tableau id=p016-t463 pages=16 -->
-Programmation et exécution de la subvention à l’ANGDM
+- **Titre** : Programmation et exécution de la subvention à l’ANGDM
 
 | en M€ | 2010 › AE=CP | 2011 › AE=CP | 2012 › AE=CP |
 | --- | --- | --- | --- |
 | LFI | 680,7 | 632,3 | 566,15 |
 | Exécution | 649,46 | 590,69 | 511,51 |
 | Crédits libérés | 31,24 | 41,61 | 54,64 |
-<!-- /tableau -->
 
-Source : LFI et RAP
+- **Source** : LFI et RAP
+<!-- /tableau -->
 
 Le cas le plus préoccupant est celui de l’AFITF, établissement public, qui établit sa programmation en dehors du budget de l’Etat. Il souscrit des engagements massifs, sans maîtrise suffisante dans la sélection des investissements et en dehors de la discipline budgétaire. Cette problématique est développée dans les parties II.D et II.F du présent rapport.
 
@@ -578,19 +576,17 @@ Programme 207 - Sécurité et circulation routières
 
 La mesure « permis à un euro par jour » tablait sur une hypothèse de financement de 90 720 prêts dont 10 720 cautionnés par l’Etat, pour un budget de 8,62 M€ en LFI. En dépit de la montée en puissance du dispositif (79 281 bénéficiaires en 2007, 83 826 en 2011 et 87 040 en 2012), la dépense effective s’élève en 2012 à 4,47 M€, contre 5,28 M€ en 2011 et 4,59 M€ en 2010. La baisse du taux des bons du trésor à intérêts annuels (BTAN)5, au regard des hypothèses de croissance formulées dans le PLF 2012 (1,75 % constatés au 4ème trimestre 2012 contre une hypothèse à 3 % au 3ème trimestre 2012 en budgétisation), a permis des économies.
 
-##### Programmation et exécution du dispositif « Permis à un euro »
-
 <!-- tableau id=p029-t403 pages=29 -->
-Programmation et exécution du dispositif « Permis à un euro »
+- **Titre** : Programmation et exécution du dispositif « Permis à un euro »
 
 | en M€ | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 9,04 | 9,04 | 7,37 | 7,37 | 8,62 | 8,62 |
 | Crédits ouverts | 5,23 | 5,23 | 6,42 | 6,42 | 6,98 | 6,98 |
 | Exécution | 4,59 | 4,59 | 5,28 | 5,28 | 4,47 | 4,47 |
-<!-- /tableau -->
 
-Source : RAP 2010 et 2011 et Chorus
+- **Source** : RAP 2010 et 2011 et Chorus
+<!-- /tableau -->
 
 La Cour constate une surbudgétisation de ce dispositif depuis 2010, qui a permis de redéployer des crédits pour couvrir d’autres dépenses ou supporter une part des annulations de crédits du programme.
 
@@ -626,19 +622,17 @@ L’évolution des dépenses d’intervention du programme 181 est un peu partic
 
 Le financement par l’Etat des mesures foncières décidées dans le cadre des PPRT a évolué de la manière suivante depuis leur mise en œuvre :
 
-##### Programmation et exécution des dépenses de titre 6 pour les PPRT
-
 <!-- tableau id=p031-t336 pages=31 -->
-Programmation et exécution des dépenses de titre 6 pour les PPRT
+- **Titre** : Programmation et exécution des dépenses de titre 6 pour les PPRT
 
 |  | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI (en M€) | 56,0 | 12,0 | 91,3 | 22,4 | 128,7 | 23,7 |
 | Exécution (en M€) | 41,10 | 0,01 | 35,64 | 5,8 | 1,75 | 13,73 |
 | % exécution/LFI | 73,4% | 0,1% | 39% | 25,9% | 1,4% | 57,9% |
-<!-- /tableau -->
 
-Sources : LFI, CHORUS et MEDDE
+- **Source** : LFI, CHORUS et MEDDE
+<!-- /tableau -->
 
 En 2012, les dépenses relatives aux PPRT en AE marquent le pas, les conventions en cours de finalisation n’ont pas pu être engagées cette année (412 PPRT prescrits et 188 approuvés). Le ministère constate que la consommation des CP s’accroît et devrait s’accentuer en 2013. Mais il reste indispensable d’affiner la qualité de programmation de ces crédits afin d’éviter une sous-consommation chronique.
 
@@ -837,10 +831,8 @@ La baisse de la ressource budgétaire a été partiellement compensée par la ha
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-##### Ressources de l’AFITF 2011-2012
-
 <!-- tableau id=p042-t185 pages=42 -->
-Ressources de l’AFITF 2011-2012
+- **Titre** : Ressources de l’AFITF 2011-2012
 
 | Ressources | 2011 › Montant (M€) | 2012 › Montant (M€) DM2* |
 | --- | --- | --- |
@@ -857,10 +849,8 @@ b) L’exécution budgétaire de l’agence est soumise à de fortes variations
 
 L’AFITF paie les dépenses annuelles des projets d’infrastructures soit directement sur son budget propre, soit en reversant des crédits au budget général par voie de fonds de concours.
 
-##### Flux de l'opérateur vers le budget général (en M€)
-
 <!-- tableau id=p042-t403 pages=42 -->
-Flux de l'opérateur vers le budget général (en M€)
+- **Titre** : Flux de l'opérateur vers le budget général (en M€)
 
 |  | AE* | 2011 › AE* | 2011 › CP | AE | 2012 | 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -882,19 +872,17 @@ Le conseil d’administration de l’AFITF vote un budget pluriannuel exprimé e
 
 En 2012, les engagements de l’exercice de l’AFITF s’élèvent à 3,82 Md€ (9,06 Md€ en 2011). Le canal Seine Nord Europe représente 2,9 Md€ qui n’ont pas été engagés en 2012, la décision d’engagement du projet étant pour l’heure suspendue. Fin 2012, la différence entre les crédits engagés (29,39 Md€) et les paiements réalisés (13,83 Md€) s’élevait finalement à 15,56 Md€ (13,60 Md€ fin 2011). Selon la direction du budget, la programmation quinquennale des dépenses de l’AFITF prévoit une baisse de -10 % des restes à payer fin 2017 par rapport à la situation de fin 2012. En tenant cette prévision, le montant des restes à payer en 2017 s’élèverait encore à 14 Md€. Mais ce rythme de diminution apparaît insuffisant : avec une telle baisse en volume tous les cinq ans, il faudrait 50 ans pour apurer les engagements de l’AFITF.
 
-##### Restes à payer de l’AFITF au 31/12/2012
-
 <!-- tableau id=p043-t343 pages=43 -->
-Restes à payer de l’AFITF au 31/12/2012
+- **Titre** : Restes à payer de l’AFITF au 31/12/2012
 
 | Montant en Md€ | 2005-2011 | 2012 BP | 2012 DM1 | 2012 DM2 | 2012 Exécution | Cumul 2005-2012 (prévisionnel) |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 25,57 | 5,21 | 7,86 | 6,78 | 3,82 | 29,39 |
 | CP | 11,97 | 2,12 | 2,29 | 2,19 | 1,86 | 13,83 |
 | Restes à payer | 13,60 | 3,09 | 5,57 | 4,59 | 1,96 | 15,56 |
-<!-- /tableau -->
 
-Source : CBCM 2012
+- **Source** : CBCM 2012
+<!-- /tableau -->
 
 Le caractère transparent de l’AFITF a déjà été souligné par la Cour et la pratique montre chaque année que c’est bien l’État qui se substitue à l’AFITF dès lors que l’équilibre du budget de ce dernier n’est pas assuré, et qui lui assure une garantie implicite de ses engagements. La Cour réitère sa critique sur la programmation de la mission qui ne couvre pas la réalité des engagements de l’État. La mission de rénovation du processus interministériel d’instruction des grands projets confiée au Commissaire général à l’investissement et la mise en place en octobre 2012 de la commission « Mobilité 21 », présidée par le président de l’AFITF, et notamment chargée d’examiner et évaluer les projets d’infrastructures envisagés dans le Schéma National des Infrastructures de Transport (SNIT) devraient cependant permettre de mieux hiérarchiser les choix d’investissements.
 

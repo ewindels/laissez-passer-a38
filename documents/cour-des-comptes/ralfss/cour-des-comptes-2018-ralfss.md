@@ -30,12 +30,9 @@ errata: []
 ##### Octobre 2018
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
-
-## Sommaire
 
 <!-- tableau id=p003-t200 pages=3 -->
-Sommaire
+- **Titre** : Sommaire
 
 |  |  | Réponses |
 | --- | --- | --- |
@@ -43,12 +40,11 @@ Sommaire
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 IV
 
 <!-- tableau id=p004-t176 pages=4 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 |  |  | Réponses |
 | --- | --- | --- |
@@ -56,12 +52,11 @@ COUR DES COMPTES
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 SOMMAIRE
 
 <!-- tableau id=p005-t176 pages=5 -->
-V
+- **Titre** : V
 
 |  |  | Réponses |
 | --- | --- | --- |
@@ -69,7 +64,6 @@ V
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## Avant-propos
 
@@ -95,7 +89,6 @@ L’indépendance institutionnelle des juridictions financières et statutaire d
 
 <!-- p. 8 -->
 <!-- entete-page: 2 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La contradiction implique que toutes les constatations et
 
@@ -118,7 +111,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 Les rapports de la Cour des comptes sur l’application des lois de financement de la sécurité sociale, comme ceux relatifs à la certification des comptes du régime général de sécurité sociale, sont accessibles en ligne sur le site Internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## Délibéré
 
@@ -138,7 +130,6 @@ Ont été entendus :
 
 <!-- p. 10 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 - en ses conclusions, sans avoir pris part au délibéré, M. Johanet, Procureur général, accompagné de M. Diringer, avocat général.
 
@@ -147,7 +138,6 @@ M. Lefort, secrétaire général, assurait le secrétariat de la chambre du cons
 Fait à la Cour, le 26 septembre 2018.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DÉLIBÉRÉ
 
@@ -168,7 +158,6 @@ Les travaux dont ce rapport constitue la synthèse ont été effectués :
 Le projet de rapport a été examiné et approuvé, les 29 mai, 5 et 12 juin, 3, 10 et 17 juillet 2018, par le comité du rapport public et des programmes de la Cour des comptes, composé de MM. Migaud, Premier président, MM. Briet, Duchadeuil, Mme Moati, M. Morin, Mme de Kersauson, MM. Maistre, rapporteur général du comité, Andréani, présidents de chambre, et M. Johanet, Procureur général, entendu en ses avis.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Introduction générale
 
@@ -185,7 +174,6 @@ Comme le montre la Cour dans ce rapport, un équilibre durable de l’assurance 
 [^1]: 1 À hauteur de 0,3 % du PIB au début des années 2040 avec un taux de croissance moyen des revenus d’activité de 1,5 % et un taux de chômage moyen de 7,0 % ; de 0,6 % avec un taux de croissance de 1,0 %.
 
 <!-- p. 14 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 8
 
@@ -206,7 +194,6 @@ Toutes les branches du régime général, ainsi que le FSV, ont vu leur solde s�
 Selon les prévisions contenues dans le projet de loi de financement de la sécurité sociale pour 2019, la sécurité sociale reviendrait à un quasi-équilibre en 2018. Pour la première fois depuis 2001, le régime général et la FSV dégageraient un léger excédent en 2019, estimé à 0,7 Md€.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -235,7 +222,6 @@ En raison de la saturation du plafond de reprise de dette par la CADES, le défi
 La loi de financement de la sécurité sociale pour 2018 projetait des excédents croissants du régime général et du FSV, de nature à faire également disparaître la dette sociale maintenue à l’ACOSS d’ici 2024. Toutefois, ces perspectives étaient incompatibles avec le scénario, retenu par la loi de programmation des finances publiques pour 2018-2022, d’un
 
 <!-- p. 16 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 10
 
@@ -256,7 +242,6 @@ L’objectif national de dépenses d’assurance maladie (ONDAM) est un outil es
 En 2017, l’objectif global (190,7 Md€, soit une progression affichée de 2,2 % en exécution par rapport à 2016) a été respecté pour la huitième année consécutive. Comme les années précédentes, ce résultat a été obtenu malgré un important dépassement de l’enveloppe prévisionnelle de soins de ville, dont l’ampleur n’a été que partiellement reconnue par la prévision actualisée de la loi de financement pour 2018. À la différence des autres années, ce dépassement n’a cependant pas été couvert à titre principal par des annulations de dotations aux établissements de santé et médico-sociaux, mais par le ralentissement imprévu de l’activité
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -273,7 +258,6 @@ Le taux d’évolution de l’ONDAM a été assoupli à 2,3 % pour 2018, puis à
 La nécessaire contribution de l’assurance maladie à un équilibre financier pérenne de la sécurité sociale, dans le cadre d’un objectif annuel de dépenses mieux établi et respecté, pose un dilemme apparent : elle peut être mobilisée soit en diminuant le niveau de prise en charge collective des dépenses de santé, ce qui pourrait réduire l’accès aux soins, soit en agissant sur la formation même des dépenses afin d’en limiter l’augmentation.
 
 <!-- p. 18 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 12
 
@@ -294,7 +278,6 @@ Mieux prévenir les pathologies évitables
 Les besoins croissants de prise en charge qui s’exercent sur notre système de santé sont étroitement liés au développement de pathologies chroniques en partie évitables. Si la mortalité qui leur est liée se réduit, les maladies cardio-neurovasculaires, dont le coût humain et financier s’accroît - 4,5 millions de patients traités, plus de 16 Md€ de dépenses d’assurance maladie -, en font à l’évidence partie. Leurs principaux agents
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -315,7 +298,6 @@ Le terme de virage ambulatoire désigne une double évolution des prises en char
 Quand elle est justifiée sur le plan médical, la prise en charge des patients en ambulatoire à l’hôpital peut améliorer leur récupération et leur bien-être, tout en réduisant les ressources consacrées aux soins. Le développement du mode ambulatoire à l’hôpital est toutefois inégalement engagé. Sous l’effet d’incitations tarifaires puissantes, le mode ambulatoire a beaucoup progressé en chirurgie (il représente désormais la moitié des séjours), sans épuiser son potentiel de développement et avec des effets d’aubaine en voie de résorption. Devant la place encore très minoritaire du mode ambulatoire en médecine à l’hôpital (moins d’un quart des séjours), des incitations tarifaires doivent être mises en œuvre afin d’en favoriser le développement. Il est par ailleurs non moins indispensable de tirer l’ensemble des conséquences du virage ambulatoire à l’hôpital, qu’il s’agisse de l’évolution du nombre d’établissements autorisés à effectuer
 
 <!-- p. 20 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 14
 
@@ -336,7 +318,6 @@ S’il y a un domaine dans lequel les difficultés d’accès aux soins sont res
 À compter de 2020, les difficultés d’accès aux soins visuels vont s’atténuer sur un point particulier : conformément à l’engagement pris par les pouvoirs publics, des offres d’optique sans reste à charge vont être déployées. En revanche, la difficulté liée à l’obtention d’une consultation auprès d’un ophtalmologue, ressentie dans de nombreux territoires, n’est pas traitée à ce stade. Or, la chute prévisible de la démographie des ophtalmologues d’ici à 2030 et celle, qui sera encore plus marquée, du
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -363,7 +344,6 @@ Un renforcement des actions de prévention peut permettre de prévenir plus effi
 La branche AT-MP est exclusivement financée par la voie de cotisations à la charge des seuls employeurs de salariés, qui ont pour objet non seulement de couvrir ses dépenses et d’en mutualiser le financement
 
 <!-- p. 22 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 16
 
@@ -384,7 +364,6 @@ La déclaration sociale nominative : la nécessité d’une nouvelle impulsion
 La déclaration sociale nominative (DSN) marque un progrès décisif pour la modernisation de la protection sociale. Cette déclaration mensuelle, extraite du fichier de la paie, simplifie les obligations déclaratives des entreprises en se substituant à 12 déclarations préexistantes dans le cas général. En outre, elle ouvre la possibilité de nouveaux services pour les
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -409,7 +388,6 @@ L’organisation du service public de la sécurité sociale en Guadeloupe, en Gu
 Dans chaque région d’outre-mer, une caisse générale de sécurité sociale (CGSS) concentre à elle seule la complexité de l’organisation de la sécurité sociale en métropole, à l’exception des prestations familiales et de solidarité, confiées à des CAF comme en métropole. Les CGSS sont ainsi tout à la fois URSSAF, CPAM et caisse de retraite et de santé au travail pour les salariés et MSA pour les exploitants agricoles. Chaque directeur de caisse doit répondre d’une multitude d’objectifs devant quatre organismes nationaux distincts. Pour autant, la gestion interne des CGSS est très cloisonnée, sans synergie véritable entre leurs missions.
 
 <!-- p. 24 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 18
 
@@ -432,7 +410,6 @@ Mieux prévenir les accidents de santé et les maladies chroniques liées aux ha
 C’est dans cette perspective que s’inscrivent les analyses et recommandations qui suivent.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Première partie
 
@@ -441,7 +418,6 @@ C’est dans cette perspective que s’inscrivent les analyses et recommandation
 # financier de la sécurité sociale
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre I
 
@@ -456,7 +432,6 @@ C’est dans cette perspective que s’inscrivent les analyses et recommandation
 # mener à terme
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -476,7 +451,6 @@ Si le déficit des régimes de sécurité sociale et du FSV s’est à nouveau r
 
 <!-- p. 30 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## I - En 2017, une réduction du déficit de la sécurité sociale permise par une conjoncture économique favorable
 
@@ -492,10 +466,8 @@ Contrairement à 2016, où le solde de toutes les branches s’était amélioré
 
 En 2017, le déficit agrégé des régimes obligatoires de base et du FSV a poursuivi sa trajectoire de réduction engagée en 2011, en s’établissant à 4,8 Md€, soit une baisse de 2,2 Md€ par rapport à 2016.
 
-###### évolution du déficit agrégé des régimes obligatoires de base de sécurité sociale et du FSV (2008-2017, en Md€)
-
 <!-- tableau id=p030-t559 pages=30 -->
-évolution du déficit agrégé des régimes obligatoires de base de sécurité sociale et du FSV (2008-2017, en Md€)
+- **Titre** : évolution du déficit agrégé des régimes obligatoires de base de sécurité sociale et du FSV (2008-2017, en Md€)
 
 |  |
 | --- |
@@ -504,7 +476,6 @@ En 2017, le déficit agrégé des régimes obligatoires de base et du FSV a pour
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -514,10 +485,8 @@ Cette évolution résulte principalement d’une baisse de 1,9 Md€ du déficit
 
 En revanche, l’excédent des régimes de base autres que le régime général a nettement reculé, passant de 0,7 Md€ en 2016 à 0,2 Md€ en 2017, du fait principalement de la baisse de l’excédent du régime de retraites de base des professions libérales (0,3 Md€, contre 0,6 Md€ en 2016). Les soldes des autres régimes sont restés globalement stables.
 
-###### Tableau n° 1 : évolution des déficits sociaux (2012-2017, en Md€)
-
 <!-- tableau id=p031-t308 pages=31 -->
-Tableau n° 1 : évolution des déficits sociaux (2012-2017, en Md€)
+- **Titre** : Tableau n° 1 : évolution des déficits sociaux (2012-2017, en Md€)
 
 |  | Résultat 2012 | Résultat 2013 | Résultat 2014 | Résultat 2015 | Résultat 2016 | Résultat 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -531,9 +500,9 @@ Tableau n° 1 : évolution des déficits sociaux (2012-2017, en Md€)
 | Total régime général + FSV | -17,5 | -15,4 | -13,2 | -10,8 | -7,8 | -5,1 |
 | Régimes obligatoires de base | -15,0 | -13,1 | -9,3 | -6,4 | -3,4 | -1,9 |
 | Total régimes obligatoires de base et FSV | -19,1 | -16,0 | -12,8 | -10,3 | -7,0 | -4,8 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. La ligne relative aux régimes obligatoires de base inclut le régime général. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. La ligne relative aux régimes obligatoires de base inclut le régime général. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+<!-- /tableau -->
 
 Ont contribué à l’amélioration du solde agrégé du régime général et du FSV la branche vieillesse, dont l’excédent a atteint 1,8 Md€ (+0,9 Md€ par rapport à 2016) ; la branche AT-MP, dont l’excédent s’est lui aussi accru, pour atteindre 1,1 Md€ (+0,3 Md€) ; la branche famille, dont le solde, soit -0,2 Md€ (+0,8 Md€), approche l’équilibre ; le FSV, dont le déficit, soit 2,9 Md€ (-0,7 Md€), a baissé pour la deuxième année consécutive, tout en continuant à s’inscrire à un niveau élevé.
 
@@ -541,7 +510,6 @@ Ont contribué à l’amélioration du solde agrégé du régime général et du
 
 <!-- p. 32 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 En revanche, le déficit de la branche maladie s’est légèrement accru, à 4,9 Md€ (+0,1 Md€), alors qu’il avait diminué au cours de chacune des trois années précédentes.
 
@@ -591,7 +559,6 @@ Au total, le déficit de la branche maladie, qui représentait environ un tiers 
 Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -603,10 +570,8 @@ La loi de financement pour 2017 prévoyait un déficit agrégé de 4,1 Md€ pou
 
 Ces prévisions ont été dégradées dans la loi de financement pour 2018, le déficit de l’ensemble des régimes obligatoires de base et du FSV pour 2017 étant porté à 4,9 Md€ (soit une hausse de 0,8 Md€ par rapport à la LFSS 2017) et celui du régime général et du FSV à 5,2 Md€ (+1 Md€).
 
-###### Tableau n° 2 : comparaison des soldes 2017 avec les prévisions (en Md€)
-
 <!-- tableau id=p033-t376 pages=33 -->
-Tableau n° 2 : comparaison des soldes 2017 avec les prévisions (en Md€)
+- **Titre** : Tableau n° 2 : comparaison des soldes 2017 avec les prévisions (en Md€)
 
 |  | Résultat 2016 | LFSS 2017 (1) | LFSS 2018 (2) | Résultat 2017 (3) | Écart (3)-(2) |
 | --- | --- | --- | --- | --- | --- |
@@ -620,20 +585,17 @@ Tableau n° 2 : comparaison des soldes 2017 avec les prévisions (en Md€)
 | Total régime général et FSV | -7,8 | -4,2 | -5,2 | -5,1 | 0,1 |
 | Régimes obligatoires de base (ROB) | -3,4 | -0,3 | -1,3 | -1,9 | -0,6 |
 | ROB et FSV | -7,0 | -4,1 | -4,9 | -4,8 | 0,1 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. La ligne relative aux régimes obligatoires de base inclut le régime général. Source : Cour des comptes d’après la LFSS 2017, la LFSS 2018 et les rapports de la CCSS.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. La ligne relative aux régimes obligatoires de base inclut le régime général. Source : Cour des comptes d’après la LFSS 2017, la LFSS 2018 et les rapports de la CCSS.
+<!-- /tableau -->
 
 Pour une part, cette détérioration de 1 Md€ du déficit prévisionnel du régime général et du FSV pour 2017 en loi de financement pour 2018 reflétait des recettes plus faibles que prévu : l’effet de base négatif de recettes 2016 en définitive moins élevées que le prévoyait la LFSS 2017 (-1,3 Md€) n’était qu’en partie compensé par l’incidence d’une révision favorable des hypothèses économiques pour 2017 (+1,0 Md€).
 
 <!-- p. 34 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
-
-###### Tableau n° 3 : variations du PIB et de la masse salariale (en %)
 
 <!-- tableau id=p034-t191 pages=34 -->
-Tableau n° 3 : variations du PIB et de la masse salariale (en %)
+- **Titre** : Tableau n° 3 : variations du PIB et de la masse salariale (en %)
 
 |  | 2016 | Prévision 2017 en LFSS 2017 | Prévision 2017 en LFSS 2018 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -643,9 +605,9 @@ Tableau n° 3 : variations du PIB et de la masse salariale (en %)
 | Masse salariale (champ URSSAF) | \+2,4 | \+2,7 | \+3,3 | \+3,5 |
 | › Effectifs moyens | \+1,0 | \+1,0 | \+1,7 | \+1,9 |
 | › Salaire moyen | \+1,4 | \+1,7 | \+1,6 | \+1,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de l’Insee (Insee Première mai 2018) et du rapport de la CCSS de septembre 2018.
+- **Source** : Cour des comptes d’après les données de l’Insee (Insee Première mai 2018) et du rapport de la CCSS de septembre 2018.
+<!-- /tableau -->
 
 La détérioration du déficit prévisionnel par rapport à la prévision initiale de la LFSS 2017 découlait par ailleurs de l’adoption en loi de financement pour 2018 de mesures nouvelles ayant un effet rétroactif sur 2017. Les suppressions de la contribution sociale supplémentaire de solidarité des sociétés (C4S) et de la compensation du crédit d’impôt de taxe sur les salaires (CITS) ont engendré un manque à gagner pour le régime général (soit de 1 Md€), compensé en partie seulement par la baisse de la dotation de la branche AT-MP au fonds d’indemnisation des victimes de l’amiante (FIVA) et la réaffectation d’une partie de la taxe de solidarité additionnelle (TSA) du fonds CMU-C à la CNAM (soit 0,15 Md€ de recettes supplémentaires au titre de chacun de ces deux mouvements).
 
@@ -654,7 +616,6 @@ En définitive, le déficit agrégé du régime général et du FSV s’est éta
 Pour la deuxième année consécutive, après un « produit exceptionnel » de CSG en 2016, l’absence de prise en compte dans les prévisions financières de la loi de financement de la sécurité sociale des impacts comptables des effets de dispositions législatives nouvelles a ainsi affecté de manière significative le solde agrégé du régime général et du FSV (voir B - 1 - infra).
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -670,7 +631,6 @@ La sensibilité des recettes et du solde à la croissance de l’économie peut 
 
 <!-- p. 36 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Méthodologie suivie pour l’évaluation du solde structurel
 
@@ -678,10 +638,8 @@ Le solde conjoncturel est constitué de la perte de recettes liée à l’écart
 
 Ainsi, si l’on retient les hypothèses d’écarts de production du Gouvernement associées au projet de loi de règlement du budget de l’État de 2017, l’amélioration du solde conjoncturel (+3,1 Md€) explique la totalité de la réduction du déficit effectif du régime général et du FSV (+2,7 Md€) entre 2016 et 2017.
 
-###### Tableau n° 4 : estimation du solde structurel du régime général et du FSV à partir des hypothèses du gouvernement (en Md€)
-
 <!-- tableau id=p036-t389 pages=36 -->
-Tableau n° 4 : estimation du solde structurel du régime général et du FSV à partir des hypothèses du gouvernement (en Md€)
+- **Titre** : Tableau n° 4 : estimation du solde structurel du régime général et du FSV à partir des hypothèses du gouvernement (en Md€)
 
 |  | 2016 | 2017 |
 | --- | --- | --- |
@@ -693,16 +651,15 @@ Tableau n° 4 : estimation du solde structurel du régime général et du FSV à
 | › Facteurs exceptionnels | \+1,3 | \+1,0 |
 | › Solde structurel (en point de PIB) | -3,8 | -3,9 |
 | + | -0,17 | -0,17 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données des rapports de la CCSS de juin 2018 et de juillet 2017, du rapport sur l’évolution de l’économie nationale et sur les orientations des finances publiques du 11 juillet 2017 (écart de production 2016 du Gouvernement) et du projet de loi de règlement de 2017 (écart de production 2017 du Gouvernement).
+- **Source** : Cour des comptes, d’après les données des rapports de la CCSS de juin 2018 et de juillet 2017, du rapport sur l’évolution de l’économie nationale et sur les orientations des finances publiques du 11 juillet 2017 (écart de production 2016 du Gouvernement) et du projet de loi de règlement de 2017 (écart de production 2017 du Gouvernement).
+<!-- /tableau -->
 
 Les facteurs exceptionnels se succèdent pour des montants significatifs : après le produit exceptionnel de CSG (0,7 Md€) et l’effet résiduel de l’avancement du calendrier de versement aux URSSAF des cotisations sociales par les caisses de congés payés (0,6 Md€) en 2016, l’affectation à la branche maladie des réserves de la section III du FSV et le traitement comptable de la modification des modalités d’imposition à la
 
 [^3]: 3 Rapport entre le taux de croissance spontanée des recettes et le taux de croissance du PIB en valeur. Cette élasticité moyenne est calculée à partir des élasticités par type de prélèvements reprises dans l’annexe 2 de la loi de programmation des finances publiques du 22 janvier 2018 (soit 0,63 pour les cotisations sociales, 1,86 pour la CSG et 1 pour les autres prélèvements obligatoires).
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -716,24 +673,21 @@ Après neutralisation de ces facteurs exceptionnels, la composante structurelle 
 
 À périmètre constant, la croissance des recettes du régime général et du FSV s’est affermie par rapport à 2016, sous l’effet de l’amélioration de la conjoncture économique. Celle des dépenses, notamment d’assurance maladie, s’est également inscrite en hausse.
 
-###### Tableau n° 5 : évolution des recettes et des dépenses du régime général et du FSV (en Md€)
-
 <!-- tableau id=p037-t453 pages=37 -->
-Tableau n° 5 : évolution des recettes et des dépenses du régime général et du FSV (en Md€)
+- **Titre** : Tableau n° 5 : évolution des recettes et des dépenses du régime général et du FSV (en Md€)
 
 |  | 2016 | Variation en %* | 2017 dans la LFSS 2018 | 2017 réalisé | Variation en montant** | Variation en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Produits nets | 365,0 | \+1,1 % | 376,1 | 376,6 | \+11,6 | \+3,2 % |
 | Charges nettes | 372,7 | \+0,2 % | 381,3 | 381,7 | \+9,0 | \+2,4 % |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Variation nette de la mise en place en 2016 de la protection universelle maladie (PUMa), qui s’est accompagnée d’une extension du périmètre de la branche maladie de 22,7 Md€. ** Entre l’exécution 2016 et l’exécution 2017. Source : Cour des comptes d’après les données des rapports de la CCSS de juin 2016 et de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Variation nette de la mise en place en 2016 de la protection universelle maladie (PUMa), qui s’est accompagnée d’une extension du périmètre de la branche maladie de 22,7 Md€. ** Entre l’exécution 2016 et l’exécution 2017. Source : Cour des comptes d’après les données des rapports de la CCSS de juin 2016 et de juin 2018.
+<!-- /tableau -->
 
 [^4]: 4 Qui a donné lieu au rattachement de cinq trimestres de produits à 2017.
 
 <!-- p. 38 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Une croissance des recettes qui s’affermit par rapport à 2016
 
@@ -743,10 +697,8 @@ Si les produits nets 2017 ont été affectés par un effet de base négatif, imp
 
 La hausse des recettes, de 11,6 Md€ en 2017 par rapport à 2016, a ainsi dépassé de 500 M€ celle prévue par la LFSS 2018, sous l’effet d’une hausse de la masse salariale plus vive qu’anticipé (3,5 %, au lieu de 3,3 %).
 
-###### Tableau n° 6 : recettes du régime général et du FSV (en Md€)
-
 <!-- tableau id=p038-t390 pages=38 -->
-Tableau n° 6 : recettes du régime général et du FSV (en Md€)
+- **Titre** : Tableau n° 6 : recettes du régime général et du FSV (en Md€)
 
 |  | 2016 | Variation en %* | 2017 en LFSS 2018 | Réalisé 2017 | Variation en montant | Variation en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -759,16 +711,15 @@ Tableau n° 6 : recettes du régime général et du FSV (en Md€)
 | › Charges liées au recouvrement | -1,7 | -37,0 % | -1,9 | - 2,6 | -0,9 | \+53,0 % |
 | › Transferts nets reçus | 4,1 | \+7,3 % | 4,1 | 3,7 | -0,4 | -10,1 % |
 | › Autres produits nets | 5,3 | \+13,9 % | 5,1 | 5,5 | \+0,3 | \+5,1 % |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Variation nette de la mise en place en 2016 de la protection universelle maladie (PUMa), qui s’est accompagnée d’une extension de 22,7 Md€ du périmètre des recettes de la branche maladie. Source : Cour des comptes d’après les données des rapports de la CCSS de juin 2016 et de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Variation nette de la mise en place en 2016 de la protection universelle maladie (PUMa), qui s’est accompagnée d’une extension de 22,7 Md€ du périmètre des recettes de la branche maladie. Source : Cour des comptes d’après les données des rapports de la CCSS de juin 2016 et de juin 2018.
+<!-- /tableau -->
 
 a) Un effet globalement négatif des mesures nouvelles en recettes
 
 Les mesures nouvelles ont réduit les recettes du régime général et du FSV de 0,9 Md€ en 2017, malgré un effet net positif de 1,6 Md€ attendu au stade de la LFSS 2017.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -792,7 +743,6 @@ Le taux fixé en loi de finances pour la fraction de TVA affectée à la CNAM s�
 
 <!-- p. 40 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 En application de ce mécanisme, le produit à recevoir de TVA nette
 
@@ -802,10 +752,8 @@ Les montants de recettes prévus par le PLFSS 2018 ont repris les estimations te
 
 Enfin, le surcroît de recettes prévu en LFSS 2017 au titre des mesures relatives à la lutte contre la fraude aux cotisations sociales et du plafonnement des niches sociales, soit 0,4 Md€, n’a pas été constaté.
 
-###### Tableau n° 7 : effet des mesures en recettes sur les produits du régime général et du FSV en 2017 (en Md€)
-
 <!-- tableau id=p040-t399 pages=40 -->
-Tableau n° 7 : effet des mesures en recettes sur les produits du régime général et du FSV en 2017 (en Md€)
+- **Titre** : Tableau n° 7 : effet des mesures en recettes sur les produits du régime général et du FSV en 2017 (en Md€)
 
 | Intitulé de la mesure | LFSS 2017 | Réalisé |
 | --- | --- | --- |
@@ -832,12 +780,11 @@ Tableau n° 7 : effet des mesures en recettes sur les produits du régime géné
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
 <!-- tableau id=p041-t179 pages=41 -->
-35
+- **Titre** : 35
 
 | Intitulé de la mesure | LFSS 2017 | Réalisé |
 | --- | --- | --- |
@@ -850,9 +797,9 @@ LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFO
 | › Réaffectation de TSA du Fonds CMU-C à la CNAM | 0 | \+0,2* |
 | › Solde des autres mesures de transferts internes à la sécurité sociale | -0,2 | -0,4 |
 | Total des mesures en recettes | \+1,6 | -0,9 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Effets de mesures décidées en LFSS 2018. Source : Cour des comptes d’après les données de la LFSS 2017, de la LFSS 2018 et du rapport de la CCSS de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Effets de mesures décidées en LFSS 2018. Source : Cour des comptes d’après les données de la LFSS 2017, de la LFSS 2018 et du rapport de la CCSS de juin 2018.
+<!-- /tableau -->
 
 b) Une croissance spontanée des recettes soutenue par l’évolution de
 
@@ -868,7 +815,6 @@ La CSG a augmenté moins rapidement (+2 %) que l’ensemble des produits, avec d
 
 <!-- p. 42 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Des compensations limitées en 2017 aux pertes de recettes du « pacte de responsabilité »
 
@@ -885,7 +831,6 @@ Selon le rapport de la CCSS de juin 2018, le solde négatif précité de compens
 [^8]: 8 S’agissant des recettes sociales, le « pacte de responsabilité » prévoyait la suppression de toute cotisation sociale patronale au niveau du SMIC (à l’exception notamment des cotisations de retraites complémentaires et d’assurance chômage), une baisse de 5,25 % à 3,45 % du taux des cotisations familiales (patronales) sur la part des rémunérations salariales allant jusqu’à 3,5 fois le SMIC, une baisse de ces mêmes cotisations pour les travailleurs indépendants et la suppression de la contribution sociale de solidarité des sociétés (C3S). La LFSS 2017 est revenue sur cette dernière mesure, en contrepartie d’un renforcement du CICE et de la mise en place d’un crédit d’impôt de taxe sur les salaires, en maintenant la C3S pour la partie du chiffre d’affaires supérieure à 19 M€.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -901,10 +846,8 @@ Au-delà du « pacte de responsabilité », les recettes du régime général on
 
 Au total, le bilan de ces opérations se solde par une perte nette de 1 Md€ pour le régime général et le FSV au titre de cette même année.
 
-###### Tableau n° 8 : incidence pour le régime général et le FSV en 2017 des baisses de prélèvements obligatoires et des transferts de dépenses État-sécurité sociale et de leurs compensations par l’État (en Md€)
-
 <!-- tableau id=p043-t464 pages=43 -->
-Tableau n° 8 : incidence pour le régime général et le FSV en 2017 des baisses de prélèvements obligatoires et des transferts de dépenses État-sécurité sociale et de leurs compensations par l’État (en Md€)
+- **Titre** : Tableau n° 8 : incidence pour le régime général et le FSV en 2017 des baisses de prélèvements obligatoires et des transferts de dépenses État-sécurité sociale et de leurs compensations par l’État (en Md€)
 
 |  |  |
 | --- | --- |
@@ -924,12 +867,11 @@ Tableau n° 8 : incidence pour le régime général et le FSV en 2017 des baisse
 | › Relèvement des seuils d’assujettissement à la CSG sur les revenus de remplacement | -0,3 |
 | Mesures de baisses de prélèvements obligatoires non compensées, hors « pacte de responsabilité » (II) | -0,8 |
 | Solde de l’ensemble des mesures (I+II) | -1,0 |
+
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Hors 1,2 Md€ de perte constatée en 2017 au titre de la baisse de la fraction 2018. ** Dont transfert du financement des ESAT de l’État vers l’assurance maladie. Source : Cour des comptes d’après la LFSS 2017 et le rapport de la CCSS de juin 2018.
 <!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Hors 1,2 Md€ de perte constatée en 2017 au titre de la baisse de la fraction 2018. ** Dont transfert du financement des ESAT de l’État vers l’assurance maladie. Source : Cour des comptes d’après la LFSS 2017 et le rapport de la CCSS de juin 2018.
-
 <!-- p. 44 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -939,10 +881,8 @@ LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFO
 
 En 2017, les dépenses du régime général et du FSV ont progressé plus rapidement qu’en 2016, de 2,4 % à périmètre courant, contre 0,2 % l’année précédente. L’ampleur de cet écart reflète l’incidence de transferts de dépenses entre l’État et la sécurité sociale en 2016 et en 2017.
 
-###### Tableau n° 9 : charges nettes du régime général et du FSV (en Md€)
-
 <!-- tableau id=p044-t294 pages=44 -->
-Tableau n° 9 : charges nettes du régime général et du FSV (en Md€)
+- **Titre** : Tableau n° 9 : charges nettes du régime général et du FSV (en Md€)
 
 |  | 2016 | Variation en % | 2017 dans la LFSS 2018 | Réalisé 2017 | Variation en % |
 | --- | --- | --- | --- | --- | --- |
@@ -953,16 +893,14 @@ Tableau n° 9 : charges nettes du régime général et du FSV (en Md€)
 | › Transferts nets versés | 17,0 | -1,4 % | 17,0 | 16,9 | -0,4 % |
 | › Charges de gestion courante | 12,0 | -0,9 % | 11,8 | 12,0 | \+0,3 % |
 | › Autres charges | 0,1 | - | 0,2 | 0,1 | \+0,8 % |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+<!-- /tableau -->
 
 Alors que leur croissance avait été fortement amoindrie en 2016 par l’intégration au budget de l’État des aides au logement jusque-là financées par la branche famille, les dépenses du régime général et du FSV ont été majorées de 1,5 Md€ de mesures de périmètre en 2017.
 
-###### Tableau n° 10 : effet des mesures de périmètre sur les dépenses du régime général en 2017 (en Md€)
-
 <!-- tableau id=p044-t560 pages=44 -->
-Tableau n° 10 : effet des mesures de périmètre sur les dépenses du régime général en 2017 (en Md€)
+- **Titre** : Tableau n° 10 : effet des mesures de périmètre sur les dépenses du régime général en 2017 (en Md€)
 
 | Intitulé de la mesure | LFSS 2017 | Réalisé |
 | --- | --- | --- |
@@ -972,12 +910,11 @@ Tableau n° 10 : effet des mesures de périmètre sur les dépenses du régime g
 | Transferts du régime général au budget de l’État | -0,1 | -0,1 |
 | › Financement de l’agence nationale de santé publique (ANSP) | -0,1 | -0,1 |
 | Incidence sur les dépenses du régime général | \+1,5 | \+1,5 |
+
+- **Source** : Cour des comptes d’après les données de la LFSS 2017 et du rapport de la CCSS de juin 2018.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la LFSS 2017 et du rapport de la CCSS de juin 2018.
-
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -993,10 +930,8 @@ L’analyse de la formation des soldes des différentes branches permet de préc
 
 L’évolution des soldes de chaque branche résulte de trois facteurs : la variation spontanée des recettes, celle des dépenses à périmètre constant et les mesures nouvelles et de transferts en recettes et en dépenses. L’effet de ces mesures sur les branches du régime général et le FSV est le suivant.
 
-###### Tableau n° 11 : répartition par branche des mesures nouvelles et des transferts en 2017 (en Md€)
-
 <!-- tableau id=p045-t483 pages=45 -->
-Tableau n° 11 : répartition par branche des mesures nouvelles et des transferts en 2017 (en Md€)
+- **Titre** : Tableau n° 11 : répartition par branche des mesures nouvelles et des transferts en 2017 (en Md€)
 
 |  | Maladie | AT-MP | Famille | Vieillesse | FSV | RG+FSV |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,12 +941,11 @@ Tableau n° 11 : répartition par branche des mesures nouvelles et des transfert
 | Autres mesures en recettes (IV)** | -1,6 | \+0,0 | -0,1 | \+0,5 | \+0,0 | -1,2 |
 | Total (III+IV) | -0,4 | -0,3 | -0,5 | -1,3 | \+0,1 | -2,4 |
 
-* Voir tableau n° 8 supra. ** Voir tableau n° 7 supra. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+- **Note** : * Voir tableau n° 8 supra. ** Voir tableau n° 7 supra. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
 <!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La perte pour la sécurité sociale induite par les mesures de baisses des prélèvements obligatoires et de transferts de dépenses et de recettes avec l’État (soit 1 Md€, voir I – B – 2 - supra) apparaît de prime abord concentrée sur les branches maladie (-0,7 Md€) et famille (-0,7 Md€).
 
@@ -1026,16 +960,13 @@ Le déficit de la branche maladie s’est établi en 2017 à 4,9 Md€, contre 4
 Cette légère détérioration s’explique par le fait que la croissance spontanée des recettes (+5,7 Md€), pourtant favorisée par le dynamisme de la conjoncture économique, a tout juste permis de financer la progression des dépenses de la branche à périmètre constant (+5,4 Md€), tandis que les mesures nouvelles et de transferts ont dégradé le solde à la marge (-0,4 Md€, voir tableau n° 11 supra).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
 41
 
-###### Tableau n° 12 : formation du résultat 2017 de la branche maladie (en Md€)
-
 <!-- tableau id=p047-t206 pages=47 -->
-Tableau n° 12 : formation du résultat 2017 de la branche maladie (en Md€)
+- **Titre** : Tableau n° 12 : formation du résultat 2017 de la branche maladie (en Md€)
 
 |  | 2016 | Variation 2016 en %* | 2017 | Variation 2017 en montant | Variation 2017 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1053,9 +984,9 @@ Tableau n° 12 : formation du résultat 2017 de la branche maladie (en Md€)
 | › Transferts nets reçus | 2,8 | \+0,5 % | 2,8 | -0,1 | -2,4 % |
 | › Autres produits techniques | 3,9 | \+1,6 % | 4,1 | \+0,2 | \+6,4 % |
 | Résultat net | -4,8 |  | -4,9 | -0,1 |  |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Variation nette de la mise en place en 2016 de la protection universelle maladie (PUMa), qui s’est accompagnée d’une extension du périmètre de la branche maladie de 22,7 Md€. ** Par rapport à celui de l’ONDAM, ce périmètre n’intègre pas les dépenses de prestations maladie hors PUMa comptabilisées exclusivement par les autres régimes, celles des prestations AT-MP de l’ensemble des régimes et les prises en charge de cotisations des professionnels de santé. Par ailleurs, les remises sur les produits de santé versées par les entreprises pharmaceutiques et la contribution des organismes complémentaires, présentées en minoration des dépenses de l’ONDAM, sont retracées au plan comptable en produits (impôts et taxes affectés). Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Variation nette de la mise en place en 2016 de la protection universelle maladie (PUMa), qui s’est accompagnée d’une extension du périmètre de la branche maladie de 22,7 Md€. ** Par rapport à celui de l’ONDAM, ce périmètre n’intègre pas les dépenses de prestations maladie hors PUMa comptabilisées exclusivement par les autres régimes, celles des prestations AT-MP de l’ensemble des régimes et les prises en charge de cotisations des professionnels de santé. Par ailleurs, les remises sur les produits de santé versées par les entreprises pharmaceutiques et la contribution des organismes complémentaires, présentées en minoration des dépenses de l’ONDAM, sont retracées au plan comptable en produits (impôts et taxes affectés). Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+<!-- /tableau -->
 
 En 2017, la hausse des produits nets (+6,8 Md€, soit +3,5 %) s’est en apparence modérée par rapport à 2016 (+16,2 %). À périmètre constant des produits, elle s’est néanmoins accélérée (+2,7 % contre +2,4 %).
 
@@ -1065,7 +996,6 @@ L’augmentation des produits nets de la branche en 2017 s’explique principale
 
 <!-- p. 48 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Les produits de la branche maladie ont subi le contrecoup du produit exceptionnel de CSG de 2016 (-0,7 Md€) et l’effet sur les comptes 2017 du transfert en 2018 d’une part de TVA de la CNAM à l’ACOSS (-1,2 Md€). En revanche, la branche maladie a notamment bénéficié d’un relèvement des droits de consommation sur le tabac (+0,3 Md€) et, surtout, d’importants transferts de recettes interne à la sécurité sociale (à hauteur de 1,9 Md€), en provenance des branches AT-MP et vieillesse.
 
@@ -1080,7 +1010,6 @@ Les prestations nettes de la branche maladie entrant dans le champ de l’ONDAM1
 [^10]: 10 Voir le chapitre II du présent rapport : l’objectif national de dépenses d’assurance maladie : une construction et une exécution fragiles, p. 65.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1094,10 +1023,8 @@ Trois facteurs se sont conjugués : la stabilité globale des dépenses de prest
 
 Toutes choses égales par ailleurs, ce transfert de recettes interne à la sécurité sociale a réduit de 0,3 Md€ le résultat excédentaire de la branche AT-MP en 2017 (voir tableau n° 11 supra).
 
-###### Tableau n° 13 : formation du résultat 2017 de la branche AT- MP (en Md€)
-
 <!-- tableau id=p049-t448 pages=49 -->
-Tableau n° 13 : formation du résultat 2017 de la branche AT- MP (en Md€)
+- **Titre** : Tableau n° 13 : formation du résultat 2017 de la branche AT- MP (en Md€)
 
 |  | 2016 | Variation 2016 en % | 2017 | Variation 2017 en montant | Variation 2017 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1110,22 +1037,19 @@ Tableau n° 13 : formation du résultat 2017 de la branche AT- MP (en Md€)
 | › Cotisations sociales brutes | 12,4 | \+0,6 % | 12,7 | \+0,3 | \+2,5 % |
 | › Impôts et taxes affectés bruts | 0,0 | -5,4 % | 0,0 | 0,0 | -100,0 % |
 | Résultat net | 0,8 |  | 1,1 | \+0,4 |  |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 3 - Branche famille : un solde désormais proche de l’équilibre grâce à la conjoncture et à une progression limitée des dépenses
 
 Avec un déficit limité à 0,2 Md€, contre 1,0 Md€ en 2016, la branche famille a presque atteint l’équilibre en 2017.
 
-###### Tableau n° 14 : formation du résultat 2017 de la branche famille (en Md€)
-
 <!-- tableau id=p050-t283 pages=50 -->
-Tableau n° 14 : formation du résultat 2017 de la branche famille (en Md€)
+- **Titre** : Tableau n° 14 : formation du résultat 2017 de la branche famille (en Md€)
 
 |  | 2016 | Variation 2016 en % | 2017 | Variation 2017 en montant | Variation 2017 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1141,16 +1065,15 @@ Tableau n° 14 : formation du résultat 2017 de la branche famille (en Md€)
 | dont taxe sur les salaires | 2,6 | \+9,5 % | 5,2 | \+2,6 | \+102,0 % |
 | dont taxe spéciale sur les contrats d’assurance | 2,3 | \+3,7 % | 1,0 | -1,3 | -55,9 % |
 | Résultat net | -1,0 |  | -0,2 | \+0,8 |  |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+<!-- /tableau -->
 
 En 2017, les produits nets ont augmenté de 1,2 Md€ (+2,4 %), après avoir diminué de 4,2 Md€ en 2016, sous l’effet de la baisse au 1er avril 2016 du taux de cotisation patronale pour les salaires compris entre 1,6 et 3,5 fois le salaire minimum. L’incidence sur le solde de la branche famille de la croissance spontanée des produits, sous l’effet du dynamisme de la conjoncture économique (+1,7 Md€, soit +3,5 %), a été atténuée par des mesures nouvelles et de transfert (-0,5 Md€, voir tableau n° 11 supra), dont l’effet en année pleine de la baisse du taux de cotisation en 2016.
 
 Les charges nettes ont pour leur part augmenté de 0,4 Md€ (+0,7 %), après une baisse de 8,7 % en 2016 suscitée par des mesures de périmètre (transfert du financement des aides au logement au budget de l’État), mais aussi d’économie (effet en année pleine de la modulation des allocations
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1174,12 +1097,9 @@ Entre 2016 et 2017, le résultat excédentaire de la branche vieillesse a été 
 
 <!-- p. 52 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
-
-###### Tableau n° 15 : formation du résultat 2017 de la branche vieillesse (en Md€)
 
 <!-- tableau id=p052-t203 pages=52 -->
-Tableau n° 15 : formation du résultat 2017 de la branche vieillesse (en Md€)
+- **Titre** : Tableau n° 15 : formation du résultat 2017 de la branche vieillesse (en Md€)
 
 |  | 2016 | Variation 2016 en % | 2017 | Variation 2017 en montant | Variation 2017 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1198,9 +1118,9 @@ Tableau n° 15 : formation du résultat 2017 de la branche vieillesse (en Md€)
 | dont forfait social | 5,2 | \+30,4 % | 5,5 | \+0,3 | \+4,8 % |
 | › Transferts reçus | 30,1 | \+0,7 % | 29,2 | -0,8 | -2,7 % |
 | Résultat net | 0,9 |  | 1,8 | \+0,9 |  |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes d’après les données du rapport de la CCSS de juin 2018.
+<!-- /tableau -->
 
 Malgré une conjoncture économique plus favorable, la croissance des produits nets (+2,9 Md€, soit +2,4 %) s’est ralentie en 2017 par rapport à 2016 (+3,5 Md€, soit +2,9 %).
 
@@ -1211,7 +1131,6 @@ Les charges nettes ont pour leur part augmenté de 2,0 Md€ (+1,6 %), soit une 
 Ce ralentissement s’explique par le fléchissement des prestations légales (+1,9 % contre +2,2 % en 2016), malgré une forte hausse (+20 %) des prestations versées au titre de la retraite anticipée, qui ont atteint 1,5 Md€. Le relèvement de l’âge légal de départ en retraite a en effet entraîné une réduction des départs en fin d’année 2016, ce qui a eu pour effet de limiter le nombre de nouveaux mois de pensions en paiement en 2017. Par ailleurs, la revalorisation des pensions en fonction de l’inflation
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1223,10 +1142,8 @@ b) Fonds de solidarité vieillesse : un déficit toujours élevé, malgré le dy
 
 La réduction du déficit du FSV, de 3,6 Md€ en 2016 à 2,9 Md€ en 2017, reflète les effets favorables de la conjoncture sur les recettes de CSG sur les revenus du capital qui lui est affectée (+4,4 %) et une hausse plus modérée des dépenses liées aux prises en charge de cotisations au titre du chômage (+2,5 %12). Au total, les mesures nouvelles et de transferts ont eu un effet marginal (+0,1 Md€, voir tableau n° 11 supra) : poursuite du report sur la branche vieillesse du financement du minimum contributif (-1 Md€) et, dans un sens inverse, réaffectation au détriment du fonds d’une partie du prélèvement sur les revenus du capital, des contributions sur les retraites « chapeau » et les préretraites et d’une fraction de la taxe sur les salaires.
 
-###### Tableau n° 16 : formation du résultat 2017 du FSV (en Md€)
-
 <!-- tableau id=p053-t409 pages=53 -->
-Tableau n° 16 : formation du résultat 2017 du FSV (en Md€)
+- **Titre** : Tableau n° 16 : formation du résultat 2017 du FSV (en Md€)
 
 |  | 2016 | Variation 2016 en % | 2017 | Variation 2017 en montant | Variation 2017 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1240,15 +1157,14 @@ Tableau n° 16 : formation du résultat 2017 du FSV (en Md€)
 | › Contributions sociales brutes | 7,0 | \+460,9 % | 6,8 | -0,2 | -2,5 % |
 | › Impôts et taxes affectés bruts | 0,4 | -92,2 % | - | -0,3 | -96,1 % |
 | Résultat net | -3,6 |  | -2,9 | \+0,7 |  |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes, d’après les données du rapport de la CCSS de juin 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Cour des comptes, d’après les données du rapport de la CCSS de juin 2018.
+<!-- /tableau -->
 
 [^11]: 11 Les pensions ont été revalorisées de 0,8 % au 1er octobre 2017. 12 Dont +1,5 % au titre de la cotisation forfaitaire et +1,0 % au titre de la hausse du nombre de chômeurs pris en compte pour le calcul de ces prises en charge.
 
 <!-- p. 54 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## II - En 2018, un retour anticipé à une situation proche de l’équilibre
 
@@ -1256,19 +1172,17 @@ Selon la Commission des comptes de la sécurité sociale (CCSS) de septembre 201
 
 Ces prévisions se fondent notamment sur les hypothèses économiques associées au PLFSS pour 2019, qui affichent une progression de la masse salariale plus forte que celle sur laquelle reposait la LFSS 2018, mais en retrait par rapport à la progression retenue en avril dernier dans le Programme de stabilité (+3,9 %). Le Haut Conseil des finances publiques a estimé l’hypothèse du Gouvernement (+3,5 %) cohérente avec les informations disponibles jusqu’à l’été. Il considère par ailleurs que la prévision d’inflation, sensiblement plus élevée que précédemment, est raisonnable13.
 
-###### Tableau n° 17 : principales hypothèses économiques pour 2018
-
 <!-- tableau id=p054-t436 pages=54 -->
-Tableau n° 17 : principales hypothèses économiques pour 2018
+- **Titre** : Tableau n° 17 : principales hypothèses économiques pour 2018
 
 |  | LFSS 2018 | CCSS de juin 2018 | CCSS de septembre 2018 |
 | --- | --- | --- | --- |
 | Taux d’évolution de la masse salariale en valeur | \+3,1 % | \+3,9 % | \+3,5 % |
 | › Taux d’évolution de l’indice des prix hors tabac | \+1,0 % | \+1,1 % | \+1,6 % |
 | › Taux d’évolution du PIB en volume | \+1,7 % | \+2,0 % | \+1,7 % |
-<!-- /tableau -->
 
-Sources : LFSS 2018 et rapports de la CCSS de juin et de septembre 2018.
+- **Source** : LFSS 2018 et rapports de la CCSS de juin et de septembre 2018.
+<!-- /tableau -->
 
 L’amélioration du solde de la sécurité sociale en 2018 serait essentiellement portée par la branche maladie, sous l’effet des mesures nouvelles dont elle bénéficie.
 
@@ -1277,16 +1191,13 @@ Inversement, le solde de la branche vieillesse se détériorerait du fait notamm
 [^13]: 13 Cf. avis n° HCFP-2018-3 du 19 septembre 2018 relatif aux projets de loi de finances et de financement de la sécurité sociale pour 2019.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
 49
 
-###### Tableau n° 18 : soldes du régime général et du FSV (CCSS de septembre 2018, en Md€)
-
 <!-- tableau id=p055-t206 pages=55 -->
-Tableau n° 18 : soldes du régime général et du FSV (CCSS de septembre 2018, en Md€)
+- **Titre** : Tableau n° 18 : soldes du régime général et du FSV (CCSS de septembre 2018, en Md€)
 
 |  | 2017 (1) | 2018 prévision LFSS 2018 (2) | 2018 prévision de septembre 2018 (3) | 2018 écart à la LFSS (3)-(2) | Variation 2018/2017 (3)-(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1299,9 +1210,9 @@ Tableau n° 18 : soldes du régime général et du FSV (CCSS de septembre 2018, 
 | Vieillesse + FSV | -1,1 | -3,3 | -1,1 | \+2,2 | \+0,0 |
 | Solde tendanciel CCSS du RG+FSV | -5,1 | -2,2 | -0,4 | \+1,8 | \+4,7 |
 | Solde après mesures du PLFSS 2019 | -5,1 | -2,2 | -1,0 | \+1,2 | \+4,1 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : rapport de la CCSS de septembre 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : rapport de la CCSS de septembre 2018.
+<!-- /tableau -->
 
 Selon la présentation du PLFSS 2019 faite le 25 septembre 2018 par le Gouvernement, le déficit 2018 après mesures du PLFSS 2019 serait de 1,0 Md€. Cet écart par rapport au déficit tendanciel de 0,4 Md€ correspond au coût du crédit d’impôt de taxe sur les salaires, qui ne serait en définitive pas compensé en 2018.
 
@@ -1312,16 +1223,13 @@ La CCSS de septembre 2018 retient une prévision de recettes de 395,3 Md€ en 2
 [^14]: 14 En 2018, la suppression du RSI entraîne l’intégration de toutes les recettes et dépenses de ce régime aux comptes du régime général. Sont ainsi nouvellement intégrées les cotisations finançant les indemnités journalières des indépendants (230 M€ en 2017) et l’ensemble des recettes de la branche vieillesse (4,6 Md€ hors transferts en 2017).
 
 <!-- p. 56 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 50
 
 COUR DES COMPTES
 
-###### Tableau n° 19 : recettes du régime général et du FSV (CCSS de septembre 2018, en Md€)
-
 <!-- tableau id=p056-t191 pages=56 -->
-Tableau n° 19 : recettes du régime général et du FSV (CCSS de septembre 2018, en Md€)
+- **Titre** : Tableau n° 19 : recettes du régime général et du FSV (CCSS de septembre 2018, en Md€)
 
 |  | 2017 | 2017 pro forma | 2018 prévision de septembre 2018 | Variation 2018/2017 pro forma |
 | --- | --- | --- | --- | --- |
@@ -1333,9 +1241,9 @@ Tableau n° 19 : recettes du régime général et du FSV (CCSS de septembre 2018
 | FSV | 16,6 | 16,6 | 16,8 | \+0,9 % |
 | Total tendanciel CCSS du RG+FSV | 376,6 | 381,5 | 395,3 | \+3,6 % |
 | Total après mesures du PLFSS 2019 |  |  | 394,7 | \+3,5 % |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : rapport de la CCSS de septembre 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : rapport de la CCSS de septembre 2018.
+<!-- /tableau -->
 
 L’amélioration de la prévision de recettes résulte tout d’abord pour plus de 1 Md€ de l’effet base favorable du rendement meilleur que prévu des recettes en 2017 par rapport à la prévision de la loi de financement pour 2018.
 
@@ -1350,7 +1258,6 @@ Les mesures de la LFSS 2018 en faveur du pouvoir d’achat dégageraient pour la
 [^15]: 15 Cette progression correspond à une élasticité des recettes de 0,93 par rapport à la masse salariale du secteur privé, inférieure à celle constatée en 2017 (0,97).
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1360,10 +1267,8 @@ perte de recettes non pérennes 2017 (-1,0 Md€).
 
 Les autres mesures auraient un effet modéré (+0,3 Md€) sur les recettes du régime général et du FSV, proche de l’effet attendu de la hausse des prix du tabac.
 
-###### Tableau n° 20 : impact 2018 des mesures nouvelles sur les recettes nettes du régime général et du FSV (en Md€)
-
 <!-- tableau id=p057-t267 pages=57 -->
-Tableau n° 20 : impact 2018 des mesures nouvelles sur les recettes nettes du régime général et du FSV (en Md€)
+- **Titre** : Tableau n° 20 : impact 2018 des mesures nouvelles sur les recettes nettes du régime général et du FSV (en Md€)
 
 |  | Intitulé de la mesure › Impact des mesures en faveur du pouvoir d’achat |  | Prévision 2018 › \+15,0* |
 | --- | --- | --- | --- |
@@ -1388,14 +1293,13 @@ Tableau n° 20 : impact 2018 des mesures nouvelles sur les recettes nettes du r�
 | › Contrecoup de la taxation au fil de l’eau de certains contrats d’assurance vie |  |  | -0,2 |
 | › Autres mesures16 |  |  | \+0,2 |
 |  | Total |  | \+0,7 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Impact sur la seule sécurité sociale, à l’exclusion de l’assurance chômage. ** Hors perte de 1,2 Md€ de TVA déjà enregistrée par la branche maladie en 2017 au titre de la TVA encaissée en janvier 2018 mais rattachée en droits constatés aux comptes 2017. Source : Cour des comptes d’après données de la LFSS 2018 et de la CCSS de septembre 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Impact sur la seule sécurité sociale, à l’exclusion de l’assurance chômage. ** Hors perte de 1,2 Md€ de TVA déjà enregistrée par la branche maladie en 2017 au titre de la TVA encaissée en janvier 2018 mais rattachée en droits constatés aux comptes 2017. Source : Cour des comptes d’après données de la LFSS 2018 et de la CCSS de septembre 2018.
+<!-- /tableau -->
 
 [^16]: 16 Modification du barème de la TVS (+0,11), modification de la taxation des actions gratuites et stock-options (+0,16), modification de l’assiette de la taxe sur les salaires acquittée par la SNCF (+0,1), transfert du produit de la taxe sur les farines au régime complémentaire des exploitants agricoles (-0,07), hausse de la taxe sur les boissons avec sucres ajoutés (+0,07), abattement sur les plus-values sur terrain à bâtir (-0,15).
 
 <!-- p. 58 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 52
 
@@ -1412,7 +1316,6 @@ Les modes de comptabilisation des produits de TVA affectés à l’ACOSS font pe
 [^17]: 17 Voir le chapitre VI du présent rapport : la lutte contre les maladies cardio-neurovasculaires : une priorité à donner à la prévention et à la qualité des soins, p. 203. 18 Sur la période allant de janvier à août 2018, les volumes de ventes de cigarettes et de tabacs à fumer ont reculé de près de 10 % par rapport à la période équivalente 2017, ce qui n’invalide pas l’hypothèse d’élasticité-prix retenue pour la préparation du PLFSS 2018 (-0,75).
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1434,12 +1337,9 @@ En définitive, l’ensemble des mesures de baisses de prélèvements obligatoir
 
 <!-- p. 60 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
-
-###### Tableau n° 21 : impact sur le régime général et le FSV en 2018 des mesures de prélèvements obligatoires et de transferts avec l’État (en Md€)
 
 <!-- tableau id=p060-t215 pages=60 -->
-Tableau n° 21 : impact sur le régime général et le FSV en 2018 des mesures de prélèvements obligatoires et de transferts avec l’État (en Md€)
+- **Titre** : Tableau n° 21 : impact sur le régime général et le FSV en 2018 des mesures de prélèvements obligatoires et de transferts avec l’État (en Md€)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1459,9 +1359,9 @@ Tableau n° 21 : impact sur le régime général et le FSV en 2018 des mesures d
 |  | Solde des transferts de recettes et de dépenses avec l’État mis en œuvre par les lois financières pour 2018 (III) | -5,3 |  |
 | Autres mesures de baisse de prélèvements obligatoires en 2018, non compensées (IV) |  |  | -0,4 |
 |  | Bilan net pour le régime général et le FSV (I+II+II+IV) |  | -1,2 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Dont -1,2 Md€ déjà comptabilisé par la branche maladie en 2017. Source : Cour des comptes d’après les données du rapport de la CCSS de septembre 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. * Dont -1,2 Md€ déjà comptabilisé par la branche maladie en 2017. Source : Cour des comptes d’après les données du rapport de la CCSS de septembre 2018.
+<!-- /tableau -->
 
 ##### 2 - Une répartition des impacts des mesures de prélèvements obligatoires et des transferts qui bénéficie à la branche maladie
 
@@ -1470,7 +1370,6 @@ La répartition de cette perte globale de 1,2 Md€ pour le régime général et
 En outre, la branche maladie bénéficie en 2018 d’une nouvelle hausse de taux de cotisations des employeurs du secteur privé (+0,11 point, soit 0,6 Md€) en contrepartie d’une baisse de 0,1 point du taux moyen de cotisations AT-MP et de la suppression des cotisations spécifiques au titre de la pénibilité.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1480,10 +1379,8 @@ En sens inverse, la modification des clés de répartition de la taxe sur les sa
 
 En définitive, l’ensemble des mesures de prélèvements obligatoires et de transferts procurerait un gain net de 0,6 Md€ pour la branche maladie, tandis que la perte globale de 1,2 Md€ serait concentrée sur les autres branches et le FSV.
 
-###### Tableau n° 22 : estimation de la répartition par branche des mesures de prélèvements obligatoires et de transferts en 2018 (en Md€)
-
 <!-- tableau id=p061-t308 pages=61 -->
-Tableau n° 22 : estimation de la répartition par branche des mesures de prélèvements obligatoires et de transferts en 2018 (en Md€)
+- **Titre** : Tableau n° 22 : estimation de la répartition par branche des mesures de prélèvements obligatoires et de transferts en 2018 (en Md€)
 
 |  | Maladie | AT-MP | Famille | Vieillesse | FSV | RG+FSV |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1491,9 +1388,9 @@ Tableau n° 22 : estimation de la répartition par branche des mesures de prél�
 | Évolution des taux de cotisations maladie et AT-MP | \+0,6 | -0,6 | - | - | - | - |
 | Modification de l’affectation de la taxe sur les salaires | -1,4 | - | \+1,4 | - | - | - |
 | Solde final | \+0,6 | -0,6 | -0,5 | -0,1 | -0,6 | -1,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du rapport de la CCSS de septembre 2018.
+- **Source** : Cour des comptes d’après les données du rapport de la CCSS de septembre 2018.
+<!-- /tableau -->
 
 #### C - Une progression des dépenses à champ constant plus forte qu’en 2017
 
@@ -1501,14 +1398,11 @@ La CCSS de septembre 2018 a évalué à 395,7 Md€ les dépenses du régime gé
 
 <!-- p. 62 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Étant inférieure de 0,9 point à l’évolution spontanée des recettes qui leur sont affectées (et de 0,1 point à l’hypothèse de croissance en valeur du PIB), cette hausse ne remettrait pas en cause l’amélioration tendancielle du solde du régime général et du FSV. Elle s’accélèrerait cependant par rapport à 2017, où les dépenses avaient augmenté de 2 % à périmètre constant, après 1,6 % en 2016.
 
-###### Tableau n° 23 : dépenses du régime général et du FSV (CCSS de septembre 2018, en Md€)
-
 <!-- tableau id=p062-t287 pages=62 -->
-Tableau n° 23 : dépenses du régime général et du FSV (CCSS de septembre 2018, en Md€)
+- **Titre** : Tableau n° 23 : dépenses du régime général et du FSV (CCSS de septembre 2018, en Md€)
 
 |  | 2017 | Variation 2017/2016 à périmètre constant | 2017 pro forma | 2018 prévision de septembre 2018 | Variation 2018/2017 pro forma |
 | --- | --- | --- | --- | --- | --- |
@@ -1519,16 +1413,15 @@ Tableau n° 23 : dépenses du régime général et du FSV (CCSS de septembre 201
 | Régime général | 379,8 | \+2,0 % | 384,9 | 394,1 | \+2,4 % |
 | FSV | 19,6 | -3,7 % | 19,6 | 18,9 | -3,4 % |
 | Total régime général et FSV | 381,7 | \+2,0 % | 386,6 | 395,7 | \+2,4 % |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : rapport de la CCSS de septembre 2018.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : rapport de la CCSS de septembre 2018.
+<!-- /tableau -->
 
 Le surcroît de dépenses par rapport à la prévision de la LFSS 2018 (soit 0,9 Md€) serait lié à l’effet base 2017 des prestations légales et extra-légales de la branche famille et au dynamisme des prestations d’assurance maladie hors ONDAM, qui ont dépassé la prévision.
 
 Sous l’hypothèse d’une progression de l’ONDAM conforme à la prévision de la LFSS, soit +2,3 %, les dépenses de la branche maladie progresseraient en 2018 dans une mesure plus limitée qu’en 2017, soit +2,3 %. Les prestations hors ONDAM seraient encore dynamiques (+3,2 % contre +2,9 % en 2017). En revanche, les charges de gestion courante diminueraient (-0,9 %).
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1548,12 +1441,9 @@ Avec une capacité d’amortissement de la CADES dépassant 15 Md€ et un défi
 
 <!-- p. 64 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
-
-###### Tableau n° 24 : évolution de la dette sociale (2014-2018, en Md€)
 
 <!-- tableau id=p064-t191 pages=64 -->
-Tableau n° 24 : évolution de la dette sociale (2014-2018, en Md€)
+- **Titre** : Tableau n° 24 : évolution de la dette sociale (2014-2018, en Md€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1562,7 +1452,7 @@ Tableau n° 24 : évolution de la dette sociale (2014-2018, en Md€)
 | Endettement financier net de l’ACOSS (p.m.) | 30,1 | 31,2 | 20,9 | 27,2 |  |
 | (1)+(2) Dette sociale totale en fin d’année * | 158,3 | 156,4 | 151,2 | 142,4 | 128,8 |
 
-* Hors dette accumulé par le régime de retraite des exploitants agricoles (plus de 3,5 Md€) et par le régime des mines (près de 1 Md€). Note : l’écart en 2017 entre le cumul des déficits maladie, vieillesse et famille non repris par la CADES et l’endettement net de l’ACOSS (soit 5,6 Md€) s’explique par le solde des dettes et créances vis-à-vis des autres régimes (2,3 Md€), le solde en trésorerie de la branche AT-MP (1,1 Md€) et le décalage temporel entre trésorerie et droits constatés pour les autres branches (4,4 Md€). Source : Cour des comptes d’après les données de la CCSS.
+- **Note** : * Hors dette accumulé par le régime de retraite des exploitants agricoles (plus de 3,5 Md€) et par le régime des mines (près de 1 Md€). Note : l’écart en 2017 entre le cumul des déficits maladie, vieillesse et famille non repris par la CADES et l’endettement net de l’ACOSS (soit 5,6 Md€) s’explique par le solde des dettes et créances vis-à-vis des autres régimes (2,3 Md€), le solde en trésorerie de la branche AT-MP (1,1 Md€) et le décalage temporel entre trésorerie et droits constatés pour les autres branches (4,4 Md€). Source : Cour des comptes d’après les données de la CCSS.
 <!-- /tableau -->
 
 ## III - À partir de 2019, une pluralité d’objectifs à concilier par un pilotage ferme de la trajectoire financière de la sécurité sociale
@@ -1572,7 +1462,6 @@ Le PLFSS 2019 affiche une prévision d’excédent de 0,7 Md€ pour le régime 
 La réalisation concomitante de ces objectifs d’équilibre financier de la sécurité sociale, de rééquilibrage de ses relations financières avec l’État et d’extinction de la dette sociale maintenue à l’ACOSS appelle un pilotage ferme de la trajectoire financière de la sécurité sociale.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1582,10 +1471,8 @@ LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFO
 
 La trajectoire pluriannuelle de solde de la sécurité sociale annexée à la LFSS 2018 affichait des excédents croissants à partir de 2019, qui atteignaient 9,5 Md€ en 2021. Elle se fondait sur les hypothèses macroéconomiques de la loi de programmation des finances publiques pour les années 2018 à 2022 et, en matière de dépenses, sur une progression de l’ONDAM limitée à +2,3 % par an sur toute la période.
 
-###### Tableau n° 25 : évolution du solde agrégé du régime général et du FSV de 2018 à 2021 selon la LFSS 2018
-
 <!-- tableau id=p065-t338 pages=65 -->
-Tableau n° 25 :  évolution du solde agrégé du régime général et du FSV de 2018 à 2021 selon la LFSS 2018
+- **Titre** : Tableau n° 25 :  évolution du solde agrégé du régime général et du FSV de 2018 à 2021 selon la LFSS 2018
 
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -1596,9 +1483,9 @@ Tableau n° 25 :  évolution du solde agrégé du régime général et du FSV de
 | › AT-MP | 0,4 | 0,8 | 1,2 | 1,7 |
 | › Famille | 1,3 | 2,4 | 3,5 | 4,9 |
 | › Vieillesse + FSV | -3,3 | -3,4 | -3,5 | -3,8 |
-<!-- /tableau -->
 
-Source : LFSS 2018.
+- **Source** : LFSS 2018.
+<!-- /tableau -->
 
 Moyennant ces hypothèses, le cumul des excédents tendanciels sur 2019-2021 aurait représenté près de 15 Md€, soit un montant permettant d’envisager, de façon tendancielle, une résorption complète d’ici 2024 de la dette accumulée à l’ACOSS fin 2018 (23,4 Md€).
 
@@ -1606,7 +1493,6 @@ Or, cette trajectoire financière annexée à la LFSS 2018 n’était pas compat
 
 <!-- p. 66 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### B - En PLFSS pour 2019, une évolution des relations financières avec l’État et la reprise programmée d’une partie de la dette de l’ACOSS par la CADES
 
@@ -1619,7 +1505,6 @@ Par ailleurs, le PLFSS 2019 organise la reprise par la CADES d’une part majori
 Compte tenu de ces éléments, et des autres mesures nouvelles annoncées en dépenses et en recettes, la nouvelle trajectoire financière de la sécurité sociale affiche pour 2019 un léger excédent de 0,7 Md€ au titre du régime général et du FSV, qui dépasserait de peu 1 Md€ jusqu’en 2022 (1,2 Md€ en 2020 et 1,3 Md€ en 2022 et en 2023).
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1643,7 +1528,6 @@ Le PLFSS 2019 prévoit la résorption de la dette encore portée par l’ACOSS f
 
 <!-- p. 68 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Le transfert de 15 Md€ de dettes à la CADES, selon les dispositions organiques en vigueur, nécessite l’affectation de ressources supplémentaires à cet organisme, qui lui permettent d’amortir la totalité de cette nouvelle dette sans que sa durée de vie actuellement prévisible - qui a pour échéance 2024 - s’en trouve allongée.
 
@@ -1656,7 +1540,6 @@ En tout état de cause, l’amortissement complet de la dette laissée par aille
 Compte tenu de la sensibilité des recettes sociales à la situation économique, à travers notamment l’évolution de la masse salariale, la fixation de transferts de la sécurité sociale à l’État, dans le cadre de la rénovation de leurs relations financières, devrait être complétée par la définition d’un dispositif précis de pilotage financier de la sécurité sociale à même de prévenir l’installation de nouveaux déficits structurels.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UN EFFORT STRUCTUREL TOUJOURS NÉCESSAIRE, UNE RÉSORPTION DE LA DETTE SOCIALE À MENER À TERME
 
@@ -1678,7 +1561,6 @@ Le projet de loi de financement de la sécurité sociale pour 2019 rapproche la 
 
 <!-- p. 70 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La réalisation simultanée des objectifs de maintien à l’équilibre de la sécurité sociale, de rééquilibrage de ses relations financières avec l’État en faveur de ce dernier et d’extinction de la dette sociale affirmés par le projet de loi de financement de la sécurité sociale pour 2019 est fortement tributaire de l’évolution de la conjoncture économique. Elle nécssitera un pilotage ferme de la trajectoire financière de la sécurité sociale et des efforts de maîtrise des dépenses dans la durée.
 
@@ -1695,7 +1577,6 @@ La Cour formule ainsi les recommandations suivantes :
 \3. veiller à prendre en compte dans les prévisions financières des projets de loi de financement de la sécurité sociale les conséquences comptables des mesures ayant trait aux recettes de la sécurité sociale.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre II
 
@@ -1706,7 +1587,6 @@ La Cour formule ainsi les recommandations suivantes :
 # et une exécution fragiles
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION ______________________
 
@@ -1722,7 +1602,6 @@ La construction de l’ONDAM 2017, initial comme révisé, a présenté des limi
 
 <!-- p. 74 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## I - L’ONDAM 2017 initial et révisé : une construction aux limites persistantes
 
@@ -1739,7 +1618,6 @@ Lorsque l’objectif de l’année N est élaboré par la direction de la sécur
 [^25]: 25 Au nombre de six : soins de ville, établissements de santé, établissements médico-sociaux - personnes âgées, établissements médico-sociaux - personnes handicapées, fonds d’intervention régional (FIR) et autres prises en charge.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -1763,7 +1641,6 @@ En 2017, le périmètre des dépenses intégrées à l’ONDAM a été majoré d
 
 <!-- p. 76 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 En principe, les changements de méthode affectant les dépenses sont évalués et neutralisés de manière à ne pas affecter le taux d’évolution de l’ONDAM. Or plusieurs éléments liés à des changements de méthode de calcul n’ont pas été neutralisés dans l’ONDAM 2017.
 
@@ -1782,7 +1659,6 @@ De même, s’agissant des dépenses relatives aux établissements médico-socia
 [^26]: 26 Codifié aux articles L. 138-12 et suivants du code de la sécurité sociale.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -1806,7 +1682,6 @@ Par ailleurs, les prévisions relatives aux remises accordées par les entrepris
 
 <!-- p. 78 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 b) Les enveloppes de dépenses des établissements : des tendanciels
 
@@ -1824,21 +1699,18 @@ Enfin, le taux d’évolution des dépenses des établissements médico-sociaux 
 
 La loi de financement de la sécurité sociale pour 2017 a prévu un taux de progression de l’ONDAM 2017 de 2,1 %. Ce taux correspondait à l’arrondi d’une progression de 2,15 %, contre 1,75 % en 2016. L’écart correspondant a ménagé 90 M€ de dépenses supplémentaires par rapport à l’application d’un taux de 2,1 % stricto sensu.
 
-###### Tableau n° 26 : montants et taux d’évolution de l’ONDAM dans les lois de financement de la sécurité sociale (2012-2017)
-
 <!-- tableau id=p078-t636 pages=78 -->
-Tableau n° 26 : montants et taux d’évolution de l’ONDAM dans les lois de financement de la sécurité sociale (2012-2017)
+- **Titre** : Tableau n° 26 : montants et taux d’évolution de l’ONDAM dans les lois de financement de la sécurité sociale (2012-2017)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ONDAM adopté (en Md€) | 171,1 | 175,4 | 178,3 | 182,3 | 185,2 | 190,7 |
 | Taux d’évolution | \+2,5 % | \+2,7 % | \+2,4 % | \+2,1 % | \+1,75 % | \+2,1 % |
+
+- **Source** : Cour des comptes à partir des lois de financement 2012 à 2017.
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des lois de financement 2012 à 2017.
-
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -1862,7 +1734,6 @@ Ainsi, comme en 2016, la poursuite de la réforme des cotisations des profession
 
 <!-- p. 80 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Il en allait de même, d’une part, du prélèvement de 220 M€ sur les réserves du fonds pour le financement de l’innovation pharmaceutique (FFiP), nouvellement créé, qui retire une partie des dépenses de médicaments de l’ONDAM31 et, d’autre part, d’un prélèvement prévisionnel de 230 M€ sur les réserves de la caisse nationale de solidarité pour l’autonomie (CNSA), qui redéploye en dehors de l’ONDAM le financement d’une partie des dotations aux établissements médico-sociaux.
 
@@ -1875,16 +1746,13 @@ Leur neutralisation aurait conduit à afficher dans le cadre du PLFSS 2017 un ta
 [^31]: 31 Le FFiP conduit à minorer à la fois les dépenses de médicaments relevant de l’enveloppe de soins de ville et celles de la « liste en sus » des établissements publics de santé financées dans le cadre des MIGAC (soit 100 M€ et 120 M€ respectivement en 2017). Sur les observations qu’appellent le FFiP et son traitement dans les comptes de l’assurance maladie, voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre II L’objectif national des dépenses d’assurance maladie : en 2016, de nombreux biais, en 2017 et au-delà des économies effectives à rechercher et à accentuer, p. 124 et 125, et Rapport de certification des comptes du régime général de sécurité sociale (exercice 2017), mai 2018, p. 33 et 34, La Documentation française, disponibles sur www.ccomptes.fr. 32 Avis n° 2016-3 du 12 octobre 2016.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
 75
 
-###### Tableau n° 27 : progression des dépenses entrant dans le champ des ONDAM 2016 et 2017 prévisionnels selon la Cour (en M€)
-
 <!-- tableau id=p081-t203 pages=81 -->
-Tableau n° 27 : progression des dépenses entrant dans le champ des ONDAM 2016 et 2017 prévisionnels selon la Cour (en M€)
+- **Titre** : Tableau n° 27 : progression des dépenses entrant dans le champ des ONDAM 2016 et 2017 prévisionnels selon la Cour (en M€)
 
 |  | ONDAM prévisionnel 2017 | ONDAM prévisionnel 2016 |
 | --- | --- | --- |
@@ -1900,7 +1768,7 @@ Tableau n° 27 : progression des dépenses entrant dans le champ des ONDAM 2016 
 | › Dépenses relevant du champ de l’ONDAM à périmètre constant (selon la Cour) | 191 175 | 185 474 |
 | Progression des dépenses du champ de l’ONDAM (selon la Cour) | \+2,4 % | \+2,0 % |
 
-* Les variations de prises en charge sont calculées à partir de l’exécution N-1. Source : Cour des comptes d'après les informations de la direction de la sécurité sociale.
+- **Note** : * Les variations de prises en charge sont calculées à partir de l’exécution N-1. Source : Cour des comptes d'après les informations de la direction de la sécurité sociale.
 <!-- /tableau -->
 
 #### C - La prévision rectifiée par la loi de financement pour
@@ -1913,7 +1781,6 @@ La partie rectificative du projet de loi de financement pour l’année suivante
 
 <!-- p. 82 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans la partie rectificative pour 2017 de la LFSS 2018, l’ONDAM pour 2017 a été maintenu à 190,735 Md€. Par ailleurs, son taux de progression a été ajusté de 2,1 % à 2,2 % par un effet d’arrondi33, afin de tenir compte d’un écart négatif d’exécution de 0,1 Md€ des dépenses par rapport à l’ONDAM 2016 prévisionnel34.
 
@@ -1923,10 +1790,8 @@ Dans la prévision rectifiée de la LFSS 2018, les montants de référence de 20
 
 Toutefois, ces ajustements de la base de dépenses n’ont été que très partiellement traduits dans les montants révisés de chacun des sous-objectifs. Ainsi, la majoration des dépenses de soins de ville a été limitée à 278 M€ et la réduction des dépenses hospitalières à 145 M€.
 
-###### Tableau n° 28 : montants et taux d'évolution initiaux et rectifiés (en Md€)
-
 <!-- tableau id=p082-t426 pages=82 -->
-Tableau n° 28 : montants et taux d'évolution initiaux et rectifiés (en Md€)
+- **Titre** : Tableau n° 28 : montants et taux d'évolution initiaux et rectifiés (en Md€)
 
 |  | Base initiale 2017 | Évolution en % | Objectif 2017 initial (LFSS 2017) | Base corrigée 2017 | Évolution en % | Objectif 2017 révisé (LFSS 2018) | Variation base corrigée/ base initiale | Variation LFSS 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1940,14 +1805,13 @@ Tableau n° 28 : montants et taux d'évolution initiaux et rectifiés (en Md€)
 | FIR | 3 219 | \+2,1 % | 3 285 | 3 165 | \+3,0 % | 3 260 | -54 | -25 |
 | Autres prises en charge | 1 578 | \+4,6 % | 1 650 | 1 554 | \+5,6 % | 1 641 | -24 | -10 |
 | Total ONDAM | 186 725 | \+2,1 % | 190 735 | 186 696 | \+2,2 % | 190 735 | -29 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Source** : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+<!-- /tableau -->
 
 [^33]: 33 Ce taux de 2,2 % correspond à l’arrondi supérieur d’une progression de 2,162 %. 34 Dans le constat provisoire des dépenses relevant de l’ONDAM 2016 effectué en juin 2017, le montant des dépenses s’établit à 185,06 Md€ au total. La construction initiale de l’ONDAM 2017 avait pris en compte 185,16 Md€ de dépenses prévisionnelles 2016.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -1963,12 +1827,9 @@ Les dépenses d’assurance maladie comprises dans le champ de l’ONDAM ont aug
 
 <!-- p. 84 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
-
-###### Tableau n° 29 : ONDAM voté et exécuté (2011-2017, en Md€)
 
 <!-- tableau id=p084-t191 pages=84 -->
-Tableau n° 29 : ONDAM voté et exécuté (2011-2017, en Md€)
+- **Titre** : Tableau n° 29 : ONDAM voté et exécuté (2011-2017, en Md€)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1978,7 +1839,7 @@ Tableau n° 29 : ONDAM voté et exécuté (2011-2017, en Md€)
 | Taux de progression voté* | \+2,9 % | \+2,4 % | \+2,5 % | \+1,7 % | \+2,0 % | \+1,75 % | \+2,1 % |
 | Taux de progression exécuté | \+2,7 % | \+2,3 % | \+2,2 % | \+2,4 % | \+2,0 % | \+1,8 % | \+2,2 % |
 
-* LFSS initiale. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Note** : * LFSS initiale. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
 <!-- /tableau -->
 
 #### A - Des évolutions divergentes des dépenses de soins de ville et de celles relatives aux établissements de santé
@@ -1987,10 +1848,8 @@ Tableau n° 29 : ONDAM voté et exécuté (2011-2017, en Md€)
 
 Comme en 2016, les dépenses de soins de ville ont dépassé en 2017 non seulement les objectifs initiaux, mais aussi ceux révisés dans la partie rectificative de la nouvelle loi de financement. À l’inverse, les dépenses relatives aux établissements de santé se sont inscrites en net retrait par rapport aux prévisions rectifiées comme initiales, du fait d’une progression des séjours facturés à l’assurance maladie moindre que celle attendue.
 
-###### Tableau n° 30 : comparaison des dépenses exécutées en 2017 par rapport aux objectifs initiaux et révisés (en M€)
-
 <!-- tableau id=p084-t505 pages=84 -->
-Tableau n° 30 : comparaison des dépenses exécutées en 2017 par rapport aux objectifs initiaux et révisés (en M€)
+- **Titre** : Tableau n° 30 : comparaison des dépenses exécutées en 2017 par rapport aux objectifs initiaux et révisés (en M€)
 
 |  | Objectif 2017 (LFSS 2017) | Objectif 2017 révisé (LFSS 2018) | Réalisé provisoire 2017 | Taux d'évolution (réalisé provisoire 2017) | Écart à la prévision 2017 initiale | Écart à la prévision 2017 révisée |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2004,12 +1863,11 @@ Tableau n° 30 : comparaison des dépenses exécutées en 2017 par rapport aux o
 | FIR | 3 285 | 3 260 | 3 240 | \+2,4 % | -45 | -20 |
 | Autres prises en charge | 1 650 | 1 641 | 1 658 | \+6,6 % | \+8 | \+17 |
 | Total ONDAM | 190 735 | 190 735 | 190 683 | \+2,2 % | -52 | -52 |
+
+- **Source** : Cour des comptes d’après les informations de la direction de la sécurité sociale.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
-
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2023,10 +1881,8 @@ L’OGD retrace les dépenses liées aux établissements sociaux et médico-soci
 
 Les mesures de régulation des dotations comprises dans l’ONDAM n’ont pas eu d’incidence sur le nombre de places à ouvrir en cours d’année, les ressources disponibles ayant suffi pour financer les ouvertures de places prévues en début d’année par les ARS. En 2017, 2 898 places ont été créées pour les personnes âgées et 2 568 pour les personnes handicapées.
 
-###### Tableau n° 31 : dépenses de l’ONDAM 2017 exécuté par sous-objectif par rapport à l’exécution de 2016 (en M€)
-
 <!-- tableau id=p085-t481 pages=85 -->
-Tableau n° 31 : dépenses de l’ONDAM 2017 exécuté par sous-objectif par rapport à l’exécution de 2016 (en M€)
+- **Titre** : Tableau n° 31 : dépenses de l’ONDAM 2017 exécuté par sous-objectif par rapport à l’exécution de 2016 (en M€)
 
 |  | Réalisé 2016 (au périmètre 2017) | Réalisé provisoire 2017 | Variation 2017/2016 en M€ | Variation 2017/2016 en % | Variation 2016/2015 en %* |
 | --- | --- | --- | --- | --- | --- |
@@ -2041,14 +1897,13 @@ Tableau n° 31 : dépenses de l’ONDAM 2017 exécuté par sous-objectif par rap
 | Autres prises en charge | 1 555 | 1 658 | \+103 | \+6,6 % | \+5,8 % |
 | Total | 186 593 | 190 683 | \+4 090 | \+2,2 % | \+2,2 % |
 
-* Variation au périmètre de 2016. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Note** : * Variation au périmètre de 2016. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
 <!-- /tableau -->
 
 [^35]: 35 Tarification à l’activité (T2A), dotations de missions d’intérêt général et d’aide à la contractualisation (MIGAC). 36 Dotations annuelles de financement (DAF) aux activités de soins de suite et de réadaptation et de psychiatrie, qui ne sont pas tarifées à l’activité.
 
 <!-- p. 86 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Un nouveau dépassement de l’enveloppe de soins de ville
 
@@ -2060,10 +1915,8 @@ Le constat provisoire relatif aux dépenses de soins de ville fait apparaître u
 
 Ce dépassement par rapport à l’objectif révisé provient pour l’essentiel des honoraires médicaux et dentaires (+285 M€), sous l’effet d’une forte dynamique des actes techniques des spécialistes et d’un volume de consultations dentaires supérieur aux années précédentes. Les dépenses de médicaments, nettes des remises conventionnelles, ont, elles aussi, dépassé l’objectif révisé, quoique modestement (+6 M€). Les principaux autres postes de dépenses de soins de ville en dépassement par rapport à l’objectif rectifié concernent les dépenses de biologie médicale (+ 35 M€), les indemnités journalières (+22 M€) et les transports sanitaires (+20 M€).
 
-###### Tableau n° 32 : dépenses de soins de ville prévues et exécutées en 2017 (en M€)
-
 <!-- tableau id=p086-t452 pages=86 -->
-Tableau n° 32 : dépenses de soins de ville prévues et exécutées en 2017 (en M€)
+- **Titre** : Tableau n° 32 : dépenses de soins de ville prévues et exécutées en 2017 (en M€)
 
 |  | Objectif 2017 initial (LFSS 2017) | Objectif 2017 révisé (LFSS 2018) | Constat provisoire des dépenses 2017 (juin 2018) | Écart à l’objectif initial | Écart à l’objectif révisé |
 | --- | --- | --- | --- | --- | --- |
@@ -2077,13 +1930,12 @@ Tableau n° 32 : dépenses de soins de ville prévues et exécutées en 2017 (en
 | dont dépenses hors indemnités journalières et prises en charge des cotisations | 44 048 | 43 889 | 44 241 | \+193 | \+352 |
 | dont indemnités journalières | 11 058 | 11 220 | 11 242 | \+184 | \+22 |
 | dont prises en charge de cotisations des praticiens et auxiliaires médicaux | 2 449 | 2 413 | 2 394 | -55 | -19 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Source** : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: 81 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 b) Une dynamique de dépense toujours forte
 
@@ -2093,10 +1945,8 @@ Contrairement à 2016, les dépenses relatives aux médicaments, nettes de remis
 
 À l’exception des dépenses de biologie (+1 %), couvertes par un accord avec la profession37, la plupart des postes hors médicament ont continué à croître à un rythme rapide, quoique moins élevé qu’en 2016 : dispositifs médicaux (+3,9 % contre +5,6 % en 2016), transports sanitaires (+3,9 % contre +4,5 %), soins infirmiers (+3,9 % contre +4,3 %) et de masso-kinésithérapie (+2,6 % contre +4,5 %), indemnités journalières (+3,6 % contre +4,1 %) et médecins spécialistes (+3,6 % contre +4,2 %). Les revalorisations de la convention médicale du 25 août 2016 représentent environ les deux tiers de la hausse des dépenses d’honoraires médicaux.
 
-###### Tableau n° 33 : dépenses de soins de ville 2016 et 2017 (en M€)
-
 <!-- tableau id=p087-t406 pages=87 -->
-Tableau n° 33 : dépenses de soins de ville 2016 et 2017 (en M€)
+- **Titre** : Tableau n° 33 : dépenses de soins de ville 2016 et 2017 (en M€)
 
 |  | Exécuté 2016 à périmètre 2017 | 2017 provisoire | Variation 2017/2016 | Variation 2017/2016 en % | Variation 2016/2015 en %* |
 | --- | --- | --- | --- | --- | --- |
@@ -2119,14 +1969,13 @@ Tableau n° 33 : dépenses de soins de ville 2016 et 2017 (en M€)
 | Total soins de ville | 85 291 | 87 174 | \+1 883 | \+2,2 % | \+2,4 % |
 | Total soins de ville hors cotisations PAM | 82 702 | 84 780 | \+2 078 | \+2,5 % | \+2,8 % |
 
-* Variation au périmètre de 2016. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Note** : * Variation au périmètre de 2016. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
 <!-- /tableau -->
 
 [^37]: 37 Dont les dispositions couvrant la période 2016-2019 prévoient une reconduction de la valeur de la lettre clé (« B ») de facturation (0,27 €), une progression de l’enveloppe autorisée de dépenses de 0,25 % par an et, au-delà, un « crédit » de dépenses de 20 M€ annuels (soit 60 M€ au total). Ce dernier a notamment pour objet de compenser une baisse temporaire de 2 centimes d’euro de la valeur de la lettre « B » de la mi-novembre à fin décembre 2016 (soit 35 M€ d’économies sur l’ONDAM 2016).
 
 <!-- p. 88 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Depuis 2013, la dynamique des dépenses de soins de ville, qui, en dehors des médicaments et de la biologie, ne font pas l’objet d’une régulation infra-annuelle et augmentent de 2,6 % en moyenne annuelle, a entraîné des dépassements systématiques du sous-objectif correspondant.
 
@@ -2165,7 +2014,6 @@ La progression des dépenses relatives aux établissements publics et privés no
 Pour l’essentiel, l’augmentation des dépenses relatives aux établissements privés lucratifs tarifés à l’activité (+2,2 % contre +2 % en 2016) reflète une hausse des MIGAC (+ 186 M€ contre +27 M€ en 2016).
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2175,10 +2023,8 @@ En revanche, les dépenses liées à la tarification à l’activité ont stagn�
 
 Enfin, les dotations aux établissements de psychiatrie (PSY) et de soins de suite et de réadaptation (SSR) ont stagné pour les établissements publics et privés non lucratifs (comme en 2016) et ont accéléré pour les établissements privés lucratifs (+4,5 % contre +1,3 % en 2016).
 
-###### Tableau n° 34 : évolution de l’« ONDAM hospitalier » de 2016 à 2017 (en M€)
-
 <!-- tableau id=p089-t282 pages=89 -->
-Tableau n° 34 : évolution de l’« ONDAM hospitalier » de 2016 à 2017 (en M€)
+- **Titre** : Tableau n° 34 : évolution de l’« ONDAM hospitalier » de 2016 à 2017 (en M€)
 
 |  |  |  | Exécuté › 2016 (à périmètre › 2017) | Exécuté 2017 | Exécuté 2017 | Variation 2017/2016 (en M€) | Variation 2017/2016 (en M€) | Variation 2017/2016 (en %) | Variation 2017/2016 (en %) | Variation* 2016/2015 (en %) | Variation* 2016/2015 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2198,7 +2044,7 @@ Tableau n° 34 : évolution de l’« ONDAM hospitalier » de 2016 à 2017 (en M
 |  | Dotations non régulées |  | 198 |  | 220 |  | \+22 |  | \+11,1 % |  | - |
 |  | FMESPP |  | 2 |  | 59 |  | \+57 |  | Ns |  | -99,2 % |
 
-* Variation au périmètre de 2016. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Note** : * Variation au périmètre de 2016. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
 <!-- /tableau -->
 
 b) Un volume de séjours moindre que prévu
@@ -2209,7 +2055,6 @@ Comme les années précédentes, des baisses de tarifs visaient à ccontenir la 
 
 <!-- p. 90 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’absence de correction dans les prévisions 2017 de la réduction du nombre de jours ouvrés en 2017 par rapport à 2016 et de l’incidence du changement de modalité de dénombrement des séjours facturés par l’assurance maladie en 2016 par les établissements publics de santé38, ainsi qu’un retard de facturation de l’AP-HP en 2017 expliquent une partie des écarts d’activité constatés par rapport aux prévisions. Corrigée de ces éléments conjoncturels et exceptionnels, la progression des recettes des établissements publics et privés à but non lucratif liées à leur activité en 2017 (+2 %) aurait été proche de celle de 2016 (+2,5 % contre + 2,6 % en 2016). À ce stade, les éléments explicatifs de cette moindre activité par rapport à la prévision restent néanmoins partiels.
 
@@ -2225,7 +2070,6 @@ Selon de premiers éléments d’analyse, la dégradation des comptes des hôpit
 
 <!-- p. 91 -->
 <!-- entete-page: 85 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’exécution 2017 de l’ONDAM fait ainsi apparaître que le respect de l’objectif global peut s’accompagner d’une dégradation de la situation financière des établissements publics de santé, principalement financés par l’assurance maladie. Afin d’appréhender cette situation, l’annexe au projet de loi de financement annuel relative à l’ONDAM devrait comprendre deux indicateurs complémentaires relatifs respectivement au résultat et à l’endettement constatés (dernier exercice comptable clos) et prévisionnels (exercice en cours et exercice à venir) des établissements publics de santé.
 
@@ -2241,7 +2085,6 @@ Les mesures de régulation des dotations aux établissements de santé et, dans 
 
 <!-- p. 92 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Des déports de dépenses moins élevés sur d’autres financeurs
 
@@ -2253,10 +2096,8 @@ Surtout, le prélèvement sur les réserves de la CNSA, prévu à 230 M€ dans 
 
 En définitive, le taux d’augmentation des dépenses entrant dans le champ de l’ONDAM, après correction des biais affectant leur présentation, ne diffère qu’à la marge de celui affiché (+2,3 %, contre +2,2 %). Ce même écart était au contraire significatif en 2016 (la progression recalculée par la Cour atteignait +2,2 %, contre +1,8 % affichés).
 
-###### Tableau n° 35 : progression des dépenses entrant dans le champ de l’ONDAM 2017 selon la Cour (en M€)
-
 <!-- tableau id=p092-t505 pages=92 -->
-Tableau n° 35 : progression des dépenses entrant dans le champ de l’ONDAM 2017 selon la Cour (en M€)
+- **Titre** : Tableau n° 35 : progression des dépenses entrant dans le champ de l’ONDAM 2017 selon la Cour (en M€)
 
 |  | Réalisé provisoire 2017 | Réalisé provisoire 2016 |
 | --- | --- | --- |
@@ -2270,11 +2111,10 @@ Tableau n° 35 : progression des dépenses entrant dans le champ de l’ONDAM 20
 | › Dépenses relevant du champ de l’ONDAM à périmètre constant (selon la Cour) | 190 925 | 185 841 |
 | Progression des dépenses du champ de l’ONDAM (selon la Cour) | \+2,3 % | \+2,2 % |
 
-* Les variations de prises en charge sont calculées à partir de l’exécution n-1. Source : Cour des comptes d'après les informations de la direction de la sécurité sociale.
+- **Note** : * Les variations de prises en charge sont calculées à partir de l’exécution n-1. Source : Cour des comptes d'après les informations de la direction de la sécurité sociale.
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2292,10 +2132,8 @@ Compte tenu des premières données disponibles sur l’évolution de l’activi
 
 Par ailleurs, 100 M€ de dotations complémentaires ont été attribués aux établissements médico-sociaux. Elles ont permis de réduire le prélèvement sur les réserves de la CNSA (72 M€ contre 230 M€ prévus).
 
-###### Tableau n° 36 : mesures de régulation de l’ONDAM en 2017 (en M€)
-
 <!-- tableau id=p093-t541 pages=93 -->
-Tableau n° 36 : mesures de régulation de l’ONDAM en 2017 (en M€)
+- **Titre** : Tableau n° 36 : mesures de régulation de l’ONDAM en 2017 (en M€)
 
 |  | Soins de ville | Établissements de santé | Établissements médico-sociaux | FIR | Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2305,13 +2143,12 @@ Tableau n° 36 : mesures de régulation de l’ONDAM en 2017 (en M€)
 | Versement sur réserve de fin d’année (décembre 2017) (d) | - | \+166 | - | - | - | \+166 |
 | Versement sur réserve après le 31 décembre 2017 (mars 2018) (e) | - | \+250 | \+100 | - | - | \+350 |
 | Impact total (a)+(b)+(c)+(d)+(e) | - | -81 | -175 | -70 | -20 | -346 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Source** : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Un écart d’exécution par rapport à la prévision encore incertain
 
@@ -2328,7 +2165,6 @@ Postérieurement à la clôture des comptes 2017 de l’assurance maladie, la di
 Les remises, qui viennent, elles, en réduction des dépenses de médicaments, ont été majorées de 59 M€ afin de tenir compte d’accords avec les entreprises pharmaceutiques conclus postérieurement à la clôture des comptes de l’assurance maladie où elles sont enregistrées. Fin juin 2018, le montant net des remises justifiées par le CEPS et prises en compte dans l’exécution de l’ONDAM 2017 s’élevait ainsi à 1 426 M€ (voir tableau infra) au regard de 1 367 M€ comptabilisés par l’assurance maladie. Depuis lors, la direction de la sécurité sociale a ré-estimé à la hausse le montant des remises (à hauteur de 20 M€).
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2336,10 +2172,8 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET U
 
 À l’inverse, le montant des avoirs sur remises, qui viennent en réduction des remises et majorent ainsi les dépenses (139 M€ dans le constat provisoire des dépenses de l’ONDAM 2017 effectué en juin 2018) incorpore des avoirs identifiés courant 2017 et 2018 qui relèveraient en réalité du constat définitif de l’ONDAM 2016 (à hauteur de 25 M€).
 
-###### Tableau n° 37 : produits à recevoir de remises conventionnelles au 31 décembre 2017 estimés par le CEPS à fin juin 2018 (en M€)
-
 <!-- tableau id=p095-t276 pages=95 -->
-Tableau n° 37 : produits à recevoir de remises conventionnelles au 31 décembre 2017 estimés par le CEPS à fin juin 2018 (en M€)
+- **Titre** : Tableau n° 37 : produits à recevoir de remises conventionnelles au 31 décembre 2017 estimés par le CEPS à fin juin 2018 (en M€)
 
 |  | ONDAM 2017 |
 | --- | --- |
@@ -2351,9 +2185,9 @@ Tableau n° 37 : produits à recevoir de remises conventionnelles au 31 décembr
 | Total des remises (a) | 1 565 |
 | Avoirs sur remises alloués (b) | 139 |
 | Total (a) - (b) | 1 426 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations du CEPS et de l’ACOSS.
+- **Source** : Cour des comptes d’après les informations du CEPS et de l’ACOSS.
+<!-- /tableau -->
 
 Dans l’attente des déclarations définitives de chiffre d’affaires des entreprises pharmaceutiques nécessaires à leur calcul, les remises dites « de sauvegarde » revêtent un caractère incertain.
 
@@ -2363,7 +2197,6 @@ En effet, les contrôles effectués par le CEPS sur les déclarations des entrep
 
 <!-- p. 96 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 3 - Un alignement souhaitable des calendriers de constat définitif de l’ONDAM et de clôture des comptes des hôpitaux publics sur celui des comptes de l’assurance maladie
 
@@ -2378,7 +2211,6 @@ La loi de financement de la sécurité sociale pour 2018 a fixé à 195,2 Md€ 
 Le projet de loi de financement pour 2019 prévoit un nouvel assouplissement de l’objectif, à 2,5 %, afin d’accompagner le plan « Ma santé 2022 » de réorganisation des soins, récemment annoncé par le Gouvernement. En 2019, les dépenses comprises dans le champ de
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2392,10 +2224,8 @@ l’ONDAM augmenteraient ainsi de 4,9 Md€, après 4,5 Md€ en 2018. Entre 202
 
 Le sous-objectif relatif aux soins de ville augmente à un rythme légèrement plus élevé (+2,4 %) que celui de l’ONDAM global. La progression prévisionnelle du sous-objectif relatif aux établissements de santé est au contraire en retrait (+2 %). Celle des sous-objectifs relatifs aux établissements médico-sociaux (+2,6 %) est quant à elle moins élevée que l’objectif initial (+2,9 %) et révisé pour 2017 (+3 %).
 
-###### Tableau n° 38 : évolution prévisionnelle de l’ONDAM 2018, globale et par sous-objectif (en M€)
-
 <!-- tableau id=p097-t408 pages=97 -->
-Tableau n° 38 : évolution prévisionnelle de l’ONDAM 2018, globale et par sous-objectif (en M€)
+- **Titre** : Tableau n° 38 : évolution prévisionnelle de l’ONDAM 2018, globale et par sous-objectif (en M€)
 
 |  | Objectif 2017 à périmètre 2018 | LFSS 2018 | Taux d'évolution (en %) |
 | --- | --- | --- | --- |
@@ -2405,9 +2235,9 @@ Tableau n° 38 : évolution prévisionnelle de l’ONDAM 2018, globale et par so
 | FIR | 3,3 | 3,4 | \+3,1 % |
 | Autres prises en charge | 1,7 | 1,8 | \+4,3 % |
 | Total ONDAM | 190,8 | 195,2 | \+2,3 % |
-<!-- /tableau -->
 
-Source : LFSS 2018
+- **Source** : LFSS 2018
+<!-- /tableau -->
 
 La réalisation de l’ONDAM 2018 repose sur un objectif d’économies par rapport au tendanciel comparable à celui de 2017 (4,16 Md€ contre 4,05 Md€ en 2017).
 
@@ -2415,7 +2245,6 @@ Or le montant des mesures à financer d’ores et déjà décidées est signific
 
 <!-- p. 98 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Les économies sont présentées dans le cadre de nouveaux regroupements : la pertinence et l’efficience des produits de santé (1 490 M€), la structuration de l’offre de soins (1 465 M€), dont les gains d’efficience attendus des établissements de santé et médico-sociaux représentent l’essentiel (1 215 M€), la qualité et la pertinence des actes (335 M€), la pertinence des prescriptions de transport et d’arrêts de travail (240 M€), la lutte contre la fraude (90 M€, soit un montant inférieur à celui mentionné dans la convention d’objectifs et de gestion de la branche maladie du régime général pour les années 2018-2022) et diverses mesures (545 M€), dont l’augmentation du forfait hospitalier (200 M€).
 
@@ -2432,7 +2261,6 @@ En revanche, il n’a pas été prévu de neutraliser l’incidence sur le taux 
 [^42]: 42 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre II L’objectif national des dépenses d’assurance maladie : en 2016, un objectif atteint au prix de nombreux biais ; en 2017 et au-delà des économies effectives à rechercher et à accentuer, p. 124 et 125, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2460,14 +2288,11 @@ D’autre part, la hausse de la participation des organismes complémentaires au
 
 <!-- p. 100 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Corrigé de ces mesures, l’ONDAM 2018 s’élèverait en réalité à 195,4 Md€, soit une progression de 2,4 %, au lieu de celle de 2,3 % affichée. Cet écart s’est sensiblement réduit par rapport à celui affectant l’ONDAM 2017 prévisionnel (+2,4 % après correction des biais de présentation, contre +2,1 % affiché, voir I - B - 2 - supra).
 
-###### Tableau n° 39 : progression des dépenses relevant du champ de l’ONDAM 2018 selon la Cour (en M€)
-
 <!-- tableau id=p100-t318 pages=100 -->
-Tableau n° 39 : progression des dépenses relevant du champ de l’ONDAM 2018 selon la Cour (en M€)
+- **Titre** : Tableau n° 39 : progression des dépenses relevant du champ de l’ONDAM 2018 selon la Cour (en M€)
 
 |  |  |
 | --- | --- |
@@ -2479,7 +2304,7 @@ Tableau n° 39 : progression des dépenses relevant du champ de l’ONDAM 2018 s
 | › Dépenses 2018 relevant du champ de l’ONDAM à périmètre constant (selon la Cour ) | 195 437 |
 | Progression des dépenses du champ de l’ONDAM (selon la Cour) | \+2,40 % |
 
-* Les variations de prises en charge sont calculées à partir de l’exécution N-1. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Note** : * Les variations de prises en charge sont calculées à partir de l’exécution N-1. Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
 <!-- /tableau -->
 
 ##### 3 - Des risques d’exécution couverts, un périmètre de régulation toujours étroit
@@ -2489,7 +2314,6 @@ Pour les soins de ville, le risque provient de dépenses de 2017 dont les effets
 En septembre, le risque de dépassement était estimé par le ministère chargé de la santé à 560 M€ pour les soins de ville, dont 375 M€ au titre des effets reports estimés et 185 M€ au titre d’une dynamique plus forte que prévu des dépenses de médicaments, de dispositifs médicaux et d’indemnités journalières. Compte tenu par ailleurs de la prévision d’une légère sous exécution de l’enveloppe prévisionnelle de dépenses relatives aux établissements de santé (à hauteur de 105 M€), le risque de dépassement de l’objectif global atteindrait 455 M€. Il est gagé par des mesures de régulation appliquées aux établissements de santé (415 M€), dont 302 M€ au titre du « coefficient prudentiel » de mise en réserve
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2497,10 +2321,8 @@ L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET U
 
 initiale d’une partie des dotations, et aux établissements médico-sociaux (152 M€). Au total, les dotations mises en réserve atteignent 625 M€ contre 602 M€ en 2017.
 
-###### Tableau n° 40 : dotations mises en réserve au titre de l’ONDAM 2018 pour gager des dépassements (en M€)
-
 <!-- tableau id=p101-t251 pages=101 -->
-Tableau n° 40 : dotations mises en réserve au titre de l’ONDAM 2018 pour gager des dépassements (en M€)
+- **Titre** : Tableau n° 40 : dotations mises en réserve au titre de l’ONDAM 2018 pour gager des dépassements (en M€)
 
 | Mises en réserve initiales | Exercice 2017 | Exercice 2018 |
 | --- | --- | --- |
@@ -2509,9 +2331,9 @@ Tableau n° 40 : dotations mises en réserve au titre de l’ONDAM 2018 pour gag
 | FIR | 35 | 45 |
 | Autres prises en charge | 10 | 13 |
 | Total | 602 | 625 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+- **Source** : Cour des comptes d’après les informations de la direction de la sécurité sociale.
+<!-- /tableau -->
 
 La régulation infra-annuelle des dotations allouées aux établissements de santé et médico-sociaux n’est pas de nature à peser sur la dynamique rapide (+4 % par an en moyenne depuis 2013, hors médicaments) des dépenses de soins de ville, mais seulement de couvrir leur dérapage récurrent. En outre, elle peut inciter les établissements de santé, au rebours de l’objectif d’une pertinence accrue des soins, à accroître le nombre des séjours. Enfin, elle les met en difficulté lorsque cet ajustement par les volumes ne se produit pas, comme on l’a vu en 2017.
 
@@ -2523,7 +2345,6 @@ Par ailleurs, un point de fragilité de la construction de l’ONDAM 2018 pourra
 
 <!-- p. 102 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### B - Un effort d’économies nécessaire pour financer les décisions des pouvoirs publics à partir de 2019
 
@@ -2531,10 +2352,8 @@ La progression annuelle de l’ONDAM de 2,3 % prévue par la trajectoire plurian
 
 La CNAM a évalué à 476 M€ le coût des dépenses nouvelles de soins de ville liées à des décisions arrêtées pour la période 2019-2021 pour les médecins libéraux et les autres professions de santé, sans préjudice de l’incidence des négociations à venir. De plus, le coût de la convention dentaire pour l’assurance maladie est estimé à 601 M€ pour 2018-2023.
 
-###### Tableau n° 41 : dépenses supplémentaires relatives à certains professionnels de santé libéraux, avant nouveaux accords et du reste à charge « 0 » (2019-2021, en M€)
-
 <!-- tableau id=p102-t432 pages=102 -->
-Tableau n° 41 : dépenses supplémentaires relatives à certains professionnels de santé libéraux, avant nouveaux accords et du reste à charge « 0 » (2019-2021, en M€)
+- **Titre** : Tableau n° 41 : dépenses supplémentaires relatives à certains professionnels de santé libéraux, avant nouveaux accords et du reste à charge « 0 » (2019-2021, en M€)
 
 |  | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -2542,13 +2361,12 @@ Tableau n° 41 : dépenses supplémentaires relatives à certains professionnels
 | Autres professions de santé* | 196 | 127 | 35 |
 | Chirurgiens-dentistes (convention de 2018) | 159 | 232 | 128 |
 
-* Pharmaciens, infirmiers, masseurs-kinésithérapeutes, orthoptistes, orthophonistes, centres de santé. Source : CNAM.
+- **Note** : * Pharmaciens, infirmiers, masseurs-kinésithérapeutes, orthoptistes, orthophonistes, centres de santé. Source : CNAM.
 <!-- /tableau -->
 
 En outre, les protocoles d’accord pour l’accès aux soins (reste à charge « 0 ») en matière d’optique, de prothèses dentaires et d’audioprothèses conclus ou en voie de l’être avec les représentants des professionnels de santé concernés engendreront pour l’assurance maladie des dépenses supplémentaires évaluées à 700 M€ par la direction de la sécurité sociale pour la période 2019-2021.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2564,7 +2382,6 @@ Dans le contexte d’un tendanciel de dépenses de soins de ville toujours très
 
 <!-- p. 104 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ___________
 
@@ -2581,7 +2398,6 @@ Si ces dotations ont permis de limiter quelque peu le déficit des hôpitaux, le
 Il souligne aussi les limites de la régulation de l’ONDAM telle que pratiquée depuis 2010. Pour l’avenir, le financement des priorités fixées par les pouvoirs publics en matière de rémunération des professionnels de santé libéraux et hospitaliers et d’accès aux équipements médicaux à l’origine de restes à charge élevés pour les patients nécessite une construction plus rigoureuse de l’ONDAM. Celle-ci implique une évaluation plus fiable du tendanciel de dépenses, la définition d’économies réalistes et une intégration à l’objectif, ou la neutralisation sur son taux de progression, des dépenses aujourd’hui transférées à d’autres financeurs afin de faciliter sa réalisation nominale. S’ils réduisent la dépense
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE CONSTRUCTION ET UNE EXÉCUTION FRAGILES
 
@@ -2604,7 +2420,6 @@ La Cour formule ainsi les recommandations suivantes :
 \8. aligner les calendriers du constat définitif de l’ONDAM et de la clôture des comptes des établissements publics de santé sur celui des comptes de l’assurance maladie (soit le 15 mars de l’année suivante).
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre III
 
@@ -2615,7 +2430,6 @@ La Cour formule ainsi les recommandations suivantes :
 # à l’exercice 2017 : avis sur la cohérence
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2634,7 +2448,6 @@ Les avis exprimés par la Cour portent sur les projets de tableaux d’équilibr
 [^50]: 50 Le terme de combinaison désigne la consolidation des comptes d’entités qui n’ont pas de liens capitalistiques entre elles, mais qui entretiennent des relations suffisamment étroites pour justifier l’établissement de comptes communs dans lesquelles sont éliminées leurs opérations réciproques.
 
 <!-- p. 110 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 104
 
@@ -2653,7 +2466,6 @@ Depuis 2016, conformément à une recommandation de la Cour, l’article 1er de 
 Les tableaux d’équilibre se présentent sous la forme de comptes de résultat retraités et simplifiés comprenant trois agrégats : le « solde », le montant total des « recettes » et le montant total des « dépenses ».
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -2676,7 +2488,6 @@ Au titre de l’exercice 2017, les projets de tableaux d’équilibre transmis �
 [^51]: 51 Depuis 1996, la comptabilité des organismes de sécurité sociale doit être tenue en droits constatés.
 
 <!-- p. 112 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 106
 
@@ -2684,10 +2495,8 @@ COUR DES COMPTES
 
 Le sous-ensemble constitué par le régime général et du FSV a dégagé un déficit de 5,1 Md€, contre 7,8 Md€ en 201652. Le déficit du régime général s’est contracté à 2,2 Md€, contre 4,1 Md€ en 2016, tandis que celui du FSV se réduisait à 2,9 Md€, contre 3,6 Md€ l’année précédente.
 
-###### Tableau n° 42 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale pour 2017 (en Md€)
-
 <!-- tableau id=p112-t275 pages=112 -->
-Tableau n° 42 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale pour 2017 (en Md€)
+- **Titre** : Tableau n° 42 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale pour 2017 (en Md€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -2697,9 +2506,9 @@ Tableau n° 42 : tableau d’équilibre de l’ensemble des régimes obligatoire
 | Famille | 49,8 | 50,0 | -0,2 |
 | Toutes branches (hors transferts entre branches) | 486,2 | 488,1 | -1,9 |
 | Toutes branches (hors transferts entre branches) et FSV | 483,7 | 488,6 | -4,8 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 Conformément à l’article LO. 111-4 du code de la sécurité sociale, la liste des régimes obligatoires de base de sécurité sociale a été mise à jour et annexée au projet de loi de financement pour 2018. Cette liste, dont le détail est récapitulé en annexe, mentionne 35 régimes obligatoires, contre 39 précédemment, parmi lesquels figure désormais le régime de retraite de l’Assemblée nationale.
 
@@ -2708,16 +2517,13 @@ En dehors du régime général, les régimes obligatoires de base comprennent 13
 [^52]: 52 Le solde du tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale est supérieur à celui du régime général, en raison notamment de l’excédent dégagé par certains régimes de retraite de base.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
 107
 
-###### Tableau n° 43 : tableau d’équilibre du régime général de sécurité sociale (en Md€)
-
 <!-- tableau id=p113-t206 pages=113 -->
-Tableau n° 43 : tableau d’équilibre du régime général de sécurité sociale (en Md€)
+- **Titre** : Tableau n° 43 : tableau d’équilibre du régime général de sécurité sociale (en Md€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -2727,21 +2533,19 @@ Tableau n° 43 : tableau d’équilibre du régime général de sécurité socia
 | Famille | 49,8 | 50,0 | -0,2 |
 | Toutes branches (hors transferts entre branches) | 377,6 | 379,8 | -2,2 |
 | Toutes branches (hors transferts entre branches) y compris fonds de solidarité vieillesse | 376,5 | 381,6 | -5,1 |
+
+- **Source** : direction de la sécurité sociale.
 <!-- /tableau -->
 
-Source : direction de la sécurité sociale.
-
-###### Tableau n° 44 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
-
 <!-- tableau id=p113-t391 pages=113 -->
-Tableau n° 44 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
+- **Titre** : Tableau n° 44 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 16,6 | 19,6 | -2,9 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 #### B - Avis de la Cour
 
@@ -2752,7 +2556,6 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du FSV par leurs auditeurs externes (Cour des comptes pour les branches et l’activité de recouvrement du régime général, commissaires aux comptes dans le cadre d’une mission d’audit légal pour la plupart des autres régimes et pour
 
 <!-- p. 114 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 108
 
@@ -2777,7 +2580,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 [^53]: 53 Sur cette question, voir C- 4 infra.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -2810,7 +2612,6 @@ De ce fait, elles minorent les montants des produits et des charges par rapport 
 Ainsi, seuls les soldes figurant dans les tableaux d’équilibre correspondent à l’agrégation des soldes comptables des régimes, tandis que les recettes et les dépenses diffèrent des produits et des charges arrêtés selon le référentiel comptable des organismes de sécurité sociale.
 
 <!-- p. 116 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 110
 
@@ -2833,7 +2634,6 @@ La double comptabilisation, à tort, dans les comptes de la branche maladie du r
 [^54]: 54 Selon le mécanisme suivant : la branche maladie a comptabilisé parmi ses propres provisions des provisions relatives à l’activité hospitalière des mois de novembre et décembre 2017 qui étaient par ailleurs intégrées à la dotation d’équilibre qu’elle accorde à la caisse de sécurité sociale de Mayotte. Cf. Rapport de la commission des comptes de la sécurité sociale, juin 2018, p. 89.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -2847,10 +2647,8 @@ a) Les positions et opinions exprimées sur les comptes 2017
 
 Le tableau ci-après synthétise les opinions exprimées par les auditeurs externes.
 
-###### Tableau n° 45 : opinions exprimées par les auditeurs externes sur les états financiers de 2017 des régimes obligatoires de base et du FSV
-
 <!-- tableau id=p117-t443 pages=117 -->
-Tableau n° 45 : opinions exprimées par les auditeurs externes sur les états financiers de 2017 des régimes obligatoires de base et du FSV
+- **Titre** : Tableau n° 45 : opinions exprimées par les auditeurs externes sur les états financiers de 2017 des régimes obligatoires de base et du FSV
 
 |  | Branches du régime général | Autres régimes | En % des charges brutes 2017 |
 | --- | --- | --- | --- |
@@ -2859,14 +2657,13 @@ Tableau n° 45 : opinions exprimées par les auditeurs externes sur les états f
 | ›› | Les quatre branches (maladie, AT-MP, vieillesse et famille) | Régime social des indépendants ; régimes des salariés et des non-salariés agricoles (MSA) ; |  |
 | ››› Certification avec réserve(s) | recouvrement du régime général. et l’activité de | Établissement national des invalides de la Marine ; Caisse d’assurance vieillesse des professions libérales ; FSV | 82,2 % |
 | ››› Régimes à enjeux limités | - | 4 régimes | Non significatif |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les rapports d’opinion des commissaires aux comptes et des auditeurs contractuels.
+- **Source** : Cour des comptes d’après les rapports d’opinion des commissaires aux comptes et des auditeurs contractuels.
+<!-- /tableau -->
 
 [^55]: 55 Régimes gérés par la Caisse des dépôts et consignations, à l’exception de la CNRACL, ainsi que le régime de retraite de la Banque de France.
 
 <!-- p. 118 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 112
 
@@ -2891,7 +2688,6 @@ Les dispositifs de contrôle interne des principaux processus de l’activité d
 [^56]: 56 Le risque financier résiduel affectant les prestations sociales correspond aux montants agrégés de prestations versées à tort et de prestations non versées à tort, en dépit des dispositifs de contrôle interne mis en œuvre afin de garantir le paiement à bon droit des prestations (contrôles embarqués dans les systèmes d’information, supervisions internes aux services ordonnateurs, contrôles effectués par les agences comptables), de fait insuffisants.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -2916,7 +2712,6 @@ En l’absence de transmission par l’ACOSS des données individuelles 2016 et 
 Les comptes des autres régimes ont été certifiés sans réserve.
 
 <!-- p. 120 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 114
 
@@ -2931,7 +2726,6 @@ En application de l’article LO. 111-3 (I- A. 3°) du code de la sécurité soc
 Les règles retenues pour son élaboration et la consistance de ses rubriques sont détaillées à l’annexe 4 au projet de loi de financement de la sécurité sociale, où sont, par ailleurs, justifiés les besoins de trésorerie des régimes et organismes habilités à recourir à l’emprunt.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -2946,16 +2740,13 @@ Le tableau patrimonial au 31 décembre 2017 présenté ci-après59, qui sera sou
 [^57]: 57 Historiquement, le périmètre du tableau patrimonial intégrait les régimes obligatoires de base de sécurité sociale dont le total du bilan est supérieur à 200 M€, ainsi que ceux dont le total du bilan est moins élevé, mais qui sont autorisés à recourir à l’emprunt par la LFSS. Le cas échéant, le seuil de 200 M€ était abaissé, afin de s’assurer que l’impact de l’exclusion de certains régimes n’excédait pas 0,1 % du total bilanciel. À compter de l’exercice 2017, ce seuil a été abaissé par la direction de la sécurité sociale à 30 M€. 58 Sont notamment concernés, en l’absence de bilan qui lui serait propre, le régime des pensions civiles et militaires de l’État, et, eu égard à leur caractère faiblement significatif sur le plan financier, les fonds communs des accidents du travail (FCAT) et des accidents du travail agricole (FCATA), ainsi que les régimes de retraite de l’Opéra de Paris et de la Comédie française. De même, le régime de retraite de l’Assemblée nationale n’est pas intégré au tableau patrimonial. 59 Suite à l’abaissement du seuil bilanciel du tableau patrimonial, y ont été intégrés, en 2017, le fonds spécial des pensions des ouvriers des établissements industriels de l'État (FSPOEIE) et le service de l’allocation de solidarité aux personnes âgées (SASPA).
 
 <!-- p. 122 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 116
 
 COUR DES COMPTES
 
-###### Tableau n° 46 : tableau patrimonial au 31 décembre 2017
-
 <!-- tableau id=p122-t177 pages=122 -->
-Tableau n° 46 : tableau patrimonial au 31 décembre 2017
+- **Titre** : Tableau n° 46 : tableau patrimonial au 31 décembre 2017
 
 |  | ACTIF (en Md€) |  | 2017 |  | 2016 |  | Var. |  | PASSIF (en Md€) |  | 2017 |  | 2016 |  | Var. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3012,12 +2803,11 @@ Tableau n° 46 : tableau patrimonial au 31 décembre 2017
 | + |  |  |  |  |  |  |  |  | Dettes à l’égard de l’État, autres entités publiques et organismes de sécurité sociale (y compris CAP) |  | 7,8 |  | 8,8 |  | -1,0 |
 | + |  |  |  |  |  |  |  |  | Autres passifs (créditeurs divers, comptes d’attente et de régulation) (y compris CAP) |  | 17,6 |  | 15,3 |  | 2,3 |
 | TOTAL DE L’ACTIF |  | 145,1 |  | 142,4 |  | 2,7 |  | TOTAL DU PASSIF |  | 145,1 |  | 142,4 |  | 2,7 |  |
+
+- **Source** : direction de la sécurité sociale.
 <!-- /tableau -->
 
-Source : direction de la sécurité sociale.
-
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -3038,7 +2828,6 @@ En 2017, les capitaux propres se sont améliorés de 12,8 Md€, contre 8,1 Md�
 [^60]: 60 Montant retraité de la non-affectation du résultat 2016 du FSV (cf. C – 1 infra). 61 Le déficit de la branche maladie s’est légèrement détérioré en 2017 (-4,9 Md€, contre -4,8 Md€ en 2016). Il est ponctuellement dégradé à hauteur de 1,4 Md€ par la réduction de la fraction de TVA affectée à la branche maladie (1,2 Md€) et par la double comptabilisation à tort de dépenses hospitalières de la caisse de sécurité sociale de Mayotte (0,2 Md€). À l’inverse, la branche maladie bénéficié en 2017 d’une opération ponctuelle : le transfert des réserves de la section III du FSV (0,9 Md€). 62 Ces derniers n’ont toutefois pas pour objet de compenser les résultats déficitaires des régimes et du FSV relatifs au même exercice. La CADES a pour mission d’amortir la dette sociale qui lui a été transférée. Son résultat mesure donc sa capacité à réduire son endettement propre. Celui du FRR a vocation à concourir au financement à long terme des régimes de retraite de base, après déduction du versement annuel de 2,1 Md€ qu’il doit effectuer de 2011 à 2024 à la CADES. 63 Montant retraité sous l’hypothèse d’une affectation du résultat 2016 du FSV en report à nouveau (cf. C – 1 infra).
 
 <!-- p. 124 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 118
 
@@ -3057,7 +2846,6 @@ L’endettement financier net de la sécurité sociale, qui correspond à la dif
 [^64]: 64 Le fait générateur, qui était la date de versement du salaire, est devenu en 2017 la période d’emploi au titre de laquelle les salaires sont versés. Dans son avis n° 2018-04, le CNoCP a recommandé que les organismes de sécurité sociale comptabilisent en situation d’ouverture, sur l’exercice d’application des dispositions modifiant le fait générateur (2017 en l’espèce), les produits de cotisations et de contributions sociales assises sur les salaires versés à compter du 1er janvier au titre de périodes de travail antérieures à cette date. 65 Pour l’essentiel, l’endettement social porté par la CADES et par l’ACOSS. 66 Les actifs financiers sont principalement détenus par le FRR (36,5 Md€), la CADES (4,4 Md€ dont 1 Md€ de titres d’État), le régime de retraites de la Banque de France (4 Md€), le CNRACL (1,1 Md€) et la MSA (0,5 Md€). 67 L’endettement financier net de l’ACOSS au 31 décembre 2017 correspond au montant de ses dettes financières (27,9 Md€), déduction faite du solde de ses disponibilités au bilan (1,1 Md€) et de ses instruments financiers au passif (0,5 Md€). À titre principal, les dettes financières comprennent des titres émis sur les marchés financiers (27,3 Md€, contre 20,4 Md€ en 2016).
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -3076,7 +2864,6 @@ En outre, l’appréciation de la Cour tient compte des opinions exprimées sur 
 [^68]: 68 La détermination et le rapprochement des actifs et passifs réciproques sont justifiés par des accords de soldes validés par les agents comptables, ou directement à partir des balances comptables auditées. Plusieurs accords de soldes n’étaient pas disponibles sous leur forme définitive à la date du présent avis. Cependant, les montants résiduels non neutralisés, en l’absence de réciprocité observée au 31 décembre 2017, apparaissent non significatifs.
 
 <!-- p. 126 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 120
 
@@ -3093,7 +2880,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 [^69]: 69 Le bilan des régimes de base représente 5 Md€ sur un bilan total de 20,3 Md€ au 31 décembre 2016, contre 4,6 Md€ sur un bilan total de 20 Md€ au 31 décembre 2017. 70 Une déclaration écrite de l’agent comptable et du directeur général de la caisse nationale déléguée pour la sécurité sociale des travailleurs indépendants (CNDSSTI, ex-RSI) porte sur la fiabilité des données utilisées pour l’élaboration du bilan des régimes de base en vue du tableau patrimonial et atteste de la correcte ventilation des données entre les régimes de base et les autres régimes. À la suite d’une recommandation de la Cour, un commissaire aux comptes de la CNDSSTI a émis une attestation relative aux informations figurant dans le tableau patrimonial qui, sans statuer sur la fiabilité des données analytiques utilisées, indique qu’aucune anomalie significative n’a été relevée dans le calcul de la répartition du bilan de la CNDSSTI entre les régimes de base intégrés au tableau patrimonial et les autres régimes.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -3114,7 +2900,6 @@ Par ailleurs, la Cour appelle l’attention sur les éléments suivants, nécess
 [^71]: 71 En vue de financer une partie des reprises de déficits des branches famille, maladie et vieillesse du régime général et du FSV, la LFSS 2011 a prévu le versement par le FRR à la CADES de 2,1 Md€ par an entre 2011 et 2024, soit 29,4 Md€ au total. 72 Par analogie avec le traitement comptable des versements du FRR aux régimes de retraite alors prévu à partir de 2020 (avis n° 2008-10 du conseil national de la comptabilité - CNC -), les versements du FRR à la CADES sont opérés en premier lieu sur les réserves du fonds et, quand celles-ci sont épuisées, sur ses dotations. De ce fait, dans le tableau patrimonial, le montant restant dû à la CADES a été reclassé dans le poste « dotations » du FRR. 73 Dans l’annexe à ses comptes, la CADES mentionne ces ressources en tant qu’engagements reçus du FRR (hors bilan). 74 Avis n° 2003-07 du conseil national de la comptabilité (CNC), modifié par l’avis n° 2008-10 du 5 juin 2008.
 
 <!-- p. 128 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 122
 
@@ -3129,7 +2914,6 @@ chargé d’en assurer la gestion jusqu’en 202075. Conformément à la réglem
 [^75]: 75 Comptabilisation dans les comptes du FRR en tant que dette, conformément à une décision du HCICOSS du 20 avril 2005. 76 Dont les missions ont, depuis lors, été confiées au conseil de normalisation des comptes publics (CNoCP). 77 Ces titres, essentiellement détenus par les autres régimes, sont principalement portés par la CNAVPL (0,6 Md€), la Banque de France (0,7 Md€) et la MSA (1 Md€). 78 Le plan comptable général (PCG) définit les valeurs de placement comme étant des titres acquis en vue de réaliser un gain à brève échéance (PCG 82, p. I.44), tandis que les titres de participation sont détenus de façon durable et permettent d’exercer une influence sur la société émettrice des titres ou d’en assurer le contrôle (PCG 82, p. I.42). 79 Cf. Cour des comptes, Rapport de certification des comptes du régime général de la sécurité sociale, exercice 2017, mai 2018, p. 94, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
@@ -3146,7 +2930,6 @@ Comme le précisent les opinions de certification avec réserves exprimées par 
 [^80]: 80 Dans son rapport sur la qualité des comptes des administrations publiques de l’exercice 2013 (Cour des comptes, La qualité des comptes des administrations publiques, octobre 2014, p. 25, La Documentation française disponible sur www.ccomptes.fr), la Cour a estimé qu’au regard des enjeux financiers liés à ses activités, les états financiers de la CADES devraient faire l’objet d’une certification obligatoire en application de dispositions légales à instaurer.
 
 <!-- p. 130 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 124
 
@@ -3165,16 +2948,13 @@ La Cour formule ainsi la recommandation suivante :
 Surtout, comme les années précédentes, les faiblesses dans les dispositifs de contrôle interne et les difficultés d’ordre comptable relevées par la Cour dans les branches et l’activité du recouvrement du régime général et par les commissaires aux comptes pour certains des autres régimes entrant dans le périmètre des tableaux d’équilibre et du tableau patrimonial, continuent d’affecter la fiabilité des données comptables intégrées aux tableaux d’équilibre et au tableau patrimonial.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE RELATIFS À L’EXERCICE 2017 : AVIS SUR LA COHÉRENCE
 
 125
 
-###### Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche81
-
 <!-- tableau id=p131-t245 pages=131 -->
-Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche81
+- **Titre** : Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche81
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT-MP |
 | --- | --- | --- | --- |
@@ -3189,31 +2969,28 @@ Annexe - liste des régimes (hors régime général) intégrés au tableau d’�
 [^81]: 81 Telle que présentée en annexe au PLFSS 2018.
 
 <!-- p. 132 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 126
 
 <!-- tableau id=p132-t176 pages=132 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT-MP |
 | --- | --- | --- | --- |
 | Régime de retraite de la Comédie française (CRCF) Régime d’assurance maladie du personnel du Port autonome de Bordeaux Régime d’assurance vieillesse du personnel du Port autonome de Strasbourg Ex-SEITA | X | X X X |  |
 | Régimes gérés par la Caisse des Dépôts et Consignations |  |  |  |
 | › Caisse nationale de retraite des agents des collectivités locales (CNRACL) Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) Fonds commun des accidents du travail salariés non agricoles (FCAT) Fonds commun des accidents du travail agricole (FCATA) Service de l’allocation de solidarité aux personnes âgées (SASPA) Allocation temporaire d’invalidité des agents des collectivités locales (FATIACL) Régime d’indemnisation des sapeurs-pompiers communaux non professionnels (RISP) Rentes accidents du travail (département de Paris) Rentes accidents du travail (mairie de Paris) Rentes accidents du travail (assistance publique des hôpitaux de Paris) Régime des cultes d’Alsace-Moselle Régime des chemins de fer de l’Hérault |  | X X X X X X | X X X X X X X |
+
+- **Source** : Cour des comptes d’après la liste des régimes annexée au PLFSS 2018.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après la liste des régimes annexée au PLFSS 2018.
-
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Deuxième partie
 
 # Prévenir les pathologies, assurer l’accès aux soins et maîtriser les dépenses de santé
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3233,7 +3010,6 @@ Dans deux autres chapitres, la Cour illustre des faiblesses systémiques de notr
 
 <!-- p. 136 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Les maladies cardio-neurovasculaires sont la seconde cause de mortalité en France, après les cancers ; elles affectent la vie des patients qui en sont atteints de manière chronique. Le nombre de ces derniers (4,5 millions en 2015) et le coût de leur prise en charge par l’assurance maladie (16,7 Md€ en 2016) sont en forte hausse. Sans présenter une gravité comparable dans le cas général, les troubles et les pathologies de la vue sont encore plus répandus : 60 % des Français portent des lunettes ou des lentilles de contact. Les dépenses liées aux soins visuels peuvent être estimées à 9,6 Md€ en 2016, dont 6,2 Md€ pour l’optique.
 
@@ -3250,7 +3026,6 @@ Les nomenclatures et les tarifs des actes et des produits de santé à l’hôpi
 La Cour émet plusieurs recommandations visant à renforcer la prévention, à réduire les difficultés d’accès aux soins, à développer et à mieux structurer le mode de prise en charge ambulatoire, à favoriser la qualité et la sécurité des soins, à réduire les coûts excessifs et à améliorer la soutenabilité des dépenses de santé financées par l’assurance maladie, les assurances privées et directement par les ménages.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre IV
 
@@ -3267,7 +3042,6 @@ La Cour émet plusieurs recommandations visant à renforcer la prévention, à r
 # en France
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION ______________________
 
@@ -3289,7 +3063,6 @@ En 2015, la Cour avait étudié les systèmes d’assurance maladie en France et
 
 <!-- p. 140 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Europe. Tel est l‘objet de l’enquête qu’elle a menée85, qui retrace les réponses apportées par les autres pays européens aux tensions croissantes, mais inégales, auxquelles sont soumis leurs systèmes de santé depuis dix ans (I) et les réformes structurelles auxquelles ils ont procédé (II).
 
@@ -3304,7 +3077,6 @@ L’ensemble des pays européens a mis en œuvre des mesures, d’intensité var
 [^85]: 85 Les travaux se sont déroulés entre novembre 2017 et mars 2018 et se sont appuyés sur les sources documentaires internationales (notamment l’exploitation des bases de données harmonisées sur les dépenses de santé de l’Organisation mondiale de la santé, de l’Organisation de coopération et de développement économiques et d’Eurostat), françaises, allemandes, anglaises, italiennes, espagnoles, néerlandaises, suédoises, portugaises et irlandaises disponibles, ainsi que sur des séries d’entretiens réalisés avec le soutien de l’ambassade de France auprès des principaux acteurs du secteur dans les capitales concernées (sauf La Haye) complétées, en Italie et en Espagne, au niveau régional (Latium et Toscane, Castille et León et Pays basque).
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3326,7 +3098,6 @@ L’Espagne et l’Italie ont suivi la même voie, la première en portant en 20
 
 <!-- p. 142 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans ces quatre pays, de larges dispositifs d’exonération ou d’atténuation de la portée des mesures adoptées ont toutefois permis de limiter l’impact de ces mesures sur les populations les plus fragiles87.
 
@@ -3343,7 +3114,6 @@ Presque achevée en Allemagne, en Italie et en Espagne, la tendance à concentre
 [^87]: 87 Ils bénéficient par exemple à plus de 30 % des Irlandais (les détenteurs de la « carte médicale ») et à plus de 50 % des Portugais. 88 De 1 800 SEK à 2 200 SEK pour les prescriptions. 89 Fluidifiant utilisé pour traiter les affections respiratoires. 90 Assistance psychologique, soins à domicile au-delà de 10 heures hebdomadaires.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3367,7 +3137,6 @@ Les autres pays ont pris des mesures moins sévères. Au Royaume-Uni, des gels, 
 
 <!-- p. 144 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 d) La baisse de l’investissement
 
@@ -3382,7 +3151,6 @@ En Italie et au Portugal, des dispositifs de plafonnement global de la dépense 
 [^94]: 94 Accords de limitation avec les spécialistes, puis avec l’ensemble des fournisseurs de soins primaires, pour limiter la hausse des dépenses à 2,5 % par an. 95 En Italie, les laboratoires remboursent la totalité du dépassement sur les dépenses de ville et la moitié sur celles qui concernent l’hôpital, les régions assurant dans ce cas le complément. Le dispositif portugais a évolué vers une taxe sur les laboratoires dont peuvent s’exonérer ceux d’entre eux qui modèrent les dépenses et contribuent à des fonds financiers en faveur de l’hôpital ou de la ville. 96 À travers la fixation par la loi d’une clause de sauvegarde « L » visant à encadrer l’évolution du chiffre d’affaires des entreprises lié aux médicaments remboursés par l’assurance maladie et d’une contribution « W » pour le chiffre d’affaires propre aux médicaments traitant l’hépatite C. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VIII La fixation du prix des médicaments : des résultats significatifs, des enjeux toujours majeurs d’efficience et de soutenabilité, un cadre d’action à fortement rééquilibrer, p. 335-395, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3402,7 +3170,6 @@ En vue de maîtriser le coût croissant de l’innovation pharma-ceutique, les p
 
 <!-- p. 146 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La pratique généralisée de remises confidentielles sur les prix publics des médicaments crée néanmoins une asymétrie d’information au détriment des États lors de leurs négociations avec les entreprises pharmaceutiques, en restreignant les possibilités de comparaison des prix avec ceux obtenus par leurs homologues. Cette situation appelle la mise en place de mécanismes de négociation groupée entre tout ou partie des États de l’Union européenne, dont la France101.
 
@@ -3415,7 +3182,6 @@ Ce léger désengagement, en moyenne, du financement public des dépenses de san
 [^99]: 99 Un système de registres gérés par l’Agence italienne du médicament permet ainsi de suivre plus de 130 molécules. 100 Notamment en Italie, en Espagne et au Portugal pour les traitements de l’hépatite C. 101 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VIII La fixation du prix des médicaments : des résultats significatifs, des enjeux toujours majeurs d’efficience et de soutenabilité, un cadre d’action à fortement rééquilibrer, p. 335-395, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3449,7 +3215,6 @@ Source : base de données santé, OCDE.
 
 <!-- p. 148 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Mesurées en monnaie et parités de pouvoir d’achat constantes et abstraction faite des ruptures de données qui affectent quelques années, les dépenses publiques de santé par tête se sont accrues, pendant la période, pour l’Allemagne, la Suède, les Pays-Bas et plus modestement pour le Royaume-Uni et la France. Elles se sont en revanche repliées au Portugal, en Irlande, en Espagne et en Italie.
 
@@ -3488,7 +3253,6 @@ Ces mouvements ont pour conséquence une divergence dans l’évolution des dép
 [^103]: 103 +2,9 points de dépenses de santé en Italie et au Portugal, +2 points aux Pays-Bas et +1,5 point en Espagne entre 2006 et 2015 ; +2 points en Irlande entre 2006 et 2012 selon la base de données de l’OMS.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3504,7 +3268,6 @@ Même s’il est encore trop tôt pour en apprécier les conséquences sur la sa
 
 <!-- p. 150 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Des conséquences encore incertaines de la crise économique sur la santé publique
 
@@ -3517,7 +3280,6 @@ D’une part, la plupart des conséquences potentielles des difficultés économ
 [^107]: 107 Notamment : Economic crisis, health systems and health in Europe, impact and implications for policy, Sarah Thomson, Josep Figueras, Tamas Evetovits, Matthew Jowett, Philippa Mladovsky, Anna Maresso, Jonathan Cylus, Marina, Karanikolos, Hans Kluge, European observatory on health systems and policies, 2015 et OECD Health Working paper n° 76, Health, austerity and economic crisis: assessing the short-term impact in OECD countries, septembre 2014. 108 Une étude de l’Observatoire national du suicide, Suicide, état des lieux des connaissances et perspectives de recherche, premier rapport, Paris, 2014 met notamment en évidence une augmentation des suicides chez les hommes d’âge actif. 109 Ces études mettent là aussi en évidence une diminution des décès dus à l’alcool (OCDE et European observatory on health systems and policies, op. cit.).
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3537,7 +3299,6 @@ Au Portugal, le nombre d’examens médicaux a diminué d’un quart entre 2010 
 
 <!-- p. 152 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Même si elle n’atteint pas les chiffres précédents, la situation s’est également aggravée à certains égards en Espagne. Le nombre de patients en liste d’attente pour la chirurgie s’y est ainsi accru de 57 % entre 2006 et 2016116 ; la durée moyenne d’attente a augmenté en chirurgie (83 jours en 2016117), mais s’est réduite pour les rendez-vous (51 jours à cette date118). En Suède, les listes d’attente sont l’une des raisons du développement des assurances privées, qui permettent un accès plus rapide aux soins.
 
@@ -3548,7 +3309,6 @@ Dans certains pays, les dix dernières années ont vu s’aggraver les disparit�
 [^112]: 112 En 2016, la durée moyenne d’attente pour une consultation spécialisée était de 121 jours. Pour la chirurgie, elle s’élevait à 94 jours. 113 Un programme de consultations à délai réduit ; une mise en réseau de tous les hôpitaux du pays pour certains soins. 114 Selon les statistiques du National Treatment Purchase Fund. 115 D’après une étude du King’s Fund : What is happening to the waiting times in the NHS?, novembre 2017. 116 +24 % pour les rendez-vous. 117 Contre 70 jours en 2006. 118 29 jours en 2006. 119 Un ensemble de 166 indicateurs portant sur l’activité, les résultats et la composante hospitalière du système de santé, faisant notamment état de mesures de la mortalité à 30 jours et à un an à la suite de certaines interventions médicales.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3568,7 +3328,6 @@ Moins affectée par la crise que d’autres pays européens, notamment ceux qui 
 
 <!-- p. 154 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 2018 a relevé le forfait hospitalier, reportant ainsi 200 M€ de dépenses sur les assurances complémentaires privées ou directement sur la minorité de patients qui n’en ont pas souscrit.
 
@@ -3581,7 +3340,6 @@ Malgré cette conjonction d’évolutions conduisant à dégrader la couverture 
 [^121]: 121 En Allemagne, le système des tarifs de médecine de ville plus élevés appliqués aux patients couverts par des assurances privées (soit 10 % de la population) a une portée différente car les patients concernés sont exclusivement couverts par ces opérateurs. 122 Cour des comptes, Rapport public thématique, L’avenir de l’assurance maladie : assurer l’efficience des dépenses, responsabiliser les acteurs, novembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3597,7 +3355,6 @@ Cette moyenne recouvre néanmoins des situations individuelles hétérogènes en
 
 <!-- p. 156 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Un système de santé soumis à des tensions plus faibles que dans d’autres pays
 
@@ -3605,24 +3362,21 @@ Malgré les multiples faiblesses d’organisation du système de santé françai
 
 Les Français, d’après les enquêtes d’opinion coordonnées par Eurostat, expriment d’ailleurs sur l’accessibilité des soins un jugement à mi-chemin des pays les plus pessimistes (Italie, Portugal, Irlande, Suède) et de ceux qui jugent leur situation la plus enviable (Allemagne, Espagne, Pays-Bas, Royaume-Uni). Contrairement à la situation qui a prévalu, dans l’ensemble, en Europe, la situation des moins favorisés, à l’aune de ces sondages, ne s’est pas dégradée aussi vite pendant les années les plus difficiles de la crise. Elle a même rattrapé son écart avec les assurés les plus aisés dans les années récentes.
 
-###### Tableau n° 47 : besoins déclarés d’examen ou de traitement médical non satisfaits, pour la seule raison de leur coût, en fonction des niveaux de revenus (16 ans et plus, 2008-2016)
-
 <!-- tableau id=p156-t492 pages=156 -->
-Tableau n° 47 : besoins déclarés d’examen ou de traitement médical non satisfaits, pour la seule raison de leur coût, en fonction des niveaux de revenus (16 ans et plus, 2008-2016)
+- **Titre** : Tableau n° 47 : besoins déclarés d’examen ou de traitement médical non satisfaits, pour la seule raison de leur coût, en fonction des niveaux de revenus (16 ans et plus, 2008-2016)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20 % de la population ayant les revenus les plus élevés | 0,1 | 0,3 | 0,3 | 0,4 | 0,2 | 0,4 | 0,5 | 0,1 | 0,2 |
 | 20 % de la population ayant les revenus les plus faibles | 4,1 | 4,2 | 4,8 | 5,2 | 4,9 | 5,0 | 6,3 | 2,3 | 3,0 |
 | › Écart | 4,0 | 3,9 | 4,5 | 4,8 | 4,7 | 4,6 | 5,8 | 2,2 | 2,8 |
-<!-- /tableau -->
 
-Source : Eurostat.
+- **Source** : Eurostat.
+<!-- /tableau -->
 
 [^126]: 126 La FBCF de l’ensemble des acteurs du système de santé est passée de 12,8 Md€ en 2008 (soit 0,64 % du PIB) à 13,2 Md€ en 2015 (soit 0,60 % du PIB), en passant par un point haut en 2011 (14,1 Md€, soit 0,68 % du PIB). Cette diminution reflète l’achèvement du plan d’investissement « Hôpital 2012 »). 127 Cour des comptes, Rapport public thématique, L’avenir de l’assurance maladie : assurer l’efficience des dépenses, responsabiliser les acteurs, novembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3642,7 +3396,6 @@ L’absence de revalorisation, entre 2011 et 2017, des tarifs des consultations 
 
 <!-- p. 158 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 En Allemagne, après des gels en 2011 et 2012, les rémunérations des médecins sont reparties à la hausse131. Le contexte dans lequel cette évolution prend place est cependant très différent : celui d’excédents quasi permanents de l’assurance maladie depuis 2004.
 
@@ -3657,7 +3410,6 @@ Ces succès relatifs et récents sont de plus à nuancer134. D’une part, la lo
 [^131]: 131 +1,0 % en 2013, +1,3 % en 2014, +1,4 % en 2015, +1,6 % en 2016, +0,9 % en 2017, +1,2 % en 2018 (Union fédérale des caisses d’assurance maladie, KBV). 132 Dans le cadre notamment d’un « plan ONDAM » développant de façon pluriannuelle de nombreuses mesures d’économie. 133 Taux de croissance effectif de l’objectif national des dépenses d’assurance maladie (ONDAM). 134 Voir le chapitre II du présent rapport : l’objectif national de dépenses d’assurance maladie : une construction et une exécution fragiles, p. 65.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3679,7 +3431,6 @@ Des incitations financières, voire des obligations comme en Espagne, ont aussi 
 
 <!-- p. 160 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Le financement des hôpitaux a également été réformé en profondeur. La tarification à l’acte existe dans la plupart des systèmes, généralement associée à des subventions globales destinées à prendre en charge certains types de dépenses sur une base forfaitaire. Tel est le cas en Italie, où ce mode de financement rémunère les missions d’enseignement, de banques d’organes ou de greffes assurées par les hôpitaux. Il en va de même au Portugal, où les hôpitaux sont rémunérés, dans le cadre de budgets globaux annuels, pour moitié environ par groupe homogène de malades et pour le solde par des forfaits globaux ou associés à des soins. Dans ce dernier pays, le paiement à l’acte des dialyses rénales a ainsi été remplacé par une rémunération par patient couvrant non seulement le traitement lui-même, mais aussi les analyses biologiques, l’imagerie et les traitements médicamenteux pour des co-morbidités (anémie, défaut de minéralisation, maladies cardiovasculaires).
 
@@ -3690,7 +3441,6 @@ Certains pays, comme le Portugal ou la Suède, ont ajouté un étage de rémuné
 La réorganisation des hôpitaux a constitué le deuxième grand volet des réformes structurelles mises en place dans les pays européens. Afin d’améliorer l’efficience des dépenses de santé, la plupart des pays ont procédé à des baisses de capacités hospitalières et à un report d’une partie de l’activité vers le secteur ambulatoire en ville, dans une logique de « virage ambulatoire ».
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3730,7 +3480,6 @@ Là où des réductions de capacités hospitalières ont été décidées, elles
 
 <!-- p. 162 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Sans aller jusqu’à la disparition des établissements hospitaliers en tant que personnes morales, ces nouveaux modes d’organisation, qui se rapprochent d’une filialisation, ont permis une rationalisation de l’offre de soins hospitalière de nature à améliorer le rapport entre le coût et la qualité des soins ainsi que la pertinence des investissements. Les autorités italiennes ont engagé une politique comparable en reconfigurant leur système hospitalier selon trois niveaux d’établissements et en introduisant des seuils d’activité minimum pour certains services (maternité, chirurgie).
 
@@ -3743,7 +3492,6 @@ Les Pays-Bas ont poussé le plus loin la logique de mise en concurrence, dans le
 [^136]: 136 Réseaux supervisés par le NHS et composés notamment de médecins.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3765,7 +3513,6 @@ De tels dispositifs ont été mis en place dans les années 2000 en Suède, au d
 
 <!-- p. 164 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Le recours aux technologies dématérialisées a également permis dans certains pays le développement d’un dossier médical électronique. Utilisé notamment en Suède ou en Italie en 2018, il rassemble la documentation relative à l’histoire clinique des patients. Il est donc un outil essentiel pour la rationalisation des parcours de santé et l’amélioration de la pertinence des soins.
 
@@ -3780,7 +3527,6 @@ Dans la plupart des pays européens, les mécanismes de pilotage des dépenses d
 Dans les pays dotés d’un système national de santé financé par l’impôt et directement géré par l’État, des mécanismes ont été définis et progressivement affinés pour que l’allocation des fonds publics au niveau territorial prenne en compte, au moins pour partie, les besoins effectifs de la population et non pas seulement l’offre de soins existante.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3794,7 +3540,6 @@ En Allemagne et aux Pays-Bas, où un ensemble de caisses d’assurance maladie e
 
 <!-- p. 166 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Des tensions entre l’autonomie des acteurs locaux et le contrôle des autorités centrales
 
@@ -3815,7 +3560,6 @@ Ainsi, en Italie, où les services régionaux de santé avaient fini par accumul
 [^139]: 139 Transfert de l’administration des systèmes de santé locaux terminé en 2001. 140 2001 également, comme vu dans les développements précédents. 141 En 1999.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3831,7 +3575,6 @@ Cette surveillance renforcée s’exerce aussi, depuis quelques années, sur les
 
 <!-- p. 168 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### C - Une organisation des soins en France peu réformée au regard des exemples étrangers
 
@@ -3848,7 +3591,6 @@ Ces mesures de régulation ne vont pas nécessairement de pair avec une faible r
 [^144]: 144 Voir le chapitre VI du présent rapport : la lutte contre les maladies cardio-neurovasculaires : une priorité à donner à la prévention et à la qualité des soins, p. 203.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3866,7 +3608,6 @@ Concernant les dépenses de médicament, le taux d’usage des génériques rest
 
 <!-- p. 170 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 <!-- tableau id=p170-t154 pages=170 -->
 |  |
@@ -3916,7 +3657,6 @@ Cette situation peut être directement rapprochée de la moins grande efficacit�
 [^145]: 145 Certains pays et années ne sont pas disponibles dans la base de données de l’OCDE. En outre, les unités de mesure ne sont pas les mêmes pour tous les pays : pour évaluer la consommation de médicaments, la France et l’Espagne se réfèrent au nombre de boites, d’autres pays à la dose quotidienne. 146 Le logiciel PRODIGY (Prescribing with Decision Support in General Practice Study) fait apparaître les substituts génériques sur l’application du médecin dès qu’il prescrit un non-générique.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3934,7 +3674,6 @@ La loi de modernisation de notre système de santé du 26 janvier 2016 a certes 
 
 <!-- p. 172 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Ainsi, si tous les établissements publics de santé ont dû adhérer à un groupement hospitalier de territoire, les 135 GHT existants mutualisent à titre obligatoire une partie seulement des fonctions et activités des établissements. S’agissant des fonctions support, il en va ainsi des systèmes d’information, des achats et de la facturation à l’assurance maladie, mais pas du personnel, ni de l’immobilier. Au titre des activités de soins, seules les pharmacies et les activités d’imagerie et de biologie entrent dans le champ des missions obligatoires des groupements. Les pouvoirs du directeur de l'établissement support du groupement sont quant à eux circonscrits aux seuls domaines gérés par ce dernier.
 
@@ -3947,7 +3686,6 @@ Après l’échec du dossier médical personnel151, la généralisation du dossi
 [^150]: 150 À ce jour, le SNDS intègre le système national d’information inter régimes de l’assurance maladie (SNIIRAM), tenu par la CNAM ; le programme de médicalisation des systèmes d'Information (PMSI) des établissements de santé, tenu par l’ATIH ; la base médicale sur les causes de décès (BCMD), tenue par l’INSERM. Deux autres bases, en cours de constitution, doivent être intégrées au SNDS : les données des maisons départementales des personnes handicapées et un échantillon des données de remboursement par bénéficiaire transmis par les organismes complémentaires. 151 Cour des comptes, Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, Le coût du dossier médical personnel depuis sa mise en place, février 2013, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 DIX ANS D’ÉVOLUTION DES SYSTÈMES DE SOINS ET DE PRISE EN CHARGE DES DÉPENSES DE SANTÉ EN EUROPE : DE PROFONDS CHANGEMENTS, DES ENSEIGNEMENTS POUR DES RÉFORMES DU SYSTÈME DE SOINS EN FRANCE
 
@@ -3969,14 +3707,12 @@ Ces résultats ont cependant été atteints au prix de déficits publics qui se 
 
 <!-- p. 174 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Surtout, ces résultats se sont accompagnés d’une certaine inertie quant aux évolutions structurelles du système de soins, malgré quelques progrès, en matière de collecte de données médico-économiques ou d’introduction de critères de santé publique dans la rémunération des praticiens par exemple. La trajectoire suivie par la France apparaît ainsi difficilement soutenable et sa capacité à préserver dans la durée son système de prise en charge de la santé s’en trouve fragilisée.
 
 Devant ces risques, il convient par conséquent, à l’instar de ce qu’ont fait de nombreux pays européens, de regagner par des réformes structurelles des marges de manœuvre dans la gestion et l’adaptation du système de santé. Les réserves d’efficience considérables qu’il recèle, que la Cour met régulièrement en évidence, rendent à la fois nécessaire et possible la mise en œuvre d’une stratégie organisant des efforts accentués et de long terme dans ce domaine. Dans le cadre des trois chapitres suivants, la Cour formule plusieurs recommandations en ce sens.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre V
 
@@ -3987,7 +3723,6 @@ Devant ces risques, il convient par conséquent, à l’instar de ce qu’ont fa
 # engager, en ville comme à l’hôpital
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION ______________________
 
@@ -4003,7 +3738,6 @@ Dans le cadre de la stratégie nationale de santé 2018-2022, les pouvoirs publi
 
 <!-- p. 178 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans le prolongement de ses précédents travaux, la Cour a examiné le développement des prises en charge ambulatoires à l’hôpital, ses incidences sur les capacités hospitalières et les dépenses d’assurance maladie, ainsi que les conditions à réunir pour faire du virage ambulatoire un outil de transformation de l’offre de soins en ville comme à l’hôpital.
 
@@ -4022,7 +3756,6 @@ Classés dans une section spécifiquement consacrée aux structures de soins alt
 - une hospitalisation sans hébergement : un séjour hospitalier est considéré comme ambulatoire quand il ne comprend pas d’hébergement et que les prises en charge qu’il nécessite ne dépassent pas douze heures ;
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4044,7 +3777,6 @@ Prenant appui sur les progrès techniques favorisant une récupération rapide a
 
 <!-- p. 180 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Une priorité donnée au développement de la chirurgie ambulatoire
 
@@ -4059,7 +3791,6 @@ De plus, les seuils (« bornes basses ») de durée de séjour en hospitalisatio
 [^156]: 156 Les GHS (groupes homogènes de séjours) sont les pendants tarifaires des GHM (groupes homogènes de malades), qui correspondent aux malades hospitalisés dont les séjours présentent une similitude médicale et un coût voisin. Compte tenu de l’existence de plusieurs niveaux de sévérité des prises en charge (allant de 1 à 4), chaque GHM a pour pendant plusieurs GHS. 157 Instruction n° DGOS/R3/2015/296 du 28 septembre 2015 relative aux objectifs et orientations stratégiques du programme national de développement de la chirurgie ambulatoire pour la période 2015-2020, annexe 8.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4083,7 +3814,6 @@ La médecine ambulatoire à l’hôpital ne se distingue pas toujours avec nette
 
 <!-- p. 182 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La loi de financement de la sécurité sociale pour 2017 a créé une prestation intermédiaire entre les actes et consultations externes et les hospitalisations de jour. Cette prestation, qui prend la forme d’un forfait, a pour objet de mieux rémunérer la prise en charge externe de certaines pathologies160 dans le cadre de consultations pluridisciplinaires et/ou pluri-professionnelles nécessitant l’intervention coordonnée d’au moins un professionnel médical et de deux autres professionnels médicaux, paramédicaux ou socio-éducatifs et donnant lieu à la rédaction d’une synthèse médicale. Bien qu’elle ait pour objet de prévenir la facturation injustifiée de séjours par les établissements de santé, le texte réglementaire visant à préciser les règles de codage à appliquer par ces derniers, maintes fois annoncé, n’a pas encore été publié, faute de consensus entre le ministère chargé de la santé et les fédérations hospitalières.
 
@@ -4098,7 +3828,6 @@ De manière cohérente avec la mobilisation inégale des outils à même de favo
 [^160]: 160 Dont la liste est fixée par l’annexe 18 d’un arrêté du 27 février 2017. 161 Tels que mesurés par les tarifs issus des coûts (TIC) calculés chaque année par l’ATIH.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4118,7 +3847,6 @@ Le taux de chirurgie ambulatoire des établissements privés à but lucratif, qu
 
 <!-- p. 184 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### taux de chirurgie ambulatoire selon le type d’établissement (2012-2016)
 
@@ -4160,7 +3888,6 @@ Le développement de la chirurgie ambulatoire apparaît notamment conditionné p
 [^164]: 164 Les prises en charges les plus complexes, notamment aux âges extrêmes de la vie, sont assurées par les établissements publics. 165 Selon les données de la CNAM, 895 poses de hanches ont été effectuées en ambulatoire en 2016. Les établissements qui en ont effectué le plus sont la clinique de Domont (76), la clinique des Diaconesses (60), la clinique Claude Bernard et le centre hospitalier d’Albi (46).
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4211,7 +3938,6 @@ Les hospitalisations de jour représentent une fraction encore plus réduite et 
 
 <!-- p. 186 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### C - Un impact financier globalement incertain
 
@@ -4230,7 +3956,6 @@ Les économies anticipées à ce titre sont de trois ordres : des économies sur
 [^167]: 167 Cour des comptes, Rapport annuel sur l’application des lois de financement de la sécurité sociale, septembre 2013, chapitre VIII La chirurgie ambulatoire, p. 229-252, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4263,7 +3988,6 @@ Comme la Cour l’a souligné, la réalisation d’actes chirurgicaux reste disp
 
 <!-- p. 188 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Les raisons du retard d’adaptation d’un nombre significatif d’établissements de santé sont multiples. Elles peuvent notamment provenir de freins organisationnels ou structurels : absence d’unités consacrées aux prises en charge ambulatoires ; difficultés de programmation de l’activité liées à l’accueil des patients issus des urgences ; architectures hospitalières inadaptées ; manque de places disponibles dans les structures d’aval (SSR, structures médico-sociales), qui freinent la réduction de la durée moyenne de séjour.
 
@@ -4334,7 +4058,6 @@ En définitive, à défaut d’une réorganisation en profondeur de l’offre de
 [^169]: 169 Voir le chapitre II du présent rapport : l’objectif national de dépenses d’assurance maladie : une construction et une exécution fragiles, p. 65.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4410,7 +4133,6 @@ Source : DREES, Les dépenses de santé en 2016.
 
 <!-- p. 190 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Cette évolution ne saurait, à elle seule, être imputée aux actions destinées à favoriser le virage ambulatoire. De fait, l’allongement de l’espérance de vie et la prévalence croissante des pathologies chroniques entraînent une sollicitation plus forte des soins de premier recours, généralement de ville. Ainsi, il peut être constaté que, pour quatre pathologies majeures (diabète, maladies inflammatoires, maladies neurologiques et cancers actifs) qui concernent des effectifs croissants de patients, la dépense hospitalière moyenne par patient se réduit, tandis que celle de ville augmente171. S’agissant des pathologies cardio-neurovasculaires, les dépenses de ville hors médicaments progressent beaucoup plus rapidement que les dépenses hospitalières172.
 
@@ -4419,7 +4141,6 @@ Ces tendances lourdes du système de santé s’accompagnent par ailleurs de mé
 171 Travaux de « cartographie médicalisée » conduits par la CNAM permettant de retracer l’ensemble des dépenses « ville/hôpital » afférentes à des pathologies chroniques. 172 Voir le chapitre VI du présent rapport : la lutte contre les maladies cardio-neurovasculaires : une priorité à donner à la prévention et à la qualité des soins; p. 203. 173 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre V La médecine libérale de spécialité : contenir la dynamique des dépenses, améliorer l’accès aux soins, p. 213-256, La Documentation française, disponible sur www.ccomptes.fr. 174 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, chapitre IX Les dépenses de soins infirmiers et de masso-kinésithérapie en exercice libéral : une progression non maîtrisée, des mesures de régulation à prendre sans délai, p. 301-344, La Documentation française, disponible sur www.ccomptes.fr. 175 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2016, chapitre VII La maîtrise des prescriptions à l’hôpital : mieux responsabiliser le corps médical, p. 289-326, La Documentation française, disponible sur www.ccomptes.fr. 176 Selon la CNAM, les prescriptions hospitalières exécutées en ville de médicaments (hors rétrocessions hospitalière), de dispositifs médicaux, de transport, d’actes d’auxiliaires médicaux et d’actes d’analyses biologiques ont représenté 24 % des prescriptions exécutées en ville en 2016 pour les assurés du régime général, contre 17 % en 2004 (Points de repère, février 2018, n° 49).
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4435,7 +4156,6 @@ En définitive, certains aspects du virage ambulatoire favorisent la hausse des 
 
 <!-- p. 192 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## II - Une nécessaire réorganisation des activités médicales, en ville comme à l’hôpital
 
@@ -4454,7 +4174,6 @@ Contrairement à la chirurgie, il n’existe pas à ce jour de modèle lisible d
 Tout d’abord, la nomenclature du PMSI devrait être révisée afin de retracer spécifiquement les séjours propres à l’activité de médecine ambulatoire.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4470,7 +4189,6 @@ Enfin, les règles qui assurent la partition de l’activité hospitalière entr
 
 <!-- p. 194 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Poursuivre la réduction du surfinancement tarifaire de la chirurgie ambulatoire
 
@@ -4515,7 +4233,6 @@ non lucratifs
 Note de lecture : ce graphique présente l’écart entre le tarif fixé pour le GHS (en ambulatoire et en hospitalisation conventionnelle selon les quatre niveaux de sévérité) et le coût de la prise en charge constaté dans l’étude nationale des coûts (ENC) menée par l’ATIH. Il illustre que les tarifs des prises en charge ambulatoires (J) sont nettement supérieurs aux coûts, contrairement aux tarifs d’hospitalisation conventionnelle de faible sévérité (niveau 1), en moyenne nettement inférieurs aux coûts constatés. Cet écart incite les établissements à prendre en charge en ambulatoire plutôt qu’en conventionnel les patients présentant un faible degré de sévérité. Source : données ATIH, traitements Cour des comptes.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4535,7 +4252,6 @@ En dehors de mesures visant à réduire ces obstacles184, le développement des 
 
 <!-- p. 196 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Développer les alternatives à l’hospitalisation en établissement
 
@@ -4546,7 +4262,6 @@ En second lieu, l’hospitalisation à domicile (HAD) constitue une alternative 
 [^185]: 185 21,2 millions de passages en 2016, contre 7 millions par an au début des années 1990. Entre 2012 et 2016, soit quatre années, le nombre de passages aux urgences a augmenté de près de 15 %. 186 Dans son rapport précité sur l’avenir de l’Assurance maladie (novembre 2017), la Cour relevait qu’« en ambulatoire, l’insuffisante disponibilité des médecins, en particulier tôt le matin ou en soirée, ou pour des rendez-vous non programmés et les délais d’obtention y afférents, ainsi que la réduction des gardes et des déplacements à domicile, expliquent le report vers l’hôpital ». 187 Les dernières données à disposition de la Cour font état de 414 maisons médicales de garde en 2014. 188 Circulaire du 4 décembre 2013 relative au « positionnement et au développement de l’hospitalisation à domicile ». 189 Cour des comptes, Communication à la commission des affaires sociales et à la MECSS de l’Assemblée nationale, L’hospitalisation à domicile : évolutions récentes, décembre 2015, disponible sur www.ccomptes.fr.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4568,7 +4283,6 @@ Une étude conduite en 2013 sur la pratique de la chirurgie ambulatoire en régi
 
 <!-- p. 198 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 S’ils datent de 2013, ces constats illustrent l’enjeu d’une
 
@@ -4583,7 +4297,6 @@ Or il existe à ce jour une pluralité d’outils de coordination, instaurés pa
 [^191]: 191 Voir C- 2- infra.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4599,7 +4312,6 @@ Ce mode d’organisation reste toutefois minoritaire, qu’il s’agisse des cen
 
 <!-- p. 200 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 3 - Mieux soutenir les innovations qui décloisonnent la ville et l’hôpital
 
@@ -4610,7 +4322,6 @@ L’article 51 de la loi de financement de la sécurité sociale pour 2018, qui 
 [^195]: 195 Qui se substitue au règlement arbitral de 2015, qui avait conduit à une dépense de 18,1 M€ en 2016 pour l’assurance maladie, soit une rémunération moyenne de 41 660 € par structure bénéficiaire. 196 988 maisons de santé pluri-professionnelles sont recensées, dont 538 adhèrent à l'accord conventionnel interprofessionnel (ACI) du 20 avril 2017 et perçoivent à ce titre une rémunération spécifique de l’assurance maladie (35,6 M€ au titre de 2017, soit 66 000 € en moyenne par structure). Un peu moins de 9 400 professionnels de santé y exercent pour tout ou partie de leur activité (dont plus de 2 600 médecins généralistes). 197 Cour des comptes, Rapport public thématique, L’avenir de l’assurance maladie : assurer l’efficience des dépenses, responsabiliser les acteurs, novembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4628,7 +4339,6 @@ Généraliser les prises en charge ambulatoires à l’hôpital et favoriser le 
 
 <!-- p. 202 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Mieux reconnaître le mode ambulatoire dans la formation initiale des médecins et des infirmiers
 
@@ -4641,7 +4351,6 @@ Cependant, l’effort doit être poursuivi en faisant découvrir les différents
 [^199]: 199 Établies par la DGOS et la direction générale de l'enseignement supérieur et de l'insertion professionnelle (DGESIP). 200 Arrêté du 8 avril 2013 relatif au régime des études en vue du premier et du deuxième cycle des études médicales. 201 Décret n° 2016-1597 du 25 novembre 2016 relatif à l'organisation du troisième cycle des études de médecine et arrêtés des 12 et 21 avril 2017. 202 Rapport IGAS-IGAENR, « L’organisation des stages des étudiants de 2ème cycle de médecine dans les établissements de santé », 2016 : « la volonté politique de développer les soins ambulatoires n’a aucun effet sur l’organisation des stages, les épreuves classantes nationales restant le moteur essentiel de l’organisation du deuxième cycle ». 203 Les ministères des solidarités et de la santé, de l’enseignement supérieur, de la recherche et de l’innovation ont confié en 2017 à des personnalités qualifiées une mission sur l’évolution du deuxième cycle.
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4657,7 +4366,6 @@ Par ailleurs, en application de la loi de modernisation du système de santé du
 
 <!-- p. 204 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Élargir les compétences reconnues des auxiliaires médicaux
 
@@ -4672,7 +4380,6 @@ Cette évolution, qui excède le strict cadre du virage ambulatoire puisqu’il 
 [^209]: 209 En application de l’article 55 de la loi de financement de la sécurité sociale pour 2018, un arrêté ministériel du 30 avril 2018 a fixé neuf priorités nationales à ces coopérations, parmi lesquelles la prévention et le suivi des pathologies cardio-neurovasculaires et du diabète, ainsi que des pathologies ophtalmologiques, Pour les projets de protocole relevant de ces priorités, les avis de la HAS et du collège des financeurs doivent être rendus dans un délai maximal de six mois.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4692,7 +4399,6 @@ D’autres pays, comme la France, l’Allemagne ou la Belgique accordent en reva
 
 <!-- p. 206 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### développement comparé des pratiques avancées des auxiliaires médicaux
 
@@ -4705,7 +4411,6 @@ Pour exercer en pratiques avancées en application des dispositions de la loi de
 [^212]: 212 Le master sciences cliniques infirmières, proposé par Aix-Marseille Université (AMU) en partenariat avec l’EHESP est la seule formation habilitée en France. Deux autres masters existent mais ne sont pas autorisés à utiliser le terme d’IPA ; plusieurs universités projettent la création d’un master particulier.
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LE VIRAGE AMBULATOIRE DU SYSTÈME DE SANTÉ : DE NOUVELLES TRANSFORMATIONS À ENGAGER, EN VILLE COMME À L’HÔPITAL
 
@@ -4727,7 +4432,6 @@ Par ailleurs, les restructurations hospitalières suscitées par le transfert d�
 
 <!-- p. 208 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La progression rapide des dépenses de soins de ville observée, hors médicament, depuis plusieurs années, ne semble quant à elle pas imputable à titre principal à un transfert de prises en charge de l’hôpital vers la ville, mais résulter avant tout des incidences du vieillissement de la population et de l’extension des pathologies chroniques, dans le contexte de mécanismes insuffisants de régulation des dépenses médicales et paramédicales en ville.
 
@@ -4746,7 +4450,6 @@ La Cour formule ainsi les recommandations suivantes :
 Dans les deux chapitres suivants, la Cour souligne la nécessité de mieux structurer le mode ambulatoire de prise en charge en ville des maladies cardio-neurovasculaires, ainsi que des troubles et des pathologies de la vue.
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre VI
 
@@ -4757,7 +4460,6 @@ Dans les deux chapitres suivants, la Cour souligne la nécessité de mieux struc
 # à la prévention et à la qualité des soins
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION ______________________
 
@@ -4771,7 +4473,6 @@ Sous l’effet d’une hausse préoccupante de leur prévalence, les maladies ca
 
 <!-- p. 212 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## I - Un coût élevé et croissant pour notre système de santé
 
@@ -4790,7 +4491,6 @@ En 2013, la mortalité par maladie cardiaque ischémique frappait 80 hommes (33 
 [^216]: 216 62 870 chez les hommes et 73 300 chez les femmes. Les cancers représentent la première cause de décès chez les hommes (84 000 décès) et la seconde chez les femmes (65 000 décès). 217 Insee, bilan démographique 2014 qui enregistre au total 555 000 décès pour 2014. 218 Aussi bien pour les hommes que pour les femmes. 219 OCDE, Health at a glance, 2017.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -4812,7 +4512,6 @@ Au cours des 15 dernières années, peuvent être observées une hausse de l’i
 
 <!-- p. 214 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 De fortes inégalités sur le plan territorial comme socio-économique, les deux se confondant dans les régions défavorisées, sont également observées. Ainsi, si la mortalité prématurée (avant 65 ans) par maladie cardiovasculaire était en moyenne de 25,7 pour 100 000 habitants au niveau national entre 2008 et 2010, une forte surmortalité affectait le Nord-Pas-de-Calais (+44,5 %), la Haute-Normandie (+19,9 %) et la Picardie (+17,2 %), ainsi que les départements et régions d’outre-mer (de +29,5 % à la Martinique à +82,1 % à la Réunion), tandis que la situation était plus favorable en Rhône-Alpes (-20,2 %), en Île-de-France (-16,7 %) et en Midi-Pyrénées (-13,9 %). La morbidité présentait une plus grande variabilité221. De manière générale, les populations défavorisées sont particulièrement exposées, en raison de prévalences accrues des facteurs de risque et d’inégalités d’accès à la prévention, au repérage précoce et aux soins, notamment en phase aiguë.
 
@@ -4827,7 +4526,6 @@ Si la surveillance et l’épidémiologie ont progressé, des lacunes persistent
 [^221]: 221 Bulletin épidémiologique hebdomadaire n° 26, septembre 2014.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -4849,14 +4547,11 @@ Entre 2012 et 2016, les dépenses d’assurance maladie liées à la prise en ch
 
 <!-- p. 216 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 En 2016, la dépense hospitalière représentait 50,1 % de la dépense totale d’assurance maladie liée à ces pathologies (soit +0,6 point par rapport à 2012), tandis que la part de la dépense de ville s’établissait à 43 %223.
 
-###### Tableau n° 48 : dépenses tous régimes d’assurance maladie liées aux maladies cardio-neurovasculaires (2012-2016, en M€)
-
 <!-- tableau id=p216-t263 pages=216 -->
-Tableau n° 48 : dépenses tous régimes d’assurance maladie liées aux maladies cardio-neurovasculaires (2012-2016, en M€)
+- **Titre** : Tableau n° 48 : dépenses tous régimes d’assurance maladie liées aux maladies cardio-neurovasculaires (2012-2016, en M€)
 
 |  | 2012 | 2016 | Variation 2012-2016 (€ courants) | Variation 2012-2016 (€ constants) | TCAM (€ constants) |
 | --- | --- | --- | --- | --- | --- |
@@ -4875,9 +4570,9 @@ Tableau n° 48 : dépenses tous régimes d’assurance maladie liées aux maladi
 | ONDAM Ville (en Md€) | 77,9 | 85,1 | \+9,2 % | \+7,7 % | \+1,9 % |
 | ONDAM Établissements de santé (en Md€) | 74,5 | 77,6 | \+4,2 % | \+2,7 % | \+0,7 % |
 | ONDAM Total (en Md€) | 170,1 | 185,2 | 8,9 % | \+7,3 % | \+1,8 % |
-<!-- /tableau -->
 
-Source : CNAM.
+- **Source** : CNAM.
+<!-- /tableau -->
 
 ##### 2 - Un poids croissant des dépenses hospitalières, une dynamique encore plus vive de plusieurs dépenses de ville
 
@@ -4888,7 +4583,6 @@ En 2016, une hospitalisation sur dix avait un motif cardio-neurovasculaire. De 2
 [^223]: 223 Les honoraires médicaux des praticiens spécialistes libéraux (562 M€ en 2016) sont intégralement imputés à l’enveloppe soins de ville de l’ONDAM. Une partie de ce montant se rapporte à des actes effectués dans des établissements privés lucratifs.
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -4910,7 +4604,6 @@ Les établissements de santé assurent les prises en charge dans le cadre de deu
 
 <!-- p. 218 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Schéma n° 1 : parcours recommandé de prise en charge des patients en situation d’urgence cardio ou neurovasculaire
 
@@ -4923,7 +4616,6 @@ En cas d’AVC, un patient doit bénéficier d’une prise en charge rapide226 d
 [^225]: 225 Geste médical, guidé par imagerie et moins invasif qu’un acte chirurgical. 226 À partir de l’apparition des symptômes, le délai maximal médicalement admis pour pratiquer une thrombolyse est de 4 heures 30 (recommandations de la HAS, mai 2009). 227 On distingue l’AVC ischémique, provoqué par une obstruction des artères qui apportent le sang au cerveau, qui représente environ 85 % des cas et l’AVC hémorragique, qui correspond à la rupture d'un vaisseau sanguin dans le cerveau.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -4943,7 +4635,6 @@ En 2017, la France comptait ainsi 139 UNV, pour l’essentiel situées dans des 
 
 <!-- p. 220 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Carte n° 1 : implantation des unités neurovasculaires (UNV)
 
@@ -4956,7 +4647,6 @@ Trois raisons principales sont à l’origine de ce constat : un manque de fluid
 [^231]: 231 En 2016, 2 687 séjours neurovasculaires ont ainsi été effectués hors de la filière. 232 Services hospitaliers classiques, puis soins de suite et de réadaptation ou EHPAD. 233 Notamment les patients âgés de moins de 60 ans, sans possibilité de retour à domicile en raison d’un fort niveau de dépendance physique ou cognitive, d’une inadaptation de leur domicile ou de leur isolement (bed blockers).
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -4980,7 +4670,6 @@ En 2016, 25 USIC238, non adossées à un centre de cardiologie interventionnelle
 
 <!-- p. 222 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Carte n° 2 : implantation des unités de soins intensifs de cardiologie (USIC)
 
@@ -4995,7 +4684,6 @@ En 2016, la France comptait 251 établissements autorisés pour au moins une des
 [^239]: 239 64 % de ces centres étaient publics, 32 % relevaient du secteur privé lucratif et 4 % du secteur privé non lucratif (DREES SAE 2016).
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5011,14 +4699,11 @@ Les centres de cardiologie interventionnelle sont en moyenne de petite taille, t
 
 <!-- p. 224 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 En matière d’angioplasties coronaires, l’activité moyenne d’un centre français est ainsi inférieure de 10 % à celle d’un centre allemand, de 25 % à celle d’un centre suédois et est deux fois moins élevée que celle d’un centre néerlandais ou danois.
 
-###### Tableau n° 49 : activité comparée en angioplasties coronaires dans 8 pays de l’Union européenne (2014)244
-
 <!-- tableau id=p224-t288 pages=224 -->
-Tableau n° 49 : activité comparée en angioplasties coronaires dans 8 pays de l’Union européenne (2014)244
+- **Titre** : Tableau n° 49 : activité comparée en angioplasties coronaires dans 8 pays de l’Union européenne (2014)244
 
 |  | Nombre d’angioplasties par million d’habitants | Nombre moyen d’actes par centre |
 | --- | --- | --- |
@@ -5030,16 +4715,14 @@ Tableau n° 49 : activité comparée en angioplasties coronaires dans 8 pays de 
 | France | 1 820 | 606,7 |
 | Italie | 2 353 | 547,2 |
 | Belgique | 2 244 | 534,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la société européenne de cardiologie.
+- **Source** : Cour des comptes d’après les données de la société européenne de cardiologie.
+<!-- /tableau -->
 
 En matière d’implantation de pacemakers, la population prévalente potentiellement desservie par centre est en moyenne inférieure de 20 % à celle d’un centre néerlandais ou espagnol, d’un tiers à celle d’un centre suédois et est deux fois moins élevée que celle d’un centre britannique.
 
-###### Tableau n° 50 : offre comparée en matière d’implants de pacemakers dans 9 pays de l’Union européenne (2014)
-
 <!-- tableau id=p224-t505 pages=224 -->
-Tableau n° 50 : offre comparée en matière d’implants de pacemakers dans 9 pays de l’Union européenne (2014)
+- **Titre** : Tableau n° 50 : offre comparée en matière d’implants de pacemakers dans 9 pays de l’Union européenne (2014)
 
 |  | Nombre de centres implantant des pacemakers | Population prévalente moyenne par centre |
 | --- | --- | --- |
@@ -5052,14 +4735,13 @@ Tableau n° 50 : offre comparée en matière d’implants de pacemakers dans 9 p
 | Italie | 432 | 6 384 |
 | Belgique | 98 | 5 982 |
 | Allemagne | 956 | 4 378 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la société européenne de cardiologie.
+- **Source** : Cour des comptes d’après les données de la société européenne de cardiologie.
+<!-- /tableau -->
 
 [^244]: 244 D’après les données de European Society of Cardiology: Cardiovascular Disease Statistics, 2017 (pour 2014) et des données de prévalence de European Heart Journal, 2016. Les données ne sont pas disponibles pour le Royaume-Uni.
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5079,12 +4761,9 @@ Par comparaison avec les autres pays européens, ils prenaient en charge, en moy
 
 <!-- p. 226 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
-
-###### Tableau n° 51 : offre comparée en chirurgie cardiaque dans huit pays de l’Union européenne (2014)246
 
 <!-- tableau id=p226-t203 pages=226 -->
-Tableau n° 51 : offre comparée en chirurgie cardiaque dans huit pays de l’Union européenne (2014)246
+- **Titre** : Tableau n° 51 : offre comparée en chirurgie cardiaque dans huit pays de l’Union européenne (2014)246
 
 |  | Nombre de centres de chirurgie cardiaque (2014) | Prévalence des maladies cardiovasculaires dans la population générale (2015) | Population prévalente moyenne par centre |
 | --- | --- | --- | --- |
@@ -5096,9 +4775,9 @@ Tableau n° 51 : offre comparée en chirurgie cardiaque dans huit pays de l’Un
 | Espagne | 55 | 5,2 % | 43 817 |
 | Italie | 93 | 4,5 % | 29 624 |
 | Belgique | 30 | 5,2 % | 19 567 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la société européenne de cardiologie.
+- **Source** : Cour des comptes d’après les données de la société européenne de cardiologie.
+<!-- /tableau -->
 
 #### B - Des outils juridiques à mobiliser pour améliorer la qualité et la sécurité des soins médico-chirurgicaux
 
@@ -5109,7 +4788,6 @@ Au regard de ces risques, la littérature scientifique247 décrit, de façon con
 [^246]: 246 Données de European Society of Cardiology: Cardiovascular Disease Statistics, 2017 (pour 2014) et données de prévalence issues de European Heart Journal, 2016. Les données ne sont pas disponibles pour le Royaume-Uni. 247 Continued expansion of the Heart Team concept, Passeri JJ1, Melnitchouk S, Palacios IF, Sundt TM, Future Cardiol. 2015 March 11 (2) :219-28; Venn diagrams in cardiovascular disease: the Heart Team concept David R. Holmes, Jr Friedrich Mohr Christian W. Hamm Michael J. Mack, European Heart Journal, Volume 35, Issue 2, 7 January 2014, p. 66–68.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5123,10 +4801,8 @@ Afin de favoriser la constitution de pôles de prise en charge multi-techniques 
 
 De multiples procédures d’autorisation, sédimentées au fil de l’apparition de nouvelles techniques, s’appliquent à la prise en charge des maladies cardio-neurovasculaires par les établissements de santé. Les ARS instruisent les demandes de renouvellement d’autorisation, certes par référence à une planification d’ensemble (projet régional de santé ou schéma interrégional d’organisation sanitaire), mais au gré de l’arrivée à échéance en ordre dispersé de chacune de ces procédures, dont la durée d’application a de surcroît été récemment portée de cinq à sept ans249.
 
-###### Tableau n° 52 : régime juridique de la prise en charge des maladies cardio-neurovasculaires par les établissements de santé
-
 <!-- tableau id=p227-t499 pages=227-228 -->
-Tableau n° 52 : régime juridique de la prise en charge des maladies cardio-neurovasculaires par les établissements de santé
+- **Titre** : Tableau n° 52 : régime juridique de la prise en charge des maladies cardio-neurovasculaires par les établissements de santé
 
 |  | Activité de soins | Autorisation indifférenciée de médecine | Autorisation spécifique | Déclaration | Contrat d’objectifs et de moyens | Seuils d’activité | Cadre de référence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5145,16 +4821,13 @@ Tableau n° 52 : régime juridique de la prise en charge des maladies cardio-neu
 
 <!-- p. 228 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 [^248]: 248 L'utilisation d'une approche « Heart team » est une recommandation de classe I-C des lignes directrices ACC/AHA de 2011 pour la chirurgie de pontage aorto-coronarien. 249 Décret n° 2018-117 du 19 février 2018. 250 Implantation d'une valve aortique par voie percutanée.
 
 <!-- p. 228 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Source : Cour des comptes.
 
@@ -5173,7 +4846,6 @@ Plusieurs autorités scientifiques, notamment l’Académie de médecine251, rec
 [^251]: 251 Académie de médecine, La chirurgie cardiaque en 2025 (novembre 2016).
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5183,10 +4855,8 @@ LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER �
 
 L’unification des procédures d’autorisation, la généralisation de seuils d’activité et le relèvement de ceux en vigueur devraient s’accom-pagner d’une action vigoureuse du ministère chargé de la santé pour les faire respecter, ce qui n’est pas toujours le cas, comme la Cour l’a relevé252.
 
-###### Tableau n° 53 : respect des autorisations et des seuils d’activité dans le domaine cardio-neurovasculaire (2016)
-
 <!-- tableau id=p229-t294 pages=229 -->
-Tableau n° 53 : respect des autorisations et des seuils d’activité dans le domaine cardio-neurovasculaire (2016)
+- **Titre** : Tableau n° 53 : respect des autorisations et des seuils d’activité dans le domaine cardio-neurovasculaire (2016)
 
 | Activité de soins | Spécialité | Nombre d’établissements autorisés253 | Seuils d’activité (en nombre de séjours) | Nombre d’établissements ayant réalisé plus de dix séjours254 | Dont nombre d’établissements dont l’activité annuelle est inférieure aux seuils255 |
 | --- | --- | --- | --- | --- | --- |
@@ -5196,9 +4866,9 @@ Tableau n° 53 : respect des autorisations et des seuils d’activité dans le d
 | › Chirurgie cardiaque | Adulte | 61 | 400 | 80 | 32 |
 |  | Enfant | 10 | 150 | 12 | 5 |
 | › Neuroradiologie interventionnelle | Adulte | 38 | 80 | 60 | 25 |
-<!-- /tableau -->
 
-Source : ATIH.
+- **Source** : ATIH.
+<!-- /tableau -->
 
 En 2016, 251 établissements étaient autorisés à pratiquer au moins une activité de cardiologie interventionnelle, dont 245 en rythmologie interventionnelle. Or, 387 établissements ont déclaré au moins 10 séjours ayant un tel objet dont 88 ont effectué un nombre de séjours inférieur au seuil en vigueur, pourtant faible (50 actes annuels).
 
@@ -5208,7 +4878,6 @@ Si les volumes d’actes hors autorisation ou en deça des seuils représentent 
 
 <!-- p. 230 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### C - Des modalités de financement pour partie incohérentes à réformer
 
@@ -5218,10 +4887,8 @@ Au regard des conditions de leur mise en œuvre, les modalités de financement d
 
 La tarification à l’activité (T2A) lie les recettes des établissements de santé au volume et aux caractéristiques des séjours qui y sont réalisés. La structure de ces derniers se déforme dans le sens d’un niveau de sévérité et donc de rémunération, croissant : la part des séjours de niveau 1, T (courte durée) et J (ambulatoire) se réduit au profit de ceux, de plus forte sévérité, avec des comorbidités de niveau 3 et 4 (hospitalisation conventionnelle). Cette évolution traduit soit une meilleure prise en compte de l’état de santé des patients, notamment âgés, soit des pratiques, parfois irrégulières, d’optimisation des recettes.
 
-###### Tableau n° 54 : séjours MCNV en établissement de santé (2010-2016)
-
 <!-- tableau id=p230-t529 pages=230 -->
-Tableau n° 54 : séjours MCNV en établissement de santé (2010-2016)
+- **Titre** : Tableau n° 54 : séjours MCNV en établissement de santé (2010-2016)
 
 | Sévérité des séjours | Séjours 2010 | En % | Séjours 2016 | En % | Variation 2010-2016 (en %) | Variation annuelle moyenne (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5230,14 +4897,13 @@ Tableau n° 54 : séjours MCNV en établissement de santé (2010-2016)
 | 3 | 163 686 | 9,9 | 234 436 | 12,8 | \+43,2 % | \+7,2 % |
 | 4 | 55 279 | 3,4 | 88 109 | 4,8 | \+59,4 % | \+9,9 % |
 | Total | 1 649 442 | 100 | 1 837 876 | 100 | \+11,4 % | \+1,9 % |
-<!-- /tableau -->
 
-Source : ATIH.
+- **Source** : ATIH.
+<!-- /tableau -->
 
 [^256]: 256 Dont 70 M€ au titre du non renouvellement d’équipements et 100 M€ au titre des dépenses de personnel et de fonctionnement évitées.
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5257,7 +4923,6 @@ Une autre manifestation d’incohérences dans la nomenclature tarifaire tient a
 
 <!-- p. 232 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### écarts entre les tarifs moyens accordés en 2017 au secteur public et au secteur privé lucratif pour les cinq pathologies cardio-neurovasculaires les plus coûteuses (soit 34 GHM)
 
@@ -5302,7 +4967,6 @@ De surcroît, la construction tarifaire adresse parfois des signaux propices à 
 [^261]: 261 GHM 05K064 (en jaune dans le graphique) pour lequel le tarif public (tenant compte des extrêmes corrigés des suppléments) atteignait 16 210 € en 2017, tandis que le tarif privé moyen majoré des honoraires, des prothèses, des frais de transports et des suppléments était de 11 355 €. 262 GHM 01M303 pour lequel le tarif s’élevait en 2017 à 7 410 € dans le secteur public, contre 5 965 € dans le secteur privé lucratif. 263 GHM 01M304 pour lequel le tarif s’élevait en 2017 à 15 262 € dans le secteur privé lucratif, contre 12 380 € dans le secteur public.
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5324,7 +4988,6 @@ Plusieurs facteurs de risque majorent fortement la probabilité de pathologies c
 
 <!-- p. 234 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Poursuivre dans la durée la lutte contre le tabagisme
 
@@ -5339,7 +5002,6 @@ Alors que le coût-efficacité de la prise en charge des dépenses de sevrage a 
 [^265]: 265 Bulletin épidémiologique hebdomadaire n° 30-31, octobre 2016. 266 Bulletin épidémiologique hebdomadaire n° 14-15, mai 2018. 267 OFDT, tableau de bord tabac. 268 Bulletin épidémiologique hebdomadaire n° 20-21, mai 2013. 269 Comité interministériel de la santé du 18 mars 2018.
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5363,7 +5025,6 @@ Le tableau obligatoire des valeurs nutritionnelles apposé sur les aliments pré
 
 <!-- p. 236 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### B - Structurer la prise en charge extra-hospitalière des patients atteints de maladies chroniques
 
@@ -5378,7 +5039,6 @@ Au 1er janvier 2017 étaient recensés276 7 090 cardiologues, exerçant à 70 % 
 [^274]: 274 Sur cette question, voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre V La médecine libérale de spécialité : contenir la dynamique des dépenses, améliorer l’accès aux soins, p. 213-256, La Documentation française, disponible sur www.ccomptes.fr. 275 Voir le chapitre VII du présent rapport : les soins visuels : une prise en charge à réorganiser, p. 241. 276 Données du Conseil national de l’Ordre des Médecins, retraitées par la DREES. 277 DREES.
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5400,7 +5060,6 @@ La réduction des risques cardio-neurovasculaires est tributaire de leur meilleu
 
 <!-- p. 238 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 En effet, si la prévalence de l’hypertension artérielle, soit 30,6 % des 18 à 74 ans, est stable depuis dix ans279, la part des personnes traitées parmi les hypertendus connus a baissé (de 82 % en 2006 à 72 % en 2015). Par ailleurs, 20 % environ des diabétiques de 18 à 74 ans ne seraient pas diagnostiqués (3,3 millions, soit 5 % de la population, sont par ailleurs traités)280. Enfin, alors que 11,3 % de la population était traitée en 2010 par la voie médicamenteuse au titre d’une hypercholestérolémie281, soit plus de 7,4 millions de patients, cette part n’était plus que de 8,8 % en 2015282.
 
@@ -5415,7 +5074,6 @@ Pour les cardiologues, les indicateurs, en vigueur depuis 2012, visent le suivi 
 [^279]: 279 ESTEBAN, juin 2017. 280 Bulletin épidémiologique hebdomadaire n° 30-31, novembre 2014. 281 Tuppin P et al. Antihypertensive, antidiabetic and lipid-lowering treatment frequencies in France in 2010. Arch Cardiovasc Dis. 2013;106(5):274-86. 282 ESTEBAN, juin 2017. 283 La ROSP, bilan à 5 ans et présentation du nouveau dispositif, avril 2017. 284 Étape d’un protocole défini par la HAS en 2014, consistant à donner des informations et proposer des solutions d’accompagnement au patient.
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5435,7 +5093,6 @@ Progresser effectivement dans la coordination des parcours des patients chroniqu
 
 <!-- p. 240 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Or, en France, en dehors du cas particulier d’ASALEE288, les protocoles de coopération entre professionnels de santé prévus par la loi HPST de 2009 présentent un bilan décevant (environ 1 200 professionnels délégués ou délégants sur des domaines généralement étroits). La fixation par la loi de modernisation du système de santé du 26 janvier 2016 d’un cadre à l’exercice en pratique avancée des auxiliaires médicaux, sous certaines conditions, notamment sous la coordination d’un médecin, est de nature à faciliter le développement d’activités de coordination et de suivi des patients atteints d’une maladie cardio-neurovasculaire289. La généralisation du dossier médical partagé, confiée à l’assurance maladie après l’échec du dossier médical personnel, conditionne pour partie ce développement.
 
@@ -5446,7 +5103,6 @@ Au vu des évaluations disponibles pour d’autres pays290, la non-observance m�
 [^287]: 287 Étude EUROACTION, 2016 European Guidelines on cardiovascular disease prevention in clinical practice. European Heart Journal (2012) 33, 1635–1701. 288 Développé pour les patients diabétiques (2004), le dispositif ASALEE (Action de santé libérale en équipe isolée) a été étendu à d’autres pathologies, dont le domaine cardiovasculaire (à partir de 2008). Sur la base d’un protocole validé par la HAS, des infirmiers salariés d’une association effectuent des actes de dépistage et de suivi et des activités d’éducation thérapeutique des patients. Près de 1 500 généralistes et 500 infirmiers prennent en charge 300 000 patients, pour un coût annuel moyen par patient de l’ordre de 60 €. 289 Voir chapitre V du présent rapport : le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital, II – C -, p. 195. 290 Roebuck 2011, Pitman 2011, Dominick Esposito, 2009. Une évaluation de ce coût n’est pas disponible pour la France.
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5466,7 +5122,6 @@ Dès lors qu’ils s’inscrivent dans un parcours de soins cohérent avec l’�
 
 <!-- p. 242 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Or, seule une minorité de victimes d’un accident cardio ou neurovasculaire bénéficient de soins de suite et de réadaptation. Selon les données les plus récentes295, seul un tiers des patients hospitalisés du fait d’un infarctus du myocarde sont hospitalisés en soins de suite et de réadaptation (SSR) dans les six mois296. Un peu plus d’un tiers des patients ayant subi un AVC sont admis en SSR297.
 
@@ -5477,7 +5132,6 @@ L’activité de rééducation est peu attractive. Elle ne se prête pas à un e
 [^293]: 293 R. S. Taylor, A. Brown, S. Ebrahim, Exercise-based rehabilitation for patients with coronary heart disease: Systematic review and meta-analysis of randomized controlled trials. Am J Med 2004. 294 A. M. Clark, L Hartling, B Vandermeer, FA McAlister, Meta-analysis: Secondary prevention programs for patients with coronary artery disease. Ann Intern Med 2005. 295 Bulletin épidémiologique hebdomadaire n° 5, février 2014. 296 Au premier semestre 2011. 297 36,3 % en 2014 (Bulletin épidémiologique hebdomadaire n° 11, mai 2017). 298 FHF. Hypothèses retenues : praticien hospitalier non universitaire et sans activité libérale, échelon 13, réalisant 40 nuits de garde par an et exerçant sur plusieurs sites. 299 Cour des comptes, Rapport annuel sur l’application des lois de financement de la Sécurité sociale, septembre 2017, chapitre V La médecine libérale de spécialité : contenir la dynamique des dépenses, améliorer l’accès aux soins, p. 213-256, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5501,7 +5155,6 @@ La mort subite est un décès brutal et inattendu survenant dans l’heure suiva
 
 <!-- p. 244 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La prise en charge des risques de mort subite pourrait être améliorée par un effort accru de formation aux premiers secours (assuré pour 27 % de la population dans notre pays, contre 80 % en Autriche et 95 % en Norvège) et un plus large déploiement des défibrillateurs automatisés externes. En 2016, l’Assemblée nationale a adopté une proposition de loi302 imposant une obligation d’équipement à certains établissements recevant du public, la liste de ces derniers étant fixée par un décret en Conseil d’État. Toutefois, les deux assemblées ne l’ont pas définitivement adoptée.
 
@@ -5518,7 +5171,6 @@ Le financement au séjour de l’activité des établissements de santé, avec d
 [^302]: 302 Proposition de loi n° 4015 relative au défibrillateur cardiaque.
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA LUTTE CONTRE LES MALADIES CARDIO-NEUROVASCULAIRES : UNE PRIORITÉ À DONNER À LA PRÉVENTION ET À LA QUALITÉ DES SOINS
 
@@ -5537,7 +5189,6 @@ La Cour formule ainsi les recommandations suivantes :
 \18. adapter les modalités de financement des soins de suite et de réadaptation afin de favoriser l’accueil dans les structures concernées des patients victimes d’accidents cardio ou neurovasculaires.
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre VII
 
@@ -5546,7 +5197,6 @@ La Cour formule ainsi les recommandations suivantes :
 # réorganiser
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -5564,7 +5214,6 @@ Malgré une forte augmentation des dépenses, les besoins de la population en so
 
 <!-- p. 250 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## I - Des besoins inégalement couverts malgré des dépenses croissantes
 
@@ -5581,7 +5230,6 @@ Contrairement aux soins bucco-dentaires, les dépenses liées aux soins visuels,
 [^306]: 306 « Le traitement de la cataracte primaire est la plus fréquente des interventions chirurgicales », Études et résultats, n° 1056, mars 2018, DREES. 307 Il existe deux types de DMLA. La forme la moins répandue mais la plus dangereuse est la DMLA exsudative (ou humide) qui peut conduire à une perte totale de la vue. La DMLA atrophique ou sèche représente 90 % des cas et a des conséquences moins graves sur la vision.
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5591,10 +5239,8 @@ L’absence de suivi consolidé des dépenses liées aux soins visuels, malgré 
 
 À partir des éléments d’information publics ou qu’elle a sollicités auprès de la CNAM et de l’ATIH, la Cour a établi une synthèse des dépenses liées aux soins visuels, présentée dans le tableau ci-dessous. Les dépenses totales de soins visuels s’élevaient à 9,6 Md€ en 2016, dont 2,9 Md€ financées par l’assurance maladie. Compte tenu de la place de l’optique dans l’ensemble des dépenses, les assurances maladie complémentaires sont le principal financeur des soins visuels.
 
-###### Tableau n° 55 : dépenses liées aux soins visuels (2010 et 2016, en M€)
-
 <!-- tableau id=p251-t342 pages=251 -->
-Tableau n° 55 : dépenses liées aux soins visuels (2010 et 2016, en M€)
+- **Titre** : Tableau n° 55 : dépenses liées aux soins visuels (2010 et 2016, en M€)
 
 | Dépenses | 2010 › Total | 2010 › Dont remboursées par l’assurance maladie | 2016 › Total | 2016 › Dont remboursées par l’assurance maladie | Variation 2010-2016 € courants › Total | Variation 2010-2016 € constants › Total | TCAM 2010-2016 € constants › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5607,13 +5253,12 @@ Tableau n° 55 : dépenses liées aux soins visuels (2010 et 2016, en M€)
 | onéreuses pour la DMLA | disponible non | non disponible | 583 | 583 | non disponible | non disponible | non disponible |
 |  | Information | Information |  |  | Information | Information | Information |
 | Total | disponible non | non disponible | 9 605 | 2 904 | non disponible | non disponible | non disponible |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DREES, de la CNAM et de l’ATIH.
+- **Source** : Cour des comptes d’après les données de la DREES, de la CNAM et de l’ATIH.
+<!-- /tableau -->
 
 <!-- p. 252 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Une hausse des dépenses d’optique permise par une prise en charge croissante par les complémentaires santé
 
@@ -5655,7 +5300,6 @@ Source : DREES, comptes de la santé.
 [^308]: 308 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2013, chapitre XIV La prise en charge par les organismes de protection sociale de l’optique correctrice et des audioprothèses, p. 393-420, La Documentation française, disponible sur www.ccomptes.fr. 309 L’optique médicale couvre des produits remboursables (verres et montures notamment) ou non (lentilles correctrices) et exclut les lunettes solaires, les lentilles esthétiques ou les produits d’entretien des équipements optiques.
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5675,12 +5319,9 @@ La croissance rapide des dépenses liées à l’activité libérale des ophtalm
 
 <!-- p. 254 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
-
-###### Tableau n° 56 : évolution des dépenses liées à l’activité libérale des ophtalmologues (2010-2016, en M€)
 
 <!-- tableau id=p254-t203 pages=254 -->
-Tableau n° 56 : évolution des dépenses liées à l’activité libérale des ophtalmologues (2010-2016, en M€)
+- **Titre** : Tableau n° 56 : évolution des dépenses liées à l’activité libérale des ophtalmologues (2010-2016, en M€)
 
 |  | 2010 | 2016 | Variation 2010-2016 € courants | Variation 2010-2016 € constants | TCAM 2010-2016 € constants |
 | --- | --- | --- | --- | --- | --- |
@@ -5690,7 +5331,7 @@ Tableau n° 56 : évolution des dépenses liées à l’activité libérale des 
 | Tickets modérateurs | 235 | 371 | \+57,9 % | \+51,4 % | \+7,2 % |
 | Honoraires remboursés par l’assurance maladie* | 787 | 1 034 | \+15,9 % | \+11,2 % | \+1,8 % |
 
-* Y compris participations forfaitaires à la charge des assurés. Sources : CNAM, SNIIRAM.
+- **Note** : * Y compris participations forfaitaires à la charge des assurés. Sources : CNAM, SNIIRAM.
 <!-- /tableau -->
 
 La hausse du nombre moyen d’actes effectués par ophtalmologue (8 787 en 2016 contre 6 932 en 2010, soit +24 %) résulte de l’augmentation du nombre moyen non seulement de patients par ophtalmologue, mais aussi d’actes par séance ou par patient312. Elle est particulièrement importante pour les actes techniques313, qui représentent en 2016 près des trois quarts de l’activité des ophtalmologues et des dépenses associées, alors qu’ils étaient encore minoritaires avant 2010.
@@ -5704,7 +5345,6 @@ En 2016, l’activité d’ophtalmologie en établissement de santé a engendré
 [^312]: 312 La CNAM impute à cette intensification du recours aux soins 13,3 % des 18 % d’augmentation du nombre total d’actes entre 2012 et 2016. Les effets liés à la démographie sont marginaux (4,2 %, dont 2,2 % au titre de l’augmentation de la population totale et 1,9 % au titre de son vieillissement). 313 Les principaux actes techniques font partie intégrante de l’examen clinique ophtalmologique comme l’examen de la vision binoculaire ou le fond d’œil. D’autres sont des examens complémentaires courants, comme les actes d’imagerie de la rétine ou du glaucome grâce à des appareils de tomographie par cohérence optique (OCT), dont le nombre a augmenté à un rythme annuel moyen de 13 % depuis trois ans. 314 Soit 3 % des dépenses d’assurance maladie liées à la tarification à l’activité des établissements publics et privés de santé (soit 38,9 Md€ en 2016).
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5726,7 +5366,6 @@ Les ophtalmologues et les autres professionnels de la filière visuelle sont tr�
 
 <!-- p. 256 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Une répartition inégale des ophtalmologues sur le territoire
 
@@ -5741,7 +5380,6 @@ Sources : DREES, Adeli pour 2000, RPPS pour 2017 ; Insee pour la population.
 Selon la DREES, les 10 % des habitants les mieux lotis ont six fois plus de chance d’accéder à un ophtalmologue que les 10 % les moins bien lotis et l’accessibilité des populations résidant dans des zones sous-denses s’est dégradée. Plus on s’éloigne des grands pôles urbains, plus il est difficile d’accéder à un ophtalmologue.
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5763,7 +5401,6 @@ Par ailleurs, les enfants semblent être les grands perdants de la prise de rend
 
 <!-- p. 258 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans les territoires les moins bien pourvus en ophtalmologues, ces délais d’attente suscitent des risques de prise en charge tardive pour les patients. Au regard des projections démographiques de la profession d’ophtalmologue effectuées par la DREES, ils sont appelés à s’amplifier.
 
@@ -5780,7 +5417,6 @@ Les pouvoirs publics n’ont pas structuré la prise en charge des urgences opht
 [^320]: 320 DREES, SAE.
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5802,7 +5438,6 @@ Le coût des équipements d’optique médicale, malgré une diminution du reste
 
 <!-- p. 260 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Un prix élevé des équipements d’optique en France
 
@@ -5817,7 +5452,6 @@ La démographie des autres professionnels de la filière visuelle diverge de cel
 [^324]: 324 Les rapports de l’IRDES n° 566, « L’enquête santé européenne – enquête santé et protection sociale (EHIS-ESPS) 2014 », N. Célant, T. Rochereau, octobre 2017. 325 Les verres unifocaux ont pour objet de corriger un seul trouble de la vue (myopie, hypermétropie). À l’inverse, les verres multifocaux corrigent plusieurs troubles de manière simultanée et sont donc composés de deux ou trois zones de correction. 326 Rapport 2016 de l’observatoire des prix et de la prise en charge de l’optique. Créé par le décret n° 2014-1374 du 18 novembre 2014 relatif au contenu des contrats responsables d’assurance maladie complémentaire, cette instance placée auprès du ministre chargé de la santé a pour mission d’analyser les évolutions du marché des équipements d’optique et d’évaluer l’accès des assurés à ces équipements. 327 FNMF « Pour des soins de qualité accessibles à tous », contribution de la Mutualité française aux débats sur le reste à charge zéro, décembre 2017. Les données portent sur l’année 2014.
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5841,7 +5475,6 @@ Les opticiens-lunetiers bénéficient de délégations d’actes portant sur le 
 
 <!-- p. 262 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La délivrance d’équipements d’optique médicale, qui a augmenté de 48 %330 entre 2008 et 2014, continue cependant à reposer pour l’essentiel sur les ophtalmologues. Ainsi, la CNAM estimait, à partir d’une enquête ad hoc sur le premier semestre 2013, que les renouvellements par les opticiens ne concernaient que 10 % des délivrances d’équipements.
 
@@ -5854,7 +5487,6 @@ Par ailleurs, les orthoptistes ne sont pas habilités à prescrire des équipeme
 [^330]: 330 Selon des chiffres du syndicat national des ophtalmologistes de France. 331 Entre août 2015 et fin 2017, seuls 47 141 bilans visuels réalisés par des orthoptistes ont été facturés à l’assurance maladie. 332 Récemment inscrite à la NGAP par une décision de l’UNCAM du 10 juillet 2018 (Journal officiel du 24 juillet 2018). 333 Articles R. 4342-1-1 et R. 4342-2 du code de la santé publique.
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5874,7 +5506,6 @@ La généralisation du « travail aidé » et des délégations d’actes aux or
 
 <!-- p. 264 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Des revenus élevés et dynamiques pour les ophtalmologues libéraux
 
@@ -5907,7 +5538,6 @@ Sources : SNIR et AMOS. Champ : France entière.
 [^338]: 338 Ce revenu global d’activité est calculé à partir d’un rapprochement entre les données relatives à l’activité de chaque médecin, fournies par la CNAM, et celles relatives à ses différents types de revenus issues de sa déclaration de revenus professionnels (bénéfices non commerciaux), fournies par la DGFiP.
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5925,7 +5555,6 @@ Au-delà de la suppression du reste à charge supporté par les ménages sur cer
 
 <!-- p. 266 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### La mise en place d’offres sans reste à charge en optique
 
@@ -5942,7 +5571,6 @@ Un autre enjeu, lié au précédent, concerne le coût des offres sans reste à 
 [^342]: 342 Correspondant à l’écart entre les prix limite de vente des équipements (verres et montures) et, en leur sein, celui des montures, uniformément fixé à 30 €.
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5962,7 +5590,6 @@ Les troubles de la vue donnent lieu à des actions limitées de prévention et d
 
 <!-- p. 268 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’avenant n° 12 à la convention nationale des orthoptistes du 19 avril 2017 prévoit plusieurs expérimentations, à ce stade non mises en œuvre, visant à renforcer les actions de dépistage et de prévention, en particulier à destination des enfants346.
 
@@ -5977,7 +5604,6 @@ En matière de soins visuels, peu de recommandations de bonnes pratiques et de r
 [^346]: 346 Dépistage individuel des troubles visuels en maison de santé pluri-professionnelle pour les adultes et les enfants, dépistage collectif en période scolaire pour les enfants des zones d’éducation prioritaire et suivi d’enfants handicapés à l’école. 347 L’amblyopie est une différence d’acuité visuelle entre les deux yeux, qui ne peut être expliquée (ou n’est que partiellement expliquée) par une lésion organique. Elle a pour principale forme le strabisme.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -5995,7 +5621,6 @@ Dans le contexte d’une offre inégalement répartie et peinant de plus en plus
 
 <!-- p. 270 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Maîtriser les dépassements d’honoraires
 
@@ -6008,7 +5633,6 @@ Depuis le 1er janvier 2017, en application de la nouvelle convention médicale d
 [^350]: 350 En secteur 2 et 1 avec droit permanent à dépassement d’honoraires. 351 Taux moyen de dépassement en 2015. 352 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre V La médecine libérale de spécialité : contenir la dynamique des dépenses, améliorer l’accès aux soins, p. 213-256, La Documentation française, disponible sur www.ccomptes.fr. 353 Ce taux prend en compte les titulaires de la CMU-C et de l’ACS, auxquels des dépassements ne peuvent être appliqués.
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -6028,7 +5652,6 @@ Bien que le reste à charge des ménages ait diminué ces dernières années pou
 
 <!-- p. 272 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Le développement des réseaux de soins en optique357 - qui représentent en 2016 plus du tiers du marché total de l’optique et couvrent près de 70 % des bénéficiaires d’une assurance maladie complémentaire - a permis de réduire le reste à charge des ménages. Ces réseaux exercent en effet une pression à la baisse sur les prix des équipements, de l’ordre de 20 % en moyenne sur les verres correcteurs pour les adultes et de 10 % sur les montures, selon l’IGAS358. La différenciation du niveau des remboursements par les assurances maladie complémentaires ayant été autorisée en 2013, suivant une recommandation de la Cour, les ménages qui recourent à un opticien agréé peuvent bénéficier de remboursements plus élevés. De plus, les réseaux de soins encadrent les tarifs, harmonisent l’offre et facilitent le contrôle de la qualité des produits et des pratiques, ainsi que la lutte contre la fraude, par l’exercice de contrôles aux différentes étapes clés de la relation opticien-consommateur-assureur.
 
@@ -6039,7 +5662,6 @@ Suivant la décision des pouvoirs publics, le déploiement d’offres sans reste
 [^357]: 357 Les réseaux de soins sont constitués par un ou plusieurs organismes complémentaires qui, directement ou par l’intermédiaire d’une plateforme, concluent avec des professionnels ou des établissements de santé des conventions comportant des engagements relatifs aux tarifs des équipements (grille tarifaire et référencement de verres) et à la qualité de la relation avec les clients. 358 Rapport IGAS n° 2016-107R, Les réseaux de soins, juin 2017. 359 Selon le rapport annuel de 2016 de l’observatoire de l’optique, déjà cité.
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -6059,7 +5681,6 @@ Deuxième cause d’hospitalisation après les accouchements et première interv
 
 <!-- p. 274 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’utilisation massive des médicaments les plus coûteux dans le traitement de la DMLA exsudative (humide) pèse lourdement sur les dépenses d’assurance maladie362. En 2016, les dépenses ont atteint 583 M€ à ce titre. Jusqu’en 2015, seules deux molécules disposaient d’une autorisation d’utilisation et de remboursement. La publication en 2015 d’une recommandation temporaire d’utilisation pour une troisième molécule363, à un tarif fixé en 2016 à un niveau sept fois inférieur aux deux médicaments jusque-là autorisés364, n’a pas eu d’effet notable : seuls les établissements hospitaliers sont habilités à prescrire cette molécule, dont la préparation nécessite des moyens techniques et un environnement particulier, et les quantités concernées ont un caractère marginal.
 
@@ -6070,7 +5691,6 @@ Ce contexte doit inciter les pouvoirs publics à engager rapidement une action v
 [^362]: 362 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, chapitre VIII La fixation du prix des médicaments : contenir la dynamique des dépenses, améliorer l’accès aux soins, p. 335-395, La Documentation française, disponible sur www.ccomptes.fr. 363 Il s’agit du Bevacizumab (Avastin®) de Roche. 364 Il s’agit du Ranibizumab (Lucentis®) de Novartis et d’Aflibercept (Eylea®) de Bayer. 365 Arrêt dans l’affaire C-179/16 F. Hoffmann-La Roche Ltd e.a./Autorità Garante della Concorrenza e del Mercato, 23 janvier 2018.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -6092,7 +5712,6 @@ Dans les établissements de santé, les contrôles effectués par l’assurance 
 
 <!-- p. 276 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### C - Transformer l’organisation des prises en charge
 
@@ -6111,7 +5730,6 @@ Par ailleurs, les mesures visant à améliorer la répartition territoriale des 
 [^366]: 366 Cour des comptes, Rapport public thématique, L’avenir de l’assurance maladie : assurer l’efficience des dépenses, responsabiliser les acteurs, novembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -6137,7 +5755,6 @@ Si l’ophtalmologue est en France le principal acteur des soins primaires, le R
 
 <!-- p. 278 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Allemagne, le système est mixte et les interventions des deux types de professionnels fournissent l’essentiel de l’offre de soins primaires.
 
@@ -6152,7 +5769,6 @@ Pour sa part, le rôle des opticiens-lunetiers devrait être élargi à la presc
 [^368]: 368 À l’issue de leur BTS (bac +2), certains opticiens-lunetiers suivent des formations complémentaires, de niveau master (bac +5), pour devenir optométristes. 369 Selon l’article L. 1411-11 du code de la santé publique, les soins de premier recours comprennent notamment la prévention, le dépistage, le diagnostic, le traitement et le suivi des patients ainsi que l’éducation pour la santé. 370 La durée de la formation des orthoptistes en pratiques avancées serait ainsi portée de bac +3 à bac +5. 371 La formation initiale des opticiens-lunetiers repose actuellement sur un BTS, à bac +2. Elle serait portée à bac +5 pour ceux en pratiques avancées.
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -6170,7 +5786,6 @@ Sous réserve d’une adaptation du contenu et de la durée des formations des o
 
 <!-- p. 280 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 3 - Créer des filières de prise en charge graduée des soins visuels reliant la ville et l’hôpital
 
@@ -6187,7 +5802,6 @@ Ils permettraient tout d’abord de répondre aux difficultés physiques d’acc
 [^373]: 373 Consultations avancées dans des zones dépourvues d’offre libérale ou hospitalière en ophtalmologie (CHU de Rouen, qui organise des consultations par des orthoptistes, adossés à des téléconsultations d’ophtalmologues) ; partenariats permettant des consultations adossées à un plateau technique (CHU de Saint-Étienne en lien avec d’autres hôpitaux et un centre de santé mutualiste, 100 000 patients annuels).
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -6211,7 +5825,6 @@ Si la substitution croissante des prises en charge ambulatoires à des hospitali
 
 <!-- p. 282 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La hausse des dépenses ne s’accompagne pas d’une amélioration de l’accès aux soins visuels. Au contraire, les inégalités d’accès s’accentuent dans le contexte de la liberté d’installation des ophtalmologues. Dans de nombreux territoires, l’offre ophtalmologique est notoirement insuffisante. Dans d’autres, les pratiques de dépassements d’honoraires affectent l’accès aux soins. Malgré un récent repli, sous l’effet du plafonnement des prises en charge par les assurances complémentaires santé dans le cadre des contrats responsables bénéficiant d’aides fiscales et sociales, les niveaux moyens de dépassements d’honoraires continuent à s’inscrire à un niveau élevé.
 
@@ -6222,7 +5835,6 @@ Au regard de ces perspectives, les mesures graduelles adoptées par les pouvoirs
 Afin d’améliorer l’accès aux soins visuels, les pouvoirs publics se sont engagés à proposer à partir de 2020 des offres de matériels optiques comportant un reste à charge nul pour les patients après intervention de l’assurance maladie obligatoire et des assurances complémentaires. Cependant, le niveau du reste à charge sur les équipements optiques n’est pas le seul, ni même le principal obstacle à l’accès aux soins. Alors que la démographie des ophtalmologues va chuter dans les années à venir, une modification de la répartition des compétences entre les différents acteurs de la filière visuelle s’impose pour accroître l’offre de premier recours et prévenir des retards croissants de prise en charge pour les patients. Par ailleurs, les équipements d’optique pris en charge par les contrats responsables des assurances complémentaires devraient être mieux ciblés en fonction des besoins effectifs de santé.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES SOINS VISUELS : UNE PRISE EN CHARGE À RÉORGANISER
 
@@ -6247,14 +5859,12 @@ La Cour formule ainsi les recommandations suivantes :
 \26. assurer la qualité et la sécurité des soins en établissant des recommandations de bonnes pratiques et des référentiels à l’attention des professionnels concernés et en fixant des seuils d’activité par établissement ou par ophtalmologue pour les gestes les plus invasifs.
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Troisième partie
 
 # Réduire les risques professionnels
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre VIII
 
@@ -6267,7 +5877,6 @@ La Cour formule ainsi les recommandations suivantes :
 # à renforcer
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION ______________________
 
@@ -6287,7 +5896,6 @@ Le dispositif de tarification des risques professionnels est financièrement éq
 
 <!-- p. 290 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## I - Un dispositif financièrement équilibré, mais complexe et lourd à gérer
 
@@ -6304,7 +5912,6 @@ Les incidences de la récession économique de 2009 sur l’assiette des cotisat
 [^376]: 376 Régimes agricole (salariés), des mines et, depuis 2018, des marins. 377 Le taux moyen (net) de cotisation a augmenté de 0,1 point en 2011 et de 0,05 point en 2013.
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6312,10 +5919,8 @@ LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GEST
 
 En 2013, la branche AT-MP est ainsi revenue à l’équilibre en dégageant un important excédent, qui s’est accru au cours des années suivantes pour atteindre 1,1 Md€ en 2017, malgré une diminution de points de cotisations (et une augmentation symétrique de celles de la branche maladie en 2016 et en 2017, soit 700 M€ de cotisations en moins en cumul)378. Nonobstant un nouveau « transfert » à la branche maladie379 (soit 620 M€ de cotisations en moins), l’excédent de la branche AT-MP resterait néanmoins substantiel en 2018 (à 0,8 Md€ selon la prévision actualisée du projet de loi de financement de la sécurité sociale pour 2018, soit 7 % des charges prévisionnelles, contre une prévision d’excédent de 0,4 Md€ dans la loi de financement de la sécurité sociale pour 2018).
 
-###### Tableau n° 57 : résultats de la branche AT-MP du régime général (2010-2017, en Md€)
-
 <!-- tableau id=p291-t350 pages=291 -->
-Tableau n° 57 : résultats de la branche AT-MP du régime général (2010-2017, en Md€)
+- **Titre** : Tableau n° 57 : résultats de la branche AT-MP du régime général (2010-2017, en Md€)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6329,7 +5934,7 @@ Tableau n° 57 : résultats de la branche AT-MP du régime général (2010-2017,
 | Recours contre tiers nets | 305 | 350 | 412 | 435 | 454 | 489 | 485 | 463 |
 | Résultat | -726 | -221 | -174 | 638 | 691 | 750 | 762 | 1 130 |
 
-* Y compris transfert à la branche maladie au titre de la sous-déclaration. Source : comptes combinés de la branche AT-MP.
+- **Note** : * Y compris transfert à la branche maladie au titre de la sous-déclaration. Source : comptes combinés de la branche AT-MP.
 <!-- /tableau -->
 
 Fin 2008, la branche AT-MP présentait des capitaux propres légèrement positifs (soit 0,1 Md€). Les déficits des exercices 2009 à 2012 les avaient portés à un niveau fortement négatif fin 2012 (-2,6 Md€). Les excédents des exercices 2013 et suivants ont permis d’apurer entièrement les déficits passés, les capitaux propres redevenant positifs fin 2016 (à 0,6 Md€). Le solde excédentaire de l’exercice 2017 les a portés à près de 2 Md€ à la fin de ce même exercice. Fin 2018, les capitaux propres atteindraient 2,8 Md€, soit deux mois et demi de recettes de la branche.
@@ -6338,7 +5943,6 @@ Fin 2008, la branche AT-MP présentait des capitaux propres légèrement positif
 
 <!-- p. 292 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La constitution de capitaux propres excédentaires de la branche AT-MP, par la voie de taux de cotisation assurant un suréquilibre financier de cette dernière, est justifiée par une gestion prudentielle pluriannuelle visant à lisser l’incidence des chocs conjoncturels sur les recettes. Selon les prévisions du projet de loi de financement de la sécurité sociale pour 2019, à taux inchangés de cotisations par rapport à 2018, la branche AT-MP dégagerait 1,3 Md€ d’excédent en 2022 ; fin 2022, ses capitaux propres dépasseraient 7,7 Md€, soit près de sept mois de recettes. Devant la perspective d’un surfinancement croissant de la branche AT-MP, un ajustement à la baisse des taux de cotisation apparaît inéluctable.
 
@@ -6355,7 +5959,6 @@ a) La détermination du taux brut
 [^380]: 380 Moyenne des années N-4, N-3 et N-2.
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6379,7 +5982,6 @@ La majoration M2 (3,57 Md€ en 2017), multiplicative du taux brut et de la majo
 
 <!-- p. 294 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La majoration additive M3 (2,72 Md€ en 2017) couvre l’autre moitié du transfert à la branche maladie au titre de la sous-déclaration des AT-MP, les dotations aux fonds amiante (FIVA et FCAATA), les transferts aux autres régimes, les dépenses de prestations imputées au compte spécial des maladies professionnelles faute de l’avoir été à un employeur déterminé (930 M€ en 2017) et celles du fonds commun des accidents du travail (majorations de rentes). Sous l’effet de la baisse des dotations aux fonds amiante (876 M€ en 2017 contre 1 195 M€ en 2012), son taux s’est contracté (0,54 % en 2017)383.
 
@@ -6394,7 +5996,6 @@ Les règles de calcul du taux brut de cotisation ont été réformées par le d�
 [^383]: 383 Il avait augmenté jusqu’à 0,69 % en 2011. 384 Créée par l’article 81 de la loi du 9 novembre 2010 portant réforme des retraites. 385 L’ordonnance n° 2017-1389 du 22 septembre 2017 relative à la prévention et à la prise en compte des effets de l’exposition à certains facteurs de risques professionnels et au compte professionnel de prévention a transformé le compte personnel de prévention de pénibilité en le compte professionnel de prévention.
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6416,7 +6017,6 @@ Dans le cadre de la réforme de la tarification de 2010, le plafond d’effectif
 
 <!-- p. 296 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### répartition des sections d’établissement et des effectifs de salariés par mode de tarification (2011-2017)
 
@@ -6471,7 +6071,6 @@ Afin de simplifier la tarification individuelle et de la rendre plus prévisible
 [^389]: 389 Années N-4 à N-2 pour la tarification de l’année N. Le coût moyen du risque rapporte ainsi les prestations en nature et en espèces par catégorie d’incapacité temporaire (sans arrêt de travail ou arrêt de moins de 4 jours, de 4 à 15 jours, de 16 à 45 jours, de 46 à 90 jours, de 91 à 150 jours et de plus de 150 jours) ou permanente (moins de 10 %, de 10 à 19 %, de 20 à 39 %, 40 % et plus, ou décès de la victime) au nombre de sinistres de chaque catégorie reconnus au cours de la période triennale de référence.
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6493,7 +6092,6 @@ Pour 2017, la branche AT-MP a notifié quelque 2,1 millions de taux de cotisatio
 
 <!-- p. 298 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - Un processus complexe impliquant quatre acteurs distincts
 
@@ -6504,7 +6102,6 @@ La fixation des taux de cotisation, puis leur application, font intervenir quatr
 Source : Cour des comptes.
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6522,7 +6119,6 @@ Si la plupart des déclarations d’AT-MP des employeurs sont dématérialisées
 
 <!-- p. 300 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 L’inexactitude des données prises en compte396 et les erreurs affectant leur traitement397 peuvent affecter la fiabilité des informations prises en compte pour calculer les taux et nourrir ainsi le contentieux.
 
@@ -6535,7 +6131,6 @@ En 2017, un peu moins de 700 agents (en ETP), hors encadrement, de la branche AT
 [^396]: 396 Anomalies portant sur le calcul des indemnités journalières payées, par exemple. 397 Par exemple, l’inexactitude des salaires pris en compte pour calculer les rentes. 398 Tarification à l’établissement, taux calculés, fréquentes corrections rétroactives de taux à la suite du dénouement de contentieux. 399 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale (exercice 2017) mai 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6553,7 +6148,6 @@ Fin 2017, près de 600 M€ étaient provisionnés au titre des divers risques d
 
 <!-- p. 302 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Si le pilotage financier de la branche permet la couverture intégrale de ses dépenses, la mise en œuvre d’une tarification des risques professionnels au plus près de la situation de chaque établissement, au sein de chaque entreprise, emporte des coûts de gestion importants.
 
@@ -6562,7 +6156,6 @@ Dans le cadre du dispositif de tarification en vigueur, par nature complexe, une
 [^402]: 402 En application de l’article 27 de la loi de financement de la sécurité sociale pour 2015, si une CARSAT rectifie le taux de cotisation en faveur d’un employeur en application d’une décision d’une CPAM, de sa propre décision ou d’une décision de justice, l’URSSAF doit procéder au remboursement de la totalité des périodes faisant l’objet du taux rectifié. Pour obtenir ce remboursement, il suffit désormais à l’employeur d’avoir formé sa demande dans les trois ans à compter de la notification de la décision précitée, et non plus dans les trois ans suivant le paiement des cotisations dont il conteste tout ou partie des éléments concourant à la détermination du taux.
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6580,7 +6173,6 @@ Les réformes engagées depuis 2010 doivent ainsi être approfondies afin de ré
 
 <!-- p. 304 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Un dispositif plus lisible et incitatif en Allemagne
 
@@ -6599,7 +6191,6 @@ Ces écarts ont pour origine les nombreux biais et effets d’aubaine résultant
 [^404]: 404 Les données disponibles ne permettent pas d’isoler les charges liées à des accidents du travail dans l’ensemble des charges de prestations. 405 Le solde, soit 18 % des cotisations et 13 % des dépenses, correspond aux entreprises obligatoirement en tarification collective, quelle que soit leur taille (voir 2- infra).
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6619,7 +6210,6 @@ Des phénomènes d’optimisation sont également constatés, notamment dans des
 
 <!-- p. 306 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Passer de la section d’établissement à l’établissement pour fixer les taux de cotisation n’emporterait qu’une réduction de portée très limitée de la complexité de la gestion et des distorsions de taux.
 
@@ -6636,7 +6226,6 @@ La tarification collective et mixte par secteur d’activité (code risque) est 
 [^408]: 408 Toutes choses égales par ailleurs, le montant des cotisations augmenterait de 170 M€ du fait d’un moindre effet des règles d’écrêtement et de 60 M€ du fait de la moindre incidence des radiations d’établissement.
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6654,7 +6243,6 @@ Un taux dérogatoire, le « taux bureau », s’applique aux salariés non expos
 
 <!-- p. 308 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Depuis 2012, des abattements de 10 % et 20 % des coûts moyens sont appliqués en faveur d’établissements en tarification individuelle ou mixte relevant de codes risque pour lesquels le temps de travail est en moyenne respectivement compris entre 80 et 90 % et inférieur à 80 % du temps de travail moyen du CTN dont ils relèvent. En 2016, ces abattements concernaient dix codes risques correspondant à des activités hétéroclites414, soit près de 400 000 salariés et ont représenté 51 M€ de dépenses mutualisées (dans le cadre de la majoration de bouclage financier M2).
 
@@ -6663,7 +6251,6 @@ Enfin, l’Alsace-Moselle, dont la réglementation en matière d’AT-MP est iss
 [^414]: 414 Restauration rapide, nettoyage de locaux, désinsectisation et dératisation, acheminement et distribution de la presse, blanchisseries et teintureries, cabinets de soins médicaux et paramédicaux, sportifs professionnels, attractions foraines, agences matrimoniales, cabinets de graphologie.
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6681,7 +6268,6 @@ Apprécié par domaine d’activité, le signal adressé par le taux de cotisati
 
 <!-- p. 310 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### évolution des taux bruts moyens collectifs
 
@@ -6696,7 +6282,6 @@ a) Le transfert à la branche maladie pour sous-déclaration
 Tout d’abord, le transfert annuel à la branche maladie, financé par les majorations M2 et M3 (1 Md€ depuis 2015, contre 137 M€ à son instauration en 1997), a pour objet essentiel de compenser la sous-déclaration des maladies professionnelles (celle des accidents du travail étant marginale). Selon l’estimation la plus récente de la commission administrative qui en est chargée (2017), le coût potentiel de la sous-déclaration serait compris entre 850 M€ et 1,53 Md€, dont 755 M€ à 1,42 Md€ au titre des maladies professionnelles.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6714,7 +6299,6 @@ Comme la Cour l’a souligné419, la réparation des conséquences de l’utilis
 
 <!-- p. 312 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 c) L’imputation de dépenses au compte spécial
 
@@ -6729,7 +6313,6 @@ Une autre source de mutualisation, celle-là commune aux accidents du travail et
 [^422]: 422 Pour ces mêmes affections, la part des dépenses de prestations imputée au compte spécial était de 68 % pour les cancers et de 65 % pour les autres affections. 423 Avant la date de première constatation médicale de symptômes ou de lésions. 424 Reprise d’au moins la moitié du personnel, exercice d’une activité similaire avec les mêmes moyens de production (art D. 242-6-17 du code de la sécurité sociale). 425 En 2017, au regard d’une moyenne nationale de 50,4 % (contre 70 % en 2015), les taux d’imputation au compte spécial des maladies liées à l’amiante s’étageaient de 35,9 % (CARSAT Nord Est) à 67,8 % (CARSAT Languedoc-Roussillon).
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6746,7 +6329,6 @@ Le dispositif de tarification est présumé favoriser la prévention des acciden
 [^426]: 426 Elles intègrent les incidences d’évolutions de la situation des assurés qui n’ont plus de conséquences en tarification depuis la réforme de 2010 : révisions de taux d’incapacité permanente, rentes accordées à la suite de rechutes non imputables à l’employeur, capitaux liés à des décès survenus après que la situation médicale des assurés a été consolidée. 427 Arrêté du 22 décembre 2016 modifiant l’arrêté du 16 octobre 1995.
 
 <!-- p. 314 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 308
 
@@ -6773,7 +6355,6 @@ La direction des risques professionnels de la CNAM comme la littérature économ
 [^428]: 428 En 2016, 41 % des accidents du travail ont concerné des employés, 16,6 % des ouvriers non qualifiés, 33,3 % des ouvriers qualifiés et 7 % des cadres et des techniciens. 34 % des maladies professionnelles nouvellement constatées ont affecté des employés, 16 % des ouvriers non qualifiés, 41 % des ouvriers qualifiés et 8 % des cadres et techniciens. 50 % des rentes correspondent à des salaires annuels inférieurs ou égaux à 20 000€ et 90 % à des salaires annuels inférieurs ou égaux à 30 000 €. 429 Article L. 241-13 du code de la sécurité sociale. 430 En 2017, 41,5 M€ d’allègements généraux ont été imputés aux cotisations AT-MP. Depuis l’interruption de l’affectation d’impôts et de taxes en 2016, la branche AT-MP prend intégralement à sa charge l’incidence des allègements généraux sur ses recettes, à travers la majoration de bouclage financier M2. 431 Article L. 241-5 du code de la sécurité sociale modifié par la LFSS pour 2018.
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6853,7 +6434,6 @@ La fréquence des accidents du travail varie fortement en fonction du domaine d�
 
 <!-- p. 316 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Les années 2014 à 2016, premières années de plein effet de la réforme des seuils de tarification de 2010, ne marquent pas de rupture de tendance434. En 2016 comme en 2011, la sinistralité était surreprésentée parmi les entreprises à tarification mixte. À l’inverse, la fréquence des accidents a diminué dans les entreprises de moins de 20 salariés.
 
@@ -6870,7 +6450,6 @@ De fait, la sinistralité est fortement concentrée : ainsi, 6 % des 144 000 ét
 [^432]: 432 Par nature d’accident, la manutention manuelle est à l’origine de 53 % des accidents, suivie des chutes de plain-pied (13 %) et de hauteur (12 %) et de l’utilisation d’un outillage à main (9 %). 433 +8,3 % par rapport à 2013 (où il s’élevait à 37,5 millions). 434 En 2016, l’indice de fréquence des accidents du travail était de 25 pour 1 000 salariés dans la tranche de 0 à 9 salariés, de 39 pour 1 000 dans celle de 10 à 19 salariés, de 46 dans celle de 20 à 49 salariés et à 45 dans celle de 50 à 99 salariés. Il fléchit à 40 pour 1 000 salariés dans les entreprises de 100 à 149 salariés, à 39 dans celles de 150 à 199 salariés et à 30 dans celles de 200 salariés et plus. 435 Voir I – B – 2 – c) supra.
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6888,7 +6467,6 @@ Par ailleurs, les CARSAT peuvent accorder aux entreprises des avances (contrats 
 
 <!-- p. 318 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 3 - Mieux responsabiliser les entreprises recourant à l’intérim ou à la sous-traitance sur site
 
@@ -6901,7 +6479,6 @@ La sous-traitance sur site soulève une question voisine. Les règles de tarific
 [^439]: 439 S’agissant du capital représentatif de la rente ou du capital correspondant à un accident mortel, pour les sinistres les plus graves (incapacité permanente supérieure à 9 % et accidents mortels). 440 Qu’il s’agisse des locaux du donneur d’ordre ou d’un site désigné par ce dernier, et quel que soit le maître d’ouvrage, s’agissant de la construction.
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6923,7 +6500,6 @@ Lorsque le secteur d’activité est identifié et l’imputation à une section
 
 <!-- p. 320 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### nombre de maladies professionnelles nouvellement reconnues (2006-2017)
 
@@ -6963,7 +6539,6 @@ Dans tous les cas, un financement mutualisé, non ciblé et de faible montant, n
 [^443]: 443 La pénibilité se caractérise par une exposition du travailleur à un ou plusieurs facteurs de risques professionnels liés à des contraintes physiques marquées, un environnement physique agressif ou certains rythmes de travail. 444 Les analyses économétriques effectuées par l’IRDES montrent notamment que des résultats tangibles en matière de prévention sont observés lorsque des mesures d’imputation plus strictes aux comptes employeurs sont effectuées. Voir ainsi « Incidence of Musculoskeletal Disorders and related absences », Pascale Lengagne, Anissa Afrite, IRDES, 2015.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -6983,7 +6558,6 @@ Ainsi, la mutualisation excessive des dépenses liées aux maladies professionne
 
 <!-- p. 322 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Si la mutualisation du financement des sinistres dans le cadre d’un même secteur d’activité, totale pour les entreprises de petite taille (tarification collective) et partielle pour celles de taille intermédiaire (tarification mixte), est légitime dans son principe, les taux ne prennent pas du tout (entreprises de moins de 10 salariés) ou insuffisamment en compte la fréquence des sinistres quand celle-ci est anormalement élevée au regard de la moyenne des entreprises du même domaine d’activité (ensemble des autres entreprises).
 
@@ -7000,7 +6574,6 @@ La Cour formule ainsi les recommandations suivantes :
 \28. en tarification individuelle et mixte, fixer les taux de cotisation AT-MP par code risque au sein de chaque entreprise et non plus par section d’établissement ;
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GESTION LOURDE, UN CARACTÈRE INCITATIF À RENFORCER
 
@@ -7019,14 +6592,12 @@ LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GEST
 \34. accroître la fiabilité et l’efficience du processus de tarification des risques professionnels, en investissant dans l’amélioration de la performance des systèmes d’information qui y concourent.
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Quatrième partie
 
 # Favoriser une mise en œuvre plus efficace de leurs missions par les organismes de sécurité sociale
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre IX
 
@@ -7037,7 +6608,6 @@ LA TARIFICATION DES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES : UNE GEST
 # une nouvelle impulsion nécessaire
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION ______________________
 
@@ -7051,7 +6621,6 @@ Dans une précédente enquête, la Cour avait souligné le potentiel de simplifi
 
 <!-- p. 330 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Si la généralisation de la DSN aux entreprises du secteur privé est en voie d’achèvement sans incident notable (I), une nouvelle impulsion doit être donnée pour exploiter pleinement cet outil de simplification des déclarations et de fiabilisation du recouvrement des prélèvements sociaux et du paiement des prestations sociales (II).
 
@@ -7064,7 +6633,6 @@ La DSN répond à un objectif de simplification pour les entreprises et pour les
 La DSN a procédé initialement d’un double constat : le foisonnement des obligations déclaratives, générateur de coûts de gestion pour les entreprises et de risques d’erreurs ou de fraudes ; la persistance de déclarations sur support papier, en particulier pour les déclarations de salaires pour les indemnités journalières (DSIJ). La mise en place du nouvel outil a visé une réduction des formulaires déclaratifs et une généralisation de la transmission automatisée des données sociales.
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7088,7 +6656,6 @@ Outre la déclaration annuelle des données sociales unifiée (DADS-U)451, qui r
 
 <!-- p. 332 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 - deux déclarations retraçant l’évolution des contrats de travail à des fins statistiques : la déclaration mensuelle de main d’œuvre (DMMO) et l’enquête trimestrielle sur les mouvements de main d’œuvre (EMMO).
 
@@ -7107,7 +6674,6 @@ Les entreprises relevant du régime général - ou leur mandataire, notamment le
 [^454]: 454 Selon le procédé de l’échange de données informatisé (EDI), qui prend la forme d’un envoi de fichier de données. Les entreprises ne peuvent plus télédéclarer les données sociales selon le procédé dit d’échange de formulaire informatisé (EFI), c’est-à-dire par une saisie en ligne sur internet.
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7131,7 +6697,6 @@ Pour les entreprises du régime agricole, la MSA reçoit directement les donnée
 
 <!-- p. 334 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Schéma n° 3 : circuit simplifié des données de la DSN pour les entreprises relevant du régime général 457
 
@@ -7144,7 +6709,6 @@ La DSN actuelle est le produit de plusieurs années de tâtonnements au cours de
 [^457]: 457 Plusieurs régimes de retraite de base ou complémentaire et, le cas échéant, maladie et AT-MP propres à certaines professions ont également été intégrés à la DSN en 2017 : CAMIEG, CNIEG, CPRP-SNCF, CRCPNPAC, CRPCEN et IRCANTEC. Par ailleurs, les « blocs » stockent les données préalablement à leur affectation aux organismes qui en sont destinataires ; en définitive, il n’a pas été créé de bloc 2 pour les organismes de protection complémentaire.
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7164,7 +6728,6 @@ Un nouveau chantier a été ouvert à partir de 2012, en capitalisant une partie
 
 <!-- p. 336 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Une gouvernance duale du projet qui est parvenue à mobiliser les acteurs concernés
 
@@ -7179,7 +6742,6 @@ Le GIP-MDS a, de son côté, joué un rôle moteur dans l’élaboration du proj
 Ce mode de gouvernance a favorisé une approche concertée, tout en mettant en lumière la nécessité pour l’État d’exercer fermement sa capacité à faire prévaloir des objectifs d’intérêt général.
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7205,7 +6767,6 @@ La DSN a été instaurée, puis généralisée sous la forme d’une obligation 
 
 <!-- p. 338 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Les données collectées auparavant dans le cadre de déclarations distinctes ont été intégrées à la DSN en trois phases :
 
@@ -7222,7 +6783,6 @@ La DSN permet, en outre, à l’employeur d’effectuer le paiement des prélèv
 [^459]: 459 Depuis 2011, la collecte des contributions d’assurance chômage et des cotisations AGS a été transférée de Pôle emploi aux URSSAF, sauf exception (intermittents du spectacle, salariés expatriés et titulaires d’un contrat de sécurisation professionnelle).
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7242,7 +6802,6 @@ Au 15 mars 2018, 1,6 million d’entreprises et 2 millions d’établissements, 
 
 <!-- p. 340 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### évolution du nombre d’entreprises transmettant des DSN (janvier 2015-mars 2018)
 
@@ -7331,7 +6890,6 @@ La part des prélèvements sociaux recouvrés à travers la DSN a connu une mont
 [^461]: 461 Ce chiffre ne comprend pas les entreprises utilisant le titre emploi service entreprise agricole (TESA), qui ont été intégrées au dispositif DSN en avril 2018.
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7349,7 +6907,6 @@ Si les textes prévoient l’application de pénalités en cas de non-déclarati
 
 <!-- p. 342 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### D - Des fonctionnalités encore manquantes à compléter
 
@@ -7366,7 +6923,6 @@ De même, les modalités nécessaires d’application des contrats de protection
 De fait, l’implication d’une partie des organismes de protection complémentaire dans le projet DSN reste insuffisante. Certains organismes concernés ont tardé à émettre les fiches de paramétrage nécessaires à l’adaptation de leur logiciel de paie par les entreprises. Les institutions de prévoyance semblent les plus avancées. Selon la Fédération nationale de la mutualité française (FNMF), sur plus de 200 mutuelles, seules 90 auraient exploité des données issues de la DSN en février 2018. Alors que la DSN a pour objet de remplacer cette déclaration, des organismes complémentaires ont dû demander à leurs adhérents de communiquer une DADS-U début 2018.
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7388,7 +6944,6 @@ De même, la déclaration d’un arrêt de travail par une DSN événementielle 
 
 <!-- p. 344 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Enfin, les employeurs utilisant le titre emploi service (TESE), le chèque emploi associatif (CEA) ou le titre emploi service agricole (TESA) ne peuvent ni déclarer des événements, ni saisir les données nécessaires aux organismes complémentaires, ni procéder à des régularisations. Si l’ACOSS prévoit d’ajouter cette dernière possibilité d’ici fin 2018, les autres fonctionnalités doivent l’être au plus tard en 2020. Le retard pris dans l’adaptation des dispositifs de titre simplifié à la DSN marque une limite importante pour la simplification effective des démarches des entreprises de petite taille qui y recourent.
 
@@ -7401,7 +6956,6 @@ En dépit d’une première étape pour l’essentiel réussie, avec la généra
 Faire de la DSN une déclaration universelle implique d’en étendre l’application à l’ensemble des employeurs, publics comme privés, et d’y intégrer les informations des principales déclarations sociales établies à partir des données de la paie qu’elle n’a pas encore remplacées.
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7423,7 +6977,6 @@ Si les pouvoirs publics ont entendu prévenir tout risque opérationnel lié à 
 
 <!-- p. 346 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 À ce stade, c’est le flux d’information « PASRAU » (prélèvement à la source pour les revenus autres que salariaux), mis en place en octobre 2017, qui sert de succédané à la DSN pour la mise en œuvre du prélèvement à la source sur les revenus des fonctionnaires. « PASRAU » recueillera ainsi à titre provisoire les salaires des fonctionnaires, tant qu’ils ne sont pas intégrés à la DSN, en plus des revenus non salariaux des personnes assujetties à l’impôt sur le revenu.
 
@@ -7442,7 +6995,6 @@ Pour leur part, les organismes de protection sociale destinataires de déclarati
 Par ailleurs, l’augmentation significative des personnels conduisant des carrières mixtes plaide pour un dispositif qui permette d’agréger rapidement et de manière exhaustive les droits à pension de retraite acquis à la fois en tant que salariés du secteur privé et fonctionnaires.
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7460,7 +7012,6 @@ La plupart des pistes d’intégration de nouvelles déclarations envisagées pa
 
 <!-- p. 348 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans les autres champs, les projets d’intégration de nouvelles déclarations portent sur l’attestation de salaire dans le cadre d’un temps partiel thérapeutique et sur les déclarations qui alimentent la statistique publique, telles que l’enquête activité et conditions d’emploi de la main d’œuvre (ACEMO) de la DARES et l’enquête sur le coût de la main d’œuvre et la structure des salaires (ECMOSS) de l’Insee.
 
@@ -7479,7 +7030,6 @@ La DSN s’est accompagnée d’une simplification des modalités déclaratives.
 Des rapprochements ont ainsi été opérés entre données similaires. Parmi les plus significatifs, le nombre de définitions distinctes de la durée du travail a ainsi été réduit de 14 à 3. D’autres simplifications ont porté sur les prélèvements sociaux pris en compte pour le calcul de certaines prestations sociales. Comme c’était déjà le cas des indemnités journalières
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7499,7 +7049,6 @@ L’harmonisation des bases de prélèvements sociaux apparaît à cet égard un
 
 <!-- p. 350 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Il serait par ailleurs possible de retirer de la DSN la déclaration de données pouvant être déduites d’autres données. À partir des données déclarées par les employeurs, l’ACOSS pourrait ainsi reconstituer, puis transmettre aux autres organismes de protection sociale concernés l’effectif moyen mensuel et annuel.
 
@@ -7514,7 +7063,6 @@ D’autres fonctionnalités pourraient par la suite être envisagées. Enrichi d
 [^468]: 468 Ordonnance n° 2018-474 du 12 juin 2018 relative à la simplification et à l’harmonisation des définitions des assiettes des cotisations et contributions de sécurité sociale.
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7534,7 +7082,6 @@ En mars 2018, le ministre de l’action et des comptes publics a avancé un mont
 
 <!-- p. 352 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Aucune autre évaluation n’étant intervenue à ce jour, il conviendrait
 
@@ -7553,7 +7100,6 @@ Les données agrégées de salaires déclarées par les entreprises au titre de 
 De ce fait, les assiettes salariales déclarées de cotisations sociales et les salaires déclarés reportés aux comptes de carrière des salariés en vue d’ouvrir des droits à la retraite de base peuvent différer, sans que les URSSAF ou que les caisses de retraite de base du réseau de la CNAV ne
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7571,7 +7117,6 @@ La convention d’objectifs et de gestion (COG) entre l’ACOSS et l’État pou
 
 <!-- p. 354 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Au regard des enjeux d’amélioration de la qualité du recouvrement et de lutte contre la fraude470, les engagements pris par l’ACOSS doivent recevoir une concrétisation rapide. À cet égard, il importe qu’elle identifie rapidement les rapprochements pouvant être effectués entre données agrégées et individuelles et entre données individuelles. Il conviendra ensuite que l’ACOSS mette en œuvre un processus d’industrialisation des contrôles automatisés de cohérence. Il lui incombera enfin de mettre en place des modalités d’échange avec les entreprises permettant d’obtenir effectivement les régularisations nécessaires.
 
@@ -7582,7 +7127,6 @@ Cette évolution implique dans un premier temps de faire converger les nomenclat
 [^470]: 470 Sur les enjeux correspondants, voir Cour des comptes, Rapport public annuel 2018, Tome II. La lutte contre la fraude aux cotisations sociales : une politique à relancer, p. 241-263, janvier 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7602,7 +7146,6 @@ La CNAV a investi dans la création d’une base de données pour alimenter le s
 
 <!-- p. 356 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La CNAF mène depuis octobre 2017 une expérimentation pour renforcer le contrôle des ressources déclarées pour la perception du revenu de solidarité active (RSA). La création d’ici juin 2019 d’une « base ressources »473 en lien avec la réforme des aides au logement474 contribuerait également à fiabiliser l’attribution de cette prestation, en assurant une connaissance actualisée des ressources prises en compte à ce titre. La CNAF mentionne à cet égard un potentiel de 125 M€ d’économies de frais de gestion des CAF, permis par une réduction de la volumétrie des indus et des rappels à traiter. De fait, les indus et rappels liés à l’actualisation ou à la correction des données des bénéficiaires des prestations engendrent des coûts de gestion significatifs pour les organismes de protection sociale.
 
@@ -7615,7 +7158,6 @@ Quant aux prestations et aides accordées par les CPAM, au-delà des progrès à
 [^473]: 473 Alimentée mensuellement par des données de salaires de la DSN et de revenus de remplacement issus du flux PASRAU. Les autres revenus (comme les pensions alimentaires) continueraient d’être transmis à un rythme annuel par la DGFiP. 474 Voir B - 2 – supra. 475 Voir I - D - 2 - supra.
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7635,7 +7177,6 @@ Compte tenu par ailleurs de l’absence de suivi précis des coûts engagés par
 
 <!-- p. 358 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### Des coûts mal connus
 
@@ -7654,7 +7195,6 @@ Dans ce contexte, il convient de préparer et d’afficher une feuille de route 
 Seul l’État, dans sa dimension interministérielle, est en mesure d’assurer la cohérence et la réalisation des objectifs initialement assignés à la DSN. C’est la raison pour laquelle il est urgent de reconstituer, en la renforçant, une véritable maîtrise d’ouvrage stratégique, sous l’autorité des trois ministres concernés (santé, emploi-travail, budget), qui soit en position de proposer les arbitrages nécessaires. Un délégué interministériel
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LA DÉCLARATION SOCIALE NOMINATIVE : UNE PREMIÈRE ÉTAPE RÉUSSIE, UNE NOUVELLE IMPULSION NÉCESSAIRE
 
@@ -7678,7 +7218,6 @@ Du point de vue des usagers, l’utilisation des données individuelles de la DS
 
 <!-- p. 360 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Enfin, l’utilisation par les organismes sociaux de ces mêmes données individuelles n’en est encore qu’à un stade embryonnaire. Elles restent à mettre pleinement au service de la fiabilisation des déclarations de prélèvements sociaux par les employeurs de salariés et de celles de ressources des demandeurs et titulaires d’un grand nombre de prestations et aides sociales, ainsi que de la lutte contre la fraude.
 
@@ -7695,7 +7234,6 @@ La Cour formule ainsi les recommandations suivantes :
 \39. reconstituer une gouvernance interministérielle chargée de définir les priorités, la méthodologie et les étapes nécessaires pour utiliser pleinement les potentialités de la DSN et en mesurer les gains et les coûts pour les entreprises et les administrations.
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Chapitre X
 
@@ -7706,7 +7244,6 @@ La Cour formule ainsi les recommandations suivantes :
 # Martinique : un redressement impératif
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -7722,7 +7259,6 @@ En 2017, les CGSS et CAF de la Guadeloupe, de la Guyane et de la Martinique, ave
 
 <!-- p. 364 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans un contexte économique et social exigeant pour l’exercice de ses missions, l’organisation de la sécurité sociale dans les Antilles-Guyane présente une grande complexité (I). Malgré les moyens mobilisés, une part importante des prestations est versée dans des délais excessifs ou pour des montants erronés, tandis que le recouvrement des prélèvements sociaux est largement défaillant (II). Au-delà d’indispensables mesures d’urgence, un redressement durable de cette situation appelle des transformations en profondeur dans l’organisation des missions, l’emploi des ressources humaines et le soutien apporté par les organismes nationaux au fonctionnement des caisses (III).
 
@@ -7739,7 +7275,6 @@ Trait commun aux trois départements, seule une personne sur deux y est en activ
 [^483]: 483 Le nombre de naissances se réduit et le solde migratoire est négatif. 484 En référence aux seuils de pauvreté locaux (soit 60 % de la médiane des revenus disponibles).
 
 <!-- p. 365 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -7747,10 +7282,8 @@ LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE :
 
 familles monoparentales, plus exposées au risque de pauvreté, sont beaucoup plus fréquentes qu’en métropole.
 
-###### Tableau n° 58 : indicateurs socio-économiques sous-jacents à l’activité des CGSS et CAF en Guadeloupe, en Guyane et à la Martinique
-
 <!-- tableau id=p365-t254 pages=365 -->
-Tableau n° 58 : indicateurs socio-économiques sous-jacents à l’activité des CGSS et CAF en Guadeloupe, en Guyane et à la Martinique
+- **Titre** : Tableau n° 58 : indicateurs socio-économiques sous-jacents à l’activité des CGSS et CAF en Guadeloupe, en Guyane et à la Martinique
 
 |  | Guadeloupe | Guyane | Martinique | France entière |
 | --- | --- | --- | --- | --- |
@@ -7781,7 +7314,6 @@ Les CAF servent un important volume de prestations conditionnées par la product
 
 <!-- p. 366 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La part élevée des familles recensées comme monoparentales et l’étendue du travail dissimulé créent un risque sur l’exhaustivité des ressources déclarées au titre du foyer par les bénéficiaires des prestations et des aides sociales tributaires ou modulées en fonction du niveau des ressources de ce dernier. En Guyane, la place importante de l’habitat informel crée une difficulté spécifique pour la délivrance des correspondances administratives et le contrôle sur place de la réalité des situations familiales et des ressources déclarées.
 
@@ -7796,16 +7328,13 @@ Les CGSS ont une compétence généraliste, à l’exception des prestations fam
 [^485]: 485 En 2017, la CGSS de la Guyane comptait près de 23 000 bénéficiaires de l’AME, contre 11 600 en 2014. 486 D’après la méthode d’estimation révisée par la CNAF en 2017, la charge de travail des CAF de la Guadeloupe et de la Martinique les place aux 31ème et 37ème rangs de son réseau de 101 caisses départementales, alors que ces départements sont respectivement les 60ème et 63ème départements les plus peuplés. La CAF de la Guyane, qui dessert le 78ème département le plus peuplé, se situe quant à elle au 59ème rang.
 
 <!-- p. 367 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
 361
 
-###### Tableau n° 59 : prélèvements sociaux, prestations versées et frais de gestion administrative (2017, en M€) et effectifs (2017, en ETPMA)
-
 <!-- tableau id=p367-t206 pages=367 -->
-Tableau n° 59 : prélèvements sociaux, prestations versées et frais de gestion administrative (2017, en M€) et effectifs (2017, en ETPMA)
+- **Titre** : Tableau n° 59 : prélèvements sociaux, prestations versées et frais de gestion administrative (2017, en M€) et effectifs (2017, en ETPMA)
 
 |  | Guadeloupe | Guyane | Martinique | Sous-total | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7820,9 +7349,9 @@ Tableau n° 59 : prélèvements sociaux, prestations versées et frais de gestio
 | CAF – Budget de gestion administrative (2017 exécuté) | 22 | 10 | 20 | 52 | 240 |
 | CGSS – Effectifs (2017 – CDI) | 932 | 333 | 802 | 2 067 |  |
 | CAF – Effectifs (2017 – CDI) | 296 | 141 | 271 | 708 | 2 775 |
-<!-- /tableau -->
 
-Sources : caisses locales et nationales. Les montants de prélèvements se rapportent aux seuls cotisants rattachés aux CGSS, à l’exclusion de ceux gérés par des URSSAF métropolitaines.
+- **Source** : caisses locales et nationales. Les montants de prélèvements se rapportent aux seuls cotisants rattachés aux CGSS, à l’exclusion de ceux gérés par des URSSAF métropolitaines.
+<!-- /tableau -->
 
 ##### 1 - La coexistence de caisses intégrées (CGSS) et de caisses d’allocations familiales sur le modèle hexagonal
 
@@ -7834,7 +7363,6 @@ Dans chacun des quatre départements d’outre-mer créés en 1946 - la Guadelou
 
 <!-- p. 368 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 À leur création en 1947, les missions des CGSS coïncidaient, sauf exception488, avec celles des caisses de sécurité sociale des salariés du secteur privé alors en vigueur en métropole. Elles s’en écartent depuis les ordonnances du 21 août 1967, qui, en métropole, ont confié à des organismes locaux distincts les risques maladie-maternité et AT-MP (CPAM), le risque vieillesse (CRAM, auxquelles ont succédé des CARSAT en 2010) et le recouvrement des prélèvements (URSSAF).
 
@@ -7851,7 +7379,6 @@ Pour l’exercice de ses différentes missions, chaque CGSS exploite environ 250
 [^488]: 488 Elles couvraient tous les risques, y compris la famille, alors qu’en métropole, les CAF avaient remplacé en 1945 les caisses de compensation de la loi du 11 mars 1932. 489 Les CPG ont pour objet de décliner au niveau des organismes locaux les objectifs opérationnels fixés par les conventions d’objectifs et de gestion (COG) passées par les organismes nationaux avec l’État.
 
 <!-- p. 369 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -7871,7 +7398,6 @@ En définitive, les CGSS sont des organismes multibranches et régimes difficile
 
 <!-- p. 370 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## II - Un service public de la sécurité sociale pour partie défaillant
 
@@ -7890,7 +7416,6 @@ Prises ensemble, les dépenses de gestion administrative des trois CGSS et des t
 [^493]: 493 Entre 2013 et 2017, les dépenses de gestion administrative hors investissement de la CGSS de la Martinique ont été réduites de 83,2 M€ à 75,2 M€, tandis que celles de la CGSS et de la CAF de Guyane ont été respectivement portées de 30,9 M€ à 33,9 M€ et de 9,1 M€ à 10,5 M€.
 
 <!-- p. 371 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -7902,10 +7427,8 @@ De 2013 à 2017, les effectifs des CGSS ont baissé de 116 ETP (-5,3 %). Ceux de
 
 ###### Tableau n° 60 : évolution des effectifs des CGSS (2013-2017)
 
-###### et des CAF (2012-2017)495
-
 <!-- tableau id=p371-t296 pages=371 -->
-et des CAF (2012-2017)495
+- **Titre** : et des CAF (2012-2017)495
 
 |  | Base 2012 (CAF) et 2013 (CGSS) | 2017 | En ETP | Variation par rapport à la base › En ETP | Variation par rapport à la base › En % | En % | Moyenne réseau › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7918,9 +7441,9 @@ et des CAF (2012-2017)495
 | Total | 2 184,6 | 2 068,8 |  | -115,8 | -5,3 % |  | - |
 | CAF |  |  |  |  |  |  |  |
 | Total (CDI) | 695,5 | 727,6 |  | \+32,1 | \+4,6 % |  | -2,2 % |
-<!-- /tableau -->
 
-Note de lecture : l’évolution des effectifs du régime agricole (MSA) correspond à la période 2011-2015. Les effectifs des CAF sont exprimés pour 2017 en ETP au 31 décembre et non en moyenne annuelle, conformément aux modalités de suivi de la COG 2013-2017. Source : Cour des comptes d’après les données des organismes nationaux de sécurité sociale.
+- **Lecture** : l’évolution des effectifs du régime agricole (MSA) correspond à la période 2011-2015. Les effectifs des CAF sont exprimés pour 2017 en ETP au 31 décembre et non en moyenne annuelle, conformément aux modalités de suivi de la COG 2013-2017. Source : Cour des comptes d’après les données des organismes nationaux de sécurité sociale.
+<!-- /tableau -->
 
 La baisse globale des effectifs des CGSS s’est concentrée sur celles de la Guadeloupe (-63 ETP, soit -6,3 %) et de la Martinique (-60 ETP, soit -6,9 %) et a concerné toutes les missions, sauf les AT-MP. Elle a été moins forte que la moyenne nationale pour la branche maladie et plus forte pour le recouvrement, la vieillesse et le régime agricole. Pour leur part, les effectifs de la CGSS de la Guyane ont augmenté (de 7 ETP, soit +2,4 %).
 
@@ -7928,7 +7451,6 @@ La baisse globale des effectifs des CGSS s’est concentrée sur celles de la Gu
 
 <!-- p. 372 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Les CAF ont été exemptées de l’effort de réduction d’effectifs appliqué à la branche famille au cours de la COG 2014-2017496. Entre 2012 et 2017, leurs effectifs en CDI ont augmenté de 32 ETP (+4,6 %).
 
@@ -7941,7 +7463,6 @@ Des investissements importants ont été réalisés, principalement pour les CGS
 [^496]: 496 Fin 2017, les effectifs de la branche famille s’établissaient à 31 995 agents (en ETP fin de mois), contre 32 707 en base 2012. Alors que la COG 2014-2017 prévoyait une réduction de 1 000 ETP, soit le non remplacement d’un départ en retraite sur cinq, la branche famille a restitué 712 ETP en CDI au total fin 2017. 497 Au regard d’une moyenne nationale de 23 %, la part des bénéficiaires de minima sociaux parmi les allocataires des CAF de la Guadeloupe, la Martinique et de la Guyane est comprise entre 45 % et 49 %. 498 UCANSS.
 
 <!-- p. 373 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -7963,7 +7484,6 @@ L’absentéisme pour maladie est particulièrement élevé dans les CGSS et, da
 
 <!-- p. 374 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 3 - Une productivité non mesurée ou en retrait
 
@@ -7978,7 +7498,6 @@ Dans les DOM comme en métropole, l’activité des caisses de sécurité social
 [^502]: 502 À titre d’illustration, contrairement aux URSSAF, l’ACOSS ne suit pas le nombre de comptes cotisants actifs pondérés (CAP) par ETP, ni le coût unitaire de gestion par CAP.
 
 <!-- p. 375 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -7988,10 +7507,8 @@ LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE :
 
 Les délais de mise en paiement des prestations par les CAF et CGSS de la Martinique et les CAF de la Guadeloupe et de la Guyane approchent ou dépassent parfois les objectifs qui leur sont assignés par le niveau national. En revanche, les CGSS de la Guadeloupe et de la Guyane versent avec retard les indemnités journalières et les pensions de retraite.
 
-###### Tableau n° 61 : délais de mise en paiement des prestations (2017)
-
 <!-- tableau id=p375-t297 pages=375 -->
-Tableau n° 61 : délais de mise en paiement des prestations (2017)
+- **Titre** : Tableau n° 61 : délais de mise en paiement des prestations (2017)
 
 |  | Objectif | Guadeloupe | Guyane | Martinique | Moyenne nationale |
 | --- | --- | --- | --- | --- | --- |
@@ -8003,9 +7520,9 @@ Tableau n° 61 : délais de mise en paiement des prestations (2017)
 | CAF |  |  |  |  |  |
 | › Minimas sociaux Part des pièces traitées en moins de 10 jours | 90 % | 85,1 % | 90,7 % | 97,1 % | 94 % |
 | ›› Autres prestations Part des pièces traitées en moins de 15 jours | 85 % | 84 % | 89 % | 99 % | 86 % |
-<!-- /tableau -->
 
-Sources : CNAF, CNAM et CNAV.
+- **Source** : CNAF, CNAM et CNAV.
+<!-- /tableau -->
 
 Depuis 2014, la CAF de la Martinique fait partie de celles qui versent le plus rapidement les prestations. Depuis 2017, la CAF de la Guyane les verse en moyenne annuelle dans les délais prescrits, bien qu’avec des fluctuations. Avant 2016, tel était également le cas de la CAF de la Guadeloupe. Depuis lors, ses résultats se sont détériorés sous l’effet de l’absentéisme et de départs en retraite tardivement remplacés.
 
@@ -8013,7 +7530,6 @@ Depuis 2014, la CAF de la Martinique fait partie de celles qui versent le plus r
 
 <!-- p. 376 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Si la CGSS de la Martinique se rapproche progressivement de l’objectif national de délai de règlement à 30 jours des indemnités journalières non subrogées par l’employeur et a respecté en 2017 l’objectif intermédiaire qui lui a été assigné (42 jours), la CGSS de la Guadeloupe et, malgré des progrès504, celle de la Guyane, en restent éloignées.
 
@@ -8028,7 +7544,6 @@ En 2017, plus d’une pension de retraite sur trois mises en paiement par la CGS
 [^504]: 504 Le délai de règlement est passé de 104 jours en 2016 à 71 jours en 2017. 505 Alors qu’ils étaient respectés en 2014, les objectifs nationaux de versement à échéance ont reculé depuis 2015, tout particulièrement en 2017. 506 Contrôles automatisés intégrés aux systèmes d’information, supervisions internes aux services ordonnateurs qui liquident les prestations, contrôles effectués par les agences comptables sur les prestations liquidées avant ou après leur mise en paiement. 507 Les impacts portent sur le montant mensuel ou la date d’effet de la pension.
 
 <!-- p. 377 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8046,7 +7561,6 @@ Les résultats particulièrement dégradés du recouvrement des prélèvements s
 
 <!-- p. 378 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 1 - L’absence de récupération d’une grande partie des créances sur les cotisants
 
@@ -8059,16 +7573,13 @@ Faute de règlement ou d’admission en non-valeur lorsque les conditions juridi
 [^512]: 512 Dont 273,8 M€ pour la CGSS de la Guadeloupe (20,5 % du flux de l’exercice), 211,3 M€ pour celle de la Martinique (13,7 %) et 101,1 M€ pour celle de la Guyane (19,5 %). 513 Dont 2,32 Md€ pour la Guadeloupe, 1,26 Md€ pour la Martinique et 0,55 Md€ pour la Guyane. 514 +3,3 % en 2015, +6,7 % en 2016 et +7,1 % en 2017, cette dernière accélération concernant exclusivement la Martinique et la Guyane.
 
 <!-- p. 379 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
 373
 
-###### Tableau n° 62 : restes à recouvrer sur les prélèvements exigibles en 2017 (fin mars 2018, en M€) et stock des créances (fin 2017, en M€)
-
 <!-- tableau id=p379-t206 pages=379 -->
-Tableau n° 62 : restes à recouvrer sur les prélèvements exigibles en 2017 (fin mars 2018, en M€) et stock des créances (fin 2017, en M€)
+- **Titre** : Tableau n° 62 : restes à recouvrer sur les prélèvements exigibles en 2017 (fin mars 2018, en M€) et stock des créances (fin 2017, en M€)
 
 |  | Restes à recouvrer 2017 › Prélèvements exigibles | Restes à recouvrer 2017 › Restes à recouvrer | Restes à recouvrer 2017 › Taux d’impayés | Stock des créances (tous exercices) › Prélèvements | Stock des créances (tous exercices) › Total, y compris majorations et pénalités | Stock des créances (tous exercices) › % du total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8081,16 +7592,14 @@ Tableau n° 62 : restes à recouvrer sur les prélèvements exigibles en 2017 (f
 | Praticiens et auxiliaires médicaux | 0,0 | 0,0 | 0 % | 34,0 | 36,9 | 0,9 % |
 | Divers | 0,8 | 0,0 | 0 % | 4,7 | 5,4 | 0,1 % |
 | Total | 3 394,2 | 586,1 | 17,3 % | 3 634,3 | 4 133,5 | 100,0 % |
-<!-- /tableau -->
 
-Note de lecture : depuis 2016, les prélèvements des praticiens et auxiliaires médicaux sont intégrés à ceux des professions libérales. Sources : ACOSS (restes à recouvrer) et CGSS (stock des créances).
+- **Lecture** : depuis 2016, les prélèvements des praticiens et auxiliaires médicaux sont intégrés à ceux des professions libérales. Sources : ACOSS (restes à recouvrer) et CGSS (stock des créances).
+<!-- /tableau -->
 
 Au bout de 100 jours suivant leur exigibilité, seules 33 % à 40 % des créances sont récupérées, contre plus de 70 % pour les URSSAF. À 300 jours, ce même taux plafonne autour de 60 %, contre plus de 90 %.
 
-###### Tableau n° 63 : taux de récupération des créances (toutes catégories de cotisants, en %)
-
 <!-- tableau id=p379-t480 pages=379 -->
-Tableau n° 63 : taux de récupération des créances (toutes catégories de cotisants, en %)
+- **Titre** : Tableau n° 63 : taux de récupération des créances (toutes catégories de cotisants, en %)
 
 |  |  | Guadeloupe | Guyane | Martinique | URSSAF |
 | --- | --- | --- | --- | --- | --- |
@@ -8101,15 +7610,14 @@ Tableau n° 63 : taux de récupération des créances (toutes catégories de cot
 | + | 2014 | 60,0 | 61,0 | 54,5 | 88,3 |
 | À 300 jours | 2015 | 58,7 | 64,4 | 49,8 | 88,3 |
 | + | 2016 | 59,1 | 63,8 | 58,9 | 92,4 |
-<!-- /tableau -->
 
-Source : ACOSS.
+- **Source** : ACOSS.
+<!-- /tableau -->
 
 [^515]: 515 Dont 73 M€ pour la Guadeloupe (au titre notamment de l’hôpital de Marigot (10,8 M€), du centre hospitalier de Pointe-à-Pitre (8,5 M€), de la commune de Saint Louis (3,7 M€) et de l’établissement public régional Guadeloupe formation (3,6 M€) ; 66 M€ pour la Martinique (notamment les communes de Fort-de-France (14,5 M€) et du Lorrain (2 M€), le centre hospitalier de Fort-de-France (10,5 M€), la chambre des métiers de la Martinique (2,2 M€) et l’hôpital du Saint Esprit (2,1 M€) ; 29 M€ pour la Guyane (notamment l’ancien conseil général (5,2 M€) et les communes de Cayenne (7,3 M€), de Saint-Laurent du Maroni (4,6 M€) et de Matoury (4 M€). Les montants par débiteur correspondent à leur situation à fin juin 2017.
 
 <!-- p. 380 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### 2 - Des causes pour partie exogènes
 
@@ -8124,7 +7632,6 @@ Plusieurs éléments peuvent se conjuguer pour fragiliser la chaîne du recouvre
 [^516]: 516 En application des dispositions du code de la sécurité sociale, les établissements des entreprises d’au moins 1 000 salariés relèvent obligatoirement d’une seule URSSAF. Pour les autres entreprises, une centralisation est possible à leur demande. Parfois, les comptes de filiales sont également centralisés avec ceux de la société mère. 517 Cour des comptes, Rapport sur la situation financière et la gestion des collectivités territoriales et de leurs établissements publics, octobre 2017, Chapitre IV La situation financière des collectivités des départements d’outre-mer, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 381 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8144,7 +7651,6 @@ De fait, l’absence répétée de déclaration au titre d’une échéance ne d
 
 <!-- p. 382 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Si les actions de recouvrement amiable (appel au cotisant pour obtenir le règlement de l’exigibilité, parfois accompagné de la mise en place d’un échéancier de paiements) se développent, elles s’inscrivent encore en deçà des pratiques métropolitaines (20,1 % des cotisants qui en remplissent les critères à la CGSS de la Guadeloupe et 39,8 % à celle de la Martinique au regard d’une moyenne nationale de 57,5 % en 2016). Elles permettent pourtant de prévenir l’accumulation de créances non réglées.
 
@@ -8159,7 +7665,6 @@ Dans un premier temps, les employeurs ont bénéficié d’une tolérance, en ra
 [^521]: 521 Dont 734 M€ pour la Guadeloupe (soit 32 % des créances nées avant 2017), 231 M€ pour la Martinique (18 %) et 145 M€ pour la Guyane (26 %). 522 Loi n° 2009-594 du 27 mai 2009.
 
 <!-- p. 383 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8173,7 +7678,6 @@ Les difficultés de recouvrement des prélèvements sociaux affectent la gouvern
 
 <!-- p. 384 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ## III - Des transformations structurelles à mettre en œuvre
 
@@ -8188,7 +7692,6 @@ Afin de réduire les erreurs affectant les prestations mises en paiement, des su
 Au-delà de ces premières mesures, trois transformations plus en profondeur sont à considérer : une redéfinition des missions des caisses, des réorganisations internes et un soutien plus efficace des organismes nationaux de sécurité sociale à l’exercice de leurs missions.
 
 <!-- p. 385 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8208,7 +7711,6 @@ Afin de concentrer l’action des agents de direction des caisses de sécurité 
 
 <!-- p. 386 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La nouvelle organisation du recouvrement permettrait d’instaurer une chaîne de responsabilités continue et directe entre l’ACOSS et un directeur inter-régional du recouvrement. Ce dernier pourrait être mobilisé exclusivement sur des objectifs propres au recouvrement, tendant à réduire les écarts de performance avec les URSSAF métropolitaines. L’ACOSS serait en mesure d’intervenir en tant que tête de réseau sur sa désignation et l’évaluation de ses résultats. Pour leur part, les CGSS n’auraient plus que deux interlocuteurs nationaux (la CNAM et la CNAV), à l’instar des caisses d’assurance retraite et de santé au travail (CARSAT) en métropole.
 
@@ -8223,7 +7725,6 @@ Les sites de l’URSSAF inter-régionale en Guadeloupe, en Guyane et à la Marti
 [^526]: 526 En application des dispositions de la loi de financement de la sécurité sociale pour 2018, la caisse nationale et les caisses locales du RSI poursuivent leur activité en tant que caisses déléguées de celles du régime général jusqu’au 1er janvier 2020, date à laquelle le RSI est définitivement intégré au régime général. 527 À titre d’illustration, les sites de production des différents départements franciliens ont été spécialisés par segments de cotisants et gèrent ces derniers quel que soit le département dans lequel ils exercent leur activité.
 
 <!-- p. 387 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8243,7 +7744,6 @@ Au cours de la précédente génération de COG avec l’État (2013-2017 pour l
 
 <!-- p. 388 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Les réseaux qui ont conservé un maillage départemental sont les plus actifs dans cet effort de rationalisation. Dans le cadre du projet « travail en réseau de l'assurance maladie » (TRAM), l’assurance maladie mutualise quatre processus de gestion au sein de pôles nationaux528 et sept activités au sein de pôles interdépartementaux spécialisés529. Pour sa part, la branche famille mutualise plusieurs activités à titre obligatoire530 ou facultatif531 au sein de 16 ensembles régionaux de France métropolitaine.
 
@@ -8254,7 +7754,6 @@ Dotée depuis 1967 d’un réseau de 16 caisses régionales en métropole, la br
 528 Paie, plateformes de services téléphoniques de délestage pérenne, capitaux décès et aide médicale de l’État (AME). 529 Invalidité, rentes AT-MP, plateformes de services aux employeurs et aux assurés sociaux, recours contre tiers, oppositions à tiers détenteur, relations internationales et numérisation des feuilles de soins papier. 530 Allocation de soutien familial (ASF) et récupération des impayés de pensions alimentaires, assurance vieillesse des parents au foyer (AVPF) et numérisation des courriers entrants. La première mutualisation a permis la création de l’agence de recouvrement des impayés de pensions alimentaires au 1er janvier 2017, service national de la CNAF s’appuyant sur 22 CAF pivot et une MSA en France métropolitaine. 531 Immatriculation des bénéficiaires, allocation journalière de présence parentale et télé-recouvrement des créances. 532 Versements pour la retraite, rachats de cotisations, rétablissements dans les droits, annulations de cotisations, allocations veuvage et certains dossiers de retraite faisant application de conventions internationales. 533 Prélèvements des praticiens et auxiliaires médicaux, paie et accueil téléphonique. 534 La CARSAT Rhône-Alpes contrôle les retraites de droit propre liquidées par la CGSS de Guyane, cette dernière ne disposant pas de contrôleurs en nombre suffisant.
 
 <!-- p. 389 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8276,7 +7775,6 @@ Afin de faciliter la redéfinition des périmètres d’activité des différent
 
 <!-- p. 390 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 #### B - Réformer les organisations internes
 
@@ -8299,7 +7797,6 @@ Enfin, dans les CGSS et CAF, de nouveaux schémas directeurs des ressources huma
 [^536]: 536 En équivalents temps plein sur le périmètre de la gestion administrative.
 
 <!-- p. 391 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8323,7 +7820,6 @@ La CGSS de la Martinique prend appui sur la CAF pour démultiplier les accès à
 
 <!-- p. 392 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans les trois départements, les six maisons de services au public,
 
@@ -8340,7 +7836,6 @@ Le soutien apporté par les organismes nationaux du régime général aux caisse
 Tout d’abord, les CPG passés par les organismes nationaux avec les caisses ultramarines devraient retenir un nombre resserré d’objectifs et d’indicateurs de résultat opposables, privilégiant les aspects les plus fondamentaux des missions. Tel n’est pas le cas aujourd’hui : dans les CPG des branches maladie et retraite en vigueur, les indicateurs relatifs au paiement dans les délais et à bon droit des prestations représentent respectivement tout au plus 80 points sur 1 000 et 180 points sur 810. Pour les indicateurs, quel qu’en soit l’objet, aujourd’hui très en deçà de la moyenne des organismes métropolitains, les organismes nationaux devraient fixer des cibles en augmentation graduelle sur les cinq années des CPG 2018-2022, plutôt que des niveaux d’emblée hors de portée.
 
 <!-- p. 393 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8358,7 +7853,6 @@ Si les caisses d’outre-mer rencontrent des difficultés prononcées dans leur 
 
 <!-- p. 394 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 À cet égard, l’amélioration des performances des organismes locaux, métropolitains comme ultramarins, est en grande partie tributaire de celle des outils informatiques que mettent à leur disposition les organismes nationaux de sécurité sociale. De fait, ces outils présentent de nombreuses insuffisances fonctionnelles qui ont pour corollaires des saisies manuelles consommatrices en ressources humaines et des risques accrus d’erreur dans le traitement des opérations à effectuer.
 
@@ -8373,7 +7867,6 @@ De manière générale, les fonctions de pilotage des applications informatiques
 [^538]: 538 Ainsi, une prestation de retraite nouvellement liquidée par la CARSAT d’Alsace-Moselle sur 25 comportait une erreur financière en 2017, mais il en allait de même d’une prestation sur six pour celles de Nord-Picardie, de Provence-Alpes-Côte d’Azur et de Languedoc Roussillon et d’une sur sept pour la CNAV d’Île-de-France.
 
 <!-- p. 395 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8397,7 +7890,6 @@ Ensuite, les CGSS ne sont pas en situation d’exercer de manière pleinement ef
 
 <!-- p. 396 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Enfin, les organisations internes, les usages locaux en matière de temps de travail et l’absence de volonté de travail en commun, qui dépasse les frontières institutionnelles ou géographiques pour dégager des effets d’échelle et se rapprocher des publics concernés, affectent les capacités de production et la qualité de service des CGSS et des CAF.
 
@@ -8412,7 +7904,6 @@ Afin d’élever le niveau d’expertise dans l’exercice des missions et réal
 Pour leur part, les organismes nationaux auraient à adapter le pilotage des caisses d’outre-mer à cet impératif de redressement, notamment en recentrant les contrats pluriannuels de gestion sur un nombre limité d’objectifs et d’indicateurs opposables, qui privilégient les aspects les plus fondamentaux des missions. Une nette amélioration de l’outillage informatique des organismes locaux de sécurité sociale, quelle qu’en soit la localisation, est une autre condition essentielle à celle des performances des organismes ultramarins comme métropolitains.
 
 <!-- p. 397 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LES CAISSES DE SÉCURITÉ SOCIALE EN GUADELOUPE, EN GUYANE ET À LA MARTINIQUE : UN REDRESSEMENT IMPÉRATIF
 
@@ -8429,14 +7920,12 @@ La Cour formule ainsi les recommandations suivantes :
 \43. revoir les organisations internes des organismes outre-mer pour renforcer leur capacité de production et la mise à la disposition de leurs publics d’une offre de service multibranches.
 
 <!-- p. 399 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Annexe
 
 # Récapitulatif des recommandations
 
 <!-- p. 401 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### PREMIÈRE PARTIE
 
@@ -8462,7 +7951,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 402 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 \7. supprimer le fonds de financement de l’innovation pharmaceutique et réintégrer dans l’ONDAM l’intégralité de la dépense de médicaments (recommandation réitérée) ;
 
@@ -8485,7 +7973,6 @@ La Cour formule ainsi les recommandations suivantes :
 \12. faire des pratiques avancées des infirmiers une composante significative de l’offre de soins de premier recours, par le nombre de professionnels concernés comme par la nature des actes qu’ils effectuent, en s’inspirant des meilleures pratiques internationales ;
 
 <!-- p. 403 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -8513,7 +8000,6 @@ Chapitre VI - La lutte contre les maladies cardio-neurovasculaires : une priorit
 
 <!-- p. 404 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 \21. conditionner les installations des ophtalmologues en exercice libéral, dans les zones caractérisées par des niveaux élevés de dépassement d’honoraire, à l’adhésion à l’option de pratique tarifaire maîtrisée de l’assurance maladie (OPTAM) ;
 
@@ -8528,7 +8014,6 @@ Chapitre VI - La lutte contre les maladies cardio-neurovasculaires : une priorit
 \26. assurer la qualité et la sécurité des soins en établissant des recommandations de bonnes pratiques et des référentiels à l’attention des professionnels concernés et en fixant des seuils d’activité par établissement ou par ophtalmologue pour les gestes les plus invasifs.
 
 <!-- p. 405 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -8558,7 +8043,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS
 
 <!-- p. 406 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ##### QUATRIÈME PARTIE
 
@@ -8579,7 +8063,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS
 \39. reconstituer une gouvernance interministérielle chargée de définir les priorités, la méthodologie et les étapes nécessaires pour utiliser pleinement les potentialités de la DSN et en mesurer les gains et les coûts pour les entreprises et les administrations.
 
 <!-- p. 407 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -8596,7 +8079,6 @@ ANNEXE RÉCAPITULATIF DES RECOMMANDATIONS
 \43. revoir les organisations internes des organismes outre-mer pour renforcer leur capacité de production et la mise à la disposition de leurs publics d’une offre de service multibranches.
 
 <!-- p. 409 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Liste des abréviations
 
@@ -8616,7 +8098,6 @@ CAMIEG Caisse d’assurance maladie des industries électriques et gazières CAP
 
 <!-- p. 410 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 <!-- tableau id=p410-t179 pages=410 -->
 |  |  |
@@ -8659,12 +8140,11 @@ CAMIEG Caisse d’assurance maladie des industries électriques et gazières CAP
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LISTE DES ABRÉVIATIONS
 
 <!-- tableau id=p411-t178 pages=411 -->
-405
+- **Titre** : 405
 
 |  |  |
 | --- | --- |
@@ -8706,7 +8186,6 @@ LISTE DES ABRÉVIATIONS
 
 <!-- p. 412 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 <!-- tableau id=p412-t179 pages=412 -->
 | FHF | Fédération hospitalière de France | Fédération hospitalière de France |
@@ -8747,12 +8226,11 @@ LISTE DES ABRÉVIATIONS
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 LISTE DES ABRÉVIATIONS
 
 <!-- tableau id=p413-t179 pages=413-414 -->
-407
+- **Titre** : 407
 
 |  |  |
 | --- | --- |
@@ -8825,17 +8303,14 @@ LISTE DES ABRÉVIATIONS
 
 <!-- p. 414 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 <!-- p. 415 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 # Réponses des administrations et des
 
 # organismes concernés
 
 <!-- p. 417 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ###### SOMMAIRE DES RÉPONSES
 
@@ -8860,7 +8335,6 @@ LISTE DES ABRÉVIATIONS
 
 <!-- p. 418 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 <!-- sommaire -->
 - Chapitre VII Les soins visuels : une prise en charge à réorganiser.. — p. 428
@@ -8888,7 +8362,6 @@ LISTE DES ABRÉVIATIONS
 <!-- /sommaire -->
 
 <!-- p. 419 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 <!-- sommaire -->
 - RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS 413 RÉPONSE DU DIRECTEUR GÉNÉRAL DE PÔLE EMPLOI (JEAN-BASSÈRES) — p. 449
@@ -8909,7 +8382,6 @@ LISTE DES ABRÉVIATIONS
 <!-- /sommaire -->
 
 <!-- p. 421 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -8935,7 +8407,6 @@ Concernant l'assurance maladie, l'ONDAM a été respecté en 2017 pour la huiti�
 
 <!-- p. 422 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 La remise des comptes des établissements de santé, actuellement fixée au 25 avril, ne nous semble pas pouvoir être avancée comme le propose la Cour, car ce délai est nécessaire pour répondre aux exigences de la certification et assurer la fiabilité de leurs comptes mais nous rejoignons la recommandation de la Cour pour une meilleure prise en considération du résultat des établissements publics de santé dans les documents soumis au Parlement, dans le cadre du PLFSS. En 2019, il sera également mis un terme à la comptabilisation des dépenses de médicaments via le Fonds de financement de l'innovation pharmaceutique (FFIP), conformément à votre préconisation.
 
@@ -8944,7 +8415,6 @@ Le Gouvernement souscrit à la recommandation de la Cour appelant à un approfon
 Concernant l'organisation de l'offre de soins médicaux, le Gouvernement partage l'avis de la Cour sur la nécessité d'amplifier le virage ambulatoire. C'est un enjeu d'optimisation des moyens mais également de qualité de soins que la stratégie de transformation de notre système de santé va amplifier. A ce titre, il faut se féliciter des progrès significatifs accomplis en chirurgie avec un taux en augmentation de plus de 10 points depuis 2010. Ce résultat est à relier à la mobilisation consentie par l’État et l'assurance-maladie pour construire une politique d'ensemble avec les leviers tarifaires et organisationnels adéquats. L'effort sera poursuivi. Comme le souligne la Cour, cette dynamique doit désormais être engagée dans le domaine de la médecine. C'est une des priorités du plan ONDAM 2018-2022. Cela suppose toutefois une approche différente compte tenu de la diversité des parcours et des activités qui s'exercent aujourd'hui aussi bien en ville qu'à l'hôpital. Comme le préconise la Cour, les leviers à la disposition de l'échelon national (régime des autorisations, tarification, classification) seront mobilisés. Mais il conviendra également au niveau local, sous l'égide des Agences régionales de santé (ARS), de favoriser une meilleure structuration des relations entre la ville et l'hôpital afin de favoriser la pertinence des soins. Le dispositif créé par l'article 51 de la
 
 <!-- p. 423 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -8960,14 +8430,12 @@ Concernant la lutte contre les maladies cardio-neurovasculaires, le Gouvernement
 
 <!-- p. 424 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Le 4ème programme national nutrition santé, lancé en début d'année 2019, aura pour objectif d'accentuer la promotion de l'activité physique et d'une alimentation équilibrée. Pour prévenir l'obésité et le diabète, plusieurs expérimentations ont récemment également été mises en œuvre par l'assurance maladie, notamment l'expérimentation, prévue à l'article de 68 LFSS pour 2016, relative à la prise en charge et le suivi d'enfants présentant un risque d'obésité, pour laquelle le volet dédié à l'activité physique a été renforcé, ou encore l'expérimentation mettant en place un programme de prévention du diabète chez les personnes à haut risque. Nous rejoignons également la position de la Cour quant à l'utilité de la fiscalité pour diminuer la consommation de certains produits néfastes à la santé. Les boissons contenant des sucres ajoutés ont ainsi vu les droits de consommation qui leur sont applicables être refondus et augmentés en LFSS pour 2018. De telles mesures, symboliquement fortes, nécessitent toutefois d’être finement évaluées avant d’être amendées ou même étendues. D’autant que si, comme le signale la Cour, les premiers effets de cette politique se font déjà sentir, celle-ci s'inscrit dans un temps long (avec une entrée en vigueur récente pour les boissons sucrées, et une poursuite des mesures fiscales sur plusieurs années pour le tabac), et nécessite un recul plus important pour être totalement appréciée.
 
 Concernant la tarification des accidents du travail et maladies professionnelles, le Gouvernement partage le constat fait par la Cour de la complexité du dispositif et la volonté d'améliorer sa lisibilité et son impact en matière de prévention des risques. Comme le souligne la Cour, les réformes entreprises ces dernières poursuivent ces deux objectifs et les travaux engagés avec la branche pour les années à venir s'inscrivent dans la continuité de ces ambitions. Plus précisément, le Gouvernement souscrit à la nécessité d'une révision régulière des coefficients forfaitaires de valorisation des rentes - comme cela a été fait en décembre 2016 et sera réexaminé, pour le régime général, en décembre 2019 -ainsi qu'à la nécessité de refonte de l'outil de production en matière de tarification, qui mobilisera une partie essentielle des moyens informatiques dédiés dans la nouvelle convention d'objectifs et de gestion pour la période 2018-2022. Le Gouvernement expertisera par ailleurs les propositions de la Cour en matière de rationalisation de la tarification, au regard de leur impact sur les différents secteurs, et de rééquilibrage des coûts, notamment dans le secteur de l'intérim, entre entreprise de travail temporaire et entreprise utilisatrice.
 
 <!-- p. 425 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -8985,7 +8453,6 @@ Dans ce cadre, l'utilisation de toutes les possibilités offertes par les donné
 
 <!-- p. 426 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans le domaine de la fiabilisation du recouvrement, le rapprochement des données individuelles et agrégées de la DSN est engagé. La Convention d'objectifs et de gestion (COG) entre l’État et l'ACOSS pour la période 2018-2022 fixe des objectifs précis à la branche recouvrement dans ce domaine. Elle pourra capitaliser sur les travaux expérimentaux conduits dans ce domaine par l'URSSAF Provence Alpes Côte d'Azur, qui ont notamment visé, dans l'esprit de la loi ESSoC, à identifier et signaler aux employeurs des incohérences dans leurs déclarations, indiquant des erreurs potentielles.
 
@@ -8998,7 +8465,6 @@ Concernant l'exercice des missions des caisses de sécurité sociale en Guadelou
 En ce qui concerne le pilotage de leur activité par les caisses nationales, les caisses de sécurité sociale d'outre-mer gérant plusieurs risques (CGSS et CSS Mayotte) disposeront, à compter de 2018, d'un budget de gestion unique (hors investissement immobilier et informatique), contre six budgets aujourd'hui, porté par le fonds national de gestion de la branche maladie et
 
 <!-- p. 427 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9014,14 +8480,12 @@ Pour ce faire, l'ACOSS s'engage également à mutualiser des activités support 
 
 <!-- p. 428 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Néanmoins, l'ensemble de ces actions ne peut être véritablement efficace que par un travail plus global, en lien en particulier avec les administrations de l’État (notamment les services du ministère du travail et l'administration fiscale) et les organismes capables d'informer et de former les employeurs (par exemple, les chambres consulaires). Les CGSS seules, même accompagnées et soutenues par l'ACOSS, ne sont pas en mesure d'apporter des réponses complètes aux difficultés du recouvrement.
 
 Enfin, s'agissant des autres branches et notamment les branches famille et maladie, les mutualisations effectives en métropole et encore ineffectives dans ces départements doivent, ainsi que le souligne la Cour, enfin entrer en vigueur pour améliorer à la fois la qualité de service et l'efficience.
 
 <!-- p. 429 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9051,7 +8515,6 @@ Par ailleurs, la Cour réitère et précise sa recommandation relative à l’in
 
 <!-- p. 430 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Comme vous le soulignez, le protocole d’accord sur la régulation des dépenses de biologie médicale, va dans le sens, d’une plus grande responsabilisation des professionnels de santé dans la maîtrise de l’évolution des dépenses. Cette approche innovante pourrait effectivement être, à terme, élargie à certains des autres secteurs d’activité qui se prêtent à ce type d’accords, en concertation avec les professionnels concernés.
 
@@ -9066,7 +8529,6 @@ L’INFORMATION SUR L’HOSPITALISATION (ATIH)
 Après lecture attentive du rapport, je vous informe par la présente que ce document n’entraîne pas de remarque particulière de ma part.
 
 <!-- p. 431 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9088,7 +8550,6 @@ Ces orientations marquent la volonté de l’Assurance maladie de poursuivre et 
 
 <!-- p. 432 -->
 <!-- entete-page: 426 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ### Chapitre V Le virage ambulatoire du système de santé : de nouvelles transformations à engager en ville comme à l’hôpital
 
@@ -9107,7 +8568,6 @@ Les premières expérimentations mises en œuvre, dès 2019, au titre de l’app
 Enfin, face aux effets complexes et parfois incertains du virage ambulatoire sur les dépenses de santé, je partage la volonté de la Cour de disposer d’études médico-économiques pertinentes. C’est dans cet esprit que l’Assurance maladie avait consacré un chapitre conséquent de son rapport « Charges et Produits 2017 » à ce sujet.
 
 <!-- p. 433 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9141,7 +8601,6 @@ Après lecture attentive du rapport, je vous informe par la présente que ce doc
 
 <!-- p. 434 -->
 <!-- entete-page: 428 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ### Chapitre VII Les soins visuels : une prise en charge à réorganiser
 
@@ -9164,7 +8623,6 @@ Dans la même logique, l’Assurance maladie et les représentants des orthoptis
 Concernant la recommandation suggérant de conditionner les installations des ophtalmologues en exercice libéral, dans les zones caractérisées par des niveaux élevés de dépassement d’honoraires à l’adhésion à l’OPTAM, l’Assurance maladie privilégie une approche visant à inciter les ophtalmologues en exercice à adhérer à l’OPTAM. Alors qu’à la fin de l’année 2016, on comptabilisait 260 ophtalmologistes de secteur 2 ayant adhéré au contrat d’accès aux soins, on recensait 516 ophtalmologistes adhérents aux options de pratique tarifaire maîtrisée (OPTAM et OPTAM-CO) en juin 2018, soit une progression de 98 %. Cette politique incitative porte ses fruits. Entre
 
 <!-- p. 435 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9192,7 +8650,6 @@ D’autre part, ses travaux sur le dépistage de la rétinopathie, dont la réti
 
 <!-- p. 436 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dépistage de la rétinopathie diabétique par lecture différée de photographies du fond d’œil, Recommandation en santé publique - Mis en ligne le 4/3/2011
 
@@ -9221,7 +8678,6 @@ Figure au programme de travail 2018 de la HAS : l’Évaluation de l’efficacit
 Enfin, la HAS est citée dans la partie traitant des pratiques dérogatoires des orthoptistes en application des protocoles de coopération prévus par l’article 51 de la loi HPST (p 19, note 341). Elle note l’articulation complexe entre les deux dispositifs législatifs qui induit une confusion pour les acteurs de terrain.
 
 <!-- p. 437 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9255,7 +8711,6 @@ La FFA souhaiterait toutefois formuler quelques remarques.
 
 <!-- p. 438 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 - Page 262 : la FFA partage pleinement le constat de la Cour sur l’insuffisance de recommandations de bonnes pratiques et de référentiels par la Haute Autorité de santé. Mais, au-delà des actes ophtalmologiques, des implants, des prothèses ou des lentilles, c’est aussi l’évaluation des lunettes et des verres qui fait cruellement défaut en France.
 
@@ -9264,7 +8719,6 @@ Depuis plusieurs années, la FFA sollicite une action des pouvoirs publics en fa
 - Pages 264-265 : nous partageons le constat fait quant à l’impact des dispositifs de maîtrise des dépassements d’honoraires mis en place par la convention médicale (« contrat d’accès aux soins » devenu « option de pratique tarifaire maîtrisée ») : très faible attractivité du dispositif pour la spécialité des ophtalmologues (d’autant plus problématique qu’elle concerne les médecins installés mais aussi les futurs praticiens), très faible impact sur la progression des taux de dépassements d’honoraires (hormis l’effet mécanique de l’obligation de pratiquer des tarifs opposables pour les bénéficiaires de l’ACS), persistance des niveaux élevés de dépassements d’honoraires en valeur absolue, faiblesse des contrôles de l’assurance maladie obligatoire et des mises en garde... Comme déjà évoqué, nous tenons à insister une nouvelle fois sur l’impact du plafonnement des remboursements des dépassements d’honoraires par les organismes complémentaires santé en termes de restes à charge pour les patients. Dans une spécialité comme l’ophtalmologie où une proportion importante d’actes est à l’origine de dépassements supérieur à 100% de la base de remboursement et où une très faible proportion de médecins sont adhérants à l’OPTAM, les restes à charges laissés aux assurés sont fréquents (actes cliniques) et peuvent être très conséquents (actes techniques). Ce plafonnement est source d’incompréhensions et de nombreuses réclamations
 
 <!-- p. 439 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9288,7 +8742,6 @@ des réseaux de soins sur les prix et la qualité des équipements d’optique. 
 
 <!-- p. 440 -->
 <!-- entete-page: 434 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 o Deuxièmement, la Cour évoque l’action des réseaux de soins
 
@@ -9303,7 +8756,6 @@ o Comme déjà exprimée, la FFA milite, depuis plusieurs années, en faveur
 d’une évolution des compétences des différents acteurs de la filière visuelle, et en particulier des opticiens-optométristes. Si les opticiens sont aujourd’hui trop nombreux et les tarifs pratiqués trop élevés, ils constituent pour autant des professionnels de santé de proximité, sur lesquels il est impératif de compter. Comme le souligne la Cour, par une action sur la formation et la qualification des opticiens et l’octroi de compétences nouvelles, il est possible de faire évoluer le modèle économique des distributeurs : la baisse des prix des équipements sera
 
 <!-- p. 441 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9325,7 +8777,6 @@ La Mutualité Française souhaite porter à la connaissance de la Cour les réce
 
 <!-- p. 442 -->
 <!-- entete-page: 436 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Dans cette même page, au paragraphe relatif à la lutte contre les effets d'aubaines, la Cour a mis en exergue l'importance des volumes de séjours pour traitement de la cataracte. Les fortes disparités régionales en termes de taux de recours appellent à un renforcement des actions en faveur de la pertinence des actes. Un travail d'objectivation et de mise en lumière des écarts de pratiques, par le biais d'une mise en commun des travaux des plans pluriannuels régionaux d'amélioration de la pertinence des soins pourrait constituer une démarche utile.
 
@@ -9340,7 +8791,6 @@ La Mutualité Française partage la recommandation 22 relative à la structurati
 La Cour recommande de baisser les tarifs des soins visuels de la CCAM afin de répercuter les gains productivité permis par les récentes innovations organisationnelles et technologiques propres à ce domaine. La Mutualité Française partage cette proposition dans la mesure où l'analyse effectuée montre que la forte croissance des honoraires des ophtalmologistes (+4,4 % par an entre 2005 et 2016) est en grande partie imputable à une forte croissance des actes techniques. Il peut paraître logique que le progrès technique soit associé dans un premier temps à des
 
 <!-- p. 443 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9368,7 +8818,6 @@ Le CTIP n’a pas d’observations à formuler sur les extraits qui lui ont ét�
 
 <!-- p. 444 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ### Troisième partie – Réduire les risques professionnels
 
@@ -9393,7 +8842,6 @@ Sur ce sujet, il apparaît nécessaire de rappeler la forte mobilisation de la b
 Cet investissement se poursuivra. La vigilance sera maintenue sur la qualité des données et la gestion des rejets dans le cadre des échanges CARSAT-URSSAF. L’analyse des causes d’écarts sera également poursuivie, en lien avec la branche AT-MP et la tutelle, afin d’identifier les pistes de travail les plus pertinentes, notamment en matière de systèmes d’information et d’articulation avec les logiciels de paie des entreprises.
 
 <!-- p. 445 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9417,7 +8865,6 @@ Enfin, l’investissement dans l’amélioration des systèmes d’information e
 
 <!-- p. 446 -->
 <!-- entete-page: 440 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 ### Quatrième partie – Favoriser une mise en œuvre plus efficace de leurs missions par les organismes de sécurité sociale
 
@@ -9444,7 +8891,6 @@ Dans la droite ligne des préconisations du rapport, il s’agit de mettre en œ
 [^540]: 540 Recommandation 40 : « systématiser, sur la période 2018-2022 couverte par la convention d’objectifs et de gestion (COG) de l’ACOSS avec l’État, les contrôles automatisés de cohérence entre les données agrégées de prélèvements et les données individuelles de salaires de la DSN pour la fiabilisation du recouvrement des prélèvements sociaux et du calcul des droits des salariés et mettre en place des modalités d’échange avec les entreprises assurant une correction effective des anomalies détectées ».
 
 <!-- p. 447 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9468,7 +8914,6 @@ En la matière, plusieurs points paraissent devoir être rappelés :
 
 <!-- p. 448 -->
 <!-- entete-page: 442 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 En dernier lieu, le niveau agrégé porte aujourd’hui des informations spécifiques, dont certaines n’ont pas de contrepartie individuelle (ex : mesures maîtres et documentalistes, mesures colporteurs de presse, cotisations sur revenus de retraites (hors paie)).
 
@@ -9491,7 +8936,6 @@ La CNAF attire toutefois l'attention de la Cour sur les limites suivantes :
 -la DSN est partielle tant sur les publics (absence de la fonction publique, des agents contractuels de l'État, des travailleurs indépendants) que sur les natures de ressources récupérées pour le calcul des aides sociales. En effet, les bases ressources des prestations familiales et sociales sont composées des salaires mais également de tous les autres revenus de remplacement, pensions alimentaires, indemnités, revenus du capital, etc. et variables selon les prestations RSA, prime d'activité et les autres prestations. Elle ne peut donc à elle seule être utilisée ou se substituer aux
 
 <!-- p. 449 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9515,7 +8959,6 @@ La pré-remplissage de formulaires pour l’invalidité (déclaration de ressour
 
 <!-- p. 450 -->
 <!-- entete-page: 444 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION FRANÇAISE
 
@@ -9534,7 +8977,6 @@ Il est intéressant de souligner que ce chantier représente pour les assureurs 
 - La phrase « Alors que la DSN a pour objet de remplacer cette déclaration, des organismes complémentaires ont dû demander à leurs adhérents de communiquer une DADS-U début 2018 »ne mentionne pas une des difficultés majeures pour les organismes complémentaires, celle de la qualité des données. En effet, les données figurant dans les déclarations DSN transmises par les entreprises ou les experts comptables aux entreprises d’assurances ne sont pas toujours exploitables en l’état par l’assureur et nécessitent donc d’être vérifiées. Dans encore 30 % à 40 % des cas, la déclaration DSN ne peut être exploitée comme elle devrait l’être et le recours à l’ancienne procédure peut s’avérer nécessaire. Pour contribuer à la réussite de la généralisation, les fédérations d’organismes complémentaires, dont la FFA, diffusent gratuitement depuis février 2018 aux déclarants/tiers déclarants un outil pour tester la qualité des DSN avant leur transmission (au regard des fiches de paramétrages xml).
 
 <!-- p. 451 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9556,7 +8998,6 @@ La Mutualité Française partage le souhait de la Cour d'une entrée en DSN des 
 
 <!-- p. 452 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSE DU PRÉSIDENT DU CENTRE TECHNIQUE DES
 
@@ -9583,7 +9024,6 @@ o la DOETH doit être proposée en DSN à compter de 2020; alors même que la pr
 o alors même que les notions de mois principal déclaré et date de versement étaient homogènes entre la DGFIP et la sécurité sociale depuis la création du système social et que la portée des deux dans un même message (la DSN) était possible car c'était homogène, une évolution des textes a rompu ce lien à compter de janvier 2018; la DSN véhicule désormais les données du mois d'activité pour la sphère sociale mais celle du mois de versement pour la sphère fiscale, ce qui est orthogonal avec un axe de simplification ;
 
 <!-- p. 453 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9607,7 +9047,6 @@ Il convient de noter que cette concomitance d'affichage pose également la quest
 
 <!-- p. 454 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 - Page 348 il est écrit : À moyen terme, la DSN devrait ainsi être réaménagée afin que les assiettes salariales et les prélèvements sociaux déclarés par les entreprises de manière agrégée constituent la somme de ceux détaillés par salarié.
 
@@ -9632,7 +9071,6 @@ VIEILLESSE (CNAV) (RENAUD VILLARD)
 Les extraits communiqués n'appellent pas de remarques particulières de notre part.
 
 <!-- p. 455 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9672,7 +9110,6 @@ D’importants efforts sont consacrés par l’ACOSS et le réseau (dispositif d
 
 <!-- p. 456 -->
 <!-- entete-page: 450 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Plusieurs séries d’actions ont été engagées au service de cet objectif d’amélioration des performances :
 
@@ -9687,7 +9124,6 @@ Un plan de fiabilisation des Taxations d’office (TO) a été mis en place, com
 Concernant le recouvrement des travailleurs indépendants, l’ACOSS et les CGSS Antilles-Guyane mettent en œuvre en 2018 un plan de reprise de l'envoi automatisé des contraintes. La première phase de ce plan consiste en une reprise du stock des mises en demeure, avec priorisation des contraintes à adresser aux huissiers de justice sur la base du risque de prescription, et sur la mise à disposition d'un outil permettant aux organismes d'automatiser la communication des contraintes aux huissiers de justice. Cet automate a été développé en fin d'année 2017 et livré en janvier 2018. Une phase de test est en cours. La seconde phase consiste à mettre en œuvre la gestion automatisée de l'envoi des contraintes sur le flux : une évolution des traitements
 
 <!-- p. 457 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9717,7 +9153,6 @@ Sur la question de l’organisation proprement dite, l’ACOSS prend note de la 
 
 <!-- p. 458 -->
 <!-- entete-page: 452 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Concernant le pilotage national des caisses d’outre-mer (III.C.1.), l’ACOSS souhaite préciser qu’elle a entrepris, conformément aux préconisations de la Cour, de revoir les modalités de fixation et de suivi des objectifs impartis aux CGSS.
 
@@ -9748,7 +9183,6 @@ Recommandation n° 40 : « Mettre en œuvre des mesures d'urgence visant à redr
 institutionnels de formation initiale pour les métiers de service aux usagers (gestionnaires conseils, conseillers de service à l'usager,
 
 <!-- p. 459 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9780,7 +9214,6 @@ Si les CAF des Antilles et de la Guyane ont eu une évolution d'effectifs plus f
 
 <!-- p. 460 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 \2022. Les services de soutien dans les CAF participent déjà pleinement aux efforts de gestion et à la trajectoire de restitution des effectifs. Ils seront encore plus largement mis à contribution pour garantir l'atteinte d'un ratio de 50 % des effectifs de gestion administrative affectés à la liquidation des droits, conformément aux consignes nationales. Le suivi renforcé des CAF par la caisse nationale sera poursuivi, si c'est nécessaire, dans le cadre du programme des CAF à forts enjeux.
 
@@ -9801,7 +9234,6 @@ Les CGSS ont dès à présent la possibilité de faire appel au programme d’ai
 L’Assurance maladie partage également la préoccupation de la Cour de voir la coordination interbranche mieux assurée et de rendre plus efficace le soutien des caisses nationales. C’est dans cet esprit qu’est mis en place, en 2018, le budget unique des CGSS, la CNAM jouant le rôle de caisse pivot nationale. Cette évolution devrait simplifier et faciliter la gestion budgétaire et comptable dans les CGSS. S’agissant des aspects immobiliers, un plan
 
 <!-- p. 461 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9833,7 +9265,6 @@ Si ces services portés par l’action sociale sont nettement moins coûteux et 
 
 <!-- p. 462 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Ces services en ce qui concerne par exemple la Petite Enfance ou la Parentalité ne seraient qu’embryonnaires dans notre territoire sans l’action de la CAF. Situation amplifiée dans les Outre-Mer, ils contribuent par ailleurs largement à la paix sociale.
 
@@ -9866,7 +9297,6 @@ Quelques points clés :
 - Traitement en flux tendu (non évalué) ;
 
 <!-- p. 463 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9908,7 +9338,6 @@ Il est admis qu’à l’instar des Organismes voisins d’Outre-Mer, la CAF de 
 
 <!-- p. 464 -->
 <!-- entete-page: 458 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Cependant, Il convient de préciser au-delà de la vision DOM la maîtrise d’effectifs opérés par la CAF de la Martinique tout au long de la COG 2013-2017. Cela constitue un élément majeur de la gestion de la CAF de la Martinique au regard du respect des règles budgétaires (voir tableau remis aux auditeurs).
 
@@ -9923,7 +9352,6 @@ L’analyse que la Cour fait des dotations budgétaires appelle un élément de 
 2017, les crédits de référence (CREF) servant à rémunérer les effectifs en place ont constamment diminué au cours de cette période. Il en va également pour les autres dépenses de fonctionnement (ADF). Globalement la diminution des dépenses budgétaires a été de -16,20 % sur l’ensemble de la COG 2013-2017.
 
 <!-- p. 465 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9939,7 +9367,6 @@ La CAF de la Martinique remercie les auditeurs et la Cour pour cet éclairage su
 
 <!-- p. 466 -->
 <!-- entete-page: 460 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE GÉNÉRALE DE
 
@@ -9962,7 +9389,6 @@ Un pilotage des activités forcément éclaté par CPG (5) sans un outil de comp
 CPG transverse, voire CPG unique, budget unique, mutualisation et spécialisation des missions, interopérabilité des systèmes d’informations, système informatique unique sur le modèle du régime agricole (proposition de la CGSS Guadeloupe) sont autant de sujets qui ont été travaillés ces dernières années sous l’égide de la MICOR. Certains projets de simplification seulement ont abouti, d’autres n’ont pas obtenu le consensus indispensable entre CGSS et entre Caisses Nationales. La multiplicité des interlocuteurs et des décideurs n’est sans doute pas étrangère à cette absence d’évolution organisationnelle significative
 
 <!-- p. 467 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -9988,7 +9414,6 @@ La direction de la CGSS Guadeloupe avait déjà mis à profit les recommandation
 
 <!-- p. 468 -->
 <!-- entete-page: 462 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Or il s’avère que les recommandations de la synthèse globale vont bien plus loin, elles portent sur la répartition des missions Inter-CGSS et inter-caisses de métropole, sur des réformes organisationnelles et des spécialisations. Par exemple, l’organisme unique de recouvrement, la séparation de la gestion maladie par domaine sont des sujets d’évolutions significatives pour les organismes, de même que les perspectives d’accueils communs CGSS/CAF.
 
@@ -10015,7 +9440,6 @@ Mais entre la spécialisation des CGSS dans la gestion des prestations et la cr�
 Une URSSAF inter-régionale avec « une chaîne de responsabilité continue et directe entre l’ACOSS et un directeur inter-régional du recouvrement... » est très certainement une option [...] à condition que cette gouvernance « inter-régionale » vienne gommer les résultats négatifs de plusieurs législations d’exonérations de charges et des résultats du recouvrement dans les DOM toujours depuis plus de 25 ans en deçà des « standards nationaux ».
 
 <!-- p. 469 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -10055,7 +9479,6 @@ L’avenir de la CGSS passe par :
 
 <!-- p. 470 -->
 <!-- entete-page: 464 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 - et enfin une tenue des comptes « combinée » permettant une vision globale de la situation patrimoniale, et financière de l’organisme facilitant ainsi la validation des comptes.
 
@@ -10082,7 +9505,6 @@ Mes observations après ce liminaire :
 Vous semblez dans vos écrits assimiler les Antilles et la Guyane notamment dans les pistes de redressement : hors la Guyane n’a rien de
 
 <!-- p. 471 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -10104,7 +9526,6 @@ Je suis persuadée qu’il faut, pour les domaines « métiers », rester dans l
 
 <!-- p. 472 -->
 <!-- entete-page: 466 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 Je suis étonnée que vous n’évoquiez pas la piste d’une réflexion qui viserait à :
 
@@ -10141,7 +9562,6 @@ FAMILIALES DE LA GUYANE (CAF) (PATRICK DIVAD)
 Je vous informe que je ne souhaite apporter aucune réponse au dit projet.
 
 <!-- p. 473 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2018 – octobre 2018 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 

@@ -27,8 +27,9 @@ errata: []
 
 V&M - Evolution des recettes du budget général
 
-<!-- tableau id=p002-t005 feuille=Recettes plage=B5:F36 unite="En Md€ d'euros" -->
-En Md€ d'euros
+<!-- tableau id=p002-t005 feuille=Recettes plage=B5:F36 -->
+- **Titre** : En Md€ d'euros
+- **Unité** : En Md€ d'euros
 
 | Désignation des recettes | Exécution 2022 | Évaluation initiale pour 2023 LFI | Évaluation révisée pour 2023 PLF 2024 | Evaluation proposée pour 2024 PLF 2024 |
 | --- | --- | --- | --- | --- |
@@ -61,16 +62,17 @@ En Md€ d'euros
 | Recettes totales nettes des prélèvements | 287,0 | 288,5 | 289,1 | 305,6 |
 | F Fonds de concours et attributions de produits | n.a. | 5,2 | 5,2 | 7,4 |
 | Recettes nettes totales du budget général y compris fonds de concours | 287,0 | 293,8 | 294,3 | 313,0 |
-<!-- /tableau -->
 
-Note : (1) A la suite de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes sont définies comme la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’Etat uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses. Cette nouvelle définition a été appliquée pour la première fois dans le cadre de la LFI pour 2023. Les chiffres 2022 présentés ci-dessus ont été retraités afin de permettre une comparaison à périmètre constant, ceux-ci étant auparavant également minorés des remboursements et dégrèvements d’impôts locaux.
+- **Note** : (1) A la suite de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes sont définies comme la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’Etat uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses. Cette nouvelle définition a été appliquée pour la première fois dans le cadre de la LFI pour 2023. Les chiffres 2022 présentés ci-dessus ont été retraités afin de permettre une comparaison à périmètre constant, ceux-ci étant auparavant également minorés des remboursements et dégrèvements d’impôts locaux.
+<!-- /tableau -->
 
 # MN au présent PLF
 
 V&M - Tableau récapitulatif des mesures nouvelles au présent PLF
 
-<!-- tableau id=p003-t004 feuille="MN au présent PLF" plage=B4:F12 unite="En Md€ d'euros" -->
-En Md€ d'euros
+<!-- tableau id=p003-t004 feuille="MN au présent PLF" plage=B4:F12 -->
+- **Titre** : En Md€ d'euros
+- **Unité** : En Md€ d'euros
 
 | Impôt | Ligne budgétaire | Libellé | Nature | 2024 |
 | --- | --- | --- | --- | --- |
@@ -88,8 +90,9 @@ En Md€ d'euros
 
 V&M - Tableau récapitulatif des mesures de périmètre et de transfert
 
-<!-- tableau id=p004-t005 feuille="MP et MT" plage=B5:H14 unite="En Md€ d'euros" -->
-En Md€ d'euros
+<!-- tableau id=p004-t005 feuille="MP et MT" plage=B5:H14 -->
+- **Titre** : En Md€ d'euros
+- **Unité** : En Md€ d'euros
 
 |  |  | Mesures de périmètre | Mesures de transfert › Collectivités territoriales | Sécurité sociale | Autres | Total 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -109,8 +112,9 @@ En Md€ d'euros
 
 V&M - Tableau récapitulatif des recettes non fiscales
 
-<!-- tableau id=p006-t004 feuille=RNF plage=B4:G74 unite="En Md€ d'euros" -->
-En Md€ d'euros
+<!-- tableau id=p006-t004 feuille=RNF plage=B4:G74 -->
+- **Titre** : En Md€ d'euros
+- **Unité** : En Md€ d'euros
 
 | Ligne | Désignation des recettes | Exécution 2022 | Évaluation initiale pour 2023 LFI | Évaluation révisée pour 2023 PLF 2024 | Evaluation proposée pour 2024 PLF 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -184,8 +188,9 @@ En Md€ d'euros
 
 V&M - Tableau récapitulatif des recettes fiscales nettes
 
-<!-- tableau id=p007-t004 feuille=RFN plage=B4:K106 unite="En Md€ d'euros" -->
-En Md€ d'euros
+<!-- tableau id=p007-t004 feuille=RFN plage=B4:K106 -->
+- **Titre** : En Md€ d'euros
+- **Unité** : En Md€ d'euros
 
 | Ligne | Désignation des recettes | Exécution 2022 | Évaluation initiale pour 2023 LFI | Évaluation révisée pour 2023 PLF 2024 | Ecarts entre les évaluations pour 2023 et proposées pour 2024 › Effet de l'évolution spontanée | Ecarts entre les évaluations pour 2023 et proposées pour 2024 › Mesures antèrieures au présent PLF | Ecarts entre les évaluations pour 2023 et proposées pour 2024 › Mesures nouvelles du présent PLF | Ecarts entre les évaluations pour 2023 et proposées pour 2024 › Mesures de périmètre et de transfert | Evaluation proposée pour 2024 PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -289,16 +294,17 @@ En Md€ d'euros
 | › 200-13-06 | Autres remboursements et dégrèvements liés à la gestion des produits de l'État | 1,8 | 0,8 | 1,1 | -0,4 | - | - | - | 0,7 |
 | › 200-13-07 | Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Admissions en non valeur- Créances liées aux impôts | 2,0 | 2,8 | 2,6 | -0,6 | - | - | - | 2,0 |
 | › 200-13-08 | Autres remboursements et dégrèvements liés à la gestion des produits de l'État- Dations en paiement, intérêts moratoires, remises de débets | 0,5 | 0,7 | 0,5 | 0,0 | 0,2 | - | - | 0,6 |
-<!-- /tableau -->
 
-Note : (1) A la suite de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes sont définies comme la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’Etat uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses. Cette nouvelle définition a été appliquée pour la première fois dans le cadre de la LFI pour 2023. Les chiffres 2022 présentés ci-dessus ont été retraités afin de permettre une comparaison à périmètre constant, ceux-ci étant auparavant également minorés des remboursements et dégrèvements d’impôts locaux.
+- **Note** : (1) A la suite de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes sont définies comme la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’Etat uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses. Cette nouvelle définition a été appliquée pour la première fois dans le cadre de la LFI pour 2023. Les chiffres 2022 présentés ci-dessus ont été retraités afin de permettre une comparaison à périmètre constant, ceux-ci étant auparavant également minorés des remboursements et dégrèvements d’impôts locaux.
+<!-- /tableau -->
 
 # R&D
 
 V&M - Tableau récapitulatif des remboursements et dégrèvements d'impôts d'Etat
 
-<!-- tableau id=p008-t004 feuille=R&D plage=B4:G33 unite="En Md€ d'euros" -->
-En Md€ d'euros
+<!-- tableau id=p008-t004 feuille=R&D plage=B4:G33 -->
+- **Titre** : En Md€ d'euros
+- **Unité** : En Md€ d'euros
 
 | Ligne | Désignation des recettes | Exécution 2022 | Évaluation initiale pour 2023 LFI | Évaluation révisée pour 2023 PLF 2024 | Evaluation proposée pour 2024 PLF 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -335,7 +341,7 @@ En Md€ d'euros
 # MN, MT et MP
 
 <!-- tableau id=p009-t005 feuille="MN, MT et MP" plage=B5:I99 -->
-V&M - Base de données des mesures nouvelles et de transfert chiffrées (en Md€)
+- **Titre** : V&M - Base de données des mesures nouvelles et de transfert chiffrées (en Md€)
 
 | Impôt | Lignes budgétaires | Intitulé de la mesure | Dispositif concerné | Références | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -429,7 +435,7 @@ V&M - Base de données des mesures nouvelles et de transfert chiffrées (en Md�
 # Art. 25 LO 2021-1836
 
 <!-- tableau id=p010-t003 feuille="Art. 25 LO 2021-1836" plage=B3:L22 -->
-Tableau relatif à l'art. 25 de la loi organique 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques
+- **Titre** : Tableau relatif à l'art. 25 de la loi organique 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques
 
 | Impôt | Lignes budgétaires | Intitulé de la mesure | Dispositif concerné | Références | Année d'entrée en vigueur | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

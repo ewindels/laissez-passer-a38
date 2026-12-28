@@ -297,7 +297,7 @@ la protection de l'enfance et des personnes accueillies dans les établissements
 ## INDICATEUR P152-2218-2212
 
 <!-- tableau id=p013-t421 pages=13 -->
-Taux d'engagement des effectifs sur le terrain (du point de vue du contribuable)
+- **Titre** : Taux d'engagement des effectifs sur le terrain (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -338,7 +338,7 @@ Afin d’atteindre un taux de service externe supérieur conforme à l’objecti
 ## INDICATEUR P176-2191-10047
 
 <!-- tableau id=p014-t174 pages=14 -->
-Taux d'engagement des effectifs sur le terrain (du point de vue du contribuable)
+- **Titre** : Taux d'engagement des effectifs sur le terrain (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -362,7 +362,7 @@ Afin de faire progresser taux de présence en dehors des locaux, gage de qualit�
 ## INDICATEUR P176-2192-12195
 
 <!-- tableau id=p014-t549 pages=14 -->
-Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police (du point de vue du citoyen)
+- **Titre** : Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -404,7 +404,7 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, la p
 ## INDICATEUR P176-2192-12196
 
 <!-- tableau id=p015-t349 pages=15 -->
-Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police (du point de vue du citoyen)
+- **Titre** : Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -454,7 +454,7 @@ Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuell
 ## INDICATEUR P152-2210-12178
 
 <!-- tableau id=p016-t372 pages=16 -->
-Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie (du point de vue du citoyen)
+- **Titre** : Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -528,7 +528,7 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 ## INDICATEUR P152-2210-12179
 
 <!-- tableau id=p017-t536 pages=17 -->
-Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie (du point de vue du citoyen)
+- **Titre** : Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,7 +613,7 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 ## INDICATEUR P107-498-499
 
 <!-- tableau id=p019-t620 pages=19 -->
-Pourcentage de personnes détenues travaillant à l'intérieur des établissements pénitentiaires (du point de vue du citoyen)
+- **Titre** : Pourcentage de personnes détenues travaillant à l'intérieur des établissements pénitentiaires (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,7 +652,7 @@ La direction de l’administration pénitentiaire reste néanmoins pleinement mo
 ## INDICATEUR P107-498-498
 
 <!-- tableau id=p020-t418 pages=20 -->
-Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle (du point de vue du citoyen)
+- **Titre** : Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -705,7 +705,7 @@ Il est à noter que la compétence de la formation professionnelle a été trans
 ## INDICATEUR P101-519-4367
 
 <!-- tableau id=p021-t685 pages=21 -->
-Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales (du point de vue de l'usager)
+- **Titre** : Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -756,7 +756,7 @@ Toutefois, comme, d'une part, l'amélioration de la fréquentation requiert des 
 ## INDICATEUR P141-325-10095
 
 <!-- tableau id=p023-t500 pages=23 -->
-Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -821,7 +821,7 @@ La prochaine évaluation standardisée de fin de cycle 4 aura lieu en 2022 ; se
 ## INDICATEUR P140-314-309
 
 <!-- tableau id=p025-t250 pages=25 -->
-Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP (du point de vue du citoyen)
+- **Titre** : Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -897,7 +897,7 @@ Ces mesures commencent à produire leurs effets : en 2019, la « proportion d�
 ## INDICATEUR P141-345-330
 
 <!-- tableau id=p027-t250 pages=27 -->
-Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP (du point de vue du citoyen)
+- **Titre** : Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -953,7 +953,7 @@ Ces mesures soutiennent l’augmentation de la « proportion d’enseignants ave
 ## INDICATEUR P147-992-3123
 
 <!-- tableau id=p028-t437 pages=28 -->
-Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
+- **Titre** : Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1000,7 +1000,7 @@ A l'horizon 2023, la cible fixée reste ambitieuse puisqu'elle vise une réducti
 ## INDICATEUR P230-11408-346
 
 <!-- tableau id=p029-t479 pages=29 -->
-Taux d'absentéisme des élèves (du point de vue du citoyen)
+- **Titre** : Taux d'absentéisme des élèves (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1047,7 +1047,7 @@ L’ensemble de ces dispositifs sont mobilisés pour contribuer à résorber les
 ## INDICATEUR P230-11408-347
 
 <!-- tableau id=p030-t530 pages=30 -->
-Proportion d'actes de violence grave signalés (du point de vue du citoyen)
+- **Titre** : Proportion d'actes de violence grave signalés (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,7 +1109,7 @@ Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la
 ## INDICATEUR P230-349-348
 
 <!-- tableau id=p032-t493 pages=32 -->
-Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1161,7 +1161,7 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 ## INDICATEUR P129-10603-12879
 
 <!-- tableau id=p033-t645 pages=33 -->
-Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues (du point de vue du contribuable)
+- **Titre** : Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1194,7 +1194,7 @@ Dans ce contexte, la MILDECA estime la progression de cet indicateur à 3 points
 ## INDICATEUR P129-264-12878
 
 <!-- tableau id=p034-t387 pages=34 -->
-Niveau de connaissance des citoyens sur le danger des drogues (du point de vue du citoyen)
+- **Titre** : Niveau de connaissance des citoyens sur le danger des drogues (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1233,7 +1233,7 @@ L’évolution de cet indicateur est perçue comme un outil de pilotage de l’a
 ## INDICATEUR P304-2255-2253
 
 <!-- tableau id=p035-t326 pages=35 -->
-Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
+- **Titre** : Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1336,10 +1336,8 @@ P163 Jeunesse et vie associative
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
 <!-- tableau id=p038-t269 pages=38 -->
-P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
+- **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1391,10 +1389,8 @@ Les actions de sécurisation des sites sensibles au risque terroriste, essentiel
 
 Le financement des actions menées dans le cadre du plan national de prévention de la radicalisation du 23 février 2018 s’élève à 15,8 M€ AE/CP.
 
-## P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
-
 <!-- tableau id=p039-t370 pages=39 -->
-P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
+- **Titre** : P232 VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,10 +1404,8 @@ Cette consommation comprend également des dépenses liées au fonctionnement te
 
 Les crédits ouverts en LFI 2020 et prévus au PLF 2021 restent stables.
 
-## P147 POLITIQUE DE LA VILLE
-
 <!-- tableau id=p039-t648 pages=39 -->
-P147 POLITIQUE DE LA VILLE
+- **Titre** : P147 POLITIQUE DE LA VILLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1595,10 +1589,8 @@ Afin de renforcer localement les capacités de prise en charge des personnes en 
 
 - convention avec la Fédération nationale des écoles des parents et des éducateurs, 23 novembre 2016.
 
-## P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p045-t538 pages=45 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1652,10 +1644,8 @@ La part des actions financées en 2019 par les crédits de la MILDECA et concour
 
 Pour la campagne 2020, et dans la poursuite des deux exercices précédents, afin de consolider le partenariat entre le SG CIPD et la MILDECA, une annexe commune aux circulaires que chacune d’elles adresse à son réseau territorial a été établie autour de deux axes majeurs : la lutte contre l’entrée dans le trafic et le renforcement du dispositif TAPAJ. La MILDECA a par ailleurs contribué aux travaux préparatoires de la nouvelle stratégie de prévention de la délinquance, qui a été présentée en février 2020.
 
-## P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p047-t275 pages=47 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1671,10 +1661,8 @@ Concernant le programme 141 « enseignement scolaire public du second degré »,
 
 S'agissant du HT2, les crédits sont consacrés aux dispositifs relais.
 
-## P230 VIE DE L'ÉLÈVE
-
 <!-- tableau id=p047-t631 pages=47 -->
-P230 VIE DE L'ÉLÈVE
+- **Titre** : P230 VIE DE L'ÉLÈVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1692,10 +1680,8 @@ S'agissant du programme 230 « vie de l'élève », les conseillers principaux d
 
 Les crédits afférents au fonds de vie lycéenne, au comité d'éducation à la santé et à la citoyenneté, à l'école ouverte et aux associations sportives concourent également à cette politique.
 
-## P101 ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- tableau id=p048-t234 pages=48 -->
-P101 ACCÈS AU DROIT ET À LA JUSTICE
+- **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1757,10 +1743,8 @@ La part du programme 101 contribuant à la prévention de la délinquance est es
 
 - conseils départementaux de l’accès au doit.
 
-## P107 ADMINISTRATION PÉNITENTIAIRE
-
 <!-- tableau id=p050-t247 pages=50 -->
-P107 ADMINISTRATION PÉNITENTIAIRE
+- **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1893,10 +1877,8 @@ Les participants sont orientés par le SPIP soit en opportunité, soit en exécu
 
 Elle se traduit à travers des dispositifs diversifiés, qui visent systématiquement à instaurer une dynamique de groupe et une interactivité entre les participants. Le pilotage de ces dispositifs (tant dans leur conception que dans leur réalisation) et leur évaluation relèvent du SPIP, y compris lorsqu’un (des) partenaire(s) est (sont) associé(s).
 
-## P166 JUSTICE JUDICIAIRE
-
 <!-- tableau id=p053-t498 pages=53 -->
-P166 JUSTICE JUDICIAIRE
+- **Titre** : P166 JUSTICE JUDICIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1988,10 +1970,8 @@ Arrêté d’habilitation nationale du 21 février 2017 renouvelant l’habilita
 <!-- p. 57 -->
 <!-- entete-page: PLF 2021 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 57 -->
 
-## P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p057-t152 pages=57 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2248,10 +2228,8 @@ SERVICES, ASSOCIATIONS ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRA
 
 Le réseau des œuvres universitaires (CNOUS et CROUS) intervient tant sur le champ des aides sociales, du logement, de la restauration, que de l’action culturelle et du soutien à l’engagement étudiant.
 
-## P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p064-t403 pages=64 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2325,10 +2303,8 @@ Conformément à la mesure n° 25 du PNPR, la gendarmerie participe, sous la co
 
 Enfin, s'agissant de la sensibilisation des entreprises, des fédérations de professionnels et des réseaux consulaires, la gendarmerie a participé, en lien avec le CIPD-R et les services de l’État, à la création d'une mallette pédagogique spécifique en vue d'uniformiser l'offre de formation sur le repérage des situation à risques, les modalités de signalements aux pouvoirs publics et les conditions de leur prise en charge dans le fonctionnement de l'entreprise (mesure 27). Après une expérimentation menée sur 5 départements, la mallette pédagogique a été diffusée aux acteurs en charge de ces opérations de sensibilisation auprès des directeurs entreprises ou comités de directions d’entreprises implantées sur leur zone de compétence territoriale (TPE, PME, grands groupes) parfois en coordination avec les services partenaires et les acteurs locaux (préfecture, CCI, DIRECCTE).
 
-## P176 POLICE NATIONALE
-
 <!-- tableau id=p066-t632 pages=66 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2456,10 +2432,8 @@ Sur les 17 visites domiciliaires (VD) réalisées, deux d'entre elles ont abouti
 <!-- p. 71 -->
 <!-- entete-page: PLF 2021 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 71 -->
 
-## P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
-
 <!-- tableau id=p071-t152 pages=71 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2469,10 +2443,8 @@ P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
 
 Jusqu'en 2019, le programme 124 contribuait par la mise à disposition d'un seul agent auprès du CIPDR. En 2020, à la suite au transfert de la Miviludes au ministère de l'intérieur, le programme 124 a mis trois agents à disposition du CIPDR.
 
-## P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
 <!-- tableau id=p071-t364 pages=71 -->
-P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+- **Titre** : P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2585,10 +2557,8 @@ Les déclinaisons locales du programme sont réalisées par les directeurs et di
 
 Ce pilotage permet de renforcer les partenariats engagés avec tous les acteurs nationaux, territoriaux et communautaires et de favoriser la convergence des actions, en lien avec les associations œuvrant dans ce champ.
 
-## P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
 <!-- tableau id=p074-t565 pages=74 -->
-P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
+- **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2696,10 +2666,8 @@ Enfin, la DJEPVA soutient les actions de prévention de la radicalisation qui so
 
 - services déconcentrés : DR(D)JSCS, DJSCS, DDCS (PP).
 
-## P219 SPORT
-
 <!-- tableau id=p077-t556 pages=77 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2836,10 +2804,8 @@ Concernant la version rentrée 2020 du petit guide juridique, 19 nouveaux cas pr
 
 -un document de travail présentant des recommandations et des pistes de travail.
 
-## P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
-
 <!-- tableau id=p080-t480 pages=80 -->
-P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
+- **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

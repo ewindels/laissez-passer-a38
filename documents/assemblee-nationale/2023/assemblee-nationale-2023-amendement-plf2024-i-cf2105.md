@@ -36,7 +36,7 @@ présenté par M. Mickaël Bouloux
 # ARTICLE 14
 
 <!-- tableau id=p001-t348 pages=1 -->
-Substituer à l’alinea 42 l’alinéa suivant :
+- **Titre** : Substituer à l’alinea 42 l’alinéa suivant :
 
 | Masse en ordre de marche (en kilogramme) | Montant (en euros par kilogramme) |
 | --- | --- |

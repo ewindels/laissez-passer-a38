@@ -39,7 +39,6 @@ e retour de l’inflation, à des taux jamais atteints depuis plus de 40 ans, fa
 
 <!-- p. 2 -->
 <!-- entete-page: 2 Les politiques publiques au défi du retour de l’inflation -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 78 -->
 
 Le retour de l’inflation fait naître des débats légitimes sur les causes des hausses de prix, leurs conséquences écono-miques et sociales et, enfin, les mesures de politique écono-mique susceptibles d’en limiter les effets négatifs. Lorsque l’inflation est contenue — autour de 2 % —, elle n’entre pas dans les considérations quotidiennes des agents écono-miques, consommateurs et entreprises. À l’inverse, quand elle atteint des niveaux élevés, elle devient un point de pré-occupation majeur car elle réduit le pouvoir d’achat des ménages si les salaires n’augmentent pas de concert, affecte la compétitivité des entreprises et génère des tensions sur la question du partage de la valeur ajoutée. Les prix ont connu une très forte hausse depuis 2021. À titre d’illustration, l’in-dice des prix à la consommation en base 100 pour 2015 atteignait seulement 104,2 points en janvier 2021 pour bon-dir et atteindre 116,6 points en avril 2023 (voir graphique 1). À cette date, le taux d’inflation en France s’élevait à 6,9 % (7 % dans l’ensemble de la zone euro), soit un taux près de deux fois supérieur à celui observé après la crise de 2008 et jamais atteint depuis plus de 40 ans.
 
@@ -83,7 +82,6 @@ Les auteurs remercient l’équipe permanente du CAE pour le suivi de cette Note
 
 <!-- p. 3 -->
 <!-- entete-page: Juillet 2023 3 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 # Les sources de l’inflation
 
@@ -107,7 +105,6 @@ Pour comprendre l’importance de ces facteurs externes et tenter de mesurer ave
 
 <!-- p. 4 -->
 <!-- entete-page: 4 Les politiques publiques au défi du retour de l’inflation -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 78 -->
 
 #### Graphique 2. Impact sur les prix à la production des chocs de prix liés aux intrants importés et à l’énergie,
 
@@ -187,7 +184,6 @@ Constat 3. L’effet cumulé de la hausse du prix des intrants importés et de l
 
 <!-- p. 5 -->
 <!-- entete-page: Juillet 2023 5 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 Deux conclusions majeures ressortent de cette analyse. D’une part, la baisse des prix de l’énergie observée à partir du début de l’année 2023 s’avèrerait insuffisante pour limiter la pression sur les prix qui affichent une rigidité supérieure à la baisse. D’autre part, le fait que les entreprises répercutent intégrale-ment les augmentations de prix de l’énergie sur leurs clients justifie de concentrer les aides sur les ménages, au moins à court terme, puisqu’il s’agit des agents qui souffrent in fine de l’impact inflationniste des chocs externes 7.
 
@@ -211,7 +207,6 @@ En utilisant les données de l’enquête « Budget des familles » de l’Ins
 
 <!-- p. 6 -->
 <!-- entete-page: 6 Les politiques publiques au défi du retour de l’inflation -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 78 -->
 
 #### Graphique 3. Distribution des taux d’inflation
 
@@ -239,7 +234,6 @@ Si l’exposition à des variations de prix relatifs est hétéro-gène entre le
 
 <!-- p. 7 -->
 <!-- entete-page: Juillet 2023 7 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 certaines consommations comme l’énergie ou l’alimentation. Une faible élasticité-prix de la consommation conduit à un impact fort des chocs de prix relatifs sur le pouvoir d’achat des ménages tandis qu’au contraire, une élasticité-prix éle-vée permet d’absorber une partie du choc.
 
@@ -263,7 +257,6 @@ Recommandation 1. Donner les moyens à la statistique publique d’explorer diff
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Les politiques publiques au défi du retour de l’inflation -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 78 -->
 
 # Comment faire évoluer le bouclier tarifaire énergétique ?
 
@@ -319,7 +312,6 @@ Source : Malliet P. et Saumtally A. (2023) : op.cit. Lecture : Le bouclier ta
 
 <!-- p. 9 -->
 <!-- entete-page: Juillet 2023 9 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ## Encadré 1. Les mesures de lutte contre l’inflation énergétique en Europe
 
@@ -363,7 +355,6 @@ d Haan M. et Schinkel M.P. (2023) : op. cit.
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Les politiques publiques au défi du retour de l’inflation -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 78 -->
 
 Ainsi, dans le cadre des simulations ThreeME, le bouclier tarifaire aurait contribué à soutenir l’activité, la consomma-tion et l’investissement en 2023. Avec la remise carburant, il aurait ainsi contribué à accroitre le revenu disponible brut de 1 021 euros par unité de consommation entre 2019 et 2023 24. En avril 2023, dans le Plan de stabilité, le gouver-nement a estimé son coût budgétaire à 31 milliards environ contre plus de 40 milliards en septembre 2022 dans le projet de loi de finances. Ces différences proviennent de l’évolu-tion des prix de l’énergie sur la période. Par ailleurs, le bou-clier tarifaire, en réduisant le prix de l’énergie, a soutenu la demande énergétique, contribuant à creuser la balance com-merciale de 0,24 point de PIB en 2023 et à augmenter de 2,5 % les émissions directes de CO2 des ménages, par rap-port à un monde sans bouclier.
 
@@ -395,7 +386,6 @@ D’autre part, du fait d’une baisse des prix moins marquée, le bouclier tari
 
 <!-- p. 11 -->
 <!-- entete-page: Juillet 2023 11 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ## Encadré 2. Comment aider les ménages les plus vulnérables face à l’inflation énergétique ?
 

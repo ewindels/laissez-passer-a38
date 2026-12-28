@@ -28,14 +28,12 @@ errata: []
 # UTILISATION PAR L’AFITF ET PAR LES COLLECTIVITÉS TERRITORIALES DES RECETTES ISSUES DU COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS »
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 L’article 160 de la LFI 2017 dispose que : « le Gouvernement présente, en annexe générale au projet de loi de finances de l'année, un rapport précisant pour l'exercice budgétaire précédent, l'exercice en cours d'exécution et l'exercice suivant, l'utilisation par l'Agence de financement des infrastructures de transport de France et par les collectivités territoriales du produit des recettes qui leur est versé par le compte d'affectation spéciale « Contrôle de la circulation et du stationnement routiers ». Cette annexe générale est déposée sur le bureau des assemblées parlementaires et distribuée au moins cinq jours francs avant l'examen par l'Assemblée nationale, en première lecture, de l'article d'équilibre du projet de loi de finances de l'année. »
 
 Cet article est la traduction législative de la mesure D24 adoptée lors du comité interministériel de sécurité routière (CISR) présidé par le Premier ministre le 2 octobre 2015.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # SOMMAIRE
 
@@ -64,7 +62,6 @@ Cet article est la traduction législative de la mesure D24 adoptée lors du com
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # INTRODUCTION : les recettes du CAS et leur répartition
 
@@ -85,7 +82,6 @@ La loi de finances pour 20116 a modifié la structure du CAS en intégrant la r�
 [^1]: 1 Cf. Annexe 1 2 La distinction entre amende forfaitaire et amende forfaitaire majorée est explicitée en annexe 4. 3 La police de la circulation, partie intégrante de la police de l'ordre public, vise à assurer la sécurité et la commodité de passage sur les voies publiques. Elle relève du code de la route et du code général des collectivités territoriales. Elle est de la compétence du maire, du président de la communauté de communes (ou d'agglomération), du président du conseil général ou du préfet suivant le type de voirie concernée et la localisation, en ou hors agglomération. Elle comprend notamment la police du stationnement. 4 Loi n°2003-945 du 12 juin 2003 renforçant la lutte contre la violence routière – article 9. 5 100 M€ en 2008, puis 160 M€ en 2011, 170 M€ depuis 2013 et 75 M€ depuis 2018. 6 Loi n°2010-1657 du 29 décembre 2010.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Conformément à l’article 45 de la loi de finances n°2015-1785 du 29 décembre 2015 pour 2016, la dépénalisation des amendes de stationnement payant, entrée en vigueur le 1er janvier 2018, réforme l’architecture du CAS à compter du 1er janvier 2018. Alors que les collectivités territoriales percevaient 170 M€ de recettes issues des amendes radars, elles ne perçoivent désormais plus que 75 M€. En effet, avant la réforme, l’État percevait une partie des recettes issues du stationnement payant, selon la règle de répartition de la section 2 du CAS. La réforme qui dépénalise le stationnement payant permet aux collectivités de percevoir directement ce produit. Cette perte de recettes induite par la réforme et précédemment affectée au désendettement de l’État est compensée sur le produit des amendes issu du contrôle automatisé. Sur la part de 170 M€ dévolue initialement aux collectivités, l’État perçoit désormais 95 M€ au profit de son désendettement.
 
@@ -110,7 +106,6 @@ La majeure partie de l’effort financier de l’État en faveur de la sécurit�
 En 2018, le montant total des recouvrements de ces amendes a été de 1 750,9 M€, la prévision pour la loi de finances initiale pour 2019 était de 1 868 M€. Conformément à l’article 89 de la loi n°2018-1317 du 28 décembre 2018 de finances pour 2019, le fonds pour la modernisation des établissements de santé publics et privés (FMESPP) mentionné à l'article 40 de la loi de financement de la sécurité sociale pour 2001 (n° 2000-1257 du 23 décembre 2000) percevra, à compter de l’année 2019, une part du produit des amendes forfaitaires issues du contrôle automatisé à hauteur de 26 millions d'euros. Cette affectation correspond à l’intégralité de l’estimation initiale du surplus des recettes du contrôle automatisé perçues par l’État lié à l’abaissement des vitesses maximales à 80 km/h sur les routes bidirectionnelles sans séparateur central.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 S’agissant des recettes 2019, il sera rendu compte de l’utilisation de ces crédits dans le rapport annuel annexé au PLF 2021 en octobre 2020. La répartition du produit des amendes entre contrôle automatisé et autres amendes de la police de circulation est la suivante pour 2018 :
 
@@ -133,7 +128,6 @@ I. L’affectation des amendes issues du contrôle automatisé (864,4 M€) : pl
 - aux collectivités territoriales dont l’emploi est détaillé en seconde partie de ce rapport.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 En 2018, la répartition des recettes entre ces trois destinataires a été la suivante :
 
@@ -150,7 +144,6 @@ I.2. Les amendes majorées issues du contrôle automatisé (181,7 M€) se répa
 ## Radars automatiques et fichier national du permis de conduire 269,6 M€
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 79,1 % des recettes issues des radars automatiques sont affectées directement à la mission de lutte contre l’insécurité routière, par l’intermédiaire de la DSR, de l’AFITF et des collectivités territoriales. La part des amendes issues du contrôle automatisé qui contribue au désendettement de l’État est de 20,9 %, soit 180,4 M€. Comme le démontre le graphique ci-dessous, l’effort financier de l’État en faveur de la sécurité routière (3,7 milliards d’euros par an selon le document de politique transversale « Sécurité routière ») est plus de quatre fois supérieur aux recettes des radars automatiques (864 M€ en 2018).
 
@@ -159,7 +152,6 @@ II. L’affectation des autres amendes de la police de circulation (886,6 M€) 
 -Une fraction est prélevée au profit du budget général (45 M€). Cette fraction était prélevée initialement au profit de l’Agence nationale pour l’Égalité des Chances (ACSé) afin de financer le fonds interministériel de prévention de la délinquance. La suppression de l’ACSé et la budgétisation des crédits de cette agence en 2016 sur un programme du budget général a modifié le prélèvement de 45 M€ vers l’ACSé en un prélèvement vers le budget général du même montant. - Une seconde fraction est prélevée pour financer le déploiement du procès-verbal électronique (26,2 M€) ;
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 -le solde des recettes (815,3 M€) est ensuite réparti entre deux bénéficiaires : les collectivités territoriales pour 53 % des recettes (432,1 M€) et l’État pour 47 % des recettes afin de contribuer à son désendettement (383,2 M€). Ainsi, l’affectation des autres amendes de la police de circulation a été la suivante pour l’année 2018 :
 
@@ -182,7 +174,7 @@ II. L’affectation des autres amendes de la police de circulation (886,6 M€) 
 # III. L’affectation de l’ensemble des recettes
 
 <!-- tableau id=p010-t576 pages=10 -->
-L’affectation de l’ensemble des recettes recouvrées en 2018 est retracée dans le tableau et le graphe ci-dessous :
+- **Titre** : L’affectation de l’ensemble des recettes recouvrées en 2018 est retracée dans le tableau et le graphe ci-dessous :
 
 |  | 2018 | Part du total |
 | --- | --- | --- |
@@ -196,7 +188,6 @@ L’affectation de l’ensemble des recettes recouvrées en 2018 est retracée d
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 # Affectation de l'ensemble des recettes en 2018 : 1 750,9 M€
 
@@ -223,7 +214,6 @@ Radars automatiques et fichier national du permis de conduire
 Les crédits affectés à l’AFITF et aux collectivités territoriales s’élèvent à 846,4 M€ en 2018 et représentent 48,3 % des recettes totales (amendes liées au contrôle automatisé et autres amendes de la police de circulation).
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 # PARTIE I : Les crédits du CAS affectés à l’AFITF
 
@@ -240,7 +230,6 @@ L'Agence de financement des infrastructures de transport de France a été cré�
 - 408,9 M€ en 2017. Les recettes totales de l’agence se sont élevées en 2018 à 2,2 Md€ contre 2,1 Md€ en 2017 (hors financement exceptionnel de l’indemnisation Ecomouv).
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 L’agence contribue de façon significative à la lutte contre l’insécurité routière par les investissements qu’elle finance, bien au-delà des recettes issues du contrôle automatisé. Les dépenses de l’agence réalisées en 2018 afin d’améliorer le réseau routier existant et sa sécurité se synthétisent de la façon suivante :
 
@@ -278,7 +267,6 @@ L’agence contribue de façon significative à la lutte contre l’insécurité
 - en Auvergne-Rhône-Alpes: RN7 dans la Drôme, A47-N88, RN88 viaduc de la Ricamarie, A75 Nord (Clermont-Ferrand); 7 Opérations engagées en 2018. Les montants indiqués au A et B sont des autorisations d’engagement, le paiement des opérations est effectué par l’AFITF au fur et à mesure de l’avancement des opérations, certaines d’entre elles se déroulant sur plusieurs années.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 - en Normandie : RN13 Chartres Évreux– Normandie, A22- RN356 - les dispositifs de retenue, la signalisation et l’assainissement - Normandie/Hauts-de France, A22 - le traitement de la pollution au chrome au sein des remblais - Normandie/Hauts-de-France, RN12 Houdan- Alençon – Ile-de-France/Normandie ; - en Nouvelle-Aquitaine : RN141 et RN137 entre Angoulême et Saintes, RN10 entre Poitiers et Bordeaux, RN149 dans la Vienne et les Deux-Sèvres, RN141 et RN137 entre Angoulême et Saintes; - dans la région Centre-Val de Loire : A20 - minéralisation d’une section du terre-plein central. B) Les principales opérations financées en 2018 dans le cadre du programme de mise en
 
@@ -295,7 +283,6 @@ L’agence contribue de façon significative à la lutte contre l’insécurité
 -l’achèvement et la mise en service de la voie réservée d'A12 en Ile-de-France (0,07 M€) et de la 3e phase de la voie réservée d’A51 entre Aix-en-Provence et Marseille (0,35 M€) ; - l’achèvement des travaux de la voie réservée d'A3 en Ile-de-France (0,3 M€) ; - les travaux d’assainissement de la voie réservée d’A10 en Ile-de-France mise en service en 2017 (1,3 M€) ; - l’achèvement du déploiement de la régulation et l'information aux accès sur les voies structurantes d'agglomération (VSA) d'Île-de-France (0,4 M€) ;
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 -l’engagement des travaux de la voie réservée A51-A516 au sud d’Aix-en-Provence (1,7 M€) ; - la poursuite des études sur les voies réservées des RN118 et RN104 en Ile-de-France (0,3 M€) ; - la poursuite des travaux pour améliorer l'exploitation et la surveillance des réseaux routiers, notamment sur les rocades de Rennes (0,44 M€) et de Nantes (1,95 M€), sur le périphérique de Caen (0,21 M€) et au droit de l’agglomération brestoise (0,51 M€) ; - l’évolution des systèmes d’aide à la gestion du trafic de la DIR Centre-Est, de la DIR Sud-Ouest et de la DIR Ouest (1,3 M€) ; - la poursuite de la modernisation du système d’information et d’exploitation francilien – SIRIUS (0,74 M€) ; - la poursuite des travaux pour la régulation des accès sur l'A22 au droit de la métropole lilloise (0,18 M€) ; - la poursuite des équipements et des développements en faveur du véhicule connecté : projets SCOOP@F, Intercor et C-roads (3,3 M€). E) Autres actions financées dans le cadre de conventions spécifiques routières en 2018 : Le programme d’accélération de l’aménagement de la route Centre Europe Atlantique (RCEA) en Saône-et-Loire a fait l’objet d’une nouvelle convention pour le financement des opérations de la deuxième phase 2019-2023, signée le 17 octobre 2018. La section Blanzy – Montchanin a été mise en service en 2018, et les affectations d’autorisations d’engagements effectuées en 2018 sont cohérentes avec le calendrier adopté dans cette convention :
 
@@ -322,7 +309,6 @@ Au-delà de ces opérations sur le réseau existant ou de ces opérations partic
 - Poursuite de l’aménagement de la RN59 à Châtenois (Grand Est) : 9 M€ ;
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 - Poursuite de l’aménagement de la RN135 déviation de Velaines (Grand Est) : 2 M€ ;
 
@@ -403,7 +389,6 @@ Au-delà de ces opérations sur le réseau existant ou de ces opérations partic
 - Lancement des travaux d’accès au pont Flaubert à Rouen (Normandie) : 7,21 M€ ;
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 - Aménagement de la desserte de Digne Malijai-Digne RN85 (Provence-Alpes-Côte d’Azur) : 1,85 M€ ;
 
@@ -416,7 +401,6 @@ Au-delà de ces opérations sur le réseau existant ou de ces opérations partic
 - Poursuite de la déviation de la RN171 à Bouvron (Pays de la Loire) : 5,3 M€. En 2018, l’AFITF a ainsi consacré 275 M€ en AE et 303 M€ en CP au financement du volet routier des contrats de plan État-Région (dont les programmes de développement et de modernisation d'itinéraires, et décroisement). L’AFITF, avec l’appui des recettes issues du contrôle automatisé, contribue donc pleinement à la lutte contre l’insécurité routière en modernisant le réseau routier et en sécurisant des itinéraires sur l’ensemble du territoire national. Au total, ce sont 942 M€ qui ont été consacrés par l’AFITF à l’amélioration, et donc la sécurisation, du réseau routier. Ce sont près de 37 % de la dépense totale de l’agence (2 573 M€ en 2018) et près du quadruple des recettes issues du contrôle automatisé qui lui sont affectées. La loi ne prévoit pas que l’AFITF consacre spécifiquement les recettes issues des amendes forfaitaires du contrôle automatisé à l’amélioration de la sécurité des infrastructures routières, les recettes vont alimenter son budget général. Cependant, de facto, l’agence dépense bien au-delà des crédits qui lui sont ainsi affectés à l’amélioration et à la sécurisation du réseau routier. En 2018, alors que l’apport des recettes issues des amendes des radars automatiques a été de 248 M€, l’agence a dépensé près du quadruple, soit plus de 942 M€, à l’amélioration et à la sécurisation du réseau. Par ailleurs, les investissements de l’AFITF, en dehors du domaine routier, dans le domaine du développement du transport ferroviaire, fluvial ou multimodal contribuent à diminuer la densité du trafic sur les routes et par conséquent diminuent le risque d’accidents potentiels tout en contribuant aux objectifs nationaux de protection environnementale.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 PARTIE II : Les recettes affectées aux collectivités territoriales Conformément à l’article 49 de la loi de finances n°2005-1719 du 30 décembre 2005, les recettes versées aux collectivités territoriales proviennent pour 75 M€ des amendes forfaitaires issues du contrôle automatisé et, après prélèvement de 45 M€ pour le budget général et de 26,2 M€ pour le déploiement du PVe, de 53 % des amendes forfaitaires majorées du contrôle automatisé et des autres amendes de la police de circulation.
 
@@ -425,14 +409,12 @@ PARTIE II : Les recettes affectées aux collectivités territoriales Conforméme
 La répartition du produit des amendes de la police de circulation est régie par les dispositions des articles L. 2334-24, L. 2334-25, R. 2334-10 à R. 2334-12, R. 4414-1 et R. 4414-2 du code général des collectivités territoriales8, ainsi que par l’article 2 du décret du 26 avril 2013 relatif aux dotations de l'État aux collectivités territoriales et à la péréquation des ressources fiscales. Les sommes mises en répartition au titre des amendes de police et versées annuellement aux collectivités territoriales correspondent, pour ce qui concerne les communes et EPCI, au produit effectivement recouvré au cours de l’exercice précédent. A cet effet, un crédit d'un montant prévisionnel est inscrit en loi de finances initiale de l'année n, calculé à partir d'une estimation du produit des amendes à recouvrer, et un ajustement est effectué en loi de règlement, afin de prendre en compte le produit encaissé au titre de l’année. Ainsi, 516,56 M€ étaient inscrits dans la loi de finances initiale 2018 sur le programme 754. Ce montant se décomposait de la manière suivante : 441,56 M€ au titre du produit des amendes forfaitaires et amendes forfaitaires majorées de la police de circulation et 75 M€ au titre des amendes forfaitaires issues des contrôles automatisés (en vertu de l’article 67 de la loi de finances pour 2013 – dont 64 M€ au bénéfice des départements). Le montant inscrit au titre des amendes issues du contrôle automatisé passe de 170 M€ à 75 M€ afin de compenser les pertes nettes de recettes de l’État à la suite de la mise en œuvre de la décentralisation du stationnement payant, conformément à l’article 49 de la loi de finances pour 2006. Cette compensation, estimée à 95 M€, minore d’autant les crédits des amendes radars affectés sur le programme 754 (cf. supra). Le chiffre des recettes réellement encaissées au titre du produit des amendes en 2017 n’a pu être stabilisé que tardivement. Ainsi, la loi de règlement promulguée en juin 2018 a constaté que les recettes des amendes de police s’élevaient à 743,70 M€ au titre de 2017. La masse à répartir au titre de 2018 doit être majorée de 78,91 M€. Les crédits répartis pour 2018 prennent également en compte le solde des crédits mis en réserve et inutilisés en 2018. Durant l’année 2018, la réserve initiale de 800 000 € a été mobilisée pour un reversement d’un montant de 1 639 €. Au 31 décembre 2018, les crédits se stabilisent à 801 639 €. Compte tenu de l’ensemble de ces éléments, le produit des amendes forfaitaires pour 2018 à répartir par le comité des finances locales s’établissait ainsi à 505,56 M€ C’est le comité des finances locales (CFL), instance composée de 64 membres élus titulaires et suppléants (assemblées parlementaires et collectivités territoriales) et de 11 représentants de 8 Cf. annexe 2 l’État et leurs suppléants, qui procède chaque année à la répartition du produit des amendes de la police de circulation conformément aux textes en vigueur. Deux répartitions sont effectuées :
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 -une première répartition de 64 M€ en faveur des départements, des régions d’outre-mer, de la collectivité territoriale de Corse et de la métropole de Lyon en fonction de la longueur de la voirie appartenant à chaque bénéficiaire au 1er janvier de l’année précédant la répartition, conformément aux dispositions combinées de l’article 26 de la loi n°2014-58 du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles (MAPTAM), de l’article 47 de la loi n°2012-1509 du 29 décembre 2012, de l’article 2 du décret n°2013-363 du 26 avril 2013 et, à compter de 2017, de l’article 85 de la loi n°2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 ; - une seconde répartition, pour le solde des produits des amendes de la police de la circulation affecté aux collectivités territoriales, proportionnelle au nombre de contraventions à la police de la circulation constatées l'année précédente sur le territoire de chacune des collectivités bénéficiaires. Les attributions revenant aux communes et groupements de communes de plus de 10 000 habitants leur sont versées directement. Les sommes correspondant aux communes et groupements de communes de moins de 10 000 habitants sont réparties par les conseils départementaux qui établissent la liste des bénéficiaires et fixent le montant des attributions selon l'urgence et le coût des travaux à réaliser. En application de l'article R. 4414-1 du code général des collectivités territoriales, la part du produit revenant à la région Ile-de-France est répartie de façon spécifique de la manière suivante :
 
 - 25 % de cette part revient aux communes d’Ile-de-France, - 25 % de cette part est versée à la région Ile-de-France, - 50 % est attribuée au syndicat des transports d’Ile-de-France. Conformément à ces dispositions, le comité des finances locales, lors des réunions du 15 novembre 2017 et du 17 avril 2018, a procédé à la répartition suivante pour le produit des amendes de la police de circulation de 2017 revenant aux collectivités territoriales :
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 # II. L’utilisation par les collectivités territoriales du produit des amendes de la circulation
 
@@ -443,7 +425,6 @@ L’utilisation par les collectivités territoriales du produit des amendes de l
 Les investissements réalisables portent donc sur les aménagements et équipements améliorant la sécurité des usagers et l’accès aux réseaux de transport en commun, mais également les aménagements de sécurisation des infrastructures et de leurs équipements, les aménagements de carrefours et les équipements assurant l’information des usagers et la gestion du trafic. L’intégralité de ces opérations participe à l’objectif global de lutte contre l’insécurité routière. L’affectation par les collectivités territoriales des recettes issues de la répartition des amendes de la police de circulation pour 2018 n’est pas encore connue. En revanche, l’affectation du produit des amendes de police pour l’exercice 2017 a déjà été réalisée. Les produits destinés aux conseils départementaux, aux communes de plus de 10 000 habitants et aux groupements éligibles leur sont versés directement. En revanche, comme indiqué supra, les produits destinés aux communes de moins de 10 000 habitants sont attribués par les conseils départementaux qui arrêtent la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l'urgence et du coût des opérations à réaliser. L’étude des délibérations d’attribution des conseils départementaux permet donc d’avoir une vision fine de l’utilisation que les communes ont faite du produit des amendes de la circulation routière. Ce sont plus de 5 600 opérations qui sont financées par ce biais. La répartition par nature de dépense (en dehors des opérations liées aux transports en commun) est retracée dans le graphique ci-dessous9 :
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ## REPARTITION DU PRODUIT DES AMENDES DE LA CIRCULATION AFFECTEES AUX COLLECTIVITES TERRITORIALES PAR NATURE D’OPERATION
 
@@ -472,14 +453,12 @@ Création de parcs de stationnement
 Source : délibérations des départements au titre de la répartition du produit des amendes de la circulation pour les communes de moins de 10 000 habitants. Les autres travaux commandés par les exigences de la sécurité routière sont composés notamment de travaux d’aménagement de routes départementales ou de voirie communale, de la pose de coussins berlinois10, de l’implantation de ralentisseurs et de la création de pistes cyclables protégées le long des voies de circulation. Ainsi, ce sont près de 500 opérations d’installation de radars pédagogiques qui ont été financées, près de 300 opérations d’aménagement de carrefours, près de 350 opérations d’aménagement en zone scolaire et plus de 700 opérations d’aménagement de cheminement piétonnier. 9 Cette répartition est effectuée à partir de remontées effectuées par 81 préfectures des délibérations des départements au titre de la répartition des amendes de la circulation pour les communes de moins de 10 000 habitants. 10 Surélévateur de chaussée utilisé pour faire respecter les limitations de vitesse aux automobilistes, notamment les zones 30. Compte tenu de ses dimensions et de sa forme trapézoïdale, le coussin berlinois ne gêne pas les bus, ni les motards, ni les cyclistes. Le coussin est dit « berlinois » car il a été testé pour la première fois à Berlin.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observatoire des finances et de la gestion publique locales (OFGL), présenté le 9 juillet 2019 au comité des finances locales indique11 que les communes de 10 000 habitants ou plus ont consacré en 2018 plus de 1 298 M€ dans l’investissement relatif aux voiries et aux routes, soit 38 euros par habitant. A l’instar de l’AFITF, ces collectivités ont donc consacré plus du quadruple des recettes perçues au titre de la police de la circulation à l’amélioration et à la sécurisation du réseau routier. Il s’agit de multiples opérations de sécurisation quotidienne décidées au niveau local, d’ampleur financière parfois modeste. Les niveaux communaux et départementaux sont les plus à même de déterminer les besoins les plus prégnants en raison de leur connaissance des réseaux acquise en tant que gestionnaire de voirie. Plusieurs exemples d’opérations financées par les collectivités sont produits en annexe 3.
 
 [^11]: 11 Rapport disponible sur le site : https://www.collectivites-locales.gouv.fr/rapport-lobservatoire-des-finances-et-gestion-publique-locales-ofgl-2019
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 # ANNEXES
 
@@ -510,7 +489,6 @@ a) Une fraction du produit des amendes forfaitaires perçues par la voie de syst
 b) Le produit des autres amendes forfaitaires et des amendes forfaitaires majorées de la police de la circulation. Ce produit est minoré d'une fraction de 45 millions d'euros ;
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 2° En dépenses :
 
@@ -531,7 +509,6 @@ II.-Le produit des amendes forfaitaires perçues par la voie de systèmes automa
 Le solde de ce produit est affecté à l'Agence de financement des infrastructures de transport de France.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 # ANNEXE 2 : Articles du code général des collectivités territoriales relatifs à la répartition et à l’utilisation des amendes de police de la
 
@@ -564,7 +541,6 @@ Le produit des amendes de police relatives à la circulation routière est parta
 Sous réserve des dispositions des articles R. 4414-1 et R. 4414-2, les sommes revenant aux communautés urbaines et autres groupements comptant au moins 10 000 habitants ainsi qu'aux communes de 10 000 habitants et plus visés au 1° de l'article R. 2334-10 leur sont versées directement.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 Les sommes revenant aux groupements de moins de 10 000 habitants ainsi qu'aux communes de moins de 10 000 habitants sont d'abord partagées entre les départements proportionnellement au nombre de contraventions dénombrées l'année précédente sur le territoire de ces communes et groupements, puis réparties dans chaque département entre les communes et groupements qui ont à faire face à des travaux mentionnés à l'article R. 2334-12. La répartition est faite par le conseil départemental qui arrête la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l'urgence et du coût des opérations à réaliser.
 
@@ -581,12 +557,10 @@ Les sommes allouées en application de l'article R. 4414-1 sont utilisées au fi
 Le Syndicat des transports d'Ile-de-France peut en outre utiliser ces sommes pour subventionner l'acquisition et la rénovation de matériel roulant des transporteurs.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 # ANNEXE 3 : QUATRE EXEMPLES DE DECISIONS DEPARTEMENTALES D’AFFECTATION DES RECETTES DES AMENDES DE LA POLICE DE CIRCULATION
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 # ANNEXE 4 : AMENDE FORFAITAIRE, AMENDE FORFAITAIRE MINOREE ET AMENDE FORFAITAIRE MAJOREE
 
@@ -610,7 +584,6 @@ Les infractions aux règles de la circulation et du stationnement sont, dans la 
 - 375€ au lieu de 135€ pour les contraventions de 4e classe.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 En cas de télépaiement d'une amende majorée dans les 30 jours après la réception de l'amende forfaitaire majorée, le montant est remisé de 20%. Les montants de l’amende majorée par télé-procédure dans les 30 jours sont les suivants :
 

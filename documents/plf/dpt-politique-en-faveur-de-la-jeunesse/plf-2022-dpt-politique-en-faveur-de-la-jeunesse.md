@@ -1195,7 +1195,7 @@ Le service civique a pour ambition d’offrir à tous les jeunes l'opportunité 
 ## INDICATEUR P163-2289-17116
 
 <!-- tableau id=p042-t175 pages=42 -->
-Part de jeunes réalisant leur mission d’intérêt général dans les six mois suivant leur séjour de cohésion (du point de vue du citoyen)
+- **Titre** : Part de jeunes réalisant leur mission d’intérêt général dans les six mois suivant leur séjour de cohésion (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1231,7 +1231,7 @@ La valorisation de l'indicateur pour 2021 est devenue sans objet compte tenu de 
 ## INDICATEUR P169-2090-3023
 
 <!-- tableau id=p042-t719 pages=42 -->
-Taux de satisfaction du jeune au regard de la JDC (du point de vue de l'usager)
+- **Titre** : Taux de satisfaction du jeune au regard de la JDC (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,7 +1273,7 @@ Les prévisions et les cibles 2022 et 2023 pour ces indicateurs sont respectivem
 ## INDICATEUR P230-11408-352
 
 <!-- tableau id=p043-t520 pages=43 -->
-Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL) (du point de vue du citoyen)
+- **Titre** : Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL) (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,7 +1328,7 @@ Une rubrique « engagement de l’élève » peut être ajoutée au bulletin t
 ## INDICATEUR P163-2289-12357
 
 <!-- tableau id=p044-t622 pages=44 -->
-Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
+- **Titre** : Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1463,7 +1463,7 @@ Enfin, l’indicateur 2.3 mesure la part des crédits d’éducation artistique 
 ## INDICATEUR P361-155-17280
 
 <!-- tableau id=p049-t542 pages=49 -->
-Taux d’inscription au pass Culture (du point de vue de l'usager)
+- **Titre** : Taux d’inscription au pass Culture (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1488,7 +1488,7 @@ Cette tendance optimiste doit toutefois être tempérée à double titre. Il est
 ## INDICATEUR P131-2017-2014
 
 <!-- tableau id=p050-t296 pages=50 -->
-Fréquentation des lieux subventionnés (du point de vue du citoyen)
+- **Titre** : Fréquentation des lieux subventionnés (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1555,7 +1555,7 @@ Dans le secteur des arts visuels, pour les mêmes raisons, la prévision 2021 re
 ## INDICATEUR P361-155-155
 
 <!-- tableau id=p051-t689 pages=51 -->
-Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle (du point de vue de l'usager)
+- **Titre** : Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1586,7 +1586,7 @@ Cette dynamique sera encouragée en 2022. Elle pourrait être contrarié par la 
 ## INDICATEUR P361-155-159
 
 <!-- tableau id=p052-t502 pages=52 -->
-Mesure de l'effort en faveur des territoires prioritaires (% des crédits) (du point de vue de l'usager)
+- **Titre** : Mesure de l'effort en faveur des territoires prioritaires (% des crédits) (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1627,7 +1627,7 @@ Une nécessaire prise en compte des conséquences de la crise sanitaire a condui
 ## INDICATEUR P175-136-2689
 
 <!-- tableau id=p053-t234 pages=53 -->
-Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
+- **Titre** : Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1682,7 +1682,7 @@ La stratégie volontariste suivie depuis plusieurs années se traduit par un app
 ## INDICATEUR P219-775-775
 
 <!-- tableau id=p054-t523 pages=54 -->
-Pratique sportive des publics prioritaires (du point de vue de l'usager)
+- **Titre** : Pratique sportive des publics prioritaires (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1817,7 +1817,7 @@ L’amélioration de l’inclusion scolaire des élèves en situation de handica
 ## INDICATEUR P140-305-2404
 
 <!-- tableau id=p060-t163 pages=60 -->
-Proportion d'élèves entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1863,7 +1863,7 @@ En ce qui concerne les autres sous-indicateurs, les prévisions initiales pour 2
 ## INDICATEUR P139-359-2632
 
 <!-- tableau id=p061-t158 pages=61 -->
-Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1899,7 +1899,7 @@ La prévision 2022 est, ainsi, définie à 3 % rejoignant ainsi la cible 2023.
 ## INDICATEUR P140-305-311
 
 <!-- tableau id=p061-t655 pages=61 -->
-Scolarisation des élèves du 1er degré en situation de handicap (du point de vue de l'usager)
+- **Titre** : Scolarisation des élèves du 1er degré en situation de handicap (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2025,7 +2025,7 @@ Les territoires concernés sont de grands quartiers d’habitat social de plus d
 ## INDICATEUR P141-325-10095
 
 <!-- tableau id=p066-t366 pages=66 -->
-Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2081,7 +2081,7 @@ La prochaine évaluation standardisée de fin de cycle 4 aura lieu en 2022 ; ses
 ## INDICATEUR P141-325-324
 
 <!-- tableau id=p067-t655 pages=67-68 -->
-Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation (du point de vue du citoyen)
+- **Titre** : Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2139,7 +2139,7 @@ Le taux d’accès des élèves de 1ère année de BTS au diplôme par la voie 
 ## INDICATEUR P139-362-10099
 
 <!-- tableau id=p069-t247 pages=69 -->
-Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2193,7 +2193,7 @@ La prévision actualisée 2021 ainsi que la cible 2023 sont sans objet.
 ## INDICATEUR P141-325-329
 
 <!-- tableau id=p070-t553 pages=70 -->
-Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP (du point de vue du citoyen)
+- **Titre** : Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2245,7 +2245,7 @@ Une partie de cette évolution est probablement due à la modification de la nat
 ## INDICATEUR P141-325-332
 
 <!-- tableau id=p071-t617 pages=71 -->
-Scolarisation des élèves du second degré en situation de handicap (du point de vue de l'usager)
+- **Titre** : Scolarisation des élèves du second degré en situation de handicap (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2300,7 +2300,7 @@ Le "pourcentage de postes spécialisés en ULIS occupés par des enseignants sp
 ## INDICATEUR P139-11761-375
 
 <!-- tableau id=p073-t158 pages=73 -->
-Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire (du point de vue du citoyen)
+- **Titre** : Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2354,7 +2354,7 @@ Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude pro
 ## INDICATEUR P147-992-3123
 
 <!-- tableau id=p074-t658 pages=74 -->
-Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
+- **Titre** : Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2394,7 +2394,7 @@ Un des objectifs de la loi Refondation pour l’école est de réduire à moins 
 ## INDICATEUR P141-325-14691
 
 <!-- tableau id=p075-t605 pages=75-76 -->
-Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2457,7 +2457,7 @@ La deuxième réalisation de l'évaluation de fin de 6ème a eu lieu en 2021. Le
 ## INDICATEUR P139-359-10098
 
 <!-- tableau id=p077-t438 pages=77 -->
-Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2541,7 +2541,7 @@ Les principales mesures devant contribuer à la réalisation de cet objectif s�
 ## INDICATEUR P141-336-335
 
 <!-- tableau id=p080-t397 pages=80 -->
-Poursuite d'études des nouveaux bacheliers (du point de vue du citoyen)
+- **Titre** : Poursuite d'études des nouveaux bacheliers (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,7 +2667,7 @@ La prévision pour 2022 du "taux de poursuite dans les quatre filières de l'en
 ## INDICATEUR P150-588-589
 
 <!-- tableau id=p082-t572 pages=82 -->
-Jeunes sortant de l'enseignement supérieur sans diplôme post-bac (du point de vue du contribuable)
+- **Titre** : Jeunes sortant de l'enseignement supérieur sans diplôme post-bac (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2706,7 +2706,7 @@ Il s’agit en particulier d’obtenir des effets positifs de l’accompagnement
 ## INDICATEUR P150-586-2816
 
 <!-- tableau id=p083-t439 pages=83 -->
-Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (du point de vue du citoyen)
+- **Titre** : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2757,7 +2757,7 @@ C’est sur la base de ces éléments, complétés par la volonté d’améliora
 ## INDICATEUR P150-588-4400
 
 <!-- tableau id=p084-t550 pages=84 -->
-Mesures de la réussite étudiante (du point de vue du citoyen)
+- **Titre** : Mesures de la réussite étudiante (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2928,7 +2928,7 @@ Cet objectif porte également sur l’exercice des missions d’insertion scolai
 ## INDICATEUR P141-336-17291
 
 <!-- tableau id=p090-t528 pages=90 -->
-Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé (du point de vue du citoyen)
+- **Titre** : Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2946,7 +2946,7 @@ Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé
 ## INDICATEUR P143-404-405
 
 <!-- tableau id=p091-t158 pages=91 -->
-Taux d'insertion professionnelle (du point de vue du citoyen)
+- **Titre** : Taux d'insertion professionnelle (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3064,7 +3064,7 @@ Le ministère de la Culture a par ailleurs lancé une expérimentation concernan
 ## INDICATEUR P150-586-586
 
 <!-- tableau id=p094-t222 pages=94 -->
-Insertion professionnelle des diplômés en formation initiale (du point de vue de l'usager)
+- **Titre** : Insertion professionnelle des diplômés en formation initiale (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3136,7 +3136,7 @@ En s’appuyant sur le supplément au diplôme dont le rôle est réaffirmé et 
 ## INDICATEUR P142-702-702
 
 <!-- tableau id=p096-t158 pages=96 -->
-Taux d'insertion des diplômés (du point de vue du citoyen)
+- **Titre** : Taux d'insertion des diplômés (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3169,7 +3169,7 @@ Les cibles 2023 avaient été estimées à la baisse pour anticiper l’impact d
 ## INDICATEUR P192-675-11582
 
 <!-- tableau id=p096-t559 pages=96 -->
-Taux d'insertion des diplômés dans les 6 mois suivant l'obtention du diplôme (du point de vue du citoyen)
+- **Titre** : Taux d'insertion des diplômés dans les 6 mois suivant l'obtention du diplôme (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3192,7 +3192,7 @@ Jusqu’en 2019 le taux d’emploi des jeunes ingénieurs formés en France et t
 ## INDICATEUR P361-154-154
 
 <!-- tableau id=p097-t158 pages=97 -->
-Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
+- **Titre** : Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3262,7 +3262,7 @@ L’année 2020 s’est donc caractérisée par une augmentation sans précéden
 ## INDICATEUR P103-933-933
 
 <!-- tableau id=p098-t702 pages=98 -->
-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage (du point de vue du citoyen)
+- **Titre** : Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3298,7 +3298,7 @@ Toutefois, en raison de la crise sanitaire et des conséquences économique qu�
 ## INDICATEUR P103-933-17018
 
 <!-- tableau id=p099-t571 pages=99 -->
-Contrats d'apprentissage conclus au 31 décembre de l'année considérée (du point de vue du citoyen)
+- **Titre** : Contrats d'apprentissage conclus au 31 décembre de l'année considérée (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3367,7 +3367,7 @@ En 2021, plus de 35 000 parcours à destination des jeunes ont été ciblés pou
 ## INDICATEUR P102-903-4797
 
 <!-- tableau id=p101-t566 pages=101 -->
-Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique (du point de vue du citoyen)
+- **Titre** : Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3385,7 +3385,7 @@ Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'act
 ## INDICATEUR P102-903-14814
 
 <!-- tableau id=p102-t183 pages=102 -->
-Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d'un parcours d'accompagnement (du point de vue du citoyen)
+- **Titre** : Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d'un parcours d'accompagnement (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3433,7 +3433,7 @@ S’agissant de la définition des prévisions et de cibles, à la suite à la c
 ## INDICATEUR P102-903-2341
 
 <!-- tableau id=p103-t158 pages=103 -->
-Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé (du point de vue du citoyen)
+- **Titre** : Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3562,7 +3562,7 @@ En conclusion, soulignons que les mesures évoquées ci-dessous s’inscrivent p
 ## INDICATEUR P231-613-612
 
 <!-- tableau id=p108-t227 pages=108 -->
-Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation (du point de vue du citoyen)
+- **Titre** : Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3628,7 +3628,7 @@ Les aides directes permettent également de réduire la proportion d’étudiant
 ## INDICATEUR P231-613-611
 
 <!-- tableau id=p110-t158 pages=110 -->
-Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale (du point de vue du citoyen)
+- **Titre** : Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3683,7 +3683,7 @@ L’indicateur 13.1 permet de mesurer l’atteinte de l’objectif par le taux d
 ## INDICATEUR P182-2670-11701
 
 <!-- tableau id=p111-t750 pages=111-112 -->
-Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation (du point de vue de l'usager)
+- **Titre** : Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3795,7 +3795,7 @@ La crise sanitaire liée à la COVID-19 continue d’avoir des effets sur l’an
 ## INDICATEUR P138-541-11734
 
 <!-- tableau id=p115-t657 pages=115 -->
-Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
+- **Titre** : Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3826,7 +3826,7 @@ Le sous-indicateur 2.2.2 « Taux d'insertion professionnelle des bénéficiaire
 ## INDICATEUR P103-933-4799
 
 <!-- tableau id=p116-t342 pages=116 -->
-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation (du point de vue du citoyen)
+- **Titre** : Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3859,7 +3859,7 @@ Les projection 2023 devraient être en légère hausse, compte tenu des effets a
 ## INDICATEUR P138-541-541
 
 <!-- tableau id=p117-t158 pages=117 -->
-Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
+- **Titre** : Taux d'insertion des volontaires du SMA en fin de contrat (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4009,7 +4009,7 @@ Enfin, certains publics sont identifiés comme étant prioritaires, dont les ét
 ## INDICATEUR P231-619-10349
 
 <!-- tableau id=p122-t158 pages=122 -->
-Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université (du point de vue du citoyen)
+- **Titre** : Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4056,7 +4056,7 @@ Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire a
 ## INDICATEUR P230-349-348
 
 <!-- tableau id=p123-t175 pages=123 -->
-Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4127,7 +4127,7 @@ L’objectif 16.4 vise à développer le dispositif national d’alerte sur les 
 ## INDICATEUR P304-2255-2253
 
 <!-- tableau id=p125-t160 pages=125 -->
-Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
+- **Titre** : Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4154,7 +4154,7 @@ Le second sous-indicateur permet de mesurer la proportion d’appels reçus par 
 ## INDICATEUR P230-11408-346
 
 <!-- tableau id=p125-t567 pages=125 -->
-Taux d'absentéisme des élèves (du point de vue du citoyen)
+- **Titre** : Taux d'absentéisme des élèves (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4203,7 +4203,7 @@ L’ensemble de ces dispositifs est mobilisé pour contribuer à résorber les d
 ## INDICATEUR P230-11408-347
 
 <!-- tableau id=p126-t619 pages=126 -->
-Proportion d'actes de violence grave signalés (du point de vue du citoyen)
+- **Titre** : Proportion d'actes de violence grave signalés (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4253,7 +4253,7 @@ Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la
 ## INDICATEUR P163-2300-14664
 
 <!-- tableau id=p128-t158 pages=128 -->
-Rapport entre le nombre de contrôles effectués et le nombre d'accueils (du point de vue du citoyen)
+- **Titre** : Rapport entre le nombre de contrôles effectués et le nombre d'accueils (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4613,10 +4613,8 @@ Pour 2022, la cible de 12 % est reprise tout en conservant la cible 2023 (13 %
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P163 JEUNESSE ET VIE ASSOCIATIVE
-
 <!-- tableau id=p139-t269 pages=139 -->
-P163 JEUNESSE ET VIE ASSOCIATIVE
+- **Titre** : P163 JEUNESSE ET VIE ASSOCIATIVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4714,10 +4712,8 @@ Parallèlement le MENJS a entrepris de développer un outil numérique, la « bo
 
 Enfin, dans tous les domaines d’intervention évoqués précédemment, la question de l’innovation se pose avec une acuité particulière. La diversité et l’ampleur des difficultés auxquelles les jeunes sont confrontés appellent des solutions nouvelles. En matière de vie associative, les problématiques de modèle économique ou de « passage à l’échelle » sont très prégnantes et appellent à dépasser les solutions classiques. C’est l'une des raisons d’être de l’Institut national de la jeunesse et de l'éducation populaire (INJEP) et en son sein du Fonds d’expérimentation pour la jeunesse (FEJ) : éclairer la décision publique par la production de données, la réalisation d’études et la conduite d’expérimentations rigoureusement évaluées. Les moyens alloués en 2022 à cette question seront de 1 M€.
 
-## P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
-
 <!-- tableau id=p142-t369 pages=142 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4760,10 +4756,8 @@ Les effectifs de l’administration centrale correspondent à la situation au 31
 
 En 2021, le programme 124 ne consacre plus aucun moyen à cette politique suite à leur transfert au ministère de l’éducation nationale, de la jeunesse et des sports.
 
-## P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
 <!-- tableau id=p143-t249 pages=143 -->
-P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
+- **Titre** : P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4796,10 +4790,8 @@ Le numérique, qui permet de varier les méthodes d’apprentissage pour répond
 
 En 2020-2021, l’enseignement scolaire public du premier degré a scolarisé 5 691 700 élèves dans 44 262 écoles publiques, dont 2 083 600 en préélémentaire. 181 500 élèves en situation de handicap étaient scolarisés dans ces écoles, soit une progression annuelle de 3 %.
 
-## P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p144-t543 pages=144-145 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4855,10 +4847,8 @@ La prévention des sorties précoces de formation initiale, encore importantes d
 
 En 2020-2021, l’’enseignement scolaire public du second degré a scolarisé 4 473 506 élèves, dans 7 796 établissements publics locaux d’enseignement (EPLE). Les parcours scolaires des élèves en situation de handicap s’allongent : avec 153000 élèves scolarisés en 2020-2021, la progression annuelle atteint 10%.
 
-## P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
-
 <!-- tableau id=p146-t639 pages=146-147 -->
-P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
+- **Titre** : P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4911,10 +4901,8 @@ La mise en œuvre du programme, placé sous la responsabilité de la directrice 
 
 - Les associations : en tant que propriétaires des locaux, elles en assurent la construction, les réparations et l’équipement.
 
-## P230 VIE DE L'ÉLÈVE
-
 <!-- tableau id=p148-t197 pages=148 -->
-P230 VIE DE L'ÉLÈVE
+- **Titre** : P230 VIE DE L'ÉLÈVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4954,10 +4942,8 @@ L’augmentation importante, en termes de création d’emplois d’AESH, des mo
 <!-- p. 150 -->
 <!-- entete-page: 150 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
 <!-- tableau id=p150-t152 pages=150 -->
-P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
+- **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5035,10 +5021,8 @@ L'action 11 a été créée au 1er janvier 2021.
 <!-- p. 152 -->
 <!-- entete-page: 152 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
 <!-- tableau id=p152-t152 pages=152 -->
-P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
+- **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5114,10 +5098,8 @@ Les chiffres du tableau correspondent à l'intégralité des crédits (T2 et HT2
 <!-- p. 154 -->
 <!-- entete-page: 154 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P231 VIE ÉTUDIANTE
-
 <!-- tableau id=p154-t152 pages=154 -->
-P231 VIE ÉTUDIANTE
+- **Titre** : P231 VIE ÉTUDIANTE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5205,10 +5187,8 @@ Le CNOUS et les CROUS sont les principaux opérateurs de ce programme intervenan
 
 Prise en compte de tous les crédits du P231.
 
-## P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
-
 <!-- tableau id=p157-t248 pages=157 -->
-P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
+- **Titre** : P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5278,10 +5258,8 @@ Ministère de l’Éducation Nationale, Conseils régionaux, organisations profe
 
 Les actions concourant à la politique en faveur de la jeunesse sont celles finançant la rémunération des personnels (titre 2 des actions 1 et 2), et l’ensemble des actions hors titre 2 hormis le fonctionnement de l’inspection de l’enseignement agricole pour l’action 5
 
-## P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
-
 <!-- tableau id=p159-t446 pages=159 -->
-P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
+- **Titre** : P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5330,10 +5308,8 @@ Autres établissements d’enseignement supérieur, organismes de recherche, Con
 
 L'évaluation des crédits consacrés à la politique transversale en faveur de la jeunesse correspond au total T2 + HT2 des programmes 142 (action 1)
 
-## P192 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
-
 <!-- tableau id=p161-t360 pages=161 -->
-P192 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
+- **Titre** : P192 RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5378,10 +5354,8 @@ Sur le plan de la recherche, les écoles mènent leur activité au sein de parte
 
 Sur le plan de la formation et du développement de l’innovation et de l’entreprenariat, les écoles participent aux politiques de site dans les régions où elles sont implantées et mettent en place des « incubateurs » et des « pépinières » d’entreprises en liaison avec les collectivités locales, les universités, les organismes nationaux de recherche et d’autres grandes écoles.
 
-## P102 ACCÈS ET RETOUR À L'EMPLOI
-
 <!-- tableau id=p162-t601 pages=162 -->
-P102 ACCÈS ET RETOUR À L'EMPLOI
+- **Titre** : P102 ACCÈS ET RETOUR À L'EMPLOI
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5508,10 +5482,8 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 
 Pour les dispositifs qui ne sont intégralement dirigés vers le public spécifique des jeunes, une quote-part a été appliquée sur les montants financiers en fonction de la part que les jeunes représentent dans le dispositif.
 
-## P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
-
 <!-- tableau id=p168-t258 pages=168 -->
-P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
+- **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5612,10 +5584,8 @@ Aussi, des travaux ont été lancés par le Gouvernement et France compétences,
 
 Pour les dispositifs qui ne sont intégralement dirigés vers le public spécifique des jeunes, une quote-part a été appliquée sur les montants financiers en fonction de la part que les jeunes représentent dans le dispositif.
 
-## P364 COHÉSION
-
 <!-- tableau id=p171-t732 pages=171-172 -->
-P364 COHÉSION
+- **Titre** : P364 COHÉSION
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5633,10 +5603,8 @@ P364 COHÉSION
 <!-- p. 172 -->
 <!-- entete-page: 172 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
-
 <!-- tableau id=p172-t328 pages=172 -->
-P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
+- **Titre** : P155 CONCEPTION, GESTION ET ÉVALUATION DES POLITIQUES DE L'EMPLOI ET DU TRAVAIL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5678,10 +5646,8 @@ L’essentiel des effectifs du programme 155 en charge des politiques de l’emp
 
 Utilisation des données relatives aux ETPT dédiés aux politiques en faveur de la jeunesse en administration centrale et en services déconcentrés, issues de l'enquête activité 2019 réalisée auprès des services du ministère. Ces données ont été converties en crédits de Titre 2 au regard des coûts moyens par ETPT en administration centrale et en services déconcentrés issus du RAP 2019. Application du schéma d'emplois pour 2020 et 2021.
 
-## P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
 <!-- tableau id=p173-t387 pages=173 -->
-P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
+- **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5835,10 +5801,8 @@ Action 17 : les crédits concernent le financement de différentes politiques pu
 
 Action 19 : action créée en 2019 ; les crédits contribuent au financent de mesures relevant de la prévention spécialisée, des maraudes mixtes et de la prévention des sorties sèches de l'aide sociale à l'enfance, mais également la distribution de petits déjeuners dans les écoles et la mise en œuvre d'une tarification sociale des cantines.
 
-## P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
 <!-- tableau id=p177-t581 pages=177 -->
-P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+- **Titre** : P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6004,10 +5968,8 @@ Ce pilotage permet de renforcer les partenariats engagés avec tous les acteurs 
 
 La nomenclature est modifiée pour 2022. Le détail des données pour 2020 et 2021 n'est pas disponible au niveau des actions car les actions 24 et 25 n’existent pas en 2020 et 2021.
 
-## P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
-
 <!-- tableau id=p183-t324 pages=183 -->
-P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
+- **Titre** : P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6050,10 +6012,8 @@ Le programme 177 apporte une subvention spécifique à l’Union nationale pour 
 
 L’ensemble des actions du programme 177 bénéficie aux jeunes en difficulté, à proportion de leur importance parmi les populations en grande difficulté et sans domicile.
 
-## P157 HANDICAP ET DÉPENDANCE
-
 <!-- tableau id=p184-t674 pages=184 -->
-P157 HANDICAP ET DÉPENDANCE
+- **Titre** : P157 HANDICAP ET DÉPENDANCE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6098,10 +6058,8 @@ L’action 13 assure aussi l’accompagnement de l’ensemble des actions du pro
 
 Les partenariats sont multiples : opérateurs de l’État (CNSA, Agence nationale de l'évaluation et de la qualité des établissements et services sociaux et médico-sociaux, instituts nationaux des jeunes déficients sensoriels, etc.), agences régionales de santé (ARS), collectivités territoriales, maisons départementales des personnes handicapées (MDPH), associations.
 
-## P109 AIDE À L'ACCÈS AU LOGEMENT
-
 <!-- tableau id=p186-t446 pages=186 -->
-P109 AIDE À L'ACCÈS AU LOGEMENT
+- **Titre** : P109 AIDE À L'ACCÈS AU LOGEMENT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6169,10 +6127,8 @@ ACTION 1 : Les balances comptables transmises par la CNAF et la CCMSA ne dispose
 
 ACTION 2 : Les crédits inscrits au titre de l'action 2 recouvrent les subventions aux associations ciblant directement les jeunes, à savoir l'Union nationale pour l'habitat des jeunes (UNHAJ) et l'Union nationale des comités locaux pour le logement autonome des jeunes (UNCLLAJ). Les deux associations bénéficient du soutien du ministère chargé du logement depuis plusieurs années (en 2021, la subvention de 20 000 € a été reconduite pour l'UNHAJ ; pour l'UNCLLAJ, la subvention a été portée de 10 000 € en 2020 à 20 000 € en 2021.
 
-## P147 POLITIQUE DE LA VILLE
-
 <!-- tableau id=p188-t462 pages=188 -->
-P147 POLITIQUE DE LA VILLE
+- **Titre** : P147 POLITIQUE DE LA VILLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6401,10 +6357,8 @@ L’ANCT, et plus particulièrement la direction générale déléguée en charg
 
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances, les sous-préfets chargés de la politique de la ville ou les sous-préfets d’arrondissement, les services de l’État concernés et les délégués du préfet.
 
-## P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p194-t660 pages=194-195 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6427,10 +6381,8 @@ Les territoires d’outre-mer sont caractérisés par la jeunesse de leur popula
 
 La formation, l’insertion professionnelle et la santé de la jeunesse demeurent des enjeux majeurs. Le programme  123 s’inscrit dans une réalité économique des territoires d’outre-mer marquée par un taux de chômage des jeunes  en 2020 de 28 % en Guyane à 35 % en Guadeloupe et à la Réunion, contre 15 % en France hexagonale et par l'existence de disparités plus ou moins prononcées en fonction des territoires concernés.
 
-## TAUX DE CHÔMAGE DES JEUNES DE MOINS DE 29 ANS DANS LES DOM EN 2020
-
 <!-- tableau id=p195-t372 pages=195 -->
-TAUX DE CHÔMAGE DES JEUNES DE MOINS DE 29 ANS DANS LES DOM EN 2020
+- **Titre** : TAUX DE CHÔMAGE DES JEUNES DE MOINS DE 29 ANS DANS LES DOM EN 2020
 
 | Territoires | 2019 (%) | 2020 (%) | Evolution (en pts) |
 | --- | --- | --- | --- |
@@ -6440,9 +6392,9 @@ TAUX DE CHÔMAGE DES JEUNES DE MOINS DE 29 ANS DANS LES DOM EN 2020
 | Martinique | 36 | 29 | -7 |
 | Mayotte | 45 | ND | ND |
 | Hexagone | 15 | 15 | 0 |
-<!-- /tableau -->
 
-Source : Source : Insee, enquête Emploi en continu 2020, sauf pour Mayotte : enquête Emploi annuelle 2020
+- **Source** : Source : Insee, enquête Emploi en continu 2020, sauf pour Mayotte : enquête Emploi annuelle 2020
+<!-- /tableau -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -6484,7 +6436,7 @@ L’amélioration des conditions d’accès aux services des jeunes ultramarins 
 Le dispositif d’aide a évolué en 2021 suite à une réflexion initiée par le ministère des outre-mer. Les montants de l’aide à la continuité territoriale ont été révisés, la gradation de l’aide en fonction des ressources a été supprimée et l’éventail des formations éligibles au passeport mobilité-formation professionnelle a été élargi. Les aides à vocation funéraire (aide à la continuité territoriale « obsèques » et l’aide au transport de corps) ont été améliorées et le dispositif pour les cadres de Mayotte, un volet particulier du passeport mobilité études a intégré des améliorations issues du retour d’expérience des deux premières années de fonctionnement.
 
 <!-- tableau id=p196-t486 pages=196 -->
-Au total, les crédits effectivement consommés, dans le cadre de ces dispositifs, pour les périmètres DROM et COM, s'élèvent à 19,7M € en AE et 19,6M € en CP, répartis comme suit :
+- **Titre** : Au total, les crédits effectivement consommés, dans le cadre de ces dispositifs, pour les périmètres DROM et COM, s'élèvent à 19,7M € en AE et 19,6M € en CP, répartis comme suit :
 
 | Tableau des consommations 2020 relatives aux aides du Fonds de continuité territoriale (FCT) : | AE | CP |
 | --- | --- | --- |
@@ -6496,9 +6448,9 @@ Au total, les crédits effectivement consommés, dans le cadre de ces dispositif
 | ›› Saint-Pierre-et-Miquelon | 125 473 € | 113 374 € |
 | › Total périmètre COM (gestion services déconcentrés de l’État) | 3 347 795 € | 3 331 960 € |
 | TOTAL Outre-mer | 19 655 798 € | 19 639 963 € |
-<!-- /tableau -->
 
-Source : LADOM et services déconcentrés de l’État pour les COM
+- **Source** : LADOM et services déconcentrés de l’État pour les COM
+<!-- /tableau -->
 
 35,4 M€ en AE et 30 M€ en CP ont été ouverts en LFI 2021.
 
@@ -6552,10 +6504,8 @@ L’action 4 « Sanitaire, social, culture, jeunesse et sports » : les crédi
 
 L'action 8 « Fonds exceptionnel d'investissement » : la nature des investissements relevant du FEI ne pouvant être distingués en LFI, la consommation provisoire au 30 juin a été indiquée.
 
-## P138 EMPLOI OUTRE-MER
-
 <!-- tableau id=p198-t201 pages=198 -->
-P138 EMPLOI OUTRE-MER
+- **Titre** : P138 EMPLOI OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6651,10 +6601,8 @@ Enfin, l'action n° 2 finance des dispositifs locaux de soutien à l'emploi pour
 <!-- p. 201 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 201 DPT -->
 
-## P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- tableau id=p201-t152 pages=201 -->
-P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
+- **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7148,10 +7096,8 @@ Pour l’élaboration et la mise en œuvre des politiques de santé en faveur de
 <!-- p. 218 -->
 <!-- entete-page: 218 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
-
 <!-- tableau id=p218-t152 pages=218 -->
-P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
+- **Titre** : P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7192,10 +7138,8 @@ L’action du programme 206 s’articule ici avec d’autres politiques publique
 
 Trois principales actions sont menées dans le cadre de la qualité de l'alimentation et de l'offre alimentaire : d'une part, en faveur des plus démunis (cf. DPT Inclusion sociale) ; d'autre part, en faveur des enfants et des adolescents (cf. ce DPT) ; et enfin des actions menées dans le cadre de la lutte contre le gaspillage. Nous estimons que les moyens sont répartis équitablement : en 2020, pour l'action 8, un total d'exécution de  4 706 709 € en AE et de  3 840 147 € en CP. La LFI 2021 est de 4 510 500 € en AE et en CP et le PLF 2022 est estimé à 4 910 500 € en AE et en CP.
 
-## P219 SPORT
-
 <!-- tableau id=p219-t472 pages=219 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7275,10 +7219,8 @@ Les crédits de l'Agence nationale du Sport au plan territorial, attribués à d
 
 L’Agence nationale du Sport a organisé, en 2020, un appel à projets national « Aisance aquatique » (cf. supra) qui consiste à accompagner la formation d’enseignants à l’aisance aquatique. Ainsi, 700 K€ ont été attribués à des projets avec un objectif de former près de 2 000 formateurs et instructeurs, dont environ 600 enseignants et cadres de l’éducation nationale, au bénéfice de près de 9 000 enfants.
 
-## P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
 <!-- tableau id=p222-t413 pages=222 -->
-P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
+- **Titre** : P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7390,10 +7332,8 @@ Périmètre action 1 : la totalité des crédits de l'action  1
 
 Périmètre action 2 : la totalité des crédits dédiés à l'EAC uniquement (y compris le pass Culture et la gratuité enseignants) Périmètre action 4 : la totalité des crédits consacrés à la dotation de l'opérateur Universcience
 
-## P131 CRÉATION
-
 <!-- tableau id=p225-t658 pages=225 -->
-P131 CRÉATION
+- **Titre** : P131 CRÉATION
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7443,10 +7383,8 @@ Action n°02- Soutien à la création, à la production et à la diffusion des a
 
 Le montant des crédits du programme 131 destinés à la politique en faveur de la jeunesse résulte d’une estimation. Il est difficile d’identifier précisément les crédits finançant spécifiquement cette politique. L'approche ici retenue consiste à proportionner les crédits du programme 131 à la part des jeunes observée dans les publics des structures de création artistique financées sur ce programme. Selon l'enquête intitulée « Enquête sur les pratiques culturelles 1973-2018» (2020), 43% des jeunes de 15 à 30 ans déclarent fréquenter des lieux de spectacle vivant et d'art contemporain. Ce ratio a donc été appliqué aux montants des subventions de fonctionnement des opérateurs, des institutions et des lieux de création et de diffusion financées sur le programme.
 
-## P175 PATRIMOINES
-
 <!-- tableau id=p227-t296 pages=227 -->
-P175 PATRIMOINES
+- **Titre** : P175 PATRIMOINES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7518,10 +7456,8 @@ Le périmètre retenu est le Titre 6 - dépenses d'intervention. Pour obtenir l'
 <!-- p. 230 -->
 <!-- entete-page: 230 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P334 LIVRE ET INDUSTRIES CULTURELLES
-
 <!-- tableau id=p230-t152 pages=230 -->
-P334 LIVRE ET INDUSTRIES CULTURELLES
+- **Titre** : P334 LIVRE ET INDUSTRIES CULTURELLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7563,10 +7499,8 @@ Les services participant à la mise en œuvre du programme sont :
 
 Les crédits d’intervention destinés à favoriser la lecture des publics jeunes, inscrits jusqu’en 2017 à l’action 1 du programme 334 « Livre et lecture » ont été transférés au PLF 2018 sur le programme 224 en lien avec la structuration du plan ministériel en faveur de l’éducation artistique et culturelle (dit « plan EAC »). Ces crédits sont inscrits sur le programme 361 à partir du PLF 2021. Seuls les crédits destinés à financer la participation du ministère de la culture au salon du livre et de la presse jeunesse de Seine Saint Denis à Montreuil demeurent inscrits au P334. En 2020, aucun crédit n'a été consommé sur les crédits centraux du P334 pour cette action en raison de l'annulation du salon du livre jeunesse dans son format habituel, liée à la crise sanitaire. Afin de faire face à l'annulation  de la partie stands éditeurs et rencontres en présentiel de l'édition 2020, une subvention exceptionnelle de 30 000 € a été allouée par le Ministère de la Culture au Centre de promotion du livre de jeunesse en Seine Saint Denis (CPLJ-93) sur les crédits du programme 224, et permettre la mise en place d'une Télévision du salon du livre et de la presse jeunesse et d'une plateforme de visio-conférence. Les subventions allouées en 2020 par le Centre national du livre (CNL), opérateur du ministère de la culture, à la grande fête du livre de la jeunesse "Partir en livre" se sont élevées à 265 800 €.
 
-## P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p231-t352 pages=231 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7638,10 +7572,8 @@ Au sein de la DPJJ, la mission « mineurs non accompagnés » (MMNA) est chargé
 
 La totalité des crédits du programme 182 (titre 2 et hors titre 2) sont pris en compte dans le document de politique transversale Politique en faveur de la jeunesse.
 
-## P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
-
 <!-- tableau id=p233-t610 pages=233 -->
-P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
+- **Titre** : P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7747,10 +7679,8 @@ Par ailleurs, certaines campagnes de communication sont financées par le progra
 <!-- p. 237 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 237 DPT -->
 
-## P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p237-t152 pages=237 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7833,10 +7763,8 @@ La dotation globale versée aux territoires (près de 8,5 millions d'euros) est 
 <!-- p. 239 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique en faveur de la jeunesse 239 DPT -->
 
-## P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
-
 <!-- tableau id=p239-t164 pages=239 -->
-P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
+- **Titre** : P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7941,10 +7869,8 @@ Les montants dédiés à la politique jeunesse en LFI 2021 sont supérieurs aux 
 
 - les projets présentés en commission interministérielle de coopération pédagogique par les établissements scolaires ont été inférieurs à la prévision initiale compte-tenu du contexte sanitaire ayant engendré des contraintes pour les établissements qui n'ont pu développer de nombreux projets pédagogiques incluant des voyages pédagogiques.
 
-## P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p241-t575 pages=241-242 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8046,10 +7972,8 @@ La compensation financière des pertes de recettes liées à la gratuité d'acc�
 
 Cette action porte les crédits de  personnels (titre 2) : les données sont issues du RAP 2020 et du PAP 2021.
 
-## P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p244-t381 pages=244 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8125,10 +8049,8 @@ Pour identifier les ETP en cohérence avec la politique transversale de la jeune
 
 - Soit une reconstitution d'ETP à partir de l'activité produite par des unités polyvalentes. Ces ETP « reconstitués » sont ensuite valorisés à partir d'un forfait GN global ou sur la base d'un grade défini.
 
-## P176 POLICE NATIONALE
-
 <!-- tableau id=p246-t706 pages=246 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8193,10 +8115,8 @@ Les effectifs valorisés correspondent principalement :
 
 - aux engagés du service civique
 
-## P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
-
 <!-- tableau id=p248-t550 pages=248 -->
-P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
+- **Titre** : P151 FRANÇAIS À L'ÉTRANGER ET AFFAIRES CONSULAIRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8229,10 +8149,8 @@ Les crédits de l’aide à la scolarité sont imputés sur l’action 2 du prog
 
 - Les postes consulaires : ils reçoivent et instruisent les dossiers de demande de bourses scolaires, avant de les transmettre à l’AEFE via l’application informatique SCOLA.
 
-## P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
-
 <!-- tableau id=p249-t503 pages=249 -->
-P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
+- **Titre** : P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8297,10 +8215,8 @@ Pour 2021, la prévision d'exécution à date des crédits du programme 209 cons
 
 - la subvention versée à France Volontaires dans le cadre de l'appui aux collectifs et aux programmes de volontariat, et notamment aux volontariats jeunesse (100%, soit 6,29 millions d'euros).
 
-## P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
-
 <!-- tableau id=p251-t402 pages=251 -->
-P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
+- **Titre** : P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8385,10 +8301,8 @@ Les crédits du programme 185 correspondent aux actions de promotion de la langu
 <!-- p. 254 -->
 <!-- entete-page: 254 Politique en faveur de la jeunesse DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
 <!-- tableau id=p254-t152 pages=254 -->
-P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
+- **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8438,10 +8352,8 @@ Sur la base du produit moyen au voyageur/km de cet abonnement, 19 % des crédit
 
 Ce taux de 19% sert de base de calcul aux moyens consacrés à la jeunesse pour les années 2021 et 2022.
 
-## P751 STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
-
 <!-- tableau id=p255-t272 pages=255 -->
-P751 STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
+- **Titre** : P751 STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8475,7 +8387,9 @@ Le montant des crédits ainsi consacrés à la protection et à la sécurité de
 
 ## PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p256-t235 pages=256 unite="(en millions d'euros)" -->
+<!-- tableau id=p256-t235 pages=256 -->
+- **Unité** : (en millions d'euros)
+
 | Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire Bénéficiaires 2020 : 2862819 Menages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1992 - Dernière modification : 2002 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 199 quater F | 204 | 210 | 210 |

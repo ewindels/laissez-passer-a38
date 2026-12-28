@@ -190,10 +190,8 @@ La loi de finances initiale (LFI) pour 2021 fixait les autorisations d’engagem
 
 Les crédits de paiement suivent une évolution similaire, à 604,3 M€ en 2021, en progression de 3 %, par rapport à la LFI 2020 (586,8 M€).
 
-##### Tableau n° 1 : Évolution entre la LFI 2020 et la LFI 2021 (CP, M€)
-
 <!-- tableau id=p010-t350 pages=10 -->
-Tableau n° 1 :  Évolution entre la LFI 2020 et la LFI 2021 (CP, M€)
+- **Titre** : Tableau n° 1 :  Évolution entre la LFI 2020 et la LFI 2021 (CP, M€)
 
 |  | LFI 2020 | Mesures de périmètre et de transfert | Tendanciel | Economies | Mesures nouvelles | LFI 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -201,9 +199,9 @@ Tableau n° 1 :  Évolution entre la LFI 2020 et la LFI 2021 (CP, M€)
 | dt prog. 180 | 280,40 | -0,04 | 0,00 | -0,50 | 7,50 | 287,36 |
 | dt prog. 334 | 306,35 | 0,00 | 0,77 | -4,48 | 14,29 | 316,93 |
 | Total mission hors CAS | 586,75 | -0,04 | 0,77 | -4,98 | 21,79 | 604,29 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 La mission est constituée de deux programmes :
 
@@ -239,10 +237,8 @@ Dans le cadre de la réforme des aides à la diffusion entrée en vigueur en jan
 
 Ce changement correspond à une demande de lisibilité régulièrement formulée par la Cour1, et permettra la conformité au principe de la LOLF selon lequel les crédits doivent être ventilés par politique publique.
 
-##### Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
-
 <!-- tableau id=p012-t227 pages=12 -->
-Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
+- **Titre** : Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
 
 | Réalisé (CP en M€) | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -276,10 +272,8 @@ De même, les actions en faveur du livre et de la lecture relevant de l’éduca
 
 Conformément à la recommandation précédemment formulée par la Cour, un tableau récapitulatif des crédits de l’État mobilisés pour la politique du livre et de la lecture figurera dans le rapport annuel de performances 2021.
 
-##### Tableau n° 3 : Récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)
-
 <!-- tableau id=p013-t242 pages=13 -->
-Tableau n° 3 : Récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)
+- **Titre** : Tableau n° 3 : Récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)
 
 | Réalisé 2021 (M€) | 2020 | 2021 |
 | --- | --- | --- |
@@ -289,9 +283,9 @@ Tableau n° 3 : Récapitulatif des crédits consacrés au livre et à la lecture
 | dont interventions en DRAC | 13,78 | 15,43 |
 | P119 – DGD Concours particulier pour les bibliothèques | 88,42 | 103,42 (dont 15 crédits relance) |
 | TOTAL | 432,61 | 411,11 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 #### C - Les hypothèses de budgétisation
 
@@ -435,10 +429,8 @@ Pour le programme 334 – Livre et industries culturelles, le montant des crédi
 <!-- p. 21 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 21 -->
 
-##### Tableau n° 5 : Crédits disponibles et exécution 2021 (M€)
-
 <!-- tableau id=p021-t179 pages=21 -->
-Tableau n° 5 :  Crédits disponibles et exécution 2021 (M€)
+- **Titre** : Tableau n° 5 :  Crédits disponibles et exécution 2021 (M€)
 
 | AE | P180 | P334 | Total mission |
 | --- | --- | --- | --- |
@@ -457,9 +449,9 @@ Tableau n° 5 :  Crédits disponibles et exécution 2021 (M€)
 | Exécution 2021 | 276,10 | 469,43 | 745,53 |
 | Reliquat 2021 | 28,90 | 8,61 | 37,51 |
 | Taux d'exécution crédits disponibles | 91% | 98% | 95% |
-<!-- /tableau -->
 
-Source : Réponse au questionnaire
+- **Source** : Réponse au questionnaire
+<!-- /tableau -->
 
 À l’échelle de la mission, le taux de consommation 2021 des crédits de la mission atteint 97 % pour les AE et 95 % pour les CP, en diminution par rapport aux exercices précédents, y compris 2020 (96 % malgré les volumes de crédits alors disponibles) :  99 % en 2019, 98,4 % en 2018 et 98 % en 2017.
 
@@ -485,10 +477,8 @@ Le ministère n’a fait état d’aucune dépense au titre de l’exercice 2022
 
 Les dépenses d’intervention constituent le principal titre de dépense de la mission, suivies par les dépenses de fonctionnement. Les dépenses d’investissement et d’opérations financières restent marginales.
 
-##### Tableau n° 6 : Répartition des crédits de la mission par titre
-
 <!-- tableau id=p023-t306 pages=23 -->
-Tableau n° 6 :  Répartition des crédits de la mission par titre
+- **Titre** : Tableau n° 6 :  Répartition des crédits de la mission par titre
 
 | % du total des CP | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -496,9 +486,9 @@ Tableau n° 6 :  Répartition des crédits de la mission par titre
 | › T5 - Investissement | 3% | 1,26% | 2,2% |
 | › T6 - Intervention | 50% | 65% | 57,5% |
 | › T7- Opérations financières | 4% | 2,25% | 3,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données budgétaires.
+- **Source** : Cour des comptes à partir des données budgétaires.
+<!-- /tableau -->
 
 ##### Graphique n° 7 : les dépenses 2017-2021 de la mission par titre (CP, en M€)
 
@@ -542,10 +532,8 @@ L’exécution 2021 est en retrait à 429 M€, bien que les dépenses demeurent
 
 L’exécution 2021 est supérieure de 132 M€ au montant inscrit en LFI. Cette sur-consommation, concentrée sur le programme 334 (+143 M€ par rapport à la LFI 2021), reflète principalement la prolongation ou la mise en place de nouveaux dispositifs en réponse à la crise dans les secteurs de la musique et du cinéma.
 
-##### Tableau n° 7 : Dépenses d’intervention (CP – M€)
-
 <!-- tableau id=p025-t341 pages=25 -->
-Tableau n° 7 : Dépenses d’intervention (CP – M€)
+- **Titre** : Tableau n° 7 : Dépenses d’intervention (CP – M€)
 
 | En CP, en M€ | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- |
@@ -558,9 +546,9 @@ Tableau n° 7 : Dépenses d’intervention (CP – M€)
 | TOTAL MISSION | 290,93 | 732,43 | 296,85 | 428,60 |
 | dont P 180 | 258,36 | 369,07 | 265,58 | 254,05 |
 | dont P 334 | 32,57 | 363,35 | 31,27 | 174,55 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 #### 1. Les dépenses d’intervention du P 180 – Presse et médias
 
@@ -659,10 +647,8 @@ Le projet est principalement financé par le ministère de la culture (174,15 M�
 
 L’échéancier actualisé de l’opération Richelieu, concernant les crédits du programme 334 est le suivant :
 
-##### Tableau n° 8 : Échéancier de l’opération Richelieu pour le P 334
-
 <!-- tableau id=p030-t333 pages=30 -->
-Tableau n° 8 : Échéancier de l’opération Richelieu pour le P 334
+- **Titre** : Tableau n° 8 : Échéancier de l’opération Richelieu pour le P 334
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -670,9 +656,9 @@ Tableau n° 8 : Échéancier de l’opération Richelieu pour le P 334
 | 2021 (y compris fonds de concours BnF) | 10,88 | 16,53 |
 | Après 2021 (y compris fonds de concours BnF) |  | 6,28 |
 | Total | 174,15 | 174,15 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Des reports de crédits budgétaires sur 2022 ont été demandés pour cette opération, à hauteur de 2,5 M€ en CP et 1,3 M€ en AE.
 
@@ -693,10 +679,8 @@ Le montant de ces travaux, estimé à 19,3 M€ fin 202018, est financé sur les
 
 À ce jour, un total de 14,97 M€ d’AE ont été ouvertes sur le programme 334 : 10 M€ d’AE au titre de la LFI 2015, complétés par 1,13 M€ d’AE en 2018 et 3,84 M€ en 2020. Sur la période 2016-2021, 12,9 M€ de crédits de paiement ont été versés. Fin 2021, 2,1 M€ restaient à verser à la Bpi.
 
-##### Tableau n° 9 : Échéancier de l’opération Bpi pour le P 334
-
 <!-- tableau id=p031-t268 pages=31 -->
-Tableau n° 9 : Échéancier de l’opération Bpi pour le P 334
+- **Titre** : Tableau n° 9 : Échéancier de l’opération Bpi pour le P 334
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -704,9 +688,9 @@ Tableau n° 9 : Échéancier de l’opération Bpi pour le P 334
 | 2021 |  | 3,05 |
 | Après 2021 |  | 2,06 |
 | Total | 14,97 | 14,97 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 En vue du surcoût induit par le report des travaux, la Bpi a obtenu en LFI 2022 + 3,2 M€ en AE (et + 2,3 M€ en CP). Elle a également obtenu des crédits en vue de son relogement temporaire pendant les travaux du CNAC-GP (32,33 M€ en AE et 2,99 M€ en CP)
 
@@ -723,10 +707,8 @@ Tous ces opérateurs sont rattachés au programme 334 – Livre et industries cu
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-##### Tableau n° 10 : Financement des opérateurs
-
 <!-- tableau id=p032-t176 pages=32 -->
-Tableau n° 10 :  Financement des opérateurs
+- **Titre** : Tableau n° 10 :  Financement des opérateurs
 
 | CP (M€) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,9 +721,9 @@ Tableau n° 10 :  Financement des opérateurs
 | Total BG | 207,4 | 206,8 | 214,7 | 213,4 | 237,0 | 432,2 | 272,4 | 294 |
 | Taxes affectées CNC | 671 | 689 | 684 | 681 | 690,3 | 684,6 | 584,4 | 711,2 |
 | Taxes affectés CNM | - | - | - | - | - | 10 | 5 | 15 |
-<!-- /tableau -->
 
-Source : rapports annuels de performance, DGMIC et CNC.
+- **Source** : rapports annuels de performance, DGMIC et CNC.
+<!-- /tableau -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -848,10 +830,8 @@ La prolongation de la crise sanitaire en 2021 se traduit par un chevauchement de
 
 L’accompagnement à la reprise des secteurs relevant de la mission est financé tant par le plan de relance pour la période 2021-2022/23 que par le programme d’investissements d’avenir (PIA4) et le grand plan d’investissement France 2030, à plus long terme. Le tableau ci-après propose une vue d’ensemble de l’état du déploiement des 1 500 M€ que représentent au total ces mesures pour le champ de la MLIC.
 
-##### Tableau n° 11 : Crédits du plan de relance, du PIA 4 et de France 2030 (M€)
-
 <!-- tableau id=p035-t506 pages=35-36 -->
-Tableau n° 11 :  Crédits du plan de relance, du PIA 4 et de France 2030 (M€)
+- **Titre** : Tableau n° 11 :  Crédits du plan de relance, du PIA 4 et de France 2030 (M€)
 
 | Mesures | AE 2021-2022 et+ | CP 2021 | Consommation CP 2021 | Taux de consommation | Gestion autres ministères |
 | --- | --- | --- | --- | --- | --- |
@@ -1058,7 +1038,7 @@ Source : Cour des comptes à partir de données DGMIC et documents budgétaires
 P 180 Presse et médias P 334 Livre et industries
 
 <!-- tableau id=p042-t653 pages=42 -->
-culturelles
+- **Titre** : culturelles
 
 |  |  |  |
 | --- | --- | --- |
@@ -1091,10 +1071,8 @@ Elles poursuivent des objectifs de pluralisme et d’indépendance de la presse,
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-##### Tableau n° 12 : Dépenses fiscales du programme 180 (en M€)
-
 <!-- tableau id=p044-t176 pages=44 -->
-Tableau n° 12 : Dépenses fiscales du programme 180 (en M€)
+- **Titre** : Tableau n° 12 : Dépenses fiscales du programme 180 (en M€)
 
 | Intitulé (n° de dépense fiscale) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 prév |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1108,9 +1086,9 @@ Tableau n° 12 : Dépenses fiscales du programme 180 (en M€)
 | Réduction d'impôt souscription en capital des sociétés de presse (320131) |  |  |  |  |  | ε | ε |
 | CI premier abonnement (110267) |  |  |  |  |  | 0 | 60 |
 | Total | 165 | 232 | 195 | 165 | 491 | 511 | 600 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après VEM 2
+- **Source** : Cour des comptes d’après VEM 2
+<!-- /tableau -->
 
 L’augmentation constatée depuis 2020 résulte du classement parmi les dépenses fiscales du taux de TVA à 10 % applicable aux abonnements souscrits pour recevoir des services de télévision25. Cette mesure, estimée à 350 M€ en 2021 (68 % des dépenses fiscales du programme) pour 82 entreprises bénéficiaires, permet de disposer d’une information plus complète sur les aides apportées au secteur audiovisuel, ce taux réduit ayant pour objet de permettre aux opérateurs télévisuels qui participent au financement du cinéma français de dégager des marges de manœuvre financières.
 
@@ -1171,10 +1149,8 @@ En 2021, six dépenses fiscales étaient rattachées au programme 334 pour un mo
 
 Lors de la préparation du PLF 2020, des écarts importants avaient été constatés entre les estimations du CNC et celles de la direction générale des finances publiques (DGFiP), les formulaires ne permettant alors pas à l’administration fiscale de ventiler de façon fiable les crédits d’impôt audiovisuel et cinéma. Les chiffrages prévisionnels figurant dans Voies et moyens 2022 ont été effectués par le CNC sur la base des projets agréés. Un écart subsiste toutefois pour les SOFICA, le CNC ayant fourni des données actualisées par rapport à celles figurant dans les documents de préparation budgétaire.
 
-##### Tableau n° 13 : Dépenses fiscales du programme 334 (M€)
-
 <!-- tableau id=p047-t279 pages=47 -->
-Tableau n° 13 : Dépenses fiscales du programme 334 (M€)
+- **Titre** : Tableau n° 13 : Dépenses fiscales du programme 334 (M€)
 
 | Intitulé (n° DF) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1185,9 +1161,9 @@ Tableau n° 13 : Dépenses fiscales du programme 334 (M€)
 | CIPP (320128) | 11 | 11 | 11 | 11 | 17 | 17 | 17 |
 | CIAC redevance organismes gestion collective (320144) |  |  |  |  | NC | NC | NC |
 | Total | 163 | 356 | 352 | 357 | 380 | 348 | 516 |
-<!-- /tableau -->
 
-Note de lecture : les chiffres pour les années 2019 et 2021 ont été modifiés par rapport aux chiffres de la NEB 2020 qui constituaient des prévisions transmises début 2021. Source : 2018-2022 chiffrage CNC données relatives aux agréments; années antérieures VEM 2.
+- **Lecture** : les chiffres pour les années 2019 et 2021 ont été modifiés par rapport aux chiffres de la NEB 2020 qui constituaient des prévisions transmises début 2021. Source : 2018-2022 chiffrage CNC données relatives aux agréments; années antérieures VEM 2.
+<!-- /tableau -->
 
 Les évolutions des crédits d’impôts soutenant la production d’œuvres cinématographiques et audiovisuelles en 2020-21 reflètent en partie la suspension de l’activité pendant le premier confinement de 2020 (494 projets33 suspendus entre mars et mai 2020) puis l’effet de la création du fonds d’indemnisation pour la reprise des tournages, ainsi que l’évolution des comportements :
 
@@ -1252,10 +1228,8 @@ La LFI 2020 a harmonisé les taux de la TST-E et de la TSV à 5,15 % (antérieur
 
 La structure de financement du CNC a néanmoins été bouleversée par la crise sanitaire. Ainsi, en 2020, les recettes des taxes affectées au CNC étaient en retrait de plus de 100 M€ par rapport aux perceptions 2019. D’après les dernières prévisions (décembre 2021), l’estimation 2021 inscrite au budget initial du CNC (610,5 M€) serait dépassée, à 617,4 M€, sans pour autant retrouver le niveau d’avant crise (690,3 M€).
 
-##### Tableau n° 14 : Recettes fiscales du CNC (M€)
-
 <!-- tableau id=p050-t425 pages=50 -->
-Tableau n° 14 :  Recettes fiscales du CNC (M€)
+- **Titre** : Tableau n° 14 :  Recettes fiscales du CNC (M€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | PLF 2021 | Réalisé 2021* | Prév. 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1267,10 +1241,9 @@ Tableau n° 14 :  Recettes fiscales du CNC (M€)
 | Taxe sur les ventes (taxe vidéo et VOD) | 18 | 16 | 26 | 34,2 | 87,3 | 76,8 | 100,0 | 96,2 |
 | Total | 689 | 684 | 681 | 690,3 | 584,4 | 677,1 | 617,4 | 711,2 |
 
-* Les données 2021 résultent des prévisions du BR5 / 2021 adopté par le conseil d’administration du CNC le 9 décembre 2021, et non celles de l’exécution définitive des taxes 2021 qui sera formalisée dans le compte financier de l’établissement.
+- **Note** : * Les données 2021 résultent des prévisions du BR5 / 2021 adopté par le conseil d’administration du CNC le 9 décembre 2021, et non celles de l’exécution définitive des taxes 2021 qui sera formalisée dans le compte financier de l’établissement.
+- **Source** : CNC pour les années 2019 à 2022, VEM 1 pour les exercices antérieurs.
 <!-- /tableau -->
-
-Source : CNC pour les années 2019 à 2022, VEM 1 pour les exercices antérieurs.
 
 Les perceptions de ces ressources sont contrastées en 2021.
 
@@ -1479,15 +1452,13 @@ En 2021, la Cour a publié deux audits flash :
 <!-- p. 59 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 59 -->
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p059-t122 pages=59 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | (ajustée) : Rapatrier les crédits dédiés au soutien du transport postal de la presse dans la mission Médias, livre et industries culturelles. | Dans le cadre de la mise en œuvre de la réforme du transport postal de la presse, annoncée par la ministre de la Culture et le ministre de l’Economie, des Finances et de la Relance le 20 septembre 2021, le projet de loi de finances 2022 prévoit finalement un rapatriement d’une partie des crédits du P134 vers le P180 afin de financer la nouvelle aide à l’exemplaire à double barème. | Ce rapatriement répond à la demande de la Cour formulée à plusieurs reprises dans les NEB | Mise en œuvre en cours |
 | 2 | (ajustée) : (DGFiP et ministère de la Culture) Conditionner toute reconduction de dépense fiscale de faible montant en faveur de la presse à une évaluation de son efficacité | Pas de réponse. |  | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

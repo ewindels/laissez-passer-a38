@@ -198,7 +198,7 @@ Le tableau ci-dessous offre une vue synthétique des moyens alloués à la missi
 Tableau 1 : plafonds de crédits et d’emplois de la MIES
 
 <!-- tableau id=p009-t220 pages=9 -->
-pour 2012 adoptés en LFI
+- **Titre** : pour 2012 adoptés en LFI
 
 | en Md€ | Montant des crédits (CP) | % du total | Dont titre 2 | % du total | T2 / Total des crédits | Effectifs (en ETPT) | % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -210,9 +210,9 @@ pour 2012 adoptés en LFI
 | s/total ministère de l'éducation nationale | 60,91 | 97,9% | 57,06 | 98,6% | 93,7% | 953 353 | 98,5% |
 | 143 - Enseignement technique agricole | 1,30 | 2,1% | 0,83 | 1,4% | 63,8% | 14 706 | 1,5% |
 | Total mission | 62,21 |  | 57,90 |  |  | 968 059 |  |
-<!-- /tableau -->
 
-Source : PAP et LFI 2012
+- **Source** : PAP et LFI 2012
+<!-- /tableau -->
 
 La MIES présente deux caractéristiques majeures. D’une part, il apparaît que la mission est essentiellement constituée de crédits de rémunérations de personnels : le titre 2 représente 93,7 % des crédits de la mission (99,8 % et 99,5 % pour les programmes 140 et 141), et les 968 059 ETPT de la mission représentent exactement 50 % du total du plafond d’emplois autorisés par la LFI pour l’ensemble des missions et budgets annexes du budget de l’Etat4. Le principal enjeu de gestion de cette mission est donc clairement constitué par le pilotage de la masse salariale et la gestion des ressources humaines du ministère.
 
@@ -252,7 +252,7 @@ En outre, le déséquilibre entre les programmes relevant du ministère de l’�
 <!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t221 pages=12 -->
-Le schéma ci-dessous donne une vue synoptique des responsables de programme et des montants en jeu :
+- **Titre** : Le schéma ci-dessous donne une vue synoptique des responsables de programme et des montants en jeu :
 
 |  |
 | --- |
@@ -321,10 +321,9 @@ Recommandation n°2 : désigner un chef de file unique pour la mission intermini
 
 ### A - L’exécution des crédits de la mission en 2012
 
-##### Tableau n°2 : exécution budgétaire en AE/CP
-
-<!-- tableau id=p014-t292 pages=14 unite="(En M€)" -->
-Tableau n°2 : exécution budgétaire en AE/CP
+<!-- tableau id=p014-t292 pages=14 -->
+- **Titre** : Tableau n°2 : exécution budgétaire en AE/CP
+- **Unité** : (En M€)
 
 | Programmes | + | Autorisations d'engagement (AE) › LFI | Autorisations d'engagement (AE) › Crédits ouverts (a) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -366,10 +365,9 @@ Les dépenses nettes ont, quant à elles, été inférieures aux crédits ouvert
 
 Les dépenses des cinq programmes ont augmenté de 0,26 % en AE et de 1,05 % en CP.
 
-##### Tableau n° 3 : évolution des dépenses en AE/CP
-
-<!-- tableau id=p015-t333 pages=15 unite="(En M€)" -->
-Tableau n° 3 : évolution des dépenses en AE/CP
+<!-- tableau id=p015-t333 pages=15 -->
+- **Titre** : Tableau n° 3 : évolution des dépenses en AE/CP
+- **Unité** : (En M€)
 
 | Programmes | + | Autorisations d'engagement (AE) › Exécution 2011 | Autorisations d'engagement (AE) › Exécution 2012 | Autorisations d'engagement (AE) › Evolution |
 | --- | --- | --- | --- | --- |
@@ -389,9 +387,9 @@ Tableau n° 3 : évolution des dépenses en AE/CP
 | › n°214 | Soutien | 2 094 | 2 096 | 0,13% |
 | › n°143 | Enseignement agricole | 1 286 | 1 304 | 1,44% |
 | Total |  | 61 695 | 62 345 | 1,05% |
-<!-- /tableau -->
 
-Source : RAP 2011, Infocentre Chorus
+- **Source** : RAP 2011, Infocentre Chorus
+<!-- /tableau -->
 
 La hausse des dépenses en CP sur le programme 230-Vie de l’élève s’explique par la progression des dépenses d’intervention.
 
@@ -495,10 +493,9 @@ versées aux établissements publics nationaux consacrée à la rémunération d
 <!-- p. 21 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
-##### Tableau n°4 : mise en réserve des crédits pour 2012
-
-<!-- tableau id=p021-t193 pages=21 unite="(en M€)" -->
-Tableau n°4 : mise en réserve des crédits pour 2012
+<!-- tableau id=p021-t193 pages=21 -->
+- **Titre** : Tableau n°4 : mise en réserve des crédits pour 2012
+- **Unité** : (en M€)
 
 |  | AE › Programme | Crédits | Titre 2 › Mise en réserve | Annulations | Crédits | Autres titres › Mise en réserve | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -516,9 +513,9 @@ Tableau n°4 : mise en réserve des crédits pour 2012
 |  | Enseignement privé | 6 326,95 | -31,63 | -31,63 | 753,85 | 11,99 | -11,52 |
 | › n°214 | Soutien | 1 367,07 | -6,84 | -6,84 | 726,74 | 39,42 | -35,72 |
 |  | Total | 57 064,92 | -285,32 | -285,32 | 3 843,66 | 118,27 | -109,99 |
-<!-- /tableau -->
 
-Source : LFI 2012 et tableau MEN
+- **Source** : LFI 2012 et tableau MEN
+<!-- /tableau -->
 
 La totalité de la réserve portant sur les crédits du titre 2 a été restituée en décembre, dont 82 % (soit 234,36 M€) pour assurer le paiement des rémunérations, le solde ayant été mobilisé dans le cadre du transfert des disponibilités des crédits de titre 2 vers le programme 195 – Régimes de retraites des mines, de la SEITA et divers.
 
@@ -543,10 +540,8 @@ Le montant total des reports de crédits de 2011 sur 2012 s’élève à 84,80 M
 
 b) Mouvements en loi de finances rectificative
 
-##### Tableau n° 5 : mouvements de crédits en LFR
-
 <!-- tableau id=p022-t477 pages=22 -->
-Tableau n° 5 : mouvements de crédits en LFR
+- **Titre** : Tableau n° 5 : mouvements de crédits en LFR
 
 | (en M€) | Titre 2 | Hors T2 |
 | --- | --- | --- |
@@ -555,7 +550,7 @@ Tableau n° 5 : mouvements de crédits en LFR
 | LFR du 29 décembre 2012 | -45,80 | -0,14 |
 | Total | 1,66 | 23,01 |
 
-Source : Infocentre Chorus
+- **Source** : Infocentre Chorus
 <!-- /tableau -->
 
 Les lois de finances rectificatives des 14 mars, 16 août et 29 décembre 2012 ont ouvert un montant total de 24,67 M€ en AE comme en CP.
@@ -580,10 +575,9 @@ Les mouvements de fongibilité asymétrique se sont élevés à 15,58 M€ pour 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-##### Tableau n°6 : mouvements de fongibilité asymétrique réalisés en 2012
-
-<!-- tableau id=p024-t212 pages=24 unite="(En euros)" -->
-Tableau n°6 : mouvements de fongibilité asymétrique réalisés en 2012
+<!-- tableau id=p024-t212 pages=24 -->
+- **Titre** : Tableau n°6 : mouvements de fongibilité asymétrique réalisés en 2012
+- **Unité** : (En euros)
 
 | Programme | + | Montant | Motif |
 | --- | --- | --- | --- |
@@ -597,9 +591,9 @@ Tableau n°6 : mouvements de fongibilité asymétrique réalisés en 2012
 |  | privé | 109 675 | 20 août 2008 instituant un droit d'accueil pour les élèves des écoles maternelles et élémentaires pendant le temps scolaire. |
 | n°214 | Soutien | 5 000 000 | Mouvement de fongibilité afin de limiter les reports de charges du programme. |
 | Total |  | 15 583 955 |  |
-<!-- /tableau -->
 
-Source : Ministère de l’éducation
+- **Source** : Ministère de l’éducation
+<!-- /tableau -->
 
 Seule la mesure de fongibilité passée sur le programme 214 – Soutien de la politique de l’éducation nationale - constitue une mesure dite « de bonne gestion » 13: elle transfère en fin de gestion des crédits libres d’emploi du titre 2 vers le hors titre 2 afin de limiter les reports de charge sur l’année suivante.
 
@@ -666,10 +660,8 @@ Tableau n°7 : crédits ouverts en AE et CP et consommation de crédits par prog
 
 La définition du plafond d’emplois de la MIES en loi de finances initiale pour 2012 est caractérisée par une diminution de 14 998 ETPT en valeur courante. Hors modification de périmètre (pour l’essentiel, +414 ETPT sur le programme 140 pour tenir compte de la départementalisation de Mayotte), la réduction aurait été de - 15 415 ETPT. Le nouveau plafond d’emplois adopté pour 2012 était de 968 059 ETPT.
 
-##### Tableau n°8 : plafond d’emplois 2012 par programme
-
 <!-- tableau id=p027-t403 pages=27 -->
-Tableau n°8 : plafond d’emplois 2012 par programme
+- **Titre** : Tableau n°8 : plafond d’emplois 2012 par programme
 
 |  | 140 1er degré public | 141 2nd degré public | 230 Vie de l'élève | 139 Enseignement privé | 214 soutien | 143 enseignement agricole | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,9 +674,9 @@ Tableau n°8 : plafond d’emplois 2012 par programme
 | Total à périmètre constant | 318 212 | 446 053 | 34 039 | 130 772 | 23 863 | 14 706 | 967 645 |
 | Ecart entre plafond 2011 et plafond PAP 2012(à périmètre constant) | -8 059 | -5 653 | 179 | -1 433 | -279 | -170 | -15 415 |
 | Evolution du plafond (à périmètre ocnstant) | -2,5% | -1,3% | 0,5% | -1,1% | -1,2% | -1,1% | -1,6% |
-<!-- /tableau -->
 
-Source : PAP 2012
+- **Source** : PAP 2012
+<!-- /tableau -->
 
 En 2012, aucune mesure de correction technique n’est intervenue. L’évolution du plafond d’emplois résulte donc de la prise en compte des transferts, du schéma d’emplois, des extensions en année pleine d’ajustements réalisés par le schéma d’emplois 2011 et des éventuelles évolutions de périmètre.
 
@@ -693,10 +685,8 @@ Ces ajustements conduisent à une réduction du plafond de -1,6 % par rapport au
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-##### Tableau n°9 : schéma d’emplois pour la MIES en LFI 2012
-
 <!-- tableau id=p028-t246 pages=28 -->
-Tableau n°9 : schéma d’emplois pour la MIES en LFI 2012
+- **Titre** : Tableau n°9 : schéma d’emplois pour la MIES en LFI 2012
 
 | LFI | Entrées prévues | Sorties prévues | Dont départs en retraite | Schéma d'emplois prévu | Evolution du schéma d'emplois |
 | --- | --- | --- | --- | --- | --- |
@@ -707,9 +697,9 @@ Tableau n°9 : schéma d’emplois pour la MIES en LFI 2012
 | 214 - soutien | 565 | 800 | 710 | -235 | -29% |
 | 143 - ens.tech.agricole | 534 | 814 | 410 | -280 | -34% |
 | Total | 20 608 | 34 888 | 28 220 | -14 280 | -41% |
-<!-- /tableau -->
 
-Source : PAP 2012
+- **Source** : PAP 2012
+<!-- /tableau -->
 
 L’examen plus approfondi du schéma d’emplois pour 2012 montre en effet que le non remplacement d’un fonctionnaire sur deux a porté sur les seuls départs en retraite pour le programme 141, alors qu’il concerne l’ensemble des départs pour le programme 140. Quant au programme 139, la politique de non remplacement des départs en retraite a été allégée (taux de non remplacement de -36 %). De ce fait, entre les trois principaux programmes du ministère, les taux de non remplacement vont de -36 % pour le programme 139 à -51 % pour le programme 140, sans que ces différences soient justifiées dans le PAP.
 
@@ -743,10 +733,8 @@ D’après l’avis présenté au nom de la commission des affaires culturelles 
 
 - couvrir des actions diverses (24,5 emplois).
 
-##### Tableau n°10 : schéma d’emplois révisé pour la MIES, LFI 2012
-
 <!-- tableau id=p030-t209 pages=30 -->
-Tableau n°10 : schéma d’emplois révisé pour la MIES, LFI 2012
+- **Titre** : Tableau n°10 : schéma d’emplois révisé pour la MIES, LFI 2012
 
 | LFI | Schéma d'emplois prévu LFI | Evolution du schéma d'emplois* | Mesure LFR 2 | Schéma d'emplois prévu LFR 2 | Evolution du schéma d'emplois* |
 | --- | --- | --- | --- | --- | --- |
@@ -758,10 +746,10 @@ Tableau n°10 : schéma d’emplois révisé pour la MIES, LFI 2012
 | 143 - ens.tech.agricole | -280 | -34% | 50 | -230 | -28% |
 | Total | -14 280 | -41% | 4 379 | -9 901 | -28% |
 
+- **Source** : PAP 2013 et note du CBCM synthèse de l’exécution 2012 du MEN
+
 *rapport entre les sorties prévues et la différence entre les entrées et les sorties
 <!-- /tableau -->
-
-Source : PAP 2013 et note du CBCM synthèse de l’exécution 2012 du MEN
 
 La mise en œuvre de ces dispositions a été rendue possible par le recrutement et la « stagiairisation » de personnes admissibles aux concours. Les 1 000 postes ouverts dans le premier degré et une partie des postes ouverts dans le second degré ont été pourvus de cette manière.
 
@@ -789,10 +777,8 @@ Les dispositions adoptées dans la loi de finances rectificative en août s’in
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-##### Tableau n°11 : tableau de répartition des créations d’emplois proposées dans le cadre du projet de loi d’orientation et de programmation pour la refondation de l’école de la République
-
 <!-- tableau id=p032-t221 pages=32 -->
-Tableau n°11 : tableau de répartition des créations d’emplois proposées dans le cadre du projet de loi d’orientation et de programmation pour la refondation de l’école de la République
+- **Titre** : Tableau n°11 : tableau de répartition des créations d’emplois proposées dans le cadre du projet de loi d’orientation et de programmation pour la refondation de l’école de la République
 
 | Affectation | Emplois |
 | --- | --- |
@@ -809,9 +795,9 @@ Tableau n°11 : tableau de répartition des créations d’emplois proposées da
 | › Amélioration de l’équité territoriale interacadémique | 3 000 |
 | Accompagnement des élèves en situation de handicap, CPE, personnels administratifs, médico-sociaux, vie scolaire | 6 000 |
 | Total | 54 000 |
-<!-- /tableau -->
 
-Source : annexe au projet de loi d’orientation et de programmation pour la refondation de l’école de la République, paragraphe 51
+- **Source** : annexe au projet de loi d’orientation et de programmation pour la refondation de l’école de la République, paragraphe 51
+<!-- /tableau -->
 
 Le schéma d’emploi du ministère devra donc prévoir, pour chaque exercice de la période 2013-2017, le remplacement des sorties. Ainsi pour 2012, 21 351 départs en retraite et 32 460 sorties ont été enregistrées. Pour 2013, la LFI prévoit 32 492 sorties dont 25 705 départs en retraite, couverts par 41 473 entrées, soit un schéma d’emplois positifs de + 8 981 ETPT.
 
@@ -820,10 +806,8 @@ Pour tenir l’objectif de 54 000 créations de poste en cinq ans, le ministère
 <!-- p. 33 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
-##### Tableau n°12 : Schéma d’emplois pour la MIES, LFI 2013
-
 <!-- tableau id=p033-t191 pages=33 -->
-Tableau n°12 : Schéma d’emplois pour la MIES, LFI 2013
+- **Titre** : Tableau n°12 : Schéma d’emplois pour la MIES, LFI 2013
 
 | LFI | Entrées prévues | Sorties prévues | Dont départs en retraite | Schéma d'emplois prévu | Evolution du schéma d'emplois |
 | --- | --- | --- | --- | --- | --- |
@@ -834,9 +818,9 @@ Tableau n°12 : Schéma d’emplois pour la MIES, LFI 2013
 | 214 - soutien | 789 | 789 | 652 | 0 | 0% |
 | 143 - ens.tech.agricole | 923 | 723 | 320 | 200 | 28% |
 | Total | 41 473 | 32 492 | 25 705 | 8 981 | 28% |
-<!-- /tableau -->
 
-Source : PAP 2013
+- **Source** : PAP 2013
+<!-- /tableau -->
 
 #### 3 - Le respect du schéma d’emploi et l’exécution du plafond d’emplois
 
@@ -847,10 +831,8 @@ En 2012, le schéma d’emplois a été sous-réalisé à hauteur de -752  EPTPT
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-##### Tableau n° 13 : exécution du schéma d’emplois
-
 <!-- tableau id=p034-t197 pages=34 -->
-Tableau n° 13 : exécution du schéma d’emplois
+- **Titre** : Tableau n° 13 : exécution du schéma d’emplois
 
 | LFI | Entrées prévues (LFR 2) | Sorties prévues | Schéma d'emplois prévu LFR 2 | Evolution du schéma d'emplois* |
 | --- | --- | --- | --- | --- |
@@ -881,9 +863,9 @@ Tableau n° 13 : exécution du schéma d’emplois
 | 214 - soutien | -160 | -194 | 34 | -18% |
 | 143 - ens.tech.agricole | -36 | 149 | 113 | 76% |
 | Total | 1 200 | 2 250 | -752 | -47% |
-<!-- /tableau -->
 
-Source : DAF du MEN, réponse au questionnaire n°1
+- **Source** : DAF du MEN, réponse au questionnaire n°1
+<!-- /tableau -->
 
 Cet écart à la prévision est lié à la sous-réalisation du schéma d’emplois, particulièrement importante dans le premier degré public (-1 552 ETPT) et partiellement compensée par la sur-réalisation dans le second degré public (+ 730 ETPT). Pour l’ensemble des principaux programmes, le retard sur les sorties, et en particulier sur les retraites, explique l’essentiel de la sous-réalisation du schéma d’emplois. Ce retard sur les sorties a été en partie compensé par des entrées inférieures aux prévisions, en raison des difficultés de recrutement rencontrées essentiellement dans le second degré public.
 
@@ -894,10 +876,8 @@ La principale difficulté, qui affecte à la fois l’exécution du schéma d’
 <!-- p. 35 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 35 -->
 
-##### Tableau n°14 : exécution de la prévision des départs en retraite
-
 <!-- tableau id=p035-t197 pages=35 -->
-Tableau n°14 : exécution de la prévision des départs en retraite
+- **Titre** : Tableau n°14 : exécution de la prévision des départs en retraite
 
 | Programmes | Prévision LFI | Exécution | Solde | Ecart en % / prévision |
 | --- | --- | --- | --- | --- |
@@ -908,9 +888,9 @@ Tableau n°14 : exécution de la prévision des départs en retraite
 | 214 - soutien | 710 | 827 | 117 | 16,5% |
 | 143 - ens.tech.agricole | 410 | 272 | -138 | -33,7% |
 | Total | 28 220 | 21 793 | -6 427 | -22,8% |
-<!-- /tableau -->
 
-Source : DAF du MEN, réponse au questionnaire n°1
+- **Source** : DAF du MEN, réponse au questionnaire n°1
+<!-- /tableau -->
 
 Pour l’ensemble des programmes, cet écart se trouve en partie compensé par la sous-réalisation des prévisions d’entrées, liée au faible taux de rendement net des concours17.
 
@@ -944,10 +924,8 @@ l’autorisation et niveau de consommation
 
 Les crédits de la MIES ouverts en titre 2 hors programme 143 ont représenté 57,06 Md€ en 2012, 93,7 % du total des crédits ouverts pour la mission.
 
-##### Tableau n°15 : ouverture et exécution des crédits de titre 2 de la mission
-
 <!-- tableau id=p037-t392 pages=37 -->
-Tableau n°15 : ouverture et exécution des crédits de titre 2 de la mission
+- **Titre** : Tableau n°15 : ouverture et exécution des crédits de titre 2 de la mission
 
 | P ro g ra m m e | LF I | R e ppo rts | LF R | M v ts e n g e s tio n | F ds de c o nc o urs e t a ttributio nde pro duits | F o ng ibilité a s ym é trique | C ré dits o uv e rts | Exé c utio n |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -962,9 +940,9 @@ Tableau n°15 : ouverture et exécution des crédits de titre 2 de la mission
 | › C ré dits o uv e rts / c ré dits LF I e n M € |  |  |  |  |  |  | 6 2 ,5 0 |  |
 | › C ré dits é xé c uté s / c ré dits o uv e rts e n % |  |  |  |  |  |  |  | 9 9 ,9 7 % |
 | › C ré dits é xé c uté s / c ré dits o uv e rts e n M € |  |  |  |  |  |  |  | 14 ,9 0 |
-<!-- /tableau -->
 
-Source : données extraites de Chorus
+- **Source** : données extraites de Chorus
+<!-- /tableau -->
 
 La fiabilité de la prévision budgétaire en matière de crédits du titre 2 est très bonne. Le niveau des ajustements de crédits réalisés en cours d’année en lois de finances rectificatives et par des mouvements de gestion est de 62,5 M€, soit à peine 0,1 % du total des crédits du titre 2. L’exécution du budget est néanmoins réalisée à hauteur de 99,97 %, avec une marge de manœuvre de 14,9 M€ sur les 57,95 Md€ de crédits ouverts.
 
@@ -975,10 +953,8 @@ Parmi les mouvements de gestion en cours d’année, il faut noter l’ouverture
 
 Il convient également de souligner que ces crédits ouverts n’ont pas été utilisés intégralement, ce qui révèle une légère approximation de la prévision du schéma de fin de gestion, puisque par décret n° 2012-1411 du 18 décembre 2012 portant transfert de crédit de titre 2, 60,56 M€ ont été annulés en AE et CP pour « centraliser sur le programme 195 « régime de retraite des mines, de la SEITA et divers » les disponibilité de crédits de titre 2 qui ne constataient pas de besoin de crédits de masse salariale »18. Sur les 161,6 M€ ouverts par décret d’avance, il faut donc considérer que 75 M€ n’ont pas été utilisés. Ceci conduit à nuancer le constat fait supra sur la fiabilité de la prévision, comme le montre le tableau ci-dessous qui présente le niveau d’ajustement et  d’exécution des crédits en neutralisant le transfert réalisé en fin d’année. Le niveau de consommation des crédits reste néanmoins extrêmement élevé et les marges de manœuvre en prévision paraissent très faibles.
 
-##### Tableau n°16 : appréciation de l’exécution des crédits après neutralisation des transferts de fin d’année
-
 <!-- tableau id=p038-t493 pages=38 -->
-Tableau n°16 : appréciation de l’exécution des crédits après neutralisation des transferts de fin d’année
+- **Titre** : Tableau n°16 : appréciation de l’exécution des crédits après neutralisation des transferts de fin d’année
 
 | P ro g ra m m e | LF I | R e ppo rts | LF R | M v ts e n g e s tio n* | F ds de c o nc o urs e t a ttributio nde pro duits | F o ng ibilité C ré dits Exé c utio n a s ym é trique o uv e rts * |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1012,10 +988,8 @@ En 2012 le CAS pensions a représenté 29 % de l’ensemble des crédits du titr
 <!-- p. 39 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 39 -->
 
-##### Tableau n°17 : exécution des crédits CAS pension, en M€
-
 <!-- tableau id=p039-t197 pages=39 -->
-Tableau n°17 : exécution des crédits CAS pension, en M€
+- **Titre** : Tableau n°17 : exécution des crédits CAS pension, en M€
 
 |  | P139 P140 P141 P214 P230 | Total | en % |
 | --- | --- | --- | --- |
@@ -1023,9 +997,9 @@ Tableau n°17 : exécution des crédits CAS pension, en M€
 | › Crédits T2 ouverts CAS pension crédits ouverts Crédits T2 ouverst hors Cas | 6 323 18 268 29 417 1 369 1 774 57 152 33 6 397 9 368 369 457 16 624 6 290 11 872 20 050 1 000 1 317 40 528 |  | 29,1% 70,9% |
 | › Crédits T2 exécutés CAS pension crédits exécutés Crédits T2 exécutés hors Cas | 6 323 18 264 29 413 1 366 1 772 57 137 34 6 425 9 311 363 453 16 586 6 289 11 838 20 102 1 003 1 319 40 551 |  | 29,0% 71,0% |
 | › Taux d'exécution T2 Taux d'exécution CAS Taux d'exécution T2 hors CAS | 100,00% 99,97% 99,99% 99,80% 99,86% 99,97% 101,98% 100,44% 99,39% 98,61% 99,00% 99,77% 99,98% 99,72% 100,26% 100,24% 100,16% 100,06% |  |  |
-<!-- /tableau -->
 
-Source : extractions Chorus
+- **Source** : extractions Chorus
+<!-- /tableau -->
 
 Les dépenses liées au CAS pensions ont été exécutées à hauteur de 99,77 %. Il est intéressant de noter que les dépenses de titre 2 hors CAS pensions ont été exécutées à hauteur de 100,06 % : les dépenses hors CAS pension ont donc été financées, à la marge, par un prélèvement sur les dépenses du CAS pensions.
 
@@ -1040,10 +1014,8 @@ L’une des principales difficultés de prévision résiduelles est celle qui co
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-##### Tableau n°18 : mesure du glissement vieillesse technicité sur les programmes 139, 140 et 141, écart prévision et réalisation
-
 <!-- tableau id=p040-t203 pages=40 -->
-Tableau n°18 : mesure du glissement vieillesse technicité sur les programmes 139, 140 et 141, écart prévision et réalisation
+- **Titre** : Tableau n°18 : mesure du glissement vieillesse technicité sur les programmes 139, 140 et 141, écart prévision et réalisation
 
 |  | P 139 | P 140* | P 141 | Total |
 | --- | --- | --- | --- | --- |
@@ -1053,10 +1025,9 @@ Tableau n°18 : mesure du glissement vieillesse technicité sur les programmes 1
 | GVT solde constaté | 15,8 | 104,5 | 19,8 | 140,1 |
 | Ecart à la prévision | 2,8 | 54,5 | 19,8 | 77,1 |
 
-* pour le P140, le GVT solde LFI indiqué par le PAP est 50, contre 79,7 dans la réponse de la DAF au questionnaire n°1 de la Cour.
+- **Note** : * pour le P140, le GVT solde LFI indiqué par le PAP est 50, contre 79,7 dans la réponse de la DAF au questionnaire n°1 de la Cour.
+- **Source** : PAP 2012 pour le détail du GVT prévisionnel, réponse au questionnaire n°1 de la Cour pour l’exécution et les écarts en réalisation
 <!-- /tableau -->
-
-Source : PAP 2012 pour le détail du GVT prévisionnel, réponse au questionnaire n°1 de la Cour pour l’exécution et les écarts en réalisation
 
 D’après les réponses transmises par la direction des affaires financières du ministère, l’écart important observé sur le programme 140 résulterait non seulement des difficultés à prévoir les sorties, notamment les départs en retraite, mais aussi des difficultés à prévoir les effets induits de la progression dans leur nouvelle carrière des instituteurs intégrés dans le corps des professeurs des écoles.
 
@@ -1086,7 +1057,7 @@ Taux d'exécution
 la LFR n°2012-958 du 16 août 2012
 
 <!-- tableau id=p041-t414 pages=41 -->
-16 août 2012
+- **Titre** : 16 août 2012
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1094,9 +1065,9 @@ la LFR n°2012-958 du 16 août 2012
 | P 140 | 15,1 | 15,85 | -0,75 | 105,0% |
 | P 141 | 13,68 | 11,19 | 2,49 | 81,8% |
 | P 230 Total* | 15,22 47,36 | 9,75 40,13 | 5,47 7,23 | 64,1% 84,7% |
-<!-- /tableau -->
 
-Source : réponse du ministère au questionnaire de la Cour,
+- **Source** : réponse du ministère au questionnaire de la Cour,
+<!-- /tableau -->
 
 question n°21
 
@@ -1132,10 +1103,8 @@ En revanche, certaines dépenses (frais de changement de résidence, frais de d�
 
 En 2012, les dépenses d’intervention se sont élevées à 3,112 Md€. Elles ont progressé de 3,4 % par rapport à l’exécution 2011, et représentent 79,7 % des dépenses hors titre 2 des programmes de la MIES gérés par le MEN (et 5,1 % du total des dépenses de la mission).
 
-##### Tableau n°20 : exécution des crédits du titre 6, dépenses d’intervention
-
 <!-- tableau id=p043-t308 pages=43 -->
-Tableau n°20 : exécution des crédits du titre 6, dépenses d’intervention
+- **Titre** : Tableau n°20 : exécution des crédits du titre 6, dépenses d’intervention
 
 |  | Exécution 2011 T6 | LFI 2012 | Exécution 2012 T6 | Total exécution 2012 hors T2 | T6 / Total hors T2 | évol T6 2011 - 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1145,9 +1114,9 @@ Tableau n°20 : exécution des crédits du titre 6, dépenses d’intervention
 | P230 | 2 093 137 468 | 2 127 531 579 | 2 199 820 764 | 2 237 243 299 | 98,3% | 5,1% |
 | P214 | 49 697 708 | 44 865 587 | 52 413 946 | 730 251 575 | 7,2% | 5,5% |
 | Total titre 6 | 3 011 286 172 | 3 031 188 219 | 3 112 301 648 | 3 903 599 600 | 79,7% | 3,4% |
-<!-- /tableau -->
 
-Sources : PAP 2013, RAP 2011 et extractions Chorus
+- **Source** : PAP 2013, RAP 2011 et extractions Chorus
+<!-- /tableau -->
 
 Cette progression n’est pas conforme à l’objectif assigné aux ministères dans le budget triennal 2011-2013, qui précisait que les dépenses d’intervention devaient systématiquement faire l’objet d’un réexamen afin de mettre en œuvre la même trajectoire que celle qui est exigée pour les dépenses de fonctionnement, soit une baisse en valeur de 10 % en trois ans.
 
@@ -1175,10 +1144,8 @@ Outre cette problématique de mise sous plafond d’emplois, l’analyse détail
 <!-- p. 45 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 45 -->
 
-##### Tableau n°21 : degré de rigidité des dépenses d’intervention
-
 <!-- tableau id=p045-t306 pages=45 -->
-Tableau n°21 : degré de rigidité des dépenses d’intervention
+- **Titre** : Tableau n°21 : degré de rigidité des dépenses d’intervention
 
 |  | 2010 | 2011 | 2012 | ∆ 2010 - 2012 |
 | --- | --- | --- | --- | --- |
@@ -1215,10 +1182,8 @@ Les grands projets structurants sont pour l’essentiel des projets informatique
 
 ### E - Les dépenses fiscales
 
-##### Tableau n°22 : évolution des dépenses fiscales de 2010 à 2012
-
 <!-- tableau id=p047-t218 pages=47 -->
-Tableau n°22 : évolution des dépenses fiscales de 2010 à 2012
+- **Titre** : Tableau n°22 : évolution des dépenses fiscales de 2010 à 2012
 
 | Programme 141 | Dépenses fiscales contribuant au programme de manière principale › 2010 | Dépenses fiscales contribuant au programme de manière principale › 2011 | Dépenses fiscales contribuant au programme de manière principale › 2012 | Dépenses fiscales contribuant au programme de manière subsidiaire › 2010 | Dépenses fiscales contribuant au programme de manière subsidiaire › 2011 | Dépenses fiscales contribuant au programme de manière subsidiaire › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,10 +1210,8 @@ Au total, les dépenses fiscales rattachées à titre principal à la mission En
 
 #### 1 - L’application aux opérateurs des dispositifs de maîtrise de la dépense
 
-##### Tableau n°23 : les opérateurs en LFI 2012
-
 <!-- tableau id=p048-t255 pages=48 -->
-Tableau n°23 : les opérateurs en LFI 2012
+- **Titre** : Tableau n°23 : les opérateurs en LFI 2012
 
 | Intitulé de l'opérateur | Crédits › (en M€) | Effectifs › ETPT inclus dans le plafond du ministère | Effectifs › ETPT sous plafond opérateur |
 | --- | --- | --- | --- |
@@ -1300,10 +1263,8 @@ L’instruction n’a pas révélé d’irrégularité dans l’exécution budg�
 
 Les six programmes de la MIES comportent au PAP 2012 un total de vingt-six programmes et de 93 indicateurs associés.
 
-##### Tableau n°24 : objectifs et indicateurs de programme de la MIES
-
 <!-- tableau id=p050-t297 pages=50 -->
-Tableau n°24 : objectifs et indicateurs de programme de la MIES
+- **Titre** : Tableau n°24 : objectifs et indicateurs de programme de la MIES
 
 | Programme | PAP 2010 › Obj. | PAP 2010 › Indic. | PAP 2011 › Obj. | PAP 2011 › Indic. | PAP 2012 › Obj. | PAP 2012 › Indic. | PAP 2013 › Obj. | PAP 2013 › Indic. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1314,9 +1275,9 @@ Tableau n°24 : objectifs et indicateurs de programme de la MIES
 | 214 - soutien | 3 | 12 | 3 | 11 | 3 | 10 | 3 | 11 |
 | 143 - ens.tech.agricole | 3 | 6 | 3 | 6 | 3 | 6 | 3 | 6 |
 | Total | 26 | 104 | 26 | 98 | 25 | 93 | 24 | 85 |
-<!-- /tableau -->
 
-Sources : NEB 2011, PAP 2012 et 2013
+- **Source** : NEB 2011, PAP 2012 et 2013
+<!-- /tableau -->
 
 Le nombre d’indicateurs de la mission continue de diminuer, passant de 98 à 93 entre 2011 et 2012, et à 85 dans le PAP 2013, ce qui représente un effort significatif. Entre 2010 et 2013, le nombre d’indicateurs aura en effet été ramené de 104 à 85, soit une diminution de 18,3%21.
 
@@ -1340,10 +1301,8 @@ S’agissant de la définition des cibles, leur caractère flottant est confirm�
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-##### Tableau n°25 : évolution de la cible de l’indicateur relatif aux académies
-
 <!-- tableau id=p052-t209 pages=52 -->
-Tableau n°25 : évolution de la cible de l’indicateur relatif aux académies
+- **Titre** : Tableau n°25 : évolution de la cible de l’indicateur relatif aux académies
 
 |  |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1356,9 +1315,9 @@ Tableau n°25 : évolution de la cible de l’indicateur relatif aux académies
 | › | Prévision PAP 2012 |  |  |  |  |  |  | 20 | cible 21 |  |  |
 | › | Prévision PAP 2013 |  |  |  |  |  |  |  | 21 |  | cible 23 |
 | › | Réalisation | 17 | 18 | 18 | 18 | 17 | 19 |  |  |  |  |
-<!-- /tableau -->
 
-Sources : PAP 2006 à 2013
+- **Source** : PAP 2006 à 2013
+<!-- /tableau -->
 
 La définition des cibles ne répond pas à une logique clairement définie. Pour le même indicateur sur le programme 141, la cible à l’échéance est invariablement fixée à 30 dans les PAP 2011 et 2012 (échéance 2013) et 2013 (échéance 2015). Dans le programme 139, elle passe de 21 dans les PAP 2011 et 2012 (échéance 2013) à 25 dans le PAP 2013 (échéance 2015). Les PAP précisent pourtant que « lorsque le nombre d’académies dont la dotation effective se situe entre -2% et +2% de la dotation théorique sera égal à 30, soit la totalité d’entre elles, on pourra considérer que l’objectif d’équité est atteint, chaque académie étant dotée en fonction de ses besoins et de ses contraintes territoriales et sociales »22. Pour autant, cela n’a pas conduit le ministère à retenir des cibles qui soient stables dans le temps, homogènes entre programmes quand l’objectif visé est identique, et cohérentes avec l’objectif : le respect de ces règles aurait dû conduire les responsables de programmes à retenir l’objectif de 30 pour les trois indicateurs identiques étudiés ci-dessus dans les programmes 140, 141 et 139.
 
@@ -1396,10 +1355,8 @@ Le plafond des crédits budgétaires alloués à la MIES pour l’exercice 2012 
 
 Ce plafond a été dépassé de 0,1 Md€ en LFI 2012, de 0,3 Md€ en crédits ouverts et de 0,2 Md€ en exécution.
 
-##### Tableau n°26 : respect du plafond des autorisations de crédits alloués à la MIES
-
 <!-- tableau id=p054-t460 pages=54 -->
-Tableau n°26 : respect du plafond des autorisations de crédits alloués à la MIES
+- **Titre** : Tableau n°26 : respect du plafond des autorisations de crédits alloués à la MIES
 
 | en Md€ | LFI | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -1408,9 +1365,9 @@ Tableau n°26 : respect du plafond des autorisations de crédits alloués à la 
 | Total MIES | 62,2 | 62,4 | 62,3 |
 | Plafond LPFP | 62,1 | 62,1 | 62,1 |
 | Ecart | -0,1 | -0,3 | -0,2 |
-<!-- /tableau -->
 
-Sources : LPFP 2011-2014, LFI 2012, données Chorus et NEB P143 pour les données d’exécution
+- **Source** : LPFP 2011-2014, LFI 2012, données Chorus et NEB P143 pour les données d’exécution
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 55 -->
@@ -1425,10 +1382,8 @@ b) Examen des autorisations d’engagement affectées non engagées
 
 Les AE affectées non engagées représentaient 77,6 M€ fin 2011, et 100,3 M€ fin 2012, qui seront reportées sur l’exercice 2013.
 
-##### Tableau n°27 : AE affectées non engagées au 31/12/2012
-
 <!-- tableau id=p055-t416 pages=55 -->
-Tableau n°27 : AE affectées non engagées au 31/12/2012
+- **Titre** : Tableau n°27 : AE affectées non engagées au 31/12/2012
 
 |  | en M€ |
 | --- | --- |
@@ -1439,9 +1394,9 @@ Tableau n°27 : AE affectées non engagées au 31/12/2012
 | Consommation d’AE sur tranches fonctionnelles | -66,1 |
 | AE-ANE non reportables (article 158 du décret GBCP) * | -3,1 |
 | AE affectées non engagées fin 2012 à reporter sur 2013 | 100,3 |
-<!-- /tableau -->
 
-Source : questionnaire NEB MIES 2012n°1, réponse à la question n°34
+- **Source** : questionnaire NEB MIES 2012n°1, réponse à la question n°34
+<!-- /tableau -->
 
 D’après le ministère, les données extraites de Chorus ne permettent pas de distinguer les engagements juridiques effectués sur les AE affectées au cours des exercices antérieurs. Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique a néanmoins précisé, à l’article 158 : que « si pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération d’investissement pour laquelle une décision d’affectation est intervenue, les autorisations d’engagement correspondantes ne sont pas reportées », disposition qui a entraîné l’annulation de 3,1 M€ en 2012.
 
@@ -1456,10 +1411,9 @@ Bien que l’impact de ces augmentations du nombre d’emplois sur l’évolutio
 
 Cet impact a en partie été pris en compte dans le cadre de la loi de programmation des finances publiques pour 2012-2017.
 
-##### Tableau n°28 : Plafond des autorisations budgétaires de la MIES dans les LPFP 2011-2014 et 2012-2017
-
-<!-- tableau id=p056-t529 pages=56 unite="(en Md€)" -->
-Tableau n°28 : Plafond des autorisations budgétaires de la MIES dans les LPFP 2011-2014 et 2012-2017
+<!-- tableau id=p056-t529 pages=56 -->
+- **Titre** : Tableau n°28 : Plafond des autorisations budgétaires de la MIES dans les LPFP 2011-2014 et 2012-2017
+- **Unité** : (en Md€)
 
 |  | 2011 › LPFP 2011 2014 | 2012 › LPFP 2011 2014 | 2013 › LPFP 2011 2014 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1472,9 +1426,9 @@ Tableau n°28 : Plafond des autorisations budgétaires de la MIES dans les LPFP 
 |  |  | LPFP 2012 2017 |  |  |  |
 | › Crédits MIES hors CAS |  | 45,4 | 45,69 | 46,1 | 46,58 |
 | Evolution N / N-1 |  |  | 0,64% | 0,90% | 1,04% |
-<!-- /tableau -->
 
-Sources : LPFP 2011-2014 et LPFP 2012 - 2017
+- **Source** : LPFP 2011-2014 et LPFP 2012 - 2017
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 57 -->
@@ -1513,10 +1467,9 @@ Recommandation n°7 : afin d’en garantir la représentativité, calculer les i
 
 # Annexes
 
-##### Tableau n°29 : mouvements administratifs en gestion en CP
-
-<!-- tableau id=p059-t257 pages=59 unite="(En euros)" -->
-Tableau n°29 : mouvements administratifs en gestion en CP
+<!-- tableau id=p059-t257 pages=59 -->
+- **Titre** : Tableau n°29 : mouvements administratifs en gestion en CP
+- **Unité** : (En euros)
 
 | Référence du décret | Nature | Motif | Programme | T2 | HT2 |
 | --- | --- | --- | --- | --- | --- |

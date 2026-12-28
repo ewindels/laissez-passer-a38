@@ -333,10 +333,9 @@ Ces  moyens  nouveaux permettent  de  mobiliser  l’ensemble  des  levie
 
 L’ensemble des personnels de recherche dans les organismes et dans les universités bénéficieront de la LPR, avec une attention particulière pour les jeunes chercheurs et les étudiants en thèse. Ainsi, plus aucun chercheur ne sera désormais payé à moins de deux SMIC. Au-delà, c’est toute une revalorisation en profondeur de la rémunération des personnels qui a été engagée depuis 2021, et se traduit notamment par une hausse sans précédent des primes.
 
-### TAXES AFFECTÉES PLAFONNÉES
-
-<!-- tableau id=p012-t366 pages=12 unite="(en millions d'euros)" -->
-TAXES AFFECTÉES PLAFONNÉES
+<!-- tableau id=p012-t366 pages=12 -->
+- **Titre** : TAXES AFFECTÉES PLAFONNÉES
+- **Unité** : (en millions d'euros)
 
 | Programme | Taxe | Plafond 2021 | Plafond 2022 |
 | --- | --- | --- | --- |
@@ -355,7 +354,7 @@ TAXES AFFECTÉES PLAFONNÉES
 ### Indicateur 1.1 : Pourcentage d'insertion professionnelle des jeunes diplômés (P150)
 
 <!-- tableau id=p013-t220 pages=13 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -402,7 +401,7 @@ Pour les titulaires du doctorat, l’enquête IPDOC est réalisée de décembre 
 ### Indicateur 1.2 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (P150)
 
 <!-- tableau id=p014-t170 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,7 +437,7 @@ Le passage au LMD induit une suppression progressive des DEUG, ce qui conduit à
 Le résultat dépend étroitement de la pyramide des âges pour la tranche 17-33 ans, la révision de la série vient de la prise en compte des pyramides des âges publiées par l’Insee.
 
 <!-- tableau id=p014-t643 pages=14 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 | Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur | Unité | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,7 +478,7 @@ L’indicateur proposé permet d’observer la position de la recherche françai
 ### Indicateur 2.1 : Production scientifique des opérateurs de la mission
 
 <!-- tableau id=p015-t667 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -520,7 +519,7 @@ La cible 2023 proposée, en légère croissance par rapport à la prévision act
 ### Indicateur 2.2 : Performance de la production scientifique française mesurée par la part dans le décile des publications les plus citées au monde (Top 10%) des corpus thématiques définis par les 6 clusters du pilier 2 du programme-cadre européen HorizonEurope
 
 <!-- tableau id=p017-t256 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -533,7 +532,7 @@ La cible 2023 proposée, en légère croissance par rapport à la prévision act
 <!-- /tableau -->
 
 <!-- tableau id=p017-t413 pages=17 -->
-Précisions méthodologiques
+- **Titre** : Précisions méthodologiques
 
 | Part mondiale | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation (données semi-définitives) | 2020 Réalisation (valeur estimée) | 2021 Prévision | 2022 Prévision | 2023 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -569,9 +568,8 @@ Précisions méthodologiques
 | Climat, énergie et mobilité | % | 22,9 | 21,4 | 19,8 | 19,4 | 19,0 | 18,4 | 17,5 | 16,7 | 19,0 |
 | Alimentation, bioéconomie, ressources naturelles, agriculture et environnement | % | 24,2 | 23,6 | 22,8 | 22,9 | 22,5 | 22,2 | 21,7 | 21,1 | 22,5 |
 
-* Le corpus du cluster « Sécurité civile pour la société » exigeant des développements spécifiques, l’indicateur le concernant sera renseigné à partir du PLF 2023.
-
-** Le cluster 4 est ici mesuré sans la recherche spatiale, ce domaine étant spécifiquement analysé dans le cadre du programme 193.
+- **Note** : * Le corpus du cluster « Sécurité civile pour la société » exigeant des développements spécifiques, l’indicateur le concernant sera renseigné à partir du PLF 2023.
+- **Note** : ** Le cluster 4 est ici mesuré sans la recherche spatiale, ce domaine étant spécifiquement analysé dans le cadre du programme 193.
 <!-- /tableau -->
 
 Précisions méthodologiques
@@ -657,7 +655,7 @@ L’indicateur mesure la participation aux projets sélectionnés par le program
 ### Indicateur 3.1 : Présence des opérateurs de la mission dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p020-t534 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -710,7 +708,7 @@ L’indicateur proposé pour une mesure de l’impact des politiques de soutien 
 ### Indicateur 4.1 : Effort de la recherche de la France
 
 <!-- tableau id=p022-t186 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,7 +1176,7 @@ La formation diplômante est un sous-ensemble de ce qu’on peut définir de man
 ### INDICATEUR mission 1.1 – Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p038-t425 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1229,7 +1227,7 @@ C’est sur la base de ces éléments, complétés par la volonté d’améliora
 ### INDICATEUR 1.2 – Insertion professionnelle des diplômés en formation initiale
 
 <!-- tableau id=p039-t542 pages=39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1301,7 +1299,7 @@ En s’appuyant sur le supplément au diplôme dont le rôle est réaffirmé et 
 ### INDICATEUR 1.3 – Formation continue
 
 <!-- tableau id=p041-t475 pages=41 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1387,7 +1385,7 @@ L’amélioration des conditions d’accès des bacheliers technologiques et pro
 ### INDICATEUR 2.1 – Jeunes sortant de l'enseignement supérieur sans diplôme post-bac
 
 <!-- tableau id=p043-t761 pages=43-44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1426,7 +1424,7 @@ Il s’agit en particulier d’obtenir des effets positifs de l’accompagnement
 ### INDICATEUR 2.2 – Mesures de la réussite étudiante
 
 <!-- tableau id=p044-t667 pages=44-45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1506,7 +1504,7 @@ Quant au doctorat, il s’agit de traduire l’ambition d’une amélioration de
 ### INDICATEUR 2.3 – Assiduité
 
 <!-- tableau id=p046-t585 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1576,7 +1574,7 @@ Le dernier sous indicateur « reconnaissance scientifique des opérateurs du pr
 ### INDICATEUR 3.1 – Production scientifique des opérateurs du programme
 
 <!-- tableau id=p048-t542 pages=48 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1652,7 +1650,7 @@ Deux indicateurs permettent de mesurer cet objectif. Le premier indicateur mesur
 ### INDICATEUR 4.1 – Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p050-t638 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,7 +1697,7 @@ Les principaux leviers d’action mis en œuvre sont :
 ### INDICATEUR 4.2 – Montant des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p051-t555 pages=51 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1763,7 +1761,7 @@ Le nouveau programme de recherche et d'innovation de l'UE dispose, sur la pério
 ### INDICATEUR 5.1 – Part des étudiants étrangers en mobilité internationale inscrits en Licence, en Master et en Doctorat sur l'ensemble des inscrits de ces mêmes formations
 
 <!-- tableau id=p053-t442 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1800,7 +1798,7 @@ Depuis mars 2020, la crise sanitaire liée au COVID-19 a freiné la mobilité en
 ### INDICATEUR 5.2 – Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
 <!-- tableau id=p054-t337 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1839,7 +1837,7 @@ Les frontières étant demeurées ouvertes, la crise sanitaire liée au COVID-19
 ### INDICATEUR 5.3 – Coopération internationale
 
 <!-- tableau id=p055-t237 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1905,7 +1903,7 @@ Grâce au déploiement de nouveaux moyens numériques et l’adaptation des mét
 ### INDICATEUR 5.4 – Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union Européenne
 
 <!-- tableau id=p056-t576 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1981,7 +1979,7 @@ L’optimisation de la gestion des établissements constitue le corollaire de l�
 ### INDICATEUR 6.1 – Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p059-t177 pages=59 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2031,7 +2029,7 @@ Pour ce qui concerne la « part des mentions à faibles effectifs en master », 
 ### INDICATEUR 6.2 – Accès aux services et ressources documentaires de l'ESR
 
 <!-- tableau id=p060-t385 pages=60 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2092,7 +2090,7 @@ Pour l’indicateur d’usage des ressources numériques, compte tenu des prévi
 ### INDICATEUR 6.3 – Qualité de la gestion immobilière
 
 <!-- tableau id=p062-t163 pages=62 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,10 +2182,8 @@ Un des axes du futur CPER 2021-2028 étant la réhabilitation énergétique, les
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p065-t262 pages=65 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2203,10 +2199,8 @@ Un des axes du futur CPER 2021-2028 étant la réhabilitation énergétique, les
 | Total | 416 934 735 | 13 404 491 859 | 34 048 782 | 148 454 042 | 153 785 744 | 14 157 715 162 | 5 000 000 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p065-t527 pages=65 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2227,10 +2221,8 @@ Un des axes du futur CPER 2021-2028 étant la réhabilitation énergétique, les
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p066-t263 pages=66 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2246,10 +2238,8 @@ Un des axes du futur CPER 2021-2028 étant la réhabilitation énergétique, les
 | Total | 512 533 454 | 13 102 591 722 | 26 548 782 | 125 939 042 | 137 174 316 | 13 904 787 316 | 5 539 250 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p066-t528 pages=66 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2268,10 +2258,8 @@ Un des axes du futur CPER 2021-2028 étant la réhabilitation énergétique, les
 <!-- p. 67 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 67 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p067-t226 pages=67 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2308,10 +2296,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p068-t425 pages=68 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p068-t425 pages=68 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -2329,10 +2316,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p070-t286 pages=70 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2381,10 +2366,8 @@ Mais la méthode évolue : afin d'améliorer la sincérité et la lisibilité de
 
 En conséquence, les crédits et emplois inscrits au PLF 2022 sur le titre 2 du programme 150 se réduisent notablement, au profit du titre 3 : les passages aux RCE de 2021 et 2022 s'élevent à près de 100 M€, en raison notamment de la sortie de l'INSA de Lyon au 1er janvier 2021 (plus de 75 M€ de masse salariale). La transformation du HCERES en autorité publique indépendante (API) en application de la LPR entraîne également sa sortie du périmètre du titre 2 et son arrivée sur le titre 3 du programme 150.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p071-t617 pages=71-72 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2418,10 +2401,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 72 -->
 <!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p072-t617 pages=72-73 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -2489,10 +2470,9 @@ Les transferts d'emplois et de crédits se décomposent en :
 <!-- p. 74 -->
 <!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p074-t186 pages=74 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p074-t186 pages=74 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2510,10 +2490,9 @@ Une correction technique à hauteur de 440 emplois est opérée entre les catég
 
 Par ailleurs, 15 emplois sont créés en année pleine sur les opérateurs de titre 2 au titre de la LPR.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p074-t508 pages=74 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p074-t508 pages=74 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2540,10 +2519,9 @@ Le recrutement de 15 personnels de recherche (enseignants-chercheurs titulaires)
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p075-t187 pages=75 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p075-t187 pages=75 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2553,7 +2531,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 6 794,00 | 5 332,00 | -1 477,00 | 0,00 | 0,00 | \+15,00 | 0,00 | \+15,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p075-t318 pages=75 unite="(en ETP)" -->
+<!-- tableau id=p075-t318 pages=75 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 558,00 |
@@ -2566,10 +2546,8 @@ Après prise en compte des transferts (-1 477 ETPT) et des 15 créations d'emplo
 
 La sortie de 116 ETPT de la rubrique "Autres" correspond à la transformation du HCERES en administration publique indépendante (API) alors qu'il s'agit jusqu'à fin 2021 d'une autorité administrative indépendante (AAI). La rubrique "autres" regroupe à partir de 2022  trois structures n'ayant pas la qualité d'opérateur : l'Académie de Médecine, le Bureau des Longitudes et l'Institut de France.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p075-t595 pages=75 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -2594,10 +2572,8 @@ Nombre d'apprentis pour l'année scolaire 2021-2022 :  14,00
 
 Ces 14 apprentis sont ceux rémunérés sur l'administration centrale. Les apprentis des opérateurs non RCE sont quant à eux comptabilisés dans le volet Opérateurs du programme.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p076-t247 pages=76 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -2616,10 +2592,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FDC et ADP prévus en titre 2 |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p076-t503 pages=76-77 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p076-t503 pages=76-77 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -2667,10 +2642,8 @@ L'année 2022 est marquée par la poursuite de la mise en oeuvre de la loi de pr
 
 Enfin, il est à noter un transfert de 4 M€ en provenance du programme 172 au titre des effets reconventionnels de la LPR sur les ministères autres que le MESRI. Sur ces 4 M€ un montant de 0,78 M€ est transféré dès le PLF 2022 au Ministère de l'Agriculture. Les  transferts aux autres ministères concernés interviendront en gestion 2022. Ce montant est inscrit en "mesures catégorielles".
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p077-t608 pages=77-78 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2701,10 +2674,9 @@ La dernière mesure consiste dans l'application des mesures annoncées à l'occa
 
 ### MARCHÉS DE PARTENARIAT
 
-### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
-
-<!-- tableau id=p079-t313 pages=79 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
+<!-- tableau id=p079-t313 pages=79 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2733,10 +2705,9 @@ En 2022, les crédits à verser par le MESRI sont estimés à 1,34 M€ en CP po
 <!-- p. 80 -->
 <!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
-
-<!-- tableau id=p080-t164 pages=80 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
+<!-- tableau id=p080-t164 pages=80 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR PARIS-EST
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2758,10 +2729,9 @@ Les travaux ont été réalisés en trois phases avec une mise à disposition de
 
 En 2022, les crédits à verser par le MESRI sont estimés à 1,87 M€ en CP pour la couverture des loyers d’investissement, à 0,67 M€ en AE et CP pour les frais financiers et à 0,49 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
-
-<!-- tableau id=p080-t568 pages=80 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
+<!-- tableau id=p080-t568 pages=80 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / MUSEUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2782,10 +2752,9 @@ La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture
 
 Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
-### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
-
-<!-- tableau id=p081-t258 pages=81 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
+<!-- tableau id=p081-t258 pages=81 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2805,10 +2774,9 @@ Les redevances sont financées par crédits budgétaires depuis la livraison du 
 
 En 2022, les crédits à verser par le MESRI sont estimés à 4,25 M€ en CP pour la couverture des loyers d’investissement, à 4,7 M€ en AE et CP pour les frais financiers et à 2,46 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
-
-<!-- tableau id=p081-t660 pages=81 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
+<!-- tableau id=p081-t660 pages=81 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2833,10 +2801,9 @@ La mise en service des locaux est effective depuis l’été 2017, date des prem
 
 En 2022, les crédits à verser par le MESRI sont estimés à 1,36 M€ en CP pour la couverture des loyers d’investissement, à 0,55 M€ en AE et CP pour les frais financiers et à 0,57 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
-
-<!-- tableau id=p082-t374 pages=82 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
+<!-- tableau id=p082-t374 pages=82 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS PROMETTEUR CLERMONT-FERRAND(LMV)
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2861,10 +2828,9 @@ En 2022, les crédits à verser par le MESRI sont estimés à 0,37 M€ en CP po
 <!-- p. 83 -->
 <!-- entete-page: PLF 2022 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 83 -->
 
-### MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
-
-<!-- tableau id=p083-t164 pages=83 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
+<!-- tableau id=p083-t164 pages=83 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2888,10 +2854,9 @@ La mise à disposition des locaux s’est effectuée de façon échelonnée à p
 
 En 2022, les crédits à verser par le MESRI sont estimés à 1,42 M€ en CP pour la couverture des loyers d’investissement, à 0,73 M€ en AE et CP pour les frais financiers et à 1,37 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
-
-<!-- tableau id=p083-t604 pages=83 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
+<!-- tableau id=p083-t604 pages=83 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2916,10 +2881,9 @@ Les redevances sont financées par le biais de crédits budgétaires depuis la l
 
 En 2022, les crédits à verser par le MESRI sont estimés à 1,15 M€ en CP pour la couverture des loyers d’investissement, à 1,85 M€ en AE et CP pour les frais financiers et à 2,56 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
-
-<!-- tableau id=p084-t360 pages=84 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
+<!-- tableau id=p084-t360 pages=84 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE TOULOUSE-LE-MIRAIL (TOULOUSE II)
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2946,10 +2910,9 @@ En 2022, les crédits à verser par le MESRI sont estimés à 5,58 M€ en CP po
 <!-- p. 85 -->
 <!-- entete-page: PLF 2022 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
-### MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
-
-<!-- tableau id=p085-t164 pages=85 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
+<!-- tableau id=p085-t164 pages=85 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE VERSAILLES-SAINT-QUENTIN
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2971,10 +2934,9 @@ La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement de
 
 En 2022, les crédits à verser par le MESRI sont estimés à 1,01 M€ en CP pour la couverture des loyers d’investissement, à 0,45 M€ en AE et CP pour les frais financiers et à 1,42 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
-
-<!-- tableau id=p085-t556 pages=85 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
+<!-- tableau id=p085-t556 pages=85 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2999,10 +2961,9 @@ La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqué
 
 En 2022, les crédits à verser par le MESRI sont estimés à 0,66 M€ en CP pour la couverture des loyers d’investissement, à 0,81 M€ en AE et CP pour les frais financiers et à 0,20 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
-
-<!-- tableau id=p086-t284 pages=86 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
+<!-- tableau id=p086-t284 pages=86 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS LORRAIN - BIOLOGIE-SANTE BRABOIS
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3024,10 +2985,9 @@ La mise à disposition des locaux, intervenue en mai 2018, a impliqué le versem
 
 En 2022, les crédits à verser par le MESRI sont estimés à 1,73 M€ en CP pour la couverture des loyers d’investissement, à 1,01 M€ en AE et CP pour les frais financiers et à 0,62 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
-
-<!-- tableau id=p086-t676 pages=86 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
+<!-- tableau id=p086-t676 pages=86 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ EUROPÉENNE DE BRETAGNE (UEB C@MPUS)
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3054,10 +3014,9 @@ Le premier versement de redevances est intervenu en 2015 à la mise à dispositi
 
 En 2022, les crédits à verser par le MESRI sont estimés à 1,05 M€ en CP pour la couverture des loyers d’investissement, à 0,92 M€ en AE et CP pour les frais financiers et à 0,60 M€ en AE et CP au titre du fonctionnement.
 
-### MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
-
-<!-- tableau id=p087-t414 pages=87 unite="(en millions d'euros)" lignes=AE|CP -->
-MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
+<!-- tableau id=p087-t414 pages=87 lignes=AE|CP -->
+- **Titre** : MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
+- **Unité** : (en millions d'euros)
 
 |  |  | 2019 et années précédentes | 2020 | 2021 | 2022 | 2023 | 2024 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3103,7 +3062,7 @@ En 2021, le coût de financement des 13 PPP signés dans le domaine de compéten
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p088-t290 pages=88 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3112,7 +3071,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p088-t413 pages=88 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3121,7 +3080,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p088-t536 pages=88 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2022 | CP sur engagements à couvrir après 2022 |
 | --- | --- | --- |
@@ -3187,7 +3146,7 @@ L’enveloppe à financer pour 2022 sur le programme 150 pour les CPER 2021-2027
 <!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p090-t151 pages=90 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3212,10 +3171,8 @@ Une enveloppe de 9,16 M€ en AE, qui correspond au solde du montant contractual
 <!-- p. 91 -->
 <!-- entete-page: PLF 2022 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 91 -->
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p091-t178 pages=91 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -3266,10 +3223,8 @@ Le montant du besoin en CP pour couvrir les engagements relatifs à ces opérati
 
 ### ACTION 26,2 %
 
-### 01 – Formation initiale et continue du baccalauréat à la licence
-
 <!-- tableau id=p093-t242 pages=93 -->
-01 – Formation initiale et continue du baccalauréat à la licence
+- **Titre** : 01 – Formation initiale et continue du baccalauréat à la licence
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3289,10 +3244,8 @@ Accueillant un public hétérogène, issu des baccalauréats généraux, technol
 
 L’amélioration de la réussite des étudiants dans le premier cycle constitue la priorité du programme 150 dans les années à venir.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p093-t588 pages=93 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3351,10 +3304,8 @@ Les moyens nouveaux de masse salariale (70,9 M€) seront consacrés au finance
 
 ### ACTION 17,9 %
 
-### 02 – Formation initiale et continue de niveau master
-
 <!-- tableau id=p095-t236 pages=95 -->
-02 – Formation initiale et continue de niveau master
+- **Titre** : 02 – Formation initiale et continue de niveau master
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3366,10 +3317,8 @@ Le cursus master assure la formation des cadres supérieurs nécessaires au dév
 
 Qu’elles soient assurées dans les universités ou dans des écoles supérieures, les formations de niveau master se caractérisent ainsi par un adossement à la recherche, une longue période de stage et l’ouverture à l’international qui suppose la maîtrise d’au moins une langue étrangère.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t463 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3413,10 +3362,8 @@ Les dépenses d’intervention s’élèvent à 1,7 M€ en autorisations d’e
 
 ### ACTION 2,8 %
 
-### 03 – Formation initiale et continue de niveau doctorat
-
 <!-- tableau id=p096-t600 pages=96 -->
-03 – Formation initiale et continue de niveau doctorat
+- **Titre** : 03 – Formation initiale et continue de niveau doctorat
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3431,10 +3378,8 @@ La qualité scientifique de l’offre de formation est garantie par un processus
 <!-- p. 97 -->
 <!-- entete-page: PLF 2022 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p097-t160 pages=97 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3484,10 +3429,8 @@ Les dépenses d’intervention s’élèvent à 5,9 M€ en autorisations d’e
 
 ### ACTION 0,7 %
 
-### 04 – Établissements d'enseignement privés
-
 <!-- tableau id=p098-t351 pages=98 -->
-04 – Établissements d'enseignement privés
+- **Titre** : 04 – Établissements d'enseignement privés
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3514,10 +3457,8 @@ Par ailleurs, l’ensemble de leurs formations accessibles après le baccalauré
 <!-- p. 99 -->
 <!-- entete-page: PLF 2022 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 99 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p099-t187 pages=99 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3561,10 +3502,8 @@ Ces conventions ont été signées en 2014, le montant de la subvention étant f
 
 ### ACTION 3,3 %
 
-### 05 – Bibliothèques et documentation
-
 <!-- tableau id=p100-t260 pages=100 -->
-05 – Bibliothèques et documentation
+- **Titre** : 05 – Bibliothèques et documentation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3574,10 +3513,8 @@ Ces conventions ont été signées en 2014, le montant de la subvention étant f
 
 Les politiques documentaires font partie des stratégies de formation et de recherche des établissements et prennent place dans le processus de contractualisation. Parallèlement, le Ministère de l’enseignement supérieur, de la recherche et de l'innovation (MESRI) accompagne les actions qui visent à améliorer les conditions d’accueil des étudiants dans les bibliothèques, par exemple au travers d’horaires d’ouverture élargis. Il pilote et anime le réseau de bibliothèques de référence dans un cadre national de coordination nommé CollEx-Persée (« Collections d’excellences »), en concertation avec l’Alliance nationale des sciences humaines et sociales (Alliance Athéna), dont l’offre documentaire est destinée aux chercheurs. Il organise la formation initiale des cadres des bibliothèques à travers l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), et, en lien avec cette école, les réseaux de la formation continue des professionnels des bibliothèques et de l’information scientifique et technique (CRFCB et URFIST). Il soutient le développement des services et des outils mutualisés en s’appuyant sur des opérateurs nationaux comme le Centre technique du livre de l’enseignement supérieur (CTLES) en matière de conservation, ou sur l’Agence bibliographique de l’enseignement supérieur (ABES), pour le signalement des collections et, dans le domaine des ressources électroniques, le portage des groupements de commande et la négociation des licences nationales. Le MESRI continue la politique amorcée en 2012 dans le cadre de la bibliothèque scientifique numérique (BSN), en la faisant évoluer en un Comité pour la Science Ouverte, dont les missions sont de coordonner, d’impulser et d’accompagner les mutations vers et pour une Science Ouverte, sur la base d’une stratégie définie : favoriser l’Open Science (et notamment l’Open Access et l’Open Data) en liaison avec le contexte européen et international.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p100-t617 pages=100 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3652,10 +3589,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 
 ### ACTION 0,9 %
 
-### 13 – Diffusion des savoirs et musées
-
 <!-- tableau id=p102-t555 pages=102 -->
-13 – Diffusion des savoirs et musées
+- **Titre** : 13 – Diffusion des savoirs et musées
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3741,10 +3676,8 @@ Les crédits alloués à l'établissement public du musée du quai Branly Jacque
 
 ### ACTION 8,1 %
 
-### 14 – Immobilier
-
 <!-- tableau id=p104-t598 pages=104 -->
-14 – Immobilier
+- **Titre** : 14 – Immobilier
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3775,10 +3708,8 @@ Les crédits de l’action 14 (hors titre 2 et masse salariale versée aux étab
 
 Ils permettent aussi le financement des dotations de dévolution des universités ayant bénéficié d’un transfert de propriété du patrimoine de l’État en 2011 et le financement de la SCSP de l’établissement public d’aménagement universitaire de la région Ile-de-France (EPAURIF).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p105-t609 pages=105 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3810,10 +3741,8 @@ Les crédits de l’action « immobilier » (hors dépenses de personnel) sont
 
 La dépense globale hors titre 2 de l’action s’élève à 1 098,16 M€ en autorisations d’engagement (AE) et 1 150,78 M€ en crédits de paiement (CP) dont la ventilation par titre et par type d’opérations est présentée dans un tableau récapitulatif ci-après.
 
-### Ventilation de la dépense immobilière :
-
 <!-- tableau id=p106-t362 pages=106 -->
-Ventilation de la dépense immobilière :
+- **Titre** : Ventilation de la dépense immobilière :
 
 |  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Opérations financières › AE | Opérations financières › CP | TOTAL LFI 2022 › AE | TOTAL LFI 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3974,10 +3903,8 @@ Les crédits prévus pour l’EPAURIF en 2022 d’un montant de 7,5 M€ en AE 
 
 ### ACTION 11,5 %
 
-### 15 – Pilotage et support du programme
-
 <!-- tableau id=p111-t292 pages=111 -->
-15 – Pilotage et support du programme
+- **Titre** : 15 – Pilotage et support du programme
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3997,10 +3924,8 @@ Cette action comprend essentiellement les moyens consacrés :
 
 - au développement des technologies de l’information et de la communication au service des établissements.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p111-t563 pages=111 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4076,10 +4001,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 ### ACTION 28,6 %
 
-### 17 – Recherche
-
 <!-- tableau id=p113-t732 pages=113 -->
-17 – Recherche
+- **Titre** : 17 – Recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4102,10 +4025,8 @@ Les crédits destinés à la recherche universitaire sont alloués aux opérateu
 
 - l’alliance nationale des humanités, sciences humaines et sciences sociales (ATHENA). Les alliances visent à améliorer la coordination entre les acteurs d'un même champ de recherche, et à bâtir une réflexion prospective de long terme. Elles ont pour objectifs d'accroître la performance, la visibilité, le rayonnement international et de valoriser la recherche française. Pour cela, elles favorisent les partenariats de recherche et les synergies entre les acteurs publics (organismes, universités et écoles) et privés du secteur, conçoivent des programmes thématiques de recherche et développement cohérents avec la stratégie nationale de recherche, participent à la construction de l'espace européen de la recherche et à la coordination des efforts de recherche publique à l'international. Elles contribuent également à l'élaboration de la programmation de l'Agence nationale de la recherche (ANR). A ces alliances s’ajoute une thématique liée à la recherche interdisciplinaire et transversale des objets scientifiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p114-t387 pages=114 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4155,10 +4076,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p116-t226 pages=116-117 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4237,10 +4156,8 @@ Ces données sont synthétisées dans les trois graphiques ci-dessous :
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p119-t489 pages=119 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4258,10 +4175,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 120 -->
 <!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p120-t140 pages=120 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -4374,10 +4289,9 @@ Ces nouveaux établissements sont pour la plupart d’entre eux des établisseme
 
 Pour la catégorie « Universités et assimilés », la hausse du montant de la SCSP du programme 150 en PLF 2022 s’explique par les moyens nouveaux obtenus au titre de la Loi de programmation de la recherche (LPR), de la loi Orientation et Réussite des Etudiants (ORE) et de la réforme des études de santé.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p123-t358 pages=123 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p123-t358 pages=123 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4405,7 +4319,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p124-t167 pages=124 unite="(en ETPT)" -->
+<!-- tableau id=p124-t167 pages=124 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 167 568 | 169 933 |
@@ -4466,10 +4382,9 @@ La catégorie des Écoles d’ingénieurs et assimilés ne connait aucune modifi
 
 Pour la catégorie « Ecoles et formations d’ingénieurs », la hausse du montant de la SCSP du programme 150 en PLF 2022 s’explique par les moyens nouveaux obtenus au titre de la LPR et de la loi ORE.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p125-t480 pages=125 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p125-t480 pages=125 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4493,7 +4408,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p126-t167 pages=126 unite="(en ETPT)" -->
+<!-- tableau id=p126-t167 pages=126 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 11 592 | 12 820 |
@@ -4570,10 +4487,9 @@ La majorité des contrats de ces établissements s’inscrivent dans le contrat 
 
 Pour la catégorie « Autres opérateurs de l’enseignement supérieur et de la recherche », la hausse du montant de la SCSP du programme 150 en PLF 2022 s’explique par les moyens nouveaux obtenus au titre de la LPR et de la loi ORE.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p127-t613 pages=127-128 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p127-t613 pages=127-128 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4609,7 +4525,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p128-t462 pages=128 unite="(en ETPT)" -->
+<!-- tableau id=p128-t462 pages=128 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 13 856 | 14 036 |
@@ -4706,10 +4624,9 @@ En 2022, la chancellerie des académies de Toulouse sera dissoute.
 <!-- p. 131 -->
 <!-- entete-page: PLF 2022 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 131 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p131-t150 pages=131 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p131-t150 pages=131 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4726,7 +4643,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p131-t431 pages=131 unite="(en ETPT)" -->
+<!-- tableau id=p131-t431 pages=131 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 470 | 500 |
@@ -4755,10 +4674,9 @@ Il a été créé par le décret n°2010-965 du 26 août 2010 qui porte abrogati
 
 L’EPCJ a disparu en tant que tel mais ses missions, ses biens, ses droits et obligations et ses personnels ont été intégralement repris par l’EPAURIF dont le champ de compétences est plus large.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p132-t256 pages=132 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p132-t256 pages=132 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4771,7 +4689,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p132-t479 pages=132 unite="(en ETPT)" -->
+<!-- tableau id=p132-t479 pages=132 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 71 | 71 |
@@ -4807,10 +4727,9 @@ En 2020, les COMUE Université Grenoble Alpes, Lille Nord de France, Université
 
 En 2021, il existe 9 COMUE : Normandie Université, Université de Bourgogne Franche-Comté, Université de Lyon, Université Paris-Est, Université Paris-Lumière, Université fédérale de Toulouse Midi-Pyrénées, HESAM, Université confédérale Léonard de Vinci et la COMUE Angers – Le Mans.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p133-t490 pages=133 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p133-t490 pages=133 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4830,7 +4749,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p134-t167 pages=134 unite="(en ETPT)" -->
+<!-- tableau id=p134-t167 pages=134 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 827 | 1 871 |
@@ -5062,7 +4983,7 @@ L’ouverture sociale des grandes écoles passe notamment par l’augmentation d
 ### INDICATEUR 1.1 – Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p142-t545 pages=142 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5095,7 +5016,7 @@ La loi ORE a également encouragé la mobilité étudiante concernant les licenc
 ### INDICATEUR 1.2 – Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p143-t473 pages=143 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5163,7 +5084,7 @@ Les aides directes permettent également de réduire la proportion d’étudiant
 ### INDICATEUR 1.3 – Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p145-t360 pages=145 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5196,7 +5117,7 @@ Plusieurs facteurs d’explication sont possibles : la proportion de sorties du
 ### INDICATEUR 1.4 – Pourcentage d'étudiants boursiers en Classes Préparatoires aux Grandes Ecoles
 
 <!-- tableau id=p146-t158 pages=146 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5266,7 +5187,7 @@ En juillet 2021, au titre de l’année universitaire 2020-2021, 142,6 millions 
 ### INDICATEUR 2.1 – Couverture des besoins en logements pour les étudiants boursiers
 
 <!-- tableau id=p148-t251 pages=148 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5294,7 +5215,7 @@ Toutefois, compte tenu de la démographie étudiante et des difficultés à mobi
 ### INDICATEUR 2.2 – Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p148-t716 pages=148 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5322,7 +5243,7 @@ En raison de l'épidémie de Covid-19, l'enquête 2020 portant sur la restaurati
 ### INDICATEUR 2.3 – Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres
 
 <!-- tableau id=p149-t420 pages=149 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5429,7 +5350,7 @@ Installée le 21 mai 2019, elle a rassemblé les ministères certificateurs, les
 ### INDICATEUR 3.1 – Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université
 
 <!-- tableau id=p151-t644 pages=151 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5480,10 +5401,8 @@ Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire a
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p153-t262 pages=153 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5494,10 +5413,8 @@ Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire a
 | Total | 458 722 538 | 16 600 000 | 2 518 446 984 | 95 220 167 | 3 088 989 689 | 1 000 000 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p153-t428 pages=153 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5513,10 +5430,8 @@ Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire a
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p154-t263 pages=154 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5527,10 +5442,8 @@ Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire a
 | Total | 432 172 306 | 16 600 000 | 2 357 886 983 | 95 220 167 | 2 901 879 456 | 1 000 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p154-t428 pages=154 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5544,10 +5457,8 @@ Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire a
 <!-- p. 155 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 155 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p155-t226 pages=155 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5583,10 +5494,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p156-t425 pages=156 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p156-t425 pages=156 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -5599,10 +5509,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 157 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 157 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p157-t150 pages=157 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p157-t150 pages=157 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -5618,10 +5527,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p158-t286 pages=158 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5640,7 +5547,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p159-t273 pages=159 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5649,7 +5556,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p159-t396 pages=159 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5658,7 +5565,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p159-t519 pages=159 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2022 | CP sur engagements à couvrir après 2022 |
 | --- | --- | --- |
@@ -5687,7 +5594,7 @@ L’enveloppe à financer pour 2022 sur le programme 231 pour les CPER 2021-2027
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p160-t352 pages=160 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5705,20 +5612,16 @@ Ce volet « logement étudiant » est totalement financé en AE en 2021. Les C
 <!-- p. 161 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 161 -->
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p161-t178 pages=161 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
 | 24 173 649 | 0 | 3 055 576 573 | 3 066 242 528 | 20 440 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p161-t294 pages=161 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2021 | CP 2022 › CP demandés sur AE antérieures à 2022 CP PLF CP FdC et AdP | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2022 | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2022 | CP au-delà de 2024 › Estimation des CP au-delà de 2024 sur AE antérieures à 2022 |
 | --- | --- | --- | --- | --- |
@@ -5730,10 +5633,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 | Totaux | 3 081 159 689 | 16 820 000 | 8 300 000 | 4 150 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p161-t530 pages=161 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -5747,10 +5648,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION 82,1 %
 
-### 01 – Aides directes
-
 <!-- tableau id=p162-t242 pages=162 -->
-01 – Aides directes
+- **Titre** : 01 – Aides directes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5921,10 +5820,8 @@ Une attestation de niveau en anglais est rendue obligatoire pour les étudiants 
 
 ### ACTION 12,3 %
 
-### 02 – Aides indirectes
-
 <!-- tableau id=p166-t250 pages=166 -->
-02 – Aides indirectes
+- **Titre** : 02 – Aides indirectes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6045,10 +5942,8 @@ Une description de la politique menée par le réseau des œuvres universitaires
 
 ### ACTION 2,3 %
 
-### 03 – Santé des étudiants et activités associatives, culturelles et sportives
-
 <!-- tableau id=p169-t164 pages=169 -->
-03 – Santé des étudiants et activités associatives, culturelles et sportives
+- **Titre** : 03 – Santé des étudiants et activités associatives, culturelles et sportives
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6077,10 +5972,8 @@ Une période de césure au cours des formations relevant de l’enseignement sup
 
 Enfin, les établissements d’enseignement supérieur sont dotés de services d’activités physiques et sportives ainsi que d’associations sportives qui offrent de nombreuses activités collectives ou individuelles et encouragent les étudiants à la pratique sportive de loisir ou de compétition.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p170-t225 pages=170 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6164,10 +6057,8 @@ Un montant de 5,3 M€ est alloué à la Fédération Française du Sport Uni
 
 ### ACTION 3,3 %
 
-### 04 – Pilotage et animation du programme
-
 <!-- tableau id=p172-t164 pages=172 -->
-04 – Pilotage et animation du programme
+- **Titre** : 04 – Pilotage et animation du programme
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6183,10 +6074,8 @@ Le prochain contrat d’objectifs et de performance (2022-2026) de l’opérateu
 
 - de l'observatoire de la vie étudiante (OVE) : cette instance, adossée au CNOUS, est chargée de fournir des données et des informations complètes et détaillées sur les conditions de vie des étudiants et sur la manière dont ils appréhendent le déroulement de leurs études, de manière à éclairer la réflexion politique et sociale et aider la prise de décisions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p172-t495 pages=172 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6212,10 +6101,8 @@ Cette enveloppe de 2,6 M€ inscrite en dotations en fonds propres pour le CN
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p173-t226 pages=173 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6241,10 +6128,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p173-t645 pages=173 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6257,10 +6142,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 174 -->
 <!-- entete-page: 174 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p174-t140 pages=174 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -6337,9 +6220,9 @@ En parallèle du développement de son parc, le réseau vise à améliorer le ta
 |  | Taux de couverture sur |  |  |  |  |  |  |  |  |
 | 2 | ressources propres des dépenses de restauration | % | annuelle | 58,2 | 36,5 |  | 27 | 30 |  |
 | + |  |  |  |  |  | 37 |  |  | >=40 |
-<!-- /tableau -->
 
-NB : Un changement de méthode de calcul intervient à compter du RAP 2021 et du PAP 2022. Trois évolutions sont mises en œuvre :
+- **Note** : Un changement de méthode de calcul intervient à compter du RAP 2021 et du PAP 2022. Trois évolutions sont mises en œuvre :
+<!-- /tableau -->
 
 - Reventilation des dépenses de masse salariale du domaine « administration générale » sur les domaines métiers au prorata des effectifs affectés à chacun de ces métiers (les dépenses de masse salariale du domaine « administration générale » (frais de siège) n’étaient jusqu’à présent pas reventilés de manière homogène selon les Crous) ;
 
@@ -6358,10 +6241,8 @@ Au regard des évolutions observées, les cibles affichées sont donc établies 
 
 Au regard de la mission sociale assignée au réseau, il importe de suivre le taux de couverture des besoins en logements pour les étudiants boursiers constitue un indicateur de performance du réseau.
 
-### Description de l'indicateur
-
 <!-- tableau id=p177-t256 pages=177 -->
-Description de l'indicateur
+- **Titre** : Description de l'indicateur
 
 | Libellé | Unité de mesure | Périodicité de mesure | 2019 › Réalisé | 2020 › Réalisé | 2021 › Prévision PAP 2021 | 2021 › Prévision actualisée | 2022 › Prévision | 2023 › Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6407,10 +6288,9 @@ Les opérations retenues sont structurantes : de nombreuses résidences sont ain
 
 L'enjeu est en effet majeur : le logement constitue pour les étudiants le premier poste de dépenses.  Aux côtés des opérations d'un coût élevé, le réseau bénéficie également de financements arbitrés au niveau régional pour finaliser des rénovations, renouveler des mobiliers, accélérer la transition écologique. Cela est vrai pour les logements mais également pour les structures de restauration, en appui de la modernisation significative de l'offre de restauration assise et rapide conduite par les Crous. Le Cnous poursuit également son accompagnement financier des Crous dont les projets étaient moins en correspondance avec les objectifs du plan avec des crédits d'investissement financés par la subvention pour charges de service public versée par le ministère de l'enseignement supérieur, de la recherche et de l'innovation.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p178-t714 pages=178-179 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p178-t714 pages=178-179 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6444,7 +6324,9 @@ Les dotations en fonds propres sont gérées en compte de tiers ce qui conduit �
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p179-t590 pages=179 unite="(en ETPT)" -->
+<!-- tableau id=p179-t590 pages=179 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 12 821 | 12 724 |
@@ -6573,7 +6455,7 @@ Le dernier sous-indicateur bibliométrique est qualitatif : il exprime l’influ
 ### INDICATEUR 1.1 – Production scientifique des opérateurs du programme
 
 <!-- tableau id=p184-t631 pages=184 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6663,7 +6545,7 @@ Les entreprises sont quant à elles symétriquement incitées à accroître leur
 ### INDICATEUR 2.1 – Part des redevances et des contrats de recherche dans les ressources des opérateurs
 
 <!-- tableau id=p187-t215 pages=187 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6739,7 +6621,7 @@ Compte tenu de l’incertitude économique liée aux effets de la crise sanitair
 ### INDICATEUR 2.2 – Mesures de l'impact du crédit d'impôt recherche (CIR)
 
 <!-- tableau id=p189-t187 pages=189 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6869,7 +6751,7 @@ Les publications écrites en collaboration (indicateur 3.3) marquent la capacit�
 ### INDICATEUR 3.1 – Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p192-t189 pages=192 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6892,7 +6774,7 @@ Sous indicateur « Part des candidatures françaises dans l’ensemble des cand
 La part des candidatures françaises est calculée à partir du nombre de candidats français aux projets proposés par l'ensemble des laboratoires des pays européens et admis au processus de sélection des appels d'offres de la Commission européenne divisé par le nombre total de candidats. Ce dénombrement porte sur les candidatures relatives aux appels clos lors de l’année considérée.
 
 <!-- tableau id=p192-t558 pages=192 -->
-A titre d’information, le nombre de candidatures françaises est rappelé ci-dessous :
+- **Titre** : A titre d’information, le nombre de candidatures françaises est rappelé ci-dessous :
 
 | 2019 Réalisation | 2020 Réalisation | 2021 Prévision actualisée | 2022 Prévision |
 | --- | --- | --- | --- |
@@ -6944,7 +6826,7 @@ Le sous-indicateur montre des taux supérieurs à la moyenne communautaire, tém
 ### INDICATEUR 3.2 – Part du PCRD attribuée à des équipes françaises
 
 <!-- tableau id=p194-t158 pages=194 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6984,7 +6866,7 @@ Dans le cadre du plan d’action national de renforcement de la participation fr
 ### INDICATEUR 3.3 – Part des articles co-publiés avec un pays membre de l'Union européenne (UE 27) dans les articles des opérateurs du programme
 
 <!-- tableau id=p195-t175 pages=195 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7031,7 +6913,7 @@ Par ailleurs le changement climatique, les risques naturels et les pressions ant
 ### INDICATEUR 4.1 – Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires
 
 <!-- tableau id=p196-t458 pages=196 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7068,7 +6950,7 @@ Ce sous-indicateur étant la résultante de l’attractivité internationale, du
 ### INDICATEUR 4.2 – Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p197-t329 pages=197 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7098,10 +6980,8 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p198-t262 pages=198 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -7119,10 +6999,8 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 | Total | 5 823 420 181 | 1 760 920 947 | 136 118 916 | 7 720 460 044 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p198-t562 pages=198-199 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -7148,10 +7026,8 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p200-t263 pages=200 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -7169,10 +7045,8 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 | Total | 5 678 511 444 | 1 602 558 098 | 34 218 916 | 7 315 288 458 | 122 266 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p200-t563 pages=200-201 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -7196,10 +7070,8 @@ La politique volontariste de partenariat avec les pays du Sud se traduit par un 
 <!-- p. 202 -->
 <!-- entete-page: 202 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p202-t226 pages=202 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7232,10 +7104,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p203-t425 pages=203 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p203-t425 pages=203 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -7251,10 +7122,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p204-t286 pages=204 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7285,10 +7154,8 @@ Ces mesures issues de la LPR, qui s’ajoutent à celles de 2021, concernent not
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p205-t242 pages=205 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7304,10 +7171,8 @@ TRANSFERTS EN CRÉDITS
 | LPR - Consolidation au titre de l'IUF | ► 150 |  |  |  | -352 880 | -352 880 | -352 880 | -352 880 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p205-t513 pages=205 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -7354,7 +7219,7 @@ Concernant les emplois :
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p207-t273 pages=207 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7372,7 +7237,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p207-t622 pages=207 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7381,7 +7246,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p207-t745 pages=207 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2022 | CP sur engagements à couvrir après 2022 |
 | --- | --- | --- |
@@ -7433,10 +7298,8 @@ La contractualisation doit intervenir en trois temps :
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p209-t188 pages=209 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -7466,10 +7329,8 @@ Les estimations des CP sur AE antérieures à 2022 et sur AE 2022 concernent pou
 
 ### ACTION 4,0 %
 
-### 01 – Pilotage et animation
-
 <!-- tableau id=p210-t242 pages=210 -->
-01 – Pilotage et animation
+- **Titre** : 01 – Pilotage et animation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7704,10 +7565,8 @@ L’augmentation des crédits proposés au PLF 2022 doit permettre la mise en œ
 
 ### ACTION 13,8 %
 
-### 02 – Agence nationale de la recherche
-
 <!-- tableau id=p216-t458 pages=216 -->
-02 – Agence nationale de la recherche
+- **Titre** : 02 – Agence nationale de la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7730,10 +7589,8 @@ Sous la conduite stratégique du MESRI, agissant en tant que pilote interminist�
 <!-- p. 217 -->
 <!-- entete-page: PLF 2022 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 217 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p217-t187 pages=217 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7756,10 +7613,8 @@ Ces crédits inscrits sur le P172 sont complétés par des crédits en provenanc
 
 ### ACTION 1,0 %
 
-### 11 – Recherches interdisciplinaires et transversales
-
 <!-- tableau id=p217-t539 pages=217 -->
-11 – Recherches interdisciplinaires et transversales
+- **Titre** : 11 – Recherches interdisciplinaires et transversales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7794,10 +7649,8 @@ Les opérateurs du programme bénéficiaires de subventions pour charges de serv
 
 ### ACTION 2,1 %
 
-### 12 – Diffusion, valorisation et transfert des connaissances et des technologies
-
 <!-- tableau id=p218-t414 pages=218 -->
-12 – Diffusion, valorisation et transfert des connaissances et des technologies
+- **Titre** : 12 – Diffusion, valorisation et transfert des connaissances et des technologies
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7826,10 +7679,8 @@ Ce sont ainsi plus de 6 M€ sur la période 2020-2023 qui seront consacrés ess
 
 Faisant suite aux préconisations du rapport Orsenna, « Dimanches à Paris » a été lancé conjointement le 13 avril 2018 par la ministre de la culture et la ministre de l’enseignement supérieur, de la recherche et de l’innovation. Dès la fin de 2018, le plan d’ouverture des bibliothèques parisiennes le dimanche (2018-2021) a permis d’ouvrir deux bibliothèques dans Paris intra-muros, offrant ainsi 1 700 places de lecture le dimanche durant les 5 années du plan. Depuis 2020 39 bibliothèques universitaires sont normalement ouvertes le dimanche et ce chiffre devrait encore s’accroître grâce au retour à une situation épidémique stable conjuguée à la construction de nouveaux bâtiments livrés en 2022 ou 2023 et au soutien des plans bibliothèques ouvertes et Dimanches à Paris
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p219-t425 pages=219 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7865,10 +7716,8 @@ Les opérateurs du programme bénéficiaires de subventions pour charges de serv
 
 ### ACTION 4,6 %
 
-### 13 – Grandes infrastructures de recherche
-
 <!-- tableau id=p220-t164 pages=220 -->
-13 – Grandes infrastructures de recherche
+- **Titre** : 13 – Grandes infrastructures de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7903,10 +7752,8 @@ Ce chantier est par ailleurs stimulé par les recommandations du rapport de la C
 <!-- p. 221 -->
 <!-- entete-page: PLF 2022 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 221 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p221-t187 pages=221 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7938,7 +7785,7 @@ Bien que partie intégrante des subventions pour charges de service public des o
 La part des subventions pour charges de service public des opérateurs du programme destinée au financement des TGIR, et relevant de ce fait de l’action 13, est explicitée dans le tableau qui suit :
 
 <!-- tableau id=p221-t570 pages=221-222 -->
-PLF 2022 - P172, Action 13, T3  -Subventions 2022 aux TGIR / IR*
+- **Titre** : PLF 2022 - P172, Action 13, T3  -Subventions 2022 aux TGIR / IR*
 
 | Catégories / TGIR-IR* | Descriptif | Total par opérateurs › CNRS | Total par opérateurs › CEA | Total par opérateurs › IPEV | Total par opérateurs › IFREMER | Total par opérateurs › INRIA | Total par opérateurs › RENATER | Total PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7991,10 +7838,8 @@ Les financements de GENCI pour l’année 2022 sont prévus à 32,5 M€. Ses re
 
 ### ACTION 13,7 %
 
-### 14 – Moyens généraux et d'appui à la recherche
-
 <!-- tableau id=p223-t164 pages=223 -->
-14 – Moyens généraux et d'appui à la recherche
+- **Titre** : 14 – Moyens généraux et d'appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8006,10 +7851,8 @@ Cette action concerne les moyens que les organismes de recherche doivent adminis
 
 Cette action se matérialise par des coûts indirects, a priori non imputables à un domaine de recherche particulier.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p223-t369 pages=223 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8046,10 +7889,8 @@ Les opérateurs du programme bénéficiaires de subventions pour charges de serv
 
 ### ACTION 16,3 %
 
-### 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé
-
 <!-- tableau id=p223-t756 pages=223 -->
-15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé
+- **Titre** : 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8066,10 +7907,8 @@ Les recherches scientifiques en sciences de la vie possèdent un fort potentiel 
 
 Les opérateurs principaux de cette action sont le CNRS et l’INSERM, ainsi que les Instituts Pasteur et Curie, les centres anticancéreux et les différents groupements d’intérêt public de recherche relevant du domaine, en étroite collaboration avec les centres hospitaliers, les universités et écoles correspondantes. Cette action prend aussi en compte les recherches du CEA en sciences de la vie qui font appel aux mêmes techniques d’intégration à toutes les échelles du vivant et utilisent les spécificités des technologies nucléaires (marquage isotopique et imagerie par RMN ou TEP). Ces acteurs sont réunis au sein de l’alliance AVIESAN, créée en 2009, afin d’accroître les performances de la recherche française dans ces domaines, en favorisant la cohérence et la créativité scientifique des grandes thématiques de recherche, transversales à tous les organismes, grâce à la coordination opérationnelle des projets, des ressources et des moyens. Cet effort est accompagné par le développement et la pérennisation des infrastructures nationales et européennes de recherche en biologie-santé et la mise en place de réseaux nationaux et internationaux en science de la vie et de la santé.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p224-t523 pages=224 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8158,10 +7997,8 @@ Le budget initial 2021 s’élève à 4,28 M€ (3,28 M€ au BI 2020) dont 1,82
 
 ### ACTION 13,3 %
 
-### 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information
-
 <!-- tableau id=p226-t612 pages=226 -->
-16 – Recherches scientifiques et technologiques en sciences et techniques de l'information
+- **Titre** : 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8178,10 +8015,8 @@ Cette action concourt aussi au développement des méthodes, techniques et infra
 
 Les principaux opérateurs de cette action sont le CEA, le CNRS et l’INRIA, particulièrement engagés dans la coordination de la recherche avec les universités et les écoles d’ingénieurs. L’Alliance pour les sciences et technologies du numérique, ALLISTENE, assure la concertation et la coordination de ces grands opérateurs, ainsi que les interactions avec les autres Alliances. Elle accompagne la création de nouvelles infrastructures de recherche pour les sciences du numérique, comme l’intelligence artificielle et le calcul intensif, l’Internet des objets et l’informatique en nuage, la robotique et la réalité augmentée, les mathématiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p227-t325 pages=227 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8221,10 +8056,8 @@ Centre de l’UNESCO, le CIMPA est une association internationale créée à Nic
 
 ### ACTION 10,9 %
 
-### 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie
-
 <!-- tableau id=p228-t212 pages=228 -->
-17 – Recherches scientifiques et technologiques dans le domaine de l'énergie
+- **Titre** : 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8345,10 +8178,8 @@ Le CNRS et le CEA, porteurs des parts françaises dans cette TGIR-I, se verront 
 
 ### ACTION 14,9 %
 
-### 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement
-
 <!-- tableau id=p231-t748 pages=231 -->
-18 – Recherches scientifiques et technologiques dans le domaine de l'environnement
+- **Titre** : 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8369,10 +8200,8 @@ L’alliance de recherche pour l’environnement ALLENVI (alimentation, eau, cli
 
 L’action s’appuie largement sur de grandes infrastructures de recherche nationales, européennes (notamment ESFRI) et internationales pour les observations et expérimentation des milieux naturels (terre interne, atmosphère, océans, eaux, surfaces continentales, écosystèmes et biodiversité) et sur des programmes de recherche internationaux ( World Climate Research Programme - WCRP et le programme mondial « Future Earth » dont une partie du secrétariat exécutif est porté par la France).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p232-t645 pages=232 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8451,10 +8280,8 @@ Le CNRS et le CEA, porteurs des parts françaises dans cette TGIR-I, se verront 
 
 ### ACTION 5,4 %
 
-### 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales
-
 <!-- tableau id=p234-t586 pages=234 -->
-19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales
+- **Titre** : 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8473,10 +8300,8 @@ Pour accomplir leurs missions de recherche, accroître le caractère vérifiable
 
 « humanités numériques », à la croisée des SHS et de l'informatique, aujourd'hui en plein développement et dans celui des sciences sociales (infrastructures de données relatives au vieillissement, à la situation économique des citoyens et à leurs représentations idéologiques). La convergence et l’« appariement » entre ces dernières infrastructures au niveau européen (e.g. SHARE et ESS dans la feuille de route ESFRI) et les banques de données concernant l'état de santé et les contextes environnementaux ouvrent, en Europe, un terrain d’étude prometteur pour la prochaine décennie.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p235-t261 pages=235 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8516,10 +8341,8 @@ Le CEPREMAP est une association née en 1967 de la fusion de deux centres, le CE
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p236-t226 pages=236-237 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8582,10 +8405,8 @@ Par ailleurs, le tableau ci-dessous récapitule la ventilation par actions des c
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p238-t527 pages=238-239 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8612,10 +8433,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p239-t429 pages=239 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -8756,10 +8575,9 @@ Enfin, l’Académie continuera à suivre le plan de relance du gouvernement qui
 
 En parallèle, les réunions régulières qui ont démarré avec le Haut-commissariat au plan en 2021 vont se poursuivre en 2022, en particulier sur le numérique et la 5G.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p242-t503 pages=242 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p242-t503 pages=242 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8777,7 +8595,9 @@ Au PLF 2022, la hausse de la subvention du P172 apportée en 2021 est maintenue 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p243-t167 pages=243 unite="(en ETPT)" -->
+<!-- tableau id=p243-t167 pages=243 -->
+- **Unité** : (en ETPT)
+
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | LFI 2021 (1) › 9 9 | PLF 2022 › 9 9 |
 | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur : | 3 |  |
@@ -8848,10 +8668,9 @@ L’ANR est en charge de deux mesures du plan de relance :
 <!-- p. 245 -->
 <!-- entete-page: PLF 2022 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 245 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p245-t150 pages=245 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p245-t150 pages=245 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8889,7 +8708,9 @@ Les autres programmes (421, 422, 424, 425) correspondent à différentes thémat
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p246-t167 pages=246 unite="(en ETPT)" -->
+<!-- tableau id=p246-t167 pages=246 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 282 | 318 |
@@ -9004,10 +8825,9 @@ Au niveau territorial, la participation du BRGM au plan de relance est hétérog
 
 - les dynamiques transfrontalières.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p249-t318 pages=249 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p249-t318 pages=249 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9041,7 +8861,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p250-t167 pages=250 unite="(en ETPT)" -->
+<!-- tableau id=p250-t167 pages=250 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 997 | 993 |
@@ -9142,10 +8964,9 @@ Compte tenu de ces éléments de cadrage, les retours obtenus à ce jour laissen
 
 [1] Il s’agit souvent de projets « en rupture », pas assez matures technologiquement pour mobiliser, à ce stade, l’intérêt des acteurs industriels et leur soutien direct aux recherches conduites par le CEA. Pour concrétiser ce type d’actions, le CEA a besoin d’un soutien avéré et significatif de l’Etat ou des territoires pour initier le cycle d’innovation.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p253-t216 pages=253 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p253-t216 pages=253 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9181,7 +9002,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p254-t167 pages=254 unite="(en ETPT)" -->
+<!-- tableau id=p254-t167 pages=254 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 18 698 | 18 817 |
@@ -9248,10 +9071,9 @@ Dans le cadre du plan France Relance, le Cirad bénéficie d’un budget de 2,1 
 
 Au titre de l’appels à projet pour la rénovation énergétique des bâtiments publics de l’Etat dans le cadre de « France Relance », 7 projets ont été accordés au Cirad pour un montant global de 1,5 M€.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p256-t204 pages=256 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p256-t204 pages=256 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9270,7 +9092,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p256-t503 pages=256 unite="(en ETPT)" -->
+<!-- tableau id=p256-t503 pages=256 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 861 | 1 858 |
@@ -9360,10 +9184,9 @@ Dans le cadre du volet de « rénovation énergétique des bâtiments publics de
 
 Dans le cadre de la mesure de préservation de l’emploi R&D du plan de relance, l’Etat a alloué un budget de 41M€ au CNRS pour prendre en charge la rémunération de nouveaux personnels de R&D engagés sur des projets de recherche collaborative entre une unité de recherche et une entreprise. Au niveau du CNRS, près de 300 personnels de R&D pourraient ainsi venir renforcer les équipes de recherche sur des durées allant de 12 à 36 mois. A fin juillet 2021, 137 opportunités ont ainsi été identifiées. Elles seront mises en œuvre progressivement. L’effort d’identification des opportunités sera poursuivi sur le second semestre 2021, jusqu’à atteindre l’objectif fixé.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p258-t534 pages=258 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p258-t534 pages=258 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9391,7 +9214,9 @@ Par ailleurs, le montant des crédits de transferts du P172 correspondent aux co
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p259-t240 pages=259 unite="(en ETPT)" -->
+<!-- tableau id=p259-t240 pages=259 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 36 906 | 37 773 |
@@ -9468,10 +9293,9 @@ Depuis 2 ans, Le GIP GENOPOLE a mis en place un groupe de travail et la désigna
 
 - intégrer les groupes de travail des partenaires. En 2022, une attention toute particulière sera portée par le groupe de travail sur les appels à projets permettant d’accompagner les entreprises de GENOPOLE mais aussi sur l’AMI Appel à Manifestation d’Intérêt pour l’identification d’équipes de recherche complémentaires souhaitant développer des projets innovants en santé numérique déposés en 2021 par le GIP.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p261-t333 pages=261 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p261-t333 pages=261 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9486,7 +9310,9 @@ Au PLF 2022, la hausse de la subvention du P172 apportée en 2021 est maintenue 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p261-t570 pages=261 unite="(en ETPT)" -->
+<!-- tableau id=p261-t570 pages=261 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 52 | 54 |
@@ -9632,10 +9458,9 @@ L’institut participe aux plans suivants :
 <!-- p. 266 -->
 <!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2022 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p266-t150 pages=266 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p266-t150 pages=266 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9662,7 +9487,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p266-t564 pages=266 unite="(en ETPT)" -->
+<!-- tableau id=p266-t564 pages=266 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 603 | 1 626 |
@@ -9706,10 +9533,9 @@ Enfin, si les conditions sanitaires le permettent, la reprise des échanges et p
 
 Dans le cadre de son partenariat avec la direction de l’investissement de la Banque des territoires – Groupe Caisse des Dépôts et Consignations, renouvelé pour trois ans (2021-2023), l’IHEST organise des séminaires thématiques et des universités territoriales financés dans ce cadre, qui portent sur des problématiques portées par le plan de relance (e-santé et réindustrialisation et relocalisation, transition énergétique, budgétisation verte…).
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p267-t695 pages=267-268 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p267-t695 pages=267-268 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9727,7 +9553,9 @@ Au PLF 2022, la hausse de la subvention du P172 apportée en 2021 est maintenue 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p268-t307 pages=268 unite="(en ETPT)" -->
+<!-- tableau id=p268-t307 pages=268 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 11 | 10 |
@@ -9794,10 +9622,9 @@ Au-delà du projet scientifique, l’Ined va poursuivre son engagement dans la s
 
 Le nouveau contrat d’objectifs (2021-2025) est en cours d’élaboration en lien avec les deux tutelles de l’institut : le MESRI et le MSS.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p270-t748 pages=270-271 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p270-t748 pages=270-271 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9815,7 +9642,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p271-t383 pages=271 unite="(en ETPT)" -->
+<!-- tableau id=p271-t383 pages=271 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 254 | 261 |
@@ -9928,10 +9757,9 @@ Dans le cadre de cette mesure visant à renforcer les liens entre la recherche p
 
 L’institut a déposé à ce stade 8 projets en déclinaison de cette convention, en collaboration avec des entreprises.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p274-t230 pages=274 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p274-t230 pages=274 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9973,7 +9801,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p275-t167 pages=275 unite="(en ETPT)" -->
+<!-- tableau id=p275-t167 pages=275 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 12 780 | 12 832 |
@@ -10076,10 +9906,9 @@ Inria s’est par ailleurs engagé fortement dans le plan de relance immobilier 
 
 Enfin, Inria startup studio entre dans le cadre du plan Deep Tech opéré par BpiFrance.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p278-t268 pages=278 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p278-t268 pages=278 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10094,7 +9923,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p278-t517 pages=278 unite="(en ETPT)" -->
+<!-- tableau id=p278-t517 pages=278 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 728 | 3 078 |
@@ -10179,10 +10010,9 @@ De plus, grâce au plan France Relance, l’INSERM s’inscrit dans la trajectoi
 
 Enfin, le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation a impulsé la création d’un campus de recherche et d’innovation en santé numérique sur le site du Val-de-Grâce à Paris, afin de développer les synergies déjà amorcées par des acteurs publics comme l’INSERM, qui y installera son siège, l’université PSL, l’INRIA, l’Agence du numérique en santé et le Health Data Hub. Ils travailleront de concert avec des partenaires privés de la recherche, de l’innovation, du transfert, pour rendre concrète la médecine du futur. La réhabilitation du site de l’ancien hôpital d’instruction des armées du Val-de-Grâce, pour en faire un campus performant, doté de laboratoires de recherche, d’espaces d’enseignement et d’un centre de conférence doit s'achever en 2028. Un lieu préfigurateur concrétisera PariSanté Campus dès 2021 et participera à son rayonnement. Le financement de ce lieu préfigurateur est assuré par une action de France Relance à hauteur de 45 M€.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p281-t528 pages=281 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p281-t528 pages=281 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10200,7 +10030,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p282-t167 pages=282 unite="(en ETPT)" -->
+<!-- tableau id=p282-t167 pages=282 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 8 512 | 8 829 |
@@ -10275,10 +10107,9 @@ En matière de moyens RH, le plafond d’emplois de l’Institut a été relevé
 
 A ce jour, les appels à projets du plan de relance n’ont pas couvert de priorités dans lesquelles l’Institut polaire français pouvait s’inscrire.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p284-t664 pages=284 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p284-t664 pages=284 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10296,7 +10127,9 @@ Au PLF 2022, la hausse de la subvention du P172 apportée en 2021 est consolidé
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p285-t214 pages=285 unite="(en ETPT)" -->
+<!-- tableau id=p285-t214 pages=285 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 101 | 103 |
@@ -10349,10 +10182,9 @@ Il se mobilisera également sur le nouveau programme Horizon Europe et le plan d
 <!-- p. 287 -->
 <!-- entete-page: PLF 2022 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 287 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p287-t150 pages=287 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p287-t150 pages=287 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10371,7 +10203,9 @@ Au PLF 2022, la subvention du P172 augmente par rapport à 2021 en application d
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p287-t457 pages=287 unite="(en ETPT)" -->
+<!-- tableau id=p287-t457 pages=287 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 297 | 2 350 |
@@ -10488,7 +10322,7 @@ Les techniques spatiales contribuent de manière essentielle aux progrès de la 
 ### INDICATEUR 1.1 – Production scientifique des opérateurs du programme
 
 <!-- tableau id=p293-t451 pages=293 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10551,7 +10385,7 @@ Etant donnée la sensibilité d’un petit corpus à des valeurs extrêmes, une 
 ### INDICATEUR 1.2 – Chiffre d'affaires à l'export de l'industrie spatiale française rapporté aux investissements des cinq dernières années
 
 <!-- tableau id=p295-t175 pages=295 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10594,7 +10428,7 @@ Les indicateurs choisis s’appliquent, en conséquence, aux lanceurs mis en œu
 ### INDICATEUR 2.1 – Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p296-t466 pages=296 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10623,7 +10457,7 @@ Les conséquences économiques de la pandémie combinées aux retards d’Ariane
 ### INDICATEUR 2.2 – Coût moyen du lancement de satellites par le lanceur Ariane 5
 
 <!-- tableau id=p297-t263 pages=297 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10664,7 +10498,7 @@ La programmation des projets est un élément de la maîtrise de la qualité et 
 ### INDICATEUR 3.1 – Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p298-t177 pages=298 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10723,7 +10557,7 @@ La mise en place de systèmes spatiaux permettant de développer des application
 ### INDICATEUR 4.1 – Nombre d'instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p299-t374 pages=299 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10763,7 +10597,7 @@ Un programme spatial sous pilotage français ou européen est souvent conçu en 
 ### INDICATEUR 5.1 – Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p300-t422 pages=300 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10806,10 +10640,8 @@ Enfin, le taux de retour français sur la composante Espace du programme cadre e
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p302-t262 pages=302 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -10823,10 +10655,8 @@ Enfin, le taux de retour français sur la composante Espace du programme cadre e
 | Total | 471 550 000 | 1 190 736 109 | 1 662 286 109 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p302-t473 pages=302 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -10845,10 +10675,8 @@ Enfin, le taux de retour français sur la composante Espace du programme cadre e
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p303-t263 pages=303 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -10862,10 +10690,8 @@ Enfin, le taux de retour français sur la composante Espace du programme cadre e
 | Total | 491 554 739 | 1 144 331 370 | 1 635 886 109 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p303-t473 pages=303 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -10882,10 +10708,8 @@ Enfin, le taux de retour français sur la composante Espace du programme cadre e
 <!-- p. 304 -->
 <!-- entete-page: 304 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p304-t226 pages=304 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10903,10 +10727,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p305-t286 pages=305 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10927,10 +10749,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p306-t321 pages=306 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
@@ -10956,10 +10776,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 12,9 %
 
-### 01 – Développement de la technologie spatiale au service de la science
-
 <!-- tableau id=p307-t242 pages=307 -->
-01 – Développement de la technologie spatiale au service de la science
+- **Titre** : 01 – Développement de la technologie spatiale au service de la science
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -10973,10 +10791,8 @@ Les programmes financièrement les plus importants (par exemple, les missions GA
 
 En complément, le CNES mène des programmes nationaux ou en coopération bilatérale, comme par exemple l’ensemble instrumental Supercam embarqué sur le rover Persévérance de la mission Mars 2020 de la NASA qui a été lancé le 30 juillet 2020 et s’est posé dans le cratère Jezero de la planète Mars en février 2021.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p307-t621 pages=307 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10992,10 +10808,8 @@ En complément, le CNES mène des programmes nationaux ou en coopération bilat�
 
 ### ACTION 18,1 %
 
-### 02 – Développement de la technologie spatiale au service de l'observation de la terre
-
 <!-- tableau id=p308-t164 pages=308 -->
-02 – Développement de la technologie spatiale au service de l'observation de la terre
+- **Titre** : 02 – Développement de la technologie spatiale au service de l'observation de la terre
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -11011,10 +10825,8 @@ Le programme européen « Copernicus » de surveillance mondiale pour l’enviro
 
 Une nouvelle thématique forte porte sur la compréhension et le suivi du changement climatique, pour lequel le spatial a intrinsèquement un apport majeur. Au-delà des contributions à des programmes dans un cadre de coopération bilatérale (projets Merlin et Microcarb) ou européen (futurs Sentinels de Copernicus), la France et le CNES ont pris depuis le « One Planet Summit » fin 2017 le leadership au niveau des agences spatiales sur cette thématique de par la proposition de développement d’un Space Climate Observatory afin de diffuser et tirer au mieux partie de la donnée spatiale au profit de cet enjeu sociétal.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p308-t701 pages=308 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11030,10 +10842,8 @@ Une nouvelle thématique forte porte sur la compréhension et le suivi du change
 
 ### ACTION 8,2 %
 
-### 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
-
 <!-- tableau id=p309-t210 pages=309 -->
-03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
+- **Titre** : 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -11066,10 +10876,8 @@ Le programme européen «GALILEO » de navigation-localisation-synchronisation, 
 
 ### ACTION 37,5 %
 
-### 04 – Maîtrise de l'accès à l'espace
-
 <!-- tableau id=p310-t333 pages=310 -->
-04 – Maîtrise de l'accès à l'espace
+- **Titre** : 04 – Maîtrise de l'accès à l'espace
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -11083,10 +10891,8 @@ Les développements et les qualifications des lanceurs « Ariane » et « Vega �
 
 Les engagements pris à la conférence ministérielle de l’ESA en novembre 2019 avaient un objectif quadruple : finaliser  le développement d’Ariane 6 et Véga C, assurer la transition entre Ariane 5 et Ariane 6, moderniser le Centre Spatial Guyanais et préparer le futur (moteur à bas coût Prometheus, démonstrateur Thémis pour la récupération et la réutilisation d’un lanceur). Grâce à sa conception et à l’organisation industrielle mise en place, Ariane 6 permettra à l’Europe de disposer d’un lanceur plus compétitif qu’Ariane 5 et mieux adapté à l’évolution des missions. La production des premiers lanceurs a été lancée début 2019 et le premier vol d’Ariane 6 est attendu en 2022.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p310-t650 pages=310 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11102,10 +10908,8 @@ Les engagements pris à la conférence ministérielle de l’ESA en novembre 201
 
 ### ACTION 14,5 %
 
-### 05 – Maîtrise des technologies orbitales et de l'innovation technologique
-
 <!-- tableau id=p311-t164 pages=311 -->
-05 – Maîtrise des technologies orbitales et de l'innovation technologique
+- **Titre** : 05 – Maîtrise des technologies orbitales et de l'innovation technologique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -11125,10 +10929,8 @@ Cette action concerne :
 
 Hormis la station spatiale internationale, qui est un programme international auquel la France contribue principalement au travers de l’ESA, les travaux sont menés essentiellement dans un cadre national.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p311-t557 pages=311 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11141,10 +10943,8 @@ Hormis la station spatiale internationale, qui est un programme international au
 
 ### ACTION 4,9 %
 
-### 06 – Moyens généraux et d'appui à la recherche
-
 <!-- tableau id=p311-t751 pages=311 -->
-06 – Moyens généraux et d'appui à la recherche
+- **Titre** : 06 – Moyens généraux et d'appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -11157,10 +10957,8 @@ Hormis la station spatiale internationale, qui est un programme international au
 
 Cette action porte sur le fonctionnement général du CNES et les investissements associés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p312-t229 pages=312 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11173,10 +10971,8 @@ Cette action porte sur le fonctionnement général du CNES et les investissement
 
 ### ACTION 3,7 %
 
-### 07 – Développement des satellites de météorologie
-
 <!-- tableau id=p312-t423 pages=312 -->
-07 – Développement des satellites de météorologie
+- **Titre** : 07 – Développement des satellites de météorologie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -11201,10 +10997,8 @@ S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satelli
 <!-- p. 313 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 313 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p313-t150 pages=313 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11218,10 +11012,8 @@ S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satelli
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p314-t226 pages=314 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11240,10 +11032,8 @@ Le transfert à destination de Météo-France (61,5 M€) correspond à la part 
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p314-t558 pages=314 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11256,10 +11046,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 315 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 315 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p315-t140 pages=315 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -11355,10 +11143,9 @@ Le CNES s’est vu confier par l’Etat la mise en œuvre du plan de relance spa
 
 - La partie « Innovation France » qui permettra au CNES la mise en œuvre de 5 volets en privilégiant la rapidité de mise en œuvre et les actions ayant l’impact le plus fort sur le secteur spatial. Elles concernent les tests du moteur à bas coût Prometheus, l’accélération de technologies d’avenir civiles et duales, le soutien à des projets collaboratifs d’envergure de Recherche et Développement Industriel dans les domaines des télécommunications et de l’observation, l’achat de services innovants valorisant des données, produits ou infrastructures spatiales auprès de start-up et PME et enfin au soutien de projets structurant l’écosystème français des activités nanosatellites.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p318-t680 pages=318-319 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p318-t680 pages=318-319 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11384,7 +11171,9 @@ Le programme P146 prévoit notamment le paiement de 174 M€ de crédits au cent
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p319-t507 pages=319 unite="(en ETPT)" -->
+<!-- tableau id=p319-t507 pages=319 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 662 | 2 657 |
@@ -11540,7 +11329,7 @@ L’indicateur 1.2 mesure la part des financements européens dans les recettes 
 ### INDICATEUR 1.1 – Production scientifique des instituts de recherche du programme
 
 <!-- tableau id=p326-t567 pages=326 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11605,10 +11394,8 @@ Disponibilité :
 
 Il convient de noter que la mesure de cet indicateur impose un délai de deux années supplémentaires par rapport aux indicateurs de production. D'une manière générale, la mesure d’un impact, quel qu’il soit, nécessite un délai minimal d’observation. Ici, par construction (citations recueillies à 2 ans), la valeur définitive de l’indicateur n’est disponible pour l’année n qu’au RAP de l’année n+2.
 
-### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
-
 <!-- tableau id=p327-t616 pages=327 -->
-JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
+- **Titre** : JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 | Établissement | 2020 › Prévision 2020 | 2020 › Exécution 2020 | 2021 › Prévision 2021 | 2021 › Prévision d’exécution 2021 | 2022 › Prévision 2022 | 2022 › Cible 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11638,7 +11425,7 @@ L’Université Gustave Eiffel avait maintenu pour 2020 l’objectif de 1,40 pub
 ### INDICATEUR 1.2 – Part des financements européens dans les ressources totales de recherche des instituts de recherche
 
 <!-- tableau id=p328-t558 pages=328 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11666,10 +11453,8 @@ Cet indicateur ne prend pas en compte la totalité des recettes des instituts de
 <!-- p. 329 -->
 <!-- entete-page: PLF 2022 Recherche dans les domaines de l'énergie du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 329 -->
 
-### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
-
 <!-- tableau id=p329-t150 pages=329 -->
-JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
+- **Titre** : JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 |  | Etablissement | 2020 › Prévision 2020 | 2020 › Exécution 2020 | 2021 › Prévision 2021 | 2021 › Prévision d’exécution 2021 | 2022 › Prévision 2022 | 2022 › Cible 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11704,7 +11489,7 @@ L’unique indicateur de cet objectif mesure le niveau de prise en compte par le
 ### INDICATEUR 2.1 – Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p330-t338 pages=330 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11770,10 +11555,8 @@ Mode de calcul :
 
 Part du financement des industriels dans le domaine des nouvelles technologies de l’énergie (NTE). Montant des prestations NTE divisé par la dotation NTE et les prestations NTE.
 
-### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
-
 <!-- tableau id=p331-t286 pages=331 -->
-JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
+- **Titre** : JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 | Sous indicateur 2.1.1 › Montant annuel des contrats de recherche détenus | Sous indicateur 2.1.1 › Établissement | 2020 › Prévision 2020 | 2020 › Exécution 2020 | 2021 › Prévision 2021 | 2021 › Prévision d’exécution 2021 | 2022 › Prévision 2022 | 2022 › Cible 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11799,7 +11582,7 @@ JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 <!-- /tableau -->
 
 <!-- tableau id=p331-t660 pages=331 -->
-Sous indicateur 2.1.2 2020 2021 2022
+- **Titre** : Sous indicateur 2.1.2 2020 2021 2022
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -11851,7 +11634,7 @@ Concernant l’IFPEN, cet indicateur est en hausse dans le budget pour 2021 par 
 ### INDICATEUR 2.2 – Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p333-t527 pages=333 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11888,7 +11671,7 @@ L’indicateur porte sur la maîtrise du déroulement de certains grands projets
 ### INDICATEUR 3.1 – Maîtrise du déroulement de certains grands projets du CEA
 
 <!-- tableau id=p334-t306 pages=334 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11944,7 +11727,7 @@ Le degré d’atteinte de cet objectif est mesuré par un indicateur portant sur
 ### INDICATEUR 4.1 – Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l'IFP EN
 
 <!-- tableau id=p335-t570 pages=335 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11990,7 +11773,7 @@ Il convient de s’assurer que l’IRSN maintienne un haut niveau d’expertise 
 ### INDICATEUR 5.1 – Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- tableau id=p336-t618 pages=336 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12031,7 +11814,7 @@ L’indicateur 6.3 porte sur le montant d’autofinancement par la filière de s
 ### INDICATEUR 6.1 – Part des crédits dédiés à la préparation technologique et au développement des avions de transport zéro émission ou ultra sobres
 
 <!-- tableau id=p337-t684 pages=337 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12058,7 +11841,7 @@ Le principe d’un effort orienté à 75% vers les avions de transport a été v
 ### INDICATEUR 6.2 – Nombre de brevets déposés dans le cadre des projets de R&D soutenus
 
 <!-- tableau id=p338-t311 pages=338 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12082,7 +11865,7 @@ La prévision de 75 brevets déposés sur l’année 2021 a été définie au vu
 ### INDICATEUR 6.3 – Montant d’autofinancement des dépenses de R&T de la filière aéronautique civile
 
 <!-- tableau id=p338-t646 pages=338 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12115,10 +11898,8 @@ Les prévisions 2021 et 2022 sur le montant d’autofinancement des dépenses de
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p340-t262 pages=340-341 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -12157,10 +11938,8 @@ Les prévisions 2021 et 2022 sur le montant d’autofinancement des dépenses de
 <!-- p. 341 -->
 <!-- entete-page: PLF 2022 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 341 -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p341-t238 pages=341 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -12201,10 +11980,8 @@ Les prévisions 2021 et 2022 sur le montant d’autofinancement des dépenses de
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p343-t263 pages=343 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -12228,10 +12005,8 @@ Les prévisions 2021 et 2022 sur le montant d’autofinancement des dépenses de
 | Total | 1 627 898 971 | 240 000 000 | 46 223 403 | 1 914 122 374 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p343-t690 pages=343-344 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -12261,10 +12036,8 @@ Les prévisions 2021 et 2022 sur le montant d’autofinancement des dépenses de
 <!-- p. 345 -->
 <!-- entete-page: PLF 2022 Recherche dans les domaines de l'énergie du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 345 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p345-t226 pages=345 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12285,10 +12058,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p346-t286 pages=346-347 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12340,20 +12111,16 @@ Il n'est pas prévu d'évolution de la maquette du programme en 2022.
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p348-t321 pages=348 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
 | 378 114 205 | 0 | 1 951 555 689 | 1 793 943 628 | 397 336 790 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p348-t437 pages=348 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2021 | CP 2022 › CP demandés sur AE antérieures à 2022 CP PLF CP FdC et AdP | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2022 | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2022 | CP au-delà de 2024 › Estimation des CP au-delà de 2024 sur AE antérieures à 2022 |
 | --- | --- | --- | --- | --- |
@@ -12377,10 +12144,8 @@ Pour l’exercice 2022, les crédits de soutien à la R&D aéronautique ouverts 
 
 ### ACTION 11,0 %
 
-### 11 – Recherche dans le domaine des risques
-
 <!-- tableau id=p350-t242 pages=350 -->
-11 – Recherche dans le domaine des risques
+- **Titre** : 11 – Recherche dans le domaine des risques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -12390,10 +12155,8 @@ Pour l’exercice 2022, les crédits de soutien à la R&D aéronautique ouverts 
 
 Cette action a pour but de développer la connaissance des risques industriels tels que le rayonnement ionisant ou les substances toxiques, par les travaux de recherche de l’Institut de radioprotection et de sûreté nucléaire (IRSN) et de l’Institut national de l’environnement industriel et des risques (INERIS). Les résultats obtenus permettent d’optimiser les systèmes de prévention des risques et de renforcer la qualité des activités d’expertise de ces deux organismes, en appui aux pouvoirs publics.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p350-t443 pages=350 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12538,10 +12301,8 @@ Sur la base des orientations données par le CICIAC (comité interministériel p
 
 ### ACTION 6,3 %
 
-### 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement
-
 <!-- tableau id=p356-t164 pages=356 -->
-12 – Recherche dans le domaine des transports, de la construction et de l'aménagement
+- **Titre** : 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -12557,10 +12318,8 @@ Cette action correspond au soutien financier de l’État aux activités de rech
 
 Dans leurs champs de compétences couvrant les domaines des transports, de la construction et de l’aménagement, les programmes de recherche des deux établissements mettent l’accent sur la prévention du changement climatique et l’adaptation à ses effets, sur la mise en œuvre de la transition énergétique et de la transition écologique ainsi que sur l’adaptation au vieillissement des ouvrages et des constructions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p356-t421 pages=356 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12668,10 +12427,8 @@ L’économie circulaire revêt un intérêt tout particulier pour la filière c
 
 ### ACTION 0,1 %
 
-### 13 – Recherche partenariale dans le développement et l'aménagement durable
-
 <!-- tableau id=p359-t246 pages=359 -->
-13 – Recherche partenariale dans le développement et l'aménagement durable
+- **Titre** : 13 – Recherche partenariale dans le développement et l'aménagement durable
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -12681,10 +12438,8 @@ L’économie circulaire revêt un intérêt tout particulier pour la filière c
 
 Cette action a pour but de financer l'Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (ANSES), qui lance des appels à projets dans le cadre du programme environnement, santé et travail.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p359-t411 pages=359 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12710,10 +12465,8 @@ Le PNREST a pour ambition de conduire les communautés scientifiques à produire
 
 ### ACTION 0,0 %
 
-### 14 – Recherche et développement dans le domaine de l'aéronautique civile
-
 <!-- tableau id=p360-t345 pages=360 -->
-14 – Recherche et développement dans le domaine de l'aéronautique civile
+- **Titre** : 14 – Recherche et développement dans le domaine de l'aéronautique civile
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -12740,10 +12493,8 @@ La construction aéronautique est un secteur à haute intensité technologique e
 
 Les effets de la politique de soutien à la recherche technologique aéronautique obéissent ainsi à des cycles économiques très particuliers : de 5 à 15 ans de recherche sont nécessaires avant d’en appliquer les résultats à un aéronef ou un équipement, qui sera ensuite produit puis commercialisé pendant deux, trois ou quatre décennies.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p361-t225 pages=361 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12791,10 +12542,8 @@ La durée des programmes de développement, et donc de l’échelonnement des pa
 
 ### ACTION 45,8 %
 
-### 15 – Charges nucléaires de long terme des installations du CEA
-
 <!-- tableau id=p362-t730 pages=362 -->
-15 – Charges nucléaires de long terme des installations du CEA
+- **Titre** : 15 – Charges nucléaires de long terme des installations du CEA
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -12807,10 +12556,8 @@ La durée des programmes de développement, et donc de l’échelonnement des pa
 
 L’action 15 « Charges nucléaires de long terme des installations du CEA » est suivie par la direction générale de l’énergie et du climat (DGEC). Elle retrace les crédits du programme concourant à la couverture des charges nucléaires de long terme du CEA pour les installations en exploitation ou à l’arrêt au 31 décembre 2009 et au financement des opérations de démantèlement et assainissement en cours.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p363-t237 pages=363 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12864,10 +12611,8 @@ Les principaux faits marquants prévus en 2022 sont les suivants :
 
 ### ACTION 26,0 %
 
-### 16 – Recherche dans le domaine de l'énergie nucléaire
-
 <!-- tableau id=p364-t372 pages=364 -->
-16 – Recherche dans le domaine de l'énergie nucléaire
+- **Titre** : 16 – Recherche dans le domaine de l'énergie nucléaire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -12877,10 +12622,8 @@ Les principaux faits marquants prévus en 2022 sont les suivants :
 
 Cette action a pour principal objectif de financer les activités de recherche du commissariat à l’énergie atomique et aux énergies alternatives (CEA) dans le domaine de l’énergie nucléaire.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p364-t536 pages=364 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12910,10 +12653,8 @@ La subvention prévue pour 2022 participe au financement des activités mentionn
 
 ### ACTION 10,8 %
 
-### 17 – Recherche dans le domaine des nouvelles technologies de l'énergie
-
 <!-- tableau id=p365-t469 pages=365 -->
-17 – Recherche dans le domaine des nouvelles technologies de l'énergie
+- **Titre** : 17 – Recherche dans le domaine des nouvelles technologies de l'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -12923,10 +12664,8 @@ La subvention prévue pour 2022 participe au financement des activités mentionn
 
 L’action 17 « Recherche dans le domaine des nouvelles technologies de l’énergie » est suivie par la direction générale de l’énergie et du climat (DGEC). Elle retrace les crédits du programme concourant à la couverture des actions de recherche menées par le CEA et par l’IFPEN pour les nouvelles technologies de l’énergie.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p365-t646 pages=365 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13021,10 +12760,8 @@ IFPEN conduit une politique de soutien au développement des PME et start-up par
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p369-t226 pages=369 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -13048,10 +12785,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p369-t638 pages=369 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13065,10 +12800,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 370 -->
 <!-- entete-page: 370 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p370-t140 pages=370 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -13117,10 +12850,9 @@ IFPEN contribue à la création de richesse et d’emplois, en soutenant la comp
 
 Partie intégrante d’IFPEN, IFP School, son école d’ingénieurs, forme des talents pour relever les défis techniques, économiques et environnementaux de la transition écologique. Rayonnant à l’international, IFP School propose à de jeunes diplômés des formations de niveau Master pour les métiers d’aujourd’hui et de demain dans les domaines de l'énergie, de l'automobile et de l'environnement.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p371-t735 pages=371-372 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p371-t735 pages=371-372 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -13138,7 +12870,9 @@ Le montant inscrit en PLF pour 2021 au titre de la subvention pour l'IFPEN étai
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p372-t355 pages=372 unite="(en ETPT)" -->
+<!-- tableau id=p372-t355 pages=372 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 771 | 1 800 |
@@ -13207,10 +12941,9 @@ Dans le domaine de la radioprotection, la montée des préoccupations dans le do
 <!-- p. 374 -->
 <!-- entete-page: 374 Recherche dans les domaines de l'énergie du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLF 2022 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p374-t150 pages=374 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p374-t150 pages=374 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -13229,7 +12962,9 @@ Le montant inscrit dans le 2022 au titre du programme 190 tient compte de la bai
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p374-t581 pages=374 unite="(en ETPT)" -->
+<!-- tableau id=p374-t581 pages=374 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 745 | 1 746 |
@@ -13368,7 +13103,7 @@ Il est souligné que la crise sanitaire et la crise économique associée vienne
 ### INDICATEUR 1.1 – Part du montant des contrats de recherche et des partenariats rapporté à l'ensemble des ressources consacrées à la recherche
 
 <!-- tableau id=p382-t189 pages=382 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13392,7 +13127,7 @@ Un taux de ressources propres en recherche légèrement inférieur à 50% est so
 ### INDICATEUR 1.2 – Bibliométrie des écoles
 
 <!-- tableau id=p382-t543 pages=382 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13415,7 +13150,7 @@ Le nombre de publications par équivalent-chercheur reste de très bon niveau. L
 ### INDICATEUR 1.3 – Coût unitaire de formation par étudiant
 
 <!-- tableau id=p383-t158 pages=383 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13437,7 +13172,7 @@ La croissance des effectifs en formation dans le cadre des contrats d’objectif
 ### INDICATEUR 1.4 – Taux d'insertion des diplômés dans les 6 mois suivant l'obtention du diplôme
 
 <!-- tableau id=p383-t464 pages=383 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13466,7 +13201,7 @@ L’innovation et l’intégration de nouvelles technologies dans les produits e
 ### INDICATEUR 2.1 – Impact des exonérations sociales octroyées aux JEI sur leur développement : écart entre la dynamique d’emploi des JEI sur les 4 premières années d’existence et celle d’entreprises similaires
 
 <!-- tableau id=p384-t338 pages=384 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13511,7 +13246,7 @@ Les valeurs les plus récentes de l’indicateur sont les suivantes :
 ### INDICATEUR 2.2 – Nombre de brevets déposés par an par les chefs de file bénéficiaires du Plan Nano2022
 
 <!-- tableau id=p385-t163 pages=385 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13547,10 +13282,8 @@ La prévision du nombre de brevets déposés pour les années 2021, 2022 et 2023
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p386-t262 pages=386 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -13560,10 +13293,8 @@ La prévision du nombre de brevets déposés pour les années 2021, 2022 et 2023
 | Total | 337 333 954 | 275 769 400 | 6 476 908 | 619 580 262 | 167 810 523 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p386-t406 pages=386 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -13578,10 +13309,8 @@ La prévision du nombre de brevets déposés pour les années 2021, 2022 et 2023
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p387-t263 pages=387 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -13591,10 +13320,8 @@ La prévision du nombre de brevets déposés pour les années 2021, 2022 et 2023
 | Total | 335 939 711 | 233 606 218 | 2 976 908 | 572 522 837 | 135 000 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p387-t406 pages=387 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -13607,10 +13334,8 @@ La prévision du nombre de brevets déposés pour les années 2021, 2022 et 2023
 <!-- p. 388 -->
 <!-- entete-page: 388 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p388-t226 pages=388 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13642,10 +13367,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p389-t425 pages=389 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p389-t425 pages=389 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -13663,10 +13387,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p391-t286 pages=391 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13682,10 +13404,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
 Aucun changement de périmètre du programme 192 n’est prévu en 2022.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p391-t596 pages=391 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13704,7 +13424,7 @@ Le programme 150 (« formations supérieures et recherche universitaire ») ab
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p392-t273 pages=392 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13713,7 +13433,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p392-t396 pages=392 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 |  |  | Consommation au 31/12/2021 | Consommation au 31/12/2021 | Prévision 2022 | Prévision 2022 | 2023 et après |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13725,10 +13445,8 @@ Génération CPER 2021-2027
 <!-- p. 393 -->
 <!-- entete-page: PLF 2022 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 393 -->
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p393-t178 pages=393 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -13744,10 +13462,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 | Totaux |  | 860 295 928 | 67 924 444 | 47 853 704 | 354 919 426 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p393-t530 pages=393 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -13765,10 +13481,8 @@ Les restes à payer au 31/12/2021 tiennent en particulier compte d'une bascule d
 
 ### ACTION 53,5 %
 
-### 01 – Organismes de formation supérieure et de recherche
-
 <!-- tableau id=p394-t242 pages=394 -->
-01 – Organismes de formation supérieure et de recherche
+- **Titre** : 01 – Organismes de formation supérieure et de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -13811,10 +13525,8 @@ Paris au périmètre de deux de ses écoles, Télécom Paris et Télécom SudPar
 
 Par ailleurs, l’action 1 finance le GIP Grande école du numérique (GIP GEN). Il a pour objectif de répondre aux besoins d’emplois dans le secteur du numérique et de favoriser l’insertion sociale et professionnelle des personnes éloignées de l’emploi, en particulier des jeunes décrocheurs, des femmes et des personnes issues des quartiers prioritaires de la politique de la ville (QPV), et plus largement tout public en reconversion. Il vise à structurer sur l’ensemble du territoire national une offre de formations labellisées et portées par les initiatives locales, préparant aux métiers du numérique ou permettant d’acquérir un socle professionnalisant de compétences numériques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p395-t299 pages=395 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13830,10 +13542,8 @@ Par ailleurs, l’action 1 finance le GIP Grande école du numérique (GIP GEN).
 
 ### ACTION 46,4 %
 
-### 02 – Soutien et diffusion de l'innovation technologique
-
 <!-- tableau id=p395-t535 pages=395 -->
-02 – Soutien et diffusion de l'innovation technologique
+- **Titre** : 02 – Soutien et diffusion de l'innovation technologique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -13896,10 +13606,8 @@ Les crédits totaux prévus pour le LNE en 2022 (fonctionnement, intervention et
 
 ### ACTION 0,1 %
 
-### 03 – Soutien de la recherche industrielle stratégique
-
 <!-- tableau id=p397-t376 pages=397 -->
-03 – Soutien de la recherche industrielle stratégique
+- **Titre** : 03 – Soutien de la recherche industrielle stratégique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -13954,10 +13662,8 @@ La dotation en AE correspond aux frais de gestion qui seront versés à Bpifranc
 
 Ces CP seront consacrés à solder plusieurs dispositifs mis en gestion extinctive tels que les projets des clusters du programme intergouvernemental européen Eurêka, les initiatives technologiques conjointes (ITC) et la R&D dite « stratégique sur le territoire » (maintien en France d’investissements technologiques ou de R&D internationalement mobiles), le programme Nano 2017 ainsi que les actions sectorielles ciblées de soutien à la R&D et à l'innovation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p398-t726 pages=398 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13981,10 +13687,8 @@ Les interventions du FCE étant destinées à des projets associant des partenai
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p400-t226 pages=400 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14012,10 +13716,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p400-t669 pages=400-401 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14030,10 +13732,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p401-t276 pages=401 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -14118,10 +13818,9 @@ Le passage aux Responsabilités et Compétences Élargies du groupe, effectif de
 <!-- p. 404 -->
 <!-- entete-page: 404 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2022 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p404-t150 pages=404 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p404-t150 pages=404 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14134,7 +13833,9 @@ FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p404-t373 pages=404 unite="(en ETPT)" -->
+<!-- tableau id=p404-t373 pages=404 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 215 | 230 |
@@ -14216,10 +13917,9 @@ Outre la préparation des nouveaux COP, l’année 2022 devrait être marquée p
 <!-- p. 407 -->
 <!-- entete-page: PLF 2022 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 407 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p407-t150 pages=407 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p407-t150 pages=407 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14238,7 +13938,9 @@ Des reports ont été constatés en début d'année sur les dotations en fonds p
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p407-t469 pages=407 unite="(en ETPT)" -->
+<!-- tableau id=p407-t469 pages=407 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 3 598 | 3 819 |
@@ -14311,10 +14013,9 @@ Enfin pour le secteur de la santé, le LNE contribuera à la politique de reloca
 
 1 Ensemble d’exigences et de procédures de contrôle imposées par l’État pour garantir la fiabilité de certains instruments de mesure afin d’assurer la protection du consommateur, la loyauté des échanges et la bonne application des lois et des règlements.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p409-t640 pages=409 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p409-t640 pages=409 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14340,7 +14041,9 @@ Les crédits de transfert étant enregistrés en compte de tiers, ils n’appara
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p410-t372 pages=410 unite="(en ETPT)" -->
+<!-- tableau id=p410-t372 pages=410 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 626 | 625 |
@@ -14416,7 +14119,7 @@ Il s’agit, dans le cadre d’une concertation et d’une coopération du minis
 ### INDICATEUR 1.1 – Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p413-t394 pages=413 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14452,10 +14155,8 @@ En ce qui concerne la cible 2023 et la prévision 2022, elles reflètent la pour
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p415-t262 pages=415 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -14466,10 +14167,8 @@ En ce qui concerne la cible 2023 et la prévision 2022, elles reflètent la pour
 | Total | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p415-t424 pages=415 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP attendus en 2022 |
 | --- | --- |
@@ -14485,20 +14184,16 @@ En ce qui concerne la cible 2023 et la prévision 2022, elles reflètent la pour
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p416-t263 pages=416 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p416-t363 pages=416 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2021 |
 | --- | --- |
@@ -14508,10 +14203,8 @@ En ce qui concerne la cible 2023 et la prévision 2022, elles reflètent la pour
 <!-- p. 417 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche duale (civile et militaire) Programme n° 191 417 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p417-t226 pages=417 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14525,10 +14218,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p418-t286 pages=418 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14552,20 +14243,16 @@ Le CNES bénéficiera de 118,7 M€, sous forme de subvention pour charges de se
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p419-t318 pages=419 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 0 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 0 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p419-t434 pages=419 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14577,10 +14264,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 0 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p419-t669 pages=419 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14594,10 +14279,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION %
 
-### 01 – Recherche duale en sciences du vivant
-
 <!-- tableau id=p420-t242 pages=420 -->
-01 – Recherche duale en sciences du vivant
+- **Titre** : 01 – Recherche duale en sciences du vivant
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -14615,10 +14298,8 @@ En 2022, l’effort de recherche se concentrera sur la détection et le diagnost
 
 ### ACTION %
 
-### 02 – Recherche duale en sciences et techniques de l'information et de la communication
-
 <!-- tableau id=p420-t585 pages=420 -->
-02 – Recherche duale en sciences et techniques de l'information et de la communication
+- **Titre** : 02 – Recherche duale en sciences et techniques de l'information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -14635,10 +14316,8 @@ En 2022, la recherche mettra l’accent sur les composants et technologies quant
 
 ### ACTION %
 
-### 03 – Recherche duale dans le domaine aérospatial
-
 <!-- tableau id=p421-t164 pages=421 -->
-03 – Recherche duale dans le domaine aérospatial
+- **Titre** : 03 – Recherche duale dans le domaine aérospatial
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -14660,10 +14339,8 @@ Des travaux concernant la surveillance de l’espace, les opérations de proximi
 
 ### ACTION %
 
-### 04 – Autres recherches et développements technologiques duaux
-
 <!-- tableau id=p421-t571 pages=421 -->
-04 – Autres recherches et développements technologiques duaux
+- **Titre** : 04 – Autres recherches et développements technologiques duaux
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -14734,10 +14411,8 @@ L'enseignement supérieur agricole s'insère dans les regroupements territoriaux
 <!-- p. 426 -->
 <!-- entete-page: 426 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p426-t182 pages=426 -->
-RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -14759,7 +14434,7 @@ RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 L’efficacité socio-économique de l’enseignement supérieur agricole et vétérinaire est appréciée notamment par le taux d’insertion professionnelle. Deux enquêtes sont lancées chaque année auprès des étudiants des deux dernières promotions pour déterminer le taux d'insertion des diplômés dans les 12 mois et dans les 24 mois suivant leur diplôme. INDICATEUR 1.1 – Taux d'insertion des diplômés
 
 <!-- tableau id=p427-t352 pages=427 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14807,7 +14482,7 @@ Les évaluations des différents temps d’activité étant recueillies auprès 
 ### INDICATEUR 2.1 – Coût unitaire de formation par étudiant pour l'Etat (cursus de référence)
 
 <!-- tableau id=p428-t334 pages=428 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14850,7 +14525,7 @@ Cet objectif est mesuré par l'indicateur « Nombre d’opérations collectives 
 ### INDICATEUR 3.1 – Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques par an
 
 <!-- tableau id=p429-t376 pages=429 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14892,10 +14567,8 @@ Il convient de noter que cet indicateur ne rend pas complètement compte de tout
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p431-t262 pages=431 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14904,10 +14577,8 @@ Il convient de noter que cet indicateur ne rend pas complètement compte de tout
 | Total | 238 091 238 | 73 884 805 | 49 138 286 | 21 384 305 | 382 498 634 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p431-t401 pages=431 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14921,10 +14592,8 @@ Il convient de noter que cet indicateur ne rend pas complètement compte de tout
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p432-t263 pages=432 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14933,10 +14602,8 @@ Il convient de noter que cet indicateur ne rend pas complètement compte de tout
 | Total | 228 454 481 | 70 032 302 | 48 605 768 | 15 157 704 | 362 250 255 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p432-t401 pages=432 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14948,10 +14615,8 @@ Il convient de noter que cet indicateur ne rend pas complètement compte de tout
 <!-- p. 433 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 433 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p433-t226 pages=433 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14987,10 +14652,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p434-t425 pages=434 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p434-t425 pages=434 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -14998,10 +14662,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total |  |  |  |  |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p434-t601 pages=434 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p434-t601 pages=434 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -15016,10 +14679,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p435-t286 pages=435 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15030,10 +14691,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p435-t501 pages=435 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15060,10 +14719,9 @@ Les mesures de transfert des crédits hors titre 2 concernent :
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p436-t220 pages=436 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p436-t220 pages=436 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15075,10 +14733,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | 2 807,00 | 0,00 | 0,00 | -0,33 | \+17,33 | \+12,00 | \+5,33 | 2 824,00 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p436-t448 pages=436 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p436-t448 pages=436 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15107,10 +14764,9 @@ Le nombre de primo recrutements ne peut qu'être estimé à ce stade. Il sera aj
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p437-t276 pages=437 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p437-t276 pages=437 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15119,7 +14775,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 2 807,00 | 2 824,00 | 0,00 | 0,00 | -0,33 | \+17,33 | \+12,00 | \+5,33 |
 <!-- /tableau -->
 
-<!-- tableau id=p437-t393 pages=437 unite="(en ETP)" -->
+<!-- tableau id=p437-t393 pages=437 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Opérateurs | \+16,00 | 2 775,00 |
@@ -15133,10 +14791,8 @@ La catégorie « Autres » correspond également à des personnels affectés dan
 
 Les estimations d'effectifs en ETP au 31/12/2022 ont été calculées sur la base des seuls moyens permanents projetés au 31/12/2021 dans le cadre des travaux de suivi de gestion (deuxième compte-rendu de gestion) auxquels sont appliqués les effets attendus des transferts et des impacts des schémas d'emplois du PLF 2022.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p437-t718 pages=437 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -15160,10 +14816,8 @@ Pour le cycle 2021-2022, les objectifs de recrutement ont été réévalués afi
 
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 "Conduite et pilotage des politiques de l'agriculture". Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme de la mission agriculture, alimentation, forêt et affaires rurales.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p438-t428 pages=438 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -15188,7 +14842,9 @@ Il est prévu un versement d'allocations d'aide au retour à l'emploi (ARE) à h
 
 (en millions d'euros)
 
-<!-- tableau id=p439-t119 pages=438-439 unite="(en millions d'euros)" -->
+<!-- tableau id=p439-t119 pages=438-439 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
 | Socle Exécution 2021 retraitée | 155,86 |
@@ -15238,10 +14894,8 @@ Pour les autres variations des dépenses de personnel, l'augmentation des presta
 <!-- p. 440 -->
 <!-- entete-page: 440 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p440-t136 pages=440 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15252,10 +14906,8 @@ COÛTS ENTRÉE-SORTIE
 | Enseignants | 35 699 | 40 308 | 58 117 | 30 146 | 34 039 | 49 250 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p440-t312 pages=440 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15281,7 +14933,7 @@ Au delà de ces mesures, le ministère de l'agriculture et de l'alimentation app
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p441-t273 pages=441 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2021 › Autorisations d'engagement | Consommation au 31/12/2021 › Crédits de paiement | Prévision 2022 › Autorisations d'engagement | Prévision 2022 › Crédits de paiement | 2023 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15291,7 +14943,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p441-t418 pages=441 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 |  |  | Consommation au 31/12/2021 | Consommation au 31/12/2021 | Prévision 2022 | Prévision 2022 | 2023 et après |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15299,7 +14951,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p441-t512 pages=441 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2022 | CP sur engagements à couvrir après 2022 |
 | --- | --- | --- |
@@ -15312,20 +14964,16 @@ Total des crédits de paiement pour ce programme
 <!-- p. 442 -->
 <!-- entete-page: 442 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p442-t178 pages=442 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
 | 8 222 157 | 0 | 220 087 891 | 132 390 612 | 7 359 436 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p442-t294 pages=442 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2021 | CP 2022 › CP demandés sur AE antérieures à 2022 CP PLF CP FdC et AdP | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2022 | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2022 | CP au-delà de 2024 › Estimation des CP au-delà de 2024 sur AE antérieures à 2022 |
 | --- | --- | --- | --- | --- |
@@ -15337,10 +14985,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 | Totaux | 139 887 735 | 6 241 782 | 3 563 729 | 2 073 586 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p442-t530 pages=442 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -15358,10 +15004,8 @@ La répartition des engagements non couverts entre ces deux ensembles dépendra 
 
 ### ACTION 89,7 %
 
-### 01 – Enseignement supérieur
-
 <!-- tableau id=p443-t242 pages=443 -->
-01 – Enseignement supérieur
+- **Titre** : 01 – Enseignement supérieur
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -15369,10 +15013,8 @@ La répartition des engagements non couverts entre ces deux ensembles dépendra 
 | Crédits de paiement | 234 939 988 | 103 512 183 | 338 452 171 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p443-t381 pages=443 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15516,10 +15158,8 @@ Dans le cadre du prochain contrat de plan État-région 2021-2027, le programme 
 
 ### ACTION 10,3 %
 
-### 02 – Recherche, développement et transfert de technologie
-
 <!-- tableau id=p446-t600 pages=446 -->
-02 – Recherche, développement et transfert de technologie
+- **Titre** : 02 – Recherche, développement et transfert de technologie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -15592,10 +15232,8 @@ Ils permettent :
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p449-t226 pages=449 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -15618,10 +15256,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p449-t616 pages=449 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15635,10 +15271,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 450 -->
 <!-- entete-page: 450 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p450-t140 pages=450 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -15677,10 +15311,9 @@ En 2022, l'ACTA et l'ACTIA animeront les réseaux, respectivement des instituts 
 <!-- p. 452 -->
 <!-- entete-page: 452 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2022 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p452-t150 pages=452 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p452-t150 pages=452 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -15710,7 +15343,9 @@ L'écart entre la subvention pour charges de service public inscrite dans le tab
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p453-t167 pages=453 unite="(en ETPT)" -->
+<!-- tableau id=p453-t167 pages=453 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : |  |  |
@@ -15762,10 +15397,9 @@ En 2020-2021, les effectifs d’étudiants dans les cursus de référence des é
 
 Les établissements publics d’enseignement supérieur sont principalement financés par l’action 01 « enseignement supérieur » du programme 142. Cette action permet de soutenir leur fonctionnement ainsi que leurs investissements. Par ailleurs, les établissements bénéficient de subventions destinées à favoriser la formation des étudiants par la recherche : ces financements sont attribués à des unités de recherche, soit relevant en propre des établissements, soit associées à des organismes de recherche, formant ainsi des unités mixtes de recherche (UMR) ; ces subventions sont inscrites sur l’action 2, « développement et transfert de technologie ».
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p454-t336 pages=454 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p454-t336 pages=454 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -15819,7 +15453,9 @@ Les établissements n'employant pas de fonctionnaires, ils ne sont pas redevab
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p455-t472 pages=455 unite="(en ETPT)" -->
+<!-- tableau id=p455-t472 pages=455 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 516 | 1 516 |

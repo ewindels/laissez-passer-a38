@@ -32,7 +32,6 @@ ANNUEL 2014 ANNUEL 2014 ANNUEL 2014 ANNUEL 2014
 # Les suites
 
 <!-- p. 3 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Sommaire
 
@@ -53,7 +52,6 @@ ANNUEL 2014 ANNUEL 2014 ANNUEL 2014 ANNUEL 2014
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Introduction
 
@@ -79,7 +77,6 @@ effectué en 2013 : l’indicateur synthétique des suites y est commenté ;
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 s’y ajoute un bilan plus approfondi du suivi, assorti de quelques éclairages particuliers.
 
@@ -130,7 +127,6 @@ Pour la deuxième catégorie (orange ; chapitre II), neuf exemples illustrent de
 − les facilités de circulation de la SNCF.
 
 <!-- p. 7 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 INTRODUCTION 7
 
@@ -141,7 +137,6 @@ Pour la troisième catégorie (rouge ; chapitre III), deux cas illustrent des si
 − la Chancellerie des universités de Paris.
 
 <!-- p. 9 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 1 Les recommandations et leurs suites
 
@@ -161,7 +156,6 @@ Qu’il s’agisse du contrôle des comptes et de la gestion d’un organisme pu
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ces observations, qui sont la matière des rapports3 de la Cour, expriment l’opinion finale qu’elle s’est collégialement forgée au terme d’une procédure d’enquête systématiquement contradictoire. D’abord formulée à titre provisoire, l’observation ne devient « définitive » qu’après avoir été contredite, au moins par écrit et souvent aussi par des auditions, avec les responsables publics concernés et, le cas échéant, d’autres personnes physiques ou morales mises en cause ou simplement consultées.
 
@@ -182,7 +176,6 @@ Compte tenu de l’extrême variété des plans de secours départementaux et du
 [^3]: 3 Le terme de « rapport » est entendu ici dans un sens générique, englobant les diverses productions (finales) de la Cour, dont les dénominations juridiques varient, notamment selon l’objet et les destinataires des productions.
 
 <!-- p. 11 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RECOMMANDATIONS ET LEURS SUITES 11
 
@@ -204,7 +197,6 @@ Plus récemment, cette obligation législative a été élargie et précisée (a
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour a donc organisé et systématisé en conséquence sa pratique des recommandations : désormais présentes dans la plupart des rapports, elles y sont formulées et présentées de façon normée, à l’appui des observations les plus importantes susceptibles de justifier une préconisation d’amélioration ou de réforme. Dans ce cadre, les recommandations sont également répertoriées dans une base de données.
 
@@ -225,7 +217,6 @@ Constatant que la politique volontariste de développement de la chirurgie ambul
 Depuis 2008, un guide pour la formulation des recommandations définit la façon dont elles doivent être élaborées et rédigées. La qualité des recommandations est en effet essentielle aussi bien pour leur appropriation et leur mise en œuvre par leurs destinataires que pour leur suivi. Parmi les critères de qualité des recommandations figurent
 
 <!-- p. 13 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RECOMMANDATIONS ET LEURS SUITES 13
 
@@ -247,7 +238,6 @@ Cette exigence d’objectivité est un des principes fondateurs de l’organisat
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 S’y ajoute une garantie spécifique et non moins essentielle : l’obligation de toujours fonder les opinions émises sur des critères d’appréciation précis, définis en dehors de la Cour et clairement affichés.
 
@@ -278,7 +268,6 @@ Le rôle de la Cour consiste à identifier, à mesurer et à expliquer les écar
 Les analyses d’ensemble des finances publiques s’inscrivent dans cette même approche systématique.
 
 <!-- p. 15 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RECOMMANDATIONS ET LEURS SUITES 15
 
@@ -298,7 +287,6 @@ En application du code des juridictions financières, les méthodes de contrôle
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## IV - La publication
 
@@ -329,7 +317,6 @@ Cette augmentation ne tient pas à ce que le nombre des travaux effectués par l
 Cette évolution s’inscrit dans la nouvelle mission constitutionnelle impartie à la Cour, telle que le législateur l’a déclinée, et qu’elle s’attache à progressivement mettre complètement en œuvre. D’autres types de
 
 <!-- p. 17 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RECOMMANDATIONS ET LEURS SUITES 17
 
@@ -351,7 +338,6 @@ L’examen par la Cour des suites données à ses interventions a longtemps repo
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 − au début de chaque contrôle, une analyse approfondie des suites
 
@@ -380,7 +366,6 @@ annuel, cette « présentation (étant) établie sur la base de(s) comptes rendu
 Si le texte de l’article ne mentionne que les « observations définitives », sans y associer formellement les recommandations, il ne fait cependant pas de doute que le suivi ainsi défini les englobe implicitement. L’article visant les observations des juridictions financières et l’obligation de suivi s’applique non seulement à la Cour
 
 <!-- p. 19 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RECOMMANDATIONS ET LEURS SUITES 19
 
@@ -408,7 +393,6 @@ Deux innovations doivent être soulignées. En premier lieu, les secrétaires g�
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## VI - Les effets
 
@@ -435,7 +419,6 @@ Les principales difficultés de l’exercice de suivi des recommandations tienne
 En particulier, l’une des limites rencontrées résulte de la variété des situations qu’est susceptible de recouvrir une mise en œuvre partielle : il peut s’agir soit d’une réforme décidée sur le principe, mais dont l’application effective demande des délais, la perspective étant alors celle d’une mise en œuvre totale, soit, au contraire, de la mise en place de quelques ajustements qui ne répondent que partiellement à la recommandation émise, sans que soit envisagée une complète mise en œuvre.
 
 <!-- p. 21 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RECOMMANDATIONS ET LEURS SUITES 21
 
@@ -446,7 +429,6 @@ En particulier, l’importance des recommandations, notamment sous l’angle de 
 Enfin, si la Cour porte une attention renforcée à la qualité de ses recommandations et à leurs suites, l’efficacité du suivi dépend également, pour une grande part, de l’implication des administrations et organismes concernés.
 
 <!-- p. 23 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 2 Les résultats 2013 du suivi des
 
@@ -468,14 +450,11 @@ L’indicateur est défini comme la part, dans les recommandations les plus sign
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### Évolution de l’indicateur de suivi des recommandations
 
-##### pour les trois dernières années
-
 <!-- tableau id=p024-t234 pages=24 -->
-pour les trois dernières années
+- **Titre** : pour les trois dernières années
 
 |  | 2011 (suivi 2011 des recommandations formulées en 2008, 2009 et 2010) | 2012 (suivi 2012 des recommandations formulées en 2009, 2010 et 2011) | 2013 (suivi 2013 des recommandations formulées en 2010, 2011 et 2012) | Progression du nombre de recommandations entre les suivis 2011 et 2013 |
 | --- | --- | --- | --- | --- |
@@ -491,7 +470,6 @@ En raison de l’augmentation du nombre des publications de la Cour, le nombre d
 La baisse du taux de suivi peut également résulter de l’amélioration des outils de suivi et de la vigilance accrue de la Cour lors de son suivi annuel systématique pour apprécier plus finement le degré réel de mise en œuvre des recommandations. Ainsi, la cotation « partiellement mise en œuvre », susceptible de recouvrir des situations très différentes, est désormais utilisée de manière moins systématique dans les cas où seules de premières mesures concrètes ont été prises ou sont en voie d’être prises.
 
 <!-- p. 25 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RÉSULTATS 2013 DU SUIVI DES RECOMMANDATIONS 25
 
@@ -517,7 +495,6 @@ La création du conseil national de l’évaluation du système scolaire (CNESS)
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 b) Les recommandations relatives au système français d’indemnisation du chômage partiel formulées dans le rapport public annuel 2011
 
@@ -536,7 +513,6 @@ publique au développement
 Certaines recommandations portent sur des politiques complexes qui impliquent une mobilisation au plus haut niveau. Dans son rapport sur l’aide publique au développement, la Cour avait constaté l’absence de pilotage, le véritable décideur étant au mieux les administrations de tutelle, sinon le principal opérateur, l’Agence française de développement (AFD). Elle a donc préconisé que les outils de coordination interministérielle soient réactivés, que les choix une fois effectués soient mis en œuvre et donnent lieu à un suivi. Ainsi le comité interministériel pour la coopération internationale de développement (CICID), qui ne
 
 <!-- p. 27 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RÉSULTATS 2013 DU SUIVI DES RECOMMANDATIONS 27
 
@@ -560,7 +536,6 @@ Quatre des recommandations formulées dans le rapport public thématique de janv
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 c) Le rapport public thématique de 2013 sur l’aide française à Haïti
 
@@ -581,7 +556,6 @@ Or il apparaît aujourd’hui que le modèle de répartition des moyens entre le
 Le ministère a, en outre, annoncé en 2013 la création d’une nouvelle école normale supérieure à Rennes, issue de l’antenne bretonne de l’école de Cachan, alors que la Cour avait, lors de son contrôle de l’école de Cachan en 2011, souligné les inconvénients d’une telle évolution et recommandé de « réexaminer le fondement stratégique de la
 
 <!-- p. 29 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RÉSULTATS 2013 DU SUIVI DES RECOMMANDATIONS 29
 
@@ -605,7 +579,6 @@ Le suivi annuel permet à la Cour, lorsqu’une recommandation s’y prête, de 
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Voici trois exemples d’économies potentielles ou effectivement réalisées.
 
@@ -624,7 +597,6 @@ La plupart des recommandations du rapport public thématique de 2010 sur le serv
 La facturation aux militaires des consultations hors service doit entrer en vigueur en 2015 pour un gain estimé à 6 M€ par an. Parmi les principales réalisations figurent, en outre, le regroupement mi-2011 à Lyon-Bron des écoles du service de santé des armées de Bordeaux et de Lyon, permettant de dégager des économies estimées par le service de santé des armées, fin 2013, à 86 équivalents temps plein, et à 18 M€ dont 6 M€ en fonctionnement.
 
 <!-- p. 31 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RÉSULTATS 2013 DU SUIVI DES RECOMMANDATIONS 31
 
@@ -660,7 +632,6 @@ adressés en 2012
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Après un an, 69 d’entre elles, soit près de 66 %, ont été totalement ou partiellement mises en œuvre.
 
@@ -679,7 +650,6 @@ Le nombre des recommandations figurant dans les rapports demandés par le Parlem
 Fin 2013, 277 d’entre elles, soit 63 %, ont été totalement ou partiellement mises en œuvre.
 
 <!-- p. 33 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES RÉSULTATS 2013 DU SUIVI DES RECOMMANDATIONS 33
 
@@ -693,14 +663,12 @@ En revanche, d’autres recommandations ne sont que faiblement suivies.  À titr
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le rapport de la Cour mettait en lumière la nécessité de passer de politiques juxtaposées à une politique renouvelée et coordonnée de lutte contre le tabagisme. La mission interministérielle de lutte contre les drogues et la toxicomanie (MIDLT) a été chargée de cette tâche, alors que la Cour a relevé à plusieurs reprises les faiblesses de son positionnement et de son action interministérielle.
 
 Enfin, le plan de contrôle de la réglementation relative au tabac n’a pas été élaboré : la rémunération des buralistes n’a pas été révisée et, si la consommation de tabac s’est nettement infléchie en 2013, cette évolution semble moins due à un relèvement de prix pratiqués, restés dans la ligne de ceux précédemment effectués, qu’à des modifications de consommation (diffusion des cigarettes électroniques).
 
 <!-- p. 35 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Chapitre I
 
@@ -711,7 +679,6 @@ Enfin, le plan de contrôle de la réglementation relative au tabac n’a pas é
 \2. Le régime additionnel de retraite des enseignants des établissements privés sous contrat : un redressement énergique à consolider
 
 <!-- p. 37 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 1 Les amendes de circulation et de stationnement routiers : des progrès
 
@@ -729,7 +696,6 @@ Comme dans son rapport public annuel de 2010, la Cour n’aborde ici que la gest
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Depuis 2010, le système de gestion a été fortement amélioré grâce à l’automatisation progressive des procès-verbaux, mais les modalités d’intervention des différents acteurs appellent encore des critiques.
 
@@ -752,7 +718,6 @@ Les services verbalisateurs étaient invités à disposer des mêmes application
 [^9]: 9 Au-delà, en ce qui concerne les contraventions de 5ème classe, les peines encourues sont l’amende et les peines privatives et restrictives de droits et de sanction-réparation.
 
 <!-- p. 39 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 39
 
@@ -776,7 +741,6 @@ Le nombre des amendes forfaitaires dressées n’est connu, plus d’un an aprè
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### 2 - La quasi-généralisation du procès-verbal électronique pour les policiers et les gendarmes
 
@@ -789,7 +753,6 @@ Dans la ligne d’une autre recommandation de la Cour, la généralisation du pr
 [^10]: 10 Le message d’infraction est une information numérique précisant la date, l’heure, le lieu et la nature de l’infraction, ainsi que le numéro d’immatriculation du véhicule et l’identité de l’agent verbalisateur.
 
 <!-- p. 41 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 41
 
@@ -809,7 +772,6 @@ Le nombre total d’amendes infligées en 2007 était de 33 millions, dont 26 mi
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 d’infractions constatées par des radars. En 2011, dernière année pour laquelle le nombre total d’amendes, recensé par la direction générale des collectivités locales, est disponible, celles infligées par « timbre amende » étaient au nombre de 23 millions et celles issues du système automatisé (radars et procès-verbaux électroniques) proche de 14 millions, soit environ 37 millions au total.
 
@@ -824,7 +786,6 @@ Il est donc souhaitable de généraliser l’emploi du procès-verbal électroni
 [^12]: 12 Fin 2012, la part du procès-verbal électronique dans l’activité de verbalisation, au sein de l’État, variait de 75 % (gendarmerie nationale) à 95 % (préfecture de police pour Paris). 13 La préfecture de police a expérimenté, de 2009 à 2012, le système hybride du traitement informatisé des procès-verbaux papier (TIPV), pour sanctionner à Paris, les infractions aux règles du stationnement payant. Toutefois, ce TIPV nécessitait la rédaction manuelle d’une carte maîtresse scannée pour produire un « message d’infraction ».
 
 <!-- p. 43 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 43
 
@@ -838,10 +799,8 @@ de l’application Win AF de la police nationale tant que celle-ci continue à v
 
 L’augmentation du nombre des radars, leur sophistication croissante14 et le déploiement du procès-verbal électronique (PVe) auprès des services verbalisateurs de l’État, ont conduit, surtout à partir de 2011, à une forte croissance des amendes issues du système automatisé (radars et PVe). En 2012, leur nombre a augmenté de 67 % par rapport à 2011. Les données de l’année 2013 montrent que cette progression continue. Une stabilisation est envisagée pour 2015, sauf en ce qui concerne les amendes établies par les polices municipales qui devraient être de plus en plus nombreuses à adopter le PVe. L’Agence nationale de traitement automatisé des infractions (ANTAI) prévoit que 39 millions d’avis de contravention issus du système automatisé seront envoyés en 2015, contre 23 millions en 2012.
 
-##### Tableau n° 1 : nombre d’avis de contravention (en millions)
-
 <!-- tableau id=p043-t486 pages=43 -->
-Tableau n° 1 : nombre d’avis de contravention (en millions)
+- **Titre** : Tableau n° 1 : nombre d’avis de contravention (en millions)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -849,7 +808,7 @@ Tableau n° 1 : nombre d’avis de contravention (en millions)
 | Radars et PVe | 6,93 | 8,32 | 8,57 | 10,74 | 13,77 | 23,04 | 28,37 |
 | Total | 32,88 | 33,38 | 34,46 | 35,28 | 36,95 | 38,81* | N D |
 
-* estimations Cour des comptes à partir de l’hypothèse que la verbalisation totale par les polices municipales est restée constante de 2011 à 2012.
+- **Note** : * estimations Cour des comptes à partir de l’hypothèse que la verbalisation totale par les polices municipales est restée constante de 2011 à 2012.
 <!-- /tableau -->
 
 N D : non disponible Source : Agence nationale de traitement automatisé des infractions (ANTAI) et direction générale des collectivités locales, retraitement Cour des comptes.
@@ -858,43 +817,37 @@ N D : non disponible Source : Agence nationale de traitement automatisé des inf
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Une forte augmentation des recettes
 
 Comme le montre le tableau suivant, le produit des amendes a augmenté de près de 10 % entre 2010 et 2012 ; il pourrait croître de 17 % d’ici 2014 selon les prévisions15. Entre 2010 et 2012, le produit des seules amendes forfaitaires issues du contrôle automatisé (radars) a augmenté de 32 %.
 
-##### Tableau n° 2 : recettes des amendes depuis 2010 (en M€)
-
 <!-- tableau id=p044-t291 pages=44 -->
-Tableau n° 2 :  recettes des amendes depuis 2010 (en M€)
+- **Titre** : Tableau n° 2 :  recettes des amendes depuis 2010 (en M€)
 
 | Années | 2010 | 2011 | 2012 | 2013* | 2014* |
 | --- | --- | --- | --- | --- | --- |
 | Total | 1 480 | 1 516 | 1 624 | 1 660 | 1 728 |
 | Dont amendes forfaitaires radars | 468 | 539 | 620 | 647 | 689 |
 
-* prévisions de recettes Source : documents budgétaires compte d’affectation spéciale – mission Contrôle de la circulation et du stationnement routiers
+- **Note** : * prévisions de recettes Source : documents budgétaires compte d’affectation spéciale – mission Contrôle de la circulation et du stationnement routiers
 <!-- /tableau -->
 
 L’augmentation des recettes est la conséquence de la hausse du nombre d’amendes et non de l’amélioration du taux de paiement global. Ce taux est calculé par la direction générale des finances publiques en rapportant le montant des amendes payées, aux stades forfaitaire et forfaitaire majoré, au montant des amendes émises. Il a régulièrement progressé depuis 2005 et a atteint un plafond en 2010. Il a légèrement diminué depuis. Les causes possibles en sont multiples : retards dans la réception de l’amende, situations d’insolvabilité plus fréquentes, solde bancaire insaisissable, etc.
 
-##### Tableau n° 3 : taux de paiement global des amendes depuis 2005
-
 <!-- tableau id=p044-t548 pages=44 -->
-Tableau n° 3 :  taux de paiement global des amendes depuis 2005
+- **Titre** : Tableau n° 3 :  taux de paiement global des amendes depuis 2005
 
 | Année | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | En % | 70,5 | 73,2 | 75,8 | 76,1 | 79,7 | 80,9 | 79,2 | 78,7 |
-<!-- /tableau -->
 
-Source : direction générale des finances publiques.
+- **Source** : direction générale des finances publiques.
+<!-- /tableau -->
 
 [^15]: 15 Réponses à des questions parlementaires sur le projet de loi de finances pour 2014.
 
 <!-- p. 45 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 45
 
@@ -912,7 +865,6 @@ Les économies en personnel sont un peu mieux connues. Si les gains de temps n�
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’estimation des gains en emplois pour l’État de l’introduction du
 
@@ -929,7 +881,6 @@ Si l’on ne prend en compte que les contestations selon les formulaires ad hoc,
 Parmi ces contestations, ne sont pas comptées celles où le destinataire de l’avis de contravention affirme ne pas être le conducteur et éventuellement en désigne un autre. Les désignations d’autres conducteurs représentent 25,6 % des contraventions relatives au franchissement de feux rouges et 21,4 % de celles relatives à la vitesse. Un nouvel avis de contravention est alors adressé aux conducteurs ainsi désignés.
 
 <!-- p. 47 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 47
 
@@ -955,7 +906,6 @@ Les radars ne fonctionnent pas à 100 % de leurs capacités. Leur taux de dispon
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Cette situation appelle des mesures de redressement sans tarder.
 
@@ -972,7 +922,6 @@ Le centre automatisé des infractions routières s’est efforcé de mieux analy
 [^19]: 19 Définis à l’article R. 311-1 du code de la route : véhicules des services de police, de gendarmerie, des douanes, de lutte contre l’incendie, d’intervention des unités mobiles hospitalières.
 
 <!-- p. 49 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 49
 
@@ -988,25 +937,22 @@ Globalement, la proportion des « messages d’infraction » suivis de l’émis
 
 ##### Tableau n° 4 : les résultats de la chaîne pénale dématérialisée
 
-##### (en millions)
-
 <!-- tableau id=p049-t535 pages=49 -->
-(en millions)
+- **Titre** : (en millions)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Messages d’infractions | 14,92 | 17,19 | 17,67 | 19,77 | 22,83 | 32,76 | 37,12 |
 | Avis de contravention | 6,93 | 8,32 | 8,57 | 10,74 | 13,77 | 23,04 | 28,37 |
 | Proportion : avis/messages | 46 % | 48 % | 49 % | 54 % | 60 % | 70 % | 76,4 % |
-<!-- /tableau -->
 
-Source : Agence nationale de traitement automatisé des infractions (ANTAI)
+- **Source** : Agence nationale de traitement automatisé des infractions (ANTAI)
+<!-- /tableau -->
 
 [^20]: 20 Pour les procès-verbaux électroniques établis par les agents de surveillance de Paris qui sont des fonctionnaires de la ville de Paris.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’accroissement de la part du procès-verbal électronique (PVe) dans la chaîne dématérialisée est un facteur important de cette amélioration globale qui est donc appelée à se poursuivre.
 
@@ -1023,7 +969,6 @@ Des progrès sont cependant attendus dans ce domaine avec l’entrée en vigueur
 [^21]: 21 Cette directive est applicable dans les pays membres de l’Union européenne, à l’exception du Royaume-Uni, de l’Irlande et du Danemark. 22 Seulement pour les infractions commises en Moselle et Meurthe-et-Moselle.
 
 <!-- p. 51 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 51
 
@@ -1047,7 +992,6 @@ S’agissant du changement d’adresse des titulaires de carte grise, une campag
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## IV - Des intervenants multiples mal coordonnés
 
@@ -1062,14 +1006,11 @@ Au sein de la police sont concernés des agents de la direction centrale de la s
 On peut estimer qu’en 2012, 31,5 % des amendes étaient relevées par le centre automatisé de constatation des infractions (radars) et, pour le reste, 36 % de la verbalisation par les polices municipales, 18,3 % par l’ensemble des agents de la préfecture de police, 8,2 % par la police nationale et 6 % par la gendarmerie nationale.
 
 <!-- p. 53 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 53
 
-##### Tableau n° 5 : répartition des contraventions dressées en 2012
-
 <!-- tableau id=p053-t191 pages=53 -->
-Tableau n° 5 :  répartition des contraventions dressées en 2012
+- **Titre** : Tableau n° 5 :  répartition des contraventions dressées en 2012
 
 | Par mode de verbalisation et services verbalisateurs | En millions | En % | Type d’infraction |
 | --- | --- | --- | --- |
@@ -1089,14 +1030,12 @@ Tableau n° 5 :  répartition des contraventions dressées en 2012
 | PVe | 10,81 | 27,8 % |  |
 | Timbre-amende | 15,77* | 40,7 % |  |
 
-* : estimations de la Cour des comptes à partir de l’hypothèse que la verbalisation totale par les polices municipales est restée constante de 2011 à 2012.
+- **Note** : * : estimations de la Cour des comptes à partir de l’hypothèse que la verbalisation totale par les polices municipales est restée constante de 2011 à 2012.
+- **Source** : ANTAI, gendarmerie nationale, police nationale, préfecture de police, direction générale des collectivités locales, retraitement Cour des comptes.
 <!-- /tableau -->
-
-Source : ANTAI, gendarmerie nationale, police nationale, préfecture de police, direction générale des collectivités locales, retraitement Cour des comptes.
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Une coordination insuffisante des acteurs
 
@@ -1117,7 +1056,6 @@ En outre, les informations utiles au pilotage de la procédure contraventionnell
 [^25]: 25 La Cour n’a pas encore contrôlé la gestion de cet établissement public. 26 Par le décret n° 2011-348 du 29 mars 2011.
 
 <!-- p. 55 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 55
 
@@ -1137,7 +1075,6 @@ Compte tenu de la mission qui lui est impartie par le décret du 15 mai 1975 rel
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## V - Des officiers du ministère public peu contrôlés
 
@@ -1158,7 +1095,6 @@ La relation étroite entretenue par l’officier du ministère public auprès du
 [^27]: 27 Conformément aux articles 37 et 44 du code de procédure pénale.
 
 <!-- p. 57 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 57
 
@@ -1178,7 +1114,6 @@ La situation s’est améliorée sans être totalement satisfaisante. Les donné
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Toutefois, et c’est paradoxal, le détail des annulations par catégories de véhicules qui avait été communiqué à la Cour pour les années 2006 et 2007 n’a pu être fourni pour les années récentes, ces statistiques n’étant plus tenues. Par ailleurs, l’officier du ministère public a décidé, pour une liste tenue à jour de véhicules administratifs considérés comme étant toujours en mission, d’abandonner systématiquement les poursuites en cas d’infractions aux règles de stationnement.
 
@@ -1193,7 +1128,6 @@ L’abandon en cours du « timbre amende », la mise en œuvre d’une procédur
 Or une comparaison des classements sans suite montre que leur proportion est très variable d’un officier à l’autre, sans justifications connues. Au niveau national, le taux de classement (nombre de contraventions classées rapporté aux nombres de contraventions émises) était d’environ 2,8 % en 201131. À Paris, il a fluctué depuis quatre ans entre 1,9 % et 2,8 %. Celui de l’officier du ministère public auprès du centre national de traitement de Rennes, qui, il est vrai, statue pour l’essentiel sur la recevabilité formelle, est particulièrement bas : en 2012, il porte sur 0,45 % des contraventions issues du contrôle automatisé. En revanche, les officiers du ministère public du lieu de domicile des requérants, saisis des courriers de contestation que leur transmet leur 31 Le nombre de contraventions classées rapportées au nombre de contraventions traitées par l’officier du ministère public est d’environ 10 %, selon les données du ministère de la justice.
 
 <!-- p. 59 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 59
 
@@ -1217,7 +1151,6 @@ La loi prévoit que le Gouvernement remettra, dans un délai d’un an, un rappo
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -1242,7 +1175,6 @@ La Cour formule les nouvelles recommandations suivantes :
 \7. demander aux procureurs de la République de contrôler régulièrement l’activité des officiers du ministère public de leur ressort et veiller à l’homogénéité des pratiques de ces derniers.
 
 <!-- p. 61 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -1258,7 +1190,6 @@ La Cour formule les nouvelles recommandations suivantes :
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 RÉPONSE DE LA GARDE DES SCEAUX, MINISTRE DE LA
 
@@ -1287,7 +1218,6 @@ Il convient de préciser par ailleurs que des données sur la réalité de ce co
 Il ressort enfin d'un rapport du parquet général de Caen du 21 novembre 2013 que des instructions ont déjà été données par le procureur général pour rappeler la nécessité de contrôler les services des OMP et solliciter les actions envisagées par les procureurs de la République :
 
 <!-- p. 63 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 63
 
@@ -1317,12 +1247,10 @@ Il en ressort ainsi un moindre taux de classement pour les amendes résultant de
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Enfin, les taux de classement ne tiennent pas compte de la nature des contraventions concernées. Il est donc possible que les différentes voies de traitement présentées ne concernent pas des contraventions comparables, des points de vue de la caractérisation de l'infraction ou de la reconnaissance de leur culpabilité par leur auteur, ce qui pourrait avoir un impact sur le taux de classement.
 
 <!-- p. 65 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 65
 
@@ -1342,7 +1270,6 @@ Néanmoins, compte tenu d'une part de la chute du taux de disponibilité des rad
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### MINISTRE DE L’INTÉRIEUR
 
@@ -1369,14 +1296,12 @@ En raison des vandalismes perpétrés en novembre 2013 à l'encontre du parc de 
 \2. S'agissant des observations portant sur le système d'immatriculation des véhicules, le ministère de l'intérieur a pris note de la recommandation de la Cour de lancer une campagne d'information du public pour rappeler les obligations de déclaration de changement de résidence.
 
 <!-- p. 67 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES AMENDES DE CIRCULATION ET DE STATIONNEMENT ROUTIERS : DES PROGRES DANS LA GESTION 67
 
 \3. Concernant l'activité et le fonctionnement de l'ANTAI, une mission a notamment été confiée à l'inspection générale de l'administration (IGA) pour examiner les synergies possibles avec l'agence nationale de traitement des titres sécurisés (ANTS). Les tutelles des deux opérateurs mènent par ailleurs ensemble un travail pour harmoniser leur pratique et en renforcer l'efficacité.
 
 <!-- p. 69 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 2 Le régime additionnel de retraite des enseignants des établissements privés
 
@@ -1396,7 +1321,6 @@ Par un référé d’août 2012, la Cour avait appelé l’attention des ministr
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## I - La situation financière devenue très
 
@@ -1415,7 +1339,6 @@ Le financement du régime ne repose pas sur un réel effort contributif des bén
 Toutefois ces agents n’ont pas subi de diminution de leur rémunération nette du fait de ce nouveau prélèvement. Son incidence a été neutralisée, en effet, par leur assimilation dans le même temps aux fonctionnaires pour ce qui concerne leur couverture maladie. Ils ont dès lors bénéficié comme ces derniers d’une réduction de 0,75 % de leur cotisation au régime général d’assurance maladie.
 
 <!-- p. 71 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME ADDITIONNEL DE RETRAITE DES ENSEIGNANTS DES ETABLISSEMENTS PRIVÉS SOUS CONTRAT : UN REDRESSEMENT ENERGIQUE A CONSOLIDER 71
 
@@ -1437,7 +1360,6 @@ Prises non sans paradoxe dans le contexte d’une révision majeure en 2003-2004
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Dans ces conditions un premier déficit est apparu dès 2012, obligeant à mobiliser les réserves du régime à un rythme conduisant à leur épuisement dès 2019.
 
@@ -1470,7 +1392,6 @@ pensionnés au titre des « droits gratuits » qui ont pu leur être attribués 
 Ces dispositions se traduiront, pour les personnes partant en retraite pendant l’année qui suit la mise en œuvre de ce texte, par une baisse moyenne du supplément de pension mensuelle dont ils pourront
 
 <!-- p. 73 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME ADDITIONNEL DE RETRAITE DES ENSEIGNANTS DES ETABLISSEMENTS PRIVÉS SOUS CONTRAT : UN REDRESSEMENT ENERGIQUE A CONSOLIDER 73 bénéficier de l’ordre de 100 € par mois, soit près des deux-tiers par rapport au montant moyen versé à leurs prédécesseurs.
 
@@ -1494,7 +1415,6 @@ Pour l’autre moitié des cas, correspondant à des enseignants aux indices inf
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La réforme intervenue en 2013 a nécessairement atténué l’effet compensatoire, voire surcompensatoire, du régime additionnel, mais sans qu’il ait été cherché à ce stade à en apprécier l’effet à cet égard.
 
@@ -1513,7 +1433,6 @@ La Cour formule ainsi les recommandations suivantes :
 \1. établir, selon une méthodologie rigoureuse, une comparaison des pensions moyennes des enseignants fonctionnaires et des maîtres contractuels de l’enseignement privé ayant eu des carrières équivalentes ; 2. en tirer les conséquences sur les niveaux adéquats de complément de pension.
 
 <!-- p. 75 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -1529,7 +1448,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU MINISTRE DE L’ÉDUCATION NATIONALE
 
@@ -1550,7 +1468,6 @@ Si la Cour estime ces travaux encore limités, je rappelle que les écarts de pe
 - des modes de calcul différents de la pension qui rendent très difficile, sinon impossible, une égalité parfaite : prise en compte de la rémunération brute d'activité des six derniers mois pour le public, du salaire annuel moyen des vingt-cinq meilleures années pour le privé (base) et de
 
 <!-- p. 77 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME ADDITIONNEL DE RETRAITE DES ENSEIGNANTS DES ETABLISSEMENTS PRIVÉS SOUS CONTRAT : UN REDRESSEMENT ENERGIQUE A CONSOLIDER 77 l’activité tout au long de la carrière par points acquis (partie complémentaire) ;
 
@@ -1572,7 +1489,6 @@ Je prends note de cette contradiction soulignée par la Cour. Toutefois, il m'ap
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU
 
@@ -1591,7 +1507,6 @@ Rappelées par la Cour dans son rapport public, les différentes mesures retenue
 La Cour note que la réforme devrait générer une baisse moyenne de la pension de 100 € par mois pour les personnes qui liquident à compter de septembre 2013. Cette baisse appelle quelques commentaires : l'écart relevé est en effet uniquement dû à la réduction des « droits gratuits » accordés par le régime, c'est-à-dire aux périodes antérieures à la création de ce dernier (en 2005) qui ouvrent droit à majoration de pension sans que les assurés aient pour autant cotisé au titre de ces mêmes périodes. La réforme vise ainsi à renforcer le caractère contributif du régime en réduisant les droits accordés sur des périodes non cotisées ; le taux de majoration des droits à pensions acquis pour ces périodes a ainsi été réduit de 8 % à. 2 %. Il faut 32 Prévu par le décret n° 2005-1233 du 30 septembre 2005, le régime a commencé à verser des compléments de pensions pour les personnes qui ont liquidé leurs retraites en 2006. 33 La dette actuarielle du régime correspond au niveau global des engagements financiers qui devront être honorés par le RAR sur le long terme.
 
 <!-- p. 79 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME ADDITIONNEL DE RETRAITE DES ENSEIGNANTS DES ETABLISSEMENTS PRIVÉS SOUS CONTRAT : UN REDRESSEMENT ENERGIQUE A CONSOLIDER 79 noter que l'effet de cette réduction devrait progressivement disparaître pour les assurés au fur et à mesure qu'ils acquièrent des périodes effectivement cotisées en RAR.
 
@@ -1607,12 +1522,10 @@ Si les règles actuelles présentent de nombreuses différences, leur caractère
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ainsi, même s'il était possible d'établir de façon objective un différentiel moyen de pension entre enseignants du publie et du privé, l'utilisation de ce différentiel pour majorer de manière uniforme les pensions, comme c'est aujourd’hui le cas, ne peut que conduire à accroître des écarts déjà existants entre situations individuelles.
 
 <!-- p. 81 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME ADDITIONNEL DE RETRAITE DES ENSEIGNANTS DES ETABLISSEMENTS PRIVÉS SOUS CONTRAT : UN REDRESSEMENT ENERGIQUE A CONSOLIDER 81
 
@@ -1623,7 +1536,6 @@ LE REGIME ADDITIONNEL DE RETRAITE DES ENSEIGNANTS DES ETABLISSEMENTS PRIVÉS SOU
 Je vous informe que je n’ai pas compétence sur ce sujet qui relève de mon collègue chargé de l’éducation nationale.
 
 <!-- p. 83 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Chapitre II
 
@@ -1648,7 +1560,6 @@ Je vous informe que je n’ai pas compétence sur ce sujet qui relève de mon co
 \9. Les facilités de circulation de la SNCF : une rationalisation à peine entamée
 
 <!-- p. 85 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 1 Les Terres australes et antarctiques françaises (TAAF) : une clarification à
 
@@ -1666,7 +1577,6 @@ La nouvelle enquête réalisée par la Cour pour les exercices 2004 à 2011 mont
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### Les Terres australes et antarctiques françaises (TAAF)
 
@@ -1685,7 +1595,6 @@ Les activités strictement économiques sont aujourd’hui, dans ces régions, n
 [^35]: 35 Les îles Éparses sont un ensemble de cinq îles : Bassas da India, Europa, Juan de Nova, Glorieuses, dans le canal du Mozambique, et Tromelin, située au nord de La Réunion. 36 Espace maritime sur lequel un État côtier exerce des droits souverains en matière d'exploration et d'usage des ressources.
 
 <!-- p. 87 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A POURSUIVRE 87
 
@@ -1705,7 +1614,6 @@ L’occupation de ces territoires, avec la logistique nécessaire, est indissoci
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### Carte des Terres australes et antarctiques françaises
 
@@ -1714,7 +1622,6 @@ Source : préfecture des Terres australes et antarctiques françaises (TAAF)
 Le territoire des TAAF a pour activité principale d’assurer la logistique (transports, énergie, infrastructures, hébergement, restauration, matériel médical) de la présence française dans ces régions. La convention de 2006 de répartition des tâches avec l’Institut Paul-Émile Victor (IPEV)38 précise que les TAAF en ont la responsabilité, l’IPEV étant notamment chargé des équipements nécessaires aux programmes de recherche. Le territoire est en outre compétent pour la gestion de la réserve naturelle créée en 2006. Il assure enfin diverses autres fonctions 38 Créé en 1992 sous le nom d’Institut français pour la recherche et la technologie polaire (IFRTP), l’IPEV est un groupement d’intérêt public regroupant neuf organismes, dont le CNRS et les ministères de la recherche et des affaires étrangères. Il met en œuvre des programmes scientifiques dans les régions polaires et subpolaires. Son budget est de 28 M€ environ, ses effectifs de 95 personnes (55 titulaires, 40 contractuels) auxquels il faut ajouter une quarantaine de volontaires du service civique.
 
 <!-- p. 89 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A POURSUIVRE 89
 
@@ -1736,7 +1643,6 @@ La loi du 21 février 2007 et son décret d’application du 11 septembre 2008 o
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 plusieurs domaines, les dispositions législatives et réglementaires françaises sont applicables de plein droit, ce qui permet de faire bénéficier  le territoire d’un cadre juridique plus stable.
 
@@ -1753,7 +1659,6 @@ Dans son rapport public annuel de 2006, la Cour s’était inquiétée de l’av
 [^40]: 40 Il est composé de 13 titulaires et 13 suppléants (parlementaires, représentants des ministères concernés et personnalités qualifiées). 41 Croisière organisée en l’an 2000, où les passagers ont voyagé gratuitement.
 
 <!-- p. 91 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A POURSUIVRE 91
 
@@ -1771,7 +1676,6 @@ Au total, la situation financière de la collectivité s’est consolidée. L’
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## III - Une logistique à mieux gérer
 
@@ -1794,7 +1698,6 @@ Depuis le rapport public de la Cour de 2006, des efforts ont été faits pour di
 [^44]: 44 Ce navire a pour caractéristique d’être multi-usage : navire océanographique très sophistiqué, petit paquebot pour 110 personnes, cargo pouvant transporter 4000 tonnes de marchandises, pétrolier d'une capacité de 1 600 m3, porte hélicoptère.
 
 <!-- p. 93 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A POURSUIVRE 93
 
@@ -1812,7 +1715,6 @@ Une réflexion plus large serait nécessaire, impliquant les autorités de tutel
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -1829,7 +1731,6 @@ Tout en prenant acte des progrès accomplis, la Cour formule les recommandations
 \2. en matière logistique, procéder à une clarification juridique et à une mise en concurrence des prestataires ; inventorier et mettre en œuvre les possibilités de mutualisation entre les TAAF et l’IPEV.
 
 <!-- p. 95 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -1843,7 +1744,6 @@ Tout en prenant acte des progrès accomplis, la Cour formule les recommandations
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU
 
@@ -1854,7 +1754,6 @@ Nous prenons note avec satisfaction des conclusions apportées par la Cour sur l
 Nous accueillons par ailleurs avec intérêt les recommandations formulées, et nous partageons notamment les préoccupations de la Cour sur l'application du code des marchés publics dans le territoire.
 
 <!-- p. 97 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A POURSUIVRE 97
 
@@ -1866,7 +1765,6 @@ Ce rapport n’appelle pas d’observation particulière de ma part.
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU MINISTRE DES OUTRE-MER
 
@@ -1883,7 +1781,6 @@ S’agissant des relations entre les TAAF et l’IPEV, je souhaite rappeler que 
 Par ailleurs, comme le souligne la Cour, les deux organismes n’ont pas les mêmes périmètres géographiques et leurs missions sont bien différentes. En matière de logistique, leurs métiers sont certes proches, mais sont organisés de manière complémentaire. A ce titre, les relations entre les deux entités ont été affinées par la signature d’une nouvelle convention de gestion en 2013, qui concrétise la volonté commune d’assurer au meilleur coût le développement de la présence française dans ces territoires isolés.
 
 <!-- p. 99 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A POURSUIVRE 99
 
@@ -1893,7 +1790,6 @@ Tels sont les éléments que je souhaite apporter à la Cour.
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉFET, ADMINISTRATEUR SUPÉRIEUR DES
 
@@ -1904,7 +1800,6 @@ Tels sont les éléments que je souhaite apporter à la Cour.
 J’ai l’honneur de vous faire savoir que ce document n’appelle aucune observation de ma part.
 
 <!-- p. 101 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A POURSUIVRE 101
 
@@ -1915,7 +1810,6 @@ LES TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF) : UNE CLARIFICATION A PO
 Je vous informe que l’Institut polaire français Paul-Émile Victor ne souhaite pas apporter de réponse sur ce rapport.
 
 <!-- p. 103 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 2 La gestion des déchets ménagers : des
 
@@ -1945,7 +1839,6 @@ maîtrisée (+ 6 % par an), tout en étant insuffisamment mesurés ; le mode de 
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour et les chambres régionales des comptes avaient émis 30 recommandations portant sur l’organisation territoriale, la connaissance des coûts et la mesure de la performance ainsi que sur les modes de financement.
 
@@ -1972,7 +1865,6 @@ L’autorité organisatrice du service public gérant les déchets ménagers et 
 Les collectivités locales consacraient en 2010 plus de 6,7 Md€ à la collecte et au traitement des déchets des ménages, ainsi que des déchets assimilés (déchets des entreprises collectés avec les déchets ménagers) et
 
 <!-- p. 105 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 105
 
@@ -1992,7 +1884,6 @@ Cette directive a été transposée en droit national par l’ordonnance du 17 d
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le plan d’action national déchets 2009-2012, issu des Grenelle de l’environnement I et II de 2009 et 2010, a fixé plusieurs objectifs :
 
@@ -2023,7 +1914,6 @@ Les chiffres de la collecte48 corroborent cette évolution : baisse des ordures 
 [^48]: 48 Source Agence de l’environnement et de la maîtrise de l’énergie (ADEME).
 
 <!-- p. 107 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 107
 
@@ -2055,7 +1945,6 @@ La législation offre aux communes et à leurs groupements le choix entre trois 
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En 2012, plus de 97 % des communes françaises (regroupant près de 97 % de la population) ont prélevé, directement ou par l’intermédiaire d’une structure intercommunale, une taxe ou une redevance d’enlèvement des ordures ménagères. Le financement par la taxe est prédominant : il couvre plus des deux-tiers des communes et près de 90 % de la population.
 
@@ -2070,7 +1959,6 @@ Face à la difficulté de mesurer statistiquement les flux financiers liés aux 
 [^50]: 50 Le principe de la responsabilité élargie du producteur (REP) consiste, pour l’essentiel, à faire supporter par les producteurs une responsabilité significative pour la gestion des déchets issus des produits qu’ils ont mis sur le marché, notamment les coûts liés au recyclage. Les éco-organismes assurent la gestion financière et/ou organisationnelle de ce dispositif par grandes filières (emballages, verre, etc.).
 
 <!-- p. 109 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 109
 
@@ -2088,7 +1976,6 @@ Les coûts techniques en euros par habitant ont même baissé de 5 % sur la mêm
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La hausse de 7 % à  10 % de la TVA sur la collecte et le traitement à compter du 1er janvier 2014 pourrait se traduire pour les collectivités assujetties par une augmentation mécanique des coûts.53
 
@@ -2107,7 +1994,6 @@ Une première série de recommandations visait à enrichir le contenu des plans 
 Le code de l’environnement a fait l’objet de plusieurs modifica-tions qui vont dans le sens des préconisations de la Cour. Son nouvel article R. 541-1454 rend obligatoire un état des lieux de la planification, dans lequel s’intègre naturellement un descriptif des modalités de gestion des déchets mises en place par les collectivités compétentes. Cet état des lieux peut conduire à évaluer la pertinence de l’organisation territoriale 53 La fiscalité sur les déchets représente environ 1 Md€ de recettes pour l’État en 2012 (taxe générale sur les activités polluantes (TGAP), TVA et frais d’assiette et de recouvrement de la taxe d'enlèvement des ordures ménagères (TEOM). 54 Décret du 11 juillet 2011.
 
 <!-- p. 111 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 111
 
@@ -2127,7 +2013,6 @@ En revanche, le transfert de la compétence « traitement » à une seule collec
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Quant au recensement des bonnes pratiques, sans être obligatoire, il se développe sous l’impulsion de l’ADEME ou d’associations d’élus.
 
@@ -2146,7 +2031,6 @@ Une dernière série de recommandations avait pour objectif de renforcer le rôl
 S’il a été remédié aux principales irrégularités constatées en matière d’organisation de la gestion du service public des déchets, les préconisations visant à renforcer le rôle de l’État n’ont globalement pas
 
 <!-- p. 113 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 113
 
@@ -2170,7 +2054,6 @@ La loi dite Grenelle I du 3 août 2009 prévoit que « la redevance d’enlèvem
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La tarification incitative est une contribution au financement du service dont le montant exigé des usagers varie selon l’utilisation réelle du service. Elle peut désormais s’appliquer aussi bien à la redevance qu’à la taxe d’enlèvement des ordures ménagères.
 
@@ -2181,7 +2064,6 @@ La loi de finances pour 2012 a comblé cette lacune en introduisant dans le code
 Selon l’ADEME, qui soutient le dispositif par des aides aux collectivités locales, le développement de la tarification incitative est notable. À la fin 2012, 190 collectivités appliquent une tarification incitative pour une population couverte de 4,2 millions d’habitants (contre 600 000 avant 2009). Néanmoins, seuls 6,5 % de la population française sont aujourd’hui couvertes par une telle tarification, alors que la loi du 3 août 2009 imposait une généralisation de la tarification incitative d’ici à 2014. Les réticences viennent, notamment, de ce que la collectivité locale doit créer et entretenir le fichier des usagers, émettre et recouvrer les factures, recevoir les questions et réclamations des usagers et y répondre.
 
 <!-- p. 115 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 115
 
@@ -2205,7 +2087,6 @@ Cette possibilité existe déjà, à condition que les recettes de la redevance 
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## II - Des insuffisances persistantes
 
@@ -2234,7 +2115,6 @@ Quant à la seconde recommandation sur le développement des bonnes pratiques, e
 L’élaboration des nouveaux schémas départementaux de coopération intercommunale, en application de la loi de réforme des
 
 <!-- p. 117 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 117
 
@@ -2260,7 +2140,6 @@ La Cour proposait de compléter ce décret en y incluant de nouveaux indicateurs
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’article R. 541-14-II et III du code de l’environnement prévoit désormais que le suivi des objectifs départementaux de prévention et de gestion des déchets relève de l’autorité planificatrice et doit être décliné dans les plans par des indicateurs spécifiques. Quant aux données sur les nuisances et les risques professionnels, elles sont normalement prises en compte dans les rapports prévus aux articles R. 125-1 et suivants du code.
 
@@ -2285,7 +2164,6 @@ d’évaluation de l’efficacité des services de gestion des déchets par l’
 Ces recommandations n’ont pas été mises en œuvre, même si l’ADEME et le ministère chargé de l’environnement renforcent le suivi de la politique des déchets au regard, notamment, des objectifs nationaux et communautaires.
 
 <!-- p. 119 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 119
 
@@ -2305,7 +2183,6 @@ On peut objecter que les objectifs quantitatifs des projets de prévention en co
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 que l’évaluation précise de la portée potentielle des actions de maîtrise des flux de déchets (prévention et valorisation) reste nécessaire pour affiner ce genre de projections. De même, au-delà de la notion d’autonomie, il convient de considérer la situation de chaque territoire départemental dans son environnement pour appréhender les risques réels de pénuries. À cet égard, l’équilibre actuel repose sur une vingtaine de zones de coopération et de mutualisation d’installations entre plusieurs départements. D’après l’ADEME, au regard des perspectives d’évolution du niveau d’autonomie de ces zones d’équilibre, 16 % des départements apparaissent exposés à une possible carence de solution pour compenser leur probable déficit de capacité à l’horizon 2020.
 
@@ -2320,7 +2197,6 @@ Aucune des deux mesures fiscales proposées par la Cour en 2011 pour lutter cont
 La mise en œuvre d'incitations financières comme le relèvement de la TGAP appliquée aux transports de déchets au-delà d’une certaine
 
 <!-- p. 121 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 121
 
@@ -2342,7 +2218,6 @@ Par ailleurs, la Cour suggérait en 2011 d’identifier les collectivités qui, 
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour ne peut que rappeler la nécessité d’une mise en cohérence des régimes de la taxe et de la redevance, de la mise en place de mécanismes incitatifs tant pour la taxe que pour la redevance, et de la généralisation de la redevance spéciale. __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -2365,7 +2240,6 @@ cardinal de l’organisation  territoriale : chaque département devrait
 [^59]: 59 Source : ministère de l’écologie, du développement durable et de l’énergie. 60 Tableau de bord 2012 de la prévention de la production des déchets (juin 2013).
 
 <!-- p. 123 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 123
 
@@ -2395,7 +2269,6 @@ Pour l’État, l’ADEME et les collectivités :
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Annexe
 
@@ -2462,7 +2335,6 @@ E. P. C. I.
 Source : Cour de comptes
 
 <!-- p. 125 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -2476,10 +2348,8 @@ Source : Cour de comptes
 - Président de l’association AMORCE — p. 148
 <!-- /sommaire -->
 
-## Destinataires n’ayant pas répondu
-
 <!-- tableau id=p125-t536 pages=125 -->
-Destinataires n’ayant pas répondu
+- **Titre** : Destinataires n’ayant pas répondu
 
 |  |
 | --- |
@@ -2489,7 +2359,6 @@ Destinataires n’ayant pas répondu
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU
 
@@ -2504,7 +2373,6 @@ En particulier, nous souscrivons pleinement aux recommandations de la Cour porta
 S'agissant des recommandations relatives à la fiscalité associée aux déchets, le Gouvernement a saisi, par un courrier conjoint du Ministre de l'Ecologie, du développement durable et de l’énergie et du Ministre délégué auprès du ministre de l'économie et des finances, chargé du budget en date du 28 octobre 2013, le Comité pour la Fiscalité Ecologique pour rendre un avis, en lien avec le Conseil National des Déchets, sur la détermination d'une trajectoire de taux de taxe générale sur les activités polluantes (TGAP) pesant sur les déchets mis en décharge et incinérés à horizon 2020, sur la mise en place d'une contribution financière à la gestion de fin de vie des produits non recyclables ainsi que sur la question de la « tarification incitative ».
 
 <!-- p. 127 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 127
 
@@ -2528,7 +2396,6 @@ De même, l'idée, développée dans le rapport, selon laquelle la « descriptio
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Recommandation n° 3 : « définir rapidement par décret les modalités de la prise en charge des déchets assimilés par le service public et généraliser l'assujettissement des entreprises à la redevance spéciale »
 
@@ -2547,7 +2414,6 @@ Dès lors qu'elles choisissent d'instituer la redevance d'enlèvement des ordure
 Si elles optent pour un financement par la taxe d'enlèvement des ordures ménagères, les collectivités ont la faculté, s'agissant d'un service à caractère administratif, d'en individualiser la gestion par la création d'une régie (article L. 1412-2 du CGCT) dotée de la seule autonomie financière (article R. 2221-69 du CGCT) et faisant l'objet d'un budget distinct du budget principal.
 
 <!-- p. 129 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 129
 
@@ -2569,14 +2435,12 @@ L'ADEME, de par son action d'accompagnement et d'aide financière aux collectivi
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Il convient .désormais d'analyser le retour d'expérience des collectivités territoriales qui se sont inscrites dans cette démarche avant d'envisager toute généralisation.
 
 Tels sont les éléments que je tenais à porter à votre connaissance.
 
 <!-- p. 131 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 131
 
@@ -2594,7 +2458,6 @@ Sur les recommandations 1et 2 :
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le code de l'environnement organise aujourd'hui les répartitions entre échelons pour la planification et le traitement.
 
@@ -2613,7 +2476,6 @@ Ce deuxième point est étroitement lié au premier. Si les plans devenaient pre
 Il est toutefois souhaitable, dans le contexte actuel des plans, que les services de l'État soient présents auprès des collectivités pour les appuyer dans leur rôle de planification. Les services transmettent à l'autorité compétente tous les documents en leur possession susceptibles de faciliter le travail d'élaboration du plan, en particulier les informations sur les
 
 <!-- p. 133 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 133
 
@@ -2645,7 +2507,6 @@ Les conclusions de la Conférence environnementale reprennent cette préconisati
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Sur les recommandations 6 et 7
 
@@ -2670,7 +2531,6 @@ Sur la recommandation 8
 La feuille de route de la Conférence environnementale acte qu' « un observatoire national annuel dématérialisé des coûts et financements de la gestion des déchets sera produit par l’ADEME ».
 
 <!-- p. 135 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 135
 
@@ -2680,7 +2540,6 @@ Ces conclusions vont donc dans le sens de la recommandation de la Cour.
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 RÉPONSE DE LA MINISTRE DE LA RÉFORME DE L’ÉTAT, DE
 
@@ -2703,7 +2562,6 @@ Toute disposition conférant un caractère prescriptif à  un plan d'une collect
 De même, l'idée, développée dans le rapport, selon laquelle la « description de l'organisation de la gestion [des] déchets [non dangereux]», rendue obligatoire par l’article R. 541-14 du code de l’environnement pourrait conduire à « évaluer la pertinence de l'organisation territoriale
 
 <!-- p. 137 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 137
 
@@ -2727,7 +2585,6 @@ Si elles optent pour un financement par la taxe d'enlèvement des ordures ménag
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En outre, la nomenclature comptable des communes prévoit des imputations comptables spécifiques pour les redevances d'enlèvement des ordures et des déchets comme pour la taxe d'enlèvement des ordures ménagères et un code fonctionnel particulier pour la collecte et le traitement des ordures ménagères.
 
@@ -2746,7 +2603,6 @@ Recommandation  n° 7 : « encourager les collectivités à mettre en
 place une part incitative dans le financement du service public de gestion des déchets ménagers »
 
 <!-- p. 139 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 139
 
@@ -2758,7 +2614,6 @@ Tels sont les éléments que je tenais à porter à votre connaissance.
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 RÉPONSE DU PRÉSIDENT DE L’ASSEMBLÉE DES
 
@@ -2779,7 +2634,6 @@ L’AdCF estime que l’amélioration de la connaissance des coûts de gestion d
 La comptabilité des collectivités locales est avant tout orientée vers le suivi des engagements de nature comptable, sa dimension analytique est faible. L’AdCF, comme le suggère la Cour, considère que des outils de suivi spécifique doivent être développés mettant en relation suivi financier et analyse qualitative. A ce titre, le développement du référentiel des coûts de
 
 <!-- p. 141 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 141
 
@@ -2799,7 +2653,6 @@ L’AdCF considère que ce rehaussement qui s’appliquera à compter du 1er jan
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Concernant la TGAP, l’AdCF a regretté que les nouveaux tarifs de TGAP s’appliquent dès la première tonne incinérée et non à partir d’un seuil minimum à définir (le tonnage moyen par exemple). Cette décision contribue à renchérir sensiblement le coût de gestion du service alors qu’il n’y a pas d’alternative actuellement à l’incinération pour un volume incompressible de déchets. L’AdCF note également qu’en contrepartie des hausses de TGAP, le gouvernement s’était engagé à renforcer les obligations des éco-organismes dans le financement des filières de recyclage et à restituer intégralement le produit de la nouvelle TGAP aux collectivités pour financer leurs plans de prévention et de gestion des déchets. A ce jour, l’objectif de montée en puissance des éco-organismes dans le financement du service n’est pas atteint et l’affectation initiale à l’Ademe du produit de la nouvelle taxe est exposée à des régulations budgétaires ou à d’autres affectations.
 
@@ -2814,7 +2667,6 @@ Comme la Cour, l’AdCF constate que la mise en œuvre de la TEOM incitative pro
 [^62]: 62 La loi de finances pour 2009 a multiplié par 4 le taux de TGAP sur la mise en décharge entre 2008 et 2015. Pour les décharges ne bénéficiant d’aucune modulation, la TGAP est ainsi passée de 10,03 €/T de déchet stocké à 40 €/T. Pour les incinérateurs qui ne bénéficient d’aucune modulation, la TGAP est fixée à 7 €/T de déchets incinérés en 2009 pour atteindre un taux de 14 €/T à compter de 2013.
 
 <!-- p. 143 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 143
 
@@ -2834,7 +2686,6 @@ En matière de financement, la Cour souligne la nécessité de poursuivre la mis
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’AdCF suggère également que soit organisé avec le Ministère des finances et la DGCL un groupe de travail relatif aux implications (assise sur le foncier bâti) de la révision des valeurs locatives sur la TEOM, tant pour les locaux commerciaux (mise en place des nouvelles assiettes en 2015) que pour les locaux d’habitation.
 
@@ -2851,7 +2702,6 @@ Comme le note la Cour, cette compétence est marquée par des objectifs ambitieu
 La loi de réforme des collectivités territoriales de décembre 2010, ainsi que la récente loi relative à la modernisation de l’action publiques et à l’affirmation des métropoles vont susciter un mouvement de refonte de
 
 <!-- p. 145 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 145
 
@@ -2867,7 +2717,6 @@ Enfin, en matière de planification des installations de traitement des déchets
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’AGENCE DE L’ENVIRONNEMENT ET DE LA MAÎTRISE DE L’ÉNERGIE
 
@@ -2892,7 +2741,6 @@ Je tiens à vous confirmer notre entière mobilisation autour de ces objectifs, 
 -le travail en cours, porté par l'agence, d'actualisation du « guide de mise en œuvre du rapport du maire », qui répondra au double objectif de renforcement de la visibilité des indicateurs sur les coûts et d'amélioration de l'information auprès du grand public.
 
 <!-- p. 147 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 147
 
@@ -2900,7 +2748,6 @@ Vous trouverez en annexe deux remarques sur des données citées dans le rapport
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’ASSOCIATION AMORCE
 
@@ -2911,7 +2758,6 @@ Nous notons également avec beaucoup d'intérêt votre message en faveur du dév
 Nous regrettons néanmoins l'absence de considération sur l'augmentation régulière de la fiscalité nationale sur les déchets (TVA, TGAP, Prélèvement de TEOM...) qui représente désormais avec l'augmentation de la TVA de 5,5 à 10 % entre 2012 et 2014 sur la collecte et le traitement des déchets, près de 25 % de coût de gestion des déchets. Nous nous permettons également d'insister sur le coût supplémentaire que constitue le renforcement des normes sur les déchèteries, les installations de compostage, de valorisation énergétique ou encore les centres de stockage. Nous souhaitons également mettre en exergue, les importants retards subis dans la mise en œuvre des mesures du Grenelle de l'Environnement qui devaient apporter de nouveaux financements aux collectivités en compensation des nouvelles contraintes et de l'augmentation de la TGAP. Ainsi à cette heure, pas un euro des nouvelles REP (Meubles, DDS, DASRI) introduites par la loi Grenelle de 2009 n'a encore été distribué aux collectivités alors que les augmentations de TGAP ont été appliquées dès 2009. Nous souhaitons également rappeler que seuls 1/3 de la TGAP payée par les collectivités et leurs partenaires locaux est affectée annuellement au budget de l'ADEME en faveur des politiques de gestion des déchets. Dans le même temps, les collectivités n'ont cessé de dénoncer l'application au rabais de l'obligation de prise en charge à hauteur de 80 % des coûts optimisés de la filière emballage par Eo Emballages dont l'agrément a été établi par l'État. L'État français a donc lui aussi une responsabilité certaine dans l'augmentation des coûts de la gestion des déchets. Le manque à gagner de
 
 <!-- p. 149 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES DÉCHETS MÉNAGERS : DES PROGRÈS INÉGAUX AU REGARD DES ENJEUX ENVIRONNEMENTAUX 149
 
@@ -2924,7 +2770,6 @@ Enfin, nous souhaiterions insister sur les conséquences d'une politique de gest
 Enfin d'un point de vue plus technique, les collectivités ont clairement la volonté de poursuivre leurs efforts en matière de transparence des coûts. Cela passe d'abord par la mise en place d'une comptabilité analytique normalisée et d'un état spécial du budget mieux encadré et plus pédagogique avant d'envisager le recours au budget annexe qui comporte dans un certain nombre de cas autant davantage que d'inconvénient. Par ailleurs, si les collectivités territoriales sont favorables à une tarification incitative, il leur semble essentiel de rappeler qu'au-delà de la redevance incitative (et demain de la TEOM incitative), il existe d'autres types de tarification incitative (par exemple en terme de cotisation intercommunale) et même de méthode d'incitation non fiscale qui obtiennent déjà d'excellents résultats.
 
 <!-- p. 151 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 3 Le syndicat mixte du parc industriel de la plaine de l’Ain : une réforme à
 
@@ -2950,7 +2795,6 @@ La création du parc industriel de la plaine de l'Ain est issue de deux projets 
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Dans le contexte du choc pétrolier de 1973 et en raison de la forte opposition des élus locaux d’alors, soucieux de conserver la maîtrise du territoire concerné et de son évolution, les deux projets ont été abandonnés. Dans le même temps, une autre ville nouvelle a été créée sur l’axe Lyon-Grenoble, L’Isle d’Abeau, par décret du 10 janvier 1972.
 
@@ -2959,7 +2803,6 @@ Sur le territoire de la plaine de l’Ain sera constituée, à proximité de l�
 Source : SMPIPA (création : Okto Novo)
 
 <!-- p. 153 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      153
 
@@ -2977,7 +2820,6 @@ Le développement du parc s’est organisé depuis près de quarante ans autour 
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## II - Une refondation statutaire finalement réalisée
 
@@ -3002,7 +2844,6 @@ activités qui ne relevaient pas de sa compétence, notamment la création et la
 prévues statutairement n’étaient pas respectées ; la contribution prévue 64 Printemps de Pérouges, Festival d’Ambronay, Basket Club de Lagnieu, Tennis Club de Lagnieu, Club de Rugby de Meximieux.
 
 <!-- p. 155 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      155
 
@@ -3022,7 +2863,6 @@ Le syndicat mixte est devenu le « syndicat mixte du parc industriel de la plain
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La réforme des statuts s’est également traduite par la simplification de la structure du syndicat mixte du parc industriel de la plaine de l’Ain. La communauté de communes de la plaine de l’Ain, sur le territoire de laquelle se situe le parc industriel, y tient dorénavant une place essentielle : le syndicat est maintenant constitué du département de l’Ain, qui détient 50 % des voix du fait de l’intérêt départemental de ce parc d’activité, de la communauté de communes de la plaine de l’Ain (42 % des voix), de la région Rhône-Alpes et de la communauté urbaine de Lyon (4 % des voix chacune, du fait de leurs compétences dans le domaine du développement économique). Les quatre membres doivent contribuer dans cette proportion aux dépenses du syndicat.
 
@@ -3039,7 +2879,6 @@ Dans un contexte économique devenu défavorable, les ventes de terrains à des 
 Pourtant, le syndicat mixte s’est engagé dans une procédure d’extension du parc industriel sur le territoire de deux communes voisines, Blyes et Lagnieu. L’agrandissement de la zone d’aménagement concerté a obligé ces deux communes à lancer les procédures d’urbanisme nécessaires. Le syndicat mixte a investi 800 000 € dans l’achat de terrains entre 2007 et 2011 et a même souscrit un prêt de 4 M€ à cette fin en décembre 2011.
 
 <!-- p. 157 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      157
 
@@ -3061,7 +2900,6 @@ Si les principaux financeurs du syndicat mixte, le département de l’Ain et la
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -3074,7 +2912,6 @@ La Cour et la chambre régionale des comptes recommandent au syndicat mixte de :
 \2. adopter une stratégie d’aménagement et de développement du parc industriel en adéquation avec le contexte économique et les perspectives de vente de terrains.
 
 <!-- p. 159 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -3092,10 +2929,8 @@ La Cour et la chambre régionale des comptes recommandent au syndicat mixte de :
 - Maire de la commune de Lagnieu — p. 176
 <!-- /sommaire -->
 
-## Destinataires n’ayant pas répondu
-
 <!-- tableau id=p159-t599 pages=159 -->
-Destinataires n’ayant pas répondu
+- **Titre** : Destinataires n’ayant pas répondu
 
 |  |
 | --- |
@@ -3105,7 +2940,6 @@ Destinataires n’ayant pas répondu
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES
 
@@ -3118,7 +2952,6 @@ Destinataires n’ayant pas répondu
 Nous partageons dans son ensemble votre analyse au sujet de la réforme des statuts du syndicat mixte chargé de l'aménagement et ce qui en découle, sa gestion. A la lecture de votre rapport, nous ne pouvons qu'approuver vos recommandations visant à approfondir la réforme du syndicat mixte du parc industriel de la plaine de l'Ain pour, d'une part, améliorer son fonctionnement et, d'autre part, redéfinir sa stratégie d'aménagement et de développement du parc industriel qui ne semble plus en parfaite adéquation avec son environnement économique et financier.
 
 <!-- p. 161 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      161
 
@@ -3130,7 +2963,6 @@ J’ai pris connaissance avec la plus grande attention de ce dossier qui n’app
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -3139,7 +2971,6 @@ J’ai pris connaissance de ce rapport avec le plus grand intérêt et je n'ai p
 Je vous informe néanmoins que ce rapport n'appelle aucune observation de la part du ministère de l'intérieur.
 
 <!-- p. 163 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      163
 
@@ -3169,7 +3000,6 @@ Le rapport souligne la simplification de la structure et du fonctionnement du sy
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉFET DE L’AIN
 
@@ -3188,7 +3018,6 @@ S'agissant de la situation financière du syndicat, mon prédécesseur, alerté 
 J'observe toutefois que si le contexte économique défavorable freine le rythme de commercialisation des espaces disponibles dans le parc industriel de la plaine de l'Ain, celui-ci a encore de nombreux atouts. Il bénéficie en effet d'un environnement géographique privilégié aux abords de l'agglomération lyonnaise susceptible de continuer de séduire les investisseurs potentiels. Ses principaux financeurs, le département de l'Ain et la communauté de communes de la plaine de l'Ain ont des ressources permettant de le soutenir sans mettre en péril leurs propres équilibres à moyen terme.
 
 <!-- p. 165 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      165
 
@@ -3196,7 +3025,6 @@ Le contrôle de légalité et le contrôle budgétaire des actes du syndicat mix
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉSIDENT DU CONSEIL RÉGIONAL DE
 
@@ -3209,7 +3037,6 @@ En relation avec l’État et les collectivités et établissements concernés, 
 Elle s’inscrit dans les modalités de fonctionnement issues de ces nouveaux statuts et apportera sa contribution à la définition d’une stratégie de développement du parc industriel en adéquation avec le contexte économique et les perspectives de vente de terrains.
 
 <!-- p. 167 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      167
 
@@ -3231,12 +3058,10 @@ Enfin, sur la question de la stratégie de développement du syndicat mixte, le 
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Cette étude devrait permettre au syndicat mixte d’adopter une stratégie d’aménagement et de développement en adéquation avec le contexte économique et les perspectives de vente de terrains.
 
 <!-- p. 169 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      169
 
@@ -3248,7 +3073,6 @@ Ce rapport a retenu toute mon attention et j’ai l’honneur de vous préciser 
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉSIDENT DE LA COMMUNAUTÉ DE
 
@@ -3263,7 +3087,6 @@ L'autre correction majeure consiste notamment à modifier le statut du personnel
 Enfin, pour ce qui concerne le financement du syndicat mixte, l'adoption, sous contrôle local du comptable public de Meximieux, d'un budget annexe "aménagement" a permis de mettre en évidence  et de faire accepter par les élus de la Communauté de communes, le fait que les dépenses de fonctionnement du Syndicat mixte doivent être prises en charge par les contributions des membres bénéficiant pour ce faire de la fiscalité des entreprises. Cette obligation habituelle dans toutes les collectivités permet ainsi d'analyser et de mieux apprécier le niveau de dépenses nécessaires et par voie de conséquence les économies structurelles potentielles à réaliser en terme de fonctionnement. Cette séparation permet aussi d'apprécier le coût réel d'aménagement et d'alimenter la réflexion stratégique prévue.
 
 <!-- p. 171 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      171
 
@@ -3271,7 +3094,6 @@ En conclusion, la Communauté de communes de la Plaine de l'Ain, maintenant memb
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉSIDENT DU SYNDICAT MIXTE DU PARC
 
@@ -3298,7 +3120,6 @@ Le PIPA serait le deuxième plus grand Parc Industriel de France d'un seul tenan
 La pertinence et la stratégie d'une telle infrastructure ne peuvent pas être analysées avec une échelle de temps courte. Quelle idée de créer en 1974, alors que le 1er choc pétrolier venait d'avoir lieu, une zone industrielle de près de 900 hectares alors au milieu de nulle part (à 35 kilomètres de Lyon certes, mais sans desserte autoroutière à l'époque) et tandis que le besoin immédiat n'existait pas ! Faut-il reprocher aux premiers responsables
 
 <!-- p. 173 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      173
 
@@ -3330,7 +3151,6 @@ Une évolution stratégique, certes, mais limitée :
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 A en croire votre document, face à une conjoncture défavorable, le syndicat mixte n'aurait réorienté son activité que seulement en 2008 par la création d'une pépinière d'entreprises et la construction de bâtiments locatifs.
 
@@ -3355,7 +3175,6 @@ Les activités de R&D ont bien souvent l'exigence d'une proximité avec les éco
 Les activités commerciales se localisent mieux en sortie des agglomérations.
 
 <!-- p. 175 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT MIXTE DU PARC INDUSTRIEL DE LA PLAINE DE L’AIN : UNE REFORME A PROLONGER                                                                                                      175
 
@@ -3371,7 +3190,6 @@ A la grande satisfaction de tous les acteurs l'ayant en charge, le SMPIPA a obte
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU MAIRE DE LA COMMUNE DE LAGNIEU
 
@@ -3398,7 +3216,6 @@ Il a privé le syndicat de trésorerie alors que ses moyens financiers n'étaien
 D'autre part nous sommes réservés quant à l'accueil d'entreprises de logistique qui consomment beaucoup de terrain pour peu d'emploi qualifié en retour.
 
 <!-- p. 177 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 4 L’organisation de l’adoption internationale en France : une réforme
 
@@ -3414,12 +3231,11 @@ Le contexte actuel de l’adoption internationale est marqué par des évolution
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 C’est dans cet environnement nouveau que la Cour a dressé le bilan des suites données à ses recommandations. Elle constate que leur mise en œuvre est inégale : le pilotage a été amélioré mais le contrôle du fonctionnement des organismes autorisés reste insuffisant (I) et l’agence peine à s’affirmer dans le contexte national et international (II).
 
 <!-- tableau id=p178-t295 pages=178 -->
-Tableau : évolution du nombre d’adoptions (2007-2012)
+- **Titre** : Tableau : évolution du nombre d’adoptions (2007-2012)
 
 | Pays adoptant/Total adoptions internationales | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | Évolution 2011/2007 | Évolution 2012/2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3432,14 +3248,13 @@ Tableau : évolution du nombre d’adoptions (2007-2012)
 | dont organismes autorisés pour l’adoption | 1 322 | 1 404 | 1 315 | 1 500 | 974 | 759 | - 26 % | - 43 % |
 | dont adoptions individuelles | 1 199 | 1 212 | 1 189 | 1 439 | 627 | 506 | - 48 % | - 58 % |
 | dont Agence française de l’adoption | 622 | 582 | 514 | 568 | 402 | 304 | - 35 % | - 51 % |
-<!-- /tableau -->
 
-Source : ministère des affaires étrangères – mission  de l’adoption à l’international ; adoption.state.gov (États-Unis) pour les données 2012 des États-Unis. En 2007 et 2008, le transfert des dossiers du ministère des affaires étrangères à l’agence n’étant pas achevé, le ministère a réalisé respectivement 39 adoptions et 73 adoptions.
+- **Source** : ministère des affaires étrangères – mission de l’adoption à l’international ; adoption.state.gov (États-Unis) pour les données 2012 des États-Unis. En 2007 et 2008, le transfert des dossiers du ministère des affaires étrangères à l’agence n’étant pas achevé, le ministère a réalisé respectivement 39 adoptions et 73 adoptions.
+<!-- /tableau -->
 
 [^65]: 65 Dans les statistiques publiées par le ministère des affaires étrangères, il s’agit d’enfants de plus de 5 ans, de fratries ou d’enfants atteints de pathologies.
 
 <!-- p. 179 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 179
 
@@ -3465,7 +3280,6 @@ Supprimée en 2009, elle est aujourd’hui remplacée par une mission66 de l'ado
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Comme la Cour l’avait recommandé, cette autorité centrale exerce des fonctions de pilotage stratégique et de régulation de l’adoption internationale, ainsi que de veille et d’expertise juridique, en lien avec les services consulaires.
 
@@ -3482,7 +3296,6 @@ Une stratégie en matière d’adoption internationale est désormais élaborée
 En outre, les contrôles sur place des correspondants locaux et de l’activité des organismes autorisés par les postes consulaires ont été renforcés. En 2012, une vigilance plus importante a été exercée : des contrôles ont été demandés par exemple en Éthiopie, à Madagascar, en Haïti et au Vietnam, par les volontaires pour l’adoption internationale (VAI).
 
 <!-- p. 181 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 181
 
@@ -3508,7 +3321,6 @@ Les contrôles des organismes ont été renforcés à la suite des observations 
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En outre, les règles concernant l'habilitation des organismes n'ont pas changé depuis 2009. La durée d'habilitation, notamment, reste indéterminée, alors qu’il était envisagé de la limiter à cinq ans dans le but de mieux contrôler les organismes.
 
@@ -3529,7 +3341,6 @@ Dans un objectif de transparence, la Cour recommandait la mise au point d’un c
 Or il n'est toujours pas possible de comparer les prestations des organismes autorisés ni, en conséquence, de contrôler la dimension financière de l’adoption. Les opérations réalisées à l'étranger ne sont pas systématiquement intégrées dans la comptabilité. La connaissance des coûts réels d'une adoption reste à l'état d'estimation pour l'agence publique.
 
 <!-- p. 183 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 183
 
@@ -3553,7 +3364,6 @@ Néanmoins, l’agence demeure, huit ans après sa création, une solution de tr
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### A - Une réorientation des actions vers
 
@@ -3572,7 +3382,6 @@ Dans la moitié des pays, l'accompagnement sur place des familles est réalisé 
 La mobilisation du siège auprès des acteurs locaux (autorités, orphelinats) est restreinte, et, en outre, certains pays distinguent mal les rôles respectifs de l’agence et de l’autorité centrale. De 2010 à 2012, en moyenne 12 déplacements par an ont été effectués.
 
 <!-- p. 185 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 185
 
@@ -3596,7 +3405,6 @@ Depuis 2010, en raison des exigences croissantes de certains pays d’origine ai
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Des résultats à améliorer
 
@@ -3619,7 +3427,6 @@ L’agence a été créée pour assurer l’égalité d’accès à l’adoption
 L’obligation législative de « respect des principes d'égalité et de neutralité » conduit l’agence à accepter toutes les demandes à l’exception
 
 <!-- p. 187 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 187
 
@@ -3641,7 +3448,6 @@ L'agence ne connait pas avec précision le coût global complet de sa prestation
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Son appui aux familles est financé par l’État et les départements. Il est assimilable à la « participation aux frais de fonctionnement » pour les organismes autorisés pour l’adoption. En 2012, il avoisine globalement 15 000 € par adoption réalisée, tous pays confondus. Ainsi, le coût d’une adoption via l’agence en 2012 en Colombie, hors frais de séjour sur place, est estimé à 18 350 €, dont 15 000 € de frais de fonctionnement. Par comparaison, le coût constaté72 pour un organisme oscille, selon le ministère des affaires étrangères, entre 3 145 € et 9 112 € ; il inclut des frais de fonctionnement compris entre 1 000 € et 2 450 €.
 
@@ -3662,7 +3468,6 @@ Au vu du bilan qu’elle a effectué, la Cour prend acte des efforts entrepris p
 [^72]: 72 Cas des adoptions d’enfants de Colombie.
 
 <!-- p. 189 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 189
 
@@ -3679,7 +3484,6 @@ En ce qui concerne, les tutelles de l’agence :
 \4.  engager une réflexion sur les missions et les modalités d’intervention de l’agence française de l’adoption, en l’inscrivant dans un questionnement plus large sur l'adoption internationale en France et sur l'économie générale de son organisation.
 
 <!-- p. 191 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -3698,7 +3502,6 @@ En ce qui concerne, les tutelles de l’agence :
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU MINISTRE DES AFFAIRES ÉTRANGÈRES
 
@@ -3721,7 +3524,6 @@ En plus des contrôles sur pièces sur les documents  qui doivent être transmis
 Ces contrôles ont conduit la MAI à prendre différentes mesures à l’égard des OAA qui ne respectaient pas les recommandations de la MAI
 
 <!-- p. 193 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 193
 
@@ -3743,7 +3545,6 @@ Enfin, concernant l'observation de la Cour sur la pluralité des habilitations d
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - des OAA ont été habilités dans certains pays avant la création de l'Agence française pour l'adoption (AFA) ;
 
@@ -3764,7 +3565,6 @@ Le nouveau tableau de décompte des frais en préparation au bureau permanent de
 [^74]: 74 Les travaux du groupe de travail ont continué depuis juin dernier par des échanges sur les bonnes pratiques concernant les aspects financiers de l'adoption internationale et des demandes de commentaires sur des projets de tableaux de décomptes. Comme les résultats définitifs devraient prendre encore du temps (il faut essayer d'arriver à un consensus), la MAI va se servir des derniers tableaux en circulation comme base d'un nouveau tableau de décompte de frais plus détaillé que l'actuel (quitte à l'affiner plus tard une fois terminé le travail des experts).
 
 <!-- p. 195 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 195
 
@@ -3786,7 +3586,6 @@ Des améliorations ont déjà été initiées, tant du côté des économies à 
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les tutelles veilleront également à une amélioration de l'accompagnement local des familles.
 
@@ -3801,7 +3600,6 @@ Jean-Marie Colombani, à l'origine d'un rapport remarqué sur l'adoption en 2008
 A cet égard, la mise en place par le gouvernement de groupes de réflexion dans le cadre de la future loi sur la famille, notamment celui sur la protection de l'enfance et l'adoption, et d'un groupe de travail concomitant au Conseil supérieur de l'adoption, doit être soulignée.
 
 <!-- p. 197 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 197
 
@@ -3827,7 +3625,6 @@ S’agissant de l’amélioration de l’information et de l’accompagnement de
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En effet, les profils des enfants à adopter ont changé : ils sont souvent plus âgés qu’auparavant ou requièrent des besoins spéciaux eu égard à leur état de santé. Ceci rend plus difficiles les projets d’adoption, mais aussi le rôle des adoptants. Dans le cadre d’une réflexion sur une réforme du droit de l’adoption, pourrait être envisagé un certain nombre de modifications relatives à l’agrément, en centrant celui-ci sur l’intérêt de l’enfant et en renforçant la préparation des candidats à l’adoption.
 
@@ -3836,7 +3633,6 @@ Ces sujets ont notamment été débattus par les parlementaires dans le cadre de
 Au-delà de l’accompagnement des parents, il serait opportun de renforcer la préparation des candidats à l’adoption, et en ce sens améliorer les conditions dans lesquelles s’effectuent les apparentements. Cette préparation relève des obligations des Etats d’origine et doit donc être encouragée par les Etats d’accueil. A cet égard se pose la question du maintien des adoptions individuelles.
 
 <!-- p. 199 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 199
 
@@ -3854,7 +3650,6 @@ A l'instar des économies demandées à l'ensemble des opérateurs de l’État,
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DE LA MINISTRE DES AFFAIRES SOCIALES
 
@@ -3871,7 +3666,6 @@ Des progrès importants ont d’ores et déjà été réalisés pour améliorer 
 Toutefois, comme le relève la Cour, l’un des principaux objectifs de l’AFA n’est pas encore atteint : l’Agence demeure en effet, avec 19 % des adoptions internationales, la troisième voie pour les candidats après les OAA
 
 <!-- p. 201 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 201
 
@@ -3881,7 +3675,6 @@ C’est pourquoi il a été demandé à la direction générale de la cohésion 
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DE LA DIRECTRICE GÉNÉRALE DE L’AGENCE
 
@@ -3898,7 +3691,6 @@ Cette mesure a été complétée par une décision relative à l’élaboration 
 \4. Au sujet des délais d’aboutissement des projets d’adoption, la Directrice générale de l’Agence souhaite préciser que s’ils sont longs, ils sont subis de la même manière par les organismes privés. Par ailleurs, les délais d’instruction des dossiers par l’AFA sont très réduits : en 2010, le délai moyen mesuré entre la réception d’une demande d’adoption par
 
 <!-- p. 203 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’ORGANISATION DE L’ADOPTION INTERNATIONALE EN FRANCE : UNE RÉFORME À POURSUIVRE 203
 
@@ -3914,7 +3706,6 @@ Pour le calcul du coût global d’une adoption réalisée par son intermédiair
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’ASSEMBLÉE DES
 
@@ -3929,7 +3720,6 @@ A cet égard, les départements, garants des intérêts de l’enfant, continuen
 A défaut, les départements sont contraints, avec des moyens très hétérogènes, de se soumettre à des exigences qui les conduisent, pour partie d’entre elles, hors du cadre légal de leurs missions et nécessitent d’engager des moyens qui dépassent largement ceux du seul correspondant départemental, incidemment largement sous-évalués par la méthode de valorisation parcellaire conçue par l’Agence Française de l’Adoption.
 
 <!-- p. 205 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 5 Le Groupement d’intérêt public enfance en danger (GIPED) : des missions insuffisamment assurées
 
@@ -3949,7 +3739,6 @@ Elle recommandait, notamment, de préciser la notion d’« information préoccu
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour a dressé, en 2013, le bilan de ses recommandations sur le GIPED. Celui-ci a été doté en 2012 d’un budget de 4,78 M€ et comptait 78 salariés permanents (56,5 équivalents temps plein). Il a reçu, la même année, 1 071 427 appels sur les lignes du 119, le numéro d’accueil téléphonique.
 
@@ -3970,7 +3759,6 @@ Le SNATED répond aux appels téléphoniques adressés au numéro gratuit d’ur
 [^76]: 76 Direction de la recherche, des études, de l’évaluation et des statistiques, placée sous la triple tutelle du ministère de l’économie et des finances, du ministère chargé des affaires sociales et de la santé et du ministère chargé du travail, de l’emploi et de la formation professionnelle.
 
 <!-- p. 207 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 207
 
@@ -3990,14 +3778,11 @@ logiciel. La formation  initiale et continue des utilisateurs a été perfection
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Un traitement des appels encore très insuffisant
 
-##### Tableau : traitement des appels (nombre d’appels)
-
 <!-- tableau id=p208-t230 pages=208 -->
-Tableau : traitement des appels (nombre d’appels)
+- **Titre** : Tableau : traitement des appels (nombre d’appels)
 
 |  | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -4008,10 +3793,10 @@ Tableau : traitement des appels (nombre d’appels)
 | dont autres appels* | 530 325 | 515 800 | 539 256 |
 | dont appels traités | 31 858 | 32 414 | 33 339 |
 
+- **Source** : Cour des comptes d’après les rapports d’activité annuels du GIPED
+
 *Selon le GIPED, les « autres appels » recouvrent les appels ne correspondant pas aux missions du 119
 <!-- /tableau -->
-
-Source : Cour des comptes d’après les rapports d’activité annuels du GIPED
 
 La mise en place de l’applicatif LISA s’est faite en juin 2008. L’année 2009 a été une année de stabilisation. Les données chiffrées des années 2010 et suivantes ne sont donc pas comparables à celles de la période précédente.
 
@@ -4022,7 +3807,6 @@ Si l’on peut comprendre que certains appelants, dans un contexte d’émotion,
 Le très faible nombre des appels traités est également notable, puisque, sur les 600 000 appels décrochés en 2012, seuls 33 000 ont été
 
 <!-- p. 209 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 209
 
@@ -4044,7 +3828,6 @@ Le taux de décrochage dépend, en premier lieu, de la présence effective, sur 
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Certes, le flux des appels variant selon les périodes de la journée, de la semaine et de l’année, le dimensionnement de l’équipe des écoutants doit lui-même être adapté. Cependant, la question du contrôle des heures effectuées est posée.
 
@@ -4065,7 +3848,6 @@ L’observatoire a pour mission de « contribuer au recueil et à l’analyse de
 La performance de l’ONED doit être améliorée pour ses missions essentielles :
 
 <!-- p. 211 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 211
 
@@ -4095,7 +3877,6 @@ Après l’annulation par le Conseil d’État d’un premier décret pris en 20
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Pour pallier cet inconvénient, et pour sécuriser le cadre juridique, un nouveau décret a été publié le 7 novembre 2013. Il fournit une définition de « l’information préoccupante », en application de l’article L. 221-3 du code de l’action sociale et des familles.79
 
@@ -4112,7 +3893,6 @@ Plus de six années après le vote de la loi du 5 mars 2007, la connaissance de 
 [^79]: 79 Selon les termes du décret du 7 novembre 2013, l’information préoccupante est une « information transmise à la cellule départementale (…) pour alerter le président du conseil général sur la situation d’un mineur, bénéficiant ou non d’un accompagnement, pouvant laisser craindre que sa santé, sa sécurité ou sa moralité sont en danger ou en risque de l’être ou que les conditions de son éducation ou de son développement physique, affectif, intellectuel et social sont gravement compromises ou en risque de l’être. La finalité de cette transmission est d’évaluer la situation d’un mineur et de déterminer les actions de protection et d’aide dont ce mineur et sa famille peuvent bénéficier ».
 
 <!-- p. 213 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 213
 
@@ -4134,7 +3914,6 @@ Enfin, les délais d’analyse des données continuent d’être trop longs, pou
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ainsi, le constat du rapport public de 2009 selon lequel « les données statistiques sur la protection de l’enfance sont loin de répondre à leurs besoins » demeure d’actualité.
 
@@ -4159,7 +3938,6 @@ L’ONED assume effectivement son rôle de soutien et d’animation du réseau d
 Vis-à-vis des autres acteurs institutionnels et associatifs intervenant sur le champ de la protection de l’enfance, l’ONED assure ses missions par des publications, des études et l’organisation de rencontres.
 
 <!-- p. 215 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 215
 
@@ -4181,7 +3959,6 @@ La DREES ne fournit désormais que les données brutes relatives aux mesures de 
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ainsi, la coopération entre l’ONED et la DREES pourrait être renforcée dans le cadre de la convention d’objectifs et de moyens conclue entre le GIPED et l’État.
 
@@ -4210,14 +3987,12 @@ Pour l’ONED :
 \4. améliorer la diffusion des bonnes pratiques en matière de protection de l’enfance ;
 
 <!-- p. 217 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 217
 
 \5. approfondir les travaux d’évaluation sur les parcours des enfants protégés, y compris après la sortie des dispositifs de protection.
 
 <!-- p. 219 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -4232,10 +4007,8 @@ LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSU
 - Président de La Voix de l’Enfant — p. 245
 <!-- /sommaire -->
 
-## Destinataires n’ayant pas répondu
-
 <!-- tableau id=p219-t590 pages=219 -->
-Destinataires n’ayant pas répondu
+- **Titre** : Destinataires n’ayant pas répondu
 
 |  |
 | --- |
@@ -4245,7 +4018,6 @@ Destinataires n’ayant pas répondu
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 RÉPONSE DE LA GARDE DES SCEAUX, MINISTRE DE LA
 
@@ -4264,7 +4036,6 @@ Le GIPED permet de rassembler les principaux acteurs de la protection de l'enfan
 [^80]: 80 Cette exploitation est rendue lisible dans l’étude statistique relative aux appels du SNATED, réalisée annuellement et synthétisée au sein des rapports d’activité annuels du GIPED. 81 Étude statistique relative aux appels du SNATED en 2012, SNATED, La documentation française, juillet 2013, p. 17-19.
 
 <!-- p. 221 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 221
 
@@ -4288,7 +4059,6 @@ En conséquence, je rejoins les préconisations de la Cour concernant le renforc
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Dans cet objectif, le système d'observation mis en place par le décret du 28 février 201183 vise à permettre une comparabilité des données recueillies dans chaque département et une connaissance stable des publics accueillis, des mesures mises en œuvre et des parcours des enfants dans le champ de la protection de l'enfance. Afin d'accélérer et faciliter la remontée de ces données, a été mise en œuvre en 2013 une démarche, citée par la Cour, de réflexion et d'expertise en vue d'un consensus sur le périmètre de l'observation de la population prise en charge. La mise en œuvre de manière partenariale des préconisations émises par un comité d'experts en juillet 2013, qui est en cours, vise à renforcer l'accompagnement des départements et à simplifier le processus de remontée des données.
 
@@ -4301,7 +4071,6 @@ Enfin, je partage le souci de la Cour d'améliorer la diffusion des bonnes prati
 [^83]: 83 Décret n° 2011-222 du 28 février 2011 organisant la transmission d’informations sous forme anonyme aux ODPE et à l’ONED.
 
 <!-- p. 223 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 223
 
@@ -4313,7 +4082,6 @@ Ce rapport n’appelle aucune remarque particulière de notre part.
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE COMMUNE DE LA MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ ET DE LA MINISTRE DÉLÉGUÉE
 
@@ -4344,7 +4112,6 @@ Nous souhaitons souligner, toutefois, que l'ONED a renforcé son efficacité dep
 Ainsi, avec 1'appui de l’État et de 1'Assemblée des départements de France (ADF), une démarche de consensus sur le périmètre de l'observation a été organisée avec l’ensemble des acteurs concernés afin d’améliorer la
 
 <!-- p. 225 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 225
 
@@ -4362,12 +4129,10 @@ Enfin, la Cour salue les efforts déployés par le GIPED dans l'articulation de 
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Nous partageons l'avis de la Cour sur la nécessité de poursuivre les efforts déjà entrepris pour développer les synergies entre les deux entités du GIPED mais également avec les autres acteurs de la protection de l’enfance dont la Direction de la recherche, des études, de l’évaluation et des statistiques (DREES). Il est en effet indispensable de mieux coordonner les différents producteurs d'études et de recherches sur le champ de la protection de l'enfance (ONED, DREES, Observatoire national de l'action sociale, Protection judiciaire de la jeunesse, ANESM etc...). Nous souhaitons que cette question - et au-delà, celle de la mise en place d'un véritable processus structuré d’évaluation - soit examinée à l'occasion de l'évaluation de la politique de protection de l'enfance dans le cadre de la modernisation de l'action publique (MAP) qui a été lancée en novembre 2013.
 
 <!-- p. 227 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 227
 
@@ -4385,7 +4150,6 @@ On notera, s’agissant des conclusions et des recommandations figurant au rappo
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Selon la Cour, « La Cour a dressé, en 2013, le bilan de ses recommandations sur le GIPED. Celui-ci était doté en 2012 d'un budget de 4,78 M€ et comptait 78 salariés permanents (56,5 équivalents temps plein). Il a reçu, la même année, 1 071 427 appels sur les lignes du 119, le numéro d'accueil téléphonique. Malgré les avancées constatées, il en ressort que les missions du GIPED doivent être mieux remplies et leurs résultats améliorés ».
 
@@ -4400,7 +4164,6 @@ Selon la Cour, « La mise en place de l'applicatif LISA s'est faite en juin 2008
 Le GIPED souhaite attirer l’attention de la Cour sur le fait que les changements intervenus au sein du SNATED (mise en place de l’applicatif LISA et changement d’opérateur téléphonique) l’ont été en 2008.
 
 <!-- p. 229 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 229
 
@@ -4424,7 +4187,6 @@ L'exemple italien est aussi intéressant à examiner : ce service semi public en
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Force est donc de constater, que pour cette même mission de protection de l'enfance développée par 173 membres représentant 148 pays, le service français s'inscrit dans une performance très honorable en décrochant plus d'un appel sur deux.
 
@@ -4447,7 +4209,6 @@ Le GIPED précise également à la Cour qu'au niveau européen, la France traite
 Selon la Cour, « Comme tout numéro d'appel gratuit sur un sujet de société très sensible, il n'est pas anormal que beaucoup d'appels reçus soient hors missions du SNATED. Pourtant, la proportion de ces appels inadéquats
 
 <!-- p. 231 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 231
 
@@ -4477,7 +4238,6 @@ Ces conventions auront pour objectif d’organiser la diffusion des affiches, de
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Enfin, le SNATED a réactualisé ses visuels (affiches, flyers, site web).
 
@@ -4500,7 +4260,6 @@ Si l'infrastructure technique permet d'envisager le rappel de ces usagers, pour 
 A titre d'exemple, la ligne italienne a mis en place un système de prise de rendez-vous téléphonique uniquement pour les appelants adultes, qui pourrait servir de base de réflexion, en vue d’une phase expérimentale.
 
 <!-- p. 233 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 233
 
@@ -4524,7 +4283,6 @@ Si le GIPED rejoint la position de la Cour sur la nécessité d'une meilleure tr
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En conséquence, le GIPED prend acte des observations de la Cour, mais confirme s’être d’ores et déjà résolument engagé dans la mise en place de procédures et d’outils de fiabilisation du fonctionnement du plateau d’écoute du SNATED. Ainsi, la mise en place des règles de planification consolidées, le suivi des flux d’appels, l’anticipation d’impact de campagne de communication du SNATED, voir d’événements médiatiques (reportages, débats, drames familiaux, etc.) conduisent à l’adaptabilité du dispositif en matière de couverture plateau et ce, dans la limite des contraintes budgétaires du GIPED, afin de faire face à toute augmentation conjoncturelle prévisible d’activité sur le plateau, comme au pré-accueil.
 
@@ -4543,7 +4301,6 @@ Cette définition résulte pour partie des travaux des états généraux de l'en
 Le GIPED rappelle que l’étude ONED 2011 démontrait l’extrême variabilité d’interprétation des départements s’agissant de « l’information
 
 <!-- p. 235 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 235
 
@@ -4563,7 +4320,6 @@ Le GIPED rappelle à la Cour que s’agissant des mesures de protection administ
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - à l’article L. 222-3 du CASF s’agissant des mesures d’aide à domicile qui comportent ensemble ou séparément : l’action de type TISF / l’accompagnement en économie sociale et familiale / l’intervention d’un service d’action éducative (AED) / le versement d’aide financière ;
 
@@ -4584,7 +4340,6 @@ Enfin, le GIPED rappelle que les 47 projets de recherche soutenus et financés p
 Le GIPED prend acte des recommandations de la Cour quant à poursuivre et développer les travaux relatifs aux différentes phases et mesures en protection de l’enfance. Toutefois, le GIPED rappelle les nombreux travaux d’ores et déjà produits ou engagés par l’ONED depuis 2004 : 47 projets de recherche financés à hauteur d’un million d’euros, 80 fiches de dispositifs faisant l’objet d’une étude et disponibles sur le site en
 
 <!-- p. 237 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 237
 
@@ -4607,7 +4362,6 @@ Le GIPED souligne que les comptes rendus donnant lieu à des relevés d’appels
 Le GIPED reconnait des points d’amélioration à conduire s’agissant de l’efficience de la gestion des appels reçus au SNATED au regard de certaines insuffisances. Toutefois, les données quantitatives et qualitatives des comptes rendus d’activité du SNATED, comme de la littérature et de la pratique internationale dans ce domaine, ainsi que le recours au SNATED par le réseau international CHI, comme par les nombreuses demandes d’appui formulées par des décideurs publics ou des délégations étrangères, de même que le transfert de nos savoirs faire ou outils (LISA) sont autant de gages de reconnaissance de l’expertise du SNATED dans le champ de la téléphonie sociale.
 
 <!-- p. 239 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 239
 
@@ -4633,7 +4387,6 @@ La programmation d’un recueil en 4 étapes, tel qu’il a été proposé, nous
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉSIDENT DE LA CONVENTION NATIONALE
 
@@ -4652,7 +4405,6 @@ Les délais d'analyse sont tributaires "des producteurs de données" et non de l
 Il est à noter que les travaux de l'ONED sont une source de réflexion et de travail fort intéressante pour les acteurs de la protection de l'enfance. Ainsi, la CNAPE et le CNAEMO par exemple se sont appuyés sur l’étude relative à l'assistance éducative en milieu ouvert pour engager un travail visant à retravailler les contours de l'action à domicile et de repenser les pratiques.
 
 <!-- p. 241 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 241
 
@@ -4660,7 +4412,6 @@ Pour la CNAPE, l'action menée par le GIPED doit être confortée et son travail
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU PRÉSIDENT DE L’UNION NATIONALE
 
@@ -4681,7 +4432,6 @@ Mais pour remédier à cette difficulté, nous ne pensons pas, comme le suggère
 Nous rejoignons cependant la Cour sur le fait que cette situation ne doit pas rester en l’état et qu’il faut rechercher une solution spécifique pour tous ces cas. Une piste consisterait peut-être à les inviter les personnes à rappeler sur une ligne dédiée, dans un horaire qui leur convienne, pour être sûr d’avoir un écoutant en ligne.
 
 <!-- p. 243 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 243
 
@@ -4705,14 +4455,12 @@ L’UNAF approuve pour conclure la recommandation 5 relative à l’approfondiss
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Dès 2007, l’observatoire organisait ainsi un colloque en collaboration avec ses partenaires québécois sur le passage à l’âge adulte des jeunes placés, et sur leur devenir. Cette question a été inscrite dans le programme de travail de l’observatoire en 2008-2009 et a donné lieu à l’installation d’un groupe de travail et à la rédaction d’un rapport. Sur cette même thématique, l’ONED a installé un cycle de rencontres, intitulé initialement « Les ateliers de l’ONED ». Ce cycle regroupait des chercheurs travaillant sur cette question et des commanditaires publics et privés de ces recherches, dans le but de mutualiser les expériences et savoir-faire.
 
 L’UNAF souligne que les appels d’offres de recherches thématiques ont aussi permis la production d’éléments de connaissances utiles quant à l’évaluation des parcours d’enfants.
 
 <!-- p. 245 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE GROUPEMENT D’INTÉRÊT PUBLIC ENFANCE EN DANGER (GIPED) : DES MISSIONS INSUFFISAMMENT ASSURÉES 245
 
@@ -4736,7 +4484,6 @@ S’il est vrai que tout est perfectible, je tiens cependant à souligner qu’e
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Enfin, la Voix De l’Enfant qui appelait de ses vœux depuis 1995, la création d’un observatoire, s’est félicitée de celle de l’ONED qui depuis deux ans prend toute sa dimension et répond aux attentes des professionnels de la protection de l’enfance qui sont conscients du temps nécessaire pour que s’instaure un système de recueil de données, de remontée de ces dernières ainsi que de leur analyse et évaluation.
 
@@ -4749,7 +4496,6 @@ Un dernier point, que nous souhaitons mettre en valeur en tant que représentant
 La Voix De l’Enfant croit en cette institution qu’est le GIPED et que, s’il est vrai que certains domaines peuvent être encore améliorés, il n’en reste pas moins qu’un grand pas a été fait depuis le rapport public thématique sur la protection de l’enfance d’octobre 2009 et que je suis convaincu que le rapport prendra en compte cette importante évolution.
 
 <!-- p. 247 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 6 Pôle emploi : des progrès à amplifier
 
@@ -4773,25 +4519,22 @@ Dans son rapport public annuel de 2010, la Cour avait examiné les actions de lu
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La nouvelle enquête conduite par la Cour en 2013 a permis de relever les progrès accomplis, mais également de mettre en lumière la nécessité d’améliorer la performance de la politique de prévention et de lutte contre la fraude menée par Pôle emploi.
 
 Le montant de la fraude détectée sur les allocations d’assurance et de solidarité chômage a progressé rapidement au cours des années récentes, aussi bien en ce qui concerne les préjudices subis (allocations versées à tort sur la base de fausses déclarations) que les préjudices évités (allocations qui auraient été versées à tort sur la base de fausses déclarations, si la fraude n’avait pas été découverte).
 
-##### Tableau : préjudices détectés d’origine frauduleuse
-
 <!-- tableau id=p248-t380 pages=248 -->
-Tableau : préjudices détectés d’origine frauduleuse
+- **Titre** : Tableau : préjudices détectés d’origine frauduleuse
 
 | En M€ | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
 | Préjudices subis | 9,2 | 21,7 | 32,6 | 39,3 |
 | Préjudices évités | 13,7 | 24,8 | 29,6 | 37,0 |
 | Total (fraude détectée) | 22,9 | 46,5 | 62,2 | 76,3 |
-<!-- /tableau -->
 
-Source : Pôle emploi
+- **Source** : Pôle emploi
+<!-- /tableau -->
 
 Indépendamment de l’évolution des comportements frauduleux, l’augmentation du montant total des allocations versées dans un contexte de crise économique (+ 12 % pour les allocations d’assurance chômage entre 2009 et 2012), d’une part, et l’amélioration des outils de lutte contre la fraude, d’autre part, contribuent à expliquer cette progression de la détection de la fraude.
 
@@ -4802,7 +4545,6 @@ Indépendamment de l’évolution des comportements frauduleux, l’augmentation
 Engagée dans les années 2000 par l’Unédic, notamment pour lutter contre la fraude à grande échelle, dite « en réseau », la politique de prévention et de lutte contre la fraude s’est intensifiée dans les dernières années grâce à une meilleure identification des risques, à la diversification des outils de lutte contre la fraude, et à un renforcement de
 
 <!-- p. 249 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 249
 
@@ -4828,7 +4570,6 @@ Les possibilités de croisement de fichiers − par exemple, avec les organismes
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En ce qui concerne le premier motif de fraude, c’est-à-dire la non-déclaration de périodes d’activité, Pôle emploi a obtenu l’autorisation réglementaire de pouvoir identifier nominativement, grâce au numéro d’inscription (NIR) au répertoire national d’identification des personnes physiques, les personnes faisant l’objet d’une déclaration préalable à l’embauche (DPAE). Pôle emploi a également accès au système national de gestion des carrières de la Caisse nationale de l’assurance-vieillesse des travailleurs salariés (CNAVTS) qui lui permet de vérifier les périodes d’activité salariée déclarées par les employeurs et de contrôler la réalité des bulletins de paie produits.
 
@@ -4847,7 +4588,6 @@ En 2010, la Cour avait recommandé d’aligner les prérogatives de contrôle de
 En effet, la procédure d’assermentation et d’agrément des agents de Pôle emploi chargés de la lutte contre la fraude est en cours, sur le fondement de la loi du 14 mars 2011 d’orientation et de programmation pour la performance de la sécurité intérieure. Par un arrêté publié le
 
 <!-- p. 251 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 251
 
@@ -4869,7 +4609,6 @@ Créés en 2010, après une expérimentation engagée en 2008, les comités dép
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La levée du secret professionnel entre les membres des CODAF
 
@@ -4890,7 +4629,6 @@ Les progrès accomplis dans les dernières années n’ont pas permis de remédi
 En outre, la généralisation de la déclaration sociale nominative (DSN) à partir de 2016 ouvrira des possibilités supplémentaires de contrôle que Pôle emploi doit anticiper.
 
 <!-- p. 253 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 253
 
@@ -4914,7 +4652,6 @@ Par ailleurs, cet opérateur a engagé en 2013 une démarche visant à développ
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Améliorer le contrôle de l’activité et des revenus
 
@@ -4931,7 +4668,6 @@ La période de montée en puissance progressive du dispositif, qui a démarré e
 La détection de la fraude peut entraîner plusieurs types de conséquences pour le fraudeur : remboursement des sommes dues (le cas échéant, sur jugement d’une juridiction civile), non-validation au titre de l’assurance chômage des périodes d’activité ayant fait l’objet de la fraude, suspension temporaire ou définitive des droits à indemnisation, pénalités administratives en cas de fausses déclarations, ou enfin sanctions pénales sous forme d’amende, voire d’emprisonnement.
 
 <!-- p. 255 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 255
 
@@ -4953,7 +4689,6 @@ La Cour constate également que le nombre de sanctions prononcées par les préf
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour estime, comme elle l’avait déjà indiqué en 2010, que le dispositif gagnerait en efficacité si les sanctions administratives étaient désormais prononcées directement par Pôle emploi. Toutes les conséquences n’ont pas encore été tirées de la fusion de l’Agence nationale pour l’emploi (ANPE) et du réseau des Assédic, notamment en ce domaine. À titre de comparaison, les directeurs des organismes de sécurité sociale sont habilités depuis 2007 à prononcer les sanctions administratives à l’encontre des auteurs de fraudes avérées. __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -4968,7 +4703,6 @@ Dans cette perspective, la Cour renouvelle deux des recommandations déjà formu
 \1. accorder aux auditeurs internes de Pôle emploi spécialisés dans la lutte contre la fraude un droit de communication auprès des tiers identique à celui dont bénéficient les agents des organismes de sécurité sociale ;
 
 <!-- p. 257 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 257
 
@@ -4983,7 +4717,6 @@ La Cour ajoute les recommandations suivantes à l’attention de Pôle emploi :
 \5. ouvrir la possibilité de consulter le répertoire national commun de la protection sociale (RNCPS) à l’ensemble des agents de Pôle emploi chargés de la liquidation des droits à indemnisation.
 
 <!-- p. 259 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -4996,7 +4729,6 @@ La Cour ajoute les recommandations suivantes à l’attention de Pôle emploi :
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET
 
@@ -5011,7 +4743,6 @@ Nous ne pouvons que nous féliciter des progrès que vous avez constatés dans c
 Le versement des allocations chômage par leur montant et le nombre de bénéficiaires concernés est susceptible d’induire des fraudes génératrices de versements indus dont le périmètre peut être particulièrement important, nous nous associons donc pleinement à vos propositions destinées à améliorer la détection et la lutte contre cette fraude à l’assurance chômage.
 
 <!-- p. 261 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 261
 
@@ -5035,7 +4766,6 @@ Mes services engageront prochainement des travaux avec Pôle emploi et la Commis
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 2/ La Cour préconise de confier à Pôle emploi les prérogatives actuellement exercées par les préfets en matière de sanctions en cas de fraude aux allocations de chômage en modifiant les articles L. 5426-2 et suivants du code du travail.
 
@@ -5044,7 +4774,6 @@ La réforme de l’organisation du service public de l’emploi résultant de la
 Toutefois, si le principe du transfert à Pôle emploi de cette compétence devait être retenu, il devrait s’inscrire dans le cadre d’une réforme plus globale du suivi de la recherche d’emploi et d’une réflexion sur la rénovation du cadre actuel des droits et devoirs des demandeurs d’emploi. Ce point pourra utilement faire partie des débats à venir dans le cadre de la renégociation de la convention tripartite État / Unédic / Pôle Emploi, prévue d’ici la fin de l’année 2014.
 
 <!-- p. 263 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 263
 
@@ -5070,7 +4799,6 @@ Sur le plan opérationnel, ce droit de communication sera exercé par les audite
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Il permettra en outre de renforcer la coordination entre les différents acteurs de la lutte contre la fraude en améliorant la qualité des signalements transmis par Pôle emploi auprès de ses partenaires institutionnels (DGFIP, organismes de sécurité sociale etc.), en augmentant également la quantité d’informations transmises.
 
@@ -5093,7 +4821,6 @@ De plus, Pôle emploi est amené dans certaines situations (ex : fraude en rése
 A ce jour, au-delà des collaborateurs du service prévention et lutte contre la fraude, l’accès au répertoire national de la protection sociale (RNCPS) a été étendu au « relais fraude » de chaque agence et site spécialisé.
 
 <!-- p. 265 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 265
 
@@ -5101,7 +4828,6 @@ Nous tenons à porter à la connaissance de la Cour le fait que, si le RNCPS est
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DU DIRECTEUR GÉNÉRAL DE L’UNÉDIC
 
@@ -5122,7 +4848,6 @@ En effet, la Cour mentionne que 30 % des fraudes détectées en 2012 résultent 
 Pour l’Unédic, DSN doit également participer à simplifier le dispositif de croisement de fichiers, partagé par les Organismes de Protection Sociale
 
 <!-- p. 267 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 PÔLE EMPLOI : DES PROGRÈS À AMPLIFIER DANS LA LUTTE CONTRE LA FRAUDE AUX ALLOCATIONS CHÔMAGE 267
 
@@ -5149,7 +4874,6 @@ Ces prérogatives ont été suivies de faits puisque, chaque année depuis 2009,
 L’Unédic reste présente, attentive et active sur le champ de la politique de lutte contre la fraude à l’Assurance chômage.
 
 <!-- p. 269 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 7 L’indemnisation des victimes de l’amiante : des priorités à mieux cibler
 
@@ -5163,7 +4887,6 @@ L’insuffisance prolongée de prise en compte de la dangerosité de l’amiante
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 nordiques et après les Pays-Bas, l’Italie et l’Allemagne, expliquent ainsi l’ampleur du nombre de victimes avérées et plus largement des personnes exposées à l’amiante au cours de leur vie professionnelle et susceptibles de ce fait de développer progressivement une pathologie liée à ce matériau. L’action des associations de victimes a conduit, au tournant des années 2000, l’État dont la responsabilité était engagée du fait de ses carences face à des risques pourtant reconnus de longue date à mettre en place un dispositif d’indemnisation spécifique, sous la double forme d’un accès des victimes à une préretraite et d’une indemnisation intégrale de leurs préjudices.
 
@@ -5178,7 +4901,6 @@ La réparation des conséquences de l’utilisation de l’amiante s’est inscr
 [^90]: 90 Cour des comptes, L’indemnisation des conséquences de l’utilisation de l’amiante, publié en annexe du Rapport d’information sur la gestion des fonds de l’amiante, présenté au nom de la commission des affaires sociales du Sénat par M. Gérard Dériot, sénateur, 15 avril 2005 [Dans la version du rapport imprimé par la Documentation française, M. Gérard Pirot a été cité à tort comme étant l’auteur du rapport présenté par M. Gérard Dériot, sénateur. Cette erreur a été corrigée le 10 février 2014, dans la présente version mise en ligne].
 
 <!-- p. 271 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 271
 
@@ -5212,7 +4934,6 @@ Cette situation a conduit à ouvrir, à partir de l’âge de 50 ans, aux seuls 
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### 1 - Une voie d’accès collective toujours très largement prédominante
 
@@ -5223,7 +4944,6 @@ Cette voie d’accès individuelle fondée sur l’attestation d’une pathologi
 [^91]: 91 L’allocation est fixée à 65 % du salaire de référence dans la limite du plafond de la sécurité sociale et à 50 % de ce salaire pour la fraction comprise entre un et deux fois ce plafond. L’allocation elle-même est l’objet d’un plafond et d’un plancher. Son montant net est de 1 790 € en 2013. 92 Tableaux 47 et 47 bis pour le régime des salariés agricoles.
 
 <!-- p. 273 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 273
 
@@ -5243,7 +4963,6 @@ Aucune étude épidémiologique n’a cependant été réalisée pour connaître
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Comme l’avait déjà relevé la Cour, le dispositif continue à apparaître ainsi paradoxalement à la fois restrictif et très large. Il ne couvre que les seuls salariés relevant du régime général auxquels s’ajoutent depuis 2003 les salariés agricoles. Le système de listes d’établissements se traduit par une possibilité étendue d’accès à ceux ayant travaillé sur des sites dépendant pour l’essentiel de grandes entreprises, sans nécessairement avoir été exposés directement à l’amiante.  Dans le même temps, les salariés d’entreprises sous-traitantes qui ont travaillé sur ces mêmes sites ne sont pas éligibles96.  Il peut en aller de même, sauf maladie déclarée, de ceux travaillant spécifiquement au contact de l’amiante dans certaines activités comme les chaufferies au sein d’établissements a priori éloignés de ce type de risques.
 
@@ -5260,7 +4979,6 @@ L’allongement progressif du nombre de trimestres requis pour bénéficier d’
 [^96]: 96 Sauf si ces entreprises sont inscrites sur la liste ouvrant droit à l’ACAATA du fait d’une part significative de leurs activités exposant leur personnel à l’amiante, ce qui est loin d’être le cas pour toutes.
 
 <!-- p. 275 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 275
 
@@ -5282,7 +5000,6 @@ En matière d’indemnisation des victimes atteintes de pathologies liées à l�
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### 1 - La branche accidents du travail-maladies professionnelles (AT-MP) du régime général : une indemnisation forfaitaire et au
 
@@ -5303,7 +5020,6 @@ L’employeur est exonéré de sa responsabilité, sauf en cas de faute inexcusa
 [^97]: 97 Un système analogue fondé sur les mêmes principes existe dans les régimes de protection sociale en France autres que le régime général.
 
 <!-- p. 277 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 277
 
@@ -5327,7 +5043,6 @@ Contrairement au fonds de cessation anticipée d’activité des travailleurs de
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les préjudices indemnisés ont été définis par le conseil d’administration du FIVA, compétent à ce sujet en vertu de la loi qui l’institue, sur la base d’un compromis entre les décisions des tribunaux au moment de sa création et du barème utilisé par le fonds d’indemnisation des transfusés et hémophiles, de manière alors à éviter le risque de contentieux reconventionnels. Cette liste est différente de celle retenue par le code de la sécurité sociale pour la réparation des maladies professionnelles de droit commun. Elle se différencie aussi en partie de la nomenclature qui sert de référence depuis 2005 à l’ensemble des juridictions civiles (nomenclature  dite « Dintilhac ») dans le cadre de l’indemnisation des dommages corporels, y compris en cas de contentieux portant sur les propositions d’indemnisation faites par le FIVA.
 
@@ -5338,7 +5053,6 @@ Le nombre de nouveaux dossiers reçus en 2012 (4 414) traduit la poursuite d’u
 Les victimes atteintes d’une maladie professionnelle figurant sur les tableaux restent largement majoritaires (70 % en 2012) mais la part de celles entrant dans le dispositif au titre d’une pathologie dont il a été spécifiquement établi qu’elle résulte d’une exposition à l’amiante augmente (11 % en 2009 et 14 % en 2012). Les expositions 100. Un arrêté du 5 mai 2002 fixe la liste des maladies qui valent reconnaissance d’un lien avec l’amiante, à savoir tous les mésothéliomes malins primitifs et les plaques pleurales primitives ainsi que les autres plaques pleurales confirmées par un examen tomodensitométrique.
 
 <!-- p. 279 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 279
 
@@ -5366,7 +5080,6 @@ La dotation annuelle du FCAATA a été multipliée par 4,45 entre 2001 (200 M€
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les dépenses de  prestations servies par la branche accidents du travail-maladies professionnelles (AT-MP), qui ne concernent que les victimes relevant du régime général, atteignent 1 Md€, soit un montant proche de la contribution de la branche au financement des deux fonds spécialisés (1,2 Md€). Elles représentent selon les années entre 40 et 45 % de l’ensemble des dépenses relatives aux maladies professionnelles (hors dotations aux fonds) et  ont augmenté de près de moitié entre 2004 et 2012.
 
@@ -5379,7 +5092,6 @@ Les produits du fonds de cessation anticipée d’activité des travailleurs de 
 Dans le sens en revanche des analyses de la Cour, qui avait souligné le caractère discutable d’un financement mutualisé qui exonère les entreprises responsables d’exposition à l’amiante des conséquences financières de leurs activités, une contribution des entreprises dont au moins un salarié bénéficiait de l’allocation de cessation anticipée d’activité a été instaurée par la loi de financement de la sécurité sociale pour 2005. Les recettes prévisionnelles avaient été estimées à environ 100 M€, mais son rendement a été nettement plus faible qu’attendu − 34,4 M€ en 2008 − compte tenu des difficultés de recouvrement liées notamment à la disparition de certaines des entreprises concernées et de la montée du contentieux relatif à l’inscription sur les listes. Elle a été  en définitive supprimée par la loi de financement de la sécurité sociale pour 2009.
 
 <!-- p. 281 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 281
 
@@ -5397,7 +5109,6 @@ Cette inflexion devrait faciliter une réflexion d’ensemble pour remédier à 
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## II - Des faiblesses accentuées
 
@@ -5414,7 +5125,6 @@ L’inscription de nouveaux établissements est de fait possible à tout moment 
 Ainsi, des entrées tardives sur la liste ont pu avoir lieu au moment où un plan social était en cours de négociation, avec parfois une participation active des entreprises à la gestion des dossiers des demandeurs. Dans certains cas, des établissements ont été inscrits sur la liste alors que les entreprises avaient été radiées du registre du commerce depuis plusieurs années, sans qu’aucun motif avéré de santé publique ne justifie cette inscription. Des sociétés ont quelquefois encouragé, par le versement de primes spécifiques, la démission de salariés qui acceptaient d’entrer dans le dispositif. Des salariés ont même pu bénéficier de l’allocation de cessation anticipée d’activité alors que l’inscription de leur établissement sur la liste avait fait l’objet d’une annulation par le Conseil d’État.
 
 <!-- p. 283 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 283
 
@@ -5436,7 +5146,6 @@ Le critère légal d’une inscription sur la liste d’établissements est le c
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ces décisions devraient se traduire par de nouvelles demandes d’inscriptions sur la liste 1, au bénéfice essentiellement de salariés qui n’ont pas été affectés à des activités les exposant à l’amiante. La procédure de la liste 1 s’éloigne ainsi de plus en plus fortement de son inspiration originelle : permettre un accès rapide à une cessation anticipée d’activité à une population de salariés employés dans des établissements les exposant dans leur très grande majorité directement du fait de leurs activités ou du fait de leur environnement de travail à des risques effectifs.
 
@@ -5447,7 +5156,6 @@ Le caractère inégalitaire du dispositif que la Cour avait souligné en 2005 en
 [^104]: 104 Rapport de M. Jean Le Garrec au ministre du travail, des relations sociales et de la solidarité, Propositions pour une réforme nécessaire et juste, avril 2008.
 
 <!-- p. 285 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 285
 
@@ -5463,7 +5171,6 @@ Il est vrai que, sauf à la réserver aux seules personnes reconnues atteintes d
 
 <!-- p. 286 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 recours à d’autres types de preuves dont la solidité pourrait être questionnée, avec le risque d’une montée des contentieux. Ces difficultés ont au demeurant conduit l’Italie qui avait mis en place en 1995 une procédure individuelle d’accès sur la base d’un certificat d’exposition au dispositif de préretraite qu’elle avait créé dès 1992 à en restreindre très fortement l’accès et à la supprimer en 2003 pour les personnes non malades.
 
@@ -5480,7 +5187,6 @@ Plus généralement, comme la Cour l’avait souligné en 2005, l’articulation
 L’insuffisance du dispositif antérieur d’indemnisation par la voie judicaire a conduit à la mise en place d’une indemnisation qui se  devait d’être rapide eu égard à la faible espérance de vie des personnes atteintes d’affections malignes. L’article 53 de la loi du 23 décembre 2000 instituant le fonds d’indemnisation des victimes de l’amiante (FIVA) précise ainsi que l’offre d’indemnisation doit être faite dans le délai de six mois compté à la réception de la demande. Le décret du 23 octobre 2001 (article 23) arrête que le fonds dispose d’un délai de deux mois pour procéder au versement de l’indemnisation après réception de l’acceptation de l’offre par la victime.
 
 <!-- p. 287 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 287
 
@@ -5498,7 +5204,6 @@ Depuis 2011, les maladies graves sont traitées dans un délai plus long que les
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Pour ce qui est des délais de règlement, ils sont restés continument supérieurs à deux mois de 2006 à 2012, puis se sont améliorés pour se conformer en septembre 2013 à l’obligation fixée par la loi.
 
@@ -5508,10 +5213,8 @@ Outre des problématiques récurrentes d’organisation interne et de liaison av
 
 L’un des objectifs poursuivis lors de la mise en place d’un système d’indemnisation assurant une réparation intégrale était de limiter le contentieux. Or l’intervention du FIVA n’a pas empêché la croissance de ce dernier, du fait notamment d’une absence de référentiel règlementaire qui laisse au conseil d’administration du FIVA et en dernier ressort au juge le soin de définir les principes de l’indemnisation. Le nombre de recours reste élevé malgré un infléchissement qui se confirme depuis 2011.
 
-##### Tableau : évolution du contentieux indemnitaire du FIVA
-
 <!-- tableau id=p288-t541 pages=288 -->
-Tableau : évolution du contentieux indemnitaire du FIVA
+- **Titre** : Tableau : évolution du contentieux indemnitaire du FIVA
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5522,7 +5225,6 @@ Tableau : évolution du contentieux indemnitaire du FIVA
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 289
 
@@ -5538,7 +5240,6 @@ Lors de la première élaboration de son barème, le fonds d’indemnisation des
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’élaboration parfois évoquée d’un référentiel réglementaire serait de
 
@@ -5555,7 +5256,6 @@ Certaines cours d’appel (Douai, Caen, Metz, notamment) ont accordé aux victim
 [^106]: 106 Le préjudice d’anxiété a été reconnu par un arrêt de la Cour de cassation du 11 mai 2010 au terme duquel un salarié qui avait travaillé dans un établissement figurant sur une liste établie par arrêté ministériel se trouvait par le fait de l’employeur dans une situation d’inquiétude permanente face au risque de déclarer à tout moment une maladie liée à l’amiante. Cette anxiété était réactivée par les contrôles et examens réguliers qu’il était amené à subir. Par un arrêt du 25 septembre 2013, la Cour de cassation a confirmé l’existence de ce préjudice pour les salariés ayant été exposés à l’amiante et a précisé que le simple fait d’avoir travaillé dans une entreprise figurant sur les listes était suffisant pour que ce préjudice existe sans qu’il soit nécessaire de le documenter.
 
 <!-- p. 291 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 291
 
@@ -5579,7 +5279,6 @@ La phase actuelle de relative stabilisation offre l’opportunité d’une réfl
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Cette réflexion devrait en ce sens rechercher une adaptation du dispositif de cessation anticipée d’activité à la réalité des expositions dans les entreprises tout en l’étendant aux malades de l’amiante qui aujourd’hui ne peuvent y prétendre. Elle devrait aussi viser une simplification des modalités de l’indemnisation des victimes de sorte que les délais fixés par la loi soient respectés et que les contentieux de toute nature soient réduits.
 
@@ -5600,7 +5299,6 @@ La Cour formule ainsi les recommandations suivantes :
 -en élaborant un référentiel d’indemnisation commun applicable à toutes les réparations de dommages corporels, ou, à défaut en regroupant sur une ou plusieurs cours d’appel le contentieux indemnitaire relatif à l’amiante.
 
 <!-- p. 293 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -5617,7 +5315,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, DU MINISTRE DES AFFAIRES SOCIALES ET DE LA SANTÉ, DU MINISTRE DU TRAVAIL, DE L’EMPLOI, DE
 
@@ -5638,7 +5335,6 @@ Ces progrès, qui résultent d'un travail au long cours engagé par la direction
 Il doit être souligné, de surcroît, que cette progression ne s’est pas faite au détriment des victimes de maladies dites bénignes : 63 % de ces victimes avait reçu une offre d’indemnisation dans les 6 mois en 2012 ; cette proportion était de 69 % au 30 novembre 2013 et, sur la période courant de septembre à novembre, de 70 %.
 
 <!-- p. 295 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 295
 
@@ -5658,7 +5354,6 @@ En outre, cette proposition, qui conduirait à accorder systématiquement un sur
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Enfin il faut souligner qu'une fois la victime indemnisée, le FIVA est subrogé dans ses droits pour agir contre le responsable du dommage. Si la faute inexcusable de celui-ci lui paraît avérée, il engage ainsi l'action récursoire, à la place de la victime qui n'est donc pas « contrainte de recourir à la voie judiciaire », dès lors que celle-ci est susceptible d'emporter une indemnisation supérieure ou la récupération des sommes qu'il a versées. Le Gouvernement s'est d'ailleurs attaché, lors de la précédente loi de financement de la sécurité sociale, à donner aux caisses primaires et au FIVA les moyens juridiques d'éviter que cette récupération n'échoue pour un motif de procédure lié à la reconnaissance du caractère professionnel de la maladie.
 
@@ -5671,7 +5366,6 @@ Remarques relatives à l'allocation de cessation anticipée des travailleurs de 
 Nous n'ignorons pas les imperfections du dispositif de l'allocation de cessation anticipée des travailleurs de l'amiante (ACAATA) prévu pour les salariés d'entreprises relevant du régime général ou de celui des salariés agricoles : des assurés peuvent être amenés à percevoir cette allocation alors qu'au regard du métier qu'ils ont exercé, ils n'ont pas été exposés de façon certaine à l'amiante ; d'autres assurés ne la perçoivent pas alors qu'ils ont probablement été exposés. C'est d'ailleurs pourquoi le Gouvernement a accepté, dans le cadre de la précédente loi de financement, de préparer un rapport relatif à la faisabilité d'une voie d'accès individuelle à cette allocation. Ce rapport est encore en cours d'élaboration, en raison de la complexité du sujet, que le rapport souligne au demeurant bien en rappelant les difficultés du dispositif italien.
 
 <!-- p. 297 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 297
 
@@ -5687,14 +5381,12 @@ Le drame de l'amiante, par l'importance du nombre de personnes touchées, consti
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - l'existence du Fonds de cessation anticipée d'activité des travailleurs de l'amiante (FCAATA) est totalement transparente pour les salariés, qui s'adressent seulement à leur caisse de retraite pour percevoir l'ACAATA;
 
 - un seul organisme, le FIVA, indemnise toutes les victimes de l'amiante, qu'elles aient été exposées à cette fibre dans un cadre professionnel ou environnemental ; si leur maladie a une origine professionnelle et qu'elle n'est pas d'ores et déjà prise en charge comme telle par la sécurité sociale, c'est le FIVA qui accomplit en lieu et place de la victime les démarches nécessaires pour aboutir à cette prise en charge.
 
 <!-- p. 299 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 299
 
@@ -5714,7 +5406,6 @@ La situation des actions successorales, tant pour les offres que pour leur paiem
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 5 - Enfin, l’activité contentieuse liée à la contestation des offres du FIVA est en diminution constante depuis quatre ans atteignant, à la fin 2013, moins de 880 recours, soit le chiffre le plus faible depuis 2006. Le respect par le FIVA des délais légaux et réglementaires réduit de facto les contentieux pour rejet implicite (plus du tiers du contentieux selon la Cour des comptes). Les dispositions prises par le législateur en matière de prescription et la délibération du conseil d’administration du 29 octobre 2012 concernant le contentieux dit « de la Cour d’appel de Douai » évoqué par la Cour des comptes, ont également participé à cette baisse du nombre de recours contre les décisions du Fonds. Les suites de cette dernière mesure et son règlement, qui revêtent un caractère exceptionnel, sont décrits de façon exhaustive dans le rapport d’activité 2012 du FIVA. Le traitement des 664 dossiers concernés impacte fortement l’activité des services du FIVA en ce qu’il nécessite un suivi individualisé dans le respect des règles de la comptabilité publique.
 
@@ -5727,7 +5418,6 @@ Le FIVA permet d’indemniser toutes les victimes de l’amiante dans un context
 [^3]: 3 - Le service médical du FIVA joue un rôle important à l’entrée dans le dispositif d’indemnisation décrit ci-dessus, puis dans l’appréciation des préjudices, leur graduation en fonction d’un barème médical qui n’est pas superposable à celui de l’assurance maladie, notamment pour les pathologies lourdes. Dès lors, de par les textes fondateurs du FIVA, la mission de sa médecine conseil est distincte de celle de la médecine conseil
 
 <!-- p. 301 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 301
 
@@ -5741,7 +5431,6 @@ de l’assurance maladie : barèmes médicaux différents, réparation intégral
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### RÉPONSE DE LA PRÉSIDENTE DU CONSEIL DE SURVEILLANCE DU FONDS DE CESSATION ANTICIPÉE D’ACTIVITÉ DES TRAVAILLEURS DE L’AMIANTE (FCAATA)
 
@@ -5754,7 +5443,6 @@ Les partenaires sociaux et les représentants des associations membres du consei
 Le conseil de surveillance, pas plus que la CDC, n’est en capacité d’apprécier la gestion par les CARSAT de ce dispositif, ce qui suppose des contrôles sur place.
 
 <!-- p. 303 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INDEMNISATION DES VICTIMES DE L’AMIANTE : DES PRIORITÉS À MIEUX CIBLER 303
 
@@ -5771,7 +5459,6 @@ Si je comprends la volonté d’alléger les contraintes qui pèsent sur les vic
 Par ailleurs, il convient de souligner que, par nature, l’indemnisation de la faute inexcusable de l’employeur ne doit peser ni sur les comptes du FIVA ni sur ceux de la branche AT-MP et que, par conséquent, un mécanisme de recouvrement auprès des entreprises doit donc être prévu.
 
 <!-- p. 305 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 8 La direction de l’information légale et
 
@@ -5795,7 +5482,6 @@ La fusion a visé trois objectifs : réaliser des économies d’effectifs dans 
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Aujourd’hui, la Cour établit un premier bilan de cette fusion et souligne les difficultés à surmonter pour que la DILA assure sa viabilité.
 
@@ -5816,7 +5502,6 @@ Les deux anciennes directions étaient réparties sur quinze sites différents. 
 Toutefois, la direction ne disposera pas d’un progiciel informatique intégré de gestion budgétaire et comptable avant 2015, alors que les outils
 
 <!-- p. 307 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA DIRECTION DE L’INFORMATION LÉGALE ET ADMINISTRATIVE (DILA) : UN AVENIR INCERTAIN 307
 
@@ -5840,7 +5525,6 @@ La stratégie de la DILA vise simplement à développer, à moyen terme, une off
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## II - Un « modèle économique » fragile
 
@@ -5857,7 +5541,6 @@ Les ressources provenant des annonces du BODACC sont largement dépendantes de l
 [^109]: 109 Complètement dématérialisé. 110 Toujours en impression « papier ». 111 Service de renseignement administratif en ligne.
 
 <!-- p. 309 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA DIRECTION DE L’INFORMATION LÉGALE ET ADMINISTRATIVE (DILA) : UN AVENIR INCERTAIN 309
 
@@ -5869,19 +5552,17 @@ Face à cette évolution, la DILA tente de développer de nouvelles ressources11
 
 Les recettes de la DILA, en progression jusqu’en 2011 atteignant 224 M€, se sont établies à 211 M€ en 2012, en baisse de 6 % par rapport à 2011.
 
-##### Tableau : l’évolution des recettes de la DILA (2009 – 2012)
-
 <!-- tableau id=p309-t481 pages=309 -->
-Tableau : l’évolution des recettes de la DILA  (2009 – 2012)
+- **Titre** : Tableau : l’évolution des recettes de la DILA  (2009 – 2012)
 
 | En M€ | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
 | Recettes d’annonces | 178,4 | 184,5 | 205,2 | 194,0 |
 | Autres recettes | 29,7 | 21,8 | 19,3 | 16,7 |
 | Total | 208,1 | 206,3 | 224,5113 | 210,7 |
-<!-- /tableau -->
 
-Source : DILA
+- **Source** : DILA
+<!-- /tableau -->
 
 S’agissant de l’année 2013, les prévisions de recettes inscrites en loi de finances s’établissent à un total de 219,5 M€ (194,4 M€ en recettes d’annonces et 25,1 M€ en autres recettes). Cependant, les résultats observés au premier semestre 2013 ont conduit la DILA à diminuer les prévisions de recettes et à ajuster les dépenses en conséquence.
 
@@ -5889,7 +5570,6 @@ S’agissant de l’année 2013, les prévisions de recettes inscrites en loi de
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’évolution des résultats nets de la DILA commence d’ailleurs à traduire cette nouvelle tendance : en 2010 : 45,6 M€ ; en 2011 : 46,7 M€ ; en 2012 : 17,2 M€ ; en 2013 : 26 M€ selon les estimations de la DILA114.
 
@@ -5910,7 +5590,6 @@ La SACI-JO est régie par le statut de la presse parisienne et dispose d’un qu
 [^114]: 114 Le résultat net de l’année 2012 est en forte diminution, parce que cet exercice a connu une hausse exceptionnelle de charges en raison de sorties d’immobilisations et de la constitution de provisions, notamment pour congés payés et créances douteuses. L’écart de 30 M€ observé cette année-là correspond donc à des opérations non récurrentes, constituant en partie un rattrapage par rapport aux exercices antérieurs, qui en auraient été alors impactés.
 
 <!-- p. 311 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA DIRECTION DE L’INFORMATION LÉGALE ET ADMINISTRATIVE (DILA) : UN AVENIR INCERTAIN 311
 
@@ -5934,7 +5613,6 @@ En ce qui concerne les agents de la seule DILA, hors les salariés de la SACI-JO
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le coût des revenus de remplacement117 des 130 salariés précités est estimé à 35,4 M€ sur la période 2007-2020.
 
@@ -5955,7 +5633,6 @@ Cette décision a reposé sur des considérations diverses : le souhait de ne pa
 [^116]: 116 Les engagements hors bilan relatifs à la caisse des pensions et de prévoyance, qui concernent l’ensemble des agents de la DILA et de la SACI-JO, sont évalués à un total agrégé de 104 M€ pour les années 2013 à 2017. 117 Le revenu de remplacement, qui ne peut être inférieur à 78 % de la rémunération nette des douze derniers mois, se compose d’une allocation mensuelle et d’une indemnité de mise à la retraite.
 
 <!-- p. 313 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA DIRECTION DE L’INFORMATION LÉGALE ET ADMINISTRATIVE (DILA) : UN AVENIR INCERTAIN 313
 
@@ -5977,7 +5654,6 @@ L’acquisition de la nouvelle rotative, en remplacement de l’ancien équipeme
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Selon la DILA, la décision a été prise en tablant sur l’hypothèse d’un retour sur investissement atteint en 2017.
 
@@ -5994,7 +5670,6 @@ Sauf à ce que la DILA puisse devenir l’imprimeur privilégié, sinon obligé,
 Au-delà, pour que la DILA développe son activité sur des ressources propres, celles-ci ne peuvent pas être uniquement dépendantes de publications de caractère régalien, basées sur des tarifs réglementés largement artificiels dont le devenir sera, à terme, compromis par les mesures de simplification administrative et de baisses des charges des entreprises.
 
 <!-- p. 315 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA DIRECTION DE L’INFORMATION LÉGALE ET ADMINISTRATIVE (DILA) : UN AVENIR INCERTAIN 315
 
@@ -6015,7 +5690,6 @@ La Cour formule les recommandations suivantes :
 \3. alléger les charges de la DILA, notamment par la réduction des coûts salariaux directs et de ceux, indirects, résultant de la sous-traitance.
 
 <!-- p. 317 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -6026,7 +5700,6 @@ La Cour formule les recommandations suivantes :
 <!-- /sommaire -->
 
 <!-- p. 318 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 318                                                                                                           COUR DES COMPTES
 
@@ -6047,7 +5720,6 @@ Il convient, enfin, de relever le régime spécifique de la « caisse de pension
 L’activité de publication a elle aussi été modernisée. La DILA a ainsi procédé en 2011-2012 à une refonte éditoriale consistant à supprimer trois revues – Regards sur l’actualité, Problèmes politiques et sociaux, Grande Europe. Elle a réalisé une nouvelle maquette notamment pour Les Cahiers français et Problèmes économiques ainsi qu’une nouvelle formule éditoriale.
 
 <!-- p. 319 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA DIRECTION DE L’INFORMATION LÉGALE ET ADMINISTRATIVE (DILA) : UN AVENIR INCERTAIN 319
 
@@ -6064,7 +5736,6 @@ Dans cette optique, la DILA se tourne dorénavant vers une offre de services à 
 En conclusion, la DILA a été chargée de poursuivre ses efforts pour maîtriser ses dépenses d’exploitation, de développer de nouveaux services numériques à destination des administrations, des citoyens, des entreprises et du monde associatif et de maintenir ses recettes d’annonces tout en proposant de nouvelles prestations dans le domaine de l’impression et de l’édition.
 
 <!-- p. 320 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 320                                                                                                           COUR DES COMPTES
 
@@ -6079,7 +5750,6 @@ Tout d'abord, nous partageons votre analyse sur l'évolution des recettes. L'éq
 Nous partageons également votre analyse sur la nécessaire maîtrise des charges en particulier les dépenses de personnel directes et indirectes. Les prochains budgets devront poursuivre la réduction des effectifs qui devra se traduire également par une baisse de la masse salariale.
 
 <!-- p. 321 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA DIRECTION DE L’INFORMATION LÉGALE ET ADMINISTRATIVE (DILA) : UN AVENIR INCERTAIN 321
 
@@ -6106,7 +5776,6 @@ Par ailleurs, je désirerais comprendre ce que vous entendez par « elle est enc
 En fait, ces mutualisations de personnels étaient rendues nécessaires et souhaitables au regard des évolutions professionnelles liées à la
 
 <!-- p. 322 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 322                                                                                                           COUR DES COMPTES
 
@@ -6131,7 +5800,6 @@ Cependant, je partage votre avis sur la DILA et sur la place qu’elle doit occu
 Pour conclure sur ce chapitre, je vous rappelle, à la lecture du rapport,  que la SACIJO gère uniquement les personnels et la production de ses deux ateliers graphiques prépresse et impression mais qu’elle n’a pas de responsabilité sur la brochage/finition, l’expédition la distribution et la maintenance dont les agents et les missions sont du ressort de la DILA. L’imprimerie et ses effectifs sont de fait répartis sur les deux entités.
 
 <!-- p. 323 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA DIRECTION DE L’INFORMATION LÉGALE ET ADMINISTRATIVE (DILA) : UN AVENIR INCERTAIN 323
 
@@ -6140,7 +5808,6 @@ En dernier point et pour être le plus exhaustif, sachez que la SACIJO dispose d
 Toutes nos études sont réalisées dans le respect de nos engagements sur la maîtrise des coûts, la qualité du travail et la réactivité de nos personnels, dans un esprit d’intérêt général, au service du citoyen.
 
 <!-- p. 325 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 9 Les facilités de circulation de la SNCF : une rationalisation à peine
 
@@ -6158,7 +5825,6 @@ Afin d’examiner les suites données par la SNCF, la Cour a mené en 2013 un co
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## I - Les facilités de circulation des personnels de la
 
@@ -6179,7 +5845,6 @@ Sur les lignes à réservation obligatoire (lignes à grande vitesse et quelques
 [^121]: 121 Pour les conjoints et enfants de moins de 21 ans des cheminots sous statut, actifs ou retraités : 16 droits à voyage par an, permettant de voyager gratuitement (hors trains soumis à restriction et hors prix de la réservation) jusqu’au surlendemain, à 12 heures, du début du voyage. 122 Ainsi en 2013 : 13,40 € pour une réservation de TGV en 1e classe en période de pointe mais 1,50 € pour une réservation TGV en période normale.
 
 <!-- p. 327 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 327
 
@@ -6195,7 +5860,6 @@ La SNCF invoque, pour légitimer les facilités de circulation, le décret-loi d
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ces révisions successives ont très rapidement dépassé la définition de 1938 et ont substantiellement élargi le champ des bénéficiaires.
 
@@ -6208,7 +5872,6 @@ De même, la limitation aux « enfants mineurs » posée par le texte de 1938 a 
 Par ailleurs, les quelque 3 360 médecins exerçant à temps complet ou partiel au profit de la SNCF bénéficient, comme les cheminots, de facilités de circulation pour eux-mêmes et leurs ayants droit, avantage présenté par la SNCF comme un moyen de s’attacher la collaboration durable de ces praticiens.
 
 <!-- p. 329 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 329
 
@@ -6231,7 +5894,7 @@ Tableau : nombre de bénéficiaires des facilités de circulation
 <!-- /tableau -->
 
 <!-- tableau id=p329-t379 pages=329 -->
-Retraités
+- **Titre** : Retraités
 
 |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -6246,9 +5909,9 @@ Retraités
 | Total | 838 939 | 830 506 | 756 576 |
 | dont agents | 327 209 | 283 006 | 347 569 |
 | dont ayants droit | 511 730 | 547 500 | 409 007 |
-<!-- /tableau -->
 
-Source : SNCF126
+- **Source** : SNCF126
+<!-- /tableau -->
 
 Si le nombre de bénéficiaires a diminué de 10 % depuis la précédente intervention de la Cour, passant de 838 939 en 2009 à 756 576 en 2011, on observe qu’à cette date les cheminots en activité ne représentaient, avec 163 005 personnes, que 21,5 % des bénéficiaires, derrière les retraités (24,3 %) et largement derrière les ayants droit, qui, avec 409 000 personnes, en constituaient 54,1 %.
 
@@ -6256,7 +5919,6 @@ Si le nombre de bénéficiaires a diminué de 10 % depuis la précédente interv
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Encore ces chiffres de la SNCF doivent-ils être complétés. Ne recensant parmi les ayants droit que ceux qui reçoivent automatiquement leur dotation en titres de circulation, à savoir les partenaires de couple et les enfants de moins de 21 ans, ils ne prennent pas en compte ceux qui doivent en faire la demande (ce droit est alors qualifié de « quérable »), soit plus de 340 000 personnes : ascendants (248 000 personnes), enfants majeurs de plus de 21 ans à charge (12 028 personnes), enfants de quatre à moins de douze ans (78 504 personnes), médecins et leurs ayants droit (8 818 personnes).
 
@@ -6269,7 +5931,6 @@ La SNCF a entrepris en 2009 une amélioration de la gestion des facilités de ci
 La SNCF a introduit en 2009 le Pass Carmillon, une carte d’identité dotée d’une puce électronique et reliée à une base de données centrale. Cette carte, fournie à tous les agents actifs ou retraités, facilite le processus de réservation et permet aux contrôleurs exerçant dans les trains de vérifier, pour autant qu’ils utilisent leur terminal de lecture, les droits de son détenteur. Elle peut être invalidée à distance en cas de perte, de vol, ou d’expiration des droits du titulaire. Par ailleurs, permettant un décompte immédiat et une facturation en temps réel des réservations, l’introduction du Pass Carmillon a permis de mettre fin aux pratiques qui consistaient à réserver une place dans plusieurs trains pour un même trajet en attendant de savoir lequel on allait prendre, ou à réserver toutes les couchettes d’un même compartiment pour ne pas avoir de voisin. La SNCF considère que le coût de l’élaboration et du déploiement du Pass Carmillon a été immédiatement amorti par la suppression du manque à gagner provoqué par ces réservations abusives.
 
 <!-- p. 331 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 331
 
@@ -6291,7 +5952,6 @@ Il conviendrait qu’une nouvelle convention prenne en compte ces avantages de f
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Enfin, une régularisation s’impose également du point de vue fiscal : les facilités de circulation constituant un avantage en nature, leur valeur devrait être déclarée à l’administration des impôts tant par l’employeur que par le salarié.
 
@@ -6310,7 +5970,6 @@ La SNCF a une conception minimaliste de ce manque à gagner, puisqu’elle l’e
 La Cour considère pour sa part que le manque à gagner correspond à la différence entre les contributions actuellement payées par les bénéficiaires des facilités et ce qu’ils payeraient s’ils étaient assujettis aux tarifs commerciaux applicables aux voyageurs « normaux », en tenant compte de la diminution corrélative du nombre de leurs voyages en train. 127 Contribution aux frais de réservation et part du prix du billet non couverte par la réduction de 90 % dont bénéficient les conjoints et les enfants mineurs au-delà de leur contingent de voyages gratuits, soit 19,8 M€ en 2011.
 
 <!-- p. 333 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 333
 
@@ -6334,7 +5993,6 @@ On relèvera néanmoins le cas du ministère de l’écologie, du développement
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ainsi, pour des raisons qui ne sont pas apparues clairement à la Cour, 509 contrôleurs des transports terrestres disposaient début 2013 d’une carte de circulation régionale, théoriquement destinée à un usage professionnel mais pouvant en pratique être utilisée à titre privé. Or le concours apporté par ces fonctionnaires, qui dépendent de la sous-direction des transports routiers, à l’exécution du service des chemins de fer apparaît des plus limités.
 
@@ -6347,7 +6005,6 @@ Enfin, les conventions conclues entre la SNCF, l’Assemblée nationale et le S�
 [^128]: 128 Soit près de 1 000 personnes à la fin de l’année 2012.
 
 <!-- p. 335 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 335
 
@@ -6367,7 +6024,6 @@ L’exigence de transparence requiert que les conditions d’octroi de facilité
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -6392,7 +6048,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 -en se dotant des instruments nécessaires pour mesurer l’usage individuel de ces facilités ;
 
 <!-- p. 337 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 337
 
@@ -6413,7 +6068,6 @@ LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE
 -la définition de critères objectifs pour la délivrance de ces facilités à des tiers.
 
 <!-- p. 339 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -6429,7 +6083,6 @@ LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE
 #### Ministre de l’écologie, du développement durable et de l’énergie
 
 <!-- p. 340 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 340                                                                                                           COUR DES COMPTES
 
@@ -6448,7 +6101,6 @@ Notamment, il nous semble nécessaire d'assurer une traçabilité individuelle d
 Toute évolution du système, qui relève avant tout de la responsabilité de la direction de l'entreprise, devrait évidemment faire l'objet d'une concertation sociale approfondie.
 
 <!-- p. 341 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 341
 
@@ -6473,7 +6125,6 @@ La Cour estime à plus d'une centaine de millions d'euros le manque à gagner de
 \3. Concernant les régularisations au titre des cotisations sociales et de l'impôt sur le revenu
 
 <!-- p. 342 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 342                                                                                                           COUR DES COMPTES
 
@@ -6492,7 +6143,6 @@ Concernant la convention passée par la DGITM « relative aux cartes de circulat
 Je considère comme la Cour que les conditions d'octroi de ces facilités doivent respecter des critères objectifs arrêtés par le conseil d'administration de l'entreprise.
 
 <!-- p. 343 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 343
 
@@ -6511,7 +6161,6 @@ La Cour recommande d'amplifier cet effort de rationalisation en révisant les mo
 S’agissant des relations avec les organismes tiers, je suis favorable à la pleine mise en œuvre de la recommandation visant à conventionner, moyennant contrepartie financière, la délivrance de facilités de circulation. Par ailleurs, la délivrance des facilités attribuées à l’initiative de l’entreprise
 
 <!-- p. 344 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 344                                                                                                           COUR DES COMPTES
 
@@ -6522,7 +6171,6 @@ Au plan financier, la fourchette de « manque à gagner » résultant pour l'ent
 Enfin, l’évolution du traitement social et fiscal des facilités de circulation recommandée par la Cour nécessite de tenir compte de l'extrême diversité d’utilisation de ces facilités, marquée par une forte imbrication entre usages professionnel et privé. La reconnaissance de principe des facilités comme accessoire en nature au contrat de travail n’épuise donc pas à elle-seule la problématique de leur traitement social et fiscal. Je vous confirme à cet égard que SNCF, avec les autres acteurs concernés, en particulier l’Agence centrale des organismes de sécurité sociale, est engagé dans la recherche de solutions appropriées à ce sujet.
 
 <!-- p. 345 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES FACILITÉS DE CIRCULATION DE LA SNCF : UNE RATIONALISATION À PEINE ENTAMÉE 345
 
@@ -6533,7 +6181,6 @@ DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS)
 L'ACOSS souhaite porter à la connaissance de la Cour que les travaux d'élaboration d'une nouvelle convention couvrant la période courant à compter du 1er janvier 2013 sont en cours, et prendra en compte autant que possible les observations et recommandations formulées par la Cour, en prévision d'un projet finalisé en janvier 2014.
 
 <!-- p. 347 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Chapitre III
 
@@ -6544,7 +6191,6 @@ L'ACOSS souhaite porter à la connaissance de la Cour que les travaux d'élabora
 \2. La Chancellerie des universités de Paris : un établissement public à supprimer
 
 <!-- p. 349 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 1 SOVAFIM : un réexamen indispensable
 
@@ -6561,7 +6207,6 @@ La mission initiale de la société, commercialiser les actifs immobiliers deven
 Or la SOVAFIM n’est pas parvenue à élargir son activité de cession d’actifs immobiliers d’origine publique : les tentatives de diversification de ses partenaires n’ont guère eu de résultats ; les relations avec les ministères sont malaisées et certains dossiers mal engagés.
 
 <!-- p. 350 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 350 COUR DES COMPTES
 
@@ -6578,7 +6223,6 @@ La SOVAFIM s’est vu transférer 158 biens par Réseau ferré de France (RFF), 
 RFF, qui a tiré peu de bénéfices de ces cessions, n’a pas effectué de nouveaux transferts à la SOVAFIM après 2007 ; les relations entre RFF et la SOVAFIM sont restées tendues, comme en témoigne le caractère laborieux de l’apurement de leurs relations financières.
 
 <!-- p. 351 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 351
 
@@ -6601,7 +6245,6 @@ De manière générale, ce type d’opération pose de délicats problèmes d’
 Entre 2009 et 2012, la SOVAFIM a réalisé 23,46 M€ de plus-values brutes, concentrées sur un nombre limité d’opérations : 21,32 M€
 
 <!-- p. 352 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 352 COUR DES COMPTES
 
@@ -6616,7 +6259,6 @@ Un projet d’accord-cadre tripartite entre France Domaine, les ministères et l
 [^130]: 130 Le loyer payé par Postimmo rapportait plus à la SOVAFIM que le placement de la trésorerie issue de cette vente. La volonté de se constituer un patrimoine aurait pu conduire la SOVAFIM à conserver ce bien. Deux séries de considérations l’ont poussée à vendre. En premier lieu, sans ce résultat exceptionnel, elle aurait été en perte sur l’exercice 2011, pour la première fois de son existence. En second lieu, la réalisation de cet actif s’est inscrite dans la perspective de la constitution d’un « trésor de guerre » en vue de la réalisation de l’opération Ségur-Fontenoy. 131 Hors le terrain de Sourdun (Seine-et-Marne), mentionné ci-dessous.
 
 <!-- p. 353 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 353
 
@@ -6637,7 +6279,6 @@ L’État a vendu en 2008 les immeubles des 19 et 21 avenue Bosquet à la SOVAFI
 L’Organisation internationale de la francophonie (OIF) est entrée dans les lieux au 1er janvier 2011. L’opération n’a pas fait l’objet de critiques sous l’angle de la conduite des travaux, de la qualité du produit,
 
 <!-- p. 354 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 354 COUR DES COMPTES
 
@@ -6658,7 +6299,6 @@ La SOVAFIM prévoit d’étendre son activité dans le secteur solaire. Son cons
 [^132]: 132 Une autre partie de ce terrain a été utilisée pour implanter un « internat d’excellence ». 133 Ce partenaire détient 50,1 % du capital, de manière à ce que SOVASUN ne soit pas entité adjudicatrice.
 
 <!-- p. 355 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 355
 
@@ -6677,7 +6317,6 @@ Le loyer de Bosquet, la redevance du parking et les recettes de SOVASUN constitu
 La politique financière de la SOVAFIM a été dominée par la volonté d’accumuler des disponibilités pour être en mesure de saisir des opportunités d’investissement, avant même que ces opérations soient devenues certaines. Un contrat de financement a ainsi été souscrit fin 2009 dans la perspective de l’opération « Vauban » ; celle-ci a été abandonnée mais l’emprunt de 70 M€ a été souscrit en 2010. La
 
 <!-- p. 356 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 356 COUR DES COMPTES
 
@@ -6700,7 +6339,6 @@ La supervision de la SOVAFIM relève de trois services du ministère de l’éco
 [^134]: 134 Grâce à la vente de l’immeuble de La Poste.
 
 <!-- p. 357 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 357
 
@@ -6721,7 +6359,6 @@ La pluralité des « tutelles » et la diversité de leurs points de vue ne favo
 Dans ce contexte, les réorientations successives de la SOVAFIM se sont faites au fil de l’eau, l’État consentant aux projets de la société, sans toujours veiller à adapter le cadre législatif et réglementaire qui les régit.
 
 <!-- p. 358 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 358 COUR DES COMPTES
 
@@ -6740,7 +6377,6 @@ Au vu des seuls éléments qui précèdent, la Cour n’aurait pu que renouveler
 La donne a été modifiée par la décision de confier à la SOVAFIM la transformation de l’îlot Ségur-Fontenoy136. Il a d’abord été envisagé de vendre ces locaux. Le produit attendu de leur cession ayant été jugé trop faible pour justifier leur mise sur le marché, la décision a été prise en 2009 de les réaménager pour y installer des services du Premier ministre 135 Elle visait à favoriser le financement par la SOVAFIM de l’opération Ségur-Fontenoy. 136 Bâtiments sis dans le 7ème arrondissement de Paris, construits entre les deux guerres, initialement affectés au ministère de la marine marchande (place Fontenoy) et au ministère des postes et télécommunications (avenue de Ségur) et en dernier lieu au ministère de l’écologie.
 
 <!-- p. 359 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 359
 
@@ -6757,7 +6393,6 @@ Le choix du promoteur devrait être aussitôt suivi du dépôt du permis de cons
 [^137]: 137 Le droit de superficie est la propriété des seules constructions, distinguée de la propriété du sol, laquelle reste détenue par le tréfoncier, en l’occurrence l’État.
 
 <!-- p. 360 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 360 COUR DES COMPTES
 
@@ -6776,7 +6411,6 @@ Les consultations externes ont été limitées : le conseil de l’immobilier de
 [^138]: 138 Formule utilisée dans le même quartier pour le réaménagement des locaux des ministères sociaux. À l’occasion de son rapport public annuel 2008, la Cour avait critiqué plusieurs des aspects de la rénovation de ce site en particulier, le caractère tardif de l’élaboration du projet d’ensemble ainsi que le dérapage des délais et des coûts. Prévue initialement en 2005, la date d’achèvement des travaux a été reportée à 2013. Estimé à 123 M€ en valeur 2005, dans le schéma initial, le coût final a dépassé 195 M€.
 
 <!-- p. 361 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 361
 
@@ -6793,7 +6427,6 @@ Ces questions complexes ont été partiellement éludées alors que, dans la mes
 [^139]: 139 Loi de finances rectificative pour 2006 du 30 décembre 2006. 140 Cette disposition résulte d'un amendement parlementaire adopté en 2007 (article 51 de la loi de finances pour 2008 du 24 décembre 2007). Elle n’a donc pu faire l’objet d’une consultation préalable du Conseil d’État ni d’une étude d’impact. 141 L’objectif était, afin d’éviter la répétition de scénarios analogues à celui des ex-locaux de l’Imprimerie nationale, vendus puis rachetés beaucoup plus cher, de permettre à la SOVAFIM d’héberger temporairement des biens en instance de réaffectation dans la sphère publique.
 
 <!-- p. 362 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 362 COUR DES COMPTES
 
@@ -6814,7 +6447,6 @@ Enfin, la SOVAFIM empruntera à un taux significativement plus élevé que ne le
 [^142]: 142 Prenant en compte les dépenses de fonctionnement et les coûts d’entretien et de maintenance.
 
 <!-- p. 363 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 363
 
@@ -6833,7 +6465,6 @@ En outre, un partenaire privé chercherait à engager le moins possible de fonds
 Enfin les loyers seront versés à une société publique. L’État peut espérer en recouvrer une partie à travers les dividendes susceptibles de lui être versés par la SOVAFIM.
 
 <!-- p. 364 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 364 COUR DES COMPTES
 
@@ -6852,7 +6483,6 @@ Il importe en tout état de cause de faire inclure par la SOVAFIM dans les contr
 Le bilan de cette opération ne pourra être dressé qu’a posteriori, avec trois étapes : la remise des locaux rénovés à l’État (2017), la fin de la première période de bail (2029), le retour des constructions à l’État (2047). Le terme éloigné des deux dernières échéances est en soi un
 
 <!-- p. 365 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 365
 
@@ -6873,7 +6503,6 @@ L’évolution la plus notable a été la transformation de la SOVAFIM en une «
 Cette mutation, nullement prévue lors de sa création, a été opérée dans un cadre juridique dépourvu de stabilité et de clarté : le texte de loi qui en est la base, l’article 141 de la loi n° 2006-1771, visait la seule fonction initiale de cession ; modifié trois fois depuis 2006, il manque de cohérence et son articulation avec les textes relatifs à la maîtrise d’ouvrage publique, à la commande publique, au régime des biens domaniaux suscite des problèmes d’interprétation.
 
 <!-- p. 366 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 366 COUR DES COMPTES
 
@@ -6892,12 +6521,9 @@ Dès lors que la SOVAFIM est impliquée dans le projet Ségur-Fontenoy, la Cour,
 \3. à l’issue de la livraison de l’îlot Ségur-Fontenoy rénové prévue pour 2017, statuer définitivement sur l’avenir de la SOVAFIM, en fonction des décisions prises sur les instruments à mettre en place pour mener la politique immobilière de l’État.
 
 <!-- p. 367 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
-
-## Sommaire des réponses
 
 <!-- tableau id=p367-t198 pages=367 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -6910,7 +6536,6 @@ Sommaire des réponses
 #### Premier ministre
 
 <!-- p. 368 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 368 COUR DES COMPTES
 
@@ -6933,7 +6558,6 @@ Deuxièmement, à l'image du recours aux contrats de partenariat mais pour un co
 Nous estimons donc que la SOVAFIM est un outil utile à la défense des intérêts patrimoniaux de l'État. Dans ce sens, conscients que l’activité de la SOVAFIM pâtit aujourd'hui d'un déficit de notoriété, nous souhaitons que
 
 <!-- p. 369 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 369
 
@@ -6954,7 +6578,6 @@ Troisièmement, la Cour affirme que l'opération est porteuse de « surcoûts bu
 D'une part, elle écrit que la « livraison anticipée du bâtiment Fontenoy « complique l’organisation du chantier et entraîne donc un surcoût, qui n’a pas fait l’objet d’une évaluation a priori ». Or le montant du loyer que l’État versera à la SOVAFIM a été arrêté en amont de la demande, acceptée par la SOVAFIM, de livrer Fontenoy dans un calendrier anticipé, demande qui n’engendre donc pas de surcoût pour l’État. Cette livraison anticipée est au contraire avantageuse pour l’État, puisqu’elle offre une plus
 
 <!-- p. 370 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 370 COUR DES COMPTES
 
@@ -6971,7 +6594,6 @@ La Cour considère par ailleurs que l'opération aurait dû faire l'objet d'un m
 [^143]: 143 « Des actifs immobiliers appartenant à l’État ou à ses établissements publics peuvent être transférés en pleine propriété à une société détenue par l’État ».
 
 <!-- p. 371 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 371
 
@@ -6980,7 +6602,6 @@ En conclusion de son projet d'insertion, la Cour indique que « les orientations
 Outre l'importance de mener à bien l'opération « Ségur-Fontenoy », nous réaffirmons notre souhait que la SOVAFIM occupe une place à part entière dans la conduite de la politique immobilière de l'État. La pédagogie sur les atouts spécifiques de cet instrument, destinée à renforcer la confiance de ses clients potentiels, sera au centre de nos préoccupations dans les prochains mois.
 
 <!-- p. 372 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 372 COUR DES COMPTES
 
@@ -7003,7 +6624,6 @@ Enfin, en tant qu’entreprise, il serait imprudent que la SOVAFIM limite son ac
 Au total, l’objectif de la SOVAFIM est de « créer de la valeur » à partir des biens acquis, qui sont conservés plus ou moins longtemps et sont transformés de manière plus ou moins importante par la société suivant la nature des biens et l’état des marchés immobiliers. La préoccupation constante de son conseil d’administration est de s’assurer que les opérations qui lui sont soumises dégagent une rentabilité raisonnable des fonds investis, compte tenu des risques qu’elles comportent.
 
 <!-- p. 373 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 SOVAFIM : UN RÉEXAMEN  INDISPENSABLE 373
 
@@ -7026,7 +6646,6 @@ menée à bien dans des conditions meilleures que prévues lors de la décision 
 progressé : l’opération de loin la plus importante est la cession du bâtiment EUROPE, au prix de 18.5 M€, prix de 18 % supérieur au « prix de réserve » de 15,7 M€ fixé par le conseil d’administration du 13 octobre 2011. Les opérations de valorisation des biens actuellement en portefeuille progressent à des rythmes différents suivants les dossiers : il ressort de l’expérience des années précédentes qu’il est prématuré d’en apprécier les résultats tant que ces opérations ne sont pas conclues.
 
 <!-- p. 374 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 374 COUR DES COMPTES
 
@@ -7043,7 +6662,6 @@ Il n’en demeure pas moins que la séquence des résultats reste dépendante de
 C’est pourquoi, ce sont les résultats tendanciels qu’il convient de prendre en compte pour apprécier et juger l’activité de la société : ces résultats sont en hausse depuis le point bas de l’exercice 2009, avec des fluctuations par rapport à cette tendance haussière, dépendant de la chronologie des cessions.
 
 <!-- p. 375 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 2 La Chancellerie des universités de
 
@@ -7062,7 +6680,6 @@ La Cour a demandé à plusieurs reprises, par la voie du rapport public et de r�
 Malgré les observations de la Cour, l’État a maintenu l’existence de l’ensemble de ces établissements publics et étendu, en 2002, leurs compétences. À l’issue du contrôle de six chancelleries (Amiens, Besançon, Caen, Créteil, Versailles, Corse), la Cour a une nouvelle fois demandé leur suppression par un référé du 19 mai 2008. Un nouvel examen des comptes et de la gestion de ces établissements publics est prévu en 2014.
 
 <!-- p. 376 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 376 COUR DES COMPTES
 
@@ -7085,7 +6702,6 @@ Ces immeubles sont entrés dans le patrimoine de l’université de Paris par ac
 [^144]: 144 Université Panthéon-Sorbonne, Université Panthéon-Assas, Université de la Sorbonne Nouvelle, Université Paris-Sorbonne, Université Paris Descartes, Université Pierre et Marie Curie, Université Paris Diderot, Université Vincennes-Saint-Denis, Université Paris Dauphine, Université Paris-Ouest Nanterre La Défense, Université Paris-Sud, Université Paris-Est Créteil Val-de-Marne et Université Paris-Nord.
 
 <!-- p. 377 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 377
 
@@ -7099,10 +6715,8 @@ Cependant, une comparaison du niveau de ces loyers par rapport à celui observé
 
 ##### Tableau n° 1 : comparaison des revenus réels et potentiels par type
 
-##### de logement du parc locatif géré par la Chancellerie (en euros)
-
 <!-- tableau id=p377-t471 pages=377 -->
-de logement du parc locatif géré par la Chancellerie (en euros)
+- **Titre** : de logement du parc locatif géré par la Chancellerie (en euros)
 
 | Type de logement | Loyers chancellerie (*) › Loyers mensuels | Loyers potentiels d'après l'OLAP › Loyers valeur basse | Loyers potentiels d'après l'OLAP › Loyers valeur moyenne | Loyers potentiels d'après l'OLAP › Loyers valeur haute |
 | --- | --- | --- | --- | --- |
@@ -7118,7 +6732,6 @@ de logement du parc locatif géré par la Chancellerie (en euros)
 Source : Cour des comptes à partir des données du schéma pluriannuel de stratégie immobilière de la Chancellerie et des relevés de l’observatoire des loyers de l'agglomération parisienne en 2012. Calcul effectué sur les seuls logements loués selon la loi de 1989, hors logements sous le régime de la loi de 1948 et hors baux commerciaux et professionnels.
 
 <!-- p. 378 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 378 COUR DES COMPTES
 
@@ -7129,7 +6742,6 @@ La valeur vénale du parc locatif ayant été estimée par France Domaine à 123
 Cette rentabilité est, en outre, affectée par la situation particulière de l’immeuble du 37-41, rue Jacob dans le sixième arrondissement de Paris : depuis 1997, ni le centre national de documentation pédagogique (CNDP) ni le centre régional de documentation pédagogique (CRDP), qui l’ont occupé successivement, ne versent de loyer à la Chancellerie.
 
 <!-- p. 379 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 379
 
@@ -7146,7 +6758,6 @@ La procédure d’affectation des logements apparaît peu transparente. Ainsi la
 Plus de la moitié des loyers versés par ces personnalités se situe à un niveau proche de celui de la valeur basse des loyers de référence de l’OLAP, voire inférieur dans quelques cas, étant mis à part les loyers relevant de la loi de 1948 qui se situent à un niveau encore plus faible.
 
 <!-- p. 380 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 380 COUR DES COMPTES
 
@@ -7177,7 +6788,6 @@ La Chancellerie administre plusieurs immeubles historiques issus de libéralité
 Pour renouer les attaches de la famille de Richelieu avec la Sorbonne, celui-ci fit donation du domaine de Richelieu (Indre-et-Loire)
 
 <!-- p. 381 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 381
 
@@ -7192,7 +6802,6 @@ La villa Finaly, située à quelques kilomètres du centre historique de Florenc
 Le domaine de Ferrières (Seine-et-Marne) a fait l’objet en 1975 d’une donation de M. Guy de Rothschild à la Chancellerie des universités de Paris, sous réserve de la création dans le château d’un centre d’études
 
 <!-- p. 382 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 382 COUR DES COMPTES
 
@@ -7211,7 +6820,6 @@ Le fonds littéraire donné en 1929 à l’université de Paris par le mécène 
 En 2012, le budget de fonctionnement de la bibliothèque s’est élevé à 312 929 €, dont 182 099 € pour le personnel propre de l’établissement public. Si l’on y ajoute le coût des fonctionnaires pris en charge par l’État, soit 206 140 € cette même année, le coût total du fonctionnement de la bibliothèque, hors bâtiment, s’est élevé à 519 069 €.
 
 <!-- p. 383 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 383
 
@@ -7230,7 +6838,6 @@ Une des rares activités de la Chancellerie susceptible de bénéficier à l’e
 En 2011 et en 2012, 42 prix solennels de la Chancellerie et cinq prix de thèse ont été décernés à des étudiants méritants pour un montant total de 430 000 €. D’autres prix sont attribués, dans les domaines littéraires, artistiques (prix Fénéon) et des droits de l’homme (prix Seligmann). Certains legs importants, comme le legs Poix, qui a dégagé en 2011 un revenu de 729 000 €, permettent d’apporter à des laboratoires universitaires franciliens des contributions financières significatives, notamment dans le domaine médical ; d’autres financent des bourses d’échanges de professeurs ou d’étudiants.
 
 <!-- p. 384 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 384 COUR DES COMPTES
 
@@ -7253,7 +6860,6 @@ Pour la Chancellerie, le fait que le décret de 1852 oblige la ville de Paris à
 La Chancellerie paie les charges communes aux différents occupants de la Sorbonne (fluides, chauffage, etc.) et, au prorata des
 
 <!-- p. 385 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 385
 
@@ -7274,7 +6880,6 @@ Une convention de prestation de service pour l’installation des bornes, d’un
 Cette opération ne fit jamais l’objet d’une information explicite et complète du conseil d’administration et s’est traduite par une perte sèche de 300 000 € pour le budget de la Chancellerie, qui explique la quasi-totalité du déficit de l’exercice 2007, d’un montant de 338 000 €.
 
 <!-- p. 386 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 386 COUR DES COMPTES
 
@@ -7295,7 +6900,6 @@ De manière récurrente, la Chancellerie des universités de Paris a été amen�
 Cette remise en ordre n’a pas empêché que la Chancellerie soit chargée en 2001 d’une nouvelle mission ne relevant pas de ses compétences statutaires : elle s’est vu confier, en Île-de-France, la procédure de recensement automatisé des vœux d’orientation des élèves
 
 <!-- p. 387 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 387
 
@@ -7312,7 +6916,6 @@ Or depuis quarante ans, la Chancellerie n’a pas démontré sa capacité à rem
 La Chancellerie n’a pas su développer des compétences suffisantes dans la gestion du patrimoine locatif ou historique, et celle-ci a été constamment marquée par un conservatisme exempt de toute vision prospective. L’obligation d’établir un schéma pluriannuel de stratégie immobilière aurait pu être l’occasion de définir une politique immobilière dont la Cour avait déploré l’absence dans son rapport public annuel de 1978 puis dans ses référés successifs. Cependant, le schéma élaboré par la Chancellerie de 2009 à 2011, que France Domaine n’a pas formellement approuvé, souffre de trop nombreuses lacunes pour constituer un véritable cadre stratégique.
 
 <!-- p. 388 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 388 COUR DES COMPTES
 
@@ -7329,7 +6932,6 @@ Cette incertitude est d’autant plus regrettable que, dès réception des chiff
 Le schéma pluriannuel évoque quelques perspectives concernant l’accroissement de la rentabilité du parc locatif ou la rénovation de l’îlot
 
 <!-- p. 389 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 389
 
@@ -7346,16 +6948,13 @@ Le résultat d’exploitation de la Chancellerie apparaît structurellement déf
 Sur la même période, le résultat d’exploitation est compensé par le résultat financier, qui subit un repli à partir de 2008.
 
 <!-- p. 390 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 390 COUR DES COMPTES
 
 ##### Tableau n° 2 : évolution des résultats de 2005 à 2011
 
-##### (en milliers d’euros)
-
 <!-- tableau id=p390-t206 pages=390 -->
-(en milliers d’euros)
+- **Titre** : (en milliers d’euros)
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7366,9 +6965,9 @@ Sur la même période, le résultat d’exploitation est compensé par le résul
 | Dont résultat financier | 2 048 | 2 120 | 2 545 | 2 232 | 1 466 | 1 696 | 1 469 |
 | Dont résultat exceptionnel | 157 | 243 | - 673 | 1 985 | 281 | 642 | 805 |
 | Dont impôts sur les bénéfices | - 25 | - 29 | - 37 | - | - | - | - |
-<!-- /tableau -->
 
-Source : comptes de la Chancellerie
+- **Source** : comptes de la Chancellerie
+<!-- /tableau -->
 
 Hormis l’accès à la villa Finaly, le bénéfice que retirent les universités représentées au conseil d’administration de l’établissement est pratiquement réduit au budget affecté aux prix, bourses et subventions, dont le montant s’est élevé en 2012 à 1,43 M€.
 
@@ -7379,7 +6978,6 @@ Cependant, la même année, la Chancellerie a reçu un concours total de l’Ét
 La Chancellerie apparaît comme un établissement public fortement imbriqué dans les services du rectorat alors qu’une partie importante de son activité concerne des biens qui ne sont ni sa propriété ni celle de l’État. L’organisation mise en place il y a quarante ans paraît de plus en plus inadaptée au nouveau contexte universitaire francilien.
 
 <!-- p. 391 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 391
 
@@ -7398,7 +6996,6 @@ La loi du 10 août 2007 relative aux libertés et responsabilités des universit
 Par ailleurs, le périmètre d’intervention de la Chancellerie ne correspond à aucun regroupement universitaire d’Île-de-France : l’établissement public réunit les treize universités issues de l’ancienne université de Paris, mais cet ensemble ne correspond à aucun des regroupements universitaires (pôle de recherche et d’enseignement
 
 <!-- p. 392 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 392 COUR DES COMPTES
 
@@ -7415,7 +7012,6 @@ Cette réforme pourrait s’organiser autour de deux principes : les services du
 [^145]: 145 Avenant n° 2 du 20 décembre 2013 à la convention entre l’État et l’ANR investissement d’avenir « opération Campus » du 29 juillet 2010. 146 Dans l’arrêté du 28 septembre 2011, les chancelleries des universités figurent dans la liste des organismes divers d’administration centrale ayant interdiction de contracter auprès d’un établissement de crédit un emprunt dont le terme est supérieur à douze mois ou d’émettre un titre de créance dont le terme excède cette durée. Cet arrêté ne s’applique pas aux emprunts contractés auprès de la Banque européenne d’investissement.
 
 <!-- p. 393 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 393
 
@@ -7434,7 +7030,6 @@ Rien n’impose que la Chancellerie soit dotée de la personnalité morale. La q
 L’organisation mise en place à la suite de la loi Edgar Faure présentait deux caractéristiques : les biens appartenant à l’ancienne université de Paris qui n’avaient pas été répartis entre les nouveaux établissements d’enseignement supérieur étaient placés sous le régime de
 
 <!-- p. 394 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 394 COUR DES COMPTES
 
@@ -7463,7 +7058,6 @@ La suppression de l’établissement public et la mise en place de cette nouvell
 Cet établissement public n’a pas démontré sa capacité à administrer efficacement les biens immobiliers qui lui étaient confiés, et sa gestion, malgré des améliorations ponctuelles, a continué de souffrir de nombreuses carences. Le positionnement de la Chancellerie est devenu anachronique tant par rapport à l’État que vis-à-vis des universités dont l’autonomie est aujourd’hui renforcée.
 
 <!-- p. 395 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 395
 
@@ -7480,7 +7074,6 @@ par l’établissement public pour le compte de l’État.
 En conséquence, la Cour recommande de supprimer l’établissement public de la Chancellerie des universités de Paris.
 
 <!-- p. 397 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## Sommaire des réponses
 
@@ -7498,7 +7091,6 @@ En conséquence, la Cour recommande de supprimer l’établissement public de la
 <!-- /sommaire -->
 
 <!-- p. 398 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 398 COUR DES COMPTES
 
@@ -7511,7 +7103,6 @@ Je note avec satisfaction que l’action administrative du recteur de Paris depu
 Par ailleurs, la situation d’occupation sans titre de locaux de la Chancellerie de Paris par le centre régional de documentation pédagogique, qui quittera ces locaux pour rejoindre en 2016 le futur siège des services de l’enseignement scolaire du rectorat de Paris, va faire l’objet d’une régularisation conformément à la demande de la Cour.
 
 <!-- p. 399 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 399
 
@@ -7530,7 +7121,6 @@ Compte tenu de ces éléments, les interrogations de la Cour des comptes quant �
 Le cas spécifique de la Chancellerie des universités de Paris pourrait toutefois faire l'objet d'un traitement particulier au regard de la responsabilité que l’État entend confier à la Chancellerie dans le cadre de l'opération « campus Paris », au titre de la gestion mutualisée de la dotation. Si une telle évolution devait se confirmer, elle devrait toutefois être conditionnée à une refonte de la gouvernance et de l'organisation de l’établissement, ainsi qu’à un recentrage de ses missions. En tout état de
 
 <!-- p. 400 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 400 COUR DES COMPTES
 
@@ -7547,7 +7137,6 @@ Sans attendre que soit définitivement arrêtée la stratégie du Gouvernement q
 L'élaboration d’un SPSI actualisé et révisé en profondeur, s'appuyant sur les acquis du premier document stratégique et sur les recommandations de la Cour des comptes, aura pour objectif d'engager la Chancellerie des universités dans la voie d'une gestion immobilière plus professionnelle et optimisée, en parallèle de la réflexion stratégique sur la gouvernance et les missions de la Chancellerie des universités de Paris. La stratégie
 
 <!-- p. 401 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 401
 
@@ -7562,7 +7151,6 @@ En ce qui concerne les domaines gérés par la Chancellerie des universités ré
 La Cour des comptes critique les évaluations domaniales relatives au recensement et à la valorisation du parc immobilier de la Chancellerie des universités de Paris. Nous souhaitons rappeler, à titre liminaire, l'importance du chantier de recensement et de valorisation du parc immobilier des opérateurs de l’État, qui s'inscrit dans la démarche de qualité comptable des opérateurs. Il s'agit d’un exercice lourd, qui a porté sur plus de 560 opérateurs de l’État et qui a fortement mobilisé les ressources de la direction générale des finances publiques, et ceux des services locaux du domaine en particulier. Cet exercice a été réalisé dans un calendrier
 
 <!-- p. 402 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 402 COUR DES COMPTES
 
@@ -7577,7 +7165,6 @@ Une évaluation réalisée dans une perspective de cession sur le marché va s'a
 Enfin, la qualité des évaluations est tributaire de la qualité inégale des inventaires établis par les opérateurs : les évaluateurs ne peuvent pallier l'absence d'exhaustivité ou de fiabilité des informations transmises. Toute
 
 <!-- p. 403 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 403
 
@@ -7588,7 +7175,6 @@ S'agissant du logement de fonction du recteur de l'académie de Paris, chancelie
 En conclusion de son rapport, la Cour des comptes estime que le contrôle effectué en 2012-2013 conduit à remettre en cause l’existence même de la Chancellerie des universités de Paris. La problématique de la suppression des chancelleries, à Paris et en région, nous paraît devoir être posée. De même, une révision profonde du périmètre des actifs immobiliers gérés par la Chancellerie pourrait être mise en œuvre dans le cadre d’une nouvelle stratégie immobilière de l'opérateur.
 
 <!-- p. 404 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 404 COUR DES COMPTES
 
@@ -7613,7 +7199,6 @@ Pour ce qui concerne la gestion du patrimoine historique, le ministère de l’e
 Conformément aux recommandations de la Cour, il demandera notamment à la Chancellerie de présenter un véritable projet pour la Villa
 
 <!-- p. 405 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 405
 
@@ -7634,7 +7219,6 @@ La dimension la plus importante de cette responsabilité tient à la programmati
 Ces orientations, qui mettent en œuvre la politique de site promue par la loi d’orientation sur l’enseignement supérieur et la recherche du 22 juillet dernier, seront traduites dans un contrat d’objectifs et de performance entre mon département ministériel et la Chancellerie dès 2014.
 
 <!-- p. 406 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 406 COUR DES COMPTES
 
@@ -7657,7 +7241,6 @@ La recommandation de suppression formulée par la Cour apparaît ainsi en décal
 Conformément aux dispositions du décret n° 71-1105 du 30 décembre 1971 modifié par le décret 2002-520 du 10 avril 2002, la Chancellerie a mission de gérer le patrimoine de l’indivision de l’ancienne Université de Paris pour le compte des treize universités héritières (Universités Panthéon-Sorbonne, Panthéon-Assas, Sorbonne Nouvelle, Paris-Sorbonne, Paris Descartes, Pierre-et-Marie-Curie, Paris Diderot, Vincennes-Saint-Denis, Paris Dauphine, Paris-Ouest Nanterre La Défense, Paris Sud, Paris-Est
 
 <!-- p. 407 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 407
 
@@ -7674,7 +7257,6 @@ Si les indicateurs 2012 donnent une vision trompeuse des potentialités d’augm
 En d’autres termes, la Chancellerie prête une attention particulière à ce que les baux qu’elle signe correspondent aux prix du marché. Conformément aux recommandations émises par la Cour en 2002, la Chancellerie a mis en place des procédures à cet effet, qui sont détaillées plus loin dans cette réponse. C’est précisément parce que ces procédures existent et parce que la Chancellerie a en matière locative une politique de loyers élevés que le revenu du parc locatif a connu l’augmentation relevée par la Cour.
 
 <!-- p. 408 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 408 COUR DES COMPTES
 
@@ -7687,7 +7269,6 @@ Ces correctifs permettent de relativiser l’estimation avancée de la rentabili
 Par ailleurs, la Chancellerie rappelle qu’une solution a été trouvée au contentieux l’opposant au ministère de l’Education nationale depuis 1993 au sujet de l’immeuble occupé par le Centre régional de documentation
 
 <!-- p. 409 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 409
 
@@ -7700,7 +7281,6 @@ La Chancellerie a mis en œuvre les recommandations que la Cour avait émises lo
 Contrairement à ce qu’indique le rapport de la Cour, la Chancellerie lui a fourni la liste nominative de l’ensemble de ses locataires le 21 mai 2013. Quant à la critique « qu’une dizaine de locataires de ces appartements ont un lien avec les ministères chargés de l’éducation nationale et de l’enseignement supérieur et ont pu accéder au parc locatif de la Chancellerie grâce à leurs fonctions », le chiffre doit d’abord être rapporté au nombre total de baux locatifs (157 en décembre 2013) : il démontre que le parc locatif de la Chancellerie est en réalité ouvert à tous, sous réserve que les critères de prix et de solvabilité soient remplis. La proportion de baux critiqués par la Cour (10/157) s’élève à 6,4 % du total des baux – en d’autres termes, 93,6 % des baux ne sont pas en cause. La Chancellerie prend acte de la critique de la Cour concernant six situations
 
 <!-- p. 410 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 410 COUR DES COMPTES
 
@@ -7717,7 +7297,6 @@ c. Présentation une fois par an au conseil d’administration par cette commiss
 Par ailleurs, la Chancellerie aura recours en tant que de besoin à des professionnels extérieurs spécialisés en gestion de patrimoine, afin de trouver le meilleur mode opératoire adapté aux nécessités de la gestion efficiente d’un patrimoine caractérisé notamment par sa grande diversité.
 
 <!-- p. 411 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 411
 
@@ -7736,7 +7315,6 @@ La Maison Romain Rolland a été concédée par convention du 18 décembre 2001 
 La situation de la Villa Finaly a fait l’objet d’une réflexion suivie de la part de la Chancellerie et de son conseil d’administration, lequel a encouragé les recteurs chanceliers à s’efforcer d’équilibrer le fonctionnement d’une ressource qu’il considère comme un atout potentiel des universités franciliennes. C’est à ce titre que les universités acceptent de contribuer financièrement aux côtés de l’établissement public au
 
 <!-- p. 412 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 412 COUR DES COMPTES
 
@@ -7747,7 +7325,6 @@ Le domaine de Richelieu constitue une autre illustration de la stratégie raison
 Si ce patrimoine a un coût, il produit aussi des bénéfices, matériels et immatériels. L’objectif de la Chancellerie a été de rechercher un modèle économique qui lui permette d’assurer la soutenabilité financière de la donation Richelieu. Grâce aux accords intervenus en 2005 et 2012 respectivement avec le conseil général d’Indre-et-Loire et avec la commune de Richelieu et la communauté de communes du pays de Richelieu, grâce à l’affectation des produits de la vente du domaine du Haut-Buisson et des pavillons situés à Richelieu en dehors du domaine lui-même, et grâce au
 
 <!-- p. 413 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 413
 
@@ -7760,7 +7337,6 @@ Au total, le cas du domaine de Richelieu témoigne de la stratégie suivie par l
 La situation de la Bibliothèque littéraire Jacques Doucet (BLJD), qui administre le fonds littéraire donné en 1929 à l’Université de Paris par le mécène Jacques Doucet, sera examinée dans le cadre de la réflexion sur le statut et le positionnement des bibliothèques interuniversitaires menée actuellement par le ministère de l’Enseignement supérieur et de la Recherche. Comme le souligne la Cour, la BLJD bénéficie d’un mécénat important. Non seulement elle enrichit régulièrement ses fonds par acceptation de nombreux dons manuels, mais elle a bénéficié également en 2011 d’un legs d’un montant de 3,8M€. La Chancellerie considère que la solution qui sera retenue par le ministère pour l’évolution des statuts des bibliothèques devra tenir compte de cette particularité et garder toute sa lisibilité à la BLJD, afin qu’elle puisse continuer à bénéficier d’actions de mécénat. La Chancellerie précise que la BLJD dispose d’un inventaire précis de ses fonds et que les acquisitions qui sont réalisées pour les enrichir figurent bien à l’actif du bilan. Pour la comptabilisation des dons manuels dont la valeur vénale n’est pas connue, la Chancellerie appliquera l’instruction de la direction générale des finances publiques du 7 février 2013.
 
 <!-- p. 414 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 414 COUR DES COMPTES
 
@@ -7775,7 +7351,6 @@ Enfin, chaque année, la Chancellerie fait procéder à la restauration d’œuv
 La Chancellerie consacre chaque année un budget de l’ordre de 2,8 M€, soit 41,2 % des produits générés par l’indivision, à des prix et bourses en faveur des étudiants, à des subventions aux laboratoires de recherche, ou au fonctionnement d’activités universitaires. Il s’agit donc d’une contribution nullement négligeable à la communauté universitaire d’Ile-de-France. Le budget affecté aux prix de la Chancellerie est ajusté chaque année par le conseil d’administration au niveau des recettes qui les financent. Il était d’1 M€ en 2003. Il a atteint une moyenne de 2M€ pour les
 
 <!-- p. 415 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 415
 
@@ -7786,7 +7361,6 @@ La Chancellerie contribue par ailleurs au financement des locaux communs aux uni
 La Chancellerie a également joué un rôle déterminant dans le règlement de la situation foncière de la Cité internationale universitaire de Paris. Rappelons que les universités parisiennes héritières de l’Université de Paris sont propriétaires des maisons édifiées à la Cité par les Etats tiers ainsi que d’une partie du foncier. La situation foncière était depuis des décennies si complexe et confuse qu’elle rendait impossible tout projet de développement de la Cité. La propriété foncière partagée entre l’Etat, la Ville de Paris et la Chancellerie (représentant les universités de Paris) avait fait l’objet au fil des décennies de multiples échanges non compensés qu’il convenait de régulariser avant d’envisager tout projet de construction nouvelle. Sous l’impulsion du recteur chancelier, deux années de négociations entre la Ville de Paris, France Domaine, la Chancellerie et la Cité ont permis d’aboutir en 2011 à un accord et ont rendu possible l’élaboration d’un plan de développement qui permettra la construction de 1300 nouveaux logements sur le site. La Chancellerie vient de faire valider par le ministère chargé des Affaires étrangères et européennes le protocole juridique, administratif et financier de construction ou d’extension de maisons de pays tiers sur le territoire de la Cité. Ce protocole, tout à fait original, qui prévoit le financement et la construction de la maison par le
 
 <!-- p. 416 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 416 COUR DES COMPTES
 
@@ -7803,7 +7377,6 @@ La Chancellerie demandera au ministère de clarifier la situation juridique du s
 La Sorbonne, et notamment le secteur nord administré directement par la Chancellerie, est le cadre privilégié de manifestations universitaires de prestige (réception de hautes autorités de l’Etat et de personnalités étrangères), et toutes les universités franciliennes souhaitent pouvoir utiliser le lieu. Chaque année, c’est plus d’une centaine de manifestations qui s’y déroulent. Les attributions du recteur chancelier relatives à la sécurité et à la sûreté du bâtiment permettent d’éviter, à l’occasion des mouvements sociaux, des occupations intempestives et coûteuses du site, et d’assurer la continuité du service public de l’enseignement supérieur.
 
 <!-- p. 417 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 417
 
@@ -7818,7 +7391,6 @@ S’agissant de l’échec du projet d’installation de bornes interactives des
 La Chancellerie considère que jusqu’à la parution du décret n° 2012-252 du 9 mai 2012 portant réforme du régime des concessions de logement, le logement de fonction des recteurs chanceliers était régi par la circulaire du Premier ministre en date du 15 avril 1981, relative au logement des recteurs d’académie, chanceliers des universités, qui stipulait que les recteurs, « tenus par leurs fonctions à une disponibilité permanente et à une liaison constante avec les autorités gouvernementales et les établissements
 
 <!-- p. 418 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 418 COUR DES COMPTES
 
@@ -7839,7 +7411,6 @@ Depuis le dernier contrôle de la Cour (2002), la Chancellerie a mis en œuvre l
 La Chancellerie conteste l’appréciation de la Cour, qui lui reproche en matière de politique immobilière « un conservatisme exempt de toute vision prospective. » Les éléments de réponse fournis ci-dessus attestent par exemple le souci de la Chancellerie de définir une stratégie immobilière pour son patrimoine historique : cession, concession ou restitution de certains biens, réflexion prospective sur l’avenir et les possibilités d’utilisation d’autres éléments de son patrimoine. De la même manière, la politique rigoureuse suivie par la Chancellerie en matière locative, et dont la Cour a noté les effets positifs sur les revenus produits, témoigne d’une stratégie
 
 <!-- p. 419 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 419
 
@@ -7854,7 +7425,6 @@ La Chancellerie observe que le « résultat d’exploitation » n’est pas le r
 Par ailleurs, la Chancellerie observe que le repli du résultat financier constaté depuis 2008, que relève la Cour et qui illustre la baisse des taux d’intérêt, se confirme. Les derniers placements, réalisés en 2012 et 2013 en concertation avec la direction régionale des finances publiques, offrent un
 
 <!-- p. 420 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 420 COUR DES COMPTES
 
@@ -7869,7 +7439,6 @@ Plus largement, la Chancellerie conteste la conclusion portée par la Cour sur s
 La gestion des revenus de la dotation Campus par la Chancellerie, envisagée par le ministère et critiquée par la Cour, témoigne précisément de l’utilité de l’existence d’un opérateur comme l’établissement public qui bénéficie de la confiance des universités et a la capacité à mutualiser, dans un souci d’efficacité, la dotation Campus au bénéfice de quatre PRES, de la Cité internationale universitaire de Paris et du Crous. Rappelons qu’en 2009, les projets déposés par les PRES parisiens furent retenus par le comité de sélection de l’appel à projets Campus en raison de leur potentiel scientifique et des difficultés de la situation immobilière universitaire parisienne. Une enveloppe de 700 M€ fut alors allouée au bénéfice des futures opérations Campus à Paris. Cette démarche a conduit à la répartition de l’enveloppe entre les PRES (200 M€ pour Sorbonne Paris Cité ; 130 M€ pour Sorbonne Université ; 100 M€ pour HéSam ; 70 M€ pour PSL ; 200 M€
 
 <!-- p. 421 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 421
 
@@ -7880,7 +7449,6 @@ Comme l’indique la Cour, le décret du 10 avril 2002 a élargi les missions de
 Les observations de la Cour vont conduire la Chancellerie à expliciter encore davantage la stratégie qui est la sienne et à renforcer le nombre et l’importance des actions qu’elle conduit au service des universités héritières de l’Université de Paris. La Chancellerie est particulièrement attentive aux transformations en cours du paysage universitaire parisien et francilien, et entend y prendre toute sa part. Elle est prête à réfléchir sur les différents scénarios qui se présentent à elle s’agissant de l’avenir de son patrimoine, y compris des scénarios qui se traduiraient par des cessions. Elle considère toutefois que toute décision de cession – qu’il s’agisse de son patrimoine immobilier parisien ou des biens à vocation culturelle et scientifique qui lui ont été légués – doit s’apprécier au regard de la responsabilité qui est la
 
 <!-- p. 422 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 422 COUR DES COMPTES
 
@@ -7891,7 +7459,6 @@ Il appartiendra à l’État de se prononcer sur la question de la suppression d
 La Chancellerie constitue une structure administrative économe des fonds publics et des biens indivis des universités héritières : ses responsables ne perçoivent aucune indemnité au titre de l’établissement public en dépit du poids de leurs responsabilités, et les activités courantes de l'établissement sont financées sur les seuls revenus de son patrimoine mobilier et immobilier ; la quasi-totalité des décisions de son conseil d’administration ont été prises à l’unanimité, et donc avec l’accord des treize présidents d’université concernés. Pour l'avenir, la Chancellerie est attachée à poursuivre et à accentuer la dynamique engagée depuis le précédent contrôle de la Cour afin de continuer à améliorer sa gestion et l’exécution de ses missions. Elle doit cependant regretter que la conclusion du présent contrôle de la Cour aille à l’encontre de cette dynamique.
 
 <!-- p. 423 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 423
 
@@ -7900,7 +7467,6 @@ LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIME
 Je n’émets aucune objection à la rédaction du texte qui m’a été soumis.
 
 <!-- p. 424 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 424 COUR DES COMPTES
 
@@ -7909,7 +7475,6 @@ Je n’émets aucune objection à la rédaction du texte qui m’a été soumis.
 Je vous signale que le montant actuel du loyer que j’acquitte est au 31 décembre 2013 de 1 460,56 € hors charges (1 640,56 € charges comprises), ce qui porte le prix au m² à 20,02 €. Je vous précise, par ailleurs que l’immeuble ne comporte pas d’ascenseur ni de cave utilisable.
 
 <!-- p. 425 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 425
 
@@ -7924,7 +7489,6 @@ Ces problèmes étaient si prégnants qu'ajoutés à des dégâts causés en 200
 Il peut aussi être intéressant pour la Cour de se pencher sur les innombrables commandes de travaux de réfection et de réhabilitation de cet immeuble entamés et jamais aboutis.
 
 <!-- p. 426 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 426 COUR DES COMPTES
 
@@ -7933,7 +7497,6 @@ Il peut aussi être intéressant pour la Cour de se pencher sur les innombrables
 Ce texte appelle de ma part une observation portant sur le montant de mon loyer (23,14 € au m²). Ce montant est mis en regard de celui du loyer du marché (valeur OLAP 2012) qui concerne exclusivement les loyers des occupants ayant moins d'un an de présence dans leur logement alors que je suis locataire depuis 2007. Il aurait donc été plus pertinent de comparer mon loyer avec le loyer médian OLAP dont le montant varie entre 17,90 € et 30,70 € au m².
 
 <!-- p. 427 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA CHANCELLERIE DES UNIVERSITÉS DE PARIS : UN ÉTABLISSEMENT PUBLIC À SUPPRIMER 427
 
@@ -7948,7 +7511,6 @@ Je me permets également de vous signaler que je ne suis pas totalement d’acco
 Enfin, même si cette remarque n’a rien à voir avec un rapport sur la Chancellerie des universités de Paris, je pense pouvoir dire qu’un loyer de 1 750 euros pour 100 mètres carrés, même dans le 16ème arrondissement de Paris, reste un loyer élevé, hors de portée d’une très grande majorité des ménages français.
 
 <!-- p. 428 -->
-<!-- pied-page: Rapport public annuel 2014 – février 2014 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 428 COUR DES COMPTES
 

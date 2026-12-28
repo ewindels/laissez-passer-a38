@@ -34,10 +34,8 @@ errata: []
 
 ## Recettes fiscales de l’État
 
-##### Tableau n° 1 : Prévision et exécution des recettes fiscales nettes de l’État en 2019
-
 <!-- tableau id=p002-t253 pages=2 -->
-Tableau n° 1 : Prévision et exécution des recettes fiscales nettes de l’État en 2019
+- **Titre** : Tableau n° 1 : Prévision et exécution des recettes fiscales nettes de l’État en 2019
 
 |  | 2018 › Exécuté | 2019 › PLF | 2019 › LFI | 2019 › Exécuté |
 | --- | --- | --- | --- | --- |
@@ -47,9 +45,9 @@ Tableau n° 1 : Prévision et exécution des recettes fiscales nettes de l’Ét
 | Taxe sur la valeur ajoutée | 156,7 | 130,3 | 129,2 | 129,0 |
 | Autres recettes fiscales | 24,6 | 29,6 | 29,2 | 33,7 |
 | Recettes fiscales nettes | 295,4 | 278,9 | 273,5 | 281,3 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ##### Graphique n° 1 : Ventilation des recettes fiscales nettes, 2019
 
@@ -167,10 +165,8 @@ L’administration n’a pas mis en œuvre la recommandation formulée au titre 
 
 L’année 2019 a été marquée par une forte dégradation (- 5,4 Md€) des recettes attendues durant le débat budgétaire. L’annulation de la hausse de la fiscalité énergétique votée consécutivement aux tensions sociales de fin d’année a ainsi réduit le niveau de recettes attendues de TICPE de 3,8 Md€.
 
-##### Tableau n° 2 : Recettes fiscales en 2019
-
 <!-- tableau id=p008-t365 pages=8 -->
-Tableau n° 2 : Recettes fiscales en 2019
+- **Titre** : Tableau n° 2 : Recettes fiscales en 2019
 
 |  | PLF | LFI | Écart |
 | --- | --- | --- | --- |
@@ -180,9 +176,9 @@ Tableau n° 2 : Recettes fiscales en 2019
 | Taxe sur la valeur ajoutée | 130,3 | 129,2 | -1,1 |
 | Autres recettes fiscales | 29,6 | 29,2 | -0,4 |
 | Recettes fiscales nettes | 278,9 | 273,5 | -5,4 |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics
+- **Source** : ministère de l’action et des comptes publics
+<!-- /tableau -->
 
 Le débat parlementaire a également été l’occasion de prendre en compte les dernières informations disponibles en matière d’IS et de TVA. La prévision de TVA a ainsi été revue à la baisse de 1,1 Md€ tandis que la prise en compte des dernières informations conjoncturelles sur l’IS a compensé le vote de la suppression d’une niche fiscale sur les bénéfices intragroupe (0,4 Md€).
 
@@ -254,10 +250,8 @@ Il se décompose comme suit :
 
 L’effet base joue pour 2,5 Md€, les recettes exécutées de 2018 ayant été meilleures que celles sur lesquelles se sont appuyées les prévisions de l’année 2019.
 
-##### Tableau n° 3 : Recettes fiscales nettes de 2018 (en Md€)
-
 <!-- tableau id=p010-t417 pages=10 -->
-Tableau n° 3 : Recettes fiscales nettes de 2018 (en Md€)
+- **Titre** : Tableau n° 3 : Recettes fiscales nettes de 2018 (en Md€)
 
 |  | Sous-jacent au PLF 2019 | Exécuté | Écart |
 | --- | --- | --- | --- |
@@ -267,9 +261,9 @@ Tableau n° 3 : Recettes fiscales nettes de 2018 (en Md€)
 | Taxe sur la valeur ajoutée | 157,0 | 156,7 | -0,3 |
 | Autres recettes fiscales nettes | 23,8 | 24,6 | 0,8 |
 | Recettes fiscales nettes | 292,9 | 295,4 | 2,5 |
-<!-- /tableau -->
 
-Source : documents budgétaires
+- **Source** : documents budgétaires
+<!-- /tableau -->
 
 ### 1.2 Les impôts au plus fort rendement sont en légère plus-value
 
@@ -278,10 +272,8 @@ Le produit des quatre impôts de l’État au plus fort rendement (TVA, IR, IS e
 <!-- p. 11 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 11 -->
 
-##### Tableau n° 4 : Recettes fiscales nettes en 2019
-
 <!-- tableau id=p011-t194 pages=11 -->
-Tableau n° 4 : Recettes fiscales nettes en 2019
+- **Titre** : Tableau n° 4 : Recettes fiscales nettes en 2019
 
 |  | LFI | Exéc. | Écart › En Md€ | Écart › En % |
 | --- | --- | --- | --- | --- |
@@ -291,9 +283,9 @@ Tableau n° 4 : Recettes fiscales nettes en 2019
 | Taxe sur la valeur ajoutée | 129,2 | 129,0 | -0,2 | -0,2% |
 | Autres recettes fiscales | 29,2 | 33,7 | 4,5 | 15,4% |
 | Recettes fiscales nettes | 273,5 | 281,3 | 7,8 | 2,8% |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics
+- **Source** : ministère de l’action et des comptes publics
+<!-- /tableau -->
 
 #### 1.2.1 Une plus-value sur l’IR encore partiellement inexpliquée
 
@@ -364,10 +356,8 @@ Si la révision du produit des quatre principaux impôts explique une partie (3,
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-##### Tableau n° 5 : Révisions entre LFI et exécution des autres recettes fiscales nettes
-
 <!-- tableau id=p014-t206 pages=14 -->
-Tableau n° 5 : Révisions entre LFI et exécution des autres recettes fiscales nettes
+- **Titre** : Tableau n° 5 : Révisions entre LFI et exécution des autres recettes fiscales nettes
 
 |  | LFI | Exéc. | Écart › En Md€ | Écart › En % |
 | --- | --- | --- | --- | --- |
@@ -385,9 +375,9 @@ Tableau n° 5 : Révisions entre LFI et exécution des autres recettes fiscales 
 | Autres remboursements et dégrèvements d'impôts d'État | -9,0 | -9,8 | -0,8 | 8,4 % |
 | Remboursements et dégrèvements d'impôts locaux | -19,9 | -18,9 | 1,0 | -4,9 % |
 | Autres recettes fiscales nettes | 29,2 | 33,7 | 4,5 | 15,4 % |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics
+- **Source** : ministère de l’action et des comptes publics
+<!-- /tableau -->
 
 Les impôts suivants ont ainsi dégagé une plus-value. Les retenues à la source sur les revenus de capitaux mobiliers ont atteint 4,7 Md€ soit 0,5 Md€ de plus que le niveau attendu. Cette recette inclut différents types de prélèvements4 sans qu’il soit possible, selon l’administration, de décomposer la plus-value selon ces différentes natures de prélèvement. La révision provient toutefois, pour une faible partie (0,1 Md€) de l’effet base (exécution 2018 finalement meilleure que celle estimée lors de l’élaboration des chiffres du PLF pour 2019).
 
@@ -434,10 +424,8 @@ Si les écarts sont élevés par rapport à la LFI, à l’exception de l’ISF,
 <!-- p. 17 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 17 -->
 
-##### Tableau n° 6 : Valeur absolue des écarts entre LFI et exécution
-
 <!-- tableau id=p017-t194 pages=17 -->
-Tableau n° 6 : Valeur absolue des écarts entre LFI et exécution
+- **Titre** : Tableau n° 6 : Valeur absolue des écarts entre LFI et exécution
 
 |  | Moyenne 2010-2018 | 2019 |
 | --- | --- | --- |
@@ -445,9 +433,9 @@ Tableau n° 6 : Valeur absolue des écarts entre LFI et exécution
 | › ISF et IFI | 8,1% | 37,3% |
 | › Droits de donation | 37,1% | 27,6% |
 | › Droits de succession | 4,4% | 4,7% |
-<!-- /tableau -->
 
-Source : documents budgétaires Voies et moyens Cour des comptes L’effet des mesures nouvelles connues postérieurement à la LFI a été neutralisé
+- **Source** : documents budgétaires Voies et moyens Cour des comptes L’effet des mesures nouvelles connues postérieurement à la LFI a été neutralisé
+<!-- /tableau -->
 
 La spécificité des révisions des autres recettes fiscales nettes de l’année 2019 ne tient pas tant à leur niveau qu’au fait qu’elles aillent, dans leur grande majorité, dans le sens d’une amélioration par rapport aux montants attendus.
 
@@ -549,10 +537,8 @@ Les mesures nouvelles ont atteint un niveau particulièrement élevé en 2019 (-
 
 -des baisses de cotisations sociales se substituant au CICE ; - de l’affectation à l’État de prélèvements sociaux ; - de l’effet en année pleine de la baisse de cotisations sociales salariales en contrepartie de la hausse de CSG en 20189.
 
-##### Tableau n° 7 : Mesures nouvelles relatives aux recettes fiscales nettes (en Md€)
-
 <!-- tableau id=p019-t347 pages=19 -->
-Tableau n° 7 : Mesures nouvelles relatives aux recettes fiscales nettes (en Md€)
+- **Titre** : Tableau n° 7 : Mesures nouvelles relatives aux recettes fiscales nettes (en Md€)
 
 |  | Mesures nouvelles | Mesures de transfert | Total |
 | --- | --- | --- | --- |
@@ -562,9 +548,9 @@ Tableau n° 7 : Mesures nouvelles relatives aux recettes fiscales nettes (en Md�
 | TVA | 0,2 | -31,2 | -31,0 |
 | Autres RFN | -0,4 | 8,3 | 7,9 |
 | Total RFN | -0,5 | -23,0 | -23,5 |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics, calculs Cour des comptes
+- **Source** : ministère de l’action et des comptes publics, calculs Cour des comptes
+<!-- /tableau -->
 
 Les autres mesures nouvelles sont d’un montant plus réduit. L’effet du décalage de trésorerie induit par la mise en place du prélèvement à la source est toutefois notable. En effet, la retenue à la source relative aux revenus de décembre 2019 a été comptabilisée en janvier 202010 si bien que, durant l’année 2019, seulement onze mois de prélèvement à la source ont été comptabilisés pour un coût de 5,2 Md€.
 
@@ -573,10 +559,8 @@ Les autres mesures nouvelles sont d’un montant plus réduit. L’effet du déc
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-##### Tableau n° 8 : Principales mesures nouvelles en 2019 sur les recettes fiscales nettes
-
 <!-- tableau id=p020-t206 pages=20 -->
-Tableau n° 8 : Principales mesures nouvelles en 2019 sur les recettes fiscales nettes
+- **Titre** : Tableau n° 8 : Principales mesures nouvelles en 2019 sur les recettes fiscales nettes
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -600,9 +584,9 @@ Tableau n° 8 : Principales mesures nouvelles en 2019 sur les recettes fiscales 
 | › | R&D | Contrecoup contentieux taxe 3 % dividendes | 4,2 |
 | ›› Autres |  |  | -0,1 |
 | Total |  |  | -23,5 |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics, calculs Cour des comptes * Chiffre provisoire qui sera actualisé lorsque l’impôt sur les revenus 2019 sera connu (solde à l’été 2020).
+- **Source** : ministère de l’action et des comptes publics, calculs Cour des comptes * Chiffre provisoire qui sera actualisé lorsque l’impôt sur les revenus 2019 sera connu (solde à l’été 2020).
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
@@ -613,10 +597,8 @@ Si les mesures nouvelles relatives à la TVA et à la TICPE sont faibles12, elle
 
 Le produit de l’IR a en effet été freiné par la non-perception d’un mois de recettes (-5,2 Md€ cf. supra) ainsi que par l’exonération sur les heures supplémentaires (-1,0 Md€) que n’ont pas compensé la mise en place du prélèvement à la source (2,0 Md€)13 ainsi que la réforme du crédit d’impôt pour la transition énergétique (CITE – 0,8 Md€).
 
-##### Tableau n° 9 : Mesures nouvelles affectant le produit de l’impôt sur le revenu en 2019 (en Md€)
-
 <!-- tableau id=p021-t364 pages=21 -->
-Tableau n° 9 : Mesures nouvelles affectant le produit de l’impôt sur le revenu en 2019 (en Md€)
+- **Titre** : Tableau n° 9 : Mesures nouvelles affectant le produit de l’impôt sur le revenu en 2019 (en Md€)
 
 |  | Mesure nouvelle |  | Montant |
 | --- | --- | --- | --- |
@@ -627,9 +609,9 @@ Tableau n° 9 : Mesures nouvelles affectant le produit de l’impôt sur le reve
 | Mise en œuvre du prélèvement forfaitaire unique (PFU) |  |  | -0,3 |
 | Autres |  |  | -0,2 |
 | Total |  |  | -3,9 |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics * Chiffre provisoire qui sera actualisé lorsque l’impôt sur les revenus 2019 sera connu (solde à l’été 2020).
+- **Source** : ministère de l’action et des comptes publics * Chiffre provisoire qui sera actualisé lorsque l’impôt sur les revenus 2019 sera connu (solde à l’été 2020).
+<!-- /tableau -->
 
 En revanche, les mesures nouvelles adoptées en matière d’impôt sur les sociétés en ont sensiblement majoré le produit (+ 3,5 Md€). La baisse des cotisations sociales en 2019 a conduit à un élargissement de l’assiette de l’IS qui a soutenu le rendement de l’impôt de 2,0 Md€. La baisse du taux du CICE de 7 % à 6 % en 2018 a accru le rendement de l’IS de
 
@@ -640,10 +622,8 @@ En revanche, les mesures nouvelles adoptées en matière d’impôt sur les soci
 
 1,5 Md€ en 2019 tandis que la modification des règles de détermination du « 5ème acompte » a majoré la recette de 1,5 Md€.
 
-##### Tableau n° 10 : Mesures nouvelles affectant le produit de l’impôt sur les sociétés en 2019 (en Md€)
-
 <!-- tableau id=p022-t245 pages=22 -->
-Tableau n° 10 : Mesures nouvelles affectant le produit de l’impôt sur les sociétés en 2019 (en Md€)
+- **Titre** : Tableau n° 10 : Mesures nouvelles affectant le produit de l’impôt sur les sociétés en 2019 (en Md€)
 
 |  | Mesure nouvelle | Montant |
 | --- | --- | --- |
@@ -653,16 +633,14 @@ Tableau n° 10 : Mesures nouvelles affectant le produit de l’impôt sur les so
 | Trajectoire de taux |  | -0,8 |
 | Autres |  | -0,7 |
 | Total |  | 3,5 |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics
+- **Source** : ministère de l’action et des comptes publics
+<!-- /tableau -->
 
 Le montant des mesures nouvelles relatives aux autres recettes fiscales nettes s’élève à 7,9 Md€. Il résulte essentiellement du rattachement à l’État de prélèvements sociaux auparavant affectés à la sécurité sociale (7,8 Md€). En effet, les autres mesures, pour certaines positives (contrecoup du contentieux de la taxe à 3 %), et pour d’autres négatives (suppression progressive de la taxe d’habitation, majoration artificielle du produit de droits de mutation en 2018) se compensent globalement.
 
-##### Tableau n° 11 : Principales mesures nouvelles affectant le produit des autres recettes fiscales nettes en 2019 (en Md€)
-
 <!-- tableau id=p022-t510 pages=22 -->
-Tableau n° 11 : Principales mesures nouvelles affectant le produit des autres recettes fiscales nettes en 2019 (en Md€)
+- **Titre** : Tableau n° 11 : Principales mesures nouvelles affectant le produit des autres recettes fiscales nettes en 2019 (en Md€)
 
 |  | Mesure nouvelle | Montant |
 | --- | --- | --- |
@@ -675,9 +653,9 @@ Tableau n° 11 : Principales mesures nouvelles affectant le produit des autres r
 | Rebudgétisation de la taxe sur les transactions financières |  | 0,3 |
 | Autres |  | 0,6 |
 | Total |  | 7,9 |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics
+- **Source** : ministère de l’action et des comptes publics
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
@@ -772,10 +750,8 @@ L’élasticité des recettes fiscales nettes par rapport au PIB est légèremen
 
 Source : documents budgétaires, ministère de l’action et des comptes publics pour 2019, calculs Cour des comptes
 
-##### Tableau n° 12 : Niveau et croissance spontané des principaux impôts (en Md€ sauf mention contraire)
-
 <!-- tableau id=p025-t498 pages=25 -->
-Tableau n° 12 : Niveau et croissance spontané des principaux impôts (en Md€ sauf mention contraire)
+- **Titre** : Tableau n° 12 : Niveau et croissance spontané des principaux impôts (en Md€ sauf mention contraire)
 
 |  | 2018 › Exéc. | 2019 › Exéc. | 2019 › Spontané | 2019 › Spontané |
 | --- | --- | --- | --- | --- |
@@ -785,9 +761,9 @@ Tableau n° 12 : Niveau et croissance spontané des principaux impôts (en Md€
 | Taxe sur la valeur ajoutée | 156,7 | 129,0 | 159,9 | 2,0 % |
 | Autres recettes fiscales nettes | 24,6 | 33,7 | 25,8 | 4,8 % |
 | Recettes fiscales nettes | 295,4 | 281,3 | 304,8 | 3,2 % |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics, calculs Cour des comptes
+- **Source** : ministère de l’action et des comptes publics, calculs Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -831,19 +807,17 @@ La croissance spontanée de l’IR (+ 3,6 %) a excédé celle du PIB (+ 2,8 %) e
 
 L’IS a crû spontanément beaucoup plus rapidement (+ 9,5 %) que le PIB (+ 2,8 %) notamment en raison de moindres remboursements et dégrèvements (repli des dépenses de contentieux de 1,2 Md€) et de l’augmentation de l’IS sur titres et des pénalités (+ 2,2 Md€) résultant de règlements de contentieux à forts enjeux. Le produit de l’impôt hors IS sur titre et pénalités ne croît spontanément que de 1,2 %.
 
-##### Tableau n° 13 : Décomposition du produit de l’IS en 2019
-
 <!-- tableau id=p027-t347 pages=27 -->
-Tableau n° 13 : Décomposition du produit de l’IS en 2019
+- **Titre** : Tableau n° 13 : Décomposition du produit de l’IS en 2019
 
 |  | 2018 › Exéc. | 2019 › Exéc. | 2019 › Spont. | 2019 › Évo. (%) |
 | --- | --- | --- | --- | --- |
 | IS sur titre et pénalités | 1,9 | 4,1 | 4,1 | 115,8 % |
 | IS hors titres et pénalités | 25,5 | 29,3 | 25,8 | 1,2 % |
 | Total IS net | 27,4 | 33,5 | 30,0 | 9,5 % |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics
+- **Source** : ministère de l’action et des comptes publics
+<!-- /tableau -->
 
 La TICPE affectée à l’État recule (- 0,3 Md€ soit – 1,9 %) en 2019 en raison de la hausse des fractions attribuées au CAS transition énergétique (+ 0,1 Md€) et à l’agence de financement des infrastructures de transport de France (AFITF ; + 0,2 Md€).
 
@@ -852,10 +826,8 @@ En effet, le produit total de la taxe n’a pas varié (33,3 Md€) en dépit du
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-##### Tableau n° 14 : Mises à la consommation de carburants (en millions d’hectolitres – MhL)
-
 <!-- tableau id=p028-t206 pages=28 -->
-Tableau n° 14 : Mises à la consommation de carburants (en millions d’hectolitres – MhL)
+- **Titre** : Tableau n° 14 : Mises à la consommation de carburants (en millions d’hectolitres – MhL)
 
 |  | 2018 › Réalisé | 2019 › Réalisé | 2019 › Évo. MhL | 2019 › Évo. (%) |
 | --- | --- | --- | --- | --- |
@@ -863,9 +835,9 @@ Tableau n° 14 : Mises à la consommation de carburants (en millions d’hectoli
 | Super | 58,2 | 55,7 | -2,5 | -4,3 % |
 | E10 | 45,0 | 53,7 | 8,6 | 19,1 % |
 | Total | 497,1 | 495,5 | -1,6 | -0,3 % |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 Le recul de la part de marché du diesel s’est ainsi poursuivi en 2019 (77,9 %) après le point haut de 81,3 % en 2014.
 
@@ -1041,10 +1013,8 @@ Recommandation n°1 : présenter, dans un document budgétaire (projet de loi de
 
 Outre cette recommandation, la Cour souhaite voir évoluer la présentation des recettes fiscales nettes. Présentée dans les documents budgétaires (exposé général des motifs des PLF, PLFR et PLR, tome I des « Voies et moyens » annexé au PLF), leur décomposition prend la forme suivante :
 
-##### Tableau n° 15 : Recettes fiscales nettes en 2019 (en Md€)
-
 <!-- tableau id=p034-t442 pages=34 -->
-Tableau n° 15 : Recettes fiscales nettes en 2019 (en Md€)
+- **Titre** : Tableau n° 15 : Recettes fiscales nettes en 2019 (en Md€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1054,9 +1024,9 @@ Tableau n° 15 : Recettes fiscales nettes en 2019 (en Md€)
 | TICPE |  | 13,4 |
 | Taxe sur la valeur ajoutée |  | 129,0 |
 | Autres recettes fiscales nettes |  | 33,7 |
-<!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics
+- **Source** : ministère de l’action et des comptes publics
+<!-- /tableau -->
 
 Cette ventilation n’est pas satisfaisante dans la mesure où elle mêle des produits nets d’impôts (pour l’IR, la TVA et l’IS) et le produit brut de TICPE. Les remboursements et dégrèvements relatifs à cet impôt minorent en effet les « Autres recettes fiscales ». Ce dernier agrégat retrace en effet le produit net des autres impôts que l’IR, l’IS, la TVA et la TICPE ainsi que les seuls remboursements et dégrèvements de TICPE. La présentation de la valeur nette de la TICPE permettrait à ce tableau de gagner en précision.
 
@@ -1076,16 +1046,14 @@ Cour des comptes, Note d’analyse de l’exécution budgétaire 2018 Recettes f
 
 RECETTES FISCALES DE L’ÉTAT 37
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p037-t202 pages=37 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 |  | Dans le projet de loi de règlement, présenter de manière détaillée, impôt par impôt, la décomposition entre évolution spontanée et mesures, en précisant l’impact de chacune des mesures et, chaque fois que nécessaire, l’incidence des effets de comportement résultant de celles-ci. Concernant l’année n-2, enrichir l’annexe Voies et moyens d’un tableau de synthèse par impôt présentant, pour chaque impôt, la décomposition de l’évolution spontanée et de chacune des mesures de manière exhaustive. | L’administration est ouverte à cette proposition mais juge que la publication en projet de loi de règlement de la décomposition entre évolution spontanée et mesures paraît prématurée dans la mesure où cela ne laisserait pas forcément le temps de calculer l’impact des mesures ex post. L’annexe Voies et moyens pourrait comporter cette distinction mais l’administration remarque que cela conduirait à déséquilibrer le document au détriment des prévisions des années N-1 et N qui en sont l’objet principal. L’administration remarque que les effets de comportement ne peuvent être évalués dans ce cadre. | La présentation de telles informations sur des années révolues apparaît nécessaire, la Cour propose de reconduire la recommandation en la modifiant. | Mise en œuvre incomplète |
 
-* Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017

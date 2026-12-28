@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# Crédits budgétaires
-
 <!-- tableau id=p001-t001 feuille="Crédits budgétaires" plage=A1:Q181 -->
-Crédits budgétaires
+- **Titre** : Crédits budgétaires
 
 | Type de dépense | Mission | Numéro programme | Programme | Sous-action | Catégorie | Libellé mesure | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation | Pourcentage | Explication de la dépense | Justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -210,10 +208,8 @@ Crédits budgétaires
 | › BG | Écologie, développement et mobilité durables | 181 | Prévention des risques | 181-12 | Compétitivité verte | Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | 3 | 3 | 3 | 3 | 3 | 3 | Favorable |  | Depuis la loi de finances pour 2018, les actions de l'ADEME sont financées par cette sous-action (subventions pour charges de service public). | Les actions de l'ADEME (financement d'études, de projets via divers appels à projet qu'elle opère, etc.) contribuent directement à la bonne atteinte des objectifs de politiques publiques en matière climatique (atténuation, adaptation, maitrise de la demande d'énergie) et environnementale (économie circulaire, gestion de l'eau, dépollution et limitation de l'artificialisation via le Fonds Friche, etc.). |
 <!-- /tableau -->
 
-# Taxes affectées plafonnées
-
 <!-- tableau id=p002-t001 feuille="Taxes affectées plafonnées" plage=A1:T27 -->
-Taxes affectées plafonnées
+- **Titre** : Taxes affectées plafonnées
 
 | Norme | MISSION | PROG | PROGRAMME (LIBELLE) | Code TA | AFFECTATAIRE | AFFECTATAIRE (SIGLE) | DESCRIPTION | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | Pourcentage 2023 | Pourcentage 2024 | Catégorie | Explication de la dépense | Justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -248,7 +244,7 @@ Taxes affectées plafonnées
 # Cotation AFITF
 
 <!-- tableau id=p003-t002 feuille="Cotation AFITF" plage=A2:Q98 -->
-Projets financés par l'AFITF en 2023, par fonds de concours sur le programme 203 ou par paiement direct (à la SNCF, VNF etc)
+- **Titre** : Projets financés par l'AFITF en 2023, par fonds de concours sur le programme 203 ou par paiement direct (à la SNCF, VNF etc)
 
 | DEPENSES › Mode | DEPENSES › action | DEPENSES › Opérations | CP BI 2023 | Catégorie d'opération | Cotation finale › Atténuation climat | Cotation finale › Adaptation climat | Cotation finale › Eau | Cotation finale › Déchets | Cotation finale › Pollution | Cotation finale › Biodiversité | Cotation finale › Cotation |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -349,10 +345,8 @@ Projets financés par l'AFITF en 2023, par fonds de concours sur le programme 20
 | Total Relance |  |  | 477 550 000 |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-# Cotations France 2030
-
 <!-- tableau id=p004-t001 feuille="Cotations France 2030" plage=A1:I171 -->
-Cotations France 2030
+- **Titre** : Cotations France 2030
 
 | Titre de l'arrêté | Publié au JORF | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -533,7 +527,7 @@ Cotations France 2030
 Cotation pour la troisième édition annexée au PLF 2023 (cellule vide si la dépense n'existait pas en PLF 2023)
 
 <!-- tableau id=p005-t002 feuille="Changements de cotation" plage=A2:W177 -->
-Cotation pour la quatrième édition annexée au PLF 2024
+- **Titre** : Cotation pour la quatrième édition annexée au PLF 2024
 
 | Type dépense | Mission | Numéro programme | Programme | Code dépense | Libellé | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | % 2023 (si différent de 100) | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | % 2024 (si différent de 100) | Catégorie générale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

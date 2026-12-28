@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -102,18 +101,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Aide publique au développement -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Aide publique au développement -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -125,12 +120,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Aide publique au développement -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -153,12 +145,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Aide publique au développement -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -188,7 +177,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 9 -->
 
 # Programme 110 :
 
@@ -196,16 +184,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -215,10 +200,8 @@ Autorisations d’engagement
 | Totaux |  | 30.850.000 | 3.103.826.913 | 0 | 3.134.676.913 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t410 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -230,14 +213,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -247,10 +227,8 @@ Autorisations d’engagement
 | Totaux |  | 30.990.000 | 546.800.000 | 0 | 577.790.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t340 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’o érations p financières | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -262,12 +240,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -288,14 +263,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -315,7 +287,6 @@ Action n°03 (7,54%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -377,7 +348,6 @@ Le programme est organisé autour de trois actions complémentaires :
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 15 -->
 
 ### Présentation des actions
 
@@ -411,7 +381,6 @@ Cette aide au renforcement des capacités des pays en développement passe notam
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 16 -->
 
 Le lancement des négociations de l’Organisation Mondiale du Commerce (OMC) en 2001, dites « Cycle de Doha pour le Développement », s’est accompagné de l’engagement des pays développés d’accroître leur aide au renforcement des capacités commerciales des pays en développement. Concrètement, le CICID  a créé en 2002 le Programme Français de Renforcement des Capacités commerciales (PRCC), cogéré par l’AFD et le Ministère de l’Economie, des Finances et de l’Industrie. Les projets, identifiés par les agences de l’AFD et les missions économiques, en lien avec les pays bénéficiaires (et leur plan stratégique de réduction de la pauvreté), permettent par des dons de renforcer très concrètement les capacités commerciales de ces pays (création d’une indication géographique, mise aux normes sanitaires d’une unité de production, etc).
 
@@ -453,7 +422,6 @@ Les objectifs de performance du programme « Prêts à l’AFD en vue de favoris
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 17 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen et du contribuable) : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux.
 
@@ -473,10 +441,8 @@ Les deux indicateurs retenus permettent de mesurer le ciblage sectoriel (indicat
 
 ###### Environnement et ressources naturelles
 
-###### Agriculture et sécurité alimentaire
-
 <!-- tableau id=p017-t372 pages=17 -->
-Agriculture et sécurité alimentaire
+- **Titre** : Agriculture et sécurité alimentaire
 
 |  | Unité | 2003 › Réalisation | 2004 › Réalisation |
 | --- | --- | --- | --- |
@@ -498,24 +464,19 @@ La détermination de cibles pour ces deux indicateurs est rendue particulièreme
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 18 -->
 
 En ce qui concerne la cible sectorielle, l'objectif est de veiller à ce qu'au moins 80% de l'aide multilatérale demeure globalement tournée vers les secteurs considérés comme prioritaires. Une ventilation de cette cible par secteur prioritaire ne serait pas pertinente ni représentative eu égard aux différentes nomenclatures en cours au sein des différentes banques et fonds.
 
-###### Indicateur n° 1 : Part des ressources subventionnées des BMD et des fonds multilatéraux affectée aux secteurs prioritaires pour la France.
-
 <!-- tableau id=p018-t153 pages=18 -->
-Indicateur n° 1 : Part des ressources subventionnées des BMD et des fonds multilatéraux affectée aux secteurs prioritaires pour la France.
+- **Titre** : Indicateur n° 1 : Part des ressources subventionnées des BMD et des fonds multilatéraux affectée aux secteurs prioritaires pour la France.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ressources affectées aux secteurs prioritaires pour la France | % | 78,5 |  | 74,3 | 74,5 | 75 | 80 |
 <!-- /tableau -->
 
-###### Indicateur n° 2 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
-
 <!-- tableau id=p018-t271 pages=18 -->
-Indicateur n° 2 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
+- **Titre** : Indicateur n° 2 : Part des ressources subventionnées des BMD et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -544,12 +505,9 @@ La Déclaration de Paris sur l'efficacité de l'aide au développement (mars 200
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 19 -->
-
-###### Indicateur n° 1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
 
 <!-- tableau id=p019-t143 pages=19 -->
-Indicateur n° 1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
+- **Titre** : Indicateur n° 1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -582,10 +540,8 @@ Pour l’indicateur 2, la Banque mondiale poursuit une cible de 80% de projets a
 
 S’agissant de l’indicateur 3, la Banque mondiale a pour objectif de mettre en œuvre des mesures correctrices pour au moins 80% des projets ayant rencontré des problèmes. Il est proposé de retenir une cible de 85% afin d’encourager la Banque mondiale à améliorer encore son niveau de réactivité. S'agissant de l'AFD, l'objectif de moyen terme est de se rapprocher de la norme de 80% retenue par la Banque mondiale.
 
-###### Indicateur n° 1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat.
-
 <!-- tableau id=p019-t665 pages=19 -->
-Indicateur n° 1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat.
+- **Titre** : Indicateur n° 1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -600,16 +556,13 @@ Sources des données : Etats financiers et plan d'affaires de l’AFD et justifi
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 20 -->
 
 ###### Construction de l’indicateur :
 
 Montant des engagements totaux bruts de l'AFD sous forme de prêts vers les pays en développement / Coût Etat découlant des prêts bonifiés octroyés par l’AFD (mesuré par la valeur actuelle nette des bonifications futures).
 
-###### Indicateur n° 2 : Part des projets de l’AFD et de la Banque mondiale qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement
-
 <!-- tableau id=p020-t159 pages=20 -->
-Indicateur n° 2 : Part des projets de l’AFD et de la Banque mondiale qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement
+- **Titre** : Indicateur n° 2 : Part des projets de l’AFD et de la Banque mondiale qui sont jugés au moins satisfaisants dans la réalisation de leurs objectifs de développement
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,10 +586,8 @@ Sources des données : Rapport du bureau de l'évaluation des opérations de la 
 
 L'indicateur sera mis à jour annuellement dans le cas de la Banque mondiale et tous les deux ans dans le cas de l'AFD afin d'avoir une cohorte de projets suffisante (la date de référence de chaque projet est dans ce cas le moment de l'exigibilité de son rapport de suivi et d'évaluation). Sont retenus les projets qui sont jugés "satisfaisants" ou "très satisfaisants" dans la réalisation de leurs objectifs de développement.
 
-###### Indicateur n° 3 : Part des projets de l’AFD et de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes à l’exécution
-
 <!-- tableau id=p020-t511 pages=20 -->
-Indicateur n° 3 : Part des projets de l’AFD et de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes à l’exécution
+- **Titre** : Indicateur n° 3 : Part des projets de l’AFD et de la Banque mondiale qui ont fait l’objet de mesures correctrices parmi ceux qui ont connu des problèmes à l’exécution
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,7 +607,6 @@ La finalité principale de l'action des pouvoirs publics en matière d'aide au d
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 21 -->
 
 Quatre indicateurs sont associés à cet objectif : les deux premiers portent sur l'activité du Groupement d'intérêt public Assistance au Développement des Echanges en Technologies Economiques et Financières (ADETEF), en charge de la coopération technique économique et financière du MINEFI ; les deux derniers indicateurs ont pour objet les études réalisées en amont de projets par le FASEP-études.
 
@@ -670,10 +620,8 @@ Quatre indicateurs sont associés à cet objectif : les deux premiers portent su
 
 La nature du FASEP-études justifie de prendre une cible relativement lointaine pour les indicateurs n°3 et n°4, car il convient de tenir compte du délai parfois long entre les études de faisabilité et la réalisation effective des projets (du fait de la longueur des délais entre le lancement des études et la réalisation éventuelle des projets d'investissement). Par ailleurs, les résultats des indicateurs n°3 et n°4 dépendent pour partie d'éléments exogènes dont l'évolution ne peut être maîtrisée par les acteurs français du programme.
 
-###### Indicateur n° 1 : Nombre de jours consacrés à l’assistance technique internationale par le MINEFI par million d’euro de crédit budgétaire
-
 <!-- tableau id=p021-t432 pages=21 -->
-Indicateur n° 1 : Nombre de jours consacrés à l’assistance technique internationale par le MINEFI par million d’euro de crédit budgétaire
+- **Titre** : Indicateur n° 1 : Nombre de jours consacrés à l’assistance technique internationale par le MINEFI par million d’euro de crédit budgétaire
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -686,10 +634,8 @@ Sources des données : rapport d'activité du CODICTI (Comité de direction de l
 
 Mode de calcul : Nombre de jours consacrés par le MINEFI à l'assistance technique internationale / Montant de la dotation budgétaire de l'ADETEF.
 
-###### Indicateur n° 2 : Ratio entre les ressources propres de l’ADETEF et sa dotation budgétaire
-
 <!-- tableau id=p021-t577 pages=21 -->
-Indicateur n° 2 : Ratio entre les ressources propres de l’ADETEF et sa dotation budgétaire
+- **Titre** : Indicateur n° 2 : Ratio entre les ressources propres de l’ADETEF et sa dotation budgétaire
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -704,12 +650,9 @@ Mode de calcul : Montant des recettes prévues pour l'ensemble des activités su
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 22 -->
-
-###### Indicateur n° 3 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet d’investissement.
 
 <!-- tableau id=p022-t097 pages=22 -->
-Indicateur n° 3 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet d’investissement.
+- **Titre** : Indicateur n° 3 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet d’investissement.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -722,10 +665,8 @@ Sources des données : Secrétariat du Comité interministériel d’examen FASE
 
 ###### Mode de calcul : Nombre d'études terminées ayant donné lieu à la réalisation du projet d’investissement / Nombre total d'études terminées
 
-###### Indicateur n° 4 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française
-
 <!-- tableau id=p022-t244 pages=22 -->
-Indicateur n° 4 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française
+- **Titre** : Indicateur n° 4 : Part des études FASEP terminées ayant donné lieu à la réalisation du projet étudié avec la participation d’au moins une entreprise française
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -740,16 +681,13 @@ Mode de calcul : Nombre d'études terminées ayant donné lieu à la réalisatio
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 23 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p023-t240 pages=23 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,10 +701,8 @@ Mode de calcul : Nombre d'études terminées ayant donné lieu à la réalisatio
 
 ##### Action n° 01 : Aide économique et financière multilatérale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p023-t488 pages=23 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -788,7 +724,6 @@ L'Association internationale de Développement est le fonds multilatéral de la 
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 24 -->
 
 FMI – bonification FRPC
 
@@ -822,7 +757,6 @@ AFRITAC
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 25 -->
 
 Dans le cadre de cette même initiative, deux centres régionaux d'assistance technique (AFRITAC) ont été créés en Afrique : l'un en Afrique de l'Ouest (couvrant le champ des 8 Etats membres de l'Union économique et monétaire ouest africaine ainsi que la Guinée, la Mauritanie et le Ghana), l'autre en Afrique de l'Est (Érythrée, Éthiopie, Kenya, Ouganda, Rwanda et Tanzanie). Sur la période 2003-2005, AFRITAC Ouest a été financé par la France à hauteur de 1 M€ en AE. Il est d'ores et déjà prévu que le FMI sollicite la France courant 2006 pour continuer à aider ce centre à hauteur de 1 M€ sur trois ans, soit un montant identique à la première phase triennale de notre soutien.
 
@@ -856,7 +790,6 @@ Chernobyl Shelter Fund (CSF)
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 26 -->
 
 Les difficultés techniques rencontrées dans la réalisation du projet de sarcophage sur le réacteur endommagé de la centrale de Tchernobyl ont rendu nécessaire une reconstitution du fonds CSF. Faite sur la base des contributions historiques, la part de la France s'élève à 10,70 M€  supplémentaires et a été annoncée le 11 mai 2005. 4,50 M€ de crédits de paiement ont été demandés pour 2006 au titre de cet engagement.
 
@@ -906,14 +839,11 @@ Banque africaine de développement (BAD) La France s'est engagée à participer 
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 27 -->
 
 ##### Action n° 02 : Aide économique et financière bilatérale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p027-t537 pages=27 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -933,7 +863,6 @@ La rémunération de l'AFD est une fonction exacte de la moyenne des engagements
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 28 -->
 
 - les dons projets (rémunération égale à 10% de l'assiette), qui dépendent du programme du Ministère des Affaires Etrangères "Solidarité à l'égard des pays en développement";
 
@@ -969,7 +898,6 @@ L’Adetef (Assistance au Développement des Echanges en Technologies Economique
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 29 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1007,7 +935,6 @@ L'aide budgétaire permet d'apporter des financements pour la mise en oeuvre de 
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 30 -->
 
 ###### Coopération technique et ingénierie
 
@@ -1039,14 +966,11 @@ Le Programme de renforcement des capacités commerciales (PRCC) est un dispositi
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 31 -->
 
 ##### Action n° 03 : Traitement de la dette des pays pauvres
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p031-t147 pages=31 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1082,12 +1006,9 @@ Les négociations sur la reconstitution du fonds multilatéral pour les créance
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 32 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p032-t218 pages=32 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1095,7 +1016,7 @@ Les négociations sur la reconstitution du fonds multilatéral pour les créance
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 531.282.993 |  | 302.563.414 | 228.719.579 |
 |  | Total pour le programme | 3.665.959.906 |  | 966.410.877 | 2.699.549.029 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
 
 - l'incidence des autorisations de programme engagées avant 2006 a été calculée au 1er août 2005, les montants mentionnés sont donc susceptibles d'évoluer d'ici au 31 décembre 2005 ;
@@ -1122,7 +1043,6 @@ Les 228,70 M€ de crédits de paiement qui devront être ouverts après 2006 au
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 33 -->
 
 16 M€ seront décaissés après 2006 pour un engagement total de 40 M€, compte tenu des 14 M€ et des 10 M€ qui seront dépensés respectivement en 2005 et 2006.
 
@@ -1134,16 +1054,13 @@ En 2005, la France s'est engagée à verser une contribution de 10,70 M€ en AE
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 34 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p034-t241 pages=34 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,10 +1071,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 Il s’agit des crédits versés à groupement d’intérêt public « Assistance au Développement des Echanges en Technologies Economiques et Financières (ADETEF)
 
-### Consolidation des emplois
-
 <!-- tableau id=p034-t430 pages=34 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1166,10 +1081,8 @@ Consolidation des emplois
 | Total général |  | 30 | 32 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p034-t572 pages=34 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -1183,7 +1096,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 35 -->
 
 L’ADETEF est un groupement d’intérêt public dont la tutelle est exercée par la Direction Générale du Trésor et de la Prévision Economique (DGTPE).
 
@@ -1225,10 +1137,8 @@ Indicateur n° 2 : Ressources propres sur subvention budgétaire
 
 #### Financements de l’État
 
-###### Opérateur financé par un seul programme :
-
 <!-- tableau id=p035-t544 pages=35 -->
-Opérateur financé par un seul programme :
+- **Titre** : Opérateur financé par un seul programme :
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1239,7 +1149,9 @@ Opérateur financé par un seul programme :
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p035-t699 pages=35 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p035-t699 pages=35 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -1251,9 +1163,10 @@ Budget prévisionnel 2005
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 36 -->
 
-<!-- tableau id=p036-t102 pages=36 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p036-t102 pages=36 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Destination activité bilatérale (hors siège) | 0 | 2 518 | 0 | 2 518 |
@@ -1262,10 +1175,8 @@ Budget prévisionnel 2005
 | Total | 2 849 | 11 550 | 50 | 14 450 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p036-t260 pages=36 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1276,7 +1187,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 37 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1310,10 +1220,8 @@ STRATÉGIE ÉCONOMIQUE ET FINANCIÈRE ET
 
 REFORME DE L’ETAT
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p037-t524 pages=37 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1325,7 +1233,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 38 -->
 
 <!-- tableau id=p038-t078 pages=38 -->
 |  |  |
@@ -1385,7 +1292,6 @@ Pour mémoire  : 5,49% dont :
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 110 : Aide économique et financière au développement -->
-<!-- pied-page: 39 -->
 
 1,78 % sur l’action « Aide économique et financière multilatérale »;
 
@@ -1395,7 +1301,6 @@ Pour mémoire  : 5,49% dont :
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 41 -->
 
 # Programme 209 :
 
@@ -1403,16 +1308,13 @@ Pour mémoire  : 5,49% dont :
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 42 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p042-t244 pages=42 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1425,10 +1327,8 @@ Autorisations d’engagement
 | Totaux |  | 202.553.278 | 52.113.000 | 2.000.000 | 1.919.270.000 | 2.175.936.278 | 165.600 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p042-t491 pages=42 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,14 +1343,11 @@ Crédits de paiement
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 43 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p043-t174 pages=43 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1463,10 +1360,8 @@ Autorisations d’engagement
 | Totaux |  | 292.862.348 | 53.692.499 | 1.474.000 | 987.481.077 | 1.335.509.924 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p043-t421 pages=43 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1481,12 +1376,9 @@ Crédits de paiement
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 44 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p044-t131 pages=44 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1513,14 +1405,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 45 -->
 
 #### Évaluation des dépenses fiscales3
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p045-t180 pages=45 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p045-t180 pages=45 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -1531,14 +1421,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 46 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p046-t222 pages=46 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1567,7 +1454,6 @@ Action n°06 (2,34%)
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 47 -->
 
 ### Présentation du programme
 
@@ -1627,12 +1513,9 @@ Pour mettre en œuvre ce programme, le MAE s’appuie sur :
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 48 -->
-
-###### Annexe 1 – Liste des bénéficiaires de l’aide publique au développement établie par le CAD – 1er janvier 2003*
 
 <!-- tableau id=p048-t103 pages=48 -->
-Annexe 1 – Liste des bénéficiaires de l’aide publique au développement établie par le CAD – 1er janvier 2003*
+- **Titre** : Annexe 1 – Liste des bénéficiaires de l’aide publique au développement établie par le CAD – 1er janvier 2003*
 
 |  | Pays les moins avancés (PMA) | Afghanistan, Angola, Bangladesh, Bénin, Bhoutan, Burkina Faso, Burundi, Cambodge, Cap-Vert, République Centrafricaine, Comores, République |
 | --- | --- | --- |
@@ -1646,10 +1529,8 @@ Annexe 1 – Liste des bénéficiaires de l’aide publique au développement é
 | › | (RNB par habitant > $ 9 206 en 2001) |  |
 <!-- /tableau -->
 
-###### Annexe 2 – Zone de solidarité prioritaire
-
 <!-- tableau id=p048-t531 pages=48 -->
-Annexe 2 – Zone de solidarité prioritaire
+- **Titre** : Annexe 2 – Zone de solidarité prioritaire
 
 |  |  |
 | --- | --- |
@@ -1665,7 +1546,6 @@ Annexe 2 – Zone de solidarité prioritaire
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 49 -->
 
 ### Présentation des actions
 
@@ -1697,7 +1577,6 @@ Dans la ZSP, ils ont également pour mission de coordonner et d’appuyer les ac
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 50 -->
 
 ##### Action n° 02 : Affirmation de la dimension culturelle du développement
 
@@ -1737,7 +1616,6 @@ Le MAE s’appuie, dans les pays concernés, sur un réseau de 79 centres et ins
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 51 -->
 
 ##### Action n° 03 : Promotion de l’enseignement supérieur et recherche au service du développement
 
@@ -1775,7 +1653,6 @@ Le MAE intègre ses actions sectorielles dans des stratégies globales de lutte 
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 52 -->
 
 Cette action incorpore les subventions pour les dons-projets mis en œuvre par l’AFD dans les secteurs dont elle a la charge (agriculture et développement rural, santé et éducation de base, formation professionnelle, environnement, secteur privé, infrastructures et développement urbain).
 
@@ -1815,7 +1692,6 @@ Le système des Nations-Unies, en particulier ses fonds, programmes et instituti
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 53 -->
 
 Dans le cadre de l’ONU, les modes d’action du MAE sont de trois ordres :
 
@@ -1857,7 +1733,6 @@ L’action regroupe également les activités du MAE dites de « sortie de crise
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 54 -->
 
 UNICEF), de financement de programmes d’appui aux processus électoraux ou d’aide à des micro-projets de reconstruction, menés par des ONG françaises et étrangères ou via la coopération décentralisée.
 
@@ -1887,7 +1762,6 @@ Définis en tenant compte des orientations du CICID, présidé par le Premier mi
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 55 -->
 
 - rendre l’aide plus efficace ;
 
@@ -1929,7 +1803,6 @@ Les neuf secteurs prioritaires sont :
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 56 -->
 
 -La protection de l'environnement et de la biodiversité dans les pays en développement, notamment dans le domaine forestier.
 
@@ -1943,10 +1816,8 @@ Les neuf secteurs prioritaires sont :
 
 L’amélioration de l’accès à l’éducation de base joue un rôle essentiel de par ses incidences sur la démographie, la santé, la mobilité sociale, l’amélioration de la condition et du statut des femmes. Son suivi, dans un échantillon de pays représentatifs, est donc particulièrement significatif de la progression dans la mise en œuvre des objectifs du Millénaire et de l’impact de l’action du MAE, qui met en place des programmes de scolarisation dans des pays éligibles à l’initiative « Fast-Track (procédure accélérée) Éducation pour tous », soutenue par la communauté des bailleurs et dans le cadre de laquelle ont été adoptés des objectifs et des indicateurs précis. Il est proposé de suivre cet indicateur dans un nombre limité de pays (Burkina Faso, Niger, Mauritanie, Guinée, Cameroun) dans lesquels l’aide française représente une part importante du financement extérieur apporté.
 
-###### Indicateur n° 1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP
-
 <!-- tableau id=p056-t309 pages=56 -->
-Indicateur n° 1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP
+- **Titre** : Indicateur n° 1 : Proportion de l’aide gérée par le MAE dirigée vers l’Afrique sub-saharienne, les PMA et la ZSP
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1961,10 +1832,8 @@ Indicateur n° 1 : Proportion de l’aide gérée par le MAE dirigée vers l’A
 
 ###### Source des données : Déclaration d’APD française auprès du CAD de l’OCDE
 
-###### Indicateur n° 2 : Proportion de l’aide gérée par le MAE affectée aux principales priorités sectorielles françaises définies au CICID
-
 <!-- tableau id=p056-t480 pages=56 -->
-Indicateur n° 2 : Proportion de l’aide gérée par le MAE affectée aux principales priorités sectorielles françaises définies au CICID
+- **Titre** : Indicateur n° 2 : Proportion de l’aide gérée par le MAE affectée aux principales priorités sectorielles françaises définies au CICID
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1992,16 +1861,13 @@ Numérateur : Décaissements annuels de l’aide publique au développement cons
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 57 -->
 
 Dénominateur : Décaissements annuels totaux APD du MAE.
 
 Aucune cible n’est arrêtée en termes d’allocation sectorielle.
 
-###### Indicateur n° 3 : Amélioration de l’accès à l’éducation de base
-
 <!-- tableau id=p057-t138 pages=57 -->
-Indicateur n° 3 : Amélioration de l’accès à l’éducation de base
+- **Titre** : Indicateur n° 3 : Amélioration de l’accès à l’éducation de base
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2025,10 +1891,8 @@ Source des données : Institut statistique de l’UNESCO (ISU).
 
 Une bonne gouvernance, notamment dans le domaine financier, et un État de droit effectif, respectueux des droits de l'Homme, conditionnent le développement d’un pays en ce qu’ils mettent les institutions publiques au cœur du processus de développement et assurent un fonctionnement légitime, responsable et efficace de ces institutions.
 
-###### Indicateur n° 1 : Amélioration de la gouvernance de certains pays
-
 <!-- tableau id=p057-t524 pages=57 -->
-Indicateur n° 1 : Amélioration de la gouvernance de certains pays
+- **Titre** : Indicateur n° 1 : Amélioration de la gouvernance de certains pays
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2046,16 +1910,13 @@ Dans cette perspective, la France participe activement à la formation des cadre
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 58 -->
 
 Ces conditions du développement permettent à la société civile de s’exprimer, de se faire entendre et de participer aux projets de développement du pays concerné, et aux différents pouvoirs, judiciaire par exemple, de fonctionner de façon crédible. C’est un volet important de l’aide publique au développement mise en œuvre par la France tel que le reflète l’indicateur n°2.
 
 Source des données : Banque mondiale et DGCID.
 
-###### Indicateur n° 2 : Taux de projets associant des ONG et des collectivités territoriales françaises à des partenaires étrangers
-
 <!-- tableau id=p058-t207 pages=58 -->
-Indicateur n° 2 : Taux de projets associant des ONG et des collectivités territoriales françaises à des partenaires étrangers
+- **Titre** : Indicateur n° 2 : Taux de projets associant des ONG et des collectivités territoriales françaises à des partenaires étrangers
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2091,14 +1952,11 @@ Les quatre indicateurs suivants, sur le nombre d’élèves et d’étudiants in
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 59 -->
 
 Il s’agit de mesurer, d’une part, l’engagement des structures nationales (systèmes éducatifs) des pays concernés par le programme à l’aune de la constitution de filières d’enseignement secondaire et supérieur, critère de partenariat sur le long terme, d’autre part, l’attractivité des cours de langues dispensés par les établissements culturels et, enfin, par le biais de l’offre de certification, l’intérêt des apprenants pour la maîtrise d’une langue améliorant leurs compétences professionnelles.
 
-###### Indicateur n° 1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
-
 <!-- tableau id=p059-t170 pages=59 -->
-Indicateur n° 1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
+- **Titre** : Indicateur n° 1 : Nombre d’élèves inscrits dans les sections scolaires bilingues
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2111,10 +1969,8 @@ Indicateur n° 1 : Nombre d’élèves inscrits dans les sections scolaires bili
 
 ###### Précisions méthodologiques : voir précisions à l’indicateur n°3
 
-###### Indicateur n° 2 : Nombre d’élèves inscrits dans les filières bilingues universitaires
-
 <!-- tableau id=p059-t330 pages=59 -->
-Indicateur n° 2 : Nombre d’élèves inscrits dans les filières bilingues universitaires
+- **Titre** : Indicateur n° 2 : Nombre d’élèves inscrits dans les filières bilingues universitaires
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2127,10 +1983,8 @@ Indicateur n° 2 : Nombre d’élèves inscrits dans les filières bilingues uni
 
 ###### Précisions méthodologiques : voir précisions à l’indicateur n°3
 
-###### Indicateur n° 3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
-
 <!-- tableau id=p059-t490 pages=59 -->
-Indicateur n° 3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
+- **Titre** : Indicateur n° 3 : Nombre d’élèves et d’étudiants inscrits dans les établissements culturels
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,10 +1999,8 @@ Le nombre de réinscriptions (sous-indicateurs en cours de construction) permet 
 
 Source des données : Etablissements culturels.
 
-###### Indicateur n° 4 : Nombre de candidats aux diplômes et certifications de français
-
 <!-- tableau id=p059-t690 pages=59 -->
-Indicateur n° 4 : Nombre de candidats aux diplômes et certifications de français
+- **Titre** : Indicateur n° 4 : Nombre de candidats aux diplômes et certifications de français
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2159,16 +2011,13 @@ Indicateur n° 4 : Nombre de candidats aux diplômes et certifications de franç
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 60 -->
 
 Les inscriptions aux sessions d’examens permettant l’obtention des diplômes et certifications étant payantes, le nombre de candidats fournit une information fiable sur l’intérêt professionnel généré par la reconnaissance officielle de la maîtrise de la langue française. Pour la valeur de référence 2003, seules les inscriptions aux diplômes proposés par le CIEP (DELF, DALF, etc.) sont comptabilisées.
 
 Source des données : Centre international d’études pédagogiques (CIEP), Chambre de commerce et d’industrie de Paris (CCIP) et Alliance française de Paris.
 
-###### Indicateur n° 5 : Nombre des étrangers inscrits dans les 2ème et 3ème cycles de l’enseignement supérieur français
-
 <!-- tableau id=p060-t180 pages=60 -->
-Indicateur n° 5 : Nombre des étrangers inscrits dans les 2ème et 3ème cycles de l’enseignement supérieur français
+- **Titre** : Indicateur n° 5 : Nombre des étrangers inscrits dans les 2ème et 3ème cycles de l’enseignement supérieur français
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2190,10 +2039,8 @@ Indicateur n° 5 : Nombre des étrangers inscrits dans les 2ème et 3ème cycles
 
 -2ème sous-indicateur : Nombre d’étrangers des pays émergents (Brésil, Chine, Inde et Mexique) inscrits dans les deuxième et troisième cycles de l’enseignement supérieur français.
 
-###### Indicateur n° 6 : Qualité des programmes de recherche associant des chercheurs français et étrangers : nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation
-
 <!-- tableau id=p060-t474 pages=60 -->
-Indicateur n° 6 : Qualité des programmes de recherche associant des chercheurs français et étrangers : nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation
+- **Titre** : Indicateur n° 6 : Qualité des programmes de recherche associant des chercheurs français et étrangers : nombre de projets bénéficiant de la meilleure note possible / nombre de projets éligibles à la notation
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2222,7 +2069,6 @@ Pour les trois ou quatre années à venir, l'enveloppe de l'indicateur restera c
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 61 -->
 
 La baisse de l'indicateur entre 2003 et 2004 est liée à la fois à :
 
@@ -2244,10 +2090,8 @@ La part de l’aide publique au développement européenne et multilatérale all
 
 Ceci est indissociable du soutien donné par la France aux initiatives d’intégration régionale venant des pays visés par le programme pour assurer eux-mêmes leur développement, avec le soutien des bailleurs de fonds. Parmi celles-ci figure notamment le NEPAD, qui se présente comme un « nouveau partenariat pour le développement de l’Afrique » par lequel les pays africains ont décidé d’améliorer leur gestion, dans ses aspects politique et économique, pour notamment attirer des flux plus substantiels de capitaux privés et publics.
 
-###### Indicateur n° 1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA
-
 <!-- tableau id=p061-t507 pages=61 -->
-Indicateur n° 1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA
+- **Titre** : Indicateur n° 1 : Part de l’aide publique au développement européenne et multilatérale allouée à l’Afrique subsaharienne, à la ZSP et aux PMA
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2263,10 +2107,8 @@ Précisions méthodologiques :
 
 Elaboré à partir des données fournies par les institutions concernées.
 
-###### Indicateur n° 2 : Proportion de l’aide bilatérale française consentie à des organisations régionales en Afrique subsaharienne
-
 <!-- tableau id=p061-t715 pages=61 -->
-Indicateur n° 2 : Proportion de l’aide bilatérale française consentie à des organisations régionales en Afrique subsaharienne
+- **Titre** : Indicateur n° 2 : Proportion de l’aide bilatérale française consentie à des organisations régionales en Afrique subsaharienne
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2275,7 +2117,6 @@ Indicateur n° 2 : Proportion de l’aide bilatérale française consentie à de
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 62 -->
 
 L’indicateur mesure :
 
@@ -2293,10 +2134,8 @@ Cet objectif correspond à la recherche de l’efficacité dans la gestion du se
 
 L’indicateur permet de mesurer l’efficacité globale du réseau, en comparant ses coûts structurels, les crédits d’intervention mis à sa disposition, et sa capacité à obtenir des cofinancements sur ses projets propres, notamment mais pas uniquement, de la part des collectivités locales et bailleurs multilatéraux, gage d’un rayonnement dépassant le simple cadre bilatéral de la relation entre États.
 
-###### Indicateur n° 1 : Ratio d’efficience du réseau de coopération et d’action culturelle
-
 <!-- tableau id=p062-t334 pages=62 -->
-Indicateur n° 1 : Ratio d’efficience du réseau de coopération et d’action culturelle
+- **Titre** : Indicateur n° 1 : Ratio d’efficience du réseau de coopération et d’action culturelle
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2312,16 +2151,13 @@ Dépenses de personnel et de fonctionnement / Montants des crédits d’interven
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 63 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p063-t240 pages=63 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2338,10 +2174,8 @@ Dépenses de personnel et de fonctionnement / Montants des crédits d’interven
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p063-t560 pages=63 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2352,12 +2186,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Recrutés locaux |  | 556 | 557 | \+1 | 8.412.658 |
 | Total |  | 3.290 | 3.131 | -159 | 201.354.005 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 64 -->
 
 ##### Éléments sur les effets de structure
 
@@ -2403,7 +2236,6 @@ La prévision ministérielle de recrutement sera stabilisée pour 2006 à partir
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 65 -->
 
 L’impact du GVT solde pour le ministère a été déterminé à hauteur de 1 M€, soit une incidence de 0,04 M€ sur le programme 209.
 
@@ -2425,10 +2257,8 @@ Les mesures d’accompagnement financier de la fusion des corps de catégorie C 
 
 Le montant global du titre 2 du programme (y compris prestations sociales et allocations diverses) est de 197.509.843 € hors CAS pensions et de 202.553.278 € avec CAS pensions.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p065-t482 pages=65 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -2443,7 +2273,6 @@ Effectifs et activité des services
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 66 -->
 
 ##### LA RÉPARTITION DES EFFECTIFS
 
@@ -2463,10 +2292,8 @@ Effectifs et activité des services
 
 ###### Centrale
 
-###### réseau
-
 <!-- tableau id=p066-t166 pages=66 -->
-réseau
+- **Titre** : réseau
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2499,7 +2326,6 @@ chargés de la mise en œuvre de la coopération bilatérale avec les pays et in
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 67 -->
 
 ###### de 79 établissements culturels, établissements à autonomie financière
 
@@ -2523,7 +2349,6 @@ Le montant du titre 2 du programme hors masse salariale est de 1.199.273 €.
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 68 -->
 
 <!-- tableau id=p068-t078 pages=68 -->
 |  | Nb de bénéficiaires | Coût unitaire (base 2004) | Dotations 2006 Titre 2 |
@@ -2551,7 +2376,6 @@ L’action sociale ministérielle se traduit par deux dispositifs principaux :
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 69 -->
 
 ##### Coûts synthétiques transversaux
 
@@ -2587,16 +2411,13 @@ Les crédits de paiement de l’AFD se sont élevés à 110 M€ en 2005. En 200
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 70 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Animation et coordination de l’aide au développement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p070-t179 pages=70 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2634,16 +2455,13 @@ Le montant des crédits de titre 6 affecté à cette action est de 1,260 M€ (A
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 71 -->
 
 Ces crédits ont essentiellement  vocation à financer les subventions du Cabinet de la ministre déléguée à la coopération, au développement et à la francophonie (1,260 M€).
 
 ##### Action n° 02 : Affirmation de la dimension culturelle du développement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p071-t184 pages=71 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2656,7 +2474,7 @@ Crédits demandés pour 2006
 ##### DÉPENSES DE FONCTIONNEMENT
 
 <!-- tableau id=p071-t360 pages=71 -->
-L’action 2 se décompose en trois sous-actions. La ventilation des AE et des CP est la suivante :
+- **Titre** : L’action 2 se décompose en trois sous-actions. La ventilation des AE et des CP est la suivante :
 
 |  | Titre 3 › AE=CP | Titre 5 › AE | Titre 5 › CP | Titre 6 › AE | Titre 6 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2678,7 +2496,6 @@ L’AFAA (Association française d’action artistique) a bénéficié en 2005 d
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 72 -->
 
 La DGCID a versé 210.000 € à l’ADPF (Association pour la diffusion de la pensée française) en 2005 au titre du fonctionnement de la cinémathèque Afrique.
 
@@ -2720,7 +2537,6 @@ Ce portail s’adresse aux élites francophones et/ou aux francophiles du monde 
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 73 -->
 
 ###### Autres opérations d’intervention
 
@@ -2750,10 +2566,8 @@ Dans le domaine de la coopération culturelle et audiovisuelle, les opérations 
 
 ##### Action n° 03 : Promotion de l’enseignement supérieur et recherche au service du développement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p073-t461 pages=73 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2766,7 +2580,7 @@ Crédits demandés pour 2006
 ##### DÉPENSES DE FONCTIONNEMENT
 
 <!-- tableau id=p073-t614 pages=73 -->
-L’action 3 se décompose en deux sous-actions. La ventilation des AE et des CP est la suivante :
+- **Titre** : L’action 3 se décompose en deux sous-actions. La ventilation des AE et des CP est la suivante :
 
 |  | Titre3 › AE=CP | Titre 6 › AE | Titre 6 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2777,7 +2591,6 @@ L’action 3 se décompose en deux sous-actions. La ventilation des AE et des CP
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 74 -->
 
 Fonctionnement des centres de recherche : En LFI 2005, 21 centres de recherche ont bénéficié d’une subvention de fonctionnement, ce qui représente un montant total de 5,7 M€. En 2006, ces subventions sont reconduites à hauteur du même montant.
 
@@ -2809,10 +2622,8 @@ Autres subventions et prestations : Ces dépenses devraient représenter en 2005
 
 ##### Action n° 04 : Aide en faveur du développement durable et lutte contre la pauvreté et les inégalités
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p074-t708 pages=74 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2822,14 +2633,13 @@ Crédits demandés pour 2006
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 75 -->
 
 ##### Justification des éléments de la dépense par nature
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
 <!-- tableau id=p075-t202 pages=75 -->
-L’action 4 se décompose en deux sous-actions. La ventilation des AE et des  CP est la suivante :
+- **Titre** : L’action 4 se décompose en deux sous-actions. La ventilation des AE et des  CP est la suivante :
 
 |  | Titre 3 › AE=CP | Titre 6 › AE | Titre 6 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2850,16 +2660,13 @@ Pour 2006, les AE s’élèvent à 585,762 M€ et les CP à 443,270 M€. Ces m
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 76 -->
 
 Transferts aux collectivités territoriales (11,5 M€ en AE=CP) L’appui à la coopération décentralisée mise en œuvre par les collectivités territoriales françaises concerne des projets de développement ainsi que des actions conduites par des associations de collectivités. Les projets correspondent à des actions de formation des élus, à la professionnalisation des fonctionnaires territoriaux et au renforcement des services publics gérés par les collectivités étrangères.  Une partie des crédits 2006 (2M€) relève de la dernière tranche des contrats de Plan État Régions 2000-2006. Les crédits de paiement pour les projets du FSP s’élèvent à 4,5 M€ (AE=CP). Transferts aux autres collectivités (412,29M€ en CP 2006) Transferts aux organisations non gouvernementales de solidarité internationale (ONG/OSI) : Le Président de la République s’est engagé à doubler en 5 ans les crédits de coopération mis en œuvre par les ONG. Les actions en direction de la jeunesse, de l’éducation au développement et à la solidarité internationale seront également poursuivies. L’appui aux plateformes et collectifs d’ONG vise à leur permettre de coordonner des actions de taille modeste en capitalisant les expériences dans des domaines prioritaires pour l’État et en permettant l’accès à des financements multilatéraux. Le renforcement des sociétés civiles des pays partenaires rejoint l’objectif de bonne gouvernance. Pour que les ONG françaises puissent atteindre une taille comparable à celle de leurs consœurs européennes qui remportent plus facilement les appels à propositions internationaux, la DGCID devrait étendre le programme des conventions d’objectifs avec un nombre réduit d’ONG qui le désirent. Le cofinancement des projets de terrain se ferait par délégation aux postes diplomatiques pour les actions de taille moyenne correspondant à l’objectif de la coopération de proximité. La DGCID testera les appels à propositions quand les ONG offrent des compétences spécifiques pour la mise en oeuvre des priorités géographiques et sectorielles du CICID. Enfin, l’Association française des volontaires du progrès (AFVP) signera avec le ministère des affaires étrangères une convention par objectifs qui complétera la convention–cadre 2005-2007. Un effort important de rationalisation budgétaire est attendu de l’AFVP dès 2006 et sur les années à venir. La loi n° 2005-159 du 23 février 2005 permettant désormais de suivre l’évolution des effectifs des volontaires, d’autres associations seront également concernées par cet effort de rationalisation budgétaire. Les crédits de paiement des projets FSP mis en œuvre dans les domaines des stratégies sectorielles décidées par le CICID et de la gouvernance démocratique sont évalués en prévision d’exécution 2005 respectivement à 73 M€ et 40 M€. Pour 2006, 107,102 M€ d’AE et 80,61 M€ de CP sont prévus pour financer les projets FSP relevant de l’action 4. Les crédits de paiement pour l’aide-projet mise en œuvre par l’AFD (Agence française de développement) sont de 184 M€ (110 M€ en LFI 2005). Pour 2006, le montant des AE pour les dons projets de l’AFD est de 300 M€, correspondant aux évaluations établies par l’Agence. L’augmentation des AE destinées aux projets nouveaux mis en œuvre par l’AFD est conforme aux conclusions du CICID, notamment pour ce qui concerne l’élargissement de ses domaines d’intervention. Les crédits inscrits en 2006 pour les C2D (15 M€) permettront d’honorer les C2D déjà signés qui se poursuivront en 2006 au bénéfice du Mozambique, l’Ouganda, la Tanzanie, le Nicaragua, Madagascar, le Ghana et la Bolivie. Deux C2D devraient être signés en 2006 (Honduras et Rwanda), ces deux pays ayant atteint le point d’achèvement. Les C2D non encore conclus (Cameroun et République démocratique du Congo) n’ont pas été budgétés en raison d’un très fort degré d’incertitude sur leur réalisation effective et faute d’indications fiables sur leur coût. Les autres subventions et prestations devraient totaliser 32 M€ en prévision d’exécution 2005 (politiques sectorielles/intégration régionale). Ceci concerne pour une large part les crédits déconcentrés aux postes (23 M€ pour environ 590 opérations), et d’autre part des crédits affectés à l’intégration régionale : organisations régionales (4 M€) et réseaux (3 M€).
 
 ##### Action n° 05 : Participation aux débats sur les enjeux globaux et aux dispositifs multilatéraux d’aide publique au développement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p076-t696 pages=76 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2869,7 +2676,6 @@ Crédits demandés pour 2006
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 77 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2878,7 +2684,7 @@ Crédits demandés pour 2006
 ##### Dépenses d’intervention
 
 <!-- tableau id=p077-t216 pages=77 -->
-L’action 5 se décompose en trois sous-actions. Elle ne comprend que des dépenses d’intervention. La ventilation des AE et des CP du titre 6 est la suivante :
+- **Titre** : L’action 5 se décompose en trois sous-actions. Elle ne comprend que des dépenses d’intervention. La ventilation des AE et des CP du titre 6 est la suivante :
 
 |  | Titre 6 › AE | Titre 6 › CP |
 | --- | --- | --- |
@@ -2902,10 +2708,8 @@ Les contributions aux programmes multilatéraux pour la francophonie seront reco
 
 ##### Action n° 06 : Aide aux populations touchées par les crises
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p077-t704 pages=77 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2915,7 +2719,6 @@ Crédits demandés pour 2006
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 78 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2924,7 +2727,7 @@ Crédits demandés pour 2006
 ##### Dépenses d’intervention
 
 <!-- tableau id=p078-t216 pages=78 -->
-L’action 6 se décompose en deux sous-actions. Elle ne comprend que des dépenses d’intervention. La ventilation des AE et des CP du titre 6 est la suivante :
+- **Titre** : L’action 6 se décompose en deux sous-actions. Elle ne comprend que des dépenses d’intervention. La ventilation des AE et des CP du titre 6 est la suivante :
 
 |  | Titre 6 › AE | Titre 6 › CP |
 | --- | --- | --- |
@@ -2943,10 +2746,8 @@ Ces crédits recouvrent deux niveaux d’intervention et différents canaux :
 
 Les contributions volontaires aux organismes des Nations Unies s’élèvent à 33,6 M€ soit une augmentation de 15,9 M€ par rapport à la LFI 2005, traduisant l’engagement du Président de la république d’augmenter les contributions volontaires de la France au profit des Nations Unies.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p078-t564 pages=78 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2954,21 +2755,18 @@ Les contributions volontaires aux organismes des Nations Unies s’élèvent à 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 995.515.000 |  | 284.702.000 | 710.813.000 |
 |  | Total pour le programme | 3.171.451.278 |  | 2.047.586.278 | 1.123.865.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Le montant des AE (pluriannuelles) de l’aide projet bilatérale s’élève à 450 M€, soit 150 M€ pour le FSP et 300 M€ pour les dons projets de l’AFD.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Le montant des AE (pluriannuelles) de l’aide projet bilatérale s’élève à 450 M€, soit 150 M€ pour le FSP et 300 M€ pour les dons projets de l’AFD.
 <!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 79 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p079-t241 pages=79 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2979,10 +2777,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 Les opérateurs  EGIDE et FCI sont également présents dans le programme 185 « Rayonnement culturel et scientifique ».
 
-### Consolidation des emplois
-
 <!-- tableau id=p079-t441 pages=79 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2991,10 +2787,8 @@ Consolidation des emplois
 | Total général |  | 3.563 | 3.417 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p079-t573 pages=79 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -3008,7 +2802,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 80 -->
 
 ##### GIP - France coopération internationale
 
@@ -3036,12 +2829,9 @@ Un contrat d’objectifs et de moyens entre l’opérateur et le Ministère des 
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 81 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p081-t130 pages=81 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations Crédits de d’engagement paiement | LFI 2005 › Autorisations Crédits de d’engagement paiement | PLF 2006 › Autorisations Crédits de d’engagement paiement |
 | --- | --- | --- | --- |
@@ -3058,7 +2848,9 @@ Financements de l’État
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p081-t442 pages=81 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p081-t442 pages=81 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -3068,18 +2860,17 @@ Budget prévisionnel 2005
 | 1.500 |  |  | 2.000 | 2.900 |
 <!-- /tableau -->
 
-<!-- tableau id=p081-t526 pages=81 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p081-t526 pages=81 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 2.148 | 809 | 19 | 2.976 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p081-t624 pages=81 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3092,7 +2883,6 @@ Les autres emplois correspondent à des agents mis à disposition. L’entrée e
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 82 -->
 
 ##### EGIDE - Centre français pour l’accueil et les échanges internationaux
 
@@ -3120,12 +2910,9 @@ Un contrat d’objectifs et de moyens entre l’opérateur et le Ministère des 
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 83 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p083-t102 pages=83 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations Crédits de d’engagement paiement | LFI 2005 › Autorisations Crédits de d’engagement paiement | PLF 2006 › Autorisations Crédits de d’engagement paiement |
 | --- | --- | --- | --- |
@@ -3147,10 +2934,9 @@ Financements de l’État
 
 Les prévisions de dotation pour le PLF 2006, fournies à titre indicatif, ne peuvent préjuger de la teneur de la programmation des crédits de coopération en 2006.
 
-#### Budget prévisionnel 2005
-
-<!-- tableau id=p083-t568 pages=83 unite="(en milliers  d’euros)" -->
-Budget prévisionnel 2005
+<!-- tableau id=p083-t568 pages=83 -->
+- **Titre** : Budget prévisionnel 2005
+- **Unité** : (en milliers d’euros)
 
 |  | Ressources de l’opérateur |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3161,7 +2947,7 @@ Budget prévisionnel 2005
 (en milliers  d’euros)
 
 <!-- tableau id=p083-t665 pages=83 -->
-Dépenses de l’opérateur
+- **Titre** : Dépenses de l’opérateur
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3170,12 +2956,9 @@ Dépenses de l’opérateur
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 84 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p084-t102 pages=84 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3186,7 +2969,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 85 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3222,12 +3004,9 @@ Aide aux populations touchées par les crises
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 86 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p086-t106 pages=86 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -3269,7 +3048,6 @@ Les modes de ventilations retenus sont détaillés ci-après. Ils sont fonction 
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 209 : Solidarité à l’égard des pays en développement -->
-<!-- pied-page: 87 -->
 
 - et enfin, la destination, c’est-à-dire la sélection des actions politiques sur lesquelles ces crédits sont ventilés.
 

@@ -155,7 +155,7 @@ Le site entreprendre.service-public.fr, créé en février 2022 et destiné aux 
 ##### Indicateur 1.1 : Accès aux informations et aux démarches administratives
 
 <!-- tableau id=p010-t620 pages=10 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -221,7 +221,7 @@ En complément du baromètre de satisfaction annuel, un système de notation sur
 ##### Indicateur 1.2 : Diffusion de la norme juridique
 
 <!-- tableau id=p012-t148 pages=12 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -253,7 +253,7 @@ En 2027, le volume d’abonnés au sommaire électronique ou à des services per
 ##### Indicateur 1.3 : Transparence du débat public
 
 <!-- tableau id=p013-t148 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -292,8 +292,9 @@ La fréquentation du catalogue de la marque « La Documentation française » se
 
 ## Présentation budgétaire
 
-<!-- tableau id=p014-t200 pages=14 unite="(en millions d'euros)" -->
-Activité courante
+<!-- tableau id=p014-t200 pages=14 -->
+- **Titre** : Activité courante
+- **Unité** : (en millions d'euros)
 
 | Dépenses par titre | Dépenses par titre | Recettes | Recettes |
 | --- | --- | --- | --- |
@@ -326,10 +327,8 @@ Activité courante
 <!-- p. 15 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
-## Évaluation des recettes d'activité
-
 <!-- tableau id=p015-t184 pages=15 -->
-Évaluation des recettes d'activité
+- **Titre** : Évaluation des recettes d'activité
 
 | Recettes | 2024 | 2025 | Écart 2025 / 2024 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -346,10 +345,8 @@ Activité courante
 | Total des recettes d'activité | 167 300 000 | 181 000 000 | \+8,19 % | 176 200 000 | 176 200 000 |
 <!-- /tableau -->
 
-##### RECETTES BUDGETAIRES 2025
-
 <!-- tableau id=p015-t430 pages=15 -->
-RECETTES BUDGETAIRES 2025
+- **Titre** : RECETTES BUDGETAIRES 2025
 
 | LIBELLE | Exécution 2022 | LFI 2023 | Prévisions ajustées 2023 | Exécution 2023 | LFI 2024 | Prévision 2025 | Prévision 2026 | Prévision 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -579,7 +576,7 @@ L’objectif de la DILA en la matière est de réduire la gâche papier en optim
 #### 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p024-t718 pages=24 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -627,7 +624,7 @@ A l’occasion de la bascule vers PIAMP, les comptes inactifs ont été supprim�
 #### 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p025-t662 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,7 +655,7 @@ Par ailleurs, une attention particulière restera portée au niveau de l’équi
 #### 1.3 – Améliorer la productivité et réduire l'impact environnemental
 
 <!-- tableau id=p026-t579 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,10 +688,8 @@ Afin de maintenir un taux bas de gâche issue des presses numériques, des contr
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2024 ET 2025
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t266 pages=28 lignes="LFI 2024|PLF 2025" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -706,10 +701,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 31 829 784 | 9 155 000 | 40 984 784 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p028-t420 pages=28 lignes="LFI 2024|PLF 2025" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -724,10 +717,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 29 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
-
 <!-- tableau id=p029-t236 pages=29 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -745,10 +736,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 | + | Prévision indicative 2027 | 41 036 239 |  | 41 797 124 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
-
 <!-- tableau id=p029-t549 pages=29 lignes="LFI 2024|PLF 2025" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -773,10 +762,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p031-t254 pages=31 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -792,10 +779,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ##### GRANDS PROJETS INFORMATIQUES
 
-##### NOPN
-
 <!-- tableau id=p032-t284 pages=32 -->
-NOPN
+- **Titre** : NOPN
 
 | Année de lancement du projet | 2021 |
 | --- | --- |
@@ -806,7 +791,7 @@ NOPN
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p032-t373 pages=32 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision › AE | 2024 Prévision › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 et années suivantes › AE | 2026 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -816,7 +801,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p032-t497 pages=32 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -827,7 +812,7 @@ Coût détaillé par nature (en millions d'euros)
 ##### GAINS DU PROJET
 
 <!-- tableau id=p032-t630 pages=32 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -920,20 +905,16 @@ Seules ont été retenues les réductions de charge de travail pour les agents d
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2024
-
 <!-- tableau id=p036-t198 pages=36 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2024
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 (RAP 2023) | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 y.c. travaux de fin de gestion postérieurs au RAP 2023 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2024 |
 | --- | --- | --- | --- | --- |
 | 14 838 715 | 0 | 47 697 153 | 41 977 119 | 17 550 262 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p036-t314 pages=36 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -962,10 +943,8 @@ En fonctionnement, la majorité des engagements pluriannuels concernent le domai
 
 #### ACTION (65,8 %)
 
-#### 01 – Accès au droit et diffusion légale
-
 <!-- tableau id=p037-t213 pages=37 -->
-01 – Accès au droit et diffusion légale
+- **Titre** : 01 – Accès au droit et diffusion légale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1047,7 +1026,7 @@ Les crédits afférents aux projets d’investissement de la sous-action n° 1 �
 - la modernisation de la chaîne de transparence économique et financière pour 400 000 € en AE et CP comprenant les évolutions de la plateforme d’intégration des avis des marchés publics (PIAMP) pour 150 000 € en AE et en CP et les évolutions des sites et applications d’annonces pour 250 000 €.
 
 <!-- tableau id=p039-t416 pages=39 -->
-Le tableau ci-dessous présente les projets d’investissement de la DILA programmés sur la sous-action n° 1 :
+- **Titre** : Le tableau ci-dessous présente les projets d’investissement de la DILA programmés sur la sous-action n° 1 :
 
 | PROJETS D’INVESTISSEMENT | AE | CP |
 | --- | --- | --- |
@@ -1114,7 +1093,7 @@ Ils se répartissent entre les deux activités budgétaires suivantes :
 - les dépenses d’investissement relatives aux applications informatiques de soutien pour 270 000 € en AE et 217 591 € en CP qui portent sur les évolutions du progiciel de finances (PGI Oracle) et de l’outil de reporting (Business Object).
 
 <!-- tableau id=p041-t545 pages=41 -->
-Le tableau ci-dessous retrace l’intégralité des projets d’investissement de la sous-action 2 :
+- **Titre** : Le tableau ci-dessous retrace l’intégralité des projets d’investissement de la sous-action 2 :
 
 | PROJETS D’INVESTISSEMENT | AE | CP |
 | --- | --- | --- |
@@ -1133,10 +1112,8 @@ Le tableau ci-dessous retrace l’intégralité des projets d’investissement d
 
 #### ACTION (34,2 %)
 
-#### 02 – Information administrative et vie publique
-
 <!-- tableau id=p042-t172 pages=42 -->
-02 – Information administrative et vie publique
+- **Titre** : 02 – Information administrative et vie publique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1199,7 +1176,7 @@ Les dépenses de titre 5 inscrites sur la sous-action n° 1 « Information admin
 L’ensemble de ces crédits permettra de développer de nouveaux services et fonctionnalités à l’attention des usagers : amélioration des données des annuaires qui servent de référence pour les usagers et les services, personnalisation accrue de l’accès à l’information administrative, amélioration des démarches en ligne existantes, etc.
 
 <!-- tableau id=p043-t719 pages=43 -->
-Le tableau ci-dessous présente les projets programmés sur la sous-action n° 1 :
+- **Titre** : Le tableau ci-dessous présente les projets programmés sur la sous-action n° 1 :
 
 | PROJETS D’INVESTISSEMENT | AE | CP |
 | --- | --- | --- |
@@ -1259,7 +1236,7 @@ Justification des crédits d’investissement Le montant global des crédits de 
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t155 pages=45 -->
-Le tableau ci-après détaille les investissements inscrits sur la sous-action n° 2 pour 2025 :
+- **Titre** : Le tableau ci-après détaille les investissements inscrits sur la sous-action n° 2 pour 2025 :
 
 | PROJETS D’INVESTISSEMENT | AE | CP |
 | --- | --- | --- |
@@ -1361,10 +1338,8 @@ La DILA prévoit également de rénover le 6e étage du bâtiment Desaix, qui ac
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2024 ET 2025
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p052-t266 pages=52 lignes="LFI 2024|PLF 2025" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1378,10 +1353,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 66 778 694 | 37 135 237 | 2 122 370 | 106 036 301 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p052-t441 pages=52 lignes="LFI 2024|PLF 2025" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,10 +1371,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 53 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
-
 <!-- tableau id=p053-t236 pages=53 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1423,10 +1394,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 | + | Prévision indicative 2027 | 105 087 066 |  | 105 892 866 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
-
 <!-- tableau id=p053-t587 pages=53-54 lignes="LFI 2024|PLF 2025" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1460,10 +1429,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p055-t254 pages=55 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1476,10 +1443,9 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p055-t543 pages=55 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p055-t543 pages=55 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2024 (1) | Effet des mesures de périmètre pour 2025 (2) | Effet des mesures de transfert pour 2025 (3) | Effet des corrections techniques pour 2025 (4) | Impact des schémas d’emplois pour 2025 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2024 sur 2025 | dont impact des schémas d'emplois 2025 sur 2025 | Plafond demandé pour 2025 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1500,10 +1466,9 @@ Le plafond d’emplois pour 2025 de la direction de l’information légale et a
 <!-- p. 56 -->
 <!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p056-t166 pages=56 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p056-t166 pages=56 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1517,10 +1482,9 @@ Le plafond d’emplois pour 2025 de la direction de l’information légale et a
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p056-t404 pages=56 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p056-t404 pages=56 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2024 | PLF 2025 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1528,17 +1492,17 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 484,42 | 485,91 | 0,00 | 0,00 | 0,00 | \+1,49 | -0,42 | \+1,91 |
 <!-- /tableau -->
 
-<!-- tableau id=p056-t509 pages=56 unite="(en ETP)" -->
+<!-- tableau id=p056-t509 pages=56 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2025 |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 450,00 |
 | Total | 0,00 | 450,00 |
 <!-- /tableau -->
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p056-t649 pages=56 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -1547,9 +1511,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | 03 – Dépenses de personnel | 485,91 |
 | 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | 0,00 |
 | Total | 485,91 |
-<!-- /tableau -->
 
-NB : La colonne « départs en retraite » inclut les cessations volontaires anticipées des agents de droit privé.
+- **Note** : La colonne « départs en retraite » inclut les cessations volontaires anticipées des agents de droit privé.
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
@@ -1562,10 +1526,8 @@ NB : La colonne « départs en retraite » inclut les cessations volontaires ant
 
 - 23 primo-recrutements sont programmés sur des emplois de droit public dans les secteurs identifiés comme étant stratégiques pour la DILA au regard de ses missions.
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p057-t216 pages=57 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2024-2025 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -1574,10 +1536,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 34 contrats d’apprentissage sont prévus pour la rentrée scolaire 2024-2025 dans les métiers du numérique, de la communication, de l’édition, de l’impression, de la gestion et des ressources humaines.
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p057-t393 pages=57 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2024 | PLF 2025 |
 | --- | --- | --- |
@@ -1604,7 +1564,9 @@ Le passage des agents de droit privé à un statut public a pour conséquence un
 
 (en millions d'euros)
 
-<!-- tableau id=p058-t119 pages=57-58 unite="(en millions d'euros)" -->
+<!-- tableau id=p058-t119 pages=57-58 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
 | Socle Exécution 2024 retraitée | 55,60 |
@@ -1656,10 +1618,8 @@ Les économies dégagées par le schéma d’emplois seront de 1,76 M€ en 2025
 <!-- p. 59 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p059-t136 pages=59 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1678,10 +1638,8 @@ La mise en œuvre des mesures interministérielles et le calendrier afférent se
 
 - 1er janvier 2024 : injection de 5 points pour tous les agents de droit public (coût de 150 608,39 € intégré au socle).
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p059-t458 pages=59 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1730,20 +1688,16 @@ Certaines dépenses de santé (visites médicales, soins…) sont prises en char
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2024
-
 <!-- tableau id=p061-t296 pages=61 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2024
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 (RAP 2023) | 5 394 617 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 y.c. travaux de fin de gestion postérieurs au RAP 2023 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | 41 773 347 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | 38 829 134 | Évaluation des engagements non couverts par des paiements au 31/12/2024 | 8 361 017 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p061-t411 pages=61 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2025 |  | CP 2026 |  | CP 2027 |  | CP au-delà de 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1755,10 +1709,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 Totaux 41 050 157 5 278 381 1 188 770 101 316
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
-
 <!-- tableau id=p061-t640 pages=61 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1776,10 +1728,8 @@ Les engagements pluriannuels de ce programme concernent essentiellement la mise 
 
 #### ACTION (9,7 %)
 
-#### 01 – Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p063-t213 pages=63 -->
-01 – Pilotage, modernisation et activités numériques
+- **Titre** : 01 – Pilotage, modernisation et activités numériques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1876,10 +1826,8 @@ Les crédits programmés au titre des autres activités s’élèvent à 86 500 
 
 Justification des crédits d’investissement (titre 5) Les crédits d’investissement inscrits sur le programme 624 correspondent aux travaux effectués sur les bâtiments de la rue Desaix. Ces travaux permettront à la fois d’assurer la mise aux normes bâtimentaires, d’améliorer les conditions de travail et d’augmenter les surfaces de bureaux afin d’accueillir les agents en fonction sur le site de Ségur, ce qui devrait générer à terme une baisse du loyer. Ils contribuent également à améliorer les performances énergétiques du site grâce aux travaux d’isolation qui seront réalisés dans le cadre de la rénovation des 5e et 6e étages du bâtiment des ateliers et au plan de comptage des consommations électriques, de chauffage et de climatisation. Ce plan de comptage permettra de distinguer les consommations en fonction des activités, d’installer des points de mesure de températures par aile et par niveau de bâtiment, de réguler le chauffage par aile et par niveau de bâtiment et de transmettre l’ensemble des données au système de gestion technique des bâtiments (GTB) qui sera modernisé, synthétisera les informations et permettra de disposer d’une gestion centralisée des installations. La réalisation de ces travaux structurants est prévue au PAP 2025 pour un montant global de 2 122 370 € en AE et 4 625 620 € en CP.
 
-#### ACTION 02 – Promotion et distribution des publications
-
 <!-- tableau id=p066-t452 pages=66 -->
-ACTION 02 – Promotion et distribution des publications
+- **Titre** : ACTION 02 – Promotion et distribution des publications
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1890,10 +1838,8 @@ Cette action n’a plus vocation à être utilisée en 2025.
 
 #### ACTION (63,0 %)
 
-#### 03 – Dépenses de personnel
-
 <!-- tableau id=p066-t631 pages=66 -->
-03 – Dépenses de personnel
+- **Titre** : 03 – Dépenses de personnel
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1912,10 +1858,8 @@ Les dépenses de personnel sont détaillées dans la rubrique relative aux élé
 
 #### ACTION (27,3 %)
 
-#### 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
-
 <!-- tableau id=p067-t197 pages=67 -->
-04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
+- **Titre** : 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

@@ -212,10 +212,8 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -224,10 +222,8 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 | Totaux |  | 109 412 916 | 164 587 084 | 274 000 000 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t390 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -241,10 +237,8 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -253,10 +247,8 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 | Totaux |  | 107 795 977 | 170 850 145 | 278 646 122 |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t390 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -268,10 +260,8 @@ La presse écrite contribue de manière essentielle à l’information des citoy
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -288,10 +278,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
-## DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p019-t254 pages=19 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p019-t254 pages=19 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -299,10 +288,9 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 | 730305 | Taux de 2,10 % applicable aux publications de presse | 200 | 205 | 210 |
 <!-- /tableau -->
 
-## DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p019-t371 pages=19 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p019-t371 pages=19 -->
+- **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -316,10 +304,8 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -341,7 +327,9 @@ Action n°02 (60,07%)
 
 Les aides accordées par l’État au secteur de la presse écrite constituent l'un des volets de la politique de la communication, qui vise à faciliter l’exercice de la liberté d’expression et de la liberté d’information indispensables à la vie démocratique. Ces aides prennent la forme d’aides directes et d’aides indirectes. Les aides directes dont les crédits sont inscrits au sein de la mission « Médias » sont destinées à soutenir la diffusion des publications de presse, à permettre le maintien de celles qui bénéficient de faibles ressources publicitaires et à soutenir la modernisation de la presse écrite. Elles sont détaillées dans le cadre de la présentation de l’action correspondante. Figurent également au sein de ce programme les crédits consacrés par l’État au financement des abonnements qu’il souscrit auprès de l’Agence France-Presse (AFP). La mise en œuvre de la politique publique présentée dans ce programme s'appuie également sur des dépenses fiscales en faveur de la presse. Le taux « super réduit » de la TVA réservé depuis 1977 aux quotidiens et assimilés a été étendu à tous les périodiques à partir du 1er janvier 1989, par l'article 88 de la loi n° 87-1060 du 30 décembre 1987. L'imposition des publications de presse au taux de TVA de 2,10 % a représenté, par rapport à l'assujettissement au taux réduit de 5,5 %, une dépense fiscale de 200 millions d'euros en 2005, 205 millions d’euros en 2006, et devraient représenter 210 millions d’euros en 2007.
 
-<!-- tableau id=p021-t377 pages=21 unite="(en millions d’euros)" -->
+<!-- tableau id=p021-t377 pages=21 -->
+- **Unité** : (en millions d’euros)
+
 | Moins-values de recettes du Trésor public en raison d'allégements et de régimes fiscaux particuliers aux entreprises de presse | 2005 | 2006 (prévision) | 2007 (prévision) |
 | --- | --- | --- | --- |
 | Allégement des taux de TVA (1) | 200 | 205 | 210 |
@@ -396,10 +384,8 @@ Cette action regroupe les crédits du programme consacrés aux aides directes à
 
 Deux indicateurs ont été retenus pour cet objectif : la pénétration commerciale par zone géographique et le chiffre d’affaires de l’agence hors abonnement de l’Etat. Ils permettent de mesurer le degré de réalisation du contrat d’objectifs et de moyens (COM) qui lie l’État et l’Agence, s’agissant des performances commerciales de celle-ci. S’agissant du premier indicateur, la cible fixée est déduite de l’objectif, figurant dans le COM, d’un accroissement du rayonnement international de l’Agence, à travers une augmentation significative de ses clients directs dans toutes les aires géographiques. L’observation de l’indicateur fait apparaître une progression du nombre de clients toutes zones confondues de 4,5 % en 2005, contre 3,46 % initialement prévu. Cette tendance devrait se confirmer en 2006 avec une hausse de 2,4 %. Une hausse globale de 4,36 % est attendue entre 2005 et 2007, année cible du COM. Le second indicateur prolonge le premier en mesurant l’impact financier de la dynamique commerciale engagée par l’Agence. Ainsi, alors que l’Etat a accepté de revaloriser de 2 % en 2006 et 1,5 % en 2007 le montant des abonnements qu’il verse à l’Agence, celle-ci doit augmenter ses autres recettes commerciales respectivement de 7,2 % et 4,4 %. Dans ces conditions, le chiffre d’affaires hors abonnement de l’Etat devrait dépasser, dès 2006, 60 % du chiffre d’affaires total de l’Agence.
 
-## INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients).
-
 <!-- tableau id=p024-t434 pages=24 -->
-INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients).
+- **Titre** : INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de clients).
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -415,10 +401,8 @@ INDICATEUR 1.1 : Pénétration commerciale par zone géographique (nombre de cli
 
 Précisions méthodologiques : Ces données représentent le nombre de clients utilisateurs actifs à la fin de chaque période. Sont exclus les clients « photo à la pièce », les clients indirects et les clients des filiales. Pour une plus grande cohérence, les données 2004 ont été reconstituées sur une base homogène, d’où l’écart avec les chiffres présentés l’an passé. Les prévisions pour 2005, 2006 et 2007 ont été ajustées en conséquence. Sources des données : AFP.
 
-## INDICATEUR 1.2 : Chiffre d’affaires de l’AFP hors abonnements de l’Etat (en millions d’euros)
-
 <!-- tableau id=p024-t675 pages=24 -->
-INDICATEUR 1.2 : Chiffre d’affaires de l’AFP hors abonnements de l’Etat (en millions d’euros)
+- **Titre** : INDICATEUR 1.2 : Chiffre d’affaires de l’AFP hors abonnements de l’Etat (en millions d’euros)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -436,10 +420,8 @@ Précisions méthodologiques : Les chiffres sur le réalisé sont donnés au tau
 
 Les indicateurs présentés pour cet objectif permettent de mesurer le degré de réalisation du contrat d’objectifs et de moyens (COM) qui lie l’État et l’Agence, s’agissant de la gestion financière de celle-ci. La cible retenue pour chaque indicateur correspond à l’objectif fixé par le COM pour l’année 2007, dernière année couverte par le contrat : cette cible pourra donc être réactualisée en fonction des objectifs fixés en la matière pour les années suivantes lors de la renégociation du COM. Un avenant au contrat initial ayant été conclu, les chiffres de prévision pour 2006 et 2007 tiennent compte des amodiations introduites. Ont été isolées les données les plus significatives : le résultat net de l’Agence et son excédent brut d’exploitation (EBE). L’observation de ces deux indicateurs montre que l’AFP a atteint en 2004 et 2005 les objectifs fixés par le COM en matière de résultat net et d’EBE, aidée en cela par un effet de change favorable sur la période.
 
-## INDICATEUR 2.1 : Résultat net de l’AFP.
-
 <!-- tableau id=p025-t354 pages=25 -->
-INDICATEUR 2.1 : Résultat net de l’AFP.
+- **Titre** : INDICATEUR 2.1 : Résultat net de l’AFP.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -448,10 +430,8 @@ INDICATEUR 2.1 : Résultat net de l’AFP.
 
 Précisions méthodologiques : Les chiffres sur le réalisé sont donnés au taux de change réel. Les prévisions sont données au taux de change du COM et tiennent compte, pour 2006 et 2007, des aménagements introduits par l’avenant au contrat initial. Cela explique les écarts par rapport aux chiffres présentés dans le PAP 2006. Le résultat net de 2006 s’explique par la cession de la filiale AFX News. Sources des données : AFP, données certifiées par le commissaire aux comptes s’agissant du réalisé.
 
-## INDICATEUR 2.2 : Excédent brut d’exploitation (EBE) de l’AFP.
-
 <!-- tableau id=p025-t511 pages=25 -->
-INDICATEUR 2.2 : Excédent brut d’exploitation (EBE) de l’AFP.
+- **Titre** : INDICATEUR 2.2 : Excédent brut d’exploitation (EBE) de l’AFP.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -465,10 +445,8 @@ Cet objectif est décliné à travers deux indicateurs qui visent à mesurer con
 <!-- p. 26 -->
 <!-- entete-page: 26 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 3.1 : Diffusion des titres les plus aidés.
-
 <!-- tableau id=p026-t254 pages=26 -->
-INDICATEUR 3.1 : Diffusion des titres les plus aidés.
+- **Titre** : INDICATEUR 3.1 : Diffusion des titres les plus aidés.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -477,10 +455,8 @@ INDICATEUR 3.1 : Diffusion des titres les plus aidés.
 
 Précisions méthodologiques : L’indicateur présente l’évolution de la diffusion payée annuelle (France + étranger) entre 2004 et 2005 des titres qui ont bénéficié en 2005 de 75 % des aides directes allouées au secteur de la presse. 2005 étant la première année de mise en œuvre de l’aide au transport postal de la presse d’information politique et générale, le périmètre des titres concernés a évolué par rapport à l’an passé, ce qui explique les écarts sur le réalisé 2004. Sources des données : Tableaux de suivi des éditeurs - validation par l’OJD (organisme diffusion contrôle).
 
-## INDICATEUR 3.2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
-
 <!-- tableau id=p026-t420 pages=26 -->
-INDICATEUR 3.2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
+- **Titre** : INDICATEUR 3.2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -491,10 +467,8 @@ Précisions méthodologiques : L’indicateur présente l’évolution de la dif
 
 Ce deuxième objectif assigné à la politique publique des aides directes à la presse est décliné à travers deux indicateurs qui visent à faire apparaître la diversité des titres de presse contribuant le plus significativement à l’information du citoyen et au débat démocratique. Sont ainsi observées : d’une part, l’évolution du nombre total de titres nationaux et locaux d’information politique et générale, toutes périodicités confondues ; d’autre part, l’évolution du nombre de quotidiens nationaux et locaux d’information politique et générale. Le rôle de l’État en la matière ne saurait être d’agir sur la création de titres nouveaux, et se limite par conséquent à préserver les conditions actuelles d’expression du pluralisme en luttant contre les disparitions de titres. C’est pourquoi la cible assignée aux deux indicateurs retenus est la stabilité. On peut observer en 2005 une progression favorable des deux indicateurs, au-delà des prévisions initiales.
 
-## INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
-
 <!-- tableau id=p026-t753 pages=26 -->
-INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
+- **Titre** : INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -506,10 +480,8 @@ INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
 
 Précisions méthodologiques : Le nombre retenu est celui des publications d’information politique et générale au sens de l’article D.19-2 du code des postes et des communications électroniques qui bénéficient à ce titre d’un agrément spécifique délivré par la commission paritaire des publications et agences de presse (CPPAP). Aux termes de cet article, présentent un caractère d’information politique et générale les publications qui « apport(ent) de façon permanente sur l’actualité politique et générale, locale, nationale ou internationale, des informations et des commentaires tendant à éclairer le jugement des citoyens ». Sources des données : Commission paritaire des publications et agences de presse (CPPAP).
 
-## INDICATEUR 4.2 : Nombre de quotidiens d’information politique et générale.
-
 <!-- tableau id=p027-t243 pages=27 -->
-INDICATEUR 4.2 : Nombre de quotidiens d’information politique et générale.
+- **Titre** : INDICATEUR 4.2 : Nombre de quotidiens d’information politique et générale.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -520,10 +492,8 @@ Sources des données : Enquête réalisée par le département des statistiques,
 
 Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides publiques à la presse est au cœur de la démarche du programme 180. Deux indicateurs s’efforcent de mesurer le degré d’atteinte de cet objectif. Le premier mesure l’effet de levier de la principale aide au projet présente dans le programme presse : l’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale. On constate ainsi qu’avec un euro d’argent public, on finance des projets d’un montant plus de trois fois supérieur avec un impact déterminant sur la capacité du secteur à mettre en œuvre les réformes nécessaires de ses processus de production. Le second mesure la part des aides attribuées chaque année aux quotidiens d’information politique et générale sur l’ensemble des aides directes. Du fait du resserrement progressif des dispositifs d’aide sur cette catégorie de titres mené depuis deux ans (réforme en ce sens de l’aide à la SNCF et de l’aide à l’impression décentralisée des quotidiens), ce taux a sensiblement augmenté par rapport aux années précédentes, s’établissant désormais à un niveau de 89 %. Ce chiffre atteint même plus de 98 % si l’on exclut l’aide postale, destinée au financement de l’ensemble de la presse d’information politique et générale, qui comprend donc les hebdomadaires nationaux.
 
-## INDICATEUR 5.1 : Effet de levier des aides directes à la presse
-
 <!-- tableau id=p027-t585 pages=27 -->
-INDICATEUR 5.1 : Effet de levier des aides directes à la presse
+- **Titre** : INDICATEUR 5.1 : Effet de levier des aides directes à la presse
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -532,10 +502,8 @@ INDICATEUR 5.1 : Effet de levier des aides directes à la presse
 
 Précisions méthodologiques : L’effet de levier des subventions attribuées dans le cadre du fonds d’aide à la modernisation de la presse est mesuré par le rapport entre le montant total des projets soutenus et le montant des subventions attribuées pour soutenir ces projets. Sources des données : DDM
 
-## INDICATEUR 5.2 : Part de l’aide publique directe globale accordée à la presse quotidienne IPG
-
 <!-- tableau id=p027-t733 pages=27 -->
-INDICATEUR 5.2 : Part de l’aide publique directe globale accordée à la presse quotidienne IPG
+- **Titre** : INDICATEUR 5.2 : Part de l’aide publique directe globale accordée à la presse quotidienne IPG
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -552,10 +520,8 @@ Précisions méthodologiques : En application de l’article 39 bis du code gén
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t221 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -569,10 +535,8 @@ Précisions méthodologiques : En application de l’article 39 bis du code gén
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Abonnement de l’État à l’AFP
-
 <!-- tableau id=p030-t231 pages=30 -->
-ACTION n° 01 : Abonnement de l’État à l’AFP
+- **Titre** : ACTION n° 01 : Abonnement de l’État à l’AFP
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -582,10 +546,8 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p030-t369 pages=30 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -603,10 +565,8 @@ Conformément au contrat d’objectifs et de moyens que l’État a signé avec 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t674 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -666,10 +626,8 @@ Après une année 2005 marquée par un nouveau retournement de conjoncture pour 
 <!-- p. 36 -->
 <!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t147 pages=36 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,10 +637,8 @@ Après une année 2005 marquée par un nouveau retournement de conjoncture pour 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2007 Chaîne française d’information internationale Programme n° 116 39 -->
 
-## PROGRAMME 116
-
 <!-- tableau id=p039-t132 pages=39 -->
-PROGRAMME 116
+- **Titre** : PROGRAMME 116
 
 | CHAÎNE FRANÇAISE D’INFORMATION INTERNATIONALE |  |
 | --- | --- |
@@ -732,10 +688,8 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t255 pages=41 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -743,10 +697,8 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 | Totaux 70 000 000 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p041-t378 pages=41 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -759,10 +711,8 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t255 pages=42 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -770,10 +720,8 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 | Totaux 65 000 000 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p042-t377 pages=42 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -784,10 +732,8 @@ Le choix des objectifs de performance du programme « Chaîne française d’inf
 <!-- p. 43 -->
 <!-- entete-page: PLF 2007 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 43 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p043-t237 pages=43 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -801,10 +747,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p044-t236 pages=44 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -855,10 +799,8 @@ Précisions méthodologiques : L’audience de la CFII est évaluée en fonction
 
 La chaîne accorde une large part aux sujets concernant le reste du monde, notamment l’actualité des pays de l'Union européenne, et met l'accent sur ceux dont les autres chaînes d’information internationales ne rendent pas souvent compte, par exemple l’actualité dans les pays du Proche et Moyen Orient et en Afrique, ainsi que l'actualité des institutions multilatérales. Elle doit ainsi contribuer au rayonnement international de la France. La reprise des programmes de la CFII par les chaînes étrangères est un élément permettant de mesurer la notoriété de la chaîne au sein du paysage audiovisuel international et d’en renforcer l’identité. Elle contribue au rayonnement de la chaîne, tout comme sa reprise dans la presse locale, et, plus généralement, favorise l’influence de la chaîne dans les débats d’opinion.
 
-## INDICATEUR 2.1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
-
 <!-- tableau id=p047-t615 pages=47 -->
-INDICATEUR 2.1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
+- **Titre** : INDICATEUR 2.1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -874,10 +816,8 @@ Précisions méthodologiques : Outre l’achat de programmes notamment à TF1, a
 
 La chaîne doit s’attacher à optimiser les fonds publics qui lui sont affectés. A cet égard, elle peut notamment conclure des partenariats avec les autres entreprises publiques œuvrant pour l’audiovisuel extérieur.
 
-## INDICATEUR 3.1 : Part de la masse salariale dans le budget total
-
 <!-- tableau id=p048-t212 pages=48 -->
-INDICATEUR 3.1 : Part de la masse salariale dans le budget total
+- **Titre** : INDICATEUR 3.1 : Part de la masse salariale dans le budget total
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -886,10 +826,8 @@ INDICATEUR 3.1 : Part de la masse salariale dans le budget total
 
 Sources de données : CFII et audit indépendant
 
-## INDICATEUR 3.2 : Coût de la grille de programme rapporté au budget total
-
 <!-- tableau id=p048-t321 pages=48 -->
-INDICATEUR 3.2 : Coût de la grille de programme rapporté au budget total
+- **Titre** : INDICATEUR 3.2 : Coût de la grille de programme rapporté au budget total
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -898,10 +836,8 @@ INDICATEUR 3.2 : Coût de la grille de programme rapporté au budget total
 
 Précisions méthodologiques : En 2006, les principales dépenses de la CFII concernent le lancement de la chaîne, qui ne devrait commencer à diffuser ses programmes qu’en fin d’année, ce qui explique que l’indicateur soit inférieur à la cible 2010. Sources de données : CFII et audit indépendant
 
-## INDICATEUR 3.3 : Frais généraux rapportés au budget
-
 <!-- tableau id=p048-t449 pages=48 -->
-INDICATEUR 3.3 : Frais généraux rapportés au budget
+- **Titre** : INDICATEUR 3.3 : Frais généraux rapportés au budget
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -915,10 +851,8 @@ Précisions méthodologiques : Les frais généraux regroupent les coûts liés 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p049-t221 pages=49 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,10 +865,8 @@ Précisions méthodologiques : Les frais généraux regroupent les coûts liés 
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Chaîne d’information internationale
-
 <!-- tableau id=p050-t231 pages=50 -->
-ACTION n° 01 : Chaîne d’information internationale
+- **Titre** : ACTION n° 01 : Chaîne d’information internationale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -944,10 +876,8 @@ ACTION n° 01 : Chaîne d’information internationale
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t369 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1031,10 +961,8 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t255 pages=56 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -1042,10 +970,8 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 | Totaux 160 240 000 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t378 pages=56 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -1058,10 +984,8 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t255 pages=57 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -1069,10 +993,8 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 | Totaux 160 177 232 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t377 pages=57 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -1083,10 +1005,8 @@ Avec le double objectif de contribuer à la diversité culturelle du monde en ai
 <!-- p. 58 -->
 <!-- entete-page: 58 Audiovisuel extérieur Programme n° 115 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p058-t237 pages=58 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1020,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p059-t236 pages=59 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1177,10 +1095,8 @@ Le programme 115 se compose d’une seule action qui intègre les activités de 
 
 Cet objectif vise à afficher les attentes et à mesurer les retombées des moyens alloués par le MAE aux opérateurs audiovisuels extérieurs, vecteurs chargés de diffuser notre culture et notre langue, de développer un certain nombre de coopérations, de contribuer à la diversité culturelle et de promouvoir l’offre française. La France dispose avec TV5 Monde, opérateur francophone, de la première chaîne de télévision généraliste mondiale, et avec RFI, d’une grande radio internationale. Ces deux opérateurs proposent, sur les cinq continents, un regard français sur l’actualité et une ouverture sur notre société. Il est repris l’indicateur n°3 de l’objectif n°2 du PAP2006 du programme 185 qui porte sur l’audience de TV5 Monde et RFI, principaux canaux de diffusion, l’un pour la télévision, l’autre pour la radio, d’une vision française et/ou francophone de l’actualité et de productions audiovisuelles françaises et francophones. Il est ajouté un second indicateur qui porte sur la mission de fourniture par CFI de programmes français à ses télévisions partenaires. En effet, les crédits de CFI, initialement portés par le programme « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement » sont désormais regroupés sur le nouveau programme « Audiovisuel extérieur ».
 
-## INDICATEUR 1.1 : Audience de TV5 Monde et de RFI
-
 <!-- tableau id=p063-t473 pages=63 -->
-INDICATEUR 1.1 : Audience de TV5 Monde et de RFI
+- **Titre** : INDICATEUR 1.1 : Audience de TV5 Monde et de RFI
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1191,10 +1107,8 @@ INDICATEUR 1.1 : Audience de TV5 Monde et de RFI
 
 Source des données : TV5 Monde et RFI. Mode de calcul : L'audience de TV5 Monde est réellement mesurée dans une soixantaine de pays qui totalisent 80 % environ du potentiel de réception de cette chaîne dans le monde. Pour obtenir un tableau chiffré complet de l'audience à travers le monde, la chaîne a développé un modèle d'extrapolation qui tient compte des spécificités de chaque zone. TV5 Monde est présent dans 163 millions de foyers soit une population totale de 603 millions de téléspectateurs potentiels (163x3,7) hors critère linguistique. Le chiffre de 40 millions d'auditeurs fourni pendant plusieurs années ayant été sujet à caution, le calcul de l'audience mondiale de RFI a fait l'objet d'une refonte méthodologique courant 2005. Elle a été estimée par le GEDA (Groupe d'études démographiques appliquées) à partir d'une centaine de sondages multi-continents lancés ou souscrits par RFI. Pour les pays non sondés, GEDA a procédé par extrapolation à partir d'une collecte de données démographiques et la réalisation d'analyses de données statistiques et élaboration d'indicateurs d'écoute attribuables aux différents pays.
 
-## INDICATEUR 1.2 : Taux de reprises par les télévisions partenaires des programmes fournis par CFI
-
 <!-- tableau id=p063-t715 pages=63-64 -->
-INDICATEUR 1.2 : Taux de reprises par les télévisions partenaires des programmes fournis par CFI
+- **Titre** : INDICATEUR 1.2 : Taux de reprises par les télévisions partenaires des programmes fournis par CFI
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1213,10 +1127,8 @@ Précisions méthodologiques Source de données et mode de calcul : Le taux de r
 
 Cet objectif vise à s’assurer de la bonne utilisation par les opérateurs audiovisuels des dotations reçues du budget de l’État. Il est repris l’indicateur n°4 de l’objectif n°2 du PAP2006 du programme 185. Le nouvel indicateur « Coût journalier des actions de coopération menées par CFI » fait le rapport entre les dépenses directes affectées aux actions de coopération menées par CFI et le nombre de jours consacrés à ces actions.
 
-## INDICATEUR 2.1 : Coût annuel par téléspectateur (TV5 Monde) et coût de l’heure de première diffusion (RFI)
-
 <!-- tableau id=p064-t460 pages=64 -->
-INDICATEUR 2.1 : Coût annuel par téléspectateur (TV5 Monde) et coût de l’heure de première diffusion (RFI)
+- **Titre** : INDICATEUR 2.1 : Coût annuel par téléspectateur (TV5 Monde) et coût de l’heure de première diffusion (RFI)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,10 +1138,8 @@ INDICATEUR 2.1 : Coût annuel par téléspectateur (TV5 Monde) et coût de l’h
 
 Précisions méthodologiques : Source des données : TV5 Monde et RFI TV5 Monde Numérateur : Subvention annuelle versée par le MAE à TV5 Monde / Dénominateur : Audience cumulée hebdomadaire de TV5 Monde La subvention du MAE versée en année N comprend les éventuels reports de l'année N-1. RFI Numérateur : Total des dépenses liées à la production / Dénominateur : Nombre d'heures de première diffusion Total des dépenses liées à la production = Dépenses liées à la production des émissions diffusées sur l'antenne de RFI (antenne, diffusion, technique, communication), à l’exclusion des dépenses liées à Internet (production écrite à part), à la formation internationale, aux magazines enregistrés, aux filiales, à MFI et Mediascom, à la production musicale et aux programmes musicaux également appelés "fils musicaux". Heures de première diffusion = Heures de production originale du programme Monde, du programme Afrique et des programmes en langue étrangère. Les heures de rediffusion des magazines, en français et en langues étrangères sont exclues.
 
-## INDICATEUR 2.2 : Coût journalier des actions de coopération menées par CFI
-
 <!-- tableau id=p064-t720 pages=64 -->
-INDICATEUR 2.2 : Coût journalier des actions de coopération menées par CFI
+- **Titre** : INDICATEUR 2.2 : Coût journalier des actions de coopération menées par CFI
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1249,10 +1159,8 @@ Précisions méthodologiques Source de données : CFI Mode de calcul :  Dépense
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p066-t221 pages=66 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,10 +1173,8 @@ Précisions méthodologiques Source de données : CFI Mode de calcul :  Dépense
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Audiovisuel extérieur
-
 <!-- tableau id=p067-t231 pages=67 -->
-ACTION n° 01 : Audiovisuel extérieur
+- **Titre** : ACTION n° 01 : Audiovisuel extérieur
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1280,10 +1186,8 @@ ACTION n° 01 : Audiovisuel extérieur
 
 Aucun ETP n’est affecté au programme 115. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p067-t438 pages=67 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1330,7 +1234,7 @@ Dans un contexte d’effort important d’économies réalisées par CFI depuis 
 ## Médi 1 (radio) : 1,07 M€
 
 <!-- tableau id=p068-t450 pages=68 -->
-Le montant alloué à la radio maroco-française Médi 1 résulte d’un partenariat à long terme avec le Maroc. ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : Le montant alloué à la radio maroco-française Médi 1 résulte d’un partenariat à long terme avec le Maroc. ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1374,10 +1278,8 @@ Présentation des liens établis entre les actions du programme et d’autres pr
 
 ## Audiovisuel extérieur
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p069-t598 pages=69 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- |

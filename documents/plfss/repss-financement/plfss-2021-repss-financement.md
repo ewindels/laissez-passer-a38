@@ -40,7 +40,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 - des indicateurs objectifs/résultats qui détaillent les évolutions observées au regard de chacun des objectifs. Le présent rapport d’évaluation des politiques de sécurité sociale, consacré au « financement » est élaboré par la Direction de la sécurité sociale, en collaboration avec l’ensemble des institutions et régimes partenaires produisant les données statistiques et financières (ACOSS, CADES, DG Tresor, DREES, FRR, MSA, CNAF).
 
 <!-- p. 3 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 3 -->
 
 ## SOMMAIRE
 
@@ -98,7 +97,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 
 <!-- p. 4 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: 4 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 <!-- sommaire -->
     - 2.5.5. Couverture du passif et performance du Fonds de réserve pour les retraites — p. 85
@@ -120,7 +118,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 5 -->
 
 Obj ectif n°1 : SYNTH ESE
 
@@ -132,7 +129,6 @@ ensuite effectuée mi-2021, sur la base du revenu 2020 réellement perçu. Par a
 
 <!-- p. 6 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 6 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Parvenir à cet objectif nécessite dans un premier temps de soutenir massivement l’économie pour surmonter la crise et préserver le potentiel de croissance français. Les mesures d’urgence mises en œuvre dès le mois de mars ont ainsi permis de préserver les revenus des ménages afin d’éviter des effets économiques durables sur le capital productif et la détérioration des compétences de salariés éloignés de l’emploi. Le plan de relance présenté par le Gouvernement début septembre vise à permettre à la France de retrouver dès 2022 le niveau d’activité de 2019. Sans nouvelles mesures, la France sortirait en effet de la crise fin 2021 avec un écart de richesse par rapport à 2019 de 4 points de pourcentage de PIB, soit 100 Md€ de richesse manquante, qui détériorerait très significativement les perspectives de retour à l’équilibre de la Sécurité sociale. A l’issue de cette phase de relance, il conviendra de rechercher des solutions permettant de renforcer la maîtrise de l’évolution des dépenses sociales, notamment en renforçant leur efficience et en améliorant leur utilisation au profit en particulier des différentes catégories de personnes vulnérables. La crise engendrée par l’épidémie depuis le début de l’année 2020 renforce l’intérêt de veiller à l’atteinte des grands objectifs assignés au financement de la Sécurité sociale : l’équité du prélèvement social ; sa conciliation avec la politique de l’emploi ; la simplification des procédures de financement ; l’efficience de la gestion financière et du recouvrement. Tout d’abord, la structure du prélèvement social doit concilier une exigence de rendement avec un principe d’équité entre les différents groupes de cotisants, afin de préserver l’acceptabilité et l’efficacité du prélèvement. Dans cette perspective, plusieurs mesures entrées en vigueur en 2018 ont permis de soutenir le pouvoir d’achat des actifs. Les salariés ont bénéficié de la suppression des cotisations salariales maladie (-0,75 point de cotisations au 1er janvier 2018) et chômage (via une baisse de 1,45 point de cotisations au 1er janvier et de 0,95 point au 1er octobre 2018) en contrepartie d’un relèvement de la CSG de 1,7 point. Les travailleurs indépendants ont bénéficié quant à eux d’une baisse de leurs cotisations d’allocations familiales et du renforcement de leurs exonérations de cotisations d’assurance maladie. Pour préserver le pouvoir d’achat des retraités modestes, la hausse de CSG n’a concerné que les retraités aux revenus les plus élevés (taux plein fixé désormais à 8,3 % contre 9,2 % pour les actifs). Les retraités modestes ont conservé le bénéfice du taux réduit de 3,8 % ou de l’exonération totale de CSG, tandis que 5 millions de retraités au revenu fiscal de référence inférieur à 22 580 € pour une personne seule (34 636 € pour un couple) bénéficient depuis janvier 2019 du rétablissement du taux à 6,6 %, en application de la loi portant mesures d’urgence économiques et sociales (MUES). En outre, afin de neutraliser les conséquences d’une hausse ponctuelle de revenus sur le taux de CSG applicable, l’assujettissement aux taux supérieurs au taux réduit nécessite désormais de dépasser le seuil de revenus correspondant pendant deux années successives.
 
@@ -140,7 +136,6 @@ Enfin, toujours dans la perspective de soutenir le pouvoir d’achat des actifs,
 
 <!-- p. 7 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 7 -->
 
 1/ revenir progressivement à l’équilibre financier des régimes de base ; 2/ veiller à l’équité du prélèvement social ; 3/ concilier le financement de la Sécurité sociale et la politique de l’emploi ; 4/ simplifier les procédures de financement ; 5/ améliorer l’efficience de la gestion financière et du recouvrement. Les résultats obtenus par les politiques de financement de la Sécurité sociale seront successivement examinés au regard de ces cinq objectifs. Ils reposeront sur l’analyse de l’évolution des indicateurs présentés dans la suite du rapport. Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base
 
@@ -158,7 +153,6 @@ La Caisse d’amortissement de la dette sociale (CADES) a été créée en 1996 
 
 <!-- p. 8 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 8 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Graphique 2 ● Dette restant à rembourser par la CADES au 31 décembre
 
@@ -178,7 +172,6 @@ La structure du financement de la Sécurité sociale a été adaptée de manièr
 
 <!-- p. 9 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 9 -->
 
 culture) et conduit à réduire à terme les droits sociaux des salariés (droits à la retraite). Objectif n°4 : Simplifier les procédures de financement
 
@@ -192,7 +185,6 @@ qui doit conserver son caractère incitatif à la réduction de la sinistralité
 
 <!-- p. 10 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 10 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 niveau enregistré en 2009 (de 4 points), elle concerne toutefois plus d’une entreprise sur quatre et progresse légèrement par rapport à 2018 (indicateur n°2-11). Les actions préventives à destination des entreprises, notamment lors des contrôles, telles que l’expérimentation dans deux régions (Hauts-de-France  et Auvergne-Rhône-Alpes) d’une limitation des temps de contrôle, le déploiement des contrôles à la demande et la suppression des sanctions et pénalités applicables dans le cadre du « droit à l’erreur » contribuent par ailleurs à assurer une meilleure prise en compte des difficultés que peuvent rencontrer les entreprises dans la mise en œuvre de la règle de droit, de même que la mise à disposition récente d’outils de simulation des cotisations dues et d’une information personnalisée en ligne pour les travailleurs indépendants. Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement
 
@@ -203,7 +195,6 @@ Les délais dans lesquels ces cotisations sont recouvrées dépendent non seulem
 Les indicateurs présentés dans ce rapport d’évaluation, pour la plupart rétrospectifs, donc décrivant la situation antérieure à la crise sanitaire, soulignent le rôle déterminant des actions visant à sécuriser le financement de la Sécurité sociale, en l’articulant avec les enjeux de soutien au pouvoir d’achat des actifs et de relance de la compétitivité et de l’emploi en France. Les dernières LFSS ont ainsi introduit des mesures concrètes destinées à soutenir les entrepreneurs (exonérations de cotisations élargies pour soutenir la création d’activité, conversion du CICE en allègements généraux, poursuite de l’alignement de la protection sociale des travailleurs indépendants sur celle des salariés), tout en améliorant le pouvoir d’achat des actifs (baisse des cotisations salariales maladie et chômage, exonération de cotisations salariales sur les heures supplémentaires). L’épidémie de Covid-19 a montré que la Sécurité sociale jouait un rôle majeur d’amortisseur économique et social, atténuant l’effet de la crise sanitaire, en préservant le niveau de vie des assurés et en s’adaptant rapidement pour aider les entreprises à faire face à la crise, notamment via des mesures d’exonération et de report de prélèvements. Toutefois, ces mesures, associées au ralentissement économique, vont peser durablement sur les comptes de la Sécurité sociale, soulignant tout à la fois la nécessité mais aussi la difficulté de reconstruire une trajectoire de retour durable des comptes sociaux vers l’équilibre. Enfin, les indicateurs présentés ici rendent compte du caractère équitable du prélèvement social, condition essentielle de l’acceptabilité du prélèvement, et reflètent l’amélioration constante de l’efficience du recouvrement ainsi que de la gestion financière des organismes de Sécurité sociale.
 
 <!-- p. 11 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 11 -->
 
 Obj ectif n°2 : Chiffr es cl és
 
@@ -213,7 +204,6 @@ Obj ectif n°2 : Chiffr es cl és
 
 <!-- p. 14 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 14 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 1.1. Situation financière de la Sécurité sociale
 
@@ -235,7 +225,6 @@ Le déficit (ou besoin de financement) des administrations publiques, autrement 
 
 <!-- p. 15 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 15 -->
 
 ##### Graphique 1 ● Dépenses des administrations publiques
 
@@ -251,7 +240,6 @@ Source : Insee – Comptes nationaux base 2014.
 
 <!-- p. 16 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 16 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### La dette publique atteint 98,4 % du PIB en 2019
 
@@ -269,7 +257,6 @@ La contribution des administrations publiques locales à la dette atteint 210,3 
 
 <!-- p. 17 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 17 -->
 
 #### 1.1.2. Solde structurel des administrations de Sécurité sociale
 
@@ -281,14 +268,11 @@ L’analyse des graphiques 1 et 2 permet de distinguer quatre grandes périodes 
 
 <!-- p. 18 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 18 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 même si l’ONDAM accélère un peu en 2019 (+ 2,6 %6 % après + 2,2 %2 %). Par ailleurs, l’embellie de la conjoncture en 2017 et 2018 et dans une moindre mesure en 2019 permet au solde de s’améliorer, via un dynamisme des recettes porté par les cotisations sociales et les prélèvements sociaux sur le revenu et le patrimoine.
 
-##### Tableau 1 ● Décomposition de la variation du solde des ASSO
-
 <!-- tableau id=p018-t149 pages=18 -->
-Tableau 1 ● Décomposition de la variation du solde des ASSO
+- **Titre** : Tableau 1 ● Décomposition de la variation du solde des ASSO
 
 | points de PIB | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -297,9 +281,9 @@ Tableau 1 ● Décomposition de la variation du solde des ASSO
 | › Variation du solde conjoncture | 0,2 | -0,2 | -0,7 | 0,4 | 0,2 | -0,3 | -0,2 | -0,1 | 0,0 | 0,0 | 0,3 | 0,1 | 0,0 |
 | › Variation de l'effet des one-off | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | › Variation du solde structurel | -0,1 | 0,6 | -0,7 | -0,8 | 0,3 | 0,3 | 0,4 | 0,2 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 |
-<!-- /tableau -->
 
-Source : Comptes nationaux, base 2014, Insee, calculs DG Trésor.
+- **Source** : Comptes nationaux, base 2014, Insee, calculs DG Trésor.
+<!-- /tableau -->
 
 ##### Graphique 1 ● Soldes effectif et structurel des ASSO
 
@@ -311,12 +295,9 @@ Source : Commission des comptes de la sécurité sociale, calculs DG Trésor.
 
 <!-- p. 19 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 19 -->
-
-##### Tableau 2 ● Les recettes, dépenses ou économies exceptionnelles ou non récurrentes ("one off")
 
 <!-- tableau id=p019-t075 pages=19 -->
-Tableau 2 ● Les recettes, dépenses ou économies exceptionnelles ou non récurrentes ("one off")
+- **Titre** : Tableau 2 ● Les recettes, dépenses ou économies exceptionnelles ou non récurrentes ("one off")
 
 | Année | Mesure | Montant | Année | Mesure | Montant |
 | --- | --- | --- | --- | --- | --- |
@@ -329,9 +310,9 @@ Tableau 2 ● Les recettes, dépenses ou économies exceptionnelles ou non récu
 |  | caisses congés payés |  |  | de la TVS |  |
 |  | Prélèvement à la source |  |  |  |  |
 | 2016 | des caisses congés payés | -673 | 2017 | Perte TVA | -1 200 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale.
+- **Source** : Direction de la Sécurité sociale.
+<!-- /tableau -->
 
 ##### Précisions méthodologiques
 
@@ -339,7 +320,6 @@ Construction de l’indicateur : Pour le calcul du solde structurel, la premièr
 
 <!-- p. 20 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 20 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 1.1.3. Dépenses des administrations publiques consacrées à la protection sociale et à la santé
 
@@ -359,7 +339,6 @@ Note : Les autres prestations recouvrent les prestations versées au titre des r
 
 <!-- p. 21 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 21 -->
 
 ##### Graphique 2 ● Dépenses de prestations de protection sociale par secteur institutionnel
 
@@ -373,7 +352,6 @@ En 2018, la France fait partie des pays de l’Union européenne pour lesquels l
 
 <!-- p. 22 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 22 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Graphique 4 ● Dépenses des administrations publiques dans le PIB dans l’Union européenne en 20181
 
@@ -387,7 +365,6 @@ Construction de l’indicateur : Sont utilisées dans les trois premiers graphiq
 
 <!-- p. 23 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 23 -->
 
 ### 1.2. Financement de la protection sociale
 
@@ -405,7 +382,6 @@ En 2018, 67 % des prélèvements obligatoires financent la protection sociale (c
 
 <!-- p. 24 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 24 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Graphique 1 ● Part des prélèvements obligatoires dans le PIB
 
@@ -415,7 +391,6 @@ En 2018, 67 % des prélèvements obligatoires financent la protection sociale (c
 
 <!-- p. 25 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 25 -->
 
 #### 1.2.2. Financement de la protection sociale en comparaison internationale
 
@@ -435,7 +410,6 @@ La part des cotisations patronales au sein des cotisations sociales est de 68 % 
 
 <!-- p. 26 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 26 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Graphique 1 ● Ressources des systèmes de protection sociale des pays de l’Union européenne en 2017
 
@@ -447,13 +421,11 @@ Source : Eurostat.
 
 <!-- p. 27 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 27 -->
 
 - Précisions méthodologiques Construction de l’indicateur : La nomenclature européenne classe les sources de financement des systèmes de protection sociale en quatre catégories : - les cotisations patronales sont l’ensemble des cotisations sociales des employeurs, ce qui regroupe les cotisations employeurs effectives et les cotisations employeurs imputées. Les cotisations effectives sont les cotisations versées aux organismes de protection sociale, tandis que les cotisations imputées correspondent au montant des prestations versées directement par les employeurs à leurs salariés ; - les cotisations sociales des personnes protégées regroupent les cotisations salariales, les cotisations des travailleurs indépendants, les cotisations des personnes pensionnées et autres personnes protégées ; - les contributions publiques regroupent la protection sociale assurée directement par les administrations publiques nationales, locales ou d’États fédérés ; les impôts et taxes affectés directement au financement de la protection sociale ; les transferts versés aux régimes de protection sociale par les administrations publiques nationales, locales ou d’États fédérés ; - les autres recettes regroupent notamment les ventes de biens et services, les loyers perçus sur les biens immobiliers appartenant aux régimes de protection sociale, les produits financiers, les indemnités d’assurance, la coopération internationale, les amendes et pénalités perçues, les dons reçus, etc. Ici, ces autres recettes ne sont pas distinguées des contributions publiques. Pour aller plus loin : « La protection sociale en France et en Europe en 2018 – édition 2020 », coll. Panoramas, Drees, juin 2020 – fiche 8. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 28 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 28 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 1.3. Structure des recettes de la Sécurité sociale
 
@@ -473,7 +445,6 @@ En 2019, la part des cotisations patronales dans l’ensemble des recettes affec
 
 <!-- p. 29 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 29 -->
 
 ##### Graphique 1 ● Structure des recettes des administrations de sécurité sociale (ASSO)
 
@@ -491,7 +462,6 @@ Construction de l’indicateur : Pour la décomposition des recettes des ASSO, o
 
 <!-- p. 30 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 30 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 1.3.2. Recettes des quatre branches par nature (cotisations, CSG, impôts, transferts, etc.)
 
@@ -511,7 +481,6 @@ Sources : Rapport de la Commission des comptes de la Sécurité sociale pour les
 
 <!-- p. 31 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 31 -->
 
 ##### Graphique 2 ● Structure par branche des recettes du régime général et des régimes de base en 2019
 
@@ -523,7 +492,6 @@ Construction de l’indicateur : - Les montants de cotisations portés sur le gr
 
 <!-- p. 32 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 32 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 1.3.3. Recettes par assiette économique (revenus d’activité, de remplacement, du capital, et consommation)
 
@@ -537,7 +505,6 @@ Source : Rapport de la Commission des comptes de la Sécurité sociale. * La mis
 
 <!-- p. 33 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 33 -->
 
 La part des revenus d’activité dans le financement du régime général a reculé en dépit de plusieurs hausses de taux des cotisations de sécurité sociale et du déplafonnement progressif de leur assiette opéré dans les années 1980 et au début des années 1990 en lien avec l’instauration de la CSG en 1991 et de ses relèvements de taux et de l’affectation progressive de recettes fiscales au financement du régime général (taxe sur les salaires, taxes médicaments, contribution sociale sur les bénéfices, taxe sur les contributions de prévoyance, prélèvement sur les stock-options et les attributions gratuites d’actions à partir de 2007, forfait social dès 2009 et taxe spéciale sur les contrats d’assurance maladie en 2011). Au final, bien que les évolutions juridiques se traduisent depuis les années 1990 par une modification sensible de la structure du financement de la protection sociale (poids grandissant des impôts et taxes affectées, des transferts et des prélèvements sociaux, cf. indicateur n°1-4-1), la structure des ressources classées par assiette économique ne s’en est trouvée que modestement déformée, le financement restant essentiellement assis sur les revenus du travail.
 
@@ -549,7 +516,6 @@ Construction de l’indicateur : Les conventions retenues pour répartir les rec
 
 <!-- p. 34 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 34 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 1.4. Principaux financeurs de la Sécurité sociale
 
@@ -569,13 +535,11 @@ Champ : Administrations de sécurité sociale (ASSO). Décomposition des ressour
 
 <!-- p. 35 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 35 -->
 
 - Précisions méthodologiques Sources des données : La répartition des recettes du régime général et des administrations de sécurité sociale (ASSO) est effectuée à partir, respectivement, des comptes des régimes de sécurité sociale présentés à la Commission des comptes de la Sécurité sociale et des Comptes de la protection sociale établis par la Drees. Construction de l’indicateur : Les principales hypothèses retenues sont les suivantes : - les cotisations sociales patronales sont principalement payées par les entreprises. On impute toutefois aux administrations publiques les cotisations qu’elles acquittent en tant qu’employeurs au sein du régime général mais aussi les cotisations que les administrations publiques acquittent en tant qu’employeur pour les régimes particuliers et les régimes complémentaires des salariés des collectivités publiques et locales (Caisse nationale militaire de sécurité sociale, Caisse nationale de retraite des agents des collectivités locales, Institution de retraite complémentaire des agents non titulaires de l'État et des collectivités publiques, Retraite additionnelle de la fonction publique). De même, on attribue aux ménages les cotisations employeurs versées par les ménages en tant qu’employeurs (employeurs de personnel de maison) ; - les cotisations sociales salariales, les cotisations des travailleurs indépendants et les cotisations prélevées sur les prestations sont acquittées par les ménages ; - les impôts et taxes affectés sont principalement payés par les ménages, en particulier ceux prélevés sur la consommation (tabac, alcool…), les taxes de type TVA et les impôts sur le revenu et le patrimoine (CSG, CRDS, prélèvement social de 2 %, etc.). Les impôts liés à la production sont toutefois à la charge des entreprises, ainsi que les taxes sur les médicaments (sur la publicité pharmaceutique et sur les grossistes répartiteurs). En outre, la taxe sur les salaires est financée à hauteur de 60 % par les entreprises (part payée par les banques, les assurances, les cliniques et laboratoires…), et à hauteur de 40 % par les administrations publiques (part payée par les caisses de sécurité sociale, les hôpitaux, etc.). Les recettes des ASSO ne prennent en compte ni les transferts internes aux ASSO ni les autres transferts provenant des autres secteurs institutionnels. Les évolutions des transferts peuvent ainsi modifier sensiblement les recettes enregistrées par les ASSO comme en 2004 lors de la suppression du Fonds de financement de la réforme des cotisations patronales de sécurité sociale (FOREC). Compte tenu des conventions sous-jacentes, cet exercice ne doit être considéré que comme une évaluation approchée. D’une part, cette répartition se fonde sur l’observation du financement direct, sans chercher à remonter à celui du deuxième ou troisième ordre. Par exemple, on considère que les contributions publiques relèvent de l’État en tant que puissance publique, sans s’intéresser en propre à ses financeurs. D’autre part, on ne cherche pas à évaluer les impacts économiques ou les conséquences indirectes des prélèvements : ainsi on considérera par exemple qu’un alourdissement des taxes sur la consommation (alcool, tabac, etc.) est payé par les ménages, alors qu’il peut en pratique être partiellement absorbé par une baisse de la marge des entreprises. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 36 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 36 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 1.4.2. Principaux financeurs du régime général (ménages, entreprises, administrations publiques)
 
@@ -589,7 +553,6 @@ L’analyse des ressources du régime général selon leur structure juridique (
 
 <!-- p. 37 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 37 -->
 
 #### Une répartition des recettes contrastée selon les branches du régime général
 
@@ -603,7 +566,6 @@ Source : Commission des comptes de la Sécurité sociale.
 
 <!-- p. 38 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 38 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 1.5. Cotisations sociales et CSG
 
@@ -631,7 +593,6 @@ Construction de l’indicateur : Les valeurs de point des cotisations et de la C
 
 <!-- p. 39 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 39 -->
 
 #### 1.5.2. Evolution de la masse salariale et recettes du régime général
 
@@ -643,7 +604,6 @@ Les encaissements des URSSAF au titre du secteur privé reflètent globalement l
 
 <!-- p. 40 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 40 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Après une hausse de 4,7 % en 2018, les encaissements du secteur privé ont décru de 4,7 % en 2019 (cf. tableau 1). Si la masse salariale a contribué à hauteur de + 3,1 points à l’évolution des encaissements, le principal facteur expliquant ce repli est la baisse de 6 points du taux des cotisations maladie pour les rémunérations inférieures à 2,5 SMIC appliquée dans le cadre de la transformation du CICE en allègement de cotisations sociales. Cette réduction de taux grève la croissance des encaissements de 6,8 points. Autre facteur ayant pesé sur l’évolution des encaissements, la généralisation de la DSN en 2018 a entraîné un basculement vers un paiement mensuel pour une grande partie des cotisants qui payaient jusqu’alors leurs cotisations trimestriellement. Ainsi, environ 2/3 des paiements qui auraient eu lieu avant généralisation en janvier 2019 ont été anticipés pour moitié sur chacun des mois de novembre et décembre 2018, ce qui a réduit la croissance des encaissements de 2019 à hauteur de 1,5 point (« effet mensualisation » du tableau 1). Par ailleurs, la mise en place de mesures législatives (suppression du taux des cotisations salariales chômage notamment) a joué négativement sur l’évolution des encaissements du secteur privé. Elle contribue pour - 0,6 point à la baisse des encaissements du secteur privé en Urssaf.
 
@@ -657,16 +617,13 @@ Dans le détail :
 
 <!-- p. 41 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 41 -->
 
 ##### Graphique 1 ● Encaissements des URSSAF (cotisations du régime général uniquement) et de la masse salariale du secteur privé
 
 (*) les séries d’encaissement sont décalées d'un mois, afin de se rapprocher de l’évolution en période d’emploi de la masse salariale Source : ACOSS, base Sequoia (masse salariale) et Sicomor (encaissements et exonérations comptabilisés) ; Insee, comptes trimestriels. Champ : régime général, cotisants privés, hors cotisations chômage.
 
-##### Tableau 1 ● Décomposition de la croissance des encaissements du secteur privé (yc cotisations chômage)
-
 <!-- tableau id=p041-t335 pages=41 -->
-Tableau 1 ● Décomposition de la croissance des encaissements du secteur privé (yc cotisations chômage)
+- **Titre** : Tableau 1 ● Décomposition de la croissance des encaissements du secteur privé (yc cotisations chômage)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 (prov) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,7 +650,6 @@ Concernant la masse salariale, les données de l’indicateur sont issues d’un
 
 <!-- p. 42 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 42 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 1.6. Caractère redistributif du système français de protection sociale et de son financement
 
@@ -703,7 +659,6 @@ ans, et à plus de 20 000 euros aux âges plus élevés. Parallèlement, les pr�
 
 <!-- p. 43 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 43 -->
 
 ##### Graphique 1 ● Cotisations et contributions sociales acquittées et prestations perçues (hors financement et prestations d’assurance maladie), par unité de consommation, selon l’âge de la personne de référence, en 2018
 
@@ -715,7 +670,6 @@ Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; mo
 
 <!-- p. 44 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 44 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Graphique 3 ● Écart annuel entre les cotisations et contributions acquittées et les prestations contributives perçues, par UC, selon le niveau de vie et l’âge de la personne de référence, en 2018
 
@@ -727,7 +681,6 @@ Source des données : Les éléments représentés par les graphiques précéden
 
 <!-- p. 45 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 45 -->
 
 ### 1.7. Coût du travail
 
@@ -780,7 +733,6 @@ de 8 060 euros par an et par contrat, pour toute nouvelle embauche en 2015 en CD
 
 <!-- p. 46 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 46 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Graphique 2 ● Indice du coût horaire du travail (indice base 100 en 2009)
 
@@ -798,7 +750,6 @@ Dans le secteur de la construction et dans celui des services, le coût horaire 
 
 <!-- p. 47 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 47 -->
 
 ##### Graphique 4 ● Coût de la main d’œuvre par secteur
 
@@ -808,7 +759,6 @@ Source : Insee, Eurostat.
 
 <!-- p. 48 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 48 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 1.7.2. Coût du travail en fonction du niveau de rémunération des salariés
 
@@ -822,7 +772,6 @@ La période 1999-2012 a été marquée par l’abaissement de la durée légale 
 
 <!-- p. 49 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 49 -->
 
 ##### Graphique 1 ● Coût horaire réel du travail pour un salarié passé aux 35 heures au 1er juillet 2000 travaillant dans une entreprise de plus de 20 salariés
 
@@ -884,7 +833,6 @@ Enfin, sur la période 2012-2020, de nouvelles dispositions sont entrées en vig
 
 <!-- p. 50 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 50 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Précisions méthodologiques
 
@@ -894,7 +842,6 @@ Construction de l’indicateur : Le coût horaire du travail est ici égal à la
 
 <!-- p. 51 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 51 -->
 
 #### 1.7.3. Allègements du coût du travail au niveau du Smic et selon le niveau de salaire
 
@@ -940,7 +887,6 @@ Source : calculs DSS.
 
 <!-- p. 52 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 52 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Graphique 2 ● Allègement du coût du travail en 2020 selon le niveau de salaire pour les entreprises de plus de 20 salariés
 
@@ -998,7 +944,6 @@ Les bénéficiaires du dispositif d’allégement général sur les bas salaires
 
 <!-- p. 53 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 53 -->
 
 ### 1.8. Dispositifs d’exonération en faveur de l’emploi
 
@@ -1038,9 +983,9 @@ L’objectif de cet indicateur est d’apprécier l’évolution du coût global
 | Exonérations ciblées non compensées | 3,7 | 1,4 | 0,9 | 2,1 | 1,9 | 127,9% | -9,7% |
 | Aides au paiments de cotisations |  |  |  |  | 2,0 |  |  |
 | Total des exonérations | 37,3 | 39,8 | 40,3 | 68,8 | 67,8 | 70,8% | -1,4% |
-<!-- /tableau -->
 
-Source : Rapport de la Commission des comptes de la Sécurité sociale de septembre 2020 (p) : prévision
+- **Source** : Rapport de la Commission des comptes de la Sécurité sociale de septembre 2020 (p) : prévision
+<!-- /tableau -->
 
 ##### Graphique 1 ● Répartition des exonérations en fonction de leur nature en 2019
 
@@ -1062,7 +1007,6 @@ Source : Rapport de la Commission des comptes de la Sécurité sociale de septem
 
 <!-- p. 54 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 54 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Précisions méthodologiques
 
@@ -1080,7 +1024,6 @@ Construction de l’indicateur : Les montants mentionnés ci-dessus corresponden
 
 <!-- p. 55 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 55 -->
 
 #### 1.8.2. Taux d’exonération apparent des entreprises du secteur privé par secteur d’activité
 
@@ -1104,7 +1047,6 @@ Définition : Le taux d’exonération rapporte les cotisations exonérées à l
 
 <!-- p. 56 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 56 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 1.8.3. Taux d’exonération apparent des entreprises du secteur privé par taille d’établissement
 
@@ -1166,19 +1108,17 @@ Source : ACOSS – Urssaf - données en période d’emploi mises à jour en ao�
 | 500 à 1999 salariés | 3 410 | 3 460 | 1 604 | 9% | 1 104 |
 | 2000 et plus | 4 230 | 4 240 | 475 | 3% | 218 |
 | Secteur concurrentiel | 2 610 | 2 650 | 18 707 | 100% | 25 598 |
-<!-- /tableau -->
 
-Source : ACOSS – Urssaf données en période d’emploi - mises à jour en août 2020.
+- **Source** : ACOSS – Urssaf données en période d’emploi - mises à jour en août 2020.
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 57 -->
 
 - Précisions méthodologiques Sources des données : Les données correspondent aux exonérations de cotisations patronales de sécurité sociale (maladie, famille, vieillesse, accident du travail) accordées aux employeurs du régime général. Elles sont issues des déclarations des cotisants (données en période d’emploi). A noter que ce champ est plus restrictif que le champ des allègements du coût de travail. Ainsi, notre périmètre actuel n’inclut pas la réduction de 1,8 point du taux de cotisations famille au 1er janvier 2015, la réduction de 6 points du taux cotisations Maladie au 1er janvier 2019, l’extension de la réduction générale aux cotisations de retraite complémentaire Agirc Arcco au 1er janvier 2019, aux cotisations chômage au 1er octobre 2019, le CICE. A la différence des données comptables définitives après la clôture de chaque exercice, les données issues des déclarations sont révisées avec l’ajout d’exonérations pouvant être affectées aux périodes antérieures. Ceci explique les révisions des données relatives aux années antérieures à 2017. Toutefois, la relative instabilité des données du fait de ces corrections permet de mieux appréhender la réalité économique des exonérations. Les données de masse salariale sont issues de la base SEQUOIA (système pour l’étude quantitative et l’observation des assiettes) de l’ACOSS, qui centralise les déclarations mensuelles et trimestrielles faites par les employeurs sur les bordereaux récapitulatifs de cotisations. Construction de l’indicateur : Le secteur concurrentiel comprend tous les secteurs d'activité économique sauf les administrations publiques, l'éducation non marchande (établissements relevant de l'État ou des collectivités locales), la santé non marchande et l'emploi par les ménages de salariés à domicile. De ce fait, les mesures « particuliers employeurs de personnel de maison » et les cotisations prises en charge par la Cnaf pour la garde à domicile ne sont pas prises en compte dans l’indicateur. Sont également exclues de celui-ci les données concernant les travailleurs indépendants. Les secteurs d’activité sont issus de la nomenclature agrégée en 17 positions (NA17). Pour une présentation de cette nomenclature, on se reportera au site internet de l’Insee : https://www.insee.fr/fr/information/2016811 Les différents taux calculés (taux d’exonération apparent par tranche de taille ou secteur) correspondent au ratio entre la somme des cotisations exonérées et l’ensemble de l’assiette déplafonnée du secteur considéré. Organisme responsable de la production de l’indicateur : ACOSS
 
 <!-- p. 58 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 58 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 1.9. Fraude aux cotisations sociales
 
@@ -1195,12 +1135,11 @@ Initiée en 2004 dans le cadre des contrôles de lutte contre le travail illéga
 | ››› Hors travail dissimulé (CCA) dont redressements dont restitutions | 0,5% à 0,6% 0,7% à 0,8% -0,2% à -0,1% | 1,2 à 1,5 1,7 à 1,9 -0,45 à -0,36 | 1,3 à 1,6 1,8 à 2 -0,48 à -0,38 |
 | ››› Manque à gagner total | 2,2% à 2,7% | 5,2 à 6,5 | 5,7 à 7,1 |
 
-* ratio entre le montant des cotisations éludées et le montant total des cotisations déclarées et éludées Source : ACOSS, contrôles aléatoires LCTI 2011-2013, 2016-2018, et CCA 2019 ; champ : secteur privé, recouvrement Urssaf. L’estimation du manque à gagner total sur le champ des employeurs du secteur privé est comprise entre 5,7 et 7,1 Md€ pour ce qui concerne les cotisations et contributions recouvrées par les Urssaf (y compris assurance chômage), soit entre 2,2 et 2,7 % des cotisations et contributions dues. Sur le champ du travail dissimulé, l’estimation du montant de fraude est comprise entre 4,3 et 5,5 milliards d’euros, soit entre 1,7 et 2,1 % des cotisations et contributions dues.
+- **Note** : * ratio entre le montant des cotisations éludées et le montant total des cotisations déclarées et éludées Source : ACOSS, contrôles aléatoires LCTI 2011-2013, 2016-2018, et CCA 2019 ; champ : secteur privé, recouvrement Urssaf. L’estimation du manque à gagner total sur le champ des employeurs du secteur privé est comprise entre 5,7 et 7,1 Md€ pour ce qui concerne les cotisations et contributions recouvrées par les Urssaf (y compris assurance chômage), soit entre 2,2 et 2,7 % des cotisations et contributions dues. Sur le champ du travail dissimulé, l’estimation du montant de fraude est comprise entre 4,3 et 5,5 milliards d’euros, soit entre 1,7 et 2,1 % des cotisations et contributions dues.
 <!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 59 -->
 
 - Précisions méthodologiques Construction de l’indicateur : L’évaluation de l’évasion sociale proposée ici repose sur une extrapolation des résultats issus de contrôles effectués par les inspecteurs des Urssaf. Ceux-ci procèdent principalement à deux types de contrôle :
 
@@ -1214,12 +1153,9 @@ Initiée en 2004 dans le cadre des contrôles de lutte contre le travail illéga
 
 <!-- p. 62 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 62 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
-
-## LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- tableau id=p062-t147 pages=62 -->
-LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
+- **Titre** : LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 | Objectif › 1 - Revenir progressivement à l’équilibre financier des régimes de base | Indicateurs › Soutenabilité financière › 2-1 - Equilibre financier de la Sécurité sociale et du FSV › 2-1-1 - Du régime général de la Sécurité sociale | Cibles › Soutenabilité financière › Équilibre | Producteurs techniques › Soutenabilité financière › DSS | Responsables administratifs portant les politiques à titre principal › Soutenabilité financière › DSS |
 | --- | --- | --- | --- | --- |
@@ -1253,7 +1189,6 @@ LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- p. 63 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 63 -->
 
 <!-- tableau id=p063-t060 pages=63 -->
 | Objectif Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
@@ -1273,7 +1208,6 @@ LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- p. 64 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 64 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Obj ectif n°1 :  Revenir progressi vement à l’ équilibre fi nancier des r égimes de base 2.1. Equilibre financier de la Sécurité sociale et du FSV
 
@@ -1283,10 +1217,8 @@ Finalité Le premier sous-indicateur, qui mesure le taux d’adéquation des dé
 
 Résultats L’équilibre global réalisé et projeté pour le régime général de la sécurité sociale est le suivant :
 
-##### Tableau 1 ● Taux d’adéquation des dépenses avec les recettes du régime général de la sécurité sociale et du FSV
-
 <!-- tableau id=p064-t240 pages=64 -->
-Tableau 1 ● Taux d’adéquation des dépenses avec les recettes du régime général de la sécurité sociale et du FSV
+- **Titre** : Tableau 1 ● Taux d’adéquation des dépenses avec les recettes du régime général de la sécurité sociale et du FSV
 
 |  | 2017 | 2018 | 2019 | 2020 (p) | 2021 (p) | 2022 (p) | 2023 (p) | 2024 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1301,24 +1233,21 @@ Tableau 1 ● Taux d’adéquation des dépenses avec les recettes du régime g�
 | dont famille | -0,2 | 0,5 | 1,5 | -3,3 | 1,1 | 1,6 | 2,6 | 3,4 |  |
 | dont autonomie |  |  |  |  | 0,0 | -0,3 | -0,2 | 2,3 |  |
 | Solde du FSV | -2,9 | -1,8 | -1,6 | -3,2 | -2,4 | -1,7 | -1,2 | -0,8 |  |
-<!-- /tableau -->
 
-Source : PLFSS pour 2021. À partir de 2009, la Sécurité sociale a subi l’effet de la crise économique et financière sur ses recettes, la masse salariale du secteur privé, principale assiette des recettes du régime général, ayant diminué en valeur. Malgré une conjoncture légèrement plus favorable, l’année 2010 a vu s’amplifier le déficit du régime général (28 Md€), la croissance des recettes étant restée inférieure à celle des dépenses. Le redressement amorcé en 2011, s’est poursuivi en 2012 grâce au maintien d’une évolution modérée des dépenses, à des évolutions plus dynamiques de la masse salariale (+3,6 %, puis +2,2 %), et aux mesures de recettes nouvelles des lois de finances et de financement de la sécurité sociale, initiales et rectificatives, qui ont, en 2012, plus que compensé l’atonie de la masse salariale. En 2017, le déficit s’est établi à 5,1 Md€, avec une masse salariale en progression de 3,5 %5 %. En 2018, le régime général a renoué avec les excédents après 18 années, son solde s’est établi à +0,5 Md€. Cependant, en ajoutant le FSV, le déficit de la sécurité sociale s’est établi à -1,2 Md€. En 2019, la situation financière du régime général et du FSV se dégraderait. D’une part le contexte macroéconomique serait moins favorable en raison d’un environnement international moins porteur, d’autre part, la non compensation à la sécurité sociale des mesures d’urgence économique et sociale (MUES) pèsent sur les comptes sociaux à hauteur de 2,8 Md€ en 2019. S’y ajoutent d’autres pertes de recettes non compensées par l’Etat : exonérations sur le forfait social, baisse des taux de cotisation maladie des régimes spéciaux d’entreprise notamment. Aussi, en dépit d’une maitrise des dépenses qui se poursuit (ONDAM fixé en évolution de 2,5 %5 %, revalorisation des prestations légales limitée à 0,3 %3 %), le solde du régime général et du FSV s’établirait à -1,9 Md€ après -1,2 Md€ en 2018. En 2020, le régime général et le FSV subissent de plein fouet la crise sanitaire de la COVID-19 et la récession qui en découle. Ils connaîtraient un déficit record de 44,4 Md€. Les dépenses progresseraient de 5,5 %5 %, tirées principalement par les prestations sociales et les dotations aux fonds qui croîtraient à un rythme très soutenu en raison des dépenses supplémentaires liées à la crise sanitaire. Les recettes diminueraient de 4,6 % par rapport à 2019. En particulier, les cotisations salariales et la CSG activité chuteraient (respectivement -9,0 %, -9,3 % et -8,1 %). D’une part, les cotisations du secteur privé diminueraient de 7,5 %5 %, parallèlement à la chute de la masse salariale (-7,9 %). D’autre part, les cotisations des non-salariés s’effondreraient (-37,6 %6 %), en lien avec les reports de paiement octroyés en réponse à la chute brutale d’activité. Les charges liées au non recouvrement augmenteraient nettement en raison essentiellement de l’enregistrement d’une provision au titre du risque de non remboursement des créances découlant de la crise. Enfin, l’évolution des recettes fiscales (­2,7 %7 %) serait marquée par la chute des produits de TVA, qui suivraient de près la récession (un repli de -10,4 %4 % pour une chute du PIB de -8,4 %4 % en valeur). En 2021, Le déficit du régime général et du FSV s’établirait à ­27,1 Md€ en 2021, en amélioration de 17,3 Md€ par rapport à 2020. Les charges ralentiraient (3,7 %7 % après 5,5 %5 %), à cause du contrecoup des dépenses liées à la crise sanitaire en 2020 qui seraient partiellement annulées en 2021. Les produits renoueraient avec la croissance grâce au rebond économique attendu en 2021 : les produits progresseraient à un rythme soutenu (+8,7 %7 %, en tenant compte de l’intégration des recettes propres de la CNSA dans le cadre de la création de la 5ème branche). L’ensemble des recettes qui se sont effondrées en 2020 sous l’effet de la crise connaîtrait un rebond marqué. Le régime général résorberait très progressivement son déficit pour atteindre -19,7 Md€ en 2024 ; le FSV enregistrerait un léger déficit (-0,8 Md€).
+- **Source** : PLFSS pour 2021. À partir de 2009, la Sécurité sociale a subi l’effet de la crise économique et financière sur ses recettes, la masse salariale du secteur privé, principale assiette des recettes du régime général, ayant diminué en valeur. Malgré une conjoncture légèrement plus favorable, l’année 2010 a vu s’amplifier le déficit du régime général (28 Md€), la croissance des recettes étant restée inférieure à celle des dépenses. Le redressement amorcé en 2011, s’est poursuivi en 2012 grâce au maintien d’une évolution modérée des dépenses, à des évolutions plus dynamiques de la masse salariale (+3,6 %, puis +2,2 %), et aux mesures de recettes nouvelles des lois de finances et de financement de la sécurité sociale, initiales et rectificatives, qui ont, en 2012, plus que compensé l’atonie de la masse salariale. En 2017, le déficit s’est établi à 5,1 Md€, avec une masse salariale en progression de 3,5 %5 %. En 2018, le régime général a renoué avec les excédents après 18 années, son solde s’est établi à +0,5 Md€. Cependant, en ajoutant le FSV, le déficit de la sécurité sociale s’est établi à -1,2 Md€. En 2019, la situation financière du régime général et du FSV se dégraderait. D’une part le contexte macroéconomique serait moins favorable en raison d’un environnement international moins porteur, d’autre part, la non compensation à la sécurité sociale des mesures d’urgence économique et sociale (MUES) pèsent sur les comptes sociaux à hauteur de 2,8 Md€ en 2019. S’y ajoutent d’autres pertes de recettes non compensées par l’Etat : exonérations sur le forfait social, baisse des taux de cotisation maladie des régimes spéciaux d’entreprise notamment. Aussi, en dépit d’une maitrise des dépenses qui se poursuit (ONDAM fixé en évolution de 2,5 %5 %, revalorisation des prestations légales limitée à 0,3 %3 %), le solde du régime général et du FSV s’établirait à -1,9 Md€ après -1,2 Md€ en 2018. En 2020, le régime général et le FSV subissent de plein fouet la crise sanitaire de la COVID-19 et la récession qui en découle. Ils connaîtraient un déficit record de 44,4 Md€. Les dépenses progresseraient de 5,5 %5 %, tirées principalement par les prestations sociales et les dotations aux fonds qui croîtraient à un rythme très soutenu en raison des dépenses supplémentaires liées à la crise sanitaire. Les recettes diminueraient de 4,6 % par rapport à 2019. En particulier, les cotisations salariales et la CSG activité chuteraient (respectivement -9,0 %, -9,3 % et -8,1 %). D’une part, les cotisations du secteur privé diminueraient de 7,5 %5 %, parallèlement à la chute de la masse salariale (-7,9 %). D’autre part, les cotisations des non-salariés s’effondreraient (-37,6 %6 %), en lien avec les reports de paiement octroyés en réponse à la chute brutale d’activité. Les charges liées au non recouvrement augmenteraient nettement en raison essentiellement de l’enregistrement d’une provision au titre du risque de non remboursement des créances découlant de la crise. Enfin, l’évolution des recettes fiscales (­2,7 %7 %) serait marquée par la chute des produits de TVA, qui suivraient de près la récession (un repli de -10,4 %4 % pour une chute du PIB de -8,4 %4 % en valeur). En 2021, Le déficit du régime général et du FSV s’établirait à ­27,1 Md€ en 2021, en amélioration de 17,3 Md€ par rapport à 2020. Les charges ralentiraient (3,7 %7 % après 5,5 %5 %), à cause du contrecoup des dépenses liées à la crise sanitaire en 2020 qui seraient partiellement annulées en 2021. Les produits renoueraient avec la croissance grâce au rebond économique attendu en 2021 : les produits progresseraient à un rythme soutenu (+8,7 %7 %, en tenant compte de l’intégration des recettes propres de la CNSA dans le cadre de la création de la 5ème branche). L’ensemble des recettes qui se sont effondrées en 2020 sous l’effet de la crise connaîtrait un rebond marqué. Le régime général résorberait très progressivement son déficit pour atteindre -19,7 Md€ en 2024 ; le FSV enregistrerait un léger déficit (-0,8 Md€).
+<!-- /tableau -->
 
 ###### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 65 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 65 -->
 
 #### 2.1.2. Equilibre de l’ensemble des régimes de base de sécurité sociale et du FSV
 
 Résultats Pour l’ensemble des régimes de base de sécurité sociale et du FSV, l’équilibre réalisé et projeté se présente ainsi :
 
-##### Tableau 1 ● Taux d’adéquation des dépenses avec les recettes de l’ensemble des régimes de base de Sécurité sociale
-
 <!-- tableau id=p065-t122 pages=65 -->
-Tableau 1 ● Taux d’adéquation des dépenses avec les recettes de l’ensemble des régimes de base de Sécurité sociale
+- **Titre** : Tableau 1 ● Taux d’adéquation des dépenses avec les recettes de l’ensemble des régimes de base de Sécurité sociale
 
 |  | 2017 | 2018 | 2019 | 2020 (p) | 2021 (p) | 2022 (p) | 2023 (p) | 2024 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1333,9 +1262,9 @@ Tableau 1 ● Taux d’adéquation des dépenses avec les recettes de l’ensemb
 | dont famille | -0,2 | 0,5 | 1,5 | -3,3 | 1,1 | 1,6 | 2,6 | 3,4 |  |
 | dont branche autonomie |  |  |  |  | 0,0 | -0,3 | -0,2 | 2,3 |  |
 | Solde du FSV | -2,9 | -1,8 | -1,6 | -3,2 | -2,4 | -1,7 | -1,2 | -0,8 |  |
-<!-- /tableau -->
 
-Source : PLFSS pour 2021. Le passage en « tous régimes de base et FSV » est porteur d’un effet de champ d’une ampleur variable d’une branche à l’autre : nul, s’agissant de la branche famille depuis 2014, et quasiment nul pour la branche maladie depuis 2016, il est de l’ordre de 15 %5 % pour les charges et produits de la branche AT/MP et représente un quasi doublement s’agissant de la branche vieillesse. Par ailleurs, des mécanismes assurent automatiquement l’équilibre de certains régimes autres que le régime général (intégrations financières, affectation de taxes, subventions de l’État). La trajectoire de redressement des comptes suit logiquement la dynamique du régime général, guidée par les mesures prises dans le cadre des LFSS passées qui continuent de produire leurs effets et par les mesures prévues dans le PLFSS pour 2021. Jusqu’en 2019, le solde des régimes de base hors régime général était à l’excédent, améliorant ainsi la situation financière de l’ensemble des régimes de base par rapport à celle du régime général seul. A partir de 2020, le solde agrégé des régimes de base hors régime général serait tout de même fortement déficitaire à -1,8 Md€. Ce dernier reflète en premier lieu la situation financière de la CNRACL dont le solde se détériorerait pour atteindre -1,4 Md€ en raison du dynamisme de ses dépenses malgré les premiers effets retour positifs sur les cotisations salariales des revalorisations salariales décidées dans le cadre du Ségur de la santé pour plus de 0,1 Md€. Par ailleurs, la CNAVPL verrait aussi sa situation financière se dégrader en lien avec les reports de paiement décidés pour ces actifs en réponse à la chute brutale d’activité ; le régime deviendrait nettement déficitaire -0,7 Md€. Le régime des exploitants agricoles serait excédentaire en 2020 (+0,1 Md€), en lien avec la baisse tendancielle de ses effectifs de retraités. La CNBF et la CRPCEN verraient leur excédent se replier (-0,2 Md€ au total). Au total, le déficit attendu sur les régimes de base et du FSV s’établirait à 46,1 Md€ en 2020. En 2021, en contrecoup des effets de la crise, il s’améliorait pour atteindre 23,9 Md€. Construction des sous-indicateurs Fondé sur les comptes consolidés du régime général (maladie, accidents du travail – maladies professionnelles, vieillesse, famille, autonomie à compter de 2021) et du FSV, le premier sous-indicateur rapproche, année après année, le total des charges supportées au total des produits et apprécie l’écart éventuel entre ces deux grandeurs. Le second sous-indicateur est construit de manière similaire, mais sur le champ de l’ensemble des régimes de base et du FSV. Dans les deux cas, l’équilibre est apprécié sous les hypothèses du scénario macroéconomique sous-jacent à celui retenu dans les projets de loi de finances et de loi de financement de la sécurité sociale pour 2020. Par construction, ce scénario inclut les mesures nouvelles et diffère de ce fait des prévisions publiées dans le rapport de la Commission des comptes de la Sécurité sociale. Précisions méthodologiques Les sous-indicateurs sont exprimés en milliards d’euros courants et portent sur le champ du régime général de la sécurité sociale et du FSV (indicateur n°2-1-1) et de l’ensemble des régimes de base et du FSV (cf. indicateur n°2-1-2).
+- **Source** : PLFSS pour 2021. Le passage en « tous régimes de base et FSV » est porteur d’un effet de champ d’une ampleur variable d’une branche à l’autre : nul, s’agissant de la branche famille depuis 2014, et quasiment nul pour la branche maladie depuis 2016, il est de l’ordre de 15 %5 % pour les charges et produits de la branche AT/MP et représente un quasi doublement s’agissant de la branche vieillesse. Par ailleurs, des mécanismes assurent automatiquement l’équilibre de certains régimes autres que le régime général (intégrations financières, affectation de taxes, subventions de l’État). La trajectoire de redressement des comptes suit logiquement la dynamique du régime général, guidée par les mesures prises dans le cadre des LFSS passées qui continuent de produire leurs effets et par les mesures prévues dans le PLFSS pour 2021. Jusqu’en 2019, le solde des régimes de base hors régime général était à l’excédent, améliorant ainsi la situation financière de l’ensemble des régimes de base par rapport à celle du régime général seul. A partir de 2020, le solde agrégé des régimes de base hors régime général serait tout de même fortement déficitaire à -1,8 Md€. Ce dernier reflète en premier lieu la situation financière de la CNRACL dont le solde se détériorerait pour atteindre -1,4 Md€ en raison du dynamisme de ses dépenses malgré les premiers effets retour positifs sur les cotisations salariales des revalorisations salariales décidées dans le cadre du Ségur de la santé pour plus de 0,1 Md€. Par ailleurs, la CNAVPL verrait aussi sa situation financière se dégrader en lien avec les reports de paiement décidés pour ces actifs en réponse à la chute brutale d’activité ; le régime deviendrait nettement déficitaire -0,7 Md€. Le régime des exploitants agricoles serait excédentaire en 2020 (+0,1 Md€), en lien avec la baisse tendancielle de ses effectifs de retraités. La CNBF et la CRPCEN verraient leur excédent se replier (-0,2 Md€ au total). Au total, le déficit attendu sur les régimes de base et du FSV s’établirait à 46,1 Md€ en 2020. En 2021, en contrecoup des effets de la crise, il s’améliorait pour atteindre 23,9 Md€. Construction des sous-indicateurs Fondé sur les comptes consolidés du régime général (maladie, accidents du travail – maladies professionnelles, vieillesse, famille, autonomie à compter de 2021) et du FSV, le premier sous-indicateur rapproche, année après année, le total des charges supportées au total des produits et apprécie l’écart éventuel entre ces deux grandeurs. Le second sous-indicateur est construit de manière similaire, mais sur le champ de l’ensemble des régimes de base et du FSV. Dans les deux cas, l’équilibre est apprécié sous les hypothèses du scénario macroéconomique sous-jacent à celui retenu dans les projets de loi de finances et de loi de financement de la sécurité sociale pour 2020. Par construction, ce scénario inclut les mesures nouvelles et diffère de ce fait des prévisions publiées dans le rapport de la Commission des comptes de la Sécurité sociale. Précisions méthodologiques Les sous-indicateurs sont exprimés en milliards d’euros courants et portent sur le champ du régime général de la sécurité sociale et du FSV (indicateur n°2-1-1) et de l’ensemble des régimes de base et du FSV (cf. indicateur n°2-1-2).
+<!-- /tableau -->
 
 Dans les deux cas, les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit d’agrégats nets. Ainsi, les charges nettes sont diminuées des reprises de provisions sur prestations et n’intègrent pas les dotations aux provisions et les admissions en non-valeur (ANV) sur actifs circulants (annulation de créances qui n’ont plus de chances raisonnables d’être recouvrées). Les produits nets ne prennent pas en compte les reprises de provisions sur prestations et sont diminués des dotations aux provisions et ANV sur actifs circulants (cf. annexe 4 au PLFSS pour 2020). Il est à noter que si les soldes globaux du régime général et des régimes de base s’obtiennent par une simple addition des soldes des différentes branches, ce n’est pas le cas pour le total des charges et des produits car il s’agit de comptes consolidés (les transferts entre branches y sont donc neutralisés).
 
@@ -1343,7 +1272,6 @@ Dans les deux cas, les charges et produits présentés ici sont cohérents avec 
 
 <!-- p. 66 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 66 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 2.2. Veiller à l’efficience de la gestion financière de l’Agence centrale des organismes de sécurité sociale
 
@@ -1355,10 +1283,9 @@ Finalité Le présent indicateur permet de suivre le niveau de trésorerie de l�
 
 <!-- p. 67 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 67 -->
 
 <!-- tableau id=p067-t060 pages=67 -->
-Tableau 1 ● Indicateurs de gestion financière de l’ACOSS
+- **Titre** : Tableau 1 ● Indicateurs de gestion financière de l’ACOSS
 
 | En M€ › Plafond initial fixé en LFSS Plafond rectifié Point bas de trésorerie Solde moyen du compte ACOSS Montants moyens empruntés › Répartition du financement Encours moyen Caisse des dépôts et consignations Encours moyen de billets de trésorerie/dépôts "sphère publique" Encours moyen de Negotiable european commercial papers (NeuCP) Encours moyen d'Euro commercial papers (ECP) Maturité moyenne des NeuCP en jours Part taux fixe (TF)/ taux variable (TV) Maturité moyenne des ECP en jours | 2010 › 65 000 -49 700 -33 300 34 000 › 20 488 5 752 5 876 1 926 33,8 29%/71% 94,3 | 2011 › 20 000 58 000 jusqu'au 31 mai 2011 18 000 -49500 de janvier à fin mai -9709 de juin à fin décembre -14 400 15 800 › 6 734 3 983 2 105 3 004 13,9 71%/29% 63,8 | 2012 › 22 000 -18 400 -8 100 11 700 › 879 3 690 1 932 5 173 59 73%/27% 87 | 2013 › 29 500 -29 300 -18 962 22 044 › 2 097 4 291 4 232 8 321 33 70%/30% 95 | 2014 › 34 500 -29 600 -22 200 24 800 › 4 456 8 150 2 197 10 014 20 82%/18% 91 | 2015 › 36 300 -35 100 -26 400 28 600 › 4 600 5 331 4 084 14 600 20 83%/17% 81 | 2016 › 40 000 de janvier à fin juillet 30 000 d'août à décembre -37 750 -19 990 26 683 › 900 4 015 5 383 16 385 16 76%/24% 65 | 2017 › 33 000 -32 740 -19 100 26 800 › 500 1 350 6 300 19 700 16 89%/11% 89 | 2018 › 38 000 -34 847 -18 225 26 900 › 800 1 100 3 700 21 400 12 73%/27% 52 | 2019 › 38 000 -33 143 -18 853 26 900 › 600 1 100 5 200 20 100 13,4 80%/20% 44 | Objectif › Pas de dépassement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1386,14 +1313,11 @@ Tableau 1 ● Indicateurs de gestion financière de l’ACOSS
 
 <!-- p. 68 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 68 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Par conséquent, le coût de financement s’est établi à -119,9 M€ en 2019 contre -118,9 M€ en 2018, c’est-à-dire que les opérations de financement des besoins de trésorerie du régime général et d’autres régimes obligatoires de base ont généré des intérêts positifs et in fine un résultat positif à hauteur de 119,9 M€, permettant ainsi de redistribuer comme en 2018 des produits d’intérêts aux branches du régime général. Il convient de noter que l’ensemble des données présentées doit être analysé en tenant compte de l’effet très déformant des taux d’intérêts négatifs qui inversent la compréhension des indicateurs. Mutualisation des trésoreries sociales : Les dispositions de l’article L. 225-1-4 du code de la Sécurité sociale ouvrent la possibilité pour l’ACOSS d’octroyer, contre rémunération et selon certaines limites de maturité, des avances de trésorerie aux régimes obligatoires de base de sécurité sociale habilités par la loi à recourir à l’emprunt. Cet article consacre l’ACOSS comme premier emprunteur des besoins courants des organismes de base de sécurité sociale, comme la CCMSA et la CANSSM qui en sont les principaux bénéficiaires. Depuis le 1er janvier 2016, l’ACOSS assure le financement intégral des besoins de trésorerie des régimes agricoles de base, ce qui a représenté un encours moyen de 3,5 Md€ sur l’année écoulée. Pour des volumes bien moins importants, sur l’année 2019, la CANSSM, la CNRACL, la CNIEG et la CPRP SNCF ont bénéficié d’avances de trésorerie de l’ACOSS pour un encours moyen de 0,4 Md€. A noter qu’en contrepartie, la CNIEG effectue sur certaines périodes des dépôts de disponibilités courantes sur le compte de l’ACOSS. Compte tenu du taux de financement négatif de l’ACOSS, le taux de rémunération appliqué aux avances de trésorerie en 2019 est nul.
 
-##### Tableau 2 ● Encours moyens des avances octroyées par l’ACOSS
-
 <!-- tableau id=p068-t285 pages=68 -->
-Tableau 2 ● Encours moyens des avances octroyées par l’ACOSS
+- **Titre** : Tableau 2 ● Encours moyens des avances octroyées par l’ACOSS
 
 | Encours moyen des avances, en Md€ | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -1403,9 +1327,9 @@ Tableau 2 ● Encours moyens des avances octroyées par l’ACOSS
 | CNRACL | 0,0 | 0,0 | 0,0 | 0,0 |
 | CPRP SNCF | 0,0 | 0,0 | 0,0 | 0,0 |
 | Ensemble | 3,2 | 3,7 | 3,9 | 3,9 |
-<!-- /tableau -->
 
-Source : ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 Construction de l’indicateur Les données nécessaires au renseignement des items suivis dans le cadre de cet indicateur sont fournies par l’ACOSS. Jusqu’en 2010, le taux moyen annuel de financement présenté dans le tableau était déterminé en rapportant les frais financiers nets au solde moyen du compte ACOSS (avant financements externes) selon la convention de la base monétaire, c’est-à-dire sur une base de nombre de jours de 360. À partir de 2011, il est calculé de la même manière mais sur une base de 365 jours. Le taux moyen annuel d’emprunt est déterminé en rapportant les seules charges débitrices (sans tenir compte des intérêts créditeurs par ailleurs enregistrés dans le cadre de la politique de placement des excédents ponctuels de trésorerie) aux montants totaux empruntés sur une base de nombre de jours exacte de 360. Précisions méthodologiques Le taux moyen annuel servant de base de comparaison est la moyenne de l’European over night interest average (Eonia) journalier pondéré des avances mobilisées chaque jour par l’ACOSS. Il est calculé comme le rapport entre la somme des produits des emprunts journaliers par le taux journalier et la somme des emprunts.
 
@@ -1413,7 +1337,6 @@ Construction de l’indicateur Les données nécessaires au renseignement des it
 
 <!-- p. 69 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 69 -->
 
 ### 2.3. Suivre la compensation par l’État des dispositifs supportés pour son compte par la Sécurité sociale
 
@@ -1421,19 +1344,17 @@ Finalité L’indicateur permet de rendre compte de la mise en œuvre du princip
 
 Résultats Le taux de couverture des exonérations compensées est présenté ci-dessous :
 
-##### Tableau 1 ● Montant des exonérations compensées
-
 <!-- tableau id=p069-t315 pages=69 -->
-Tableau 1 ● Montant des exonérations compensées
+- **Titre** : Tableau 1 ● Montant des exonérations compensées
 
 | Milliards d'euros | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Exonérations * | 3,1 | 3,2 | 3,1 | 3,4 | 3,6 | 6,2 | 6,6 | 5,7 |
 | Remboursements de l’État prévu en LFI ** | 3,1 | 3,0 | 3,1 | 3,5 | 3,8 | 6,2 | 6,1 | 5,9 |
 | Remboursements de l’État réalisés *** | 2,8 | 3,1 | 2,9 | 3,3 | 3,6 | 6,1 | 6,3 | 5,9 |
-<!-- /tableau -->
 
-Sources : Régimes de base. * Montants d'exonération constatés au cours de l'exercice, calculés en comptabilité de caisse. ** Montants des dotations retenues en loi de finances initiale (LFI) de l’année. *** Montants des compensations d’exonérations effectivement versées aux régimes de base (montants figurant dans l’état semestriel des montants restant dus par l’État aux régimes obligatoires de base), correspondant aux versements effectués sur les dotations votées en LFI et les abondements éventuels votés en loi de finances rectificative (LFR). Cet indicateur ne prend pas en compte la compensation par affectation de recettes fiscales pour la baisse de la cotisation maladie des exploitants agricoles.
+- **Source** : Régimes de base. * Montants d'exonération constatés au cours de l'exercice, calculés en comptabilité de caisse. ** Montants des dotations retenues en loi de finances initiale (LFI) de l’année. *** Montants des compensations d’exonérations effectivement versées aux régimes de base (montants figurant dans l’état semestriel des montants restant dus par l’État aux régimes obligatoires de base), correspondant aux versements effectués sur les dotations votées en LFI et les abondements éventuels votés en loi de finances rectificative (LFR). Cet indicateur ne prend pas en compte la compensation par affectation de recettes fiscales pour la baisse de la cotisation maladie des exploitants agricoles.
+<!-- /tableau -->
 
 ##### Graphique 1 ● Taux de couverture des exonérations compensées
 
@@ -1441,31 +1362,27 @@ Sources : Régimes de base. Le taux de couverture des exonérations à compenser
 
 <!-- p. 70 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 70 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 71 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 71 -->
 
 #### 2.3.2. Taux de couverture instantané des dépenses de prestations
 
 Finalité Le présent indicateur fournit le niveau de compensation financière, par l’État, de certaines mesures ayant un impact sur les dépenses ou les recettes de la sécurité sociale et évalue le « taux de couverture » qui découle de ces dotations financières de l’État à la sécurité sociale. L’objectif est d’atteindre un taux de couverture de 100 %. Résultats Le taux de couverture des prestations est présenté ci-dessous :
 
-##### Tableau 1 ● Taux de couverture instantané des dépenses de prestations
-
 <!-- tableau id=p071-t176 pages=71 -->
-Tableau 1 ● Taux de couverture instantané des dépenses de prestations
+- **Titre** : Tableau 1 ● Taux de couverture instantané des dépenses de prestations
 
 | Prestations (en Md€)* | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût des mesures(**) | 19,3 | 19,8 | 20,9 | 26,3 | 33,2 | 34,6 | 34,4 | 38,9 |
 | Remboursements de l’État prévus en LFI (***) | 19,5 | 19,7 | 20,4 | 25,6 | 29,3 | 33,3 | 33,8 | 34,7 |
 | Remboursements de l’État réalisés (****) | 19,3 | 19,7 | 20,6 | 25,8 | 32,6 | 34,3 | 34,3 | 38,8 |
-<!-- /tableau -->
 
-Source : DSS. Champ : tous régimes de base. (*) Périmètre retenu pour le calcul : AAH, ASI, AME, FNSA, Prime d’activité (depuis 2016), FNAL, ALT. Ces dépenses représentaient en 2016, 99 % de l'ensemble des dépenses de prestations gérées pour le compte de l'État. (**) Montants des dépenses exécutées de prestations gérées pour le compte de l’État au cours de cet exercice. (***) Montants des dotations ouvertes en LFI. (****) Montants des versements aux régimes effectués par l'État au titre de l'exercice comprenant les versements faits en application de la loi de finances rectificative (LFR) de l’année.
+- **Source** : DSS. Champ : tous régimes de base. (*) Périmètre retenu pour le calcul : AAH, ASI, AME, FNSA, Prime d’activité (depuis 2016), FNAL, ALT. Ces dépenses représentaient en 2016, 99 % de l'ensemble des dépenses de prestations gérées pour le compte de l'État. (**) Montants des dépenses exécutées de prestations gérées pour le compte de l’État au cours de cet exercice. (***) Montants des dotations ouvertes en LFI. (****) Montants des versements aux régimes effectués par l'État au titre de l'exercice comprenant les versements faits en application de la loi de finances rectificative (LFR) de l’année.
+<!-- /tableau -->
 
 ##### Graphique 1 ● Taux de couverture instantané des dépenses de prestations
 
@@ -1475,16 +1392,13 @@ Source : DSS. Champ : tous régimes de base. Les versements de l’État retenus
 
 <!-- p. 72 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 72 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 2.3.3. Situation nette de l’État vis-à-vis de la Sécurité sociale
 
 Finalité L’indicateur présente la « situation nette » de l'État vis-à-vis des organismes de sécurité sociale au 31 décembre de chacun des exercices concernés (le premier état semestriel a été établi au titre des dettes au 31 décembre 2006) en volume. La « situation nette » correspond aux sommes restant dues après déduction des versements éventuels de l'État intervenus pour apurer les dettes des exercices précédents, notamment en application de dispositions de lois de finances rectificatives. L’objectif fixé est que l'État n’ait pas de dette envers la Sécurité sociale. Résultats L’évolution de l’indicateur est présentée à travers le tableau ci-dessous :
 
-##### Tableau 1 ● Évolution du montant de la situation nette de l’État vis-à-vis de la Sécurité sociale par régime
-
 <!-- tableau id=p072-t169 pages=72 -->
-Tableau 1 ● Évolution du montant de la situation nette de l’État vis-à-vis de la Sécurité sociale par régime
+- **Titre** : Tableau 1 ● Évolution du montant de la situation nette de l’État vis-à-vis de la Sécurité sociale par régime
 
 | en M€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1498,15 +1412,14 @@ Tableau 1 ● Évolution du montant de la situation nette de l’État vis-à-vi
 | SSI (ex-RSI) | 30 | -25 | 107 | 110 | -11 | 16 | 46 | 56 | 1 | -1 |  |
 | Autres | 3 | -14 | 40 | -21 | -32 | -33 | 101 | 118 | 44 | -5 |  |
 | Total tous régimes | -492 | -189 | -244 | 202 | 104 | 59 | 371 | 621 | 871 | 743 |  |
-<!-- /tableau -->
 
-Source : états semestriels au 31 décembre actualisés au 30 juin de l’année suivante. Note de lecture : En 2012, l’ État avait une créance de 244 millions d’euros envers la Sécurité sociale, en 2019 une dette de 743 millions. La situation nette de l’État vis-à-vis de la Sécurité sociale s’est nettement améliorée à compter de 2010 par rapport à la période précédente et s’est révélée proche de l’équilibre jusqu’en 2015. Néanmoins, depuis 2016, la dette de l’État a crû assez fortement et s’élève à 743 M€ à fin 2019, après un léger recul par rapport à 2018 (871 M€). À noter que le transfert à l’État de la totalité du financement de l’aide personnelle au logement, effectif au 1er janvier 2015, et la dynamique de certaines dépenses de prestations dont notamment l’allocation aux adultes handicapées (AAH) ont conduit à une augmentation sensible des flux financiers entre l’État et la Sécurité sociale, qui ont été portés à 33 Md€ en 2015. Cette dynamique a été amplifiée en 2016 avec le transfert à l’État de l’allocation de logement familiale (+4 Md€) et la création de la prime d’activité au 1er janvier 2016 (+2,6 Md€), portant les dépenses de 33 Md€ à 41 Md€. Cette augmentation des flux s’est poursuivie en 2017, par l’entrée dans le champ de la compensation de nouvelles exonérations telles que les exonérations relatives aux associations intermédiaires, aux ateliers et chantiers d’insertion, à l’aide aux chômeurs créant ou reprenant une entreprise (ACCRE), ainsi que des dispositifs relatifs aux aides à domicile, pour un total de 1,9 Md€. En 2019, les flux financiers entre l’État et la sécurité sociale ont augmenté par rapport à 2017 et 2018 (44 Md€) pour atteindre 48 Md€. Cette hausse se concentre principalement sur les dépenses de prestations (39 Md€ en 2019 contre 34 Md€ en 2018) et concerne plus particulièrement la prime d’activité, en lien avec sa montée en charge (5,6 Md€ en 2018 contre 9,6 Md€ en 2019). Cette dette se concentre principalement sur la Caisse nationale des allocations familiales (693 M€ à fin 2019 contre 550 M€ en 2017) et la Caisse nationale des allocations vieillesse (629 M€ en 2019 contre 68 M€ en 2018). La dégradation de la situation de la CNAF est principalement due au sous-financement de la prime d’activité observé en 2016 et 2017 qui a généré un stock de dette de l’État non résorbé à fin 2019 (305 M€ contre 268 M€ en 2017), et des prestations d’aide au logement, financées par l’État au travers du Fonds national d’aide au logement (FNAL) qui aboutissent à une dette de l’État de 335 M€ à fin 2019. La situation de la Caisse nationale d’assurance vieillesse s’est fortement dégradée. Cette dégradation s’explique d’une part par la forte variation du coût du dispositif d’aide aux chômeurs créateurs repreneurs d'entreprise (ACCRE), de 250 M€ en 2017 à 610 M€ en 2019, ayant rendu complexe l’anticipation de son coût. Elle s’explique également par une mauvaise imputation des versements entre la CNAM et la CNAV fin 2019. À l’inverse, l’État dispose d’une créance de 509 M€ vis-à-vis de la CNAM, essentiellement due à la mesure de déduction forfaitaire pour les particuliers employeurs (188 M€) et à la mauvaise imputation des versements de crédits budgétaires au titre du dispositif ACCRE (240 M€). L’État présente par ailleurs une créance vis-à-vis des régimes agricoles (53 M€) alors qu’une dette de 103 M€ était constatée à fin 2018. Enfin, l’intégration en 2018 de la sécurité sociale des indépendants (SSI, ex-RSI) au régime général a eu pour conséquence de transférer la dette portée jusqu’ici par ce régime. La dette globale de l’État atteint ainsi 0,9 Md€ au titre des prestations. On constate également une dette de l’État au titre des dispositifs d’exonérations compensées par crédits budgétaires de 27 M€ L’État détient par ailleurs toujours une créance importante (0,2 Md€) au titre de dispositifs éteints, pour lesquels aucun financement n’est intervenu en 2019, à l’exception du dispositif associations intermédiaires récemment éteint (11 M€). Construction de l’indicateur Cet indicateur est construit à partir des éléments figurant dans l'état semestriel des sommes restant dues par l'État aux régimes obligatoires de base de sécurité sociale dont la transmission au Parlement est prévue par l’article L.O. 111-10-1 du code de la Sécurité sociale.
+- **Source** : états semestriels au 31 décembre actualisés au 30 juin de l’année suivante. Note de lecture : En 2012, l’ État avait une créance de 244 millions d’euros envers la Sécurité sociale, en 2019 une dette de 743 millions. La situation nette de l’État vis-à-vis de la Sécurité sociale s’est nettement améliorée à compter de 2010 par rapport à la période précédente et s’est révélée proche de l’équilibre jusqu’en 2015. Néanmoins, depuis 2016, la dette de l’État a crû assez fortement et s’élève à 743 M€ à fin 2019, après un léger recul par rapport à 2018 (871 M€). À noter que le transfert à l’État de la totalité du financement de l’aide personnelle au logement, effectif au 1er janvier 2015, et la dynamique de certaines dépenses de prestations dont notamment l’allocation aux adultes handicapées (AAH) ont conduit à une augmentation sensible des flux financiers entre l’État et la Sécurité sociale, qui ont été portés à 33 Md€ en 2015. Cette dynamique a été amplifiée en 2016 avec le transfert à l’État de l’allocation de logement familiale (+4 Md€) et la création de la prime d’activité au 1er janvier 2016 (+2,6 Md€), portant les dépenses de 33 Md€ à 41 Md€. Cette augmentation des flux s’est poursuivie en 2017, par l’entrée dans le champ de la compensation de nouvelles exonérations telles que les exonérations relatives aux associations intermédiaires, aux ateliers et chantiers d’insertion, à l’aide aux chômeurs créant ou reprenant une entreprise (ACCRE), ainsi que des dispositifs relatifs aux aides à domicile, pour un total de 1,9 Md€. En 2019, les flux financiers entre l’État et la sécurité sociale ont augmenté par rapport à 2017 et 2018 (44 Md€) pour atteindre 48 Md€. Cette hausse se concentre principalement sur les dépenses de prestations (39 Md€ en 2019 contre 34 Md€ en 2018) et concerne plus particulièrement la prime d’activité, en lien avec sa montée en charge (5,6 Md€ en 2018 contre 9,6 Md€ en 2019). Cette dette se concentre principalement sur la Caisse nationale des allocations familiales (693 M€ à fin 2019 contre 550 M€ en 2017) et la Caisse nationale des allocations vieillesse (629 M€ en 2019 contre 68 M€ en 2018). La dégradation de la situation de la CNAF est principalement due au sous-financement de la prime d’activité observé en 2016 et 2017 qui a généré un stock de dette de l’État non résorbé à fin 2019 (305 M€ contre 268 M€ en 2017), et des prestations d’aide au logement, financées par l’État au travers du Fonds national d’aide au logement (FNAL) qui aboutissent à une dette de l’État de 335 M€ à fin 2019. La situation de la Caisse nationale d’assurance vieillesse s’est fortement dégradée. Cette dégradation s’explique d’une part par la forte variation du coût du dispositif d’aide aux chômeurs créateurs repreneurs d'entreprise (ACCRE), de 250 M€ en 2017 à 610 M€ en 2019, ayant rendu complexe l’anticipation de son coût. Elle s’explique également par une mauvaise imputation des versements entre la CNAM et la CNAV fin 2019. À l’inverse, l’État dispose d’une créance de 509 M€ vis-à-vis de la CNAM, essentiellement due à la mesure de déduction forfaitaire pour les particuliers employeurs (188 M€) et à la mauvaise imputation des versements de crédits budgétaires au titre du dispositif ACCRE (240 M€). L’État présente par ailleurs une créance vis-à-vis des régimes agricoles (53 M€) alors qu’une dette de 103 M€ était constatée à fin 2018. Enfin, l’intégration en 2018 de la sécurité sociale des indépendants (SSI, ex-RSI) au régime général a eu pour conséquence de transférer la dette portée jusqu’ici par ce régime. La dette globale de l’État atteint ainsi 0,9 Md€ au titre des prestations. On constate également une dette de l’État au titre des dispositifs d’exonérations compensées par crédits budgétaires de 27 M€ L’État détient par ailleurs toujours une créance importante (0,2 Md€) au titre de dispositifs éteints, pour lesquels aucun financement n’est intervenu en 2019, à l’exception du dispositif associations intermédiaires récemment éteint (11 M€). Construction de l’indicateur Cet indicateur est construit à partir des éléments figurant dans l'état semestriel des sommes restant dues par l'État aux régimes obligatoires de base de sécurité sociale dont la transmission au Parlement est prévue par l’article L.O. 111-10-1 du code de la Sécurité sociale.
+<!-- /tableau -->
 
 ###### Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 73 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 73 -->
 
 ### 2.4. Garantir la neutralité des relations financières de la Sécurité sociale et de ses partenaires
 
@@ -1521,7 +1434,7 @@ Finalité Le principe de neutralité en trésorerie des relations financières e
 -le Fonds de Solidarité Vieillesse (FSV) au titre de la prise en charge du minimum vieillesse, des majorations de pension pour enfants et conjoints à charge, du minimum contributif et de la validation de trimestres pour les périodes de chômage et d'arrêts de travail.
 
 <!-- tableau id=p073-t345 pages=73 -->
-Tableau 1 ● Indicateurs sur la neutralité des relations financières de l’ACOSS et de ses partenaires
+- **Titre** : Tableau 1 ● Indicateurs sur la neutralité des relations financières de l’ACOSS et de ses partenaires
 
 | Partenaire | JDE (jours) › 2017 | JDE (jours) › 2018 | JDE (jours) › 2019 | Coût ACOSS (M€) › 2017 | Coût ACOSS (M€) › 2018 | Coût ACOSS (M€) › 2019 | Impact profil (Md€) › 2017 | Impact profil (Md€) › 2018 | Impact profil (Md€) › 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1532,9 +1445,9 @@ Tableau 1 ● Indicateurs sur la neutralité des relations financières de l’A
 | Départements | -18 | -20 | -19 | -3,5 | -4,2 | -3,8 | -0,5 | -0,6 | -0,6 |  |
 | FSV | -148 | -183 | -253 | -61,5 | -77,9 | -88,3 | -8,3 | -11,2 | -13,0 |  |
 | Total |  |  |  | -67,5 | -82,3 | -93,2 | -8,7 | -11,3 | -13,3 |  |
-<!-- /tableau -->
 
-Source : ACOSS Note de précision du tableau : la stricte neutralité se traduirait par des valeurs ‘zéro’ pour les trois paramètres (JDE, coût ACOSS, impact profil) ;
+- **Source** : ACOSS Note de précision du tableau : la stricte neutralité se traduirait par des valeurs ‘zéro’ pour les trois paramètres (JDE, coût ACOSS, impact profil) ;
+<!-- /tableau -->
 
 - les flux État ont été versés en moyenne avec 3 jours d'écart (JDE) d'avance (signe +) en 2019 entraînant une amélioration du solde journalier moyen de l'ACOSS de + 0,3 Md€ et des produits financiers de 1,1 M€ ;
 
@@ -1548,7 +1461,6 @@ Source : ACOSS Note de précision du tableau : la stricte neutralité se traduir
 
 <!-- p. 74 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 74 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Sur les exercices 2010 et antérieurs, la dette de l’État se traduisait pour l’ACOSS par une mobilisation complémentaire de financements afin d’équilibrer sa trésorerie (cf. graphique sur l’impact quotidien des écarts à la neutralité sur le profil de trésorerie de l’ACOSS sur la période 2005-2019). Cette situation concernant l’État est en très nette amélioration depuis 2011 par rapport aux exercices 2010 et antérieurs (cf. graphique sur l’évolution des dettes sur la période 2005-2019), ce qui résulte notamment des évolutions suivantes :
 
@@ -1562,7 +1474,6 @@ Source : ACOSS
 
 <!-- p. 75 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 75 -->
 
 ##### Graphique 2 ● Évolution des dettes
 
@@ -1578,14 +1489,13 @@ Source : ACOSS Note de lecture : le graphique met en évidence la dette de l’�
 
 <!-- p. 76 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 76 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 2.4.2. Neutralité des relations financières de la CCMSA et de ses partenaires
 
 Finalité le principe de neutralité en trésorerie des relations financières entre l’État et la sécurité sociale est posé par l’article L. 139-2 du code de la sécurité sociale. De façon générale, il y a neutralité financière quand les dépenses (ou pertes de cotisations) opérées par les régimes agricoles (exploitants et salariés) pour le compte d’un partenaire et leur remboursement par ce même partenaire ont lieu le même jour pour le même montant. L’indicateur permet d’évaluer l’écart à cette neutralité financière stricte des flux échangés avec un partenaire, en termes d’impact sur le profil de trésorerie et sur le résultat financier de la MSA. Il permet également d’apprécier l’évolution du comportement de paiement des contreparties générant cet écart, exprimée en jours d’écart. Résultats le tableau suivant retrace, pour le régime des exploitants agricoles et pour le régime des salariés agricoles, les écarts à la neutralité financière des principaux partenaires de ces régimes (État et FSV) :
 
 <!-- tableau id=p076-t216 pages=76 -->
-Tableau 1 ● Ecarts à la neutralité financière des principaux partenaires pour les régime des exploitants et salariés agricoles
+- **Titre** : Tableau 1 ● Ecarts à la neutralité financière des principaux partenaires pour les régime des exploitants et salariés agricoles
 
 | Partenaires | Jours d’écarts › 2017 | Jours d’écarts › 2018 | Jours d’écarts › 2019 | Coût MSA capitalisé (en M€) › 2017 | Coût MSA capitalisé (en M€) › 2018 | Coût MSA capitalisé (en M€) › 2019 | Impact Profil (en M€) › 2017 | Impact Profil (en M€) › 2018 | Impact Profil (en M€) › 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1605,9 +1515,9 @@ Tableau 1 ● Ecarts à la neutralité financière des principaux partenaires po
 | FSV | 72,4 | 37,5 | -32,4 | 0 | 0 | 0,03 | 20,8 | 10,3 | -12,6 |  |
 | › FSV salariés | 61,3 | 21 | -22,8 | 0 | 0 | 0,03 | 11,8 | 3,9 | -5,8 |  |
 | › FSV exploitants | 95 | 72,7 | -50,5 | 0 | 0 | 0 | 9 | 6,4 | -6,8 |  |
-<!-- /tableau -->
 
-Note : le tableau ci-dessus est exprimé :
+- **Note** : le tableau ci-dessus est exprimé :
+<!-- /tableau -->
 
 - hors exonérations non compensées et hors allègements généraux de cotisations.
 
@@ -1617,7 +1527,6 @@ Note : le tableau ci-dessus est exprimé :
 
 <!-- p. 77 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 77 -->
 
 Construction de l’indicateur il y a neutralité financière quand les dépenses opérées ou les pertes de cotisations subies par les régimes agricoles au titre d’un partenaire et leur remboursement par ce même partenaire ont lieu le même jour pour le même montant. Ce jour est la date de référence ; celle-ci peut différer de la date réglementaire (ou conventionnelle). Quand la neutralité financière n’est pas strictement respectée, la CCMSA emprunte auprès d’un pool bancaire ou mobilise ses fonds propres. Cette sur-mobilisation (ou, symétriquement, ce moindre emprunt dans le cas d’une anticipation de paiement) a un impact sur les intérêts supportés par les régimes agricoles. Le coût en termes d’intérêts d’emprunt, valorisé au taux de financement moyen annuel de la CCMSA, est évalué en fonction de la « sur-mobilisation » imputable au retard de paiement. Les variables retenues pour mesurer le principe de neutralité financière entre la CCMSA et chaque partenaire sont les suivantes :
 
@@ -1633,7 +1542,6 @@ de fonds ;
 
 <!-- p. 78 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 78 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 2.5. Réduire la dette des organismes de sécurité sociale
 
@@ -1641,10 +1549,8 @@ de fonds ;
 
 Finalité Assurer le suivi de la dette globale de la sécurité sociale sur le champ des régimes de base, du FSV, de la Cades et du Fonds de réserve pour les retraites (FRR) en retraçant les dettes financières essentiellement portées par l’ACOSS et la Cades, ainsi que les actifs financiers principalement constitués des actifs du FRR. Résultats L’évolution de l’endettement financier net de la Sécurité sociale reflète l’évolution du passif net ou dette de la Sécurité sociale.
 
-##### Tableau 1 ● Montant de la dette reprise par la Cades et montant restant à amortir
-
 <!-- tableau id=p078-t197 pages=78 -->
-Tableau 1 ● Montant de la dette reprise par la Cades et montant restant à amortir
+- **Titre** : Tableau 1 ● Montant de la dette reprise par la Cades et montant restant à amortir
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1655,9 +1561,9 @@ Tableau 1 ● Montant de la dette reprise par la Cades et montant restant à amo
 | dont FRR | 31,2 | 33,9 | 32,9 | 33,8 | 33,9 | 35,9 | 32,8 | 34,5 | 35,0 | 31,8 | 32,3 |  |
 | Endettement financier net | -76,3 | -96 | -111,2 | -116,2 | -118 | -121,3 | -120,8 | -118,0 | -102,9 | -86,8 | -74,6 |  |
 | variation N-1/N | - | -19,7 | -15,2 | -5 | -1,8 | -3,3 | 0,5 | 2,8 | 15,1 | 16,1 | 12,2 |  |
-<!-- /tableau -->
 
-Notes : Les dettes ACOSS et Cades sont celles représentées par un titre, l'actif FRR renvoie aux valeurs mobilières et titres de placement. L’endettement net correspond à la différence entre le passif financier et l’actif financier
+- **Note** : Les dettes ACOSS et Cades sont celles représentées par un titre, l'actif FRR renvoie aux valeurs mobilières et titres de placement. L’endettement net correspond à la différence entre le passif financier et l’actif financier
+<!-- /tableau -->
 
 ##### Graphique 1 ● Endettement financier de la Sécurité sociale
 
@@ -1701,7 +1607,6 @@ Source : Accoss. Après la forte dégradation consécutive à la crise économiq
 
 <!-- p. 79 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 79 -->
 
 Construction de l’indicateur L’endettement financier net de la Sécurité sociale est calculé sur le champ des régimes de base, du FSV, de la Cades et du FRR. Il correspond à la différence entre les passifs financiers ou dettes financières essentiellement portés par la Cades et l’ACOSS, et qui représente le cumul des déficits passés restant à financer, et les actifs financiers placés ou détenus en trésorerie, essentiellement constitués des actifs du FRR. Il ne tient pas compte des immobilisations, des capitaux propres négatifs (même si l’endettement financier destiné à financer la dette lui correspond en partie), des provisions pour risque et charge, et enfin des actifs et passifs circulant. Il reflète ainsi une partie de la situation bilantielle ou patrimoniale des régimes obligatoires de base et des organismes concourant à leur financement, à l’amortissement de leur dette ou à la mise en réserve de recettes à leur profit. Cette situation est présentée de manière exhaustive dans le tableau patrimonial présenté dans l’annexe A à la loi de financement de la sécurité sociale et commentée dans l’annexe 4 au projet de loi de financement de la Sécurité sociale. Précisions méthodologiques Il a été choisi d’isoler les dettes financières de l’ACOSS et de la Cades ainsi que les actifs financiers du FRR. Il est à noter que les dettes de l’ACOSS et de la Cades sont celles représentées par un titre, à savoir des emprunts obligataires ou assimilés et autres titres de créance négociables comme des billets de trésorerie ou des euro commercial papers. Il n’est donc pas tenu compte des dettes de l’ACOSS et de la Cades à l’égard d’établissements de crédit comme la Caisse des dépôts et consignations, ni des dépôts de l’ACOSS ni des autres passifs, à savoir essentiellement les dépôts de garantie reçus par la Cades. Par ailleurs, l’actif financier du FRR correspond aux valeurs mobilières et titres de placement détenus par le FRR mais n’intègre pas son encours bancaire.
 
@@ -1709,7 +1614,6 @@ Construction de l’indicateur L’endettement financier net de la Sécurité so
 
 <!-- p. 80 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 80 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 2.5.2. Dette reprise par la Cades, montant restant à amortir, amortissements annuels et intérêts versés par la Cades
 
@@ -1717,10 +1621,8 @@ Construction de l’indicateur L’endettement financier net de la Sécurité so
 
 Depuis la prise en compte des dispositions des lois organique et ordinaire relatives à la dette sociale et à l’autonomie du 7 août 20201 qui ont organisé la reprise d’une dette par la Cades d’un montant de 136 Md€ (cf. infra), les perspectives d’extinction de la dette s’établissent désormais à 2033 (cf. indicateur n°2-5-3). À fin 2019, le montant de la dette portée restant à amortir s’élevait à 89,1 Md€, pour un montant de dette transférée de 260,5 Md€ depuis la création de la caisse. Les ressources de la caisse ayant quasiment doublé à la suite des mesures prises en LFSS pour 2011, et les charges d’intérêts se maintenant à un niveau bas, le ratio dette amortie/ressources affectées a atteint, pour les exercices à 2010-2019, un niveau nettement supérieur à celui observé précédemment, les perspectives d’extinction de la dette s’établissaient à 2024. À fin 2020, tenant compte du décret n° 2020-1074 du 19 août 2020 qui a prévu le transfert de 20 Md€ à la CADES au titre des déficits passés de la branche maladie du régime général, du FSV, de la branche vieillesse du régime des non-salariés agricoles, le montant de dette transférée s’élèverait à 280,5 Md€, la dette restant à amortir s’élèverait à 93,2 Md€. Finalité Le suivi du montant de la dette sociale portée par la Cades permet d’apprécier l’évolution du niveau d’endettement de la Sécurité sociale, pour la part de la dette sociale dont le financement est assuré en recourant à des emprunts à moyen et long termes. Résultats
 
-##### Tableau 1 ● Montant de la dette sociale portée par la Cades
-
 <!-- tableau id=p080-t320 pages=80 -->
-Tableau 1 ● Montant de la dette sociale portée par la Cades
+- **Titre** : Tableau 1 ● Montant de la dette sociale portée par la Cades
 
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1728,9 +1630,9 @@ Tableau 1 ● Montant de la dette sociale portée par la Cades
 | transférée à la Cades | en pts de PIB | 7,1 | 6,7 | 9,8 | 10 | 10,24 | 10,60 | 10,86 | 11,78 | 11,37 | 10,50 | 10,74 | 12,60 |  |
 | Montant de la dette portée restant à amortir en fin | en Md€ | 91,8 | 86,7 | 142,8 | 137,5 | 132,7 | 130,2 | 126,7 | 135,8 | 120,8 | 105,3 | 89,1 | 93,2 | Extinction |
 | d'année | en pts de PIB | 4,8 | 4,3 | 6,9 | 6,6 | 6,27 | 6,08 | 5,81 | 6,14 | 5,27 | 4,20 | 3,67 | 4,19 |  |
-<!-- /tableau -->
 
-Source : Cades. En 2020, les lois organique et ordinaire relatives à la dette sociale et à l’autonomie ont organisé un nouveau schéma de reprise de dette à hauteur de 136 Md€ dont :
+- **Source** : Cades. En 2020, les lois organique et ordinaire relatives à la dette sociale et à l’autonomie ont organisé un nouveau schéma de reprise de dette à hauteur de 136 Md€ dont :
+<!-- /tableau -->
 
 -31 Md€ au titre des déficits cumulés au 31 décembre 2019 de la branche maladie du régime général, du FSV, de la branche vieillesse du régime des non-salariés agricoles ainsi que de la caisse nationale de retraites des agents des collectivités locales (CNRACL) ; - 92 Md€ permettant de couvrir les déficits prévisionnels des exercices 2020 à 2023 des branches du régime général – à l’exception de la branche accidents du travail et maladies professionnelles – ainsi que la branche vieillesse du régime des non-salariés agricoles ; - 13 Md€ correspondant à la couverture d’un tiers des emprunts contractés au 31 décembre 2019 par les établissements de santé relevant du service public hospitalier. En application de ces lois, le décret n° 2020-1074 du 19 août 2020 a organisé une première reprise de 20 Md€ pour l’année 2020 au titre des déficits passés de la branche maladie du régime général (10,2 Md€), du FSV (6,2 Md€), de la branche vieillesse du régime des non-salariés agricoles (3,6 Md€). Afin de faire face à cette nouvelle reprise, l’horizon d’amortissement de la CADES a été prolongé jusqu’en 2033. L’affectation de recettes à la CADES a en conséquence été modifiée : à compter de 2025, le versement en provenance du FRR sera diminué et s’élèvera à 1,45 Md€. Parallèlement, à compter de 2024, la fraction de toutes les assiettes de contribution sociale généralisée (CSG) – à l’exception de celle sur le produit des jeux – sera diminuée de 0,15 point à compter de 2024 (soit 0,45 contre 0,60 auparavant). Dans ces conditions, la capacité prévisionnelle d’amortissement de la Cades est estimée à 15,9 Md€ en 2020, soit une diminution de 0,4 Md€ par rapport au résultat obtenu en 2019. Ces différents éléments conduisent à estimer le montant de dette amortie par la Cades à 187,3 Md€ à fin 2020 soit une fraction égale à 66,8 % de la dette qui lui a été transférée depuis sa création. Le stock de dette restant à amortir à fin 2020 serait de 93,2 Md€. Le graphique suivant retrace l’évolution du montant de la dette reprise et de la dette d’ores et déjà amortie par la Cades depuis sa création.
 
@@ -1738,7 +1640,6 @@ Source : Cades. En 2020, les lois organique et ordinaire relatives à la dette s
 
 <!-- p. 81 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 81 -->
 
 ##### Graphique 1 ● Évolution de la dette reprise par la Cades depuis sa création (montants cumulés)
 
@@ -1746,16 +1647,13 @@ Source : Cades. En 2020, les lois organique et ordinaire relatives à la dette s
 
 <!-- p. 82 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 82 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Amortissements annuels et intérêts versés par la Cades
 
 Finalité Les ressources propres de la Cades lui permettent d’une part de payer les intérêts dus sur la dette reprise et, d’autre part, d’amortir progressivement le principal. Cet indicateur a pour objet d’apprécier l’effectivité de l’amortissement de la dette sociale, en rapprochant les montants amortis et le montant des intérêts versés par la Cades au cours d’un même exercice. Résultats Les montants de la dette amortie par la Cades et des intérêts versés sont présentés dans le tableau suivant.
 
-##### Tableau 2 ● Amortissements annuels et intérêts versés par la Cades
-
 <!-- tableau id=p082-t168 pages=82 -->
-Tableau 2 ● Amortissements annuels et intérêts versés par la Cades
+- **Titre** : Tableau 2 ● Amortissements annuels et intérêts versés par la Cades
 
 | en Md€ › Montant des ressources affectées Intérêts versés par la Cades Montant de la dette amortie | 2009 › 8,1 2,8 5,3 | 2010 › 8,2 3 5,1 | 2011 › 15,5 3,8 11,7 | 2012 › 16 4,1 11,9 | 2013 › 15,8 3,4 12,4 | 2014 › 16 3,2 12,7 | 2015 › 16,5 2,7 13,5 | 2016 › 16,8 2,3 14,4 | 2017 › 17,2 2,2 15 | 2018 › 17,7 2,2 15,4 | 2019 › 18,3 2,0 16,2 | 2020 (p) › 17,4 1,6 15,9 | Objectif › Augmentation du ratio dette amortie/ ressources |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1764,10 +1662,8 @@ Tableau 2 ● Amortissements annuels et intérêts versés par la Cades
 
 (p) : montants prévisionnels. Source : Cades. Le montant de la dette amortie chaque année ne dépend pas uniquement du rendement des recettes affectées à la Cades. Plusieurs paramètres entrent en jeu, notamment le stock de la dette figurant au passif de la caisse et l’évolution des taux d’intérêt. Les reprises de dette prévues par la LFSS pour 2009, puis par la LFSS pour 2011 ont conduit, comme expliqué plus haut, au quasi doublement des recettes de la caisse. En conséquence et depuis 2011, le ratio dette amortie / ressources affectées est supérieur à 70 % et atteint plus de 88,5 %5 % en 2019. Il devrait atteindre 91,4 %4 % en 2020. Ces résultats sont la conséquence de la stabilité des ressources de la caisse, associée à la faiblesse des intérêts qu’elle a versés pour financer la dette reprise. En effet, le niveau historiquement bas des taux d’intérêt a permis d’améliorer significativement ses conditions de refinancement sur les marchés. Cette faiblesse relative de ses charges est également visible dans le tableau ci-après, qui retrace l’évolution de la somme des intérêts versés par la Cades depuis sa création, rapportée au montant total de la dette amortie.
 
-##### Tableau 3 ● Ratio intérêts versés/dette amortie par la Cades depuis sa création (en cumulé)
-
 <!-- tableau id=p082-t400 pages=82 -->
-Tableau 3 ● Ratio intérêts versés/dette amortie par la Cades depuis sa création (en cumulé)
+- **Titre** : Tableau 3 ● Ratio intérêts versés/dette amortie par la Cades depuis sa création (en cumulé)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1780,23 +1676,20 @@ Tableau 3 ● Ratio intérêts versés/dette amortie par la Cades depuis sa cré
 
 <!-- p. 83 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 83 -->
 
 #### 2.5.3. Perspectives d’extinction de la dette sociale de la Cades
 
 Finalité Ce sous-indicateur permet d’apprécier l’évolution de la durée nécessaire à l’amortissement complet de la dette sociale dont le refinancement a été confié à la Cades. Résultats Sur la base des ressources dont elle dispose et de la dette lui restant à amortir, la Cades est en mesure de réaliser, via son modèle de gestion actif – passif présenté plus bas, différentes simulations d’extinction de la dette sociale, dont les résultats sont retranscrits dans le tableau suivant :
 
-##### Tableau 1 ● Perspectives d’extinction de la dette sociale de la Cades
-
 <!-- tableau id=p083-t159 pages=83 -->
-Tableau 1 ● Perspectives d’extinction de la dette sociale de la Cades
+- **Titre** : Tableau 1 ● Perspectives d’extinction de la dette sociale de la Cades
 
 |  | 5% des scénarios les plus favorables | Scénario médian | 5% des scénarios les plus défavorables | Objectif |
 | --- | --- | --- | --- | --- |
 | Date d’extinction prévisionnelle de la Cades | 2035 | 2033 | 2032 | Non report de la date d’extinction de la dette portée par la Cades |
-<!-- /tableau -->
 
-Source : Cades. Le tableau ci-dessus montre que, dans le scenario médian, en intégrant la reprise de 136 Md€ prévue dans les lois d’août 2020, la CADES aura amorti l’intégralité de la dette qui lui aura été transférée au cours de l’année 2033. Selon le scenario le plus optimiste, dit « à 5 % de risque », la CADES pourrait amortir l’intégralité de la dette en 2032, contre 2035 pour le scénario le plus pessimiste dit à « 95 % » de risque. Ces résultats indiquent que les ressources transférées à la Cades par les lois de financement de la sécurité sociale (LFSS) pour 2011, 2012 et 2019 ainsi que par la loi du 7 août 2020 relative à la dette sociale et à l’autonomie1 sont suffisamment robustes pour garantir, en prévision, le respect par la caisse de son calendrier d’amortissement. Pour mémoire, la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale avait dérogé à la règle fixée dans la LOLFSS de 2005 et autorisé la LFSS pour 2011 à reporter de quatre années, en prévision, la date d’extinction de la caisse. Cet aménagement à titre exceptionnel de la règle organique s’était traduit par un report de la date prévisionnelle d’extinction de la Cades de 2021 à 2025. L’élargissement programmé par la LFSS pour 2014 du schéma de reprise inscrit en LFSS pour 2011, et la reprise anticipée effectuée en application de la LFSS pour 2016 n’ont pas eu pour effet de retarder la date d’extinction de la dette. En revanche, la reprise de 136 Md€ de dette prévue dans les lois du 7 août 2020 relatives à la dette sociale et à l’autonomie ont eu pour effet de repousser l’extinction de la dette sociale à 2033, en affectant les ressources correspondantes à son financement. Les simulations réalisées par la Cades pour définir l’horizon d’extinction de la dette intègrent donc cette nouvelle reprise de dette à partir de 2020. Construction de l’indicateur La Cades présente au passif de son bilan une dette constituée d’un portefeuille d'instruments financiers souscrits par des investisseurs, et, à l'actif de son bilan l’ensemble de ses ressources (0,5 point de CRDS, 0,6 point de CSG, versement annuel de 2,1 Md€ du Fonds de réserve pour les retraites) qui lui permettent de verser les intérêts et d’amortir cette dette. L'activité de la Cades la place en situation de risque d'inadéquation entre l’actif et le passif. Pour pallier ce risque, inhérent à son activité, la Cades a élaboré un modèle de gestion actif-passif à partir duquel elle détermine une stratégie optimale d’amortissement de la dette. Celui-ci procède en deux étapes :
+- **Source** : Cades. Le tableau ci-dessus montre que, dans le scenario médian, en intégrant la reprise de 136 Md€ prévue dans les lois d’août 2020, la CADES aura amorti l’intégralité de la dette qui lui aura été transférée au cours de l’année 2033. Selon le scenario le plus optimiste, dit « à 5 % de risque », la CADES pourrait amortir l’intégralité de la dette en 2032, contre 2035 pour le scénario le plus pessimiste dit à « 95 % » de risque. Ces résultats indiquent que les ressources transférées à la Cades par les lois de financement de la sécurité sociale (LFSS) pour 2011, 2012 et 2019 ainsi que par la loi du 7 août 2020 relative à la dette sociale et à l’autonomie1 sont suffisamment robustes pour garantir, en prévision, le respect par la caisse de son calendrier d’amortissement. Pour mémoire, la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale avait dérogé à la règle fixée dans la LOLFSS de 2005 et autorisé la LFSS pour 2011 à reporter de quatre années, en prévision, la date d’extinction de la caisse. Cet aménagement à titre exceptionnel de la règle organique s’était traduit par un report de la date prévisionnelle d’extinction de la Cades de 2021 à 2025. L’élargissement programmé par la LFSS pour 2014 du schéma de reprise inscrit en LFSS pour 2011, et la reprise anticipée effectuée en application de la LFSS pour 2016 n’ont pas eu pour effet de retarder la date d’extinction de la dette. En revanche, la reprise de 136 Md€ de dette prévue dans les lois du 7 août 2020 relatives à la dette sociale et à l’autonomie ont eu pour effet de repousser l’extinction de la dette sociale à 2033, en affectant les ressources correspondantes à son financement. Les simulations réalisées par la Cades pour définir l’horizon d’extinction de la dette intègrent donc cette nouvelle reprise de dette à partir de 2020. Construction de l’indicateur La Cades présente au passif de son bilan une dette constituée d’un portefeuille d'instruments financiers souscrits par des investisseurs, et, à l'actif de son bilan l’ensemble de ses ressources (0,5 point de CRDS, 0,6 point de CSG, versement annuel de 2,1 Md€ du Fonds de réserve pour les retraites) qui lui permettent de verser les intérêts et d’amortir cette dette. L'activité de la Cades la place en situation de risque d'inadéquation entre l’actif et le passif. Pour pallier ce risque, inhérent à son activité, la Cades a élaboré un modèle de gestion actif-passif à partir duquel elle détermine une stratégie optimale d’amortissement de la dette. Celui-ci procède en deux étapes :
+<!-- /tableau -->
 
 - Il modélise les facteurs principaux qui gouvernent l'évolution d’éléments représentant son bilan d’une manière synthétique. Ces facteurs sont le taux de croissance du produit intérieur brut, le taux d'accroissement de l'indice des prix hors tabac et la courbe des taux d'intérêt. Leur évolution est représentée par un système d'équations dynamiques. Le modèle peut ainsi générer un grand nombre (8 000) de trajectoires de ces facteurs principaux par une méthode de simulation aléatoire dite « méthode de Monte-Carlo » ;
 
@@ -1808,21 +1701,20 @@ Source : Cades. Le tableau ci-dessus montre que, dans le scenario médian, en in
 
 <!-- p. 84 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 84 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 #### 2.5.4. Dette « courante » des organismes de sécurité sociale (non reprise par la Cades)
 
 Finalité Bien qu’elle en constitue la plus grande part, la dette portée par la Cades ne représente actuellement pas l’intégralité de la dette sociale. Le suivi des déficits cumulés des régimes de base non repris par la Cades ou le cas échéant par l’État permet d’apprécier l’évolution du niveau d’endettement de la Sécurité sociale pour la part couverte par le recours à des emprunts de court terme, lesquels ont pour vocation première le financement des décalages frictionnels en trésorerie entre les recettes et les dépenses. Résultats La dette courante des organismes de sécurité sociale évolue en fonction des déficits annuels et du rythme des reprises de dette par la Cades.
 
 <!-- tableau id=p084-t169 pages=84 -->
-Tableau 1 ● Dette «courante» des organismes de Sécurité sociale (non reprise par la Cades)
+- **Titre** : Tableau 1 ● Dette «courante» des organismes de Sécurité sociale (non reprise par la Cades)
 
 | Situation au 31 décembre, en Md€ › Solde cumulé du régime général net des reprises de dette Solde cumulé du FSV net des reprises de dette Solde cumulé du régime des exploitants agricoles* net des reprises de dette | 2013 › -25,8 -2,9 -2,8 | Reprises de dette en 2014 › 7,3 2,7 0,0 | 2014 › -28,2 -3,6 -3,0 | Reprises de dette en 2015 › 6,2 3,8 0,0 | 2015 › -28,9 -3,7 -3,3 | Reprises de dette en 2016 › 19,8 3,8 0,0 | 2016 › -13,2 -3,6 -3,6 | 2017 › -15,4 -6,6 -3,8 | 2018 › -14,8 -8,3 -3,7 | 2019(p) › -16,3 -9,9 -3,6 | Objectif › Solde ositifou p nul |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | -31,5 | 10,0 | -34,8 | 10,0 | -35,9 | 23,6 | -20,3 | -25,7 | -26,8 | -29,8 |  |
-<!-- /tableau -->
 
-Source : DSS (p) : montants prévisionnels.
+- **Source** : DSS (p) : montants prévisionnels.
+<!-- /tableau -->
 
 *La LFSS pour 2009 a intégré financièrement la branche maladie du régime des exploitants agricoles au régime général. Les soldes repris dans le tableau ci-dessus ne concernent que la branche vieillesse. La LFSS pour 2014 a prévu un élargissement du périmètre de la reprise des dettes du régime général votée en LFSS pour 2011 et ramené le dernier exercice repris de 2018 à 2017. Les déficits maladie et famille des exercices 2012 à 2017 pouvaient désormais être également transférés, toujours dans les limites de 10 Md€ par an et de 62 Md€ sur la période prévue en LFSS pour 2011. En cas de dépassement de ces plafonds, la priorité était donnée aux déficits vieillesse. En conséquence, la Cades a repris en 2014, en sus des déficits 2013 de la Cnav et du FSV, la majeure partie du déficit 2012 de la branche maladie. Toujours en conformité avec ce nouveau schéma de reprise de dette, la Cades a repris en 2015, après régularisation des montants transférés en 2014, les déficits vieillesse 2014 de la Cnav et du FSV, le reliquat du déficit maladie pour 2012 et le déficit famille 2012 ainsi qu’une partie des déficits maladie 2013. La LFSS pour 2016 a supprimé le plafond annuel de reprise de dette de 10 Md€, ramené la date du dernier déficit repris à 2015 et ainsi permis la saturation immédiate de l’enveloppe de 62 Md€ prévue par la LFSS pour 2011. Ce nouveau schéma de reprise, dont l’objectif était de profiter du niveau historiquement bas des taux sur les marchés obligataires, a abouti à un transfert anticipé de 23,6 Md€ de déficits du régime général et du FSV à la Cades dès 2016. En l’absence d’une nouvelle opération de reprise de dette, la dette « courante » du régime général, du FSV et de la branche vieillesse du régime des exploitants agricoles atteint 29,8 Md€ en 2019. Le déficit cumulé du régime général s’élève à 16,3 Md€ et le déficit cumulé du FSV à 9,9 Md€. Enfin, le déficit cumulé de la branche vieillesse du régime des exploitants agricoles représente 3,6 Md€.
 
@@ -1832,7 +1724,6 @@ Construction de l’indicateur Le niveau de la dette sociale non reprise par la 
 
 <!-- p. 85 -->
 <!-- entete-page: Objectif n°1 : Revenir progressivement à l’équilibre financier des régimes de base 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 85 -->
 
 #### 2.5.5. Couverture du passif et performance du Fonds de réserve pour les retraites
 
@@ -1844,10 +1735,8 @@ Finalité Le Fonds de réserve pour les retraites (FRR) a été créé par la lo
 
 \2004. Résultats Le tableau suivant présente l’évolution du ratio de couverture du passif du FRR, la chronique des versements à la CADES, la valeur de marché du FRR depuis 2011, la performance annuelle de ses actifs, ainsi que de leur performance moyenne annualisée depuis 2004.
 
-##### Tableau 1 ● Taux de couverture du passif et performance du FRR
-
 <!-- tableau id=p085-t616 pages=85 -->
-Tableau 1 ● Taux de couverture du passif et performance du FRR
+- **Titre** : Tableau 1 ● Taux de couverture du passif et performance du FRR
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020** | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1857,13 +1746,12 @@ Tableau 1 ● Taux de couverture du passif et performance du FRR
 | Valeur de marché du portefeuille au 31/12 (Md€ courants) | 37 | 35,1 | 35,4 | 36,3 | 37,2 | 36,3 | 36,0 | 36,4 | 32,6 | 33,7 | 29,5 |  |
 | Performance de placement de l'année | 4,2% | 0,4% | 10,5% | 5,0% | 8,7% | 3,1% | 5,0% | 7,1% | -5,2% | 9,7% | -5,9% |  |
 | Performance moyenne annualisée du FRR* | 3,0% | 2,8% | 3,5% | 3,7% | 4,2% | 4,1% | 4,2% | 4,4% | 3,7% | 4,1% | 3,6% | La plus élevée possible |
-<!-- /tableau -->
 
-Sources : FRR/DSS. * Les mandats ont commencé à être activés à partir du 28 juin 2004. ** Données arrêtées au 30 juin 2020
+- **Source** : FRR/DSS. * Les mandats ont commencé à être activés à partir du 28 juin 2004. ** Données arrêtées au 30 juin 2020
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 86 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 En application de la LFSS pour 2011, le FRR a effectué son dixième versement de 2,1 Md€ à la CADES le 29 avril 2020, portant le montant cumulé des versements à 21 Md€. Au 30 juin 2020, soit postérieurement à cette opération, la valeur de marché des actifs du Fonds (y compris soulte IEG) s’établit à 29,5 Md€, contre 33,7 Md€ au 31 décembre 2019. Le portefeuille se décompose de la façon suivante : 47,2 % d’actifs de performance et 52,8 % d’actifs de couverture. Comme tout investisseur de long terme, le FRR s’expose à l’intérieur de sa période de placement à des variations de la valeur de ses actifs liées à celles des marchés financiers qui peuvent être globalement importantes, tant à la baisse qu’à la hausse. La performance globale du Fonds doit donc être mesurée sur plus longue période. Au 30 juin 2020, la performance globale du FRR en moyenne annuelle depuis sa création s’établit à 3,6 %. Cette performance en baisse par rapport à fin 2019 résulte notamment de l’épidémie de Covid-19 qui a ébranlé les marchés financiers. Néanmoins, grâce au rebond observé à partir de fin mars (date à laquelle la performance moyenne annuelle avait chuté à 3,16 %), les pertes du 1er semestre 2020 n’effacent pas les gains de 2019. Ainsi, la baisse de l’actif s’est limitée à - 5,9 % au 1er semestre 2020. Le choix de substituer le critère du surplus à celui du ratio de financement s’explique par les hausses mécaniques du ratio de financement à chaque versement vers la CADES au mois d’avril. En effet, ce ratio, qui est le rapport entre l’actif net du FRR et les versements restant à assurer en direction de la CADES et la soulte IEG, évolue à la hausse à chaque paiement inscrit au passif, même dans de mauvais scénarios de performance. Ainsi, le ratio de financement de 160 % a été atteint dès 2016. Cet indicateur avait donc perdu toute sa pertinence pour apprécier l’adéquation entre la politique de placement du Fonds au regard des deux objectifs assignés : sécuriser ses engagements vis-à-vis de la CNAV et de la CADES d’une part, optimiser le rendement de ses placements d’autre part. Pour remédier à cette difficulté, les seuils sont désormais exprimés en surplus avec des bornes basses fixées entre 0,2 et 1,2 Md€ et une borne haute fixée à 5,8 Md€ pour 2020. La limite haute de 5,8 Md€ correspond à des scénarios de marché très positifs, situation dans laquelle il conviendrait de convoquer le CSI afin de cristalliser les gains et de modifier en conséquence l’allocation stratégique d’actifs. Les bornes à la baisse comme à la hausse sont redéfinies chaque fois que l’allocation stratégique est revue par le conseil de surveillance. Au 30 juin 2020, le surplus s’établit à 16,0 Md€. Construction de l’indicateur L’indicateur retenu décrit, année après année :
 
@@ -1881,14 +1769,13 @@ En application de la LFSS pour 2011, le FRR a effectué son dixième versement d
 
 <!-- p. 87 -->
 <!-- entete-page: Objectif n°2 : Veiller à l’équité du prélèvement social 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 87 -->
 
 Obj ectif n°2 :  Veiller à l’équi té du prél èvement soci al 2.6. Viser des prélèvements sociaux sur les ménages globalement proportionnels aux revenus mais limités sur les bas salaires et les revenus de remplacement
 
 Finalité Cet indicateur vise à analyser la façon dont les prélèvements sociaux varient en fonction du niveau de vie des ménages. Ces prélèvements se composent, d’une part, des cotisations patronales, et d’autre part, de l’ensemble des cotisations et contributions sociales (CSG, CRDS…) portant sur les revenus des ménages. Des taux de prélèvement proportionnels aux revenus – éventuellement plafonnés – se justifient par la proportionnalité des prestations aux revenus (prestations de retraite et de chômage, indemnités journalières) et, en maladie, par l’objectif de solidarité excluant une tarification au risque. Toutefois, des politiques d’exonération de cotisations patronales sur les bas salaires et de solidarité (minima sociaux non soumis à cotisations et moindre imposition des revenus de remplacement) conduisent à réduire le niveau des prélèvements sociaux au bas de la distribution des revenus. Résultats En 2018, les transferts opérés par les prélèvements sociaux représentent en moyenne 40 % du niveau de vie des personnes vivant en ménage ordinaire, 21 % pour les cotisations patronales et 19 % pour les autres cotisations et les contributions sociales. Le champ des ménages dits « ordinaires » exclut les personnes vivant en résidences collectives (foyers d’hébergement, prison…), en habitation mobile ou dans des abris de fortune.
 
 <!-- tableau id=p087-t293 pages=87 -->
-Tableau 1 ● Rapport moyen des prélèvements sociaux au niveau de vie des personnes en 2018, selon leur niveau de vie
+- **Titre** : Tableau 1 ● Rapport moyen des prélèvements sociaux au niveau de vie des personnes en 2018, selon leur niveau de vie
 
 |  | Décile de niveau de vie › 1er | Décile de niveau de vie › 2ème | Décile de niveau de vie › 3ème | Décile de niveau de vie › 4ème | Décile de niveau de vie › 5ème | Décile de niveau de vie › 6ème | Décile de niveau de vie › 7ème | Décile de niveau de vie › 8ème | Décile de niveau de vie › 9ème | Décile de niveau de vie › 10ème | Ensemble des ménages | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1896,16 +1783,15 @@ Tableau 1 ● Rapport moyen des prélèvements sociaux au niveau de vie des pers
 | Cotisations patronales par UC Autres cotisations et contributions sociales (CSG, CRDS...) par UC | 6% 8% | 13% 12% | 17% 16% | 19% 18% | 23% 20% | 24% 21% | 26% 22% | 26% 22% | 28% 24% | 27% 26% | 21% 19% | n pr vemen proportionnel, mais limité sur les bas salaires et les revenus de |
 | Total des cotisations et contributions par |  |  |  |  |  |  |  |  |  |  |  | remplacement |
 | UC | 14% | 26% | 32% | 37% | 42% | 44% | 47% | 49% | 52% | 54% | 40% |  |
-<!-- /tableau -->
 
-Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; modèle Ines 2018, calculs Drees. Champ : ménages ordinaires vivant en France métropolitaine dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Note de lecture : en 2018, les 10 % de personnes les plus modestes (situées sous le 1er décile de niveau de vie) disposent en moyenne d’un niveau de vie de 9 300 € annuels. Pour cette population, les cotisations patronales (rapportées au nombre d'unité de consommation – UC – du ménage) s’élèvent en moyenne à 6 % du niveau de vie, et l’ensemble des cotisations salariales et des contributions sociales (CSG, CRDS) en représentent en moyenne 8 %. La part des prélèvements sociaux croît avec le niveau de vie, notamment pour les personnes les plus modestes (situées sous le 3ème décile), en raison des allégements de charges patronales sur les bas salaires et d’une plus forte concentration des titulaires de revenus de remplacement au bas de l’échelle des revenus. Ainsi, les cotisations patronales représentent en moyenne 6 % du niveau de vie des 10 % de personnes les plus modestes et jusqu’à 28 % du niveau de vie pour les personnes situées entre le 8ème et le 9ème décile. Cette proportion se réduit légèrement au-delà du 9ème décile en raison d’une plus grande concentration des revenus du capital parmi les plus aisés. Les autres cotisations et les contributions sociales s’échelonnent, en moyenne, de 8 % du niveau de vie pour les personnes dont le niveau de vie est inférieur au premier décile à 26 % pour les personnes dont le niveau de vie est supérieur au neuvième décile. Le rapport des cotisations et contributions sociales au niveau de vie varie aussi selon la situation d’activité de la personne de référence : quand celle-ci occupe un emploi, les prélèvements sociaux représentent en moyenne 54 % du niveau de vie des personnes qui composent le ménage, alors qu’ils n’en représentent que 12 % quand la personne de référence est au chômage. Cela s’explique par la nature des revenus perçus en lien avec l’assiette des prélèvements sociaux. D’une part, les cotisations sociales suivent majoritairement une logique assurantielle (vieillesse, chômage) et ne portent donc que sur les revenus d’activité. Ainsi, lorsque la personne de référence du ménage est retraitée, elle ne paie plus de cotisations. D’autre part, les taux de contribution sociale sont plus faibles pour les revenus de remplacement (chômage et retraite) que pour les revenus d’activité. Sous condition de ressources, certains taux sont aussi réduits voire annulés (exonération pour les bas revenus). Les contributions sociales pèsent donc moins fortement sur le niveau de vie des personnes sans emploi que sur celui des personnes qui travaillent.
+- **Source** : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; modèle Ines 2018, calculs Drees. Champ : ménages ordinaires vivant en France métropolitaine dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Note de lecture : en 2018, les 10 % de personnes les plus modestes (situées sous le 1er décile de niveau de vie) disposent en moyenne d’un niveau de vie de 9 300 € annuels. Pour cette population, les cotisations patronales (rapportées au nombre d'unité de consommation – UC – du ménage) s’élèvent en moyenne à 6 % du niveau de vie, et l’ensemble des cotisations salariales et des contributions sociales (CSG, CRDS) en représentent en moyenne 8 %. La part des prélèvements sociaux croît avec le niveau de vie, notamment pour les personnes les plus modestes (situées sous le 3ème décile), en raison des allégements de charges patronales sur les bas salaires et d’une plus forte concentration des titulaires de revenus de remplacement au bas de l’échelle des revenus. Ainsi, les cotisations patronales représentent en moyenne 6 % du niveau de vie des 10 % de personnes les plus modestes et jusqu’à 28 % du niveau de vie pour les personnes situées entre le 8ème et le 9ème décile. Cette proportion se réduit légèrement au-delà du 9ème décile en raison d’une plus grande concentration des revenus du capital parmi les plus aisés. Les autres cotisations et les contributions sociales s’échelonnent, en moyenne, de 8 % du niveau de vie pour les personnes dont le niveau de vie est inférieur au premier décile à 26 % pour les personnes dont le niveau de vie est supérieur au neuvième décile. Le rapport des cotisations et contributions sociales au niveau de vie varie aussi selon la situation d’activité de la personne de référence : quand celle-ci occupe un emploi, les prélèvements sociaux représentent en moyenne 54 % du niveau de vie des personnes qui composent le ménage, alors qu’ils n’en représentent que 12 % quand la personne de référence est au chômage. Cela s’explique par la nature des revenus perçus en lien avec l’assiette des prélèvements sociaux. D’une part, les cotisations sociales suivent majoritairement une logique assurantielle (vieillesse, chômage) et ne portent donc que sur les revenus d’activité. Ainsi, lorsque la personne de référence du ménage est retraitée, elle ne paie plus de cotisations. D’autre part, les taux de contribution sociale sont plus faibles pour les revenus de remplacement (chômage et retraite) que pour les revenus d’activité. Sous condition de ressources, certains taux sont aussi réduits voire annulés (exonération pour les bas revenus). Les contributions sociales pèsent donc moins fortement sur le niveau de vie des personnes sans emploi que sur celui des personnes qui travaillent.
+<!-- /tableau -->
 
 <!-- p. 88 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 88 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 <!-- tableau id=p088-t060 pages=88 -->
-Tableau 2 ● Rapport moyen des prélèvements sociaux au niveau de vie des personnes en 2018, selon le statut d’activité de la personne de référence du ménage
+- **Titre** : Tableau 2 ● Rapport moyen des prélèvements sociaux au niveau de vie des personnes en 2018, selon le statut d’activité de la personne de référence du ménage
 
 |  | Décile de niveau de vie › 1er | Décile de niveau de vie › 2ème | Décile de niveau de vie › 3ème | Décile de niveau de vie › 4ème | Décile de niveau de vie › 5ème | Décile de niveau de vie › 6ème | Décile de niveau de vie › 7ème | Décile de niveau de vie › 8ème | Décile de niveau de vie › 9ème | Décile de niveau de vie › 10ème | Ensemble des ménages | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1913,24 +1799,21 @@ Tableau 2 ● Rapport moyen des prélèvements sociaux au niveau de vie des pers
 | Cotisations patronales par UC Autres cotisations et contributions sociales (CSG, CRDS...) par UC | 6% 8% | 13% 12% | 17% 16% | 19% 18% | 23% 20% | 24% 21% | 26% 22% | 26% 22% | 28% 24% | 27% 26% | 21% 19% | n pr vemen proportionnel, mais limité sur les bas salaires et les revenus de |
 | Total des cotisations et contributions par |  |  |  |  |  |  |  |  |  |  |  | remplacement |
 | UC | 14% | 26% | 32% | 37% | 42% | 44% | 47% | 49% | 52% | 54% | 40% |  |
-<!-- /tableau -->
 
-Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; modèle Ines 2018, calculs Drees. Champ : ménages ordinaires vivant en France métropolitaine dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Note de lecture : en 2018, les personnes vivant dans des ménages dont la personne de référence est active occupée disposent en moyenne d’un niveau de vie (après transferts) de 26 100 euros annuels. Pour cette population, les cotisations patronales du ménage (rapportées au nombre d'unité de consommation -UC) s’élèvent en moyenne à 30 % du niveau de vie ; les autres cotisations et les contributions sociales (notamment CSG et CRDS) en représentent en moyenne 24 %. Pour plus de précisions sur les différents concepts, se référer aux précisions méthodologiques. Construction de l’indicateur Les prélèvements sociaux ont été estimés à l’aide du modèle de micro-simulation Ines, géré conjointement par la Drees, l’Insee et la Cnaf. Les barèmes de la législation 2018 ont été appliqués à une population représentative, à cette date, des ménages ordinaires (ensemble des ménages ne vivant ni dans des habitations mobiles ni en collectivité) en France métropolitaine, dont la personne de référence n’est pas étudiante. Les prélèvements sociaux sont calculés en proportion du niveau de vie. Ils sont présentés selon la position des personnes par rapport aux déciles de niveau de vie, et selon le statut d’activité de la personne de référence du ménage. En effet, la structure des prélèvements diffère fortement entre les personnes qui travaillent et les autres, puisque les cotisations sociales pèsent presque exclusivement sur les revenus du travail. On distingue les prélèvements sociaux acquittés par les entreprises (cotisations patronales) de ceux qui sont à la charge des ménages (autres cotisations et contributions sociales, essentiellement la CSG et la CRDS). Précisions méthodologiques Le revenu disponible d'un ménage comprend les revenus d'activité, les revenus du patrimoine, les transferts en provenance d'autres ménages, les revenus de remplacement (notamment les pensions de retraite et les indemnités chômage), les prestations familiales et la majeure partie des prestations et minima sociaux, nets des cotisations, des impôts directs et des contributions sociales. Les impôts directs pris en compte sont l'impôt sur le revenu et la taxe d'habitation. Les contributions sociales sont la contribution sociale généralisée (CSG), la contribution à la réduction de la dette sociale (CRDS), divers prélèvements sur les revenus du patrimoine, la contribution exceptionnelle de solidarité pour les titulaires de la fonction publique ainsi que la contribution additionnelle de solidarité pour l’autonomie (CASA). Le niveau de vie d’un ménage et des personnes qui le composent correspond au revenu disponible du ménage rapporté au nombre d’unités de consommation. On attribue 1 unité à la personne de référence du ménage, 0,5 unité aux autres personnes âgées de 14 ans et plus, et 0,3 unité aux enfants âgés de moins de 14 ans, selon l’échelle dite « de l’OCDE modifiée ». Le niveau de vie permet de comparer des ménages de taille différente ; il est le même pour toutes les personnes qui composent le ménage.
+- **Source** : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; modèle Ines 2018, calculs Drees. Champ : ménages ordinaires vivant en France métropolitaine dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Note de lecture : en 2018, les personnes vivant dans des ménages dont la personne de référence est active occupée disposent en moyenne d’un niveau de vie (après transferts) de 26 100 euros annuels. Pour cette population, les cotisations patronales du ménage (rapportées au nombre d'unité de consommation -UC) s’élèvent en moyenne à 30 % du niveau de vie ; les autres cotisations et les contributions sociales (notamment CSG et CRDS) en représentent en moyenne 24 %. Pour plus de précisions sur les différents concepts, se référer aux précisions méthodologiques. Construction de l’indicateur Les prélèvements sociaux ont été estimés à l’aide du modèle de micro-simulation Ines, géré conjointement par la Drees, l’Insee et la Cnaf. Les barèmes de la législation 2018 ont été appliqués à une population représentative, à cette date, des ménages ordinaires (ensemble des ménages ne vivant ni dans des habitations mobiles ni en collectivité) en France métropolitaine, dont la personne de référence n’est pas étudiante. Les prélèvements sociaux sont calculés en proportion du niveau de vie. Ils sont présentés selon la position des personnes par rapport aux déciles de niveau de vie, et selon le statut d’activité de la personne de référence du ménage. En effet, la structure des prélèvements diffère fortement entre les personnes qui travaillent et les autres, puisque les cotisations sociales pèsent presque exclusivement sur les revenus du travail. On distingue les prélèvements sociaux acquittés par les entreprises (cotisations patronales) de ceux qui sont à la charge des ménages (autres cotisations et contributions sociales, essentiellement la CSG et la CRDS). Précisions méthodologiques Le revenu disponible d'un ménage comprend les revenus d'activité, les revenus du patrimoine, les transferts en provenance d'autres ménages, les revenus de remplacement (notamment les pensions de retraite et les indemnités chômage), les prestations familiales et la majeure partie des prestations et minima sociaux, nets des cotisations, des impôts directs et des contributions sociales. Les impôts directs pris en compte sont l'impôt sur le revenu et la taxe d'habitation. Les contributions sociales sont la contribution sociale généralisée (CSG), la contribution à la réduction de la dette sociale (CRDS), divers prélèvements sur les revenus du patrimoine, la contribution exceptionnelle de solidarité pour les titulaires de la fonction publique ainsi que la contribution additionnelle de solidarité pour l’autonomie (CASA). Le niveau de vie d’un ménage et des personnes qui le composent correspond au revenu disponible du ménage rapporté au nombre d’unités de consommation. On attribue 1 unité à la personne de référence du ménage, 0,5 unité aux autres personnes âgées de 14 ans et plus, et 0,3 unité aux enfants âgés de moins de 14 ans, selon l’échelle dite « de l’OCDE modifiée ». Le niveau de vie permet de comparer des ménages de taille différente ; il est le même pour toutes les personnes qui composent le ménage.
+<!-- /tableau -->
 
 ##### Organisme responsable de la production de l’indicateur : DREES
 
 <!-- p. 89 -->
 <!-- entete-page: Objectif n°2 : Veiller à l’équité du prélèvement social 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 89 -->
 
 ### 2.7. Limiter les exemptions de cotisations sociales
 
 Finalité Depuis quelques années, des réflexions sont menées sur l’intérêt et les modalités d’un encadrement de l’extension des exemptions de cotisations sociales devant permettre de sécuriser les ressources de la Sécurité sociale. Le présent indicateur porte sur le montant (en volume et en part de la masse salariale) des rémunérations extra-salariales, soumises ou non à la CSG, à la CRDS ou à d’autres contributions et échappant à l’assiette des cotisations sociales.
 
-##### Résultats Tableau 1 ● Montant des exemptions de cotisations sociales rapporté à la masse salariale
-
 <!-- tableau id=p089-t192 pages=89 -->
-Résultats Tableau 1 ● Montant des exemptions de cotisations sociales rapporté à la masse salariale
+- **Titre** : Résultats Tableau 1 ● Montant des exemptions de cotisations sociales rapporté à la masse salariale
 
 | Dispositifs | Mesures soumises à contribution › CSG/CRDS FS C. dédiée | Montants Montants de la perte rapportés à la d’assiette masse (en Md€) salariale › 2018 | Montants Montants de la perte rapportés à la d’assiette masse (en Md€) salariale › 2019 | Montants Montants de la perte rapportés à la d’assiette masse (en Md€) salariale › 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- |
@@ -1954,10 +1837,9 @@ Résultats Tableau 1 ● Montant des exemptions de cotisations sociales rapport�
 | › Indemnités de rupture conventionnelle | x | 1,8 | 1,9 | 0,3% |  |
 | TOTAL |  | 52,5 | 55,9 | 10,4% |  |
 
-* : hors indemnités décès versées par les mutuelles.
+- **Note** : * : hors indemnités décès versées par les mutuelles.
+- **Source** : DARES – enquête ACEMO-PIPA et ACOSS pour les données sur l’épargne salariale (les assiettes de la participation et de l’intéressement présentées ici sont relatives aux exercices comptables 2017 à 2018). Estimations DSS pour la protection sociale complémentaire en entreprise et la retraite supplémentaire à partir des données DREES. Estimations DSS pour les aides directes consenties aux salariés à partir des statistiques publiques fournies par la Commission nationale des titres restaurant, par l’Agence nationale des chèques vacances, par la Direction Générale des Entreprises (CESU préfinancé), par l’INSEE (enquête ECMOSS 2016) et par le rapport de septembre 2007 de la Cour des comptes (avantages accordés par les comités d’entreprise). Estimations DSS pour les indemnités de rupture à partir de données ACOSS.
 <!-- /tableau -->
-
-Sources : DARES – enquête ACEMO-PIPA et ACOSS pour les données sur l’épargne salariale (les assiettes de la participation et de l’intéressement présentées ici sont relatives aux exercices comptables 2017 à 2018). Estimations DSS pour la protection sociale complémentaire en entreprise et la retraite supplémentaire à partir des données DREES. Estimations DSS pour les aides directes consenties aux salariés à partir des statistiques publiques fournies par la Commission nationale des titres restaurant, par l’Agence nationale des chèques vacances, par la Direction Générale des Entreprises (CESU préfinancé), par l’INSEE (enquête ECMOSS 2016) et par le rapport de septembre 2007 de la Cour des comptes (avantages accordés par les comités d’entreprise). Estimations DSS pour les indemnités de rupture à partir de données ACOSS.
 
 Le montant total des sommes exclues de l’assiette des cotisations sociales en 2019 atteint 55,9 Md€, ce qui représente 10,4 % de la masse salariale (après 8,4 % en 2018). Certaines rémunérations sont soumises à la CSG et à la CRDS dès le premier euro (épargne salariale et protection sociale complémentaire), d’autres en sont partiellement exonérées (4,6 Md€ d’exemption pour les indemnités de rupture en 2019). Il existe également des rémunérations soumises à des contributions sociales spécifiques (contribution de 8 % pour la prévoyance, de 25 % en 2008 puis 50 % en 2009 pour les indemnités de mise à la retraite d’office, contributions sur les régimes de retraite à prestations définies, et de 14 % puis 30 % à partir du 1er septembre 2012 sur les stock-options et les attributions gratuites d’actions en 20171). Enfin, certains dispositifs (titres restaurant, chèques vacances, chèques transport, avantages accordés par les CE, CESU préfinancé) sont totalement exonérés de contributions sociales. La protection sociale complémentaire en entreprise constitue l’une des deux principales sources de dérogation à l’assiette des cotisations (21,8 Md€ en 2019, soit 39 % du total). La réglementation relative aux plafonds régissant l’exonération de cotisations de ces dispositifs a été profondément modifiée par la loi sur les retraites d’août 2003, afin d’encourager les employeurs à développer des régimes de retraite supplémentaire et des régimes de prévoyance complémentaire remplissant des conditions de sécurité financière et d’équité pour tous les salariés devant la protection sociale complémentaire (cf. annexe 5 du PLFSS 2009). Ces dispositifs sont moins sensibles à la conjoncture économique et aux résultats des entreprises.
 
@@ -1965,7 +1847,6 @@ Le montant total des sommes exclues de l’assiette des cotisations sociales en 
 
 <!-- p. 90 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 90 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Les dispositifs d’épargne salariale constituent la seconde source principale de dérogation à l’assiette des cotisations (22,2 Md€ versés en 2019 au titre de l’exercice 2018, soit 40 % du total). L’évolution des sommes versées au titre de l’épargne salariale jusqu’en 2007 était traditionnellement très dynamique, avec une croissance moyenne de 9,8 % par an entre 1999 et 2007. Ce dynamisme était jusqu’à lors lié à la fois aux évolutions de la conjoncture (les abondements des employeurs sont en effet couramment calculés à partir du bénéfice de l’entreprise), et aux modifications de la législation incitant au recours à l’épargne salariale (loi du 19 février 2001 relative à l’épargne salariale, loi du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié, loi du 3 décembre 2008 en faveur des revenus du travail). Les sommes versées au titre des exercices 2008 et 2009 ont en revanche subi des baisses notables : respectivement -7,8 % puis -14,2 %. Ces diminutions sont consécutives au ralentissement de l’activité économique qui s’est produit en 2008-2009 et aux mauvais résultats qui en ont résulté pour les entreprises. Les sommes versées en 2011 au titre de l’exercice 2010 ont ensuite fortement progressé (+16,3 %) pour atteindre 18,1 Md€, soit 41 % du total des montants exemptés de cotisations patronales, avant de reculer les trois années suivantes (-2,8 % puis -2,4 % au titre de l’exercice 2012, et -4,8 % au titre de l’exercice 2013). Les sommes versés au titre de 2014 sont restées globalement stables par rapport à 2013 mais sont reparties à la hausse en 2015 (+1,6 %), en lien avec l’augmentation des versements relatifs à l’intéressement, aux stock-options et attributions gratuites d’actions. En 2016, la baisse est attribuable aux mesures instaurées dans le cadre de la loi pour la croissance, l’activité et l’égalité des chances économiques qui a modifié le régime de la contribution patronale sur les attributions d’actions gratuites en modifiant la date de paiement (la taxe est désormais acquittée au moment de l’acquisition et non plus à la date d’attribution). Le montant de l’assiette exemptée a ainsi atteint 18,8 Md€ en 2017. Le décalage de la date de paiement de la contribution sur les actions gratuites contribue au rebond de l’assiette globale constaté en 2017. La participation et l’intéressement ont également été dynamiques.  En 2018, en l’absence de nouvelles mesures, l’assiette de l’ensemble ces dispositifs évoluent modérément. Les effets de la loi « pacte » (cf. infra) sont venus dynamiser les pertes de recettes associées aux dispositifs de participation en 2019. Le montant de la perte d’assiette correspondant aux aides directes consenties aux salariés (notamment les titres restaurant et les avantages accordés par les comités d’entreprise) s’élève à 7,4 Md€ en 2019, soit une progression de 2,9 % par rapport à l’exercice précédent. Les indemnités de rupture échappent également largement à l’assiette des cotisations sociales, pour un montant estimé à 4,6 Md€ en 2019. Les indemnités de licenciement et de rupture conventionnelle sont exonérées de cotisations sociales dans la limite d’un montant égal à deux fois le plafond annuel de la sécurité sociale1 et dans la limite de la plus élevée des deux suivantes : deux fois le montant de la rémunération annuelle brute perçue par le salarié au cours de l’année civile précédant la rupture du contrat de travail ou la moitié du montant de l’indemnité si elle lui est supérieure ou le montant de l’indemnité de licenciement prévue par la convention collective de branche, par l’accord professionnel ou interprofessionnel ou, à défaut, par la loi. Depuis 2013, la part de l’indemnité de rupture conventionnelle exonérée de cotisations sociales est soumise au forfait social au taux de 20 %0 %. Afin de sécuriser les recettes de la sécurité sociale sans remettre en cause les exemptions d’assiette des cotisations sociales aujourd’hui consenties, la loi de financement de la sécurité sociale pour 2009 a institué un forfait social sur certaines « niches sociales » (intéressement, participation, épargne salariale, retraite supplémentaire), au taux de 2 %. Ce taux a ensuite été fixé à 4 % par la LFSS pour 2010, puis à 6 % par la LFSS pour 2011, à 8 % par la LFSS pour 2012 et à 20 % à compter du 1er août 2012 par LFR pour 2012. Les indemnités de rupture conventionnelle y sont également assujetties depuis le 1er janvier 2013. La loi pour la croissance, l'activité et l'égalité des chances économiques a modifié le taux du forfait social pour les entreprises qui ne sont pas soumises à l’obligation de mettre en place un dispositif de participation et qui concluent pour la première fois un accord de participation et d’intéressement (taux de 8 %). Par ailleurs, l’abondement des entreprises et les versements des salariés sur les PERCO qui sont investis en titres de PME-ETI sont soumis à un taux dérogatoire de 16 %. L’objectif est de faire en sorte que les nouveaux avantages consentis aux salariés et aux employeurs sous forme de revenus exonérés (intéressement, participation, retraite supplémentaire) ne se traduisent pas par un manque à gagner supplémentaire pour la Sécurité sociale. La LFSS pour 2019 supprime le forfait social pour les entreprises de moins de 50 salariés qui ne sont pas soumises à l’obligation de mettre en place un dispositif de participation pour les sommes qu’elles versent au titre de la participation, de l’intéressement, ainsi que celles versées sur un plan d’épargne salariale quel que soit le support (PEE, PEI, PERCo). Il est également supprimé pour les entreprises de  moins de 250 salariés pour les sommes versées au titre de l’intéressement. Le taux du forfait social est également réduit à 10 % pour l’abondement effectué dans le cadre du plan d’épargne d’entreprise (PEE).
 
@@ -1973,7 +1854,6 @@ Les dispositifs d’épargne salariale constituent la seconde source principale 
 
 <!-- p. 91 -->
 <!-- entete-page: Objectif n°2 : Veiller à l’équité du prélèvement social 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 91 -->
 
 Précisions méthodologiques Les sommes indiquées dans la colonne « montants de la perte d’assiette » du tableau ci-dessus correspondent aux montants versés par les employeurs dans le cadre des divers dispositifs répertoriés dans la première colonne du tableau (cf. dispositions juridiques en annexe 5 du PLFSS 2019). L’estimation de l’assiette liée à l’épargne salariale a été significativement révisée depuis l’exercice du PLFSS 2011, pour tenir compte des informations nouvelles relatives à cette assiette fournies par l’ACOSS. En effet, depuis l’introduction du forfait social au 1er janvier 2009, l’assiette assujettie à cette taxe à partir du rendement de ce prélèvement est connue. Comme le prélèvement est opéré sur les sommes versées au titre de l’exercice précédent, le niveau du forfait social collecté en 2009 reflète le niveau des sommes versées au titre de 2008. Un exercice de recalage et de réévaluation des données d’enquêtes fournies par ailleurs par la Dares a donc été opéré, pour rapprocher ces deux sources. In fine, les assiettes estimées à partir des 2 méthodes ne diffèrent que d’environ 2 %. L’estimation de la perte d’assiette relative à la protection sociale complémentaire en entreprise a été calculée à partir des montants versés par les employeurs et les salariés au titre des contrats de prévoyance complémentaire. L’abondement de l’employeur a été estimé en supposant qu’il représente environ 56 % du montant total des cotisations (cette hypothèse est conforme à celle retenue par la Cour des Comptes dans son relevé de constatations sur l’assiette des cotisations sociales et fiscales, et est par ailleurs confirmée par une enquête de l’Irdes sur la participation des employeurs au financement de la prévoyance complémentaire, cf. Questions d’économie de la santé n° 181 2012). De même, l’évaluation de l’assiette liée aux dispositifs de retraite supplémentaire est déduite du montant des cotisations versées par les employeurs au titre des contrats de retraite supplémentaire. Les données relatives au montant des cotisations versées ont été collectées par la Drees dans le cadre du suivi statistique de l’épargne retraite. Il a été supposé, à l’instar de la Cour des comptes dans son rapport sur la sécurité sociale de 2007, que l’abondement de l’employeur à ces dispositifs représente environ 60 % du montant total des cotisations versées. La méthode d’estimation de cette assiette a également été modifiée depuis le PLFSS 2010, pour tenir compte du fait que la fraction des cotisations versées par l’employeur excédant un certain seuil (5 % du plafond de la sécurité sociale (PSS) ou 5 % de la rémunération soumise à cotisations sociales dans la limite de 5 fois le PSS) est réintégrée à l’assiette des cotisations sociales. L’estimation de la perte d’assiette relative aux indemnités de rupture se base sur les montants d’indemnités déclarés par les employeurs dans la Déclaration Annuelle de Données Sociales (DADS) et dans les Déclarations Sociales Nominatives (DSN).
 
@@ -1981,25 +1861,22 @@ Précisions méthodologiques Les sommes indiquées dans la colonne « montants d
 
 <!-- p. 92 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 92 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Obj ectif n°3 :  Concilier l e fi nancement de l a Sécurité social e et l a politiq ue de l’empl oi 2.8. Limiter les prélèvements effectifs à la charge de l’employeur, notamment au niveau du Smic
 
 Finalité Cet indicateur permet de déterminer le niveau effectif des prélèvements dont s’acquittent les employeurs, en tenant compte des réductions de cotisations accordées au titre des mesures générales d’exonération de cotisations sur les bas salaires et, du crédit d’impôt dont bénéficient les employeurs au titre du crédit d’impôt pour la compétitivité et l’emploi (CICE) jusqu’en 2018 où il disparait et est transformé en réduction pérenne de cotisations. Il vise à mesurer le poids réel des prélèvements à la charge de l’employeur sur le salaire brut. L’indicateur est calculé au niveau du Smic, car c’est à ce niveau de salaire que l’effort d’allégement des cotisations sociales payées par les employeurs est le plus important (au 1er janvier 2018, 11,5 % des salariés hors secteur agricole et secteur de l’intérim étaient rémunérés sur cette base d’après la Dares). L’indicateur est également calculé au niveau du plafond de la Sécurité sociale (3 428 €/mois en 2020 soit 2,2 smic brut). Résultats Les valeurs de l’indicateur sont présentées ci-dessous :
 
-##### Tableau 1 ● Décomposition du taux de prélèvement effectif à la charge de l’employeur en 2019 et 2020
-
 <!-- tableau id=p092-t262 pages=92 -->
-Tableau 1 ● Décomposition du taux de prélèvement effectif à la charge de l’employeur en 2019 et 2020
+- **Titre** : Tableau 1 ● Décomposition du taux de prélèvement effectif à la charge de l’employeur en 2019 et 2020
 
 | Taux de prélèvement effectif global dont régime général de sécurité sociale dont autres cotisations UNEDIC AGIRC / ARRCO / AGFF Autres | Salarié rémunéré au Smic › 2019 (à partir du 1er octobre) › < 11 salariés › 2,84% 1,44% 1,40% 0,00% 0,00% 1,40% | Salarié rémunéré au Smic › 2019 (à partir du 1er octobre) › 11 à 20 salariés › 6,24% 1,44% 4,80% 0,00% 0,00% 4,80% | Salarié rémunéré au Smic › 2019 (à partir du 1er octobre) › > 20 salariés › 6,69% 1,44% 5,25% 0,00% 0,00% 5,25% | Salarié rémunéré au Smic › 2020 › < 11 salariés › 2,93% 1,53% 1,40% 0,00% 0,00% 1,40% | Salarié rémunéré au Smic › 2020 › 11 à 20 salariés › 6,33% 1,53% 4,80% 0,00% 0,00% 1,40% | Salarié rémunéré au Smic › 2020 › > 20 salariés › 6,79% 1,54% 5,25% 0,00% 0,00% 1,40% | Salarié rémunéré au plafond de la sécurité sociale › 2019 (à partir du 1er octobre) › < 11 salariés › 34,98% 23,12% 11,86% 4,05% 6,01% 1,80% | Salarié rémunéré au plafond de la sécurité sociale › 2019 (à partir du 1er octobre) › 11 à 20 salariés › 38,38% 23,12% 15,26% 4,05% 6,01% 5,20% | Salarié rémunéré au plafond de la sécurité sociale › 2019 (à partir du 1er octobre) › > 20 salariés › 39,23% 23,12% 16,11% 4,05% 6,01% 6,05% | Salarié rémunéré au plafond de la sécurité sociale › 2020 › < 11 salariés › 34,98% 23,12% 11,86% 4,05% 6,01% 1,80% | Salarié rémunéré au plafond de la sécurité sociale › 2020 › 11 à 20 salariés › 38,38% 23,12% 15,26% 4,05% 6,01% 5,20% | Salarié rémunéré au plafond de la sécurité sociale › 2020 › > 20 salariés › 39,23% 23,12% 16,11% 4,05% 6,01% 6,05% | Objectif › Limitationdu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | poids réel des prélèvements à la charge de l’employeur sur le salaire |
 | Part du régime général de la Sécurité |  |  |  |  |  |  |  |  |  |  |  |  | brut |
 | › sociale dans les prélèvements sociaux (avant CICE), en% | 50,70% | 23,08% | 21,52% | 52,29% | 24,19% | 22,74% | 66,10% | 60,24% | 58,94% | 66,10% | 60,24% | 58,94% |  |
-<!-- /tableau -->
 
-Source : DSS.
+- **Source** : DSS.
+<!-- /tableau -->
 
 ##### Graphique 1 ● Taux de prélèvement effectif à la charge de l’employeur
 
@@ -2021,7 +1898,6 @@ cotisation AT-MP a diminué de 0,22 point entre 2015 et 2018 tandis que le taux 
 
 <!-- p. 93 -->
 <!-- entete-page: Objectif n°3 : Concilier le financement de la Sécurité sociale et la politique de l’emploi 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 93 -->
 
 − les régimes de retraites Agirc Arcco ont fusionnés depuis le 1er janvier 2019 en conséquence pour un salarié non
 
@@ -2055,7 +1931,6 @@ puis de 0,05 point supplémentaire au 1er janvier 2017 et au 1er juillet 2017.
 
 <!-- p. 94 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 94 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 2.9. Assurer un revenu disponible croissant avec les revenus d'activité
 
@@ -2065,7 +1940,6 @@ Résultats À configuration familiale et nature de revenu donnés, chaque euro s
 
 <!-- p. 95 -->
 <!-- entete-page: Objectif n°3 : Concilier le financement de la Sécurité sociale et la politique de l’emploi 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 95 -->
 
 ##### Graphique 1 ● Gain à l’emploi pour une personne seule et pour un couple avec 2 enfants âgés de 11 et 12 ans en fonction des revenus d’activité a. Personne seule
 
@@ -2085,7 +1959,6 @@ Source : cas-types, barèmes juillet 2020, calculs CNAF. Note : Dans le cas-type
 
 <!-- p. 96 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 96 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ##### Graphique 2 ● • Gain à l’emploi et répartition des personnes seules en fonction des revenus d’activité
 
@@ -2095,7 +1968,6 @@ Source : cas-types, barèmes juillet 2020 et ERFS 2017, calculs CNAF Champ : Les
 
 <!-- p. 97 -->
 <!-- entete-page: Objectif n°4 : Simplifier les procédures de financement 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 97 -->
 
 Obj ectif n°4 : Simplifier les pr océdures de fi nancement 2.10. Proportion de cotisants utilisant des procédures dématérialisées
 
@@ -2111,28 +1983,25 @@ Données calculées en période d’emploi (cf. précisions méthodologiques). S
 
 <!-- p. 98 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 98 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 <!-- tableau id=p098-t060 pages=98 -->
-Tableau 1 ● Taux de dématérialisation du Cesu à fin décembre 2019 par tranche d’âge
+- **Titre** : Tableau 1 ● Taux de dématérialisation du Cesu à fin décembre 2019 par tranche d’âge
 
 | Tranche d’âge utilisateur CESU Nombre de volets sociaux dématérialisés Nombre de volets sociaux totaux Taux de dématérialisation | < 40 ans | 40 à 59 ans | 60 à 79 ans | >= 80 ans | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 124 361 | 472 289 | 419 509 | 288 241 | 1 304 400 |
 |  | 124 896 | 480 484 | 487 759 | 469 524 | 1 562 663 |
 |  | 100% | 98% | 86% | 61% | 83% |
-<!-- /tableau -->
 
-Source : ACOSS. Fin 2019, 90 % des cotisants « travailleurs indépendants » (TI) ont dématérialisé le paiement de leurs cotisations (cf. graphique 3). La cible 2019 de la COG fixée à 80 % est atteinte pour la population des TI hors autoentrepreneurs (AE). En revanche le taux de dématérialisation des paiements est plus faible pour les autoentrepreneurs.
+- **Source** : ACOSS. Fin 2019, 90 % des cotisants « travailleurs indépendants » (TI) ont dématérialisé le paiement de leurs cotisations (cf. graphique 3). La cible 2019 de la COG fixée à 80 % est atteinte pour la population des TI hors autoentrepreneurs (AE). En revanche le taux de dématérialisation des paiements est plus faible pour les autoentrepreneurs.
+<!-- /tableau -->
 
 ##### Graphique 3 ● Taux de dématérialisation des paiements des TI en nombre de comptes
 
 Source : ACOSS. Le taux dématérialisation varie en fonction du type de cotisants. Fin décembre 2019, le taux de dématérialisation en nombre de comptes des artisans-commerçants hors autoentrepreneurs est de 88,9 % (cf. tableau 2). Celui des professions libérales hors AE est de 93,1 %. Pour cette catégorie de cotisants, le niveau atteint est conforme à la cible attendue en 2016 (73,43 %). Ces niveaux de dématérialisation ont été permis par les obligations de dématérialisation pour les TI mises en place en octobre 2014, à partir de 25 000 euros de cotisations en 2013 (ce seuil est tombé à 3 923 euros en 2018 : 10 %0 % du plafond annuel de sécurité sociale 2017). En 2019, le niveau du taux de dématérialisation des autoentrepreneurs a augmenté par rapport à 2018 : il atteint 89,8 % fin décembre 2019 contre 72,4 % fin décembre 2018. Cette croissante de la dématérialisation des AE en 2019 permet l’atteinte de la cible 2019 qui était de 80 %. La généralisation au 1er janvier 2019 de l’obligation de déclaration et de paiement par voie dématérialisée à l’ensemble des travailleurs indépendants, quel que soit le montant le montant des revenus, du chiffre d’affaires ou de recettes déclarés explique la forte croissance enregistrée.
 
-##### Tableau 2 ● Taux de dématérialisation des TI par sous-catégorie à fin décembre 2019
-
 <!-- tableau id=p098-t599 pages=98 -->
-Tableau 2 ● Taux de dématérialisation des TI par sous-catégorie à fin décembre 2019
+- **Titre** : Tableau 2 ● Taux de dématérialisation des TI par sous-catégorie à fin décembre 2019
 
 |  | Nombre de comptes TI | Nombre de comptes TI | Taux de dématérialisation |
 | --- | --- | --- | --- |
@@ -2144,13 +2013,12 @@ Tableau 2 ● Taux de dématérialisation des TI par sous-catégorie à fin déc
 | Total | 2 536 991 | 2 824 648 | 89,8% |
 | dont AE | 969 572 | 1 091 021 | 88,9% |
 | TI hors AE | 1 567 419 | 1 733 627 | 90,4% |
-<!-- /tableau -->
 
-Source : ACOSS. Champ : Métropole (Urssaf, Lozère et Cnaf).
+- **Source** : ACOSS. Champ : Métropole (Urssaf, Lozère et Cnaf).
+<!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: Objectif n°4 : Simplifier les procédures de financement 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 99 -->
 
 Précisions sur les dispositifs La DSN remplace l’ensemble des déclarations périodiques ou événementielles et diverses formalités administratives adressées précédemment par les employeurs à une diversité d’acteurs (Urssaf, Cnav, CPAM, Agirc-Arrco, organismes complémentaires, Pôle emploi, Centre des impôts, Caisses régimes spéciaux, etc.). Elle se substitue en particulier aux bordereaux récapitulatifs de cotisations (BRC) adressés aux Urssaf par les employeurs relevant du régime général. La montée en charge de la DSN, assurant la transmission de données nécessaires à la gestion de la protection sociale des salariés aux organismes et administrations concernées, est une déclaration dématérialisée qui permet d’atteindre une dématérialisation totale des déclarations des employeurs effectués auprès des Urssaf (hors utilisateurs du titre emploi service entreprise –TESE- et du chèque emploi associatif -CEA). La montée en charge de la DSN, qui se fait par paliers depuis 2015, se poursuivra jusqu’en 2020, avec les déclarations des employeurs relevant du secteur public. Le premier palier d’obligation a été fixé au 1er avril 2015 (pour les paies effectuées à compter de cette date). Il fait référence à deux seuils au-delà desquels l’obligation, appréciée en fonction du montant de cotisations et de contributions sociales dues par les employeurs du régime général au titre de 2013, s’applique :
 
@@ -2162,7 +2030,6 @@ Précisions sur les dispositifs La DSN remplace l’ensemble des déclarations p
 
 <!-- p. 100 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 100 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 2.11. Réduire la complexité du calcul des cotisations sociales pour les entreprises
 
@@ -2178,12 +2045,9 @@ Pour toutes les entreprises, le « code-type de personnel » identifie dans la d
 
 <!-- p. 101 -->
 <!-- entete-page: Objectif n°4 : Simplifier les procédures de financement 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 101 -->
-
-##### Tableau 1 ● Nombre moyen de « codes-type de personnel » par établissement
 
 <!-- tableau id=p101-t196 pages=101 -->
-Tableau 1 ● Nombre moyen de « codes-type de personnel » par établissement
+- **Titre** : Tableau 1 ● Nombre moyen de « codes-type de personnel » par établissement
 
 |  | Nombre de BRC (*) en millions (1) | Nombre de lignes BRC total en millions (2) | Nombre codes-types / BRC (2) / (1) | Nombre de BRC avec codes-types exo. en millions (3) | Nombre de lignes BRC avec des codes-types en millions (4) | Nombre de codes-types exo/BRC avec exo. (4) / (3) | % lignes BRC avec des codes-types exo. (4) / (2) | % BRC avec code-type exo. (3) / (1) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2199,12 +2063,12 @@ Tableau 1 ● Nombre moyen de « codes-type de personnel » par établissement
 | 2017 | 21,1 | 208,6 | 9,9 | 18,4 | 32,1 | 1,7 | 15,4 | 87,2 |  |
 | 2018 | 21,8 | 194,4 | 8,9 | 18,9 | 32,2 | 1,7 | 16,5 | 86,5 |  |
 | 2019 | 21,7 | 196,9 | 9,1 | 18,9 | 41,9 | 2,2 | 21,3 | 87,1 |  |
+
+- **Source** : PLEIADE- fichiers déclarations (hors périodes 62, hors annulation de déclaration) - secteur concurrentiel, mise à jour en juin 2020 pour les années 2018 à 2019. Le nombre moyen de codes-types utilisé par déclaration (9,1 en moyenne) augmente avec la taille de l’entreprise : en 2019, les entreprises de moins de 10 salariés affichent un ratio de 8,2 codes-types par déclaration alors que les entreprises de plus de 250 salariés en ont 11,2. Quant aux codes-types d’exonération, ce sont les entreprises de taille moyenne (entre 10 et 249 salariés) qui y recourent le plus avec 2,7 codes-types en moyenne par déclaration, davantage que les petites entreprises (2) mais aussi que les plus grandes (2,3).
 <!-- /tableau -->
 
-Source : PLEIADE- fichiers déclarations (hors périodes 62, hors annulation de déclaration) - secteur concurrentiel, mise à jour en juin 2020 pour les années 2018 à 2019. Le nombre moyen de codes-types utilisé par déclaration (9,1 en moyenne) augmente avec la taille de l’entreprise : en 2019, les entreprises de moins de 10 salariés affichent un ratio de 8,2 codes-types par déclaration alors que les entreprises de plus de 250 salariés en ont 11,2. Quant aux codes-types d’exonération, ce sont les entreprises de taille moyenne (entre 10 et 249 salariés) qui y recourent le plus avec 2,7 codes-types en moyenne par déclaration, davantage que les petites entreprises (2) mais aussi que les plus grandes (2,3).
-
 <!-- tableau id=p101-t464 pages=101 -->
-Tableau 2 ● Nombre moyen de « codes-type de personnel », selon la taille de l'entreprise
+- **Titre** : Tableau 2 ● Nombre moyen de « codes-type de personnel », selon la taille de l'entreprise
 
 | Tranche d’effectifs | Codes-types/BCR › 2010 | Codes-types/BCR › 2011 | Codes-types/BCR › 2012 | Codes-types/BCR › 2013 | Codes-types/BCR › 2014 | Codes-types/BCR › 2015 | Codes-types/BCR › 2016 | Codes-types/BCR › 2017 | Codes-types/BCR › 2018 | Codes-types/BCR › 2019 | Codes-types exo/BCR avec exo › 2010 | Codes-types exo/BCR avec exo › 2011 | Codes-types exo/BCR avec exo › 2012 | Codes-types exo/BCR avec exo › 2013 | Codes-types exo/BCR avec exo › 2014 | Codes-types exo/BCR avec exo › 2015 | Codes-types exo/BCR avec exo › 2016 | Codes-types exo/BCR avec exo › 2017 | Codes-types exo/BCR avec exo › 2018 | Codes-types exo/BCR avec exo › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2212,15 +2076,14 @@ Tableau 2 ● Nombre moyen de « codes-type de personnel », selon la taille de 
 | 10 à 249 salariés | 6,5 | 8,6 | 8,8 | 8,9 | 9,2 | 11,0 | 11,0 | 11,6 | 10,6 | 11,1 | 2,6 | 2,6 | 2,5 | 1,9 | 1,9 | 1,9 | 2,0 | 2,0 | 2,0 | 2,7 |
 | › >= 250 salariés | 7,0 | 8,9 | 8,8 | 8,9 | 9,4 | 11,2 | 11,2 | 11,9 | 10,8 | 11,2 | 2,0 | 2,1 | 2,1 | 1,6 | 1,6 | 1,7 | 1,8 | 1,8 | 1,8 | 2,3 |
 | Total | 5,4 | 7,2 | 7,8 | 7,9 | 8,2 | 9,7 | 9,4 | 9,9 | 8,9 | 9,1 | 2,2 | 2,2 | 2,2 | 1,7 | 1,7 | 1,7 | 1,8 | 1,7 | 1,7 | 2,2 |
-<!-- /tableau -->
 
-Source : ACOSS-Urssaf. Construction des indicateurs La part des entreprises faisant l’objet d’un remboursement suite à contrôle : la part des redressements en montant rapporte le montant des redressements négatifs rapporté au montant total des redressements. Le second indicateur est un indicateur en nombre : il rapporte le nombre d’entreprises ayant eu un redressement négatif sur le total des entreprises. Le nombre moyen de « codes-type de personnel » par déclaration : le nombre de codes-types par déclaration est une moyenne du nombre de codes-types distincts par déclaration ; le nombre de codes-types d’exonération par déclaration avec exonération est une moyenne du nombre de codes-types d’exonération distincts par déclaration ayant au moins un code-type d’exonération déclaré. Précisions méthodologiques  Pour la part des entreprises faisant l’objet d’un remboursement suite à contrôle, les données sont issues de la base de données de SIDéral. Concernant le nombre moyen de « codes-type de personnel » par établissement, les données sont issues de la base des déclarations et sont arrêtées à fin juin 2020.
+- **Source** : ACOSS-Urssaf. Construction des indicateurs La part des entreprises faisant l’objet d’un remboursement suite à contrôle : la part des redressements en montant rapporte le montant des redressements négatifs rapporté au montant total des redressements. Le second indicateur est un indicateur en nombre : il rapporte le nombre d’entreprises ayant eu un redressement négatif sur le total des entreprises. Le nombre moyen de « codes-type de personnel » par déclaration : le nombre de codes-types par déclaration est une moyenne du nombre de codes-types distincts par déclaration ; le nombre de codes-types d’exonération par déclaration avec exonération est une moyenne du nombre de codes-types d’exonération distincts par déclaration ayant au moins un code-type d’exonération déclaré. Précisions méthodologiques Pour la part des entreprises faisant l’objet d’un remboursement suite à contrôle, les données sont issues de la base de données de SIDéral. Concernant le nombre moyen de « codes-type de personnel » par établissement, les données sont issues de la base des déclarations et sont arrêtées à fin juin 2020.
+<!-- /tableau -->
 
 ###### Organisme responsable de la production de l’indicateur : ACOSS
 
 <!-- p. 102 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 102 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Obj ectif n°5 :  Améli orer l’ effici ence de l a gestion fi nanci ère et du r ecouvr ement 2.12. Réduire le coût du recouvrement des prélèvements sociaux1
 
@@ -2230,19 +2093,17 @@ Finalité L’indicateur permet de mesurer le coût de l’intervention de la br
 
 Source : ACOSS. En 2019, le coût de 100 euros encaissés s’établit à 24,1 centimes. Il diminue à nouveau, pour la seconde année consécutive, et atteint à son plus bas niveau observé. Ce résultat traduit une stabilité des coûts de gestion dans un contexte de progression des encaissements. Les charges de gestion 2019 ont ainsi été contenues à un niveau similaire à celui des années 2017 et 2018. Elles progressent +0,2 % en 2019 : les frais de personnel étant stables et les autres dépenses de fonctionnement en très légère augmentation (+0,7 %). Les encaissements globaux du compte ACOSS ont, pour leur part, augmenté de 3,1 % (après +3,5 % en 2018) : +18,3 %3 % pour les encaissements parvenus au siège de l’ACOSS et -2,7 % pour les cotisations et contributions sociales collectées par les Urssaf et CGSS, ces évolutions contrastées reflétant, pour partie, les modifications de législation intervenues en 2019 (baisse du taux de cotisations patronales maladie notamment).
 
-##### Tableau 1 ● Nature des charges
-
 <!-- tableau id=p102-t449 pages=102 -->
-Tableau 1 ● Nature des charges
+- **Titre** : Tableau 1 ● Nature des charges
 
 | Nature des charges (en M€) | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Evolution 2019/2018 | Structure 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Frais de personnels | 935,9 | 913,9 | 901,9 | 894,7 | 897,8 | 900,4 | 900,2 | 0,0% | 70,4% |
 | Autres dépenses de fonctionnement | 380,8 | 425,1 | 353,4 | 353 | 382,9 | 376,5 | 379,1 | 0,7% | 29,6% |
 | Total des charges | 1 316,7 | 1 339,0 | 1 255,3 | 1 247,7 | 1 280,8 | 1 276,9 | 1 279,4 | 0,2% | 100% |
-<!-- /tableau -->
 
-Source : comptes combinés A compter de l’année 2016, le tableau de répartition des charges s’appuie sur les données comptables (Budgétaires les années antérieures). La principale modification tient à la manière de comptabiliser l’Interim, désormais dans les ADF au lieu d’être dans les frais de personnels. Les rubriques amortissements et autres (du tableau des années antérieures) ont par ailleurs été regroupées dans les ADF. L’ensemble de la série tient compte de ces modifications. Construction de l’indicateur Il rapporte les charges de fonctionnement de gestion administrative de l’exercice sur le montant des encaissements du même exercice. Les différents éléments de ce ratio sont définis de la façon suivante :
+- **Source** : comptes combinés A compter de l’année 2016, le tableau de répartition des charges s’appuie sur les données comptables (Budgétaires les années antérieures). La principale modification tient à la manière de comptabiliser l’Interim, désormais dans les ADF au lieu d’être dans les frais de personnels. Les rubriques amortissements et autres (du tableau des années antérieures) ont par ailleurs été regroupées dans les ADF. L’ensemble de la série tient compte de ces modifications. Construction de l’indicateur Il rapporte les charges de fonctionnement de gestion administrative de l’exercice sur le montant des encaissements du même exercice. Les différents éléments de ce ratio sont définis de la façon suivante :
+<!-- /tableau -->
 
 -le numérateur recouvre l’ensemble des charges de la branche du recouvrement (classe 6 du plan comptable unique des organismes de sécurité sociale), à l’exception des charges financières (charges d’intérêts, perte sur créance…), des charges exceptionnelles, ainsi que de certaines charges liées aux pertes sur créances irrécouvrables. Toutes les dépenses pour le compte du régime général sont également exclues du numérateur, ainsi que les frais d’actes et de contentieux (dépenses de fonctionnement et de personnels des tribunaux des affaires de sécurité sociale, et des tribunaux de contentieux de l’incapacité),
 
@@ -2254,7 +2115,6 @@ Source : comptes combinés A compter de l’année 2016, le tableau de répartit
 
 <!-- p. 103 -->
 <!-- entete-page: Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 103 -->
 
 ### 2.13. Réduire les taux de restes à recouvrer des cotisants URSSAF
 
@@ -2274,7 +2134,6 @@ Source : ACOSS
 
 <!-- p. 104 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 104 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 Le niveau du taux de restes à recouvrer dépend très fortement du statut du cotisant : ainsi, le taux de reste à recouvrer des travailleurs indépendants est plus élevé que celui des entreprises. L’indicateur varie également fortement en fonction de la zone géographique sur laquelle il est calculé ; son niveau est plus élevé dans les départements et régions d’outre-mer (DROM) qu’en métropole. Le taux de restes à recouvrer du secteur privé à 18 mois en métropole est en baisse par rapport à 2018, en métropole (-0,12 point) et dans les DOM (-2,2 points).
 
@@ -2284,9 +2143,9 @@ Le niveau du taux de restes à recouvrer dépend très fortement du statut du co
 | Tranche d'effectif de l'entreprise | 2013 2014 2015 2016 2017 2018 2019 |
 | › moins de 10 salariés 10 à 19 salariés 20 à 49 salariés 50 à 249 salariés 250 à 399 salariés 400 à 1999 salariés Plus de 2000 salariés | 2,63 2,58 2,36 2,16 2,78 2,34 1,69 1,43 1,33 1,18 1,01 1,05 1,01 0,88 0,94 0,83 0,68 0,59 0,60 0,60 0,60 0,49 0,46 0,43 0,32 0,33 0,32 0,35 0,40 0,42 0,32 0,18 0,19 0,20 0,17 0,24 0,26 0,16 0,06 0,10 0,10 0,12 0,03 0,10 0,02 0,02 0,02 0,03 0,07 |
 | Total | 0,77 0,75 0,64 0,54 0,64 0,61 0,49 |
-<!-- /tableau -->
 
-Source : ACOSS. La baisse du taux de restes à recouvrer observée en 2019 est concentrée sur les petites entreprises. Ainsi le taux des entreprises de moins de 10 salariés est passé de 2,34 à 1,69 %9 %, soit -0,65 point. Cependant une partie de cette baisse s’explique par le nouveau mode de calcul des taxations d’office (TO) en 2019 qui a entrainé une chute des restes à recouvrer en TO ; la part des TO étant plus importante dans les entreprises de moins de 10 salariés, l’impact est par conséquent plus important pour ces entreprises. Le taux de restes à recouvrer des cotisations décroît avec la taille de l’entreprise : en 2019, le taux des entreprises de moins de 10 salariés (1,69 %) est plus de 3 fois supérieur au taux moyen (0,49 %), tandis que celui des entreprises de 250 salariés à 399 salariés est de 0,17 %. Celui des entreprises de plus de 2000 salariés : 0,07 % (cf. tableau 1).
+- **Source** : ACOSS. La baisse du taux de restes à recouvrer observée en 2019 est concentrée sur les petites entreprises. Ainsi le taux des entreprises de moins de 10 salariés est passé de 2,34 à 1,69 %9 %, soit -0,65 point. Cependant une partie de cette baisse s’explique par le nouveau mode de calcul des taxations d’office (TO) en 2019 qui a entrainé une chute des restes à recouvrer en TO ; la part des TO étant plus importante dans les entreprises de moins de 10 salariés, l’impact est par conséquent plus important pour ces entreprises. Le taux de restes à recouvrer des cotisations décroît avec la taille de l’entreprise : en 2019, le taux des entreprises de moins de 10 salariés (1,69 %) est plus de 3 fois supérieur au taux moyen (0,49 %), tandis que celui des entreprises de 250 salariés à 399 salariés est de 0,17 %. Celui des entreprises de plus de 2000 salariés : 0,07 % (cf. tableau 1).
+<!-- /tableau -->
 
 Les taux des restes à recouvrer des travailleurs indépendants s’établit en 2019 à 5,4 % en métropole, en hausse de 0,9 point, qui fait suite à 3 années consécutives de baisse. Hors taxations d’office (TO), le taux est ramené à 3,6 % (+0,5 point par rapport à 2018) mais qui reste inférieur au niveau 2017. Dans les DOM, le taux est également en hausse (46,3 % et +3,5 points). Hors TO, le taux est de 27,9 % (+1,4 point). Ces taux restent en deçà du niveau de 2017. Construction de l’indicateur L’indicateur rapporte le montant des cotisations exigibles au cours de l’année civile n (au 30 juin de l’année n + 1), au montant total des cotisations liquidées au titre de l’année n. Les différentes cotisations recouvrées par catégorie :
 
@@ -2298,7 +2157,6 @@ Les taux des restes à recouvrer des travailleurs indépendants s’établit en 
 
 <!-- p. 105 -->
 <!-- entete-page: Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 105 -->
 
 ### 2.14. Améliorer le ciblage de l’activité de contrôle
 
@@ -2312,7 +2170,6 @@ Source : ACOSS, champ : métropole Avant 2015, l’indicateur suivi était déno
 
 <!-- p. 106 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 106 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 ### 2.15. Augmenter les montants recouvrés au titre des contrôles contre le travail dissimulé
 
@@ -2326,7 +2183,6 @@ Source : ACOSS. Depuis près de dix ans, et à l’exception de l’année 2017,
 
 <!-- p. 107 -->
 <!-- entete-page: Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 107 -->
 
 ##### Graphique 2 ● Fréquence de redressements au titre de la lutte contre le travail dissimulé
 
@@ -2339,12 +2195,9 @@ Précisions méthodologiques Le premier indicateur inclut l’ensemble des redre
 ##### Organisme responsable de la production de l’indicateur : ACOSS
 
 <!-- p. 109 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Financement • 109 -->
-
-## LISTE DES SIGLES UTILISES
 
 <!-- tableau id=p109-t122 pages=109 -->
-LISTE DES SIGLES UTILISES
+- **Titre** : LISTE DES SIGLES UTILISES
 
 | A |  | CRDS | Contribution pour le remboursement de la dette sociale |
 | --- | --- | --- | --- |
@@ -2394,7 +2247,6 @@ LISTE DES SIGLES UTILISES
 
 <!-- p. 110 -->
 <!-- entete-page: Liste des sigles utilisés -->
-<!-- pied-page: 110 • Rapport d'évaluation des politiques de sécurité sociale - Financement -->
 
 <!-- tableau id=p110-t061 pages=110 -->
 | HCR Hôtels, cafés, restaurants | RTT | Réduction du temps de travail |
@@ -2437,10 +2289,8 @@ LISTE DES SIGLES UTILISES
 | PSS Plafond de la sécurité sociale |  |  |
 <!-- /tableau -->
 
-#### R
-
 <!-- tableau id=p110-t744 pages=110 -->
-R
+- **Titre** : R
 
 |  |  |
 | --- | --- |

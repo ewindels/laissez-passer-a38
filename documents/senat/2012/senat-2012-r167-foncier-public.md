@@ -229,7 +229,7 @@ Le taux d’effort des ménages s’est ainsi accru d’au moins deux points ent
 D’après les données du Commissariat général au développement durable (CGDD)4, un ménage sur deux consacre plus de 18,5 % de ses revenus à son habitation principale5. Le taux d’effort est beaucoup plus élevé pour les ménages les plus modestes.
 
 <!-- tableau id=p012-t378 pages=12 -->
-TAUX D’EFFORT MÉDIAN EN FONCTION DES REVENUS DES MÉNAGES
+- **Titre** : TAUX D’EFFORT MÉDIAN EN FONCTION DES REVENUS DES MÉNAGES
 
 |  | Taux d’effort médian en 2010 (en %) | Évolution du taux d’effort (en points) › 1996-2006 | Évolution du taux d’effort (en points) › 2008-2010 |
 | --- | --- | --- | --- |
@@ -238,9 +238,9 @@ TAUX D’EFFORT MÉDIAN EN FONCTION DES REVENUS DES MÉNAGES
 | 2ème quartile du niveau de vie | 21,3 | \+ 1,6 | \+ 0,4 |
 | 3ème quartile du niveau de vie | 18,9 | \+ 0,4 | \+ 0,1 |
 | 4ème quartile du niveau de vie | 11,0 | - 1,5 | \+ 0,1 |
-<!-- /tableau -->
 
-Source : « La part du logement dans le budget des ménages en 2010 », Commissariat général au développement durable, mars 2012.
+- **Source** : « La part du logement dans le budget des ménages en 2010 », Commissariat général au développement durable, mars 2012.
+<!-- /tableau -->
 
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 4. 2 « L’état du mal-logement en France », 17ème rapport annuel, Fondation Abbé Pierre, 2012, p. 33. 3 Étude d’impact annexée au présent projet de loi, p. 4. 4 « La part du logement dans le budget des ménages en 2010 », Commissariat général au développement durable, mars 2012. 5 En incluant loyers, charges, taxes, remboursements d’emprunts, dépenses d’eau et d’énergie.
 
@@ -260,14 +260,14 @@ Au cours des cinq dernières années, la production de logements n’a jamais pe
 PRODUCTION DE LOGEMENTS
 
 <!-- tableau id=p013-t496 pages=13 -->
-(2008-2011)
+- **Titre** : (2008-2011)
 
 |  | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
 | Nombre de logements mis en chantier | 467 000 | 330 000 | 360 000 | Plus de 400 000 |
-<!-- /tableau -->
 
-Source : Étude d’impact annexée au présent projet de loi, p. 5.
+- **Source** : Étude d’impact annexée au présent projet de loi, p. 5.
+<!-- /tableau -->
 
 Depuis 1997, le nombre moyen de logements construits annuellement est de 368 000, soit moins de 75 % des besoins maximaux identifiés4. Les besoins en logement, notamment dans les « zones tendues », sont donc loin d’être satisfaits.
 
@@ -285,7 +285,7 @@ Votre rapporteur relève que le rythme de financement de logements sociaux s’e
 NOMBRE DE LOGEMENTS SOCIAUX FINANCÉS OU AGRÉÉS
 
 <!-- tableau id=p014-t370 pages=14 -->
-(2000-2011, hors ANRU)
+- **Titre** : (2000-2011, hors ANRU)
 
 |  | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -293,9 +293,9 @@ NOMBRE DE LOGEMENTS SOCIAUX FINANCÉS OU AGRÉÉS
 | PLUS5 | 39 113 | 38 732 | 41 812 | 41 780 | 50 633 | 45 767 | 48 199 | 57 409 | 58 607 | 51 542 |
 | PLS6 | 11 834 | 16 047 | 24 361 | 21 589 | 36 519 | 37 888 | 36 832 | 39 979 | 45 113 | 41 103 |
 | Total | 56 135 | 59 813 | 71 896 | 68 333 | 95 069 | 96 174 | 101 687 | 118 659 | 130 651 | 116 128 |
-<!-- /tableau -->
 
-Source : ministère de l’Égalité des territoires et du logement
+- **Source** : ministère de l’Égalité des territoires et du logement
+<!-- /tableau -->
 
 Pour autant, ces bons résultats ne sont pas à mettre au crédit de l’État, qui s’est clairement désengagé de la politique du logement social au cours des dernières années. Comme le soulignait en effet notre ancien collègue Thierry Repentin, la subvention unitaire de l’État est passée entre 2002 et 2012 de 6 000 à 600 euros pour un prêt locatif à usage social
 
@@ -308,15 +308,16 @@ Pour autant, ces bons résultats ne sont pas à mettre au crédit de l’État, 
 
 L’accélération du rythme de construction de logements sociaux est donc due à la mobilisation importante des autres acteurs, au premier rang desquels les bailleurs sociaux et les collectivités territoriales. Comme le relevait Thierry Repentin, « le niveau des subventions des collectivités locales est aujourd’hui équivalent, voire bien souvent supérieur, à celui des subventions de l’État »2.
 
-<!-- tableau id=p015-t277 pages=15 unite="(en euros)" -->
-MODALITÉS DU BOUCLAGE FINANCIER DE PRÊTS PLUS ET PLAI
+<!-- tableau id=p015-t277 pages=15 -->
+- **Titre** : MODALITÉS DU BOUCLAGE FINANCIER DE PRÊTS PLUS ET PLAI
+- **Unité** : (en euros)
 
 | 2011 › Subventions de l’État › Subventions des collectivités locales | PLUS › Île-de-France › 10 756 (6,1 %) › 22 078 (12,5 %) | PLUS › Hors Île-de-France › 2 071 (1,6 %) › 8 032 (6,0 %) | PLUS › France hors DOM › 3 909 (2,7 %) › 11 004 (7,7 %) | PLAI › Île-de-France › 30 000 (15,4 %) › 24 410 (9,1 %) | PLAI › Hors Île-de-France › 11 416 (8,6 %) › 11 960 (9,1 %) | PLAI › France hors DOM › 14 221 (10,0 %) › 13 839 (9,8 %) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total de l’opération | 177 149 | 132 953 | 142 304 | 194 577 | 132 085 | 141 517 |
-<!-- /tableau -->
 
-Source : Avis n° 111 (2011-2012), p. 23.
+- **Source** : Avis n° 111 (2011-2012), p. 23.
+<!-- /tableau -->
 
 Votre rapporteur salue la forte mobilisation des bailleurs sociaux et des collectivités territoriales en faveur de la construction de logements sociaux. La mobilisation des bailleurs sociaux est d’autant plus remarquable qu’ils ont dû subir les effets du « prélèvement HLM » mis en place dans le cadre de la loi de finances pour 20113, véritable ponction sur leurs trésoreries.
 
@@ -1040,7 +1041,7 @@ Dans ce contexte, le 28 mars 2008, le Comité interministériel pour le dévelop
 Les résultats obtenus à la fin de l’année 2011 sont relativement décevants : le taux de réalisation du programme n’a atteint que 70 %, avec 42 000 logements mis en chantier, dont 20 500 logements sociaux.
 
 <!-- tableau id=p044-t482 pages=44 -->
-BILAN DU PREMIER PROGRAMME DE MOBILISATION DU FONCIER DE L’ÉTAT ET DE SES ÉTABLISSEMENTS PUBLICS EN FAVEUR DU LOGEMENT
+- **Titre** : BILAN DU PREMIER PROGRAMME DE MOBILISATION DU FONCIER DE L’ÉTAT ET DE SES ÉTABLISSEMENTS PUBLICS EN FAVEUR DU LOGEMENT
 
 |  | Nombre de sites | Surface (hectares) | Nombre de logements | Nombre de logements sociaux |
 | --- | --- | --- | --- | --- |
@@ -1049,9 +1050,9 @@ BILAN DU PREMIER PROGRAMME DE MOBILISATION DU FONCIER DE L’ÉTAT ET DE SES ÉT
 | mises en 2010 chantier | 185 | 179,9 | 13 258 | 5 140 |
 | 2011 | 155 | 150,4 | 9 053 | 5 275 |
 | Total pour la période 2008-2011 | 546 | 533,4 | 42 114 | 20 535 |
-<!-- /tableau -->
 
-Source : « Bilan 2008-2011 et perspectives », Comité interministériel pour le développement de l’offre de logement, 15 mars 2012, p. 12.
+- **Source** : « Bilan 2008-2011 et perspectives », Comité interministériel pour le développement de l’offre de logement, 15 mars 2012, p. 12.
+<!-- /tableau -->
 
 [^1]: 1 Étude d’impact annexée au présent projet de loi, p. 12. 2 Ibid., p. 13. 3 Ibid., p. 13. 4 Ibid., p. 13.
 
@@ -1061,7 +1062,7 @@ Source : « Bilan 2008-2011 et perspectives », Comité interministériel pour l
 Le taux de réalisation a atteint des niveaux très différents d’une région à l’autre, le potentiel de réalisation de logements sur du foncier public étant très hétérogène : la région d’Île-de-France avait effectué ainsi près de 60 % des objectifs de réalisation de logements.
 
 <!-- tableau id=p045-t193 pages=45-46 -->
-BILAN PAR RÉGION DU PREMIER PROGRAMME DE MOBILISATION DU FONCIER DE L’ÉTAT ET DE SES ÉTABLISSEMENTS PUBLICS EN FAVEUR DU LOGEMENT
+- **Titre** : BILAN PAR RÉGION DU PREMIER PROGRAMME DE MOBILISATION DU FONCIER DE L’ÉTAT ET DE SES ÉTABLISSEMENTS PUBLICS EN FAVEUR DU LOGEMENT
 
 |  | Total de logements réalisés (2008-2011) › Logements | Total de logements réalisés (2008-2011) › dont logements sociaux | Taux d’avancement › Logements (en %) | Taux d’avancement › Logements sociaux (en %) |
 | --- | --- | --- | --- | --- |
@@ -2010,7 +2011,7 @@ En outre, le présent article conduit à modifier les bénéficiaires du prélè
 MODIFICATION DE L’ORDRE DES BÉNÉFICIAIRES DU PRÉLÈVEMENT SUR LES RESSOURCES FISCALES DES COMMUNES SOUMISES À
 
 <!-- tableau id=p082-t143 pages=82 -->
-L’ARTICLE 55
+- **Titre** : L’ARTICLE 55
 
 | Ordre actuel des bénéficiaires | Ordre des bénéficiaires prévu par l’article 14 du présent projet de loi |
 | --- | --- |
@@ -3233,7 +3234,7 @@ Le projet de loi est adopté sans modification.
 TABLEAU  COMPARATIF
 
 <!-- tableau id=p133-t129 pages=133-134 -->
-___
+- **Titre** : ___
 
 | Texte en vigueur | Texte du projet de loi | Texte adopté par l’Assemblée nationale | Texte de la commission |
 | --- | --- | --- | --- |

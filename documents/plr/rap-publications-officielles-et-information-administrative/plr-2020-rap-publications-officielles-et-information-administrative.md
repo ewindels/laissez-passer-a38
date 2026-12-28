@@ -178,7 +178,7 @@ En attendant les résultats du projet « Chorus CAN » piloté par l’AIFE visa
 ### Indicateur 1.1 : Accès aux informations et aux démarches administratives
 
 <!-- tableau id=p009-t672 pages=9 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2022 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -202,7 +202,7 @@ Le nombre total de visites tient compte de la consultation des contenus directem
 ### Indicateur 1.2 : Diffusion de la norme juridique
 
 <!-- tableau id=p010-t259 pages=10 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2022 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -325,10 +325,8 @@ Le nombre d’abonnés au sommaire électronique du Journal officiel est de 108�
 | Total | 177 300 000 | 173 159 046 | -4 140 954 |
 <!-- /tableau -->
 
-### RECETTES 2020 DU BUDGET ANNEXE
-
 <!-- tableau id=p014-t568 pages=14 -->
-RECETTES 2020 DU BUDGET ANNEXE
+- **Titre** : RECETTES 2020 DU BUDGET ANNEXE
 
 | LIBELLE | Exécution 2018 | Exécution 2019 | PLF 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -492,7 +490,7 @@ L’imprimerie s’adapte à l’évolution des besoins des clients, avec un dé
 ### INDICATEUR 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p022-t278 pages=22 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -514,7 +512,7 @@ Cet indicateur composite permet d’avoir une meilleure mesure du trafic sur le 
 ### INDICATEUR 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p022-t516 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,7 +530,7 @@ Commentaires : les rectificatifs imputables à la DILA sont à mettre en relatio
 ### INDICATEUR 1.3 – Développer l'édition numérique
 
 <!-- tableau id=p022-t759 pages=22 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -612,10 +610,8 @@ L’audience de l’année 2020, première année complète d’exploitation du 
 
 ## PRÉSENTATION DES CRÉDITS
 
-### PRÉSENTATION DES CRÉDITS SELON L'ARTICLE 18-II DE LA LOLF
-
 <!-- tableau id=p025-t225 pages=25 -->
-PRÉSENTATION DES CRÉDITS SELON L'ARTICLE 18-II DE LA LOLF
+- **Titre** : PRÉSENTATION DES CRÉDITS SELON L'ARTICLE 18-II DE LA LOLF
 
 | Section / Nature de dépense | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -634,10 +630,8 @@ PRÉSENTATION DES CRÉDITS SELON L'ARTICLE 18-II DE LA LOLF
 | Total | 51 440 000 | 38 012 225 |  | 46 735 000 | 39 792 338 |  |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR ACTION ET SECTION
-
 <!-- tableau id=p025-t561 pages=25 -->
-PRÉSENTATION DES CRÉDITS PAR ACTION ET SECTION
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR ACTION ET SECTION
 
 | Action / Section | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -655,10 +649,8 @@ PRÉSENTATION DES CRÉDITS PAR ACTION ET SECTION
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT D'AENE
-
 <!-- tableau id=p026-t263 pages=26 -->
-ARRÊTÉS DE REPORT D'AENE
+- **Titre** : ARRÊTÉS DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -666,10 +658,8 @@ ARRÊTÉS DE REPORT D'AENE
 | Total |  | 1 013 403 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p026-t391 pages=26 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,10 +667,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 700 000 |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t519 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -692,10 +680,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p027-t245 pages=27 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -705,10 +691,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 11 535 779 | dont CP consommés en 2020 sur engagements 2020 (P4) | 25 830 140 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p027-t460 pages=27 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,10 +744,8 @@ Les RAP devraient être couverts par des CP 2021 à hauteur de 16,5 M€.
 
 ### ACTION
 
-### 01 – Diffusion légale
-
 <!-- tableau id=p029-t242 pages=29 -->
-01 – Diffusion légale
+- **Titre** : 01 – Diffusion légale
 
 | Sections / Dépenses | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -820,10 +802,8 @@ En 2020, l’exécution sur cette activité budgétaire relative aux dépenses l
 
 ### ACTION
 
-### 02 – Information administrative, édition publique et promotion
-
 <!-- tableau id=p031-t185 pages=31 -->
-02 – Information administrative, édition publique et promotion
+- **Titre** : 02 – Information administrative, édition publique et promotion
 
 | Sections / Dépenses | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1081,7 +1061,7 @@ La crise sanitaire de la Covid-19 a toutefois retardé la mise en œuvre des pro
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 <!-- tableau id=p037-t147 pages=37 -->
-Le tableau ci-dessous retrace l’ensemble des investissements réalisés par la DILA en 2020 :
+- **Titre** : Le tableau ci-dessous retrace l’ensemble des investissements réalisés par la DILA en 2020 :
 
 | PROJETS 2020 | AE | CP |
 | --- | --- | --- |
@@ -1187,7 +1167,7 @@ La DILA a poursuivi en 2020 ses efforts de maîtrise des dépenses de fonctionne
 ### INDICATEUR 1.1 – Ratio d'efficience bureautique
 
 <!-- tableau id=p042-t274 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1207,7 +1187,7 @@ Commentaires : Depuis le 1er janvier 2016, l’assistance bureautique est sous-
 ### INDICATEUR 1.2 – Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p042-t498 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1225,7 +1205,7 @@ Commentaires : Le ratio interministériel d’efficience de la gestion des resso
 ### INDICATEUR 1.3 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p042-t717 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1296,7 +1276,7 @@ Outre sa participation au « duoday » et des actions de sensibilisation des p
 ### INDICATEUR 2.1 – Efficience de la gestion immobilière
 
 <!-- tableau id=p045-t209 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,10 +1308,8 @@ Dans le but de poursuivre la rationalisation immobilière, de réaliser des éco
 
 ## PRÉSENTATION DES CRÉDITS
 
-### PRÉSENTATION DES CRÉDITS SELON L'ARTICLE 18-II DE LA LOLF
-
 <!-- tableau id=p046-t225 pages=46 -->
-PRÉSENTATION DES CRÉDITS SELON L'ARTICLE 18-II DE LA LOLF
+- **Titre** : PRÉSENTATION DES CRÉDITS SELON L'ARTICLE 18-II DE LA LOLF
 
 | Section / Nature de dépense | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,10 +1328,8 @@ PRÉSENTATION DES CRÉDITS SELON L'ARTICLE 18-II DE LA LOLF
 | Total | 110 178 854 | 90 433 884 |  | 109 878 854 | 95 239 676 |  |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR ACTION ET SECTION
-
 <!-- tableau id=p046-t533 pages=46 -->
-PRÉSENTATION DES CRÉDITS PAR ACTION ET SECTION
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR ACTION ET SECTION
 
 | Action / Section | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1377,10 +1353,8 @@ PRÉSENTATION DES CRÉDITS PAR ACTION ET SECTION
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p047-t283 pages=47 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1388,10 +1362,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  | 1 284 766 | 5 210 000 | 1 284 766 | 5 210 000 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p047-t411 pages=47 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1407,10 +1379,9 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p048-t355 pages=48 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p048-t355 pages=48 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2019 (1) | Réalisation 2019 (2) | LFI + LFR 2020 (3) | Transferts de gestion 2020 (4) | Réalisation 2020 (5) | Écart à LFI + LFR 2020 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1422,7 +1393,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | 0,00 | 527,18 | 605,00 | 0,00 | 495,39 | -109,61 |
 <!-- /tableau -->
 
-<!-- tableau id=p048-t528 pages=48 unite="(en ETPT)" -->
+<!-- tableau id=p048-t528 pages=48 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2020 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2019 sur 2020 | dont impact du schéma d'emplois 2020 sur 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1205 – Catégorie A+ | 0,00 | 0,00 | 0,00 | \+0,50 | \+0,50 | 0,00 |
@@ -1436,10 +1409,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- p. 49 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 49 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p049-t150 pages=49 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p049-t150 pages=49 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1463,10 +1435,8 @@ Le taux d’utilisation du plafond d’emplois ouvert en 2020 (605 ETPT) est de 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
 <!-- tableau id=p049-t597 pages=49 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | ETP au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,10 +1444,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 605,00 | 495,39 | 0,00 | 0,00 | 0,01 | 488,90 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p049-t710 pages=49 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -1505,10 +1473,8 @@ Les niveaux de formation de ces apprentis sont les suivants :
 
 - Niveau 7 / Diplôme de niveau bac +5 à +7 : 8 apprentis.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p050-t380 pages=50 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2019 | Prévision LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- |
@@ -1533,10 +1499,9 @@ S’agissant des prestations sociales et allocations diverses, elles se chiffren
 <!-- p. 51 -->
 <!-- entete-page: PLR 2020 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 51 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p051-t141 pages=51 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p051-t141 pages=51 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -1573,10 +1538,8 @@ Le coût du plan de départ CAVA, défini par la convention du 29 août 2016 et 
 
 Les autres variations concernent notamment la hausse du déficit des caisses de pensions (+ 0,4 M€) en raison de l’augmentation du nombre de pensionnés et de la baisse du nombre de cotisants, les évolutions conventionnelles de la presse parisienne de la rémunération des salariés de droit privé et les revalorisations de l’indemnité de fonctions, de sujétions et d’expertise (IFSE) des fonctionnaires. Ces ajustements sont en partie atténués par la variation du montant des subrogations.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p051-t679 pages=51 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1590,10 +1553,8 @@ COÛTS ENTRÉE-SORTIE
 <!-- p. 52 -->
 <!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2020 -->
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p052-t136 pages=52 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1639,10 +1600,8 @@ Certaines dépenses de santé (visites médicales, soins…) sont prises en char
 
 ### DÉPENSES PLURIANNUELLES
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p053-t245 pages=53 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -1652,10 +1611,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 11 012 379 | dont CP consommés en 2020 sur engagements 2020 (P4) | 33 467 295 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p053-t460 pages=53 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1691,10 +1648,8 @@ Un reste à payer portant sur un EJ de la SACI-JO d’un montant de 61  066,36�
 
 ### ACTION
 
-### 01 – Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p055-t242 pages=55 -->
-01 – Pilotage, modernisation et activités numériques
+- **Titre** : 01 – Pilotage, modernisation et activités numériques
 
 | Sections / Dépenses | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,10 +1764,8 @@ Elles sont constituées :
 
 ### ACTION
 
-### 02 – Promotion et distribution des publications
-
 <!-- tableau id=p057-t498 pages=57 -->
-02 – Promotion et distribution des publications
+- **Titre** : 02 – Promotion et distribution des publications
 
 |  | Autorisations d'engagement | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1837,10 +1790,8 @@ Elles sont constituées :
 
 ### ACTION
 
-### 03 – Dépenses de personnel
-
 <!-- tableau id=p058-t185 pages=58 -->
-03 – Dépenses de personnel
+- **Titre** : 03 – Dépenses de personnel
 
 | Sections / Dépenses | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1861,10 +1812,8 @@ Elles sont constituées :
 
 ### ACTION
 
-### 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
-
 <!-- tableau id=p058-t516 pages=58 -->
-04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
+- **Titre** : 04 – Convention État - Société anonyme de composition et d'impression des journaux officiels
 
 | Sections / Dépenses | Autorisations d'engagement › LFI | Autorisations d'engagement › Exécution | Autorisations d'engagement › FdC et AdP | Crédits de paiement › LFI | Crédits de paiement › Exécution | Crédits de paiement › FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |

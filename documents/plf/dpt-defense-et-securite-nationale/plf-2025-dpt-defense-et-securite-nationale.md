@@ -319,7 +319,9 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p016-t189 pages=16 unite="(en millions d'euros)" -->
+<!-- tableau id=p016-t189 pages=16 -->
+- **Unité** : (en millions d'euros)
+
 | Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2023 | Chiffrage 2024 | Chiffrage 2025 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits et de certaines prestations versées aux orphelins de guerre Bénéficiaires 2023 : 1178316 Ménages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1934 - Dernière modification : 2023 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-4° (a, b, c, d et e), 81-12° | 93 | 92 | 90 |
@@ -345,7 +347,7 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 ### Taux de réalisation des équipements
 
 <!-- tableau id=p018-t341 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -367,7 +369,7 @@ OBJECTIF P178-20283 : Commander des forces, aptes à comprendre et influencer
 ### Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p019-t257 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +395,7 @@ La cible de l’indicateur est fixée à un niveau correspondant au financement 
 ### Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p019-t664 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,7 +442,7 @@ Menée avec nos partenaires, la préparation opérationnelle des forces conditio
 ### Niveau de réalisation des activités et de l’entraînement
 
 <!-- tableau id=p020-t698 pages=20-21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -472,7 +474,7 @@ Ces données sensibles font l’objet d’une mention de protection « Diffusion
 ### Entrainements du domaine spatial
 
 <!-- tableau id=p021-t499 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -511,7 +513,7 @@ Pour atteindre cette cible, le Commandement de l’espace adoptera une double ap
 ### Entrainement du domaine Cyber
 
 <!-- tableau id=p022-t346 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -546,7 +548,7 @@ Il n’y a pas de modèle capacitaire crédible, équilibré et cohérent, ni d�
 ### Coût de la fonction maintien en condition opérationnelle par milieu
 
 <!-- tableau id=p023-t229 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,7 +609,7 @@ MCO aéronautique Les cibles prennent en compte les effets d’évolution de l�
 ### Disponibilité des matériels
 
 <!-- tableau id=p024-t335 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -640,7 +642,7 @@ Ces données sensibles font l’objet d’une mention de protection « Diffusion
 ### Coût de la fonction « restauration-hébergement »
 
 <!-- tableau id=p025-t177 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -676,7 +678,7 @@ Les cibles définies tiennent compte des ambitions du ministère en vue de promo
 ### Soutien du SSA aux opérations
 
 <!-- tableau id=p025-t653 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -713,7 +715,7 @@ L’indicateur mesure le taux de satisfaction des demandes de soutien des activi
 ### Améliorer le soutien du combattant
 
 <!-- tableau id=p026-t376 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -741,7 +743,7 @@ Les cibles d’acquisition de matériel ont été mises à jour afin de prendre 
 ### Soutien des opérations par la DIRISI
 
 <!-- tableau id=p026-t736 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,7 +794,7 @@ La cible de cet indicateur permet de mesurer l’efficacité opérationnelle du 
 ### Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 <!-- tableau id=p030-t354 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -839,7 +841,7 @@ L’efficacité de nos réponses militaires dépend de la qualité de la chaîne
 ### Signalements stratégiques
 
 <!-- tableau id=p031-t438 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,7 +906,7 @@ La cible annuelle est estimée à environ trois exercices par mois de niveau CPC
 ### Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p034-t327 pages=34 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -943,7 +945,7 @@ La multiplication des domaines de confrontation est propice aux stratégies hybr
 ### Volume de personnel militaire déployé
 
 <!-- tableau id=p035-t321 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -986,7 +988,7 @@ La diminution des effectifs déployés en Afrique centrale et en Afrique de l’
 ### Veiller à la sécurité des Français à l'étranger
 
 <!-- tableau id=p038-t327 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,7 +1033,7 @@ Lorsque le CDCS active une réponse téléphonique, le nombre de répondants est
 ### Contrôle des navires
 
 <!-- tableau id=p039-t514 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,7 +1073,7 @@ Ratio entre :
 ### Engagement des forces mobiles
 
 <!-- tableau id=p040-t336 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1113,7 +1115,7 @@ Lorsque les escadrons de gendarmerie mobile ne sont pas engagés sur des opérat
 ### Taux d'évolution des stocks collectés de munitions anciennes (Explosive Ordonnance Disposal ou EOD)
 
 <!-- tableau id=p041-t257 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,7 +1158,7 @@ Les objectifs à partir de 2025 sont plus ambitieux et s’inscrivent dans la pe
 ### Interventions sur objets suspects dans les délais (Improvised Explosive Devices Disposal ou IEDD)
 
 <!-- tableau id=p042-t177 pages=42 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1199,7 +1201,7 @@ Les cibles demeurent stables sur les années à venir. Elles représentent un ha
 ### Niveau de sécurité des systèmes d'information de l'État
 
 <!-- tableau id=p042-t706 pages=42-43 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1292,7 +1294,7 @@ L’efficacité de nos réponses militaires dépend de la qualité de la chaîne
 ### États-majors tactiques
 
 <!-- tableau id=p046-t521 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1354,7 +1356,7 @@ Par états-majors tactiques aptes, l’armée de l’Air et de l’Espace (AAE) 
 ### Exercices impliquant les états-majors
 
 <!-- tableau id=p048-t177 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,7 +1396,7 @@ Niveau Interarmées : La préparation opérationnelle constitue le socle de cré
 ### Volume de personnel militaire déployé
 
 <!-- tableau id=p049-t177 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1424,7 +1426,7 @@ Cet indicateur caractérise un niveau d’activité, plus qu’un objectif de pe
 ### Efficacité du pré-positionnement des forces
 
 <!-- tableau id=p049-t628 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1457,7 +1459,7 @@ Dans le cadre du plan « Afrique autrement », le socle des forces françaises p
 ### Signalements stratégiques
 
 <!-- tableau id=p050-t494 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,7 +1514,7 @@ La cible annuelle est estimée à environ trois exercices par mois de niveau CPC
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p054-t203 pages=54 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,7 +1651,7 @@ Dans le domaine des enseignements de défense et de sécurité, le secrétaire g
 ### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- tableau id=p058-t462 pages=58 -->
-Mission : Anciens combattants, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
+- **Titre** : Mission : Anciens combattants, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1837,7 +1839,7 @@ Les crédits finançant la rénovation des sépultures et lieux de mémoire pass
 ### PROGRAMME P144 – Environnement et prospective de la politique de défense
 
 <!-- tableau id=p064-t551 pages=64 -->
-Mission : Défense Responsable du programme : Alice RUFO, Directrice générale des relations internationales et de la stratégie
+- **Titre** : Mission : Défense Responsable du programme : Alice RUFO, Directrice générale des relations internationales et de la stratégie
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1978,7 +1980,7 @@ L’offre de formation de l’ENSTA, ainsi constituée, sera à la fois consolid
 ### PROGRAMME P146 – Équipement des forces
 
 <!-- tableau id=p070-t200 pages=70 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry BURKHARD / Emmanuel CHIVA, Chef d'état-major des armées / Délégué général pour l'armement
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry BURKHARD / Emmanuel CHIVA, Chef d'état-major des armées / Délégué général pour l'armement
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2048,7 +2050,7 @@ Les travaux d’ajustement annuel de la programmation militaire conduits en 2024
 ### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p072-t227 pages=72 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2552,7 +2554,7 @@ Concernant le Musée national de la Marine, l’année 2025 sera consacrée à l
 ### PROGRAMME P191 – Recherche duale (civile et militaire)
 
 <!-- tableau id=p091-t382 pages=91 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Emmanuel CHIVA, Délégué général pour l'armement
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Emmanuel CHIVA, Délégué général pour l'armement
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2614,7 +2616,7 @@ Le responsable du programme est le Délégué général pour l’armement. Les o
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p093-t190 pages=93 -->
-Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2788,7 +2790,7 @@ Enfin, l’action 7 « Réseau diplomatique » réunit les crédits relatifs à 
 ### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
 <!-- tableau id=p100-t190 pages=100 -->
-Mission : Aide publique au développement Responsable du programme : Olivier RICHARD, Directeur général adjoint de la mondialisation (en l'absence de directeur général)
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Olivier RICHARD, Directeur général adjoint de la mondialisation (en l'absence de directeur général)
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2865,7 +2867,7 @@ S’agissant des géographies des projets de coopération, ceux en zone Indopaci
 ### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
 <!-- tableau id=p102-t185 pages=102 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2899,7 +2901,7 @@ Outre la DG AMPA, les services déconcentrés, les CROSS, les centres de sécuri
 ### PROGRAMME P181 – Prévention des risques
 
 <!-- tableau id=p103-t190 pages=103 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2956,7 +2958,7 @@ Des établissements publics sous tutelle ou co-tutelle du ministère chargé de 
 ### PROGRAMME P235 – Sûreté nucléaire et radioprotection
 
 <!-- tableau id=p105-t190 pages=105 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric Bourillet, Directeur général de la prévention des risques
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric Bourillet, Directeur général de la prévention des risques
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2977,7 +2979,7 @@ L’action 02 consacre les crédits qui participent au contrôle et à l’exper
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p106-t394 pages=106 -->
-Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3021,7 +3023,7 @@ Dans un contexte d’accroissement des menaces sur les systèmes d’information
 #### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
 <!-- tableau id=p107-t756 pages=107 -->
-Les dépenses de Tracfin sont imputées sur l’action n° 2 « Expertise, audit, évaluation et contrôle ».
+- **Titre** : Les dépenses de Tracfin sont imputées sur l’action n° 2 « Expertise, audit, évaluation et contrôle ».
 
 | Exécution 2023 | + | LFI + LFR 2024 | LFI + LFR 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -3040,7 +3042,7 @@ Les dépenses de Tracfin sont imputées sur l’action n° 2 « Expertise, audit
 <!-- /tableau -->
 
 <!-- tableau id=p108-t199 pages=108 -->
-Les dépenses du SHFDS sont rattachées à l’action n° 5 « Prestations d’appui et support ».
+- **Titre** : Les dépenses du SHFDS sont rattachées à l’action n° 5 « Prestations d’appui et support ».
 
 |  | Exécution 2023 › Autorisations d’engagement | Exécution 2023 › Crédits de paiement | LFI + LFR 2024 › Autorisations d’engagement | LFI + LFR 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3065,7 +3067,7 @@ L’action 5 comporte également les DGF de Tracfin et du commissariat aux commu
 ### PROGRAMME P134 – Développement des entreprises et régulations
 
 <!-- tableau id=p109-t190 pages=109 -->
-Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
+- **Titre** : Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3108,7 +3110,7 @@ Concernant le T2, la prévision de dépenses pour 2024 est de 3 374 825 € pour
 ### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
 <!-- tableau id=p110-t502 pages=110 -->
-Mission : Gestion des finances publiques Responsable du programme : Florian COLAS, Directeur général des douanes et droits indirects
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Florian COLAS, Directeur général des douanes et droits indirects
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3260,7 +3262,7 @@ Une trentaine d’enquêtes sont en cours au sein de la DNRED pour des contourne
 ### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
 <!-- tableau id=p115-t544 pages=115 -->
-Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
+- **Titre** : Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3320,7 +3322,7 @@ Le directeur général de la santé agit en étroite concertation avec d’autre
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p117-t433 pages=117 -->
-Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3564,7 +3566,7 @@ L’utilisation de la corruption par les groupes criminels organisés étant de 
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p129-t190 pages=129 -->
-Mission : Sécurités Responsable du programme : Général de corps d'armée André PETILLOT, Major général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général de corps d'armée André PETILLOT, Major général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3758,7 +3760,7 @@ L’OCLCH (office central de lutte contre les crimes contre l’humanité et les
 ### PROGRAMME P161 – Sécurité civile
 
 <!-- tableau id=p136-t483 pages=136 -->
-Mission : Sécurités Responsable du programme : Julien MARION, Directeur général de la sécurité civile et de la gestion des crises
+- **Titre** : Mission : Sécurités Responsable du programme : Julien MARION, Directeur général de la sécurité civile et de la gestion des crises
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3806,7 +3808,7 @@ La flotte des hélicoptères de la sécurité civile est à ce jour composée de
 ### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p138-t306 pages=138 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

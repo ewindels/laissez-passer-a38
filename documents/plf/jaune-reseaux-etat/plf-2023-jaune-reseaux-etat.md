@@ -196,7 +196,7 @@ Au-delà de l’ajustement du cadre institutionnel de notre représentation, nos
 Les rééquilibrages géographiques sur la base des orientations stratégiques se traduisent par les objectifs indicatifs par zones tels que définis dans le tableau ci-dessous entre 2018 et 2022 (effectifs hors sécurité et experts techniques). Ils sont adaptés au fur et à mesure afin de tenir compte de l’évolution des orientations données au MEAE.
 
 <!-- tableau id=p009-t371 pages=9 -->
-L’effort total de réduction initialement prévu est de -416 Équivalents temps plein (ETP) sur la période 2018-2022 selon la répartion suivante :
+- **Titre** : L’effort total de réduction initialement prévu est de -416 Équivalents temps plein (ETP) sur la période 2018-2022 selon la répartion suivante :
 
 | Zone géographique | Suppressions nettes d’ETP | Variation | Répartition de l'effort par zone |
 | --- | --- | --- | --- |
@@ -233,10 +233,8 @@ En dehors du ministère de la justice, exempté du fait de la taille restreinte 
 
 Les postes déployés dans les Amériques et dans l’Union européenne sont les plus affectés par ces mesures de rationalisation.
 
-##### Répartition prévisionnelle des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
-
 <!-- tableau id=p010-t337 pages=10 -->
-Répartition prévisionnelle des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
+- **Titre** : Répartition prévisionnelle des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
 
 | Suppressions nettes d'ETP par ministère et par zone | AME | ANMO | ASIE | DAOI | DUE | EUC | RP | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -255,10 +253,8 @@ Répartition prévisionnelle des suppressions de postes prévues sur la période
 <!-- p. 11 -->
 <!-- entete-page: PLF 2023 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 11 -->
 
-##### Calendrier prévisionnel des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
-
 <!-- tableau id=p011-t128 pages=11 -->
-Calendrier prévisionnel des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
+- **Titre** : Calendrier prévisionnel des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
 
 | Suppressions nettes d'ETP par ministère et par année | 2018 | 2019 | 2020 | 2021 | 2022 | Total général |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -332,10 +328,8 @@ Entre mai et juin 2018, une étude a été conduite par le MEAE auprès de l’e
 
 411 ETPT ont été identifiés initialement comme relevant de la fonction soutien et devant été transférés au MEAE. Concernant le réseau des trésoreries, le transfert réalisé en 2019 sera complété de vagues ultérieures, au rythme des fermetures des trésoreries auprès des ambassades de France (TAF), avec une cible totale à 34 ETP pour ces mouvements complémentaires. Pour l’ensemble des administrations concernées, une évaluation a été conduite au premier semestre 2019 pour étudier l’impact des transferts réalisés et ajuster, le cas échéant, le socle déjà transféré en LFI 2019.
 
-##### Effectifs soutien transférés
-
 <!-- tableau id=p014-t456 pages=14 -->
-Effectifs soutien transférés
+- **Titre** : Effectifs soutien transférés
 
 | Ministère | ETPT › ETPT soutien | T2 (estimation en M€) › Masse salariale | dont PLF 2019 › ETP soutien | dont PLF 2019 T2 › Masse salariale |
 | --- | --- | --- | --- | --- |
@@ -447,10 +441,8 @@ Les réformes et rationalisations dans les fonctions culturelles et de coopérat
 
 ### 5. Présentation des économies en ETP et en masse salariale du MEAE
 
-##### 2018
-
 <!-- tableau id=p018-t617 pages=18 -->
-2018
+- **Titre** : 2018
 
 | Schéma d’emplois MEAE 2018 - AP2022 | P105 | P151 | P185 | P209 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -466,10 +458,8 @@ Les réformes et rationalisations dans les fonctions culturelles et de coopérat
 <!-- p. 19 -->
 <!-- entete-page: PLF 2023 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 19 -->
 
-##### 2019
-
 <!-- tableau id=p019-t151 pages=19 -->
-2019
+- **Titre** : 2019
 
 | Schéma d’emplois MEAE 2019 | P105 | P151 | P185 | P209 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -486,10 +476,8 @@ Le schéma d’emplois prévu pour 2019 a été dépassé, en raison de créatio
 
 Les emplois faisant l’objet de suppressions nettes sont principalement des postes de travail de secrétaire (agents de catégorie C), de conducteur automobile, d’agent d’accueil, de standardiste, d’agent de service et de personnel de résidence. Parmi les emplois d’agents de catégorie A et à titre d’exemple, les postes de consul général à Séville, de diplomate d’échange à Berlin, de conseiller politique à Séoul et à Luxembourg ont été supprimés. Les postes supprimés dans le réseau culturel et de coopération ont été en partie remplacés par des volontaires internationaux et des contrats de recrutement sur place.
 
-##### 2020
-
 <!-- tableau id=p019-t505 pages=19 -->
-2020
+- **Titre** : 2020
 
 | Schéma d’emplois prévu pour 2020 | P105 | P151 | P185 | P209 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -585,10 +573,8 @@ Ce plan de transformation a généré des économies budgétaires nettes de 10 M
 
 À noter par ailleurs que la vente d’immeubles libérés par la fermeture des trésoreries génére des recettes budgétaires (montant estimatif de 6 M€). En complément des immeubles déjà vendus (Libreville, Abidjan, Dakar), il peut être signalé la vente en cours de 2 villas au Tchad pour un montant de 1,1 M€.
 
-##### Suppressions nettes de postes de la DGFiP
-
 <!-- tableau id=p022-t417 pages=22 -->
-Suppressions nettes de postes de la DGFiP
+- **Titre** : Suppressions nettes de postes de la DGFiP
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | 2020 | 2021 | Prévisions 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -628,7 +614,7 @@ L’empreinte géographique de la DGDDI évolue donc depuis 2018 dans le sens d�
 Ces évolutions interviennent dans un contexte d’enjeux renouvelés : dégradation de l’accès aux marchés étrangers par des barrières tarifaires ou réglementaires, mutation des menaces liées aux trafics divers, dégradation probable de la sécurité aux frontières en particulier dans des zones en sortie de crise, sortie du Royaume-Uni de l’Union européenne et ses conséquences, etc.
 
 <!-- tableau id=p023-t370 pages=23 -->
-Suppressions nettes de postes de la DGDDI
+- **Titre** : Suppressions nettes de postes de la DGDDI
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | 2020 | 2021 | Prévisions 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -666,7 +652,7 @@ Au-delà de ces aspects techniques, le réseau des missions et représentations 
 La cartographie du réseau diplomatique de défense reflète ainsi la priorité accordée à nos coopérations avec nos partenaires européens et américains. La construction de l’Europe de la défense, le développement de l’Initiative européenne d’intervention et de multiples projets dans les domaines opérationnels et de l’armement exigent une relation de proximité et un dialogue permanent, souvent technique, avec l’ensemble de nos partenaires.
 
 <!-- tableau id=p024-t512 pages=24 -->
-Suppressions nettes de postes des Armées
+- **Titre** : Suppressions nettes de postes des Armées
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | 2020 | 2021 | Prévisions 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -690,7 +676,7 @@ Le réseau du ministère de l'Intérieur et des Outre Mer a connu une déflation
 Depuis 2018, les mesures d’économies dans le cadre de la réforme des réseaux de l’État à l’étranger se sont traduites par la suppression nette de 16 ETP (Police Nationale) et par la « juniorisation » de 23 postes (Police nationale et Gendarmerie nationale).
 
 <!-- tableau id=p025-t239 pages=25 -->
-Suppressions nettes de postes du Ministère de l’Intérieur - périmètre Police
+- **Titre** : Suppressions nettes de postes du Ministère de l’Intérieur - périmètre Police
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | 2020 | 2021 | Prévisions 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -794,11 +780,11 @@ L’opérateur a également développé le recours aux VIE pour répondre à ses
 | Total en ETP | -88 | -22 | -11 | -4 | 2 |
 | Économies en masse salariale (effet année pleine) en M€* | -5,75 M€ | -1,35 M€ | -0,64 M€ | - 1,1 M€ |  |
 
-* Cette variation s’explique notamment par le gel d’affectation durant la covid en 2020 et n’intègre pas les ressources déployées (VIA).
+- **Note** : * Cette variation s’explique notamment par le gel d’affectation durant la covid en 2020 et n’intègre pas les ressources déployées (VIA).
 <!-- /tableau -->
 
 <!-- tableau id=p027-t556 pages=27 -->
-Atout France : Suppressions nettes de postes
+- **Titre** : Atout France : Suppressions nettes de postes
 
 | Zone géographique | 2018 | 2019 | 2020 | 2021 | Prévisions 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -860,7 +846,7 @@ Dans le cadre d’AP 2022, un objectif de rationalisation de la masse salariale 
 <!-- entete-page: 30 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger PLF 2023 -->
 
 <!-- tableau id=p030-t151 pages=30 -->
-CIRAD : Suppressions nettes de postes *
+- **Titre** : CIRAD : Suppressions nettes de postes *
 
 | Zone géographique | 2018 | 2019 | 2020 | 2021 | Prévisions 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -877,7 +863,7 @@ CIRAD : Suppressions nettes de postes *
 <!-- /tableau -->
 
 <!-- tableau id=p030-t423 pages=30 -->
-IRD : Suppressions nettes de postes
+- **Titre** : IRD : Suppressions nettes de postes
 
 | Zone géographique | 2018 | 2019 | 2020* | 2021 | Prévisions 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -891,7 +877,7 @@ IRD : Suppressions nettes de postes
 | Total en ETP |  | -27 | -18,8 | - | - |
 | Économies en masse salariale (effet année pleine) | -4,7 M€ | -0,7 M€ | -2,4 M€ | 0 M€ | 0 M€ |
 
-* 2020: impact crise sanitaire
+- **Note** : * 2020: impact crise sanitaire
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -904,7 +890,7 @@ IRD : Suppressions nettes de postes
 La question de la réduction du taux de fonctions soutien et des moyens mis en œuvre pour y parvenir a été exposée au point 1.3.
 
 <!-- tableau id=p031-t246 pages=31 -->
-En termes d’indicateur de performance, le tableau ci-dessous permet de donner une évaluation de l’évolution engagé dès 2018 vers l’objectif de 26,4% en 2022.
+- **Titre** : En termes d’indicateur de performance, le tableau ci-dessous permet de donner une évaluation de l’évolution engagé dès 2018 vers l’objectif de 26,4% en 2022.
 
 |  | Unité | 2018 › Réalisation | 2019 › Réalisation | 2020 › Réalisation | 2021 › Réalisation | 2022 › Prévision | 2018-2022 › Différence | AP2022 initial › Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -967,7 +953,7 @@ A fin 2021, environ -75 M€ d’économies de masse salariale auront été réa
 <!-- entete-page: PLF 2023 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 33 -->
 
 <!-- tableau id=p033-t133 pages=33 -->
-Sur le périmètre des seuls ministères, le taux d’effort moyen s’établit à environ 80 % (- 52 M€ de masse salariale).
+- **Titre** : Sur le périmètre des seuls ministères, le taux d’effort moyen s’établit à environ 80 % (- 52 M€ de masse salariale).
 
 | En M€ | Cible | 2018 | 2019 | 2020 | 2021 | 2022 | Total | Taux d’effort |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -984,7 +970,7 @@ Sur le périmètre des seuls ministères, le taux d’effort moyen s’établit 
 <!-- /tableau -->
 
 <!-- tableau id=p033-t361 pages=33 -->
-S’agissant des opérateurs, le taux d’effort moyen s’établit à environ 85% (-21,4 M€ de masse salariale).
+- **Titre** : S’agissant des opérateurs, le taux d’effort moyen s’établit à environ 85% (-21,4 M€ de masse salariale).
 
 | En M€ | Cible | 2018 | 2019 | 2020 | 2021 | Total | Taux d’effort |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -999,10 +985,8 @@ Les cibles 2022 ayant été globalisées pour le CIRAD et l’IRD d’une part (
 
 Les économies de masse salariale ont été notamment réalisées par des suppressions d’ETP déployés à l’étranger (une partie des économies de masse salariale ayant également été réalisée via des transformations / juniorisation de certains postes). Au total, tous ministères et opérateurs confondus, ce sont environ 703 ETP qui ont été supprimés entre 2018 et 2021, dont 452 pour les ministères et 251 pour les opérateurs.
 
-##### Pour les ministères :
-
 <!-- tableau id=p033-t573 pages=33 -->
-Pour les ministères :
+- **Titre** : Pour les ministères :
 
 | En ETP | Cible | 2018 | 2019 | 2020 | 2021 | 2022 | Total | Taux d’effort |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

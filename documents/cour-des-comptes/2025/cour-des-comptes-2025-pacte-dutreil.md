@@ -34,7 +34,6 @@ errata: []
 ##### Novembre 2025
 
 <!-- p. 3 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -68,7 +67,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - CHAPITRE IV QUELS SONT LES EFFETS ÉCONOMIQUES DU PACTE DUTREIL ? — p. 61
@@ -99,7 +97,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -121,7 +118,6 @@ L’évaluation des politiques publiques est une des missions de la Cour aux ter
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Comme pour les contrôles et les enquêtes, les évaluations peuvent être réalisées par la Cour en
 
@@ -142,7 +138,6 @@ L’évaluation a reposé sur :
 Ces données ont en outre été appariées, pour la première fois également, avec des données relatives aux entreprises entreposées au centre d’accès sécurisé à distance (CASD) accessible tant à la Cour qu’à l’IPP. Cet appariement a permis de reconstituer les groupes d’entreprises et d’obtenir des informations sur leurs effectifs salariés, sur leur valeur ajoutée et sur leur secteur d’activité. Cette exploitation a permis d’une part de décrire les entreprises concernées par un pacte Dutreil et de décliner la dépense fiscale totale par taille d’entreprise et secteur d’activité, et d’autre part de réaliser l’évaluation de l’impact économique du dispositif, en comparant des entreprises transmises sous pacte Dutreil et des entreprises transmises hors pacte.
 
 <!-- p. 7 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -161,7 +156,6 @@ Il a été examiné et approuvé, le 6 octobre 2025, par le comité du rapport p
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 9 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -179,7 +173,6 @@ Des dispositifs en faveur de la transmission d’entreprise familiale existent d
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le pacte Dutreil est l’un des principaux dispositifs dérogatoires au régime fiscal de droit commun des droits de mutation à titre gratuit (DMTG), avec le démembrement de propriété et l’assurance-vie2. La dépense fiscale liée au dispositif est restée estimée en projet de loi de finances à un montant supposé de 500 M€ par an de 2011 à 2024, avant d’être actualisée à 800 M€ dans le projet de loi de finances pour 2025. La présente évaluation montre que le coût du dispositif a été très supérieur à cette estimation au cours des deux dernières années.
 
@@ -198,7 +191,6 @@ Sont identifiées ainsi au moins 4 000 transmissions sous pacte Dutreil en 2023 
 [^2]: 2 La Cour des comptes en a proposé une analyse dans son rapport établi à la demande de l’Assemblée nationale, Les droits de succession (juin 2024).
 
 <!-- p. 11 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -224,7 +216,6 @@ L’essentiel de l’avantage fiscal est lié à l’exonération de 75 % sur l�
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette dépense fiscale est très concentrée : 65 % de son montant est imputable à 1 % des donataires et héritiers (soit 110 personnes en 2024). L’avantage fiscal moyen dont bénéficient ces derniers est de 30 M€, contre 500 000 € en moyenne pour l’ensemble des donataires et héritiers sous pacte Dutreil.
 
@@ -243,7 +234,6 @@ La comparaison des trajectoires des deux groupes montre, logiquement, que les re
 Les transmissions hors pacte Dutreil se caractérisent par des sorties de dividendes nettement plus importantes. On n’observe cependant pas d’impact différencié sur le taux d’investissement des entreprises, qui fléchit de 5,2 % deux à trois ans avant la transmission à 4,5 % cinq ans après la transmission dans les deux groupes. On ne constate pas non plus d’effet notable sur l’emploi, apprécié au travers de la trajectoire des salariés présents dans les entreprises au moment de la transmission, la probabilité pour ces salariés d’être encore en activité (dans l’entreprise transmise ou dans une autre) étant similaire dans les deux groupes.
 
 <!-- p. 13 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -267,7 +257,6 @@ Enfin, l’analyse des secteurs d’activité bénéficiant du pacte Dutreil mon
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il est par ailleurs difficile d’évaluer les effets du pacte Dutreil au regard des objectifs diffus touchant à la souveraineté économique et à la préservation du tissu productif, voire d’un « savoir-faire » national. À ce titre, un ciblage du dispositif sur l’industrie et sur certains services resterait cohérent avec ses objectifs, un tel ciblage pouvant viser par exemple les entreprises exposées à la concurrence internationale ou relevant d’enjeux de souveraineté.
 
@@ -292,7 +281,6 @@ Le premier axe comprend des mesures relatives au périmètre des actifs éligibl
 - la réduction du taux de l’abattement en cas de revente rapide des titres après la fin de l’engagement individuel pendant une période dont la durée serait à définir ou, à défaut, l’allongement de la durée de l’engagement individuel de conservation.
 
 <!-- p. 15 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -311,7 +299,6 @@ Le deuxième axe, porteur d’une réforme du régime fiscal lui-même et notamm
 Ces deux axes de réforme, tout en réduisant le coût du dispositif pour les finances publiques, en consolideraient la légitimité en supprimant ses dispositions exagérément favorables et en ramenant son coût à un niveau plus acceptable au regard des résultats d’intérêt général qui peuvent lui être imputés.
 
 <!-- p. 17 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Orientations
 
@@ -334,7 +321,6 @@ Orientation n° 1 - Limiter les dispositions du pacte Dutreil relevant de l’op
 - fixer un taux d’abattement moins élevé pour les entreprises qui ne sont pas exposées à la concurrence internationale.
 
 <!-- p. 19 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -354,7 +340,6 @@ Pour réaliser cette évaluation, elle s’est appuyée sur des données, jamais
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Après un premier chapitre consacré à la place des entreprises familiales dans l’économie française et à une présentation du pacte Dutreil (I), le présent rapport est ordonné autour de quatre questions évaluatives :
 
@@ -367,7 +352,6 @@ Après un premier chapitre consacré à la place des entreprises familiales dans
 4https://www.ipp.eu/publication/limpact-economique-des-transmissions-dentreprises-realisees-avec-un-pacte-dutreil/
 
 <!-- p. 21 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -391,7 +375,6 @@ Les entreprises familiales, contrôlées par une ou des familles, sont très pr�
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 1 - Des entreprises familiales qui représentent la moitié des PME et des ETI
 
@@ -408,7 +391,6 @@ Une étude récente de France Stratégie11 décrit le poids et le développement
 [^6]: 6 Hors microentreprises, qui sont 4,7 millions. Les PME emploient moins de 250 personnes et ont un chiffre d’affaires inférieur à 50 M€ ou un bilan n’excédant pas 43 M€ ; les ETI occupent moins de 5 000 personnes et ont un chiffre d’affaires inférieur à 1,5 Md€ ou un bilan n’excédant pas 2 Md€. 7 Insee Focus n°343, décembre 2024. 8 Bpifrance – Le Lab, Les entreprises familiales à l’épreuve des générations, septembre 2023. 9 2 233 PME et ETI répondantes. Une entreprise est considérée comme familiale si la famille détient une part significative, voire majoritaire, du capital de l’entreprise, si la famille est impliquée dans la gestion de l’entreprise et détient la majorité des droits décisionnels, et s’il y a déjà eu une première transmission ou s’il y a une volonté de transmettre à un membre de la famille. 10 Bpifrance – Le Lab, Dirigeantes et dirigeants de PME-ETI, quelles différences, 2022. 11 France Stratégie, Les ETI, fer de lance de l’économie française depuis trente ans, note d’analyse n°152, avril 2025, et Quelle dynamique des PME et ETI en France depuis 1994 ?, document de travail, avril 2025.
 
 <!-- p. 23 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
@@ -434,7 +416,6 @@ S’agissant des entreprises cotées au CAC 40, le poids des entreprises familia
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - L’organisation de la transmission des entreprises familiales, une étape essentielle pour leur pérennité
 
@@ -455,7 +436,6 @@ L’Insee n’établit plus de statistiques sur la transmission d’entreprise d
 [^17]: 17 450 000 par exemple selon CCI France. 18 Direction générale des entreprises, « Les transmissions d’entreprises : tendances, défis et enjeux pour l’économie française », Les Thémas de la DGE n° 30, juin 2025. 19 Enquête réalisée par CSA pour BPCE l’Observatoire en 2011. 20 DGE, op. cit.
 
 <!-- p. 25 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
@@ -479,7 +459,6 @@ Le coût fiscal de la transmission est également mentionné comme un facteur de
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Certaines transmissions s’accompagnent de l’entrée d’un investisseur minoritaire au capital, soit pour financer le coût fiscal de la transmission, soit afin d’apporter des ressources financières au dirigeant-actionnaire en vue de la retraite, soit dans l’optique de renforcer la gouvernance. Si l’entrée d’un tiers au capital peut constituer une opportunité, c’est aussi un risque puisque c’est souvent un changement profond dans des entreprises qui se sont développées avec un actionnaire familial unique.
 
@@ -496,7 +475,6 @@ Jusqu’en 2018, le « pacte Dutreil – transmission » était complété par l
 [^22]: 22 Augmentation, par la loi du 29 juillet 2011 de finances rectificative pour 2011, des taux applicables aux deux dernières tranches, respectivement de 30 à 35 % % et de 40 à 45 %. 23 Décision du Conseil Constitutionnel n° 95-369 DC du 28 décembre 1995 déclarant non conformes à la Constitution les dispositions de l’article 9 de la loi n °95-1346 de finances pour 1996.
 
 <!-- p. 27 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
@@ -522,7 +500,6 @@ Saisi de ces dispositions, le Conseil constitutionnel a rappelé dans sa décisi
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La loi26 de finances pour 2024 a apporté de nouvelles modifications et clarifications. N’est ainsi pas éligible au pacte Dutreil une société ayant pour activité la gestion de son propre patrimoine mobilier ou immobilier (ces précisions visaient à revenir sur la jurisprudence récente de la Cour de cassation, qui avait admis l’éligibilité de certaines activités telles que la location meublée et de locaux munis du matériel nécessaire à leur exploitation27). Par ailleurs, la loi de finances a confirmé l’éligibilité des holdings animatrices de groupe28 en précisant que l’activité éligible doit constituer l’activité « principale » de la société concernée. Ces dernières dispositions visent ainsi à légaliser la solution jurisprudentielle dégagée par le Conseil d’État s’agissant des sociétés opérationnelles29 et par la Cour de cassation s’agissant des sociétés holdings animatrices de leur groupe30.
 
@@ -543,7 +520,6 @@ Dans cette même logique, le pacte a été peu à peu élargi aux sociétés int
 [^26]: 26 n° 2023-1322 du 29 décembre 2023. 27 Cass. Com. 1er juin 2023 n° 22-15.152 F-D et Cass. Com. 21 juin 2023 n° 21-18.226 F-D. 28 Pour être reconnue comme animatrice, la holding doit participer activement à la politique de son groupe et au contrôle de ses filiales. 29 CE, 23 janvier 2020. 30 Cass., 11 octobre 2023, n° 21-24.762. 31 Article 34 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010.
 
 <!-- p. 29 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
@@ -563,7 +539,6 @@ Le double objectif de pérennité de l’actionnariat et de la gouvernance famil
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 1 : le pacte Dutreil
 
@@ -576,7 +551,6 @@ L’engagement collectif de conservation a pour objectif de créer une solidarit
 Même sans objectif de donation à court terme, les conseils préconisent à leurs clients de souscrire à titre conservatoire cet engagement collectif, appelé alors « pacte défensif ». Les notaires interrogés pour la Cour par le Conseil supérieur du notariat estiment que parmi les pactes Dutreil qu’ils traitent dans leurs études, 63 % ont pour vocation prioritaire de préparer une donation immédiate, 20 % d’anticiper une donation à moyen-terme et 17 % d’anticiper un risque de décès du chef d’entreprise. Afin de se prémunir des aléas, il peut également être utile de faire adhérer plusieurs dirigeants au même pacte pour éviter qu'une démission du dirigeant ou son décès aient pour conséquence d’invalider l’engagement collectif. Dans le même objectif, il est recommandé par les conseils que la fonction de direction soit assumée par un associé personne morale pour éviter l'aléa inhérent au décès d'une personne physique.
 
 <!-- p. 31 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
@@ -596,7 +570,6 @@ En termes de formalisme, un certain nombre de pièces sont attendues au moment d
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 3 - Une direction de l’entreprise qui n’est pas systématiquement exercée par un membre de la famille
 
@@ -615,7 +588,6 @@ En outre, une réduction supplémentaire de 50 % des droits peut s’ajouter à 
 [^36]: 36 Article 790 du code général des impôts (CGI). 37 L’article 27 de la loi de finances pour 1987 prévoyait : « Les donations partages effectuées conformément à l'article 1075 du code civil bénéficient sur les droits liquidés en application des dispositions des articles 777 et suivants du présent code d'une réduction de 25 p. 100 lorsque le donateur est âgé de moins de soixante-cinq ans et de 15 p. 100 lorsque le donateur a soixante-cinq ans révolus et moins de soixante-quinze ans. » Le dispositif a ensuite été modifié sept fois, faisant varier les taux d’abattement. La loi de finances rectificative du 29 juillet 2011 a recentré cette réduction de 50% sur les seules donations en pleine propriété avant 70 ans dans le cadre d’un pacte Dutreil.
 
 <!-- p. 33 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
@@ -625,10 +597,8 @@ Ces modalités de transmission peuvent s’illustrer par les exemples suivants, 
 
 Madame X est âgée de 60 ans. Elle souhaite transmettre la totalité de sa société à ses deux enfants. Celle-ci est évaluée à 2 500 000 €. Dans ce premier exemple, Madame X donne la pleine propriété de la totalité de ses titres à ses enfants.
 
-###### Tableau n° 1 : estimation des droits en cas de donation à deux enfants par un sexagénaire de titres en pleine propriété (en €)
-
 <!-- tableau id=p033-t247 pages=33 -->
-Tableau n° 1 : estimation des droits en cas de donation à deux enfants par un sexagénaire de titres en pleine propriété (en €)
+- **Titre** : Tableau n° 1 : estimation des droits en cas de donation à deux enfants par un sexagénaire de titres en pleine propriété (en €)
 
 | Description | SANS pacte Dutreil | AVEC pacte Dutreil |
 | --- | --- | --- |
@@ -644,16 +614,14 @@ Tableau n° 1 : estimation des droits en cas de donation à deux enfants par un 
 | Montant de l’avantage fiscal en € |  | 584 662 |
 | dont au titre de l’exonération de 75 % |  | 543 968 |
 | dont au titre de la réduction d’impôt de 50 % |  | 40 694 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Dans un deuxième exemple, Monsieur Y ne donne que la nue-propriété de la totalité de ses titres à ses enfants.
 
-###### Tableau n° 2 : estimation des droits en cas de donation à deux enfants par un sexagénaire de titres avec réserve d’usufruit (en €)
-
 <!-- tableau id=p033-t548 pages=33 -->
-Tableau n° 2 : estimation des droits en cas de donation à deux enfants par un sexagénaire de titres avec réserve d’usufruit (en €)
+- **Titre** : Tableau n° 2 : estimation des droits en cas de donation à deux enfants par un sexagénaire de titres avec réserve d’usufruit (en €)
 
 | Description | SANS pacte Dutreil | AVEC pacte Dutreil |
 | --- | --- | --- |
@@ -665,20 +633,17 @@ Tableau n° 2 : estimation des droits en cas de donation à deux enfants par un 
 | Base imposable après abattement en ligne directe | 1 050 000 | 112 500 |
 | Droits de donation exigibles | 206 389 | 18 089 |
 | Taux effectif d’imposition | 8,3 % | 0,7 % |
-<!-- /tableau -->
 
-Note : Monsieur X ayant 60 ans, la valeur de l’usufruit est de 50 %. L’assiette de calcul de l’impôt est la valeur de l’actif transmis moins la valeur de l’usufruit. Néanmoins, dans un objectif pédagogique afin de permettre la comparaison avec la donation en pleine propriété, le taux effectif d’imposition est calculé par rapport à la valeur de l’actif total, y compris usufruit.
+- **Note** : Monsieur X ayant 60 ans, la valeur de l’usufruit est de 50 %. L’assiette de calcul de l’impôt est la valeur de l’actif transmis moins la valeur de l’usufruit. Néanmoins, dans un objectif pédagogique afin de permettre la comparaison avec la donation en pleine propriété, le taux effectif d’imposition est calculé par rapport à la valeur de l’actif total, y compris usufruit.
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour quelques exemples de transmissions de Madame X ou de Monsieur Y à ses deux enfants, les taux effectifs d’imposition sont les suivants en fonction de la valeur de l’entreprise.
 
-###### Tableau n° 3 : taux effectifs d’imposition dans ces deux scénarios selon la valeur de l’entreprise
-
 <!-- tableau id=p034-t189 pages=34 -->
-Tableau n° 3 : taux effectifs d’imposition dans ces deux scénarios selon la valeur de l’entreprise
+- **Titre** : Tableau n° 3 : taux effectifs d’imposition dans ces deux scénarios selon la valeur de l’entreprise
 
 | Valeur de l’entreprise (en €) | Donation en pleine propriété (deux enfants) › Sans Dutreil | Donation en pleine propriété (deux enfants) › Avec Dutreil | Donation en nue-propriété (deux enfants) › Sans Dutreil | Donation en nue-propriété (deux enfants) › Avec Dutreil |
 | --- | --- | --- | --- | --- |
@@ -687,9 +652,9 @@ Tableau n° 3 : taux effectifs d’imposition dans ces deux scénarios selon la 
 | 10 000 000 | 39,3 % | 3,1 % | 16,7 % | 2,1 % |
 | 20 000 000 | 42,2 % | 4,2 % | 19,7 % | 3,1 % |
 | 100 000 000 | 44,4 % | 5,3 % | 21,9 % | 5,1 % |
-<!-- /tableau -->
 
-Note : Monsieur X ayant 60 ans, la valeur de l’usufruit est de 50 %. Le taux effectif d’imposition est calculé par rapport à la valeur de l’actif total, y compris usufruit. Source : Cour des comptes
+- **Note** : Monsieur X ayant 60 ans, la valeur de l’usufruit est de 50 %. Le taux effectif d’imposition est calculé par rapport à la valeur de l’actif total, y compris usufruit. Source : Cour des comptes
+<!-- /tableau -->
 
 #### C - La sécurité juridique du dispositif
 
@@ -702,16 +667,13 @@ La procédure de rescrit fiscal38 est une réponse de l’administration fiscale
 [^38]: 38 Article L.80 B LPF.
 
 <!-- p. 35 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
 35
 
-###### Tableau n° 4 : nombre de rescrits (2021-2023)
-
 <!-- tableau id=p035-t136 pages=35 -->
-Tableau n° 4 : nombre de rescrits (2021-2023)
+- **Titre** : Tableau n° 4 : nombre de rescrits (2021-2023)
 
 |  | 2021 | 2022 | 2023 | 2024 (fin octobre) |
 | --- | --- | --- | --- | --- |
@@ -722,9 +684,9 @@ Tableau n° 4 : nombre de rescrits (2021-2023)
 | Art. 787 C CGI | 4 | 3 | 5 | 5 |
 | Total directions locales | 35 | 30 | 50 | 59 |
 | Total général | 50 | 52 | 90 | 86 |
-<!-- /tableau -->
 
-Source : données DGFiP
+- **Source** : données DGFiP
+<!-- /tableau -->
 
 Cette possibilité suscite paradoxalement beaucoup de réticences de la part des entreprises, pour plusieurs raisons. Tout d’abord, le délai de réponse de trois mois (voire davantage en cas de transmission de pièces complémentaires à la demande de l’administration) est jugé trop long, alors que les entreprises peuvent faire face à des changements de circonstances rapides. Par ailleurs, compte tenu de la rapidité et de l’aléa important (de réalisation comme de valorisation) qui caractérisent les opérations en capital des PME, il leur est difficile d’interroger l’administration à travers un rescrit communiquant des informations exhaustives et stabilisées.
 
@@ -742,7 +704,6 @@ Indépendamment des contrôles décidés sur la base de renseignements ou en rai
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ainsi, entre 2013 et 2023, les services fiscaux, sur la base des articles 787B et 787C du CGI, ont réalisé 626 rappels41 pour un montant total de rehaussement de 208,3 M€ en droits. Le nombre de rehaussements varie entre 38 et 77 selon les années avec un montant moyen rappelé par dossier compris entre 159 000 € et 678 000 € selon les années42. Ces rappels sont principalement justifiés par le non-respect de la condition de durée de conservation des titres, qui concerne plus de 66 % des rappels sur la période.
 
@@ -755,7 +716,6 @@ D’autres montages ad hoc ont pour unique objectif de bénéficier de l’exon�
 [^40]: 40 La DGFiP s’est fixée comme objectif d’initier 50 % des contrôles des particuliers à partir du datamining d’ici 2027 (celle-ci a été atteinte dès 2024 avec 53 %). L’amélioration de la couverture de la fraude patrimoniale et notamment la couverture des risques liés au pacte Dutreil suppose un important travail de fiabilisation des données (travaux d’extractions de données et de textmining en cours). Grâce à ces travaux, 700 dossiers ont déjà pu être identifiés. 41 Il n’est pas possible de recenser exhaustivement le nombre de contrôles ayant porté sur les conditions d’application du dispositif Dutreil, les applicatifs ne mentionnant explicitement le pacte Dutreil qu’en cas de remise en cause de ce régime d’exonération. 42 Certaines années comportent des montants moyens plus élevés du fait de la présence de contrôles débouchant sur des rappels importants. Par exemple, un rappel de 30 M€ a été prononcé en 2022.
 
 <!-- p. 37 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
@@ -781,7 +741,6 @@ Venant à la suite de plusieurs rapports parlementaires ou administratifs, l’I
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’absence d’évaluation du pacte Dutreil s’explique largement par le manque de données disponibles. C’est au vu de cette carence notable que le plus récent rapport de la Cour consacré aux droits de succession, publié en septembre 2024, comportait une recommandation selon laquelle « la réalisation, par l’administration, d’une étude statistique sur les droits de succession et de donation, comportant notamment des données exhaustives relatives à la composition des patrimoines des défunts, la répartition des assujettis aux droits de succession par tranche d’imposition et selon la relation aux défunts, et les bénéficiaires des différentes exonérations et réductions, en particulier en matière d’assurance-vie, de transmission d’actifs professionnels et de démembrement de propriété, permettrait d’anticiper avec précision les effets des réformes envisagées »45. Mais à ce jour, la DGFiP ne s’est pas dotée d’un système d’information permettant l’évaluation des DMTG et des dispositifs dérogatoires46.
 
@@ -792,7 +751,6 @@ Pour mener la présente évaluation, la Cour, avec le concours de l’IPP, a dû
 [^45]: 45 Cour des comptes, op. cit. 46 La DGFiP mène des travaux visant à constituer une base de données exploitable statistiquement à partir des actes notariés scannés, via des procédés de reconnaissance optique de caractère (OCR). Ces travaux devraient permettre à un horizon d’un à deux ans à la DGFiP de publier des statistiques sur les DMTG et de rendre ces bases disponibles aux chercheurs et administrations.
 
 <!-- p. 39 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE PACTE DUTREIL, OUTIL FISCAL POUR FAVORISER LA TRANSMISSION DES ENTREPRISES FAMILIALES
 
@@ -809,7 +767,6 @@ Le dispositif procure un avantage fiscal considérable si l’on rapporte le mon
 Or le pacte Dutreil n’avait jamais été évalué, en raison notamment du manque de données sur les donations et successions en général, et sur celles portant sur les entreprises en particulier. L’évaluation menée par la Cour, avec le concours de l’IPP, est une démarche nécessaire pour mieux caractériser les entreprises bénéficiant du pacte Dutreil, pour identifier et mesurer l’impact économique du dispositif et pour mettre en regard ses objectifs et ses résultats.
 
 <!-- p. 41 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -827,7 +784,6 @@ Par ailleurs, à la demande de la Cour, le Conseil supérieur du notariat a men�
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### I - Un nombre de transmissions sous pacte Dutreil en forte hausse depuis 2017
 
@@ -848,7 +804,6 @@ Les transmissions par héritage représentent moins de 10 % des transmissions so
 [^48]: 48 Comme indiqué supra, une partie des transmissions sous pacte Dutreil sont reconstituées statistiquement. En effet, certains dossiers sont saisis par les DDFiP sous des codes génériques ou simplifiés, empêchant ensuite de repérer l’existence d’un pacte Dutreil dans les consolidations et extractions nationales. L’algorithme élaboré par l’IPP a attribué à toutes les transmissions d’entreprise réalisées entre 2005 et 2024 un score de probabilité de bénéficier de l’exonération partielle du pacte Dutreil, entre 1 et 6. Les statistiques qui suivent ont été élaborées en retenant les entreprises avec des scores 5 et 6 pour les donations, 4 à 6 pour les successions. Une fraction minoritaire de ces entreprises ne sont en réalité pas des entreprises « Dutreil ». En sens inverse, une fraction des entreprises non retenues ici car ayant un score entre 1 et 4 ont en réalité bénéficié du pacte Dutreil. Les successions ont en particulier un taux de sous-déclaration plus élevé que les donations, car les dossiers de succession comprennent presque toujours d’autres biens que les biens professionnels, de telle sorte que les agents des DDFiP ont pu les saisir sans identifier spécifiquement l’article 787 B ou 787 C du code général des impôts pour la partie de la succession concernée par le pacte Dutreil.
 
 <!-- p. 43 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUI SONT LES BÉNÉFICIAIRES DU PACTE DUTREIL ET QUELLES SONT LES ENTREPRISES CONCERNÉES ?
 
@@ -870,7 +825,6 @@ Une donation d’entreprise sous pacte Dutreil recouvre des réalités diverses.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Entre 2021 et 2023, les donations en nue-propriété avec réserve d’usufruit (éventuellement accompagnées de donations en pleine propriété d’une autre fraction des parts de la même entreprise) représentaient environ un quart de l’ensemble des donations ; cette proportion passe à un tiers en 2024. La majorité des donations portant sur les montants d’actifs les plus élevés en 2023-2024 sont réalisées en nue-propriété. Dans certains cas, plus rares, dont la Cour a eu connaissance, l’usufruit peut être temporaire : le donateur perçoit l’usufruit pendant quelques années avant que celui-ci revienne au donataire. Ce schéma permet en général d’attendre qu’un enfant encore jeune (mineur ou jeune adulte) soit davantage « responsabilisé »50 avant de percevoir les revenus de l’usufruit, et il réduit en outre le montant d’actif taxable du fait de l’abattement lié au démembrement de propriété.
 
@@ -885,7 +839,6 @@ Le premier concerne les donations transgénérationnelles des grands-parents aux
 [^49]: 49 En comptant pour une donation une transmission simultanée à plusieurs enfants du même donateur ou du même couple de donateurs. 50 Lorsqu’une donation en nue-propriété attribue la majorité du capital à des enfants mineurs ou jeunes adultes, la gouvernance de l’entreprise prévoit en général des modalités permettant au donataire de conserver une capacité de décision stratégique.
 
 <!-- p. 45 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUI SONT LES BÉNÉFICIAIRES DU PACTE DUTREIL ET QUELLES SONT LES ENTREPRISES CONCERNÉES ?
 
@@ -907,7 +860,6 @@ Enfin, si les données de la DGFiP ne permettent pas d’identifier l’origine 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 3 - En majorité, des donateurs âgés de 50 à 70 ans et des donataires de 18 à 40 ans
 
@@ -930,7 +882,6 @@ Une partie des donations a été réalisée en démembrement de propriété. Dan
 Les donateurs et donataires rencontrés étaient en général accompagnés de professionnels les ayant conseillés au cours du processus : notaires en priorité, mais aussi avocats et experts-comptables. Les grands groupes multinationaux disposent pour leur part d’une expertise interne (« family office » constitué sous forme de holding).
 
 <!-- p. 47 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUI SONT LES BÉNÉFICIAIRES DU PACTE DUTREIL ET QUELLES SONT LES ENTREPRISES CONCERNÉES ?
 
@@ -956,7 +907,6 @@ Le panorama statistique des entreprises transmises en ayant recours à un pacte 
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les entreprises présentes dans le panorama statistique ci-dessous sont décrites indépendamment de la quotité de parts sociales ayant fait l’objet d’une transmission. En effet, l’objectif ici n’est pas de décrire l’actif transmis (cf. supra) ni la dépense fiscale (cf. infra), qui sont directement liés à la quotité et à la valeur des titres transmis, mais bien les entreprises elles-mêmes.
 
@@ -970,10 +920,8 @@ Le dénombrement et l’analyse des entreprises s’appuient de manière génér
 
 La répartition des groupes et entreprises par secteur d’activité se caractérise par des écarts importants selon que l’on s’en tient au nombre d’entreprises concernées ou à leur part dans la valeur ajoutée et l’emploi. La moitié de la valeur ajoutée totale des entreprises transmises est concentrée sur le commerce et l’hôtellerie-restauration.
 
-###### Tableau n° 5 : part de chaque secteur d’activité dans l’ensemble des entreprises « Dutreil » entre 2018 et 2024
-
 <!-- tableau id=p048-t518 pages=48 -->
-Tableau n° 5 : part de chaque secteur d’activité dans l’ensemble des entreprises « Dutreil » entre 2018 et 2024
+- **Titre** : Tableau n° 5 : part de chaque secteur d’activité dans l’ensemble des entreprises « Dutreil » entre 2018 et 2024
 
 | Secteur | Part des entreprises | Part dans la valeur ajoutée | Part dans l’emploi |
 | --- | --- | --- | --- |
@@ -986,12 +934,11 @@ Tableau n° 5 : part de chaque secteur d’activité dans l’ensemble des entre
 | ›› Information et communication | 2 % | 4 % | 5 % |
 | ›› Autres secteurs | 17 % | 19 % | 25 % |
 | › Ensemble | 100 % | 100 % | 100 % |
+
+- **Champ** : entreprises identifiées comme Dutreil dans les données DGFIP. Source : IPP
 <!-- /tableau -->
 
-Champ : entreprises identifiées comme Dutreil dans les données DGFIP. Source : IPP
-
 <!-- p. 49 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUI SONT LES BÉNÉFICIAIRES DU PACTE DUTREIL ET QUELLES SONT LES ENTREPRISES CONCERNÉES ?
 
@@ -1017,12 +964,9 @@ En moyenne entre 2018 et 2024, les entreprises transmises chaque année sous pac
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 6 : part des entreprises « Dutreil » dans le nombre d’entreprises, la valeur ajoutée et l’emploi selon leur taille sur la période 2018-2024
 
 <!-- tableau id=p050-t149 pages=50 -->
-Tableau n° 6 : part des entreprises « Dutreil » dans le nombre d’entreprises, la valeur ajoutée et l’emploi selon leur taille sur la période 2018-2024
+- **Titre** : Tableau n° 6 : part des entreprises « Dutreil » dans le nombre d’entreprises, la valeur ajoutée et l’emploi selon leur taille sur la période 2018-2024
 
 | Effectifs salariés en 2022 | Part dans les entreprises Dutreil | Part dans la valeur ajoutée | Part dans l’emploi |
 | --- | --- | --- | --- |
@@ -1035,9 +979,9 @@ Tableau n° 6 : part des entreprises « Dutreil » dans le nombre d’entreprise
 | ›› 500 à 4999 | 3 % | 25 % | 30 % |
 | ›› 5000 et plus | 1 % | 60 % | 55 % |
 | › Ensemble | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Champ : entreprises identifiées comme Dutreil dans les données DGFIP Source : IPP
+- **Champ** : entreprises identifiées comme Dutreil dans les données DGFIP Source : IPP
+<!-- /tableau -->
 
 Les PME et ETI industrielles, souvent présentées comme la cible prioritaire du pacte Dutreil, ne représentent que 13 % des entreprises transmises55.
 
@@ -1050,7 +994,6 @@ Source : Cour des comptes
 [^55]: 55 Cf. tableau n° 5.
 
 <!-- p. 51 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUI SONT LES BÉNÉFICIAIRES DU PACTE DUTREIL ET QUELLES SONT LES ENTREPRISES CONCERNÉES ?
 
@@ -1062,7 +1005,6 @@ Source : Cour des comptes
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 _______________________________ CONCLUSION ______________________________
 
@@ -1075,7 +1017,6 @@ La médiane de l’actif transmis par donataire est de 0,4 M€, et sa moyenne d
 Les entreprises concernées sont assez représentatives de l’économie française : de la petite entreprise au grand groupe international, de l’agriculture à l’industrie, du transport au commerce et aux hôtels-cafés restaurants. L’ensemble des entreprises transmises sous pacte Dutreil emploie en moyenne, sur la période 2018-2024, 523 000 salariés, dont plus de la moitié sont employés par des groupes de plus de 5 000 salariés en France. Le commerce est sur-représenté, avec 44 % de la valeur ajoutée et 35 % de l’emploi. Les entreprises industrielles, souvent décrites comme la cible prioritaire du dispositif, ne représentent que 13 % des transmissions, 21 % de la valeur ajoutée et 23 % de l’emploi.
 
 <!-- p. 53 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1095,7 +1036,6 @@ Le montant des droits dus ne peut pas être estimé de manière exhaustive à pa
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DGFiP a fourni à la Cour les données de Gold portant sur l’année 2023, mais il n’a pas été possible de les exploiter utilement car les PDPF relatifs aux seuls pactes Dutreil n’y sont pas identifiables. Pour ces dossiers, le montant des droits dus a été reconstitué par la Cour en consultant les actes notariés numérisés pour les dossiers à enjeu financier57.
 
@@ -1118,7 +1058,6 @@ L’évaluation de la dépense fiscale figurant dans le projet de loi de finance
 [^57]: 57 Les montants sont donc légèrement sous-estimés. 58 Ce chiffre est calculé en excluant un très gros dossier de donation bénéficiant d’un PDPF.
 
 <!-- p. 55 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUEL EST LE MONTANT DE LA DÉPENSE FISCALE ASSOCIÉE AU PACTE DUTREIL ?
 
@@ -1138,7 +1077,6 @@ L’estimation de la Cour sur la période 2018-2022 a été réalisée sans trai
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 2 : évolution de la dépense fiscale entre 2018 et 2024, en Md€
 
@@ -1151,7 +1089,6 @@ Cette forte augmentation récente s’explique par la combinaison de l’augment
 [^59]: 59 La méthode d’estimation de la dépense fiscale retenue est prudente et ce montant est un minorant. Il est difficile d’évaluer l’ampleur de la sous-estimation, mais elle pourrait être a minima de 200 M€. L’IPP évalue la dépense fiscale sur le périmètre des pactes « réintégrés » à 700 M€ en 2023 et 800 M€ en 2024.
 
 <!-- p. 57 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUEL EST LE MONTANT DE LA DÉPENSE FISCALE ASSOCIÉE AU PACTE DUTREIL ?
 
@@ -1179,30 +1116,25 @@ La dépense fiscale est concentrée sur le dernier centile, qui représente 65 %
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 7 : concentration de la dépense fiscale par donataire en 2024
 
 <!-- tableau id=p058-t149 pages=58 -->
-Tableau n° 7 : concentration de la dépense fiscale par donataire en 2024
+- **Titre** : Tableau n° 7 : concentration de la dépense fiscale par donataire en 2024
 
 |  | En M€ | Moyenne |
 | --- | --- | --- |
 | Ensemble des donataires |  | 0,5 |
 | Dernier décile |  | 4,5 |
 | Dernier centile |  | 30 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’avantage fiscal moyen par entreprise est de 800 000 € sur la période 2018-2024 sur le périmètre des entreprises identifiées comme Dutreil dans les données de la DGFiP, et de 400 000 € sur le périmètre des entreprises requalifiées en Dutreil par l’IPP.
 
 Là aussi, la dépense est concentrée sur les plus grandes entreprises sur la période 2018-2024 : les groupes de plus de 5 000 salariés représentent 19 % du montant de l’avantage fiscal et les ETI (500 à 5 000 salariés) en représentent 35 %, alors que les grandes entreprises et les ETI ne comptent respectivement que pour 1 et 3 % des entreprises transmises sous pacte recensées ici. Sur la même période, l’industrie bénéficie de 17 % du montant de l’avantage fiscal et l’agriculture de 5 %.
 
-###### Tableau n° 8 : répartition de la dépense fiscale par secteur d’activité sur la période 2018-2024
-
 <!-- tableau id=p058-t416 pages=58 -->
-Tableau n° 8 : répartition de la dépense fiscale par secteur d’activité sur la période 2018-2024
+- **Titre** : Tableau n° 8 : répartition de la dépense fiscale par secteur d’activité sur la période 2018-2024
 
 |  | Secteur | Part de l’avantage fiscal |
 | --- | --- | --- |
@@ -1215,12 +1147,11 @@ Tableau n° 8 : répartition de la dépense fiscale par secteur d’activité su
 | ›› Information et communication |  | 20 % |
 | ›› Reste de l’économie |  | 18 % |
 | › Ensemble |  | 100 % |
+
+- **Champ** : entreprises identifiées comme « Dutreil » dans les données DGFIP Source : IPP
 <!-- /tableau -->
 
-Champ : entreprises identifiées comme « Dutreil » dans les données DGFIP Source : IPP
-
 <!-- p. 59 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUEL EST LE MONTANT DE LA DÉPENSE FISCALE ASSOCIÉE AU PACTE DUTREIL ?
 
@@ -1237,7 +1168,6 @@ Avec le pacte Dutreil, le taux moyen d’imposition sur les transmissions d’en
 La dépense fiscale est très concentrée, tant du point de vue des donataires que du point de vue des entreprises. Alors que la moitié des donataires bénéficient d’un avantage fiscal de moins de 40 000 € en moyenne, l’avantage fiscal moyen dont bénéficie le dernier centile de donataires est de 30 M€ et représente 65 % de la dépense fiscale. Les entreprises de plus de 500 salariés représentent un peu plus de la moitié de la dépense fiscale.
 
 <!-- p. 61 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre IV
 
@@ -1261,7 +1191,6 @@ Un second effet espéré sur la performance est lié à la stabilité de la gouv
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour étudier si de tels effets se manifestent dans le cas de transmissions Dutreil par comparaison avec les transmissions sans recours au dispositif, la Cour et l’IPP ont exploité les données de transmissions d’entreprises de la DGFiP sur l’ensemble de la période 2005-2024, suivant la méthodologie décrite ci-dessous.
 
@@ -1280,7 +1209,6 @@ La comparaison entre entreprises transmises avec ou sans pacte Dutreil présente
 [^62]: 62 Liasses fiscales, panel tous salariés, bénéfices agricoles, liaisons financières, etc. 63 Les études existantes montrent cependant que le recours à la transmission familiale est plus souvent choisi lorsque les perspectives de l’entreprise s’améliorent. La méthodologie a donc plutôt tendance à surestimer la performance des transmissions organisées avec un pacte Dutreil, amplifiant ainsi l’impact économique de ce dispositif dans l’évaluation.
 
 <!-- p. 63 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUELS SONT LES EFFETS ÉCONOMIQUES DU PACTE DUTREIL ?
 
@@ -1304,7 +1232,6 @@ En termes de secteur d’activité, le secteur primaire est légèrement sur-rep
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - L’impact sur la gouvernance, le capital et la pérennité des entreprises
 
@@ -1321,7 +1248,6 @@ L’impact du dispositif sur la pérennité du contrôle des entreprises, sous-t
 La prise de contrôle par une entreprise étrangère est peu fréquente dans les deux groupes avec moins de 5 % des cas à horizon de 9 ans, y compris pour des entreprises de grande taille. L’entrée au capital d’actionnaires étrangers est moins fréquente pour les entreprises Dutreil
 
 <!-- p. 65 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUELS SONT LES EFFETS ÉCONOMIQUES DU PACTE DUTREIL ?
 
@@ -1339,7 +1265,6 @@ L’évolution des dividendes pourrait donc résulter de changements dans la pol
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 5 : évolution du ratio dividendes sur capitaux propres avant et après la transmission
 
@@ -1352,7 +1277,6 @@ Si les transmissions d’entreprises non Dutreil se caractérisent par une rédu
 Les différences de gouvernance et de financement entre transmissions Dutreil et non Dutreil sont moins nettes à la suite d’une succession, dont la survenance est moins dépendante d’une décision des bénéficiaires, mais elles existent néanmoins, ce qui conforte l’interprétation selon laquelle les effets observés dans l’échantillon complet sont au moins en partie attribuables à la nature de la transmission.
 
 <!-- p. 67 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUELS SONT LES EFFETS ÉCONOMIQUES DU PACTE DUTREIL ?
 
@@ -1374,7 +1298,6 @@ La comparaison du taux d’investissement avant et après la transmission entre 
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant enfin de la profitabilité, le graphique n °6 montre une baisse dans les deux groupes d’entreprises : le ROA (return on assets) baisse de 8 points de pourcentage en neuf ans, et est ainsi divisé par deux pour le groupe Dutreil. C’est probablement l’effet d’un échantillon mécaniquement constitué d'entreprises arrivées à un stade de maturité prononcé. La baisse tendancielle est similaire dans les deux groupes, et est même un peu plus marquée dans le groupe Dutreil. On n’observe donc pas d’effet favorable de la transmission sous pacte Dutreil sur la profitabilité.
 
@@ -1389,7 +1312,6 @@ L’analyse de l’impact du dispositif sur l’emploi ne peut pas reposer à ti
 [^65]: 65 L’étude ne peut porter sur les créations d’emplois. En effet, la création d’emplois induite par l’activité des entreprises non Dutreil, qui pour beaucoup ont été rachetées, peut avoir lieu au sein du groupe ayant racheté l’entreprise mais pas au sein de l’entreprise elle-même. Comparer les trajectoires d’emploi au niveau des entreprises, entre entreprises Dutreil et non Dutreil, ne permettrait donc pas d’en tirer des conclusions robustes.
 
 <!-- p. 69 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 QUELS SONT LES EFFETS ÉCONOMIQUES DU PACTE DUTREIL ?
 
@@ -1409,7 +1331,6 @@ Les activités de mécénat, identifiées par le crédit d’impôt mécénat et
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 _______________________________ CONCLUSION ______________________________
 
@@ -1420,7 +1341,6 @@ Il y a donc un effet réel du pacte Dutreil sur la pérennité du contrôle fami
 Les effets économiques favorables attendus ne sont en revanche pas observés. Notamment, si les transmissions non Dutreil génèrent des sorties de dividendes plus importantes, celles-ci ne réduisent pas le taux d’investissement des entreprises transmises. De manière comparable, si le périmètre des entités transmises hors pacte Dutreil se rétrécit nettement après la transmission, cette évolution est sans impact notable sur l’emploi et les salaires.
 
 <!-- p. 71 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre V
 
@@ -1440,7 +1360,6 @@ Le juste paramétrage de l’avantage fiscal consenti aux bénéficiaires du pac
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Plusieurs approches peuvent être présentées pour justifier l’existence d’un régime favorable, indépendamment de sa générosité par rapport au droit commun : en comparant le régime français à la fiscalité de la transmission d’entreprise en Europe, en rapprochant le montant de l’impôt dû de celui des dividendes potentiellement versés par l’entreprise pour l’acquitter, et en observant les comportements de recours aux facilités de paiement de l’impôt.
 
@@ -1459,7 +1378,6 @@ D’une façon générale, apprécié au regard des autres dispositifs mis en pl
 [^66]: 66 Il existe en ce domaine en Espagne des différences entre régions. 67 Parmi les pays qui taxent les successions et donations, seuls le Danemark et la Grèce ne disposent pas d’un dispositif de faveur pour la transmission d’entreprise.
 
 <!-- p. 73 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF EST-IL BIEN CONÇU AU REGARD DE SES OBJECTIFS ?
 
@@ -1481,7 +1399,6 @@ L’enquête menée auprès des notaires indique que les paiements différés et
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Selon les notaires rencontrés, le nantissement sur les titres de l’entreprise éligible au PDPF n’est pas accepté par tous les services fiscaux. Les services des DDFiP que la Cour a rencontrés ont souligné pour leur part que la mise en œuvre d’un PDPF est exigeante de par le risque de pertes pour les finances publiques et pour les comptables. Les services maintiennent ainsi une surveillance des titres tout au long de la durée du différé de paiement. Plusieurs notaires ont aussi fait valoir que le faible recours à ce mécanisme était en réalité la conséquence même du dispositif Dutreil et de son abattement avantageux, qui permet aux donateurs ou aux donataires de disposer des liquidités pour payer immédiatement les droits dus. Dans le cas contraire, les familles préfèrent souvent se tourner vers leurs banques partenaires plutôt que de solliciter un différé de paiement auprès de l’administration.
 
@@ -1500,7 +1417,6 @@ De surcroît, la réduction du montant de l’avantage fiscal lié à l’exoné
 La générosité du dispositif pour ses bénéficiaires découle de la faiblesse du taux d’imposition effectif résultant de l’exonération partielle de 75 %, mais aussi de l’assiette extrêmement large des actifs qui en bénéficient. Son coût élevé pour les finances publiques est également tiré par l’existence de bénéficiaires qui ne s’inscrivent pas dans une détention de long-terme, par des règles d’éligibilité très souples et par l’absence de ciblage des entreprises éligibles.
 
 <!-- p. 75 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF EST-IL BIEN CONÇU AU REGARD DE SES OBJECTIFS ?
 
@@ -1528,7 +1444,6 @@ Dès lors que la société exerce à titre principal une activité éligible, el
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette situation est contraire aux objectifs affichés du dispositif lorsque des actifs non professionnels sont détenus pour des montants importants par une société opérationnelle (placements financiers ou immobiliers notamment), l’administration devant démontrer que ces actifs patrimoniaux sont d’une importance telle qu’ils « déqualifient » l’activité globale de la société pour contester son éligibilité à l’exonération Dutreil.
 
@@ -1540,10 +1455,8 @@ Afin d’illustrer le gain fiscal de la situation actuelle, le cas-type qui suit
 
 Si les actifs étrangers à l’activité professionnelle d’une valeur de 1 M€ avaient été exclus de l’assiette de l’abattement, ils auraient été taxés au taux de droit commun et le montant des droits dus sur ces seuls actifs se serait élevé à 176 388 €. Au total les enfants auraient alors dû s’acquitter d’un montant total de 202 084 €, soit cinq fois plus qu’avec le régime actuel.
 
-###### Tableau n° 9 : estimation des droits en cas de donation des titres en pleine propriété dans l’hypothèse d’une exclusion des actifs non professionnels (en €)
-
 <!-- tableau id=p076-t517 pages=76 -->
-Tableau n° 9 : estimation des droits en cas de donation des titres en pleine propriété dans l’hypothèse d’une exclusion des actifs non professionnels (en €)
+- **Titre** : Tableau n° 9 : estimation des droits en cas de donation des titres en pleine propriété dans l’hypothèse d’une exclusion des actifs non professionnels (en €)
 
 |  | Description |  | Actifs non éligibles | Actifs éligibles |
 | --- | --- | --- | --- | --- |
@@ -1557,12 +1470,11 @@ Tableau n° 9 : estimation des droits en cas de donation des titres en pleine pr
 | Droits de donation exigibles |  |  | 176 389 | 25 694 |
 | Total des droits dus |  | 202 084 |  |  |
 | Taux effectif d’imposition |  | 8,1% |  |  |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 77 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF EST-IL BIEN CONÇU AU REGARD DE SES OBJECTIFS ?
 
@@ -1592,7 +1504,6 @@ Une première réforme consisterait à limiter l’avantage fiscal aux seuls act
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette mesure serait en cohérence avec les dispositifs fiscaux étrangers homologues du pacte Dutreil, qui ciblent les seuls actifs professionnels (Allemagne, Belgique et Royaume-Uni).
 
@@ -1619,7 +1530,6 @@ La définition d’un tel seuil de présomption irréfragable qui puisse conveni
 [^72]: 72 Une trésorerie élevée peut être justifiée par l’activité normale de l’entreprise, dans le cas par exemple de dividendes distribués par les filiales et thésaurisés temporairement en vue d’un réinvestissement économique futur. À l’inverse, lorsqu’il s’agit de placements patrimoniaux sans rapport avec l’objet social, et en particulier s’agissant de fonds apportés par le propriétaire de l’entreprise sans objectif d’investissement, ces liquidités n’ont pas vocation à bénéficier de l’exonération. 73 Par exemple, valeur des dettes exigibles à court terme inscrites au bilan de l’entreprise afférentes à l’activité éligible ; pourcentage de la valeur de l’ensemble des autres actifs afférents à l’activité éligible exploitée par la société ou l’entreprise individuelle ; besoin de fonds de roulement (BFR) moyen constaté sur les 18 derniers mois, auquel serait ajoutée la moyenne des dépenses d’investissement (Capex) constatée sur les deux derniers exercices.
 
 <!-- p. 79 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF EST-IL BIEN CONÇU AU REGARD DE SES OBJECTIFS ?
 
@@ -1641,7 +1551,6 @@ En complément de la donation, le donateur peut également céder une partie de 
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce dispositif qui peut s’entendre du point de vue de l’entreprise pose la question de son équité fiscale. Le bénéfice de l’exonération de 75 % pour des descendants qui quittent l’entreprise familiale, peut certes inciter les détenteurs de l’entreprise à ne pas conserver au capital des actionnaires peu motivés et peu intéressés par l’entreprise et par son développement. Néanmoins, du point de vue de l’équité fiscale, il est permis de s’interroger sur la légitimité de cet avantage fiscal par rapport au droit commun des transmissions vis-à-vis de donataires ou d’héritiers qui se désengagent de l’entreprise transmise, à rebours de la finalité du pacte Dutreil.
 
@@ -1656,7 +1565,6 @@ La Cour a eu connaissance de quelques cas, avérés ou envisagés pour l’aveni
 [^79]: 79 Dans certains pays étrangers, comme l’Italie par exemple, la transmission de l’entreprise ne purge pas la plus-value : en cas de revente, des droits de mutation sont alors dus sur cette plus-value.
 
 <!-- p. 81 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF EST-IL BIEN CONÇU AU REGARD DE SES OBJECTIFS ?
 
@@ -1678,7 +1586,6 @@ La mise en regard des objectifs assignés au pacte Dutreil avec les conditions d
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - À l’origine, un objectif de protection et de développement des PME-ETI industrielles qui semblait prioritaire
 
@@ -1699,7 +1606,6 @@ Le dispositif bénéficie ainsi à des activités pour lesquelles les risques de
 [^81]: 81 Yvon Gattaz, « Transmission d’entreprise : adresse au Gouvernement au nom de l’emploi », La Tribune Desfossés, septembre 1995.
 
 <!-- p. 83 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF EST-IL BIEN CONÇU AU REGARD DE SES OBJECTIFS ?
 
@@ -1717,7 +1623,6 @@ Le ciblage des entreprises exposées à la concurrence internationale répondrai
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un tel ciblage du dispositif fiscal en faveur de la transmission d’entreprise sur celles qui sont exposées à la concurrence internationale n’existe pas ailleurs en Europe, étant rappelé que les dispositifs étrangers sont déjà plus restrictifs que le pacte Dutreil. Ce serait donc une innovation que de l’introduire en France.
 
@@ -1740,7 +1645,6 @@ Le nombre d’entreprises étrangères (au sens de holding ou tête de groupe) c
 [^85]: 85 Cf CC, 2002-464 DC cons 19 : « Considérant qu'il appartient au législateur, lorsqu'il établit une imposition, d'en déterminer librement l'assiette et le taux, sous réserve du respect des principes et des règles de valeur constitutionnelle ; que le principe d'égalité ne fait pas obstacle à ce que, pour des motifs d'intérêt général, le législateur édicte, par l'octroi d'avantages fiscaux, des mesures d'incitation au développement d'activités économiques et financières en appliquant des critères objectifs et rationnels en fonction des buts recherchés (…) » 86 C’est le cas du crédit d’impôt collection (CC 2016-609 QPC, §7) ou de l’exonération de taxe locale sur l’électricité pour les entreprises ayant souscrit des puissances importantes (CC 2010-97 QPC, cons 4).
 
 <!-- p. 85 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF EST-IL BIEN CONÇU AU REGARD DE SES OBJECTIFS ?
 
@@ -1768,7 +1672,6 @@ Le premier axe de réforme, qui apparaît comme un socle minimal, rassemble quat
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Deuxième axe de réforme : une réduction de la dépense fiscale au moyen d’une baisse du taux d’abattement et de mesures additionnelles visant à mieux cibler le dispositif
 
@@ -1787,7 +1690,6 @@ Cette réduction de l’avantage fiscal devrait s’accompagner d’un usage fac
 La sécurisation juridique de certaines des mesures proposées ici, qui introduisent pour certaines d’entre elles une différence de traitement fiscal selon les entreprises concernées, suppose une redéfinition et un resserrement des objectifs du pacte Dutreil autour de la lutte contre le risque de délocalisation et du soutien à la souveraineté économique.
 
 <!-- p. 87 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF EST-IL BIEN CONÇU AU REGARD DE SES OBJECTIFS ?
 
@@ -1802,14 +1704,12 @@ Une réforme en ce sens est d’autant plus justifiée que les divers accommodem
 Le présent rapport distingue à cet égard plusieurs mesures envisageables, qui peuvent être rassemblées autour de deux axes. Le premier viserait à éviter les cas dans lesquels le pacte Dutreil permet une optimisation fiscale sans lien direct avec les objectifs d’intérêt général qui le justifient, notamment en restreignant la possibilité d’appliquer l’abattement à des actifs non professionnels et en limitant l’accès à l’avantage fiscal pour des donataires qui se retirent de l’entreprise dans le cadre d’un family buy out. Le second, lié au niveau très élevé et croissant de la dépense fiscale qui pèse sur les finances publiques, consisterait à réduire le taux de l’abattement de 75 % au cœur du dispositif, en complétant le cas échéant cette mesure générale par différentes mesures de ciblage supplémentaires.
 
 <!-- p. 89 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations
 
 AFEP ............. Association française des entreprises privées BPCE ............. Groupe Banque populaire et Caisse d’épargne DDFiP ........... Direction départementale des finances publiques DGE .............. Direction générale des entreprises DGFiP  .......... Direction générale des finances publiques DLF ............... Direction de la législation fiscale DMTG ........... Droits de mutation à titre gratuit DNVSF .......... Direction nationale des vérifications de situations fiscales EEE ................ Espace économique européen ETI ................. Entreprises de taille intermédiaire FBO ............... Family buy out FNSEA .......... Fédération nationale des syndicats d’exploitants agricoles Insee .............. Institut national de la statistique et des études économiques IPP ................. Institut des politiques publiques LBO ............... Leverage buy out MEDEF ......... Mouvement des entreprises de France METI ............. Mouvement des entreprises de taille intermédiaire PME .............. Petites et moyennes entreprises
 
 <!-- p. 91 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -1825,7 +1725,6 @@ AFEP ............. Association française des entreprises privées BPCE ........
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : composition du comité d’accompagnement et liste des personnes rencontrées
 
@@ -1852,7 +1751,6 @@ Parlement
 - Olivier RIETMANN, sénateur, président de la délégation aux entreprises du Sénat
 
 <!-- p. 93 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1882,7 +1780,6 @@ Administration allemande
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 2 : évolution historique du dispositif
 
@@ -1913,7 +1810,6 @@ L’article 15 de la loi du 24 décembre 2007 de finances pour 2008 a procédé 
 - l’engagement peut être « réputé acquis », non seulement en cas de détention par une personne et son conjoint, mais également en cas de détention par une personne seule ou par des personnes liées par un pacte civil de solidarité, lorsque cette personne ou son conjoint
 
 <!-- p. 95 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1947,7 +1843,6 @@ L’article 40 de la loi du 28 décembre 2018 de finances pour 2019 introduit pl
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - élargissement du champ des engagements réputés acquis à la détention indirecte d’une société et prise en compte des titres détenus par le concubin notoire ;
 
@@ -1970,7 +1865,6 @@ L’article 23 de loi du 29 décembre 2023 de finances pour 2024 apporte à nouv
 - l’activité éligible doit constituer l’activité principale ou prépondérante de la société concernée.
 
 <!-- p. 97 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2002,7 +1896,6 @@ Enfin, il est exigé l’exercice d’une activité au sein de la société : l�
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 4 : données et méthodologie du calcul de la dépense fiscale
 
@@ -2027,7 +1920,6 @@ En remontant aux actes notariés numérisés, les rapporteurs ont vérifié un �
 Environ 10 % des dossiers saisis avec l’article 787 ne comportent pas de Siren : en raison du recours à l’article 787B ou C, le dossier concerne nécessairement une entreprise, mais le Siren n’a pas été saisi par les services fiscaux. Les rapporteurs ont vérifié les pactes numérisés
 
 <!-- p. 99 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2053,7 +1945,6 @@ Schématiquement, pour chaque donataire figurant dans un dossier saisi, les rapp
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 4- application du barème des DMTG sauf lorsque l’application d’un taux unique a été identifiée (tranche de 45 %),89
 
@@ -2070,7 +1961,6 @@ Enfin, le calcul de la dépense fiscale n’intègre pas le fait que grâce à l
 [^89]: 89 La Cour n’a pas tenu compte de la non-applicabilité des premières tranches du barème des DMTG lorsqu’une donation précédente est venue les éteindre. L’effet de minoration de l’estimation faite par la Cour est considéré comme marginal. 90 Exemple d’une société dont la valeur est 1,8 M€, détenue à parité par un couple, qui la transmet par donation à ses 3 enfants : chaque enfant reçoit donc 300 000 € de chacun de ses parents, soit après abattement Dutreil un montant taxable de 75 000 € : le montant des droits est nul après mobilisation de l’abattement de 100 000 € de l’article 779, et reste disponible un abattement potentiel de 25 000 euros pour une future donation dans un délai de 15 ans. 91 Dans certains cas, cet abattement de 100 000 € a déjà été utilisé, partiellement ou complètement, par une donation antérieure.
 
 <!-- p. 101 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2085,7 +1975,7 @@ Cette enquête a été diligentée par le Conseil supérieur du notariat (CSN) a
 ###### Q2 : Votre office se situe :
 
 <!-- tableau id=p101-t327 pages=101 -->
-Nombre de réponses reçues et renseignées : 500
+- **Titre** : Nombre de réponses reçues et renseignées : 500
 
 | Localisation | Réponses | % |
 | --- | --- | --- |
@@ -2098,7 +1988,7 @@ Nombre de réponses reçues et renseignées : 500
 ###### Q3 : Combien, en moyenne, votre office notarial traite-t-il par an de successions ou de donations sous pacte Dutreil (écrit, réputé acquis, ou post mortem) ?
 
 <!-- tableau id=p101-t539 pages=101 -->
-Nombre de réponses reçues et renseignées : 494
+- **Titre** : Nombre de réponses reçues et renseignées : 494
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2110,12 +2000,11 @@ Nombre de réponses reçues et renseignées : 494
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Q4 : Au cours des 5 dernières années (2020 à 2024), combien au total avez-vous reçu d’engagements collectifs de conservation (compter 1 en cas d’engagements multiples pour un même dossier, ou sur plusieurs filiales en cas de société interposée) ?
 
 <!-- tableau id=p102-t194 pages=102 -->
-Nombre de réponses reçues et renseignées : 491
+- **Titre** : Nombre de réponses reçues et renseignées : 491
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2128,7 +2017,7 @@ Nombre de réponses reçues et renseignées : 491
 ###### Q5 : Au cours des 5 dernières années (2020 à 2024), combien avez-vous reçu d’actes de donation utilisant un pacte Dutreil ?
 
 <!-- tableau id=p102-t396 pages=102 -->
-Nombre de réponses reçues et renseignées : 486
+- **Titre** : Nombre de réponses reçues et renseignées : 486
 
 |  | En zone rurale | En zone semi-rurale / semi- urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2141,7 +2030,7 @@ Nombre de réponses reçues et renseignées : 486
 ###### Q6 : Dans ces donations, combien ont été réalisées « sous pacte réputé acquis »
 
 <!-- tableau id=p102-t575 pages=102 -->
-Nombre de réponses reçues et renseignées : 407 réalisant ce type de donations
+- **Titre** : Nombre de réponses reçues et renseignées : 407 réalisant ce type de donations
 
 |  | En zone rurale | En zone emi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2154,7 +2043,6 @@ Nombre de réponses reçues et renseignées : 407 réalisant ce type de donation
 %
 
 <!-- p. 103 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2163,7 +2051,7 @@ ANNEXES
 ###### Q7 : Vous avez reçu une ou des donations utilisant un pacte Dutreil au cours des 5 dernières années :
 
 <!-- tableau id=p103-t171 pages=103 -->
-a) Au moins un des donataires était mineur : 400 réponses reçues traitées
+- **Titre** : a) Au moins un des donataires était mineur : 400 réponses reçues traitées
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2176,7 +2064,7 @@ a) Au moins un des donataires était mineur : 400 réponses reçues traitées
 b) Au moins un des donataires était présent dans l’entreprise (salarié, mandataire social ...) :
 
 <!-- tableau id=p103-t346 pages=103 -->
-400 réponses reçues traitées.
+- **Titre** : 400 réponses reçues traitées.
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2187,7 +2075,7 @@ b) Au moins un des donataires était présent dans l’entreprise (salarié, man
 <!-- /tableau -->
 
 <!-- tableau id=p103-t516 pages=103 -->
-c) Au moins un des donataires allait certainement reprendre l’entreprise : 264 réponses reçues traitées
+- **Titre** : c) Au moins un des donataires allait certainement reprendre l’entreprise : 264 réponses reçues traitées
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2199,12 +2087,11 @@ c) Au moins un des donataires allait certainement reprendre l’entreprise : 264
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Q8 : Lors d’une transmission d’entreprise utilisant un pacte Dutreil, la motivation qui vous est exprimée est-elle l’anticipation d’une vente ultérieure de l’entreprise ?
 
 <!-- tableau id=p104-t192 pages=104 -->
-Nombre de réponses reçues et renseignées : 477
+- **Titre** : Nombre de réponses reçues et renseignées : 477
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2217,7 +2104,7 @@ Nombre de réponses reçues et renseignées : 477
 ###### Q9 : Dans la majorité (c’est à dire, plus d’1 fois sur 2) des cas, la transmission est réalisée
 
 <!-- tableau id=p104-t398 pages=104 -->
-Nombre de réponses reçues et renseignées : 476
+- **Titre** : Nombre de réponses reçues et renseignées : 476
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2235,7 +2122,6 @@ Les réponses sont classées de la manière suivante :
 - celles où « Préparer une donation immédiate » arrive en 1ère position : 62,6 % des cas au total - puis celles où « Anticiper une donation à moyen terme » arrive en 1ère position : 20,7 % des cas - et enfin où « Anticiper un risque de décès » arrive en 1ère position (16,7 % du total).
 
 <!-- p. 105 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2255,7 +2141,7 @@ ANNEXES
 ###### Q11 : La transmission dans le cadre du pacte Dutreil s’accompagne-t-elle immédiatement d’une transmission du pouvoir de direction (ou d’une codirection entre donateur et donataire) ?
 
 <!-- tableau id=p105-t595 pages=105 -->
-Nombre de réponses reçues et renseignées : 456
+- **Titre** : Nombre de réponses reçues et renseignées : 456
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2267,12 +2153,11 @@ Nombre de réponses reçues et renseignées : 456
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Q12 : La volonté de conserver l’entreprise dans le cadre familial est exprimée dans :
 
 <!-- tableau id=p106-t173 pages=106 -->
-Nombre de réponses reçues et renseignées : 456
+- **Titre** : Nombre de réponses reçues et renseignées : 456
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2286,7 +2171,7 @@ Nombre de réponses reçues et renseignées : 456
 ###### Q13 : Recevez-vous des actes de transmissions d’entreprise mêlant donation et cession à titre onéreux aux descendants ?
 
 <!-- tableau id=p106-t390 pages=106 -->
-Nombre de réponses reçues et renseignées : 453
+- **Titre** : Nombre de réponses reçues et renseignées : 453
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2299,7 +2184,7 @@ Nombre de réponses reçues et renseignées : 453
 ###### Q14 : Recevez-vous des donations-partages sous pacte Dutreil avec soulte aux donataires non-attributaires des droits sociaux ?
 
 <!-- tableau id=p106-t607 pages=106 -->
-Nombre de réponses reçues et renseignées : 453
+- **Titre** : Nombre de réponses reçues et renseignées : 453
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2310,7 +2195,6 @@ Nombre de réponses reçues et renseignées : 453
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2319,7 +2203,7 @@ ANNEXES
 ###### Q15 : Recevez-vous des transmissions sous pacte Dutreil au profit de petits-enfants ?
 
 <!-- tableau id=p107-t175 pages=107 -->
-Nombre de réponses reçues et renseignées : 453
+- **Titre** : Nombre de réponses reçues et renseignées : 453
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2334,7 +2218,7 @@ Nombre de réponses reçues et renseignées : 453
 ###### des transmissions sous pacte Dutreil ?
 
 <!-- tableau id=p107-t380 pages=107 -->
-Nombre de réponses reçues et renseignées : 451
+- **Titre** : Nombre de réponses reçues et renseignées : 451
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2345,14 +2229,13 @@ Nombre de réponses reçues et renseignées : 451
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Q17 : Lorsque vous rencontrez des difficultés d’analyse de l’éligibilité à un pacte Dutreil, est-ce lié à (plusieurs réponses possibles) ?
 
 Nombre de réponses reçues et renseignées : 445
 
 <!-- tableau id=p108-t189 pages=108 -->
-Le détail des réponses est présenté en nombre de réponses et non en pourcentage.
+- **Titre** : Le détail des réponses est présenté en nombre de réponses et non en pourcentage.
 
 | Réponses | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2369,7 +2252,6 @@ Le détail des réponses est présenté en nombre de réponses et non en pourcen
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2419,12 +2301,11 @@ ANNEXES
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Q18 : Avez-vous constaté des contrôles administratifs du dispositif Dutreil, dans le cadre de cession de l’entreprise avant la fin de l’engagement collectif/individuel ?
 
 <!-- tableau id=p110-t365 pages=110 -->
-Nombre de réponses reçues et renseignées : 437
+- **Titre** : Nombre de réponses reçues et renseignées : 437
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2435,7 +2316,6 @@ Nombre de réponses reçues et renseignées : 437
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2446,7 +2326,7 @@ ANNEXES
 ###### dans votre office en utilisant un pacte Dutreil est (exprimé en % approximatif mais le total doit être égal à 100) ?
 
 <!-- tableau id=p111-t189 pages=111 -->
-Nombre de réponses reçues et renseignées : 439
+- **Titre** : Nombre de réponses reçues et renseignées : 439
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2460,7 +2340,7 @@ Nombre de réponses reçues et renseignées : 439
 ###### Q20 : La transmission utilisant un pacte Dutreil par acte reçu en votre office porte-t-elle (réponse exprimée en % approximatif mais le total doit être égal à 100) sur ?
 
 <!-- tableau id=p111-t402 pages=111 -->
-Nombre de réponses reçues et renseignées : 436
+- **Titre** : Nombre de réponses reçues et renseignées : 436
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2483,7 +2363,6 @@ Les suggestions les plus fréquemment citées sont les suivantes :
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - Un rescrit de conformité au formalisme et délai de réponse allégé.
 
@@ -2502,7 +2381,7 @@ Les suggestions les plus fréquemment citées sont les suivantes :
 ###### Q6 : Dans ces donations, combien ont été réalisées « sous pacte réputé acquis » ?
 
 <!-- tableau id=p112-t387 pages=112 -->
-Nombre de réponses reçues et renseignées : 119 réalisant ce type de donations
+- **Titre** : Nombre de réponses reçues et renseignées : 119 réalisant ce type de donations
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2515,7 +2394,7 @@ Nombre de réponses reçues et renseignées : 119 réalisant ce type de donation
 ###### Q7 : Vous avez reçu une ou des donations utilisant un pacte Dutreil au cours des 5 dernières années :
 
 <!-- tableau id=p112-t597 pages=112 -->
-a) Au moins un des donataires était mineur : 119 réponses reçues traitées
+- **Titre** : a) Au moins un des donataires était mineur : 119 réponses reçues traitées
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2526,14 +2405,13 @@ a) Au moins un des donataires était mineur : 119 réponses reçues traitées
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 113
 
 <!-- tableau id=p113-t148 pages=113 -->
-b) Au moins un des donataires était présent dans l’entreprise (salarié, mandataire social ...) : 117 réponses reçues traitées.
+- **Titre** : b) Au moins un des donataires était présent dans l’entreprise (salarié, mandataire social ...) : 117 réponses reçues traitées.
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2546,7 +2424,7 @@ b) Au moins un des donataires était présent dans l’entreprise (salarié, man
 ###### Q8 : Lors d’une transmission d’entreprise utilisant un pacte Dutreil, la motivation qui vous est exprimée est-elle l’anticipation d’une vente ultérieure de l’entreprise ?
 
 <!-- tableau id=p113-t355 pages=113 -->
-Nombre de réponses reçues et renseignées : 117
+- **Titre** : Nombre de réponses reçues et renseignées : 117
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2561,7 +2439,7 @@ Nombre de réponses reçues et renseignées : 117
 ###### des cas la transmission est réalisée :
 
 <!-- tableau id=p113-t548 pages=113 -->
-Nombre de réponses reçues et renseignées : 117
+- **Titre** : Nombre de réponses reçues et renseignées : 117
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2572,7 +2450,6 @@ Nombre de réponses reçues et renseignées : 117
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Q10 : Quelle est la motivation qui vous est exprimée lors de la conclusion d’un pacte Dutreil (par ordre de priorité : 1 – 2 - 3) ?
 
@@ -2596,7 +2473,7 @@ Celles où « Préparer une donation immédiate » arrive en première position 
 ###### Q11 : La transmission dans le cadre du pacte Dutreil s’accompagne-t-elle immédiatement d’une transmission du pouvoir de direction (ou d’une codirection entre donateur et donataire) ?
 
 <!-- tableau id=p114-t609 pages=114 -->
-Nombre de réponses reçues et renseignées : 116
+- **Titre** : Nombre de réponses reçues et renseignées : 116
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2607,7 +2484,6 @@ Nombre de réponses reçues et renseignées : 116
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2616,7 +2492,7 @@ ANNEXES
 ###### Q12 : La volonté de conserver l’entreprise dans le cadre familial est exprimée dans :
 
 <!-- tableau id=p115-t170 pages=115 -->
-Nombre de réponses reçues et renseignées : 116
+- **Titre** : Nombre de réponses reçues et renseignées : 116
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2630,7 +2506,7 @@ Nombre de réponses reçues et renseignées : 116
 ###### Q13 : Recevez-vous des actes de transmissions d’entreprise mêlant donation et cession à titre onéreux aux descendants ?
 
 <!-- tableau id=p115-t363 pages=115 -->
-Nombre de réponses reçues et renseignées : 116
+- **Titre** : Nombre de réponses reçues et renseignées : 116
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2643,7 +2519,7 @@ Nombre de réponses reçues et renseignées : 116
 ###### Q14 : Recevez-vous des donations-partages sous pacte Dutreil avec soulte aux donataires non-attributaires des droits sociaux ?
 
 <!-- tableau id=p115-t551 pages=115 -->
-Nombre de réponses reçues et renseignées : 116
+- **Titre** : Nombre de réponses reçues et renseignées : 116
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2655,12 +2531,11 @@ Nombre de réponses reçues et renseignées : 116
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Q15 : Recevez-vous des transmissions sous pacte Dutreil au profit de petits-enfants ?
 
 <!-- tableau id=p116-t170 pages=116 -->
-Nombre de réponses reçues et renseignées : 116
+- **Titre** : Nombre de réponses reçues et renseignées : 116
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2675,7 +2550,7 @@ Nombre de réponses reçues et renseignées : 116
 ###### des transmissions sous pacte Dutreil ?
 
 <!-- tableau id=p116-t350 pages=116 -->
-Nombre de réponses reçues et renseignées : 116
+- **Titre** : Nombre de réponses reçues et renseignées : 116
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2689,7 +2564,7 @@ Nombre de réponses reçues et renseignées : 116
 Nombre de réponses reçues et renseignées : 116
 
 <!-- tableau id=p116-t534 pages=116 -->
-Le détail des réponses est présenté en nombre de réponses et non en pourcentage.
+- **Titre** : Le détail des réponses est présenté en nombre de réponses et non en pourcentage.
 
 | Réponses | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2699,7 +2574,6 @@ Le détail des réponses est présenté en nombre de réponses et non en pourcen
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2737,12 +2611,11 @@ ANNEXES
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Q18 : Avez-vous constaté des contrôles administratifs du dispositif Dutreil, dans le cadre de cession de l’entreprise avant la fin de l’engagement collectif/individuel ?
 
 <!-- tableau id=p118-t574 pages=118 -->
-Nombre de réponses reçues et renseignées : 116
+- **Titre** : Nombre de réponses reçues et renseignées : 116
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2753,7 +2626,6 @@ Nombre de réponses reçues et renseignées : 116
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2762,7 +2634,7 @@ ANNEXES
 ###### Q19 : La valeur moyenne d’une entreprise transmise dans votre office en utilisant un pacte Dutreil est (exprimé en % approximatif mais le total doit être égal à 100) ?
 
 <!-- tableau id=p119-t185 pages=119 -->
-Nombre de réponses reçues et renseignées : 115
+- **Titre** : Nombre de réponses reçues et renseignées : 115
 
 |  | En zone rurale | En zone semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2776,7 +2648,7 @@ Nombre de réponses reçues et renseignées : 115
 ###### Q20 : La transmission utilisant un pacte Dutreil par acte reçu en votre office porte-t-elle (réponse exprimée en % approximatif mais le total doit être égal à 100) sur ?
 
 <!-- tableau id=p119-t433 pages=119 -->
-Nombre de réponses reçues et renseignées : 114
+- **Titre** : Nombre de réponses reçues et renseignées : 114
 
 |  | En zone › rurale | En zone › semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
@@ -2788,7 +2660,6 @@ Nombre de réponses reçues et renseignées : 114
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 6 : comparaisons internationales
 
@@ -2813,7 +2684,6 @@ La loi sur les droits de succession et de donation (Erbschaft- und Schenkungsteu
 [^92]: 92 Le dispositif français particulièrement strict à l’origine a tendance à s’assouplir, tandis que le dispositif allemand initialement plus souple devient plus strict. Il ne s’agit pas de dire que le dispositif allemand devient plus strict que le dispositif français, mais plus strict que ce qu’il était quelques années auparavant.
 
 <!-- p. 121 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2847,12 +2717,9 @@ De nombreuses sociétés familiales sont des fondations familiales. Dans ce cadr
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 10 : exonérations des transmissions d'entreprises de plus de 26 M€ en vertu de l'examen du besoin d'exonération prévu par l’article 28a ErbStG par année d'avis d'imposition (en milliers d'€ ; sources Bundestag et Destatis)
 
 <!-- tableau id=p122-t286 pages=122 -->
-Tableau n° 10 : exonérations des transmissions d'entreprises de plus de 26 M€ en vertu de l'examen du besoin d'exonération prévu par l’article 28a ErbStG par année d'avis d'imposition (en milliers d'€ ; sources Bundestag et Destatis)
+- **Titre** : Tableau n° 10 : exonérations des transmissions d'entreprises de plus de 26 M€ en vertu de l'examen du besoin d'exonération prévu par l’article 28a ErbStG par année d'avis d'imposition (en milliers d'€ ; sources Bundestag et Destatis)
 
 |  |  | Nombre de demandes (1) | Valeur des acquisitions | Impôt de droit commun théorique | Exonération accordée |
 | --- | --- | --- | --- | --- | --- |
@@ -2866,7 +2733,7 @@ Tableau n° 10 : exonérations des transmissions d'entreprises de plus de 26 M�
 | 2023 | donation | n.c. | n.c. | n.c. | n.c. |
 |  | total | 26 | 6 276 961 | 2 134 609 | 2 126 595 |
 
-(1) premières demandes d'"examen du besoin d'exonération" y compris de fondations
+- **Note** : (1) premières demandes d'"examen du besoin d'exonération" y compris de fondations
 <!-- /tableau -->
 
 ###### Condition sur la détention du capital
@@ -2880,7 +2747,6 @@ Les entreprises dont les actifs non professionnels dépassent 90 % de la valeur 
 Seules sont éligibles les entreprises de l’EEE.
 
 <!-- p. 123 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2914,7 +2780,6 @@ Les droits de succession sont de 4 % pour les bénéficiaires en ligne directe q
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le bénéfice s’applique à condition que les ayants droit poursuivent l’exercice de l’activité d’entreprise ou détiennent le contrôle pendant une période d’au moins cinq ans à compter de la date de transfert.
 
@@ -2933,7 +2798,6 @@ Un abattement de principe de 325 000 £ est appliqué par défunt/donateur, quel
 Concernant les donations, le taux de droit commun dépend de « la règle des sept ans ». Aucun impôt ou taxe n’est dû pour les donations de plus de sept ans à la date du décès (à l’exception des trusts). En revanche, lorsque la donation a été réalisée dans les sept dernières années de vie du défunt, le taux est dégressif, en fonction du nombre d’années passées entre la date de la réalisation de la donation et la date du décès du donateur. En présence d’un impôt dû, les donataires payeront le montant dû lors du décès du donateur.
 
 <!-- p. 125 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2967,7 +2831,6 @@ Les donations réalisées depuis plus de 7 ans avant le décès du donateur ne s
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L'abattement peut conduire à une exonération totale de l'impôt sur les successions lorsque le taux de 100% s’applique sur la valeur des intérêts dans une entreprise et des actions d'une société non cotée, pour autant que l'entreprise ne soit pas simplement une société de portefeuille pour d'autres investissements. L'allégement couvre donc à la fois les entreprises et les sociétés de personnes où le défunt exerçait un contrôle sur l'entreprise, et les actions d'entreprises non cotées en Bourse où le défunt n'était qu'un investisseur sans lien de dépendance.
 
@@ -2988,7 +2851,6 @@ sont maintenus jusqu’à 2030 : 325 000 £ pour le seuil standard et 175 000 £
 [^97]: 97 Pour plus de détails, voir : https://www.gov.uk/government/publications/reforms-to-agricultural-property-relief-and-business-property-relief/agricultural-property-relief-and-business-property-relief-reforms
 
 <!-- p. 127 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -3010,7 +2872,6 @@ La littérature économique sur les avantages et inconvénients de la transmissi
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 D’après une étude106 portant sur les successions de dirigeants d’entreprises (et non sur la détention du capital) réalisée sur le champ des entreprises de plus de 20 salariés entre 1997 et 2002, les successions familiales pourraient avoir des effets négatifs sur la rentabilité et la probabilité de faillite.
 
@@ -3021,7 +2882,6 @@ La transmission familiale de la direction opérationnelle comporte un risque av�
 102 Ces coûts sont liés au principe d’aléa moral. Ce dernier peut apparaître lorsque les intérêts du repreneur et des employés ou anciens dirigeants divergent. Les repreneurs peuvent adopter des stratégies axées sur le court terme (réduction des investissements pour augmenter la rémunération personnelle), compromettant la stabilité de l’entreprise. Jensen et Meckling (1976) explorent ces enjeux de gouvernance dans la théorie de la relation d’agence, puis Grossman et Hart (1986) dans leur théorie des contrats incomplets. Ces derniers montrent que, dans les grands groupes, il est nécessaire de mettre en place des instances de contrôle, comme un conseil d’administration, pour prévenir ce risque d’aléa moral. Ces instances contribuent à rassurer le vendeur sur l’avenir de l’entreprise, ce qui permet de lever un frein à la vente, mais représentent un coût important pour l’entreprise. 103 L’asymétrie d’information entre cédants et repreneurs peut se définir comme suit : les dirigeants qui souhaitent céder leur entreprise possèdent une connaissance fine de son fonctionnement, de ses forces et faiblesses. Les repreneurs, en revanche, doivent se fier aux informations financières fournies par les cédants. Cette asymétrie crée un déséquilibre, rendant difficile pour les repreneurs d’évaluer précisément la qualité et la valeur de l’entreprise. Akerlof, dans The market for lemons (1970), a montré que dans des marchés marqués par une asymétrie d’information, certaines transactions peuvent ne jamais avoir lieu, les repreneurs craignant de surpayer pour des entreprises de moindre qualité. 104 Contrairement aux professionnels externes, les PDG promus au sein de la famille héritent non seulement du contrôle de l'entreprise, mais aussi d'un ensemble de contrats implicites qui influent sur leur capacité à restructurer l'entreprise. 105 BPCE l’Observatoire, « Cessions-transmissions d’entreprises », mars 2024. 106 Laurent Bach, « Les transmissions d’entreprise héréditaires sont-elles moins efficaces ? Le cas de la France entre 1997 et 2002 », Revue économique, mai 2009. Laurent Bach et Nicolas Serrano-Velarde, The Power of dynastic commitment, Working paper, septembre 2009. 107 Faut-il favoriser la transmission d’entreprise à la famille ou aux salariés ?, Documents de travail de la DG Trésor, novembre 2013. 108 Voir aussi l’étude de Nicholas Bloom, Raffaella Sadun, and John Van Reenen, « Do Private Equity Owned Firms Have Better Management Practices? », American Economic Review, 2015, qui montre que les entreprises familiales dirigées par des dirigeants extérieurs à la famille ont des meilleures performances.
 
 <!-- p. 129 -->
-<!-- pied-page: Le Pacte Dutreil : un dispositif fiscal en forte croissance à mieux cibler - novembre 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

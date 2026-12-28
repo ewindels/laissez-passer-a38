@@ -145,7 +145,7 @@ La mission « Économie » regroupe des politiques publiques relevant du minist�
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p009-t161 pages=9 -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020 (en millions d'euros)
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020 (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -183,10 +183,9 @@ L’ARCEP assurera le contrôle des engagements des opérateurs sur le réseau f
 
 L’Institut national de la statistique et des études économiques (INSEE) développera la dématérialisation des enquêtes, dans le but d’alléger la charge de réponse des enquêtés, de gagner en qualité et de réduire les coûts.
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
-<!-- tableau id=p010-t241 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+<!-- tableau id=p010-t241 pages=10 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Unité** : (en millions d'euros)
 
 | Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -216,7 +215,7 @@ Ces interventions ont vocation à combler les défaillances du marché qui peuve
 ### Indicateur : Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables (P134)
 
 <!-- tableau id=p011-t154 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -248,7 +247,7 @@ En ce qui concerne la prévision 2019 actualisée, la prévision et la cible 202
 ### Indicateur : Rang de classement de la France dans l'étude « Doing Business » de la Banque Mondiale
 
 <!-- tableau id=p011-t639 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -507,10 +506,8 @@ En 2020, l’ARCEP continuera d’œuvrer au soutien à l’investissement dans 
 
 Pour l’année 2020, l’Autorité de la concurrence poursuivra ses activités de contrôle des concentrations, de lutte contre les pratiques anticoncurrentielles et de recommandation dans les secteurs structurants de l’économie française, en particulier le secteur du numérique, les secteurs de l’agriculture et de la distribution, ainsi que les secteurs de la santé, de l’énergie et les professions juridiques réglementées
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p022-t592 pages=22 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Renforcer l'efficacité des aides aux entreprises |
 | --- | --- |
@@ -549,7 +546,7 @@ Ces interventions ont vocation à combler les défaillances du marché qui peuve
 ### INDICATEUR mission Écart entre le taux de croissance des entreprises aidées par Bpifrance financement et celui des entreprises comparables
 
 <!-- tableau id=p023-t608 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -585,7 +582,7 @@ En ce qui concerne la prévision 2019 actualisée, la prévision et la cible 202
 ### INDICATEUR Écart de taux de pérennité à 3 ans des entreprises aidées
 
 <!-- tableau id=p025-t163 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -628,7 +625,7 @@ L’objectif est d’améliorer l’efficacité du dispositif public d’accompa
 ### INDICATEUR Efficience du soutien public de Business France en matière d'internationalisation des entreprises
 
 <!-- tableau id=p026-t172 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,7 +674,7 @@ L'indicateur 3.2 permet de mesurer l'impact de l'action de la DGCRF sur un opér
 ### INDICATEUR Taux de suite opérationnelle des enquêtes en matière de pratiques anticoncurrentielles
 
 <!-- tableau id=p027-t300 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -697,7 +694,7 @@ Le taux de suite opérationnelle témoigne de la qualité des indices détectés
 ### INDICATEUR Taux de mise en conformité des opérateurs suite à une demande de l’administration
 
 <!-- tableau id=p027-t598 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -721,10 +718,8 @@ La cible de 95 % a été fixée à partir du niveau de mise en conformité depui
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p029-t273 pages=29 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +734,8 @@ La cible de 95 % a été fixée à partir du niveau de mise en conformité depui
 | Total | 383 519 470 | 212 138 171 | 300 000 | 437 945 507 | 1 033 903 148 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t537 pages=29 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -762,10 +755,8 @@ La cible de 95 % a été fixée à partir du niveau de mise en conformité depui
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p030-t263 pages=30 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -780,10 +771,8 @@ La cible de 95 % a été fixée à partir du niveau de mise en conformité depui
 | Total | 389 435 907 | 220 609 691 | 500 000 | 287 688 497 | 898 234 095 | 8 000 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t527 pages=30 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -801,10 +790,8 @@ La cible de 95 % a été fixée à partir du niveau de mise en conformité depui
 <!-- p. 31 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 31 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p031-t226 pages=31 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -842,10 +829,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (68)
-
-<!-- tableau id=p032-t425 pages=32-40 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (68)
+<!-- tableau id=p032-t425 pages=32-40 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (68)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -923,10 +909,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (68)
 <!-- p. 40 -->
 <!-- entete-page: 40 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p040-t560 pages=40 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p040-t560 pages=40 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -937,10 +922,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 41 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 41 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p041-t150 pages=41 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p041-t150 pages=41 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -949,10 +933,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 | Total |  | 6 | 6 | 7 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p041-t421 pages=41 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p041-t421 pages=41 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -983,10 +966,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p042-t569 pages=42-43 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,10 +990,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 43 -->
 <!-- entete-page: PLF 2020 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 43 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p043-t272 pages=43 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1053,10 +1032,9 @@ Le solde des transferts en base pour le programme 134 s’établit donc -2 111 9
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p044-t281 pages=44 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p044-t281 pages=44 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1079,10 +1057,9 @@ Le plafond d’emplois a été construit en intégrant :
 
 - un solde des transferts de - 78 ETPT.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p044-t677 pages=44 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p044-t677 pages=44 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1077,8 @@ Le schéma d’emplois se traduit par une diminution de 155 ETP.
 
 Pour l’année 2020, l’évolution des effectifs est retracée (à périmètre constant) dans les tableaux ci-après :
 
-#### Hypothèses de sorties
-
 <!-- tableau id=p045-t175 pages=45 -->
-Hypothèses de sorties
+- **Titre** : Hypothèses de sorties
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1119,10 +1094,8 @@ Les 122 autres départs sont des départs en détachement d’agents du ministè
 
 Les dates moyennes de sortie sont estimées comme intervenant au mois de juillet pour les agents des catégories A+ et au mois de juin pour les agents des autres catégories.
 
-#### Hypothèses d’entrées
-
 <!-- tableau id=p045-t445 pages=45 -->
-Hypothèses d’entrées
+- **Titre** : Hypothèses d’entrées
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1142,10 +1115,9 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de juin 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p046-t202 pages=46 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p046-t202 pages=46 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -1168,10 +1140,8 @@ La rubrique « Autres » porte sur les effectifs suivants  :
 
 - ceux du service à compétence nationale "Service de l’Information stratégique et de la sécurité économique".
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p046-t469 pages=46 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -1211,10 +1181,8 @@ Le recensement correspond au nombre d’apprentis relevant du T2 du ministère p
 
 Cet indicateur est présenté dans l'indicateur de performance 3.3 du programme 218 "Conduite et pilotage des politiques économiques et financières" de la mission "Gestion des finances publiques et des ressources humaines"
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p047-t324 pages=47 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -1280,10 +1248,8 @@ Les montants inscrits dans les lignes "Autres" des rubriques "débasage" et "reb
 
 Il est prévu de verser au titre de l'indemnité dite de la garantie individuelle de pouvoir d'achat (décret n°2008-539 du 6 juin 2008) un montant de 1 000 € au bénéfice de 2 agents.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p049-t346 pages=49 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1299,10 +1265,8 @@ Les coûts liés aux rémunérations d'activité s'entendent hors charges patron
 
 L'évolution des coûts par rapport au PLF 2019 s'explique par leur actualisation au regard des données constatées sur l'exécution 2018.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p049-t582 pages=49 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,7 +1313,7 @@ Le service « Guichet Entreprises » est, dans sa phase de développement du p
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p051-t521 pages=51 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,7 +1323,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p051-t656 pages=51 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -1375,7 +1339,7 @@ L'actualisation du coût est liée à l'intégration du coût des deux années p
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p052-t161 pages=52 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractuali sé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 | AE demandées pour 2020 | CP demandés pour 2020 | CP sur engagement s à couvrir après 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1390,20 +1354,16 @@ Pour les CPER 2007-2014, de l’ex-action 3 « Actions en faveur des entreprises
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p053-t211 pages=53 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | 108 368 546 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | 0 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 525 559 792 | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 541 278 016 | Évaluation des engagements non couverts par des paiements au 31/12/2019 | 92 650 324 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p053-t319 pages=53 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2020 |  | CP 2021 |  | CP 2022 |  | CP au-delà 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1415,10 +1375,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 Totaux 663 906 575 31 945 163 25 257 593 21 924 671
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p053-t534 pages=53 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -1442,10 +1400,8 @@ Au 31 décembre 2019, les engagements non couverts par des CP correspondent esse
 
 ### ACTION n° 04 16,2%
 
-### Développement des postes, des télécommunications et du numérique
-
 <!-- tableau id=p054-t218 pages=54 -->
-Développement des postes, des télécommunications et du numérique
+- **Titre** : Développement des postes, des télécommunications et du numérique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1455,10 +1411,8 @@ Développement des postes, des télécommunications et du numérique
 
 Cette action, mise en œuvre par la direction générale des entreprises (DGE), a pour objet, d’une part, de favoriser le développement des services de communications électroniques par une politique d’ouverture à la concurrence et à l'innovation, ainsi que par le maintien d'un service public de qualité, et d’autre part, de permettre l’essor des technologies de l’information qui sont au cœur de la croissance et de la compétitivité.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t386 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1526,10 +1480,8 @@ Ces crédits recouvrent les subventions versées aux organismes internationaux d
 
 ### ACTION n° 07 13,9%
 
-### Développement international des entreprises et attractivité du territoire
-
 <!-- tableau id=p056-t173 pages=56 -->
-Développement international des entreprises et attractivité du territoire
+- **Titre** : Développement international des entreprises et attractivité du territoire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1543,10 +1495,8 @@ Cette action finance ainsi l’activité de Business France, qui agit en liaison
 
 Elle finance par ailleurs la participation du ministère de l’économie et des finances aux évènements contribuant au développement de l’économie française à l’international et à l’attractivité de la France.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p056-t485 pages=56 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1593,10 +1543,8 @@ En outre, 0,3 M€ sont prévus au titre de la participation du ministère de l�
 
 ### ACTION n° 08 1,7%
 
-### Expertise, conseil et inspection
-
 <!-- tableau id=p057-t575 pages=57 -->
-Expertise, conseil et inspection
+- **Titre** : Expertise, conseil et inspection
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1609,10 +1557,8 @@ L'action a pour finalité d'éclairer les décideurs publics au moyen d'avis, de
 <!-- p. 58 -->
 <!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p058-t152 pages=58 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1629,10 +1575,8 @@ Les dépenses de fonctionnement correspondent à la contribution du CGE au fonds
 
 ### ACTION n° 13 2,0%
 
-### Régulation des communications électroniques et des postes (ARCEP)
-
 <!-- tableau id=p058-t408 pages=58 -->
-Régulation des communications électroniques et des postes (ARCEP)
+- **Titre** : Régulation des communications électroniques et des postes (ARCEP)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1642,10 +1586,8 @@ Régulation des communications électroniques et des postes (ARCEP)
 
 Architecte et gardien des biens communs que constituent les réseaux d’échanges, l’ARCEP intervient afin de favoriser une concurrence équilibrée fondée sur l’innovation et l’investissement des opérateurs dans les réseaux de communications électroniques à très haut débit fixe et mobile, vecteur du développement économique, de la compétitivité du secteur et de l’attractivité des territoires. Elle veille à la fourniture du service universel, accompagne les pouvoirs publics pour étendre la connectivité sur l’ensemble du territoire et protège contre les atteintes possibles à la neutralité de l’internet.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p058-t600 pages=58 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1712,10 +1654,8 @@ Ces dépenses regroupent les matériels et  fournitures de bureaux, les frais d
 
 ### ACTION n° 15 2,1%
 
-### Mise en oeuvre du droit de la concurrence (Autorité de la concurrence)
-
 <!-- tableau id=p060-t173 pages=60 -->
-Mise en oeuvre du droit de la concurrence (Autorité de la concurrence)
+- **Titre** : Mise en oeuvre du droit de la concurrence (Autorité de la concurrence)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1727,10 +1667,8 @@ L'Autorité de la concurrence est une autorité administrative indépendante sp�
 
 Au terme de la loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques, elle est également compétente en matière de régulation de certaines professions du droit (avis sur la fixation des tarifs, établissement d'une cartographie des implantations).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t379 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1789,10 +1727,8 @@ Les dépenses d’investissement programmées (0,30 M€ en AE et en CP) corresp
 
 ### ACTION n° 22 0,0%
 
-### Contrats à impact social
-
 <!-- tableau id=p061-t570 pages=61 -->
-Contrats à impact social
+- **Titre** : Contrats à impact social
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1802,10 +1738,8 @@ Contrats à impact social
 
 L’investissement à impact social (IIS) est une pratique consistant, pour des investisseurs, à combiner la recherche d’un retour, positif ou nul, sur investissement et la recherche d’un impact social, à la fois significatif et mesurable, pour le projet ou l’entreprise investie.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p061-t740 pages=61 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1823,10 +1757,8 @@ Le besoin en crédits de paiement pour 2020 (34 377 €) correspond au paiement 
 
 ### ACTION n° 23 42,1%
 
-### Industrie et services
-
 <!-- tableau id=p062-t292 pages=62 -->
-Industrie et services
+- **Titre** : Industrie et services
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1836,10 +1768,8 @@ Industrie et services
 
 Cette action, mise en œuvre par la direction générale des entreprises (DGE) et ses services déconcentrés (DIRECCTE et DIECCTE), vise à améliorer la compétitivité de l’industrie française en agissant sur son environnement économique, réglementaire et financier, en proposant un accompagnement collectif sur des priorités stratégiques, ainsi qu’en anticipant et accompagnant les mutations économiques des entreprises industrielles et des territoires. Les interventions prioritaires portent sur les facteurs de compétitivité des entreprises, tels que l’innovation, les stratégies immatérielles (marques, brevets, qualité, normes, outils de création industrielle, techniques d’intelligence économique…), l’accès aux technologies de l’information et de la communication et à leurs usages, et le développement international.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p062-t508 pages=62 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2004,10 +1934,8 @@ Le montant de la contribution employeur est régi par les articles L411-11 et D4
 
 ### ACTION n° 24 21,9%
 
-### Régulation concurrentielle des marchés, protection économique et sécurité du consommateur
-
 <!-- tableau id=p066-t621 pages=66 -->
-Régulation concurrentielle des marchés, protection économique et sécurité du consommateur
+- **Titre** : Régulation concurrentielle des marchés, protection économique et sécurité du consommateur
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2036,10 +1964,8 @@ Les contrôles de la DGCCRF, mis en œuvre par les directions départementales c
 
 La sécurité recouvre la sécurité physique et la santé des consommateurs. Pour garantir la sécurité du consommateur, la DGCCRF élabore et met en œuvre des plans de surveillance ainsi que des programmes de contrôle depuis la production jusqu'à la distribution et procède à des prélèvements pour analyses en laboratoire. Les actions de contrôle sont conduites dans les domaines à risque comme les résidus de pesticides (dans les aliments d’origine végétale), les produits industriels de grande consommation ainsi que les activités sportives et de loisirs. Par ailleurs et en application de la réglementation européenne, la DGCCRF reçoit les signalements obligatoires de produits dangereux par les professionnels. Elle participe, via son unité d’alerte, aux réseaux d’alerte européens RAPEX (pour les produits industriels) et RASFF (pour les produits alimentaires).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t470 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2072,10 +1998,9 @@ L’action n° 24 comporte des dépenses d’intervention en faveur de l’Inst
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p069-t218 pages=69 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p069-t218 pages=69 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2092,10 +2017,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p069-t514 pages=69 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2110,10 +2033,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 70 -->
 <!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p070-t139 pages=70 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -2163,10 +2084,9 @@ En 2020, l’ANFR va en outre jouer un rôle essentiel pour le déploiement de l
 <!-- p. 72 -->
 <!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLF 2020 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p072-t216 pages=72 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p072-t216 pages=72 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2183,7 +2103,9 @@ La différence de SCSP entre le tableau de financement et le compte de résultat
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p072-t483 pages=72 unite="(en ETPT)" -->
+<!-- tableau id=p072-t483 pages=72 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 302,00 | 300,00 |
@@ -2231,10 +2153,9 @@ L’INPI a signé avec l’État en avril 2017, un contrat d’objectifs et de p
 
 La loi du 22 mai 2019 relative à la croissance et la transformation des entreprises prévoit plusieurs dispositions modifiant le système de propriété industrielle français (introduction d’un droit d’opposition pour les brevets d’invention, instauration d’un examen du critère d’activité inventive dans les demandes de brevet, révision du droit des marques). La mise en œuvre de ces mesures va nécessiter des efforts importants de la part de l’INPI afin d’adapter son organisation et ses moyens aux procédures créées par la loi, conduisant l’établissement à franchir une nouvelle étape de modernisation.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p073-t593 pages=73 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p073-t593 pages=73 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2252,7 +2173,9 @@ Les recettes de l'INPI proviennent presque exclusivement de redevances pour serv
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p074-t167 pages=74 unite="(en ETPT)" -->
+<!-- tableau id=p074-t167 pages=74 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 728,00 | 726,00 |
@@ -2295,10 +2218,9 @@ Business France est au cœur de la réforme de l’internationalisation de l’�
 <!-- p. 75 -->
 <!-- entete-page: PLF 2020 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 75 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p075-t228 pages=75 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p075-t228 pages=75 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2330,7 +2252,9 @@ La performance de Business France est évaluée par les indicateurs définis dan
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p076-t167 pages=76 unite="(en ETPT)" -->
+<!-- tableau id=p076-t167 pages=76 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 493,00 | 1 473,00 |
@@ -2428,7 +2352,7 @@ Les projets des collectivités territoriales permettront de compléter la couver
 ### INDICATEUR Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- tableau id=p080-t445 pages=80 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2471,10 +2395,8 @@ Lors la Conférence nationale des territoires du 14 décembre 2017, le Premier M
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p082-t273 pages=82 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -2482,10 +2404,8 @@ Lors la Conférence nationale des territoires du 14 décembre 2017, le Premier M
 | Total | 3 300 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p082-t386 pages=82 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -2498,10 +2418,8 @@ Lors la Conférence nationale des territoires du 14 décembre 2017, le Premier M
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p083-t263 pages=83 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -2509,10 +2427,8 @@ Lors la Conférence nationale des territoires du 14 décembre 2017, le Premier M
 | Total | 5 000 000 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p083-t376 pages=83 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -2523,10 +2439,8 @@ Lors la Conférence nationale des territoires du 14 décembre 2017, le Premier M
 <!-- p. 84 -->
 <!-- entete-page: 84 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p084-t226 pages=84 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2552,10 +2466,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p085-t425 pages=85 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p085-t425 pages=85 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -2584,10 +2497,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p087-t256 pages=87 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -2603,10 +2514,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 440 000 000 | 622 300 000 | 447 700 000 | 801 288 638 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p087-t576 pages=87 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -2620,10 +2529,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 100,0%
 
-### Réseaux d'initiative publique
-
 <!-- tableau id=p088-t218 pages=88 -->
-Réseaux d'initiative publique
+- **Titre** : Réseaux d'initiative publique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2641,10 +2548,8 @@ Le détail des dépenses affectées à l’action 1 du FSN sont décrites dans l
 
 L’année 2019 est la première année d’ouverture de crédits de paiements sur le programme 343. La chronique des besoins de CP d’ici 2022 est susceptible de faire l’objet d’ajustements annuels en fonction du rythme de décaissement effectif des collectivités locales, celui-ci dépendant, d’une part, du rythme des déploiements des réseaux d’initiative publique et d’autre part, de la commercialisation effective du raccordement aux réseaux FttH (fibre jusqu’à l’abonné).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p088-t668 pages=88 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2656,10 +2561,8 @@ L’année 2019 est la première année d’ouverture de crédits de paiements s
 <!-- p. 89 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 89 -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p089-t148 pages=89 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2754,10 +2657,8 @@ Cet objectif est décliné en trois sous-indicateurs qui concernent les trois d
 
 L’Insee a pour mission de mettre à disposition une information toujours plus précise et complète. Il s’efforce d’identifier en amont les besoins des utilisateurs de manière plus précise et d’expliquer le sens et l’utilité des chiffres produits. Un enjeu fort pour l’Insee est de maintenir à un niveau élevé la part des appréciations favorables sur la pertinence des données diffusées, dans un contexte de ressources contraintes, de bouleversements technologiques et d’exigences fortes des utilisateurs sur la qualité du service rendu.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p094-t502 pages=94 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Respecter les engagements de la France par rapport à l'Europe en termes de délais |
 | --- | --- |
@@ -2789,7 +2690,7 @@ Les délais de diffusion de ces données font l’objet d’un suivi à travers 
 ### INDICATEUR Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p095-t551 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2838,7 +2739,7 @@ Les enquêtes auprès des ménages sont actuellement réalisées principalement 
 ### INDICATEUR Dématérialisation des enquêtes
 
 <!-- tableau id=p097-t177 pages=97 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2883,7 +2784,7 @@ L’indicateur retenu vise à mesurer le service rendu par l'Insee à ses utilis
 ### INDICATEUR Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- tableau id=p098-t286 pages=98 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2911,10 +2812,8 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p099-t273 pages=99 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2927,10 +2826,8 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 | Total | 368 854 451 | 36 768 637 | 4 253 787 | 20 743 781 | 430 620 656 | 6 800 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p099-t462 pages=99 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2948,10 +2845,8 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p100-t263 pages=100 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2964,10 +2859,8 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 | Total | 371 568 574 | 42 965 809 | 5 603 701 | 22 888 781 | 443 026 865 | 6 800 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p100-t452 pages=100 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2983,10 +2876,8 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 <!-- p. 101 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 101 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p101-t226 pages=101 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3024,10 +2915,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p102-t488 pages=102 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3038,10 +2927,9 @@ TRANSFERTS EN CRÉDITS
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p102-t667 pages=102 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p102-t667 pages=102 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3065,10 +2953,9 @@ Le plafond d’emplois a été construit sur :
 
 - une correction technique de - 10 ETPT pour tenir compte d’un ajustement au sein du plafond d’autorisation d’emplois ministériel au titre de l’année 2019 de la mise en œuvre de l’article 11 de la loi de programmation des finances publiques 2018-2022.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p103-t393 pages=103 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p103-t393 pages=103 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3083,10 +2970,8 @@ Le schéma d’emplois se traduit par une diminution de 67 ETP.
 
 Pour l’année 2020, l’évolution des effectifs est retracée (à périmètre constant) dans les tableaux ci-après :
 
-#### Hypothèses de sorties
-
 <!-- tableau id=p103-t600 pages=103 -->
-Hypothèses de sorties
+- **Titre** : Hypothèses de sorties
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3105,10 +2990,8 @@ Les 145 autres départs sont des départs en détachement d’agents du ministè
 
 Les dates moyennes de sortie sont estimées comme intervenant au mois de juin pour les agents de la catégorie A+, au mois de juillet pour les agents des catégories A et B et au mois de juin pour les agents de la catégorie C.
 
-#### Hypothèses d’entrées
-
 <!-- tableau id=p104-t201 pages=104 -->
-Hypothèses d’entrées
+- **Titre** : Hypothèses d’entrées
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3125,10 +3008,9 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois d’aoû
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p104-t510 pages=104 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p104-t510 pages=104 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -3143,10 +3025,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Les 136 ETPT indiqués en « Autres » correspondent aux élèves fonctionnaires scolarisés à l’ENSAE (corps des administrateurs, catégorie A+) et à l’ENSAI (corps des attachés statisticiens, catégorie A).
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p104-t733 pages=104-105 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -3182,10 +3062,8 @@ Les enquêteurs de l’Insee relèvent de l’action 01 (relevés de prix et enq
 
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  17
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p105-t547 pages=105 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -3261,10 +3139,8 @@ En revanche ne sont pas comptabilisés :
 <!-- p. 107 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 107 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p107-t136 pages=107 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -3317,10 +3193,8 @@ Au sein des Autres variations des dépenses de personnel, l’économie génér�
 
 Il est prévu de verser au titre de l’indemnité dite de garantie du pouvoir d’achat (décret n°200-539 du 6 juin 2008) un montant de 0,04 M€ au bénéfice de 30 agents.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p108-t424 pages=108 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3341,10 +3215,8 @@ Le coût de sortie des personnels des catégories A+ et A est inférieur au coû
 <!-- p. 109 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 109 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p109-t136 pages=109 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3364,10 +3236,8 @@ Elle permet le financement de mesures statutaires du protocole relatif aux parco
 
 Elle permet par ailleurs la mise en place du régime indemnitaire tenant compte des fonctions, des sujétions, de l’engagement et de l’expérience professionnelle (RIFSEEP) en faveur des agents de catégorie A (1,5 M€).
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p109-t459 pages=109 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -3391,20 +3261,16 @@ La part du programme 220 concerne essentiellement des subventions pour des prest
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p110-t256 pages=110 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 43 316 697 | 0 | 85 516 515 | 80 702 713 | 17 846 185 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p110-t364 pages=110 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -3416,10 +3282,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 70 279 223 | 3 750 955 | 2 675 575 | 6 782 054 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p110-t576 pages=110 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -3435,10 +3299,8 @@ Les autorisations d’engagement non couvertes par des crédits de paiement à f
 
 ### ACTION n° 01 30,1%
 
-### Infrastructure statistique
-
 <!-- tableau id=p111-t218 pages=111 -->
-Infrastructure statistique
+- **Titre** : Infrastructure statistique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3456,10 +3318,8 @@ Les recensements des collectivités d’outre-mer sont quinquennaux. Aucun recen
 
 Tous les ans, les populations légales sont authentifiées par décret à la fin décembre. Les principaux résultats statistiques associés sont publiés en juillet de l’année suivante et les bases de données infra-communales sont diffusées quelques mois plus tard, gratuitement sur le site www.insee.fr.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p111-t588 pages=111 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3511,10 +3371,8 @@ Les dépenses de fonctionnement hors recensement couvrent  l’indice des prix 
 
 ### ACTION n° 02 12,4%
 
-### Information sur les entreprises et synthèses économiques
-
 <!-- tableau id=p112-t705 pages=112 -->
-Information sur les entreprises et synthèses économiques
+- **Titre** : Information sur les entreprises et synthèses économiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3533,10 +3391,8 @@ Cette action regroupe les activités d’enquêtes statistiques et les études �
 
 - les études et synthèses économiques : en vue d’identifier et de mieux comprendre les évolutions à court, moyen et long terme de l’économie française, des études de synthèse sont réalisées et publiées, notamment la Note de conjoncture de l’Insee et le Rapport sur les comptes de la Nation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p113-t332 pages=113 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3567,10 +3423,8 @@ La réalisation des enquêtes auprès des entreprises pour la collecte des donn�
 
 ### ACTION n° 03 15,7%
 
-### Information démographique et sociale
-
 <!-- tableau id=p113-t735 pages=113 -->
-Information démographique et sociale
+- **Titre** : Information démographique et sociale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3589,10 +3443,8 @@ Cette action regroupe les activités de l’Insee dans les domaines :
 
 - études sociales : l’Insee réalise en collaboration avec d’autres organismes d’étude, des documents de synthèse sur les évolutions de la société française, la référence majeure sur ce point étant la publication annuelle France, portrait social.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p114-t380 pages=114 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3626,10 +3478,8 @@ Il faut ajouter à ces dépenses 2,0 M€ en AE et en CP au titre des dépenses 
 
 ### ACTION n° 05 28,6%
 
-### Pilotage et soutien
-
 <!-- tableau id=p115-t162 pages=115 -->
-Pilotage et soutien
+- **Titre** : Pilotage et soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3641,10 +3491,8 @@ Cette action vise à piloter, coordonner l'ensemble des unités relevant du prog
 
 Par ailleurs, une part importante des moyens engagés pour le support informatique, tout particulièrement des dépenses dites socle d’infrastructure et de maintenance des applications relève également de cette action. Enfin, la communication générale de l’Institut et l’activité de formation continue des agents, notamment dispensée par le centre de formation Insee de Libourne (CEFIL) sont aussi financées sur cette action.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p115-t406 pages=115 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3696,10 +3544,8 @@ Les dépenses informatiques, pour un montant de 8,8 M€ en AE et en CP, se dé
 
 ### ACTION n° 06 11,7%
 
-### Action régionale
-
 <!-- tableau id=p116-t479 pages=116 -->
-Action régionale
+- **Titre** : Action régionale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3718,10 +3564,8 @@ Seuls les « acteurs publics en région » (APR) bénéficient d’un service 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 117 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p117-t152 pages=117 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3740,10 +3584,8 @@ Les dépenses de cette action couvrent les frais engendrés par la réalisation 
 
 ### ACTION n° 07 1,5%
 
-### Formation initiale
-
 <!-- tableau id=p117-t496 pages=117 -->
-Formation initiale
+- **Titre** : Formation initiale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3758,10 +3600,8 @@ La formation de statisticiens-économistes pour l’administration et le secteur
 <!-- p. 118 -->
 <!-- entete-page: 118 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p118-t152 pages=118 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3818,10 +3658,8 @@ La direction de la législation fiscale (DLF) est responsable, au sein du minist
 <!-- p. 121 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Stratégie économique et fiscale Programme n° 305 121 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p121-t168 pages=121 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Assurer la qualité de l'analyse et des prévisions présentées dans le projet de loi de |
 | --- | --- |
@@ -3861,7 +3699,7 @@ Cet objectif est évalué à l’aide de trois indicateurs :
 ### INDICATEUR Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p122-t573 pages=122-123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3901,7 +3739,7 @@ La présentation de l’indicateur renvoie explicitement aux prévisions de croi
 ### INDICATEUR Fiabilité des prévisions de recettes fiscales nettes
 
 <!-- tableau id=p123-t506 pages=123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3929,7 +3767,7 @@ Enfin, la prévision pour l’année 2020 sera présentée dans l'annexe « Voie
 ### INDICATEUR Fiabilité des prévisions de dépenses fiscales
 
 <!-- tableau id=p124-t158 pages=124 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3969,7 +3807,7 @@ L'indicateur utilisé retient le pourcentage d’instructions fiscales publiées
 ### INDICATEUR Délais de production de la doctrine fiscale opposable à l'administration
 
 <!-- tableau id=p125-t298 pages=125 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4006,7 +3844,7 @@ Cette mise à disposition du public d’une information économique pertinente f
 ### INDICATEUR Mise à disposition par les services économiques d'une information économique ciblée, pertinente et actualisée
 
 <!-- tableau id=p126-t239 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4041,7 +3879,7 @@ La loi n° 2010-737 du 1er juillet 2010 portant réforme du crédit à la consom
 ### INDICATEUR Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p127-t172 pages=127 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4063,7 +3901,7 @@ La fin de l’homologation judiciaire des décisions des commissions de surendet
 ### INDICATEUR Proportion des mesures permettant l'apurement total et définitif de la situation de surendettement
 
 <!-- tableau id=p127-t492 pages=127 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4086,7 +3924,7 @@ La proportion de mesures permettant l’apurement total et définitif de la situ
 ### INDICATEUR Efficience du traitement des dossiers de surendettement
 
 <!-- tableau id=p128-t158 pages=128 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4117,10 +3955,8 @@ La productivité devrait continuer de s’améliorer au cours des deux prochaine
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p129-t273 pages=129 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -4130,10 +3966,8 @@ La productivité devrait continuer de s’améliorer au cours des deux prochaine
 | Total | 147 754 575 | 253 467 000 | 1 100 000 | 402 321 575 | 1 500 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p129-t445 pages=129 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -4148,10 +3982,8 @@ La productivité devrait continuer de s’améliorer au cours des deux prochaine
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p130-t263 pages=130 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -4161,10 +3993,8 @@ La productivité devrait continuer de s’améliorer au cours des deux prochaine
 | Total | 153 219 031 | 265 567 156 | 8 200 000 | 426 986 187 | 1 500 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p130-t435 pages=130 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -4177,10 +4007,8 @@ La productivité devrait continuer de s’améliorer au cours des deux prochaine
 <!-- p. 131 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 131 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p131-t226 pages=131 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4213,10 +4041,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
-
-<!-- tableau id=p132-t405 pages=132 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+<!-- tableau id=p132-t405 pages=132 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -4246,10 +4073,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p133-t472 pages=133 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4262,10 +4087,8 @@ TRANSFERTS EN CRÉDITS
 | Généralisation du SIRH SIRHIUS | ► 218 | - 228 890 | -80 787 | - 309 677 |  |  | - 309 677 | - 309 677 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p133-t658 pages=133 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -4298,10 +4121,9 @@ Ils sont associés aux opérations suivantes (toutes en AE et en CP pour un mont
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p134-t379 pages=134 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p134-t379 pages=134 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4329,10 +4151,9 @@ Le plafond d’emplois est modifié par les facteurs suivants :
 <!-- p. 135 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 135 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p135-t150 pages=135 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p135-t150 pages=135 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4344,7 +4165,7 @@ Le plafond d’emplois est modifié par les facteurs suivants :
 <!-- /tableau -->
 
 <!-- tableau id=p135-t314 pages=135 -->
-En 2020, le schéma d'emplois se traduit par une réduction de 40 ETPT, principalement dans le réseau régional et international de la DG Trésor.
+- **Titre** : En 2020, le schéma d'emplois se traduit par une réduction de 40 ETPT, principalement dans le réseau régional et international de la DG Trésor.
 
 | Hypothèses de sorties › (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4359,7 +4180,7 @@ Toutes catégories confondues, 420 départs sont prévus, dont 35 au titre des d
 Les dates moyennes de sortie sont estimées comme intervenant au mois de juillet pour l'ensemble des catégories.
 
 <!-- tableau id=p135-t522 pages=135 -->
-Hypothèses d'entrées
+- **Titre** : Hypothèses d'entrées
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4379,10 +4200,9 @@ Les dates moyennes d'entrée sont estimées comme intervenant au mois de juillet
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p136-t187 pages=136 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p136-t187 pages=136 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -4399,10 +4219,8 @@ La LFI 2019 comporte une erreur matérielle minorant à tort le plafond de 5 ETP
 
 La ligne "Autres" comprend les agents mis à la disposition de l'Organisation de coopération et de développement économique (OCDE).
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p136-t410 pages=136 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -4416,10 +4234,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  4
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p136-t616 pages=136 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -4444,10 +4260,8 @@ Le périmètre des effectifs intégralement gérés recouvre les agents du rése
 
 Les agents de l’administration centrale (action n° 01) ne sont par contre pas comptabilisés. La gestion de carrière et la préliquidation de la paie sont, en effet, assurées par le service des ressources humaines du secrétariat général des ministères économiques et financiers.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p137-t260 pages=137 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -4497,10 +4311,8 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de pe
 <!-- p. 139 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 139 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p139-t136 pages=139 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4516,10 +4328,8 @@ Les coûts liés aux rémunérations d’activité s’entendent hors charges pa
 
 Pour les catégories B et C, les coûts moyens de sortie peuvent être inférieurs aux coûts moyens d'entrée en raison du turn-over et/ou du mode de recrutement qui s'opère principalement par mobilité ou détachement.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p139-t428 pages=139 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4548,20 +4358,16 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p140-t256 pages=140 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 9 534 743 | 0 | 278 613 057 | 275 116 432 | 7 500 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p140-t364 pages=140 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -4573,10 +4379,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 258 467 000 | 3 300 000 | 300 000 | 1 500 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p140-t576 pages=140 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -4598,10 +4402,8 @@ Le stock d’engagements non couverts par des paiements résulte ici pour l’es
 
 ### ACTION n° 01 78,7%
 
-### Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
-
 <!-- tableau id=p141-t230 pages=141 -->
-Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
+- **Titre** : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4621,10 +4423,8 @@ L’action 01 « Définition et mise en œuvre de la politique économique et fi
 
 Les dépenses afférentes à cette action sont des dépenses de l’administration centrale de la DG Trésor, mais aussi de l’Agence France Trésor (AFT), qui gère la trésorerie et la dette de l’État, de l’Agence des participations de l’État (APE), qui veille aux intérêts de l’État actionnaire, de l’Autorité des normes comptables (ANC), qui est chargée de définir les normes de la comptabilité privée, et de la Mission d’appui au financement des infrastructures(FIN INFRA) qui reprend et élargit les prérogatives de la mission d’appui aux partenariats public-privé (MAPPP). Elle fournit ainsi une expertise juridique et financière sur les projets d’investissement dans les infrastructures d’intérêt général, notamment de ceux nécessitant la mise en place de financements privés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p141-t552 pages=141 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4725,10 +4525,8 @@ Le montant des crédits rattachés à ce fonds de concours en 2019 est estimé �
 
 ### ACTION n° 02 16,8%
 
-### Développement international de l'économie française
-
 <!-- tableau id=p144-t297 pages=144 -->
-Développement international de l'économie française
+- **Titre** : Développement international de l'économie française
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4750,10 +4548,8 @@ Constitué de 31 circonscriptions, placées sous l’autorité des chefs des ser
 
 Ces services peuvent également être sollicités, en tant que de besoin, par les autres ministères et administrations ayant vocation à connaître de questions à caractère économique. Les services économiques exercent leur mission d’appui aux entreprises dans le respect des dispositions du décret relatif aux attributions de Business France, opérateur rattaché au programme 134 « Développement des entreprises et régulations », qu’ils peuvent représenter dans les pays où Business France ne dispose pas de bureau, pour l’accomplissement de ses missions à l’étranger.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p144-t661 pages=144 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4777,10 +4573,8 @@ Les crédits maintenus sur l’action 2 du programme 305 couvrent principalement
 
 ### ACTION n° 03 4,5%
 
-### Elaboration de la législation fiscale
-
 <!-- tableau id=p145-t385 pages=145 -->
-Elaboration de la législation fiscale
+- **Titre** : Elaboration de la législation fiscale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4788,10 +4582,8 @@ Elaboration de la législation fiscale
 | Crédits de paiement | 17 905 040 | 0 | 17 905 040 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p145-t503 pages=145 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

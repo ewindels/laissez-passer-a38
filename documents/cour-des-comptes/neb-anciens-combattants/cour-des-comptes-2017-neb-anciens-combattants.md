@@ -172,10 +172,8 @@ Introduction ...................................................................
 
 A/ Présentation budgétaire des programmes de la mission Anciens combattants, mémoire et liens avec la nation en 2017 (LFI 2017) en M€ :
 
-###### Tableau n° 1 : Présentation budgétaire
-
 <!-- tableau id=p010-t298 pages=10 -->
-Tableau n° 1 : Présentation budgétaire
+- **Titre** : Tableau n° 1 : Présentation budgétaire
 
 | Intitulé du programme | + | AE | CP | % |
 | --- | --- | --- | --- | --- |
@@ -254,10 +252,8 @@ L’année 2017 intègre, à titre de mesure nouvelle, un premier relèvement du
 
 ### 1.1 La programmation des crédits initiaux
 
-###### Tableau n° 2 : Passage de la LFI2016 à la LFI2017
-
 <!-- tableau id=p015-t272 pages=15 -->
-Tableau n° 2 : Passage de la LFI2016 à la LFI2017
+- **Titre** : Tableau n° 2 : Passage de la LFI2016 à la LFI2017
 
 | M€ | LFI 2016 | Tendanciel | Mesures de périmètres et de transfert | Mesures nouvelles | LFI 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -300,10 +296,8 @@ Pour le programme 158, celle-ci est inchangée pour les différents dispositifs 
 
 - L’évolution tendancielle des crédits de la mission est essentiellement portée par la dette viagère. Ainsi, les crédits relatifs aux pensions militaires d’invalidité (PMI) diminuent de 48,4 M€ en LFI 2017 (1 141,4 M€) par rapport à la LFI 2016 (1 189,7 M€) et ceux de la retraite du combattant baissent de 8,6 M€ (748 M€ en LFI 2017). Cette évolution des crédits de la dette viagère est la conséquence de la baisse tendancielle des effectifs bénéficiaires. ♦ Périmètre et transfert Transfert de 41 173 € vers le programme 148 « Fonction publique » pour l’intégration de l’ONACVG dans le champ de l'action sociale interministérielle. ♦ Passage de la LFI 2016 à la LFI 2017
 
-###### Tableau n° 3 : Tableau de passage
-
 <!-- tableau id=p018-t469 pages=18 -->
-Tableau n° 3 : Tableau de passage
+- **Titre** : Tableau n° 3 : Tableau de passage
 
 | Mesures | Montants (M€) |
 | --- | --- |
@@ -334,10 +328,8 @@ Le tableau figurant ci-après fournit le détail de l’ensemble des opérations
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Tableau de présentation de la gestion des crédits
-
 <!-- tableau id=p020-t194 pages=20 -->
-Tableau n° 4 : Tableau de présentation de la gestion des crédits
+- **Titre** : Tableau n° 4 : Tableau de présentation de la gestion des crédits
 
 | M€ | P 167 › AE | P 167 › CP | P 169 › AE | P 169 › CP | P 158 › AE | P 158 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,10 +406,8 @@ Pour le P158, la consommation des crédits hors titre 2 diminue en 2017 en raiso
 
 Les crédits hors titre 2 non consommés en fin d’exercice s’élèvent à 1,9M€ en AE et 1,88 € en CP. Un report a été demandé de 2017 à 2018 à hauteur de 1,88 € en AE et CP pour participer au financement des dépenses de spoliation 2018 dont le niveau d’exécution attendu est particulièrement élevé (12,3 M€ pour une budgétisation de 7 M€ en raison de dossiers à fort enjeu financier).
 
-###### Tableau n° 5 : Tableau LPFP
-
 <!-- tableau id=p023-t527 pages=23 -->
-Tableau n° 5 : Tableau LPFP
+- **Titre** : Tableau n° 5 : Tableau LPFP
 
 |  | CP (M€) |
 | --- | --- |
@@ -450,10 +440,8 @@ En revanche, les dépenses inéluctables (non constitutive d'un reste à payer (
 <!-- p. 25 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 25 -->
 
-###### Tableau n° 6 : Report de charges
-
 <!-- tableau id=p025-t204 pages=25 -->
-Tableau n° 6 : Report de charges
+- **Titre** : Tableau n° 6 : Report de charges
 
 | Programmes | Crédits disponibles | Restes à payer | Charges à payer |
 | --- | --- | --- | --- |
@@ -523,10 +511,8 @@ Les dépenses d’intervention représentent 96,4 % du programme. Elles sont por
 
 Les dépenses d’intervention sur le programme 158 sont stables autour de 95 M€ depuis 2012. Elles ont été majorées en 2015 du fait du paiement consécutif à l’accord franco-américain sur l’indemnisation de certaines victimes de la Shoah déportées depuis la France (55,8 M€ en AE et CP). Hors couverture de cette dépense exceptionnelle, la consommation de crédits sur le titre 6 diminue de 2 % en 2016.
 
-###### Tableau n° 7 : Les trois dispositifs du P158
-
 <!-- tableau id=p028-t506 pages=28 -->
-Tableau n° 7 : Les trois dispositifs du P158
+- **Titre** : Tableau n° 7 : Les trois dispositifs du P158
 
 | M€ | LFI 2016 | Exécution 2016 | LFI 2017 | Exécution 2017 | LFI 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -543,10 +529,8 @@ Tableau n° 7 : Les trois dispositifs du P158
 
 Depuis 2000, début de la campagne d’indemnisation, 23 988 dossiers ont été transmis au Premier ministre, 21 966 d’entre eux concernent une indemnisation mise à la charge de l’État français et 1 918 concernent un rejet ou un désistement. À ce jour, 21 764 recommandations ont été traitées, ce qui représente, compte tenu des partages successoraux, 48 215 bénéficiaires indemnisés. Aucune date limite de dépôt des demandes n’étant prévue par le décret du 10 septembre 1999, une moyenne mensuelle de 10 dossiers nouveaux a été enregistrée en 2017 (requêtes matérielles, bancaires ou mixtes).
 
-###### Tableau n° 8 : Les victimes de spoliation
-
 <!-- tableau id=p029-t419 pages=29 -->
-Tableau n° 8 : Les victimes de spoliation
+- **Titre** : Tableau n° 8 : Les victimes de spoliation
 
 |  | Nombre de recommandations traitées | Nombre de bénéficiaires indemnisés |
 | --- | --- | --- |
@@ -566,10 +550,8 @@ D’octobre 2000, début de la campagne d’indemnisation, au 31 décembre 2016,
 
 13 636 décisions d’indemnisation, 6 641 bénéficiaires ont demandé à recevoir l’aide financière prévue sous la forme du capital et 6 995 sous la forme de la rente mensuelle.
 
-###### Tableau n° 9 : L’indemnisation des orphelins de parents victimes de persécutions antisémites (décret n° 2000-657 du 13 juillet 2000)
-
 <!-- tableau id=p030-t257 pages=30 -->
-Tableau n° 9 : L’indemnisation des orphelins de parents victimes de persécutions antisémites (décret n° 2000-657 du 13 juillet 2000)
+- **Titre** : Tableau n° 9 : L’indemnisation des orphelins de parents victimes de persécutions antisémites (décret n° 2000-657 du 13 juillet 2000)
 
 |  | Nombre de demandes reçues | Nombre de bénéficiaires indemnisés |
 | --- | --- | --- |
@@ -589,10 +571,8 @@ Compte tenu des résultats des campagnes de certificats de vie réalisées chaqu
 <!-- p. 31 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 31 -->
 
-###### Tableau n° 10 : Indemnisation des orphelins de parents victimes d’actes de barbarie (décret n° 2004-751 du 23 juillet 2004)
-
 <!-- tableau id=p031-t216 pages=31 -->
-Tableau n° 10 : Indemnisation des orphelins de parents victimes d’actes de barbarie (décret n° 2004-751 du 23 juillet 2004)
+- **Titre** : Tableau n° 10 : Indemnisation des orphelins de parents victimes d’actes de barbarie (décret n° 2004-751 du 23 juillet 2004)
 
 |  | Nombre de demandes reçues | Nombre de bénéficiaires indemnisés |
 | --- | --- | --- |
@@ -612,10 +592,8 @@ Les dépenses d’intervention constituent l’essentiel des dépenses du progra
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Les dépenses de Titre 6 du programme 169
-
 <!-- tableau id=p032-t194 pages=32 -->
-Tableau n° 11 : Les dépenses de Titre 6 du programme 169
+- **Titre** : Tableau n° 11 : Les dépenses de Titre 6 du programme 169
 
 | P 169 - CP en M€ | LFI 2016 | Exécution 2016 | LFI 2017 | Exécution 2017 | LFI 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -640,10 +618,8 @@ Les dépenses d’intervention du P169 sont très majoritairement constituées d
 <!-- p. 33 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 33 -->
 
-###### Tableau n° 12 : Les dépenses de guichet du P169
-
 <!-- tableau id=p033-t205 pages=33 -->
-Tableau n° 12 : Les dépenses de guichet du P169
+- **Titre** : Tableau n° 12 : Les dépenses de guichet du P169
 
 | P 169 - CP en M€ | + | LFI 2016 | LFI 2016 |  | Exécution › 2016 |  | LFI › 2017 |  | Exécution › 2017 |  | LFI › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,10 +646,8 @@ Sans objet
 
 ### 2.5 Le financement des opérateurs
 
-###### Tableau n° 13 : Les subventions versées aux opérateurs
-
 <!-- tableau id=p034-t296 pages=34 -->
-Tableau n° 13 : Les subventions versées aux opérateurs
+- **Titre** : Tableau n° 13 : Les subventions versées aux opérateurs
 
 | SCSP en M€ (AE=CP) | LFI 2017 | Exécution 2017 | LFI 2018 |
 | --- | --- | --- | --- |
@@ -699,10 +673,8 @@ S’agissant de l’INI et de l’ONACVG, comme en LFI 2016, la trajectoire arr�
 
 Sans objet 2.7 Les dépenses fiscales
 
-###### Tableau n° 1 : Les dépenses fiscales de la mission
-
 <!-- tableau id=p035-t333 pages=35 -->
-Tableau n° 1 : Les dépenses fiscales de la mission
+- **Titre** : Tableau n° 1 : Les dépenses fiscales de la mission
 
 | Libellé de la mesure | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |

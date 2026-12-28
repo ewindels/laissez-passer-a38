@@ -27,7 +27,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool © Éditions EDP Sciences, 2021 Dans la même collection © Les éditions Inserm C Santé des enfants et des adolescents, propositions 978-2-7598-2603-3 -->
-<!-- pied-page: ou du Centre français d’exploitation du droit de copie (CFC, 20 rue des Grands-Augustins, 75006 Paris). Toute reproduction, partielle ou totale, du présent ouvrage est interdite sans autorisation de l’éditeur Le non-respect de cette disposition met en danger l’édition, notamment scientifique. -->
 
 pour la préserver. Expertise opérationnelle. 2003 C Tabagisme. Prise en charge chez les étudiants. 2003 C Tabac. Comprendre la dépendance pour agir. 2004 C Psychothérapie. Trois approches évaluées. 2004 C Déficiences et handicaps d’origine périnatale. Dépistage et prise en charge. 2004 C Tuberculose. Place de la vaccination dans la maladie. 2004 C Suicide. Autopsie psychologique, outil de recherche en prévention. 2005 C Cancer. Approche méthodologique du lien avec l’environnement. 2005 C Trouble des conduites chez l’enfant et l’adolescent. 2005 C Cancers. Pronostics à long terme. 2006 C Éthers de glycol. Nouvelles données toxicologiques. 2006 C Déficits auditifs. Recherches émergentes et applications chez l’enfant. 2006 C Obésité. Bilan et évaluation des programmes de prévention et de prise en charge. 2006 C La voix. Ses troubles chez les enseignants. 2006 C Dyslexie, dysorthographie, dyscalculie. Bilan des données scientifiques. 2007 C Maladie d’Alzheimer. Enjeux scientifiques, médicaux et sociétaux. 2007 C Croissance et puberté. Évolutions séculaires, facteurs environnementaux et génétiques. 2007 C Activité physique. Contextes et effets sur la santé. 2008 C Autopsie psychologique. Mise en œuvre et démarches associées. 2008 C Saturnisme. Quelles stratégies de dépistage chez l’enfant. 2008 C Jeux de hasard et d’argent. Contextes et addictions. 2008 C Cancer et environnement. 2008 C Tests génétiques. Questions scientifiques, médicales et sociétales. 2008 C Santé de l’enfant. Propositions pour un meilleur suivi. 2009 C Transplantation d’organes. Quelles voies de recherche ? 2009 C Santé des enfants et des adolescents. Propositions pour la préserver. 2009 C Réduction des risques infectieux chez les usagers de drogues.
 
@@ -75,10 +74,8 @@ VIII
 
 <!-- p. 10 -->
 
-# Sommaire
-
 <!-- tableau id=p010-t103 pages=10 -->
-Sommaire
+- **Titre** : Sommaire
 
 | Introduction.......................................................... | XI |
 | --- | --- |
@@ -195,7 +192,6 @@ Les cancers du sein, de la cavité orale, de l’oropharynx, de l’hypopharynx 
 
 <!-- p. 26 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 11 -->
 
 Hommes
 
@@ -372,7 +368,6 @@ Les consommations d’alcool, comme d’autres comportements en lien avec la san
 
 <!-- p. 39 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 24 -->
 
 Concernant les facteurs de risque familiaux/environnementaux, de nombreuses recherches documentent l’excès de risque de consommation problématique d’alcool chez les personnes qui ont des antécédents familiaux de problèmes liés à l’alcool. Chez les adolescents, les difficultés socio-économiques ou psycholo-giques au sein de la famille ou encore l’absence de supervision parentale, les conflits familiaux et l’exposition à la violence intrafamiliale ainsi que la proposition d’alcool par les parents sont associés aux consommations des jeunes. Enfin, la consom-mation d’alcool par les pairs est également un facteur de risque de consommation établi, ce qui peut en partie être dû au fait que les jeunes intéressés par la consommation d’alcool s’entou-rent d’autres jeunes qui ont les mêmes centres d’intérêt. Si chez les adolescents, la consommation d’alcool est un comportement de groupe, chez les adultes, au contraire, les recherches mon-trent que c’est plutôt l’isolement relationnel qui induit un risque élevé d’avoir une consommation problématique d’alcool. Parmi les facteurs de risque individuels associés à la consomma-tion d’alcool, en particulier la consommation à risque, il faut citer en premier lieu les facteurs génétiques. Les études estiment qu’entre 50 et 70 % du risque d’addiction à l’alcool est héritable, en effet la probabilité d’avoir une consommation problématique est plus importante parmi les jumeaux monozygotes que parmi les jumeaux dizygotes. Certains gènes associés à une augmenta-tion ou une diminution du risque de consommation probléma-tique d’alcool ont été identifiés (par exemple ALDH2), mais globalement la susceptibilité aux problèmes d’alcool semble par-tagée avec d’autres formes de conduites addictives, en lien avec les gènes qui déterminent les systèmes de neurotransmetteurs (par exemple les systèmes dopaminergique, opioïdergique, GABAergique, sérotoninergique, cholinergique, glutamater-gique). Néanmoins il est à noter que parmi les SNP (Single Nucleotide Polymorphism) identifiés à ce jour, aucun n’explique plus de 1 % du risque de consommation problématique d’alcool. Dans l’ensemble, l’importance des facteurs génétiques augmente avec l’âge jusqu’à 25 ans environ et semble plus importante dans un contexte permissif. De plus, les facteurs génétiques interagis-sent avec les expériences de vie et les caractéristiques de l’envi-ronnement de vie des personnes, et les recherches actuelles exa-minent en détail les mécanismes épigénétiques qui pourraient contribuer aux difficultés relatives à la consommation d’alcool (voir la partie « De nouvelles avancées grâce à l’impact des don-nées en épigénétique » de cette synthèse). Au-delà des facteurs génétiques, de nombreuses caractéristiques des expériences vécues par les personnes ou de leurs traits de caractère, sont associées à la consommation d’alcool. Il est utile ici de distinguer les facteurs de risque individuels identifiés dès l’adolescence. Ainsi, parmi les facteurs les plus fortement asso-ciés aux problèmes de consommation d’alcool, on trouve les expériences de maltraitance ou d’abus sexuels – particulièrement au cours de l’enfance. Par ailleurs, une orientation homosexuelle ou bisexuelle est éga-lement associée à des niveaux de consommation d’alcool élevés dès l’adolescence et tout au long de l’âge adulte – particulière-ment chez les jeunes filles et les femmes et ce probablement en partie du fait des discriminations subies et de certains modes de vie plus volontiers communautaires (rencontres dans des bars ou des lieux de convivialité, réunions, regroupements de mili-tants d’associations, etc.). Les hommes homosexuels ou bisexuels sont également plus à risque que les hommes hétérosexuels d’avoir une consommation élevée de boissons alcoolisées parti-culièrement dès l’adolescence. La différence est toutefois moins importante que pour les femmes. Parmi les facteurs psychologiques, les problèmes de comporte-ment, ainsi que l’impulsivité/faible maîtrise de soi ont été iden-tifiés comme étant associés aux conduites addictives dont les consommations problématiques d’alcool. C’est également le cas de la recherche de sensations qui peut induire l’expérimentation précoce et le désinvestissement scolaire. Les données concernant le rôle de problèmes émotionnels sont moins concordantes, néanmoins des études ont rapporté que des symptômes d’anxiété prédisent les consommations d’alcool. Par ailleurs, des recherches 25 récentes soulignent l’effet prédicteur de difficultés de sommeil – endormissement tardif ou problèmes de sommeil. Enfin, il a été observé au cours des dernières années que la consommation de boissons énergisantes prédit la consommation d’alcool – conjointe ou non, sans que l’on ne sache à ce jour si cette rela-tion est causale.
 
@@ -410,7 +405,6 @@ Les travaux publiés explorent les stratégies déployées par ces différentes 
 
 <!-- p. 49 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 34 -->
 
 ## Prévention primaire
 
@@ -427,7 +421,6 @@ Quatrièmement, des recommandations consensuelles émergent de la littérature c
 
 <!-- p. 51 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 36 -->
 
 #### Actions sur la restriction de l’offre/demande et les prix
 
@@ -493,7 +486,6 @@ Cette catégorie d’interventions consiste à développer des compétences soci
 
 <!-- p. 60 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 45 -->
 
 - Interventions de développement des compétences des élèves ciblées sur la réduction des conséquences négatives liées à la consommation d’alcool
 
@@ -501,7 +493,6 @@ Ces programmes travaillent au développement des compétences psychosociales aup
 
 <!-- p. 61 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 46 -->
 
 - Interventions de prévention des comportements problématiques des élèves en classe
 
@@ -816,7 +807,6 @@ En matière de limitation de la demande d’alcool, les mesures qui sont les plu
 
 <!-- p. 92 -->
 <!-- entete-page: Recommandations -->
-<!-- pied-page: 77 -->
 
 ## RECOMMANDATIONS D’ACTION
 
@@ -881,7 +871,6 @@ En France, le législateur a souhaité réglementer les modalités de publicité
 
 <!-- p. 96 -->
 <!-- entete-page: Recommandations -->
-<!-- pied-page: 81 -->
 
 Toutefois, le lobbying de l’industrie de l’alcool a assoupli consi-dérablement et réduit l’efficacité de la loi Évin (autorisation de promouvoir l’alcool sur les affichages dans les lieux publics et sur internet, etc.) et les modes de communication ont fortement évolué depuis 1991 (explosion de l’utilisation des réseaux sociaux). Par ailleurs, des contournements de la loi Évin par les producteurs d’alcool sont constatés en France. Par conséquent, le groupe d’experts recommande de :
 
@@ -909,7 +898,6 @@ Il faut ainsi revenir à une version proche de la loi Évin votée en 1991 en Fr
 
 <!-- p. 97 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 82 -->
 
 - interdire la publicité et les messages pro alcool sur les réseaux sociaux car ils sont très fréquentés par les jeunes et interdire les formes de marketing qui incitent les internautes à réagir (partager des contenus, participer à des concours, « liker » des contenus, laisser des commentaires, diffuser des photos, etc.).
 
@@ -995,7 +983,6 @@ Concernant les avertissements sanitaires actuellement utilisés en France, messa
 
 <!-- p. 102 -->
 <!-- entete-page: Recommandations -->
-<!-- pied-page: 87 -->
 
 - prévoir un système de rotation de différents messages, tous les 6 mois par exemple, pour éviter la lassitude et la répétition ;
 
@@ -1048,7 +1035,6 @@ Le groupe d’experts recommande donc que les professionnels de premier recours,
 
 <!-- p. 106 -->
 <!-- entete-page: Recommandations -->
-<!-- pied-page: 91 -->
 
 - développer la formation de professionnels (sages-femmes, gynécologues, généralistes, etc.) sur comment informer et accompagner les femmes vers le « zéro alcool » pendant la gros-sesse et dès son projet ;
 
@@ -1060,7 +1046,6 @@ Les patients qui ont une consommation d’alcool à risque sont insuffisamment i
 
 <!-- p. 107 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 92 -->
 
 - favoriser un repérage systématique des personnes présentant une consommation d’alcool à risque et proposer systématique-ment une intervention brève à ces personnes ;
 
@@ -1070,7 +1055,6 @@ La charge de travail induite par la mise en place du RPIB (repé-rage précoce �
 
 <!-- p. 108 -->
 <!-- entete-page: Recommandations -->
-<!-- pied-page: 93 -->
 
 3) initier une discussion et orienter vers des services spécialisés en addictologie les personnes présentant des dépendances.
 
@@ -1217,7 +1201,6 @@ Pour mieux prévenir la consommation d’alcool, il ne suffit pas de mener des r
 
 <!-- p. 116 -->
 <!-- entete-page: Recommandations -->
-<!-- pied-page: 101 -->
 
 Offre/demande
 
@@ -1237,7 +1220,6 @@ Les recherches montrent que les campagnes de sensibilisation et d’information 
 
 <!-- p. 117 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 102 -->
 
 - encourager la mise en place d’interventions utilisant des tech-niques de changement des comportements avec des mesures populationnelles :
 
@@ -1266,7 +1248,6 @@ Enfin, les interventions concernant la prévention de la consom-mation d’alcoo
 
 <!-- p. 119 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 104 -->
 
 Par ailleurs, nous ne disposons pas en France de campagnes de prévention suffisamment longues (sur au moins un mois) pen-dant lesquelles la population recevrait des conseils personnalisés sur les dommages sanitaires associés à la consommation d’alcool. Par conséquent, le groupe d’experts recommande de :
 
@@ -1322,7 +1303,6 @@ Les stratégies de prise en charge des consommateurs à risque et des personnes 
 
 <!-- p. 122 -->
 <!-- entete-page: Recommandations -->
-<!-- pied-page: 107 -->
 
 - standardiser les programmes d’activité physique pour amé-liorer l’analyse de leurs bénéfices chez les consommateurs à risque et les personnes dépendantes ;
 
@@ -1338,7 +1318,6 @@ L’épigénétique est un domaine de recherche très récent dont les résultat
 
 <!-- p. 123 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 108 -->
 
 Le groupe d’experts recommande donc de soutenir la recherche en épigénétique liée aux TCAF et plus généralement aux consommations à risque d’alcool à des fins d’identification de biomarqueurs robustes et de stratégies de remédiation médica-menteuses ou non.
 
@@ -1398,7 +1377,6 @@ Après remise au commanditaire, le rapport d’expertise constitué de l’analy
 \18. https://www.inserm.fr/information-en-sante/expertises-collectives 19. http://www.ipubli.inserm.fr 112
 
 <!-- p. 128 -->
-<!-- pied-page: 113 -->
 
 # Annexe 2 : Recherche bibliographique
 
@@ -1414,7 +1392,6 @@ Observatoire Français des Drogues et des Toxicomanies (OFDT), Observatoire Euro
 
 <!-- p. 129 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 114 -->
 
 ## Principaux mots-clés utilisés
 
@@ -1434,7 +1411,6 @@ Epidemiology, Prevalence, Incidence, Trends “Cohort studies”, “Longitudina
 
 <!-- p. 130 -->
 <!-- entete-page: Annexe 2 : Recherche bibliographique -->
-<!-- pied-page: 115 -->
 
 #### Consommation
 
@@ -1454,7 +1430,6 @@ Consumption, Trajector*, Pattern
 
 <!-- p. 131 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 116 -->
 
 #### Effets des faibles doses
 
@@ -1497,7 +1472,6 @@ Prevention, Program*, Intervention, Campaign “Health promotion”, “Health e
 
 <!-- p. 133 -->
 <!-- entete-page: Réduction des dommages associés à la consommation d’alcool -->
-<!-- pied-page: 118 -->
 
 Labeling, Label, Warning, Pictogram, Pictorially Price, Pricing, Taxe*, Taxation Industry, Lobbying
 

@@ -40,10 +40,8 @@ errata: []
 
 ## Programme 212 – Soutien de la politique de la défense
 
-## Programme 402 – Excellence technologique des industries de défense
-
 <!-- tableau id=p002-t415 pages=2 -->
-Programme 402 – Excellence technologique des industries de défense
+- **Titre** : Programme 402 – Excellence technologique des industries de défense
 
 | LFI1 | + | Crédits ouverts2 | Exécution |
 | --- | --- | --- | --- |
@@ -135,10 +133,8 @@ Avec 39,87 Md€ de CP utilisés en 2014, la mission Défense a dépassé la con
 
 Alors que les ressources exceptionnelles (1,27 Md€ en 2013) complétant les crédits budgétaires de la mission Défense à partir des CAS ne sont pas comptabilisés dans le budget de la mission Défense, les crédits du PIA, qui ont fait office en 2014 de recettes exceptionnelles (2 Md€) figuraient sur un programme de la mission Défense ; parmi ce dernières, 250 M€ sont destinés à financer des dépenses de 2015, 132 M€ n’ont pas servi à financer des dépenses relevant de la mission Défense et 205 M€ auraient dû être versées en 2013. En retraitant ces effets de périmètre, les dépenses 2014 sont inférieures aux dépenses 2013 de 0,96 Md€.
 
-#### Tableau n° 1 : Evolution des dépenses entre 2013 et 2014
-
 <!-- tableau id=p007-t460 pages=7 -->
-Tableau n° 1 :   Evolution des dépenses entre 2013 et 2014
+- **Titre** : Tableau n° 1 :   Evolution des dépenses entre 2013 et 2014
 
 | En Md€ de CP | 2013 | 2014 | Ecart |
 | --- | --- | --- | --- |
@@ -149,9 +145,9 @@ Tableau n° 1 :   Evolution des dépenses entre 2013 et 2014
 | Dépenses P402 correspondant à des dépenses de 2013 | \+0,20 | -0,20 | -0,41 |
 | Dépenses P402 correspondant à des dépenses de 2015 |  | -0,25 | -0,25 |
 | Total (neutralisation des effets de périmètre temporel) | 40,43 | 39,47 | -0,96 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Cette baisse s’explique avant tout par une réduction assez sensible des dépenses de personnel entre 2013 et 2014 (-500 M€). Les réductions d’effectif et la baisse des dépenses de pensions en sont les deux causes principales. Par ailleurs, les dépenses relatives aux programmes d’armement sont en baisse.
 
@@ -211,10 +207,8 @@ La Cour formule les principales recommandations suivantes :
 
 A côté des dépenses de personnel qui représentent plus de la moitié des dépenses de la mission Défense, les dépenses de fonctionnement représentent environ 28 % et les dépenses d’investissement environ 22 %, les dépenses des autres titres n’étant pas significatives.
 
-#### Tableau n° 1 : Poids des différents types de dépense dans la mission (en CP)
-
 <!-- tableau id=p010-t402 pages=10 -->
-Tableau n° 1 :  Poids des différents types de dépense dans la mission (en CP)
+- **Titre** : Tableau n° 1 :  Poids des différents types de dépense dans la mission (en CP)
 
 |  | Montant (M€) | Poids dans la mission (%) |
 | --- | --- | --- |
@@ -225,9 +219,9 @@ Tableau n° 1 :  Poids des différents types de dépense dans la mission (en CP)
 | Titre 7 | 14,0 | 0,0% |
 | HT2 | 20 379,4 | 51,1% |
 | Total | 39 871,0 | 100,0% |
-<!-- /tableau -->
 
-Source : ministère de la défense (DAF)
+- **Source** : ministère de la défense (DAF)
+<!-- /tableau -->
 
 a) Comparaison entre exécution et prévision
 
@@ -242,10 +236,8 @@ Si les attributions de produits et fonds de concours peuvent être mal évalués
 
 De manière globale (en tenant compte des ressources budgétaires, attributions de produits et fonds de concours prévus en LFI) et hors mouvements réglementaires (notamment les reports de crédits), les AE ont été sous-consommées à hauteur de 1,5 % (-631 M€) et les CP consommés ont dépassé la prévision de 0,4 % (+168 M€). Le titre 2 est en sur-exécution comme les années précédentes, mais de manière limitée (+0,7 %), alors que les dépenses des autres titres sont en sous-exécution en AE (-3,4 %, -762 M€) et presque conformes aux prévisions en CP (+0,2 %, 37 M€).
 
-#### Tableau n° 2 : Comparaison entre prévision et exécution de la mission Défense
-
 <!-- tableau id=p011-t402 pages=11 -->
-Tableau n° 2 : Comparaison entre prévision et exécution de la mission Défense
+- **Titre** : Tableau n° 2 : Comparaison entre prévision et exécution de la mission Défense
 
 | AE en M€14 | LFI 2014* | Exécution 2014 | Exécution/LFI |
 | --- | --- | --- | --- |
@@ -257,7 +249,7 @@ Tableau n° 2 : Comparaison entre prévision et exécution de la mission Défens
 | › HT2 | 20 342,4 | 20 379,4 | 100,2 % |
 | Total | 39 703,3 | 39 871,0 | 100,4 % |
 
-* Y compris les attributions de produits (ADP) et fonds de concours (FDC) prévus en LFI (et non ceux réellement rattachés en exécution). Source : ministère de la défense, documents budgétaires
+- **Note** : * Y compris les attributions de produits (ADP) et fonds de concours (FDC) prévus en LFI (et non ceux réellement rattachés en exécution). Source : ministère de la défense, documents budgétaires
 <!-- /tableau -->
 
 Ces évolutions globales sont cependant difficiles à interpréter : ils résultent de mouvements en sens parfois contradictoires sur différents programmes de la mission Défense et ils ne prennent pas en compte les reports de crédits et la neutralisation des retraits sur engagements antérieurs qui modifient profondément la situation des AE. L’examen en détail est réalisé par la suite.
@@ -277,10 +269,8 @@ Les crédits de titre 2 (AE et CP) sont en baisse (-2,5 %). Seuls les programmes
 
 Pour les autres titres (hors dépenses de personnel), il convient de distinguer l’évolution des AE et celle des CP. La forte hausse des AE consommées en 2013 (+11 % à 18,34 Md€) par rapport à 2012 s’est poursuivie en 2014 (+23 % à 22,56 Md€). Elle est la conséquence du niveau historiquement faible d’AE engagées, principalement sur le titre 5 (investissements) des programmes 146 (opérations d’armement) et 212 (opérations d’infrastructure), en 2012 et du lancement en 2014 de nouveaux programmes (Scorpion, MRTT), conformément à la LPM. La hausse plus contenue des CP hors titre 2 consommés en 2014 (+7 %) s’explique à la fois par le maintien de dépenses importantes sur le titre 3 (dont une grande partie provenant des OPEX) et d’une forte augmentation des dépenses sur le titre 5 (+19 %, du fait de la reprise des consommations d’AE en 2013 et de la fin de la mobilisation des ressources exceptionnelles du CAS fréquence, 1 Md€ en 2013).
 
-#### Tableau n° 3 : Evolution des dépenses entre 2013 et 2014 sur la mission
-
 <!-- tableau id=p012-t563 pages=12 -->
-Tableau n° 3 : Evolution des dépenses entre 2013 et 2014 sur la mission
+- **Titre** : Tableau n° 3 : Evolution des dépenses entre 2013 et 2014 sur la mission
 
 | En M€ | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE* | Exécution 2014 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -292,7 +282,7 @@ Tableau n° 3 : Evolution des dépenses entre 2013 et 2014 sur la mission
 | HT2 | 18 335,1 | 18 968,3 | 22 558,1 | 20 379,4 | 23% | 7% |
 | Total | 38 326,4 | 38 959,5 | 42 049,7 | 39 871,0 | 10% | 2% |
 
-* Consommation d'AE issue du SIFE Chorus (intègre les retraits d'engagement effectués sur engagements antérieurs)
+- **Note** : * Consommation d'AE issue du SIFE Chorus (intègre les retraits d'engagement effectués sur engagements antérieurs)
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -319,10 +309,8 @@ Les crédits HT2 ont été consommés à 94 % en AE et 97 % en CP.
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-#### Tableau n° 4 : Comparaison entre prévision et exécution du programme 144
-
 <!-- tableau id=p014-t209 pages=14 -->
-Tableau n° 4 : Comparaison entre prévision et exécution du programme 144
+- **Titre** : Tableau n° 4 : Comparaison entre prévision et exécution du programme 144
 
 | AE en M€ | LFI 2014* | Crédits ouverts** | Exécution 2013 | Exécution/crédits ouverts |
 | --- | --- | --- | --- | --- |
@@ -334,7 +322,7 @@ Tableau n° 4 : Comparaison entre prévision et exécution du programme 144
 | › HT2 | 1 333,1 | 1 294,1 | 1 249,0 | 97 % |
 | Total | 1 977,2 | 1 925,5 | 1 867,7 | 97 % |
 
-* Y compris les attributions de produits (ADP) et fonds de concours (FDC) évalués en LFI à 0,2 M€ (hors titre 2). ** Crédits ouverts en LFI y compris ADP et FDC, reports, virements, transferts et annulations en décret d’avance et LFR. Source : ministère de la défense
+- **Note** : * Y compris les attributions de produits (ADP) et fonds de concours (FDC) évalués en LFI à 0,2 M€ (hors titre 2). ** Crédits ouverts en LFI y compris ADP et FDC, reports, virements, transferts et annulations en décret d’avance et LFR. Source : ministère de la défense
 <!-- /tableau -->
 
 Les crédits inutilisés ont été reportés (pour les AE affectées non engagées) ou annulés par le décret d’avance de novembre, la LFR de décembre ou le décret du 19 janvier 2015 (pour les crédits du CAS pensions), notamment afin de financer le dépassement des dépenses d’OPEX et de masse salariale de la mission dans son ensemble.
@@ -348,10 +336,8 @@ La masse salariale augmente de 0,6 % malgré une baisse conséquente des effecti
 <!-- p. 15 -->
 <!-- entete-page: MISSION DEFENSE 15 -->
 
-#### Tableau n° 5 : Evolution des dépenses entre 2012 et 2013 sur le programme 144
-
 <!-- tableau id=p015-t207 pages=15 -->
-Tableau n° 5 : Evolution des dépenses entre 2012 et 2013 sur le programme 144
+- **Titre** : Tableau n° 5 : Evolution des dépenses entre 2012 et 2013 sur le programme 144
 
 | En M€ | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -362,9 +348,9 @@ Tableau n° 5 : Evolution des dépenses entre 2012 et 2013 sur le programme 144
 | Titre 7 | 0,0 | 0,0 | 5,5 | 5,5 |  |  |
 | HT2 | 1 204,8 | 1 243,8 | 1 284,3 | 1 249,0 | 7% | 0% |
 | Total | 1 819,8 | 1 858,8 | 1 903,0 | 1 867,7 | 5% | 0% |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Après l’évolution de structure du programme entre 2012 et 2013, la structure budgétaire est stabilisée. Les variations constatées sont conformes à la mise en œuvre de la LPM.
 
@@ -389,10 +375,8 @@ Les crédits hors titre 2 ont été consommés à 55 % en AE (9,6 Md€ sur 17 M
 
 Pour le programme 146, l’engagement des crédits de programmes d’armements a donc été repoussé vers la fin d’année.
 
-#### Tableau n° 6 : Comparaison entre prévision et exécution du programme 146
-
 <!-- tableau id=p016-t432 pages=16 -->
-Tableau n° 6 : Comparaison entre prévision et exécution du programme 146
+- **Titre** : Tableau n° 6 : Comparaison entre prévision et exécution du programme 146
 
 | AE en M€ | LFI 2014* | Crédits ouverts** | Exécution 2014 | Exécution/crédits ouverts |
 | --- | --- | --- | --- | --- |
@@ -404,7 +388,7 @@ Tableau n° 6 : Comparaison entre prévision et exécution du programme 146
 | › HT2 | 8 449,7 | 7 913,3 | 7 754,6 | 98% |
 | Total | 10 369,6 | 9 833,3 | 9 672,2 | 98% |
 
-* Y compris les attributions de produits (ADP) et fonds de concours (FDC) évalués en LFI à 91,7 M€ (hors titre 2). ** Crédits ouverts en LFI y compris ADP et FDC, reports, virements et transferts et mouvements en décret d’avance et loi de finances rectificative Source : ministère de la défense
+- **Note** : * Y compris les attributions de produits (ADP) et fonds de concours (FDC) évalués en LFI à 91,7 M€ (hors titre 2). ** Crédits ouverts en LFI y compris ADP et FDC, reports, virements et transferts et mouvements en décret d’avance et loi de finances rectificative Source : ministère de la défense
 <!-- /tableau -->
 
 Comme en 2013, les crédits d’équipement inutilisés car mis en réserve ou gelés, ont été en grande partie annulés en fin de gestion (décret 16 Ce plafond ne revêt pas de caractère obligatoire au niveau de chaque programme (il l’est en revanche au niveau du ministère). 17 En retraitant les retraits sur engagements antérieurs, la consommation d’AE devrait atteindre 11 Md€.
@@ -427,10 +411,8 @@ Enfin, les CP de titre 3 (dépenses de fonctionnement d’après la LOLF, mais e
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-#### Tableau n° 7 : Evolution des dépenses entre 2013 et 2014 sur le programme 146
-
 <!-- tableau id=p018-t207 pages=18 -->
-Tableau n° 7 : Evolution des dépenses entre 2013 et 2014 sur le programme 146
+- **Titre** : Tableau n° 7 : Evolution des dépenses entre 2013 et 2014 sur le programme 146
 
 | En M€ | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -444,23 +426,20 @@ Tableau n° 7 : Evolution des dépenses entre 2013 et 2014 sur le programme 146
 | Fonctionnement* |  | 136 |  | 128 |  | -6% |
 | Equipement* |  | 8 241 |  | 7 591 |  | -8% |
 
-* Agrégat propre au ministère de la défense
+- **Note** : * Agrégat propre au ministère de la défense
+- **Source** : ministère de la défense
 <!-- /tableau -->
-
-Source : ministère de la défense
 
 La forte augmentation des AE consommées en 2014 pour les crédits hors titre 2 résulte à la fois de la mise en œuvre de la LPM et de décisions souveraines portant sur la dissuasion (nouvelle phase du M-51), fusionnant en une seule tranche deux tranches initialement programmées pour 2014 et 2015.
 
-#### Tableau n° 8 : Evolution des consommations d’AE depuis 2010 sur le programme 146
-
 <!-- tableau id=p018-t506 pages=18 -->
-Tableau n° 8 : Evolution des consommations d’AE depuis 2010 sur le programme 146
+- **Titre** : Tableau n° 8 : Evolution des consommations d’AE depuis 2010 sur le programme 146
 
 | En Md€ | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | AE utilisés | 8,3 | 7,6 | 4,6 | 8,6 | 9,6* |
 
-* Consommation d'AE issue du SIFE Chorus (intègre les retraits d'engagement effectués sur engagements antérieurs) Source : RAP 2011 et 2012
+- **Note** : * Consommation d'AE issue du SIFE Chorus (intègre les retraits d'engagement effectués sur engagements antérieurs) Source : RAP 2011 et 2012
 <!-- /tableau -->
 
 ##### 4 - Le programme 178
@@ -476,10 +455,8 @@ Aux crédits ouverts en LFI devaient s’ajouter des crédits ouverts par voie d
 
 Les crédits ainsi ouverts en HT2 n’ont été consommés qu’à 87 % en AE (1,19 Md€ non consommés, dont 1,17 Md€ d’AE affectées non engagées). En CP, l’exécution a dépassé la prévision de 521 M€ (soit 2 %), dont 386 M€ sur le HT2 et 135 M€ sur le T2. Une telle sur-exécution est devenue habituelle sur le P178 : elle atteignait 719 M€ en 2013 et 545 M€ en 2012.
 
-#### Tableau n° 9 : Comparaison entre prévision et exécution (P178)
-
 <!-- tableau id=p019-t444 pages=19 -->
-Tableau n° 9 : Comparaison entre prévision et exécution (P178)
+- **Titre** : Tableau n° 9 : Comparaison entre prévision et exécution (P178)
 
 | AE en M€ | LFI 2014* | Crédits ouverts** | Exécution 2014 | Exécution/crédits ouverts |
 | --- | --- | --- | --- | --- |
@@ -491,7 +468,7 @@ Tableau n° 9 : Comparaison entre prévision et exécution (P178)
 | › HT2 | 7 274 | 7 316 | 7 647 | 4,5% |
 | Total | 22 861 | 22 887 | 23 404 | 2,3% |
 
-* Y compris les estimations d’attributions de produits (ADP) et fonds de concours (FDC). ** Crédits ouverts en LFI y compris ADP et FDC, reports, virements et transferts (hors décret d’avance et loi de finances rectificative) Source : ministère de la défense, Cour des comptes
+- **Note** : * Y compris les estimations d’attributions de produits (ADP) et fonds de concours (FDC). ** Crédits ouverts en LFI y compris ADP et FDC, reports, virements et transferts (hors décret d’avance et loi de finances rectificative) Source : ministère de la défense, Cour des comptes
 <!-- /tableau -->
 
 Les causes de ces dépassements sont en grande partie externes et subies par le programme 178 (cf. les OPEX infra). Ainsi, hors surcoût des
@@ -536,10 +513,8 @@ supérieur à celui prévu en LPM au vu des engagements opérationnels décidés
 
 Les crédits effectivement consommés en 2014 ont atteint 1 118 M€ (chiffre provisoire) soit un dépassement de 665 M€ par rapport à la prévision (ou 635 M€ en prenant en compte les 30 M€ de remboursements en provenance d’organisations internationales prévus en LFI). Ce dépassement est le plus élevé depuis au moins 2004.
 
-#### Tableau n° 10 : La programmation du surcoût des opérations extérieures depuis 2007
-
 <!-- tableau id=p021-t496 pages=21 -->
-Tableau n° 10 : La programmation du surcoût des opérations extérieures depuis 2007
+- **Titre** : Tableau n° 10 : La programmation du surcoût des opérations extérieures depuis 2007
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -550,7 +525,7 @@ Tableau n° 10 : La programmation du surcoût des opérations extérieures depui
 | Différence | 321 | 392 | 363 | 291 | 616 | 243 | 620 | 665 |
 | - dont titre 2 |  |  |  |  | 69 | 5 | 131 | 152 |
 
-* Hors prévision d’attributions de produits et de fonds de concours (0 à 50 M€ par an) Source : ministère de la défense, direction du budget, Cour des comptes
+- **Note** : * Hors prévision d’attributions de produits et de fonds de concours (0 à 50 M€ par an) Source : ministère de la défense, direction du budget, Cour des comptes
 <!-- /tableau -->
 
 [^19]: 19 Il s’agit du « surcoût » et non du coût des opérations. Le « surcoût OPEX » comprend les compléments de rémunération, les dépenses de transports des troupes et du matériel, les dépenses d’alimentation supplémentaires, des dépenses de titre 5 dues à l’utilisation des équipements et des munitions etc. mais il ne couvre pas la totalité des coûts générés par les OPEX comme, par exemple, l’usure accélérée des équipements et leur remise à niveau.
@@ -584,10 +559,8 @@ Au total, en l’absence des opérations imprévisibles (qui représentent moins
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-#### Tableau n° 11 : Détail du surcoût des opérations extérieures par opération depuis 2011
-
 <!-- tableau id=p024-t207 pages=24 -->
-Tableau n° 11 : Détail du surcoût des opérations extérieures par opération depuis 2011
+- **Titre** : Tableau n° 11 : Détail du surcoût des opérations extérieures par opération depuis 2011
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -606,9 +579,9 @@ Tableau n° 11 : Détail du surcoût des opérations extérieures par opération
 | - Opérations nouvelles en 2014 (Ebola en Guinée, Ukraine, Chammal/Irak) |  |  |  | 35 |
 | - Autres opérations | 43 | 60 | 48 | 60 |
 | Total | 1 2 45 | 87 3 | 1 2 50 | 1 1 18 |
-<!-- /tableau -->
 
-Source : ministère de la défense, Cour des comptes
+- **Source** : ministère de la défense, Cour des comptes
+<!-- /tableau -->
 
 ###### Une prévision perfectible – recours à une méthode différente de
 
@@ -621,10 +594,8 @@ Le système de budgétisation actuel a abouti, sur la période 2008-2014 à des 
 
 1,1 Md€, soit un écart à l’exécution compris entre 1 et 10 % (au lieu de 148 % avec le système de la provision constante).
 
-#### Tableau n° 12 : Fiabilité du système de la provision par rapport à des règles de calcul historique
-
 <!-- tableau id=p025-t249 pages=25 -->
-Tableau n° 12 : Fiabilité du système de la provision par rapport à des règles de calcul historique
+- **Titre** : Tableau n° 12 : Fiabilité du système de la provision par rapport à des règles de calcul historique
 
 | En M€ | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | Ecart moyen 2008-2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -635,9 +606,9 @@ Tableau n° 12 : Fiabilité du système de la provision par rapport à des règl
 | Ecart | 39 % | 33 % | 22 % | 51 % | -3 % | 35 % | 10 % | 27 % |
 | Prévision3 | 605 | 712 | 802 | 864 | 996 | 968 | 1 107 |  |
 | Ecart | 41 % | 23 % | 8 % | 36 % | -12 % | 29 % | 1 % | 16 % |
-<!-- /tableau -->
 
-Note : « Prévision5 », prévision du budget de l’année n à partir des exécutions constatées pour les années n-5 à n-1 (5 exercices). « Prévision3 » : prévision du budget de l’année n à partir des exécutions constatées pour les années n-3 à n-1 (3 exercices). Source : Cour des comptes
+- **Note** : « Prévision5 », prévision du budget de l’année n à partir des exécutions constatées pour les années n-5 à n-1 (5 exercices). « Prévision3 » : prévision du budget de l’année n à partir des exécutions constatées pour les années n-3 à n-1 (3 exercices). Source : Cour des comptes
+<!-- /tableau -->
 
 Si le ministère de la défense estimait en 2014 que cette méthode est peu prédictive, les raisons qu’il avançait (non prise en compte des opérations non prévues, difficulté à calculer les coûts des désengagements) affectent tout autant le mode de calcul actuel.
 
@@ -654,19 +625,17 @@ La LPM ne peut servir de référence de budgétisation en LFI lorsque les hypoth
 
 Le financement du surcoût OPEX en 2014 n’a donc pas pu se reposer sur la provision de la LFI, largement insuffisante. La deuxième source de financement est tirée des remboursements de pays tiers et organismes internationaux (principalement l’ONU) correspondant à la participation de la France aux opérations multinationales. Ces remboursements sont rattachés au budget des OPEX principalement par voie de fonds de concours et ont atteint 55 M€. Le reliquat a donc dû être couvert par des ouvertures de crédits en décret d’avance qui n’ont finalement pas été totalement consommés sur le BOP OPEX.
 
-#### Tableau n° 13 : Financement du surcoût OPEX en 2014
-
 <!-- tableau id=p026-t335 pages=26 -->
-Tableau n° 13 : Financement du surcoût OPEX en 2014
+- **Titre** : Tableau n° 13 : Financement du surcoût OPEX en 2014
 
 | En M€ | Exécution | Montant en LFI | Remboursements ONU et FDC | Décret d'avance | Redéploiement de crédits |
 | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 322 | 170 |  | 149 | 0 |
 | Autres titres | 796 | 280 | 55 (30 M€ en LFI) | 462 | 2 |
 | Total | 1 118 | 450 | 55 | 611 | 2 |
-<!-- /tableau -->
 
-Note : les informations communiquées n'ont pas permis de faire coïncider l’exécution et la somme des sources de financement. Source : ministère de la défense
+- **Note** : les informations communiquées n'ont pas permis de faire coïncider l’exécution et la somme des sources de financement. Source : ministère de la défense
+<!-- /tableau -->
 
 Conformément à l’article 4 de la LPM 2014-201924, les surcoûts non couverts par la dotation OPEX de la LFI et les remboursements des organisations internationales « font l’objet d’un financement interministériel ». Cette règle signifie que les surcoûts OPEX non prévus en LFI s’ajoutent aux autres sous-budgétisations de toutes les missions du budget général. Le montant global à financer par de nouveaux crédits ouverts en décret d’avance ou en LFR est ensuite réparti au titre de la solidarité interministérielle. En théorie, le surcoût OPEX est donc aussi supporté par toutes les missions du budget général (y compris par la mission Défense pour environ 127 M€ en 2014).
 
@@ -694,10 +663,8 @@ L’effet prix a été peu sensible du fait du mode de construction des tarifs p
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-#### Tableau n° 14 : Hypothèses de construction du prix du baril de pétrole
-
 <!-- tableau id=p028-t261 pages=28 -->
-Tableau n° 14 : Hypothèses de construction du prix du baril de pétrole
+- **Titre** : Tableau n° 14 : Hypothèses de construction du prix du baril de pétrole
 
 |  |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -710,9 +677,9 @@ Tableau n° 14 : Hypothèses de construction du prix du baril de pétrole
 | › Prix d’un baril (en € par baril) | prévision | 71,4 | 90,5 | 83,33 |
 | › | exécution | 87,1 | 81,7 | 74,65 |
 | › | différence | 22 % | -10 % | -10 % |
-<!-- /tableau -->
 
-Source : SEA, Cour des comptes
+- **Source** : SEA, Cour des comptes
+<!-- /tableau -->
 
 d) L’exécution 2014 est en diminution par rapport à 2013, principalement du fait des réductions d’effectif
 
@@ -721,10 +688,8 @@ Les CP consommés en 2014 sur le programme 178 ont diminué de 2 % pour atteindr
 <!-- p. 29 -->
 <!-- entete-page: MISSION DEFENSE 29 -->
 
-#### Tableau n° 15 : Evolution des dépenses entre 2013 et 2014 (P178)
-
 <!-- tableau id=p029-t207 pages=29 -->
-Tableau n° 15 : Evolution des dépenses entre 2013 et 2014 (P178)
+- **Titre** : Tableau n° 15 : Evolution des dépenses entre 2013 et 2014 (P178)
 
 | En M€ | Exécution 2013 › AE* | Exécution 2013 › CP | Exécution 2014 › AE* | Exécution 2014 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -735,28 +700,25 @@ Tableau n° 15 : Evolution des dépenses entre 2013 et 2014 (P178)
 | HT2 | 7 170 | 7 664 | 7 780 | 7 647 | 9% | 0% |
 | Total | 23 342 | 23 837 | 23 536 | 23 404 | 1% | -2% |
 
-* Y compris retraits sur engagements antérieurs (le montant retraité figurant à la JPE du RAP n’est disponible que suivant la répartition T2/HT2)
+- **Note** : * Y compris retraits sur engagements antérieurs (le montant retraité figurant à la JPE du RAP n’est disponible que suivant la répartition T2/HT2)
+- **Source** : ministère de la défense
 <!-- /tableau -->
-
-Source : ministère de la défense
 
 Les dépenses de personnel (titre 2) ont diminué de 416 M€, après une baisse de 134 M€ entre 2012 et 2013, alors que la période antérieure avait été marquée par une hausse des dépenses de personnel, malgré les déflations d’effectif27. Les dépenses de personnel en 2014 (15,76 Md€) sont inférieures à celles de 2010.
 
 Cette diminution s’explique d’une part, minoritairement (22 M€ soit 5 %) par la baisse du surcoût en T2 des OPEX entre 2013 et 2014. Elle provient surtout des déflations d’effectif réalisées en 2014 et de la surévaluation des dépenses de pensions en LFI 2014.
 
-#### Tableau n° 16 : Evolution des dépenses de personnel en retraitant les OPEX (P178)
-
 <!-- tableau id=p029-t519 pages=29 -->
-Tableau n° 16 : Evolution des dépenses de personnel en retraitant les OPEX (P178)
+- **Titre** : Tableau n° 16 : Evolution des dépenses de personnel en retraitant les OPEX (P178)
 
 | En M€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2013/2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | T2 | 15 946 | 16 054 | 16 307 | 16 173 | 15 757 | -416 |
 | T2 OPEX |  | 379 | 315 | 341 | 322 | -19 |
 | T2 hors OPEX |  | 15 675 | 15 992 | 15 832 | 15 435 | -397 |
-<!-- /tableau -->
 
-Source : Cour des comptes, ministère de la défense
+- **Source** : Cour des comptes, ministère de la défense
+<!-- /tableau -->
 
 Entre 2013 et 2014, les effectifs du P178 ont diminué de 3 % (soit une baisse de 7 121 ETPT), évolution comparable à celle des dépenses de titre 2 (et de titre 2 hors CAS pensions et hors OPEX). Ainsi, les diminutions d’effectif expliquent les variations du titre 2 entre 2013 et 2014 et la dépense par ETPT est très stable.
 
@@ -765,10 +727,8 @@ Entre 2013 et 2014, les effectifs du P178 ont diminué de 3 % (soit une baisse d
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-#### Tableau n° 17 : Evolution des dépenses de personnel retraitées (P178)
-
 <!-- tableau id=p030-t207 pages=30 -->
-Tableau n° 17 : Evolution des dépenses de personnel retraitées (P178)
+- **Titre** : Tableau n° 17 : Evolution des dépenses de personnel retraitées (P178)
 
 | En M€ | 2013 | 2014 | Variation |
 | --- | --- | --- | --- |
@@ -778,16 +738,14 @@ Tableau n° 17 : Evolution des dépenses de personnel retraitées (P178)
 | T2 hors OPEX et hors CAS pensions | 9 694 | 9 406 | -3% |
 | ETPT | 239 452 | 232 331 | -3% |
 | T2 hors OPEX et hors CAS par ETPT | 40 482 | 40 498 | \+0,04% |
-<!-- /tableau -->
 
-Source : Cour des comptes, ministère de la défense
+- **Source** : Cour des comptes, ministère de la défense
+<!-- /tableau -->
 
 Les dépenses de fonctionnement (titre 3) ont diminué de 88 M€ en CP. Hors OPEX, les CP de titre 3 sont cependant en augmentation, quoique très légère (+18 M€), et non plus en diminution. D’après le ministère, les projets de réforme issus de la RGPP ont pourtant généré des économies de fonctionnement de 63 M€ entre 2013 et 2014 (et de 369 M€ au total entre 2008 et 2014, dont la restructuration de l’armée de terre pour 45 M€ et la restructuration de l’armée de l’air pour 38 M€). Ces économies ont été insuffisantes pour contenir la hausse des coûts de fonctionnement, en partie liée à l’effort réalisé par le ministère sur l’entretien programmé du matériel, dépense directement liée à l’activité des armées.
 
-#### Tableau n° 18 : Evolution des dépenses de personnel et de fonctionnement en retraitant les OPEX (P178)
-
 <!-- tableau id=p030-t496 pages=30 -->
-Tableau n° 18 : Evolution des dépenses de personnel et de fonctionnement en retraitant les OPEX (P178)
+- **Titre** : Tableau n° 18 : Evolution des dépenses de personnel et de fonctionnement en retraitant les OPEX (P178)
 
 | En M€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2013/2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -800,9 +758,9 @@ Tableau n° 18 : Evolution des dépenses de personnel et de fonctionnement en re
 | T6 |  |  |  | 224 | 259 | \+25 |
 | T6 OPEX |  |  |  | 59 | 40 | -19 |
 | T6 hors OPEX |  |  |  | 175 | 219 | \+44 |
-<!-- /tableau -->
 
-Source : Cour des comptes, ministère de la défense
+- **Source** : Cour des comptes, ministère de la défense
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION DEFENSE 31 -->
@@ -817,10 +775,8 @@ Aux crédits ouverts en LFI devaient s’ajouter des crédits ouverts par voie d
 
 Les crédits ainsi ouverts n’ont été consommés qu’à 70 % en AE HT2 (805 M€ non consommés28, dont 421 M€ d’AE affectées non engagées) et 98 % en CP (47 M€ non consommés dont 12 M€ de titre 2).
 
-#### Tableau n° 19 : Comparaison entre prévision et exécution du programme 212
-
 <!-- tableau id=p031-t446 pages=31 -->
-Tableau n° 19 : Comparaison entre prévision et exécution du programme 212
+- **Titre** : Tableau n° 19 : Comparaison entre prévision et exécution du programme 212
 
 | AE en M€ | LFI 2014* | Crédits ouverts** | Exécution 2014 | Exécution/crédits ouverts |
 | --- | --- | --- | --- | --- |
@@ -832,7 +788,7 @@ Tableau n° 19 : Comparaison entre prévision et exécution du programme 212
 | › HT2 | 1 786 | 1 764 | 1 729 | -2,0% |
 | Total | 2 996 | 2 974 | 2 927 | -1,6% |
 
-* Y compris attributions de produits (ADP) et fonds de concours (FDC) évalués en LFI. ** Crédits ouverts en LFI y compris ADP et FDC, reports, virements et transferts (hors décret d’avance et loi de finances rectificative) Source : ministère de la défense
+- **Note** : * Y compris attributions de produits (ADP) et fonds de concours (FDC) évalués en LFI. ** Crédits ouverts en LFI y compris ADP et FDC, reports, virements et transferts (hors décret d’avance et loi de finances rectificative) Source : ministère de la défense
 <!-- /tableau -->
 
 En ce qui concerne la fin de gestion, le décret d’avance a annulé 125 M€ d’AE et 32 M€ de CP hors titre 2, ainsi que 5 M€ de crédits de titre 2, ce qui a contribué à réduire le besoin de financement global de la mission Défense. Par ailleurs, 5 M€ de crédits hors titre 2 ont été bloqués et 6 M€ de crédits de titre 2 ont été annulés sur le CAS pensions.
@@ -842,10 +798,8 @@ En ce qui concerne la fin de gestion, le décret d’avance a annulé 125 M€ d
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-#### Tableau n° 20 : Comparaison entre prévision et exécution du programme 212 (fin de gestion)
-
 <!-- tableau id=p032-t261 pages=32 -->
-Tableau n° 20 : Comparaison entre prévision et exécution du programme 212 (fin de gestion)
+- **Titre** : Tableau n° 20 : Comparaison entre prévision et exécution du programme 212 (fin de gestion)
 
 | CP en M€ | Crédits ouverts* | Décret d’avance | Fongibilité asymétrique | Blocage de fin d’année | Exécution 2014 | Reste |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -853,7 +807,7 @@ Tableau n° 20 : Comparaison entre prévision et exécution du programme 212 (fi
 | HT2 | 1 764 | -32 | \+1 | -5 | 1 729 | 0 |
 | Total | 2 974 | -37 | 0 | -5 | 2 927 | 6 |
 
-* hors décret d’avance ** Crédits du CAS pension annulés par le décret n°2015-39 du 15 janvier 2015 Source : ministère de la défense, Cour des comptes
+- **Note** : * hors décret d’avance ** Crédits du CAS pension annulés par le décret n°2015-39 du 15 janvier 2015 Source : ministère de la défense, Cour des comptes
 <!-- /tableau -->
 
 Enfin, la politique immobilière du ministère de la défense a été également financée par des dépenses sur le CAS immobilier (164 M€).
@@ -867,10 +821,8 @@ De manière globale, l’exécution du programme 212 est en augmentation sensibl
 <!-- p. 33 -->
 <!-- entete-page: MISSION DEFENSE 33 -->
 
-#### Tableau n° 21 : Evolution des dépenses entre 2013 et 2014 sur le programme 212
-
 <!-- tableau id=p033-t207 pages=33 -->
-Tableau n° 21 : Evolution des dépenses entre 2013 et 2014 sur le programme 212
+- **Titre** : Tableau n° 21 : Evolution des dépenses entre 2013 et 2014 sur le programme 212
 
 | En M€ | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -881,16 +833,14 @@ Tableau n° 21 : Evolution des dépenses entre 2013 et 2014 sur le programme 212
 | Titre 7 | 4 | 4 | 15 | 9 | 275% | 125% |
 | HT2 | 1 401 | 1 656 | 1 883 | 1 728 | 34% | 4% |
 | Total | 2 589 | 2 844 | 3 081 | 2 927 | 19% | 3% |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Les dépenses de titre 2 hors pensions augmentent (+5 M€) malgré la réduction des effectifs du programme (-336 ETPT). Le ministère indique que le surcoût de l’indemnisation du chômage par rapport à 2013 explique une augmentation de 5 M€. Cependant, la baisse de 336 ETPT devrait aboutir à une diminution de la masse salariale d’environ 10 M€. Le facteur mentionné par le ministère n’explique donc qu’un tiers de l’écart.
 
-#### Tableau n° 22 : Evolution des dépenses de personnel retraitées (P212)
-
 <!-- tableau id=p033-t473 pages=33 -->
-Tableau n° 22 : Evolution des dépenses de personnel retraitées (P212)
+- **Titre** : Tableau n° 22 : Evolution des dépenses de personnel retraitées (P212)
 
 | En M€ | 2013 | 2014 | Variation |
 | --- | --- | --- | --- |
@@ -898,9 +848,9 @@ Tableau n° 22 : Evolution des dépenses de personnel retraitées (P212)
 | T2 hors CAS pensions | 936 | 940 | 0% |
 | Effectifs en ETPT | 12 645 | 12 309 | -3% |
 | T2 hors CAS pensions en € par ETPT | 74 013 | 76 399 | 3% |
-<!-- /tableau -->
 
-Source : Cour des comptes, ministère de la défense
+- **Source** : Cour des comptes, ministère de la défense
+<!-- /tableau -->
 
 ##### 6 - Le programme 402
 
@@ -938,17 +888,15 @@ Chaque année, les recettes disponibles sur chacun des CAS résultent des encais
 
 La LPM 2014-2019 prévoit quant à elle que les crédits de paiement de la mission Défense seront complétés par des ressources exceptionnelles d’un montant total de 6,13 Md€ courants sur la période.
 
-#### Tableau n° 23 : Prévision de recettes exceptionnelles dans la LPM 2014-2019
-
 <!-- tableau id=p035-t303 pages=35 -->
-Tableau n° 23 : Prévision de recettes exceptionnelles dans la LPM 2014-2019
+- **Titre** : Tableau n° 23 : Prévision de recettes exceptionnelles dans la LPM 2014-2019
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LPM | 1,77 | 1,77 | 1,25 | 0,91 | 0,28 | 0,15 |
-<!-- /tableau -->
 
-Source : LPM
+- **Source** : LPM
+<!-- /tableau -->
 
 Pour 2014, les 1,77 Md€ de recettes exceptionnelles devaient provenir de trois sources :
 
@@ -986,10 +934,8 @@ La sous-consommation des crédits disponibles découle de difficultés technique
 <!-- p. 37 -->
 <!-- entete-page: MISSION DEFENSE 37 -->
 
-#### Tableau n° 24 : Prévision et exécution du CAS immobilier
-
 <!-- tableau id=p037-t235 pages=37 -->
-Tableau n° 24 : Prévision et exécution du CAS immobilier
+- **Titre** : Tableau n° 24 : Prévision et exécution du CAS immobilier
 
 |  | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -1000,9 +946,9 @@ Tableau n° 24 : Prévision et exécution du CAS immobilier
 | Dépenses (exécution) | 200 | 164 |  |
 | Dépenses (prévision) | 200 | 206 | 230 |
 | Crédits reportés | 124 | 189 | 272 |
-<!-- /tableau -->
 
-Source : ministère de la défense, Cour des comptes
+- **Source** : ministère de la défense, Cour des comptes
+<!-- /tableau -->
 
 Lors de l’examen de l’exercice 2013, le ministère de la défense soulignait que la prévision de recettes restait incertaine « dans l'attente de la loi n° 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social ». La mise en œuvre de cette loi a abouti en 2014 à réduire fortement la valeur de la cession d’immeubles affectés au logement social. Deux sites ont été concernés, avec une décote de 67 % (12,85 M€). Une quarantaine d’autres emprises sont susceptibles d’être impactées par le dispositif qui a amené le ministère à revoir les prévisions du produit des cessions. La cession de l’îlot Saint-Germain pourrait être touchée ; 200 M€ sont attendus en 2016, cible en baisse de 13 M€ par rapport à 2013. Par ailleurs, la cession de l’hôtel de l’Artillerie pourrait être affectée par une décote découlant d’une cession de gré à gré à des acteurs publics ; 104  M€ sont attendus en 2015.
 
@@ -1047,10 +993,8 @@ Le taux de la réserve de précaution initiale a été fixé à 0,5 % (crédits 
 
 Le programme 402 n’a pas fait l’objet de mise en réserve du fait de son caractère particulier. Au sein des autres programmes, certaines dépenses considérées comme structurellement contraintes n’ont pas fait l’objet de mise en réserve : OPEX, carburants opérationnels, bases de défense, certaines lignes de fonctionnement.
 
-#### Tableau n° 25 : Crédits hors titre 2 mis en réserve de précaution initiale
-
 <!-- tableau id=p040-t498 pages=40 -->
-Tableau n° 25 : Crédits hors titre 2 mis en réserve de précaution initiale
+- **Titre** : Tableau n° 25 : Crédits hors titre 2 mis en réserve de précaution initiale
 
 |  | Crédits ouverts en LFI › AE | Crédits ouverts en LFI › CP | Mise en réserve initiale › AE | Mise en réserve initiale › CP | En % › AE | En % › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,9 +1003,9 @@ Tableau n° 25 : Crédits hors titre 2 mis en réserve de précaution initiale
 | P178 | 7 435,8 | 6 949,6 | 520,5 | 486,5 | 7,0% | 7,0% |
 | P212 | 2 357,0 | 1 769,1 | 161,3 | 120,2 | 6,8% | 6,8% |
 | Total | 22 887,5 | 19 909,5 | 1 483,7 | 1 275,3 | 6,5% | 6,4% |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Une partie des crédits gelés sur le P146 (87 M€) a été annulée par la LFR du 8 août 2014.
 
@@ -1089,10 +1033,8 @@ Le décret d’avance a parallèlement annulé 562 M€ de CP dont 13 M€ sur l
 
 Par ailleurs, la LFR du 29 décembre 2014 a ouvert 250 M€ de crédits (AE et CP) sur le programme 402.
 
-#### Tableau n° 26 : Synthèse des mouvements de fin de gestion
-
 <!-- tableau id=p042-t268 pages=42 -->
-Tableau n° 26 : Synthèse des mouvements de fin de gestion
+- **Titre** : Tableau n° 26 : Synthèse des mouvements de fin de gestion
 
 | En | M€ d'AE | P144 | P146 | P178 | P212 | P402 | P402 Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,9 +1053,9 @@ Tableau n° 26 : Synthèse des mouvements de fin de gestion
 | › LFR | Ouvertures - dont T2 |  |  |  |  | 250,00 | 250,00 |
 | Total |  | -47,92 | -471,21 | 766,47 | -36,74 | 250,00 | 460,60 |
 | - dont | T2 | -7,92 | 6,79 | 314,49 | -4,74 |  | 308,62 |
-<!-- /tableau -->
 
-Source : DAF du ministère de la défense, Cour des comptes
+- **Source** : DAF du ministère de la défense, Cour des comptes
+<!-- /tableau -->
 
 Les annulations de crédits sont calculées selon deux modalités.
 
@@ -1133,10 +1075,8 @@ chacune des missions (notamment le surcroît du surcoût OPEX pour la mission D�
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-#### Tableau n° 27 : Part des annulations des crédits de la mission Défense en fin de gestion au titre de la solidarité interministérielle (direction du budget)
-
 <!-- tableau id=p044-t220 pages=44 -->
-Tableau n° 27 :  Part des annulations des crédits de la mission Défense en fin de gestion au titre de la solidarité interministérielle (direction du budget)
+- **Titre** : Tableau n° 27 :  Part des annulations des crédits de la mission Défense en fin de gestion au titre de la solidarité interministérielle (direction du budget)
 
 | En M€ | 2013 | 2014 |
 | --- | --- | --- |
@@ -1148,9 +1088,9 @@ Tableau n° 27 :  Part des annulations des crédits de la mission Défense en fi
 | › - dont gage des dérapages titre 2 hors CAS (e) | 232 | 160 |
 | › - dont contribution à la solidarité interministérielle (f = d-e) | 488 | 390 |
 | Part de la mission Défense dans les annulations (f/c) | 16,6 % | 18,8 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La non intégration du titre 2 dans la formule de calcul se justifie par l’absence de prise en charge du titre 2 au titre de la solidarité interministérielle (application du principe d’auto-assurance sur le titre 2). En prenant en compte le titre 2, sur le périmètre calculé par la direction du budget, la part de la mission Défense passerait à 24 %.
 
@@ -1159,10 +1099,8 @@ Sur un périmètre plus classique (budget général hors mission Remboursements 
 <!-- p. 45 -->
 <!-- entete-page: MISSION DEFENSE 45 -->
 
-#### Tableau n° 28 : Part des annulations des crédits de la mission Défense en fin de gestion au titre de la solidarité interministérielle (autres modalités de calcul)
-
 <!-- tableau id=p045-t220 pages=45 -->
-Tableau n° 28 :  Part des annulations des crédits de la mission Défense en fin de gestion au titre de la solidarité interministérielle (autres modalités de calcul)
+- **Titre** : Tableau n° 28 :  Part des annulations des crédits de la mission Défense en fin de gestion au titre de la solidarité interministérielle (autres modalités de calcul)
 
 | En M€ | 2014 |
 | --- | --- |
@@ -1181,9 +1119,9 @@ Tableau n° 28 :  Part des annulations des crédits de la mission Défense en fi
 | › - dont contribution à la solidarité intermin. HT2 (f’ = d’-e) | 390 |
 | › Part de la mission Défense dans les annulations (f/c) | 17,2 % |
 | Part de la mission Défense dans les annulations HT2 (f’/c’) | 18,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de la LFI 2014 et du décret d’avance
+- **Source** : Cour des comptes à partir de la LFI 2014 et du décret d’avance
+<!-- /tableau -->
 
 ##### 4 - Les crédits non consommés en fin d’exercice sont assez élevés afin de respecter la norme de dépense
 
@@ -1200,10 +1138,8 @@ Le reliquat des crédits non consommés comprend par ailleurs 6 M€ de fonds de
 
 Sur le titre 2 et compte tenu des mouvements de fongibilité asymétrique décrits infra, 15 M€ n’ont pas été consommés au 31 décembre. Il s’agit, pour 14,7 M€, de crédits destinés au CAS pensions qui ne seront pas reportés.
 
-#### Tableau n° 29 : Situation des crédits (hors titre 2) non consommés au 31 décembre 2014
-
 <!-- tableau id=p046-t273 pages=46 -->
-Tableau n° 29 :  Situation des crédits (hors titre 2) non consommés au 31 décembre 2014
+- **Titre** : Tableau n° 29 :  Situation des crédits (hors titre 2) non consommés au 31 décembre 2014
 
 | En M€ de CP | P144 | P146 | P178 | P212 | P402 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1211,25 +1147,23 @@ Tableau n° 29 :  Situation des crédits (hors titre 2) non consommés au 31 dé
 | - dont crédits gelés | 45,0 | 62,0 | 135,0 | 5,0 |  | 247,0 |
 | - dont ADP et FDC tardifs |  | 5,0 | 3,1 |  |  | 8,1 |
 | - dont autres crédits | 0,0 | 0,0 | 0,1 | 0,2 |  | 0,2 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Par ailleurs, le ministère de la défense dispose apparemment auprès de l’OCCAR de réserves de trésorerie non utilisées qui, si elles étaient mobilisées pour payer des dépenses budgétaires de la mission Défense, permettraient de diminuer ponctuellement le report de charges. Fin 2014, 694 M€ versés par la France figuraient ainsi dans les comptes de l’OCCAR (contre 485 M€ fin 2013). La chronique des encaissements et décaissements des années passées montre qu’une partie de cette trésorerie pourrait être mieux utilisée qu’à générer des intérêts sur les comptes de l’OCCAR. Si les appels de fonds résultent de décisions de l’OCCAR, le ministère pourrait demander à cette dernière de les ajuster en fonction des besoins effectifs de trésorerie.
 
-#### Tableau n° 30 : Situation de trésorerie de la France auprès de l’OCCAR
-
 <!-- tableau id=p046-t537 pages=46 -->
-Tableau n° 30 :  Situation de trésorerie de la France auprès de l’OCCAR
+- **Titre** : Tableau n° 30 :  Situation de trésorerie de la France auprès de l’OCCAR
 
 | En M€ | Balance en début d’année | Contributions et autres encaissements | Décais-sements | Balance en fin d’année |
 | --- | --- | --- | --- | --- |
 | 2012 | 789 | 876 | 771 | 895 |
 | 2013 | 895 | 796 | 1 205 | 485 |
 | 2014 | 485 | 1 290 | 1 082 | 694 |
-<!-- /tableau -->
 
-Source : Cour des comptes, ministère de la défense
+- **Source** : Cour des comptes, ministère de la défense
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: MISSION DEFENSE 47 -->
@@ -1247,10 +1181,8 @@ La direction du budget indique que le report de charges au sens strict, évalué
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-#### Tableau n° 31 : Evolution du report de charges
-
 <!-- tableau id=p048-t193 pages=48 -->
-Tableau n° 31 :  Evolution du report de charges
+- **Titre** : Tableau n° 31 :  Evolution du report de charges
 
 | En Md€ | P144 | P146 | P178 | P212 | Mission défense |
 | --- | --- | --- | --- | --- | --- |
@@ -1262,9 +1194,9 @@ Tableau n° 31 :  Evolution du report de charges
 | › au 31/12/2012 | 0,07 | 1,32 | 0,38 | 0,13 | 1,90 |
 | › au 31/12/2013 | 0,05 | 1,31 | 0,24 | 0,13 | 1,73 |
 | › au 31/12/2014 | 0,06 | 1,79 | 0,40 | 0,04 | 2,29 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 Cependant, en incluant dans les dépenses obligatoires les avances dues et non payées, le ministère de la défense souligne que le report de charges atteint 3,50 Md€ fin 2014, ce qui représente une légère augmentation par rapport à fin 2013 (3,45 Md€).
 
@@ -1279,17 +1211,15 @@ Les intérêts moratoires acquittés par la mission représentent 19,35 M€ soi
 <!-- p. 49 -->
 <!-- entete-page: MISSION DEFENSE 49 -->
 
-#### Tableau n° 32 : Evolution des intérêts moratoires payés
-
 <!-- tableau id=p049-t193 pages=49 -->
-Tableau n° 32 :  Evolution des intérêts moratoires payés
+- **Titre** : Tableau n° 32 :  Evolution des intérêts moratoires payés
 
 | En M€ | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | IM payés au cours de l'exercice | 18,2 | 15,4 | 19,3 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -1304,10 +1234,8 @@ Le ministère de la défense divise analytiquement son titre 2 en quatre grands 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-#### Tableau n° 33 : Les quatre composantes des dépenses de titre 2 au sein de la mission Défense
-
 <!-- tableau id=p050-t207 pages=50 -->
-Tableau n° 33 : Les quatre composantes des dépenses de titre 2 au sein de la mission Défense
+- **Titre** : Tableau n° 33 : Les quatre composantes des dépenses de titre 2 au sein de la mission Défense
 
 | En M€ de CP | Montant | Part du total |
 | --- | --- | --- |
@@ -1316,9 +1244,9 @@ Tableau n° 33 : Les quatre composantes des dépenses de titre 2 au sein de la m
 | OPEX | 322 | 2 % |
 | CAS pensions | 7 733 | 40 % |
 | Total | 19 492 | 100 % |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 ##### 1 - Une prévision toujours défectueuse quoiqu’en amélioration par rapport à 2013
 
@@ -1333,10 +1261,8 @@ En 2014, l’écart entre les crédits prévus en LFI (y compris les attribution
 <!-- p. 51 -->
 <!-- entete-page: MISSION DEFENSE 51 -->
 
-#### Tableau n° 34 : Ecart entre prévision et exécution en 2012, 2013 et 2014
-
 <!-- tableau id=p051-t207 pages=51 -->
-Tableau n° 34 : Ecart entre prévision et exécution en 2012, 2013 et 2014
+- **Titre** : Tableau n° 34 : Ecart entre prévision et exécution en 2012, 2013 et 2014
 
 | En M€ | 2012 › LFI* | 2012 › Exécution | 2012 › Ecart | 2013 › LFI* | 2013 › Exécution | 2013 › Ecart | 2014 › LFI* | 2014 › Exécution | 2014 › Ecart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1345,7 +1271,7 @@ Tableau n° 34 : Ecart entre prévision et exécution en 2012, 2013 et 2014
 | - dont CAS | 7 650 | 7 708 | 58 (0,8 %) | 8 015 | 7 926 | -89 (-1,1 %) | 7 866 | 7 733 | -134 (-1,7 %) |
 | - T2 hors OPEX et CAS | 11 595 | 11 991 | 395 (3,4 %) | 11 532 | 11 723 | 191 (1,7 %) | 11 325 | 11 437 | \+112 (+1,0 %) |
 
-* Y compris ADP et FDC Source : ministère de la défense
+- **Note** : * Y compris ADP et FDC Source : ministère de la défense
 <!-- /tableau -->
 
 b) La sur-exécution des dépenses d’OPEX a compensé la sous- exécution des dépenses de pension, ces deux types de dépenses pouvant être mieux budgétées
@@ -1380,17 +1306,15 @@ principe de sincérité budgétaire43, la DAF du ministère de la défense se re
 
 Les attributions de produits du SSA45 ont été inférieures à la prévision de la LFI (350 M€), d’environ 19 M€. Cette prévision trop optimiste des recettes du SSA avait déjà été relevée par la Cour à propos des exercices précédents (écart de 19 M€ en 2013 et de 14 M€ en 2012). L’écart à la prévision est donc stable entre 2013 et 2014, malgré la diminution de la budgétisation entre LFI 2013 et 2014 (-19 M€), cet effort de sincérité sur la prévision ayant été totalement annihilé par « la baisse de l’activité opérationnelle du SSA en cours d’exercice ».
 
-#### Tableau n° 35 : Prévision et exécution des attributions de produits du SSA pour le titre 2
-
 <!-- tableau id=p053-t484 pages=53 -->
-Tableau n° 35 :  Prévision et exécution des attributions de produits du SSA pour le titre 2
+- **Titre** : Tableau n° 35 :  Prévision et exécution des attributions de produits du SSA pour le titre 2
 
 | En M€ | LFI 2012 | 2012 | LFI 2013 | 2013 | LFI 2014 | 2014 | PLF 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant | 359 | 344 | 369 | 350 | 350 | 331 | 333 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Ces facteurs de dépassements de la prévision sont en partie compensés par des écarts à la baisse. Les recouvrements d’indus Louvois, non prévus en LFI, ont atteint 42 M€ (contre une prévision de plus de 60 M€ en DPGECP). La sur-réalisation du schéma d’emplois (220 ETPT nets supprimés au-delà de la cible46) permet une économie de 6 M€. Un défaut de prévision des revalorisations des bas salaires a, par ailleurs, abouti à une sous-consommation de 15 M€ (écart encore supérieur à celui de 3 M€ constaté en 2013), une partie étant repoussée sur 2015. Enfin, l’enveloppe pour les mesures catégorielles n’a été consommée qu’à hauteur de 37 M€47 (contre 41 M€ prévus en LFI).
 
@@ -1401,10 +1325,8 @@ Ces facteurs de dépassements de la prévision sont en partie compensés par des
 
 Une partie (32 M€, soit un tiers de l’écart net et 0,16 % des crédits de titre 2 consommés) de l’écart entre prévision et exécution reste donc inexpliquée. Elle peut résulter d’une augmentation non anticipée de la masse salariale (ainsi le GVT solde était prévu en LFI à + 5 M€ et est estimé en exécution à 5 M€ par le ministère mais pourrait en réalité être supérieur).
 
-#### Tableau n° 36 : Explications de l’écart entre prévision et exécution pour les dépenses de socle
-
 <!-- tableau id=p054-t327 pages=54 -->
-Tableau n° 36 :  Explications de l’écart entre prévision et exécution pour les dépenses de socle
+- **Titre** : Tableau n° 36 :  Explications de l’écart entre prévision et exécution pour les dépenses de socle
 
 | CP en M€ | LFI | Exécution | Ecart |
 | --- | --- | --- | --- |
@@ -1417,9 +1339,9 @@ Tableau n° 36 :  Explications de l’écart entre prévision et exécution pour
 | GVT solde | 5,0 | 5,0 | 0,0 |
 | Ecart inexpliqué |  |  | \+31,8 |
 | Total | 10 638,5 | 10 733,9 | 95,4 |
-<!-- /tableau -->
 
-Source : ministère de la défense, Cour des comptes
+- **Source** : ministère de la défense, Cour des comptes
+<!-- /tableau -->
 
 ###### Des dépenses hors socle systématiquement mal budgétées
 
@@ -1443,10 +1365,8 @@ Le ministère de la défense indique en réponse que « les prévisions des dép
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-#### Tableau n° 37 : Les principales dépenses de personnel hors socle
-
 <!-- tableau id=p056-t207 pages=56 -->
-Tableau n° 37 :  Les principales dépenses de personnel hors socle
+- **Titre** : Tableau n° 37 :  Les principales dépenses de personnel hors socle
 
 | En M€ | LFI 2012 | 2012 | LFI 2013 | 2013 | LFI 2014 | 2014 | PLF 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1465,25 +1385,23 @@ Tableau n° 37 :  Les principales dépenses de personnel hors socle
 | IAR | 1 | 0 | 1 | 0 | 1 | 0 | 0 |
 | Autres | 5 | 8 | 4 | 5 | 3 | 5 | 2 |
 | Total | 723 | 715 | 682 | 712 | 686 | 703 | 689 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 ##### 2 - L’exécution 2014 est en diminution importante par rapport à 2013 et le coût moyen par ETPT hors pension et hors OPEX est en très légère augmentation
 
 L’année 2014 représente la première année de réduction franche de la masse salariale de la mission Défense (-500 M€ soit -2,5 %). Les dépenses de T2 avaient déjà baissé entre 2012 et 2013, mais de manière très faible (-20 M€). Toutes les composantes des dépenses de T2 ont contribué à la baisse constatée en 2014.
 
-#### Tableau n° 38 : Evolution des dépenses de T2
-
 <!-- tableau id=p056-t651 pages=56 -->
-Tableau n° 38 : Evolution des dépenses de T2
+- **Titre** : Tableau n° 38 : Evolution des dépenses de T2
 
 | En M€ | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Total T2 | 19 283 | 19 528 | 20 011 | 19 991 | 19 491 |
-<!-- /tableau -->
 
-Source : ministère de la défense a) Les dépenses au titre des OPEX et des pensions sont en diminution
+- **Source** : ministère de la défense a) Les dépenses au titre des OPEX et des pensions sont en diminution
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION DEFENSE 57 -->
@@ -1492,19 +1410,17 @@ Le surcoût OPEX sur le titre 2 est inférieur à celui constaté en 2013 d’en
 
 Il en va de même pour les dépenses de pension (-194 M€ entre 2013 et 2014). Ces dernières étaient pourtant en augmentation régulière depuis plusieurs années, ce qui se traduisait par un poids croissant des pensions dans le titre 2 de la mission Défense. Cette évolution s’est inversée en 2014, le poids des pensions restant stable dans le total des dépenses de personnel (39,6 % en 2013 et 2014). Une des explications est la stabilité entre 2013 et 2014 du taux de la contribution employeur49 au régime des pensions civiles et militaires de retraite, alors que ce taux augmentait régulièrement jusqu’alors. De plus, le versement au fonds de pensions des ouvriers d’Etat (FSPOEIE) a été inférieur de 95 M€ en 2014 par rapport à 2013.
 
-#### Tableau n° 39 : Evolution des dépenses de pensions et de leurs poids relatif
-
 <!-- tableau id=p057-t425 pages=57 -->
-Tableau n° 39 : Evolution des dépenses de pensions et de leurs poids relatif
+- **Titre** : Tableau n° 39 : Evolution des dépenses de pensions et de leurs poids relatif
 
 | En M€ | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | CAS pensions | 7 008 | 7 258 | 7 708 | 7 926 | 7 733 |
 | Total T2 | 19 283 | 19 528 | 20 011 | 19 991 | 19 491 |
 | Poids | 36,3 % | 37,2 % | 38,5 % | 39,6 % | 39,6 % |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 La baisse des dépenses de pensions50 et d’OPEX explique ainsi 43 % de la baisse du titre 2, mais l’évolution de ces facteurs n’est pas réellement dans les mains du ministère de la défense.
 
@@ -1517,10 +1433,8 @@ b) La masse salariale hors pensions et hors OPEX est également en baisse sensib
 
 La masse salariale hors pensions et hors OPEX (masse salariale « endogène ») est en diminution de 287 M€ par rapport à 2013 (soit - 2,4 %), après une baisse de 268 M€ (-2,2 %) en 2013 par rapport à 2012. Cette diminution de la masse salariale endogène concerne avant tout les dépenses de socle (-278 M€), le hors socle étant assez stable d’une année sur l’autre (-9 M€, du fait d’une baisse des dépenses de mobilité du personnel civil).
 
-#### Tableau n° 40 : Comparaison de l’exécution 2013 et 2014 pour le titre 2
-
 <!-- tableau id=p058-t346 pages=58 -->
-Tableau n° 40 : Comparaison de l’exécution 2013 et 2014 pour le titre 2
+- **Titre** : Tableau n° 40 : Comparaison de l’exécution 2013 et 2014 pour le titre 2
 
 | En M€ | 2013 | 2014 | Evolution | Evolution |
 | --- | --- | --- | --- | --- |
@@ -1530,9 +1444,9 @@ Tableau n° 40 : Comparaison de l’exécution 2013 et 2014 pour le titre 2
 | - T2 hors OPEX et CAS | 11 723 | 11 437 | -287 | -2,5% |
 | › * dont socle | 11 012 | 10 734 | -278 | -2,6% |
 | › * dont hors socle | 712 | 703 | -9 | -1,3% |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 La baisse des dépenses de personnel hors CAS pensions et hors OPEX s’explique principalement par les réductions d’effectifs (7 672 ETPT supprimés en 2014 d’après la prévision réalisée fin octobre 2014). Le ministère chiffre à 211 M€ les économies de titre 2 résultant directement de la réduction des effectifs. Il correspond à une économie de 27 000 € par ETPT, montant cohérent avec le même chiffre pour 2013 (9 149 ETPT supprimés représentant 247 M€ d’économies). Si l’on retranche aux économies résultant directement des déflations le coût des restructurations (152 M€ en 2014), les économies nettes n’atteignent que 56 M€51.
 
@@ -1547,10 +1461,8 @@ En revanche, du fait de la mise en œuvre tardive et seulement partielle des mes
 
 A ce stade, 104 M€ d’économies réalisées entre 2013 et 2014 restent inexpliqués. Comme le relevait la Cour ces dernières années, il est possible que les estimations d’économies résultant des réductions d’effectifs soient mal évaluées. Cet écart peut aussi résulter des effets de structure (le pyramidage et les effets des politiques de contingentement des avancements), le ministère indiquant que l’année 2014 avait été marquée « par un durcissement de la politique d’avancement des officiers »52. A cet égard, le GVT solde prévu en 2014 était de 5 M€ contre 6 M€ en exécution 2013.
 
-#### Tableau n° 41 : Synthèse des évolutions entre l’exécution 2013 et 2014 pour le titre 2 socle
-
 <!-- tableau id=p059-t400 pages=59 -->
-Tableau n° 41 : Synthèse des évolutions entre l’exécution 2013 et 2014 pour le titre 2 socle
+- **Titre** : Tableau n° 41 : Synthèse des évolutions entre l’exécution 2013 et 2014 pour le titre 2 socle
 
 | En M€ | 2013 | 2014 | Evolution |
 | --- | --- | --- | --- |
@@ -1560,9 +1472,9 @@ Tableau n° 41 : Synthèse des évolutions entre l’exécution 2013 et 2014 pou
 | - Louvois | 112 | 112 | \+0 |
 | - mesures catégorielles |  |  | \+37 |
 | - autres non expliqués ou non chiffrés |  |  | -104 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Les suppressions d’emploi réalisées en 2014 ont abouti à réduire les effectifs de 2,8 % en ETPT, une diminution légèrement supérieure à l’économie de masse salariale réalisée (-2,6 % pour le titre 2 socle). Ainsi, le coût complet d’un ETPT du ministère, hors OPEX, hors CAS pensions et hors dépenses de hors socle a augmenté entre 2013 et 2014 de 0,3 %. L’évolution est assez proche (+0,4 %) en incluant dans le calcul les dépenses de hors socle. Cette évolution est inférieure à celle constatée entre 2012 et 2013 (+0,9 %) et entre 2011 et 2012 (+3,7 %).
 
@@ -1571,10 +1483,8 @@ Les suppressions d’emploi réalisées en 2014 ont abouti à réduire les effec
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-#### Tableau n° 42 : Evolution du coût complet d’un ETPT hors OPEX et hors pensions
-
 <!-- tableau id=p060-t207 pages=60 -->
-Tableau n° 42 : Evolution du coût complet d’un ETPT hors OPEX et hors pensions
+- **Titre** : Tableau n° 42 : Evolution du coût complet d’un ETPT hors OPEX et hors pensions
 
 |  | 2011 | 2012 | 2013 | 2014 | Evolution 13-14 |
 | --- | --- | --- | --- | --- | --- |
@@ -1602,10 +1512,8 @@ Depuis 2008, les réductions d’effectif atteignent plus de 56 000 ETP, soit un
 <!-- p. 61 -->
 <!-- entete-page: MISSION DEFENSE 61 -->
 
-#### Tableau n° 43 : Exécution des déflations d’effectifs prévues en LPM
-
 <!-- tableau id=p061-t207 pages=61 -->
-Tableau n° 43 : Exécution des déflations d’effectifs prévues en LPM
+- **Titre** : Tableau n° 43 : Exécution des déflations d’effectifs prévues en LPM
 
 | En ETP hors transferts | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1615,16 +1523,14 @@ Tableau n° 43 : Exécution des déflations d’effectifs prévues en LPM
 | Réalisé cumulé | -8 089 | -14 817 | -23 185 | -31 131 | -40 667 | -48 041 | -56 018 |
 | Ecart annuel | -3 039 | 0 | -118 | 304 | -2 074 | -140 | -96 |
 | Ecart cumulé | -3 039 | -1 517 | -1 635 | -1 331 | -3 405 | -3 545 | -3 641 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Comme le montre le tableau ci-dessous, les déflations touchent principalement les catégories hiérarchiques inférieures (87 % pour les sous-officiers, militaires du rang, catégories B et C et ouvriers d’Etat) alors que les créations d’emploi se concentrent sur les catégories supérieures (71 % pour les catégories A et les officiers). Cela explique que les économies attendues des déflations (autour de 27 000 € économisé par ETPT supprimé) soient inférieures à la dépense de personnel moyenne supporté par le ministère (supérieure à 40 000 €).
 
-#### Tableau n° 44 : Répartition par catégorie des créations et
-
 <!-- tableau id=p061-t446 pages=61 -->
-Tableau n° 44 :  Répartition par catégorie des créations et
+- **Titre** : Tableau n° 44 :  Répartition par catégorie des créations et
 
 | su | ppress ons e ect en (pr v s on) | ppress ons e ect en (pr v s on) › Total Créations 2014 | ppress ons e ect en (pr v s on) › DEFLATION BRUTE | ppress ons e ect en (pr v s on) › TRANFERTS D'EFFECTIFS | ppress ons e ect en (pr v s on) › TOTAL AJ.TECH | ppress ons e ect en (pr v s on) › Cible de déflation PMEA 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1639,9 +1545,9 @@ Tableau n° 44 :  Répartition par catégorie des créations et
 | › | OE | 0 | -1 025 | -2 | -164 | -859 |
 | › | TOTAL CIVILS | 121 | -1 581 | -5 | 142 | -1 718 |
 | › | TOTAL GENERAL | 332 | -7 890 | -82 | 0 | -7 808 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 La LPM du 19 décembre 2013 prévoyait que « dans la déflation des effectifs militaires, un effort de dépyramidage sera conduit, visant à réduire le pourcentage d'officiers dans la population à statut militaire », l’objectif étant d’atteindre un ratio de 16 % d’officiers dans la population militaire en 2019, contre 16,75 % en 2013. En 2014, sur 6 309 déflations de postes militaires, 1 004 devaient concerner les officiers, soit 15,9 %. Ainsi, contrairement aux prévisions de la LPM, les déflations semblent aboutir à dégrader la pyramide des effectifs militaires (renforcement de la place relative des catégories hiérarchiques les plus élevées).
 
@@ -1654,18 +1560,16 @@ Le schéma d’emploi pour 2014 en ETP prévoyait 32 613 départs (dont 7 192 d�
 
 Les effectifs de la mission Défense financés sur titre 255 ont quant à eux diminué de 7 672 ETPT en 2014 après des réductions déjà importantes les années passées.
 
-#### Tableau n° 45 : déflations d’effectifs en ETPT depuis 2011
-
 <!-- tableau id=p062-t387 pages=62 -->
-Tableau n° 45 : déflations d’effectifs en ETPT depuis 2011
+- **Titre** : Tableau n° 45 : déflations d’effectifs en ETPT depuis 2011
 
 | En ETPT | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | Effectifs au 31/12 | 290 606 | 281 520 | 272 371 | 264 609 |
 | Déflations | 9 086 | 7 626 | 9 149 | 7 762 |
-<!-- /tableau -->
 
-Source : ministère de la défense, Cour des comptes
+- **Source** : ministère de la défense, Cour des comptes
+<!-- /tableau -->
 
 C’est le programme 178 qui subit l’essentiel (92 %) des réductions ; il supporte des réductions d’effectif supérieures à son poids (88 %) au sein de la mission. Les programmes 146 et 212 sont mis à contribution à même hauteur que le P178 (plus de 2 % de réductions d’effectif). En revanche, le P144 est relativement épargné, dans la mesure où il regroupe notamment les effectifs des fonctions que les livres blancs successifs ont cherché à renforcer (renseignement, connaissance et anticipation, cyberdéfense).
 
@@ -1674,10 +1578,8 @@ C’est le programme 178 qui subit l’essentiel (92 %) des réductions ; il sup
 <!-- p. 63 -->
 <!-- entete-page: MISSION DEFENSE 63 -->
 
-#### Tableau n° 46 : L’évolution des effectifs par programme
-
 <!-- tableau id=p063-t193 pages=63 -->
-Tableau n° 46 : L’évolution des effectifs par programme
+- **Titre** : Tableau n° 46 : L’évolution des effectifs par programme
 
 | En M€ et en ETPT | 2013 | 2014* | Evolution | Evolution |
 | --- | --- | --- | --- | --- |
@@ -1698,10 +1600,8 @@ En 2014, comme les années précédentes, le ministère de la défense respecte 
 
 Le PMEA (plafond ministériel des emplois autorisés) n’est impératif qu’au niveau de la mission. Le dépassement pour le P146 est donc sans conséquence sur la régularité, même s’il est anormal et doit être corrigé.
 
-#### Tableau n° 47 : Ecart entre exécution et autorisation en ETPT
-
 <!-- tableau id=p063-t571 pages=63 -->
-Tableau n° 47 : Ecart entre exécution et autorisation en ETPT
+- **Titre** : Tableau n° 47 : Ecart entre exécution et autorisation en ETPT
 
 | En ETPT | 2014 (LFI) › PMEA | 2014 (exécution*) › EMRP** | Ecart |
 | --- | --- | --- | --- |
@@ -1738,19 +1638,17 @@ D’une part, Louvois génère des indus de rémunération, des erreurs de calcu
 
 2014, le montant des indus nets est en augmentation du fait d’une augmentation supérieure des indus bruts, ce qui est particulièrement troublant, dans la mesure où Louvois fait l’objet de coûteux travaux d’amélioration. Ces indus doivent être recouvrés auprès de leurs bénéficiaires et nécessitent des crédits supplémentaires par rapport aux prévisions de la LFI.
 
-#### Tableau n° 48 : Evolution des indus Louvois
-
 <!-- tableau id=p065-t283 pages=65 -->
-Tableau n° 48 :  Evolution des indus Louvois
+- **Titre** : Tableau n° 48 :  Evolution des indus Louvois
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | Indus bruts |  | 197 | 223 |
 | Corrections avant paiement |  | 130 | 146 |
 | Indus nets | 104 | 67 | 77 |
-<!-- /tableau -->
 
-Source : DAF du ministère de la défense
+- **Source** : DAF du ministère de la défense
+<!-- /tableau -->
 
 D’autre part, Louvois ne permet pas de récupérer les avances et fractions de solde versées en opérations extérieures (35 M€). Si ces montants (les soldes OPEX) sont prévus en LFI, l’impossibilité de les récupérer alors que les soldes OPEX sont versées (en plus des avances) aboutit à un deuxième type d’indu. Alors qu’il ne s’agit théoriquement que d’un décalage de trésorerie, l’impossibilité de récupérer ces montants rapidement et automatiquement et la nécessité de les recouvrer auprès de leurs destinataires oblige le ministère à disposer de crédits supplémentaires.
 
@@ -1765,10 +1663,8 @@ L’exercice de recouvrement est difficile. D’une part, les militaires bénéf
 
 Les recouvrements réalisés en 2014 ne représentent que 30 % des sommes versées à tort en 2012.
 
-#### Tableau n° 49 : indus Louvois à recouvrer et recouvrements effectifs
-
 <!-- tableau id=p066-t249 pages=66 -->
-Tableau n° 49 :  indus Louvois à recouvrer et recouvrements effectifs
+- **Titre** : Tableau n° 49 :  indus Louvois à recouvrer et recouvrements effectifs
 
 |  | 2012 | 2013 | 2014 (DPGECP) | 2014 | 2015 (prévision) |
 | --- | --- | --- | --- | --- | --- |
@@ -1778,9 +1674,9 @@ Tableau n° 49 :  indus Louvois à recouvrer et recouvrements effectifs
 | Précomptes58 |  |  | 42 | 20 | 51 |
 | Rétabl. de crédits |  |  | 22 | 22 | 31 |
 | Total recouvrements |  |  | 64 | 42 | 82 |
-<!-- /tableau -->
 
-Source : DAF du ministère de la défense
+- **Source** : DAF du ministère de la défense
+<!-- /tableau -->
 
 Dans la mesure où les crédits supplémentaires nécessaires en fin de gestion depuis 2012 et ouverts en décret d’avance ont été gagés par des annulations de crédits d’équipement au sein de la mission Défense, l’application du principe d’auto-assurance en miroir voudrait que les recouvrements profitent aux dépenses d’investissement. Ce n’est pas le cas actuellement, les recouvrements profitant au titre 2.
 
@@ -1797,18 +1693,16 @@ Faute d’une meilleure budgétisation, la surconsommation du titre 2 en 2014 au
 
 Les années précédentes avaient été marquées par des mesures plus importantes. En 2012, des mesures énergiques avaient été prises en matière de recrutement (2 034 non recrutements soit 434 ETPT en 2012 et 55 M€ en année pleine) et de mesures catégorielles (40 M€). En 2013, 25 M€ avaient été économisés sur le catégoriel. Ces années s’étaient également cependant caractérisées par des dépassements plus importants de la prévision du titre 2.
 
-#### Tableau n° 50 : Non-consommation de l’enveloppe de mesures catégorielles et ampleur du dépassement du titre 2
-
 <!-- tableau id=p067-t448 pages=67 -->
-Tableau n° 50 :  Non-consommation de l’enveloppe de mesures catégorielles et ampleur du dépassement du titre 2
+- **Titre** : Tableau n° 50 :  Non-consommation de l’enveloppe de mesures catégorielles et ampleur du dépassement du titre 2
 
 | En M€ › Enveloppe en LFI – exécution (écart) | 2012 › 90-40 (50) | 2013 › 60-35 (25) | 2014 › 41-37 (4) |
 | --- | --- | --- | --- |
 | Dépassement total du titre 2 | 456 | 234 | 131 |
 | Part de la non consommation du catégoriel | 11 % | 11 % | 3 % |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Les crédits de titre 2 mis en réserve ont été également consommés (levée des réserves).
 
@@ -1858,10 +1752,8 @@ L’évolution des crédits d’investissement du programme 146 – en baisse ap
 <!-- p. 71 -->
 <!-- entete-page: MISSION DEFENSE 71 -->
 
-#### Tableau n° 51 : Evolution des dépenses d’investissements (titre 5) de la mission Défense
-
 <!-- tableau id=p071-t207 pages=71 -->
-Tableau n° 51 : Evolution des dépenses d’investissements (titre 5) de la mission Défense
+- **Titre** : Tableau n° 51 : Evolution des dépenses d’investissements (titre 5) de la mission Défense
 
 | En M€ de CP | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -1888,7 +1780,7 @@ Tableau n° 51 : Evolution des dépenses d’investissements (titre 5) de la mis
 | Crédits consommés sur les CAS** (titres 3 et 5 principalement) | 118 | 1 141 | 1 267 | 180 |
 | Total avec CAS | 8 464 | 9 527 | 8 748 | 8 868 |
 
-* Crédits consommés en 2014 au profit du ministère de la défense, indépendamment des problèmes d’annualité de la dépense (cf. infra). ** En faisant l’hypothèse que l’intégralité des crédits consommés sont des crédits de titre 5 (alors qu’une partie des crédits relève du titre 3). Source : documents budgétaires (RAP 2009 à 2014), ministère de la défense
+- **Note** : * Crédits consommés en 2014 au profit du ministère de la défense, indépendamment des problèmes d’annualité de la dépense (cf. infra). ** En faisant l’hypothèse que l’intégralité des crédits consommés sont des crédits de titre 5 (alors qu’une partie des crédits relève du titre 3). Source : documents budgétaires (RAP 2009 à 2014), ministère de la défense
 <!-- /tableau -->
 
 Les investissements de la mission Défense sont principalement constitués par des programmes de matériels militaires (le programme 146 représente en 2014 83 % des investissements de la mission hors PIA). Ces derniers s’inscrivent dans une durée longue, au-delà d’une décennie, et nécessitent une planification qui va au-delà de l’horizon des lois de programmation des finances publiques et des lois de programmation militaire. Les dépenses d’armement sont par ailleurs généralement dynamiques du fait du progrès technique.
@@ -1909,10 +1801,8 @@ Les autres PPP représentent 1,83 Md€ d’ici à 2042 et une dépense de 69 M�
 <!-- p. 73 -->
 <!-- entete-page: MISSION DEFENSE 73 -->
 
-#### Tableau n° 52 : Les PPP de la mission Défense
-
 <!-- tableau id=p073-t193 pages=73 -->
-Tableau n° 52 : Les PPP de la mission Défense
+- **Titre** : Tableau n° 52 : Les PPP de la mission Défense
 
 | Dépenses de fonctionnement en M€ courants TTC | Montant total | dont financement (% du total ; % de l’investissement) | Période | Annuité 2014 |
 | --- | --- | --- | --- | --- |
@@ -1924,9 +1814,9 @@ Tableau n° 52 : Les PPP de la mission Défense
 | Emménagement de l’ENSTA à Palaiseau | 333 | 112 (34 % ; 87 %) | 2012-2042 | 10,21 |
 | Modernisation et exploitation de l'ISAE | 174 | 26 (15 % ; 51 %) | 2014-2042 | 1,49 |
 | Total | 7 299 | 1 076 (15 % ; 73 %) | 2011-2042 | 121,07 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 ### C - Les dépenses d’intervention (titre 6)
 
@@ -1934,10 +1824,8 @@ Source : ministère de la défense
 
 Les dépenses d’intervention de la mission Défense représentent 379 M€ de CP en 2014, soit moins de 1 % des dépenses totales de la mission. Elles sont en hausse de 7 % par rapport au montant de 2013, évolution principalement imputable au programme 178.
 
-#### Tableau n° 53 : Evolution des dépenses d’intervention de la mission Défense
-
 <!-- tableau id=p073-t539 pages=73 -->
-Tableau n° 53 : Evolution des dépenses d’intervention de la mission Défense
+- **Titre** : Tableau n° 53 : Evolution des dépenses d’intervention de la mission Défense
 
 | En M€ de CP | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -1946,9 +1834,9 @@ Tableau n° 53 : Evolution des dépenses d’intervention de la mission Défense
 | Programme 178 | 206 | 212 | 224 | 259 |
 | Programme 212 | 56 | 29 | 39 | 39 |
 | Total | 353 | 328 | 353 | 379 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Sur une période plus longue, les dépenses d’intervention se sont caractérisées par leur dynamisme, passant de 244 M€ en 2007 à 353 M€ en 2011, sous l’effet de l’augmentation des engagements internationaux de la France, notamment dans l’OTAN et dans l’Europe de la défense.
 
@@ -1978,10 +1866,8 @@ Le fait que les dépenses d’intervention résultent pour la plupart d’accord
 
 L’écart à la prévision est important et en augmentation. Il atteint 24 % en 2014, après 17 % en 2013 et 9 % en 2012.
 
-#### Tableau n° 54 : Comparaison entre prévision et exécution des dépenses d’intervention
-
 <!-- tableau id=p075-t310 pages=75 -->
-Tableau n° 54 :  Comparaison entre prévision et exécution des dépenses d’intervention
+- **Titre** : Tableau n° 54 :  Comparaison entre prévision et exécution des dépenses d’intervention
 
 | En M€ de CP | LFI 2012 | Exécution 2012 | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1991,7 +1877,7 @@ Tableau n° 54 :  Comparaison entre prévision et exécution des dépenses d’i
 | P212 | 35 | 29 | 31 | 39 | 51 | 39 |
 | Total | 300 | 328 | 303 | 353 | 306 | 379 |
 
-* Y compris prévisions de fonds de concours Source : ministère de la défense
+- **Note** : * Y compris prévisions de fonds de concours Source : ministère de la défense
 <!-- /tableau -->
 
 . Pourtant, des dépenses qualifiées de rigides du fait de leur nature contractuelle devraient pouvoir être évaluées assez précisément : en effet, si les engagements contractuels n’excluent pas une variation des versements effectués chaque année, le processus de négociation est généralement long et inclut le ministère de la défense.
@@ -2033,10 +1919,8 @@ Ces éléments d’appréciation amènent la Cour à recommander fortement l’�
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-#### Tableau n° 55 : Présentation et évolution des dépenses fiscales de la mission Défense
-
 <!-- tableau id=p078-t207 pages=78 -->
-Tableau n° 55 : Présentation et évolution des dépenses fiscales de la mission Défense
+- **Titre** : Tableau n° 55 : Présentation et évolution des dépenses fiscales de la mission Défense
 
 | Numéro | Intitulé › Exonération des indemnités versées aux réservistes en | Montant 2014 (2013) | Nombre de bénéficiaires en 2014 |
 | --- | --- | --- | --- |
@@ -2051,9 +1935,9 @@ Tableau n° 55 : Présentation et évolution des dépenses fiscales de la missio
 | (P212) | de restructuration de la défense | (2) | 200 |
 | › 090201 (P212) | Crédit d'impôt pour les micro-entreprises implantées en zone de restructuration de la défense | 2 | (en 2012) |
 | + |  | (2) | 890 |
-<!-- /tableau -->
 
-Source : ministère de la défense, direction de la législation fiscale
+- **Source** : ministère de la défense, direction de la législation fiscale
+<!-- /tableau -->
 
 ### E - Les opérateurs
 
@@ -2087,10 +1971,8 @@ L’effectif global des opérateurs est donc en hausse de 30 ETP.
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-#### Tableau n° 56 : Evolution des emplois des opérateurs de la mission Défense
-
 <!-- tableau id=p080-t207 pages=80 -->
-Tableau n° 56 : Evolution des emplois des opérateurs de la mission Défense
+- **Titre** : Tableau n° 56 : Evolution des emplois des opérateurs de la mission Défense
 
 | En ETP | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -2110,19 +1992,17 @@ En 2014, les subventions accordées par la mission Défense à ses opérateurs o
 
 Les subventions notifiées aux opérateurs sont nettes des mises en réserve. Comme en 2014, les crédits mis en réserve n’ont pas tous été versés aux opérateurs : les musées n’ont pas bénéficié de ces crédits en 2014. Cela explique une partie de la sous-exécution des crédits par rapport à la LFI pour 2014.
 
-#### Tableau n° 57 : Evolution des subventions accordées aux opérateurs de la mission Défense, hors changements de périmètre
-
 <!-- tableau id=p080-t560 pages=80 -->
-Tableau n° 57 : Evolution des subventions accordées aux opérateurs de la mission Défense, hors changements de périmètre
+- **Titre** : Tableau n° 57 : Evolution des subventions accordées aux opérateurs de la mission Défense, hors changements de périmètre
 
 | En M€ | 2010 | 2012 | 2013 | LFI 2014 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Total | 355,0 | 335,0 | 339,3 | 331,1 | 329,0 |
 | - dont SCSP | 349,2 | 326,1 | 334,9 | 318,9 | 317,4 |
 | - dont dotations en fonds propres | 5,8 | 8,9 | 4,5 | 12,2 | 11,6 |
-<!-- /tableau -->
 
-Source : ministère de la défense, Cour des comptes
+- **Source** : ministère de la défense, Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: MISSION DEFENSE 81 -->
@@ -2178,10 +2058,8 @@ Un respect des fondamentaux du droit budgétaire (principe d’universalité, li
 
 Les principales évolutions ayant marqué la structure de la mission Défense sont marginales. Le seul transfert significatif a eu lieu au profit du programme 212. Il porte sur la dévolution au ministère de la défense de lots le concernant spécifiquement dans le cadre d’un marché interministériel de formation destiné aux publics dits « fragiles », dont les militaires contractuels en reconversion. Le transfert porte sur 91 ETPT et 12,4 M€ en AE et CP en année pleine.
 
-#### Tableau n° 58 : Synthèse des évolutions de périmètre entre 2013 et 2014
-
 <!-- tableau id=p084-t422 pages=84 -->
-Tableau n° 58 : Synthèse des évolutions de périmètre entre 2013 et 2014
+- **Titre** : Tableau n° 58 : Synthèse des évolutions de périmètre entre 2013 et 2014
 
 |  | P144 | P146 | P178 | P212 |
 | --- | --- | --- | --- | --- |
@@ -2191,9 +2069,9 @@ Tableau n° 58 : Synthèse des évolutions de périmètre entre 2013 et 2014
 | Titre 2 (% des crédits consommés) | - | - | - | 0,4% |
 | Effectifs (% des ETPT exécutés) | - | - | -0,1% | 0,7% |
 | Hors titre 2 (% des crédits consommés) | - | - | - | 0,7% |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 La structuration des programmes en actions et sous-actions n’a pas été modifiée en 2014 après une évolution importante en 2013. Le programme 212 avait été touché en 2013 par la concentration en un seul BOP de soutien de toutes ses ressources humaines. D’après le ministère de la défense, cette évolution permettait d’homogénéiser le pilotage budgétaire. Ce regroupement préfigurerait les évolutions du PLF 2015 pour l’architecture budgétaire du titre 2 de la mission Défense dans son ensemble. A compter de 2015, l’ensemble de la masse salariale de la mission Défense est portée par le programme 212, au travers des nouvelles actions 50 à 65.
 
@@ -2236,10 +2114,8 @@ Dans la mesure où elles ne permettent pas aux gestionnaires de réaliser un sui
 
 Le ministère apporte toutefois dans ses réponses à la Cour des précisions sur les différentes modifications, en indiquant que la suppression en 2014 de l’objectif « Assurer la fonction stratégique dissuasion » est lié au niveau de confidentialité des données, ou en précisant les raisons d’évolution du libellé de l’indicateur relatif au maintien en condition opérationnelle.
 
-#### Tableau n° 59 : Evolution des objectifs et indicateurs de performance de la mission Défense
-
 <!-- tableau id=p087-t297 pages=87 -->
-Tableau n° 59 :  Evolution des objectifs et indicateurs de performance de la mission Défense
+- **Titre** : Tableau n° 59 :  Evolution des objectifs et indicateurs de performance de la mission Défense
 
 |  | P144 | P146 | P178 | P212 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2259,10 +2135,8 @@ Les indicateurs les plus importants de la mission sont présentés au début des
 
 Le premier indicateur concerne le programme 178 et mesure la « capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France », qui constitue le contrat opérationnel « le plus dimensionnant » dans le domaine conventionnel fixés par le livre blanc (pour une durée d’intervention inférieure à un an). Au vu des nouveaux documents de référence en la matière (livre blanc et LPM), les cibles de l’indicateur devaient être modifiées. Le PAP 2015 définit ces nouvelles cibles. L’indicateur montre que les contrats opérationnels, surtout les plus exigeants, ne sont pas tenus en permanence, en particulier pour la marine et l’armée de l’air, malgré la révision des cibles. Du fait du changement de référentiel, les résultats pour 2014 ne sont pas comparables avec ceux des années précédentes.
 
-#### Tableau n° 60 : Atteinte de l’indicateur de performance n° 4-1 du P178 de la mission Défense
-
 <!-- tableau id=p088-t400 pages=88 -->
-Tableau n° 60 :  Atteinte de l’indicateur de performance n° 4-1 du P178 de la mission Défense
+- **Titre** : Tableau n° 60 :  Atteinte de l’indicateur de performance n° 4-1 du P178 de la mission Défense
 
 |  | 2012 | 2013 | 2014a | 2014b | 2015b | Cibleb (2017) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2272,9 +2146,9 @@ Tableau n° 60 :  Atteinte de l’indicateur de performance n° 4-1 du P178 de l
 | SSA | (89,8) | (84) | (100) | 82 | 84 | 84 |
 | SEA | (90) | (85) | (100) | 85 | 84 | 80 |
 | DIRISI | (99,8) | (99,7) | (100) | 99,9 | 99,9 | 99,9 |
-<!-- /tableau -->
 
-Note : la somme réalisée entre les sous-indicateurs n’a pas nécessairement de sens, notamment du point de vue opérationnel, mais permet de disposer d’une vision consolidée. * La pluralité des valeurs d’indicateurs sont liées à la diversité des missions, chacune ayant un sous-indicateur sans que l’agrégation ait un sens. a Evaluation présentée dans le PAP 2014 b Evaluations et cible actualisées dans le PAP 2015 Source : PAP 2014
+- **Note** : la somme réalisée entre les sous-indicateurs n’a pas nécessairement de sens, notamment du point de vue opérationnel, mais permet de disposer d’une vision consolidée. * La pluralité des valeurs d’indicateurs sont liées à la diversité des missions, chacune ayant un sous-indicateur sans que l’agrégation ait un sens. a Evaluation présentée dans le PAP 2014 b Evaluations et cible actualisées dans le PAP 2015 Source : PAP 2014
+<!-- /tableau -->
 
 Les deux derniers indicateurs de mission concernent le programme 146. Ils mesurent, d’une part, « le taux de réalisation des équipements » (indicateur 1.1) et, d’autre part, «l’évolution annuelle moyenne des devis à terminaison des opérations d’armement principales » (indicateur 2.2).
 
@@ -2287,10 +2161,8 @@ Le taux d’évolution des devis à terminaison permet quant à lui de mesure l�
 
 Si le ministère indique à ce propos que les indicateurs « doivent permettre de mesurer l’atteinte des objectifs initiaux du programme et, au besoin, de mesurer les écarts imposés par ces paramètres extérieurs pour un compte-rendu exhaustif de la situation vers la représentation nationale », la Cour considère que les indicateurs doivent avant tout informer le Parlement sur la qualité de la gestion, avec transparence et simplicité. La Cour estime aussi que le Parlement peut également être informé des contraintes subies par les gestionnaires par des commentaires accompagnant les indicateurs.
 
-#### Tableau n° 61 : Atteinte des indicateurs de performance n°1-1 et 2-2 du P146 de la mission Défense
-
 <!-- tableau id=p089-t599 pages=89 -->
-Tableau n° 61 :  Atteinte des indicateurs de performance n°1-1 et 2-2 du P146 de la mission Défense
+- **Titre** : Tableau n° 61 :  Atteinte des indicateurs de performance n°1-1 et 2-2 du P146 de la mission Défense
 
 |  | 2012 | 2013 | 2014b | Cible (2017) b |
 | --- | --- | --- | --- | --- |
@@ -2320,19 +2192,17 @@ Afin d’apprécier la soutenabilité à moyen et long terme, le ministère de l
 
 La masse salariale représente 19,49 Md€, soit 49 % des dépenses (en CP) de la mission en 2014, dont 7,73 Md€ pour la contribution au CAS pensions. Si les réductions d’effectifs en 2014 montrent que le montant global n’est pas intangible, ces dépenses sont globalement rigides : malgré les 56 000 ETP supprimés entre 2008 et 2014 (hors créations et transferts), le titre 2 a augmenté sur cette période de 770 M€. Cette rigidité globale provient notamment de l’augmentation spontanée de la contribution aux CAS pensions (+1,1 Md€ depuis 2008), des mesures compensatrices (coût d’accompagnement des réformes), de la modification de la pyramide des effectifs et des dysfonctionnements de Louvois sur les derniers exercices.
 
-#### Tableau n° 62 : Evolution depuis 2008 des dépenses de titre 2 et des réductions d’effectif
-
 <!-- tableau id=p091-t395 pages=91 -->
-Tableau n° 62 :  Evolution depuis 2008 des dépenses de titre 2 et des réductions d’effectif
+- **Titre** : Tableau n° 62 :  Evolution depuis 2008 des dépenses de titre 2 et des réductions d’effectif
 
 | En Md€ et ETP | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 18,7 | 19,1 | 19,3 | 19,5 | 20,0 | 20,0 | 19,5 |
 | - pensions | 6,7 |  | 7,0 | 7,3 | 7,9 | 7,9 | 7,7 |
 | Milliers d’agents | -8,1 | -6,7 | -8,4 | -7,9 | -9,5 | -7,4 | -8,0 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 De plus, sauf à s’engager dans de coûteuses renégociations, les engagements réalisés sur les programmes d’armement doivent aussi être considérés comme rigides. Ces derniers représentent environ 7 à 8 Md€ tous les ans, soit environ 20 % des CP de la mission. Les investissements dans les programmes d’armement ont une tendance à la croissance, à périmètre constant, du fait notamment du progrès technologique des nouvelles générations d’équipement, tiré à la hausse par la forte croissance des dépenses militaires mondiales observée depuis une dizaine d’année. Cette tendance à la croissance peut, par ailleurs, se répercuter sur les dépenses de MCO qui représentent plus de 4 Md€ par an, principalement des dépenses de fonctionnement (titre 3).
 
@@ -2343,17 +2213,15 @@ Du fait du poids des investissements et de la durée des programmes d’armement
 
 Le reste à payer (engagements non couverts) de la mission Défense sur les exercices ultérieurs est généralement considérable : il est compris entre 40 et 50 Md€ ces dernières années (47,03 Md€ fin 2014), montant à répartir sur l’ensemble des exercices suivants, parfois sur plus d’une décennie69. Il atteint 47,03 Md€ fin 2014, en augmentation sensible par rapport à 2013 (44,85 Md€), du fait des nouveaux engagements lancés en 2014.
 
-#### Tableau n° 63 : Evolution des restes à payer
-
 <!-- tableau id=p092-t296 pages=92 -->
-Tableau n° 63 :  Evolution des restes à payer
+- **Titre** : Tableau n° 63 :  Evolution des restes à payer
 
 | Au 31/12, en Md€ | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | Restes à payer | 49,5 | 44,3 | 44,8 | 47,0 |
-<!-- /tableau -->
 
-Source : ministère de la défense
+- **Source** : ministère de la défense
+<!-- /tableau -->
 
 Les dépenses de titre 6 (intervention) de la mission représentent 379 M€. Cependant, seule une fraction de ces dépenses, correspondant aux dépenses à guichet ouvert, peut être considérée comme strictement rigide (0,9 M€, transferts destinés aux ménages). 177 M€ de dépenses issues d’engagements internationaux et 29 M€ de dépenses du FRED peuvent également être considérées comme rigides dans un sens plus large.
 
@@ -2366,10 +2234,8 @@ Enfin, la rigidité des dépenses et la soutenabilité de la trajectoire budgét
 <!-- p. 93 -->
 <!-- entete-page: MISSION DEFENSE 93 -->
 
-#### Tableau n° 64 : Evolution des dépenses de la mission Défense depuis 2010, y compris les recettes exceptionnelles et hors OPEX et pensions
-
 <!-- tableau id=p093-t220 pages=93 -->
-Tableau n° 64 :  Evolution des dépenses de la mission Défense depuis 2010, y compris les recettes exceptionnelles et hors OPEX et pensions
+- **Titre** : Tableau n° 64 :  Evolution des dépenses de la mission Défense depuis 2010, y compris les recettes exceptionnelles et hors OPEX et pensions
 
 | En Md€ de CP | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2380,10 +2246,9 @@ Tableau n° 64 :  Evolution des dépenses de la mission Défense depuis 2010, y 
 | CAS pensions | 7,01 | 7,26 | 7,71 | 7,93 | 7,73 |
 | Total hors OPEX et pensions | 31,46 | 30,47 | 31,65 | 31,05 | 31,08 |
 
-* Hors 132 M€ du P402 ayant bénéficié au programme 191.
+- **Note** : * Hors 132 M€ du P402 ayant bénéficié au programme 191.
+- **Source** : Cour des comptes à partir des documents budgétaires
 <!-- /tableau -->
-
-Source : Cour des comptes à partir des documents budgétaires
 
 La stabilisation en valeur des dépenses de défense (y compris recettes exceptionnelles) à 31,38 M€ entre 2014 et 2016 (soit 30,93 Md€ hors provision OPEX) telle que prévue par la LPM 2014-2019 représente donc une cible difficile à atteindre, les économies résultant de la déflation des effectifs à venir pouvant aisément être dépassées par les facteurs de surcoûts et de rigidité évoqués ci-dessus. A cette difficulté s’ajoute l’incertitude en recettes quant au montant et au calendrier des recettes exceptionnelles. Le montant de 30,93 Md€ n’a été respecté dans le passé récent qu’en 2011.
 
@@ -2396,10 +2261,8 @@ Pour l’année 2014, la LPM 2009-2014 prévoyait 33,85 Md€70 de crédits de p
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
 
-#### Tableau n° 65 : Trajectoire des dépenses de la mission Défense par rapport à la LPM 2009-2014
-
 <!-- tableau id=p094-t207 pages=94 -->
-Tableau n° 65 : Trajectoire des dépenses de la mission Défense par rapport à la LPM 2009-2014
+- **Titre** : Tableau n° 65 : Trajectoire des dépenses de la mission Défense par rapport à la LPM 2009-2014
 
 | En Md€ de CP | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2407,9 +2270,9 @@ Tableau n° 65 : Trajectoire des dépenses de la mission Défense par rapport à
 | Exécution / format LPM (b) | 32,98 | 31,24 | 30,23 | 31,28 | 30,6 |  |
 | Ecart (b-a) | 0,53 | -1,14 | -1,28 | -1,08 | -2,6 |  |
 | Ecart cumulé | 0,53 | -0,61 | -1,89 | -2,97 | -5,6 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 De manière plus générale, le graphique ci-dessous montre que, en ce qui concerne les investissements (qui sont l’essence de la programmation), les LPM n’ont été quasiment jamais respectées, sauf éventuellement en ce qui concerne leur point de départ (a priori une nécessité par construction).
 
@@ -2426,10 +2289,8 @@ Cependant, alors que les travaux de la nouvelle LPM partaient d’une situation 
 <!-- p. 95 -->
 <!-- entete-page: MISSION DEFENSE 95 -->
 
-#### Tableau n° 67 : Bilan d’exécution de la première année de la LPM 2014-2019
-
 <!-- tableau id=p095-t358 pages=95 -->
-Tableau n° 67 :  Bilan d’exécution de la première année de la LPM 2014-2019
+- **Titre** : Tableau n° 67 :  Bilan d’exécution de la première année de la LPM 2014-2019
 
 | En Md€ de CP hors pensions | 2014 |
 | --- | --- |
@@ -2442,10 +2303,9 @@ Tableau n° 67 :  Bilan d’exécution de la première année de la LPM 2014-201
 | › Exécution retraitée (e = b–c–d) | 30,93 |
 | › Ecart (e-a) | -0,45 |
 
-* Ont été retirés les 132 M€ du PIA ne finançant pas des dépenses de la mission
+- **Note** : * Ont été retirés les 132 M€ du PIA ne finançant pas des dépenses de la mission
+- **Source** : Cour des comptes
 <!-- /tableau -->
-
-Source : Cour des comptes
 
 En ce qui concerne l’avenir proche, la soutenabilité budgétaire de la LPM 2014-2019 repose, comme celle de l’ancienne LPM, sur des recettes exceptionnelles, incertaines dans leur montant et leur calendrier. Les 183,86 Md€ de CP prévus sur la période doivent être complétés par 6,12 Md€ de recettes exceptionnelles (soit 3,5 % du total). Le poids des recettes exceptionnelles est ainsi supérieur à celui qui était le sien dans la LPM 2009-2014 (3,67 Md€ pour 180,5 Md€ de CP, soit 2 % du total), alors même que le retard de ces recettes a provoqué des difficultés certaines pour le ministère de la défense. L’adoption de la loi de programmation des finances publiques du 30 décembre 2014 a par ailleurs réduit les crédits budgétaires de la mission Défense de 0,6 Md€ pour les exercices 2015 à 2017, cette réduction étant compensée par l’octroi de 1,8 Md€ de recettes exceptionnelles supplémentaires sur ces trois exercices. En ajoutant les 368 M€ de crédits supplémentaires du PIA ouverts en 2014 sur le programme 402 (132 M€ sur les 500 M€ ouverts ne financent pas des dépenses relatives à la mission), les recettes exceptionnelles atteignent 8,32 Md€, soit 4,4 % des recettes totales.
 
@@ -2465,10 +2325,8 @@ Par ailleurs, la LPFP de décembre 2014 (budget triennal 2015-2017) n’est pas 
 <!-- p. 97 -->
 <!-- entete-page: MISSION DEFENSE 97 -->
 
-#### Tableau n° 68 : comparaison entre trajectoires de la LPM et du triennal (CP hors CAS pensions)
-
 <!-- tableau id=p097-t207 pages=97 -->
-Tableau n° 68 :  comparaison entre trajectoires de la LPM et du triennal (CP hors CAS pensions)
+- **Titre** : Tableau n° 68 :  comparaison entre trajectoires de la LPM et du triennal (CP hors CAS pensions)
 
 | En Md€ | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -2489,7 +2347,7 @@ Tableau n° 68 :  comparaison entre trajectoires de la LPM et du triennal (CP ho
 | Ecart LPM 2014 / LPFP 2014 |  |  | 0,6 | 0,6 | 0,6 |
 | Ecart LPM 2014 / LPFP 2012 |  | 1,2 | 1,2 |  |  |
 
-* Hors recettes exceptionnelles Source : Cour des comptes à partir des documents budgétaires
+- **Note** : * Hors recettes exceptionnelles Source : Cour des comptes à partir des documents budgétaires
 <!-- /tableau -->
 
 ## IV - Les recommandations de la Cour

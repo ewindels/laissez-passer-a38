@@ -206,10 +206,8 @@ La mission Administration générale et territoriale de l’État (AGTE) est gé
 
 La mission AGTE a été dotée de 2,72 Md€ d’autorisations d’engagement (AE) et 2,73 Md€ de crédits de paiement (CP). Finalement, 2,90 Md€ d’AE et 2,83 Md€ de CP ont été ouverts. Le montant de crédits consommés est globalement proche de celui des crédits ouverts par la LFI : 2,71 Md€ d’AE et 2,73 Md€ de CP.
 
-##### Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
-
 <!-- tableau id=p008-t551 pages=8 -->
-Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
+- **Titre** : Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
 
 | M€ | 216 - CPPI | 232 – VPCA | 307 - AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -225,10 +223,8 @@ Source : ministère de l’intérieur.
 <!-- p. 9 -->
 <!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 9 -->
 
-##### Mission AGTE – Aperçu général de la consommation des crédits de paiement
-
 <!-- tableau id=p009-t203 pages=9 -->
-Mission AGTE – Aperçu général de la consommation des crédits de paiement
+- **Titre** : Mission AGTE – Aperçu général de la consommation des crédits de paiement
 
 | M€ | 216 - CPPI | 232 – VPCA | 307 - AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -245,10 +241,8 @@ Source : ministère de l’intérieur.
 
 Ils ont représenté, en 2012, 6,4 % des AE et 3,2 % des CP ; la non-consommation des AE s’explique notamment par des projets immobiliers en cours.
 
-##### Crédits non consommés
-
 <!-- tableau id=p009-t389 pages=9 -->
-Crédits non consommés
+- **Titre** : Crédits non consommés
 
 | M€ | 216 - CPPI | 232 – VPCA | 307 - AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -275,10 +269,8 @@ Il est vrai toutefois que les reports de crédits ouverts par voie fonds de conc
 
 L’examen, titre par titre, des crédits consommés de la mission montre de nombreuses variations. C’est notamment le cas des crédits du programme 232 – VPCA, du fait des dépenses d’organisation des élections présidentielle et législatives.
 
-##### Évolution 2011-2012 des crédits consommés
-
 <!-- tableau id=p010-t270 pages=10 -->
-Évolution 2011-2012 des crédits consommés
+- **Titre** : Évolution 2011-2012 des crédits consommés
 
 |  |  | 216 – CPPI | 232 – VPCA | 307 – AT | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -288,9 +280,9 @@ L’examen, titre par titre, des crédits consommés de la mission montre de nom
 | ›› | Titre 2 | 3,9 % | 278,9 % | 1,2 % | 3,0 % |
 | ››› CP | Titre 3 | 2,0 % | 218,4 % | - 6,5 % | 25,0 % |
 | › | Titre 5 | - 47,1 % | 4,2 % | - 25,9 % | - 32,9 % |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 En ce qui concerne les crédits de titre 3 du programme 216 - CPPI, la baisse notable de la consommation d’AE correspond au poids, anticipé en 2011, du déménagement d’une partie de l’administration centrale du ministère vers l’immeuble Le Lumière.
 
@@ -330,10 +322,8 @@ Par ailleurs, comme en 2011, des crédits antérieurement ouverts sur le program
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-##### Impact des modifications de périmètre
-
 <!-- tableau id=p012-t246 pages=12 -->
-Impact des modifications de périmètre
+- **Titre** : Impact des modifications de périmètre
 
 |  | Transferts 2012 – AGTE › ETPT | Transferts 2012 – AGTE › Titre 2 › AE=CP | Transferts 2012 – AGTE › Hors titre 2 › AE | Transferts 2012 – AGTE › Hors titre 2 › CP |
 | --- | --- | --- | --- | --- |
@@ -341,9 +331,9 @@ Impact des modifications de périmètre
 | P216 - CPPI | 57 | 2 521 533 € | 13 538 197 € | 15 915 879 € |
 | P232 - VPCA | 0 | 0 € | - 8 000 000 € | - 8 000 000 € |
 | Total mission | 81 | 4 863 215 € | 990 564 € | 3 368 246 € |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 #### 2 - La programmation des crédits
 
@@ -370,10 +360,8 @@ b) La programmation des dépenses de contentieux
 
 Bien que la direction des libertés publiques et des affaires juridiques (DLPAJ) estime à 109 M€ le besoin annuel récurrent pour couvrir les dépenses de contentieux, dans la LFI pour 2012 n’étaient prévus que 82 M€ sur l’action 6 (conseil juridique et traitement du contentieux) du programme 216 – CPPI.
 
-##### Évolution des crédits de contentieux
-
 <!-- tableau id=p013-t318 pages=13 -->
-Évolution des crédits de contentieux
+- **Titre** : Évolution des crédits de contentieux
 
 | M€ | LFI (PLF) (I) | Réalisation (II) | Écart (II) - (I) |
 | --- | --- | --- | --- |
@@ -384,9 +372,9 @@ Bien que la direction des libertés publiques et des affaires juridiques (DLPAJ)
 | 2011 | 83,0 | 148,4 | 65,4 |
 | 2012 | 82,0 | 102,5 | 20,5 |
 | 2013 | 82,0 |  |  |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 La programmation actuelle pèse sur l’exécution du programme 216 – CPPI. Ainsi, le montant des dépenses de 2012 (102,5 M€), en baisse par rapport à 2011 (148,4 M€), a été diminué d’un montant estimé à 18,4 M€ de dépenses dont le paiement a été reportés à 2013, en raison du manque de crédits. Des transactions, notamment liées aux refus de concours de la force publique, n’ont pu être réalisées.
 
@@ -397,10 +385,8 @@ Le même montant a été retenu pour la LFI 2013 que pour celle de 2012, malgré
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-##### Ventilation des dépenses de contentieux en 2012 et 2013 (en M€)
-
 <!-- tableau id=p014-t192 pages=14 -->
-Ventilation des dépenses de contentieux en 2012 et 2013 (en M€)
+- **Titre** : Ventilation des dépenses de contentieux en 2012 et 2013 (en M€)
 
 |  | 2012 | 2013 a |
 | --- | --- | --- |
@@ -464,10 +450,8 @@ Enfin, le ministère envisage la dématérialisation des volets de vote par proc
 <!-- p. 17 -->
 <!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 17 -->
 
-##### Mouvements de crédits du programme 232 vers le programme 151
-
 <!-- tableau id=p017-t203 pages=17 -->
-Mouvements de crédits du programme 232 vers le programme 151
+- **Titre** : Mouvements de crédits du programme 232 vers le programme 151
 
 | Texte | Montant | Objet |
 | --- | --- | --- |
@@ -606,10 +590,8 @@ c) Les charges à payer5
 
 Le ministère estime les charges « automatiques »6 à payer en 2013 et à rattacher à 2012 à 9,1 M€ pour le programme 216 - CPPI et 590 733 € pour le programme 307 – AT. Le contrôleur budgétaire et comptable estime le montant total des charges à payer à plus du double :
 
-##### Charges à payer en 2013 à rattacher à l’exercice 2012
-
 <!-- tableau id=p023-t306 pages=23 -->
-Charges à payer en 2013 à rattacher à l’exercice 2012
+- **Titre** : Charges à payer en 2013 à rattacher à l’exercice 2012
 
 |  | 216 - CPPI | 232 – VPCA | 307 - AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -618,9 +600,9 @@ Charges à payer en 2013 à rattacher à l’exercice 2012
 | › Titre 5 | 989 277 € | 22 777 € | 95 374 € | 1 028 835 € |
 | ›› Titre 6 | 23 568 € | - | 6 069 € | 29 637 € |
 | Total | 11 317 144 € | 2 968 388 € | 7 947 552 € | 22 233 084 € |
-<!-- /tableau -->
 
-Source : contrôle budgétaire et comptable ministériel.
+- **Source** : contrôle budgétaire et comptable ministériel.
+<!-- /tableau -->
 
 d) Les restes à payer
 
@@ -654,26 +636,22 @@ Par arrêté du 11 avril 2011, le ministre de l’intérieur fixe le mécanisme 
 
 Les plafonds d’emplois sont ministériels9. Toutefois, les projets annuels de performance décomposent ces plafonds d’emplois par programme. Ils peuvent donc être reconstitués par mission.
 
-##### Évolution et exécution de la part de la mission dans le plafond d’emplois ministériel
-
 <!-- tableau id=p025-t331 pages=25 -->
-Évolution et exécution de la part de la mission dans le plafond d’emplois ministériel
+- **Titre** : Évolution et exécution de la part de la mission dans le plafond d’emplois ministériel
 
 | ETPT | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2012–2011 | 2012-2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 35 113 | 35 727 | 34 904 | 34 100 | 33 402 | 33 015 | -387 | -2 098 |
 | Exécution | 34 478 | 35 156 | 34 523 | 33 750 | 32 840 | 32 549 | -291 | -1 929 |
 | Écart | -635 | -571 | -381 | -350 | -562 | -468 |  |  |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 Cette exécution est complétée par des transferts prévus en gestion.
 
-##### Transferts prévus en gestion
-
 <!-- tableau id=p025-t441 pages=25 -->
-Transferts prévus en gestion
+- **Titre** : Transferts prévus en gestion
 
 | ETPT | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -681,9 +659,9 @@ Transferts prévus en gestion
 | Programme 232 – VPCA | 0 | 0 | 0 |
 | Programme 307 – AT | 67 | 90 | 76 |
 | Total | 67 | 90 | 75 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 #### 2 - L’impact du non-remplacement de départs en retraite
 
@@ -694,10 +672,8 @@ Les programmes de la mission ont fortement contribué à la réduction des effec
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### Exécution du schéma d’emplois
-
 <!-- tableau id=p026-t191 pages=26 -->
-Exécution du schéma d’emplois
+- **Titre** : Exécution du schéma d’emplois
 
 | ETP | 2010 | 2011 | 2012 | Total 2010-2012 |
 | --- | --- | --- | --- | --- |
@@ -708,16 +684,14 @@ Exécution du schéma d’emplois
 | Variation des ETP (4) = (3) – (2) | -1 058 | -792 | -398 | -2 248 |
 | « 1 sur 2 » théorique (5) = (2) ÷ 2 | -560 | -571 | -424 | -1 555 |
 | Écart (6) = (4) – (5) | -498 | -221 | 26 | -693 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 Ces départs n’ont pas procuré d’économie nette, puisque leur valorisation n’a plus dépassé le retour catégoriel depuis 2009. Ainsi, les nombreuses suppressions d’emplois n’ont pas permis de réduire les dépenses de rémunération qui, au contraire, ont continué à progresser, notamment du fait d’une hausse des taux moyens de primes.
 
-##### Impact sur la masse salariale du non-remplacement d’un départ de fonctionnaire en retraite sur deux (M€)
-
 <!-- tableau id=p026-t406 pages=26 -->
-Impact sur la masse salariale du non-remplacement d’un départ de fonctionnaire en retraite sur deux (M€)
+- **Titre** : Impact sur la masse salariale du non-remplacement d’un départ de fonctionnaire en retraite sur deux (M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | Total 2010-2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -725,9 +699,9 @@ Impact sur la masse salariale du non-remplacement d’un départ de fonctionnair
 | Retour catégoriel | 13,4 | 17,1 | 15,7 | 12,8 | 45,6 |
 | Économie nette | 4,2 | - 4,5 | - 0,8 | - 2,9 | - 8,2 |
 | Économie nette en % | 24 % | - 35 % | - 5 % | - 30 % | - 22 % |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 #### 3 - La masse salariale
 
@@ -736,10 +710,8 @@ En 2012, hors programme 216 – CPPI, la masse salariale a augmenté de plus de 
 <!-- p. 27 -->
 <!-- entete-page: ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 27 -->
 
-##### Évolution de la masse salariale en 2012a (M€)
-
 <!-- tableau id=p027-t191 pages=27 -->
-Évolution de la masse salariale en 2012a (M€)
+- **Titre** : Évolution de la masse salariale en 2012a (M€)
 
 |  |  |
 | --- | --- |
@@ -751,9 +723,9 @@ En 2012, hors programme 216 – CPPI, la masse salariale a augmenté de plus de 
 | GVT positif (dont mesures individuelles) | 20,7 |
 | mesures diverses | 36,6 |
 | Exécution 2012 | 1 309,7 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 #### 4 - La revalorisation des salaires les moins élevés
 
@@ -793,51 +765,45 @@ Au total, à la fin de 2012, en comptabilisant aussi les préfets « hors cadre 
 
 Le montant des dépenses de fonctionnement de la mission est supérieur à celui des crédits ouverts par la LFI (+ 5 % en périmètre courant, + 8,3 % en périmètre constant en 2012), ce que le rattachement de crédits ouverts par fonds de concours et attributions de produits permet d’expliquer.
 
-##### Dépenses de fonctionnement – Crédits de paiement (M€)
-
 <!-- tableau id=p029-t583 pages=29 -->
-Dépenses de fonctionnement – Crédits de paiement (M€)
+- **Titre** : Dépenses de fonctionnement – Crédits de paiement (M€)
 
 |  | 2011 › LFI | 2011 › Exécution | 2012 › LFI | 2012 › Exécution | 2013 › LFI |
 | --- | --- | --- | --- | --- | --- |
 | Périmètre courant | 508,6 | 567,0 | 679,1 | 712,4 | 498,4 |
 | Périmètre constant | 500,2 | 575,1 | 498,4 | 539,5 | 488,1 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 L’augmentation des dépenses à périmètre courant est principalement due au programme 232 - VPCA, dont les dépenses de fonctionnement sont réduites, hors année d’élections ; en 2012, la majeure partie des dépenses imputées sur ce programme sont en effet dues à l’organisation matérielle des élections (mise sous pli et remboursement aux candidats), au demeurant fortement dépendantes de facteurs qui ne peuvent être maîtrisés par l’administration.
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Dépenses de fonctionnement du programme 232 – VPCA
-
 <!-- tableau id=p030-t233 pages=30 -->
-Dépenses de fonctionnement du programme 232 – VPCA
+- **Titre** : Dépenses de fonctionnement du programme 232 – VPCA
 
 | CP en M€ | 2011 › LFI | 2011 › Exécution | 2012 › LFI | 2012 › Exécution | 2013 › LFI |
 | --- | --- | --- | --- | --- | --- |
 | Périmètre courant | 78,1 | 70,7 | 232,6 | 221,7 | 56,9 |
 | Périmètre constant | 2,0 | 2,2 | 2,0 | 1,9 | 2,0 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 En revanche, les dépenses imputées sur le programme 307 – AT, sont stables à périmètre courant et en légère baisse à périmètre constant.
 
-##### Dépenses de fonctionnement du programme 307 – AT
-
 <!-- tableau id=p030-t346 pages=30 -->
-Dépenses de fonctionnement du programme 307 – AT
+- **Titre** : Dépenses de fonctionnement du programme 307 – AT
 
 | CP en M€ | 2011 › LFI | 2011 › Exécution | 2011 › Écart | 2012 › LFI | 2012 › Exécution | 2012 › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
 | Périmètre courant | 163,1 | 185,3 | 13,7 % | 154,1 | 185,3 | 20,2 % |
 | Périmètre constant | 230,8 | 262,0 | 13,5 % | 226,2 | 257,1 | 13,7 % |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 ### C - Des dépenses d’intervention principalement portées par le programme 232 - VPCA
 
@@ -871,10 +837,8 @@ Les dépenses immobilières ont été consacrées à l’immeuble du siège de l
 
 Les investissements portés par le programme 232 – VPCA ont concerné les travaux d’entretien et de mise en sécurité réalisés sur les bâtiments cultuels appartenant à l’État en Alsace et en Moselle, notamment les grands séminaires de Metz et Strasbourg.
 
-##### Dépenses d’investissement
-
 <!-- tableau id=p032-t402 pages=32 -->
-Dépenses d’investissement
+- **Titre** : Dépenses d’investissement
 
 | M€ | LFI 2012 › AE | LFI 2012 › CP | Réalisation › AE | Réalisation › CP |
 | --- | --- | --- | --- | --- |
@@ -882,9 +846,9 @@ Dépenses d’investissement
 | 232 - VPCA | 1,40 | 2,49 | 1,28 | 0,54 |
 | 307 - AT | 54,24 | 54,23 | 32,87 | 37,15 |
 | Total | 73,08 | 77,56 | 42,88 | 51,45 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 Lors du contrôle de la Cour, le ministère n’a pas été en mesure de distinguer la part relative aux dépenses d’investissement dans les restes à payer.
 
@@ -930,9 +894,9 @@ Flux financiers entre le programme 307 – AT et l’ANTS
 | ›› | remboursement des dépenses pour produire et acheminer la carte nationale d’identité | 0 € |
 | ››› 2012 | participation aux dépenses pour la production des titres sécurisés | 2,0 M€ (AE/CP) |
 | ›› | remboursement des dépenses s pour produire et acheminer la carte nationale d’identité | 16,8 M€ (AE/CP) |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 b) La maîtrise de la dépense
 
@@ -1089,10 +1053,8 @@ Le responsable des programmes reconnait que l’exercice de programmation pluria
 
 Ainsi, comme la Cour le relevait dans l’analyse de l’exécution budgétaire de la mission AGTE au titre de 2011, cet exercice s’était notablement écarté de la prévision, tant du budget triennal que de la LFI, du fait de la sous-budgétisation des dépenses de contentieux (65 M€ d’AE et de CP) et de l’anticipation du déménagement d’une partie de l’administration centrale vers l’immeuble Le Lumière (175 M€ d’AE). Par conséquent, l’exercice 2012, sur lequel il était prévu que pèse cette dernière opération, s’écarte aussi de la prévision en AE, mais dans un sens inverse.
 
-##### Respect du budget triennal 2011-2013
-
 <!-- tableau id=p041-t581 pages=41 -->
-Respect du budget triennal 2011-2013
+- **Titre** : Respect du budget triennal 2011-2013
 
 | Md€ | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -1101,19 +1063,17 @@ Respect du budget triennal 2011-2013
 | Écart (3) = (2) – (1) | 0,1 | -0,2 | 0,1 | 0,1 |
 | Dépenses exécutées (4) | 2,6 | 2,4 | 2,3 | 2,4 |
 | Écart (5) = (4) – (1) | 0,2 | -0,3 | 0,1 | 0,0 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
 S’agissant du programme 216 – CPPI, le responsable de programme souligne le caractère relativement artificiel des prévisions pluriannuelles, compte tenu de la part prépondérante des dépenses « obligatoires » qu’il supporte et qui évoluent selon une dynamique propre, difficile à prévoir et parfois différente des normes d’évolution retenues pour le budget triennal. Il explique par ce caractère artificiel l’écart important entre prévisions et réalisations.
 
-##### Respect du budget triennal 2011-2013 – Programme 216 - CPPI
-
 <!-- tableau id=p042-t294 pages=42 -->
-Respect du budget triennal 2011-2013 – Programme 216 - CPPI
+- **Titre** : Respect du budget triennal 2011-2013 – Programme 216 - CPPI
 
 | M€ | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -1122,18 +1082,16 @@ Respect du budget triennal 2011-2013 – Programme 216 - CPPI
 | Écart (3) = (2) – (1) | -0,3 | -242,9 | -0,2 | 6,8 |
 | Dépenses exécutées (4) | 603,5 | 280,7 | 348,2 | 300,8 |
 | Écart (5) = (4) – (1) | 232,4 | -233,1 | 65,6 | 19,0 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 #### 2 - Le degré de rigidité des dépenses de la mission
 
 Parmi les dépenses de la mission, celles d’intervention sont très rigides : 86 % d’entre elles sont des « dépenses de guichet » correspondant à l’aide publique aux partis politiques et à l’organisation des élections, imputées sur le programme 232 – VPCA.
 
-##### Degré de rigidité des dépenses d’intervention
-
 <!-- tableau id=p042-t523 pages=42 -->
-Degré de rigidité des dépenses d’intervention
+- **Titre** : Degré de rigidité des dépenses d’intervention
 
 | Catégorie | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -1141,9 +1099,9 @@ Degré de rigidité des dépenses d’intervention
 | Dépenses discrétionnaires | 1,91 | 1,73 | 1,52 |
 | Dotations réglementées | 27,62 | 28,40 | 14,57 |
 | Total des dépenses d'intervention | 116,01 | 111,74 | 117,61 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses d’investissement ne sont pas moins rigides. Dans le contexte budgétaire actuel, 96 % des dépenses d’investissement programmées pour 2013 sur le programme 216 – CPPI revêtent un caractère obligatoire ou inéluctable, notamment pour le maintien en conditions opérationnelles des systèmes d’information et de communication (80 à 85 % des montants concernés).
 

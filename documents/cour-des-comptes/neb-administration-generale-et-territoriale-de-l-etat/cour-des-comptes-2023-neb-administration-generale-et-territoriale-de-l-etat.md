@@ -188,10 +188,8 @@ Programme 232 – Vie politique
 
 Programme 354 – Administration territoriale de l’Etat
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
-
 <!-- tableau id=p012-t257 pages=12 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2023/LFI 2022 | CP | Évolution LFI 2023/LFI 2022 |
 | --- | --- | --- | --- | --- |
@@ -205,9 +203,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre c
 | › HT2 | 769,08 | \+ 31,5 % | 557,94 | \+ 4,6 % |
 | › T2 | 2 020,97 | \+ 7,6 % | 2 020,97 | \+ % |
 | Mission | 4 859,60 | \+ 10,3 % | 4 568,77 | \+ 4,1 % |
-<!-- /tableau -->
 
-Source : LFI 2022 et 2023
+- **Source** : LFI 2022 et 2023
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -312,10 +310,8 @@ Les responsables de programme font état de leur difficulté à rétablir les cr
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 2 : construction de la loi de finances initiale 2023
-
 <!-- tableau id=p018-t185 pages=18 -->
-Tableau n° 2 : construction de la loi de finances initiale 2023
+- **Titre** : Tableau n° 2 : construction de la loi de finances initiale 2023
 
 | En CP, en M€ | LFI 2022 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -323,9 +319,9 @@ Tableau n° 2 : construction de la loi de finances initiale 2023
 | T2 CAS pensions | 784,6 | 2,7 | 27,1 | 5,4 | 819,8 |
 | Hors T2 | 1 666,5 | 196,3 | - 285,5 | 134,4 | 1 711,6 |
 | Total mission | 4 388,6 | 204,8 | - 200,9 | 176,2 | 4 568,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du ministère de l’intérieur et des outre-mer
+- **Source** : Cour des comptes, d’après les données du ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 #### B - Des mesures de périmètre et de transferts limitées, un soclage des crédits du plan de relance qui peut interroger
 
@@ -391,10 +387,8 @@ Source : Cour des comptes
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 3 : exécution des crédits de la mission en 2023
-
 <!-- tableau id=p022-t137 pages=22 -->
-Tableau n° 3 : exécution des crédits de la mission en 2023
+- **Titre** : Tableau n° 3 : exécution des crédits de la mission en 2023
 
 | En M€ | AE | Total Mission AGTE CP |
 | --- | --- | --- |
@@ -419,7 +413,7 @@ Tableau n° 3 : exécution des crédits de la mission en 2023
 | Solde des crédits ouverts et annulés | 5 147,54 | 4 872,74 |
 | Exécution (crédits consommés) | 4 677,38 | 4 612,83 |
 
-Source:Courdescomptes
+- **Source** : Courdescomptes
 <!-- /tableau -->
 
 La loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 a eu plusieurs impacts sur les programmes de la mission.
@@ -828,10 +822,8 @@ Source : Cour des comptes
 
 Le plafond d’emplois des opérateurs et son exécution sont en augmentation en 2023, passant de 361 ETPT en LFI 2021 et en LFI 2022, à 379 ETPT en LFI 2023, soit + 18 ETPT. Cette augmentation se constate également en exécution mais elle est moindre (+ 9 ETPT) passant de 350 ETPT exécutés en 2022 (349 ETPT exécuté en 2021) à 359 ETPT en 2023.
 
-###### Tableau n° 4 : schéma d’emplois de la mission de 2021 à 2023 (en ETP)
-
 <!-- tableau id=p035-t507 pages=35 -->
-Tableau n° 4 :  schéma d’emplois de la mission de 2021 à 2023 (en ETP)
+- **Titre** : Tableau n° 4 :  schéma d’emplois de la mission de 2021 à 2023 (en ETP)
 
 |  | Exécution 2021 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- |
@@ -839,9 +831,9 @@ Tableau n° 4 :  schéma d’emplois de la mission de 2021 à 2023 (en ETP)
 | › Programme 354 | 23 | 11 | 48 | 58 |
 | › Programme 232 | 0 | 0 | 0 | 0 |
 | › Programme 216 | -111 | -99 | 56 | 45 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur et des outre-mer
+- **Source** : ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 Depuis 2018, le schéma d’emplois était exigeant pour l’ensemble de la mission. L’année 2023 est marquée par un schéma d’emploi positif porté en LFI par les programmes 216 et 354, dont la réalisation au niveau de la mission est assurée par le programme 354.
 
@@ -860,10 +852,8 @@ Si le programme 216 n’avait pas sous-exécuté son schéma d’emploi, compte-
 
 ###### 2 - Les dépenses de personnels et la gestion des crédits de titre 2
 
-###### Tableau n° 5 : dépenses de personnel par programme de la mission en 2023
-
 <!-- tableau id=p036-t456 pages=36 -->
-Tableau n° 5 : dépenses de personnel par programme de la mission en 2023
+- **Titre** : Tableau n° 5 : dépenses de personnel par programme de la mission en 2023
 
 | En M€ | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
@@ -871,9 +861,9 @@ Tableau n° 5 : dépenses de personnel par programme de la mission en 2023
 | P 354 | 1878,62 | 1917,99 | 2020,97 | 1989,18 |
 | P 232 | 77,97 | 38,8 | 6,26 | 6,41 |
 | Mission AGTE | 2720,73 | 2730,91 | 2857,02 | 2799,99 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Malgré des dépenses de personnel de la mission qui sont en légère augmentation en LFI 2023 (+ 5%), l’exécution des crédits (2 799,99 M€) reste stable en 2023. Il n’y a eu aucun mouvement au sein du titre 2 entre crédits du CAS Pensions et crédits hors CAS Pensions.
 
@@ -919,10 +909,8 @@ Certaines de ces dépenses de titre 2 du programme 354 ont été couvertes « so
 
 ###### Tableau n° 6 : structure de la variation des dépenses de personnel (hors CAS pension)
 
-###### en 2023
-
 <!-- tableau id=p038-t443 pages=38 -->
-en 2023
+- **Titre** : en 2023
 
 |  | Mission AGTE | en M€ |
 | --- | --- | --- |
@@ -938,9 +926,9 @@ en 2023
 | Rebasages de dépenses au profil atypique |  | 29,77 |
 | Autres variations de dépenses |  | 6,91 |
 | Dépenses de personnel 2023 |  | 2 043,74 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 ###### 3 - Un recours croissant aux personnels contractuels
 
@@ -954,16 +942,16 @@ L’évolution de la masse salariale relative aux contractuels traduit à la foi
 ###### Tableau n° 7 : masse salariale et ETPT contractuels au sein du programme 354
 
 <!-- tableau id=p039-t268 pages=39 -->
-2021-2023
+- **Titre** : 2021-2023
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
 | CP en M€ | 65,4 | 111,3 | 144,5 |
 | ETPT | 2 253,6 | 3 487,6 | 4 200,4 |
 | Coût moyen | 29 018,3 | 31 914,3 | 34 415,4 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur et des outre-mer
+- **Source** : ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 La hausse du recours aux CDD par rapport à 2022 s’explique essentiellement par des plans de renfort fléchés par le responsable du programme 354 sur l’instruction et la délivrance des titres, et par des recrutements sur des postes pérennes encore plus importants qu’en 2022. Cela confirme selon l’administration le manque d’attractivité de certains postes et impose aux SGCD de proposer à des contractuels des postes normalement dévolus à des agents titulaires, parfois avec une rémunération attractive.
 
@@ -976,10 +964,8 @@ Sur les 4 200,4 ETPT susmentionnés, 1 610 ETPT ont été consacrés à la missi
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 8 : répartition des personnels contractuels au sein du programme 354
-
 <!-- tableau id=p040-t137 pages=40 -->
-Tableau n° 8 : répartition des personnels contractuels au sein du programme 354
+- **Titre** : Tableau n° 8 : répartition des personnels contractuels au sein du programme 354
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -997,9 +983,9 @@ Tableau n° 8 : répartition des personnels contractuels au sein du programme 35
 | ››››› Relations avec les collectivités locales | 63,4 2,8% | 99,4 2,8% | 150,9 3,6% | 56,8% 51,8% |
 | ››››› Divers | 18,1 0,8% | 28,7 0,8% | 60,3 1,4% | 58,6% 110,2% |
 | ››› TOTAL | 2 253,4 100% | 3 487,8 100% | 4 200,4 100% | 54,8% 20,4% |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur et des outre-mer
+- **Source** : ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 En ce qui concerne le programme 216, les contractuels portés par ce programme en 2023 ont représenté une enveloppe totale de 82,1 M€, en nette augmentation par rapport à 2022 (68,4 M€). L’effectif en 2023 est également en hausse par rapport à 2022 : 1 415 ETPT en moyenne contre 1 243 ETPT en moyenne pour 2022. Le coût moyen croît en 2023 à 4836 € contre 4606 € en 2022. Les hausses en masse salariale et en effectifs s’expliquent, selon le ministère de l’Intérieur et des Outre-mer, par la part croissante des contractuels affectés dans les SGAMI et au secrétariat général. L’ARE a bénéficié à 185 personnes pour un montant de 1 073 811 € en 2023, ce qui est là encore en augmentation par rapport à 2022 où l’ARE avait bénéficié à 110 personnes pour un montant de 723 590 €.
 
@@ -1010,10 +996,8 @@ Comme évoqué précédemment concernant le schéma d’emploi, le programme 216
 
 #### C - Des dépenses de fonctionnement en baisse
 
-###### Tableau n° 9 : dépenses de fonctionnement de la mission par programme 2022 – 2023 en CP, en M€)
-
 <!-- tableau id=p041-t188 pages=41 -->
-Tableau n° 9 : dépenses de fonctionnement de la mission par programme 2022 – 2023 en CP, en M€)
+- **Titre** : Tableau n° 9 : dépenses de fonctionnement de la mission par programme 2022 – 2023 en CP, en M€)
 
 | En M€ | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc.2023 | Taux d’exécution | Évolution dépenses 2023/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1022,9 +1006,9 @@ Tableau n° 9 : dépenses de fonctionnement de la mission par programme 2022 –
 | P 354 | 468 | 501 | 507,3 | 535,1 | 105% | \+7% |
 | P 232 | 307,6 | 351,9 | 43,7 | 85,1 | 195 % | -76% |
 | Mission AGTE | 1 329 | 1 451,4 | 1 182,9 | 1 371,5 | 115% | -6% |
-<!-- /tableau -->
 
-Source : d’après les données des responsables de programme
+- **Source** : d’après les données des responsables de programme
+<!-- /tableau -->
 
 L’évolution des dépenses de fonctionnement doit s’apprécier à l’aune des modifications de périmètre intervenues au sein de la mission et du calendrier électoral d’une part, mais également, en exécution, à travers les ressources attendues en gestion qu’il s’agisse des reports pour le programme 232 « Vie politique » ou des fonds de concours et attributions de produit pour le programme 354 « Administration territoriale de l’État » essentiellement. Enfin, l’inflation a eu un impact sur les dépenses de fonctionnement de la mission. Les dépenses de fonctionnement représentent 30 % des dépenses de la mission AGTE.
 
@@ -1062,18 +1046,16 @@ Pour le programme 232, le contexte d’inflation des prix du papier et du stocka
 
 Les dépenses d’investissement représentent toujours une très faible part des crédits de la mission (4 %) soit 194,2 M€ en AE et 169,2 M€ en CP.
 
-###### Tableau n° 10 : dépenses d’investissement de la mission 2022 - 2023
-
 <!-- tableau id=p043-t645 pages=43 -->
-Tableau n° 10 : dépenses d’investissement de la mission 2022 - 2023
+- **Titre** : Tableau n° 10 : dépenses d’investissement de la mission 2022 - 2023
 
 | En M€ | LFI 2022 Format 2023 | Exéc.2022 Format 2023 | LFI 2023 | Exéc.2023 | Taux exécution | Évolution 2023/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 143,2 | 279,5 | 447,1 | 194,2 | 43% | 31 % |
 | CP | 168,3 | 227,4 | 403 | 169,2 | 42% | 26% |
-<!-- /tableau -->
 
-Source : d’après les données des responsables de programme
+- **Source** : d’après les données des responsables de programme
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
@@ -1099,19 +1081,17 @@ Les dépenses d’intervention représentent une faible part des crédits de la 
 <!-- p. 45 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
-###### Tableau n° 11 : dépenses d’intervention de la mission 2021 – 2023
-
 <!-- tableau id=p045-t138 pages=45 -->
-Tableau n° 11 : dépenses d’intervention de la mission 2021 – 2023
+- **Titre** : Tableau n° 11 : dépenses d’intervention de la mission 2021 – 2023
 
 |  | En CP, en M€ | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc.2022 | LFI 2023 | Exéc.2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet |  | 100,2 | 103,6 | 102,4 | 97,8 | 69,2 | 67,4 |
 | Dépenses discrétionnaires |  | 69,1 | 71,3 | 71,2 | 77,7 | 86,2 | 95,5 |
 | TOTAL |  | 169,3 | 174,9 | 173,7 | 176,1 | 155,4 | 162,9 |
-<!-- /tableau -->
 
-Source : d’après les données des responsables de programme
+- **Source** : d’après les données des responsables de programme
+<!-- /tableau -->
 
 Les dépenses d’intervention relèvent des programmes 232 - Vie politique pour les dépenses de guichet et du programme 216 - Conduite et pilotage des politiques de l’intérieur pour les dépenses discrétionnaires.
 
@@ -1288,10 +1268,8 @@ S’agissant des indicateurs relatifs à l’activité contentieuse du ministèr
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 12 : résultats de certains indicateurs PAP du programme 216
-
 <!-- tableau id=p056-t185 pages=56 -->
-Tableau n° 12 : résultats de certains indicateurs PAP du programme 216
+- **Titre** : Tableau n° 12 : résultats de certains indicateurs PAP du programme 216
 
 | Indicateurs | Résultat 2020 | Résultats 2021 | Résultats 2022 | Cible 2023 |
 | --- | --- | --- | --- | --- |
@@ -1303,9 +1281,9 @@ Tableau n° 12 : résultats de certains indicateurs PAP du programme 216
 | Taux de couverture des besoins de formation à la prise de poste Unité : % | 69 | 82,1 | 85 | 90 |
 | Nombre d’heures d’indisponibilité des applications informatiques | 08h01 | 17h28 | 20h | 30h |
 | Gains relatifs aux actions achat Unité : M€ | Non déterminé | 7,3 | Non déterminé | 51,6 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur et des outre-mer
+- **Source** : ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 S’agissant du deuxième indicateur de la mission relatif au coût moyen de la fonction juridique du ministère de l’intérieur et des Outre-mer, les prévisions pour 2023 sont stables par rapport à 2022 compte tenu des actions mises en œuvre par la DLPAJ pour mieux maîtriser cette dépense.
 
@@ -1346,18 +1324,16 @@ Il conviendrait que les indicateurs de performance du programme 216 soient chois
 
 Jusqu’en 2022, la démarche de performance du programme 232 était centrée sur le coût des élections dont les résultats de l’indicateur unique, « coût moyen de l’élection par électeur inscrit sur les listes électorales », dépendent du calendrier électoral, le coût variant en fonction du nombre de candidats et des résultats qu’ils obtiennent. Le coût réel d’une élection n’est arrêté que deux ans après le scrutin. La prévision du coût par électeur des élections sénatoriales 2023 s’appuie sur une budgétisation construite à partir du coût des élections précédentes, en 2020.
 
-###### Tableau n° 13 : coût moyen de l’élection par électeur inscrit sur les listes électorales
-
 <!-- tableau id=p058-t362 pages=58 -->
-Tableau n° 13 : coût moyen de l’élection par électeur inscrit sur les listes électorales
+- **Titre** : Tableau n° 13 : coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 |  | 2017 | Réalisation 2017 | Prévisions 2020 | Réalisation 2020 | Prévisions 2022 | Prévisions 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Présidentielle | 2,43 | 4,22 | Sans objet | Sans objet | 4,72 | Sans objet |
 | Législatives | 2,85 | 3,52 | Sans objet | Sans objet | 3,97 | Sans objet |
-<!-- /tableau -->
 
-Source : PAP 2017, 2020, 2022 et 2023
+- **Source** : PAP 2017, 2020, 2022 et 2023
+<!-- /tableau -->
 
 Deux nouveaux objectifs assortis d’indicateurs ont été introduits en 2023 et viennent utilement compléter la maquette de performance du programme.
 
@@ -1373,10 +1349,8 @@ LES POLITIQUES PUBLIQUES : POINTS D’ATTENTION PAR PROGRAMME
 
 #### C - Programme 354 – Administration territoriale de l’Etat
 
-###### Tableau n° 14 : résultats 2022-2023 des indicateurs PAP/RAP du programme 354
-
 <!-- tableau id=p059-t174 pages=59 -->
-Tableau n° 14 : résultats 2022-2023 des indicateurs PAP/RAP du programme 354
+- **Titre** : Tableau n° 14 : résultats 2022-2023 des indicateurs PAP/RAP du programme 354
 
 | Indicateur | Cible 202338 | Résultats | Résultats |
 | --- | --- | --- | --- |
@@ -1392,9 +1366,9 @@ Tableau n° 14 : résultats 2022-2023 des indicateurs PAP/RAP du programme 354
 | Taux de contrôle des actes budgétaires des collectivités locales et établissements publics | 61% | 60% | 92,4% |
 | Taux d’actes transmis via le système d’information @ctes | 78% | 70% | 76,2% |
 | Taux de préfectures certifiées ou labellisées sur le nouveau référentiel | 100% | 98% | Non disponibles |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur et des outre-mer /* résultats sur les trois premiers trimestres
+- **Source** : ministère de l’intérieur et des outre-mer /* résultats sur les trois premiers trimestres
+<!-- /tableau -->
 
 [^38]: 38 Prévision PAP 2022. 39 Résultats provisoires pour le premier semestre ou les trois premiers trimestres. 40 Délai moyen – il n’inclut ni les itérations avec l’usager ni les scories dues aux demandes abandonnées. 41 Indicateur intégré au PAP 2023.
 
@@ -1419,18 +1393,16 @@ LES POLITIQUES PUBLIQUES : POINTS D’ATTENTION PAR PROGRAMME
 
 61
 
-###### Tableau n° 15 : résultats 2022 et 2023 des indicateurs de délivrance de titres absents des PAP/RAP
-
 <!-- tableau id=p061-t152 pages=61 -->
-Tableau n° 15 : résultats 2022 et 2023 des indicateurs de délivrance de titres absents des PAP/RAP
+- **Titre** : Tableau n° 15 : résultats 2022 et 2023 des indicateurs de délivrance de titres absents des PAP/RAP
 
 | Indicateur / en jours | Cible 2023 | Résultat 2022 | Résultat 2023 |
 | --- | --- | --- | --- |
 | Délai d’instruction en CERT des certificats d’immatriculation (en jours)45 | 17 | 13 | 30 |
 | Délai moyen de délivrance des premières demandes d’admission au séjour (en jours) | 90 | 123 | 144 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur et des outre-mer
+- **Source** : ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 Avec la mise en œuvre du plan préfectures nouvelle génération, les demandes relatives aux certificats d’immatriculation sont transmises par télé-procédures (TP) ou réalisées directement par des professionnels dans le système d’immatriculation des véhicules (SIV). Ces dernières, qui représentent 85 % des opérations, ne passent donc pas en CERT. En définitive, 15 % seulement des opérations, représentant les cas les plus sensibles ou complexes, sont instruites par télé-procédures en CERT.
 
@@ -1517,10 +1489,8 @@ Au budget initial 2023, 61 emplois sont rémunérés par l’agence. Les effecti
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 16 : les ressources et les dépenses des deux opérateurs de la mission AGTE 2021-2023 (en CP, en M€)
-
 <!-- tableau id=p066-t152 pages=66 -->
-Tableau n° 16 : les ressources et les dépenses des deux opérateurs de la mission AGTE 2021-2023 (en CP, en M€)
+- **Titre** : Tableau n° 16 : les ressources et les dépenses des deux opérateurs de la mission AGTE 2021-2023 (en CP, en M€)
 
 | En CP, en M€ | Exéc. 2021 | Exéc. 2022 | LFI 2023 | Execution 2023 |
 | --- | --- | --- | --- | --- |
@@ -1533,9 +1503,9 @@ Tableau n° 16 : les ressources et les dépenses des deux opérateurs de la miss
 | Dépenses | 302,8 | 337,2 | 383,3 | 401,9 |
 | dont personnels (titre 2) | 21,5 | 22,2 | 24,5 | 24,1 |
 | dont autres (hors titre 2) | 281,3 | 315 | 358,8 | 377,8 |
-<!-- /tableau -->
 
-Source : d’après les données du ministère de l’intérieur et des outre-mer
+- **Source** : d’après les données du ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 Les dépenses des opérateurs sont en forte augmentation entre 2021 et 2023, +99,1 M€ soit + 33 %. Cette hausse est essentiellement portée par les dépenses de fonctionnement de l’ANTS (cf. infra), les dépenses de personnel restant stables sur la période.
 
@@ -1557,18 +1527,16 @@ Les dépenses de l’opérateur en 2023 étaient estimées au stade du budget re
 
 Les dépenses de fonctionnement ont augmenté de 0,8 M€ depuis 2021, soit + 21,7 %. Cette augmentation s’explique essentiellement par les tendances inflationnistes des tarifs de l’énergie et des divers prestataires (fluides, frais postaux, hébergement hôtelier), ainsi que par les frais de recherche de nouveaux locaux48 et l’exécution du marché de tierce maintenance applicative du SI DRACAR.
 
-###### Tableau n° 17 : évolution des dépenses de fonctionnement du CNAPS depuis 2021
-
 <!-- tableau id=p067-t473 pages=67 -->
-Tableau n° 17 : évolution des dépenses de fonctionnement du CNAPS depuis 2021
+- **Titre** : Tableau n° 17 : évolution des dépenses de fonctionnement du CNAPS depuis 2021
 
 | En CP, en € | CF 2021 | CF 2022 | Exécution 2023 (BR2) |
 | --- | --- | --- | --- |
 | Fonctionnement | 3 589 155 | 3 989 995 | 4 369 000 |
 | Évolution % par rapport à l’année précédente | - | \+11,17 % | \+ 21,73% |
-<!-- /tableau -->
 
-Source : d’après les données du ministère de l’intérieur et des outre-mer
+- **Source** : d’après les données du ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 Enfin, en raison de la suppression, en 2022, des commissions locales d’agrément et de contrôle (CLAC) et de la commission nationale d’agrément et de contrôle (CNAC), les dépenses du CNAPS portées par d’autres programmes budgétaires correspondent aux montants consommés au titre des réservistes sur le programme 176 et s’élèvent à 0,17 M€ en 2021-2022.
 
@@ -1599,18 +1567,16 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA MISSION AGTE
 
 69
 
-###### Tableau n° 18 : évolution du rendement des taxes plafonnées affectées à l’ANTS 2020- 2024
-
 <!-- tableau id=p069-t151 pages=69 -->
-Tableau n° 18 : évolution du rendement des taxes plafonnées affectées à l’ANTS 2020- 2024
+- **Titre** : Tableau n° 18 : évolution du rendement des taxes plafonnées affectées à l’ANTS 2020- 2024
 
 | En M€ | 2020 | 2021 | 2022 | PLF 2023 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Produit | 275,55 | 282,41 | 480,4 | 388,4 | 559,3 |
 | Plafond | 205,5 | 206,5 | 241 | 262,9 | 286,7 |
-<!-- /tableau -->
 
-Source : ANTS et documents budgétaires 2023 et 2024
+- **Source** : ANTS et documents budgétaires 2023 et 2024
+<!-- /tableau -->
 
 En 2024 l’ANTS bénéficie, dans le cadre de la LOPMI, d’un rehaussement du plafond des taxes affectées inscrites à son budget pour faire face au maintien à un niveau élevé de la demande de titres et assurer le financement des projets SI (identité numérique et système d’immatriculation des véhicules).
 
@@ -1618,10 +1584,8 @@ Parmi les ressources de l’agence, les sommes perçues au titre de la redevance
 
 Les ressources propres sont, entre autres, liées à la fabrication des cartes d’agents pour différents ministères ou à l’utilisation du système de transmission électronique des données d’état civil (COMEDEC) par les notaires. En 2023, en exécution, elles sont en forte baisse par rapport à 2022 mais restent conformes au budget initial (26 M€).
 
-###### Tableau n° 19 : évolution des ressources et des dépenses de l’ANTS 2021-2023
-
 <!-- tableau id=p069-t509 pages=69-70 -->
-Tableau n° 19 : évolution des ressources et des dépenses de l’ANTS 2021-2023
+- **Titre** : Tableau n° 19 : évolution des ressources et des dépenses de l’ANTS 2021-2023
 
 | En CP, en M€ | Exéc. 2021 | Exéc. 2022 | BI 2023 | Exéc. 2023 | Évolution 2023/2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1697,10 +1661,8 @@ ANNEXES
 
 73
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p073-t168 pages=73 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 |  | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |
@@ -1732,10 +1694,8 @@ ANNEXES
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
-##### Annexe n° 3 : évolution des flux croisés entre l’ANTS et la mission AGTE
-
 <!-- tableau id=p076-t152 pages=76 -->
-Annexe n° 3 : évolution des flux croisés entre l’ANTS et la mission AGTE
+- **Titre** : Annexe n° 3 : évolution des flux croisés entre l’ANTS et la mission AGTE
 
 | Montants versés par le programme 354– ATE à l’ANTS |  | Montants versés par le programme 354– ATE à l’ANTS › redevance pour services rendus au titre de | Montants versés par le programme 354– ATE à l’ANTS |
 | --- | --- | --- | --- |
@@ -1772,17 +1732,15 @@ ANNEXES
 | --- | --- | --- | --- |
 |  | 2022 | l’exploitation et l’hébergement de l’application COHERIS | 105 500 € |
 | 2023 |  | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application COHERIS |  |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur et des outre-mer
+- **Source** : ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-##### Annexe n° 4 : programmation budgétaire indicative des crédits prévus par la loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI)
-
 <!-- tableau id=p078-t184 pages=78 -->
-Annexe n° 4 : programmation budgétaire indicative des crédits prévus par la loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI)
+- **Titre** : Annexe n° 4 : programmation budgétaire indicative des crédits prévus par la loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI)
 
 |  | LFI 2022 + Plan de relance › AE | LFI 2022 + Plan de relance › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | 2026 › CP | 2027 › CP | TOTAL 2023-2027 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1798,6 +1756,6 @@ Annexe n° 4 : programmation budgétaire indicative des crédits prévus par la 
 | Titre 2 | 541 | 541 | 592 | 592 | 605 | 605 | 612 | 612 | 619 | 625 | 3 053 |
 | Hors titre 2 | 884 | 918 | 1 127 | 1 041 | 2 206 | 1 245 | 1 273 | 1 787 | 1 867 | 2 148 | 8 088 |
 | TOTAL | 1 425 | 1 459 | 1 719 | 1 633 | 2 811 | 1 850 | 1 885 | 2 399 | 2 486 | 2 773 | 11 141 |
-<!-- /tableau -->
 
-Source : Journal officiel de la République française du 23 janvier 2023 – Point 4 « Programmation budgétaire » du rapport annexé à la loi
+- **Source** : Journal officiel de la République française du 23 janvier 2023 – Point 4 « Programmation budgétaire » du rapport annexé à la loi
+<!-- /tableau -->

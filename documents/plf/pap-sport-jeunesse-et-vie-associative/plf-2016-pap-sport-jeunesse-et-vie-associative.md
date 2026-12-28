@@ -140,7 +140,7 @@ Les crédits de personnels, de fonctionnement et d’immobilier, qui regroupent 
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p010-t238 pages=10 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2015 au format du PLF 2016 | LPFP 2016 au format du PLF 2016 | PLF 2016 | LPFP 2017 au format du PLF 2016 |
 | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@ Le Premier ministre et onze ministres du gouvernement ont participé à ces renc
 ### Indicateur P219.1.1 : Pratique sportive des publics prioritaires
 
 <!-- tableau id=p011-t458 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -193,7 +193,7 @@ Le Premier ministre et onze ministres du gouvernement ont participé à ces renc
 ### Indicateur P219.3.1 : Rang sportif de la France
 
 <!-- tableau id=p011-t688 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2016 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ Le Premier ministre et onze ministres du gouvernement ont participé à ces renc
 ### Indicateur P163.1.1 : Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
 <!-- tableau id=p012-t204 pages=12 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -302,7 +302,9 @@ Enfin, un déversement interne au programme 219 permet de valoriser l’action 0
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p017-t506 pages=17 unite="(en milliers d’euros)" -->
+<!-- tableau id=p017-t506 pages=17 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P219 – Sport | 250 542 | 0 | \+354 502 | 605 044 | \+141,5 % |
@@ -317,7 +319,9 @@ Enfin, un déversement interne au programme 219 permet de valoriser l’action 0
 | Total de la Mission | 641 607 | 0 | \+471 577 | 1 113 184 | \+73,5 % |
 <!-- /tableau -->
 
-<!-- tableau id=p017-t713 pages=17 unite="(en milliers d’euros)" -->
+<!-- tableau id=p017-t713 pages=17 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -471 577 |
@@ -413,10 +417,8 @@ Cinquie orientation : favoriser le développement de l’économie du sport et d
 
 Au-delà de ces orientations stratégiques destinées à renforcer l’efficacité de la politique publique du sport, il est indispensable, dans un contexte budgétaire contraint, d’améliorer l’efficience de la politique sportive. Cela passe par trois chantiers. Tout d’abord, mieux articuler l’intervention de l’ensemble des acteurs de la politique sportive. Depuis le vote des lois de décentralisation, les collectivités sont devenues des acteurs de premier ordre de la politique sportive. Leur dépense dans le domaine sportif a atteint 12 milliards d’euros. Elles sont propriétaires de 85 % des équipements sportifs et de la quasi-totalité des équipements sportifs publics. Cette montée en puissance des collectivités locales a deux conséquences. En premier lieu, l’État doit prendre en compte cette réalité. Le Centre national pour le développement du sport (CNDS) doit donc devenir plus stratège et se concentrer sur quelques priorités pour avoir une action structurante et efficace. Cette orientation, prise depuis deux ans, sera poursuivie et accentuée en 2016. En second lieu, il est nécessaire de renforcer des outils de gouvernance partagée du sport sur les territoires. 2016 devra être l’année de la formalisation de schémas partagés du développement du sport en région. Ensuite, participer au « choc de simplification » engagé par le Président de la République en 2013. Des progrès ont déjà été accomplis : les éducateurs sportifs encadrant contre rémunération peuvent désormais se télé-déclarer ; le contrôle de leur honorabilité a été automatisé ; l’obligation de déclaration imposée aux établissements d’activités physiques et sportives a été supprimée ; la reconnaissance d’utilité publique des fédérations sportives est désormais automatique car liée à leur agrément ; l’affiliation d’une association sportive à une fédération agréée vaut agrément. Des chantiers nouveaux seront conduits en 2016 : simplifier le régime de police des manifestations sportives, progresser dans la dématérialisation des demandes de subventions du CNDS ou encore simplifier les jurys et l’habilitation des formations aux diplômes d’État dans les domaines de la jeunesse et des sports. Enfin, accompagner le mouvement sportif dans son adaptation à la nouvelle organisation territoriale de la République. Le code du sport pose un principe général de concordance territoriale entre l’organisation administrative française et l’organisation fédérale. L’État devra donc accompagner, en 2016 et 2017, les démarches que les fédérations sportives engageront afin de faire coïncider le ressort territorial de leurs ligues ou comités régionaux avec celui des nouvelles régions.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p022-t496 pages=22 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -465,7 +467,7 @@ Les études réalisées par le ministère montrent que les personnes socialement
 ### INDICATEUR 1.1 Pratique sportive des publics prioritaires
 
 <!-- tableau id=p024-t354 pages=24 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -507,7 +509,7 @@ A la date du 30 juillet 2015, 110 fédérations sur 114 ont répondu au recensem
 ### INDICATEUR 1.2 Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p025-t656 pages=25-26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,7 +569,7 @@ Les prévisions pour 2015, 2016 et 2017 se basent sur une progression régulièr
 ### INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p027-t468 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,7 +607,7 @@ La décomposition du réalisé 2014 est la suivante :
 ### INDICATEUR 2.2 Indépendance financière des fédérations sportives
 
 <!-- tableau id=p028-t355 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,7 +635,7 @@ Le sport de compétition mondiale est l’objet d’une concurrence toujours plu
 ### INDICATEUR 3.1 Rang sportif de la France
 
 <!-- tableau id=p029-t530 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2016 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,7 +658,7 @@ Sous-indicateur 3.1.2 : le mode de calcul est basé sur la méthode universelle 
 #### Sous-indicateur 3.1.1 « apprécié à partir des résultats des finalistes aux Jeux Olympiques hiver +été » :
 
 <!-- tableau id=p030-t418 pages=30 -->
-Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2014 est la suivante :
+- **Titre** : Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2014 est la suivante :
 
 | Rang | Pays | Londres 2012 | Sotchi 2014 | Cumul indice POP |
 | --- | --- | --- | --- | --- |
@@ -704,7 +706,7 @@ Au regard des critères économiques et démographiques, notre pays occupe une p
 ### INDICATEUR 3.2 Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p032-t181 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -733,7 +735,7 @@ L’État met en place une réglementation, ainsi que des actions d’informatio
 ### INDICATEUR 4.1 Proportion de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p033-t368 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,7 +759,7 @@ Le taux de sportifs de haut niveau (SHN) ayant bénéficié d’un suivi médica
 ### INDICATEUR 4.2 Nombre de contrôles hors compétition / nombre total de contrôles
 
 <!-- tableau id=p034-t268 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -790,7 +792,7 @@ Une des principales finalités des formations professionnelles dans le champ du 
 ### INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p035-t330 pages=35 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -829,10 +831,8 @@ Les prévisions actualisées pour 2015, pour 2016 et 2017 ont été revues et r�
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p037-t255 pages=37 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -843,10 +843,8 @@ Les prévisions actualisées pour 2015, pour 2016 et 2017 ont été revues et r�
 | Total | 60 009 021 | 9 809 600 | 153 387 644 | 650 000 | 223 856 265 | 19 505 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t444 pages=37 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -862,10 +860,8 @@ Les prévisions actualisées pour 2015, pour 2016 et 2017 ont été revues et r�
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -876,10 +872,8 @@ Les prévisions actualisées pour 2015, pour 2016 et 2017 ont été revues et r�
 | Total | 114 837 612 | 6 988 000 | 97 201 375 | 0 | 219 026 987 | 19 525 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t444 pages=38 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -893,10 +887,8 @@ Les prévisions actualisées pour 2015, pour 2016 et 2017 ont été revues et r�
 <!-- p. 39 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 39 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p039-t237 pages=39 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -926,10 +918,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
-
-<!-- tableau id=p040-t290 pages=40 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+<!-- tableau id=p040-t290 pages=40 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -950,10 +941,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t224 pages=41 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,7 +991,7 @@ Les montants présentés ci-après par action intègrent ces transferts.
 Le seul partenariat public privé (PPP) du programme 219 concerne l’opérateur INSEP.
 
 <!-- tableau id=p042-t428 pages=42 -->
-Opération Acteur public Pouvoir adjudicateur Type de contrat Partenaire Date de signature Contrat de PPP INSEP Etat Ministère chargé des sports Contrat de partenariat Sport Partenariat 21/12/2006
+- **Titre** : Opération Acteur public Pouvoir adjudicateur Type de contrat Partenaire Date de signature Contrat de PPP INSEP Etat Ministère chargé des sports Contrat de partenariat Sport Partenariat 21/12/2006
 
 | Opération | Année de livraison | Investissement (M€ TTC) incluant dédit | Dont État | Dont opérateurs et agences | Dont collectivité s locales | Dont administrations de sécurité sociale | Dont Europe (FEDER) | Dédit (M€ TTC) | Montant de la cession Dailly (M€ TTC) | Loyers moyens (M€ TTC) | Nombre d’années |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1013,7 +1002,9 @@ Opération Acteur public Pouvoir adjudicateur Type de contrat Partenaire Date de
 
 Ce PPP, signé le 21 décembre 2006 par l’État et le groupement Sport Partenariat (à hauteur de 12 % pour Vinci Construction France et 88 % pour Barclays Infrastructure Funds au 1er octobre 2011), est entré en vigueur le 9 janvier 2007 pour une durée de trente ans. Ce contrat porte sur le financement, la conception, la réhabilitation et l’exploitation technique de la partie Nord de l’Institut national du sport, de l’expertise et de la performance (INSEP) ainsi que sur la maintenance/service, la gestion partielle des bâtiments et la gestion des espaces extérieurs de l’ensemble du site de l’INSEP. Le loyer correspondant est financé sur le programme « Sport ». Le deuxie tableau ci-dessus présente un bilan de l’opération en termes de durée de contrat, d’investissement et de loyers moyens, le coût complet pour l’État étant de 384 M€ (en euros courants) sur l’ensemble de la période. Le montant des loyers moyens indiqué correspond au coût annuel moyen, tous loyers confondus (L1 – investissement et financement, L2, L3 et L4 – fonctionnement). Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne «années antérieures» comprend les dépenses réalisées des années 2006 à 2014. A noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit (cf. texte ci-après).
 
-<!-- tableau id=p042-t697 pages=42 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p042-t697 pages=42 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | 2015 | 2016 | 2017 | 2018 | 2019 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 83,4 | 0,3 | 0 | 0 | 0 | 15 | 98,7 |
@@ -1071,7 +1062,7 @@ En 2014 a été signé l'avenant n° 11 relatif aux modifications et extensions 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p044-t425 pages=44 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1080,7 +1071,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p044-t527 pages=44 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,10 +1091,9 @@ Saumur. Cette subvention a été intégralement versée à l’établissement d�
 
 Dans le cadre de la future génération des CPER 2015-2020, il est prévu le financement par le CNDS, pour le compte de l’Etat, d’un complexe sportif, de recherche et de formation destiné à accueillir le centre de ressources, d’expertise et de performances sportives (CREPS) des Pays de la Loire. Ce projet sera aidé par le CNDS à hauteur de 15% de la dépense subventionnable et dans la limite d’un montant prévisionnel maximum de 5,5 M€. Une convention d’attribution de subvention organisera l’échéancier de paiement.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p045-t242 pages=45 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p045-t242 pages=45 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -1141,20 +1131,16 @@ A noter que deux subventions sont toujours versées à des opérateurs rattaché
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p047-t187 pages=47 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 67 394 573 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 +reports 2014 vers 2015 +prévision de FDC et ADP +décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance +décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 243 046 689 | CP LFI 2015 +reports 2014 vers 2015 +prévision de FDC et ADP +décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance +décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 254 683 293 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 55 757 959 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p047-t341 pages=47 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1166,10 +1152,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 250 542 121 4 856 668 2 186 474 41 533 961
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p047-t564 pages=47 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -1198,10 +1182,8 @@ Les clés d’ouverture des crédits de paiement sur AE 2015 indiquées dans l�
 
 ACTION N° 01 3,4 %
 
-### Promotion du sport pour le plus grand nombre
-
 <!-- tableau id=p049-t222 pages=49 -->
-Promotion du sport pour le plus grand nombre
+- **Titre** : Promotion du sport pour le plus grand nombre
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1232,10 +1214,8 @@ L’action 1 du programme « Sport » contribue au sport pour tous par :
 
 - le ministère chargé des sports mène également une politique de développement du sport santé, via notamment le renforcement du pôle ressources national « sport, santé, bien-être » (dans le cadre de l'action 3 du programme 219 - « prévention par le sport et protection des sportifs »), et de développement maîtrisé des sports de nature.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t386 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1315,10 +1295,8 @@ L'ensemble de ces dispositifs d'intervention constitue des transferts aux autres
 
 ACTION N° 02 75,8 %
 
-### Développement du sport de haut niveau
-
 <!-- tableau id=p052-t327 pages=52 -->
-Développement du sport de haut niveau
+- **Titre** : Développement du sport de haut niveau
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1357,10 +1335,8 @@ S’agissant de la retraite des sportifs de haut niveau, instaurée par la loi d
 
 Fait nouveau en 2016, la couverture des accidents du travail et maladies professionnelles est financée par des crédits spécifiques : le gouvernement honore ainsi l’engagement pris lors de l’examen en 1 ère lecture à l’Assemblée nationale de la proposition de loi relative au statut du sportif de haut niveau.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p053-t393 pages=53 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1470,10 +1446,8 @@ Pointe-à-Pitre. Cette enveloppe sera abondée courant 2016 du montant du fonds 
 
 Une partie de ces travaux est susceptible d’être confiée aux établissements eux-mêmes : la dépense est dans ce cas imputée en gestion sur le titre 7 « Dépenses d’opérations financières » / catégorie 72 « Dotations en fonds propres » (cf. infra).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p056-t344 pages=56 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1590,10 +1564,8 @@ Une dotation de 0,65 M€ (en AE = CP) est prévue pour des opérations d’inve
 
 ACTION N° 03 8,4 %
 
-### Prévention par le sport et protection des sportifs
-
 <!-- tableau id=p059-t164 pages=59 -->
-Prévention par le sport et protection des sportifs
+- **Titre** : Prévention par le sport et protection des sportifs
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1642,10 +1614,8 @@ La création (par la loi n° 2006-405 du 5 avril 2006) de l’Agence française 
 
 La lutte contre le dopage ne peut en effet trouver sa pleine efficacité qu’au niveau international. Le ministère conduit une action déterminée en faveur d’une harmonisation des réglementations et pratiques de lutte contre le dopage au sein du Conseil de l’Europe, de l’UNESCO et de l’Union européenne, en relation avec l’Agence mondiale antidopage (AMA). A cet égard, la transposition du code mondial antidopage 2015 dans notre droit interne est en cours.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t519 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1713,10 +1683,8 @@ La contribution annuelle de la France au fonctionnement de l’Agence mondiale a
 
 ACTION N° 04 12,5 %
 
-### Promotion des métiers du sport
-
 <!-- tableau id=p062-t411 pages=62 -->
-Promotion des métiers du sport
+- **Titre** : Promotion des métiers du sport
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1761,10 +1729,8 @@ Les contrats d’objectifs et de performance (COP) des établissements tiennent 
 
 Enfin, les DRJSCS habilitent l’ensemble des formations conduites sur le territoire permettant ainsi de garantir une certaine qualité de celles-ci.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t385 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1818,10 +1784,8 @@ Au total (y compris avec l'enveloppe indicative "Sauvadet" de 1,13 M€), la ré
 
 - 0,25 M€ pour l'INSEP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t516 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1854,10 +1818,9 @@ Ce dispositif constitue un transfert aux autres collectivités.
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p066-t210 pages=66 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p066-t210 pages=66 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1882,10 +1845,8 @@ Le CNDS, opérateur du programme, reste quant à lui financé par des taxes affe
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p067-t198 pages=67 -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT › CNDS - Centre national pour le développement du sport | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond › 24 24 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond › 0 0 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés › 0 0 | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1905,10 +1866,8 @@ DE FILE
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p067-t467 pages=67 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2000,7 +1959,7 @@ Dans le projet de loi de finances pour 2016, il est prévu que le CNDS participe
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p071-t194 pages=71 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2017,7 +1976,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p071-t380 pages=71 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2036,8 +1995,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p071-t608 pages=71 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p071-t608 pages=71 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2052,10 +2012,8 @@ dépréciations d’actifs.
 <!-- p. 72 -->
 <!-- entete-page: 72 Sport Programme n° 219 OPÉRATEURS PLF 2016 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p072-t138 pages=72 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2084,10 +2042,9 @@ L’ENSM contribue aussi à l'information et à la formation des agents publics 
 
 L’Institut français du cheval et de l’équitation (IFCE), sous double tutelle des ministères chargés de l’agriculture et des sports, est rattaché au programme 154 de la mission « Agriculture, pêche, alimentation, forêt et affaires rurales ». L’établissement couvre un champ d’intervention très large lié à la filière équine et à l’équitation. La subvention pour charges de service public du ministère chargé des sports, est attribuée au titre des missions qui lui sont dévolues dans les champs du sport de haut niveau, de l’art équestre (Cadre noir de Saumur) et de la formation dans le domaine du sport. Le contrat d’objectifs et de performance pluriannuel de l’établissement a été renouvelé le 11 décembre 2014 pour la période 2014-2017. Il tire les conséquences de l’arrêt de l’étalonnage public, métier de base des ex-haras nationaux, et s’articule autour de trois grands axes : la performance économique, environnementale et sociale des différentes activités qui composent la filière équine ; la capacité à trouver un nouvel équilibre relationnel entre les acteurs, compte tenu de la modification profonde du rôle de l'Etat et le rayonnement de la Nation par sa performance sportive et la valorisation de son patrimoine.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p073-t416 pages=73 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p073-t416 pages=73 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2106,7 +2063,7 @@ Périmètre : ENSM +ENVSN (les 7,99 M€ prévus par le programme 219 pour l’I
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p074-t154 pages=74 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2123,7 +2080,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p074-t342 pages=74 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2144,8 +2101,9 @@ La notification initiale de la subvention pour charges de service public au titr
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p074-t606 pages=74 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p074-t606 pages=74 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2160,10 +2118,8 @@ Périmètre : ENSM +ENVSN (IFCE non inclus) Dépenses de fonctionnement = 7939 K
 <!-- p. 75 -->
 <!-- entete-page: PLF 2016 OPÉRATEURS Programme n° 219 Sport 75 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p075-t138 pages=75 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2195,10 +2151,9 @@ Un nouveau contrat d’objectifs et de performance pour la période 2015-2017 a 
 
 Enfin, l’année 2016 sera particulièrement consacrée à la préparation des jeux olympiques et paralympiques de Rio et à la consolidation du réseau « Grand INSEP », dispositif piloté par l’INSEP dont l’ambition est de valoriser et d’optimiser les ressources existantes dans les établissements du ministère et autres structures concernées implantées sur l’ensemble du territoire, au bénéfice des sportifs de haut niveau.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p076-t282 pages=76 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p076-t282 pages=76 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,7 +2174,7 @@ Pour 2016, la subvention pour charges de services publics de l’INSEP a été m
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p077-t154 pages=77 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2236,7 +2191,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p077-t342 pages=77 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2257,8 +2212,9 @@ La notification initiale de la subvention pour charges de service public au titr
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p077-t680 pages=77 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p077-t680 pages=77 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2280,10 +2236,8 @@ La ventilation des dépenses par destination s’appuie sur les règles définie
 
 - dépenses d’investissement : 81 % pour le sport de haut niveau, 7 % pour la formation, 5 % pour la recherche et 7 % pour la logistique/organisation de manifestations. Pour mémoire, il est rappelé que les fonctions logistiques (sécurité, maintenance, restauration, hébergement) sont externalisées dans le cadre du contrat de partenariat public privé dont le loyer n’est pas imputé au budget de l’établissement. L’investissement sur le budget de l’établissement, au titre de 2015, s’inscrit dans le cadre d’un plan pluriannuel d’investissement (PPI) 2014-2018 qui concerne pour 62% des travaux dans les bâtiments et installations sportives et, pour le solde, des investissements en informatique, matériel de recherche et médical, matériel sportif,...
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p078-t324 pages=78 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2326,10 +2280,9 @@ Pour 2016, et au-delà de ses activités classiques, le MNS va organiser plusieu
 
 La directrice générale a été destinataire d’une nouvelle lettre de mission datée du 7 mai 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p079-t418 pages=79 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p079-t418 pages=79 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2344,7 +2297,7 @@ La subvention pour charges de service public attribuée au musée à partir du p
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p079-t660 pages=79 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2364,7 +2317,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 80 Sport Programme n° 219 OPÉRATEURS PLF 2016 -->
 
 <!-- tableau id=p080-t144 pages=80 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2387,8 +2340,9 @@ L’année 2014 étant la dernière année de financement des travaux d’aména
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p080-t438 pages=80 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p080-t438 pages=80 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2406,10 +2360,8 @@ Les dotations aux amortissements (100 K€ au BI 2015) ne sont pas reprises dans
 
 La ventilation par destination des dépenses a évolué en 2015 pour s’adapter au nouveau fonctionnement du MNS. En excluant les fonctions supports, le poste de dépense le plus élevé concerne l’organisation d’expositions temporaires, ce qui illustre parfaitement la volonté du MNS de développer cet aspect afin d’accroître sa fréquentation et sa notoriété.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p080-t679 pages=80 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2497,7 +2449,7 @@ L’agence française du programme européen Erasmus +France Jeunesse&Sport, l�
 ### INDICATEUR 1.1 Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
 <!-- tableau id=p085-t171 pages=85 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2519,7 +2471,7 @@ Parmi les jeunes en service civique en 2014, les données montrent une légère 
 ### INDICATEUR 1.2 Proportion des volontaires satisfaits de leur mission de service civique
 
 <!-- tableau id=p085-t537 pages=85 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2544,7 +2496,7 @@ En 2013, 3 485 volontaires avaient répondu à l’enquête (soit 17 % du panel)
 ### INDICATEUR 1.3 Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence française du Programme européen "Jeunesse en action" (AFPEJA) ou ERASMUS +jeunesse
 
 <!-- tableau id=p086-t207 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2573,7 +2525,7 @@ Par ailleurs, faciliter la contribution des bénévoles à la mise en œuvre du 
 ### INDICATEUR 2.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p087-t183 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2619,7 +2571,7 @@ Les sous-indicateurs 3.1.2 et 3.1.3 mesurent le rapport entre le nombre de contr
 ### INDICATEUR 3.1 Rapport entre le nombre de contrôles effectuées et le nombre d'accueils
 
 <!-- tableau id=p088-t257 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2647,10 +2599,8 @@ S’agissant des contrôles effectués sur les accueils périscolaires, la gén�
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p089-t255 pages=89 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2660,10 +2610,8 @@ S’agissant des contrôles effectués sur les accueils périscolaires, la gén�
 | Total | 303 287 403 | 87 777 649 | 391 065 052 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t416 pages=89 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2678,10 +2626,8 @@ S’agissant des contrôles effectués sur les accueils périscolaires, la gén�
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p090-t255 pages=90 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -2691,10 +2637,8 @@ S’agissant des contrôles effectués sur les accueils périscolaires, la gén�
 | Total | 152 909 183 | 84 277 869 | 237 187 052 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p090-t416 pages=90 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -2707,10 +2651,8 @@ S’agissant des contrôles effectués sur les accueils périscolaires, la gén�
 <!-- p. 91 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 91 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p091-t237 pages=91 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -2732,10 +2674,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
-
-<!-- tableau id=p092-t352 pages=92-93 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
+<!-- tableau id=p092-t352 pages=92-93 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -2770,10 +2711,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
 <!-- p. 94 -->
 <!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p094-t160 pages=94 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p094-t160 pages=94 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -2786,10 +2726,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p095-t224 pages=95 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2824,10 +2762,9 @@ La structure interne du programme a été légèrement modifiée en 2016.En effe
 
 Les crédits du programme 163 progressent à périmètre constant de 159 M€ (+69 %) par rapport à la LFI 2015 (hors réserves parlementaires) et de 118 M€ (+44 %) par rapport à l’annuité 2016 de la LPFP. Cette augmentation résulte pour l’essentiel du développement du service civique. En 2016, 110 000 jeunes seront engagés dans une mission de service civique contre 70 000 en 2015 (chiffres prévisionnels). Par ailleurs, à l’issue du comité interministériel du 6 mars 2015 consacrée à l’égalité et la citoyenneté (CIEC) il a été décidé de mobiliser des moyens supplémentaires afin de poursuivre les actions entreprises en 2015 en matière d’éducation populaire et de soutenir le mouvement associatif au profit des habitants des territoires fragiles. Ces moyens s’élèvent à 11,14 M€ pour 2016. Enfin, afin de contribuer à l’objectif gouvernemental de rétablissement des comptes publics, les autres dépenses du programme (à l’exception du FONJEP et de l’Institut National de la Jeunesse et de l’Éducation Populaire (INJEP) du fait de sa restructuration au 1er janvier 2016) ont été diminuées de 2 M€.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p096-t552 pages=96 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p096-t552 pages=96 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -2844,20 +2781,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p097-t187 pages=97 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 2 066 930 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 +reports 2014 vers 2015 +prévision de FDC et ADP +décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance +décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 294 649 974 | CP LFI 2015 +reports 2014 vers 2015 +prévision de FDC et ADP +décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance +décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 296 660 990 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 195 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p097-t341 pages=97 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2869,10 +2802,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 391 065 052 195 000 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p097-t564 pages=97 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -2888,10 +2819,8 @@ Le programme 163 comprenant dans sa quasi-totalité des crédits de titre 6, il 
 
 ACTION N° 01 5,0 %
 
-### Développement de la vie associative
-
 <!-- tableau id=p098-t222 pages=98 -->
-Développement de la vie associative
+- **Titre** : Développement de la vie associative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2901,10 +2830,8 @@ Développement de la vie associative
 
 Le développement de la vie associative et de l’engagement citoyen est fondamental : ce sont les piliers de la cohésion sociale. Le ministère chargé de la jeunesse et de la vie associative se fixe comme priorité d’aider les associations à porter leur projet associatif. L’État labellise, habilite, dispense un conseil expert, accompagne, contrôle et évalue l’action des associations. Au niveau national, il apporte un appui aux têtes de réseaux et coordinations, ainsi qu’à la structuration du tissu associatif. Au niveau local, il aide les projets portés par des organismes agréés de jeunesse et d’éducation populaire et favorise l’émergence de projets ou d’activités au service de la population et répondant aux enjeux territoriaux dans une logique de développement de la vie associative locale. Enfin, l’État soutient les dirigeants bénévoles dans leurs tâches et démarches administratives et encourage les actions de formation organisées par les associations à destination de l’ensemble de leurs bénévoles ou de leurs responsables d’activités. Les crédits nécessaires à ces différentes interventions sont inscrits à l’action 1.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p098-t494 pages=98 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2942,10 +2869,8 @@ Le ministère apporte également une aide au secteur associatif à travers des s
 
 ACTION N° 02 17,9 %
 
-### Actions en faveur de la jeunesse et de l'éducation populaire
-
 <!-- tableau id=p099-t568 pages=99 -->
-Actions en faveur de la jeunesse et de l'éducation populaire
+- **Titre** : Actions en faveur de la jeunesse et de l'éducation populaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2970,10 +2895,8 @@ Cette action vise à permettre aux associations agréées de disposer de structu
 
 Les crédits nécessaires à la réalisation de ces actions en faveur de la jeunesse et de l’éducation populaire sont inscrits à l’action2.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p100-t498 pages=100 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3037,10 +2960,8 @@ Les dépenses de soutien aux activités JEP sont inscrites en titre 3.
 
 ACTION N° 04 77,1 %
 
-### Développement du service civique
-
 <!-- tableau id=p102-t492 pages=102 -->
-Développement du service civique
+- **Titre** : Développement du service civique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3059,10 +2980,8 @@ Institué par la loi du 10 mars 2010 et mis en œuvre par l’Agence du service 
 
 C’est une structure dédiée, l’Agence du service civique (ASC), qui met en œuvre le dispositif du service civique. Organisme de gestion, d’animation et de communication, l’Agence s’appuie sur le réseau des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) et des directions départementales de la cohésion sociale (DDCS) ou directions départementales de la cohésion sociale et de la protection des populations (DDCSPP).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p103-t226 pages=103 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3080,10 +2999,9 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » du pro
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p104-t210 pages=104 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p104-t210 pages=104 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3109,10 +3027,8 @@ La subvention pour charges de service public destinée au financement de l’ASC
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p104-t664 pages=104 -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3145,10 +3061,8 @@ Par ailleurs, le plafond d’emplois de l’ASC pour l’année 2016 est augment
 
 Au total, l’ASC disposera donc en 2016 de 71 ETPT se décomposant en 41 ETPT sous plafond (17+15+9) et 30 ETPT hors plafond, dont 3 contrats aidés (3+27).
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p105-t477 pages=105 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2014 (1) | LFI 2015 (3) | PLF 2016 |
 | --- | --- | --- | --- |
@@ -3163,10 +3077,8 @@ En 2016, 4 ETPT sont mis à disposition de l’agence du service civique-agence 
 <!-- p. 106 -->
 <!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2016 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p106-t150 pages=106 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -3237,10 +3149,9 @@ Les actions de l’agence se déclinent en cinq axes :
 
 Les crédits attribués par la Commission européenne à la France au titre de l’année 2016 sont estimés à 14,76 M€. Les crédits issus du programme 163 destinés au fonctionnement de l’agence Erasmus+Jeunesse&Sport s’élèvent à 1,2 M€.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p108-t372 pages=108 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p108-t372 pages=108 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3254,7 +3165,7 @@ La subvention pour charge de service public attribuée en 2016 à l’agence du 
 ### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p108-t614 pages=108 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3274,7 +3185,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2016 OPÉRATEURS Jeunesse et vie associative Programme n° 163 109 -->
 
 <!-- tableau id=p109-t130 pages=109 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3299,8 +3210,9 @@ Par conséquent, et compte tenu des investissements (52 400 €) et après neutr
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p109-t524 pages=109 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p109-t524 pages=109 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3326,10 +3238,8 @@ La ventilation des dépenses par destination se répartit de la manière suivant
 
 Les dépenses relatives à l’indemnisation des volontaires et des structures d’accueil ainsi qu’à la formation civique et citoyenne (224,7 M€), représentent 96,4 % des dépenses constatées.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p110-t176 pages=110 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |

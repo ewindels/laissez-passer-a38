@@ -173,10 +173,8 @@ Les dépenses fiscales de la mission sont relatives au seul programme 169 et por
 
 ##### 1 - Présentation générale de la programmation et de l’exécution des crédits :
 
-###### Aperçu général de l’exécution en AE et en CP
-
 <!-- tableau id=p009-t351 pages=9 -->
-Aperçu général de l’exécution en AE et en CP
+- **Titre** : Aperçu général de l’exécution en AE et en CP
 
 | Programmes | Programmes | Programmes | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -217,7 +215,7 @@ Les tableaux ci-après montrent l’évolution des crédits entre 2010 et 2011, 
 <!-- entete-page: MISSION ANCIENS COMBATTANTS 11 -->
 
 <!-- tableau id=p011-t201 pages=11 -->
-Comparaison 2010/2011 - autorisations d'engagements
+- **Titre** : Comparaison 2010/2011 - autorisations d'engagements
 
 | AE | Prévision 2010 (LFI) | Exécution 2010 | Prévision 2011 (LFI) | Exécution 2011 | variation prévision 2010/2011 | variation exécution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -228,7 +226,7 @@ Comparaison 2010/2011 - autorisations d'engagements
 <!-- /tableau -->
 
 <!-- tableau id=p011-t318 pages=11 -->
-Comparaison 2010/2011 - crédits de paiement
+- **Titre** : Comparaison 2010/2011 - crédits de paiement
 
 | CP | Prévision 2010 (LFI) | Exécution 2010 | Prévision 2011 (LFI) | Exécution 2011 | variation prévision 2010/2011 | Variation exécution 2011/2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -277,7 +275,7 @@ Dans le cadre de cette réforme, il a été prévu de supprimer 845 emplois en s
 <!-- entete-page: MISSION ANCIENS COMBATTANTS 13 -->
 
 <!-- tableau id=p013-t196 pages=13 -->
-Tableau n°4 : Impact budgétaire de la réforme
+- **Titre** : Tableau n°4 : Impact budgétaire de la réforme
 
 | PLF 2011 › ETPT | PLF 2011 › Ressources budgétaires | PLF 2012 › ETPT | PLF 2012 › Ressources budgétaires | Evolution › ETPT | Evolution › Ressources budgétaires |
 | --- | --- | --- | --- | --- | --- |
@@ -521,10 +519,8 @@ assurant la soutenabilité du programme ;
 
 statistiques ci-après : Indemnisation des victimes de spoliations : Depuis octobre 2000, début de l’indemnisation, 20 537 dossiers ont été transmis, 19 238 proposent une indemnisation, 1 299 dossiers portent rejet ou désistement. 19 140 recommandations ont été traitées, avec, compte tenu des partages successoraux, 42 039 bénéficiaires.
 
-###### Indemnisation des victimes de spoliation depuis 2000
-
 <!-- tableau id=p022-t504 pages=22 -->
-Indemnisation des victimes de spoliation depuis 2000
+- **Titre** : Indemnisation des victimes de spoliation depuis 2000
 
 |  | Nombre de recommandations traitées pour lesquelles une décision positive a été prise par le Premier ministre | Nombre de bénéficiaires indemnisés |
 | --- | --- | --- |
@@ -551,10 +547,8 @@ Le nombre de dossiers est en nette réduction.
 
 persécutions antisémites, 17 533 demandes ont été enregistrées depuis 2000, conduisant à 13 520 décisions d’indemnisation et à 680 rejets. Sur l’ensemble des bénéficiaires, 6 568 ont demandé à recevoir une aide financière sous la forme d’un capital (49 %) et 6 952 sous la forme d’une rente mensuelle (61 %). Indemnisation des orphelins de parents victimes de persécutions
 
-###### antisémites
-
 <!-- tableau id=p023-t310 pages=23 -->
-antisémites
+- **Titre** : antisémites
 
 |  | Nombre de bénéficiaires |
 | --- | --- |
@@ -581,10 +575,8 @@ Les 32 649 demandes ont conduit à 22 012 décisions d’indemnisation et à 2 0
 
 ###### Indemnisation des orphelins de parents victimes d‘actes de
 
-###### barbarie
-
 <!-- tableau id=p023-t607 pages=23-24 -->
-barbarie
+- **Titre** : barbarie
 
 |  | Nombre de bénéficiaires |
 | --- | --- |
@@ -687,10 +679,8 @@ d'effectifs de la LFI 2010 ;
 <!-- p. 27 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS 27 -->
 
-###### Consommation d’emploi sur la mission
-
 <!-- tableau id=p027-t191 pages=27 -->
-Consommation d’emploi sur la mission
+- **Titre** : Consommation d’emploi sur la mission
 
 | Mission | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -711,7 +701,7 @@ Pour les programmes 167 et 169 les dépenses de titre 2 sont détaillées ci-apr
 ###### Dépenses de titre 2 – programmes 167 et 169
 
 <!-- tableau id=p027-t566 pages=27 -->
-En M€
+- **Titre** : En M€
 
 |  | LFI | Mouvements administratif s en gestion | Crédits ouverts | exécution 2011 | crédits non consommés | taux d'exécution crédits ouverts |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +729,8 @@ indicateur 1 : le taux de satisfaction de l’usager de la JDC qui mesure égale
 
 indicateur 2 : Le coût moyen par participant apprécie l’efficience de l’activité JDC et tient compte de l’ensemble des dépenses, y compris celles désormais réalisées par les groupements de soutien des bases de défense pour les prestations d’administration générale et le soutien au titre de l’organisation de la JDC.
 
-###### Objectifs et indicateurs du programme 167
-
 <!-- tableau id=p028-t500 pages=28 -->
-Objectifs et indicateurs du programme 167
+- **Titre** : Objectifs et indicateurs du programme 167
 
 | Mission Anciens combattants, mémoire et liens avec la nation | Mission Anciens combattants, mémoire et liens avec la nation |
 | --- | --- |
@@ -778,10 +766,8 @@ Le programme 169 qui est le « pivot » de la mission avec plus de 3 milliards d
 
 La structuration de ses objectifs et indicateurs avait été simplifiée en 2010 et n’a pas été modifiée depuis. Elle apparaît sur le tableau ci-après :
 
-###### Objectifs et indicateurs du programme 169
-
 <!-- tableau id=p030-t233 pages=30 -->
-Objectifs et indicateurs du programme 169
+- **Titre** : Objectifs et indicateurs du programme 169
 
 | Programme 169-Reconnaissance et réparation en faveur du monde combattant | Programme 169-Reconnaissance et réparation en faveur du monde combattant |
 | --- | --- |
@@ -858,10 +844,8 @@ Les cibles devront faire l’objet d’une nouvelle étude pour être fixées à
 
 <!-- p. 34 -->
 
-###### Objectifs et indicateurs – programme 167
-
 <!-- tableau id=p034-t191 pages=34 -->
-Objectifs et indicateurs – programme 167
+- **Titre** : Objectifs et indicateurs – programme 167
 
 | Objectif › Sensibiliser chaque classe d’âge à l’esprit de défense par une JDC de qualité et pour | Indicateur › N° | Indicateur › Intitulé › Taux de satisfaction de | Cibles › 2009 | Cibles › 2010 | Cibles › 2011 | Résultats › 2009 | Résultats › 2010 | Résultats › 2011* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -878,10 +862,8 @@ Objectifs et indicateurs – programme 167
 
 Programme 169 : Les objectifs affichés en termes de cibles comparés aux résultats atteints pour chaque indicateur (et sous-indicateur) apparaissent sur le tableau ci-après :
 
-###### Objectifs en indicateurs – programme 169
-
 <!-- tableau id=p035-t234 pages=35 -->
-Objectifs en indicateurs – programme 169
+- **Titre** : Objectifs en indicateurs – programme 169
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2009 | Cibles › 2010 | Cibles › 2011 | Résultats › 2009 | Résultats › 2010 | Résultats › 2011* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -908,10 +890,8 @@ Les résultats des objectifs 1,2 et 4 sont légèrement supérieurs ou égaux à
 
 Programme 158 : Les objectifs comparés aux résultats figurent dans le tableau ci-après :
 
-###### Cibles et résultats du programme 158
-
 <!-- tableau id=p036-t575 pages=36 -->
-Cibles et résultats du programme 158
+- **Titre** : Cibles et résultats du programme 158
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2009 | Cibles › 2010 | Cibles › 2011 | Résultats › 2009 | Résultats › 2010 | Résultats › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,10 +944,8 @@ Le seul indicateur du programme 158, ne couvre que 18 % des crédits et n’est 
 
 Globalement, la loi de programmation des finances publiques du 9 février 2009 pour 2009 - 2011 prévoyait pour la mission une baisse des crédits en valeur sur trois ans, sous l’effet conjugué de la réduction du nombre des pensionnés et de la rationalisation des services de l’ONAC.
 
-###### Ecart avec l’exécution du budget triennal 2009-2011 (AE)
-
 <!-- tableau id=p038-t375 pages=38 -->
-Ecart avec l’exécution du budget triennal 2009-2011 (AE)
+- **Titre** : Ecart avec l’exécution du budget triennal 2009-2011 (AE)
 
 | Mission Anciens combattants, mémoires et liens avec la nation › En Md€ | Autorisations d’engagement (AE) › 2009 | Autorisations d’engagement (AE) › 2010 | Autorisations d’engagement (AE) › 2011 |
 | --- | --- | --- | --- |
@@ -978,10 +956,8 @@ Ecart avec l’exécution du budget triennal 2009-2011 (AE)
 | Ecart cumulé 2009-2011 - dépenses |  |  | -215 462 301 |
 <!-- /tableau -->
 
-###### Ecart avec l’exécution du budget triennal 2009-2011 (CP)
-
 <!-- tableau id=p038-t601 pages=38 -->
-Ecart avec l’exécution du budget triennal 2009-2011 (CP)
+- **Titre** : Ecart avec l’exécution du budget triennal 2009-2011 (CP)
 
 | Mission Anciens combattants, mémoires et liens avec la nation › En Md€ | Crédits de paiement (CP) › 2009 | Crédits de paiement (CP) › 2010 | Crédits de paiement (CP) › 2011 |
 | --- | --- | --- | --- |
@@ -1006,7 +982,7 @@ mission 3 342 062 701 3 314 146 403 3 036 486 702
 Ecart cumulé 2009-
 
 <!-- tableau id=p039-t272 pages=39 -->
-2011 - dépenses -216 461 104
+- **Titre** : 2011 - dépenses -216 461 104
 
 | En crédits de paiement, on observe une baisse de plus de 3,7 % crédits ouverts. Mission Anciens combattants, mémoires et liens avec la nation | Contribution à l’écart entre prévisions et exécutions en dépenses (CP) 2009 › en M€ | Contribution à l’écart entre prévisions et exécutions en dépenses (CP) 2009 › en % | Contribution à l’écart entre prévisions et exécutions en dépenses (CP) 2010 › en M€ | Contribution à l’écart entre prévisions et exécutions en dépenses (CP) 2010 › en % | Contribution à l’écart entre prévisions et exécutions en dépenses (CP) 2011 › en M € | Contribution à l’écart entre prévisions et exécutions en dépenses (CP) 2011 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1020,10 +996,8 @@ Ecart cumulé 2009-
 
 La loi de programmation des finances publiques du 28 décembre 2010 a arrêté un nouveau triennal pour les années 2011-2013. Le tableau montre l’écart entre l’exécution des dépenses (en CP) de l’exercice 2011 et la prévision en CP du budget triennal :
 
-###### Ecart avec l’exécution du budget triennal 2011-2013
-
 <!-- tableau id=p039-t622 pages=39 -->
-Ecart avec l’exécution du budget triennal 2011-2013
+- **Titre** : Ecart avec l’exécution du budget triennal 2011-2013
 
 | Mission Anciens combattants, mémoires et liens avec la nation | Crédits de paiement (CP) › 2011 | Crédits de paiement (CP) › 2012 | Crédits de paiement (CP) › 2013 |
 | --- | --- | --- | --- |
@@ -1048,10 +1022,8 @@ Il a été consommé moins de crédits que prévu avec un écart négatif de pr�
 
 L’actualisation des échéanciers de paiements des engagements antérieurs à 2012 repose sur les données provisoires du début de la gestion 2012 (le programme 158 est peu concerné).
 
-###### Les restes à payer – Programmes 167 et 169
-
 <!-- tableau id=p040-t529 pages=40 -->
-Les restes à payer – Programmes 167 et 169
+- **Titre** : Les restes à payer – Programmes 167 et 169
 
 |  | Reste à payer au 31/12/2011 | Paiements 2012 | Paieme nts 2013 | Paiements 2014 | Paiements ultérieurs |
 | --- | --- | --- | --- | --- | --- |
@@ -1162,10 +1134,8 @@ L’évolution des subventions aux opérateurs de la mission depuis 2007 est ret
 
 ###### Evolution des subventions aux opérateurs (CP) – Périmètre courant
 
-###### (en M€)
-
 <!-- tableau id=p045-t276 pages=45 -->
-(en M€)
+- **Titre** : (en M€)
 
 | Tous opérateurs de la mission | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1174,10 +1144,8 @@ L’évolution des subventions aux opérateurs de la mission depuis 2007 est ret
 | Total | 59,82 | 67,67 | 69,62 | 94,74 | 96,32 | 61 % |
 <!-- /tableau -->
 
-###### Evolution des subventions (CP) – Périmètre constant (en M€)
-
 <!-- tableau id=p045-t432 pages=45 -->
-Evolution des subventions (CP) – Périmètre constant (en M€)
+- **Titre** : Evolution des subventions (CP) – Périmètre constant (en M€)
 
 | Tous opérateurs de la mission | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1263,7 +1231,7 @@ L F I 2 0 1 1 ( C P ) L F I 2 0 1 1 ( A E )
 a n c ie n s combattants
 
 <!-- tableau id=p050-t215 pages=50 -->
-a n c ie n s combattants
+- **Titre** : a n c ie n s combattants
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1450,7 +1418,7 @@ Total mission (hors programme 158)
 Programme 158 – exécution (en euros)
 
 <!-- tableau id=p058-t231 pages=58 -->
-Programmation et exécution des crédits en 2011 - Autorisations d'engagement en €
+- **Titre** : Programmation et exécution des crédits en 2011 - Autorisations d'engagement en €
 
 | AE en € › Mission | LFI › Total | LFI › Dont titre 2 | Report s › Total | LFR (29 juillet, 19 septembre) › Total | Mouvements administratifs en gestion (transferts, virements, annulations) › Total | Crédits ouverts › Total | Exécution › Dont titre 2 | Exécution › Total | Crédits non consommés › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1458,7 +1426,7 @@ Programmation et exécution des crédits en 2011 - Autorisations d'engagement en
 <!-- /tableau -->
 
 <!-- tableau id=p058-t321 pages=58 -->
-Programmation et exécution des crédits en 2011 - Crédits de paiement en €
+- **Titre** : Programmation et exécution des crédits en 2011 - Crédits de paiement en €
 
 | CP en € › Mission | LFI › Total | LFI › Dont titre 2 | Reports › Total | LFR (29 juillet, 19 septembre) › Total | Mouvements administratifs en gestion (transferts, virements, annulations) › Total | Crédits ouverts › Total | Crédits ouverts › Dont titre 2 | Exécution › Total | Crédits non consommés › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1469,10 +1437,8 @@ Programmation et exécution des crédits en 2011 - Crédits de paiement en €
 
 MISSION ANCIENS COMBATTANTS 59
 
-#### Annexe 5 : Les dépenses fiscales du programme 169
-
 <!-- tableau id=p059-t207 pages=59 -->
-Annexe 5 : Les dépenses fiscales du programme 169
+- **Titre** : Annexe 5 : Les dépenses fiscales du programme 169
 
 | M€ | Libellé | Chiffrage pour 2008 | Chiffrage pour 2009 | Chiffrage pour 2010 | Chiffrage pour 2011 |
 | --- | --- | --- | --- | --- | --- |

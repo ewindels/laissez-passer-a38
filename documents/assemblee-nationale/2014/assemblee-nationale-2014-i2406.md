@@ -202,7 +202,7 @@ L’article L. 3211-7 du code général de la propriété des personnes publique
 La loi prévoyait, par ailleurs une modulation du taux de la décote en fonction de la catégorie de logement social et des circonstances locales tenant à la situation du marché foncier et immobilier. La seule obligation chiffrée concernait les logements financés en PLS, dont la « décote ne saurait excéder 50 % » (article L. 3211-7 du code général de la propriété des personnes publiques). Ce principe général a été traduit dans le décret par neuf fourchettes, en fonction du zonage A/B/C, de l’article R. 304-1 du code de la construction et de l’habitation, reflétant la tension sur le marché immobilier.
 
 <!-- tableau id=p009-t382 pages=9 -->
-TAUX DE DÉCOTE APPLICABLES DE DROIT
+- **Titre** : TAUX DE DÉCOTE APPLICABLES DE DROIT
 
 |  | Zone C | Zone B2 | Zones A et B1 |
 | --- | --- | --- | --- |
@@ -423,7 +423,7 @@ La méthode du compte à rebours elle-même paraît satisfaisante à condition q
 Toutefois, la méthode du compte à rebours n’est acceptable que si elle vient en sus des financements existants, là où les besoins sont forts et les ressources insuffisantes, et non en substitution systématique.  Il est donc nécessaire de bien prendre en compte les circonstances locales de chaque cession, qui sont parfois oubliées afin de regarder les aides existantes et les efforts réalisés par chaque acteur.
 
 <!-- tableau id=p020-t425 pages=20 -->
-Le tableau ci-dessous, réalisé par France Domaine, présente un cas type de compte à rebours :
+- **Titre** : Le tableau ci-dessous, réalisé par France Domaine, présente un cas type de compte à rebours :
 
 | DÉPENSES Ratios professionnels ou devis | RECETTES Prix de vente des charges foncières |
 | --- | --- |
@@ -747,7 +747,7 @@ Enfin, la loi du 18 janvier 2013 avait prévu d’exonérer de toutes obligation
 <!-- entete-page: — 39 — -->
 
 <!-- tableau id=p038-t116 pages=38 -->
-La combinaison de l’application de ces différents critères et les listes publiées par décret ont donné le résultat suivant :
+- **Titre** : La combinaison de l’application de ces différents critères et les listes publiées par décret ont donné le résultat suivant :
 
 |  |  |
 | --- | --- |
@@ -756,9 +756,9 @@ La combinaison de l’application de ces différents critères et les listes pub
 | dont nombre de communes ayant un objectif à 25 % | 759 |
 | dont nombre de communes ayant un objectif à 20 % | 370 |
 | Nombre de communes « isolées » soumises à l’article 55 de la loi SRU pour un taux de 20 % | 5 |
-<!-- /tableau -->
 
-Source : Ministère du logement, de l’égalité des territoires et de la ruralité
+- **Source** : Ministère du logement, de l’égalité des territoires et de la ruralité
+<!-- /tableau -->
 
 Comme initialement prévu au moment de l’examen de la loi, le nombre de communes soumises à l’article 55 de la loi SRU a donc augmenté. Il est en effet passé de 1 022 en 2012 à 1 129 en 2014 du fait de la loi du 18 janvier 2013 (+10,5 %). 759 communes ont vu leur objectif être relevé à 25 % de logements sociaux.
 
@@ -897,8 +897,9 @@ Une comparaison entre le produit des prélèvements en 2013 et en 2014 permet, p
 
 Le tableau ci-dessous présente de manière détaillée ce bilan comparé :
 
-<!-- tableau id=p047-t306 pages=47 unite="(en millions euros)" -->
-BILAN DES PRÉLÈVEMENTS 2013 ET 2014
+<!-- tableau id=p047-t306 pages=47 -->
+- **Titre** : BILAN DES PRÉLÈVEMENTS 2013 ET 2014
+- **Unité** : (en millions euros)
 
 |  | 2013 | 2014 |
 | --- | --- | --- |

@@ -75,7 +75,7 @@ Lecture : les entrées en formation CPF diminuent de 11 % entre 2024 et 2025, po
 Champ : France ; entrées en formation CPF.
 
 <!-- tableau id=p002-t020 feuille="Graphique 1" plage=A20:N21 -->
-Source : SI-CPF, extraction mars 2026, traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2026, traitement Dares.
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Evolution 2020-2021 (en %) | Evolution 2021-2022 (en %) | Evolution 2022-2023 (en %) | Evolution 2023-2024 (en %) | Evolution 2024-2025 (en %) | Evolution 2023-2025 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -85,25 +85,23 @@ Source : SI-CPF, extraction mars 2026, traitement Dares.
 # Tableau A en ligne
 
 <!-- tableau id=p003-t003 feuille="Tableau A en ligne" plage=A3:J7 -->
-Tableau A en ligne : Répartition et évolution des entrées en formation CPF selon le statut d'activité de la personne formée entre 2023 et 2025
+- **Titre** : Tableau A en ligne : Répartition et évolution des entrées en formation CPF selon le statut d'activité de la personne formée entre 2023 et 2025
 
 |  | Nombre d'entrées en formation › 2023 | Nombre d'entrées en formation › 2024 | Nombre d'entrées en formation › 2025 | Répartition des entrées en formation › 2023 | Répartition des entrées en formation › 2024 | Répartition des entrées en formation › 2025 | Evolutions (en %) › 2023-2024 | Evolutions (en %) › 2024-2025 | Evolutions (en %) › 2023-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Inscrits à France Travail | 427 982 | 487 298 | 525 696 | 32 | 35 | 43 | 14 | 8 | 23 |
 | Non-inscrits à France Travail | 903 111 | 897 738 | 700 338 | 68 | 65 | 57 | -1 | -22 | -22 |
 | Ensemble | 1 331 093 | 1 385 036 | 1 226 034 | 100 | 100 | 100 | 4 | -11 | -8 |
+
+- **Lecture** : 43 % des entrées en formation CPF en 2025 sont le fait de personnes inscrites à France Travail, en augmentation de 8 % par rapport à 2024 et de 23 % par rapport à 2023.
+- **Champ** : France ; entrées en formation CPF.
+- **Source** : SI-CPF, extraction mars 2026, traitement Dares.
 <!-- /tableau -->
-
-Lecture : 43 % des entrées en formation CPF en  2025 sont le fait de personnes inscrites à France Travail, en augmentation de 8 % par rapport à  2024 et de 23 % par rapport à 2023.
-
-Champ : France ; entrées en formation CPF.
-
-Source : SI-CPF, extraction mars 2026, traitement Dares.
 
 # Tableau 1
 
 <!-- tableau id=p004-t003 feuille="Tableau 1" plage=A3:K25 -->
-Tableau 1 : Les 10 premiers domaines en termes d’entrées en formation CPF entre 2023 et 2025 (en %)
+- **Titre** : Tableau 1 : Les 10 premiers domaines en termes d’entrées en formation CPF entre 2023 et 2025 (en %)
 
 |  | Nombre d'entrées › 2023 | Nombre d'entrées › 2024 | Nombre d'entrées › 2025 | Répartition › 2023 | Répartition › 2024 | Répartition › 2025 | Evolutions › 2023-2024 | Evolutions › 2024-2025 | Evolutions › 2023-2025 | Contribution à l'évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -128,20 +126,17 @@ Tableau 1 : Les 10 premiers domaines en termes d’entrées en formation CPF ent
 | Spécialités pluritechnologiques, génie civil, construction, bois | 16 439 | 16 372 | 17 659 | 1 | 1 | 1 | 0 | 8 | 7 | 0,1 |
 | Autres | 232 287 | 218 837 | 218 499 | 17 | 16 | 18 | -6 | 0 | -6 | 0,0 |
 | Total | 1 331 093 | 1 385 036 | 1 226 034 | 100 | 100 | 100 | 4 | -11 | -8 | -11,5 |
+
+- **Note** : les domaines « Développement des capacités d’orientation, d’insertion ou de réinsertion sociales et professionnelles », « Langues vivantes, civilisations étrangères et régionales », « Secrétariat, bureautique », « Informatique, traitement de l’information, réseaux de transmission » et « Enseignement, formation », sont retraités pour disposer de catégories homogènes dans le temps.
+- **Lecture** : 24 % de l'ensemble des formations réalisées en 2025 sont des permis de conduire de catégorie B, dont le nombre diminue de 6 % par rapport à 2024.
+- **Champ** : entrées en formation CPF ; France.
+- **Source** : SI-CPF, extraction mars 2026 ; traitement Dares.
 <!-- /tableau -->
-
-Note : les domaines « Développement des capacités d’orientation, d’insertion ou de réinsertion sociales et professionnelles », « Langues vivantes, civilisations étrangères et régionales », « Secrétariat, bureautique », « Informatique, traitement de l’information, réseaux de transmission » et « Enseignement, formation », sont retraités pour disposer de catégories homogènes dans le temps.
-
-Lecture : 24 % de l'ensemble des formations réalisées en 2025 sont des permis de conduire de catégorie B, dont le nombre diminue de 6 % par rapport à 2024.
-
-Champ : entrées en formation CPF ; France.
-
-Source : SI-CPF, extraction mars 2026 ; traitement Dares.
 
 # Tableau B en ligne
 
 <!-- tableau id=p005-t002 feuille="Tableau B en ligne" plage=A2:AB21 -->
-Tableau B en ligne : Répartition des caractéristiques des bénéficiaires selon le domaine de formations en 2025
+- **Titre** : Tableau B en ligne : Répartition des caractéristiques des bénéficiaires selon le domaine de formations en 2025
 
 |  | Sexe › Femmes | Sexe › Hommes | Classe d'âge › Moins de 30 ans | Classe d'âge › 30-39 ans | Classe d'âge › 40-49 ans | Classe d'âge › 50-59 ans | Classe d'âge › 60 ans ou plus | Niveau d'études* › Sans niveau spécifique + préqualification | Niveau d'études* › Niveau 3 (CAP, BEP...) | Niveau d'études* › Niveau 4 (BP, BT, baccalauréat professionnel ou technologique) | Niveau d'études* › Niveau 5 (BTS, DUT, DEUG) | Niveau d'études* › Niveau 6 (licence ou maîtrise universitaire) | Niveau d'études* › Niveau 7 et 8 (diplôme supérieur ou égal à bac +5) | Catégorie socio-professionnelle** › Agriculteurs exploitants | Catégorie socio-professionnelle** › Artisans, commerçants, chefs d'entreprise | Catégorie socio-professionnelle** › Ouvriers | Catégorie socio-professionnelle** › Employés | Catégorie socio-professionnelle** › Professions intermédiaires | Catégorie socio-professionnelle** › Cadres et professions intellectuelles supérieures | Catégorie socio-professionnelle** › Inscrits à France Travail sans emploi | Catégorie socio-professionnelle** › Inscrits à France Travail avec emploi | Statut › Inscrit à France Travail | Statut › Non-inscrit à France Travail | Lieu de résidence › Île-de-France | Lieu de résidence › Autres régions métropolitaines | Lieu de résidence › DOM-TOM | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -178,7 +173,7 @@ Source : SI-CPF, extraction mars 2026; traitement Dares.
 # Tableau C en ligne
 
 <!-- tableau id=p006-t003 feuille="Tableau C en ligne" plage=A3:L8 -->
-Tableau C en ligne : Part et répartition des formations à la création ou reprise d'entreprise finançables par le CPF
+- **Titre** : Tableau C en ligne : Part et répartition des formations à la création ou reprise d'entreprise finançables par le CPF
 
 |  | Répartitions › 2020 | Répartitions › 2021 | Répartitions › 2022 | Répartitions › 2023 | Répartitions › 2024 | Répartitions › 2025 | Evolutions › 2020-2021 | Evolutions › 2021-2022 | Evolutions › 2022-2023 | Evolutions › 2023-2024 | Evolutions › 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,11 +181,10 @@ Tableau C en ligne : Part et répartition des formations à la création ou repr
 | Dont formations à la création d'entreprise | 53 | 66 | 70 | 44 | 46 | 21 | 150 | 32 | -69 | -4 | -60 |
 | Dont formations non-certifiantes | 90 | 95 | 96 | 82 | 83 | 33 | 162 | 34 | -73 | -2 | -84 |
 | Dont formations certifiantes (inscrites au RS ou au RNCP) | 10 | 6 | 4 | 18 | 17 | 67 | 48 | 0 | 34 | -13 | 59 |
+
+- **Note** : Le domaine « Développement des capacités d’orientation, d’insertion ou de réinsertion sociales et professionnelles » est retraité pour disposer de catégories homogènes dans le temps.
+- **Lecture** : les formations à la création ou reprise d'entreprise représentent 21 % des formations du domaine des capacités d'orientation et d'insertion sociales et professionnelles en 2025.
 <!-- /tableau -->
-
-Note :  Le domaine « Développement des capacités d’orientation, d’insertion ou de réinsertion sociales et professionnelles » est retraité pour disposer de catégories homogènes dans le temps.
-
-Lecture : les formations à la création ou reprise d'entreprise représentent 21 % des formations du domaine des capacités d'orientation et d'insertion sociales et professionnelles en 2025.
 
 Les formations non-certifiantes représentent 33 % de l'ensemble des formations à la création ou reprise d'entreprise en 2025.
 
@@ -207,7 +201,7 @@ Lecture : 30 % des formations CPF débutées en 2025 se déroulent à distance
 Champ : entrées en formation CPF ; France.
 
 <!-- tableau id=p007-t022 feuille="Graphique 2" plage=A22:N26 -->
-Source : SI-CPF, extraction mars 2026, traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2026, traitement Dares.
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Evolution 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -220,7 +214,7 @@ Source : SI-CPF, extraction mars 2026, traitement Dares.
 # Tableau D en ligne
 
 <!-- tableau id=p008-t002 feuille="Tableau D en ligne" plage=A2:I21 -->
-Tableau D en ligne : Répartition des domaines de formation selon la modalité pédagogique en 2025
+- **Titre** : Tableau D en ligne : Répartition des domaines de formation selon la modalité pédagogique en 2025
 
 |  | Effectifs › Présentiel | Effectifs › Mixte | Effectifs › A distance | Effectifs › Total | Parts › Présentiel | Parts › Mixte | Parts › A distance | Parts › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -242,18 +236,16 @@ Tableau D en ligne : Répartition des domaines de formation selon la modalité p
 | Spé.pluritechnologiques, génie civil, construction, bois | 13 561 | 2 275 | 1 823 | 17 659 | 77 | 13 | 10 | 100 |
 | Autres | 58 431 | 33 166 | 126 902 | 218 499 | 27 | 15 | 58 | 100 |
 | Total | 514 623 | 338 721 | 372 690 | 1 226 034 | 42 | 28 | 30 | 100 |
+
+- **Lecture** : en 2025, 61 % des formations du domaine des transports, manutention et magasinage se sont déroulées en présentiel.
+- **Champ** : entrées en formation CPF ; France.
+- **Source** : SI-CPF, extraction mars 2026 ; traitement Dares.
 <!-- /tableau -->
-
-Lecture : en 2025, 61 % des formations du domaine des transports, manutention et magasinage se sont déroulées en présentiel.
-
-Champ : entrées en formation CPF ; France.
-
-Source : SI-CPF, extraction mars 2026 ; traitement Dares.
 
 # Tableau E1 et E2 en ligne
 
 <!-- tableau id=p009-t002 feuille="Tableau E1 et E2 en ligne" plage=A2:J8 -->
-Tableau E1 en ligne : Personnes formées, en fonction du nombre de formations suivies, par année
+- **Titre** : Tableau E1 en ligne : Personnes formées, en fonction du nombre de formations suivies, par année
 
 | Personnes ayant suivi… | 2023 | 2024 | 2025 | 2023 | 2024 | 2025 | 2023-2024 | 2024-2025 | 2023-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -263,16 +255,14 @@ Tableau E1 en ligne : Personnes formées, en fonction du nombre de formations su
 | 4 formations ou plus | 5 897 | 3 921 | 2 408 | 1 | 0 | 0 | -34 | -39 | -59 |
 | Total 2 formations ou plus | 140 471 | 129 598 | 99 126 | 12 | 11 | 9 | -8 | -24 | -29 |
 | Total des personnes formées | 1 156 468 | 1 230 221 | 1 109 995 | 100 | 100 | 100 | 6 | -10 | -4 |
+
+- **Lecture** : parmi les 1 110 000 individus ayant mobilisé leur CPF en 2025, 11 400 (1 %) ont commencé 3 formations CPF au cours de l'année.
+- **Champ** : entrants en formation CPF ; France.
+- **Source** : SI-CPF, extraction mars 2026, traitement Dares.
 <!-- /tableau -->
 
-Lecture : parmi les 1 110 000 individus ayant mobilisé leur CPF en 2025, 11 400 (1 %) ont commencé 3 formations CPF au cours de l'année.
-
-Champ : entrants en formation CPF ; France.
-
-Source : SI-CPF, extraction mars 2026, traitement Dares.
-
 <!-- tableau id=p009-t014 feuille="Tableau E1 et E2 en ligne" plage=A14:C21 -->
-Tableau E2 en ligne : Nombre d'utilisateurs du CPF en 2025 ayant déjà mobilisé le CPF en 2020, 2021, 2022, 2023 ou 2024
+- **Titre** : Tableau E2 en ligne : Nombre d'utilisateurs du CPF en 2025 ayant déjà mobilisé le CPF en 2020, 2021, 2022, 2023 ou 2024
 
 |  | Effectif | Part |
 | --- | --- | --- |
@@ -283,20 +273,17 @@ Tableau E2 en ligne : Nombre d'utilisateurs du CPF en 2025 ayant déjà mobilis�
 | Au moins une formation en 2022 | 98 879 | 9 |
 | Au moins une formation en 2021 | 105 392 | 9 |
 | Au moins une formation en 2020 | 58 976 | 5 |
+
+- **Note** : une même personne peut avoir utilisé son CPF sur plusieurs années différentes, ce qui explique que la somme des années n'est pas égale au total des utilisateurs en 2025.
+- **Lecture** : parmi les 1 110 000 individus mobilisant leur CPF en 2025, 124 500 (11 %) avaient déjà utilisé leur CPF pour réaliser une ou plusieurs formations en 2024.
+- **Champ** : France ; entrants en formation CPF.
+- **Source** : SI-CPF, extraction mars 2026, traitement Dares.
 <!-- /tableau -->
-
-Note : une même personne peut avoir utilisé son CPF sur plusieurs années différentes, ce qui explique que la somme des années n'est pas égale au total des utilisateurs en 2025.
-
-Lecture : parmi les 1 110 000 individus mobilisant leur CPF en 2025, 124 500 (11 %) avaient déjà utilisé leur CPF pour réaliser une ou plusieurs formations en 2024.
-
-Champ : France ; entrants en formation CPF.
-
-Source : SI-CPF, extraction mars 2026, traitement Dares.
 
 # Tableau 2
 
 <!-- tableau id=p010-t005 feuille="Tableau 2" plage=A2:J30 -->
-Tableau 2 : Caractéristiques socio-démographiques des entrants en formation CPF en 2023, 2024 et 2025 (en %)
+- **Titre** : Tableau 2 : Caractéristiques socio-démographiques des entrants en formation CPF en 2023, 2024 et 2025 (en %)
 
 |  | Entrants en formation CPF › 2023 | Entrants en formation CPF › 2024 | Entrants en formation CPF › 2025 | Répartition des entrants › 2023 | Répartition des entrants › 2024 | Répartition des entrants › 2025 | Evolution du nombre d'entrants en formation › 2023-2024 | Evolution du nombre d'entrants en formation › 2024-2025 | Evolution du nombre d'entrants en formation › 2023-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -340,7 +327,7 @@ Source : SI-CPF, extraction mars 2026, traitement Dares.
 # Tableau F en ligne
 
 <!-- tableau id=p011-t002 feuille="Tableau F en ligne " plage=A2:G26 -->
-Tableau F en ligne : Caractéristiques socio-démographiques des entrants en formation CPF et de la population active en 2023, 2024 et 2025 (en %)
+- **Titre** : Tableau F en ligne : Caractéristiques socio-démographiques des entrants en formation CPF et de la population active en 2023, 2024 et 2025 (en %)
 
 |  | Entrants en formation CPF › 2023 | Entrants en formation CPF › 2024 | Entrants en formation CPF › 2025 | Population active › 2023 | Population active › 2024 | Population active › 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -380,7 +367,7 @@ Source : SI-CPF, extraction mars 2026 ; Enquête emploi 2023-2025 ; traitemen
 # Tableau G en ligne
 
 <!-- tableau id=p012-t002 feuille="Tableau G en ligne " plage=A2:J13 -->
-Tableau G en ligne : part de dossiers co-financés et type de cofinancements entre 2023 et 2025
+- **Titre** : Tableau G en ligne : part de dossiers co-financés et type de cofinancements entre 2023 et 2025
 
 |  | 2023 › Inscrits à France Travail | 2023 › Non-inscrits à France Travail | 2023 › Total | 2024 › Inscrits à France Travail | 2024 › Non-inscrits à France Travail | 2024 › Total | 2025 › Inscrits à France Travail | 2025 › Non-inscrits à France Travail | 2025 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -394,9 +381,9 @@ Tableau G en ligne : part de dossiers co-financés et type de cofinancements ent
 | › ...de l'employeur | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 |
 | › …d'un autre financeur | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 1 | 1 |
 | Total | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Note : une formation cofinancée est une formation qui n’est pas entièrement payée par les droits CPF de l’individu. Un dossier de formation CPF peut bénéficier de plusieurs cofinancements.
+- **Note** : une formation cofinancée est une formation qui n’est pas entièrement payée par les droits CPF de l’individu. Un dossier de formation CPF peut bénéficier de plusieurs cofinancements.
+<!-- /tableau -->
 
 *Une personne inscrite à France Travail à l'entrée en formation CPF peut avoir payé la PFO si elle n'était pas inscrite à France Travail au moment de la validation de la formation.
 

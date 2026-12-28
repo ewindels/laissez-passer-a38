@@ -187,10 +187,8 @@ Le budget de la mission connaît une baisse de 5,9 % à périmètre courant (+ 8
 
 Cette évolution masque néanmoins une hausse du programme 151 (+ 4 %, principalement due à l’organisation des élections à l’étranger) et une baisse du programme 105 (- 7 %, principalement due à la baisse des crédits des CIOMP). La mission représente 1,1 % du budget de l’État.
 
-###### Tableau n° 1 : Les masses budgétaires de la mission (M€)
-
 <!-- tableau id=p010-t331 pages=10 -->
-Tableau n° 1 : Les masses budgétaires de la mission (M€)
+- **Titre** : Tableau n° 1 : Les masses budgétaires de la mission (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
@@ -228,10 +226,8 @@ Le MEAE rappelle ainsi qu’il a fait sa part, et qu’il continue de faire sa p
 
 # 1 L’EXÉCUTION DE LA DÉPENSE
 
-###### Tableau n° 2 : Exécution 2017 en AE et CP
-
 <!-- tableau id=p012-t224 pages=12 -->
-Tableau n° 2 :  Exécution 2017 en AE et CP
+- **Titre** : Tableau n° 2 :  Exécution 2017 en AE et CP
 
 | Autorisations d'engagement (AE) en M€ | P. 105 | P. 185 | P. 151 | Mission |
 | --- | --- | --- | --- | --- |
@@ -243,10 +239,10 @@ Tableau n° 2 :  Exécution 2017 en AE et CP
 | › Crédits 1 678,38 376,64 disponibles* 803,35 |  |  |  | 2 858,36 |
 | › Crédits 1 676,41 371,62 consommés 788,95 |  |  |  | 2 836,98 |
 
+- **Source** : Chorus, présentation Cour.
+
 *LFI + LFR + solde des mouvements de toutes natures + fonds de concours et attributions de produits
 <!-- /tableau -->
-
-Source : Chorus, présentation Cour.
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -729,19 +725,17 @@ Sur le programme 185 (466,7 M€, soit - 7,0 % par rapport à 2016), malgré une
 
 À l’inverse de l’augmentation de la dotation, l’exécution des dépenses de fonctionnement de la mission connaît donc une baisse de 2 % à périmètre courant, malgré une hausse de 16,8 M€ hors SCSP (+ 4 %) en raison des mesures liées à la sécurité des emprises et aux élections.
 
-###### Tableau n° 3 : Dépenses de fonctionnement de la mission
-
 <!-- tableau id=p041-t289 pages=41 -->
-Tableau n° 3 : Dépenses de fonctionnement de la mission
+- **Titre** : Tableau n° 3 : Dépenses de fonctionnement de la mission
 
 | Titre 3 (CP en M€) | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 | Ecarts en exécution |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonct. de l’État à pér. courant | 437,1 | 410,8 | 439,2 | 427,6 | \+ 16,8 (+ 4,1 %) |
 | Subventions pour charges de serv. public | 461,1 | 450,5 | 462,6 | 416,3 | - 34,1 (- 7,6 %) |
 | Total | 898,2 | 861,2 | 901,8 | 843,9 | - 17,3 (- 2,0 %) |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 ##### 2.2.2 De fortes contraintes pesant sur les dépenses de fonctionnement
 
@@ -884,10 +878,8 @@ Le plafond d’emplois fixé à 6 846 ETPT représente une baisse de 26 ETPT par
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Plafonds d’emplois des opérateurs (en ETPT)
-
 <!-- tableau id=p050-t194 pages=50 -->
-Tableau n° 4 : Plafonds d’emplois des opérateurs (en ETPT)
+- **Titre** : Tableau n° 4 : Plafonds d’emplois des opérateurs (en ETPT)
 
 | Opérateurs de la mission | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -896,9 +888,9 @@ Tableau n° 4 : Plafonds d’emplois des opérateurs (en ETPT)
 | Campus France | 231 | 214 | 229 | 212 |
 | Institut français | 143 | 137 | 140 | 140 |
 | Total | 6 872 | 6 701 | 6 846 | 6 618 |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 L’exécution 2017, pour les opérateurs du MEAE, s’est traduite par une diminution totale de 83 ETPT par rapport à 2016. On relève une sous-consommation de 3 % (- 230 ETPT) par rapport au plafond fixé en LFI.
 
@@ -1157,10 +1149,8 @@ Recommandation n° 1 (réitérée) : Mettre à profit la création d’un outil 
 
 ##### Annexe n° 1 : Exécution de la mission
 
-###### 1. Exécution générale de la mission
-
 <!-- tableau id=p067-t211 pages=67 -->
-\1. Exécution générale de la mission
+- **Titre** : 1. Exécution générale de la mission
 
 | En M€ | + | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1185,18 +1175,15 @@ Recommandation n° 1 (réitérée) : Mettre à profit la création d’un outil 
 | Total des crédits disponibles* |  | 1 811,5 | 1 803,3 | 673,2 | 678,4 | 375,4 | 376,6 | 2 860,1 | 2 858,4 |
 | Crédits consommés |  | 1 789,6 | 1 788,9 | 671,2 | 676,4 | 371,5 | 371,6 | 2 832,3 | 2 836,9 |
 
-* Après retrait de 1,8 M€ en AE relatifs à des retraits d’engagements juridiques budgétaires (1,6 M€ sur P105, 0,1 M€ sur P185 et 0,1 M€ sur P151)
+- **Note** : * Après retrait de 1,8 M€ en AE relatifs à des retraits d’engagements juridiques budgétaires (1,6 M€ sur P105, 0,1 M€ sur P185 et 0,1 M€ sur P151)
+- **Source** : MEAE, Chorus présentation Cour.
 <!-- /tableau -->
-
-Source : MEAE, Chorus présentation Cour.
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### 2. Exécution par titre
-
 <!-- tableau id=p068-t189 pages=68 -->
-\2. Exécution par titre
+- **Titre** : 2. Exécution par titre
 
 | M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1206,14 +1193,12 @@ Source : MEAE, Chorus présentation Cour.
 | T 6 | 744,9 | 739,4 | 130,3 | 135,4 | 114,8 | 114,8 | 990,0 | 989,6 |
 | T 7 | 0,2 | 0,2 |  |  |  |  | 0,2 | 0,2 |
 | Total | 1 789,6 | 1 788,9 | 671,2 | 676,4 | 371,5 | 371,6 | 2832,3 | 2836,9 |
+
+- **Source** : MEAE, Chorus présentation Cour.
 <!-- /tableau -->
 
-Source : MEAE, Chorus présentation Cour.
-
-###### 3. Exécution par action et sous-action en hors titre 2
-
 <!-- tableau id=p068-t331 pages=68 -->
-\3. Exécution par action et sous-action en hors titre 2
+- **Titre** : 3. Exécution par action et sous-action en hors titre 2
 
 | (HT2) M€ | + | Exécution 2016 › AE | Exécution 2016 › CP | Exécution 2017 › AE | Exécution 2017 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1236,17 +1221,15 @@ Source : MEAE, Chorus présentation Cour.
 | Action 2 | Accès des élèves français au réseau AEFE | 87,26 | 89,46 | 99,2 | 99,2 | 13,7% | 10,9% |
 | Action 3 | Instr. des dem. de visas | 0,16 | 0,26 | 0,19 | 0,19 | 18,8% | 26,9% |
 | Total |  | 2 049,0 | 1 999,7 | 1 881,12 | 1 885,78 | -8,2% | -5,7% |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 69 -->
 
-###### 4. Taux d’exécution des crédits disponibles
-
 <!-- tableau id=p069-t199 pages=69 -->
-\4. Taux d’exécution des crédits disponibles
+- **Titre** : 4. Taux d’exécution des crédits disponibles
 
 | M€ | + | Gestion 2016 › Crédits disponibles | Gestion 2016 › Crédits consommés | Gestion 2016 › Conso./crédits disp. | Gestion 2017 › Crédits disponibles | Gestion 2017 › Crédits consommés | Gestion 2017 › Conso./crédits disp. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1261,9 +1244,9 @@ Source : MEAE.
 | › | CP | 641,67 | 639,99 | 99,74 % | 678,38 | 676,41 | 99,71% |
 | › Total Mission | AE | 2 224,47 | 2 197,47 | 98,79 % | 2 860,11 | 2 832,39 | 99,03% |
 | ›› | CP | 2 348,89 | 2 336,39 | 99,47 % | 2 858,36 | 2 836,98 | 99,25% |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
@@ -1383,17 +1366,15 @@ Une fongibilité asymétrique du titre 2 vers le hors titre 2 a eu lieu en 2016 
 | ›››› dont fongibilité asymétrique technique* | -0,27 M€ | 0, M€ | -1,77 M€ |
 | ›››› Autres* | -1,3 M€ | -3,31 M€ | -6,86 M€ |
 | ›› Total T2 hors CAS pensions (champ constant 2017) | 953,64 M€ | 953,42 M€ | 940,25 M€ |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 <!-- p. 75 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 75 -->
 
-###### 2. Mesures catégorielles et mesures diverses en 2017
-
 <!-- tableau id=p075-t189 pages=75 -->
-\2. Mesures catégorielles et mesures diverses en 2017
+- **Titre** : 2. Mesures catégorielles et mesures diverses en 2017
 
 |  |  |
 | --- | --- |
@@ -1409,14 +1390,12 @@ Source : MEAE.
 | › Autres mesures (dont révision de la cartographie des primes) | 10 000 |
 | › Mesures en faveur des ADL | 1 680 000 |
 | TOTAL | 2 390 000 |
+
+- **Source** : MEAE.
 <!-- /tableau -->
 
-Source : MEAE.
-
-###### 3. Dépenses d’intervention du programme 105 en 2017
-
 <!-- tableau id=p075-t401 pages=75-76 -->
-\3. Dépenses d’intervention du programme 105 en 2017
+- **Titre** : 3. Dépenses d’intervention du programme 105 en 2017
 
 |  |  | AE (en M€) | CP (en M€) |
 | --- | --- | --- | --- |
@@ -1545,10 +1524,8 @@ Source : MEAE.
 | Total des dépenses d'intervention P105 |  | 739,7 | 739,5 |
 <!-- /tableau -->
 
-###### 4. Les dépenses d’intervention du programme 151 en 2017
-
 <!-- tableau id=p078-t469 pages=78 -->
-\4. Les dépenses d’intervention du programme 151 en 2017
+- **Titre** : 4. Les dépenses d’intervention du programme 151 en 2017
 
 |  | AE (en M€) | CP (en M€) |
 | --- | --- | --- |
@@ -1559,10 +1536,8 @@ Source : MEAE.
 | Total des dépenses d'intervention P151 | 114,8 | 114,8 |
 <!-- /tableau -->
 
-###### 5. Les dépenses d’intervention du programme 185 en 2017
-
 <!-- tableau id=p078-t574 pages=78 -->
-\5. Les dépenses d’intervention du programme 185 en 2017
+- **Titre** : 5. Les dépenses d’intervention du programme 185 en 2017
 
 |  | AE (en M€) | CP (en M€) |
 | --- | --- | --- |
@@ -1571,6 +1546,6 @@ Source : MEAE.
 | › Dotations pour opérations aux EAF | 15,1 | 15,1 |
 | › Autres dépenses | 58,5 | 58,5 |
 | Total des dépenses d'intervention P185 | 135,3 | 135,3 |
-<!-- /tableau -->
 
-Source : MEAE (les CIOMP aux montants inférieurs à 0,05 M€ ne sont pas détaillées pour le programme 105).
+- **Source** : MEAE (les CIOMP aux montants inférieurs à 0,05 M€ ne sont pas détaillées pour le programme 105).
+<!-- /tableau -->

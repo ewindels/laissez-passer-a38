@@ -30,12 +30,9 @@ errata: []
 # Les suites
 
 <!-- p. 2 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
-
-# Sommaire
 
 <!-- tableau id=p002-t200 pages=2 -->
-Sommaire
+- **Titre** : Sommaire
 
 |  | Pages réponses |
 | --- | --- |
@@ -79,7 +76,6 @@ Sommaire
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Introduction
 
@@ -107,7 +103,6 @@ Pour le premier degré (1ère partie), des progrès avérés ont été constaté
 
 <!-- p. 4 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 -les juridictions administratives (chapitre III), dont la gestion a été sensiblement améliorée ;
 
@@ -138,7 +133,6 @@ Pour le deuxième degré (2ème partie), où la réforme a besoin encore d’une
 - France Télévisions, dont la réforme interne reste au milieu du gué ;
 
 <!-- p. 5 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 RAPPORT PUBLIC ANNUEL 2012 7
 
@@ -166,7 +160,6 @@ le maintien ne se justifie plus ;
 
 <!-- p. 6 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les magistrats, conseillers maîtres en service extraordinaire, rapporteurs extérieurs1 et experts2 dont les noms suivent ont effectué les contrôles sur lesquels le présent rapport (tome II) est fondé.
 
@@ -185,7 +178,6 @@ M. Alix, expert, Mmes Arcade et Assous, rapporteures extérieures, MM. Machac et
 [^1]: 1 Les rapporteurs extérieurs (dénomination fixée par le code des juridictions financières) sont des magistrats ou des fonctionnaires appartenant à d’autres administrations qui sont détachés à la Cour des comptes pour y exercer les fonctions de rapporteur. 2 Les experts sont des collaborateurs contractuels de la Cour œuvrant notamment dans le domaine de la certification des comptes.
 
 <!-- p. 7 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 RAPPORT PUBLIC ANNUEL 2012 9
 
@@ -211,7 +203,6 @@ En 2011, plus précisément, sur les 772 recommandations ayant donné lieu à un
 
 <!-- p. 8 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Passé de 73 % en 2009 à 71 % en 2010, le taux remonte à 72,5 %, en
 
@@ -224,7 +215,6 @@ Toutefois, la précision des appréciations formulées à partir de l’indicate
 Pour autant, la Cour et les chambres régionales et territoriales des comptes continuent à œuvrer activement afin d’atteindre la cible de 75 % en 2013.
 
 <!-- p. 9 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Première partie
 
@@ -243,7 +233,6 @@ Pour autant, la Cour et les chambres régionales et territoriales des comptes co
 6- Le syndicat intercommunal à vocation multiple eau et déchets Voh-Koné-Pouembout en Nouvelle-Calédonie : la facilitation d’un projet par la chambre territoriale
 
 <!-- p. 10 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 1 Les inspecteurs de l’académie de Paris :
 
@@ -271,7 +260,6 @@ L’examen des suites données aux recommandations de la Cour a permis de consta
 
 <!-- p. 11 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Un décret du 26 octobre 2009 a supprimé les emplois d’inspecteur d’académie de Paris à compter du 29 octobre 2011. Le ministère de l’éducation nationale avait donc deux ans pour le mettre en œuvre.
 
@@ -294,7 +282,6 @@ En fait, dix-sept inspecteurs se sont présentés au moins une fois à l’une d
 A ce jour, douze inspecteurs ont réussi le concours : dix d’entre eux ont été titularisés en tant qu’inspecteurs d’académie-inspecteurs pédagogiques régionaux, un autre a démissionné en mars 2011, et la
 
 <!-- p. 12 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INSPECTEURS DE L’ACADEMIE DE PARIS 15
 
@@ -305,16 +292,16 @@ Cette voie du recrutement sur titres n’étant pas réservée aux inspecteurs d
 Toutefois, ainsi que le montre le tableau suivant, les inspecteurs de l’académie de Paris apparaissent fortement surreprésentés, tant parmi les candidats admis à passer l’oral que parmi les reçus.
 
 <!-- tableau id=p012-t342 pages=12 -->
-Proportion des IAP dans les concours sur titres d’inspecteurs d’académie-inspecteurs pédagogiques régionaux
+- **Titre** : Proportion des IAP dans les concours sur titres d’inspecteurs d’académie-inspecteurs pédagogiques régionaux
 
 | Année du concours | % d’IAP sur le nombre d’inscrits | % d’IAP sur le nombre d’admissibles sélectionnés par le jury | % d’IAP sur le nombre de reçus |
 | --- | --- | --- | --- |
 | 2009 | 19 % | 36 % | 75 % |
 | 2010 | 14 % | 33 % | 56 % |
 | 2011 | 4 % | 18 % | 20 % |
-<!-- /tableau -->
 
-Source : direction générale des ressources humaines du ministère de l’éducation nationale
+- **Source** : direction générale des ressources humaines du ministère de l’éducation nationale
+<!-- /tableau -->
 
 Pour autant, si ce concours sur titres a été conçu pour faciliter l’intégration des inspecteurs de l’académie de Paris, il n’a pas constitué une simple formalité pour plusieurs d’entre eux.
 
@@ -328,7 +315,6 @@ Toutefois, l’ensemble des inspecteurs de l’académie de Paris admis aux conc
 
 <!-- p. 13 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## II - La cessation de fonctions de six inspecteurs de
 
@@ -349,7 +335,6 @@ La Cour soulignait que rien ne garantissait pour l’avenir que les conditions d
 Si des lettres de mission ont été établies pour certains lauréats des concours sur titres, notamment pour ceux qui ont été affectés en tant 4 Article 54  : « L'indemnité de licenciement est égale à la moitié de la rémunération de base définie à l'article précédent pour chacune des douze premières années de services, au tiers de la même rémunération pour chacune des années suivantes, sans pouvoir excéder douze fois la rémunération de base. Elle est réduite de moitié en cas de licenciement pour insuffisance professionnelle ».
 
 <!-- p. 14 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INSPECTEURS DE L’ACADEMIE DE PARIS 17
 
@@ -362,7 +347,6 @@ La Cour est donc amenée à réitérer sa recommandation. Le contrôle de l’ac
 Conformément aux recommandations de la Cour, le ministère de l’éducation nationale a mis fin aux emplois d’inspecteurs de l’académie de Paris. Deux points doivent néanmoins être soulignés : l’organisation d’une procédure spécifique de recrutement dans le corps des inspecteurs d’académie-inspecteurs pédagogiques régionaux aurait dû s’accompagner d’une formation renforcée ; les autorités hiérarchiques devront par ailleurs s’assurer à l’avenir du service fait par les inspecteurs intégrés dans le corps des inspecteurs d’académie-inspecteurs pédagogiques régionaux.
 
 <!-- p. 15 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -375,7 +359,6 @@ Conformément aux recommandations de la Cour, le ministère de l’éducation na
 
 <!-- p. 16 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE L’EDUCATION NATIONALE,
 
@@ -398,7 +381,6 @@ Par suite, les inspecteurs de l'académie de Paris qui n'ont pas présenté leur
 En ce sens, il m'apparaît plus conforme de mentionner, au 7ème paragraphe du propos de présentation du projet que vous m'avez
 
 <!-- p. 17 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INSPECTEURS DE L’ACADEMIE DE PARIS 21
 
@@ -418,7 +400,6 @@ Ces actions ont été prolongées par des rencontres particulières en académie
 
 <!-- p. 18 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En ce qui concerne, ensuite, la recommandation visant à ce que l'administration s'assure, à l'avenir, de la réalité du service fait par les anciens inspecteurs de l'académie de Paris recrutés et titularisés dans le corps des inspecteurs d'académie, inspecteurs pédagogiques régionaux à l'issue des concours sur titres organisés entre 2009 et 2011, là encore, elle reflète la pratique déjà mise en œuvre par l'administration.
 
@@ -433,7 +414,6 @@ Enfin, dans un souci de précision des données portées au tableau figurant en 
 - la proportion des IAP sur le nombre d'inscrits a été calculée, pour la session 2009, sur la base de l'ensemble des candidats inscrits. En revanche, pour les sessions 2010 et 2011, la base de calcul retenue a été le nombre de candidats inscrits et recevables. En conséquence, la part d'IAP sur le nombre d'inscrits en 2009 est de 20 % et non de 18 % (17 IAP/83 candidats inscrits et recevables).
 
 <!-- p. 19 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INSPECTEURS DE L’ACADEMIE DE PARIS 23
 
@@ -456,7 +436,6 @@ Le Gouvernement avait pris la décision de mettre fin au corps de IAP avant que 
 Je partage également les observations de la Cour relatives à la nécessité, d'une part d'une formation renforcée pour les inspecteurs de l'académie de Paris admis dans le corps des IA-IPR, et d'autre part d'un contrôle effectif à l'avenir, par leurs autorités hiérarchiques, du service effectué par ces agents.
 
 <!-- p. 20 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 2 La lutte contre le cancer : une cohérence
 
@@ -476,7 +455,6 @@ D’autre part, la gestion de l’INCA avait été plus spécifiquement analysé
 
 <!-- p. 21 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Depuis lors, l’Etat a mis en œuvre un nouveau Plan cancer qui couvre la période 2009-2013 et a signé un contrat d’objectifs et de performance pour les années 2011-2014 avec l’INCA.
 
@@ -495,7 +473,6 @@ Si le nouveau plan s’est inscrit largement dans la continuité du plan 2003-20
 [^7]: 7 La mise en œuvre des mesures est en effet échelonnée : 2 en 2009, 9 en 2010, 21 en 2011, 15 en 2012, et pas moins de 80 en 2013.
 
 <!-- p. 22 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 27
 
@@ -537,7 +514,6 @@ Un renforcement des dispositifs de suivi épidémiologiques est mis en œuvre co
 
 <!-- p. 23 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En ce qui concerne l’amélioration souhaitée de la collecte de données épidémiologiques, notamment des certificats de décès nominatifs aux registres du cancer, le délai de production a été réduit d’une année pour les trois-quarts des registres (19 registres sur 26 mi-2011)9.
 
@@ -552,7 +528,6 @@ Pour mieux connaître les causes de cancers, les facteurs de risque, les exposit
 [^9]: 9 Cette réduction des délais a été obtenue malgré les difficultés d’accès aux données, notamment aux données d’analyses biologiques (anatomocytopathologie) qui perdurent. 9 Institut de veille sanitaire, Projection de l’incidence et de la mortalité par cancer en France en 2011, Rapport technique, juin 2011. Les sites Internet de l'InVS et de l'INCA fournissent des données détaillées et actualisées.
 
 <!-- p. 24 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 29
 
@@ -574,7 +549,6 @@ Pour évaluer régulièrement les nouveaux tests et moyens de dépistage, notamm
 
 <!-- p. 25 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Pour le dépistage organisé du cancer du sein, la dématérialisation de la transmission et de l’archivage des données a été reportée dans l’attente de la mise aux normes, nouvelles, de contrôle de qualité des mammographes. La formation des radiologues aux techniques numériques se poursuit. Pour ce qui est de l’examen de l’opportunité de mettre un terme au remboursement du dépistage individuel du cancer du sein dans la tranche d’âge concernée par le dépistage organisé, un rapport de la Haute autorité de santé (HAS), saisie dès 2008, est attendu fin 2011.
 
@@ -589,7 +563,6 @@ Pour inciter à généraliser la prescription des dépistages, l’assurance mal
 Les recommandations de la Cour portaient notamment sur l’organisation du suivi des patients, la nécessité de renforcer l’évaluation des prises en charge au regard de la qualité des soins et de leurs coûts, la facilitation de l’accès aux nouvelles thérapies et aux équipements lourds de diagnostic et de traitement tout en étant attentif à la charge qui en résultait, et à la démographie des différents professionnels concernés.
 
 <!-- p. 26 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 31
 
@@ -607,7 +580,6 @@ Afin de faciliter le diagnostic et la surveillance des cancers, l'augmentation d
 
 <!-- p. 27 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En revanche, le réexamen, qui devrait être à la hausse, des seuils d’agrément de soins en cancérologie n’est pas prévu avant fin 2012. Cette procédure d’agrément en fonction de la composition des équipes soignantes et de seuils d’activité a été l’une des innovations majeures du plan précédent, dans une perspective de qualité et de sécurité des soins. Elle a d’ores et déjà entraîné des réorganisations de grande ampleur : le nombre d’établissements autorisés à traiter les malades du cancer a été réduit à 881, un quart de ceux qui en traitaient en 2008 n'ayant pas reçu d’autorisation. Pour autant, dans certains établissements autorisés les seuils minima d’activité ne sont pas atteints, en particulier dans le domaine de la chirurgie du cancer où ils avaient pourtant été fixés relativement bas.
 
@@ -622,7 +594,6 @@ La Cour avait recommandé de mettre en œuvre pour la lutte contre le cancer, et
 Le comité de pilotage du nouveau plan se réunit trimestriellement et a été restreint aux administrations, à l’INCA, à l’Union nationale des caisses d’assurance maladie, à un collectif d’associations et à une personnalité qualifiée. Les agences et opérateurs nationaux copilotant des actions y sont conviés une fois par semestre. Un colloque annuel (900 participants) et un séminaire des instances de l’INCA (conseil d’administration, comité consultatif des professionnels de santé, comité
 
 <!-- p. 28 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 33
 
@@ -640,7 +611,6 @@ Le dispositif de suivi des taux de réalisation adopté par le comité de pilota
 
 <!-- p. 29 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 indicateurs de résultats intermédiaires: ainsi le 3ème rapport semestriel de juin 2011 a-t-il noté que, « avec 33,6 % de fumeurs en 2010, la France est encore loin de l'objectif général du Plan cancer ciblant une réduction de la prévalence du tabagisme de 30 % à 20 % »14.
 
@@ -667,7 +637,6 @@ Signé le 7 janvier 2011, le contrat d’objectifs et de performance de l’INCA
 [^14]: 14 Op. cit., page 76. 15 « Le présent contrat d’objectifs et de performance est établi sur la base des principales recommandations formulées par la Cour des Comptes, lors des contrôles sur l’INCA (…), ainsi que du rapport thématique consacré à la mise en œuvre du Plan cancer 2003-2007 » (page 5 du contrat). « Les objectifs de performance sont fixés, sur la durée du présent contrat, conformément aux recommandations des rapports de la Cour des comptes sur la gestion de l’Institut » (page 22 du contrat).
 
 <!-- p. 30 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 35
 
@@ -685,7 +654,6 @@ De fait, l’INSERM s’est vu finalement attribuer 19,7 M€ de crédits suppl�
 
 <!-- p. 31 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’INCA garde seulement la responsabilité des appels à projets destinés à la communauté scientifique pour lesquels il dispose d’une enveloppe de 40 M€.
 
@@ -702,7 +670,6 @@ cancer depuis 2008 au sein de l’Alliance pour les sciences de la vie et de la 
 [^16]: 16 L’un des dix instituts thématiques multi-organismes (ITMO) est consacré au
 
 <!-- p. 32 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 37
 
@@ -722,7 +689,6 @@ Malgré les difficultés rencontrées en ce domaine par l’INCA en l’absence 
 
 <!-- p. 33 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### ______________________ CONCLUSION _____________________
 
@@ -735,7 +701,6 @@ Même plus tardives qu’il n’aurait été souhaitable et encore incomplètes,
 Dans le prolongement de cette enquête et de celle qu’elle avait réalisée en 2008, la Cour cherchera à en apprécier les résultats à l’expiration de la période couverte par le plan en cours et par le contrat d’objectifs et de performance de son principal opérateur.
 
 <!-- p. 34 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -751,7 +716,6 @@ Dans le prolongement de cette enquête et de celle qu’elle avait réalisée en
 
 <!-- p. 35 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI ET DE LA
 
@@ -766,7 +730,6 @@ Comme le note la Cour dans la première partie de son rapport, la « réorganisa
 La Cour souligne par ailleurs le pilotage très structuré dont le second plan cancer fait l'objet tout en rappelant l'intérêt, noté dans son rapport de 2008, de développer ce type de suivi au profit de l'ensemble des plans de santé publique. Je souhaite rappeler que le suivi mis en place au bénéfice du plan cancer, qui repose en grande partie sur l'Institut  national du cancer, est très lié aux enjeux spécifiques portés par ce plan et à l'impulsion  forte que le gouvernement a souhaité donner à l'amélioration de la prise en charge en cancérologie. Il ne saurait constituer un modèle systématique pour des plans de santé publique animés par des problématiques très diverses.
 
 <!-- p. 36 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 41
 
@@ -792,14 +755,12 @@ Je partage pleinement vos remarques sur l'amélioration de la gestion de l'INCa 
 
 <!-- p. 37 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 S'agissant du retard pris dans l'élaboration du contrat d'objectifs et de performance (COP), dans la structuration des relations avec les agences régionales de santé (ARS) et dans l'articulation avec l'INSERM, je souhaiterais apporter quelques nuances en vous rappelant que la création des ARS est récente (1er avril 2010) et que l'exercice 2011 constitue la première année « pleine » pour les agences. Dès la création des ARS, des contrats pluriannuels d'objectifs et de moyens ont été élaborés afin de définir les orientations stratégiques au niveau régional. La structuration des relations entre l'INCa et les ARS a été amorcée dès la création des agences en 2010. En parallèle, le contrat d'objectifs et de performance a été construit sur la période 2011-2014 afin d'orienter les actions stratégiques de l'INCa en 2014 et d'anticiper l'achèvement du Plan Cancer fin 2013.
 
 Concernant l'articulation avec l'INSERM, il existe effectivement un débat récurrent entre le choix d'un opérateur organisé autour d'une pathologie dans toutes ses dimensions, notamment la recherche, et une agence spécialisée dans la recherche en santé. En 2011, le rééquilibrage des dotations du Ministère de la Recherche entre l'INCa et l'INSERM a permis de clarifier la situation en confiant près de 20 M€ supplémentaires à l'INSERM (initialement affectés à l'INCa) pour la formation des chercheurs et des médecins par la recherche, le financement des équipements stratégiques pour les laboratoires en cancérologie et des coopérations scientifiques.
 
 <!-- p. 38 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 43
 
@@ -826,7 +787,6 @@ Comme le souligne la Cour, dans son rapport public annuel 2009, la signature de 
 Cette convention-cadre intitulée « plan cancer 2009-2013 » définit les modalités de collaboration entre les deux organismes pour une mise en œuvre coordonnée de l’axe recherche du plan cancer et pour une répartition concertée des moyens budgétaires relatifs à la recherche sur le cancer, notamment des nouvelles missions attribuées par le ministère de l’enseignement supérieur et de la recherche à I’INSERM.
 
 <!-- p. 40 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 45
 
@@ -840,7 +800,6 @@ Je peux, en tout état de cause, vous assurer de mon engagement et de celui des 
 
 <!-- p. 41 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT-DIRECTEUR GENERAL DE L’INSTITUT NATIONAL DE LA SANTE ET DE LA RECHERCHE
 
@@ -849,7 +808,6 @@ MEDICALE (INSERM)
 Ce texte n’appelle pas d’observation de ma part.
 
 <!-- p. 42 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA LUTTE CONTRE LE CANCER 47
 
@@ -861,7 +819,6 @@ A la lecture de l'insertion intitulée« La lutte contre le cancer » destiné �
 
 <!-- p. 43 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU DIRECTEUR GENERAL DE LA CAISSE NATIONALE
 
@@ -880,7 +837,6 @@ Concernant les assurés, dans le cadre de la convention d'objectif et de gestion
 Comme vous, j'estime qu'il est nécessaire d'optimiser le dispositif de gestion des dépistages et cet objectif a été inscrit dans notre Convention d'objectif et de gestion. Aussi, je pense que l’évaluation menée par l’INCA pourra alimenter le travail que nous avons entrepris avec la DGS pour améliorer l'efficience des programmes de dépistages organisés des cancers en confiant à l’Assurance Maladie les campagnes d'invitation. Cette nouvelle organisation qui devrait être testée en 2012 permettrait d'optimiser parallèlement 1'organisation des structures de gestion appelées à devenir des centres de coordination des cancers dans le plan Cancer II.
 
 <!-- p. 44 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 3 Les juridictions administratives : une
 
@@ -906,7 +862,6 @@ A l’issue d’un nouveau contrôle mené en 2010 et début 2011, la Cour a con
 
 <!-- p. 45 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Au cours de la décennie 2000-2010, les juridictions administratives ont, dans un contexte de progression constante du volume du contentieux, (6 % en moyenne par an), ramené à onze mois en moyenne le délai de traitement des dossiers que ce soit dans les cours administratives d’appel ou dans les tribunaux administratifs.
 
@@ -927,7 +882,6 @@ Les effectifs des greffes ont augmenté, au demeurant par un dépassement de l�
 [^19]: 19 Entre 1999 et 2010 les effectifs budgétaires de magistrats sont passés de 827 à 1 052 soit une progression de 27 % sur la période ou 2,5 % en moyenne par an dont, entre 2007 et 2010, 65 magistrats, ce qui correspond à 2 % en moyenne dans la période récente.
 
 <!-- p. 46 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES JURIDICTIONS ADMINISTRATIVES 51
 
@@ -951,7 +905,6 @@ Les juridictions administratives ont développé, depuis une quinzaine d’anné
 
 <!-- p. 47 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le déploiement d’ARAMIS, logiciel informatique intégrant la chaîne de traitement des dossiers, devrait permettre de franchir une étape supplémentaire et d’accélérer la généralisation de la dématérialisation des procédures et des méthodes de travail.
 
@@ -976,7 +929,6 @@ Le développement récent des procédures d’ordonnances et de juge unique rend
 [^20]: 20 Rédaction des baux, travaux complémentaires et dépassement des devis initiaux liés à la complexité des travaux sur des bâtiments anciens.
 
 <!-- p. 48 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES JURIDICTIONS ADMINISTRATIVES 53
 
@@ -1000,7 +952,6 @@ Les améliorations constatées  résultent, certes, d’un renforcement des effe
 
 <!-- p. 49 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Une politique dynamique des ressources humaines, la qualité  du dialogue de gestion, la pertinence des outils informatiques et statistiques ont contribué à ce redressement, qui s’est appuyé également sur une modernisation des procédures. Cette évolution a aussi été portée par une volonté collective.
 
@@ -1015,7 +966,6 @@ Une particulière attention doit être portée à la perception, en interne, de 
 Enfin, au-delà des juridictions administratives, comme le rappelle fréquemment le Conseil d’Etat, il serait souhaitable de développer, réformer ou introduire, quand il y a lieu, des procédures de règlement alternatif des litiges, par exemple, grâce aux « recours administratifs préalables », afin de limiter la croissance des contentieux.
 
 <!-- p. 50 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -1027,14 +977,12 @@ Enfin, au-delà des juridictions administratives, comme le rappelle fréquemment
 
 <!-- p. 51 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PREMIER MINISTRE
 
 Ce rapport n’appelle pas d’observation de ma part.
 
 <!-- p. 52 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES JURIDICTIONS ADMINISTRATIVES 57
 
@@ -1058,7 +1006,6 @@ Vos autres recommandations n'appellent aucune observation de ma part.
 
 <!-- p. 53 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU VICE-PRESIDENT DU CONSEIL D’ETAT
 
@@ -1067,7 +1014,6 @@ Cette insertion, positive sur la gestion de la juridiction administrative, met p
 Il n'appelle qu'une observation de ma part, relative à la résorption des stocks anciens. La Cour des comptes juge avec raison que « l'effort en vue de résorber les stocks anciens doit être poursuivi ». Tel est bien aujourd'hui la politique du Conseil d'Etat, menée avec vigueur même si, comme cela est très justement signalé, cet effort peut conduire à une dégradation optique et provisoire du délai de traitement moyen
 
 <!-- p. 54 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 4 Le Conseil des ventes volontaires de meubles aux enchères publiques : une
 
@@ -1089,7 +1035,6 @@ Le silence des textes avait conduit le Conseil à considérer que sa gestion rel
 
 <!-- p. 55 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le Conseil des ventes volontaires de meubles aux enchères publiques ne disposait par ailleurs d’aucun des attributs d’une autorité régulatrice, que ce soit un pouvoir de contrôle ou un pouvoir normatif.
 
@@ -1110,7 +1055,6 @@ Les missions du Conseil concernent dorénavant, en plus de l’enregistrement de
 Le Conseil est surtout chargé d’élaborer, après avis des organisations professionnelles représentatives des opérateurs, un recueil des obligations déontologiques de ces mêmes acteurs, soumis à l’approbation du garde des sceaux et rendu public.
 
 <!-- p. 56 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE CONSEIL DES VENTES VOLONTAIRES DE MEUBLES AUX ENCHERES PUBLIQUES 61
 
@@ -1140,7 +1084,6 @@ Sous le régime de la loi de 2000, il en fixait lui-même le taux. Il avait ains
 
 <!-- p. 57 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les fonds propres du Conseil atteignaient, fin 2009, 3,4 M€ et représentaient prés de deux ans de charges de fonctionnement.
 
@@ -1165,7 +1108,6 @@ Après dix années de fonctionnement, le Conseil des ventes volontaires de meubl
 Les nouveaux textes précisent son statut et ses missions, et lui confèrent de nouveaux pouvoirs.
 
 <!-- p. 58 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE CONSEIL DES VENTES VOLONTAIRES DE MEUBLES AUX ENCHERES PUBLIQUES 63
 
@@ -1174,7 +1116,6 @@ La remise en ordre de sa gestion ne peut que contribuer au renforcement de sa l�
 Il lui reste maintenant, pour parvenir à exercer une véritable mission de régulation du marché des ventes volontaires aux enchères publiques, à établir des relations de confiance avec les professionnels intervenant dans ce secteur d’activité.
 
 <!-- p. 59 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -1186,7 +1127,6 @@ Il lui reste maintenant, pour parvenir à exercer une véritable mission de rég
 
 <!-- p. 60 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU GARDE DES SCEAUX, MINISTRE DE LA JUSTICE
 
@@ -1195,7 +1135,6 @@ ET DES LIBERTES
 Je vous informe que cette insertion n'appelle pas de remarque particulière de ma part.
 
 <!-- p. 61 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE CONSEIL DES VENTES VOLONTAIRES DE MEUBLES AUX ENCHERES PUBLIQUES 67
 
@@ -1209,14 +1148,12 @@ Cette insertion n’appelle aucune observation particulière de ma part.
 
 <!-- p. 62 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA PRESIDENTE DU CONSEIL DES VENTES VOLONTAIRES DE MEUBLES AUX ENCHERES PUBLIQUES
 
 Cette insertion n’appelle de ma part aucune observation.
 
 <!-- p. 63 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 5 Licenciements économiques : la fusion bienvenue de deux contrats de
 
@@ -1236,7 +1173,6 @@ Par ailleurs, le coût unitaire élevé du contrat de transition professionnelle
 
 <!-- p. 64 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour préconisait donc :
 
@@ -1261,7 +1197,6 @@ Le législateur a ainsi clairement fait le choix d’un statut conventionnel, al
 Les textes précisent que, dans les entreprises de moins de 1000 salariés (champ identique à celui de la convention de reclassement personnalisé et du contrat de transition professionnelle), le contrat de sécurisation professionnelle doit être proposé à tout salarié ayant au moins un an d’ancienneté, dont l’employeur envisage de prononcer le licenciement pour motif économique. Le seuil d’un an résulte d’un compromis entre les dispositions de la convention de reclassement
 
 <!-- p. 65 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LICENCIEMENTS ECONOMIQUES 71
 
@@ -1283,7 +1218,6 @@ En portant la contribution des salariés au financement du dispositif de deux à
 
 <!-- p. 66 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## II - Un opérateur unique : Pôle emploi
 
@@ -1302,7 +1236,6 @@ Tout salarié qui accepte un contrat de sécurisation professionnelle doit bén�
 [^24]: 24 La loi fixe à 1 mois la durée du préavis pour les salariés justifiant d'une ancienneté de 6 mois à 2 ans, et à 2 mois pour une durée de présence supérieure. Dans la plupart des conventions collectives, le préavis des personnels non cadres a une durée limitée à la durée légale de 2 mois.
 
 <!-- p. 67 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LICENCIEMENTS ECONOMIQUES 73
 
@@ -1324,7 +1257,6 @@ Les partenaires sociaux ont accepté un surcoût annuel pour l’Unédic de 150 
 
 <!-- p. 68 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’Etat, qui contribuait pour près de 40 % au financement de l’allocation versée aux bénéficiaires du contrat de transition professionnelle, ne participera pas aux revenus des titulaires du nouveau contrat, sauf pour les salariés entrés avec une ancienneté comprise entre un et deux ans. Il a accepté de prendre en charge la moitié du surcoût, par rapport à l'indemnisation au niveau de l'allocation d’aide au retour à l’emploi, que représente l'allocation versée au titre du nouveau contrat à cette catégorie de bénéficiaires.
 
@@ -1345,7 +1277,6 @@ Le nouveau contrat demeure limité aux licenciés économiques, enregistrés sou
 [^26]: 26 L'allocation d’aide au retour à l’emploi est soumise à un taux de CSG-CRDS de 6,7 % sur 97 % des allocations (sauf taux réduit ou exemption pour les personnes non imposables, selon le niveau du revenu fiscal de référence et le nombre de personnes à charge).
 
 <!-- p. 69 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LICENCIEMENTS ECONOMIQUES 75
 
@@ -1358,12 +1289,9 @@ En conséquence, la Cour renouvelle les trois recommandations suivantes :
 \1. - réserver le nouveau contrat aux cas de ruptures de contrats de travail des personnes les plus éloignées de l'emploi ; 2. - ne plus considérer les bénéficiaires comme des stagiaires de la formation professionnelle, de telle sorte que les allocations soient redevables des contributions CSG-CRDS ; 3. - restituer à la sécurité sociale les recettes de cotisations sociales applicables aux indemnités compensatrices de préavis.
 
 <!-- p. 70 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
-
-#### SOMMAIRE DES REPONSES
 
 <!-- tableau id=p070-t212 pages=70 -->
-SOMMAIRE DES REPONSES
+- **Titre** : SOMMAIRE DES REPONSES
 
 |  |  |
 | --- | --- |
@@ -1373,7 +1301,6 @@ SOMMAIRE DES REPONSES
 
 <!-- p. 71 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI ET
 
@@ -1400,7 +1327,6 @@ Je partage votre souci d'un ciblage du dispositif sur les publics fragilisés su
 Concernant l'équilibre des financements, l'exonération de cotisation sociale généralisée (CSG) et de contribution au remboursement de la dette sociale (CRDS) sur les allocations perçues dans le cadre du CSP permet aux adhérents de bénéficier d'un revenu de remplacement net quasiment équivalent au revenu qu'ils percevaient auparavant. En leur assurant ainsi une réelle sécurisation financière, elle est un des facteurs de succès du dispositif.
 
 <!-- p. 72 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LICENCIEMENTS ECONOMIQUES 79
 
@@ -1419,7 +1345,6 @@ En ce qui concerne votre observation relative à la situation des bénéficiaire
 De même, vous proposez de rendre éligibles aux cotisations sociales applicables aux indemnités compensatrices de préavis, la fraction de ces indemnités, dans la limite de trois mois, reversées par les employeurs à Pôle emploi au titre du financement du dispositif. Je prends acte de la piste suggérée, mais vous indique que cette fraction permet de faire participer les ex-employeurs aux coûts du CSP et qu'une modification des équilibres de financement n'est a priori pas à l'ordre du jour, même si elle pourra être examinée dans le cadre d'une évolution ultérieure du dispositif. Enfin, j'ajoute que des cotisations sociales sont perçues sur la fraction de l'indemnité compensatrice de préavis supérieure à trois mois de salaire, reversée aux bénéficiaires de CSP.
 
 <!-- p. 74 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 6 Le syndicat intercommunal à vocation
 
@@ -1437,7 +1362,6 @@ La loi organique modifiée du 19 mars 1999 relative à la Nouvelle-Calédonie pr
 
 <!-- p. 75 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 S’agissant du grand Nouméa, même si une réorganisation des
 
@@ -1458,7 +1382,6 @@ Cet exemple montre qu’un dialogue constructif entre un exécutif local et son 
 Dans le contexte spécifique à la Nouvelle-Calédonie, il témoigne également de l’attention portée à l’accompagnement du processus institutionnel « sui generis » dans lequel est engagé le territoire, ici en encourageant le développement maîtrisé de la coopération, encore balbutiante, entre communes.
 
 <!-- p. 76 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT INTERCOMMUNAL A VOCATION MULTIPLE EAUX ET DECHETS VOH-KONE-POUEMBOUT EN NOUVELLE-CALEDONIE 83
 
@@ -1488,7 +1411,6 @@ Le syndicat est désormais plus vigilant sur l’application des règles relativ
 
 <!-- p. 77 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## II - Des progrès à poursuivre en matière de gestion
 
@@ -1515,7 +1437,6 @@ La chambre territoriale des comptes a observé que les compétences attribuées 
 Alors que l’objectif assigné à l’intercommunalité dans ce schéma visait une véritable coopération de projet, les compétences attribuées au syndicat ne portent, par exemple, ni sur la gestion des équipements ni sur le transport interurbain.
 
 <!-- p. 78 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT INTERCOMMUNAL A VOCATION MULTIPLE EAUX ET DECHETS VOH-KONE-POUEMBOUT EN NOUVELLE-CALEDONIE 85
 
@@ -1536,12 +1457,9 @@ Dans ces conditions, pour faciliter le développement de ce mode de gestion publ
 - d’envisager, avec l’Etat, une refonte du code des communes de la Nouvelle-Calédonie pour y introduire une possibilité de développer d’autres formes de coopération que le syndicat.
 
 <!-- p. 79 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
-
-#### SOMMAIRE DES REPONSES
 
 <!-- tableau id=p079-t254 pages=79 -->
-SOMMAIRE DES REPONSES
+- **Titre** : SOMMAIRE DES REPONSES
 
 |  |  |
 | --- | --- |
@@ -1554,7 +1472,6 @@ SOMMAIRE DES REPONSES
 
 <!-- p. 80 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE L’INTERIEUR, DES COLLECTIVITES
 
@@ -1573,7 +1490,6 @@ Une première étape vers cette refonte a été franchie par la loi du 3 août 2
 Dès lors que la création de cette fiscalité locale sera achevée, le ministère chargé de l'outre-mer accompagnera les autorités calédoniennes dans le développement de 1'intercommunalité à fiscalité propre.
 
 <!-- p. 81 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE SYNDICAT INTERCOMMUNAL A VOCATION MULTIPLE EAUX ET DECHETS VOH-KONE-POUEMBOUT EN NOUVELLE-CALEDONIE 89
 
@@ -1587,7 +1503,6 @@ J’ai l’honneur de vous faire savoir que cette insertion n’appelle pas d’
 
 <!-- p. 82 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT DU SYNDICAT INTERCOMMUNAL
 
@@ -1598,14 +1513,12 @@ VOH-KONE-POUEMBOUT
 J’ai l’honneur de vous informer que l’insertion relative au SIVOM Eaux et Déchets VKP n’appelle pas de réponse de ma part.
 
 <!-- p. 83 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Deuxième partie
 
 # La Cour insiste
 
 <!-- p. 84 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Deuxième partie
 
@@ -1626,7 +1539,6 @@ J’ai l’honneur de vous informer que l’insertion relative au SIVOM Eaux et 
 ## 5- Les industries d’armement : un point de vigilance
 
 <!-- p. 85 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 1 Les dépenses fiscales : des réductions
 
@@ -1648,7 +1560,6 @@ Elle a recommandé, en particulier, de clarifier la définition des dépenses fi
 
 <!-- p. 86 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’examen des suites données à ces recommandations montre que certaines d’entre elles ont été suivies d’effets. Les lois de finances votées en 2011 incluent de nouvelles mesures de réduction du coût des dépenses fiscales. La définition qui en est donnée dans le rapport annexé au projet de loi de finances pour 2012 est plus précise. Un rapport présentant une évaluation de nombreux dispositifs a été publié.
 
@@ -1665,7 +1576,6 @@ Elles concernent principalement l’impôt sur le revenu (à hauteur de 35,1 Md�
 Le coût de seulement 17 d’entre elles, ou encore le coût de celles rattachées à trois des missions budgétaires (solidarité, insertion et égalité des chances ; travail et emploi ; ville et logement), représente plus de la moitié du coût total.
 
 <!-- p. 87 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 97
 
@@ -1693,7 +1603,6 @@ Constatant que figurent seulement sur cette liste les dispositifs se traduisant 
 
 <!-- p. 88 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Un progrès réel dans la loi de finances pour 2012,
 
@@ -1714,7 +1623,6 @@ L’application de cette norme supposerait de mesurer l’impact des taux rédui
 [^31]: 31 Les mesures dérogatoires relatives aux impôts affectés aux administrations sociales constituent, en effet, des « niches sociales ». Sa liste en est donnée en annexe des projets de lois de financement de la sécurité sociale, liste dont la Cour a aussi critiqué le contenu dans ses rapports sur l’application des lois de financement.
 
 <!-- p. 89 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 99
 
@@ -1734,7 +1642,6 @@ Les dispositions fiscales qui résultent de la qualification juridique de certai
 
 <!-- p. 90 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Une approche plus économique conduirait, cependant, à les classer parmi les mesures dérogatoires32.
 
@@ -1751,7 +1658,6 @@ Enfin, la recommandation de la Cour visant à étendre le champ des dépenses fi
 [^32]: 32 La détaxation du carburant utilisé sur les vols intérieurs ne résulte pas d’une obligation internationale et devrait, en tout état de cause, figurer parmi les dépenses fiscales. 33 Seule une mesure, d’un coût inférieur à 0,5 M€, a été retirée de la liste. 34 Au-delà de celles concernant les impôts locaux et prises en charge par l’Etat qui figurent sur la liste depuis plusieurs années.
 
 <!-- p. 91 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 101
 
@@ -1775,7 +1681,6 @@ Les documents budgétaires ne permettent donc pas de mesurer l’importance des 
 
 <!-- p. 92 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Selon le rapport annexé au projet de loi de finances pour 2012, la fiabilité du chiffrage est « bonne » ou « très bonne » pour 50 % des dépenses fiscales. Pour l’autre moitié, soit le coût affiché est un « ordre de grandeur », soit aucune estimation n’est donnée. Ces deux dernières catégories représentaient 54 % des dépenses fiscales dans le PLF pour 2006 (en nombre de mesures35).
 
@@ -1794,7 +1699,6 @@ La Cour réitère donc la recommandation formulée dans le rapport public annuel
 [^35]: 35 Le coût total des dépenses fiscales indiqué en annexe des projets de loi de finances n’est que la totalisation des coûts de celles qui sont chiffrées. 36 Le coût de certaines mesures étant encore stabilisé entre 2010 et 2011 dans le projet de loi de finances pour 2012.
 
 <!-- p. 93 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 103
 
@@ -1818,7 +1722,6 @@ Le plan de relance a eu un impact très important sur le coût du crédit d’im
 
 <!-- p. 94 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 D’après les rapports sur les prélèvements obligatoires annexés aux PLF, le plan de relance a augmenté le coût du CIR de 3,8 Md€ en 2009 et de 1,8 Md€ en 2010, puis le diminuerait de 1,5 Md€ en 2011 et 2,2 Md€ en 2012.
 
@@ -1828,10 +1731,8 @@ Il pourrait donc sembler justifié de rajouter le coût de cette mesure pour 201
 
 Enfin, parmi les mesures annoncées le 7 novembre 2011, seule la hausse de 5,5 à 7,0 % du taux de TVA appliqué à certains produits (figurant sur la liste des dépenses fiscales) réduit ce coût en 2012.
 
-##### Le coût des dépenses fiscales de 2010 à 2012 (Md€)
-
 <!-- tableau id=p094-t445 pages=94 -->
-Le coût des dépenses fiscales de 2010 à 2012 (Md€)
+- **Titre** : Le coût des dépenses fiscales de 2010 à 2012 (Md€)
 
 |  | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -1841,16 +1742,15 @@ Le coût des dépenses fiscales de 2010 à 2012 (Md€)
 | Amendements au PLF 2012 |  |  | < 0,1 |
 | › Mesures du 7/11/11 |  |  | - 1,2 |
 | › Coût corrigé | 70,9 | 70,1 | 66,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes sur la base des rapports annexés au PLF 2012
+- **Source** : Cour des comptes sur la base des rapports annexés au PLF 2012
+<!-- /tableau -->
 
 Le coût ainsi corrigé des dépenses fiscales diminuerait de 0,8 Md€ en 2011 puis de 3,2 Md€ en 2012, soit de 1,1 % puis 4,6 %. Les mesures nouvelles prises depuis l’été 200840 expliquent cette réduction du coût des dépenses fiscales à hauteur de 3,4 Md€ en 2011 et de 4,5 Md€  de plus en 2012, mais leur effet est en partie compensé par la croissance spontanée
 
 [^39]: 39 La Cour avait donné cet exemple pour appuyer sa recommandation visant à étendre le champ des dépenses fiscales aux impôts affectés à d’autres organismes publics. 40 Date du début de l’application de la règle de gage inscrite dans la première loi de programmation et à partir de laquelle les mesures nouvelles peuvent être facilement récapitulées (le ministère chargé du budget tenant un « compteur de gages »).
 
 <!-- p. 95 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 105
 
@@ -1876,7 +1776,6 @@ Le recensement de tels dispositifs suppose toutefois de fixer d’autres normes 
 
 <!-- p. 96 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 A titre seulement indicatif, et sans se prononcer sur ce que pourraient être de nouvelles normes de référence, les dispositifs suivants, dont la modification a un impact budgétaire en 2011 ou 2012, ont été retenus dans le présent rapport : reports, en avant et en arrière, des déficits des entreprises ; abattement dérogatoire pour durée de détention sur les plus-values immobilières ; quote-part pour frais et charges appliquée aux dividendes et aux plus-values de long terme sur les titres de participation ; réduction des droits de donation ; seuil de cession pour l’imposition des plus-values de cession de valeurs mobilières ; taux réduit de TVA sur les offres dites « triple play ».
 
@@ -1895,7 +1794,6 @@ La deuxième concerne les dépenses fiscales inscrites sur la liste annexée aux
 [^45]: 45 3,4 Md€ en 2011 et 4,5 Md€ en 2012.
 
 <!-- p. 97 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 107
 
@@ -1919,7 +1817,6 @@ Dans son rapport public annuel 2011, la Cour notait que deux méthodes pouvaient
 
 <!-- p. 98 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Celles-ci peuvent toutefois être justifiées par leurs effets économiques et sociaux. Elles peuvent en effet favoriser des comportements favorables à l’intérêt général ou contribuer à une meilleure distribution du revenu disponible des ménages.
 
@@ -1942,7 +1839,6 @@ Comme la Cour l’avait noté dans son rapport public thématique de février 20
 [^46]: 46 Une variante de ce « coup de rabot » peut consister à réduire le plafond global des crédits et réductions d’impôts obtenues par chaque contribuable (actuellement fixé à 20 000 € majorés de 8 % du revenu imposable). 47 Les exonérations, par exemple, ne comprennent généralement ni taux ni plafonds sur lesquels donner un « coup de rabot ».
 
 <!-- p. 99 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 109
 
@@ -1966,7 +1862,6 @@ Des échanges ont eu lieu avec quelques administrations en-dehors des ministère
 
 <!-- p. 100 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La très grande hétérogénéité des informations disponibles et le manque de temps pour procéder à des analyses statistiques lourdes ne pouvaient que limiter la qualité de certaines évaluations. Les niches pour lesquelles les enjeux financiers sont les plus importants ont cependant fait l’objet d’études plus approfondies qui ont parfois été confiées à des centres de recherche. En dépit de l’hétérogénéité des données disponibles, les rapporteurs ont utilisé des méthodes harmonisées et les résultats sont présentés sous une forme standardisée. En particulier, l’efficience de chaque mesure a été notée sur une échelle de 0 (mesure inefficiente) à 3 (mesure très efficiente). Le coût des dépenses fiscales notées 0 ou 1, c’est-à-dire peu ou pas efficientes, s’élève à 40 Md€.
 
@@ -1979,7 +1874,6 @@ La réduction d’impôt en faveur des investissements productifs outre-mer, qui
 Sous ces réserves, les marges de réduction des dépenses fiscales mises en évidence par ce rapport sont très importantes et elles ont été peu
 
 <!-- p. 101 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 111
 
@@ -2009,7 +1903,6 @@ La Cour avait aussi souligné que la convergence fiscale entre la France et l’
 
 <!-- p. 102 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Dans son rapport public annuel 2011, elle avait aussi noté que la prime pour l’emploi et le revenu de solidarité active visent des objectifs très proches et qu’une meilleure articulation entre les deux dispositifs, passant éventuellement par la suppression de l’un d’eux et l’adaptation de l’autre, est nécessaire.
 
@@ -2028,7 +1921,6 @@ Les mesures nouvelles prises depuis 2008 pourraient réduire le coût des dépen
 La règle inscrite dans la loi de programmation pour encadrer l’évolution des dépenses fiscales sera probablement respectée en 2011 et, 48 Le taux réduit de TVA en Allemagne est de 7 %, mais beaucoup plus de produits y sont imposés au taux normal.
 
 <!-- p. 103 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 113
 
@@ -2039,7 +1931,6 @@ En effet, si de nombreuses dépenses fiscales ont une utilité économique et so
 Les efforts de réduction du déficit public doivent porter prioritairement sur les dépenses publiques. De nouvelles hausses des prélèvements obligatoires étant cependant inévitables, il est préférable d’en élargir l’assiette, en supprimant des niches, plutôt que d’en augmenter le taux.
 
 <!-- p. 104 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -2049,7 +1940,6 @@ Réponse commune du ministre de l’économie, des finances et de l’industrie 
 
 <!-- p. 105 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE COMMUNE DU MINISTRE DE L’ECONOMIE, DES FINANCES ET DE L’INDUSTRIE ET DE LA MINISTRE DU
 
@@ -2066,7 +1956,6 @@ La mise en place d’une procédure de validation de la norme des dépenses fisc
 Il est surprenant de constater que la Cour pointe, en la critiquant, la stabilité du périmètre des dépenses fiscales en PLF 2012, après avoir préalablement regretté les nombreux reclassements et déclassements opérés lors des précédents PLF. En outre, la réforme de l’abattement pour durée de détention applicable aux plus-values immobilières et le plafonnement du
 
 <!-- p. 106 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES DEPENSES FISCALES 117
 
@@ -2080,7 +1969,6 @@ La Cour souligne l’intérêt de la démarche d’évaluation et la qualité de
 
 <!-- p. 107 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour recommande également dans son rapport d’aller plus loin que la LPFP et le gel en valeur du coût des dépenses fiscales, en introduisant un montant minimum annuel de réduction de dépenses fiscales. Cette évolution de la règle de la LPFP ne semble pas souhaitable, dans la mesure où un objectif similaire existe déjà dans la LPFP sur le champ des prélèvements obligatoires. Cette enveloppe annuelle définissant un minimum de mesures nouvelles de prélèvements obligatoires avait d’ailleurs été introduite car elle permettait de contourner la difficulté de définition des dépenses fiscales, avec un champ plus large. De plus, dans les faits, une grande partie des mesures relatives à la LPFP a été concentrée sur les dépenses fiscales, niches sociales et les dispositifs dérogatoires.
 
@@ -2089,7 +1977,6 @@ La Cour met enfin en avant certaines dépenses fiscales dont une partie pourrait
 Tels sont les éléments que nous souhaitons communiquer à la Cour.
 
 <!-- p. 108 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 2 La réforme portuaire : une mise en œuvre marquée par des
 
@@ -2111,7 +1998,6 @@ Beaucoup des observations alors faites, ainsi qu’à l’occasion des contrôle
 
 <!-- p. 109 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Un premier suivi49, dont il a été rendu compte dans le rapport public annuel 2010 de la Cour, l’a relevé, tout en soulignant que les enseignements tirés de la réforme du statut des dockers invitaient à la prudence et en recommandant que la mise en œuvre de la réforme soit guidée par la même volonté que celle ayant inspiré l’élaboration des règles nouvelles.
 
@@ -2132,7 +2018,6 @@ Celle-ci doit permettre aux grands ports français de métropole de relever le d
 [^49]: 49 « Les ports français face aux mutations du transport maritime », tome 2 du rapport public annuel 2010, pp. 185 et suivantes. 50 Ce transfert n’a pas toujours eu lieu, comme prévu, vers les entreprises de manutention. Ainsi, dans le premier port français, celui de Marseille, l’essentiel des dockers est employé par deux groupements d’employeurs - l’un pour Marseille même, l’autre pour Fos -, qui sont de fait cogérés avec le syndicat dominant.
 
 <!-- p. 110 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 121
 
@@ -2154,7 +2039,6 @@ Parmi les trois premiers ports français51, seul celui du Havre a su conserver s
 
 <!-- p. 111 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## I - Une gouvernance rénovée et des stratégies
 
@@ -2175,7 +2059,6 @@ S’agissant notamment des conflits d’intérêts, fréquents au sein des ancie
 Les directeurs généraux des ports, se sont engagés avec détermination dans la mise en œuvre de la réforme, en ayant  établi une relation de confiance avec les présidents des conseils de surveillance. Des conseils de développement ont su prendre leur vraie place dans le fonctionnement du port. Les comités d’audit ont contribué à l’amélioration de la gestion du port. Le conseil de coordination de la
 
 <!-- p. 112 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 123
 
@@ -2201,7 +2084,6 @@ Pour les grands projets d’investissement, diverses difficultés, administrativ
 
 <!-- p. 113 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Du fait de ces évolutions, les trajectoires financières inscrites dans les projets stratégiques ne sont  plus d’actualité : à Nantes-Saint-Nazaire, un volume d’investissement de 302 M€ était prévu entre 2009 et 2013 ; la révision faite dans le cadre du projet d’entreprise, arrêté depuis lors, conduit à un total de 179 M€ dans cette période, soit un montant moindre de 44 %. Les actualisations faites se traduisent pareillement par des prévisions inférieures à celles envisagées dans le projet stratégique, de 44 % au Havre et de 29 % à Marseille.
 
@@ -2216,7 +2098,6 @@ L’objectif du ministère est désormais de mettre au point l’ensemble de ces
 Les contrats pluriannuels doivent effectivement être conclus le plus rapidement possible, en cohérence avec  la révision des projets stratégiques.
 
 <!-- p. 114 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 125
 
@@ -2238,16 +2119,13 @@ Les conditions dans lesquelles les outillages ont été cédés se sont avérée
 
 <!-- p. 115 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### 1 - Une vente des outillages à bas prix
 
 Les outillages ont été vendus à un prix très bas, souvent en-deçà même de leur valeur nette comptable.
 
-##### L’évaluation et le prix des outillages cédés (en M€) 52
-
 <!-- tableau id=p115-t252 pages=115 -->
-L’évaluation et le prix des outillages cédés (en M€) 52
+- **Titre** : L’évaluation et le prix des outillages cédés (en M€) 52
 
 | Ports | Première expertise, réalisée par le port | Contre- ou seconde expertise | Valeur nette comptable | Prix de cession des outillages (HT) |
 | --- | --- | --- | --- | --- |
@@ -2258,16 +2136,15 @@ L’évaluation et le prix des outillages cédés (en M€) 52
 | Rouen | 36,2 | De 22,4 à 28,4 | 22,5 | 20,5 |
 | Bordeaux | 16,8 |  | 16,7 | 7,5 |
 | La Rochelle 54 | 9,3 |  | 6,5 | 2,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des réponses des ports et des actes de mutation concernés
+- **Source** : Cour des comptes, à partir des réponses des ports et des actes de mutation concernés
+<!-- /tableau -->
 
 Le tableau ci-dessus rend compte de la vente des outillages. A titre d’exemple, au Havre, les outillages étaient estimés lors d’une première expertise à 42,8 M€, puis lors d’une seconde expertise à 29 M€, leur valeur nette comptable étant de 15,1 M€, et ils ont finalement été cédés pour 13,9 M€ ; à Bordeaux, l’expertise donnait une valeur de 16,8 M€, la valeur nette comptable était de 16,7 M€, le prix de vente a été de 7,5 M€.
 
 Les discussions entre les grands ports maritimes et les acquéreurs ont été serrées. 52 Le tableau a trait à la cession des outillages, portiques et grues, et de leurs accessoires. Il ne prend pas en compte la cession d’autres biens mobiliers (comme des équipements électriques de transformateurs au Havre) ou de biens immobiliers, comme des terre-pleins, des bâtiments, des hangars, des réseaux, etc. 53 Ne sont pris en compte que les grues et portiques, pour lesquels une expertise et une contre-expertise ont été réalisées et qui avaient une valeur nette comptable. Ne sont notamment pas comptés les outillages neufs du terminal céréalier cédés à leur valeur à neuf. 54 Données relatives à onze grues vendues, avec leurs apparaux. Deux grues, cédées sous conditions suspensives de remise en état et dont l’état n’aurait pas permis une valorisation, ne sont pas prises en compte.
 
 <!-- p. 116 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 127
 
@@ -2285,7 +2162,6 @@ La commission nationale d’évaluation des cessions d’outillages portuaires, 
 
 <!-- p. 117 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Lorsque les conditions de cession venaient en discussion devant le conseil de surveillance, ce qui était rare, le débat suscitait de fortes réactions des délégués syndicaux. A Nantes, lors d’une telle réunion55, le représentant du personnel en est venu à parler de « bradage » des outillages.
 
@@ -2310,7 +2186,6 @@ Dans quelques cas, il a été convenu que le port compenserait, sur une période
 [^55]: 55 Réunion du conseil de surveillance du 28 mai 2010.
 
 <!-- p. 118 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 129
 
@@ -2334,7 +2209,6 @@ A Bordeaux, le bénéficiaire de la convention de terminal, qui concerne les tro
 
 <!-- p. 119 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 A La Rochelle, des dissensions sont apparues lors du transfert des terminaux, un manutentionnaire minoritaire mettant en cause, devant le tribunal administratif et la justice européenne, l’attribution de trois terminaux aux entreprises d’un groupe de dimension internationale, qui, tout en ne traitant pas la majorité du trafic, assure les neuf dixièmes de celui qui est manutentionné56. Ce manutentionnaire a dénoncé la création d’une situation monopolistique. Après appel à candidatures, les deux terminaux restant à transférer ont alors été attribués à une structure constituée par un opérateur émanant du monde agricole et par ce manutentionnaire minoritaire.
 
@@ -2345,7 +2219,6 @@ Les difficultés rencontrées à La Rochelle montrent, dans un port dont le nomb
 Au sein du grand port maritime de Marseille, lors du transfert du terminal à conteneurs de Fos, les deux manutentionnaires qui y sont simultanément actifs ne sont pas parvenus à s’entendre, l’un des deux considérant qu’un accord assurerait une position dominante au groupe de dimension internationale dont dépend l’autre et qui contrôle déjà d’autres terminaux. Une solution a fini par émerger grâce à un rééquilibrage des forces, chacun des deux manutentionnaires étant adossé à un puissant groupe, et un partage est intervenu dans le transfert des principaux 56 Le trafic manutentionné ne représente qu’une partie du trafic total des ports, pour l’essentiel celui des conteneurs et des pondéreux ; par ailleurs, une partie du trafic manutentionné peut n’être pas réalisé par les outillages publics et les agents du port. A Rouen, par exemple, le trafic manutentionné représente 17 % du trafic total en 2010 et celui manutentionné par de l’outillage public, appartenant au port, en constitue 12 %. A La Rochelle, en 2008, 13 % du trafic est manutentionné et le terminal céréalier dispose d’un outillage privé, exploité par des agents de l’opérateur.
 
 <!-- p. 120 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 131
 
@@ -2371,7 +2244,6 @@ Tout en ayant pris un important retard par rapport au calendrier fixé par la lo
 
 <!-- p. 121 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les organisations syndicales demandaient, en effet, la mise en place d’un dispositif de préretraite, pouvant aller jusqu’à 5 ans d’anticipation. Finalement, à l’automne 2010, les négociations se sont heurtées au débat sur la réforme des retraites, au cours duquel les perspectives étaient plus celles d’un relèvement de l’âge de départ à la retraite que d’un abaissement.
 
@@ -2392,7 +2264,6 @@ Dans cinq ports sur sept, ces accords ont abouti à partir d’avril 2011, c’e
 L’accord local prévoit, sauf une exception (à La Rochelle), une possibilité de départ anticipé à la retraite, sous la forme d’un congé de fin de carrière ou d’une cessation anticipée d’activité. Ce mécanisme se cumule avec la cessation anticipée d’activité « amiante », ainsi qu’avec le dispositif  instauré par la nouvelle convention collective.
 
 <!-- p. 122 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 133
 
@@ -2412,7 +2283,6 @@ Au total, les grands ports maritimes ont provisionné en 2010, au titre du volet
 
 <!-- p. 123 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Un transfert partiel vers les entreprises de
 
@@ -2431,7 +2301,6 @@ D’autres solutions sont inventées, qui conduisent le port à rester partenair
 A Bordeaux, le port détient une participation de 20 % au sein de l’opérateur qui a été constitué. Sur le terminal à conteneurs des bassins marseillais, les agents sont transférés dans une société dont le port a acquis 34 % des actions. A Nantes, c’est la formule du groupement 57 Les solutions impliquent souvent une participation du port dans l’exploitation des terminaux, contrairement au principe qui interdit aux ports de poursuivre cette exploitation. La loi a, en effet, prévu des exceptions à ce principe. À titre exceptionnel, si le projet stratégique le prévoit et après accord de l’autorité administrative compétente, le port peut exploiter les outillages : en régie ou à travers des filiales, à condition qu’il s’agisse d’activités ou de prestations accessoires dans l’ensemble des activités d’outillage présentes sur le port ; par l’intermédiaire d’une filiale, après l’échec d’un appel à candidatures pour le transfert de l’exploitation d’un terminal ; en détenant des participations minoritaires dans une personne morale de droit privé ; par l’intermédiaire de filiales pour un motif d’intérêt national, dans le cadre de l’amendement dit « pétrolier » (cf. note suivante). 58 Cette filiale a été créée pour l’exploitation des terminaux pétroliers de Fos-Lavera, conformément à la loi du 4 juillet 2008, à la suite de l’amendement dit « pétrolier », directement issu de la conclusion d’un rude conflit social de la fin 2008.
 
 <!-- p. 124 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 135
 
@@ -2453,7 +2322,6 @@ Par ailleurs, la coexistence de structures séparées dans beaucoup de ports pou
 
 <!-- p. 125 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ainsi, les transferts de personnel n’ont été réalisés, dans l’urgence de la mise en œuvre de la réforme, que de façon minoritaire selon un schéma réellement fidèle aux ambitions de la loi de juillet 2008.
 
@@ -2472,7 +2340,6 @@ Quoi qu’il en soit, la réforme met en relief un suréquipement des quais, acc
 Le même travail est accompli dorénavant avec moins d’engins : à titre d’exemple, à Rouen, 20 engins suffisent à la tâche, au lieu de 25 auparavant ; dans le « bassin à flots » de La Rochelle, trois engins s’acquittent de l’ouvrage de cinq.
 
 <!-- p. 126 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 137
 
@@ -2494,7 +2361,6 @@ La question de l’adaptation de leurs effectifs propres demeure posée dans les
 
 <!-- p. 127 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Une fiabilité à développer
 
@@ -2517,7 +2383,6 @@ La question du dynamisme commercial des grands ports maritimes, outre la respons
 En même temps qu’il a transféré des terminaux, l’Etat a augmenté son pouvoir dans la nouvelle gouvernance des ports. Cette évolution
 
 <!-- p. 128 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 139
 
@@ -2539,7 +2404,6 @@ concernant les grands ports maritimes eux-mêmes : 1. - se dégager, le plus rap
 
 <!-- p. 129 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 \3. - réviser les projets stratégiques, élaborés dans une hâte excessive et assortis d’objectifs de développement manifestement irréalistes et incohérents entre eux ;
 
@@ -2552,7 +2416,6 @@ concernant les grands ports maritimes eux-mêmes : 1. - se dégager, le plus rap
 \5. - fixer par un contrat pluriannuel les engagements réciproques entre lui-même et les grands ports maritimes, en précisant les objectifs assignés à ceux-ci, ainsi que son appui aux investissements et sa politique de dividende ; 6. - reconnaître, dans les textes, aux directeurs généraux des grands ports maritimes une mission « d’ensemblier » dans le domaine du développement économique et de la promotion commerciale des ports, sans évidemment exonérer les opérateurs de terminaux de leurs responsabilités accrues en la matière ; 7. - élaborer de véritables orientations stratégiques pour les ports et s’y tenir ; 8. - dans le domaine du développement durable, clarifier les choix, après une réflexion avec les instances de la nouvelle gouvernance des ports.
 
 <!-- p. 130 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -2577,7 +2440,6 @@ concernant les grands ports maritimes eux-mêmes : 1. - se dégager, le plus rap
 
 <!-- p. 131 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE L’ECONOMIE, DES FINANCES
 
@@ -2594,7 +2456,6 @@ S’agissant de la gouvernance des GPM, la réforme a effectivement permis un ce
 La modernisation de la gouvernance des ports repose également, de manière essentielle, sur le renforcement du rôle des présidents de directoire des GPM dans le domaine du développement économique et de la promotion commerciale des ports. Je m’associe pleinement, à ce titre, à la
 
 <!-- p. 132 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 143
 
@@ -2602,7 +2463,6 @@ recommandation de la Cour s’agissant du rôle d’« ensemblier » et d’anim
 
 <!-- p. 133 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -2617,7 +2477,6 @@ Je souhaite en particulier que le réexamen des projets stratégiques des établ
 J'appelle également de mes vœux, dès que possible, la signature de contrats pluriannuels entre l'Etat et les établissements qui assigneront aux ports des objectifs précis tout en formalisant la stratégie de l'Etat. Avec la mise en place d'indicateurs associés à ces objectifs, une démarche d'évaluation pourra être mise en place permettant de mesurer régulièrement les résultats des établissements notamment en termes de compétitivité et de fiabilité, de respect des normes juridiques ou environnementales, de qualité de service ou de maîtrise des dépenses.
 
 <!-- p. 134 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 145
 
@@ -2629,7 +2488,6 @@ J’ai l’honneur de vous faire connaître que je n’ai aucune observation à 
 
 <!-- p. 135 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT PAR INTERIM DU DIRECTOIRE
 
@@ -2638,7 +2496,6 @@ DU GRAND PORT MARITIME DE DUNKERQUE
 J’ai l’honneur de vous informer que l’insertion n’appelle aucune observation de ma part et que je ne souhaite pas publier de réponse.
 
 <!-- p. 136 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 147
 
@@ -2662,7 +2519,6 @@ De plus notre activité conteneurs est globalement bénéficiaire au sens de not
 
 <!-- p. 137 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 France. Il faut cependant noter que le GPMH n’a pas d’autre choix compte tenu de l’importance de ce trafic.
 
@@ -2677,7 +2533,6 @@ Le statut et la refonte des projets stratégiques sont pour nous, qui avons ferm
 A notre sens, le projet stratégique doit donc rester un document d’orientation souvent rediscuté (tous les deux ou trois ans). Il doit aussi présenter différents scénarii possibles en s’attachant à décrire et à se préparer aux conséquences des plus marquants d’entre eux que ce soit dans
 
 <!-- p. 138 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 149
 
@@ -2697,7 +2552,6 @@ La question des dividendes qui fait couler tant d’encre et de salive n’en es
 
 <!-- p. 139 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ###### Commentaires détaillés
 
@@ -2720,7 +2574,6 @@ Restent deux portiques à conteneurs dont la cession est en cours pour un prix d
 La vente de ces deux portiques, qui n’est pas acquise à ce jour, dénote donc elle aussi beaucoup plus d’errements dans les choix antérieurs des investissements que d’errements dans le processus de cession. Cette cession
 
 <!-- p. 140 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 151
 
@@ -2742,12 +2595,11 @@ Pour le Terminal MTV, dans la phase de gré à gré, la méthode « du plan d’
 
 <!-- p. 141 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La CNE a validé la totalité des cessions intervenues dans la phase de gré à gré.
 
 <!-- tableau id=p141-t249 pages=141 -->
-A notre sens, votre tableau devrait donc être rempli de la manière suivante :
+- **Titre** : A notre sens, votre tableau devrait donc être rempli de la manière suivante :
 
 |  | 1ère Galtier | Galtier 2 | Valeur nette comptable | Prix de cession outillages |
 | --- | --- | --- | --- | --- |
@@ -2779,7 +2631,6 @@ Les taux appliqués au Havre n’étaient pas compris entre 3 % et 3,5 % et n’
 [^20]: 20 ans à 4,8 %
 
 <!-- p. 142 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 153
 
@@ -2807,7 +2658,6 @@ De là à dire que la démarche a échoué au Havre est un peu hâtif puisque la
 
 <!-- p. 143 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU DIRECTEUR GENERAL DU GRAND PORT MARITIME
 
@@ -2816,7 +2666,6 @@ DE MARSEILLE
 Je vous informe que le grand port maritime de Marseille ne souhaite pas apporter de réponse à ce rapport.
 
 <!-- p. 144 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 155
 
@@ -2828,7 +2677,6 @@ Je vous informe que ce projet n’appelle pas de réponse de ma part.
 
 <!-- p. 145 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU DIRECTEUR GENERAL DU GRAND PORT MARITIME
 
@@ -2837,7 +2685,6 @@ DE LA ROCHELLE
 Je vous confirme que le grand port maritime de La Rochelle, n'a pas de réponse complémentaire à apporter à ce rapport.
 
 <!-- p. 146 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA REFORME PORTUAIRE 157
 
@@ -2848,7 +2695,6 @@ DE ROUEN
 Je n'ai pas d'observations à formuler sur ce rapport, mais qu'il me soit permis de saluer la qualité du travail réalisé ainsi que son objectivité par rapport à une réforme à peine achevée, voire en cours d'achèvement au moment des entretiens de la mission.
 
 <!-- p. 147 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 3 L’utilisation des crédits du fonds social
 
@@ -2872,7 +2718,6 @@ Les crédits affectés par l’Union européenne à la politique de cohésion, e
 
 <!-- p. 148 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En raison de l’élargissement de l’Union européenne, le volume global des crédits du FEDER et du FSE affectés à la France59 a diminué d’un quart entre les programmations 2000-2006 et 2007-2013. La France reçoit, pour l’ensemble de la période 2007-2013, une enveloppe de crédits de 14,3 Md€ représentant 4,1 % de l’ensemble des allocations financières de la « politique de cohésion ». A titre de comparaison, les crédits affectés à l’Allemagne s’élèvent à 26,3 Md€ et au Royaume Uni à 10,6 Md€.
 
@@ -2893,7 +2738,6 @@ Depuis 1988, les principes organisant la mise en œuvre des fonds structurels so
 59La France n’est pas éligible au Fonds de cohésion. Il concerne pour l’essentiel les nouveaux Etats membres.
 
 <!-- p. 149 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’UTILISATION DES CREDITS DU FONDS SOCIAL EUROPEEN 161
 
@@ -2915,7 +2759,6 @@ Pour la programmation 2000-2006, six axes d’intervention ont été définis :
 
 <!-- p. 150 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 -axe 3 : apprentissage, renforcement de l’enseignement professionnel,  lutte contre le décrochage scolaire, validation des acquis de l’expérience, orientation des publics et individualisation des formations ;
 
@@ -2934,7 +2777,6 @@ Cette forte dispersion des objectifs assignés au fonds social européen par la 
 Pour la programmation future 2014-2020, le nécessaire resserrement de la stratégie devrait conduire à de dégager une vision claire des mesures à financer et à effectuer des choix dans le nombre d’acteurs pour lesquels le FSE constitue un soutien financier à leurs actions.
 
 <!-- p. 151 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’UTILISATION DES CREDITS DU FONDS SOCIAL EUROPEEN 163
 
@@ -2956,7 +2798,6 @@ Pour un volume de crédits comparable, l’Angleterre ne dispose que de 50 organ
 
 <!-- p. 152 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### Les exemples anglais et portugais.
 
@@ -2979,7 +2820,6 @@ Par ailleurs, des subventions globales avaient été accordées à une quarantai
 Cet effort de réduction du nombre d’organismes intermédiaires doit être poursuivi au cours de la prochaine programmation et s’accompagner en particulier d’une rationalisation de l’intervention des plans locaux d’insertion par l’emploi et des conseils généraux en matière
 
 <!-- p. 153 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’UTILISATION DES CREDITS DU FONDS SOCIAL EUROPEEN 165
 
@@ -3005,7 +2845,6 @@ La gestion des crédits européens repose sur la distinction des autorités de g
 
 <!-- p. 154 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Dans son rapport annuel 2006, la Cour avait relevé trois carences : le département FSE de la DGEFP n’avait pas réussi à s’affirmer dans son rôle de pilotage du programme opérationnel ; les fonctions de gestion et de certification n’étaient pas suffisamment séparées ; le dispositif national de contrôle présentait de nombreuses faiblesses.
 
@@ -3020,7 +2859,6 @@ Les missions de l’autorité d’audit, assurées par la commission interminist
 63Le programme opérationnel « compétitivité régionale et emploi » a pris la suite du programme Objectif 3 pour les régions de métropole.
 
 <!-- p. 155 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’UTILISATION DES CREDITS DU FONDS SOCIAL EUROPEEN 167
 
@@ -3042,7 +2880,6 @@ D’une part, la Commission européenne peut ne pas suivre l’avis de la CICC e
 
 <!-- p. 156 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 D’autre part, la DGEFP a été dans l’obligation de procéder en 2005 à une minoration de 118,1 M€ du volume des dépenses déclarées à la Commission entre 2000 et mi 2005, à la suite de l’ensemble des contrôles effectués. La Commission européenne avait, en effet, diligenté des audits qui avaient révélé des carences systémiques dans les procédures de contrôle de service fait et de certification des dépenses. Cette correction financière, qui a pour l’essentiel un caractère forfaitaire, porte sur 59,4 M€ de crédits FSE pour le volet déconcentré de la gestion et à 58,7 M€ sur le volet national du programme.
 
@@ -3061,7 +2898,6 @@ Si le besoin total de financement qui restera à la charge de l’Etat ne pourra
 Les aides du FSE permettent de rembourser des dépenses effectuées, correspondant à des mesures éligibles aux financements du FSE et répondant aux conditions de régularité fixées par les règlements européens, notamment en ce qui concerne le respect des règles de concurrence.
 
 <!-- p. 157 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’UTILISATION DES CREDITS DU FONDS SOCIAL EUROPEEN 169
 
@@ -3075,7 +2911,6 @@ Leur mise en œuvre en France commence seulement à voir le jour :
 
 <!-- p. 158 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - La réduction des délais de paiement
 
@@ -3092,7 +2927,6 @@ La DGEFP estime, pour la programmation actuelle, les délais moyens d’instruct
 Ces délais ont, pour une part, leur origine dans la complexité des règles européennes de justification des crédits et dans la difficulté pour les services instructeurs de l’Etat de récupérer, auprès des porteurs de projets, l’ensemble des pièces justificatives de la dépense. Ils apparaissent cependant excessifs, en particulier les délais d’engagement juridique et de contrôle du service fait, qui relèvent de l’autorité de gestion. Ils mettent en difficulté la trésorerie des porteurs de projet et dissuadent beaucoup d’organismes de solliciter des crédits du Fonds social européen, comme le 64Cet allongement tient à plusieurs facteurs : une ouverture des crédits dans Chorus reportée à la fin du mois de février 2011; une définition tardive des procédures de gestion pour les crédits des fonds européens gérés hors du budget de l’Etat ; des difficultés d’appropriation de l’outil Chorus par les services ; des problèmes techniques qui ont nécessité l’intervention de l’Agence pour l’informatique financière de l’Etat.
 
 <!-- p. 159 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’UTILISATION DES CREDITS DU FONDS SOCIAL EUROPEEN 171
 
@@ -3112,7 +2946,6 @@ La Cour avait noté la faiblesse de la démarche d’évaluation et le caractèr
 
 <!-- p. 160 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Depuis lors, dans le cadre de la programmation 2007-2013, la France a structuré sa démarche d’évaluation de l’impact des crédits du fonds affectés au programme opérationnel concernant la métropole. Des objectifs quantifiés ont été fixés, accompagnés d’indicateurs de contexte, de réalisation et de résultats.
 
@@ -3129,7 +2962,6 @@ A mi-parcours, le nombre de bénéficiaires global est de près de deux millions
 Il reste néanmoins des progrès à réaliser dans la connaissance du devenir des participants aux actions financées par le fonds social européen. Pour près de deux tiers d’entre eux, leur situation à l’issue des actions financées n’est pas connue ou n’est pas véritablement analysable, en particulier pour beaucoup de sorties de formations qualifiées de « positives », sans autre précision. C’est notamment le cas pour des formations qui ne débouchent pas sur une qualification professionnelle certifiée et se concluent par une simple attestation de fin de stage, par exemple, dans les domaines de la remobilisation sociale, de l’orientation, de l’accès aux savoirs de base ou de l’adaptation à l’emploi.
 
 <!-- p. 161 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’UTILISATION DES CREDITS DU FONDS SOCIAL EUROPEEN 173
 
@@ -3155,7 +2987,6 @@ En revanche, deux recommandations n’ont pas été prises en compte :
 
 <!-- p. 162 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Pour la France, ces propositions pourraient se traduire par une hausse des fonds attribués au FSE qui en imposera d’autant plus le meilleur emploi dans le contexte de restrictions budgétaires annoncé.
 
@@ -3174,7 +3005,6 @@ Aussi la Cour formule trois nouvelles recommandations et réitère deux de ses r
 \5. unifier les outils de suivi informatisé (recommandation réitérée).
 
 <!-- p. 163 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -3187,7 +3017,6 @@ Aussi la Cour formule trois nouvelles recommandations et réitère deux de ses r
 
 <!-- p. 164 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI
 
@@ -3210,7 +3039,6 @@ Tout en souscrivant à la plupart des observations émises par la Haute juridict
 J'attacherai une attention particulière à ce que les mesures nécessaires soient mises en œuvre pour répondre aux cinq recommandations principales de la Cour.
 
 <!-- p. 165 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’UTILISATION DES CREDITS DU FONDS SOCIAL EUROPEEN 177
 
@@ -3227,7 +3055,6 @@ La gestion des crédits européens est également régie par le principe de la d
 Enfin, je m'associe aux recommandations formulées par la Cour concernant la nécessaire poursuite de l'amélioration de la gestion par la simplification des procédures, l'évaluation des coûts de gestion globaux et la mise en place d'outils de suivi informatisé unifiés.
 
 <!-- p. 166 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 4 La prise en charge des personnes âgées
 
@@ -3257,7 +3084,6 @@ Elle préconisait notamment de :
 
 <!-- p. 167 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - mettre en place une filière spécifique pour leur prise en charge en urgence. Sur ces différents plans, le bilan réalisé huit ans plus tard par la Cour fait apparaître des avancées significatives, mais aussi l’ampleur des progrès encore nécessaires pour mieux prendre en compte la spécificité d’une population présentant souvent une poly-pathologie complexe.
 
@@ -3276,7 +3102,6 @@ Ces nombreux travaux, plus ou moins spécifiques aux personnes âgées, ne suffi
 [^68]: 68 L'enquête santé et protection sociale (ESPS) est une enquête de référence sur la santé, l'accès aux soins et la couverture maladie en France. Elle recueille depuis 1988 des données sur l’état de santé, la couverture maladie, la situation sociale et le recours aux soins d'un échantillon de 8 000 ménages ordinaires soit 22 000 personnes. Elle est représentative d'environ 96 % de la population vivant en France métropolitaine. 69 Cette enquête sur la santé, le vieillissement et la retraite en Europe est conduite depuis 2004. Il s’agit d’une enquête standardisée, associant des données explorant des dimensions multiples (santé, emploi, conditions de vie, dimension sociale et familiale, etc.), recueillies en face-à-face tous les deux ans auprès d’un échantillon de ménages dont au moins un membre est âgé de 50 ans et plus. 70 Cette association répertorie par ailleurs sur son site Internet l’ensemble des études françaises portant sur cette tranche d’âge : http://www.irdes.fr/EspaceDoc/Dossiers Biblios/Vieillissement.pdf.
 
 <!-- p. 168 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 181
 
@@ -3300,7 +3125,6 @@ Plusieurs des cent quatre objectifs que la loi de santé publique du 9 août 200
 
 <!-- p. 169 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Trois thèmes, la douleur, la déficience et le handicap et les maladies infectieuses (vaccination antigrippale), comportaient des indicateurs spécifiquement ciblés sur cette population. Un autre était propre aux  personnes âgées, avec trois objectifs : réduire la dénutrition, diminuer le nombre de chutes et baisser le nombre de prescriptions médicamenteuses inadaptées, objectif qui donnait suite aux recommandations formulées sur ce point par la Cour.
 
@@ -3319,7 +3143,6 @@ Seul le plan « Bien vieillir 2007-2009 » a fait l’objet d’une évaluation 
 [^71]: 71 Mai 2011. 72 Tel est le cas du « Programme national nutrition santé » (2006-2010), des deux plans cancer (2003-2007 et 2009-2012), du plan pour l’amélioration de la qualité de vie des personnes atteintes de maladies chroniques (2007-2011), du plan « prévention des accidents de la vie courante » (lancé en 2004), ou du plan accident vasculaire cérébral (2010-2014).
 
 <!-- p. 170 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 183
 
@@ -3341,7 +3164,6 @@ Les contrats d’amélioration des pratiques individuelles (CAPI) signés entre 
 
 <!-- p. 171 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Avant même qu’un bilan approfondi ait pu être dressé de ce dispositif, la convention signée le 26 juillet 2011 entre les syndicats de médecins et l’assurance maladie a entendu amplifier cette démarche et prévoit, au titre de ses objectifs généraux, de valoriser l’engagement des médecins traitants dans la coordination des soins, d’améliorer la prévention des pathologies chroniques et leur suivi, ainsi que de favoriser l’efficience des prescriptions. Plusieurs dispositions visent les personnes âgées et notamment, comme pour le CAPI, la couverture vaccinale contre la grippe.
 
@@ -3358,7 +3180,6 @@ Depuis la rentrée 2004, un module « vieillissement » est inclus dans le cursu
 Au 1er septembre 2011, les effectifs des enseignants hospitalo-universitaires de gériatrie étaient de 57 professeurs des universités-praticiens hospitaliers (PU-PH) (40 en 2006), 4 maîtres de conférences des universités-praticiens hospitaliers (MCU-PH) et 48 chefs de clinique-assistants des universités (40 en 2006), soit un total de 109 enseignants dans cette spécialité. Cette progression sensible reste toutefois en deçà des objectifs du plan « solidarité grand âge » qui prévoyait, en 2010, 64 professeurs des universités–praticiens hospitaliers et 70 chefs de clinique.
 
 <!-- p. 172 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 185
 
@@ -3378,7 +3199,6 @@ Plusieurs initiatives visant au bon usage des médicaments ont été ainsi concr
 
 <!-- p. 173 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Pour sa part, dans le cadre des plans « Bien vieillir » (2007-2009) et Alzheimer (2008-2012), la Haute autorité de santé a développé trois programmes-pilotes concernant plus particulièrement le bon usage du médicament chez la personne âgée :
 
@@ -3397,7 +3217,6 @@ Concernant l'inclusion de personnes âgées dans les essais cliniques, les labor
 [^74]: 74 En cours de publication.
 
 <!-- p. 174 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 187
 
@@ -3419,7 +3238,6 @@ Leur fragilité suppose en particulier une étroite coordination en amont pour p
 
 <!-- p. 175 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 qui provoque ensuite des hospitalisations en urgence, très déstabilisantes, mais aussi lors de l’admission aux urgences, pour éviter l’enclenchement, souvent extrêmement rapide, d’une spirale  de dégradation accélérée.
 
@@ -3438,7 +3256,6 @@ En 2009, dernière donnée connue, les établissements de soins comptaient ainsi
 [^77]: 77 En 2010, les services d’urgences ont accueilli 15,4 millions de personnes, dont 1,9 million de personnes de plus de 75 ans. 78 Rapport entre le nombre de personnes âgées de 80 ans et plus passées par les services d’urgence et le nombre de personnes du même âge dans la population totale.
 
 <!-- p. 176 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 189
 
@@ -3458,7 +3275,6 @@ Aucune évolution importante n’a pu toutefois être constatée à cet égard. 
 
 <!-- p. 177 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ainsi, selon l’enquête de l’observatoire national de l’action sociale décentralisée, si les trois quarts des départements disposaient de réseaux gérontologiques, seulement 62 % d’entre eux travaillaient avec les centres locaux d’information et de coordination et plus de 90 % estimaient le travail engagé peu ou moyennement satisfaisant. L’augmentation du nombre de réseaux gérontologiques de 30 en 2004 à 126 en 2010 rend pourtant impératif un nouvel élan de coopération.
 
@@ -3477,7 +3293,6 @@ Il est en effet nécessaire de conjuguer prévention, accompagnement en fonction
 La prise en charge des personnes du grand âge suppose de ce fait des adaptations structurelles majeures d’un dispositif organisé de manière verticale au bénéfice d’une approche transversale centrée
 
 <!-- p. 178 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 191
 
@@ -3496,7 +3311,6 @@ Dans cette perspective, la Cour recommande de :
 5- veiller à ce que la coordination exercée par les agences régionales de santé avec les conseils généraux soit réalisée pour apporter une réponse globale et adaptée aux besoins de soins du grand âge.
 
 <!-- p. 179 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -3512,7 +3326,6 @@ Dans cette perspective, la Cour recommande de :
 
 <!-- p. 180 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI
 
@@ -3533,7 +3346,6 @@ Une formation des médecins à amplifier
 Cette recommandation de 2003 n’est pas reprise au titre des recommandations formulées par la Cour en 2011. Toutefois, je souhaite
 
 <!-- p. 181 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 195
 
@@ -3551,7 +3363,6 @@ Pour l’année 2011, la Cour a noté des chiffres non négligeables pour la for
 
 <!-- p. 182 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -3580,7 +3391,6 @@ Concrètement, je souhaite que ces expérimentations concernent, en amont de l'h
 Nous recherchons aussi cette coordination entre les secteurs sanitaire et médico-social avec les maisons pour l'autonomie et l'intégration des malades d'Alzheimer (MAIA) en cours de déploiement dans le cadre du plan Alzheimer (2008-2012).
 
 <!-- p. 183 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 197
 
@@ -3606,7 +3416,6 @@ Le projet envisagé par l'Institut national de veille sanitaire (INVS), que vous
 
 <!-- p. 184 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 *
 
@@ -3621,7 +3430,6 @@ Enfin, je rejoins votre intérêt pour certaines initiatives ayant amélioré la
 - la formation des médecins généralistes en gériatrie s'améliore, en particulier grâce au développement professionnel continu (DPC).
 
 <!-- p. 185 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 199
 
@@ -3645,7 +3453,6 @@ Les constats et préconisations de la Cour portant sur ces trois domaines, auxqu
 
 <!-- p. 186 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 II - Une politique de santé publique aux résultats incertains.
 
@@ -3668,7 +3475,6 @@ L’article 64 de cette loi a en effet prévu la conduite d’expérimentations 
 L’expérimentation a débuté le 1er décembre 2009 avec 280 EHPAD sans PUI volontaires. La complexité de l’expérimentation et de ses modalités de suivi, l’impossibilité constatée de disposer de l’ensemble des données nécessaires n’ont pas permis de réunir les éléments suffisants pour préparer la généralisation de cette mesure dès 2011, comme il était initialement prévu. Le Parlement a donc voté la prolongation de l’expérience en reportant le terme de l’expérimentation au premier janvier 2013 (article 82 de la loi de financement de la sécurité sociale pour 2011).
 
 <!-- p. 187 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 201
 
@@ -3688,7 +3494,6 @@ Dans le prolongement de cette dynamique et sur la base du rapport Haut Conseil p
 
 <!-- p. 188 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ces expérimentations devraient permettre de déroger à un certain nombre de règles de facturation et de tarification applicables à ces établissements, afin que les segmentations financières ne bloquent pas ou ne retardent pas le passage des usagers d’une structure à l’autre. Une plus grande fongibilité des enveloppes au niveau régional doit permettre aux ARS de mieux organiser la fluidité des parcours.
 
@@ -3707,7 +3512,6 @@ La création des maisons pour l’autonomie et l’intégration des malades Alzh
 Trop souvent en effet, les personnes atteintes de la maladie d’Alzheimer et leurs familles ressentent le besoin d’être davantage accompagnées après l’annonce du diagnostic puis dans les différentes étapes de la maladie. L’enjeu est de parvenir à mettre fin aux difficultés rencontrées par les malades et leurs
 
 <!-- p. 189 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 203
 
@@ -3727,12 +3531,10 @@ L’article 78 de la loi n° 2010-1594 du 20 décembre 2010 de financement de la
 
 <!-- p. 190 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La généralisation se poursuit par la création de 100 MAIA supplémentaires en 2012.
 
 <!-- p. 191 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 205
 
@@ -3758,7 +3560,6 @@ Dans le cadre de la programmation nationale de l'Agence Nationale de la Recherch
 
 <!-- p. 192 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L'ANR soutient également un programme européen « Ambient Assisted Living » visant à développer des technologies pour l'autonomie et le maintien à domicile, ainsi qu'un programme commun sur la maladie d'Alzheimer. Une initiative de programmation conjointe est en cours de mise en place concernant la problématique du vieillissement démographique en Europe, dont la France est un des acteurs majeurs.
 
@@ -3785,7 +3586,6 @@ réhabilitation et l'imagerie, ROBOTEX sur le développement de prothèses et PH
 − Laboratoire d'Excellence LIFESENSES sur les prothèses auditives. Enfin, dans le cadre du programme de soutien à l'économie numérique, un programme spécifique « e-santé », mis en place à l'initiative des ministères chargés de la recherche, de l'industrie et de la santé, a pour objectif le développement de nouvelles technologies et services favorisant le maintien à domicile des personnes âgées et leur autonomie.
 
 <!-- p. 193 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 207
 
@@ -3797,7 +3597,6 @@ Globalement, la HAS n’a pas d’observations sur le document et en partage les
 
 <!-- p. 194 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU DIRECTEUR GENERAL DE L’AGENCE FRANCAISE
 
@@ -3810,7 +3609,6 @@ En premier lieu, le titre de cette partie B pourrait être rédigé comme suit :
 La première phrase du huitième paragraphe devrait être rédigée comme suit : « Pour les autres médicaments, la population des personnes âgées doit être prise en compte ». En effet, les lignes directrices de l’International Conference on Harmonization (ICH) imposent une telle démarche (ci-joint le document publié en juillet 2010). De plus, s’il arrive que les populations de personnes âgées ne soient pas suffisamment représentées dans les données des dossiers de demande d’autorisation de mise sur le marché (AMM), elles sont alors prises en compte dans les plans de gestion des risques, que ce soit sous la forme d’une surveillance spécifique post AMM, ou bien d’un engagement du laboratoire à réaliser une étude après la mise sur le marché.
 
 <!-- p. 195 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRISE EN CHARGE DES PERSONNES AGEES DANS LE SYSTEME DE SOINS 209
 
@@ -3821,7 +3619,6 @@ DE VEILLE SANITAIRE (INVS)
 Ce texte n’appelle pas d’observation de ma part.
 
 <!-- p. 196 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 5 Les industries d’armement de l’Etat :
 
@@ -3839,7 +3636,6 @@ Les principales industries d’armement contrôlées majoritairement par l’Eta
 
 <!-- p. 197 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - la quatrième activité industrielle concerne le service industriel de l’aéronautique (SIAé), qui est géré en régie directe par les armées; ce service est notamment chargé de la maintenance de la flotte aérienne militaire : avions de combat - Mirage, Rafale -, avions de transport et de surveillance, hélicoptères79. Avec un chiffre d’affaires de 530 M€ en 2010, le SIAé employait, à la fin de cette même année, 4000 agents.
 
@@ -3858,7 +3654,6 @@ Dans le domaine des restructurations industrielles, la Cour émettait une recomm
 [^79]: 79 L’Etat est par ailleurs actionnaire important, mais non majoritaire, d’autres entreprises qui sont d’importants fabricants d’armement (Thalès, EADS, etc.). La situation de ces entreprises ne rentrait pas dans le périmètre des développements du rapport public de 2009.
 
 <!-- p. 198 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INDUSTRIES D’ARMEMENT DE L’ETAT 213
 
@@ -3882,7 +3677,6 @@ Or, ce montage peut présenter une difficulté de mise en œuvre pour l’exerci
 
 <!-- p. 199 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’action spécifique étant logée dans la filiale de SNPE :
 
@@ -3905,7 +3699,6 @@ Toutefois, la Cour note avec intérêt que, lors d’une récente résolution de
 [^81]: 81 S’appuyant sur une dérogation accordée par l’Autorité des marchés financiers en décembre 2004, l’Etat pensait pouvoir franchir le seuil de la minorité de blocage, sans avoir à lancer une offre publique d’achat, par l’exercice de droits de vote double. Ayant omis, en 2007, de déclarer dans les délais légaux le franchissement de ce seuil, il s’est rendu compte tardivement de la portée limitée de la dérogation obtenue et de l’impossibilité, en conséquence, de continuer à exercer ses droits de vote double.
 
 <!-- p. 200 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INDUSTRIES D’ARMEMENT DE L’ETAT 215
 
@@ -3933,7 +3726,6 @@ Dans le domaine de l’entretien des matériels d’armement, la Cour formulait 
 
 <!-- p. 201 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour avait notamment relevé, au début des années 2000, un entretien insuffisant des matériels militaires qui avait abouti à dégrader leur taux de disponibilité : elle en déduisait qu’il conviendrait d’observer un meilleur équilibre entre l’acquisition de nouveaux matériels et l’entretien du parc existant. Ce rééquilibrage passait par une réorganisation du dispositif d’entretien des matériels concernés.
 
@@ -3958,7 +3750,6 @@ Dans ce cadre, un rôle accru est progressivement conféré à GIAT Industries p
 S’agissant de l’entretien des matériels aéronautiques, la Cour souhaitait que « l’État achève la réorganisation en cours du service industriel de l’aéronautique (SIAé) de façon à loger en son sein
 
 <!-- p. 202 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INDUSTRIES D’ARMEMENT DE L’ETAT 217
 
@@ -3986,14 +3777,12 @@ En conclusion, deux points doivent être soulignés :
 
 <!-- p. 203 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - les recommandations de la Cour ont été en bonne partie mises en œuvre. Toutefois, dans deux domaines, les principales restructurations industrielles, auxquelles les entreprises publiques d’armement françaises doivent participer, pour éviter d’être progressivement marginalisées, restent à entreprendre, tant à l’échelon national qu’à l’échelon européen : elles concernent aujourd’hui, pour l’essentiel, DCNS et GIAT-Industries. Elles supposent, certes, l’accord d’éventuels partenaires – dont la décision échappe à l’actionnaire public – mais elles requièrent également une ouverture du management de ces deux entreprises à de tels partenariats : dans ce dernier domaine, l’État actionnaire peut et doit exercer pleinement ses responsabilités ;
 
 - sur le point majeur du maintien de la présence capitalistique de l’État pour conserver des blocs minoritaires de contrôle dans les domaines d’activité les plus stratégiques, la Cour ne peut que réaffirmer sa position, et constater qu’elle n’est pas encore pleinement partagée par les ministères concernés. Néanmoins, la Cour note avec intérêt le progrès en ce sens qui est résulté de la résolution précitée de l’assemblée générale de Safran du 21 avril 2011.
 
 <!-- p. 204 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -4005,7 +3794,6 @@ En conclusion, deux points doivent être soulignés :
 
 <!-- p. 205 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE LA DEFENSE ET
 
@@ -4020,7 +3808,6 @@ S'agissant de la restructuration du secteur de la propulsion solide, que précon
 La recommandation de la Cour consistant à rechercher, dans toute la mesure du possible, dans les opérations de restructuration, le maintien d'une participation publique significative se heurte à la nécessité d’adosser les activités stratégiques à des synergies fondées sur de la coopération, des exportations, et des activités duales si l’on souhaite leur maintien pour un coût acceptable. La voie que doit choisir l'Etat pour la protection des intérêts stratégiques ne doit pas obérer la recherche d'une meilleure efficacité industrielle fondée sur la création de telles synergies. Dans le cas présent, il a été jugé préférable de faire appel à des dispositions réglementaires (action
 
 <!-- p. 206 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INDUSTRIES D’ARMEMENT DE L’ETAT 221
 
@@ -4037,7 +3824,6 @@ S'agissant de la maintenance des matériels aéronautiques, un travail d'adaptat
 Comme le relève la Cour, le SIAé fournit un cadre favorable à une poursuite de la rationalisation du maintien en condition opérationnelle des équipements aéronautiques. L’avenir se dessine davantage en direction d’un élargissement du périmètre d'intervention du SIAé plutôt que dans celle d’un adossement à des partenaires industriels évoquée par la Cour. En effet, la proximité entre le maintenancier et l’utilisateur, dès lors que ce dernier dispose des compétences requises, est favorable à une optimisation du rapport « disponibilité opérationnelle/coût » alors qu’un adossement aux constructeurs, pourrait être préjudiciable au client militaire dans le paysage industriel aéronautique global. Une dilution du maintenancier militaire dans un ensemble où la priorité serait très probablement accordée aux besoins des compagnies aériennes civiles ne garantirait pas forcément des conditions de service, ou de prix, optimales pour l'utilisateur militaire.
 
 <!-- p. 208 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INDUSTRIES D’ARMEMENT DE L’ETAT 223
 
@@ -4055,7 +3841,6 @@ Comme le mentionne la Cour des comptes, l’opération de cession à Safran des 
 
 <!-- p. 209 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La protection des actifs stratégiques de cette activité repose sur une action spécifique instituée au capital de SME par le décret n° 2011-268 du 14 mars 2011 et, pour les actifs ne pouvant entrer dans le périmètre de cette action spécifique , sur un avenant à la convention signée le 21 décembre 2004 entre l’Etat, Sagem et Snecma, relative à la protection des actifs et filiales stratégiques de défense.
 
@@ -4068,7 +3853,6 @@ A contrario, le maintien d’une participation minoritaire ne permet pas à lui 
 Je ne partage pas par ailleurs les observations de la Cour sur l’exercice par l’Etat de ses droits de vote double chez Safran. En effet, sauf à devoir lancer une offre publique obligatoire portant sur la totalité du capital de la société, l’Etat est tenu de détenir un pourcentage des droits de vote
 
 <!-- p. 210 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INDUSTRIES D’ARMEMENT DE L’ETAT 225
 
@@ -4080,7 +3864,6 @@ Enfin, s’agissant de l’entretien des matériels d’armement, je partage l�
 
 <!-- p. 211 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -4099,14 +3882,12 @@ Cette problématique du maintien des compétences stratégiques renvoie à une r
 Une hiérarchisation devra être réalisée entre d'une part, les secteurs les plus stratégiques qui devront être préservés sous compétence nationale exclusive et, d'autre part, ceux pouvant donner lieu à une réorganisation industrielle au plan européen. Enfin, les secteurs les moins stratégiques devront s'affirmer, par leurs propres moyens, dans un contexte de
 
 <!-- p. 212 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES INDUSTRIES D’ARMEMENT DE L’ETAT 227
 
 concurrence mondiale, sans bénéficier comme par le passé d'un débouché national assuré.
 
 <!-- p. 213 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Chapitre II
 
@@ -4123,7 +3904,6 @@ concurrence mondiale, sans bénéficier comme par le passé d'un débouché nati
 5- Le redressement de la commune de Pont-Saint-Esprit (Gard) : le suivi encore partiel des avis de la chambre régionale
 
 <!-- p. 214 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 1 Les grands chantiers culturels :
 
@@ -4147,7 +3927,6 @@ L’enquête de suivi, qui a porté sur les trente-cinq plus importantes opérat
 
 <!-- p. 215 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Par ailleurs, au vu du montant des besoins de financement d’ores et déjà constatés, des prévisions relatives à leurs charges de fonctionnement, la Cour attire l’attention sur les risques de dérapage budgétaire des grandes opérations d’investissement culturel.
 
@@ -4170,7 +3949,6 @@ La gestion immobilière du ministère de la culture s’inscrit toujours dans de
 La rationalisation récente de la gestion des travaux au ministère de la culture emprunte quatre directions : la mutualisation des compétences, la spécialisation des opérateurs en charge de la maîtrise d’ouvrage, la responsabilisation des établissements exploitants et la décentralisation,
 
 <!-- p. 216 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 233
 
@@ -4190,7 +3968,6 @@ Depuis 2007 et notamment à la suite des observations de la Cour, le ministère 
 
 <!-- p. 217 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Comme l’ensemble des autres départements ministériels depuis 2009, le ministère s’est engagé dans la réalisation d'un audit physique et financier de son parc immobilier, ainsi que dans l’élaboration d'un plan stratégique sur cinq ans visant à accroître les performances de sa gestion, en cohérence avec les orientations fixées par le gouvernement. Conformément aux instructions interministérielles, ces travaux ont conduit à la définition de schémas pluriannuels de stratégie immobilière (SPSI).
 
@@ -4207,7 +3984,6 @@ Ces instruments constituent une indéniable amélioration des moyens de gestion 
 La Cour, dans son rapport public thématique de 2007 soulignait les complications fâcheuses résultant de la coexistence au ministère de deux opérateurs spécialisés, l’établissement public de maîtrise d’ouvrage  des travaux culturels (EMOC) et le service national des travaux (SNT), agissant concurremment, selon un partage des tâches problématique, comme maîtres d’ouvrage délégués du ministère et de ses établissements.
 
 <!-- p. 218 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 235
 
@@ -4225,7 +4001,6 @@ La mise en place effective de l’opérateur du patrimoine et des projets immobi
 
 <!-- p. 219 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L’action de l’opérateur du patrimoine et des projets immobiliers de la culture est trop récente pour avoir fait l'objet d'une évaluation. On peut seulement constater que le portefeuille de l’opérateur du patrimoine et des projets immobiliers de la culture, à ce jour, est à 95 % francilien et reste encore principalement centré sur son cœur de métier, la maîtrise d’ouvrage, sans faire encore apparaître une réorientation d’activités à laquelle prédisposent ses statuts. Par ailleurs, pour répondre pleinement aux recommandations de la Cour des comptes, il importe que l’opérateur du patrimoine et des projets immobiliers de la culture finalise un contrat de performance consignant les critères d’évaluation de son action, et améliore, par ailleurs, la qualité d’une comptabilité analytique aujourd’hui défaillante.
 
@@ -4236,7 +4011,6 @@ Depuis le précédent rapport public thématique, l’article 48 de la loi de fi
 Par des conventions de mandat mises en place en 2007, 2008 et 2009, beaucoup de chantiers concernant les monuments du centre sont encore pris en charge par les directions régionales des affaires culturelles et le service national des travaux, ou par substitution l’opérateur du patrimoine et des projets immobiliers de la culture, en attendant que le centre soit en mesure d’assurer la maîtrise d'ouvrage de ses immeubles. Ces conventions vont se clôturer au fur et à mesure de la réception des
 
 <!-- p. 220 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 237
 
@@ -4254,7 +4028,6 @@ L'ordonnance du 8 septembre 2005 relative aux monuments historiques et aux espac
 
 <!-- p. 221 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les textes réglementaires précisant les contours de cette réforme, dont l’incidence juridique et économique sur la profession d’architecte en chef est forte, ont été plusieurs fois contestés. Ce n’est qu’avec le décret - n°2009-749 du 22 juin 2009 relatif à la maîtrise d’œuvre sur les immeubles classés au titre des monuments historiques que les règles fixant les conditions d'intervention des architectes pour les travaux sur les monuments historiques ont été stabilisées.
 
@@ -4279,7 +4052,6 @@ La Cour s’est intéressée ensuite à neuf projets en cours ou en phase de lan
 -la modernisation du musée Picasso ;
 
 <!-- p. 222 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 239
 
@@ -4298,7 +4070,6 @@ Chacune de ces neuf opérations a fait l’objet d’un examen allant de la phas
 Enfin, pour mesurer la soutenabilité de l’effort financier à la charge de l’Etat, l’enquête de suivi a cherché à mettre en relation les données statistiques et comptables, ainsi recueillies, avec la prévision budgétaire à trois ans.
 
 <!-- p. 223 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2012 – février 2012 -->
 
 <!-- tableau id=p223-t144 pages=223 -->
 | Opérations au 31/12/2010 | Etat du projet au 31/12/ 2010 | Sous-opération | Montant initial TDC TTC de l'opération en euros constants | Montant initial TDC TTC actualisé (indice BT) à la date prévisionnelle d’achèvement du projet | Coût de l'opération TDC TTC au 31/12/2010 final ou actualisé (*) actualisation au 30/09/2011 |
@@ -4314,10 +4085,9 @@ Enfin, pour mesurer la soutenabilité de l’effort financier à la charge de l�
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2012 – février 2012 -->
 
 <!-- tableau id=p224-t146 pages=224 -->
-LES GRANDS CHANTIERS CULTURELS 241
+- **Titre** : LES GRANDS CHANTIERS CULTURELS 241
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4328,13 +4098,12 @@ LES GRANDS CHANTIERS CULTURELS 241
 | Grand Palais | 1ère tranche achevée | Travaux de restauration du Grand Palais | 60 000 000 | nd | 106 050 000 |
 |  |  | Travaux de restauration et aménagement (Salon d'honneur, |  |  |  |
 | Grand Palais | en cours | Galerie Sud-est I Rotondes Sud, circulations et hors galerie Sud-est II) | 26 118 659 |  | 23 595 957 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 <!-- p. 225 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### A - La prépondérance des chantiers franciliens et des
 
@@ -4355,7 +4124,6 @@ On observe, toutefois, un certain effort de rééquilibrage des projets en Ile-d
 [^83]: 83 Tous les montants sont donnés toutes charges et taxes comprises, sauf pour la Philharmonie qui récupère, comme association, le montant de la TVA sur ses travaux.
 
 <!-- p. 226 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 243
 
@@ -4377,7 +4145,6 @@ A cet égard, si l’efficience du ministère de la culture, ou des établisseme
 
 <!-- p. 227 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### 1 - La programmation et la conduite des travaux
 
@@ -4390,7 +4157,6 @@ Le rôle de l’opérateur du patrimoine et des projets immobiliers de la cultur
 Parmi les divers schémas de réalisation possible des équipements culturels, le recours aux partenariats public/privé (PPP) semble rencontrer des limites, si l’on en juge à l’abandon du partenariat public/privé, prévu à l’origine pour la construction de la grande salle philharmonique de la Villette, ou aux questions que peut susciter la réalisation du centre de recherche et de conservation du MUCEM. Le coût complet de cette dernière opération (coût d’acquisition et de maintenance) s’élève à
 
 <!-- p. 228 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 245
 
@@ -4410,7 +4176,6 @@ Le projet du musée des civilisations de l’Europe et la méditerranée, décid
 
 <!-- p. 229 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le projet de construire sur le site de la Cité de la musique à la Villette une grande salle de concert remonte à la fin des années 1990. Il a donc fallu attendre 2006 pour que l’opération sorte des limbes et soit officialisée. À l’issue d’un concours international, la réalisation du l’équipement a été attribuée, en avril 2007, aux ateliers Jean Nouvel. Toutefois, à ce stade, ni l’organisation de la maîtrise d’ouvrage ni le financement du projet n’étaient encore finalisés.
 
@@ -4423,7 +4188,6 @@ Depuis 2007, sept opérations peuvent être considérées comme intégralement o
 [^85]: 85 Cette augmentation de près de 65 % du montant de l’enveloppe initiale après actualisation inclut, en effet, de notables aménagements du programme de base ; si l’on prend en compte les modifications du périmètre de l’opération et certains coûts non intégrés au devis initial, la hausse du coût prévisionnel d’objectif, entre 2006 et 2011, est de 45,2 % ; si l’on intègre, enfin, la charge des assurances, les provisions pour aléas ainsi que le financement de certains équipements (orgue, etc.) seulement prévus depuis 2009, le coût d’objectif croît de 22 %.
 
 <!-- p. 230 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 247
 
@@ -4439,7 +4203,6 @@ Sans perdre de vue les circonstances propres à la réalisation de chacun de ces
 
 <!-- p. 231 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 − la sous-qualification, et la faiblesse numérique des services
 
@@ -4458,7 +4221,6 @@ Les dépassements de délais, qui affectent la réalisation des opérations, app
 Si l’on exclut du panel de l’enquête les opérations de restauration au long cours comme celles du site de Versailles, le retard moyen entre la date d’achèvement des projets, telle qu’envisagée à leur lancement, et la date effective ou prévisible des travaux au 31 décembre 2010 est d’une trentaine de mois. Encore faut-il souligner que cet écart moyen constitue une donnée approximative dans la mesure où certains projets sont finis,
 
 <!-- p. 232 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 249
 
@@ -4480,7 +4242,6 @@ La durée moyenne de réalisation de ces opérations depuis la date de leur lanc
 
 <!-- p. 233 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Pour les opérations en cours au 31 décembre 2010, la quantification des délais est plus difficile. Si l’on neutralise la phase de latence entre le lancement du projet et l’ouverture du chantier et si l’on part du début effectif des travaux89, on constate néanmoins que la plupart des opérations enregistrent déjà des retards prévisibles de plusieurs mois, y compris pour certaines qui viennent juste de commencer : 21 mois pour la philharmonie, 20 mois pour la cité des sciences et de l’industrie, 12 mois pour la rotonde du Grand Palais.
 
@@ -4493,7 +4254,6 @@ Entre 2006 et 2010, les crédits de paiements, inscrits en loi de finances pour 
 Belleville, 6 ans pour la Cité de l’architecture (CAPA), 5 ans pour l’ENSA de Belleville Paris-Val de Seine, 4 ans pour la cité de l’immigration. 89 Ce qui représente un mode de calcul des délais favorable à la maîtrise d’ouvrage mais beaucoup moins aux donneurs d’ordre, à l’exploitant, sans même parler des usagers. 90 Cette séquence budgétaire chaotique a pour origine la tempête du 26 décembre 1999 qui a entraîné des réparations importantes s’ajoutant aux besoins de financement d’un patrimoine dans un état de conservation générale déjà faible. Dans ce contexte, les lois de finances pour 2000 et 2001 ont procédé à des ouvertures de crédits en nette augmentation, mais sans que s’accroissent parallèlement la capacité des services à engager effectivement les sommes mises à leur disposition, ni celle des entreprises spécialisées à démarrer les chantiers correspondants. La « thrombose » budgétaire qui en est résultée au tournant des années 2001 et 2002 fut caractérisée par un niveau exceptionnel de reports d’une année sur l’autre et une dégradation catastrophique du taux de consommation des crédits d’investissement du ministère.
 
 <!-- p. 234 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 251
 
@@ -4515,7 +4275,6 @@ La politique d’investissement du ministère poursuit traditionnellement deux g
 
 <!-- p. 235 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Il est donc de moins en moins pertinent d’opposer la réalisation des grands projets culturels à la politique de conservation du patrimoine. Outre que des équipements nouveaux, tels que le musée des civilisations de l’Europe et de la méditerranée ou le département des arts de l’Islam, obéissent en effet à une logique mixte, qui conjugue chantier de restauration et de construction, la plupart  des projets en cours portent sur la restauration et la transformation d’un monument historique aux fins de l’adapter aux exigences contemporaines de sa mission. Tel est le cas, par exemple, de la rénovation du théâtre de la salle Favart, de la création de la cité de l’architecture et du patrimoine (CAPA) au Palais de Chaillot, ou des aménagements du Grand Palais.
 
@@ -4528,7 +4287,6 @@ Le constat selon lequel la politique d’équipements culturels favorise la rég
 Cette baisse, en valeur absolue et relative, est encore plus accusée si, pour mesurer le montant total des crédits déconcentrés vers la province, l’on neutralise certains effets de présentation des données à l’origine de distorsions statistiques.
 
 <!-- p. 236 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 253
 
@@ -4544,7 +4302,6 @@ Au vu des résultats de la gestion des grands chantiers et de leur surcoût, ét
 
 <!-- p. 237 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - La réduction des marges budgétaires
 
@@ -4565,7 +4322,6 @@ Pour examiner l’exécution de la programmation des dépenses et les futurs bes
 [^93]: 93 Source : données des titres 5 et 6 du budget du ministère chargé de la culture et catégorie 32i.
 
 <!-- p. 238 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 255
 
@@ -4585,7 +4341,6 @@ Enfin, la salle n'ouvrant en principe qu'en 2014, le budget triennal ne prévoit
 
 <!-- p. 239 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Tant en investissement qu’en fonctionnement, le financement des grands équipements culturels en cours de réalisation exposent donc le budget du ministère à des tensions importantes dans les prochaines années.
 
@@ -4606,14 +4361,12 @@ La Cour recommande :
 \1. d’améliorer la comptabilité analytique et établir rapidement le contrat de performance de l’opérateur du patrimoine et des projets immobiliers de la culture ; 2. d’achever la mise en œuvre des schémas pluriannuels de stratégie immobilière des 80 opérateurs du ministère ; 3.  de développer les schémas directeurs des sites et/ou établissements suivants : parc de la Villette, Palais de Chaillot, Grand Palais,
 
 <!-- p. 240 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 257
 
 Palais Royal, manufacture de Sèvres, manufacture des Gobelins et Mobilier national, Ecole nationale supérieure des Beaux-arts et Ecole nationale supérieure d’architecture - site de Paris Malaquais, musée de Cluny, Palais de Compiègne, châteaux de Fontainebleau et d’Ecouen ; 4.  de réaliser l’étude d’évaluation de la réforme de la profession des architectes en chef des monuments historiques ; 5.  d’abaisser le seuil de saisine de la commission ministérielle des projets immobiliers à 10 M€ ; 6.  de finaliser les budgets de fonctionnement et les statuts du musée des civilisations de l’Europe et de la méditerranée et de la philharmonie ; 7. de définir sans tarder les conditions d’exploitation de la salle Pleyel après 2015.
 
 <!-- p. 241 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -4635,7 +4388,6 @@ Palais Royal, manufacture de Sèvres, manufacture des Gobelins et Mobilier natio
 
 <!-- p. 242 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA  MINISTRE DU BUDGET DES COMPTES PUBLICS ET DE LA REFORME DE L’ETAT,
 
@@ -4660,7 +4412,6 @@ Vous émettez enfin sept recommandations, auxquelles je souscris dans leur ensem
 Le développement de schémas directeurs demandé par la Cour concerne un périmètre très large. Si ces schémas constituent des instruments de pilotage utiles, notamment pour des ensembles immobiliers importants (Villette, Versailles, Grand Palais par exemple), ils n'en demeurent pas moins des facteurs de rigidité budgétaire et leur opportunité doit donc être débattue.
 
 <!-- p. 243 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 261
 
@@ -4674,7 +4425,6 @@ Toute décision à ce stade apparaîtrait prématurée sur un sujet qui pourra c
 
 <!-- p. 244 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE LA CULTURE
 
@@ -4691,7 +4441,6 @@ En outre, le Centre des monuments nationaux s'est vu confier de nouvelles attrib
 Le dispositif de planification stratégique et de pilotage a également été renforcé. Les schémas pluriannuels de stratégie immobilière (SPSI), mis en place depuis 2010, définissent les orientations stratégiques et la programmation pluriannuelle des investissements immobiliers pour chacun des sites du ministère. Ils intègrent un audit du parc immobilier, sur lequel le lancement des grands projets peut s'appuyer. De même, la mise en place de schémas directeurs permet de prendre en compte les besoins des utilisateurs d'un site, avec pour objectif de garantir, dans la durée, la cohérence des
 
 <!-- p. 245 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 263
 
@@ -4709,7 +4458,6 @@ Le faible nombre d'opérations achevées durant la période (7) limite la porté
 
 <!-- p. 246 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La durée de la période préalable au lancement des travaux constatée sur un nombre plus important d'opérations (28) s'établit à trente mois environ. Ce délai s'explique par l’ambition culturelle et financière des projets, ainsi que par les contraintes techniques et administratives inhérentes : études préalables et diagnostics, concours et études de maîtrise d’œuvre, obtention des autorisations de travaux et consultation des entreprises, avec des délais contraints à chaque étape, notamment par le code des marchés publics.
 
@@ -4722,7 +4470,6 @@ La CMPI continuera, comme son arrêté de constitution le prévoit, d'examiner d
 Chaque opérateur sous tutelle du ministère disposera d'un schéma pluriannuel de stratégie immobilière en 2012 : les projets ont tous été
 
 <!-- p. 247 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 265
 
@@ -4740,7 +4487,6 @@ Les grands chantiers culturels ont longtemps été concentrés dans la capitale.
 
 <!-- p. 248 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Centre Pompidou-Metz, le Louvre-Lens, le centre Pompidou mobile et les opérations portant sur les écoles d'architecture de Nantes, Clermont-Ferrand et Strasbourg.
 
@@ -4749,7 +4495,6 @@ Par ailleurs, l'effort financier à destination des monuments historiques s'est 
 La planification de la conduite des grands projets et le séquençage du lancement des chantiers poursuivent un double objectif : garantir l’absence d’effet d’éviction sur d’autres opérations d’investissement, notamment en région, et assurer la soutenabilité budgétaire. Le budget annuel consacré aux grands projets est limité à 40 % des crédits d'investissement du ministère. Ainsi, le ministère a pu, de front, conduire ses grands chantiers, développer les opérations de restauration des monuments historiques et rééquilibrer ses investissements sur l’ensemble du territoire. Le renforcement du pilotage des grands chantiers culturels, grâce aux mesures récemment adoptées pour assurer la maîtrise des coûts, va contribuer à en assurer la soutenabilité et à lancer de nouvelles dynamiques d'investissement. 70 millions d’euros sont ainsi mobilisés sur la période 2011-2013 en faveur des musées territoriaux et de certains musées nationaux dans le cadre du Plan musées, qui a pour objectif de déployer une politique d’investissement sur l’ensemble du territoire, urbain et rural, métropolitain et ultra-marin, afin d’apporter une réponse culturelle riche et diversifiée à tous nos concitoyens.
 
 <!-- p. 249 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 267
 
@@ -4765,7 +4510,6 @@ Parmi les axes de progrès mis en avant dans le contrat figure le développement
 
 <!-- p. 250 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT DE L’ASSOCIATION PHILHARMONIE
 
@@ -4774,7 +4518,6 @@ DE PARIS
 J’ai l’honneur de vous informer que le rapport n’appelle aucune observation de ma part.
 
 <!-- p. 251 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 269
 
@@ -4784,7 +4527,6 @@ J’ai l’honneur de vous confirmer que je n’ai pas de remarques particulièr
 
 <!-- p. 252 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT DE LA CITÉ DE L’ARCHITECTURE
 
@@ -4795,7 +4537,6 @@ Je me permets de faire une remarque :
 Les documents diffusés par la cité font état d’un budget de 80,18 M€ et non 82,48 M€.
 
 <!-- p. 253 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 271
 
@@ -4807,7 +4548,6 @@ J’ai l’honneur de vous faire savoir que ce rapport n’appelle pas de remarq
 
 <!-- p. 254 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT DE LA REUNION DES MUSEES
 
@@ -4820,7 +4560,6 @@ Ce document structurant a été approuvé à l'unanimité par le Conseil d'admin
 Je m'efforcerai de mettre en œuvre les premières étapes de ce schéma directeur avec la rigueur qui s'impose pour un projet de cette envergure : programmation et concours d'architecture en 2012, réalisation de la première opération de 2014 à 2016/17.
 
 <!-- p. 255 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 273
 
@@ -4848,7 +4587,6 @@ La DMO a bâti courant 2010 une stratégie de programmation pour que le Centre d
 
 <!-- p. 256 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Cette stratégie a donné lieu à un plan pluriannuel d’investissements, à titre prospectif, sous réserve de la disponibilité des crédits alloués par la tutelle. Elle a été intégrée au contrat de performance 2012-2014 de l’établissement qui a été approuvé par le conseil d’administration le 30 novembre 2011.
 
@@ -4857,7 +4595,6 @@ Enfin, un bilan comptable et financier peut être tiré de 2011, première anné
 Telles sont les éléments d’information qui me paraissent de nature à modifier le jugement de la Cour sur la capacité du Centre des monuments nationaux à exercer pleinement la nouvelle mission de maître d’ouvrage que l’Etat a bien voulu lui confier.
 
 <!-- p. 257 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 275
 
@@ -4869,7 +4606,6 @@ J’ai l’honneur de vous faire savoir que je ne souhaite pas apporter de répo
 
 <!-- p. 258 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT DU MUSEE D’ORSAY
 
@@ -4880,7 +4616,6 @@ Comme le souligne le rapport, les circonstances propres à la réalisation des c
 On notera que l’établissement, anticipant d’éventuels retards de livraison, a conduit ses réaménagements tout en laissant le musée ouvert au public.
 
 <!-- p. 259 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 277
 
@@ -4894,7 +4629,6 @@ Pour ce qui le concerne, le musée du Louvre met déjà en œuvre les recommanda
 
 <!-- p. 260 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA PRESIDENTE DU MUSÉE PICASSO
 
@@ -4913,7 +4647,6 @@ Dès lors que manque en fait l’unique motif de l’analyse, - le non démarrag
 J'avais en effet voulu compléter l'information de la Cour dès ma réponse du 3 octobre dernier en détaillant les décisions qui ont conduit le nouvel établissement public à pallier sa faiblesse en moyens financiers et le retard dans la montée en puissance de ses moyens humains, imputables aux difficultés conjoncturelles éprouvées par le ministère de la culture, en s’entourant du mieux possible des compétences externes nécessaires à l’exercice d’une maîtrise d’ouvrage à la fois efficace et efficiente. Au nombre de ces compétences figure notamment un marché général d’assistance à la maîtrise d’ouvrage avec l’un des meilleurs cabinets de la place de Paris en
 
 <!-- p. 261 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES GRANDS CHANTIERS CULTURELS 279
 
@@ -4922,7 +4655,6 @@ matière de chantiers culturels, auquel l’EMOC/OPPIC a d’ailleurs eu recours
 Depuis la « reprise » du dossier à l’été 2010 par le nouvel établissement public et l’accélération sans incident qui s’en est suivie à partir du 7 décembre 2010 (date à laquelle le directeur de cabinet du ministre de la culture a décidé de confier la maîtrise d’ouvrage au musée), rien ne saurait mettre en doute le sérieux, l’engagement et le sens des responsabilités de l’équipe du musée Picasso dans la conduite de ses importants et complexes chantiers.
 
 <!-- p. 262 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 2 France Télévisions : au milieu du gué
 
@@ -4942,7 +4674,6 @@ Le bilan des suites qu’à ce jour, France Télévisions a donné à ces recomm
 
 <!-- p. 263 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## I - Un redressement financier à consolider
 
@@ -4967,7 +4698,6 @@ Dans un contexte économique et budgétaire particulièrement difficile, toutes 
 [^95]: 95 En 2009, 405 M€ contre 260 prévus au plan d’affaires ; en 2010, 441 contre 229 ; en 2011, 410 contre 201.
 
 <!-- p. 264 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 283
 
@@ -4991,7 +4721,6 @@ Ces deux recommandations ont été mises en œuvre par des modifications apport�
 
 <!-- p. 265 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ce texte présente désormais une clause selon laquelle « tout administrateur est tenu d’informer le président ainsi que, le cas échéant, l’instance qui l’a désigné de toute situation le concernant susceptible de créer un conflit d’intérêts avec la société ou de nuire aux intérêts de celle-ci. L’administrateur s’abstient alors de prendre part à tout vote sur la question donnant lieu à conflit d’intérêts ». L’effectivité de cette clause sera, selon France Télévisions, examinée dans le cadre d’une autoévaluation du conseil d’administration et de ses services spécialisés.
 
@@ -5010,7 +4739,6 @@ Afin de renforcer leur notoriété et leur audience, les chaînes concernées b�
 [^96]: 96 Les « programmes de flux » ne se diffusent qu’une seule et unique fois. Les émissions de plateau, les journaux télévisés, les jeux ou les bulletins météorologiques relèvent de cette catégorie. Les « programmes de stock » peuvent être rediffusés. Les fictions et les documentaires relèvent de cette catégorie.
 
 <!-- p. 266 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 285
 
@@ -5036,7 +4764,6 @@ Outre l’amélioration des documents financiers qu’elle met à la disposition
 
 <!-- p. 267 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour ne sous-estime pas le travail accompli. Toutefois elle observe que les états auxquels elle a pu avoir accès restent encore en deçà des standards auxquels devraient se conformer les documents de gestion prévisionnelle produits par une entreprise publique de l’importance de France Télévisions.
 
@@ -5057,7 +4784,6 @@ Les négociations répondant à cette recommandation sont en cours depuis septem
 Des procédures contentieuses ont été engagées par les partenaires sociaux et ont conduit, en juin 2010, la cour d’appel de Paris à prolonger les délais de validité des accords existants, nonobstant leur remise en cause par la création de l’ « entreprise commune ».
 
 <!-- p. 268 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 287
 
@@ -5075,7 +4801,6 @@ Comme celle qui l’a précédée, l’actuelle équipe de France Télévisions 
 
 <!-- p. 269 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 France Télévisions devra également tenir compte du contexte très mouvant dans lequel s’inscrit ce processus, marqué par l’accroissement du nombre de chaînes à accès gratuit, le passage à la TNT et la diversification des supports de diffusion.
 
@@ -5098,7 +4823,6 @@ Un secteur consacré aux moyens de fabrication regroupe désormais l’ensemble 
 Les efforts ont notamment porté sur la compatibilité technique des caméras et des serveurs, le groupement des achats et la rationalisation du réseau de correspondants à l’étranger, ces derniers pouvant désormais être mobilisés par les différentes chaînes. Des réflexions sont également lancées pour éviter la multiplication des plateaux de tournage des
 
 <!-- p. 270 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 289
 
@@ -5120,7 +4844,6 @@ La mise en œuvre de ce principe général devra être vérifiée à l’épreuv
 
 <!-- p. 271 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Recommandation : mener à bien la refonte des conventions collectives et accords d’entreprise existants afin d’unifier les règles encadrant la gestion des ressources humaines de l’information.
 
@@ -5141,7 +4864,6 @@ Recommandation : préserver la spécificité du service public en veillant à l�
 La nouvelle « charte des antennes » entrée en vigueur durant l’été 2011 comporte des clauses relatives aux conditions d’exercice du travail, touchant notamment à cette question de l’exclusivité de l’emploi. Un comité consultatif de déontologie sera chargé d’émettre des avis sur
 
 <!-- p. 272 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 291
 
@@ -5161,7 +4883,6 @@ France Télévisions a indiqué que le coût de l’offre d’information est é
 
 <!-- p. 273 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Pour intéressante qu’elle soit, cette méthode demeure éloignée de la justification « au premier euro » suggérée par la recommandation de la Cour. En tout état de cause, France Télévisions estime que l’évolution du coût de la grille de l’information (+1,3 % en moyenne annuelle au cours de la période 2006-2010) témoigne d’une bonne maîtrise des dépenses concernées : le contrat d’objectifs et de moyens pour la période 2011-2015 postule une progression des coûts de l’information inférieure au rythme des glissements salariaux naturels, ce qui exigera des efforts significatifs de productivité.
 
@@ -5178,7 +4899,6 @@ En définitive, force est de constater que le secteur de l’information et des 
 France Télévisions a, certes, souligné que la démarche d’optimisation des moyens dédiés à l’information ne pourra être que progressive. La Cour constate toutefois que l’effectif dédié à l’information s’élève à près de 5 000 personnes.
 
 <!-- p. 274 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 293
 
@@ -5202,7 +4922,6 @@ France Télévisions a précisé qu’elle souhaite stabiliser sa contribution �
 
 <!-- p. 275 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La Cour prend note de la volonté affichée par France Télévisions d’optimiser ses coûts de production. Elle en mesurera ultérieurement les résultats. Les obligations d’investissement dans la création qui découlent des textes en vigueur n’exonèrent aucunement l’entreprise de faire preuve d’exigences accrues vis-à-vis des producteurs, notamment en matière de détermination des devis, de suivi financier et de reddition des comptes.
 
@@ -5221,7 +4940,6 @@ L’entreprise a précisé que les présentations de ces devis sont très proche
 S’agissant de la remise des comptes, dont la forme n’avait pas été précisée jusqu’ici, France Télévisions a, dans le cadre de ses négociations en cours avec les syndicats de producteurs sur la conception d’un contrat-type, proposé l’insertion de la clause suivante dans les prochains contrats : « le contractant remettra ses comptes de production dans une présentation identique au devis initial dans un délai de six mois».
 
 <!-- p. 276 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 295
 
@@ -5245,7 +4963,6 @@ De manière générale, le contrat d’objectifs et de moyens pour 2011-2015 pr�
 
 <!-- p. 277 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Par ailleurs, lorsque les comptes ne sont pas produits, il est prévu qu’un audit soit systématiquement effectué. Toutefois, France Télévisions a souligné que cette situation est peu courante dans la mesure où il est rare que les producteurs ne remettent pas leurs comptes, du fait que la reddition de ces derniers conditionne la dernière échéance des versements. D’une façon générale, l’entreprise estime que la nécessité d’un audit doit être appréciée au cas par cas par la direction de la production. Il conviendrait que cette liberté d’appréciation n’aboutisse pas à s’affranchir de l’exigence du recours à un audit.
 
@@ -5262,7 +4979,6 @@ France Télévisions a fait valoir que le secteur de la production indépendante
 En revanche, France Télévisions estime que le mécanisme recommandé par la Cour peut s’appliquer sans problème lorsque le concept du programme lui appartient. Dans ce cas, il s’agit d’une production interne à l’entreprise : le producteur de l’émission est salarié
 
 <!-- p. 278 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 297
 
@@ -5288,7 +5004,6 @@ La période récente a été marquée par l’initiation de plusieurs mesures qu
 
 <!-- p. 279 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 C’est notamment le cas du déploiement de l’« entreprise commune ». Bien qu’amorcé au cours des dernières années, il nécessitera encore un long processus de transformation et de rationalisation, passant par une intensification des efforts de mutualisation des moyens mobilisés et une recherche accrue de gains d’efficience et de productivité. Sans méconnaître les rigidités internes et externes que France Télévisions doit surmonter pour y parvenir, la Cour estime que les chantiers engagés doivent être approfondis et élargis aux différents secteurs d’activité de France Télévisions.
 
@@ -5305,14 +5020,12 @@ Enfin, France Télévisions devra également s’adapter aux mutations profondes
 L’accès à de nouvelles chaînes et la diversification des supports de diffusion autres que télévisuels induisent des changements de comportement des usagers de la télévision publique dont l’impact en termes d’audience n’est pas encore clairement mesurable.
 
 <!-- p. 280 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 299
 
 Pour faire face à ces enjeux très évolutifs, France Télévisions entend renforcer l’identité et la complémentarité de ses différentes chaînes. Si cette orientation stratégique vise à mieux répondre aux attentes diversifiées des publics, elle ne doit pas constituer un frein à la poursuite de la construction de l’« entreprise commune » et à la mise en œuvre des synergies qu’elle implique.
 
 <!-- p. 281 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -5325,7 +5038,6 @@ Pour faire face à ces enjeux très évolutifs, France Télévisions entend renf
 
 <!-- p. 282 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE L’ECONOMIE, DES FINANCES
 
@@ -5346,7 +5058,6 @@ i) Les ressources publiques, qui représentent désormais plus de 85 % des resso
 ii) S’agissant ensuite des recettes publicitaires, on ne peut que souscrire au constat de la Cour selon lequel leur niveau n’est en rien « garanti » pour les prochaines années. Plusieurs facteurs sont toutefois de
 
 <!-- p. 283 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 303
 
@@ -5364,12 +5075,10 @@ Il convient de noter en premier lieu, comme le souligne la Cour, que la créatio
 
 <!-- p. 284 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Toutefois, la Cour constate que la mise en œuvre de l’entreprise commune n’est pas encore achevée. Ce constat se vérifie en effet dans plusieurs domaines tels que les systèmes d’information, dont la convergence ne devrait être achevée qu’à l’horizon 2013, ou encore le coût de l’information. Ce sujet fait légitimement l’objet de développements particulièrement nourris dans les travaux de la Cour, et il conviendra de voir si les efforts de mutualisations et d’économies prévus pour la couverture des échéances électorales de 2012 sont réalisés.
 
 <!-- p. 285 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 305
 
@@ -5383,7 +5092,6 @@ Outre la situation financière de l’entreprise, sa trésorerie et son niveau d
 
 <!-- p. 286 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -5404,7 +5112,6 @@ La trajectoire de recettes publicitaires s'appuie sur une analyse indépendante 
 Quant aux surplus de recettes publicitaires, si le COM prévoyait que l'entreprise pourrait en conserver le bénéfice, le vote de l'article 133 de la loi de finances initiale pour 2012 prévoit que le montant du versement en provenance du budget général puisse le cas échéant être réduit à due concurrence du montant des recettes propres excédant le montant inscrit dans le COM ou ses éventuels avenants conclus entre l'Etat et l'entreprise. Les surplus de recettes publicitaires devront donc, s'ils surviennent, faire l'objet d'une discussion entre l'Etat et l'entreprise et donner lieu à un avenant au COM qui en explicitera l'affectation.
 
 <!-- p. 287 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 307
 
@@ -5418,7 +5125,6 @@ Enfin, vos autres recommandations sur le secteur de l'information et des rédact
 
 <!-- p. 288 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE LA CULTURE
 
@@ -5443,7 +5149,6 @@ France Télévisions poursuit ses efforts, afin de parachever le projet d'une «
 La mise en œuvre du projet d'entreprise unique est particulièrement complexe, compte tenu des différences dans les organisations, les systèmes d'information et les méthodes de travail de chacune des sociétés qui ont fusionné au sein du groupe France Télévisions. La Cour, qui relève le travail accompli, a pleine conscience du caractère particulièrement lourd et complexe de ce chantier. Les efforts se poursuivent pour parachever l'entreprise unique malgré ces difficultés, et les premiers résultats tangibles en matière de convergence des systèmes d'information et de synergies
 
 <!-- p. 289 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 309
 
@@ -5461,7 +5166,6 @@ Le COM signé le 22 novembre 2011 prévoit que France Télévisions propose une 
 
 <!-- p. 290 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 L'exigence de qualité a, par ailleurs, fait l'objet de la Charte des antennes élaborée en 2011.
 
@@ -5480,7 +5184,6 @@ C'est pourquoi le nouveau COM 2011-2015 prévoit une série de mesures qui visen
 Enfin, France Télévisions a conclu, à l’été 2011, avec les représentants des producteurs audiovisuels une charte du développement qui encadre et clarifie les relations entre les auteurs, les producteurs et le groupe
 
 <!-- p. 291 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 311
 
@@ -5488,7 +5191,6 @@ France Télévisions dans le processus de développement des œuvres de fiction.
 
 <!-- p. 292 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT-DIRECTEUR GENERAL
 
@@ -5505,7 +5207,6 @@ La Cour reconnaît la complexité de la démarche de construction de l’entrepr
 L’entreprise partage le constat de la Cour relatif aux contraintes du cadre financier - en recettes publiques comme en recettes publicitaires - de France Télévisions, dans un contexte de forte mutation du marché de l’audiovisuel et des modes de fréquentation des images télévisées. La direction de l’entreprise est donc particulièrement vigilante à la préservation de ses équilibres d’exploitation et de trésorerie et à la tenue de ses effectifs. Sous réserve des opérations de clôture en cours, elle table ainsi sur un
 
 <!-- p. 293 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 313
 
@@ -5523,7 +5224,6 @@ Concernant plus généralement les rédactions nationales et l’information, la
 
 <!-- p. 294 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 France Télévisions ne conteste pas la nécessité de disposer d’indicateurs de suivi des moyens affectés à la collecte et à la fabrication de l’information, pour son pilotage interne comme pour en rendre compte à son actionnaire (cf. infra).
 
@@ -5542,7 +5242,6 @@ L’amélioration de la performance économique de l’information, souhaitée p
 La couverture des échéances électorales présidentielle et législatives en 2012 sera l’occasion de déployer pour la première fois un dispositif mutualisé. Ce dispositif s’est d’ores et déjà traduit par le choix d’un institut de sondage unique pour accompagner le groupe et il prévoira également la couverture de la campagne avec des moyens mutualisés pour des événements tels que les conférences de presse de candidats, leurs meetings et
 
 <!-- p. 295 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 FRANCE TELEVISIONS 315
 
@@ -5562,12 +5261,10 @@ En ce qui concerne les contrats de production, la présentation homogène des de
 
 <!-- p. 296 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ainsi, dans le respect des obligations fixées par la réglementation et des engagements quantitatifs de création inscrits au COM, France Télévisions se donne pour objectif d’optimiser les coûts unitaires de production et le service rendu aux téléspectateurs.
 
 <!-- p. 297 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 3 Le passage aux responsabilités et compétences élargies de sept universités parisiennes : une mise en œuvre difficile
 
@@ -5585,7 +5282,6 @@ Les investigations auxquelles a procédé la Cour confirment que si la fiabilit�
 
 <!-- p. 298 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ces constats sont de nature, s’il n’y est pas porté remède, à réduire l’exercice d’une autonomie réelle des universités. Le ministre de l’enseignement supérieur et de la recherche et le ministre du budget en ont été alertés par un référé qui leur a été adressé par la Cour le 21 avril 2011.
 
@@ -5610,7 +5306,6 @@ La question de la valorisation du patrimoine immobilier, préalable à sa dévol
 Les outils et méthodes utilisés ne permettent pas toujours un calcul fiable des amortissements des immobilisations et des passifs qui les
 
 <!-- p. 299 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE PASSAGE AUX RESPONSABILITES ET COMPETENCES ELARGIES DE SEPT UNIVERSITES PARISIENNES 319
 
@@ -5632,7 +5327,6 @@ Rares sont les universités ayant formalisé une analyse des risques et un plan 
 
 <!-- p. 300 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La faiblesse de la politique de formation ne concourt pas à la professionnalisation de la fonction comptable et financière. Elle est, au demeurant, trop souvent perçue comme se limitant à l’agence comptable et à la direction des affaires financières, ce qui fragilise les procédures et entrave la circulation de l’information.
 
@@ -5653,7 +5347,6 @@ Or cette évolution n’est envisageable que pour autant que les établissements
 La maîtrise des dépenses de personnel et l’exercice d’un véritable pilotage des ressources humaines sur la durée constituent le second volet de la responsabilisation des établissements. Ils emportent, en effet, des conséquences lourdes pour le contrôle de leurs charges, la bonne gestion de leurs moyens humains et l’impact de ces politiques sur les comptes de l’Etat.
 
 <!-- p. 301 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE PASSAGE AUX RESPONSABILITES ET COMPETENCES ELARGIES DE SEPT UNIVERSITES PARISIENNES 321
 
@@ -5681,7 +5374,6 @@ Dans leur réponse au référé de la Cour, les deux ministres ont considéré, 
 
 <!-- p. 302 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ils ont souligné que, d’une manière générale, le passage aux responsabilités et compétences élargies, notamment par le biais de la certification, a déclenché une dynamique d’amélioration de la qualité comptable au sein des établissements.
 
@@ -5700,7 +5392,6 @@ Enfin, les ministères ont lancé des travaux avec des représentants des établ
 [^99]: 99 Le conseil de normalisation des comptes publics a rendu un avis favorable au projet qui lui a été soumis par la direction générale des finances publiques. Cet avis est intervenu le 12 juillet 2011, donc après la réponse des ministres.
 
 <!-- p. 303 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE PASSAGE AUX RESPONSABILITES ET COMPETENCES ELARGIES DE SEPT UNIVERSITES PARISIENNES 323
 
@@ -5722,7 +5413,6 @@ La qualité comptable des universités est en retrait comparée à celle des aut
 
 <!-- p. 304 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### C - Le traitement des zones de risque principales
 
@@ -5741,7 +5431,6 @@ Malgré les incertitudes relevées par la Cour sur le périmètre des biens cont
 Le développement des applications de ressources humaines et de la paye (projet SIHAM), auquel le ministère de l’enseignement supérieur et de la recherche est associé aux côtés de l’agence de mutualisation des universités et établissements, dépend du degré d’avancement des projets de l’opérateur national de paye (ONP), puisqu’il doit tenir compte des prescriptions de cet organisme.
 
 <!-- p. 305 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE PASSAGE AUX RESPONSABILITES ET COMPETENCES ELARGIES DE SEPT UNIVERSITES PARISIENNES 325
 
@@ -5767,7 +5456,6 @@ corpus de règles comptables modernisé et des outils de gestion adéquats, nota
 
 <!-- p. 306 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 − sur les actions de formation et de sensibilisation des personnels
 
@@ -5778,7 +5466,6 @@ Elle insiste enfin sur le fait que la maîtrise par les universités de leurs no
 Aussi la Cour réitère-t-elle les deux recommandations suivantes : 1. intensifier les actions de renforcement de la maîtrise des risques pour la gestion immobilière et salariale ; 2. renforcer prioritairement les systèmes d’information et de gestion.
 
 <!-- p. 307 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -5791,7 +5478,6 @@ Aussi la Cour réitère-t-elle les deux recommandations suivantes : 1. intensifi
 
 <!-- p. 308 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -5806,7 +5492,6 @@ Concernant les enjeux majeurs que sont l'immobilier, la gestion de la masse sala
 Je partage enfin l'analyse de la Cour sur l'importance de clarifier et de simplifier 1'organisation et la répartition immobilière des universités parisiennes avant de leur confier la pleine et entière responsabilité de leur patrimoine.
 
 <!-- p. 309 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE PASSAGE AUX RESPONSABILITES ET COMPETENCES ELARGIES DE SEPT UNIVERSITES PARISIENNES 329
 
@@ -5821,7 +5506,6 @@ Par ailleurs, dans ses recommandations formulées en conclusion de ce rapport, l
 Ce rapport n'appelle donc pas de ma part d'observation particulière.
 
 <!-- p. 310 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 4 Les contrats de professionnalisation :
 
@@ -5843,7 +5527,6 @@ Deux ans après cette première communication, la Cour a souhaité examiner de n
 
 <!-- p. 311 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les résultats constatés montrent un impact récent des mesures de soutien mais les faiblesses structurelles du dispositif subsistent.
 
@@ -5864,7 +5547,6 @@ Pôle emploi a conclu avec certaines branches professionnelles (métallurgie, tr
 Enfin, les différents réseaux de financement de la professionnalisation (fonds paritaire pour la sécurisation des parcours professionnels, OPCA) se sont mobilisés pour promouvoir les contrats auprès des entreprises.
 
 <!-- p. 312 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES CONTRATS DE PROFESSIONNALISATION 333
 
@@ -5910,7 +5592,6 @@ L’observation des évolutions semestrielles met en évidence une évolution en
 
 <!-- p. 313 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les données disponibles pour l’année 2011 confirment une reprise avec plus de 173 000 entrées en contrats de professionnalisation représentant une augmentation de 17% par rapport à l’année précédente.
 
@@ -5929,7 +5610,6 @@ Dans une note du 7 septembre 2010, adressée aux directions régionales des entr
 A ces raisons avancées par le délégué général, se sont ajoutées des difficultés relatives à la mise en œuvre de la prime, notamment au cours
 
 <!-- p. 314 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES CONTRATS DE PROFESSIONNALISATION 335
 
@@ -5951,7 +5631,6 @@ Alors que l’accord national interprofessionnel du 5 décembre 2003 mentionnait
 
 <!-- p. 315 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Répartition des contrats de professionnalisation
 
@@ -6006,7 +5685,6 @@ Dans son rapport public de 2010, la Cour avait constaté « le faible succès de
 Les causes de ce développement insuffisant restent les mêmes que celles soulignées par la Cour en 2010 : elles tiennent à la faiblesse des incitations financières, à la difficulté pour les publics concernés d’envisager un retour à la formation professionnelle, et à la
 
 <!-- p. 316 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES CONTRATS DE PROFESSIONNALISATION 337
 
@@ -6032,7 +5710,6 @@ Si, en effet, de premières études ministérielles tendent à montrer que l’i
 
 <!-- p. 317 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### __________CONCLUSION ET RECOMMANDATIONS ________
 
@@ -6051,7 +5728,6 @@ En conséquence, la Cour recommande :
 \1.  de préserver la finalité des contrats de professionnalisation : permettre à une population n’ayant pu trouver directement un emploi, du fait, le plus souvent, d’une formation initiale insuffisante, de bénéficier au sein de l’entreprise d’un complément de formation adapté ; 2. - d'utiliser les nouveaux outils disponibles (les conventions avec les organismes paritaires collecteurs agréés ainsi que les mécanismes financiers destinés à favoriser l’augmentation du pourcentage d’alternants dans les entreprises), pour que les contrats de professionnalisation trouvent leur plein développement ; 3. de veiller à ce que les conventions d’objectifs et de moyens renforcent, pour le recours aux contrats de professionnalisation, la cohérence de l’offre de services au regard des besoins des adhérents tant au plan quantitatif que qualitatif.
 
 <!-- p. 318 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -6063,7 +5739,6 @@ En conséquence, la Cour recommande :
 
 <!-- p. 319 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI
 
@@ -6086,7 +5761,6 @@ Surtout, la loi de finances rectificatives pour 2011 du 29 juillet dernier rend 
 - le quota d'alternants est désormais fixé à 4 % ;
 
 <!-- p. 320 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES CONTRATS DE PROFESSIONNALISATION 341
 
@@ -6110,7 +5784,6 @@ Par ailleurs, le gouvernement a mis en œuvre un certain nombre de mesures dans 
 
 <!-- p. 321 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - simplifier les démarches et les procédures administratives dans le recrutement des jeunes en contrat d'alternance, avec notamment une aide au choix du contrat et un simulateur de calcul de la rémunération ;
 
@@ -6133,7 +5806,6 @@ Vous évoquez la nécessité de renforcer le pilotage du dispositif.
 Il doit être rappelé que les contrats de professionnalisation reposent sur des politiques définies par les partenaires sociaux au sein des OPCA ou par accord de branche. En effet, en application de la loi, il leur appartient de définir les priorités, les conditions de prise en charge et donc les financements associés mais aussi l'information des entreprises.
 
 <!-- p. 322 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES CONTRATS DE PROFESSIONNALISATION 343
 
@@ -6153,7 +5825,6 @@ Comme le souligne le projet de rapport, le contrat de professionnalisation est a
 
 <!-- p. 323 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 A la différence des contrats uniques d'insertion (CUI), voire de l'apprentissage, l'Etat ne dispose pas de moyens financiers pour développer « à la demande » le contrat de professionnalisation, comme il est possible de le faire, par exemple, par le biais des COM apprentissage (conventions conclues entre l'Etat et les conseils régionaux relatives au développement de l'apprentissage) pour lesquels près de 350 M€ issus de la taxe d'apprentissage sont disponibles chaque année.
 
@@ -6168,7 +5839,6 @@ L'Etat s'est également engagé dans une démarche partenariale : ainsi, la conv
 Comme vous le voyez, le gouvernement a été particulièrement actif dans l'objectif de développement des contrats en alternance en général et des contrats de professionnalisation en particulier. Les résultats obtenus, dans un contexte très difficile depuis trois ans, attestent des efforts réalisés.
 
 <!-- p. 324 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LES CONTRATS DE PROFESSIONNALISATION 345
 
@@ -6184,14 +5854,12 @@ Ces éléments nouveaux viendront compléter le constat que vous dressez et trad
 
 <!-- p. 325 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU DIRECTEUR GENERAL DE POLE EMPLOI
 
 Je vous informe que ce projet d’insertion n’appelle pas de réponse de notre part.
 
 <!-- p. 326 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 5 Le redressement de la commune de
 
@@ -6217,7 +5885,6 @@ Depuis 2009, la chambre régionale des comptes a poursuivi la mise en œuvre du 
 
 <!-- p. 327 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### A - Un retour progressif à l’équilibre budgétaire
 
@@ -6238,7 +5905,6 @@ En octobre 2011, une nouvelle créance d’un montant de plus d’un million d�
 Son intégration dans le budget va inéluctablement conduire à un déficit du compte administratif de la commune pour 2011.
 
 <!-- p. 328 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REDRESSEMENT DE LA COMMUNE DE PONT-SAINT-ESPRIT (GARD) 349
 
@@ -6264,7 +5930,6 @@ Au cas d’espèce, la municipalité a presque systématiquement remis en cause 
 
 <!-- p. 329 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### A - Des décisions budgétaires successives non conformes
 
@@ -6287,7 +5952,6 @@ La chambre régionale des comptes, saisie en application de l’article L. 1612-
 L’examen de gestion de la commune, réalisé par la chambre régionale des comptes en 2011, a montré qu’au cours des années 2007 à 2010, l’ancienne municipalité avait continué d’engager des dépenses non
 
 <!-- p. 330 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REDRESSEMENT DE LA COMMUNE DE PONT-SAINT-ESPRIT (GARD) 351
 
@@ -6312,7 +5976,6 @@ Le projet initial de réforme des juridictions financières prévoyait, en effet
 La Cour demande que cette amélioration, qui paraît indispensable dans une situation comme celle de Pont-Saint-Esprit, puisse être apportée lors d’une prochaine révision du code général des collectivités territoriales.
 
 <!-- p. 332 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -6327,7 +5990,6 @@ La Cour demande que cette amélioration, qui paraît indispensable dans une situ
 
 <!-- p. 333 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -6342,7 +6004,6 @@ Ils ont dès janvier 2002 appelé l’attention du Préfet sur la situation budg
 Comme vous l’indiquez, il apparaît nécessaire de modifier les dispositions législatives relatives au contrôle budgétaire. Je veillerai à ce que cette reforme puisse intervenir comme vous le proposez lors d’une prochaine révision du Code Général des Collectivités Locales.
 
 <!-- p. 334 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REDRESSEMENT DE LA COMMUNE DE PONT-SAINT-ESPRIT (GARD) 355
 
@@ -6366,7 +6027,6 @@ Le choix fait par le préfet de maintenir inchangée la baisse des taux d'imposi
 
 <!-- p. 335 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les décisions prises par le préfet ont permis, comme le souligne la Cour, à la commune d'adopter son premier budget équilibré après cinq années de déficit. La persévérance de l'autorité préfectorale aura été déterminante pour obtenir ce résultat, alors que la situation de la commune était particulièrement dégradée. Ainsi, l'ensemble des décisions budgétaires de la commune ont été déférées à la chambre régionale des comptes par les services préfectoraux entre 2006 et 2011 (près de trente saisines au titre du contrôle budgétaire).
 
@@ -6375,7 +6035,6 @@ Dès lors, si je partage votre analyse sur le déficit plus que probable du comp
 Les services préfectoraux resteront naturellement très attentifs à l'évolution de la situation financière de la commune dans le cadre de l'adoption du budget primitif 2012 et du compte administratif 2011.
 
 <!-- p. 336 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REDRESSEMENT DE LA COMMUNE DE PONT-SAINT-ESPRIT (GARD) 357
 
@@ -6395,7 +6054,6 @@ Je crois cependant qu’il est souhaitable d’aller plus loin et de rechercher 
 
 <!-- p. 337 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Il peut arriver en effet que les collectivités soient tentées de masquer leurs premières difficultés par des artifices comptables, le plus fréquent étant l’accumulation de factures impayées, à l’insu tant du comptable que des autorités de contrôle. Ces derniers n’en prennent alors connaissance que trop tardivement, le plus souvent à l’occasion de réclamations des fournisseurs ou éventuellement, d’un changement de majorité au sein de l’assemblée délibérante.
 
@@ -6408,7 +6066,6 @@ Cette mesure ne bouleverse par ailleurs en rien l’économie générale de l’
 Il s’agit donc là me semble-t-il d’une piste à explorer afin de prévenir l’accumulation de déficits sur de longues périodes, au terme desquelles l’inévitable nécessité du redressement impose des augmentations de fiscalité d’autant plus fortes que la découverte du déficit aura été tardive, pénalisant ainsi fortement les contribuables locaux qui peinent à comprendre pourquoi les procédures de contrôle n’ont pas été engagées plus tôt.
 
 <!-- p. 338 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REDRESSEMENT DE LA COMMUNE DE PONT-SAINT-ESPRIT (GARD) 359
 
@@ -6430,12 +6087,10 @@ Je souhaite aussi que cet encadrement fonctionne de façon préventive dès que 
 
 <!-- p. 339 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En plus de ces remarques, je souhaite ajouter qu'il me paraîtrait juste qu'une procédure de destitution des maires soit systématiquement instruite et conduite rapidement, après constat d'actions volontaires destinées à falsifier les comptes. Je pense également que des procédures disciplinaires doivent être menées systématiquement à l'encontre des fonctionnaires ayant participé activement à ces manœuvres sans exercer leur devoir d'alerte.
 
 <!-- p. 340 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REDRESSEMENT DE LA COMMUNE DE PONT-SAINT-ESPRIT (GARD) 361
 
@@ -6459,7 +6114,6 @@ Au cours de l'été  2010, grâce au travail de la Gendarmerie Nationale et d'un
 
 <!-- p. 341 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Dans un blog anonyme intitulé Gilbert. B, ce « magistrat » à la déontologie incertaine, déversait sa haine à mon encontre. Le 15 octobre, le Midi Libre annonce en première page que le Préfet du Gard valide une baisse de la fiscalité pour 2010 plus importante que celle proposée par l'ancienne municipalité !
 
@@ -6482,7 +6136,6 @@ En effet, si le déficit n'avait baissé que de 0,8 million d'euros entre 2009 e
 Le déficit des comptes de Pont-Saint-Esprit n'était pas de 5,6 millions d'euros mais de la moitié. Il s'agissait exclusivement d'un déficit de la section d'investissement. Pour cette même section d'investissement, la Cour reproche
 
 <!-- p. 342 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REDRESSEMENT DE LA COMMUNE DE PONT-SAINT-ESPRIT (GARD) 363
 
@@ -6500,7 +6153,6 @@ La Cour des Comptes et les Chambres Régionales constituent des institutions ind
 
 <!-- p. 343 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE L’ANCIEN MAIRE DE LA COMMUNE DE PONT-SAINT-ESPRIT (PREMIER ADJOINT DESIGNE COMME MAIRE POUR LES PERIODES D’OCTOBRE 2009
 
@@ -6517,7 +6169,6 @@ D'autre part, en page 2 de votre projet TITRE B - UNE TRESORERIE FRAGILISEE PAR 
 En page 3 de votre projet, TITRE II LES OBSTACLES RENCONTRÉS DANS LA MISE EN ŒUVRE DE LA PROCEDURE DE CONTROLE BUDGETAIRE dans le dernier paragraphe -hors cadre- vous ajoutez : « Au cas d'espèce, la municipalité a presque systématiquement remis en cause les arrêtés préfectoraux pris après avis de la chambre régionale des comptes, tout en persistant à pratiquer une gestion dispendieuse ». Je précise, là aussi,
 
 <!-- p. 344 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REDRESSEMENT DE LA COMMUNE DE PONT-SAINT-ESPRIT (GARD) 365
 
@@ -6543,7 +6194,6 @@ Page 4 de votre projet B - UNE DERIVE DE CERTAINES DEPENSES  DE FONCTIONNEMENT �
 
 <!-- p. 345 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 COMME VOUS CITEZ « L'EXAMEN DE GESTION DE LA COMMUNE PAR LA CHAMBRE » POURQUOI VOUS NE CITEZ PAS CETTE AMELIORATION ?
 
@@ -6554,7 +6204,6 @@ En ce qui concerne « le projet initial de réforme des juridictions financière
 En espérant fortement  que mes observations soient prises en compte et que ce projet d'insertion au rapport public annuel 2012 soit amendé.
 
 <!-- p. 346 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Troisième partie
 
@@ -6569,7 +6218,6 @@ En espérant fortement  que mes observations soient prises en compte et que ce p
 ## 4- La gestion des pensions des fonctionnaires de l’Etat : le risque d’une réforme tronquée
 
 <!-- p. 347 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 1 Le régime des intermittents du spectacle : la persistance d’une dérive
 
@@ -6593,7 +6241,6 @@ Jouant un rôle désormais marginal, le fonds financé par l’Etat a néanmoins
 
 <!-- p. 348 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## I - Un déficit chronique d’un milliard d’euros pour
 
@@ -6614,7 +6261,6 @@ Un droit à indemnisation est ainsi ouvert aux artistes et techniciens du specta
 La réglementation permet de prendre en compte les arrêts maladie, les congés maternité ou les périodes de formation (dans la limite de 338 heures) au titre des périodes de travail. Les artistes peuvent également, sous certaines conditions, faire valoir des heures d’enseignement pour l’ouverture de leurs droits à indemnisation.
 
 <!-- p. 349 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 371
 
@@ -6638,7 +6284,6 @@ En l’absence de modification des conditions de fonctionnement du régime des a
 
 <!-- p. 350 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Nombre d’intermittents indemnisés au moins une fois dans l’année
 
@@ -6657,7 +6302,6 @@ Cette notion peut toutefois être approchée à travers le nombre de personnes a
 En rapportant à cette « population active » un nombre de personnes indemnisées en fin de mois, il est possible de calculer un « taux de chômage ». Celui-ci s’élevait à 31 % au 31 décembre 2010. Même si ce chiffre doit être considéré avec précaution, il traduit le rythme de travail particulier des intermittents et l’étroite imbrication entre chômage et activité qui le caractérise.
 
 <!-- p. 351 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 373
 
@@ -6668,16 +6312,16 @@ LE REGIME DES INTERMITTENTS DU SPECTACLE 373
 Le solde du régime des annexes 8 et 10 fait apparaître un déficit s’établissant depuis 2007 à un niveau supérieur à 1 Md€.
 
 <!-- tableau id=p351-t296 pages=351 -->
-Solde financier du régime des annexes 8 et 10 (M€)
+- **Titre** : Solde financier du régime des annexes 8 et 10 (M€)
 
 |  | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
 | Cotisations | 225 | 225 | 223 | 232 |
 | Prestations | 1 262 | 1 247 | 1 277 | 1 263 |
 | Solde | -1 037 | -1 022 | -1 054 | -1 031 |
-<!-- /tableau -->
 
-Source : Pôle emploi
+- **Source** : Pôle emploi
+<!-- /tableau -->
 
 Ce déséquilibre financier persistant a un impact très négatif sur la situation de l’assurance chômage.
 
@@ -6693,7 +6337,6 @@ Des différences importantes sont perceptibles entre les indemnisations versées
 
 <!-- p. 352 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 En moyenne, les indemnités annuelles versées aux intermittents s’établissaient à 11 844 € en 2010. Une forte dispersion est cependant constatée : les 10 % des intermittents ayant les allocations les plus élevées perçoivent annuellement 39 867 € contre 4 812 € pour les 10 % percevant les indemnités les plus faibles.
 
@@ -6702,16 +6345,16 @@ A partir des données concernant les allocations versées et les salaires d’ac
 Répartition des revenus des allocataires des annexes 8 et 10 par décile
 
 <!-- tableau id=p352-t498 pages=352 -->
-(2010, €)
+- **Titre** : (2010, €)
 
 | Régime | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | D9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Annexe 8 | 13 765 | 20 104 | 23 790 | 26 783 | 29 438 | 32 137 | 35 017 | 38 723 | 44 636 |
 | Annexe 10 | 11 907 | 17 226 | 19 279 | 21 064 | 22 936 | 25 125 | 27 786 | 31 327 | 36 764 |
 | Ensemble | 12 954 | 18 110 | 20 760 | 23 229 | 25 832 | 28 641 | 31 780 | 35 511 | 41 319 |
-<!-- /tableau -->
 
-Source : Pôle emploi
+- **Source** : Pôle emploi
+<!-- /tableau -->
 
 #### D - Une inertie face aux abus et aux fraudes
 
@@ -6722,7 +6365,6 @@ La « permittence » désigne la pratique selon laquelle des intermittents sont 
 Dans son rapport de 2007, la Cour avait montré que cette pratique, loin d’être marginale, concernait 15 % au moins des bénéficiaires des annexes 8 et 10. Si l’audiovisuel public, qui était un important employeur
 
 <!-- p. 353 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 375
 
@@ -6744,7 +6386,6 @@ Des moyens renforcés ont été mis en œuvre par Pôle emploi dans le cadre d�
 
 <!-- p. 354 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Animé par 21 personnes, ce service a réalisé des contrôles ayant permis de mettre en évidence pour l’exercice 2009 des comportements frauduleux qui ont occasionné un préjudice financier d’un montant total de 1,8 M€ ; cette activité a également un caractère préventif puisqu’elle a permis d’éviter pour 800 000 € supplémentaires de préjudice au détriment de l’assurance chômage. Si ces montants ne sont pas négligeables et témoignent d’un effort réel de contrôle, ils n’en restent pas moins marginaux au regard du total des dépenses du régime des annexes 8 et 10.
 
@@ -6763,7 +6404,6 @@ Une telle mesure n’ayant pas été mise en œuvre, les abus et fraudes résult
 L’intervention financière de l’Etat dans l’indemnisation du chômage des intermittents a fait suite aux troubles qui ont accompagné en 2003 la réforme du régime des intermittents du spectacle.
 
 <!-- p. 355 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 377
 
@@ -6843,7 +6483,6 @@ Source : Pôle emploi
 
 <!-- p. 356 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le régime d’indemnisation financé par l’Etat a représenté en 2006 jusqu’à 10 % des dépenses du régime d’assurance chômage en faveur des intermittents. En 2010, il ne concernait plus que 9 094 personnes pour des dépenses s’élevant à 9,3 M€.
 
@@ -6864,7 +6503,6 @@ A l’issue de l’examen des suites données à ses recommandations, la Cour co
 Si l’Etat est finalement parvenu à maîtriser ses dépenses au titre du régime subsidiaire  créé en 2004, qui ne représentent aujourd’hui plus que 1 % de celles mises en œuvre par l’assurance chômage (10 % en 2006), le régime d’indemnisation des intermittents frappe par son
 
 <!-- p. 357 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 379
 
@@ -6881,7 +6519,6 @@ Elle leur recommande :
 [^102]: 102 La seule différence tient aujourd’hui à la période de référence donnant accès à l’indemnisation : elle est de 10 mois pour les techniciens et de 10,5 mois pour les artistes. Sur cette période de référence, le bénéfice du régime des annexes 8 et 10 est ouvert aux salariés justifiant de 507 heures d’activité.
 
 <!-- p. 358 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -6896,7 +6533,6 @@ Elle leur recommande :
 
 <!-- p. 359 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI
 
@@ -6921,7 +6557,6 @@ Des exemples de reconversion réussie en dehors du secteur du spectacle vivant s
 Par ailleurs, je tiens à souligner que l'inscription des allocations du Fonds de professionnalisation et de solidarité dans le code du travail met fin
 
 <!-- p. 360 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 383
 
@@ -6949,7 +6584,6 @@ En outre, c'est la récurrence des épisodes de chômage qui fait augmenter le c
 
 <!-- p. 361 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 S'agissant plus particulièrement de la lutte contre la fraude, les efforts accomplis en la matière depuis 2009, grâce notamment à la création au sein de Pôle emploi d'une direction dédiée à la prévention des fraudes, ont été complétés en 2011 par un renforcement des prérogatives des agents de Pôle emploi en charge de la prévention des fraudes.
 
@@ -6958,7 +6592,6 @@ Les agents de Pôle emploi chargés de la prévention des fraudes peuvent désor
 Cette assermentation permet aux agents de Pôle emploi de disposer de prérogatives comparables à celles dont disposent les agents des organismes de sécurité sociale. Il leur est en effet dorénavant possible de dresser des procès-verbaux en cas d'infractions aux dispositions du code du travail entrant dans le champ de compétence de Pôle emploi. Cette nouvelle prérogative participe ainsi d'un renforcement des moyens d'action permettant d'améliorer la lutte contre la fraude et de mieux coordonner dans ce domaine l'intervention de Pôle emploi et celle de ses partenaires extérieurs (police, chancellerie...), pour lesquels le procès-verbal constitue le support d'éventuelles poursuites.
 
 <!-- p. 362 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 385
 
@@ -6978,7 +6611,6 @@ Je partage l'avis de la Cour quant à la nécessité de rendre les actions de fo
 
 <!-- p. 363 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE LA CULTURE
 
@@ -6997,7 +6629,6 @@ Il est par ailleurs indiqué qu’aucune mesure n’aurait été prise pour cont
 A Radio France, des accords successifs ont ainsi été conclus dans cet objectif : environ 500 personnes ont été intégrées en CDI entre 1999 et 2002, et Radio France accentue depuis ses efforts pour circonscrire strictement l'intermittence aux cas qui le justifient pleinement. Le nombre de pigistes et
 
 <!-- p. 364 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 387
 
@@ -7013,14 +6644,12 @@ J’ajoute que la plus grande attention a été portée par les mêmes acteurs �
 
 <!-- p. 365 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 S’agissant du régime subsidiaire financé par l’Etat, dont la pérennisation fait l’objet de réserves de la part des rapporteurs, je souhaiterais rappeler d’une part que les fonds provisoire puis transitoire créés après la crise sociale de 2003 ont bien répondu aux objectifs pour lesquels il avaient été conçus, à savoir constituer un amortisseur des effets de la réforme. Le fonds de professionnalisation et de solidarité créé en 2007 à titre pérenne et dont le nombre de bénéficiaires et le coût sont bien inférieurs aux fonds qui l’ont précédé, repose essentiellement sur l’allocation de fin de droits. Celle-ci vise à aider les artistes et techniciens les plus anciens à se maintenir dans le régime des annexes et permet de doter le secteur d’un dispositif équivalent à l’allocation de solidarité spécifique, à laquelle les artistes et techniciens ne pouvaient du fait de leurs conditions d’emploi pas accéder.
 
 Enfin, je voudrais souligner que le volant professionnel et social du fonds de professionnalisation et de solidarité, destiné aux artistes et techniciens les plus en difficulté, repose néanmoins sur le principe du volontariat, indispensable à la réussite d’une démarche qui peut se traduire par une reconversion, dans le champ du spectacle ou en dehors de celui-ci. J’ai par ailleurs bien noté les recommandations formulées sur la mesure des résultats obtenus et vous assure de mon attention à cet égard.
 
 <!-- p. 366 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 389
 
@@ -7040,14 +6669,12 @@ S’agissant de "l’inertie face aux abus et aux fraudes", je souhaite particul
 
 <!-- p. 367 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU DIRECTEUR GENERAL DE POLE EMPLOI
 
 Je vous informe que le rapport intitulé « La dérive persistante du régime des intermittents du spectacle » destiné à figurer dans le prochain rapport public annuel de la Cour des Comptes n’appelle aucune observation de notre part.
 
 <!-- p. 368 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 391
 
@@ -7077,7 +6704,6 @@ Par conséquent, le lien qui est établi dans le projet d’insertion de la Cour
 
 <!-- p. 369 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 3° Lancé au mois d’avril 2007, le volet professionnel et social n’a réellement commencé à fonctionner qu’au début de 2008 (temps de mise en place des comités, de sélection des consultants, d’élaboration des outils, etc.). Il s’agit d’un accompagnement personnalisé et complexe car il assure une prise en charge professionnelle, sociale, voire psychologique globale. Le premier contact, initialement conçu comme une simple vérification de l’éligibilité dans le dispositif, s’est transformé en un véritable entretien professionnel, visant notamment à la clarification du projet professionnel ou encore à l’orientation vers les organismes compétents (Afdas, Pôle emploi, cap emploi). Lorsque le professionnel est porteur d’un projet professionnel, il peut accéder aux soutiens du Fonds de professionnalisation et bénéficier d’entretiens très approfondis, d’une durée de 4 heures (évaluation des points forts, des points faibles, identification des progressions professionnelles envisageables ou réorientations, élaboration d’un plan de formation, etc.). Par ailleurs, pendant cette démarche on peut observer que toute opportunité professionnelle interrompt la démarche, qui reprendra postérieurement. L’accompagnement professionnel s’inscrit donc dans le temps et sa durée s’étale en moyenne sur six à 9 mois. Les aides professionnelles viennent le compléter. Leur attribution est, du fait des conditions de mise en œuvre, relativement longue. Ainsi, ces aides sont parfois débloquées un an après la validation du projet. Leur démarrage a donc pris du temps mais au 31.12.2011 sur les 3 556 demandes d’aides effectuées, 1 464 ont été attribuées (soit 496 en 2011), 1 328 sont en cours d’attribution et 764 ont été rejetées pour des critères de ressources ou de demandes non prévues dans le dispositif. Par ailleurs, dans cette prise en charge globale, les fonds sociaux du groupe Audiens sont intervenus pour 619 bénéficiaires dont la situation sociale était critique.
 
@@ -7092,7 +6718,6 @@ Ayant été très récemment nommé à la présidence du Fonds, je vous confirme
 Ces trois axes sont :
 
 <!-- p. 370 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LE REGIME DES INTERMITTENTS DU SPECTACLE 393
 
@@ -7103,7 +6728,6 @@ LE REGIME DES INTERMITTENTS DU SPECTACLE 393
 - Une amélioration, grâce à une coopération renforcée avec Pôle emploi, de l’information systématique des bénéficiaires potentiels du volet social et professionnel du Fonds, au moment de leur sortie des annexes 8 ou 10 de l’assurance chômage.
 
 <!-- p. 371 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 2 La politique de périnatalité : l’urgence
 
@@ -7127,7 +6751,6 @@ En 2006, peu après le lancement du plan 2005-2007 « Humanité, proximité, sé
 
 <!-- p. 372 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 -le besoin d’une réaffirmation du rôle et des missions des services de protection maternelle et infantile (PMI) dépendant des départements.
 
@@ -7154,7 +6777,6 @@ Les principaux indicateurs en matière de périnatalité portent sur la mortalit
 [^105]: 105 La Cour a également consacré, dans son rapport sur l’application des lois de financement de la sécurité sociale pour 2011, un chapitre au rôle des sages-femmes dans le système de soins (chapitre VI, pp. 173 à 198). 106 Pr. Gilles Crépin, gynécologue-obstétricien membre de l’Académie nationale de médecine, bulletin épidémiologique hebdomadaire n°2-3, 19 janvier 2010.
 
 <!-- p. 373 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 397
 
@@ -7180,7 +6802,6 @@ La mortalité au cours de la première semaine de vie a augmenté de 1,6 en 2005
 
 <!-- p. 374 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Alors même que cette situation de stagnation de la mortalité infantile est particulièrement préoccupante, ses déterminants demeurent incomplètement cernés.
 
@@ -7195,7 +6816,6 @@ Les résultats de l’enquête nationale périnatale 2010 mettent en évidence, 
 Selon l’INSERM - données CépiDc -, les 3 053 décès d’enfants de moins d’un an intervenus en 2009 auraient pour principales causes une affection dont l’origine se situe dans la période périnatale (pour 48 % 110 D’après l’INSERM, cette dégradation pourrait notamment résulter d’une évaluation plus précise de la vitalité des enfants à la naissance. 111 Direction de la recherche des études de l’évaluation et des statistiques, Etudes et résultats : « La situation périnatale en France en 2010 : premiers résultats de l’enquête nationale périnatale », n°775, octobre 2011. 112 Selon l’INSEE, pour la première fois en 2010, les mères âgées de 30 à 34 ans sont plus nombreuses que celles de 25 à 29 ans (32 % contre 31 %). 113 X. Niel : « Les facteurs explicatifs de la mortalité infantile en France et leur évolution récente », document de travail F1106, INSEE, juin 2011.
 
 <!-- p. 375 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 399
 
@@ -7213,7 +6833,6 @@ Ainsi, sur la période 2005-2009, le taux de mortalité infantile d’un départ
 
 <!-- p. 376 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 \1000. Toutefois, dans le premier département, 63 % des décès sont intervenus dans la première semaine de vie contre seulement 47 % dans le second - soit un niveau proche de la moyenne nationale. Les mauvais résultats du département de l’est, qui peuvent moins s’expliquer par des phénomènes de précarité, pourraient être liés à un taux inférieur à la moyenne d’enfants mort-nés, d’autant que le taux de malformations congénitales à l’origine de décès d’enfants avant leur premier anniversaire représente dans ce département plus du double de la moyenne nationale - 45 % contre 22 %.
 
@@ -7228,7 +6847,6 @@ Près de la moitié (45 %) des décès identifiés de 2001 à 2006 ont eu lieu d
 A contrario, « le profil de la mortalité maternelle (taux et causes obstétricales) des autres régions de métropole est très comparable à celui 117 L’INSERM les redresse pour sa part de 17 % pour tenir compte de biais de sous-déclaration. 118 M. Saucedo et al. : « La mortalité maternelle en France : bilan 2001-2006 », Bulletin épidémiologique hebdomadaire (BEH), janvier 2010. 119 G. Crépin et G. Bréart : « Mortalité maternelle et mortalité périnatale des enfants nés à terme en France », rapport adopté par l’Académie de médecine, 2010.
 
 <!-- p. 377 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 401
 
@@ -7244,7 +6862,6 @@ Au-delà, cet objectif doit également être pris en compte lors de l’élabora
 
 <!-- p. 378 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### C - Une dégradation du système d’information
 
@@ -7257,7 +6874,6 @@ La Cour avait considéré, en 2006, que la participation au programme européen 
 123Le socle du dispositif de recueil de l’information hospitalière est constitué par le programme médicalisé des systèmes d’information (PMSI) qui permet de disposer d’informations quantifiées et standardisées sur l’activité des établissements de soins, de manière à mesurer la production médicale. 124 EPIPAGE (cohorte de grands prématurés constituée en 1997) qui sera suivie en 2011 par EPIPAGE 2 (cohorte de 4 000 enfants grands prématurés qui seront suivis pendant 10 ans) et ELFE (suivi d’une cohorte de 20 000 enfants de la naissance à l’âge adulte). 125 Cette évaluation, initiée par la direction générale de la santé, a été pilotée par une instance pluridisciplinaire regroupant divers acteurs et présidée par un membre de l’inspection générale des affaires sociales. 126 Ce projet financé par la commission européenne vise à définir des indicateurs communs, afin d’améliorer la comparabilité des données.
 
 <!-- p. 379 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 403
 
@@ -7271,7 +6887,6 @@ Le programme de médicalisation des systèmes d’information aurait dû permett
 
 <!-- p. 380 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Seuls cependant les premiers certificats de santé (CS8), remplis par un professionnel de santé au cours de la première semaine de vie de l’enfant, pourraient permettre de disposer en routine de données sur la prématurité, sur les enfants de petit poids, sur l’état de santé des enfants à la naissance, sur les anomalies congénitales, sur le suivi de la grossesse, ainsi que sur le niveau d’étude, la profession et l’activité professionnelle des deux parents. Les services départementaux de protection maternelle et infantile (PMI) qui en sont destinataires ont l’obligation légale de transmettre annuellement ces données au ministère de la santé, (direction de la recherche, des études, de l’évaluation et des statistiques) mais tous ne le font pas ou ne le font qu’incomplètement. Ainsi, même si le taux de couverture a tendance à s’améliorer, seuls 78 départements ont transmis ces informations en 2009.
 
@@ -7286,7 +6901,6 @@ La mise en cohérence du système d’information périnatal doit ainsi faire l�
 Même s’il a permis quelques avancées, la mise en œuvre du plan périnatalité 2005-2007 a été  partielle : selon le rapport d’évaluation du plan, sur les quelque 90 sous-mesures prévues, seules 45 % ont été réalisées et au moins 15 % ne l’ont pas été du tout.
 
 <!-- p. 381 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 405
 
@@ -7306,7 +6920,6 @@ Les réseaux permettent l’harmonisation des pratiques et la mobilisation des p
 
 <!-- p. 382 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Selon les résultats de l’enquête nationale 2010, 98 % des maternités sont membres d’un réseau de santé en périnatalité contre 92 % en 2003. Ces réseaux associent les protections maternelle et infantile dans 80 % des cas (contre 60 % en 2003), ainsi que les professions libérales huit fois sur dix.
 
@@ -7323,7 +6936,6 @@ L’organisation des services de PMI est encadrée par des textes134 qui déterm
 [^131]: 131 Il s’agit d’une analyse collective, rétrospective et systémique de cas marqués par la survenue d’un décès, d’une complication, ou d’un événement qui aurait pu causer un dommage au patient. 132 En équivalents temps plein (ETP). 133 Etude sur la protection maternelle et infantile en France - Rapport de synthèse n° RM 2006-163P, novembre 2006. 134 Articles R. 2112-5, R. 2112-6 et R. 2112-7 du code de la santé publique.
 
 <!-- p. 383 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 407
 
@@ -7359,7 +6971,6 @@ Comme la Cour le constatait déjà en 2006 pour le plan précédent, les actions
 
 <!-- p. 384 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Quelques initiatives récentes méritent toutefois d’être soulignées : la commission nationale de la naissance et de la santé de l’enfant a mis en place un groupe de travail « périnatalité et précarité » chargé de l’élaboration d’un guide pratique à l’attention des professionnels ; la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) développe des actions en direction des femmes en situation défavorisée - ateliers collectifs ciblés et sensibilisation des professionnels de santé libéraux à la prise en charge des femmes enceintes en situation de précarité.
 
@@ -7372,7 +6983,6 @@ Dans le champ de la santé périnatale, les inégalités sociales sont, en effet
 [^135]: 135 Cet entretien n’étant que proposé, à la différence des visites médicales obligatoires, ce seraient surtout des femmes déjà bien informées qui le solliciteraient.
 
 <!-- p. 385 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 409
 
@@ -7386,7 +6996,6 @@ Si le nombre moyen d’échographies et de visites augmente, des écarts sensibl
 
 <!-- p. 386 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### 2 - L’insuffisante prise en considération de la situation défavorable des départements d’outre-mer (DOM)
 
@@ -7405,7 +7014,6 @@ Hormis les travaux de l’INSEE précités, aucune étude statistique ou projet 
 l’existence. » (« Combler le fossé en une génération », commission des déterminants sociaux de la santé, organisation mondiale de la santé, 2008, page 3). 140 La direction de la recherche, des études, de l’évaluation et des statistiques a passé convention avec l’INSERM pour une analyse des causes de décès chez les enfants de moins de un an dans les départements d’outre-mer; les résultats de cette étude ne sont pas encore disponibles.
 
 <!-- p. 387 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 411
 
@@ -7421,7 +7029,6 @@ Au plan local, l’article R. 2112-8 du code de la santé publique prévoit l’
 
 <!-- p. 388 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ### B - Mieux impliquer et mieux coordonner les différents
 
@@ -7436,7 +7043,6 @@ Les agences régionales de santé ont désormais à cet égard un rôle central 
 [^143]: 143 En 1970-1972, l’agglomération parisienne connaissait le plus faible taux de mortalité infantile (13,8 pour mille) alors qu’en Corse, ce taux s’établissait à 26,1 contre 16,6 pour la France entière (Q.C. Dinh et al. : « Disparités régionales de la mortalité infantile », Economie et statistique n°85, janvier 1977). Aujourd’hui c’est la Corse qui connaît le taux de mortalité infantile le plus faible alors que l’Ile-de-France se situe au dessus de la moyenne nationale. 144 Rapport d’évaluation du plan périnatalité 2005-2007, mai 2010. 145 Instauré par la loi Hôpital, patients, santé et territoires de 2009, le PSRS, soumis à large concertation, définit la stratégie globale de santé de l’agence régionale de santé pour les cinq prochaines années. En août 2011, tous les PSRS avaient été adoptés. Le PSRS - premier volet du projet régional de santé - constitue le socle à partir duquel sont déclinés les schémas d’organisation (soins, prévention, médico-social). 146 75 % des PSRS font des femmes enceintes une population cible prioritaire.
 
 <!-- p. 389 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 413
 
@@ -7452,7 +7058,6 @@ La mise en œuvre seulement très partielle du plan périnatalité 2005-2007 n�
 
 <!-- p. 390 -->
 <!-- entete-page: 414 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Une remobilisation de l’ensemble des acteurs s’impose, au niveau national comme sur le plan local, pour améliorer au plus vite nos performances sanitaires dans un domaine généralement considéré comme reflétant le niveau de développement d’un pays.
 
@@ -7461,7 +7066,6 @@ Ainsi, la Cour réitère ses recommandations antérieures et en formule cinq sup
 \1. analyser les causes de la stagnation de la mortalité infantile en métropole et de son augmentation dans les départements d’outre-mer en mobilisant notamment la recherche ; 2. mettre en place un indicateur fiable de mortinatalité dès 2012 ; 3. faire respecter par les départements l’obligation de transmission de données provenant des premiers certificats de santé ; 4. repenser le système d’information périnatal pour remédier aux lacunes actuelles (recommandation réitérée) ; 5. mener une campagne forte de prévention s’inspirant des expériences étrangères pour faire diminuer le nombre de décès maternels évitables ; 6. mettre en place systématiquement des revues « mortalité morbidité » dans le domaine périnatal au sein des réseaux de santé en périnatalité ; 7. renforcer la prévention en direction des femmes en situation défavorisée notamment par une prise en charge psycho-sociale plus efficace et par l’amélioration de la coordination entre les acteurs (recommandation réitérée) ; 8. mobiliser l’action des services départementaux de PMI autour d’objectifs précis fixés par l’Etat tenant compte des caractéristiques de chaque territoire (recommandation réitérée).
 
 <!-- p. 391 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -7480,7 +7084,6 @@ Directeur général de la caisse nationale d’assurance maladie des travailleur
 
 <!-- p. 392 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE L’ECONOMIE, DES FINANCES
 
@@ -7491,7 +7094,6 @@ J’ai pris connaissance avec grand intérêt du rapport « La politique de pér
 Il n’appelle aucune observation de ma part.
 
 <!-- p. 393 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 417
 
@@ -7517,7 +7119,6 @@ Les revues de mortalité et de morbidité, qui correspondent à une démarche d'
 
 <!-- p. 394 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Les réseaux en santé périnatale, dans le cadre de leur mission générale de formation, ont parfois d’ores et déjà un rôle dans l’organisation de ces revues de mortalité et de morbidité. Par sa recommandation n° 6, la Cour propose que les réseaux les organisent systématiquement. Cette possibilité pourra être étudiée dans le cadre des travaux en cours sur la redéfinition des réseaux de santé périnatale, qui ont été signalés au rapporteur. Il s’agit de prioriser les missions remplies par ces réseaux, sur la base du cahier des charges porté par la circulaire n° 2006-151 du 30 mars 2006.
 
@@ -7544,7 +7145,6 @@ La qualité de la prise en charge initiale de l’hémorragie du post-partum imm
 - antibioprophylaxie.
 
 <!-- p. 395 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 419
 
@@ -7572,14 +7172,12 @@ En ce qui concerne l’offre de soins, nous pourrions enfin signaler l’inaugur
 
 <!-- p. 396 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
  de participer au suivi échographique des femmes enceintes, afin d’augmenter l’incidence de la première échographie ;
 
  d’accompagner, dans la pluridisciplinarité, en amont et en aval de la naissance, les femmes et les familles en difficultés médico-psychosociales.
 
 <!-- p. 397 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 421
 
@@ -7605,7 +7203,6 @@ La Cour s'intéresse ensuite aux décès maternels évitables, notamment pour la
 
 <!-- p. 398 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Puis, afin de corriger l'une des principales insuffisances relevées, la Cour envisage de « renforcer la prévention en direction des femmes en situation défavorisée notamment par une prise en charge psychosociale plus efficace ».
 
@@ -7616,7 +7213,6 @@ Enfin, les recommandations visant à « mettre en place systématiquement des re
 La Cour préconise une remobilisation forte et rapide de l'ensemble des acteurs, et rappelle le rôle central qu'ont désormais à jouer les agences régionales de santé, notamment par l'élaboration de leur plan stratégique régional de santé qui comprend un axe « périnatalité et petite enfance ». Comme le rapport le mentionne, l'État s'est emparé de ce sujet et a impliqué fortement les ARS qui ont été destinataires d'un document d'orientation en février 2011 et sont incitées à mettre en place un groupe de travail permanent sur ce sujet.
 
 <!-- p. 399 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 423
 
@@ -7638,7 +7234,6 @@ Mais, il faut aussi considérer des facteurs qui modifient de façon très impor
 
 <!-- p. 400 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Du reste, les services d’urgence des hôpitaux sont confrontés à des effets de reports qui ne sont pas bien éloignés de ceux ressentis par les services de PMI.
 
@@ -7655,7 +7250,6 @@ A cet égard, permettez-moi de vous faire part de mes plus vives inquiétudes au
 En totale contradiction avec le plan périnatalité comme avec les préconisations que la Cour formulait en 2006 « d’une plus grande implication, y compris financière de l’assurance maladie aux actions de PMI », ces orientations ne me paraissent pas gages « d’une action commune
 
 <!-- p. 401 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 425
 
@@ -7665,7 +7259,6 @@ L’esprit de décentralisation repose sur une culture partagée de l’exercice
 
 <!-- p. 402 -->
 <!-- entete-page: 426 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PRESIDENT DE LA HAUTE AUTORITE
 
@@ -7674,7 +7267,6 @@ DE SANTE (HAS)
 La Haute Autorité de Santé n’a pas d’observations à faire à propos des extraits qui lui ont été communiqués.
 
 <!-- p. 403 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA POLITIQUE DE PERINATALITE 427
 
@@ -7694,14 +7286,12 @@ Seuls quelques points particuliers du texte appellent des remarques spécifiques
 
 <!-- p. 404 -->
 <!-- entete-page: 428 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - le paragraphe sur le niveau de soins des maternités peut prêter à confusion car il agrège des plateaux techniques néonatal avec des plateaux de réanimation adulte. Il existe des types 3 sans réanimation adulte et de nombreux type 1 avec une réanimation adulte ;
 
 - les Premiers Certificats de Santé (PCS) sont bien sûr une source de données intéressante pour la surveillance épidémiologique. Cependant, en l’état actuel, leur utilisation à des fins épidémiologiques est limitée par le pourcentage insuffisant de départements qui transmettent leurs certificats au Ministère de la Santé ; un contrôle concernant l'exhaustivité des naissances dans chaque département et la validité des informations recueillies sont un préalable à une interprétation épidémiologique fiable de ces données.
 
 <!-- p. 405 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 3 La prime à l’aménagement du territoire : une aide devenue marginale,
 
@@ -7721,7 +7311,6 @@ La Cour, depuis la création de la prime, a déjà procédé à trois contrôles
 
 <!-- p. 406 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ## I - Un dispositif vieilli à l’efficacité incertaine
 
@@ -7738,7 +7327,6 @@ Pour la prime à l’aménagement du territoire, industrie et services, le seuil
 Si la sélectivité de l’aide s’adapte aux évolutions conjoncturelles et aux priorités politiques, l’encadrement juridique de la prime demeure 150 Régime européen des aides à finalité régionale (AFR). 151 Le dispositif a connu cinq réformes importantes en 30 ans d’existence : 1987, 1991, 1995, 2001 et 2007.
 
 <!-- p. 407 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 431
 
@@ -7756,14 +7344,12 @@ Enfin, les cinq régions les plus riches153 concentrent plus de 41 % de l’aide
 
 <!-- p. 408 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La première réglementation des aides à finalité régionale (AFR) a vu le jour en 1971. Dès 1994, la carte des zones bénéficiaires des AFR a subi une première réduction de population éligible : environ 40 % de la population française ont été couverts durant la période 1994-1999. En 2000, une seconde réduction a été effectuée, faisant passer ce taux de 40 % à 34 % pour la période 2000-2006. La règlementation européenne154 impose à la France, fin 2006, une baisse de 55 % de la population couverte par rapport à la période précédente. Ainsi seuls 15,5 % de sa population sont désormais éligibles au lieu de 34 %.
 
 [^154]: 154 Règlement 1686/2006 adopté le 24 octobre 2006 en application des articles 87 et 88 TCE aux aides nationales à l’investissement à finalité régionale.
 
 <!-- p. 409 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 433
 
@@ -7773,7 +7359,6 @@ Le montant des sommes allouées à la prime est en moyenne de 40 M€ par an. Il
 
 <!-- p. 410 -->
 <!-- entete-page: 434 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 − ses objectifs en termes d’attractivité nationale et de soutien des
 
@@ -7796,7 +7381,6 @@ Le « bilan d’activité » réalisé par la DATAR se contente de référencer 
 Le système d’information utilisé par la DATAR, pourtant modifié en 2011 afin d’améliorer le suivi de la gestion de l’aide, demeure inadapté : il ne permet ni d’apprécier l’écart entre les prévisions et l’exécution des projets primés, ni de constituer un outil d’aide au pilotage.
 
 <!-- p. 411 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 435
 
@@ -7818,7 +7402,6 @@ Ainsi peut-on en déduire que sur les 38 625 emplois soutenus de 2005 à 2009, s
 
 <!-- p. 412 -->
 <!-- entete-page: 436 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 s’assurer que ces emplois aidés subsistent toujours cinq ans après la réalisation du programme d’aide (ou trois ans dans le cas des PME). Or ce contrôle n’est jamais effectué, faute de suivi individualisé des emplois créés.
 
@@ -7839,7 +7422,6 @@ Entre 2005 et 2010, la DATAR a réservé en moyenne 5 M€ par an au volet reche
 [^156]: 156 Règlement n°1628-2006, puis règlement n°800-2008. 157 Circulaires du 2 juillet 2001 et du 15 juillet 2008.
 
 <!-- p. 413 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 437
 
@@ -7865,16 +7447,13 @@ Une approche macroéconomique permet d’apprécier le poids relatif de plusieur
 
 <!-- p. 414 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La part relative de la prime à l’aménagement du territoire par rapport aux autres aides est négligeable. Elle s’établit à 0,1 %, étant précisé que les aides sont octroyées selon des modalités différentes (subventions, avances remboursables, crédit d’impôt, projets collaboratifs ou individuels) et qu’elles ne produisent pas les mêmes effets (apport de ressources, renforcement des fonds propres, effets sur le cofinancement, effets sur l’impôt, etc.,…).
 
 ##### Part relative des aides consacrées aux projets R&D des
 
-##### entreprises entre 2008 et 2010 (M€)
-
 <!-- tableau id=p414-t324 pages=414 -->
-entreprises entre 2008 et 2010 (M€)
+- **Titre** : entreprises entre 2008 et 2010 (M€)
 
 |  | 2008 | 2009 | 2010 | Total | Part relative sur 3 ans |
 | --- | --- | --- | --- | --- | --- |
@@ -7886,37 +7465,30 @@ entreprises entre 2008 et 2010 (M€)
 | CIR (créances de l'Etat) ***** | 4 000,0 | 4 000,0 | 4 200,0 | 12 200,0 | 89,4 % |
 | Total | 4 637,2 | 4 447,9 | 4 562,1 | 13 647,2 | 100 % |
 
-* Il s’agit du montant attribué, par décision du ministre, aux dossiers instruits en 2008, 2009 et 2010. ** ANR – Rapports annuels 2008, 2009 et 2010
-
-*** OSEO – Rapports annuels 2009 et 2010
-
-**** Pour les appels à projets retenus au cours de l'année n (dotation OSEO pour 2010)
-
-***** Documents budgétaires
+- **Note** : * Il s’agit du montant attribué, par décision du ministre, aux dossiers instruits en 2008, 2009 et 2010. ** ANR – Rapports annuels 2008, 2009 et 2010
+- **Note** : *** OSEO – Rapports annuels 2009 et 2010
+- **Note** : **** Pour les appels à projets retenus au cours de l'année n (dotation OSEO pour 2010)
+- **Note** : ***** Documents budgétaires
+- **Source** : Cour des comptes.
 <!-- /tableau -->
-
-Source : Cour des comptes.
 
 Sur les seuls projets ayant obtenu une prime à l’aménagement du territoire entre 2008 et 2009, la comparaison avec les effets du crédit d’impôt recherche aboutit à un résultat identique. Le soutien financier apporté par la prime à l’aménagement du territoire représente 11 % de l’aide totale qu’auraient pu obtenir les entreprises en demandant à bénéficier du crédit d’impôt.
 
 <!-- p. 415 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 439
 
 ##### Part relative de la prime à l’aménagement du territoire (PAT)
 
-##### et du crédit d’impôt recherche (CIR)
-
 <!-- tableau id=p415-t204 pages=415 -->
-et du crédit d’impôt recherche (CIR)
+- **Titre** : et du crédit d’impôt recherche (CIR)
 
 | Dossiers PAT RDI (2008-2009) | Coût total des opérations R&D (source: base DATAR) | Montant PAT | CIR sur la base minimum de 30 % de l'assiette | Part relative de la PAT | Part relative du CIR |
 | --- | --- | --- | --- | --- | --- |
 | 18 | 307 862 919 € | 11 481 500 € | 88 914 426 € | 11,4 % | 88,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes - estimation réalisée sur la base des coûts R&D des dossiers primés.
+- **Source** : Cour des comptes - estimation réalisée sur la base des coûts R&D des dossiers primés.
+<!-- /tableau -->
 
 Enfin, le volet « recherche » de la prime a été très largement orientée vers les pôles de compétitivité, là où sont déjà concentrées de nombreuses autres mesures. Outre les aides précédemment citées160 et celles des collectivités, plusieurs exonérations ont été mises en place dans les zones recherche et développement des pôles (exonération de la taxe foncière sur les propriétés bâties, de l’impôt forfaitaire annuel ou encore de l’impôt sur les bénéfices).
 
@@ -7928,21 +7500,18 @@ Outre le faible impact de la prime « recherche » comparé au crédit d’impô
 
 <!-- p. 416 -->
 <!-- entete-page: 440 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 ##### Créations d’emplois prévues pour les dossiers de prime
 
-##### « recherche » instruits en 2008-2009
-
 <!-- tableau id=p416-t204 pages=416 -->
-« recherche » instruits en 2008-2009
+- **Titre** : « recherche » instruits en 2008-2009
 
 | Dossiers PAT RDI (2008-2009) | Créations d'emploi prévues (3 à 5 ans min) | Maintiens d'emploi | Nombre | Dossiers ayant fait l'objet d'un versement d'avance | Dossiers ayant fait l'objet d'un versement d'avance › Emplois prévus | Société étrangère › Nombre | Société étrangère › Emplois prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18 | 682 | 1307 |  | 10 | 329 | 6 | 242 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 #### 3 - Un impact limité au regard de l’attractivité des investissements internationaux
 
@@ -7953,7 +7522,6 @@ En conclusion, le volet recherche de la prime à l’aménagement du territoire 
 [^163]: 163 Assemblée nationale, « Rapport d’information en conclusion des travaux de la Mission d’évaluation et de contrôle (MEC) sur le crédit d’impôt recherche », 30 juin 2010.
 
 <!-- p. 417 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 441
 
@@ -7977,7 +7545,6 @@ Dans certains cas, lorsque les seuils d’éligibilité ne sont pas atteints en 
 
 <!-- p. 418 -->
 <!-- entete-page: 442 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Enfin, le contrôle des emplois primés soulève plusieurs difficultés. Les décrets de 2001 puis de 2007 ouvrent la possibilité pour l’Etat de demander le remboursement de la subvention aux entreprises qui ne maintiennent pas les emplois créés et les investissements réalisés durant la durée imposée par le règlement européen (cinq ans pour les grandes entreprises et trois ans pour les PME à compter de 2007). Cette condition correspond aux règles nationales mais ne respecte pas les règles communautaires pour lesquelles l’aide doit impérativement être remboursée dans sa totalité en l’absence du maintien des emplois comme des investissements164. Par ailleurs, le contrôle a posteriori demeure théorique car il se révèle, dans la pratique, inapplicable. Les services déconcentrés ne disposent pas des moyens, plusieurs années après l’expiration de la convention, de distinguer les emplois créés grâce à la prime des effectifs préexistants de l’entreprise.
 
@@ -7988,7 +7555,6 @@ La procédure d’instruction repose sur des pratiques internes qui la fragilise
 Par ailleurs, la réglementation européenne n’impose pas de règles en matière de liquidation, ce qui laisse une certaine marge de manœuvre aux pays membres. En France, la liquidation de la prime est en principe basée sur le taux de réalisation des emplois créés, maintenus ou repris. Or il arrive à la DATAR de contourner cette règle en procédant à un calcul pondéré entre le taux de réalisation des investissements et celui des 164 « Tout investissement et tout emploi aidés doivent être maintenus au moins cinq années suivant la réalisation du programme. En cas contraire, l’aide sera réclamée dans sa totalité ». – Lettre de la Commission européenne D/105032 du 17 juillet 2000 au ministre des affaires étrangères.
 
 <!-- p. 419 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 443
 
@@ -8004,7 +7570,6 @@ En résumé, les marges d’interprétation que s’autorise la DATAR dans l’i
 
 <!-- p. 420 -->
 <!-- entete-page: 444 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 locales. Le risque inhérent à de telles pratiques est de contrevenir aux règles européennes applicables à la gestion de la prime.
 
@@ -8028,7 +7593,6 @@ Sur le principe, la procédure d’instruction qui combine une phase centralisé
 Dans la pratique, on constate que les avis des préfets de région sont invariablement positifs et que des dossiers ayant fait l’objet de réserves ou d’avis défavorables des experts financiers ou de la commission
 
 <!-- p. 421 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 445
 
@@ -8048,7 +7612,6 @@ Par ailleurs, de trop nombreux exemples illustrent l’inobservation des disposi
 
 <!-- p. 422 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 voire irrégulier, de subventions octroyées à des entreprises pour lesquelles elles constituent des effets d’aubaine.
 
@@ -8057,12 +7620,9 @@ Ce constat dressé de manière répétée depuis la création de l’aide et ass
 Les mêmes objectifs peuvent aujourd’hui être atteints en utilisant d’autres canaux d’aides, plus efficaces et appropriés, relevant de l’Etat ou des collectivités territoriales. Comme le relevait la Cour dans son rapport de novembre 2007 sur les « aides des collectivités territoriales au développement économique », ce sont près de 2 Md€ de subventions que les collectivités locales attribuent chaque année à des entreprises privées. Comparée aux 40 M€ de la prime à l’aménagement du territoire, cette somme illustre le caractère plus que marginal du dernier dispositif d’aide directe dont dispose l’Etat en faveur des entreprises.
 
 <!-- p. 423 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
-
-#### SOMMAIRE DES REPONSES
 
 <!-- tableau id=p423-t269 pages=423 -->
-SOMMAIRE DES REPONSES
+- **Titre** : SOMMAIRE DES REPONSES
 
 |  |  |
 | --- | --- |
@@ -8072,7 +7632,6 @@ SOMMAIRE DES REPONSES
 
 <!-- p. 424 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU MINISTRE DE L’AGRICULTURE, DE L’ALIMENTATION, DE LA PECHE ET DE L’AMENAGEMENT
 
@@ -8101,7 +7660,6 @@ Les modalités d’instruction et de sélection du projet sont donc plus contrai
 1-2- Une réponse à la crise économique
 
 <!-- p. 425 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 449
 
@@ -8131,7 +7689,6 @@ En période de crise, la PAT devait contribuer tout autant au maintien de l'empl
 
 <!-- p. 426 -->
 <!-- entete-page: 450 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Une étude faite par le cabinet KATALYSE en 2005, portant sur la période 1996-2004, a montré que 56 % des emplois n'auraient pas été créés sans la PAT et que, dans un cas sur cinq, l'obtention de la PAT décide de la localisation en France de 1'investissement.
 
@@ -8152,7 +7709,6 @@ Dans un contexte économique particulièrement concurrentiel, l'engagement solid
 Lorsqu'ils sont interrogés sur les facteurs de décisions, comme cela a été le cas à l'occasion de la réunion du Conseil stratégique de l'attractivité, et encore tout récemment dans l'étude annuelle réalisée par Ernst et Young à la demande de l'Agence française pour les investissements internationaux (AFII), et présentée au séminaire international de l’AFII le 14 novembre dernier, les chefs d'entreprises, sans nier l'importance des facteurs juridiques
 
 <!-- p. 427 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 451
 
@@ -8180,7 +7736,6 @@ Sans revenir sur l'intérêt global de la PAT sur des projets à forte mobilité
 
 <!-- p. 428 -->
 <!-- entete-page: 452 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 3 - Un pilotage resserré de la PAT
 
@@ -8205,7 +7760,6 @@ La seule obligation communautaire est de maintenir les investissements et le cas
 Le contexte économique très dégradé de ces derniers mois a conduit, afin d'éviter de pénaliser les entreprises, et dès lors que des justifications
 
 <!-- p. 429 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA PRIME A L’AMENAGEMENT DU TERRITOIRE 453
 
@@ -8229,7 +7783,6 @@ Je reste convaincu que cet outil, qui conjugue l'objectif de soutien à l'écono
 
 <!-- p. 430 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DE LA MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
@@ -8246,7 +7799,6 @@ Ainsi, il m’apparaît souhaitable d'initier une véritable réflexion sur les 
 Je prescrirai par conséquent à mes services, dans le cadre des échanges qu'ils auront avec la Délégation interministérielle à l'aménagement du territoire et à l'attractivité régionale d'entamer une réflexion sur votre rapport en vue de l'amélioration effective de ce dispositif.
 
 <!-- p. 431 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # 4 La gestion des pensions des fonctionnaires de l’Etat : le risque d’une
 
@@ -8274,7 +7826,6 @@ La réorganisation projetée devait se développer autour de trois axes :
 
 <!-- p. 432 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 - le passage, à terme, à un processus simplifié de liquidation des pensions reposant sur le compte individuel et permettant de dégager des gains de productivité, notamment dans les ministères employeurs, comme annoncé en décembre 2007 par le conseil de modernisation des politiques publiques.
 
@@ -8293,7 +7844,6 @@ Il anime la mise en œuvre de la réforme auprès des ministères employeurs san
 Un comité de coordination stratégique (CCS) placé auprès du ministre chargé du budget et du ministre chargé de la fonction publique a été créé fin 2009 pour une durée de 5 ans. Pour les établissements publics et autres organismes employeurs de plus de cinq cents fonctionnaires d’Etat, un comité de pilotage spécifique a été constitué.
 
 <!-- p. 433 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES PENSIONS DES FONCTIONNAIRES DE L’ETAT 457
 
@@ -8323,7 +7873,6 @@ L’adaptation des outils informatiques permettant la liquidation sur la base du
 
 <!-- p. 434 -->
 <!-- entete-page: 458 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Le nouvel outil PETREL, destiné à remplacer l’application utilisée par une grande partie des ministères employeurs pour la saisie du dossier de départ en retraite, est en voie de déploiement dans cinq administrations.
 
@@ -8348,7 +7897,6 @@ La révision générale des politiques publiques avait prévu, qu’à l’horiz
 Cette réorganisation a logiquement pour corollaire la suppression des services de pensions des ministères employeurs, en raison de la disparition du travail de reconstitution des carrières dont étaient chargés ces services, ce travail étant rendu caduc par le déploiement du compte individuel de retraite.
 
 <!-- p. 435 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES PENSIONS DES FONCTIONNAIRES DE L’ETAT 459
 
@@ -8356,19 +7904,17 @@ Les réductions d’emplois prévues en 2007 s’élevaient à 1 200 ETP168, don
 
 Or, ces chiffres ont été revus à la baisse, en raison, en particulier, d’une nouvelle estimation des effectifs consacrés à la reconstitution des carrières dans les ministères.
 
-##### Réductions d’emplois prévues
-
 <!-- tableau id=p435-t288 pages=435 -->
-Réductions d’emplois prévues
+- **Titre** : Réductions d’emplois prévues
 
 | en ETP | Estimation 2007 des effectifs | Réduction d'effectifs prévue initialement | Cible de suppression des effectifs | Estimation 2010 des effectifs | réduction revue actuellement (horizon 2016) | Cible de suppression des effectifs |
 | --- | --- | --- | --- | --- | --- | --- |
 | ministères employeurs | 1 800 | -900 | 50% | 1 373 | -567 | 41% |
 | DGFIP | 1 000 | -300 | 33% | 979 | -190 | 19% |
 | Total | 2 800 | -1 200 | 43% | 2 352 | -757 | 32% |
-<!-- /tableau -->
 
-Source : SRE
+- **Source** : SRE
+<!-- /tableau -->
 
 La prévision de réduction des emplois est désormais de 757 ETP (567 dans les ministères employeurs, 190 à la DGFIP), soit seulement un tiers des effectifs globaux résultant de la dernière estimation (contre 43 % prévus initialement). La décrue des effectifs devrait en outre s’étendre jusqu’en 2016, soit dans des délais décalés de cinq ans par rapport à la prévision initiale, qui était au demeurant particulièrement ambitieuse.
 
@@ -8384,7 +7930,6 @@ La réorganisation de la fonction « paiement et comptabilisation » au sein de 
 
 <!-- p. 436 -->
 <!-- entete-page: 460 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 La réforme s’est par ailleurs accompagnée de la volonté d’améliorer la qualité du service rendu à l’usager. Deux centres, Rennes et Bordeaux, sont ainsi plus spécifiquement chargés de répondre aux questions des retraités de la fonction publique de l’Etat et ont vu leurs effectifs augmenter en conséquence (40 ETP supplémentaires).
 
@@ -8407,7 +7952,6 @@ C’est au service des retraites de l’Etat qu’il revient désormais, à l’
 Les pouvoirs publics doivent veiller à ce que la réforme ne soit pas vidée de sa substance. Il faut qu’elle s’accompagne effectivement, dans les ministères employeurs, des gains de productivité attendus de la rénovation du processus de liquidation.
 
 <!-- p. 437 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES PENSIONS DES FONCTIONNAIRES DE L’ETAT 461
 
@@ -8424,7 +7968,6 @@ La logique de la réforme exige que leurs tâches soient intégralement transfé
 La Cour recommande donc que ce point crucial soit clarifié rapidement et tranché par le Premier ministre.
 
 <!-- p. 438 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 #### SOMMAIRE DES REPONSES
 
@@ -8432,7 +7975,6 @@ Premier ministre 464
 
 <!-- p. 439 -->
 <!-- entete-page: 464 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 REPONSE DU PREMIER MINISTRE
 
@@ -8453,7 +7995,6 @@ La Cour observe en outre que plusieurs ministères n'ont pas adopté le portail 
 La Cour estime que la réforme de la gestion des pensions des fonctionnaires de l’Etat pourrait être « vidée de sa substance », à savoir des gains de productivité significatifs, si les employeurs venaient à conserver leurs propres services de pensions.
 
 <!-- p. 440 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 LA GESTION DES PENSIONS DES FONCTIONNAIRES DE L’ETAT 465
 
@@ -8472,7 +8013,6 @@ S'agissant précisément des effectifs dédiés à la gestion des retraites dans
 Le bilan à mi-parcours de la Cour incite certes à être vigilant dans la mise en œuvre de la modernisation de la gestion des pensions des fonctionnaires de l’Etat. Il témoigne toutefois des progrès réalisés qui permettront à terme de rendre cette gestion plus efficiente et d’apporter un service de meilleure qualité à ses usagers. A ce titre, je considère que la modernisation de la gestion des pensions des fonctionnaires de l’Etat est emblématique de la réforme de l’Etat engagée sous l’impulsion du conseil de modernisation des politiques publiques.
 
 <!-- p. 441 -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 # Index
 
@@ -8506,7 +8046,6 @@ Achats .........................................................................
 
 <!-- p. 442 -->
 <!-- entete-page: 468 COUR DES COMPTES -->
-<!-- pied-page: Rapport public annuel 2012 – février 2012 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes -->
 
 Ressources humaines ....15, 23, 36, 50, 54, 57, 124, 263, 283, 286, 289,
 

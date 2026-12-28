@@ -484,7 +484,7 @@ Elle souligne qu’une démarche alternative de simplification du CAS devrait re
 UN CAS QUI N’ATTEINT PLUS SON OBJECTIF
 
 <!-- tableau id=p021-t069 pages=21 -->
-21
+- **Titre** : 21
 
 |  |
 | --- |
@@ -523,7 +523,7 @@ Le tableau n°1 retrace les éléments qui concourent aux hypothèses de prévis
 ###### Tableau n° 1 : hypothèses de recettes des amendes forfaitaires radars
 
 <!-- tableau id=p024-t229 pages=24 -->
-2020-2023
+- **Titre** : 2020-2023
 
 |  | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -536,9 +536,9 @@ Le tableau n°1 retrace les éléments qui concourent aux hypothèses de prévis
 | Taux de paiement ACO immatriculations étrangères | 65% | 65 % | 73 % | 77% |
 | Recettes prévues en LFI en M€ | 729 | 809 | 714 | 755 |
 | Évolution par rapport à l’année précédente |  | \+11% | - 12 % | \+5,7% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de la Délégation à la sécurité routière
+- **Source** : Cour des comptes d’après données de la Délégation à la sécurité routière
+<!-- /tableau -->
 
 Ces prévisions n’ont en principe que peu d’effet sur le CAS, puisque, selon la loi, c’est l’ATITF qui sert de variable d’ajustement. En 2022, pourtant, la loi de finances rectificative14 avait revu à la baisse les crédits du programme 751, du fait d’un moindre besoin de l’ANTAI, et abondé à hauteur de 7 M€ les recettes affectées à l’AFITF. En revanche, en 2023, les ajustements des prévisions intervenus en loi de finances de fin de gestion (+ 9M€) n’ont eu aucun effet sur le CAS.
 
@@ -558,18 +558,16 @@ recettes à la baisse par rapport aux prévisions. Pour 2022, une baisse de 7 % 
 
 En 2023, la LFI prévoit des recettes d’un montant de 1 176 M€, en hausse de 10 % par rapport à la LFI 2022.
 
-###### Tableau n° 2 : recettes votées en LFI autres que les amendes forfaitaires radars entre 2020 et 2023
-
 <!-- tableau id=p025-t213 pages=25 -->
-Tableau n° 2 :  recettes votées en LFI autres que les amendes forfaitaires radars entre 2020 et 2023
+- **Titre** : Tableau n° 2 :  recettes votées en LFI autres que les amendes forfaitaires radars entre 2020 et 2023
 
 |  | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
 | Total en M€ | 1108 | 1151 | 1070 | 1176 |
 | Evolution par rapport à l’année précédente |  | \+4% | -7 % | \+ 10% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces prévisions ne sont pas le reflet de l’exécution au cours de l’année, puisque sur le programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routière, ce sont les recettes de l’année n-1 et des répartitions antérieures qui sont consommées (à l’exception des 64 M€ délégués aux départements).
 
@@ -665,10 +663,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 29
 
-###### Tableau n° 3 : évolution des dépenses du CAS par programme 2019-2023 (CP en M€)
-
 <!-- tableau id=p029-t120 pages=29 -->
-Tableau n° 3 :  évolution des dépenses du CAS par programme 2019-2023 (CP en M€)
+- **Titre** : Tableau n° 3 :  évolution des dépenses du CAS par programme 2019-2023 (CP en M€)
 
 | CAS | 2019 | 2020 | 2021 | 2022 | 2023 | Evolution 2022-2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -677,18 +673,16 @@ Tableau n° 3 :  évolution des dépenses du CAS par programme 2019-2023 (CP en 
 | P754 | 571,4 | 655,8 | 413,7 | 555,7 | 646,3 | 16,3 % |
 | P755 | 495,3 | 342,7 | 459,0 | 611,7 | 690,8 | 13 % |
 | Total | 1387,1 | 1326,3 | 1232,9 | 1526,4 | 1729,3 | 13,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – Direction du budget
+- **Source** : Cour des comptes – Direction du budget
+<!-- /tableau -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
 #### A - Soldes budgétaires et cumulés
 
-###### Tableau n° 4 : soldes budgétaires et comptables du CAS 2017-2022
-
 <!-- tableau id=p029-t375 pages=29 -->
-Tableau n° 4 :  soldes budgétaires et comptables du CAS 2017-2022
+- **Titre** : Tableau n° 4 :  soldes budgétaires et comptables du CAS 2017-2022
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -696,9 +690,9 @@ Tableau n° 4 :  soldes budgétaires et comptables du CAS 2017-2022
 | Total dépenses du CAS | 1362 | 1466 | 1387 | 1326 | 1233 | 1526 | 1729 |
 | Solde budgétaire | 166 | - 4 | - 40 | - 182 | 131 | 99 | 65 |
 | Solde comptable | 1043 | 1039 | 999 | 817 | 948 | 1047 | 1112 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le solde budgétaire est redevenu positif en 2021. En 2023, il diminue en raison de la forte hausse des dépenses.
 
@@ -764,10 +758,8 @@ L’action 1 - Dispositif de contrôle, dont l’objet est de maintenir et de mo
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 5 : LFI / Consommation (2023)
-
 <!-- tableau id=p032-t120 pages=32 -->
-Tableau n° 5 : LFI / Consommation (2023)
+- **Titre** : Tableau n° 5 : LFI / Consommation (2023)
 
 |  | LFI › AE | LFI › CP | Consommation › AE | Consommation › CP |
 | --- | --- | --- | --- | --- |
@@ -776,14 +768,12 @@ Tableau n° 5 : LFI / Consommation (2023)
 | Action 3 | 6,09 | 6,09 | 6,55 | 8,06 |
 | Action 4 | 44,10 | 44,10 | 57,63 | 57,54 |
 | Total | 339,95 | 339,95 | 339,76 | 365,97 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
-###### Tableau n° 6 : évolution des dépenses du programme 751 (2021-2023)
-
 <!-- tableau id=p032-t295 pages=32 -->
-Tableau n° 6 :  évolution des dépenses du programme 751 (2021-2023)
+- **Titre** : Tableau n° 6 :  évolution des dépenses du programme 751 (2021-2023)
 
 |  | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -792,9 +782,9 @@ Tableau n° 6 :  évolution des dépenses du programme 751 (2021-2023)
 | Action 3 | 17,4 | 16,7 | 10,4 | 14,6 | 6,55 | 8,06 |
 | Action 4 | 54,7 | 49,2 | 49,7 | 48,7 | 57,63 | 57,54 |
 | Total | 347,4 | 334,0 | 326,6 | 332,8 | 339,76 | 365,97 |
-<!-- /tableau -->
 
-Source : délégation à la sécurité routière
+- **Source** : délégation à la sécurité routière
+<!-- /tableau -->
 
 #### A - Des dépenses en hausse du fait de l’augmentation du nombre de radars
 
@@ -808,10 +798,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 33
 
-###### Tableau n° 7 : nombre de radars par type et évolution 2022-2023
-
 <!-- tableau id=p033-t120 pages=33 -->
-Tableau n° 7 :  nombre de radars par type et évolution 2022-2023
+- **Titre** : Tableau n° 7 :  nombre de radars par type et évolution 2022-2023
 
 | Types de radars | 2022 | 2023 | Évolution |
 | --- | --- | --- | --- |
@@ -826,9 +814,9 @@ Tableau n° 7 :  nombre de radars par type et évolution 2022-2023
 | Radars chantiers | 340 | 444 | 104 |
 | Total | 4530 | 4661 | 131 |
 | Radars pédagogiques | 895 | 895 | 0 |
-<!-- /tableau -->
 
-Source : délégation à la sécurité routière
+- **Source** : délégation à la sécurité routière
+<!-- /tableau -->
 
 Le parc atteint 4 661 appareils fin 2023, contre 4 530 en 2022. Il s’agit du volume de radars automatiques déployé le plus important depuis la création du contrôle automatisé. La composition du parc évolue parallèlement vers toujours davantage de radars déplaçables ou mobiles. Il a ainsi été décidé à l’automne 2023 de poursuivre le déploiement des nouveaux radars « urbains » et le prolongement ou le renouvellement des marchés d’externalisation de la conduite des véhicules équipés de radars. Les trois marchés régionaux de Bretagne, Centre-Val de Loire et Pays de Loire, qui arrivaient à échéance, ont ainsi été prolongés.
 
@@ -837,10 +825,8 @@ Cette évolution va conduire la DSR à faire évoluer sa méthode de comptage du
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 8 : coûts moyens de maintenance par type de radars en € (2022-2023)
-
 <!-- tableau id=p034-t134 pages=34 -->
-Tableau n° 8 :  coûts moyens de maintenance par type de radars en € (2022-2023)
+- **Titre** : Tableau n° 8 :  coûts moyens de maintenance par type de radars en € (2022-2023)
 
 | Types radars | 2022 | 2023 | Ecart |
 | --- | --- | --- | --- |
@@ -854,9 +840,9 @@ Tableau n° 8 :  coûts moyens de maintenance par type de radars en € (2022-20
 | › Radars "vitesse moyenne" | 17 761,2 € | 18 122,6 € | 2,03 % |
 | › Radars chantiers | 7 932,9 € | 8 236,7 € | 3,83 % |
 | › Radars pédagogiques | 512,7 € | 624,5 € | 21,81 % |
-<!-- /tableau -->
 
-Source : délégation à la sécurité routière
+- **Source** : délégation à la sécurité routière
+<!-- /tableau -->
 
 Les coûts de maintenance (hors vandalisme) sont évalués par la Cour à 47 M€19 pour l’année 2023 contre 46 M€ en 2022 (mais 35 M€ en 2021). Le maintien de ce niveau élevé tient en partie à l’augmentation du nombre de radars, et notamment de ceux dont les coûts de maintenance sont parmi les plus onéreux (+140 radars tourelles, +31 radars discriminants). La baisse du nombre de voitures radars (-11), dont les coûts de maintenance sont de loin les plus élevés, permet toutefois de contenir la hausse des dépenses de maintenance.
 
@@ -929,10 +915,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 sur 2023 se sont élevés à 441 M€ d’AE et de CP (crédits non consommés au titre des exercices 2021 et 2022). Compte tenu de la hausse des recettes encaissées et prévues des amendes de police constatée en 2023, la LFG a augmenté le montant de recettes ouvert sur le programme 754 de 87 M€ en AE et en CP.
 
-###### Tableau n° 9 : dépenses 2023 du programme 754
-
 <!-- tableau id=p037-t196 pages=37 -->
-Tableau n° 9 :  dépenses 2023 du programme 754
+- **Titre** : Tableau n° 9 :  dépenses 2023 du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -957,10 +941,8 @@ Au 31 décembre 2023, les crédits non consommés dus aux collectivités territo
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 10 : crédits non consommés et dus aux collectivités territoriales du programme 754
-
 <!-- tableau id=p038-t134 pages=38 -->
-Tableau n° 10 :  crédits non consommés et dus aux collectivités territoriales du programme 754
+- **Titre** : Tableau n° 10 :  crédits non consommés et dus aux collectivités territoriales du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -970,9 +952,9 @@ Tableau n° 10 :  crédits non consommés et dus aux collectivités territoriale
 | ›› Crédits reversés en 2023 non utilisés en 2023 | 758 561 € | 898 594 € |
 | ›› Crédits au titre de la répartition 2023 (LFI 2023 +reports 2023+ LFG 2023– consommation des amendes radars 2023- consommation au titre des répartitions antérieures non couvertes) | 527 331 398 € | 527 331 398 € |
 | Total | 537 490 152 € | 537 887 531 € |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales (DGCL)
+- **Source** : direction générale des collectivités locales (DGCL)
+<!-- /tableau -->
 
 Ces montants comprennent néanmoins 16 424 184 € de recettes 2022 prévues, mais finalement non constatées, et qui n’ont pas fait l’objet d’une annulation en 2023 en LFG ou en loi de règlement. La demande de reports a donc été minorée de ce montant. Le montant des crédits demandés en report sur 2024 s’élève ainsi à 521 065 968 € en AE et 521 463 348 € en CP. Il est cette année encore en hausse (440,8 M€ demandés en 2022) en raison de l’augmentation des recettes affectées au programme au titre de la répartition 2023.
 
@@ -1002,10 +984,8 @@ Les travaux de rédaction du COP 2024-2027 ont débuté en 2023. Selon la DSR, l
 
 #### B - Les ressources de l’ANTAI
 
-###### Tableau n° 11 : les ressources de l’ANTAI 2022- 2024
-
 <!-- tableau id=p039-t420 pages=39 -->
-Tableau n° 11 :  les ressources de l’ANTAI 2022- 2024
+- **Titre** : Tableau n° 11 :  les ressources de l’ANTAI 2022- 2024
 
 | En CP, en M€ | Exécution 2022 | Exécution 2023 | PLF et BI 2024 |
 | --- | --- | --- | --- |
@@ -1016,9 +996,9 @@ Tableau n° 11 :  les ressources de l’ANTAI 2022- 2024
 | Ressources propres B | 19,4 | 19 |  |
 | Dont autres ressources propres C | 5,2 | 3,1 | 31,6 |
 | TOTAL (A+B+C) | 134,2 | 138,6 | 147,3 |
-<!-- /tableau -->
 
-Source : délégation à la sécurité routière
+- **Source** : délégation à la sécurité routière
+<!-- /tableau -->
 
 En 2023, les subventions versées à l’ANTAI se sont élevées à 116 M€ (100 M€ de subvention pour charges de service public, 1 M€ de dotation en fonds propres et 15 M€ de subventions pour charge d’investissement), en hausse par rapport à 2022 (109 M€) et 2021 (99,8 M€). L’exécution 2022 avait conduit à réduire la subvention pour charges de service public par l’annulation en loi de finances rectificative de 7 M€ au bénéfice de l’AFITF, ce qui avait porté la subvention à l’ANTAI de 90 M€ à 83 M€. La SCSP du PLF 2024 est prévue pour un montant de 99,7 M€.
 
@@ -1045,18 +1025,16 @@ En LFI 2023, le plafond d’emplois a été relevé à 54 ETPT, soit +4 ETPT par
 
 En 2023, le plafond d’emplois de 54 ETPT a été exécuté à hauteur de 47,9 ETPT. L’effectif réel au 31 décembre 2023 est de 51,8 ETP sous plafond LFI et 12 hors plafond. L’agence a dû faire face à un nombre de départs élevés dont certains non anticipés (quatre démissions et deux mobilités) et des difficultés de recrutement dans les filières numériques, juridiques et administratives. Les difficultés de l’agence à exécuter son plafond d’emplois augmentent, alors même que le plafond d’emplois est relevé chaque année (+ 6 ETPT en PLF 2024).
 
-###### Tableau n° 12 : exécution des plafonds d’emplois de l’ANTAI 2021-2023
-
 <!-- tableau id=p040-t566 pages=40 -->
-Tableau n° 12 : exécution des plafonds d’emplois de l’ANTAI 2021-2023
+- **Titre** : Tableau n° 12 : exécution des plafonds d’emplois de l’ANTAI 2021-2023
 
 | En ETPT | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
 | Plafond en LFI | 47 | 50 | 54 | 60 |
 | Exécution | 42,3 | 44,7 | 47,0 | - |
-<!-- /tableau -->
 
-Source : ANTAI
+- **Source** : ANTAI
+<!-- /tableau -->
 
 En 2023, afin de permettre à l’ANTAI d’assurer à la fois l’intégration en masse de nouvelles AFD et la trajectoire de modernisation des chaînes existantes, quatre créations d’emploi sous plafond ont été autorisées par la loi de finances initiale portant le plafond à 54 ETPT, en conformité avec le schéma de la LOPMI. La LFI 2024 fixe le plafond d’emplois à 60
 
@@ -1069,7 +1047,7 @@ POINTS D’ATTENTION PAR PROGRAMME
 41
 
 <!-- tableau id=p041-t150 pages=41 -->
-ETPT, soit + 6 par rapport à la LFI 2023, alors que le schéma LOPMI prévoyait + 10. En effet, la LOPMI a prévu un renforcement des ETP de l’ANTAI selon le schéma suivant :
+- **Titre** : ETPT, soit + 6 par rapport à la LFI 2023, alors que le schéma LOPMI prévoyait + 10. En effet, la LOPMI a prévu un renforcement des ETP de l’ANTAI selon le schéma suivant :
 
 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- |
@@ -1080,10 +1058,8 @@ ETPT, soit + 6 par rapport à la LFI 2023, alors que le schéma LOPMI prévoyait
 
 ###### Tableau n° 13 : évolution des dépenses de l’ANTAI (2017-2023)
 
-###### (CP, M€)
-
 <!-- tableau id=p041-t299 pages=41 -->
-(CP, M€)
+- **Titre** : (CP, M€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Evolution 2022/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1091,9 +1067,9 @@ ETPT, soit + 6 par rapport à la LFI 2023, alors que le schéma LOPMI prévoyait
 | Fonctionnement | 92 ,19 | 91,3 | 87,2 | 75 ,6 | 91,3 | 99,1 | 120,8 | 22 % |
 | Investissement | 12,9 | 13,2 | 11,9 | 10 | 38,5 | 19,3 | 21,7 | 12% |
 | Total | 108,17 | 107,6 | 103,1 | 89,7 | 134,5 | 123,6 | 148,6 | 20 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du ministère de l’intérieur et des outre-mer
+- **Source** : Cour des comptes d’après les données du ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 L’exécution des dépenses s’élève à 148,6 M€, en forte hausse par rapport à celle de 2022 (+20%), et atteint ainsi le niveau de dépenses le plus élevé depuis la création de l’agence. Cette augmentation inédite concerne l’ensemble des dépenses. Elle s’explique notamment par un niveau global d’activité de l’agence élevé, en hausse de 3 % (+1,8 % d’avis de contravention envoyés, + 6,6 % d’avis de paiement s’agissant du FPS et +24,5 % d’amendes forfaitaires délictuelles).
 
@@ -1122,18 +1098,16 @@ L’exécution des dépenses du titre 2, en progression par rapport à l’anné
 
 #### E - Un fonds de roulement et une trésorerie toujours élevés
 
-###### Tableau n° 14 : évolution du fonds de roulement 2018-2023 (en M€)
-
 <!-- tableau id=p042-t432 pages=42 -->
-Tableau n° 14 :  évolution du fonds de roulement 2018-2023 (en M€)
+- **Titre** : Tableau n° 14 :  évolution du fonds de roulement 2018-2023 (en M€)
 
 | Exercices (au 31/12) | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 | Exécution 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Niveau du fonds de roulement | 68,326 | 84,8 | 64,626 | 76,1 | 70 |
 | Niveau de la trésorerie | 65,6 | 80,1 | 61,2 | 71,7 | 61,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget
+- **Source** : Cour des comptes d’après les données de la direction du budget
+<!-- /tableau -->
 
 À l’exception de 2021, l’agence présentait un résultat positif depuis 2019 et disposait d’un fonds de roulement élevé (76,1 M€ en 2022, correspondant à un ratio de 8 mois de dépenses de fonctionnement). En 2023, les budget initial et rectificatif prévoyaient un résultat négatif (- 11 M€ et - 17 M€) et des prélèvements sur trésorerie. En exécution, malgré une baisse par rapport à 2022 de 10,6 M€, le niveau du fonds de roulement et de la trésorerie reste plus élevé que prévu car le budget rectificatif 2023 a été sous-exécuté en raison, d’une part, de décalages de facturations sur les dépenses informatiques (7,7 M€) et la gestion du CNT et, d’autre part, de moindres dépenses sur l’éditique (4,6 M€) et le centre d’appel.
 
@@ -1235,14 +1209,12 @@ ANNEXES
 
 49
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p049-t143 pages=49 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | DB-DSR-DGCL Supprimer le CAS et présenter, dans une annexe budgétaire unique, l’ensemble des dépenses de sécurité routière et les recettes issues des amendes de sécurité routière | La direction du budget est favorable à la suppression du CAS La délégation à la sécurité routière souhaite le maintien du CAS et la fusion des programmes 751 et 753. La DGCL n’est pas opposée à discuter de la suppression du CAS mais souhaite préserver le rôle des collectivités locales dans la politique de sécurité routière. | Recommandation reconduite dans la neb 2022 | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
